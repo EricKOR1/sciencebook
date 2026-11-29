@@ -5,10 +5,13 @@
   // 점전하 모형의 각 인자(Dq 단위): 적도 리간드 4개(4차·2차), 축 리간드 2개(4차·2차). 2차 항 계수 12 는 평면 사각형 값(12.28, 2.28, −4.28, −5.14 Dq)에 맞춘 값
   var A4E = [-32 / 7, -12 / 7, -12 / 7, 38 / 7, 18 / 7], A4A = [4 / 7, -16 / 7, -16 / 7, 4 / 7, 24 / 7];
   var A2E = [4 / 7, -2 / 7, -2 / 7, 4 / 7, -4 / 7], G2 = 12;
+  // 실제 평면 사각형 착물은 결합이 짧아(리간드 4개) 같은 금속·리간드의 팔면체보다 갈라짐이 크다. 점전하 값의 무늬는 두고 크기만 KSP 배(Dq′ = KSP·Dq)로 키운다.
+  // → [Ni(CN)₄]²⁻: Δ₁ = 10Dq′ ≈ 1.7 × 14 800 ≈ 25 000 cm⁻¹ (실제 강한장 평면 사각형 착물의 d(xy)→d(x²−y²) 간격 규모)
+  var KSP = 1.7;
   var METALS = [
-    { n: 'Mn²⁺', d: 5, g: 8000, P: 25500 }, { n: 'Ni²⁺', d: 8, g: 8700 }, { n: 'Co²⁺', d: 7, g: 9000, P: 22500 },
+    { n: 'Mn²⁺', d: 5, g: 8000, P: 25500 }, { n: 'Ni²⁺', d: 8, g: 8700, P: 20000, est: 1 }, { n: 'Co²⁺', d: 7, g: 9000, P: 22500 },
     { n: 'V²⁺', d: 3, g: 12000 }, { n: 'Fe³⁺', d: 5, g: 14000, P: 30000 }, { n: 'Cr³⁺', d: 3, g: 17400 },
-    { n: 'Co³⁺', d: 6, g: 18200, P: 21000 }, { n: 'Rh³⁺', d: 6, g: 27000 }, { n: 'Pt⁴⁺', d: 6, g: 36000 }];
+    { n: 'Co³⁺', d: 6, g: 18200, P: 21000 }, { n: 'Rh³⁺', d: 6, g: 27000, P: 15000, est: 1 }, { n: 'Pt⁴⁺', d: 6, g: 36000, P: 15000, est: 1 }];
   var LIGS = [{ n: 'Br⁻', f: 0.72 }, { n: 'Cl⁻', f: 0.78 }, { n: 'F⁻', f: 0.9 }, { n: 'H₂O', f: 1.0 }, { n: 'NH₃', f: 1.25 }, { n: 'en', f: 1.28 }, { n: 'CN⁻', f: 1.7 }];
   var GEO = [{ k: 'oh', n: '팔면체' }, { k: 'td', n: '사면체' }, { k: 'sp', n: '평면 사각형' }, { k: 'tet', n: '정방 늘어난 팔면체' }];
 
@@ -17,7 +20,8 @@
     if (geo === 'oh') return [-4, -4, -4, 6, 6].map(function (v) { return v * Dq; });
     if (geo === 'td') { var Dt = 4 / 9 * D; return [0.4, 0.4, 0.4, -0.6, -0.6].map(function (v) { return v * Dt; }); }
     var r5 = geo === 'sp' ? 0 : Math.pow(rho, -5), r3 = geo === 'sp' ? 0 : Math.pow(rho, -3);
-    for (i = 0; i < 5; i++) e.push(Dq * (A4E[i] + r5 * A4A[i] + G2 * A2E[i] * (1 - r3)));
+    var k = geo === 'sp' ? KSP : 1;
+    for (i = 0; i < 5; i++) e.push(k * Dq * (A4E[i] + r5 * A4A[i] + G2 * A2E[i] * (1 - r3)));
     return e;
   }
   function fill(eps, n, P, forceHigh) {   // 0/1/2 점유 전부를 훑어 Σnε + (쌍 수)P 가 최소인 배치(같으면 홀전자 많은 쪽)
@@ -47,7 +51,8 @@
   Sims.register('mj-d-splitting', {
     title: 'd 오비탈 갈라짐 탐색기 — 기하, 전자 배치, 자기 모멘트, 색',
     caption: '기하와 d 전자 수, Δ(같은 금속·리간드로 만든 팔면체의 Δo), 짝지음 에너지 P를 바꾸거나 금속 이온·리간드를 골라(Δo ≈ f × g) 보자. 위는 돌려 볼 수 있는 착물과 고른 d 오비탈(파랑 +, 호박색 −), 아래는 준위 도표와 전자 배치이다. ' +
-      '전자는 Σ(전자 수 × 오비탈 에너지) + (쌍 수) × P 가 가장 작은 배치로 채우므로 팔면체에서는 Δo > P이면 저스핀이 된다. 사면체(Δt = 4/9 Δo)는 실제로 Δt < P 이므로 언제나 고스핀으로 두었다. 평면 사각형·정방 늘어남은 점전하 모형의 값(평면 사각형 +12.28, +2.28, −4.28, −5.14 Dq)이며, 실제 평면 사각형 착물(예: [Ni(CN)₄]²⁻)은 결합이 짧고 π 결합도 있어 갈라짐이 이보다 크다. ' +
+      '전자는 Σ(전자 수 × 오비탈 에너지) + (쌍 수) × P 가 가장 작은 배치로 채우므로 팔면체에서는 Δo > P이면 저스핀이 된다. 사면체(Δt = 4/9 Δo)는 실제로 Δt < P 이므로 언제나 고스핀으로 두었다. 정방 늘어남은 점전하 모형의 값이다. 평면 사각형은 점전하 모형의 무늬(+12.28, +2.28, −4.28, −5.14 Dq′)를 쓰되, 실제 평면 사각형 착물은 결합이 짧아 같은 금속·리간드의 팔면체보다 갈라짐이 크므로 Dq′ = 1.7 Dq로 어림했다. 평면 사각형의 스핀은 맨 위 d(x²−y²)와 그 아래 d(xy)의 간격 Δ₁과 P의 비교로 정해진다(Δ₁ > P이면 d⁸은 반자성, 예: [Ni(CN)₄]²⁻). ' +
+      '원고 표에 P가 없는 이온은 어림값(Ni²⁺ 20 000, 4d·5d 이온은 오비탈이 퍼져 작으므로 15 000 cm⁻¹)을 넣는다. ' +
       '흡수 파장은 스핀을 바꾸지 않는 가장 낮은 한 전자 들뜸 에너지로 어림했고(전자가 여럿이면 실제 띠는 여러 개이며 위치도 다르다), 보이는 색은 그 흡수색의 보색으로 어림한 것이다.',
     init: function (api) {
       var st = { geo: 'oh', n: 6, D: 10400, P: 17600, rho: 1.3, orb: 3 };
@@ -73,7 +78,7 @@
         opts.forEach(function (o, i) { var e = api.el('option', null, o); e.value = i; s.appendChild(e); });
         l.appendChild(s); gS.appendChild(l); return s;
       }
-      var selM = sel('mj-d-splitting-metal', '금속 이온', METALS.map(function (m) { return m.n + ' (d' + '⁰¹²³⁴⁵⁶⁷⁸⁹'.charAt(m.d) + ', g ' + (m.g / 1000) + ')'; }));
+      var selM = sel('mj-d-splitting-metal', '금속 이온', METALS.map(function (m) { return m.n + ' (d' + '⁰¹²³⁴⁵⁶⁷⁸⁹'.charAt(m.d) + ', g ' + (m.g / 1000) + (m.est ? ', P 어림' : '') + ')'; }));
       var selL = sel('mj-d-splitting-lig', '리간드', LIGS.map(function (l) { return l.n + ' (f ' + l.f + ')'; }));
       function fromFG() {
         var m = METALS[+selM.value], l = LIGS[+selL.value];
@@ -183,7 +188,7 @@
           });
           ctx.textAlign = 'left'; ctx.fillStyle = T.figInk; ctx.font = '12px ' + f;
           var lbl = q.m.map(function (i) { return OLAB[i]; }).join(', ');
-          var frac = q.E / Dunit, ftxt = (st.geo === 'sp' || st.geo === 'tet') ? (q.E >= 0 ? '+' : '−') + Math.abs(q.E / (st.D / 10)).toFixed(2) + 'Dq' : (q.E >= 0 ? '+' : '−') + Math.abs(frac).toFixed(1) + uname;
+          var frac = q.E / Dunit, ftxt = (st.geo === 'sp' || st.geo === 'tet') ? (q.E >= 0 ? '+' : '−') + Math.abs(q.E / (st.D / 10) / (st.geo === 'sp' ? KSP : 1)).toFixed(2) + (st.geo === 'sp' ? 'Dq′' : 'Dq') : (q.E >= 0 ? '+' : '−') + Math.abs(frac).toFixed(1) + uname;
           var ly = Math.max(y, lastLy + 28); lastLy = ly;
           var lx = Math.max(colX, cx + 1.5 * bw + gap + 10);
           if (Math.abs(ly - y) > 1) { ctx.strokeStyle = T.figLine; ctx.lineWidth = 0.8; ctx.beginPath(); ctx.moveTo(x0 + tot + 3, y); ctx.lineTo(lx - 3, ly - 6); ctx.stroke(); }
@@ -208,13 +213,19 @@
         }
         ctx.fillStyle = T.figMuted; ctx.font = '11px ' + f; ctx.textAlign = 'center'; ctx.fillText('보색 원(어림)', wx, wy + R + 32);
         // 읽기
+        function spTxt() {   // 평면 사각형: Δ₁ = E(x²−y²) − E(xy) 와 P 의 비교
+          if (st.geo !== 'sp') return '';
+          var d1 = s.e[3] - s.e[0], t = ' — Δ₁ = ' + fmt(d1) + ' cm⁻¹ ' + (d1 > st.P ? '> P' : '< P');
+          if (st.n === 8) t += c.un === 0 ? ', 반자성' : ', 상자성 — 실제로 이런 약한장 d⁸ 은 평면 사각형보다 사면체(예: [NiCl₄]²⁻)나 팔면체가 안정';
+          return t;
+        }
         var c = s.c, cfD = s.cf / Dunit, cfP = c.pr - Math.max(0, st.n - 5);
         rC.set(s.e.map(function (E, i) { return { E: E, i: i }; }).sort(function (a, b) { return a.E - b.E; }).filter(function (q) { return c.occ[q.i]; })
           .map(function (q) { return OLAB[q.i] + (c.occ[q.i] === 2 ? '²' : '¹'); }).join(' ') + (st.n === 0 ? '비어 있음' : '') +
-          ((st.n >= 4 && st.n <= 7 && st.geo === 'oh') ? (c.un === (st.n <= 5 ? st.n : 10 - st.n) ? ' — 고스핀 (Δo < P)' : ' — 저스핀 (Δo > P)') : '') + (st.geo === 'td' && st.n > 2 && st.n < 8 ? ' — 고스핀' : ''));
+          ((st.n >= 4 && st.n <= 7 && st.geo === 'oh') ? (c.un === (st.n <= 5 ? st.n : 10 - st.n) ? ' — 고스핀 (Δo < P)' : ' — 저스핀 (Δo > P)') : '') + (st.geo === 'td' && st.n > 2 && st.n < 8 ? ' — 고스핀' : '') + spTxt());
         rU.set(c.un + '개 / ' + Math.sqrt(c.un * (c.un + 2)).toFixed(2) + ' μB');
-        var unitTxt = (st.geo === 'sp' || st.geo === 'tet') ? (s.cf - cfP * st.P) / (st.D / 10) : null;
-        rE.set((unitTxt !== null ? (unitTxt >= 0 ? '' : '−') + Math.abs(unitTxt).toFixed(2) + 'Dq' : ((s.cf - cfP * st.P) / Dunit).toFixed(1).replace('-', '−') + uname) +
+        var unitTxt = (st.geo === 'sp' || st.geo === 'tet') ? (s.cf - cfP * st.P) / (st.D / 10) / (st.geo === 'sp' ? KSP : 1) : null;
+        rE.set((unitTxt !== null ? (unitTxt >= 0 ? '' : '−') + Math.abs(unitTxt).toFixed(2) + (st.geo === 'sp' ? 'Dq′' : 'Dq') : ((s.cf - cfP * st.P) / Dunit).toFixed(1).replace('-', '−') + uname) +
           (cfP > 0 ? ' + ' + cfP + 'P' : '') + ' = ' + (s.cf < 0 ? '−' : '') + fmt(Math.abs(s.cf)) + ' cm⁻¹');
         if (st.n === 0 || st.n === 10) rA.set('색 없음 — d–d 전이 없음 (d' + (st.n ? '¹⁰' : '⁰') + ')');
         else if (!s.ex) rA.set('스핀 허용 d–d 전이 없음 → 스핀 금지로 매우 옅음' + (st.n === 5 ? ' (d⁵ 고스핀)' : ''));
