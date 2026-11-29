@@ -44,6 +44,7 @@
 
       var S = api.scene3d({ yaw: 0.55, pitch: 0.3, dist: 14, scale: 0.15, label: '진동하는 분자, 쌍극자 벡터, 분극률 타원체', aspect: function (w) { return w < 560 ? 0.9 : 0.52; }, draw: draw });
       function draw(g, T) {
+        if (!cache) cache = derivs();
         var m = mol(), d = disp(), s = Math.sin(st.t * 2 * Math.PI * 0.6), A = st.amp * 0.35;
         var P = add(m.p, d, A * s), R0 = ext(m) * 1.05, c = cache;
         // 분극률 타원체: 단위 구를 M = R0 (I + G Δα/ᾱ) 로 옮긴 모양(세 단면)
