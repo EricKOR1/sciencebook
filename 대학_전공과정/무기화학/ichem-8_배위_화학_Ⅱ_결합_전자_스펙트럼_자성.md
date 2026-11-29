@@ -126,15 +126,7 @@ flowchart LR
 
 ### 디딤돌 2. 에너지 단위 환산 — 착물 화학자는 $\mathrm{cm^{-1}}$로 말한다
 
-결정장 갈라짐과 흡수 띠의 위치는 보통 **파수** $\tilde{\nu}$($\mathrm{cm^{-1}}$)로 적는다. 에너지에 정비례하고 숫자가 다루기 쉬운 크기(수천~수만)이기 때문이다.
-
-| 환산 | 값 |
-|---|---|
-| 파장 → 파수 | $\tilde{\nu}\,(\mathrm{cm^{-1}}) = 10^7/\lambda\,(\mathrm{nm})$ |
-| $1\ \mathrm{cm^{-1}}$ → 몰 에너지 | $hcN_\mathrm{A} = 11.96\ \mathrm{J/mol}$ |
-| $1\ \mathrm{kJ/mol}$ → 파수 | $83.59\ \mathrm{cm^{-1}}$ |
-| $1\ \mathrm{eV}$ → 파수 | $8066\ \mathrm{cm^{-1}}$ |
-| 실온의 열에너지 $k_\mathrm{B}T$ (298 K) | 약 $207\ \mathrm{cm^{-1}}$ |
+결정장 갈라짐과 흡수 띠의 위치는 보통 **파수** $\tilde{\nu}$($\mathrm{cm^{-1}}$)로 적는다. 에너지에 정비례하고 숫자가 다루기 쉬운 크기(수천~수만)이기 때문이다. 물리화학 「분자 분광학」 디딤돌 1의 환산을 그대로 쓴다: $\tilde{\nu}\,(\mathrm{cm^{-1}}) = 10^7/\lambda\,(\mathrm{nm})$, $1\ \mathrm{cm^{-1}} = hcN_\mathrm{A} = 11.96\ \mathrm{J/mol}$, $1\ \mathrm{kJ/mol} = 83.59\ \mathrm{cm^{-1}}$, $1\ \mathrm{eV} = 8066\ \mathrm{cm^{-1}}$, 실온(298 K)의 $k_\mathrm{B}T \approx 207\ \mathrm{cm^{-1}}$.
 
 가시광선(400~700 nm)은 약 $25\,000\sim14\,300\ \mathrm{cm^{-1}}$이다. 3d 금속 착물의 $\Delta_\mathrm{o}$가 대개 $8000\sim30\,000\ \mathrm{cm^{-1}}$이므로 d–d 전이의 상당수가 가시광선에 걸리고, 그래서 전이 금속 착물은 색을 띤다. $\Delta_\mathrm{o}$는 $k_\mathrm{B}T$의 수십~백 배이므로 실온에서 열로 $e_g$에 올라가는 전자는 사실상 없다(스핀 교차를 일으키는 특별한 경우는 ⑨와 STEP 5에서 본다).
 
