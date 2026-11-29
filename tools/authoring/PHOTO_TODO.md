@@ -97,3 +97,17 @@
 - uearth-2 킬라우에아, uearth-4 토레스델파이네, uearth-5 백악기 경계, uearth-8 허리케인 아서: 원본이 작아 확대(조금 흐림).
 - m3-07 지진 피해: "2010년 아이티 지진"의 연도는 추정. 3-1 오른쪽 사진의 기둥은 석주처럼 보일 수 있음(원 캡션은 석순).
 - 같은 원본: 종유석·석순(Chemistry 2e 18.6)을 uearth-4-karst-sinkhole-cave 와 3-1-cave-stalactites 가 함께 씀. 펀디만(uearth-6)은 ph-uphy-a 가 받아만 둔 원본과 같은 사진일 수 있음(쓰이지 않았는지 확인).
+
+## 못 찾은 자리(계속 — 진화·지질 시대)
+
+| 단원 | 넣을 자리 | 검색어 또는 파일 |
+|---|---|---|
+| 4-2 | 회색가지나방(밝은형·검은형), 무당벌레 무늬 변이, 양배추 품종(인위 선택), 항생제 내성 디스크 확산 | `File:Lichte en zwarte versie berkenspanner.jpg` (CC BY-SA 3.0), "Biston betularia carbonaria", "Harmonia axyridis color forms", "Brassica oleracea cultivars", "disk diffusion antibiotic susceptibility" |
+| ubio-8 | 틱타알릭 화석, 성 선택(공작) | `File:Tiktaalik roseae (fish to amphibian transitional fossil) … 2 (49755646886).jpg` (James St. John, CC BY 2.0), "Tiktaalik roseae fossil", "peacock display" |
+| 4-1 | 고성 공룡 발자국 | `File:GoseongJin15.jpg` 등 GoseongJin 연작 (CC BY-SA 3.0 — 어느 장에 발자국이 잘 보이는지 확인 필요) |
+
+### 검수 때 확인할 것(추가)
+
+- 4-1-index-fossils: 매머드는 원 캡션이 "pygmy mammoth" 발굴 사진. 사진판 라이선스가 섞여 있음(CC BY 4.0·CC BY 2.0·CC BY-SA 4.0 — 출처 줄에 따로 나오는지).
+- 4-1-archaeopteryx: "독일 쥐라기 지층의 석회암"은 일반 사실로 적은 것(원본 캡션에 표본 이름 없음).
+- 삼엽충: 4-1-index-fossils 와 uearth-5-trilobite-fossils 가 같은 원본인지 확인.
