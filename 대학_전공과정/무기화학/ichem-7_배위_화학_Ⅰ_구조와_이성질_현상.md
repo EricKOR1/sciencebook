@@ -1039,7 +1039,7 @@ $$
 | a 부류(굳은 산) | 1·2족, $\mathrm{Al^{3+}}$, $\mathrm{Ln^{3+}}$, $\mathrm{Fe^{3+}}$, $\mathrm{Cr^{3+}}$, $\mathrm{Ti^{4+}}$ | $\mathrm{F^- > Cl^- > Br^- > I^-}$ | O ≫ S, N ≫ P |
 | b 부류(무른 산) | $\mathrm{Cu^+}$, $\mathrm{Ag^+}$, $\mathrm{Au^+}$, $\mathrm{Hg^{2+}}$, $\mathrm{Pt^{2+}}$, $\mathrm{Pd^{2+}}$ | $\mathrm{F^- < Cl^- < Br^- < I^-}$ | S ≫ O, P ≫ N |
 
-예를 들어 $\mathrm{Hg^{2+}}$의 할로젠화 착물 $\log K_1$은 대략 $\mathrm{Cl^-}$ 6.7, $\mathrm{Br^-}$ 8.9, $\mathrm{I^-}$ 12.9로 무거운 할로젠일수록 커지지만, $\mathrm{Fe^{3+}}$는 $\mathrm{F^-}$(약 5.2)가 $\mathrm{Cl^-}$(약 1.5)보다 훨씬 크다. 어빙–윌리엄스 계열의 2가 3d 이온들은 이 표의 중간(경계)에 놓인다.
+예를 들어 $\mathrm{Hg^{2+}}$의 할로젠화 착물 $\log K_1$은 대략 $\mathrm{Cl^-}$ 6.7, $\mathrm{Br^-}$ 9.0, $\mathrm{I^-}$ 12.9로 무거운 할로젠일수록 커지지만, $\mathrm{Fe^{3+}}$는 $\mathrm{F^-}$(약 5.2)가 $\mathrm{Cl^-}$(약 1.5)보다 훨씬 크다. 어빙–윌리엄스 계열의 2가 3d 이온들은 이 표의 중간(경계)에 놓인다.
 
 #### ✔ 바로 확인
 
