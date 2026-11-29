@@ -160,11 +160,14 @@
         var bw = narrow ? 28 : 36, gap = narrow ? 8 : 10, cx = narrow ? dw * 0.3 : dw * 0.42, prevG = null;
         var Dunit = st.geo === 'td' ? 4 / 9 * st.D : st.D, uname = st.geo === 'td' ? 'Δt' : 'Δo';
         groups.sort(function (a, b) { return b.E - a.E; });
-        var lastLy = -1e9;
+        var lastLy = -1e9, colX = 0;
         groups.forEach(function (q) {
           var tot = q.m.length * bw + (q.m.length - 1) * gap, x0 = cx - tot / 2, y = Y(q.E);
           if (prevG && Math.abs(prevG.y - y) < 24) x0 = prevG.x1 + 14;
-          prevG = { y: y, x1: x0 + tot };
+          prevG = { y: y, x1: x0 + tot }; q.x0 = x0; q.tot = tot; colX = Math.max(colX, x0 + tot + 12);
+        });
+        groups.forEach(function (q) {
+          var tot = q.tot, x0 = q.x0, y = Y(q.E);
           q.m.forEach(function (i, k) {
             var x = x0 + k * (bw + gap);
             ctx.strokeStyle = i === st.orb ? T.figAccent : T.figInk; ctx.lineWidth = i === st.orb ? 4 : 2.6;
@@ -182,7 +185,7 @@
           var lbl = q.m.map(function (i) { return OLAB[i]; }).join(', ');
           var frac = q.E / Dunit, ftxt = (st.geo === 'sp' || st.geo === 'tet') ? (q.E >= 0 ? '+' : '−') + Math.abs(q.E / (st.D / 10)).toFixed(2) + 'Dq' : (q.E >= 0 ? '+' : '−') + Math.abs(frac).toFixed(1) + uname;
           var ly = Math.max(y, lastLy + 28); lastLy = ly;
-          var lx = Math.max(x0 + tot + 10, cx + 1.5 * bw + gap + 10);
+          var lx = Math.max(colX, cx + 1.5 * bw + gap + 10);
           if (Math.abs(ly - y) > 1) { ctx.strokeStyle = T.figLine; ctx.lineWidth = 0.8; ctx.beginPath(); ctx.moveTo(x0 + tot + 3, y); ctx.lineTo(lx - 3, ly - 6); ctx.stroke(); }
           ctx.fillText(lbl, lx, ly - 2);
           ctx.fillStyle = T.figMuted; ctx.font = '11px ' + f; ctx.fillText(ftxt + ' (' + (q.E >= 0 ? '+' : '−') + fmt(Math.abs(q.E)) + ')', lx, ly + 12);
