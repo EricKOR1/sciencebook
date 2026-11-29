@@ -111,3 +111,17 @@
 - 4-1-index-fossils: 매머드는 원 캡션이 "pygmy mammoth" 발굴 사진. 사진판 라이선스가 섞여 있음(CC BY 4.0·CC BY 2.0·CC BY-SA 4.0 — 출처 줄에 따로 나오는지).
 - 4-1-archaeopteryx: "독일 쥐라기 지층의 석회암"은 일반 사실로 적은 것(원본 캡션에 표본 이름 없음).
 - 삼엽충: 4-1-index-fossils 와 uearth-5-trilobite-fossils 가 같은 원본인지 확인.
+
+## 못 찾은 자리(계속 — uearth-1, uearth-3)
+
+| 단원 | 넣을 자리 | 검색어 또는 파일 |
+|---|---|---|
+| uearth-1 | 운모·방해석·황철석, 화성암 조직판(반상·흑요석·다공질 현무암), 사층리·연흔 노두 | "GeoDIL quartz OR pyrite", "calcite cleavage rhombohedron", "GeoDIL muscovite OR obsidian OR porphyry OR schist OR slate", "cross-bedding sandstone outcrop" |
+| uearth-3 | 성층 화산(순상 화산과 비교), 역단층 노두, 주상 절리, 파호이호이·아아 용암 | `File:Mount Mageik, stratovolcano cone and lava flow, August 24, 1960 (GLACIERS 7089).jpg`(589px), "stratovolcano USGS", `Minor thrust fault in limestone-shale (… Kentucky, USA) 2~4.jpg`, `Champlain Thrust Fault … 4.jpg`, "columnar jointing", "pahoehoe aa lava" |
+
+### 검수 때 확인할 것(추가)
+
+- uearth-3-san-andreas-fault: OpenStax 출처가 "credit: John Wiley"(사람 이름뿐). 위키미디어 원본 `File:Aerial-SanAndreas-CarrizoPlain.jpg`(John Wiley, CC BY 3.0)로 확인했다고 함 — 출처 줄 표기 확인. uearth-2 담당은 같은 사진을 피했다고 했으니 중복은 아님.
+- uearth-3-kilauea-shield: 김이 오르는 곳을 꼭대기 화구로 본 이름표. uearth-2-kilauea-lava-lake 와 원본이 다른지 확인.
+- uearth-3-normal-fault-outcrop: 캡션의 "경사 약 60°"는 사진에서 잰 어림값.
+- uearth-1-crystal-forms: 모스 굳기(석영 7, 인회석 5, 형석 4).
