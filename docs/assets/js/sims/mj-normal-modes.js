@@ -42,7 +42,7 @@
         return { mu: mu, mu0: mu0, da: da, a0: a0, tr: tr, nmu: Math.hypot(mu[0], mu[1], mu[2]), nda: Math.sqrt(da.reduce(function (s, x) { return s + x * x; }, 0)) };
       }
 
-      var S = api.scene3d({ yaw: 0.55, pitch: 0.3, dist: 14, scale: 0.15, label: '진동하는 분자, 쌍극자 벡터, 분극률 타원체', aspect: function (w) { return w < 560 ? 0.9 : 0.52; }, draw: draw });
+      var S = api.scene3d({ yaw: 0.55, pitch: 0.3, dist: 14, scale: 0.13, label: '진동하는 분자, 쌍극자 벡터, 분극률 타원체', aspect: function (w) { return w < 560 ? 0.9 : 0.52; }, draw: draw });
       function draw(g, T) {
         if (!cache) cache = derivs();
         var m = mol(), d = disp(), s = Math.sin(st.t * 2 * Math.PI * 0.6), A = st.amp * 0.35;
@@ -130,7 +130,7 @@
         ctx.fillStyle = T.figAccent; ctx.textAlign = 'right'; ctx.textBaseline = 'top';
         ctx.fillText(both ? '같은 진동이 두 쪽에 모두: ' + both + '개' : '겹치는 진동 없음 (상호 배제)', x1, top - 6);
       }
-      function setMol(k) { st.key = k; st.mi = 0; st.phi = 0; st.k = Math.min(1.3, 2.3 / ext(mol())); fillModes(); cache = derivs(); sP.set(0); info(); S.redraw(); }
+      function setMol(k) { st.key = k; st.mi = 0; st.phi = 0; st.k = Math.min(1.0, 1.9 / ext(mol())); fillModes(); cache = derivs(); sP.set(0); info(); S.redraw(); }
       selM.addEventListener('change', function () { setMol(selM.value); });
       selV.addEventListener('change', function () { st.mi = +selV.value; st.phi = 0; cache = derivs(); sP.set(0); info(); S.redraw(); });
       api.onResize(function () { spec(); S.redraw(); });

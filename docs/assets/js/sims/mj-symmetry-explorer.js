@@ -49,7 +49,7 @@
       function ext(m) { var e = 0; m.p.forEach(function (p) { e = Math.max(e, Math.hypot(p[0], p[1], p[2])); }); return e + 0.35; }
 
       var S = api.scene3d({
-        yaw: 0.5, pitch: 0.32, dist: 14, scale: 0.15, label: '분자와 대칭 요소의 3차원 모형',
+        yaw: 0.5, pitch: 0.32, dist: 14, scale: 0.13, label: '분자와 대칭 요소의 3차원 모형',
         aspect: function (w) { return w < 560 ? 0.95 : 0.6; },
         draw: draw,
       });
@@ -104,6 +104,7 @@
       function startNext() {
         if (!st.queue.length) { S.redraw(); return; }
         var op = st.queue.shift();
+        if (!st.cur) st.cur = mol().p.map(function (p) { return p.slice(); });
         st.hi = elemOf(op);
         if (api.reduced) { finish(op, st.cur); startNext(); return; }
         st.anim = { op: op, t: 0, dur: op.kind === 'S' ? 2.0 : (op.kind === 'E' ? 0.4 : 1.3), from: st.cur.map(function (p) { return p.slice(); }) };
@@ -171,7 +172,7 @@
       selO.addEventListener('change', function () { st.hi = elemOf(mol().ops[+selO.value]); S.redraw(); });
 
       var rPG = api.readout('점군 '), rOp = api.readout('마지막 조작 '), rMap = api.readout('번호표 '), rProd = api.readout('곱 ');
-      var box = api.el('div'); box.style.cssText = 'display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0.8rem;margin-top:0.6rem;font-size:0.9rem;color:var(--ink)';
+      var box = api.el('div'); box.style.cssText = 'display:grid;grid-template-columns:minmax(0,1fr);gap:0.8rem;margin-top:0.6rem;font-size:0.9rem;color:var(--ink)';
       var flowEl = api.el('div'), ctEl = api.el('div'); ctEl.style.overflowX = 'auto';
       box.appendChild(flowEl); box.appendChild(ctEl); api.stage.appendChild(box);
 
@@ -213,7 +214,7 @@
       }
       function setMol(i) {
         st.mi = i; st.cur = null; st.anim = null; st.queue = []; st.last = null; st.prod = null;
-        var e = ext(mol()); st.k = Math.min(1.3, 2.4 / e); fillOps(); info(); S.redraw();
+        var e = ext(mol()); st.k = Math.min(1.0, 1.9 / e); fillOps(); info(); S.redraw();
       }
       selM.addEventListener('change', function () { setMol(+selM.value); });
       api.onResize(function () { S.redraw(); });
