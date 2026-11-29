@@ -91,11 +91,11 @@ Sims.register('mj-donor-acceptor-2level', {
       ctx.fillStyle = T.figInk; ctx.font = '12px ' + T.fontBody; ctx.fillText(s.q.toFixed(3) + ' e  (막대 끝 = 전자 1개)', bx, py + 172);
       ctx.font = '12px ' + T.fontBody;
       var msg = !(s.D > 0) ? 'Δ ≤ 0: LUMO가 HOMO보다 낮다 — 전자 이동(산화·환원) 영역, 섭동식 쓸 수 없음'
-        : (bad ? '경고: |β|/Δ = ' + (Math.abs(s.b) / s.D).toFixed(2) + ' — 근사가 안정화를 ' + Math.abs(err * 100).toFixed(0) + ' % 과대 평가' : '|β|/Δ = ' + (Math.abs(s.b) / s.D).toFixed(2) + ' — 근사가 잘 맞음 (오차 ' + (isNaN(err) ? '–' : (err * 100).toFixed(1)) + ' %)');
+        : (bad ? '경고: |β|/Δ = ' + (Math.abs(s.b) / s.D).toFixed(2) + ' — 근사가 안정화를 ' + Math.abs(err * 100).toFixed(0) + ' % 과대 평가' : '|β|/Δ = ' + (Math.abs(s.b) / s.D).toFixed(2) + ' — 근사가 잘 맞음 (안정화를 ' + (isNaN(err) ? '–' : Math.abs(err * 100).toFixed(1)) + ' % ' + (err < 0 ? '과대' : '과소') + ' 평가)');
       ctx.fillStyle = bad ? T.figRed : T.figGreen;
       wrap(msg, bx, py + 200, bw, 16);
       rD.set(fmt(s.D, 2) + ' eV'); rEx.set(fmt(s.ex, 3) + ' eV'); rAp.set(isNaN(s.ap) ? '–' : fmt(s.ap, 3) + ' eV');
-      rEr.set(isNaN(err) ? '–' : (err > 0 ? '+' : '−') + Math.abs(err * 100).toFixed(1) + ' %'); rQ.set(s.q.toFixed(3) + ' e');
+      rEr.set(isNaN(err) ? '–' : Math.abs(err * 100).toFixed(1) + ' % ' + (err < 0 ? '과대' : '과소')); rQ.set(s.q.toFixed(3) + ' e');
     }
     function wrap(t, x, y0, mw, lh) {
       var words = t.split(' '), line = '', yy = y0;
