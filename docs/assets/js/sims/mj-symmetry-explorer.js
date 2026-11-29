@@ -18,6 +18,9 @@
   };
   var PGN = { C1: 'C₁', C2: 'C₂', C2h: 'C₂h', C2v: 'C₂v', C3v: 'C₃v', D3: 'D₃', D3h: 'D₃h', D3d: 'D₃d', D2d: 'D₂d', D4h: 'D₄h', Td: 'Td', Oh: 'Oh' };
   var PGH = { C1: 'C<sub>1</sub>', C2: 'C<sub>2</sub>', C2h: 'C<sub>2h</sub>', C2v: 'C<sub>2v</sub>', C3v: 'C<sub>3v</sub>', D3: 'D<sub>3</sub>', D3h: 'D<sub>3h</sub>', D3d: 'D<sub>3d</sub>', D2d: 'D<sub>2d</sub>', D4h: 'D<sub>4h</sub>', Td: 'T<sub>d</sub>', Oh: 'O<sub>h</sub>' };
+  // (검토 추가) 원고와 같은 거울면 이름: H₂O 는 분자 평면 xz, NH₃ 는 면 1·2·3 = H1·H2·H3(예제 4 의 a·b·c)을 품은 σv·σv′·σv″
+  var PLN = { H2O: ['σv(xz)', 'σv′(yz)'], NH3: ['σv', 'σv′', 'σv″'] };
+  function plName(m, k) { var pl = m.planes[k]; return (PLN[m.key] && PLN[m.key][k]) || ('σ' + (pl.k === 's' ? '' : pl.k)); }
   var SUBD = '₀₁₂₃₄₅₆₇₈₉';
   function sub(n) { return String(n).split('').map(function (c) { return SUBD[+c]; }).join(''); }
   var RAD = { H: 0.24, C: 0.32, N: 0.32, O: 0.32, F: 0.31, Cl: 0.38, Br: 0.4, B: 0.32, S: 0.38, P: 0.38, Xe: 0.42, Co: 0.42 };
@@ -41,7 +44,7 @@
   Sims.register('mj-symmetry-explorer', {
     title: '3D 대칭 요소 탐색기 — 조작을 실행해 번호표를 따라가고 점군을 판정하기',
     caption: '분자를 고르고 조작을 골라 "조작 실행"을 누르면 원자가 그 조작대로 움직인 뒤 자기 자신과 겹친다. 같은 원소의 원자에 붙인 번호표만 자리가 바뀐다. 회전 반사 Sₙ은 회전 → 반사 두 단계로 보인다. ' +
-      '곱셈에서는 B를 먼저, A를 나중에 해서 결과가 어느 한 조작과 같은지 확인한다(AB의 뜻). 아래에는 흐름도의 질문과 답, 그 점군의 지표표가 나온다. 분자 좌표는 실제 결합 길이·각을 따른 근삿값이고, [Co(en)₃]³⁺는 H를 생략했다.',
+      '곱셈에서는 B를 먼저, A를 나중에 해서 결과가 어느 한 조작과 같은지 확인한다(AB의 뜻). 아래에는 흐름도의 질문과 답, 그 점군의 지표표가 나온다. NH₃의 σv·σv′·σv″은 H1·H2·H3(예제 4의 a·b·c)을 품은 면이다. 분자 좌표는 실제 결합 길이·각을 따른 근삿값이고, [Co(en)₃]³⁺(Δ)는 H를 생략했다.',
     init: function (api) {
       var st = { mi: 0, cur: null, queue: [], anim: null, show: { ax: true, pl: true, im: true }, hi: null, last: null, prod: null };
       function W(p) { var k = st.k || 1; return [p[0] * k, p[2] * k, -p[1] * k]; }
@@ -75,7 +78,7 @@
           }
           var cs = [[-1, -1], [1, -1], [1, 1], [-1, 1]].map(function (c) { return W([u[0] * c[0] * L + w[0] * c[1] * L, u[1] * c[0] * L + w[1] * c[1] * L, u[2] * c[0] * L + w[2] * c[1] * L]); });
           g.path(cs, col[1], { closed: true, width: on ? 2.4 : 1, alpha: 0.9 });
-          g.text(cs[2], 'σ' + (pl.k === 's' ? '' : pl.k), { color: col[1], size: 12, bold: true });
+          g.text(cs[2], plName(m, k), { color: col[1], size: 12, bold: true });
         });
         if (st.show.ax) m.axes.forEach(function (a, k) {
           var v = a.v, on = hiEl && hiEl.t === 'ax' && hiEl.i === k, R = L * (a.prin ? 1.18 : 1.05);
@@ -131,7 +134,7 @@
       }
       function dot(a, b) { return a[0] * b[0] + a[1] * b[1] + a[2] * b[2]; }
       function opLabel(op, k) {
-        var m = mol(), e = elemOf(op), nm = op.kind === 'sigma' ? 'σ' + (m.planes[op.el].k === 's' ? '' : m.planes[op.el].k) : op.name;
+        var m = mol(), e = elemOf(op), nm = op.kind === 'sigma' ? plName(m, op.el) : op.name;
         if (!e) return nm;
         if (e.t === 'ax') return nm + ' — 축 ' + (e.i + 1) + (m.axes.length > 1 ? '' : '');
         if (e.t === 'sx') return nm + ' — Sₙ 축 ' + (e.i + 1);
@@ -174,6 +177,11 @@
       var rPG = api.readout('점군 '), rOp = api.readout('마지막 조작 '), rMap = api.readout('번호표 '), rProd = api.readout('곱 ');
       var box = api.el('div'); box.style.cssText = 'display:grid;grid-template-columns:minmax(0,1fr);gap:0.8rem;margin-top:0.6rem;font-size:0.9rem;color:var(--ink)';
       var flowEl = api.el('div'), ctEl = api.el('div'); ctEl.style.overflowX = 'auto';
+      var legEl = api.el('p'); legEl.style.margin = '0';
+      function sw(c, t) { return '<span style="display:inline-block;width:0.9em;height:0.9em;vertical-align:-0.1em;margin:0 0.25em 0 0.7em;border:1.5px solid var(--fig-' + c + ');background:var(--fig-soft-' + c + ')"></span>' + t; }
+      legEl.innerHTML = '<b>거울면 색</b>' + sw('blue', 'σ<sub>h</sub> (주축에 수직)') + sw('amber', 'σ<sub>v</sub> (주축을 품음)') + sw('violet', 'σ<sub>d</sub> (수직 C₂ 사이를 이등분)') +
+        '<span style="margin-left:0.7em">검은 막대: 회전축 C<sub>n</sub>, 청록 점선: S<sub>n</sub> 축, 빨간 점: 반전 중심 i</span>';
+      box.appendChild(legEl);
       box.appendChild(flowEl); box.appendChild(ctEl); api.stage.appendChild(box);
 
       function fillOps() {
