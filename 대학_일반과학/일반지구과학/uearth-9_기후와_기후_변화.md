@@ -352,6 +352,10 @@ $\mathrm{CO_2}$ 2배의 강제력 $3.7\ \mathrm{W/m^2}$, 플랑크 되먹임 $3.
 
 <!-- fig:uearth-9-ice-core -->
 
+빙하기에 대륙 빙상이 덮었던 범위를 지도에 나타내면 아래와 같다.
+
+<!-- photo:uearth-9-last-glacial-ice-sheets -->
+
 #### ✔ 바로 확인
 
 1. (O/X) 빙하 코어에서 $\delta^{18}\mathrm{O}$가 낮은 층은 따뜻했던 시기이다.

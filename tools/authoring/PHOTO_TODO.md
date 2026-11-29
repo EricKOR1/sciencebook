@@ -59,3 +59,16 @@
 - 광학·전자 현미경 비교(살모넬라): `cell-1-light-vs-sem`, `ubio-2-light-vs-sem`
 - 독수리 성운의 기둥, 개미 성운: `2-2-*`, `uearth-11-*`
 - 제철소의 쇳물(Chemistry 2e 19.1): `4-3-molten-iron-pour`, `rxn-2-molten-iron`
+
+## 못 찾은 자리(계속 — 생태·지구과학)
+
+| 단원 | 넣을 자리 | 검색어 또는 파일 |
+|---|---|---|
+| 5-1 | 지의류의 반작용(바위 위 지의류) | `File:Rock covered with multicolored patches of lichen.jpg` (CC BY-SA 4.0) |
+| 5-2 | 생태 통로, 외래종, 산불 뒤의 숲 | `File:Peter Lougheed Wildlife Overpass 01.jpg` (CC BY 4.0), "American bullfrog Lithobates catesbeianus", "forest regeneration after wildfire" |
+| 3-5 | 원형질 분리, 효소 입체 구조 | `File:Plasmolysis.gif` (CC0) 또는 `File:Plasmolysis of red onion (Allium cepa) cells.jpg` (CC BY 4.0), `File:Hexokinase induced fit.svg` (CC BY 4.0) |
+| earth-1 | 황사, 엘니뇨 수온 편차, 온대 저기압·전선 구름띠, 태풍의 눈, 우박, 용승 | "Asian dust storm satellite", "El Nino sea surface temperature anomaly map", "extratropical cyclone satellite image", "typhoon eye satellite", "hailstones", "coastal upwelling chlorophyll satellite" |
+| earth-2 | 부정합·퇴적 구조·습곡·단층 노두, 변성암·화성암 표본, 한반도 지질 명소 | "angular unconformity outcrop", "Siccar Point", "ripple marks rock", "mud cracks fossil", "cross bedding sandstone", "fold outcrop anticline", "normal fault outcrop", "gneiss foliation", "Jusangjeolli columnar joint Jeju", "Seongsan Ilchulbong tuff cone", "Chaeseokgang", "Hantangang basalt", "Gosu cave Danyang" |
+| esys-1 | 호상 철광층, 순상·성층 화산, 화산 분출물, 암석 박편, 열수 분출공 | "banded iron formation", "Mauna Loa shield volcano", "stratovolcano Mount Fuji", "volcanic bomb", "pumice", "porphyritic texture thin section", "black smoker hydrothermal vent" |
+| esys-2 | 너울·풍랑, 이안류, 쓰나미, 조석 간만의 차, 갯벌, 곶과 만 | "ocean swell", "rip current aerial", "2011 Tohoku tsunami wave", "Bay of Fundy high low tide", "Korea west coast tidal flat low tide", "Suncheon Bay tidal flat", "headland erosion sea stack" |
+| esys-3 | 안개·구름의 종류, 눈 결정·우박, 산을 넘는 구름, 토네이도(받아 둔 원본: ph-earth-b/raw-tornado.png) | "radiation fog valley", "advection fog sea", "stratus cloud layer", "cirrus", "nimbostratus", "snowflake micrograph", "hailstone cross section", "orographic cloud" |
