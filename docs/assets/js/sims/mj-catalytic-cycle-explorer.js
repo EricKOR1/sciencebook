@@ -90,7 +90,9 @@ Sims.register('mj-catalytic-cycle-explorer', {
     if (!b) { a.ligs.forEach(function (l) { drawLig(g, T, l, ligDir(l), 1, 1); }); return; }
     match(a, b).forEach(function (pr) {
       var la = pr[0], lb = pr[1];
-      if (la && lb) { var d = nrm(add(ligDir(la), ligDir(lb), 0).map(function (x, k) { return ligDir(la)[k] * (1 - e) + ligDir(lb)[k] * e; })); drawLig(g, T, lb, d, 1, 1); }
+      if (la && lb && b.nogeom) { drawLig(g, T, la, ligDir(la), 1, 1 - e); }
+      else if (la && lb && a.nogeom) { drawLig(g, T, lb, ligDir(lb), 1, e); }
+      else if (la && lb) { var d = nrm(add(ligDir(la), ligDir(lb), 0).map(function (x, k) { return ligDir(la)[k] * (1 - e) + ligDir(lb)[k] * e; })); drawLig(g, T, lb, d, 1, 1); }
       else if (la) { if (!(a.nogeom)) drawLig(g, T, la, ligDir(la), 1 + 1.6 * e, 1 - e); }
       else if (lb) { if (!(b.nogeom)) drawLig(g, T, lb, ligDir(lb), 2.6 - 1.6 * e, e); }
     });
@@ -180,8 +182,13 @@ Sims.register('mj-catalytic-cycle-explorer', {
         ctx.stroke();
         for (var k2 = 0; k2 < m; k2++) {
           var xx = L0 + dx * (k2 + 0.75), top2 = base(k2) - (B0 - T0) * (steps[k2].rds ? 0.5 : 0.22);
-          ctx.fillStyle = steps[k2].rds ? T.figAccent : T.figMuted; ctx.font = (steps[k2].rds ? '600 ' : '') + '11px ' + T.fontBody;
-          ctx.fillText(steps[k2].name, xx, Math.max(14, top2 - 8));
+          ctx.fillStyle = steps[k2].rds ? T.figAccent : T.figMuted; ctx.font = (steps[k2].rds ? '600 ' : '') + (w < 560 ? '10px ' : '11px ') + T.fontBody;
+          // 좁은 화면: 단계 이름을 장벽 폭(dx)에 맞게 여러 줄로 나눠 이웃 이름과 붙지 않게 한다
+          var lines = [], cur = '';
+          steps[k2].name.split(' ').forEach(function (wd) { var t = cur ? cur + ' ' + wd : wd; if (cur && ctx.measureText(t).width > dx * 0.92) { lines.push(cur); cur = wd; } else cur = t; });
+          lines.push(cur);
+          var lh = w < 560 ? 12 : 13, yl = Math.max(12 + lh * (lines.length - 1), top2 - 8);
+          lines.forEach(function (ln, q) { ctx.fillText(ln, xx, yl - lh * (lines.length - 1 - q)); });
           var on = st.i === off + k2; if (on) { ctx.fillStyle = T.figAccent; ctx.beginPath(); ctx.arc(L0 + dx * (k2 + 0.3), base(k2), 5, 0, 2 * Math.PI); ctx.fill(); }
         }
         ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left';
