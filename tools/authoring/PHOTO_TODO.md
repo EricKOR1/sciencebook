@@ -72,3 +72,28 @@
 | esys-1 | 호상 철광층, 순상·성층 화산, 화산 분출물, 암석 박편, 열수 분출공 | "banded iron formation", "Mauna Loa shield volcano", "stratovolcano Mount Fuji", "volcanic bomb", "pumice", "porphyritic texture thin section", "black smoker hydrothermal vent" |
 | esys-2 | 너울·풍랑, 이안류, 쓰나미, 조석 간만의 차, 갯벌, 곶과 만 | "ocean swell", "rip current aerial", "2011 Tohoku tsunami wave", "Bay of Fundy high low tide", "Korea west coast tidal flat low tide", "Suncheon Bay tidal flat", "headland erosion sea stack" |
 | esys-3 | 안개·구름의 종류, 눈 결정·우박, 산을 넘는 구름, 토네이도(받아 둔 원본: ph-earth-b/raw-tornado.png) | "radiation fog valley", "advection fog sea", "stratus cloud layer", "cirrus", "nimbostratus", "snowflake micrograph", "hailstone cross section", "orographic cloud" |
+
+## 못 찾은 자리(계속 — 일반지구과학·통합과학 지구 단원)
+
+| 단원 | 넣을 자리 | 검색어 또는 파일 |
+|---|---|---|
+| uearth-2 | 해령·열곡, 해구·호상 열도, 동아프리카 열곡대, 히말라야, 변환 단층, 하와이–엠퍼러 해산열, 지진 기록, 해저 자기 줄무늬, 빙하 후퇴 뒤 융기 | "Mid-Atlantic Ridge bathymetry", "Thingvellir rift Iceland", "Mariana Trench bathymetry", "Aleutian arc", "East African Rift aerial", "Red Sea Afar from space", "Himalaya from ISS", "fracture zone bathymetry", "Hawaiian Emperor seamount chain bathymetry", "seismogram P S wave", "magnetic anomaly stripes Reykjanes", "postglacial rebound raised beach" |
+| uearth-4 | 풍화, 토양 단면, 산사태, V자곡·폭포, 망상 하천, 곡류·우각호, 선상지, 삼각주, 단구, 감입 곡류, 탑 카르스트, U자곡·권곡·호른·피오르, 빙퇴석류, 찰흔, 사구, 삼릉석, 뢰스, 시스택, 사주·석호, 해안 단구 | "frost wedging", "exfoliation dome", "spheroidal weathering", "soil profile horizons", "landslide aerial", "V-shaped valley", "braided river", "meander oxbow lake aerial", "alluvial fan Death Valley", "Mississippi delta Landsat", "river terraces", "incised meander Goosenecks", "tower karst Guilin", "U-shaped valley Yosemite", "cirque", "Matterhorn horn", "fjord Norway", "moraine", "drumlin", "esker", "glacial erratic", "glacial striations", "barchan dunes", "ventifact", "yardang", "loess plateau", "sea stack sea arch", "spit lagoon aerial", "wave-cut platform" |
+| uearth-5 | 부정합, 관입·포획암, 지층 대비, 표준 화석(필석·방추충), 생흔 화석, 규화목, 지르콘, 호상 철광층, 에디아카라, 석탄기 숲, 범람 현무암, 충격 석영, 칙술루브, 한반도 지질 명소 | "angular unconformity Siccar Point", "Grand Canyon Great Unconformity", "xenolith", "dike cross-cutting", "graptolite fossil", "fusulinid", "dinosaur footprints trace fossil", "petrified wood", "zircon crystal SEM", "banded iron formation", "Ediacaran fossil Dickinsonia", "Carboniferous forest reconstruction", "Deccan Traps", "shocked quartz", "Chicxulub gravity anomaly", "Danyang karst", "Jeju columnar joints" |
+| uearth-6 | 해저 지형, 쓰나미, 쇄파·너울, 용승, 엘니뇨 수온, 조력 발전소, 관측 장비 | "multibeam bathymetry mid-ocean ridge", "2004 tsunami Thailand wave", "plunging breaker wave", "upwelling satellite chlorophyll California", "El Nino 1997 sea surface temperature anomaly", "Sihwa Lake tidal power station", "CTD rosette sampler", "Argo float deployment" |
+| uearth-7 | 구름 10종, 적운의 평평한 밑면, 안개, 우박·싸락눈, 푄, 페트병 구름 실험 | "cirrus clouds", "altocumulus", "nimbostratus", "stratocumulus", "cirrostratus halo", "cumulus humilis flat base", "radiation fog valley", "advection fog sea", "hailstone cross section layers", "graupel", "foehn wall cloud", "cloud in a bottle experiment" |
+| uearth-8 | 온대 저기압 위성 영상, 스콜선, 토네이도, 슈퍼셀, 용오름, 다운버스트, 태풍의 눈, 관측 기구, 해풍 전선 | "extratropical cyclone satellite comma cloud", "squall line radar", "tornado Oklahoma", "supercell thunderstorm mesocyclone", "waterspout", "microburst", "typhoon eye ISS", "radiosonde launch", "weather radar dome", "sea breeze front cumulus" |
+| uearth-9 | 빙하 코어, 나이테, 유공충, 석순 단면, 해빙 감소, 해수면 상승, 산호 백화, 영구 동토 | "ice core section annual layers", "tree ring cross section", "foraminifera SEM", "stalagmite cross section", "Arctic sea ice minimum 1979 2012", "coastal flooding king tide", "coral bleaching", "thawing permafrost" |
+| 3-1 | 카르스트 지형 전경·돌리네, 태풍 위성 사진 | "karst landscape doline", "typhoon satellite eye" |
+| 3-2 | 열곡대, 습곡 산맥, 해구, 화산재·분출, 화산 이류, 지열 발전소, 지진 피해, 백두산 천지 | "East African Rift", "Thingvellir rift Iceland", "Himalaya aerial", "Andes subduction volcano", "Japan Trench bathymetry", "Eyjafjallajökull ash plume 2010", "Pinatubo 1991 eruption", "Nevado del Ruiz lahar Armero", "geothermal power plant Iceland Nesjavellir", "Pohang earthquake 2017 damage", "Baekdu Heaven Lake" |
+| 5-3 | 사막화, 황사, 녹색 장벽, 산호 백화, 해빙 감소, 엘니뇨 수온, 마우나로아 관측소 | "Sahel desertification", "Asian dust storm satellite", "Great Green Wall", "coral bleaching", "Arctic sea ice minimum", "El Nino 1997 SST anomaly", "Mauna Loa Observatory" |
+| m3-07 | 지진 해일, 액상화, 산사태, 태풍의 눈, 도시 침수, 가뭄, 화산재, 면진 장치 | "2011 Tohoku tsunami aerial", "soil liquefaction", "landslide aerial", "typhoon eye satellite", "urban flooding", "drought reservoir", "volcanic ash fall", "seismic base isolation bearing" |
+
+### 검수 때 확인할 것(추가)
+
+- uearth-5 삼엽충: (a)(b) 표시를 지운 자리에 흐린 자국. 버제스 복원도의 오파비니아는 담당이 모양을 보고 판단한 것. 백악기 경계 사진은 장소 미상.
+- uearth-9 빙하기 지도: 범례(회색·검은색)의 뜻이 원 캡션에서 모호. 지운 글자 자리에 작은 번짐.
+- uearth-7 얼음 사진: 어는비가 아니라 서리 방지용 살수로 생긴 얼음이라고 캡션에 밝힘 — 서술 확인.
+- uearth-2 킬라우에아, uearth-4 토레스델파이네, uearth-5 백악기 경계, uearth-8 허리케인 아서: 원본이 작아 확대(조금 흐림).
+- m3-07 지진 피해: "2010년 아이티 지진"의 연도는 추정. 3-1 오른쪽 사진의 기둥은 석주처럼 보일 수 있음(원 캡션은 석순).
+- 같은 원본: 종유석·석순(Chemistry 2e 18.6)을 uearth-4-karst-sinkhole-cave 와 3-1-cave-stalactites 가 함께 씀. 펀디만(uearth-6)은 ph-uphy-a 가 받아만 둔 원본과 같은 사진일 수 있음(쓰이지 않았는지 확인).
