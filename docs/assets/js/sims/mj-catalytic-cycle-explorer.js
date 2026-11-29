@@ -65,7 +65,7 @@ Sims.register('mj-catalytic-cycle-explorer', {
     }
     var r = /^H$/.test(l.lab) ? 0.2 : 0.34;
     g.sphere(e, r, col, { alpha: al, outline: true });
-    g.text(add(e, d, 0.62), l.lab, { color: col, size: 13, bold: true });
+    g.text(add(e, d, 0.95), l.lab, { color: col, size: 13, bold: true });
   }
   // 상태 a → b 사이(p 0..1)를 그린다. 같은 글자·가까운 방향의 리간드는 옮겨 가고, 나머지는 나가고 들어온다.
   function match(a, b) {
@@ -104,7 +104,7 @@ Sims.register('mj-catalytic-cycle-explorer', {
       return c.steps[(i - off) % c.steps.length];
     }
     function nextIndex(i) { var c = DATA[st.c], off = c.pre ? 1 : 0, n = c.nodes.length; return i < off ? off : off + ((i - off + 1) % n); }
-    var S = api.scene3d({ aspect: function (w) { return w < 560 ? 1.0 : 0.56; }, yaw: -0.6, pitch: 0.4, dist: 14, scale: 0.085,
+    var S = api.scene3d({ aspect: function (w) { return w < 560 ? 1.0 : 0.56; }, yaw: -0.6, pitch: 0.4, dist: 14, scale: 0.12,
       label: '촉매 순환 중간체의 3차원 구조',
       draw: function (g, T) { var L = seq(); drawState(g, T, st.prev ? st.prev : L[st.i], st.prev ? L[st.i] : null, st.p); },
       overlay: function (ctx, T, S2) {
@@ -149,7 +149,7 @@ Sims.register('mj-catalytic-cycle-explorer', {
       var T = api.tokens(), ctx = cv.ctx, w = cv.w, h = cv.h, c = DATA[st.c], L = seq(), off = c.pre ? 1 : 0, n = c.nodes.length;
       ctx.clearRect(0, 0, w, h); ctx.textAlign = 'center';
       if (!st.energy) {
-        var cx = w / 2, cy = h / 2 + 4, R = Math.min(w * 0.33, h * 0.36);
+        var cx = w / 2, cy = h / 2 - 4, R = Math.min(w * 0.3, h * 0.33);
         ctx.strokeStyle = T.figLine; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(cx, cy, R, 0, 2 * Math.PI); ctx.stroke();
         for (var k = 0; k < n; k++) {
           var a = -Math.PI / 2 + 2 * Math.PI * k / n, x = cx + R * Math.cos(a), y = cy + R * Math.sin(a), on = st.i === off + k;
@@ -162,7 +162,7 @@ Sims.register('mj-catalytic-cycle-explorer', {
           ctx.beginPath(); ctx.arc(x, y, on ? 15 : 12, 0, 2 * Math.PI); ctx.fillStyle = on ? T.figAccent : T.figPanel; ctx.fill(); ctx.strokeStyle = on ? T.figAccent : T.figLine; ctx.stroke();
           ctx.fillStyle = on ? T.figPanel : T.figInk; ctx.font = '600 12px ' + T.fontBody; ctx.fillText(String(k + 1), x, y + 4);
         }
-        ctx.fillStyle = T.figInk; ctx.font = '12px ' + T.fontBody; ctx.fillText(c.net, cx, cy + 4);
+        ctx.fillStyle = T.figInk; ctx.font = '600 12px ' + T.fontBody; ctx.textAlign = 'left'; ctx.fillText('알짜 반응: ' + c.net, 8, h - (c.organic ? 24 : 8)); ctx.textAlign = 'center';
         if (c.pre) { ctx.fillStyle = st.i === 0 ? T.figAccent : T.figMuted; ctx.textAlign = 'left'; ctx.fillText('전촉매: ' + c.pre.f + (st.i === 0 ? ' (지금)' : ''), 8, 16); }
         if (c.organic) { ctx.fillStyle = T.figMuted; ctx.textAlign = 'left'; ctx.fillText('유기 순환: ' + c.organic.join(' / '), 8, h - 8); }
       } else {

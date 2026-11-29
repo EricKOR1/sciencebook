@@ -65,7 +65,7 @@ Sims.register('mj-om-elementary-steps', {
     }
     var r = /^H$/.test(l.lab) ? 0.2 : 0.34;
     g.sphere(e, r, col, { alpha: al, outline: true });
-    g.text(add(e, d, 0.62), l.lab, { color: col, size: 13, bold: true });
+    g.text(add(e, d, 0.95), l.lab, { color: col, size: 13, bold: true });
   }
   // 상태 a → b 사이(p 0..1)를 그린다. 같은 글자·가까운 방향의 리간드는 옮겨 가고, 나머지는 나가고 들어온다.
   function match(a, b) {
@@ -97,7 +97,7 @@ Sims.register('mj-om-elementary-steps', {
   }
 
     var st = { s: 'vaska', r: null, p: 1 };
-    var S = api.scene3d({ aspect: function (w) { return w < 560 ? 1.0 : 0.56; }, yaw: -0.6, pitch: 0.4, dist: 14, scale: 0.085, label: '기본 반응 전후의 착물 구조',
+    var S = api.scene3d({ aspect: function (w) { return w < 560 ? 1.0 : 0.56; }, yaw: -0.6, pitch: 0.4, dist: 14, scale: 0.12, label: '기본 반응 전후의 착물 구조',
       draw: function (g, T) {
         var a = D.steps[st.s].node, rr = st.r ? D.steps[st.s].r[st.r] : null, b = rr && rr.node ? rr.node : null;
         if (b && st.p < 1) drawState(g, T, a, b, st.p); else drawState(g, T, b || a, null, 1);
