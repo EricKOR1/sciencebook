@@ -172,7 +172,8 @@ Sims.register('mj-complex-isomers', {
         var a = P[e[1]], b = P[e[2]], m = mid(a, b), n = Math.hypot(m[0], m[1], m[2]) || 1, k = (n + 0.55) / n;
         var ctl = [m[0] * k, m[1] * k, m[2] * k], pts = [];
         var A = a, B = b;
-        if (arrowsAxis) { if (dot(a, arrowsAxis) < dot(b, arrowsAxis)) { A = a; B = b; } else { A = b; B = a; } }
+        // 화살표는 가까운 꼭짓점(보는 쪽 C₃ 축 방향 성분이 큰 쪽) → 먼 꼭짓점
+        if (arrowsAxis) { if (dot(a, arrowsAxis) > dot(b, arrowsAxis)) { A = a; B = b; } else { A = b; B = a; } }
         for (var t = 0; t <= 16; t++) {
           var s = t / 16, u = 1 - s;
           pts.push(at([u * u * A[0] + 2 * u * s * ctl[0] + s * s * B[0], u * u * A[1] + 2 * u * s * ctl[1] + s * s * B[1], u * u * A[2] + 2 * u * s * ctl[2] + s * s * B[2]]));

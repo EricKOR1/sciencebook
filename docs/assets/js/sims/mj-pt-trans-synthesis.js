@@ -2,8 +2,8 @@
 Sims.register('mj-pt-trans-synthesis', {
   title: '트랜스 효과로 백금(Ⅱ) 이성질체 합성하기',
   caption: '출발 착물을 고른 뒤 넣을 리간드를 차례로 눌러 보자. 단계마다 위 그림(위에서 본 평면 사각형, 자리 1 위·2 오른쪽·3 아래·4 왼쪽)에 바뀌는 자리(빨간 고리)와 그 자리를 활성화한 맞은편 리간드를 잇는 축(주황)이 나타나고, 아래 3D 모형은 그 단계의 회합 메커니즘 삼각쌍뿔 중간체를 보여 준다(적도면에 들어오는 리간드·떠나는 리간드·트랜스 리간드, 축에 시스 리간드 둘). ' +
-    '바뀔 자리는 원고의 두 규칙으로 정한다: 맞은편 리간드의 트랜스 효과(CO·C₂H₄ > PR₃ > tu > NO₂⁻ > Cl⁻ > py ≈ NH₃)가 클수록, 그리고 떠나는 리간드가 잘 떠날수록(Cl⁻ > NO₂⁻ > N 주개) 먼저 바뀐다. 점수가 같은데 서로 다른 생성물이 되면 혼합물로 표시한다. 회합 치환은 입체 보존이므로 들어온 리간드는 떠난 리간드의 자리에 남는다. ' +
-    '‘퀴즈’를 누르면 목표 이성질체가 나오고, 순서를 골라 맞히면 된다. 점수는 경향을 나타내는 모형이며 실제 속도 상수가 아니다.',
+    '바뀔 자리는 원고의 두 규칙으로 정한다: 맞은편 리간드의 트랜스 효과(PR₃ > tu > NO₂⁻ > Cl⁻ > py ≈ NH₃)가 클수록, 그리고 떠나는 리간드가 잘 떠날수록(Cl⁻ > NO₂⁻ > tu > N 주개) 먼저 바뀐다. 자리마다 ‘점수 = 트랜스 효과 점수 + 2.5 × 이탈 능력 점수’를 매겨 가장 큰 자리를 바꾸는데, 이 점수와 가중치 2.5는 두 경험 규칙(특히 ‘Cl⁻이 N 주개보다 먼저 떠난다’)을 흉내 내도록 고른 단순 모형의 수이다. 점수가 같은데 서로 다른 생성물이 되면 혼합물로 표시한다. 회합 치환은 입체 보존이므로 들어온 리간드는 떠난 리간드의 자리에 남는다. ' +
+    '‘퀴즈’를 누르면 목표 이성질체가 나오고, 순서를 골라 맞히면 된다. 점수는 경향을 나타낼 뿐 실제 속도 상수가 아니며, 활성화되지 않은 자리(맞은편이 N 주개인 N 주개)가 바뀌는 단계는 실제로는 매우 느리다.',
   init: function (api) {
     var TE = { Cl: 4, NH3: 3, NO2: 6, py: 3, PR3: 9, tu: 7 };
     var LG = { Cl: 2.0, NH3: 0, NO2: 1.0, py: 0, PR3: -1.0, tu: 0.3 };
@@ -57,7 +57,7 @@ Sims.register('mj-pt-trans-synthesis', {
     }
 
     // ── 2D 캔버스: 이전 → 이후
-    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 0.95 : 0.36; }, label: '평면 사각 백금 착물의 위에서 본 그림과 치환되는 자리' });
+    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.08 : 0.36; }, label: '평면 사각 백금 착물의 위에서 본 그림과 치환되는 자리' });
     var ctx = cv.ctx;
     var rS = api.readout('지금: '), rW = api.readout('바뀐 자리의 근거: ');
     var g1 = api.group();
@@ -72,7 +72,7 @@ Sims.register('mj-pt-trans-synthesis', {
 
     function reset(s, keepQuiz) { st.start = s; st.states = [clone(START[s])]; st.seq = []; st.last = null; hist = []; if (!keepQuiz) st.quiz = null; st.msg = ''; refresh(); }
     function add(Y) {
-      if (st.seq.length >= 4) { st.msg = '네 단계까지만 넣을 수 있다.'; refresh(); return; }
+      if (st.seq.length >= 6) { st.msg = '여섯 단계까지만 넣을 수 있다.'; refresh(); return; }
       hist.push({ states: st.states, seq: st.seq.slice(), last: st.last });
       var out = [], last = [];
       st.states.forEach(function (c) { var p = step(c, Y); if (!p.length) out.push(c); p.forEach(function (x) { out.push(x.c); last.push(x); }); });

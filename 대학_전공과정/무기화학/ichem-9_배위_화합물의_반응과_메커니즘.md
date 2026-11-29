@@ -1423,7 +1423,7 @@ $\Delta^\ddagger S = R\left[\ln\dfrac{k_1h}{k_\mathrm{B}T_1} + \dfrac{\Delta^\dd
 
 (1) 네 리간드가 모두 다른 평면 사각 $\mathrm{[Mabcd]}$는 a의 트랜스에 b, c, d 중 무엇이 오는가로 3가지이다. Cl을 기준으로: Ⓐ Cl–Pt–py 축(NH₃–Pt–NO₂ 축), Ⓑ Cl–Pt–NH₃ 축(py–Pt–NO₂ 축), Ⓒ Cl–Pt–NO₂ 축(NH₃–Pt–py 축).
 (2) ㉠ 예제 8 (가)에서 cis-$\mathrm{[PtCl_2(NH_3)(NO_2)]^-}$($\mathrm{NH_3}$ 1, $\mathrm{NO_2}$ 2, Cl 3은 $\mathrm{NH_3}$의 트랜스, Cl 4는 $\mathrm{NO_2}$의 트랜스). py는 트랜스 효과가 가장 큰 $\mathrm{NO_2}$의 맞은편 Cl 4를 바꾼다 → py가 $\mathrm{NO_2}$의 트랜스, Cl이 $\mathrm{NH_3}$의 트랜스 = Ⓑ.
-㉡ 예제 8 (나)에서 trans-$\mathrm{[PtCl_2(NH_3)(NO_2)]^-}$($\mathrm{NO_2}$ 1, $\mathrm{NH_3}$ 3, Cl 2·4는 서로 트랜스). 두 Cl은 같은 자리이고 서로의 트랜스 효과로 활성화되어 있으므로 하나가 py로 바뀐다 → py가 Cl의 트랜스, $\mathrm{NO_2}$가 $\mathrm{NH_3}$의 트랜스 = Ⓐ.
+㉡ 예제 8 (나)에서 trans-$\mathrm{[PtCl_2(NH_3)(NO_2)]^-}$($\mathrm{NO_2}$ 1, $\mathrm{NH_3}$ 3, Cl 2·4는 서로 트랜스). 트랜스 효과만 보면 $\mathrm{NO_2}$ 맞은편의 $\mathrm{NH_3}$가 가장 활성화되어 있지만, 백금에 붙은 암민(Pt–N 결합)은 잘 떠나지 않으므로(문제의 조건 '같은 조건이면 $\mathrm{Cl^-}$이 N 주개보다 먼저 떠난다', ⑦의 보조 규칙 ②) 실제로는 $\mathrm{Cl^-}$이 치환되는 경로가 우세하다. 두 Cl은 같은 자리이고 서로의 트랜스 효과로 활성화되어 있으므로 하나가 py로 바뀐다 → 주로 py가 Cl의 트랜스, $\mathrm{NO_2}$가 $\mathrm{NH_3}$의 트랜스 = Ⓐ.
 
 <!-- fig:ichem-9-q-p18-solution -->
 
