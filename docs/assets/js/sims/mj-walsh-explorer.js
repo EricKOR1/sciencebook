@@ -89,6 +89,7 @@ Sims.register('mj-walsh-explorer', {
     };
     var EX = { AH2: { 2: '—', 3: '—', 4: 'BeH₂, BH₂⁺', 5: 'BH₂', 6: 'CH₂(일중항), NH₂⁺', 7: 'NH₂', 8: 'H₂O, NH₂⁻' },
       AH3: { 6: 'BH₃, CH₃⁺', 7: 'CH₃', 8: 'NH₃, H₃O⁺, CH₃⁻' } };
+    function nm(mol, k, ang) { return NAMES[mol][k][ang >= (mol === 'AH2' ? 179.9 : 119.9) ? 1 : 0]; }
     function range(mol) { return mol === 'AH2' ? [90, 180] : [90, 120]; }
     function fill(lv, ne) {   // 에너지 순서로 채우기(축퇴는 하나씩 먼저)
       var order = lv.map(function (o, i) { return i; }).sort(function (a, b) { return lv[a].e - lv[b].e; });
@@ -175,7 +176,7 @@ Sims.register('mj-walsh-explorer', {
       lvNow.forEach(function (o, i) {
         var y = Y1(o.e), off = 0;
         if (o.name === '1e') { off = (drawn['1e'] ? 1 : -1) * 13; drawn['1e'] = 1; }
-        var cx = Math.min(Math.max(xa + off, P1.x + 14), P1.x + P1.w - 14);
+        var cx = Math.min(Math.max(xa, P1.x + 28), P1.x + P1.w - 28) + off;
         ctx.strokeStyle = T.figInk; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(cx - 10, y); ctx.lineTo(cx + 10, y); ctx.stroke();
         function arr(x, up) { var y1 = up ? y + 7 : y - 7, y2 = up ? y - 7 : y + 7; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(x, y1); ctx.lineTo(x, y2); ctx.stroke(); ctx.beginPath(); ctx.moveTo(x, y2); ctx.lineTo(x - 3, y2 + (up ? 4 : -4)); ctx.lineTo(x + 3, y2 + (up ? 4 : -4)); ctx.closePath(); ctx.fillStyle = T.figInk; ctx.fill(); }
         if (occ[i] === 1) arr(cx, true);
@@ -209,7 +210,7 @@ Sims.register('mj-walsh-explorer', {
       rA.set(best.toFixed(0) + '° · ' + shape);
       var hi = -1; for (var i = 0; i < 4; i++) if (occ[i] > 0 && (hi < 0 || lvNow[i].e >= lvNow[hi].e - 1e-9)) hi = i;
       st.homo = hi;
-      rH.set(hi < 0 ? '—' : NAMES[mol][lvNow[hi].name][0] + (occ[hi] === 1 ? ' (홀전자)' : '') + (lvNow[hi].name === '1e' ? ' (두 겹 중 하나)' : ''));
+      rH.set(hi < 0 ? '—' : nm(mol, lvNow[hi].name, ang) + (occ[hi] === 1 ? ' (홀전자)' : '') + (lvNow[hi].name === '1e' ? ' (두 겹 중 하나)' : ''));
       rX.set(EX[mol][ne] || '—');
     }
     // ── 3D HOMO
@@ -242,7 +243,7 @@ Sims.register('mj-walsh-explorer', {
           g3.sphere([0, 0, 0], 0.3 + 0.6 * Math.abs(cs), ph(cs), { alpha: 0.45, flat: true });
         }
         Hs.forEach(function (h, i) { var v = c[4 + i]; if (Math.abs(v) > 0.03) g3.sphere(h, 0.12 + 0.55 * Math.abs(v), ph(v), { alpha: 0.5, flat: true }); });
-        g3.text([0, 2.2, 0], 'HOMO ' + NAMES[mol][o.name][0] + ' · ' + st.ang[mol].toFixed(1) + '°', { size: 13, bold: true });
+        g3.text([0, 1.75, 0], 'HOMO ' + nm(mol, o.name, st.ang[mol]) + ' · ' + st.ang[mol].toFixed(1) + '°', { size: 13, bold: true });
       },
     });
     function update() { draw(); sc.redraw(); }
