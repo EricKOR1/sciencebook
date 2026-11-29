@@ -229,7 +229,7 @@ Sims.register('mj-complex-isomers', {
     lab.appendChild(sel); api.controls.appendChild(lab);
     var chips = api.group();
     var gb = api.group();
-    var bMir = api.button('거울상 옆에 놓기', function () { st.mirror = !st.mirror; if (!st.mirror) st.overlay = false; st.c3 = null; st.R = I3; refresh(); }, { toggle: true, parent: gb });
+    var bMir = api.button('거울상 옆에 놓기', function () { st.mirror = !st.mirror || st.overlay; st.overlay = false; st.c3 = null; st.R = I3; if (st.mirror) { S.yaw = 0; S.pitch = 0.25; } else S.resetView(); refresh(); }, { toggle: true, parent: gb });
     var bOv = api.button('겹쳐 보기', function () { st.mirror = true; st.overlay = !st.overlay; st.c3 = null; st.R = I3; refresh(); }, { toggle: true, parent: gb });
     var bC3 = api.button('C₃ 축으로 보기', function () { toggleC3(); }, { toggle: true, parent: gb });
     var gr = api.group();
