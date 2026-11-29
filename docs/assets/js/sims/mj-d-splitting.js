@@ -47,11 +47,11 @@
   Sims.register('mj-d-splitting', {
     title: 'd 오비탈 갈라짐 탐색기 — 기하, 전자 배치, 자기 모멘트, 색',
     caption: '기하와 d 전자 수, Δ(같은 금속·리간드로 만든 팔면체의 Δo), 짝지음 에너지 P를 바꾸거나 금속 이온·리간드를 골라(Δo ≈ f × g) 보자. 위는 돌려 볼 수 있는 착물과 고른 d 오비탈(파랑 +, 호박색 −), 아래는 준위 도표와 전자 배치이다. ' +
-      '전자는 Σ(전자 수 × 오비탈 에너지) + (쌍 수) × P 가 가장 작은 배치로 채우므로 팔면체에서는 Δo > P이면 저스핀이 된다. 사면체(Δt = 4/9 Δo)는 실제로 Δt < P 이므로 언제나 고스핀으로 두었다. 평면 사각형·정방 늘어남은 점전하 모형의 값(평면 사각형 +12.28, +2.28, −4.28, −5.14 Dq)이다. ' +
+      '전자는 Σ(전자 수 × 오비탈 에너지) + (쌍 수) × P 가 가장 작은 배치로 채우므로 팔면체에서는 Δo > P이면 저스핀이 된다. 사면체(Δt = 4/9 Δo)는 실제로 Δt < P 이므로 언제나 고스핀으로 두었다. 평면 사각형·정방 늘어남은 점전하 모형의 값(평면 사각형 +12.28, +2.28, −4.28, −5.14 Dq)이며, 실제 평면 사각형 착물(예: [Ni(CN)₄]²⁻)은 결합이 짧고 π 결합도 있어 갈라짐이 이보다 크다. ' +
       '흡수 파장은 스핀을 바꾸지 않는 가장 낮은 한 전자 들뜸 에너지로 어림했고(전자가 여럿이면 실제 띠는 여러 개이며 위치도 다르다), 보이는 색은 그 흡수색의 보색으로 어림한 것이다.',
     init: function (api) {
       var st = { geo: 'oh', n: 6, D: 10400, P: 17600, rho: 1.3, orb: 3 };
-      var S3 = api.scene3d({ yaw: 0.55, pitch: 0.32, dist: 10, scale: 0.15, label: '착물의 리간드 배치와 고른 d 오비탈',
+      var S3 = api.scene3d({ yaw: 0.55, pitch: 0.32, dist: 10, scale: 0.2, label: '착물의 리간드 배치와 고른 d 오비탈',
         aspect: function (w) { return w < 560 ? 0.8 : 0.42; }, draw: draw3d });
       var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.15 : 0.46; }, label: 'd 오비탈 준위 도표, 전자 배치, 보색 원' });
       var ctx = cv.ctx;
@@ -93,23 +93,23 @@
       function W(p) { return [p[1], p[2], p[0]]; }
       function ligPos() {
         var L = [];
-        if (st.geo === 'td') { var c = 1.6 / Math.sqrt(3); [[1, 1, 1], [1, -1, -1], [-1, 1, -1], [-1, -1, 1]].forEach(function (p) { L.push([p[0] * c, p[1] * c, p[2] * c]); }); return L; }
-        L = [[1.6, 0, 0], [-1.6, 0, 0], [0, 1.6, 0], [0, -1.6, 0]];
-        if (st.geo === 'oh') L.push([0, 0, 1.6], [0, 0, -1.6]);
-        if (st.geo === 'tet') L.push([0, 0, 1.6 * st.rho], [0, 0, -1.6 * st.rho]);
+        if (st.geo === 'td') { var c = 1.8 / Math.sqrt(3); [[1, 1, 1], [1, -1, -1], [-1, 1, -1], [-1, -1, 1]].forEach(function (p) { L.push([p[0] * c, p[1] * c, p[2] * c]); }); return L; }
+        L = [[1.8, 0, 0], [-1.8, 0, 0], [0, 1.8, 0], [0, -1.8, 0]];
+        if (st.geo === 'oh') L.push([0, 0, 1.8], [0, 0, -1.8]);
+        if (st.geo === 'tet') L.push([0, 0, 1.8 * st.rho], [0, 0, -1.8 * st.rho]);
         return L;
       }
       function lobe(g, u, sign, T, L) {
         var col = sign > 0 ? T.figBlue : T.figAmber;
-        [[0.28, 0.12], [0.5, 0.19], [0.72, 0.22], [0.92, 0.17], [1.04, 0.09]].forEach(function (q) {
+        [[0.22, 0.1], [0.4, 0.17], [0.6, 0.22], [0.8, 0.22], [0.97, 0.15], [1.07, 0.07]].forEach(function (q) {
           g.sphere(W([u[0] * q[0] * L, u[1] * q[0] * L, u[2] * q[0] * L]), q[1] * L, col, { alpha: 0.78 });
         });
       }
       function draw3d(g, T) {
-        var L = 1.25, s2 = Math.SQRT1_2, i;
+        var L = 1.45, s2 = Math.SQRT1_2, i;
         [[1, 0, 0, 'x'], [0, 1, 0, 'y'], [0, 0, 1, 'z']].forEach(function (a) {
-          g.line(W([-2.3 * a[0], -2.3 * a[1], -2.3 * a[2]]), W([2.3 * a[0], 2.3 * a[1], 2.3 * a[2]]), T.figLine, { width: 1 });
-          g.text(W([2.5 * a[0], 2.5 * a[1], 2.5 * a[2]]), a[3], { color: T.figMuted, size: 12 });
+          g.line(W([-2.6 * a[0], -2.6 * a[1], -2.6 * a[2]]), W([2.6 * a[0], 2.6 * a[1], 2.6 * a[2]]), T.figLine, { width: 1 });
+          g.text(W([2.8 * a[0], 2.8 * a[1], 2.8 * a[2]]), a[3], { color: T.figMuted, size: 12 });
         });
         if (st.orb >= 0) {
           var o = st.orb;
@@ -124,7 +124,7 @@
         }
         ligPos().forEach(function (p) {
           g.line([0, 0, 0], W(p), T.figInk, { width: 2 });
-          g.sphere(W(p), 0.26, T.figLine, {});
+          g.sphere(W(p), 0.2, T.figLine, {});
         });
         g.sphere([0, 0, 0], 0.22, T.figTeal, {});
       }
@@ -145,9 +145,10 @@
       function draw() {
         var T = api.tokens(), w = cv.w, h = cv.h, narrow = w < 560, s = state(), f = T.fontBody;
         ctx.clearRect(0, 0, w, h);
-        var dw = narrow ? w : w * 0.66, top = 18, bot = narrow ? h * 0.66 : h - 16;
-        var mid = (top + bot) / 2, sc = (bot - top) / 72000;
-        var Y = function (E) { return mid - E * sc; };
+        var dw = narrow ? w : w * 0.66, top = 18, bot = narrow ? h * 0.6 : h - 16;
+        var lo = Math.min.apply(null, s.e), hi = Math.max.apply(null, s.e), span = Math.max(hi - lo, 24000) * 1.12;
+        var sc = (bot - top - 20) / span, cen = (hi + lo) / 2;
+        var Y = function (E) { return (top + bot) / 2 + 6 - (E - cen) * sc; }, mid = Y(0);
         ctx.setLineDash([4, 4]); ctx.strokeStyle = T.figLine; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(10, mid); ctx.lineTo(dw - 10, mid); ctx.stroke(); ctx.setLineDash([]);
         ctx.font = '11px ' + f; ctx.fillStyle = T.figMuted; ctx.textAlign = 'left'; ctx.fillText('무게 중심', 12, mid - 4);
         // 겹치는 준위는 나란히
@@ -156,10 +157,14 @@
           var gq = groups.filter(function (q) { return Math.abs(q.E - E) < 1; })[0];
           if (gq) gq.m.push(i); else groups.push({ E: E, m: [i] });
         });
-        var bw = narrow ? 30 : 36, gap = 10, cx = dw * 0.42;
+        var bw = narrow ? 28 : 36, gap = narrow ? 8 : 10, cx = narrow ? dw * 0.3 : dw * 0.42, prevG = null;
         var Dunit = st.geo === 'td' ? 4 / 9 * st.D : st.D, uname = st.geo === 'td' ? 'Δt' : 'Δo';
+        groups.sort(function (a, b) { return b.E - a.E; });
+        var lastLy = -1e9;
         groups.forEach(function (q) {
           var tot = q.m.length * bw + (q.m.length - 1) * gap, x0 = cx - tot / 2, y = Y(q.E);
+          if (prevG && Math.abs(prevG.y - y) < 24) x0 = prevG.x1 + 14;
+          prevG = { y: y, x1: x0 + tot };
           q.m.forEach(function (i, k) {
             var x = x0 + k * (bw + gap);
             ctx.strokeStyle = i === st.orb ? T.figAccent : T.figInk; ctx.lineWidth = i === st.orb ? 4 : 2.6;
@@ -176,12 +181,15 @@
           ctx.textAlign = 'left'; ctx.fillStyle = T.figInk; ctx.font = '12px ' + f;
           var lbl = q.m.map(function (i) { return OLAB[i]; }).join(', ');
           var frac = q.E / Dunit, ftxt = (st.geo === 'sp' || st.geo === 'tet') ? (q.E >= 0 ? '+' : '−') + Math.abs(q.E / (st.D / 10)).toFixed(2) + 'Dq' : (q.E >= 0 ? '+' : '−') + Math.abs(frac).toFixed(1) + uname;
-          ctx.fillText(lbl, x0 + tot + 10, y - 2);
-          ctx.fillStyle = T.figMuted; ctx.font = '11px ' + f; ctx.fillText(ftxt + ' (' + (q.E >= 0 ? '+' : '−') + fmt(Math.abs(q.E)) + ')', x0 + tot + 10, y + 12);
+          var ly = Math.max(y, lastLy + 28); lastLy = ly;
+          var lx = Math.max(x0 + tot + 10, cx + 1.5 * bw + gap + 10);
+          if (Math.abs(ly - y) > 1) { ctx.strokeStyle = T.figLine; ctx.lineWidth = 0.8; ctx.beginPath(); ctx.moveTo(x0 + tot + 3, y); ctx.lineTo(lx - 3, ly - 6); ctx.stroke(); }
+          ctx.fillText(lbl, lx, ly - 2);
+          ctx.fillStyle = T.figMuted; ctx.font = '11px ' + f; ctx.fillText(ftxt + ' (' + (q.E >= 0 ? '+' : '−') + fmt(Math.abs(q.E)) + ')', lx, ly + 12);
         });
         ctx.fillStyle = T.figMuted; ctx.textAlign = 'left'; ctx.font = '11px ' + f; ctx.fillText('에너지 (cm⁻¹, 무게 중심 0)', 12, top + 2);
         // 보색 원
-        var wx = narrow ? w * 0.5 : w * 0.84, wy = narrow ? h * 0.84 : h * 0.42, R = narrow ? Math.min(w * 0.17, 56) : Math.min(w * 0.11, 62);
+        var wx = narrow ? w * 0.5 : w * 0.84, wy = narrow ? h * 0.83 : h * 0.42, R = narrow ? Math.min(w * 0.17, 56) : Math.min(w * 0.11, 62);
         var lam = s.ex ? 1e7 / s.ex : null, see = lam ? seen(lam) : null, ai = lam && lam >= 400 && lam <= 750 ? absIdx(lam) : -1;
         WHEEL.forEach(function (c, i) {
           var a0 = -Math.PI / 2 + (i - 0.5) * Math.PI / 3, a1 = a0 + Math.PI / 3;
@@ -192,7 +200,8 @@
         if (ai >= 0) {
           var aa = -Math.PI / 2 + ai * Math.PI / 3, ab = aa + Math.PI;
           ctx.strokeStyle = T.figInk; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(wx + R * 0.6 * Math.cos(aa), wy + R * 0.6 * Math.sin(aa)); ctx.lineTo(wx + R * 0.6 * Math.cos(ab), wy + R * 0.6 * Math.sin(ab)); ctx.stroke();
-          ctx.font = 'bold 11px ' + f; ctx.fillStyle = '#fff'; ctx.fillText('흡수', wx + R * 0.62 * Math.cos(aa), wy + R * 0.62 * Math.sin(aa) + 4); ctx.fillText('보임', wx + R * 0.62 * Math.cos(ab), wy + R * 0.62 * Math.sin(ab) + 4);
+          ctx.font = 'bold 11px ' + f; ctx.lineWidth = 3; ctx.strokeStyle = '#1d2638'; ctx.fillStyle = '#fff';
+          [['흡수', aa], ['보임', ab]].forEach(function (t) { var tx = wx + R * 0.62 * Math.cos(t[1]), ty = wy + R * 0.62 * Math.sin(t[1]) + 4; ctx.strokeText(t[0], tx, ty); ctx.fillText(t[0], tx, ty); });
         }
         ctx.fillStyle = T.figMuted; ctx.font = '11px ' + f; ctx.textAlign = 'center'; ctx.fillText('보색 원(어림)', wx, wy + R + 32);
         // 읽기
