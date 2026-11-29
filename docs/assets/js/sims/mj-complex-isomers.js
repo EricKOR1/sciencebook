@@ -182,7 +182,7 @@ Sims.register('mj-complex-isomers', {
       });
     }
     var S = api.scene3d({
-      yaw: 0.55, pitch: 0.3, dist: 12, scale: 0.13, label: '착물 이성질체 입체 모형',
+      yaw: 0.55, pitch: 0.3, dist: 12, scale: 0.16, label: '착물 이성질체 입체 모형',
       aspect: function (w) { return w < 560 ? 1.0 : 0.56; },
       draw: function (g, T) {
         var F = FORMULAS[st.f], G = GEO[F[0]], c = st.list[st.sel];
@@ -197,19 +197,13 @@ Sims.register('mj-complex-isomers', {
           drawComplex(g, T, G, mirC, Rm, [0, 0, 0], 0.42, false, null, null);
         } else {
           drawComplex(g, T, G, c, I3, [0, -1.9, 0], 1, true, null, null);
-          // 거울: 화학 y = 0 면(화면의 세로면). 거울상은 y → −y 반사로 만든 배치를 그대로 그린다.
-          var refl = reflectY(G, c);
-          drawComplex(g, T, G, refl, I3, [0, 1.9, 0], 1, true, null, null);
+          // 거울: 화학 y = 0 면. 오른쪽 모형은 왼쪽 모형의 좌표를 y → −y 로 비춘 것(거울상)이다.
+          drawComplex(g, T, G, c, [[1, 0, 0], [0, -1, 0], [0, 0, 1]], [0, 1.9, 0], 1, false, null, null);
           var h = 2.3; g.poly([S3([-h, 0, -h]), S3([h, 0, -h]), S3([h, 0, h]), S3([-h, 0, h])], T.figSoftTeal, { alpha: 0.35, stroke: T.figTeal });
           g.text(S3([0, 0, h + 0.3]), '거울', { color: T.figTeal, size: 12 });
         }
       },
     });
-    function reflectY(G, c) {
-      var m = [[1, 0, 0], [0, -1, 0], [0, 0, 1]], p = permOf(m, G.sites);
-      if (!p) p = G.improper.p;   // (사면체 등) 그 다면체를 보존하는 다른 반사
-      return apply(p, c);
-    }
     function mismatch(G, c, mirC, R) {
       if (!R) return null;
       var p = permOf(R, G.sites); if (!p) return null;

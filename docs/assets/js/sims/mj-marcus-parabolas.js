@@ -91,8 +91,8 @@ Sims.register('mj-marcus-parabolas', {
       if (st.diff) {
         ctx.strokeStyle = T.figRed; ctx.setLineDash([6, 4]); ctx.lineWidth = 1.4; ctx.beginPath(); ctx.moveTo(B.x0, c.sy(LOGKD)); ctx.lineTo(B.x1, c.sy(LOGKD)); ctx.stroke(); ctx.setLineDash([]);
         curve(function (x) { return logkObs(logk(lam, -x)); }, xr[0], xr[1], c.sx, c.sy, B, T.figViolet, 2.2, [3, 3]);
-        ctx.fillStyle = T.figRed; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left'; ctx.fillText('확산 한계 10¹⁰', B.x0 + 6, c.sy(LOGKD) + 14);
-        ctx.fillStyle = T.figViolet; ctx.fillText('관측값(보라 점선)', B.x0 + 6, c.sy(LOGKD) + 28);
+        ctx.fillStyle = T.figRed; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'center'; ctx.fillText('빨간 점선: 확산 한계 10¹⁰', (B.x0 + B.x1) / 2, B.y1 - 40);
+        ctx.fillStyle = T.figViolet; ctx.fillText('보라 점선: 관측 속도 상수', (B.x0 + B.x1) / 2, B.y1 - 24);
       }
       ctx.strokeStyle = T.figMuted; ctx.setLineDash([2, 3]); ctx.beginPath(); ctx.moveTo(c.sx(lam), B.y0); ctx.lineTo(c.sx(lam), B.y1); ctx.stroke(); ctx.setLineDash([]);
       ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'center';

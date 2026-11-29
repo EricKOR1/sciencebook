@@ -136,7 +136,7 @@ Sims.register('mj-pt-trans-synthesis', {
           if (n > 1 && parts[1]) { var ax2 = parts[1].replace(')', '').split(', '); ctx.fillText(ax2[0], x, cyB + R + 20); ctx.fillText(ax2[1], x, cyB + R + 35); }
           else { ctx.fillText(parts[0], x, cyB + R + 22); if (parts[1]) ctx.fillText('(' + parts[1], x, cyB + R + 37); }
         });
-        if (n > 1) { ctx.fillStyle = T.figRed; ctx.font = '600 12px ' + T.fontBody; ctx.textAlign = 'center'; if (narrow) { ctx.textAlign = 'left'; ctx.fillText('혼합물(점수가 같은 두 자리)', w / 2 + 10, (cyA + cyB) / 2 + 4); } else ctx.fillText('혼합물: 점수가 같은 두 자리', xb0 + w * 0.05, cyB - R - 12); }
+        if (n > 1) { ctx.fillStyle = T.figRed; ctx.font = '600 12px ' + T.fontBody; ctx.textAlign = 'center'; if (narrow) { ctx.textAlign = 'left'; ctx.fillText('혼합물: 점수가 같은 두 자리', 8, st.quiz ? 52 : 34); } else ctx.fillText('혼합물: 점수가 같은 두 자리', xb0 + w * 0.05, cyB - R - 12); }
       } else {
         var c = st.states[0];
         drawSq(T, w / 2, narrow ? h * 0.5 : h * 0.56, R, c, null, null);

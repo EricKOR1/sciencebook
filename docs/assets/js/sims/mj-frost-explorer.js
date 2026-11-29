@@ -77,6 +77,10 @@ Sims.register('mj-frost-explorer', {
       var dis = [], low = 0, i;
       for (i = 0; i < y.length; i++) if (y[i] < y[low]) low = i;
       for (i = 1; i < y.length - 1; i++) if (y[i] > chord(d, y, i) + 1e-9) dis.push(i);
+      // 꺾은선과 점
+      ctx.strokeStyle = T.figAccent; ctx.lineWidth = 3; ctx.beginPath();
+      d.ox.forEach(function (o, i) { if (i) ctx.lineTo(X(o), Y(y[i])); else ctx.moveTo(X(o), Y(y[i])); });
+      ctx.stroke();
       // 선택 표시
       var s = st.sel, info = '점을 눌러 보자';
       if (s.length === 1 && s[0] > 0 && s[0] < y.length - 1) {
@@ -94,10 +98,6 @@ Sims.register('mj-frost-explorer', {
         ctx.strokeStyle = T.figViolet; ctx.lineWidth = 2.5; ctx.beginPath(); ctx.moveTo(X(d.ox[p]), Y(y[p])); ctx.lineTo(X(d.ox[q]), Y(y[q])); ctx.stroke();
         info = d.sp[p] + '/' + d.sp[q] + ': 기울기 E = ' + mfmt(E, 2) + ' V (n = ' + nn + '), 같은 pH에서 H₂로 환원하는 반응 log K = ' + mfmt(lk, 1);
       }
-      // 꺾은선과 점
-      ctx.strokeStyle = T.figAccent; ctx.lineWidth = 3; ctx.beginPath();
-      d.ox.forEach(function (o, i) { if (i) ctx.lineTo(X(o), Y(y[i])); else ctx.moveTo(X(o), Y(y[i])); });
-      ctx.stroke();
       geo = [];
       d.ox.forEach(function (o, i) {
         var px = X(o), py = Y(y[i]); geo.push([px, py]);
