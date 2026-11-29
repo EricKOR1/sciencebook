@@ -53,12 +53,9 @@
   <path d="M 80.0 253.7 L 480.0 41.3" style="fill:none;stroke:var(--fig-violet);stroke-width:2.6"/>
   <text x="486.0" y="46.3" class="ichem-9-two-path-plot-t" text-anchor="start" style="font-size:14px;font-weight:600;fill:var(--fig-violet)">Y = I⁻</text>
   <path d="M 80.0 221.0 L 480.0 204.7" style="fill:none;stroke:var(--fig-muted);stroke-width:2;stroke-dasharray:6 4"/>
-  <text x="486.0" y="209.7" class="ichem-9-two-path-plot-s" text-anchor="start">Y = Cl⁻, 다른 용매</text>
+  <text x="486.0" y="209.7" class="ichem-9-two-path-plot-s" text-anchor="start">Cl⁻, 다른 용매</text>
   <circle cx="80.0" cy="253.7" r="5" style="fill:var(--fig-red)"/>
-  <text x="560.0" y="210.0" class="ichem-9-two-path-plot-t" text-anchor="middle" style="font-size:14px;font-weight:600;fill:var(--fig-red)">절편: 용매 경로 k₁</text>
-  <text x="560.0" y="228.0" class="ichem-9-two-path-plot-s" text-anchor="middle">(Y와 무관)</text>
-  <text x="560.0" y="80.0" class="ichem-9-two-path-plot-b" text-anchor="middle">기울기: 직접 경로 k₂</text>
-  <text x="560.0" y="98.0" class="ichem-9-two-path-plot-s" text-anchor="middle">(Y에 의존)</text>
-  <text x="560.0" y="256.0" class="ichem-9-two-path-plot-s" text-anchor="middle">용매를 바꾸면 절편이 바뀐다</text>
-  <line x1="478.0" y1="206.0" x2="88.0" y2="251.7" style="stroke:var(--fig-red);stroke-width:1;stroke-linecap:round;stroke-dasharray:2 3"/>
+  <text x="96.0" y="45.4" class="ichem-9-two-path-plot-t" text-anchor="start" style="font-size:13px;font-weight:600;fill:var(--fig-red)">절편: 용매 경로 k₁ = 2.0 (Y와 무관)</text>
+  <text x="96.0" y="63.4" class="ichem-9-two-path-plot-t" text-anchor="start">기울기: 직접 경로 k₂ (Y에 의존)</text>
+  <text x="96.0" y="81.3" class="ichem-9-two-path-plot-s" text-anchor="start">점선: 용매를 바꾸면 절편이 바뀐다</text>
 </svg>

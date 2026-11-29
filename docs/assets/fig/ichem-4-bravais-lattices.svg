@@ -1,0 +1,766 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 976" role="img" aria-labelledby="t-ichem-4-bravais-lattices d-ichem-4-bravais-lattices">
+  <title id="t-ichem-4-bravais-lattices">그림 무기화학 4-2 7결정계와 14 브라베 격자</title>
+  <desc id="d-ichem-4-bravais-lattices">행마다 결정계 하나의 세포 변수 조건과 가능한 격자(P 단순, I 체심, C 밑면 중심, F 면심, R 능면체)를 같은 시점으로 그렸다. 꼭짓점 격자점은 검은 점, 체심·면심·밑면 중심 격자점은 빨간 점이다. 육방은 육각기둥 안에 마름모 밑면(γ = 120°)의 P 세포를 굵은 선으로 표시했다. 세포의 길이 비와 각은 결정계를 구별하기 위한 예시값이다.</desc>
+  <style>.ichem-4-bravais-lattices-lbl{font-size:14px;fill:var(--fig-ink)} .ichem-4-bravais-lattices-sm{font-size:13px;fill:var(--fig-muted)} .ichem-4-bravais-lattices-b{font-size:14px;font-weight:600;fill:var(--fig-ink)} .ichem-4-bravais-lattices-tk{font-size:13px;fill:var(--fig-muted)} .ichem-4-bravais-lattices-ax{font-size:14px;fill:var(--fig-ink)} .ichem-4-bravais-lattices-big{font-size:16px;font-weight:700;fill:var(--fig-ink)} .ichem-4-bravais-lattices-red{font-size:14px;fill:var(--fig-red)} .ichem-4-bravais-lattices-redb{font-size:14px;font-weight:600;fill:var(--fig-red)} .ichem-4-bravais-lattices-blue{font-size:14px;fill:var(--fig-blue)} .ichem-4-bravais-lattices-blueb{font-size:14px;font-weight:600;fill:var(--fig-blue)} .ichem-4-bravais-lattices-green{font-size:14px;fill:var(--fig-green)} .ichem-4-bravais-lattices-greenb{font-size:14px;font-weight:600;fill:var(--fig-green)} .ichem-4-bravais-lattices-amber{font-size:14px;fill:var(--fig-amber)} .ichem-4-bravais-lattices-amberb{font-size:14px;font-weight:600;fill:var(--fig-amber)} .ichem-4-bravais-lattices-violet{font-size:14px;fill:var(--fig-violet)} .ichem-4-bravais-lattices-violetb{font-size:14px;font-weight:600;fill:var(--fig-violet)} .ichem-4-bravais-lattices-teal{font-size:14px;fill:var(--fig-teal)} .ichem-4-bravais-lattices-tealb{font-size:14px;font-weight:600;fill:var(--fig-teal)} .ichem-4-bravais-lattices-accent{font-size:14px;fill:var(--fig-accent)} .ichem-4-bravais-lattices-accentb{font-size:14px;font-weight:600;fill:var(--fig-accent)}</style>
+  <style>.ichem-4-bravais-lattices-it{font-size:14px;font-style:italic;fill:var(--fig-ink)} .ichem-4-bravais-lattices-tag{font-size:15px;font-weight:700;fill:var(--fig-ink)} .ichem-4-bravais-lattices-al{font-size:12px;font-weight:600;fill:var(--fig-paper)}</style>
+  <text x="14.0" y="26.0" class="ichem-4-bravais-lattices-b">결정계와 세포 변수의 조건</text>
+  <text x="440.0" y="26.0" text-anchor="middle" class="ichem-4-bravais-lattices-b">브라베 격자</text>
+  <text x="14.0" y="86.0" class="ichem-4-bravais-lattices-b">입방</text>
+  <text x="14.0" y="110.0" class="ichem-4-bravais-lattices-sm">a = b = c</text>
+  <text x="14.0" y="130.0" class="ichem-4-bravais-lattices-sm">α = β = γ = 90°</text>
+  <g><circle cx="234.0" cy="119.6" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="232.8" cy="118.3" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="234.0" y1="119.6" x2="234.0" y2="98.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="234.0" y1="119.6" x2="254.0" y2="122.2" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="234.0" y1="98.5" x2="234.0" y2="77.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="234.0" y1="119.6" x2="224.7" y2="125.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="254.0" y1="122.2" x2="273.9" y2="124.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="234.0" y1="77.3" x2="234.0" y2="56.2" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="234.0" cy="56.2" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="232.8" cy="54.8" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="273.9" y1="124.8" x2="293.9" y2="127.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="234.0" y1="56.2" x2="254.0" y2="58.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="234.0" y1="56.2" x2="224.7" y2="61.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="293.9" cy="127.3" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="292.6" cy="126.0" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="224.7" y1="125.1" x2="215.4" y2="130.6" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="293.9" y1="127.3" x2="293.9" y2="106.2" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="254.0" y1="58.8" x2="273.9" y2="61.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="293.9" y1="106.2" x2="293.9" y2="85.0" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="293.9" y1="127.3" x2="284.6" y2="132.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="273.9" y1="61.3" x2="293.9" y2="63.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="293.9" y1="85.0" x2="293.9" y2="63.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="293.9" cy="63.9" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="292.6" cy="62.5" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="224.7" y1="61.7" x2="215.4" y2="67.2" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="215.4" y1="130.6" x2="206.1" y2="136.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="293.9" y1="63.9" x2="284.6" y2="69.4" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="284.6" y1="132.8" x2="275.3" y2="138.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="206.1" cy="136.1" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="204.9" cy="134.8" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="206.1" y1="136.1" x2="206.1" y2="115.0" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="206.1" y1="136.1" x2="226.1" y2="138.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="215.4" y1="67.2" x2="206.1" y2="72.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="206.1" y1="115.0" x2="206.1" y2="93.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="226.1" y1="138.7" x2="246.0" y2="141.2" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="206.1" y1="93.8" x2="206.1" y2="72.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="284.6" y1="69.4" x2="275.3" y2="74.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="275.3" y1="138.3" x2="266.0" y2="143.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="206.1" cy="72.7" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="204.9" cy="71.3" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="246.0" y1="141.2" x2="266.0" y2="143.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="206.1" y1="72.7" x2="226.1" y2="75.2" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="266.0" cy="143.8" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="264.7" cy="142.4" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="266.0" y1="143.8" x2="266.0" y2="122.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="226.1" y1="75.2" x2="246.0" y2="77.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="275.3" y1="74.9" x2="266.0" y2="80.4" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="266.0" y1="122.7" x2="266.0" y2="101.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="246.0" y1="77.8" x2="266.0" y2="80.4" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="266.0" y1="101.5" x2="266.0" y2="80.4" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="266.0" cy="80.4" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="264.7" cy="79.0" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <text x="250.0" y="164.0" text-anchor="middle" class="ichem-4-bravais-lattices-sm">P 단순</text>
+  <g><circle cx="362.0" cy="119.6" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="360.8" cy="118.3" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="362.0" y1="119.6" x2="362.0" y2="98.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="362.0" y1="119.6" x2="382.0" y2="122.2" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="362.0" y1="98.5" x2="362.0" y2="77.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="362.0" y1="119.6" x2="352.7" y2="125.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="382.0" y1="122.2" x2="401.9" y2="124.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="362.0" y1="77.3" x2="362.0" y2="56.2" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="362.0" cy="56.2" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="360.8" cy="54.8" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="401.9" y1="124.8" x2="421.9" y2="127.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="362.0" y1="56.2" x2="382.0" y2="58.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="362.0" y1="56.2" x2="352.7" y2="61.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="421.9" cy="127.3" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="420.6" cy="126.0" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="352.7" y1="125.1" x2="343.4" y2="130.6" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="421.9" y1="127.3" x2="421.9" y2="106.2" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="382.0" y1="58.8" x2="401.9" y2="61.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="421.9" y1="106.2" x2="421.9" y2="85.0" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="421.9" y1="127.3" x2="412.6" y2="132.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="401.9" y1="61.3" x2="421.9" y2="63.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="421.9" y1="85.0" x2="421.9" y2="63.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="421.9" cy="63.9" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="420.6" cy="62.5" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="352.7" y1="61.7" x2="343.4" y2="67.2" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="343.4" y1="130.6" x2="334.1" y2="136.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="378.0" cy="100.0" r="4.6" style="fill:var(--fig-red);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="376.5" cy="98.4" r="1.4" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="421.9" y1="63.9" x2="412.6" y2="69.4" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="412.6" y1="132.8" x2="403.3" y2="138.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="334.1" cy="136.1" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="332.9" cy="134.8" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="334.1" y1="136.1" x2="334.1" y2="115.0" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="334.1" y1="136.1" x2="354.1" y2="138.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="343.4" y1="67.2" x2="334.1" y2="72.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="334.1" y1="115.0" x2="334.1" y2="93.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="354.1" y1="138.7" x2="374.0" y2="141.2" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="334.1" y1="93.8" x2="334.1" y2="72.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="412.6" y1="69.4" x2="403.3" y2="74.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="403.3" y1="138.3" x2="394.0" y2="143.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="334.1" cy="72.7" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="332.9" cy="71.3" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="374.0" y1="141.2" x2="394.0" y2="143.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="334.1" y1="72.7" x2="354.1" y2="75.2" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="394.0" cy="143.8" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="392.7" cy="142.4" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="394.0" y1="143.8" x2="394.0" y2="122.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="354.1" y1="75.2" x2="374.0" y2="77.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="403.3" y1="74.9" x2="394.0" y2="80.4" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="394.0" y1="122.7" x2="394.0" y2="101.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="374.0" y1="77.8" x2="394.0" y2="80.4" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="394.0" y1="101.5" x2="394.0" y2="80.4" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="394.0" cy="80.4" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="392.7" cy="79.0" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <text x="378.0" y="164.0" text-anchor="middle" class="ichem-4-bravais-lattices-sm">I 체심</text>
+  <g><circle cx="490.0" cy="119.6" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="488.8" cy="118.3" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="490.0" y1="119.6" x2="490.0" y2="98.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="490.0" y1="119.6" x2="510.0" y2="122.2" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="490.0" y1="98.5" x2="490.0" y2="77.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="490.0" y1="119.6" x2="480.7" y2="125.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="510.0" y1="122.2" x2="529.9" y2="124.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="490.0" y1="77.3" x2="490.0" y2="56.2" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="490.0" cy="56.2" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="488.8" cy="54.8" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="529.9" y1="124.8" x2="549.9" y2="127.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="490.0" y1="56.2" x2="510.0" y2="58.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="519.9" cy="91.8" r="4.6" style="fill:var(--fig-red);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="518.5" cy="90.2" r="1.4" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="490.0" y1="56.2" x2="480.7" y2="61.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="549.9" cy="127.3" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="548.6" cy="126.0" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="480.7" y1="125.1" x2="471.4" y2="130.6" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="549.9" y1="127.3" x2="549.9" y2="106.2" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="510.0" y1="58.8" x2="529.9" y2="61.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="549.9" y1="106.2" x2="549.9" y2="85.0" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="549.9" y1="127.3" x2="540.6" y2="132.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="476.1" cy="96.2" r="4.6" style="fill:var(--fig-red);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="474.6" cy="94.6" r="1.4" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="529.9" y1="61.3" x2="549.9" y2="63.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="549.9" y1="85.0" x2="549.9" y2="63.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="506.0" cy="131.7" r="4.6" style="fill:var(--fig-red);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="504.5" cy="130.2" r="1.4" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <g><circle cx="549.9" cy="63.9" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="548.6" cy="62.5" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="480.7" y1="61.7" x2="471.4" y2="67.2" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="471.4" y1="130.6" x2="462.1" y2="136.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="549.9" y1="63.9" x2="540.6" y2="69.4" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="540.6" y1="132.8" x2="531.3" y2="138.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="462.1" cy="136.1" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="460.9" cy="134.8" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="462.1" y1="136.1" x2="462.1" y2="115.0" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="506.0" cy="68.3" r="4.6" style="fill:var(--fig-red);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="504.5" cy="66.7" r="1.4" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="462.1" y1="136.1" x2="482.1" y2="138.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="535.9" cy="103.8" r="4.6" style="fill:var(--fig-red);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="534.4" cy="102.3" r="1.4" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="471.4" y1="67.2" x2="462.1" y2="72.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="462.1" y1="115.0" x2="462.1" y2="93.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="482.1" y1="138.7" x2="502.0" y2="141.2" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="462.1" y1="93.8" x2="462.1" y2="72.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="540.6" y1="69.4" x2="531.3" y2="74.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="531.3" y1="138.3" x2="522.0" y2="143.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="462.1" cy="72.7" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="460.9" cy="71.3" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="502.0" y1="141.2" x2="522.0" y2="143.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="462.1" y1="72.7" x2="482.1" y2="75.2" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="492.1" cy="108.2" r="4.6" style="fill:var(--fig-red);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="490.6" cy="106.7" r="1.4" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <g><circle cx="522.0" cy="143.8" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="520.7" cy="142.4" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="522.0" y1="143.8" x2="522.0" y2="122.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="482.1" y1="75.2" x2="502.0" y2="77.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="531.3" y1="74.9" x2="522.0" y2="80.4" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="522.0" y1="122.7" x2="522.0" y2="101.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="502.0" y1="77.8" x2="522.0" y2="80.4" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="522.0" y1="101.5" x2="522.0" y2="80.4" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="522.0" cy="80.4" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="520.7" cy="79.0" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <text x="506.0" y="164.0" text-anchor="middle" class="ichem-4-bravais-lattices-sm">F 면심</text>
+  <line x1="10.0" y1="172.0" x2="710.0" y2="172.0" style="stroke:var(--fig-line);stroke-width:0.8;stroke-opacity:0.6"/>
+  <text x="14.0" y="218.0" class="ichem-4-bravais-lattices-b">정방</text>
+  <text x="14.0" y="242.0" class="ichem-4-bravais-lattices-sm">a = b ≠ c</text>
+  <text x="14.0" y="262.0" class="ichem-4-bravais-lattices-sm">α = β = γ = 90°</text>
+  <g><circle cx="234.0" cy="262.7" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="232.8" cy="261.4" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="234.0" y1="262.7" x2="234.0" y2="234.2" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="234.0" y1="262.7" x2="254.0" y2="265.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="234.0" y1="262.7" x2="224.7" y2="268.2" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="234.0" y1="234.2" x2="234.0" y2="205.6" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="254.0" y1="265.3" x2="273.9" y2="267.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="234.0" y1="205.6" x2="234.0" y2="177.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="273.9" y1="267.9" x2="293.9" y2="270.4" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="234.0" cy="177.1" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="232.8" cy="175.7" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <g><circle cx="293.9" cy="270.4" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="292.6" cy="269.1" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="224.7" y1="268.2" x2="215.4" y2="273.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="234.0" y1="177.1" x2="254.0" y2="179.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="293.9" y1="270.4" x2="293.9" y2="241.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="234.0" y1="177.1" x2="224.7" y2="182.6" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="293.9" y1="270.4" x2="284.6" y2="275.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="254.0" y1="179.7" x2="273.9" y2="182.2" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="293.9" y1="241.9" x2="293.9" y2="213.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="273.9" y1="182.2" x2="293.9" y2="184.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="293.9" y1="213.3" x2="293.9" y2="184.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="215.4" y1="273.7" x2="206.1" y2="279.2" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="293.9" cy="184.8" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="292.6" cy="183.4" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="224.7" y1="182.6" x2="215.4" y2="188.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="284.6" y1="275.9" x2="275.3" y2="281.4" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="206.1" cy="279.2" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="204.9" cy="277.9" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="293.9" y1="184.8" x2="284.6" y2="190.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="206.1" y1="279.2" x2="206.1" y2="250.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="206.1" y1="279.2" x2="226.1" y2="281.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="206.1" y1="250.7" x2="206.1" y2="222.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="226.1" y1="281.8" x2="246.0" y2="284.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="215.4" y1="188.1" x2="206.1" y2="193.6" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="275.3" y1="281.4" x2="266.0" y2="286.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="206.1" y1="222.1" x2="206.1" y2="193.6" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="246.0" y1="284.3" x2="266.0" y2="286.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="284.6" y1="190.3" x2="275.3" y2="195.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="206.1" cy="193.6" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="204.9" cy="192.2" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <g><circle cx="266.0" cy="286.9" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="264.7" cy="285.6" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="206.1" y1="193.6" x2="226.1" y2="196.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="266.0" y1="286.9" x2="266.0" y2="258.4" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="226.1" y1="196.1" x2="246.0" y2="198.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="266.0" y1="258.4" x2="266.0" y2="229.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="275.3" y1="195.8" x2="266.0" y2="201.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="246.0" y1="198.7" x2="266.0" y2="201.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="266.0" y1="229.8" x2="266.0" y2="201.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="266.0" cy="201.3" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="264.7" cy="199.9" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <text x="250.0" y="296.0" text-anchor="middle" class="ichem-4-bravais-lattices-sm">P 단순</text>
+  <g><circle cx="362.0" cy="262.7" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="360.8" cy="261.4" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="362.0" y1="262.7" x2="362.0" y2="234.2" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="362.0" y1="262.7" x2="382.0" y2="265.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="362.0" y1="262.7" x2="352.7" y2="268.2" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="362.0" y1="234.2" x2="362.0" y2="205.6" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="382.0" y1="265.3" x2="401.9" y2="267.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="362.0" y1="205.6" x2="362.0" y2="177.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="401.9" y1="267.9" x2="421.9" y2="270.4" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="362.0" cy="177.1" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="360.8" cy="175.7" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <g><circle cx="421.9" cy="270.4" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="420.6" cy="269.1" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="352.7" y1="268.2" x2="343.4" y2="273.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="362.0" y1="177.1" x2="382.0" y2="179.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="421.9" y1="270.4" x2="421.9" y2="241.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="362.0" y1="177.1" x2="352.7" y2="182.6" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="421.9" y1="270.4" x2="412.6" y2="275.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="382.0" y1="179.7" x2="401.9" y2="182.2" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="421.9" y1="241.9" x2="421.9" y2="213.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="401.9" y1="182.2" x2="421.9" y2="184.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="421.9" y1="213.3" x2="421.9" y2="184.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="343.4" y1="273.7" x2="334.1" y2="279.2" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="421.9" cy="184.8" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="420.6" cy="183.4" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="352.7" y1="182.6" x2="343.4" y2="188.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="412.6" y1="275.9" x2="403.3" y2="281.4" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="378.0" cy="232.0" r="4.6" style="fill:var(--fig-red);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="376.5" cy="230.4" r="1.4" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <g><circle cx="334.1" cy="279.2" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="332.9" cy="277.9" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="421.9" y1="184.8" x2="412.6" y2="190.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="334.1" y1="279.2" x2="334.1" y2="250.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="334.1" y1="279.2" x2="354.1" y2="281.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="334.1" y1="250.7" x2="334.1" y2="222.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="354.1" y1="281.8" x2="374.0" y2="284.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="343.4" y1="188.1" x2="334.1" y2="193.6" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="403.3" y1="281.4" x2="394.0" y2="286.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="334.1" y1="222.1" x2="334.1" y2="193.6" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="374.0" y1="284.3" x2="394.0" y2="286.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="412.6" y1="190.3" x2="403.3" y2="195.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="334.1" cy="193.6" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="332.9" cy="192.2" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <g><circle cx="394.0" cy="286.9" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="392.7" cy="285.6" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="334.1" y1="193.6" x2="354.1" y2="196.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="394.0" y1="286.9" x2="394.0" y2="258.4" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="354.1" y1="196.1" x2="374.0" y2="198.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="394.0" y1="258.4" x2="394.0" y2="229.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="403.3" y1="195.8" x2="394.0" y2="201.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="374.0" y1="198.7" x2="394.0" y2="201.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="394.0" y1="229.8" x2="394.0" y2="201.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="394.0" cy="201.3" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="392.7" cy="199.9" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <text x="378.0" y="296.0" text-anchor="middle" class="ichem-4-bravais-lattices-sm">I 체심</text>
+  <line x1="10.0" y1="304.0" x2="710.0" y2="304.0" style="stroke:var(--fig-line);stroke-width:0.8;stroke-opacity:0.6"/>
+  <text x="14.0" y="350.0" class="ichem-4-bravais-lattices-b">사방</text>
+  <text x="14.0" y="374.0" class="ichem-4-bravais-lattices-sm">a ≠ b ≠ c</text>
+  <text x="14.0" y="394.0" class="ichem-4-bravais-lattices-sm">α = β = γ = 90°</text>
+  <g><circle cx="223.8" cy="385.9" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="222.5" cy="384.5" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="223.8" y1="385.9" x2="223.8" y2="363.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="223.8" y1="385.9" x2="248.7" y2="389.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="223.8" y1="385.9" x2="216.3" y2="390.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="223.8" y1="363.7" x2="223.8" y2="341.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="223.8" y1="341.5" x2="223.8" y2="319.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="248.7" y1="389.1" x2="273.6" y2="392.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="223.8" cy="319.3" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="222.5" cy="317.9" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="216.3" y1="390.3" x2="208.9" y2="394.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="223.8" y1="319.3" x2="248.7" y2="322.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="223.8" y1="319.3" x2="216.3" y2="323.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="273.6" y1="392.3" x2="298.5" y2="395.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="298.5" cy="395.5" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="297.3" cy="394.2" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="248.7" y1="322.5" x2="273.6" y2="325.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="298.5" y1="395.5" x2="298.5" y2="373.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="208.9" y1="394.7" x2="201.5" y2="399.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="298.5" y1="395.5" x2="291.1" y2="399.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="216.3" y1="323.7" x2="208.9" y2="328.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="298.5" y1="373.3" x2="298.5" y2="351.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="273.6" y1="325.7" x2="298.5" y2="328.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="201.5" cy="399.1" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="200.2" cy="397.7" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="201.5" y1="399.1" x2="201.5" y2="376.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="298.5" y1="351.1" x2="298.5" y2="328.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="201.5" y1="399.1" x2="226.4" y2="402.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="298.5" cy="328.9" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="297.3" cy="327.5" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="201.5" y1="376.9" x2="201.5" y2="354.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="291.1" y1="399.9" x2="283.7" y2="404.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="208.9" y1="328.1" x2="201.5" y2="332.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="298.5" y1="328.9" x2="291.1" y2="333.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="201.5" y1="354.7" x2="201.5" y2="332.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="226.4" y1="402.3" x2="251.3" y2="405.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="201.5" cy="332.5" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="200.2" cy="331.1" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="201.5" y1="332.5" x2="226.4" y2="335.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="283.7" y1="404.3" x2="276.2" y2="408.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="251.3" y1="405.5" x2="276.2" y2="408.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="291.1" y1="333.3" x2="283.7" y2="337.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="276.2" cy="408.7" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="274.9" cy="407.3" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="226.4" y1="335.7" x2="251.3" y2="338.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="276.2" y1="408.7" x2="276.2" y2="386.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="276.2" y1="386.5" x2="276.2" y2="364.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="283.7" y1="337.7" x2="276.2" y2="342.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="251.3" y1="338.9" x2="276.2" y2="342.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="276.2" y1="364.3" x2="276.2" y2="342.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="276.2" cy="342.1" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="274.9" cy="340.7" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <text x="250.0" y="428.0" text-anchor="middle" class="ichem-4-bravais-lattices-sm">P 단순</text>
+  <g><circle cx="351.8" cy="385.9" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="350.5" cy="384.5" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="351.8" y1="385.9" x2="351.8" y2="363.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="351.8" y1="385.9" x2="376.7" y2="389.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="351.8" y1="385.9" x2="344.3" y2="390.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="351.8" y1="363.7" x2="351.8" y2="341.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="351.8" y1="341.5" x2="351.8" y2="319.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="376.7" y1="389.1" x2="401.6" y2="392.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="351.8" cy="319.3" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="350.5" cy="317.9" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="344.3" y1="390.3" x2="336.9" y2="394.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="351.8" y1="319.3" x2="376.7" y2="322.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="351.8" y1="319.3" x2="344.3" y2="323.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="401.6" y1="392.3" x2="426.5" y2="395.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="426.5" cy="395.5" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="425.3" cy="394.2" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="376.7" y1="322.5" x2="401.6" y2="325.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="426.5" y1="395.5" x2="426.5" y2="373.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="336.9" y1="394.7" x2="329.5" y2="399.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="378.0" cy="397.3" r="4.6" style="fill:var(--fig-red);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="376.5" cy="395.7" r="1.4" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="426.5" y1="395.5" x2="419.1" y2="399.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="344.3" y1="323.7" x2="336.9" y2="328.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="426.5" y1="373.3" x2="426.5" y2="351.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="401.6" y1="325.7" x2="426.5" y2="328.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="329.5" cy="399.1" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="328.2" cy="397.7" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="329.5" y1="399.1" x2="329.5" y2="376.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="426.5" y1="351.1" x2="426.5" y2="328.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="329.5" y1="399.1" x2="354.4" y2="402.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="426.5" cy="328.9" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="425.3" cy="327.5" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="329.5" y1="376.9" x2="329.5" y2="354.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="419.1" y1="399.9" x2="411.7" y2="404.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="336.9" y1="328.1" x2="329.5" y2="332.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="378.0" cy="330.7" r="4.6" style="fill:var(--fig-red);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="376.5" cy="329.1" r="1.4" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="426.5" y1="328.9" x2="419.1" y2="333.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="329.5" y1="354.7" x2="329.5" y2="332.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="354.4" y1="402.3" x2="379.3" y2="405.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="329.5" cy="332.5" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="328.2" cy="331.1" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="329.5" y1="332.5" x2="354.4" y2="335.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="411.7" y1="404.3" x2="404.2" y2="408.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="379.3" y1="405.5" x2="404.2" y2="408.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="419.1" y1="333.3" x2="411.7" y2="337.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="404.2" cy="408.7" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="402.9" cy="407.3" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="354.4" y1="335.7" x2="379.3" y2="338.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="404.2" y1="408.7" x2="404.2" y2="386.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="404.2" y1="386.5" x2="404.2" y2="364.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="411.7" y1="337.7" x2="404.2" y2="342.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="379.3" y1="338.9" x2="404.2" y2="342.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="404.2" y1="364.3" x2="404.2" y2="342.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="404.2" cy="342.1" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="402.9" cy="340.7" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <text x="378.0" y="428.0" text-anchor="middle" class="ichem-4-bravais-lattices-sm">C 밑면 중심</text>
+  <g><circle cx="479.8" cy="385.9" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="478.5" cy="384.5" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="479.8" y1="385.9" x2="479.8" y2="363.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="479.8" y1="385.9" x2="504.7" y2="389.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="479.8" y1="385.9" x2="472.3" y2="390.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="479.8" y1="363.7" x2="479.8" y2="341.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="479.8" y1="341.5" x2="479.8" y2="319.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="504.7" y1="389.1" x2="529.6" y2="392.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="479.8" cy="319.3" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="478.5" cy="317.9" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="472.3" y1="390.3" x2="464.9" y2="394.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="479.8" y1="319.3" x2="504.7" y2="322.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="479.8" y1="319.3" x2="472.3" y2="323.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="529.6" y1="392.3" x2="554.5" y2="395.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="554.5" cy="395.5" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="553.3" cy="394.2" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="504.7" y1="322.5" x2="529.6" y2="325.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="554.5" y1="395.5" x2="554.5" y2="373.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="464.9" y1="394.7" x2="457.5" y2="399.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="554.5" y1="395.5" x2="547.1" y2="399.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="472.3" y1="323.7" x2="464.9" y2="328.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="554.5" y1="373.3" x2="554.5" y2="351.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="529.6" y1="325.7" x2="554.5" y2="328.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="457.5" cy="399.1" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="456.2" cy="397.7" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="457.5" y1="399.1" x2="457.5" y2="376.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="554.5" y1="351.1" x2="554.5" y2="328.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="506.0" cy="364.0" r="4.6" style="fill:var(--fig-red);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="504.5" cy="362.4" r="1.4" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="457.5" y1="399.1" x2="482.4" y2="402.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="554.5" cy="328.9" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="553.3" cy="327.5" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="457.5" y1="376.9" x2="457.5" y2="354.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="547.1" y1="399.9" x2="539.7" y2="404.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="464.9" y1="328.1" x2="457.5" y2="332.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="554.5" y1="328.9" x2="547.1" y2="333.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="457.5" y1="354.7" x2="457.5" y2="332.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="482.4" y1="402.3" x2="507.3" y2="405.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="457.5" cy="332.5" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="456.2" cy="331.1" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="457.5" y1="332.5" x2="482.4" y2="335.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="539.7" y1="404.3" x2="532.2" y2="408.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="507.3" y1="405.5" x2="532.2" y2="408.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="547.1" y1="333.3" x2="539.7" y2="337.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="532.2" cy="408.7" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="530.9" cy="407.3" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="482.4" y1="335.7" x2="507.3" y2="338.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="532.2" y1="408.7" x2="532.2" y2="386.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="532.2" y1="386.5" x2="532.2" y2="364.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="539.7" y1="337.7" x2="532.2" y2="342.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="507.3" y1="338.9" x2="532.2" y2="342.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="532.2" y1="364.3" x2="532.2" y2="342.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="532.2" cy="342.1" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="530.9" cy="340.7" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <text x="506.0" y="428.0" text-anchor="middle" class="ichem-4-bravais-lattices-sm">I 체심</text>
+  <g><circle cx="607.8" cy="385.9" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="606.5" cy="384.5" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="607.8" y1="385.9" x2="607.8" y2="363.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="607.8" y1="385.9" x2="632.7" y2="389.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="607.8" y1="385.9" x2="600.3" y2="390.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="607.8" y1="363.7" x2="607.8" y2="341.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="607.8" y1="341.5" x2="607.8" y2="319.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="632.7" y1="389.1" x2="657.6" y2="392.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="607.8" cy="319.3" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="606.5" cy="317.9" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="600.3" y1="390.3" x2="592.9" y2="394.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="607.8" y1="319.3" x2="632.7" y2="322.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="607.8" y1="319.3" x2="600.3" y2="323.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="645.2" cy="357.4" r="4.6" style="fill:var(--fig-red);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="643.7" cy="355.8" r="1.4" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="657.6" y1="392.3" x2="682.5" y2="395.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="596.6" cy="359.2" r="4.6" style="fill:var(--fig-red);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="595.1" cy="357.6" r="1.4" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <g><circle cx="682.5" cy="395.5" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="681.3" cy="394.2" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="632.7" y1="322.5" x2="657.6" y2="325.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="682.5" y1="395.5" x2="682.5" y2="373.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="592.9" y1="394.7" x2="585.5" y2="399.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="634.0" cy="397.3" r="4.6" style="fill:var(--fig-red);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="632.5" cy="395.7" r="1.4" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="682.5" y1="395.5" x2="675.1" y2="399.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="600.3" y1="323.7" x2="592.9" y2="328.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="682.5" y1="373.3" x2="682.5" y2="351.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="657.6" y1="325.7" x2="682.5" y2="328.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="585.5" cy="399.1" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="584.2" cy="397.7" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="585.5" y1="399.1" x2="585.5" y2="376.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="682.5" y1="351.1" x2="682.5" y2="328.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="585.5" y1="399.1" x2="610.4" y2="402.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="682.5" cy="328.9" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="681.3" cy="327.5" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="585.5" y1="376.9" x2="585.5" y2="354.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="675.1" y1="399.9" x2="667.7" y2="404.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="592.9" y1="328.1" x2="585.5" y2="332.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="634.0" cy="330.7" r="4.6" style="fill:var(--fig-red);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="632.5" cy="329.1" r="1.4" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="682.5" y1="328.9" x2="675.1" y2="333.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="585.5" y1="354.7" x2="585.5" y2="332.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="610.4" y1="402.3" x2="635.3" y2="405.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="585.5" cy="332.5" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="584.2" cy="331.1" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <g><circle cx="671.4" cy="368.8" r="4.6" style="fill:var(--fig-red);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="669.9" cy="367.2" r="1.4" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="585.5" y1="332.5" x2="610.4" y2="335.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="667.7" y1="404.3" x2="660.2" y2="408.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="622.8" cy="370.6" r="4.6" style="fill:var(--fig-red);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="621.4" cy="369.0" r="1.4" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="635.3" y1="405.5" x2="660.2" y2="408.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="675.1" y1="333.3" x2="667.7" y2="337.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="660.2" cy="408.7" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="658.9" cy="407.3" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="610.4" y1="335.7" x2="635.3" y2="338.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="660.2" y1="408.7" x2="660.2" y2="386.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="660.2" y1="386.5" x2="660.2" y2="364.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="667.7" y1="337.7" x2="660.2" y2="342.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="635.3" y1="338.9" x2="660.2" y2="342.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="660.2" y1="364.3" x2="660.2" y2="342.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="660.2" cy="342.1" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="658.9" cy="340.7" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <text x="634.0" y="428.0" text-anchor="middle" class="ichem-4-bravais-lattices-sm">F 면심</text>
+  <line x1="10.0" y1="436.0" x2="710.0" y2="436.0" style="stroke:var(--fig-line);stroke-width:0.8;stroke-opacity:0.6"/>
+  <text x="14.0" y="482.0" class="ichem-4-bravais-lattices-b">육방</text>
+  <text x="14.0" y="506.0" class="ichem-4-bravais-lattices-sm">a = b ≠ c</text>
+  <text x="14.0" y="526.0" class="ichem-4-bravais-lattices-sm">α = β = 90°, γ = 120°</text>
+  <line x1="327.3" y1="517.5" x2="313.7" y2="517.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="327.3" cy="517.5" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="326.0" cy="516.1" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="313.7" y1="517.8" x2="300.1" y2="518.2" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="300.1" y1="518.2" x2="286.5" y2="518.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="327.3" y1="517.5" x2="327.3" y2="496.4" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="286.5" cy="518.5" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="285.2" cy="517.1" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="335.1" y1="520.6" x2="327.3" y2="517.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="286.5" y1="518.5" x2="286.5" y2="497.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="294.4" y1="521.6" x2="286.5" y2="518.5" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 2;stroke-linecap:round"/>
+  <line x1="327.3" y1="496.4" x2="327.3" y2="475.2" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="286.5" y1="518.5" x2="280.8" y2="521.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="286.5" y1="497.3" x2="286.5" y2="476.2" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="327.3" y1="475.2" x2="327.3" y2="454.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="342.9" y1="523.7" x2="335.1" y2="520.6" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="286.5" y1="476.2" x2="286.5" y2="455.0" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="327.3" y1="454.1" x2="313.7" y2="454.4" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="327.3" cy="454.1" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="326.0" cy="452.7" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="302.2" y1="524.6" x2="294.4" y2="521.6" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 2;stroke-linecap:round"/>
+  <line x1="313.7" y1="454.4" x2="300.1" y2="454.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="300.1" y1="454.7" x2="286.5" y2="455.0" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="280.8" y1="521.9" x2="275.0" y2="525.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="286.5" cy="455.0" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="285.2" cy="453.7" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="335.1" y1="457.1" x2="327.3" y2="454.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="350.8" y1="526.7" x2="342.9" y2="523.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="294.4" y1="458.1" x2="286.5" y2="455.0" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 2;stroke-linecap:round"/>
+  <line x1="286.5" y1="455.0" x2="280.8" y2="458.4" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="310.0" y1="527.7" x2="302.2" y2="524.6" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 2;stroke-linecap:round"/>
+  <line x1="350.8" y1="526.7" x2="337.2" y2="527.1" style="stroke:var(--fig-ink);stroke-width:2.4;stroke-linecap:round"/>
+  <line x1="337.2" y1="527.1" x2="350.8" y2="526.7" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 2;stroke-linecap:round"/>
+  <line x1="275.0" y1="525.3" x2="269.2" y2="528.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="350.8" cy="526.7" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="349.5" cy="525.4" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="337.2" y1="527.1" x2="323.6" y2="527.4" style="stroke:var(--fig-ink);stroke-width:2.4;stroke-linecap:round"/>
+  <line x1="323.6" y1="527.4" x2="337.2" y2="527.1" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 2;stroke-linecap:round"/>
+  <line x1="342.9" y1="460.2" x2="335.1" y2="457.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="323.6" y1="527.4" x2="310.0" y2="527.7" style="stroke:var(--fig-ink);stroke-width:2.4;stroke-linecap:round"/>
+  <line x1="310.0" y1="527.7" x2="323.6" y2="527.4" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 2;stroke-linecap:round"/>
+  <line x1="350.8" y1="526.7" x2="350.8" y2="505.6" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="350.8" y1="526.7" x2="350.8" y2="505.6" style="stroke:var(--fig-ink);stroke-width:2.4;stroke-linecap:round"/>
+  <g><circle cx="310.0" cy="527.7" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="308.7" cy="526.4" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="302.2" y1="461.2" x2="294.4" y2="458.1" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 2;stroke-linecap:round"/>
+  <line x1="345.0" y1="530.1" x2="350.8" y2="526.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="345.0" y1="530.1" x2="350.8" y2="526.7" style="stroke:var(--fig-ink);stroke-width:2.4;stroke-linecap:round"/>
+  <line x1="310.0" y1="527.7" x2="310.0" y2="506.6" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 2;stroke-linecap:round"/>
+  <line x1="310.0" y1="527.7" x2="310.0" y2="506.6" style="stroke:var(--fig-ink);stroke-width:2.4;stroke-linecap:round"/>
+  <line x1="280.8" y1="458.4" x2="275.0" y2="461.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="269.2" cy="528.7" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="268.0" cy="527.3" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="350.8" y1="505.6" x2="350.8" y2="484.4" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="350.8" y1="505.6" x2="350.8" y2="484.4" style="stroke:var(--fig-ink);stroke-width:2.4;stroke-linecap:round"/>
+  <line x1="310.0" y1="527.7" x2="304.2" y2="531.1" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 2;stroke-linecap:round"/>
+  <line x1="310.0" y1="527.7" x2="304.2" y2="531.1" style="stroke:var(--fig-ink);stroke-width:2.4;stroke-linecap:round"/>
+  <line x1="269.2" y1="528.7" x2="269.2" y2="507.6" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="269.2" y1="528.7" x2="277.1" y2="531.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="310.0" y1="506.6" x2="310.0" y2="485.4" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 2;stroke-linecap:round"/>
+  <line x1="310.0" y1="506.6" x2="310.0" y2="485.4" style="stroke:var(--fig-ink);stroke-width:2.4;stroke-linecap:round"/>
+  <line x1="350.8" y1="463.3" x2="342.9" y2="460.2" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="350.8" y1="484.4" x2="350.8" y2="463.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="350.8" y1="484.4" x2="350.8" y2="463.3" style="stroke:var(--fig-ink);stroke-width:2.4;stroke-linecap:round"/>
+  <line x1="269.2" y1="507.6" x2="269.2" y2="486.4" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="310.0" y1="464.3" x2="302.2" y2="461.2" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 2;stroke-linecap:round"/>
+  <line x1="339.2" y1="533.6" x2="345.0" y2="530.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="339.2" y1="533.6" x2="345.0" y2="530.1" style="stroke:var(--fig-ink);stroke-width:2.4;stroke-linecap:round"/>
+  <line x1="310.0" y1="485.4" x2="310.0" y2="464.3" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 2;stroke-linecap:round"/>
+  <line x1="310.0" y1="485.4" x2="310.0" y2="464.3" style="stroke:var(--fig-ink);stroke-width:2.4;stroke-linecap:round"/>
+  <line x1="337.2" y1="463.6" x2="350.8" y2="463.3" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 2;stroke-linecap:round"/>
+  <line x1="350.8" y1="463.3" x2="337.2" y2="463.6" style="stroke:var(--fig-ink);stroke-width:2.4;stroke-linecap:round"/>
+  <line x1="275.0" y1="461.9" x2="269.2" y2="465.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="350.8" cy="463.3" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="349.5" cy="461.9" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="337.2" y1="463.6" x2="323.6" y2="464.0" style="stroke:var(--fig-ink);stroke-width:2.4;stroke-linecap:round"/>
+  <line x1="323.6" y1="464.0" x2="337.2" y2="463.6" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 2;stroke-linecap:round"/>
+  <line x1="310.0" y1="464.3" x2="323.6" y2="464.0" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 2;stroke-linecap:round"/>
+  <line x1="323.6" y1="464.0" x2="310.0" y2="464.3" style="stroke:var(--fig-ink);stroke-width:2.4;stroke-linecap:round"/>
+  <line x1="304.2" y1="531.1" x2="298.5" y2="534.5" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 2;stroke-linecap:round"/>
+  <line x1="304.2" y1="531.1" x2="298.5" y2="534.5" style="stroke:var(--fig-ink);stroke-width:2.4;stroke-linecap:round"/>
+  <line x1="269.2" y1="486.4" x2="269.2" y2="465.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="310.0" cy="464.3" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="308.7" cy="462.9" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="277.1" y1="531.8" x2="284.9" y2="534.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="345.0" y1="466.7" x2="350.8" y2="463.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="345.0" y1="466.7" x2="350.8" y2="463.3" style="stroke:var(--fig-ink);stroke-width:2.4;stroke-linecap:round"/>
+  <g><circle cx="269.2" cy="465.3" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="268.0" cy="463.9" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="310.0" y1="464.3" x2="304.2" y2="467.7" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 2;stroke-linecap:round"/>
+  <line x1="310.0" y1="464.3" x2="304.2" y2="467.7" style="stroke:var(--fig-ink);stroke-width:2.4;stroke-linecap:round"/>
+  <line x1="333.5" y1="537.0" x2="339.2" y2="533.6" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="333.5" y1="537.0" x2="339.2" y2="533.6" style="stroke:var(--fig-ink);stroke-width:2.4;stroke-linecap:round"/>
+  <line x1="269.2" y1="465.3" x2="277.1" y2="468.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="298.5" y1="534.5" x2="292.7" y2="537.9" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 2;stroke-linecap:round"/>
+  <line x1="298.5" y1="534.5" x2="292.7" y2="537.9" style="stroke:var(--fig-ink);stroke-width:2.4;stroke-linecap:round"/>
+  <line x1="284.9" y1="534.9" x2="292.7" y2="537.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="339.2" y1="470.1" x2="345.0" y2="466.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="339.2" y1="470.1" x2="345.0" y2="466.7" style="stroke:var(--fig-ink);stroke-width:2.4;stroke-linecap:round"/>
+  <line x1="319.9" y1="537.3" x2="333.5" y2="537.0" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="319.9" y1="537.3" x2="333.5" y2="537.0" style="stroke:var(--fig-ink);stroke-width:2.4;stroke-linecap:round"/>
+  <g><circle cx="333.5" cy="537.0" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="332.2" cy="535.6" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="306.3" y1="537.6" x2="319.9" y2="537.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="306.3" y1="537.6" x2="319.9" y2="537.3" style="stroke:var(--fig-ink);stroke-width:2.4;stroke-linecap:round"/>
+  <line x1="292.7" y1="537.9" x2="306.3" y2="537.6" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="292.7" y1="537.9" x2="306.3" y2="537.6" style="stroke:var(--fig-ink);stroke-width:2.4;stroke-linecap:round"/>
+  <line x1="333.5" y1="537.0" x2="333.5" y2="515.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="333.5" y1="537.0" x2="333.5" y2="515.8" style="stroke:var(--fig-ink);stroke-width:2.4;stroke-linecap:round"/>
+  <line x1="304.2" y1="467.7" x2="298.5" y2="471.1" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 2;stroke-linecap:round"/>
+  <line x1="304.2" y1="467.7" x2="298.5" y2="471.1" style="stroke:var(--fig-ink);stroke-width:2.4;stroke-linecap:round"/>
+  <g><circle cx="292.7" cy="537.9" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="291.4" cy="536.6" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="277.1" y1="468.3" x2="284.9" y2="471.4" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="292.7" y1="537.9" x2="292.7" y2="516.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="292.7" y1="537.9" x2="292.7" y2="516.8" style="stroke:var(--fig-ink);stroke-width:2.4;stroke-linecap:round"/>
+  <line x1="333.5" y1="515.8" x2="333.5" y2="494.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="333.5" y1="515.8" x2="333.5" y2="494.7" style="stroke:var(--fig-ink);stroke-width:2.4;stroke-linecap:round"/>
+  <line x1="333.5" y1="473.5" x2="339.2" y2="470.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="333.5" y1="473.5" x2="339.2" y2="470.1" style="stroke:var(--fig-ink);stroke-width:2.4;stroke-linecap:round"/>
+  <line x1="292.7" y1="516.8" x2="292.7" y2="495.6" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="292.7" y1="516.8" x2="292.7" y2="495.6" style="stroke:var(--fig-ink);stroke-width:2.4;stroke-linecap:round"/>
+  <line x1="333.5" y1="494.7" x2="333.5" y2="473.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="333.5" y1="494.7" x2="333.5" y2="473.5" style="stroke:var(--fig-ink);stroke-width:2.4;stroke-linecap:round"/>
+  <line x1="298.5" y1="471.1" x2="292.7" y2="474.5" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 2;stroke-linecap:round"/>
+  <line x1="298.5" y1="471.1" x2="292.7" y2="474.5" style="stroke:var(--fig-ink);stroke-width:2.4;stroke-linecap:round"/>
+  <line x1="284.9" y1="471.4" x2="292.7" y2="474.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="292.7" y1="495.6" x2="292.7" y2="474.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="292.7" y1="495.6" x2="292.7" y2="474.5" style="stroke:var(--fig-ink);stroke-width:2.4;stroke-linecap:round"/>
+  <line x1="319.9" y1="473.8" x2="333.5" y2="473.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="319.9" y1="473.8" x2="333.5" y2="473.5" style="stroke:var(--fig-ink);stroke-width:2.4;stroke-linecap:round"/>
+  <g><circle cx="333.5" cy="473.5" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="332.2" cy="472.2" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="306.3" y1="474.2" x2="319.9" y2="473.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="306.3" y1="474.2" x2="319.9" y2="473.8" style="stroke:var(--fig-ink);stroke-width:2.4;stroke-linecap:round"/>
+  <line x1="292.7" y1="474.5" x2="306.3" y2="474.2" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="292.7" y1="474.5" x2="306.3" y2="474.2" style="stroke:var(--fig-ink);stroke-width:2.4;stroke-linecap:round"/>
+  <g><circle cx="292.7" cy="474.5" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="291.4" cy="473.1" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <text x="369.5" y="503.5" class="ichem-4-bravais-lattices-sm">γ = 120°</text>
+  <text x="310.0" y="560.0" text-anchor="middle" class="ichem-4-bravais-lattices-sm">P (육각기둥 = 세포 3개)</text>
+  <line x1="10.0" y1="568.0" x2="710.0" y2="568.0" style="stroke:var(--fig-line);stroke-width:0.8;stroke-opacity:0.6"/>
+  <text x="14.0" y="614.0" class="ichem-4-bravais-lattices-b">삼방(능면체)</text>
+  <text x="14.0" y="638.0" class="ichem-4-bravais-lattices-sm">a = b = c</text>
+  <text x="14.0" y="658.0" class="ichem-4-bravais-lattices-sm">α = β = γ ≠ 90°</text>
+  <g><circle cx="238.2" cy="638.4" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="236.9" cy="637.0" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="238.2" y1="638.4" x2="239.8" y2="621.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="238.2" y1="638.4" x2="253.8" y2="642.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="238.2" y1="638.4" x2="228.9" y2="643.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="239.8" y1="621.7" x2="241.4" y2="605.0" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="253.8" y1="642.7" x2="269.3" y2="647.0" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="228.9" y1="643.9" x2="219.6" y2="649.4" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="241.4" y1="605.0" x2="243.0" y2="588.2" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="269.3" y1="647.0" x2="284.9" y2="651.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="243.0" cy="588.2" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="241.7" cy="586.9" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <g><circle cx="284.9" cy="651.3" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="283.6" cy="649.9" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="219.6" y1="649.4" x2="210.3" y2="654.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="243.0" y1="588.2" x2="258.6" y2="592.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="284.9" y1="651.3" x2="286.5" y2="634.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="243.0" y1="588.2" x2="233.7" y2="593.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="284.9" y1="651.3" x2="275.6" y2="656.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="210.3" cy="654.9" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="209.0" cy="653.5" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="210.3" y1="654.9" x2="211.9" y2="638.2" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="210.3" y1="654.9" x2="225.9" y2="659.2" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="258.6" y1="592.5" x2="274.1" y2="596.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="286.5" y1="634.5" x2="288.1" y2="617.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="233.7" y1="593.7" x2="224.4" y2="599.2" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="275.6" y1="656.8" x2="266.3" y2="662.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="211.9" y1="638.2" x2="213.5" y2="621.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="225.9" y1="659.2" x2="241.4" y2="663.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="274.1" y1="596.8" x2="289.7" y2="601.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="288.1" y1="617.8" x2="289.7" y2="601.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="289.7" cy="601.1" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="288.4" cy="599.7" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="224.4" y1="599.2" x2="215.1" y2="604.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="266.3" y1="662.3" x2="257.0" y2="667.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="213.5" y1="621.5" x2="215.1" y2="604.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="241.4" y1="663.5" x2="257.0" y2="667.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="289.7" y1="601.1" x2="280.4" y2="606.6" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="215.1" cy="604.7" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="213.8" cy="603.4" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <g><circle cx="257.0" cy="667.8" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="255.7" cy="666.4" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="215.1" y1="604.7" x2="230.7" y2="609.0" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="257.0" y1="667.8" x2="258.6" y2="651.0" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="280.4" y1="606.6" x2="271.1" y2="612.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="230.7" y1="609.0" x2="246.2" y2="613.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="258.6" y1="651.0" x2="260.2" y2="634.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="271.1" y1="612.1" x2="261.8" y2="617.6" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="246.2" y1="613.3" x2="261.8" y2="617.6" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="260.2" y1="634.3" x2="261.8" y2="617.6" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="261.8" cy="617.6" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="260.5" cy="616.2" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <text x="250.0" y="692.0" text-anchor="middle" class="ichem-4-bravais-lattices-sm">R 능면체</text>
+  <line x1="10.0" y1="700.0" x2="710.0" y2="700.0" style="stroke:var(--fig-line);stroke-width:0.8;stroke-opacity:0.6"/>
+  <text x="14.0" y="746.0" class="ichem-4-bravais-lattices-b">단사</text>
+  <text x="14.0" y="770.0" class="ichem-4-bravais-lattices-sm">a ≠ b ≠ c</text>
+  <text x="14.0" y="790.0" class="ichem-4-bravais-lattices-sm">α = γ = 90° ≠ β</text>
+  <line x1="227.7" y1="737.5" x2="231.2" y2="715.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="231.2" cy="715.9" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="229.9" cy="714.5" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="224.2" y1="759.2" x2="227.7" y2="737.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="220.7" y1="780.9" x2="224.2" y2="759.2" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="231.2" y1="715.9" x2="255.1" y2="719.0" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="220.7" cy="780.9" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="219.5" cy="779.5" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="231.2" y1="715.9" x2="223.3" y2="720.6" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="220.7" y1="780.9" x2="244.7" y2="784.0" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="220.7" y1="780.9" x2="212.8" y2="785.6" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="255.1" y1="719.0" x2="279.0" y2="722.0" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="244.7" y1="784.0" x2="268.6" y2="787.0" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="223.3" y1="720.6" x2="215.4" y2="725.2" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="279.0" y1="722.0" x2="303.0" y2="725.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="212.8" y1="785.6" x2="204.9" y2="790.2" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="268.6" y1="787.0" x2="292.5" y2="790.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="299.5" y1="746.8" x2="303.0" y2="725.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="303.0" cy="725.1" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="301.7" cy="723.7" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="296.0" y1="768.4" x2="299.5" y2="746.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="292.5" y1="790.1" x2="296.0" y2="768.4" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="292.5" cy="790.1" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="291.2" cy="788.7" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="303.0" y1="725.1" x2="295.1" y2="729.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="215.4" y1="725.2" x2="207.5" y2="729.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="292.5" y1="790.1" x2="284.6" y2="794.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="204.9" y1="790.2" x2="197.0" y2="794.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="204.0" y1="751.6" x2="207.5" y2="729.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="207.5" cy="729.9" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="206.2" cy="728.5" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="200.5" y1="773.2" x2="204.0" y2="751.6" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="197.0" y1="794.9" x2="200.5" y2="773.2" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="207.5" y1="729.9" x2="231.4" y2="733.0" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="197.0" cy="794.9" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="195.8" cy="793.5" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="295.1" y1="729.8" x2="287.2" y2="734.4" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="197.0" y1="794.9" x2="221.0" y2="798.0" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="284.6" y1="794.8" x2="276.7" y2="799.4" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="231.4" y1="733.0" x2="255.3" y2="736.0" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="221.0" y1="798.0" x2="244.9" y2="801.0" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="287.2" y1="734.4" x2="279.3" y2="739.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="255.3" y1="736.0" x2="279.3" y2="739.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="276.7" y1="799.4" x2="268.8" y2="804.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="244.9" y1="801.0" x2="268.8" y2="804.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="275.8" y1="760.8" x2="279.3" y2="739.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="279.3" cy="739.1" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="278.0" cy="737.8" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="272.3" y1="782.5" x2="275.8" y2="760.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="268.8" y1="804.1" x2="272.3" y2="782.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="268.8" cy="804.1" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="267.5" cy="802.8" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <text x="250.0" y="824.0" text-anchor="middle" class="ichem-4-bravais-lattices-sm">P 단순</text>
+  <line x1="355.7" y1="737.5" x2="359.2" y2="715.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="359.2" cy="715.9" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="357.9" cy="714.5" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="352.2" y1="759.2" x2="355.7" y2="737.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="348.7" y1="780.9" x2="352.2" y2="759.2" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="359.2" y1="715.9" x2="383.1" y2="719.0" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="348.7" cy="780.9" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="347.5" cy="779.5" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="359.2" y1="715.9" x2="351.3" y2="720.6" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="348.7" y1="780.9" x2="372.7" y2="784.0" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="348.7" y1="780.9" x2="340.8" y2="785.6" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="383.1" y1="719.0" x2="407.0" y2="722.0" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="372.7" y1="784.0" x2="396.6" y2="787.0" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="351.3" y1="720.6" x2="343.4" y2="725.2" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="407.0" y1="722.0" x2="431.0" y2="725.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="340.8" y1="785.6" x2="332.9" y2="790.2" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="396.6" y1="787.0" x2="420.5" y2="790.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="427.5" y1="746.8" x2="431.0" y2="725.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="431.0" cy="725.1" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="429.7" cy="723.7" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="424.0" y1="768.4" x2="427.5" y2="746.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="420.5" y1="790.1" x2="424.0" y2="768.4" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="420.5" cy="790.1" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="419.2" cy="788.7" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="431.0" y1="725.1" x2="423.1" y2="729.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="343.4" y1="725.2" x2="335.5" y2="729.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="383.2" cy="727.5" r="4.6" style="fill:var(--fig-red);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="381.8" cy="725.9" r="1.4" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="420.5" y1="790.1" x2="412.6" y2="794.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="332.9" y1="790.2" x2="325.0" y2="794.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="372.8" cy="792.5" r="4.6" style="fill:var(--fig-red);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="371.3" cy="790.9" r="1.4" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="332.0" y1="751.6" x2="335.5" y2="729.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="335.5" cy="729.9" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="334.2" cy="728.5" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="328.5" y1="773.2" x2="332.0" y2="751.6" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="325.0" y1="794.9" x2="328.5" y2="773.2" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="335.5" y1="729.9" x2="359.4" y2="733.0" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="325.0" cy="794.9" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="323.8" cy="793.5" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="423.1" y1="729.8" x2="415.2" y2="734.4" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="325.0" y1="794.9" x2="349.0" y2="798.0" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="412.6" y1="794.8" x2="404.7" y2="799.4" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="359.4" y1="733.0" x2="383.3" y2="736.0" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="349.0" y1="798.0" x2="372.9" y2="801.0" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="415.2" y1="734.4" x2="407.3" y2="739.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="383.3" y1="736.0" x2="407.3" y2="739.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="404.7" y1="799.4" x2="396.8" y2="804.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="372.9" y1="801.0" x2="396.8" y2="804.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="403.8" y1="760.8" x2="407.3" y2="739.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="407.3" cy="739.1" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="406.0" cy="737.8" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="400.3" y1="782.5" x2="403.8" y2="760.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="396.8" y1="804.1" x2="400.3" y2="782.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="396.8" cy="804.1" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="395.5" cy="802.8" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <text x="378.0" y="824.0" text-anchor="middle" class="ichem-4-bravais-lattices-sm">C 밑면 중심</text>
+  <line x1="10.0" y1="832.0" x2="710.0" y2="832.0" style="stroke:var(--fig-line);stroke-width:0.8;stroke-opacity:0.6"/>
+  <text x="14.0" y="878.0" class="ichem-4-bravais-lattices-b">삼사</text>
+  <text x="14.0" y="902.0" class="ichem-4-bravais-lattices-sm">a ≠ b ≠ c</text>
+  <text x="14.0" y="922.0" class="ichem-4-bravais-lattices-sm">α ≠ β ≠ γ</text>
+  <line x1="216.9" y1="913.1" x2="223.0" y2="892.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="216.9" cy="913.1" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="215.6" cy="911.8" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="223.0" y1="892.1" x2="229.0" y2="871.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="216.9" y1="913.1" x2="240.8" y2="915.4" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="229.0" y1="871.1" x2="235.0" y2="850.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="216.9" y1="913.1" x2="209.0" y2="917.8" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="235.0" cy="850.1" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="233.7" cy="848.7" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="235.0" y1="850.1" x2="258.9" y2="852.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="240.8" y1="915.4" x2="264.8" y2="917.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="235.0" y1="850.1" x2="227.1" y2="854.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="258.9" y1="852.3" x2="282.9" y2="854.6" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="264.8" y1="917.7" x2="288.7" y2="919.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="209.0" y1="917.8" x2="201.1" y2="922.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="288.7" y1="919.9" x2="294.7" y2="898.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="288.7" cy="919.9" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="287.4" cy="918.6" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="282.9" y1="854.6" x2="306.8" y2="856.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="294.7" y1="898.9" x2="300.8" y2="877.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="300.8" y1="877.9" x2="306.8" y2="856.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="227.1" y1="854.7" x2="219.2" y2="859.4" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="288.7" y1="919.9" x2="280.8" y2="924.6" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="306.8" cy="856.9" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="305.5" cy="855.5" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="306.8" y1="856.9" x2="298.9" y2="861.5" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="201.1" y1="922.5" x2="193.2" y2="927.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="219.2" y1="859.4" x2="211.3" y2="864.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="280.8" y1="924.6" x2="272.9" y2="929.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="193.2" y1="927.1" x2="199.2" y2="906.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="193.2" cy="927.1" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="191.9" cy="925.8" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="199.2" y1="906.1" x2="205.3" y2="885.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="193.2" y1="927.1" x2="217.1" y2="929.4" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="205.3" y1="885.1" x2="211.3" y2="864.1" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="298.9" y1="861.5" x2="291.0" y2="866.2" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="211.3" cy="864.1" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="210.0" cy="862.7" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="211.3" y1="864.1" x2="235.2" y2="866.3" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="217.1" y1="929.4" x2="241.1" y2="931.7" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="272.9" y1="929.3" x2="265.0" y2="933.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="235.2" y1="866.3" x2="259.2" y2="868.6" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="241.1" y1="931.7" x2="265.0" y2="933.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="291.0" y1="866.2" x2="283.1" y2="870.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="265.0" y1="933.9" x2="271.0" y2="912.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="265.0" cy="933.9" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="263.7" cy="932.6" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <line x1="259.2" y1="868.6" x2="283.1" y2="870.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="271.0" y1="912.9" x2="277.0" y2="891.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <line x1="277.0" y1="891.9" x2="283.1" y2="870.9" style="stroke:var(--fig-line);stroke-width:1.5;stroke-linecap:round"/>
+  <g><circle cx="283.1" cy="870.9" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.9;stroke-opacity:0.55"/><circle cx="281.8" cy="869.5" r="1.2" style="fill:var(--fig-panel);fill-opacity:0.45;stroke:none"/></g>
+  <text x="250.0" y="956.0" text-anchor="middle" class="ichem-4-bravais-lattices-sm">P 단순</text>
+</svg>
