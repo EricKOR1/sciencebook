@@ -25,7 +25,7 @@
 
 | 단계 | 무엇을 하나? |
 |---|---|
-| STEP 1. 이전 학습 다시 보기 | 분자 간 힘(일반화학), $k$·$\alpha$·$R_\mathrm{s}$·$N$·$H$와 반 딤터 식(분석화학 9), ESI와 사중극자(분석화학 8), 통계와 검정 곡선(분석화학 1) |
+| STEP 1. 이전 학습 다시 보기 | 분자 간 힘(일반화학), $k$·$\alpha$·$R_s$·$N$·$H$와 반 딤터 식(분석화학 9), ESI와 사중극자(분석화학 8), 통계와 검정 곡선(분석화학 1) |
 | STEP 2. 기초 다지기 | 크로마토그래피의 기호 되짚기, 이동도와 전기장, 확산 $\sigma^2 = 2Dt$, 검출 한계의 통계 |
 | STEP 3. 핵심 개념 | 작은 입자와 압력 → 정상·역상·HILIC → 용리 세기와 기울기 → 장치와 검출기 → LC–MS → 이온 교환 → 크기 배제·친화 → 전기 영동 이동도와 전기 삼투 → 단수·주입·분리 방식 → 시료 전처리 → 분석법 검증 → 품질 관리 |
 | STEP 4. 오개념 바로잡기 | "유기 용매를 늘리면 분리가 좋아진다", "중성 분자는 전기 영동에서 움직이지 않는다", "$r^2 = 0.999$면 선형이다" 같은 착각 |
@@ -68,7 +68,7 @@ flowchart LR
 | 이전 단원 | 그때 배운 것 | 이 단원에서 확장되는 것 |
 |---|---|---|
 | 일반화학 「분자 간 힘과 액체·고체·용액」 | 쌍극자 힘·수소 결합·분산력, "비슷한 것이 비슷한 것을 녹인다" | 정지상–용질–이동상 사이의 분자 간 힘의 경쟁이 머무름을 정한다(역상·정상·HILIC) |
-| 분석화학 「분리의 원리와 기체 크로마토그래피」 | $k$, $\alpha$, $R_\mathrm{s}$, $N$, $H$, 반 딤터 식 $H = A + B/u + Cu$, 내부 표준 | 반 딤터 식의 각 항을 입자 지름으로 나타내 HPLC 칼럼을 설계, 용매 조성으로 $k$와 $\alpha$를 조절 |
+| 분석화학 「분리의 원리와 기체 크로마토그래피」 | $k$, $\alpha$, $R_s$, $N$, $H$, 반 딤터 식 $H = A + B/u + Cu$, 내부 표준 | 반 딤터 식의 각 항을 입자 지름으로 나타내 HPLC 칼럼을 설계, 용매 조성으로 $k$와 $\alpha$를 조절 |
 | 분석화학 「원자 분광법과 질량 분석법」 | ESI·사중극자·TOF, 질량 대 전하 비 | 액체 흐름을 질량 분석기에 잇는 접속, 삼중 사중극자의 선택 반응 감시 |
 | 분석화학 「산·염기 평형과 적정」 | 분율 조성 $\alpha_\mathrm{HA}$, 등전점 | 이온화하는 용질의 머무름과 이동도가 pH에 따라 바뀐다 |
 | 물리화학 「화학 평형과 전기화학」 | 전해질, 이온 분위기, 전기 이중층(맛보기) | 실리카 벽의 전기 이중층이 전기 삼투 흐름을 만든다 |
@@ -104,20 +104,20 @@ flowchart LR
 
 ### 디딤돌 1. 크로마토그래피의 기호 되짚기
 
-분석화학 「분리의 원리와 기체 크로마토그래피」에서 정의한 양을 같은 기호로 쓴다. 칼럼 길이 $L$, 머무르지 않는 물질이 나오는 시간(**불감 시간**) $t_\mathrm{M}$, 용질의 머무름 시간 $t_\mathrm{R}$, 봉우리 바닥 너비 $w$(봉우리 표준 편차 $\sigma$의 4배)이다.
+분석화학 「분리의 원리와 기체 크로마토그래피」에서 정의한 양을 같은 기호로 쓴다. 칼럼 길이 $L$, 머무르지 않는 물질이 나오는 시간(**불감 시간**) $t_M$, 용질의 머무름 시간 $t_R$, 봉우리 바닥 너비 $w$(봉우리 표준 편차 $\sigma$의 4배)이다.
 
 | 양 | 식 | 뜻 |
 |---|---|---|
-| 머무름 인자 | $k = \dfrac{t_\mathrm{R} - t_\mathrm{M}}{t_\mathrm{M}}$ | 정지상에 있는 양 ÷ 이동상에 있는 양 |
+| 머무름 인자 | $k = \dfrac{t_R - t_M}{t_M}$ | 정지상에 있는 양 ÷ 이동상에 있는 양 |
 | 선택 인자 | $\alpha = \dfrac{k_2}{k_1}$ ($k_2 > k_1$) | 두 용질의 머무름 비 — 화학이 정한다 |
-| 이론단 수 | $N = 16\left(\dfrac{t_\mathrm{R}}{w}\right)^2 = 5.55\left(\dfrac{t_\mathrm{R}}{w_{1/2}}\right)^2$ | 봉우리가 얼마나 좁은가 — 칼럼의 물리가 정한다 |
+| 이론단 수 | $N = 16\left(\dfrac{t_R}{w}\right)^2 = 5.55\left(\dfrac{t_R}{w_{1/2}}\right)^2$ | 봉우리가 얼마나 좁은가 — 칼럼의 물리가 정한다 |
 | 단 높이 | $H = \dfrac{L}{N} = \dfrac{\sigma_L^2}{L}$ | 단위 길이당 띠의 분산 |
-| 분리도 | $R_\mathrm{s} = \dfrac{\Delta t_\mathrm{R}}{w_\text{평균}} \approx \dfrac{\sqrt{N}}{4}\cdot\dfrac{\alpha-1}{\alpha}\cdot\dfrac{k_2}{1+k_2}$ | 1.5 이상이면 기준선 분리 |
+| 분리도 | $R_s = \dfrac{\Delta t_R}{w_\text{평균}} \approx \dfrac{\sqrt{N}}{4}\cdot\dfrac{\alpha-1}{\alpha}\cdot\dfrac{k_2}{1+k_2}$ | 1.5 이상이면 기준선 분리 |
 | 반 딤터 식 | $H = A + \dfrac{B}{u} + Cu$ | 소용돌이 확산 + 세로 확산 + 질량 전달 |
 
 분리도 식의 세 인수는 각각 **효율**($N$), **선택성**($\alpha$), **머무름**($k$)이다. 이 단원에서 HPLC 칼럼의 입자 크기는 $N$을, 용매와 정지상의 선택은 $\alpha$와 $k$를 다룬다.
 
-**예** 어떤 봉우리가 $t_\mathrm{R} = 5.00\ \mathrm{min}$, $w = 0.200\ \mathrm{min}$이면 $N = 16(25.0)^2 = 1.00\times10^4$이다. 칼럼이 15.0 cm이면 $H = 150\ \mathrm{mm}/10\,000 = 15\ \mu\mathrm{m}$이다.
+**예** 어떤 봉우리가 $t_R = 5.00\ \mathrm{min}$, $w = 0.200\ \mathrm{min}$이면 $N = 16(25.0)^2 = 1.00\times10^4$이다. 칼럼이 15.0 cm이면 $H = 150\ \mathrm{mm}/10\,000 = 15\ \mu\mathrm{m}$이다.
 
 ### 디딤돌 2. 이동도와 전기장 — 속도는 장에 비례한다
 
@@ -145,7 +145,7 @@ $$
 
 ### 디딤돌 4. 검출 한계와 정량 한계의 통계
 
-분석화학 「분석 과정과 측정 자료의 통계 처리」에서 검정 곡선(검량선이라고도 한다) $y = mx + b$와 검출 한계를 다루었다. 이 단원에서는 검증 지침에서 널리 쓰는 꼴을 쓴다.
+분석화학 「분석 과정과 측정 자료의 통계 처리」 ⑨에서 검정 곡선 $y = mx + b$의 기울기로 LOD $= 3s/m$, LOQ $= 10s/m$을 정의했다. 의약품 분석법 검증의 국제 지침은 같은 생각에서 계수 3 대신 3.3을 쓰므로(정규 분포에서 거짓 양성과 거짓 음성을 함께 약 5 %로 묶는 값), 검증을 다루는 이 단원에서는 다음 꼴을 쓴다. 계수만 다를 뿐 뜻은 같다.
 
 $$
 \text{LOD} = \frac{3.3\,s}{m}, \qquad \text{LOQ} = \frac{10\,s}{m}
@@ -223,12 +223,12 @@ $$
 
 #### 예제 1 — 같은 단수를 얻는 두 칼럼
 
-위 표의 조건에서 (가) 5 μm 입자, 길이 15.0 cm 칼럼과 (나) 1.7 μm 입자, 길이 5.0 cm 칼럼을 각각 최적 유속으로 쓴다. 두 칼럼의 이론단 수, 불감 시간 $t_\mathrm{M} = L/u$, 압력 강하를 비교하시오. ($\phi = 1000$, $\eta = 1.0\ \mathrm{mPa\cdot s}$)
+위 표의 조건에서 (가) 5 μm 입자, 길이 15.0 cm 칼럼과 (나) 1.7 μm 입자, 길이 5.0 cm 칼럼을 각각 최적 유속으로 쓴다. 두 칼럼의 이론단 수, 불감 시간 $t_M = L/u$, 압력 강하를 비교하시오. ($\phi = 1000$, $\eta = 1.0\ \mathrm{mPa\cdot s}$)
 
 **풀이**
-(가) $N = 0.150\ \mathrm{m}/9.47\times10^{-6}\ \mathrm{m} = 1.58\times10^4$, $t_\mathrm{M} = 150\ \mathrm{mm}/0.894\ \mathrm{mm/s} = 168\ \mathrm{s}$
+(가) $N = 0.150\ \mathrm{m}/9.47\times10^{-6}\ \mathrm{m} = 1.58\times10^4$, $t_M = 150\ \mathrm{mm}/0.894\ \mathrm{mm/s} = 168\ \mathrm{s}$
 $\Delta p = \dfrac{1000\times1.0\times10^{-3}\times0.150\times0.894\times10^{-3}}{(5\times10^{-6})^2} = 5.4\times10^6\ \mathrm{Pa} = 54\ \mathrm{bar}$
-(나) $N = 0.050/3.22\times10^{-6} = 1.55\times10^4$, $t_\mathrm{M} = 50/2.63 = 19\ \mathrm{s}$
+(나) $N = 0.050/3.22\times10^{-6} = 1.55\times10^4$, $t_M = 50/2.63 = 19\ \mathrm{s}$
 $\Delta p = \dfrac{1000\times1.0\times10^{-3}\times0.050\times2.63\times10^{-3}}{(1.7\times10^{-6})^2} = 4.6\times10^7\ \mathrm{Pa} = 455\ \mathrm{bar}$
 
 **의미** 단수는 거의 같은데(약 1.6만), 분석 시간은 약 9분의 1, 압력은 약 8.5배이다. 압력비는 $(L_\text{나}/L_\text{가})(u_\text{나}/u_\text{가})(d_\text{가}/d_\text{나})^2 = (1/3)(2.94)(8.65) = 8.5$로 확인된다. UHPLC는 압력을 지불하고 **시간**을 산다. 용매 소비도 그만큼 줄어든다.
@@ -350,11 +350,11 @@ $k_\mathrm{w}$는 순수한 물에서 외삽한 머무름 인자, $S$는 용질�
 
 #### 예제 3 — 등용매 조건 고르기
 
-두 용질이 역상 칼럼($N = 1.00\times10^4$, $t_\mathrm{M} = 1.00\ \mathrm{min}$)에서 다음 모형을 따른다(모의 자료). A: $\log k = 2.6 - 3.6\varphi$, B: $\log k = 3.2 - 4.6\varphi$. $\varphi = 0.50$, $0.55$, $0.60$, $0.65$, $0.70$에서 $t_\mathrm{R}$와 $R_\mathrm{s}$를 구하고, "$1 \le k$, $R_\mathrm{s} \ge 1.5$"를 만족하며 가장 빨리 끝나는 조건을 고르시오. (봉우리 너비 $w = 4t_\mathrm{R}/\sqrt{N}$)
+두 용질이 역상 칼럼($N = 1.00\times10^4$, $t_M = 1.00\ \mathrm{min}$)에서 다음 모형을 따른다(모의 자료). A: $\log k = 2.6 - 3.6\varphi$, B: $\log k = 3.2 - 4.6\varphi$. $\varphi = 0.50$, $0.55$, $0.60$, $0.65$, $0.70$에서 $t_R$와 $R_s$를 구하고, "$1 \le k$, $R_s \ge 1.5$"를 만족하며 가장 빨리 끝나는 조건을 고르시오. (봉우리 너비 $w = 4t_R/\sqrt{N}$)
 
-**풀이** 각 $\varphi$에서 $k$를 구하고 $t_\mathrm{R} = t_\mathrm{M}(1+k)$, $w = 0.04\,t_\mathrm{R}$, $R_\mathrm{s} = \lvert\Delta t_\mathrm{R}\rvert/w_\text{평균}$으로 계산한다.
+**풀이** 각 $\varphi$에서 $k$를 구하고 $t_R = t_M(1+k)$, $w = 0.04\,t_R$, $R_s = \lvert\Delta t_R\rvert/w_\text{평균}$으로 계산한다.
 
-| $\varphi$ | $k_\mathrm{A}$ | $k_\mathrm{B}$ | $t_\mathrm{R,A}$ (min) | $t_\mathrm{R,B}$ (min) | $R_\mathrm{s}$ | 판정 |
+| $\varphi$ | $k_\mathrm{A}$ | $k_\mathrm{B}$ | $t_{R,\mathrm{A}}$ (min) | $t_{R,\mathrm{B}}$ (min) | $R_s$ | 판정 |
 |---|---|---|---|---|---|---|
 | 0.50 | 6.31 | 7.94 | 7.31 | 8.94 | 5.0 | 가능(느림) |
 | 0.55 | 4.17 | 4.68 | 5.17 | 5.68 | 2.3 | 가능 |
@@ -766,7 +766,7 @@ $$
 MEKC에서 중성 분자는 전기 삼투 흐름 표지($t_0$)와 미셀 표지($t_\mathrm{mc}$) 사이에서만 나온다(**용리 창**). 머무름 인자는 미셀이 움직인다는 점을 보정해
 
 $$
-k = \frac{t_\mathrm{R} - t_0}{t_0\,(1 - t_\mathrm{R}/t_\mathrm{mc})}
+k = \frac{t_R - t_0}{t_0\,(1 - t_R/t_\mathrm{mc})}
 $$
 
 이다($t_\mathrm{mc} \to \infty$이면 보통의 크로마토그래피 식으로 돌아간다).
@@ -777,7 +777,7 @@ $$
 
 1. (O/X) 모세관 전기 영동에서 같은 전압으로 관을 2배 길게 하면 이론단 수가 2배가 된다.
 2. 빈칸: 전기 삼투 흐름의 속도 윤곽은 (    ) 모양이어서 흐름 자체가 띠를 넓히지 않는다.
-3. MEKC에서 $t_0 = 2.0\ \mathrm{min}$, $t_\mathrm{mc} = 10.0\ \mathrm{min}$, 중성 분석물 $t_\mathrm{R} = 5.0\ \mathrm{min}$일 때 $k$는?
+3. MEKC에서 $t_0 = 2.0\ \mathrm{min}$, $t_\mathrm{mc} = 10.0\ \mathrm{min}$, 중성 분석물 $t_R = 5.0\ \mathrm{min}$일 때 $k$는?
 4. DNA 조각을 크기에 따라 가르는 데 쓰는 CE 방식은?
 
 <details>
@@ -1087,23 +1087,23 @@ $u_\mathrm{c} = 0.0267\times8.46 = 0.226\ \mathrm{mg/kg}$, $U = 2\times0.226 = 0
 **준비물** 스프레드시트 프로그램
 
 **과정**
-1. 네 성분의 $\log k_\mathrm{w}$, $S$를 입력한다(예: (2.6, 3.6), (3.2, 4.6), (2.0, 3.0), (3.8, 5.0)). $t_\mathrm{M} = 1.00\ \mathrm{min}$, $N = 10\,000$.
-2. $\varphi$를 0.30~0.80에서 0.05 간격으로 바꾸며 각 성분의 $k$, $t_\mathrm{R}$, $w = 4t_\mathrm{R}/\sqrt{N}$을 계산한다.
-3. $t_\mathrm{R}$ 순으로 정렬해 이웃한 쌍의 $R_\mathrm{s}$를 계산하고, 가장 작은 $R_\mathrm{s}$(임계 쌍)를 $\varphi$에 대해 그린다.
-4. 시간 축에 가우스 함수 $y = \sum_i \exp[-(t - t_{\mathrm{R},i})^2/2\sigma_i^2]$를 더해 크로마토그램을 그린다.
+1. 네 성분의 $\log k_\mathrm{w}$, $S$를 입력한다(예: (2.6, 3.6), (3.2, 4.6), (2.0, 3.0), (3.8, 5.0)). $t_M = 1.00\ \mathrm{min}$, $N = 10\,000$.
+2. $\varphi$를 0.30~0.80에서 0.05 간격으로 바꾸며 각 성분의 $k$, $t_R$, $w = 4t_R/\sqrt{N}$을 계산한다.
+3. $t_R$ 순으로 정렬해 이웃한 쌍의 $R_s$를 계산하고, 가장 작은 $R_s$(임계 쌍)를 $\varphi$에 대해 그린다.
+4. 시간 축에 가우스 함수 $y = \sum_i \exp[-(t - t_{R,i})^2/2\sigma_i^2]$를 더해 크로마토그램을 그린다.
 5. $N$을 5000과 20000으로 바꿔 3을 반복한다.
 
 **결과 기록**
 
-| $N$ | 최소 $R_\mathrm{s} \ge 1.5$이고 모든 $k \ge 1$인 $\varphi$ 범위 | 그중 가장 빨리 끝나는 $\varphi$ | 마지막 봉우리 시간 (min) |
+| $N$ | 최소 $R_s \ge 1.5$이고 모든 $k \ge 1$인 $\varphi$ 범위 | 그중 가장 빨리 끝나는 $\varphi$ | 마지막 봉우리 시간 (min) |
 |---|---|---|---|
 | 5000 | | | |
 | 10000 | | | |
 | 20000 | | | |
 
 **생각해 보기**
-1. 임계 쌍의 $R_\mathrm{s}$–$\varphi$ 그래프에 0으로 떨어지는 점이 생기는 까닭은?
-2. $N$을 4배로 하면 $R_\mathrm{s}$는 몇 배가 되는가? 입자 크기로 $N$을 4배로 만드는 대가는?
+1. 임계 쌍의 $R_s$–$\varphi$ 그래프에 0으로 떨어지는 점이 생기는 까닭은?
+2. $N$을 4배로 하면 $R_s$는 몇 배가 되는가? 입자 크기로 $N$을 4배로 만드는 대가는?
 3. 어떤 $\varphi$에서도 조건을 만족하지 못하면 무엇을 바꿔야 하는가(용매의 종류, 기울기, 정지상)?
 
 ### 활동 B. (실험) 음료 속 카페인의 HPLC 정량과 간이 검증
@@ -1142,16 +1142,16 @@ $u_\mathrm{c} = 0.0267\times8.46 = 0.226\ \mathrm{mg/kg}$, $U = 2\times0.226 = 0
 
 ### 기본
 
-**1.** 길이 15.0 cm인 HPLC 칼럼에서 $t_\mathrm{M} = 1.20\ \mathrm{min}$이고, 두 봉우리가 $t_\mathrm{R} = 6.00\ \mathrm{min}$($w = 0.240\ \mathrm{min}$), $6.60\ \mathrm{min}$($w = 0.264\ \mathrm{min}$)에 나왔다. 두 성분의 $k$, $\alpha$, 첫 봉우리의 $N$과 $H$, $R_\mathrm{s}$를 구하시오.
+**1.** 길이 15.0 cm인 HPLC 칼럼에서 $t_M = 1.20\ \mathrm{min}$이고, 두 봉우리가 $t_R = 6.00\ \mathrm{min}$($w = 0.240\ \mathrm{min}$), $6.60\ \mathrm{min}$($w = 0.264\ \mathrm{min}$)에 나왔다. 두 성분의 $k$, $\alpha$, 첫 봉우리의 $N$과 $H$, $R_s$를 구하시오.
 
 <!-- 그림 요청: 문제 1의 크로마토그램. 가로축 시간 0~8 min, 세로축 검출기 신호. t_M = 1.20 min에 작은 불감 시간 표시, 가우스 봉우리 두 개: 6.00 min(바닥 너비 0.240 min), 6.60 min(바닥 너비 0.264 min). 각 봉우리에 접선을 그어 바닥 너비 w를 재는 방법을 표시하되 계산 결과(k, N, R_s)는 적지 않는다. -->
 
 <details>
 <summary>정답 및 해설</summary>
 
-**정답** $k_1 = 4.00$, $k_2 = 4.50$, $\alpha = 1.125$, $N = 1.00\times10^4$, $H = 15\ \mu\mathrm{m}$, $R_\mathrm{s} = 2.4$
+**정답** $k_1 = 4.00$, $k_2 = 4.50$, $\alpha = 1.125$, $N = 1.00\times10^4$, $H = 15\ \mu\mathrm{m}$, $R_s = 2.4$
 
-$k = (t_\mathrm{R} - t_\mathrm{M})/t_\mathrm{M}$: $4.80/1.20 = 4.00$, $5.40/1.20 = 4.50$. $\alpha = 4.50/4.00$. $N = 16(6.00/0.240)^2 = 1.00\times10^4$, $H = 150\ \mathrm{mm}/10^4 = 15\ \mu\mathrm{m}$. $R_\mathrm{s} = 0.60/0.252 = 2.38$ — 기준선 분리이다.
+$k = (t_R - t_M)/t_M$: $4.80/1.20 = 4.00$, $5.40/1.20 = 4.50$. $\alpha = 4.50/4.00$. $N = 16(6.00/0.240)^2 = 1.00\times10^4$, $H = 150\ \mathrm{mm}/10^4 = 15\ \mu\mathrm{m}$. $R_s = 0.60/0.252 = 2.38$ — 기준선 분리이다.
 
 </details>
 
@@ -1276,15 +1276,15 @@ $\mu_\mathrm{ep} = \mu_\mathrm{A^-}\alpha_\mathrm{A^-}$, $\alpha_\mathrm{A^-} = 
 
 ### 실력 다지기
 
-**12.** 모세관 전기 영동($L_\mathrm{t} = 60.0\ \mathrm{cm}$, $L_\mathrm{d} = 50.0\ \mathrm{cm}$, 25.0 kV)에서 두 양이온의 겉보기 이동도가 $6.00\times10^{-4}$, $6.10\times10^{-4}\ \mathrm{cm^2/(V\cdot s)}$이고 확산 계수는 $1.0\times10^{-9}\ \mathrm{m^2/s}$이다. 분리도는 $R_\mathrm{s} = \dfrac{\sqrt{N}}{4}\cdot\dfrac{\Delta\mu}{\mu_\text{평균}}$로 쓸 수 있다. (1) 평균 이동도로 $N$과 $R_\mathrm{s}$를 구하시오. (2) 전압만 바꿔 $R_\mathrm{s} = 1.5$로 낮추면 분석 시간을 줄일 수 있다. 필요한 최소 전압은?
+**12.** 모세관 전기 영동($L_\mathrm{t} = 60.0\ \mathrm{cm}$, $L_\mathrm{d} = 50.0\ \mathrm{cm}$, 25.0 kV)에서 두 양이온의 겉보기 이동도가 $6.00\times10^{-4}$, $6.10\times10^{-4}\ \mathrm{cm^2/(V\cdot s)}$이고 확산 계수는 $1.0\times10^{-9}\ \mathrm{m^2/s}$이다. 분리도는 $R_s = \dfrac{\sqrt{N}}{4}\cdot\dfrac{\Delta\mu}{\mu_\text{평균}}$로 쓸 수 있다. (1) 평균 이동도로 $N$과 $R_s$를 구하시오. (2) 전압만 바꿔 $R_s = 1.5$로 낮추면 분석 시간을 줄일 수 있다. 필요한 최소 전압은?
 
 <details>
 <summary>정답 및 해설</summary>
 
-**정답** (1) $N = 6.3\times10^5$, $R_\mathrm{s} = 3.3$ (2) 약 5.2 kV
+**정답** (1) $N = 6.3\times10^5$, $R_s = 3.3$ (2) 약 5.2 kV
 
-(1) $N = \dfrac{\mu V}{2D}\cdot\dfrac{L_\mathrm{d}}{L_\mathrm{t}} = \dfrac{6.05\times10^{-8}\times25\,000}{2\times10^{-9}}\times\dfrac{5}{6} = 6.30\times10^5$, $R_\mathrm{s} = \dfrac{794}{4}\times\dfrac{0.10}{6.05} = 3.28$
-(2) $N \propto V$이므로 $R_\mathrm{s} \propto \sqrt{V}$. $V = 25.0\times(1.5/3.28)^2 = 5.2\ \mathrm{kV}$. 그러나 이동 시간은 $1/V$에 비례해 약 4.8배 **길어진다.** 전압을 낮추면 분리도와 시간을 모두 잃으므로, 실제로는 줄열이 허락하는 한 높은 전압을 쓰고 남는 분리도는 모세관을 짧게 해 시간으로 바꾼다($N$은 길이와 무관).
+(1) $N = \dfrac{\mu V}{2D}\cdot\dfrac{L_\mathrm{d}}{L_\mathrm{t}} = \dfrac{6.05\times10^{-8}\times25\,000}{2\times10^{-9}}\times\dfrac{5}{6} = 6.30\times10^5$, $R_s = \dfrac{794}{4}\times\dfrac{0.10}{6.05} = 3.28$
+(2) $N \propto V$이므로 $R_s \propto \sqrt{V}$. $V = 25.0\times(1.5/3.28)^2 = 5.2\ \mathrm{kV}$. 그러나 이동 시간은 $1/V$에 비례해 약 4.8배 **길어진다.** 전압을 낮추면 분리도와 시간을 모두 잃으므로, 실제로는 줄열이 허락하는 한 높은 전압을 쓰고 남는 분리도는 모세관을 짧게 해 시간으로 바꾼다($N$은 길이와 무관).
 
 </details>
 
@@ -1340,21 +1340,21 @@ $\mu_\mathrm{ep} = \mu_\mathrm{A^-}\alpha_\mathrm{A^-}$, $\alpha_\mathrm{A^-} = 
 
 </details>
 
-**17. [유도·설계]** 환산 반 딤터 식 $h = 1 + 2/\nu + 0.1\nu$를 따르는 칼럼을 최적 유속($\nu_\text{최적}$, $h_\text{최소}$)으로 쓴다. $\Delta p = \phi\eta Lu/d_\mathrm{p}^2$, $L = Nh_\text{최소}d_\mathrm{p}$, $u = \nu_\text{최적}D_\mathrm{m}/d_\mathrm{p}$이다. (1) 정해진 단수 $N$을 정해진 최대 압력 $\Delta p$에서 얻을 때, 쓸 수 있는 가장 작은 입자 지름과 그때의 불감 시간 $t_\mathrm{M}$을 식으로 구하고, $t_\mathrm{M}$이 $D_\mathrm{m}$과 무관함을 보이시오. (2) $N = 20\,000$, $\Delta p = 600\ \mathrm{bar}$, $\phi = 1000$, $\eta = 1.0\ \mathrm{mPa\cdot s}$, $D_\mathrm{m} = 1.0\times10^{-9}\ \mathrm{m^2/s}$일 때 $d_\mathrm{p}$, $L$, $t_\mathrm{M}$을 구하시오. (3) 최대 압력을 1200 bar로 높이면 $t_\mathrm{M}$은? 5 μm 입자로 같은 단수를 얻으면 $t_\mathrm{M}$은?
+**17. [유도·설계]** 환산 반 딤터 식 $h = 1 + 2/\nu + 0.1\nu$를 따르는 칼럼을 최적 유속($\nu_\text{최적}$, $h_\text{최소}$)으로 쓴다. $\Delta p = \phi\eta Lu/d_\mathrm{p}^2$, $L = Nh_\text{최소}d_\mathrm{p}$, $u = \nu_\text{최적}D_\mathrm{m}/d_\mathrm{p}$이다. (1) 정해진 단수 $N$을 정해진 최대 압력 $\Delta p$에서 얻을 때, 쓸 수 있는 가장 작은 입자 지름과 그때의 불감 시간 $t_M$을 식으로 구하고, $t_M$이 $D_\mathrm{m}$과 무관함을 보이시오. (2) $N = 20\,000$, $\Delta p = 600\ \mathrm{bar}$, $\phi = 1000$, $\eta = 1.0\ \mathrm{mPa\cdot s}$, $D_\mathrm{m} = 1.0\times10^{-9}\ \mathrm{m^2/s}$일 때 $d_\mathrm{p}$, $L$, $t_M$을 구하시오. (3) 최대 압력을 1200 bar로 높이면 $t_M$은? 5 μm 입자로 같은 단수를 얻으면 $t_M$은?
 
 <details>
 <summary>정답 및 해설</summary>
 
-**정답** (1) $d_\mathrm{p}^2 = \phi\eta Nh\nu D_\mathrm{m}/\Delta p$, $t_\mathrm{M} = N^2h^2\phi\eta/\Delta p$ (2) $d_\mathrm{p} = 1.7\ \mu\mathrm{m}$, $L = 64\ \mathrm{mm}$, $t_\mathrm{M} = 24\ \mathrm{s}$ (3) 12 s, 약 210 s
+**정답** (1) $d_\mathrm{p}^2 = \phi\eta Nh\nu D_\mathrm{m}/\Delta p$, $t_M = N^2h^2\phi\eta/\Delta p$ (2) $d_\mathrm{p} = 1.7\ \mu\mathrm{m}$, $L = 64\ \mathrm{mm}$, $t_M = 24\ \mathrm{s}$ (3) 12 s, 약 210 s
 
-(1) $\Delta p = \dfrac{\phi\eta(Nhd_\mathrm{p})(\nu D_\mathrm{m}/d_\mathrm{p})}{d_\mathrm{p}^2} = \dfrac{\phi\eta Nh\nu D_\mathrm{m}}{d_\mathrm{p}^2}$이므로 $d_\mathrm{p}^2 = \phi\eta Nh\nu D_\mathrm{m}/\Delta p$. $t_\mathrm{M} = \dfrac{L}{u} = \dfrac{Nhd_\mathrm{p}^2}{\nu D_\mathrm{m}}$에 대입하면 $t_\mathrm{M} = \dfrac{N^2h^2\phi\eta}{\Delta p}$ — $\nu$와 $D_\mathrm{m}$이 약분된다.
-(2) $h = 1.894$, $\nu = 4.472$. $d_\mathrm{p}^2 = \dfrac{1000\times10^{-3}\times20\,000\times1.894\times4.472\times10^{-9}}{6.0\times10^7} = 2.82\times10^{-12}$ → $d_\mathrm{p} = 1.68\ \mu\mathrm{m}$. $L = 20\,000\times1.894\times1.68\ \mu\mathrm{m} = 63.7\ \mathrm{mm}$, $t_\mathrm{M} = \dfrac{(20\,000)^2(1.894)^2(1.0)}{6.0\times10^7} = 23.9\ \mathrm{s}$
+(1) $\Delta p = \dfrac{\phi\eta(Nhd_\mathrm{p})(\nu D_\mathrm{m}/d_\mathrm{p})}{d_\mathrm{p}^2} = \dfrac{\phi\eta Nh\nu D_\mathrm{m}}{d_\mathrm{p}^2}$이므로 $d_\mathrm{p}^2 = \phi\eta Nh\nu D_\mathrm{m}/\Delta p$. $t_M = \dfrac{L}{u} = \dfrac{Nhd_\mathrm{p}^2}{\nu D_\mathrm{m}}$에 대입하면 $t_M = \dfrac{N^2h^2\phi\eta}{\Delta p}$ — $\nu$와 $D_\mathrm{m}$이 약분된다.
+(2) $h = 1.894$, $\nu = 4.472$. $d_\mathrm{p}^2 = \dfrac{1000\times10^{-3}\times20\,000\times1.894\times4.472\times10^{-9}}{6.0\times10^7} = 2.82\times10^{-12}$ → $d_\mathrm{p} = 1.68\ \mu\mathrm{m}$. $L = 20\,000\times1.894\times1.68\ \mu\mathrm{m} = 63.7\ \mathrm{mm}$, $t_M = \dfrac{(20\,000)^2(1.894)^2(1.0)}{6.0\times10^7} = 23.9\ \mathrm{s}$
 
 <!-- 그림 요청: 문제 17 풀이 그림. N = 20 000을 최적 유속으로 얻을 때 입자 지름 d_p(가로축 1~6 μm)에 따른 두 곡선: 왼쪽 세로축 압력 Δp = φηNhνD/d_p² (bar, φ = 1000, η = 1.0 mPa·s, h = 1.894, ν = 4.472, D = 1.0×10⁻⁹ m²/s; d_p = 1.68 μm에서 600 bar, 5 μm에서 68 bar), 오른쪽 세로축 불감 시간 t_M = Nhd_p²/(νD) (s; 1.68 μm에서 23.9 s, 5 μm에서 212 s). 600 bar 가로 점선과 만나는 d_p = 1.68 μm에 세로 점선, 1200 bar일 때 d_p = 1.19 μm, t_M = 12.0 s 점도 표시. -->
 
-(3) $t_\mathrm{M} \propto 1/\Delta p$이므로 12.0 s($d_\mathrm{p} = 1.19\ \mu\mathrm{m}$). 5 μm로는 $L = 189\ \mathrm{mm}$, $u = 0.894\ \mathrm{mm/s}$, $t_\mathrm{M} = 212\ \mathrm{s}$(압력은 68 bar밖에 쓰지 않는다).
+(3) $t_M \propto 1/\Delta p$이므로 12.0 s($d_\mathrm{p} = 1.19\ \mu\mathrm{m}$). 5 μm로는 $L = 189\ \mathrm{mm}$, $u = 0.894\ \mathrm{mm/s}$, $t_M = 212\ \mathrm{s}$(압력은 68 bar밖에 쓰지 않는다).
 
-**채점 포인트** ① 압력식에 $L$, $u$를 넣어 $d_\mathrm{p}$를 구함 ② $t_\mathrm{M}$에서 $D_\mathrm{m}$이 약분됨을 보임 ③ 수치 계산 ④ '최적 유속에서 같은 단수를 얻는 최소 시간은 압력 한계가 정한다'는 해석
+**채점 포인트** ① 압력식에 $L$, $u$를 넣어 $d_\mathrm{p}$를 구함 ② $t_M$에서 $D_\mathrm{m}$이 약분됨을 보임 ③ 수치 계산 ④ '최적 유속에서 같은 단수를 얻는 최소 시간은 압력 한계가 정한다'는 해석
 
 </details>
 
@@ -1395,7 +1395,7 @@ $\mu_\mathrm{ep} = \mu_\mathrm{A^-}\alpha_\mathrm{A^-}$, $\alpha_\mathrm{A^-} = 
 | $K_\mathrm{av} = (V_\mathrm{e} - V_0)/(V_\mathrm{t} - V_0)$ | 크기 배제의 분배 계수 |
 | $\mu_\mathrm{app} = \mu_\mathrm{ep} + \mu_\mathrm{eo}$, $\mu_\mathrm{eo} = -\varepsilon\zeta/\eta$ | 전기 영동의 이동 속도 |
 | $t = L_\mathrm{d}L_\mathrm{t}/(\mu_\mathrm{app}V)$, $N = \mu_\mathrm{app}VL_\mathrm{d}/(2DL_\mathrm{t})$ | 이동 시간과 단수 |
-| $k = (t_\mathrm{R} - t_0)/[t_0(1 - t_\mathrm{R}/t_\mathrm{mc})]$ | MEKC의 머무름 인자 |
+| $k = (t_R - t_0)/[t_0(1 - t_R/t_\mathrm{mc})]$ | MEKC의 머무름 인자 |
 | 회수율 $= (\text{첨가 측정값} - \text{원래 값})/\text{첨가량}$, LOD $= 3.3s/m$, LOQ $= 10s/m$ | 검증 |
 | $z = (x - X)/\sigma_\mathrm{pt}$, $U = k\,u_\mathrm{c}$ | 숙련도 시험, 확장 불확도 |
 
