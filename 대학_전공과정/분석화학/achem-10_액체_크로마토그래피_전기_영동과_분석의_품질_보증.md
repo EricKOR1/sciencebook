@@ -1314,6 +1314,8 @@ $\mu_\mathrm{ep} = \mu_\mathrm{A^-}\alpha_\mathrm{A^-}$, $\alpha_\mathrm{A^-} = 
 
 **15.** 관리도($\bar{x} = 50.0$, $s = 1.2$)에 다음 10일의 결과가 찍혔다: 50.6, 51.1, 50.4, 51.8, 50.9, 51.3, 50.2, 51.5, 50.8, 51.0. 경고 한계를 넘은 점은 하나도 없다. 이 과정은 안정한가? 판단 근거와 의심되는 원인을 쓰시오.
 
+<!-- 그림 요청: 문제 15의 관리도. 가로축 날 1~10, 세로축 45~55. 중심선 50.0, 경고 한계 47.6·52.4(점선), 조치 한계 46.4·53.6(굵은 점선). 점 50.6, 51.1, 50.4, 51.8, 50.9, 51.3, 50.2, 51.5, 50.8, 51.0을 선으로 잇는다. 판정이나 강조 표시는 하지 않는다. -->
+
 <details>
 <summary>정답 및 해설</summary>
 
@@ -1347,6 +1349,9 @@ $\mu_\mathrm{ep} = \mu_\mathrm{A^-}\alpha_\mathrm{A^-}$, $\alpha_\mathrm{A^-} = 
 
 (1) $\Delta p = \dfrac{\phi\eta(Nhd_\mathrm{p})(\nu D_\mathrm{m}/d_\mathrm{p})}{d_\mathrm{p}^2} = \dfrac{\phi\eta Nh\nu D_\mathrm{m}}{d_\mathrm{p}^2}$이므로 $d_\mathrm{p}^2 = \phi\eta Nh\nu D_\mathrm{m}/\Delta p$. $t_\mathrm{M} = \dfrac{L}{u} = \dfrac{Nhd_\mathrm{p}^2}{\nu D_\mathrm{m}}$에 대입하면 $t_\mathrm{M} = \dfrac{N^2h^2\phi\eta}{\Delta p}$ — $\nu$와 $D_\mathrm{m}$이 약분된다.
 (2) $h = 1.894$, $\nu = 4.472$. $d_\mathrm{p}^2 = \dfrac{1000\times10^{-3}\times20\,000\times1.894\times4.472\times10^{-9}}{6.0\times10^7} = 2.82\times10^{-12}$ → $d_\mathrm{p} = 1.68\ \mu\mathrm{m}$. $L = 20\,000\times1.894\times1.68\ \mu\mathrm{m} = 63.7\ \mathrm{mm}$, $t_\mathrm{M} = \dfrac{(20\,000)^2(1.894)^2(1.0)}{6.0\times10^7} = 23.9\ \mathrm{s}$
+
+<!-- 그림 요청: 문제 17 풀이 그림. N = 20 000을 최적 유속으로 얻을 때 입자 지름 d_p(가로축 1~6 μm)에 따른 두 곡선: 왼쪽 세로축 압력 Δp = φηNhνD/d_p² (bar, φ = 1000, η = 1.0 mPa·s, h = 1.894, ν = 4.472, D = 1.0×10⁻⁹ m²/s; d_p = 1.68 μm에서 600 bar, 5 μm에서 68 bar), 오른쪽 세로축 불감 시간 t_M = Nhd_p²/(νD) (s; 1.68 μm에서 23.9 s, 5 μm에서 212 s). 600 bar 가로 점선과 만나는 d_p = 1.68 μm에 세로 점선, 1200 bar일 때 d_p = 1.19 μm, t_M = 12.0 s 점도 표시. -->
+
 (3) $t_\mathrm{M} \propto 1/\Delta p$이므로 12.0 s($d_\mathrm{p} = 1.19\ \mu\mathrm{m}$). 5 μm로는 $L = 189\ \mathrm{mm}$, $u = 0.894\ \mathrm{mm/s}$, $t_\mathrm{M} = 212\ \mathrm{s}$(압력은 68 bar밖에 쓰지 않는다).
 
 **채점 포인트** ① 압력식에 $L$, $u$를 넣어 $d_\mathrm{p}$를 구함 ② $t_\mathrm{M}$에서 $D_\mathrm{m}$이 약분됨을 보임 ③ 수치 계산 ④ '최적 유속에서 같은 단수를 얻는 최소 시간은 압력 한계가 정한다'는 해석
