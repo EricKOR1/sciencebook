@@ -330,7 +330,7 @@ $$
 3. 정상 상태에서는 이 화학적 변화를 전기적 일 $F(\varphi_2 - \varphi_1)$이 상쇄한다. 따라서
 
 $$
-E_\mathrm{j} = \varphi_2 - \varphi_1 = (t_+ - t_-)\frac{RT}{F}\ln\frac{a_1}{a_2} = (t_+ - t_-)\times0.05916\log\frac{a_1}{a_2}\quad(25\ ℃)
+E_\mathrm{j} = \varphi_2 - \varphi_1 = (t_+ - t_-)\frac{RT}{F}\ln\frac{a_1}{a_2} = (t_+ - t_-)\times0.05916\log\frac{a_1}{a_2}\quad(25\ ^\circ\mathrm{C})
 $$
 
 **적용 한계** 서로 다른 전해질이 맞닿는 실제 접점(예: 시료 | 3 M $\mathrm{KCl}$)에는 이 식을 그대로 쓸 수 없고 헨더슨 식 같은 근사가 필요하다(STEP 5). 그러나 "이동도의 차이가 클수록, 농도 차가 클수록 $E_\mathrm{j}$가 크다"는 결론은 같다.
@@ -394,7 +394,7 @@ $$
 3. 마른 유리 층 안의 전위차를 무시하면($\varphi_\text{겔,1} = \varphi_\text{겔,2}$) 두 식을 빼서 상수가 지워지고, 바깥 용액에 대한 안쪽 용액의 전위 $\varphi_\text{용액,2} - \varphi_\text{용액,1}$이 남는다.
 
 $$
-E_\mathrm{b} = \frac{RT}{F}\ln\frac{a_1}{a_2} = 0.05916\log\frac{a_1}{a_2}\quad(25\ ℃)
+E_\mathrm{b} = \frac{RT}{F}\ln\frac{a_1}{a_2} = 0.05916\log\frac{a_1}{a_2}\quad(25\ ^\circ\mathrm{C})
 $$
 
 이것이 **경계 전위(boundary potential)** 이다. 내부 용액의 $a_2$는 일정하므로 측정 전지의 전위는
