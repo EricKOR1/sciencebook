@@ -1194,7 +1194,7 @@ $\%\mathrm{N} = 20.31/250.0\times100 = 8.12\ \%$, 조단백질 $= 6.25\times8.12
 
 **7.** 0.0500 M 암모니아($\mathrm{NH_4^+}$의 $K_a = 5.6\times10^{-10}$) 50.00 mL를 0.1000 M HCl로 적정한다. (1) 당량점 pH를 구하고, (2) 메틸 레드(종말점 pH 5.0)와 브로모티몰 블루(종말점 pH 7.0)의 적정 오차를 비교하시오.
 
-<!-- 그림 요청: 0.0500 M 암모니아 50.00 mL를 0.1000 M HCl로 적정하는 곡선의 개형(가로축 HCl 0~35 mL, 세로축 pH 0~14). 시작 pH 약 10.97, 반당량점 12.50 mL에서 pH 9.25, 당량점 25.00 mL, 35 mL에서 pH 약 1.8. 당량점 pH 값은 적지 않는다. 메틸 레드(4.4~6.2)와 브로모티몰 블루(6.0~7.6)의 변색 범위를 가로 띠로 겹쳐 그린다. -->
+<!-- 그림 요청: 0.0500 M 암모니아 50.00 mL를 0.1000 M HCl로 적정하는 곡선의 개형(가로축 HCl 0~35 mL, 세로축 pH 0~14). 시작 pH 약 10.97, 반당량점 12.50 mL에서 pH 9.25, 당량점 25.00 mL, 35 mL에서 pH 약 1.93. 당량점 pH 값은 적지 않는다. 메틸 레드(4.4~6.2)와 브로모티몰 블루(6.0~7.6)의 변색 범위를 가로 띠로 겹쳐 그린다. -->
 
 <details>
 <summary>정답 및 해설</summary>
@@ -1330,7 +1330,7 @@ $C = 0.1000\times13.10/25.00 = 0.05240\ \mathrm{M}$.
 
 (1) 전하 균형 $[\mathrm{Na^+}] + h = [\mathrm{HA^-}] + 2[\mathrm{A^{2-}}] + [\mathrm{OH^-}]$에 $[\mathrm{Na^+}] = C_\mathrm{b}V_\mathrm{b}/V$, $[\mathrm{HA^-}] + 2[\mathrm{A^{2-}}] = (\alpha_1 + 2\alpha_2)C_\mathrm{a}V_\mathrm{a}/V$를 넣고 $V = V_\mathrm{a} + V_\mathrm{b}$를 곱하면 $C_\mathrm{b}V_\mathrm{b} + \Delta(V_\mathrm{a} + V_\mathrm{b}) = (\alpha_1 + 2\alpha_2)C_\mathrm{a}V_\mathrm{a}$. $V_\mathrm{b}$로 정리해 $C_\mathrm{a}V_\mathrm{a}$로 나누면 주어진 식이다.
 (2) $\phi = 1$: $\alpha_1 + 2\alpha_2 - \Delta/C_\mathrm{a} = 1 + \Delta/C_\mathrm{b}$. $1 = \alpha_0 + \alpha_1 + \alpha_2$를 쓰면 $\alpha_2 - \alpha_0 = \Delta(1/C_\mathrm{a} + 1/C_\mathrm{b}) = \Delta/F'$, 여기서 $F' = C_\mathrm{a}C_\mathrm{b}/(C_\mathrm{a} + C_\mathrm{b})$는 당량점에서 NaHA의 형식 농도이다. 양변에 $F'$을 곱하면 $[\mathrm{A^{2-}}] - [\mathrm{H_2A}] = h - [\mathrm{OH^-}]$, 곧 $[\mathrm{H_2A}] + h = [\mathrm{A^{2-}}] + [\mathrm{OH^-}]$(양성자 조건)이다.
-(3) pH 4.16, $h = 6.92\times10^{-5}$: $D = h^2 + K_1h + K_1K_2 = 4.79\times10^{-9} + 8.32\times10^{-7} + 6.46\times10^{-9} = 8.43\times10^{-7}$, $\alpha_0 = 0.0057$, $\alpha_1 = 0.9870$, $\alpha_2 = 0.0077$. $\Delta = 6.92\times10^{-5}$, $\Delta/C_\mathrm{a} = 1.38\times10^{-3}$, $\Delta/C_\mathrm{b} = 6.9\times10^{-4}$. $\phi = (0.9870 + 0.0154 - 0.0014)/1.0007 = 1.000$.
+(3) pH 4.16, $h = 6.92\times10^{-5}$: $D = h^2 + K_1h + K_1K_2 = 4.79\times10^{-9} + 8.32\times10^{-7} + 6.46\times10^{-9} = 8.43\times10^{-7}$, $\alpha_0 = 0.0057$, $\alpha_1 = 0.9866$, $\alpha_2 = 0.0077$. $\Delta = 6.92\times10^{-5}$, $\Delta/C_\mathrm{a} = 1.38\times10^{-3}$, $\Delta/C_\mathrm{b} = 6.9\times10^{-4}$. $\phi = (0.9866 + 0.0153 - 0.0014)/1.0007 = 0.9998 \approx 1.000$.
 
 **채점 포인트** ① 전하 균형에 $\bar n = \alpha_1 + 2\alpha_2$를 바르게 씀 ② 희석을 포함해 $V_\mathrm{b}$로 정리 ③ $\phi = 1$에서 $\alpha$의 합 = 1을 써서 양성자 조건으로 바꿈 ④ 수치 대입으로 확인
 
