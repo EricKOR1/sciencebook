@@ -992,3 +992,137 @@ $f(I)$는 디바이–휘켈 형태의 장거리 항이고, $B_\mathrm{MX}$, $C_
 <!-- 그림 요청: 활동 B의 모의 결과 그래프(모의 자료임을 표시). 가로축 첨가 염 농도(0 ~ 0.10 M), 세로축 KHT 용해도 s(M). NaCl 계열은 0.030에서 시작해 완만히 증가하는 곡선(0.025 M에서 약 0.032, 0.10 M에서 약 0.035), KCl 계열은 0.030에서 시작해 급히 감소하는 곡선(0.025 M에서 약 0.021, 0.10 M에서 약 0.010). 두 곡선에 '염 효과', '공통 이온 효과' 이름표. 오른쪽 작은 그래프: log K′sp–√I/(1+√I)에서 두 계열의 점이 한 직선(기울기 약 1.0) 위에 놓이는 모습. -->
 
 ---
+
+## ✅ 개념 확인 문제
+
+(필요한 평형 상수는 ①의 표를, 활동도 계수는 ②의 확장 디바이–휘켈 식이나 표를 쓴다. 온도는 25 ℃이다.)
+
+### 기본
+
+**1.** 0.020 M $\mathrm{K_2SO_4}$와 0.010 M $\mathrm{CaCl_2}$를 함께 녹인 용액의 이온 세기를 구하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** $I = 0.090$
+
+이온별: $\mathrm{K^+}$ 0.040, $\mathrm{SO_4^{2-}}$ 0.020, $\mathrm{Ca^{2+}}$ 0.010, $\mathrm{Cl^-}$ 0.020 M.
+$I = \tfrac12(0.040\times1 + 0.020\times4 + 0.010\times4 + 0.020\times1) = \tfrac12(0.180) = 0.090$. 염마다 계산해 더해도 된다: $\mathrm{K_2SO_4}$ $3\times0.020 = 0.060$, $\mathrm{CaCl_2}$ $3\times0.010 = 0.030$.
+
+</details>
+
+**2.** 이온 세기 0.050인 용액에 $\mathrm{Mg^{2+}}$가 0.0100 M 들어 있다. 확장 디바이–휘켈 식($\alpha = 800\ \mathrm{pm}$)으로 $\gamma_\mathrm{Mg^{2+}}$와 $\mathrm{Mg^{2+}}$의 활동도를 구하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** $\gamma = 0.516$, $a = 5.16\times10^{-3}$
+
+$\sqrt{I} = 0.2236$. $\log\gamma = \dfrac{-0.509\times4\times0.2236}{1 + (800/305)(0.2236)} = \dfrac{-0.4553}{1.5866} = -0.2870$, $\gamma = 0.516$. $a = 0.516\times0.0100 = 5.16\times10^{-3}$. 농도의 절반 남짓만 '유효'하다.
+
+</details>
+
+**3.** 순수한 물에 $\mathrm{PbI_2}$를 포화시킨 용액에는 $\mathrm{Pb^{2+}}$, $\mathrm{PbI^+}$, $\mathrm{PbI_2(aq)}$, $\mathrm{PbI_3^-}$, $\mathrm{PbOH^+}$, $\mathrm{I^-}$, $\mathrm{H^+}$, $\mathrm{OH^-}$가 있다. 전하 균형과 질량 균형을 쓰시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답**
+- 전하 균형: $2[\mathrm{Pb^{2+}}] + [\mathrm{PbI^+}] + [\mathrm{PbOH^+}] + [\mathrm{H^+}] = [\mathrm{I^-}] + [\mathrm{PbI_3^-}] + [\mathrm{OH^-}]$
+- 질량 균형: $[\mathrm{I^-}] + [\mathrm{PbI^+}] + 2[\mathrm{PbI_2(aq)}] + 3[\mathrm{PbI_3^-}] = 2\left([\mathrm{Pb^{2+}}] + [\mathrm{PbI^+}] + [\mathrm{PbI_2(aq)}] + [\mathrm{PbI_3^-}] + [\mathrm{PbOH^+}]\right)$
+
+해설: 중성 $\mathrm{PbI_2(aq)}$는 전하 균형에 들어가지 않는다. 질량 균형의 왼쪽은 I 원자의 전체(착물 속 I의 개수를 계수로), 오른쪽은 Pb 전체의 두 배이다.
+
+</details>
+
+**4.** 다음 문장의 옳고 그름을 판단하시오.
+(1) 0.10 M 설탕 용액의 이온 세기는 0.10이다.
+(2) 같은 이온 세기에서 $\mathrm{Mg^{2+}}$의 활동도 계수는 $\mathrm{Na^+}$보다 작다.
+(3) 묽은 HCl 용액의 전하 균형은 $[\mathrm{H^+}] = [\mathrm{Cl^-}] + [\mathrm{OH^-}]$이다.
+(4) 확장 디바이–휘켈 식에서 이온 크기 매개변수 $\alpha$가 클수록 활동도 계수는 작아진다.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) X (2) O (3) O (4) X
+
+(1) 설탕은 이온이 아니므로 이온 세기에 기여하지 않는다($I \approx 0$). (2) $\log\gamma \propto z^2$이므로 2가 이온의 $\gamma$가 훨씬 작다. (3) 물에서 온 $\mathrm{OH^-}$까지 넣은 옳은 식이다. (4) $\alpha$가 클수록 분모가 커져 $\lvert\log\gamma\rvert$가 작아지므로 $\gamma$는 1에 가까워진다.
+
+</details>
+
+**5.** 0.050 M $\mathrm{NaNO_3}$ 용액에서 $\mathrm{CaF_2}$의 용해도를 구하고, 활동도를 무시한 값과 비교하시오. $\mathrm{F^-}$의 가수 분해는 무시한다.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** $s = 3.13\times10^{-4}\ \mathrm{M}$ (활동도 무시값 $2.14\times10^{-4}\ \mathrm{M}$의 1.46배)
+
+이온 세기는 $\mathrm{NaNO_3}$가 정한다: $I = 0.050$. 표에서 $\gamma_\mathrm{Ca^{2+}} = 0.483$, $\gamma_\mathrm{F^-} = 0.812$.
+$K_\mathrm{sp} = \gamma_\mathrm{Ca}s\,(\gamma_\mathrm{F}\cdot2s)^2 = 4\gamma_\mathrm{Ca}\gamma_\mathrm{F}^2s^3$ → $s = \left(\dfrac{3.9\times10^{-11}}{4\times0.483\times0.812^2}\right)^{1/3} = 3.13\times10^{-4}\ \mathrm{M}$.
+녹은 $\mathrm{CaF_2}$가 더하는 이온 세기($\approx 10^{-3}$)는 0.050에 비해 작아 반복할 필요가 없다.
+
+</details>
+
+### 응용
+
+**6.** 순수한 물에 $\mathrm{Mg(OH)_2}$($K_\mathrm{sp} = 5.6\times10^{-12}$)를 포화시켰다. $\mathrm{Mg^{2+} + OH^- \rightleftharpoons MgOH^+}$($\log K \approx 2.58$)를 고려한다(활동도 무시).
+(1) 미지수와 식의 수를 세시오. (2) $\mathrm{MgOH^+}$와 $\mathrm{H^+}$를 무시한 근사로 용해도와 pH를 구하고, 근사를 검증하시오. (3) 정확한 해를 구하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) 4개, 4개 (2) $s = 1.12\times10^{-4}\ \mathrm{M}$, pH 10.35, $\mathrm{MgOH^+}$가 약 8.5 %로 5 % 기준을 넘는다 (3) 전체 용해도 $1.18\times10^{-4}\ \mathrm{M}$, pH 10.36
+
+(1) 미지수 $[\mathrm{Mg^{2+}}]$, $[\mathrm{MgOH^+}]$, $[\mathrm{OH^-}]$, $[\mathrm{H^+}]$. 식 $K_\mathrm{sp}$, $K$, $K_w$, 전하 균형 $2[\mathrm{Mg^{2+}}] + [\mathrm{MgOH^+}] + [\mathrm{H^+}] = [\mathrm{OH^-}]$. (녹아 나온 $\mathrm{OH^-}$와 물에서 온 $\mathrm{OH^-}$를 구별할 수 없으므로 질량 균형은 전하 균형과 따로 서지 않는다.)
+(2) $K_\mathrm{sp} = s(2s)^2$ → $s = 1.12\times10^{-4}$, $[\mathrm{OH^-}] = 2.24\times10^{-4}$, pH = 10.35. 검증: $[\mathrm{MgOH^+}] = K[\mathrm{Mg^{2+}}][\mathrm{OH^-}] = 380\times1.12\times10^{-4}\times2.24\times10^{-4} = 9.5\times10^{-6}$, $[\mathrm{Mg^{2+}}]$의 8.5 %. $[\mathrm{H^+}] = 4.5\times10^{-11}$은 무시 가능.
+(3) $[\mathrm{H^+}]$만 무시하고 $[\mathrm{Mg^{2+}}] = K_\mathrm{sp}/[\mathrm{OH^-}]^2$, $[\mathrm{MgOH^+}] = KK_\mathrm{sp}/[\mathrm{OH^-}]$을 전하 균형에 넣으면 $[\mathrm{OH^-}]^3 - KK_\mathrm{sp}[\mathrm{OH^-}] - 2K_\mathrm{sp} = 0$. 수치로 풀면 $[\mathrm{OH^-}] = 2.27\times10^{-4}$(pH 10.36), $[\mathrm{Mg^{2+}}] = 1.088\times10^{-4}$, $[\mathrm{MgOH^+}] = 9.4\times10^{-6}$, 전체 $1.18\times10^{-4}\ \mathrm{M}$로 근사보다 5.6 % 크다.
+
+</details>
+
+**7.** pH 2.50으로 유지한 완충 용액에서 $\mathrm{CaF_2}$의 용해도를 구하시오. 녹은 플루오린 가운데 HF로 존재하는 비율은 얼마인가? (활동도 무시)
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** $s = 6.78\times10^{-4}\ \mathrm{M}$(순수한 물의 3.2배), HF 82 %
+
+$1 + [\mathrm{H^+}]/K_a = 1 + 3.162\times10^{-3}/6.8\times10^{-4} = 5.65$.
+$s = (K_\mathrm{sp}/4)^{1/3}(5.65)^{2/3} = 2.136\times10^{-4}\times3.17 = 6.78\times10^{-4}\ \mathrm{M}$.
+HF 비율 $= ([\mathrm{H^+}]/K_a)/(1 + [\mathrm{H^+}]/K_a) = 4.65/5.65 = 0.82$.
+
+</details>
+
+**8.** 0.10 M 암모니아수에서 AgCl의 용해도를 근사로 구하고, 근사에 쓴 세 가정($\mathrm{Ag(NH_3)_2^+}$만 생긴다, $\mathrm{NH_4^+}$ 무시, 자유 $\mathrm{Ag^+}$ 무시)을 검증하시오. (활동도 무시)
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** $s = 4.9\times10^{-3}\ \mathrm{M}$. 세 가정 모두 성립한다(정확한 해 $4.87\times10^{-3}\ \mathrm{M}$와 1.2 % 차이).
+
+근사: $\dfrac{s}{0.10 - 2s} = \sqrt{K_\mathrm{sp}\beta_2} = 0.0547$ → $s = \dfrac{0.10\times0.0547}{1 + 2\times0.0547} = 4.93\times10^{-3}\ \mathrm{M}$, $[\mathrm{NH_3}] = 0.090\ \mathrm{M}$.
+검증: ① $[\mathrm{Ag(NH_3)^+}]/[\mathrm{Ag(NH_3)_2^+}] = 1/(10^{3.91}\times0.090) = 1.4\times10^{-3}$ ② $[\mathrm{NH_4^+}] \approx \sqrt{1.8\times10^{-5}\times0.090} = 1.3\times10^{-3}\ \mathrm{M}$, $[\mathrm{NH_3}]$의 1.4 % ③ $[\mathrm{Ag^+}] = K_\mathrm{sp}/s = 3.7\times10^{-8}\ \mathrm{M}$, $s$의 0.001 % 미만. 모두 5 % 기준을 통과한다. $\mathrm{NH_4^+}$ 생성으로 자유 $\mathrm{NH_3}$가 조금 줄어든 것을 넣은 정확한 해는 $4.87\times10^{-3}\ \mathrm{M}$이다. 1.0 M 암모니아수(예제 10)의 약 1/10로, $s$가 $[\mathrm{NH_3}]$에 거의 비례한다.
+
+</details>
+
+**9.** 가상의 2:2 난용성 염 MX의 $K_\mathrm{sp} = 1.0\times10^{-5}$이고, 두 이온의 $\alpha$는 모두 500 pm이다. 순수한 물에 대한 용해도를 반복 계산으로 유효 숫자 세 자리까지 구하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** $s = 5.54\times10^{-3}\ \mathrm{M}$ ($I = 0.0222$)
+
+$I = 4s$, $\gamma_\mathrm{M} = \gamma_\mathrm{X} = \gamma$, $s = \sqrt{K_\mathrm{sp}}/\gamma$.
+
+| 반복 | $I$ | $\gamma$ | $s$ (M) |
+|---|---|---|---|
+| 0 | — | 1 | 0.00316 |
+| 1 | 0.0126 | 0.641 | 0.00494 |
+| 2 | 0.0197 | 0.585 | 0.00540 |
+| 3 | 0.0216 | 0.574 | 0.00551 |
+| 4 | 0.0220 | 0.571 | 0.00553 |
+| 5 | 0.0221 | 0.571 | 0.00554 |
+| 6 | 0.0222 | 0.571 | 0.00554 |
+
+활동도를 무시한 값보다 75 % 크다. 2:2 염은 이온 세기가 $4s$로 크고 $z^2 = 4$이어서 효과가 특히 크다.
+
+</details>
