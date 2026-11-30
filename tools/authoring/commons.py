@@ -117,8 +117,14 @@ def main():
         suffix = '.png' if low.endswith('.svg') else ('.jpg' if low.endswith(('.tif', '.tiff', '.pdf', '.djvu')) else '')
         thumb = base.replace('/commons/', '/commons/thumb/', 1) + f'/{std}px-{fname}{suffix}'
         animated = low.endswith(('.gif', '.webm', '.ogv'))
-        if animated or (it['w'] and it['w'] <= std):
-            data = fetch(base)                      # 움직이는 그림과 작은 그림은 원본
+        if it['w'] and it['w'] <= std and not animated:
+            # 원본이 작으면: 서버가 원본 요청을 429 로 막고 '표준 크기 축소본을 쓰라'고 하므로, 원본보다 작은 표준 크기 가운데 가장 큰 것을 받는다.
+            small = [w for w in (250, 330, 500, 960, 1280) if w < it['w']]
+            if small:
+                std = max(small)
+                thumb = base.replace('/commons/', '/commons/thumb/', 1) + f'/{std}px-{fname}{suffix}'
+        if animated or not (it['w'] and it['w'] > std):
+            data = fetch(base)                      # 움직이는 그림, 아주 작은 그림(250 px 이하)은 원본
         else:
             try: data = fetch(thumb)
             except Exception: data = fetch(base)
