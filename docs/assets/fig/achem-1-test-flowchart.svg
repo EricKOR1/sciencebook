@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" role="img" aria-labelledby="t-achem-1-test-flowchart d-achem-1-test-flowchart">
   <title id="t-achem-1-test-flowchart">그림 분석화학 1-8 유의성 검정 고르기</title>
-  <desc id="d-achem-1-test-flowchart">무엇과 비교하는지에 따라 세 갈래로 나뉜다. 참값·인증값 하나와 비교하면 경우 1(기준값 t 검정, ν = n − 1). 같은 시료를 두 방법으로 여러 번 쟀으면 먼저 F 검정으로 분산을 비교해, 다르지 않으면 합동 표준 편차로 t 검정(ν = n1 + n2 − 2), 다르면 웰치 t 검정을 쓴다. 여러 시료를 두 방법으로 한 번씩 쟀으면 경우 3(차 d의 짝지은 t 검정, ν = n − 1). 어느 경우든 t계산 &gt; t임계이면 신뢰 수준 95 %에서 유의한 차이이다. 검정 전에 의심 값이 있으면 그럽스 검정을 한 번 한다.</desc>
+  <desc id="d-achem-1-test-flowchart">무엇과 비교하는지에 따라 세 갈래로 나뉜다. 참값·인증값 하나와 비교하면 경우 1(기준값 t 검정, ν = n − 1). 같은 시료를 두 방법으로 여러 번 쟀으면 먼저 F 검정(양쪽 검정이므로 F₀.₉₇₅)으로 분산을 비교해, 다르지 않으면 합동 표준 편차로 t 검정(ν = n1 + n2 − 2), 다르면 웰치 t 검정을 쓴다. 여러 시료를 두 방법으로 한 번씩 쟀으면 경우 3(차 d의 짝지은 t 검정, ν = n − 1). 어느 경우든 t계산 &gt; t임계이면 신뢰 수준 95 %에서 유의한 차이이다. 검정 전에 의심 값이 있으면 그럽스 검정을 한 번 한다.</desc>
   <style>
     .achem-1-test-flowchart-ax{stroke:var(--fig-ink);stroke-width:1.3;fill:none}
     .achem-1-test-flowchart-grid{stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:2 4;fill:none;opacity:0.7}
@@ -60,7 +60,7 @@
 <text x="605.0" y="184.0" text-anchor="middle" class="achem-1-test-flowchart-lbl">ν = n − 1</text>
 <path d="M360.0 108.0 L480.0 160.0 L360.0 212.0 L240.0 160.0 Z" class="achem-1-test-flowchart-dia"/>
 <text x="360.0" y="156.0" text-anchor="middle" class="achem-1-test-flowchart-tb">F 검정</text>
-<text x="360.0" y="175.0" text-anchor="middle" class="achem-1-test-flowchart-lbl">s₁²/s₂² &gt; F임계?</text>
+<text x="360.0" y="175.0" text-anchor="middle" class="achem-1-test-flowchart-lbl">s₁²/s₂² &gt; F₀.₉₇₅?</text>
 <line x1="300.0" y1="186.0" x2="300.0" y2="248.0" class="achem-1-test-flowchart-arr" marker-end="url(#achem-1-test-flowchart-ah-ink)"/>
 <line x1="420.0" y1="186.0" x2="420.0" y2="248.0" class="achem-1-test-flowchart-arr" marker-end="url(#achem-1-test-flowchart-ah-ink)"/>
 <text x="288.0" y="232.0" text-anchor="end" class="achem-1-test-flowchart-lbl">아니요</text>

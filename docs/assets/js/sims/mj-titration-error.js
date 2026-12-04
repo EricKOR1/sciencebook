@@ -113,7 +113,7 @@ Sims.register('mj-titration-error', {
       }
       var pct = err * 100, vol = err * 50.0;
       var ps = Math.abs(pct) >= 1 ? pct.toFixed(2) : Math.abs(pct) >= 0.1 ? pct.toFixed(3) : pct.toFixed(4);
-      rE.set((pct >= 0 ? '+' : '') + ps + ' % (부피 ' + (vol >= 0 ? '+' : '') + vol.toFixed(3) + ' mL, ' + (nEq > 1 ? kk + '번째 당량점 기준, ' : '') + '종말점 pH ' + st.ep.toFixed(2) + ')');
+      rE.set(((pct >= 0 ? '+' : '') + ps + ' % (부피 ' + (vol >= 0 ? '+' : '') + vol.toFixed(3) + ' mL, ' + (nEq > 1 ? kk + '번째 당량점 기준, ' : '') + '종말점 pH ' + st.ep.toFixed(2) + ')').replace(/-/g, '−'));
     }
     api.onResize(draw);
     draw();
