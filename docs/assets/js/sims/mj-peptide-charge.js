@@ -8,7 +8,7 @@ Sims.register('mj-peptide-charge', {
       Y: [2.20, 9.11, 10.07], K: [2.18, 8.95, 10.53], R: [2.17, 9.04, 12.48] };
     var NAME = { D: 'Asp', E: 'Glu', H: 'His', C: 'Cys', Y: 'Tyr', K: 'Lys', R: 'Arg' };
     var CAT = { K: 1, R: 1, H: 1 }, AN = { D: 1, E: 1, C: 1, Y: 1 };
-    var PRE = [['KAD', 'Lys-Ala-Asp'], ['GHG', 'Gly-His-Gly'], ['G', '글리신'], ['D', '아스파트산'], ['K', '라이신']];
+    var PRE = [['KAD', 'Lys-Ala-Asp'], ['GHG', 'Gly-His-Gly'], ['G', '글라이신'], ['D', '아스파트산'], ['K', '라이신']];
     var st = { seq: 'KAD', pH: 7.0, groups: [] };
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.35 : 0.6; }, label: 'pH에 따른 평균 전하 곡선과 등전점, 원자단별 이온화 분율 막대, 전기 영동 방향' });
     var ctx = cv.ctx;
