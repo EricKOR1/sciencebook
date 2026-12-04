@@ -25,9 +25,9 @@ Sims.register('mj-ise-nikolsky', {
     function sup(v) { return v.toFixed(1).replace('-', '−'); }
     function sup2(v) { return v.toFixed(2).replace('-', '−'); }
     var sk = api.slider({ id: 'mj-ise-nikolsky-k', label: '선택 계수 k_A,X = 10^', min: -6, max: 0, step: 0.1, value: st.logk, format: sup, onInput: function (v) { st.logk = v; draw(); } });
-    var sx = api.slider({ id: 'mj-ise-nikolsky-ax', label: '방해 이온 활동도 a_X = 10^', min: -5, max: 0, step: 0.01, value: st.logaX, format: function (v) { return sup2(v) + ' (' + fmtA(Math.pow(10, v)) + ')'; }, onInput: function (v) { st.logaX = v; draw(); } });
+    var sx = api.slider({ id: 'mj-ise-nikolsky-ax', label: '방해 이온 활동도 a_X = 10^', min: -5, max: 0, step: 0.001, value: st.logaX, format: function (v) { return sup2(v) + ' (' + fmtA(Math.pow(10, v)) + ')'; }, onInput: function (v) { st.logaX = v; draw(); } });
     api.slider({ id: 'mj-ise-nikolsky-beta', label: '기울기 효율 β', min: 0.9, max: 1.0, step: 0.005, value: st.beta, format: function (v) { return v.toFixed(3); }, onInput: function (v) { st.beta = v; draw(); } });
-    var sa = api.slider({ id: 'mj-ise-nikolsky-pt', label: '측정점 log a_A', min: -7, max: 0, step: 0.01, value: st.loga, format: function (v) { return sup2(v) + ' (' + fmtA(Math.pow(10, v)) + ')'; }, onInput: function (v) { st.loga = v; draw(); } });
+    var sa = api.slider({ id: 'mj-ise-nikolsky-pt', label: '측정점 log a_A', min: -7, max: 0, step: 0.001, value: st.loga, format: function (v) { return sup2(v) + ' (' + fmtA(Math.pow(10, v)) + ')'; }, onInput: function (v) { st.loga = v; draw(); } });
     api.button('예제 6 조건(혈청 K⁺)', function () {
       st.zA = 1; st.zXm = 1; sync();
       sk.set(-4); sx.set(Math.log10(0.140)); sa.set(Math.log10(0.0040));

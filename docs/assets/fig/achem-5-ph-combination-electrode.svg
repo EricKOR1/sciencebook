@@ -28,12 +28,12 @@
   <rect x="304.0" y="94.0" width="5.0" height="15.0" style="fill:var(--fig-line);stroke:var(--fig-ink);stroke-width:1"/>
   <line x1="230.0" y1="60.0" x2="230.0" y2="432.0" style="fill:none;stroke:var(--fig-muted);stroke-width:2.6"/>
   <rect x="226.7" y="380.0" width="6.6" height="54.0" rx="2.5" style="fill:#8b5a2b;stroke:var(--fig-ink);stroke-width:0.6"/>
-  <line x1="269.0" y1="60.0" x2="269.0" y2="330.0" style="fill:none;stroke:var(--fig-muted);stroke-width:2.6"/>
-  <rect x="265.7" y="268.0" width="6.6" height="64.0" rx="2.5" style="fill:#8b5a2b;stroke:var(--fig-ink);stroke-width:0.6"/>
+  <line x1="191.0" y1="60.0" x2="191.0" y2="330.0" style="fill:none;stroke:var(--fig-muted);stroke-width:2.6"/>
+  <rect x="187.7" y="268.0" width="6.6" height="64.0" rx="2.5" style="fill:#8b5a2b;stroke:var(--fig-ink);stroke-width:0.6"/>
   <rect x="164.0" y="52.0" width="132.0" height="20.0" rx="3" style="fill:var(--fig-line);stroke:var(--fig-ink);stroke-width:1.5"/>
   <path d="M230.0 52.0 L230.0 30.0 L480.0 30.0 L480.0 110.0" style="fill:none;stroke:var(--fig-line);stroke-width:9;stroke-linejoin:round;opacity:0.7"/>
-  <path d="M228.0 52.0 L228.0 28.0" style="fill:none;stroke:var(--fig-red);stroke-width:1.6"/>
-  <path d="M269.0 52.0 L269.0 34.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <path d="M232.0 52.0 L232.0 28.0" style="fill:none;stroke:var(--fig-red);stroke-width:1.6"/>
+  <path d="M191.0 52.0 L191.0 40.0 L227.0 40.0 L227.0 30.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
   <path d="M480.0 110.0 L480.0 80.0 L514.0 80.0" style="fill:none;stroke:var(--fig-red);stroke-width:2"/>
   <path d="M480.0 110.0 L480.0 150.0 L514.0 150.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2"/>
   <text x="330.0" y="22.0" class="achem-5-ph-combination-electrode-s">케이블</text>
@@ -46,8 +46,8 @@
   <circle cx="520.0" cy="150.0" r="6.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1.2"/>
   <text x="534.0" y="176.0" class="achem-5-ph-combination-electrode-tiny">+ : 유리 전극(안쪽 은선)</text>
   <text x="534.0" y="190.0" class="achem-5-ph-combination-electrode-tiny">− : 바깥 기준 전극</text>
-  <line x1="190.0" y1="185.0" x2="150.0" y2="185.0" style="fill:none;stroke:var(--fig-muted);stroke-width:1"/>
-  <circle cx="190.0" cy="185.0" r="2.2" style="fill:var(--fig-muted)"/>
+  <line x1="181.0" y1="185.0" x2="150.0" y2="185.0" style="fill:none;stroke:var(--fig-muted);stroke-width:1"/>
+  <circle cx="181.0" cy="185.0" r="2.2" style="fill:var(--fig-muted)"/>
   <text x="10.0" y="190.0" class="achem-5-ph-combination-electrode-si">바깥 기준 전해질</text>
   <text x="10.0" y="206.0" class="achem-5-ph-combination-electrode-s">3 M KCl(AgCl 포화)</text>
   <line x1="166.0" y1="373.0" x2="112.0" y2="380.0" style="fill:none;stroke:var(--fig-muted);stroke-width:1"/>
@@ -61,12 +61,12 @@
   <line x1="308.0" y1="101.0" x2="352.0" y2="101.0" style="fill:none;stroke:var(--fig-muted);stroke-width:1"/>
   <circle cx="308.0" cy="101.0" r="2.2" style="fill:var(--fig-muted)"/>
   <text x="356.0" y="105.0" class="achem-5-ph-combination-electrode-si">KCl 보충 구멍</text>
-  <line x1="269.0" y1="300.0" x2="352.0" y2="300.0" style="fill:none;stroke:var(--fig-muted);stroke-width:1"/>
-  <circle cx="269.0" cy="300.0" r="2.2" style="fill:var(--fig-muted)"/>
-  <text x="356.0" y="296.0" class="achem-5-ph-combination-electrode-si">바깥 기준 전극</text>
-  <text x="356.0" y="312.0" class="achem-5-ph-combination-electrode-s">(Ag/AgCl 선)</text>
-  <line x1="231.0" y1="240.0" x2="352.0" y2="240.0" style="fill:none;stroke:var(--fig-muted);stroke-width:1"/>
-  <circle cx="231.0" cy="240.0" r="2.2" style="fill:var(--fig-muted)"/>
+  <line x1="191.0" y1="300.0" x2="150.0" y2="296.0" style="fill:none;stroke:var(--fig-muted);stroke-width:1"/>
+  <circle cx="191.0" cy="300.0" r="2.2" style="fill:var(--fig-muted)"/>
+  <text x="10.0" y="292.0" class="achem-5-ph-combination-electrode-si">바깥 기준 전극</text>
+  <text x="10.0" y="308.0" class="achem-5-ph-combination-electrode-s">(Ag/AgCl 선)</text>
+  <line x1="239.0" y1="240.0" x2="352.0" y2="240.0" style="fill:none;stroke:var(--fig-muted);stroke-width:1"/>
+  <circle cx="239.0" cy="240.0" r="2.2" style="fill:var(--fig-muted)"/>
   <text x="356.0" y="236.0" class="achem-5-ph-combination-electrode-si">안쪽 관(유리 전극)</text>
   <text x="356.0" y="252.0" class="achem-5-ph-combination-electrode-s">내부 용액 0.1 M HCl</text>
   <line x1="232.0" y1="412.0" x2="352.0" y2="404.0" style="fill:none;stroke:var(--fig-muted);stroke-width:1"/>

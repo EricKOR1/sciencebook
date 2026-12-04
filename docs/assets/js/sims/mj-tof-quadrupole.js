@@ -8,7 +8,7 @@ Sims.register('mj-tof-quadrupole', {
   init: function (api) {
     var E = 1.602e-19, U = 1.6605e-27;
     var st = { tab: 'tof', V: 20, L: 1.5, dU: 10, refl: false, set: [1000, 1001], tau: 1e9, running: false,
-      lam: 0.160, Vrf: 700, sel: 3 };
+      lam: 0.166, Vrf: 439, sel: 3 };
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.35 : 0.62; }, label: '비행 시간 분석기 또는 사중극자 그림' });
     var ctx = cv.ctx;
     var r1 = api.readout(''), r2 = api.readout(''), r3 = api.readout(''), r4 = api.readout('');
@@ -291,7 +291,7 @@ Sims.register('mj-tof-quadrupole', {
       ctx.fillStyle = T.figInk; ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'center';
       ctx.fillText('q = 4zeV / (m r₀² Ω²)', (px0 + px1) / 2, py1 + 30);
       ctx.save(); ctx.translate(16, (py0 + py1) / 2); ctx.rotate(-Math.PI / 2); ctx.fillText('a = 8zeU / (m r₀² Ω²)', 0, 0); ctx.restore();
-      ctx.fillStyle = T.figGreen; ctx.textAlign = 'left'; ctx.fillText('안정 영역(x·y 모두)', sx(0.08), sy(0.03));
+      ctx.fillStyle = T.figGreen; ctx.textAlign = 'left'; ctx.fillText('안정 영역(x·y 모두)', sx(0.42), sy(0.025));
       // 주사선
       var lam = st.lam;
       ctx.strokeStyle = T.figAccent; ctx.lineWidth = 1.6; ctx.setLineDash([6, 4]);
