@@ -87,7 +87,7 @@
 | 3-1 | 카르스트 지형 전경·돌리네, 태풍 위성 사진 | "karst landscape doline", "typhoon satellite eye" |
 | 3-2 | 열곡대, 습곡 산맥, 해구, 화산재·분출, 화산 이류, 지열 발전소, 지진 피해, 백두산 천지 | "East African Rift", "Thingvellir rift Iceland", "Himalaya aerial", "Andes subduction volcano", "Japan Trench bathymetry", "Eyjafjallajökull ash plume 2010", "Pinatubo 1991 eruption", "Nevado del Ruiz lahar Armero", "geothermal power plant Iceland Nesjavellir", "Pohang earthquake 2017 damage", "Baekdu Heaven Lake" | — ✔ 넣음(3-2-eyjafjallajokull-ash-plume; 나머지 항목은 못 함)
 | 5-3 | 사막화, 황사, 녹색 장벽, 산호 백화, 해빙 감소, 엘니뇨 수온, 마우나로아 관측소 | "Sahel desertification", "Asian dust storm satellite", "Great Green Wall", "coral bleaching", "Arctic sea ice minimum", "El Nino 1997 SST anomaly", "Mauna Loa Observatory" | — ✔ 넣음(5-3-coral-bleaching, 5-3-arctic-sea-ice-minimum)
-| m3-07 | 지진 해일, 액상화, 산사태, 태풍의 눈, 도시 침수, 가뭄, 화산재, 면진 장치 | "2011 Tohoku tsunami aerial", "soil liquefaction", "landslide aerial", "typhoon eye satellite", "urban flooding", "drought reservoir", "volcanic ash fall", "seismic base isolation bearing" | — ✔ 넣음(m3-07-tsunami-otsuchi, m3-07-typhoon-eye; 액상화 사진은 받아 두었으나 단원당 2장 제한으로 넣지 않음)
+| m3-07 | 지진 해일, 액상화, 산사태, 태풍의 눈, 도시 침수, 가뭄, 화산재, 면진 장치 | "2011 Tohoku tsunami aerial", "soil liquefaction", "landslide aerial", "typhoon eye satellite", "urban flooding", "drought reservoir", "volcanic ash fall", "seismic base isolation bearing" | — ✔ 넣음(m3-07-tsunami-otsuchi, m3-07-typhoon-eye; 액상화 사진은 받아 두었으나 단원당 2장 제한으로 넣지 않음) — ✔ 넣음(m3-07-soil-liquefaction)
 
 ### 검수 때 확인할 것(추가)
 
