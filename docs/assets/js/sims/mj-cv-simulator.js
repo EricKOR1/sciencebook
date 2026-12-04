@@ -1,10 +1,10 @@
 /* 분석화학 6 ⑧: 순환 전압전류 곡선 시뮬레이터 — 유한 차분 확산 + 버틀러–볼머 경계 조건 + EC + 보정 안 된 저항 */
 Sims.register('mj-cv-simulator', {
   title: '순환 전압전류 곡선 시뮬레이터',
-  caption: '환원형 R만 녹아 있는 용액에서 E°′ − 0.4 V부터 양의 방향으로 훑었다가 E°′ + 0.4 V에서 되돌아오는 곡선을 확산 방정식(평면 전극, 유한 차분)과 버틀러–볼머 경계 조건으로 계산한다. k°를 줄이거나 v를 키우면 봉우리 간격이 57/n mV에서 벌어지고(가역 → 준가역 → 비가역), 뒤따르는 반응의 속도 상수 k_c를 키우면 역방향 봉우리가 줄었다가 v를 키우면 되살아난다. R_u를 키우면 준가역처럼 간격이 벌어진다. 주사 속도를 바꿀 때마다 오른쪽에 |i_pa| 대 v^(1/2) 점이 쌓인다. 기본값은 예제 11의 조건(A = 0.0707 cm², E°′ = 0.435 V)이며, 산화·환원형의 확산 계수는 같고 이중층 충전 전류는 넣지 않았다. 역방향 봉우리 전류는 정방향 주사를 계속했을 때의 꼬리를 바탕선으로 삼아 잰다. 전류 부호는 IUPAC(산화 +).',
+  caption: '환원형 R만 녹아 있는 용액에서 E°′ − 0.4 V부터 양의 방향으로 훑었다가 E°′ + 0.4 V에서 되돌아오는 곡선을 확산 방정식(평면 전극, 유한 차분)과 버틀러–볼머 경계 조건으로 계산한다. k°를 줄이거나 v를 키우면 봉우리 간격이 57/n mV에서 벌어지고(가역 → 준가역 → 비가역), 뒤따르는 반응의 속도 상수 k_c를 키우면 역방향 봉우리가 줄었다가 v를 키우면 되살아난다. R_u를 키우면 준가역처럼 간격이 벌어진다. 주사 속도를 바꿀 때마다 오른쪽에 |i_pa| 대 v^(1/2) 점이 쌓인다. 기본값은 예제 11의 조건(A = 0.0707 cm², c = 2.00 mM, D = 2.4×10⁻⁵ cm²/s, E°′ = 0.435 V, 0.100 V/s)에 k° = 0.20 cm/s를 넣어 예제의 E_pa = 0.465 V, E_pc = 0.405 V, i_pa = 58.6 µA가 나오게 한 것이며(k°를 더 키우면 가역 한계 약 57~58 mV), 산화·환원형의 확산 계수는 같고 이중층 충전 전류는 넣지 않았다. 역방향 봉우리 전류는 정방향 주사를 계속했을 때의 꼬리를 바탕선으로 삼아 잰다. 전류 부호는 IUPAC(산화 +).',
   init: function (api) {
     var F = 96485.332, RT = 8.314462 * 298.15, f = F / RT, A = 0.0707, E0 = 0.435;
-    var st = { lv: -1, c: 2.0, lD: Math.log10(2.4e-5), n: 1, lk: 0, alpha: 0.5, kc: 0, Ru: 0 };
+    var st = { lv: -1, c: 2.0, lD: -4.619, n: 1, lk: -0.7, alpha: 0.5, kc: 0, Ru: 0 };   // 예제 11: E_pa 0.465, E_pc 0.405 V, i_pa 58.6 µA
     var pts = [], sig = '';
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.35 : 0.52; }, label: '순환 전압전류 곡선과 봉우리 전류 대 주사 속도 제곱근' });
     var ctx = cv.ctx;
@@ -16,7 +16,7 @@ Sims.register('mj-cv-simulator', {
     function sup(e) { var s = String(e), map = { '-': '⁻', '0': '⁰', '1': '¹', '2': '²', '3': '³', '4': '⁴', '5': '⁵', '6': '⁶', '7': '⁷', '8': '⁸', '9': '⁹' }; return s.split('').map(function (ch) { return map[ch]; }).join(''); }
     sl('v', '주사 속도 v', -2, 2, 0.02, st.lv, function (v) { var x = Math.pow(10, v); return (x < 0.1 ? x.toFixed(3) : x < 10 ? x.toFixed(2) : x.toFixed(0)) + ' V/s'; }, 'lv');
     sl('c', '농도 c', 0.1, 10, 0.1, st.c, function (v) { return v.toFixed(1) + ' mM'; }, 'c');
-    sl('d', '확산 계수 D', -6, -4, 0.01, st.lD, function (v) { return sci(Math.pow(10, v), 1) + ' cm²/s'; }, 'lD');
+    sl('d', '확산 계수 D', -6, -4, 0.001, st.lD, function (v) { return sci(Math.pow(10, v), 1) + ' cm²/s'; }, 'lD');
     sl('k', '표준 속도 상수 k°', -5, 0, 0.05, st.lk, function (v) { return sci(Math.pow(10, v), 1) + ' cm/s'; }, 'lk');
     sl('a', '전달 계수 α', 0.3, 0.7, 0.01, st.alpha, function (v) { return v.toFixed(2); }, 'alpha');
     sl('kc', '뒤따르는 반응 k_c', 0, 100, 0.5, st.kc, function (v) { return v.toFixed(1) + ' s⁻¹'; }, 'kc');
