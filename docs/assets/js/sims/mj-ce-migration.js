@@ -116,7 +116,7 @@ Sims.register('mj-ce-migration', {
       var x0 = narrow ? 84 : 110, lh = r.h / 5.6, sc = narrow ? 9 : 14;
       var xc = narrow ? x0 + 70 : x0 + 130;
       ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left'; ctx.fillStyle = T.figMuted;
-      ctx.fillText('속도 합성 (→ 검출기 쪽, 단위 10⁻⁴ cm²/(V·s), 길이 ∝ 크기) 초록: 전기 삼투, 가는 선: 전기 영동, 굵은 선: 합', 8, r.y + 12);
+      ctx.fillText(narrow ? '속도 합성(→ 검출기 쪽, 10⁻⁴ cm²/(V·s)) 초록: 전기 삼투, 굵은 선: 합' : '속도 합성 (→ 검출기 쪽, 단위 10⁻⁴ cm²/(V·s), 길이 ∝ 크기) 초록: 전기 삼투, 가는 선: 전기 영동, 굵은 선: 합', 8, r.y + 12);
       var sgn = st.rev ? -1 : 1, eo = muEo();
       R.forEach(function (o, i) {
         var y = r.y + 26 + lh * i;
@@ -132,7 +132,7 @@ Sims.register('mj-ce-migration', {
         if (!narrow) ctx.fillText(line, tx, y + 6);
         ctx.fillStyle = o.det ? T.figInk : T.figRed;
         var line2 = o.det ? ('t = ' + o.t.toFixed(2) + ' min, N = ' + sci(o.N)) : (o.u < 0 ? '입구로 빠져나감 — 검출 안 됨' : '움직이지 않음 — 검출 안 됨');
-        ctx.fillText(narrow ? line2 : line2, tx, narrow ? y + 10 : y + 20);
+        if (narrow) { ctx.font = '11px ' + T.fontMono; ctx.fillText(line2, 8, y + 27); } else ctx.fillText(line2, tx, y + 20);
       });
     }
     function arrow(x, y, len, col, lw) {
