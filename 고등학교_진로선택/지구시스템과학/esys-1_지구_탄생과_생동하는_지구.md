@@ -550,6 +550,10 @@ flowchart LR
 
 <!-- fig:esys-1-volcano-types -->
 
+표에 예로 든 하와이 마우나로아는 실제로 아래 사진처럼 비탈이 완만한 방패 모양이다.
+
+<!-- photo:esys-1-mauna-loa-shield -->
+
 #### (2) 화산 분출물
 
 | 분출물 | 종류 | 지구시스템에 미치는 영향 |
