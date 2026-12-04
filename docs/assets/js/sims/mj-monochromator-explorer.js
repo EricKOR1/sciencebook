@@ -109,7 +109,7 @@ Sims.register('mj-monochromator-explorer', {
       if (st.orders) txt('같은 자리에 2차 ' + (c.lam / 2).toFixed(1) + ' nm, 3차 ' + (c.lam / 3).toFixed(1) + ' nm도 겹친다', r.x + r.w / 2, ym + 64, T.figRed, 'center', 11);
     }
     function drawGraph(T, r, c) {
-      var L = r.x + 58, R = r.x + r.w - 12, Tp = r.y + 22, B = r.y + r.h - 36;
+      var L = r.x + 66, R = r.x + r.w - 12, Tp = r.y + 22, B = r.y + r.h - 36;
       var span = Math.max(3 * c.bw, 6);
       var sx = function (x) { return L + (x + span) / (2 * span) * (R - L); };
       var sy = function (a) { return B - a / 1.15 * (B - Tp); };

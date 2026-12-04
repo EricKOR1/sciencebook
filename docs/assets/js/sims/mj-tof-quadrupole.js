@@ -96,8 +96,6 @@ Sims.register('mj-tof-quadrupole', {
       var cols = [T.figBlue, T.figRed, T.figGreen, T.figViolet, T.figAmber, T.figTeal];
       var last = calc[calc.length - 1], prev = calc.length > 1 ? calc[calc.length - 2] : null;
       var Rv = last.tc / (2 * last.fw);
-      r1.set('');
-      r1.set = r1.set;
       // 읽기값
       rd[0].textContent = 'm/z ' + last.m + ' 비행 시간 ';
       r1.set(fmtT(last.tc));
@@ -166,7 +164,8 @@ Sims.register('mj-tof-quadrupole', {
       });
       ctx.globalAlpha = 1;
       ctx.fillStyle = T.figInk; ctx.textAlign = 'right'; ctx.font = '12px ' + T.fontBody;
-      ctx.fillText('경과 ' + (Math.min(tauSec, 1) * 1e6).toFixed(2) + ' µs', tx1, ty - 6 + 0);
+      var tEndD = Math.max.apply(null, calc.map(function (o) { return o.tmax; }));
+      ctx.fillText('경과 ' + (Math.min(tauSec, tEndD) * 1e6).toFixed(2) + ' µs', tx1, ty - 8);
       // 아래: 스펙트럼
       var by0 = ty + tubeH + 40, by1 = H - 34;
       var bw = narrow ? w - 60 : (w - 90) / 2;

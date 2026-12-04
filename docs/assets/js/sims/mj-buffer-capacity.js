@@ -5,7 +5,7 @@ Sims.register('mj-buffer-capacity', {
   init: function (api) {
     var KW = 1e-14, LN10 = 2.302585;
     var st = { n: 1, pK: [4.76, 7.2, 12.35], logC: -1, pH: 4.76, dC: -9.9 };
-    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.25 : 0.72; }, label: '완충 용량 β와 적정 곡선' });
+    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.4 : 0.72; }, label: '완충 용량 β와 적정 곡선' });
     var ctx = cv.ctx;
     var rB = api.readout('현재 pH의 β  '), rMax = api.readout('짝산–짝염기 항의 최댓값  '), rD = api.readout('ΔpH  ');
     var g = api.group();
@@ -52,7 +52,7 @@ Sims.register('mj-buffer-capacity', {
       var T = api.tokens(), w = cv.w, hgt = cv.h, narrow = w < 560;
       ctx.clearRect(0, 0, w, hgt);
       var K = Ks(), C = Math.pow(10, st.logC);
-      var L = narrow ? 52 : 64, R = w - (narrow ? 12 : 150), T1 = 18, B1 = Math.round(hgt * 0.56), T2 = B1 + 34, B2 = hgt - 34;
+      var L = narrow ? 52 : 64, R = w - (narrow ? 12 : 150), T1 = 18, B1 = Math.round(hgt * (narrow ? 0.5 : 0.56)), T2 = B1 + 34, B2 = hgt - (narrow ? 82 : 34);
       var X = function (p) { return L + p / 14 * (R - L); };
       var yMin = -6, yMax = 0.5;
       var Y1 = function (b) { var l = Math.log10(Math.max(b, 1e-12)); return B1 - (l - yMin) / (yMax - yMin) * (B1 - T1); };
