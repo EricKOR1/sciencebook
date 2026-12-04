@@ -11,7 +11,7 @@ Sims.register('mj-flame-excitation', {
       { n: 'Cu', lam: 324.8, g: 2 }, { n: 'Zn', lam: 213.86, g: 3 }];
     var st = { el: 0, T: 2300, dT: 20, t: 0 };
     function ratio(e, T) { return e.g * Math.exp(-h * c / (e.lam * 1e-9) / (k * T)); }
-    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.25 : 0.5; }, label: '준위의 원자 점과 신호의 시간 그래프' });
+    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.35 : 0.5; }, label: '준위의 원자 점과 신호의 시간 그래프' });
     var ctx = cv.ctx;
     var rR = api.readout('N*/N₀ (T₀) '), rE = api.readout('T₀+ΔT에서 방출 '), rA = api.readout('T₀+ΔT에서 흡수 '), rS = api.readout('1 K당 방출 변화 ');
     var g = api.group();
@@ -79,10 +79,10 @@ Sims.register('mj-flame-excitation', {
       ctx.fillStyle = T.figBlue;
       ctx.fillText('바닥 상태 원자 ' + N + '개(점)', xa, yL + 34);
       ctx.fillStyle = T.figInk; ctx.font = '13px ' + T.fontBody;
-      ctx.fillText(e.n + ' ' + e.lam + ' nm, g*/g₀ = ' + e.g + ', 지금 T = ' + Tn.toFixed(0) + ' K', px0, py0 + ph + (narrow ? 4 : 0) - 2);
+      ctx.fillText(e.n + ' ' + e.lam + ' nm, g*/g₀ = ' + e.g + ', 지금 T = ' + Tn.toFixed(0) + ' K', px0, py0 + ph + (narrow ? 20 : -2));
       // 오른쪽(또는 아래): 신호 그래프
       var gx0 = narrow ? 56 : w * 0.38 + 70, gx1 = w - 14;
-      var gy0 = narrow ? H * 0.47 + 10 : 20, gy1 = H - 40;
+      var gy0 = narrow ? py0 + ph + 40 : 20, gy1 = H - 40;
       var amp = Math.max(Math.abs(emi), 0.5) * 1.25;
       var half = (gy1 - gy0 - 16) / 2;
       [['방출 신호 ∝ N*', 0, T.figRed], ['흡수 신호 ∝ N₀', 1, T.figBlue]].forEach(function (p) {

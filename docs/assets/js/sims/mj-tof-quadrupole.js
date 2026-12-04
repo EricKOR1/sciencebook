@@ -4,11 +4,11 @@ Sims.register('mj-tof-quadrupole', {
   caption: '[비행 시간] 가속 전압·비행관 길이·처음 운동 에너지 퍼짐을 바꾸고 이온을 발사해 보자. t = L√(m/2zeV)이므로 V = 20 kV, L = 1.50 m에서 m/z 1000은 24.15 µs에 닿는다(예제 10). ' +
     '에너지 퍼짐이 크면 직선형에서는 도착 시간이 퍼져 m/z 1000과 1001이 겹치지만(분해능 상한 R = U/ΔU), 리플렉트론을 켜면 에너지가 큰 이온이 거울 깊숙이 들어갔다 나와 늦어지므로 봉우리가 좁아진다. ' +
     '[사중극자] U/V 비와 라디오파 진폭 V를 바꾸면 각 m/z의 점 (a, q)가 주사선 위에서 움직이고, 안정 영역 안에 든 m/z만 막대 사이를 통과한다(궤적은 마티외 방정식을 수치 적분). ' +
-    '가정: TOF 이온은 한 점에서 출발하고 처음 에너지는 zeV와 zeV + ΔU 사이에 고르게 퍼진다. 이온 펄스·검출기의 시간 폭은 반치 전폭 1 ns로 고정했다. 리플렉트론은 균일한 감속 전기장 한 단(1차 에너지 집속 조건)이다. 사중극자는 r₀ = 4 mm, 1.2 MHz로 가정했다.',
+    '사중극자 궤적은 처음 위치 0.03 r₀, 처음 가로 속도 0에서 시작한다. 가정: TOF 이온은 한 점에서 출발하고 처음 에너지는 zeV와 zeV + ΔU 사이에 고르게 퍼진다. 이온 펄스·검출기의 시간 폭은 반치 전폭 1 ns로 고정했다. 리플렉트론은 균일한 감속 전기장 한 단(1차 에너지 집속 조건)이다. 사중극자는 r₀ = 4 mm, 1.2 MHz로 가정했다.',
   init: function (api) {
     var E = 1.602e-19, U = 1.6605e-27;
     var st = { tab: 'tof', V: 20, L: 1.5, dU: 10, refl: false, set: [1000, 1001], tau: 1e9, running: false,
-      lam: 0.166, Vrf: 439, sel: 3 };
+      lam: 0.166, Vrf: 437, sel: 3 };
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.35 : 0.62; }, label: '비행 시간 분석기 또는 사중극자 그림' });
     var ctx = cv.ctx;
     var r1 = api.readout(''), r2 = api.readout(''), r3 = api.readout(''), r4 = api.readout('');
@@ -253,7 +253,7 @@ Sims.register('mj-tof-quadrupole', {
     function aUp(q) { if (q <= 0 || q > 0.92) return -1; var i = Math.min(QS.length - 2, Math.max(0, Math.floor(q / 0.005) - 1)); var t = (q - QS[i]) / 0.005; return AUP[i] + (AUP[i + 1] - AUP[i]) * t; }
     function inside(a, q) { var u = aUp(q); return u > 0 && a <= u; }
     function traj(a, q) {
-      var out = [], x = 0.12, vx = 0.05, y = 0.10, vy = -0.04, xi = 0, hh = Math.PI / 40, n = 40 * 40, hit = false;
+      var out = [], x = 0.03, vx = 0.0, y = 0.03, vy = 0.0, xi = 0, hh = Math.PI / 40, n = 40 * 40, hit = false;
       for (var i = 0; i < n; i++) {
         var fx = function (s, p) { return -(a - 2 * q * Math.cos(2 * s)) * p; }, fy = function (s, p) { return (a - 2 * q * Math.cos(2 * s)) * p; };
         var k1 = [vx, fx(xi, x), vy, fy(xi, y)];
