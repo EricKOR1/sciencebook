@@ -125,3 +125,10 @@
 - uearth-3-kilauea-shield: 김이 오르는 곳을 꼭대기 화구로 본 이름표. uearth-2-kilauea-lava-lake 와 원본이 다른지 확인.
 - uearth-3-normal-fault-outcrop: 캡션의 "경사 약 60°"는 사진에서 잰 어림값.
 - uearth-1-crystal-forms: 모스 굳기(석영 7, 인회석 5, 형석 4).
+
+### 검수 때 확인할 것(추가 — 위키미디어 채우기 1차, 22장)
+
+- 캡션이 원본 설명 밖의 일반 지식에 기댄 곳: 5-3-arctic-sea-ice-minimum(노란 선 = 과거 평균 최소 범위), astro-3-bullet-cluster(분홍 = X선 기체, 파랑 = 중력 렌즈 질량), esys-1-banded-iron-formation(장소), earth-2-siccar-point-unconformity(지층 시대·허턴), 4-1-goseong-dinosaur-tracks(시대), 3-5-onion-plasmolysis("진한 용액에 담근").
+- 이름표 위치: 3-5 '세포벽' 지시선, m2-05 위쪽 '공변세포', earth-2 '위 지층·아래 지층', earth-1 '황사'.
+- 키워서 흐린 것·지운 자국: 4-2-peppered-moth-forms, 3-2-eyjafjallajokull-ash-plume(왼쪽 아래 번짐), esys-2-fundy-high-low-tide(배 이름 자리). esys-2 펀디만 사진은 uearth-6-fundy-tides 와 같은 사진가의 다른 판인지(같은 원본이면 한쪽을 바꿀지) 확인.
+- 받아 두고 안 쓴 것: ph-wiki/raw/raw-liquefaction(m3-07 액상화, CC BY-SA 3.0).
