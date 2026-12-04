@@ -8,7 +8,7 @@ Sims.register('mj-cv-simulator', {
     var pts = [], sig = '';
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.35 : 0.52; }, label: '순환 전압전류 곡선과 봉우리 전류 대 주사 속도 제곱근' });
     var ctx = cv.ctx;
-    var rA = api.readout('E_pa, i_pa'), rC = api.readout('E_pc, i_pc'), rD = api.readout('ΔE_p'), rR = api.readout('|i_pc/i_pa|'), rS = api.readout('i_pa / 랜들스–셰브치크');
+    var rA = api.readout('E_pa, i_pa'), rC = api.readout('E_pc, i_pc(0에서 잰 값)'), rD = api.readout('ΔE_p'), rR = api.readout('|i_pc/i_pa|'), rS = api.readout('i_pa / 랜들스–셰브치크');
     function sl(id, label, min, max, step, val, fmt, key, tr) {
       return api.slider({ id: 'mj-cv-simulator-' + id, label: label, min: min, max: max, step: step, value: val, format: fmt, onInput: function (v) { st[key] = v; run(); } });
     }

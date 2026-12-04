@@ -12,8 +12,8 @@ Sims.register('mj-charging-faradaic', {
     function fmtLen(cm) { return cm >= 0.1 ? (cm * 10).toFixed(2) + ' mm' : (cm * 1e4).toFixed(cm * 1e4 < 10 ? 1 : 0) + ' µm'; }
     var sR = api.slider({ id: 'mj-charging-faradaic-ru', label: '보상되지 않은 저항 R_u', min: 1, max: 3, step: 0.01, value: st.lr, format: function (v) { return fmtR(Math.pow(10, v)); }, onInput: function (v) { st.lr = v; draw(); } });
     api.slider({ id: 'mj-charging-faradaic-cdl', label: '이중층 용량', min: 10, max: 50, step: 1, value: st.cdl, format: function (v) { return v.toFixed(0) + ' µF/cm²'; }, onInput: function (v) { st.cdl = v; draw(); } });
-    api.slider({ id: 'mj-charging-faradaic-r', label: '전극 반지름', min: Math.log10(5e-4), max: Math.log10(0.15), step: 0.01, value: st.lrad, format: function (v) { return fmtLen(Math.pow(10, v)); }, onInput: function (v) { st.lrad = v; draw(); } });
-    api.slider({ id: 'mj-charging-faradaic-c', label: '분석물 농도', min: -8, max: -3, step: 0.05, value: st.lc, format: function (v) { return Math.pow(10, v).toExponential(1).replace('e', '×10^').replace('^-', '^−') + ' M'; }, onInput: function (v) { st.lc = v; draw(); } });
+    api.slider({ id: 'mj-charging-faradaic-r', label: '전극 반지름', min: Math.log10(5e-4), max: Math.log10(0.15), step: 0.001, value: st.lrad, format: function (v) { return fmtLen(Math.pow(10, v)); }, onInput: function (v) { st.lrad = v; draw(); } });
+    api.slider({ id: 'mj-charging-faradaic-c', label: '분석물 농도', min: -8, max: -3, step: 0.05, value: st.lc, format: function (v) { var e = Math.floor(v + 1e-9), m = Math.pow(10, v - e); return m.toFixed(1) + '×10' + String(e).split('').map(function (ch) { return { '-': '⁻', '0': '⁰', '1': '¹', '2': '²', '3': '³', '4': '⁴', '5': '⁵', '6': '⁶', '7': '⁷', '8': '⁸', '9': '⁹' }[ch]; }).join('') + ' M'; }, onInput: function (v) { st.lc = v; draw(); } });
     api.slider({ id: 'mj-charging-faradaic-ts', label: '전류를 재는 시점 t_s', min: -1, max: 2, step: 0.01, value: st.lts, format: function (v) { var t = Math.pow(10, v); return (t < 1 ? t.toFixed(2) : t < 10 ? t.toFixed(1) : t.toFixed(0)) + ' ms'; }, onInput: function (v) { st.lts = v; draw(); } });
     var bAuto = api.button('R_u를 반지름에서 계산(0.1 M KCl, 1/(4κr))', function () { st.auto = !st.auto; bAuto.setAttribute('aria-pressed', st.auto ? 'true' : 'false'); sR.input.disabled = st.auto; draw(); }, { toggle: true });
 
@@ -33,7 +33,7 @@ Sims.register('mj-charging-faradaic', {
       var u = [['A', 1], ['mA', 1e-3], ['µA', 1e-6], ['nA', 1e-9], ['pA', 1e-12]];
       for (var k = 0; k < u.length; k++) if (a >= u[k][1] * 0.9995 || k === u.length - 1) {
         var v = a / u[k][1]; if (v < 1e-2) return '≈ 0';
-        return (v >= 100 ? v.toFixed(0) : v >= 10 ? v.toFixed(1) : v.toFixed(2)) + ' ' + u[k][0];
+        return (v >= 99.5 ? v.toFixed(0) : v >= 9.95 ? v.toFixed(1) : v.toFixed(2)) + ' ' + u[k][0];
       }
     }
     function fmtT(t) { return t < 1e-3 ? (t * 1e6).toFixed(t * 1e6 < 10 ? 1 : 0) + ' µs' : t < 1 ? (t * 1e3).toFixed(t * 1e3 < 10 ? 2 : 1) + ' ms' : t.toFixed(2) + ' s'; }
@@ -46,7 +46,7 @@ Sims.register('mj-charging-faradaic', {
     function draw() {
       var T = api.tokens(), w = cv.w, h = cv.h, p = params();
       ctx.clearRect(0, 0, w, h);
-      var L = 70, R = w - 16, Tp = 16, B = h - 44;
+      var L = 84, R = w - 16, Tp = 16, B = h - 44;
       var tx0 = -5, tx1 = -1;   // 10 µs ~ 100 ms
       var ts = Math.pow(10, st.lts) * 1e-3;
       // 세로 범위: 패러데이 전류 기준 위아래

@@ -97,8 +97,9 @@ Sims.register('mj-tof-quadrupole', {
       var last = calc[calc.length - 1], prev = calc.length > 1 ? calc[calc.length - 2] : null;
       var Rv = last.tc / (2 * last.fw);
       // 읽기값
-      rd[0].textContent = 'm/z ' + last.m + ' 비행 시간 ';
-      r1.set(fmtT(last.tc));
+      var ref = calc.filter(function (o) { return o.m === 1000; })[0] || last;
+      rd[0].textContent = 'm/z ' + ref.m + ' 비행 시간(U = zeV) ';
+      r1.set(fmtT(tArr(ref.m, st.V * 1e3 * E)));
       rd[1].textContent = '도착 시간 폭 Δt(반치 전폭) '; r2.set(fmtT(last.fw));
       rd[2].textContent = '분해능 R = t/2Δt '; r3.set(Rv >= 1e5 ? '10⁵ 이상' : Rv.toFixed(0) + (st.dU > 0 ? '  (U/ΔU = ' + (st.V * 1000 / st.dU).toFixed(0) + ')' : ''));
       var resolved = '—';
@@ -208,7 +209,8 @@ Sims.register('mj-tof-quadrupole', {
       sum.forEach(function (v3, i3) { var X = zx0 + (zx1 - zx0) * i3 / 300, Y = zy1 - (zy1 - zy0 - 22) * v3 / mx; if (i3) ctx.lineTo(X, Y); else ctx.moveTo(X, Y); });
       ctx.stroke();
       ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'center';
-      [za, c0, zb].forEach(function (t3, i4) { var X = zx0 + (zx1 - zx0) * i4 / 2; ctx.fillText((t3 * 1e6).toFixed(3), X, zy1 + 14); });
+      [za, c0, zb].forEach(function (t3, i4) { var X = zx0 + (zx1 - zx0) * i4 / 2; ctx.textAlign = ['left', 'center', 'right'][i4]; ctx.fillText((t3 * 1e6).toFixed(3), X, zy1 + 14); });
+      ctx.textAlign = 'center';
       ctx.font = '12px ' + T.fontBody;
       ctx.fillText('확대: ' + shown.map(function (o) { return 'm/z ' + o.m; }).join(' · ') + ' (µs, 폭 ' + fmtT(zb - za) + ')', (zx0 + zx1) / 2, zy1 + 28);
       shown.forEach(function (o) {
