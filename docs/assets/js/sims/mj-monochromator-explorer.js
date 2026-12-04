@@ -54,14 +54,14 @@ Sims.register('mj-monochromator-explorer', {
       ctx.globalAlpha = 1;
       line(Sx, Sy, Cx, Cy, T.figAmber, 1.5); line(Cx, Cy, Gx, Gy, T.figAmber, 1.5);
       // 파장별 회절광: 중심 ± 띠너비의 몇 배
-      var span = Math.max(c.Dinv * 8, 4);
+      var span = 30;
       [-2, -1, 0, 1, 2].forEach(function (j) {
         var lam = c.lam + j * span, s = lam / c.d - Math.sin(c.th);
         if (Math.abs(s) >= 1) return;
         var ph = Math.asin(s), dphi = ph - c.ph;
         var u = up(alpha - ph, L * Math.cos(dphi));
         var Hx = Gx + u[0], Hy = Gy + u[1];
-        var off = Math.tan(dphi) * 70;   // 출구면에서의 퍼짐(모식)
+        var off = Math.tan(dphi) * 160;   // 출구면에서의 퍼짐(모식)
         var ex = Ex - 6, ey = Ey + off * 1.0;
         var col = wlColor(lam, T);
         line(Gx, Gy, Hx, Hy, col, j === 0 ? 2.2 : 1.3); line(Hx, Hy, ex, ey, col, j === 0 ? 2.2 : 1.3);
@@ -83,7 +83,7 @@ Sims.register('mj-monochromator-explorer', {
       txt('시준 거울', Cx + 26, Cy + 4, T.figMuted, 'left', 11);
       txt('초점 거울', Fx - 26, Fy + 4, T.figMuted, 'right', 11);
       txt('회절발 θ = ' + st.th.toFixed(1) + '°', Gx + 38, Gy + 4, T.figInk, 'left', 11);
-      txt('위에서 본 광로(모식도)', r.x + 4, r.y + 12, T.figMuted, 'left', 11);
+      txt('위에서 본 광로(모식도, 빛줄기는 ±30 nm 간격)', r.x + 4, r.y + 12, T.figMuted, 'left', 11);
     }
     function drawStrip(T, r, c) {
       // 출구 슬릿 평면: 위치 y(mm) = (λ − λc)/D⁻¹
@@ -98,7 +98,7 @@ Sims.register('mj-monochromator-explorer', {
       ctx.strokeStyle = T.figLine; ctx.lineWidth = 1; ctx.strokeRect(x0, ym - 12, x1 - x0, 24);
       // 슬릿 날
       var wl = sx(-st.w / 2), wr = sx(st.w / 2);
-      ctx.fillStyle = T.figInk; ctx.globalAlpha = 0.82;
+      ctx.fillStyle = T.figInk; ctx.globalAlpha = 0.55;
       ctx.fillRect(x0, ym - 18, Math.max(0, wl - x0), 36); ctx.fillRect(wr, ym - 18, Math.max(0, x1 - wr), 36); ctx.globalAlpha = 1;
       for (var t = -10; t <= 10; t += 5) {
         line(sx(t), ym + 18, sx(t), ym + 23, T.figMuted, 1);
@@ -109,7 +109,7 @@ Sims.register('mj-monochromator-explorer', {
       if (st.orders) txt('같은 자리에 2차 ' + (c.lam / 2).toFixed(1) + ' nm, 3차 ' + (c.lam / 3).toFixed(1) + ' nm도 겹친다', r.x + r.w / 2, ym + 64, T.figRed, 'center', 11);
     }
     function drawGraph(T, r, c) {
-      var L = r.x + 46, R = r.x + r.w - 12, Tp = r.y + 22, B = r.y + r.h - 36;
+      var L = r.x + 58, R = r.x + r.w - 12, Tp = r.y + 22, B = r.y + r.h - 36;
       var span = Math.max(3 * c.bw, 6);
       var sx = function (x) { return L + (x + span) / (2 * span) * (R - L); };
       var sy = function (a) { return B - a / 1.15 * (B - Tp); };

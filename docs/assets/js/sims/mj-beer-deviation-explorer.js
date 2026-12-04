@@ -66,7 +66,7 @@ Sims.register('mj-beer-deviation-explorer', {
       txt('띠너비 창 ' + st.bw.toFixed(1) + ' nm @ ' + lc + ' nm', R, Tp - 8, T.figAmber, 'right', 11);
     }
     function drawCal(T, r) {
-      var L = r.x + 52, R = r.x + r.w - 14, Tp = r.y + 26, B = r.y + r.h - 34;
+      var L = r.x + 60, R = r.x + r.w - 14, Tp = r.y + 40, B = r.y + r.h - 34;
       var amax = Math.max(Aideal(st.cmax), 0.5) * 1.08;
       var sx = function (c) { return L + c / st.cmax * (R - L); }, sy = function (a) { return B - a / amax * (B - Tp); };
       var step = amax > 3 ? 1 : amax > 1.5 ? 0.5 : amax > 0.6 ? 0.2 : 0.1;
@@ -84,9 +84,10 @@ Sims.register('mj-beer-deviation-explorer', {
         line(sx(c), sy(ai), sx(c), sy(am), T.figRed, 3);
         ctx.fillStyle = T.figAccent; ctx.beginPath(); ctx.arc(sx(c), sy(am), 3.5, 0, 2 * Math.PI); ctx.fill();
         var e = (am - ai) / ai * 100;
-        txt((e >= 0 ? '+' : '−') + Math.abs(e).toFixed(1) + '%', sx(c) - 4, sy(am) + 16, T.figRed, f === 1.0 ? 'right' : 'center', 11);
+        txt((e >= 0 ? '+' : '−') + Math.abs(e).toFixed(1) + '%', f === 1.0 ? sx(c) - 8 : sx(c) + 8, sy(am) + (f === 1.0 ? 18 : 14), T.figRed, f === 1.0 ? 'right' : 'left', 11);
       });
-      txt('점선: 이상 직선 A = ε(측정 파장)·b·c   실선: 측정 흡광도   빨간 막대: 벗어남', L + 4, Tp - 10, T.figMuted, 'left', 11);
+      txt('점선: 이상 직선 A = ε(측정 파장)·b·c', L + 4, Tp - 24, T.figMuted, 'left', 11);
+      txt('실선: 측정 흡광도, 빨간 막대: 벗어남', L + 4, Tp - 10, T.figMuted, 'left', 11);
     }
     function draw() {
       var T = api.tokens(), w = cv.w, h = cv.h;
