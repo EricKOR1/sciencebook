@@ -8,7 +8,7 @@ Sims.register('mj-monochromator-explorer', {
     var DEV = 15.2363 * Math.PI / 180;           // φ − θ (고정)
     var BANDW = 2.0, BANDA = 1.0;                 // 시료의 좁은 흡수 띠: 반치폭 2 nm, 봉우리 흡광도 1.0
     var st = { G: 1200, th: 10, F: 0.300, w: 0.50, orders: false };
-    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.55 : 0.78; }, label: '체르니–터너 광로, 출구 슬릿 평면, 겉보기 흡수 띠' });
+    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.95 : 0.84; }, label: '체르니–터너 광로, 출구 슬릿 평면, 겉보기 흡수 띠' });
     var ctx = cv.ctx;
     api.slider({ id: 'mj-monochromator-explorer-g', label: '홈 밀도', min: 300, max: 2400, step: 50, value: st.G, format: function (v) { return v + ' /mm'; }, onInput: function (v) { st.G = v; draw(); } });
     api.slider({ id: 'mj-monochromator-explorer-th', label: '회절발 각도(입사각 θ)', min: 0, max: 40, step: 0.1, value: st.th, format: function (v) { return v.toFixed(1) + '°'; }, onInput: function (v) { st.th = v; draw(); } });
@@ -88,7 +88,7 @@ Sims.register('mj-monochromator-explorer', {
     function drawStrip(T, r, c) {
       // 출구 슬릿 평면: 위치 y(mm) = (λ − λc)/D⁻¹
       var half = 12;   // ±12 mm
-      var x0 = r.x + 10, x1 = r.x + r.w - 10, ym = r.y + r.h * 0.5;
+      var x0 = r.x + 10, x1 = r.x + r.w - 10, ym = r.y + r.h * 0.42;
       var sx = function (mm) { return x0 + (mm + half) / (2 * half) * (x1 - x0); };
       txt('출구 슬릿 평면(확대): 1 mm에 ' + c.Dinv.toFixed(2) + ' nm', r.x + 4, r.y + 12, T.figMuted, 'left', 11);
       for (var i = 0; i < 240; i++) {
@@ -106,10 +106,10 @@ Sims.register('mj-monochromator-explorer', {
       }
       txt('nm', x1, ym + 50, T.figMuted, 'right', 11);
       txt('통과: ' + c.lam.toFixed(1) + ' ± ' + (c.bw / 2).toFixed(2) + ' nm(반치폭 기준)', r.x + r.w / 2, ym - 26, T.figInk, 'center', 12, true);
-      if (st.orders) txt('같은 자리에 2차 ' + (c.lam / 2).toFixed(1) + ' nm, 3차 ' + (c.lam / 3).toFixed(1) + ' nm도 겹친다', r.x + r.w / 2, ym + 64, T.figRed, 'center', 11);
+      if (st.orders) txt('같은 자리에 2차 ' + (c.lam / 2).toFixed(1) + ' nm, 3차 ' + (c.lam / 3).toFixed(1) + ' nm도 겹친다', r.x + r.w / 2, ym + 58, T.figRed, 'center', 11);
     }
     function drawGraph(T, r, c) {
-      var L = r.x + 66, R = r.x + r.w - 12, Tp = r.y + 22, B = r.y + r.h - 36;
+      var L = r.x + 66, R = r.x + r.w - 12, Tp = r.y + 50, B = r.y + r.h - 36;
       var span = Math.max(3 * c.bw, 6);
       var sx = function (x) { return L + (x + span) / (2 * span) * (R - L); };
       var sy = function (a) { return B - a / 1.15 * (B - Tp); };
@@ -128,15 +128,15 @@ Sims.register('mj-monochromator-explorer', {
       ctx.strokeStyle = T.figMuted; ctx.lineWidth = 1.8; ctx.setLineDash([5, 4]); ctx.stroke(); ctx.setLineDash([]);
       ctx.beginPath(); for (i = 0; i <= n; i++) { xx = -span + 2 * span * i / n; ctx.lineTo(sx(xx), sy(appA(xx, c.bw))); }
       ctx.strokeStyle = T.figAccent; ctx.lineWidth = 2.4; ctx.stroke();
-      txt('점선: 시료의 참 흡수 띠(반치폭 2 nm, 봉우리 1.00)', L + 4, Tp - 6, T.figMuted, 'left', 11);
-      txt('실선: 이 띠너비로 훑어 잰 겉보기 스펙트럼', L + 4, Tp + 10, T.figAccent, 'left', 11);
-      txt('색 삼각형: 출구 띠(반치폭 ' + c.bw.toFixed(2) + ' nm)', R, Tp + 26, T.figAmber, 'right', 11);
+      txt('점선: 시료의 참 흡수 띠(반치폭 2 nm, 봉우리 1.00)', r.x + 8, Tp - 38, T.figMuted, 'left', 11);
+      txt('실선: 이 띠너비로 훑어 잰 겉보기 스펙트럼', r.x + 8, Tp - 24, T.figAccent, 'left', 11);
+      txt('색 삼각형: 출구 띠(반치폭 ' + c.bw.toFixed(2) + ' nm, 높이는 상대값)', r.x + 8, Tp - 10, T.figAmber, 'left', 11);
     }
     function draw() {
       var T = api.tokens(), w = cv.w, h = cv.h, c = calc();
       ctx.clearRect(0, 0, w, h);
       var narrow = w < 560, P;
-      if (narrow) P = { lay: { x: 0, y: 0, w: w, h: h * 0.34 }, strip: { x: 0, y: h * 0.35, w: w, h: h * 0.2 }, gr: { x: 0, y: h * 0.56, w: w, h: h * 0.44 } };
+      if (narrow) P = { lay: { x: 0, y: 0, w: w, h: h * 0.33 }, strip: { x: 0, y: h * 0.34, w: w, h: h * 0.2 }, gr: { x: 0, y: h * 0.56, w: w, h: h * 0.44 } };
       else P = { lay: { x: 0, y: 0, w: w * 0.48, h: h * 0.5 }, strip: { x: w * 0.5, y: 0, w: w * 0.5, h: h * 0.5 }, gr: { x: 0, y: h * 0.52, w: w, h: h * 0.48 } };
       drawLayout(T, P.lay, c); drawStrip(T, P.strip, c); drawGraph(T, P.gr, c);
       var pk = appA(0, c.bw);
