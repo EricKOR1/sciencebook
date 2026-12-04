@@ -1,0 +1,234 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 620" role="img" aria-labelledby="t-achem-1-q-fe-calibration d-achem-1-q-fe-calibration">
+  <title id="t-achem-1-q-fe-calibration">그림 분석화학 1-11 예제 14의 검정 곡선, 신뢰띠, 잔차</title>
+  <desc id="d-achem-1-q-fe-calibration">위 왼쪽: 철 표준 여섯 점과 최소 제곱 직선 y = 0.20112x + 0.00188, 직선의 95 % 신뢰띠(t = 2.78). 미지 시료의 평균 흡광도 0.4583에서 x0 = 2.27 mg/L를 읽고, x축 위 굵은 막대로 95 % 신뢰 구간 2.231 ~ 2.309 mg/L(± t·s_x, s_x = 0.0139)를 표시했다. 위 오른쪽: 잔차. 아래: 직선을 빼고 세로로 확대한 신뢰띠로, x̄ = 1.75 mg/L에서 가장 좁고 양 끝으로 갈수록 쌍곡선 꼴로 벌어진다.</desc>
+  <style>
+    .achem-1-q-fe-calibration-ax{stroke:var(--fig-ink);stroke-width:1.3;fill:none}
+    .achem-1-q-fe-calibration-grid{stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:2 4;fill:none;opacity:0.7}
+    .achem-1-q-fe-calibration-tk{font-size:13px;fill:var(--fig-muted)}
+    .achem-1-q-fe-calibration-lb{font-size:14px;fill:var(--fig-ink)}
+    .achem-1-q-fe-calibration-tb{font-size:15px;font-weight:600;fill:var(--fig-ink)}
+    .achem-1-q-fe-calibration-s{font-size:13px;fill:var(--fig-muted)}
+    .achem-1-q-fe-calibration-ink{fill:var(--fig-ink)}
+    .achem-1-q-fe-calibration-red{font-size:13px;fill:var(--fig-red)}
+    .achem-1-q-fe-calibration-blue{font-size:13px;fill:var(--fig-blue)}
+    .achem-1-q-fe-calibration-green{font-size:13px;fill:var(--fig-green)}
+    .achem-1-q-fe-calibration-amber{font-size:13px;fill:var(--fig-amber)}
+    .achem-1-q-fe-calibration-violet{font-size:13px;fill:var(--fig-violet)}
+    .achem-1-q-fe-calibration-teal{font-size:13px;fill:var(--fig-teal)}
+    .achem-1-q-fe-calibration-arr{stroke:var(--fig-ink);stroke-width:1.3;fill:none}
+    .achem-1-q-fe-calibration-box{fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.2}
+    .achem-1-q-fe-calibration-pt{fill:var(--fig-blue);stroke:var(--fig-panel);stroke-width:1.2}
+    .achem-1-q-fe-calibration-ptr{fill:var(--fig-red);stroke:var(--fig-panel);stroke-width:1.2}
+    .achem-1-q-fe-calibration-fl{stroke:var(--fig-blue);stroke-width:2.2;fill:none}
+    .achem-1-q-fe-calibration-idl{stroke:var(--fig-muted);stroke-width:1.5;stroke-dasharray:6 4;fill:none}
+    .achem-1-q-fe-calibration-zero{stroke:var(--fig-ink);stroke-width:1;fill:none}
+    .achem-1-q-fe-calibration-note{fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1}
+    .achem-1-q-fe-calibration-band{fill:var(--fig-blue);opacity:0.22}
+    .achem-1-q-fe-calibration-be{stroke:var(--fig-blue);stroke-width:1;fill:none;opacity:0.8}
+    .achem-1-q-fe-calibration-rd{stroke:var(--fig-red);stroke-width:1.5;stroke-dasharray:5 4;fill:none}
+    .achem-1-q-fe-calibration-ci{stroke:var(--fig-red);stroke-width:7;fill:none}
+    .achem-1-q-fe-calibration-xb{stroke:var(--fig-violet);stroke-width:1.4;stroke-dasharray:3 3;fill:none}
+    .achem-1-q-fe-calibration-stem{stroke:var(--fig-blue);stroke-width:1.4;fill:none}
+  </style>
+  <defs>
+    <marker id="achem-1-q-fe-calibration-ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" style="fill:var(--fig-ink)"/></marker>
+    <marker id="achem-1-q-fe-calibration-ah-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" style="fill:var(--fig-red)"/></marker>
+    <marker id="achem-1-q-fe-calibration-ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" style="fill:var(--fig-blue)"/></marker>
+    <marker id="achem-1-q-fe-calibration-ah-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" style="fill:var(--fig-green)"/></marker>
+    <marker id="achem-1-q-fe-calibration-ah-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" style="fill:var(--fig-muted)"/></marker>
+    <marker id="achem-1-q-fe-calibration-ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" style="fill:var(--fig-amber)"/></marker>
+    <marker id="achem-1-q-fe-calibration-ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" style="fill:var(--fig-violet)"/></marker>
+  </defs>
+<line x1="70.0" y1="330.0" x2="400.0" y2="330.0" class="achem-1-q-fe-calibration-grid"/>
+<line x1="70.0" y1="295.6" x2="400.0" y2="295.6" class="achem-1-q-fe-calibration-grid"/>
+<line x1="70.0" y1="261.1" x2="400.0" y2="261.1" class="achem-1-q-fe-calibration-grid"/>
+<line x1="70.0" y1="226.7" x2="400.0" y2="226.7" class="achem-1-q-fe-calibration-grid"/>
+<line x1="70.0" y1="192.2" x2="400.0" y2="192.2" class="achem-1-q-fe-calibration-grid"/>
+<line x1="70.0" y1="157.8" x2="400.0" y2="157.8" class="achem-1-q-fe-calibration-grid"/>
+<line x1="70.0" y1="123.3" x2="400.0" y2="123.3" class="achem-1-q-fe-calibration-grid"/>
+<line x1="70.0" y1="88.9" x2="400.0" y2="88.9" class="achem-1-q-fe-calibration-grid"/>
+<line x1="70.0" y1="54.4" x2="400.0" y2="54.4" class="achem-1-q-fe-calibration-grid"/>
+<line x1="70.0" y1="20.0" x2="400.0" y2="20.0" class="achem-1-q-fe-calibration-grid"/>
+<line x1="70.0" y1="20.0" x2="70.0" y2="330.0" class="achem-1-q-fe-calibration-grid"/>
+<line x1="106.7" y1="20.0" x2="106.7" y2="330.0" class="achem-1-q-fe-calibration-grid"/>
+<line x1="143.3" y1="20.0" x2="143.3" y2="330.0" class="achem-1-q-fe-calibration-grid"/>
+<line x1="180.0" y1="20.0" x2="180.0" y2="330.0" class="achem-1-q-fe-calibration-grid"/>
+<line x1="216.7" y1="20.0" x2="216.7" y2="330.0" class="achem-1-q-fe-calibration-grid"/>
+<line x1="253.3" y1="20.0" x2="253.3" y2="330.0" class="achem-1-q-fe-calibration-grid"/>
+<line x1="290.0" y1="20.0" x2="290.0" y2="330.0" class="achem-1-q-fe-calibration-grid"/>
+<line x1="326.7" y1="20.0" x2="326.7" y2="330.0" class="achem-1-q-fe-calibration-grid"/>
+<line x1="363.3" y1="20.0" x2="363.3" y2="330.0" class="achem-1-q-fe-calibration-grid"/>
+<line x1="400.0" y1="20.0" x2="400.0" y2="330.0" class="achem-1-q-fe-calibration-grid"/>
+<line x1="70.0" y1="330.0" x2="400.0" y2="330.0" class="achem-1-q-fe-calibration-ax"/>
+<line x1="70.0" y1="20.0" x2="70.0" y2="330.0" class="achem-1-q-fe-calibration-ax"/>
+<line x1="70.0" y1="330.0" x2="70.0" y2="335.0" class="achem-1-q-fe-calibration-ax"/>
+<text x="70.0" y="350.0" text-anchor="middle" class="achem-1-q-fe-calibration-tk">0</text>
+<line x1="106.7" y1="330.0" x2="106.7" y2="335.0" class="achem-1-q-fe-calibration-ax"/>
+<text x="106.7" y="350.0" text-anchor="middle" class="achem-1-q-fe-calibration-tk">0.5</text>
+<line x1="143.3" y1="330.0" x2="143.3" y2="335.0" class="achem-1-q-fe-calibration-ax"/>
+<text x="143.3" y="350.0" text-anchor="middle" class="achem-1-q-fe-calibration-tk">1</text>
+<line x1="180.0" y1="330.0" x2="180.0" y2="335.0" class="achem-1-q-fe-calibration-ax"/>
+<text x="180.0" y="350.0" text-anchor="middle" class="achem-1-q-fe-calibration-tk">1.5</text>
+<line x1="216.7" y1="330.0" x2="216.7" y2="335.0" class="achem-1-q-fe-calibration-ax"/>
+<text x="216.7" y="350.0" text-anchor="middle" class="achem-1-q-fe-calibration-tk">2</text>
+<line x1="253.3" y1="330.0" x2="253.3" y2="335.0" class="achem-1-q-fe-calibration-ax"/>
+<text x="253.3" y="350.0" text-anchor="middle" class="achem-1-q-fe-calibration-tk">2.5</text>
+<line x1="290.0" y1="330.0" x2="290.0" y2="335.0" class="achem-1-q-fe-calibration-ax"/>
+<text x="290.0" y="350.0" text-anchor="middle" class="achem-1-q-fe-calibration-tk">3</text>
+<line x1="326.7" y1="330.0" x2="326.7" y2="335.0" class="achem-1-q-fe-calibration-ax"/>
+<text x="326.7" y="350.0" text-anchor="middle" class="achem-1-q-fe-calibration-tk">3.5</text>
+<line x1="363.3" y1="330.0" x2="363.3" y2="335.0" class="achem-1-q-fe-calibration-ax"/>
+<text x="363.3" y="350.0" text-anchor="middle" class="achem-1-q-fe-calibration-tk">4</text>
+<line x1="400.0" y1="330.0" x2="400.0" y2="335.0" class="achem-1-q-fe-calibration-ax"/>
+<text x="400.0" y="350.0" text-anchor="middle" class="achem-1-q-fe-calibration-tk">4.5</text>
+<line x1="65.0" y1="330.0" x2="70.0" y2="330.0" class="achem-1-q-fe-calibration-ax"/>
+<text x="62.0" y="334.5" text-anchor="end" class="achem-1-q-fe-calibration-tk">0.0</text>
+<line x1="65.0" y1="295.6" x2="70.0" y2="295.6" class="achem-1-q-fe-calibration-ax"/>
+<text x="62.0" y="300.1" text-anchor="end" class="achem-1-q-fe-calibration-tk">0.1</text>
+<line x1="65.0" y1="261.1" x2="70.0" y2="261.1" class="achem-1-q-fe-calibration-ax"/>
+<text x="62.0" y="265.6" text-anchor="end" class="achem-1-q-fe-calibration-tk">0.2</text>
+<line x1="65.0" y1="226.7" x2="70.0" y2="226.7" class="achem-1-q-fe-calibration-ax"/>
+<text x="62.0" y="231.2" text-anchor="end" class="achem-1-q-fe-calibration-tk">0.3</text>
+<line x1="65.0" y1="192.2" x2="70.0" y2="192.2" class="achem-1-q-fe-calibration-ax"/>
+<text x="62.0" y="196.7" text-anchor="end" class="achem-1-q-fe-calibration-tk">0.4</text>
+<line x1="65.0" y1="157.8" x2="70.0" y2="157.8" class="achem-1-q-fe-calibration-ax"/>
+<text x="62.0" y="162.3" text-anchor="end" class="achem-1-q-fe-calibration-tk">0.5</text>
+<line x1="65.0" y1="123.3" x2="70.0" y2="123.3" class="achem-1-q-fe-calibration-ax"/>
+<text x="62.0" y="127.8" text-anchor="end" class="achem-1-q-fe-calibration-tk">0.6</text>
+<line x1="65.0" y1="88.9" x2="70.0" y2="88.9" class="achem-1-q-fe-calibration-ax"/>
+<text x="62.0" y="93.4" text-anchor="end" class="achem-1-q-fe-calibration-tk">0.7</text>
+<line x1="65.0" y1="54.4" x2="70.0" y2="54.4" class="achem-1-q-fe-calibration-ax"/>
+<text x="62.0" y="58.9" text-anchor="end" class="achem-1-q-fe-calibration-tk">0.8</text>
+<line x1="65.0" y1="20.0" x2="70.0" y2="20.0" class="achem-1-q-fe-calibration-ax"/>
+<text x="62.0" y="24.5" text-anchor="end" class="achem-1-q-fe-calibration-tk">0.9</text>
+<text x="235.0" y="370.0" text-anchor="middle" class="achem-1-q-fe-calibration-lb">Fe (mg/L)</text>
+<text x="26.0" y="175.0" text-anchor="middle" transform="rotate(-90 26.0 175.0)" class="achem-1-q-fe-calibration-lb">흡광도</text>
+<path d="M70.0 326.9 L71.7 325.4 L73.3 323.8 L75.0 322.3 L76.6 320.7 L78.3 319.2 L79.9 317.7 L81.6 316.1 L83.3 314.6 L84.9 313.0 L86.6 311.5 L88.2 309.9 L89.9 308.4 L91.6 306.8 L93.2 305.3 L94.9 303.7 L96.5 302.2 L98.2 300.6 L99.8 299.1 L101.5 297.5 L103.2 296.0 L104.8 294.4 L106.5 292.9 L108.1 291.3 L109.8 289.8 L111.5 288.2 L113.1 286.7 L114.8 285.1 L116.4 283.6 L118.1 282.0 L119.7 280.5 L121.4 278.9 L123.1 277.4 L124.7 275.8 L126.4 274.2 L128.0 272.7 L129.7 271.1 L131.4 269.6 L133.0 268.0 L134.7 266.5 L136.3 264.9 L138.0 263.4 L139.6 261.8 L141.3 260.3 L143.0 258.7 L144.6 257.2 L146.3 255.6 L147.9 254.0 L149.6 252.5 L151.3 250.9 L152.9 249.4 L154.6 247.8 L156.2 246.3 L157.9 244.7 L159.5 243.1 L161.2 241.6 L162.9 240.0 L164.5 238.5 L166.2 236.9 L167.8 235.4 L169.5 233.8 L171.2 232.2 L172.8 230.7 L174.5 229.1 L176.1 227.6 L177.8 226.0 L179.4 224.4 L181.1 222.9 L182.8 221.3 L184.4 219.7 L186.1 218.2 L187.7 216.6 L189.4 215.0 L191.1 213.5 L192.7 211.9 L194.4 210.4 L196.0 208.8 L197.7 207.2 L199.3 205.7 L201.0 204.1 L202.7 202.5 L204.3 201.0 L206.0 199.4 L207.6 197.8 L209.3 196.2 L211.0 194.7 L212.6 193.1 L214.3 191.5 L215.9 190.0 L217.6 188.4 L219.2 186.8 L220.9 185.3 L222.6 183.7 L224.2 182.1 L225.9 180.5 L227.5 179.0 L229.2 177.4 L230.9 175.8 L232.5 174.2 L234.2 172.7 L235.8 171.1 L237.5 169.5 L239.1 167.9 L240.8 166.4 L242.5 164.8 L244.1 163.2 L245.8 161.6 L247.4 160.1 L249.1 158.5 L250.8 156.9 L252.4 155.3 L254.1 153.8 L255.7 152.2 L257.4 150.6 L259.0 149.0 L260.7 147.4 L262.4 145.9 L264.0 144.3 L265.7 142.7 L267.3 141.1 L269.0 139.5 L270.7 138.0 L272.3 136.4 L274.0 134.8 L275.6 133.2 L277.3 131.6 L278.9 130.1 L280.6 128.5 L282.3 126.9 L283.9 125.3 L285.6 123.7 L287.2 122.1 L288.9 120.6 L290.6 119.0 L292.2 117.4 L293.9 115.8 L295.5 114.2 L297.2 112.6 L298.8 111.1 L300.5 109.5 L302.2 107.9 L303.8 106.3 L305.5 104.7 L307.1 103.1 L308.8 101.6 L310.5 100.0 L312.1 98.4 L313.8 96.8 L315.4 95.2 L317.1 93.6 L318.7 92.1 L320.4 90.5 L322.1 88.9 L323.7 87.3 L325.4 85.7 L327.0 84.1 L328.7 82.5 L330.4 81.0 L332.0 79.4 L333.7 77.8 L335.3 76.2 L337.0 74.6 L338.6 73.0 L340.3 71.4 L342.0 69.9 L343.6 68.3 L345.3 66.7 L346.9 65.1 L348.6 63.5 L350.3 61.9 L351.9 60.3 L353.6 58.8 L355.2 57.2 L356.9 55.6 L358.5 54.0 L360.2 52.4 L361.9 50.8 L363.5 49.2 L365.2 47.6 L366.8 46.1 L368.5 44.5 L370.2 42.9 L371.8 41.3 L373.5 39.7 L375.1 38.1 L376.8 36.5 L378.4 34.9 L380.1 33.4 L381.8 31.8 L383.4 30.2 L385.1 28.6 L386.7 27.0 L388.4 25.4 L390.1 23.8 L391.7 22.2 L393.4 20.7 L395.0 19.1 L396.7 17.5 L398.3 15.9 L400.0 14.3 L400.0 20.9 L398.3 22.5 L396.7 24.0 L395.0 25.6 L393.4 27.1 L391.7 28.7 L390.1 30.2 L388.4 31.8 L386.7 33.3 L385.1 34.8 L383.4 36.4 L381.8 37.9 L380.1 39.5 L378.4 41.0 L376.8 42.6 L375.1 44.1 L373.5 45.7 L371.8 47.2 L370.2 48.8 L368.5 50.3 L366.8 51.8 L365.2 53.4 L363.5 54.9 L361.9 56.5 L360.2 58.0 L358.5 59.6 L356.9 61.1 L355.2 62.7 L353.6 64.2 L351.9 65.8 L350.3 67.3 L348.6 68.9 L346.9 70.4 L345.3 71.9 L343.6 73.5 L342.0 75.0 L340.3 76.6 L338.6 78.1 L337.0 79.7 L335.3 81.2 L333.7 82.8 L332.0 84.3 L330.4 85.9 L328.7 87.4 L327.0 89.0 L325.4 90.5 L323.7 92.1 L322.1 93.6 L320.4 95.2 L318.7 96.7 L317.1 98.3 L315.4 99.8 L313.8 101.3 L312.1 102.9 L310.5 104.4 L308.8 106.0 L307.1 107.5 L305.5 109.1 L303.8 110.6 L302.2 112.2 L300.5 113.7 L298.8 115.3 L297.2 116.8 L295.5 118.4 L293.9 119.9 L292.2 121.5 L290.6 123.0 L288.9 124.6 L287.2 126.1 L285.6 127.7 L283.9 129.2 L282.3 130.8 L280.6 132.3 L278.9 133.9 L277.3 135.4 L275.6 137.0 L274.0 138.6 L272.3 140.1 L270.7 141.7 L269.0 143.2 L267.3 144.8 L265.7 146.3 L264.0 147.9 L262.4 149.4 L260.7 151.0 L259.0 152.5 L257.4 154.1 L255.7 155.6 L254.1 157.2 L252.4 158.7 L250.8 160.3 L249.1 161.9 L247.4 163.4 L245.8 165.0 L244.1 166.5 L242.5 168.1 L240.8 169.6 L239.1 171.2 L237.5 172.8 L235.8 174.3 L234.2 175.9 L232.5 177.4 L230.9 179.0 L229.2 180.5 L227.5 182.1 L225.9 183.7 L224.2 185.2 L222.6 186.8 L220.9 188.4 L219.2 189.9 L217.6 191.5 L215.9 193.0 L214.3 194.6 L212.6 196.2 L211.0 197.7 L209.3 199.3 L207.6 200.9 L206.0 202.4 L204.3 204.0 L202.7 205.5 L201.0 207.1 L199.3 208.7 L197.7 210.2 L196.0 211.8 L194.4 213.4 L192.7 214.9 L191.1 216.5 L189.4 218.1 L187.7 219.7 L186.1 221.2 L184.4 222.8 L182.8 224.4 L181.1 225.9 L179.4 227.5 L177.8 229.1 L176.1 230.6 L174.5 232.2 L172.8 233.8 L171.2 235.4 L169.5 236.9 L167.8 238.5 L166.2 240.1 L164.5 241.7 L162.9 243.2 L161.2 244.8 L159.5 246.4 L157.9 248.0 L156.2 249.5 L154.6 251.1 L152.9 252.7 L151.3 254.3 L149.6 255.8 L147.9 257.4 L146.3 259.0 L144.6 260.6 L143.0 262.1 L141.3 263.7 L139.6 265.3 L138.0 266.9 L136.3 268.5 L134.7 270.0 L133.0 271.6 L131.4 273.2 L129.7 274.8 L128.0 276.4 L126.4 277.9 L124.7 279.5 L123.1 281.1 L121.4 282.7 L119.7 284.3 L118.1 285.8 L116.4 287.4 L114.8 289.0 L113.1 290.6 L111.5 292.2 L109.8 293.8 L108.1 295.3 L106.5 296.9 L104.8 298.5 L103.2 300.1 L101.5 301.7 L99.8 303.2 L98.2 304.8 L96.5 306.4 L94.9 308.0 L93.2 309.6 L91.6 311.2 L89.9 312.7 L88.2 314.3 L86.6 315.9 L84.9 317.5 L83.3 319.1 L81.6 320.7 L79.9 322.3 L78.3 323.8 L76.6 325.4 L75.0 327.0 L73.3 328.6 L71.7 330.2 L70.0 331.8 Z" class="achem-1-q-fe-calibration-band"/>
+<path d="M70.0 329.4 L71.7 327.8 L73.3 326.2 L75.0 324.7 L76.6 323.1 L78.3 321.5 L79.9 320.0 L81.6 318.4 L83.3 316.8 L84.9 315.3 L86.6 313.7 L88.2 312.1 L89.9 310.6 L91.6 309.0 L93.2 307.4 L94.9 305.9 L96.5 304.3 L98.2 302.7 L99.8 301.2 L101.5 299.6 L103.2 298.0 L104.8 296.5 L106.5 294.9 L108.1 293.3 L109.8 291.8 L111.5 290.2 L113.1 288.6 L114.8 287.1 L116.4 285.5 L118.1 283.9 L119.7 282.4 L121.4 280.8 L123.1 279.2 L124.7 277.7 L126.4 276.1 L128.0 274.5 L129.7 273.0 L131.4 271.4 L133.0 269.8 L134.7 268.3 L136.3 266.7 L138.0 265.1 L139.6 263.6 L141.3 262.0 L143.0 260.4 L144.6 258.9 L146.3 257.3 L147.9 255.7 L149.6 254.2 L151.3 252.6 L152.9 251.0 L154.6 249.5 L156.2 247.9 L157.9 246.3 L159.5 244.8 L161.2 243.2 L162.9 241.6 L164.5 240.1 L166.2 238.5 L167.8 236.9 L169.5 235.4 L171.2 233.8 L172.8 232.2 L174.5 230.7 L176.1 229.1 L177.8 227.5 L179.4 226.0 L181.1 224.4 L182.8 222.8 L184.4 221.3 L186.1 219.7 L187.7 218.1 L189.4 216.6 L191.1 215.0 L192.7 213.4 L194.4 211.9 L196.0 210.3 L197.7 208.7 L199.3 207.2 L201.0 205.6 L202.7 204.0 L204.3 202.5 L206.0 200.9 L207.6 199.3 L209.3 197.8 L211.0 196.2 L212.6 194.6 L214.3 193.1 L215.9 191.5 L217.6 189.9 L219.2 188.4 L220.9 186.8 L222.6 185.2 L224.2 183.7 L225.9 182.1 L227.5 180.5 L229.2 179.0 L230.9 177.4 L232.5 175.8 L234.2 174.3 L235.8 172.7 L237.5 171.1 L239.1 169.6 L240.8 168.0 L242.5 166.4 L244.1 164.9 L245.8 163.3 L247.4 161.7 L249.1 160.2 L250.8 158.6 L252.4 157.0 L254.1 155.5 L255.7 153.9 L257.4 152.3 L259.0 150.8 L260.7 149.2 L262.4 147.6 L264.0 146.1 L265.7 144.5 L267.3 142.9 L269.0 141.4 L270.7 139.8 L272.3 138.2 L274.0 136.7 L275.6 135.1 L277.3 133.5 L278.9 132.0 L280.6 130.4 L282.3 128.8 L283.9 127.3 L285.6 125.7 L287.2 124.1 L288.9 122.6 L290.6 121.0 L292.2 119.4 L293.9 117.9 L295.5 116.3 L297.2 114.7 L298.8 113.2 L300.5 111.6 L302.2 110.0 L303.8 108.5 L305.5 106.9 L307.1 105.3 L308.8 103.8 L310.5 102.2 L312.1 100.6 L313.8 99.1 L315.4 97.5 L317.1 95.9 L318.7 94.4 L320.4 92.8 L322.1 91.2 L323.7 89.7 L325.4 88.1 L327.0 86.5 L328.7 85.0 L330.4 83.4 L332.0 81.8 L333.7 80.3 L335.3 78.7 L337.0 77.1 L338.6 75.6 L340.3 74.0 L342.0 72.4 L343.6 70.9 L345.3 69.3 L346.9 67.8 L348.6 66.2 L350.3 64.6 L351.9 63.1 L353.6 61.5 L355.2 59.9 L356.9 58.4 L358.5 56.8 L360.2 55.2 L361.9 53.7 L363.5 52.1 L365.2 50.5 L366.8 49.0 L368.5 47.4 L370.2 45.8 L371.8 44.3 L373.5 42.7 L375.1 41.1 L376.8 39.6 L378.4 38.0 L380.1 36.4 L381.8 34.9 L383.4 33.3 L385.1 31.7 L386.7 30.2 L388.4 28.6 L390.1 27.0 L391.7 25.5 L393.4 23.9 L395.0 22.3 L396.7 20.8 L398.3 19.2 L400.0 17.6" class="achem-1-q-fe-calibration-fl"/>
+<circle cx="70.0" cy="329.0" r="4.8" class="achem-1-q-fe-calibration-pt"/>
+<circle cx="106.7" cy="295.2" r="4.8" class="achem-1-q-fe-calibration-pt"/>
+<circle cx="143.3" cy="259.7" r="4.8" class="achem-1-q-fe-calibration-pt"/>
+<circle cx="216.7" cy="192.2" r="4.8" class="achem-1-q-fe-calibration-pt"/>
+<circle cx="290.0" cy="119.5" r="4.8" class="achem-1-q-fe-calibration-pt"/>
+<circle cx="363.3" cy="53.1" r="4.8" class="achem-1-q-fe-calibration-pt"/>
+<line x1="70.0" y1="172.1" x2="236.4" y2="172.1" class="achem-1-q-fe-calibration-rd"/>
+<line x1="236.4" y1="172.1" x2="236.4" y2="330.0" class="achem-1-q-fe-calibration-rd"/>
+<circle cx="236.4" cy="172.1" r="4.5" class="achem-1-q-fe-calibration-ptr"/>
+<line x1="233.6" y1="326.0" x2="239.3" y2="326.0" class="achem-1-q-fe-calibration-ci"/>
+<text x="76.0" y="164.1" class="achem-1-q-fe-calibration-red">ȳ0 = 0.458</text>
+<text x="244.4" y="300.0" class="achem-1-q-fe-calibration-red">x0 = 2.27</text>
+<text x="244.4" y="317.0" class="achem-1-q-fe-calibration-red">2.231 ~ 2.309 (95 %)</text>
+<text x="78.8" y="33.8" class="achem-1-q-fe-calibration-blue">y = 0.20112x + 0.00188</text>
+<text x="78.8" y="51.8" class="achem-1-q-fe-calibration-s">옅은 띠: 95 % 신뢰띠(아주 좁다)</text>
+<line x1="500.0" y1="330.0" x2="700.0" y2="330.0" class="achem-1-q-fe-calibration-grid"/>
+<line x1="500.0" y1="252.5" x2="700.0" y2="252.5" class="achem-1-q-fe-calibration-grid"/>
+<line x1="500.0" y1="175.0" x2="700.0" y2="175.0" class="achem-1-q-fe-calibration-grid"/>
+<line x1="500.0" y1="97.5" x2="700.0" y2="97.5" class="achem-1-q-fe-calibration-grid"/>
+<line x1="500.0" y1="20.0" x2="700.0" y2="20.0" class="achem-1-q-fe-calibration-grid"/>
+<line x1="509.1" y1="20.0" x2="509.1" y2="330.0" class="achem-1-q-fe-calibration-grid"/>
+<line x1="554.5" y1="20.0" x2="554.5" y2="330.0" class="achem-1-q-fe-calibration-grid"/>
+<line x1="600.0" y1="20.0" x2="600.0" y2="330.0" class="achem-1-q-fe-calibration-grid"/>
+<line x1="645.5" y1="20.0" x2="645.5" y2="330.0" class="achem-1-q-fe-calibration-grid"/>
+<line x1="690.9" y1="20.0" x2="690.9" y2="330.0" class="achem-1-q-fe-calibration-grid"/>
+<line x1="500.0" y1="330.0" x2="700.0" y2="330.0" class="achem-1-q-fe-calibration-ax"/>
+<line x1="500.0" y1="20.0" x2="500.0" y2="330.0" class="achem-1-q-fe-calibration-ax"/>
+<line x1="509.1" y1="330.0" x2="509.1" y2="335.0" class="achem-1-q-fe-calibration-ax"/>
+<text x="509.1" y="350.0" text-anchor="middle" class="achem-1-q-fe-calibration-tk">0</text>
+<line x1="554.5" y1="330.0" x2="554.5" y2="335.0" class="achem-1-q-fe-calibration-ax"/>
+<text x="554.5" y="350.0" text-anchor="middle" class="achem-1-q-fe-calibration-tk">1</text>
+<line x1="600.0" y1="330.0" x2="600.0" y2="335.0" class="achem-1-q-fe-calibration-ax"/>
+<text x="600.0" y="350.0" text-anchor="middle" class="achem-1-q-fe-calibration-tk">2</text>
+<line x1="645.5" y1="330.0" x2="645.5" y2="335.0" class="achem-1-q-fe-calibration-ax"/>
+<text x="645.5" y="350.0" text-anchor="middle" class="achem-1-q-fe-calibration-tk">3</text>
+<line x1="690.9" y1="330.0" x2="690.9" y2="335.0" class="achem-1-q-fe-calibration-ax"/>
+<text x="690.9" y="350.0" text-anchor="middle" class="achem-1-q-fe-calibration-tk">4</text>
+<line x1="495.0" y1="330.0" x2="500.0" y2="330.0" class="achem-1-q-fe-calibration-ax"/>
+<text x="492.0" y="334.5" text-anchor="end" class="achem-1-q-fe-calibration-tk">−0.008</text>
+<line x1="495.0" y1="252.5" x2="500.0" y2="252.5" class="achem-1-q-fe-calibration-ax"/>
+<text x="492.0" y="257.0" text-anchor="end" class="achem-1-q-fe-calibration-tk">−0.004</text>
+<line x1="495.0" y1="175.0" x2="500.0" y2="175.0" class="achem-1-q-fe-calibration-ax"/>
+<text x="492.0" y="179.5" text-anchor="end" class="achem-1-q-fe-calibration-tk">0.000</text>
+<line x1="495.0" y1="97.5" x2="500.0" y2="97.5" class="achem-1-q-fe-calibration-ax"/>
+<text x="492.0" y="102.0" text-anchor="end" class="achem-1-q-fe-calibration-tk">0.004</text>
+<line x1="495.0" y1="20.0" x2="500.0" y2="20.0" class="achem-1-q-fe-calibration-ax"/>
+<text x="492.0" y="24.5" text-anchor="end" class="achem-1-q-fe-calibration-tk">0.008</text>
+<text x="600.0" y="370.0" text-anchor="middle" class="achem-1-q-fe-calibration-lb">Fe (mg/L)</text>
+<text x="442.0" y="175.0" text-anchor="middle" transform="rotate(-90 442.0 175.0)" class="achem-1-q-fe-calibration-lb">잔차 (흡광도)</text>
+<line x1="500.0" y1="175.0" x2="700.0" y2="175.0" class="achem-1-q-fe-calibration-zero"/>
+<line x1="509.1" y1="175.0" x2="509.1" y2="153.3" class="achem-1-q-fe-calibration-stem"/>
+<circle cx="509.1" cy="153.3" r="4.8" class="achem-1-q-fe-calibration-pt"/>
+<text x="513.1" y="129.3" class="achem-1-q-fe-calibration-tk">+0.0011</text>
+<line x1="531.8" y1="175.0" x2="531.8" y2="202.9" class="achem-1-q-fe-calibration-stem"/>
+<circle cx="531.8" cy="202.9" r="4.8" class="achem-1-q-fe-calibration-pt"/>
+<text x="531.8" y="220.9" text-anchor="middle" class="achem-1-q-fe-calibration-tk">−0.0014</text>
+<line x1="554.5" y1="175.0" x2="554.5" y2="155.6" class="achem-1-q-fe-calibration-stem"/>
+<circle cx="554.5" cy="155.6" r="4.8" class="achem-1-q-fe-calibration-pt"/>
+<text x="554.5" y="146.6" text-anchor="middle" class="achem-1-q-fe-calibration-tk">+0.0010</text>
+<line x1="600.0" y1="175.0" x2="600.0" y2="254.7" class="achem-1-q-fe-calibration-stem"/>
+<circle cx="600.0" cy="254.7" r="4.8" class="achem-1-q-fe-calibration-pt"/>
+<text x="600.0" y="272.7" text-anchor="middle" class="achem-1-q-fe-calibration-tk">−0.0041</text>
+<line x1="645.5" y1="175.0" x2="645.5" y2="63.2" class="achem-1-q-fe-calibration-stem"/>
+<circle cx="645.5" cy="63.2" r="4.8" class="achem-1-q-fe-calibration-pt"/>
+<text x="645.5" y="54.2" text-anchor="middle" class="achem-1-q-fe-calibration-tk">+0.0058</text>
+<line x1="690.9" y1="175.0" x2="690.9" y2="220.4" class="achem-1-q-fe-calibration-stem"/>
+<circle cx="690.9" cy="220.4" r="4.8" class="achem-1-q-fe-calibration-pt"/>
+<text x="690.9" y="238.4" text-anchor="middle" class="achem-1-q-fe-calibration-tk">−0.0023</text>
+<line x1="70.0" y1="550.0" x2="700.0" y2="550.0" class="achem-1-q-fe-calibration-grid"/>
+<line x1="70.0" y1="525.0" x2="700.0" y2="525.0" class="achem-1-q-fe-calibration-grid"/>
+<line x1="70.0" y1="500.0" x2="700.0" y2="500.0" class="achem-1-q-fe-calibration-grid"/>
+<line x1="70.0" y1="475.0" x2="700.0" y2="475.0" class="achem-1-q-fe-calibration-grid"/>
+<line x1="70.0" y1="450.0" x2="700.0" y2="450.0" class="achem-1-q-fe-calibration-grid"/>
+<line x1="70.0" y1="440.0" x2="70.0" y2="560.0" class="achem-1-q-fe-calibration-grid"/>
+<line x1="140.0" y1="440.0" x2="140.0" y2="560.0" class="achem-1-q-fe-calibration-grid"/>
+<line x1="210.0" y1="440.0" x2="210.0" y2="560.0" class="achem-1-q-fe-calibration-grid"/>
+<line x1="280.0" y1="440.0" x2="280.0" y2="560.0" class="achem-1-q-fe-calibration-grid"/>
+<line x1="350.0" y1="440.0" x2="350.0" y2="560.0" class="achem-1-q-fe-calibration-grid"/>
+<line x1="420.0" y1="440.0" x2="420.0" y2="560.0" class="achem-1-q-fe-calibration-grid"/>
+<line x1="490.0" y1="440.0" x2="490.0" y2="560.0" class="achem-1-q-fe-calibration-grid"/>
+<line x1="560.0" y1="440.0" x2="560.0" y2="560.0" class="achem-1-q-fe-calibration-grid"/>
+<line x1="630.0" y1="440.0" x2="630.0" y2="560.0" class="achem-1-q-fe-calibration-grid"/>
+<line x1="700.0" y1="440.0" x2="700.0" y2="560.0" class="achem-1-q-fe-calibration-grid"/>
+<line x1="70.0" y1="560.0" x2="700.0" y2="560.0" class="achem-1-q-fe-calibration-ax"/>
+<line x1="70.0" y1="440.0" x2="70.0" y2="560.0" class="achem-1-q-fe-calibration-ax"/>
+<line x1="70.0" y1="560.0" x2="70.0" y2="565.0" class="achem-1-q-fe-calibration-ax"/>
+<text x="70.0" y="580.0" text-anchor="middle" class="achem-1-q-fe-calibration-tk">0</text>
+<line x1="140.0" y1="560.0" x2="140.0" y2="565.0" class="achem-1-q-fe-calibration-ax"/>
+<text x="140.0" y="580.0" text-anchor="middle" class="achem-1-q-fe-calibration-tk">0.5</text>
+<line x1="210.0" y1="560.0" x2="210.0" y2="565.0" class="achem-1-q-fe-calibration-ax"/>
+<text x="210.0" y="580.0" text-anchor="middle" class="achem-1-q-fe-calibration-tk">1</text>
+<line x1="280.0" y1="560.0" x2="280.0" y2="565.0" class="achem-1-q-fe-calibration-ax"/>
+<text x="280.0" y="580.0" text-anchor="middle" class="achem-1-q-fe-calibration-tk">1.5</text>
+<line x1="350.0" y1="560.0" x2="350.0" y2="565.0" class="achem-1-q-fe-calibration-ax"/>
+<text x="350.0" y="580.0" text-anchor="middle" class="achem-1-q-fe-calibration-tk">2</text>
+<line x1="420.0" y1="560.0" x2="420.0" y2="565.0" class="achem-1-q-fe-calibration-ax"/>
+<text x="420.0" y="580.0" text-anchor="middle" class="achem-1-q-fe-calibration-tk">2.5</text>
+<line x1="490.0" y1="560.0" x2="490.0" y2="565.0" class="achem-1-q-fe-calibration-ax"/>
+<text x="490.0" y="580.0" text-anchor="middle" class="achem-1-q-fe-calibration-tk">3</text>
+<line x1="560.0" y1="560.0" x2="560.0" y2="565.0" class="achem-1-q-fe-calibration-ax"/>
+<text x="560.0" y="580.0" text-anchor="middle" class="achem-1-q-fe-calibration-tk">3.5</text>
+<line x1="630.0" y1="560.0" x2="630.0" y2="565.0" class="achem-1-q-fe-calibration-ax"/>
+<text x="630.0" y="580.0" text-anchor="middle" class="achem-1-q-fe-calibration-tk">4</text>
+<line x1="700.0" y1="560.0" x2="700.0" y2="565.0" class="achem-1-q-fe-calibration-ax"/>
+<text x="700.0" y="580.0" text-anchor="middle" class="achem-1-q-fe-calibration-tk">4.5</text>
+<line x1="65.0" y1="550.0" x2="70.0" y2="550.0" class="achem-1-q-fe-calibration-ax"/>
+<text x="62.0" y="554.5" text-anchor="end" class="achem-1-q-fe-calibration-tk">−0.010</text>
+<line x1="65.0" y1="525.0" x2="70.0" y2="525.0" class="achem-1-q-fe-calibration-ax"/>
+<text x="62.0" y="529.5" text-anchor="end" class="achem-1-q-fe-calibration-tk">−0.005</text>
+<line x1="65.0" y1="500.0" x2="70.0" y2="500.0" class="achem-1-q-fe-calibration-ax"/>
+<text x="62.0" y="504.5" text-anchor="end" class="achem-1-q-fe-calibration-tk">0.000</text>
+<line x1="65.0" y1="475.0" x2="70.0" y2="475.0" class="achem-1-q-fe-calibration-ax"/>
+<text x="62.0" y="479.5" text-anchor="end" class="achem-1-q-fe-calibration-tk">0.005</text>
+<line x1="65.0" y1="450.0" x2="70.0" y2="450.0" class="achem-1-q-fe-calibration-ax"/>
+<text x="62.0" y="454.5" text-anchor="end" class="achem-1-q-fe-calibration-tk">0.010</text>
+<text x="385.0" y="600.0" text-anchor="middle" class="achem-1-q-fe-calibration-lb">Fe (mg/L)</text>
+<text x="12.0" y="500.0" text-anchor="middle" transform="rotate(-90 12.0 500.0)" class="achem-1-q-fe-calibration-lb">y − ŷ</text>
+<path d="M70.0 465.0 L73.2 465.2 L76.3 465.5 L79.5 465.8 L82.7 466.0 L85.8 466.3 L89.0 466.6 L92.2 466.8 L95.3 467.1 L98.5 467.4 L101.7 467.6 L104.8 467.9 L108.0 468.1 L111.2 468.4 L114.3 468.7 L117.5 468.9 L120.7 469.2 L123.8 469.4 L127.0 469.6 L130.2 469.9 L133.3 470.1 L136.5 470.4 L139.6 470.6 L142.8 470.8 L146.0 471.1 L149.1 471.3 L152.3 471.5 L155.5 471.7 L158.6 472.0 L161.8 472.2 L165.0 472.4 L168.1 472.6 L171.3 472.8 L174.5 473.0 L177.6 473.2 L180.8 473.4 L184.0 473.6 L187.1 473.8 L190.3 474.0 L193.5 474.2 L196.6 474.4 L199.8 474.6 L203.0 474.7 L206.1 474.9 L209.3 475.1 L212.5 475.2 L215.6 475.4 L218.8 475.6 L222.0 475.7 L225.1 475.9 L228.3 476.0 L231.5 476.1 L234.6 476.3 L237.8 476.4 L241.0 476.5 L244.1 476.7 L247.3 476.8 L250.5 476.9 L253.6 477.0 L256.8 477.1 L259.9 477.2 L263.1 477.3 L266.3 477.4 L269.4 477.5 L272.6 477.5 L275.8 477.6 L278.9 477.7 L282.1 477.7 L285.3 477.8 L288.4 477.8 L291.6 477.9 L294.8 477.9 L297.9 478.0 L301.1 478.0 L304.3 478.0 L307.4 478.0 L310.6 478.0 L313.8 478.0 L316.9 478.0 L320.1 478.0 L323.3 478.0 L326.4 478.0 L329.6 478.0 L332.8 478.0 L335.9 477.9 L339.1 477.9 L342.3 477.8 L345.4 477.8 L348.6 477.7 L351.8 477.7 L354.9 477.6 L358.1 477.5 L361.3 477.4 L364.4 477.4 L367.6 477.3 L370.8 477.2 L373.9 477.1 L377.1 477.0 L380.3 476.9 L383.4 476.8 L386.6 476.6 L389.7 476.5 L392.9 476.4 L396.1 476.3 L399.2 476.1 L402.4 476.0 L405.6 475.8 L408.7 475.7 L411.9 475.5 L415.1 475.4 L418.2 475.2 L421.4 475.0 L424.6 474.9 L427.7 474.7 L430.9 474.5 L434.1 474.3 L437.2 474.2 L440.4 474.0 L443.6 473.8 L446.7 473.6 L449.9 473.4 L453.1 473.2 L456.2 473.0 L459.4 472.8 L462.6 472.6 L465.7 472.3 L468.9 472.1 L472.1 471.9 L475.2 471.7 L478.4 471.5 L481.6 471.2 L484.7 471.0 L487.9 470.8 L491.1 470.5 L494.2 470.3 L497.4 470.1 L500.6 469.8 L503.7 469.6 L506.9 469.3 L510.1 469.1 L513.2 468.8 L516.4 468.6 L519.5 468.3 L522.7 468.1 L525.9 467.8 L529.0 467.6 L532.2 467.3 L535.4 467.0 L538.5 466.8 L541.7 466.5 L544.9 466.3 L548.0 466.0 L551.2 465.7 L554.4 465.4 L557.5 465.2 L560.7 464.9 L563.9 464.6 L567.0 464.3 L570.2 464.1 L573.4 463.8 L576.5 463.5 L579.7 463.2 L582.9 462.9 L586.0 462.6 L589.2 462.4 L592.4 462.1 L595.5 461.8 L598.7 461.5 L601.9 461.2 L605.0 460.9 L608.2 460.6 L611.4 460.3 L614.5 460.0 L617.7 459.7 L620.9 459.4 L624.0 459.1 L627.2 458.8 L630.4 458.5 L633.5 458.2 L636.7 457.9 L639.8 457.6 L643.0 457.3 L646.2 457.0 L649.3 456.7 L652.5 456.4 L655.7 456.1 L658.8 455.8 L662.0 455.5 L665.2 455.2 L668.3 454.9 L671.5 454.6 L674.7 454.3 L677.8 454.0 L681.0 453.7 L684.2 453.3 L687.3 453.0 L690.5 452.7 L693.7 452.4 L696.8 452.1 L700.0 451.8 L700.0 548.2 L696.8 547.9 L693.7 547.6 L690.5 547.3 L687.3 547.0 L684.2 546.7 L681.0 546.3 L677.8 546.0 L674.7 545.7 L671.5 545.4 L668.3 545.1 L665.2 544.8 L662.0 544.5 L658.8 544.2 L655.7 543.9 L652.5 543.6 L649.3 543.3 L646.2 543.0 L643.0 542.7 L639.8 542.4 L636.7 542.1 L633.5 541.8 L630.4 541.5 L627.2 541.2 L624.0 540.9 L620.9 540.6 L617.7 540.3 L614.5 540.0 L611.4 539.7 L608.2 539.4 L605.0 539.1 L601.9 538.8 L598.7 538.5 L595.5 538.2 L592.4 537.9 L589.2 537.6 L586.0 537.4 L582.9 537.1 L579.7 536.8 L576.5 536.5 L573.4 536.2 L570.2 535.9 L567.0 535.7 L563.9 535.4 L560.7 535.1 L557.5 534.8 L554.4 534.6 L551.2 534.3 L548.0 534.0 L544.9 533.7 L541.7 533.5 L538.5 533.2 L535.4 533.0 L532.2 532.7 L529.0 532.4 L525.9 532.2 L522.7 531.9 L519.5 531.7 L516.4 531.4 L513.2 531.2 L510.1 530.9 L506.9 530.7 L503.7 530.4 L500.6 530.2 L497.4 529.9 L494.2 529.7 L491.1 529.5 L487.9 529.2 L484.7 529.0 L481.6 528.8 L478.4 528.5 L475.2 528.3 L472.1 528.1 L468.9 527.9 L465.7 527.7 L462.6 527.4 L459.4 527.2 L456.2 527.0 L453.1 526.8 L449.9 526.6 L446.7 526.4 L443.6 526.2 L440.4 526.0 L437.2 525.8 L434.1 525.7 L430.9 525.5 L427.7 525.3 L424.6 525.1 L421.4 525.0 L418.2 524.8 L415.1 524.6 L411.9 524.5 L408.7 524.3 L405.6 524.2 L402.4 524.0 L399.2 523.9 L396.1 523.7 L392.9 523.6 L389.7 523.5 L386.6 523.4 L383.4 523.2 L380.3 523.1 L377.1 523.0 L373.9 522.9 L370.8 522.8 L367.6 522.7 L364.4 522.6 L361.3 522.6 L358.1 522.5 L354.9 522.4 L351.8 522.3 L348.6 522.3 L345.4 522.2 L342.3 522.2 L339.1 522.1 L335.9 522.1 L332.8 522.0 L329.6 522.0 L326.4 522.0 L323.3 522.0 L320.1 522.0 L316.9 522.0 L313.8 522.0 L310.6 522.0 L307.4 522.0 L304.3 522.0 L301.1 522.0 L297.9 522.0 L294.8 522.1 L291.6 522.1 L288.4 522.2 L285.3 522.2 L282.1 522.3 L278.9 522.3 L275.8 522.4 L272.6 522.5 L269.4 522.5 L266.3 522.6 L263.1 522.7 L259.9 522.8 L256.8 522.9 L253.6 523.0 L250.5 523.1 L247.3 523.2 L244.1 523.3 L241.0 523.5 L237.8 523.6 L234.6 523.7 L231.5 523.9 L228.3 524.0 L225.1 524.1 L222.0 524.3 L218.8 524.4 L215.6 524.6 L212.5 524.8 L209.3 524.9 L206.1 525.1 L203.0 525.3 L199.8 525.4 L196.6 525.6 L193.5 525.8 L190.3 526.0 L187.1 526.2 L184.0 526.4 L180.8 526.6 L177.6 526.8 L174.5 527.0 L171.3 527.2 L168.1 527.4 L165.0 527.6 L161.8 527.8 L158.6 528.0 L155.5 528.3 L152.3 528.5 L149.1 528.7 L146.0 528.9 L142.8 529.2 L139.6 529.4 L136.5 529.6 L133.3 529.9 L130.2 530.1 L127.0 530.4 L123.8 530.6 L120.7 530.8 L117.5 531.1 L114.3 531.3 L111.2 531.6 L108.0 531.9 L104.8 532.1 L101.7 532.4 L98.5 532.6 L95.3 532.9 L92.2 533.2 L89.0 533.4 L85.8 533.7 L82.7 534.0 L79.5 534.2 L76.3 534.5 L73.2 534.8 L70.0 535.0 Z" class="achem-1-q-fe-calibration-band"/>
+<path d="M70.0 465.0 L73.2 465.2 L76.3 465.5 L79.5 465.8 L82.7 466.0 L85.8 466.3 L89.0 466.6 L92.2 466.8 L95.3 467.1 L98.5 467.4 L101.7 467.6 L104.8 467.9 L108.0 468.1 L111.2 468.4 L114.3 468.7 L117.5 468.9 L120.7 469.2 L123.8 469.4 L127.0 469.6 L130.2 469.9 L133.3 470.1 L136.5 470.4 L139.6 470.6 L142.8 470.8 L146.0 471.1 L149.1 471.3 L152.3 471.5 L155.5 471.7 L158.6 472.0 L161.8 472.2 L165.0 472.4 L168.1 472.6 L171.3 472.8 L174.5 473.0 L177.6 473.2 L180.8 473.4 L184.0 473.6 L187.1 473.8 L190.3 474.0 L193.5 474.2 L196.6 474.4 L199.8 474.6 L203.0 474.7 L206.1 474.9 L209.3 475.1 L212.5 475.2 L215.6 475.4 L218.8 475.6 L222.0 475.7 L225.1 475.9 L228.3 476.0 L231.5 476.1 L234.6 476.3 L237.8 476.4 L241.0 476.5 L244.1 476.7 L247.3 476.8 L250.5 476.9 L253.6 477.0 L256.8 477.1 L259.9 477.2 L263.1 477.3 L266.3 477.4 L269.4 477.5 L272.6 477.5 L275.8 477.6 L278.9 477.7 L282.1 477.7 L285.3 477.8 L288.4 477.8 L291.6 477.9 L294.8 477.9 L297.9 478.0 L301.1 478.0 L304.3 478.0 L307.4 478.0 L310.6 478.0 L313.8 478.0 L316.9 478.0 L320.1 478.0 L323.3 478.0 L326.4 478.0 L329.6 478.0 L332.8 478.0 L335.9 477.9 L339.1 477.9 L342.3 477.8 L345.4 477.8 L348.6 477.7 L351.8 477.7 L354.9 477.6 L358.1 477.5 L361.3 477.4 L364.4 477.4 L367.6 477.3 L370.8 477.2 L373.9 477.1 L377.1 477.0 L380.3 476.9 L383.4 476.8 L386.6 476.6 L389.7 476.5 L392.9 476.4 L396.1 476.3 L399.2 476.1 L402.4 476.0 L405.6 475.8 L408.7 475.7 L411.9 475.5 L415.1 475.4 L418.2 475.2 L421.4 475.0 L424.6 474.9 L427.7 474.7 L430.9 474.5 L434.1 474.3 L437.2 474.2 L440.4 474.0 L443.6 473.8 L446.7 473.6 L449.9 473.4 L453.1 473.2 L456.2 473.0 L459.4 472.8 L462.6 472.6 L465.7 472.3 L468.9 472.1 L472.1 471.9 L475.2 471.7 L478.4 471.5 L481.6 471.2 L484.7 471.0 L487.9 470.8 L491.1 470.5 L494.2 470.3 L497.4 470.1 L500.6 469.8 L503.7 469.6 L506.9 469.3 L510.1 469.1 L513.2 468.8 L516.4 468.6 L519.5 468.3 L522.7 468.1 L525.9 467.8 L529.0 467.6 L532.2 467.3 L535.4 467.0 L538.5 466.8 L541.7 466.5 L544.9 466.3 L548.0 466.0 L551.2 465.7 L554.4 465.4 L557.5 465.2 L560.7 464.9 L563.9 464.6 L567.0 464.3 L570.2 464.1 L573.4 463.8 L576.5 463.5 L579.7 463.2 L582.9 462.9 L586.0 462.6 L589.2 462.4 L592.4 462.1 L595.5 461.8 L598.7 461.5 L601.9 461.2 L605.0 460.9 L608.2 460.6 L611.4 460.3 L614.5 460.0 L617.7 459.7 L620.9 459.4 L624.0 459.1 L627.2 458.8 L630.4 458.5 L633.5 458.2 L636.7 457.9 L639.8 457.6 L643.0 457.3 L646.2 457.0 L649.3 456.7 L652.5 456.4 L655.7 456.1 L658.8 455.8 L662.0 455.5 L665.2 455.2 L668.3 454.9 L671.5 454.6 L674.7 454.3 L677.8 454.0 L681.0 453.7 L684.2 453.3 L687.3 453.0 L690.5 452.7 L693.7 452.4 L696.8 452.1 L700.0 451.8" class="achem-1-q-fe-calibration-be"/>
+<path d="M70.0 535.0 L73.2 534.8 L76.3 534.5 L79.5 534.2 L82.7 534.0 L85.8 533.7 L89.0 533.4 L92.2 533.2 L95.3 532.9 L98.5 532.6 L101.7 532.4 L104.8 532.1 L108.0 531.9 L111.2 531.6 L114.3 531.3 L117.5 531.1 L120.7 530.8 L123.8 530.6 L127.0 530.4 L130.2 530.1 L133.3 529.9 L136.5 529.6 L139.6 529.4 L142.8 529.2 L146.0 528.9 L149.1 528.7 L152.3 528.5 L155.5 528.3 L158.6 528.0 L161.8 527.8 L165.0 527.6 L168.1 527.4 L171.3 527.2 L174.5 527.0 L177.6 526.8 L180.8 526.6 L184.0 526.4 L187.1 526.2 L190.3 526.0 L193.5 525.8 L196.6 525.6 L199.8 525.4 L203.0 525.3 L206.1 525.1 L209.3 524.9 L212.5 524.8 L215.6 524.6 L218.8 524.4 L222.0 524.3 L225.1 524.1 L228.3 524.0 L231.5 523.9 L234.6 523.7 L237.8 523.6 L241.0 523.5 L244.1 523.3 L247.3 523.2 L250.5 523.1 L253.6 523.0 L256.8 522.9 L259.9 522.8 L263.1 522.7 L266.3 522.6 L269.4 522.5 L272.6 522.5 L275.8 522.4 L278.9 522.3 L282.1 522.3 L285.3 522.2 L288.4 522.2 L291.6 522.1 L294.8 522.1 L297.9 522.0 L301.1 522.0 L304.3 522.0 L307.4 522.0 L310.6 522.0 L313.8 522.0 L316.9 522.0 L320.1 522.0 L323.3 522.0 L326.4 522.0 L329.6 522.0 L332.8 522.0 L335.9 522.1 L339.1 522.1 L342.3 522.2 L345.4 522.2 L348.6 522.3 L351.8 522.3 L354.9 522.4 L358.1 522.5 L361.3 522.6 L364.4 522.6 L367.6 522.7 L370.8 522.8 L373.9 522.9 L377.1 523.0 L380.3 523.1 L383.4 523.2 L386.6 523.4 L389.7 523.5 L392.9 523.6 L396.1 523.7 L399.2 523.9 L402.4 524.0 L405.6 524.2 L408.7 524.3 L411.9 524.5 L415.1 524.6 L418.2 524.8 L421.4 525.0 L424.6 525.1 L427.7 525.3 L430.9 525.5 L434.1 525.7 L437.2 525.8 L440.4 526.0 L443.6 526.2 L446.7 526.4 L449.9 526.6 L453.1 526.8 L456.2 527.0 L459.4 527.2 L462.6 527.4 L465.7 527.7 L468.9 527.9 L472.1 528.1 L475.2 528.3 L478.4 528.5 L481.6 528.8 L484.7 529.0 L487.9 529.2 L491.1 529.5 L494.2 529.7 L497.4 529.9 L500.6 530.2 L503.7 530.4 L506.9 530.7 L510.1 530.9 L513.2 531.2 L516.4 531.4 L519.5 531.7 L522.7 531.9 L525.9 532.2 L529.0 532.4 L532.2 532.7 L535.4 533.0 L538.5 533.2 L541.7 533.5 L544.9 533.7 L548.0 534.0 L551.2 534.3 L554.4 534.6 L557.5 534.8 L560.7 535.1 L563.9 535.4 L567.0 535.7 L570.2 535.9 L573.4 536.2 L576.5 536.5 L579.7 536.8 L582.9 537.1 L586.0 537.4 L589.2 537.6 L592.4 537.9 L595.5 538.2 L598.7 538.5 L601.9 538.8 L605.0 539.1 L608.2 539.4 L611.4 539.7 L614.5 540.0 L617.7 540.3 L620.9 540.6 L624.0 540.9 L627.2 541.2 L630.4 541.5 L633.5 541.8 L636.7 542.1 L639.8 542.4 L643.0 542.7 L646.2 543.0 L649.3 543.3 L652.5 543.6 L655.7 543.9 L658.8 544.2 L662.0 544.5 L665.2 544.8 L668.3 545.1 L671.5 545.4 L674.7 545.7 L677.8 546.0 L681.0 546.3 L684.2 546.7 L687.3 547.0 L690.5 547.3 L693.7 547.6 L696.8 547.9 L700.0 548.2" class="achem-1-q-fe-calibration-be"/>
+<line x1="70.0" y1="500.0" x2="700.0" y2="500.0" class="achem-1-q-fe-calibration-fl"/>
+<line x1="315.0" y1="440.0" x2="315.0" y2="560.0" class="achem-1-q-fe-calibration-xb"/>
+<text x="321.0" y="452.0" class="achem-1-q-fe-calibration-violet">x̄ = 1.75: 가장 좁다 (±0.0044)</text>
+<text x="696.0" y="445.8" text-anchor="end" class="achem-1-q-fe-calibration-s">±0.0096</text>
+<text x="74.0" y="459.0" class="achem-1-q-fe-calibration-s">±0.0070</text>
+<text x="70.0" y="410.0" class="achem-1-q-fe-calibration-lb">아래: 직선을 빼고 세로로 확대한 95 % 신뢰띠: ± t·s_y·√(1/n + (x − x̄)²/S_xx)</text>
+</svg>

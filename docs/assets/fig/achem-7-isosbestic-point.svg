@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t-achem-7-isosbestic-point d-achem-7-isosbestic-point">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 390" role="img" aria-labelledby="t-achem-7-isosbestic-point d-achem-7-isosbestic-point">
   <title id="t-achem-7-isosbestic-point">그림 분석화학 7-9 산–염기 지시약의 pH별 흡수 스펙트럼과 등흡수점(모식도)</title>
   <desc id="d-achem-7-isosbestic-point">분석 농도가 같은 지시약 용액의 흡수 스펙트럼을 pH 3.0, 3.5, 4.0, 4.5, 5.0, 5.5, 6.5에서 그렸다. HIn은 440 nm에 봉우리(흡광도 0.55), In⁻은 615 nm에 봉우리(0.88)를 가지며, 각 pH의 스펙트럼은 pKₐ = 4.68로 계산한 두 형태의 분율로 두 순수 스펙트럼을 더한 것이다. pH가 높아질수록 440 nm 봉우리는 줄고 615 nm 봉우리는 커지며, 모든 곡선이 두 화학종의 몰 흡광 계수가 같은 약 515 nm(흡광도 약 0.20)의 한 점, 곧 등흡수점을 지난다.</desc>
   <style>.achem-7-isosbestic-point-lbl{font-size:14px;fill:var(--fig-ink)} .achem-7-isosbestic-point-sm{font-size:13px;fill:var(--fig-muted)} .achem-7-isosbestic-point-b{font-size:14px;font-weight:600;fill:var(--fig-ink)} .achem-7-isosbestic-point-tk{font-size:13px;fill:var(--fig-muted)} .achem-7-isosbestic-point-ax{font-size:14px;fill:var(--fig-ink)} .achem-7-isosbestic-point-red{font-size:14px;fill:var(--fig-red)} .achem-7-isosbestic-point-blue{font-size:14px;fill:var(--fig-blue)} .achem-7-isosbestic-point-green{font-size:14px;fill:var(--fig-green)} .achem-7-isosbestic-point-amber{font-size:14px;fill:var(--fig-amber)} .achem-7-isosbestic-point-violet{font-size:14px;fill:var(--fig-violet)} .achem-7-isosbestic-point-teal{font-size:14px;fill:var(--fig-teal)} .achem-7-isosbestic-point-acc{font-size:14px;fill:var(--fig-accent)} .achem-7-isosbestic-point-mut{font-size:14px;fill:var(--fig-muted)} .achem-7-isosbestic-point-big{font-size:16px;font-weight:700;fill:var(--fig-ink)}</style>
@@ -70,13 +70,14 @@
   <text x="656.0" y="204.0" class="achem-7-isosbestic-point-blue">pH 6.5</text>
   <circle cx="319.8" cy="270.0" r="6" style="fill:none;stroke:var(--fig-ink);stroke-width:2"/>
   <line x1="319.8" y1="278.0" x2="319.8" y2="330.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-dasharray:3 3"/>
-  <text x="329.8" y="306.0" class="achem-7-isosbestic-point-b">등흡수점 (약 515 nm, A ≈ 0.20)</text>
-  <text x="206.3" y="155.0" text-anchor="middle" class="achem-7-isosbestic-point-amber">HIn (440 nm)</text>
+  <line x1="319.8" y1="262.0" x2="319.8" y2="132.0" style="stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="319.8" y="108.0" text-anchor="middle" class="achem-7-isosbestic-point-b">등흡수점</text>
+  <text x="319.8" y="126.0" text-anchor="middle" class="achem-7-isosbestic-point-lbl">약 515 nm, A ≈ 0.20</text>
+  <text x="206.3" y="136.0" text-anchor="middle" class="achem-7-isosbestic-point-amber">HIn (440 nm)</text>
   <text x="471.3" y="56.0" text-anchor="middle" class="achem-7-isosbestic-point-blue">In⁻ (615 nm)</text>
-  <path d="M160.9 294.0 L157.4 287.0 L164.4 287.0 Z" style="fill:var(--fig-muted);stroke:none"/>
-  <line x1="160.9" y1="240.0" x2="160.9" y2="287.3" style="stroke:var(--fig-muted);stroke-width:1.5"/>
-  <text x="151.8" y="264.0" text-anchor="end" class="achem-7-isosbestic-point-mut">pH↑</text>
-  <path d="M531.9 180.0 L535.4 187.0 L528.4 187.0 Z" style="fill:var(--fig-muted);stroke:none"/>
-  <line x1="531.9" y1="264.0" x2="531.9" y2="186.7" style="stroke:var(--fig-muted);stroke-width:1.5"/>
-  <text x="522.8" y="228.0" text-anchor="end" class="achem-7-isosbestic-point-mut">pH↑</text>
+  <path d="M206.3 321.0 L202.3 313.0 L210.3 313.0 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <line x1="206.3" y1="150.0" x2="206.3" y2="313.3" style="stroke:var(--fig-muted);stroke-width:1.6"/>
+  <path d="M471.3 75.0 L475.3 83.0 L467.3 83.0 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <line x1="471.3" y1="318.0" x2="471.3" y2="82.7" style="stroke:var(--fig-muted);stroke-width:1.6"/>
+  <text x="618.0" y="34.0" class="achem-7-isosbestic-point-sm">pH 증가 ↓</text>
 </svg>

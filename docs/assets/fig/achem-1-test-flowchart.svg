@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" role="img" aria-labelledby="t-achem-1-test-flowchart d-achem-1-test-flowchart">
+  <title id="t-achem-1-test-flowchart">그림 분석화학 1-8 유의성 검정 고르기</title>
+  <desc id="d-achem-1-test-flowchart">무엇과 비교하는지에 따라 세 갈래로 나뉜다. 참값·인증값 하나와 비교하면 경우 1(기준값 t 검정, ν = n − 1). 같은 시료를 두 방법으로 여러 번 쟀으면 먼저 F 검정으로 분산을 비교해, 다르지 않으면 합동 표준 편차로 t 검정(ν = n1 + n2 − 2), 다르면 웰치 t 검정을 쓴다. 여러 시료를 두 방법으로 한 번씩 쟀으면 경우 3(차 d의 짝지은 t 검정, ν = n − 1). 어느 경우든 t계산 &gt; t임계이면 신뢰 수준 95 %에서 유의한 차이이다. 검정 전에 의심 값이 있으면 그럽스 검정을 한 번 한다.</desc>
+  <style>
+    .achem-1-test-flowchart-ax{stroke:var(--fig-ink);stroke-width:1.3;fill:none}
+    .achem-1-test-flowchart-grid{stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:2 4;fill:none;opacity:0.7}
+    .achem-1-test-flowchart-tk{font-size:13px;fill:var(--fig-muted)}
+    .achem-1-test-flowchart-lb{font-size:14px;fill:var(--fig-ink)}
+    .achem-1-test-flowchart-tb{font-size:15px;font-weight:600;fill:var(--fig-ink)}
+    .achem-1-test-flowchart-s{font-size:13px;fill:var(--fig-muted)}
+    .achem-1-test-flowchart-ink{fill:var(--fig-ink)}
+    .achem-1-test-flowchart-red{font-size:13px;fill:var(--fig-red)}
+    .achem-1-test-flowchart-blue{font-size:13px;fill:var(--fig-blue)}
+    .achem-1-test-flowchart-green{font-size:13px;fill:var(--fig-green)}
+    .achem-1-test-flowchart-amber{font-size:13px;fill:var(--fig-amber)}
+    .achem-1-test-flowchart-violet{font-size:13px;fill:var(--fig-violet)}
+    .achem-1-test-flowchart-teal{font-size:13px;fill:var(--fig-teal)}
+    .achem-1-test-flowchart-arr{stroke:var(--fig-ink);stroke-width:1.3;fill:none}
+    .achem-1-test-flowchart-box{fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.2}
+    .achem-1-test-flowchart-q{fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4}
+    .achem-1-test-flowchart-c1{fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.4}
+    .achem-1-test-flowchart-c2{fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.4}
+    .achem-1-test-flowchart-c3{fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.4}
+    .achem-1-test-flowchart-dia{fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.4}
+    .achem-1-test-flowchart-end{fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.6}
+    .achem-1-test-flowchart-side{fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.2;stroke-dasharray:5 3}
+    .achem-1-test-flowchart-lbl{font-size:13px;fill:var(--fig-ink)}
+    .achem-1-test-flowchart-eq{font-size:13px;fill:var(--fig-ink);font-style:italic}
+    .achem-1-test-flowchart-hd{font-size:12px;fill:var(--fig-ink)}
+  </style>
+  <defs>
+    <marker id="achem-1-test-flowchart-ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" style="fill:var(--fig-ink)"/></marker>
+    <marker id="achem-1-test-flowchart-ah-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" style="fill:var(--fig-red)"/></marker>
+    <marker id="achem-1-test-flowchart-ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" style="fill:var(--fig-blue)"/></marker>
+    <marker id="achem-1-test-flowchart-ah-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" style="fill:var(--fig-green)"/></marker>
+    <marker id="achem-1-test-flowchart-ah-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" style="fill:var(--fig-muted)"/></marker>
+    <marker id="achem-1-test-flowchart-ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" style="fill:var(--fig-amber)"/></marker>
+    <marker id="achem-1-test-flowchart-ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" style="fill:var(--fig-violet)"/></marker>
+  </defs>
+<rect x="250.0" y="14.0" width="220.0" height="40.0" rx="8" class="achem-1-test-flowchart-q"/>
+<text x="360.0" y="38.0" text-anchor="middle" class="achem-1-test-flowchart-tb">무엇과 비교하나?</text>
+<rect x="500.0" y="12.0" width="210.0" height="46.0" rx="8" class="achem-1-test-flowchart-side"/>
+<text x="605.0" y="30.0" text-anchor="middle" class="achem-1-test-flowchart-lbl">검정 전에: 의심 값이 있으면</text>
+<text x="605.0" y="48.0" text-anchor="middle" class="achem-1-test-flowchart-lbl">그럽스 검정 한 번(⑦)</text>
+<line x1="360.0" y1="54.0" x2="360.0" y2="74.0" class="achem-1-test-flowchart-arr"/>
+<line x1="115.0" y1="74.0" x2="605.0" y2="74.0" class="achem-1-test-flowchart-arr"/>
+<line x1="115.0" y1="74.0" x2="115.0" y2="102.0" class="achem-1-test-flowchart-arr" marker-end="url(#achem-1-test-flowchart-ah-ink)"/>
+<line x1="360.0" y1="74.0" x2="360.0" y2="106.0" class="achem-1-test-flowchart-arr" marker-end="url(#achem-1-test-flowchart-ah-ink)"/>
+<line x1="605.0" y1="74.0" x2="605.0" y2="102.0" class="achem-1-test-flowchart-arr" marker-end="url(#achem-1-test-flowchart-ah-ink)"/>
+<text x="368.0" y="94.0" class="achem-1-test-flowchart-lbl">② 같은 시료를 두 방법으로 여러 번</text>
+<rect x="5.0" y="104.0" width="220.0" height="104.0" rx="8" class="achem-1-test-flowchart-c1"/>
+<text x="115.0" y="124.0" text-anchor="middle" class="achem-1-test-flowchart-hd">① 참값·인증값 하나와</text>
+<text x="115.0" y="146.0" text-anchor="middle" class="achem-1-test-flowchart-tb">경우 1: 기준값 t 검정</text>
+<text x="115.0" y="165.0" text-anchor="middle" class="achem-1-test-flowchart-lbl">t = |x̄ − μ₀|√n / s</text>
+<text x="115.0" y="184.0" text-anchor="middle" class="achem-1-test-flowchart-lbl">ν = n − 1</text>
+<rect x="495.0" y="104.0" width="220.0" height="104.0" rx="8" class="achem-1-test-flowchart-c3"/>
+<text x="605.0" y="124.0" text-anchor="middle" class="achem-1-test-flowchart-hd">③ 여러 시료를 두 방법으로 한 번씩</text>
+<text x="605.0" y="146.0" text-anchor="middle" class="achem-1-test-flowchart-tb">경우 3: 짝지은 t 검정</text>
+<text x="605.0" y="165.0" text-anchor="middle" class="achem-1-test-flowchart-lbl">차 d로 t = |d̄|√n / s_d</text>
+<text x="605.0" y="184.0" text-anchor="middle" class="achem-1-test-flowchart-lbl">ν = n − 1</text>
+<path d="M360.0 108.0 L480.0 160.0 L360.0 212.0 L240.0 160.0 Z" class="achem-1-test-flowchart-dia"/>
+<text x="360.0" y="156.0" text-anchor="middle" class="achem-1-test-flowchart-tb">F 검정</text>
+<text x="360.0" y="175.0" text-anchor="middle" class="achem-1-test-flowchart-lbl">s₁²/s₂² &gt; F임계?</text>
+<line x1="300.0" y1="186.0" x2="300.0" y2="248.0" class="achem-1-test-flowchart-arr" marker-end="url(#achem-1-test-flowchart-ah-ink)"/>
+<line x1="420.0" y1="186.0" x2="420.0" y2="248.0" class="achem-1-test-flowchart-arr" marker-end="url(#achem-1-test-flowchart-ah-ink)"/>
+<text x="288.0" y="232.0" text-anchor="end" class="achem-1-test-flowchart-lbl">아니요</text>
+<text x="432.0" y="232.0" class="achem-1-test-flowchart-lbl">예</text>
+<rect x="232.0" y="250.0" width="136.0" height="76.0" rx="8" class="achem-1-test-flowchart-c2"/>
+<text x="300.0" y="274.0" text-anchor="middle" class="achem-1-test-flowchart-tb">경우 2</text>
+<text x="300.0" y="292.0" text-anchor="middle" class="achem-1-test-flowchart-lbl">합동 s로 t 검정</text>
+<text x="300.0" y="310.0" text-anchor="middle" class="achem-1-test-flowchart-lbl">ν = n₁ + n₂ − 2</text>
+<rect x="378.0" y="250.0" width="136.0" height="76.0" rx="8" class="achem-1-test-flowchart-c2"/>
+<text x="446.0" y="274.0" text-anchor="middle" class="achem-1-test-flowchart-tb">경우 2</text>
+<text x="446.0" y="292.0" text-anchor="middle" class="achem-1-test-flowchart-lbl">웰치 t 검정</text>
+<text x="446.0" y="310.0" text-anchor="middle" class="achem-1-test-flowchart-lbl">ν는 웰치 식</text>
+<rect x="150.0" y="390.0" width="420.0" height="52.0" rx="8" class="achem-1-test-flowchart-end"/>
+<text x="360.0" y="411.0" text-anchor="middle" class="achem-1-test-flowchart-tb">t계산 &gt; t임계이면 유의한 차이</text>
+<text x="360.0" y="429.0" text-anchor="middle" class="achem-1-test-flowchart-lbl">(신뢰 수준 95 %)</text>
+<line x1="115.0" y1="208.0" x2="230.0" y2="388.0" class="achem-1-test-flowchart-arr" marker-end="url(#achem-1-test-flowchart-ah-ink)"/>
+<line x1="300.0" y1="326.0" x2="320.0" y2="388.0" class="achem-1-test-flowchart-arr" marker-end="url(#achem-1-test-flowchart-ah-ink)"/>
+<line x1="446.0" y1="326.0" x2="410.0" y2="388.0" class="achem-1-test-flowchart-arr" marker-end="url(#achem-1-test-flowchart-ah-ink)"/>
+<line x1="605.0" y1="208.0" x2="490.0" y2="388.0" class="achem-1-test-flowchart-arr" marker-end="url(#achem-1-test-flowchart-ah-ink)"/>
+</svg>

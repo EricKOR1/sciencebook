@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" aria-labelledby="t-achem-2-gypsum-iteration d-achem-2-gypsum-iteration">
+  <title id="t-achem-2-gypsum-iteration">그림 분석화학 2-6 석고 용해도의 반복 계산이 수렴하는 모습(예제 5)</title>
+  <desc id="d-achem-2-gypsum-iteration">가로축 반복 횟수, 세로축 석고의 용해도 s. 활동도를 무시한 0.00490 M에서 출발해 0.00836, 0.00949, 0.00980, 0.00989, 0.00991, 0.00992 M으로 올라가며 수평선 0.00992 M에 다가간다. 위의 점선은 실측값 약 0.015 M로, 활동도만으로는 닿지 않고 이온쌍 CaSO₄(aq)까지 넣어야(예제 12) 맞는다.</desc>
+  <style>.achem-2-gypsum-iteration-lbl{font-size:14px;fill:var(--fig-ink)} .achem-2-gypsum-iteration-sm{font-size:13px;fill:var(--fig-muted)} .achem-2-gypsum-iteration-b{font-size:14px;font-weight:600;fill:var(--fig-ink)} .achem-2-gypsum-iteration-tk{font-size:13px;fill:var(--fig-muted)} .achem-2-gypsum-iteration-ax{font-size:14px;fill:var(--fig-ink)} .achem-2-gypsum-iteration-red{font-size:14px;fill:var(--fig-red)} .achem-2-gypsum-iteration-blue{font-size:14px;fill:var(--fig-blue)} .achem-2-gypsum-iteration-green{font-size:14px;fill:var(--fig-green)} .achem-2-gypsum-iteration-amber{font-size:14px;fill:var(--fig-amber)} .achem-2-gypsum-iteration-violet{font-size:14px;fill:var(--fig-violet)} .achem-2-gypsum-iteration-teal{font-size:14px;fill:var(--fig-teal)} .achem-2-gypsum-iteration-acc{font-size:14px;fill:var(--fig-accent)} .achem-2-gypsum-iteration-mut{font-size:14px;fill:var(--fig-muted)} .achem-2-gypsum-iteration-big{font-size:16px;font-weight:700;fill:var(--fig-ink)}</style>
+  <line x1="80.0" y1="320.0" x2="520.0" y2="320.0" style="stroke:var(--fig-line);stroke-width:0.6;opacity:0.5"/>
+  <line x1="80.0" y1="271.7" x2="520.0" y2="271.7" style="stroke:var(--fig-line);stroke-width:0.6;opacity:0.5"/>
+  <line x1="80.0" y1="223.3" x2="520.0" y2="223.3" style="stroke:var(--fig-line);stroke-width:0.6;opacity:0.5"/>
+  <line x1="80.0" y1="175.0" x2="520.0" y2="175.0" style="stroke:var(--fig-line);stroke-width:0.6;opacity:0.5"/>
+  <line x1="80.0" y1="126.7" x2="520.0" y2="126.7" style="stroke:var(--fig-line);stroke-width:0.6;opacity:0.5"/>
+  <line x1="80.0" y1="78.3" x2="520.0" y2="78.3" style="stroke:var(--fig-line);stroke-width:0.6;opacity:0.5"/>
+  <line x1="80.0" y1="30.0" x2="520.0" y2="30.0" style="stroke:var(--fig-line);stroke-width:0.6;opacity:0.5"/>
+  <line x1="80.0" y1="30.0" x2="80.0" y2="320.0" style="stroke:var(--fig-line);stroke-width:0.6;opacity:0.5"/>
+  <line x1="153.3" y1="30.0" x2="153.3" y2="320.0" style="stroke:var(--fig-line);stroke-width:0.6;opacity:0.5"/>
+  <line x1="226.7" y1="30.0" x2="226.7" y2="320.0" style="stroke:var(--fig-line);stroke-width:0.6;opacity:0.5"/>
+  <line x1="300.0" y1="30.0" x2="300.0" y2="320.0" style="stroke:var(--fig-line);stroke-width:0.6;opacity:0.5"/>
+  <line x1="373.3" y1="30.0" x2="373.3" y2="320.0" style="stroke:var(--fig-line);stroke-width:0.6;opacity:0.5"/>
+  <line x1="446.7" y1="30.0" x2="446.7" y2="320.0" style="stroke:var(--fig-line);stroke-width:0.6;opacity:0.5"/>
+  <line x1="520.0" y1="30.0" x2="520.0" y2="320.0" style="stroke:var(--fig-line);stroke-width:0.6;opacity:0.5"/>
+  <rect x="80.0" y="30.0" width="440.0" height="290.0" style="fill:none;stroke:var(--fig-muted);stroke-width:1.2"/>
+  <line x1="80.0" y1="320.0" x2="80.0" y2="325.0" style="stroke:var(--fig-muted);stroke-width:1.2"/>
+  <text x="80.0" y="340.0" text-anchor="middle" class="achem-2-gypsum-iteration-tk">0</text>
+  <line x1="153.3" y1="320.0" x2="153.3" y2="325.0" style="stroke:var(--fig-muted);stroke-width:1.2"/>
+  <text x="153.3" y="340.0" text-anchor="middle" class="achem-2-gypsum-iteration-tk">1</text>
+  <line x1="226.7" y1="320.0" x2="226.7" y2="325.0" style="stroke:var(--fig-muted);stroke-width:1.2"/>
+  <text x="226.7" y="340.0" text-anchor="middle" class="achem-2-gypsum-iteration-tk">2</text>
+  <line x1="300.0" y1="320.0" x2="300.0" y2="325.0" style="stroke:var(--fig-muted);stroke-width:1.2"/>
+  <text x="300.0" y="340.0" text-anchor="middle" class="achem-2-gypsum-iteration-tk">3</text>
+  <line x1="373.3" y1="320.0" x2="373.3" y2="325.0" style="stroke:var(--fig-muted);stroke-width:1.2"/>
+  <text x="373.3" y="340.0" text-anchor="middle" class="achem-2-gypsum-iteration-tk">4</text>
+  <line x1="446.7" y1="320.0" x2="446.7" y2="325.0" style="stroke:var(--fig-muted);stroke-width:1.2"/>
+  <text x="446.7" y="340.0" text-anchor="middle" class="achem-2-gypsum-iteration-tk">5</text>
+  <line x1="520.0" y1="320.0" x2="520.0" y2="325.0" style="stroke:var(--fig-muted);stroke-width:1.2"/>
+  <text x="520.0" y="340.0" text-anchor="middle" class="achem-2-gypsum-iteration-tk">6</text>
+  <line x1="75.0" y1="320.0" x2="80.0" y2="320.0" style="stroke:var(--fig-muted);stroke-width:1.2"/>
+  <text x="72.0" y="324.5" text-anchor="end" class="achem-2-gypsum-iteration-tk">0.004</text>
+  <line x1="75.0" y1="271.7" x2="80.0" y2="271.7" style="stroke:var(--fig-muted);stroke-width:1.2"/>
+  <text x="72.0" y="276.2" text-anchor="end" class="achem-2-gypsum-iteration-tk">0.006</text>
+  <line x1="75.0" y1="223.3" x2="80.0" y2="223.3" style="stroke:var(--fig-muted);stroke-width:1.2"/>
+  <text x="72.0" y="227.8" text-anchor="end" class="achem-2-gypsum-iteration-tk">0.008</text>
+  <line x1="75.0" y1="175.0" x2="80.0" y2="175.0" style="stroke:var(--fig-muted);stroke-width:1.2"/>
+  <text x="72.0" y="179.5" text-anchor="end" class="achem-2-gypsum-iteration-tk">0.010</text>
+  <line x1="75.0" y1="126.7" x2="80.0" y2="126.7" style="stroke:var(--fig-muted);stroke-width:1.2"/>
+  <text x="72.0" y="131.2" text-anchor="end" class="achem-2-gypsum-iteration-tk">0.012</text>
+  <line x1="75.0" y1="78.3" x2="80.0" y2="78.3" style="stroke:var(--fig-muted);stroke-width:1.2"/>
+  <text x="72.0" y="82.8" text-anchor="end" class="achem-2-gypsum-iteration-tk">0.014</text>
+  <line x1="75.0" y1="30.0" x2="80.0" y2="30.0" style="stroke:var(--fig-muted);stroke-width:1.2"/>
+  <text x="72.0" y="34.5" text-anchor="end" class="achem-2-gypsum-iteration-tk">0.016</text>
+  <text x="300.0" y="362.0" text-anchor="middle" class="achem-2-gypsum-iteration-ax">반복 횟수</text>
+  <text x="26.0" y="175.0" text-anchor="middle" transform="rotate(-90 26.0 175.0)" class="achem-2-gypsum-iteration-ax">용해도 s (M)</text>
+  <path d="M80.0 176.9 L520.0 176.9" style="fill:none;stroke:var(--fig-blue);stroke-width:1.4;stroke-dasharray:5 4"/>
+  <path d="M80.0 54.2 L520.0 54.2" style="fill:none;stroke:var(--fig-red);stroke-width:1.8;stroke-dasharray:7 4"/>
+  <path d="M80.0 298.3 L153.3 214.6 L226.7 187.4 L300.0 179.7 L373.3 177.6 L446.7 177.1 L520.0 176.9" style="fill:none;stroke:var(--fig-blue);stroke-width:2.4"/>
+  <circle cx="80.0" cy="298.3" r="5" style="fill:var(--fig-blue);stroke:var(--fig-paper);stroke-width:1.5"/>
+  <text x="90.0" y="316.3" class="achem-2-gypsum-iteration-sm">0.00490 (활동도 무시, γ = 1)</text>
+  <circle cx="153.3" cy="214.6" r="5" style="fill:var(--fig-blue);stroke:var(--fig-paper);stroke-width:1.5"/>
+  <text x="161.3" y="232.6" class="achem-2-gypsum-iteration-sm">0.00836</text>
+  <circle cx="226.7" cy="187.4" r="5" style="fill:var(--fig-blue);stroke:var(--fig-paper);stroke-width:1.5"/>
+  <text x="234.7" y="205.4" class="achem-2-gypsum-iteration-sm">0.00949</text>
+  <circle cx="300.0" cy="179.7" r="5" style="fill:var(--fig-blue);stroke:var(--fig-paper);stroke-width:1.5"/>
+  <text x="308.0" y="197.7" class="achem-2-gypsum-iteration-sm">0.00980</text>
+  <circle cx="373.3" cy="177.6" r="5" style="fill:var(--fig-blue);stroke:var(--fig-paper);stroke-width:1.5"/>
+  <circle cx="446.7" cy="177.1" r="5" style="fill:var(--fig-blue);stroke:var(--fig-paper);stroke-width:1.5"/>
+  <circle cx="520.0" cy="176.9" r="5" style="fill:var(--fig-blue);stroke:var(--fig-paper);stroke-width:1.5"/>
+  <text x="530.0" y="181.9" class="achem-2-gypsum-iteration-blue">0.00992 M</text>
+  <text x="530.0" y="199.9" class="achem-2-gypsum-iteration-sm">활동도만 넣은 해</text>
+  <text x="530.0" y="59.2" class="achem-2-gypsum-iteration-red">실측 약 0.015 M</text>
+  <text x="530.0" y="77.2" class="achem-2-gypsum-iteration-sm">이온쌍을 넣어야 닿는다(⑦)</text>
+  <text x="300.0" y="114.6" text-anchor="middle" class="achem-2-gypsum-iteration-lbl">s → I = 4s → γ → 새 s</text>
+</svg>

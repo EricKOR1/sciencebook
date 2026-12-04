@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 640" role="img" aria-labelledby="t-achem-2-systematic-flowchart d-achem-2-systematic-flowchart">
+  <title id="t-achem-2-systematic-flowchart">그림 분석화학 2-8 평형의 체계적 처리 흐름도</title>
+  <desc id="d-achem-2-systematic-flowchart">위에서 아래로 ① 반응을 모두 쓴다, ② 전하 균형, ③ 질량 균형, ④ 평형 상수식(활동도), ⑤ 식의 수와 미지수의 수가 같은지 확인, ⑥ 푼다. ⑤에서 같지 않으면 ①로 돌아가 빠뜨린 반응이나 균형식을 찾는다. ⑥은 근사를 세우고 무시한 항이 5 % 미만인지 검증하는 길과 목표값 찾기·해 찾기의 수치 해법으로 갈라지며, 검증에 실패하면 다른 근사나 수치 해법으로 간다. 맨 아래에서 활동도 계수를 이온 세기로 갱신하는 고리가 ④로 돌아간다.</desc>
+  <style>.achem-2-systematic-flowchart-lbl{font-size:14px;fill:var(--fig-ink)} .achem-2-systematic-flowchart-sm{font-size:13px;fill:var(--fig-muted)} .achem-2-systematic-flowchart-b{font-size:14px;font-weight:600;fill:var(--fig-ink)} .achem-2-systematic-flowchart-tk{font-size:13px;fill:var(--fig-muted)} .achem-2-systematic-flowchart-ax{font-size:14px;fill:var(--fig-ink)} .achem-2-systematic-flowchart-red{font-size:14px;fill:var(--fig-red)} .achem-2-systematic-flowchart-blue{font-size:14px;fill:var(--fig-blue)} .achem-2-systematic-flowchart-green{font-size:14px;fill:var(--fig-green)} .achem-2-systematic-flowchart-amber{font-size:14px;fill:var(--fig-amber)} .achem-2-systematic-flowchart-violet{font-size:14px;fill:var(--fig-violet)} .achem-2-systematic-flowchart-teal{font-size:14px;fill:var(--fig-teal)} .achem-2-systematic-flowchart-acc{font-size:14px;fill:var(--fig-accent)} .achem-2-systematic-flowchart-mut{font-size:14px;fill:var(--fig-muted)} .achem-2-systematic-flowchart-big{font-size:16px;font-weight:700;fill:var(--fig-ink)}</style>
+  <rect x="150.0" y="26.0" width="320.0" height="42.0" rx="8" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6"/>
+  <text x="310.0" y="52.0" text-anchor="middle" class="achem-2-systematic-flowchart-b">① 관련된 반응을 모두 쓴다</text>
+  <rect x="150.0" y="90.0" width="320.0" height="42.0" rx="8" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6"/>
+  <text x="310.0" y="116.0" text-anchor="middle" class="achem-2-systematic-flowchart-b">② 전하 균형(농도 × 전하)</text>
+  <rect x="150.0" y="154.0" width="320.0" height="42.0" rx="8" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6"/>
+  <text x="310.0" y="180.0" text-anchor="middle" class="achem-2-systematic-flowchart-b">③ 질량 균형(원소마다)</text>
+  <rect x="150.0" y="218.0" width="320.0" height="42.0" rx="8" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6"/>
+  <text x="310.0" y="244.0" text-anchor="middle" class="achem-2-systematic-flowchart-b">④ 평형 상수식(활동도 a = γ[X])</text>
+  <path d="M310.0 90.0 L306.0 82.0 L314.0 82.0 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <line x1="310.0" y1="68.0" x2="310.0" y2="82.3" style="stroke:var(--fig-ink);stroke-width:1.8"/>
+  <path d="M310.0 154.0 L306.0 146.0 L314.0 146.0 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <line x1="310.0" y1="132.0" x2="310.0" y2="146.3" style="stroke:var(--fig-ink);stroke-width:1.8"/>
+  <path d="M310.0 218.0 L306.0 210.0 L314.0 210.0 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <line x1="310.0" y1="196.0" x2="310.0" y2="210.3" style="stroke:var(--fig-ink);stroke-width:1.8"/>
+  <path d="M310.0 282.0 L306.0 274.0 L314.0 274.0 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <line x1="310.0" y1="260.0" x2="310.0" y2="274.3" style="stroke:var(--fig-ink);stroke-width:1.8"/>
+  <rect x="150.0" y="282.0" width="320.0" height="46.0" rx="8" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.6"/>
+  <text x="310.0" y="310.0" text-anchor="middle" class="achem-2-systematic-flowchart-b">⑤ 식의 수 = 미지수의 수?</text>
+  <path d="M150.0 305.0 L70.0 305.0 L70.0 47.0" style="fill:none;stroke:var(--fig-red);stroke-width:1.8"/>
+  <path d="M150.0 47.0 L142.0 51.0 L142.0 43.0 Z" style="fill:var(--fig-red);stroke:none"/>
+  <line x1="70.0" y1="47.0" x2="142.3" y2="47.0" style="stroke:var(--fig-red);stroke-width:1.8"/>
+  <text x="80.0" y="298.0" class="achem-2-systematic-flowchart-red">아니요</text>
+  <text x="56.0" y="176.0" text-anchor="middle" transform="rotate(-90 56.0 176.0)" class="achem-2-systematic-flowchart-red">빠뜨린 반응·균형식 찾기</text>
+  <path d="M310.0 362.0 L306.0 354.0 L314.0 354.0 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <line x1="310.0" y1="328.0" x2="310.0" y2="354.3" style="stroke:var(--fig-ink);stroke-width:1.8"/>
+  <text x="318.0" y="350.0" class="achem-2-systematic-flowchart-lbl">예</text>
+  <rect x="150.0" y="362.0" width="320.0" height="40.0" rx="8" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.6"/>
+  <text x="310.0" y="387.0" text-anchor="middle" class="achem-2-systematic-flowchart-b">⑥ 푼다</text>
+  <path d="M145.0 440.0 L150.7 433.1 L153.9 440.4 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <line x1="230.0" y1="402.0" x2="152.0" y2="436.9" style="stroke:var(--fig-ink);stroke-width:1.8"/>
+  <path d="M535.0 440.0 L526.2 441.8 L528.3 434.1 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <line x1="390.0" y1="402.0" x2="527.6" y2="438.0" style="stroke:var(--fig-ink);stroke-width:1.8"/>
+  <rect x="20.0" y="440.0" width="250.0" height="58.0" rx="8" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.6"/>
+  <text x="145.0" y="465.0" text-anchor="middle" class="achem-2-systematic-flowchart-b">근사 → 검증</text>
+  <text x="145.0" y="483.0" text-anchor="middle" class="achem-2-systematic-flowchart-sm">무시한 항 &lt; 5 %?</text>
+  <rect x="410.0" y="440.0" width="250.0" height="58.0" rx="8" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.6"/>
+  <text x="535.0" y="465.0" text-anchor="middle" class="achem-2-systematic-flowchart-b">수치 해법</text>
+  <text x="535.0" y="483.0" text-anchor="middle" class="achem-2-systematic-flowchart-sm">목표값 찾기 · 해 찾기</text>
+  <path d="M410.0 469.0 L402.0 473.0 L402.0 465.0 Z" style="fill:var(--fig-red);stroke:none"/>
+  <line x1="270.0" y1="469.0" x2="402.3" y2="469.0" style="stroke:var(--fig-red);stroke-width:1.8"/>
+  <text x="340.0" y="461.0" text-anchor="middle" class="achem-2-systematic-flowchart-red">아니요</text>
+  <text x="340.0" y="490.0" text-anchor="middle" class="achem-2-systematic-flowchart-sm">다른 근사 또는</text>
+  <text x="340.0" y="506.0" text-anchor="middle" class="achem-2-systematic-flowchart-sm">수치 해법으로</text>
+  <path d="M145.0 528.0 L141.0 520.0 L149.0 520.0 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <line x1="145.0" y1="498.0" x2="145.0" y2="520.3" style="stroke:var(--fig-ink);stroke-width:1.8"/>
+  <text x="153.0" y="518.0" class="achem-2-systematic-flowchart-lbl">예</text>
+  <path d="M535.0 528.0 L531.0 520.0 L539.0 520.0 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <line x1="535.0" y1="498.0" x2="535.0" y2="520.3" style="stroke:var(--fig-ink);stroke-width:1.8"/>
+  <rect x="20.0" y="528.0" width="250.0" height="36.0" rx="8" style="fill:var(--fig-panel);stroke:var(--fig-green);stroke-width:1.6"/>
+  <text x="145.0" y="551.0" text-anchor="middle" class="achem-2-systematic-flowchart-b">답(검증된 근사)</text>
+  <rect x="410.0" y="528.0" width="250.0" height="36.0" rx="8" style="fill:var(--fig-panel);stroke:var(--fig-teal);stroke-width:1.6"/>
+  <text x="535.0" y="551.0" text-anchor="middle" class="achem-2-systematic-flowchart-b">답(정확한 해)</text>
+  <rect x="170.0" y="588.0" width="340.0" height="38.0" rx="8" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.6"/>
+  <text x="340.0" y="612.0" text-anchor="middle" class="achem-2-systematic-flowchart-b">활동도 계수 갱신(이온 세기 반복)</text>
+  <path d="M260.0 588.0 L252.4 590.0 L253.9 583.1 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <line x1="145.0" y1="564.0" x2="253.4" y2="586.6" style="stroke:var(--fig-muted);stroke-width:1.4"/>
+  <path d="M420.0 588.0 L426.1 583.1 L427.6 590.0 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <line x1="535.0" y1="564.0" x2="426.6" y2="586.6" style="stroke:var(--fig-muted);stroke-width:1.4"/>
+  <path d="M510.0 607.0 L690.0 607.0 L690.0 239.0" style="fill:none;stroke:var(--fig-red);stroke-width:1.8;stroke-dasharray:6 4"/>
+  <path d="M470.0 239.0 L478.0 235.0 L478.0 243.0 Z" style="fill:var(--fig-red);stroke:none"/>
+  <line x1="690.0" y1="239.0" x2="477.7" y2="239.0" style="stroke:var(--fig-red);stroke-width:1.8"/>
+  <text x="684.0" y="232.0" text-anchor="end" class="achem-2-systematic-flowchart-red">I가 바뀌면 γ를 고쳐 ④부터 다시</text>
+</svg>

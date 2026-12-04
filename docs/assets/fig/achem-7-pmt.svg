@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" role="img" aria-labelledby="t-achem-7-pmt d-achem-7-pmt">
+  <title id="t-achem-7-pmt">그림 분석화학 7-6 광전자 증배관의 단면과 분압 회로(모식도)</title>
+  <desc id="d-achem-7-pmt">빛이 창을 지나 광음극(−900 V)에 닿으면 광전 효과로 광전자가 나온다. 광전자는 지그재그로 마주 놓인 다이노드 D1~D9(각각 −810 V, −720 V, …, −90 V로 이웃 사이 90 V씩 높아진다)로 차례로 가속되어 부딪히고, 다이노드마다 전자 수가 δ배(여기서는 4배)로 늘어나 1 → 4 → 16 → … → 4⁹ ≈ 2.6×10⁵개가 양극(0 V, 접지 쪽)에 모인다. 전체 이득은 δⁿ이다(n은 다이노드 수). 아래의 분압 저항 사슬이 −900 V를 똑같이 나누어 각 다이노드에 전위를 준다. 화살표의 굵기는 전자 수가 늘어나는 것을 나타내며 실제 비례가 아니다.</desc>
+  <style>.achem-7-pmt-lbl{font-size:14px;fill:var(--fig-ink)} .achem-7-pmt-sm{font-size:13px;fill:var(--fig-muted)} .achem-7-pmt-b{font-size:14px;font-weight:600;fill:var(--fig-ink)} .achem-7-pmt-tk{font-size:13px;fill:var(--fig-muted)} .achem-7-pmt-ax{font-size:14px;fill:var(--fig-ink)} .achem-7-pmt-red{font-size:14px;fill:var(--fig-red)} .achem-7-pmt-blue{font-size:14px;fill:var(--fig-blue)} .achem-7-pmt-green{font-size:14px;fill:var(--fig-green)} .achem-7-pmt-amber{font-size:14px;fill:var(--fig-amber)} .achem-7-pmt-violet{font-size:14px;fill:var(--fig-violet)} .achem-7-pmt-teal{font-size:14px;fill:var(--fig-teal)} .achem-7-pmt-acc{font-size:14px;fill:var(--fig-accent)} .achem-7-pmt-mut{font-size:14px;fill:var(--fig-muted)} .achem-7-pmt-big{font-size:16px;font-weight:700;fill:var(--fig-ink)}</style>
+  <rect x="40.0" y="40.0" width="640.0" height="230.0" rx="40" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.6"/>
+  <text x="360.0" y="32.0" text-anchor="middle" class="achem-7-pmt-sm">진공 유리관</text>
+  <rect x="52.0" y="95.0" width="10.0" height="120.0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.5"/>
+  <text x="57.0" y="86.0" text-anchor="middle" class="achem-7-pmt-sm">창</text>
+  <path d="M88 95 Q104 155 88 215" style="fill:none;stroke:var(--fig-violet);stroke-width:5"/>
+  <text x="100.0" y="248.0" class="achem-7-pmt-b">광음극</text>
+  <text x="78.0" y="300.0" text-anchor="end" class="achem-7-pmt-violet">−900 V</text>
+  <path d="M4.0 155.0 L5.5 155.9 L7.0 157.5 L8.5 157.6 L10.0 154.9 L11.6 151.4 L13.1 150.0 L14.6 151.6 L16.1 155.2 L17.6 158.7 L19.1 160.0 L20.6 158.3 L22.1 154.7 L23.6 151.2 L25.1 150.0 L26.7 151.8 L28.2 155.4 L29.7 158.9 L31.2 160.0 L32.7 158.1 L34.2 154.4 L35.7 151.1 L37.2 150.0 L38.7 151.9 L40.3 155.7 L41.8 159.0 L43.3 159.9 L44.8 158.0 L46.3 154.2 L47.8 150.9 L49.3 150.1 L50.8 152.1 L52.3 155.9 L53.9 159.1 L55.4 159.9 L56.9 157.8 L58.4 154.0 L59.9 150.8 L61.4 150.1 L62.9 152.3 L64.4 156.1 L65.9 159.2 L67.4 159.9 L69.0 157.6 L70.5 154.1 L72.0 152.8 L73.5 153.8 L75.0 155.0" style="fill:none;stroke:var(--fig-amber);stroke-width:2;stroke-linejoin:round"/>
+  <path d="M84.0 155.0 L75.0 159.5 L75.0 150.5 Z" style="fill:var(--fig-amber);stroke:none"/>
+  <text x="10.0" y="140.0" class="achem-7-pmt-amber">hν</text>
+  <path d="M118 87 Q140 109 162 87" style="fill:none;stroke:var(--fig-ink);stroke-width:4"/>
+  <text x="140.0" y="77.0" text-anchor="middle" class="achem-7-pmt-b">D1</text>
+  <path d="M174 213 Q196 191 218 213" style="fill:none;stroke:var(--fig-ink);stroke-width:4"/>
+  <text x="196.0" y="235.0" text-anchor="middle" class="achem-7-pmt-b">D2</text>
+  <path d="M230 87 Q252 109 274 87" style="fill:none;stroke:var(--fig-ink);stroke-width:4"/>
+  <text x="252.0" y="77.0" text-anchor="middle" class="achem-7-pmt-b">D3</text>
+  <path d="M286 213 Q308 191 330 213" style="fill:none;stroke:var(--fig-ink);stroke-width:4"/>
+  <text x="308.0" y="235.0" text-anchor="middle" class="achem-7-pmt-b">D4</text>
+  <path d="M342 87 Q364 109 386 87" style="fill:none;stroke:var(--fig-ink);stroke-width:4"/>
+  <text x="364.0" y="77.0" text-anchor="middle" class="achem-7-pmt-b">D5</text>
+  <path d="M398 213 Q420 191 442 213" style="fill:none;stroke:var(--fig-ink);stroke-width:4"/>
+  <text x="420.0" y="235.0" text-anchor="middle" class="achem-7-pmt-b">D6</text>
+  <path d="M454 87 Q476 109 498 87" style="fill:none;stroke:var(--fig-ink);stroke-width:4"/>
+  <text x="476.0" y="77.0" text-anchor="middle" class="achem-7-pmt-b">D7</text>
+  <path d="M510 213 Q532 191 554 213" style="fill:none;stroke:var(--fig-ink);stroke-width:4"/>
+  <text x="532.0" y="235.0" text-anchor="middle" class="achem-7-pmt-b">D8</text>
+  <path d="M566 87 Q588 109 610 87" style="fill:none;stroke:var(--fig-ink);stroke-width:4"/>
+  <text x="588.0" y="77.0" text-anchor="middle" class="achem-7-pmt-b">D9</text>
+  <rect x="634.0" y="116.0" width="12.0" height="68.0" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.6"/>
+  <text x="640.0" y="204.0" text-anchor="middle" class="achem-7-pmt-red">양극</text>
+  <text x="640.0" y="222.0" text-anchor="middle" class="achem-7-pmt-red">(0 V)</text>
+  <path d="M140.0 101.0 L138.1 108.6 L132.8 104.1 Z" style="fill:var(--fig-teal);stroke:none"/>
+  <line x1="94.0" y1="155.0" x2="135.7" y2="106.1" style="stroke:var(--fig-teal);stroke-width:1.2"/>
+  <path d="M196.0 199.0 L188.7 194.1 L195.5 190.2 Z" style="fill:var(--fig-teal);stroke:none"/>
+  <line x1="140.0" y1="101.0" x2="192.2" y2="192.4" style="stroke:var(--fig-teal);stroke-width:1.95"/>
+  <path d="M252.0 101.0 L251.5 110.8 L243.8 106.5 Z" style="fill:var(--fig-teal);stroke:none"/>
+  <line x1="196.0" y1="199.0" x2="247.8" y2="108.4" style="stroke:var(--fig-teal);stroke-width:2.7"/>
+  <path d="M308.0 199.0 L299.0 193.0 L307.4 188.2 Z" style="fill:var(--fig-teal);stroke:none"/>
+  <line x1="252.0" y1="101.0" x2="303.3" y2="190.8" style="stroke:var(--fig-teal);stroke-width:3.45"/>
+  <path d="M364.0 101.0 L363.3 112.8 L354.1 107.6 Z" style="fill:var(--fig-teal);stroke:none"/>
+  <line x1="308.0" y1="199.0" x2="358.9" y2="109.9" style="stroke:var(--fig-teal);stroke-width:4.2"/>
+  <path d="M420.0 199.0 L409.3 191.9 L419.3 186.2 Z" style="fill:var(--fig-teal);stroke:none"/>
+  <line x1="364.0" y1="101.0" x2="414.4" y2="189.3" style="stroke:var(--fig-teal);stroke-width:4.95"/>
+  <path d="M476.0 101.0 L475.2 114.8 L464.5 108.7 Z" style="fill:var(--fig-teal);stroke:none"/>
+  <line x1="420.0" y1="199.0" x2="470.0" y2="111.5" style="stroke:var(--fig-teal);stroke-width:5.7"/>
+  <path d="M532.0 199.0 L519.6 190.8 L531.2 184.2 Z" style="fill:var(--fig-teal);stroke:none"/>
+  <line x1="476.0" y1="101.0" x2="525.6" y2="187.7" style="stroke:var(--fig-teal);stroke-width:6.45"/>
+  <path d="M588.0 101.0 L587.1 116.9 L574.8 109.8 Z" style="fill:var(--fig-teal);stroke:none"/>
+  <line x1="532.0" y1="199.0" x2="581.1" y2="113.1" style="stroke:var(--fig-teal);stroke-width:7.2"/>
+  <path d="M632.0 150.0 L616.3 143.8 L627.5 133.7 Z" style="fill:var(--fig-teal);stroke:none"/>
+  <line x1="588.0" y1="101.0" x2="622.1" y2="139.0" style="stroke:var(--fig-teal);stroke-width:7.95"/>
+  <text x="100.0" y="200.0" class="achem-7-pmt-teal">e⁻ 1개</text>
+  <text x="140.0" y="59.0" text-anchor="middle" class="achem-7-pmt-teal">×4 → 4</text>
+  <text x="196.0" y="253.0" text-anchor="middle" class="achem-7-pmt-teal">×4 → 16</text>
+  <text x="252.0" y="59.0" text-anchor="middle" class="achem-7-pmt-teal">×4 → 64</text>
+  <text x="308.0" y="253.0" text-anchor="middle" class="achem-7-pmt-teal">×4 → 256</text>
+  <text x="364.0" y="59.0" text-anchor="middle" class="achem-7-pmt-teal">×4 → 1024</text>
+  <text x="420.0" y="253.0" text-anchor="middle" class="achem-7-pmt-teal">×4 → 4096</text>
+  <text x="476.0" y="59.0" text-anchor="middle" class="achem-7-pmt-teal">×4 → 1.6×10⁴</text>
+  <text x="532.0" y="253.0" text-anchor="middle" class="achem-7-pmt-teal">×4 → 6.6×10⁴</text>
+  <text x="588.0" y="59.0" text-anchor="middle" class="achem-7-pmt-teal">×4 → 2.6×10⁵</text>
+  <text x="140.0" y="336.0" text-anchor="middle" class="achem-7-pmt-sm">−810</text>
+  <text x="196.0" y="336.0" text-anchor="middle" class="achem-7-pmt-sm">−720</text>
+  <text x="252.0" y="336.0" text-anchor="middle" class="achem-7-pmt-sm">−630</text>
+  <text x="308.0" y="336.0" text-anchor="middle" class="achem-7-pmt-sm">−540</text>
+  <text x="364.0" y="336.0" text-anchor="middle" class="achem-7-pmt-sm">−450</text>
+  <text x="420.0" y="336.0" text-anchor="middle" class="achem-7-pmt-sm">−360</text>
+  <text x="476.0" y="336.0" text-anchor="middle" class="achem-7-pmt-sm">−270</text>
+  <text x="532.0" y="336.0" text-anchor="middle" class="achem-7-pmt-sm">−180</text>
+  <text x="588.0" y="336.0" text-anchor="middle" class="achem-7-pmt-sm">−90</text>
+  <line x1="84.0" y1="252.0" x2="84.0" y2="370.0" style="stroke:var(--fig-muted);stroke-width:1.2"/>
+  <line x1="140.0" y1="111.0" x2="140.0" y2="322.0" style="stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:3 3"/>
+  <line x1="140.0" y1="344.0" x2="140.0" y2="370.0" style="stroke:var(--fig-muted);stroke-width:1.2"/>
+  <line x1="196.0" y1="261.0" x2="196.0" y2="322.0" style="stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:3 3"/>
+  <line x1="196.0" y1="344.0" x2="196.0" y2="370.0" style="stroke:var(--fig-muted);stroke-width:1.2"/>
+  <line x1="252.0" y1="111.0" x2="252.0" y2="322.0" style="stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:3 3"/>
+  <line x1="252.0" y1="344.0" x2="252.0" y2="370.0" style="stroke:var(--fig-muted);stroke-width:1.2"/>
+  <line x1="308.0" y1="261.0" x2="308.0" y2="322.0" style="stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:3 3"/>
+  <line x1="308.0" y1="344.0" x2="308.0" y2="370.0" style="stroke:var(--fig-muted);stroke-width:1.2"/>
+  <line x1="364.0" y1="111.0" x2="364.0" y2="322.0" style="stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:3 3"/>
+  <line x1="364.0" y1="344.0" x2="364.0" y2="370.0" style="stroke:var(--fig-muted);stroke-width:1.2"/>
+  <line x1="420.0" y1="261.0" x2="420.0" y2="322.0" style="stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:3 3"/>
+  <line x1="420.0" y1="344.0" x2="420.0" y2="370.0" style="stroke:var(--fig-muted);stroke-width:1.2"/>
+  <line x1="476.0" y1="111.0" x2="476.0" y2="322.0" style="stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:3 3"/>
+  <line x1="476.0" y1="344.0" x2="476.0" y2="370.0" style="stroke:var(--fig-muted);stroke-width:1.2"/>
+  <line x1="532.0" y1="261.0" x2="532.0" y2="322.0" style="stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:3 3"/>
+  <line x1="532.0" y1="344.0" x2="532.0" y2="370.0" style="stroke:var(--fig-muted);stroke-width:1.2"/>
+  <line x1="588.0" y1="111.0" x2="588.0" y2="322.0" style="stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:3 3"/>
+  <line x1="588.0" y1="344.0" x2="588.0" y2="370.0" style="stroke:var(--fig-muted);stroke-width:1.2"/>
+  <line x1="84.0" y1="370.0" x2="98.0" y2="370.0" style="stroke:var(--fig-ink);stroke-width:1.4"/>
+  <path d="M98.0 370 L102.7 364 L107.3 376 L112.0 364 L116.7 376 L121.3 364 L126.0 370" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4"/>
+  <line x1="126.0" y1="370.0" x2="140.0" y2="370.0" style="stroke:var(--fig-ink);stroke-width:1.4"/>
+  <line x1="140.0" y1="370.0" x2="154.0" y2="370.0" style="stroke:var(--fig-ink);stroke-width:1.4"/>
+  <path d="M154.0 370 L158.7 364 L163.3 376 L168.0 364 L172.7 376 L177.3 364 L182.0 370" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4"/>
+  <line x1="182.0" y1="370.0" x2="196.0" y2="370.0" style="stroke:var(--fig-ink);stroke-width:1.4"/>
+  <line x1="196.0" y1="370.0" x2="210.0" y2="370.0" style="stroke:var(--fig-ink);stroke-width:1.4"/>
+  <path d="M210.0 370 L214.7 364 L219.3 376 L224.0 364 L228.7 376 L233.3 364 L238.0 370" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4"/>
+  <line x1="238.0" y1="370.0" x2="252.0" y2="370.0" style="stroke:var(--fig-ink);stroke-width:1.4"/>
+  <line x1="252.0" y1="370.0" x2="266.0" y2="370.0" style="stroke:var(--fig-ink);stroke-width:1.4"/>
+  <path d="M266.0 370 L270.7 364 L275.3 376 L280.0 364 L284.7 376 L289.3 364 L294.0 370" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4"/>
+  <line x1="294.0" y1="370.0" x2="308.0" y2="370.0" style="stroke:var(--fig-ink);stroke-width:1.4"/>
+  <line x1="308.0" y1="370.0" x2="322.0" y2="370.0" style="stroke:var(--fig-ink);stroke-width:1.4"/>
+  <path d="M322.0 370 L326.7 364 L331.3 376 L336.0 364 L340.7 376 L345.3 364 L350.0 370" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4"/>
+  <line x1="350.0" y1="370.0" x2="364.0" y2="370.0" style="stroke:var(--fig-ink);stroke-width:1.4"/>
+  <line x1="364.0" y1="370.0" x2="378.0" y2="370.0" style="stroke:var(--fig-ink);stroke-width:1.4"/>
+  <path d="M378.0 370 L382.7 364 L387.3 376 L392.0 364 L396.7 376 L401.3 364 L406.0 370" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4"/>
+  <line x1="406.0" y1="370.0" x2="420.0" y2="370.0" style="stroke:var(--fig-ink);stroke-width:1.4"/>
+  <line x1="420.0" y1="370.0" x2="434.0" y2="370.0" style="stroke:var(--fig-ink);stroke-width:1.4"/>
+  <path d="M434.0 370 L438.7 364 L443.3 376 L448.0 364 L452.7 376 L457.3 364 L462.0 370" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4"/>
+  <line x1="462.0" y1="370.0" x2="476.0" y2="370.0" style="stroke:var(--fig-ink);stroke-width:1.4"/>
+  <line x1="476.0" y1="370.0" x2="490.0" y2="370.0" style="stroke:var(--fig-ink);stroke-width:1.4"/>
+  <path d="M490.0 370 L494.7 364 L499.3 376 L504.0 364 L508.7 376 L513.3 364 L518.0 370" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4"/>
+  <line x1="518.0" y1="370.0" x2="532.0" y2="370.0" style="stroke:var(--fig-ink);stroke-width:1.4"/>
+  <line x1="532.0" y1="370.0" x2="546.0" y2="370.0" style="stroke:var(--fig-ink);stroke-width:1.4"/>
+  <path d="M546.0 370 L550.7 364 L555.3 376 L560.0 364 L564.7 376 L569.3 364 L574.0 370" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4"/>
+  <line x1="574.0" y1="370.0" x2="588.0" y2="370.0" style="stroke:var(--fig-ink);stroke-width:1.4"/>
+  <line x1="588.0" y1="370.0" x2="600.0" y2="370.0" style="stroke:var(--fig-ink);stroke-width:1.4"/>
+  <path d="M600.0 370 L604.7 364 L609.3 376 L614.0 364 L618.7 376 L623.3 364 L628.0 370" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4"/>
+  <line x1="628.0" y1="370.0" x2="640.0" y2="370.0" style="stroke:var(--fig-ink);stroke-width:1.4"/>
+  <circle cx="84.0" cy="370.0" r="3" style="fill:var(--fig-ink);stroke:none"/>
+  <circle cx="140.0" cy="370.0" r="3" style="fill:var(--fig-ink);stroke:none"/>
+  <circle cx="196.0" cy="370.0" r="3" style="fill:var(--fig-ink);stroke:none"/>
+  <circle cx="252.0" cy="370.0" r="3" style="fill:var(--fig-ink);stroke:none"/>
+  <circle cx="308.0" cy="370.0" r="3" style="fill:var(--fig-ink);stroke:none"/>
+  <circle cx="364.0" cy="370.0" r="3" style="fill:var(--fig-ink);stroke:none"/>
+  <circle cx="420.0" cy="370.0" r="3" style="fill:var(--fig-ink);stroke:none"/>
+  <circle cx="476.0" cy="370.0" r="3" style="fill:var(--fig-ink);stroke:none"/>
+  <circle cx="532.0" cy="370.0" r="3" style="fill:var(--fig-ink);stroke:none"/>
+  <circle cx="588.0" cy="370.0" r="3" style="fill:var(--fig-ink);stroke:none"/>
+  <circle cx="640.0" cy="370.0" r="3" style="fill:var(--fig-ink);stroke:none"/>
+  <line x1="640.0" y1="230.0" x2="640.0" y2="322.0" style="stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:3 3"/>
+  <line x1="640.0" y1="344.0" x2="640.0" y2="370.0" style="stroke:var(--fig-muted);stroke-width:1.2"/>
+  <line x1="84.0" y1="370.0" x2="84.0" y2="420.0" style="stroke:var(--fig-ink);stroke-width:1.4"/>
+  <line x1="70.0" y1="420.0" x2="98.0" y2="420.0" style="stroke:var(--fig-ink);stroke-width:2.4"/>
+  <line x1="76.0" y1="428.0" x2="92.0" y2="428.0" style="stroke:var(--fig-ink);stroke-width:1.4"/>
+  <text x="106.0" y="432.0" class="achem-7-pmt-lbl">고전압 전원 −900 V</text>
+  <line x1="640.0" y1="370.0" x2="690.0" y2="370.0" style="stroke:var(--fig-ink);stroke-width:1.4"/>
+  <line x1="690.0" y1="370.0" x2="690.0" y2="410.0" style="stroke:var(--fig-ink);stroke-width:1.4"/>
+  <line x1="678.0" y1="410.0" x2="702.0" y2="410.0" style="stroke:var(--fig-ink);stroke-width:1.4"/>
+  <line x1="682.0" y1="415.0" x2="698.0" y2="415.0" style="stroke:var(--fig-ink);stroke-width:1.4"/>
+  <line x1="686.0" y1="420.0" x2="694.0" y2="420.0" style="stroke:var(--fig-ink);stroke-width:1.4"/>
+  <text x="690.0" y="440.0" text-anchor="middle" class="achem-7-pmt-sm">접지</text>
+  <text x="360.0" y="398.0" text-anchor="middle" class="achem-7-pmt-sm">분압 저항 사슬 (저항이 같아 이웃 다이노드 사이 90 V씩)</text>
+  <text x="470.0" y="460.0" text-anchor="middle" class="achem-7-pmt-b">이득 = δⁿ (예: δ = 4, n = 9 → 4⁹ ≈ 2.6×10⁵)</text>
+</svg>
