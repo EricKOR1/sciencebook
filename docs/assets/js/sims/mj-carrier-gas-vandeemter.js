@@ -94,7 +94,7 @@ Sims.register('mj-carrier-gas-vandeemter', {
 
       // 계산값
       var Hn = H(sel, st.u), N = st.L * 100 / Hn, tMs = st.L * 100 / st.u, tR = tMs * (1 + st.k) / 60;
-      rOpt.set(GAS[st.g].n + ': u_opt ' + sel.uopt.toFixed(1) + ' cm/s, H_min ' + (sel.Hmin * 10).toFixed(3) + ' mm  (N₂ ' + cs[0].uopt.toFixed(1) + ' · He ' + cs[1].uopt.toFixed(1) + ' · H₂ ' + cs[2].uopt.toFixed(1) + ' cm/s)');
+      rOpt.set(GAS[st.g].n + ': 최적 u ' + sel.uopt.toFixed(1) + ' cm/s, Hmin ' + (sel.Hmin * 10).toFixed(3) + ' mm  (N₂ ' + cs[0].uopt.toFixed(1) + ' · He ' + cs[1].uopt.toFixed(1) + ' · H₂ ' + cs[2].uopt.toFixed(1) + ' cm/s)');
       rNow.set('H ' + (Hn * 10).toFixed(3) + ' mm, N = ' + fmtN(N) + ', 죽은 시간 ' + (tMs / 60).toFixed(2) + ' min');
 
       // 모의 크로마토그램: 이웃한 두 성분(α = 1.05, B의 k = 슬라이더 값)

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" role="img" aria-labelledby="t-achem-6-glucose-strip d-achem-6-glucose-strip">
+  <title id="t-achem-6-glucose-strip">그림 분석화학 6-9 2세대 혈당 측정 띠의 반응 순환과 층 구조</title>
+  <desc id="d-achem-6-glucose-strip">위: 포도당 산화 효소(GOx)의 FAD가 포도당을 글루코노락톤으로 산화하며 FADH₂로 환원되고, GOx-FADH₂는 매개체 산화형 2[Fe(CN)₆]³⁻에 전자를 주어 되살아난다(2H⁺ 방출). 환원형 매개체 [Fe(CN)₆]⁴⁻는 탄소 작업 전극 표면에서 다시 산화되며 전자를 전극에 넘긴다. 이 전자가 외부 회로의 전류가 되고, 전류는 포도당 농도에 비례한다. 아래: 일회용 띠의 단면(플라스틱 기판, 인쇄 탄소 전극, 효소·매개체 층, 모세관 통로, 덮개).</desc>
+  <defs><marker id="achem-6-glucose-strip-ar-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" style="fill:var(--fig-blue)"/></marker><marker id="achem-6-glucose-strip-ar-blues" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" style="fill:var(--fig-blue)"/></marker><marker id="achem-6-glucose-strip-ar-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" style="fill:var(--fig-green)"/></marker><marker id="achem-6-glucose-strip-ar-greens" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" style="fill:var(--fig-green)"/></marker><marker id="achem-6-glucose-strip-ar-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" style="fill:var(--fig-violet)"/></marker><marker id="achem-6-glucose-strip-ar-violets" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" style="fill:var(--fig-violet)"/></marker><marker id="achem-6-glucose-strip-ar-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" style="fill:var(--fig-red)"/></marker><marker id="achem-6-glucose-strip-ar-reds" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" style="fill:var(--fig-red)"/></marker></defs>
+  <circle cx="190.0" cy="150.0" r="62.0" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 3"/>
+  <circle cx="400.0" cy="150.0" r="62.0" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 3"/>
+  <path d="M180 88 A62 62 0 0 0 180 212" style="fill:none;stroke:var(--fig-blue);stroke-width:2.2;stroke-linejoin:round" marker-end="url(#achem-6-glucose-strip-ar-blue)"/>
+  <path d="M200 212 A62 62 0 0 0 200 88" style="fill:none;stroke:var(--fig-blue);stroke-width:2.2;stroke-linejoin:round" marker-end="url(#achem-6-glucose-strip-ar-blue)"/>
+  <text x="190.0" y="78.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);font-weight:600">GOx-FAD</text>
+  <text x="190.0" y="232.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);font-weight:600">GOx-FADH₂</text>
+  <path d="M40 110 Q110 112 132 142" style="fill:none;stroke:var(--fig-green);stroke-width:1.8;stroke-linejoin:round"/>
+  <path d="M132 158 Q110 188 40 196" style="fill:none;stroke:var(--fig-green);stroke-width:1.8;stroke-linejoin:round" marker-end="url(#achem-6-glucose-strip-ar-green)"/>
+  <text x="36.0" y="100.0" text-anchor="start" style="font-size:13px;fill:var(--fig-green);font-weight:600">포도당</text>
+  <text x="36.0" y="216.0" text-anchor="start" style="font-size:13px;fill:var(--fig-green);font-weight:600">글루코노락톤</text>
+  <path d="M390 88 A62 62 0 0 0 390 212" style="fill:none;stroke:var(--fig-violet);stroke-width:2.2;stroke-linejoin:round" marker-end="url(#achem-6-glucose-strip-ar-violet)"/>
+  <path d="M410 212 A62 62 0 0 0 410 88" style="fill:none;stroke:var(--fig-violet);stroke-width:2.2;stroke-linejoin:round" marker-end="url(#achem-6-glucose-strip-ar-violet)"/>
+  <text x="400.0" y="62.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);font-weight:600">2 [Fe(CN)₆]³⁻</text>
+  <text x="400.0" y="78.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-muted)">매개체 산화형</text>
+  <text x="400.0" y="232.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);font-weight:600">2 [Fe(CN)₆]⁴⁻</text>
+  <text x="400.0" y="248.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-muted)">매개체 환원형</text>
+  <text x="295.0" y="146.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-red);font-weight:600">2e⁻</text>
+  <line x1="277.0" y1="156.0" x2="313.0" y2="156.0" style="stroke:var(--fig-red);stroke-width:1.6;fill:none" marker-end="url(#achem-6-glucose-strip-ar-red)"/>
+  <text x="295.0" y="176.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-muted)">+ 2H⁺</text>
+  <rect x="520.0" y="50.0" width="22.0" height="210.0" rx="0" style="fill:var(--fig-muted);stroke:var(--fig-ink);stroke-width:1.4"/>
+  <text x="531.0" y="278.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-ink);font-weight:600">탄소 작업 전극</text>
+  <text x="514.0" y="154.0" text-anchor="end" style="font-size:13px;fill:var(--fig-red);font-weight:600">2e⁻</text>
+  <line x1="466.0" y1="166.0" x2="518.0" y2="166.0" style="stroke:var(--fig-red);stroke-width:1.8;fill:none" marker-end="url(#achem-6-glucose-strip-ar-red)"/>
+  <text x="493.0" y="184.0" text-anchor="middle" style="font-size:11px;fill:var(--fig-muted)">전극 표면에서</text>
+  <text x="493.0" y="198.0" text-anchor="middle" style="font-size:11px;fill:var(--fig-muted)">재산화</text>
+  <path d="M542.0 70.0 L620.0 70.0 L620.0 110.0" style="fill:none;stroke:var(--fig-red);stroke-width:1.8;stroke-linejoin:miter" marker-end="url(#achem-6-glucose-strip-ar-red)"/>
+  <circle cx="620.0" cy="126.0" r="13.0" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.6"/>
+  <text x="620.0" y="131.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:600">A</text>
+  <path d="M620.0 139.0 L620.0 230.0 L560.0 230.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4;stroke-linejoin:miter"/>
+  <text x="634.0" y="70.0" text-anchor="start" style="font-size:12px;fill:var(--fig-red)">e⁻ → 외부 회로</text>
+  <text x="640.0" y="160.0" text-anchor="start" style="font-size:13px;fill:var(--fig-ink);font-weight:600">전류 ∝</text>
+  <text x="640.0" y="178.0" text-anchor="start" style="font-size:13px;fill:var(--fig-ink);font-weight:600">포도당 농도</text>
+  <text x="566.0" y="246.0" text-anchor="start" style="font-size:11px;fill:var(--fig-muted)">기준(겸 보조) 전극으로</text>
+  <text x="40.0" y="320.0" text-anchor="start" style="font-size:13px;fill:var(--fig-ink);font-weight:600">띠의 단면(모식도, 두께 과장)</text>
+  <rect x="80.0" y="440.0" width="560.0" height="22.0" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-ink);stroke-width:1.4"/>
+  <rect x="200.0" y="428.0" width="150.0" height="12.0" rx="0" style="fill:var(--fig-muted);stroke:var(--fig-ink);stroke-width:1.2"/>
+  <rect x="390.0" y="428.0" width="150.0" height="12.0" rx="0" style="fill:var(--fig-muted);stroke:var(--fig-ink);stroke-width:1.2"/>
+  <rect x="190.0" y="414.0" width="360.0" height="14.0" rx="0" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
+  <rect x="80.0" y="370.0" width="100.0" height="70.0" rx="0" style="fill:var(--fig-soft-violet);stroke:var(--fig-ink);stroke-width:1.2"/>
+  <rect x="560.0" y="370.0" width="80.0" height="70.0" rx="0" style="fill:var(--fig-soft-violet);stroke:var(--fig-ink);stroke-width:1.2"/>
+  <rect x="80.0" y="356.0" width="560.0" height="14.0" rx="0" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.4"/>
+  <line x1="30.0" y1="394.0" x2="176.0" y2="394.0" style="stroke:var(--fig-red);stroke-width:2;fill:none" marker-end="url(#achem-6-glucose-strip-ar-red)"/>
+  <text x="30.0" y="388.0" text-anchor="start" style="font-size:12px;fill:var(--fig-red)">피 약 1 µL</text>
+  <text x="370.0" y="396.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-muted)">모세관 통로</text>
+  <text x="275.0" y="480.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-ink)">작업 전극(탄소)</text>
+  <text x="465.0" y="480.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-ink)">기준(겸 보조) 전극</text>
+  <line x1="275.0" y1="466.0" x2="275.0" y2="442.0" style="stroke:var(--fig-muted);stroke-width:1;fill:none"/>
+  <line x1="465.0" y1="466.0" x2="465.0" y2="442.0" style="stroke:var(--fig-muted);stroke-width:1;fill:none"/>
+  <text x="650.0" y="455.0" text-anchor="start" style="font-size:12px;fill:var(--fig-ink)">플라스틱 기판</text>
+  <text x="650.0" y="367.0" text-anchor="start" style="font-size:12px;fill:var(--fig-ink)">덮개</text>
+  <text x="650.0" y="410.0" text-anchor="start" style="font-size:12px;fill:var(--fig-ink)">간격재</text>
+  <text x="560.0" y="348.0" text-anchor="end" style="font-size:12px;fill:var(--fig-green)">효소(GOx)·매개체 층</text>
+  <line x1="520.0" y1="352.0" x2="520.0" y2="414.0" style="stroke:var(--fig-green);stroke-width:1;fill:none"/>
+</svg>
