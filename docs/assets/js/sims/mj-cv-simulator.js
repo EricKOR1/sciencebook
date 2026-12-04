@@ -1,7 +1,7 @@
 /* 분석화학 6 ⑧: 순환 전압전류 곡선 시뮬레이터 — 유한 차분 확산 + 버틀러–볼머 경계 조건 + EC + 보정 안 된 저항 */
 Sims.register('mj-cv-simulator', {
   title: '순환 전압전류 곡선 시뮬레이터',
-  caption: '환원형 R만 녹아 있는 용액에서 E°′ − 0.4 V부터 양의 방향으로 훑었다가 E°′ + 0.4 V에서 되돌아오는 곡선을 확산 방정식(평면 전극, 유한 차분)과 버틀러–볼머 경계 조건으로 계산한다. k°를 줄이거나 v를 키우면 봉우리 간격이 57/n mV에서 벌어지고(가역 → 준가역 → 비가역), 뒤따르는 반응의 속도 상수 k_c를 키우면 역방향 봉우리가 줄었다가 v를 키우면 되살아난다. R_u를 키우면 준가역처럼 간격이 벌어진다. 주사 속도를 바꿀 때마다 오른쪽에 |i_pa| 대 v^(1/2) 점이 쌓인다. 기본값은 예제 11의 조건(A = 0.0707 cm², E°′ = 0.435 V)이며, 산화·환원형의 확산 계수는 같고 이중층 충전 전류는 넣지 않았다. 전류 비는 니콜슨의 경험식으로 바탕선을 보정해 계산한다. 전류 부호는 IUPAC(산화 +).',
+  caption: '환원형 R만 녹아 있는 용액에서 E°′ − 0.4 V부터 양의 방향으로 훑었다가 E°′ + 0.4 V에서 되돌아오는 곡선을 확산 방정식(평면 전극, 유한 차분)과 버틀러–볼머 경계 조건으로 계산한다. k°를 줄이거나 v를 키우면 봉우리 간격이 57/n mV에서 벌어지고(가역 → 준가역 → 비가역), 뒤따르는 반응의 속도 상수 k_c를 키우면 역방향 봉우리가 줄었다가 v를 키우면 되살아난다. R_u를 키우면 준가역처럼 간격이 벌어진다. 주사 속도를 바꿀 때마다 오른쪽에 |i_pa| 대 v^(1/2) 점이 쌓인다. 기본값은 예제 11의 조건(A = 0.0707 cm², E°′ = 0.435 V)이며, 산화·환원형의 확산 계수는 같고 이중층 충전 전류는 넣지 않았다. 역방향 봉우리 전류는 정방향 주사를 계속했을 때의 꼬리를 바탕선으로 삼아 잰다. 전류 부호는 IUPAC(산화 +).',
   init: function (api) {
     var F = 96485.332, RT = 8.314462 * 298.15, f = F / RT, A = 0.0707, E0 = 0.435;
     var st = { lv: -1, c: 2.0, lD: Math.log10(2.4e-5), n: 1, lk: 0, alpha: 0.5, kc: 0, Ru: 0 };
@@ -29,7 +29,7 @@ Sims.register('mj-cv-simulator', {
     // ── 유한 차분 풀이 (확장 격자, 후진 오일러, 표면 3점 기울기)
     function simulate(p) {
       var v = p.v, D = p.D, c = p.c * 1e-6, n = p.n, k0 = p.k0, al = p.alpha, kc = p.kc, Ru = p.Ru;
-      var Es = E0 - 0.4, Esw = E0 + 0.4, dE = 5e-4, nseg = Math.round((Esw - Es) / dE), nstep = 2 * nseg + 1;
+      var Es = E0 - 0.4, Esw = E0 + 0.4, dir2 = p.cont ? 1 : -1, dE = 5e-4, nseg = Math.round((Esw - Es) / dE), nstep = 2 * nseg + 1;
       var dt = dE / v, ttot = dt * nstep, L = Math.sqrt(D / (f * v)), h0 = 0.005 * L;
       if (kc > 0) h0 = Math.min(h0, 0.05 * Math.sqrt(D / kc));
       var xmax = 6 * Math.sqrt(D * ttot), gam = 1.04, x = [0, h0], hh = h0;
@@ -62,7 +62,7 @@ Sims.register('mj-cv-simulator', {
       var bO = w0 + w1 * QO[0] + w2 * QO[1], bR = w0 + w1 * QR[0] + w2 * QR[1];
       var E = new Float64Array(nstep), I = new Float64Array(nstep), iprev = 0, nFA = n * F * A;
       for (var s = 0; s < nstep; s++) {
-        var Eapp = s <= nseg ? Es + s * dE : Esw - (s - nseg) * dE;
+        var Eapp = s <= nseg ? Es + s * dE : Esw + dir2 * (s - nseg) * dE;
         for (var i3 = 0; i3 < m; i3++) { rO[i3] = cO[i3 + 1]; rR[i3] = cR[i3 + 1]; }
         rR[m - 1] += dt * b[m - 1] * c;
         solve(fO, rO, PO); solve(fR, rR, PR);
@@ -96,14 +96,14 @@ Sims.register('mj-cv-simulator', {
       function fine(j) { if (j < 2 || j > E.length - 3) return [E[j], I[j]]; var y0 = I[j - 1], y1 = I[j], y2 = I[j + 1], d = y0 - 2 * y1 + y2; if (d === 0) return [E[j], I[j]]; var t = 0.5 * (y0 - y2) / d, h = E[j + 1] - E[j]; return [E[j] + t * h, y1 - 0.25 * (y0 - y2) * t]; }
       var pa = fine(ja), pc = fine(jc);
       var edgeA = ja >= k - 2, edgeC = jc >= E.length - 3;
-      // 니콜슨 경험식: |ipc/ipa| = (ipc)0/ipa + 0.485 (isp)0/ipa + 0.086
-      var ratio = (-pc[1]) / pa[1] + 0.485 * I[k] / pa[1] + 0.086;
+      // 역방향 봉우리는 정방향을 계속 진행한 꼬리(바탕선)에서 잰다
+      var ratio = -(pc[1] - r.base[jc]) / pa[1];
       return { Epa: pa[0], ipa: pa[1], Epc: pc[0], ipc: pc[1], edgeA: edgeA, edgeC: edgeC, ratio: ratio };
     }
     var res, an, par;
     function run() {
       par = { v: Math.pow(10, st.lv), c: st.c, D: Math.pow(10, st.lD), n: st.n, k0: Math.pow(10, st.lk), alpha: st.alpha, kc: st.kc, Ru: st.Ru };
-      res = simulate(par); an = analyze(res);
+      res = simulate(par); var pc2 = Object.assign({}, par, { cont: true }); res.base = simulate(pc2).I; an = analyze(res);
       var s2 = [st.c, st.lD, st.n, st.lk, st.alpha, st.kc, st.Ru].join(',');
       if (s2 !== sig) { pts = []; sig = s2; }
       if (!an.edgeA) {

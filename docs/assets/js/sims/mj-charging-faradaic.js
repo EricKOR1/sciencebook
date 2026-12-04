@@ -29,16 +29,16 @@ Sims.register('mj-charging-faradaic', {
       return 4 * n * F * D * p.c * p.r * (0.7854 + 0.8862 * s + 0.2146 * Math.exp(-0.7823 * s));
     }
     function fmtI(a) {
-      if (a <= 0 || !isFinite(a)) return '0';
+      if (a <= 0 || !isFinite(a) || a < 1e-15) return '≈ 0';
       var u = [['A', 1], ['mA', 1e-3], ['µA', 1e-6], ['nA', 1e-9], ['pA', 1e-12]];
       for (var k = 0; k < u.length; k++) if (a >= u[k][1] * 0.9995 || k === u.length - 1) {
-        var v = a / u[k][1]; if (v < 1e-3) return a.toExponential(1) + ' A';
+        var v = a / u[k][1]; if (v < 1e-2) return '≈ 0';
         return (v >= 100 ? v.toFixed(0) : v >= 10 ? v.toFixed(1) : v.toFixed(2)) + ' ' + u[k][0];
       }
     }
     function fmtT(t) { return t < 1e-3 ? (t * 1e6).toFixed(t * 1e6 < 10 ? 1 : 0) + ' µs' : t < 1 ? (t * 1e3).toFixed(t * 1e3 < 10 ? 2 : 1) + ' ms' : t.toFixed(2) + ' s'; }
     function crossing(p) {   // i_c = i_f 가 되는 마지막 시각(그 뒤로는 패러데이 전류가 큼)
-      var lo = -9, hi = 1;
+      var lo = -7, hi = 1;
       if (ic(p, Math.pow(10, lo)) < ifa(p, Math.pow(10, lo))) return 0;
       for (var k = 0; k < 80; k++) { var m = (lo + hi) / 2, t = Math.pow(10, m); if (ic(p, t) > ifa(p, t)) lo = m; else hi = m; }
       return Math.pow(10, hi);
@@ -86,7 +86,7 @@ Sims.register('mj-charging-faradaic', {
       rIc.set(fmtI(icv)); rIf.set(fmtI(ifs));
       var ratio = ifs / icv;
       rRatio.set(!isFinite(ratio) || ratio > 1e6 ? '> 10⁶ (충전 전류 사실상 0)' : ratio >= 100 ? ratio.toFixed(0) : ratio.toPrecision(2));
-      var tx = crossing(p); rX.set(tx === 0 ? '처음부터 패러데이 전류가 큼' : fmtT(tx));
+      var tx = crossing(p); rX.set(tx === 0 ? '0.1 µs 이전' : fmtT(tx));
     }
     api.onResize(draw);
     draw();

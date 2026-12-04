@@ -1,7 +1,7 @@
 /* 분석화학 5: 산화환원 적정 곡선과 지시약 오차 탐색기 — 두 짝의 네른스트 식과 전자 균형을 엄밀히 풀어 그린 E–V 곡선 */
 Sims.register('mj-redox-titration-explorer', {
   title: '산화환원 적정 곡선과 지시약 오차 탐색기',
-  caption: '보기 조건을 고른 뒤 형식 전위, 전자 수, pH, 적정액 농도, 지시약을 바꾸어 보자. 곡선은 매 전위에서 분석물 짝(Red₁ → Ox₁ + n₁e⁻)과 적정액 짝(Ox₂ + mH⁺ + n₂e⁻ → Red₂)의 네른스트 식과 전자 균형 n₁c₁V₁·f₁ = n₂c₂V·f₂를 엄밀히 풀어 계산한다. 굵은 점은 당량점, 보라 띠는 지시약의 변색 범위 E°′_In ± 0.05916/n_In이고, 띠 가운데(E°′_In)에 이르는 부피를 종말점으로 보아 적정 오차를 낸다. 25 ℃, 분석물 0.0500 M(Sn²⁺ 보기는 0.0500 M) 50.00 mL, 반응식의 화학종 계수는 모두 1(다이크로뮴산처럼 Cr³⁺가 2개 생기는 반응은 다루지 않음), pH는 일정, 지시약이 소비하는 전자는 무시했다.',
+  caption: '보기 조건을 고른 뒤 형식 전위, 전자 수, pH, 적정액 농도, 지시약을 바꾸어 보자. 곡선은 매 전위에서 분석물 짝(Red₁ → Ox₁ + n₁e⁻)과 적정액 짝(Ox₂ + mH⁺ + n₂e⁻ → Red₂)의 네른스트 식과 전자 균형 n₁c₁V₁·f₁ = n₂c₂V·f₂를 엄밀히 풀어 계산한다. 굵은 점은 당량점, 보라 띠는 지시약의 변색 범위 E°′_In ± 0.05916/n_In이고, 띠 가운데(E°′_In)에 이르는 부피를 종말점으로 보아 적정 오차를 낸다. 25 ℃, 분석물은 어느 보기나 0.0500 M, 50.00 mL, 반응식의 화학종 계수는 모두 1(다이크로뮴산처럼 Cr³⁺가 2개 생기는 반응은 다루지 않음), pH는 일정, 지시약이 소비하는 전자는 무시했다.',
   init: function (api) {
     var K = 0.05916;
     var P = [
@@ -101,7 +101,7 @@ Sims.register('mj-redox-titration-explorer', {
       rJump.set(Elo.toFixed(3) + ' → ' + Ehi.toFixed(3) + ' V (폭 ' + (Ehi - Elo).toFixed(3) + ' V)');
       function pv(x) { return x >= Vmax ? '> ' + Vmax.toFixed(1) : x.toFixed(3); }
       var err = (Vend - Ve) / Ve * 100;
-      rInd.set((st.ind ? st.ind + ' ' : '') + 'E°′ ' + st.Ei.toFixed(2) + ' V, n = ' + st.ni + ' · 변색 ' + pv(Vs) + '~' + pv(Vf) + ' mL · 종말점 ' + pv(Vend) + ' mL · 적정 오차 ' + (Vend >= Vmax ? '+100 % 넘음' : (err >= 0 ? '+' : '−') + Math.abs(err).toPrecision(2) + ' %'));
+      rInd.set((st.ind ? st.ind + ' ' : '') + 'E°′ ' + st.Ei.toFixed(2) + ' V, n = ' + st.ni + ' · 변색 ' + pv(Vs) + '~' + pv(Vf) + ' mL · 종말점 ' + pv(Vend) + ' mL · 적정 오차 ' + (Vend >= Vmax ? '+100 % 넘음' : (Math.abs(err) < 0.001 ? '|오차| < 0.001 %' : (err >= 0 ? '+' : '−') + Math.abs(err).toPrecision(2) + ' %')));
     }
     api.onResize(draw);
     load(0);
