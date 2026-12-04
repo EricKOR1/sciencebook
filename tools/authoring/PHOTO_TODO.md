@@ -4,15 +4,15 @@
 
 | 단원 | 넣을 자리 | 검색어 또는 파일 |
 |---|---|---|
-| m1-07 | 일주 운동(북극성 둘레의 별 자취) | "star trails Polaris" |
-| m2-02 | 변성암의 엽리 | `File:Gneiss (Henry County, Virginia, USA) (49155756208).jpg` (James St. John, CC BY 2.0) |
+| m1-07 | 일주 운동(북극성 둘레의 별 자취) | "star trails Polaris" | — ✔ 넣음(m1-07-star-trails-polaris)
+| m2-02 | 변성암의 엽리 | `File:Gneiss (Henry County, Virginia, USA) (49155756208).jpg` (James St. John, CC BY 2.0) | — ✔ 넣음(m2-02-gneiss-foliation)
 | m2-02 | 광물(석영·방해석), 토양 단면, 서릿발 풍화 | "quartz crystal cluster", "calcite rhombohedron", "soil profile horizons", "frost weathering rock" |
-| m2-05 | 기공과 공변세포 현미경 사진 | `File:Stoma with Accompanying Guard Cells.jpg` (CC BY-SA 3.0), "stoma guard cells micrograph" |
-| m2-06 | 소장 융털 | "intestinal villi scanning electron micrograph" |
-| m2-08 | 안드로메다 은하 | "Andromeda Galaxy M31" |
-| m3-06 | 양파 뿌리 끝 체세포 분열(추가) | `File:Onion root mitosis.jpg` |
-| astro-1, uearth-10 | 철질 운석의 비드만슈테텐 무늬, 콘드룰 | `File:Widmanstatten patterns 1.jpg` (PD), "chondrules chondrite" |
-| astro-3, uearth-11 | 총알 은하단(암흑 물질 증거) | `File:Bullet Cluster- Searching for Primordial Antimatter (2008-bullet - 1280).jpg` (PD, NASA/CXC) |
+| m2-05 | 기공과 공변세포 현미경 사진 | `File:Stoma with Accompanying Guard Cells.jpg` (CC BY-SA 3.0), "stoma guard cells micrograph" | — ✔ 넣음(m2-05-stoma-guard-cells)
+| m2-06 | 소장 융털 | "intestinal villi scanning electron micrograph" | — ✗ 마땅한 사진 없음
+| m2-08 | 안드로메다 은하 | "Andromeda Galaxy M31" | — ✔ 넣음(m2-08-andromeda-galaxy)
+| m3-06 | 양파 뿌리 끝 체세포 분열(추가) | `File:Onion root mitosis.jpg` | — 건너뜀(같은 내용의 m3-06-onion-root-tip 이 이미 있음)
+| astro-1, uearth-10 | 철질 운석의 비드만슈테텐 무늬, 콘드룰 | `File:Widmanstatten patterns 1.jpg` (PD), "chondrules chondrite" | — ✔ 넣음(astro-1-widmanstatten-pattern; 콘드룰·uearth-10 은 못 함)
+| astro-3, uearth-11 | 총알 은하단(암흑 물질 증거) | `File:Bullet Cluster- Searching for Primordial Antimatter (2008-bullet - 1280).jpg` (PD, NASA/CXC) | — ✔ 넣음(astro-3-bullet-cluster; 적힌 파일은 X선만 있어 질량 분포가 함께 칠해진 File:1e0657 scale.jpg 로 바꿈)
 | uearth-11 | 초신성 잔해 | "Cassiopeia A Chandra" |
 | bio-3 | 식물·동물 분류군 사진 | 학명으로: "Lycopodium clavatum", "Asterias rubens" … |
 | cell-1, ubio-2 | 원형질 분리, 엽록체 전자 현미경 사진 | "plasmolysis red onion", "chloroplast TEM" |
@@ -20,11 +20,11 @@
 | ubio-10 | 꽃의 세로 단면 | "flower longitudinal section" |
 | ubio-13 | 2차 천이 | "Yellowstone 1988 fire regrowth lodgepole", "Glacier Bay succession" |
 | uchem-11 | 희생 양극, 아연 도금, 다니엘 전지 | "sacrificial anode ship hull", "galvanized steel", "Daniell cell photo" |
-| uchem-12 | 원자로 노심의 체렌코프 빛 | `File:Cerenkov Effect.jpg` (NRC, PD) |
+| uchem-12 | 원자로 노심의 체렌코프 빛 | `File:Cerenkov Effect.jpg` (NRC, PD) | — ✔ 넣음(uchem-12-cherenkov-glow)
 | ubio-3 | 엽록체·틸라코이드 전자 현미경 사진 | "chloroplast transmission electron micrograph" |
 | ubio-4 | 세포질 분열, 암세포 | "cytokinesis cleavage furrow", "HeLa cells" |
 | 2-1 | 분광기, 수소 방전관 | "hydrogen discharge tube spectrum" |
-| earth-3 | 금성의 위상 실사진, 금환 일식 | "phases of Venus photograph", "annular solar eclipse" |
+| earth-3 | 금성의 위상 실사진, 금환 일식 | "phases of Venus photograph", "annular solar eclipse" | — ✗ 마땅한 사진 없음(금성 위상 실사진 없음, 금환 일식은 시도 못 함)
 
 ## 사진 검수 때 확인할 것 (담당들이 남긴 것)
 
@@ -64,13 +64,13 @@
 
 | 단원 | 넣을 자리 | 검색어 또는 파일 |
 |---|---|---|
-| 5-1 | 지의류의 반작용(바위 위 지의류) | `File:Rock covered with multicolored patches of lichen.jpg` (CC BY-SA 4.0) |
-| 5-2 | 생태 통로, 외래종, 산불 뒤의 숲 | `File:Peter Lougheed Wildlife Overpass 01.jpg` (CC BY 4.0), "American bullfrog Lithobates catesbeianus", "forest regeneration after wildfire" |
-| 3-5 | 원형질 분리, 효소 입체 구조 | `File:Plasmolysis.gif` (CC0) 또는 `File:Plasmolysis of red onion (Allium cepa) cells.jpg` (CC BY 4.0), `File:Hexokinase induced fit.svg` (CC BY 4.0) |
-| earth-1 | 황사, 엘니뇨 수온 편차, 온대 저기압·전선 구름띠, 태풍의 눈, 우박, 용승 | "Asian dust storm satellite", "El Nino sea surface temperature anomaly map", "extratropical cyclone satellite image", "typhoon eye satellite", "hailstones", "coastal upwelling chlorophyll satellite" |
-| earth-2 | 부정합·퇴적 구조·습곡·단층 노두, 변성암·화성암 표본, 한반도 지질 명소 | "angular unconformity outcrop", "Siccar Point", "ripple marks rock", "mud cracks fossil", "cross bedding sandstone", "fold outcrop anticline", "normal fault outcrop", "gneiss foliation", "Jusangjeolli columnar joint Jeju", "Seongsan Ilchulbong tuff cone", "Chaeseokgang", "Hantangang basalt", "Gosu cave Danyang" |
-| esys-1 | 호상 철광층, 순상·성층 화산, 화산 분출물, 암석 박편, 열수 분출공 | "banded iron formation", "Mauna Loa shield volcano", "stratovolcano Mount Fuji", "volcanic bomb", "pumice", "porphyritic texture thin section", "black smoker hydrothermal vent" |
-| esys-2 | 너울·풍랑, 이안류, 쓰나미, 조석 간만의 차, 갯벌, 곶과 만 | "ocean swell", "rip current aerial", "2011 Tohoku tsunami wave", "Bay of Fundy high low tide", "Korea west coast tidal flat low tide", "Suncheon Bay tidal flat", "headland erosion sea stack" |
+| 5-1 | 지의류의 반작용(바위 위 지의류) | `File:Rock covered with multicolored patches of lichen.jpg` (CC BY-SA 4.0) | — ✔ 넣음(5-1-lichen-on-rock)
+| 5-2 | 생태 통로, 외래종, 산불 뒤의 숲 | `File:Peter Lougheed Wildlife Overpass 01.jpg` (CC BY 4.0), "American bullfrog Lithobates catesbeianus", "forest regeneration after wildfire" | — ✔ 넣음(5-2-wildlife-overpass; 외래종·산불 뒤 숲은 못 함)
+| 3-5 | 원형질 분리, 효소 입체 구조 | `File:Plasmolysis.gif` (CC0) 또는 `File:Plasmolysis of red onion (Allium cepa) cells.jpg` (CC BY 4.0), `File:Hexokinase induced fit.svg` (CC BY 4.0) | — ✔ 넣음(3-5-onion-plasmolysis)
+| earth-1 | 황사, 엘니뇨 수온 편차, 온대 저기압·전선 구름띠, 태풍의 눈, 우박, 용승 | "Asian dust storm satellite", "El Nino sea surface temperature anomaly map", "extratropical cyclone satellite image", "typhoon eye satellite", "hailstones", "coastal upwelling chlorophyll satellite" | — ✔ 넣음(earth-1-asian-dust-satellite; 나머지 항목은 못 함)
+| earth-2 | 부정합·퇴적 구조·습곡·단층 노두, 변성암·화성암 표본, 한반도 지질 명소 | "angular unconformity outcrop", "Siccar Point", "ripple marks rock", "mud cracks fossil", "cross bedding sandstone", "fold outcrop anticline", "normal fault outcrop", "gneiss foliation", "Jusangjeolli columnar joint Jeju", "Seongsan Ilchulbong tuff cone", "Chaeseokgang", "Hantangang basalt", "Gosu cave Danyang" | — ✔ 넣음(earth-2-siccar-point-unconformity; 나머지 항목은 못 함)
+| esys-1 | 호상 철광층, 순상·성층 화산, 화산 분출물, 암석 박편, 열수 분출공 | "banded iron formation", "Mauna Loa shield volcano", "stratovolcano Mount Fuji", "volcanic bomb", "pumice", "porphyritic texture thin section", "black smoker hydrothermal vent" | — ✔ 넣음(esys-1-banded-iron-formation; 나머지 항목은 못 함)
+| esys-2 | 너울·풍랑, 이안류, 쓰나미, 조석 간만의 차, 갯벌, 곶과 만 | "ocean swell", "rip current aerial", "2011 Tohoku tsunami wave", "Bay of Fundy high low tide", "Korea west coast tidal flat low tide", "Suncheon Bay tidal flat", "headland erosion sea stack" | — ✔ 넣음(esys-2-fundy-high-low-tide; 나머지 항목은 못 함)
 | esys-3 | 안개·구름의 종류, 눈 결정·우박, 산을 넘는 구름, 토네이도(받아 둔 원본: ph-earth-b/raw-tornado.png) | "radiation fog valley", "advection fog sea", "stratus cloud layer", "cirrus", "nimbostratus", "snowflake micrograph", "hailstone cross section", "orographic cloud" |
 
 ## 못 찾은 자리(계속 — 일반지구과학·통합과학 지구 단원)
@@ -85,9 +85,9 @@
 | uearth-8 | 온대 저기압 위성 영상, 스콜선, 토네이도, 슈퍼셀, 용오름, 다운버스트, 태풍의 눈, 관측 기구, 해풍 전선 | "extratropical cyclone satellite comma cloud", "squall line radar", "tornado Oklahoma", "supercell thunderstorm mesocyclone", "waterspout", "microburst", "typhoon eye ISS", "radiosonde launch", "weather radar dome", "sea breeze front cumulus" |
 | uearth-9 | 빙하 코어, 나이테, 유공충, 석순 단면, 해빙 감소, 해수면 상승, 산호 백화, 영구 동토 | "ice core section annual layers", "tree ring cross section", "foraminifera SEM", "stalagmite cross section", "Arctic sea ice minimum 1979 2012", "coastal flooding king tide", "coral bleaching", "thawing permafrost" |
 | 3-1 | 카르스트 지형 전경·돌리네, 태풍 위성 사진 | "karst landscape doline", "typhoon satellite eye" |
-| 3-2 | 열곡대, 습곡 산맥, 해구, 화산재·분출, 화산 이류, 지열 발전소, 지진 피해, 백두산 천지 | "East African Rift", "Thingvellir rift Iceland", "Himalaya aerial", "Andes subduction volcano", "Japan Trench bathymetry", "Eyjafjallajökull ash plume 2010", "Pinatubo 1991 eruption", "Nevado del Ruiz lahar Armero", "geothermal power plant Iceland Nesjavellir", "Pohang earthquake 2017 damage", "Baekdu Heaven Lake" |
-| 5-3 | 사막화, 황사, 녹색 장벽, 산호 백화, 해빙 감소, 엘니뇨 수온, 마우나로아 관측소 | "Sahel desertification", "Asian dust storm satellite", "Great Green Wall", "coral bleaching", "Arctic sea ice minimum", "El Nino 1997 SST anomaly", "Mauna Loa Observatory" |
-| m3-07 | 지진 해일, 액상화, 산사태, 태풍의 눈, 도시 침수, 가뭄, 화산재, 면진 장치 | "2011 Tohoku tsunami aerial", "soil liquefaction", "landslide aerial", "typhoon eye satellite", "urban flooding", "drought reservoir", "volcanic ash fall", "seismic base isolation bearing" |
+| 3-2 | 열곡대, 습곡 산맥, 해구, 화산재·분출, 화산 이류, 지열 발전소, 지진 피해, 백두산 천지 | "East African Rift", "Thingvellir rift Iceland", "Himalaya aerial", "Andes subduction volcano", "Japan Trench bathymetry", "Eyjafjallajökull ash plume 2010", "Pinatubo 1991 eruption", "Nevado del Ruiz lahar Armero", "geothermal power plant Iceland Nesjavellir", "Pohang earthquake 2017 damage", "Baekdu Heaven Lake" | — ✔ 넣음(3-2-eyjafjallajokull-ash-plume; 나머지 항목은 못 함)
+| 5-3 | 사막화, 황사, 녹색 장벽, 산호 백화, 해빙 감소, 엘니뇨 수온, 마우나로아 관측소 | "Sahel desertification", "Asian dust storm satellite", "Great Green Wall", "coral bleaching", "Arctic sea ice minimum", "El Nino 1997 SST anomaly", "Mauna Loa Observatory" | — ✔ 넣음(5-3-coral-bleaching, 5-3-arctic-sea-ice-minimum)
+| m3-07 | 지진 해일, 액상화, 산사태, 태풍의 눈, 도시 침수, 가뭄, 화산재, 면진 장치 | "2011 Tohoku tsunami aerial", "soil liquefaction", "landslide aerial", "typhoon eye satellite", "urban flooding", "drought reservoir", "volcanic ash fall", "seismic base isolation bearing" | — ✔ 넣음(m3-07-tsunami-otsuchi, m3-07-typhoon-eye; 액상화 사진은 받아 두었으나 단원당 2장 제한으로 넣지 않음)
 
 ### 검수 때 확인할 것(추가)
 
@@ -102,9 +102,9 @@
 
 | 단원 | 넣을 자리 | 검색어 또는 파일 |
 |---|---|---|
-| 4-2 | 회색가지나방(밝은형·검은형), 무당벌레 무늬 변이, 양배추 품종(인위 선택), 항생제 내성 디스크 확산 | `File:Lichte en zwarte versie berkenspanner.jpg` (CC BY-SA 3.0), "Biston betularia carbonaria", "Harmonia axyridis color forms", "Brassica oleracea cultivars", "disk diffusion antibiotic susceptibility" |
-| ubio-8 | 틱타알릭 화석, 성 선택(공작) | `File:Tiktaalik roseae (fish to amphibian transitional fossil) … 2 (49755646886).jpg` (James St. John, CC BY 2.0), "Tiktaalik roseae fossil", "peacock display" |
-| 4-1 | 고성 공룡 발자국 | `File:GoseongJin15.jpg` 등 GoseongJin 연작 (CC BY-SA 3.0 — 어느 장에 발자국이 잘 보이는지 확인 필요) |
+| 4-2 | 회색가지나방(밝은형·검은형), 무당벌레 무늬 변이, 양배추 품종(인위 선택), 항생제 내성 디스크 확산 | `File:Lichte en zwarte versie berkenspanner.jpg` (CC BY-SA 3.0), "Biston betularia carbonaria", "Harmonia axyridis color forms", "Brassica oleracea cultivars", "disk diffusion antibiotic susceptibility" | — ✔ 넣음(4-2-peppered-moth-forms)
+| ubio-8 | 틱타알릭 화석, 성 선택(공작) | `File:Tiktaalik roseae (fish to amphibian transitional fossil) … 2 (49755646886).jpg` (James St. John, CC BY 2.0), "Tiktaalik roseae fossil", "peacock display" | — ✔ 넣음(ubio-8-tiktaalik-fossil)
+| 4-1 | 고성 공룡 발자국 | `File:GoseongJin15.jpg` 등 GoseongJin 연작 (CC BY-SA 3.0 — 어느 장에 발자국이 잘 보이는지 확인 필요) | — ✔ 넣음(4-1-goseong-dinosaur-tracks)
 
 ### 검수 때 확인할 것(추가)
 
