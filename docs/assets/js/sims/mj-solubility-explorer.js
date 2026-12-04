@@ -1,7 +1,7 @@
 /* 분석화학 2: 얽힌 평형의 용해도 탐색기 — 전하·질량 균형과 평형식을 수치로 풀어 정확해와 단순 근사를 나란히 비교한다 */
 Sims.register('mj-solubility-explorer', {
   title: '얽힌 평형의 용해도 탐색기 — 근사는 언제 무너지는가',
-  caption: '염을 고르고 pH·공통 이온(또는 리간드) 농도·구경꾼 염의 이온 세기를 바꾸어 보자. 실선은 전하 균형·질량 균형·평형식을 이분법으로 푼 정확해, 점선은 일반화학식 단순 근사(가수 분해·착물·이온쌍을 무시)이다. 오른쪽 표는 근사가 무시한 항이 남긴 항의 몇 %인지 보여 주며, 5 %를 넘으면 빨갛게 바뀐다. 예제 단추를 누르면 본문 예제의 조건이 들어간다. 활동도는 확장 디바이–휘켈 식(25 ℃)으로 이온 세기를 반복 계산해 넣었고, I > 0.1에서는 식의 적용 범위를 벗어난다. CaF⁺·CaOH⁺·고차 클로로 착물·완충 성분 자신의 이온은 넣지 않았다.',
+  caption: '염을 고르고 pH·공통 이온(또는 리간드) 농도·구경꾼 염의 이온 세기를 바꾸어 보자. 실선은 전하 균형·질량 균형·평형식을 이분법으로 푼 정확해, 점선은 일반화학식 단순 근사(가수 분해·착물·이온쌍을 무시)이다. 옆(좁은 화면에서는 아래)의 표는 근사가 무시한 항이 남긴 항의 몇 %인지 보여 주며, 5 %를 넘으면 빨갛게 바뀐다. 예제 단추를 누르면 본문 예제의 조건이 들어간다. 활동도는 확장 디바이–휘켈 식(25 ℃)으로 이온 세기를 반복 계산해 넣었고, I > 0.1에서는 식의 적용 범위를 벗어난다. CaF⁺·CaOH⁺·고차 클로로 착물·완충 성분 자신의 이온은 넣지 않았다. 낮은 pH에서 방해석처럼 s가 1 M를 넘는 구간은 용액이 될 수 없는 농도이므로 붉게 칠해 의미 없는 영역으로 표시했다.',
   init: function (api) {
     var LN10 = Math.LN10, Kw = 1e-14;
     function G(z, a, I, on) { if (!on || I <= 0) return 1; var r = Math.sqrt(I); return Math.pow(10, -0.509 * z * z * r / (1 + a / 305 * r)); }
@@ -179,7 +179,7 @@ Sims.register('mj-solubility-explorer', {
       var sup = { '-': '⁻', '0': '⁰', '1': '¹', '2': '²', '3': '³', '4': '⁴', '5': '⁵', '6': '⁶', '7': '⁷', '8': '⁸', '9': '⁹' };
       return m.toFixed(d) + '×10' + String(e).split('').map(function (ch) { return sup[ch]; }).join('');
     }
-    function pct(v) { return v * 100 < 0.01 ? (v * 100).toExponential(1).replace('-', '−') + ' %' : (v * 100 < 10 ? (v * 100).toFixed(2) : (v * 100).toPrecision(3)) + ' %'; }
+    function pct(v) { return v * 100 < 0.01 ? (v * 100).toExponential(1).replace('-', '−') + ' %' : v * 100 >= 1000 ? sci(v * 100, 2) + ' %' : (v * 100 < 10 ? (v * 100).toFixed(2) : (v * 100).toPrecision(3)) + ' %'; }
 
     /* ── 그리기 ── */
     function xRange() { var S = SALTS[st.salt]; return S.x === 'pH' ? [0, 14] : S.x === 'lc' ? [-6, 0] : [0, 0.1]; }
@@ -231,6 +231,13 @@ Sims.register('mj-solubility-explorer', {
         ctx.stroke(); ctx.setLineDash([]);
       }
       ctx.save(); ctx.beginPath(); ctx.rect(L, Tp - 2, R - L, B - Tp + 4); ctx.clip();
+      // s > 1 M 인 구간(낮은 pH 의 방해석 등): 용액이 될 수 없는 농도이므로 의미 없는 영역으로 칠한다
+      var over = ex.filter(function (p) { return p[1] > 0; }), oxa = null, oxb = null;
+      if (over.length) {
+        var hx = (xr[1] - xr[0]) / N / 2;
+        oxa = Math.max(xr[0], over[0][0] - hx); oxb = Math.min(xr[1], over[over.length - 1][0] + hx);
+        ctx.globalAlpha = 0.14; ctx.fillStyle = T.figRed; ctx.fillRect(sx(oxa), Tp, sx(oxb) - sx(oxa), B - Tp); ctx.globalAlpha = 1;
+      }
       line(ap, T.figAmber, [6, 4], 2); line(ex, T.figBlue, [], 2.6);
       // 현재 조건 점
       var xn = S.x === 'pH' ? cur.pH : xNow();
@@ -242,6 +249,12 @@ Sims.register('mj-solubility-explorer', {
       }
       ctx.restore();
       ctx.strokeStyle = T.figMuted; ctx.lineWidth = 1; ctx.strokeRect(L, Tp, R - L, B - Tp);
+      if (oxa != null) {
+        var oy = Math.min(B - 30, Math.max(Tp + 40, (sy(0) + B) / 2));
+        ctx.font = '600 11px ' + T.fontBody; ctx.fillStyle = T.figRed; ctx.textAlign = oxa > xr[0] ? 'right' : 'left';
+        var ox = oxa > xr[0] ? sx(oxb) - 4 : sx(oxa) + 4;
+        ctx.fillText('s > 1 M: 의미 없는 영역', ox, oy); ctx.font = '11px ' + T.fontBody; ctx.fillText('(용액이 될 수 없는 농도)', ox, oy + 14); ctx.textAlign = 'left';
+      }
       // 범례
       ctx.font = '11px ' + T.fontBody; var lx = R - 150, ly = Tp + 14;
       ctx.fillStyle = T.figPanel; ctx.fillRect(lx - 6, ly - 11, 152, 36);

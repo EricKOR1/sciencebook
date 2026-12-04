@@ -116,7 +116,7 @@ Sims.register('mj-monochromator-explorer', {
       ctx.strokeStyle = T.rule; ctx.lineWidth = 1;
       [0, 0.25, 0.5, 0.75, 1.0].forEach(function (a) { line(L, sy(a), R, sy(a), T.figLine, 0.6); txt(a.toFixed(2), L - 6, sy(a) + 4, T.figMuted, 'right', 11); });
       var tk = span > 15 ? 10 : span > 7 ? 5 : span > 3 ? 2 : 1;
-      for (var x = -Math.floor(span / tk) * tk; x <= span; x += tk) txt((c.lam + x).toFixed(span > 7 ? 0 : 1), sx(x), B + 15, T.figMuted, 'center', 11);
+      for (var x = -Math.floor(span / tk) * tk; x < span - 1e-9; x += tk) txt((c.lam + x).toFixed(span > 7 ? 0 : 1), sx(x), B + 15, T.figMuted, 'center', 11);
       txt('파장 (nm)', (L + R) / 2, B + 30, T.figInk, 'center', 12);
       ctx.save(); ctx.translate(r.x + 10, (Tp + B) / 2); ctx.rotate(-Math.PI / 2); txt('흡광도', 0, 0, T.figInk, 'center', 12); ctx.restore();
       // 출구 띠(삼각형, 높이 1 = 상대값)

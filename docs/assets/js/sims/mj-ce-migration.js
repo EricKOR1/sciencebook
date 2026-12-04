@@ -3,7 +3,7 @@ Sims.register('mj-ce-migration', {
   title: '모세관 전기 영동 — pH·전압·벽 처리에 따른 이동 순서',
   caption: '완충 용액 pH를 낮추어 전기 삼투 흐름이 줄어드는 것과 약산·약염기의 전하가 바뀌는 것을 보고, 벽을 양이온성 덮개로 바꾸고 극성을 뒤집어 무기 음이온을 검출해 보자. ' +
     'μ_eo는 실라놀 해리를 pK_a 6.0인 S자 곡선 5.0×10⁻⁴/(1 + 10^(6.0 − pH)) cm²/(V·s)로 둔 모형이고, 양이온성 덮개는 pH와 무관하게 −4.0×10⁻⁴로 둔다. ' +
-    '분석물의 이동도와 D = 1.0×10⁻⁹ m²/s는 모의 값이며, 약산(pK_a 4.8)·약염기(짝산 pK_a 9.0)의 μ_ep는 이온형 분율로 가중했다. 봉우리 너비는 확산만 고려한 w = 4t/√N이다(그 밖의 넓어짐은 무시). ' +
+    '분석물의 이동도와 D = 1.0×10⁻⁹ m²/s는 모의 값이며, 약산(pK_a 4.8)·약염기(짝산 pK_a 9.0)의 μ_ep는 이온형 분율로 가중했다. 봉우리 너비는 확산만 고려한 w = 4t/√N이다(그 밖의 넓어짐은 무시). 60 min 안에 검출기에 오지 않는 성분은 검출 안 됨으로 표시한다. ' +
     'pH 10, 25 kV, L_t 60 cm, L_d 50 cm, 맨 실리카·정상 극성에서 예제 8의 값(2.50, 4.00, 6.67 min, 무기 음이온은 검출 안 됨)이 나온다.',
   init: function (api) {
     var AN = [
@@ -14,6 +14,7 @@ Sims.register('mj-ce-migration', {
       { n: '무기 음이온', s: '음', c: 'figViolet', mu: function () { return -6.0; } },
     ];
     var D = 1.0e-9;
+    var TMAX = 60;   // 분석 시간 창(min): 이보다 늦게 오는 성분은 검출 안 됨으로 처리
     var st = { pH: 10, V: 25, Lt: 60, Ld: 50, coat: false, rev: false, tau: 0, playing: false };
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.55 : 0.78; }, label: '모세관 속 띠의 이동, 속도 화살표와 전기 영동도' });
     var ctx = cv.ctx;
@@ -38,6 +39,7 @@ Sims.register('mj-ce-migration', {
         var ep = a.mu(st.pH), app = ep + eo;
         var u = sgn * app * 1e-4 * st.V * 1000 / st.Lt;   // cm/s, 검출기 쪽이 +
         var o = { a: a, ep: ep, app: app, u: u, det: u > 1e-9 };
+        if (o.det && st.Ld / u / 60 > TMAX) { o.det = false; o.slow = true; }
         if (o.det) {
           o.t = st.Ld / u / 60;
           o.N = Math.abs(app) * 1e-8 * st.V * 1000 * (st.Ld / st.Lt) / (2 * D);
@@ -131,7 +133,7 @@ Sims.register('mj-ce-migration', {
         var line = 'μ_ep ' + fmt(o.ep) + '  μ_app ' + fmt(o.app);
         if (!narrow) ctx.fillText(line, tx, y + 6);
         ctx.fillStyle = o.det ? T.figInk : T.figRed;
-        var line2 = o.det ? ('t = ' + o.t.toFixed(2) + ' min, N = ' + sci(o.N)) : (o.u < 0 ? '입구로 빠져나감 — 검출 안 됨' : '움직이지 않음 — 검출 안 됨');
+        var line2 = o.det ? ('t = ' + o.t.toFixed(2) + ' min, N = ' + sci(o.N)) : (o.slow ? '너무 느림 — ' + TMAX + ' min 안에 오지 않음' : (o.u < 0 ? '입구로 빠져나감 — 검출 안 됨' : '움직이지 않음 — 검출 안 됨'));
         if (narrow) { ctx.font = '11px ' + T.fontMono; ctx.fillText(line2, 8, y + 27); } else ctx.fillText(line2, tx, y + 20);
       });
     }
@@ -174,7 +176,9 @@ Sims.register('mj-ce-migration', {
       ctx.strokeStyle = T.figAccent; ctx.setLineDash([3, 3]); ctx.beginPath(); ctx.moveTo(sx(st.tau), top); ctx.lineTo(sx(st.tau), bot); ctx.stroke(); ctx.setLineDash([]);
       var miss = R.filter(function (o) { return !o.det; }).map(function (o) { return o.a.n; });
       ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'right'; ctx.fillStyle = T.figRed;
-      if (miss.length) ctx.fillText('검출 안 됨: ' + miss.join(', '), rr - 4, top + 13);
+      var mt = '검출 안 됨: ' + miss.join(', ');
+      var crowd = ctx.measureText(mt).width + ctx.measureText('흐린 선: 끝까지 갔을 때').width + 16 > rr - l;
+      if (miss.length) ctx.fillText(mt, rr - 4, crowd ? top + 27 : top + 13);
       ctx.textAlign = 'left'; ctx.fillStyle = T.figMuted;
       ctx.fillText('흐린 선: 끝까지 갔을 때', l + 4, top + 13);
     }

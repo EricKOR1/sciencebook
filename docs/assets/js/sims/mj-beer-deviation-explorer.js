@@ -83,6 +83,7 @@ Sims.register('mj-beer-deviation-explorer', {
         var c = st.cmax * f, ai = Aideal(c), am = Ameas(c);
         line(sx(c), sy(ai), sx(c), sy(am), T.figRed, 3);
         ctx.fillStyle = T.figAccent; ctx.beginPath(); ctx.arc(sx(c), sy(am), 3.5, 0, 2 * Math.PI); ctx.fill();
+        if (ai < 1e-3) return;   // 이상 흡광도가 0에 가까우면(먼 기슭) 상대 오차를 적지 않는다
         var e = (am - ai) / ai * 100;
         txt((e >= 0 ? '+' : '−') + Math.abs(e).toFixed(1) + '%', f === 1.0 ? sx(c) - 8 : sx(c) + 8, sy(am) + (f === 1.0 ? 18 : 14), T.figRed, f === 1.0 ? 'right' : 'left', 11);
       });
@@ -98,7 +99,7 @@ Sims.register('mj-beer-deviation-explorer', {
       drawSpec(T, P.a); drawCal(T, P.b);
       var am = Ameas(st.cmax), ai = Aideal(st.cmax);
       rA.set(am.toFixed(3) + ' (이상 ' + ai.toFixed(3) + ')');
-      rE.set(((am - ai) / ai * 100).toFixed(1) + ' %');
+      rE.set(ai < 1e-3 ? '— (이상 흡광도가 거의 0)' : ((am - ai) / ai * 100).toFixed(1) + ' %');
       rC.set(st.s > 0 ? Math.log10((1 + st.s) / st.s).toFixed(2) : '없음(s = 0)');
     }
     api.onResize(draw);
