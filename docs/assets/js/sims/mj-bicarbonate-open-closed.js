@@ -129,13 +129,16 @@ Sims.register('mj-bicarbonate-open-closed', {
       var A = axes(T, r, X0, X1, H0, H1, [6.0, 6.5, 7.0, 7.5], [0, 10, 20, 30, 40, 50], 'pH', '[HCO₃⁻] (mM)',
         function (v) { return v.toFixed(1); }, function (v) { return String(v); });
       // 등 p_CO2 선: [HCO3-] = 0.03 p 10^(pH − 6.1)
-      [20, 30, 40, 50, 70].forEach(function (p) {
-        plot(A, function (x) { return SOL * p * Math.pow(10, x - PKA); }, X0, X1, T.figLine, 1.2);
-        var xl = X0 + 0.02, yl = SOL * p * Math.pow(10, X1 - PKA);
-        var xe = yl > H1 ? PKA + Math.log10(H1 / (SOL * p)) : X1;
-        ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'right';
-        ctx.fillText(p + '', A.sx(xe) - 3, A.sy(Math.min(H1, yl)) + (yl > H1 ? 12 : -4));
-      });
+      function isobar(p, col, lw, lab) {
+        plot(A, function (x) { return SOL * p * Math.pow(10, x - PKA); }, X0, X1, col, lw);
+        if (!lab) return;
+        var yl = SOL * p * Math.pow(10, X1 - PKA), top = yl > H1;
+        var xe = top ? PKA + Math.log10(H1 / (SOL * p)) : X1;
+        ctx.fillStyle = col; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'right';
+        ctx.fillText(lab, A.sx(xe) - 4, top ? A.Tp + 12 : A.sy(yl) - 4);
+      }
+      [20, 30, 40, 50, 70].forEach(function (p) { isobar(p, T.figLine, 1.2, (p === 20 || p === 70) && Math.abs(p - s.p) > 4 ? String(p) : null); });
+      isobar(s.p, T.figTeal, 2, 'p_CO₂ ' + s.p);
       ctx.fillStyle = T.figMuted; ctx.textAlign = 'left'; ctx.fillText('회색: 같은 p_CO₂ (mmHg)', A.Lx + 6, A.Tp + 14);
       // 경로
       function path(fn, col, sel) {
