@@ -6,23 +6,23 @@
 |---|---|---|
 | m1-07 | 일주 운동(북극성 둘레의 별 자취) | "star trails Polaris" | — ✔ 넣음(m1-07-star-trails-polaris)
 | m2-02 | 변성암의 엽리 | `File:Gneiss (Henry County, Virginia, USA) (49155756208).jpg` (James St. John, CC BY 2.0) | — ✔ 넣음(m2-02-gneiss-foliation)
-| m2-02 | 광물(석영·방해석), 토양 단면, 서릿발 풍화 | "quartz crystal cluster", "calcite rhombohedron", "soil profile horizons", "frost weathering rock" |
+| m2-02 | 광물(석영·방해석), 토양 단면, 서릿발 풍화 | "quartz crystal cluster", "calcite rhombohedron", "soil profile horizons", "frost weathering rock" | — 건너뜀(이미 사진 4장)
 | m2-05 | 기공과 공변세포 현미경 사진 | `File:Stoma with Accompanying Guard Cells.jpg` (CC BY-SA 3.0), "stoma guard cells micrograph" | — ✔ 넣음(m2-05-stoma-guard-cells)
 | m2-06 | 소장 융털 | "intestinal villi scanning electron micrograph" | — ✗ 마땅한 사진 없음
 | m2-08 | 안드로메다 은하 | "Andromeda Galaxy M31" | — ✔ 넣음(m2-08-andromeda-galaxy)
 | m3-06 | 양파 뿌리 끝 체세포 분열(추가) | `File:Onion root mitosis.jpg` | — 건너뜀(같은 내용의 m3-06-onion-root-tip 이 이미 있음)
 | astro-1, uearth-10 | 철질 운석의 비드만슈테텐 무늬, 콘드룰 | `File:Widmanstatten patterns 1.jpg` (PD), "chondrules chondrite" | — ✔ 넣음(astro-1-widmanstatten-pattern; 콘드룰·uearth-10 은 못 함)
 | astro-3, uearth-11 | 총알 은하단(암흑 물질 증거) | `File:Bullet Cluster- Searching for Primordial Antimatter (2008-bullet - 1280).jpg` (PD, NASA/CXC) | — ✔ 넣음(astro-3-bullet-cluster; 적힌 파일은 X선만 있어 질량 분포가 함께 칠해진 File:1e0657 scale.jpg 로 바꿈)
-| uearth-11 | 초신성 잔해 | "Cassiopeia A Chandra" |
-| bio-3 | 식물·동물 분류군 사진 | 학명으로: "Lycopodium clavatum", "Asterias rubens" … |
-| cell-1, ubio-2 | 원형질 분리, 엽록체 전자 현미경 사진 | "plasmolysis red onion", "chloroplast TEM" |
-| ubio-6 | 전사 중인 유전자, 폴리리보솜 | "Miller spread electron micrograph", "polyribosome electron micrograph" |
-| ubio-10 | 꽃의 세로 단면 | "flower longitudinal section" |
-| ubio-13 | 2차 천이 | "Yellowstone 1988 fire regrowth lodgepole", "Glacier Bay succession" |
-| uchem-11 | 희생 양극, 아연 도금, 다니엘 전지 | "sacrificial anode ship hull", "galvanized steel", "Daniell cell photo" |
+| uearth-11 | 초신성 잔해 | "Cassiopeia A Chandra" | — 건너뜀(이미 사진 4장)
+| bio-3 | 식물·동물 분류군 사진 | 학명으로: "Lycopodium clavatum", "Asterias rubens" … | — 건너뜀(이미 사진 4장)
+| cell-1, ubio-2 | 원형질 분리, 엽록체 전자 현미경 사진 | "plasmolysis red onion", "chloroplast TEM" | — 건너뜀(두 단원 모두 이미 사진 4장 이상)
+| ubio-6 | 전사 중인 유전자, 폴리리보솜 | "Miller spread electron micrograph", "polyribosome electron micrograph" | — ✗ 마땅한 사진 없음(Miller spread·폴리리보솜: 검색 결과에 해당 사진 없음)
+| ubio-10 | 꽃의 세로 단면 | "flower longitudinal section" | — 건너뜀(이미 사진 5장)
+| ubio-13 | 2차 천이 | "Yellowstone 1988 fire regrowth lodgepole", "Glacier Bay succession" | — 건너뜀(이미 사진 5장)
+| uchem-11 | 희생 양극, 아연 도금, 다니엘 전지 | "sacrificial anode ship hull", "galvanized steel", "Daniell cell photo" | — 건너뜀(이미 사진 4장)
 | uchem-12 | 원자로 노심의 체렌코프 빛 | `File:Cerenkov Effect.jpg` (NRC, PD) | — ✔ 넣음(uchem-12-cherenkov-glow)
 | ubio-3 | 엽록체·틸라코이드 전자 현미경 사진 | "chloroplast transmission electron micrograph" | — ✔ 넣음(ubio-3-chloroplast-tem)
-| ubio-4 | 세포질 분열, 암세포 | "cytokinesis cleavage furrow", "HeLa cells" |
+| ubio-4 | 세포질 분열, 암세포 | "cytokinesis cleavage furrow", "HeLa cells" | — ✗ 마땅한 사진 없음(세포질 분열: Cleavage-furrow.JPG 원본 449 px·흐림, HeLa: 받은 축소본 330 px로 너무 작음)
 | 2-1 | 분광기, 수소 방전관 | "hydrogen discharge tube spectrum" | — ✔ 넣음(2-1-hydrogen-discharge-tube)
 | earth-3 | 금성의 위상 실사진, 금환 일식 | "phases of Venus photograph", "annular solar eclipse" | — ✗ 마땅한 사진 없음(금성 위상 실사진 없음, 금환 일식은 시도 못 함) — ✔ 넣음(earth-3-annular-eclipse-sequence)
 
@@ -43,7 +43,7 @@
 
 | 단원 | 넣을 자리 | 검색어 또는 파일 |
 |---|---|---|
-| m3-02 | 층운형 구름, 눈이 뚜렷한 태풍 | "stratus cloud", "nimbostratus", "Typhoon eye Himawari" |
+| m3-02 | 층운형 구름, 눈이 뚜렷한 태풍 | "stratus cloud", "nimbostratus", "Typhoon eye Himawari" | — 건너뜀(이미 사진 4장)
 | chem-2 | 대전체에 휘는 물줄기, 물의 전기 분해 실물 | "water stream charged rod", "Hofmann voltameter" |
 | chem-3 | NO₂–N₂O₄ 의 온도별 색, 코발트 착이온의 색 변화 (`chem-3-temperature-tubes` 앞) | "nitrogen dioxide temperature equilibrium", "cobalt chloride equilibrium" | — ✔ 넣음(chem-3-no2-n2o4-temperatures; 코발트 착이온은 못 함)
 | chem-4 | 부피 플라스크·피펫 | "volumetric flask" |
@@ -84,7 +84,7 @@
 | uearth-7 | 구름 10종, 적운의 평평한 밑면, 안개, 우박·싸락눈, 푄, 페트병 구름 실험 | "cirrus clouds", "altocumulus", "nimbostratus", "stratocumulus", "cirrostratus halo", "cumulus humilis flat base", "radiation fog valley", "advection fog sea", "hailstone cross section layers", "graupel", "foehn wall cloud", "cloud in a bottle experiment" | — ✔ 넣음(uearth-7-cirrus-uncinus)
 | uearth-8 | 온대 저기압 위성 영상, 스콜선, 토네이도, 슈퍼셀, 용오름, 다운버스트, 태풍의 눈, 관측 기구, 해풍 전선 | "extratropical cyclone satellite comma cloud", "squall line radar", "tornado Oklahoma", "supercell thunderstorm mesocyclone", "waterspout", "microburst", "typhoon eye ISS", "radiosonde launch", "weather radar dome", "sea breeze front cumulus" | — ✔ 넣음(uearth-8-supercell-chaparral) — ✔ 넣음(uearth-8-supercell-tornado-colorado)
 | uearth-9 | 빙하 코어, 나이테, 유공충, 석순 단면, 해빙 감소, 해수면 상승, 산호 백화, 영구 동토 | "ice core section annual layers", "tree ring cross section", "foraminifera SEM", "stalagmite cross section", "Arctic sea ice minimum 1979 2012", "coastal flooding king tide", "coral bleaching", "thawing permafrost" | — ✔ 넣음(uearth-9-redwood-tree-rings)
-| 3-1 | 카르스트 지형 전경·돌리네, 태풍 위성 사진 | "karst landscape doline", "typhoon satellite eye" |
+| 3-1 | 카르스트 지형 전경·돌리네, 태풍 위성 사진 | "karst landscape doline", "typhoon satellite eye" | — ✗ 마땅한 사진 없음(태풍 위성 사진은 GIF 원본만 있어 받지 않음, 카르스트는 탑 카르스트 풍경뿐이라 돌리네 사진 못 찾음)
 | 3-2 | 열곡대, 습곡 산맥, 해구, 화산재·분출, 화산 이류, 지열 발전소, 지진 피해, 백두산 천지 | "East African Rift", "Thingvellir rift Iceland", "Himalaya aerial", "Andes subduction volcano", "Japan Trench bathymetry", "Eyjafjallajökull ash plume 2010", "Pinatubo 1991 eruption", "Nevado del Ruiz lahar Armero", "geothermal power plant Iceland Nesjavellir", "Pohang earthquake 2017 damage", "Baekdu Heaven Lake" | — ✔ 넣음(3-2-eyjafjallajokull-ash-plume; 나머지 항목은 못 함) — ✔ 넣음(3-2-himalaya-from-iss)
 | 5-3 | 사막화, 황사, 녹색 장벽, 산호 백화, 해빙 감소, 엘니뇨 수온, 마우나로아 관측소 | "Sahel desertification", "Asian dust storm satellite", "Great Green Wall", "coral bleaching", "Arctic sea ice minimum", "El Nino 1997 SST anomaly", "Mauna Loa Observatory" | — ✔ 넣음(5-3-coral-bleaching, 5-3-arctic-sea-ice-minimum)
 | m3-07 | 지진 해일, 액상화, 산사태, 태풍의 눈, 도시 침수, 가뭄, 화산재, 면진 장치 | "2011 Tohoku tsunami aerial", "soil liquefaction", "landslide aerial", "typhoon eye satellite", "urban flooding", "drought reservoir", "volcanic ash fall", "seismic base isolation bearing" | — ✔ 넣음(m3-07-tsunami-otsuchi, m3-07-typhoon-eye; 액상화 사진은 받아 두었으나 단원당 2장 제한으로 넣지 않음) — ✔ 넣음(m3-07-soil-liquefaction)
@@ -102,7 +102,7 @@
 
 | 단원 | 넣을 자리 | 검색어 또는 파일 |
 |---|---|---|
-| 4-2 | 회색가지나방(밝은형·검은형), 무당벌레 무늬 변이, 양배추 품종(인위 선택), 항생제 내성 디스크 확산 | `File:Lichte en zwarte versie berkenspanner.jpg` (CC BY-SA 3.0), "Biston betularia carbonaria", "Harmonia axyridis color forms", "Brassica oleracea cultivars", "disk diffusion antibiotic susceptibility" | — ✔ 넣음(4-2-peppered-moth-forms)
+| 4-2 | 회색가지나방(밝은형·검은형), 무당벌레 무늬 변이, 양배추 품종(인위 선택), 항생제 내성 디스크 확산 | `File:Lichte en zwarte versie berkenspanner.jpg` (CC BY-SA 3.0), "Biston betularia carbonaria", "Harmonia axyridis color forms", "Brassica oleracea cultivars", "disk diffusion antibiotic susceptibility" | — ✔ 넣음(4-2-peppered-moth-forms) — ✗ 마땅한 사진 없음(무당벌레 무늬 변이: 여러 형을 한 장에 담은 자유 이용 사진 없음, 양배추 품종: 받은 사진이 꽃양배추 한 품종뿐, 항생제 디스크: 시도 못 함)
 | ubio-8 | 틱타알릭 화석, 성 선택(공작) | `File:Tiktaalik roseae (fish to amphibian transitional fossil) … 2 (49755646886).jpg` (James St. John, CC BY 2.0), "Tiktaalik roseae fossil", "peacock display" | — ✔ 넣음(ubio-8-tiktaalik-fossil)
 | 4-1 | 고성 공룡 발자국 | `File:GoseongJin15.jpg` 등 GoseongJin 연작 (CC BY-SA 3.0 — 어느 장에 발자국이 잘 보이는지 확인 필요) | — ✔ 넣음(4-1-goseong-dinosaur-tracks)
 
@@ -117,7 +117,7 @@
 | 단원 | 넣을 자리 | 검색어 또는 파일 |
 |---|---|---|
 | uearth-1 | 운모·방해석·황철석, 화성암 조직판(반상·흑요석·다공질 현무암), 사층리·연흔 노두 | "GeoDIL quartz OR pyrite", "calcite cleavage rhombohedron", "GeoDIL muscovite OR obsidian OR porphyry OR schist OR slate", "cross-bedding sandstone outcrop" | — ✔ 넣음(uearth-1-obsidian)
-| uearth-3 | 성층 화산(순상 화산과 비교), 역단층 노두, 주상 절리, 파호이호이·아아 용암 | `File:Mount Mageik, stratovolcano cone and lava flow, August 24, 1960 (GLACIERS 7089).jpg`(589px), "stratovolcano USGS", `Minor thrust fault in limestone-shale (… Kentucky, USA) 2~4.jpg`, `Champlain Thrust Fault … 4.jpg`, "columnar jointing", "pahoehoe aa lava" |
+| uearth-3 | 성층 화산(순상 화산과 비교), 역단층 노두, 주상 절리, 파호이호이·아아 용암 | `File:Mount Mageik, stratovolcano cone and lava flow, August 24, 1960 (GLACIERS 7089).jpg`(589px), "stratovolcano USGS", `Minor thrust fault in limestone-shale (… Kentucky, USA) 2~4.jpg`, `Champlain Thrust Fault … 4.jpg`, "columnar jointing", "pahoehoe aa lava" | — 건너뜀(이미 사진 4장)
 
 ### 검수 때 확인할 것(추가)
 
