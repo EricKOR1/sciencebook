@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 450" role="img" aria-labelledby="t-bchem-12-fidelity-layers d-bchem-12-fidelity-layers">
+  <title id="t-bchem-12-fidelity-layers">그림 생화학 12-3 충실도의 층 — 곱해져 내려가는 복제 오류율</title>
+  <desc id="d-bchem-12-fidelity-layers">염기당 오류율을 로그 눈금으로 그렸다. 염기 선택 뒤 10⁻⁵, 교정 뒤 10⁻⁷, 틀린 짝 수선 뒤 10⁻¹⁰ 으로 각 층이 오류율을 곱해 줄인다. 오른쪽 축은 대장균 유전체(4.6×10⁶ bp) 한 번 복제당 오류 기댓값이다. 점선은 염기쌍 결합 에너지만으로 고를 때의 한계(약 10⁻²)와 역전사 효소(약 3×10⁻⁵), 오른쪽 막대는 전사(10⁻⁴~10⁻⁵)와 번역(약 10⁻⁴)의 오류율이다.</desc>
+  <style>.bchem-12-fidelity-layers-t{font-size:14px;fill:var(--fig-ink)} .bchem-12-fidelity-layers-b{font-size:14px;fill:var(--fig-ink);font-weight:600} .bchem-12-fidelity-layers-h{font-size:15px;fill:var(--fig-ink);font-weight:700} .bchem-12-fidelity-layers-s{font-size:13px;fill:var(--fig-muted)} .bchem-12-fidelity-layers-n{font-size:13px;fill:var(--fig-muted)} .bchem-12-fidelity-layers-r{font-size:13px;fill:var(--fig-red);font-weight:600} .bchem-12-fidelity-layers-g{font-size:13px;fill:var(--fig-green);font-weight:600} .bchem-12-fidelity-layers-v{font-size:13px;fill:var(--fig-violet)} .bchem-12-fidelity-layers-pl{font-size:20px;fill:var(--fig-ink)} .bchem-12-fidelity-layers-f{font-size:14px;fill:var(--fig-ink)} .bchem-12-fidelity-layers-bl{font-size:13px;fill:var(--fig-blue);font-weight:600} .bchem-12-fidelity-layers-rd{font-size:13px;fill:var(--fig-red);font-weight:600} .bchem-12-fidelity-layers-gr{font-size:13px;fill:var(--fig-green);font-weight:600} .bchem-12-fidelity-layers-am{font-size:13px;fill:var(--fig-amber);font-weight:600} .bchem-12-fidelity-layers-vi{font-size:13px;fill:var(--fig-violet);font-weight:600} .bchem-12-fidelity-layers-tl{font-size:13px;fill:var(--fig-teal);font-weight:600} .bchem-12-fidelity-layers-c{font-size:13px;fill:var(--fig-ink)} .bchem-12-fidelity-layers-mono{font-size:14px;fill:var(--fig-ink);font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:0.5px} .bchem-12-fidelity-layers-ac{font-size:13px;fill:var(--fig-accent);font-weight:600} .bchem-12-fidelity-layers-w{font-size:13px;fill:var(--fig-ink);font-weight:600}</style>
+  <rect x="92.0" y="38.0" width="508.0" height="360.0" rx="0" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1"/>
+  <line x1="87.0" y1="38.0" x2="92.0" y2="38.0" style="stroke:var(--fig-ink);stroke-width:1.2;stroke-linecap:round"/>
+  <text x="84.0" y="42.0" class="bchem-12-fidelity-layers-n" text-anchor="end">10⁰</text>
+  <line x1="92.0" y1="70.7" x2="600.0" y2="70.7" style="stroke:var(--fig-line);stroke-width:0.6;stroke-linecap:round;stroke-dasharray:2 4"/>
+  <line x1="87.0" y1="70.7" x2="92.0" y2="70.7" style="stroke:var(--fig-ink);stroke-width:1.2;stroke-linecap:round"/>
+  <text x="84.0" y="74.7" class="bchem-12-fidelity-layers-n" text-anchor="end">10⁻¹</text>
+  <line x1="92.0" y1="103.5" x2="600.0" y2="103.5" style="stroke:var(--fig-line);stroke-width:0.6;stroke-linecap:round;stroke-dasharray:2 4"/>
+  <line x1="87.0" y1="103.5" x2="92.0" y2="103.5" style="stroke:var(--fig-ink);stroke-width:1.2;stroke-linecap:round"/>
+  <text x="84.0" y="107.5" class="bchem-12-fidelity-layers-n" text-anchor="end">10⁻²</text>
+  <line x1="92.0" y1="136.2" x2="600.0" y2="136.2" style="stroke:var(--fig-line);stroke-width:0.6;stroke-linecap:round;stroke-dasharray:2 4"/>
+  <line x1="87.0" y1="136.2" x2="92.0" y2="136.2" style="stroke:var(--fig-ink);stroke-width:1.2;stroke-linecap:round"/>
+  <text x="84.0" y="140.2" class="bchem-12-fidelity-layers-n" text-anchor="end">10⁻³</text>
+  <line x1="92.0" y1="168.9" x2="600.0" y2="168.9" style="stroke:var(--fig-line);stroke-width:0.6;stroke-linecap:round;stroke-dasharray:2 4"/>
+  <line x1="87.0" y1="168.9" x2="92.0" y2="168.9" style="stroke:var(--fig-ink);stroke-width:1.2;stroke-linecap:round"/>
+  <text x="84.0" y="172.9" class="bchem-12-fidelity-layers-n" text-anchor="end">10⁻⁴</text>
+  <line x1="92.0" y1="201.6" x2="600.0" y2="201.6" style="stroke:var(--fig-line);stroke-width:0.6;stroke-linecap:round;stroke-dasharray:2 4"/>
+  <line x1="87.0" y1="201.6" x2="92.0" y2="201.6" style="stroke:var(--fig-ink);stroke-width:1.2;stroke-linecap:round"/>
+  <text x="84.0" y="205.6" class="bchem-12-fidelity-layers-n" text-anchor="end">10⁻⁵</text>
+  <line x1="92.0" y1="234.4" x2="600.0" y2="234.4" style="stroke:var(--fig-line);stroke-width:0.6;stroke-linecap:round;stroke-dasharray:2 4"/>
+  <line x1="87.0" y1="234.4" x2="92.0" y2="234.4" style="stroke:var(--fig-ink);stroke-width:1.2;stroke-linecap:round"/>
+  <text x="84.0" y="238.4" class="bchem-12-fidelity-layers-n" text-anchor="end">10⁻⁶</text>
+  <line x1="92.0" y1="267.1" x2="600.0" y2="267.1" style="stroke:var(--fig-line);stroke-width:0.6;stroke-linecap:round;stroke-dasharray:2 4"/>
+  <line x1="87.0" y1="267.1" x2="92.0" y2="267.1" style="stroke:var(--fig-ink);stroke-width:1.2;stroke-linecap:round"/>
+  <text x="84.0" y="271.1" class="bchem-12-fidelity-layers-n" text-anchor="end">10⁻⁷</text>
+  <line x1="92.0" y1="299.8" x2="600.0" y2="299.8" style="stroke:var(--fig-line);stroke-width:0.6;stroke-linecap:round;stroke-dasharray:2 4"/>
+  <line x1="87.0" y1="299.8" x2="92.0" y2="299.8" style="stroke:var(--fig-ink);stroke-width:1.2;stroke-linecap:round"/>
+  <text x="84.0" y="303.8" class="bchem-12-fidelity-layers-n" text-anchor="end">10⁻⁸</text>
+  <line x1="92.0" y1="332.5" x2="600.0" y2="332.5" style="stroke:var(--fig-line);stroke-width:0.6;stroke-linecap:round;stroke-dasharray:2 4"/>
+  <line x1="87.0" y1="332.5" x2="92.0" y2="332.5" style="stroke:var(--fig-ink);stroke-width:1.2;stroke-linecap:round"/>
+  <text x="84.0" y="336.5" class="bchem-12-fidelity-layers-n" text-anchor="end">10⁻⁹</text>
+  <line x1="92.0" y1="365.3" x2="600.0" y2="365.3" style="stroke:var(--fig-line);stroke-width:0.6;stroke-linecap:round;stroke-dasharray:2 4"/>
+  <line x1="87.0" y1="365.3" x2="92.0" y2="365.3" style="stroke:var(--fig-ink);stroke-width:1.2;stroke-linecap:round"/>
+  <text x="84.0" y="369.3" class="bchem-12-fidelity-layers-n" text-anchor="end">10⁻¹⁰</text>
+  <line x1="87.0" y1="398.0" x2="92.0" y2="398.0" style="stroke:var(--fig-ink);stroke-width:1.2;stroke-linecap:round"/>
+  <text x="84.0" y="402.0" class="bchem-12-fidelity-layers-n" text-anchor="end">10⁻¹¹</text>
+  <text transform="translate(22 218.0) rotate(-90)" class="bchem-12-fidelity-layers-t" text-anchor="middle">염기당 오류율 (로그 눈금)</text>
+  <line x1="92.0" y1="103.5" x2="600.0" y2="103.5" style="stroke:var(--fig-red);stroke-width:1.6;stroke-linecap:round;stroke-dasharray:6 4"/>
+  <line x1="92.0" y1="186.0" x2="600.0" y2="186.0" style="stroke:var(--fig-red);stroke-width:1.6;stroke-linecap:round;stroke-dasharray:6 4"/>
+  <rect x="115.0" y="38.0" width="50.0" height="163.6" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6"/>
+  <line x1="115.0" y1="201.6" x2="165.0" y2="201.6" style="stroke:var(--fig-blue);stroke-width:3;stroke-linecap:round"/>
+  <text x="140.0" y="416.0" class="bchem-12-fidelity-layers-w" text-anchor="middle">염기 선택 뒤</text>
+  <text x="140.0" y="219.6" class="bchem-12-fidelity-layers-b" text-anchor="middle">10⁻⁵</text>
+  <rect x="245.0" y="38.0" width="50.0" height="229.1" rx="0" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.6"/>
+  <line x1="245.0" y1="267.1" x2="295.0" y2="267.1" style="stroke:var(--fig-violet);stroke-width:3;stroke-linecap:round"/>
+  <text x="270.0" y="416.0" class="bchem-12-fidelity-layers-w" text-anchor="middle">교정 뒤</text>
+  <text x="270.0" y="285.1" class="bchem-12-fidelity-layers-b" text-anchor="middle">10⁻⁷</text>
+  <rect x="365.0" y="38.0" width="50.0" height="327.3" rx="0" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.6"/>
+  <line x1="365.0" y1="365.3" x2="415.0" y2="365.3" style="stroke:var(--fig-green);stroke-width:3;stroke-linecap:round"/>
+  <text x="390.0" y="416.0" class="bchem-12-fidelity-layers-w" text-anchor="middle">틀린 짝 수선 뒤</text>
+  <text x="390.0" y="383.3" class="bchem-12-fidelity-layers-b" text-anchor="middle">10⁻¹⁰</text>
+  <line x1="169.0" y1="201.6" x2="235.7" y2="262.2" style="stroke:var(--fig-ink);stroke-width:1.6;stroke-linecap:round"/>
+  <path d="M 241.0 267.1 L 231.5 264.1 L 236.0 262.6 L 237.2 257.9 Z" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.8;stroke-linejoin:round"/>
+  <text x="219.0" y="232.4" class="bchem-12-fidelity-layers-b" text-anchor="start">×10⁻²</text>
+  <line x1="299.0" y1="267.1" x2="357.2" y2="359.2" style="stroke:var(--fig-ink);stroke-width:1.6;stroke-linecap:round"/>
+  <path d="M 361.0 365.3 L 352.6 359.9 L 357.4 359.6 L 359.7 355.4 Z" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.8;stroke-linejoin:round"/>
+  <text x="344.0" y="314.2" class="bchem-12-fidelity-layers-b" text-anchor="start">×10⁻³</text>
+  <text x="270.0" y="307.1" class="bchem-12-fidelity-layers-rd" text-anchor="middle">mutS 결손이면</text>
+  <text x="270.0" y="323.1" class="bchem-12-fidelity-layers-rd" text-anchor="middle">10⁻⁷ 에서 멈춘다</text>
+  <line x1="428.0" y1="168.9" x2="428.0" y2="201.6" style="stroke:var(--fig-amber);stroke-width:9;stroke-linecap:butt"/>
+  <text x="428.0" y="156.9" class="bchem-12-fidelity-layers-am" text-anchor="middle">전사</text>
+  <line x1="466.0" y1="165.0" x2="466.0" y2="172.8" style="stroke:var(--fig-teal);stroke-width:9;stroke-linecap:butt"/>
+  <text x="466.0" y="156.9" class="bchem-12-fidelity-layers-tl" text-anchor="middle">번역</text>
+  <text x="424.0" y="236.4" class="bchem-12-fidelity-layers-am" text-anchor="start">전사: 10⁻⁴~10⁻⁵</text>
+  <text x="424.0" y="253.4" class="bchem-12-fidelity-layers-tl" text-anchor="start">번역: ≈10⁻⁴</text>
+  <text x="594.0" y="79.5" class="bchem-12-fidelity-layers-rd" text-anchor="end">염기쌍 결합 에너지만으로</text>
+  <text x="594.0" y="95.5" class="bchem-12-fidelity-layers-rd" text-anchor="end">고를 때의 한계 ≈ 10⁻²</text>
+  <text x="594.0" y="146.0" class="bchem-12-fidelity-layers-rd" text-anchor="end">역전사 효소</text>
+  <text x="594.0" y="163.0" class="bchem-12-fidelity-layers-rd" text-anchor="end">(교정·수선 없음)</text>
+  <text x="594.0" y="180.0" class="bchem-12-fidelity-layers-rd" text-anchor="end">≈ 3×10⁻⁵</text>
+  <line x1="600.0" y1="38.0" x2="600.0" y2="398.0" style="stroke:var(--fig-ink);stroke-width:1.2;stroke-linecap:round"/>
+  <line x1="600.0" y1="201.6" x2="606.0" y2="201.6" style="stroke:var(--fig-ink);stroke-width:1.4;stroke-linecap:round"/>
+  <text x="610.0" y="206.6" class="bchem-12-fidelity-layers-b" text-anchor="start">46 개</text>
+  <line x1="600.0" y1="267.1" x2="606.0" y2="267.1" style="stroke:var(--fig-ink);stroke-width:1.4;stroke-linecap:round"/>
+  <text x="610.0" y="272.1" class="bchem-12-fidelity-layers-b" text-anchor="start">0.46 개</text>
+  <line x1="600.0" y1="365.3" x2="606.0" y2="365.3" style="stroke:var(--fig-ink);stroke-width:1.4;stroke-linecap:round"/>
+  <text x="610.0" y="370.3" class="bchem-12-fidelity-layers-b" text-anchor="start">4.6×10⁻⁴ 개</text>
+  <text transform="translate(700 218.0) rotate(90)" class="bchem-12-fidelity-layers-t" text-anchor="middle">대장균 유전체 1회 복제당 오류 기댓값 (4.6×10⁶ × 오류율)</text>
+</svg>
