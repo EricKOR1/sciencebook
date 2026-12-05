@@ -519,7 +519,7 @@ $\sigma^{70}$이 결합한 **완전 효소**가 프로모터를 찾는다. 전�
 실제 프로모터는 합의 서열과 몇 자리씩 다르며, **합의 서열에 가까울수록 강한 프로모터**이다. 개시는 여러 단계를 거친다.
 
 $$
-\mathrm{R + P \;\underset{}{\overset{K_\mathrm{B}}{\rightleftharpoons}}\; RP_c \;\xrightarrow{k_2}\; RP_o \;\rightarrow\; \text{유산 개시} \;\rightarrow\; \text{프로모터 탈출(σ 방출)}}
+\mathrm{R + P \;\underset{}{\overset{K_\mathrm{B}}{\rightleftharpoons}}\; RP_c \;\xrightarrow{k_2}\; RP_o \;\rightarrow\; \text{유산 개시} \;\rightarrow\; \text{프로모터 탈출(}\sigma\text{ 방출)}}
 $$
 
 닫힌 복합체($\mathrm{RP_c}$)에서 효소가 이성질화하며 −11~+2 부근을 녹여 **열린 복합체**($\mathrm{RP_o}$)가 된다. 이때 주형 가닥이 활성 자리 바닥으로 들어간다. 효소는 2~10 nt의 짧은 RNA를 여러 번 만들었다 버리는 **유산 개시**를 되풀이하다가, 약 10 nt를 넘으면 σ를 놓고 신장 복합체로 바뀐다. 이때 활성 자리에 고정된 채 앞쪽 DNA를 끌어당겨 쌓인 긴장(DNA 웅크림)이 탈출의 에너지가 된다.
@@ -842,10 +842,10 @@ Pol Ⅱ가 만든 머리핀 전구체를 핵에서 **드로샤**(Drosha, RNase �
 아미노아실-tRNA 합성 효소(aminoacyl-tRNA synthetase, aaRS)는 아미노산마다 하나씩 있다.
 
 $$
-\text{① } \mathrm{aa + ATP \rightleftharpoons aa{-}AMP + PP_i} \qquad \text{② } \mathrm{aa{-}AMP + tRNA \rightleftharpoons aa{-}tRNA + AMP}
+\text{(1) } \mathrm{aa + ATP \rightleftharpoons aa{-}AMP + PP_i} \qquad \text{(2) } \mathrm{aa{-}AMP + tRNA \rightleftharpoons aa{-}tRNA + AMP}
 $$
 
-①에서 아미노산의 카복실산 음이온이 ATP의 α-인을 공격해 **혼합 무수물**(아미노아실 아데닐산)이 된다. ②에서 tRNA 3′ 끝 A76의 2′-OH 또는 3′-OH가 그 카보닐을 공격해 에스터가 된다(친핵성 아실 치환). 아미노아실-tRNA의 에스터는 가수 분해 $\Delta G'^\circ$가 ATP 말단 인산 무수물에 버금가는(약 $-30\ \mathrm{kJ/mol}$ 정도) '활성화된' 결합이어서 리보솜에서 펩타이드 결합을 만들 에너지를 지닌다. $\mathrm{PP_i}$가 분해되므로 아미노산 하나를 싣는 데 **ATP 2당량**이 든다.
+(1)에서 아미노산의 카복실산 음이온이 ATP의 α-인을 공격해 **혼합 무수물**(아미노아실 아데닐산)이 된다. (2)에서 tRNA 3′ 끝 A76의 2′-OH 또는 3′-OH가 그 카보닐을 공격해 에스터가 된다(친핵성 아실 치환). 아미노아실-tRNA의 에스터는 가수 분해 $\Delta G'^\circ$가 ATP 말단 인산 무수물에 버금가는(약 $-30\ \mathrm{kJ/mol}$ 정도) '활성화된' 결합이어서 리보솜에서 펩타이드 결합을 만들 에너지를 지닌다. $\mathrm{PP_i}$가 분해되므로 아미노산 하나를 싣는 데 **ATP 2당량**이 든다.
 
 | 구분 | 제Ⅰ류 aaRS | 제Ⅱ류 aaRS |
 |---|---|---|
