@@ -1,7 +1,7 @@
 /* 생화학 4 효소: 가역 저해 네 유형의 정량 탐색기 — v = Vmax[S]/(αK_M + α′[S]) 와 라인위버–버크 도시 */
 Sims.register('mj-inhibition-explorer', {
   title: '가역 저해 네 유형 — α와 α′가 곡선과 이중 역수 직선을 어떻게 바꿀까?',
-  caption: '저해 유형을 고르고 [I]와 K_I, K_I′(또는 α, α′)를 바꾸어 보자. Vmax = 100 μM/min, K_M = 0.50 mM은 고정이다. ' +
+  caption: '저해 유형을 고르고 [I]와 K_I, K_I′(또는 α, α′)를 바꾸어 보자. Vmax = 100 μM/min, K_M = 0.50 mM은 고정이다(예제 5와 같다. ‘예제 5 조건’ 단추는 [I] = 0.20 mM, K_I = 0.10 mM, K_I′ = 0.40 mM의 혼합 저해를 불러온다). ' +
     '왼쪽은 v–[S] 곡선(회색 점선: 저해 없음), 오른쪽은 1/v–1/[S] 직선이다. 겉보기 값은 Vmaxᵃᵖᵖ = Vmax/α′, K_Mᵃᵖᵖ = αK_M/α′이고, ' +
     '두 직선의 교점(주황 점)은 경쟁적이면 세로축, 순수 비경쟁적이면 가로축, 혼합이면 제2사분면(α > α′) 또는 제3사분면(α < α′)에 생기며, 불경쟁적이면 두 직선이 평행하다.',
   init: function (api) {
@@ -21,6 +21,11 @@ Sims.register('mj-inhibition-explorer', {
     var sK2 = api.slider({ id: 'mj-inhibition-explorer-ki2', label: 'K_I′', min: -2, max: 1, step: 0.02, value: st.lk2, format: fK, onInput: function (v) { st.lk2 = v; draw(); } });
     var sA = api.slider({ id: 'mj-inhibition-explorer-a', label: 'α', min: 1, max: 10, step: 0.05, value: st.a, format: function (v) { return v.toFixed(2); }, onInput: function (v) { st.a = v; draw(); } });
     var sA2 = api.slider({ id: 'mj-inhibition-explorer-a2', label: 'α′', min: 1, max: 10, step: 0.05, value: st.a2, format: function (v) { return v.toFixed(2); }, onInput: function (v) { st.a2 = v; draw(); } });
+    api.button('예제 5 조건', function () {   // 혼합 저해: [I] = 0.20 mM, K_I = 0.10 mM, K_I′ = 0.40 mM → α = 3.0, α′ = 1.5
+      st.t = 2; st.mode = 0; sI.set(0.2); sK.set(-1); sK2.set(Math.log10(0.4));
+      st.I = 0.2; st.lk = -1; st.lk2 = Math.log10(0.4); sK2.input.parentNode.querySelector('output').textContent = '0.40 mM';
+      sync(); draw();
+    }, { parent: g2 });
     function en(s, on) { s.input.disabled = !on; s.input.parentNode.style.opacity = on ? '' : '0.45'; }
     function sync() {
       tb.forEach(function (b, k) { b.setAttribute('aria-pressed', String(k === st.t)); });

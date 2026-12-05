@@ -399,7 +399,7 @@ $$
 
 #### 예제 4 — 협동성의 에너지
 
-힐 도시의 아래쪽 점근선에서 T 상태 자리의 해리 상수 $K_\mathrm{T} = 140\ \mathrm{mmHg}$, 위쪽 점근선에서 R 상태 자리의 $K_\mathrm{R} = 1.4\ \mathrm{mmHg}$를 얻었다. (1) R 상태 자리는 T 상태 자리보다 친화도가 몇 배 큰가? (2) 37 ℃에서 산소 한 분자당 결합 자유 에너지의 차이 $\Delta\Delta G^\circ$를 구하시오.
+힐 도시의 아래쪽 점근선에서 T 상태 자리의 해리 상수 $K_\mathrm{T} = 140\ \mathrm{mmHg}$, 위쪽 점근선에서 R 상태 자리의 $K_\mathrm{R} = 1.4\ \mathrm{mmHg}$를얻었다(점근선이 $\log p$ 축을 지나는 곳을 그대로 $K$로 읽는 것은 $L \gg 1$, $Lc^3 \ll 1$일 때의 근사이다. 예제 5의 매개변수로 정확히 계산하면 위쪽 점근선은 1.54 mmHg를 지나 약 10 % 어긋난다). (1) R 상태 자리는 T 상태 자리보다 친화도가 몇 배 큰가? (2) 37 ℃에서 산소 한 분자당 결합 자유 에너지의 차이 $\Delta\Delta G^\circ$를 구하시오.
 
 **풀이** (1) $K_\mathrm{T}/K_\mathrm{R} = 140/1.4 = 100$배.
 (2) 분압으로 쓴 해리 상수의 비도 표준 상태가 같으므로 그대로 쓸 수 있다. $\Delta\Delta G^\circ = \Delta G^\circ_\mathrm{T} - \Delta G^\circ_\mathrm{R} = RT\ln(K_\mathrm{T}/K_\mathrm{R}) = 8.314\times310\times\ln 100 = 1.19\times10^4\ \mathrm{J/mol} \approx 12\ \mathrm{kJ/mol}$.
@@ -1393,7 +1393,7 @@ $b_1 = 88.039 - 1.007 = 87.032$ (S). 차이: 129.043 (E), 147.068 (F), 113.084 (
 
 **정답** (1) $K_\mathrm{T} \approx 141\ \mathrm{mmHg}$, $K_\mathrm{R} \approx 1.41\ \mathrm{mmHg}$, $c = 0.010$ (2) 약 11.9 kJ/mol
 
-(1) 기울기 1인 직선이 0을 지나는 곳이 해리 상수이다. 아래: $\log K_\mathrm{T} = 1.00 + 1.15 = 2.15$, 위: $\log K_\mathrm{R} = 2.00 - 1.85 = 0.15$. $c = K_\mathrm{R}/K_\mathrm{T} = 10^{-2}$.
+(1) 기울기 1인 점근선이 0을 지나는 곳을 해리 상수로 읽는다($L \gg 1$, $Lc^3 \ll 1$일 때의 근사, 예제 4). 아래: $\log K_\mathrm{T} = 1.00 + 1.15 = 2.15$, 위: $\log K_\mathrm{R} = 2.00 - 1.85 = 0.15$. $c = K_\mathrm{R}/K_\mathrm{T} = 10^{-2}$.
 (2) $RT\ln(K_\mathrm{T}/K_\mathrm{R}) = 8.314\times310\times\ln100 = 1.19\times10^4\ \mathrm{J/mol}$.
 
 </details>

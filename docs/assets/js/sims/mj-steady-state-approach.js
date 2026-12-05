@@ -5,12 +5,12 @@ Sims.register('mj-steady-state-approach', {
     '[ES]가 시간 상수 τ = 1/(k₁[S]₀ + k₋₁ + k₂)로 솟는 전정류 구간, [ES]가 거의 일정한 정류 구간, 기질이 바닥나는 구간이 차례로 보인다. ' +
     '오른쪽 그래프는 [ES]/[E]₀의 수치해(보라 실선)와 정류 상태 근사 [S]/(K_M + [S])(주황 점선, 그 순간의 [S]를 넣음)를 겹친 것이다. ' +
     '[E]₀를 [S]₀ + K_M에 가깝게 올리면 두 곡선이 벌어진다. 빠른 단계와 느린 단계의 시간 척도가 10¹⁰배 넘게 차이 나는 경우도 있어, ' +
-    '4차 룽게–쿠타 대신 이런 강성 방정식에 맞는 2차 로젠브록법으로 단계 크기를 조절하며 적분했다(질량 보존식으로 [E]와 [P]를 구함). MM 예측 오차는 MM 식의 속도를 수치해 [ES]의 최댓값으로 구한 속도와 견준 것이다. 단추로 활동 B와 문제 16의 조건을 불러올 수 있다.',
+    '4차 룽게–쿠타 대신 이런 강성 방정식에 맞는 2차 로젠브록법으로 단계 크기를 조절하며 적분했다(질량 보존식으로 [E]와 [P]를 구함). ‘MM 식의 [ES] 과대’는 문제 16 해설과 같은 정의로, MM 식의 [ES] = [E]₀[S]₀/(K_M + [S]₀)를 효소에 묶인 기질까지 셈한 이차식(모리슨 식)의 정확한 [ES]와 견준 것이다. ‘수치해 [ES] 최댓값’은 그래프의 보라 실선이 오르는 가장 높은 값으로, 그 사이에도 기질이 생성물로 바뀌므로 이차식의 값보다 조금 작다. 단추로 활동 B와 문제 16의 조건을 불러올 수 있다.',
   init: function (api) {
     var st = { k1: 6, km1: 1, k2: 1, e0: -6, s0: -4 };
     var cv = api.canvas({ aspect: function (w) { return w < 640 ? 1.5 : 0.5; }, label: '효소 반응 농도의 시간 경과와 [ES]/[E]₀의 수치해와 정류 상태 근사 비교 그래프' });
     var ctx = cv.ctx;
-    var rK = api.readout('K_M, K_d  '), rT = api.readout('τ  '), rR = api.readout('[E]₀/([S]₀+K_M)  '), rE = api.readout('MM 예측 오차  ');
+    var rK = api.readout('K_M, K_d  '), rT = api.readout('τ  '), rR = api.readout('[E]₀/([S]₀+K_M)  '), rE = api.readout('MM 식의 [ES] 과대(이차식 대비)  '), rP = api.readout('[ES]: MM 식 / 이차식 / 수치해 최댓값  ');
     var quiet = false;
     function fC(lg) { return fmtConc(Math.pow(10, lg) * 1e6); }
     function fR(u) { return function (v) { var k = Math.pow(10, v); return fmtN(k) + ' ' + u; }; }
@@ -158,11 +158,14 @@ Sims.register('mj-steady-state-approach', {
         ctx.fillText('⚠ [E]₀가 [S]₀ + K_M에 견줄 만큼 커서', g2.R - 6, g2.Tp + 16);
         ctx.fillText('정류 상태 근사(MM 식)가 맞지 않는다', g2.R - 6, g2.Tp + 31);
       }
-      var vMM = k2 * E0 * S0 / (KM + S0), vNum = k2 * peak, err = (vMM - vNum) / vNum;
+      var esMM = E0 * S0 / (KM + S0), bq = E0 + S0 + KM,
+        esQ = 2 * E0 * S0 / (bq + Math.sqrt(Math.max(bq * bq - 4 * E0 * S0, 0))),   // 이차식의 작은 근(상쇄 오차를 피한 꼴)
+        err = (esMM - esQ) / esQ;
       rK.set(fmtConc(KM) + ', ' + fmtConc(Kd));
       rT.set(fmtT(tau));
       rR.set(fmtN(ratio) + (ratio > 0.1 ? ' (근사 붕괴)' : ratio > 0.01 ? ' (주의)' : ' (근사 성립)'));
-      rE.set((err >= 0 ? '+' : '') + (100 * err).toPrecision(2) + ' %');
+      rE.set((err >= 0 ? '+' : '') + (Math.abs(err) < 0.001 ? (100 * err).toFixed(2) : (100 * err).toPrecision(2)) + ' %');
+      rP.set(fmtConc(esMM) + ' / ' + fmtConc(esQ) + ' / ' + fmtConc(peak));
     }
     api.onResize(draw);
     api.onTheme(draw);

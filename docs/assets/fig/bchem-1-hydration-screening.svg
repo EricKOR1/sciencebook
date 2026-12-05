@@ -74,7 +74,10 @@
   <text x="175.0" y="40.0" class="bchem-1-hydration-screening-b" text-anchor="middle">수화 껍질 — 물 쌍극자의 정렬</text>
   <text x="175.0" y="280.0" class="bchem-1-hydration-screening-s" text-anchor="middle">정렬한 물이 전하를 일부 상쇄 →</text>
   <text x="175.0" y="297.0" class="bchem-1-hydration-screening-s" text-anchor="middle">멀리서는 전하가 1/ε_r 로 줄어든 것처럼 보인다</text>
-  <text x="175.0" y="330.0" class="bchem-1-hydration-screening-s" text-anchor="middle">● O(δ−)   ○ H(δ+)</text>
+  <circle cx="120.0" cy="325.0" r="8.0" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.3"/>
+  <text x="132.0" y="330.0" class="bchem-1-hydration-screening-s" text-anchor="start">O(δ−)</text>
+  <circle cx="200.0" cy="325.0" r="5.0" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.1"/>
+  <text x="210.0" y="330.0" class="bchem-1-hydration-screening-s" text-anchor="start">H(δ+)</text>
   <line x1="436.5" y1="40.0" x2="436.5" y2="330.0" style="stroke:var(--fig-line);stroke-width:0.7;stroke-linecap:round;opacity:0.6"/>
   <line x1="436.5" y1="330.0" x2="436.5" y2="335.0" style="stroke:var(--fig-muted);stroke-width:1.0;stroke-linecap:round"/>
   <text x="436.5" y="348.0" class="bchem-1-hydration-screening-n" text-anchor="middle">4</text>

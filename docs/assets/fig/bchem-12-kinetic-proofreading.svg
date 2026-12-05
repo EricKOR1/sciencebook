@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 625" role="img" aria-labelledby="t-bchem-12-kinetic-proofreading d-bchem-12-kinetic-proofreading">
+  <title id="t-bchem-12-kinetic-proofreading">그림 생화학 12-16 속도론적 교정의 흐름도와 자유 에너지 도표</title>
+  <desc id="d-bchem-12-kinetic-proofreading">위: R + T₃ ⇌ R·T₃ 의 초기 선택 뒤 GTP 가수 분해(비가역, 굵은 화살표)를 지나 R·aa-tRNA 가 되고, 이어 펩타이드 전이로 가거나 해리되어 버려진다. 올바른 짝(굵은 실선)과 틀린 짝(가는 점선)의 상대 흐름은 들어올 때 1 : 1, 초기 선택 뒤 1 : 1/100, 교정 뒤 1 : 1/10 000 이다(f₀ = 1/100). 아래: 반응 좌표에 따른 자유 에너지. 결합 상태에서 올바른 쪽이 ΔΔG = 11.9 kJ/mol 더 낮고, GTP 가수 분해 단계에서 두 곡선이 크게 내려가 처음 상태로 되돌아갈 수 없다. 교정 단계에서 같은 ΔΔG 가 한 번 더 쓰인다. ΔΔG 외의 높이는 정성적이다.</desc>
+  <style>.bchem-12-kinetic-proofreading-t{font-size:14px;fill:var(--fig-ink)} .bchem-12-kinetic-proofreading-b{font-size:14px;fill:var(--fig-ink);font-weight:600} .bchem-12-kinetic-proofreading-h{font-size:15px;fill:var(--fig-ink);font-weight:700} .bchem-12-kinetic-proofreading-s{font-size:13px;fill:var(--fig-muted)} .bchem-12-kinetic-proofreading-n{font-size:13px;fill:var(--fig-muted)} .bchem-12-kinetic-proofreading-r{font-size:13px;fill:var(--fig-red);font-weight:600} .bchem-12-kinetic-proofreading-g{font-size:13px;fill:var(--fig-green);font-weight:600} .bchem-12-kinetic-proofreading-v{font-size:13px;fill:var(--fig-violet)} .bchem-12-kinetic-proofreading-pl{font-size:20px;fill:var(--fig-ink)} .bchem-12-kinetic-proofreading-f{font-size:14px;fill:var(--fig-ink)} .bchem-12-kinetic-proofreading-bl{font-size:13px;fill:var(--fig-blue);font-weight:600} .bchem-12-kinetic-proofreading-rd{font-size:13px;fill:var(--fig-red);font-weight:600} .bchem-12-kinetic-proofreading-gr{font-size:13px;fill:var(--fig-green);font-weight:600} .bchem-12-kinetic-proofreading-am{font-size:13px;fill:var(--fig-amber);font-weight:600} .bchem-12-kinetic-proofreading-vi{font-size:13px;fill:var(--fig-violet);font-weight:600} .bchem-12-kinetic-proofreading-tl{font-size:13px;fill:var(--fig-teal);font-weight:600} .bchem-12-kinetic-proofreading-c{font-size:13px;fill:var(--fig-ink)} .bchem-12-kinetic-proofreading-mono{font-size:14px;fill:var(--fig-ink);font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:0.5px} .bchem-12-kinetic-proofreading-ac{font-size:13px;fill:var(--fig-accent);font-weight:600} .bchem-12-kinetic-proofreading-w{font-size:13px;fill:var(--fig-ink);font-weight:600}</style>
+  <text x="16.0" y="24.0" class="bchem-12-kinetic-proofreading-w" text-anchor="start">흐름도 (T₃ = EF-Tu·GTP·aa-tRNA)</text>
+  <rect x="20.0" y="50.0" width="120.0" height="40.0" rx="10" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.3"/>
+  <text x="80.0" y="75.0" class="bchem-12-kinetic-proofreading-b" text-anchor="middle">R + T₃</text>
+  <rect x="190.0" y="50.0" width="120.0" height="40.0" rx="10" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.3"/>
+  <text x="250.0" y="75.0" class="bchem-12-kinetic-proofreading-b" text-anchor="middle">R·T₃</text>
+  <rect x="380.0" y="50.0" width="120.0" height="40.0" rx="10" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.3"/>
+  <text x="440.0" y="75.0" class="bchem-12-kinetic-proofreading-b" text-anchor="middle">R·aa-tRNA</text>
+  <rect x="580.0" y="50.0" width="120.0" height="40.0" rx="10" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.3"/>
+  <text x="640.0" y="75.0" class="bchem-12-kinetic-proofreading-b" text-anchor="middle">펩타이드 전이</text>
+  <line x1="142.0" y1="64.0" x2="180.0" y2="64.0" style="stroke:var(--fig-green);stroke-width:3.2;stroke-linecap:round"/>
+  <path d="M 188.0 64.0 L 178.0 69.0 L 180.5 64.0 L 178.0 59.0 Z" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.8;stroke-linejoin:round"/>
+  <line x1="188.0" y1="78.0" x2="147.6" y2="78.0" style="stroke:var(--fig-green);stroke-width:1.6;stroke-linecap:round"/>
+  <path d="M 142.0 78.0 L 149.0 74.5 L 147.2 78.0 L 149.0 81.5 Z" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.8;stroke-linejoin:round"/>
+  <line x1="312.0" y1="70.0" x2="367.6" y2="70.0" style="stroke:var(--fig-ink);stroke-width:5;stroke-linecap:round"/>
+  <path d="M 378.0 70.0 L 365.0 77.0 L 368.2 70.0 L 365.0 63.0 Z" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.8;stroke-linejoin:round"/>
+  <text x="345.0" y="44.0" class="bchem-12-kinetic-proofreading-w" text-anchor="middle">GTP 가수 분해</text>
+  <text x="345.0" y="108.0" class="bchem-12-kinetic-proofreading-rd" text-anchor="middle">비가역</text>
+  <line x1="502.0" y1="70.0" x2="570.0" y2="70.0" style="stroke:var(--fig-green);stroke-width:3.2;stroke-linecap:round"/>
+  <path d="M 578.0 70.0 L 568.0 75.0 L 570.5 70.0 L 568.0 65.0 Z" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.8;stroke-linejoin:round"/>
+  <line x1="440.0" y1="92.0" x2="440.0" y2="132.8" style="stroke:var(--fig-muted);stroke-width:1.6;stroke-linecap:round;stroke-dasharray:4 3"/>
+  <path d="M 440.0 140.0 L 435.8 131.0 L 440.0 133.2 L 444.2 131.0 Z" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:0.8;stroke-linejoin:round"/>
+  <text x="440.0" y="156.0" class="bchem-12-kinetic-proofreading-s" text-anchor="middle">해리 · 버림</text>
+  <line x1="250.0" y1="92.0" x2="250.0" y2="132.8" style="stroke:var(--fig-muted);stroke-width:1.6;stroke-linecap:round;stroke-dasharray:4 3"/>
+  <path d="M 250.0 140.0 L 245.8 131.0 L 250.0 133.2 L 254.2 131.0 Z" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:0.8;stroke-linejoin:round"/>
+  <text x="250.0" y="156.0" class="bchem-12-kinetic-proofreading-s" text-anchor="middle">해리 (GTP 쓰지 않음)</text>
+  <text x="16.0" y="196.0" class="bchem-12-kinetic-proofreading-w" text-anchor="start">상대 흐름</text>
+  <text x="100.0" y="216.0" class="bchem-12-kinetic-proofreading-s" text-anchor="middle">들어올 때</text>
+  <text x="320.0" y="216.0" class="bchem-12-kinetic-proofreading-s" text-anchor="middle">초기 선택 뒤</text>
+  <text x="660.0" y="216.0" class="bchem-12-kinetic-proofreading-s" text-anchor="middle">교정 뒤</text>
+  <text x="16.0" y="245.0" class="bchem-12-kinetic-proofreading-gr" text-anchor="start">올바른 짝</text>
+  <line x1="90.0" y1="240.0" x2="680.0" y2="240.0" style="stroke:var(--fig-green);stroke-width:4.0;stroke-linecap:round;opacity:0.9"/>
+  <rect x="78.0" y="229.0" width="48.0" height="22.0" rx="4" style="fill:var(--fig-paper);stroke:none;stroke-width:1.2"/>
+  <text x="102.0" y="245.0" class="bchem-12-kinetic-proofreading-gr" text-anchor="middle">1</text>
+  <rect x="298.0" y="229.0" width="48.0" height="22.0" rx="4" style="fill:var(--fig-paper);stroke:none;stroke-width:1.2"/>
+  <text x="322.0" y="245.0" class="bchem-12-kinetic-proofreading-gr" text-anchor="middle">1</text>
+  <rect x="638.0" y="229.0" width="48.0" height="22.0" rx="4" style="fill:var(--fig-paper);stroke:none;stroke-width:1.2"/>
+  <text x="662.0" y="245.0" class="bchem-12-kinetic-proofreading-gr" text-anchor="middle">1</text>
+  <text x="16.0" y="271.0" class="bchem-12-kinetic-proofreading-rd" text-anchor="start">틀린 짝</text>
+  <line x1="90.0" y1="266.0" x2="680.0" y2="266.0" style="stroke:var(--fig-red);stroke-width:1.4;stroke-linecap:round;stroke-dasharray:4 3;opacity:1"/>
+  <rect x="78.0" y="255.0" width="48.0" height="22.0" rx="4" style="fill:var(--fig-paper);stroke:none;stroke-width:1.2"/>
+  <text x="102.0" y="271.0" class="bchem-12-kinetic-proofreading-rd" text-anchor="middle">1</text>
+  <rect x="298.0" y="255.0" width="48.0" height="22.0" rx="4" style="fill:var(--fig-paper);stroke:none;stroke-width:1.2"/>
+  <text x="322.0" y="271.0" class="bchem-12-kinetic-proofreading-rd" text-anchor="middle">1/100</text>
+  <rect x="638.0" y="255.0" width="48.0" height="22.0" rx="4" style="fill:var(--fig-paper);stroke:none;stroke-width:1.2"/>
+  <text x="662.0" y="271.0" class="bchem-12-kinetic-proofreading-rd" text-anchor="middle">1/10 000</text>
+  <line x1="16.0" y1="290.0" x2="704.0" y2="290.0" style="stroke:var(--fig-line);stroke-width:1;stroke-linecap:round"/>
+  <text x="16.0" y="314.0" class="bchem-12-kinetic-proofreading-w" text-anchor="start">자유 에너지 (반응 좌표)</text>
+  <path d="M 80.0 390.0 L 83.5 389.7 L 87.0 388.9 L 90.5 387.5 L 94.0 385.6 L 97.5 383.2 L 101.0 380.5 L 104.5 377.4 L 108.0 374.0 L 111.5 370.5 L 115.0 366.9 L 118.5 363.3 L 122.0 359.8 L 125.5 356.4 L 129.0 353.3 L 132.5 350.6 L 136.0 348.2 L 139.5 346.3 L 143.0 344.9 L 146.5 344.1 L 150.0 343.8 L 150.0 343.8 L 153.5 344.3 L 157.0 345.7 L 160.5 347.9 L 164.0 351.0 L 167.5 354.9 L 171.0 359.4 L 174.5 364.4 L 178.0 369.9 L 181.5 375.7 L 185.0 381.6 L 188.5 387.5 L 192.0 393.3 L 195.5 398.8 L 199.0 403.8 L 202.5 408.3 L 206.0 412.2 L 209.5 415.3 L 213.0 417.5 L 216.5 418.9 L 220.0 419.4 L 220.0 419.4 L 224.0 419.1 L 228.0 418.3 L 232.0 416.9 L 236.0 415.0 L 240.0 412.6 L 244.0 409.9 L 248.0 406.8 L 252.0 403.4 L 256.0 399.9 L 260.0 396.3 L 264.0 392.7 L 268.0 389.2 L 272.0 385.8 L 276.0 382.7 L 280.0 380.0 L 284.0 377.6 L 288.0 375.7 L 292.0 374.3 L 296.0 373.5 L 300.0 373.2 L 300.0 373.2 L 304.0 374.0 L 308.0 376.5 L 312.0 380.5 L 316.0 386.0 L 320.0 392.9 L 324.0 400.9 L 328.0 409.9 L 332.0 419.6 L 336.0 429.9 L 340.0 440.4 L 344.0 450.9 L 348.0 461.2 L 352.0 470.9 L 356.0 479.9 L 360.0 487.9 L 364.0 494.8 L 368.0 500.3 L 372.0 504.3 L 376.0 506.8 L 380.0 507.6 L 380.0 507.6 L 384.5 507.3 L 389.0 506.6 L 393.5 505.3 L 398.0 503.6 L 402.5 501.4 L 407.0 498.9 L 411.5 496.1 L 416.0 493.1 L 420.5 489.9 L 425.0 486.6 L 429.5 483.3 L 434.0 480.1 L 438.5 477.1 L 443.0 474.3 L 447.5 471.8 L 452.0 469.6 L 456.5 467.9 L 461.0 466.6 L 465.5 465.9 L 470.0 465.6 L 470.0 465.6 L 474.5 466.0 L 479.0 467.3 L 483.5 469.5 L 488.0 472.4 L 492.5 476.1 L 497.0 480.3 L 501.5 485.1 L 506.0 490.3 L 510.5 495.7 L 515.0 501.3 L 519.5 506.9 L 524.0 512.3 L 528.5 517.5 L 533.0 522.3 L 537.5 526.5 L 542.0 530.2 L 546.5 533.1 L 551.0 535.3 L 555.5 536.6 L 560.0 537.0 L 560.0 537.0 L 565.0 537.3 L 570.0 538.0 L 575.0 539.3 L 580.0 541.0 L 585.0 543.2 L 590.0 545.7 L 595.0 548.5 L 600.0 551.5 L 605.0 554.7 L 610.0 558.0 L 615.0 561.3 L 620.0 564.5 L 625.0 567.5 L 630.0 570.3 L 635.0 572.8 L 640.0 575.0 L 645.0 576.7 L 650.0 578.0 L 655.0 578.7 L 660.0 579.0" style="fill:none;stroke:var(--fig-green);stroke-width:3;stroke-linecap:round;stroke-linejoin:round"/>
+  <path d="M 80.0 390.0 L 83.5 389.7 L 87.0 388.9 L 90.5 387.5 L 94.0 385.6 L 97.5 383.2 L 101.0 380.5 L 104.5 377.4 L 108.0 374.0 L 111.5 370.5 L 115.0 366.9 L 118.5 363.3 L 122.0 359.8 L 125.5 356.4 L 129.0 353.3 L 132.5 350.6 L 136.0 348.2 L 139.5 346.3 L 143.0 344.9 L 146.5 344.1 L 150.0 343.8 L 150.0 343.8 L 153.5 344.1 L 157.0 345.0 L 160.5 346.6 L 164.0 348.6 L 167.5 351.2 L 171.0 354.2 L 174.5 357.6 L 178.0 361.3 L 181.5 365.2 L 185.0 369.1 L 188.5 373.1 L 192.0 377.0 L 195.5 380.6 L 199.0 384.0 L 202.5 387.1 L 206.0 389.6 L 209.5 391.7 L 213.0 393.2 L 216.5 394.2 L 220.0 394.5 L 220.0 394.5 L 224.0 394.3 L 228.0 393.6 L 232.0 392.6 L 236.0 391.3 L 240.0 389.5 L 244.0 387.5 L 248.0 385.3 L 252.0 382.8 L 256.0 380.2 L 260.0 377.6 L 264.0 375.0 L 268.0 372.4 L 272.0 369.9 L 276.0 367.7 L 280.0 365.7 L 284.0 364.0 L 288.0 362.6 L 292.0 361.6 L 296.0 360.9 L 300.0 360.7 L 300.0 360.7 L 304.0 361.5 L 308.0 363.7 L 312.0 367.4 L 316.0 372.4 L 320.0 378.6 L 324.0 385.9 L 328.0 394.0 L 332.0 402.9 L 336.0 412.2 L 340.0 421.7 L 344.0 431.2 L 348.0 440.5 L 352.0 449.4 L 356.0 457.5 L 360.0 464.8 L 364.0 471.0 L 368.0 476.0 L 372.0 479.7 L 376.0 481.9 L 380.0 482.7 L 380.0 482.7 L 384.5 482.5 L 389.0 482.1 L 393.5 481.3 L 398.0 480.3 L 402.5 479.1 L 407.0 477.6 L 411.5 476.0 L 416.0 474.2 L 420.5 472.3 L 425.0 470.4 L 429.5 468.5 L 434.0 466.6 L 438.5 464.8 L 443.0 463.2 L 447.5 461.7 L 452.0 460.5 L 456.5 459.5 L 461.0 458.7 L 465.5 458.3 L 470.0 458.1" style="fill:none;stroke:var(--fig-red);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:5 4"/>
+  <path d="M 470.0 458.1 Q 520.0 428.1 566.0 418.1" style="fill:none;stroke:var(--fig-red);stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:4 3"/>
+  <path d="M 566.0 418.1 L 559.9 423.0 L 560.9 419.2 L 558.4 416.2 Z" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:0.8;stroke-linejoin:round"/>
+  <text x="570.0" y="418.1" class="bchem-12-kinetic-proofreading-rd" text-anchor="start">해리·버림</text>
+  <text x="80.0" y="416.0" class="bchem-12-kinetic-proofreading-s" text-anchor="middle">R + T₃</text>
+  <text x="220.0" y="445.4" class="bchem-12-kinetic-proofreading-s" text-anchor="middle">R·T₃</text>
+  <text x="380.0" y="533.6" class="bchem-12-kinetic-proofreading-s" text-anchor="middle">R·aa-tRNA</text>
+  <line x1="220.0" y1="402.3" x2="220.0" y2="411.6" style="stroke:var(--fig-violet);stroke-width:1.3;stroke-linecap:round"/>
+  <path d="M 220.0 416.4 L 217.0 410.4 L 220.0 411.9 L 223.0 410.4 Z" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:0.8;stroke-linejoin:round"/>
+  <path d="M 220.0 397.5 L 223.0 403.5 L 220.0 402.0 L 217.0 403.5 Z" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:0.8;stroke-linejoin:round"/>
+  <rect x="150.0" y="451.4" width="140.0" height="20.0" rx="4" style="fill:var(--fig-paper);stroke:none;stroke-width:1.2;opacity:0.85"/>
+  <text x="220.0" y="465.4" class="bchem-12-kinetic-proofreading-vi" text-anchor="middle">ΔΔG = 11.9 kJ/mol</text>
+  <line x1="380.0" y1="490.5" x2="380.0" y2="499.8" style="stroke:var(--fig-violet);stroke-width:1.3;stroke-linecap:round"/>
+  <path d="M 380.0 504.6 L 377.0 498.6 L 380.0 500.1 L 383.0 498.6 Z" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:0.8;stroke-linejoin:round"/>
+  <path d="M 380.0 485.7 L 383.0 491.7 L 380.0 490.2 L 377.0 491.7 Z" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:0.8;stroke-linejoin:round"/>
+  <rect x="310.0" y="539.6" width="140.0" height="20.0" rx="4" style="fill:var(--fig-paper);stroke:none;stroke-width:1.2;opacity:0.85"/>
+  <text x="380.0" y="553.6" class="bchem-12-kinetic-proofreading-vi" text-anchor="middle">교정에서 ΔΔG 한 번 더</text>
+  <text x="392.0" y="376.0" class="bchem-12-kinetic-proofreading-w" text-anchor="start">GTP 가수 분해:</text>
+  <text x="392.0" y="394.0" class="bchem-12-kinetic-proofreading-rd" text-anchor="start">큰 낙차 → 되돌아갈 수 없음</text>
+  <line x1="60.0" y1="330.0" x2="60.0" y2="600.0" style="stroke:var(--fig-muted);stroke-width:1.2;stroke-linecap:round"/>
+  <text x="52.0" y="340.0" class="bchem-12-kinetic-proofreading-s" text-anchor="end">G</text>
+  <text x="700.0" y="314.0" class="bchem-12-kinetic-proofreading-s" text-anchor="end">굵은 초록 = 올바른 짝, 빨간 점선 = 틀린 짝</text>
+  <text x="704.0" y="603.0" class="bchem-12-kinetic-proofreading-s" text-anchor="end">펩타이드 전이</text>
+</svg>

@@ -1,7 +1,7 @@
 /* 생화학 3 MWC(협주) 모형 탐색기: L, c, K_R, n 이 포화 곡선·R 상태 분율·힐 도시·리간드 수별 T/R 비를 어떻게 정하는가 */
 Sims.register('mj-mwc-explorer', {
   title: 'MWC 모형 탐색기 — 세 매개변수가 S자를 만드는 과정',
-  caption: 'log L, c, K_R, 소단위 수 n을 바꾸며 세 그래프를 함께 보자. ① 포화 곡선 θ(실선)와 R 상태 분율 R̄(파란 선), 점선은 미오글로빈(P₅₀ 2.8 mmHg). ② 힐 도시: 양 끝은 기울기 1인 두 점근선(T 자리·R 자리)에 붙고, 반 포화의 기울기가 n_H이다. ③ 리간드가 i개 붙은 분자의 T/R 비 Lcⁱ(로그 막대): 막대가 1(가로선) 아래로 내려가는 곳에서 4차 구조가 R로 넘어간다. 원고 값(L = 1.0×10⁵, c = 0.010, K_R = 1.4 mmHg, n = 4)에서 P₅₀ 26.2 mmHg·n_H 2.85, L = 10⁶(문제 19)에서 P₅₀ 49.1 mmHg·n_H 2.36이 나온다. 협동성은 Lc^(n/2) ≈ 1일 때 가장 크다. 계산은 θ = [α(1+α)ⁿ⁻¹ + Lcα(1+cα)ⁿ⁻¹]/[(1+α)ⁿ + L(1+cα)ⁿ], α = p/K_R이다. BPG·pH 단추는 이종 조절자를 L의 변화(×10, ×3)로 흉내 낸 것이고, CO 단추는 CO가 한 자리를 차지해 R 상태 쪽으로 c배 기울인다고 보고 나머지 n − 1 자리를 L 대신 Lc로 계산한 단순화이다(θ는 남은 자리 가운데 산소가 찬 비율).',
+  caption: 'log L, c, K_R, 소단위 수 n을 바꾸며 세 그래프를 함께 보자. ① 포화 곡선 θ(실선)와 R 상태 분율 R̄(파란 선), 점선은 미오글로빈(P₅₀ 2.8 mmHg). ② 힐 도시: 양 끝은 기울기 1인 두 점근선(T 자리·R 자리)에 붙고, 반 포화의 기울기가 n_H이다. 점근선은 정확한 식(아래 K_R(1+L)/(1+Lc), 위 K_R(1+Lcⁿ⁻¹)/(1+Lcⁿ))으로 그리므로, Lcⁿ⁻¹이 1보다 아주 작지 않으면 K_T·K_R에서 벗어난다(원고 값에서 위쪽은 K_R = 1.4가 아니라 1.54 mmHg). ③ 리간드가 i개 붙은 분자의 T/R 비 Lcⁱ(로그 막대): 막대가 1(가로선) 아래로 내려가는 곳에서 4차 구조가 R로 넘어간다. 원고 값(L = 1.0×10⁵, c = 0.010, K_R = 1.4 mmHg, n = 4)에서 P₅₀ 26.2 mmHg·n_H 2.85, L = 10⁶(문제 19)에서 P₅₀ 49.1 mmHg·n_H 2.36이 나온다. 협동성은 Lc^(n/2) ≈ 1일 때 가장 크다. 계산은 θ = [α(1+α)ⁿ⁻¹ + Lcα(1+cα)ⁿ⁻¹]/[(1+α)ⁿ + L(1+cα)ⁿ], α = p/K_R이다. BPG·pH 단추는 이종 조절자를 L의 변화로 흉내 낸 것이다(BPG ×10; pH 7.2는 ×2.2로, 원고 값에서 P₅₀이 예제 6의 32.4 mmHg에 가까운 32.5 mmHg가 되게 맞췄다). CO 단추는 모든 사량체에 CO가 하나씩 붙어 있다고 보고(CO의 K_R/K_T도 산소와 같은 c라고 가정), 그 분자의 T/R 비가 Lc가 되므로 나머지 n − 1 자리를 L 대신 Lc로 계산한 MWC 모형이다(θ는 남은 자리 가운데 산소가 찬 비율).',
   init: function (api) {
     var st = { logL: 5, logc: -2, KR: 1.4, n: 4, co: false };
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.9 : 0.62; }, label: 'MWC 모형의 포화 곡선, 힐 도시, 리간드 수별 T/R 비' });
@@ -11,7 +11,7 @@ Sims.register('mj-mwc-explorer', {
     var rR = api.readout('반 포화에서 R̄ ');
     var rJ = api.readout('넘어가는 리간드 수 ');
 
-    var sL = api.slider({ id: 'mj-mwc-explorer-logl', label: '알로스테릭 상수 log L', min: 0, max: 7, step: 0.05, value: st.logL,
+    var sL = api.slider({ id: 'mj-mwc-explorer-logl', label: '알로스테릭 상수 log L', min: 0, max: 7, step: 0.01, value: st.logL,
       format: function (v) { return v.toFixed(2) + ' (L = ' + fmtE(Math.pow(10, v)) + ')'; }, onInput: function (v) { st.logL = v; draw(); } });
     var sC = api.slider({ id: 'mj-mwc-explorer-c', label: 'c = K_R/K_T', min: -3, max: 0, step: 0.02, value: st.logc,
       format: function (v) { return fmtE(Math.pow(10, v)); }, onInput: function (v) { st.logc = v; draw(); } });
@@ -24,7 +24,7 @@ Sims.register('mj-mwc-explorer', {
     api.button('L = 10⁶(문제 19)', function () { st.co = false; coBtn.setAttribute('aria-pressed', 'false'); sL.set(6); sC.set(-2); sK.set(1.4); sN.set(4); }, { parent: g1 });
     var g2 = api.group();
     api.button('BPG 추가(L ×10)', function () { sL.set(Math.min(7, st.logL + 1)); }, { parent: g2 });
-    api.button('pH 7.2(L ×3)', function () { sL.set(Math.min(7, st.logL + Math.log10(3))); }, { parent: g2 });
+    api.button('pH 7.2(L ×2.2)', function () { sL.set(Math.min(7, st.logL + Math.log10(2.2))); }, { parent: g2 });
     var coBtn = api.button('CO가 한 자리를 차지', function (b) { st.co = !st.co; b.setAttribute('aria-pressed', st.co ? 'true' : 'false'); draw(); }, { parent: g2, toggle: true });
 
     function fmtE(x) {
