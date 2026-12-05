@@ -1,6 +1,6 @@
 /* 생화학 4 효소: E + S ⇌ ES → E + P 의 시간 경과(수치 적분) — 전정류 → 정류 → 기질 고갈, 정류 상태 근사가 무너지는 조건 */
 Sims.register('mj-steady-state-approach', {
-  title: 'E + S ⇌ ES → E + P를 시간에 따라 풀어 보기 — 정류 상태 근사는 언제 맞을까?',
+  title: 'E + S ⇄ ES → E + P를 시간에 따라 풀어 보기 — 정류 상태 근사는 언제 맞을까?',
   caption: '다섯 슬라이더로 속도 상수와 처음 농도를 바꾸어 보자. 왼쪽 그래프는 로그 시간축에 [E], [ES]([E]₀로 나눔)와 [S], [P]([S]₀로 나눔)를 그린 것으로, ' +
     '[ES]가 시간 상수 τ = 1/(k₁[S]₀ + k₋₁ + k₂)로 솟는 전정류 구간, [ES]가 거의 일정한 정류 구간, 기질이 바닥나는 구간이 차례로 보인다. ' +
     '오른쪽 그래프는 [ES]/[E]₀의 수치해(보라 실선)와 정류 상태 근사 [S]/(K_M + [S])(주황 점선, 그 순간의 [S]를 넣음)를 겹친 것이다. ' +
@@ -23,11 +23,11 @@ Sims.register('mj-steady-state-approach', {
       ['문제 16 (나)', { k1: 6, km1: Math.log10(40), k2: 1, e0: Math.log10(2e-5), s0: -5 }],
     ];
     var S = {};
-    S.k1 = api.slider({ id: 'mj-steady-state-approach-k1', label: 'k₁', min: 6, max: 9, step: 0.02, value: st.k1, format: fR('M⁻¹s⁻¹'), onInput: function (v) { st.k1 = v; upd(); } });
-    S.km1 = api.slider({ id: 'mj-steady-state-approach-km1', label: 'k₋₁', min: 0, max: 4, step: 0.02, value: st.km1, format: fR('s⁻¹'), onInput: function (v) { st.km1 = v; upd(); } });
-    S.k2 = api.slider({ id: 'mj-steady-state-approach-k2', label: 'k₂', min: -1, max: 3, step: 0.02, value: st.k2, format: fR('s⁻¹'), onInput: function (v) { st.k2 = v; upd(); } });
-    S.e0 = api.slider({ id: 'mj-steady-state-approach-e0', label: '[E]₀', min: -9, max: -4, step: 0.02, value: st.e0, format: fC, onInput: function (v) { st.e0 = v; upd(); } });
-    S.s0 = api.slider({ id: 'mj-steady-state-approach-s0', label: '[S]₀', min: -6, max: -2, step: 0.02, value: st.s0, format: fC, onInput: function (v) { st.s0 = v; upd(); } });
+    S.k1 = api.slider({ id: 'mj-steady-state-approach-k1', label: 'k₁', min: 6, max: 9, step: 0.001, value: st.k1, format: fR('M⁻¹s⁻¹'), onInput: function (v) { st.k1 = v; upd(); } });
+    S.km1 = api.slider({ id: 'mj-steady-state-approach-km1', label: 'k₋₁', min: 0, max: 4, step: 0.001, value: st.km1, format: fR('s⁻¹'), onInput: function (v) { st.km1 = v; upd(); } });
+    S.k2 = api.slider({ id: 'mj-steady-state-approach-k2', label: 'k₂', min: -1, max: 3, step: 0.001, value: st.k2, format: fR('s⁻¹'), onInput: function (v) { st.k2 = v; upd(); } });
+    S.e0 = api.slider({ id: 'mj-steady-state-approach-e0', label: '[E]₀', min: -9, max: -4, step: 0.001, value: st.e0, format: fC, onInput: function (v) { st.e0 = v; upd(); } });
+    S.s0 = api.slider({ id: 'mj-steady-state-approach-s0', label: '[S]₀', min: -6, max: -2, step: 0.001, value: st.s0, format: fC, onInput: function (v) { st.s0 = v; upd(); } });
     var pb = PRE.map(function (p, i) {
       return api.button(p[0], function () {
         quiet = true; Object.keys(p[1]).forEach(function (k) { S[k].set(p[1][k]); }); quiet = false;
@@ -134,7 +134,7 @@ Sims.register('mj-steady-state-approach', {
       var r1 = stk ? { x: 0, y: 0, w: w, h: h / 2 } : { x: 0, y: 0, w: w / 2, h: h };
       var r2 = stk ? { x: 0, y: h / 2, w: w, h: h / 2 } : { x: w / 2, y: 0, w: w / 2, h: h };
       var yt = [[0, '0'], [0.25, '0.25'], [0.5, '0.5'], [0.75, '0.75'], [1, '1']];
-      var f = frame(T, r1, [t0, t1], [0, 1.08], { title: '농도의 시간 경과', xlab: '시간 t (s, 로그 눈금)', ylab: '농도 / 기준 농도', yt: yt });
+      var f = frame(T, r1, [t0, t1], [0, 1.08], { title: '농도의 시간 경과', xlab: '시간 t (s, 로그 눈금)', ylab: '[E]·[ES] ÷ [E]₀,  [S]·[P] ÷ [S]₀', yt: yt });
       var Ee = [], ES = [], Ss = [], Pp = [], peak = 0;
       P.forEach(function (q) {
         Ee.push([q[0], (E0 - q[1]) / E0]); ES.push([q[0], q[1] / E0]); Ss.push([q[0], q[2] / S0]); Pp.push([q[0], (S0 - q[2] - q[1]) / S0]);
@@ -142,20 +142,21 @@ Sims.register('mj-steady-state-approach', {
       });
       plot(f, Ee, T.figBlue, 2.2); plot(f, ES, T.figViolet, 2.6); plot(f, Ss, T.figGreen, 2.2, [6, 3]); plot(f, Pp, T.figAmber, 2.2, [6, 3]);
       vline(f, tau, T.figMuted, 'τ');
-      var lx = f.L + 6, ly = f.Tp + 26;
-      txt('[E]/[E]₀', lx, ly, T.figBlue, 'left', true); txt('[ES]/[E]₀', lx + 58, ly, T.figViolet, 'left', true);
-      txt('[S]/[S]₀', lx, ly + 15, T.figGreen, 'left', true); txt('[P]/[S]₀', lx + 58, ly + 15, T.figAmber, 'left', true);
+      var lx = f.R, ly = r1.y + 15;
+      [['[P]', T.figAmber], ['[S]', T.figGreen], ['[ES]', T.figViolet], ['[E]', T.figBlue]].forEach(function (q) {
+        txt(q[0], lx, ly, q[1], 'right', true); lx -= ctx.measureText(q[0]).width + 10;
+      });
       // ② [ES]/[E]₀ 수치해와 근사
       var g2 = frame(T, r2, [t0, t1], [0, 1.08], { title: '[ES]/[E]₀: 수치해와 정류 상태 근사', xlab: '시간 t (s, 로그 눈금)', ylab: '[ES] / [E]₀', yt: yt });
       var AP = P.map(function (q) { return [q[0], q[2] / (KM + q[2])]; });
-      plot(g2, AP, T.figAccent, 2.2, [6, 4]); plot(g2, ES, T.figViolet, 2.6);
+      plot(g2, AP, T.figAmber, 2.2, [6, 4]); plot(g2, ES, T.figViolet, 2.6);
       vline(g2, tau, T.figMuted, 'τ');
-      txt('실선: 수치해', g2.L + 6, g2.Tp + 26, T.figViolet, 'left', true);
-      txt('점선: [S]/(K_M + [S])', g2.L + 6, g2.Tp + 41, T.figAccent, 'left', true);
+      txt('실선: 수치해', g2.L + 6, g2.B - 30, T.figViolet, 'left', true);
+      txt('점선: [S]/(K_M + [S])', g2.L + 6, g2.B - 15, T.figAmber, 'left', true);
       if (ratio > 0.1) {
         ctx.font = '600 12px ' + T.fontBody; ctx.fillStyle = T.figRed; ctx.textAlign = 'right';
-        ctx.fillText('⚠ [E]₀가 [S]₀ + K_M에 견줄 만큼 커서', g2.R - 6, g2.B - 22);
-        ctx.fillText('정류 상태 근사(MM 식)가 맞지 않는다', g2.R - 6, g2.B - 7);
+        ctx.fillText('⚠ [E]₀가 [S]₀ + K_M에 견줄 만큼 커서', g2.R - 6, g2.Tp + 16);
+        ctx.fillText('정류 상태 근사(MM 식)가 맞지 않는다', g2.R - 6, g2.Tp + 31);
       }
       var vMM = k2 * E0 * S0 / (KM + S0), vNum = k2 * peak, err = (vMM - vNum) / vNum;
       rK.set(fmtConc(KM) + ', ' + fmtConc(Kd));

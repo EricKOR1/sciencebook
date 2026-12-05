@@ -2,7 +2,7 @@
 Sims.register('mj-inhibition-explorer', {
   title: '가역 저해 네 유형 — α와 α′가 곡선과 이중 역수 직선을 어떻게 바꿀까?',
   caption: '저해 유형을 고르고 [I]와 K_I, K_I′(또는 α, α′)를 바꾸어 보자. Vmax = 100 μM/min, K_M = 0.50 mM은 고정이다. ' +
-    '왼쪽은 v–[S] 곡선(회색 점선: 저해 없음), 오른쪽은 1/v–1/[S] 직선이다. 겉보기 값은 Vmax^app = Vmax/α′, K_M^app = αK_M/α′이고, ' +
+    '왼쪽은 v–[S] 곡선(회색 점선: 저해 없음), 오른쪽은 1/v–1/[S] 직선이다. 겉보기 값은 Vmaxᵃᵖᵖ = Vmax/α′, K_Mᵃᵖᵖ = αK_M/α′이고, ' +
     '두 직선의 교점(주황 점)은 경쟁적이면 세로축, 순수 비경쟁적이면 가로축, 혼합이면 제2사분면(α > α′) 또는 제3사분면(α < α′)에 생기며, 불경쟁적이면 두 직선이 평행하다.',
   init: function (api) {
     var VM = 100, KM = 0.5;
@@ -10,7 +10,7 @@ Sims.register('mj-inhibition-explorer', {
     var st = { t: 0, mode: 0, I: 0.2, lk: -1, lk2: Math.log10(0.3), a: 3, a2: 2 };
     var cv = api.canvas({ aspect: function (w) { return w < 640 ? 1.45 : 0.46; }, label: '저해가 있을 때와 없을 때의 v–[S] 곡선과 라인위버–버크 직선' });
     var ctx = cv.ctx;
-    var rA = api.readout('α, α′  '), rV = api.readout('Vmax^app, K_M^app  '), rP = api.readout('[S] = K_M에서 저해  '), rX = api.readout('교점  ');
+    var rA = api.readout('α, α′  '), rV = api.readout('Vmaxᵃᵖᵖ, K_Mᵃᵖᵖ  '), rP = api.readout('[S] = K_M에서 저해  '), rX = api.readout('교점  ');
     var g1 = api.group();
     var tb = TYPES.map(function (n, k) { return api.button(n, function () { st.t = k; sync(); draw(); }, { toggle: true, pressed: k === 0, parent: g1 }); });
     var g2 = api.group();
@@ -76,7 +76,11 @@ Sims.register('mj-inhibition-explorer', {
       ctx.beginPath(); pts.forEach(function (q, k) { var X = f.sx(q[0]), Y = f.sy(q[1]); if (k) ctx.lineTo(X, Y); else ctx.moveTo(X, Y); });
       ctx.strokeStyle = col; ctx.lineWidth = w; ctx.setLineDash(dash || []); ctx.stroke(); ctx.restore();
     }
-    function txt(s, x, y, col, al, bold) { ctx.font = (bold ? '600 ' : '') + '11px ' + T0.fontBody; ctx.fillStyle = col; ctx.textAlign = al || 'left'; ctx.fillText(s, x, y); }
+    function txt(s, x, y, col, al, bold, bg) {
+      ctx.font = (bold ? '600 ' : '') + '11px ' + T0.fontBody; ctx.textAlign = al || 'left';
+      if (bg) { var wd = ctx.measureText(s).width, x0 = al === 'right' ? x - wd : al === 'center' ? x - wd / 2 : x; ctx.fillStyle = T0.figPanel; ctx.globalAlpha = 0.85; ctx.fillRect(x0 - 2, y - 10, wd + 4, 14); ctx.globalAlpha = 1; }
+      ctx.fillStyle = col; ctx.fillText(s, x, y);
+    }
     function dot(f, x, y, col) {
       var X = f.sx(x), Y = f.sy(y);
       if (X < f.L - 1 || X > f.R + 1 || Y < f.Tp - 1 || Y > f.B + 1) return false;
@@ -95,9 +99,9 @@ Sims.register('mj-inhibition-explorer', {
       for (var j = 0; j <= 200; j++) { var s = 5 * j / 200; P0.push([s, VM * s / (KM + s)]); P1.push([s, VM * s / (a * KM + a2 * s)]); }
       plot(f, P0, T.figMuted, 1.8, [6, 4]); plot(f, P1, col, 2.6);
       plot(f, [[0, Vap], [5, Vap]], col, 1.2, [3, 3]);
-      if (Kap <= 5) { plot(f, [[Kap, 0], [Kap, Vap / 2], [0, Vap / 2]], col, 1.2, [3, 3]); txt('K_M^app = ' + f3(Kap), f.sx(Kap) + 4, f.B - 6, col); }
-      else txt('K_M^app = ' + f3(Kap) + ' mM (오른쪽 밖)', f.R - 6, f.B - 6, col, 'right');
-      txt('Vmax^app = ' + f3(Vap), f.R - 6, f.sy(Vap) - 5, col, 'right', true);
+      if (Kap <= 5) { plot(f, [[Kap, 0], [Kap, Vap / 2], [0, Vap / 2]], col, 1.2, [3, 3]); txt('K_Mᵃᵖᵖ = ' + f3(Kap), f.sx(Kap) + 4, f.B - 6, col); }
+      else txt('K_Mᵃᵖᵖ = ' + f3(Kap) + ' mM (오른쪽 밖)', f.R - 6, f.B - 6, col, 'right');
+      txt('Vmaxᵃᵖᵖ = ' + f3(Vap), f.R - 6, f.sy(Vap) - 5, col, 'right', true);
       // ② 1/v–1/[S]
       var A1 = KM / VM, B1 = 1 / VM, A2 = a * KM / VM, B2 = a2 / VM;
       var par = Math.abs(a - 1) < 1e-9, same = par && Math.abs(a2 - 1) < 1e-9;
@@ -115,15 +119,15 @@ Sims.register('mj-inhibition-explorer', {
       if (same) where = '저해 없음(두 직선이 같다)';
       else if (par) where = '없음 — 평행(기울기 같음)';
       else {
-        var shown = dot(g, xs, ys, T.figAccent);
+        var shown = dot(g, xs, ys, T.figAmber);
         if (Math.abs(xs) < 1e-9) where = '세로축 위 (0, ' + f3(ys) + ')';
         else if (Math.abs(ys) < 1e-9 * Math.max(1, ymax)) where = '가로축 위 (' + f3(xs) + ', 0)';
         else where = (ys > 0 ? '제2사분면' : '제3사분면') + ' (' + f3(xs) + ', ' + f3(ys) + ')';
-        if (shown) txt('(' + f3(xs) + ', ' + f3(ys) + ')', g.sx(xs) + 8, g.sy(ys) - 8, T.figAccent, 'left', true);
-        else txt('교점은 그래프 밖', g.L + 6, g.Tp + 14, T.figAccent);
+        if (shown) txt('교점 (' + f3(xs) + ', ' + f3(ys) + ')', g.sx(xs) + (xs > (xmin + xmax) / 2 ? -8 : 8), g.sy(ys) + 16, T.figAmber, xs > (xmin + xmax) / 2 ? 'right' : 'left', true, true);
+        else txt('교점은 그래프 밖', g.R - 6, g.B - 6, T.figAmber, 'right');
       }
-      txt('세로 절편 α′/Vmax = ' + f3(B2), g.R - 6, g.B - 20, col, 'right');
-      txt('가로 절편 −1/K_M^app = ' + f3(-1 / Kap), g.R - 6, g.B - 6, col, 'right');
+      txt('세로 절편 α′/Vmax = ' + f3(B2), g.L + 6, g.Tp + 14, col, 'left', false, true);
+      txt('가로 절편 −1/K_Mᵃᵖᵖ = ' + f3(-1 / Kap), g.L + 6, g.Tp + 28, col, 'left', false, true);
       rA.set(f3(a) + ', ' + f3(a2));
       rV.set(f3(Vap) + ' μM/min, ' + f3(Kap) + ' mM');
       rP.set((100 * (1 - 2 / (a + a2))).toFixed(1) + ' %');
