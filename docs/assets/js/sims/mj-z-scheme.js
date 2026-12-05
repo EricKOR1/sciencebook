@@ -83,7 +83,7 @@ Sims.register('mj-z-scheme', {
       ctx.beginPath(); ctx.moveTo(fd.x, fd.y + 8); ctx.quadraticCurveTo((fd.x + pq.x) / 2, ly.Y(0.85), pq.x + 4, pq.y + 8); ctx.stroke();
       ctx.setLineDash([]); ctx.globalAlpha = 1;
       ctx.fillStyle = T.figViolet; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'center';
-      ctx.fillText('순환 ' + st.cyc + ' %', (fd.x + pq.x) / 2, ly.Y(0.62) + (ly.small ? 0 : 0));
+      ctx.fillText('순환 ' + st.cyc + ' %', ly.X(0.71), ly.Y(0.12));
       // 선형 경로
       var lp = pathPts(LIN, ly);
       ctx.strokeStyle = T.figLine; ctx.lineWidth = 2; ctx.globalAlpha = r.ps2 ? 1 : 0.4;

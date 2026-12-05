@@ -29,7 +29,7 @@ Sims.register('mj-rubisco-ratio', {
 
     function model(T, opt) {
       opt = opt || {};
-      var K = T + 273.15, ppm = opt.ppm != null ? opt.ppm : st.ppm;
+      var K = T + 273, ppm = opt.ppm != null ? opt.ppm : st.ppm;
       var air = ppm * 0.034 * Math.exp(2400 * (1 / K - 1 / 298));
       var O = 260 * Math.exp(1700 * (1 / K - 1 / 298)) * (st.o2 / 21);
       var S = 90 * Math.pow(0.97, T - 25);
