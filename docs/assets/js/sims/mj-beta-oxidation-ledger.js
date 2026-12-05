@@ -125,7 +125,7 @@ Sims.register('mj-beta-oxidation-ledger', {
         ctx.fillText(isAct ? '활성' : isProp ? 'C₃' : String(i), x + ww / 2, B + 14);
       });
       ctx.fillStyle = T.figInk; ctx.font = '600 12px ' + T.fontBody; ctx.textAlign = 'left';
-      ctx.fillText('누적 ATP (바퀴마다 그 바퀴의 FADH₂·NADH 와 떨어진 아세틸-CoA 의 시트르산 회로 몫을 더함)', L, 16);
+      ctx.fillText(w < 560 ? '누적 ATP (바퀴마다 더함)' : '누적 ATP (바퀴마다 그 바퀴의 FADH₂·NADH 와 떨어진 아세틸-CoA 의 시트르산 회로 몫을 더함)', L, 16);
       ctx.font = '11px ' + T.fontBody; ctx.fillStyle = T.figMuted; ctx.textAlign = 'center';
       ctx.fillText('바퀴', (L + Rr) / 2, B + 30);
       var lx = L + 6, ly = Tp + 8;
