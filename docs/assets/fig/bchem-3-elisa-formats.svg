@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" role="img" aria-labelledby="t-bchem-3-elisa-formats d-bchem-3-elisa-formats">
+  <title id="t-bchem-3-elisa-formats">그림 생화학 3-11 ELISA의 네 방식(단면 모식도)</title>
+  <desc id="d-bchem-3-elisa-formats">판 표면(회색 띠) 위에 쌓이는 층. 직접: 항원–효소 표지 항체. 간접: 항원–1차 항체–효소 표지 2차 항체. 샌드위치: 포획 항체–항원–검출 항체(효소). 세 방식은 신호가 분석물 농도에 비례한다. 경쟁: 고정된 항체 자리를 시료 항원(흰 원)과 표지 항원(별 붙은 원)이 다투므로 신호가 농도에 반비례한다. 오른쪽: 효소 E가 무색 기질 TMB를 색소로 바꾸고, 산으로 반응을 멈춘 뒤 450 nm 흡광도를 잰다.</desc>
+  <style>.bchem-3-elisa-formats-t{font-size:14px;fill:var(--fig-ink)} .bchem-3-elisa-formats-b{font-size:14px;fill:var(--fig-ink);font-weight:600} .bchem-3-elisa-formats-h{font-size:15px;fill:var(--fig-ink);font-weight:700} .bchem-3-elisa-formats-s{font-size:13px;fill:var(--fig-muted)} .bchem-3-elisa-formats-n{font-size:13px;fill:var(--fig-muted)} .bchem-3-elisa-formats-r{font-size:13px;fill:var(--fig-red);font-weight:600} .bchem-3-elisa-formats-g{font-size:13px;fill:var(--fig-green);font-weight:600} .bchem-3-elisa-formats-v{font-size:13px;fill:var(--fig-violet)} .bchem-3-elisa-formats-pl{font-size:20px;fill:var(--fig-ink)} .bchem-3-elisa-formats-f{font-size:14px;fill:var(--fig-ink)}</style>
+  <rect x="20.0" y="240.0" width="116.0" height="12.0" rx="2" style="fill:var(--fig-muted);stroke:none;stroke-width:1.2;opacity:0.45"/>
+  <text x="78.0" y="34.0" class="bchem-3-elisa-formats-b" text-anchor="middle">직접</text>
+  <text x="78.0" y="280.0" class="bchem-3-elisa-formats-t" text-anchor="middle">신호 ∝ 농도</text>
+  <circle cx="78.0" cy="231.0" r="9" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.6"/>
+  <line x1="78.0" y1="222.0" x2="78.0" y2="204.0" style="stroke:var(--fig-blue);stroke-width:4.0;stroke-linecap:round"/>
+  <line x1="78.0" y1="204.0" x2="66.0" y2="190.0" style="stroke:var(--fig-blue);stroke-width:4.0;stroke-linecap:round"/>
+  <line x1="78.0" y1="204.0" x2="90.0" y2="190.0" style="stroke:var(--fig-blue);stroke-width:4.0;stroke-linecap:round"/>
+  <path d="M 92.0 182.0 L 89.4 188.4 L 82.5 188.9 L 87.7 193.4 L 86.1 200.1 L 92.0 196.5 L 97.9 200.1 L 96.3 193.4 L 101.5 188.9 L 94.6 188.4 Z" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1"/>
+  <text x="92.0" y="195.5" class="bchem-3-elisa-formats-s" text-anchor="middle" style="font-size:9px;fill:var(--fig-paper);font-weight:700">E</text>
+  <text x="78.0" y="304.0" class="bchem-3-elisa-formats-s" text-anchor="middle">항원 + 표지 1차</text>
+  <line x1="146.0" y1="50.0" x2="146.0" y2="300.0" style="stroke:var(--fig-line);stroke-width:1;stroke-linecap:round"/>
+  <rect x="156.0" y="240.0" width="116.0" height="12.0" rx="2" style="fill:var(--fig-muted);stroke:none;stroke-width:1.2;opacity:0.45"/>
+  <text x="214.0" y="34.0" class="bchem-3-elisa-formats-b" text-anchor="middle">간접</text>
+  <text x="214.0" y="280.0" class="bchem-3-elisa-formats-t" text-anchor="middle">신호 ∝ 농도</text>
+  <circle cx="214.0" cy="231.0" r="9" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.6"/>
+  <line x1="214.0" y1="222.0" x2="214.0" y2="204.0" style="stroke:var(--fig-blue);stroke-width:4.0;stroke-linecap:round"/>
+  <line x1="214.0" y1="204.0" x2="202.0" y2="190.0" style="stroke:var(--fig-blue);stroke-width:4.0;stroke-linecap:round"/>
+  <line x1="214.0" y1="204.0" x2="226.0" y2="190.0" style="stroke:var(--fig-blue);stroke-width:4.0;stroke-linecap:round"/>
+  <line x1="202.0" y1="194.0" x2="202.0" y2="177.8" style="stroke:var(--fig-violet);stroke-width:3.6;stroke-linecap:round"/>
+  <line x1="202.0" y1="177.8" x2="191.2" y2="165.2" style="stroke:var(--fig-violet);stroke-width:3.6;stroke-linecap:round"/>
+  <line x1="202.0" y1="177.8" x2="212.8" y2="165.2" style="stroke:var(--fig-violet);stroke-width:3.6;stroke-linecap:round"/>
+  <path d="M 215.0 158.2 L 212.4 164.6 L 205.5 165.1 L 210.7 169.6 L 209.1 176.3 L 215.0 172.7 L 220.9 176.3 L 219.3 169.6 L 224.5 165.1 L 217.6 164.6 Z" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1"/>
+  <text x="215.0" y="171.7" class="bchem-3-elisa-formats-s" text-anchor="middle" style="font-size:9px;fill:var(--fig-paper);font-weight:700">E</text>
+  <text x="214.0" y="304.0" class="bchem-3-elisa-formats-s" text-anchor="middle">1차 + 표지 2차</text>
+  <line x1="282.0" y1="50.0" x2="282.0" y2="300.0" style="stroke:var(--fig-line);stroke-width:1;stroke-linecap:round"/>
+  <rect x="292.0" y="240.0" width="116.0" height="12.0" rx="2" style="fill:var(--fig-muted);stroke:none;stroke-width:1.2;opacity:0.45"/>
+  <text x="350.0" y="34.0" class="bchem-3-elisa-formats-b" text-anchor="middle">샌드위치</text>
+  <text x="350.0" y="280.0" class="bchem-3-elisa-formats-t" text-anchor="middle">신호 ∝ 농도</text>
+  <line x1="350.0" y1="240.0" x2="350.0" y2="222.0" style="stroke:var(--fig-teal);stroke-width:4.0;stroke-linecap:round"/>
+  <line x1="350.0" y1="222.0" x2="338.0" y2="208.0" style="stroke:var(--fig-teal);stroke-width:4.0;stroke-linecap:round"/>
+  <line x1="350.0" y1="222.0" x2="362.0" y2="208.0" style="stroke:var(--fig-teal);stroke-width:4.0;stroke-linecap:round"/>
+  <circle cx="350.0" cy="202.0" r="10" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.6"/>
+  <line x1="350.0" y1="193.0" x2="350.0" y2="175.0" style="stroke:var(--fig-blue);stroke-width:4.0;stroke-linecap:round"/>
+  <line x1="350.0" y1="175.0" x2="338.0" y2="161.0" style="stroke:var(--fig-blue);stroke-width:4.0;stroke-linecap:round"/>
+  <line x1="350.0" y1="175.0" x2="362.0" y2="161.0" style="stroke:var(--fig-blue);stroke-width:4.0;stroke-linecap:round"/>
+  <path d="M 364.0 153.0 L 361.4 159.4 L 354.5 159.9 L 359.7 164.4 L 358.1 171.1 L 364.0 167.5 L 369.9 171.1 L 368.3 164.4 L 373.5 159.9 L 366.6 159.4 Z" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1"/>
+  <text x="364.0" y="166.5" class="bchem-3-elisa-formats-s" text-anchor="middle" style="font-size:9px;fill:var(--fig-paper);font-weight:700">E</text>
+  <text x="350.0" y="304.0" class="bchem-3-elisa-formats-s" text-anchor="middle">포획–항원–검출</text>
+  <line x1="418.0" y1="50.0" x2="418.0" y2="300.0" style="stroke:var(--fig-line);stroke-width:1;stroke-linecap:round"/>
+  <rect x="428.0" y="240.0" width="116.0" height="12.0" rx="2" style="fill:var(--fig-muted);stroke:none;stroke-width:1.2;opacity:0.45"/>
+  <text x="486.0" y="34.0" class="bchem-3-elisa-formats-b" text-anchor="middle">경쟁</text>
+  <text x="486.0" y="280.0" class="bchem-3-elisa-formats-r" text-anchor="middle">신호 ∝ 1/농도</text>
+  <line x1="458.0" y1="240.0" x2="458.0" y2="222.0" style="stroke:var(--fig-teal);stroke-width:4.0;stroke-linecap:round"/>
+  <line x1="458.0" y1="222.0" x2="446.0" y2="208.0" style="stroke:var(--fig-teal);stroke-width:4.0;stroke-linecap:round"/>
+  <line x1="458.0" y1="222.0" x2="470.0" y2="208.0" style="stroke:var(--fig-teal);stroke-width:4.0;stroke-linecap:round"/>
+  <line x1="514.0" y1="240.0" x2="514.0" y2="222.0" style="stroke:var(--fig-teal);stroke-width:4.0;stroke-linecap:round"/>
+  <line x1="514.0" y1="222.0" x2="502.0" y2="208.0" style="stroke:var(--fig-teal);stroke-width:4.0;stroke-linecap:round"/>
+  <line x1="514.0" y1="222.0" x2="526.0" y2="208.0" style="stroke:var(--fig-teal);stroke-width:4.0;stroke-linecap:round"/>
+  <circle cx="458.0" cy="202.0" r="9" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.6"/>
+  <circle cx="514.0" cy="202.0" r="9" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.6"/>
+  <path d="M 524.0 184.0 L 521.9 189.1 L 516.4 189.5 L 520.6 193.1 L 519.3 198.5 L 524.0 195.6 L 528.7 198.5 L 527.4 193.1 L 531.6 189.5 L 526.1 189.1 Z" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1"/>
+  <text x="524.0" y="195.5" class="bchem-3-elisa-formats-s" text-anchor="middle" style="font-size:9px;fill:var(--fig-paper);font-weight:700">E</text>
+  <circle cx="476.0" cy="120.0" r="9" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.6"/>
+  <circle cx="508.0" cy="112.0" r="9" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.6"/>
+  <path d="M 518.0 94.0 L 515.9 99.1 L 510.4 99.5 L 514.6 103.1 L 513.3 108.5 L 518.0 105.6 L 522.7 108.5 L 521.4 103.1 L 525.6 99.5 L 520.1 99.1 Z" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1"/>
+  <text x="518.0" y="105.5" class="bchem-3-elisa-formats-s" text-anchor="middle" style="font-size:9px;fill:var(--fig-paper);font-weight:700">E</text>
+  <line x1="474.0" y1="132.0" x2="463.0" y2="181.3" style="stroke:var(--fig-muted);stroke-width:1.3"/>
+  <path d="M 462.0 186.0 L 460.4 179.5 L 466.2 180.8 Z" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:0.6"/>
+  <line x1="506.0" y1="124.0" x2="513.4" y2="181.2" style="stroke:var(--fig-muted);stroke-width:1.3"/>
+  <path d="M 514.0 186.0 L 510.3 180.4 L 516.2 179.7 Z" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:0.6"/>
+  <text x="486.0" y="304.0" class="bchem-3-elisa-formats-s" text-anchor="middle">흰 원 vs 표지 항원</text>
+  <line x1="586.0" y1="50.0" x2="586.0" y2="300.0" style="stroke:var(--fig-line);stroke-width:1.4;stroke-linecap:round"/>
+  <path d="M 612.0 137.0 L 608.6 145.3 L 599.6 146.0 L 606.4 151.8 L 604.4 160.5 L 612.0 155.8 L 619.6 160.5 L 617.6 151.8 L 624.4 146.0 L 615.4 145.3 Z" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1"/>
+  <text x="612.0" y="153.5" class="bchem-3-elisa-formats-s" text-anchor="middle" style="font-size:9px;fill:var(--fig-paper);font-weight:700">E</text>
+  <text x="650.0" y="136.0" class="bchem-3-elisa-formats-s" text-anchor="middle" style="font-size:12px">TMB(무색)</text>
+  <line x1="628.0" y1="150.0" x2="663.6" y2="150.0" style="stroke:var(--fig-ink);stroke-width:1.6"/>
+  <path d="M 670.0 150.0 L 662.0 153.6 L 662.0 146.4 Z" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.6"/>
+  <circle cx="690" cy="150" r="13" style="fill:var(--fig-blue);opacity:0.75"/>
+  <text x="690.0" y="182.0" class="bchem-3-elisa-formats-s" text-anchor="middle" style="font-size:12px">파란 색소</text>
+  <line x1="690.0" y1="190.0" x2="690.0" y2="207.6" style="stroke:var(--fig-ink);stroke-width:1.6"/>
+  <path d="M 690.0 214.0 L 686.4 206.0 L 693.6 206.0 Z" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.6"/>
+  <text x="680.0" y="207.0" class="bchem-3-elisa-formats-s" text-anchor="end" style="font-size:12px">산 정지</text>
+  <circle cx="690" cy="232" r="13" style="fill:var(--fig-amber);opacity:0.85"/>
+  <text x="652.0" y="266.0" class="bchem-3-elisa-formats-t" text-anchor="middle">노랑, 450 nm</text>
+  <text x="652.0" y="34.0" class="bchem-3-elisa-formats-b" text-anchor="middle">신호 만들기</text>
+  <text x="652.0" y="60.0" class="bchem-3-elisa-formats-s" text-anchor="middle">효소 E(HRP)</text>
+  <text x="300.0" y="328.0" class="bchem-3-elisa-formats-s" text-anchor="middle">Y = 항체 · 주황 원 = 항원 · 붉은 별 E = 효소 · 회색 띠 = 판 표면</text>
+</svg>
