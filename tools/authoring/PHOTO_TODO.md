@@ -23,8 +23,8 @@
 | uchem-12 | 원자로 노심의 체렌코프 빛 | `File:Cerenkov Effect.jpg` (NRC, PD) | — ✔ 넣음(uchem-12-cherenkov-glow)
 | ubio-3 | 엽록체·틸라코이드 전자 현미경 사진 | "chloroplast transmission electron micrograph" |
 | ubio-4 | 세포질 분열, 암세포 | "cytokinesis cleavage furrow", "HeLa cells" |
-| 2-1 | 분광기, 수소 방전관 | "hydrogen discharge tube spectrum" |
-| earth-3 | 금성의 위상 실사진, 금환 일식 | "phases of Venus photograph", "annular solar eclipse" | — ✗ 마땅한 사진 없음(금성 위상 실사진 없음, 금환 일식은 시도 못 함)
+| 2-1 | 분광기, 수소 방전관 | "hydrogen discharge tube spectrum" | — ✔ 넣음(2-1-hydrogen-discharge-tube)
+| earth-3 | 금성의 위상 실사진, 금환 일식 | "phases of Venus photograph", "annular solar eclipse" | — ✗ 마땅한 사진 없음(금성 위상 실사진 없음, 금환 일식은 시도 못 함) — ✔ 넣음(earth-3-annular-eclipse-sequence)
 
 ## 사진 검수 때 확인할 것 (담당들이 남긴 것)
 
@@ -45,7 +45,7 @@
 |---|---|---|
 | m3-02 | 층운형 구름, 눈이 뚜렷한 태풍 | "stratus cloud", "nimbostratus", "Typhoon eye Himawari" |
 | chem-2 | 대전체에 휘는 물줄기, 물의 전기 분해 실물 | "water stream charged rod", "Hofmann voltameter" |
-| chem-3 | NO₂–N₂O₄ 의 온도별 색, 코발트 착이온의 색 변화 (`chem-3-temperature-tubes` 앞) | "nitrogen dioxide temperature equilibrium", "cobalt chloride equilibrium" |
+| chem-3 | NO₂–N₂O₄ 의 온도별 색, 코발트 착이온의 색 변화 (`chem-3-temperature-tubes` 앞) | "nitrogen dioxide temperature equilibrium", "cobalt chloride equilibrium" | — ✔ 넣음(chem-3-no2-n2o4-temperatures; 코발트 착이온은 못 함)
 | chem-4 | 부피 플라스크·피펫 | "volumetric flask" |
 | uphy-5 | 타코마 다리, 초음속 충격파 | "Tacoma Narrows Bridge 1940 collapse", "FA-18 Hornet sonic boom vapor cone" |
 | uphy-11 | 광섬유의 전반사, CD 의 회절색 | "optical fiber light total internal reflection" |
@@ -71,7 +71,7 @@
 | earth-2 | 부정합·퇴적 구조·습곡·단층 노두, 변성암·화성암 표본, 한반도 지질 명소 | "angular unconformity outcrop", "Siccar Point", "ripple marks rock", "mud cracks fossil", "cross bedding sandstone", "fold outcrop anticline", "normal fault outcrop", "gneiss foliation", "Jusangjeolli columnar joint Jeju", "Seongsan Ilchulbong tuff cone", "Chaeseokgang", "Hantangang basalt", "Gosu cave Danyang" | — ✔ 넣음(earth-2-siccar-point-unconformity; 나머지 항목은 못 함) — ✔ 넣음(earth-2-anticline-outcrop, earth-2-jeju-columnar-joints)
 | esys-1 | 호상 철광층, 순상·성층 화산, 화산 분출물, 암석 박편, 열수 분출공 | "banded iron formation", "Mauna Loa shield volcano", "stratovolcano Mount Fuji", "volcanic bomb", "pumice", "porphyritic texture thin section", "black smoker hydrothermal vent" | — ✔ 넣음(esys-1-banded-iron-formation; 나머지 항목은 못 함) — ✔ 넣음(esys-1-mauna-loa-shield)
 | esys-2 | 너울·풍랑, 이안류, 쓰나미, 조석 간만의 차, 갯벌, 곶과 만 | "ocean swell", "rip current aerial", "2011 Tohoku tsunami wave", "Bay of Fundy high low tide", "Korea west coast tidal flat low tide", "Suncheon Bay tidal flat", "headland erosion sea stack" | — ✔ 넣음(esys-2-fundy-high-low-tide; 나머지 항목은 못 함)
-| esys-3 | 안개·구름의 종류, 눈 결정·우박, 산을 넘는 구름, 토네이도(받아 둔 원본: ph-earth-b/raw-tornado.png) | "radiation fog valley", "advection fog sea", "stratus cloud layer", "cirrus", "nimbostratus", "snowflake micrograph", "hailstone cross section", "orographic cloud" |
+| esys-3 | 안개·구름의 종류, 눈 결정·우박, 산을 넘는 구름, 토네이도(받아 둔 원본: ph-earth-b/raw-tornado.png) | "radiation fog valley", "advection fog sea", "stratus cloud layer", "cirrus", "nimbostratus", "snowflake micrograph", "hailstone cross section", "orographic cloud" | — ✔ 넣음(esys-3-bentley-snow-crystals) — ✔ 넣음(esys-3-valley-fog)
 
 ## 못 찾은 자리(계속 — 일반지구과학·통합과학 지구 단원)
 
@@ -80,7 +80,7 @@
 | uearth-2 | 해령·열곡, 해구·호상 열도, 동아프리카 열곡대, 히말라야, 변환 단층, 하와이–엠퍼러 해산열, 지진 기록, 해저 자기 줄무늬, 빙하 후퇴 뒤 융기 | "Mid-Atlantic Ridge bathymetry", "Thingvellir rift Iceland", "Mariana Trench bathymetry", "Aleutian arc", "East African Rift aerial", "Red Sea Afar from space", "Himalaya from ISS", "fracture zone bathymetry", "Hawaiian Emperor seamount chain bathymetry", "seismogram P S wave", "magnetic anomaly stripes Reykjanes", "postglacial rebound raised beach" |
 | uearth-4 | 풍화, 토양 단면, 산사태, V자곡·폭포, 망상 하천, 곡류·우각호, 선상지, 삼각주, 단구, 감입 곡류, 탑 카르스트, U자곡·권곡·호른·피오르, 빙퇴석류, 찰흔, 사구, 삼릉석, 뢰스, 시스택, 사주·석호, 해안 단구 | "frost wedging", "exfoliation dome", "spheroidal weathering", "soil profile horizons", "landslide aerial", "V-shaped valley", "braided river", "meander oxbow lake aerial", "alluvial fan Death Valley", "Mississippi delta Landsat", "river terraces", "incised meander Goosenecks", "tower karst Guilin", "U-shaped valley Yosemite", "cirque", "Matterhorn horn", "fjord Norway", "moraine", "drumlin", "esker", "glacial erratic", "glacial striations", "barchan dunes", "ventifact", "yardang", "loess plateau", "sea stack sea arch", "spit lagoon aerial", "wave-cut platform" |
 | uearth-5 | 부정합, 관입·포획암, 지층 대비, 표준 화석(필석·방추충), 생흔 화석, 규화목, 지르콘, 호상 철광층, 에디아카라, 석탄기 숲, 범람 현무암, 충격 석영, 칙술루브, 한반도 지질 명소 | "angular unconformity Siccar Point", "Grand Canyon Great Unconformity", "xenolith", "dike cross-cutting", "graptolite fossil", "fusulinid", "dinosaur footprints trace fossil", "petrified wood", "zircon crystal SEM", "banded iron formation", "Ediacaran fossil Dickinsonia", "Carboniferous forest reconstruction", "Deccan Traps", "shocked quartz", "Chicxulub gravity anomaly", "Danyang karst", "Jeju columnar joints" |
-| uearth-6 | 해저 지형, 쓰나미, 쇄파·너울, 용승, 엘니뇨 수온, 조력 발전소, 관측 장비 | "multibeam bathymetry mid-ocean ridge", "2004 tsunami Thailand wave", "plunging breaker wave", "upwelling satellite chlorophyll California", "El Nino 1997 sea surface temperature anomaly", "Sihwa Lake tidal power station", "CTD rosette sampler", "Argo float deployment" |
+| uearth-6 | 해저 지형, 쓰나미, 쇄파·너울, 용승, 엘니뇨 수온, 조력 발전소, 관측 장비 | "multibeam bathymetry mid-ocean ridge", "2004 tsunami Thailand wave", "plunging breaker wave", "upwelling satellite chlorophyll California", "El Nino 1997 sea surface temperature anomaly", "Sihwa Lake tidal power station", "CTD rosette sampler", "Argo float deployment" | — ✔ 넣음(uearth-6-black-smoker)
 | uearth-7 | 구름 10종, 적운의 평평한 밑면, 안개, 우박·싸락눈, 푄, 페트병 구름 실험 | "cirrus clouds", "altocumulus", "nimbostratus", "stratocumulus", "cirrostratus halo", "cumulus humilis flat base", "radiation fog valley", "advection fog sea", "hailstone cross section layers", "graupel", "foehn wall cloud", "cloud in a bottle experiment" |
 | uearth-8 | 온대 저기압 위성 영상, 스콜선, 토네이도, 슈퍼셀, 용오름, 다운버스트, 태풍의 눈, 관측 기구, 해풍 전선 | "extratropical cyclone satellite comma cloud", "squall line radar", "tornado Oklahoma", "supercell thunderstorm mesocyclone", "waterspout", "microburst", "typhoon eye ISS", "radiosonde launch", "weather radar dome", "sea breeze front cumulus" |
 | uearth-9 | 빙하 코어, 나이테, 유공충, 석순 단면, 해빙 감소, 해수면 상승, 산호 백화, 영구 동토 | "ice core section annual layers", "tree ring cross section", "foraminifera SEM", "stalagmite cross section", "Arctic sea ice minimum 1979 2012", "coastal flooding king tide", "coral bleaching", "thawing permafrost" |
@@ -116,7 +116,7 @@
 
 | 단원 | 넣을 자리 | 검색어 또는 파일 |
 |---|---|---|
-| uearth-1 | 운모·방해석·황철석, 화성암 조직판(반상·흑요석·다공질 현무암), 사층리·연흔 노두 | "GeoDIL quartz OR pyrite", "calcite cleavage rhombohedron", "GeoDIL muscovite OR obsidian OR porphyry OR schist OR slate", "cross-bedding sandstone outcrop" |
+| uearth-1 | 운모·방해석·황철석, 화성암 조직판(반상·흑요석·다공질 현무암), 사층리·연흔 노두 | "GeoDIL quartz OR pyrite", "calcite cleavage rhombohedron", "GeoDIL muscovite OR obsidian OR porphyry OR schist OR slate", "cross-bedding sandstone outcrop" | — ✔ 넣음(uearth-1-obsidian)
 | uearth-3 | 성층 화산(순상 화산과 비교), 역단층 노두, 주상 절리, 파호이호이·아아 용암 | `File:Mount Mageik, stratovolcano cone and lava flow, August 24, 1960 (GLACIERS 7089).jpg`(589px), "stratovolcano USGS", `Minor thrust fault in limestone-shale (… Kentucky, USA) 2~4.jpg`, `Champlain Thrust Fault … 4.jpg`, "columnar jointing", "pahoehoe aa lava" |
 
 ### 검수 때 확인할 것(추가)

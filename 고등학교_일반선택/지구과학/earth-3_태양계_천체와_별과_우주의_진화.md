@@ -176,6 +176,10 @@ $$
 
 <!-- fig:earth-3-solar-eclipse-types -->
 
+실제 금환 일식을 시간 순서대로 찍어 모으면 아래 사진과 같다. 가장 많이 가려진 순간에도 태양의 가장자리가 반지처럼 남는다.
+
+<!-- photo:earth-3-annular-eclipse-sequence -->
+
 #### (4) 월식의 종류
 
 | 종류 | 조건 | 모습 |

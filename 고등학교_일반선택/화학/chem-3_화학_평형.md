@@ -418,6 +418,10 @@ $$
 | $\mathrm{2NO_2}$(적갈색) $\rightleftharpoons$ $\mathrm{N_2O_4}$(무색) + 열 | 발열 | 역반응(적갈색 진해짐) | 정반응(색 옅어짐) | 감소 |
 | $\mathrm{[Co(H_2O)_6]^{2+}}$(분홍) $+ \mathrm{4Cl^-}$ + 열 $\rightleftharpoons$ $\mathrm{[CoCl_4]^{2-}}$(파랑) $+ \mathrm{6H_2O}$ | 흡열 | 정반응(파란색) | 역반응(분홍색) | 증가 |
 
+실제로 이산화 질소와 사산화 이질소를 봉한 유리관을 여러 온도에 두면 아래 사진처럼 색이 달라진다.
+
+<!-- photo:chem-3-no2-n2o4-temperatures -->
+
 <!-- fig:chem-3-temperature-tubes -->
 
 > [!IMPORTANT]
