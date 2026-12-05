@@ -5,7 +5,7 @@
    완충 용량: 닫힌 계 β = 2.303·C·α₀α₁, 열린 계 β = 2.303·[HCO3-]. */
 Sims.register('mj-bicarbonate-open-closed', {
   title: '열린 계 대 닫힌 계 — 탄산수소 완충 비교기',
-  caption: '넣는 강산(+)·강염기(−)의 양을 바꾸며 두 곡선을 비교해 보자. 닫힌 계(마개 닫힌 플라스크)에서는 산이 HCO₃⁻ 를 CO₂ 로 바꾼 만큼 분모의 녹은 CO₂ 가 쌓이지만, 열린 계(폐가 p_CO₂ 를 고정)에서는 생긴 CO₂ 가 날숨으로 빠져나가 분모가 그대로이다. 그래서 정상 혈장(24 mM, 40 mmHg)에서 열린 계의 완충 용량 2.303[HCO₃⁻] 은 닫힌 계 2.303Cα₀α₁ 의 약 21배이다. 오른쪽 도표(가로 pH, 세로 [HCO₃⁻], 회색 곡선은 같은 p_CO₂ 선)에서 열린 계는 p_CO₂ 선을 따라, 닫힌 계는 p_CO₂ 선을 가로질러 움직인다. ‘예제 9’ 단추는 젖산 10 mM 을 넣은 상태(닫힌 6.20, 열린 7.17), ‘호흡 보상’ 단추는 p_CO₂ 를 30 mmHg 로 낮춘 열린 계(7.29)이다. 37 ℃ 혈장의 헨더슨–하셀바흐 근사(pKa 6.1, CO₂ 용해도 0.03 mM/mmHg)이며 물의 해리, CO₃²⁻, 헤모글로빈 등 다른 완충제와 부피 변화는 무시했다. 인산계는 pKa 6.86 의 한 쌍(H₂PO₄⁻/HPO₄²⁻)만 본 닫힌 계이다.',
+  caption: '넣는 강산(+)·강염기(−)의 양을 바꾸며 두 곡선을 비교해 보자. 닫힌 계(마개 닫힌 플라스크)에서는 산이 HCO₃⁻ 를 CO₂ 로 바꾼 만큼 분모의 녹은 CO₂ 가 쌓이지만, 열린 계(폐가 p_CO₂ 를 고정)에서는 생긴 CO₂ 가 날숨으로 빠져나가 분모가 그대로이다. 그래서 정상 혈장(24 mM, 40 mmHg)에서 열린 계의 완충 용량 2.303[HCO₃⁻] 은 닫힌 계 2.303Cα₀α₁ 의 약 21배이다. 오른쪽 도표(가로 pH, 세로 [HCO₃⁻], 회색 곡선은 같은 p_CO₂ 선)에서 열린 계는 p_CO₂ 선을 따라, 닫힌 계는 p_CO₂ 선을 가로질러 움직인다. ‘예제 9’ 단추는 젖산 10 mM 을 넣은 상태(닫힌 6.20, 열린 7.17), ‘호흡 보상’ 단추는 p_CO₂ 를 30 mmHg 로 낮춘 열린 계(7.29)이다. 37 ℃ 혈장의 헨더슨–하셀바흐 근사(pKa 6.1, CO₂ 용해도 0.03 mM/mmHg)이며 물의 해리, CO₃²⁻, 헤모글로빈 등 다른 완충제와 부피 변화는 무시했다. 넣은 산·염기가 한 성분(HCO₃⁻, 녹은 CO₂ 또는 인산의 한 형태)을 다 써 버리면 이 근사로는 pH 를 정할 수 없어 ‘계산 범위 밖’으로 표시하고 곡선을 끊는다. 인산계는 pKa 6.86 의 한 쌍(H₂PO₄⁻/HPO₄²⁻)만 본 닫힌 계이다.',
   init: function (api) {
     var PKA = 6.1, SOL = 0.03, PKP = 6.86, LN10 = 2.302585;
     var s = { x: 0, h0: 24, p: 40, mode: 'open', phos: false, cp: 10 };
@@ -52,9 +52,11 @@ Sims.register('mj-bicarbonate-open-closed', {
       bPhos.setAttribute('aria-pressed', String(s.phos));
       slC.input.disabled = !s.phos; slC.input.parentNode.style.opacity = s.phos ? 1 : 0.45;
       var o = openState(s.x), c = closedState(s.x), ph = phosState(s.x);
-      rOpen.set(o ? o.pH.toFixed(2) : '계산 범위 밖');
-      rClosed.set(c ? c.pH.toFixed(2) : '계산 범위 밖');
-      rPhos.set(s.phos ? (ph ? ph.pH.toFixed(2) : '계산 범위 밖') : '꺼짐');
+      // 한 성분이 0 이하가 되면 헨더슨–하셀바흐 식을 쓸 수 없다: 무엇이 바닥났는지 알려 준다.
+      var hx = s.h0 - s.x, a1 = 1 / (1 + Math.pow(10, PKP - pH0()));
+      rOpen.set(o ? o.pH.toFixed(2) : '계산 범위 밖 (HCO₃⁻ 가 모두 소모됨)');
+      rClosed.set(c ? c.pH.toFixed(2) : '계산 범위 밖 (' + (hx <= 0 ? 'HCO₃⁻' : 'CO₂(aq)') + ' 가 모두 소모됨)');
+      rPhos.set(s.phos ? (ph ? ph.pH.toFixed(2) : '계산 범위 밖 (' + (s.cp * a1 - s.x <= 0 ? 'HPO₄²⁻' : 'H₂PO₄⁻') + ' 가 모두 소모됨)') : '꺼짐');
       var cur = s.mode === 'open' ? o : c;
       rComp.set(cur ? (s.mode === 'open' ? '열린' : '닫힌') + ': HCO₃⁻ ' + cur.h.toFixed(1) + ' mM, CO₂(aq) ' + cur.c.toFixed(2) + ' mM' : '—');
       if (o && c) {

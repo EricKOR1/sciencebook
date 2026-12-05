@@ -7,7 +7,7 @@ Sims.register('mj-dna-melting', {
   init: function (api) {
     var R = 8.314, HVH = 1.2e6;
     var st = { mode: 'long', gc: 50, logNa: -1, logN: 6, dH: -360, dS: -1.0, logC: Math.log10(2.0), pin: null };
-    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.5 : 0.6; }, label: 'A260 대 온도의 융해 곡선과 요인별 Tm 이동 표' });
+    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.68 : 0.6; }, label: 'A260 대 온도의 융해 곡선과 요인별 Tm 이동 표' });
     var ctx = cv.ctx;
     var rTm = api.readout('Tm  '), rEq = api.readout('계산  ');
     // 모드 단추
