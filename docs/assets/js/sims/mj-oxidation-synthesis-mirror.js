@@ -81,7 +81,7 @@ Sims.register('mj-oxidation-synthesis-mirror', {
           var oP = [c3[0], c3[1] + bl * 0.85], col = side === 'L' ? T.figBlue : T.figRed;
           if (side === 'L') wedge(c3, oP, col); else hash(c3, oP, col);
           txt('OH', oP[0], oP[1] + fs * 0.8, col, fs, 'center', true);
-          txt(side === 'L' ? 'L (S)' : 'D (R)', c3[0] - bl * 0.9, c3[1] + bl * 0.95 + fs * 0.6, col, fs * 0.85, 'right', true);
+          txt(side === 'L' ? 'L (S)' : 'D (R)', oP[0] - fs * 1.3, oP[1] + fs * 0.8, col, fs * 0.9, 'right', true);
         }
       }
       var end = pts[pts.length - 1];
@@ -119,7 +119,7 @@ Sims.register('mj-oxidation-synthesis-mirror', {
       var T = api.tokens(), w = cv.w, h = cv.h, narrow = w < 560;
       ctx.clearRect(0, 0, w, h);
       var fs = narrow ? 10 : 13, bl = narrow ? 15 : 22;
-      var top = narrow ? 92 : 84, foot = narrow ? 92 : 66;
+      var top = narrow ? 92 : 84, foot = narrow ? 104 : 96;
       var rowH = (h - top - foot) / 4, mid = w / 2;
       var pw = narrow ? w / 2 - 6 : w * 0.42;
       var PX = { L: 6, R: w - pw - 6 };
@@ -128,7 +128,11 @@ Sims.register('mj-oxidation-synthesis-mirror', {
         ctx.fillStyle = k === 'L' ? T.figSoftBlue : T.figSoftGreen; ctx.globalAlpha = 0.35;
         ctx.fillRect(PX[k], top - 26, pw, h - top - foot + 26); ctx.globalAlpha = 1;
         ctx.strokeStyle = k === 'L' ? T.figBlue : T.figGreen; ctx.lineWidth = 1.2; ctx.strokeRect(PX[k], top - 26, pw, h - top - foot + 26);
-        txt(k === 'L' ? 'β 산화 · 미토콘드리아 기질 (CoA)' : '지방산 합성 · 세포질 (ACP)', PX[k] + pw / 2, top - 10, k === 'L' ? T.figBlue : T.figGreen, narrow ? 10 : 13, 'center', true);
+        var head = k === 'L' ? 'β 산화 · 미토콘드리아 기질 (CoA)' : '지방산 합성 · 세포질 (ACP)', hc = k === 'L' ? T.figBlue : T.figGreen;
+        if (k === 'L' && st.L.done) head = '끝: 아세틸-CoA 8개';
+        else if (k === 'L' && blocked()) { head = narrow ? 'CPT Ⅰ 닫힘: β 산화 멈춤' : 'CPT Ⅰ 닫힘: 지방산이 못 들어와 β 산화 멈춤'; hc = T.figRed; }
+        if (k === 'R' && st.R.freed) head = 'TE: 팔미트산(C₁₆) 방출';
+        txt(head, PX[k] + pw / 2, top - 10, hc, narrow ? 10 : 13, 'center', true);
       });
       // 같은 화학 단계를 잇는 가로선 + 가운데 이름
       for (var r = 0; r < 4; r++) {
@@ -148,11 +152,12 @@ Sims.register('mj-oxidation-synthesis-mirror', {
       txt('CPT Ⅰ', doorX + doorW / 2, gy + 14, T.figInk, narrow ? 10 : 12, 'center', true);
       txt('바깥막 · 내막', gx + 2, gy + 14, T.figMuted, narrow ? 9 : 11, 'left');
       if (mal > 0) {
-        txt('말로닐-CoA ⊣', doorX + doorW + 6, gy + 31, T.figRed, narrow ? 9 : 11, 'left', true);
+        txt('말로닐-CoA ⊣', doorX - 6, gy + 48, T.figRed, narrow ? 9 : 11, 'right', true);
       }
-      txt('활성 ' + Math.round(gate.open * 100) + ' %', doorX + doorW / 2, gy + 48, blocked() ? T.figRed : T.figInk, narrow ? 10 : 12, 'center', true);
+      txt('활성 ' + Math.round(gate.open * 100) + ' %', doorX + doorW / 2 + (narrow ? 6 : 0), gy + 48, blocked() ? T.figRed : T.figInk, narrow ? 10 : 12, 'center', true);
       // 오른쪽 판 위: 말로닐-ACP 공급
-      txt('아세틸-CoA → (ACC, ATP) → 말로닐-CoA', PX.R + pw / 2, gy + 20, T.figMuted, narrow ? 9 : 11, 'center');
+      txt('아세틸-CoA → 말로닐-CoA', PX.R + pw / 2, gy + 14, T.figMuted, narrow ? 9 : 11, 'center');
+      txt('(ACC, ATP 1)', PX.R + pw / 2, gy + (narrow ? 27 : 30), T.figMuted, narrow ? 9 : 11, 'center');
       // 두 판의 중간체 4줄
       ['L', 'R'].forEach(function (k) {
         var P = st[k], x0 = PX[k];
@@ -161,7 +166,7 @@ Sims.register('mj-oxidation-synthesis-mirror', {
         for (var r = 0; r < 4; r++) {
           var yy = top + rowH * (r + 0.5);
           var cur = P.row === r && !(k === 'R' && P.freed);
-          var n = cur ? P.n : (k === 'L' ? Math.max(4, P.n) : Math.max(4, P.n + (P.row === 3 ? 2 : 0)));
+          var n = cur ? P.n : (k === 'L' ? Math.max(4, P.n) : Math.max(4, P.n + (P.row === 3 && !P.freed ? 2 : 0)));
           if (cur) {
             ctx.fillStyle = k === 'L' ? T.figSoftBlue : T.figSoftGreen; ctx.fillRect(x0 + 4, yy - rowH / 2 + 4, pw - 8, rowH - 8);
             ctx.strokeStyle = k === 'L' ? T.figBlue : T.figGreen; ctx.lineWidth = 2; ctx.strokeRect(x0 + 4, yy - rowH / 2 + 4, pw - 8, rowH - 8);
@@ -170,9 +175,9 @@ Sims.register('mj-oxidation-synthesis-mirror', {
           var nn = cur ? P.n : n;
           var kind = nn < 4 ? 3 : r;
           var cx = x0 + pw * (narrow ? 0.62 : 0.6);
-          chain(cx, yy - (narrow ? 2 : 4), nn, kind, tag, k === 'L' ? 'L' : 'D', bl, T, fs, cur);
+          chain(cx, yy - rowH * 0.2, nn, kind, tag, k === 'L' ? 'L' : 'D', bl, T, fs, cur);
           var nm = (r === 1 ? (k === 'L' ? 'L-' : 'D-') : '') + (nn === 2 ? '아세틸' : ROWN[r]) + (k === 'L' ? '-CoA' : '–ACP') + ' (C' + sub(nn) + ')';
-          txt(nm, x0 + pw / 2, yy + rowH / 2 - (narrow ? 6 : 8), T.figInk, narrow ? 9 : 12, 'center', cur);
+          txt(nm, x0 + pw / 2, yy + rowH / 2 - (narrow ? 5 : 7), T.figInk, narrow ? 9 : 12, 'center', cur);
           ctx.globalAlpha = 1;
         }
         // 직전 단계 화살표
@@ -182,28 +187,21 @@ Sims.register('mj-oxidation-synthesis-mirror', {
           var y0 = top + rowH * (fromRow + 0.5), y1 = top + rowH * (s.to + 0.5);
           var col = k === 'L' ? T.figBlue : T.figGreen;
           arrowV(ax, y0, y1 + (y1 > y0 ? -8 : 8), col, 3);
-          var ly = (y0 + y1) / 2, al = k === 'L' ? 'left' : 'right', lx = k === 'L' ? ax + 6 : ax - 6;
-          if (Math.abs(y1 - y0) > rowH * 1.5) ly = top + rowH * (k === 'L' ? 1.5 : 1.5);
-          txt(s.enz, lx, ly - 3, col, narrow ? 9 : 11, al, true);
-          txt(s.co, lx, ly + (narrow ? 9 : 12), T.figInk, narrow ? 9 : 11, al);
+          txt(s.enz, x0 + pw / 2, h - foot + 12, col, narrow ? 9 : 12, 'center', true);
+          txt(s.co, x0 + pw / 2, h - foot + (narrow ? 24 : 28), T.figInk, narrow ? 9 : 11, 'center');
         }
       });
-      if (blocked() && !st.L.done) {
-        txt('입구 닫힘: 지방산이 기질로 못 들어와 β 산화 멈춤', PX.L + pw / 2, top + 14, T.figRed, narrow ? 9 : 12, 'center', true);
-      }
-      if (st.L.done) txt('끝: 아세틸-CoA 8개', PX.L + pw / 2, top + 14, T.figBlue, narrow ? 10 : 12, 'center', true);
-      if (st.R.freed) txt('TE: 팔미트산(C₁₆) 방출', PX.R + pw / 2, top + 14, T.figGreen, narrow ? 10 : 12, 'center', true);
       // 계수판
-      var fy = h - foot + 8;
+      var fy = h - foot + (narrow ? 32 : 38);
       var cL = [['FADH₂', st.L.F, T.figAmber], ['NADH', st.L.N, T.figBlue], ['아세틸-CoA', st.L.A, T.figInk]];
       var cR = [['ATP', st.R.ATP, T.figRed], ['NADPH', st.R.P, T.figViolet], ['말로닐-CoA', st.R.M, T.figInk]];
       [[cL, PX.L, '만든 것'], [cR, PX.R, '쓴 것']].forEach(function (g) {
-        txt(g[2], g[1] + 4, fy + 10, T.figMuted, narrow ? 9 : 11, 'left');
+        txt(g[2], g[1] + 4, fy + 12, T.figMuted, narrow ? 9 : 11, 'left');
         var cw = pw / 3;
         g[0].forEach(function (c, i) {
           var x = g[1] + cw * (i + 0.5);
-          txt(String(c[1]), x, fy + (narrow ? 34 : 34), c[2], narrow ? 16 : 20, 'center', true);
-          txt(c[0], x, fy + (narrow ? 50 : 52), T.figInk, narrow ? 9 : 11, 'center');
+          txt(String(c[1]), x, fy + (narrow ? 32 : 34), c[2], narrow ? 16 : 20, 'center', true);
+          txt(c[0], x, fy + (narrow ? 46 : 52), T.figInk, narrow ? 9 : 11, 'center');
         });
       });
       rL.set(st.L.done ? '끝 · 아세틸-CoA 8, FADH₂ 7, NADH 7' : (blocked() ? '멈춤 (CPT Ⅰ 닫힘)' : 'C' + st.L.n + ' · ' + ROWN[st.L.row]));

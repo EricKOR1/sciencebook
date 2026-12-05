@@ -62,7 +62,9 @@ Sims.register('mj-bicarbonate-open-closed', {
       if (o && c) {
         var bo = betaOpen(o.h), bc = betaClosed(c.h, c.c);
         rBeta.set('열린 ' + bo.toFixed(1) + ' mM, 닫힌 ' + bc.toFixed(1) + ' mM (×' + (bo / bc).toFixed(0) + ')');
-      } else rBeta.set('—');
+      } else if (o) rBeta.set('열린 ' + betaOpen(o.h).toFixed(1) + ' mM, 닫힌 —');
+      else if (c) rBeta.set('열린 —, 닫힌 ' + betaClosed(c.h, c.c).toFixed(1) + ' mM');
+      else rBeta.set('—');
       draw();
     }
 
@@ -120,7 +122,9 @@ Sims.register('mj-bicarbonate-open-closed', {
       mark(c, T.figRed, s.mode === 'closed'); mark(o, T.figBlue, s.mode === 'open');
       // 범례
       ctx.font = '600 12px ' + T.fontBody; ctx.textAlign = 'left';
-      var lx = A.Lx + 8, ly = A.Tp + 16;
+      var lx = A.Lx + 8, ly = A.Tp + 16, nL = s.phos ? 3 : 2;
+      // 범례 뒤에 반투명 바탕을 깔아 곡선과 겹쳐도 글자가 읽히게 한다
+      ctx.fillStyle = T.figPanel; ctx.globalAlpha = 0.85; ctx.fillRect(lx - 4, ly - 13, 158, nL * 17 + 4); ctx.globalAlpha = 1;
       [[T.figBlue, '열린 계 (p_CO₂ 고정)'], [T.figRed, '닫힌 계 (총탄산 보존)']].concat(s.phos ? [[T.figAmber, '닫힌 인산계']] : []).forEach(function (e, i) {
         ctx.fillStyle = e[0]; ctx.fillRect(lx, ly + i * 17 - 5, 16, 3); ctx.fillText(e[1], lx + 22, ly + i * 17);
       });
@@ -139,7 +143,9 @@ Sims.register('mj-bicarbonate-open-closed', {
         ctx.fillStyle = col; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'right';
         ctx.fillText(lab, A.sx(xe) - 4, top ? A.Tp + 12 : A.sy(yl) - 4);
       }
-      [20, 30, 40, 50, 70].forEach(function (p) { isobar(p, T.figLine, 1.2, (p === 20 || p === 70) && Math.abs(p - s.p) > 4 ? String(p) : null); });
+      // 회색 선 이름표(20, 70)는 현재 p_CO₂ 이름표와 가까우면(위 끝 출구 pH 차 0.45 미만) 생략해 겹치지 않게 한다
+      function exitPH(p) { return Math.min(X1, PKA + Math.log10(H1 / (SOL * p))); }
+      [20, 30, 40, 50, 70].forEach(function (p) { isobar(p, T.figLine, 1.2, (p === 20 || p === 70) && Math.abs(exitPH(p) - exitPH(s.p)) > 0.45 ? String(p) : null); });
       isobar(s.p, T.figTeal, 2, 'p_CO₂ ' + s.p);
       ctx.fillStyle = T.figMuted; ctx.textAlign = 'left'; ctx.fillText('회색: 같은 p_CO₂ (mmHg)', A.Lx + 6, A.Tp + 14);
       // 경로
