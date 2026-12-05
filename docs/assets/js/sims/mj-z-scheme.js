@@ -41,7 +41,7 @@ Sims.register('mj-z-scheme', {
       var e2 = E(st.l2), e1 = E(st.l1), ps2 = st.l2 <= 690;
       var f = st.cyc / 100, lin = ps2 ? 4 : 0, cyc = f >= 1 ? 0 : 4 * f / (1 - f);
       var hplus = 3 * lin + 2 * cyc, atp = hplus / (st.c / 3), nadph = lin / 2;
-      var stored = nadph * 2 * F * 1.14 / 2 * 1, eAtp = atp * 30.5;      // NADPH 2분자 = 4F × 1.14
+      var stored = nadph * 2 * F * 1.14, eAtp = atp * 30.5;      // NADPH 2분자 = 4F × 1.14 V
       var absorbed = lin * e2 * F + (lin + cyc) * e1 * F;
       return { e2: e2, e1: e1, ps2: ps2, lin: lin, cyc: cyc, hplus: hplus, atp: atp, nadph: nadph, stored: stored, eAtp: eAtp, absorbed: absorbed, photons: lin * 2 + cyc };
     }
@@ -171,7 +171,6 @@ Sims.register('mj-z-scheme', {
     function upd() { draw(); }
     var loop = api.loop(function (dt) {
       if (!(dt > 0)) return;
-      var r = calc();
       dots.lin = (dots.lin + dt * 0.06) % 1;
       dots.cyc = (dots.cyc + dt * 0.09) % 1;
       draw();
