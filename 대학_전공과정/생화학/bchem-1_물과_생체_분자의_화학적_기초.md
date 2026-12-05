@@ -842,10 +842,10 @@ $Q'$ 을 **질량 작용비**(mass-action ratio)라고도 부른다. $Q'/K'_\mat
 
 | 반응 (효소) | $\Delta G'^\circ$ (kJ/mol) |
 |---|---|
-| 포도당 + ATP → G6P + ADP (헥소키네이스) | −16.7 |
-| G6P ⇌ F6P (포스포헥소스 이성질화 효소) | +1.7 |
+| 포도당 + ATP → G6P + ADP (헥소키네이스(hexokinase)) | −16.7 |
+| G6P ⇌ F6P (포스포헥소스 이성질화 효소(phosphohexose isomerase)) | +1.7 |
 | F6P + ATP → FBP + ADP (포스포프럭토키네이스-1(phosphofructokinase-1, PFK-1)) | −14.2 |
-| FBP ⇌ DHAP + GAP (알돌레이스) | +23.8 |
+| FBP ⇌ DHAP + GAP (알돌레이스(aldolase)) | +23.8 |
 
 **풀이**
 헥소키네이스: $Q' = \dfrac{(0.083)(0.14)}{(5.0)(1.85)} = 1.26\times10^{-3}$ → $\Delta G = -16.7 + 2.58\ln(1.26\times10^{-3}) = -16.7 - 17.2 = -33.9\ \mathrm{kJ/mol}$
@@ -1160,7 +1160,7 @@ $\mathrm{COO^-}$ 의 C 는 (O,O,O), $\mathrm{CH_2OH}$ 의 C 는 (O,H,H)이므로
 
 </details>
 
-**7.** 트라이오스 인산 이성질화 효소 반응 DHAP ⇌ GAP 의 $\Delta G'^\circ = +7.5\ \mathrm{kJ/mol}$ 이다. 예제 13 의 적혈구 농도(DHAP 0.14 mM, GAP 0.019 mM, 37 ℃)로 (1) 실제 $\Delta G$ 를 구하고, (2) 결과가 양수로 나오는 것을 어떻게 해석해야 할지 쓰시오.
+**7.** 트라이오스 인산 이성질화 효소(triose phosphate isomerase) 반응 DHAP ⇌ GAP 의 $\Delta G'^\circ = +7.5\ \mathrm{kJ/mol}$ 이다. 예제 13 의 적혈구 농도(DHAP 0.14 mM, GAP 0.019 mM, 37 ℃)로 (1) 실제 $\Delta G$ 를 구하고, (2) 결과가 양수로 나오는 것을 어떻게 해석해야 할지 쓰시오.
 
 <details>
 <summary>정답 및 해설</summary>
