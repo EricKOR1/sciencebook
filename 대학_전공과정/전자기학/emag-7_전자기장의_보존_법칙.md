@@ -161,7 +161,7 @@ $$
 
 ### 디딤돌 3. 2계 텐서와 면에 걸리는 힘
 
-수학 도구 9 '텐서의 예와 주축 변환'에서 연속체의 **변형력 텐서**(stress tensor) $\sigma_{ij}$를 보았다. 법선이 $\hat{\mathbf{n}}$인 작은 면 $da$에 그 면 바깥쪽 물질이 안쪽 물질에 작용하는 힘은
+수학 도구 9 ⑧ '텐서의 예 Ⅱ — 변형력·변형 텐서'에서 연속체의 **변형력 텐서**(stress tensor) $\sigma_{ij}$를 보았다. 법선이 $\hat{\mathbf{n}}$인 작은 면 $da$에 그 면 바깥쪽 물질이 안쪽 물질에 작용하는 힘은
 
 $$
 dF_i = \sigma_{ij}n_j\,da
@@ -219,9 +219,8 @@ $$
 옴 법칙 $\mathbf{J} = \sigma\mathbf{E}$를 따르는 균일한 도체 내부에 어떤 이유로 전하 밀도 $\rho$가 생겼다고 하자. 연속 방정식과 가우스 법칙을 합치면
 
 $$
-\frac{\partial\rho}{\partial t} = -\nabla\cdot(\sigma\mathbf{E}) = -\frac{\sigma}{\varepsilon_0}\rho
-\quad\Rightarrow\quad
-\rho(\mathbf{r},t) = \rho(\mathbf{r},0)\,e^{-t/\tau},\quad \tau = \frac{\varepsilon_0}{\sigma}
+\begin{aligned}\frac{\partial\rho}{\partial t} &= -\nabla\cdot(\sigma\mathbf{E}) = -\frac{\sigma}{\varepsilon_0}\rho \\
+\Rightarrow\ \rho(\mathbf{r},t) &= \rho(\mathbf{r},0)\,e^{-t/\tau},\quad \tau = \frac{\varepsilon_0}{\sigma}\end{aligned}
 $$
 
 내부 전하는 제자리에서 지수적으로 사라지고(전하가 표면으로 옮겨 간다), 정전 평형에서 도체 내부의 $\rho = 0$이라는 전자기학 1의 결론이 '얼마나 빨리' 이루어지는지까지 알려 준다. 유전율 $\varepsilon$인 물질이면 $\tau = \varepsilon/\sigma$이다.
