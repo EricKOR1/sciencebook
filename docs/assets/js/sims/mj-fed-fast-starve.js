@@ -91,7 +91,7 @@
     init: function (api) {
       var u = { mealT: 0, carb: 100, fat: 30, prot: 30, fatKg: 15, tau: 3, t1d: false, ex14: false, days: 120 };
       var view = 40, cur = 0.25, R = null;
-      var cv = api.canvas({ aspect: function (w) { return w < 640 ? 2.55 : 0.78; }, label: '혈중 연료·호르몬·연료 비율·저장량의 시간 그래프와 지금 시점의 조직 간 연료 흐름' });
+      var cv = api.canvas({ aspect: function (w) { return w < 900 ? (Math.min(w, 420) * 0.92 + 4 * 150) / w : 0.8; }, label: '혈중 연료·호르몬·연료 비율·저장량의 시간 그래프와 지금 시점의 조직 간 연료 흐름' });
       var ctx = cv.ctx;
       var rT = api.readout('시점 '), rB = api.readout('혈액 '), rP = api.readout('단백질 소모 '), rE = api.readout('바닥나는 날 ');
       var gPre = api.group();
@@ -141,13 +141,13 @@
         return o[hi];
       }
       function frame(T, x0, y0, w, h, title, ymax, ticks, fmt, legend) {
-        var L = x0 + 40, Rr = x0 + w - 8, Tp = y0 + 18, B = y0 + h - 16;
+        var L = x0 + 40, Rr = x0 + w - 8, Tp = y0 + 36, B = y0 + h - 18;
         ctx.fillStyle = T.figInk; ctx.font = '600 12px ' + T.fontBody; ctx.textAlign = 'left'; ctx.fillText(title, L, y0 + 11);
         ctx.font = '11px ' + T.fontMono; ctx.strokeStyle = T.figLine; ctx.lineWidth = 1; ctx.fillStyle = T.figMuted;
         ticks.forEach(function (v) { var yy = B - v / ymax * (B - Tp); ctx.beginPath(); ctx.moveTo(L, yy); ctx.lineTo(Rr, yy); ctx.stroke(); ctx.textAlign = 'right'; ctx.fillText(fmt(v), L - 4, yy + 4); });
         if (legend) {
-          var lx = Rr; ctx.textAlign = 'right'; ctx.font = '11px ' + T.fontBody;
-          for (var i = legend.length - 1; i >= 0; i--) { ctx.fillStyle = T.figInk; ctx.fillText(legend[i][0], lx, y0 + 11); lx -= ctx.measureText(legend[i][0]).width + 4; ctx.fillStyle = legend[i][1]; ctx.fillRect(lx - 10, y0 + 5, 10, 4); lx -= 18; }
+          var lx = L; ctx.textAlign = 'left'; ctx.font = '11px ' + T.fontBody;
+          for (var i = 0; i < legend.length; i++) { ctx.fillStyle = legend[i][1]; ctx.fillRect(lx, y0 + 21, 10, 4); ctx.fillStyle = T.figInk; ctx.fillText(legend[i][0], lx + 13, y0 + 27); lx += ctx.measureText(legend[i][0]).width + 24; }
         }
         return { L: L, R: Rr, T: Tp, B: B, X: function (td) { return L + td / view * (Rr - L); }, Y: function (v) { return B - Math.min(v, ymax * 1.05) / ymax * (B - Tp); } };
       }
@@ -160,8 +160,8 @@
       function xaxis(T, F) {
         ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontMono; ctx.textAlign = 'center';
         var st = view === 2 ? 0.25 : view === 40 ? 5 : 20;
-        for (var v = 0; v <= view + 1e-9; v += st) ctx.fillText(view === 2 ? String(Math.round(v * 24)) : String(v), F.X(v), F.B + 13);
-        ctx.textAlign = 'right'; ctx.fillText(view === 2 ? '시간(h)' : '일', F.R, F.B + 13 + 0);
+        for (var v = 0; v < view - 1e-9; v += st) ctx.fillText(view === 2 ? String(Math.round(v * 24)) : String(v), F.X(v), F.B + 13);
+        ctx.textAlign = 'right'; ctx.fillText(view === 2 ? '48 h' : view + ' 일', F.R, F.B + 13);
       }
       function cursor(T, F) {
         ctx.strokeStyle = T.figAccent; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(F.X(cur), F.T - 4); ctx.lineTo(F.X(cur), F.B); ctx.stroke();
@@ -263,9 +263,9 @@
         if (!R) return;
         var T = api.tokens(), w = cv.w, h = cv.h;
         ctx.clearRect(0, 0, w, h);
-        var narrow = w < 640;
+        var narrow = w < 900, ow = Math.min(w, 420);
         var o = at(cur);
-        if (narrow) { organs(T, 0, 0, w, w * 1.0, o); plots(T, 0, w * 1.04, w, h - w * 1.04); }
+        if (narrow) { organs(T, (w - ow) / 2, 0, ow, ow * 0.9, o); plots(T, 0, ow * 0.92, w, h - ow * 0.92); }
         else { plots(T, 0, 0, w * 0.62, h); organs(T, w * 0.62 + 6, h * 0.12, w * 0.38 - 6, h * 0.8, o); }
         rT.set(fmtT(cur) + (o.tf / 24 > 0.05 ? ' (흡수 끝난 뒤 ' + fmtT(o.tf / 24) + ')' : ' (흡수 중)'));
         rB.set('포도당 ' + o.glc.toFixed(1) + ' · 지방산 ' + o.ffa.toFixed(1) + ' · 케톤체 ' + o.K.toFixed(1) + ' mM');
