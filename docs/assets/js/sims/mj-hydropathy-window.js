@@ -94,7 +94,7 @@ Sims.register('mj-hydropathy-window', {
       ctx.strokeRect(X(a) - (R - L) / n / 2, Y(mean) - 5, (b - a + 1) * (R - L) / n, 10); ctx.setLineDash([]);
       ctx.font = '600 11px ' + T.fontBody; ctx.fillStyle = T.figViolet; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
       var wlab = '고른 창 ' + st.w + '잔기, 평균 ' + mean.toFixed(2).replace('-', '−');
-      var wy = mean > (YMIN + YMAX) / 2 - 1 ? Y(mean) + 15 : Y(mean) - 15;
+      var wy = Y(mean) - 15 > Tp + 26 ? Y(mean) - 15 : Y(mean) + 15;   // 창 상자 위(자리가 없으면 아래)
       ctx.fillText(wlab, Math.min(Math.max((X(a) + X(b)) / 2, L + 70), R - 70), wy);
       // 곡선
       ctx.strokeStyle = T.figBlue; ctx.lineWidth = 2.2; ctx.beginPath();
@@ -142,7 +142,8 @@ Sims.register('mj-hydropathy-window', {
       var good = segs.filter(function (g) { var L2 = g[1] - g[0] + 1; return L2 >= 17 && L2 <= 27; }).length;
       rSeg.set(segs.length ? segs.length + '개 (나선 후보 ' + good + '개): ' + segs.slice(0, 4).map(function (g) { var L2 = g[1] - g[0] + 1; return g[0] + '–' + g[1] + '번 (' + L2 + '잔기)'; }).join(', ') + (segs.length > 4 ? ' …' : '') : '없음');
       rWin.set(a + '–' + b + '번(' + st.w + '잔기), 평균 ' + mean.toFixed(2).replace('-', '−') +
-        (mean > st.th ? ' > 문턱 ' + st.th.toFixed(1) + ' → 막 관통 구간 후보' : ' ≤ 문턱 ' + st.th.toFixed(1) + ' → 후보 아님'));
+        (mean <= st.th ? ' ≤ 문턱 ' + st.th.toFixed(1) + ' → 후보 아님' :
+          (st.w >= 17 && st.w <= 23 ? ' > 문턱 ' + st.th.toFixed(1) + ' → 막 관통 나선 후보' : ' > 문턱 ' + st.th.toFixed(1) + ' (창이 나선 길이 약 20잔기와 달라 판정에 쓰지 않음)')));
     }
     clampPos();
     api.onResize(draw); api.onTheme(draw);

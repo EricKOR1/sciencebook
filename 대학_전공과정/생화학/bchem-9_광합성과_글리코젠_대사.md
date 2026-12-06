@@ -279,7 +279,7 @@ $\tau_\mathrm{D} = 5\ \mathrm{ns}$, $R_0 = 6\ \mathrm{nm}$(가정)일 때 (1) �
 물에서 산소를 만들려면 전자 4개를 빼앗아야 한다. 그런데 P680 은 광자 하나에 전자 하나씩만 내놓는다. 전자를 하나씩 빼앗으면 $\mathrm{OH}$ 라디칼이나 $\mathrm{H_2O_2}$ 같은 위험한 중간체가 생길 것이다. 광계 Ⅱ 의 루멘 쪽에 있는 **산소 발생 복합체**의 $\mathrm{Mn_4CaO_5}$ 뭉치는 이 문제를 **산화 당량을 차례로 저장하는** 방식으로 푼다(무기화학 「유기 금속 화학·촉매·생무기화학」의 생무기화학). 망가니즈 이온들이 Mn(Ⅲ)과 Mn(Ⅳ) 사이를 오가며 양전하를 하나씩 쌓고, 넷이 쌓이면 물 두 분자에서 $\mathrm{O{=}O}$ 결합을 한 번에 만든다. $\mathrm{P680^+}$ 와 뭉치 사이에서는 D1 단백질의 타이로신 잔기($\mathrm{Tyr_Z}$)가 전자를 중계한다.
 
 $$
-\mathrm{S_0 \xrightarrow{h\nu} S_1 \xrightarrow{h\nu} S_2 \xrightarrow{h\nu} S_3 \xrightarrow{h\nu} [S_4] \longrightarrow S_0 + O_2}
+\mathrm{S_0 \xrightarrow{h\nu} S_1 \xrightarrow{h\nu} S_2 \xrightarrow{h\nu} S_3 \xrightarrow{h\nu} [S_4] \rightarrow S_0 + O_2}
 $$
 
 $\mathrm{S}_n$ 의 $n$ 은 저장된 산화 당량의 수이며, 양성자는 단계마다 대략 1, 0, 1, 2 개씩 루멘으로 나간다(모두 4개).

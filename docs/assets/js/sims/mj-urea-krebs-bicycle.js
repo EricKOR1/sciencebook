@@ -194,7 +194,7 @@
         rU.set(f1(L.v5) + ' mmol/h = ' + f2(ureaDay) + ' mol/일');
         rN.set(Math.round(s.A / P.VOL * 1000) + ' μM' + (s.A / P.VOL * 1000 > 60 ? ' (고암모니아혈증)' : ''));
         var bal = Math.abs(Nin - Nout) / Nin < 0.01;
-        rB.set('유입 N ' + f1(Nin) + ' · 요소 N(2×요소) ' + f1(Nout) + ' mmol/h' + (bal ? ' — 정상 상태' : ' — 축적 중'));
+        rB.set('유입 N ' + f1(Nin) + ' · 요소 N(2×요소) ' + f1(Nout) + ' mmol/h' + (bal ? ' — 정상 상태' : Nin > Nout ? ' — 질소 축적 중' : ' — 쌓인 질소가 빠지는 중'));
         var atpU = (2 * L.v1 + 2 * L.v3) / L.v5, netU = (2 * L.v1 + 2 * L.v3 - 2.5 * L.v4) / L.v5;
         rA.set(L.v5 > 0.05 ? ('요소 1개당 ' + f1(atpU) + ' ATP, NADH 회수 뒤 알짜 ' + f1(netU) + ' · 하루 총 ' + f2((2 * L.v1 + 2 * L.v3) * 24 / 1000) + ' mol, 알짜 ' + f2((2 * L.v1 + 2 * L.v3 - 2.5 * L.v4) * 24 / 1000) + ' mol') : '요소가 거의 나오지 않는다');
         spd = L.v3 / 19;
