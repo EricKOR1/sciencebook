@@ -4,7 +4,7 @@ Sims.register('mj-pfk1-mwc', {
   caption: '사량체 PFK-1을 MWC 모형(n = 4)으로 그렸다. F6P는 R 상태에만 결합하고(K_R = 0.10 mM, c = 0), v₀/V_max = α(1+α)³ / [(1+α)⁴ + L], α = [F6P]/K_R, R 상태 분율 = (1+α)⁴ / [(1+α)⁴ + L]이다. ' +
     '조절 분자는 L = [T]/[R]만 바꾼다: L = L₀(1+[ATP]/K_ATP)⁴(1+[시트르산]/K_cit)⁴ / [(1+[AMP]/K_AMP)⁴(1+[F2,6BP]/K_F26)⁴], ' +
     'L₀ = 0.04, K_ATP = 0.05 mM(조절 자리), K_AMP = 0.01 mM, K_cit = 0.5 mM, K_F26 = 0.1 μM(가정한 값; 기질 자리의 ATP는 포화로 본다). ' +
-    '파란 실선은 지금 조건, 회색 점선은 같은 [ATP]에서 다른 조절 분자가 없을 때, 세로 띠는 생리적 [F6P](약 0.01~0.1 mM)이다. 오른쪽 막대는 표시선 [F6P]에서의 활성과 R 상태 분율이다. ' +
+    '파란 실선은 지금 조건, 회색 점선은 같은 [ATP]에서 다른 조절 분자가 없을 때, 세로 띠는 생리적 [F6P](약 0.01~0.1 mM)이다. 오른쪽(좁은 화면에서는 아래) 막대는 표시선 [F6P]에서의 활성과 R 상태 분율이다. ' +
     '이 모형에서 ATP 0.1 mM은 K₀.₅ ≈ 0.12 mM, ATP 1 mM은 K₀.₅ ≈ 0.9 mM의 S자, 여기에 F2,6BP 1 μM을 더하면 K₀.₅ ≈ 0.1 mM로 돌아온다(그림 7-13과 같은 경향). 매개변수는 경향을 보이려고 가정한 값이어서 수치는 문제 12의 모의 자료와 다르다: 이 모형에서 ATP 1 mM 곡선의 n_H는 약 3.4(문제 12는 3.8; MWC 사량체의 n_H는 4를 넘지 못한다)이고, [F6P] = 0.05 mM에서 F2,6BP 1 μM이 높이는 배수도 약 1.4×10³배로 문제 12의 약 2.3×10⁴배보다 작다. 문제의 수치는 표로 구하고, 이 시뮬레이션으로는 방향과 크기의 경향을 본다. ' +
     '앞 단원의 단일 조절자 힐 곡선과 달리, 여러 신호가 L 하나에 곱으로 합쳐진다.',
   init: function (api) {
@@ -39,6 +39,7 @@ Sims.register('mj-pfk1-mwc', {
       f26: api.slider({ id: 'mj-pfk1-mwc-f26', label: '[과당 2,6-이중인산]', min: 0, max: 5, step: 0.05, value: st.f26, format: function (x) { return x.toFixed(2) + ' μM'; }, onInput: function (x) { st.f26 = x; un(); draw(); } }),
       s: api.slider({ id: 'mj-pfk1-mwc-s', label: '표시선 [F6P]', min: -2, max: Math.log10(2), step: 0.01, value: Math.log10(st.s), format: function (x) { return mm(Math.pow(10, x)); }, onInput: function (x) { st.s = Math.pow(10, x); un(); draw(); } }),
     };
+    function pc(f) { return f < 1e-4 ? '< 0.01 %' : (100 * f).toFixed(f < 0.01 ? 2 : 1) + ' %'; }
     function fx(v) { return v >= 1e4 || v < 0.01 ? v.toExponential(1).replace('e+', '×10^').replace('e-', '×10^−') : v >= 100 ? v.toFixed(0) : v.toPrecision(2); }
     function draw() {
       var T = api.tokens(), w = cv.w, h = cv.h, narrow = w < 640;
@@ -79,7 +80,7 @@ Sims.register('mj-pfk1-mwc', {
         ctx.fillStyle = T.figInk; ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'left'; ctx.fillText(lab, bx, y - 6);
         ctx.fillStyle = T.figPanel; ctx.fillRect(bx, y, bw, 20); ctx.strokeStyle = T.figLine; ctx.strokeRect(bx, y, bw, 20);
         ctx.fillStyle = col; ctx.fillRect(bx, y, bw * Math.max(0, Math.min(1, frac)), 20);
-        ctx.fillStyle = T.figInk; ctx.font = '600 11px ' + T.fontMono; ctx.textAlign = 'right'; ctx.fillText((100 * frac).toFixed(frac < 0.01 ? 2 : 1) + ' %', bx + bw, y + 36);
+        ctx.fillStyle = T.figInk; ctx.font = '600 11px ' + T.fontMono; ctx.textAlign = 'right'; ctx.fillText(pc(frac), bx + bw, y + 36);
       }
       var y0 = rb.y + (narrow ? 22 : 60);
       ctx.fillStyle = T.figInk; ctx.font = '600 12px ' + T.fontBody; ctx.textAlign = 'left';
@@ -88,8 +89,8 @@ Sims.register('mj-pfk1-mwc', {
       bar(y0 + (narrow ? 66 : 90), Rf, T.figGreen, 'R 상태 분율');
       rL.set(fx(L));
       rK.set((k < 10 ? (k < 1 ? k.toFixed(2) : k.toFixed(1)) : '>10') + ' mM, ' + nH(L).toFixed(2));
-      rV.set((100 * vs).toFixed(vs < 0.01 ? 2 : 1) + ' %');
-      rR.set((100 * Rf).toFixed(Rf < 0.01 ? 2 : 1) + ' %');
+      rV.set(pc(vs));
+      rR.set(pc(Rf));
     }
     api.onResize(draw);
     api.onTheme(draw);

@@ -3,7 +3,7 @@ Sims.register('mj-rubisco-ratio', {
   title: '루비스코의 카복실화 대 산소화 — 광호흡 손실과 알짜 CO₂ 의 값',
   caption: '잎 온도, 대기 CO₂·O₂, 기공(엽록체 CO₂ 를 대기 평형값의 몇 % 로 둘지)을 바꿔 보자. v_c/v_o = S·[CO₂]/[O₂] 가 정해지면 φ = v_o/v_c, 광호흡 손실 0.5φ, 알짜 CO₂ 1분자당 비용 ATP (3 + 3.5φ)/(1 − 0.5φ)·NADPH (2 + 2φ)/(1 − 0.5φ) 가 따라온다. O₂ 를 2 % 로 낮추면 광호흡이 거의 사라진다. '
     + '모형(활동 B): [CO₂] = ppm × 0.034 × e^{2400(1/T − 1/298)} × 기공 비율(μM), [O₂] = 260 × e^{1700(1/T − 1/298)} × (O₂ %/21)(μM), S_c/o 는 25 ℃ 에서 90 이고 1 ℃ 마다 3 % 씩 줄어든다. '
-    + 'C₄ 는 관다발초 CO₂ 를 대기 평형값의 10배로 놓고 CO₂ 당 ATP 2개(PEP 재생)를 더했다. 예제 단추는 본문 예제의 가정값([CO₂]·[O₂]·S)을 그대로 넣는다. 미토콘드리아 호흡, 잎과 기온의 차이, 루비스코 활성화 상태는 무시했다.',
+    + 'C₄ 는 관다발초 CO₂ 를 대기 평형값의 10배로 놓고 CO₂ 당 ATP 2개(PEP 재생)를 더했다. 예제 단추는 본문 예제의 가정값([CO₂]·[O₂]·S)을 그대로 넣으므로 예제의 답은 단추로 확인한다. 슬라이더의 모형 값은 활동 B 의 근사식이라 예제와 조금 다르다. 예컨대 35 ℃·기공 49 % 에서 모형은 [CO₂] 5.0 μM·[O₂] 216 μM·S 66(손실 약 33 %)을 주고, 예제 8 (2)의 가정값은 5 μM·220 μM·65(손실 34 %)이다. 미토콘드리아 호흡, 잎과 기온의 차이, 루비스코 활성화 상태는 무시했다.',
   init: function (api) {
     var st = { T: 25, ppm: 392, o2: 21, g: 60, c4: false, preset: null };
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.25 : 0.5; }, label: '온도에 따른 광호흡 손실 곡선과 알짜 CO₂ 1분자당 ATP·NADPH 막대' });
@@ -22,10 +22,10 @@ Sims.register('mj-rubisco-ratio', {
     var g1 = api.group();
     var bC4 = api.button('C₄ 식물로 보기', function () { st.c4 = !st.c4; bC4.setAttribute('aria-pressed', String(st.c4)); draw(); }, { toggle: true, pressed: false, parent: g1 });
     var g2 = api.group();
-    function preset(p, T, o2) { sT.set(T); if (o2 != null) sO.set(o2); st.preset = p; st.c4 = false; bC4.setAttribute('aria-pressed', 'false'); draw(); }
-    api.button('예제 8 (1) 25 ℃', function () { preset({ name: '예제 8 (1)', C: 8, O: 260, S: 90 }, 25, 21); }, { parent: g2 });
-    api.button('예제 8 (2) 35 ℃ 기공 닫힘', function () { preset({ name: '예제 8 (2)', C: 5, O: 220, S: 65 }, 35, 21); }, { parent: g2 });
-    api.button('문제 7  O₂ 2 %', function () { preset({ name: '문제 7', C: 8, O: 24.8, S: 90 }, 25, 2); }, { parent: g2 });
+    function preset(p, T, o2, gg) { sT.set(T); sP.set(392); if (o2 != null) sO.set(o2); if (gg != null) sG.set(gg); st.preset = p; st.c4 = false; bC4.setAttribute('aria-pressed', 'false'); draw(); }
+    api.button('예제 8 (1) 25 ℃', function () { preset({ name: '예제 8 (1)', C: 8, O: 260, S: 90 }, 25, 21, 60); }, { parent: g2 });
+    api.button('예제 8 (2) 35 ℃ 기공 닫힘', function () { preset({ name: '예제 8 (2)', C: 5, O: 220, S: 65 }, 35, 21, 49); }, { parent: g2 });
+    api.button('문제 7  O₂ 2 %', function () { preset({ name: '문제 7', C: 8, O: 24.8, S: 90 }, 25, 2, 60); }, { parent: g2 });
 
     function model(T, opt) {
       opt = opt || {};

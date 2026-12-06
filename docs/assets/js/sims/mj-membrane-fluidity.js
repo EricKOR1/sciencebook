@@ -143,7 +143,7 @@ Sims.register('mj-membrane-fluidity', {
       ctx.font = '600 12px ' + Tk.fontBody; ctx.fillStyle = Tk.figBlue; ctx.textAlign = 'left';
       ctx.fillText('옆 확산 계수', g2[0] + 6, g2[1] + 10);
       var ff = fluidFrac(st.T);
-      rTm.set((tm < 0 ? '−' + (-tm).toFixed(0) : tm.toFixed(0)) + ' ℃' + (st.c >= 0.3 ? ' (전이가 거의 없음)' : ''));
+      rTm.set((tm < 0 ? '−' + (-tm).toFixed(0) : tm.toFixed(0)) + ' ℃' + (st.n === 20 ? ' (20탄소: 표 밖 외삽값)' : '') + (st.c >= 0.3 ? ' (전이가 거의 없음)' : ''));
       rSt.set('액정 분율 ' + (ff * 100).toFixed(0) + ' %');
       rD.set(Drel(st.T).toFixed(2) + ' (DOPC 37 ℃ ≈ 1.3)');
     }

@@ -14,13 +14,13 @@
   function fNAG(n) { return n / (0.5 + n); }
   function J(prot) { return prot / 6.25 / 14 * 1000 / 24; }            // mmol N/h
   function rates(s, u) {
-    var r = {};
+    var r = {}, e = u.enz || 1;   // e = 다섯 효소의 양(장기 조절, 정상 1)
     r.J = J(u.prot);
     r.gdh = P.kG * s.G - P.kR * s.A;
-    r.v1 = P.V1 * fNAG(u.nag) * s.A / (P.KA + s.A) * s.Orn / (P.KO + s.Orn);
-    r.v3 = P.V3 * u.ass * s.Cit / (P.KC + s.Cit) * s.G / (P.KG + s.G);
-    r.v4 = P.k4 * s.AS;
-    r.v5 = P.k5 * s.Arg;
+    r.v1 = e * P.V1 * fNAG(u.nag) * s.A / (P.KA + s.A) * s.Orn / (P.KO + s.Orn);
+    r.v3 = e * P.V3 * u.ass * s.Cit / (P.KC + s.Cit) * s.G / (P.KG + s.G);
+    r.v4 = e * P.k4 * s.AS;
+    r.v5 = e * P.k5 * s.Arg;
     r.gs = P.VS * s.A / (P.KS + s.A);
     r.q = P.kQ * s.Q;
     return r;
@@ -65,10 +65,10 @@
     caption: '처음 2시간은 정상(단백질 80 g/일, NAG 상대값 1, 아르지니노석신산 합성 효소 100 %)의 정상 상태이고, 2시간째에 조절값을 바꾼 뒤 24시간까지의 변화를 그린다. '
       + '모형: 식이 단백질 질소가 글루탐산·아스파트산 풀로 들어와 GDH 로 NH₄⁺ 가 되고, CPS Ⅰ(NAG 필요, f = NAG/(0.5 + NAG))과 OTC 가 오르니틴과 함께 시트룰린을, 아르지니노석신산 합성 효소가 시트룰린 + 아스파트산을 쓴다. '
       + '분해 효소가 내놓은 푸마르산은 말산 → 옥살아세트산(NADH 1)을 거쳐 아스파트산으로 돌아온다(오른쪽 바퀴). 오르니틴 운반체 총량 10 mmol, 몸 전체 물 40 L 로 혈중 NH₄⁺ 를 환산하고(정상 약 30 μM), '
-      + '글루타민 합성(근육·뇌)이 암모니아를 일부 붙잡는다. 효소 최대 속도와 K 값은 정상 상태가 맞도록 고른 모형 값이며 며칠에 걸친 효소 양의 증가(장기 조절)는 넣지 않았다. '
+      + '글루타민 합성(근육·뇌)이 암모니아를 일부 붙잡는다. 효소 최대 속도와 K 값은 정상 상태가 맞도록 고른 모형 값이며 며칠에 걸친 효소 양의 증가(장기 조절)는 \'고단백 식사\' 사전 설정에서만 다섯 효소의 양을 2배로 놓아 나타냈다(그때는 처음 2시간도 효소가 2배인 간이다. 효소 양을 그대로 두고 단백질만 늘리면 이 모형에서는 혈중 NH₄⁺ 가 정상 범위를 넘는다). '
       + '장부: CPS Ⅰ ATP 2개, 아르지니노석신산 합성 효소 ATP → AMP + PPᵢ(2당량), 샛길의 NADH 1개 = 2.5 ATP.',
     init: function (api) {
-      var u = { prot: 80, nag: 1, ass: 1 };
+      var u = { prot: 80, nag: 1, ass: 1, enz: 1 };
       var cv = api.canvas({ aspect: function (w) { return w < 500 ? 2.3 : w < 900 ? 1.05 : 0.6; }, label: '맞물린 두 회로와 혈중 암모니아·중간체의 시간 그래프' });
       var ctx = cv.ctx;
       var rU = api.readout('요소 생성 '), rN = api.readout('혈중 NH₄⁺ '), rB = api.readout('질소 수지 '), rA = api.readout('ATP 장부 ');
@@ -76,7 +76,7 @@
       var PRE = [
         ['정상', { prot: 80, nag: 1, ass: 1 }],
         ['예제 4: 요소 질소 12 g/일', { prot: 75, nag: 1, ass: 1 }],
-        ['고단백 식사', { prot: 200, nag: 1.6, ass: 1 }],
+        ['고단백 식사(며칠 적응: 효소 2배)', { prot: 200, nag: 1.6, ass: 1, enz: 2 }],
         ['NAG 합성 효소 결핍', { prot: 80, nag: 0.05, ass: 1 }],
         ['시트룰린혈증(ASS 5 %)', { prot: 80, nag: 1, ass: 0.05 }]];
       var pb = PRE.map(function (p) { return api.button(p[0], function () { setU(p[1]); }, { toggle: true, pressed: p[0] === '정상', parent: gP }); });
@@ -87,9 +87,9 @@
       var sA = api.slider({ id: 'mj-urea-ass', label: '아르지니노석신산 합성 효소 활성', min: 0, max: 100, step: 1, value: 100,
         format: function (v) { return v + ' %'; }, onInput: function (v) { u.ass = v / 100; recompute(); } });
       var R = null, phase = 0, spd = 0;
-      function setU(p) { u.prot = p.prot; u.nag = p.nag; u.ass = p.ass; sP.set(p.prot); sN.set(p.nag); sA.set(Math.round(p.ass * 100)); }
-      function mark() { pb.forEach(function (b, i) { var q = PRE[i][1]; b.setAttribute('aria-pressed', String(q.prot === u.prot && Math.abs(q.nag - u.nag) < 1e-9 && Math.abs(q.ass - u.ass) < 1e-9)); }); }
-      function recompute() { mark(); R = run(BASE, u, 2, 24, 0.002); draw(); }
+      function setU(p) { u.enz = p.enz || 1; u.prot = p.prot; u.nag = p.nag; u.ass = p.ass; sP.set(p.prot); sN.set(p.nag); sA.set(Math.round(p.ass * 100)); }
+      function mark() { pb.forEach(function (b, i) { var q = PRE[i][1]; b.setAttribute('aria-pressed', String(q.prot === u.prot && Math.abs(q.nag - u.nag) < 1e-9 && Math.abs(q.ass - u.ass) < 1e-9 && (q.enz || 1) === u.enz)); }); }
+      function recompute() { mark(); R = run({ prot: BASE.prot, nag: BASE.nag, ass: BASE.ass, enz: u.enz }, u, 2, 24, 0.002); draw(); }
       function f1(x) { return (Math.round(x * 10) / 10).toFixed(1); }
       function f2(x) { return (Math.round(x * 100) / 100).toFixed(2); }
 
@@ -149,7 +149,7 @@
         if (vert) { ctx.textAlign = 'right'; ctx.fillText('← 요소', cx1 - r1 - 10, cy - 4); ctx.fillText(f1(L.v5) + ' mmol/h', cx1 - r1 - 10, cy + 12); } else { ctx.textAlign = 'center'; ctx.fillText('→ 요소 ' + f1(L.v5) + ' mmol/h', pu[0], pu[1] + 8); }
         ctx.fillStyle = u.ass < 0.5 ? T.figRed : T.figMuted; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'center';
         var pa = P1(90, r1 + 40);
-        ctx.fillText('아르지니노석신산 합성 효소 ' + Math.round(u.ass * 100) + ' % · ATP → AMP', vert ? cx1 : pa[0] + r1 * 0.3, vert ? y0 + 14 : pa[1] - 6);
+        ctx.fillText('아르지니노석신산 합성 효소 ' + Math.round(u.ass * 100) + ' % · ATP → AMP' + (u.enz !== 1 ? ' · 효소 양 ×' + u.enz : ''), vert ? cx1 : pa[0] + r1 * 0.3, vert ? y0 + 14 : pa[1] - 6);
         ctx.restore();
       }
       function plot(T, x0, y0, w, h, series, ymax, title, ylab, band) {

@@ -3,7 +3,7 @@ Sims.register('mj-hydropathy-window', {
   title: '소수성 도표 — 창 크기와 문턱 바꾸기',
   caption: '카이트–둘리틀 척도(I 4.5 … R −4.5)로 창 크기 w의 이동 평균을 가운데 잔기에 찍었다. ' +
     '‘고른 창’은 예제 11 과 같은 방식이다: 창 하나(w 잔기)의 평균이 문턱을 넘으면 그 w 잔기를 막 관통 구간 후보로 읽는다(예제 11: 창 19, 11–29번 19잔기 평균 2.01 → 후보, 1–19번 평균 0.13 → 아님). ‘창 위치’ 슬라이더로 창을 옮긴다. ' +
-    '노란 음영과 그 위의 숫자는 이와 다른 값인 ‘문턱을 넘는 창들이 덮는 범위’이다. 문턱을 넘는 창을 모두 겹쳐 합친 범위라 실제 소수성 구간보다 양 끝이 몇 잔기씩 넓게 나온다(예제 11: 8–31번, 24잔기). ' +
+    '음영(17~27잔기면 노랑, 아니면 파랑)과 그 위의 숫자는 이와 다른 값인 ‘문턱을 넘는 창들이 덮는 범위’이다. 문턱을 넘는 창을 모두 겹쳐 합친 범위라 실제 소수성 구간보다 양 끝이 몇 잔기씩 넓게 나온다(예제 11: 8–31번, 24잔기). ' +
     '이 범위가 17~27잔기이면 막 관통 나선(3.0 nm ÷ 0.15 nm/잔기 ≈ 20잔기) 하나의 후보, 더 짧으면 너무 짧음, 더 길면 나선 두 개가 붙었을 가능성으로 표시한다. 수송체·β 통 서열은 설명을 위해 만든 가상 서열이고, 수용성 단백질은 달걀흰자 라이소자임(129잔기)이다.',
   init: function (api) {
     var KD = { I: 4.5, V: 4.2, L: 3.8, F: 2.8, C: 2.5, M: 1.9, A: 1.8, G: -0.4, T: -0.7, S: -0.8, W: -0.9, Y: -1.3, P: -1.6, H: -3.2, E: -3.5, Q: -3.5, D: -3.5, N: -3.5, K: -3.9, R: -4.5 };
@@ -130,17 +130,19 @@ Sims.register('mj-hydropathy-window', {
       if (narrow) {
         var yy = sy + sh + 34;
         ctx.font = '12px ' + T.fontBody;
-        if (!segs.length) { ctx.fillStyle = T.figMuted; ctx.fillText('문턱을 넘는 구간 없음', L, yy); }
+        ctx.fillStyle = T.figMuted; ctx.fillText('문턱을 넘는 창들이 덮는 범위(음영):', L, yy);
+        if (!segs.length) { ctx.fillText('문턱을 넘는 창 없음', L, yy + 17); }
         segs.slice(0, 8).forEach(function (g, k) {
           var L2 = g[1] - g[0] + 1;
           ctx.fillStyle = L2 >= 17 && L2 <= 27 ? T.figAmber : T.figMuted;
-          ctx.fillText(g[0] + '–' + g[1] + '번, ' + L2 + '잔기: ' + verdict(L2), L + (k % 2) * (w - L) / 2, yy + Math.floor(k / 2) * 17);
+          ctx.fillText(g[0] + '–' + g[1] + '번 ' + L2 + '잔기: ' + verdict(L2), L + (k % 2) * (w - L) / 2, yy + 17 + Math.floor(k / 2) * 17);
         });
       }
       // 읽기
       var good = segs.filter(function (g) { var L2 = g[1] - g[0] + 1; return L2 >= 17 && L2 <= 27; }).length;
-      rSeg.set(segs.length ? segs.length + '개 (나선 후보 ' + good + '개): ' + segs.slice(0, 4).map(function (g) { var L2 = g[1] - g[0] + 1; return g[0] + '–' + g[1] + ' (' + L2 + ')'; }).join(', ') + (segs.length > 4 ? ' …' : '') : '없음');
-      rWin.set(a + '–' + b + '번, 평균 ' + mean.toFixed(2).replace('-', '−'));
+      rSeg.set(segs.length ? segs.length + '개 (나선 후보 ' + good + '개): ' + segs.slice(0, 4).map(function (g) { var L2 = g[1] - g[0] + 1; return g[0] + '–' + g[1] + '번 (' + L2 + '잔기)'; }).join(', ') + (segs.length > 4 ? ' …' : '') : '없음');
+      rWin.set(a + '–' + b + '번(' + st.w + '잔기), 평균 ' + mean.toFixed(2).replace('-', '−') +
+        (mean > st.th ? ' > 문턱 ' + st.th.toFixed(1) + ' → 막 관통 구간 후보' : ' ≤ 문턱 ' + st.th.toFixed(1) + ' → 후보 아님'));
     }
     clampPos();
     api.onResize(draw); api.onTheme(draw);

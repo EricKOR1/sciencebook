@@ -131,7 +131,7 @@ Sims.register('mj-z-scheme', {
         if (k === 'h2o' || k === 'nadp') ctx.fillStyle = T.figGreen;
         ctx.beginPath(); ctx.arc(p.x, p.y, ly.small ? 5 : 6, 0, 7); ctx.fill(); ctx.stroke();
         ctx.fillStyle = T.figInk; ctx.font = (key ? '600 ' : '') + (ly.small ? '11px ' : '12px ') + T.fontBody;
-        var name = c[0].replace('Q_A', 'Qᴀ').replace('F_X·F_A·F_B', ly.small ? 'Fe–S' : 'Fₓ·Fᴀ·Fв');
+        var name = c[0].replace('Q_A', 'Qᴀ').replace('F_X·F_A·F_B', ly.small ? 'Fe–S' : 'Fₓ·Fᴀ·Fʙ');
         var below = (k === 'p680' || k === 'p700' || k === 'h2o' || k === 'pc' || k === 'b6f' || k === 'pq' || k === 'nadp');
         ctx.textAlign = (k === 'nadp') ? 'right' : 'center';
         var tx = k === 'nadp' ? p.x + 8 : p.x;

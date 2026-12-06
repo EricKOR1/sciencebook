@@ -73,7 +73,8 @@ Sims.register('mj-glycolysis-energy-steps', {
       return { L: L, R: R, Tp: Tp, B: B, sy: sy };
     }
     function halo(T, t, x, y) {   // 점선·계단선 위에서도 숫자가 읽히게 바탕색 테두리를 두른다
-      ctx.save(); ctx.lineWidth = 3.5; ctx.lineJoin = 'round'; ctx.strokeStyle = T.figPanel; ctx.strokeText(t, x, y); ctx.restore(); ctx.fillText(t, x, y);
+      var wd = ctx.measureText(t).width, xl = ctx.textAlign === 'center' ? x - wd / 2 : ctx.textAlign === 'right' ? x - wd : x;
+      ctx.save(); ctx.fillStyle = T.figPanel; ctx.globalAlpha = 0.85; ctx.fillRect(xl - 2, y - 10, wd + 4, 13); ctx.restore(); ctx.fillText(t, x, y);
     }
     function draw() {
       var T = api.tokens(), w = cv.w, h = cv.h, narrow = w < 640;
