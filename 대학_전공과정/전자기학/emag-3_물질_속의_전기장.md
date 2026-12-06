@@ -1136,3 +1136,293 @@ print("E_in/E0 =", -(V[c+3, c] - V[c-3, c])/6, "이론:", 2/(er + 1))
 > **안전 수칙** 이 실험은 측정기가 내는 작은 신호만 쓴다. 정확도를 높이겠다고 고전압 전원을 연결하지 않는다(판 사이의 공기가 절연 파괴되고 감전 위험이 있다). 알루미늄 판의 모서리는 날카로우므로 테이프로 감싼다. 측정 전후에 두 판을 손으로 동시에 짚지 않도록 하고, 판을 이전 실험에서 충전한 적이 있다면 도선으로 두 판을 이어 방전시킨 뒤 다룬다.
 
 ---
+
+## ✅ 개념 확인 문제
+
+### 기본
+
+**1.** 제논 원자의 분극률은 $\alpha/4\pi\varepsilon_0 = 4.04\ \text{Å}^3$ 이다. (1) SI 단위의 $\alpha$, (2) $1.0\times10^6\ \mathrm{V/m}$ 의 장에서 유도 쌍극자 모멘트를 구하시오. (3) 전자 54 개 전체가 한 덩어리로 움직인다고 보면 전자구름의 중심은 핵에서 얼마나 어긋나는가?
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $4.5\times10^{-40}\ \mathrm{C\cdot m^2/V}$ (2) $4.5\times10^{-34}\ \mathrm{C\cdot m}$ (3) $5.2\times10^{-17}\ \mathrm{m}$
+
+(1) $\alpha = 1.113\times10^{-10}\times4.04\times10^{-30} = 4.50\times10^{-40}$. (2) $p = \alpha E$. (3) $d = p/(54e) = 4.50\times10^{-34}/(54\times1.602\times10^{-19}) = 5.2\times10^{-17}\ \mathrm{m}$. 실제로는 바깥 전자가 주로 밀리지만, 어떤 경우든 원자 크기보다 수백만 배 작은 치우침이다.
+
+</details>
+
+**2.** 반지름 $R$, 길이 $L$ 인 원기둥(축은 $z$ 축, $0 \le z \le L$)의 편극이 다음과 같을 때 속박 전하($\rho_b$, 윗면·아랫면·옆면의 $\sigma_b$)를 구하고 총합이 0 인지 확인하시오. (1) $\mathbf{P} = P_0\hat{\mathbf{z}}$ (2) $\mathbf{P} = P_0(z/L)\hat{\mathbf{z}}$
+
+<!-- 그림 요청: z 축을 따라 세운 원기둥(반지름 R, 아랫면 z = 0, 윗면 z = L). 위쪽을 향하는 편극 P 화살표만 그리고 윗면·아랫면·옆면에 각각 '윗면', '아랫면', '옆면' 이름표와 바깥 법선 n̂ 화살표를 그린다. 속박 전하는 그리지 않는다. -->
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $\rho_b = 0$, 윗면 $+P_0$, 아랫면 $-P_0$, 옆면 0 (2) $\rho_b = -P_0/L$, 윗면 $+P_0$, 아랫면 0, 옆면 0
+
+(1) 균일하므로 발산 0. 윗면 $\hat{\mathbf{n}} = \hat{\mathbf{z}}$, 아랫면 $-\hat{\mathbf{z}}$, 옆면은 $\hat{\mathbf{n}}\perp\hat{\mathbf{z}}$. 총합 $P_0\pi R^2 - P_0\pi R^2 = 0$.
+(2) $\rho_b = -\partial P_z/\partial z = -P_0/L$. 아랫면은 $P(0) = 0$. 총합 $-\dfrac{P_0}{L}\pi R^2L + P_0\pi R^2 = 0$.
+
+</details>
+
+**3.** 반지름 $a = 1.0\ \mathrm{cm}$ 인 도체 공에 자유 전하 $Q = 1.0\ \mathrm{nC}$ 이 있고, $a < r < b$ ($b = 2.0\ \mathrm{cm}$)를 $\varepsilon_r = 3.0$ 인 유전체 껍질이 감싼다. (1) 각 영역의 $D$, $E$ 를 구하시오. (2) $r = a$ 와 $r = b$ 의 면 속박 전하 밀도와 $\rho_b$ 를 구하고 총 속박 전하가 0 임을 확인하시오. (3) 도체 공의 전위를 구하고 유전체가 없을 때와 비교하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $D = Q/4\pi r^2$ ($r > a$); $E = Q/4\pi\varepsilon_0\varepsilon_rr^2$ (껍질), $Q/4\pi\varepsilon_0r^2$ ($r > b$) (2) $\sigma_b(a) = -5.3\times10^{-7}$, $\sigma_b(b) = +1.3\times10^{-7}\ \mathrm{C/m^2}$, $\rho_b = 0$ (3) 599 V (없으면 899 V)
+
+(1) 구대칭이므로 가우스 법칙으로 $D$. 껍질 안쪽 면 $E = 8.988\times10^9\times10^{-9}/(3.0\times10^{-4}) = 3.0\times10^4\ \mathrm{V/m}$.
+(2) $P = \varepsilon_0\chi_eE = \dfrac{\varepsilon_r - 1}{\varepsilon_r}\dfrac{Q}{4\pi r^2}$. $r = a$ 에서 바깥 법선은 $-\hat{\mathbf{r}}$: $\sigma_b = -\dfrac{2}{3}\dfrac{10^{-9}}{4\pi(0.01)^2} = -5.3\times10^{-7}$. $r = b$: $+\dfrac{2}{3}\dfrac{10^{-9}}{4\pi(0.02)^2} = +1.3\times10^{-7}$. $P \propto 1/r^2$ 이므로 $\nabla\cdot\mathbf{P} = 0$. 총합: $-\tfrac{2}{3}Q + \tfrac{2}{3}Q = 0$.
+(3) $V = \dfrac{Q}{4\pi\varepsilon_0b} + \dfrac{Q}{4\pi\varepsilon_0\varepsilon_r}\left(\dfrac{1}{a} - \dfrac{1}{b}\right) = 449 + 150 = 599\ \mathrm{V}$. 유전체가 없으면 $Q/4\pi\varepsilon_0a = 899\ \mathrm{V}$. 안쪽 면의 음의 속박 전하가 도체 전하를 일부 가린다.
+
+</details>
+
+**4.** 공기 속에서 크기 $200\ \mathrm{V/m}$ 인 장이 플라스틱 면($\varepsilon_r = 3.0$, 자유 전하 없음)에 법선과 $45^\circ$ 로 들어간다. 플라스틱 속 장의 크기와 법선과 이루는 각을 구하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** $149\ \mathrm{V/m}$, $71.6^\circ$
+
+접선 $200\sin45^\circ = 141.4$ (연속). 법선은 $D$ 연속: $141.4/3.0 = 47.1$. 크기 $\sqrt{141.4^2 + 47.1^2} = 149\ \mathrm{V/m}$, 각 $\arctan(141.4/47.1) = 71.6^\circ$. $\tan\theta_2 = 3\tan45^\circ$ 와 맞는다. 유전율이 큰 쪽에서 법선에서 멀어진다.
+
+</details>
+
+**5.** 질소 분자의 분극률 $\alpha/4\pi\varepsilon_0 = 1.74\ \text{Å}^3$ 으로 0 ℃, 1 atm 질소 기체($N = 2.687\times10^{25}\ \mathrm{m^{-3}}$)의 유전 상수를 예측하시오. 이 경우 국소장 보정이 필요한가?
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** $\varepsilon_r \approx 1.00059$, 보정은 무시할 만하다.
+
+$\chi_e = 4\pi N(\alpha/4\pi\varepsilon_0) = 4\pi\times2.687\times10^{25}\times1.74\times10^{-30} = 5.9\times10^{-4}$. 클라우지우스–모소티의 보정은 $\chi_e$ 의 상대적으로 $\chi_e/3 \approx 2\times10^{-4}$ 정도라 무시할 수 있다.
+
+</details>
+
+### 응용
+
+**6.** 가로·세로 5.0 cm 인 정사각형 평행판(간격 1.0 mm) 사이로 $\varepsilon_r = 3.0$ 인 판이 길이 $x$ 만큼 들어가 있고 200 V 가 유지된다. (1) $x = 0$, 2.0 cm, 5.0 cm 일 때의 용량, (2) 판을 끌어당기는 힘을 구하시오. (3) 힘은 $x$ 에 따라 달라지는가?
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) 22 pF, 40 pF, 66 pF (2) $1.8\times10^{-5}\ \mathrm{N}$ (3) 달라지지 않는다(판이 완전히 들어가기 전까지).
+
+(1) $C = \dfrac{\varepsilon_0w}{d}[l + (\varepsilon_r - 1)x] = 4.427\times10^{-10}\times(0.05 + 2x)$: 22.1, 39.8, 66.4 pF.
+(2) $F = \tfrac{1}{2}V^2\,dC/dx = \dfrac{\varepsilon_0\chi_ewV^2}{2d} = \dfrac{8.854\times10^{-12}\times2.0\times0.05\times4.0\times10^4}{2\times10^{-3}} = 1.8\times10^{-5}\ \mathrm{N}$.
+(3) $C$ 가 $x$ 에 대해 직선이므로 일정. 힘은 판 끝 근처의 삐져나온 장이 만드는데, 그 모양은 판이 어디 있든 같기 때문이다.
+
+</details>
+
+**7.** 맑은 날 지표 근처의 대기 전기장은 약 $100\ \mathrm{V/m}$ 이지만 뇌운 아래에서는 훨씬 세다. 물방울($\varepsilon_r = 80$)의 극 바로 바깥 장이 공기의 절연 파괴 장($3.0\times10^6\ \mathrm{V/m}$)에 이르려면 바깥 장 $E_0$ 가 얼마여야 하는가? 물방울을 공으로 본다.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** 약 $1.0\times10^6\ \mathrm{V/m}$
+
+극 바로 바깥 장은 $\dfrac{3\varepsilon_r}{\varepsilon_r + 2}E_0 = 2.93E_0$ (예제 10). $E_0 = 3.0\times10^6/2.93 = 1.0\times10^6\ \mathrm{V/m}$. 실제로는 물방울이 장 방향으로 길쭉해지면 끝의 장이 더 세져 이보다 약한 장에서도 방전이 시작될 수 있다.
+
+</details>
+
+**8.** 암모니아 기체의 유효 분극률 $\alpha_\text{유효}/4\pi\varepsilon_0$ 을 300 K 와 400 K 에서 재어 각각 19.61 Å³ 와 15.26 Å³ 를 얻었다(**모의 자료**). 전자 분극률과 쌍극자 모멘트(D)를 구하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** $\alpha/4\pi\varepsilon_0 \approx 2.2\ \text{Å}^3$, $p_0 \approx 1.47\ \mathrm{D}$
+
+기울기 $= \dfrac{19.61 - 15.26}{1/300 - 1/400} = 5.22\times10^3\ \text{Å}^3\cdot\mathrm{K}$. 절편 $= 19.61 - 5220/300 = 2.21\ \text{Å}^3$. $p_0 = \sqrt{3k_\mathrm{B}(4\pi\varepsilon_0)\times5.22\times10^{-27}} = \sqrt{3\times1.381\times10^{-23}\times1.113\times10^{-10}\times5.22\times10^{-27}} = 4.91\times10^{-30}\ \mathrm{C\cdot m} = 1.47\ \mathrm{D}$.
+
+</details>
+
+**9.** 300 K 의 수증기 분자($p_0 = 6.2\times10^{-30}\ \mathrm{C\cdot m}$)가 평균적으로 $\langle\cos\theta\rangle = 0.50$ 만큼 정렬하려면 장이 얼마나 세야 하는가? ($L(x) = 0.50$ 의 해는 $x = 1.80$) 이 결과로 기체 유전체에서 배향 분극의 포화를 보기 어려운 까닭을 설명하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** 약 $1.2\times10^9\ \mathrm{V/m}$
+
+$E = xk_\mathrm{B}T/p_0 = 1.80\times4.14\times10^{-21}/6.2\times10^{-30} = 1.2\times10^9\ \mathrm{V/m}$. 공기의 절연 파괴 장보다 400 배, 좋은 고체 절연체의 한계보다도 열 배 넘게 세다. 기체는 그 전에 방전하므로 정적인 장으로 포화에 이르기 어렵다. 포화는 이온 곁처럼 원자 규모의 장에서만 일어난다.
+
+</details>
+
+### 융합·서술형
+
+**10. [화학 연계]** 두 1가 이온의 쿨롱 에너지가 열에너지 $k_\mathrm{B}T$ 와 같아지는 거리 $l_\mathrm{B} = \dfrac{e^2}{4\pi\varepsilon_0\varepsilon_rk_\mathrm{B}T}$ 를 비에룸 길이라 한다. (1) 25 ℃ 의 물($\varepsilon_r = 78.4$)과 헥세인($\varepsilon_r = 1.89$)에서 $l_\mathrm{B}$ 를 구하시오. (2) 이 값으로 염화 나트륨이 물에는 잘 녹아 이온으로 해리되지만 헥세인에는 거의 녹지 않는 까닭을 서술하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) 물 0.71 nm, 헥세인 30 nm (2) 서술
+
+(1) $e^2/4\pi\varepsilon_0 = 1.440\ \mathrm{eV\cdot nm}$, $k_\mathrm{B}T = 0.02569\ \mathrm{eV}$: 물 $1.440/(78.4\times0.02569) = 0.71\ \mathrm{nm}$, 헥세인 $1.440/(1.89\times0.02569) = 29.7\ \mathrm{nm}$.
+(2) **예시 답안** 물에서는 두 이온이 이온 지름의 두세 배(약 0.7 nm)만 떨어져도 끌림이 열운동보다 약해져, 이온이 흩어진 상태가 엔트로피 면에서 유리하다. 물 분자가 이온 둘레에서 정렬해 전하를 가리기 때문이다. 헥세인은 무극성이라 배향 분극이 없고 $\varepsilon_r$ 이 작아, 30 nm 떨어져도 끌림이 열운동을 이긴다. 이온은 짝을 이루거나 결정으로 남는다.
+
+**채점 포인트** ① 두 용매의 $l_\mathrm{B}$ 계산 ② $l_\mathrm{B}$ 와 이온 크기 비교로 해리 판단 ③ 물의 큰 $\varepsilon_r$ 이 배향 분극(가리기)에서 온다는 설명
+
+</details>
+
+**11. [공학 연계]** 이산화 규소 게이트 절연막($\varepsilon_r = 3.9$)의 두께가 1.2 nm 이다. (1) 단위 넓이당 용량($\mu\mathrm{F/cm^2}$)을 구하시오. (2) 같은 용량을 하프늄 산화물($\varepsilon_r \approx 25$)로 얻으려면 막이 몇 nm 이어야 하는가? (3) 이렇게 바꾸면 무엇이 좋아지는지 터널링과 관련지어 서술하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $2.9\ \mu\mathrm{F/cm^2}$ (2) 약 7.7 nm (3) 서술
+
+(1) $C/A = \varepsilon_0\varepsilon_r/t = 8.854\times10^{-12}\times3.9/1.2\times10^{-9} = 2.88\times10^{-2}\ \mathrm{F/m^2} = 2.9\ \mu\mathrm{F/cm^2}$.
+(2) $t' = t\times25/3.9 = 7.7\ \mathrm{nm}$.
+(3) **예시 답안** 장벽을 지나는 터널링 확률은 장벽 두께에 지수적으로 줄어든다(물리화학 7). 같은 용량을 여섯 배 넘게 두꺼운 막으로 얻으므로 새는 전류가 여러 자릿수 줄어든다. 대신 고유전율 물질은 띠틈이 작은 경향이 있고 실리콘과의 계면 품질이 나빠 별도의 계면층과 공정 개발이 필요하다.
+
+**채점 포인트** ① 용량 계산과 단위 변환 ② 두께가 $\varepsilon_r$ 에 비례함 ③ 터널링의 두께 의존(지수)으로 누설 감소 설명
+
+</details>
+
+### 실력 다지기
+
+**12.** 동축 케이블의 안쪽 도체 반지름 $a = 1.0\ \mathrm{mm}$, 바깥 도체 안쪽 반지름 $b = 4.0\ \mathrm{mm}$ 이다. 사이를 $a < s < c$ ($c = 2.0\ \mathrm{mm}$)는 $\varepsilon_{r1} = 4.0$, $c < s < b$ 는 $\varepsilon_{r2} = 2.0$ 인 절연체로 채우고 10 kV 를 걸었다. (1) 단위 길이당 전하와 용량, (2) 각 층에서 가장 센 장, (3) $s = c$ 경계면의 알짜 속박 전하 밀도를 구하시오. (4) 한 가지 절연체만 쓸 때보다 무엇이 나아졌는가?
+
+<!-- 그림 요청: 동축 케이블 단면. 가운데 안쪽 도체(반지름 a = 1.0 mm), 그 둘레 고리 모양 절연층 1(a~c, c = 2.0 mm, εr = 4.0, 진한 색), 그 바깥 절연층 2(c~b, b = 4.0 mm, εr = 2.0, 옅은 색), 바깥 도체(b). 반지름 a, c, b 를 치수선으로 표시하고 두 도체 사이에 10 kV. 장선이나 전하는 그리지 않는다. -->
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $1.07\times10^{-6}\ \mathrm{C/m}$, 107 pF/m (2) 두 층 모두 $4.8\ \mathrm{MV/m}$ (3) $+2.1\times10^{-5}\ \mathrm{C/m^2}$ (4) 최대 장이 7.2 MV/m 에서 4.8 MV/m 로 줄었다.
+
+(1) $D = \lambda/2\pi s$, $V = \dfrac{\lambda}{2\pi\varepsilon_0}\left[\dfrac{\ln(c/a)}{\varepsilon_{r1}} + \dfrac{\ln(b/c)}{\varepsilon_{r2}}\right] = \dfrac{\lambda}{2\pi\varepsilon_0}(0.1733 + 0.3466)$. $\lambda = 10^4\times2\pi\varepsilon_0/0.5199 = 1.07\times10^{-6}\ \mathrm{C/m}$, $C/L = \lambda/V = 107\ \mathrm{pF/m}$.
+(2) 각 층 안쪽 면: $E_1(a) = \dfrac{\lambda}{2\pi\varepsilon_0\varepsilon_{r1}a} = 4.8\times10^6$, $E_2(c) = \dfrac{\lambda}{2\pi\varepsilon_0\varepsilon_{r2}c} = 4.8\times10^6\ \mathrm{V/m}$. $\varepsilon_{r1}a = \varepsilon_{r2}c$ 이어서 같다.
+(3) 층 1 바깥 면 $+P_1$, 층 2 안쪽 면 $-P_2$: $\sigma_b = \dfrac{\lambda}{2\pi c}\left[(1 - \tfrac{1}{4}) - (1 - \tfrac{1}{2})\right] = \dfrac{1.07\times10^{-6}}{2\pi\times0.002}\times0.25 = 2.1\times10^{-5}\ \mathrm{C/m^2}$. 경계를 지나며 $E$ 가 커지는 것($\varepsilon_0\Delta E_\perp = \sigma_b$)과 맞는다.
+(4) 한 가지 절연체만 쓰면 $E_\max = V/(a\ln(b/a)) = 7.2\ \mathrm{MV/m}$ ($\varepsilon_r$ 과 무관). 장이 센 안쪽에 유전율이 큰 층을 두어 장을 고르게 나누는 '등급 절연'이다.
+
+</details>
+
+**13.** 액체 사염화 탄소(밀도 $1.594\ \mathrm{g/cm^3}$, 몰 질량 153.8 g/mol, $\alpha/4\pi\varepsilon_0 = 11.2\ \text{Å}^3$)의 유전 상수를 (1) 클라우지우스–모소티 관계로, (2) 국소장을 무시하고 예측하시오. 측정값이 약 2.24 일 때 어느 쪽이 맞는가? (3) 이 액체의 유전 상수가 온도에 따라 어떻게 변할지(밀도 변화만 고려) 예측하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) 2.24 (2) 1.88 (3) 온도가 오르면 밀도가 줄어 조금 작아진다.
+
+$N = 1594/0.1538\times6.022\times10^{23} = 6.24\times10^{27}\ \mathrm{m^{-3}}$, $y = \tfrac{4\pi}{3}N(\alpha/4\pi\varepsilon_0) = 0.293$.
+(1) $\varepsilon_r = (1 + 2y)/(1 - y) = 2.24$ (2) $1 + 3y = 1.88$. 측정값과 맞는 것은 (1)이다. 비극성 액체에서 국소장 보정이 20 % 가까운 차이를 만든다.
+(3) $\mathrm{CCl_4}$ 는 정사면체 대칭이라 영구 쌍극자가 없어 배향 분극의 $1/T$ 항이 없다. 남는 온도 의존은 $N$ 을 통한 것뿐이다.
+
+</details>
+
+**14.** 빈 상태의 용량이 20 pF 인 평행판 축전기를 $\varepsilon_r = 4.0$ 인 유전체로 가득 채우고 100 V 로 충전했다. 유전체를 완전히 빼낼 때 (1) 전지를 떼어 놓은 경우와 (2) 전지를 연결한 경우 각각 축전기 에너지의 변화, 전지가 한 일, 내가 한 역학적 일을 구하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $+1.2\ \mu\mathrm{J}$, 0, $+1.2\ \mu\mathrm{J}$ (2) $-0.30\ \mu\mathrm{J}$, $-0.60\ \mu\mathrm{J}$, $+0.30\ \mu\mathrm{J}$
+
+처음 $C_1 = 80\ \mathrm{pF}$, $Q = 8.0\ \mathrm{nC}$, $W_1 = \tfrac{1}{2}C_1V^2 = 0.40\ \mu\mathrm{J}$.
+(1) $Q$ 일정: $W_2 = Q^2/2C_0 = 1.6\ \mu\mathrm{J}$ (전압 400 V). 늘어난 $1.2\ \mu\mathrm{J}$ 은 모두 내가 유전체를 끌어당기는 힘을 이기며 한 일이다.
+(2) $V$ 일정: $W_2 = \tfrac{1}{2}C_0V^2 = 0.10\ \mu\mathrm{J}$, 변화 $-0.30\ \mu\mathrm{J}$. 전하가 6.0 nC 전지로 되돌아가므로 전지가 한 일 $= \Delta Q\cdot V = -0.60\ \mu\mathrm{J}$ (전지가 충전됨). 에너지 보존 $\Delta W = W_\text{전지} + W_\text{나}$ 에서 $W_\text{나} = -0.30 + 0.60 = +0.30\ \mu\mathrm{J}$. 두 경우 모두 내가 양의 일을 한다. 유전체는 언제나 안쪽으로 끌리기 때문이다.
+
+</details>
+
+### 도전
+
+**15.** 진공 속 점전하 $q$ 가 반무한 선형 유전체($z < 0$, 비유전율 $\varepsilon_r$)의 평평한 표면에서 $d$ 만큼 떨어진 $z = d$ 에 있다. (1) 진공 쪽 전위를 '$q$ + $(0, 0, -d)$ 의 영상 전하 $q'$', 유전체 쪽 전위를 '$(0, 0, d)$ 의 전하 $q''$ 하나'의 전위로 놓고 경계 조건에서 $q' = -\dfrac{\varepsilon_r - 1}{\varepsilon_r + 1}q$, $q'' = \dfrac{2q}{\varepsilon_r + 1}$ 임을 보이시오. (2) 전하가 받는 힘을 구하시오. (3) 액체 헬륨($\varepsilon_r = 1.057$) 표면 위의 전자는 이 영상 힘에 붙잡혀 표면에 수직한 방향으로 수소 원자와 같은 꼴의 준위를 가진다. 퍼텐셜 $-\Lambda e^2/(4\pi\varepsilon_0z)$ 의 $\Lambda$ 를 구하고, 바닥 준위의 결합 에너지를 어림하시오(수소의 $13.61\ \mathrm{eV}$ 에서 $e^2$ 를 $\Lambda e^2$ 로 바꾼다).
+
+<!-- 그림 요청: 아래 절반은 유전체(z < 0, εr, 옅은 파랑), 위 절반은 진공. 위쪽 z = d 에 점전하 q(빨간 점), 표면과의 거리 d 를 치수선으로 표시. z 축과 표면(z = 0) 표시. 영상 전하나 장선은 그리지 않는다. -->
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) 유도 (2) $F = \dfrac{\varepsilon_r - 1}{\varepsilon_r + 1}\dfrac{q^2}{4\pi\varepsilon_0(2d)^2}$, 표면 쪽으로 (3) $\Lambda = 6.9\times10^{-3}$, 약 0.65 meV
+
+(1) $z = 0$ 에서 $q$ 와 영상까지의 거리는 같다($R$). 전위 연속: $q + q' = q''$. $D_z$ 연속: $\partial(1/R_1)/\partial z = d/R^3$, $\partial(1/R_2)/\partial z = -d/R^3$ 이므로 $\varepsilon_0(q - q') = \varepsilon_r\varepsilon_0q''$. 두 식을 더하면 $2q = (1 + \varepsilon_r)q''$, 그로부터 $q'$.
+(2) 진공 쪽 장은 $q$ 와 $q'$ 의 장이므로 $q$ 가 받는 힘은 $qq'/4\pi\varepsilon_0(2d)^2$. $qq' < 0$ 이므로 전하의 부호와 상관없이 끌린다. $\varepsilon_r \to \infty$ 에서 접지 도체 평면의 결과(전자기학 2)가 된다.
+(3) 퍼텐셜 에너지는 힘을 적분해 $U = -\dfrac{\varepsilon_r - 1}{4(\varepsilon_r + 1)}\dfrac{e^2}{4\pi\varepsilon_0z}$ (영상 전하와의 쿨롱 에너지의 절반). $\Lambda = 0.057/(4\times2.057) = 6.93\times10^{-3}$. 결합 에너지 $\approx 13.61\ \mathrm{eV}\times\Lambda^2 = 6.5\times10^{-4}\ \mathrm{eV} = 0.65\ \mathrm{meV}$. 특성 길이는 $a_0/\Lambda \approx 7.6\ \mathrm{nm}$ 로 원자보다 훨씬 크고, 결합 에너지는 약 7.6 K 의 $k_\mathrm{B}T$ 에 해당한다.
+
+**채점 포인트** ① 두 경계 조건을 바르게 세움 ② $q'$, $q''$ 풀이와 $\varepsilon_r \to 1$, $\infty$ 극한 점검 ③ 힘의 방향(언제나 인력) ④ $\Lambda$ 와 결합 에너지의 수치·크기 해석
+
+</details>
+
+**16. [실험 설계·오차 분석]** 활동 B 처럼 두께 $t = 1.00\ \mathrm{mm}$ 인 플라스틱 판($\varepsilon_r = 3.0$)을 금속판 사이에 끼워 유전 상수를 재는데, 판이 완전히 평평하지 않아 평균 $\delta = 0.020\ \mathrm{mm}$ 의 공기층이 남는다. (1) $C = \varepsilon_r\varepsilon_0A/t$ 로 계산한 '겉보기' 유전 상수와 그 오차를 구하시오. (2) 공기층의 영향을 없애는 측정·분석 방법을 제안하시오. (3) 판 가장자리의 삐져나온 장은 겉보기 유전 상수를 어느 쪽으로 치우치게 하는가?
+
+<!-- 그림 요청: 측정 장치 단면. 위아래 금속판(넓이 A), 사이에 두께 t 인 플라스틱 판, 플라스틱 판과 위 금속판 사이에 아주 얇은 공기층 δ 를 과장해서 그린다. 두 금속판에 LCR 미터를 연결. 치수 t, δ 표시. -->
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) 약 2.83, 약 −5.7 % (2) 여러 두께로 $1/C$–$t$ 직선 (3) 대체로 크게(빈 판 보정 방식에 따라 다름)
+
+(1) 직렬 두 층: $C = \dfrac{\varepsilon_0A}{t/\varepsilon_r + \delta}$. 겉보기 값 $\varepsilon_\text{겉} = \dfrac{t}{t/\varepsilon_r + \delta} = \dfrac{1.00}{0.333 + 0.020} = 2.83$. 공기층은 두께의 2 % 인데 오차는 약 6 % 이다. 공기층의 장이 플라스틱 속보다 $\varepsilon_r$ 배 세서 전압을 크게 나눠 갖기 때문이다.
+(2) **예시 답안** 판을 1~4 장 겹쳐 $1/C = \dfrac{1}{\varepsilon_0A}\left(\dfrac{t}{\varepsilon_r} + \delta\right)$ 를 $t$ 에 대해 그리면 기울기가 $1/\varepsilon_0A\varepsilon_r$ 로 $\delta$ 와 무관하다(겹친 판 사이의 공기층이 늘어나면 기울기에 섞이므로, 판 수가 바뀔 때 늘어나는 공기층은 그것대로 따로 어림한다). 또는 금속을 판 표면에 직접 증착하거나 전도성 페이스트로 붙여 공기층을 없앤다. 가장자리 효과는 보호 고리 전극으로 줄인다.
+(3) 삐져나온 장은 판 바깥의 공간까지 용량에 보태므로, 이상적인 $\varepsilon_0A/t$ 를 기준으로 쓰면 겉보기 값이 커진다. 같은 간격의 빈 축전기를 실제로 재어 비($C/C_0$)를 쓰면 상당 부분 상쇄된다.
+
+**채점 포인트** ① 직렬 모형으로 겉보기 값 계산 ② 오차가 공기층 비율보다 $\varepsilon_r$ 배 가까이 증폭되는 까닭 ③ $\delta$ 에 무관한 분석(기울기) 또는 공기층 제거 방법 ④ 가장자리 효과의 방향과 보정
+
+</details>
+
+**17.** 물(25 ℃)을 극성 분자의 '묽은 기체'처럼 보고 랑주뱅–디바이 식을 적용해 보자. $N = 3.34\times10^{28}\ \mathrm{m^{-3}}$, $\alpha/4\pi\varepsilon_0 = 1.45\ \text{Å}^3$, $p_0 = 6.2\times10^{-30}\ \mathrm{C\cdot m}$ 이다. (1) 배향 분극률 $p_0^2/(3k_\mathrm{B}T\cdot4\pi\varepsilon_0)$ 를 Å³ 단위로 구하시오. (2) 전자 분극만 고려한 클라우지우스–모소티 예측값을 구하시오. (3) 배향 분극까지 넣으면 어떤 일이 생기는가? 이 결과가 뜻하는 바와, 실제 물의 $\varepsilon_r \approx 78$ 을 설명하려면 무엇을 고쳐야 하는지 서술하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) 약 28 Å³ (2) 약 1.76 (3) $N\alpha_\text{유효}/3\varepsilon_0 \approx 4.1 > 1$ 이 되어 식이 성립하지 않는다.
+
+(1) $\dfrac{(6.2\times10^{-30})^2}{3\times1.381\times10^{-23}\times298\times1.113\times10^{-10}} = 2.8\times10^{-29}\ \mathrm{m^3} = 28\ \text{Å}^3$. 전자 분극률의 약 20 배이다.
+(2) $y = \tfrac{4\pi}{3}\times3.34\times10^{28}\times1.45\times10^{-30} = 0.203$, $\varepsilon_r = (1 + 2y)/(1 - y) = 1.76$. 이것은 물의 굴절률의 제곱($1.33^2 \approx 1.77$)과 비슷하다. 빛의 진동수에서는 배향 분극이 따라가지 못하기 때문이다(전자기학 8).
+(3) $y = \tfrac{4\pi}{3}N(1.45 + 28.0)\times10^{-30} = 4.1$. 클라우지우스–모소티 식의 왼쪽 $(\varepsilon_r - 1)/(\varepsilon_r + 2)$ 는 양수 $\varepsilon_r$ 에 대해 1 보다 작아야 하므로 해가 없다(편극 파국). **예시 답안** 로런츠 국소장은 '이웃 분자의 기여가 상쇄된다', '분자는 국소장 속에서 독립적으로 정렬한다'는 가정에 기댄다. 극성 액체에서는 ① 분자의 쌍극자가 주위를 편극시켜 되돌려 받는 반작용장이 정렬에 기여하지 않는데도 국소장에 포함되어 되먹임을 과장하고, ② 수소 결합으로 이웃 분자의 방향이 서로 묶여 있다. 반작용장을 빼는 온사거 이론과 방향 상관을 넣는 커크우드 이론이 이를 고친다(STEP 5).
+
+**채점 포인트** ① 배향 분극률 계산 ② 전자 분극만의 예측과 $n^2$ 비교 ③ $y > 1$ 이면 해가 없음을 지적 ④ 국소장 가정이 극성 액체에서 깨지는 까닭과 고친 이론
+
+</details>
+
+---
+
+## 📝 한눈에 정리
+
+### 핵심 요약
+
+- 원자·분자는 장 속에서 **유도 쌍극자** $\mathbf{p} = \alpha\mathbf{E}$ 를 가진다. 균일한 전자구름 모형에서 $\alpha = 4\pi\varepsilon_0a^3$, 즉 분극률은 대략 원자의 부피이다. 외부 장이 원자 안의 장($\sim5\times10^{11}\ \mathrm{V/m}$)보다 훨씬 약해 선형 응답이 잘 맞는다.
+- **극성 분자**는 토크 $\mathbf{p}\times\mathbf{E}$, 불균일한 장에서 힘 $(\mathbf{p}\cdot\nabla)\mathbf{E}$ 를 받는다. 열평형 정렬은 랑주뱅 함수 $L(x) = \coth x - 1/x$ 이고, 약한 장에서 배향 분극률은 $p_0^2/3k_\mathrm{B}T$ 이다.
+- **편극** $\mathbf{P}$ (단위 부피당 쌍극자)의 장은 **속박 전하** $\sigma_b = \mathbf{P}\cdot\hat{\mathbf{n}}$, $\rho_b = -\nabla\cdot\mathbf{P}$ 의 장과 같다. 균일하게 편극된 구 안의 장은 $-\mathbf{P}/3\varepsilon_0$, 바깥은 쌍극자 $\tfrac{4}{3}\pi R^3\mathbf{P}$ 의 장이다.
+- **전기 변위** $\mathbf{D} = \varepsilon_0\mathbf{E} + \mathbf{P}$ 는 $\nabla\cdot\mathbf{D} = \rho_f$ 를 만족하지만 $\nabla\times\mathbf{D} = \nabla\times\mathbf{P}$ 라서 자유 전하만으로 정해지지는 않는다. 대칭이 있을 때 가우스 법칙으로 쓴다.
+- **경계 조건**: $D_1^\perp - D_2^\perp = \sigma_f$, $\mathbf{E}^\parallel$ 연속. 장선은 $\tan\theta_1/\tan\theta_2 = \varepsilon_1/\varepsilon_2$ 로 꺾인다.
+- **선형 유전체**: $\mathbf{P} = \varepsilon_0\chi_e\mathbf{E}$, $\mathbf{D} = \varepsilon\mathbf{E}$, $\varepsilon_r = 1 + \chi_e$. 공간 전체를 채울 때만 장이 $1/\varepsilon_r$ 로 줄고, 균일한 유전체 속 $\rho_b = -\chi_e\rho_f/(1+\chi_e)$.
+- **유전체 구**: 균일한 장 속에서 안쪽 장 $3\mathbf{E}_0/(\varepsilon_r + 2)$, $\varepsilon_r \to \infty$ 이면 도체 구. 구 모양 빈 구멍 안은 $3\varepsilon_r\mathbf{E}_0/(2\varepsilon_r + 1)$.
+- **에너지** $W = \tfrac{1}{2}\int\mathbf{D}\cdot\mathbf{E}\,d\tau$ 는 자유 전하를 모으는 일과 편극의 '용수철' 에너지를 합친 것이다. 유전체는 장이 센 곳으로 끌리고, 힘은 $F = \tfrac{1}{2}V^2\,dC/dx$ (전하·전압 어느 조건에서도 같다).
+- **국소장** $\mathbf{E} + \mathbf{P}/3\varepsilon_0$ 에서 **클라우지우스–모소티** $(\varepsilon_r - 1)/(\varepsilon_r + 2) = N\alpha/3\varepsilon_0$, 극성 분자는 **랑주뱅–디바이** $\alpha \to \alpha + p_0^2/3k_\mathrm{B}T$. 디바이 도시의 절편·기울기로 $\alpha$ 와 $p_0$ 를 얻는다. 극성 액체에서는 이 근사가 무너진다.
+
+| 주요 식 | 쓰임 |
+|---|---|
+| $\mathbf{p} = \alpha\mathbf{E}$, $\alpha = 4\pi\varepsilon_0a^3$ | 유도 쌍극자, 전자구름 모형 |
+| $\langle\cos\theta\rangle = L(x) \approx x/3$, $x = p_0E/k_\mathrm{B}T$ | 극성 분자의 정렬 |
+| $\sigma_b = \mathbf{P}\cdot\hat{\mathbf{n}}$, $\rho_b = -\nabla\cdot\mathbf{P}$ | 속박 전하 |
+| $\mathbf{D} = \varepsilon_0\mathbf{E} + \mathbf{P}$, $\nabla\cdot\mathbf{D} = \rho_f$ | 물질 속의 가우스 법칙 |
+| $D_1^\perp - D_2^\perp = \sigma_f$, $\mathbf{E}_1^\parallel = \mathbf{E}_2^\parallel$ | 경계 조건 |
+| $\mathbf{D} = \varepsilon\mathbf{E}$, $\varepsilon_r = 1 + \chi_e$ | 선형 유전체 |
+| $\mathbf{E}_\text{안} = 3\mathbf{E}_0/(\varepsilon_r + 2)$ | 균일한 장 속의 유전체 구 |
+| $W = \tfrac{1}{2}\int\mathbf{D}\cdot\mathbf{E}\,d\tau$, $F = \tfrac{1}{2}V^2\,dC/dx$ | 에너지와 힘 |
+| $\dfrac{\varepsilon_r - 1}{\varepsilon_r + 2} = \dfrac{N}{3\varepsilon_0}\left(\alpha + \dfrac{p_0^2}{3k_\mathrm{B}T}\right)$ | 클라우지우스–모소티, 랑주뱅–디바이 |
+
+### 핵심 용어
+
+| 용어 | 뜻 |
+|---|---|
+| 분극률(polarizability) | 유도 쌍극자와 장의 비례 상수 $\alpha$. $\alpha/4\pi\varepsilon_0$ 은 부피의 차원 |
+| 극성 분자 | 장이 없어도 영구 쌍극자 모멘트를 가진 분자 |
+| 랑주뱅 함수 | 열평형에서 쌍극자의 평균 정렬 $\coth x - 1/x$ |
+| 편극(polarization) | 단위 부피당 쌍극자 모멘트 $\mathbf{P}$ (빛의 '편광'과 구별) |
+| 속박 전하(bound charge) | 편극 때문에 표면($\mathbf{P}\cdot\hat{\mathbf{n}}$)과 내부($-\nabla\cdot\mathbf{P}$)에 남는 실제 전하 |
+| 자유 전하(free charge) | 속박 전하가 아닌 모든 전하. 도체 전하, 실어 준 전하 |
+| 탈편극장 | 편극이 스스로 만들어 자신을 약하게 하는 장(구는 $-\mathbf{P}/3\varepsilon_0$) |
+| 일렉트릿(electret) | 외부 장 없이 편극이 얼어붙은 물질 |
+| 전기 변위(electric displacement) | $\mathbf{D} = \varepsilon_0\mathbf{E} + \mathbf{P}$, 발산이 자유 전하 밀도 |
+| 전기 감수율 | 선형 유전체에서 $\mathbf{P} = \varepsilon_0\chi_e\mathbf{E}$ 의 $\chi_e$ |
+| 유전율·유전 상수 | $\varepsilon = \varepsilon_0(1 + \chi_e)$, $\varepsilon_r = \varepsilon/\varepsilon_0$ (일반물리학의 $\kappa$) |
+| 국소장(local field) | 분자 자신을 뺀 나머지 전하가 분자 자리에 만드는 장 |
+| 클라우지우스–모소티 관계 | $(\varepsilon_r - 1)/(\varepsilon_r + 2) = N\alpha/3\varepsilon_0$ |
+| 랑주뱅–디바이 식 | 클라우지우스–모소티에 배향 분극률 $p_0^2/3k_\mathrm{B}T$ 를 더한 식 |
+| 강유전체 | 장이 없어도 자발 편극을 가지고 이력 현상을 보이는 물질 |
+
+### 다음 단원으로
+
+이 단원에서 전하는 모두 정지해 있었다. 전하가 움직이면, 즉 전류가 흐르면 전기장 말고 또 하나의 장, **자기장**이 생긴다. 다음 단원 「정자기학」에서는 로런츠 힘과 비오–사바르 법칙에서 출발해 $\nabla\cdot\mathbf{B} = 0$ 과 앙페르 법칙, 벡터 퍼텐셜, 자기 쌍극자까지를 이 단원과 나란한 구조로 세운다. 그리고 전자기학 5 「물질 속의 자기장」에서 이 단원의 이야기가 거의 그대로 되풀이된다. 편극 $\mathbf{P}$ 와 속박 전하 대신 자기화 $\mathbf{M}$ 과 속박 전류, $\mathbf{D}$ 대신 보조장 $\mathbf{H}$, 랑주뱅 함수는 상자성의 자기화로, 강유전체는 강자성체로 이어진다. 이 단원의 구조를 잘 익혀 두면 자성체는 '이미 본 이야기'로 읽힌다.
