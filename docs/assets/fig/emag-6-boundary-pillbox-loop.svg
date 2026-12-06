@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 370" role="img" aria-labelledby="t-emag-6-boundary-pillbox-loop d-emag-6-boundary-pillbox-loop">
+  <title id="t-emag-6-boundary-pillbox-loop">그림 전자기학 6-10 경계 조건을 이끄는 납작한 상자와 좁은 고리</title>
+  <desc id="d-emag-6-boundary-pillbox-loop">수평 경계면 위는 매질 2, 아래는 매질 1, 법선 n̂ 은 1 → 2(위쪽). 왼쪽: 경계를 걸치는 납작한 원통(윗면·아랫면 넓이 A, 높이 δ → 0), 윗면에 D₂, 아랫면에 D₁, 경계면 위 자유 표면 전하 σ_f(+). 오른쪽: 경계를 걸치는 좁은 직사각형 고리(가로 ℓ, 높이 δ → 0), 위 변의 E₂∥ 와 아래 변의 E₁∥, 경로는 위 변에서 오른쪽, 아래 변에서 왼쪽으로 돈다. 고리 면을 지나는 표면 전류 K_f 는 종이에서 나오는 방향(⊙). 높이가 0으로 가면 고리를 지나는 ∂B/∂t·넓이, ∂D/∂t·넓이도 0으로 간다.</desc>
+  <style>
+    .emag-6-bc-ax{fill:none;stroke:var(--fig-ink);stroke-width:1.3}
+    .emag-6-bc-tk{fill:none;stroke:var(--fig-ink);stroke-width:1}
+    .emag-6-bc-gr{fill:none;stroke:var(--fig-line);stroke-width:0.7;stroke-dasharray:2 4}
+    .emag-6-bc-t{font-size:13px;fill:var(--fig-ink)}
+    .emag-6-bc-tb{font-size:14px;fill:var(--fig-ink);font-weight:600}
+    .emag-6-bc-m{font-size:13px;fill:var(--fig-muted)}
+    .emag-6-bc-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .emag-6-bc-blue{fill:var(--fig-blue)} .emag-6-bc-red{fill:var(--fig-red)} .emag-6-bc-green{fill:var(--fig-green)}
+    .emag-6-bc-amber{fill:var(--fig-amber)} .emag-6-bc-violet{fill:var(--fig-violet)} .emag-6-bc-teal{fill:var(--fig-teal)}
+    .emag-6-bc-ink{fill:var(--fig-ink)} .emag-6-bc-mut{fill:var(--fig-muted)}
+  </style>
+  <rect x="10" y="40" width="700" height="140" style="fill:var(--fig-soft-blue);stroke:none;fill-opacity:0.6"/>
+  <rect x="10" y="180" width="700" height="130" style="fill:var(--fig-soft-amber);stroke:none;fill-opacity:0.6"/>
+  <line x1="10.0" y1="180.0" x2="710.0" y2="180.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2;stroke-linejoin:round;stroke-linecap:round"/>
+  <text x="22.0" y="64.0" class="emag-6-bc-tb">매질 2</text>
+  <text x="22.0" y="300.0" class="emag-6-bc-tb">매질 1</text>
+  <line x1="46.0" y1="150.0" x2="46.0" y2="99.2" style="stroke:var(--fig-ink);stroke-width:2.2;fill:none"/>
+  <path d="M46.0 92.0 L49.3 100.4 L42.7 100.4 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <text x="54.0" y="106.0" class="emag-6-bc-tb"><tspan style="font-style:italic">n̂</tspan></text>
+  <text x="54.0" y="126.0" class="emag-6-bc-m">(1 → 2)</text>
+  <path d="M150 152 L150 208 A80 18 0 0 0 310 208 L310 152" style="fill:var(--fig-panel);stroke:var(--fig-violet);stroke-width:2;fill-opacity:0.85"/>
+  <ellipse cx="230" cy="180" rx="80" ry="18" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-dasharray:3 3"/>
+  <text x="182" y="185" text-anchor="middle" style="font-size:15px;font-weight:700;fill:var(--fig-red)">+</text>
+  <text x="214" y="185" text-anchor="middle" style="font-size:15px;font-weight:700;fill:var(--fig-red)">+</text>
+  <text x="246" y="185" text-anchor="middle" style="font-size:15px;font-weight:700;fill:var(--fig-red)">+</text>
+  <text x="278" y="185" text-anchor="middle" style="font-size:15px;font-weight:700;fill:var(--fig-red)">+</text>
+  <ellipse cx="230" cy="152" rx="80" ry="18" style="fill:var(--fig-panel);stroke:var(--fig-violet);stroke-width:2"/>
+  <line x1="230.0" y1="152.0" x2="230.0" y2="86.8" style="stroke:var(--fig-blue);stroke-width:3;fill:none"/>
+  <path d="M230.0 78.0 L234.1 88.2 L225.9 88.2 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <text x="238.0" y="96.0" class="emag-6-bc-tb" style="fill:var(--fig-blue)"><tspan style="font-weight:700">D</tspan>₂</text>
+  <line x1="230.0" y1="290.0" x2="230.0" y2="236.8" style="stroke:var(--fig-blue);stroke-width:3;fill:none"/>
+  <path d="M230.0 228.0 L234.1 238.2 L225.9 238.2 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <text x="238.0" y="270.0" class="emag-6-bc-tb" style="fill:var(--fig-blue)"><tspan style="font-weight:700">D</tspan>₁</text>
+  <text x="200.0" y="157.0" text-anchor="middle" class="emag-6-bc-m">넓이 <tspan style="font-style:italic">A</tspan></text>
+  <text x="318.0" y="158.0" class="emag-6-bc-t emag-6-bc-halo" style="fill:var(--fig-red)">σ<tspan style="font-size:72%" baseline-shift="sub">f</tspan></text>
+  <line x1="136.0" y1="156.8" x2="136.0" y2="203.2" style="stroke:var(--fig-muted);stroke-width:1.1;fill:none"/>
+  <path d="M136.0 208.0 L133.8 202.4 L138.2 202.4 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <path d="M136.0 152.0 L138.2 157.6 L133.8 157.6 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <text x="130.0" y="200.0" text-anchor="end" class="emag-6-bc-m emag-6-bc-halo">δ → 0</text>
+  <path d="M470.0 158.0 L650.0 158.0 L650.0 202.0 L470.0 202.0 Z" style="fill:none;stroke:var(--fig-violet);stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round"/>
+  <path d="M600.0 158.0 L590.7 161.7 L590.7 154.3 Z" style="fill:var(--fig-violet);stroke:none"/>
+  <path d="M520.0 202.0 L529.3 198.3 L529.3 205.7 Z" style="fill:var(--fig-violet);stroke:none"/>
+  <line x1="510.0" y1="128.0" x2="582.0" y2="128.0" style="stroke:var(--fig-green);stroke-width:3;fill:none"/>
+  <path d="M590.0 128.0 L580.7 131.7 L580.7 124.3 Z" style="fill:var(--fig-green);stroke:none"/>
+  <text x="598.0" y="133.0" class="emag-6-bc-tb" style="fill:var(--fig-green)"><tspan style="font-weight:700">E</tspan>₂<tspan style="font-size:72%" baseline-shift="super">∥</tspan></text>
+  <line x1="510.0" y1="232.0" x2="582.0" y2="232.0" style="stroke:var(--fig-green);stroke-width:3;fill:none"/>
+  <path d="M590.0 232.0 L580.7 235.7 L580.7 228.3 Z" style="fill:var(--fig-green);stroke:none"/>
+  <text x="598.0" y="237.0" class="emag-6-bc-tb" style="fill:var(--fig-green)"><tspan style="font-weight:700">E</tspan>₁<tspan style="font-size:72%" baseline-shift="super">∥</tspan></text>
+  <circle cx="505.0" cy="180.0" r="7" style="fill:var(--fig-paper);stroke:var(--fig-red);stroke-width:1.5"/>
+  <circle cx="505.0" cy="180.0" r="1.9600000000000002" style="fill:var(--fig-red);stroke:none"/>
+  <circle cx="560.0" cy="180.0" r="7" style="fill:var(--fig-paper);stroke:var(--fig-red);stroke-width:1.5"/>
+  <circle cx="560.0" cy="180.0" r="1.9600000000000002" style="fill:var(--fig-red);stroke:none"/>
+  <circle cx="615.0" cy="180.0" r="7" style="fill:var(--fig-paper);stroke:var(--fig-red);stroke-width:1.5"/>
+  <circle cx="615.0" cy="180.0" r="1.9600000000000002" style="fill:var(--fig-red);stroke:none"/>
+  <text x="660.0" y="185.0" class="emag-6-bc-tb emag-6-bc-halo" style="fill:var(--fig-red)"><tspan style="font-weight:700">K</tspan><tspan style="font-size:72%" baseline-shift="sub">f</tspan></text>
+  <line x1="475.6" y1="100.0" x2="644.4" y2="100.0" style="stroke:var(--fig-muted);stroke-width:1.1;fill:none"/>
+  <path d="M650.0 100.0 L643.5 102.6 L643.5 97.4 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <path d="M470.0 100.0 L476.5 97.4 L476.5 102.6 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <text x="560.0" y="94.0" text-anchor="middle" class="emag-6-bc-tb emag-6-bc-halo">ℓ</text>
+  <line x1="456.0" y1="162.8" x2="456.0" y2="197.2" style="stroke:var(--fig-muted);stroke-width:1.1;fill:none"/>
+  <path d="M456.0 202.0 L453.8 196.4 L458.2 196.4 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <path d="M456.0 158.0 L458.2 163.6 L453.8 163.6 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <text x="450.0" y="224.0" text-anchor="end" class="emag-6-bc-m emag-6-bc-halo">δ → 0</text>
+  <text x="360.0" y="340.0" text-anchor="middle" class="emag-6-bc-t">δ → 0 이면 고리를 지나는 ∂<tspan style="font-weight:700">B</tspan>/∂<tspan style="font-style:italic">t</tspan>·넓이, ∂<tspan style="font-weight:700">D</tspan>/∂<tspan style="font-style:italic">t</tspan>·넓이 → 0</text>
+</svg>

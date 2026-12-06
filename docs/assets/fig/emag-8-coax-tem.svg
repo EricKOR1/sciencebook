@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 330" class="fig-small" role="img" aria-labelledby="t-emag-8-coax-tem d-emag-8-coax-tem">
+  <title id="t-emag-8-coax-tem">그림 전자기학 8-12 동축선의 단면과 TEM 장</title>
+  <desc id="d-emag-8-coax-tem">속 도체(반지름 a)와 겉 도체(안쪽 반지름 b) 사이 절연체 속에서 전기장은 바깥쪽을 향하는 방사 방향이고 크기가 1/s 에 비례한다. 속 도체의 전류가 종이에서 나오는 방향일 때 자기장선은 반시계 방향의 동심원이다. 포인팅 벡터 E × B 는 종이에서 나오는 +z 방향, 곧 진행 방향이다.</desc>
+  <style>
+    .e8cx-ax{stroke:var(--fig-ink);stroke-width:1.4;fill:none}
+    .e8cx-grid{stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:3 4;fill:none}
+    .e8cx-t{font-size:14px;fill:var(--fig-ink)}
+    .e8cx-s{font-size:13px;fill:var(--fig-muted)}
+    .e8cx-b{font-size:14px;fill:var(--fig-ink);font-weight:700}
+    .e8cx-tk{stroke:var(--fig-ink);stroke-width:1.2}
+    .e8cx-ink{stroke:var(--fig-ink);stroke-width:2.2;fill:none}
+    .e8cx-inkd{stroke:var(--fig-ink);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e8cx-inkth{stroke:var(--fig-ink);stroke-width:1.2;fill:none}
+    .e8cx-fink{fill:var(--fig-ink);stroke:none}
+    .e8cx-tink{font-size:14px;fill:var(--fig-ink)}
+    .e8cx-muted{stroke:var(--fig-muted);stroke-width:2.2;fill:none}
+    .e8cx-mutedd{stroke:var(--fig-muted);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e8cx-mutedth{stroke:var(--fig-muted);stroke-width:1.2;fill:none}
+    .e8cx-fmuted{fill:var(--fig-muted);stroke:none}
+    .e8cx-tmuted{font-size:14px;fill:var(--fig-muted)}
+    .e8cx-line{stroke:var(--fig-line);stroke-width:2.2;fill:none}
+    .e8cx-lined{stroke:var(--fig-line);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e8cx-lineth{stroke:var(--fig-line);stroke-width:1.2;fill:none}
+    .e8cx-fline{fill:var(--fig-line);stroke:none}
+    .e8cx-tline{font-size:14px;fill:var(--fig-line)}
+    .e8cx-blue{stroke:var(--fig-blue);stroke-width:2.2;fill:none}
+    .e8cx-blued{stroke:var(--fig-blue);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e8cx-blueth{stroke:var(--fig-blue);stroke-width:1.2;fill:none}
+    .e8cx-fblue{fill:var(--fig-blue);stroke:none}
+    .e8cx-tblue{font-size:14px;fill:var(--fig-blue)}
+    .e8cx-red{stroke:var(--fig-red);stroke-width:2.2;fill:none}
+    .e8cx-redd{stroke:var(--fig-red);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e8cx-redth{stroke:var(--fig-red);stroke-width:1.2;fill:none}
+    .e8cx-fred{fill:var(--fig-red);stroke:none}
+    .e8cx-tred{font-size:14px;fill:var(--fig-red)}
+    .e8cx-green{stroke:var(--fig-green);stroke-width:2.2;fill:none}
+    .e8cx-greend{stroke:var(--fig-green);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e8cx-greenth{stroke:var(--fig-green);stroke-width:1.2;fill:none}
+    .e8cx-fgreen{fill:var(--fig-green);stroke:none}
+    .e8cx-tgreen{font-size:14px;fill:var(--fig-green)}
+    .e8cx-amber{stroke:var(--fig-amber);stroke-width:2.2;fill:none}
+    .e8cx-amberd{stroke:var(--fig-amber);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e8cx-amberth{stroke:var(--fig-amber);stroke-width:1.2;fill:none}
+    .e8cx-famber{fill:var(--fig-amber);stroke:none}
+    .e8cx-tamber{font-size:14px;fill:var(--fig-amber)}
+    .e8cx-violet{stroke:var(--fig-violet);stroke-width:2.2;fill:none}
+    .e8cx-violetd{stroke:var(--fig-violet);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e8cx-violetth{stroke:var(--fig-violet);stroke-width:1.2;fill:none}
+    .e8cx-fviolet{fill:var(--fig-violet);stroke:none}
+    .e8cx-tviolet{font-size:14px;fill:var(--fig-violet)}
+    .e8cx-teal{stroke:var(--fig-teal);stroke-width:2.2;fill:none}
+    .e8cx-teald{stroke:var(--fig-teal);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e8cx-tealth{stroke:var(--fig-teal);stroke-width:1.2;fill:none}
+    .e8cx-fteal{fill:var(--fig-teal);stroke:none}
+    .e8cx-tteal{font-size:14px;fill:var(--fig-teal)}
+    .e8cx-accent{stroke:var(--fig-accent);stroke-width:2.2;fill:none}
+    .e8cx-accentd{stroke:var(--fig-accent);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e8cx-accentth{stroke:var(--fig-accent);stroke-width:1.2;fill:none}
+    .e8cx-faccent{fill:var(--fig-accent);stroke:none}
+    .e8cx-taccent{font-size:14px;fill:var(--fig-accent)}
+    .e8cx-softblue{fill:var(--fig-soft-blue);stroke:none}
+    .e8cx-softred{fill:var(--fig-soft-red);stroke:none}
+    .e8cx-softgreen{fill:var(--fig-soft-green);stroke:none}
+    .e8cx-softamber{fill:var(--fig-soft-amber);stroke:none}
+    .e8cx-softviolet{fill:var(--fig-soft-violet);stroke:none}
+    .e8cx-softteal{fill:var(--fig-soft-teal);stroke:none}
+    .e8cx-panel{fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1}
+    .e8cx-paper{fill:var(--fig-paper);stroke:none}
+    .e8cx-dash{stroke:var(--fig-muted);stroke-width:1.3;stroke-dasharray:5 4;fill:none}
+    .e8cx-pt{fill:var(--fig-ink);stroke:var(--fig-paper);stroke-width:1.5}
+    .e8cx-outer{fill:var(--fig-line);stroke:var(--fig-ink);stroke-width:1.2}
+    .e8cx-diel{fill:var(--fig-soft-amber);stroke:var(--fig-ink);stroke-width:1.2}
+    .e8cx-inner{fill:var(--fig-muted);stroke:var(--fig-ink);stroke-width:1.2}
+    .e8cx-dotc{fill:none;stroke:var(--fig-paper);stroke-width:1.6}
+    .e8cx-dotf{fill:var(--fig-paper);stroke:none}
+    .e8cx-inkd2{stroke:var(--fig-ink);stroke-width:1.2;stroke-dasharray:4 3;fill:none}
+  </style>
+  <circle cx="165" cy="165" r="132" class="e8cx-outer"/>
+  <circle cx="165" cy="165" r="118" class="e8cx-diel"/>
+  <circle cx="165" cy="165" r="50" class="e8cx-blueth"/>
+  <path d="M183.7 118.6 L192.7 118.5 L190.1 125 Z" class="e8cx-fblue"/>
+  <path d="M146.3 211.4 L137.3 211.5 L139.9 205 Z" class="e8cx-fblue"/>
+  <circle cx="165" cy="165" r="76" class="e8cx-blueth"/>
+  <path d="M193.5 94.5 L202.5 94.4 L199.8 100.9 Z" class="e8cx-fblue"/>
+  <path d="M136.5 235.5 L127.5 235.6 L130.2 229.1 Z" class="e8cx-fblue"/>
+  <circle cx="165" cy="165" r="102" class="e8cx-blueth"/>
+  <path d="M203.2 70.4 L212.2 70.3 L209.6 76.8 Z" class="e8cx-fblue"/>
+  <path d="M126.8 259.6 L117.8 259.7 L120.4 253.2 Z" class="e8cx-fblue"/>
+  <line x1="199" y1="165" x2="223.4" y2="165" class="e8cx-red"/>
+  <path d="M229 165 L222.6 167.7 L222.6 162.3 Z" class="e8cx-fred"/>
+  <line x1="235" y1="165" x2="244" y2="165" class="e8cx-red"/>
+  <path d="M249.6 165 L243.1 167.7 L243.1 162.3 Z" class="e8cx-fred"/>
+  <line x1="189" y1="141" x2="206.3" y2="123.7" class="e8cx-red"/>
+  <path d="M210.3 119.7 L207.6 126.2 L203.8 122.4 Z" class="e8cx-fred"/>
+  <line x1="214.5" y1="115.5" x2="220.8" y2="109.2" class="e8cx-red"/>
+  <path d="M224.8 105.2 L222.2 111.7 L218.3 107.8 Z" class="e8cx-fred"/>
+  <line x1="165" y1="131" x2="165" y2="106.6" class="e8cx-red"/>
+  <path d="M165 101 L167.7 107.4 L162.3 107.4 Z" class="e8cx-fred"/>
+  <line x1="165" y1="95" x2="165" y2="86" class="e8cx-red"/>
+  <path d="M165 80.4 L167.7 86.9 L162.3 86.9 Z" class="e8cx-fred"/>
+  <line x1="141" y1="141" x2="123.7" y2="123.7" class="e8cx-red"/>
+  <path d="M119.7 119.7 L126.2 122.4 L122.4 126.2 Z" class="e8cx-fred"/>
+  <line x1="115.5" y1="115.5" x2="109.2" y2="109.2" class="e8cx-red"/>
+  <path d="M105.2 105.2 L111.7 107.8 L107.8 111.7 Z" class="e8cx-fred"/>
+  <line x1="131" y1="165" x2="106.6" y2="165" class="e8cx-red"/>
+  <path d="M101 165 L107.4 162.3 L107.4 167.7 Z" class="e8cx-fred"/>
+  <line x1="95" y1="165" x2="86" y2="165" class="e8cx-red"/>
+  <path d="M80.4 165 L86.9 162.3 L86.9 167.7 Z" class="e8cx-fred"/>
+  <line x1="141" y1="189" x2="123.7" y2="206.3" class="e8cx-red"/>
+  <path d="M119.7 210.3 L122.4 203.8 L126.2 207.6 Z" class="e8cx-fred"/>
+  <line x1="115.5" y1="214.5" x2="109.2" y2="220.8" class="e8cx-red"/>
+  <path d="M105.2 224.8 L107.8 218.3 L111.7 222.2 Z" class="e8cx-fred"/>
+  <line x1="165" y1="199" x2="165" y2="223.4" class="e8cx-red"/>
+  <path d="M165 229 L162.3 222.6 L167.7 222.6 Z" class="e8cx-fred"/>
+  <line x1="165" y1="235" x2="165" y2="244" class="e8cx-red"/>
+  <path d="M165 249.6 L162.3 243.1 L167.7 243.1 Z" class="e8cx-fred"/>
+  <line x1="189" y1="189" x2="206.3" y2="206.3" class="e8cx-red"/>
+  <path d="M210.3 210.3 L203.8 207.6 L207.6 203.8 Z" class="e8cx-fred"/>
+  <line x1="214.5" y1="214.5" x2="220.8" y2="220.8" class="e8cx-red"/>
+  <path d="M224.8 224.8 L218.3 222.2 L222.2 218.3 Z" class="e8cx-fred"/>
+  <circle cx="165" cy="165" r="26" class="e8cx-inner"/>
+  <circle cx="165" cy="165" r="9" class="e8cx-dotc"/>
+  <circle cx="165" cy="165" r="2.5" class="e8cx-dotf"/>
+  <line x1="165" y1="165" x2="189" y2="174.9" class="e8cx-inkth"/>
+  <text x="181" y="187" class="e8cx-t"><tspan font-style="italic">a</tspan></text>
+  <line x1="165" y1="165" x2="119.8" y2="274" class="e8cx-inkd2"/>
+  <text x="125" y="232.6" class="e8cx-t"><tspan font-style="italic">b</tspan></text>
+  <text x="235" y="243" class="e8cx-t"><tspan font-style="italic">ε</tspan><tspan font-size="11" dy="4">r</tspan><tspan dy="-4">&#8203;</tspan></text>
+  <text x="310" y="40" class="e8cx-t">속 도체: 전류 ⊙</text>
+  <text x="310" y="58" class="e8cx-s">(종이에서 나옴)</text>
+  <line x1="310" y1="92" x2="334.4" y2="92" class="e8cx-red"/>
+  <path d="M340 92 L333.6 94.7 L333.6 89.3 Z" class="e8cx-fred"/>
+  <text x="346" y="97" class="e8cx-tred"><tspan font-weight="700">E</tspan> ∝ 1/<tspan font-style="italic">s</tspan></text>
+  <line x1="310" y1="120" x2="340" y2="120" class="e8cx-blue"/>
+  <text x="346" y="125" class="e8cx-tblue"><tspan font-weight="700">B</tspan> 반시계</text>
+  <circle cx="319" cy="168" r="9" class="e8cx-inkth"/>
+  <circle cx="319" cy="168" r="2.5" class="e8cx-fink"/>
+  <text x="336" y="173" class="e8cx-t">진행 방향 <tspan font-style="italic">z</tspan></text>
+  <text x="310" y="206" class="e8cx-t"><tspan font-weight="700">S</tspan> = <tspan font-weight="700">E</tspan> × <tspan font-weight="700">B</tspan> /μ</text>
+  <text x="310" y="226" class="e8cx-t">= +<tspan font-style="italic">z</tspan> 방향(⊙)</text>
+  <text x="310" y="258" class="e8cx-s">겉 도체 안쪽 반지름 <tspan font-style="italic">b</tspan></text>
+  <text x="310" y="278" class="e8cx-s">사이: 절연체</text>
+</svg>

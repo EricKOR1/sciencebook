@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t-emag-8-conductor-skin-wave d-emag-8-conductor-skin-wave">
+  <title id="t-emag-8-conductor-skin-wave">그림 전자기학 8-7 좋은 도체 속으로 들어가는 파동</title>
+  <desc id="d-emag-8-conductor-skin-wave">ωt = 0 의 순간 모습. E ∝ e^(−z/δ)cos(z/δ − ωt)(빨강), B ∝ e^(−z/δ)cos(z/δ − ωt + π/4)(파랑, 표면 진폭으로 정규화). 진폭은 z = δ 에서 1/e 로 줄고, 한 파장은 2πδ 이다. B 의 골이 E 의 골보다 (π/4)δ 만큼 표면 쪽에 있어 B 가 위상 45° 늦다.</desc>
+  <style>
+    .e8cd-ax{stroke:var(--fig-ink);stroke-width:1.4;fill:none}
+    .e8cd-grid{stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:3 4;fill:none}
+    .e8cd-t{font-size:14px;fill:var(--fig-ink)}
+    .e8cd-s{font-size:13px;fill:var(--fig-muted)}
+    .e8cd-b{font-size:14px;fill:var(--fig-ink);font-weight:700}
+    .e8cd-tk{stroke:var(--fig-ink);stroke-width:1.2}
+    .e8cd-ink{stroke:var(--fig-ink);stroke-width:2.2;fill:none}
+    .e8cd-inkd{stroke:var(--fig-ink);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e8cd-inkth{stroke:var(--fig-ink);stroke-width:1.2;fill:none}
+    .e8cd-fink{fill:var(--fig-ink);stroke:none}
+    .e8cd-tink{font-size:14px;fill:var(--fig-ink)}
+    .e8cd-muted{stroke:var(--fig-muted);stroke-width:2.2;fill:none}
+    .e8cd-mutedd{stroke:var(--fig-muted);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e8cd-mutedth{stroke:var(--fig-muted);stroke-width:1.2;fill:none}
+    .e8cd-fmuted{fill:var(--fig-muted);stroke:none}
+    .e8cd-tmuted{font-size:14px;fill:var(--fig-muted)}
+    .e8cd-line{stroke:var(--fig-line);stroke-width:2.2;fill:none}
+    .e8cd-lined{stroke:var(--fig-line);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e8cd-lineth{stroke:var(--fig-line);stroke-width:1.2;fill:none}
+    .e8cd-fline{fill:var(--fig-line);stroke:none}
+    .e8cd-tline{font-size:14px;fill:var(--fig-line)}
+    .e8cd-blue{stroke:var(--fig-blue);stroke-width:2.2;fill:none}
+    .e8cd-blued{stroke:var(--fig-blue);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e8cd-blueth{stroke:var(--fig-blue);stroke-width:1.2;fill:none}
+    .e8cd-fblue{fill:var(--fig-blue);stroke:none}
+    .e8cd-tblue{font-size:14px;fill:var(--fig-blue)}
+    .e8cd-red{stroke:var(--fig-red);stroke-width:2.2;fill:none}
+    .e8cd-redd{stroke:var(--fig-red);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e8cd-redth{stroke:var(--fig-red);stroke-width:1.2;fill:none}
+    .e8cd-fred{fill:var(--fig-red);stroke:none}
+    .e8cd-tred{font-size:14px;fill:var(--fig-red)}
+    .e8cd-green{stroke:var(--fig-green);stroke-width:2.2;fill:none}
+    .e8cd-greend{stroke:var(--fig-green);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e8cd-greenth{stroke:var(--fig-green);stroke-width:1.2;fill:none}
+    .e8cd-fgreen{fill:var(--fig-green);stroke:none}
+    .e8cd-tgreen{font-size:14px;fill:var(--fig-green)}
+    .e8cd-amber{stroke:var(--fig-amber);stroke-width:2.2;fill:none}
+    .e8cd-amberd{stroke:var(--fig-amber);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e8cd-amberth{stroke:var(--fig-amber);stroke-width:1.2;fill:none}
+    .e8cd-famber{fill:var(--fig-amber);stroke:none}
+    .e8cd-tamber{font-size:14px;fill:var(--fig-amber)}
+    .e8cd-violet{stroke:var(--fig-violet);stroke-width:2.2;fill:none}
+    .e8cd-violetd{stroke:var(--fig-violet);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e8cd-violetth{stroke:var(--fig-violet);stroke-width:1.2;fill:none}
+    .e8cd-fviolet{fill:var(--fig-violet);stroke:none}
+    .e8cd-tviolet{font-size:14px;fill:var(--fig-violet)}
+    .e8cd-teal{stroke:var(--fig-teal);stroke-width:2.2;fill:none}
+    .e8cd-teald{stroke:var(--fig-teal);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e8cd-tealth{stroke:var(--fig-teal);stroke-width:1.2;fill:none}
+    .e8cd-fteal{fill:var(--fig-teal);stroke:none}
+    .e8cd-tteal{font-size:14px;fill:var(--fig-teal)}
+    .e8cd-accent{stroke:var(--fig-accent);stroke-width:2.2;fill:none}
+    .e8cd-accentd{stroke:var(--fig-accent);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e8cd-accentth{stroke:var(--fig-accent);stroke-width:1.2;fill:none}
+    .e8cd-faccent{fill:var(--fig-accent);stroke:none}
+    .e8cd-taccent{font-size:14px;fill:var(--fig-accent)}
+    .e8cd-softblue{fill:var(--fig-soft-blue);stroke:none}
+    .e8cd-softred{fill:var(--fig-soft-red);stroke:none}
+    .e8cd-softgreen{fill:var(--fig-soft-green);stroke:none}
+    .e8cd-softamber{fill:var(--fig-soft-amber);stroke:none}
+    .e8cd-softviolet{fill:var(--fig-soft-violet);stroke:none}
+    .e8cd-softteal{fill:var(--fig-soft-teal);stroke:none}
+    .e8cd-panel{fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1}
+    .e8cd-paper{fill:var(--fig-paper);stroke:none}
+    .e8cd-dash{stroke:var(--fig-muted);stroke-width:1.3;stroke-dasharray:5 4;fill:none}
+    .e8cd-pt{fill:var(--fig-ink);stroke:var(--fig-paper);stroke-width:1.5}
+    .e8cd-inkdot{stroke:var(--fig-ink);stroke-width:1;stroke-dasharray:2 3;fill:none}
+  </style>
+  <rect x="90" y="40" width="94.4" height="280" class="e8cd-paper"/>
+  <rect x="184.4" y="40" width="495.6" height="280" class="e8cd-softamber"/>
+  <text x="137.2" y="60" text-anchor="middle" class="e8cd-t">진공</text>
+  <text x="668.2" y="60" text-anchor="end" class="e8cd-t">도체</text>
+  <line x1="90" y1="180" x2="680" y2="180" class="e8cd-inkth"/>
+  <line x1="184.4" y1="40" x2="184.4" y2="320" class="e8cd-ink"/>
+  <line x1="184.4" y1="320" x2="184.4" y2="325" class="e8cd-tk"/>
+  <text x="184.4" y="340" text-anchor="middle" class="e8cd-s">0</text>
+  <line x1="302.4" y1="320" x2="302.4" y2="325" class="e8cd-tk"/>
+  <text x="302.4" y="340" text-anchor="middle" class="e8cd-s">1</text>
+  <line x1="420.4" y1="320" x2="420.4" y2="325" class="e8cd-tk"/>
+  <text x="420.4" y="340" text-anchor="middle" class="e8cd-s">2</text>
+  <line x1="538.4" y1="320" x2="538.4" y2="325" class="e8cd-tk"/>
+  <text x="538.4" y="340" text-anchor="middle" class="e8cd-s">3</text>
+  <line x1="656.4" y1="320" x2="656.4" y2="325" class="e8cd-tk"/>
+  <text x="656.4" y="340" text-anchor="middle" class="e8cd-s">4</text>
+  <line x1="90" y1="320" x2="680" y2="320" class="e8cd-ax"/>
+  <line x1="90" y1="40" x2="90" y2="320" class="e8cd-ax"/>
+  <line x1="85" y1="309.6" x2="90" y2="309.6" class="e8cd-tk"/>
+  <text x="82" y="314.1" text-anchor="end" class="e8cd-s">−1</text>
+  <line x1="85" y1="244.8" x2="90" y2="244.8" class="e8cd-tk"/>
+  <text x="82" y="249.3" text-anchor="end" class="e8cd-s">−0.5</text>
+  <line x1="85" y1="180" x2="90" y2="180" class="e8cd-tk"/>
+  <text x="82" y="184.5" text-anchor="end" class="e8cd-s">0</text>
+  <line x1="85" y1="115.2" x2="90" y2="115.2" class="e8cd-tk"/>
+  <text x="82" y="119.7" text-anchor="end" class="e8cd-s">0.5</text>
+  <line x1="85" y1="50.4" x2="90" y2="50.4" class="e8cd-tk"/>
+  <text x="82" y="54.9" text-anchor="end" class="e8cd-s">1</text>
+  <text x="385" y="360" text-anchor="middle" class="e8cd-t"><tspan font-style="italic">z</tspan>/δ (표면에서 잰 깊이)</text>
+  <text x="40" y="180" text-anchor="middle" transform="rotate(-90 40 180)" class="e8cd-t">장 (표면의 진폭 = 1)</text>
+  <path d="M184.4 50.4 L193.1 59.6 L201.8 68.1 L211.1 76.6 L220.4 84.4 L229.7 91.7 L239.6 98.8 L249.5 105.4 L260.1 111.7 L270.6 117.6 L281.8 123.2 L292.9 128.3 L304.7 133.2 L317.1 137.9 L329.5 142.1 L355.6 149.6 L383.5 156 L413.3 161.4 L446.2 165.9 L482.8 169.7 L522.5 172.6 L567.7 175 L619.2 176.7 L680 178.1" class="e8cd-dash"/>
+  <path d="M184.4 309.6 L193.1 300.4 L201.8 291.9 L211.1 283.4 L220.4 275.6 L229.7 268.3 L239.6 261.2 L249.5 254.6 L260.1 248.3 L270.6 242.4 L281.8 236.8 L292.9 231.7 L304.7 226.8 L317.1 222.1 L329.5 217.9 L355.6 210.4 L383.5 204 L413.3 198.6 L446.2 194.1 L482.8 190.3 L522.5 187.4 L567.7 185 L619.2 183.3 L680 181.9" class="e8cd-dash"/>
+  <path d="M184.4 88.3 L191.8 99.5 L199.9 110.9 L208 121.3 L216 131 L224.1 139.8 L232.2 147.9 L240.2 155.2 L248.9 162.3 L257.6 168.5 L266.3 174.1 L275 178.9 L284.3 183.4 L293.6 187.2 L302.9 190.3 L312.8 193 L323.3 195.3 L338.2 197.4 L353.7 198.7 L370.5 199.1 L389.1 198.6 L420.7 196.4 L508.2 187.7 L557.8 183.8 L585.7 182.2 L614.9 180.9 L680 179.5" class="e8cd-blue"/>
+  <path d="M184.4 50.4 L212.3 80.5 L234 102.3 L244.6 112.1 L254.5 120.7 L265 129.2 L275 136.7 L284.9 143.6 L295.4 150.2 L306 156.2 L316.5 161.6 L327.1 166.3 L338.2 170.7 L349.4 174.5 L361.2 177.9 L381.6 182.5 L404 185.8 L428.2 187.8 L455.5 188.7 L476.5 188.6 L501.4 187.9 L614.3 183 L680 181" class="e8cd-red"/>
+  <text x="213.9" y="59.4" class="e8cd-tred"><tspan font-weight="700">E</tspan></text>
+  <text x="249.3" y="164.4" class="e8cd-tblue"><tspan font-weight="700">B</tspan></text>
+  <text x="257.6" y="99.6" class="e8cd-s">±<tspan font-style="italic">e</tspan><tspan font-size="11" dy="-6">−<tspan font-style="italic">z</tspan>/δ</tspan></text>
+  <circle cx="302.4" cy="132.3" r="4" class="e8cd-fink"/>
+  <line x1="302.4" y1="132.3" x2="302.4" y2="180" class="e8cd-inkdot"/>
+  <text x="310.4" y="126.3" class="e8cd-t">1/<tspan font-style="italic">e</tspan> (<tspan font-style="italic">z</tspan> = δ)</text>
+  <line x1="555.1" y1="185.6" x2="555.1" y2="221.5" class="e8cd-redth"/>
+  <line x1="462.4" y1="192.3" x2="462.4" y2="221.5" class="e8cd-blueth"/>
+  <line x1="467.2" y1="217.6" x2="550.3" y2="217.6" class="e8cd-inkth"/>
+  <path d="M462.4 217.6 L468 215.3 L468 219.9 Z" class="e8cd-fink"/>
+  <path d="M555.1 217.6 L549.6 219.9 L549.6 215.3 Z" class="e8cd-fink"/>
+  <text x="508.8" y="235.6" text-anchor="middle" class="e8cd-t">(π/4)δ</text>
+  <text x="563.1" y="235.7" class="e8cd-s"><tspan font-weight="700">B</tspan> 의 골이 <tspan font-weight="700">E</tspan> 의 골보다 표면 쪽</text>
+  <text x="563.1" y="252.7" class="e8cd-s">→ <tspan font-weight="700">B</tspan> 가 위상 45° 늦다</text>
+  <line x1="555.1" y1="172.2" x2="555.1" y2="82.9" class="e8cd-inkdot"/>
+  <line x1="190" y1="78.9" x2="549.5" y2="78.9" class="e8cd-inkth"/>
+  <path d="M184.4 78.9 L190.8 76.2 L190.8 81.6 Z" class="e8cd-fink"/>
+  <path d="M555.1 78.9 L548.7 81.6 L548.7 76.2 Z" class="e8cd-fink"/>
+  <text x="409.8" y="70.9" text-anchor="middle" class="e8cd-t">반 파장 = πδ  (한 파장 2πδ)</text>
+  <text x="92.4" y="360" class="e8cd-s">ω<tspan font-style="italic">t</tspan> = 0</text>
+</svg>

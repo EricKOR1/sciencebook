@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" class="fig-small" role="img" aria-labelledby="t-emag-4-finite-wire-geometry d-emag-4-finite-wire-geometry">
+  <title id="t-emag-4-finite-wire-geometry">그림 전자기학 4-3 유한한 직선 도선의 비오–사바르 적분</title>
+  <desc id="d-emag-4-finite-wire-geometry">z축 위 z₁ 에서 z₂ 까지의 도선 조각에 전류 I 가 위로 흐르고, 점 P 는 도선에서 수직 거리 s 인 곳에 있다(O 는 P 에서 도선에 내린 수선의 발). 원천 요소 dz′ 에서 P 로 향하는 분리 벡터 r − r′ 이 수선과 이루는 각이 θ(위쪽이 양), 두 끝을 보는 각이 θ₁(음수)와 θ₂(양수)이다. P 에서 dB 는 화면 안쪽(⊗, +y)을 향한다.</desc>
+  <style>
+    .emag-4-finite-wire-geometry-ax{fill:none;stroke:var(--fig-ink);stroke-width:1.3}
+    .emag-4-finite-wire-geometry-tk{fill:none;stroke:var(--fig-ink);stroke-width:1}
+    .emag-4-finite-wire-geometry-gr{fill:none;stroke:var(--fig-line);stroke-width:0.7;stroke-dasharray:2 4}
+    .emag-4-finite-wire-geometry-t{font-size:14px;fill:var(--fig-ink)}
+    .emag-4-finite-wire-geometry-tb{font-size:15px;fill:var(--fig-ink);font-weight:600}
+    .emag-4-finite-wire-geometry-m{font-size:13px;fill:var(--fig-muted)}
+    .emag-4-finite-wire-geometry-s{font-size:13px;fill:var(--fig-ink)}
+    .emag-4-finite-wire-geometry-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .emag-4-finite-wire-geometry-blue{fill:var(--fig-blue)} .emag-4-finite-wire-geometry-red{fill:var(--fig-red)} .emag-4-finite-wire-geometry-green{fill:var(--fig-green)}
+    .emag-4-finite-wire-geometry-amber{fill:var(--fig-amber)} .emag-4-finite-wire-geometry-violet{fill:var(--fig-violet)} .emag-4-finite-wire-geometry-teal{fill:var(--fig-teal)}
+    .emag-4-finite-wire-geometry-ink{fill:var(--fig-ink)} .emag-4-finite-wire-geometry-mut{fill:var(--fig-muted)}
+  </style>
+  <line x1="110.0" y1="50.0" x2="110.0" y2="300.0" style="stroke:var(--fig-amber);stroke-width:5;stroke-linecap:round;fill:none"/>
+  <line x1="88.0" y1="250.0" x2="88.0" y2="178.0" style="stroke:var(--fig-amber);stroke-width:2.2;fill:none"/>
+  <path d="M88.0 170.0 L91.7 179.3 L84.3 179.3 Z" style="fill:var(--fig-amber);stroke:none"/>
+  <text x="80.0" y="214.0" text-anchor="end" class="emag-4-finite-wire-geometry-t" style="fill:var(--fig-amber)"><tspan style="font-style:italic">I</tspan></text>
+  <line x1="102.0" y1="50.0" x2="118.0" y2="50.0" style="stroke:var(--fig-ink);stroke-width:1.4"/>
+  <text x="122.0" y="55.0" class="emag-4-finite-wire-geometry-s"><tspan style="font-style:italic">z</tspan><tspan style="font-size:72%" baseline-shift="sub">2</tspan></text>
+  <line x1="102.0" y1="300.0" x2="118.0" y2="300.0" style="stroke:var(--fig-ink);stroke-width:1.4"/>
+  <text x="122.0" y="305.0" class="emag-4-finite-wire-geometry-s"><tspan style="font-style:italic">z</tspan><tspan style="font-size:72%" baseline-shift="sub">1</tspan></text>
+  <line x1="110.0" y1="110.0" x2="110.0" y2="130.0" style="stroke:var(--fig-red);stroke-width:7;stroke-linecap:butt;fill:none"/>
+  <text x="100.0" y="125.0" text-anchor="end" class="emag-4-finite-wire-geometry-s" style="fill:var(--fig-red)"><tspan style="font-style:italic">dz</tspan>′</text>
+  <line x1="110.0" y1="220.0" x2="330.0" y2="220.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1;stroke-dasharray:5 4"/>
+  <path d="M120 220 L120 210 L110 210" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="100.0" y="225.0" text-anchor="end" class="emag-4-finite-wire-geometry-t">O</text>
+  <text x="220.0" y="242.0" text-anchor="middle" class="emag-4-finite-wire-geometry-t"><tspan style="font-style:italic">s</tspan></text>
+  <line x1="330.0" y1="220.0" x2="110.0" y2="50.0" style="fill:none;stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:2 4"/>
+  <line x1="330.0" y1="220.0" x2="110.0" y2="300.0" style="fill:none;stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:2 4"/>
+  <line x1="114.0" y1="120.0" x2="316.7" y2="213.6" style="stroke:var(--fig-red);stroke-width:2;fill:none"/>
+  <path d="M324.0 217.0 L314.0 216.5 L317.1 209.7 Z" style="fill:var(--fig-red);stroke:none"/>
+  <text x="224.0" y="160.0" text-anchor="middle" class="emag-4-finite-wire-geometry-t emag-4-finite-wire-geometry-halo" style="fill:var(--fig-red)"><tspan style="font-weight:700">r</tspan> − <tspan style="font-weight:700">r</tspan>′</text>
+  <path d="M284.0 220.0 L284.0 219.5 L284.0 219.0 L284.0 218.5 L284.0 218.0 L284.1 217.5 L284.1 217.1 L284.1 216.6 L284.2 216.1 L284.2 215.6 L284.3 215.1 L284.3 214.6 L284.4 214.1 L284.4 213.6 L284.5 213.2 L284.6 212.7 L284.7 212.2 L284.8 211.7 L284.8 211.2 L284.9 210.7 L285.0 210.3 L285.1 209.8 L285.3 209.3 L285.4 208.8 L285.5 208.4 L285.6 207.9 L285.8 207.4 L285.9 206.9 L286.0 206.5 L286.2 206.0 L286.3 205.5 L286.5 205.1 L286.7 204.6 L286.8 204.1 L287.0 203.7 L287.2 203.2 L287.3 202.8 L287.5 202.3 L287.7 201.9 L287.9 201.4 L288.1 201.0" style="fill:none;stroke:var(--fig-red);stroke-width:1.6"/>
+  <text x="272.0" y="208.0" text-anchor="middle" class="emag-4-finite-wire-geometry-t" style="fill:var(--fig-red)"><tspan style="font-style:italic">θ</tspan></text>
+  <path d="M244.0 220.0 L244.0 218.6 L244.0 217.2 L244.1 215.8 L244.2 214.3 L244.3 212.9 L244.4 211.5 L244.6 210.1 L244.7 208.7 L244.9 207.3 L245.2 205.9 L245.4 204.5 L245.7 203.1 L246.0 201.8 L246.3 200.4 L246.6 199.0 L247.0 197.6 L247.3 196.3 L247.7 194.9 L248.2 193.6 L248.6 192.2 L249.1 190.9 L249.6 189.6 L250.1 188.2 L250.6 186.9 L251.2 185.6 L251.7 184.3 L252.3 183.1 L253.0 181.8 L253.6 180.5 L254.3 179.3 L254.9 178.0 L255.6 176.8 L256.4 175.6 L257.1 174.4 L257.9 173.2 L258.6 172.0 L259.4 170.8 L260.3 169.7 L261.1 168.5 L261.9 167.4" style="fill:none;stroke:var(--fig-blue);stroke-width:1.4"/>
+  <text x="233.3" y="188.3" text-anchor="middle" class="emag-4-finite-wire-geometry-s emag-4-finite-wire-geometry-halo" style="fill:var(--fig-blue)"><tspan style="font-style:italic">θ</tspan><tspan style="font-size:72%" baseline-shift="sub">2</tspan></text>
+  <path d="M260.0 220.0 L260.0 220.6 L260.0 221.2 L260.0 221.8 L260.0 222.4 L260.1 223.1 L260.1 223.7 L260.1 224.3 L260.2 224.9 L260.2 225.5 L260.3 226.1 L260.3 226.7 L260.4 227.3 L260.4 227.9 L260.5 228.5 L260.6 229.1 L260.7 229.7 L260.8 230.3 L260.9 230.9 L261.0 231.5 L261.1 232.1 L261.2 232.7 L261.3 233.3 L261.4 233.9 L261.5 234.5 L261.7 235.1 L261.8 235.7 L261.9 236.3 L262.1 236.9 L262.2 237.5 L262.4 238.1 L262.5 238.7 L262.7 239.3 L262.9 239.9 L263.1 240.4 L263.2 241.0 L263.4 241.6 L263.6 242.2 L263.8 242.8 L264.0 243.3 L264.2 243.9" style="fill:none;stroke:var(--fig-blue);stroke-width:1.4"/>
+  <text x="247.3" y="240.6" text-anchor="middle" class="emag-4-finite-wire-geometry-s emag-4-finite-wire-geometry-halo" style="fill:var(--fig-blue)"><tspan style="font-style:italic">θ</tspan><tspan style="font-size:72%" baseline-shift="sub">1</tspan></text>
+  <circle cx="330.0" cy="220.0" r="4" style="fill:var(--fig-ink);stroke:none"/>
+  <text x="332.0" y="244.0" text-anchor="middle" class="emag-4-finite-wire-geometry-t">P</text>
+  <circle cx="376.0" cy="220.0" r="10" style="fill:var(--fig-paper);stroke:var(--fig-violet);stroke-width:1.6"/>
+  <line x1="369.8" y1="213.8" x2="382.2" y2="226.2" style="stroke:var(--fig-violet);stroke-width:1.6;fill:none"/>
+  <line x1="369.8" y1="226.2" x2="382.2" y2="213.8" style="stroke:var(--fig-violet);stroke-width:1.6;fill:none"/>
+  <text x="376.0" y="250.0" text-anchor="middle" class="emag-4-finite-wire-geometry-t" style="fill:var(--fig-violet)"><tspan style="font-style:italic">d</tspan><tspan style="font-weight:700">B</tspan></text>
+  <line x1="400.0" y1="110.0" x2="428.4" y2="110.0" style="stroke:var(--fig-ink);stroke-width:1.2;fill:none"/>
+  <path d="M434.0 110.0 L427.5 112.6 L427.5 107.4 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <text x="438.0" y="115.0" class="emag-4-finite-wire-geometry-s"><tspan style="font-style:italic">x</tspan></text>
+  <line x1="400.0" y1="110.0" x2="400.0" y2="81.6" style="stroke:var(--fig-ink);stroke-width:1.2;fill:none"/>
+  <path d="M400.0 76.0 L402.6 82.5 L397.4 82.5 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <text x="405.0" y="74.0" class="emag-4-finite-wire-geometry-s"><tspan style="font-style:italic">z</tspan></text>
+  <circle cx="400.0" cy="110.0" r="6" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.6"/>
+  <line x1="396.3" y1="106.3" x2="403.7" y2="113.7" style="stroke:var(--fig-ink);stroke-width:1.6;fill:none"/>
+  <line x1="396.3" y1="113.7" x2="403.7" y2="106.3" style="stroke:var(--fig-ink);stroke-width:1.6;fill:none"/>
+  <text x="391.0" y="130.0" text-anchor="end" class="emag-4-finite-wire-geometry-s"><tspan style="font-style:italic">y</tspan></text>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 430" class="fig-small" role="img" aria-labelledby="t-emag-7-q-hemisphere-surfaces d-emag-7-q-hemisphere-surfaces">
+  <title id="t-emag-7-q-hemisphere-surfaces">그림 전자기학 7-6 예제 10의 적분면</title>
+  <desc id="d-emag-7-q-hemisphere-surfaces">균일하게 대전된 구(반지름 R)의 측면도. 북반구를 둘러싼 닫힌 면(굵은 점선)은 ⓐ 적도면의 원판(바깥 법선 n̂ = −ẑ)과 ⓑ 구 표면 바로 바깥의 반구 껍질(바깥 법선 n̂ = r̂)이다. 원판 위 점에서 E(빨강)는 원판과 나란한 지름 방향이고 면이 받는 힘 t(주황)는 위쪽(압력), 껍질 위 점에서 E는 지름 방향 바깥이고 t도 바깥쪽(장력)이다. 화살표 길이는 크기에 비례한다(t ∝ E²).</desc>
+  <style>
+    .e7q-hemisphere-surfaces-t{font-size:14px;fill:var(--fig-ink)}
+    .e7q-hemisphere-surfaces-s{font-size:13px;fill:var(--fig-ink)}
+    .e7q-hemisphere-surfaces-m{font-size:13px;fill:var(--fig-muted)}
+    .e7q-hemisphere-surfaces-b{font-size:15px;fill:var(--fig-ink);font-weight:700}
+    .e7q-hemisphere-surfaces-h{font-size:15px;fill:var(--fig-ink);font-weight:600}
+    .e7q-hemisphere-surfaces-i{font-style:italic}
+    .e7q-hemisphere-surfaces-v{font-weight:700}
+    .e7q-hemisphere-surfaces-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+  </style>
+  <circle cx="220.0" cy="235.0" r="140.0" style="fill:var(--fig-soft-red);stroke:var(--fig-ink);stroke-width:1.4"/>
+  <line x1="146.0" y1="172.0" x2="154.0" y2="172.0" style="stroke:var(--fig-red);stroke-width:1.4;fill:none"/>
+  <line x1="150.0" y1="168.0" x2="150.0" y2="176.0" style="stroke:var(--fig-red);stroke-width:1.4;fill:none"/>
+  <line x1="223.0" y1="148.2" x2="231.0" y2="148.2" style="stroke:var(--fig-red);stroke-width:1.4;fill:none"/>
+  <line x1="227.0" y1="144.2" x2="227.0" y2="152.2" style="stroke:var(--fig-red);stroke-width:1.4;fill:none"/>
+  <line x1="279.0" y1="186.0" x2="287.0" y2="186.0" style="stroke:var(--fig-red);stroke-width:1.4;fill:none"/>
+  <line x1="283.0" y1="182.0" x2="283.0" y2="190.0" style="stroke:var(--fig-red);stroke-width:1.4;fill:none"/>
+  <line x1="195.0" y1="207.0" x2="203.0" y2="207.0" style="stroke:var(--fig-red);stroke-width:1.4;fill:none"/>
+  <line x1="199.0" y1="203.0" x2="199.0" y2="211.0" style="stroke:var(--fig-red);stroke-width:1.4;fill:none"/>
+  <line x1="174.0" y1="319.0" x2="182.0" y2="319.0" style="stroke:var(--fig-red);stroke-width:1.4;fill:none"/>
+  <line x1="178.0" y1="315.0" x2="178.0" y2="323.0" style="stroke:var(--fig-red);stroke-width:1.4;fill:none"/>
+  <line x1="230.0" y1="312.0" x2="238.0" y2="312.0" style="stroke:var(--fig-red);stroke-width:1.4;fill:none"/>
+  <line x1="234.0" y1="308.0" x2="234.0" y2="316.0" style="stroke:var(--fig-red);stroke-width:1.4;fill:none"/>
+  <line x1="265.0" y1="347.0" x2="273.0" y2="347.0" style="stroke:var(--fig-red);stroke-width:1.4;fill:none"/>
+  <line x1="269.0" y1="343.0" x2="269.0" y2="351.0" style="stroke:var(--fig-red);stroke-width:1.4;fill:none"/>
+  <line x1="202.0" y1="263.0" x2="210.0" y2="263.0" style="stroke:var(--fig-red);stroke-width:1.4;fill:none"/>
+  <line x1="206.0" y1="259.0" x2="206.0" y2="267.0" style="stroke:var(--fig-red);stroke-width:1.4;fill:none"/>
+  <line x1="251.0" y1="130.0" x2="259.0" y2="130.0" style="stroke:var(--fig-red);stroke-width:1.4;fill:none"/>
+  <line x1="255.0" y1="126.0" x2="255.0" y2="134.0" style="stroke:var(--fig-red);stroke-width:1.4;fill:none"/>
+  <line x1="174.0" y1="130.0" x2="182.0" y2="130.0" style="stroke:var(--fig-red);stroke-width:1.4;fill:none"/>
+  <line x1="178.0" y1="126.0" x2="178.0" y2="134.0" style="stroke:var(--fig-red);stroke-width:1.4;fill:none"/>
+  <line x1="220.0" y1="383.4" x2="220.0" y2="48.2" style="stroke:var(--fig-muted);stroke-width:1.2;fill:none"/>
+  <path d="M220.0 41.8 L224.4 49.8 L215.6 49.8 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <text x="228.0" y="47.8" class="e7q-hemisphere-surfaces-s"><tspan class="e7q-hemisphere-surfaces-i">z</tspan></text>
+  <line x1="74.4" y1="235.0" x2="365.6" y2="235.0" style="stroke:var(--fig-ink);stroke-width:3;fill:none;stroke-dasharray:8 5"/>
+  <path d="M73.0 235.0 L73.1 229.8 L73.4 224.6 L73.8 219.5 L74.5 214.3 L75.3 209.2 L76.3 204.1 L77.5 199.0 L78.8 194.0 L80.4 189.1 L82.1 184.2 L83.9 179.3 L86.0 174.6 L88.2 169.9 L90.6 165.3 L93.1 160.8 L95.8 156.3 L98.7 152.0 L101.7 147.8 L104.8 143.6 L108.1 139.6 L111.6 135.7 L115.1 132.0 L118.8 128.3 L122.7 124.8 L126.6 121.5 L130.7 118.2 L134.9 115.2 L139.1 112.2 L143.5 109.5 L148.0 106.8 L152.6 104.4 L157.2 102.1 L162.0 99.9 L166.8 98.0 L171.6 96.2 L176.6 94.6 L181.5 93.1 L186.6 91.9 L191.6 90.8 L196.7 89.9 L201.9 89.1 L207.0 88.6 L212.2 88.2 L217.4 88.0 L222.6 88.0 L227.8 88.2 L233.0 88.6 L238.1 89.1 L243.3 89.9 L248.4 90.8 L253.4 91.9 L258.5 93.1 L263.4 94.6 L268.4 96.2 L273.2 98.0 L278.0 99.9 L282.8 102.1 L287.4 104.4 L292.0 106.8 L296.5 109.5 L300.9 112.2 L305.1 115.2 L309.3 118.2 L313.4 121.5 L317.3 124.8 L321.2 128.3 L324.9 132.0 L328.4 135.7 L331.9 139.6 L335.2 143.6 L338.3 147.8 L341.3 152.0 L344.2 156.3 L346.9 160.8 L349.4 165.3 L351.8 169.9 L354.0 174.6 L356.1 179.3 L357.9 184.2 L359.6 189.1 L361.2 194.0 L362.5 199.0 L363.7 204.1 L364.7 209.2 L365.5 214.3 L366.2 219.5 L366.6 224.6 L366.9 229.8 L367.0 235.0" style="fill:none;stroke:var(--fig-ink);stroke-width:3;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:8 5"/>
+  <text x="71.2" y="219.8" text-anchor="end" class="e7q-hemisphere-surfaces-b">ⓐ</text>
+  <text x="73.7" y="179.9" text-anchor="end" class="e7q-hemisphere-surfaces-b">ⓑ</text>
+  <line x1="220.0" y1="235.0" x2="327.2" y2="325.0" style="stroke:var(--fig-muted);stroke-width:1.2;fill:none"/>
+  <text x="286.8" y="298.0" class="e7q-hemisphere-surfaces-s e7q-hemisphere-surfaces-halo"><tspan class="e7q-hemisphere-surfaces-i">R</tspan></text>
+  <line x1="143.0" y1="235.0" x2="143.0" y2="275.8" style="stroke:var(--fig-ink);stroke-width:1.8;fill:none"/>
+  <path d="M143.0 283.0 L138.1 274.0 L147.9 274.0 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <text x="151.0" y="279.0" class="e7q-hemisphere-surfaces-s e7q-hemisphere-surfaces-halo"><tspan class="e7q-hemisphere-surfaces-v">n̂</tspan></text>
+  <circle cx="304.0" cy="235.0" r="3.5" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0"/>
+  <line x1="306.0" y1="242.0" x2="341.0" y2="242.0" style="stroke:var(--fig-red);stroke-width:2.4;fill:none"/>
+  <path d="M349.0 242.0 L339.0 247.5 L339.0 236.5 Z" style="fill:var(--fig-red);stroke:none"/>
+  <text x="351.0" y="259.0" class="e7q-hemisphere-surfaces-b e7q-hemisphere-surfaces-halo" style="fill:var(--fig-red)"><tspan class="e7q-hemisphere-surfaces-v">E</tspan></text>
+  <line x1="304.0" y1="235.0" x2="304.0" y2="212.4" style="stroke:var(--fig-amber);stroke-width:2.8;fill:none"/>
+  <path d="M304.0 204.4 L309.5 214.4 L298.5 214.4 Z" style="fill:var(--fig-amber);stroke:none"/>
+  <text x="296.0" y="200.4" text-anchor="end" class="e7q-hemisphere-surfaces-b e7q-hemisphere-surfaces-halo" style="fill:var(--fig-amber)"><tspan class="e7q-hemisphere-surfaces-v">t</tspan></text>
+  <text x="278.0" y="257.0" text-anchor="end" class="e7q-hemisphere-surfaces-s e7q-hemisphere-surfaces-halo" style="fill:var(--fig-amber)">압력</text>
+  <circle cx="314.5" cy="122.4" r="3.5" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0"/>
+  <line x1="319.1" y1="126.2" x2="362.2" y2="74.9" style="stroke:var(--fig-red);stroke-width:2.4;fill:none"/>
+  <path d="M367.3 68.8 L365.1 80.0 L356.7 72.9 Z" style="fill:var(--fig-red);stroke:none"/>
+  <line x1="309.9" y1="118.5" x2="359.4" y2="59.5" style="stroke:var(--fig-amber);stroke-width:2.8;fill:none"/>
+  <path d="M364.5 53.4 L362.3 64.6 L353.9 57.5 Z" style="fill:var(--fig-amber);stroke:none"/>
+  <text x="373.3" y="72.8" class="e7q-hemisphere-surfaces-b e7q-hemisphere-surfaces-halo" style="fill:var(--fig-red)"><tspan class="e7q-hemisphere-surfaces-v">E</tspan></text>
+  <text x="356.5" y="55.4" text-anchor="end" class="e7q-hemisphere-surfaces-b e7q-hemisphere-surfaces-halo" style="fill:var(--fig-amber)"><tspan class="e7q-hemisphere-surfaces-v">t</tspan> 장력</text>
+  <line x1="146.5" y1="107.7" x2="127.1" y2="74.1" style="stroke:var(--fig-ink);stroke-width:1.8;fill:none"/>
+  <path d="M123.5 67.9 L132.3 73.2 L123.7 78.1 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <text x="117.5" y="61.9" text-anchor="end" class="e7q-hemisphere-surfaces-s e7q-hemisphere-surfaces-halo"><tspan class="e7q-hemisphere-surfaces-v">n̂</tspan></text>
+  <text x="240.0" y="420.0" text-anchor="middle" class="e7q-hemisphere-surfaces-m">굵은 점선: 북반구를 둘러싼 닫힌 면 ⓐ + ⓑ</text>
+</svg>

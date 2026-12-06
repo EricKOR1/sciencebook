@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t-emag-6-coax-field d-emag-6-coax-field">
+  <title id="t-emag-6-coax-field">그림 전자기학 6-7 동축 케이블의 자기장 분포</title>
+  <desc id="d-emag-6-coax-field">왼쪽: 동축 케이블 단면(속이 찬 안쪽 도선 a = 0.50 mm, 얇은 바깥 원통 b = 2.0 mm). 안쪽 전류는 종이에서 나오고(⊙) 바깥 전류는 들어가며(⊗), 자기장선은 시계 반대 방향 동심원으로 도선 안과 두 도체 사이에만 있다. 오른쪽: B/B_a(B_a = μ₀I/2πa)를 s 의 함수로 그린 그래프. 0 &lt; s &lt; a 에서 s/a, a &lt; s &lt; b 에서 a/s(1 → 0.25), s &gt; b 에서 0.</desc>
+  <style>
+    .emag-6-cx-ax{fill:none;stroke:var(--fig-ink);stroke-width:1.3}
+    .emag-6-cx-tk{fill:none;stroke:var(--fig-ink);stroke-width:1}
+    .emag-6-cx-gr{fill:none;stroke:var(--fig-line);stroke-width:0.7;stroke-dasharray:2 4}
+    .emag-6-cx-t{font-size:13px;fill:var(--fig-ink)}
+    .emag-6-cx-tb{font-size:14px;fill:var(--fig-ink);font-weight:600}
+    .emag-6-cx-m{font-size:13px;fill:var(--fig-muted)}
+    .emag-6-cx-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .emag-6-cx-blue{fill:var(--fig-blue)} .emag-6-cx-red{fill:var(--fig-red)} .emag-6-cx-green{fill:var(--fig-green)}
+    .emag-6-cx-amber{fill:var(--fig-amber)} .emag-6-cx-violet{fill:var(--fig-violet)} .emag-6-cx-teal{fill:var(--fig-teal)}
+    .emag-6-cx-ink{fill:var(--fig-ink)} .emag-6-cx-mut{fill:var(--fig-muted)}
+  </style>
+  <circle cx="165.0" cy="182.0" r="124.0" style="fill:var(--fig-panel);stroke:none"/>
+  <circle cx="165.0" cy="182.0" r="17.360000000000003" style="fill:none;stroke:var(--fig-blue);stroke-width:1.4;stroke-linejoin:round;stroke-linecap:round"/>
+  <path d="M178.3 170.8 L185.3 174.6 L180.8 178.4 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <path d="M151.7 193.2 L144.7 189.4 L149.2 185.6 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <circle cx="165.0" cy="182.0" r="46.5" style="fill:none;stroke:var(--fig-blue);stroke-width:1.4;stroke-linejoin:round;stroke-linecap:round"/>
+  <path d="M200.6 152.1 L207.7 155.9 L203.1 159.7 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <path d="M129.4 211.9 L122.3 208.1 L126.9 204.3 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <circle cx="165.0" cy="182.0" r="65.10000000000001" style="fill:none;stroke:var(--fig-blue);stroke-width:1.4;stroke-linejoin:round;stroke-linecap:round"/>
+  <path d="M214.9 140.2 L221.9 143.9 L217.4 147.8 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <path d="M115.1 223.8 L108.1 220.1 L112.6 216.2 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <circle cx="165.0" cy="182.0" r="89.89999999999999" style="fill:none;stroke:var(--fig-blue);stroke-width:1.4;stroke-linejoin:round;stroke-linecap:round"/>
+  <path d="M233.9 124.2 L240.9 128.0 L236.4 131.8 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <path d="M96.1 239.8 L89.1 236.0 L93.6 232.2 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <circle cx="165.0" cy="182.0" r="31.0" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:2;fill-opacity:0.75"/>
+  <circle cx="165.0" cy="182.0" r="17.360000000000003" style="fill:none;stroke:var(--fig-blue);stroke-width:1.4;stroke-linejoin:round;stroke-linecap:round"/>
+  <circle cx="165.0" cy="182.0" r="8" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.6"/>
+  <circle cx="165.0" cy="182.0" r="2.24" style="fill:var(--fig-ink);stroke:none"/>
+  <circle cx="165.0" cy="182.0" r="124.0" style="fill:none;stroke:var(--fig-amber);stroke-width:3.2;stroke-linejoin:round;stroke-linecap:round"/>
+  <circle cx="291.6" cy="129.6" r="5.5" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="288.2" y1="126.2" x2="295.0" y2="133.0" style="stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="288.2" y1="133.0" x2="295.0" y2="126.2" style="stroke:var(--fig-ink);stroke-width:1.2"/>
+  <circle cx="217.4" cy="55.4" r="5.5" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="214.0" y1="52.0" x2="220.8" y2="58.8" style="stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="214.0" y1="58.8" x2="220.8" y2="52.0" style="stroke:var(--fig-ink);stroke-width:1.2"/>
+  <circle cx="112.6" cy="55.4" r="5.5" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="109.2" y1="52.0" x2="116.0" y2="58.8" style="stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="109.2" y1="58.8" x2="116.0" y2="52.0" style="stroke:var(--fig-ink);stroke-width:1.2"/>
+  <circle cx="38.4" cy="129.6" r="5.5" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="35.0" y1="126.2" x2="41.8" y2="133.0" style="stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="35.0" y1="133.0" x2="41.8" y2="126.2" style="stroke:var(--fig-ink);stroke-width:1.2"/>
+  <circle cx="38.4" cy="234.4" r="5.5" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="35.0" y1="231.0" x2="41.8" y2="237.8" style="stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="35.0" y1="237.8" x2="41.8" y2="231.0" style="stroke:var(--fig-ink);stroke-width:1.2"/>
+  <circle cx="112.6" cy="308.6" r="5.5" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="109.2" y1="305.2" x2="116.0" y2="312.0" style="stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="109.2" y1="312.0" x2="116.0" y2="305.2" style="stroke:var(--fig-ink);stroke-width:1.2"/>
+  <circle cx="217.4" cy="308.6" r="5.5" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="214.0" y1="305.2" x2="220.8" y2="312.0" style="stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="214.0" y1="312.0" x2="220.8" y2="305.2" style="stroke:var(--fig-ink);stroke-width:1.2"/>
+  <circle cx="291.6" cy="234.4" r="5.5" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="288.2" y1="231.0" x2="295.0" y2="237.8" style="stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="288.2" y1="237.8" x2="295.0" y2="231.0" style="stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="165.0" y1="182.0" x2="180.5" y2="208.8" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1;stroke-linejoin:round;stroke-linecap:round"/>
+  <text x="177.0" y="218.0" class="emag-6-cx-t emag-6-cx-halo"><tspan style="font-style:italic">a</tspan></text>
+  <line x1="165.0" y1="182.0" x2="41.0" y2="182.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1;stroke-dasharray:3 3;stroke-linejoin:round;stroke-linecap:round"/>
+  <text x="83.0" y="176.0" text-anchor="middle" class="emag-6-cx-t emag-6-cx-halo"><tspan style="font-style:italic">b</tspan></text>
+  <text x="165.0" y="24.0" text-anchor="middle" class="emag-6-cx-m">단면 (모식도)</text>
+  <text x="165.0" y="352.0" text-anchor="middle" class="emag-6-cx-m">바깥(<tspan style="font-style:italic">s</tspan> &gt; <tspan style="font-style:italic">b</tspan>): <tspan style="font-weight:700">B</tspan> = 0</text>
+  <text x="225.9" y="129.1" class="emag-6-cx-tb emag-6-cx-halo" style="fill:var(--fig-blue)"><tspan style="font-weight:700">B</tspan></text>
+  <line x1="448.3" y1="40.0" x2="448.3" y2="290.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="496.7" y1="40.0" x2="496.7" y2="290.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="545.0" y1="40.0" x2="545.0" y2="290.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="593.3" y1="40.0" x2="593.3" y2="290.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="641.7" y1="40.0" x2="641.7" y2="290.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="400.0" y1="235.7" x2="690.0" y2="235.7" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="400.0" y1="181.3" x2="690.0" y2="181.3" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="400.0" y1="127.0" x2="690.0" y2="127.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="400.0" y1="72.6" x2="690.0" y2="72.6" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:2 4"/>
+  <path d="M400.0 40.0 L400.0 290.0 L690.0 290.0" class="emag-6-cx-ax"/>
+  <line x1="400.0" y1="290.0" x2="400.0" y2="295.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="400.0" y="309.0" text-anchor="middle" class="emag-6-cx-m">0</text>
+  <line x1="448.3" y1="290.0" x2="448.3" y2="295.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="448.3" y="309.0" text-anchor="middle" class="emag-6-cx-m">0.5</text>
+  <line x1="496.7" y1="290.0" x2="496.7" y2="295.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="496.7" y="309.0" text-anchor="middle" class="emag-6-cx-m">1</text>
+  <line x1="545.0" y1="290.0" x2="545.0" y2="295.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="545.0" y="309.0" text-anchor="middle" class="emag-6-cx-m">1.5</text>
+  <line x1="593.3" y1="290.0" x2="593.3" y2="295.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="593.3" y="309.0" text-anchor="middle" class="emag-6-cx-m">2</text>
+  <line x1="641.7" y1="290.0" x2="641.7" y2="295.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="641.7" y="309.0" text-anchor="middle" class="emag-6-cx-m">2.5</text>
+  <line x1="690.0" y1="290.0" x2="690.0" y2="295.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="690.0" y="309.0" text-anchor="middle" class="emag-6-cx-m">3</text>
+  <line x1="395.0" y1="290.0" x2="400.0" y2="290.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="392.0" y="294.5" text-anchor="end" class="emag-6-cx-m">0</text>
+  <line x1="395.0" y1="235.7" x2="400.0" y2="235.7" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="392.0" y="240.2" text-anchor="end" class="emag-6-cx-m">0.25</text>
+  <line x1="395.0" y1="181.3" x2="400.0" y2="181.3" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="392.0" y="185.8" text-anchor="end" class="emag-6-cx-m">0.5</text>
+  <line x1="395.0" y1="127.0" x2="400.0" y2="127.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="392.0" y="131.5" text-anchor="end" class="emag-6-cx-m">0.75</text>
+  <line x1="395.0" y1="72.6" x2="400.0" y2="72.6" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="392.0" y="77.1" text-anchor="end" class="emag-6-cx-m">1</text>
+  <text x="545.0" y="330.0" text-anchor="middle" class="emag-6-cx-t"><tspan style="font-style:italic">s</tspan> (mm)</text>
+  <text x="352.0" y="165.0" text-anchor="middle" class="emag-6-cx-t" transform="rotate(-90 352.0 165.0)"><tspan style="font-style:italic">B</tspan>/<tspan style="font-style:italic">B</tspan><tspan style="font-size:72%" baseline-shift="sub">a</tspan></text>
+  <path d="M400.0 290.0 L400.0 290.0 L401.0 285.6 L402.0 281.1 L403.0 276.7 L403.9 272.3 L404.9 267.8 L405.9 263.4 L406.9 258.9 L407.9 254.5 L408.9 250.1 L409.9 245.6 L410.9 241.2 L411.8 236.8 L412.8 232.3 L413.8 227.9 L414.8 223.5 L415.8 219.0 L416.8 214.6 L417.8 210.1 L418.7 205.7 L419.7 201.3 L420.7 196.8 L421.7 192.4 L422.7 188.0 L423.7 183.5 L424.7 179.1 L425.6 174.6 L426.6 170.2 L427.6 165.8 L428.6 161.3 L429.6 156.9 L430.6 152.5 L431.6 148.0 L432.6 143.6 L433.5 139.2 L434.5 134.7 L435.5 130.3 L436.5 125.8 L437.5 121.4 L438.5 117.0 L439.5 112.5 L440.4 108.1 L441.4 103.7 L442.4 99.2 L443.4 94.8 L444.4 90.4 L445.4 85.9 L446.4 81.5 L447.3 77.0 L448.3 72.6 L448.3 290.0 Z" style="fill:var(--fig-soft-amber);stroke:none"/>
+  <path d="M448.3 290.0 L448.3 72.6 L449.1 75.8 L449.8 79.0 L450.5 82.0 L451.2 85.0 L452.0 87.8 L452.7 90.6 L453.4 93.4 L454.2 96.0 L454.9 98.6 L455.6 101.1 L456.3 103.5 L457.1 105.9 L457.8 108.2 L458.5 110.5 L459.3 112.7 L460.0 114.9 L460.7 117.0 L461.4 119.0 L462.2 121.0 L462.9 123.0 L463.6 124.9 L464.4 126.8 L465.1 128.6 L465.8 130.4 L466.5 132.1 L467.3 133.8 L468.0 135.5 L468.7 137.1 L469.5 138.7 L470.2 140.3 L470.9 141.8 L471.6 143.4 L472.4 144.8 L473.1 146.3 L473.8 147.7 L474.6 149.1 L475.3 150.4 L476.0 151.8 L476.8 153.1 L477.5 154.4 L478.2 155.6 L478.9 156.9 L479.7 158.1 L480.4 159.3 L481.1 160.5 L481.9 161.6 L482.6 162.8 L483.3 163.9 L484.0 165.0 L484.8 166.0 L485.5 167.1 L486.2 168.1 L487.0 169.2 L487.7 170.2 L488.4 171.2 L489.1 172.1 L489.9 173.1 L490.6 174.0 L491.3 174.9 L492.1 175.9 L492.8 176.8 L493.5 177.6 L494.2 178.5 L495.0 179.4 L495.7 180.2 L496.4 181.0 L497.2 181.8 L497.9 182.7 L498.6 183.4 L499.3 184.2 L500.1 185.0 L500.8 185.8 L501.5 186.5 L502.3 187.2 L503.0 188.0 L503.7 188.7 L504.4 189.4 L505.2 190.1 L505.9 190.8 L506.6 191.5 L507.4 192.1 L508.1 192.8 L508.8 193.4 L509.5 194.1 L510.3 194.7 L511.0 195.3 L511.7 196.0 L512.5 196.6 L513.2 197.2 L513.9 197.8 L514.6 198.3 L515.4 198.9 L516.1 199.5 L516.8 200.1 L517.6 200.6 L518.3 201.2 L519.0 201.7 L519.7 202.2 L520.5 202.8 L521.2 203.3 L521.9 203.8 L522.7 204.3 L523.4 204.8 L524.1 205.3 L524.8 205.8 L525.6 206.3 L526.3 206.8 L527.0 207.3 L527.8 207.8 L528.5 208.2 L529.2 208.7 L529.9 209.1 L530.7 209.6 L531.4 210.0 L532.1 210.5 L532.9 210.9 L533.6 211.3 L534.3 211.8 L535.0 212.2 L535.8 212.6 L536.5 213.0 L537.2 213.4 L538.0 213.8 L538.7 214.2 L539.4 214.6 L540.1 215.0 L540.9 215.4 L541.6 215.8 L542.3 216.2 L543.1 216.6 L543.8 216.9 L544.5 217.3 L545.2 217.7 L546.0 218.0 L546.7 218.4 L547.4 218.7 L548.2 219.1 L548.9 219.4 L549.6 219.8 L550.3 220.1 L551.1 220.4 L551.8 220.8 L552.5 221.1 L553.3 221.4 L554.0 221.8 L554.7 222.1 L555.4 222.4 L556.2 222.7 L556.9 223.0 L557.6 223.3 L558.4 223.6 L559.1 224.0 L559.8 224.3 L560.5 224.6 L561.3 224.8 L562.0 225.1 L562.7 225.4 L563.5 225.7 L564.2 226.0 L564.9 226.3 L565.6 226.6 L566.4 226.8 L567.1 227.1 L567.8 227.4 L568.6 227.7 L569.3 227.9 L570.0 228.2 L570.7 228.5 L571.5 228.7 L572.2 229.0 L572.9 229.2 L573.7 229.5 L574.4 229.7 L575.1 230.0 L575.8 230.2 L576.6 230.5 L577.3 230.7 L578.0 231.0 L578.8 231.2 L579.5 231.5 L580.2 231.7 L580.9 231.9 L581.7 232.2 L582.4 232.4 L583.1 232.6 L583.9 232.9 L584.6 233.1 L585.3 233.3 L586.0 233.5 L586.8 233.7 L587.5 234.0 L588.2 234.2 L589.0 234.4 L589.7 234.6 L590.4 234.8 L591.1 235.0 L591.9 235.2 L592.6 235.4 L593.3 235.7 L593.3 290.0 Z" style="fill:var(--fig-soft-blue);stroke:none"/>
+  <line x1="448.3" y1="290.0" x2="448.3" y2="46.5" style="fill:none;stroke:var(--fig-muted);stroke-width:1.2;stroke-dasharray:4 4;stroke-linejoin:round;stroke-linecap:round"/>
+  <text x="452.3" y="48.5" class="emag-6-cx-m emag-6-cx-halo"><tspan style="font-style:italic">s</tspan> = <tspan style="font-style:italic">a</tspan></text>
+  <line x1="593.3" y1="290.0" x2="593.3" y2="46.5" style="fill:none;stroke:var(--fig-muted);stroke-width:1.2;stroke-dasharray:4 4;stroke-linejoin:round;stroke-linecap:round"/>
+  <text x="597.3" y="48.5" class="emag-6-cx-m emag-6-cx-halo"><tspan style="font-style:italic">s</tspan> = <tspan style="font-style:italic">b</tspan></text>
+  <path d="M400.0 290.0 L401.0 285.6 L402.0 281.1 L403.0 276.7 L403.9 272.3 L404.9 267.8 L405.9 263.4 L406.9 258.9 L407.9 254.5 L408.9 250.1 L409.9 245.6 L410.9 241.2 L411.8 236.8 L412.8 232.3 L413.8 227.9 L414.8 223.5 L415.8 219.0 L416.8 214.6 L417.8 210.1 L418.7 205.7 L419.7 201.3 L420.7 196.8 L421.7 192.4 L422.7 188.0 L423.7 183.5 L424.7 179.1 L425.6 174.6 L426.6 170.2 L427.6 165.8 L428.6 161.3 L429.6 156.9 L430.6 152.5 L431.6 148.0 L432.6 143.6 L433.5 139.2 L434.5 134.7 L435.5 130.3 L436.5 125.8 L437.5 121.4 L438.5 117.0 L439.5 112.5 L440.4 108.1 L441.4 103.7 L442.4 99.2 L443.4 94.8 L444.4 90.4 L445.4 85.9 L446.4 81.5 L447.3 77.0 L448.3 72.6" style="fill:none;stroke:var(--fig-blue);stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round"/>
+  <path d="M448.3 72.6 L449.1 75.8 L449.8 79.0 L450.5 82.0 L451.2 85.0 L452.0 87.8 L452.7 90.6 L453.4 93.4 L454.2 96.0 L454.9 98.6 L455.6 101.1 L456.3 103.5 L457.1 105.9 L457.8 108.2 L458.5 110.5 L459.3 112.7 L460.0 114.9 L460.7 117.0 L461.4 119.0 L462.2 121.0 L462.9 123.0 L463.6 124.9 L464.4 126.8 L465.1 128.6 L465.8 130.4 L466.5 132.1 L467.3 133.8 L468.0 135.5 L468.7 137.1 L469.5 138.7 L470.2 140.3 L470.9 141.8 L471.6 143.4 L472.4 144.8 L473.1 146.3 L473.8 147.7 L474.6 149.1 L475.3 150.4 L476.0 151.8 L476.8 153.1 L477.5 154.4 L478.2 155.6 L478.9 156.9 L479.7 158.1 L480.4 159.3 L481.1 160.5 L481.9 161.6 L482.6 162.8 L483.3 163.9 L484.0 165.0 L484.8 166.0 L485.5 167.1 L486.2 168.1 L487.0 169.2 L487.7 170.2 L488.4 171.2 L489.1 172.1 L489.9 173.1 L490.6 174.0 L491.3 174.9 L492.1 175.9 L492.8 176.8 L493.5 177.6 L494.2 178.5 L495.0 179.4 L495.7 180.2 L496.4 181.0 L497.2 181.8 L497.9 182.7 L498.6 183.4 L499.3 184.2 L500.1 185.0 L500.8 185.8 L501.5 186.5 L502.3 187.2 L503.0 188.0 L503.7 188.7 L504.4 189.4 L505.2 190.1 L505.9 190.8 L506.6 191.5 L507.4 192.1 L508.1 192.8 L508.8 193.4 L509.5 194.1 L510.3 194.7 L511.0 195.3 L511.7 196.0 L512.5 196.6 L513.2 197.2 L513.9 197.8 L514.6 198.3 L515.4 198.9 L516.1 199.5 L516.8 200.1 L517.6 200.6 L518.3 201.2 L519.0 201.7 L519.7 202.2 L520.5 202.8 L521.2 203.3 L521.9 203.8 L522.7 204.3 L523.4 204.8 L524.1 205.3 L524.8 205.8 L525.6 206.3 L526.3 206.8 L527.0 207.3 L527.8 207.8 L528.5 208.2 L529.2 208.7 L529.9 209.1 L530.7 209.6 L531.4 210.0 L532.1 210.5 L532.9 210.9 L533.6 211.3 L534.3 211.8 L535.0 212.2 L535.8 212.6 L536.5 213.0 L537.2 213.4 L538.0 213.8 L538.7 214.2 L539.4 214.6 L540.1 215.0 L540.9 215.4 L541.6 215.8 L542.3 216.2 L543.1 216.6 L543.8 216.9 L544.5 217.3 L545.2 217.7 L546.0 218.0 L546.7 218.4 L547.4 218.7 L548.2 219.1 L548.9 219.4 L549.6 219.8 L550.3 220.1 L551.1 220.4 L551.8 220.8 L552.5 221.1 L553.3 221.4 L554.0 221.8 L554.7 222.1 L555.4 222.4 L556.2 222.7 L556.9 223.0 L557.6 223.3 L558.4 223.6 L559.1 224.0 L559.8 224.3 L560.5 224.6 L561.3 224.8 L562.0 225.1 L562.7 225.4 L563.5 225.7 L564.2 226.0 L564.9 226.3 L565.6 226.6 L566.4 226.8 L567.1 227.1 L567.8 227.4 L568.6 227.7 L569.3 227.9 L570.0 228.2 L570.7 228.5 L571.5 228.7 L572.2 229.0 L572.9 229.2 L573.7 229.5 L574.4 229.7 L575.1 230.0 L575.8 230.2 L576.6 230.5 L577.3 230.7 L578.0 231.0 L578.8 231.2 L579.5 231.5 L580.2 231.7 L580.9 231.9 L581.7 232.2 L582.4 232.4 L583.1 232.6 L583.9 232.9 L584.6 233.1 L585.3 233.3 L586.0 233.5 L586.8 233.7 L587.5 234.0 L588.2 234.2 L589.0 234.4 L589.7 234.6 L590.4 234.8 L591.1 235.0 L591.9 235.2 L592.6 235.4 L593.3 235.7" style="fill:none;stroke:var(--fig-blue);stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round"/>
+  <path d="M593.3 235.7 L593.3 290.0" style="fill:none;stroke:var(--fig-blue);stroke-width:1.4;stroke-dasharray:3 3;stroke-linejoin:round;stroke-linecap:round"/>
+  <path d="M593.3 290.0 L690.0 290.0" style="fill:none;stroke:var(--fig-blue);stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round"/>
+  <circle cx="593.3" cy="235.7" r="4" style="fill:var(--fig-blue);stroke:var(--fig-paper);stroke-width:1.2"/>
+  <text x="601.3" y="231.7" class="emag-6-cx-m emag-6-cx-halo">0.25</text>
+  <text x="403.9" y="263.9" class="emag-6-cx-m emag-6-cx-halo">내부</text>
+  <text x="496.7" y="263.9" class="emag-6-cx-m emag-6-cx-halo">도체 사이</text>
+  <rect x="372" y="340" width="12" height="12" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber)"/>
+  <text x="390.0" y="351.0" class="emag-6-cx-m">내부 에너지 → μ₀/8π</text>
+  <rect x="530" y="340" width="12" height="12" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue)"/>
+  <text x="548.0" y="351.0" class="emag-6-cx-m">도체 사이 에너지 → (μ₀/2π)ln(<tspan style="font-style:italic">b</tspan>/<tspan style="font-style:italic">a</tspan>)</text>
+  <text x="372.0" y="376.0" class="emag-6-cx-m">(단위 길이당 인덕턴스 <tspan style="font-style:italic">L</tspan>/ℓ 에 주는 몫)</text>
+</svg>

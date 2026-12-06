@@ -1218,7 +1218,7 @@ $$
 **생각해 보기**
 1. $T$가 진동 주기 $2\pi/\omega_\mathrm{d} \approx 0.31\ \mathrm{s}$보다 훨씬 짧으면 응답은 충격 응답과 거의 같아진다. 그때 진폭을 결정하는 것은 펄스의 무엇(높이, 폭, 넓이)인가?
 
-<!-- fig:umath-10-activity-b -->
+<details><summary>결과 예시</summary><!-- fig:umath-10-activity-b --></details>
 
 ---
 

@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" role="img" aria-labelledby="t-cmech-3-vector-potential d-cmech-3-vector-potential">
+  <title id="t-cmech-3-vector-potential">그림 고전역학 3-11 대칭 게이지의 벡터 퍼텐셜과 자기장 속 양전하의 원 궤도</title>
+  <desc id="d-cmech-3-vector-potential">z 방향(종이에서 나오는 쪽) 균일한 자기장 B 속에서 xy 평면을 본 그림. 대칭 게이지의 벡터 퍼텐셜 A = ½B×r 은 원점 둘레를 반시계 방향으로 돌고 크기가 ½Bρ 로 원점에서 멀수록 크다(회색 화살표, 길이는 크기에 비례). 양전하의 원 궤도 두 개(같은 반지름, 모두 시계 방향): 원점이 중심인 원과 중심이 벗어난 원. 벗어난 원 위의 한 점에서 운동 운동량 mv, qA, 정준 운동량 p = mv + qA 를 계산해 그렸다(q = m = B = 1 단위).</desc>
+  <style>
+    .cmech-3-vp-ax{fill:none;stroke:var(--fig-ink);stroke-width:1.3}
+    .cmech-3-vp-tk{fill:none;stroke:var(--fig-ink);stroke-width:1}
+    .cmech-3-vp-gr{fill:none;stroke:var(--fig-line);stroke-width:0.7;stroke-dasharray:2 4}
+    .cmech-3-vp-t{font-size:13px;fill:var(--fig-ink)}
+    .cmech-3-vp-tb{font-size:14px;fill:var(--fig-ink);font-weight:600}
+    .cmech-3-vp-m{font-size:13px;fill:var(--fig-muted)}
+    .cmech-3-vp-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .cmech-3-vp-blue{fill:var(--fig-blue)} .cmech-3-vp-red{fill:var(--fig-red)} .cmech-3-vp-green{fill:var(--fig-green)}
+    .cmech-3-vp-amber{fill:var(--fig-amber)} .cmech-3-vp-violet{fill:var(--fig-violet)} .cmech-3-vp-teal{fill:var(--fig-teal)}
+    .cmech-3-vp-ink{fill:var(--fig-ink)} .cmech-3-vp-mut{fill:var(--fig-muted)}
+  </style>
+  <line x1="26.8" y1="236.0" x2="473.2" y2="236.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="250.0" y1="434.4" x2="250.0" y2="37.6" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2;stroke-linejoin:round;stroke-linecap:round"/>
+  <path d="M473.2 236.0 L465.8 239.0 L465.8 233.0 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <path d="M250.0 37.6 L253.0 45.0 L247.0 45.0 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <text x="469.2" y="254.0" text-anchor="middle" class="cmech-3-vp-tb"><tspan style="font-style:italic">x</tspan></text>
+  <text x="264.0" y="45.6" text-anchor="middle" class="cmech-3-vp-tb"><tspan style="font-style:italic">y</tspan></text>
+  <line x1="58.1" y1="272.3" x2="68.2" y2="306.0" style="stroke:var(--fig-muted);stroke-width:1.5;fill:none"/>
+  <path d="M69.9 311.3 L65.5 305.8 L70.5 304.4 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <line x1="64.0" y1="216.5" x2="64.0" y2="249.9" style="stroke:var(--fig-muted);stroke-width:1.5;fill:none"/>
+  <path d="M64.0 255.5 L61.4 249.0 L66.6 249.0 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <line x1="69.9" y1="160.7" x2="59.8" y2="194.4" style="stroke:var(--fig-muted);stroke-width:1.5;fill:none"/>
+  <path d="M58.1 199.7 L57.5 192.8 L62.5 194.2 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <line x1="114.3" y1="334.6" x2="134.0" y2="356.5" style="stroke:var(--fig-muted);stroke-width:1.5;fill:none"/>
+  <path d="M137.7 360.6 L131.4 357.5 L135.3 354.1 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <line x1="120.1" y1="278.8" x2="129.6" y2="299.7" style="stroke:var(--fig-muted);stroke-width:1.5;fill:none"/>
+  <path d="M131.9 304.8 L126.8 300.0 L131.6 297.8 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <line x1="126.0" y1="223.0" x2="126.0" y2="243.4" style="stroke:var(--fig-muted);stroke-width:1.5;fill:none"/>
+  <path d="M126.0 249.0 L123.4 242.5 L128.6 242.5 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <line x1="131.9" y1="167.2" x2="122.4" y2="188.1" style="stroke:var(--fig-muted);stroke-width:1.5;fill:none"/>
+  <path d="M120.1 193.2 L120.4 186.2 L125.2 188.4 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <line x1="137.7" y1="111.4" x2="118.0" y2="133.3" style="stroke:var(--fig-muted);stroke-width:1.5;fill:none"/>
+  <path d="M114.3 137.4 L116.7 130.9 L120.6 134.3 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <line x1="170.4" y1="396.9" x2="200.3" y2="408.0" style="stroke:var(--fig-muted);stroke-width:1.5;fill:none"/>
+  <path d="M205.6 409.9 L198.6 410.1 L200.4 405.2 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <line x1="176.3" y1="341.1" x2="194.8" y2="351.4" style="stroke:var(--fig-muted);stroke-width:1.5;fill:none"/>
+  <path d="M199.7 354.1 L192.8 353.2 L195.3 348.7 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <line x1="182.1" y1="285.3" x2="190.1" y2="294.1" style="stroke:var(--fig-muted);stroke-width:1.5;fill:none"/>
+  <path d="M193.9 298.3 L187.6 295.2 L191.4 291.7 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <line x1="188.0" y1="229.5" x2="188.0" y2="236.9" style="stroke:var(--fig-muted);stroke-width:1.5;fill:none"/>
+  <path d="M188.0 242.5 L185.4 236.0 L190.6 236.0 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <line x1="193.9" y1="173.7" x2="185.9" y2="182.5" style="stroke:var(--fig-muted);stroke-width:1.5;fill:none"/>
+  <path d="M182.1 186.7 L184.6 180.1 L188.4 183.6 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <line x1="199.7" y1="117.9" x2="181.2" y2="128.2" style="stroke:var(--fig-muted);stroke-width:1.5;fill:none"/>
+  <path d="M176.3 130.9 L180.7 125.5 L183.2 130.0 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <line x1="205.6" y1="62.1" x2="175.7" y2="73.2" style="stroke:var(--fig-muted);stroke-width:1.5;fill:none"/>
+  <path d="M170.4 75.1 L175.6 70.4 L177.4 75.3 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <line x1="232.4" y1="403.4" x2="262.0" y2="403.4" style="stroke:var(--fig-muted);stroke-width:1.5;fill:none"/>
+  <path d="M267.6 403.4 L261.1 406.0 L261.1 400.8 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <line x1="238.3" y1="347.6" x2="256.1" y2="347.6" style="stroke:var(--fig-muted);stroke-width:1.5;fill:none"/>
+  <path d="M261.7 347.6 L255.2 350.2 L255.2 345.0 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <line x1="244.1" y1="291.8" x2="250.3" y2="291.8" style="stroke:var(--fig-muted);stroke-width:1.5;fill:none"/>
+  <path d="M255.9 291.8 L249.4 294.4 L249.4 289.2 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <line x1="255.9" y1="180.2" x2="249.7" y2="180.2" style="stroke:var(--fig-muted);stroke-width:1.5;fill:none"/>
+  <path d="M244.1 180.2 L250.6 177.6 L250.6 182.8 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <line x1="261.7" y1="124.4" x2="243.9" y2="124.4" style="stroke:var(--fig-muted);stroke-width:1.5;fill:none"/>
+  <path d="M238.3 124.4 L244.8 121.8 L244.8 127.0 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <line x1="267.6" y1="68.6" x2="238.0" y2="68.6" style="stroke:var(--fig-muted);stroke-width:1.5;fill:none"/>
+  <path d="M232.4 68.6 L238.9 66.0 L238.9 71.2 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <line x1="294.4" y1="409.9" x2="324.3" y2="398.8" style="stroke:var(--fig-muted);stroke-width:1.5;fill:none"/>
+  <path d="M329.6 396.9 L324.4 401.6 L322.6 396.7 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <line x1="300.3" y1="354.1" x2="318.8" y2="343.8" style="stroke:var(--fig-muted);stroke-width:1.5;fill:none"/>
+  <path d="M323.7 341.1 L319.3 346.5 L316.8 342.0 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <line x1="306.1" y1="298.3" x2="314.1" y2="289.5" style="stroke:var(--fig-muted);stroke-width:1.5;fill:none"/>
+  <path d="M317.9 285.3 L315.4 291.9 L311.6 288.4 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <line x1="312.0" y1="242.5" x2="312.0" y2="235.1" style="stroke:var(--fig-muted);stroke-width:1.5;fill:none"/>
+  <path d="M312.0 229.5 L314.6 236.0 L309.4 236.0 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <line x1="317.9" y1="186.7" x2="309.9" y2="177.9" style="stroke:var(--fig-muted);stroke-width:1.5;fill:none"/>
+  <path d="M306.1 173.7 L312.4 176.8 L308.6 180.3 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <line x1="323.7" y1="130.9" x2="305.2" y2="120.6" style="stroke:var(--fig-muted);stroke-width:1.5;fill:none"/>
+  <path d="M300.3 117.9 L307.2 118.8 L304.7 123.3 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <line x1="329.6" y1="75.1" x2="299.7" y2="64.0" style="stroke:var(--fig-muted);stroke-width:1.5;fill:none"/>
+  <path d="M294.4 62.1 L301.4 61.9 L299.6 66.8 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <line x1="362.3" y1="360.6" x2="382.0" y2="338.7" style="stroke:var(--fig-muted);stroke-width:1.5;fill:none"/>
+  <path d="M385.7 334.6 L383.3 341.1 L379.4 337.7 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <line x1="368.1" y1="304.8" x2="377.6" y2="283.9" style="stroke:var(--fig-muted);stroke-width:1.5;fill:none"/>
+  <path d="M379.9 278.8 L379.6 285.8 L374.8 283.6 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <line x1="374.0" y1="249.0" x2="374.0" y2="228.6" style="stroke:var(--fig-muted);stroke-width:1.5;fill:none"/>
+  <path d="M374.0 223.0 L376.6 229.5 L371.4 229.5 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <line x1="379.9" y1="193.2" x2="370.4" y2="172.3" style="stroke:var(--fig-muted);stroke-width:1.5;fill:none"/>
+  <path d="M368.1 167.2 L373.2 172.0 L368.4 174.2 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <line x1="385.7" y1="137.4" x2="366.0" y2="115.5" style="stroke:var(--fig-muted);stroke-width:1.5;fill:none"/>
+  <path d="M362.3 111.4 L368.6 114.5 L364.7 117.9 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <line x1="430.1" y1="311.3" x2="440.2" y2="277.6" style="stroke:var(--fig-muted);stroke-width:1.5;fill:none"/>
+  <path d="M441.9 272.3 L442.5 279.2 L437.5 277.8 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <line x1="436.0" y1="255.5" x2="436.0" y2="222.1" style="stroke:var(--fig-muted);stroke-width:1.5;fill:none"/>
+  <path d="M436.0 216.5 L438.6 223.0 L433.4 223.0 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <line x1="441.9" y1="199.7" x2="431.8" y2="166.0" style="stroke:var(--fig-muted);stroke-width:1.5;fill:none"/>
+  <path d="M430.1 160.7 L434.5 166.2 L429.5 167.6 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <circle cx="250.0" cy="236.0" r="62.0" style="fill:none;stroke:var(--fig-blue);stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round"/>
+  <path d="M254.0 174.0 L243.8 178.1 L243.8 169.9 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <circle cx="250.0" cy="236.0" r="2.5" style="fill:var(--fig-blue);stroke:none;stroke-width:1.2;stroke-linejoin:round"/>
+  <circle cx="364.7" cy="155.4" r="62.0" style="fill:none;stroke:var(--fig-red);stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round"/>
+  <path d="M368.7 93.4 L358.5 97.5 L358.5 89.3 Z" style="fill:var(--fig-red);stroke:none"/>
+  <circle cx="364.7" cy="155.4" r="2.5" style="fill:var(--fig-red);stroke:none;stroke-width:1.2;stroke-linejoin:round"/>
+  <line x1="426.7" y1="155.4" x2="426.7" y2="206.3" style="stroke:var(--fig-blue);stroke-width:2.6;fill:none"/>
+  <path d="M426.7 214.3 L423.0 205.0 L430.4 205.0 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <text x="434.7" y="220.3" class="cmech-3-vp-tb cmech-3-vp-halo" style="fill:var(--fig-blue)"><tspan style="font-style:italic">m</tspan><tspan style="font-weight:700">v</tspan></text>
+  <line x1="426.7" y1="155.4" x2="391.7" y2="78.7" style="stroke:var(--fig-green);stroke-width:2.6;fill:none"/>
+  <path d="M388.4 71.5 L395.6 78.4 L388.9 81.5 Z" style="fill:var(--fig-green);stroke:none"/>
+  <text x="394.4" y="65.5" class="cmech-3-vp-tb cmech-3-vp-halo" style="fill:var(--fig-green)"><tspan style="font-style:italic">q</tspan><tspan style="font-weight:700">A</tspan></text>
+  <line x1="426.7" y1="155.4" x2="395.1" y2="134.7" style="stroke:var(--fig-violet);stroke-width:2.6;fill:none"/>
+  <path d="M388.4 130.4 L398.2 132.3 L394.2 138.6 Z" style="fill:var(--fig-violet);stroke:none"/>
+  <text x="364.4" y="124.4" class="cmech-3-vp-tb cmech-3-vp-halo" style="fill:var(--fig-violet)"><tspan style="font-weight:700">p</tspan></text>
+  <circle cx="426.7" cy="155.4" r="4.5" style="fill:var(--fig-ink);stroke:var(--fig-paper);stroke-width:1.2;stroke-linejoin:round"/>
+  <circle cx="30.0" cy="26.0" r="10" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round"/>
+  <circle cx="30.0" cy="26.0" r="2.4" style="fill:var(--fig-ink);stroke:none;stroke-width:1.2;stroke-linejoin:round"/>
+  <text x="46.0" y="31.0" class="cmech-3-vp-t cmech-3-vp-halo"><tspan style="font-weight:700">B</tspan> (종이에서 나옴)</text>
+  <text x="500.0" y="70.0" class="cmech-3-vp-t">회색: <tspan style="font-weight:700">A</tspan> = ½<tspan style="font-weight:700">B</tspan>×<tspan style="font-weight:700">r</tspan></text>
+  <text x="500.0" y="92.0" class="cmech-3-vp-m">(반시계 방향, 크기 ½<tspan style="font-style:italic">B</tspan>ρ)</text>
+  <text x="500.0" y="130.0" class="cmech-3-vp-t">파랑·빨강: 양전하의 원 궤도</text>
+  <text x="500.0" y="152.0" class="cmech-3-vp-m">(모두 시계 방향)</text>
+  <text x="500.0" y="196.0" class="cmech-3-vp-tb">정준 운동량 <tspan style="font-weight:700">p</tspan> = <tspan style="font-style:italic">m</tspan><tspan style="font-weight:700">v</tspan> + <tspan style="font-style:italic">q</tspan><tspan style="font-weight:700">A</tspan> 와</text>
+  <text x="500.0" y="218.0" class="cmech-3-vp-tb">운동 운동량 <tspan style="font-style:italic">m</tspan><tspan style="font-weight:700">v</tspan> 는 다르다</text>
+  <text x="500.0" y="256.0" class="cmech-3-vp-m">게이지를 바꾸면 <tspan style="font-weight:700">A</tspan> 와 <tspan style="font-weight:700">p</tspan> 는 바뀌지만</text>
+  <text x="500.0" y="276.0" class="cmech-3-vp-m"><tspan style="font-style:italic">m</tspan><tspan style="font-weight:700">v</tspan> 와 궤도는 그대로이다</text>
+</svg>

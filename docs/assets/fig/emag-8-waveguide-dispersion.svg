@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" role="img" aria-labelledby="t-emag-8-waveguide-dispersion d-emag-8-waveguide-dispersion">
+  <title id="t-emag-8-waveguide-dispersion">그림 전자기학 8-11 X 대역 직사각 도파관의 분산 곡선</title>
+  <desc id="d-emag-8-waveguide-dispersion">a = 22.86 mm, b = 10.16 mm 인 도파관에서 모드마다 f = √(fc² + (ck/2π)²)를 그렸다. TE10(6.56 GHz), TE20(13.11 GHz), TE01(14.75 GHz), TE11·TM11(16.15 GHz). 모든 곡선은 큰 k 에서 빛의 선(점선)에 다가간다. 6.56~13.11 GHz 는 TE10 만 진행하는 단일 모드 대역이고, 10 GHz 에서 k = 158 rad/m 이다.</desc>
+  <style>
+    .e8wd-ax{stroke:var(--fig-ink);stroke-width:1.4;fill:none}
+    .e8wd-grid{stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:3 4;fill:none}
+    .e8wd-t{font-size:14px;fill:var(--fig-ink)}
+    .e8wd-s{font-size:13px;fill:var(--fig-muted)}
+    .e8wd-b{font-size:14px;fill:var(--fig-ink);font-weight:700}
+    .e8wd-tk{stroke:var(--fig-ink);stroke-width:1.2}
+    .e8wd-ink{stroke:var(--fig-ink);stroke-width:2.2;fill:none}
+    .e8wd-inkd{stroke:var(--fig-ink);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e8wd-inkth{stroke:var(--fig-ink);stroke-width:1.2;fill:none}
+    .e8wd-fink{fill:var(--fig-ink);stroke:none}
+    .e8wd-tink{font-size:14px;fill:var(--fig-ink)}
+    .e8wd-muted{stroke:var(--fig-muted);stroke-width:2.2;fill:none}
+    .e8wd-mutedd{stroke:var(--fig-muted);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e8wd-mutedth{stroke:var(--fig-muted);stroke-width:1.2;fill:none}
+    .e8wd-fmuted{fill:var(--fig-muted);stroke:none}
+    .e8wd-tmuted{font-size:14px;fill:var(--fig-muted)}
+    .e8wd-line{stroke:var(--fig-line);stroke-width:2.2;fill:none}
+    .e8wd-lined{stroke:var(--fig-line);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e8wd-lineth{stroke:var(--fig-line);stroke-width:1.2;fill:none}
+    .e8wd-fline{fill:var(--fig-line);stroke:none}
+    .e8wd-tline{font-size:14px;fill:var(--fig-line)}
+    .e8wd-blue{stroke:var(--fig-blue);stroke-width:2.2;fill:none}
+    .e8wd-blued{stroke:var(--fig-blue);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e8wd-blueth{stroke:var(--fig-blue);stroke-width:1.2;fill:none}
+    .e8wd-fblue{fill:var(--fig-blue);stroke:none}
+    .e8wd-tblue{font-size:14px;fill:var(--fig-blue)}
+    .e8wd-red{stroke:var(--fig-red);stroke-width:2.2;fill:none}
+    .e8wd-redd{stroke:var(--fig-red);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e8wd-redth{stroke:var(--fig-red);stroke-width:1.2;fill:none}
+    .e8wd-fred{fill:var(--fig-red);stroke:none}
+    .e8wd-tred{font-size:14px;fill:var(--fig-red)}
+    .e8wd-green{stroke:var(--fig-green);stroke-width:2.2;fill:none}
+    .e8wd-greend{stroke:var(--fig-green);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e8wd-greenth{stroke:var(--fig-green);stroke-width:1.2;fill:none}
+    .e8wd-fgreen{fill:var(--fig-green);stroke:none}
+    .e8wd-tgreen{font-size:14px;fill:var(--fig-green)}
+    .e8wd-amber{stroke:var(--fig-amber);stroke-width:2.2;fill:none}
+    .e8wd-amberd{stroke:var(--fig-amber);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e8wd-amberth{stroke:var(--fig-amber);stroke-width:1.2;fill:none}
+    .e8wd-famber{fill:var(--fig-amber);stroke:none}
+    .e8wd-tamber{font-size:14px;fill:var(--fig-amber)}
+    .e8wd-violet{stroke:var(--fig-violet);stroke-width:2.2;fill:none}
+    .e8wd-violetd{stroke:var(--fig-violet);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e8wd-violetth{stroke:var(--fig-violet);stroke-width:1.2;fill:none}
+    .e8wd-fviolet{fill:var(--fig-violet);stroke:none}
+    .e8wd-tviolet{font-size:14px;fill:var(--fig-violet)}
+    .e8wd-teal{stroke:var(--fig-teal);stroke-width:2.2;fill:none}
+    .e8wd-teald{stroke:var(--fig-teal);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e8wd-tealth{stroke:var(--fig-teal);stroke-width:1.2;fill:none}
+    .e8wd-fteal{fill:var(--fig-teal);stroke:none}
+    .e8wd-tteal{font-size:14px;fill:var(--fig-teal)}
+    .e8wd-accent{stroke:var(--fig-accent);stroke-width:2.2;fill:none}
+    .e8wd-accentd{stroke:var(--fig-accent);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e8wd-accentth{stroke:var(--fig-accent);stroke-width:1.2;fill:none}
+    .e8wd-faccent{fill:var(--fig-accent);stroke:none}
+    .e8wd-taccent{font-size:14px;fill:var(--fig-accent)}
+    .e8wd-softblue{fill:var(--fig-soft-blue);stroke:none}
+    .e8wd-softred{fill:var(--fig-soft-red);stroke:none}
+    .e8wd-softgreen{fill:var(--fig-soft-green);stroke:none}
+    .e8wd-softamber{fill:var(--fig-soft-amber);stroke:none}
+    .e8wd-softviolet{fill:var(--fig-soft-violet);stroke:none}
+    .e8wd-softteal{fill:var(--fig-soft-teal);stroke:none}
+    .e8wd-panel{fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1}
+    .e8wd-paper{fill:var(--fig-paper);stroke:none}
+    .e8wd-dash{stroke:var(--fig-muted);stroke-width:1.3;stroke-dasharray:5 4;fill:none}
+    .e8wd-pt{fill:var(--fig-ink);stroke:var(--fig-paper);stroke-width:1.5}
+    .e8wd-inkdot{stroke:var(--fig-ink);stroke-width:1;stroke-dasharray:2 3;fill:none}
+  </style>
+  <rect x="80" y="147.1" width="500" height="111.5" class="e8wd-softamber"/>
+  <line x1="80" y1="370" x2="580" y2="370" class="e8wd-grid"/>
+  <line x1="80" y1="285" x2="580" y2="285" class="e8wd-grid"/>
+  <line x1="80" y1="200" x2="580" y2="200" class="e8wd-grid"/>
+  <line x1="80" y1="115" x2="580" y2="115" class="e8wd-grid"/>
+  <line x1="80" y1="30" x2="580" y2="30" class="e8wd-grid"/>
+  <path d="M80 30 L80 370 L580 370" class="e8wd-ax"/>
+  <line x1="80" y1="370" x2="80" y2="375" class="e8wd-tk"/>
+  <text x="80" y="389" text-anchor="middle" class="e8wd-s">0</text>
+  <line x1="163.3" y1="370" x2="163.3" y2="375" class="e8wd-tk"/>
+  <text x="163.3" y="389" text-anchor="middle" class="e8wd-s">100</text>
+  <line x1="246.7" y1="370" x2="246.7" y2="375" class="e8wd-tk"/>
+  <text x="246.7" y="389" text-anchor="middle" class="e8wd-s">200</text>
+  <line x1="330" y1="370" x2="330" y2="375" class="e8wd-tk"/>
+  <text x="330" y="389" text-anchor="middle" class="e8wd-s">300</text>
+  <line x1="413.3" y1="370" x2="413.3" y2="375" class="e8wd-tk"/>
+  <text x="413.3" y="389" text-anchor="middle" class="e8wd-s">400</text>
+  <line x1="496.7" y1="370" x2="496.7" y2="375" class="e8wd-tk"/>
+  <text x="496.7" y="389" text-anchor="middle" class="e8wd-s">500</text>
+  <line x1="580" y1="370" x2="580" y2="375" class="e8wd-tk"/>
+  <text x="580" y="389" text-anchor="middle" class="e8wd-s">600</text>
+  <line x1="75" y1="370" x2="80" y2="370" class="e8wd-tk"/>
+  <text x="72" y="374.5" text-anchor="end" class="e8wd-s">0</text>
+  <line x1="75" y1="285" x2="80" y2="285" class="e8wd-tk"/>
+  <text x="72" y="289.5" text-anchor="end" class="e8wd-s">5</text>
+  <line x1="75" y1="200" x2="80" y2="200" class="e8wd-tk"/>
+  <text x="72" y="204.5" text-anchor="end" class="e8wd-s">10</text>
+  <line x1="75" y1="115" x2="80" y2="115" class="e8wd-tk"/>
+  <text x="72" y="119.5" text-anchor="end" class="e8wd-s">15</text>
+  <line x1="75" y1="30" x2="80" y2="30" class="e8wd-tk"/>
+  <text x="72" y="34.5" text-anchor="end" class="e8wd-s">20</text>
+  <text x="330" y="406" text-anchor="middle" class="e8wd-t"><tspan font-style="italic">k</tspan> (rad/m)</text>
+  <text x="36" y="200" text-anchor="middle" transform="rotate(-90 36 200)" class="e8wd-t"><tspan font-style="italic">f</tspan> (GHz)</text>
+  <path d="M80 258.5 L92.5 257.9 L105.9 255.7 L119.2 252.2 L132.6 247.3 L146.8 241 L162.6 232.5 L178.5 223 L196 211.3 L215.2 197.5 L235.3 182.2 L257.8 164.1 L282.8 143.3 L309.5 120.3 L339.6 93.8 L409.7 30.3" class="e8wd-red"/>
+  <line x1="79" y1="258.5" x2="88" y2="258.5" class="e8wd-red"/>
+  <text x="590" y="263.5" class="e8wd-tred">TE₁₀ 6.56 GHz</text>
+  <path d="M80 147.1 L94.2 146.6 L108.4 145.3 L122.6 143.2 L136.8 140.3 L151 136.6 L166 131.9 L181 126.3 L196.9 119.7 L212.7 112.3 L229.4 103.8 L246.9 94.1 L264.5 83.7 L282.8 72.2 L302 59.5 L322.1 45.6 L342.9 30.6" class="e8wd-blue"/>
+  <line x1="79" y1="147.1" x2="88" y2="147.1" class="e8wd-blue"/>
+  <text x="590" y="152.1" class="e8wd-tblue">TE₂₀ 13.11 GHz</text>
+  <path d="M80 119.2 L93.4 118.8 L106.7 117.8 L120.1 116.2 L133.4 113.8 L146.8 110.9 L160.1 107.3 L174.3 102.9 L188.5 97.8 L202.7 92.2 L217.7 85.6 L232.8 78.4 L248.6 70.3 L264.5 61.5 L281.2 51.8 L297.9 41.5 L315.4 30.3" class="e8wd-green"/>
+  <line x1="79" y1="119.2" x2="88" y2="119.2" class="e8wd-green"/>
+  <text x="590" y="124.2" class="e8wd-tgreen">TE₀₁ 14.75 GHz</text>
+  <path d="M80 95.5 L91.7 95.3 L103.4 94.6 L115.1 93.4 L127.6 91.6 L139.3 89.5 L151.8 86.8 L164.3 83.5 L176.8 79.8 L189.3 75.6 L201.9 71 L215.2 65.6 L228.6 59.8 L256.1 46.4 L285.3 30.5" class="e8wd-violet"/>
+  <line x1="79" y1="95.5" x2="88" y2="95.5" class="e8wd-violet"/>
+  <text x="590" y="100.5" class="e8wd-tviolet">TE₁₁·TM₁₁ 16.15 GHz</text>
+  <path d="M80 370 L428.9 30.4" class="e8wd-dash"/>
+  <text x="419.3" y="61.5" class="e8wd-s">빛의 선 <tspan font-style="italic">f</tspan> = <tspan font-style="italic">ck</tspan>/2π</text>
+  <text x="571.7" y="207.8" text-anchor="end" class="e8wd-tamber">단일 모드 대역</text>
+  <text x="590" y="44" class="e8wd-s">차단 진동수</text>
+  <line x1="80" y1="200" x2="211.9" y2="200" class="e8wd-inkdot"/>
+  <line x1="211.9" y1="200" x2="211.9" y2="370" class="e8wd-inkdot"/>
+  <circle cx="211.9" cy="200" r="5" class="e8wd-pt"/>
+  <text x="221.9" y="218" class="e8wd-t">10 GHz, <tspan font-style="italic">k</tspan> = 158 rad/m</text>
+  <text x="88" y="47" class="e8wd-s"><tspan font-style="italic">a</tspan> = 22.86 mm, <tspan font-style="italic">b</tspan> = 10.16 mm</text>
+</svg>

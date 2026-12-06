@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t-emag-3-field-line-refraction d-emag-3-field-line-refraction">
+  <title id="t-emag-3-field-line-refraction">그림 전자기학 3-8 예제 7의 장선 굴절</title>
+  <desc id="d-emag-3-field-line-refraction">아래 유리(εr = 5.0)에서 법선과 60°를 이루던 장선이 경계면을 지나 공기 쪽에서 법선과 19°를 이룬다. 공기 쪽 장이 약 2.6 배 세므로 장선 간격이 좁고, 유리에서 올라온 장선 사이사이의 공기 쪽 장선은 경계면의 + 속박 전하(σb)에서 새로 시작한다. 장선 간격은 장의 세기에 반비례하게 그렸다.</desc>
+  <style>
+    .e3rf-ax{fill:none;stroke:var(--fig-ink);stroke-width:1.3}
+    .e3rf-tk{fill:none;stroke:var(--fig-ink);stroke-width:1}
+    .e3rf-gr{fill:none;stroke:var(--fig-line);stroke-width:0.7;stroke-dasharray:2 4}
+    .e3rf-t{font-size:13px;fill:var(--fig-ink)}
+    .e3rf-tb{font-size:14px;fill:var(--fig-ink);font-weight:600}
+    .e3rf-m{font-size:13px;fill:var(--fig-muted)}
+    .e3rf-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .e3rf-blue{fill:var(--fig-blue)} .e3rf-red{fill:var(--fig-red)} .e3rf-green{fill:var(--fig-green)}
+    .e3rf-amber{fill:var(--fig-amber)} .e3rf-violet{fill:var(--fig-violet)} .e3rf-teal{fill:var(--fig-teal)}
+    .e3rf-ink{fill:var(--fig-ink)} .e3rf-mut{fill:var(--fig-muted)}
+    .e3rf-L{font-size:15px;fill:var(--fig-ink)}
+    .e3rf-Lb{font-size:15px;fill:var(--fig-ink);font-weight:700}
+    .e3rf-Lm{font-size:14px;fill:var(--fig-muted)}
+    .e3rf-Lr{font-size:15px;fill:var(--fig-red)}
+    .e3rf-Lbl{font-size:15px;fill:var(--fig-blue)}
+    .e3rf-Lg{font-size:15px;fill:var(--fig-green)}
+    .e3rf-La{font-size:15px;fill:var(--fig-amber)}
+    .e3rf-Lv{font-size:15px;fill:var(--fig-violet)}
+    .e3rf-Lt{font-size:15px;fill:var(--fig-teal)}
+    .e3rf-pm{font-size:16px;font-weight:700}
+  </style>
+  <rect x="10" y="210" width="510" height="180" style="fill:var(--fig-line);fill-opacity:0.35;stroke:none"/>
+  <line x1="10.0" y1="210.0" x2="520.0" y2="210.0" style="stroke:var(--fig-ink);stroke-width:1.6;fill:none"/>
+  <text x="20.0" y="378.0" class="e3rf-Lb">유리 <tspan style="font-style:italic">ε</tspan><tspan style="font-size:72%" baseline-shift="sub">r</tspan> = 5.0</text>
+  <text x="20.0" y="48.0" class="e3rf-Lb">공기 <tspan style="font-style:italic">ε</tspan><tspan style="font-size:72%" baseline-shift="sub">r</tspan> = 1</text>
+  <path d="M10.0 267.7 L110.0 210.0" style="fill:none;stroke:var(--fig-teal);stroke-width:2;stroke-linejoin:round"/>
+  <path d="M73.9 230.8 L67.7 238.7 L64.0 232.3 Z" style="fill:var(--fig-teal);stroke:none"/>
+  <path d="M10.0 328.4 L215.0 210.0" style="fill:none;stroke:var(--fig-teal);stroke-width:2;stroke-linejoin:round"/>
+  <path d="M136.9 255.1 L130.7 262.9 L127.0 256.5 Z" style="fill:var(--fig-teal);stroke:none"/>
+  <path d="M10.0 389.0 L320.0 210.0" style="fill:none;stroke:var(--fig-teal);stroke-width:2;stroke-linejoin:round"/>
+  <path d="M199.9 279.3 L193.7 287.2 L190.0 280.8 Z" style="fill:var(--fig-teal);stroke:none"/>
+  <path d="M110.0 210.0 L172.4 30.0" style="fill:none;stroke:var(--fig-teal);stroke-width:2;stroke-linejoin:round"/>
+  <path d="M145.6 107.2 L146.0 116.2 L139.7 114.0 Z" style="fill:var(--fig-teal);stroke:none"/>
+  <path d="M131.0 210.0 L193.4 30.0" style="fill:none;stroke:var(--fig-teal);stroke-width:1.5;stroke-linejoin:round"/>
+  <path d="M166.6 107.2 L167.0 116.2 L160.7 114.0 Z" style="fill:var(--fig-teal);stroke:none"/>
+  <path d="M152.0 210.0 L214.4 30.0" style="fill:none;stroke:var(--fig-teal);stroke-width:1.5;stroke-linejoin:round"/>
+  <path d="M187.6 107.2 L188.0 116.2 L181.7 114.0 Z" style="fill:var(--fig-teal);stroke:none"/>
+  <path d="M173.0 210.0 L235.4 30.0" style="fill:none;stroke:var(--fig-teal);stroke-width:1.5;stroke-linejoin:round"/>
+  <path d="M208.6 107.2 L209.0 116.2 L202.7 114.0 Z" style="fill:var(--fig-teal);stroke:none"/>
+  <path d="M194.0 210.0 L256.4 30.0" style="fill:none;stroke:var(--fig-teal);stroke-width:1.5;stroke-linejoin:round"/>
+  <path d="M229.6 107.2 L230.0 116.2 L223.7 114.0 Z" style="fill:var(--fig-teal);stroke:none"/>
+  <path d="M215.0 210.0 L277.4 30.0" style="fill:none;stroke:var(--fig-teal);stroke-width:2;stroke-linejoin:round"/>
+  <path d="M250.6 107.2 L251.0 116.2 L244.7 114.0 Z" style="fill:var(--fig-teal);stroke:none"/>
+  <path d="M236.0 210.0 L298.4 30.0" style="fill:none;stroke:var(--fig-teal);stroke-width:1.5;stroke-linejoin:round"/>
+  <path d="M271.6 107.2 L272.0 116.2 L265.7 114.0 Z" style="fill:var(--fig-teal);stroke:none"/>
+  <path d="M257.0 210.0 L319.4 30.0" style="fill:none;stroke:var(--fig-teal);stroke-width:1.5;stroke-linejoin:round"/>
+  <path d="M292.6 107.2 L293.0 116.2 L286.7 114.0 Z" style="fill:var(--fig-teal);stroke:none"/>
+  <path d="M278.0 210.0 L340.4 30.0" style="fill:none;stroke:var(--fig-teal);stroke-width:1.5;stroke-linejoin:round"/>
+  <path d="M313.6 107.2 L314.0 116.2 L307.7 114.0 Z" style="fill:var(--fig-teal);stroke:none"/>
+  <path d="M299.0 210.0 L361.4 30.0" style="fill:none;stroke:var(--fig-teal);stroke-width:1.5;stroke-linejoin:round"/>
+  <path d="M334.6 107.2 L335.0 116.2 L328.7 114.0 Z" style="fill:var(--fig-teal);stroke:none"/>
+  <path d="M320.0 210.0 L382.4 30.0" style="fill:none;stroke:var(--fig-teal);stroke-width:2;stroke-linejoin:round"/>
+  <path d="M355.6 107.2 L356.0 116.2 L349.7 114.0 Z" style="fill:var(--fig-teal);stroke:none"/>
+  <path d="M341.0 210.0 L403.4 30.0" style="fill:none;stroke:var(--fig-teal);stroke-width:1.5;stroke-linejoin:round"/>
+  <path d="M376.6 107.2 L377.0 116.2 L370.7 114.0 Z" style="fill:var(--fig-teal);stroke:none"/>
+  <path d="M362.0 210.0 L424.4 30.0" style="fill:none;stroke:var(--fig-teal);stroke-width:1.5;stroke-linejoin:round"/>
+  <path d="M397.6 107.2 L398.0 116.2 L391.7 114.0 Z" style="fill:var(--fig-teal);stroke:none"/>
+  <path d="M383.0 210.0 L445.4 30.0" style="fill:none;stroke:var(--fig-teal);stroke-width:1.5;stroke-linejoin:round"/>
+  <path d="M418.6 107.2 L419.0 116.2 L412.7 114.0 Z" style="fill:var(--fig-teal);stroke:none"/>
+  <path d="M404.0 210.0 L466.4 30.0" style="fill:none;stroke:var(--fig-teal);stroke-width:1.5;stroke-linejoin:round"/>
+  <path d="M439.6 107.2 L440.0 116.2 L433.7 114.0 Z" style="fill:var(--fig-teal);stroke:none"/>
+  <line x1="106.0" y1="219.0" x2="114.0" y2="219.0" style="stroke:var(--fig-red);stroke-width:1.8;fill:none"/>
+  <line x1="110.0" y1="215.0" x2="110.0" y2="223.0" style="stroke:var(--fig-red);stroke-width:1.8;fill:none"/>
+  <line x1="127.0" y1="219.0" x2="135.0" y2="219.0" style="stroke:var(--fig-red);stroke-width:1.8;fill:none"/>
+  <line x1="131.0" y1="215.0" x2="131.0" y2="223.0" style="stroke:var(--fig-red);stroke-width:1.8;fill:none"/>
+  <line x1="148.0" y1="219.0" x2="156.0" y2="219.0" style="stroke:var(--fig-red);stroke-width:1.8;fill:none"/>
+  <line x1="152.0" y1="215.0" x2="152.0" y2="223.0" style="stroke:var(--fig-red);stroke-width:1.8;fill:none"/>
+  <line x1="169.0" y1="219.0" x2="177.0" y2="219.0" style="stroke:var(--fig-red);stroke-width:1.8;fill:none"/>
+  <line x1="173.0" y1="215.0" x2="173.0" y2="223.0" style="stroke:var(--fig-red);stroke-width:1.8;fill:none"/>
+  <line x1="190.0" y1="219.0" x2="198.0" y2="219.0" style="stroke:var(--fig-red);stroke-width:1.8;fill:none"/>
+  <line x1="194.0" y1="215.0" x2="194.0" y2="223.0" style="stroke:var(--fig-red);stroke-width:1.8;fill:none"/>
+  <line x1="211.0" y1="219.0" x2="219.0" y2="219.0" style="stroke:var(--fig-red);stroke-width:1.8;fill:none"/>
+  <line x1="215.0" y1="215.0" x2="215.0" y2="223.0" style="stroke:var(--fig-red);stroke-width:1.8;fill:none"/>
+  <line x1="232.0" y1="219.0" x2="240.0" y2="219.0" style="stroke:var(--fig-red);stroke-width:1.8;fill:none"/>
+  <line x1="236.0" y1="215.0" x2="236.0" y2="223.0" style="stroke:var(--fig-red);stroke-width:1.8;fill:none"/>
+  <line x1="253.0" y1="219.0" x2="261.0" y2="219.0" style="stroke:var(--fig-red);stroke-width:1.8;fill:none"/>
+  <line x1="257.0" y1="215.0" x2="257.0" y2="223.0" style="stroke:var(--fig-red);stroke-width:1.8;fill:none"/>
+  <line x1="274.0" y1="219.0" x2="282.0" y2="219.0" style="stroke:var(--fig-red);stroke-width:1.8;fill:none"/>
+  <line x1="278.0" y1="215.0" x2="278.0" y2="223.0" style="stroke:var(--fig-red);stroke-width:1.8;fill:none"/>
+  <line x1="295.0" y1="219.0" x2="303.0" y2="219.0" style="stroke:var(--fig-red);stroke-width:1.8;fill:none"/>
+  <line x1="299.0" y1="215.0" x2="299.0" y2="223.0" style="stroke:var(--fig-red);stroke-width:1.8;fill:none"/>
+  <line x1="316.0" y1="219.0" x2="324.0" y2="219.0" style="stroke:var(--fig-red);stroke-width:1.8;fill:none"/>
+  <line x1="320.0" y1="215.0" x2="320.0" y2="223.0" style="stroke:var(--fig-red);stroke-width:1.8;fill:none"/>
+  <line x1="337.0" y1="219.0" x2="345.0" y2="219.0" style="stroke:var(--fig-red);stroke-width:1.8;fill:none"/>
+  <line x1="341.0" y1="215.0" x2="341.0" y2="223.0" style="stroke:var(--fig-red);stroke-width:1.8;fill:none"/>
+  <line x1="358.0" y1="219.0" x2="366.0" y2="219.0" style="stroke:var(--fig-red);stroke-width:1.8;fill:none"/>
+  <line x1="362.0" y1="215.0" x2="362.0" y2="223.0" style="stroke:var(--fig-red);stroke-width:1.8;fill:none"/>
+  <line x1="379.0" y1="219.0" x2="387.0" y2="219.0" style="stroke:var(--fig-red);stroke-width:1.8;fill:none"/>
+  <line x1="383.0" y1="215.0" x2="383.0" y2="223.0" style="stroke:var(--fig-red);stroke-width:1.8;fill:none"/>
+  <line x1="400.0" y1="219.0" x2="408.0" y2="219.0" style="stroke:var(--fig-red);stroke-width:1.8;fill:none"/>
+  <line x1="404.0" y1="215.0" x2="404.0" y2="223.0" style="stroke:var(--fig-red);stroke-width:1.8;fill:none"/>
+  <text x="418.0" y="224.0" class="e3rf-Lr"><tspan style="font-style:italic">σ</tspan><tspan style="font-size:72%" baseline-shift="sub">b</tspan></text>
+  <line x1="215.0" y1="90.0" x2="215.0" y2="330.0" style="stroke:var(--fig-muted);stroke-width:1.2;stroke-dasharray:5 4;fill:none"/>
+  <text x="219.0" y="346.0" text-anchor="middle" class="e3rf-Lm">법선</text>
+  <path d="M215.0 272.0 A62 62 0 0 1 161.3 241.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4"/>
+  <text x="181.0" y="302.0" text-anchor="end" class="e3rf-L e3rf-halo"><tspan style="font-style:italic">θ</tspan><tspan style="font-size:72%" baseline-shift="sub">유리</tspan> = 60°</text>
+  <path d="M215.0 118.0 A92 92 0 0 1 245.1 123.1" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4"/>
+  <text x="205.0" y="110.0" text-anchor="end" class="e3rf-L e3rf-halo"><tspan style="font-style:italic">θ</tspan><tspan style="font-size:72%" baseline-shift="sub">공기</tspan> = 19°</text>
+  <rect x="537" y="60" width="180" height="270" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="627.0" y="88.0" text-anchor="middle" class="e3rf-Lb">유리 속 장</text>
+  <text x="627.0" y="110.0" text-anchor="middle" class="e3rf-L">1000 V/m</text>
+  <text x="627.0" y="154.0" text-anchor="middle" class="e3rf-Lb">공기 쪽 장</text>
+  <text x="627.0" y="176.0" text-anchor="middle" class="e3rf-L">2.6×10³ V/m</text>
+  <text x="627.0" y="220.0" text-anchor="middle" class="e3rf-L">tan60° / tan19° = 5.0</text>
+  <text x="627.0" y="264.0" text-anchor="middle" class="e3rf-Lm">공기 쪽 장선 다섯 중</text>
+  <text x="627.0" y="286.0" text-anchor="middle" class="e3rf-Lm">넷은 + 속박 전하에서</text>
+  <text x="627.0" y="308.0" text-anchor="middle" class="e3rf-Lm">새로 시작한다</text>
+</svg>

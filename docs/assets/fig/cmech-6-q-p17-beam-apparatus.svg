@@ -45,7 +45,7 @@
   <circle cx="355" cy="54" r="16" class="c6-q-p17-beam-apparatus-sink c6-q-p17-beam-apparatus-panel" style="stroke-width:1.5"/>
   <line x1="355" y1="54" x2="364" y2="44" class="c6-q-p17-beam-apparatus-nf c6-q-p17-beam-apparatus-sink" style="stroke-width:1.4"/>
   <text x="378" y="58" class="c6-q-p17-beam-apparatus-s">압력계</text>
-  <text x="196" y="198" class="c6-q-p17-beam-apparatus-s">기체 칸(아르곤, 300 K)</text>
+  <text x="196" y="198" class="c6-q-p17-beam-apparatus-s c6-q-p17-beam-apparatus-halo">기체 칸(아르곤, 300 K)</text>
   <circle cx="226.6" cy="123.4" r="2.4" class="c6-q-p17-beam-apparatus-fmuted" style="stroke:none"/>
   <circle cx="229.2" cy="139.5" r="2.4" class="c6-q-p17-beam-apparatus-fmuted" style="stroke:none"/>
   <circle cx="348.5" cy="117.1" r="2.4" class="c6-q-p17-beam-apparatus-fmuted" style="stroke:none"/>
@@ -90,10 +90,12 @@
   <circle cx="300" cy="150" r="3.2" class="c6-q-p17-beam-apparatus-sink c6-q-p17-beam-apparatus-fviolet" style="stroke-width:1"/>
   <path d="M300 150 L645 161" class="c6-q-p17-beam-apparatus-sviolet c6-q-p17-beam-apparatus-dash c6-q-p17-beam-apparatus-nf" style="stroke-width:1.8"/>
   <path d="M645 161 L636.5 164.1 L636.8 157.4 Z" class="c6-q-p17-beam-apparatus-fviolet" style="stroke:none"/>
-  <text x="470" y="182" text-anchor="middle" class="c6-q-p17-beam-apparatus-s c6-q-p17-beam-apparatus-fviolet c6-q-p17-beam-apparatus-halo">작은 각: 입구로 들어가 산란되지 않은 것으로 셈</text>
+  <line x1="590" y1="160" x2="600" y2="254" class="c6-q-p17-beam-apparatus-nf c6-q-p17-beam-apparatus-sviolet" style="stroke-width:1"/>
+  <text x="712" y="270" text-anchor="end" class="c6-q-p17-beam-apparatus-s c6-q-p17-beam-apparatus-fviolet">작은 각: 검출기 입구로 들어가</text>
+  <text x="712" y="288" text-anchor="end" class="c6-q-p17-beam-apparatus-s c6-q-p17-beam-apparatus-fviolet">"산란되지 않은 원자"로 세어짐</text>
   <circle cx="420" cy="150" r="3.2" class="c6-q-p17-beam-apparatus-sink c6-q-p17-beam-apparatus-fviolet" style="stroke-width:1"/>
   <line x1="420" y1="150" x2="475.2" y2="102.1" class="c6-q-p17-beam-apparatus-nf c6-q-p17-beam-apparatus-sviolet c6-q-p17-beam-apparatus-dash" style="stroke-width:1.8"/>
   <path d="M480 98 L475.7 105.9 L471.6 101.1 Z" class="c6-q-p17-beam-apparatus-fviolet" style="stroke:none"/>
   <text x="484" y="118" class="c6-q-p17-beam-apparatus-s c6-q-p17-beam-apparatus-fviolet c6-q-p17-beam-apparatus-halo">큰 각: 벽으로</text>
-  <text x="16" y="290" class="c6-q-p17-beam-apparatus-s">모식도 · 꺾인 각은 과장해서 그렸다</text>
+  <text x="16" y="22" class="c6-q-p17-beam-apparatus-s">모식도 · 꺾인 각은 과장해서 그렸다</text>
 </svg>

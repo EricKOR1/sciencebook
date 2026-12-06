@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="t-emag-8-lorentz-dispersion d-emag-8-lorentz-dispersion">
+  <title id="t-emag-8-lorentz-dispersion">그림 전자기학 8-8 로런츠 진동자 하나의 분산과 흡수</title>
+  <desc id="d-emag-8-lorentz-dispersion">Γ = 0.02ω0 인 진동자 하나에 대해 계산한 n − 1(실선)과 κ(점선). n − 1 은 공명 바로 아래에서 양의 봉우리, 위에서 음의 골을 이루고 ω0 에서 0 이며, κ 는 ω0 에서 반치폭 Γ 의 봉우리를 이룬다. 그 사이(약 ω0 ± Γ/2)는 진동수가 커질수록 n 이 줄어드는 이상 분산 구간이다.</desc>
+  <style>
+    .e8lz-ax{stroke:var(--fig-ink);stroke-width:1.4;fill:none}
+    .e8lz-grid{stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:3 4;fill:none}
+    .e8lz-t{font-size:14px;fill:var(--fig-ink)}
+    .e8lz-s{font-size:13px;fill:var(--fig-muted)}
+    .e8lz-b{font-size:14px;fill:var(--fig-ink);font-weight:700}
+    .e8lz-tk{stroke:var(--fig-ink);stroke-width:1.2}
+    .e8lz-ink{stroke:var(--fig-ink);stroke-width:2.2;fill:none}
+    .e8lz-inkd{stroke:var(--fig-ink);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e8lz-inkth{stroke:var(--fig-ink);stroke-width:1.2;fill:none}
+    .e8lz-fink{fill:var(--fig-ink);stroke:none}
+    .e8lz-tink{font-size:14px;fill:var(--fig-ink)}
+    .e8lz-muted{stroke:var(--fig-muted);stroke-width:2.2;fill:none}
+    .e8lz-mutedd{stroke:var(--fig-muted);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e8lz-mutedth{stroke:var(--fig-muted);stroke-width:1.2;fill:none}
+    .e8lz-fmuted{fill:var(--fig-muted);stroke:none}
+    .e8lz-tmuted{font-size:14px;fill:var(--fig-muted)}
+    .e8lz-line{stroke:var(--fig-line);stroke-width:2.2;fill:none}
+    .e8lz-lined{stroke:var(--fig-line);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e8lz-lineth{stroke:var(--fig-line);stroke-width:1.2;fill:none}
+    .e8lz-fline{fill:var(--fig-line);stroke:none}
+    .e8lz-tline{font-size:14px;fill:var(--fig-line)}
+    .e8lz-blue{stroke:var(--fig-blue);stroke-width:2.2;fill:none}
+    .e8lz-blued{stroke:var(--fig-blue);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e8lz-blueth{stroke:var(--fig-blue);stroke-width:1.2;fill:none}
+    .e8lz-fblue{fill:var(--fig-blue);stroke:none}
+    .e8lz-tblue{font-size:14px;fill:var(--fig-blue)}
+    .e8lz-red{stroke:var(--fig-red);stroke-width:2.2;fill:none}
+    .e8lz-redd{stroke:var(--fig-red);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e8lz-redth{stroke:var(--fig-red);stroke-width:1.2;fill:none}
+    .e8lz-fred{fill:var(--fig-red);stroke:none}
+    .e8lz-tred{font-size:14px;fill:var(--fig-red)}
+    .e8lz-green{stroke:var(--fig-green);stroke-width:2.2;fill:none}
+    .e8lz-greend{stroke:var(--fig-green);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e8lz-greenth{stroke:var(--fig-green);stroke-width:1.2;fill:none}
+    .e8lz-fgreen{fill:var(--fig-green);stroke:none}
+    .e8lz-tgreen{font-size:14px;fill:var(--fig-green)}
+    .e8lz-amber{stroke:var(--fig-amber);stroke-width:2.2;fill:none}
+    .e8lz-amberd{stroke:var(--fig-amber);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e8lz-amberth{stroke:var(--fig-amber);stroke-width:1.2;fill:none}
+    .e8lz-famber{fill:var(--fig-amber);stroke:none}
+    .e8lz-tamber{font-size:14px;fill:var(--fig-amber)}
+    .e8lz-violet{stroke:var(--fig-violet);stroke-width:2.2;fill:none}
+    .e8lz-violetd{stroke:var(--fig-violet);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e8lz-violetth{stroke:var(--fig-violet);stroke-width:1.2;fill:none}
+    .e8lz-fviolet{fill:var(--fig-violet);stroke:none}
+    .e8lz-tviolet{font-size:14px;fill:var(--fig-violet)}
+    .e8lz-teal{stroke:var(--fig-teal);stroke-width:2.2;fill:none}
+    .e8lz-teald{stroke:var(--fig-teal);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e8lz-tealth{stroke:var(--fig-teal);stroke-width:1.2;fill:none}
+    .e8lz-fteal{fill:var(--fig-teal);stroke:none}
+    .e8lz-tteal{font-size:14px;fill:var(--fig-teal)}
+    .e8lz-accent{stroke:var(--fig-accent);stroke-width:2.2;fill:none}
+    .e8lz-accentd{stroke:var(--fig-accent);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e8lz-accentth{stroke:var(--fig-accent);stroke-width:1.2;fill:none}
+    .e8lz-faccent{fill:var(--fig-accent);stroke:none}
+    .e8lz-taccent{font-size:14px;fill:var(--fig-accent)}
+    .e8lz-softblue{fill:var(--fig-soft-blue);stroke:none}
+    .e8lz-softred{fill:var(--fig-soft-red);stroke:none}
+    .e8lz-softgreen{fill:var(--fig-soft-green);stroke:none}
+    .e8lz-softamber{fill:var(--fig-soft-amber);stroke:none}
+    .e8lz-softviolet{fill:var(--fig-soft-violet);stroke:none}
+    .e8lz-softteal{fill:var(--fig-soft-teal);stroke:none}
+    .e8lz-panel{fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1}
+    .e8lz-paper{fill:var(--fig-paper);stroke:none}
+    .e8lz-dash{stroke:var(--fig-muted);stroke-width:1.3;stroke-dasharray:5 4;fill:none}
+    .e8lz-pt{fill:var(--fig-ink);stroke:var(--fig-paper);stroke-width:1.5}
+  </style>
+  <rect x="370.2" y="30" width="29.5" height="300" class="e8lz-softviolet"/>
+  <line x1="90" y1="304.3" x2="680" y2="304.3" class="e8lz-grid"/>
+  <line x1="90" y1="218.6" x2="680" y2="218.6" class="e8lz-grid"/>
+  <line x1="90" y1="132.9" x2="680" y2="132.9" class="e8lz-grid"/>
+  <line x1="90" y1="47.1" x2="680" y2="47.1" class="e8lz-grid"/>
+  <path d="M90 30 L90 330 L680 330" class="e8lz-ax"/>
+  <line x1="90" y1="330" x2="90" y2="335" class="e8lz-tk"/>
+  <text x="90" y="349" text-anchor="middle" class="e8lz-s">0.8</text>
+  <line x1="237.5" y1="330" x2="237.5" y2="335" class="e8lz-tk"/>
+  <text x="237.5" y="349" text-anchor="middle" class="e8lz-s">0.9</text>
+  <line x1="385" y1="330" x2="385" y2="335" class="e8lz-tk"/>
+  <text x="385" y="349" text-anchor="middle" class="e8lz-s">1.0</text>
+  <line x1="532.5" y1="330" x2="532.5" y2="335" class="e8lz-tk"/>
+  <text x="532.5" y="349" text-anchor="middle" class="e8lz-s">1.1</text>
+  <line x1="680" y1="330" x2="680" y2="335" class="e8lz-tk"/>
+  <text x="680" y="349" text-anchor="middle" class="e8lz-s">1.2</text>
+  <line x1="85" y1="304.3" x2="90" y2="304.3" class="e8lz-tk"/>
+  <text x="82" y="308.8" text-anchor="end" class="e8lz-s">−0.5</text>
+  <line x1="85" y1="218.6" x2="90" y2="218.6" class="e8lz-tk"/>
+  <text x="82" y="223.1" text-anchor="end" class="e8lz-s">0</text>
+  <line x1="85" y1="132.9" x2="90" y2="132.9" class="e8lz-tk"/>
+  <text x="82" y="137.4" text-anchor="end" class="e8lz-s">0.5</text>
+  <line x1="85" y1="47.1" x2="90" y2="47.1" class="e8lz-tk"/>
+  <text x="82" y="51.6" text-anchor="end" class="e8lz-s">1.0</text>
+  <text x="385" y="366" text-anchor="middle" class="e8lz-t">ω/<tspan font-style="italic">ω</tspan><tspan font-size="11" dy="4">0</tspan><tspan dy="-4">&#8203;</tspan></text>
+  <text x="46" y="180" text-anchor="middle" transform="rotate(-90 46 180)" class="e8lz-t">상대 크기 (κ 의 봉우리 = 1)</text>
+  <line x1="90" y1="218.6" x2="680" y2="218.6" class="e8lz-inkth"/>
+  <path d="M90 209.1 L129.3 207.8 L163.5 206.3 L193.1 204.6 L218.8 202.6 L241.3 200.3 L260.7 197.6 L269.5 196.1 L277.7 194.5 L285.4 192.8 L292.5 191 L298.8 189.2 L304.7 187.2 L310.2 185.1 L315.5 182.9 L320.4 180.5 L325 177.9 L329.5 175.1 L333.6 172.2 L337.4 169.1 L341.1 165.9 L344.7 162.3 L348.1 158.6 L353.4 151.9 L362.8 138.6 L366 134.6 L367.4 133.2 L368.7 132.4 L369.9 132 L370.9 132.1 L372.1 132.8 L373.2 134.2 L374.2 136.2 L375.3 139.1 L376.2 142.7 L377.2 147.2 L379 158.6 L380.5 170.5 L382.1 185.5 L388.5 257.3 L390.2 272.4 L391.9 284.2 L393.6 292.7 L394.5 296.1 L395.5 298.8 L396.4 300.9 L397.4 302.2 L398.4 303.1 L399.6 303.4 L400.7 303.2 L401.9 302.6 L403.2 301.5 L404.8 299.8 L407.3 296.4 L416.8 283.1 L420.2 278.8 L423.6 274.8 L429.5 268.9 L435.8 263.6 L440 260.6 L444.4 257.8 L449.1 255.2 L454 252.7 L459.3 250.5 L464.9 248.3 L470.8 246.3 L477.2 244.5 L484.3 242.6 L492 240.9 L500.2 239.3 L509 237.8 L528.5 235.2 L550.9 232.9 L576.7 230.9 L606.4 229.1 L640.6 227.6 L680 226.3" class="e8lz-red"/>
+  <path d="M90 218.1 L163.4 217.8 L214.4 217.3 L251.2 216.5 L278.3 215.4 L289.4 214.6 L299.2 213.7 L307.6 212.6 L315.1 211.3 L321.7 209.7 L327.5 207.9 L332.8 205.9 L337.4 203.5 L341.7 200.7 L345.6 197.4 L349.2 193.7 L352.3 189.4 L355.3 184.6 L357.9 179.2 L360.4 172.9 L362.8 165.8 L364.8 158.7 L366.7 150.7 L368.6 141.8 L370.4 131.6 L373.5 111.5 L379.1 70.3 L381 58.4 L382.1 53.4 L383 50 L384 47.9 L384.5 47.3 L384.9 47.1 L385.4 47.3 L385.9 47.9 L386.8 50 L387.8 53.4 L388.8 58.4 L390.8 70.3 L396.4 111.5 L399.5 131.6 L401.3 141.8 L403.1 150.7 L405.1 158.7 L407.1 165.8 L409.4 172.9 L411.9 179.2 L414.6 184.6 L417.5 189.4 L420.7 193.7 L424.2 197.4 L428.1 200.7 L432.4 203.5 L437.1 205.9 L442.3 207.9 L448.1 209.7 L454.8 211.3 L462.2 212.6 L470.7 213.7 L480.4 214.6 L491.6 215.4 L518.7 216.5 L555.5 217.3 L606.6 217.8 L680 218.1" class="e8lz-blued"/>
+  <line x1="375.1" y1="132.9" x2="394.8" y2="132.9" class="e8lz-inkth"/>
+  <path d="M370.2 132.9 L375.8 130.5 L375.8 135.2 Z" class="e8lz-fink"/>
+  <path d="M399.6 132.9 L394.1 135.2 L394.1 130.5 Z" class="e8lz-fink"/>
+  <text x="407.6" y="137.9" class="e8lz-t">반치폭 Γ</text>
+  <text x="364.2" y="126" text-anchor="end" class="e8lz-tred"><tspan font-style="italic">n</tspan> − 1</text>
+  <text x="391" y="43.1" class="e8lz-tblue">κ</text>
+  <text x="384.9" y="22" text-anchor="middle" class="e8lz-tviolet">이상 분산</text>
+  <text x="208" y="90" text-anchor="middle" class="e8lz-t">정상 분산</text>
+  <text x="208" y="108" text-anchor="middle" class="e8lz-s">(ω 가 커지면 <tspan font-style="italic">n</tspan> 증가)</text>
+  <text x="562" y="90" text-anchor="middle" class="e8lz-t">정상 분산</text>
+  <text x="562" y="108" text-anchor="middle" class="e8lz-s">(<tspan font-style="italic">n</tspan> &lt; 1 쪽에서 1 로 접근)</text>
+  <text x="104.8" y="304.3" class="e8lz-s">Γ = 0.02<tspan font-style="italic">ω</tspan><tspan font-size="11" dy="4">0</tspan><tspan dy="-4">&#8203;</tspan>, 묽은 기체 근사</text>
+  <line x1="584.1" y1="273.4" x2="614.1" y2="273.4" class="e8lz-red"/>
+  <text x="622.1" y="278.4" class="e8lz-t"><tspan font-style="italic">n</tspan> − 1</text>
+  <line x1="584.1" y1="295.4" x2="614.1" y2="295.4" class="e8lz-blued"/>
+  <text x="622.1" y="300.4" class="e8lz-t">κ (흡수)</text>
+</svg>

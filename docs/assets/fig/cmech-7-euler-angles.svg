@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" role="img" aria-labelledby="t-cmech-7-euler-angles d-cmech-7-euler-angles">
+  <title id="t-cmech-7-euler-angles">그림 고전역학 7-5 z–x–z 오일러 각과 각속도의 세 성분</title>
+  <desc id="d-cmech-7-euler-angles">(가) 공간 축 x, y, z(검정 가는 선)와 몸체 축 e₁, e₂, e₃(파랑 굵은 선). xy 평면과 e₁e₂ 평면이 만나는 교선 N(초록 점선). φ 는 xy 평면 안에서 x축에서 N 까지, θ 는 z축에서 e₃ 까지, ψ 는 e₁e₂ 평면 안에서 N 에서 e₁ 까지의 각이다(그림은 φ = 50°, θ = 40°, ψ = 35°). (나) 각속도는 z축 방향의 φ̇, N 방향의 θ̇, e₃ 방향의 ψ̇ 를 벡터로 더한 것이다.</desc>
+  <style>
+    .cm7ea-ax{stroke:var(--fig-ink);stroke-width:1.4;fill:none}
+    .cm7ea-thin{stroke:var(--fig-ink);stroke-width:1.1;fill:none}
+    .cm7ea-grid{stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:3 4;fill:none}
+    .cm7ea-dash{stroke:var(--fig-muted);stroke-width:1.3;stroke-dasharray:5 4;fill:none}
+    .cm7ea-t{font-size:14px;fill:var(--fig-ink)}
+    .cm7ea-tl{font-size:15px;fill:var(--fig-ink)}
+    .cm7ea-s{font-size:13px;fill:var(--fig-muted)}
+    .cm7ea-b{font-size:14px;fill:var(--fig-ink);font-weight:600}
+    .cm7ea-i{font-style:italic}
+    .cm7ea-bd{font-weight:700}
+    .cm7ea-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .cm7ea-tk{stroke:var(--fig-ink);stroke-width:1.2}
+    .cm7ea-cb{fill:var(--fig-blue)} .cm7ea-cr{fill:var(--fig-red)} .cm7ea-cg{fill:var(--fig-green)}
+    .cm7ea-ca{fill:var(--fig-amber)} .cm7ea-cv{fill:var(--fig-violet)} .cm7ea-ct{fill:var(--fig-teal)}
+    .cm7ea-ck{fill:var(--fig-ink)} .cm7ea-cm{fill:var(--fig-muted)}
+    .cm7ea-sb{stroke:var(--fig-blue)} .cm7ea-sr{stroke:var(--fig-red)} .cm7ea-sg{stroke:var(--fig-green)}
+    .cm7ea-sa{stroke:var(--fig-amber)} .cm7ea-sv{stroke:var(--fig-violet)} .cm7ea-st{stroke:var(--fig-teal)}
+    .cm7ea-sk{stroke:var(--fig-ink)} .cm7ea-sm{stroke:var(--fig-muted)} .cm7ea-sl{stroke:var(--fig-line)}
+  </style>
+  <path d="M129.3 283.5 L136.5 284.7 L143.9 285.7 L151.4 286.4 L159 286.9 L166.7 287.3 L174.4 287.4 L182.1 287.3 L189.8 287 L197.4 286.5 L205 285.8 L212.4 284.9 L219.6 283.7 L226.7 282.4 L233.5 280.9 L240.1 279.2 L246.4 277.3 L252.4 275.3 L258 273.1 L263.3 270.8 L268.3 268.3 L272.8 265.6 L276.9 262.9 L280.6 260.1 L283.8 257.1 L286.5 254.1 L288.8 251 L290.6 247.9 L291.9 244.7 L292.7 241.5 L293 238.2 L292.8 235 L292.1 231.8 L290.8 228.6 L289.1 225.4 L286.9 222.4 L284.2 219.3 L281.1 216.4 L277.5 213.5 L273.4 210.8 L269 208.1 L264.1 205.6 L258.8 203.2 L253.2 201 L247.3 199 L241 197.1 L234.5 195.3 L227.7 193.8 L220.7 192.5 L213.5 191.3 L206.1 190.3 L198.6 189.6 L191 189.1 L183.3 188.7 L175.6 188.6 L167.9 188.7 L160.2 189 L152.6 189.5 L145 190.2 L137.6 191.1 L130.4 192.3 L123.3 193.6 L116.5 195.1 L109.9 196.8 L103.6 198.7 L97.6 200.7 L92 202.9 L86.7 205.2 L81.7 207.7 L77.2 210.4 L73.1 213.1 L69.4 215.9 L66.2 218.9 L63.5 221.9 L61.2 225 L59.4 228.1 L58.1 231.3 L57.3 234.5 L57 237.8 L57.2 241 L57.9 244.2 L59.2 247.4 L60.9 250.6 L63.1 253.6 L65.8 256.7 L68.9 259.6 L72.5 262.5 L76.6 265.2 L81 267.9 L85.9 270.4 L91.2 272.8 L96.8 275 L102.7 277 L109 278.9 L115.5 280.7 L122.3 282.2 L129.3 283.5 Z" style="fill:var(--fig-line);fill-opacity:0.13;stroke:var(--fig-line);stroke-width:1"/>
+  <path d="M265.3 224.5 L267.4 218.3 L269.1 212.2 L270.4 206.1 L271.3 200.2 L271.7 194.5 L271.8 188.9 L271.4 183.6 L270.7 178.5 L269.5 173.6 L267.9 169 L265.9 164.7 L263.5 160.7 L260.8 157.1 L257.7 153.8 L254.2 150.9 L250.4 148.3 L246.2 146.1 L241.8 144.3 L237.1 143 L232.1 142 L226.8 141.4 L221.4 141.3 L215.7 141.5 L209.9 142.2 L203.9 143.3 L197.8 144.8 L191.6 146.7 L185.3 148.9 L179 151.6 L172.7 154.6 L166.3 158 L160.1 161.8 L153.8 165.8 L147.7 170.2 L141.7 174.8 L135.8 179.8 L130.1 184.9 L124.6 190.4 L119.3 196 L114.2 201.7 L109.4 207.7 L104.9 213.8 L100.7 219.9 L96.8 226.2 L93.2 232.5 L90 238.8 L87.2 245.2 L84.7 251.5 L82.6 257.7 L80.9 263.8 L79.6 269.9 L78.7 275.8 L78.3 281.5 L78.2 287.1 L78.6 292.4 L79.3 297.5 L80.5 302.4 L82.1 307 L84.1 311.3 L86.5 315.3 L89.2 318.9 L92.3 322.2 L95.8 325.1 L99.6 327.7 L103.8 329.9 L108.2 331.7 L112.9 333 L117.9 334 L123.2 334.6 L128.6 334.7 L134.3 334.5 L140.1 333.8 L146.1 332.7 L152.2 331.2 L158.4 329.3 L164.7 327.1 L171 324.4 L177.3 321.4 L183.7 318 L189.9 314.2 L196.2 310.2 L202.3 305.8 L208.3 301.2 L214.2 296.2 L219.9 291.1 L225.4 285.6 L230.7 280 L235.8 274.3 L240.6 268.3 L245.1 262.2 L249.3 256.1 L253.2 249.8 L256.8 243.5 L260 237.2 L262.8 230.8 L265.3 224.5 Z" style="fill:var(--fig-soft-blue);fill-opacity:0.55;stroke:var(--fig-blue);stroke-width:1;stroke-opacity:0.6"/>
+  <line x1="112.9" y1="187.5" x2="245.2" y2="295.1" style="stroke:var(--fig-green);stroke-width:2;stroke-dasharray:6 4"/>
+  <text x="251.6" y="305.4" text-anchor="middle" class="cm7ea-tl cm7ea-cg"><tspan class="cm7ea-bd">N</tspan></text>
+  <line x1="175" y1="238" x2="118.4" y2="294.4" style="stroke:var(--fig-ink);stroke-width:1.3;fill:none;stroke-linecap:round"/>
+  <path d="M113.3 299.5 L116.7 291.2 L121.7 296.1 Z" style="fill:var(--fig-ink)"/>
+  <text x="104.1" y="313.7" text-anchor="middle" class="cm7ea-tl cm7ea-i">x</text>
+  <line x1="175" y1="238" x2="314.8" y2="262.6" style="stroke:var(--fig-ink);stroke-width:1.3;fill:none;stroke-linecap:round"/>
+  <path d="M321.9 263.8 L313.1 265.8 L314.3 258.9 Z" style="fill:var(--fig-ink)"/>
+  <text x="334.7" y="271.1" text-anchor="middle" class="cm7ea-tl cm7ea-i">y</text>
+  <line x1="175" y1="238" x2="175" y2="100.5" style="stroke:var(--fig-ink);stroke-width:1.3;fill:none;stroke-linecap:round"/>
+  <path d="M175 93.3 L178.5 101.6 L171.5 101.6 Z" style="fill:var(--fig-ink)"/>
+  <text x="175" y="85.3" text-anchor="middle" class="cm7ea-tl cm7ea-i">z</text>
+  <line x1="175" y1="238" x2="283.7" y2="221.8" style="stroke:var(--fig-blue);stroke-width:3;fill:none;stroke-linecap:round"/>
+  <path d="M292.4 220.5 L283 226.2 L281.8 217.8 Z" style="fill:var(--fig-blue)"/>
+  <text x="307.2" y="223.3" text-anchor="middle" class="cm7ea-tl cm7ea-cb"><tspan class="cm7ea-bd">e</tspan><tspan style="font-size:11px" dy="3">1</tspan></text>
+  <line x1="175" y1="238" x2="217.3" y2="121.7" style="stroke:var(--fig-blue);stroke-width:3;fill:none;stroke-linecap:round"/>
+  <path d="M220.4 113.5 L220.9 124.4 L212.9 121.5 Z" style="fill:var(--fig-blue)"/>
+  <text x="225.5" y="104.4" text-anchor="middle" class="cm7ea-tl cm7ea-cb"><tspan class="cm7ea-bd">e</tspan><tspan style="font-size:11px" dy="3">2</tspan></text>
+  <line x1="175" y1="238" x2="93.5" y2="156.4" style="stroke:var(--fig-blue);stroke-width:3;fill:none;stroke-linecap:round"/>
+  <path d="M87.3 150.2 L97.5 154.3 L91.4 160.4 Z" style="fill:var(--fig-blue)"/>
+  <text x="76.7" y="144.5" text-anchor="middle" class="cm7ea-tl cm7ea-cb"><tspan class="cm7ea-bd">e</tspan><tspan style="font-size:11px" dy="3">3</tspan></text>
+  <path d="M149.9 263.1 L151.6 263.3 L153.4 263.6 L155.2 263.9 L157 264.1 L158.8 264.3 L160.6 264.5 L162.5 264.7 L164.3 264.8 L166.2 264.9 L168.1 265 L170 265.1 L171.8 265.1 L173.7 265.2 L175.6 265.2 L177.5 265.1 L179.4 265.1 L181.3 265 L183.2 265 L185 264.8 L186.9 264.7 L188.7 264.6 L190.6 264.4 L192.4 264.2 L194.2 264 L196 263.7 L197.8 263.4 L199.5 263.2 L201.3 262.8 L203 262.5 L204.7 262.2" style="fill:none;stroke:var(--fig-red);stroke-width:2.2"/>
+  <path d="M204.7 262.2 L197.2 267.2 L195.9 260.4 Z" style="fill:var(--fig-red)"/>
+  <text x="178.3" y="279.5" text-anchor="middle" class="cm7ea-tl cm7ea-cr cm7ea-bd cm7ea-halo" style="font-size:17px">φ</text>
+  <path d="M175 171.6 L173.5 171.9 L172 172.3 L170.5 172.7 L169 173.1 L167.4 173.6 L165.9 174.2 L164.4 174.7 L163 175.3 L161.5 175.9 L160 176.6 L158.5 177.3 L157.1 178 L155.6 178.8 L154.2 179.5 L152.7 180.4 L151.3 181.2 L149.9 182.1 L148.5 183 L147.2 183.9 L145.8 184.9 L144.5 185.9 L143.1 186.9 L141.8 188 L140.5 189.1 L139.2 190.2 L138 191.3 L136.8 192.5 L135.5 193.7 L134.4 194.9 L133.2 196.1" style="fill:none;stroke:var(--fig-violet);stroke-width:2.2"/>
+  <path d="M133.2 196.1 L136.4 187.7 L141.5 192.6 Z" style="fill:var(--fig-violet)"/>
+  <text x="151" y="167.5" text-anchor="start" class="cm7ea-tl cm7ea-cv cm7ea-bd cm7ea-halo" style="font-size:17px">θ</text>
+  <path d="M218.2 273.1 L219.5 271.7 L220.8 270.3 L222 268.9 L223.3 267.4 L224.5 266 L225.7 264.5 L226.9 263 L228 261.5 L229.2 260 L230.3 258.5 L231.4 257 L232.5 255.4 L233.5 253.9 L234.5 252.3 L235.5 250.8 L236.5 249.2 L237.4 247.7 L238.4 246.1 L239.2 244.5 L240.1 243 L241 241.4 L241.8 239.8 L242.6 238.2 L243.3 236.7 L244 235.1 L244.7 233.5 L245.4 231.9 L246.1 230.4 L246.7 228.8 L247.3 227.2" style="fill:none;stroke:var(--fig-teal);stroke-width:2.2"/>
+  <path d="M247.3 227.2 L247.6 236.2 L241 233.7 Z" style="fill:var(--fig-teal)"/>
+  <text x="249.9" y="269.2" text-anchor="start" class="cm7ea-tl cm7ea-ct cm7ea-bd cm7ea-halo" style="font-size:17px">ψ</text>
+  <circle cx="175" cy="238" r="3.5" style="fill:var(--fig-ink)"/>
+  <path d="M494.3 283.5 L501.5 284.7 L508.9 285.7 L516.4 286.4 L524 286.9 L531.7 287.3 L539.4 287.4 L547.1 287.3 L554.8 287 L562.4 286.5 L570 285.8 L577.4 284.9 L584.6 283.7 L591.7 282.4 L598.5 280.9 L605.1 279.2 L611.4 277.3 L617.4 275.3 L623 273.1 L628.3 270.8 L633.3 268.3 L637.8 265.6 L641.9 262.9 L645.6 260.1 L648.8 257.1 L651.5 254.1 L653.8 251 L655.6 247.9 L656.9 244.7 L657.7 241.5 L658 238.2 L657.8 235 L657.1 231.8 L655.8 228.6 L654.1 225.4 L651.9 222.4 L649.2 219.3 L646.1 216.4 L642.5 213.5 L638.4 210.8 L634 208.1 L629.1 205.6 L623.8 203.2 L618.2 201 L612.3 199 L606 197.1 L599.5 195.3 L592.7 193.8 L585.7 192.5 L578.5 191.3 L571.1 190.3 L563.6 189.6 L556 189.1 L548.3 188.7 L540.6 188.6 L532.9 188.7 L525.2 189 L517.6 189.5 L510 190.2 L502.6 191.1 L495.4 192.3 L488.3 193.6 L481.5 195.1 L474.9 196.8 L468.6 198.7 L462.6 200.7 L457 202.9 L451.7 205.2 L446.7 207.7 L442.2 210.4 L438.1 213.1 L434.4 215.9 L431.2 218.9 L428.5 221.9 L426.2 225 L424.4 228.1 L423.1 231.3 L422.3 234.5 L422 237.8 L422.2 241 L422.9 244.2 L424.2 247.4 L425.9 250.6 L428.1 253.6 L430.8 256.7 L433.9 259.6 L437.5 262.5 L441.6 265.2 L446 267.9 L450.9 270.4 L456.2 272.8 L461.8 275 L467.7 277 L474 278.9 L480.5 280.7 L487.3 282.2 L494.3 283.5 Z" style="fill:var(--fig-line);fill-opacity:0.13;stroke:var(--fig-line);stroke-width:1"/>
+  <path d="M630.3 224.5 L632.4 218.3 L634.1 212.2 L635.4 206.1 L636.3 200.2 L636.7 194.5 L636.8 188.9 L636.4 183.6 L635.7 178.5 L634.5 173.6 L632.9 169 L630.9 164.7 L628.5 160.7 L625.8 157.1 L622.7 153.8 L619.2 150.9 L615.4 148.3 L611.2 146.1 L606.8 144.3 L602.1 143 L597.1 142 L591.8 141.4 L586.4 141.3 L580.7 141.5 L574.9 142.2 L568.9 143.3 L562.8 144.8 L556.6 146.7 L550.3 148.9 L544 151.6 L537.7 154.6 L531.3 158 L525.1 161.8 L518.8 165.8 L512.7 170.2 L506.7 174.8 L500.8 179.8 L495.1 184.9 L489.6 190.4 L484.3 196 L479.2 201.7 L474.4 207.7 L469.9 213.8 L465.7 219.9 L461.8 226.2 L458.2 232.5 L455 238.8 L452.2 245.2 L449.7 251.5 L447.6 257.7 L445.9 263.8 L444.6 269.9 L443.7 275.8 L443.3 281.5 L443.2 287.1 L443.6 292.4 L444.3 297.5 L445.5 302.4 L447.1 307 L449.1 311.3 L451.5 315.3 L454.2 318.9 L457.3 322.2 L460.8 325.1 L464.6 327.7 L468.8 329.9 L473.2 331.7 L477.9 333 L482.9 334 L488.2 334.6 L493.6 334.7 L499.3 334.5 L505.1 333.8 L511.1 332.7 L517.2 331.2 L523.4 329.3 L529.7 327.1 L536 324.4 L542.3 321.4 L548.7 318 L554.9 314.2 L561.2 310.2 L567.3 305.8 L573.3 301.2 L579.2 296.2 L584.9 291.1 L590.4 285.6 L595.7 280 L600.8 274.3 L605.6 268.3 L610.1 262.2 L614.3 256.1 L618.2 249.8 L621.8 243.5 L625 237.2 L627.8 230.8 L630.3 224.5 Z" style="fill:var(--fig-soft-blue);fill-opacity:0.55;stroke:var(--fig-blue);stroke-width:1;stroke-opacity:0.6"/>
+  <line x1="477.9" y1="187.5" x2="610.2" y2="295.1" style="stroke:var(--fig-green);stroke-width:2;stroke-dasharray:6 4"/>
+  <text x="616.6" y="305.4" text-anchor="middle" class="cm7ea-tl cm7ea-cg"><tspan class="cm7ea-bd">N</tspan></text>
+  <line x1="540" y1="238" x2="488" y2="289.9" style="stroke:var(--fig-muted);stroke-width:1.1;fill:none;stroke-linecap:round"/>
+  <path d="M482.9 294.9 L486.3 286.6 L491.2 291.6 Z" style="fill:var(--fig-muted)"/>
+  <text x="473.7" y="309.1" text-anchor="middle" class="cm7ea-tl cm7ea-i">x</text>
+  <line x1="540" y1="238" x2="668.9" y2="260.7" style="stroke:var(--fig-muted);stroke-width:1.1;fill:none;stroke-linecap:round"/>
+  <path d="M676 261.9 L667.2 263.9 L668.4 257 Z" style="fill:var(--fig-muted)"/>
+  <text x="688.8" y="269.2" text-anchor="middle" class="cm7ea-tl cm7ea-i">y</text>
+  <line x1="540" y1="238" x2="540" y2="100.5" style="stroke:var(--fig-muted);stroke-width:1.1;fill:none;stroke-linecap:round"/>
+  <path d="M540 93.3 L543.5 101.6 L536.5 101.6 Z" style="fill:var(--fig-muted)"/>
+  <text x="540" y="85.3" text-anchor="middle" class="cm7ea-tl cm7ea-i">z</text>
+  <line x1="540" y1="238" x2="458.5" y2="156.4" style="stroke:var(--fig-blue);stroke-width:2;fill:none;stroke-linecap:round"/>
+  <path d="M452.3 150.2 L462.5 154.3 L456.4 160.4 Z" style="fill:var(--fig-blue)"/>
+  <text x="441.7" y="144.5" text-anchor="middle" class="cm7ea-tl cm7ea-cb"><tspan class="cm7ea-bd">e</tspan><tspan style="font-size:11px" dy="3">3</tspan></text>
+  <line x1="540" y1="238" x2="540" y2="148.2" style="stroke:var(--fig-red);stroke-width:4.2;fill:none;stroke-linecap:round"/>
+  <path d="M540 136.2 L545.8 150 L534.2 150 Z" style="fill:var(--fig-red)"/>
+  <text x="556" y="140.2" text-anchor="middle" class="cm7ea-cr cm7ea-bd" style="font-size:18px">φ</text>
+  <circle cx="556.8" cy="125.3" r="1.7" class="cm7ea-cr cm7ea-bd"/>
+  <line x1="540" y1="238" x2="579.3" y2="270" style="stroke:var(--fig-violet);stroke-width:4.2;fill:none;stroke-linecap:round"/>
+  <path d="M588.6 277.5 L574.2 273.3 L581.5 264.3 Z" style="fill:var(--fig-violet)"/>
+  <text x="568.6" y="289.5" text-anchor="middle" class="cm7ea-cv cm7ea-bd" style="font-size:18px">θ</text>
+  <circle cx="569.4" cy="274.6" r="1.7" class="cm7ea-cv cm7ea-bd"/>
+  <line x1="540" y1="238" x2="484.4" y2="182.3" style="stroke:var(--fig-teal);stroke-width:4.2;fill:none;stroke-linecap:round"/>
+  <path d="M475.9 173.8 L489.8 179.5 L481.5 187.7 Z" style="fill:var(--fig-teal)"/>
+  <text x="451.9" y="185.8" text-anchor="middle" class="cm7ea-ct cm7ea-bd" style="font-size:18px">ψ</text>
+  <circle cx="452.7" cy="170.9" r="1.7" class="cm7ea-ct cm7ea-bd"/>
+  <circle cx="540" cy="238" r="3.5" style="fill:var(--fig-ink)"/>
+  <text x="175" y="26" text-anchor="middle" class="cm7ea-b">(가) 세 각 φ, θ, ψ</text>
+  <text x="540" y="26" text-anchor="middle" class="cm7ea-b">(나) 각속도 ω 의 세 성분</text>
+  <line x1="360" y1="40" x2="360" y2="400" style="stroke:var(--fig-line);stroke-width:1"/>
+  <text x="175" y="418" text-anchor="middle" class="cm7ea-s">회색 원: xy 평면, 파란 원: e₁e₂ 평면</text>
+  <text x="401" y="418" text-anchor="middle" class="cm7ea-cr cm7ea-bd" style="font-size:15px">φ</text>
+  <circle cx="401.8" cy="405.6" r="1.7" class="cm7ea-cr cm7ea-bd"/>
+  <text x="411" y="418" text-anchor="start" class="cm7ea-s">: z축 방향</text>
+  <text x="513" y="418" text-anchor="middle" class="cm7ea-cv cm7ea-bd" style="font-size:15px">θ</text>
+  <circle cx="513.8" cy="405.6" r="1.7" class="cm7ea-cv cm7ea-bd"/>
+  <text x="523" y="418" text-anchor="start" class="cm7ea-s">: 교선 N 방향</text>
+  <text x="625" y="418" text-anchor="middle" class="cm7ea-ct cm7ea-bd" style="font-size:15px">ψ</text>
+  <circle cx="625.8" cy="405.6" r="1.7" class="cm7ea-ct cm7ea-bd"/>
+  <text x="635" y="418" text-anchor="start" class="cm7ea-s">: e₃ 방향</text>
+</svg>
