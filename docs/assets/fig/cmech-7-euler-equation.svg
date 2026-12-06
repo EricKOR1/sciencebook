@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" role="img" aria-labelledby="t-cmech-7-euler-equation d-cmech-7-euler-equation">
+  <title id="t-cmech-7-euler-equation">그림 고전역학 7-6 오일러 방정식의 뜻 — 몸체에서 본 각운동량의 변화</title>
+  <desc id="d-cmech-7-euler-equation">비대칭 강체(감자 모양)에 몸체 주축 e₁, e₂, e₃(파랑)을 그렸다. 같은 원점에서 각속도 ω(초록)와 각운동량 L = (I₁ω₁, I₂ω₂, I₃ω₃)(빨강)는 방향이 다르다. L 끝의 주황 화살표 ω × L 은 L 에 수직이며, 토크가 0이어도 몸체에서 본 L 은 −ω × L(보라 점선)로 변한다.</desc>
+  <style>
+    .cm7ee-ax{stroke:var(--fig-ink);stroke-width:1.4;fill:none}
+    .cm7ee-thin{stroke:var(--fig-ink);stroke-width:1.1;fill:none}
+    .cm7ee-grid{stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:3 4;fill:none}
+    .cm7ee-dash{stroke:var(--fig-muted);stroke-width:1.3;stroke-dasharray:5 4;fill:none}
+    .cm7ee-t{font-size:14px;fill:var(--fig-ink)}
+    .cm7ee-tl{font-size:15px;fill:var(--fig-ink)}
+    .cm7ee-s{font-size:13px;fill:var(--fig-muted)}
+    .cm7ee-b{font-size:14px;fill:var(--fig-ink);font-weight:600}
+    .cm7ee-i{font-style:italic}
+    .cm7ee-bd{font-weight:700}
+    .cm7ee-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .cm7ee-tk{stroke:var(--fig-ink);stroke-width:1.2}
+    .cm7ee-cb{fill:var(--fig-blue)} .cm7ee-cr{fill:var(--fig-red)} .cm7ee-cg{fill:var(--fig-green)}
+    .cm7ee-ca{fill:var(--fig-amber)} .cm7ee-cv{fill:var(--fig-violet)} .cm7ee-ct{fill:var(--fig-teal)}
+    .cm7ee-ck{fill:var(--fig-ink)} .cm7ee-cm{fill:var(--fig-muted)}
+    .cm7ee-sb{stroke:var(--fig-blue)} .cm7ee-sr{stroke:var(--fig-red)} .cm7ee-sg{stroke:var(--fig-green)}
+    .cm7ee-sa{stroke:var(--fig-amber)} .cm7ee-sv{stroke:var(--fig-violet)} .cm7ee-st{stroke:var(--fig-teal)}
+    .cm7ee-sk{stroke:var(--fig-ink)} .cm7ee-sm{stroke:var(--fig-muted)} .cm7ee-sl{stroke:var(--fig-line)}
+  </style>
+  <path d="M421.4 268 L422.7 263.7 L423.4 259.3 L423.6 254.9 L423.3 250.5 L422.4 246.1 L421 241.8 L419 237.7 L416.7 233.6 L413.8 229.7 L410.6 225.9 L407.1 222.3 L403.2 218.9 L399.1 215.6 L394.8 212.6 L390.4 209.6 L385.9 206.9 L381.3 204.2 L376.7 201.7 L372.2 199.3 L367.6 197 L363.1 194.7 L358.6 192.5 L354.2 190.3 L349.9 188.1 L345.6 186 L341.3 183.8 L337.1 181.7 L332.8 179.6 L328.5 177.6 L324.1 175.6 L319.7 173.6 L315.2 171.7 L310.7 169.9 L306 168.2 L301.2 166.7 L296.3 165.3 L291.4 164.1 L286.3 163.1 L281.2 162.3 L276 161.7 L270.8 161.3 L265.6 161.1 L260.4 161.2 L255.2 161.4 L250 161.9 L244.9 162.5 L239.8 163.3 L234.8 164.2 L229.9 165.3 L225.1 166.4 L220.4 167.7 L215.7 169 L211.1 170.3 L206.6 171.7 L202 173.1 L197.6 174.6 L193.1 176 L188.7 177.5 L184.3 179 L179.9 180.5 L175.4 182.1 L171 183.7 L166.7 185.4 L162.3 187.2 L158 189 L153.7 191 L149.6 193.1 L145.5 195.4 L141.7 197.8 L137.9 200.3 L134.4 203 L131.1 205.8 L128.1 208.8 L125.3 211.9 L122.7 215.1 L120.5 218.4 L118.5 221.8 L116.9 225.3 L115.5 228.9 L114.3 232.4 L113.4 236 L112.6 239.6 L112 243.2 L111.6 246.8 L111.2 250.4 L110.9 253.9 L110.7 257.5 L110.4 261 L110.1 264.5 L109.7 268 L109.3 271.5 L108.8 275.1 L108.2 278.7 L107.5 282.4 L106.8 286.2 L106.1 290 L105.4 294 L104.7 298 L104.1 302.1 L103.6 306.4 L103.3 310.7 L103.2 315 L103.4 319.5 L104 323.9 L104.8 328.3 L106.1 332.8 L107.7 337.1 L109.8 341.3 L112.4 345.4 L115.4 349.3 L118.8 353 L122.7 356.5 L127 359.7 L131.6 362.7 L136.6 365.3 L141.9 367.7 L147.4 369.7 L153.1 371.4 L159.1 372.8 L165.1 373.9 L171.2 374.7 L177.3 375.3 L183.5 375.6 L189.6 375.7 L195.6 375.6 L201.5 375.4 L207.4 375 L213.1 374.5 L218.7 374 L224.2 373.3 L229.6 372.6 L234.8 371.9 L240 371.1 L245 370.3 L250 369.5 L254.9 368.6 L259.7 367.7 L264.4 366.7 L269.1 365.7 L273.7 364.7 L278.2 363.5 L282.7 362.3 L287 361 L291.3 359.6 L295.5 358 L299.6 356.4 L303.6 354.7 L307.5 352.9 L311.3 351 L315 349 L318.5 347 L322 344.9 L325.4 342.7 L328.7 340.6 L332 338.4 L335.3 336.2 L338.5 334 L341.8 331.8 L345.1 329.6 L348.5 327.5 L351.9 325.3 L355.5 323.2 L359.2 321 L363 318.8 L366.9 316.6 L370.9 314.3 L375.1 311.9 L379.3 309.5 L383.6 306.9 L387.9 304.1 L392.2 301.3 L396.4 298.2 L400.5 295 L404.5 291.6 L408.2 288.1 L411.6 284.4 L414.7 280.5 L417.4 276.4 L419.6 272.3 L421.4 268 Z" style="fill:var(--fig-soft-amber);fill-opacity:0.75;stroke:var(--fig-amber);stroke-width:1.4;stroke-opacity:0.7"/>
+  <line x1="250" y1="262" x2="187.7" y2="324.1" style="stroke:var(--fig-blue);stroke-width:1.6;fill:none;stroke-linecap:round"/>
+  <path d="M182.6 329.2 L186 320.8 L191 325.8 Z" style="fill:var(--fig-blue)"/>
+  <text x="172" y="344.8" text-anchor="middle" class="cm7ee-tl cm7ee-cb"><tspan class="cm7ee-bd">e</tspan><tspan style="font-size:11px" dy="3">1</tspan></text>
+  <line x1="250" y1="262" x2="403.3" y2="289" style="stroke:var(--fig-blue);stroke-width:1.6;fill:none;stroke-linecap:round"/>
+  <path d="M410.4 290.2 L401.7 292.2 L402.9 285.3 Z" style="fill:var(--fig-blue)"/>
+  <text x="425.2" y="297.8" text-anchor="middle" class="cm7ee-tl cm7ee-cb"><tspan class="cm7ee-bd">e</tspan><tspan style="font-size:11px" dy="3">2</tspan></text>
+  <line x1="250" y1="262" x2="250" y2="111.2" style="stroke:var(--fig-blue);stroke-width:1.6;fill:none;stroke-linecap:round"/>
+  <path d="M250 104 L253.5 112.3 L246.5 112.3 Z" style="fill:var(--fig-blue)"/>
+  <text x="250" y="94" text-anchor="middle" class="cm7ee-tl cm7ee-cb"><tspan class="cm7ee-bd">e</tspan><tspan style="font-size:11px" dy="3">3</tspan></text>
+  <line x1="250" y1="262" x2="250" y2="271.8" style="stroke:var(--fig-green);stroke-width:3.6;fill:none;stroke-linecap:round"/>
+  <path d="M250 281.6 L244.5 268.7 L255.5 268.7 Z" style="fill:var(--fig-green)"/>
+  <line x1="250" y1="262" x2="270.5" y2="243.5" style="stroke:var(--fig-red);stroke-width:3.6;fill:none;stroke-linecap:round"/>
+  <path d="M278.8 236 L272.9 248.7 L265.6 240.6 Z" style="fill:var(--fig-red)"/>
+  <text x="266" y="297.6" text-anchor="start" class="cm7ee-tl cm7ee-cg cm7ee-bd cm7ee-halo" style="font-size:18px">ω</text>
+  <text x="266.8" y="230" text-anchor="end" class="cm7ee-tl cm7ee-cr cm7ee-bd cm7ee-halo" style="font-size:18px">L</text>
+  <line x1="278.8" y1="236" x2="255.1" y2="220" style="stroke:var(--fig-amber);stroke-width:3.2;fill:none;stroke-linecap:round"/>
+  <path d="M246.4 214.1 L259.2 216.6 L253.5 225 Z" style="fill:var(--fig-amber)"/>
+  <line x1="278.8" y1="236" x2="303.2" y2="252.5" style="stroke:var(--fig-violet);stroke-width:2.4;fill:none;stroke-linecap:round;stroke-dasharray:5 4"/>
+  <path d="M311.2 257.8 L299.4 255.5 L304.6 247.8 Z" style="fill:var(--fig-violet)"/>
+  <path d="M275.9 238.6 L266 231.9 L268.9 229.3" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="254.4" y="219.1" text-anchor="start" class="cm7ee-tl cm7ee-ca cm7ee-bd cm7ee-halo">ω × L</text>
+  <text x="305.2" y="247.8" text-anchor="end" class="cm7ee-tl cm7ee-cv cm7ee-bd cm7ee-halo">−ω × L</text>
+  <text x="468" y="70" text-anchor="start" class="cm7ee-b">몸체 주축에서 본 각운동량</text>
+  <text x="468" y="94" text-anchor="start" class="cm7ee-t">L = (I₁ω₁, I₂ω₂, I₃ω₃)</text>
+  <text x="468" y="118" text-anchor="start" class="cm7ee-s">그림은 I₁ : I₂ : I₃ = 1 : 2 : 3,</text>
+  <text x="468" y="139" text-anchor="start" class="cm7ee-s">ω = (1.0, 0.42, 0.32) 인 순간</text>
+  <text x="468" y="160" text-anchor="start" class="cm7ee-s">L 은 큰 I 의 축 쪽으로 기울어 ω 와 어긋난다</text>
+  <text x="468" y="205" text-anchor="start" class="cm7ee-b">토크가 0이면 공간에서 L 은 그대로,</text>
+  <text x="468" y="229" text-anchor="start" class="cm7ee-b">몸체에서 본 L 은 −ω × L 로 변한다</text>
+  <text x="468" y="253" text-anchor="start" class="cm7ee-t">(dL/dt)몸체 = −ω × L</text>
+  <text x="468" y="277" text-anchor="start" class="cm7ee-s">주황: ω × L, 보라 점선: −ω × L</text>
+  <text x="468" y="298" text-anchor="start" class="cm7ee-s">(화살표 길이는 단위가 달라 임의로 줄였다)</text>
+</svg>

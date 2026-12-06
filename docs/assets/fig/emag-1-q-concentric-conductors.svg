@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 440" class="fig-small" role="img" aria-labelledby="t-emag-1-q-concentric-conductors d-emag-1-q-concentric-conductors">
+  <title id="t-emag-1-q-concentric-conductors">그림 전자기학 1-12 문제 9의 동심 도체</title>
+  <desc id="d-emag-1-q-concentric-conductors">반지름 a = 5.0 cm인 도체 구(+4.0 nC)와, 같은 중심의 두꺼운 도체 껍질(안쪽 반지름 b = 10 cm, 바깥 반지름 c = 12 cm, −1.0 nC)의 단면. 표면 전하는 그리지 않았다.</desc>
+  <style>
+    .emag-1-q-cc-ax{fill:none;stroke:var(--fig-ink);stroke-width:1.3}
+    .emag-1-q-cc-tk{fill:none;stroke:var(--fig-ink);stroke-width:1}
+    .emag-1-q-cc-gr{fill:none;stroke:var(--fig-line);stroke-width:0.7;stroke-dasharray:2 4}
+    .emag-1-q-cc-t{font-size:14px;fill:var(--fig-ink)}
+    .emag-1-q-cc-tb{font-size:15px;fill:var(--fig-ink);font-weight:600}
+    .emag-1-q-cc-m{font-size:13px;fill:var(--fig-muted)}
+    .emag-1-q-cc-s{font-size:12px;fill:var(--fig-ink)}
+    .emag-1-q-cc-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .emag-1-q-cc-blue{fill:var(--fig-blue)} .emag-1-q-cc-red{fill:var(--fig-red)} .emag-1-q-cc-green{fill:var(--fig-green)}
+    .emag-1-q-cc-amber{fill:var(--fig-amber)} .emag-1-q-cc-violet{fill:var(--fig-violet)} .emag-1-q-cc-teal{fill:var(--fig-teal)}
+    .emag-1-q-cc-ink{fill:var(--fig-ink)} .emag-1-q-cc-mut{fill:var(--fig-muted)}
+  </style>
+  <path d="M40.0 222.0 A180.0 180.0 0 1 0 400.0 222.0 A180.0 180.0 0 1 0 40.0 222.0 Z M70.0 222.0 A150.0 150.0 0 1 1 370.0 222.0 A150.0 150.0 0 1 1 70.0 222.0 Z" style="fill:var(--fig-muted);fill-opacity:0.32;stroke:var(--fig-muted);stroke-width:1.4;fill-rule:evenodd"/>
+  <circle cx="220.0" cy="222.0" r="75.0" style="fill:var(--fig-muted);fill-opacity:0.32;stroke:var(--fig-muted);stroke-width:1.4"/>
+  <circle cx="220.0" cy="222.0" r="3" style="fill:var(--fig-ink);stroke:var(--fig-paper);stroke-width:1.2"/>
+  <text x="220.0" y="196.0" text-anchor="middle" class="emag-1-q-cc-tb emag-1-q-cc-halo">+4.0 nC</text>
+  <text x="220.0" y="63.0" text-anchor="middle" class="emag-1-q-cc-tb">−1.0 nC</text>
+  <line x1="220.0" y1="222.0" x2="156.3" y2="245.2" style="stroke:var(--fig-blue);stroke-width:1.6;fill:none"/>
+  <path d="M149.5 247.7 L156.2 241.7 L158.5 247.9 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <text x="169.7" y="231.4" text-anchor="end" class="emag-1-q-cc-tb emag-1-q-cc-halo" style="fill:var(--fig-blue)"><tspan style="font-style:italic">a</tspan></text>
+  <line x1="220.0" y1="222.0" x2="337.0" y2="303.9" style="stroke:var(--fig-green);stroke-width:1.6;fill:none"/>
+  <path d="M342.9 308.0 L334.1 306.0 L337.9 300.5 Z" style="fill:var(--fig-green);stroke:none"/>
+  <text x="301.7" y="267.6" class="emag-1-q-cc-tb emag-1-q-cc-halo" style="fill:var(--fig-green)"><tspan style="font-style:italic">b</tspan></text>
+  <line x1="220.0" y1="222.0" x2="331.1" y2="89.6" style="stroke:var(--fig-red);stroke-width:1.6;fill:none"/>
+  <path d="M335.7 84.1 L332.9 92.7 L327.8 88.4 Z" style="fill:var(--fig-red);stroke:none"/>
+  <text x="297.4" y="133.3" class="emag-1-q-cc-tb emag-1-q-cc-halo" style="fill:var(--fig-red)"><tspan style="font-style:italic">c</tspan></text>
+  <text x="14.0" y="24.0" class="emag-1-q-cc-t" style="fill:var(--fig-blue)"><tspan style="font-style:italic">a</tspan> = 5.0 cm</text>
+  <text x="14.0" y="44.0" class="emag-1-q-cc-t" style="fill:var(--fig-green)"><tspan style="font-style:italic">b</tspan> = 10 cm</text>
+  <text x="14.0" y="64.0" class="emag-1-q-cc-t" style="fill:var(--fig-red)"><tspan style="font-style:italic">c</tspan> = 12 cm</text>
+  <text x="426.0" y="428.0" text-anchor="end" class="emag-1-q-cc-s">회색: 도체</text>
+</svg>

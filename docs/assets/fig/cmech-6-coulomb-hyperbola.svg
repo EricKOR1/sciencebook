@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" role="img" aria-labelledby="t-cmech-6-coulomb-hyperbola d-cmech-6-coulomb-hyperbola">
   <title id="t-cmech-6-coulomb-hyperbola">그림 고전역학 6-8 쿨롱 척력에 의한 쌍곡선 궤도(ε = 2, Θ = 60°)</title>
-  <desc id="d-cmech-6-coulomb-hyperbola">표적 핵 F(힘 중심)를 초점으로 하는 쌍곡선 가운데 F에서 먼 쪽 가지가 척력의 궤도이다(궤도가 F를 감싸지 않고 바깥으로 휜다). 이심률 ε = 2로 계산해 그렸으므로 sin(Θ/2) = 1/ε에서 Θ = 60°, 대칭축과 점근선 사이 각 φ∞ = 60°이다. 들어오는 점근선과 F 사이의 수직 거리가 충격 매개변수 b = (k/2E)cot(Θ/2) = √3·(k/2E), 가장 가까운 거리는 r_min = 3·(k/2E)이다. 좌표는 k/2E를 길이 단위로 했다.</desc>
+  <desc id="d-cmech-6-coulomb-hyperbola">표적 핵 F(힘 중심)를 초점으로 하는 쌍곡선 가운데 F에서 먼 쪽 가지가 척력의 궤도이다(궤도가 F를 감싸지 않고 바깥으로 휜다). 이심률 ε = 2로 계산해 그렸으므로 sin(Θ/2) = 1/ε에서 Θ = 60°, 대칭축과 점근선 사이 각 φ∞ = 60°이다. 들어오는 점근선과 F 사이의 수직 거리가 충격 매개변수 b = (k/2E)cot(Θ/2) = √3·(k/2E)이고, F에서 꼭짓점까지가 가장 가까운 거리 r_min이다. 좌표는 k/2E를 길이 단위로 했다.</desc>
   <style>
     .c6-coulomb-hyperbola-ax{stroke:var(--fig-ink);stroke-width:1.4;fill:none}
     .c6-coulomb-hyperbola-grid{stroke:var(--fig-line);stroke-width:0.7;stroke-dasharray:3 4;fill:none}
@@ -60,5 +60,5 @@
   <text x="309.2" y="102.7" class="c6-coulomb-hyperbola-s c6-coulomb-hyperbola-fteal">대칭축</text>
   <text x="112.8" y="264.2" class="c6-coulomb-hyperbola-s c6-coulomb-hyperbola-halo">들어오는 점근선</text>
   <text x="542.8" y="-4" class="c6-coulomb-hyperbola-s c6-coulomb-hyperbola-halo">나가는 점근선</text>
-  <text x="672.8" y="405.6" text-anchor="end" class="c6-coulomb-hyperbola-s">ε = 2 → Θ = 60°, b = √3·(k/2E), r_min = 3·(k/2E)</text>
+  <text x="672.8" y="405.6" text-anchor="end" class="c6-coulomb-hyperbola-s">ε = 2 → Θ = 60°, b = √3·(k/2E)</text>
 </svg>

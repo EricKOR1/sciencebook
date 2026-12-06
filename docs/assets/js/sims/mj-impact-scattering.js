@@ -149,7 +149,7 @@ Sims.register('mj-impact-scattering', {
       ctx.strokeStyle = T.figLine; ctx.lineWidth = 1; ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontMono; ctx.textAlign = 'right';
       for (var e = Math.ceil(lo); e <= hi; e++) {
         ctx.beginPath(); ctx.moveTo(L, Y(Math.pow(10, e))); ctx.lineTo(R, Y(Math.pow(10, e))); ctx.stroke();
-        ctx.fillText('10^' + e, L - 5, Y(Math.pow(10, e)) + 4);
+        ctx.fillText('10' + String(e).replace('-', '⁻').replace(/\d/g, function (dg) { return '⁰¹²³⁴⁵⁶⁷⁸⁹'[+dg]; }), L - 5, Y(Math.pow(10, e)) + 4);
       }
       ctx.textAlign = 'center';
       for (var t = 0; t <= 180; t += 30) ctx.fillText(t + '°', X(t), B + 14);
