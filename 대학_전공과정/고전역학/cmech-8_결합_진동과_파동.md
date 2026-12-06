@@ -118,7 +118,7 @@ $$
 
 #### 디딤 예제 1 — 두 용수철 사이의 물체
 
-질량 $m$ 인 물체가 수평면에서 두 벽 사이에 힘상수 $k$, 자연 길이 $l_0$ 인 용수철 두 개로 매여 있다. 벽 사이 거리는 $2l$ ($l>l_0$, 용수철이 늘어나 장력 $\tau_0=k(l-l_0)$ 을 받는다)이다. 물체가 줄에 수직 방향으로 $y$ 만큼 비켜날 때 $U(y)$ 를 2차까지 전개하시오.
+질량 $m$ 인 물체가 수평면에서 두 벽 사이에 힘상수 $k$, 자연 길이 $l_0$ 인 용수철 두 개로 매여 있다. 벽 사이 거리는 $2l$ ($l>l_0$, 용수철이 늘어나 장력 $\tau_0=k(l-l_0)$ 을 받는다. 장력은 일반물리학의 $T$ 대신 $\tau$ 로 쓴다)이다. 물체가 줄에 수직 방향으로 $y$ 만큼 비켜날 때 $U(y)$ 를 2차까지 전개하시오.
 
 **풀이** 각 용수철의 길이는 $\sqrt{l^2+y^2}\approx l+y^2/2l$ 이므로
 
@@ -152,7 +152,7 @@ $\mathsf{K}=\begin{pmatrix}3&-1\\-1&1\end{pmatrix}$, $\mathsf{M}=\begin{pmatrix}
 맥놀이와 파동 묶음은 모두 진동수가 조금 다른 두 진동의 합이다.
 
 $$
-\cos\omega_1t+\cos\omega_2t = 2\cos\!\left(\frac{\omega_2-\omega_1}{2}t\right)\cos\!\left(\frac{\omega_1+\omega_2}{2}t\right)
+\begin{aligned}&\cos\omega_1t+\cos\omega_2t\\&= 2\cos\!\left(\frac{\omega_2-\omega_1}{2}t\right)\cos\!\left(\frac{\omega_1+\omega_2}{2}t\right)\end{aligned}
 $$
 
 느리게 변하는 앞의 인수가 **포락선**, 빠른 뒤의 인수가 **반송파**이다. 계산은 고전역학 「진동」에서처럼 복소 지수로 하고 마지막에 실수부를 취하면 편하다. 선형 방정식 $\mathsf{M}\ddot{\mathbf{q}}+\mathsf{K}\mathbf{q}=0$ 에 $\mathbf{q}=\mathbf{a}e^{i\omega t}$ 를 넣으면 시간 미분이 $-\omega^2$ 곱하기로 바뀌어 미분방정식이 대수 방정식이 된다. 진행파도 $e^{i(kx-\omega t)}$ 로 쓰면 $\partial/\partial x\to ik$, $\partial/\partial t\to-i\omega$ 로 바뀐다.
@@ -280,7 +280,7 @@ $$
 
 ①에서는 운 좋게 더하고 빼는 것만으로 결합이 풀렸다. 자유도가 많거나 대칭이 없으면 그런 요령이 보이지 않는다. 일반 절차를 세우자.
 
-**가정.** 일반화 좌표 $q_1,\dots,q_n$ 으로 기술되는 계가 있고, 구속 조건은 시간에 의존하지 않는다(고전역학 「변분 원리와 라그랑주 역학」의 경우들 대부분). 그러면 운동 에너지는 속도의 2차 형식 $T=\frac12\sum_{ij}m_{ij}(\mathbf{q})\dot{q}_i\dot{q}_j$ 이다. $\mathbf{q}=0$ 이 $U$ 의 극소점(안정 평형)이라 하자.
+**가정.** 일반화 좌표 $q_1,\dots,q_n$ 으로 기술되는 계가 있고, 구속 조건은 시간에 의존하지 않는다(고전역학 「변분 원리와 라그랑주 역학」의 경우들 대부분). 그러면 운동 에너지(일반물리학의 $K$ 를 이 과목에서는 $T$ 로 쓴다)는 속도의 2차 형식 $T=\frac12\sum_{ij}m_{ij}(\mathbf{q})\dot{q}_i\dot{q}_j$ 이다. $\mathbf{q}=0$ 이 $U$ 의 극소점(안정 평형)이라 하자.
 
 **전개.** 작은 진동에서 $q$ 와 $\dot{q}$ 를 모두 1차 작은 양으로 본다. $T$ 는 이미 $\dot{q}$ 의 2차이므로 $m_{ij}(\mathbf{q})$ 는 평형값 $m_{ij}(0)$ 으로 두면 되고(나머지는 3차 이상), $U$ 는 디딤돌 1처럼 2차까지 전개한다.
 
@@ -390,8 +390,7 @@ $$
 로 정의하면(둘째 식은 첫째 식의 양변에 $\mathbf{a}_r^{\mathsf{T}}\mathsf{M}$ 을 곱해 얻는다) 라그랑지안이
 
 $$
-\mathcal{L}=\frac12\dot{\mathbf{Q}}^{\mathsf{T}}(\mathsf{A}^{\mathsf{T}}\mathsf{M}\mathsf{A})\dot{\mathbf{Q}}-\frac12\mathbf{Q}^{\mathsf{T}}(\mathsf{A}^{\mathsf{T}}\mathsf{K}\mathsf{A})\mathbf{Q}
-=\sum_{r=1}^{n}\left(\frac12\dot{Q}_r^2-\frac12\omega_r^2Q_r^2\right)
+\begin{aligned}\mathcal{L}&=\frac12\dot{\mathbf{Q}}^{\mathsf{T}}(\mathsf{A}^{\mathsf{T}}\mathsf{M}\mathsf{A})\dot{\mathbf{Q}}\\&\quad-\frac12\mathbf{Q}^{\mathsf{T}}(\mathsf{A}^{\mathsf{T}}\mathsf{K}\mathsf{A})\mathbf{Q}\\&=\sum_{r=1}^{n}\left(\frac12\dot{Q}_r^2-\frac12\omega_r^2Q_r^2\right)\end{aligned}
 $$
 
 가 된다. $Q_r$ 을 **기준 좌표**(normal coordinate)라 한다. 결합된 $n$ 자유도 계가 **서로 독립인 조화 진동자 $n$ 개의 합**으로 바뀌었다. 각 $Q_r$ 은 $\ddot{Q}_r=-\omega_r^2Q_r$ 을 따로 만족하고, 에너지도 모드마다 따로 보존된다.
@@ -586,9 +585,9 @@ $$
 
 ### ⑥ $N$개의 구슬이 달린 줄 — 고유 모드
 
-이제 자유도를 늘린다. 질량을 무시할 수 있는 줄에 질량 $m$ 인 구슬 $N$ 개가 간격 $a$ 로 달려 있고, 줄은 장력 $\tau$ 로 당겨져 양 끝(구슬 0과 $N+1$ 의 자리)이 고정되어 있다(이 소절부터 $\tau$ 는 운동 에너지가 아니라 장력이다). 줄의 전체 길이는 $L=(N+1)a$ 이고, 라그랑지안 $L$ 과는 문맥으로 구별한다. 구슬 $j$ 의 가로 변위를 $y_j$ 라 하자($y_0=y_{N+1}=0$).
+이제 자유도를 늘린다. 질량을 무시할 수 있는 줄에 질량 $m$ 인 구슬 $N$ 개가 간격 $a$ 로 달려 있고, 줄은 장력 $\tau$ 로 당겨져 양 끝(구슬 0과 $N+1$ 의 자리)이 고정되어 있다(장력은 $\tau$ 로 쓴다. 일반물리학에서는 $T$ 로 썼다). 줄의 전체 길이는 $L=(N+1)a$ 이다(라그랑지안은 $\mathcal{L}$). 구슬 $j$ 의 가로 변위를 $y_j$ 라 하자($y_0=y_{N+1}=0$).
 
-<!-- 그림 요청: N 개의 구슬이 달린 줄(그림에서는 N = 5). 양 끝은 벽에 고정, 구슬 사이 간격 a, 구슬 질량 m. 가로 변위 y_{j-1}, y_j, y_{j+1} 을 세로 화살표로 표시하고, 구슬 j 에 작용하는 두 장력 T 를 줄 조각 방향으로 그리며 각 줄 조각이 수평선과 이루는 작은 각을 표시. 구슬 번호 0(벽), 1, …, j, …, N, N+1(벽). -->
+<!-- 그림 요청: N 개의 구슬이 달린 줄(그림에서는 N = 5). 양 끝은 벽에 고정, 구슬 사이 간격 a, 구슬 질량 m. 가로 변위 y_{j-1}, y_j, y_{j+1} 을 세로 화살표로 표시하고, 구슬 j 에 작용하는 두 장력 τ 를 줄 조각 방향으로 그리며 각 줄 조각이 수평선과 이루는 작은 각을 표시. 구슬 번호 0(벽), 1, …, j, …, N, N+1(벽). -->
 
 **라그랑지안.** 구슬 $j$ 와 $j+1$ 사이 줄 조각의 길이는 $\sqrt{a^2+(y_{j+1}-y_j)^2}\approx a+(y_{j+1}-y_j)^2/2a$ 이다. 디딤 예제 1에서 본 대로, 줄이 늘어나는 동안 장력이 거의 일정하면 퍼텐셜 에너지는 장력 × 늘어난 길이이다.
 
@@ -800,9 +799,7 @@ $$
 이제 구슬 사이 간격 $a$ 를 0으로, 구슬 수를 무한대로 보내되 줄의 선밀도 $\mu=m/a$ 와 길이 $L$ 을 일정하게 둔다. 구슬 번호 $j$ 대신 위치 $x=ja$ 를 쓰고 $y_j(t)\to y(x,t)$ 로 바꾸면, 테일러 전개로
 
 $$
-y_{j\pm1}=y(x\pm a)=y\pm a\frac{\partial y}{\partial x}+\frac{a^2}{2}\frac{\partial^2y}{\partial x^2}\pm\cdots
-\ \Longrightarrow\
-y_{j+1}-2y_j+y_{j-1}=a^2\frac{\partial^2y}{\partial x^2}+O(a^4)
+\begin{aligned}y_{j\pm1}&=y\pm a\frac{\partial y}{\partial x}+\frac{a^2}{2}\frac{\partial^2y}{\partial x^2}\pm\cdots\\\Longrightarrow\ \ &y_{j+1}-2y_j+y_{j-1}\\&=a^2\frac{\partial^2y}{\partial x^2}+O(a^4)\end{aligned}
 $$
 
 이므로 ⑥의 운동 방정식 $\ddot{y}_j=(\tau/ma)(y_{j+1}-2y_j+y_{j-1})$ 은
@@ -816,17 +813,13 @@ $$
 **라그랑지안 밀도.** 라그랑지안도 같은 극한을 취한다. $\sum_j\to\int dx/a$ 이고 $(y_{j+1}-y_j)/a\to\partial y/\partial x$ 이므로
 
 $$
-\mathcal{L}=\sum_j\left[\frac12m\dot{y}_j^2-\frac{\tau}{2a}(y_{j+1}-y_j)^2\right]
-\ \longrightarrow\
-\int_0^L\left[\frac12\mu\left(\frac{\partial y}{\partial t}\right)^2-\frac12\tau\left(\frac{\partial y}{\partial x}\right)^2\right]dx
+\begin{aligned}\mathcal{L}&=\sum_j\left[\frac12m\dot{y}_j^2-\frac{\tau}{2a}(y_{j+1}-y_j)^2\right]\\&\longrightarrow\int_0^L\left[\frac12\mu\left(\frac{\partial y}{\partial t}\right)^2-\frac12\tau\left(\frac{\partial y}{\partial x}\right)^2\right]dx\end{aligned}
 $$
 
-괄호 안의 $\mathscr{L}=\frac12\mu\dot{y}^2-\frac12\tau y'^2$ 을 **라그랑지안 밀도**라 한다($\dot{y}=\partial y/\partial t$, $y'=\partial y/\partial x$). 작용 $S=\iint\mathscr{L}\,dx\,dt$ 의 정류 조건에서 변분을 $y$ 에 대해 취하면(수학 도구 「변분법과 텐서」의 오일러–라그랑주 방정식을 두 변수로 넓힌 것)
+즉 $\mathcal{L}=\int\mathscr{L}\,dx$ 이고, 괄호 안의 $\mathscr{L}=\frac12\mu\dot{y}^2-\frac12\tau y'^2$ 을 **라그랑지안 밀도**라 한다($\dot{y}=\partial y/\partial t$, $y'=\partial y/\partial x$). 작용 $S=\iint\mathscr{L}\,dx\,dt$ 의 정류 조건에서 변분을 $y$ 에 대해 취하면(수학 도구 「변분법과 텐서」의 오일러–라그랑주 방정식을 두 변수로 넓힌 것)
 
 $$
-\frac{\partial}{\partial t}\frac{\partial\mathscr{L}}{\partial\dot{y}}+\frac{\partial}{\partial x}\frac{\partial\mathscr{L}}{\partial y'}-\frac{\partial\mathscr{L}}{\partial y}=0
-\ \Longrightarrow\
-\mu\ddot{y}-\tau y''=0
+\begin{aligned}&\frac{\partial}{\partial t}\frac{\partial\mathscr{L}}{\partial\dot{y}}+\frac{\partial}{\partial x}\frac{\partial\mathscr{L}}{\partial y'}-\frac{\partial\mathscr{L}}{\partial y}=0\\&\Longrightarrow\ \ \mu\ddot{y}-\tau y''=0\end{aligned}
 $$
 
 로 같은 파동 방정식이 나온다. 자유도가 '위치마다 하나씩' 연속적으로 있는 계를 **장**(field)이라 하며, 이 형식은 전자기장과 양자장론까지 그대로 이어진다.
@@ -973,8 +966,7 @@ $$
 **두 파의 합에서 시작한다.** 파수와 진동수가 조금 다른 두 파를 더하면(디딤돌 3)
 
 $$
-\cos(k_1x-\omega_1t)+\cos(k_2x-\omega_2t)
-=2\cos\!\left(\frac{\Delta k}{2}x-\frac{\Delta\omega}{2}t\right)\cos(\bar{k}x-\bar{\omega}t)
+\begin{aligned}&\cos(k_1x-\omega_1t)+\cos(k_2x-\omega_2t)\\&=2\cos\!\left(\frac{\Delta k}{2}x-\frac{\Delta\omega}{2}t\right)\cos(\bar{k}x-\bar{\omega}t)\end{aligned}
 $$
 
 이다. 빠른 반송파는 $\bar{\omega}/\bar{k}$ 로, 느린 포락선은 $\Delta\omega/\Delta k$ 로 움직인다. 두 파가 가까워지면 $\Delta\omega/\Delta k\to d\omega/dk$ 이다.
@@ -1017,7 +1009,7 @@ $$
 | 결합 진자 사슬·플라스마 | $\omega^2=\omega_p^2+v^2k^2$ | $\omega/k>v$ | $v^2k/\omega<v$ | $v_pv_g=v^2$ |
 | 깊은 물의 물결파 | $\omega=\sqrt{gk}$ | $\sqrt{g/k}$ | $v_p/2$ | 정상 |
 
-<!-- 그림 요청: 파동 묶음과 두 속도. 위: 시각 t = 0 의 묶음 y = exp(−x²/4σ₀²)cos(k₀x) (σ₀ = 1, k₀ = 2π, x 범위 −4 ~ 12) 와 포락선(점선). 아래: 같은 묶음이 결합 진자 사슬 연속 극한 ω² = ω_p² + v²k² (ω_p = 6.26 s⁻¹, v = 0.80 m/s, k₀ = π m⁻¹) 에서 시간 20 s 뒤 — 포락선 중심이 v_g t = 6.0 m 로 이동하고 폭이 조금 넓어진 모습, 처음 표시한 마루 하나(빨간 점)는 v_p t = 43 m 를 가서 묶음 밖으로 빠져나가고 묶음 뒤에서 새 마루가 생기는 것을 화살표로 설명. 가로축 x (m), 세로축 y. -->
+<!-- 그림 요청: 파동 묶음과 두 속도. 위: 시각 t = 0 의 묶음 y = exp(−x²/4σ₀²)cos(k₀x) (σ₀ = 1 m, k₀ = π m⁻¹, x 범위 −4 ~ 12 m) 와 포락선(점선). 아래: 같은 묶음이 결합 진자 사슬 연속 극한 ω² = ω_p² + v²k² (ω_p = 6.26 s⁻¹, v = 0.80 m/s, k₀ = π m⁻¹) 에서 시간 20 s 뒤 — 포락선 중심이 v_g t = 6.0 m 로 이동하고 폭이 σ ≈ 1.3 m 로 넓어진 모습(β ≈ 0.082 m²/s), 처음 표시한 마루 하나(빨간 점)는 v_p t = 43 m 를 가서 묶음 밖으로 빠져나가고 묶음 뒤에서 새 마루가 생기는 것을 화살표로 설명. 가로축 x (m), 세로축 y. -->
 
 <!-- 시뮬레이션 요청: 분산 매질 속의 파동 묶음. 분산 관계를 고른다 — (1) 줄 ω = vk, (2) 구슬 사슬 ω = 2ω₀|sin(ka/2)|, (3) 강성 있는 줄 ω² = v²k² + αk⁴, (4) 클라인–고든 ω² = ω_p² + v²k², (5) 깊은 물 ω = √(gk). 조작 변수: 중심 파수 k₀(구슬 사슬은 0 ~ π/a), 처음 폭 σ₀, 분산 세기(α, ω_p, a). 위 창: 가우스 묶음이 움직이는 애니메이션 — 마루 하나는 빨간 점(위상 속도), 포락선 중심은 파란 점(군속도)으로 표시하고 폭 σ(t) 를 숫자로. 아래 창: 고른 분산 관계 곡선 위에 k₀ 의 점, 원점까지의 할선(v_p)과 접선(v_g)을 그려 기울기 값을 표시. 구슬 사슬에서 k₀ → π/a 로 가면 묶음이 멈추는 것, 강성 있는 줄에서 마루가 묶음 뒤로 빠지는 것(v_g > v_p)을 비교할 수 있게. -->
 
@@ -1031,7 +1023,7 @@ $$
 (2) $f_1=220\sqrt{1.0004}=220.04\ \mathrm{Hz}$, $f_{10}=2200\sqrt{1.04}=2243.6\ \mathrm{Hz}$. $f_{10}/10f_1=\sqrt{1.04/1.0004}=1.0196$, $1200\log_2(1.0196)=34$ 센트.
 (3) $v_g/v_p=\dfrac{v^2+2\alpha k^2}{v^2+\alpha k^2}=\dfrac{1+2Bn^2}{1+Bn^2}=\dfrac{1.08}{1.04}=1.04$.
 
-**의미** 34센트는 반음의 3분의 1로, 귀로 충분히 들린다. 높은 배음일수록 기본음의 정수배보다 높아지므로, 조율사는 높은 음을 이론값보다 조금 높게 맞춰 낮은 음의 배음과 맥놀이가 생기지 않게 한다(옥타브 늘이기). 고음 현은 짧고 굵어 $B$ 가 커서 효과가 더 크다.
+**의미** 34센트는 반음의 3분의 1로, 귀로 충분히 들린다. 높은 배음일수록 기본음의 정수배보다 높아지므로, 조율사는 높은 음을 이론값보다 조금 높게 맞춰 낮은 음의 배음과 맥놀이가 생기지 않게 한다(옥타브 늘이기). 고음 현은 길이에 비해 굵어(짧아서) $B$ 가 커서 효과가 더 크다.
 
 #### 예제 12 — 전리층을 지나는 단파
 
@@ -1197,7 +1189,6 @@ $$
 
 > [!WARNING]
 > 진자는 큰 각으로 휘두르지 않는다(작은 진동 근사도 깨진다). 스탠드는 무게에 맞게 고정하고, 추가 실에서 빠지지 않는지 실험 전에 확인한다. 용수철을 지나치게 늘이면 영구 변형되므로 탄성 한계 안에서 쓴다.
-
 
 ---
 
@@ -1420,7 +1411,7 @@ $1-\sin x/x<0.01$, $x=3\pi/2(N+1)$. $x^2/6<0.01$ 에서 $x<0.245$, $N+1>19.2$ �
 
 (1) $n\ge1$ 에서 $-m\omega^2u_n=\kappa_s(u_{n+1}+u_{n-1}-2u_n)$ 에 넣으면 $u_{n\pm1}=-e^{\mp q}u_n$ 이므로 $m\omega^2=\kappa_s(2+e^q+e^{-q})=2\kappa_s(1+\cosh q)$. $n=0$ 에서는 $-m'\omega^2u_0=\kappa_s(-2e^{-q}-2)u_0$ 이므로 $m'\omega^2=2\kappa_s(1+e^{-q})$. 두 식을 나누고 $y=e^{-q}$, $1+\cosh q=(1+y)^2/2y$ 를 쓰면 $r(1+y)^2/2y=1+y$, 즉 $y=r/(2-r)$. 이를 첫 식에 넣으면 $\omega^2=\dfrac{\kappa_s}{m}\dfrac{(1+y)^2}{y}=\dfrac{4\kappa_s}{m\,r(2-r)}$.
 (2) $y=1/3$, $\omega^2=\omega_\text{max}^2/(3/4)$. 201개 사슬을 수치 대각화해도 가장 높은 모드가 $1.1547\,\omega_\text{max}$, 이웃 진폭비 $-0.3333$ 으로 일치한다.
-(3) $r>1$ 이면 $y>1$ 로 진폭이 멀어질수록 커져 규격화할 수 없다. 무거운 원자는 차단 진동수보다 빠르게 떨 수 없으므로 띠 위의 국소 모드를 만들지 못한다(띠 안의 진동과 섞일 뿐이다).
+(3) $r>1$ 이면 $y=e^{-q}$ 가 $0<y<1$ 을 만족하지 못한다($1<r<2$ 에서 $y>1$ 로 진폭이 멀어질수록 커져 규격화할 수 없고, $r\ge2$ 에서는 양수 해가 없다). 무거운 원자는 차단 진동수보다 빠르게 떨 수 없으므로 띠 위의 국소 모드를 만들지 못한다(띠 안의 진동과 섞일 뿐이다).
 
 **채점 포인트** ① 두 영역의 운동 방정식 ② $\cosh$ 를 $y$ 로 정리 ③ $y<1$ 조건 = $r<1$ ④ 수치와 해석(에바네센트파로 갇힌 모드)
 

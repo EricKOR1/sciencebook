@@ -132,7 +132,7 @@ flowchart LR
 ### 디딤돌 2. 쌍곡선 함수 — 제곱 저항의 언어
 
 $$
-\cosh u = \frac{e^u + e^{-u}}{2}, \quad \sinh u = \frac{e^u - e^{-u}}{2}, \quad \tanh u = \frac{\sinh u}{\cosh u}
+\begin{gathered} \cosh u = \frac{e^u + e^{-u}}{2}, \quad \sinh u = \frac{e^u - e^{-u}}{2} \\ \tanh u = \frac{\sinh u}{\cosh u} \end{gathered}
 $$
 
 | 성질 | 식 | 쓰이는 곳 |
@@ -152,7 +152,7 @@ $$
 \begin{aligned}
 e^{-\epsilon} &\approx 1 - \epsilon + \frac{\epsilon^2}{2} - \frac{\epsilon^3}{6} \\
 \ln(1 + \epsilon) &\approx \epsilon - \frac{\epsilon^2}{2} \\
-U(x_0 + \xi) &\approx U(x_0) + U'\xi + \tfrac{1}{2}U''\xi^2
+U(x_0 + \xi) &\approx U(x_0) + U'(x_0)\xi + \tfrac{1}{2}U''(x_0)\xi^2
 \end{aligned}
 $$
 

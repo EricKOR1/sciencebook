@@ -112,7 +112,7 @@ $$
 에 $\mathbf{a} = \mathbf{c} = \mathbf{r}$, $\mathbf{b} = \boldsymbol{\omega}$ 를 넣으면 $\mathbf{r}\times(\boldsymbol{\omega}\times\mathbf{r}) = r^2\boldsymbol{\omega} - \mathbf{r}\,(\mathbf{r}\cdot\boldsymbol{\omega})$ 이다. 이것을 성분으로 쓰면 지표 표기(수학 도구 「변분법과 텐서」의 합 규약: 같은 지표가 두 번 나오면 1부터 3까지 더한다)가 편하다.
 
 $$
-\big[\mathbf{r}\times(\boldsymbol{\omega}\times\mathbf{r})\big]_i = r^2\omega_i - x_i x_j\omega_j = \left(r^2\delta_{ij} - x_ix_j\right)\omega_j
+\begin{aligned} \big[\mathbf{r}\times(\boldsymbol{\omega}\times\mathbf{r})\big]_i &= r^2\omega_i - x_i x_j\omega_j\\ &= \left(r^2\delta_{ij} - x_ix_j\right)\omega_j \end{aligned}
 $$
 
 여기서 크로네커 델타 $\delta_{ij}$ 를 써서 $\omega_i = \delta_{ij}\omega_j$ 로 바꾼 것이 핵심 요령이다. 오른쪽 괄호가 관성 텐서의 '재료'이다.
@@ -262,7 +262,7 @@ $$
 이 된다. 계수 9개의 묶음
 
 $$
-I_{ij} = \sum_\alpha m_\alpha\left(r_\alpha^2\delta_{ij} - x_{\alpha i}x_{\alpha j}\right) \quad\Longrightarrow\quad I_{ij} = \int\left(r^2\delta_{ij} - x_ix_j\right)\rho\,dV
+\begin{aligned} I_{ij} &= \sum_\alpha m_\alpha\left(r_\alpha^2\delta_{ij} - x_{\alpha i}x_{\alpha j}\right)\\ \Longrightarrow\ I_{ij} &= \int\left(r^2\delta_{ij} - x_ix_j\right)\rho\,dV \end{aligned}
 $$
 
 를 O 에 대한 **관성 텐서(inertia tensor)** $\mathsf{I}$ 라 하고, $\mathbf{L} = \mathsf{I}\boldsymbol{\omega}$ 로 쓴다. 행렬로 펼치면
@@ -298,12 +298,12 @@ $$
 **풀이**
 ① 밀도 $\rho = M/a^3$. 대각 성분은
 $$
-I_{xx} = \rho\int_0^a\!\!\int_0^a\!\!\int_0^a (y^2+z^2)\,dx\,dy\,dz = \rho\cdot a\cdot 2\cdot\frac{a^3}{3}\cdot a = \frac23Ma^2
+\begin{aligned} I_{xx} &= \rho\int_0^a\!\!\int_0^a\!\!\int_0^a (y^2+z^2)\,dx\,dy\,dz\\ &= \rho\cdot a\cdot 2\cdot\frac{a^3}{3}\cdot a = \frac23Ma^2 \end{aligned}
 $$
 ($\int_0^a\!\int_0^a y^2\,dy\,dz = a^4/3$ 이고 $z^2$ 항도 같다.)
 ② 관성곱은
 $$
-I_{xy} = -\rho\int_0^a\!\!\int_0^a\!\!\int_0^a xy\,dx\,dy\,dz = -\rho\cdot\frac{a^2}{2}\cdot\frac{a^2}{2}\cdot a = -\frac14Ma^2
+\begin{aligned} I_{xy} &= -\rho\int_0^a\!\!\int_0^a\!\!\int_0^a xy\,dx\,dy\,dz\\ &= -\rho\cdot\frac{a^2}{2}\cdot\frac{a^2}{2}\cdot a = -\frac14Ma^2 \end{aligned}
 $$
 ③ 대칭성으로 세 축이 같은 역할을 하므로
 $$
@@ -336,12 +336,12 @@ $$
 
 $$
 \begin{aligned}
-I_{ij} &= \sum_\alpha m_\alpha\left[(\mathbf{d}+\mathbf{r}'_\alpha)^2\delta_{ij} - (d_i + x'_{\alpha i})(d_j + x'_{\alpha j})\right]\\
-&= I^\text{cm}_{ij} + M\left(d^2\delta_{ij} - d_id_j\right) + \underbrace{\Big[2\mathbf{d}\cdot\textstyle\sum m_\alpha\mathbf{r}'_\alpha\,\delta_{ij} - d_i\sum m_\alpha x'_{\alpha j} - d_j\sum m_\alpha x'_{\alpha i}\Big]}_{=\,0}
+I_{ij} &= \sum_\alpha m_\alpha\Big[(\mathbf{d}+\mathbf{r}'_\alpha)^2\delta_{ij}\\ &\qquad - (d_i + x'_{\alpha i})(d_j + x'_{\alpha j})\Big]\\
+&= I^\text{cm}_{ij} + M\left(d^2\delta_{ij} - d_id_j\right)\\ &\quad + 2\delta_{ij}\,\mathbf{d}\cdot\textstyle\sum_\alpha m_\alpha\mathbf{r}'_\alpha\\ &\quad - d_i\textstyle\sum_\alpha m_\alpha x'_{\alpha j} - d_j\textstyle\sum_\alpha m_\alpha x'_{\alpha i}
 \end{aligned}
 $$
 
-따라서
+마지막 두 줄은 질량 중심의 정의 $\sum_\alpha m_\alpha\mathbf{r}'_\alpha = 0$ 때문에 모두 0이다. 따라서
 
 $$
 \boxed{\,I_{ij}(\mathrm{O}) = I^\text{cm}_{ij} + M\left(d^2\delta_{ij} - d_id_j\right)\,}
@@ -360,9 +360,9 @@ $$
 ① $I_1 = \tfrac{1}{12}(2.0)(3\times0.0025 + 0.040) = 7.92\times10^{-3}$, $I_3 = \tfrac12(2.0)(0.0025) = 2.50\times10^{-3}\ \mathrm{kg\cdot m^2}$.
 ② $d^2 = 0.0025 + 0.010 = 0.0125\ \mathrm{m^2}$. 이동 항 $M(d^2\delta_{ij} - d_id_j)$ 는
 $$
-2.0\begin{pmatrix} 0.0125-0.0025 & 0 & 0.0050\\ 0 & 0.0125 & 0\\ 0.0050 & 0 & 0.0125-0.0100\end{pmatrix} = \begin{pmatrix} 0.020 & 0 & 0.010\\ 0 & 0.025 & 0\\ 0.010 & 0 & 0.005\end{pmatrix}
+\begin{aligned} M\left(d^2\delta_{ij} - d_id_j\right) &= 2.0\begin{pmatrix} 0.0100 & 0 & 0.0050\\ 0 & 0.0125 & 0\\ 0.0050 & 0 & 0.0025\end{pmatrix}\\ &= \begin{pmatrix} 0.020 & 0 & 0.010\\ 0 & 0.025 & 0\\ 0.010 & 0 & 0.005\end{pmatrix} \end{aligned}
 $$
-($-d_xd_z = -(0.050)(-0.10) = +0.0050$)
+(대각은 $d^2 - d_i^2$: $0.0125-0.0025$, $0.0125$, $0.0125-0.0100$. 비대각은 $-d_xd_z = -(0.050)(-0.10) = +0.0050$)
 ③ 더하면 (단위 $\mathrm{kg\cdot m^2}$)
 $$
 \mathsf{I}(\mathrm{O}) = \begin{pmatrix} 0.0279 & 0 & 0.0100\\ 0 & 0.0329 & 0\\ 0.0100 & 0 & 0.0075\end{pmatrix}
@@ -398,7 +398,7 @@ $$
 이 세 방향을 **주축(principal axes)**, 고유값 $I_1, I_2, I_3$ 을 **주 관성 모멘트(principal moments of inertia)** 라 한다. 주축을 좌표축으로 잡으면(디딤돌 4의 축 돌리기) 관성 텐서는 대각이 되고 관성곱이 모두 사라진다.
 
 $$
-\mathsf{I} = \begin{pmatrix} I_1 & 0 & 0\\ 0 & I_2 & 0\\ 0 & 0 & I_3\end{pmatrix}, \qquad \mathbf{L} = I_1\omega_1\hat{\mathbf{e}}_1 + I_2\omega_2\hat{\mathbf{e}}_2 + I_3\omega_3\hat{\mathbf{e}}_3
+\begin{aligned} \mathsf{I} &= \begin{pmatrix} I_1 & 0 & 0\\ 0 & I_2 & 0\\ 0 & 0 & I_3\end{pmatrix}\\ \mathbf{L} &= I_1\omega_1\hat{\mathbf{e}}_1 + I_2\omega_2\hat{\mathbf{e}}_2 + I_3\omega_3\hat{\mathbf{e}}_3 \end{aligned}
 $$
 
 물리적 뜻은 분명하다. **주축 둘레로 돌 때, 그리고 그때만 $\mathbf{L}$ 이 $\boldsymbol{\omega}$ 와 나란하다.** 주축이 몸체에 붙어 있으므로 몸체 축을 주축으로 잡으면 $\mathsf{I}$ 가 시간에 따라 변하지 않는 상수 대각 행렬이 된다. 이것이 ⑦에서 오일러 방정식을 몸체 기준틀에서 쓰는 까닭이다. (텐서의 변환 성질과 주축 변환의 일반론은 수학 도구 「변분법과 텐서」에서 다룬다.)
@@ -471,13 +471,13 @@ $I_{zz} = I_{xx} + I_{yy} = 1.770\ \mathrm{u\cdot Å^2}$ (평면 분자의 수�
 고정점 O (또는 질량 중심)에 대한 회전 운동 에너지는
 
 $$
-T = \frac12\sum_\alpha m_\alpha\lvert\boldsymbol{\omega}\times\mathbf{r}_\alpha\rvert^2 = \frac12\sum_\alpha m_\alpha\left(r_\alpha^2\omega^2 - (\mathbf{r}_\alpha\cdot\boldsymbol{\omega})^2\right) = \frac12\,\omega_iI_{ij}\omega_j
+\begin{aligned} T &= \frac12\sum_\alpha m_\alpha\lvert\boldsymbol{\omega}\times\mathbf{r}_\alpha\rvert^2\\ &= \frac12\sum_\alpha m_\alpha\left(r_\alpha^2\omega^2 - (\mathbf{r}_\alpha\cdot\boldsymbol{\omega})^2\right)\\ &= \frac12\,\omega_iI_{ij}\omega_j \end{aligned}
 $$
 
 이다. 둘째 등호는 $\lvert\mathbf{a}\times\mathbf{b}\rvert^2 = a^2b^2 - (\mathbf{a}\cdot\mathbf{b})^2$ 이다. 따라서
 
 $$
-T = \frac12\,\boldsymbol{\omega}\cdot\mathsf{I}\boldsymbol{\omega} = \frac12\,\boldsymbol{\omega}\cdot\mathbf{L} = \frac12\left(I_1\omega_1^2 + I_2\omega_2^2 + I_3\omega_3^2\right)
+\begin{aligned} T &= \frac12\,\boldsymbol{\omega}\cdot\mathsf{I}\boldsymbol{\omega} = \frac12\,\boldsymbol{\omega}\cdot\mathbf{L}\\ &= \frac12\left(I_1\omega_1^2 + I_2\omega_2^2 + I_3\omega_3^2\right) \end{aligned}
 $$
 
 이고, 마지막 식은 주축 성분으로 쓴 것이다. 회전축 방향의 단위 벡터를 $\hat{\mathbf{n}}$ 이라 하면 $T = \tfrac12(\hat{\mathbf{n}}\cdot\mathsf{I}\hat{\mathbf{n}})\omega^2$ 이므로, $\hat{\mathbf{n}}$ 축에 대한 관성 모멘트는 $I_{\hat{n}} = \hat{\mathbf{n}}\cdot\mathsf{I}\hat{\mathbf{n}} = I_1n_1^2 + I_2n_2^2 + I_3n_3^2$ 이다. 관성 텐서를 알면 **임의 방향의 축에 대한 관성 모멘트**를 바로 얻는다. 강체가 질량 중심 운동도 하면 고전역학 「다입자계와 충돌·산란」의 분해대로 $T = \tfrac12MV^2 + \tfrac12\boldsymbol{\omega}\cdot\mathsf{I}_\text{cm}\boldsymbol{\omega}$ 이다.
@@ -569,7 +569,7 @@ $$
 대칭 팽이 ($I_1 = I_2$)에서는 $\omega_1^2 + \omega_2^2 = \dot\phi^2\sin^2\theta + \dot\theta^2$ 으로 $\psi$ 가 사라진다. 그래서 회전 운동 에너지는
 
 $$
-T = \frac12I_1\left(\dot\theta^2 + \dot\phi^2\sin^2\theta\right) + \frac12I_3\left(\dot\psi + \dot\phi\cos\theta\right)^2
+\begin{aligned} T &= \frac12I_1\left(\dot\theta^2 + \dot\phi^2\sin^2\theta\right)\\ &\quad + \frac12I_3\left(\dot\psi + \dot\phi\cos\theta\right)^2 \end{aligned}
 $$
 
 이 된다. $\psi$ 가 들어 있지 않다는 것(순환 좌표)이 ⑩에서 무거운 팽이를 풀 수 있게 해 주는 열쇠이다.
@@ -636,7 +636,7 @@ $$
 $\boldsymbol{\tau} = 0$ 이면 각 식에 $I_k\omega_k$ 를 곱해 더하자.
 
 $$
-\sum_k I_k^2\omega_k\dot\omega_k = \omega_1\omega_2\omega_3\left[I_1(I_2 - I_3) + I_2(I_3 - I_1) + I_3(I_1 - I_2)\right] = 0
+\begin{aligned} \sum_k I_k^2\omega_k\dot\omega_k &= \omega_1\omega_2\omega_3\big[I_1(I_2 - I_3) + I_2(I_3 - I_1)\\ &\qquad\qquad + I_3(I_1 - I_2)\big] = 0 \end{aligned}
 $$
 
 이므로 $L^2 = \sum_k I_k^2\omega_k^2$ 이 보존된다. 대신 $\omega_k$ 를 곱해 더하면 대괄호가 $(I_2 - I_3) + (I_3 - I_1) + (I_1 - I_2) = 0$ 이 되어 $2T = \sum_k I_k\omega_k^2$ 가 보존된다. 공간에서 $\mathbf{L}$ 은 벡터 전체가 보존되지만, 몸체에서 보면 $\mathbf{L}$ 의 **크기만** 보존되고 방향은 몸체에 대해 움직인다. 이 두 보존량이 ⑨의 안정성 그림의 재료이다.
@@ -767,7 +767,7 @@ $$
 선형화 없이도 ⑦의 두 보존량으로 전체 운동을 그릴 수 있다. 몸체에서 본 $\mathbf{L} = (L_1, L_2, L_3)$ 은 두 조건
 
 $$
-L_1^2 + L_2^2 + L_3^2 = L^2 \quad(\text{구}), \qquad \frac{L_1^2}{I_1} + \frac{L_2^2}{I_2} + \frac{L_3^2}{I_3} = 2T \quad(\text{타원면})
+\begin{aligned} &L_1^2 + L_2^2 + L_3^2 = L^2 &&(\text{구})\\ &\frac{L_1^2}{I_1} + \frac{L_2^2}{I_2} + \frac{L_3^2}{I_3} = 2T &&(\text{타원면}) \end{aligned}
 $$
 
 을 동시에 만족해야 하므로, 구와 타원면이 만나는 곡선 위를 따라 움직인다. $I_1 < I_2 < I_3$ 이라 하면 타원면의 반지름은 $\sqrt{2TI_k}$ 로 3축 방향이 가장 길고 1축 방향이 가장 짧다. 반지름 $L$ 인 구가 타원면과 만나려면 $2TI_1 \le L^2 \le 2TI_3$ 이어야 한다.
@@ -821,22 +821,22 @@ $I_\text{작} = \tfrac{1}{12}(0.60)(0.17^2 + 0.030^2) = 1.49\times10^{-3}\ \math
 이제 중력을 받는 대칭 팽이를 보자. 팽이의 뾰족한 끝 O 가 바닥의 한 점에 고정되어 미끄러지지 않고, 질량 중심이 대칭축 위로 O 에서 $\ell$ 만큼 떨어져 있다. 주 관성 모멘트는 고정점 O 에 대한 값으로 $I_1 = I_2$ (평행축 정리로 $I_1 = I_1^\text{cm} + M\ell^2$), $I_3$ 이다. 오일러 각 $(\phi, \theta, \psi)$ 를 일반화 좌표로 쓰면 ⑥의 운동 에너지와 퍼텐셜 에너지 $U = M g\ell\cos\theta$ 에서
 
 $$
-\mathcal{L} = \frac12I_1\left(\dot\theta^2 + \dot\phi^2\sin^2\theta\right) + \frac12I_3\left(\dot\psi + \dot\phi\cos\theta\right)^2 - Mg\ell\cos\theta
+\begin{aligned} \mathcal{L} &= \frac12I_1\left(\dot\theta^2 + \dot\phi^2\sin^2\theta\right)\\ &\quad + \frac12I_3\left(\dot\psi + \dot\phi\cos\theta\right)^2 - Mg\ell\cos\theta \end{aligned}
 $$
 
 이다. $\phi$ 와 $\psi$ 가 $\mathcal{L}$ 에 나타나지 않으므로(순환 좌표, 고전역학 「변분 원리와 라그랑주 역학」) 두 일반화 운동량이 보존된다.
 
 $$
 \begin{aligned}
-p_\psi &= \frac{\partial\mathcal{L}}{\partial\dot\psi} = I_3\left(\dot\psi + \dot\phi\cos\theta\right) = I_3\omega_3 \equiv I_1a\\
-p_\phi &= \frac{\partial\mathcal{L}}{\partial\dot\phi} = I_1\dot\phi\sin^2\theta + I_3\omega_3\cos\theta \equiv I_1b
+p_\psi &= \frac{\partial\mathcal{L}}{\partial\dot\psi} = I_3\left(\dot\psi + \dot\phi\cos\theta\right)\\ &= I_3\omega_3 \equiv I_1a\\
+p_\phi &= \frac{\partial\mathcal{L}}{\partial\dot\phi}\\ &= I_1\dot\phi\sin^2\theta + I_3\omega_3\cos\theta \equiv I_1b
 \end{aligned}
 $$
 
 $p_\psi$ 는 대칭축 방향의 각운동량 $L_3$, $p_\phi$ 는 연직 방향의 각운동량 $L_z$ 이다. 중력의 토크가 수평이고 대칭축에도 수직이어서 두 성분을 바꾸지 못하기 때문이다. 상수를 $I_1$ 로 나눠 $a$, $b$ (단위 $\mathrm{s^{-1}}$)로 쓰면 식이 깔끔해진다. 셋째 보존량은 에너지
 
 $$
-E = \frac12I_1\left(\dot\theta^2 + \dot\phi^2\sin^2\theta\right) + \frac12I_3\omega_3^2 + Mg\ell\cos\theta
+\begin{aligned} E &= \frac12I_1\left(\dot\theta^2 + \dot\phi^2\sin^2\theta\right)\\ &\quad + \frac12I_3\omega_3^2 + Mg\ell\cos\theta \end{aligned}
 $$
 
 이다.
@@ -846,13 +846,13 @@ $$
 $p_\phi$ 의 식에서 $\dot\phi = \dfrac{b - a\cos\theta}{\sin^2\theta}$ 이다. 이것을 에너지에 넣고 상수 $\tfrac12I_3\omega_3^2$ 를 옮기면
 
 $$
-E' \equiv E - \frac12I_3\omega_3^2 = \frac12I_1\dot\theta^2 + \underbrace{\frac{I_1}{2}\frac{(b - a\cos\theta)^2}{\sin^2\theta} + Mg\ell\cos\theta}_{U_\text{eff}(\theta)}
+\begin{aligned} E' &\equiv E - \frac12I_3\omega_3^2 = \frac12I_1\dot\theta^2 + U_\text{eff}(\theta)\\ U_\text{eff}(\theta) &\equiv \frac{I_1}{2}\frac{(b - a\cos\theta)^2}{\sin^2\theta} + Mg\ell\cos\theta \end{aligned}
 $$
 
 이 되어, 기울기 $\theta$ 만의 1차원 운동이 된다(고전역학 「중심력과 궤도 운동」의 유효 퍼텐셜과 같은 방법이다). $U_\text{eff}$ 는 $\theta \to 0$, $\pi$ 에서 무한대로 커지는 골짜기 모양이므로 $\theta$ 는 두 전환점 $\theta_1 \le \theta \le \theta_2$ 사이를 오간다. 이 오르내림이 **장동(nutation)** 이고, 그동안 $\dot\phi$ 로 축이 연직선 둘레를 도는 것이 **세차(precession)** 이다. $u = \cos\theta$ 로 바꾸면
 
 $$
-\dot u^2 = f(u) \equiv (1 - u^2)(\alpha - \beta u) - (b - au)^2, \qquad \alpha = \frac{2E'}{I_1},\ \ \beta = \frac{2Mg\ell}{I_1}
+\begin{aligned} \dot u^2 &= f(u) \equiv (1 - u^2)(\alpha - \beta u) - (b - au)^2\\ \alpha &= \frac{2E'}{I_1}, \qquad \beta = \frac{2Mg\ell}{I_1} \end{aligned}
 $$
 
 인 3차식이 되고, 전환점은 $f(u) = 0$ 의 근 가운데 $[-1, 1]$ 안에 있는 두 근 $u_2 \le u_1$ 이다.
@@ -868,13 +868,13 @@ $$
 장동 없이 $\theta = \theta_0$ 를 유지하며 일정한 $\dot\phi = \Omega$ 로 세차하는 **정상 세차(steady precession)** 의 조건은 $\theta$ 에 대한 라그랑주 방정식에 $\ddot\theta = 0$ 을 넣어 얻는다.
 
 $$
-I_1\ddot\theta = I_1\dot\phi^2\sin\theta\cos\theta - I_3\omega_3\dot\phi\sin\theta + Mg\ell\sin\theta
+\begin{aligned} I_1\ddot\theta &= I_1\dot\phi^2\sin\theta\cos\theta\\ &\quad - I_3\omega_3\dot\phi\sin\theta + Mg\ell\sin\theta \end{aligned}
 $$
 
 에서 $\sin\theta_0 \ne 0$ 이면
 
 $$
-I_1\cos\theta_0\,\Omega^2 - I_3\omega_3\,\Omega + Mg\ell = 0, \qquad \Omega_\pm = \frac{I_3\omega_3 \pm\sqrt{I_3^2\omega_3^2 - 4I_1Mg\ell\cos\theta_0}}{2I_1\cos\theta_0}
+\begin{aligned} &I_1\cos\theta_0\,\Omega^2 - I_3\omega_3\,\Omega + Mg\ell = 0\\ &\Omega_\pm = \frac{I_3\omega_3 \pm\sqrt{I_3^2\omega_3^2 - 4I_1Mg\ell\cos\theta_0}}{2I_1\cos\theta_0} \end{aligned}
 $$
 
 이다. 실근이 있으려면 ($\theta_0 < 90^\circ$ 일 때) $I_3^2\omega_3^2 \ge 4I_1Mg\ell\cos\theta_0$, 곧 **충분히 빨리 돌아야** 정상 세차가 가능하다. **빠른 팽이**($I_3^2\omega_3^2 \gg 4I_1Mg\ell$)에서 제곱근을 전개하면 두 근은
@@ -907,7 +907,7 @@ $$
 
 로 되풀이하고, 그동안 세차 각속도는 0과 $2Mg\ell/(I_3\omega_3)$ 사이를 오가 **평균적으로 느린 세차 $Mg\ell/(I_3\omega_3)$** 가 된다. 빨리 돌수록 장동은 빠르고($\propto\omega_3$) 작아져($\propto1/\omega_3^2$) 눈에 띄지 않는다. 실제 팽이에서는 바닥과의 마찰이 이 작은 장동을 빠르게 감쇠시켜 정상 세차만 남긴다.
 
-<!-- 시뮬레이션 요청: (3D) 무거운 대칭 팽이의 세차와 장동. 고정점 위에 원판 팽이를 그리고 라그랑주 방정식(또는 오일러 각에 대한 운동 방정식)을 수치 적분한다. 슬라이더: 자전 각속도 ω3(50~600 rad/s), 처음 기울기 θ0(5°~80°), 처음 세차 각속도 φ̇0(−2배 ~ +2배의 느린 세차값), M g ℓ, I3/I1. 대칭축 끝점의 자취를 남겨 물결·고리·뾰족점 모양이 바뀌는 것을 보여 주고, 옆 그래프에 U_eff(θ)와 에너지 E′ 수평선(전환점 θ1, θ2 표시), θ(t)·φ̇(t) 그래프를 함께 그린다. '정상 세차로 놓기' 단추는 Ω₋ 와 Ω₊ 를 계산해 초기값으로 넣고, ω3 를 줄여 잠자는 팽이 조건 I3²ω3² = 4I1Mgℓ 아래로 내려가면 똑바로 선 팽이가 쓰러지는 것을 보여 준다. -->
+<!-- 시뮬레이션 요청: (3D) 무거운 대칭 팽이의 세차와 장동. 고정점 위에 원판 팽이를 그리고 라그랑주 방정식(또는 오일러 각에 대한 운동 방정식)을 수치 적분한다. 슬라이더: 자전 각속도 ω3(50~600 rad/s), 처음 기울기 θ0(5°~80°), 처음 세차 각속도 φ̇0(−2배 ~ +2배의 느린 세차값), M g ℓ, I3/I1. 기본값은 예제 13의 팽이(I1 = 6.34×10⁻⁵ kg·m², I3 = 1.875×10⁻⁵ kg·m², Mgℓ = 0.01764 N·m, ω3 = 300 rad/s, θ0 = 20°, φ̇0 = 0)로 둔다. 잠자는 팽이를 보이는 '똑바로 세우기' 단추는 θ0 = 0.5° 로 놓는다. 대칭축 끝점의 자취를 남겨 물결·고리·뾰족점 모양이 바뀌는 것을 보여 주고, 옆 그래프에 U_eff(θ)와 에너지 E′ 수평선(전환점 θ1, θ2 표시), θ(t)·φ̇(t) 그래프를 함께 그린다. '정상 세차로 놓기' 단추는 Ω₋ 와 Ω₊ 를 계산해 초기값으로 넣고, ω3 를 줄여 잠자는 팽이 조건 I3²ω3² = 4I1Mgℓ 아래로 내려가면 똑바로 선 팽이가 쓰러지는 것을 보여 준다. -->
 
 #### 잠자는 팽이
 
@@ -1030,7 +1030,7 @@ $$
 양자역학에서 각운동량의 크기는 $\hbar^2 J(J+1)$ 로 양자화된다(「양자역학」 각운동량 단원). 자유 회전의 에너지 $T = L_1^2/2I_1 + L_2^2/2I_2 + L_3^2/2I_3$ 를 그대로 연산자로 바꾸면 분자의 회전 해밀토니안이 된다. 대칭 팽이($I_1 = I_2$)이면 몸체 축 성분 $L_3 = \hbar K$ 도 양자화되어
 
 $$
-E_{JK} = \frac{\hbar^2J(J+1)}{2I_1} + \hbar^2K^2\left(\frac{1}{2I_3} - \frac{1}{2I_1}\right), \qquad \lvert K\rvert \le J
+\begin{aligned} E_{JK} &= \frac{\hbar^2J(J+1)}{2I_1} + \hbar^2K^2\left(\frac{1}{2I_3} - \frac{1}{2I_1}\right)\\ \lvert K\rvert &\le J \end{aligned}
 $$
 
 이다. 고전적인 ⑨의 에너지 타원면과 각운동량 구의 교선(폴호드)은 양자역학에서 회전 준위의 배열로 바뀐다. 비대칭 팽이인 물 분자의 준위는 이 식처럼 닫힌 꼴로 쓸 수 없어 행렬을 대각화해 구하며, 중간 축 근처의 분리선은 준위 간격이 촘촘해지는 곳에 해당한다.

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" role="img" aria-labelledby="t-cmech-10-hyperbolic-motion d-cmech-10-hyperbolic-motion">
+  <title id="t-cmech-10-hyperbolic-motion">그림 고전역학 10-13 일정한 고유 가속도 운동(쌍곡선 운동)의 세계선</title>
+  <desc id="d-cmech-10-hyperbolic-motion">원점에서 정지해 출발한 우주선의 세계선 x = √(1 + (ct)²) − 1 (단위 c²/g)은 점근선 x = ct − 1에 다가가는 쌍곡선이다. 고유 시간 gτ/c = 0.5, 1.0, 1.5인 점은 (0.128, 0.521), (0.543, 1.175), (1.352, 2.129)이다. 출발점에서 ct = 1 이후에 보낸 빛은 우주선을 따라잡지 못한다.</desc>
+  <style>
+    .cm10hm-ax{stroke:var(--fig-ink);stroke-width:1.4;fill:none}
+    .cm10hm-grid{stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:3 4;fill:none}
+    .cm10hm-t{font-size:14px;fill:var(--fig-ink)}
+    .cm10hm-s{font-size:13px;fill:var(--fig-muted)}
+    .cm10hm-b{font-size:14px;fill:var(--fig-ink);font-weight:600}
+    .cm10hm-tk{stroke:var(--fig-ink);stroke-width:1.2}
+    .cm10hm-blue{stroke:var(--fig-blue);stroke-width:2;fill:none}
+    .cm10hm-red{stroke:var(--fig-red);stroke-width:2.4;fill:none}
+    .cm10hm-green{stroke:var(--fig-green);stroke-width:2.4;fill:none}
+    .cm10hm-amber{stroke:var(--fig-amber);stroke-width:2.4;fill:none}
+    .cm10hm-violet{stroke:var(--fig-violet);stroke-width:2.4;fill:none}
+    .cm10hm-gray{stroke:var(--fig-line);stroke-width:1.6;fill:none}
+    .cm10hm-light{stroke:var(--fig-amber);stroke-width:1.4;stroke-dasharray:5 4;fill:none}
+    .cm10hm-dash{stroke:var(--fig-muted);stroke-width:1.3;stroke-dasharray:5 4;fill:none}
+    .cm10hm-dotg{stroke:var(--fig-ink);stroke-width:1.2;stroke-dasharray:2 4;fill:none}
+    .cm10hm-ink{stroke:var(--fig-ink);stroke-width:2.6;fill:none}
+    .cm10hm-pt{fill:var(--fig-ink);stroke:var(--fig-paper);stroke-width:1.5}
+    .cm10hm-ptb{fill:var(--fig-blue);stroke:var(--fig-paper);stroke-width:1.5}
+    .cm10hm-ptr{fill:var(--fig-red);stroke:var(--fig-paper);stroke-width:1.5}
+    .cm10hm-ptv{fill:var(--fig-violet);stroke:var(--fig-paper);stroke-width:1.5}
+    .cm10hm-tb{font-size:14px;fill:var(--fig-blue)}
+    .cm10hm-tr{font-size:14px;fill:var(--fig-red)}
+    .cm10hm-tg{font-size:14px;fill:var(--fig-green)}
+    .cm10hm-ta{font-size:14px;fill:var(--fig-amber)}
+    .cm10hm-tv{font-size:14px;fill:var(--fig-violet)}
+    .cm10hm-box{fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1}
+    .cm10hm-hl{fill:var(--fig-soft-amber);stroke:none}
+    .cm10hm-ahb{fill:var(--fig-blue)}
+    .cm10hm-ahk{fill:var(--fig-ink)}
+
+  </style>
+  <line x1="70" y1="442" x2="490" y2="442" class="cm10hm-grid"/>
+  <line x1="70" y1="372" x2="490" y2="372" class="cm10hm-grid"/>
+  <line x1="70" y1="302" x2="490" y2="302" class="cm10hm-grid"/>
+  <line x1="70" y1="232" x2="490" y2="232" class="cm10hm-grid"/>
+  <line x1="70" y1="162" x2="490" y2="162" class="cm10hm-grid"/>
+  <line x1="70" y1="92" x2="490" y2="92" class="cm10hm-grid"/>
+  <line x1="70" y1="22" x2="490" y2="22" class="cm10hm-grid"/>
+  <rect x="70" y="22" width="420" height="420" class="cm10hm-ax"/>
+  <line x1="70" y1="442" x2="70" y2="447" class="cm10hm-tk"/>
+  <text x="70" y="461" text-anchor="middle" class="cm10hm-s">0</text>
+  <line x1="140" y1="442" x2="140" y2="447" class="cm10hm-tk"/>
+  <text x="140" y="461" text-anchor="middle" class="cm10hm-s">0.5</text>
+  <line x1="210" y1="442" x2="210" y2="447" class="cm10hm-tk"/>
+  <text x="210" y="461" text-anchor="middle" class="cm10hm-s">1</text>
+  <line x1="280" y1="442" x2="280" y2="447" class="cm10hm-tk"/>
+  <text x="280" y="461" text-anchor="middle" class="cm10hm-s">1.5</text>
+  <line x1="350" y1="442" x2="350" y2="447" class="cm10hm-tk"/>
+  <text x="350" y="461" text-anchor="middle" class="cm10hm-s">2</text>
+  <line x1="420" y1="442" x2="420" y2="447" class="cm10hm-tk"/>
+  <text x="420" y="461" text-anchor="middle" class="cm10hm-s">2.5</text>
+  <line x1="490" y1="442" x2="490" y2="447" class="cm10hm-tk"/>
+  <text x="490" y="461" text-anchor="middle" class="cm10hm-s">3</text>
+  <line x1="65" y1="442" x2="70" y2="442" class="cm10hm-tk"/>
+  <text x="62" y="446.5" text-anchor="end" class="cm10hm-s">0</text>
+  <line x1="65" y1="372" x2="70" y2="372" class="cm10hm-tk"/>
+  <text x="62" y="376.5" text-anchor="end" class="cm10hm-s">0.5</text>
+  <line x1="65" y1="302" x2="70" y2="302" class="cm10hm-tk"/>
+  <text x="62" y="306.5" text-anchor="end" class="cm10hm-s">1</text>
+  <line x1="65" y1="232" x2="70" y2="232" class="cm10hm-tk"/>
+  <text x="62" y="236.5" text-anchor="end" class="cm10hm-s">1.5</text>
+  <line x1="65" y1="162" x2="70" y2="162" class="cm10hm-tk"/>
+  <text x="62" y="166.5" text-anchor="end" class="cm10hm-s">2</text>
+  <line x1="65" y1="92" x2="70" y2="92" class="cm10hm-tk"/>
+  <text x="62" y="96.5" text-anchor="end" class="cm10hm-s">2.5</text>
+  <line x1="65" y1="22" x2="70" y2="22" class="cm10hm-tk"/>
+  <text x="62" y="26.5" text-anchor="end" class="cm10hm-s">3</text>
+  <text x="280" y="478" text-anchor="middle" class="cm10hm-t">x (단위 c²/g)</text>
+  <text x="28" y="232" text-anchor="middle" transform="rotate(-90 28 232)" class="cm10hm-t">ct (단위 c²/g)</text>
+  <line x1="70" y1="442" x2="490" y2="22" class="cm10hm-dotg"/>
+  <line x1="70" y1="302" x2="350" y2="22" class="cm10hm-light" style="stroke-width:2"/>
+  <path d="M70 442 L70.2 434.3 L70.9 425.9 L72 418.2 L73.7 409.7 L75.8 401.3 L78.4 392.9 L84.7 376.1 L93.3 357.9 L103.8 338.9 L116.6 318.6 L132.2 296.2 L150 272.3 L170.6 246.4 L194.5 217.6 L221.7 186.1 L252.9 151 L288.1 112.5 L327.8 69.7 L372.7 22" class="cm10hm-red" style="stroke-width:3.2"/>
+  <circle cx="87.9" cy="369" r="5" class="cm10hm-pt"/>
+  <text x="97.9" y="374" text-anchor="start" class="cm10hm-t">gτ/c = 0.5</text>
+  <circle cx="146" cy="277.5" r="5" class="cm10hm-pt"/>
+  <text x="156" y="282.5" text-anchor="start" class="cm10hm-t">gτ/c = 1.0</text>
+  <circle cx="259.3" cy="143.9" r="5" class="cm10hm-pt"/>
+  <text x="269.3" y="148.9" text-anchor="start" class="cm10hm-t">gτ/c = 1.5</text>
+  <circle cx="70" cy="302" r="4" class="cm10hm-pt"/>
+  <text x="483" y="57" text-anchor="end" class="cm10hm-tr" font-weight="600">세계선</text>
+  <text x="483" y="75" text-anchor="end" class="cm10hm-tr">x = √(1 + (ct)²) − 1</text>
+  <text x="302.4" y="33.2" text-anchor="end" class="cm10hm-s">x = ct</text>
+  <text x="506" y="120" text-anchor="start" class="cm10hm-ta">주황 점선: x = ct − 1</text>
+  <text x="506" y="141" text-anchor="start" class="cm10hm-s">세계선의 점근선이자,</text>
+  <text x="506" y="162" text-anchor="start" class="cm10hm-s">출발점 x = 0에서 ct = 1에</text>
+  <text x="506" y="183" text-anchor="start" class="cm10hm-s">출발한 빛의 세계선</text>
+  <text x="506" y="214" text-anchor="start" class="cm10hm-ta">ct = 1 과 그 뒤에 출발한</text>
+  <text x="506" y="235" text-anchor="start" class="cm10hm-ta">빛은 우주선에 닿지 못함</text>
+  <text x="506" y="266" text-anchor="start" class="cm10hm-s">검은 점선: 원점의 빛 x = ct</text>
+  <text x="506" y="287" text-anchor="start" class="cm10hm-s">검은 점: 고유 시간 표시</text>
+</svg>

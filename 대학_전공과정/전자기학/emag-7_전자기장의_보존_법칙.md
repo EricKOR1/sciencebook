@@ -612,7 +612,8 @@ $$
 곱의 미분과 패러데이 법칙으로
 
 $$
-\frac{\partial}{\partial t}(\mathbf{E}\times\mathbf{B}) = \frac{\partial\mathbf{E}}{\partial t}\times\mathbf{B} + \mathbf{E}\times\frac{\partial\mathbf{B}}{\partial t} = \frac{\partial\mathbf{E}}{\partial t}\times\mathbf{B} - \mathbf{E}\times(\nabla\times\mathbf{E})
+\begin{aligned}\frac{\partial}{\partial t}(\mathbf{E}\times\mathbf{B}) &= \frac{\partial\mathbf{E}}{\partial t}\times\mathbf{B} + \mathbf{E}\times\frac{\partial\mathbf{B}}{\partial t} \\
+&= \frac{\partial\mathbf{E}}{\partial t}\times\mathbf{B} - \mathbf{E}\times(\nabla\times\mathbf{E})\end{aligned}
 $$
 
 이므로 $-\varepsilon_0\,\partial_t\mathbf{E}\times\mathbf{B} = -\varepsilon_0\,\partial_t(\mathbf{E}\times\mathbf{B}) - \varepsilon_0\mathbf{E}\times(\nabla\times\mathbf{E})$이다. 또 $(\nabla\times\mathbf{B})\times\mathbf{B} = -\mathbf{B}\times(\nabla\times\mathbf{B})$이다. 그리고 $\mathbf{E}$와 $\mathbf{B}$를 같은 꼴로 만들기 위해 0인 항 $\frac{1}{\mu_0}(\nabla\cdot\mathbf{B})\mathbf{B}$를 더한다.
@@ -630,9 +631,8 @@ $$
 디딤돌 1의 항등식 $\mathbf{E}\times(\nabla\times\mathbf{E}) = \frac{1}{2}\nabla E^2 - (\mathbf{E}\cdot\nabla)\mathbf{E}$를 쓰면 첫째 괄호의 $i$ 성분은
 
 $$
-(\partial_jE_j)E_i + E_j\partial_jE_i - \frac{1}{2}\partial_i(E^2)
-= \partial_j(E_iE_j) - \frac{1}{2}\partial_j(\delta_{ij}E^2)
-= \partial_j\!\left(E_iE_j - \frac{1}{2}\delta_{ij}E^2\right)
+\begin{aligned}&(\partial_jE_j)E_i + E_j\partial_jE_i - \frac{1}{2}\partial_i(E^2) \\
+&= \partial_j(E_iE_j) - \frac{1}{2}\partial_j(\delta_{ij}E^2) = \partial_j\!\left(E_iE_j - \frac{1}{2}\delta_{ij}E^2\right)\end{aligned}
 $$
 
 이다(곱의 미분 $\partial_j(E_iE_j) = E_i\partial_jE_j + E_j\partial_jE_i$). 자기장 괄호도 똑같다. 따라서 **맥스웰 변형력 텐서**(Maxwell stress tensor)
@@ -666,9 +666,8 @@ $$
 를 정의하면
 
 $$
-\frac{d}{dt}\left(\mathbf{p}_\text{역학} + \int_\mathcal{V}\mathbf{g}\,d\tau\right) = \oint_{\partial\mathcal{V}}\mathsf{T}\cdot d\mathbf{a},
-\qquad
-\frac{\partial\mathbf{g}}{\partial t} + \nabla\cdot(-\mathsf{T}) = -\mathbf{f}
+\begin{aligned}&\frac{d}{dt}\left(\mathbf{p}_\text{역학} + \int_\mathcal{V}\mathbf{g}\,d\tau\right) = \oint_{\partial\mathcal{V}}\mathsf{T}\cdot d\mathbf{a}, \\
+&\frac{\partial\mathbf{g}}{\partial t} + \nabla\cdot(-\mathsf{T}) = -\mathbf{f}\end{aligned}
 $$
 
 가 된다. 디딤돌 2의 틀과 비교하면, **$-T_{ij}$는 $i$ 방향 운동량이 $j$ 방향으로 흐르는 선속**(단위 시간·단위 넓이당)이다. 부피 속 '전하 + 장'의 운동량은 표면을 지나 드나드는 운동량 흐름 $\oint\mathsf{T}\cdot d\mathbf{a}$만큼만 변한다. 장 전체(모든 공간)를 포함하면 표면 항이 사라져 전체 운동량이 보존된다.
@@ -698,7 +697,8 @@ $$
 이다. 법선 $\hat{\mathbf{n}}$인 면에 작용하는 단위 넓이당 힘은 $\mathbf{t} = \mathsf{T}\hat{\mathbf{n}}$, 즉
 
 $$
-\mathbf{t} = \varepsilon_0\left[(\mathbf{E}\cdot\hat{\mathbf{n}})\mathbf{E} - \frac{1}{2}E^2\hat{\mathbf{n}}\right] + \frac{1}{\mu_0}\left[(\mathbf{B}\cdot\hat{\mathbf{n}})\mathbf{B} - \frac{1}{2}B^2\hat{\mathbf{n}}\right]
+\begin{aligned}\mathbf{t} = {}&\varepsilon_0\left[(\mathbf{E}\cdot\hat{\mathbf{n}})\mathbf{E} - \frac{1}{2}E^2\hat{\mathbf{n}}\right] \\
+&+ \frac{1}{\mu_0}\left[(\mathbf{B}\cdot\hat{\mathbf{n}})\mathbf{B} - \frac{1}{2}B^2\hat{\mathbf{n}}\right]\end{aligned}
 $$
 
 이다($\hat{\mathbf{n}}$은 둘러싼 부피의 **바깥**을 향한다). 이것은 패러데이가 그린 그림 그대로이다.
@@ -773,7 +773,7 @@ $$
 $$
 
 이므로 $\mathbf{F} = -\dfrac{1}{2}\varepsilon_0E^2A\,\hat{\mathbf{z}} = -\dfrac{Q^2}{2\varepsilon_0A}\hat{\mathbf{z}}$, 아래판 쪽으로 끌리는 인력이다.
-(2) 전하가 일정할 때 $U = \dfrac{Q^2}{2C} = \dfrac{Q^2d}{2\varepsilon_0A}$이고 $F_z = -\dfrac{\partial U}{\partial d} = -\dfrac{Q^2}{2\varepsilon_0A}$로 같다. 단위 넓이당으로는 $\sigma^2/(2\varepsilon_0)$, 전자기학 1의 도체 표면이 받는 힘과 같다.
+(2) 전하가 일정할 때 $U = \dfrac{Q^2}{2C} = \dfrac{Q^2d}{2\varepsilon_0A}$이고 $F_z = -\dfrac{\partial U}{\partial d} = -\dfrac{Q^2}{2\varepsilon_0A}$로 같다. 단위 넓이당으로는 $\sigma^2/(2\varepsilon_0)$($\sigma = Q/A$는 여기서 면전하 밀도), 전자기학 1의 도체 표면이 받는 힘과 같다.
 (3) $E = V/d = 1.0\times10^6\ \mathrm{V/m}$, $F = \frac{1}{2}(8.854\times10^{-12})(1.0\times10^{12})(0.010) = 0.044\ \mathrm{N}$
 - 점검: 흔한 실수는 $F = QE$로 쓰는 것이다. 판 사이 장 $E$의 절반은 위판 자신이 만든 것이므로 위판이 받는 힘은 $Q\cdot E/2$이다. 텐서 방법은 이 '절반'을 저절로 처리한다.
 
@@ -788,7 +788,8 @@ $$
 ⓑ 껍질: $\mathbf{E}\parallel\hat{\mathbf{n}}$이므로 장력 $\mathbf{t} = \frac{1}{2}\varepsilon_0E^2\hat{\mathbf{r}}$, $z$ 성분은 $\frac{1}{2}\varepsilon_0E^2\cos\theta$이다.
 
 $$
-F_2 = \frac{\varepsilon_0}{2}\left(\frac{Q}{4\pi\varepsilon_0R^2}\right)^2\int_0^{2\pi}\!\!\int_0^{\pi/2}\cos\theta\,R^2\sin\theta\,d\theta\,d\phi = \frac{Q^2}{32\pi\varepsilon_0R^2}
+\begin{aligned}F_2 &= \frac{\varepsilon_0}{2}\left(\frac{Q}{4\pi\varepsilon_0R^2}\right)^2\int_0^{2\pi}\!\!\int_0^{\pi/2}\cos\theta\,R^2\sin\theta\,d\theta\,d\phi \\
+&= \frac{Q^2}{32\pi\varepsilon_0R^2}\end{aligned}
 $$
 
 (각 적분은 $2\pi\times\frac{1}{2} = \pi$.)
@@ -802,7 +803,8 @@ $$
 합하면
 
 $$
-F = F_1 + F_2 = \frac{3Q^2}{64\pi\varepsilon_0R^2} = \frac{1}{4\pi\varepsilon_0}\cdot\frac{3Q^2}{16R^2}
+\begin{aligned}F = F_1 + F_2 &= \frac{3Q^2}{64\pi\varepsilon_0R^2} \\
+&= \frac{1}{4\pi\varepsilon_0}\cdot\frac{3Q^2}{16R^2}\end{aligned}
 $$
 
 로 위쪽, 즉 두 반구는 서로 **밀어낸다**. 수치: $F = (8.988\times10^9)\dfrac{3(1.0\times10^{-6})^2}{16(0.10)^2} = 0.17\ \mathrm{N}$.
@@ -826,7 +828,7 @@ $$
 (3) $10\ \mathrm{T}$: $\dfrac{(10)^2}{2(4\pi\times10^{-7})} = 3.98\times10^7\ \mathrm{Pa} \approx 390\ \mathrm{atm}$, $1.5\ \mathrm{T}$: $8.95\times10^5\ \mathrm{Pa} \approx 8.8\ \mathrm{atm}$
 (4) 압력 $p$를 받는 얇은 원통의 둘레 응력은 $pR/t$(압력 용기와 같은 계산)이므로 $3.98\times10^7\times0.050/0.010 = 2.0\times10^8\ \mathrm{Pa} = 200\ \mathrm{MPa}$.
 
-**의미** 200 MPa는 구리의 항복 강도(가공 상태에 따라 수십~수백 MPa)와 비슷하거나 더 크다. 그래서 10 T가 넘는 자석은 강철 띠로 코일을 감싸 보강하고, 수십 T의 펄스 자석은 한 번 쓰고 부서지기도 한다. 자기 압력은 $B^2$에 비례하므로 자기장을 두 배로 올리면 구조 부담은 네 배가 된다.
+**의미** 200 MPa는 구리의 항복 강도(가공 상태에 따라 수십~수백 MPa)와 비슷하거나 더 크다. 그래서 10 T가 넘는 자석은 고강도 도체와 강철 보강재로 코일을 버티게 하고, 100 T를 넘는 펄스 자석 가운데에는 코일이 한 번 쓰고 부서지는 것도 있다. 자기 압력은 $B^2$에 비례하므로 자기장을 두 배로 올리면 구조 부담은 네 배가 된다.
 
 #### ✔ 바로 확인
 
@@ -894,14 +896,13 @@ $$
 $+z$ 방향으로 진행하는 파동에서 어느 순간 $\mathbf{E} = E\hat{\mathbf{x}}$, $\mathbf{B} = (E/c)\hat{\mathbf{y}}$라 하자. $E_z = B_z = 0$이므로
 
 $$
-T_{zz} = -\frac{\varepsilon_0}{2}E^2 - \frac{1}{2\mu_0}B^2 = -u,
-\qquad
-T_{xz} = T_{yz} = 0
+\begin{aligned}T_{zz} &= -\frac{\varepsilon_0}{2}E^2 - \frac{1}{2\mu_0}B^2 = -u, \\
+T_{xz} &= T_{yz} = 0\end{aligned}
 $$
 
 이다($B^2/\mu_0 = \varepsilon_0E^2$이므로 두 항이 같다). 운동량 선속은 $-T_{zz} = u$로, **$z$ 방향 운동량이 $z$ 방향으로 단위 시간·단위 넓이당 $u$만큼** 흐른다. 에너지 선속은 $S = uc$이므로 운동량 선속은 $S/c$, 시간 평균하면 세기 $I$를 써서 $I/c$이다.
 
-**흡수면**: 파동을 완전히 흡수하는 판을, 판 앞쪽 면(바깥 법선 $-\hat{\mathbf{z}}$)과 장이 없는 판 뒤쪽 면으로 둘러싼다. 앞면에서 $F_z/A = T_{zz}\cdot(-1) = u$이므로 시간 평균 압력은
+**흡수면**: 파동을 완전히 흡수하는 판을, 판 앞쪽 면(바깥 법선 $-\hat{\mathbf{z}}$)과 장이 없는 판 뒤쪽 면으로 둘러싼다. 앞면에서 $F_z/A = T_{zz}\cdot(-1) = u$이고, 상자 속 장의 운동량 변화 $-d\mathbf{p}_\text{장}/dt$ 항은 한 주기 평균이 0이므로 시간 평균 압력은
 
 $$
 P_\text{흡수} = \langle u\rangle = \frac{I}{c}
@@ -913,7 +914,7 @@ $$
 P_\text{반사} = \left\langle\frac{(2B_0\cos\omega t)^2}{2\mu_0}\right\rangle = \frac{B_0^2}{\mu_0}
 $$
 
-이다. 들어오는 파동의 $\langle u\rangle = B_0^2/2\mu_0$가 $I/c$이므로 $P_\text{반사} = 2I/c$이다. 거울이 받는 복사압은 표면에 겹친 자기장의 자기 압력이라는 해석이 나온다.
+이다. 들어오는 파동의 $\langle u\rangle = B_0^2/2\mu_0$가 $I/c$이므로 $P_\text{반사} = 2I/c$이다. 거울이 받는 복사압은 표면에 겹친 자기장의 자기 압력이라는 해석이 나온다. 지구 궤도의 햇빛($I = 1361\ \mathrm{W/m^2}$)이면 흡수면 약 $4.5\ \mu\mathrm{Pa}$, 반사면 약 $9.1\ \mu\mathrm{Pa}$로, 대기압의 $10^{-10}$ 정도이다.
 
 #### 비스듬한 입사
 
@@ -988,9 +989,8 @@ $$
 (1) $0 < s < b$에서 $\mathbf{E} = \dfrac{\lambda}{2\pi\varepsilon_0s}\hat{\mathbf{s}}$이고 $\mathbf{B}$는 $s < R$에만 있다. 거기서
 
 $$
-\mathbf{g} = \varepsilon_0\frac{\lambda}{2\pi\varepsilon_0s}B_0(\hat{\mathbf{s}}\times\hat{\mathbf{z}}) = -\frac{\lambda B_0}{2\pi s}\hat{\boldsymbol{\phi}},
-\qquad
-\ell_z = s\,g_\phi = -\frac{\lambda B_0}{2\pi}
+\begin{aligned}\mathbf{g} &= \varepsilon_0\frac{\lambda}{2\pi\varepsilon_0s}B_0(\hat{\mathbf{s}}\times\hat{\mathbf{z}}) = -\frac{\lambda B_0}{2\pi s}\hat{\boldsymbol{\phi}}, \\
+\ell_z &= s\,g_\phi = -\frac{\lambda B_0}{2\pi}\end{aligned}
 $$
 
 이다. $\ell_z$가 $s$에 무관한 상수이므로 부피 $\pi R^2l$을 곱하면
@@ -1022,7 +1022,7 @@ $$
 
 더 미묘한 예도 있다. 정지한 점전하 옆에 정지한 자기 쌍극자(전류 고리)가 있으면 장의 운동량 $\mathbf{p}_\text{장} = \frac{1}{c^2}\mathbf{E}\times\mathbf{m}$($\mathbf{E}$는 쌍극자 위치에서 점전하가 만든 장)이 0이 아니다. 그런데 이 계는 정지해 있으므로 전체 운동량은 0이어야 한다. 그 짝은 전기장 속 전류 고리 안에 있는 **숨은 운동량**(hidden momentum) $\mathbf{m}\times\mathbf{E}/c^2$이다. 전기장 속에서 고리의 한쪽 전하는 퍼텐셜 에너지가 커 상대론적 운동량이 달라지므로, 고리가 정지해 있어도 역학적 운동량의 합이 0이 아니다. 숨은 운동량은 상대성 이론에서 비롯한 효과이며 「전기역학과 상대성 이론」과 대학원 전기역학에서 다시 만난다.
 
-<!-- 그림 요청: 파인먼 원판 역설. 수평으로 놓인 절연 원판(축은 연직, 원판은 축 둘레로 자유 회전)을 비스듬히 본 그림. 원판 가장자리에 같은 간격으로 작은 금속 구 8개(각각 + 기호), 원판 중심에 짧은 코일(전지와 스위치에 연결, 코일의 자기장 B는 위쪽 화살표, 장선이 원판을 지나 바깥으로 돌아 나오게 몇 개 그림). 오른쪽에 "스위치를 끈 뒤" 그림: 원판 둘레를 도는 유도 전기장 E(빨강 원형 화살표)와 원판의 회전 방향 화살표. -->
+<!-- 그림 요청: 파인먼 원판 역설. 수평으로 놓인 절연 원판(축은 연직, 원판은 축 둘레로 자유 회전)을 비스듬히 본 그림. 원판 가장자리에 같은 간격으로 작은 금속 구 8개(각각 + 기호), 원판 중심에 짧은 코일(전지와 스위치에 연결, 코일의 자기장 B는 위쪽 화살표, 장선이 원판을 지나 바깥으로 돌아 나오게 몇 개 그림). 오른쪽에 "스위치를 끈 뒤" 그림: 원판 둘레를 도는 유도 전기장 E(빨강 원형 화살표, 위에서 볼 때 반시계 방향 — 줄어드는 위쪽 선속을 유지하려는 방향)와 원판의 회전 방향 화살표(같은 반시계 방향). -->
 
 #### ✔ 바로 확인
 
@@ -1113,7 +1113,7 @@ $$
 ### 사례 2. 태양 돛 — 연료 없는 추진
 
 - **원리** 반사면의 복사압 $2I\cos^2\theta/c$, 힘의 방향은 돛의 법선(⑧, 예제 13·14).
-- **어디에 쓰이나** 2010년 일본의 IKAROS가 행성 간 공간에서 태양 돛 추진을 처음 시연했고, 그 뒤 소형 위성으로 지구 궤도에서 돛을 펼치는 실험이 이어졌다. 임계 면밀도가 약 1.5 g/m²이므로 수 μm 두께의 알루미늄 코팅 고분자 막을 쓴다. 강한 레이저로 아주 가벼운 돛을 밀어 먼 별까지 보내자는 구상도 연구되고 있다.
+- **어디에 쓰이나** 2010년 일본의 IKAROS가 행성 간 공간에서 태양 돛 추진을 처음 시연했고, 그 뒤 소형 위성으로 지구 궤도에서 돛을 펼치는 실험이 이어졌다. 돛은 수 μm 두께의 알루미늄 코팅 고분자 막(IKAROS는 약 7.5 μm)으로 만드는데, 그래도 면밀도가 임계값 약 1.5 g/m²보다 커서 태양 중력을 이기기보다 궤도를 서서히 바꾸는 데 쓴다. 강한 레이저로 아주 가벼운 돛을 밀어 먼 별까지 보내자는 구상도 연구되고 있다.
 
 ### 사례 3. 광학 집게와 레이저 냉각
 
@@ -1384,7 +1384,8 @@ $F_\text{복사} = \dfrac{L_\odot}{4\pi r^2c}\pi s^2$, $F_\text{중력} = \dfrac
 (1) 무한히 먼 반구에서는 $E \propto 1/r^2$이라 기여가 0이다. $z = 0$ 평면에서 두 전하의 장은 평면과 나란하고 크기 $E = \dfrac{2q}{4\pi\varepsilon_0}\dfrac{r}{(r^2 + a^2)^{3/2}}$이다. 압력이므로 $\mathbf{t} = +\frac{1}{2}\varepsilon_0E^2\hat{\mathbf{z}}$(바깥 법선 $-\hat{\mathbf{z}}$)이고
 
 $$
-F_z = \frac{\varepsilon_0}{2}\cdot\frac{4q^2}{16\pi^2\varepsilon_0^2}\int_0^\infty\frac{r^2\cdot2\pi r\,dr}{(r^2 + a^2)^3} = \frac{q^2}{4\pi\varepsilon_0}\cdot\frac{1}{4a^2}
+\begin{aligned}F_z &= \frac{\varepsilon_0}{2}\cdot\frac{4q^2}{16\pi^2\varepsilon_0^2}\int_0^\infty\frac{r^2\cdot2\pi r\,dr}{(r^2 + a^2)^3} \\
+&= \frac{q^2}{4\pi\varepsilon_0}\cdot\frac{1}{4a^2}\end{aligned}
 $$
 
 ($\int_0^\infty r^3(r^2 + a^2)^{-3}dr = 1/4a^2$.) 쿨롱 법칙 $q^2/[4\pi\varepsilon_0(2a)^2]$과 같다.

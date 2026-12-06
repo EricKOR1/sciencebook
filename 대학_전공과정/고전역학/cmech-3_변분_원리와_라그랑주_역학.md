@@ -305,8 +305,8 @@ STEP 2 디딤돌 2의 결과를 그대로 옮기면 된다. 자유도 $n$ 인 �
 
 $$
 \begin{aligned}
-\delta S &= \int_{t_1}^{t_2}\sum_j\left(\frac{\partial \mathcal{L}}{\partial q_j}\delta q_j + \frac{\partial \mathcal{L}}{\partial \dot{q}_j}\delta\dot{q}_j\right)dt \\
-&= \int_{t_1}^{t_2}\sum_j\left(\frac{\partial \mathcal{L}}{\partial q_j} - \frac{d}{dt}\frac{\partial \mathcal{L}}{\partial \dot{q}_j}\right)\delta q_j\,dt
+\delta S &= \int_{t_1}^{t_2}\sum_j\left(\frac{\partial \mathcal{L}}{\partial q_j}\delta q_j\right. \\ &\qquad\left. + \frac{\partial \mathcal{L}}{\partial \dot{q}_j}\delta\dot{q}_j\right)dt \\
+&= \int_{t_1}^{t_2}\sum_j\left(\frac{\partial \mathcal{L}}{\partial q_j}\right. \\ &\qquad\left. - \frac{d}{dt}\frac{\partial \mathcal{L}}{\partial \dot{q}_j}\right)\delta q_j\,dt
 \end{aligned}
 $$
 
@@ -374,7 +374,7 @@ $$
 **2단계 — 일반화 좌표로 옮기기.** $\mathbf{r}_i = \mathbf{r}_i(q, t)$ 이므로 $\delta\mathbf{r}_i = \sum_j (\partial\mathbf{r}_i/\partial q_j)\,\delta q_j$ (가상 변위는 시간을 멈추므로 $\partial/\partial t$ 항이 없다). 주어진 힘의 항은
 
 $$
-\sum_i \mathbf{F}_i\cdot\delta\mathbf{r}_i = \sum_j Q_j\,\delta q_j, \qquad Q_j \equiv \sum_i \mathbf{F}_i\cdot\frac{\partial\mathbf{r}_i}{\partial q_j}
+\begin{aligned} \sum_i \mathbf{F}_i\cdot\delta\mathbf{r}_i &= \sum_j Q_j\,\delta q_j \\ Q_j &\equiv \sum_i \mathbf{F}_i\cdot\frac{\partial\mathbf{r}_i}{\partial q_j} \end{aligned}
 $$
 
 가 된다. $Q_j$ 를 **일반화 힘(generalized force)** 이라 한다. $q_j$ 가 각이면 $Q_j$ 는 토크, 길이면 힘이다. 어느 경우든 $Q_j\,\delta q_j$ 는 일이다.
@@ -382,7 +382,7 @@ $$
 **3단계 — 두 항등식.** 속도는 $\dot{\mathbf{r}}_i = \sum_j (\partial\mathbf{r}_i/\partial q_j)\dot{q}_j + \partial\mathbf{r}_i/\partial t$ 이므로 $\dot{q}_j$ 에 대해 일차식이고
 
 $$
-\text{(가)}\ \ \frac{\partial\dot{\mathbf{r}}_i}{\partial\dot{q}_j} = \frac{\partial\mathbf{r}_i}{\partial q_j}, \qquad \text{(나)}\ \ \frac{d}{dt}\frac{\partial\mathbf{r}_i}{\partial q_j} = \frac{\partial\dot{\mathbf{r}}_i}{\partial q_j}
+\begin{aligned} &\text{(가)}\ \ \frac{\partial\dot{\mathbf{r}}_i}{\partial\dot{q}_j} = \frac{\partial\mathbf{r}_i}{\partial q_j} \\ &\text{(나)}\ \ \frac{d}{dt}\frac{\partial\mathbf{r}_i}{\partial q_j} = \frac{\partial\dot{\mathbf{r}}_i}{\partial q_j} \end{aligned}
 $$
 
 이다. (가)는 "분자와 분모의 점을 함께 지운다", (나)는 "시간 미분과 $q_j$ 편미분의 순서를 바꾼다"(수학 도구 1 '교차 미분의 같음')는 뜻이다.
@@ -392,7 +392,7 @@ $$
 $$
 \begin{aligned}
 \sum_i m_i\ddot{\mathbf{r}}_i\cdot\frac{\partial\mathbf{r}_i}{\partial q_j}
-&= \frac{d}{dt}\sum_i m_i\dot{\mathbf{r}}_i\cdot\frac{\partial\dot{\mathbf{r}}_i}{\partial\dot{q}_j} - \sum_i m_i\dot{\mathbf{r}}_i\cdot\frac{\partial\dot{\mathbf{r}}_i}{\partial q_j} \\
+&= \frac{d}{dt}\sum_i m_i\dot{\mathbf{r}}_i\cdot\frac{\partial\dot{\mathbf{r}}_i}{\partial\dot{q}_j} \\ &\quad - \sum_i m_i\dot{\mathbf{r}}_i\cdot\frac{\partial\dot{\mathbf{r}}_i}{\partial q_j} \\
 &= \frac{d}{dt}\frac{\partial T}{\partial\dot{q}_j} - \frac{\partial T}{\partial q_j}
 \end{aligned}
 $$
@@ -436,7 +436,7 @@ $$
 $\mathcal{L}$ 에 좌표와 시간의 임의의 함수 $F(q, t)$ 의 시간 전미분을 더해도 운동 방정식은 바뀌지 않는다.
 
 $$
-\mathcal{L}' = \mathcal{L} + \frac{dF(q, t)}{dt} \;\Longrightarrow\; S' = S + F(q_2, t_2) - F(q_1, t_1)
+\begin{aligned} &\mathcal{L}' = \mathcal{L} + \frac{dF(q, t)}{dt} \\ &\Longrightarrow\; S' = S + F(q_2, t_2) - F(q_1, t_1) \end{aligned}
 $$
 
 끝점이 고정되어 있으므로 더해진 부분은 상수이고 $\delta S' = \delta S$ 이다. 또 $\mathcal{L}$ 에 상수를 곱하거나 더해도 같다. 이 자유가 ⑧에서 전자기장의 **게이지 변환**으로 다시 나타난다.
@@ -754,7 +754,7 @@ $$
 ⑤ 두 식을 연립하면
 
 $$
-\ddot{s} = \frac{(M + m)g\sin\alpha}{M + m\sin^2\alpha}, \qquad \ddot{X} = -\frac{mg\sin\alpha\cos\alpha}{M + m\sin^2\alpha}
+\begin{aligned} \ddot{s} &= \frac{(M + m)g\sin\alpha}{M + m\sin^2\alpha} \\ \ddot{X} &= -\frac{mg\sin\alpha\cos\alpha}{M + m\sin^2\alpha} \end{aligned}
 $$
 
 수치: $\ddot{s} = 5.00 \times 9.80 \times 0.500/4.25 = 5.76\ \mathrm{m/s^2}$, $\ddot{X} = -4.244/4.25 = -0.998\ \mathrm{m/s^2}$ (블록이 미끄러지는 수평 방향의 반대로).
@@ -766,14 +766,14 @@ $$
 라그랑지안이 시간을 드러나게 포함하지 않을 때 보존되는 양을 찾자. **에너지 함수(energy function)** 를
 
 $$
-h \equiv \sum_j \dot{q}_j\frac{\partial \mathcal{L}}{\partial\dot{q}_j} - \mathcal{L} = \sum_j p_j\dot{q}_j - \mathcal{L}
+\begin{aligned} h &\equiv \sum_j \dot{q}_j\frac{\partial \mathcal{L}}{\partial\dot{q}_j} - \mathcal{L} \\ &= \sum_j p_j\dot{q}_j - \mathcal{L} \end{aligned}
 $$
 
 로 정의한다. 시간으로 미분하고(디딤돌 1의 전미분) 라그랑주 방정식 $\dot{p}_j = \partial \mathcal{L}/\partial q_j$ 를 쓰면
 
 $$
 \begin{aligned}
-\frac{dh}{dt} &= \sum_j\left(\dot{p}_j\dot{q}_j + p_j\ddot{q}_j\right) - \sum_j\left(\frac{\partial \mathcal{L}}{\partial q_j}\dot{q}_j + p_j\ddot{q}_j\right) - \frac{\partial \mathcal{L}}{\partial t} \\
+\frac{dh}{dt} &= \sum_j\left(\dot{p}_j\dot{q}_j + p_j\ddot{q}_j\right) \\ &\quad - \sum_j\left(\frac{\partial \mathcal{L}}{\partial q_j}\dot{q}_j + p_j\ddot{q}_j\right) - \frac{\partial \mathcal{L}}{\partial t} \\
 &= -\frac{\partial \mathcal{L}}{\partial t}
 \end{aligned}
 $$
@@ -826,7 +826,7 @@ $$
 좌표 $q_1, \dots, q_n$ 사이에 구속식 $g(q, t) = 0$ 이 있으면 $\delta q_j$ 들은 $\sum_j (\partial g/\partial q_j)\delta q_j = 0$ 으로 묶여 있어 ②의 결론("각 괄호가 0")을 쓸 수 없다. 대신 $\delta S = 0$ 에 $\lambda(t)\sum_j(\partial g/\partial q_j)\delta q_j = 0$ 을 더하고, 묶이지 않은 것처럼 각 계수를 0으로 놓도록 $\lambda$ 를 고른다(제약 있는 극값과 같은 논리).
 
 $$
-\frac{d}{dt}\frac{\partial \mathcal{L}}{\partial\dot{q}_j} - \frac{\partial \mathcal{L}}{\partial q_j} = \lambda\frac{\partial g}{\partial q_j}, \qquad g(q, t) = 0
+\begin{aligned} &\frac{d}{dt}\frac{\partial \mathcal{L}}{\partial\dot{q}_j} - \frac{\partial \mathcal{L}}{\partial q_j} = \lambda\frac{\partial g}{\partial q_j} \\ &g(q, t) = 0 \end{aligned}
 $$
 
 미지수 $q_1, \dots, q_n, \lambda$ 가 $n + 1$ 개, 식도 $n + 1$ 개이다. ③의 달랑베르 유도와 견주면 오른쪽 $Q_j^\text{구속} = \lambda\,\partial g/\partial q_j$ 가 바로 **구속력의 일반화 힘**이다. 구속식이 $\sum_j a_j\dot{q}_j + a_t = 0$ 꼴의 속도 조건(비홀로노믹, 굴러가는 동전)이면 $\partial g/\partial q_j$ 자리에 $a_j$ 를 넣으면 된다. 구속식을 거리 차원으로 쓰면 $\lambda$ 는 힘, 각 차원이면 토크가 된다.
@@ -919,7 +919,7 @@ $A_i$ 는 입자 위치에서의 값이므로 그 시간 미분은 $dA_i/dt = \p
 
 $$
 \begin{aligned}
-m\ddot{x}_i &= q\left(-\partial_i V - \partial_t A_i\right) + q\,\dot{x}_j\left(\partial_i A_j - \partial_j A_i\right) \\
+m\ddot{x}_i &= q\left(-\partial_i V - \partial_t A_i\right) \\ &\quad + q\,\dot{x}_j\left(\partial_i A_j - \partial_j A_i\right) \\
 &= qE_i + q\left[\mathbf{v}\times(\nabla\times\mathbf{A})\right]_i
 \end{aligned}
 $$
@@ -937,7 +937,7 @@ $$
 **게이지 변환.** 임의의 함수 $\chi(\mathbf{r}, t)$ 로 $V \to V - \partial\chi/\partial t$, $\mathbf{A} \to \mathbf{A} + \nabla\chi$ 로 바꾸어도 $\mathbf{E}$, $\mathbf{B}$ 는 그대로이다. 라그랑지안은
 
 $$
-\mathcal{L} \to \mathcal{L} + q\left(\frac{\partial\chi}{\partial t} + \mathbf{v}\cdot\nabla\chi\right) = \mathcal{L} + q\frac{d\chi}{dt}
+\begin{aligned} \mathcal{L} &\to \mathcal{L} + q\left(\frac{\partial\chi}{\partial t} + \mathbf{v}\cdot\nabla\chi\right) \\ &= \mathcal{L} + q\frac{d\chi}{dt} \end{aligned}
 $$
 
 로 시간 전미분만큼 바뀌므로(③) 운동 방정식이 같다. 정준 운동량 $\mathbf{p}$ 는 게이지에 따라 바뀌지만 $m\mathbf{v}$ 는 바뀌지 않는다. 측정되는 것은 게이지에 무관한 양이다.
@@ -1014,7 +1014,7 @@ $$
 질량 $m_1$, $m_2$ 인 두 입자가 거리에만 의존하는 퍼텐셜 에너지 $U_{12}(\lvert\mathbf{r}_1 - \mathbf{r}_2\rvert)$ 로 상호작용하며 균일한 중력장($-z$ 방향) 속에 있다.
 
 $$
-\mathcal{L} = \sum_{i=1}^{2}\left(\tfrac12 m_i\dot{\mathbf{r}}_i^2 - m_i g z_i\right) - U_{12}(\lvert\mathbf{r}_1 - \mathbf{r}_2\rvert)
+\begin{aligned} \mathcal{L} ={}& \sum_{i=1}^{2}\left(\tfrac12 m_i\dot{\mathbf{r}}_i^2 - m_i g z_i\right) \\ &- U_{12}(\lvert\mathbf{r}_1 - \mathbf{r}_2\rvert) \end{aligned}
 $$
 
 총운동량과 총각운동량의 어느 성분, 그리고 에너지가 보존되는지 대칭으로 판정하시오.

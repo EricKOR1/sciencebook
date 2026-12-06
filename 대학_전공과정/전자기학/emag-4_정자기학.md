@@ -128,12 +128,7 @@ flowchart LR
 $$
 \begin{aligned}
 \nabla\frac{1}{\lvert\mathbf{r}-\mathbf{r}'\rvert} &= -\frac{\mathbf{r}-\mathbf{r}'}{\lvert\mathbf{r}-\mathbf{r}'\rvert^3} \\
-&= -\nabla'\frac{1}{\lvert\mathbf{r}-\mathbf{r}'\rvert}
-\end{aligned}
-$$
-
-$$
-\begin{aligned}
+&= -\nabla'\frac{1}{\lvert\mathbf{r}-\mathbf{r}'\rvert} \\
 \nabla\cdot\frac{\mathbf{r}-\mathbf{r}'}{\lvert\mathbf{r}-\mathbf{r}'\rvert^3} &= 4\pi\delta^3(\mathbf{r}-\mathbf{r}') \\
 \nabla^2\frac{1}{\lvert\mathbf{r}-\mathbf{r}'\rvert} &= -4\pi\delta^3(\mathbf{r}-\mathbf{r}')
 \end{aligned}
@@ -311,7 +306,7 @@ $$
 이다. 운동 방정식에 넣어 보면 성립함을 바로 확인할 수 있다. 이것은 반지름 $a$ 인 바퀴가 $x$ 축 위를 미끄러지지 않고 굴러갈 때 바퀴 테두리의 한 점이 그리는 **사이클로이드(cycloid)** 이다. 입자는 전기장 방향으로 최대 $2a$ 까지 올라갔다가 한 주기 $2\pi/\omega_c$ 마다 $y=0$ 에서 순간적으로 멈추며(뾰족점), 한 주기에 $2\pi a$ 씩 나아간다.
 
 - 꼭대기($y=2a$)에서 속력은 $2v_d$ 이다. 에너지 보존 $\tfrac{1}{2}m(2v_d)^2=qE\cdot2a$ 로 점검된다($a=mv_d/qB$, $v_d=E/B$ 를 넣으면 양쪽이 $2mv_d^2$).
-- 처음 속도가 $\mathbf{v}_0=v_0\hat{\mathbf{x}}$ 이면 표류틀의 회전 속력이 $\lvert v_0-v_d\rvert$ 가 되어 회전 반지름 $\lvert v_0-v_d\rvert/\omega_c$ 인 **트로코이드**가 된다. $0<v_0<2v_d$ 이면 물결 모양, $v_0=v_d$ 이면 직선, $v_0>2v_d$ 또는 $v_0<0$ 이면 고리를 그린다(도전 문제 19).
+- 처음 속도가 $\mathbf{v}_0=v_0\hat{\mathbf{x}}$ 이면 표류틀의 회전 속력이 $\lvert v_0-v_d\rvert$ 가 되어 회전 반지름 $\lvert v_0-v_d\rvert/\omega_c$ 인 **트로코이드**가 된다. $0<v_0<2v_d$ 이면 물결 모양($v_0=v_d$ 이면 직선), $v_0=0$ 또는 $2v_d$ 이면 뾰족점이 있는 사이클로이드, $v_0>2v_d$ 또는 $v_0<0$ 이면 고리를 그린다(도전 문제 19).
 
 <!-- 그림 요청: 교차장 속 양전하의 궤도 비교. 좌표: 가로 x(표류 방향, 0 ~ 4πa), 세로 y(전기장 방향, -4a ~ 2.5a), B는 화면에서 나오는 방향(⊙ 기호를 구석에 표시), E는 +y 방향 화살표. 세 곡선: (1) v₀ = 0 의 사이클로이드 x = a(θ − sinθ), y = a(1 − cosθ), θ: 0 ~ 4π (파랑), (2) v₀ = v_d 의 직선 y = 0 (회색 점선), (3) v₀ = 3v_d 의 고리 트로코이드: 일반식 x = v_d t + ((v₀ − v_d)/ω) sin ωt, y = ((v₀ − v_d)/ω)(cos ωt − 1) 에 v₀ = 3v_d, a = v_d/ω 를 넣은 x = a(θ + 2 sinθ), y = 2a(cosθ − 1), θ: 0 ~ 4π (빨강, y 는 0 ~ −4a). 첫 번째 곡선 위에 반지름 a 인 '굴러가는 바퀴' 원을 반투명하게 하나 그리고, 뾰족점과 꼭대기(y = 2a)에 점을 찍는다. 가로축 아래에 표류 속도 v_d = E/B 화살표. -->
 
@@ -441,7 +436,7 @@ $$
 
 여기서 $\theta_1$, $\theta_2$ 는 도선의 아래 끝과 위 끝을 보는 각이다. 무한 도선이면 $\theta_1=-\pi/2$, $\theta_2=\pi/2$ 이고 $B=\mu_0I/2\pi s$ 로 돌아간다. 유한한 조각 하나는 정상 전류가 아니지만(끝에 전하가 쌓인다), 닫힌 회로를 조각으로 나눠 더하는 계산에서는 문제없이 쓴다.
 
-<!-- 그림 요청: 유한한 직선 도선의 비오–사바르 적분 기하. z축 위의 도선 조각(아래 끝 z₁, 위 끝 z₂, 전류 I 위쪽 화살표), 도선에서 수직 거리 s 인 점 P. P 에서 도선에 내린 수선(점선)과 그 발 O. 원천 요소 dz' 와 P 를 잇는 분리 벡터 ξ, 수선에서 잰 각 θ, 두 끝을 보는 각 θ₁(음수, 아래쪽)과 θ₂(양수, 위쪽)를 호로 표시. P 에서 dB 는 화면 안쪽(⊗ 기호). -->
+<!-- 그림 요청: 유한한 직선 도선의 비오–사바르 적분 기하. z축 위의 도선 조각(아래 끝 z₁, 위 끝 z₂, 전류 I 위쪽 화살표), 도선 오른쪽으로 수직 거리 s 인 점 P(가로축 오른쪽이 +x, 세로축 위쪽이 +z). P 에서 도선에 내린 수선(점선)과 그 발 O. 원천 요소 dz' 와 P 를 잇는 분리 벡터 r − r′(원천 요소에서 P 로 향하는 화살표), 수선에서 잰 각 θ, 두 끝을 보는 각 θ₁(음수, 아래쪽)과 θ₂(양수, 위쪽)를 호로 표시. P 에서 dB = (μ₀I/4π) dl′×(r − r′)/|r − r′|³ 는 화면 안쪽(⊗ 기호, +y 방향). -->
 
 #### 예제 4 — 정사각형 고리의 중심
 
@@ -561,8 +556,8 @@ $R=15.0\ \mathrm{cm}$, $N=100$, $I=1.00\ \mathrm{A}$ 인 헬름홀츠 코일이 
 #### 발산: 자기 홀극은 없다
 
 $$
-\begin{aligned}
-\nabla\cdot\mathbf{B} &= \frac{\mu_0}{4\pi}\int\nabla\cdot\left(\mathbf{J}\times\frac{\mathbf{r}-\mathbf{r}'}{\lvert\mathbf{r}-\mathbf{r}'\rvert^3}\right)d\tau'
+\begin{aligned}\nabla\cdot\mathbf{B} \\
+&= \frac{\mu_0}{4\pi}\int\nabla\cdot\left(\mathbf{J}\times\frac{\mathbf{r}-\mathbf{r}'}{\lvert\mathbf{r}-\mathbf{r}'\rvert^3}\right)d\tau'
 \end{aligned}
 $$
 
@@ -577,8 +572,8 @@ $$
 #### 회전: 미분형 앙페르 법칙
 
 $$
-\begin{aligned}
-\nabla\times\mathbf{B} &= \frac{\mu_0}{4\pi}\int\nabla\times\left(\mathbf{J}\times\frac{\mathbf{r}-\mathbf{r}'}{\lvert\mathbf{r}-\mathbf{r}'\rvert^3}\right)d\tau'
+\begin{aligned}\nabla\times\mathbf{B} \\
+&= \frac{\mu_0}{4\pi}\int\nabla\times\left(\mathbf{J}\times\frac{\mathbf{r}-\mathbf{r}'}{\lvert\mathbf{r}-\mathbf{r}'\rvert^3}\right)d\tau'
 \end{aligned}
 $$
 
@@ -632,7 +627,7 @@ $$
 
 솔레노이드 바깥이 0이라는 것도 이제 가정이 아니라 결론이다. 바깥에서 축에 나란한 직사각형 고리는 전류를 둘러싸지 않으므로 $B(s_1)=B(s_2)$, 즉 바깥 장은 거리와 무관한 상수이고 무한히 먼 곳에서 0이어야 하므로 어디서나 0이다. 같은 논리를 안쪽에 쓰면 안쪽 장도 균일하다.
 
-<!-- 그림 요청: 앙페르 고리 두 가지. 왼쪽: xy 평면의 무한 면전류 K = K x̂ (면을 비스듬히 본 그림, 면 위에 x 방향 화살표 여러 개). 면을 수직으로 꿰는 직사각형 앙페르 고리(yz 평면, 가로 l, 면 위아래로 대칭), 면 위쪽에서 B 는 −ŷ, 아래쪽에서 +ŷ 화살표, 고리의 순환 방향 화살표. 오른쪽: 긴 솔레노이드의 축을 품은 단면(위아래 줄에 ⊙ 와 ⊗ 가 촘촘히 늘어선 모습), 축에 나란한 직사각형 고리 두 개 — (가) 한 변이 안쪽, 한 변이 바깥(길이 h, 둘러싼 전류 nhI 표시), (나) 두 변 모두 바깥(s₁, s₂ 표시, 둘러싼 전류 0). 안쪽에 B = μ₀nI 화살표. -->
+<!-- 그림 요청: 앙페르 고리 두 가지. 왼쪽: xy 평면의 무한 면전류 K = K x̂ (면을 비스듬히 본 그림, 면 위에 x 방향 화살표 여러 개). 면을 수직으로 꿰는 직사각형 앙페르 고리(yz 평면, 가로 l, 면 위아래로 대칭), 면 위쪽에서 B 는 −ŷ, 아래쪽에서 +ŷ 화살표, 고리의 순환 방향 화살표. 오른쪽: 긴 솔레노이드의 축을 품은 단면(축은 가로, 위 줄에 ⊙, 아래 줄에 ⊗ 가 촘촘히 늘어선 모습 — 이 감김 방향이면 안쪽 B 는 오른쪽), 축에 나란한 직사각형 고리 두 개 — (가) 한 변이 안쪽, 한 변이 바깥(길이 h, 둘러싼 전류 nhI 표시), (나) 두 변 모두 바깥(s₁, s₂ 표시, 둘러싼 전류 0). 안쪽에 오른쪽을 향하는 B = μ₀nI 화살표. -->
 
 #### 예제 7 — 고르지 않은 전류의 굵은 도선
 
@@ -646,7 +641,7 @@ $$
 |---|---|---|---|
 | $B$ (mT) | 0.750 | 3.00 | 1.50 |
 
-(3) 원통 좌표에서 $\mathbf{B}=B(s)\hat{\boldsymbol{\phi}}$ 의 회전은 $\nabla\times\mathbf{B}=\dfrac{1}{s}\dfrac{d}{ds}(sB)\hat{\mathbf{z}}$ (수학 도구 3 '회전'의 원통 좌표 식)이다. 안에서 $sB=\mu_0J_0s^3/3a$ 이므로 $\nabla\times\mathbf{B}=\mu_0J_0(s/a)\hat{\mathbf{z}}=\mu_0\mathbf{J}$ ✓. 밖에서는 $sB$ 가 상수라 회전이 0 ✓.
+(3) 원통 좌표에서 $\mathbf{B}=B(s)\hat{\boldsymbol{\phi}}$ 의 회전은 $\nabla\times\mathbf{B}=\dfrac{1}{s}\dfrac{d}{ds}(sB)\hat{\mathbf{z}}$ (원통 좌표의 회전 공식에서 $B_\phi$ 만 있을 때)이다. 안에서 $sB=\mu_0J_0s^3/3a$ 이므로 $\nabla\times\mathbf{B}=\mu_0J_0(s/a)\hat{\mathbf{z}}=\mu_0\mathbf{J}$ ✓. 밖에서는 $sB$ 가 상수라 회전이 0 ✓.
 - 점검: 표면 $s=a$ 에서 두 식이 모두 $\mu_0I/2\pi a=3.00\ \mathrm{mT}$ 로 연속이다. 같은 전류가 고르게 흐를 때 $s=1.00\ \mathrm{mm}$ 의 값은 $1.50\ \mathrm{mT}$ 인데, 여기서는 전류가 바깥쪽에 몰려 있어 절반인 $0.750\ \mathrm{mT}$ 이다.
 
 #### ✔ 바로 확인
@@ -732,7 +727,7 @@ $$
 \end{aligned}
 $$
 
- 첫 항은 적분하면 표면 항이 되어 사라지고, 둘째 항은 정상 전류에서 0이다. 또 $\nabla\times(\mathbf{J}/\lvert\mathbf{r}-\mathbf{r}'\rvert)=-\mathbf{J}\times\nabla(1/\lvert\mathbf{r}-\mathbf{r}'\rvert)$ 이고 이것은 $\mathbf{J}\times(\mathbf{r}-\mathbf{r}')/\lvert\mathbf{r}-\mathbf{r}'\rvert^3$ 이므로 이 $\mathbf{A}$ 의 회전은 정확히 비오–사바르 법칙이다. 벡터곱이 없는 적분이라 $\mathbf{A}$ 는 **원천 전류와 같은 방향**을 향하는 경향이 있고, 계산도 대개 $\mathbf{B}$ 보다 쉽다.
+첫 항은 적분하면 표면 항이 되어 사라지고, 둘째 항은 정상 전류에서 0이다. 또 $\nabla\times(\mathbf{J}/\lvert\mathbf{r}-\mathbf{r}'\rvert)=-\mathbf{J}\times\nabla(1/\lvert\mathbf{r}-\mathbf{r}'\rvert)$ 이고 이것은 $\mathbf{J}\times(\mathbf{r}-\mathbf{r}')/\lvert\mathbf{r}-\mathbf{r}'\rvert^3$ 이므로 이 $\mathbf{A}$ 의 회전은 정확히 비오–사바르 법칙이다. 벡터곱이 없는 적분이라 $\mathbf{A}$ 는 **원천 전류와 같은 방향**을 향하는 경향이 있고, 계산도 대개 $\mathbf{B}$ 보다 쉽다.
 
 | 전위 $V$ (정전기학) | 벡터 퍼텐셜 $\mathbf{A}$ (정자기학) |
 |---|---|
@@ -858,7 +853,7 @@ $$
 - **홀극 항** ($l=0$): $\dfrac{\mu_0I}{4\pi r}\oint d\mathbf{l}'$. 닫힌 고리를 한 바퀴 돌면 변위 벡터의 합은 0이므로 이 항은 **언제나 0**이다. 전위의 홀극 항이 전체 전하 $Q$ 에 비례했던 것과 대응하여, 자기 홀극 항이 사라지는 것은 $\nabla\cdot\mathbf{B}=0$ 의 다른 얼굴이다.
 - **쌍극자 항** ($l=1$): $\dfrac{\mu_0I}{4\pi r^2}\oint(\hat{\mathbf{r}}\cdot\mathbf{r}')\,d\mathbf{l}'$. 따라서 고리 전류의 장은 쌍극자 항이 앞선다.
 
-쌍극자 항의 적분을 정리하자. 스토크스 정리의 따름 정리 $\oint f\,d\mathbf{l}=\int d\mathbf{a}\times\nabla f$ (수학 도구 3 '스토크스 정리'의 연습)에 $f=\mathbf{c}\cdot\mathbf{r}'$ ($\mathbf{c}$ 는 상수 벡터, $\nabla'f=\mathbf{c}$)를 넣으면
+쌍극자 항의 적분을 정리하자. 스토크스 정리의 따름 정리 $\oint f\,d\mathbf{l}=\int d\mathbf{a}\times\nabla f$ (스토크스 정리를 $f\mathbf{c}$ 에 쓰면 $\nabla\times(f\mathbf{c})=\nabla f\times\mathbf{c}$ 이므로 $\mathbf{c}\cdot\oint f\,d\mathbf{l}=\mathbf{c}\cdot\int d\mathbf{a}\times\nabla f$ 이고, $\mathbf{c}$ 는 아무 상수 벡터)에 $f=\mathbf{c}\cdot\mathbf{r}'$ ($\mathbf{c}$ 는 상수 벡터, $\nabla'f=\mathbf{c}$)를 넣으면
 
 $$
 \oint(\mathbf{c}\cdot\mathbf{r}')\,d\mathbf{l}' = \int d\mathbf{a}'\times\mathbf{c} = -\mathbf{c}\times\mathbf{a}, \qquad \mathbf{a}\equiv\int d\mathbf{a}'
@@ -884,7 +879,7 @@ $$
 
 #### 쌍극자의 자기장
 
-$\mathbf{m}=m\hat{\mathbf{z}}$ 를 원점에 두면 $\mathbf{m}\times\hat{\mathbf{r}}=m\sin\theta\,\hat{\boldsymbol{\phi}}$ 이므로 $\mathbf{A}=\dfrac{\mu_0m\sin\theta}{4\pi r^2}\hat{\boldsymbol{\phi}}$ 이다. 구면 좌표의 회전(수학 도구 3 '회전'의 구면 좌표 식)으로
+$\mathbf{m}=m\hat{\mathbf{z}}$ 를 원점에 두면 $\mathbf{m}\times\hat{\mathbf{r}}=m\sin\theta\,\hat{\boldsymbol{\phi}}$ 이므로 $\mathbf{A}=\dfrac{\mu_0m\sin\theta}{4\pi r^2}\hat{\boldsymbol{\phi}}$ 이다. 구면 좌표의 회전 공식($A_\phi$ 만 있을 때)으로
 
 $$
 \begin{aligned}
@@ -904,7 +899,7 @@ $$
 > [!NOTE]
 > **안쪽은 다르다.** 작은 전류 고리와 작은 전하쌍을 바깥에서 구별할 수 없지만, 원천 **안쪽**의 장은 반대이다. 전하쌍 사이의 전기장은 $\mathbf{p}$ 와 반대 방향이고, 전류 고리 속의 자기장은 $\mathbf{m}$ 과 같은 방향이다. 점 쌍극자로 줄인 극한에서 이 차이는 원점의 델타 함수 항으로 남는다: 전기는 $-\frac{1}{3\varepsilon_0}\mathbf{p}\,\delta^3(\mathbf{r})$, 자기는 $+\frac{2\mu_0}{3}\mathbf{m}\,\delta^3(\mathbf{r})$. 수소 원자 21 cm 선의 초미세 갈라짐은 원자핵의 자기 모멘트가 '전류 고리'라는 이 사실에 따라 계산된다(「시간 무관 섭동 이론」).
 
-<!-- 그림 요청: 두 그림을 나란히. 왼쪽: 원점의 순수 자기 쌍극자 m = m ẑ 의 장선(축을 품은 평면 단면). 장선 r = r₀ sin²θ 를 r₀ = 1, 1.5, 2.5, 4 (임의 단위) 로 좌우 대칭 8개, 화살표는 위쪽 극에서 나와 아래쪽으로 돌아오는 방향. 오른쪽: 반지름 1 인 전류 고리(단면에서 x = ±1 위치에 ⊙ 와 ⊗) 의 실제 장선(비오–사바르로 계산), 같은 축척. 고리 안쪽에서는 장선이 위로 모여 지나가고, r ≫ 1 에서 왼쪽 그림과 같아지는 것을 보이도록 둘 다 반지름 5 까지 그린다. 아래에 캡션용 문구 '먼 곳에서는 같고, 가까운 곳에서는 다르다'. -->
+<!-- 그림 요청: 두 그림을 나란히. 왼쪽: 원점의 순수 자기 쌍극자 m = m ẑ 의 장선(축을 품은 평면 단면). 장선 r = r₀ sin²θ 를 r₀ = 1, 1.5, 2.5, 4 (임의 단위) 로 좌우 대칭 8개, 화살표는 위쪽 극에서 나와 아래쪽으로 돌아오는 방향. 오른쪽: 반지름 1 인 전류 고리(단면에서 x = +1 에 ⊗, x = −1 에 ⊙ — 가로축 오른쪽 +x, 세로축 위쪽 +z 일 때 m 이 +z 를 향하는 감김 방향) 의 실제 장선(비오–사바르로 계산), 같은 축척. 고리 안쪽에서는 장선이 위로 모여 지나가고, r ≫ 1 에서 왼쪽 그림과 같아지는 것을 보이도록 둘 다 반지름 5 까지 그린다. 아래에 캡션용 문구 '먼 곳에서는 같고, 가까운 곳에서는 다르다'. -->
 
 #### 예제 11 — 지구 자기장을 쌍극자로
 
@@ -940,7 +935,7 @@ $m$ 이 (1)과 정확히 같다. 안팎에서 $\nabla\cdot\mathbf{B}=0$, $\nabla
 (3) $\sigma=8.854\times10^{-12}\times10^4/0.100=8.85\times10^{-7}\ \mathrm{C/m^2}$, $\omega=628\ \mathrm{s^{-1}}$: $B_\text{안}=\tfrac{2}{3}(4\pi\times10^{-7})(8.85\times10^{-7})(628)(0.100)=4.7\times10^{-11}\ \mathrm{T}$.
 - 의미: 표면 전기장이 $100\ \mathrm{kV/m}$ 나 되도록 대전시켜 빠르게 돌려도 자기장은 지구 자기장의 백만분의 1 수준이다. 비율 $B/E\sim\omega R/c^2$ 꼴로 $v/c^2$ 이 들어가기 때문이다. 도는 대전체가 자기장을 만든다는 것을 처음 확인한 19세기 실험이 극도로 섬세해야 했던 까닭이다. 일상의 자기장은 정지 전하의 상쇄 덕분에 전기장 없이 엄청난 수의 전하가 움직이는 도선에서 나온다.
 
-<!-- 그림 요청: 도는 대전 구 껍질의 자기장선 단면. 반지름 R 인 원(구 껍질 단면)에 면전류를 ⊙(오른쪽 가장자리)와 ⊗(왼쪽 가장자리)로 표시하고 회전축 z 에 ω 화살표. 안쪽은 위쪽을 향하는 평행한 균일 장선 5개, 바깥은 순수 쌍극자 장선 r = r₀ sin²θ (r₀ = 1.3R, 2R, 3R). 안쪽과 바깥쪽 장선이 구면에서 이어지고(수직 성분 연속) 꺾이는(나란한 성분 불연속) 모습이 보이게 한다. 적도와 극에 B_안 = (2/3)μ₀σωR, 바깥 극 값 같음, 바깥 적도 값 (1/3)μ₀σωR 을 표시. -->
+<!-- 그림 요청: 도는 대전 구 껍질의 자기장선 단면. 반지름 R 인 원(구 껍질 단면)에 면전류를 ⊗(오른쪽 가장자리)와 ⊙(왼쪽 가장자리)로 표시하고(σ > 0, 회전축 z 는 위쪽, 가로축 오른쪽 +x 일 때 오른쪽 가장자리의 전하는 화면 안쪽으로 움직인다) 회전축 z 에 위쪽 ω 화살표. 안쪽은 위쪽을 향하는 평행한 균일 장선 5개, 바깥은 순수 쌍극자 장선 r = r₀ sin²θ (r₀ = 1.3R, 2R, 3R). 안쪽과 바깥쪽 장선이 구면에서 이어지고(수직 성분 연속) 꺾이는(나란한 성분 불연속) 모습이 보이게 한다. 적도와 극에 B_안 = (2/3)μ₀σωR, 바깥 극 값 같음, 바깥 적도 값 (1/3)μ₀σωR 을 표시. -->
 
 #### 예제 13 — 보어 원자의 자기 모멘트
 
@@ -1429,7 +1424,7 @@ $s<a$: $I s^2/a^2$ → $B=\mu_0Is/2\pi a^2$. $a<s<b$: $I$ → $\mu_0I/2\pi s$. $
 <details>
 <summary>정답 및 해설</summary>
 
-**정답** (1) $0\le y\le2.1\ \mathrm{mm}$ / $-4.2\ \mathrm{mm}\le y\le0$ (2) $v_0>2v_d$ 또는 $v_0<0$ (3) 같은 사이클로이드를 $-y$ 쪽으로 $2v_d/\omega_c$ 만큼 평행 이동한 것
+**정답** (1) $0\le y\le2.1\ \mathrm{mm}$ / $-4.2\ \mathrm{mm}\le y\le0$ (2) $v_0>2v_d$ 또는 $v_0<0$ (3) 같은 사이클로이드를 $x$ 로 $\pi a$, $y$ 로 $-2a$ ($a=v_d/\omega_c$) 만큼 평행 이동한 것(꼭대기에서 출발)
 
 $v_d=E/B=1.0\times10^4\ \mathrm{m/s}$, $\omega_c=eB/m_p=9.58\times10^6\ \mathrm{s^{-1}}$. 표류틀에서 처음 속도는 $(v_0-v_d)\hat{\mathbf{x}}$ 이고, 양전하는 시계 방향으로 돌므로 일반해는
 
@@ -1441,9 +1436,8 @@ y &= \frac{v_0-v_d}{\omega_c}\left(\cos\omega_ct-1\right)
 $$
 
 (1) $v_0=0$: $y=\frac{v_d}{\omega_c}(1-\cos\omega_ct)$, 범위 $0\sim2v_d/\omega_c=2.09\ \mathrm{mm}$. $v_0=3v_d$: $y=\frac{2v_d}{\omega_c}(\cos\omega_ct-1)$, 범위 $-4.18\ \mathrm{mm}\sim0$.
-(2) $\dot{x}=v_d+(v_0-v_d)\cos\omega_ct$ 의 최솟값 $v_d-\lvert v_0-v_d\rvert$ 가 음수이면 고리가 생긴다: $\lvert v_0-v_d\rvert>v_d$,(3) $v_0=2v_d$ 이면 $x=v_dt+a\sin\omega_ct$, $y=-a(1-\cos\omega_ct)$ ($a=v_d/\omega_c$)이다. $\omega_ct=\theta+\pi$ 로 놓으면 $x=a(\theta-\sin\theta)+\pi a$, $y=a(1-\cos\theta)-2a$ 가 되어, $v_0=0$ 의 사이클로이드를 $x$ 로 $\pi a$, $y$ 로 $-2a$ 만큼 옮긴 것과 같다. 즉 입자는 같은 사이클로이드의 **꼭대기**(속력 $2v_d$)에서 출발한 것이다. 처음에는 자기력 $ev_0B=2eE$ 가 전기력보다 커서 $-y$ 쪽으로 휘고, $y=-2a$ 의 뾰족점에서 순간적으로 멈춘다. 에너지 점검: $y=-2a$ 에서 전기 퍼텐셜 에너지가 $2eEa=\tfrac{1}{2}m_p(2v_d)^2$ 만큼 높아 운동 에너지가 정확히 0이 된다.
-
- 다르다(꼭대기와 뾰족점의 역할이 바뀐다).
+(2) $\dot{x}=v_d+(v_0-v_d)\cos\omega_ct$ 의 최솟값 $v_d-\lvert v_0-v_d\rvert$ 가 음수이면 고리가 생긴다: $\lvert v_0-v_d\rvert>v_d$, 즉 $v_0>2v_d$ 또는 $v_0<0$. 최솟값이 정확히 0인 $v_0=0$, $2v_d$ 에서는 고리 대신 뾰족점이 생긴다.
+(3) $v_0=2v_d$ 이면 $x=v_dt+a\sin\omega_ct$, $y=-a(1-\cos\omega_ct)$ ($a=v_d/\omega_c$)이다. $\omega_ct=\theta+\pi$ 로 놓으면 $x=a(\theta-\sin\theta)+\pi a$, $y=a(1-\cos\theta)-2a$ 가 되어, $v_0=0$ 의 사이클로이드를 $x$ 로 $\pi a$, $y$ 로 $-2a$ 만큼 옮긴 것과 같다. 즉 입자는 같은 사이클로이드의 **꼭대기**(속력 $2v_d$)에서 출발한 것이다. 처음에는 자기력 $ev_0B=2eE$ 가 전기력보다 커서 $-y$ 쪽으로 휘고, $y=-2a$ 의 뾰족점에서 순간적으로 멈춘다. 에너지 점검: $y=-2a$ 에서 전기 퍼텐셜 에너지가 $2eEa=\tfrac{1}{2}m_p(2v_d)^2$ 만큼 높아 운동 에너지가 정확히 0이 된다. 궤도의 모양은 같고 출발점만 다르다($v_0=0$ 은 뾰족점에서, $v_0=2v_d$ 는 꼭대기에서 출발한다).
 
 **채점 포인트** ① 표류틀 변환으로 일반해를 세움 ② 회전 방향과 부호를 바르게 처리 ③ 고리 조건을 $\dot{x}$ 의 부호로 판정 ④ 평행 이동 관계를 시간 원점 이동으로 보이고 에너지로 점검
 

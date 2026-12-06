@@ -747,14 +747,14 @@ $$
 \text{또는}\quad I_{ij} &= \int\rho\,(r^2\delta_{ij} - x_ix_j)\,dV\end{aligned}}
 $$
 
-이다. 이것이 **관성 텐서(inertia tensor)** 이다. 대각 성분 $I_{11} = \sum m(y^2 + z^2)$은 익숙한 '$x$축에 대한 관성 모멘트'이고, 비대각 성분 $I_{12} = -\sum mxy$를 **관성곱**이라 한다. 회전 운동 에너지도 같은 항등식으로
+이다. 이것이 **관성 텐서(inertia tensor)** 이다. 대각 성분 $I_{11} = \sum m(y^2 + z^2)$은 익숙한 '$x$축에 대한 관성 모멘트'이고, 비대각 성분은 $I_{12} = -\sum mxy$이고, 부호를 뗀 $\sum mxy$를 **관성곱(product of inertia)** 이라 한다(비대각 성분은 관성곱의 음수). 회전 운동 에너지도 같은 항등식으로
 
 $$
 \begin{aligned}K &= \tfrac12\sum_\alpha m_\alpha\lvert\boldsymbol{\omega}\times\mathbf{r}_\alpha\rvert^2 \\
 &= \tfrac12\,\omega_iI_{ij}\omega_j = \tfrac12\,\boldsymbol{\omega}\cdot\mathbf{L}\end{aligned}
 $$
 
-이다. $I_{ij}$는 몫 규칙(⑥)에 따라 2계 텐서이고, 정의에서 보듯 **대칭**이다.
+이다(이 단원은 일반물리학처럼 운동 에너지를 $K$로 쓴다. 고전역학 과목에서는 $T$로 쓴다). $I_{ij}$는 몫 규칙(⑥)에 따라 2계 텐서이고, 정의에서 보듯 **대칭**이다.
 
 #### 주축 — $\mathbf{L}$이 $\boldsymbol{\omega}$와 나란한 방향
 
@@ -958,7 +958,7 @@ $-r\dot\theta^2$은 구심 가속도, $2\dot r\dot\theta$는 코리올리 항의
 
 원점에 놓인 자기 쌍극자 $\mathbf{m} = m\hat{\mathbf{z}}$의 벡터 퍼텐셜은 $\mathbf{A} = \dfrac{\mu_0m}{4\pi}\dfrac{\sin\theta}{r^2}\,\hat{\boldsymbol{\phi}}$이다. (1) 구면 좌표의 회전 공식으로 $\mathbf{B} = \nabla\times\mathbf{A}$를 구하시오. (2) $\nabla\cdot\mathbf{B} = 0$임을 확인하시오. (3) 지구 자기장을 쌍극자로 보고 적도 지표에서 $B \approx 3.1\times10^{-5}\ \mathrm{T}$일 때, 극 지표에서의 세기를 어림하시오.
 
-**풀이** $k = \mu_0m/4\pi$로 두면 $A_\phi = k\sin\theta/r^2$만 0이 아니고, 이것은 $\phi$에 무관하다. 
+**풀이** $k = \mu_0m/4\pi$로 두면 $A_\phi = k\sin\theta/r^2$만 0이 아니고, 이것은 $\phi$에 무관하다.
 (1) 회전의 행렬식을 전개하면($h = (1, r, r\sin\theta)$)
 
 $$
@@ -1181,7 +1181,7 @@ $\nabla\times(\nabla\phi) = 0$과 $\nabla\cdot(\nabla\times\mathbf{A}) = 0$은 �
 
 **과정**
 1. 물 분자를 $xy$ 평면에 두고, 질량 중심을 원점으로 한 원자 좌표를 쓴다($\mathrm{O{-}H}$ 0.9572 Å, $\angle\mathrm{HOH} = 104.52^\circ$, 질량 O 15.995 u, H 1.008 u). 대칭축을 $y$축에 두면 O는 $(0, -0.0656)$, H는 $(\pm0.7570, 0.5203)$ Å이다.
-2. 이 좌표를 $z$축 둘레로 $30^\circ$ 돌린 좌표를 회전 행렬로 계산한다.
+2. 좌표축을 $z$축 둘레로 $30^\circ$ 돌린(④의 수동 변환 $R_z(30^\circ)$) 새 축에서 원자 좌표를 계산한다.
 3. 돌린 좌표에서 $I_{ij} = \sum m(r^2\delta_{ij} - x_ix_j)$를 표로 계산하고, $xy$ 블록의 고유값을 2차 방정식으로 구한다.
 4. 돌리기 전 좌표에서도 같은 계산을 해 비교한다.
 
@@ -1189,7 +1189,7 @@ $\nabla\times(\nabla\phi) = 0$과 $\nabla\cdot(\nabla\times\mathbf{A}) = 0$은 �
 
 | 양 | 돌리기 전 | $30^\circ$ 돌린 축 | 참고값 |
 |---|---|---|---|
-| $I_{xx}$, $I_{yy}$, $I_{xy}$ (u·Å²) | | | 돌린 축: 0.750, 1.020, −0.234 |
+| $I_{xx}$, $I_{yy}$, $I_{xy}$ (u·Å²) | | | 돌린 축: 0.750, 1.020, 0.234 |
 | 주 관성 모멘트 (u·Å²) | | | 0.615, 1.155, 1.770 |
 | 대각합 (u·Å²) | | | 3.539 |
 
@@ -1356,7 +1356,7 @@ $\partial F/\partial y = 2$, $\partial F/\partial y' = 2y'$이므로 $2 - 2y'' =
 **정답** (1) 약 6.6 cm (2) $c = 3.73\ \mathrm{cm}$, 넓이 약 $175\ \mathrm{cm^2}$ > 원판 $157\ \mathrm{cm^2}$
 
 (1) $R = c\cosh(h/c)$에서 $R/h = \cosh u/u \ge 1.509$이므로 $h \le R/1.509 = 3.31\ \mathrm{cm}$, $2h \le 6.6\ \mathrm{cm}$.
-(2) 허리가 굵은 $c = 3.73\ \mathrm{cm}$가 안정한 쪽이다(예제 3). $A = \pi c[2h + c\sinh(2h/c)] = 175\ \mathrm{cm^2}$, 원판 두 장 $2\pi R^2 = 157\ \mathrm{cm^2}$. 현수면이 넓이의 **국소** 극소이지만 전체 최소는 아니다. 막은 작은 흔들림에는 버티지만, 큰 교란을 받으면 넓이가 더 작은 원판 두 장으로 갈라질 수 있는 준안정 상태이다.
+(2) 허리가 굵은 $c = 3.73\ \mathrm{cm}$가 안정한 쪽이다(예제 3). $A = \pi c[2h + c\sinh(2h/c)] = 175\ \mathrm{cm^2}$, 원판 두 장 $2\pi R^2 = 157\ \mathrm{cm^2}$. 현수면이 넓이의 **국소** 극소이지만 전체 최소는 아니다. 현수면의 넓이가 원판 두 장과 같아지는 거리(골트슈미트 한계)는 $h/R \approx 0.528$, 곧 $2h \approx 5.3\ \mathrm{cm}$이고, $5.3\ \mathrm{cm} < 2h < 6.6\ \mathrm{cm}$에서 현수면은 이처럼 준안정하다. 막은 작은 흔들림에는 버티지만, 큰 교란을 받으면 넓이가 더 작은 원판 두 장으로 갈라질 수 있는 준안정 상태이다.
 
 </details>
 

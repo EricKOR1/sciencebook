@@ -172,7 +172,8 @@ $$
 
 $$
 \begin{aligned}
-\nabla\times(\nabla\times\mathbf{E}) &= -\frac{\partial}{\partial t}(\nabla\times\mathbf{B}) = -\mu_0\varepsilon_0\frac{\partial^2\mathbf{E}}{\partial t^2} \\
+\nabla\times(\nabla\times\mathbf{E}) &= -\frac{\partial}{\partial t}(\nabla\times\mathbf{B}) \\
+&= -\mu_0\varepsilon_0\frac{\partial^2\mathbf{E}}{\partial t^2} \\
 \nabla(\nabla\cdot\mathbf{E}) - \nabla^2\mathbf{E} &= -\nabla^2\mathbf{E}
 \end{aligned}
 $$
@@ -230,7 +231,10 @@ $$
 파동 방정식의 가장 단순한 해는 한 진동수 $\omega$ 로 진동하며 평평한 파면이 $\hat{\mathbf{k}}$ 방향으로 나아가는 **단색 평면파(monochromatic plane wave)** 이다.
 
 $$
-\tilde{\mathbf{E}}(\mathbf{r}, t) = \tilde{\mathbf{E}}_0\,e^{i(\mathbf{k}\cdot\mathbf{r} - \omega t)}, \qquad \tilde{\mathbf{B}}(\mathbf{r}, t) = \tilde{\mathbf{B}}_0\,e^{i(\mathbf{k}\cdot\mathbf{r} - \omega t)}
+\begin{aligned}
+\tilde{\mathbf{E}}(\mathbf{r}, t) &= \tilde{\mathbf{E}}_0\,e^{i(\mathbf{k}\cdot\mathbf{r} - \omega t)} \\
+\tilde{\mathbf{B}}(\mathbf{r}, t) &= \tilde{\mathbf{B}}_0\,e^{i(\mathbf{k}\cdot\mathbf{r} - \omega t)}
+\end{aligned}
 $$
 
 $\tilde{\mathbf{E}}_0$ 는 복소수 성분을 가진 벡터(**복소 진폭**)이다. 파동 방정식에 넣으면 $-k^2 = -\omega^2/c^2$, 곧 진공의 분산 관계 $\omega = ck$ 를 얻는다. 임의의 전자기파는 푸리에 해석(수학 도구 6)으로 이런 평면파의 중첩으로 쓸 수 있으므로, 평면파를 이해하면 모든 파동을 이해한 것이다.
@@ -314,7 +318,10 @@ $$
 광학 진동수($\sim 10^{15}\ \mathrm{Hz}$)에서 측정할 수 있는 것은 시간 평균뿐이다. 디딤돌 3 을 쓰면
 
 $$
-\langle\mathbf{S}\rangle = \frac{1}{2\mu_0}\mathrm{Re}\left(\tilde{\mathbf{E}}_0\times\tilde{\mathbf{B}}_0^*\right), \qquad I \equiv \lvert\langle\mathbf{S}\rangle\rvert = \frac{1}{2}c\varepsilon_0\lvert\tilde{\mathbf{E}}_0\rvert^2
+\begin{aligned}
+\langle\mathbf{S}\rangle &= \frac{1}{2\mu_0}\mathrm{Re}\left(\tilde{\mathbf{E}}_0\times\tilde{\mathbf{B}}_0^*\right) \\
+I \equiv \lvert\langle\mathbf{S}\rangle\rvert &= \frac{1}{2}c\varepsilon_0\lvert\tilde{\mathbf{E}}_0\rvert^2
+\end{aligned}
 $$
 
 이고 이것이 **세기(intensity)** 이다. 편광 상태와 관계없이 $\lvert\tilde{\mathbf{E}}_0\rvert^2 = E_{0x}^2 + E_{0y}^2$ 로 정해진다. 선형 매질 속(④)에서는 $c \to v$, $\varepsilon_0 \to \varepsilon$ 으로 바꿔 $I = \frac{1}{2}v\varepsilon\lvert\tilde{\mathbf{E}}_0\rvert^2 = \frac{n}{2Z_0}\lvert\tilde{\mathbf{E}}_0\rvert^2$ 이 된다($\mu_\mathrm{r} = 1$, $Z_0 = \sqrt{\mu_0/\varepsilon_0} = 376.7\ \Omega$). 이 $n$ 인자가 투과율 계산(④·⑤)에서 중요하다.
@@ -387,7 +394,7 @@ $$
 $$
 \begin{aligned}
 \tilde{\mathbf{E}}_I &= \tilde{E}_I\hat{\mathbf{x}}e^{i(k_1z - \omega t)}, & \tilde{\mathbf{H}}_I &= \frac{\tilde{E}_I}{Z_1}\hat{\mathbf{y}}e^{i(k_1z - \omega t)} \\
-\tilde{\mathbf{E}}_R &= \tilde{E}_R\hat{\mathbf{x}}e^{i(-k_1z - \omega t)}, & \tilde{\mathbf{H}}_R &= -\frac{\tilde{E}_R}{Z_1}\hat{\mathbf{y}}e^{i(-k_1z - \omega t)} \\
+\tilde{\mathbf{E}}_R &= \tilde{E}_R\hat{\mathbf{x}}e^{-i(k_1z + \omega t)}, & \tilde{\mathbf{H}}_R &= -\frac{\tilde{E}_R}{Z_1}\hat{\mathbf{y}}e^{-i(k_1z + \omega t)} \\
 \tilde{\mathbf{E}}_T &= \tilde{E}_T\hat{\mathbf{x}}e^{i(k_2z - \omega t)}, & \tilde{\mathbf{H}}_T &= \frac{\tilde{E}_T}{Z_2}\hat{\mathbf{y}}e^{i(k_2z - \omega t)}
 \end{aligned}
 $$
@@ -401,13 +408,19 @@ $$
 두 식을 풀면 진폭 반사·투과 계수를 얻는다($\mu_\mathrm{r} = 1$ 일 때 오른쪽 꼴).
 
 $$
-r \equiv \frac{\tilde{E}_R}{\tilde{E}_I} = \frac{Z_2 - Z_1}{Z_2 + Z_1} = \frac{n_1 - n_2}{n_1 + n_2}, \qquad t \equiv \frac{\tilde{E}_T}{\tilde{E}_I} = \frac{2Z_2}{Z_1 + Z_2} = \frac{2n_1}{n_1 + n_2}
+\begin{aligned}
+r &\equiv \frac{\tilde{E}_R}{\tilde{E}_I} = \frac{Z_2 - Z_1}{Z_2 + Z_1} = \frac{n_1 - n_2}{n_1 + n_2} \\
+t &\equiv \frac{\tilde{E}_T}{\tilde{E}_I} = \frac{2Z_2}{Z_1 + Z_2} = \frac{2n_1}{n_1 + n_2}
+\end{aligned}
 $$
 
 **반사율(reflectance)** 과 **투과율(transmittance)** 은 세기(에너지 흐름)의 비이다. ③에서 $I \propto n\lvert\tilde{E}_0\rvert^2$ 이므로
 
 $$
-R = \lvert r\rvert^2 = \left(\frac{n_1 - n_2}{n_1 + n_2}\right)^2, \qquad T = \frac{n_2}{n_1}\lvert t\rvert^2 = \frac{4n_1n_2}{(n_1 + n_2)^2}
+\begin{aligned}
+R &= \lvert r\rvert^2 = \left(\frac{n_1 - n_2}{n_1 + n_2}\right)^2 \\
+T &= \frac{n_2}{n_1}\lvert t\rvert^2 = \frac{4n_1n_2}{(n_1 + n_2)^2}
+\end{aligned}
 $$
 
 이고 $R + T = 1$ 이다(에너지 보존). $T \ne \lvert t\rvert^2$ 임에 주의한다. 유리로 들어가면 $t = 0.8$ 인데 $\lvert t\rvert^2 = 0.64$ 가 아니라 $T = 1.5\times0.64 = 0.96$ 이다.
@@ -448,7 +461,11 @@ $n_2 > n_1$ 이면 $r < 0$, 곧 반사파의 전기장이 입사파와 반대 �
 경계면을 $z = 0$, 입사면을 $xz$ 평면으로 잡는다. 입사·반사·투과파의 파동 벡터를 $\mathbf{k}_I$, $\mathbf{k}_R$, $\mathbf{k}_T$ 라 하면, 경계 조건은 $z = 0$ 위의 **모든 점, 모든 시각**에서 성립해야 한다. 세 파동의 지수 인자 $e^{i(\mathbf{k}\cdot\mathbf{r} - \omega t)}$ 가 $x$, $y$, $t$ 에 대해 같은 방식으로 변하지 않으면 계수를 어떻게 골라도 등식이 깨지므로
 
 $$
-\omega_I = \omega_R = \omega_T, \qquad (\mathbf{k}_I)_x = (\mathbf{k}_R)_x = (\mathbf{k}_T)_x, \qquad (\mathbf{k}_I)_y = (\mathbf{k}_R)_y = (\mathbf{k}_T)_y = 0
+\begin{aligned}
+&\omega_I = \omega_R = \omega_T \\
+&(\mathbf{k}_I)_x = (\mathbf{k}_R)_x = (\mathbf{k}_T)_x \\
+&(\mathbf{k}_I)_y = (\mathbf{k}_R)_y = (\mathbf{k}_T)_y = 0
+\end{aligned}
 $$
 
 이어야 한다(**위상 정합**). 여기서 세 법칙이 한꺼번에 나온다.
@@ -484,7 +501,10 @@ $$
 이다. $\mu_\mathrm{r} = 1$ 로 놓고($1/Z = n/Z_0$) 풀면
 
 $$
-r_s = \frac{n_1\cos\theta_I - n_2\cos\theta_T}{n_1\cos\theta_I + n_2\cos\theta_T}, \qquad t_s = \frac{2n_1\cos\theta_I}{n_1\cos\theta_I + n_2\cos\theta_T}
+\begin{aligned}
+r_s &= \frac{n_1\cos\theta_I - n_2\cos\theta_T}{n_1\cos\theta_I + n_2\cos\theta_T} \\
+t_s &= \frac{2n_1\cos\theta_I}{n_1\cos\theta_I + n_2\cos\theta_T}
+\end{aligned}
 $$
 
 #### p 편광의 프레넬 식
@@ -501,7 +521,10 @@ $$
 이고, s 편광의 식에서 $1/Z \to Z$ 로 바꾼 꼴이다. 반사 계수는 H 의 비로, 투과 계수는 E 의 비($\tilde{E} = Z\tilde{H}$)로 쓰면
 
 $$
-r_p \equiv \frac{\tilde{H}_R}{\tilde{H}_I} = \frac{n_2\cos\theta_I - n_1\cos\theta_T}{n_2\cos\theta_I + n_1\cos\theta_T}, \qquad t_p \equiv \frac{\tilde{E}_T}{\tilde{E}_I} = \frac{2n_1\cos\theta_I}{n_2\cos\theta_I + n_1\cos\theta_T}
+\begin{aligned}
+r_p &\equiv \frac{\tilde{H}_R}{\tilde{H}_I} = \frac{n_2\cos\theta_I - n_1\cos\theta_T}{n_2\cos\theta_I + n_1\cos\theta_T} \\
+t_p &\equiv \frac{\tilde{E}_T}{\tilde{E}_I} = \frac{2n_1\cos\theta_I}{n_2\cos\theta_I + n_1\cos\theta_T}
+\end{aligned}
 $$
 
 이다. 이 네 식이 **프레넬 식(Fresnel equations)** 이다(프레넬(Fresnel)이 빛을 탄성 매질의 가로 진동으로 보고 1820년대에 얻었다). 반사율과 투과율은 $R = \lvert r\rvert^2$, $T = \dfrac{n_2\cos\theta_T}{n_1\cos\theta_I}\lvert t\rvert^2$ 이다. 투과율의 $\cos$ 비는 빔의 단면적이 경계에서 바뀌기 때문에 붙는다. 두 편광 모두 $R + T = 1$ 이 성립한다(sympy 로 대수적으로 확인할 수 있다).
@@ -563,7 +586,10 @@ $$
 이것을 프레넬 식에 그대로 넣으면 $r_s = (n_1\cos\theta_I - in_2q)/(n_1\cos\theta_I + in_2q)$ 처럼 분자와 분모가 서로 켤레인 복소수가 되어 $\lvert r_s\rvert = \lvert r_p\rvert = 1$ 이다. **모든 에너지가 반사된다**(**전반사**, total internal reflection). 다만 반사파의 위상이 편광마다 다르게 바뀐다.
 
 $$
-\tan\frac{\phi_s}{2} = \frac{\sqrt{n_1^2\sin^2\theta_I - n_2^2}}{n_1\cos\theta_I}, \qquad \tan\frac{\phi_p}{2} = \frac{n_1\sqrt{n_1^2\sin^2\theta_I - n_2^2}}{n_2^2\cos\theta_I}
+\begin{aligned}
+\tan\frac{\phi_s}{2} &= \frac{\sqrt{n_1^2\sin^2\theta_I - n_2^2}}{n_1\cos\theta_I} \\
+\tan\frac{\phi_p}{2} &= \frac{n_1\sqrt{n_1^2\sin^2\theta_I - n_2^2}}{n_2^2\cos\theta_I}
+\end{aligned}
 $$
 
 ($\phi$ 는 위상 이동의 크기). 두 위상 이동의 차이를 이용하면 선편광을 원편광으로 바꿀 수 있다(프레넬 마름모, 「광학 2」).
@@ -573,7 +599,10 @@ $$
 전반사에서도 매질 2 의 장은 0 이 아니다. 투과파의 지수 인자에 $k_{Tx} = k_1\sin\theta_I$, $k_{Tz} = k_2\cos\theta_T = ik_2q$ 를 넣으면
 
 $$
-\tilde{\mathbf{E}}_T \propto e^{i(k_1\sin\theta_I\,x - \omega t)}\,e^{-\kappa z}, \qquad \kappa = k_2q = \frac{\omega}{c}\sqrt{n_1^2\sin^2\theta_I - n_2^2}
+\begin{aligned}
+\tilde{\mathbf{E}}_T &\propto e^{i(k_1\sin\theta_I\,x - \omega t)}\,e^{-\kappa z} \\
+\kappa &= k_2q = \frac{\omega}{c}\sqrt{n_1^2\sin^2\theta_I - n_2^2}
+\end{aligned}
 $$
 
 이다. 경계를 **따라** 진행하면서 경계에서 **멀어질수록** 지수적으로 줄어드는 파동, 곧 **에바네센트파(evanescent wave)** 이다. 침투 깊이 $1/\kappa$ 는 파장 정도이다. $z$ 방향의 시간 평균 포인팅 벡터는 0 이어서(전기장과 자기장의 해당 성분이 $90^\circ$ 어긋남) 에너지는 경계 너머로 새지 않고 되돌아온다. 그러나 매질 2 의 두께가 침투 깊이 정도로 얇고 그 뒤에 다시 굴절률이 큰 매질이 오면 에너지가 건너간다. 이것을 **좌절된 전반사**라 하며, 양자역학의 터널링(물리화학 7 '터널링')과 수학적으로 같은 구조이다.
@@ -615,7 +644,10 @@ $\tan(\phi_s/2) = 0.354/(1.50\times0.7071) = 0.333$, $\phi_s = 36.9^\circ$. $\ta
 도체에서는 옴 법칙 $\mathbf{J}_f = \sigma\mathbf{E}$ 에 따라 자유 전류가 흐른다. 맥스웰 방정식에 이 항을 넣는다.
 
 $$
-\nabla\cdot\mathbf{E} = \frac{\rho_f}{\varepsilon}, \qquad \nabla\times\mathbf{E} = -\frac{\partial\mathbf{B}}{\partial t}, \qquad \nabla\times\mathbf{B} = \mu\sigma\mathbf{E} + \mu\varepsilon\frac{\partial\mathbf{E}}{\partial t}
+\begin{aligned}
+&\nabla\cdot\mathbf{E} = \frac{\rho_f}{\varepsilon}, \qquad \nabla\times\mathbf{E} = -\frac{\partial\mathbf{B}}{\partial t} \\
+&\nabla\times\mathbf{B} = \mu\sigma\mathbf{E} + \mu\varepsilon\frac{\partial\mathbf{E}}{\partial t}
+\end{aligned}
 $$
 
 #### 자유 전하는 곧 사라진다
@@ -668,7 +700,10 @@ $$
 ④의 수직 입사 결과는 $n_2$ 를 복소 굴절률 $\tilde{n} = c\tilde{k}/\omega$ 로 바꾸어도 그대로 성립한다. 좋은 도체는 $\tilde{n} \approx (1 + i)\sqrt{\sigma/2\varepsilon_0\omega}$ 로 크기가 매우 크다. $a = \sqrt{\sigma/2\varepsilon_0\omega} \gg 1$ 이라 하면
 
 $$
-R = \left\lvert\frac{1 - \tilde{n}}{1 + \tilde{n}}\right\rvert^2 = \frac{(1 - a)^2 + a^2}{(1 + a)^2 + a^2} \approx 1 - \frac{2}{a} = 1 - 2\sqrt{\frac{2\varepsilon_0\omega}{\sigma}}
+\begin{aligned}
+R &= \left\lvert\frac{1 - \tilde{n}}{1 + \tilde{n}}\right\rvert^2 = \frac{(1 - a)^2 + a^2}{(1 + a)^2 + a^2} \\
+&\approx 1 - \frac{2}{a} = 1 - 2\sqrt{\frac{2\varepsilon_0\omega}{\sigma}}
+\end{aligned}
 $$
 
 이다(**하겐–루벤스 관계**). 흡수되는 비율 $1 - R$ 이 진동수의 제곱근에 비례해 작다. 금속이 빛나는 까닭이다. 이 식은 직류 전도도 $\sigma$ 로 쓴 옴 법칙이 성립하는 진동수, 곧 전자의 충돌 시간 $\tau$ 에 대해 $\omega\tau \ll 1$ 인 마이크로파·먼 적외선에서 쓸 수 있다(구리는 $\tau \approx 2.5\times10^{-14}\ \mathrm{s}$ 이므로 대략 1 THz 아래). 주기가 충돌 시간과 비슷하거나 더 짧은 중적외선 이상에서는 이 식이 흡수를 지나치게 크게 어림한다. 가시광선에서 금속의 반사는 ⑨의 플라스마 모형으로 다룬다.
@@ -760,7 +795,10 @@ $$
 **풀이** $\omega \ll \omega_0$, 감쇠 무시이면 $n - 1 \approx Nq^2/(2m\varepsilon_0\omega_0^2)$ 이다.
 
 $$
-\frac{Ne^2}{m_e\varepsilon_0} = \frac{(2.687\times10^{25})(1.602\times10^{-19})^2}{(9.109\times10^{-31})(8.854\times10^{-12})} = 8.55\times10^{28}\ \mathrm{s^{-2}}
+\begin{aligned}
+\frac{Ne^2}{m_e\varepsilon_0} &= \frac{(2.687\times10^{25})(1.602\times10^{-19})^2}{(9.109\times10^{-31})(8.854\times10^{-12})} \\
+&= 8.55\times10^{28}\ \mathrm{s^{-2}}
+\end{aligned}
 $$
 
 $\omega_0 = \sqrt{8.55\times10^{28}/(2\times2.9\times10^{-4})} = 1.21\times10^{16}\ \mathrm{rad/s}$, $\hbar\omega_0 = 8.0\ \mathrm{eV}$, $\lambda_0 = 2\pi c/\omega_0 = 155\ \mathrm{nm}$.
@@ -870,7 +908,10 @@ $$
 ($B_z$ 도 같다). 또 두 회전 방정식의 가로 성분을 정리하면 가로 성분이 세로 성분 $E_z$, $B_z$ 의 기울기로 모두 표현된다. 예를 들어 $E_z = 0$ 인 경우에는
 
 $$
-\tilde{\mathbf{E}}_\perp = \frac{i\omega}{\gamma^2}\nabla_\perp B_z\times\hat{\mathbf{z}}, \qquad \tilde{\mathbf{B}}_\perp = \frac{ik}{\gamma^2}\nabla_\perp B_z
+\begin{aligned}
+\tilde{\mathbf{E}}_\perp &= \frac{i\omega}{\gamma^2}\nabla_\perp B_z\times\hat{\mathbf{z}} \\
+\tilde{\mathbf{B}}_\perp &= \frac{ik}{\gamma^2}\nabla_\perp B_z
+\end{aligned}
 $$
 
 이다. 그래서 모드는 $E_z = 0$ 인 **TE 모드**(가로 전기)와 $B_z = 0$ 인 **TM 모드**(가로 자기)로 나뉜다. 위 식에서 벽에 접하는 $\mathbf{E}$ 가 0 이라는 조건은 TE 모드에서 '벽에 수직한 방향의 $B_z$ 기울기가 0'이 된다. 한편 $E_z = B_z = 0$ 인 **TEM 모드**는 속 빈 도파관에 존재하지 않는다. 그런 장은 단면 안에서 발산과 회전이 모두 0 이어서 2차원 정전기장과 같은데, 경계 전체가 한 덩어리 도체(등전위)이면 라플라스 방정식의 유일성(전자기학 2)에 따라 단면 안의 장이 0 이기 때문이다.
@@ -909,7 +950,10 @@ $$
 $m = 1$, $n = 0$ 이면 $B_z = B_0\cos(\pi x/a)$ 이고, 패러데이 법칙의 $z$ 성분 $\partial E_y/\partial x = i\omega B_z$ 와 $x$ 성분 $-ikE_y = i\omega B_x$ 에서
 
 $$
-E_y = \frac{i\omega a}{\pi}B_0\sin\frac{\pi x}{a}, \qquad B_x = -\frac{ika}{\pi}B_0\sin\frac{\pi x}{a}, \qquad B_z = B_0\cos\frac{\pi x}{a}
+\begin{aligned}
+E_y &= \frac{i\omega a}{\pi}B_0\sin\frac{\pi x}{a}, \qquad B_z = B_0\cos\frac{\pi x}{a} \\
+B_x &= -\frac{ika}{\pi}B_0\sin\frac{\pi x}{a}
+\end{aligned}
 $$
 
 이다(모두 $e^{i(kz - \omega t)}$ 를 곱한다. 네 맥스웰 방정식을 모두 만족함을 sympy 로 확인할 수 있다). 전기장은 넓은 벽에 수직($y$ 방향)이고 가운데에서 가장 세며 좁은 벽에서 0 이다.
@@ -963,13 +1007,19 @@ $$
 반지름 $a$ 인 속 도체와 안쪽 반지름 $b$ 인 겉 도체 사이를 유전율 $\varepsilon$, 투자율 $\mu$ 인 절연체로 채운 것이 **동축선(coaxial cable)** 이다. 도체가 두 개이므로 단면 안에 2차원 정전기장이 존재할 수 있고, TEM 모드가 가능하다. 길이당 전하 $\lambda$, 전류 $I$ 의 원통 대칭 장
 
 $$
-\tilde{\mathbf{E}} = \frac{\tilde{\lambda}}{2\pi\varepsilon s}\hat{\mathbf{s}}\,e^{i(kz - \omega t)}, \qquad \tilde{\mathbf{B}} = \frac{\mu\tilde{I}}{2\pi s}\hat{\boldsymbol{\phi}}\,e^{i(kz - \omega t)}
+\begin{aligned}
+\tilde{\mathbf{E}} &= \frac{\tilde{\lambda}}{2\pi\varepsilon s}\hat{\mathbf{s}}\,e^{i(kz - \omega t)} \\
+\tilde{\mathbf{B}} &= \frac{\mu\tilde{I}}{2\pi s}\hat{\boldsymbol{\phi}}\,e^{i(kz - \omega t)}
+\end{aligned}
 $$
 
 ($s$ 는 축에서의 거리)이 맥스웰 방정식을 만족하려면 $k = \omega\sqrt{\mu\varepsilon}$ 이고 $\tilde{I} = \tilde{\lambda}/\sqrt{\mu\varepsilon}$ 이어야 한다. **차단 진동수가 없고**, 분산 없이 속력 $v = 1/\sqrt{\mu\varepsilon}$ 로 진행한다. 두 도체 사이 전압 $V = (\lambda/2\pi\varepsilon)\ln(b/a)$ 와 전류의 비가 **특성 임피던스**이다.
 
 $$
-Z_c = \frac{V}{I} = \frac{1}{2\pi}\sqrt{\frac{\mu}{\varepsilon}}\ln\frac{b}{a} = \sqrt{\frac{\mathcal{L}}{\mathcal{C}}}, \qquad v = \frac{1}{\sqrt{\mathcal{L}\mathcal{C}}}
+\begin{aligned}
+Z_c &= \frac{V}{I} = \frac{1}{2\pi}\sqrt{\frac{\mu}{\varepsilon}}\ln\frac{b}{a} = \sqrt{\frac{\mathcal{L}}{\mathcal{C}}} \\
+v &= \frac{1}{\sqrt{\mathcal{L}\mathcal{C}}}
+\end{aligned}
 $$
 
 여기서 $\mathcal{C} = 2\pi\varepsilon/\ln(b/a)$, $\mathcal{L} = (\mu/2\pi)\ln(b/a)$ 는 길이당 전기 용량과 인덕턴스(전자기학 1·6)이다. 장의 그림으로 본 결과가 회로 소자의 값으로 본 결과와 같다. 특성 임피던스가 같은 부하로 끝내야 반사가 생기지 않는다(④의 $r = (Z_2 - Z_1)/(Z_2 + Z_1)$ 과 같은 논리). 동축선도 진동수가 충분히 높으면(파장이 둘레 $\pi(a + b)$ 정도로 짧아지면) TE 모드가 생기므로 굵기에 따라 쓸 수 있는 상한이 있다.

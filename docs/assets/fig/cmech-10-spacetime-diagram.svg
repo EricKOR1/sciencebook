@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" role="img" aria-labelledby="t-cmech-10-spacetime-diagram d-cmech-10-spacetime-diagram">
+  <title id="t-cmech-10-spacetime-diagram">그림 고전역학 10-5 시공간 도표와 움직이는 기준틀의 축</title>
+  <desc id="d-cmech-10-spacetime-diagram">x–ct 도표에 β = 0.6인 S′의 ct′ 축과 x′ 축을 겹쳐 그렸다. 쌍곡선 (ct)² − x² = ±1과 만나는 점이 S′의 1단위이다. 사건 B(x = 2, ct = 1)는 S에서는 A(원점)보다 나중이지만, B를 지나는 S′의 동시선은 ct′ 축과 원점 아래(ct′ = −0.25)에서 만나 S′에서는 A보다 먼저이다.</desc>
+  <style>
+    .cm10st-ax{stroke:var(--fig-ink);stroke-width:1.4;fill:none}
+    .cm10st-grid{stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:3 4;fill:none}
+    .cm10st-t{font-size:14px;fill:var(--fig-ink)}
+    .cm10st-s{font-size:13px;fill:var(--fig-muted)}
+    .cm10st-b{font-size:14px;fill:var(--fig-ink);font-weight:600}
+    .cm10st-tk{stroke:var(--fig-ink);stroke-width:1.2}
+    .cm10st-blue{stroke:var(--fig-blue);stroke-width:2;fill:none}
+    .cm10st-red{stroke:var(--fig-red);stroke-width:2.4;fill:none}
+    .cm10st-green{stroke:var(--fig-green);stroke-width:2.4;fill:none}
+    .cm10st-amber{stroke:var(--fig-amber);stroke-width:2.4;fill:none}
+    .cm10st-violet{stroke:var(--fig-violet);stroke-width:2.4;fill:none}
+    .cm10st-gray{stroke:var(--fig-line);stroke-width:1.6;fill:none}
+    .cm10st-light{stroke:var(--fig-amber);stroke-width:1.4;stroke-dasharray:5 4;fill:none}
+    .cm10st-dash{stroke:var(--fig-muted);stroke-width:1.3;stroke-dasharray:5 4;fill:none}
+    .cm10st-dotg{stroke:var(--fig-ink);stroke-width:1.2;stroke-dasharray:2 4;fill:none}
+    .cm10st-ink{stroke:var(--fig-ink);stroke-width:2.6;fill:none}
+    .cm10st-pt{fill:var(--fig-ink);stroke:var(--fig-paper);stroke-width:1.5}
+    .cm10st-ptb{fill:var(--fig-blue);stroke:var(--fig-paper);stroke-width:1.5}
+    .cm10st-ptr{fill:var(--fig-red);stroke:var(--fig-paper);stroke-width:1.5}
+    .cm10st-ptv{fill:var(--fig-violet);stroke:var(--fig-paper);stroke-width:1.5}
+    .cm10st-tb{font-size:14px;fill:var(--fig-blue)}
+    .cm10st-tr{font-size:14px;fill:var(--fig-red)}
+    .cm10st-tg{font-size:14px;fill:var(--fig-green)}
+    .cm10st-ta{font-size:14px;fill:var(--fig-amber)}
+    .cm10st-tv{font-size:14px;fill:var(--fig-violet)}
+    .cm10st-box{fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1}
+    .cm10st-hl{fill:var(--fig-soft-amber);stroke:none}
+    .cm10st-ahb{fill:var(--fig-blue)}
+    .cm10st-ahk{fill:var(--fig-ink)}
+
+  </style>
+  <line x1="70" y1="494" x2="540" y2="494" class="cm10st-grid"/>
+  <line x1="70" y1="400" x2="540" y2="400" class="cm10st-grid"/>
+  <line x1="70" y1="306" x2="540" y2="306" class="cm10st-grid"/>
+  <line x1="70" y1="212" x2="540" y2="212" class="cm10st-grid"/>
+  <line x1="70" y1="118" x2="540" y2="118" class="cm10st-grid"/>
+  <line x1="70" y1="24" x2="540" y2="24" class="cm10st-grid"/>
+  <rect x="70" y="24" width="470" height="470" class="cm10st-ax"/>
+  <line x1="117" y1="494" x2="117" y2="499" class="cm10st-tk"/>
+  <text x="117" y="513" text-anchor="middle" class="cm10st-s">−1</text>
+  <line x1="211" y1="494" x2="211" y2="499" class="cm10st-tk"/>
+  <text x="211" y="513" text-anchor="middle" class="cm10st-s">0</text>
+  <line x1="305" y1="494" x2="305" y2="499" class="cm10st-tk"/>
+  <text x="305" y="513" text-anchor="middle" class="cm10st-s">1</text>
+  <line x1="399" y1="494" x2="399" y2="499" class="cm10st-tk"/>
+  <text x="399" y="513" text-anchor="middle" class="cm10st-s">2</text>
+  <line x1="493" y1="494" x2="493" y2="499" class="cm10st-tk"/>
+  <text x="493" y="513" text-anchor="middle" class="cm10st-s">3</text>
+  <line x1="65" y1="494" x2="70" y2="494" class="cm10st-tk"/>
+  <text x="62" y="498.5" text-anchor="end" class="cm10st-s">−1</text>
+  <line x1="65" y1="400" x2="70" y2="400" class="cm10st-tk"/>
+  <text x="62" y="404.5" text-anchor="end" class="cm10st-s">0</text>
+  <line x1="65" y1="306" x2="70" y2="306" class="cm10st-tk"/>
+  <text x="62" y="310.5" text-anchor="end" class="cm10st-s">1</text>
+  <line x1="65" y1="212" x2="70" y2="212" class="cm10st-tk"/>
+  <text x="62" y="216.5" text-anchor="end" class="cm10st-s">2</text>
+  <line x1="65" y1="118" x2="70" y2="118" class="cm10st-tk"/>
+  <text x="62" y="122.5" text-anchor="end" class="cm10st-s">3</text>
+  <line x1="65" y1="24" x2="70" y2="24" class="cm10st-tk"/>
+  <text x="62" y="28.5" text-anchor="end" class="cm10st-s">4</text>
+  <text x="305" y="530" text-anchor="middle" class="cm10st-t">x</text>
+  <text x="30" y="259" text-anchor="middle" transform="rotate(-90 30 259)" class="cm10st-t">ct</text>
+  <line x1="70" y1="400" x2="540" y2="400" class="cm10st-ink" style="stroke-width:1.6"/>
+  <line x1="211" y1="494" x2="211" y2="24" class="cm10st-ink" style="stroke-width:1.6"/>
+  <text x="535.3" y="393" text-anchor="end" class="cm10st-b">x</text>
+  <text x="218" y="33.4" text-anchor="start" class="cm10st-b">ct</text>
+  <line x1="117" y1="494" x2="540" y2="71" class="cm10st-light"/>
+  <line x1="305" y1="494" x2="70" y2="259" class="cm10st-light"/>
+  <text x="517.2" y="66.3" text-anchor="end" class="cm10st-ta">ct = x</text>
+  <text x="77.5" y="247.7" text-anchor="start" class="cm10st-ta">ct = −x</text>
+  <path d="M70.8 231.2 L87 244.4 L101.3 255.5 L115.2 265.8 L128.1 274.7 L140.3 282.4 L151.7 288.9 L162 294 L172.4 298.4 L181.9 301.6 L191.6 304 L201.1 305.5 L210.5 306 L219.9 305.6 L229.4 304.2 L239.1 301.9 L248.6 298.8 L258.9 294.5 L269.7 289.2 L281.1 282.7 L292.6 275.5 L304.8 267.2 L318.6 257.1 L333.4 245.6 L349.5 232.6 L385 202.2 L427.1 164.3 L477.5 117.4 L539.8 58.1" class="cm10st-gray"/>
+  <path d="M343.8 493.8 L335.9 482.2 L329.3 471.9 L323.3 461.5 L318.5 452.2 L314.5 443.2 L311 434.1 L308.3 425.2 L306.5 417 L305.4 408.9 L305 400.5 L305.3 392 L306.4 383.9 L308.2 375.3 L310.6 366.9 L314 357.8 L318 348.9 L323 339 L328.6 329.3 L335.1 319 L342.9 307.5 L361.2 282.9 L384.1 254.7 L412.3 222 L446.7 183.9 L488.3 139.1 L538.5 86.3" class="cm10st-gray"/>
+  <path d="M78.2 493.8 L88.1 479.1 L96.4 465.5 L103.2 452.7 L108.6 440.7 L112.6 429.1 L115.3 418 L116.7 407.1 L116.9 396.2 L115.9 385.4 L113.6 374.3 L109.9 362.9 L105 351 L98.7 338.5 L90.8 325.1 L81.4 310.8 L70.3 295.2" class="cm10st-gray"/>
+  <text x="74.7" y="202.6" text-anchor="start" class="cm10st-s">(ct)² − x² = 1</text>
+  <text x="535.3" y="470.5" text-anchor="end" class="cm10st-s">(ct)² − x² = −1</text>
+  <line x1="154.6" y1="494" x2="436.6" y2="24" class="cm10st-blue" style="stroke-width:2.4"/>
+  <line x1="70" y1="484.6" x2="540" y2="202.6" class="cm10st-blue" style="stroke-width:2.4"/>
+  <text x="444.6" y="31.5" text-anchor="start" class="cm10st-tb" font-weight="600">ct′</text>
+  <text x="535.3" y="194.6" text-anchor="end" class="cm10st-tb" font-weight="600">x′</text>
+  <line x1="274.2" y1="278.1" x2="288.8" y2="286.9" class="cm10st-blue"/>
+  <line x1="332.9" y1="336.8" x2="324.1" y2="322.2" class="cm10st-blue"/>
+  <line x1="344.7" y1="160.6" x2="359.3" y2="169.4" class="cm10st-blue"/>
+  <line x1="450.4" y1="266.3" x2="441.6" y2="251.7" class="cm10st-blue"/>
+  <line x1="415.2" y1="43.1" x2="429.8" y2="51.9" class="cm10st-blue"/>
+  <circle cx="281.5" cy="282.5" r="4" class="cm10st-ptb"/>
+  <circle cx="328.5" cy="329.5" r="4" class="cm10st-ptb"/>
+  <text x="271.5" y="274.5" text-anchor="end" class="cm10st-tb">ct′ = 1</text>
+  <text x="336.5" y="347.5" text-anchor="start" class="cm10st-tb">x′ = 1</text>
+  <text x="358" y="169" text-anchor="start" class="cm10st-tb">2</text>
+  <text x="448" y="277" text-anchor="start" class="cm10st-tb">2</text>
+  <line x1="160.5" y1="449.1" x2="540" y2="221.4" class="cm10st-blue" style="stroke-dasharray:6 4;stroke-width:1.6"/>
+  <circle cx="193.4" cy="429.4" r="4.5" class="cm10st-ptb"/>
+  <text x="183.4" y="451.4" text-anchor="end" class="cm10st-tb">ct′_B = −0.25</text>
+  <circle cx="211" cy="400" r="5.5" class="cm10st-ptr"/>
+  <circle cx="399" cy="306" r="5.5" class="cm10st-ptr"/>
+  <text x="220" y="418" text-anchor="start" class="cm10st-tr" font-weight="600">A</text>
+  <text x="403" y="294" text-anchor="start" class="cm10st-tr" font-weight="600">B (2, 1)</text>
+  <text x="560" y="40" text-anchor="start" class="cm10st-b">β = 0.6 인 S′</text>
+  <text x="560" y="61" text-anchor="start" class="cm10st-s">파란 선: ct′ 축(x = 0.6ct),</text>
+  <text x="560" y="82" text-anchor="start" class="cm10st-s">x′ 축(ct = 0.6x)</text>
+  <text x="560" y="103" text-anchor="start" class="cm10st-s">두 축 모두 31° 기욺</text>
+  <text x="560" y="134" text-anchor="start" class="cm10st-s">회색: 눈금 쌍곡선</text>
+  <text x="560" y="155" text-anchor="start" class="cm10st-s">주황 점선: 빛의 세계선</text>
+  <text x="560" y="176" text-anchor="start" class="cm10st-s">파란 점선: B를 지나는</text>
+  <text x="560" y="197" text-anchor="start" class="cm10st-s">S′ 의 동시선</text>
+  <text x="560" y="228" text-anchor="start" class="cm10st-b">사건 A–B (공간꼴)</text>
+  <text x="560" y="249" text-anchor="start" class="cm10st-s">S: B가 A보다 나중</text>
+  <text x="560" y="270" text-anchor="start" class="cm10st-s">(ct = 1 > 0)</text>
+  <text x="560" y="291" text-anchor="start" class="cm10st-s">S′: B가 A보다 먼저</text>
+  <text x="560" y="312" text-anchor="start" class="cm10st-s">(ct′ = −0.25 &lt; 0)</text>
+</svg>
