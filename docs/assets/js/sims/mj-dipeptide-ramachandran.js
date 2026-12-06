@@ -195,9 +195,10 @@ Sims.register('mj-dipeptide-ramachandran', {
       ctx.fillStyle = T.figPanel; ctx.fillRect(x0, y0, side, side);
       for (var b = 0; b < n; b++) for (var a = 0; a < n; a++) {
         var s = M[b][a]; if (!s) continue;
-        ctx.fillStyle = s === 2 ? T.figBlue : T.figSoftBlue;
+        ctx.fillStyle = T.figBlue; ctx.globalAlpha = s === 2 ? 1 : 0.35;
         ctx.fillRect(x0 + a * cell, y0 + side - (b + 1) * cell, cell + 0.6, cell + 0.6);
       }
+      ctx.globalAlpha = 1;
       if (st.kind === 'Pro') { ctx.strokeStyle = T.figAmber; ctx.setLineDash([4, 3]); ctx.lineWidth = 1.2; ctx.strokeRect(x0 + (102 / 360) * side, y0, (30 / 360) * side, side); ctx.setLineDash([]); }
       ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.2; ctx.strokeRect(x0, y0, side, side);
       ctx.strokeStyle = T.figLine; ctx.lineWidth = 0.8;
@@ -220,10 +221,10 @@ Sims.register('mj-dipeptide-ramachandran', {
       ctx.fillStyle = col; ctx.strokeStyle = T.figPaper; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(c[0], c[1], 7, 0, 7); ctx.fill(); ctx.stroke();
       // 범례·설명
       var lx = narrow ? x0 : x0 + side + 26, ly = narrow ? y0 + side + 50 : y0 + 10;
-      var LG = [[T.figBlue, '완전 허용'], [T.figSoftBlue, '경계 허용'], [T.figPanel, '충돌(금지)']];
+      var LG = [[T.figBlue, '완전 허용', 1], [T.figBlue, '경계 허용', 0.35], [T.figPanel, '충돌(금지)', 1]];
       LG.forEach(function (l, i) {
         var xx = narrow ? lx + i * ((W - lx) / 3) : lx, yy = narrow ? ly : ly + i * 22;
-        ctx.fillStyle = l[0]; ctx.fillRect(xx, yy - 10, 16, 12); ctx.strokeStyle = T.figLine; ctx.lineWidth = 1; ctx.strokeRect(xx, yy - 10, 16, 12);
+        ctx.fillStyle = T.figPanel; ctx.fillRect(xx, yy - 10, 16, 12); ctx.fillStyle = l[0]; ctx.globalAlpha = l[2]; ctx.fillRect(xx, yy - 10, 16, 12); ctx.globalAlpha = 1; ctx.strokeStyle = T.figLine; ctx.lineWidth = 1; ctx.strokeRect(xx, yy - 10, 16, 12);
         txt(l[1], xx + 22, yy, 'left', T.figInk, false, 12);
       });
       if (!narrow) {
