@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 390" role="img" aria-labelledby="t-cmech-6-q-earth-moon-barycenter d-cmech-6-q-earth-moon-barycenter">
   <title id="t-cmech-6-q-earth-moon-barycenter">그림 고전역학 6-1 예제 1 지구–달 계의 질량 중심</title>
-  <desc id="d-cmech-6-q-earth-moon-barycenter">지구(반지름 6371 km) 중심에서 달 쪽으로 4670 km(반지름의 약 0.73배, 지표에서 약 1700 km 아래) 떨어진 곳에 질량 중심 C가 있다. 지구 중심과 달은 C를 중심으로 같은 각속도(주기 27.3일)로 원을 그리며 늘 C의 반대쪽에 있다. 지구와 C 주변은 실제 축척이고, 지구–달 거리 3.844×10⁵ km와 달의 원 궤도는 축척을 줄여 생략 표시했다(모식도).</desc>
+  <desc id="d-cmech-6-q-earth-moon-barycenter">지구(반지름 6371 km) 중심에서 달 쪽으로 4670 km(반지름의 약 0.73배, 지표에서 약 1700 km 아래) 떨어진 곳에 질량 중심 C가 있다. 지구 중심과 달은 C를 중심으로 같은 각속도(주기 27.3일)로 원을 그리며 늘 C의 반대쪽에 있다. 지구와 C 주변은 실제 축척이고, 지구–달 거리 3.844×10⁵ km와 달의 원 궤도는 축척을 줄여 생략 표시했다(모식도). 두 속도 화살표의 길이 비는 실제 비(약 1 : 81)와 다르다.</desc>
   <style>
     .c6-q-earth-moon-barycenter-ax{stroke:var(--fig-ink);stroke-width:1.4;fill:none}
     .c6-q-earth-moon-barycenter-grid{stroke:var(--fig-line);stroke-width:0.7;stroke-dasharray:3 4;fill:none}
@@ -32,25 +32,25 @@
   </style>
   <circle cx="175" cy="200" r="105" class="c6-q-earth-moon-barycenter-sblue c6-q-earth-moon-barycenter-qblue" style="stroke-width:1.6"/>
   <text x="113" y="130" class="c6-q-earth-moon-barycenter-b">지구</text>
-  <line x1="175" y1="200" x2="100.8" y2="274.2" class="c6-q-earth-moon-barycenter-nf c6-q-earth-moon-barycenter-smuted" style="stroke-width:1.2"/>
-  <text x="79" y="258" class="c6-q-earth-moon-barycenter-s c6-q-earth-moon-barycenter-halo">6371 km</text>
+  <line x1="175" y1="200" x2="94.6" y2="132.5" class="c6-q-earth-moon-barycenter-nf c6-q-earth-moon-barycenter-smuted" style="stroke-width:1.2"/>
+  <text x="125" y="160" text-anchor="middle" class="c6-q-earth-moon-barycenter-s c6-q-earth-moon-barycenter-halo">6371 km</text>
   <line x1="175" y1="200" x2="455" y2="200" class="c6-q-earth-moon-barycenter-nf c6-q-earth-moon-barycenter-smuted c6-q-earth-moon-barycenter-dot" style="stroke-width:1"/>
   <line x1="485" y1="200" x2="640" y2="200" class="c6-q-earth-moon-barycenter-nf c6-q-earth-moon-barycenter-smuted c6-q-earth-moon-barycenter-dot" style="stroke-width:1"/>
   <line x1="453" y1="209" x2="463" y2="191" class="c6-q-earth-moon-barycenter-nf c6-q-earth-moon-barycenter-sink" style="stroke-width:1.4"/>
   <line x1="471" y1="209" x2="481" y2="191" class="c6-q-earth-moon-barycenter-nf c6-q-earth-moon-barycenter-sink" style="stroke-width:1.4"/>
   <circle cx="252" cy="200" r="77" class="c6-q-earth-moon-barycenter-sred c6-q-earth-moon-barycenter-dash c6-q-earth-moon-barycenter-nf" style="stroke-width:1.5"/>
   <circle cx="175" cy="200" r="3.5" class="c6-q-earth-moon-barycenter-fink" style="stroke:none"/>
-  <text x="169" y="220" text-anchor="end" class="c6-q-earth-moon-barycenter-b">E</text>
+  <text x="167" y="206" text-anchor="end" class="c6-q-earth-moon-barycenter-b">E</text>
   <line x1="245" y1="193" x2="259" y2="207" class="c6-q-earth-moon-barycenter-nf c6-q-earth-moon-barycenter-sred" style="stroke-width:2.2"/>
   <line x1="245" y1="207" x2="259" y2="193" class="c6-q-earth-moon-barycenter-nf c6-q-earth-moon-barycenter-sred" style="stroke-width:2.2"/>
   <text x="260" y="190" class="c6-q-earth-moon-barycenter-b c6-q-earth-moon-barycenter-fred c6-q-earth-moon-barycenter-halo">C</text>
-  <line x1="175" y1="232" x2="175" y2="244" class="c6-q-earth-moon-barycenter-nf c6-q-earth-moon-barycenter-sink" style="stroke-width:1"/>
-  <line x1="252" y1="232" x2="252" y2="244" class="c6-q-earth-moon-barycenter-nf c6-q-earth-moon-barycenter-sink" style="stroke-width:1"/>
-  <line x1="213.5" y1="238" x2="180.2" y2="238" class="c6-q-earth-moon-barycenter-nf c6-q-earth-moon-barycenter-sink" style="stroke-width:1"/>
-  <path d="M176 238 L181.6 235.9 L181.6 240.1 Z" class="c6-q-earth-moon-barycenter-fink" style="stroke:none"/>
-  <line x1="213.5" y1="238" x2="246.8" y2="238" class="c6-q-earth-moon-barycenter-nf c6-q-earth-moon-barycenter-sink" style="stroke-width:1"/>
-  <path d="M251 238 L245.4 240.1 L245.4 235.9 Z" class="c6-q-earth-moon-barycenter-fink" style="stroke:none"/>
-  <text x="213.5" y="256" text-anchor="middle" class="c6-q-earth-moon-barycenter-s c6-q-earth-moon-barycenter-halo">4670 km</text>
+  <line x1="175" y1="170" x2="175" y2="182" class="c6-q-earth-moon-barycenter-nf c6-q-earth-moon-barycenter-sink" style="stroke-width:1"/>
+  <line x1="252" y1="170" x2="252" y2="182" class="c6-q-earth-moon-barycenter-nf c6-q-earth-moon-barycenter-sink" style="stroke-width:1"/>
+  <line x1="213.5" y1="176" x2="180.2" y2="176" class="c6-q-earth-moon-barycenter-nf c6-q-earth-moon-barycenter-sink" style="stroke-width:1"/>
+  <path d="M176 176 L181.6 173.9 L181.6 178.1 Z" class="c6-q-earth-moon-barycenter-fink" style="stroke:none"/>
+  <line x1="213.5" y1="176" x2="246.8" y2="176" class="c6-q-earth-moon-barycenter-nf c6-q-earth-moon-barycenter-sink" style="stroke-width:1"/>
+  <path d="M251 176 L245.4 178.1 L245.4 173.9 Z" class="c6-q-earth-moon-barycenter-fink" style="stroke:none"/>
+  <text x="213.5" y="168" text-anchor="middle" class="c6-q-earth-moon-barycenter-s c6-q-earth-moon-barycenter-halo">4670 km</text>
   <text x="205" y="328" class="c6-q-earth-moon-barycenter-s">질량 중심 C는 지표에서 약 1700 km 아래</text>
   <line x1="175" y1="200" x2="175" y2="223.7" class="c6-q-earth-moon-barycenter-nf c6-q-earth-moon-barycenter-sred" style="stroke-width:2.2"/>
   <path d="M175 230 L171.8 221.6 L178.2 221.6 Z" class="c6-q-earth-moon-barycenter-fred" style="stroke:none"/>
@@ -61,12 +61,13 @@
   <line x1="640" y1="200" x2="640" y2="157" class="c6-q-earth-moon-barycenter-nf c6-q-earth-moon-barycenter-samber" style="stroke-width:2.4"/>
   <path d="M640 150 L643.5 159.4 L636.5 159.4 Z" class="c6-q-earth-moon-barycenter-famber" style="stroke:none"/>
   <text x="652" y="160" class="c6-q-earth-moon-barycenter-s">달의 속도</text>
-  <text x="187" y="230" class="c6-q-earth-moon-barycenter-s c6-q-earth-moon-barycenter-halo">지구 중심의 속도</text>
+  <text x="167" y="234" text-anchor="end" class="c6-q-earth-moon-barycenter-s c6-q-earth-moon-barycenter-halo">지구 중심의 속도</text>
   <text x="470" y="188" text-anchor="middle" class="c6-q-earth-moon-barycenter-s c6-q-earth-moon-barycenter-halo">3.844×10⁵ km (축척 생략)</text>
-  <path d="M206.5 121.2 L202.3 123.8 L198.3 126.5 L194.4 129.5 L190.7 132.7 L187.2 136.1 L183.9 139.7 L180.7 143.4 L177.8 147.3 L175.1 151.4 L172.6 155.6 L170.3 159.9 L168.3 164.3 L166.5 168.9 L164.9 173.5 L163.6 178.2 L162.6 183 L161.8 187.8 L161.3 192.7 L161 197.6 L161 202.4 L161.3 207.3 L161.8 212.2 L162.6 217 L163.6 221.8 L164.9 226.5 L166.5 231.1" class="c6-q-earth-moon-barycenter-sink c6-q-earth-moon-barycenter-nf" style="stroke-width:1.3"/>
-  <path d="M166.5 231.1 L160.5 224.4 L166.8 222.1 Z" class="c6-q-earth-moon-barycenter-fink" style="stroke:none"/>
-  <text x="216" y="124" text-anchor="middle" class="c6-q-earth-moon-barycenter-s">같은 각속도 ω</text>
-  <text x="360" y="30" text-anchor="middle" class="c6-q-earth-moon-barycenter-s">두 원의 중심은 모두 C · 주기 27.3일 · 지구 중심과 달은 늘 C의 반대쪽</text>
-  <text x="638" y="60" text-anchor="middle" class="c6-q-earth-moon-barycenter-s">달의 원(반지름 3.80×10⁵ km)</text>
-  <text x="258" y="113" class="c6-q-earth-moon-barycenter-s c6-q-earth-moon-barycenter-fred c6-q-earth-moon-barycenter-halo">지구 중심의 원(반지름 4670 km)</text>
+  <path d="M275 285.9 L279.7 284.6 L284.2 282.9 L288.7 281 L293.1 278.9 L297.3 276.6 L301.4 274 L305.4 271.2 L309.2 268.2 L312.8 264.9 L316.3 261.5 L319.5 257.9 L322.6 254.2 L325.4 250.2 L328 246.2 L330.4 241.9 L332.6 237.6" class="c6-q-earth-moon-barycenter-sink c6-q-earth-moon-barycenter-nf" style="stroke-width:1.4"/>
+  <path d="M332.6 237.6 L332.1 246.6 L326.1 243.8 Z" class="c6-q-earth-moon-barycenter-fink" style="stroke:none"/>
+  <text x="304" y="292" class="c6-q-earth-moon-barycenter-t c6-q-earth-moon-barycenter-halo">ω</text>
+  <text x="360" y="30" text-anchor="middle" class="c6-q-earth-moon-barycenter-s">두 원의 중심은 모두 C · 같은 각속도 ω(주기 27.3일) · 지구 중심과 달은 늘 C의 반대쪽</text>
+  <text x="596" y="82" text-anchor="end" class="c6-q-earth-moon-barycenter-s">달의 원(반지름 3.80×10⁵ km)</text>
+  <text x="337" y="252" class="c6-q-earth-moon-barycenter-s c6-q-earth-moon-barycenter-fred c6-q-earth-moon-barycenter-halo">지구 중심의 원</text>
+  <text x="337" y="270" class="c6-q-earth-moon-barycenter-s c6-q-earth-moon-barycenter-fred c6-q-earth-moon-barycenter-halo">(반지름 4670 km)</text>
 </svg>

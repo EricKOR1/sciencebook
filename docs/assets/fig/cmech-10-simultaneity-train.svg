@@ -42,43 +42,43 @@
   <rect x="6" y="6" width="708" height="330" rx="6" class="cm10sr-panel"/>
   <text x="18" y="30" text-anchor="start" class="cm10sr-b">땅 기준틀 S — 기차가 오른쪽으로 v (β = 0.5로 그림)</text>
   <text x="18" y="48" text-anchor="start" class="cm10sr-s">기차의 고유 길이 L₀, S에서는 L₀/γ</text>
-  <rect x="128.8" y="78" width="242.5" height="34" rx="4" class="cm10sr-car"/>
-  <rect x="128.8" y="78" width="5" height="34" class="cm10sr-wall"/>
-  <rect x="366.2" y="78" width="5" height="34" class="cm10sr-wall"/>
-  <circle cx="154.8" cy="118" r="6" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.3"/>
-  <circle cx="345.2" cy="118" r="6" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.3"/>
-  <circle cx="250" cy="95" r="5" class="cm10sr-lamp"/>
-  <circle cx="242" cy="95" r="5.5" class="cm10sr-ph"/>
-  <circle cx="258" cy="95" r="5.5" class="cm10sr-ph"/>
+  <rect x="178.8" y="78" width="242.5" height="34" rx="4" class="cm10sr-car"/>
+  <rect x="178.8" y="78" width="5" height="34" class="cm10sr-wall"/>
+  <rect x="416.2" y="78" width="5" height="34" class="cm10sr-wall"/>
+  <circle cx="204.8" cy="118" r="6" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.3"/>
+  <circle cx="395.2" cy="118" r="6" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.3"/>
+  <circle cx="300" cy="95" r="5" class="cm10sr-lamp"/>
+  <circle cx="292" cy="95" r="5.5" class="cm10sr-ph"/>
+  <circle cx="308" cy="95" r="5.5" class="cm10sr-ph"/>
   <line x1="50" y1="125" x2="690" y2="125" class="cm10sr-gnd"/>
   <text x="18" y="88" text-anchor="start" class="cm10sr-t">① 빛 펄스를 앞뒤로 냄</text>
-  <line x1="383.2" y1="95" x2="416.8" y2="95" style="stroke:var(--fig-ink);stroke-width:2;fill:none"/><path d="M423.2 95 L415.8 98 L415.8 92 Z" style="fill:var(--fig-ink)"/>
-  <text x="427.2" y="100" text-anchor="start" class="cm10sr-t">v</text>
-  <rect x="169.2" y="168" width="242.5" height="34" rx="4" class="cm10sr-car"/>
-  <rect x="169.2" y="168" width="5" height="34" class="cm10sr-wall"/>
-  <rect x="406.7" y="168" width="5" height="34" class="cm10sr-wall"/>
-  <circle cx="195.2" cy="208" r="6" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.3"/>
-  <circle cx="385.7" cy="208" r="6" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.3"/>
-  <circle cx="290.4" cy="185" r="5" class="cm10sr-lamp"/>
-  <circle cx="177.2" cy="185" r="5.5" class="cm10sr-ph"/>
-  <circle cx="330.8" cy="185" r="5.5" class="cm10sr-ph"/>
-  <circle cx="177.2" cy="185" r="11" style="fill:none;stroke:var(--fig-red);stroke-width:2"/>
+  <line x1="433.2" y1="95" x2="466.8" y2="95" style="stroke:var(--fig-ink);stroke-width:2;fill:none"/><path d="M473.2 95 L465.8 98 L465.8 92 Z" style="fill:var(--fig-ink)"/>
+  <text x="477.2" y="100" text-anchor="start" class="cm10sr-t">v</text>
+  <rect x="219.2" y="168" width="242.5" height="34" rx="4" class="cm10sr-car"/>
+  <rect x="219.2" y="168" width="5" height="34" class="cm10sr-wall"/>
+  <rect x="456.7" y="168" width="5" height="34" class="cm10sr-wall"/>
+  <circle cx="245.2" cy="208" r="6" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.3"/>
+  <circle cx="435.7" cy="208" r="6" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.3"/>
+  <circle cx="340.4" cy="185" r="5" class="cm10sr-lamp"/>
+  <circle cx="227.2" cy="185" r="5.5" class="cm10sr-ph"/>
+  <circle cx="380.8" cy="185" r="5.5" class="cm10sr-ph"/>
+  <circle cx="227.2" cy="185" r="11" style="fill:none;stroke:var(--fig-red);stroke-width:2"/>
   <line x1="50" y1="215" x2="690" y2="215" class="cm10sr-gnd"/>
   <text x="18" y="178" text-anchor="start" class="cm10sr-t">② 뒤쪽 도착 (먼저)</text>
-  <text x="177.2" y="236" text-anchor="middle" class="cm10sr-tr" font-weight="600">뒤쪽 도착</text>
-  <rect x="250" y="258" width="242.5" height="34" rx="4" class="cm10sr-car"/>
-  <rect x="250" y="258" width="5" height="34" class="cm10sr-wall"/>
-  <rect x="487.5" y="258" width="5" height="34" class="cm10sr-wall"/>
-  <circle cx="276" cy="298" r="6" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.3"/>
-  <circle cx="466.5" cy="298" r="6" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.3"/>
-  <circle cx="371.2" cy="275" r="5" class="cm10sr-lamp"/>
-  <circle cx="484.5" cy="275" r="5.5" class="cm10sr-ph"/>
-  <circle cx="484.5" cy="275" r="11" style="fill:none;stroke:var(--fig-red);stroke-width:2"/>
+  <text x="227.2" y="236" text-anchor="middle" class="cm10sr-tr" font-weight="600">뒤쪽 도착</text>
+  <rect x="300" y="258" width="242.5" height="34" rx="4" class="cm10sr-car"/>
+  <rect x="300" y="258" width="5" height="34" class="cm10sr-wall"/>
+  <rect x="537.5" y="258" width="5" height="34" class="cm10sr-wall"/>
+  <circle cx="326" cy="298" r="6" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.3"/>
+  <circle cx="516.5" cy="298" r="6" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.3"/>
+  <circle cx="421.2" cy="275" r="5" class="cm10sr-lamp"/>
+  <circle cx="534.5" cy="275" r="5.5" class="cm10sr-ph"/>
+  <circle cx="534.5" cy="275" r="11" style="fill:none;stroke:var(--fig-red);stroke-width:2"/>
   <line x1="50" y1="305" x2="690" y2="305" class="cm10sr-gnd"/>
   <text x="18" y="268" text-anchor="start" class="cm10sr-t">③ 앞쪽 도착 (나중)</text>
-  <text x="484.5" y="326" text-anchor="middle" class="cm10sr-tr" font-weight="600">앞쪽 도착</text>
-  <line x1="250" y1="70" x2="250" y2="326" class="cm10sr-dotg"/>
-  <text x="254" y="330" text-anchor="start" class="cm10sr-s">빛을 낸 땅의 지점</text>
+  <text x="534.5" y="326" text-anchor="middle" class="cm10sr-tr" font-weight="600">앞쪽 도착</text>
+  <line x1="300" y1="70" x2="300" y2="326" class="cm10sr-dotg"/>
+  <text x="304" y="330" text-anchor="start" class="cm10sr-s">빛을 낸 땅의 지점</text>
   <rect x="6" y="350" width="708" height="200" rx="6" class="cm10sr-panel"/>
   <text x="18" y="374" text-anchor="start" class="cm10sr-b">기차 기준틀 S′ — 기차는 정지, 땅이 왼쪽으로 v</text>
   <rect x="240" y="400" width="280" height="34" rx="4" class="cm10sr-car"/>
