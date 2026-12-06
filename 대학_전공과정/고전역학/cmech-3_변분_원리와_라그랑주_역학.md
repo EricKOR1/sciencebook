@@ -5,7 +5,7 @@
 > [!NOTE]
 > **이 단원의 범위**
 > - 일반화 좌표와 자유도, 홀로노믹·비홀로노믹 구속 조건, 배위 공간
-> - 해밀턴 원리: 작용 $S = \int L\,dt$ 와 정류 조건, 라그랑지안 $L = T - V$
+> - 해밀턴 원리: 작용 $S = \int \mathcal{L}\,dt$ 와 정류 조건, 라그랑지안 $\mathcal{L} = T - U$
 > - 라그랑주 방정식의 유도(해밀턴 원리와 달랑베르 원리 두 길)와 뉴턴 방정식과의 같음, 일반화 힘
 > - 풀이 예: 단진자, 애트우드 기계, 움직이는 받침점의 진자, 구면 진자, 회전하는 고리 위의 구슬, 이중 진자
 > - 일반화 운동량과 순환 좌표, 에너지 함수와 그 보존 조건
@@ -40,7 +40,7 @@
 
 천장에 매단 진자의 줄 끝에 또 하나의 진자를 매달아 보자. 뉴턴 법칙으로 이 이중 진자를 풀려면 두 추에 걸리는 힘을 모두 그려야 한다. 중력은 쉽다. 그런데 두 줄의 장력은 크기도 방향도 시시각각 바뀌고, 그 값은 운동을 풀어야 비로소 알 수 있다. 우리가 알고 싶은 것은 두 추가 어떻게 움직이느냐인데, 식을 세우는 순간부터 **알고 싶지도 않은 미지수**(장력)가 끼어든다.
 
-18세기의 라그랑주(Lagrange)는 다른 길을 냈다. 줄이 하는 일은 "추와 받침점 사이의 거리를 일정하게 붙들어 두는 것"뿐이다. 그렇다면 처음부터 그 거리가 일정하다는 사실을 **좌표에 녹여 넣으면**(각 $\theta_1$, $\theta_2$ 만 쓰면) 장력은 식에 아예 나타나지 않는다. 그리고 힘의 벡터 대신 운동 에너지 $T$ 와 퍼텐셜 에너지 $V$ 라는 **스칼라 두 개**만 쓰면, 어떤 좌표를 고르든 같은 꼴의 방정식이 나온다. 이 방정식의 뿌리에는 더 놀라운 원리가 있다. 해밀턴(Hamilton)이 정리한 대로, 자연은 가능한 모든 경로 가운데 **작용**이라는 하나의 수를 정류(stationary)로 만드는 경로를 따른다.
+18세기의 라그랑주(Lagrange)는 다른 길을 냈다. 줄이 하는 일은 "추와 받침점 사이의 거리를 일정하게 붙들어 두는 것"뿐이다. 그렇다면 처음부터 그 거리가 일정하다는 사실을 **좌표에 녹여 넣으면**(각 $\theta_1$, $\theta_2$ 만 쓰면) 장력은 식에 아예 나타나지 않는다. 그리고 힘의 벡터 대신 운동 에너지 $T$ 와 퍼텐셜 에너지 $U$ 라는 **스칼라 두 개**만 쓰면, 어떤 좌표를 고르든 같은 꼴의 방정식이 나온다. 이 방정식의 뿌리에는 더 놀라운 원리가 있다. 해밀턴(Hamilton)이 정리한 대로, 자연은 가능한 모든 경로 가운데 **작용**이라는 하나의 수를 정류(stationary)로 만드는 경로를 따른다.
 
 이 단원은 역학을 처음부터 다시 쓴다. 결과는 뉴턴 역학과 같지만, 언어가 바뀌면 보이는 것이 달라진다. 구속이 많은 계(진자, 도르래, 회전하는 장치)를 손쉽게 풀고, 보존 법칙이 **대칭**에서 나온다는 것을 보며(뇌터 정리), 전자기장 속 전하처럼 힘이 속도에 의존하는 계까지 같은 틀에 담는다. 이 언어는 다음 단원 「중심력과 궤도 운동」뿐 아니라 해밀턴 역학, 양자역학, 장의 이론까지 이어지는 물리학의 공용어이다.
 
@@ -68,11 +68,11 @@ flowchart LR
 | 이전 단원 | 그때 배운 것 | 이 단원에서 확장되는 것 |
 |---|---|---|
 | 일반물리학 「뉴턴 법칙과 그 응용」 | 자유 물체 도형, 수직 항력·장력은 운동을 풀어야 알 수 있는 미지의 힘 | 구속력을 식에서 지우는 일반화 좌표, 필요할 때만 미정 승수로 구속력을 되살린다 |
-| 일반물리학 「일·에너지와 운동량」 | 보존력과 퍼텐셜 에너지, 역학적 에너지 보존, 보존 법칙과 대칭의 짧은 소개 | $L = T - V$ 하나로 운동 방정식과 보존 법칙을 함께 얻는다. 대칭과 보존을 뇌터 정리로 정확히 짝짓는다 |
+| 일반물리학 「일·에너지와 운동량」 | 보존력과 퍼텐셜 에너지, 역학적 에너지 보존, 보존 법칙과 대칭의 짧은 소개 | $\mathcal{L} = T - U$ 하나로 운동 방정식과 보존 법칙을 함께 얻는다. 대칭과 보존을 뇌터 정리로 정확히 짝짓는다 |
 | 일반물리학 「회전 운동과 각운동량」·「중력·진동·유체」 | 관성 모멘트, 굴림 조건, 단진자의 작은 진동 $T = 2\pi\sqrt{L/g}$ | 굴림 조건을 구속식으로, 큰 진폭·움직이는 받침점·구면 진자까지 같은 방법으로 |
-| 고전역학 「뉴턴 역학과 운동 방정식의 풀이」 | 운동 방정식을 미분방정식으로 풀기, 1차원 퍼텐셜에서 평형과 안정성, 작은 진동의 진동수 $\omega^2 = V''(x_0)/m$ | 여러 자유도의 운동 방정식을 기계적으로 세우고, 유효 퍼텐셜로 평형과 안정성을 판정한다 |
+| 고전역학 「뉴턴 역학과 운동 방정식의 풀이」 | 운동 방정식을 미분방정식으로 풀기, 1차원 퍼텐셜에서 평형과 안정성, 작은 진동의 진동수 $\omega^2 = U''(x_0)/m$ | 여러 자유도의 운동 방정식을 기계적으로 세우고, 유효 퍼텐셜로 평형과 안정성을 판정한다 |
 | 고전역학 「진동」 | 단순 조화·감쇠·강제 진동, 비선형 진동 맛보기(큰 진폭의 진자) | 진동하는 계의 운동 방정식을 라그랑지안에서 얻는다. 여러 자유도의 작은 진동 일반 이론은 「결합 진동과 파동」에서 |
-| 수학 도구 1 「미분과 편미분」 | 편미분과 연쇄 법칙, 라그랑주 승수법 | $\partial L/\partial \dot{q}$ 처럼 $q$ 와 $\dot{q}$ 를 독립 변수로 보는 편미분, 구속력을 주는 미정 승수 |
+| 수학 도구 1 「미분과 편미분」 | 편미분과 연쇄 법칙, 라그랑주 승수법 | $\partial \mathcal{L}/\partial \dot{q}$ 처럼 $q$ 와 $\dot{q}$ 를 독립 변수로 보는 편미분, 구속력을 주는 미정 승수 |
 | 수학 도구 9 「변분법과 텐서」 | 범함수의 변분, 오일러–라그랑주 방정식, 최속 강하선 | 같은 방정식을 시간에 대한 적분인 작용에 적용 → 역학의 운동 방정식 |
 | 일반물리학 「전류·회로와 자기장」 | 로런츠 힘 $\mathbf{F} = q(\mathbf{E} + \mathbf{v}\times\mathbf{B})$ | 스칼라·벡터 퍼텐셜로 쓴 속도 의존 퍼텐셜, 정준 운동량 $m\mathbf{v} + q\mathbf{A}$ |
 
@@ -82,7 +82,7 @@ flowchart LR
 
 **Q2.** 함수 $f(x, y) = x^2 y$ 에서 $x$ 와 $y$ 가 모두 시간 $t$ 의 함수일 때 $df/dt$ 를 쓰시오.
 
-**Q3.** 1차원 퍼텐셜 $V(x) = V_0(x^4/a^4 - 2x^2/a^2)$ 의 평형점을 모두 찾고, 안정한 평형점 근처의 작은 진동의 각진동수를 구하시오(질량 $m$).
+**Q3.** 1차원 퍼텐셜 $U(x) = U_0(x^4/a^4 - 2x^2/a^2)$ 의 평형점을 모두 찾고, 안정한 평형점 근처의 작은 진동의 각진동수를 구하시오(질량 $m$).
 
 **Q4.** 함수 $f(x, y) = xy$ 를 제약 $x + y = 10$ 아래에서 최대로 만드는 점을 라그랑주 승수법으로 구하시오.
 
@@ -93,7 +93,7 @@ flowchart LR
 
 **Q2.** $\dfrac{df}{dt} = \dfrac{\partial f}{\partial x}\dot{x} + \dfrac{\partial f}{\partial y}\dot{y} = 2xy\,\dot{x} + x^2\dot{y}$. 수학 도구 1 '연쇄 법칙'의 꼴 그대로이다. STEP 2 디딤돌 1에서 이 계산을 라그랑지안에 쓴다.
 
-**Q3.** $V'(x) = V_0(4x^3/a^4 - 4x/a^2) = 0$ 에서 $x = 0, \pm a$. $V''(x) = V_0(12x^2/a^4 - 4/a^2)$ 이므로 $V''(0) = -4V_0/a^2 < 0$(불안정), $V''(\pm a) = 8V_0/a^2 > 0$(안정). 작은 진동의 각진동수는 $\omega = \sqrt{V''(a)/m} = \sqrt{8V_0/(ma^2)}$ (고전역학 「뉴턴 역학과 운동 방정식의 풀이」의 방법).
+**Q3.** $U'(x) = U_0(4x^3/a^4 - 4x/a^2) = 0$ 에서 $x = 0, \pm a$. $U''(x) = U_0(12x^2/a^4 - 4/a^2)$ 이므로 $U''(0) = -4U_0/a^2 < 0$(불안정), $U''(\pm a) = 8U_0/a^2 > 0$(안정). 작은 진동의 각진동수는 $\omega = \sqrt{V''(a)/m} = \sqrt{8U_0/(ma^2)}$ (고전역학 「뉴턴 역학과 운동 방정식의 풀이」의 방법).
 
 **Q4.** $\nabla f = \lambda\nabla g$ 에서 $y = \lambda$, $x = \lambda$, 따라서 $x = y = 5$, 최댓값 25. 승수 $\lambda = 5$ 는 제약의 상수(10)를 조금 바꿀 때 최댓값이 바뀌는 비율 $df_\text{max}/dc$ 이다. STEP 3 ⑦에서 이 승수가 **구속력**이 된다.
 
@@ -105,15 +105,15 @@ flowchart LR
 
 ### 디딤돌 1. $q$ 와 $\dot{q}$ 를 따로 보는 편미분, 그리고 시간에 대한 전미분
 
-라그랑지안은 좌표 $q$, 속도 $\dot{q}$, 시간 $t$ 의 함수 $L(q, \dot{q}, t)$ 이다. 여기서 가장 먼저 익숙해져야 할 약속이 있다. **편미분할 때는 $q$ 와 $\dot{q}$ 를 서로 독립인 변수로 본다.** 실제 운동에서는 $\dot{q}$ 가 $q(t)$ 의 도함수이지만, $L$ 이라는 '함수의 모양'을 따질 때는 위치와 속도를 아무렇게나 따로 줄 수 있는 두 입력으로 본다(초기 조건으로 위치와 속도를 따로 정할 수 있는 것과 같다).
+라그랑지안은 좌표 $q$, 속도 $\dot{q}$, 시간 $t$ 의 함수 $\mathcal{L}(q, \dot{q}, t)$ 이다. 여기서 가장 먼저 익숙해져야 할 약속이 있다. **편미분할 때는 $q$ 와 $\dot{q}$ 를 서로 독립인 변수로 본다.** 실제 운동에서는 $\dot{q}$ 가 $q(t)$ 의 도함수이지만, $\mathcal{L}$ 이라는 '함수의 모양'을 따질 때는 위치와 속도를 아무렇게나 따로 줄 수 있는 두 입력으로 본다(초기 조건으로 위치와 속도를 따로 정할 수 있는 것과 같다).
 
-| 라그랑지안 | $\partial L/\partial q$ | $\partial L/\partial \dot{q}$ |
+| 라그랑지안 | $\partial \mathcal{L}/\partial q$ | $\partial \mathcal{L}/\partial \dot{q}$ |
 |---|---|---|
 | $\frac12 m\dot{x}^2 - \frac12 kx^2$ | $-kx$ | $m\dot{x}$ |
 | $\frac12 m\ell^2\dot{\theta}^2 + mg\ell\cos\theta$ | $-mg\ell\sin\theta$ | $m\ell^2\dot{\theta}$ |
 | $\frac12 m(\dot{r}^2 + r^2\dot{\phi}^2)$ | $\partial/\partial r$: $mr\dot{\phi}^2$ | $\partial/\partial\dot{\phi}$: $mr^2\dot{\phi}$ |
 
-그다음에는 이 편미분을 **실제 경로를 따라** 시간으로 미분한다. 이때는 $q$ 와 $\dot{q}$ 가 모두 $t$ 의 함수이므로 연쇄 법칙(수학 도구 1 '연쇄 법칙과 순환 관계')을 쓴다. 예를 들어 $\partial L/\partial\dot{\phi} = mr^2\dot{\phi}$ 이면
+그다음에는 이 편미분을 **실제 경로를 따라** 시간으로 미분한다. 이때는 $q$ 와 $\dot{q}$ 가 모두 $t$ 의 함수이므로 연쇄 법칙(수학 도구 1 '연쇄 법칙과 순환 관계')을 쓴다. 예를 들어 $\partial \mathcal{L}/\partial\dot{\phi} = mr^2\dot{\phi}$ 이면
 
 $$
 \frac{d}{dt}\left(mr^2\dot{\phi}\right) = 2mr\dot{r}\dot{\phi} + mr^2\ddot{\phi}
@@ -128,13 +128,13 @@ $$
 이다. 마지막 항 $\partial F/\partial t$ 는 **$t$ 가 식에 드러나게 들어 있을 때만** 생긴다. ⑥에서 에너지 보존의 조건을 따질 때 이 구별이 결정적이다.
 
 > [!TIP]
-> 💡 **요령** — $\partial L/\partial\dot{q}$ 를 구할 때 "$\dot{q}$ 를 보통 문자 $v$ 로 바꿔 놓고 $v$ 로 미분한다"고 생각하면 헷갈리지 않는다. 미분이 끝나면 $v$ 를 다시 $\dot{q}$ 로 돌려놓고 시간 미분을 한다.
+> 💡 **요령** — $\partial \mathcal{L}/\partial\dot{q}$ 를 구할 때 "$\dot{q}$ 를 보통 문자 $v$ 로 바꿔 놓고 $v$ 로 미분한다"고 생각하면 헷갈리지 않는다. 미분이 끝나면 $v$ 를 다시 $\dot{q}$ 로 돌려놓고 시간 미분을 한다.
 
 #### 보기 1 — 편미분과 전미분 연습
 
-$L = \frac12 m(\dot{r}^2 + r^2\dot{\phi}^2) - V(r)$ 에서 $\dfrac{d}{dt}\dfrac{\partial L}{\partial \dot{r}} - \dfrac{\partial L}{\partial r}$ 를 계산하시오.
+$\mathcal{L} = \frac12 m(\dot{r}^2 + r^2\dot{\phi}^2) - U(r)$ 에서 $\dfrac{d}{dt}\dfrac{\partial \mathcal{L}}{\partial \dot{r}} - \dfrac{\partial \mathcal{L}}{\partial r}$ 를 계산하시오.
 
-**풀이** $\partial L/\partial\dot{r} = m\dot{r}$ 이므로 그 시간 미분은 $m\ddot{r}$. $\partial L/\partial r = mr\dot{\phi}^2 - V'(r)$. 따라서 결과는 $m\ddot{r} - mr\dot{\phi}^2 + V'(r)$ 이다. 이것을 0으로 놓은 식이 지름 방향 운동 방정식이며, $mr\dot{\phi}^2$ 는 극좌표의 구심 가속도 항이다(일반물리학 「운동의 기술」의 극좌표 가속도와 같다). 이 식을 써서 궤도를 푸는 일은 다음 단원 「중심력과 궤도 운동」의 몫이다.
+**풀이** $\partial \mathcal{L}/\partial\dot{r} = m\dot{r}$ 이므로 그 시간 미분은 $m\ddot{r}$. $\partial \mathcal{L}/\partial r = mr\dot{\phi}^2 - U'(r)$. 따라서 결과는 $m\ddot{r} - mr\dot{\phi}^2 + U'(r)$ 이다. 이것을 0으로 놓은 식이 지름 방향 운동 방정식이며, $mr\dot{\phi}^2$ 는 극좌표의 구심 가속도 항이다(일반물리학 「운동의 기술」의 극좌표 가속도와 같다). 이 식을 써서 궤도를 푸는 일은 다음 단원 「중심력과 궤도 운동」의 몫이다.
 
 ### 디딤돌 2. 오일러–라그랑주 방정식 되짚기 — 수학 도구 9에서 가져올 결과
 
@@ -144,7 +144,7 @@ $L = \frac12 m(\dot{r}^2 + r^2\dot{\phi}^2) - V(r)$ 에서 $\dfrac{d}{dt}\dfrac{
 |---|---|
 | 독립 변수 $x$ | 시간 $t$ |
 | 미지 함수 $y(x)$ | 일반화 좌표 $q_j(t)$ |
-| 피적분 함수 $f(y, y', x)$ | 라그랑지안 $L(q, \dot{q}, t)$ |
+| 피적분 함수 $f(y, y', x)$ | 라그랑지안 $\mathcal{L}(q, \dot{q}, t)$ |
 | 범함수 $J[y]$ | 작용 $S[q]$ |
 | 오일러–라그랑주 방정식 | 라그랑주 방정식(운동 방정식) |
 | 벨트라미 항등식 | 에너지 함수 $h$ 의 보존(⑥) |
@@ -258,34 +258,34 @@ $n$ 개의 일반화 좌표가 만드는 $n$ 차원 공간을 **배위 공간(co
 각 경로 $q(t)$ 에 대해 다음 수를 정의한다.
 
 $$
-S[q] = \int_{t_1}^{t_2} L(q, \dot{q}, t)\,dt, \qquad L = T - V
+S[q] = \int_{t_1}^{t_2} \mathcal{L}(q, \dot{q}, t)\,dt, \qquad \mathcal{L} = T - U
 $$
 
-$L$ 을 **라그랑지안(Lagrangian)**, $S$ 를 **작용(action)** 이라 한다. 작용의 단위는 에너지 × 시간 $= \mathrm{J\cdot s}$ 로, 플랑크 상수와 같다(STEP 5에서 이 일치가 우연이 아님을 본다).
+$\mathcal{L}$ 을 **라그랑지안(Lagrangian)**, $S$ 를 **작용(action)** 이라 한다. 작용의 단위는 에너지 × 시간 $= \mathrm{J\cdot s}$ 로, 플랑크 상수와 같다(STEP 5에서 이 일치가 우연이 아님을 본다).
 
 > [!IMPORTANT]
 > **해밀턴 원리(Hamilton's principle)** — 1830년대에 해밀턴이 이 꼴로 정리했다.
 > 처음 배치 $q(t_1)$ 과 나중 배치 $q(t_2)$ 를 고정할 때, 계가 실제로 지나는 경로는 작용 $S$ 를 **정류**로 만드는 경로이다.
 > $$
-> \delta S = \delta\int_{t_1}^{t_2} L\,dt = 0
+> \delta S = \delta\int_{t_1}^{t_2} \mathcal{L}\,dt = 0
 > $$
 
 '정류'란 경로를 아주 조금($\delta q$) 바꾸었을 때 $S$ 의 1차 변화가 0이라는 뜻이다. 함수의 극값에서 $f'(x) = 0$ 인 것과 같다. 대개는 최소이지만 늘 그렇지는 않다(도전 문제 16). 그래서 흔히 부르는 '최소 작용의 원리'보다 '정류 작용의 원리'가 정확한 이름이다.
 
-#### 왜 $T - V$ 인가 — 줄다리기로 보는 직관
+#### 왜 $T - U$ 인가 — 줄다리기로 보는 직관
 
-$S = \int (T - V)\,dt$ 를 작게 하려면 두 가지가 서로 다툰다.
-- $\int T\,dt$ 를 작게 하려면 속력을 고르게, 되도록 느리게 해야 한다. 정해진 시간에 정해진 거리를 가는 가장 '싼' 방법은 등속 운동이다. 퍼텐셜이 없으면($V = 0$) 실제로 등속 직선 운동이 나온다(관성의 법칙).
-- $-\int V\,dt$ 를 작게 하려면 퍼텐셜이 높은 곳에 오래 머물러야 한다.
+$S = \int (T - U)\,dt$ 를 작게 하려면 두 가지가 서로 다툰다.
+- $\int T\,dt$ 를 작게 하려면 속력을 고르게, 되도록 느리게 해야 한다. 정해진 시간에 정해진 거리를 가는 가장 '싼' 방법은 등속 운동이다. 퍼텐셜이 없으면($U = 0$) 실제로 등속 직선 운동이 나온다(관성의 법칙).
+- $-\int U\,dt$ 를 작게 하려면 퍼텐셜이 높은 곳에 오래 머물러야 한다.
 
-던진 공은 높은 곳($V$ 가 큰 곳)에 오래 머무르고 싶지만, 그러려면 처음에 빨리 올라가고 나중에 빨리 내려와야 해서 $T$ 의 대가를 치른다. 두 요구가 정확히 균형을 이루는 경로가 포물선이다. 아래 예제에서 이것을 직접 계산한다.
+던진 공은 높은 곳($U$ 가 큰 곳)에 오래 머무르고 싶지만, 그러려면 처음에 빨리 올라가고 나중에 빨리 내려와야 해서 $T$ 의 대가를 치른다. 두 요구가 정확히 균형을 이루는 경로가 포물선이다. 아래 예제에서 이것을 직접 계산한다.
 
 #### 예제 2 — 던진 공의 작용을 계산해 보기
 
 질량 $m = 1.00\ \mathrm{kg}$ 인 공이 $t = 0$ 에 높이 $y = 0$ 에서 출발해 $T = 2.00\ \mathrm{s}$ 뒤 다시 $y = 0$ 으로 돌아온다($g = 9.80\ \mathrm{m/s^2}$). 시험 경로를 $y(t) = a\,t(T - t)$ 로 놓고 작용 $S(a)$ 를 구한 뒤, $S$ 를 정류로 만드는 $a$ 를 찾으시오.
 
 **풀이**
-① 라그랑지안: $L = \frac12 m\dot{y}^2 - mgy$, $\dot{y} = a(T - 2t)$.
+① 라그랑지안: $\mathcal{L} = \frac12 m\dot{y}^2 - mgy$, $\dot{y} = a(T - 2t)$.
 ② 적분: $\displaystyle\int_0^T \tfrac12 m a^2 (T - 2t)^2\,dt = \frac{ma^2T^3}{6}$, $\displaystyle\int_0^T mga\,t(T - t)\,dt = \frac{mgaT^3}{6}$.
 
 $$
@@ -305,15 +305,15 @@ STEP 2 디딤돌 2의 결과를 그대로 옮기면 된다. 자유도 $n$ 인 �
 
 $$
 \begin{aligned}
-\delta S &= \int_{t_1}^{t_2}\sum_j\left(\frac{\partial L}{\partial q_j}\delta q_j + \frac{\partial L}{\partial \dot{q}_j}\delta\dot{q}_j\right)dt \\
-&= \int_{t_1}^{t_2}\sum_j\left(\frac{\partial L}{\partial q_j} - \frac{d}{dt}\frac{\partial L}{\partial \dot{q}_j}\right)\delta q_j\,dt
+\delta S &= \int_{t_1}^{t_2}\sum_j\left(\frac{\partial \mathcal{L}}{\partial q_j}\delta q_j + \frac{\partial \mathcal{L}}{\partial \dot{q}_j}\delta\dot{q}_j\right)dt \\
+&= \int_{t_1}^{t_2}\sum_j\left(\frac{\partial \mathcal{L}}{\partial q_j} - \frac{d}{dt}\frac{\partial \mathcal{L}}{\partial \dot{q}_j}\right)\delta q_j\,dt
 \end{aligned}
 $$
 
-이다. 둘째 줄은 $\delta\dot{q}_j = (d/dt)\delta q_j$ 를 써서 부분 적분하고, 끝점에서 사라지는 경계항 $[\,(\partial L/\partial\dot{q}_j)\delta q_j\,]_{t_1}^{t_2} = 0$ 을 버린 것이다. $\delta q_j$ 들을 서로 독립으로 아무렇게나 고를 수 있으므로 각 괄호가 0이어야 한다.
+이다. 둘째 줄은 $\delta\dot{q}_j = (d/dt)\delta q_j$ 를 써서 부분 적분하고, 끝점에서 사라지는 경계항 $[\,(\partial \mathcal{L}/\partial\dot{q}_j)\delta q_j\,]_{t_1}^{t_2} = 0$ 을 버린 것이다. $\delta q_j$ 들을 서로 독립으로 아무렇게나 고를 수 있으므로 각 괄호가 0이어야 한다.
 
 $$
-\boxed{\;\frac{d}{dt}\frac{\partial L}{\partial \dot{q}_j} - \frac{\partial L}{\partial q_j} = 0, \qquad j = 1, \dots, n\;}
+\boxed{\;\frac{d}{dt}\frac{\partial \mathcal{L}}{\partial \dot{q}_j} - \frac{\partial \mathcal{L}}{\partial q_j} = 0, \qquad j = 1, \dots, n\;}
 $$
 
 이것이 **라그랑주 방정식(Lagrange's equations)** 이다(수학에서는 오일러–라그랑주 방정식). 자유도마다 2계 미분방정식이 하나씩 나오고, 처음 위치와 속도 $2n$ 개를 주면 운동이 정해진다.
@@ -335,7 +335,7 @@ $$
 
 1. $\mathrm{J\cdot s}$ — 에너지 × 시간, 플랑크 상수와 같은 단위이다.
 2. X — 정류(1차 변화 0)일 뿐이다. 시간 간격이 길면 안장점이 될 수 있다(도전 문제 16).
-3. 등속 직선 운동 — $L = \frac12 m\dot{x}^2$ 에서 $m\ddot{x} = 0$.
+3. 등속 직선 운동 — $\mathcal{L} = \frac12 m\dot{x}^2$ 에서 $m\ddot{x} = 0$.
 4. $-4.00\ \mathrm{J\cdot s}$ — $9.80^2 \times 1.00/24 = 4.00$.
 
 </details>
@@ -344,18 +344,18 @@ $$
 
 #### 직교 좌표에서는 뉴턴 제2법칙 그 자체이다
 
-입자 하나가 보존력장 $V(x, y, z)$ 속에 있으면 $L = \frac12 m(\dot{x}^2 + \dot{y}^2 + \dot{z}^2) - V$ 이다. $x$ 에 대한 라그랑주 방정식은
+입자 하나가 보존력장 $U(x, y, z)$ 속에 있으면 $\mathcal{L} = \frac12 m(\dot{x}^2 + \dot{y}^2 + \dot{z}^2) - U$ 이다. $x$ 에 대한 라그랑주 방정식은
 
 $$
 \begin{aligned}
-&\frac{d}{dt}(m\dot{x}) - \left(-\frac{\partial V}{\partial x}\right) = 0 \\
-&\Longrightarrow\; m\ddot{x} = -\frac{\partial V}{\partial x} = F_x
+&\frac{d}{dt}(m\dot{x}) - \left(-\frac{\partial U}{\partial x}\right) = 0 \\
+&\Longrightarrow\; m\ddot{x} = -\frac{\partial U}{\partial x} = F_x
 \end{aligned}
 $$
 
-로, 뉴턴 제2법칙이다. $\partial L/\partial\dot{x} = m\dot{x}$ 는 운동량, $\partial L/\partial x$ 는 힘이다. 라그랑주 방정식은 "운동량의 시간 변화율 = 힘"을 일반화 좌표로 옮긴 것이다.
+로, 뉴턴 제2법칙이다. $\partial \mathcal{L}/\partial\dot{x} = m\dot{x}$ 는 운동량, $\partial \mathcal{L}/\partial x$ 는 힘이다. 라그랑주 방정식은 "운동량의 시간 변화율 = 힘"을 일반화 좌표로 옮긴 것이다.
 
-그런데 작용 $S$ 는 경로에 수 하나를 대응시키는 양이어서, 그 경로를 어떤 좌표로 표시하든 값이 같다. 따라서 **$\delta S = 0$ 이라는 조건은 좌표에 무관**하고, 직교 좌표에서 뉴턴 법칙과 같은 라그랑주 방정식은 극좌표·구면 좌표·각·호의 길이 등 **어떤 일반화 좌표에서도 같은 꼴**로 성립한다. 뉴턴 방정식은 좌표를 바꿀 때마다 가속도 성분을 새로 계산해야 하지만(극좌표의 $\ddot{r} - r\dot{\phi}^2$ 처럼), 라그랑주 방정식은 $T$ 와 $V$ 만 새 좌표로 쓰면 나머지는 기계적으로 따라 나온다.
+그런데 작용 $S$ 는 경로에 수 하나를 대응시키는 양이어서, 그 경로를 어떤 좌표로 표시하든 값이 같다. 따라서 **$\delta S = 0$ 이라는 조건은 좌표에 무관**하고, 직교 좌표에서 뉴턴 법칙과 같은 라그랑주 방정식은 극좌표·구면 좌표·각·호의 길이 등 **어떤 일반화 좌표에서도 같은 꼴**로 성립한다. 뉴턴 방정식은 좌표를 바꿀 때마다 가속도 성분을 새로 계산해야 하지만(극좌표의 $\ddot{r} - r\dot{\phi}^2$ 처럼), 라그랑주 방정식은 $T$ 와 $U$ 만 새 좌표로 쓰면 나머지는 기계적으로 따라 나온다.
 
 #### 두 번째 길 — 뉴턴 법칙에서 출발하는 유도(달랑베르 원리)
 
@@ -405,10 +405,10 @@ $$
 \frac{d}{dt}\frac{\partial T}{\partial\dot{q}_j} - \frac{\partial T}{\partial q_j} = Q_j
 $$
 
-이다. 주어진 힘이 퍼텐셜에서 나오면 $Q_j = -\partial V/\partial q_j$ 이고, $V$ 는 $\dot{q}$ 에 무관하므로 $L = T - V$ 로 묶어 해밀턴 원리의 결과와 같은 라그랑주 방정식을 얻는다. 퍼텐셜로 쓸 수 없는 힘(마찰, 공기 저항, 손으로 미는 힘)이 섞여 있으면 그 부분만 일반화 힘 $Q_j'$ 로 남긴다.
+이다. 주어진 힘이 퍼텐셜에서 나오면 $Q_j = -\partial U/\partial q_j$ 이고, $U$ 는 $\dot{q}$ 에 무관하므로 $\mathcal{L} = T - U$ 로 묶어 해밀턴 원리의 결과와 같은 라그랑주 방정식을 얻는다. 퍼텐셜로 쓸 수 없는 힘(마찰, 공기 저항, 손으로 미는 힘)이 섞여 있으면 그 부분만 일반화 힘 $Q_j'$ 로 남긴다.
 
 $$
-\frac{d}{dt}\frac{\partial L}{\partial\dot{q}_j} - \frac{\partial L}{\partial q_j} = Q_j'
+\frac{d}{dt}\frac{\partial \mathcal{L}}{\partial\dot{q}_j} - \frac{\partial \mathcal{L}}{\partial q_j} = Q_j'
 $$
 
 **적용 한계** 이 유도는 ① 구속력이 가상 일을 하지 않는다(미끄럼 마찰이 있는 면은 예외: 마찰력은 주어진 힘 쪽으로 옮겨야 한다) ② 일반화 좌표가 독립이다(홀로노믹)라는 두 가정에 기대고 있다.
@@ -418,7 +418,7 @@ $$
 경사각 $\alpha = 30.0^\circ$ 인 고정된 경사면에서 질량 $m$ 인 상자가 미끄러져 내려간다. 운동 마찰 계수는 $\mu = 0.200$ 이다. 경사면을 따라 아래쪽으로 잰 거리 $s$ 를 일반화 좌표로 하여 가속도를 구하시오.
 
 **풀이**
-① $T = \frac12 m\dot{s}^2$, $V = -mgs\sin\alpha$ (내려갈수록 낮아짐) → $L = \frac12 m\dot{s}^2 + mgs\sin\alpha$.
+① $T = \frac12 m\dot{s}^2$, $U = -mgs\sin\alpha$ (내려갈수록 낮아짐) → $\mathcal{L} = \frac12 m\dot{s}^2 + mgs\sin\alpha$.
 ② 마찰력은 퍼텐셜이 없으므로 일반화 힘으로: 크기 $\mu N = \mu mg\cos\alpha$ 이고 $s$ 가 커지는 쪽의 반대이므로 $Q_s' = -\mu mg\cos\alpha$ (상자가 내려가는 동안).
 ③ 라그랑주 방정식: $m\ddot{s} - mg\sin\alpha = -\mu mg\cos\alpha$.
 
@@ -433,25 +433,25 @@ $$
 
 #### 라그랑지안은 하나로 정해지지 않는다
 
-$L$ 에 좌표와 시간의 임의의 함수 $F(q, t)$ 의 시간 전미분을 더해도 운동 방정식은 바뀌지 않는다.
+$\mathcal{L}$ 에 좌표와 시간의 임의의 함수 $F(q, t)$ 의 시간 전미분을 더해도 운동 방정식은 바뀌지 않는다.
 
 $$
-L' = L + \frac{dF(q, t)}{dt} \;\Longrightarrow\; S' = S + F(q_2, t_2) - F(q_1, t_1)
+\mathcal{L}' = \mathcal{L} + \frac{dF(q, t)}{dt} \;\Longrightarrow\; S' = S + F(q_2, t_2) - F(q_1, t_1)
 $$
 
-끝점이 고정되어 있으므로 더해진 부분은 상수이고 $\delta S' = \delta S$ 이다. 또 $L$ 에 상수를 곱하거나 더해도 같다. 이 자유가 ⑧에서 전자기장의 **게이지 변환**으로 다시 나타난다.
+끝점이 고정되어 있으므로 더해진 부분은 상수이고 $\delta S' = \delta S$ 이다. 또 $\mathcal{L}$ 에 상수를 곱하거나 더해도 같다. 이 자유가 ⑧에서 전자기장의 **게이지 변환**으로 다시 나타난다.
 
 | 비교 | 뉴턴 역학 | 라그랑주 역학 |
 |---|---|---|
-| 기본 양 | 벡터(힘, 가속도) | 스칼라($T$, $V$, $L$) |
+| 기본 양 | 벡터(힘, 가속도) | 스칼라($T$, $U$, $\mathcal{L}$) |
 | 구속력 | 미지수로 식에 들어온다 | 일반화 좌표를 쓰면 사라진다(필요하면 ⑦) |
-| 좌표 바꾸기 | 가속도 성분을 새로 계산 | $T$, $V$ 만 새로 쓰면 된다 |
+| 좌표 바꾸기 | 가속도 성분을 새로 계산 | $T$, $U$ 만 새로 쓰면 된다 |
 | 보존 법칙 | 계마다 따로 찾는다 | 순환 좌표·대칭에서 바로 읽는다(⑥, ⑨) |
 | 마찰·저항 | 자연스럽게 넣는다 | 일반화 힘 $Q_j'$ 로 따로 넣는다 |
 
 #### ✔ 바로 확인
 
-1. 직교 좌표의 자유 입자에서 $\partial L/\partial\dot{x}$ 는 어떤 물리량인가?
+1. 직교 좌표의 자유 입자에서 $\partial \mathcal{L}/\partial\dot{x}$ 는 어떤 물리량인가?
 2. (O/X) 이상적인 구속력은 가상 변위에 대해 일을 하지 않는다.
 3. 일반화 좌표가 각 $\theta$ 이면 일반화 힘 $Q_\theta$ 는 어떤 물리량인가?
 4. 예제 3에서 $\mu = 0.100$ 이면 가속도는? ($\alpha = 30.0^\circ$)
@@ -474,8 +474,8 @@ $$
 > **라그랑주 역학의 풀이 절차**
 > 1. 자유도를 세고 일반화 좌표 $q_j$ 를 고른다(구속을 저절로 만족하게).
 > 2. 각 입자의 위치를 $q_j$ (와 $t$)로 쓰고, 미분해 **관성계의** 속도 제곱을 구한다 → $T$.
-> 3. $V$ 를 $q_j$ 로 쓴다. 퍼텐셜이 없는 힘은 일반화 힘 $Q_j'$ 로 따로 둔다.
-> 4. $L = T - V$ 를 만들고 좌표마다 라그랑주 방정식을 쓴다.
+> 3. $U$ 를 $q_j$ 로 쓴다. 퍼텐셜이 없는 힘은 일반화 힘 $Q_j'$ 로 따로 둔다.
+> 4. $\mathcal{L} = T - U$ 를 만들고 좌표마다 라그랑주 방정식을 쓴다.
 > 5. 평형점, 작은 진동, 보존량을 찾고 극한·차원으로 점검한다.
 
 #### 단진자
@@ -483,7 +483,7 @@ $$
 추의 위치는 $(\ell\sin\theta, -\ell\cos\theta)$, 속력은 $\ell\dot{\theta}$ 이다.
 
 $$
-L = \frac12 m\ell^2\dot{\theta}^2 + mg\ell\cos\theta
+\mathcal{L} = \frac12 m\ell^2\dot{\theta}^2 + mg\ell\cos\theta
 \;\Longrightarrow\;
 m\ell^2\ddot{\theta} = -mg\ell\sin\theta
 $$
@@ -497,7 +497,7 @@ $\ell\ddot{\theta} = -g\sin\theta$ 로, 작은 각이면 $\omega_0 = \sqrt{g/\el
 $$
 \begin{aligned}
 T &= \tfrac12(m_1 + m_2)\dot{x}^2 + \tfrac12 I\left(\dot{x}/R\right)^2 \\
-V &= -m_1 g x + m_2 g x
+U &= -m_1 g x + m_2 g x
 \end{aligned}
 $$
 
@@ -526,7 +526,7 @@ $m_1 = 3.00\ \mathrm{kg}$, $m_2 = 2.00\ \mathrm{kg}$ 이 질량 $M = 1.00\ \math
 $$
 \begin{aligned}
 T &= \tfrac12 m\left[(\dot{x}_s + \ell\dot{\theta}\cos\theta)^2 + (\dot{y}_s + \ell\dot{\theta}\sin\theta)^2\right] \\
-V &= mg\,(y_s - \ell\cos\theta)
+U &= mg\,(y_s - \ell\cos\theta)
 \end{aligned}
 $$
 
@@ -590,7 +590,7 @@ $$
 진자가 한 평면에 묶이지 않고 어느 방향으로든 흔들릴 수 있으면 자유도는 2이다. 연직 아래에서 잰 극각 $\theta$ 와 방위각 $\phi$ 를 쓰면(디딤돌 3의 구면 좌표, $r = \ell$ 고정, 아래쪽을 기준으로 잡아 $z = -\ell\cos\theta$)
 
 $$
-L = \frac12 m\ell^2\left(\dot{\theta}^2 + \sin^2\theta\,\dot{\phi}^2\right) + mg\ell\cos\theta
+\mathcal{L} = \frac12 m\ell^2\left(\dot{\theta}^2 + \sin^2\theta\,\dot{\phi}^2\right) + mg\ell\cos\theta
 $$
 
 $$
@@ -600,7 +600,7 @@ $$
 \end{aligned}
 $$
 
-이다. 두 번째 식은 $L$ 에 $\phi$ 가 없기 때문에 생긴 보존 법칙으로, $p_\phi = m\ell^2\sin^2\theta\,\dot{\phi}$ 는 연직축 둘레의 각운동량이다(⑥). 첫 식의 $\sin\theta\cos\theta\,\dot{\phi}^2$ 항은 방위 방향 회전이 만드는 '원심' 효과이다.
+이다. 두 번째 식은 $\mathcal{L}$ 에 $\phi$ 가 없기 때문에 생긴 보존 법칙으로, $p_\phi = m\ell^2\sin^2\theta\,\dot{\phi}$ 는 연직축 둘레의 각운동량이다(⑥). 첫 식의 $\sin\theta\cos\theta\,\dot{\phi}^2$ 항은 방위 방향 회전이 만드는 '원심' 효과이다.
 
 **원뿔 진자** $\theta = \theta_0$ 로 일정하게 도는 운동은 첫 식에서 $\ddot{\theta} = 0$ 으로 놓아 $\dot{\phi}_0^2 = g/(\ell\cos\theta_0)$ 이다(일반물리학 「뉴턴 법칙과 그 응용」의 원뿔 진자와 같다).
 
@@ -629,7 +629,7 @@ $$
 반지름 $R$ 인 원형 고리가 연직 지름을 축으로 일정한 각속도 $\omega$ 로 돈다(모터가 돌린다). 고리에 꿰인 질량 $m$ 인 구슬이 마찰 없이 미끄러진다. 고리 맨 아래에서 잰 각 $\theta$ 가 유일한 일반화 좌표이다(예제 1 (4)). 구슬의 관성계 속도는 고리를 따라가는 성분 $R\dot{\theta}$ 와 고리와 함께 도는 성분 $R\sin\theta\,\omega$ 가 서로 수직이므로
 
 $$
-L = \frac12 mR^2\left(\dot{\theta}^2 + \omega^2\sin^2\theta\right) + mgR\cos\theta
+\mathcal{L} = \frac12 mR^2\left(\dot{\theta}^2 + \omega^2\sin^2\theta\right) + mgR\cos\theta
 $$
 
 $$
@@ -673,7 +673,7 @@ $R = 0.100\ \mathrm{m}$ 인 고리가 $\omega = 15.0\ \mathrm{rad/s}$ 로 돈다
 
 $$
 \begin{aligned}
-L ={}& \tfrac12(m_1 + m_2)\ell_1^2\dot{\theta}_1^2 + \tfrac12 m_2\ell_2^2\dot{\theta}_2^2 \\
+\mathcal{L} ={}& \tfrac12(m_1 + m_2)\ell_1^2\dot{\theta}_1^2 + \tfrac12 m_2\ell_2^2\dot{\theta}_2^2 \\
 &+ m_2\ell_1\ell_2\dot{\theta}_1\dot{\theta}_2\cos(\theta_1 - \theta_2) \\
 &+ (m_1 + m_2)g\ell_1\cos\theta_1 + m_2 g\ell_2\cos\theta_2
 \end{aligned}
@@ -719,13 +719,13 @@ $$
 좌표 $q_j$ 에 짝지어진 **일반화 운동량(generalized momentum)** 또는 정준 운동량을 다음과 같이 정의한다.
 
 $$
-p_j \equiv \frac{\partial L}{\partial\dot{q}_j}
+p_j \equiv \frac{\partial \mathcal{L}}{\partial\dot{q}_j}
 $$
 
-그러면 라그랑주 방정식은 $\dot{p}_j = \partial L/\partial q_j$ 로, "일반화 운동량의 변화율 = 일반화 힘"이 된다. 만약 $L$ 에 어떤 좌표 $q_k$ 가 **드러나게 들어 있지 않으면**(그 속도 $\dot{q}_k$ 는 들어 있어도 된다) 그 좌표를 **순환 좌표(cyclic coordinate)** 또는 무시할 수 있는 좌표라 하고
+그러면 라그랑주 방정식은 $\dot{p}_j = \partial \mathcal{L}/\partial q_j$ 로, "일반화 운동량의 변화율 = 일반화 힘"이 된다. 만약 $\mathcal{L}$ 에 어떤 좌표 $q_k$ 가 **드러나게 들어 있지 않으면**(그 속도 $\dot{q}_k$ 는 들어 있어도 된다) 그 좌표를 **순환 좌표(cyclic coordinate)** 또는 무시할 수 있는 좌표라 하고
 
 $$
-\frac{\partial L}{\partial q_k} = 0 \;\Longrightarrow\; p_k = \text{일정}
+\frac{\partial \mathcal{L}}{\partial q_k} = 0 \;\Longrightarrow\; p_k = \text{일정}
 $$
 
 이다. 보존 법칙을 찾으려고 애쓸 필요 없이, 라그랑지안을 **보기만 하면** 보존량이 나온다(디딤돌 2 보기 2의 구조).
@@ -734,7 +734,7 @@ $$
 |---|---|---|---|
 | 자유 입자, 직교 좌표 | $x$ | $m\dot{x}$ | 선운동량 |
 | 구면 진자 | $\phi$ | $m\ell^2\sin^2\theta\,\dot{\phi}$ | 연직축 둘레의 각운동량 |
-| 중심력 $V(r)$, 평면 극좌표 | $\phi$ | $mr^2\dot{\phi}$ | 각운동량(「중심력과 궤도 운동」의 출발점) |
+| 중심력 $U(r)$, 평면 극좌표 | $\phi$ | $mr^2\dot{\phi}$ | 각운동량(「중심력과 궤도 운동」의 출발점) |
 | 매끄러운 바닥 위의 쐐기와 블록 | 쐐기 위치 $X$ | 계의 수평 운동량 | 수평 방향으로 외력이 없다 |
 | 균일한 자기장 속 전하(⑧) | $\phi$ | $m\rho^2\dot{\phi} + \frac12 qB\rho^2$ | 운동 각운동량과 다른 정준 각운동량 |
 
@@ -748,7 +748,7 @@ $$
 
 **풀이**
 ① 일반화 좌표: 쐐기의 수평 위치 $X$, 빗면을 따라 아래로 잰 블록의 거리 $s$. 블록의 위치는 $(X + s\cos\alpha,\ -s\sin\alpha)$.
-② $L = \frac12 M\dot{X}^2 + \frac12 m\left(\dot{X}^2 + 2\dot{X}\dot{s}\cos\alpha + \dot{s}^2\right) + mgs\sin\alpha$.
+② $\mathcal{L} = \frac12 M\dot{X}^2 + \frac12 m\left(\dot{X}^2 + 2\dot{X}\dot{s}\cos\alpha + \dot{s}^2\right) + mgs\sin\alpha$.
 ③ $X$ 는 순환 좌표: $p_X = (M + m)\dot{X} + m\dot{s}\cos\alpha = $ 일정 → $(M + m)\ddot{X} = -m\ddot{s}\cos\alpha$.
 ④ $s$ 의 방정식: $m\ddot{s} + m\ddot{X}\cos\alpha = mg\sin\alpha$.
 ⑤ 두 식을 연립하면
@@ -766,35 +766,35 @@ $$
 라그랑지안이 시간을 드러나게 포함하지 않을 때 보존되는 양을 찾자. **에너지 함수(energy function)** 를
 
 $$
-h \equiv \sum_j \dot{q}_j\frac{\partial L}{\partial\dot{q}_j} - L = \sum_j p_j\dot{q}_j - L
+h \equiv \sum_j \dot{q}_j\frac{\partial \mathcal{L}}{\partial\dot{q}_j} - \mathcal{L} = \sum_j p_j\dot{q}_j - \mathcal{L}
 $$
 
-로 정의한다. 시간으로 미분하고(디딤돌 1의 전미분) 라그랑주 방정식 $\dot{p}_j = \partial L/\partial q_j$ 를 쓰면
+로 정의한다. 시간으로 미분하고(디딤돌 1의 전미분) 라그랑주 방정식 $\dot{p}_j = \partial \mathcal{L}/\partial q_j$ 를 쓰면
 
 $$
 \begin{aligned}
-\frac{dh}{dt} &= \sum_j\left(\dot{p}_j\dot{q}_j + p_j\ddot{q}_j\right) - \sum_j\left(\frac{\partial L}{\partial q_j}\dot{q}_j + p_j\ddot{q}_j\right) - \frac{\partial L}{\partial t} \\
-&= -\frac{\partial L}{\partial t}
+\frac{dh}{dt} &= \sum_j\left(\dot{p}_j\dot{q}_j + p_j\ddot{q}_j\right) - \sum_j\left(\frac{\partial \mathcal{L}}{\partial q_j}\dot{q}_j + p_j\ddot{q}_j\right) - \frac{\partial \mathcal{L}}{\partial t} \\
+&= -\frac{\partial \mathcal{L}}{\partial t}
 \end{aligned}
 $$
 
-이다. 따라서 **$L$ 이 $t$ 를 드러나게 포함하지 않으면 $h$ 는 보존된다.** 이것은 디딤돌 2의 벨트라미 항등식과 같은 구조이다.
+이다. 따라서 **$\mathcal{L}$ 이 $t$ 를 드러나게 포함하지 않으면 $h$ 는 보존된다.** 이것은 디딤돌 2의 벨트라미 항등식과 같은 구조이다.
 
-$h$ 는 언제 역학적 에너지 $E = T + V$ 와 같은가? 구속이 시간에 무관하면 $\mathbf{r}_i = \mathbf{r}_i(q)$ 이고 $T$ 는 일반화 속도의 **2차 동차식** $T = \frac12\sum_{jk} M_{jk}(q)\dot{q}_j\dot{q}_k$ 이다. 동차 함수에 대한 오일러 정리로 $\sum_j \dot{q}_j\,\partial T/\partial\dot{q}_j = 2T$ 이고, $V$ 가 속도에 무관하면
+$h$ 는 언제 역학적 에너지 $E = T + U$ 와 같은가? 구속이 시간에 무관하면 $\mathbf{r}_i = \mathbf{r}_i(q)$ 이고 $T$ 는 일반화 속도의 **2차 동차식** $T = \frac12\sum_{jk} M_{jk}(q)\dot{q}_j\dot{q}_k$ 이다. 동차 함수에 대한 오일러 정리로 $\sum_j \dot{q}_j\,\partial T/\partial\dot{q}_j = 2T$ 이고, $U$ 가 속도에 무관하면
 
 $$
-h = 2T - (T - V) = T + V = E
+h = 2T - (T - U) = T + U = E
 $$
 
 이다. 두 조건은 서로 다르다.
 
 | 조건 | 결과 |
 |---|---|
-| $\partial L/\partial t = 0$ | $h$ 가 보존된다 |
-| 구속이 시간 무관 + $V$ 가 속도 무관 | $h = T + V$ |
+| $\partial \mathcal{L}/\partial t = 0$ | $h$ 가 보존된다 |
+| 구속이 시간 무관 + $U$ 가 속도 무관 | $h = T + U$ |
 | 둘 다 | 역학적 에너지 보존 |
 
-회전하는 고리 위의 구슬은 첫째 조건만 만족한다. $L$ 에 $t$ 가 없으므로
+회전하는 고리 위의 구슬은 첫째 조건만 만족한다. $\mathcal{L}$ 에 $t$ 가 없으므로
 
 $$
 h = \frac12 mR^2\dot{\theta}^2 - \frac12 mR^2\omega^2\sin^2\theta - mgR\cos\theta
@@ -804,8 +804,8 @@ $$
 
 #### ✔ 바로 확인
 
-1. $L = \frac12 m(\dot{x}^2 + \dot{y}^2) - mgy$ 에서 순환 좌표와 보존되는 일반화 운동량은?
-2. (O/X) $L$ 이 시간을 드러나게 포함하지 않으면 언제나 $T + V$ 가 보존된다.
+1. $\mathcal{L} = \frac12 m(\dot{x}^2 + \dot{y}^2) - mgy$ 에서 순환 좌표와 보존되는 일반화 운동량은?
+2. (O/X) $\mathcal{L}$ 이 시간을 드러나게 포함하지 않으면 언제나 $T + U$ 가 보존된다.
 3. 예제 8에서 처음에 모두 정지해 있었다면, 블록이 빗면을 따라 $0.50\ \mathrm{m/s}$ 로 미끄러질 때 쐐기의 속력은?
 4. 빈칸: $T$ 가 일반화 속도의 2차 (    )식이면 $\sum_j\dot{q}_j\,\partial T/\partial\dot{q}_j = 2T$ 이다.
 
@@ -813,7 +813,7 @@ $$
 <summary>정답</summary>
 
 1. $x$, $p_x = m\dot{x}$ — 수평 방향으로 힘이 없다.
-2. X — $h$ 가 보존될 뿐이다. 회전 고리처럼 구속이 시간에 의존하면 $h \ne T + V$ 이다.
+2. X — $h$ 가 보존될 뿐이다. 회전 고리처럼 구속이 시간에 의존하면 $h \ne T + U$ 이다.
 3. $0.087\ \mathrm{m/s}$ — $p_X = 0$ 에서 $\dot{X} = -m\dot{s}\cos\alpha/(M + m) = -0.433/5.00$.
 4. 동차 — 오일러의 동차 함수 정리.
 
@@ -826,7 +826,7 @@ $$
 좌표 $q_1, \dots, q_n$ 사이에 구속식 $g(q, t) = 0$ 이 있으면 $\delta q_j$ 들은 $\sum_j (\partial g/\partial q_j)\delta q_j = 0$ 으로 묶여 있어 ②의 결론("각 괄호가 0")을 쓸 수 없다. 대신 $\delta S = 0$ 에 $\lambda(t)\sum_j(\partial g/\partial q_j)\delta q_j = 0$ 을 더하고, 묶이지 않은 것처럼 각 계수를 0으로 놓도록 $\lambda$ 를 고른다(제약 있는 극값과 같은 논리).
 
 $$
-\frac{d}{dt}\frac{\partial L}{\partial\dot{q}_j} - \frac{\partial L}{\partial q_j} = \lambda\frac{\partial g}{\partial q_j}, \qquad g(q, t) = 0
+\frac{d}{dt}\frac{\partial \mathcal{L}}{\partial\dot{q}_j} - \frac{\partial \mathcal{L}}{\partial q_j} = \lambda\frac{\partial g}{\partial q_j}, \qquad g(q, t) = 0
 $$
 
 미지수 $q_1, \dots, q_n, \lambda$ 가 $n + 1$ 개, 식도 $n + 1$ 개이다. ③의 달랑베르 유도와 견주면 오른쪽 $Q_j^\text{구속} = \lambda\,\partial g/\partial q_j$ 가 바로 **구속력의 일반화 힘**이다. 구속식이 $\sum_j a_j\dot{q}_j + a_t = 0$ 꼴의 속도 조건(비홀로노믹, 굴러가는 동전)이면 $\partial g/\partial q_j$ 자리에 $a_j$ 를 넣으면 된다. 구속식을 거리 차원으로 쓰면 $\lambda$ 는 힘, 각 차원이면 토크가 된다.
@@ -837,7 +837,7 @@ $$
 
 **풀이**
 ① 구속을 녹이지 않고 극좌표 $(r, \theta)$ 를 쓴다. 구속식 $g = r - R = 0$.
-② $L = \frac12 m(\dot{r}^2 + r^2\dot{\theta}^2) - mgr\cos\theta$.
+② $\mathcal{L} = \frac12 m(\dot{r}^2 + r^2\dot{\theta}^2) - mgr\cos\theta$.
 ③ 승수를 붙인 방정식:
 
 $$
@@ -864,7 +864,7 @@ $$
 
 **풀이**
 ① 좌표: 빗면을 따라 내려간 거리 $x$, 회전각 $\phi$. 구속(굴림 조건) $g = x - R\phi = 0$.
-② $L = \frac12 m\dot{x}^2 + \frac12 I\dot{\phi}^2 + mgx\sin\alpha$.
+② $\mathcal{L} = \frac12 m\dot{x}^2 + \frac12 I\dot{\phi}^2 + mgx\sin\alpha$.
 ③ $x$: $m\ddot{x} - mg\sin\alpha = \lambda$, $\phi$: $I\ddot{\phi} = -\lambda R$.
 ④ $\ddot{\phi} = \ddot{x}/R$ 를 넣으면 $\lambda = -I\ddot{x}/R^2$, 그리고
 
@@ -900,19 +900,19 @@ $$
 
 ### ⑧ 속도 의존 퍼텐셜 — 전자기장 속 전하의 라그랑지안
 
-로런츠 힘 $\mathbf{F} = q(\mathbf{E} + \mathbf{v}\times\mathbf{B})$ 는 속도에 의존하므로 $-\nabla V$ 로 쓸 수 없다. 그래도 라그랑주 형식에 넣을 수 있다. 전기장과 자기장을 스칼라 퍼텐셜 $\varphi$ 와 벡터 퍼텐셜 $\mathbf{A}$ 로 쓰면($\mathbf{E} = -\nabla\varphi - \partial\mathbf{A}/\partial t$, $\mathbf{B} = \nabla\times\mathbf{A}$; 벡터 퍼텐셜은 「정자기학」에서 자세히 다룬다)
+로런츠 힘 $\mathbf{F} = q(\mathbf{E} + \mathbf{v}\times\mathbf{B})$ 는 속도에 의존하므로 $-\nabla U$ 로 쓸 수 없다. 그래도 라그랑주 형식에 넣을 수 있다. 전기장과 자기장을 스칼라 퍼텐셜 $\varphi$ 와 벡터 퍼텐셜 $\mathbf{A}$ 로 쓰면($\mathbf{E} = -\nabla\varphi - \partial\mathbf{A}/\partial t$, $\mathbf{B} = \nabla\times\mathbf{A}$; 벡터 퍼텐셜은 「정자기학」에서 자세히 다룬다)
 
 $$
-L = \frac12 m v^2 - q\varphi(\mathbf{r}, t) + q\,\mathbf{v}\cdot\mathbf{A}(\mathbf{r}, t)
+\mathcal{L} = \frac12 m v^2 - q\varphi(\mathbf{r}, t) + q\,\mathbf{v}\cdot\mathbf{A}(\mathbf{r}, t)
 $$
 
-가 올바른 라그랑지안이다. $U = q\varphi - q\,\mathbf{v}\cdot\mathbf{A}$ 를 **속도 의존 퍼텐셜**이라 하며 $L = T - U$ 이다.
+가 올바른 라그랑지안이다. $U = q\varphi - q\,\mathbf{v}\cdot\mathbf{A}$ 를 **속도 의존 퍼텐셜**이라 하며 $\mathcal{L} = T - U$ 이다.
 
 **유도(로런츠 힘이 나옴을 확인).** 성분 $x_i$ 와 합 규약(같은 첨자 $j$ 가 두 번 나오면 1부터 3까지 더함; 수학 도구 9 '지표 표기')을 쓴다.
 
 $$
-\frac{\partial L}{\partial\dot{x}_i} = m\dot{x}_i + qA_i, \qquad
-\frac{\partial L}{\partial x_i} = -q\,\partial_i\varphi + q\,\dot{x}_j\,\partial_i A_j
+\frac{\partial \mathcal{L}}{\partial\dot{x}_i} = m\dot{x}_i + qA_i, \qquad
+\frac{\partial \mathcal{L}}{\partial x_i} = -q\,\partial_i\varphi + q\,\dot{x}_j\,\partial_i A_j
 $$
 
 $A_i$ 는 입자 위치에서의 값이므로 그 시간 미분은 $dA_i/dt = \partial_t A_i + \dot{x}_j\partial_j A_i$ 이다. 라그랑주 방정식은
@@ -929,7 +929,7 @@ $$
 **정준 운동량.** 일반화 운동량은 이제
 
 $$
-\mathbf{p} = \frac{\partial L}{\partial\mathbf{v}} = m\mathbf{v} + q\mathbf{A}
+\mathbf{p} = \frac{\partial \mathcal{L}}{\partial\mathbf{v}} = m\mathbf{v} + q\mathbf{A}
 $$
 
 로 운동 운동량 $m\mathbf{v}$ 와 다르다. 양자역학에서 전하의 운동량 연산자 $-i\hbar\nabla$ 가 가리키는 것은 이 정준 운동량이며, 자기장 속 해밀토니안이 $(\hat{\mathbf{p}} - q\mathbf{A})^2/2m$ 꼴이 되는 까닭이다.
@@ -937,7 +937,7 @@ $$
 **게이지 변환.** 임의의 함수 $\chi(\mathbf{r}, t)$ 로 $\varphi \to \varphi - \partial\chi/\partial t$, $\mathbf{A} \to \mathbf{A} + \nabla\chi$ 로 바꾸어도 $\mathbf{E}$, $\mathbf{B}$ 는 그대로이다. 라그랑지안은
 
 $$
-L \to L + q\left(\frac{\partial\chi}{\partial t} + \mathbf{v}\cdot\nabla\chi\right) = L + q\frac{d\chi}{dt}
+\mathcal{L} \to \mathcal{L} + q\left(\frac{\partial\chi}{\partial t} + \mathbf{v}\cdot\nabla\chi\right) = \mathcal{L} + q\frac{d\chi}{dt}
 $$
 
 로 시간 전미분만큼 바뀌므로(③) 운동 방정식이 같다. 정준 운동량 $\mathbf{p}$ 는 게이지에 따라 바뀌지만 $m\mathbf{v}$ 는 바뀌지 않는다. 측정되는 것은 게이지에 무관한 양이다.
@@ -952,7 +952,7 @@ $z$ 방향의 균일한 자기장 $B$ 속에서 전하 $q$, 질량 $m$ 인 입�
 (1) $\mathbf{v}\cdot\mathbf{A} = (\rho\dot{\phi})(\frac12 B\rho)$ 이므로
 
 $$
-L = \frac12 m\left(\dot{\rho}^2 + \rho^2\dot{\phi}^2 + \dot{z}^2\right) + \frac12 qB\rho^2\dot{\phi}
+\mathcal{L} = \frac12 m\left(\dot{\rho}^2 + \rho^2\dot{\phi}^2 + \dot{z}^2\right) + \frac12 qB\rho^2\dot{\phi}
 $$
 
 $\phi$ 와 $z$ 가 순환 좌표: $p_\phi = m\rho^2\dot{\phi} + \frac12 qB\rho^2$, $p_z = m\dot{z}$ 가 보존된다. $p_\phi$ 는 운동 각운동량 $m\rho^2\dot{\phi}$ 에 자기장 항이 더해진 **정준 각운동량**이다.
@@ -972,7 +972,7 @@ $\phi$ 와 $z$ 가 순환 좌표: $p_\phi = m\rho^2\dot{\phi} + \frac12 qB\rho^2
 <summary>정답</summary>
 
 1. $\mathbf{p} = m\mathbf{v} + q\mathbf{A}$.
-2. X — $L$ 이 시간 전미분 $q\,d\chi/dt$ 만큼 바뀌어 운동 방정식은 같다.
+2. X — $\mathcal{L}$ 이 시간 전미분 $q\,d\chi/dt$ 만큼 바뀌어 운동 방정식은 같다.
 3. $7.62\ \mathrm{MHz}$ — $f \propto B$ 이므로 15.2 MHz 의 절반.
 4. 일차(선형) — 그래서 $h = T + q\varphi$ 가 되고 자기력은 일을 하지 않는다.
 
@@ -980,41 +980,41 @@ $\phi$ 와 $z$ 가 순환 좌표: $p_\phi = m\rho^2\dot{\phi} + \frac12 qB\rho^2
 
 ### ⑨ 대칭과 보존 — 뇌터 정리의 생각
 
-⑥의 순환 좌표는 더 깊은 원리의 특별한 경우이다. $L$ 에 $x$ 가 없다는 것은 계 전체를 $x$ 방향으로 옮겨도 $L$ 이 변하지 않는다는 뜻, 곧 **대칭**이다. 1918년 뇌터(Noether)가 일반적으로 증명한 대로, 운동 방정식을 바꾸지 않는 연속 대칭마다 보존량이 하나씩 있다.
+⑥의 순환 좌표는 더 깊은 원리의 특별한 경우이다. $\mathcal{L}$ 에 $x$ 가 없다는 것은 계 전체를 $x$ 방향으로 옮겨도 $\mathcal{L}$ 이 변하지 않는다는 뜻, 곧 **대칭**이다. 1918년 뇌터(Noether)가 일반적으로 증명한 대로, 운동 방정식을 바꾸지 않는 연속 대칭마다 보존량이 하나씩 있다.
 
-**정리(역학 판).** 좌표를 $q_j \to q_j + \varepsilon K_j(q)$ ($\varepsilon$ 은 작은 상수)로 바꾸었을 때 $L$ 이 1차까지 변하지 않으면
+**정리(역학 판).** 좌표를 $q_j \to q_j + \varepsilon K_j(q)$ ($\varepsilon$ 은 작은 상수)로 바꾸었을 때 $\mathcal{L}$ 이 1차까지 변하지 않으면
 
 $$
-Q = \sum_j p_j K_j = \sum_j\frac{\partial L}{\partial\dot{q}_j}K_j
+Q = \sum_j p_j K_j = \sum_j\frac{\partial \mathcal{L}}{\partial\dot{q}_j}K_j
 $$
 
 가 보존된다.
 
-**증명.** 변환에서 $\dot{q}_j \to \dot{q}_j + \varepsilon\dot{K}_j$ 이므로, 라그랑주 방정식 $\partial L/\partial q_j = \dot{p}_j$ 를 써서
+**증명.** 변환에서 $\dot{q}_j \to \dot{q}_j + \varepsilon\dot{K}_j$ 이므로, 라그랑주 방정식 $\partial \mathcal{L}/\partial q_j = \dot{p}_j$ 를 써서
 
 $$
 \begin{aligned}
-0 = \delta L &= \varepsilon\sum_j\left(\frac{\partial L}{\partial q_j}K_j + p_j\dot{K}_j\right) \\
+0 = \delta \mathcal{L} &= \varepsilon\sum_j\left(\frac{\partial \mathcal{L}}{\partial q_j}K_j + p_j\dot{K}_j\right) \\
 &= \varepsilon\sum_j\left(\dot{p}_jK_j + p_j\dot{K}_j\right) = \varepsilon\frac{dQ}{dt}
 \end{aligned}
 $$
 
-이다. ($L$ 이 시간 전미분 $\varepsilon\,dF/dt$ 만큼 바뀌는 경우까지 넓히면 $Q - F$ 가 보존된다.)
+이다. ($\mathcal{L}$ 이 시간 전미분 $\varepsilon\,dF/dt$ 만큼 바뀌는 경우까지 넓히면 $Q - F$ 가 보존된다.)
 
 | 대칭(변환) | $K$ | 보존량 |
 |---|---|---|
 | 공간 병진: 모든 입자를 $\hat{\mathbf{n}}$ 방향으로 $\varepsilon$ 만큼 | $\delta\mathbf{r}_i = \varepsilon\hat{\mathbf{n}}$ | $\hat{\mathbf{n}}\cdot\sum_i\mathbf{p}_i$: 그 방향의 총운동량 |
 | 회전: $\hat{\mathbf{n}}$ 축 둘레로 각 $\varepsilon$ 만큼 | $\delta\mathbf{r}_i = \varepsilon\,\hat{\mathbf{n}}\times\mathbf{r}_i$ | $\hat{\mathbf{n}}\cdot\sum_i\mathbf{r}_i\times\mathbf{p}_i$: 그 축 둘레의 각운동량 |
-| 시간 병진: $t \to t + \varepsilon$ | ($\partial L/\partial t = 0$) | 에너지 함수 $h$ (⑥) |
+| 시간 병진: $t \to t + \varepsilon$ | ($\partial \mathcal{L}/\partial t = 0$) | 에너지 함수 $h$ (⑥) |
 
-회전의 경우를 확인해 보자. $\sum_i\mathbf{p}_i\cdot(\hat{\mathbf{n}}\times\mathbf{r}_i) = \hat{\mathbf{n}}\cdot\sum_i(\mathbf{r}_i\times\mathbf{p}_i)$ 이다(스칼라 삼중곱의 순환). 시간 병진은 좌표 변환이 아니라서 위의 꼴에 바로 들어가지 않지만, ⑥에서 $dh/dt = -\partial L/\partial t$ 로 같은 결론을 얻었다. 일반물리학에서 "운동량 보존은 작용·반작용 덕분"이라고 배운 것의 더 깊은 이유는 **공간이 균일하다**(어디서나 물리 법칙이 같다)는 데 있다. 마찬가지로 각운동량 보존은 공간이 등방적이라는 것, 에너지 보존은 시간이 균일하다는 것의 표현이다.
+회전의 경우를 확인해 보자. $\sum_i\mathbf{p}_i\cdot(\hat{\mathbf{n}}\times\mathbf{r}_i) = \hat{\mathbf{n}}\cdot\sum_i(\mathbf{r}_i\times\mathbf{p}_i)$ 이다(스칼라 삼중곱의 순환). 시간 병진은 좌표 변환이 아니라서 위의 꼴에 바로 들어가지 않지만, ⑥에서 $dh/dt = -\partial \mathcal{L}/\partial t$ 로 같은 결론을 얻었다. 일반물리학에서 "운동량 보존은 작용·반작용 덕분"이라고 배운 것의 더 깊은 이유는 **공간이 균일하다**(어디서나 물리 법칙이 같다)는 데 있다. 마찬가지로 각운동량 보존은 공간이 등방적이라는 것, 에너지 보존은 시간이 균일하다는 것의 표현이다.
 
 #### 예제 12 — 어떤 양이 보존되는가?
 
 질량 $m_1$, $m_2$ 인 두 입자가 거리에만 의존하는 퍼텐셜 $U(\lvert\mathbf{r}_1 - \mathbf{r}_2\rvert)$ 로 상호작용하며 균일한 중력장($-z$ 방향) 속에 있다.
 
 $$
-L = \sum_{i=1}^{2}\left(\tfrac12 m_i\dot{\mathbf{r}}_i^2 - m_i g z_i\right) - U(\lvert\mathbf{r}_1 - \mathbf{r}_2\rvert)
+\mathcal{L} = \sum_{i=1}^{2}\left(\tfrac12 m_i\dot{\mathbf{r}}_i^2 - m_i g z_i\right) - U(\lvert\mathbf{r}_1 - \mathbf{r}_2\rvert)
 $$
 
 총운동량과 총각운동량의 어느 성분, 그리고 에너지가 보존되는지 대칭으로 판정하시오.
@@ -1022,7 +1022,7 @@ $$
 **풀이**
 ① 두 입자를 함께 $x$ 나 $y$ 방향으로 옮기면 $\lvert\mathbf{r}_1 - \mathbf{r}_2\rvert$ 도 $z_i$ 도 그대로이다 → $P_x$, $P_y$ 보존. $z$ 방향으로 옮기면 $-\sum m_i g z_i$ 가 바뀐다 → $P_z$ 는 보존되지 않는다(실제로 $\dot{P}_z = -(m_1 + m_2)g$).
 ② 연직축($z$) 둘레로 돌리면 $z_i$ 와 거리 모두 그대로 → $L_z$ 보존. 수평축 둘레로 돌리면 $z_i$ 가 바뀐다 → $L_x$, $L_y$ 는 보존되지 않는다.
-③ $L$ 에 $t$ 가 없고, 구속이 없으며 퍼텐셜이 속도에 무관하므로 $h = T + V$ 가 보존된다.
+③ $\mathcal{L}$ 에 $t$ 가 없고, 구속이 없으며 퍼텐셜이 속도에 무관하므로 $h = T + U$ 가 보존된다.
 
 **의미** 보존량은 계가 가진 대칭의 '목록'이다. 중력이 $z$ 방향을 특별하게 만들어 대칭을 깨뜨린 만큼 보존량이 줄었다. 그래서 문제를 풀 때 가장 먼저 대칭을 찾는다. 다음 단원 「중심력과 궤도 운동」은 회전 대칭(각운동량 보존)과 시간 대칭(에너지 보존) 두 개만으로 행성 궤도를 완전히 푼다.
 
@@ -1035,9 +1035,9 @@ $$
 <details>
 <summary>정답</summary>
 
-1. $p_x = m\dot{x} - qBy$ — $L$ 에 $x$ 가 없다(이 게이지에서는 $x$ 방향 병진이 대칭). 이것이 일정하다는 것은 원운동의 중심의 $y$ 좌표가 일정하다는 뜻이다.
+1. $p_x = m\dot{x} - qBy$ — $\mathcal{L}$ 에 $x$ 가 없다(이 게이지에서는 $x$ 방향 병진이 대칭). 이것이 일정하다는 것은 원운동의 중심의 $y$ 좌표가 일정하다는 뜻이다.
 2. O — 뇌터 정리의 회전 판.
-3. 시간 — $\partial L/\partial t = 0$ 이면 $h$ 가 보존된다.
+3. 시간 — $\partial \mathcal{L}/\partial t = 0$ 이면 $h$ 가 보존된다.
 
 </details>
 
@@ -1047,13 +1047,13 @@ $$
 
 | 오개념 | 왜 틀렸나 | 바른 이해 |
 |---|---|---|
-| 라그랑지안은 계의 에너지이다 | $L = T - V$ 이고, 에너지는 $T + V$ 이다. 부호 하나 차이로 운동 방정식의 부호가 뒤집힌다 | 에너지에 해당하는 것은 에너지 함수 $h = \sum p_j\dot{q}_j - L$ 이며, 조건이 맞을 때만 $T + V$ 와 같다 |
+| 라그랑지안은 계의 에너지이다 | $\mathcal{L} = T - U$ 이고, 에너지는 $T + U$ 이다. 부호 하나 차이로 운동 방정식의 부호가 뒤집힌다 | 에너지에 해당하는 것은 에너지 함수 $h = \sum p_j\dot{q}_j - \mathcal{L}$ 이며, 조건이 맞을 때만 $T + U$ 와 같다 |
 | 작용은 언제나 최소이다 | 1차 변화가 0인 정류 조건만 요구된다. 조화 진동자에서 시간 간격이 반주기보다 길면 작용이 줄어드는 변형 방향이 생긴다 | '정류 작용의 원리'. 짧은 시간 간격에서는 최소이다 |
-| 일반화 운동량은 언제나 $m\mathbf{v}$ 이다 | $p_j = \partial L/\partial\dot{q}_j$ 는 좌표에 따라 각운동량이 되기도 하고, 자기장 속에서는 $m\mathbf{v} + q\mathbf{A}$ 가 된다 | 정의 $\partial L/\partial\dot{q}_j$ 로 계산한다 |
+| 일반화 운동량은 언제나 $m\mathbf{v}$ 이다 | $p_j = \partial \mathcal{L}/\partial\dot{q}_j$ 는 좌표에 따라 각운동량이 되기도 하고, 자기장 속에서는 $m\mathbf{v} + q\mathbf{A}$ 가 된다 | 정의 $\partial \mathcal{L}/\partial\dot{q}_j$ 로 계산한다 |
 | 회전 장치에 붙인 좌표를 쓰면 $T$ 도 그 장치 기준으로 쓴다 | 라그랑주 방정식은 관성계의 $T$ 에서 유도되었다. 고리와 함께 도는 속도 성분 $R\omega\sin\theta$ 를 빠뜨리면 갈래질이 사라진다 | 좌표는 무엇이든 되지만 $v^2$ 은 관성계의 속도로 쓴다 |
-| $L$ 에 $t$ 가 없으면 역학적 에너지가 보존된다 | 보존되는 것은 $h$ 이다. 구속이 시간에 의존하면 $h \ne T + V$ 이고 $T + V$ 는 변한다(고리 위 구슬) | $\partial L/\partial t = 0$ → $h$ 보존, 시간 무관 구속 + 속도 무관 퍼텐셜 → $h = E$ |
+| $\mathcal{L}$ 에 $t$ 가 없으면 역학적 에너지가 보존된다 | 보존되는 것은 $h$ 이다. 구속이 시간에 의존하면 $h \ne T + U$ 이고 $T + U$ 는 변한다(고리 위 구슬) | $\partial \mathcal{L}/\partial t = 0$ → $h$ 보존, 시간 무관 구속 + 속도 무관 퍼텐셜 → $h = E$ |
 | 라그랑주 역학으로는 구속력을 구할 수 없다 | 구속을 녹이지 않고 미정 승수를 붙이면 구속력이 $\lambda\,\partial g/\partial q_j$ 로 나온다 | 필요한 구속력만 골라서 되살릴 수 있다 |
-| 마찰력도 적당한 퍼텐셜로 $L$ 에 넣으면 된다 | 운동 마찰은 속도 방향에 반대이고 에너지를 흩어 버려 어떤 $V(q)$ 로도 쓸 수 없다 | 일반화 힘 $Q_j'$ 로 방정식 오른쪽에 넣는다(점성 저항은 레일리 소산 함수로도 다룬다) |
+| 마찰력도 적당한 퍼텐셜로 $\mathcal{L}$ 에 넣으면 된다 | 운동 마찰은 속도 방향에 반대이고 에너지를 흩어 버려 어떤 $U(q)$ 로도 쓸 수 없다 | 일반화 힘 $Q_j'$ 로 방정식 오른쪽에 넣는다(점성 저항은 레일리 소산 함수로도 다룬다) |
 | 비홀로노믹 구속도 좌표를 줄여 없앨 수 있다 | 굴러가는 동전의 속도 조건은 좌표 사이의 등식으로 적분되지 않는다 | 좌표 수는 그대로 두고 미정 승수로 다룬다 |
 
 ---
@@ -1079,7 +1079,7 @@ $$
 
 ### 맛보기 ② 장의 라그랑지안 — 줄에서 전자기장까지
 
-입자 대신 연속적으로 분포한 장 $u(x, t)$ (예: 줄의 변위)를 다루면 라그랑지안이 공간 적분 $L = \int\mathcal{L}\,dx$ 가 되고, $\mathcal{L}$ 을 **라그랑지안 밀도**라 한다. 장력 $\tau$, 선밀도 $\mu$ 인 줄이면 $\mathcal{L} = \frac12\mu u_t^2 - \frac12\tau u_x^2$ 이고, 작용 $\iint\mathcal{L}\,dx\,dt$ 의 정류 조건에서 파동 방정식 $\mu u_{tt} = \tau u_{xx}$ 가 나온다(줄의 파동은 「결합 진동과 파동」). 같은 방식으로 전자기장의 라그랑지안 밀도에서 맥스웰 방정식이, 전자의 장에서 디랙 방정식이 나온다. 현대 물리학의 이론은 대개 "라그랑지안 밀도 하나를 적는 것"으로 정의된다.
+입자 대신 연속적으로 분포한 장 $u(x, t)$ (예: 줄의 변위)를 다루면 라그랑지안이 공간 적분 $\mathcal{L} = \int\mathcal{L}\,dx$ 가 되고, $\mathcal{L}$ 을 **라그랑지안 밀도**라 한다. 장력 $\tau$, 선밀도 $\mu$ 인 줄이면 $\mathcal{L} = \frac12\mu u_t^2 - \frac12\tau u_x^2$ 이고, 작용 $\iint\mathcal{L}\,dx\,dt$ 의 정류 조건에서 파동 방정식 $\mu u_{tt} = \tau u_{xx}$ 가 나온다(줄의 파동은 「결합 진동과 파동」). 같은 방식으로 전자기장의 라그랑지안 밀도에서 맥스웰 방정식이, 전자의 장에서 디랙 방정식이 나온다. 현대 물리학의 이론은 대개 "라그랑지안 밀도 하나를 적는 것"으로 정의된다.
 
 ### 학부 vs 대학원·연구
 
@@ -1096,7 +1096,7 @@ $$
 
 ### 사례 1. 로봇 팔의 제어
 
-- **원리** 관절 각을 일반화 좌표로 쓴 라그랑주 방정식은 언제나 $\mathsf{M}(q)\ddot{q} + \mathbf{C}(q, \dot{q}) + \mathbf{G}(q) = \boldsymbol{\tau}$ 꼴이 된다. 질량 행렬 $\mathsf{M}$ 은 $T$ 에서, 중력 항 $\mathbf{G}$ 는 $V$ 에서, 원심·코리올리 항 $\mathbf{C}$ 는 $\mathsf{M}$ 의 좌표 의존에서 나온다. 2관절 로봇 팔은 이 단원의 이중 진자와 같은 구조이다.
+- **원리** 관절 각을 일반화 좌표로 쓴 라그랑주 방정식은 언제나 $\mathsf{M}(q)\ddot{q} + \mathbf{C}(q, \dot{q}) + \mathbf{G}(q) = \boldsymbol{\tau}$ 꼴이 된다. 질량 행렬 $\mathsf{M}$ 은 $T$ 에서, 중력 항 $\mathbf{G}$ 는 $U$ 에서, 원심·코리올리 항 $\mathbf{C}$ 는 $\mathsf{M}$ 의 좌표 의존에서 나온다. 2관절 로봇 팔은 이 단원의 이중 진자와 같은 구조이다.
 - **어디에 쓰이나** 산업용 로봇은 이 식으로 원하는 궤적에 필요한 관절 토크를 미리 계산해 넣고(계산 토크 제어), 남은 오차만 되먹임으로 고친다.
 
 ### 사례 2. 다물체 동역학 시뮬레이션
@@ -1136,9 +1136,9 @@ $$
 
 **과정**
 1. 시간 구간 $[0, T]$ 를 $N = 50$ 칸으로 나누고 $\Delta t = T/N$ 로 둔다. 끝점 $q_0$, $q_N$ 은 고정하고 중간값 $q_1, \dots, q_{N-1}$ 을 변수로 둔다.
-2. 이산 작용을 $S \approx \sum_{k=0}^{N-1}\left[\frac12 m\left(\frac{q_{k+1} - q_k}{\Delta t}\right)^2 - V\!\left(\frac{q_k + q_{k+1}}{2}\right)\right]\Delta t$ 로 계산하는 함수를 만든다.
-3. 자유 낙하($V = mgq$, $m = 1\ \mathrm{kg}$, $T = 2\ \mathrm{s}$, $q_0 = q_N = 0$)에서 처음 추측을 모두 0으로 두고 `scipy.optimize.minimize` 로 $S$ 를 최소화한다. 결과를 $\frac{g}{2}t(T - t)$ 와 비교한다.
-4. 조화 진동자($V = \frac12 m\omega^2 q^2$, $\omega = 2\pi\ \mathrm{rad/s}$, $q_0 = 0$, $q_N = 0.1\ \mathrm{m}$)에서 $T = 0.30\ \mathrm{s}$ 와 $T = 0.80\ \mathrm{s}$ 로 반복한다.
+2. 이산 작용을 $S \approx \sum_{k=0}^{N-1}\left[\frac12 m\left(\frac{q_{k+1} - q_k}{\Delta t}\right)^2 - U\!\left(\frac{q_k + q_{k+1}}{2}\right)\right]\Delta t$ 로 계산하는 함수를 만든다.
+3. 자유 낙하($U = mgq$, $m = 1\ \mathrm{kg}$, $T = 2\ \mathrm{s}$, $q_0 = q_N = 0$)에서 처음 추측을 모두 0으로 두고 `scipy.optimize.minimize` 로 $S$ 를 최소화한다. 결과를 $\frac{g}{2}t(T - t)$ 와 비교한다.
+4. 조화 진동자($U = \frac12 m\omega^2 q^2$, $\omega = 2\pi\ \mathrm{rad/s}$, $q_0 = 0$, $q_N = 0.1\ \mathrm{m}$)에서 $T = 0.30\ \mathrm{s}$ 와 $T = 0.80\ \mathrm{s}$ 로 반복한다.
 5. 각 경우 찾은 경로의 작용과, 정확한 해 $q = q_N\sin\omega t/\sin\omega T$ 의 작용을 표에 적는다.
 
 **결과 기록**
@@ -1205,20 +1205,20 @@ $$
 <details>
 <summary>정답 및 해설</summary>
 
-**정답** $L = \frac12 m\dot{z}^2 - \frac12 kz^2 + mgz$, $m\ddot{z} = -kz + mg$, 평형 $z_0 = 0.0490\ \mathrm{m}$, $\omega = 14.1\ \mathrm{rad/s}$
+**정답** $\mathcal{L} = \frac12 m\dot{z}^2 - \frac12 kz^2 + mgz$, $m\ddot{z} = -kz + mg$, 평형 $z_0 = 0.0490\ \mathrm{m}$, $\omega = 14.1\ \mathrm{rad/s}$
 
-중력 퍼텐셜은 아래로 갈수록 낮아지므로 $V = \frac12 kz^2 - mgz$. 평형 $z_0 = mg/k = 0.200 \times 9.80/40.0 = 0.0490\ \mathrm{m}$. $z = z_0 + \eta$ 로 놓으면 $m\ddot{\eta} = -k\eta$ 로 중력이 사라지고 $\omega = \sqrt{k/m} = 14.1\ \mathrm{rad/s}$. 중력은 평형점만 옮기고 진동수는 바꾸지 않는다.
+중력 퍼텐셜은 아래로 갈수록 낮아지므로 $U = \frac12 kz^2 - mgz$. 평형 $z_0 = mg/k = 0.200 \times 9.80/40.0 = 0.0490\ \mathrm{m}$. $z = z_0 + \eta$ 로 놓으면 $m\ddot{\eta} = -k\eta$ 로 중력이 사라지고 $\omega = \sqrt{k/m} = 14.1\ \mathrm{rad/s}$. 중력은 평형점만 옮기고 진동수는 바꾸지 않는다.
 
 </details>
 
-**3.** 원통 좌표 $(\rho, \phi, z)$ 에서 퍼텐셜이 $V(\rho)$ 뿐인 입자의 라그랑지안을 쓰고, 순환 좌표와 보존되는 일반화 운동량을 모두 쓰시오.
+**3.** 원통 좌표 $(\rho, \phi, z)$ 에서 퍼텐셜이 $U(\rho)$ 뿐인 입자의 라그랑지안을 쓰고, 순환 좌표와 보존되는 일반화 운동량을 모두 쓰시오.
 
 <details>
 <summary>정답 및 해설</summary>
 
-**정답** $L = \frac12 m(\dot{\rho}^2 + \rho^2\dot{\phi}^2 + \dot{z}^2) - V(\rho)$, 순환 좌표 $\phi$, $z$; $p_\phi = m\rho^2\dot{\phi}$, $p_z = m\dot{z}$
+**정답** $\mathcal{L} = \frac12 m(\dot{\rho}^2 + \rho^2\dot{\phi}^2 + \dot{z}^2) - U(\rho)$, 순환 좌표 $\phi$, $z$; $p_\phi = m\rho^2\dot{\phi}$, $p_z = m\dot{z}$
 
-$L$ 이 $t$ 도 포함하지 않고 구속이 없으므로 에너지 $h = T + V$ 도 보존된다. 퍼텐셜이 $z$ 축 둘레 회전과 $z$ 방향 병진에 대해 대칭이라는 것(⑨)의 표현이다.
+$\mathcal{L}$ 이 $t$ 도 포함하지 않고 구속이 없으므로 에너지 $h = T + U$ 도 보존된다. 퍼텐셜이 $z$ 축 둘레 회전과 $z$ 방향 병진에 대해 대칭이라는 것(⑨)의 표현이다.
 
 </details>
 
@@ -1229,19 +1229,19 @@ $L$ 이 $t$ 도 포함하지 않고 구속이 없으므로 에너지 $h = T + V$
 
 **정답** (1) $0.150\ \mathrm{J\cdot s}$, 받침점에 대한 각운동량 (2) $1.42\ \mathrm{s}$
 
-(1) $p_\theta = \partial L/\partial\dot{\theta} = m\ell^2\dot{\theta} = 0.300 \times 0.250 \times 2.00 = 0.150\ \mathrm{kg\cdot m^2/s}$ ($= \mathrm{J\cdot s}$). $\theta$ 가 각이므로 짝지은 운동량은 각운동량이다. $L$ 에 $\theta$ 가 있으므로($\cos\theta$) 보존되지는 않는다.
+(1) $p_\theta = \partial \mathcal{L}/\partial\dot{\theta} = m\ell^2\dot{\theta} = 0.300 \times 0.250 \times 2.00 = 0.150\ \mathrm{kg\cdot m^2/s}$ ($= \mathrm{J\cdot s}$). $\theta$ 가 각이므로 짝지은 운동량은 각운동량이다. $\mathcal{L}$ 에 $\theta$ 가 있으므로($\cos\theta$) 보존되지는 않는다.
 (2) $T = 2\pi\sqrt{\ell/g} = 2\pi\sqrt{0.500/9.80} = 1.42\ \mathrm{s}$.
 
 </details>
 
-**5.** 자유도 1인 계의 라그랑지안 $L(q, \dot{q}, t)$ 에 임의의 함수 $F(q, t)$ 의 시간 전미분을 더한 $L' = L + dF/dt$ 가 같은 운동 방정식을 줌을, 해밀턴 원리를 쓰지 않고 라그랑주 방정식에 직접 넣어 보이시오.
+**5.** 자유도 1인 계의 라그랑지안 $\mathcal{L}(q, \dot{q}, t)$ 에 임의의 함수 $F(q, t)$ 의 시간 전미분을 더한 $\mathcal{L}' = \mathcal{L} + dF/dt$ 가 같은 운동 방정식을 줌을, 해밀턴 원리를 쓰지 않고 라그랑주 방정식에 직접 넣어 보이시오.
 
 <details>
 <summary>정답 및 해설</summary>
 
 **정답** 더해진 항의 라그랑주 표현이 항등적으로 0이다.
 
-$G \equiv dF/dt = F_q\dot{q} + F_t$ ($F_q = \partial F/\partial q$, $F_t = \partial F/\partial t$). $\partial G/\partial\dot{q} = F_q$ 이므로 $\dfrac{d}{dt}\dfrac{\partial G}{\partial\dot{q}} = F_{qq}\dot{q} + F_{qt}$. 한편 $\partial G/\partial q = F_{qq}\dot{q} + F_{tq}$. 교차 미분이 같으므로($F_{qt} = F_{tq}$, 수학 도구 1) 둘의 차는 0이다. 따라서 $L'$ 의 라그랑주 방정식은 $L$ 의 것과 같다.
+$G \equiv dF/dt = F_q\dot{q} + F_t$ ($F_q = \partial F/\partial q$, $F_t = \partial F/\partial t$). $\partial G/\partial\dot{q} = F_q$ 이므로 $\dfrac{d}{dt}\dfrac{\partial G}{\partial\dot{q}} = F_{qq}\dot{q} + F_{qt}$. 한편 $\partial G/\partial q = F_{qq}\dot{q} + F_{tq}$. 교차 미분이 같으므로($F_{qt} = F_{tq}$, 수학 도구 1) 둘의 차는 0이다. 따라서 $\mathcal{L}'$ 의 라그랑주 방정식은 $\mathcal{L}$ 의 것과 같다.
 
 </details>
 
@@ -1254,7 +1254,7 @@ $G \equiv dF/dt = F_q\dot{q} + F_t$ ($F_q = \partial F/\partial q$, $F_t = \part
 <details>
 <summary>정답 및 해설</summary>
 
-**정답** $L = \frac12 m(\dot{r}^2 + r^2\dot{\theta}^2) - \frac12 k(r - \ell_0)^2 + mgr\cos\theta$
+**정답** $\mathcal{L} = \frac12 m(\dot{r}^2 + r^2\dot{\theta}^2) - \frac12 k(r - \ell_0)^2 + mgr\cos\theta$
 
 $$
 \begin{aligned}
@@ -1275,8 +1275,8 @@ $r$ 식: 지름 방향 가속도 $= $ 구심 가속도 항 $r\dot{\theta}^2$ (�
 **정답** $T = 2\pi\sqrt{\ell/(g + a)} = 1.64\ \mathrm{s}$; 자유 낙하하면 복원력이 사라져 진동하지 않는다.
 
 추의 위치 $(\ell\sin\theta,\ y_s - \ell\cos\theta)$, $\dot{y}_s = at$.
-$L = \frac12 m\left[\ell^2\dot{\theta}^2 + 2at\,\ell\dot{\theta}\sin\theta + a^2t^2\right] - mg\left(\frac12 at^2 - \ell\cos\theta\right)$.
-$\partial L/\partial\dot{\theta} = m\ell^2\dot{\theta} + mat\ell\sin\theta$, 그 시간 미분 $m\ell^2\ddot{\theta} + ma\ell\sin\theta + mat\ell\dot{\theta}\cos\theta$. $\partial L/\partial\theta = mat\ell\dot{\theta}\cos\theta - mg\ell\sin\theta$. 따라서 $\ell\ddot{\theta} = -(g + a)\sin\theta$ ($t$ 를 포함한 항은 상쇄된다).
+$\mathcal{L} = \frac12 m\left[\ell^2\dot{\theta}^2 + 2at\,\ell\dot{\theta}\sin\theta + a^2t^2\right] - mg\left(\frac12 at^2 - \ell\cos\theta\right)$.
+$\partial \mathcal{L}/\partial\dot{\theta} = m\ell^2\dot{\theta} + mat\ell\sin\theta$, 그 시간 미분 $m\ell^2\ddot{\theta} + ma\ell\sin\theta + mat\ell\dot{\theta}\cos\theta$. $\partial \mathcal{L}/\partial\theta = mat\ell\dot{\theta}\cos\theta - mg\ell\sin\theta$. 따라서 $\ell\ddot{\theta} = -(g + a)\sin\theta$ ($t$ 를 포함한 항은 상쇄된다).
 $T = 2\pi\sqrt{0.800/11.8} = 1.64\ \mathrm{s}$ (정지 시 $1.80\ \mathrm{s}$). $a = -g$ 이면 $\ddot{\theta} = 0$: 추는 처음 각속도 그대로 받침점 둘레를 돌거나 정지해 있다(무중력 상태).
 
 </details>
@@ -1303,7 +1303,7 @@ $T = 2\pi\sqrt{0.800/11.8} = 1.64\ \mathrm{s}$ (정지 시 $1.80\ \mathrm{s}$). 
 
 **정답** (1) $p_\phi = mz^2\tan^2\alpha\,\dot{\phi}$, $h = E$ (2) $\dot{\phi}_0^2 = g/(z_0\tan^2\alpha)$ (3) $\dot{\phi}_0 = 12.1\ \mathrm{rad/s}$, $\omega = 10.5\ \mathrm{rad/s}$, 닫히지 않는다.
 
-(1) $v^2 = \dot{\rho}^2 + \rho^2\dot{\phi}^2 + \dot{z}^2 = \dot{z}^2/\cos^2\alpha + z^2\tan^2\alpha\,\dot{\phi}^2$. $L = \frac12 m(\dot{z}^2/\cos^2\alpha + z^2\tan^2\alpha\,\dot{\phi}^2) - mgz$. $\phi$ 가 순환 좌표, $t$ 가 없고 구속이 시간 무관이므로 $E$ 도 보존.
+(1) $v^2 = \dot{\rho}^2 + \rho^2\dot{\phi}^2 + \dot{z}^2 = \dot{z}^2/\cos^2\alpha + z^2\tan^2\alpha\,\dot{\phi}^2$. $\mathcal{L} = \frac12 m(\dot{z}^2/\cos^2\alpha + z^2\tan^2\alpha\,\dot{\phi}^2) - mgz$. $\phi$ 가 순환 좌표, $t$ 가 없고 구속이 시간 무관이므로 $E$ 도 보존.
 (2) $z$ 방정식 $\ddot{z}/\cos^2\alpha = z\tan^2\alpha\,\dot{\phi}^2 - g$ 에서 $\ddot{z} = 0$.
 (3) $\dot{\phi}_0 = \sqrt{9.80/(0.200/3)} = 12.1\ \mathrm{rad/s}$, $\omega = \sqrt{3 \times 9.80 \times 0.750/0.200} = 10.5\ \mathrm{rad/s}$. 비 $\omega/\dot{\phi}_0 = 0.866$ 이 유리수가 아니므로 높이가 한 번 흔들릴 때 방위각이 $360^\circ/0.866 = 416^\circ$ 돌아, 궤도가 조금씩 돌아가며 닫히지 않는다. 닫힌 궤도의 조건은 「중심력과 궤도 운동」에서 다시 만난다.
 
@@ -1318,7 +1318,7 @@ $T = 2\pi\sqrt{0.800/11.8} = 1.64\ \mathrm{s}$ (정지 시 $1.80\ \mathrm{s}$). 
 
 **정답** (1) $p_y = m\dot{y} + qBx$ (2) $\mathbf{v}_d = -(E/B)\hat{\mathbf{y}}$ (3) $1.0\times10^5\ \mathrm{m/s}$
 
-(1) $\nabla\times\mathbf{A} = (\partial A_y/\partial x)\hat{\mathbf{z}} = B\hat{\mathbf{z}}$ 로 맞다. $L = \frac12 m(\dot{x}^2 + \dot{y}^2 + \dot{z}^2) + qEx + qBx\dot{y}$. $y$, $z$ 가 순환 좌표: $p_y = m\dot{y} + qBx$, $p_z = m\dot{z}$.
+(1) $\nabla\times\mathbf{A} = (\partial A_y/\partial x)\hat{\mathbf{z}} = B\hat{\mathbf{z}}$ 로 맞다. $\mathcal{L} = \frac12 m(\dot{x}^2 + \dot{y}^2 + \dot{z}^2) + qEx + qBx\dot{y}$. $y$, $z$ 가 순환 좌표: $p_y = m\dot{y} + qBx$, $p_z = m\dot{z}$.
 (2) $x$ 방정식: $m\ddot{x} = qE + qB\dot{y}$. $\dot{y} = (p_y - qBx)/m$ 를 넣으면 $m\ddot{x} = qE + (qB/m)(p_y - qBx)$ 로, $x$ 는 사이클로트론 진동수 $\omega_c = \lvert q\rvert B/m$ 로 어떤 중심 둘레를 진동한다. 그 중심($\ddot{x} = 0$)에서 $\dot{y} = -E/B$ 이고, 한 주기 평균한 $\dot{y}$ 도 이 값이다. 곧 $\mathbf{v}_d = \mathbf{E}\times\mathbf{B}/B^2 = -(E/B)\hat{\mathbf{y}}$.
 (3) $v_d = 1.0\times10^3/0.010 = 1.0\times10^5\ \mathrm{m/s}$. **예시 답안** 표류 조건은 전기력과 자기력이 평균적으로 상쇄되는 $q\mathbf{E} + q\mathbf{v}_d\times\mathbf{B} = 0$ 이고, 양변의 $q$ 가 약분되며 $m$ 은 처음부터 들어 있지 않다. 따라서 전자와 이온이 같은 방향·같은 속도로 표류해 전류를 만들지 않는다(플라스마 전체가 함께 움직인다).
 
@@ -1336,7 +1336,7 @@ $T = 2\pi\sqrt{0.800/11.8} = 1.64\ \mathrm{s}$ (정지 시 $1.80\ \mathrm{s}$). 
 **정답** $n_1\sin\theta_1 = n_2\sin\theta_2$
 
 경계면 위의 통과점을 $x$ 라 하면 걸리는 시간 $t(x) = \dfrac{n_1}{c}\sqrt{a^2 + x^2} + \dfrac{n_2}{c}\sqrt{b^2 + (d - x)^2}$. $dt/dx = 0$ 에서 $n_1\dfrac{x}{\sqrt{a^2 + x^2}} = n_2\dfrac{d - x}{\sqrt{b^2 + (d - x)^2}}$, 곧 $n_1\sin\theta_1 = n_2\sin\theta_2$.
-**예시 답안** 닮은 점: 둘 다 양 끝을 고정하고 경로에 대응시킨 적분량(시간 $\int n\,ds/c$, 작용 $\int L\,dt$)이 정류인 경로를 실제 경로로 고른다. 굴절률이 연속적으로 변하면 오일러–라그랑주 방정식으로 광선 경로를 구하는 방법도 같다. 다른 점: 페르마 원리는 경로의 모양만 묻고(빛의 속력은 매질이 정함) 시간 자체를 정류로 만들지만, 해밀턴 원리는 처음·나중 **시각**까지 고정하고 $T - V$ 의 시간 적분을 정류로 만든다. 역학에서 페르마 원리에 대응하는 것은 에너지를 고정하고 $\int p\,ds$ 를 정류로 만드는 모페르튀이의 원리이다. 두 원리는 파동의 위상이 정류인 곳에서 광선(입자 경로)이 나온다는 같은 뿌리를 가진다(STEP 5 맛보기 ①).
+**예시 답안** 닮은 점: 둘 다 양 끝을 고정하고 경로에 대응시킨 적분량(시간 $\int n\,ds/c$, 작용 $\int \mathcal{L}\,dt$)이 정류인 경로를 실제 경로로 고른다. 굴절률이 연속적으로 변하면 오일러–라그랑주 방정식으로 광선 경로를 구하는 방법도 같다. 다른 점: 페르마 원리는 경로의 모양만 묻고(빛의 속력은 매질이 정함) 시간 자체를 정류로 만들지만, 해밀턴 원리는 처음·나중 **시각**까지 고정하고 $T - U$ 의 시간 적분을 정류로 만든다. 역학에서 페르마 원리에 대응하는 것은 에너지를 고정하고 $\int p\,ds$ 를 정류로 만드는 모페르튀이의 원리이다. 두 원리는 파동의 위상이 정류인 곳에서 광선(입자 경로)이 나온다는 같은 뿌리를 가진다(STEP 5 맛보기 ①).
 
 **채점 포인트** ① $t(x)$ 를 세우고 미분 ② 굴절 법칙 ③ 닮은 점(정류 원리, 끝점 고정) ④ 다른 점(시간 고정 여부, 적분량)
 
@@ -1349,7 +1349,7 @@ $T = 2\pi\sqrt{0.800/11.8} = 1.64\ \mathrm{s}$ (정지 시 $1.80\ \mathrm{s}$). 
 
 **정답** (1) $\cos\theta_0 = g/\ell\omega^2$; 90 rpm: $63.8^\circ$, 120 rpm: $75.6^\circ$ (2) 59.8 rpm (3) 서술
 
-(1) 추는 축 위의 한 점에 매달려 축과 함께 도므로, 라그랑지안은 회전하는 고리 위의 구슬과 같은 꼴 $L = \frac12 m\ell^2(\dot{\theta}^2 + \omega^2\sin^2\theta) + mg\ell\cos\theta$ 이다. 평형 $\cos\theta_0 = g/(\ell\omega^2)$. 90 rpm $= 9.42\ \mathrm{rad/s}$: $\cos\theta_0 = 0.441$, $63.8^\circ$. 120 rpm $= 12.6\ \mathrm{rad/s}$: $\cos\theta_0 = 0.248$, $75.6^\circ$.
+(1) 추는 축 위의 한 점에 매달려 축과 함께 도므로, 라그랑지안은 회전하는 고리 위의 구슬과 같은 꼴 $\mathcal{L} = \frac12 m\ell^2(\dot{\theta}^2 + \omega^2\sin^2\theta) + mg\ell\cos\theta$ 이다. 평형 $\cos\theta_0 = g/(\ell\omega^2)$. 90 rpm $= 9.42\ \mathrm{rad/s}$: $\cos\theta_0 = 0.441$, $63.8^\circ$. 120 rpm $= 12.6\ \mathrm{rad/s}$: $\cos\theta_0 = 0.248$, $75.6^\circ$.
 (2) $\omega_c = \sqrt{g/\ell} = 6.26\ \mathrm{rad/s} = 59.8\ \mathrm{rpm}$.
 (3) **예시 답안** 기관이 빨라지면 추가 더 높이 올라가 밸브를 좁혀 증기 공급을 줄이고, 느려지면 추가 내려가 밸브를 연다. 평형 각이 각속도의 단조 증가 함수이므로 추의 높이가 회전 속도를 재는 '센서' 겸 '구동기'가 되어 음의 되먹임을 만든다. 갈래질 위쪽의 안정한 평형만 쓰므로 작동 범위는 $\omega > \omega_c$ 이다.
 
@@ -1367,7 +1367,7 @@ $T = 2\pi\sqrt{0.800/11.8} = 1.64\ \mathrm{s}$ (정지 시 $1.80\ \mathrm{s}$). 
 **정답** $m_1$: $1.96\ \mathrm{m/s^2}$ 아래로, $m_2$: $5.88\ \mathrm{m/s^2}$ 위로, $m_3$: $1.96\ \mathrm{m/s^2}$ 아래로; 장력 $31.4\ \mathrm{N}$
 
 아래 방향을 양으로, 움직도르래는 $-x$, $m_2$ 는 $-x + y$, $m_3$ 는 $-x - y$ 만큼 움직인다.
-$L = \frac12 m_1\dot{x}^2 + \frac12 m_2(\dot{y} - \dot{x})^2 + \frac12 m_3(\dot{x} + \dot{y})^2 + g\left[m_1x + m_2(y - x) - m_3(x + y)\right]$
+$\mathcal{L} = \frac12 m_1\dot{x}^2 + \frac12 m_2(\dot{y} - \dot{x})^2 + \frac12 m_3(\dot{x} + \dot{y})^2 + g\left[m_1x + m_2(y - x) - m_3(x + y)\right]$
 $x$: $(m_1 + m_2 + m_3)\ddot{x} + (m_3 - m_2)\ddot{y} = (m_1 - m_2 - m_3)g$ → $7\ddot{x} + \ddot{y} = g$
 $y$: $(m_3 - m_2)\ddot{x} + (m_2 + m_3)\ddot{y} = (m_2 - m_3)g$ → $\ddot{x} + 3\ddot{y} = -g$
 풀면 $\ddot{x} = 0.200g = 1.96\ \mathrm{m/s^2}$, $\ddot{y} = -0.400g = -3.92\ \mathrm{m/s^2}$. $m_2$: $\ddot{y} - \ddot{x} = -5.88$ (위로), $m_3$: $-\ddot{x} - \ddot{y} = +1.96$ (아래로).
@@ -1413,14 +1413,14 @@ $\omega_c = eB/m_e = 1.76\times10^{8}\ \mathrm{rad/s}$, $\rho_\text{max} = 2 \ti
 
 ### 도전
 
-**16. [작용은 늘 최소인가]** 각진동수 $\omega$ 인 조화 진동자($L = \frac12 m\dot{x}^2 - \frac12 m\omega^2x^2$)의 실제 경로 $x_0(t)$ 에, 양 끝($t = 0$, $T$)에서 0인 변형 $\delta x = \varepsilon\sin(\pi t/T)$ 를 더한다. (1) 작용의 변화가 정확히 $\Delta S = \dfrac{m\varepsilon^2 T}{4}\left[\left(\dfrac{\pi}{T}\right)^2 - \omega^2\right]$ 임을 보이시오(1차 항이 없는 까닭도 쓰시오). (2) $m = 1.00\ \mathrm{kg}$, $\omega = 2\pi\ \mathrm{rad/s}$, $\varepsilon = 0.0100\ \mathrm{m}$ 일 때 $T = 0.400\ \mathrm{s}$ 와 $0.800\ \mathrm{s}$ 에서 $\Delta S$ 를 구하시오. (3) 실제 경로가 작용의 최소가 아니게 되는 조건을 진동 주기로 말하고, 활동 A의 수치 최소화에서 무엇이 관찰될지 예측하시오.
+**16. [작용은 늘 최소인가]** 각진동수 $\omega$ 인 조화 진동자($\mathcal{L} = \frac12 m\dot{x}^2 - \frac12 m\omega^2x^2$)의 실제 경로 $x_0(t)$ 에, 양 끝($t = 0$, $T$)에서 0인 변형 $\delta x = \varepsilon\sin(\pi t/T)$ 를 더한다. (1) 작용의 변화가 정확히 $\Delta S = \dfrac{m\varepsilon^2 T}{4}\left[\left(\dfrac{\pi}{T}\right)^2 - \omega^2\right]$ 임을 보이시오(1차 항이 없는 까닭도 쓰시오). (2) $m = 1.00\ \mathrm{kg}$, $\omega = 2\pi\ \mathrm{rad/s}$, $\varepsilon = 0.0100\ \mathrm{m}$ 일 때 $T = 0.400\ \mathrm{s}$ 와 $0.800\ \mathrm{s}$ 에서 $\Delta S$ 를 구하시오. (3) 실제 경로가 작용의 최소가 아니게 되는 조건을 진동 주기로 말하고, 활동 A의 수치 최소화에서 무엇이 관찰될지 예측하시오.
 
 <details>
 <summary>정답 및 해설</summary>
 
 **정답** (1) 증명 (2) $+2.22\times10^{-4}\ \mathrm{J\cdot s}$, $-4.81\times10^{-4}\ \mathrm{J\cdot s}$ (3) $T >$ 반주기
 
-(1) $L$ 이 $x$, $\dot{x}$ 의 2차식이므로 $S[x_0 + \delta x] = S[x_0] + (\text{1차 항}) + S_2[\delta x]$ 가 정확하다. 1차 항은 $\int(m\dot{x}_0\delta\dot{x} - m\omega^2x_0\delta x)\,dt$ 이고, 부분 적분하면 $-\int m(\ddot{x}_0 + \omega^2x_0)\delta x\,dt = 0$ (실제 경로가 운동 방정식을 만족하고 끝점에서 $\delta x = 0$). 남는 것은
+(1) $\mathcal{L}$ 이 $x$, $\dot{x}$ 의 2차식이므로 $S[x_0 + \delta x] = S[x_0] + (\text{1차 항}) + S_2[\delta x]$ 가 정확하다. 1차 항은 $\int(m\dot{x}_0\delta\dot{x} - m\omega^2x_0\delta x)\,dt$ 이고, 부분 적분하면 $-\int m(\ddot{x}_0 + \omega^2x_0)\delta x\,dt = 0$ (실제 경로가 운동 방정식을 만족하고 끝점에서 $\delta x = 0$). 남는 것은
 $S_2 = \int_0^T\left(\frac12 m\,\delta\dot{x}^2 - \frac12 m\omega^2\delta x^2\right)dt = \frac12 m\varepsilon^2\left[\frac{\pi^2}{T^2}\cdot\frac{T}{2} - \omega^2\frac{T}{2}\right] = \frac{m\varepsilon^2T}{4}\left[\frac{\pi^2}{T^2} - \omega^2\right]$.
 (2) $T = 0.400$: $\frac{1.00\times10^{-4}\times0.400}{4}(61.7 - 39.5) = +2.22\times10^{-4}$. $T = 0.800$: $\frac{1.00\times10^{-4}\times0.800}{4}(15.4 - 39.5) = -4.81\times10^{-4}$.
 (3) $T > \pi/\omega$, 곧 시간 간격이 반주기($0.500\ \mathrm{s}$)보다 길면 $\Delta S < 0$ 인 변형이 있어 실제 경로는 최소가 아닌 안장점이다(여전히 정류이다). 활동 A에서 $T = 0.80\ \mathrm{s}$ 로 최소화하면 이 방향으로 작용이 한없이 줄어 수렴하지 않는다(경로가 발산). 수치 최소화 대신 $\partial S/\partial q_k = 0$ 을 풀면 여전히 실제 경로가 나온다.
@@ -1436,7 +1436,7 @@ $S_2 = \int_0^T\left(\frac12 m\,\delta\dot{x}^2 - \frac12 m\omega^2\delta x^2\ri
 
 **정답** (1) $E$ 는 보존되지 않는다(보존되는 것은 $h$) (2) $97.4^\circ$ (3) $0.0221\ \mathrm{J}$
 
-(1) 구속($\phi = \omega t$)이 시간에 의존하므로 $h \ne E$ 이고, 고리를 일정한 각속도로 유지하는 모터가 구슬에 일을 하므로 $E$ 는 보존되지 않는다. $\partial L/\partial t = 0$ 이므로 보존되는 것은 $h = \frac12 mR^2\dot{\theta}^2 - \frac12 mR^2\omega^2\sin^2\theta - mgR\cos\theta$ 이다(⑥). 또 $\omega = 15.0 > \omega_c = 9.90\ \mathrm{rad/s}$ 이므로 맨 아래는 불안정 평형이라 구슬이 떠나는 것이 맞다.
+(1) 구속($\phi = \omega t$)이 시간에 의존하므로 $h \ne E$ 이고, 고리를 일정한 각속도로 유지하는 모터가 구슬에 일을 하므로 $E$ 는 보존되지 않는다. $\partial \mathcal{L}/\partial t = 0$ 이므로 보존되는 것은 $h = \frac12 mR^2\dot{\theta}^2 - \frac12 mR^2\omega^2\sin^2\theta - mgR\cos\theta$ 이다(⑥). 또 $\omega = 15.0 > \omega_c = 9.90\ \mathrm{rad/s}$ 이므로 맨 아래는 불안정 평형이라 구슬이 떠나는 것이 맞다.
 (2) $h(0) = -mgR$. $\dot{\theta} = 0$ 인 각에서 $-\frac12 R\omega^2\sin^2\theta - g\cos\theta = -g$ → $\frac12 R\omega^2(1 - \cos\theta)(1 + \cos\theta) = g(1 - \cos\theta)$ → $\cos\theta_\text{max} = \dfrac{2g}{R\omega^2} - 1 = 2(0.436) - 1 = -0.129$, $\theta_\text{max} = 97.4^\circ$. 구슬은 $0$ 과 $97.4^\circ$ 사이를 오가며 그 가운데 평형점 $64.2^\circ$ (예제 7) 둘레를 크게 진동한다.
 (3) $h$ 가 일정하므로 $\Delta E = \Delta(E - h) = \Delta(mR^2\omega^2\sin^2\theta) = (0.0100)(0.0100)(225)(1 - 0.129^2) = 0.0221\ \mathrm{J}$. 이것이 모터가 한 일이다. 구슬이 바깥으로 나가며 연직축 둘레의 각운동량 $mR^2\omega\sin^2\theta$ 가 커지는데, 그 증가분을 모터의 토크가 공급한다($W = \omega\,\Delta L_z$ 로도 같은 값).
 
@@ -1451,24 +1451,24 @@ $S_2 = \int_0^T\left(\frac12 m\,\delta\dot{x}^2 - \frac12 m\omega^2\delta x^2\ri
 ### 핵심 요약
 
 - 홀로노믹 구속 $k$ 개가 있는 $N$ 입자계의 자유도는 $3N - k$ 이며, 구속을 저절로 만족하는 **일반화 좌표**를 쓰면 구속력이 식에서 사라진다. 비홀로노믹 구속(부등식, 적분할 수 없는 속도 조건)은 좌표를 줄이지 못한다.
-- **해밀턴 원리**: 끝점의 배치와 시각을 고정할 때 실제 경로는 작용 $S = \int L\,dt$, $L = T - V$ 를 정류로 만든다(늘 최소인 것은 아니다).
-- 변분법의 결과로 **라그랑주 방정식** $\frac{d}{dt}\frac{\partial L}{\partial\dot{q}_j} = \frac{\partial L}{\partial q_j}$ 을 얻는다. 직교 좌표에서는 뉴턴 제2법칙이고, 작용이 좌표에 무관하므로 어떤 좌표에서도 같은 꼴이다.
+- **해밀턴 원리**: 끝점의 배치와 시각을 고정할 때 실제 경로는 작용 $S = \int \mathcal{L}\,dt$, $\mathcal{L} = T - U$ 를 정류로 만든다(늘 최소인 것은 아니다).
+- 변분법의 결과로 **라그랑주 방정식** $\frac{d}{dt}\frac{\partial \mathcal{L}}{\partial\dot{q}_j} = \frac{\partial \mathcal{L}}{\partial q_j}$ 을 얻는다. 직교 좌표에서는 뉴턴 제2법칙이고, 작용이 좌표에 무관하므로 어떤 좌표에서도 같은 꼴이다.
 - 달랑베르 원리(구속력은 가상 일을 하지 않는다)로 뉴턴 법칙에서도 같은 방정식이 나오며, 퍼텐셜이 없는 힘은 일반화 힘 $Q_j'$ 로 넣는다.
-- 풀이 절차: 좌표 고르기 → 관성계의 $T$ → $V$ → $L$ → 방정식 → 평형·작은 진동·보존량. 움직이는 받침점은 유효 중력을, 회전하는 고리는 $\omega_c = \sqrt{g/R}$ 에서의 갈래질을 준다.
-- **일반화 운동량** $p_j = \partial L/\partial\dot{q}_j$. 순환 좌표의 $p_j$ 는 보존된다. $\partial L/\partial t = 0$ 이면 **에너지 함수** $h = \sum p_j\dot{q}_j - L$ 이 보존되고, 구속이 시간 무관하고 퍼텐셜이 속도 무관할 때 $h = T + V$ 이다.
+- 풀이 절차: 좌표 고르기 → 관성계의 $T$ → $U$ → $\mathcal{L}$ → 방정식 → 평형·작은 진동·보존량. 움직이는 받침점은 유효 중력을, 회전하는 고리는 $\omega_c = \sqrt{g/R}$ 에서의 갈래질을 준다.
+- **일반화 운동량** $p_j = \partial \mathcal{L}/\partial\dot{q}_j$. 순환 좌표의 $p_j$ 는 보존된다. $\partial \mathcal{L}/\partial t = 0$ 이면 **에너지 함수** $h = \sum p_j\dot{q}_j - \mathcal{L}$ 이 보존되고, 구속이 시간 무관하고 퍼텐셜이 속도 무관할 때 $h = T + U$ 이다.
 - **미정 승수**: 구속식 $g = 0$ 을 남겨 두면 $\lambda\,\partial g/\partial q_j$ 가 구속력의 일반화 힘으로 나온다(수직 항력, 장력, 굴림 마찰).
-- 전하의 라그랑지안 $L = \frac12 mv^2 - q\varphi + q\mathbf{v}\cdot\mathbf{A}$ 에서 로런츠 힘이 나온다. 정준 운동량은 $m\mathbf{v} + q\mathbf{A}$, 게이지 변환은 $L$ 에 시간 전미분을 더할 뿐이다.
-- **뇌터 정리의 생각**: $L$ 을 바꾸지 않는 연속 대칭마다 보존량 $\sum p_jK_j$ 가 있다. 공간 병진 → 운동량, 회전 → 각운동량, 시간 병진 → 에너지.
+- 전하의 라그랑지안 $\mathcal{L} = \frac12 mv^2 - q\varphi + q\mathbf{v}\cdot\mathbf{A}$ 에서 로런츠 힘이 나온다. 정준 운동량은 $m\mathbf{v} + q\mathbf{A}$, 게이지 변환은 $\mathcal{L}$ 에 시간 전미분을 더할 뿐이다.
+- **뇌터 정리의 생각**: $\mathcal{L}$ 을 바꾸지 않는 연속 대칭마다 보존량 $\sum p_jK_j$ 가 있다. 공간 병진 → 운동량, 회전 → 각운동량, 시간 병진 → 에너지.
 
 | 주요 식 | 쓰임 |
 |---|---|
-| $S = \int_{t_1}^{t_2}L\,dt$, $\delta S = 0$ | 해밀턴 원리 |
-| $\frac{d}{dt}\frac{\partial L}{\partial\dot{q}_j} - \frac{\partial L}{\partial q_j} = Q_j'$ | 라그랑주 방정식(비보존력 포함) |
+| $S = \int_{t_1}^{t_2}\mathcal{L}\,dt$, $\delta S = 0$ | 해밀턴 원리 |
+| $\frac{d}{dt}\frac{\partial \mathcal{L}}{\partial\dot{q}_j} - \frac{\partial \mathcal{L}}{\partial q_j} = Q_j'$ | 라그랑주 방정식(비보존력 포함) |
 | $Q_j = \sum_i\mathbf{F}_i\cdot\partial\mathbf{r}_i/\partial q_j$ | 일반화 힘 |
-| $p_j = \partial L/\partial\dot{q}_j$ | 일반화 운동량, 순환 좌표면 보존 |
-| $h = \sum_j p_j\dot{q}_j - L$, $dh/dt = -\partial L/\partial t$ | 에너지 함수 |
-| $\frac{d}{dt}\frac{\partial L}{\partial\dot{q}_j} - \frac{\partial L}{\partial q_j} = \lambda\frac{\partial g}{\partial q_j}$ | 미정 승수와 구속력 |
-| $L = \frac12 mv^2 - q\varphi + q\mathbf{v}\cdot\mathbf{A}$ | 전자기장 속 전하 |
+| $p_j = \partial \mathcal{L}/\partial\dot{q}_j$ | 일반화 운동량, 순환 좌표면 보존 |
+| $h = \sum_j p_j\dot{q}_j - \mathcal{L}$, $dh/dt = -\partial \mathcal{L}/\partial t$ | 에너지 함수 |
+| $\frac{d}{dt}\frac{\partial \mathcal{L}}{\partial\dot{q}_j} - \frac{\partial \mathcal{L}}{\partial q_j} = \lambda\frac{\partial g}{\partial q_j}$ | 미정 승수와 구속력 |
+| $\mathcal{L} = \frac12 mv^2 - q\varphi + q\mathbf{v}\cdot\mathbf{A}$ | 전자기장 속 전하 |
 | $Q = \sum_j p_jK_j$ | 뇌터 보존량 |
 
 ### 핵심 용어
@@ -1480,16 +1480,16 @@ $S_2 = \int_0^T\left(\frac12 m\,\delta\dot{x}^2 - \frac12 m\omega^2\delta x^2\ri
 | 자유도 | 계의 배치를 정하는 데 필요한 독립 좌표의 수 |
 | 일반화 좌표(generalized coordinates) | 구속을 만족하며 배치를 빠짐없이 정하는 독립 변수 $q_j$ |
 | 배위 공간 | 일반화 좌표들이 만드는 공간. 운동은 그 속의 곡선이다 |
-| 라그랑지안(Lagrangian) | $L = T - V$ (속도 의존 퍼텐셜이면 $T - U$) |
+| 라그랑지안(Lagrangian) | $\mathcal{L} = T - U$ (속도 의존 퍼텐셜이면 $T - U$) |
 | 작용(action) | 경로를 따라 라그랑지안을 시간 적분한 양 $S$, 단위 $\mathrm{J\cdot s}$ |
 | 해밀턴 원리 | 실제 경로는 끝점을 고정한 작용을 정류로 만든다는 원리 |
 | 라그랑주 방정식 | 작용의 정류 조건에서 나오는 운동 방정식 |
 | 일반화 힘 | 가상 일 $\sum Q_j\delta q_j$ 를 주는 힘의 성분 $Q_j$ |
-| 일반화 운동량(정준 운동량) | $p_j = \partial L/\partial\dot{q}_j$ |
+| 일반화 운동량(정준 운동량) | $p_j = \partial \mathcal{L}/\partial\dot{q}_j$ |
 | 순환 좌표(cyclic coordinate) | 라그랑지안에 드러나게 들어 있지 않은 좌표. 짝지은 운동량이 보존된다 |
-| 에너지 함수 | $h = \sum p_j\dot{q}_j - L$. $L$ 이 시간을 드러나게 포함하지 않으면 보존 |
+| 에너지 함수 | $h = \sum p_j\dot{q}_j - \mathcal{L}$. $\mathcal{L}$ 이 시간을 드러나게 포함하지 않으면 보존 |
 | 라그랑주 미정 승수 | 구속식을 붙이는 승수 $\lambda$. 구속력을 준다 |
-| 게이지 변환 | 장은 그대로 두고 $\varphi$, $\mathbf{A}$ 를 바꾸는 변환. $L$ 에 시간 전미분을 더한다 |
+| 게이지 변환 | 장은 그대로 두고 $\varphi$, $\mathbf{A}$ 를 바꾸는 변환. $\mathcal{L}$ 에 시간 전미분을 더한다 |
 | 뇌터 정리 | 연속 대칭마다 보존량이 있다는 정리 |
 
 ### 다음 단원으로
