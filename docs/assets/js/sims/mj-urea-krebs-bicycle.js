@@ -69,7 +69,7 @@
       + '장부: CPS Ⅰ ATP 2개, 아르지니노석신산 합성 효소 ATP → AMP + PPᵢ(2당량), 샛길의 NADH 1개 = 2.5 ATP.',
     init: function (api) {
       var u = { prot: 80, nag: 1, ass: 1 };
-      var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.55 : 0.6; }, label: '맞물린 두 회로와 혈중 암모니아·중간체의 시간 그래프' });
+      var cv = api.canvas({ aspect: function (w) { return w < 500 ? 2.3 : w < 900 ? 1.05 : 0.6; }, label: '맞물린 두 회로와 혈중 암모니아·중간체의 시간 그래프' });
       var ctx = cv.ctx;
       var rU = api.readout('요소 생성 '), rN = api.readout('혈중 NH₄⁺ '), rB = api.readout('질소 수지 '), rA = api.readout('ATP 장부 ');
       var gP = api.group();
@@ -95,10 +95,14 @@
 
       function wheels(T, x0, y0, w, h) {
         var L = R.last, s = R.s;
-        var r1 = Math.min(w * 0.2, h * 0.27), cx1 = x0 + w * 0.3, cy = y0 + h * 0.5, r2 = r1 * 0.86, cx2 = cx1 + r1 + r2 + 6;
+        var vert = w < 500, ROT = vert ? -90 : 0;
+        var r1 = vert ? Math.min((w - 170) / 2, (h - 120) / 3.72) : Math.min((w - 170) / 3.8, h * 0.3), r2 = r1 * 0.86;
+        var cx1 = vert ? x0 + w / 2 : x0 + 84 + r1, cy = vert ? y0 + 56 + r1 : y0 + h * 0.5;
+        var cx2 = vert ? cx1 : cx1 + r1 + r2 + 6, cy2 = vert ? cy + r1 + r2 + 6 : cy;
         ctx.save();
         // 바퀴 테두리와 톱니
-        [[cx1, r1, 1, T.figBlue, '요소 회로'], [cx2, r2, -r1 / r2, T.figAmber, '시트르산 회로']].forEach(function (g) {
+        [[cx1, r1, 1, T.figBlue, '요소 회로', cy], [cx2, r2, -r1 / r2, T.figAmber, '시트르산 회로', cy2]].forEach(function (g) {
+          var cy = g[5];
           ctx.strokeStyle = g[3]; ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(g[0], cy, g[1], 0, 2 * Math.PI); ctx.stroke();
           ctx.lineWidth = 4;
           var n = Math.round(g[1] / 6);
@@ -114,14 +118,14 @@
           ctx.fillStyle = T.figPanel; ctx.strokeStyle = col; ctx.lineWidth = 2;
           ctx.beginPath(); ctx.arc(x, y, rr, 0, 2 * Math.PI); ctx.fill(); ctx.stroke();
           ctx.fillStyle = T.figInk; ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'center';
-          var ca = Math.cos(ang * Math.PI / 180), sa = Math.sin(ang * Math.PI / 180);
+          var ca = Math.cos((ang + ROT) * Math.PI / 180), sa = Math.sin((ang + ROT) * Math.PI / 180);
           var lx = x + ca * (rr + 6), ly = y - sa * (rr + 6) + 4;
           ctx.textAlign = ca > 0.35 ? 'left' : ca < -0.35 ? 'right' : 'center';
           if (Math.abs(ca) <= 0.35) ly += sa > 0 ? -4 : 10;
           ctx.fillText(lab + (sub ? ' ' + sub : ''), lx, ly);
         }
-        var P1 = function (deg, rr) { var a = deg * Math.PI / 180; return [cx1 + Math.cos(a) * (rr || r1), cy - Math.sin(a) * (rr || r1)]; };
-        var P2 = function (deg) { var a = deg * Math.PI / 180; return [cx2 + Math.cos(a) * r2, cy - Math.sin(a) * r2]; };
+        var P1 = function (deg, rr) { var a = (deg + ROT) * Math.PI / 180; return [cx1 + Math.cos(a) * (rr || r1), cy - Math.sin(a) * (rr || r1)]; };
+        var P2 = function (deg) { var a = (deg + ROT) * Math.PI / 180; return [cx2 + Math.cos(a) * r2, cy2 - Math.sin(a) * r2]; };
         var pO = P1(215), pC = P1(140), pS = P1(55), pR = P1(305);
         node(pO[0], pO[1], s.Orn, 9, T.figBlue, '오르니틴', f1(s.Orn), 215);
         node(pC[0], pC[1], s.Cit, 0.5, s.Cit > 1.5 ? T.figRed : T.figBlue, '시트룰린', f2(s.Cit), 140);
@@ -133,7 +137,7 @@
         node(qO[0], qO[1], 0.3, 0.3, T.figAmber, '옥살아세트산', null, 40);
         node(qA[0], qA[1], 0.3, 0.3, T.figGreen, '아스파트산', null, 90);
         ctx.font = '11px ' + T.fontBody; ctx.fillStyle = T.figGreen; ctx.textAlign = 'left';
-        ctx.fillText('NADH ' + f1(L.v4) + '/h', qM[0] + 10, qM[1] + 20);
+        ctx.fillText('NADH ' + f1(L.v4) + '/h', qM[0] + 8, qM[1] + (vert ? -14 : 32));
         // 들어오고 나가는 것
         ctx.fillStyle = T.figInk; ctx.textAlign = 'right'; ctx.font = '12px ' + T.fontBody;
         var pin = P1(180, r1 + 10);
@@ -145,7 +149,7 @@
         ctx.textAlign = 'center'; ctx.fillText('→ 요소 ' + f1(L.v5) + ' mmol/h', pu[0], pu[1] + 8);
         ctx.fillStyle = u.ass < 0.5 ? T.figRed : T.figMuted; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'center';
         var pa = P1(90, r1 + 40);
-        ctx.fillText('아르지니노석신산 합성 효소 ' + Math.round(u.ass * 100) + ' % · ATP → AMP', pa[0] + r1 * 0.3, pa[1] - 6);
+        ctx.fillText('아르지니노석신산 합성 효소 ' + Math.round(u.ass * 100) + ' % · ATP → AMP', vert ? cx1 : pa[0] + r1 * 0.3, vert ? y0 + 14 : pa[1] - 6);
         ctx.restore();
       }
       function plot(T, x0, y0, w, h, series, ymax, title, ylab, band) {
@@ -157,7 +161,7 @@
         ctx.strokeStyle = T.figLine; ctx.lineWidth = 1; ctx.font = '11px ' + T.fontMono; ctx.fillStyle = T.figMuted;
         for (var k = 0; k <= 4; k++) { var v = ymax * k / 4, yy = Y(v); ctx.beginPath(); ctx.moveTo(L, yy); ctx.lineTo(Rr, yy); ctx.stroke(); ctx.textAlign = 'right'; ctx.fillText(ymax >= 10 ? String(Math.round(v)) : String(Math.round(v * 100) / 100), L - 4, yy + 4); }
         ctx.textAlign = 'center';
-        for (var t = 0; t <= 24; t += 4) ctx.fillText(String(t), X(t), B + 14);
+        for (var t = 0; t <= 20; t += 4) ctx.fillText(String(t), X(t), B + 14);
         ctx.setLineDash([4, 3]); ctx.strokeStyle = T.figMuted; ctx.beginPath(); ctx.moveTo(X(2), Tp); ctx.lineTo(X(2), B); ctx.stroke(); ctx.setLineDash([]);
         series.forEach(function (sr) {
           ctx.strokeStyle = sr.c; ctx.lineWidth = 2.2; ctx.beginPath();
@@ -166,7 +170,7 @@
         });
         ctx.textAlign = 'left'; ctx.font = '11px ' + T.fontBody;
         var lx = L + 6;
-        series.forEach(function (sr) { ctx.fillStyle = sr.c; ctx.fillRect(lx, y0 + 22, 10, 3); ctx.fillStyle = T.figInk; ctx.fillText(sr.n, lx + 13, y0 + 27); lx += 20 + sr.n.length * 7.5; });
+        series.forEach(function (sr) { ctx.fillStyle = sr.c; ctx.fillRect(lx, y0 + 22, 10, 3); ctx.fillStyle = T.figInk; ctx.fillText(sr.n, lx + 13, y0 + 27); lx += 24 + ctx.measureText(sr.n).width; });
         ctx.fillStyle = T.figMuted; ctx.textAlign = 'right'; ctx.fillText(ylab, Rr, B + 14 + 0);
         ctx.restore();
       }
@@ -174,10 +178,10 @@
         if (!R) return;
         var T = api.tokens(), w = cv.w, h = cv.h;
         ctx.clearRect(0, 0, w, h);
-        var narrow = w < 560;
-        var wx = 0, wy = 0, ww = narrow ? w : w * 0.5, wh = narrow ? h * 0.42 : h;
+        var narrow = w < 900;
+        var wx = 0, wy = 0, ww = narrow ? w : w * 0.5, wh = narrow ? h * (w < 500 ? 0.5 : 0.42) : h;
         wheels(T, wx, wy, ww, wh);
-        var gx = narrow ? 0 : w * 0.5, gy = narrow ? h * 0.44 : 0, gw = narrow ? w : w * 0.5, gh = (narrow ? h * 0.56 : h) / 2;
+        var gx = narrow ? 0 : w * 0.5, gy = narrow ? h * (w < 500 ? 0.52 : 0.44) : 0, gw = narrow ? w : w * 0.5, gh = (narrow ? h * (w < 500 ? 0.48 : 0.56) : h) / 2;
         var nmax = Math.max(100, Math.ceil(Math.max.apply(null, R.out.map(function (o) { return o.nh4; })) / 50) * 50);
         plot(T, gx, gy, gw, gh, [{ n: '혈중 NH₄⁺ (μM)', c: T.figRed, f: function (o) { return o.nh4; } }], nmax, '혈중 NH₄⁺ (μM) · 초록 띠 = 정상 범위', '시간 (h)', [15, 45]);
         var cmax = 2 * Math.max(1, Math.ceil(0.5 * Math.max.apply(null, R.out.map(function (o) { return Math.max(o.cit, o.as, o.r.v5 / 10); })) * 1.1));
