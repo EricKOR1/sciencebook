@@ -270,7 +270,7 @@
         else { plots(T, 0, 0, w * 0.62, h); organs(T, w * 0.62 + 6, h * 0.12, w * 0.38 - 6, h * 0.8, o); }
         rT.set(fmtT(cur) + (o.tf / 24 > 0.05 ? ' (흡수 끝난 뒤 ' + fmtT(o.tf / 24) + ')' : ' (흡수 중)'));
         rB.set('포도당 ' + o.glc.toFixed(1) + ' · 지방산 ' + o.ffa.toFixed(1) + ' · 케톤체 ' + o.K.toFixed(1) + ' mM');
-        rP.set(Math.round(o.protDay) + ' g/일 (오줌 질소 약 ' + (o.protDay / 6.25).toFixed(1) + ' g/일)');
+        rP.set(Math.round(o.protDay) + ' g/일');   // 오줌 질소 환산은 문제 18 의 답이라 보이지 않는다
         rE.set('단백질 ' + (R.endP !== null ? R.endP.toFixed(1) + '일' : (R.endF !== null ? '남음' : '120일 넘음')) + ' · 지방 ' + (R.endF !== null ? R.endF.toFixed(1) + '일' : (R.endP !== null ? '—' : '120일 넘음')));
       }
       var loop = api.loop(function (dt) {

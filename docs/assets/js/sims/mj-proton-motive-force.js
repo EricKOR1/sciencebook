@@ -3,7 +3,7 @@ Sims.register('mj-proton-motive-force', {
   title: '양성자 구동력 계산기 — 이 Δp로 ATP를 만들 수 있을까?',
   caption: 'Δψ = ψ(기질) − ψ(막 사이 공간), ΔpH = pH(기질) − pH(막 사이 공간)로 두고 Δp = Δψ − (2.303RT/F)ΔpH를 계산한다(37 ℃에서 0.0615 V, 25 ℃에서 0.0592 V). ' +
     'H⁺ 1 mol이 기질로 돌아올 때 ΔG = FΔp이고, ATP 1개에 H⁺ c/3개(수송을 켜면 c/3 + 1개)가 지나므로 그 에너지 (c/3)·F·|Δp|가 ΔG_ATP = 30.5 + RT ln([ATP]/[ADP][Pᵢ]) (kJ/mol)보다 크면 합성 방향, 작으면 가수 분해 방향이다. ' +
-    '예제 9 단추를 누른 뒤 c를 8, 10, 14로 바꾸어 원고의 50.5·63.1·88.3 kJ과 최소 |Δp| 0.194·0.155·0.111 V를 확인해 보자. 엽록체 단추는 문제 8의 조건(25 ℃, Δψ ≈ 0, ΔpH 3.0, c = 14)이며, 이를 위해 막 사이 공간(루멘) 쪽 pH는 4.5까지 내릴 수 있게 했다. ' +
+    '예제 9 단추를 누른 뒤 c를 8, 10, 14로 바꾸어 원고의 50.5·63.1·88.3 kJ과 최소 |Δp| 0.194·0.155·0.111 V를 확인해 보자. '문제 18 조건'은 37 ℃, |Δp| 0.160 V, ΔG 55 kJ/mol, 수송 포함을, '문제 8 조건'은 엽록체(25 ℃, Δψ ≈ 0, ΔpH 3.0, c = 14)를 넣기만 한다. 엽록체에서는 기질 대신 스트로마, 막 사이 공간 대신 루멘의 pH이며, 이를 위해 막 사이 공간(루멘) 쪽 pH를 4.5까지 내릴 수 있게 했다. ' +
     '효율 손실·누출은 무시한 평형 열역학 계산이다.',
   init: function (api) {
     var Fc = 96.485, R = 8.314e-3;
@@ -13,14 +13,14 @@ Sims.register('mj-proton-motive-force', {
     function lrFor(dg) { return (dg - 30.5) / (RT() * Math.LN10); }
     st.lr = lrFor(50);
     var lock = false;
-    var cv = api.canvas({ aspect: function (w) { return w < 600 ? 1.15 : 0.5; }, label: '양성자 구동력의 두 항을 쌓은 막대와 ATP 합성 에너지 비교 게이지' });
+    var cv = api.canvas({ aspect: function (w) { return w < 600 ? 1.25 : 0.5; }, label: '양성자 구동력의 두 항을 쌓은 막대와 ATP 합성 에너지 비교 게이지' });
     var ctx = cv.ctx;
     var rP = api.readout('Δp  '), rG = api.readout('H⁺ 1 mol의 ΔG  '), rN = api.readout('ATP당 H⁺  '), rA = api.readout('ΔG_ATP  '), rC = api.readout('합성 가능한 최소 c  ');
     var gP = api.group(), pb = [];
     var PRE = [
       ['예제 9 (c = 8)', { psi: -0.150, pin: 7.80, pout: 7.05, T: 37, c: 8, dg: 50, tr: false }],
-      ['문제 18 (|Δp| 0.160, 55 kJ, 수송 포함)', { psi: -0.130, pin: 7.80, pout: 7.31, T: 37, c: 8, dg: 55, tr: true }],
-      ['엽록체 (문제 8)', { psi: 0, pin: 8.00, pout: 5.00, T: 25, c: 14, dg: 50, tr: false }]];
+      ['문제 18 조건', { psi: -0.130, pin: 7.80, pout: 7.31, T: 37, c: 8, dg: 55, tr: true }],
+      ['문제 8 조건 (엽록체)', { psi: 0, pin: 8.00, pout: 5.00, T: 25, c: 14, dg: 50, tr: false }]];
     var sl = {};
     function syncButtons() {
       bT25.setAttribute('aria-pressed', String(st.T === 25)); bT37.setAttribute('aria-pressed', String(st.T === 37));
@@ -44,8 +44,8 @@ Sims.register('mj-proton-motive-force', {
     var bTr = api.button('수송 H⁺ 1개 더하기(세포질 ATP)', function () { st.tr = !st.tr; un(); syncButtons(); draw(); }, { toggle: true, parent: gT });
     function v3(x) { return (x < 0 ? '−' : '') + Math.abs(x).toFixed(3) + ' V'; }
     sl.psi = api.slider({ id: 'mj-proton-motive-force-psi', label: 'Δψ (기질 − 막 사이 공간)', min: -0.25, max: 0, step: 0.005, value: st.psi, format: v3, onInput: function (x) { if (!lock) { st.psi = x; un(); draw(); } } });
-    sl.pin = api.slider({ id: 'mj-proton-motive-force-pin', label: '기질 pH', min: 6.5, max: 8.5, step: 0.01, value: st.pin, format: function (x) { return x.toFixed(2); }, onInput: function (x) { if (!lock) { st.pin = x; un(); draw(); } } });
-    sl.pout = api.slider({ id: 'mj-proton-motive-force-pout', label: '막 사이 공간(루멘) pH', min: 4.5, max: 8.5, step: 0.01, value: st.pout, format: function (x) { return x.toFixed(2); }, onInput: function (x) { if (!lock) { st.pout = x; un(); draw(); } } });
+    sl.pin = api.slider({ id: 'mj-proton-motive-force-pin', label: '기질(엽록체에서는 스트로마) pH', min: 6.5, max: 8.5, step: 0.01, value: st.pin, format: function (x) { return x.toFixed(2); }, onInput: function (x) { if (!lock) { st.pin = x; un(); draw(); } } });
+    sl.pout = api.slider({ id: 'mj-proton-motive-force-pout', label: '막 사이 공간(엽록체에서는 루멘) pH', min: 4.5, max: 8.5, step: 0.01, value: st.pout, format: function (x) { return x.toFixed(2); }, onInput: function (x) { if (!lock) { st.pout = x; un(); draw(); } } });
     sl.c = api.slider({ id: 'mj-proton-motive-force-c', label: 'c 고리 소단위 수', min: 8, max: 15, step: 1, value: st.c, format: function (x) { return String(x); }, onInput: function (x) { if (!lock) { st.c = x; un(); draw(); } } });
     sl.lr = api.slider({ id: 'mj-proton-motive-force-ratio', label: '[ATP]/([ADP][Pᵢ]) (M⁻¹)', min: -1, max: 8, step: 0.01, value: st.lr, format: function (x) { return '10^' + x.toFixed(2); }, onInput: function (x) { if (!lock) { st.lr = x; un(); draw(); } } });
 
@@ -85,22 +85,24 @@ Sims.register('mj-proton-motive-force', {
         ctx.fillStyle = col; ctx.fillRect(bx, Math.min(ya, yb), bw, Math.abs(yb - ya));
         if (Math.abs(yb - ya) > 14) { ctx.fillStyle = T.figPaper; ctx.font = '600 11px ' + T.fontBody; ctx.textAlign = 'center'; ctx.fillText(lab, bx + bw / 2, (ya + yb) / 2 + 4); }
       }
+      ctx.save(); ctx.beginPath(); ctx.rect(A.x, top, A.w, bot - top); ctx.clip();   // 눈금 밖으로 나간 막대는 잘라 낸다
       seg(0, st.psi, T.figBlue, 'Δψ');
       seg(st.psi, st.psi + r.pH, T.figTeal, 'pH 항');
+      ctx.restore();
       // Δp 표시
-      var yp = Y(Math.max(vmin, r.dp));
+      var out = r.dp < vmin || r.dp > vmax;
+      var yp = Y(Math.max(vmin, Math.min(vmax, r.dp)));
+      var md = -r.minDp, ym = Y(md), near = md >= vmin && Math.abs(ym - yp) < 16;
       ctx.strokeStyle = T.figInk; ctx.lineWidth = 2.5; ctx.beginPath(); ctx.moveTo(bx - 8, yp); ctx.lineTo(bx + bw + 8, yp); ctx.stroke();
       ctx.font = '600 12px ' + T.fontMono; ctx.fillStyle = T.figInk; ctx.textAlign = 'left';
       var lx = bx + bw + 14;
-      ctx.fillText('Δp ' + v3(r.dp), lx, yp + 4);
+      ctx.fillText('Δp ' + v3(r.dp) + (out ? ' (눈금 밖)' : ''), lx, near ? yp - 6 : yp + 4);
       // 최소 Δp 선
-      var md = -r.minDp;
       if (md >= vmin) {
-        var ym = Y(md);
         ctx.strokeStyle = T.figRed; ctx.lineWidth = 1.6; ctx.setLineDash([6, 4]);
         ctx.beginPath(); ctx.moveTo(x0, ym); ctx.lineTo(A.x + A.w - 8, ym); ctx.stroke(); ctx.setLineDash([]);
         ctx.fillStyle = T.figRed; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'right';
-        ctx.fillText('합성에 필요한 최소 Δp ' + v3(md), A.x + A.w - 8, ym + (Math.abs(ym - yp) < 16 ? 16 : -5));
+        ctx.fillText('합성에 필요한 최소 Δp ' + v3(md), A.x + A.w - 8, ym + (near ? 16 : -5));
       } else {
         ctx.fillStyle = T.figRed; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'right';
         ctx.fillText('최소 Δp ' + v3(md) + ' (눈금 밖)', A.x + A.w - 8, bot + 18);
@@ -138,7 +140,7 @@ Sims.register('mj-proton-motive-force', {
         ctx.fillText('H⁺/ATP = c/3' + (st.tr ? ' + 1' : '') + ' = ' + st.c + '/3' + (st.tr ? ' + 1' : '') + ' = ' + r.n.toFixed(2), gx, gy + 178);
         ctx.fillText('최소 |Δp| = ΔG_ATP ÷ (H⁺ 수 × F) = ' + r.minDp.toFixed(3) + ' V', gx, gy + 196);
       }
-      rP.set(v3(r.dp) + ' (ΔpH ' + r.dpH.toFixed(2) + ')');
+      rP.set(v3(r.dp) + ' (ΔpH ' + (r.dpH < -0.005 ? '−' : '') + Math.abs(r.dpH).toFixed(2) + ')');
       rG.set((r.gH < 0 ? '−' : '') + Math.abs(r.gH).toFixed(1) + ' kJ/mol');
       rN.set(r.n.toFixed(2) + '개');
       rA.set(r.dgA.toFixed(1) + ' kJ/mol');
