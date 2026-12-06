@@ -161,7 +161,7 @@ Sims.register('mj-helix-sheet-3d', {
     }
     var hits = [];
     var sc = api.scene3d({
-      yaw: 0.25, pitch: 0.35, dist: 60, scale: 0.032, label: 'α 나선 또는 β 병풍의 주사슬 입체 모형과 수소 결합',
+      yaw: 0.25, pitch: 0.35, dist: 60, scale: 0.056, label: 'α 나선 또는 β 병풍의 주사슬 입체 모형과 수소 결합',
       aspect: function (w) { return w < 560 ? 1.0 : 0.5; },
       draw: function (g, T, S) {
         var md = model(), res = md.res, sel = res[st.sel], helix = st.mode === 'helix';
@@ -207,8 +207,8 @@ Sims.register('mj-helix-sheet-3d', {
         });
         // 끝 표시
         if (helix) {
-          g.text(M(vadd(res[0].N, [-1.2, 0, 0])), 'N-말단', { size: 12, bold: true, color: T.figInk });
-          g.text(M(vadd(res[NR - 1].C, [1.6, 0, 0])), 'C-말단', { size: 12, bold: true, color: T.figInk });
+          g.text(M(vadd(res[0].N, [-3.0, 0, 0])), 'N-말단', { size: 12, bold: true, color: T.figInk });
+          g.text(M(vadd(res[NR - 1].C, [3.2, 0, 0])), 'C-말단', { size: 12, bold: true, color: T.figInk });
         } else {
           [0, 1, 2].forEach(function (k) {
             var a = res[k * NS], b = res[k * NS + NS - 1], dir = vnorm(vsub(b.CA, a.CA));
