@@ -233,7 +233,7 @@ Sims.register('mj-helix-sheet-3d', {
               var b0 = vadd(vadd(ax.c, vmul(ax.d, proj[1])), off), b1 = vadd(b0, vmul(ax.d, pitch));
               g.line(M(b0), M(b1), T.figViolet, { width: 2 });
               [b0, b1].forEach(function (b) { g.line(M(vadd(b, vmul(off, 0.12))), M(vsub(b, vmul(off, 0.12))), T.figViolet, { width: 2 }); });
-              g.text(M(vmul(vadd(b0, b1), 0.5)), '피치 ' + (pitch / 10).toFixed(2) + ' nm', { size: 12, bold: true, color: T.figViolet, dy: S.w < 560 ? 0 : 14, dx: S.w < 560 ? 52 : 0 });
+              g.text(M(vmul(vadd(b0, b1), 0.5)), '피치 ' + (pitch / 10).toFixed(2) + ' nm', { size: 12, bold: true, color: T.figViolet, dy: S.w < 560 ? 0 : -12, dx: S.w < 560 ? 52 : 0 });
             }
             if (st.dip && (si === 0 || st.pro)) {
               var r0 = vadd(a0, vmul(ax.d, -1.0)), r1 = vadd(a1, vmul(ax.d, 1.0));
@@ -243,9 +243,9 @@ Sims.register('mj-helix-sheet-3d', {
           });
           if (st.dip) {
             var first = res[0].CA, last = res[NR - 1].CA;
-            var up = [0, 6.2, 0];
+            var up = [0, 4.6, 0];
             g.arrow(M(vadd(last, up)), M(vadd(first, up)), T.figAmber, { width: 3, head: 11 });
-            g.text(M(vadd(vmul(vadd(first, last), 0.5), [0, 7.4, 0])), '나선 쌍극자 (− → +)', { size: 12, bold: true, color: T.figAmber });
+            g.text(M(vadd(vmul(vadd(first, last), 0.5), [0, 5.8, 0])), '나선 쌍극자 (− → +)', { size: 12, bold: true, color: T.figAmber });
           }
         }
       },
