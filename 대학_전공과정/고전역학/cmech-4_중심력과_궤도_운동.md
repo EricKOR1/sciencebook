@@ -182,7 +182,7 @@ $$
 \mathbf{R} = \frac{m_1\mathbf{r}_1 + m_2\mathbf{r}_2}{M}, \qquad \mathbf{r} = \mathbf{r}_1 - \mathbf{r}_2, \qquad M = m_1 + m_2
 $$
 
-거꾸로 풀면 $\mathbf{r}_1 = \mathbf{R} + \dfrac{m_2}{M}\mathbf{r}$, $\mathbf{r}_2 = \mathbf{R} - \dfrac{m_1}{M}\mathbf{r}$이다. 이것을 운동 에너지에 넣으면 교차항 $\dot{\mathbf{R}}\cdot\dot{\mathbf{r}}$의 계수가 $m_1m_2/M - m_2m_1/M = 0$이 되어 사라진다.
+거꾸로 풀면 $\mathbf{r}_1 = \mathbf{R} + \dfrac{m_2}{M}\mathbf{r}$, $\mathbf{r}_2 = \mathbf{R} - \dfrac{m_1}{M}\mathbf{r}$이다. 이것을 운동 에너지 $T$(일반물리학의 $K$와 같은 양이다. 이 단원의 다른 곳에서 $T$는 주기를 뜻한다)에 넣으면 교차항 $\dot{\mathbf{R}}\cdot\dot{\mathbf{r}}$의 계수가 $m_1m_2/M - m_2m_1/M = 0$이 되어 사라진다.
 
 $$
 \begin{aligned}
@@ -339,7 +339,7 @@ $$
 원심 퍼텐셜은 각 방향 운동 에너지 $\tfrac12\mu r^2\dot{\phi}^2$을 $L$로 바꿔 쓴 것이다. $L$이 일정하므로 중심에 가까워질수록 각 운동 에너지가 $1/r^2$로 커져야 하고, 그만큼 지름 방향 운동 에너지가 줄어든다. 이것이 각운동량을 가진 입자가 중심에 쉽게 떨어지지 못하는 까닭이다.
 
 > [!WARNING]
-> 원심 퍼텐셜을 라그랑지안에 **먼저** 넣어 $\mathcal{L}' = \tfrac12\mu\dot{r}^2 - U_\text{eff}$로 쓰면 부호가 틀린 방정식이 나온다. $\dot{\phi}$를 $L$로 바꾸는 일은 운동 방정식(또는 에너지)을 세운 **뒤에** 해야 한다. 라그랑지안 안에서 $\tfrac12\mu r^2\dot{\phi}^2 = L^2/2\mu r^2$으로 바꾸면 그 항이 $-U_\text{eff}$가 아니라 $+L^2/2\mu r^2$로 들어가기 때문이다(해밀턴 역학의 라우스 방법이 이 문제를 바르게 다룬다).
+> $\dot{\phi}$를 $L$로 바꾸는 일은 운동 방정식(또는 에너지)을 세운 **뒤에** 해야 한다. 라그랑지안 안에서 **먼저** $\tfrac12\mu r^2\dot{\phi}^2 = L^2/2\mu r^2$으로 바꾸면 $\mathcal{L}' = \tfrac12\mu\dot{r}^2 + \dfrac{L^2}{2\mu r^2} - U(r)$가 되어, 원심 항이 $-U_\text{eff}$에 들어 있을 때와 반대 부호로 들어간다. 여기서 나오는 $\mu\ddot{r} = -U'(r) - L^2/\mu r^3$은 원심 항의 부호가 틀린 방정식이다(원심 장벽이 인력처럼 작용한다). $\mathcal{L}$에서 $\dot{\phi}$는 $r$과 독립인 변수인데, $\dot{\phi} = L/\mu r^2$으로 바꾼 뒤 $r$로 미분하면 그 $r$ 의존이 잘못 끼어들기 때문이다. 바른 1차원 라그랑지안은 원심 항의 부호를 뒤집은 $\tfrac12\mu\dot{r}^2 - U_\text{eff}$이다(해밀턴 역학의 라우스 방법이 이 부호 처리를 체계적으로 해 준다).
 
 #### 전환점과 궤도의 분류
 
@@ -541,7 +541,10 @@ $$
 수학 도구 4에서 익힌 대로 일반해는 특수해(상수)와 제차해의 합이다. 근점 방향을 $\phi = 0$으로 잡으면
 
 $$
-u(\phi) = \frac{\mu k}{L^2}\left(1 + e\cos\phi\right) \quad\Longrightarrow\quad r(\phi) = \frac{p}{1 + e\cos\phi}, \qquad p = \frac{L^2}{\mu k}
+\begin{aligned}
+u(\phi) &= \frac{\mu k}{L^2}\left(1 + e\cos\phi\right) \\
+\Longrightarrow\quad r(\phi) &= \frac{p}{1 + e\cos\phi}, \qquad p = \frac{L^2}{\mu k}
+\end{aligned}
 $$
 
 이다. 디딤돌 2의 원뿔 곡선이 그대로 나왔다. 힘의 중심(질량 중심)이 **초점**에 있고, 반통경 $p$는 각운동량만으로 정해지며 ③의 원 궤도 반지름 $r_0$와 같다. 적분 상수 $e \ge 0$은 아직 정해지지 않았다.
@@ -551,7 +554,11 @@ $$
 근점($\phi = 0$, $r_\text{근} = p/(1+e)$)에서 $\dot{r} = 0$이므로 에너지는 유효 퍼텐셜 값과 같다.
 
 $$
-E = \frac{L^2}{2\mu r_\text{근}^2} - \frac{k}{r_\text{근}} = \frac{\mu k^2}{2L^2}\left[(1+e)^2 - 2(1+e)\right] = \frac{\mu k^2}{2L^2}(e^2 - 1)
+\begin{aligned}
+E &= \frac{L^2}{2\mu r_\text{근}^2} - \frac{k}{r_\text{근}} \\
+&= \frac{\mu k^2}{2L^2}\left[(1+e)^2 - 2(1+e)\right] \\
+&= \frac{\mu k^2}{2L^2}(e^2 - 1)
+\end{aligned}
 $$
 
 따라서
@@ -599,7 +606,10 @@ $$
 ($\mathbf{p} = \mu\dot{\mathbf{r}}$). 시간 미분을 계산하면 $\dot{\mathbf{p}} = -k\hat{\mathbf{r}}/r^2$, $\dot{\mathbf{L}} = 0$이므로
 
 $$
-\frac{d}{dt}(\mathbf{p}\times\mathbf{L}) = -\frac{k}{r^2}\hat{\mathbf{r}}\times(\mu r^2\,\hat{\mathbf{r}}\times\dot{\hat{\mathbf{r}}}) = \mu k\,\dot{\hat{\mathbf{r}}}
+\begin{aligned}
+\frac{d}{dt}(\mathbf{p}\times\mathbf{L}) &= -\frac{k}{r^2}\hat{\mathbf{r}}\times(\mu r^2\,\hat{\mathbf{r}}\times\dot{\hat{\mathbf{r}}}) \\
+&= \mu k\,\dot{\hat{\mathbf{r}}}
+\end{aligned}
 $$
 
 (벡터 삼중곱 $\hat{\mathbf{r}}\times(\hat{\mathbf{r}}\times\dot{\hat{\mathbf{r}}}) = -\dot{\hat{\mathbf{r}}}$, $\hat{\mathbf{r}}\cdot\dot{\hat{\mathbf{r}}} = 0$ 이용)이고, 이것이 둘째 항의 미분 $\mu k\dot{\hat{\mathbf{r}}}$와 정확히 상쇄되어 $d\mathbf{A}/dt = 0$이다. 이 상쇄는 힘이 **정확히** $1/r^2$일 때만 일어난다.
@@ -741,7 +751,10 @@ $$
 에너지 식을 $\dot{r}$에 대해 쓰고 $E = -k/2a$, $L^2 = \mu ka(1 - e^2)$(⑤의 $p = a(1 - e^2)$)을 넣는다.
 
 $$
-\dot{r}^2 = \frac{2}{\mu}\left(E + \frac{k}{r} - \frac{L^2}{2\mu r^2}\right) = \frac{k}{\mu ar^2}\left[a^2e^2 - (r - a)^2\right]
+\begin{aligned}
+\dot{r}^2 &= \frac{2}{\mu}\left(E + \frac{k}{r} - \frac{L^2}{2\mu r^2}\right) \\
+&= \frac{k}{\mu ar^2}\left[a^2e^2 - (r - a)^2\right]
+\end{aligned}
 $$
 
 여기에 $r - a = -ae\cos\psi$를 넣으면 대괄호가 $a^2e^2\sin^2\psi$, 좌변이 $a^2e^2\sin^2\psi\,\dot{\psi}^2$이 되어
@@ -773,16 +786,7 @@ $$
 - (1) $\tan\dfrac{\psi}{2} = \sqrt{\dfrac{0.4}{1.6}}\tan 45° = 0.5$, $\psi = 0.9273\ \mathrm{rad}$(53.1°)
   - $\mathcal{M} = 0.9273 - 0.60\sin(0.9273) = 0.9273 - 0.480 = 0.4473$
   - $t/T = \mathcal{M}/2\pi = 0.0712$. 궤도의 한 사분면(90°)을 주기의 7 %만에 지난다.
-- (2) $\mathcal{M} = \pi/2 = 1.5708$. 뉴턴법을 $\psi_0 = \mathcal{M}$에서 시작하면
-
-| 반복 | $\psi_j$ (rad) |
-|---|---|
-| 0 | 1.5708 |
-| 1 | 2.1708 |
-| 2 | 2.0925 |
-| 3 | 2.0913 |
-| 4 | 2.0913 |
-
+- (2) $\mathcal{M} = \pi/2 = 1.5708$. 뉴턴법을 $\psi_0 = \mathcal{M}$에서 시작하면 $\psi_j$(rad)는 $1.5708 \to 2.1708 \to 2.0925 \to 2.0913 \to 2.0913$으로 세 번 만에 수렴한다.
   - $\psi = 2.0913$에서 $r/a = 1 - 0.6\cos(2.0913) = 1.298$, $\tan\dfrac{\phi}{2} = 2\tan(1.0457)$에서 $\phi = 147.7°$
 
 **의미** 시간의 4분의 1이 지났을 때 행성은 이미 궤도를 148°나 돌았다. 근일점 근처를 빠르게 지나고 나머지 대부분의 시간은 원일점 쪽에서 느리게 보낸다. 넓이 속도 일정이 이 비대칭을 만든다.
@@ -817,7 +821,7 @@ $E \ge 0$이 되면 궤도가 열린다(⑤). 거리 $r$에서의 탈출 속도�
 
 #### 호만 전이 궤도
 
-반지름 $r_1$인 원 궤도에서 $r_2$($> r_1$)인 원 궤도로 옮기는 가장 연료가 적게 드는(두 번 분사 중) 방법은, 두 원에 동시에 접하는 타원(근점 $r_1$, 원점 $r_2$)을 반 바퀴 도는 것이다. 이것을 **호만 전이 궤도(Hohmann transfer orbit)** 라 한다.
+반지름 $r_1$인 원 궤도에서 $r_2$($> r_1$)인 원 궤도로 옮기는 가장 연료가 적게 드는(두 번 분사 중. 반지름 비 $r_2/r_1$이 약 12보다 크면 세 번 분사하는 길이 더 적게 든다) 방법은, 두 원에 동시에 접하는 타원(근점 $r_1$, 원점 $r_2$)을 반 바퀴 도는 것이다. 이것을 **호만 전이 궤도(Hohmann transfer orbit)** 라 한다.
 
 <!-- 그림 요청: 호만 전이 궤도 도식. 태양을 중심으로 반지름 1(지구 궤도)과 1.524(화성 궤도)인 원 두 개, 두 원에 접하는 전이 타원(근일점 1 at 오른쪽, 원일점 1.524 at 왼쪽)의 위쪽 절반을 굵은 실선으로 그린다. 출발점(근일점)에 Δv₁ 화살표(진행 방향), 도착점(원일점)에 Δv₂ 화살표. 출발 순간의 지구 위치(근일점)와 화성 위치(태양에서 본 각이 지구보다 44° 앞선 곳), 도착 순간 화성의 위치(원일점)를 표시하고 비행 시간 "약 259일"을 적는다. -->
 
@@ -843,7 +847,7 @@ $$
 - (2) $a_t = 1.262\ \mathrm{AU}$, $t_H = \pi\sqrt{a_t^3/GM} = 2.24\times10^7\ \mathrm{s} \approx 259$일
 - (3) 화성의 공전 주기 $T_M = 1.524^{3/2} = 1.881$년 동안 360° 돌므로, 259일 동안 $360°\times\dfrac{259}{687} = 135.6°$ 돈다. 도착 때 화성이 탐사선과 같은 곳(출발점 반대편, 180°)에 있으려면 출발 때 $180° - 135.6° = 44.4°$ 앞서 있어야 한다.
 
-**의미** 이 배치는 지구와 화성의 회합 주기(약 780일, 약 2년 2개월)마다 한 번 돌아온다. 화성 탐사선이 약 26개월 간격으로 몰려 발사되는 까닭이다. 실제 비행에서는 지구 중력권을 벗어나는 데도 속도가 필요하다. 고도 300 km 원 궤도에서 출발해 지구 영향권 밖에서 $v_\infty = 2.95\ \mathrm{km/s}$가 남으려면 $\sqrt{v_\infty^2 + v_\text{탈출}^2} - v_\text{원} = \sqrt{2.95^2 + 10.93^2} - 7.73 = 3.59\ \mathrm{km/s}$를 더해야 한다. 깊은 중력 우물 바닥에서 분사하면 $v_\infty$를 얻는 데 드는 추가 속도가 $v_\infty$보다 오히려 작다는 점(**오베르트 효과**)도 이 계산에 들어 있다.
+**의미** 이 배치는 지구와 화성의 회합 주기(약 780일, 약 2년 2개월)마다 한 번 돌아온다. 화성 탐사선이 약 26개월 간격으로 몰려 발사되는 까닭이다. 실제 비행에서는 지구 중력권을 벗어나는 데도 속도가 필요하다. 고도 300 km 원 궤도에서 출발해 지구 영향권 밖에서 $v_\infty = 2.95\ \mathrm{km/s}$가 남으려면 $\sqrt{v_\infty^2 + v_\text{탈출}^2} - v_\text{원} = \sqrt{2.95^2 + 10.93^2} - 7.73 = 3.59\ \mathrm{km/s}$를 더해야 한다. 이 가운데 겨우 탈출하는 데($v_\infty = 0$) 드는 몫이 $10.93 - 7.73 = 3.20\ \mathrm{km/s}$이므로, $v_\infty = 2.95\ \mathrm{km/s}$를 남기는 데 드는 추가분은 $0.39\ \mathrm{km/s}$뿐이다. 깊은 중력 우물 바닥에서 분사하면 $v_\infty$를 얻는 데 드는 추가 속도가 $v_\infty$보다 훨씬 작다는 점(**오베르트 효과**)이 이 계산에 들어 있다.
 
 #### 중력 도움 항법
 
@@ -892,7 +896,10 @@ $\mathbf{v}_{\infty}$의 방향이 바뀌므로 태양 기준틀의 속력은 �
 ③에서 안정한 원 궤도 근처의 궤도는 지름 방향으로 각진동수 $\omega_r$로 흔들리면서 각 방향으로 $\omega_\phi$로 돈다는 것을 보았다. 근점에서 다음 근점까지(지름 방향 진동 한 번, 시간 $2\pi/\omega_r$) 궤도가 도는 각은
 
 $$
-\Phi = \omega_\phi\cdot\frac{2\pi}{\omega_r} = \frac{2\pi}{\beta}, \qquad \beta = \sqrt{3 + \left.\frac{d\ln f}{d\ln r}\right|_{r_0}}
+\begin{aligned}
+\Phi &= \omega_\phi\cdot\frac{2\pi}{\omega_r} = \frac{2\pi}{\beta} \\
+\beta &= \sqrt{3 + \left.\frac{d\ln f}{d\ln r}\right|_{r_0}}
+\end{aligned}
 $$
 
 이고, 근점에서 원점까지의 근점 사이 각은 $\Delta\phi = \pi/\beta$이다. $\Phi = 2\pi$이면 궤도는 한 바퀴마다 닫히고, $\Phi$가 $2\pi$의 유리수배이면 몇 바퀴 뒤에 닫히며, 무리수배이면 결코 닫히지 않고 고리 영역을 빽빽이 채우는 **꽃잎꼴(rosette)** 이 된다.
@@ -931,10 +938,10 @@ $\beta < 1$이면 근점이 공전 방향으로 나아가고($\delta > 0$), $\be
 **(가) $1/r^3$ 퍼텐셜 섭동** $U = -\dfrac{k}{r} - \dfrac{h}{r^3}$($h$ 작음)이면 $f = \dfrac{k}{r^2} + \dfrac{3h}{r^4}$이고, $\epsilon = h/kr_0^2 \ll 1$로 두면
 
 $$
-\frac{d\ln f}{d\ln r} = \frac{-2 - 12\epsilon}{1 + 3\epsilon} \approx -2 - 6\epsilon, \qquad \beta \approx 1 - 3\epsilon
+\frac{d\ln f}{d\ln r} = \frac{-2 - 12\epsilon}{1 + 3\epsilon} \approx -2 - 6\epsilon
 $$
 
-이므로 한 바퀴당
+이고 $\beta \approx 1 - 3\epsilon$이므로 한 바퀴당
 
 $$
 \delta \approx 6\pi\epsilon = \frac{6\pi h}{kr_0^2}
@@ -1297,7 +1304,7 @@ $F = -\dfrac{L^2u^2}{\mu}(u'' + u) = -\dfrac{3aL^2}{\mu}u^4$. $n = -4 < -3$이�
 
 **정답** 지구 약 3.8″/세기(수성의 약 1/11)
 
-$\delta = \dfrac{6\pi(1.327\times10^{20})}{(2.998\times10^8)^2(1.496\times10^{11})(1 - 0.0167^2)} = 1.86\times10^{-8}\ \mathrm{rad}$, 한 세기 100바퀴이므로 $1.86\times10^{-6}\ \mathrm{rad} = 3.8''$.
+$\delta = \dfrac{6\pi(1.327\times10^{20})}{(2.998\times10^8)^2(1.496\times10^{11})(1 - 0.0167^2)} = 1.86\times10^{-7}\ \mathrm{rad}$, 한 세기 100바퀴이므로 $1.86\times10^{-5}\ \mathrm{rad} = 3.8''$.
 수성이 유리한 까닭: ① 태양에 가까워(작은 $a$) 한 바퀴당 효과가 크다($\delta \propto 1/a$) ② 공전 주기가 짧아 한 세기에 도는 횟수가 많다(약 415바퀴, $\propto a^{-3/2}$) ③ 이심률이 커서(0.21) 근일점의 방향을 정확히 정할 수 있다. 지구는 이심률이 작아 근일점 방향 자체를 정밀하게 재기 어렵다.
 먼저 해야 할 일: 다른 행성들의 섭동에 의한 근일점 이동(수성은 약 530″/세기)과 관측 기준틀(춘분점의 세차)에 의한 겉보기 이동을 뉴턴 역학으로 정밀하게 계산해 빼야 한다. 그 나머지가 상대론과 비교할 값이다.
 
@@ -1392,7 +1399,7 @@ $\delta = \dfrac{6\pi(1.327\times10^{20})}{(2.998\times10^8)^2(1.496\times10^{11
 $u'' + \gamma^2u = \dfrac{\mu k}{L^2}$, $\gamma^2 = 1 + \dfrac{2\mu c}{L^2}$. 해는 $u = \dfrac{\mu k}{\gamma^2L^2}(1 + e\cos\gamma\phi)$, 즉 $\tilde{p} = \gamma^2L^2/\mu k$.
 (2) 근점에서 다음 근점까지 $\gamma\Phi = 2\pi$, $\Phi = 2\pi/\gamma$. $\delta = 2\pi(1/\gamma - 1) \approx -2\pi\mu c/L^2$. $c < 0$(추가 인력)이면 $\gamma < 1$, $\delta > 0$으로 근점이 앞으로 나아간다. $c > 0$이면 뒤로 물러난다.
 (3) 인력의 크기 $f = k/r^2 - 2c/r^3$에서 $\beta^2 = 3 + \dfrac{d\ln f}{d\ln r} = \dfrac{kr}{kr - 2c}$. 원 궤도 조건 $L^2 = \mu r_0^3f(r_0) = \mu(kr_0 - 2c)$을 (1)의 $\gamma^2$에 넣으면 $\gamma^2 = 1 + \dfrac{2c}{kr_0 - 2c} = \dfrac{kr_0}{kr_0 - 2c} = \beta^2$. 그런데 (1)의 결과는 이심률 $e$에 무관하므로 거의 원 궤도의 근사식이 모든 속박 궤도에서 정확하다. (이 퍼텐셜에서는 원심 항과 같은 꼴의 섭동이 $L^2$을 $L^2 + 2\mu c$로 바꾼 것과 같기 때문이다.)
-(4) $\mu c/L^2 = c/kp$($L^2 = \mu kp$, 1차 근사)이므로 $c/kp = -\delta/2\pi = -5.02\times10^{-7}/2\pi = -8.0\times10^{-8}$. 이런 섭동은 근일점 이동만으로는 일반 상대론($1/r^3$ 항)과 구별되지 않는다. 그러나 $\delta$의 $a$, $e$ 의존성이 다르므로 여러 행성의 자료로 가를 수 있다.
+(4) $\mu c/L^2 = c/kp$($L^2 = \mu kp$, 1차 근사)이므로 $c/kp = -\delta/2\pi = -5.02\times10^{-7}/2\pi = -8.0\times10^{-8}$. 이런 섭동은 근일점 이동만으로는 일반 상대론($1/r^3$ 항)과 구별되지 않는다. $c \propto m$(행성 질량)으로 두면 $\delta = -2\pi c/kp \propto 1/p = 1/a(1-e^2)$로 $a$, $e$ 의존성까지 일반 상대론과 같아서, 여러 행성의 근일점 이동을 모아도 1차에서는 가를 수 없다(예제 12의 지수 수정은 $\delta$가 궤도에 무관해 가를 수 있었던 것과 대조된다). 일반 상대론을 가려낸 것은 빛의 휨·신호 지연처럼 궤도 세차가 아닌 다른 시험이다.
 
 **채점 포인트** ① 비네 방정식에서 $u$에 비례하는 항을 왼쪽으로 옮겨 $\gamma^2$ 도출 ② $\delta$와 부호 해석 ③ $\beta^2 = \gamma^2$ 확인과 정확성의 이유 ④ 수치와 해석
 
@@ -1409,6 +1416,7 @@ $u'' + \gamma^2u = \dfrac{\mu k}{L^2}$, $\gamma^2 = 1 + \dfrac{2\mu c}{L^2}$. �
 (1) 출발점(1 AU)은 속도가 0인 원일점이고, 근일점 거리는 $a(1 - e) \to 0$이다. $2a = R + 0$이므로 $a = R/2$.
 
 <!-- 그림 요청: 태양을 한 초점으로 하고 원일점이 1 AU인 타원을 이심률 0.6, 0.9, 0.99로 세 개 겹쳐 그려, 이심률이 1에 가까워질수록 타원이 태양과 출발점을 잇는 선분(길이 1 AU)으로 납작해지는 모습. 각 타원의 긴반지름 a = 1/(1 + e) AU(0.625, 0.526, 0.503 AU)를 적고, e → 1에서 a → 0.5 AU임을 표시한다. -->
+
 (2) 원일점에서 근일점(태양 중심)까지는 반 주기이다. $t = \dfrac12T(a = R/2) = \dfrac12\cdot2\pi\sqrt{\dfrac{(R/2)^3}{GM}} = \dfrac{T_\oplus}{2}\left(\dfrac12\right)^{3/2} = \dfrac{T_\oplus}{4\sqrt2}$
 $t = 365.25/5.657 = 64.6$일
 (3) 케플러 방정식과 제3법칙은 $L \to 0$의 극한까지 연속이며, 주기는 $e$에 무관하게 $a$만으로 정해지므로 $e \to 1$의 극한에서도 같은 값을 준다. 에너지 식 $\tfrac12\dot{r}^2 = GM(1/r - 1/R)$을 직접 적분해도 같은 결과($t = \pi\sqrt{R^3/8GM}$)가 나온다. 실제로는 태양 표면(반지름 0.0047 AU)에 닿는 순간 끝나지만, 마지막 구간은 속력이 매우 커서 시간 차이는 1시간 미만이다.

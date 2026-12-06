@@ -142,9 +142,9 @@ $$
 > [!IMPORTANT]
 > **이 단원의 푸리에 변환 약속**
 > $$
-> \tilde f(\omega) = \int_{-\infty}^{\infty}f(t)\,e^{i\omega t}\,dt, \qquad f(t) = \frac{1}{2\pi}\int_{-\infty}^{\infty}\tilde f(\omega)\,e^{-i\omega t}\,d\omega
+> \begin{aligned} \tilde f(\omega) &= \int_{-\infty}^{\infty}f(t)\,e^{i\omega t}\,dt \\ f(t) &= \frac{1}{2\pi}\int_{-\infty}^{\infty}\tilde f(\omega)\,e^{-i\omega t}\,d\omega \end{aligned}
 > $$
-> 수학 도구 6의 약속에서 $\omega \to -\omega$로 바꾼 것이다. 이 약속에서 $d/dt \to -i\omega$이고, 진행파는 $e^{i(kx - \omega t)}$이다.
+> 수학 도구 6의 약속에서 $\omega \to -\omega$로 바꾼 것이다($\tilde f(\omega) = F(-\omega)$). 이 약속에서 $d/dt \to -i\omega$(수학 도구 6에서는 $+i\omega$)이고, 진행파는 $e^{i(kx - \omega t)}$이다. 그래서 수학 도구 6의 결과를 옮길 때는 $\omega$의 부호, 곧 $i$의 부호를 바꾼다. 예를 들어 인과적 응답 함수의 극은 이 약속에서 **아래쪽** 반평면에, 수학 도구 6의 약속에서는 위쪽 반평면에 놓인다. 공간 변환은 수학 도구 6과 같이 $\tilde f(k) = \int f(x)e^{-ikx}dx$로 쓴다.
 
 **짧은 예** $f(t) = \Theta(t)e^{-\gamma t}$이면 $\tilde f(\omega) = \int_0^\infty e^{-(\gamma - i\omega)t}dt = \dfrac{1}{\gamma - i\omega} = \dfrac{i}{\omega + i\gamma}$. 분모가 0이 되는 점(극) $\omega = -i\gamma$가 **아래쪽 반평면**에 있다. STEP 3 ⑦에서 이것이 인과율의 표시임을 본다.
 
@@ -171,7 +171,7 @@ $$
 3. 두 결과의 실수부와 허수부를 같게 놓으면
 
 $$
-\boxed{\;\frac{\partial u}{\partial x} = \frac{\partial v}{\partial y}, \qquad \frac{\partial u}{\partial y} = -\frac{\partial v}{\partial x}\;}
+\boxed{\;\begin{aligned} \frac{\partial u}{\partial x} &= \frac{\partial v}{\partial y} \\ \frac{\partial u}{\partial y} &= -\frac{\partial v}{\partial x} \end{aligned}\;}
 $$
 
 이것이 **코시–리만 조건(Cauchy–Riemann equations)** 이다. 거꾸로 $u$, $v$의 편도함수가 연속이고 이 조건을 만족하면 모든 방향의 극한이 같다(엄밀한 증명은 생략한다). 어떤 영역의 모든 점에서 미분 가능한 함수를 그 영역에서 **해석적(analytic)** 이라 하고, 해석성이 깨지는 점을 **특이점(singularity)** 이라 한다.
@@ -191,7 +191,7 @@ $\lvert z\rvert^2$은 $x$, $y$의 함수로는 아주 매끄럽지만 복소 미
 코시–리만 조건의 첫 식을 $x$로, 둘째 식을 $y$로 미분해 더하면 교차 미분이 상쇄된다(수학 도구 1 '교차 미분의 같음').
 
 $$
-\frac{\partial^2u}{\partial x^2} + \frac{\partial^2u}{\partial y^2} = \frac{\partial^2v}{\partial x\,\partial y} - \frac{\partial^2v}{\partial y\,\partial x} = 0
+\begin{aligned} \frac{\partial^2u}{\partial x^2} + \frac{\partial^2u}{\partial y^2} &= \frac{\partial^2v}{\partial x\,\partial y} - \frac{\partial^2v}{\partial y\,\partial x} \\ &= 0 \end{aligned}
 $$
 
 $v$도 마찬가지이다. **해석 함수의 실수부와 허수부는 모두 2차원 라플라스 방정식 $\nabla^2u = 0$의 해(조화 함수, harmonic function)** 이다. 그리고 $\nabla u\cdot\nabla v = u_xv_x + u_yv_y = u_xv_x - v_xu_x = 0$이므로 $u = $ 일정한 곡선과 $v = $ 일정한 곡선은 어디서나 **직교한다**. 조화 함수 $u$가 주어지면 코시–리만 조건을 적분해 짝 $v$(**조화 켤레**, harmonic conjugate)를 찾을 수 있다.
@@ -211,13 +211,13 @@ $v$도 마찬가지이다. **해석 함수의 실수부와 허수부는 모두 2
 #### 예제 1 — 조화 켤레 찾기와 모서리 흐름
 
 (1) $u = x^3 - 3xy^2$가 조화 함수임을 확인하고, 조화 켤레 $v$와 해석 함수 $f(z)$를 구하시오.
-(2) 직각 모서리(두 벽이 $x$축과 $y$축) 안의 비압축성 흐름의 복소 퍼텐셜이 $w = Az^2$, $A = 0.50\ \mathrm{s^{-1}}$이다. 속도는 $u_x - iu_y = dw/dz$로 주어진다. 점 $(1.0\ \mathrm{m}, 2.0\ \mathrm{m})$에서 흐름의 속도 성분과 속력을 구하시오.
+(2) 직각 모서리(두 벽이 $x$축과 $y$축) 안의 비압축성 흐름의 복소 퍼텐셜이 $w = Az^2$, $A = 0.50\ \mathrm{s^{-1}}$이다. 흐름의 속도 $(V_x, V_y)$는 $V_x - iV_y = dw/dz$로 주어진다. 점 $(1.0\ \mathrm{m}, 2.0\ \mathrm{m})$에서 흐름의 속도 성분과 속력을 구하시오.
 
 **풀이**
 (1) $u_{xx} = 6x$, $u_{yy} = -6x$이므로 $\nabla^2u = 0$. 코시–리만 조건 $v_y = u_x = 3x^2 - 3y^2$을 $y$로 적분하면 $v = 3x^2y - y^3 + g(x)$. 둘째 조건 $v_x = -u_y = 6xy$와 비교하면 $6xy + g'(x) = 6xy$, $g = $ 상수. 따라서 $v = 3x^2y - y^3$(상수 제외)이고 $f = u + iv = (x + iy)^3 = z^3$이다.
-(2) $dw/dz = 2Az = 2A(x + iy)$이므로 $u_x = 2Ax = 1.0\ \mathrm{m/s}$, $u_y = -2Ay = -2.0\ \mathrm{m/s}$. 속력 $\sqrt{1.0^2 + 2.0^2} = 2.2\ \mathrm{m/s}$.
+(2) $dw/dz = 2Az = 2A(x + iy)$이므로 $V_x = 2Ax = 1.0\ \mathrm{m/s}$, $V_y = -2Ay = -2.0\ \mathrm{m/s}$. 속력 $\sqrt{1.0^2 + 2.0^2} = 2.2\ \mathrm{m/s}$.
 
-**점검** 벽 $y = 0$ 위에서 $u_y = 0$, 벽 $x = 0$ 위에서 $u_x = 0$이다. 흐름이 벽을 뚫지 않는다는 경계 조건을 저절로 만족한다. 모서리 $z = 0$에서는 속력이 0인 정체점이다.
+**점검** 벽 $y = 0$ 위에서 $V_y = 0$, 벽 $x = 0$ 위에서 $V_x = 0$이다. 흐름이 벽을 뚫지 않는다는 경계 조건을 저절로 만족한다. 모서리 $z = 0$에서는 속력이 0인 정체점이다.
 
 #### ✔ 바로 확인
 
@@ -249,7 +249,7 @@ $$
 가장 중요한 계산은 원점을 중심으로 한 반지름 $R$인 원(반시계 방향) 위의 $z^n$ 적분이다. $z = Re^{i\theta}$, $dz = iRe^{i\theta}d\theta$로 두면
 
 $$
-\oint z^n\,dz = iR^{n+1}\int_0^{2\pi}e^{i(n+1)\theta}d\theta = \begin{cases} 2\pi i & (n = -1) \\ 0 & (n \ne -1,\ \text{정수}) \end{cases}
+\begin{aligned} \oint z^n\,dz &= iR^{n+1}\int_0^{2\pi}e^{i(n+1)\theta}d\theta \\ &= \begin{cases} 2\pi i & (n = -1) \\ 0 & (n \ne -1,\ \text{정수}) \end{cases} \end{aligned}
 $$
 
 $n \ne -1$이면 $e^{i(n+1)\theta}$가 정수 번 돌아 상쇄되고, $n = -1$일 때만 피적분 함수가 상수 1이 되어 $2\pi$가 쌓인다. 결과는 **반지름 $R$과 무관**하다. 이 한 줄이 이 단원 복소 적분의 거의 전부이다.
@@ -294,7 +294,7 @@ $$
 > [!IMPORTANT]
 > **코시 적분 공식(Cauchy integral formula)**
 > $$
-> f(a) = \frac{1}{2\pi i}\oint_C\frac{f(z)}{z - a}\,dz, \qquad f^{(n)}(a) = \frac{n!}{2\pi i}\oint_C\frac{f(z)}{(z - a)^{n+1}}\,dz
+> \begin{aligned} f(a) &= \frac{1}{2\pi i}\oint_C\frac{f(z)}{z - a}\,dz \\ f^{(n)}(a) &= \frac{n!}{2\pi i}\oint_C\frac{f(z)}{(z - a)^{n+1}}\,dz \end{aligned}
 > $$
 > 둘째 식은 첫 식을 $a$로 $n$번 미분해 얻는다.
 
@@ -345,7 +345,7 @@ $$
 특이점 $z_0$ 둘레에서는 테일러 급수가 안 되지만, 음의 거듭제곱을 허락하면 고리 모양 영역 $r_1 < \lvert z - z_0\rvert < r_2$에서 전개할 수 있다.
 
 $$
-f(z) = \sum_{n=-\infty}^{\infty}c_n(z - z_0)^n = \cdots + \frac{c_{-2}}{(z - z_0)^2} + \frac{c_{-1}}{z - z_0} + c_0 + c_1(z - z_0) + \cdots
+\begin{aligned} f(z) &= \sum_{n=-\infty}^{\infty}c_n(z - z_0)^n \\ &= \cdots + \frac{c_{-2}}{(z - z_0)^2} + \frac{c_{-1}}{z - z_0} + c_0 + c_1(z - z_0) + \cdots \end{aligned}
 $$
 
 이것이 **로랑 급수(Laurent series)** 이고, 음의 거듭제곱 부분을 **주요부**라 한다. 같은 함수라도 고리가 다르면 급수가 다르다(STEP 2 디딤돌 3).
@@ -378,15 +378,8 @@ $f(z) = \dfrac{1}{z(z - 2)}$에 대하여
 (3) $\oint_{\lvert z\rvert = 1}f\,dz$와 $\oint_{\lvert z\rvert = 3}f\,dz$를 구하시오.
 
 **풀이**
-(1) $\dfrac{1}{z - 2} = -\dfrac{1}{2}\sum_{n\ge0}\left(\dfrac{z}{2}\right)^n$이므로
-$$
-f = -\frac{1}{2z} - \frac14 - \frac{z}{8} - \frac{z^2}{16} - \cdots
-$$
-1차 극이고 $\mathrm{Res}(f, 0) = -\tfrac12$.
-(2) $\dfrac{1}{z - 2} = \dfrac{1}{z}\sum_{n\ge0}\left(\dfrac{2}{z}\right)^n$이므로
-$$
-f = \frac{1}{z^2} + \frac{2}{z^3} + \frac{4}{z^4} + \cdots
-$$
+(1) $\dfrac{1}{z - 2} = -\dfrac{1}{2}\sum_{n\ge0}\left(\dfrac{z}{2}\right)^n$이므로 $f = -\dfrac{1}{2z} - \dfrac14 - \dfrac{z}{8} - \cdots$. 1차 극이고 $\mathrm{Res}(f, 0) = -\tfrac12$.
+(2) $\dfrac{1}{z - 2} = \dfrac{1}{z}\sum_{n\ge0}\left(\dfrac{2}{z}\right)^n$이므로 $f = \dfrac{1}{z^2} + \dfrac{2}{z^3} + \dfrac{4}{z^4} + \cdots$.
 (3) $\lvert z\rvert = 1$ 안에는 $z = 0$만 있으므로 $2\pi i\cdot(-\tfrac12) = -\pi i$. $\lvert z\rvert = 3$에서는 (2)의 급수에 $1/z$ 항이 없으므로 0이다. 실제로 $z = 2$의 유수는 $+\tfrac12$이어서 두 유수가 상쇄된다.
 
 **의미** (2)의 급수가 $1/z^2$부터 시작한다는 것은 멀리서 보면 $f \approx 1/z^2$이라는 뜻이다. 큰 원 위의 적분은 $1/z$의 계수가 정하므로, 분모가 분자보다 2차 이상 높은 유리 함수는 모든 극을 감는 큰 원의 적분이 0이다(유수의 합이 0).
@@ -523,7 +516,7 @@ $$
 **의미** $\mu \to 0$이면 $\phi = 1/(4\pi r)$, 곧 쿨롱 퍼텐셜의 꼴이다. $\mu > 0$이면 거리 $1/\mu$ 너머에서 지수적으로 가려진다. 플라스마·전해질 속 전하의 가려막기(디바이 길이)와 핵력의 유카와 퍼텐셜이 이 꼴이고, 양자역학의 「산란 이론과 양자역학의 기초 문제」에서 보른 근사로 산란 단면적을 구할 때 바로 이 변환이 쓰인다. $q$ 공간의 극 $q = i\mu$의 위치가 실공간의 가려막기 길이를 정한다.
 
 > [!WARNING]
-> **극이 실수축 위에 있으면** 유수 정리를 그대로 쓸 수 없다. 경로가 특이점을 지나기 때문이다. 극 둘레를 반지름 $\epsilon$인 작은 반원으로 비켜 가면, 그 반원은 $\pm\pi i\,\mathrm{Res}$(유수의 절반)를 준다. 이렇게 얻은 실수축 적분을 **코시 주값** $\mathcal{P}\!\int$이라 한다. $\int_0^\infty\frac{\sin x}{x}dx = \frac{\pi}{2}$가 대표적인 예이다(문제 17). 물리에서는 극을 실수축에서 $\pm i\epsilon$만큼 밀어 놓고 계산한 뒤 $\epsilon \to 0$으로 보내는 방법을 많이 쓰며, 어느 쪽으로 미느냐가 물리적 조건(인과율, 나가는 파동)을 고른다(⑧).
+> **극이 실수축 위에 있으면** 유수 정리를 그대로 쓸 수 없다. 경로가 특이점을 지나기 때문이다. 극 둘레를 반지름 $\epsilon$인 작은 반원으로 비켜 가면, 그 반원은 $\pm\pi i\,\mathrm{Res}$(유수의 절반)를 준다. 이렇게 얻은 실수축 적분을 **코시 주값** $\mathcal{P}\!\int$이라 한다. $\int_0^\infty\frac{\sin x}{x}dx = \frac{\pi}{2}$가 대표적인 예이다(문제 16). 물리에서는 극을 실수축에서 $\pm i\epsilon$만큼 밀어 놓고 계산한 뒤 $\epsilon \to 0$으로 보내는 방법을 많이 쓰며, 어느 쪽으로 미느냐가 물리적 조건(인과율, 나가는 파동)을 고른다(⑧).
 
 #### ✔ 바로 확인
 
@@ -609,7 +602,7 @@ $H(s)$를 **전달 함수(transfer function)** 라 한다. 입력 $X$가 무엇�
 | 극의 허수부·실수부 | 감쇠 진동의 $\omega_\mathrm{d}$와 $\gamma$ |
 | $h(t) = \mathcal{L}^{-1}\{H\}$ | **충격 응답**: $x = \delta(t)$이면 $X = 1$, $Y = H$ |
 | $\mathcal{L}^{-1}\{H/s\}$ | 계단 응답: $x = \Theta(t)$ |
-| $H(-i\omega)$ | 진동수 응답: 사인꼴 구동의 정상 상태 진폭과 위상(수학 도구 6의 복소 진폭) |
+| $H(-i\omega)$ | 진동수 응답: 사인꼴 구동의 정상 상태 진폭과 위상($e^{i\omega t}$로 쓴 수학 도구 6의 복소 진폭은 $H(i\omega)$, 곧 이것의 켤레) |
 
 <!-- 그림 요청: s 평면의 극 위치와 충격 응답의 대응 도표. 가운데에 s 평면(가로축 Re s, 세로축 Im s, 범위 −3~+1, −3~+3)을 그리고 다섯 위치에 × 표: (−2, 0), (−0.5, ±2), (0, ±2), (+0.5, ±2), (−1, 0)·(−3, 0) 쌍. 각 × 표에서 화살표로 작은 시간 그래프를 잇는다: 지수 감쇠, 감쇠 진동, 일정 진폭 진동, 커지는 진동, 두 지수의 합. 왼쪽 반평면은 연한 초록 '안정', 오른쪽은 연한 빨강 '불안정'으로 칠한다. -->
 
@@ -748,7 +741,7 @@ $$
 (수학 도구 4 '감쇠 진동'의 기호). $F = \delta(t)$이고 처음에 정지해 있으면 $m(s^2 + 2\gamma s + \omega_0^2)G(s) = 1$이므로, 과소 감쇠($\gamma < \omega_0$)에서
 
 $$
-\boxed{\;G(t) = \frac{\Theta(t)}{m\omega_\mathrm{d}}\,e^{-\gamma t}\sin\omega_\mathrm{d}t, \qquad \omega_\mathrm{d} = \sqrt{\omega_0^2 - \gamma^2}\;}
+\boxed{\;\begin{aligned} G(t) &= \frac{\Theta(t)}{m\omega_\mathrm{d}}\,e^{-\gamma t}\sin\omega_\mathrm{d}t \\ \omega_\mathrm{d} &= \sqrt{\omega_0^2 - \gamma^2} \end{aligned}\;}
 $$
 
 **물리적 확인** 충격량 1을 받은 순간 위치는 그대로($x = 0$)이고 속도만 $1/m$이 된다. 그 뒤로는 힘이 없으므로, $x(0) = 0$, $\dot x(0) = 1/m$인 자유 감쇠 진동이 바로 위 식이다. 임계 감쇠면 $G = \Theta(t)\,te^{-\omega_0t}/m$이다.
@@ -766,15 +759,15 @@ $$
 STEP 2의 약속($d/dt \to -i\omega$)으로 방정식을 변환하면 $m(-\omega^2 - 2i\gamma\omega + \omega_0^2)\tilde G = 1$이다.
 
 $$
-\tilde G(\omega) = \frac{1}{m(\omega_0^2 - \omega^2 - 2i\gamma\omega)} = \frac{-1}{m(\omega - \omega_1)(\omega - \omega_2)}, \quad \omega_{1,2} = \pm\omega_\mathrm{d} - i\gamma
+\tilde G(\omega) = \frac{1}{m(\omega_0^2 - \omega^2 - 2i\gamma\omega)} = \frac{-1}{m(\omega - \omega_1)(\omega - \omega_2)}
 $$
 
-수학 도구 4의 공명 곡선이 바로 이 $\lvert\tilde G\rvert$이다. 두 극은 모두 **아래쪽 반평면**에 있다. 이제 역변환 $G(t) = \dfrac{1}{2\pi}\displaystyle\int\tilde G\,e^{-i\omega t}d\omega$를 ④의 규칙("$e^{-i\omega t}$가 줄어드는 쪽으로 닫는다")으로 계산한다.
+수학 도구 4의 공명 곡선이 바로 이 $\lvert\tilde G\rvert$이다. 두 극 $\omega_{1,2} = \pm\omega_\mathrm{d} - i\gamma$는 모두 **아래쪽 반평면**에 있다. 이제 역변환 $G(t) = \dfrac{1}{2\pi}\displaystyle\int\tilde G\,e^{-i\omega t}d\omega$를 ④의 규칙("$e^{-i\omega t}$가 줄어드는 쪽으로 닫는다")으로 계산한다.
 
 - $t < 0$: $e^{-i\omega t}$는 위쪽 반평면에서 줄어든다. 위로 닫으면 안에 극이 없으므로 $G = 0$.
 - $t > 0$: 아래로 닫는다(시계 방향, $-2\pi i$). 두 유수의 합은
 $$
--\frac{1}{m}\cdot\frac{e^{-i\omega_1t} - e^{-i\omega_2t}}{\omega_1 - \omega_2} = \frac{i}{m\omega_\mathrm{d}}e^{-\gamma t}\sin\omega_\mathrm{d}t
+\begin{aligned} &-\frac{1}{m}\cdot\frac{e^{-i\omega_1t} - e^{-i\omega_2t}}{\omega_1 - \omega_2} \\ &\quad = \frac{i}{m\omega_\mathrm{d}}e^{-\gamma t}\sin\omega_\mathrm{d}t \end{aligned}
 $$
 이고, $\dfrac{-2\pi i}{2\pi}$를 곱하면 위의 $G(t)$가 그대로 나온다.
 
@@ -864,7 +857,13 @@ G(x, x') = \frac{x_<\,(L - x_>)}{L}
 $$
 ($x_<$, $x_>$: $x$와 $x'$ 가운데 작은 것과 큰 것.)
 (2) $y = \dfrac{P}{T}G(x, L/2)$, $P = 0.10\times9.80 = 0.98\ \mathrm{N}$. 가운데: $G(L/2, L/2) = L/4$이므로 $y = \dfrac{0.98\times0.50}{50} = 9.8\times10^{-3}\ \mathrm{m} \approx 1\ \mathrm{cm}$.
-(3) $y = \dfrac{w}{T}\displaystyle\int_0^LG\,dx' = \dfrac{w}{T}\left[\int_0^x\frac{x'(L - x)}{L}dx' + \int_x^L\frac{x(L - x')}{L}dx'\right] = \dfrac{w\,x(L - x)}{2T}$
+(3) $y = \dfrac{w}{T}\displaystyle\int_0^LG\,dx'$를 $x' < x$와 $x' > x$로 나누어 적분하면
+$$
+\begin{aligned}
+y &= \frac{w}{T}\left[\int_0^x\frac{x'(L - x)}{L}dx' + \int_x^L\frac{x(L - x')}{L}dx'\right] \\
+&= \frac{w}{T}\cdot\frac{x^2(L - x) + x(L - x)^2}{2L} = \frac{w\,x(L - x)}{2T}
+\end{aligned}
+$$
 
 **점검** (3)을 두 번 미분하면 $-Ty'' = w$이고 양 끝에서 0이다. (2)의 줄 모양은 추에서 꺾인 두 직선(삼각형)이며, 꺾임의 크기 $P/T$는 추에서 힘의 연직 성분이 균형을 이룬다는 조건과 같다. 그린 함수의 '기울기 꺾임 조건'이 곧 점하중에서의 힘의 균형이다.
 
@@ -953,7 +952,7 @@ $\Gamma(\tfrac12) = \displaystyle\int_0^\infty t^{-1/2}e^{-t}dt = 2\int_0^\infty
 과학에서 감마 함수가 나오는 대표적인 자리는 두 곳이다.
 
 $$
-\int_0^\infty x^ne^{-ax^2}dx = \frac{\Gamma\!\left(\frac{n + 1}{2}\right)}{2a^{(n+1)/2}}, \qquad V_n(R) = \frac{\pi^{n/2}}{\Gamma\!\left(\frac n2 + 1\right)}R^n
+\begin{aligned} \int_0^\infty x^ne^{-ax^2}dx &= \frac{\Gamma\!\left(\frac{n + 1}{2}\right)}{2a^{(n+1)/2}} \\ V_n(R) &= \frac{\pi^{n/2}}{\Gamma\!\left(\frac n2 + 1\right)}R^n \end{aligned}
 $$
 
 첫째는 $u = ax^2$로 치환하면 나오며, 맥스웰 속력 분포의 모든 평균이 이 꼴이다. 둘째는 $n$차원 공의 부피이다. 유도는 짧다. $\int e^{-r^2}d^nx = (\sqrt\pi)^n$을 지름 방향으로 쓰면 $S_{n-1}\int_0^\infty r^{n-1}e^{-r^2}dr = S_{n-1}\Gamma(n/2)/2$이므로 겉넓이 계수 $S_{n-1} = 2\pi^{n/2}/\Gamma(n/2)$이고, $V_n = S_{n-1}R^n/n$이다. 통계역학에서 $3N$차원 운동량 공간의 부피로 이상 기체의 상태 수를 셀 때 이 식이 쓰인다(열·통계물리학의 「통계역학의 기초: 미시 상태와 엔트로피」).
@@ -1356,14 +1355,14 @@ $z = e^{i\theta}$: $\dfrac{1}{i}\oint\dfrac{dz}{2z^2 + 5z + 2} = \dfrac1i\oint\d
 
 ### 실력 다지기
 
-**12.** (1) 조르당 보조정리를 써서 $\displaystyle\int_{-\infty}^{\infty}\frac{\cos kx}{x^2 + a^2}dx$ ($k, a > 0$)를 구하시오. (2) 각진동수에 대한 로렌츠 선 모양 $\propto[(\omega - \omega_0)^2 + (\Gamma/2)^2]^{-1}$를 시간으로 역변환하면 진폭이 $e^{-\Gamma t/2}$, 세기가 $e^{-\Gamma t}$로 줄어든다는 것을 (1)로 보이시오. (3) 반치 전폭이 $\Delta\nu = 10\ \mathrm{MHz}$인 원자 선의 들뜬 상태 수명을 어림하시오.
+**12.** (1) 조르당 보조정리를 써서 $\displaystyle\int_{-\infty}^{\infty}\frac{\cos kx}{x^2 + a^2}dx$ ($k, a > 0$)를 구하시오. (2) 각진동수에 대한 로렌츠 선 모양 $\propto[(\omega - \omega_0)^2 + (\Gamma/2)^2]^{-1}$(반치 전폭 $\Gamma$)를 시간으로 역변환하면 $e^{-i\omega_0t}e^{-\Gamma\lvert t\rvert/2}$에 비례함을 (1)로 보이고, 이 선 모양이 진폭 $e^{-\Gamma t/2}$, 세기 $e^{-\Gamma t}$로 줄어드는 방출에서 나온다는 것을 설명하시오. (3) 반치 전폭이 $\Delta\nu = 10\ \mathrm{MHz}$인 원자 선의 들뜬 상태 수명을 어림하시오.
 
 <details>
 <summary>정답 및 해설</summary>
 
 **정답** (1) $\dfrac{\pi}{a}e^{-ka}$ (3) 약 $16\ \mathrm{ns}$
 
-(1) $\cos kx = \mathrm{Re}\,e^{ikx}$, 위로 닫고 극 $ia$의 유수 $\dfrac{e^{-ka}}{2ia}$: $2\pi i\cdot\dfrac{e^{-ka}}{2ia} = \dfrac\pi ae^{-ka}$. (2) $u = \omega - \omega_0$로 두면 역변환은 $e^{-i\omega_0t}\dfrac{1}{2\pi}\int\dfrac{e^{-iut}}{u^2 + (\Gamma/2)^2}du$이고, (1)에서 $a = \Gamma/2$, $k = \lvert t\rvert$이므로 크기가 $e^{-\Gamma\lvert t\rvert/2}$에 비례한다. 세기는 그 제곱 $e^{-\Gamma t}$. (3) $\Gamma = 2\pi\Delta\nu = 6.3\times10^7\ \mathrm{s^{-1}}$, $\tau = 1/\Gamma = 1.6\times10^{-8}\ \mathrm{s}$. 선 폭과 수명이 반비례하는 수학 도구 6의 불확정 관계를 극의 허수부로 다시 본 것이다.
+(1) $\cos kx = \mathrm{Re}\,e^{ikx}$, 위로 닫고 극 $ia$의 유수 $\dfrac{e^{-ka}}{2ia}$: $2\pi i\cdot\dfrac{e^{-ka}}{2ia} = \dfrac\pi ae^{-ka}$. (2) $u = \omega - \omega_0$로 두면 역변환은 $e^{-i\omega_0t}\dfrac{1}{2\pi}\int\dfrac{e^{-iut}}{u^2 + (\Gamma/2)^2}du$이고, (1)에서 $a = \Gamma/2$, $k = \lvert t\rvert$이므로 크기가 $e^{-\Gamma\lvert t\rvert/2}$에 비례한다. 거꾸로 진폭 $\Theta(t)e^{-i\omega_0t}e^{-\Gamma t/2}$를 변환하면 STEP 2의 짧은 예처럼 $\dfrac{i}{\omega - \omega_0 + i\Gamma/2}$이고, 그 절댓값 제곱(세기 스펙트럼)이 바로 이 로렌츠 꼴이다(세기 스펙트럼의 역변환은 진폭의 자기 상관 함수이며 $e^{-\Gamma\lvert t\rvert/2}$와 맞는다). 세기는 진폭의 제곱 $e^{-\Gamma t}$로 줄어든다. (3) $\Gamma = 2\pi\Delta\nu = 6.3\times10^7\ \mathrm{s^{-1}}$, $\tau = 1/\Gamma = 1.6\times10^{-8}\ \mathrm{s}$. 선 폭과 수명이 반비례하는 수학 도구 6의 불확정 관계를 극의 허수부로 다시 본 것이다.
 
 </details>
 

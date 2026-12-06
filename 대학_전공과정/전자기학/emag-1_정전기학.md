@@ -84,7 +84,7 @@ flowchart LR
 
 | 이전 단원 | 그때 배운 것 | 이 단원에서 확장되는 것 |
 |---|---|---|
-| 일반물리학 「전기장과 전위」 '연속 전하 분포의 전기장' | 막대·고리·원판의 축 위 전기장을 $dq$ 적분으로 | 원천점과 관측점을 구별하는 **분리 벡터**로 임의 분포의 일반식 $\mathbf{E}(\mathbf{r}) = \frac{1}{4\pi\varepsilon_0}\int\rho(\mathbf{r}')\hat{\boldsymbol{\mathcal{R}}}/\mathcal{R}^2\,d\tau'$ |
+| 일반물리학 「전기장과 전위」 '연속 전하 분포의 전기장' | 막대·고리·원판의 축 위 전기장을 $dq$ 적분으로 | 원천점과 관측점을 구별하는 **분리 벡터**로 임의 분포의 일반식 $\mathbf{E}(\mathbf{r}) = \frac{1}{4\pi\varepsilon_0}\int\rho(\mathbf{r}')(\mathbf{r} - \mathbf{r}')/\lvert\mathbf{r} - \mathbf{r}'\rvert^3\,d\tau'$ |
 | 일반물리학 「전기장과 전위」 '가우스 법칙', '도체의 정전 평형' | 적분형 가우스 법칙과 세 가지 대칭, 도체의 네 가지 성질 | 쿨롱 법칙에서 **미분형** $\nabla\cdot\mathbf{E} = \rho/\varepsilon_0$를 유도, 도체의 성질을 장의 방정식으로 **증명** |
 | 일반물리학 「전기장과 전위」 '전위', '축전기' | $\Delta V = -\int\mathbf{E}\cdot d\mathbf{s}$, $\mathbf{E} = -\nabla V$, $U = \sum kq_iq_j/r_{ij}$, $u = \frac{1}{2}\varepsilon_0E^2$ | 전위의 존재를 $\nabla\times\mathbf{E} = 0$에서 **증명**, 푸아송 방정식, $u = \frac{1}{2}\varepsilon_0E^2$를 $\frac{1}{2}\int\rho V$에서 **유도**하고 자체 에너지 문제를 짚는다 |
 | 수학 도구 3 「벡터와 벡터 미적분」 '발산', '회전', '발산 정리', '스토크스 정리', '보존력과 퍼텐셜' | $\nabla\cdot$, $\nabla\times$의 계산, 두 적분 정리, $\nabla^2(1/r) = 0$ ($r \ne 0$)과 원점의 점 원천 | 두 정리를 써서 적분형 ↔ 미분형을 오가고, 원점의 점 원천을 델타 함수로 정확히 다룬다 |
@@ -119,29 +119,28 @@ flowchart LR
 
 ### 디딤돌 1. 원천점과 관측점 — 분리 벡터
 
-연속 분포를 다룰 때는 위치가 두 종류이다. 전하가 있는 **원천점** $\mathbf{r}'$(프라임을 붙인다)과 장을 재는 **관측점** $\mathbf{r}$이다. 원천점에서 관측점을 향하는 벡터를 **분리 벡터**라 하고 이 책에서는 $\boldsymbol{\mathcal{R}}$로 쓴다.
-
-$$
-\boldsymbol{\mathcal{R}} = \mathbf{r} - \mathbf{r}', \qquad \mathcal{R} = \lvert\mathbf{r} - \mathbf{r}'\rvert, \qquad \hat{\boldsymbol{\mathcal{R}}} = \frac{\boldsymbol{\mathcal{R}}}{\mathcal{R}}
-$$
+연속 분포를 다룰 때는 위치가 두 종류이다. 전하가 있는 **원천점** $\mathbf{r}'$(프라임을 붙인다)과 장을 재는 **관측점** $\mathbf{r}$이다. 원천점에서 관측점을 향하는 벡터 $\mathbf{r} - \mathbf{r}'$를 **분리 벡터**라 한다. 이 과목에서는 분리 벡터에 따로 글자를 붙이지 않고 늘 $\mathbf{r} - \mathbf{r}'$로 쓴다(반지름 $R$ 같은 다른 기호와 섞이지 않게). 그 크기는 $\lvert\mathbf{r} - \mathbf{r}'\rvert = \sqrt{(x - x')^2 + (y - y')^2 + (z - z')^2}$, 단위 벡터는 $(\mathbf{r} - \mathbf{r}')/\lvert\mathbf{r} - \mathbf{r}'\rvert$이다.
 
 적분 변수는 원천점 좌표 $(x', y', z')$이고, 관측점 좌표는 적분하는 동안 상수이다. $\nabla$는 특별히 밝히지 않으면 **관측점 좌표**에 대한 미분이다. 수학 도구 3 '기울기'에서 익힌 $\nabla(1/r) = -\hat{\mathbf{r}}/r^2$을 원점이 $\mathbf{r}'$인 경우로 옮기면
 
 $$
-\nabla\frac{1}{\mathcal{R}} = -\frac{\hat{\boldsymbol{\mathcal{R}}}}{\mathcal{R}^2}, \qquad \nabla'\frac{1}{\mathcal{R}} = +\frac{\hat{\boldsymbol{\mathcal{R}}}}{\mathcal{R}^2}
+\begin{aligned}
+\nabla\frac{1}{\lvert\mathbf{r} - \mathbf{r}'\rvert} &= -\frac{\mathbf{r} - \mathbf{r}'}{\lvert\mathbf{r} - \mathbf{r}'\rvert^3} \\
+\nabla'\frac{1}{\lvert\mathbf{r} - \mathbf{r}'\rvert} &= +\frac{\mathbf{r} - \mathbf{r}'}{\lvert\mathbf{r} - \mathbf{r}'\rvert^3}
+\end{aligned}
 $$
 
-원천점 좌표로 미분하는 $\nabla'$는 부호가 반대이다. $\mathcal{R}$이 $\mathbf{r}$과 $\mathbf{r}'$의 차에만 의존하기 때문이다.
+원천점 좌표로 미분하는 $\nabla'$는 부호가 반대이다. $\lvert\mathbf{r} - \mathbf{r}'\rvert$가 $\mathbf{r}$과 $\mathbf{r}'$의 차에만 의존하기 때문이다.
 
 #### 예제 1 — 분리 벡터 계산
 
-원천점 $\mathbf{r}' = (1, 0, 2)\ \mathrm{m}$에 점전하 $q = 4.0\ \mathrm{nC}$이 있다. 관측점 $\mathbf{r} = (4, 4, 2)\ \mathrm{m}$에서 $\boldsymbol{\mathcal{R}}$, $\hat{\boldsymbol{\mathcal{R}}}$, 전기장 벡터를 구하시오.
+원천점 $\mathbf{r}' = (1, 0, 2)\ \mathrm{m}$에 점전하 $q = 4.0\ \mathrm{nC}$이 있다. 관측점 $\mathbf{r} = (4, 4, 2)\ \mathrm{m}$에서 분리 벡터와 그 단위 벡터, 전기장 벡터를 구하시오.
 
 **풀이**
-$\boldsymbol{\mathcal{R}} = (3, 4, 0)\ \mathrm{m}$, $\mathcal{R} = 5\ \mathrm{m}$, $\hat{\boldsymbol{\mathcal{R}}} = (0.6, 0.8, 0)$.
-$E = \dfrac{1}{4\pi\varepsilon_0}\dfrac{q}{\mathcal{R}^2} = \dfrac{8.988\times10^9\times4.0\times10^{-9}}{25} = 1.44\ \mathrm{V/m}$이므로 $\mathbf{E} = (0.863,\ 1.15,\ 0)\ \mathrm{V/m}$.
+$\mathbf{r} - \mathbf{r}' = (3, 4, 0)\ \mathrm{m}$, $\lvert\mathbf{r} - \mathbf{r}'\rvert = 5\ \mathrm{m}$, 단위 벡터 $(0.6, 0.8, 0)$.
+$E = \dfrac{1}{4\pi\varepsilon_0}\dfrac{q}{\lvert\mathbf{r} - \mathbf{r}'\rvert^2} = \dfrac{8.988\times10^9\times4.0\times10^{-9}}{25} = 1.44\ \mathrm{V/m}$이므로 $\mathbf{E} = (0.863,\ 1.15,\ 0)\ \mathrm{V/m}$.
 
-**점검** 전기장이 원천점에서 관측점 쪽(양전하에서 멀어지는 쪽)을 향하고, 크기는 거리의 제곱에 반비례한다. 원천점과 관측점을 바꾸어 쓰면 방향이 거꾸로 나오니, $\boldsymbol{\mathcal{R}}$은 늘 '원천 → 관측'이다.
+**점검** 전기장이 원천점에서 관측점 쪽(양전하에서 멀어지는 쪽)을 향하고, 크기는 거리의 제곱에 반비례한다. 원천점과 관측점을 바꾸어 쓰면 방향이 거꾸로 나오니, 분리 벡터 $\mathbf{r} - \mathbf{r}'$은 늘 '원천 → 관측'이다.
 
 ### 디딤돌 2. 발산·회전과 두 적분 정리
 
@@ -208,23 +207,23 @@ $\delta^3$의 단위는 $\mathrm{m^{-3}}$(부피의 역수)이다. 그래서 $q\
 시험 전하로 나눈 $\mathbf{E} = \mathbf{F}/Q$가 **전기장**이다. 중첩 원리 덕분에 $\mathbf{E}$는 원천 전하들만의 함수가 되고, 전하 분포가 연속이면 합이 적분이 된다.
 
 $$
-\mathbf{E}(\mathbf{r}) = \frac{1}{4\pi\varepsilon_0}\int\frac{\hat{\boldsymbol{\mathcal{R}}}}{\mathcal{R}^2}\,dq', \qquad
+\mathbf{E}(\mathbf{r}) = \frac{1}{4\pi\varepsilon_0}\int\frac{\mathbf{r} - \mathbf{r}'}{\lvert\mathbf{r} - \mathbf{r}'\rvert^3}\,dq', \qquad
 dq' = \begin{cases} \lambda(\mathbf{r}')\,dl' & \text{선전하} \\ \sigma(\mathbf{r}')\,da' & \text{면전하} \\ \rho(\mathbf{r}')\,d\tau' & \text{부피 전하} \end{cases}
 $$
 
-$\hat{\boldsymbol{\mathcal{R}}}$이 적분 변수 $\mathbf{r}'$에 따라 방향을 바꾸므로, 실제 계산은 **성분별로** 한다. 단위 벡터 $\hat{\mathbf{x}}, \hat{\mathbf{y}}, \hat{\mathbf{z}}$는 상수이므로 적분 밖으로 꺼낼 수 있지만, $\hat{\mathbf{r}}$, $\hat{\boldsymbol{\theta}}$ 같은 곡선 좌표의 단위 벡터는 위치에 따라 바뀌므로 적분 밖으로 꺼내면 안 된다.
+분리 벡터의 방향이 적분 변수 $\mathbf{r}'$에 따라 바뀌므로, 실제 계산은 **성분별로** 한다. 단위 벡터 $\hat{\mathbf{x}}, \hat{\mathbf{y}}, \hat{\mathbf{z}}$는 상수이므로 적분 밖으로 꺼낼 수 있지만, $\hat{\mathbf{r}}$, $\hat{\boldsymbol{\theta}}$ 같은 곡선 좌표의 단위 벡터는 위치에 따라 바뀌므로 적분 밖으로 꺼내면 안 된다.
 
 > [!TIP]
-> 💡 **계산 순서** — ① 원천점 $\mathbf{r}'$과 관측점 $\mathbf{r}$을 좌표로 쓴다 → ② $\boldsymbol{\mathcal{R}}$과 $\mathcal{R}$을 쓴다 → ③ 대칭으로 사라지는 성분을 먼저 지운다 → ④ 남은 성분을 직교 성분으로 적분한다 → ⑤ 먼 곳 극한(점전하처럼 보이는가)과 가까운 곳 극한(무한 분포처럼 보이는가)으로 점검한다.
+> 💡 **계산 순서** — ① 원천점 $\mathbf{r}'$과 관측점 $\mathbf{r}$을 좌표로 쓴다 → ② $\mathbf{r} - \mathbf{r}'$과 $\lvert\mathbf{r} - \mathbf{r}'\rvert$을 쓴다 → ③ 대칭으로 사라지는 성분을 먼저 지운다 → ④ 남은 성분을 직교 성분으로 적분한다 → ⑤ 먼 곳 극한(점전하처럼 보이는가)과 가까운 곳 극한(무한 분포처럼 보이는가)으로 점검한다.
 
 #### 예제 4 — 유한한 선전하: 두 극한이 하나의 식에
 
 길이 $2L$인 곧은 선분에 전하 $Q$가 고르게 퍼져 있다($\lambda = Q/2L$). 선분의 수직 이등분선 위, 선분에서 거리 $z$인 점의 전기장을 구하시오. 또 $L = 0.50\ \mathrm{m}$, $Q = 10\ \mathrm{nC}$일 때 $z = 0.10\ \mathrm{m}$에서의 값을 무한 직선 근사와 비교하시오.
 
-<!-- 그림 요청: 유한 선전하의 전기장 계산 도식. x축 위 −L에서 +L까지 굵은 선분(선전하 λ), 원점 O. z축 위 관측점 P(0, 0, z). 선분 위 임의의 원천점 x′에서 P로 향하는 분리 벡터 𝓡(길이 √(z²+x′²))를 화살표로, x′ 지점의 미소 길이 dx′ 표시. x′와 −x′에 있는 두 원천점이 P에 만드는 dE 벡터 두 개를 그려 x 성분은 상쇄되고 z 성분만 남음을 보인다. 각 θ(𝓡이 z축과 이루는 각) 표시. -->
+<!-- 그림 요청: 유한 선전하의 전기장 계산 도식. x축 위 −L에서 +L까지 굵은 선분(선전하 λ), 원점 O. z축 위 관측점 P(0, 0, z). 선분 위 임의의 원천점 x′에서 P로 향하는 분리 벡터 r − r′(길이 √(z²+x′²))를 화살표로, x′ 지점의 미소 길이 dx′ 표시. x′와 −x′에 있는 두 원천점이 P에 만드는 dE 벡터 두 개를 그려 x 성분은 상쇄되고 z 성분만 남음을 보인다. 각 θ(분리 벡터가 z축과 이루는 각) 표시. -->
 
 **풀이**
-① 원천점 $\mathbf{r}' = (x', 0, 0)$, 관측점 $\mathbf{r} = (0, 0, z)$, $\boldsymbol{\mathcal{R}} = (-x', 0, z)$, $\mathcal{R} = \sqrt{z^2 + x'^2}$.
+① 원천점 $\mathbf{r}' = (x', 0, 0)$, 관측점 $\mathbf{r} = (0, 0, z)$, $\mathbf{r} - \mathbf{r}' = (-x', 0, z)$, $\lvert\mathbf{r} - \mathbf{r}'\rvert = \sqrt{z^2 + x'^2}$.
 ② $x'$과 $-x'$의 기여는 $x$ 성분이 서로 지워진다. $z$ 성분만 남는다.
 
 $$
@@ -251,10 +250,10 @@ $$
 
 반지름 $R$인 구 껍질에 면전하 $\sigma$가 고르게 퍼져 있다. 중심에서 거리 $z$인 점의 전기장을 쿨롱 적분으로 구하시오(가우스 법칙을 쓰지 않는다).
 
-<!-- 그림 요청: 구 껍질의 직접 적분 도식. 원점을 중심으로 반지름 R인 구 껍질(단면 원), z축 위 관측점 P(0, 0, z)는 껍질 밖(z > R)에 둔다. 껍질 위 원천점(극각 θ′)에서 P로 향하는 분리 벡터 𝓡, 같은 θ′의 고리 띠(폭 R dθ′, 반지름 R sinθ′)를 음영으로 표시. 𝓡² = R² + z² − 2Rz cosθ′ 를 이름표로. 고리 띠의 기여는 대칭으로 z 성분만 남음을 작은 화살표로. -->
+<!-- 그림 요청: 구 껍질의 직접 적분 도식. 원점을 중심으로 반지름 R인 구 껍질(단면 원), z축 위 관측점 P(0, 0, z)는 껍질 밖(z > R)에 둔다. 껍질 위 원천점(극각 θ′)에서 P로 향하는 분리 벡터 r − r′, 같은 θ′의 고리 띠(폭 R dθ′, 반지름 R sinθ′)를 음영으로 표시. |r − r′|² = R² + z² − 2Rz cosθ′ 를 이름표로. 고리 띠의 기여는 대칭으로 z 성분만 남음을 작은 화살표로. -->
 
 **풀이**
-관측점을 $z$축 위에 둔다. 원천점 $\mathbf{r}' = R(\sin\theta'\cos\phi', \sin\theta'\sin\phi', \cos\theta')$, $da' = R^2\sin\theta'\,d\theta'\,d\phi'$이다. 대칭으로 $x$, $y$ 성분은 사라지고, $\mathcal{R}^2 = R^2 + z^2 - 2Rz\cos\theta'$, $\mathcal{R}_z = z - R\cos\theta'$이다.
+관측점을 $z$축 위에 둔다. 원천점 $\mathbf{r}' = R(\sin\theta'\cos\phi', \sin\theta'\sin\phi', \cos\theta')$, $da' = R^2\sin\theta'\,d\theta'\,d\phi'$이다. 대칭으로 $x$, $y$ 성분은 사라지고, $\lvert\mathbf{r} - \mathbf{r}'\rvert^2 = R^2 + z^2 - 2Rz\cos\theta'$, 분리 벡터의 $z$ 성분은 $z - R\cos\theta'$이다.
 
 $$
 E_z = \frac{\sigma R^2}{4\pi\varepsilon_0}\int_0^{2\pi}\!\!d\phi'\int_0^{\pi}\frac{(z - R\cos\theta')\sin\theta'}{(R^2 + z^2 - 2Rz\cos\theta')^{3/2}}\,d\theta'
@@ -279,14 +278,14 @@ $$
 #### ✔ 바로 확인
 
 1. (O/X) 연속 분포의 전기장을 적분할 때 구면 좌표의 단위 벡터 $\hat{\mathbf{r}}'$을 적분 밖으로 꺼내도 된다.
-2. 빈칸: 분리 벡터 $\boldsymbol{\mathcal{R}}$은 (    )점에서 (    )점을 향한다.
+2. 빈칸: 분리 벡터 $\mathbf{r} - \mathbf{r}'$은 (    )점에서 (    )점을 향한다.
 3. 예제 4의 결과에서 $z = L$일 때 전기장은 무한 직선 근사의 몇 배인가?
 
 <details>
 <summary>정답</summary>
 
 1. X — $\hat{\mathbf{r}}'$은 원천점의 위치에 따라 방향이 바뀐다. 직교 단위 벡터로 바꾸어 성분별로 적분한다.
-2. 원천, 관측 — $\boldsymbol{\mathcal{R}} = \mathbf{r} - \mathbf{r}'$.
+2. 원천, 관측 — 관측점 $\mathbf{r}$에서 원천점 $\mathbf{r}'$을 뺀 벡터이다.
 3. $1/\sqrt{2} \approx 0.71$배 — 비율 $L/\sqrt{z^2 + L^2}$에 $z = L$을 넣는다.
 
 </details>
@@ -306,7 +305,7 @@ $$
 > [!IMPORTANT]
 > **점 원천의 발산**
 > $$
-> \nabla\cdot\frac{\hat{\mathbf{r}}}{r^2} = 4\pi\delta^3(\mathbf{r}), \qquad \nabla\cdot\frac{\hat{\boldsymbol{\mathcal{R}}}}{\mathcal{R}^2} = 4\pi\delta^3(\mathbf{r} - \mathbf{r}')
+> \nabla\cdot\frac{\hat{\mathbf{r}}}{r^2} = 4\pi\delta^3(\mathbf{r}), \qquad \nabla\cdot\frac{\mathbf{r} - \mathbf{r}'}{\lvert\mathbf{r} - \mathbf{r}'\rvert^3} = 4\pi\delta^3(\mathbf{r} - \mathbf{r}')
 > $$
 > $\hat{\mathbf{r}}/r^2 = -\nabla(1/r)$이므로 같은 말을 $\nabla^2\dfrac{1}{r} = -4\pi\delta^3(\mathbf{r})$로 쓸 수 있다(수학 도구 3 '라플라시안'에서 예고한 식).
 
@@ -377,7 +376,7 @@ $$
 ①의 쿨롱 적분에 관측점 좌표에 대한 발산을 취한다. $\nabla$는 $\mathbf{r}$에만 작용하므로 원천점 적분 안으로 들어간다.
 
 $$
-\nabla\cdot\mathbf{E}(\mathbf{r}) = \frac{1}{4\pi\varepsilon_0}\int\rho(\mathbf{r}')\,\nabla\cdot\frac{\hat{\boldsymbol{\mathcal{R}}}}{\mathcal{R}^2}\,d\tau'
+\nabla\cdot\mathbf{E}(\mathbf{r}) = \frac{1}{4\pi\varepsilon_0}\int\rho(\mathbf{r}')\,\nabla\cdot\frac{\mathbf{r} - \mathbf{r}'}{\lvert\mathbf{r} - \mathbf{r}'\rvert^3}\,d\tau'
 = \frac{1}{4\pi\varepsilon_0}\int\rho(\mathbf{r}')\,4\pi\delta^3(\mathbf{r} - \mathbf{r}')\,d\tau'
 $$
 
@@ -458,10 +457,10 @@ $$
 
 #### 쿨롱 장에는 소용돌이가 없다
 
-디딤돌 1의 $\hat{\boldsymbol{\mathcal{R}}}/\mathcal{R}^2 = -\nabla(1/\mathcal{R})$을 쿨롱 적분에 넣고, $\nabla$를 적분 밖으로 꺼낸다.
+디딤돌 1의 $(\mathbf{r} - \mathbf{r}')/\lvert\mathbf{r} - \mathbf{r}'\rvert^3 = -\nabla(1/\lvert\mathbf{r} - \mathbf{r}'\rvert)$을 쿨롱 적분에 넣고, $\nabla$를 적분 밖으로 꺼낸다.
 
 $$
-\mathbf{E}(\mathbf{r}) = -\nabla\left[\frac{1}{4\pi\varepsilon_0}\int\frac{\rho(\mathbf{r}')}{\mathcal{R}}\,d\tau'\right]
+\mathbf{E}(\mathbf{r}) = -\nabla\left[\frac{1}{4\pi\varepsilon_0}\int\frac{\rho(\mathbf{r}')}{\lvert\mathbf{r} - \mathbf{r}'\rvert}\,d\tau'\right]
 $$
 
 정전기장은 어떤 스칼라 함수의 기울기이다. 기울기의 회전은 늘 0이므로(수학 도구 3 '회전'의 항등식 $\nabla\times\nabla f = 0$)
@@ -537,7 +536,7 @@ $$
 ④에서 얻은 꼴이 그대로 전위의 적분식이다(기준점이 무한히 먼 곳).
 
 $$
-V(\mathbf{r}) = \frac{1}{4\pi\varepsilon_0}\int\frac{\rho(\mathbf{r}')}{\mathcal{R}}\,d\tau'
+V(\mathbf{r}) = \frac{1}{4\pi\varepsilon_0}\int\frac{\rho(\mathbf{r}')}{\lvert\mathbf{r} - \mathbf{r}'\rvert}\,d\tau'
 $$
 
 벡터 적분($\mathbf{E}$) 대신 스칼라 적분 하나만 하면 되므로 대개 훨씬 쉽다. 단 이 식은 **전하가 유한한 영역에 있을 때만** 쓸 수 있다. 무한히 긴 선전하처럼 전하가 무한히 퍼져 있으면 적분이 발산한다. 그때는 기준점을 유한한 곳에 두고 정의식(선적분)으로 돌아간다.
@@ -546,14 +545,14 @@ $\rho$, $\mathbf{E}$, $V$ 세 양은 다음 여섯 관계로 서로 오간다. �
 
 | 출발 → 도착 | 관계 |
 |---|---|
-| $\rho \to \mathbf{E}$ | $\mathbf{E} = \dfrac{1}{4\pi\varepsilon_0}\displaystyle\int\frac{\rho\,\hat{\boldsymbol{\mathcal{R}}}}{\mathcal{R}^2}d\tau'$ |
+| $\rho \to \mathbf{E}$ | $\mathbf{E} = \dfrac{1}{4\pi\varepsilon_0}\displaystyle\int\frac{\rho\,(\mathbf{r} - \mathbf{r}')}{\lvert\mathbf{r} - \mathbf{r}'\rvert^3}d\tau'$ |
 | $\mathbf{E} \to \rho$ | $\rho = \varepsilon_0\nabla\cdot\mathbf{E}$ (그리고 $\nabla\times\mathbf{E} = 0$) |
-| $\rho \to V$ | $V = \dfrac{1}{4\pi\varepsilon_0}\displaystyle\int\frac{\rho}{\mathcal{R}}d\tau'$ |
+| $\rho \to V$ | $V = \dfrac{1}{4\pi\varepsilon_0}\displaystyle\int\frac{\rho}{\lvert\mathbf{r} - \mathbf{r}'\rvert}d\tau'$ |
 | $V \to \rho$ | $\nabla^2V = -\rho/\varepsilon_0$ (푸아송 방정식, ⑥) |
 | $\mathbf{E} \to V$ | $V = -\displaystyle\int_{\mathcal{O}}^{\mathbf{r}}\mathbf{E}\cdot d\mathbf{l}$ |
 | $V \to \mathbf{E}$ | $\mathbf{E} = -\nabla V$ |
 
-<!-- 그림 요청: 정전기학의 세 기본량 삼각형 도식. 세 꼭짓점에 ρ(위), E(왼쪽 아래), V(오른쪽 아래)를 두고, 각 변에 양방향 화살표 한 쌍씩 모두 여섯 개. 화살표 이름표: ρ→E "쿨롱 적분 (1/4πε₀)∫ρ𝓡̂/𝓡² dτ′", E→ρ "ρ = ε₀∇·E, ∇×E = 0", ρ→V "(1/4πε₀)∫ρ/𝓡 dτ′", V→ρ "∇²V = −ρ/ε₀", E→V "V = −∫E·dl", V→E "E = −∇V". 적분 관계는 파란색, 미분 관계는 주황색으로 구분. -->
+<!-- 그림 요청: 정전기학의 세 기본량 삼각형 도식. 세 꼭짓점에 ρ(위), E(왼쪽 아래), V(오른쪽 아래)를 두고, 각 변에 양방향 화살표 한 쌍씩 모두 여섯 개. 화살표 이름표: ρ→E "쿨롱 적분 (1/4πε₀)∫ρ(r − r′)/|r − r′|³ dτ′", E→ρ "ρ = ε₀∇·E, ∇×E = 0", ρ→V "(1/4πε₀)∫ρ/|r − r′| dτ′", V→ρ "∇²V = −ρ/ε₀", E→V "V = −∫E·dl", V→E "E = −∇V". 적분 관계는 파란색, 미분 관계는 주황색으로 구분. -->
 
 #### 예제 9 — 균일하게 대전된 구의 전위
 
@@ -587,7 +586,7 @@ $a$를 바꾸면 상수만 달라진다. 두 점의 전위차 $V(s_1) - V(s_2) =
 #### ✔ 바로 확인
 
 1. (O/X) 전위의 기준점을 바꾸면 전기장도 바뀐다.
-2. 빈칸: 전위의 적분식 $V = \frac{1}{4\pi\varepsilon_0}\int\rho/\mathcal{R}\,d\tau'$은 전하가 (    ) 영역에 있을 때만 쓸 수 있다.
+2. 빈칸: 전위의 적분식 $V = \frac{1}{4\pi\varepsilon_0}\int\rho/\lvert\mathbf{r} - \mathbf{r}'\rvert\,d\tau'$은 전하가 (    ) 영역에 있을 때만 쓸 수 있다.
 3. 예제 9의 구에서 중심과 표면 사이의 전위차는 $Q/4\pi\varepsilon_0R$의 몇 배인가?
 
 <details>
@@ -612,13 +611,13 @@ $\mathbf{E} = -\nabla V$를 가우스 법칙 $\nabla\cdot\mathbf{E} = \rho/\vare
 
 두 개의 벡터 미분 방정식(발산·회전)이 스칼라 2계 편미분 방정식 하나로 줄었다. 정전기학의 문제는 결국 "주어진 $\rho$와 경계 조건에서 푸아송 방정식을 푸는 것"이다.
 
-**쿨롱 적분은 푸아송 방정식의 해이다.** ⑤의 $V = \frac{1}{4\pi\varepsilon_0}\int\rho/\mathcal{R}\,d\tau'$에 라플라시안을 취하면 ②의 $\nabla^2(1/\mathcal{R}) = -4\pi\delta^3(\mathbf{r} - \mathbf{r}')$에 의해
+**쿨롱 적분은 푸아송 방정식의 해이다.** ⑤의 $V = \frac{1}{4\pi\varepsilon_0}\int\rho/\lvert\mathbf{r} - \mathbf{r}'\rvert\,d\tau'$에 라플라시안을 취하면 ②의 $\nabla^2(1/\lvert\mathbf{r} - \mathbf{r}'\rvert) = -4\pi\delta^3(\mathbf{r} - \mathbf{r}')$에 의해
 
 $$
 \nabla^2V = \frac{1}{4\pi\varepsilon_0}\int\rho(\mathbf{r}')\left[-4\pi\delta^3(\mathbf{r} - \mathbf{r}')\right]d\tau' = -\frac{\rho(\mathbf{r})}{\varepsilon_0}
 $$
 
-이다. 점전하의 전위 $1/(4\pi\varepsilon_0\mathcal{R})$은 '한 점에 놓인 단위 원천에 대한 응답'이고, 임의의 분포는 그 응답을 겹친 것이다. 이런 응답 함수를 **그린 함수(Green's function)** 라 한다(수학 도구 「복소 함수와 적분 변환」).
+이다. 점전하의 전위 $1/(4\pi\varepsilon_0\lvert\mathbf{r} - \mathbf{r}'\rvert)$은 '한 점에 놓인 단위 원천에 대한 응답'이고, 임의의 분포는 그 응답을 겹친 것이다. 이런 응답 함수를 **그린 함수(Green's function)** 라 한다(수학 도구 「복소 함수와 적분 변환」).
 
 #### 라플라스 방정식 — 전하가 없는 곳
 
@@ -1264,7 +1263,7 @@ $W = \frac{q^2}{4\pi\varepsilon_0a}(1 - 1 - 1) = -\frac{(8.988\times10^9)(1.0\ti
 
 **정답** (1) $V = \dfrac{1}{4\pi\varepsilon_0}\dfrac{Q}{\sqrt{z^2 + R^2}}$ (2) $E_z = \dfrac{1}{4\pi\varepsilon_0}\dfrac{Qz}{(z^2 + R^2)^{3/2}}$ (3) $z = \pm R/\sqrt{2}$
 
-(1) 고리의 모든 원천점이 관측점에서 같은 거리 $\sqrt{z^2 + R^2}$에 있으므로 $\int dq/\mathcal{R} = Q/\sqrt{z^2 + R^2}$. 스칼라 적분이라 성분을 따질 필요가 없다. (2) $E_z = -\partial V/\partial z$. 축 위의 $V(z)$만으로는 $E_x$, $E_y$를 구할 수 없지만 대칭으로 0이다. (3) $\frac{d}{dz}\frac{z}{(z^2 + R^2)^{3/2}} = \frac{R^2 - 2z^2}{(z^2 + R^2)^{5/2}} = 0$.
+(1) 고리의 모든 원천점이 관측점에서 같은 거리 $\sqrt{z^2 + R^2}$에 있으므로 $\int dq/\lvert\mathbf{r} - \mathbf{r}'\rvert = Q/\sqrt{z^2 + R^2}$. 스칼라 적분이라 성분을 따질 필요가 없다. (2) $E_z = -\partial V/\partial z$. 축 위의 $V(z)$만으로는 $E_x$, $E_y$를 구할 수 없지만 대칭으로 0이다. (3) $\frac{d}{dz}\frac{z}{(z^2 + R^2)^{3/2}} = \frac{R^2 - 2z^2}{(z^2 + R^2)^{5/2}} = 0$.
 
 </details>
 
@@ -1450,10 +1449,10 @@ $$
 
 ### 핵심 요약
 
-- 정전기학은 **쿨롱 법칙**과 **중첩 원리** 위에 선다. 연속 분포의 장은 분리 벡터 $\boldsymbol{\mathcal{R}} = \mathbf{r} - \mathbf{r}'$로 $\mathbf{E} = \frac{1}{4\pi\varepsilon_0}\int\rho\,\hat{\boldsymbol{\mathcal{R}}}/\mathcal{R}^2\,d\tau'$를 성분별로 적분하고, 먼 곳·가까운 곳 극한으로 점검한다.
+- 정전기학은 **쿨롱 법칙**과 **중첩 원리** 위에 선다. 연속 분포의 장은 분리 벡터 $\mathbf{r} - \mathbf{r}'$로 $\mathbf{E} = \frac{1}{4\pi\varepsilon_0}\int\rho\,(\mathbf{r} - \mathbf{r}')/\lvert\mathbf{r} - \mathbf{r}'\rvert^3\,d\tau'$를 성분별로 적분하고, 먼 곳·가까운 곳 극한으로 점검한다.
 - $\nabla\cdot(\hat{\mathbf{r}}/r^2) = 4\pi\delta^3(\mathbf{r})$. 델타 함수로 점·선·면 전하를 모두 부피 전하 밀도로 쓴다.
 - 쿨롱 법칙의 역제곱 꼴에서 **가우스 법칙** $\nabla\cdot\mathbf{E} = \rho/\varepsilon_0$, 지름 방향 꼴에서 $\nabla\times\mathbf{E} = 0$이 나온다. 적분형과 미분형은 발산·스토크스 정리로 오간다.
-- $\nabla\times\mathbf{E} = 0$이므로 **전위** $V = -\int\mathbf{E}\cdot d\mathbf{l}$이 존재하고 $\mathbf{E} = -\nabla V$. 전하가 유한한 영역에 있으면 $V = \frac{1}{4\pi\varepsilon_0}\int\rho/\mathcal{R}\,d\tau'$.
+- $\nabla\times\mathbf{E} = 0$이므로 **전위** $V = -\int\mathbf{E}\cdot d\mathbf{l}$이 존재하고 $\mathbf{E} = -\nabla V$. 전하가 유한한 영역에 있으면 $V = \frac{1}{4\pi\varepsilon_0}\int\rho/\lvert\mathbf{r} - \mathbf{r}'\rvert\,d\tau'$.
 - **푸아송 방정식** $\nabla^2V = -\rho/\varepsilon_0$, 전하가 없는 곳은 **라플라스 방정식** $\nabla^2V = 0$. 쿨롱 적분은 푸아송 방정식의 해이다.
 - 면전하를 건너면 $\mathbf{E}_{\text{위}} - \mathbf{E}_{\text{아래}} = (\sigma/\varepsilon_0)\hat{\mathbf{n}}$: 법선 성분만 뛰고 접선 성분과 전위는 연속이다.
 - 정전기 에너지 $W = \frac{1}{2}\sum q_iV_i = \frac{1}{2}\int\rho V\,d\tau = \frac{\varepsilon_0}{2}\int E^2\,d\tau$. 점전하의 합은 자체 에너지를 빼고, 장 에너지는 넣는다. 에너지는 중첩되지 않는다.
@@ -1463,7 +1462,7 @@ $$
 
 | 주제 | 식 |
 |---|---|
-| 쿨롱 적분 | $\mathbf{E} = \dfrac{1}{4\pi\varepsilon_0}\displaystyle\int\frac{\rho\,\hat{\boldsymbol{\mathcal{R}}}}{\mathcal{R}^2}d\tau'$, $V = \dfrac{1}{4\pi\varepsilon_0}\displaystyle\int\frac{\rho}{\mathcal{R}}d\tau'$ |
+| 쿨롱 적분 | $\mathbf{E} = \dfrac{1}{4\pi\varepsilon_0}\displaystyle\int\frac{\rho\,(\mathbf{r} - \mathbf{r}')}{\lvert\mathbf{r} - \mathbf{r}'\rvert^3}d\tau'$, $V = \dfrac{1}{4\pi\varepsilon_0}\displaystyle\int\frac{\rho}{\lvert\mathbf{r} - \mathbf{r}'\rvert}d\tau'$ |
 | 점 원천 | $\nabla\cdot(\hat{\mathbf{r}}/r^2) = 4\pi\delta^3(\mathbf{r})$, $\nabla^2(1/r) = -4\pi\delta^3(\mathbf{r})$ |
 | 장 방정식 | $\nabla\cdot\mathbf{E} = \rho/\varepsilon_0$, $\nabla\times\mathbf{E} = 0$, $\nabla^2V = -\rho/\varepsilon_0$ |
 | 경계 조건 | $\mathbf{E}_{\text{위}} - \mathbf{E}_{\text{아래}} = (\sigma/\varepsilon_0)\hat{\mathbf{n}}$, $V$ 연속 |
@@ -1476,14 +1475,14 @@ $$
 | 용어 | 뜻 |
 |---|---|
 | 중첩 원리 | 여러 전하의 힘(장)은 각 전하가 혼자 줄 때의 벡터합이다 |
-| 분리 벡터 | 원천점에서 관측점을 향하는 벡터 $\boldsymbol{\mathcal{R}} = \mathbf{r} - \mathbf{r}'$ |
+| 분리 벡터 | 원천점 $\mathbf{r}'$에서 관측점 $\mathbf{r}$을 향하는 벡터 $\mathbf{r} - \mathbf{r}'$ |
 | 디랙 델타 함수 | 한 점 밖에서 0이고 적분이 1인 일반화된 함수. 점전하의 밀도 $q\,\delta^3(\mathbf{r} - \mathbf{r}_0)$ |
 | 가우스 법칙 | $\nabla\cdot\mathbf{E} = \rho/\varepsilon_0$ (적분형: 닫힌 곡면의 선속 $= Q_{\text{안}}/\varepsilon_0$) |
 | 헬름홀츠 정리 | 벡터장은 발산·회전과 무한대의 경계 조건으로 정해진다 |
 | 전위 | $\mathbf{E} = -\nabla V$를 만족하는 스칼라 함수. 기준점에 따라 상수만큼 다르다 |
 | 푸아송 방정식 | $\nabla^2V = -\rho/\varepsilon_0$ |
 | 라플라스 방정식 | 전하가 없는 곳의 $\nabla^2V = 0$ |
-| 그린 함수 | 한 점 원천에 대한 응답. 정전기에서는 $1/(4\pi\varepsilon_0\mathcal{R})$ |
+| 그린 함수 | 한 점 원천에 대한 응답. 정전기에서는 $1/(4\pi\varepsilon_0\lvert\mathbf{r} - \mathbf{r}'\rvert)$ |
 | 공핍층 | p-n 접합에서 운반자가 사라지고 이온화된 불순물만 남은 영역 |
 | 마델룽 상수 | 이온 결정의 정전기 에너지를 $e^2/4\pi\varepsilon_0d$ 단위로 나타낸 수(1차원 사슬 $2\ln2$) |
 | 자체 에너지 | 한 전하 분포를 모으는 데 드는 정전기 에너지. 점전하에서는 발산한다 |
