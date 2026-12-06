@@ -15,7 +15,7 @@ Sims.register('mj-pfk1-mwc', {
     function Rfrac(s, L) { var p = Math.pow(1 + s / KR, 4); return p / (p + L); }
     function K05(L) { var lo = 1e-4, hi = 1e3; for (var k = 0; k < 80; k++) { var m = Math.sqrt(lo * hi); if (v(m, L) < 0.5) lo = m; else hi = m; } return Math.sqrt(lo * hi); }
     function nH(L) { var k = K05(L), e = 1.01, a = v(k / e, L), b = v(k * e, L); return (Math.log(b / (1 - b)) - Math.log(a / (1 - a))) / (2 * Math.log(e)); }
-    var cv = api.canvas({ aspect: function (w) { return w < 640 ? 1.15 : 0.5; }, label: 'PFK-1 의 F6P 속도 곡선과 표시선 농도에서의 활성·R 상태 분율' });
+    var cv = api.canvas({ aspect: function (w) { return w < 640 ? 1.3 : 0.5; }, label: 'PFK-1 의 F6P 속도 곡선과 표시선 농도에서의 활성·R 상태 분율' });
     var ctx = cv.ctx;
     var rL = api.readout('L = [T]/[R]  '), rK = api.readout('K₀.₅, n_H  '), rV = api.readout('표시선에서 v₀/V_max  '), rR = api.readout('R 상태 분율  ');
     var gP = api.group(), pb = [];
@@ -81,11 +81,11 @@ Sims.register('mj-pfk1-mwc', {
         ctx.fillStyle = col; ctx.fillRect(bx, y, bw * Math.max(0, Math.min(1, frac)), 20);
         ctx.fillStyle = T.figInk; ctx.font = '600 11px ' + T.fontMono; ctx.textAlign = 'right'; ctx.fillText((100 * frac).toFixed(frac < 0.01 ? 2 : 1) + ' %', bx + bw, y + 36);
       }
-      var y0 = rb.y + (narrow ? 26 : 60);
+      var y0 = rb.y + (narrow ? 22 : 60);
       ctx.fillStyle = T.figInk; ctx.font = '600 12px ' + T.fontBody; ctx.textAlign = 'left';
       ctx.fillText('표시선 [F6P] = ' + mm(st.s), bx, y0 - 22);
       bar(y0 + 10, vs, T.figBlue, '활성 v₀/V_max');
-      bar(y0 + (narrow ? 70 : 90), Rf, T.figGreen, 'R 상태 분율');
+      bar(y0 + (narrow ? 66 : 90), Rf, T.figGreen, 'R 상태 분율');
       rL.set(fx(L));
       rK.set((k < 10 ? (k < 1 ? k.toFixed(2) : k.toFixed(1)) : '>10') + ' mM, ' + nH(L).toFixed(2));
       rV.set((100 * vs).toFixed(vs < 0.01 ? 2 : 1) + ' %');

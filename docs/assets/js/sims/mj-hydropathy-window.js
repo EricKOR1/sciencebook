@@ -64,7 +64,7 @@ Sims.register('mj-hydropathy-window', {
       var T = api.tokens(), w = cv.w, h = cv.h, narrow = w < 560;
       ctx.clearRect(0, 0, w, h);
       var s = seq(), n = s.length, sm = smooth(), segs = segments(sm);
-      var L = 48, R = w - 14, Tp = 18, B = narrow ? h * 0.62 : h - 70;
+      var L = 48, R = w - 14, Tp = 18, B = narrow ? h * 0.62 : h - 80;
       var YMIN = -4.5, YMAX = 4.5;
       var X = function (i) { return L + (i - 0.5) / n * (R - L); };
       var Y = function (v) { return B - (v - YMIN) / (YMAX - YMIN) * (B - Tp); };

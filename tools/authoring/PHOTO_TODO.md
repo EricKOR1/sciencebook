@@ -44,9 +44,9 @@
 | 단원 | 넣을 자리 | 검색어 또는 파일 |
 |---|---|---|
 | m3-02 | 층운형 구름, 눈이 뚜렷한 태풍 | "stratus cloud", "nimbostratus", "Typhoon eye Himawari" | — 건너뜀(이미 사진 4장)
-| chem-2 | 대전체에 휘는 물줄기, 물의 전기 분해 실물 | "water stream charged rod", "Hofmann voltameter" |
+| chem-2 | 대전체에 휘는 물줄기, 물의 전기 분해 실물 | "water stream charged rod", "Hofmann voltameter" | — ✗ 마땅한 사진 없음(대전체에 휘는 물줄기: 찾지 못함 / 호프만 전기 분해 장치: 박물관 전시 사진에 독일어 안내판·TÜV 표지·경고 그림이 기구 가운데를 가림)
 | chem-3 | NO₂–N₂O₄ 의 온도별 색, 코발트 착이온의 색 변화 (`chem-3-temperature-tubes` 앞) | "nitrogen dioxide temperature equilibrium", "cobalt chloride equilibrium" | — ✔ 넣음(chem-3-no2-n2o4-temperatures; 코발트 착이온은 못 함)
-| chem-4 | 부피 플라스크·피펫 | "volumetric flask" |
+| chem-4 | 부피 플라스크·피펫 | "volumetric flask" | — ✔ 넣음(chem-4-volumetric-flasks; 피펫은 못 함)
 | uphy-5 | 타코마 다리, 초음속 충격파 | "Tacoma Narrows Bridge 1940 collapse", "FA-18 Hornet sonic boom vapor cone" | — ✔ 넣음(uphy-5-tacoma-narrows-collapse; 초음속 충격파는 못 함)
 | uphy-11 | 광섬유의 전반사, CD 의 회절색 | "optical fiber light total internal reflection" | — ✔ 넣음(uphy-11-light-in-rod-tir; CD 회절색은 못 함)
 
@@ -86,7 +86,7 @@
 | uearth-9 | 빙하 코어, 나이테, 유공충, 석순 단면, 해빙 감소, 해수면 상승, 산호 백화, 영구 동토 | "ice core section annual layers", "tree ring cross section", "foraminifera SEM", "stalagmite cross section", "Arctic sea ice minimum 1979 2012", "coastal flooding king tide", "coral bleaching", "thawing permafrost" | — ✔ 넣음(uearth-9-redwood-tree-rings)
 | 3-1 | 카르스트 지형 전경·돌리네, 태풍 위성 사진 | "karst landscape doline", "typhoon satellite eye" | — ✗ 마땅한 사진 없음(태풍 위성 사진은 GIF 원본만 있어 받지 않음, 카르스트는 탑 카르스트 풍경뿐이라 돌리네 사진 못 찾음)
 | 3-2 | 열곡대, 습곡 산맥, 해구, 화산재·분출, 화산 이류, 지열 발전소, 지진 피해, 백두산 천지 | "East African Rift", "Thingvellir rift Iceland", "Himalaya aerial", "Andes subduction volcano", "Japan Trench bathymetry", "Eyjafjallajökull ash plume 2010", "Pinatubo 1991 eruption", "Nevado del Ruiz lahar Armero", "geothermal power plant Iceland Nesjavellir", "Pohang earthquake 2017 damage", "Baekdu Heaven Lake" | — ✔ 넣음(3-2-eyjafjallajokull-ash-plume; 나머지 항목은 못 함) — ✔ 넣음(3-2-himalaya-from-iss)
-| 5-3 | 사막화, 황사, 녹색 장벽, 산호 백화, 해빙 감소, 엘니뇨 수온, 마우나로아 관측소 | "Sahel desertification", "Asian dust storm satellite", "Great Green Wall", "coral bleaching", "Arctic sea ice minimum", "El Nino 1997 SST anomaly", "Mauna Loa Observatory" | — ✔ 넣음(5-3-coral-bleaching, 5-3-arctic-sea-ice-minimum)
+| 5-3 | 사막화, 황사, 녹색 장벽, 산호 백화, 해빙 감소, 엘니뇨 수온, 마우나로아 관측소 | "Sahel desertification", "Asian dust storm satellite", "Great Green Wall", "coral bleaching", "Arctic sea ice minimum", "El Nino 1997 SST anomaly", "Mauna Loa Observatory" | — ✔ 넣음(5-3-coral-bleaching, 5-3-arctic-sea-ice-minimum) — ✔ 넣음(5-3-mauna-loa-observatory)
 | m3-07 | 지진 해일, 액상화, 산사태, 태풍의 눈, 도시 침수, 가뭄, 화산재, 면진 장치 | "2011 Tohoku tsunami aerial", "soil liquefaction", "landslide aerial", "typhoon eye satellite", "urban flooding", "drought reservoir", "volcanic ash fall", "seismic base isolation bearing" | — ✔ 넣음(m3-07-tsunami-otsuchi, m3-07-typhoon-eye; 액상화 사진은 받아 두었으나 단원당 2장 제한으로 넣지 않음) — ✔ 넣음(m3-07-soil-liquefaction)
 
 ### 검수 때 확인할 것(추가)

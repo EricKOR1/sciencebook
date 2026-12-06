@@ -33,7 +33,7 @@ Sims.register('mj-glycolysis-energy-steps', {
     ['적혈구(원고 표)', '모든 농도 1 M(표준)', '모든 농도 1 mM', 'ATP/ADP 비를 1로 낮춤'].forEach(function (n, k) {
       presetBtns.push(api.button(n, function () { setPreset(k); }, { toggle: true, pressed: k === 0, parent: gP }));
     });
-    function fC(v) { var c = Math.pow(10, v); return c >= 1000 ? (c / 1000).toPrecision(2) + ' M' : c >= 1 ? c.toPrecision(2) + ' mM' : (c * 1000).toPrecision(2) + ' μM'; }
+    function fC(v) { var c = Math.pow(10, v), p = function (x) { return x >= 100 ? x.toFixed(0) : x.toPrecision(2); }; return c >= 1000 ? p(c / 1000) + ' M' : c >= 1 ? p(c) + ' mM' : p(c * 1000) + ' μM'; }
     function fR(v) { var r = Math.pow(10, v); return r >= 100 ? r.toFixed(0) : r >= 10 ? r.toFixed(1) : r >= 1 ? r.toFixed(2) : r.toPrecision(2); }
     var SL = [['glc', '포도당'], ['g6p', 'G6P'], ['f6p', 'F6P'], ['fbp', 'F1,6BP'], ['dhap', 'DHAP'], ['gap', 'GAP'], ['pep', 'PEP'], ['pyr', '피루브산'], ['pi', 'Pᵢ']];
     var sliders = {}, lock = false;
@@ -89,8 +89,9 @@ Sims.register('mj-glycolysis-energy-steps', {
         // ΔG′° 표시(짧은 회색 가로선)
         ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.2; ctx.setLineDash([3, 2]);
         ctx.beginPath(); ctx.moveTo(x0 - 3, f.sy(DG0[i])); ctx.lineTo(x1 + 3, f.sy(DG0[i])); ctx.stroke(); ctx.setLineDash([]);
-        ctx.font = (narrow ? '10px ' : '11px ') + T.fontMono; ctx.textAlign = 'center'; ctx.fillStyle = T.figInk;
-        ctx.fillText(f1(g[i]), (x0 + x1) / 2, g[i] >= 0 ? y1 - 4 : y1 + 12);
+        ctx.font = (narrow ? '9px ' : '11px ') + T.fontMono; ctx.textAlign = 'center'; ctx.fillStyle = T.figInk;
+        var lift = narrow && i % 2 ? 11 : 0;
+        ctx.fillText(narrow ? f1(g[i]).replace('+', '') : f1(g[i]), (x0 + x1) / 2, g[i] >= 0 ? y1 - 4 - lift : y1 + 12 + lift);
         ctx.font = (narrow ? '10px ' : '11px ') + T.fontBody; ctx.fillStyle = T.figMuted;
         ctx.fillText(String(i + 1), (x0 + x1) / 2, f.B + 13);
         ctx.fillText(narrow ? SHORT[i] : NAMES[i].length > 6 ? SHORT[i] : NAMES[i], (x0 + x1) / 2, f.B + 26);
