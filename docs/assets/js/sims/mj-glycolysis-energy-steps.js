@@ -77,7 +77,8 @@ Sims.register('mj-glycolysis-energy-steps', {
       ctx.clearRect(0, 0, w, h);
       var g = dG();
       // ① 막대
-      var lo = Math.min(-40, Math.min.apply(null, g) - 6), hi = Math.max(30, Math.max.apply(null, g) + 6);
+      var pad = narrow ? 14 : 6;   // 좁은 화면은 엇갈린 숫자가 축 밖으로 나가지 않게 여유를 더 둔다
+      var lo = Math.min(-40, Math.min.apply(null, g) - pad), hi = Math.max(30, Math.max.apply(null, g) + pad);
       var r1 = { x: 0, y: 0, w: w, h: h * 0.46 };
       var f = panel(T, r1, [lo, hi], '단계별 ΔG (반응 한 번, kJ/mol)', 'ΔG (kJ/mol)');
       var n = 10, bw = (f.R - f.L) / n;
@@ -89,8 +90,8 @@ Sims.register('mj-glycolysis-energy-steps', {
         // ΔG′° 표시(짧은 회색 가로선)
         ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.2; ctx.setLineDash([3, 2]);
         ctx.beginPath(); ctx.moveTo(x0 - 3, f.sy(DG0[i])); ctx.lineTo(x1 + 3, f.sy(DG0[i])); ctx.stroke(); ctx.setLineDash([]);
-        ctx.font = (narrow ? '9px ' : '11px ') + T.fontMono; ctx.textAlign = 'center'; ctx.fillStyle = T.figInk;
-        var lift = narrow && i % 2 ? 11 : 0;
+        ctx.font = '11px ' + T.fontMono; ctx.textAlign = 'center'; ctx.fillStyle = T.figInk;
+        var lift = narrow && i % 2 ? 13 : 0;
         ctx.fillText(narrow ? f1(g[i]).replace('+', '') : f1(g[i]), (x0 + x1) / 2, g[i] >= 0 ? y1 - 4 - lift : y1 + 12 + lift);
         ctx.font = (narrow ? '10px ' : '11px ') + T.fontBody; ctx.fillStyle = T.figMuted;
         ctx.fillText(String(i + 1), (x0 + x1) / 2, f.B + 13);
