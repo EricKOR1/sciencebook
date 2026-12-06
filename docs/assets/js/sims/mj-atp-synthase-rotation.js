@@ -53,7 +53,7 @@ Sims.register('mj-atp-synthase-rotation', {
           [MY0, MY1].forEach(function (y) {
             g.poly([[-2.4, y, -2.4], [2.4, y, -2.4], [2.4, y, 2.4], [-2.4, y, 2.4]].map(Y), T.figSoftAmber, { alpha: 0.28, stroke: T.figAmber, strokeWidth: 1 });
           });
-          g.text(Y([-2.2, MY1 + 0.55, -1.6]), '막 사이 공간 (P쪽, Fₒ 쪽)', { size: 12, align: 'left', color: T.figMuted });
+          g.text(Y([-2.3, MY1 + 0.08, -1.6]), '막 사이 공간 (P쪽, Fₒ 쪽)', { size: 12, align: 'left', color: T.figMuted });
           g.text(Y([-2.2, MY0 - 1.0, -1.6]), '기질 (N쪽)', { size: 12, align: 'left', color: T.figMuted });
           // c 고리
           for (var j = 0; j < st.c; j++) {
@@ -62,7 +62,7 @@ Sims.register('mj-atp-synthase-rotation', {
             g.sphere(Y(P(R + 0.02, a, (MY0 + MY1) / 2)), 0.1, protonated(j) ? T.figBlue : T.figPaper, { outline: T.figAmber, flat: true });
           }
           g.circle(Y([0, MY1 + 0.05, 0]), R, [0, 1, 0], T.figAmber, { width: 1.5 });
-          g.text(Y(P(R + 0.1, Math.PI * 0.75, MY1 + 0.3)), 'c 고리 (c' + st.c + ')', { size: 12, color: T.figAmber, bold: true });
+          g.text(Y(P(R + 0.1, Math.PI * 0.75, MY1 + 0.75)), 'c 고리 (c' + st.c + ')', { size: 12, color: T.figAmber, bold: true });
           // a 소단위(상자)
           var ar = R + 0.2, aw = 0.5, ad = 0.55;
           var bx = [[ar, MY0 - 0.1, -ad], [ar + aw, MY0 - 0.1, -ad], [ar + aw, MY0 - 0.1, ad], [ar, MY0 - 0.1, ad]];
@@ -106,7 +106,7 @@ Sims.register('mj-atp-synthase-rotation', {
           if (i % 2 === 0) {
             var bi = i / 2, s = ss.s[bi];
             g.sphere(Y(P(0.68, an, YH)), 0.43, col[s], { outline: s === 'O' ? T.figMuted : col[s], alpha: 0.92 });
-            g.text(Y(P(1.18, an, YH)), 'β' + (bi + 1) + ' ' + s, { size: 12, bold: true, color: s === 'O' ? T.figInk : col[s] });
+            g.text(Y(P(1.4, an, YH)), 'β' + (bi + 1) + ' ' + s, { size: 12, bold: true, color: s === 'O' ? T.figInk : col[s] });
           } else {
             g.sphere(Y(P(0.68, an, YH)), 0.38, T.figSoftBlue, { outline: T.figBlue, alpha: 0.85 });
           }
@@ -175,7 +175,7 @@ Sims.register('mj-atp-synthase-rotation', {
       if (sn !== so) {
         if (!st.obs) st.atp++;
         if (dth < 0) st.rel.push({ b: sn, t: 0, lab: 'ATP' });          // 합성: T → O 가 된 β 에서 ATP 방출
-        else st.rel.push({ b: (sn + 1) % 3, t: 0, lab: 'ADP + Pᵢ' });   // 가수 분해: O → L 이 된 β 에서 ADP + Pᵢ
+        else st.rel.push({ b: sn, t: 0, lab: 'ADP + Pᵢ' });   // 가수 분해: L → O 가 된(열린) β 에서 ADP + Pᵢ 방출
       }
       return before;
     }

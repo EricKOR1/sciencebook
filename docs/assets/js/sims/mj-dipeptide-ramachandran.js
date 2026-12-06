@@ -3,7 +3,7 @@ Sims.register('mj-dipeptide-ramachandran', {
   title: '이펩타이드의 φ·ψ 돌리기 — 충돌이 라마찬드란 도표를 만든다',
   caption: '슬라이더로 가운데 잔기의 φ(N–Cα 둘레)와 ψ(Cα–C 둘레)를 돌려 보자. 위는 Ac-X-NHMe 의 공-막대 모형(메틸은 공 하나로 줄임)이고, 판데르발스 접촉 거리보다 가까워진 원자쌍은 빨간 반투명 공으로 표시된다. ' +
     '아래 라마찬드란 도표의 색칠은 같은 모형으로 2° 간격마다 계산한 허용 영역이다(진한 색: 완전 허용, 연한 색: 경계 허용 — 정상 접촉 거리보다 가깝지만 바깥 한계보다는 먼 경우). 도표를 눌러도 (φ, ψ) 가 옮겨 간다. ' +
-    'Ala ↔ Gly 를 바꾸면 같은 (φ, ψ) 에서 Cβ 충돌이 생기고 사라지며, Pro 는 고리 때문에 φ 가 −63° ± 15° 로 묶인다. ' +
+    'Ala ↔ Gly 를 바꾸면 같은 (φ, ψ) 에서 Cβ 충돌이 생기고 사라지며, Pro 는 고리 때문에 φ 가 −63° ± 15° 로 묶인다. 이 고정 모형에서는 αR (−57°, −47°) 이 C(0)···C(1) 접촉 때문에 \'경계 허용\'으로 나온다(라마찬드란의 고전 계산과 같은 결과). 실제 단백질에서는 N–Cα–C 각이 조금 벌어져(약 111°) αR 이 가장 흔한 자리이다. ' +
     '모형: Pauling–Corey 결합 길이·각(N–Cα–C 109.5°, ω = 180°), Ramachandran–Sasisekharan 의 접촉 거리, 세 결합 이상 떨어진 원자쌍만 판정, Cα 의 H 는 판정에서 뺌. 프롤린 지도는 알라닌 지도를 φ 띠로 자른 단순화이다.',
   init: function (api) {
     var N = 'mj-dipeptide-ramachandran';
@@ -155,7 +155,7 @@ Sims.register('mj-dipeptide-ramachandran', {
         // 가운데 잔기에 고정한 틀: x = N(1)→C(1), y = 그 가운데에서 Cα(1) 쪽. φ 는 왼쪽, ψ 는 오른쪽 토막을 돌린다
         var n1 = at[3][2], c1 = at[8][2], mid = vmul(vadd(n1, c1), 0.5);
         var ex = vnorm(vsub(c1, n1)), ey = vsub(at[5][2], mid); ey = vnorm(vsub(ey, vmul(ex, vdot(ey, ex)))); var ez = vcross(ex, ey);
-        var P = at.map(function (a) { var q = vsub(a[2], mid); return [vdot(q, ex), vdot(q, ey) - 0.8, vdot(q, ez)]; });
+        var P = at.map(function (a) { var q = vsub(a[2], mid); return [vdot(q, ex), vdot(q, ey) + 0.4, vdot(q, ez)]; });
         d.bonds.forEach(function (b) { g.line(P[b[0]], P[b[1]], T.figInk, { width: 3 }); });
         if (st.kind === 'Pro') {   // 고리: Cα1–Cβ–Cγ–Cδ–N1 (Cγ 는 엔벨로프 어림)
           var cb = P[7], cd = P[4], mid = vmul(vadd(cb, cd), 0.5), out = vnorm(vsub(mid, vmul(vadd(P[3], P[5]), 0.5)));

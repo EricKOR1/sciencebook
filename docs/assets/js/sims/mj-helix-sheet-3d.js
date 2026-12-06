@@ -6,6 +6,7 @@ Sims.register('mj-helix-sheet-3d', {
     '\'프롤린으로 바꾸기\'는 나선 가운데 7번 잔기를 Pro 로 바꾼다: 질소에 H 대신 고리의 Cδ 가 붙어 N(7)–H···O(3) 수소 결합이 사라지고, 앞 잔기들의 φ·ψ 가 조금씩 바뀌어 나선 축이 약 26° 꺾인다. ' +
     '좌표는 모두 같은 주사슬 기하(Pauling–Corey 결합 길이·각, ω = 180°)에 φ·ψ 를 넣어 세웠다: α 나선 (−57°, −47°), 역평행 가닥 (−139°, +135°), 평행 가닥 (−119°, +113°). ' +
     '가닥 사이 거리와 어긋남은 수소 결합(N···O 약 0.29 nm)이 가장 많이 생기도록 맞췄고, 프롤린 꺾임의 φ·ψ 는 다른 수소 결합을 유지하는 가장 작은 변화로 계산한 값이다. ' +
+    '모형 수치(바퀴당 3.6 잔기, 피치 0.53 nm)는 이상 기하로 세운 모형의 계산값으로, 본문의 0.54 nm(= 3.6 × 0.15)와는 반올림 차이다. ' +
     '"곁사슬 전체"는 곁사슬을 Cβ 너머의 큰 공 하나로 줄여 나타낸 것이다.',
   init: function (api) {
     var N = 'mj-helix-sheet-3d';
@@ -161,7 +162,7 @@ Sims.register('mj-helix-sheet-3d', {
     }
     var hits = [];
     var sc = api.scene3d({
-      yaw: 0.25, pitch: 0.35, dist: 60, scale: 0.056, label: 'α 나선 또는 β 병풍의 주사슬 입체 모형과 수소 결합',
+      yaw: 0.25, pitch: 0.35, dist: 60, scale: 0.050, label: 'α 나선 또는 β 병풍의 주사슬 입체 모형과 수소 결합',
       aspect: function (w) { return w < 560 ? 1.05 : 0.56; },
       draw: function (g, T, S) {
         var md = model(), res = md.res, sel = res[st.sel], helix = st.mode === 'helix';
