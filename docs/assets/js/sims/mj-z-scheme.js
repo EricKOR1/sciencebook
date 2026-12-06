@@ -49,7 +49,7 @@ Sims.register('mj-z-scheme', {
 
     function layout() {
       var w = cv.w, h = cv.h, small = w < 560;
-      var L = small ? 44 : 58, R = w - (small ? 10 : 16), T = small ? 30 : 26, B = h - (small ? 26 : 22);
+      var L = small ? 52 : 58, R = w - (small ? 10 : 16), T = small ? 30 : 26, B = h - (small ? 26 : 22);
       var lo = -1.6, hi = 1.4;
       return { L: L, R: R, T: T, B: B, small: small,
         X: function (fx) { return L + 8 + fx * (R - L - 16); },
@@ -132,7 +132,7 @@ Sims.register('mj-z-scheme', {
         ctx.beginPath(); ctx.arc(p.x, p.y, ly.small ? 5 : 6, 0, 7); ctx.fill(); ctx.stroke();
         ctx.fillStyle = T.figInk; ctx.font = (key ? '600 ' : '') + (ly.small ? '11px ' : '12px ') + T.fontBody;
         var name = c[0].replace('Q_A', 'Qᴀ').replace('F_X·F_A·F_B', ly.small ? 'Fe–S' : 'Fₓ·Fᴀ·Fʙ');
-        var below = (k === 'p680' || k === 'p700' || k === 'h2o' || k === 'pc' || k === 'b6f' || k === 'pq' || k === 'nadp');
+        var below = (k === 'p680' || k === 'p700' || k === 'h2o' || (k === 'pc' && !ly.small) || k === 'b6f' || k === 'pq' || k === 'nadp');
         ctx.textAlign = (k === 'nadp') ? 'right' : 'center';
         var tx = k === 'nadp' ? p.x + 8 : p.x;
         if (k === 'p680s' || k === 'p700s') { ctx.textAlign = 'right'; tx = p.x - 8; }

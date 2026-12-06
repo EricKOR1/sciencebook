@@ -95,7 +95,8 @@ Sims.register('mj-hydropathy-window', {
       ctx.font = '600 11px ' + T.fontBody; ctx.fillStyle = T.figViolet; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
       var wlab = '고른 창 ' + st.w + '잔기, 평균 ' + mean.toFixed(2).replace('-', '−');
       var wy = Y(mean) - 15 > Tp + 26 ? Y(mean) - 15 : Y(mean) + 15;   // 창 상자 위(자리가 없으면 아래)
-      ctx.fillText(wlab, Math.min(Math.max((X(a) + X(b)) / 2, L + 70), R - 70), wy);
+      var wx = Math.min(Math.max((X(a) + X(b)) / 2, L + 70), R - 70);
+      ctx.lineWidth = 4; ctx.lineJoin = 'round'; ctx.strokeStyle = T.figPanel || T.figPaper; ctx.strokeText(wlab, wx, wy); ctx.fillText(wlab, wx, wy);
       // 곡선
       ctx.strokeStyle = T.figBlue; ctx.lineWidth = 2.2; ctx.beginPath();
       sm.forEach(function (p, k) { var x = X(p[0]), y = Y(p[1]); if (k) ctx.lineTo(x, y); else ctx.moveTo(x, y); });

@@ -5,7 +5,7 @@ Sims.register('mj-kinetic-proofreading', {
     '올바른 tRNA 의 k_off = 1 s⁻¹, 틀린 tRNA 의 k_off = e^(ΔΔG/RT) s⁻¹ (310 K)이고, 각 tRNA 의 도착 속도는 10 s⁻¹ × 농도 비이다. 통과 확률은 단계마다 m/(m + k_off). ' +
     '점 하나가 tRNA 한 번의 도착이다: 회색 = 초기 선택에서 해리, 호박색 = GTP 를 쓴 뒤 교정에서 버림, 초록 = 올바른 아미노산 결합, 빨강 = 틀린 아미노산 결합. ' +
     '아래 그래프는 m 에 따른 이론 오류율(실선)과 기준선 f₀ = e^(−ΔΔG/RT)·(농도 비), f₀²·(농도 비)(점선), 그리고 신장 속도·GTP 소비를 보여 준다. 주황 점은 몬테카를로로 센 값이다. ' +
-    '‘예제 15’는 f₀ = 1/100(ΔΔG = 11.9 kJ/mol), 틀린 tRNA 10배, m 을 느리게 하여 오류율 ≈ 10⁻³ 을, ‘문제 17’은 m = 0.1 s⁻¹ 에서 단계별 비 0.011, 전체 1.2×10⁻⁴, GTP 약 11개를 재현한다.',
+    '‘예제 15’는 f₀ = 1/100(ΔΔG = 11.9 kJ/mol), 틀린 tRNA 10배, m 을 느리게 하여 오류율 ≈ 10⁻³ 을 재현하고, ‘문제 17 조건’은 문제 17 의 수치(k_off = 1·100 s⁻¹, m = 0.1 s⁻¹)만 불러온다. 몬테카를로는 틀린 결합이 몇 개 쌓이지 않으면 값이 크게 흔들리므로, 그때는 이론값을 읽는다.',
   init: function (api) {
     var RT = 8.314e-3 * 310, KC = 1, ARR = 10;
     var st = { ddg: 11.87, ratio: 1, pr: true, lm: -1, run: true };
@@ -21,7 +21,7 @@ Sims.register('mj-kinetic-proofreading', {
       if (!(v > 0)) return '0';
       var e = Math.floor(Math.log10(v)), m = v / Math.pow(10, e);
       if (+m.toFixed((d || 2) - 1) >= 10) { m /= 10; e += 1; }
-      if (e >= -2 && e <= 2) return v.toPrecision(d || 2);
+      if (e >= -2 && e <= 2) { var ps = v.toPrecision(d || 2); return ps.indexOf('e') >= 0 ? String(+ps) : ps; }
       return m.toFixed((d || 2) - 1) + '×10' + sup(e);
     }
     var sD = api.slider({ id: 'mj-kinetic-proofreading-ddg', label: 'ΔΔG', min: 0, max: 20, step: 0.01, value: st.ddg, format: function (v) { return v.toFixed(1) + ' kJ/mol (f₀ = ' + sci(Math.exp(-v / RT)) + ')'; }, onInput: function (v) { st.ddg = v; reset(); draw(); } });
@@ -34,7 +34,7 @@ Sims.register('mj-kinetic-proofreading', {
     var g2 = api.group();
     function preset(ddg, ratio, lm) { st.pr = true; pb.setAttribute('aria-pressed', 'true'); pb.textContent = '교정 단계 켜짐'; sD.set(ddg); sR.set(ratio); sM.set(lm); reset(); batch(200000); draw(); }
     api.button('예제 15 (f₀ = 1/100, 10배, 느린 m)', function () { preset(RT * Math.log(100), 10, -2); }, { parent: g2 });
-    api.button('문제 17 (m = 0.1 s⁻¹)', function () { preset(RT * Math.log(100), 1, -1); }, { parent: g2 });
+    api.button('문제 17 조건 (m = 0.1 s⁻¹)', function () { preset(RT * Math.log(100), 1, -1); }, { parent: g2 });
     function par(lm) {
       var m = Math.pow(10, lm === undefined ? st.lm : lm), kw = KC * Math.exp(st.ddg / RT), r = st.ratio;
       var p1c = m / (m + KC), p1w = m / (m + kw);
@@ -132,7 +132,7 @@ Sims.register('mj-kinetic-proofreading', {
       function lineAt(f, yv, col, dash, lab) {
         if (yv < lo || yv > 0) return;
         ctx.save(); ctx.strokeStyle = col; ctx.setLineDash(dash); ctx.lineWidth = 1.2; ctx.beginPath(); ctx.moveTo(f.L, f.sy(yv)); ctx.lineTo(f.R, f.sy(yv)); ctx.stroke(); ctx.restore();
-        txt(lab, f.L + 4, f.sy(yv) - 4, col, 'left', false, 11);
+        txt(lab, f.R - 4, f.sy(yv) - 4, col, 'right', false, 11);
       }
       lineAt(fa, Math.log10(Math.min(1, f0 / (1 + f0))), T.figMuted, [5, 4], 'f₀ 한계 (한 번 선택)');
       lineAt(fa, Math.log10(Math.min(1, f0 * f0 / st.ratio / (1 + f0 * f0 / st.ratio))), T.figViolet, [5, 4], 'f₀² 한계 (두 번 선택)');
@@ -149,7 +149,7 @@ Sims.register('mj-kinetic-proofreading', {
       txt('초록: 속도', fb.R - 4, fb.Tp + 14, T.figGreen, 'right', true, 11);
       txt('호박 점선: GTP', fb.R - 4, fb.Tp + 28, T.figAmber, 'right', true, 11);
       rE.set(sci(P.err));
-      rM.set(cnt.c + cnt.w > 0 ? sci(cnt.w / (cnt.c + cnt.w)) + ' (' + (cnt.c + cnt.w).toLocaleString('ko-KR') + '개 결합 중 ' + cnt.w + '개)' : '–');
+      rM.set(cnt.c + cnt.w > 0 ? sci(cnt.w / (cnt.c + cnt.w)) + ' (' + (cnt.c + cnt.w).toLocaleString('ko-KR') + '개 결합 중 ' + cnt.w + '개' + (cnt.w < 10 ? ', 표본이 적어 아직 믿기 어렵다' : '') + ')' : '– (아직 결합 없음)');
       rS.set(sci(P.step, 3) + (st.pr ? ' (두 번 → ' + sci(P.step * P.step, 2) + ')' : ' (한 번)'));
       rG.set(P.gtp.toFixed(P.gtp < 100 ? 1 : 0) + (cnt.c + cnt.w > 0 ? ' (센 값 ' + (cnt.gtp / (cnt.c + cnt.w)).toFixed(1) + ')' : ''));
       rV.set(sci(P.speed, 2) + ' aa/s');

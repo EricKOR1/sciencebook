@@ -21,13 +21,13 @@ Sims.register('mj-lac-operon-binding', {
       if (v === 0) return '0';
       var e = Math.floor(Math.log10(Math.abs(v))), m = v / Math.pow(10, e);
       if (m >= 9.995) { m /= 10; e += 1; }
-      if (e >= -2 && e <= 2) return v.toPrecision(d || 2);
+      if (e >= -2 && e <= 2) { var ps = v.toPrecision(d || 2); return ps.indexOf('e') >= 0 ? String(+ps) : ps; }
       return m.toFixed(d ? d - 1 : 1) + '×10' + sup(e);
     }
     function sup(e) { var s = String(e), map = { '-': '⁻', '0': '⁰', '1': '¹', '2': '²', '3': '³', '4': '⁴', '5': '⁵', '6': '⁶', '7': '⁷', '8': '⁸', '9': '⁹' }; return s.split('').map(function (c) { return map[c]; }).join(''); }
-    function conc(M) { return M >= 1e-6 ? (M * 1e6).toPrecision(3) + ' μM' : M >= 1e-9 ? (M * 1e9).toPrecision(3) + ' nM' : (M * 1e12).toPrecision(3) + ' pM'; }
+    function conc(M) { return M >= 1e-3 ? (M * 1e3).toPrecision(3) + ' mM' : M >= 1e-6 ? (M * 1e6).toPrecision(3) + ' μM' : M >= 1e-9 ? (M * 1e9).toPrecision(3) + ' nM' : (M * 1e12).toPrecision(3) + ' pM'; }
     var sN = api.slider({ id: 'mj-lac-operon-binding-n', label: '세포당 억제자 사량체', min: 1, max: 100, step: 1, value: st.n, format: function (v) { return v + '개 = ' + (v * 1.66).toFixed(v < 10 ? 2 : 1) + ' nM'; }, onInput: function (v) { st.n = v; draw(); } });
-    var sFr = api.slider({ id: 'mj-lac-operon-binding-free', label: '자유 억제자 [R]', min: -11, max: -6.5, step: 0.01, value: st.lfree, format: function (v) { return conc(Math.pow(10, v)); }, onInput: function (v) { st.lfree = v; draw(); } });
+    var sFr = api.slider({ id: 'mj-lac-operon-binding-free', label: '자유 억제자 [R]', min: -11, max: -6.5, step: 0.001, value: st.lfree, format: function (v) { return conc(Math.pow(10, v)); }, onInput: function (v) { st.lfree = v; draw(); } });
     var sI = api.slider({ id: 'mj-lac-operon-binding-iptg', label: 'IPTG', min: -8.2, max: -3, step: 0.02, value: st.liptg, format: function (v) { return v <= -8.1 ? '0' : conc(Math.pow(10, v)); }, onInput: function (v) { st.liptg = v; draw(); } });
     var g2 = api.group();
     var hb = [1, 2].map(function (h) { return api.button('힐 계수 ' + h, function () { st.hill = h; sync(); draw(); }, { toggle: true, pressed: h === 1, parent: g2 }); });
@@ -86,7 +86,7 @@ Sims.register('mj-lac-operon-binding', {
       ctx.strokeStyle = T.figLine; ctx.lineWidth = 1; ctx.strokeRect(L, Tp, R - L, B - Tp);
       ctx.font = '11px ' + T.fontMono;
       for (var e = X0; e <= X1; e++) {
-        ctx.fillStyle = T.figMuted; ctx.textAlign = 'center';
+        ctx.fillStyle = T.figMuted; ctx.textAlign = e === X1 ? 'right' : e === X0 ? 'left' : 'center';
         var lab = e === -6 ? '1 μM' : e === -3 ? '1 mM' : e === -9 ? '1 nM' : '10' + sup(e);
         ctx.fillText(lab, sx(e), B + 14);
         ctx.save(); ctx.strokeStyle = T.figLine; ctx.setLineDash([2, 4]); ctx.beginPath(); ctx.moveTo(sx(e), Tp); ctx.lineTo(sx(e), B); ctx.stroke(); ctx.restore();
@@ -110,8 +110,8 @@ Sims.register('mj-lac-operon-binding', {
       }
       curve(true, T.figMuted, 2, [6, 4]);
       curve(false, T.figBlue, 2.6);
-      txt('포도당 없음 (CAP 켜짐)', R - 6, sy(0) + 16, T.figBlue, 'right', true, 11);
-      txt('포도당 있음 (점선)', R - 6, sy(Math.log10(1 / st.cap)) + 16, T.figMuted, 'right', false, 11);
+      txt('실선: 포도당 없음 (CAP 켜짐)', L + 6, Tp + 14, T.figBlue, 'left', true, 11);
+      txt('점선: 포도당 있음', L + 6, Tp + 28, T.figMuted, 'left', false, 11);
       // 현재 점
       var I = iptg(), cur = model(I, st.glu);
       var cx = I > 0 ? sx(Math.log10(I)) : L, cy = sy(Math.max(Y0, Math.log10(cur.expr)));
