@@ -34,7 +34,7 @@ Sims.register('mj-supercoil-explorer', {
       aspect: function (w) { return w < 560 ? 1.55 : 0.6; },
       label: '고리 DNA 축의 플렉토넴 모형과 초나선 자유 에너지 그래프',
       draw: function (g, T, Sc) {
-        var small = Sc && Sc.w < 560, ox = small ? 0 : -1.55, oy = small ? 1.45 : 0, k = small ? 0.72 : 0.82;
+        var small = Sc && Sc.w < 560, Lx = 1.7 + 0.9 * Math.min(1, st.n / 12000), ox = small ? 0 : -1.5, oy = small ? 1.45 : 0, k = small ? 0.72 : Math.min(0.82, 1.7 / (Lx + 0.1));
         var P = shape().map(function (p) { return [p[0] * k + ox, p[1] * k + oy, p[2] * k]; });
         var col = dLk() < -0.5 ? T.figBlue : (dLk() > 0.5 ? T.figRed : T.figTeal);
         g.path(P, col, { width: small ? 5 : 6, closed: true });
