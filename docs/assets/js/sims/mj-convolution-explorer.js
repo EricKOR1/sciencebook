@@ -2,14 +2,14 @@
 Sims.register('mj-convolution-explorer', {
   title: '합성곱과 충격 응답 탐색기 — y(t) = ∫ h(t − τ) x(τ) dτ',
   caption: '위 그래프에서 입력 x(τ)(파랑)와 뒤집어 t만큼 옮긴 충격 응답 h(t − τ)(빨강)를 함께 보고, 시각 t를 움직이거나 재생해 보자. 두 함수의 곱 x(τ)h(t − τ)(주황으로 칠한 부분)의 넓이가 그 순간의 출력 y(t)이며, 아래 그래프에 한 점씩 쌓인다. ' +
-    '1차 계는 h = e^(−t/τ)/τ, 2차 계는 H(s) = ω₀²/(s² + 2γs + ω₀²)의 충격 응답이다(두 계 모두 계단 입력의 최종 출력이 1이 되게 맞췄다). 2차 계의 극은 오른쪽 위 s 평면에 ×로 나타난다. ' +
+    '1차 계는 h = e^(−t/τ)/τ, 2차 계는 H(s) = ω₀²/(s² + 2γs + ω₀²)의 충격 응답이다(두 계 모두 계단 입력의 최종 출력이 1이 되게 맞췄다). 충격 응답을 이루는 H(s)의 극(1차 계는 −1/τ 하나, 2차 계는 둘)은 s 평면 창에 ×로 나타난다. ' +
     '"직접 그리기"를 고르면 위 그래프를 끌어 입력을 그릴 수 있다. 입력의 높이는 1이며, 시간 단위는 임의이다(예제 9 조건은 ms로 읽고 출력에 V₀ = 5.0 V를 곱한다). 적분은 간격 0.005의 사다리꼴 합으로 계산했다.',
   init: function (api) {
     var TMAX = 10, N = 2000, DT = TMAX / N;
     var st = { sys: 1, tau: 1, w0: 4, gam: 0.5, inp: 'pulse', T: 2, Om: 2, t: 4 };
     var xs = new Float64Array(N + 1), hs = new Float64Array(N + 1), ys = new Float64Array(N + 1);
     var drawn = new Float64Array(N + 1);
-    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.35 : 0.62; }, label: '입력과 뒤집어 옮긴 충격 응답, 그 곱의 넓이, 출력 y(t)와 s 평면의 극' });
+    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.55 : 0.62; }, label: '입력과 뒤집어 옮긴 충격 응답, 그 곱의 넓이, 출력 y(t)와 s 평면의 극' });
     var ctx = cv.ctx;
 
     var gS = api.group();
@@ -109,9 +109,9 @@ Sims.register('mj-convolution-explorer', {
       // 배치
       var P1, P2, PS;
       if (narrow) {
-        P1 = { x: 0, y: 0, w: W, h: H * 0.40 };
-        P2 = { x: 0, y: H * 0.40, w: W * 0.64, h: H * 0.60 };
-        PS = { x: W * 0.64, y: H * 0.40, w: W * 0.36, h: H * 0.60 };
+        P1 = { x: 0, y: 0, w: W, h: H * 0.38 };
+        P2 = { x: 0, y: H * 0.38, w: W, h: H * 0.36 };
+        PS = { x: 0, y: H * 0.74, w: W, h: H * 0.26 };
       } else {
         P1 = { x: 0, y: 0, w: W * 0.76, h: H * 0.52 };
         P2 = { x: 0, y: H * 0.52, w: W * 0.76, h: H * 0.48 };
@@ -196,11 +196,11 @@ Sims.register('mj-convolution-explorer', {
       ctx.textAlign = 'left'; ctx.font = '12px ' + T.fontBody;
       ctx.fillStyle = T.figViolet; ctx.fillRect(P2.x + 8, P2.y + 6, 14, 4);
       ctx.fillStyle = T.figInk; ctx.fillText('출력 y(t) = (h * x)(t)', P2.x + 26, P2.y + 12);
-      ctx.fillStyle = T.figMuted; ctx.fillText(narrow ? '점선: 입력' : '점선: 입력 x(t) (같은 눈금)', P2.x + (narrow ? 8 : 200), P2.y + (narrow ? 24 : 12));
+      ctx.fillStyle = T.figMuted; ctx.textAlign = 'right'; ctx.fillText('점선: 입력 x(t) (같은 눈금)', r, P2.y + 12); ctx.textAlign = 'left';
 
       // ── s 평면
       var ps = poles();
-      var cx = PS.x + PS.w * 0.62, cy = PS.y + PS.h / 2, rad = Math.min(PS.w * 0.55, PS.h * 0.40);
+      var cx = PS.x + PS.w * (narrow ? 0.7 : 0.62), cy = PS.y + PS.h / 2, rad = Math.min(PS.w * (narrow ? 0.25 : 0.55), PS.h * 0.36);
       var ext = 1; ps.forEach(function (p) { ext = Math.max(ext, Math.abs(p[0]), Math.abs(p[1])); });
       ext *= 1.15;
       var sx = function (v) { return cx + v / ext * rad; }, sy = function (v) { return cy - v / ext * rad; };
@@ -217,7 +217,7 @@ Sims.register('mj-convolution-explorer', {
         ctx.beginPath(); ctx.moveTo(a - 6, b - 6); ctx.lineTo(a + 6, b + 6); ctx.moveTo(a - 6, b + 6); ctx.lineTo(a + 6, b - 6); ctx.stroke();
       });
       ctx.fillStyle = T.figMuted; ctx.textAlign = 'left';
-      ctx.fillText('가로·세로 같은 눈금', PS.x + 6, cy + rad + 22);
+      ctx.fillText('가로·세로 같은 눈금', PS.x + 6, narrow ? PS.y + 36 : cy + rad + 22);
 
       // 읽기 값
       rY.set('y(' + tnow.toFixed(2) + ') = ' + fmt(ys[it], 3));
