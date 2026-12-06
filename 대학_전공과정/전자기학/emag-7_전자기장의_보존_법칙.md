@@ -259,7 +259,7 @@ $$
 (2) 대칭성 때문에 자기장은 있더라도 $\hat{\mathbf{r}}$ 방향이어야 하는데, $\nabla\cdot\mathbf{B} = 0$과 구대칭이 함께 성립하려면 $B_r \propto 1/r^2$인 홀극 장뿐이고 그런 장은 없으므로 $\mathbf{B} = 0$이다. 앙페르–맥스웰 법칙으로 확인하면, 전도 전류와 변위 전류의 합이
 
 $$
-\mathbf{J} + \varepsilon\frac{\partial\mathbf{E}}{\partial t} = \frac{\sigma Q}{4\pi\varepsilon r^2}\hat{\mathbf{r}} + \frac{\dot{Q}}{4\pi r^2}\hat{\mathbf{r}} = \frac{\hat{\mathbf{r}}}{4\pi r^2}\left(\frac{\sigma}{\varepsilon}Q + \dot{Q}\right) = 0
+\mathbf{J} + \varepsilon\frac{\partial\mathbf{E}}{\partial t} = \frac{\hat{\mathbf{r}}}{4\pi r^2}\left(\frac{\sigma}{\varepsilon}Q + \dot{Q}\right) = 0
 $$
 
 으로 **모든 점에서 정확히 상쇄**된다. 자기장의 원천인 '전체 전류'가 0이다.
@@ -558,10 +558,10 @@ $$
 3. **반지름 $R$의 옆면 전체로 들어오는 일률**:
 
 $$
-P_\text{들어옴} = \frac{\mu_0n^2RI\dot{I}}{2}\cdot2\pi Rl = (\mu_0n^2\pi R^2l)\,I\dot{I} = \frac{d}{dt}\left(\frac{1}{2}LI^2\right)
+P_\text{들어옴} = \frac{\mu_0n^2RI\dot{I}}{2}\cdot2\pi Rl = (\mu_0n^2\pi R^2l)\,I\dot{I}
 $$
 
-자기 에너지의 증가율과 정확히 같다. 이 에너지는 전원이 역기전력 $L\dot{I}$를 거슬러 전류를 밀어 넣는 일률 $IL\dot{I}$에서 왔고, 전원에서 출발해 공간을 지나 솔레노이드의 옆면으로 들어온다. 전류가 줄면 방향이 뒤집혀 에너지가 옆면으로 빠져나간다.
+괄호 안이 인덕턴스 $L$이므로 이 값은 $\frac{d}{dt}\left(\frac{1}{2}LI^2\right)$, 곧 자기 에너지의 증가율과 정확히 같다. 이 에너지는 전원이 역기전력 $L\dot{I}$를 거슬러 전류를 밀어 넣는 일률 $IL\dot{I}$에서 왔고, 전원에서 출발해 공간을 지나 솔레노이드의 옆면으로 들어온다. 전류가 줄면 방향이 뒤집혀 에너지가 옆면으로 빠져나간다.
 
 > [!TIP]
 > 💡 **LC 회로의 에너지 시소** — 전자기학 6의 LC 진동에서 에너지가 축전기와 인덕터 사이를 오간다. 포인팅 벡터로 보면, 축전기가 방전할 때 판 사이 틈의 옆면으로 에너지가 빠져나와 공간을 지나 솔레노이드의 옆면으로 들어가고, 반 주기 뒤에는 그 반대가 된다. 도선은 그 흐름을 안내할 뿐이다.
@@ -796,10 +796,10 @@ $$
 
 (각 적분은 $2\pi\times\frac{1}{2} = \pi$.)
 
-ⓐ 원판: 적도면 위에서 $\mathbf{E}$는 면과 나란하므로 압력 $\mathbf{t} = -\frac{1}{2}\varepsilon_0E^2\hat{\mathbf{n}} = +\frac{1}{2}\varepsilon_0E^2\hat{\mathbf{z}}$, 북반구를 아래에서 위로 민다.
+ⓐ 원판: 적도면 위에서 $\mathbf{E}$는 면과 나란하므로 압력 $\mathbf{t} = -\frac{1}{2}\varepsilon_0E^2\hat{\mathbf{n}} = +\frac{1}{2}\varepsilon_0E^2\hat{\mathbf{z}}$, 북반구를 아래에서 위로 민다. $E^2 \propto r^2$이므로 넓이 적분은 $\int_0^R r^2\cdot2\pi r\,dr = \pi R^4/2$이다.
 
 $$
-F_1 = \frac{\varepsilon_0}{2}\left(\frac{Q}{4\pi\varepsilon_0R^3}\right)^2\int_0^R r^2\cdot2\pi r\,dr = \frac{\varepsilon_0}{2}\cdot\frac{Q^2}{16\pi^2\varepsilon_0^2R^6}\cdot\frac{\pi R^4}{2} = \frac{Q^2}{64\pi\varepsilon_0R^2}
+F_1 = \frac{\varepsilon_0}{2}\left(\frac{Q}{4\pi\varepsilon_0R^3}\right)^2\cdot\frac{\pi R^4}{2} = \frac{Q^2}{64\pi\varepsilon_0R^2}
 $$
 
 합하면
@@ -913,10 +913,10 @@ $$
 **반사면(완전 도체)**: 도체 표면에서는 접선 전기장이 0이고, 들어오는 파동과 반사파의 자기장이 겹쳐 표면의 자기장이 들어오는 파동의 **두 배**가 된다($B_\text{표면} = 2B_0\cos\omega t$, $B_0$는 들어오는 파동의 진폭). 표면 바로 앞의 텐서는 순수한 자기 압력 $T_{zz} = -B_\text{표면}^2/2\mu_0$이므로
 
 $$
-P_\text{반사} = \left\langle\frac{(2B_0\cos\omega t)^2}{2\mu_0}\right\rangle = \frac{B_0^2}{\mu_0} = 2\cdot\frac{B_0^2}{2\mu_0} = \frac{2I}{c}
+P_\text{반사} = \left\langle\frac{(2B_0\cos\omega t)^2}{2\mu_0}\right\rangle = \frac{B_0^2}{\mu_0}
 $$
 
-이다(들어오는 파동의 $\langle u\rangle = B_0^2/2\mu_0 = I/c$). 거울이 받는 복사압은 표면에 겹친 자기장의 자기 압력이라는 해석이 나온다.
+이다. 들어오는 파동의 $\langle u\rangle = B_0^2/2\mu_0$가 $I/c$이므로 $P_\text{반사} = 2I/c$이다. 거울이 받는 복사압은 표면에 겹친 자기장의 자기 압력이라는 해석이 나온다.
 
 #### 비스듬한 입사
 
@@ -1134,7 +1134,6 @@ $$
 |---|---|---|
 | 전력 계통 엔지니어 | 송전 손실 분석, 고압 직류 송전 설계 | 전기공학과 |
 | RF·마이크로파 엔지니어 | 케이블·도파관·안테나 설계, 전자기 적합성 시험 | 전자공학과, 전파공학과 |
-| 우주 추진 연구원 | 태양 돛·전기 추진 시스템의 궤도 설계 | 항공우주공학과, 물리학과 |
 | 광학·생물물리 연구원 | 광학 집게로 분자 모터·DNA의 힘 측정 | 물리학과, 생명과학과 |
 | 자석·핵융합 연구원 | 초전도 자석의 응력 해석, 플라스마 가둠 | 물리학과, 원자핵공학과 |
 
@@ -1400,6 +1399,8 @@ $$
 
 **16. [유도]** 예제 15를 바꾸어, 솔레노이드(반지름 $R = 2.0\ \mathrm{cm}$, 처음 $B_0 = 0.80\ \mathrm{T}$) **안쪽**에 반지름 $a = 1.0\ \mathrm{cm}$인 원통 껍질(전하 $+Q$), 바깥에 반지름 $b = 4.0\ \mathrm{cm}$인 원통 껍질(전하 $-Q$)을 두었다. $Q = 2.0\ \mu\mathrm{C}$. (1) 장의 각운동량을 구하시오. (2) 전류를 끈 뒤 두 껍질 각각의 각운동량을 구하고, 합이 (1)과 같음을 보이시오. (3) 두 껍질은 같은 방향으로 도는가?
 
+<!-- 그림 요청: 도전 16의 배치(위에서 본 단면). 중심을 같이하는 원 세 개: 반지름 a = 1.0 cm인 안쪽 원통 껍질(+Q, + 기호), 반지름 R = 2.0 cm인 솔레노이드(감긴 도선, 내부에 ⊙ B₀ 기호 여러 개), 반지름 b = 4.0 cm인 바깥 원통 껍질(−Q, − 기호). 반지름 a, R, b를 치수선으로 표시. 장의 방향이나 회전 방향은 그리지 않는다. -->
+
 <details>
 <summary>정답 및 해설</summary>
 
@@ -1429,6 +1430,8 @@ $$
 </details>
 
 **18. [개념 유도]** 점전하 $q_1$이 원점에서 속도 $v\hat{\mathbf{x}}$로, 같은 크기의 전하 $q_2 = q_1 = q$가 점 $(d, 0, 0)$에서 속도 $v\hat{\mathbf{y}}$로 지나가는 순간을 생각하자($v \ll c$, 움직이는 점전하의 자기장은 $\mathbf{B} = \frac{\mu_0}{4\pi}\frac{q\mathbf{v}\times\hat{\mathbf{n}}}{d^2}$로 근사, $\hat{\mathbf{n}}$은 원천에서 관측점을 향하는 단위 벡터, $d$는 거리). (1) 각 전하가 상대방에게서 받는 자기력을 구하시오. (2) 두 자기력의 합이 0이 아님을 보이고 전기력과의 크기 비를 구하시오. (3) 이 결과가 운동량 보존과 어떻게 양립하는지 서술하시오.
+
+<!-- 그림 요청: 도전 18의 순간 배치. xy 평면에 원점의 점전하 q₁(속도 v 화살표가 +x 방향)과 점 (d, 0, 0)의 점전하 q₂(속도 v 화살표가 +y 방향), 두 전하 사이 거리 d를 치수선으로 표시. 좌표축 x, y와 지면에서 나오는 z축 기호. 자기장이나 힘은 그리지 않는다. -->
 
 <details>
 <summary>정답 및 해설</summary>

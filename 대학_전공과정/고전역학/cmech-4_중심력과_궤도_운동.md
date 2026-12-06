@@ -70,7 +70,7 @@ flowchart LR
 | 일반물리학 「중력·진동·유체」 | 탈출 속도, 원 궤도의 $v = \sqrt{GM/r}$와 $E = -GMm/2r$, 활력 방정식, 맛보기로 본 유효 퍼텐셜 | 유효 퍼텐셜을 라그랑지안에서 유도하고 **모든 중심력**으로 일반화, 원 궤도의 안정성, 호만 전이와 중력 도움 |
 | 일반물리학 「회전 운동과 각운동량」 | 토크가 0이면 각운동량 보존 | 중심력 → 평면 운동 → 넓이 속도 일정, 각운동량이 만드는 '원심 장벽' |
 | 고전역학 1 「뉴턴 역학과 운동 방정식의 풀이」 | 1차원 퍼텐셜에서의 운동: 전환점, 평형과 안정성, 작은 진동의 진동수, 주기 적분 | 같은 방법을 유효 퍼텐셜에 적용: 궤도의 전환점(근점·원점), 지름 방향 진동수 |
-| 고전역학 3 「변분 원리와 라그랑주 역학」 | 오일러–라그랑주 방정식, 순환 좌표와 일반화 운동량 보존, 뇌터 정리(회전 대칭 → 각운동량) | 중심력의 라그랑지안에서 $\varphi$가 순환 좌표 → 각운동량 보존, 두 물체 문제의 좌표 분리 |
+| 고전역학 3 「변분 원리와 라그랑주 역학」 | 오일러–라그랑주 방정식, 순환 좌표와 일반화 운동량 보존, 뇌터 정리(회전 대칭 → 각운동량) | 중심력의 라그랑지안에서 $\phi$가 순환 좌표 → 각운동량 보존, 두 물체 문제의 좌표 분리 |
 | 수학 도구 4 「상미분방정식」 | 상수 계수 2계 선형 방정식, 비제차 방정식의 특수해 | 비네 방정식 $u'' + u = \mu k/L^2$를 풀어 원뿔 곡선을 얻는다 |
 
 ### 준비 운동 (사전 진단)
@@ -79,7 +79,7 @@ flowchart LR
 
 **Q2.** 1차원 퍼텐셜 $U(x)$의 극소점 $x_0$ 근처에서 질량 $m$인 입자가 작게 진동할 때 각진동수는? (고전역학 1)
 
-**Q3.** 라그랑지안 $\mathcal{L} = \tfrac12m(\dot{r}^2 + r^2\dot{\varphi}^2) - U(r)$에서 보존되는 일반화 운동량은 무엇이며, 그 까닭은?
+**Q3.** 라그랑지안 $\mathcal{L} = \tfrac12m(\dot{r}^2 + r^2\dot{\phi}^2) - U(r)$에서 보존되는 일반화 운동량은 무엇이며, 그 까닭은?
 
 **Q4.** 타원의 근일점 거리 $q$와 원일점 거리 $Q$로 긴반지름 $a$와 이심률 $e$를 나타내시오.
 
@@ -90,7 +90,7 @@ flowchart LR
 
 **Q2.** $\omega = \sqrt{U''(x_0)/m}$. 극소점 근처에서 $U \approx U(x_0) + \tfrac12U''(x_0)(x - x_0)^2$이므로 용수철 상수가 $U''(x_0)$인 조화 진동자와 같다.
 
-**Q3.** $p_\varphi = \partial\mathcal{L}/\partial\dot{\varphi} = mr^2\dot{\varphi}$(각운동량). $\mathcal{L}$에 $\varphi$가 나타나지 않으므로($\varphi$가 순환 좌표) 오일러–라그랑주 방정식에서 $dp_\varphi/dt = \partial\mathcal{L}/\partial\varphi = 0$이다.
+**Q3.** $p_\phi = \partial\mathcal{L}/\partial\dot{\phi} = mr^2\dot{\phi}$(각운동량). $\mathcal{L}$에 $\phi$가 나타나지 않으므로($\phi$가 순환 좌표) 오일러–라그랑주 방정식에서 $dp_\phi/dt = \partial\mathcal{L}/\partial\phi = 0$이다.
 
 **Q4.** $a = (q + Q)/2$, $e = (Q - q)/(Q + q)$.
 
@@ -102,31 +102,31 @@ flowchart LR
 
 ### 디딤돌 1. 극좌표에서의 속도와 가속도
 
-중심력 문제에서는 직교 좌표보다 극좌표 $(r, \varphi)$가 자연스럽다. 단위 벡터 $\hat{\mathbf{r}}$, $\hat{\boldsymbol{\varphi}}$는 입자를 따라 방향이 바뀌므로 시간에 대해 미분하면 0이 아니다.
+중심력 문제에서는 직교 좌표보다 극좌표 $(r, \phi)$가 자연스럽다. 단위 벡터 $\hat{\mathbf{r}}$, $\hat{\boldsymbol{\phi}}$는 입자를 따라 방향이 바뀌므로 시간에 대해 미분하면 0이 아니다.
 
 $$
-\frac{d\hat{\mathbf{r}}}{dt} = \dot{\varphi}\,\hat{\boldsymbol{\varphi}}, \qquad \frac{d\hat{\boldsymbol{\varphi}}}{dt} = -\dot{\varphi}\,\hat{\mathbf{r}}
+\frac{d\hat{\mathbf{r}}}{dt} = \dot{\phi}\,\hat{\boldsymbol{\phi}}, \qquad \frac{d\hat{\boldsymbol{\phi}}}{dt} = -\dot{\phi}\,\hat{\mathbf{r}}
 $$
 
 $\mathbf{r} = r\hat{\mathbf{r}}$를 한 번, 두 번 미분하면
 
 $$
 \begin{aligned}
-\dot{\mathbf{r}} &= \dot{r}\,\hat{\mathbf{r}} + r\dot{\varphi}\,\hat{\boldsymbol{\varphi}} \\
-\ddot{\mathbf{r}} &= (\ddot{r} - r\dot{\varphi}^2)\,\hat{\mathbf{r}} + (r\ddot{\varphi} + 2\dot{r}\dot{\varphi})\,\hat{\boldsymbol{\varphi}}
+\dot{\mathbf{r}} &= \dot{r}\,\hat{\mathbf{r}} + r\dot{\phi}\,\hat{\boldsymbol{\phi}} \\
+\ddot{\mathbf{r}} &= (\ddot{r} - r\dot{\phi}^2)\,\hat{\mathbf{r}} + (r\ddot{\phi} + 2\dot{r}\dot{\phi})\,\hat{\boldsymbol{\phi}}
 \end{aligned}
 $$
 
-지름 성분의 $-r\dot{\varphi}^2$은 구심 가속도, 각 성분의 $2\dot{r}\dot{\varphi}$는 코리올리 항이다(이 이름의 뜻은 「비관성 기준틀」에서 다시 만난다). 각 성분은 $\dfrac{1}{r}\dfrac{d}{dt}(r^2\dot{\varphi})$로도 쓸 수 있다는 점이 곧 중요해진다.
+지름 성분의 $-r\dot{\phi}^2$은 구심 가속도, 각 성분의 $2\dot{r}\dot{\phi}$는 코리올리 항이다(이 이름의 뜻은 「비관성 기준틀」에서 다시 만난다). 각 성분은 $\dfrac{1}{r}\dfrac{d}{dt}(r^2\dot{\phi})$로도 쓸 수 있다는 점이 곧 중요해진다.
 
-**미니 예제** 반지름 $R$인 원 위를 각속도 $\omega$로 도는 입자의 가속도는? $\dot{r} = \ddot{r} = 0$, $\ddot{\varphi} = 0$이므로 $\ddot{\mathbf{r}} = -R\omega^2\hat{\mathbf{r}}$. 일반물리학의 구심 가속도 $v^2/R$ 그대로이다.
+**미니 예제** 반지름 $R$인 원 위를 각속도 $\omega$로 도는 입자의 가속도는? $\dot{r} = \ddot{r} = 0$, $\ddot{\phi} = 0$이므로 $\ddot{\mathbf{r}} = -R\omega^2\hat{\mathbf{r}}$. 일반물리학의 구심 가속도 $v^2/R$ 그대로이다.
 
 ### 디딤돌 2. 원뿔 곡선의 극좌표 식
 
 초점 하나를 원점에 두고 각을 근점(초점에 가장 가까운 점) 방향에서 잰 원뿔 곡선은
 
 $$
-r(\varphi) = \frac{p}{1 + e\cos\varphi}
+r(\phi) = \frac{p}{1 + e\cos\phi}
 $$
 
 이다. $p$를 **반통경(semi-latus rectum)**, $e$를 **이심률(eccentricity)** 이라 한다.
@@ -135,8 +135,8 @@ $$
 |---|---|---|---|
 | $e = 0$ | 원 | $p$ | 반지름 $p$ |
 | $0 < e < 1$ | 타원 | $p/(1+e)$ | 긴반지름 $a = p/(1-e^2)$, 짧은반지름 $b = a\sqrt{1-e^2}$ |
-| $e = 1$ | 포물선 | $p/2$ | $\varphi \to \pm\pi$에서 $r \to \infty$ |
-| $e > 1$ | 쌍곡선(한 갈래) | $p/(1+e)$ | 점근선 방향 $\cos\varphi_\infty = -1/e$ |
+| $e = 1$ | 포물선 | $p/2$ | $\phi \to \pm\pi$에서 $r \to \infty$ |
+| $e > 1$ | 쌍곡선(한 갈래) | $p/(1+e)$ | 점근선 방향 $\cos\phi_\infty = -1/e$ |
 
 <!-- 그림 요청: 원뿔 곡선 네 개를 한 좌표 평면에 겹쳐 그린 그림. 초점(원점)을 공통으로 하고 반통경 p = 1로 같게 한다. r = 1/(1 + e cos φ)에서 e = 0(원), 0.5(타원), 1(포물선), 1.5(쌍곡선 한 갈래)를 색을 달리해 그린다. x축 범위 −3~1.5, y축 범위 −2.5~2.5. 근점은 모두 +x쪽(φ = 0). 타원에는 긴반지름 a = 4/3과 중심 위치(−2/3, 0), 빈 초점(−4/3, 0)을 표시하고, 쌍곡선에는 점근선(cos φ∞ = −2/3, φ∞ ≈ 131.8°) 두 개를 점선으로 그린다. 반통경 p는 φ = 90° 방향의 선분으로 표시한다. -->
 
@@ -149,10 +149,10 @@ $$
 | 대칭 | 순환 좌표 | 보존량 | 이 단원에서 |
 |---|---|---|---|
 | 공간 병진 | 질량 중심 좌표 $\mathbf{R}$ | 전체 운동량 | 두 물체 문제의 분리(①) |
-| 회전 | 방위각 $\varphi$ | 각운동량 $L$ | 넓이 속도 일정(②) |
+| 회전 | 방위각 $\phi$ | 각운동량 $L$ | 넓이 속도 일정(②) |
 | 시간 병진 | (시간 $t$) | 에너지 $E$ | 유효 퍼텐셜(③) |
 
-**미니 예제** 구면 진자(고전역학 3)의 라그랑지안 $\mathcal{L} = \tfrac12m\ell^2(\dot{\theta}^2 + \sin^2\theta\,\dot{\varphi}^2) + mg\ell\cos\theta$에서도 $\varphi$는 순환 좌표이고 $p_\varphi = m\ell^2\sin^2\theta\,\dot{\varphi}$가 보존된다. 이 단원의 중심력 문제는 같은 구조를 가진 가장 중요한 예이다.
+**미니 예제** 구면 진자(고전역학 3)의 라그랑지안 $\mathcal{L} = \tfrac12m\ell^2(\dot{\theta}^2 + \sin^2\theta\,\dot{\phi}^2) + mg\ell\cos\theta$에서도 $\phi$는 순환 좌표이고 $p_\phi = m\ell^2\sin^2\theta\,\dot{\phi}$가 보존된다. 이 단원의 중심력 문제는 같은 구조를 가진 가장 중요한 예이다.
 
 ### 디딤돌 4. 퍼텐셜 극소 근처의 작은 진동
 
@@ -254,30 +254,30 @@ $\mathbf{r}$은 늘 $\mathbf{L}$에 수직이므로 입자는 원점을 지나�
 그 평면에 극좌표를 잡으면(디딤돌 1의 속도 식 이용)
 
 $$
-\mathcal{L} = \tfrac12\mu\left(\dot{r}^2 + r^2\dot{\varphi}^2\right) - U(r)
+\mathcal{L} = \tfrac12\mu\left(\dot{r}^2 + r^2\dot{\phi}^2\right) - U(r)
 $$
 
 이다. 두 오일러–라그랑주 방정식은 다음과 같다.
 
 $$
 \begin{aligned}
-\varphi:&\quad \frac{d}{dt}\left(\mu r^2\dot{\varphi}\right) = 0 \\
-r:&\quad \mu\ddot{r} - \mu r\dot{\varphi}^2 = -U'(r)
+\phi:&\quad \frac{d}{dt}\left(\mu r^2\dot{\phi}\right) = 0 \\
+r:&\quad \mu\ddot{r} - \mu r\dot{\phi}^2 = -U'(r)
 \end{aligned}
 $$
 
-첫 식은 $\varphi$가 순환 좌표라서 생긴 보존 법칙이다.
+첫 식은 $\phi$가 순환 좌표라서 생긴 보존 법칙이다.
 
 $$
-L \equiv p_\varphi = \mu r^2\dot{\varphi} = \text{일정}
+L \equiv p_\phi = \mu r^2\dot{\phi} = \text{일정}
 $$
 
 #### 넓이 속도 일정
 
-짧은 시간 $dt$ 동안 위치 벡터가 쓸고 지나가는 넓이는 밑변 $r$, 높이 $r\,d\varphi$인 가느다란 삼각형이므로 $dA = \tfrac12r^2d\varphi$이다. 따라서
+짧은 시간 $dt$ 동안 위치 벡터가 쓸고 지나가는 넓이는 밑변 $r$, 높이 $r\,d\phi$인 가느다란 삼각형이므로 $dA = \tfrac12r^2d\phi$이다. 따라서
 
 $$
-\frac{dA}{dt} = \frac12r^2\dot{\varphi} = \frac{L}{2\mu} = \text{일정}
+\frac{dA}{dt} = \frac12r^2\dot{\phi} = \frac{L}{2\mu} = \text{일정}
 $$
 
 이것이 케플러 제2법칙이다. 유도에 쓴 것은 "힘이 중심을 향한다"는 사실 하나뿐이므로, **넓이 속도 일정은 역제곱 법칙과 무관하게 모든 중심력에서 성립**한다. 거꾸로 넓이 속도가 일정하다는 관측은 힘이 중심을 향한다는 증거이지, 힘이 거리에 어떻게 의존하는지에 대해서는 아무것도 말해 주지 않는다.
@@ -302,14 +302,14 @@ $$
 #### ✔ 바로 확인
 
 1. (O/X) 넓이 속도 일정은 힘이 거리의 제곱에 반비례할 때만 성립한다.
-2. 빈칸: 중심력 문제의 라그랑지안에서 (    )가 순환 좌표이므로 $p_\varphi = \mu r^2\dot{\varphi}$가 보존된다.
+2. 빈칸: 중심력 문제의 라그랑지안에서 (    )가 순환 좌표이므로 $p_\phi = \mu r^2\dot{\phi}$가 보존된다.
 3. 중심력을 받는 입자의 궤도가 한 평면에 놓이는 까닭을 한 문장으로 쓰시오.
 
 <details>
 <summary>정답</summary>
 
 1. X — 모든 중심력에서 성립한다. 각운동량 보존만 쓴다.
-2. 방위각 $\varphi$
+2. 방위각 $\phi$
 3. 토크가 0이라 각운동량 벡터 $\mathbf{L}$의 방향이 고정되고, $\mathbf{r}$은 늘 $\mathbf{L}$에 수직이기 때문이다.
 
 </details>
@@ -318,7 +318,7 @@ $$
 
 #### 1차원 문제로 줄이기
 
-지름 방향 방정식 $\mu\ddot{r} = -U'(r) + \mu r\dot{\varphi}^2$에서 $\dot{\varphi} = L/\mu r^2$을 넣으면 $\varphi$가 사라진다.
+지름 방향 방정식 $\mu\ddot{r} = -U'(r) + \mu r\dot{\phi}^2$에서 $\dot{\phi} = L/\mu r^2$을 넣으면 $\phi$가 사라진다.
 
 $$
 \mu\ddot{r} = -U'(r) + \frac{L^2}{\mu r^3} = -\frac{d}{dr}\left[U(r) + \frac{L^2}{2\mu r^2}\right]
@@ -336,14 +336,14 @@ $$
 E = \tfrac12\mu\dot{r}^2 + \frac{L^2}{2\mu r^2} + U(r) = \tfrac12\mu\dot{r}^2 + U_\text{eff}(r)
 $$
 
-원심 퍼텐셜은 각 방향 운동 에너지 $\tfrac12\mu r^2\dot{\varphi}^2$을 $L$로 바꿔 쓴 것이다. $L$이 일정하므로 중심에 가까워질수록 각 운동 에너지가 $1/r^2$로 커져야 하고, 그만큼 지름 방향 운동 에너지가 줄어든다. 이것이 각운동량을 가진 입자가 중심에 쉽게 떨어지지 못하는 까닭이다.
+원심 퍼텐셜은 각 방향 운동 에너지 $\tfrac12\mu r^2\dot{\phi}^2$을 $L$로 바꿔 쓴 것이다. $L$이 일정하므로 중심에 가까워질수록 각 운동 에너지가 $1/r^2$로 커져야 하고, 그만큼 지름 방향 운동 에너지가 줄어든다. 이것이 각운동량을 가진 입자가 중심에 쉽게 떨어지지 못하는 까닭이다.
 
 > [!WARNING]
-> 원심 퍼텐셜을 라그랑지안에 **먼저** 넣어 $\mathcal{L}' = \tfrac12\mu\dot{r}^2 - U_\text{eff}$로 쓰면 부호가 틀린 방정식이 나온다. $\dot{\varphi}$를 $L$로 바꾸는 일은 운동 방정식(또는 에너지)을 세운 **뒤에** 해야 한다. 라그랑지안 안에서 $\tfrac12\mu r^2\dot{\varphi}^2 = L^2/2\mu r^2$으로 바꾸면 그 항이 $-U_\text{eff}$가 아니라 $+L^2/2\mu r^2$로 들어가기 때문이다(해밀턴 역학의 라우스 방법이 이 문제를 바르게 다룬다).
+> 원심 퍼텐셜을 라그랑지안에 **먼저** 넣어 $\mathcal{L}' = \tfrac12\mu\dot{r}^2 - U_\text{eff}$로 쓰면 부호가 틀린 방정식이 나온다. $\dot{\phi}$를 $L$로 바꾸는 일은 운동 방정식(또는 에너지)을 세운 **뒤에** 해야 한다. 라그랑지안 안에서 $\tfrac12\mu r^2\dot{\phi}^2 = L^2/2\mu r^2$으로 바꾸면 그 항이 $-U_\text{eff}$가 아니라 $+L^2/2\mu r^2$로 들어가기 때문이다(해밀턴 역학의 라우스 방법이 이 문제를 바르게 다룬다).
 
 #### 전환점과 궤도의 분류
 
-$\tfrac12\mu\dot{r}^2 = E - U_\text{eff}(r) \ge 0$이므로 입자는 $U_\text{eff}(r) \le E$인 구간에만 있을 수 있고, $U_\text{eff}(r) = E$인 점에서 지름 방향 속도가 0이 된다(**전환점**). 궤도에서 전환점은 중심에 가장 가까운 점(**근점, pericenter**)과 가장 먼 점(**원점, apocenter**)이며, 두 점을 통틀어 **근점·원점(apsides)** 이라 한다. 전환점에서도 $\dot{\varphi} \ne 0$이므로 입자가 멈추는 것은 아니다.
+$\tfrac12\mu\dot{r}^2 = E - U_\text{eff}(r) \ge 0$이므로 입자는 $U_\text{eff}(r) \le E$인 구간에만 있을 수 있고, $U_\text{eff}(r) = E$인 점에서 지름 방향 속도가 0이 된다(**전환점**). 궤도에서 전환점은 중심에 가장 가까운 점(**근점, pericenter**)과 가장 먼 점(**원점, apocenter**)이며, 두 점을 통틀어 **근점·원점(apsides)** 이라 한다. 전환점에서도 $\dot{\phi} \ne 0$이므로 입자가 멈추는 것은 아니다.
 
 역제곱 인력 $U = -k/r$($k = Gm_1m_2 > 0$)의 유효 퍼텐셜은
 
@@ -422,10 +422,10 @@ $$
 \omega_r^2 = \frac{U_\text{eff}''(r_0)}{\mu} = \frac{1}{\mu}\left[f'(r_0) + \frac{3f(r_0)}{r_0}\right]
 $$
 
-한편 원 궤도의 각진동수는 $\omega_\varphi^2 = \dot{\varphi}^2 = L^2/\mu^2r_0^4 = f(r_0)/\mu r_0$이다. 두 진동수의 비를 $\beta$라 하면
+한편 원 궤도의 각진동수는 $\omega_\phi^2 = \dot{\phi}^2 = L^2/\mu^2r_0^4 = f(r_0)/\mu r_0$이다. 두 진동수의 비를 $\beta$라 하면
 
 $$
-\beta^2 \equiv \frac{\omega_r^2}{\omega_\varphi^2} = 3 + \left.\frac{d\ln f}{d\ln r}\right|_{r_0}
+\beta^2 \equiv \frac{\omega_r^2}{\omega_\phi^2} = 3 + \left.\frac{d\ln f}{d\ln r}\right|_{r_0}
 $$
 
 이다. 거듭제곱 힘에서는 $\beta = \sqrt{n+3}$이다. 이 비가 궤도가 닫히는지를 결정한다는 것을 ⑨에서 본다.
@@ -464,67 +464,67 @@ $U(r) = -\dfrac{k}{r}e^{-r/\lambda}$($k, \lambda > 0$)는 거리가 $\lambda$보
 
 #### 궤도 적분
 
-시간 대신 각 $\varphi$의 함수로 $r$을 구하면 궤도의 **모양**을 직접 얻는다. $d\varphi/dr = \dot{\varphi}/\dot{r}$에 $\dot{\varphi} = L/\mu r^2$과 에너지 식의 $\dot{r}$를 넣으면
+시간 대신 각 $\phi$의 함수로 $r$을 구하면 궤도의 **모양**을 직접 얻는다. $d\phi/dr = \dot{\phi}/\dot{r}$에 $\dot{\phi} = L/\mu r^2$과 에너지 식의 $\dot{r}$를 넣으면
 
 $$
-\varphi - \varphi_0 = \int \frac{L\,dr}{r^2\sqrt{2\mu\left[E - U_\text{eff}(r)\right]}}
+\phi - \phi_0 = \int \frac{L\,dr}{r^2\sqrt{2\mu\left[E - U_\text{eff}(r)\right]}}
 $$
 
-이다(**궤도 적분**). 전환점 $r_\text{근}$에서 $r_\text{원}$까지 적분한 값 $\Delta\varphi$가 근점에서 원점까지 도는 각(**근점 사이 각, apsidal angle**)이다. 이 적분은 대부분의 힘에서 닫힌 꼴로 풀리지 않지만, 역제곱 힘에서는 치환 $u = 1/r$로 깔끔하게 풀린다. 그 치환을 미분 방정식 쪽에서 하는 것이 비네 방정식이다.
+이다(**궤도 적분**). 전환점 $r_\text{근}$에서 $r_\text{원}$까지 적분한 값 $\Delta\phi$가 근점에서 원점까지 도는 각(**근점 사이 각, apsidal angle**)이다. 이 적분은 대부분의 힘에서 닫힌 꼴로 풀리지 않지만, 역제곱 힘에서는 치환 $u = 1/r$로 깔끔하게 풀린다. 그 치환을 미분 방정식 쪽에서 하는 것이 비네 방정식이다.
 
 #### 비네 방정식의 유도
 
-$u = 1/r$로 두고 시간 미분을 각 미분으로 바꾼다. $\dot{\varphi} = Lu^2/\mu$이므로
+$u = 1/r$로 두고 시간 미분을 각 미분으로 바꾼다. $\dot{\phi} = Lu^2/\mu$이므로
 
 $$
 \begin{aligned}
-\dot{r} &= -\frac{1}{u^2}\frac{du}{d\varphi}\dot{\varphi} = -\frac{L}{\mu}\frac{du}{d\varphi} \\
-\ddot{r} &= -\frac{L}{\mu}\frac{d^2u}{d\varphi^2}\dot{\varphi} = -\frac{L^2u^2}{\mu^2}\frac{d^2u}{d\varphi^2}
+\dot{r} &= -\frac{1}{u^2}\frac{du}{d\phi}\dot{\phi} = -\frac{L}{\mu}\frac{du}{d\phi} \\
+\ddot{r} &= -\frac{L}{\mu}\frac{d^2u}{d\phi^2}\dot{\phi} = -\frac{L^2u^2}{\mu^2}\frac{d^2u}{d\phi^2}
 \end{aligned}
 $$
 
 이것을 지름 방향 방정식 $\mu\ddot{r} - \dfrac{L^2}{\mu r^3} = F(r)$($F$는 힘의 지름 성분, 인력이면 음수)에 넣고 $-L^2u^2/\mu$로 나누면
 
 $$
-\frac{d^2u}{d\varphi^2} + u = -\frac{\mu}{L^2u^2}F\!\left(\frac1u\right)
+\frac{d^2u}{d\phi^2} + u = -\frac{\mu}{L^2u^2}F\!\left(\frac1u\right)
 $$
 
 이다. 이것이 **비네 방정식(Binet equation)** 이다. 두 가지로 쓸 수 있다.
-- **정문제**: 힘 $F(r)$를 알 때 궤도 $u(\varphi)$를 푼다(⑤에서 역제곱 힘).
-- **역문제**: 궤도 $r(\varphi)$를 알 때 힘을 구한다. 뉴턴이 케플러의 타원에서 역제곱 법칙을 끌어낸 길이 바로 이것이다.
+- **정문제**: 힘 $F(r)$를 알 때 궤도 $u(\phi)$를 푼다(⑤에서 역제곱 힘).
+- **역문제**: 궤도 $r(\phi)$를 알 때 힘을 구한다. 뉴턴이 케플러의 타원에서 역제곱 법칙을 끌어낸 길이 바로 이것이다.
 
 | 힘 $F(r)$ | 비네 방정식 | 궤도 |
 |---|---|---|
-| $0$ (자유 입자) | $u'' + u = 0$ | $u = A\cos(\varphi - \varphi_0)$: 직선 |
+| $0$ (자유 입자) | $u'' + u = 0$ | $u = A\cos(\phi - \phi_0)$: 직선 |
 | $-k/r^2$ | $u'' + u = \mu k/L^2$ | 원뿔 곡선(⑤) |
 | $-c/r^3$ | $u'' + (1 - \mu c/L^2)u = 0$ | 나선 또는 꽃잎꼴 |
 | $-kr$ (조화) | 비선형 | 원점이 **중심**인 타원 |
 
 #### 예제 5 — 궤도에서 힘 법칙 찾기
 
-(1) 입자가 원점을 지나는 원 $r = 2R\cos\varphi$를 따라 움직인다. 원점을 향하는 중심력의 거리 의존을 구하시오. (2) 로그 나선 $r = r_0e^{c\varphi}$($c > 0$)를 따라 움직이는 경우는?
+(1) 입자가 원점을 지나는 원 $r = 2R\cos\phi$를 따라 움직인다. 원점을 향하는 중심력의 거리 의존을 구하시오. (2) 로그 나선 $r = r_0e^{c\phi}$($c > 0$)를 따라 움직이는 경우는?
 
 **풀이**
-- (1) $u = \dfrac{1}{2R\cos\varphi}$. 미분하면 $u' = \dfrac{\sin\varphi}{2R\cos^2\varphi}$, $u'' = \dfrac{1}{2R}\left(\dfrac{1}{\cos\varphi} + \dfrac{2\sin^2\varphi}{\cos^3\varphi}\right)$
-  - $u'' + u = \dfrac{1}{2R}\cdot\dfrac{(1 + \sin^2\varphi) + \cos^2\varphi}{\cos^3\varphi} = \dfrac{1}{R\cos^3\varphi} = 8R^2u^3$
+- (1) $u = \dfrac{1}{2R\cos\phi}$. 미분하면 $u' = \dfrac{\sin\phi}{2R\cos^2\phi}$, $u'' = \dfrac{1}{2R}\left(\dfrac{1}{\cos\phi} + \dfrac{2\sin^2\phi}{\cos^3\phi}\right)$
+  - $u'' + u = \dfrac{1}{2R}\cdot\dfrac{(1 + \sin^2\phi) + \cos^2\phi}{\cos^3\phi} = \dfrac{1}{R\cos^3\phi} = 8R^2u^3$
   - 비네 방정식에서 $F = -\dfrac{L^2u^2}{\mu}(u'' + u) = -\dfrac{8R^2L^2}{\mu}u^5 = -\dfrac{8R^2L^2}{\mu r^5}$
   - 힘은 **$1/r^5$에 비례하는 인력**이다.
-- (2) $u = e^{-c\varphi}/r_0$, $u'' = c^2u$이므로 $u'' + u = (1 + c^2)u$, $F = -\dfrac{(1+c^2)L^2}{\mu r^3}$. **$1/r^3$ 인력**이다.
+- (2) $u = e^{-c\phi}/r_0$, $u'' = c^2u$이므로 $u'' + u = (1 + c^2)u$, $F = -\dfrac{(1+c^2)L^2}{\mu r^3}$. **$1/r^3$ 인력**이다.
 
 **의미** (1)의 입자는 원점에 다가갈수록 $1/r^5$로 무한히 세지는 힘을 받으며 유한한 시간에 원점을 지난다. (2)의 $1/r^3$ 힘은 원심 퍼텐셜과 같은 거리 의존이라 $L$에 따라 원심 장벽을 이기거나 진다. 둘 다 $n \le -3$이라 안정한 원 궤도가 없는 힘이다(③). 궤도 모양이 힘을 정하지만, **같은 궤도를 만드는 힘이 중심의 위치에 따라 달라진다**는 점에 주의한다. 타원 궤도는 초점을 중심으로 하면 $1/r^2$, 타원의 중심을 중심으로 하면 $r^1$에 비례하는 힘에서 나온다.
 
 #### ✔ 바로 확인
 
-1. 빈칸: 비네 방정식은 $r$ 대신 (    )를 변수로, 시간 대신 각 $\varphi$를 독립 변수로 쓴다.
+1. 빈칸: 비네 방정식은 $r$ 대신 (    )를 변수로, 시간 대신 각 $\phi$를 독립 변수로 쓴다.
 2. (O/X) 비네 방정식은 역제곱 힘에서만 쓸 수 있다.
-3. 자유 입자($F = 0$)의 비네 방정식 해 $u = A\cos(\varphi - \varphi_0)$가 직선임을 보이시오.
+3. 자유 입자($F = 0$)의 비네 방정식 해 $u = A\cos(\phi - \phi_0)$가 직선임을 보이시오.
 
 <details>
 <summary>정답</summary>
 
 1. $u = 1/r$
 2. X — 모든 중심력에서 성립한다. 역제곱 힘에서 우변이 상수가 되어 특히 쉽게 풀릴 뿐이다.
-3. $r\cos(\varphi - \varphi_0) = 1/A$. 원점에서 거리 $1/A$인 직선(원점에서 그 직선에 내린 수선의 방향이 $\varphi_0$)의 극좌표 식이다.
+3. $r\cos(\phi - \phi_0) = 1/A$. 원점에서 거리 $1/A$인 직선(원점에서 그 직선에 내린 수선의 방향이 $\phi_0$)의 극좌표 식이다.
 
 </details>
 
@@ -535,20 +535,20 @@ $$
 $F = -k/r^2 = -ku^2$이면 비네 방정식의 우변이 상수가 된다.
 
 $$
-\frac{d^2u}{d\varphi^2} + u = \frac{\mu k}{L^2}
+\frac{d^2u}{d\phi^2} + u = \frac{\mu k}{L^2}
 $$
 
-수학 도구 4에서 익힌 대로 일반해는 특수해(상수)와 제차해의 합이다. 근점 방향을 $\varphi = 0$으로 잡으면
+수학 도구 4에서 익힌 대로 일반해는 특수해(상수)와 제차해의 합이다. 근점 방향을 $\phi = 0$으로 잡으면
 
 $$
-u(\varphi) = \frac{\mu k}{L^2}\left(1 + e\cos\varphi\right) \quad\Longrightarrow\quad r(\varphi) = \frac{p}{1 + e\cos\varphi}, \qquad p = \frac{L^2}{\mu k}
+u(\phi) = \frac{\mu k}{L^2}\left(1 + e\cos\phi\right) \quad\Longrightarrow\quad r(\phi) = \frac{p}{1 + e\cos\phi}, \qquad p = \frac{L^2}{\mu k}
 $$
 
 이다. 디딤돌 2의 원뿔 곡선이 그대로 나왔다. 힘의 중심(질량 중심)이 **초점**에 있고, 반통경 $p$는 각운동량만으로 정해지며 ③의 원 궤도 반지름 $r_0$와 같다. 적분 상수 $e \ge 0$은 아직 정해지지 않았다.
 
 #### 이심률과 에너지·각운동량
 
-근점($\varphi = 0$, $r_\text{근} = p/(1+e)$)에서 $\dot{r} = 0$이므로 에너지는 유효 퍼텐셜 값과 같다.
+근점($\phi = 0$, $r_\text{근} = p/(1+e)$)에서 $\dot{r} = 0$이므로 에너지는 유효 퍼텐셜 값과 같다.
 
 $$
 E = \frac{L^2}{2\mu r_\text{근}^2} - \frac{k}{r_\text{근}} = \frac{\mu k^2}{2L^2}\left[(1+e)^2 - 2(1+e)\right] = \frac{\mu k^2}{2L^2}(e^2 - 1)
@@ -607,7 +607,7 @@ $$
 $\mathbf{A}$와 $\mathbf{r}$의 스칼라곱을 구하면($\mathbf{r}\cdot(\mathbf{p}\times\mathbf{L}) = \mathbf{L}\cdot(\mathbf{r}\times\mathbf{p}) = L^2$)
 
 $$
-Ar\cos\varphi = L^2 - \mu kr \quad\Longrightarrow\quad r = \frac{L^2/\mu k}{1 + (A/\mu k)\cos\varphi}
+Ar\cos\phi = L^2 - \mu kr \quad\Longrightarrow\quad r = \frac{L^2/\mu k}{1 + (A/\mu k)\cos\phi}
 $$
 
 로 미분 방정식을 풀지 않고 궤도 식이 나오며, $e = A/\mu k$이다. $\mathbf{A}$는 근점을 가리키는 궤도 평면 안의 고정된 벡터이다. **근점 방향이 고정되어 있으니 궤도는 돌아가지 않고 닫힌다.** 힘이 역제곱에서 조금이라도 벗어나면 $\mathbf{A}$가 천천히 돌고, 그것이 ⑨의 근일점 이동이다.
@@ -620,7 +620,7 @@ $$
 e = \sqrt{1 + \left(\frac{\mu bv_\infty^2}{k}\right)^2}
 $$
 
-이다(시험 입자에서는 $\mu bv_\infty^2/k = bv_\infty^2/GM$). 들어오고 나가는 점근선의 방향은 $\cos\varphi_\infty = -1/e$를 만족하고, 들어오는 방향과 나가는 방향 사이의 **휘어지는 각** $\chi = 2\varphi_\infty - \pi$는
+이다(시험 입자에서는 $\mu bv_\infty^2/k = bv_\infty^2/GM$). 들어오고 나가는 점근선의 방향은 $\cos\phi_\infty = -1/e$를 만족하고, 들어오는 방향과 나가는 방향 사이의 **휘어지는 각** $\chi = 2\phi_\infty - \pi$는
 
 $$
 \sin\frac{\chi}{2} = \frac1e, \qquad \cot\frac{\chi}{2} = \frac{\mu bv_\infty^2}{k}
@@ -722,14 +722,14 @@ $$
 
 ### ⑦ 궤도의 시간 의존 — 케플러 방정식
 
-비네 방정식은 궤도의 모양 $r(\varphi)$를 주지만 "언제 어디에 있는가"는 알려 주지 않는다. 혜성이 언제 근일점을 지나는지, 탐사선이 몇 시에 목표 지점에 닿는지를 알려면 $r(t)$, $\varphi(t)$가 필요하다. 원리적으로는 $dA/dt = L/2\mu$를 적분하면 되지만, 타원 부채꼴의 넓이를 $\varphi$로 나타내면 다루기 어렵다. 케플러는 보조각 하나로 이 문제를 풀었다.
+비네 방정식은 궤도의 모양 $r(\phi)$를 주지만 "언제 어디에 있는가"는 알려 주지 않는다. 혜성이 언제 근일점을 지나는지, 탐사선이 몇 시에 목표 지점에 닿는지를 알려면 $r(t)$, $\phi(t)$가 필요하다. 원리적으로는 $dA/dt = L/2\mu$를 적분하면 되지만, 타원 부채꼴의 넓이를 $\phi$로 나타내면 다루기 어렵다. 케플러는 보조각 하나로 이 문제를 풀었다.
 
 #### 이심 근점 이각
 
-타원에 외접하는 반지름 $a$인 원(**보조원**)을 그리고, 행성에서 긴축에 내린 수선을 연장해 보조원과 만나는 점을 잡는다. 타원의 중심에서 그 점을 본 각을 **이심 근점 이각(eccentric anomaly)** $\psi$라 하며, 근일점에서 잰 실제 각 $\varphi$는 **진근점 이각(true anomaly)** 이라 한다. 기하에서 바로
+타원에 외접하는 반지름 $a$인 원(**보조원**)을 그리고, 행성에서 긴축에 내린 수선을 연장해 보조원과 만나는 점을 잡는다. 타원의 중심에서 그 점을 본 각을 **이심 근점 이각(eccentric anomaly)** $\psi$라 하며, 근일점에서 잰 실제 각 $\phi$는 **진근점 이각(true anomaly)** 이라 한다. 기하에서 바로
 
 $$
-r = a(1 - e\cos\psi), \qquad \tan\frac{\varphi}{2} = \sqrt{\frac{1+e}{1-e}}\,\tan\frac{\psi}{2}
+r = a(1 - e\cos\psi), \qquad \tan\frac{\phi}{2} = \sqrt{\frac{1+e}{1-e}}\,\tan\frac{\psi}{2}
 $$
 
 이다.
@@ -760,14 +760,14 @@ $$
 
 | 구하려는 것 | 방법 |
 |---|---|
-| 위치 → 시각 | $\varphi \to \psi$(위 탄젠트 식) $\to \mathcal{M} = \psi - e\sin\psi \to t$ (바로 계산) |
-| 시각 → 위치 | $t \to \mathcal{M} \to$ 방정식 $\psi - e\sin\psi = \mathcal{M}$을 **수치로** 풀기 $\to r, \varphi$ |
+| 위치 → 시각 | $\phi \to \psi$(위 탄젠트 식) $\to \mathcal{M} = \psi - e\sin\psi \to t$ (바로 계산) |
+| 시각 → 위치 | $t \to \mathcal{M} \to$ 방정식 $\psi - e\sin\psi = \mathcal{M}$을 **수치로** 풀기 $\to r, \phi$ |
 
 시각에서 위치를 구하는 방향은 초월 방정식이라 닫힌 꼴의 해가 없다. 뉴턴법 $\psi_{j+1} = \psi_j - \dfrac{\psi_j - e\sin\psi_j - \mathcal{M}}{1 - e\cos\psi_j}$이 아주 빨리 수렴하며, $\psi_0 = \mathcal{M}$(이심률이 클 때는 $\mathcal{M} + e$)에서 시작하면 된다. 케플러 자신은 이 방정식을 어림과 반복으로 풀었다.
 
 #### 예제 9 — 이심률 0.6인 궤도에서 시간과 위치
 
-이심률 $e = 0.60$인 궤도에서 (1) 근일점에서 $\varphi = 90°$까지 가는 데 걸리는 시간은 주기의 몇 분의 일인가? (2) 근일점을 지나고 $T/4$ 뒤의 위치($\varphi$와 $r/a$)는?
+이심률 $e = 0.60$인 궤도에서 (1) 근일점에서 $\phi = 90°$까지 가는 데 걸리는 시간은 주기의 몇 분의 일인가? (2) 근일점을 지나고 $T/4$ 뒤의 위치($\phi$와 $r/a$)는?
 
 **풀이**
 - (1) $\tan\dfrac{\psi}{2} = \sqrt{\dfrac{0.4}{1.6}}\tan 45° = 0.5$, $\psi = 0.9273\ \mathrm{rad}$(53.1°)
@@ -783,7 +783,7 @@ $$
 | 3 | 2.0913 |
 | 4 | 2.0913 |
 
-  - $\psi = 2.0913$에서 $r/a = 1 - 0.6\cos(2.0913) = 1.298$, $\tan\dfrac{\varphi}{2} = 2\tan(1.0457)$에서 $\varphi = 147.7°$
+  - $\psi = 2.0913$에서 $r/a = 1 - 0.6\cos(2.0913) = 1.298$, $\tan\dfrac{\phi}{2} = 2\tan(1.0457)$에서 $\phi = 147.7°$
 
 **의미** 시간의 4분의 1이 지났을 때 행성은 이미 궤도를 148°나 돌았다. 근일점 근처를 빠르게 지나고 나머지 대부분의 시간은 원일점 쪽에서 느리게 보낸다. 넓이 속도 일정이 이 비대칭을 만든다.
 
@@ -794,14 +794,14 @@ $$
 
 1. 빈칸: 케플러 방정식은 $\mathcal{M} = (\qquad)$이다.
 2. (O/X) 평균 근점 이각은 시간에 비례하여 늘어난다.
-3. 원 궤도($e = 0$)에서 세 근점 이각 $\varphi$, $\psi$, $\mathcal{M}$의 관계는?
+3. 원 궤도($e = 0$)에서 세 근점 이각 $\phi$, $\psi$, $\mathcal{M}$의 관계는?
 
 <details>
 <summary>정답</summary>
 
 1. $\psi - e\sin\psi$
 2. O — $\mathcal{M} = n(t - \tau)$.
-3. 셋이 모두 같다 — $e = 0$이면 $\mathcal{M} = \psi$, $\tan(\varphi/2) = \tan(\psi/2)$.
+3. 셋이 모두 같다 — $e = 0$이면 $\mathcal{M} = \psi$, $\tan(\phi/2) = \tan(\psi/2)$.
 
 </details>
 
@@ -889,13 +889,13 @@ $\mathbf{v}_{\infty}$의 방향이 바뀌므로 태양 기준틀의 속력은 �
 
 #### 근점 사이 각
 
-③에서 안정한 원 궤도 근처의 궤도는 지름 방향으로 각진동수 $\omega_r$로 흔들리면서 각 방향으로 $\omega_\varphi$로 돈다는 것을 보았다. 근점에서 다음 근점까지(지름 방향 진동 한 번, 시간 $2\pi/\omega_r$) 궤도가 도는 각은
+③에서 안정한 원 궤도 근처의 궤도는 지름 방향으로 각진동수 $\omega_r$로 흔들리면서 각 방향으로 $\omega_\phi$로 돈다는 것을 보았다. 근점에서 다음 근점까지(지름 방향 진동 한 번, 시간 $2\pi/\omega_r$) 궤도가 도는 각은
 
 $$
-\Phi = \omega_\varphi\cdot\frac{2\pi}{\omega_r} = \frac{2\pi}{\beta}, \qquad \beta = \sqrt{3 + \left.\frac{d\ln f}{d\ln r}\right|_{r_0}}
+\Phi = \omega_\phi\cdot\frac{2\pi}{\omega_r} = \frac{2\pi}{\beta}, \qquad \beta = \sqrt{3 + \left.\frac{d\ln f}{d\ln r}\right|_{r_0}}
 $$
 
-이고, 근점에서 원점까지의 근점 사이 각은 $\Delta\varphi = \pi/\beta$이다. $\Phi = 2\pi$이면 궤도는 한 바퀴마다 닫히고, $\Phi$가 $2\pi$의 유리수배이면 몇 바퀴 뒤에 닫히며, 무리수배이면 결코 닫히지 않고 고리 영역을 빽빽이 채우는 **꽃잎꼴(rosette)** 이 된다.
+이고, 근점에서 원점까지의 근점 사이 각은 $\Delta\phi = \pi/\beta$이다. $\Phi = 2\pi$이면 궤도는 한 바퀴마다 닫히고, $\Phi$가 $2\pi$의 유리수배이면 몇 바퀴 뒤에 닫히며, 무리수배이면 결코 닫히지 않고 고리 영역을 빽빽이 채우는 **꽃잎꼴(rosette)** 이 된다.
 
 | 힘 $f \propto r^n$ | $\beta = \sqrt{n+3}$ | 근점 사이 각 $\pi/\beta$ | 궤도 |
 |---|---|---|---|
@@ -1123,12 +1123,12 @@ for n in [-2, -1, 0, 1]:
 1. 주기 $T = a^{3/2}$(년)를 계산한다.
 2. A열에 근일점 통과 뒤의 시간 $t$를 0년부터 2년까지 0.05년 간격으로, B열에 $\mathcal{M} = 2\pi t/T$를 넣는다.
 3. C~H열에서 뉴턴법을 여섯 번 반복한다. 첫 값은 $\psi_0 = \mathcal{M} + e$로 한다(이심률이 클 때 $\psi_0 = \mathcal{M}$에서 출발하면 수렴이 느리다).
-4. $r = a(1 - e\cos\psi)$와 $\varphi = 2\arctan\left[\sqrt{(1+e)/(1-e)}\tan(\psi/2)\right]$를 계산하고, $x = r\cos\varphi$, $y = r\sin\varphi$로 궤도 위 위치를 그린다.
+4. $r = a(1 - e\cos\psi)$와 $\phi = 2\arctan\left[\sqrt{(1+e)/(1-e)}\tan(\psi/2)\right]$를 계산하고, $x = r\cos\phi$, $y = r\sin\phi$로 궤도 위 위치를 그린다.
 5. $r < 2\ \mathrm{AU}$인 기간을 표에서 읽는다(근일점 앞뒤 대칭이므로 두 배 한다).
 
 **결과 기록**
 
-| $t$ (년) | $\mathcal{M}$ | $\psi$ (6회 반복) | $r$ (AU) | $\varphi$ (°) |
+| $t$ (년) | $\mathcal{M}$ | $\psi$ (6회 반복) | $r$ (AU) | $\phi$ (°) |
 |---|---|---|---|---|
 | 0.00 | | | | |
 | 0.10 | | | | |
@@ -1212,16 +1212,16 @@ $GM = \dfrac{4\pi^2a^3}{T^2} = \dfrac{4\pi^2(9.376\times10^6)^3}{(2.754\times10^
 
 ### 응용
 
-**6.** 입자가 원점을 향하는 중심력을 받아 심장형 곡선 $r = a(1 + \cos\varphi)$를 따라 움직인다. 비네 방정식으로 힘의 거리 의존을 구하시오.
+**6.** 입자가 원점을 향하는 중심력을 받아 심장형 곡선 $r = a(1 + \cos\phi)$를 따라 움직인다. 비네 방정식으로 힘의 거리 의존을 구하시오.
 
 <details>
 <summary>정답 및 해설</summary>
 
 **정답** $F = -\dfrac{3aL^2}{\mu r^4}$ ($1/r^4$ 인력)
 
-$u = \dfrac{1}{a(1 + \cos\varphi)}$. 미분하면 $u' = \dfrac{\sin\varphi}{a(1+\cos\varphi)^2}$, $u'' = \dfrac{\cos\varphi}{a(1+\cos\varphi)^2} + \dfrac{2\sin^2\varphi}{a(1+\cos\varphi)^3}$.
-$\sin^2\varphi = (1 - \cos\varphi)(1 + \cos\varphi)$를 쓰면 $u'' = \dfrac{\cos\varphi + 2(1 - \cos\varphi)}{a(1+\cos\varphi)^2} = \dfrac{2 - \cos\varphi}{a(1+\cos\varphi)^2}$
-$u'' + u = \dfrac{2 - \cos\varphi + 1 + \cos\varphi}{a(1 + \cos\varphi)^2} = \dfrac{3}{a(1+\cos\varphi)^2} = 3au^2$
+$u = \dfrac{1}{a(1 + \cos\phi)}$. 미분하면 $u' = \dfrac{\sin\phi}{a(1+\cos\phi)^2}$, $u'' = \dfrac{\cos\phi}{a(1+\cos\phi)^2} + \dfrac{2\sin^2\phi}{a(1+\cos\phi)^3}$.
+$\sin^2\phi = (1 - \cos\phi)(1 + \cos\phi)$를 쓰면 $u'' = \dfrac{\cos\phi + 2(1 - \cos\phi)}{a(1+\cos\phi)^2} = \dfrac{2 - \cos\phi}{a(1+\cos\phi)^2}$
+$u'' + u = \dfrac{2 - \cos\phi + 1 + \cos\phi}{a(1 + \cos\phi)^2} = \dfrac{3}{a(1+\cos\phi)^2} = 3au^2$
 $F = -\dfrac{L^2u^2}{\mu}(u'' + u) = -\dfrac{3aL^2}{\mu}u^4$. $n = -4 < -3$이므로 이 힘에는 안정한 원 궤도가 없다는 것과 어울린다(입자가 원점으로 빨려 든다).
 
 </details>
@@ -1241,7 +1241,7 @@ $F = -\dfrac{L^2u^2}{\mu}(u'' + u) = -\dfrac{3aL^2}{\mu}u^4$. $n = -4 < -3$이�
 - $r_\text{근} = a(1 - e) = 7.21\times10^6\ \mathrm{m}$(고도 838 km), $r_\text{원} = a(1 + e) = 1.116\times10^7\ \mathrm{m}$(고도 4789 km)
 - $T = 2\pi\sqrt{a^3/GM} = 8.76\times10^3\ \mathrm{s} \approx 146$분
 
-**점검** $r_\text{근} < 8000\ \mathrm{km} < r_\text{원}$이고 지름 방향 속도가 바깥쪽이므로, 위성은 근지점을 지나 원지점으로 가는 중이다($\varphi \approx 64°$).
+**점검** $r_\text{근} < 8000\ \mathrm{km} < r_\text{원}$이고 지름 방향 속도가 바깥쪽이므로, 위성은 근지점을 지나 원지점으로 가는 중이다($\phi \approx 64°$).
 
 </details>
 
@@ -1250,10 +1250,10 @@ $F = -\dfrac{L^2u^2}{\mu}(u'' + u) = -\dfrac{3aL^2}{\mu}u^4$. $n = -4 < -3$이�
 <details>
 <summary>정답 및 해설</summary>
 
-**정답** (1) 약 0.62년 (2) $\varphi \approx 122.5°$, $r \approx 1.085a$
+**정답** (1) 약 0.62년 (2) $\phi \approx 122.5°$, $r \approx 1.085a$
 
 (1) $\tan(\psi/2) = \sqrt{0.7/1.3}\tan45° = 0.7338$, $\psi = 1.2661$. $\mathcal{M} = 1.2661 - 0.30\sin1.2661 = 0.9799$, $t = 4.0\times0.9799/2\pi = 0.624$년
-(2) $\mathcal{M} = 2\pi(1.0/4.0) = \pi/2$. 뉴턴법: $\psi_0 = 1.5708 \to 1.8708 \to 1.8585 \to 1.85847$. $r/a = 1 - 0.30\cos1.8585 = 1.085$, $\tan(\varphi/2) = \sqrt{1.3/0.7}\tan(0.9292)$에서 $\varphi = 122.5°$
+(2) $\mathcal{M} = 2\pi(1.0/4.0) = \pi/2$. 뉴턴법: $\psi_0 = 1.5708 \to 1.8708 \to 1.8585 \to 1.85847$. $r/a = 1 - 0.30\cos1.8585 = 1.085$, $\tan(\phi/2) = \sqrt{1.3/0.7}\tan(0.9292)$에서 $\phi = 122.5°$
 
 </details>
 
@@ -1326,7 +1326,7 @@ $\delta = \dfrac{6\pi(1.327\times10^{20})}{(2.998\times10^8)^2(1.496\times10^{11
 <details>
 <summary>정답 및 해설</summary>
 
-**정답** (1) 서술 (2) $\omega_r/\omega_\varphi = \sqrt2$, 약 254.6° (3) 닫히지 않는 꽃잎꼴
+**정답** (1) 서술 (2) $\omega_r/\omega_\phi = \sqrt2$, 약 254.6° (3) 닫히지 않는 꽃잎꼴
 
 (1) 원 궤도에서 $mv^2/r = f(r)$이고 $v$가 일정하므로 $f = mv^2/r \propto 1/r$.
 (2) $n = -1$이므로 $\beta = \sqrt{n+3} = \sqrt2 = 1.414$. 근점 사이 각 $\pi/\sqrt2 = 127.3°$, 근점에서 근점까지 $2\pi/\sqrt2 = 254.6°$.
@@ -1381,7 +1381,7 @@ $\delta = \dfrac{6\pi(1.327\times10^{20})}{(2.998\times10^8)^2(1.496\times10^{11
 ### 도전
 
 **17. [유도]** 역제곱 인력에 작은 $1/r^2$ 퍼텐셜 항이 더해진 $U(r) = -\dfrac{k}{r} + \dfrac{c}{r^2}$를 생각하자.
-(1) 비네 방정식을 풀어 궤도가 $r = \dfrac{\tilde{p}}{1 + e\cos\gamma\varphi}$꼴(돌아가는 타원)임을 보이고 $\gamma$를 구하시오. (2) 한 바퀴당 근점 이동 $\delta$를 $c$의 1차로 구하고, $c$의 부호와 근점 이동 방향의 관계를 쓰시오. (3) ⑨의 $\beta$ 식으로 구한 값이 이 퍼텐셜에서는 근사가 아니라 정확함을 보이시오. (4) 수성의 43″/세기를 이 항으로 흉내 내려면 $c/kp$가 얼마여야 하는가?
+(1) 비네 방정식을 풀어 궤도가 $r = \dfrac{\tilde{p}}{1 + e\cos\gamma\phi}$꼴(돌아가는 타원)임을 보이고 $\gamma$를 구하시오. (2) 한 바퀴당 근점 이동 $\delta$를 $c$의 1차로 구하고, $c$의 부호와 근점 이동 방향의 관계를 쓰시오. (3) ⑨의 $\beta$ 식으로 구한 값이 이 퍼텐셜에서는 근사가 아니라 정확함을 보이시오. (4) 수성의 43″/세기를 이 항으로 흉내 내려면 $c/kp$가 얼마여야 하는가?
 
 <details>
 <summary>정답 및 해설</summary>
@@ -1389,7 +1389,7 @@ $\delta = \dfrac{6\pi(1.327\times10^{20})}{(2.998\times10^8)^2(1.496\times10^{11
 **정답** (1) $\gamma = \sqrt{1 + 2\mu c/L^2}$ (2) $\delta \approx -2\pi\mu c/L^2$, $c < 0$(추가 인력)이면 앞으로 (3) 서술 (4) 약 $-8\times10^{-8}$
 
 (1) $F = -dU/dr = -k/r^2 + 2c/r^3$. 비네 방정식 우변은 $-\dfrac{\mu}{L^2u^2}(-ku^2 + 2cu^3) = \dfrac{\mu k}{L^2} - \dfrac{2\mu c}{L^2}u$이므로
-$u'' + \gamma^2u = \dfrac{\mu k}{L^2}$, $\gamma^2 = 1 + \dfrac{2\mu c}{L^2}$. 해는 $u = \dfrac{\mu k}{\gamma^2L^2}(1 + e\cos\gamma\varphi)$, 즉 $\tilde{p} = \gamma^2L^2/\mu k$.
+$u'' + \gamma^2u = \dfrac{\mu k}{L^2}$, $\gamma^2 = 1 + \dfrac{2\mu c}{L^2}$. 해는 $u = \dfrac{\mu k}{\gamma^2L^2}(1 + e\cos\gamma\phi)$, 즉 $\tilde{p} = \gamma^2L^2/\mu k$.
 (2) 근점에서 다음 근점까지 $\gamma\Phi = 2\pi$, $\Phi = 2\pi/\gamma$. $\delta = 2\pi(1/\gamma - 1) \approx -2\pi\mu c/L^2$. $c < 0$(추가 인력)이면 $\gamma < 1$, $\delta > 0$으로 근점이 앞으로 나아간다. $c > 0$이면 뒤로 물러난다.
 (3) 인력의 크기 $f = k/r^2 - 2c/r^3$에서 $\beta^2 = 3 + \dfrac{d\ln f}{d\ln r} = \dfrac{kr}{kr - 2c}$. 원 궤도 조건 $L^2 = \mu r_0^3f(r_0) = \mu(kr_0 - 2c)$을 (1)의 $\gamma^2$에 넣으면 $\gamma^2 = 1 + \dfrac{2c}{kr_0 - 2c} = \dfrac{kr_0}{kr_0 - 2c} = \beta^2$. 그런데 (1)의 결과는 이심률 $e$에 무관하므로 거의 원 궤도의 근사식이 모든 속박 궤도에서 정확하다. (이 퍼텐셜에서는 원심 항과 같은 꼴의 섭동이 $L^2$을 $L^2 + 2\mu c$로 바꾼 것과 같기 때문이다.)
 (4) $\mu c/L^2 = c/kp$($L^2 = \mu kp$, 1차 근사)이므로 $c/kp = -\delta/2\pi = -5.02\times10^{-7}/2\pi = -8.0\times10^{-8}$. 이런 섭동은 근일점 이동만으로는 일반 상대론($1/r^3$ 항)과 구별되지 않는다. 그러나 $\delta$의 $a$, $e$ 의존성이 다르므로 여러 행성의 자료로 가를 수 있다.
@@ -1441,10 +1441,10 @@ $A^2 = p^2L^2 - 2\mu k\dfrac{L^2}{r} + \mu^2k^2 = 2\mu L^2\left(\dfrac{p^2}{2\mu
 ### 핵심 요약
 
 - 두 물체 문제는 질량 중심의 등속 운동과 **환산 질량** $\mu = m_1m_2/(m_1 + m_2)$인 한 입자의 운동으로 나뉜다. 운동학적 결과(주기 등)에는 $G(m_1 + m_2)$가 들어간다.
-- 중심력에서는 각운동량 $\mathbf{L}$이 보존되어 운동이 한 평면에 놓이고, $\varphi$가 순환 좌표라 $L = \mu r^2\dot{\varphi}$가 일정하다. **넓이 속도** $dA/dt = L/2\mu$는 모든 중심력에서 일정하다.
+- 중심력에서는 각운동량 $\mathbf{L}$이 보존되어 운동이 한 평면에 놓이고, $\phi$가 순환 좌표라 $L = \mu r^2\dot{\phi}$가 일정하다. **넓이 속도** $dA/dt = L/2\mu$는 모든 중심력에서 일정하다.
 - 지름 방향 운동은 **유효 퍼텐셜** $U_\text{eff} = U + L^2/2\mu r^2$ 속의 1차원 운동이다. 전환점이 근점·원점이고, $E$와 $U_\text{eff}$의 관계로 궤도를 분류한다.
 - 원 궤도는 $d\ln f/d\ln r > -3$(거듭제곱 힘에서 $n > -3$)일 때 안정하며, 지름 방향 진동수와 공전 각진동수의 비는 $\beta = \sqrt{3 + d\ln f/d\ln r}$이다.
-- **비네 방정식** $u'' + u = -\mu F/L^2u^2$는 궤도 모양을 직접 준다. 역제곱 힘에서 해는 원뿔 곡선 $r = p/(1 + e\cos\varphi)$이다.
+- **비네 방정식** $u'' + u = -\mu F/L^2u^2$는 궤도 모양을 직접 준다. 역제곱 힘에서 해는 원뿔 곡선 $r = p/(1 + e\cos\phi)$이다.
 - 역제곱 힘에서 $p = L^2/\mu k$, $a = -k/2E$, $e^2 = 1 + 2EL^2/\mu k^2$이다. **라플라스–룽게–렌츠 벡터**가 보존되어 궤도가 닫힌다.
 - 쌍곡선 궤도의 휘어지는 각은 $\sin(\chi/2) = 1/e$, $\cot(\chi/2) = \mu bv_\infty^2/k$이다(산란은 「다입자계와 충돌·산란」).
 - 케플러의 세 법칙을 유도했다. 제3법칙은 $T^2 = 4\pi^2a^3/G(m_1 + m_2)$이며 질량 측정에 쓰인다. 시간과 위치는 **케플러 방정식** $\mathcal{M} = \psi - e\sin\psi$로 잇는다.
@@ -1454,11 +1454,11 @@ $A^2 = p^2L^2 - 2\mu k\dfrac{L^2}{r} + \mu^2k^2 = 2\mu L^2\left(\dfrac{p^2}{2\mu
 | 주요 식 | 쓰임 |
 |---|---|
 | $\mu = m_1m_2/(m_1 + m_2)$ | 두 물체 문제의 환산 질량 |
-| $L = \mu r^2\dot{\varphi}$, $dA/dt = L/2\mu$ | 각운동량 보존, 케플러 제2법칙 |
+| $L = \mu r^2\dot{\phi}$, $dA/dt = L/2\mu$ | 각운동량 보존, 케플러 제2법칙 |
 | $U_\text{eff} = U(r) + L^2/2\mu r^2$ | 궤도 분류, 전환점 |
 | $\beta^2 = 3 + d\ln f/d\ln r$ | 원 궤도의 안정성, 근점 사이 각 $\pi/\beta$ |
 | $u'' + u = -\mu F(1/u)/L^2u^2$ | 비네 방정식 |
-| $r = p/(1 + e\cos\varphi)$, $p = L^2/\mu k$ | 역제곱 힘의 궤도 |
+| $r = p/(1 + e\cos\phi)$, $p = L^2/\mu k$ | 역제곱 힘의 궤도 |
 | $e^2 = 1 + 2EL^2/\mu k^2$, $a = -k/2E$ | 궤도 요소와 보존량 |
 | $v^2 = GM(2/r - 1/a)$ | 활력 방정식(궤도 역학) |
 | $T^2 = 4\pi^2a^3/G(m_1 + m_2)$ | 케플러 제3법칙 |

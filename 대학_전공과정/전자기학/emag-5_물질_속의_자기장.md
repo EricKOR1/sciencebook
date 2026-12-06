@@ -120,7 +120,10 @@ $$
 **풀이** 극($\hat{\mathbf{r}}\parallel\mathbf{m}$)에서는 $[3\mathbf{m} - \mathbf{m}] = 2\mathbf{m}$, 적도($\hat{\mathbf{r}}\perp\mathbf{m}$)에서는 $-\mathbf{m}$ 이므로
 
 $$
-B_\text{극} = \frac{\mu_0}{4\pi}\frac{2m}{R^3} = 10^{-7}\times\frac{2\times8.0\times10^{22}}{(6.37\times10^6)^3} = 6.2\times10^{-5}\ \mathrm{T}
+\begin{aligned}
+B_\text{극} &= \frac{\mu_0}{4\pi}\frac{2m}{R^3} = 10^{-7}\times\frac{2\times8.0\times10^{22}}{(6.37\times10^6)^3} \\
+&= 6.2\times10^{-5}\ \mathrm{T}
+\end{aligned}
 $$
 
 이고 적도는 그 절반인 $3.1\times10^{-5}\ \mathrm{T}$ 이다. 실제 지표 자기장(약 $25\sim65\ \mu\mathrm{T}$)의 범위와 맞는다. 극에서 두 배인 것은 쌍극자 장의 각도 의존 $\sqrt{1 + 3\cos^2\theta}$ 때문이다.
@@ -194,7 +197,10 @@ $$
 이다. 고리의 벡터 넓이를 $\mathbf{a}$ 라 하면 $\oint r_j\,dl_i = \varepsilon_{jik}a_k$ 이다(고리가 $xy$ 평면에 있으면 $\oint x\,dy = a_z$, $\oint y\,dx = -a_z$ 인 것을 확인해 보라). 레비–치비타 기호의 축약 $\varepsilon_{lim}\varepsilon_{jik} = \delta_{lj}\delta_{mk} - \delta_{lk}\delta_{mj}$ 를 쓰면
 
 $$
-F_l = I\big(a_m\,\partial_lB_m - a_l\,\partial_mB_m\big) = \partial_l(\mathbf{m}\cdot\mathbf{B}) - m_l(\nabla\cdot\mathbf{B})
+\begin{aligned}
+F_l &= I\big(a_m\,\partial_lB_m - a_l\,\partial_mB_m\big) \\
+&= \partial_l(\mathbf{m}\cdot\mathbf{B}) - m_l(\nabla\cdot\mathbf{B})
+\end{aligned}
 $$
 
 이고, $\nabla\cdot\mathbf{B} = 0$ 이므로 둘째 항은 **언제나** 사라진다($\mathbf{m}$ 은 상수로 놓고 미분한다).
@@ -218,7 +224,10 @@ $$
 원자의 자기 모멘트는 각운동량과 비례한다: $\mathbf{m} = \gamma\mathbf{L}$ ($\gamma$: **자기 회전 비율**(gyromagnetic ratio)). 궤도 전자는 $\gamma = -e/2m_\mathrm{e}$ 였다(물리화학 「진동·회전 운동과 수소 원자」). 토크는 각운동량을 바꾸므로
 
 $$
-\frac{d\mathbf{L}}{dt} = \mathbf{m}\times\mathbf{B} = \gamma\,\mathbf{L}\times\mathbf{B} = -\gamma\,\mathbf{B}\times\mathbf{L}
+\begin{aligned}
+\frac{d\mathbf{L}}{dt} &= \mathbf{m}\times\mathbf{B} = \gamma\,\mathbf{L}\times\mathbf{B} \\
+&= -\gamma\,\mathbf{B}\times\mathbf{L}
+\end{aligned}
 $$
 
 이다. 이것은 $d\mathbf{L}/dt = \boldsymbol{\omega}\times\mathbf{L}$ 꼴이므로 $\mathbf{L}$ 은 크기와 $\mathbf{B}$ 와의 각을 그대로 둔 채 $\mathbf{B}$ 축 둘레를 각속도 $\boldsymbol{\omega} = -\gamma\mathbf{B}$ 로 돈다. 이것이 **라모어 세차 운동**(Larmor precession)이다. 팽이가 중력 토크를 받아 쓰러지지 않고 도는 것과 같다. 토크는 $\mathbf{m}$ 을 $\mathbf{B}$ 쪽으로 '쓰러뜨리지' 못하고 돌게만 하므로, 실제 정렬은 원자끼리의 충돌·격자 진동이 에너지를 빼앗아 갈 때 일어난다(②의 상자성).
@@ -315,7 +324,11 @@ $$
 **풀이**
 
 $$
-\chi = -\frac{(4\pi\times10^{-7})(3\times10^{29})(1.602\times10^{-19})^2(0.5\times10^{-10})^2}{6\times9.109\times10^{-31}} \approx -4\times10^{-6}
+\begin{aligned}
+\chi &= -\frac{(4\pi\times10^{-7})(3\times10^{29})}{6\times9.109\times10^{-31}} \\
+&\quad\times(1.602\times10^{-19})^2(0.5\times10^{-10})^2 \\
+&\approx -4\times10^{-6}
+\end{aligned}
 $$
 
 **점검** 물($-9.0\times10^{-6}$), 구리($-9.7\times10^{-6}$)의 측정값과 크기가 같다. $1\ \mathrm{T}$ 에서 전자 하나의 $\Delta m = e^2\langle r^2\rangle B/4m_\mathrm{e} \approx 1.8\times10^{-29}\ \mathrm{A\cdot m^2}$ 로 보어 마그네톤의 약 $2\times10^{-6}$ 배밖에 안 된다. 반자성이 약한 것은 라모어 진동수가 궤도 진동수보다 훨씬 작기 때문이다.
@@ -325,7 +338,10 @@ $$
 영구 모멘트 $m$ 을 가진 원자가 단위 부피에 $n$ 개 있고 서로 상호작용하지 않는다고 하자. 장과 각 $\theta$ 를 이루는 원자의 에너지는 $U = -mB\cos\theta$ 이고, 온도 $T$ 에서 그 방향에 있을 확률은 볼츠만 인자 $e^{-U/k_\mathrm{B}T}$ 에 비례한다. 전자기학 3에서 극성 분자의 정렬을 다룰 때와 같은 계산이다. $x = mB/k_\mathrm{B}T$ 로 두면
 
 $$
-\langle\cos\theta\rangle = \frac{\int_0^\pi\cos\theta\,e^{x\cos\theta}\sin\theta\,d\theta}{\int_0^\pi e^{x\cos\theta}\sin\theta\,d\theta} = \frac{d}{dx}\ln\!\left(\frac{2\sinh x}{x}\right)
+\begin{aligned}
+\langle\cos\theta\rangle &= \frac{\int_0^\pi\cos\theta\,e^{x\cos\theta}\sin\theta\,d\theta}{\int_0^\pi e^{x\cos\theta}\sin\theta\,d\theta} \\
+&= \frac{d}{dx}\ln\!\left(\frac{2\sinh x}{x}\right)
+\end{aligned}
 $$
 
 $$
@@ -353,7 +369,11 @@ $\mathrm{O_2}$ 분자는 홀전자 2개($S = 1$)를 가져 유효 모멘트가 $
 **풀이** 수 밀도 $n = p/k_\mathrm{B}T = 101325/(1.381\times10^{-23}\times300) = 2.45\times10^{25}\ \mathrm{m^{-3}}$. $m = 2.83\times9.274\times10^{-24} = 2.62\times10^{-23}\ \mathrm{A\cdot m^2}$ 이므로
 
 $$
-\chi = \frac{\mu_0nm^2}{3k_\mathrm{B}T} = \frac{(1.257\times10^{-6})(2.45\times10^{25})(2.62\times10^{-23})^2}{3\times1.381\times10^{-23}\times300} = 1.7\times10^{-6}
+\begin{aligned}
+\chi &= \frac{\mu_0nm^2}{3k_\mathrm{B}T} \\
+&= \frac{(1.257\times10^{-6})(2.45\times10^{25})(2.62\times10^{-23})^2}{3\times1.381\times10^{-23}\times300} \\
+&= 1.7\times10^{-6}
+\end{aligned}
 $$
 
 $x = mB/k_\mathrm{B}T = 2.62\times10^{-23}/(1.381\times10^{-23}\times300) = 6.3\times10^{-3} \ll 1$ 이므로 퀴리 법칙이 잘 맞는다.
@@ -427,7 +447,10 @@ $$
 이다. 디딤돌 2의 곱의 회전 공식에서 $\mathbf{M}\times\nabla'(1/\lvert\mathbf{r}-\mathbf{r}'\rvert) = \dfrac{\nabla'\times\mathbf{M}}{\lvert\mathbf{r}-\mathbf{r}'\rvert} - \nabla'\times\dfrac{\mathbf{M}}{\lvert\mathbf{r}-\mathbf{r}'\rvert}$ 이고, 둘째 항의 부피 적분을 '회전의 부피 적분' 공식으로 표면 적분으로 바꾸면
 
 $$
-\mathbf{A}(\mathbf{r}) = \frac{\mu_0}{4\pi}\int_\mathcal{V}\frac{\nabla'\times\mathbf{M}}{\lvert\mathbf{r}-\mathbf{r}'\rvert}\,d\tau' + \frac{\mu_0}{4\pi}\oint_\mathcal{S}\frac{\mathbf{M}\times\hat{\mathbf{n}}'}{\lvert\mathbf{r}-\mathbf{r}'\rvert}\,da'
+\begin{aligned}
+\mathbf{A}(\mathbf{r}) &= \frac{\mu_0}{4\pi}\int_\mathcal{V}\frac{\nabla'\times\mathbf{M}}{\lvert\mathbf{r}-\mathbf{r}'\rvert}\,d\tau' \\
+&\quad + \frac{\mu_0}{4\pi}\oint_\mathcal{S}\frac{\mathbf{M}\times\hat{\mathbf{n}}'}{\lvert\mathbf{r}-\mathbf{r}'\rvert}\,da'
+\end{aligned}
 $$
 
 이다. 첫째 항은 부피 전류 밀도 $\mathbf{J}$ 의 퍼텐셜 $\frac{\mu_0}{4\pi}\int\frac{\mathbf{J}}{\lvert\mathbf{r}-\mathbf{r}'\rvert}d\tau'$ 과, 둘째 항은 표면 전류 $\mathbf{K}$ 의 퍼텐셜과 꼴이 같다. 따라서 자기화된 물체는 다음 **속박 전류**(bound current)와 똑같은 자기장을 만든다.
@@ -567,7 +590,10 @@ $$
 **수직 성분** 경계면을 감싸는 얇은 원통(높이 → 0)에 $\oint\mathbf{B}\cdot d\mathbf{a} = 0$ 을 쓰면
 
 $$
-B^\perp_\text{위} - B^\perp_\text{아래} = 0, \qquad H^\perp_\text{위} - H^\perp_\text{아래} = -\left(M^\perp_\text{위} - M^\perp_\text{아래}\right)
+\begin{aligned}
+&B^\perp_\text{위} - B^\perp_\text{아래} = 0, \\
+&H^\perp_\text{위} - H^\perp_\text{아래} = -\left(M^\perp_\text{위} - M^\perp_\text{아래}\right)
+\end{aligned}
 $$
 
 **나란한 성분** 경계면을 가로지르는 납작한 직사각형 고리(높이 → 0)에 $\oint\mathbf{H}\cdot d\mathbf{l} = I_{f,\text{enc}}$ 를 쓰면, 고리를 지나는 자유 전류는 표면 자유 전류 $\mathbf{K}_f$ 뿐이므로
@@ -890,7 +916,10 @@ $$
 **풀이**
 
 $$
-B = \frac{(4\pi\times10^{-7})(500)(1.0)}{0.30/2000 + 1.0\times10^{-3}} = \frac{6.28\times10^{-4}}{1.15\times10^{-3}} = 0.55\ \mathrm{T}
+\begin{aligned}
+B &= \frac{(4\pi\times10^{-7})(500)(1.0)}{0.30/2000 + 1.0\times10^{-3}} \\
+&= \frac{6.28\times10^{-4}}{1.15\times10^{-3}} = 0.55\ \mathrm{T}
+\end{aligned}
 $$
 
 간극이 차지하는 비율은 $1.0\times10^{-3}/1.15\times10^{-3} = 87\ \%$ 이다.
@@ -1032,7 +1061,10 @@ $B_r = 1.3\ \mathrm{T}$ 인 네오디뮴 자석(반자기화 곡선 $B = B_r + \
 1. 반지름 $R$, 길이 $L$, 자기화 $M$ 인 원통의 옆면 전류 $K_b = M$ 은 단위 길이당 $nI = M$ 인 유한 솔레노이드이다. 원통 중심을 원점으로 할 때 축 위의 자기장은 다음과 같다(일반물리학의 원형 고리 자기장을 $z'$ 에 대해 적분한 결과).
 
 $$
-B_z(z) = \frac{\mu_0M}{2}\left[\frac{z + L/2}{\sqrt{(z+L/2)^2 + R^2}} - \frac{z - L/2}{\sqrt{(z-L/2)^2 + R^2}}\right]
+\begin{aligned}
+B_z(z) = \frac{\mu_0M}{2}\bigg[&\frac{z + L/2}{\sqrt{(z+L/2)^2 + R^2}} \\
+&- \frac{z - L/2}{\sqrt{(z-L/2)^2 + R^2}}\bigg]
+\end{aligned}
 $$
 
 2. $M = 1.0\times10^6\ \mathrm{A/m}$, $R = 5\ \mathrm{mm}$ 로 두고, $L/2R = 0.1,\ 0.5,\ 1,\ 2,\ 5,\ 10$ 에 대해 $-3L \le z \le 3L$ 에서 $B_z(z)$ 를 그린다.
