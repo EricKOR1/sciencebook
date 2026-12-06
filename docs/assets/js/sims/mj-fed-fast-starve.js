@@ -159,7 +159,7 @@
       }
       function xaxis(T, F) {
         ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontMono; ctx.textAlign = 'center';
-        var st = view === 2 ? 0.25 : view === 40 ? 5 : 20;
+        var nar = F.R - F.L < 420, st = view === 2 ? (nar ? 0.5 : 0.25) : view === 40 ? (nar ? 10 : 5) : (nar ? 40 : 20);
         for (var v = 0; v < view - 1e-9; v += st) ctx.fillText(view === 2 ? String(Math.round(v * 24)) : String(v), F.X(v), F.B + 13);
         ctx.textAlign = 'right'; ctx.fillText(view === 2 ? '48 h' : view + ' 일', F.R, F.B + 13);
       }
@@ -225,12 +225,12 @@
         }
         var N = NODES;
         var e = function (k, side) { var n = N[k]; var dx = { l: -30, r: 30, t: 0, b: 0 }[side], dy = { l: 0, r: 0, t: -15, b: 15 }[side]; return [n[0] + dx, n[1] + dy]; };
-        arrow(e('gut', 'b'), e('liv', 't'), f.gutG * 24, T.figBlue, '포도당', -12, 1);
-        arrow(e('gut', 'b'), e('liv', 't'), f.gutA * 24, T.figGreen, '아미노산', 12, -1);
+        arrow(e('gut', 'b'), e('liv', 't'), f.gutG * 24, T.figBlue, '포도당', 12, 1);
+        arrow(e('gut', 'b'), e('liv', 't'), f.gutA * 24, T.figGreen, '아미노산', -12, -1);
         arrow([N.gut[0] + 30, N.gut[1]], [N.adi[0] + 40, N.adi[1] - 15], f.gutF * 24, T.figAmber, '카일로마이크론', 0, -1);
-        arrow(e('liv', 'l'), e('brain', 'r'), f.brainG * 24, T.figBlue, '포도당', 8, -1);
-        arrow(e('liv', 'l'), e('brain', 'r'), f.brainK * 24, T.figViolet, '케톤체', -8, 1);
-        arrow(e('liv', 'r'), e('mus', 'l'), f.musG * 24, T.figBlue, '포도당', -8, 1);
+        arrow(e('liv', 'l'), e('brain', 'r'), f.brainG * 24, T.figBlue, '포도당', 8, 1);
+        arrow(e('liv', 'l'), e('brain', 'r'), f.brainK * 24, T.figViolet, '케톤체', -8, -1);
+        arrow(e('liv', 'r'), e('mus', 'l'), f.musG * 24, T.figBlue, '포도당', -8, -1);
         arrow(e('mus', 'l'), e('liv', 'r'), f.aaLiv * 24, T.figRed, '아미노산', -8, -1);
         arrow([N.adi[0] - 20, N.adi[1] - 15], [N.liv[0] - 20, N.liv[1] + 15], f.faLiv * 24, T.figAmber, '지방산', 0, 1);
         arrow([N.adi[0] - 6, N.adi[1] - 15], [N.liv[0] - 6, N.liv[1] + 15], f.glyc * 24, T.figTeal, '', 0);
