@@ -459,9 +459,8 @@ $$
 (1) 안쪽 도체의 단위 길이당 전하를 $\lambda$라 하면 $E = \lambda/(2\pi\varepsilon_0s)$이고, 전위차 $V = \int_a^bE\,ds = \dfrac{\lambda}{2\pi\varepsilon_0}\ln\dfrac{b}{a}$이므로
 
 $$
-\mathbf{E} = \frac{V}{s\ln(b/a)}\hat{\mathbf{s}},\qquad
-\mathbf{B} = \frac{\mu_0I}{2\pi s}\hat{\boldsymbol{\phi}},\qquad
-\mathbf{S} = \frac{VI}{2\pi s^2\ln(b/a)}\hat{\mathbf{z}}
+\begin{aligned}\mathbf{E} &= \frac{V}{s\ln(b/a)}\hat{\mathbf{s}},\quad \mathbf{B} = \frac{\mu_0I}{2\pi s}\hat{\boldsymbol{\phi}}, \\
+\mathbf{S} &= \frac{VI}{2\pi s^2\ln(b/a)}\hat{\mathbf{z}}\end{aligned}
 $$
 
 ($\hat{\mathbf{s}}\times\hat{\boldsymbol{\phi}} = \hat{\mathbf{z}}$, 전지에서 부하 쪽.) 케이블 바깥($s > b$)에서는 알짜 전하와 알짜 전류가 모두 0이므로 $\mathbf{E} = \mathbf{B} = 0$, $\mathbf{S} = 0$이다.
@@ -497,9 +496,8 @@ $$
 2. **자기장**: 판 사이에는 전도 전류가 없고 변위 전류만 있다. 축에서 거리 $s$($< R$)인 원에 앙페르–맥스웰 법칙을 쓰면
 
 $$
-B\cdot2\pi s = \mu_0\varepsilon_0\frac{d}{dt}(E\pi s^2)
-\quad\Rightarrow\quad
-\mathbf{B} = \frac{\mu_0\varepsilon_0s}{2}\frac{\partial E}{\partial t}\hat{\boldsymbol{\phi}} = \frac{\mu_0Is}{2\pi R^2}\hat{\boldsymbol{\phi}}
+\begin{aligned}B\cdot2\pi s &= \mu_0\varepsilon_0\frac{d}{dt}(E\pi s^2) \\
+\Rightarrow\ \mathbf{B} &= \frac{\mu_0\varepsilon_0s}{2}\frac{\partial E}{\partial t}\hat{\boldsymbol{\phi}} = \frac{\mu_0Is}{2\pi R^2}\hat{\boldsymbol{\phi}}\end{aligned}
 $$
 
 3. **포인팅 벡터**: $\hat{\mathbf{z}}\times\hat{\boldsymbol{\phi}} = -\hat{\mathbf{s}}$이므로

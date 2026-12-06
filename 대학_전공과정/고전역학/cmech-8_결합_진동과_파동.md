@@ -68,7 +68,7 @@ flowchart LR
 | 이전 단원 | 그때 배운 것 | 이 단원에서 확장되는 것 |
 |---|---|---|
 | 일반물리학 「중력·진동·유체」 | 단순 조화 운동 $\omega=\sqrt{k/m}$, 진자의 $\omega=\sqrt{g/l}$, 에너지 보존 | 여러 진동자가 묶인 계를 기준 모드로 분해, 모드마다 따로 보존되는 에너지 |
-| 일반물리학 「파동과 소리」 | 줄의 파동 방정식 $v=\sqrt{T/\mu}$, 정상파 $f_n=nv/2L$, 맥놀이, 군속도 맛보기 | 파동 방정식을 구슬 사슬의 **연속 극한**으로 유도, 분산 관계 $\omega(k)$ 에서 군속도를 정량적으로 |
+| 일반물리학 「파동과 소리」 | 줄의 파동 방정식 $v=\sqrt{\tau/\mu}$, 정상파 $f_n=nv/2L$, 맥놀이, 군속도 맛보기 | 파동 방정식을 구슬 사슬의 **연속 극한**으로 유도, 분산 관계 $\omega(k)$ 에서 군속도를 정량적으로 |
 | 수학 도구 「선형대수」 | $\det(K-\omega^2M)=0$, 용수철로 묶인 두 물체($\omega^2=k/m,\,3k/m$), $\mathrm{CO_2}$ 신축 진동의 모양과 파수, 대칭 행렬의 대각화 | 고유값 문제를 **라그랑지안에서** 세우는 일반 절차, $\mathsf{M}$-직교성의 증명, 기준 좌표와 초기값 문제, 영 진동수 모드의 역학적 뜻 |
 | 수학 도구 「편미분방정식과 특수 함수」 | 변수 분리, 경계 조건과 고유값 $k_n=n\pi/L$, 사인 함수의 직교성과 전개 | 줄의 초기 조건(뜯기·치기)을 전개해 모드별 진폭과 **에너지**를 계산, 이산 사슬의 고유 모드가 연속 모드로 가는 과정 |
 | 고전역학 「진동」 | 조화 진동의 복소 표현, 감쇠·강제 진동, 중첩 원리 | 자유도가 여럿인 진동으로 확장(감쇠는 다루지 않는다) |
@@ -104,12 +104,12 @@ flowchart LR
 
 ### 디딤돌 1. 평형점 근처의 2차 전개 — '작은 진동'의 뜻
 
-고전역학 「뉴턴 역학과 운동 방정식의 풀이」에서 1차원 퍼텐셜 $V(x)$ 의 극소점 $x_0$ 근처 운동은 $V(x)\approx V(x_0)+\frac12V''(x_0)(x-x_0)^2$ 으로 근사되어 각진동수 $\omega=\sqrt{V''(x_0)/m}$ 인 조화 진동이 된다는 것을 보았다. 자유도가 $n$ 개면 같은 일을 다변수 테일러 전개(수학 도구 「적분과 급수」)로 한다. 평형점을 $\mathbf{q}=0$ 으로 잡으면 일차 항은 평형 조건 $\partial V/\partial q_i=0$ 때문에 사라지고
+고전역학 「뉴턴 역학과 운동 방정식의 풀이」에서 1차원 퍼텐셜 $U(x)$ 의 극소점 $x_0$ 근처 운동은 $U(x)\approx U(x_0)+\frac12U''(x_0)(x-x_0)^2$ 으로 근사되어 각진동수 $\omega=\sqrt{U''(x_0)/m}$ 인 조화 진동이 된다는 것을 보았다. 자유도가 $n$ 개면 같은 일을 다변수 테일러 전개(수학 도구 「적분과 급수」)로 한다. 평형점을 $\mathbf{q}=0$ 으로 잡으면 일차 항은 평형 조건 $\partial U/\partial q_i=0$ 때문에 사라지고
 
 $$
-V(\mathbf{q}) \approx V(0) + \frac12\sum_{i,j}K_{ij}\,q_iq_j,
+U(\mathbf{q}) \approx U(0) + \frac12\sum_{i,j}K_{ij}\,q_iq_j,
 \qquad
-K_{ij} = \left.\frac{\partial^2V}{\partial q_i\,\partial q_j}\right|_0
+K_{ij} = \left.\frac{\partial^2U}{\partial q_i\,\partial q_j}\right|_0
 $$
 
 이 남는다. 교차 미분의 순서는 바꿔도 같으므로(수학 도구 「미분과 편미분」) $K_{ij}=K_{ji}$, 즉 **힘 상수 행렬** $\mathsf{K}$ 는 언제나 대칭이다.
@@ -118,16 +118,16 @@ $$
 
 #### 디딤 예제 1 — 두 용수철 사이의 물체
 
-질량 $m$ 인 물체가 수평면에서 두 벽 사이에 힘상수 $k$, 자연 길이 $l_0$ 인 용수철 두 개로 매여 있다. 벽 사이 거리는 $2l$ ($l>l_0$, 용수철이 늘어나 장력 $T_0=k(l-l_0)$ 을 받는다)이다. 물체가 줄에 수직 방향으로 $y$ 만큼 비켜날 때 $V(y)$ 를 2차까지 전개하시오.
+질량 $m$ 인 물체가 수평면에서 두 벽 사이에 힘상수 $k$, 자연 길이 $l_0$ 인 용수철 두 개로 매여 있다. 벽 사이 거리는 $2l$ ($l>l_0$, 용수철이 늘어나 장력 $\tau_0=k(l-l_0)$ 을 받는다)이다. 물체가 줄에 수직 방향으로 $y$ 만큼 비켜날 때 $U(y)$ 를 2차까지 전개하시오.
 
 **풀이** 각 용수철의 길이는 $\sqrt{l^2+y^2}\approx l+y^2/2l$ 이므로
 
 $$
-V = 2\cdot\frac12k\left(\sqrt{l^2+y^2}-l_0\right)^2
+U = 2\cdot\frac12k\left(\sqrt{l^2+y^2}-l_0\right)^2
 \approx k(l-l_0)^2 + k(l-l_0)\frac{y^2}{l} + O(y^4)
 $$
 
-따라서 가로 방향의 유효 힘상수는 $2T_0/l$ 이다. **의미** 가로 진동의 복원력은 용수철의 힘상수 $k$ 가 아니라 **장력** $T_0$ 이 만든다. ⑥에서 구슬이 달린 줄의 퍼텐셜 에너지를 이 방식으로 세운다. ($l=l_0$ 이면 2차 항이 사라져 진동이 비조화적이 된다.)
+따라서 가로 방향의 유효 힘상수는 $2\tau_0/l$ 이다. **의미** 가로 진동의 복원력은 용수철의 힘상수 $k$ 가 아니라 **장력** $\tau_0$ 이 만든다. ⑥에서 구슬이 달린 줄의 퍼텐셜 에너지를 이 방식으로 세운다. ($l=l_0$ 이면 2차 항이 사라져 진동이 비조화적이 된다.)
 
 ### 디딤돌 2. 일반화 고유값 문제 $\mathsf{K}\mathbf{a}=\lambda\mathsf{M}\mathbf{a}$
 
@@ -190,7 +190,7 @@ $$
 길이 $l$, 질량 $m$ 인 같은 진자 두 개의 추를 힘상수 $k$ 인 가벼운 용수철로 잇는다. 진자가 평형일 때 용수철은 자연 길이라 하자. 작은 진동에서 추의 수평 변위를 $x_1$, $x_2$ 로 쓰면($x_i=l\theta_i$) 라그랑지안은
 
 $$
-L=\frac12m\dot{x}_1^2+\frac12m\dot{x}_2^2
+\mathcal{L}=\frac12m\dot{x}_1^2+\frac12m\dot{x}_2^2
 -\frac{mg}{2l}\left(x_1^2+x_2^2\right)
 -\frac12k(x_2-x_1)^2
 $$
@@ -280,19 +280,19 @@ $$
 
 ①에서는 운 좋게 더하고 빼는 것만으로 결합이 풀렸다. 자유도가 많거나 대칭이 없으면 그런 요령이 보이지 않는다. 일반 절차를 세우자.
 
-**가정.** 일반화 좌표 $q_1,\dots,q_n$ 으로 기술되는 계가 있고, 구속 조건은 시간에 의존하지 않는다(고전역학 「변분 원리와 라그랑주 역학」의 경우들 대부분). 그러면 운동 에너지는 속도의 2차 형식 $T=\frac12\sum_{ij}m_{ij}(\mathbf{q})\dot{q}_i\dot{q}_j$ 이다. $\mathbf{q}=0$ 이 $V$ 의 극소점(안정 평형)이라 하자.
+**가정.** 일반화 좌표 $q_1,\dots,q_n$ 으로 기술되는 계가 있고, 구속 조건은 시간에 의존하지 않는다(고전역학 「변분 원리와 라그랑주 역학」의 경우들 대부분). 그러면 운동 에너지는 속도의 2차 형식 $T=\frac12\sum_{ij}m_{ij}(\mathbf{q})\dot{q}_i\dot{q}_j$ 이다. $\mathbf{q}=0$ 이 $U$ 의 극소점(안정 평형)이라 하자.
 
-**전개.** 작은 진동에서 $q$ 와 $\dot{q}$ 를 모두 1차 작은 양으로 본다. $T$ 는 이미 $\dot{q}$ 의 2차이므로 $m_{ij}(\mathbf{q})$ 는 평형값 $m_{ij}(0)$ 으로 두면 되고(나머지는 3차 이상), $V$ 는 디딤돌 1처럼 2차까지 전개한다.
+**전개.** 작은 진동에서 $q$ 와 $\dot{q}$ 를 모두 1차 작은 양으로 본다. $T$ 는 이미 $\dot{q}$ 의 2차이므로 $m_{ij}(\mathbf{q})$ 는 평형값 $m_{ij}(0)$ 으로 두면 되고(나머지는 3차 이상), $U$ 는 디딤돌 1처럼 2차까지 전개한다.
 
 $$
-L\approx\frac12\dot{\mathbf{q}}^{\mathsf{T}}\mathsf{M}\dot{\mathbf{q}}-\frac12\mathbf{q}^{\mathsf{T}}\mathsf{K}\mathbf{q},
+\mathcal{L}\approx\frac12\dot{\mathbf{q}}^{\mathsf{T}}\mathsf{M}\dot{\mathbf{q}}-\frac12\mathbf{q}^{\mathsf{T}}\mathsf{K}\mathbf{q},
 \qquad
-M_{ij}=m_{ij}(0),\ \ K_{ij}=\left.\frac{\partial^2V}{\partial q_i\partial q_j}\right|_0
+M_{ij}=m_{ij}(0),\ \ K_{ij}=\left.\frac{\partial^2U}{\partial q_i\partial q_j}\right|_0
 $$
 
 $\mathsf{M}$ 을 **질량 행렬**(관성 행렬), $\mathsf{K}$ 를 **힘 상수 행렬**(강성 행렬)이라 한다. 둘 다 대칭이고, 운동 에너지는 움직이기만 하면 양수이므로 $\mathsf{M}$ 은 **양의 정부호**이다($\dot{\mathbf{q}}\neq0$ 이면 $\dot{\mathbf{q}}^{\mathsf{T}}\mathsf{M}\dot{\mathbf{q}}>0$).
 
-**운동 방정식.** $\partial L/\partial\dot{q}_i=\sum_jM_{ij}\dot{q}_j$, $\partial L/\partial q_i=-\sum_jK_{ij}q_j$ 이므로
+**운동 방정식.** $\partial\mathcal{L}/\partial\dot{q}_i=\sum_jM_{ij}\dot{q}_j$, $\partial\mathcal{L}/\partial q_i=-\sum_jK_{ij}q_j$ 이므로
 
 $$
 \mathsf{M}\ddot{\mathbf{q}}+\mathsf{K}\mathbf{q}=0
@@ -335,7 +335,7 @@ $$
 
 벽–용수철($k$)–물체 1(질량 $m$)–용수철($k$)–물체 2(질량 $2m$)–용수철($k$)–벽이 일직선으로 놓여 있다. 기준 모드의 진동수와 모양을 구하고 $\mathsf{M}$-직교성을 확인하시오.
 
-**풀이** $V=\frac12kx_1^2+\frac12k(x_2-x_1)^2+\frac12kx_2^2$ 에서
+**풀이** $U=\frac12kx_1^2+\frac12k(x_2-x_1)^2+\frac12kx_2^2$ 에서
 
 $$
 \mathsf{K}=k\begin{pmatrix}2&-1\\-1&2\end{pmatrix},
@@ -390,7 +390,7 @@ $$
 로 정의하면(둘째 식은 첫째 식의 양변에 $\mathbf{a}_r^{\mathsf{T}}\mathsf{M}$ 을 곱해 얻는다) 라그랑지안이
 
 $$
-L=\frac12\dot{\mathbf{Q}}^{\mathsf{T}}(\mathsf{A}^{\mathsf{T}}\mathsf{M}\mathsf{A})\dot{\mathbf{Q}}-\frac12\mathbf{Q}^{\mathsf{T}}(\mathsf{A}^{\mathsf{T}}\mathsf{K}\mathsf{A})\mathbf{Q}
+\mathcal{L}=\frac12\dot{\mathbf{Q}}^{\mathsf{T}}(\mathsf{A}^{\mathsf{T}}\mathsf{M}\mathsf{A})\dot{\mathbf{Q}}-\frac12\mathbf{Q}^{\mathsf{T}}(\mathsf{A}^{\mathsf{T}}\mathsf{K}\mathsf{A})\mathbf{Q}
 =\sum_{r=1}^{n}\left(\frac12\dot{Q}_r^2-\frac12\omega_r^2Q_r^2\right)
 $$
 
@@ -455,11 +455,11 @@ $$
 $$
 \begin{aligned}
 T&=\frac12(m_1+m_2)l_1^2\dot\theta_1^2+\frac12m_2l_2^2\dot\theta_2^2+m_2l_1l_2\dot\theta_1\dot\theta_2\cos(\theta_1-\theta_2)\\
-V&=-(m_1+m_2)gl_1\cos\theta_1-m_2gl_2\cos\theta_2
+U&=-(m_1+m_2)gl_1\cos\theta_1-m_2gl_2\cos\theta_2
 \end{aligned}
 $$
 
-이 계의 일반적인 운동은 혼돈적이지만(고전역학 「해밀턴 역학과 비선형 동역학」), 작은 진동은 ②의 절차로 정확히 풀린다. $T$ 에서는 $\cos(\theta_1-\theta_2)\to1$ 로 두고, $V$ 에서는 $\cos\theta\approx1-\theta^2/2$ 로 전개한다.
+이 계의 일반적인 운동은 혼돈적이지만(고전역학 「해밀턴 역학과 비선형 동역학」), 작은 진동은 ②의 절차로 정확히 풀린다. $T$ 에서는 $\cos(\theta_1-\theta_2)\to1$ 로 두고, $U$ 에서는 $\cos\theta\approx1-\theta^2/2$ 로 전개한다.
 
 $$
 \mathsf{M}=\begin{pmatrix}(m_1+m_2)l_1^2&m_2l_1l_2\\m_2l_1l_2&m_2l_2^2\end{pmatrix},
@@ -539,7 +539,7 @@ $m_1=m_2$, $l_1=l_2=0.50\ \mathrm{m}$ 인 이중 진자에서 (1) 두 모드의 
 
 여기서는 이 결과를 역학의 눈으로 다시 읽는다.
 
-**영 진동수 모드는 보존 법칙의 그림자이다.** 퍼텐셜 $V=\frac12k(x_2-x_1)^2+\frac12k(x_3-x_2)^2$ 은 분자 전체를 옮겨도($x_i\to x_i+c$) 변하지 않는다. 그 방향으로는 복원력이 없으므로 $\mathsf{K}(1,1,1)^{\mathsf{T}}=0$, 즉 $\omega^2=0$ 이다. 이 모드의 기준 좌표는 $\ddot{Q}=0$ 을 따라 등속으로 움직인다. 고전역학 「변분 원리와 라그랑주 역학」에서 본 대로 병진 대칭이 있으면 운동량이 보존되는데, 바로 그 보존량이 이 모드의 $\dot{Q}$ 이다. 실제로 진동 모드와 병진 모드의 $\mathsf{M}$-직교성
+**영 진동수 모드는 보존 법칙의 그림자이다.** 퍼텐셜 $U=\frac12k(x_2-x_1)^2+\frac12k(x_3-x_2)^2$ 은 분자 전체를 옮겨도($x_i\to x_i+c$) 변하지 않는다. 그 방향으로는 복원력이 없으므로 $\mathsf{K}(1,1,1)^{\mathsf{T}}=0$, 즉 $\omega^2=0$ 이다. 이 모드의 기준 좌표는 $\ddot{Q}=0$ 을 따라 등속으로 움직인다. 고전역학 「변분 원리와 라그랑주 역학」에서 본 대로 병진 대칭이 있으면 운동량이 보존되는데, 바로 그 보존량이 이 모드의 $\dot{Q}$ 이다. 실제로 진동 모드와 병진 모드의 $\mathsf{M}$-직교성
 
 $$
 (1,1,1)\,\mathsf{M}\,\mathbf{a}=m_\mathrm{A}a_1+m_\mathrm{B}a_2+m_\mathrm{A}a_3=0
@@ -586,14 +586,14 @@ $$
 
 ### ⑥ $N$개의 구슬이 달린 줄 — 고유 모드
 
-이제 자유도를 늘린다. 질량을 무시할 수 있는 줄에 질량 $m$ 인 구슬 $N$ 개가 간격 $a$ 로 달려 있고, 줄은 장력 $T$ 로 당겨져 양 끝(구슬 0과 $N+1$ 의 자리)이 고정되어 있다(이 소절부터 $T$ 는 운동 에너지가 아니라 장력이다). 줄의 전체 길이는 $L=(N+1)a$ 이고, 라그랑지안 $L$ 과는 문맥으로 구별한다. 구슬 $j$ 의 가로 변위를 $y_j$ 라 하자($y_0=y_{N+1}=0$).
+이제 자유도를 늘린다. 질량을 무시할 수 있는 줄에 질량 $m$ 인 구슬 $N$ 개가 간격 $a$ 로 달려 있고, 줄은 장력 $\tau$ 로 당겨져 양 끝(구슬 0과 $N+1$ 의 자리)이 고정되어 있다(이 소절부터 $\tau$ 는 운동 에너지가 아니라 장력이다). 줄의 전체 길이는 $L=(N+1)a$ 이고, 라그랑지안 $L$ 과는 문맥으로 구별한다. 구슬 $j$ 의 가로 변위를 $y_j$ 라 하자($y_0=y_{N+1}=0$).
 
 <!-- 그림 요청: N 개의 구슬이 달린 줄(그림에서는 N = 5). 양 끝은 벽에 고정, 구슬 사이 간격 a, 구슬 질량 m. 가로 변위 y_{j-1}, y_j, y_{j+1} 을 세로 화살표로 표시하고, 구슬 j 에 작용하는 두 장력 T 를 줄 조각 방향으로 그리며 각 줄 조각이 수평선과 이루는 작은 각을 표시. 구슬 번호 0(벽), 1, …, j, …, N, N+1(벽). -->
 
 **라그랑지안.** 구슬 $j$ 와 $j+1$ 사이 줄 조각의 길이는 $\sqrt{a^2+(y_{j+1}-y_j)^2}\approx a+(y_{j+1}-y_j)^2/2a$ 이다. 디딤 예제 1에서 본 대로, 줄이 늘어나는 동안 장력이 거의 일정하면 퍼텐셜 에너지는 장력 × 늘어난 길이이다.
 
 $$
-L=\sum_{j=1}^{N}\frac12m\dot{y}_j^2-\frac{T}{2a}\sum_{j=0}^{N}(y_{j+1}-y_j)^2
+\mathcal{L}=\sum_{j=1}^{N}\frac12m\dot{y}_j^2-\frac{\tau}{2a}\sum_{j=0}^{N}(y_{j+1}-y_j)^2
 $$
 
 $y_j$ 는 합의 두 항 $(y_j-y_{j-1})^2$, $(y_{j+1}-y_j)^2$ 에 들어 있으므로 오일러–라그랑주 방정식은
@@ -601,10 +601,10 @@ $y_j$ 는 합의 두 항 $(y_j-y_{j-1})^2$, $(y_{j+1}-y_j)^2$ 에 들어 있으�
 $$
 \ddot{y}_j=\omega_0^2\,(y_{j+1}-2y_j+y_{j-1}),
 \qquad
-\omega_0^2=\frac{T}{ma}
+\omega_0^2=\frac{\tau}{ma}
 $$
 
-이다. 힘 상수 행렬은 대각선에 $2T/a$, 바로 옆 대각선에 $-T/a$ 가 놓인 **삼중 대각 행렬**이다. 이웃끼리만 결합하는 모든 사슬이 이 모양을 가진다.
+이다. 힘 상수 행렬은 대각선에 $2\tau/a$, 바로 옆 대각선에 $-\tau/a$ 가 놓인 **삼중 대각 행렬**이다. 이웃끼리만 결합하는 모든 사슬이 이 모양을 가진다.
 
 **고유 모드의 유도.** $N$ 이 크면 행렬식을 직접 풀 수 없다. 대신 모양을 짐작한다. 모든 구슬이 같은 진동수로 움직이는 $y_j=A_j\cos\omega t$ 를 넣으면
 
@@ -643,9 +643,9 @@ $$
 
 #### 예제 6 — 구슬 세 개
 
-장력 $T=20.0\ \mathrm{N}$ 으로 당긴 줄에 질량 $10.0\ \mathrm{g}$ 인 구슬 세 개가 $a=0.100\ \mathrm{m}$ 간격으로 달려 있다(양 끝 고정, 전체 길이 $0.400\ \mathrm{m}$). 세 모드의 진동수와 모양을 구하시오.
+장력 $\tau=20.0\ \mathrm{N}$ 으로 당긴 줄에 질량 $10.0\ \mathrm{g}$ 인 구슬 세 개가 $a=0.100\ \mathrm{m}$ 간격으로 달려 있다(양 끝 고정, 전체 길이 $0.400\ \mathrm{m}$). 세 모드의 진동수와 모양을 구하시오.
 
-**풀이** $\omega_0=\sqrt{T/ma}=\sqrt{20.0/(0.0100\times0.100)}=141.4\ \mathrm{rad/s}$. $N+1=4$ 이므로 $\omega_n=2\omega_0\sin(n\pi/8)$.
+**풀이** $\omega_0=\sqrt{\tau/ma}=\sqrt{20.0/(0.0100\times0.100)}=141.4\ \mathrm{rad/s}$. $N+1=4$ 이므로 $\omega_n=2\omega_0\sin(n\pi/8)$.
 
 | $n$ | $\omega_n$ (rad/s) | $f_n$ (Hz) | 모양 $(A_1,A_2,A_3)$ |
 |---|---|---|---|
@@ -653,7 +653,7 @@ $$
 | 2 | $2\omega_0\sin45^\circ=200.0$ | $31.8$ | $(1,\ 0,\ -1)$ |
 | 3 | $2\omega_0\sin67.5^\circ=261.3$ | $41.6$ | $(0.707,\ -1,\ 0.707)$ |
 
-**점검** $3\times3$ 행렬 $\omega_0^2\begin{pmatrix}2&-1&0\\-1&2&-1\\0&-1&2\end{pmatrix}$ 의 고유값 $(2-\sqrt2,\,2,\,2+\sqrt2)\omega_0^2$ 과 일치한다. 진동수 비는 $1:1.85:2.41$ 로 정수비($1:2:3$)가 아니다. 이산 사슬의 배음은 **조화적이지 않다**. 모드 2에서는 가운데 구슬이 마디에 있어 가만히 있고, 줄은 사실상 길이 $0.200\ \mathrm{m}$ 에 구슬 하나인 계 두 개로 나뉜다. 실제로 그 계의 진동수 $\sqrt{2T/(m\cdot0.100)}=200\ \mathrm{rad/s}$ 와 같다.
+**점검** $3\times3$ 행렬 $\omega_0^2\begin{pmatrix}2&-1&0\\-1&2&-1\\0&-1&2\end{pmatrix}$ 의 고유값 $(2-\sqrt2,\,2,\,2+\sqrt2)\omega_0^2$ 과 일치한다. 진동수 비는 $1:1.85:2.41$ 로 정수비($1:2:3$)가 아니다. 이산 사슬의 배음은 **조화적이지 않다**. 모드 2에서는 가운데 구슬이 마디에 있어 가만히 있고, 줄은 사실상 길이 $0.200\ \mathrm{m}$ 에 구슬 하나인 계 두 개로 나뉜다. 실제로 그 계의 진동수 $\sqrt{2\tau/(m\cdot0.100)}=200\ \mathrm{rad/s}$ 와 같다.
 
 #### ✔ 바로 확인
 
@@ -686,7 +686,7 @@ $$
 
 **네 가지를 읽는다.**
 
-1. **긴 파장에서는 연속 줄과 같다.** $ka\ll1$ 이면 $\sin(ka/2)\approx ka/2$ 이므로 $\omega\approx a\omega_0k=vk$, 여기서 $v=a\omega_0=\sqrt{Ta/m}=\sqrt{T/\mu}$ ($\mu=m/a$ 는 평균 선밀도)는 일반물리학에서 얻은 줄의 파동 속력이다. 파장이 구슬 간격보다 훨씬 길면 파동은 구슬 하나하나를 '보지 못한다'.
+1. **긴 파장에서는 연속 줄과 같다.** $ka\ll1$ 이면 $\sin(ka/2)\approx ka/2$ 이므로 $\omega\approx a\omega_0k=vk$, 여기서 $v=a\omega_0=\sqrt{\tau a/m}=\sqrt{\tau/\mu}$ ($\mu=m/a$ 는 평균 선밀도)는 일반물리학에서 얻은 줄의 파동 속력이다. 파장이 구슬 간격보다 훨씬 길면 파동은 구슬 하나하나를 '보지 못한다'.
 2. **파수에는 중복이 있다.** $k$ 를 $k+2\pi/a$ 로 바꾸면 $e^{ikja}$ 가 $e^{ikja}e^{i2\pi j}=e^{ikja}$ 로 그대로이다. 구슬 자리의 변위는 완전히 같으므로 같은 운동이다. 그래서 $-\pi/a<k\le\pi/a$ 만 생각하면 되고, 이 구간을 고체물리학의 말로 **첫째 브릴루앙 영역**이라 한다.
 3. **차단 진동수가 있다.** $\omega$ 의 최댓값은 $\omega_\text{max}=2\omega_0$ 이다. 파장이 가장 짧은 $\lambda=2a$ ($k=\pi/a$) 에서 이웃 구슬이 정확히 반대로 움직이며, 이것보다 '빠른' 진동은 사슬에 없다.
 4. **영역 끝에서 파동은 멈춘다.** 위상 속도 $v_p=\omega/k$ 와 군속도 $v_g=d\omega/dk$ (⑪)는
@@ -714,7 +714,7 @@ $$
 
 #### 예제 7 — 원자 사슬 모형의 차단 진동수와 음속
 
-질량 $m=4.0\times10^{-26}\ \mathrm{kg}$ (약 24 u)인 원자가 간격 $a=0.30\ \mathrm{nm}$ 로 늘어서고, 이웃 원자 사이를 힘상수 $\kappa_s=10\ \mathrm{N/m}$ 인 용수철로 이은 1차원 모형을 생각한다(세로 진동: 위 식에서 $T/a$ 대신 $\kappa_s$, 즉 $\omega_0=\sqrt{\kappa_s/m}$; 값은 어림값이다).
+질량 $m=4.0\times10^{-26}\ \mathrm{kg}$ (약 24 u)인 원자가 간격 $a=0.30\ \mathrm{nm}$ 로 늘어서고, 이웃 원자 사이를 힘상수 $\kappa_s=10\ \mathrm{N/m}$ 인 용수철로 이은 1차원 모형을 생각한다(세로 진동: 위 식에서 $\tau/a$ 대신 $\kappa_s$, 즉 $\omega_0=\sqrt{\kappa_s/m}$; 값은 어림값이다).
 (1) 차단 진동수와 긴 파장의 음속을 구하시오. (2) 파장 $4a$ 인 파의 위상 속도와 군속도를 구하시오. (3) 이 사슬을 $1.2\,\omega_\text{max}$ 로 흔들면 진폭은 원자 하나를 지날 때마다 몇 배가 되는가?
 
 **풀이**
@@ -805,10 +805,10 @@ y_{j\pm1}=y(x\pm a)=y\pm a\frac{\partial y}{\partial x}+\frac{a^2}{2}\frac{\part
 y_{j+1}-2y_j+y_{j-1}=a^2\frac{\partial^2y}{\partial x^2}+O(a^4)
 $$
 
-이므로 ⑥의 운동 방정식 $\ddot{y}_j=(T/ma)(y_{j+1}-2y_j+y_{j-1})$ 은
+이므로 ⑥의 운동 방정식 $\ddot{y}_j=(\tau/ma)(y_{j+1}-2y_j+y_{j-1})$ 은
 
 $$
-\boxed{\;\frac{\partial^2y}{\partial t^2}=\frac{T}{\mu}\frac{\partial^2y}{\partial x^2}=v^2\frac{\partial^2y}{\partial x^2}\;}
+\boxed{\;\frac{\partial^2y}{\partial t^2}=\frac{\tau}{\mu}\frac{\partial^2y}{\partial x^2}=v^2\frac{\partial^2y}{\partial x^2}\;}
 $$
 
 가 된다. 일반물리학 「파동과 소리」에서 줄의 조각에 뉴턴 법칙을 적용해 얻은 **파동 방정식**이다. 이번에는 "구슬이 무한히 많은 결합 진동"의 극한으로 얻었다. 무시한 $O(a^4)$ 항이 분산의 원인이다. 그 항을 남기면 $\omega^2\approx v^2k^2(1-k^2a^2/12)$ 로, ⑦의 분산 관계를 전개한 것과 같다.
@@ -816,22 +816,22 @@ $$
 **라그랑지안 밀도.** 라그랑지안도 같은 극한을 취한다. $\sum_j\to\int dx/a$ 이고 $(y_{j+1}-y_j)/a\to\partial y/\partial x$ 이므로
 
 $$
-L=\sum_j\left[\frac12m\dot{y}_j^2-\frac{T}{2a}(y_{j+1}-y_j)^2\right]
+\mathcal{L}=\sum_j\left[\frac12m\dot{y}_j^2-\frac{\tau}{2a}(y_{j+1}-y_j)^2\right]
 \ \longrightarrow\
-\int_0^L\left[\frac12\mu\left(\frac{\partial y}{\partial t}\right)^2-\frac12T\left(\frac{\partial y}{\partial x}\right)^2\right]dx
+\int_0^L\left[\frac12\mu\left(\frac{\partial y}{\partial t}\right)^2-\frac12\tau\left(\frac{\partial y}{\partial x}\right)^2\right]dx
 $$
 
-괄호 안의 $\mathcal{L}=\frac12\mu\dot{y}^2-\frac12Ty'^2$ 을 **라그랑지안 밀도**라 한다($\dot{y}=\partial y/\partial t$, $y'=\partial y/\partial x$). 작용 $S=\iint\mathcal{L}\,dx\,dt$ 의 정류 조건에서 변분을 $y$ 에 대해 취하면(수학 도구 「변분법과 텐서」의 오일러–라그랑주 방정식을 두 변수로 넓힌 것)
+괄호 안의 $\mathscr{L}=\frac12\mu\dot{y}^2-\frac12\tau y'^2$ 을 **라그랑지안 밀도**라 한다($\dot{y}=\partial y/\partial t$, $y'=\partial y/\partial x$). 작용 $S=\iint\mathscr{L}\,dx\,dt$ 의 정류 조건에서 변분을 $y$ 에 대해 취하면(수학 도구 「변분법과 텐서」의 오일러–라그랑주 방정식을 두 변수로 넓힌 것)
 
 $$
-\frac{\partial}{\partial t}\frac{\partial\mathcal{L}}{\partial\dot{y}}+\frac{\partial}{\partial x}\frac{\partial\mathcal{L}}{\partial y'}-\frac{\partial\mathcal{L}}{\partial y}=0
+\frac{\partial}{\partial t}\frac{\partial\mathscr{L}}{\partial\dot{y}}+\frac{\partial}{\partial x}\frac{\partial\mathscr{L}}{\partial y'}-\frac{\partial\mathscr{L}}{\partial y}=0
 \ \Longrightarrow\
-\mu\ddot{y}-Ty''=0
+\mu\ddot{y}-\tau y''=0
 $$
 
 로 같은 파동 방정식이 나온다. 자유도가 '위치마다 하나씩' 연속적으로 있는 계를 **장**(field)이라 하며, 이 형식은 전자기장과 양자장론까지 그대로 이어진다.
 
-**결합 진자 사슬의 연속 극한.** ⑧의 사슬에서는 $\mathcal{L}$ 에 $-\frac12\mu\omega_p^2y^2$ 항이 더해져
+**결합 진자 사슬의 연속 극한.** ⑧의 사슬에서는 $\mathscr{L}$ 에 $-\frac12\mu\omega_p^2y^2$ 항이 더해져
 
 $$
 \frac{\partial^2y}{\partial t^2}=v^2\frac{\partial^2y}{\partial x^2}-\omega_p^2y,
@@ -873,13 +873,13 @@ $$
 #### ✔ 바로 확인
 
 1. 빈칸: 구슬 사슬의 연속 극한에서 일정하게 두는 양은 줄의 길이와 (    )이다.
-2. 줄의 라그랑지안 밀도 $\mathcal{L}=\frac12\mu\dot{y}^2-\frac12Ty'^2$ 에서 둘째 항은 무엇을 나타내는가?
+2. 줄의 라그랑지안 밀도 $\mathscr{L}=\frac12\mu\dot{y}^2-\frac12\tau y'^2$ 에서 둘째 항은 무엇을 나타내는가?
 3. (O/X) 클라인–고든 방정식을 따르는 파동은 분산이 없다.
 
 <details>
 <summary>정답</summary>
 
-1. 선밀도 $\mu=m/a$ (그리고 장력 $T$)
+1. 선밀도 $\mu=m/a$ (그리고 장력 $\tau$)
 2. 줄이 기울어 늘어난 길이에 장력을 곱한 퍼텐셜 에너지(단위 길이당)
 3. X — $\omega=\sqrt{\omega_p^2+v^2k^2}$ 이므로 위상 속도가 $k$ 에 의존한다.
 
@@ -916,10 +916,10 @@ $$
 **에너지는 모드별로 나뉜다.** 줄의 에너지는 라그랑지안 밀도의 두 항으로부터
 
 $$
-E=\int_0^L\left[\frac12\mu\left(\frac{\partial y}{\partial t}\right)^2+\frac12T\left(\frac{\partial y}{\partial x}\right)^2\right]dx
+E=\int_0^L\left[\frac12\mu\left(\frac{\partial y}{\partial t}\right)^2+\frac12\tau\left(\frac{\partial y}{\partial x}\right)^2\right]dx
 $$
 
-이다. 전개를 넣으면 $\sin(k_nx)\sin(k_mx)$ 와 $\cos(k_nx)\cos(k_mx)$ 의 적분이 $n\ne m$ 에서 0이므로 교차 항이 모두 사라지고, $\mu\omega_n^2=Tk_n^2$ 을 쓰면
+이다. 전개를 넣으면 $\sin(k_nx)\sin(k_mx)$ 와 $\cos(k_nx)\cos(k_mx)$ 의 적분이 $n\ne m$ 에서 0이므로 교차 항이 모두 사라지고, $\mu\omega_n^2=\tau k_n^2$ 을 쓰면
 
 $$
 \boxed{\;E=\sum_nE_n,\qquad E_n=\frac14\mu L\,\omega_n^2\left(A_n^2+B_n^2\right)\;}
@@ -933,7 +933,7 @@ $$
 (1) 줄의 선밀도를 구하시오. (2) 처음 여섯 모드의 진폭 $A_n$ 을 구하시오. (3) 전체 에너지와 모드별 에너지 비율을 구하시오.
 
 **풀이**
-(1) $v=2Lf_1=254.8\ \mathrm{m/s}$, $\mu=T/v^2=1.08\ \mathrm{g/m}$.
+(1) $v=2Lf_1=254.8\ \mathrm{m/s}$, $\mu=\tau/v^2=1.08\ \mathrm{g/m}$.
 (2) 처음 속도는 0이므로 $B_n=0$ 이고, 디딤 예제 3에서 $d=L/5$ 를 넣으면 $A_n=\dfrac{25h}{2\pi^2n^2}\sin\dfrac{n\pi}{5}$ 이다.
 
 | $n$ | 1 | 2 | 3 | 4 | 5 | 6 |
@@ -941,7 +941,7 @@ $$
 | $A_n$ (mm) | 2.23 | 0.903 | 0.402 | 0.140 | 0 | −0.062 |
 | $E_n/E$ | 0.438 | 0.286 | 0.127 | 0.027 | 0 | 0.012 |
 
-(3) 처음 에너지는 늘어난 줄의 퍼텐셜 에너지 $E=\frac12T\left(\frac{h^2}{d}+\frac{h^2}{L-d}\right)=\frac{Th^2L}{2d(L-d)}=3.03\ \mathrm{mJ}$. $E_n=\frac14\mu L\omega_n^2A_n^2$ 을 정리하면
+(3) 처음 에너지는 늘어난 줄의 퍼텐셜 에너지 $E=\frac12\tau\left(\frac{h^2}{d}+\frac{h^2}{L-d}\right)=\frac{\tau h^2L}{2d(L-d)}=3.03\ \mathrm{mJ}$. $E_n=\frac14\mu L\omega_n^2A_n^2$ 을 정리하면
 
 $$
 \frac{E_n}{E}=\frac{2L^2}{\pi^2n^2d(L-d)}\sin^2\frac{n\pi d}{L}=\frac{25}{2\pi^2n^2}\sin^2\frac{n\pi}{5}
@@ -1218,7 +1218,7 @@ $$
 
 </details>
 
-**2.** 라그랑지안이 $L=\frac12m(\dot{x}_1^2+\dot{x}_2^2)-\frac12k(x_1^2+4x_1x_2+x_2^2)$ 인 계에서 $\mathbf{x}=0$ 은 안정한 평형점인가? 모드의 $\omega^2$ 과 모양으로 답하시오.
+**2.** 라그랑지안이 $\mathcal{L}=\frac12m(\dot{x}_1^2+\dot{x}_2^2)-\frac12k(x_1^2+4x_1x_2+x_2^2)$ 인 계에서 $\mathbf{x}=0$ 은 안정한 평형점인가? 모드의 $\omega^2$ 과 모양으로 답하시오.
 
 <details>
 <summary>정답 및 해설</summary>
@@ -1258,7 +1258,7 @@ $v_p=\sqrt{g/k}=\sqrt{g\lambda/2\pi}=8.83$, $v_g=d\omega/dk=\frac12\sqrt{g/k}=v_
 
 **정답** $98.8\ \mathrm{Hz}$, $296\ \mathrm{Hz}$, $x=0.267\ \mathrm{m}$ 와 $0.533\ \mathrm{m}$
 
-$v=\sqrt{T/\mu}=158.1\ \mathrm{m/s}$, $f_1=v/2L=98.8\ \mathrm{Hz}$, $f_3=3f_1$. 마디는 $\sin(3\pi x/L)=0$ 인 $x=L/3$, $2L/3$.
+$v=\sqrt{\tau/\mu}=158.1\ \mathrm{m/s}$, $f_1=v/2L=98.8\ \mathrm{Hz}$, $f_3=3f_1$. 마디는 $\sin(3\pi x/L)=0$ 인 $x=L/3$, $2L/3$.
 
 </details>
 
@@ -1289,7 +1289,7 @@ $\omega_1=\sqrt{9.80}=3.130\ \mathrm{rad/s}$, $\Delta\omega=\pi/20.0=0.1571$, $\
 
 </details>
 
-**8.** 구슬 사슬($\omega_0=\sqrt{T/ma}$)의 한쪽 끝 구슬을 각진동수 $2.5\,\omega_0$ 로 흔든다. 진폭은 구슬 하나를 지날 때마다 몇 배가 되는가?
+**8.** 구슬 사슬($\omega_0=\sqrt{\tau/ma}$)의 한쪽 끝 구슬을 각진동수 $2.5\,\omega_0$ 로 흔든다. 진폭은 구슬 하나를 지날 때마다 몇 배가 되는가?
 
 <details>
 <summary>정답 및 해설</summary>
@@ -1350,7 +1350,7 @@ $1-\sin x/x<0.01$, $x=3\pi/2(N+1)$. $x^2/6<0.01$ 에서 $x<0.245$, $N+1>19.2$ �
 
 **정답** (1) $\omega^2=0$ (모양 $(1,1,1)$, 고리 전체의 회전), $\omega^2=3k/m$ (두 겹 축퇴) (2) 같다.
 
-(1) $V=\frac12k[(s_2-s_1)^2+(s_3-s_2)^2+(s_1-s_3)^2]$ 에서 $\mathsf{K}=k\begin{pmatrix}2&-1&-1\\-1&2&-1\\-1&-1&2\end{pmatrix}$. 고유값 $0,\,3k,\,3k$. $\omega^2=3k/m$ 모드는 $(1,1,1)$ 에 직교하는 평면 전체, 예컨대 $(1,-1,0)$ 과 $(1,1,-2)$ 이다.
+(1) $U=\frac12k[(s_2-s_1)^2+(s_3-s_2)^2+(s_1-s_3)^2]$ 에서 $\mathsf{K}=k\begin{pmatrix}2&-1&-1\\-1&2&-1\\-1&-1&2\end{pmatrix}$. 고유값 $0,\,3k,\,3k$. $\omega^2=3k/m$ 모드는 $(1,1,1)$ 에 직교하는 평면 전체, 예컨대 $(1,-1,0)$ 과 $(1,1,-2)$ 이다.
 (2) 주기 조건에서 $k=0,\ \pm2\pi/3a$. $\omega=2\omega_0\lvert\sin(\pm\pi/3)\rvert=\sqrt3\,\omega_0$ ($\omega_0^2=k/m$)로 같은 결과이다. $\pm k$ 는 고리를 반대 방향으로 도는 두 진행파이며, 거울 대칭 때문에 진동수가 같다(축퇴). 그 두 진행파를 더하고 빼면 위의 두 정상파 모드가 된다.
 
 **채점 포인트** ① 순환 구조의 $\mathsf{K}$ ② 영 진동수 모드의 뜻(회전) ③ 주기 경계 조건으로 같은 진동수 ④ 축퇴 = 반대 방향 진행파
@@ -1368,12 +1368,12 @@ $1-\sin x/x<0.01$, $x=3\pi/2(N+1)$. $x^2/6<0.01$ 에서 $x<0.245$, $N+1>19.2$ �
 <details>
 <summary>정답 및 해설</summary>
 
-**정답** (2) $\omega_0\approx173\ \mathrm{rad/s}$, $T\approx12.0\ \mathrm{N}$
+**정답** (2) $\omega_0\approx173\ \mathrm{rad/s}$, $\tau\approx12.0\ \mathrm{N}$
 
 (1) $f_n/n$ 은 14.3, 13.8, 13.0, 11.9, 10.7 로 줄어든다. $f_n/\sin(n\pi/12)$ 는 55.3, 55.0, 55.3, 55.0, 55.2 로 일정하다(평균 55.14 Hz, 표준 편차 0.15 Hz).
-(2) $f_n=(2\omega_0/2\pi)\sin(n\pi/12)$ 이므로 $\omega_0=\pi\times55.14=173.2\ \mathrm{rad/s}$. $T=\omega_0^2ma=(173.2)^2(0.0050)(0.080)=12.0\ \mathrm{N}$.
+(2) $f_n=(2\omega_0/2\pi)\sin(n\pi/12)$ 이므로 $\omega_0=\pi\times55.14=173.2\ \mathrm{rad/s}$. $\tau=\omega_0^2ma=(173.2)^2(0.0050)(0.080)=12.0\ \mathrm{N}$.
 
-**채점 포인트** ① $N+1=6$ 으로 $\sin(n\pi/12)$ ② 비가 일정함을 수치로 확인 ③ $\omega_0$ 와 $T$ 계산
+**채점 포인트** ① $N+1=6$ 으로 $\sin(n\pi/12)$ ② 비가 일정함을 수치로 확인 ③ $\omega_0$ 와 $\tau$ 계산
 
 </details>
 
@@ -1449,25 +1449,25 @@ $1-\sin x/x<0.01$, $x=3\pi/2(N+1)$. $x^2/6<0.01$ 에서 $x<0.245$, $N+1>19.2$ �
 ### 핵심 요약
 
 - 결합된 두 같은 진동자의 운동은 **기준 모드** 두 개(같은 위상 $\omega_1$, 반대 위상 $\omega_2$)의 겹침이다. 한쪽만 흔들면 맥놀이가 생겨 에너지가 시간 $\pi/(\omega_2-\omega_1)$ 마다 완전히 넘어간다.
-- 안정 평형 근처에서 $L\approx\frac12\dot{\mathbf{q}}^{\mathsf{T}}\mathsf{M}\dot{\mathbf{q}}-\frac12\mathbf{q}^{\mathsf{T}}\mathsf{K}\mathbf{q}$ 이고, 기준 모드는 $\det(\mathsf{K}-\omega^2\mathsf{M})=0$ 으로 구한다. $\omega^2$ 은 실수이고, 안정하면 양수, 음수이면 불안정이다.
+- 안정 평형 근처에서 $\mathcal{L}\approx\frac12\dot{\mathbf{q}}^{\mathsf{T}}\mathsf{M}\dot{\mathbf{q}}-\frac12\mathbf{q}^{\mathsf{T}}\mathsf{K}\mathbf{q}$ 이고, 기준 모드는 $\det(\mathsf{K}-\omega^2\mathsf{M})=0$ 으로 구한다. $\omega^2$ 은 실수이고, 안정하면 양수, 음수이면 불안정이다.
 - 서로 다른 모드는 $\mathsf{M}$-직교한다. **기준 좌표** $Q_r=\mathbf{a}_r^{\mathsf{T}}\mathsf{M}\mathbf{q}$ 로 쓰면 계는 독립인 조화 진동자의 합이 되고 에너지가 모드마다 따로 보존된다.
 - 이중 진자는 질량 행렬을 통해 결합되며, 같은 이중 진자의 모드는 $\omega^2=(2\mp\sqrt2)g/l$, $\theta_2/\theta_1=\pm\sqrt2$ 이다.
 - 영 진동수 모드는 퍼텐셜이 불변인 방향(병진·회전)이고 보존 법칙에 대응한다. 진동 모드에서는 질량 중심이 움직이지 않는다.
 - $N$ 개의 구슬 줄: $\omega_n=2\omega_0\sin[n\pi/2(N+1)]$, 모드 $\sin(jn\pi/(N+1))$. 무한 사슬의 분산 관계 $\omega=2\omega_0\lvert\sin(ka/2)\rvert$ 는 차단 진동수 $2\omega_0$ 을 가지며, 그 위에서는 에바네센트파가 된다.
 - 결합 진자 사슬은 $\omega^2=\omega_p^2+4\omega_c^2\sin^2(ka/2)$ 의 통과대를 가지는 띠 통과 필터이다.
-- 연속 극한($a\to0$, $\mu=m/a$ 일정)에서 사슬은 파동 방정식 $\ddot{y}=v^2y''$ 과 라그랑지안 밀도 $\mathcal{L}=\frac12\mu\dot{y}^2-\frac12Ty'^2$ 을 준다.
+- 연속 극한($a\to0$, $\mu=m/a$ 일정)에서 사슬은 파동 방정식 $\ddot{y}=v^2y''$ 과 라그랑지안 밀도 $\mathscr{L}=\frac12\mu\dot{y}^2-\frac12\tau y'^2$ 을 준다.
 - 줄의 초기 조건은 사인 급수로 전개되고, 에너지는 $E_n=\frac14\mu L\omega_n^2(A_n^2+B_n^2)$ 로 모드별로 나뉜다. 뜯은 자리의 마디 모드는 들뜨지 않는다.
 - 위상 속도 $v_p=\omega/k$, 군속도 $v_g=d\omega/dk$. 에너지와 신호는 군속도로 가고, $d^2\omega/dk^2\ne0$ 이면 묶음이 퍼진다.
 
 | 주요 식 | 쓰임 |
 |---|---|
 | $\det(\mathsf{K}-\omega^2\mathsf{M})=0$, $\mathbf{a}_r^{\mathsf{T}}\mathsf{M}\mathbf{a}_s=\delta_{rs}$ | 기준 모드와 규격화 |
-| $Q_r=\mathbf{a}_r^{\mathsf{T}}\mathsf{M}\mathbf{q}$, $L=\sum\frac12(\dot{Q}_r^2-\omega_r^2Q_r^2)$ | 기준 좌표 |
+| $Q_r=\mathbf{a}_r^{\mathsf{T}}\mathsf{M}\mathbf{q}$, $\mathcal{L}=\sum\frac12(\dot{Q}_r^2-\omega_r^2Q_r^2)$ | 기준 좌표 |
 | $t_\text{전달}=\pi/(\omega_2-\omega_1)$, $\Delta\omega\approx k/m\omega_0$ | 결합 진자의 에너지 전달 |
-| $\omega_n=2\omega_0\sin\dfrac{n\pi}{2(N+1)}$, $\omega_0^2=\dfrac{T}{ma}$ | 구슬 줄의 고유 진동수 |
+| $\omega_n=2\omega_0\sin\dfrac{n\pi}{2(N+1)}$, $\omega_0^2=\dfrac{\tau}{ma}$ | 구슬 줄의 고유 진동수 |
 | $\omega=2\omega_0\lvert\sin(ka/2)\rvert$, $\omega=2\omega_0\cosh(\kappa a/2)$ | 분산 관계, 차단 위 감쇠 |
 | $\omega^2=\omega_p^2+4\omega_c^2\sin^2(ka/2)$ | 결합 진자 사슬 |
-| $\ddot{y}=(T/\mu)y''$, $\mathcal{L}=\frac12\mu\dot{y}^2-\frac12Ty'^2$ | 연속 극한 |
+| $\ddot{y}=(\tau/\mu)y''$, $\mathscr{L}=\frac12\mu\dot{y}^2-\frac12\tau y'^2$ | 연속 극한 |
 | $E_n=\frac14\mu L\omega_n^2(A_n^2+B_n^2)$ | 줄의 모드 에너지 |
 | $v_g=d\omega/dk$, $\sigma(t)=\sigma_0\sqrt{1+(\beta t/2\sigma_0^2)^2}$ | 군속도, 묶음의 퍼짐 |
 

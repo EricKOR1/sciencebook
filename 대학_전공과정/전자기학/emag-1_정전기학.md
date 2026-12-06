@@ -174,7 +174,7 @@ $n = -2$, 즉 역제곱 장일 때만 원점 밖의 발산이 0이다. $n = 1$(�
 수학 도구 8 '디랙 델타 함수'에서 익힌 $\delta(x)$를 세 방향으로 곱한 것이 3차원 델타 함수이다.
 
 $$
-\begin{aligned} \delta^3(\mathbf{r} - \mathbf{r}_0) &= \delta(x - x_0)\,\delta(y - y_0)\,\delta(z - z_0) \\ \int_{\text{전체}}\delta^3(\mathbf{r} - \mathbf{r}_0)\,d\tau &= 1 \end{aligned}
+\begin{aligned} \delta^3(\mathbf{r} - \mathbf{r}_0) &= \delta(x - x_0)\delta(y - y_0)\delta(z - z_0) \\ \int_{\text{전체}}\delta^3(\mathbf{r} - \mathbf{r}_0)\,d\tau &= 1 \end{aligned}
 $$
 
 $$
@@ -901,7 +901,7 @@ $$
 (3) 밖의 장은 중심에 $q$가 있을 때와 같다.
 
 $$
-\begin{aligned} E(0.30\ \mathrm{m}) &= \frac{(8.988\times10^9)(5.0\times10^{-9})}{0.30^2} = 5.0\times10^2\ \mathrm{V/m} \\ V_{\text{도체}} &= \frac{(8.988\times10^9)(5.0\times10^{-9})}{0.12} = 3.7\times10^2\ \mathrm{V} \end{aligned}
+\begin{aligned} E(0.30\ \mathrm{m}) &= \frac{(8.988\times10^9)(5.0\times10^{-9})}{0.30^2} \\ &= 5.0\times10^2\ \mathrm{V/m} \\ V_{\text{도체}} &= \frac{(8.988\times10^9)(5.0\times10^{-9})}{0.12} \\ &= 3.7\times10^2\ \mathrm{V} \end{aligned}
 $$
 
 **의미** 바깥에서는 빈 공간의 모양도, 전하의 자리도 알 수 없다. 전하량만 '새어 나온다'.
