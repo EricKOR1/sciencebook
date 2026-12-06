@@ -95,7 +95,7 @@
 
       function wheels(T, x0, y0, w, h) {
         var L = R.last, s = R.s;
-        var r1 = Math.min(w * 0.22, h * 0.36), cx1 = x0 + w * 0.3, cy = y0 + h * 0.52, r2 = r1 * 0.86, cx2 = cx1 + r1 + r2 + 6;
+        var r1 = Math.min(w * 0.2, h * 0.27), cx1 = x0 + w * 0.3, cy = y0 + h * 0.5, r2 = r1 * 0.86, cx2 = cx1 + r1 + r2 + 6;
         ctx.save();
         // 바퀴 테두리와 톱니
         [[cx1, r1, 1, T.figBlue, '요소 회로'], [cx2, r2, -r1 / r2, T.figAmber, '시트르산 회로']].forEach(function (g) {
@@ -109,50 +109,53 @@
           ctx.fillStyle = T.figMuted; ctx.font = '600 12px ' + T.fontBody; ctx.textAlign = 'center';
           ctx.fillText(g[4], g[0], cy + 4);
         });
-        function node(x, y, amt, ref, col, lab, sub) {
+        function node(x, y, amt, ref, col, lab, sub, ang) {
           var rr = Math.max(7, Math.min(r1 * 0.42, 9 * Math.sqrt(amt / ref)));
           ctx.fillStyle = T.figPanel; ctx.strokeStyle = col; ctx.lineWidth = 2;
           ctx.beginPath(); ctx.arc(x, y, rr, 0, 2 * Math.PI); ctx.fill(); ctx.stroke();
           ctx.fillStyle = T.figInk; ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'center';
-          ctx.fillText(lab, x, y - rr - 5);
-          if (sub) { ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontMono; ctx.fillText(sub, x, y + rr + 13); }
+          var ca = Math.cos(ang * Math.PI / 180), sa = Math.sin(ang * Math.PI / 180);
+          var lx = x + ca * (rr + 6), ly = y - sa * (rr + 6) + 4;
+          ctx.textAlign = ca > 0.35 ? 'left' : ca < -0.35 ? 'right' : 'center';
+          if (Math.abs(ca) <= 0.35) ly += sa > 0 ? -4 : 10;
+          ctx.fillText(lab + (sub ? ' ' + sub : ''), lx, ly);
         }
         var P1 = function (deg, rr) { var a = deg * Math.PI / 180; return [cx1 + Math.cos(a) * (rr || r1), cy - Math.sin(a) * (rr || r1)]; };
         var P2 = function (deg) { var a = deg * Math.PI / 180; return [cx2 + Math.cos(a) * r2, cy - Math.sin(a) * r2]; };
-        var pO = P1(200), pC = P1(105), pS = P1(25), pR = P1(300);
-        node(pO[0], pO[1], s.Orn, 9, T.figBlue, '오르니틴', f1(s.Orn));
-        node(pC[0], pC[1], s.Cit, 0.5, s.Cit > 1.5 ? T.figRed : T.figBlue, '시트룰린', f2(s.Cit));
-        node(pS[0], pS[1], s.AS, 0.3, s.AS > 1 ? T.figRed : T.figBlue, '아르지니노석신산', f2(s.AS));
-        node(pR[0], pR[1], s.Arg, 0.2, T.figBlue, '아르지닌', f2(s.Arg));
-        var qF = P2(215), qM = P2(290), qO = P2(0), qA = P2(140);
-        node(qF[0], qF[1], 0.3, 0.3, T.figAmber, '푸마르산');
-        node(qM[0], qM[1], 0.3, 0.3, T.figAmber, '말산');
-        node(qO[0], qO[1], 0.3, 0.3, T.figAmber, '옥살아세트산');
-        node(qA[0], qA[1], 0.3, 0.3, T.figGreen, '아스파트산');
+        var pO = P1(215), pC = P1(140), pS = P1(55), pR = P1(305);
+        node(pO[0], pO[1], s.Orn, 9, T.figBlue, '오르니틴', f1(s.Orn), 215);
+        node(pC[0], pC[1], s.Cit, 0.5, s.Cit > 1.5 ? T.figRed : T.figBlue, '시트룰린', f2(s.Cit), 140);
+        node(pS[0], pS[1], s.AS, 0.3, s.AS > 1 ? T.figRed : T.figBlue, '아르지니노석신산', f2(s.AS), 90);
+        node(pR[0], pR[1], s.Arg, 0.2, T.figBlue, '아르지닌', f2(s.Arg), 270);
+        var qF = P2(235), qM = P2(310), qO = P2(30), qA = P2(125);
+        node(qF[0], qF[1], 0.3, 0.3, T.figAmber, '푸마르산', null, 270);
+        node(qM[0], qM[1], 0.3, 0.3, T.figAmber, '말산', null, 310);
+        node(qO[0], qO[1], 0.3, 0.3, T.figAmber, '옥살아세트산', null, 40);
+        node(qA[0], qA[1], 0.3, 0.3, T.figGreen, '아스파트산', null, 90);
         ctx.font = '11px ' + T.fontBody; ctx.fillStyle = T.figGreen; ctx.textAlign = 'left';
-        ctx.fillText('NADH ' + f1(L.v4) + '/h', qM[0] + 14, qM[1] + 4);
+        ctx.fillText('NADH ' + f1(L.v4) + '/h', qM[0] + 10, qM[1] + 20);
         // 들어오고 나가는 것
         ctx.fillStyle = T.figInk; ctx.textAlign = 'right'; ctx.font = '12px ' + T.fontBody;
-        var pin = P1(160, r1 + 18);
-        ctx.fillText('NH₄⁺ + HCO₃⁻', pin[0] + 10, pin[1] - 22);
+        var pin = P1(180, r1 + 10);
+        ctx.textAlign = 'center'; ctx.fillText('NH₄⁺ + HCO₃⁻ →', pin[0], pin[1] + 4);
         ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody;
-        ctx.fillText('CPS Ⅰ · 2 ATP', pin[0] + 10, pin[1] - 8);
-        var pu = P1(250, r1 + 18);
+        ctx.fillText('CPS Ⅰ · 2 ATP', pin[0], pin[1] + 18);
+        var pu = P1(270, r1 + 36);
         ctx.fillStyle = T.figInk; ctx.font = '600 12px ' + T.fontBody; ctx.textAlign = 'right';
-        ctx.fillText('요소 ' + f1(L.v5) + ' mmol/h', pu[0] + 6, pu[1] + 18);
+        ctx.textAlign = 'center'; ctx.fillText('→ 요소 ' + f1(L.v5) + ' mmol/h', pu[0], pu[1] + 8);
         ctx.fillStyle = u.ass < 0.5 ? T.figRed : T.figMuted; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'center';
-        var pa = P1(65, r1 + 14);
-        ctx.fillText('ASS ' + Math.round(u.ass * 100) + ' % · ATP→AMP', pa[0], pa[1] - 4);
+        var pa = P1(90, r1 + 40);
+        ctx.fillText('아르지니노석신산 합성 효소 ' + Math.round(u.ass * 100) + ' % · ATP → AMP', pa[0] + r1 * 0.3, pa[1] - 6);
         ctx.restore();
       }
       function plot(T, x0, y0, w, h, series, ymax, title, ylab, band) {
-        var L = x0 + 44, Rr = x0 + w - 8, Tp = y0 + 20, B = y0 + h - 22;
+        var L = x0 + 44, Rr = x0 + w - 8, Tp = y0 + 38, B = y0 + h - 22;
         var X = function (t) { return L + t / 24 * (Rr - L); }, Y = function (v) { return B - Math.min(v, ymax * 1.04) / ymax * (B - Tp); };
         ctx.save();
         ctx.fillStyle = T.figInk; ctx.font = '600 12px ' + T.fontBody; ctx.textAlign = 'left'; ctx.fillText(title, L, y0 + 12);
         if (band) { ctx.fillStyle = T.figSoftGreen; ctx.fillRect(L, Y(band[1]), Rr - L, Y(band[0]) - Y(band[1])); }
         ctx.strokeStyle = T.figLine; ctx.lineWidth = 1; ctx.font = '11px ' + T.fontMono; ctx.fillStyle = T.figMuted;
-        for (var k = 0; k <= 4; k++) { var v = ymax * k / 4, yy = Y(v); ctx.beginPath(); ctx.moveTo(L, yy); ctx.lineTo(Rr, yy); ctx.stroke(); ctx.textAlign = 'right'; ctx.fillText(ymax >= 10 ? String(Math.round(v)) : v.toFixed(1), L - 4, yy + 4); }
+        for (var k = 0; k <= 4; k++) { var v = ymax * k / 4, yy = Y(v); ctx.beginPath(); ctx.moveTo(L, yy); ctx.lineTo(Rr, yy); ctx.stroke(); ctx.textAlign = 'right'; ctx.fillText(ymax >= 10 ? String(Math.round(v)) : String(Math.round(v * 100) / 100), L - 4, yy + 4); }
         ctx.textAlign = 'center';
         for (var t = 0; t <= 24; t += 4) ctx.fillText(String(t), X(t), B + 14);
         ctx.setLineDash([4, 3]); ctx.strokeStyle = T.figMuted; ctx.beginPath(); ctx.moveTo(X(2), Tp); ctx.lineTo(X(2), B); ctx.stroke(); ctx.setLineDash([]);
@@ -163,7 +166,7 @@
         });
         ctx.textAlign = 'left'; ctx.font = '11px ' + T.fontBody;
         var lx = L + 6;
-        series.forEach(function (sr) { ctx.fillStyle = sr.c; ctx.fillRect(lx, Tp + 2, 10, 3); ctx.fillStyle = T.figInk; ctx.fillText(sr.n, lx + 13, Tp + 7); lx += 20 + sr.n.length * 7.5; });
+        series.forEach(function (sr) { ctx.fillStyle = sr.c; ctx.fillRect(lx, y0 + 22, 10, 3); ctx.fillStyle = T.figInk; ctx.fillText(sr.n, lx + 13, y0 + 27); lx += 20 + sr.n.length * 7.5; });
         ctx.fillStyle = T.figMuted; ctx.textAlign = 'right'; ctx.fillText(ylab, Rr, B + 14 + 0);
         ctx.restore();
       }
@@ -177,7 +180,7 @@
         var gx = narrow ? 0 : w * 0.5, gy = narrow ? h * 0.44 : 0, gw = narrow ? w : w * 0.5, gh = (narrow ? h * 0.56 : h) / 2;
         var nmax = Math.max(100, Math.ceil(Math.max.apply(null, R.out.map(function (o) { return o.nh4; })) / 50) * 50);
         plot(T, gx, gy, gw, gh, [{ n: '혈중 NH₄⁺ (μM)', c: T.figRed, f: function (o) { return o.nh4; } }], nmax, '혈중 NH₄⁺ (μM) · 초록 띠 = 정상 범위', '시간 (h)', [15, 45]);
-        var cmax = Math.max(1, Math.ceil(Math.max.apply(null, R.out.map(function (o) { return Math.max(o.cit, o.as, o.r.v5 / 10); })) * 1.1));
+        var cmax = 2 * Math.max(1, Math.ceil(0.5 * Math.max.apply(null, R.out.map(function (o) { return Math.max(o.cit, o.as, o.r.v5 / 10); })) * 1.1));
         plot(T, gx, gy + gh, gw, gh, [
           { n: '시트룰린', c: T.figBlue, f: function (o) { return o.cit; } },
           { n: '아르지니노석신산', c: T.figViolet, f: function (o) { return o.as; } },
