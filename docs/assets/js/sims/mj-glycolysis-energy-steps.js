@@ -85,6 +85,7 @@ Sims.register('mj-glycolysis-energy-steps', {
       var r1 = { x: 0, y: 0, w: w, h: h * 0.46 };
       var f = panel(T, r1, [lo, hi], '단계별 ΔG (반응 한 번, kJ/mol)', 'ΔG (kJ/mol)');
       var n = 10, bw = (f.R - f.L) / n;
+      var vals = [];   // 막대 위 숫자는 모든 막대·점선을 그린 뒤에 얹는다
       for (var i = 0; i < n; i++) {
         var x0 = f.L + bw * i + bw * 0.18, x1 = f.L + bw * (i + 1) - bw * 0.18;
         var y0 = f.sy(0), y1 = f.sy(g[i]);
@@ -93,13 +94,14 @@ Sims.register('mj-glycolysis-energy-steps', {
         // ΔG′° 표시(짧은 회색 가로선)
         ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.2; ctx.setLineDash([3, 2]);
         ctx.beginPath(); ctx.moveTo(x0 - 3, f.sy(DG0[i])); ctx.lineTo(x1 + 3, f.sy(DG0[i])); ctx.stroke(); ctx.setLineDash([]);
-        ctx.font = '11px ' + T.fontMono; ctx.textAlign = 'center'; ctx.fillStyle = T.figInk;
         var lift = narrow && i % 2 ? 13 : 0;
-        halo(T, narrow ? f1(g[i]).replace('+', '') : f1(g[i]), (x0 + x1) / 2, g[i] >= 0 ? y1 - 4 - lift : y1 + 12 + lift);
+        vals.push([narrow ? f1(g[i]).replace('+', '') : f1(g[i]), (x0 + x1) / 2, g[i] >= 0 ? y1 - 4 - lift : y1 + 12 + lift]);
         ctx.font = (narrow ? '10px ' : '11px ') + T.fontBody; ctx.fillStyle = T.figMuted;
         ctx.fillText(String(i + 1), (x0 + x1) / 2, f.B + 13);
         ctx.fillText(narrow ? SHORT[i] : NAMES[i].length > 6 ? SHORT[i] : NAMES[i], (x0 + x1) / 2, f.B + 26 + (narrow && i % 2 ? 11 : 0));
       }
+      ctx.font = '11px ' + T.fontMono; ctx.textAlign = 'center'; ctx.fillStyle = T.figInk;
+      vals.forEach(function (q) { halo(T, q[0], q[1], q[2]); });
       ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'right'; ctx.fillStyle = T.figMuted;
       ctx.fillText('점선 = ΔG′°', f.R - 4, f.Tp + 13);
       // ② 누적 계단
