@@ -39,6 +39,7 @@ Sims.register('mj-lac-operon-binding', {
     function preset(free, k0, k1, n) {
       st.mode = 1; st.ns = false; st.hill = 1;
       sFr.set(Math.log10(free)); s0.set(Math.log10(k0)); s1.set(Math.log10(k1)); sI.set(-8.2);
+      st.lfree = Math.log10(free); st.lk0 = Math.log10(k0); st.lk1 = Math.log10(k1);
       if (n) sN.set(n);
       sync(); draw();
     }
