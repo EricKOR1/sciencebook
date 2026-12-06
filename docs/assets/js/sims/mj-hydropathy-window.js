@@ -1,9 +1,10 @@
 /* 생화학 5: 소수성 도표의 창 크기 — 카이트–둘리틀 척도의 이동 평균, 문턱을 넘는 구간의 길이와 막 관통 나선(약 20잔기) 판정 */
 Sims.register('mj-hydropathy-window', {
   title: '소수성 도표 — 창 크기와 문턱 바꾸기',
-  caption: '카이트–둘리틀 척도(I 4.5 … R −4.5)로 창 크기 w의 이동 평균을 가운데 잔기에 찍었다. 평균이 문턱을 넘는 창들이 덮는 잔기 범위(겹치거나 맞닿으면 하나로 합침)를 한 구간으로 보고 그 길이를 적었으며, ' +
-    '17~27잔기이면 소수성 층 3 nm 를 건너는 막 관통 나선(3.0 nm ÷ 0.15 nm/잔기 ≈ 20잔기)의 후보, 그보다 짧으면 너무 짧음, 길면 나선 두 개가 붙었을 가능성으로 표시한다. ' +
-    '‘창 위치’ 슬라이더는 창 하나를 골라 그 범위와 평균을 보여 준다(예제 11: 창 19, 11–29번 평균 2.01, 1–19번 평균 0.13). 수송체·β 통 서열은 설명을 위해 만든 가상 서열이고, 수용성 단백질은 달걀흰자 라이소자임(129잔기)이다.',
+  caption: '카이트–둘리틀 척도(I 4.5 … R −4.5)로 창 크기 w의 이동 평균을 가운데 잔기에 찍었다. ' +
+    '‘고른 창’은 예제 11 과 같은 방식이다: 창 하나(w 잔기)의 평균이 문턱을 넘으면 그 w 잔기를 막 관통 구간 후보로 읽는다(예제 11: 창 19, 11–29번 19잔기 평균 2.01 → 후보, 1–19번 평균 0.13 → 아님). ‘창 위치’ 슬라이더로 창을 옮긴다. ' +
+    '노란 음영과 그 위의 숫자는 이와 다른 값인 ‘문턱을 넘는 창들이 덮는 범위’이다. 문턱을 넘는 창을 모두 겹쳐 합친 범위라 실제 소수성 구간보다 양 끝이 몇 잔기씩 넓게 나온다(예제 11: 8–31번, 24잔기). ' +
+    '이 범위가 17~27잔기이면 막 관통 나선(3.0 nm ÷ 0.15 nm/잔기 ≈ 20잔기) 하나의 후보, 더 짧으면 너무 짧음, 더 길면 나선 두 개가 붙었을 가능성으로 표시한다. 수송체·β 통 서열은 설명을 위해 만든 가상 서열이고, 수용성 단백질은 달걀흰자 라이소자임(129잔기)이다.',
   init: function (api) {
     var KD = { I: 4.5, V: 4.2, L: 3.8, F: 2.8, C: 2.5, M: 1.9, A: 1.8, G: -0.4, T: -0.7, S: -0.8, W: -0.9, Y: -1.3, P: -1.6, H: -3.2, E: -3.5, Q: -3.5, D: -3.5, N: -3.5, K: -3.9, R: -4.5 };
     var SEQ = {
@@ -26,7 +27,7 @@ Sims.register('mj-hydropathy-window', {
       format: function (v) { return v.toFixed(1); }, onInput: function (v) { st.th = v; draw(); } });
     var sP = api.slider({ id: 'mj-hydropathy-window-pos', label: '창 위치(가운데 잔기)', min: 10, max: 31, step: 1, value: st.pos,
       format: function (v) { return v.toFixed(0) + '번'; }, onInput: function (v) { st.pos = v; draw(); } });
-    var rSeg = api.readout('문턱을 넘는 구간  '), rWin = api.readout('고른 창  ');
+    var rWin = api.readout('고른 창  '), rSeg = api.readout('문턱을 넘는 창들이 덮는 범위  ');
     function seq() { return SEQ[st.key].s; }
     function clampPos() {
       var n = seq().length, h = (st.w - 1) / 2;
@@ -91,6 +92,10 @@ Sims.register('mj-hydropathy-window', {
       mean /= st.w;
       ctx.strokeStyle = T.figViolet; ctx.lineWidth = 1.2; ctx.setLineDash([4, 3]);
       ctx.strokeRect(X(a) - (R - L) / n / 2, Y(mean) - 5, (b - a + 1) * (R - L) / n, 10); ctx.setLineDash([]);
+      ctx.font = '600 11px ' + T.fontBody; ctx.fillStyle = T.figViolet; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      var wlab = '고른 창 ' + st.w + '잔기, 평균 ' + mean.toFixed(2).replace('-', '−');
+      var wy = mean > (YMIN + YMAX) / 2 - 1 ? Y(mean) + 15 : Y(mean) - 15;
+      ctx.fillText(wlab, Math.min(Math.max((X(a) + X(b)) / 2, L + 70), R - 70), wy);
       // 곡선
       ctx.strokeStyle = T.figBlue; ctx.lineWidth = 2.2; ctx.beginPath();
       sm.forEach(function (p, k) { var x = X(p[0]), y = Y(p[1]); if (k) ctx.lineTo(x, y); else ctx.moveTo(x, y); });
