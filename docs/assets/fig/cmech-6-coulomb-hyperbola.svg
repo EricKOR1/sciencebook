@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" role="img" aria-labelledby="t-cmech-6-coulomb-hyperbola d-cmech-6-coulomb-hyperbola">
+  <title id="t-cmech-6-coulomb-hyperbola">그림 고전역학 6-8 쿨롱 척력에 의한 쌍곡선 궤도(ε = 2, Θ = 60°)</title>
+  <desc id="d-cmech-6-coulomb-hyperbola">표적 핵 F(힘 중심)를 초점으로 하는 쌍곡선 가운데 F에서 먼 쪽 가지가 척력의 궤도이다(궤도가 F를 감싸지 않고 바깥으로 휜다). 이심률 ε = 2로 계산해 그렸으므로 sin(Θ/2) = 1/ε에서 Θ = 60°, 대칭축과 점근선 사이 각 φ∞ = 60°이다. 들어오는 점근선과 F 사이의 수직 거리가 충격 매개변수 b = (k/2E)cot(Θ/2) = √3·(k/2E), 가장 가까운 거리는 r_min = 3·(k/2E)이다. 좌표는 k/2E를 길이 단위로 했다.</desc>
+  <style>
+    .c6-coulomb-hyperbola-ax{stroke:var(--fig-ink);stroke-width:1.4;fill:none}
+    .c6-coulomb-hyperbola-grid{stroke:var(--fig-line);stroke-width:0.7;stroke-dasharray:3 4;fill:none}
+    .c6-coulomb-hyperbola-t{font-size:15px;fill:var(--fig-ink)}
+    .c6-coulomb-hyperbola-s{font-size:14px;fill:var(--fig-muted)}
+    .c6-coulomb-hyperbola-b{font-size:15px;fill:var(--fig-ink);font-weight:600}
+    .c6-coulomb-hyperbola-tk{stroke:var(--fig-ink);stroke-width:1.2;fill:none}
+    .c6-coulomb-hyperbola-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .c6-coulomb-hyperbola-nf{fill:none}
+    .c6-coulomb-hyperbola-dash{stroke-dasharray:6 4}
+    .c6-coulomb-hyperbola-dot{stroke-dasharray:2 3}
+    .c6-coulomb-hyperbola-sink{stroke:var(--fig-ink)} .c6-coulomb-hyperbola-fink{fill:var(--fig-ink)}
+    .c6-coulomb-hyperbola-smuted{stroke:var(--fig-muted)} .c6-coulomb-hyperbola-fmuted{fill:var(--fig-muted)}
+    .c6-coulomb-hyperbola-sline{stroke:var(--fig-line)} .c6-coulomb-hyperbola-fline{fill:var(--fig-line)}
+    .c6-coulomb-hyperbola-sblue{stroke:var(--fig-blue)} .c6-coulomb-hyperbola-fblue{fill:var(--fig-blue)}
+    .c6-coulomb-hyperbola-sred{stroke:var(--fig-red)} .c6-coulomb-hyperbola-fred{fill:var(--fig-red)}
+    .c6-coulomb-hyperbola-sgreen{stroke:var(--fig-green)} .c6-coulomb-hyperbola-fgreen{fill:var(--fig-green)}
+    .c6-coulomb-hyperbola-samber{stroke:var(--fig-amber)} .c6-coulomb-hyperbola-famber{fill:var(--fig-amber)}
+    .c6-coulomb-hyperbola-sviolet{stroke:var(--fig-violet)} .c6-coulomb-hyperbola-fviolet{fill:var(--fig-violet)}
+    .c6-coulomb-hyperbola-steal{stroke:var(--fig-teal)} .c6-coulomb-hyperbola-fteal{fill:var(--fig-teal)}
+    .c6-coulomb-hyperbola-saccent{stroke:var(--fig-accent)} .c6-coulomb-hyperbola-faccent{fill:var(--fig-accent)}
+    .c6-coulomb-hyperbola-qblue{fill:var(--fig-soft-blue)}
+    .c6-coulomb-hyperbola-qred{fill:var(--fig-soft-red)}
+    .c6-coulomb-hyperbola-qgreen{fill:var(--fig-soft-green)}
+    .c6-coulomb-hyperbola-qamber{fill:var(--fig-soft-amber)}
+    .c6-coulomb-hyperbola-qviolet{fill:var(--fig-soft-violet)}
+    .c6-coulomb-hyperbola-qteal{fill:var(--fig-soft-teal)}
+    .c6-coulomb-hyperbola-paper{fill:var(--fig-paper)} .c6-coulomb-hyperbola-panel{fill:var(--fig-panel)}
+  </style>
+  <line x1="-60.8" y1="244.2" x2="723.2" y2="244.2" class="c6-coulomb-hyperbola-nf c6-coulomb-hyperbola-smuted c6-coulomb-hyperbola-dash" style="stroke-width:1.2"/>
+  <line x1="163.2" y1="632.2" x2="555.2" y2="-46.8" class="c6-coulomb-hyperbola-nf c6-coulomb-hyperbola-smuted c6-coulomb-hyperbola-dash" style="stroke-width:1.2"/>
+  <line x1="471.2" y1="389.7" x2="303.2" y2="98.7" class="c6-coulomb-hyperbola-nf c6-coulomb-hyperbola-steal c6-coulomb-hyperbola-dot" style="stroke-width:1.2"/>
+  <line x1="51.2" y1="341.2" x2="667.2" y2="341.2" class="c6-coulomb-hyperbola-nf c6-coulomb-hyperbola-sline c6-coulomb-hyperbola-dot" style="stroke-width:1"/>
+  <path d="M40.8 236.5 L108.3 234.7 L163.5 232.4 L208.6 229.7 L228 228.1 L245.9 226.3 L262.2 224.3 L277 222.1 L290.6 219.7 L303.2 217 L314.9 213.9 L325.8 210.6 L336 206.9 L345.6 202.7 L354.8 198.2 L363.6 193.1 L372.2 187.4 L380.6 181.1 L388.9 174.1 L397.2 166.4 L405.6 157.9 L414.3 148.3 L423.2 137.7 L432.6 125.9 L442.4 112.7 L452.8 98.3 L464.1 82 L476.1 64.1 L503.1 22.2" class="c6-coulomb-hyperbola-sblue c6-coulomb-hyperbola-nf" style="stroke-width:2.6"/>
+  <path d="M209.1 229.6 L199.2 234.5 L198.6 226.3 Z" class="c6-coulomb-hyperbola-fblue" style="stroke:none"/>
+  <path d="M443.4 111.4 L440.7 122.1 L434.1 117.3 Z" class="c6-coulomb-hyperbola-fblue" style="stroke:none"/>
+  <circle cx="443.2" cy="341.2" r="7" class="c6-coulomb-hyperbola-sred c6-coulomb-hyperbola-qred" style="stroke-width:1.5"/>
+  <text x="455.2" y="361.2" class="c6-coulomb-hyperbola-s c6-coulomb-hyperbola-halo">F (표적 핵, 힘 중심)</text>
+  <line x1="443.2" y1="341.2" x2="359.2" y2="195.7" class="c6-coulomb-hyperbola-nf c6-coulomb-hyperbola-sred" style="stroke-width:2"/>
+  <circle cx="359.2" cy="195.7" r="3.5" class="c6-coulomb-hyperbola-fred" style="stroke:none"/>
+  <text x="411.2" y="272.5" class="c6-coulomb-hyperbola-t c6-coulomb-hyperbola-fred c6-coulomb-hyperbola-halo">r_min</text>
+  <text x="349.2" y="185.7" text-anchor="end" class="c6-coulomb-hyperbola-s c6-coulomb-hyperbola-halo">가장 가까운 점</text>
+  <line x1="90.4" y1="341.2" x2="90.4" y2="244.2" class="c6-coulomb-hyperbola-nf c6-coulomb-hyperbola-sink" style="stroke-width:1"/>
+  <line x1="90.4" y1="292.7" x2="90.4" y2="250.1" class="c6-coulomb-hyperbola-nf c6-coulomb-hyperbola-sink" style="stroke-width:1.2"/>
+  <path d="M90.4 245.2 L92.9 251.8 L87.9 251.8 Z" class="c6-coulomb-hyperbola-fink" style="stroke:none"/>
+  <line x1="90.4" y1="292.7" x2="90.4" y2="335.3" class="c6-coulomb-hyperbola-nf c6-coulomb-hyperbola-sink" style="stroke-width:1.2"/>
+  <path d="M90.4 340.2 L87.9 333.6 L92.9 333.6 Z" class="c6-coulomb-hyperbola-fink" style="stroke:none"/>
+  <text x="98.4" y="297.7" class="c6-coulomb-hyperbola-b c6-coulomb-hyperbola-halo" font-style="italic">b</text>
+  <text x="241.6" y="361.2" text-anchor="middle" class="c6-coulomb-hyperbola-s c6-coulomb-hyperbola-halo">F를 지나는 수평선(처음 진행 방향)</text>
+  <circle cx="387.2" cy="244.2" r="3" class="c6-coulomb-hyperbola-fmuted" style="stroke:none"/>
+  <path d="M451.6 244.2 L451.5 240.7 L451.2 237.1 L450.7 233.6 L450 230.1 L449.2 226.7 L448.1 223.3 L446.9 220 L445.4 216.7 L443.8 213.6 L442.1 210.5 L440.1 207.5 L438 204.6 L435.8 201.9 L433.4 199.3 L430.8 196.8 L428.1 194.5 L425.3 192.3 L422.4 190.3 L419.4 188.4" class="c6-coulomb-hyperbola-sviolet c6-coulomb-hyperbola-nf" style="stroke-width:1.6"/>
+  <text x="457.5" y="208.6" class="c6-coulomb-hyperbola-b c6-coulomb-hyperbola-fviolet c6-coulomb-hyperbola-halo">Θ</text>
+  <path d="M366.2 207.8 L364.3 209 L362.5 210.2 L360.8 211.6 L359.1 213 L357.5 214.5 L356 216.1 L354.6 217.8 L353.2 219.5 L352 221.3 L350.8 223.2 L349.8 225.1 L348.8 227.1 L348 229.2 L347.3 231.2 L346.6 233.3 L346.1 235.5 L345.7 237.6 L345.4 239.8 L345.3 242 L345.2 244.2" class="c6-coulomb-hyperbola-steal c6-coulomb-hyperbola-nf" style="stroke-width:1.5"/>
+  <text x="330.3" y="218.8" text-anchor="end" class="c6-coulomb-hyperbola-t c6-coulomb-hyperbola-fteal c6-coulomb-hyperbola-halo">φ∞</text>
+  <path d="M404.6 214.1 L403 213.3 L401.3 212.5 L399.6 211.8 L397.9 211.2 L396.2 210.7 L394.4 210.2 L392.6 209.9 L390.8 209.7 L389 209.5 L387.2 209.5 L385.4 209.5 L383.6 209.7 L381.8 209.9 L380 210.2 L378.2 210.7 L376.5 211.2 L374.8 211.8 L373.1 212.5 L371.4 213.3 L369.8 214.1" class="c6-coulomb-hyperbola-steal c6-coulomb-hyperbola-nf" style="stroke-width:1.5"/>
+  <text x="387.2" y="189" text-anchor="middle" class="c6-coulomb-hyperbola-t c6-coulomb-hyperbola-fteal c6-coulomb-hyperbola-halo">φ∞</text>
+  <text x="309.2" y="102.7" class="c6-coulomb-hyperbola-s c6-coulomb-hyperbola-fteal">대칭축</text>
+  <text x="56.8" y="234.2" class="c6-coulomb-hyperbola-s c6-coulomb-hyperbola-halo">들어오는 점근선</text>
+  <text x="542.8" y="-4" class="c6-coulomb-hyperbola-s c6-coulomb-hyperbola-halo">나가는 점근선</text>
+  <text x="672.8" y="405.6" text-anchor="end" class="c6-coulomb-hyperbola-s">ε = 2 → Θ = 60°, b = √3·(k/2E), r_min = 3·(k/2E)</text>
+</svg>

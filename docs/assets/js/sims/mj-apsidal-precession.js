@@ -66,9 +66,9 @@ Sims.register('mj-apsidal-precession', {
     var rM = api.readout('근점 사이 각(측정) '), rT = api.readout('거의 원 근사 '), rD = api.readout('한 바퀴당 근점 이동 '), rE = api.readout('에너지 보존 오차 ');
     function layout() {
       var w = cv.w, h = cv.h;
-      if (w < 560) return { o: { x: 0, y: 0, w: w, h: w }, g: { x: 48, y: w + 22, w: w - 60, h: h - w - 66 } };
+      if (w < 560) return { o: { x: 0, y: 0, w: w, h: w }, g: { x: 48, y: w + 42, w: w - 60, h: h - w - 86 } };
       var ow = Math.min(h, w * 0.56);
-      return { o: { x: 0, y: (h - ow) / 2, w: ow, h: ow }, g: { x: ow + 56, y: 26, w: w - ow - 72, h: h - 78 } };
+      return { o: { x: 0, y: (h - ow) / 2, w: ow, h: ow }, g: { x: ow + 56, y: 46, w: w - ow - 72, h: h - 98 } };
     }
     function draw() {
       var T = api.tokens(), Ly = layout(), O = Ly.o, G = Ly.g;
@@ -107,7 +107,7 @@ Sims.register('mj-apsidal-precession', {
         ctx.stroke();
         ctx.font = '12px ' + T.fontBody; ctx.fillStyle = T.figInk; ctx.textAlign = 'center';
         ctx.fillText('지수 n', G.x + G.w / 2, G.y + G.h + 30);
-        ctx.textAlign = 'left'; ctx.fillStyle = T.figViolet; ctx.fillText('π/√(n+3) (거의 원 근사)', G.x + 8, G.y - 8);
+        ctx.textAlign = 'left'; ctx.fillStyle = T.figMuted; ctx.fillText('근점 사이 각 (세로축 로그 눈금)', G.x - 40, G.y - 26); ctx.fillStyle = T.figViolet; ctx.fillText('곡선: π/√(n+3) (거의 원 근사), 빨강: 측정', G.x - 40, G.y - 9);
         var m = measured(), nn = st.gr ? -2 : st.n;
         if (m) { ctx.beginPath(); ctx.arc(gx(nn), gy(Math.max(y0, Math.min(y1, m))), 5.5, 0, 7); ctx.fillStyle = T.figRed; ctx.fill(); ctx.fillStyle = T.figRed; ctx.fillText('측정', gx(nn) + 8, gy(Math.max(y0, Math.min(y1, m))) + 16); }
       }
@@ -149,6 +149,5 @@ Sims.register('mj-apsidal-precession', {
     reset();
     if (!api.reduced) advance(25);
     draw();
-    window.__mjAP = { st: st, advance: advance, reset: reset, measured: measured, theory: theory, energy: energy, setGR: setGR, sN: sN, sD: sD, sH: sH, draw: draw };
   },
 });

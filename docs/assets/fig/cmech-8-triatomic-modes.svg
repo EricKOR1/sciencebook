@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 600" role="img" aria-labelledby="t-cmech-8-triatomic-modes d-cmech-8-triatomic-modes">
+  <title id="t-cmech-8-triatomic-modes">그림 고전역학 8-4 선형 삼원자 분자 A–B–A 의 병진 모드와 네 진동 모드</title>
+  <desc id="d-cmech-8-triatomic-modes">바깥 원자 A 두 개와 가운데 원자 B 의 변위 화살표(화살표 길이는 진폭에 비례, CO₂ 의 질량비로 그림). (가) 병진: 세 원자가 같이 오른쪽, ω = 0. (나) 대칭 신축: 두 A 가 반대로 움직이고 B 는 정지. (다) 비대칭 신축: 두 A 는 오른쪽으로 1, B 는 왼쪽으로 2m_A/m_B(CO₂ 에서 2.66). (라) 종이 면 안의 굽힘: 두 A 는 위, B 는 아래로 2.66. (마) 종이 면에 수직인 굽힘: 두 A 는 종이 면에서 나오고(⊙) B 는 들어간다(⊗). (라)와 (마)는 진동수가 같다(축퇴). 어느 진동 모드에서도 질량 중심은 움직이지 않는다.</desc>
+  <style>
+    .c8tri-sink{fill:none;stroke:var(--fig-ink)}
+    .c8tri-fink{fill:var(--fig-ink);stroke:none}
+    .c8tri-tink{fill:var(--fig-ink)}
+    .c8tri-smuted{fill:none;stroke:var(--fig-muted)}
+    .c8tri-fmuted{fill:var(--fig-muted);stroke:none}
+    .c8tri-tmuted{fill:var(--fig-muted)}
+    .c8tri-sline{fill:none;stroke:var(--fig-line)}
+    .c8tri-fline{fill:var(--fig-line);stroke:none}
+    .c8tri-tline{fill:var(--fig-line)}
+    .c8tri-sblue{fill:none;stroke:var(--fig-blue)}
+    .c8tri-fblue{fill:var(--fig-blue);stroke:none}
+    .c8tri-tblue{fill:var(--fig-blue)}
+    .c8tri-sred{fill:none;stroke:var(--fig-red)}
+    .c8tri-fred{fill:var(--fig-red);stroke:none}
+    .c8tri-tred{fill:var(--fig-red)}
+    .c8tri-sgreen{fill:none;stroke:var(--fig-green)}
+    .c8tri-fgreen{fill:var(--fig-green);stroke:none}
+    .c8tri-tgreen{fill:var(--fig-green)}
+    .c8tri-samber{fill:none;stroke:var(--fig-amber)}
+    .c8tri-famber{fill:var(--fig-amber);stroke:none}
+    .c8tri-tamber{fill:var(--fig-amber)}
+    .c8tri-sviolet{fill:none;stroke:var(--fig-violet)}
+    .c8tri-fviolet{fill:var(--fig-violet);stroke:none}
+    .c8tri-tviolet{fill:var(--fig-violet)}
+    .c8tri-steal{fill:none;stroke:var(--fig-teal)}
+    .c8tri-fteal{fill:var(--fig-teal);stroke:none}
+    .c8tri-tteal{fill:var(--fig-teal)}
+    .c8tri-saccent{fill:none;stroke:var(--fig-accent)}
+    .c8tri-faccent{fill:var(--fig-accent);stroke:none}
+    .c8tri-taccent{fill:var(--fig-accent)}
+    .c8tri-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .c8tri-fsred{fill:var(--fig-soft-red);stroke:none}
+    .c8tri-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .c8tri-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .c8tri-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .c8tri-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .c8tri-fpaper{fill:var(--fig-paper)}
+    .c8tri-fpanel{fill:var(--fig-panel)}
+    .c8tri-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .c8tri-it{font-style:italic}
+    .c8tri-b{font-weight:600}
+  </style>
+  <line x1="250.0" y1="60.0" x2="345.0" y2="60.0" class="c8tri-smuted" style="stroke-width:3"/>
+  <line x1="345.0" y1="60.0" x2="440.0" y2="60.0" class="c8tri-smuted" style="stroke-width:3"/>
+  <circle cx="250.0" cy="60.0" r="15.0" class="c8tri-fsred" style="stroke:var(--fig-red);stroke-width:1.6"/>
+  <circle cx="345.0" cy="60.0" r="12.0" class="c8tri-fsviolet" style="stroke:var(--fig-violet);stroke-width:1.6"/>
+  <circle cx="440.0" cy="60.0" r="15.0" class="c8tri-fsred" style="stroke:var(--fig-red);stroke-width:1.6"/>
+  <text x="250.0" y="65.0" class="c8tri-tink c8tri-b" style="font-size:13px" text-anchor="middle">A</text>
+  <text x="345.0" y="65.0" class="c8tri-tink c8tri-b" style="font-size:13px" text-anchor="middle">B</text>
+  <text x="440.0" y="65.0" class="c8tri-tink c8tri-b" style="font-size:13px" text-anchor="middle">A</text>
+  <line x1="250.0" y1="32.0" x2="277.2" y2="32.0" class="c8tri-sblue" style="stroke-width:2.2"/>
+  <polygon points="285.2,32.0 276.2,36.2 276.2,27.8" class="c8tri-fblue"/>
+  <line x1="345.0" y1="32.0" x2="372.2" y2="32.0" class="c8tri-sblue" style="stroke-width:2.2"/>
+  <polygon points="380.2,32.0 371.2,36.2 371.2,27.8" class="c8tri-fblue"/>
+  <line x1="440.0" y1="32.0" x2="467.2" y2="32.0" class="c8tri-sblue" style="stroke-width:2.2"/>
+  <polygon points="475.2,32.0 466.2,36.2 466.2,27.8" class="c8tri-fblue"/>
+  <text x="30.0" y="65.0" class="c8tri-tink c8tri-b" style="font-size:14px" text-anchor="start">(가) 병진</text>
+  <text x="500.0" y="65.0" class="c8tri-tink" style="font-size:14px" text-anchor="start">ω = 0</text>
+  <line x1="250.0" y1="150.0" x2="345.0" y2="150.0" class="c8tri-smuted" style="stroke-width:3"/>
+  <line x1="345.0" y1="150.0" x2="440.0" y2="150.0" class="c8tri-smuted" style="stroke-width:3"/>
+  <circle cx="250.0" cy="150.0" r="15.0" class="c8tri-fsred" style="stroke:var(--fig-red);stroke-width:1.6"/>
+  <circle cx="345.0" cy="150.0" r="12.0" class="c8tri-fsviolet" style="stroke:var(--fig-violet);stroke-width:1.6"/>
+  <circle cx="440.0" cy="150.0" r="15.0" class="c8tri-fsred" style="stroke:var(--fig-red);stroke-width:1.6"/>
+  <text x="250.0" y="155.0" class="c8tri-tink c8tri-b" style="font-size:13px" text-anchor="middle">A</text>
+  <text x="345.0" y="155.0" class="c8tri-tink c8tri-b" style="font-size:13px" text-anchor="middle">B</text>
+  <text x="440.0" y="155.0" class="c8tri-tink c8tri-b" style="font-size:13px" text-anchor="middle">A</text>
+  <line x1="250.0" y1="122.0" x2="222.8" y2="122.0" class="c8tri-sblue" style="stroke-width:2.2"/>
+  <polygon points="214.8,122.0 223.8,117.8 223.8,126.2" class="c8tri-fblue"/>
+  <line x1="440.0" y1="122.0" x2="467.2" y2="122.0" class="c8tri-sblue" style="stroke-width:2.2"/>
+  <polygon points="475.2,122.0 466.2,126.2 466.2,117.8" class="c8tri-fblue"/>
+  <text x="345.0" y="126.0" class="c8tri-tmuted" style="font-size:12px" text-anchor="middle">정지</text>
+  <text x="30.0" y="155.0" class="c8tri-tink c8tri-b" style="font-size:14px" text-anchor="start">(나) 대칭 신축</text>
+  <text x="500.0" y="155.0" class="c8tri-tink" style="font-size:14px" text-anchor="start">ω² = k/m_A</text>
+  <line x1="250.0" y1="240.0" x2="345.0" y2="240.0" class="c8tri-smuted" style="stroke-width:3"/>
+  <line x1="345.0" y1="240.0" x2="440.0" y2="240.0" class="c8tri-smuted" style="stroke-width:3"/>
+  <circle cx="250.0" cy="240.0" r="15.0" class="c8tri-fsred" style="stroke:var(--fig-red);stroke-width:1.6"/>
+  <circle cx="345.0" cy="240.0" r="12.0" class="c8tri-fsviolet" style="stroke:var(--fig-violet);stroke-width:1.6"/>
+  <circle cx="440.0" cy="240.0" r="15.0" class="c8tri-fsred" style="stroke:var(--fig-red);stroke-width:1.6"/>
+  <text x="250.0" y="245.0" class="c8tri-tink c8tri-b" style="font-size:13px" text-anchor="middle">A</text>
+  <text x="345.0" y="245.0" class="c8tri-tink c8tri-b" style="font-size:13px" text-anchor="middle">B</text>
+  <text x="440.0" y="245.0" class="c8tri-tink c8tri-b" style="font-size:13px" text-anchor="middle">A</text>
+  <line x1="250.0" y1="212.0" x2="264.0" y2="212.0" class="c8tri-sred" style="stroke-width:2.2"/>
+  <polygon points="272.0,212.0 263.0,216.2 263.0,207.8" class="c8tri-fred"/>
+  <line x1="440.0" y1="212.0" x2="454.0" y2="212.0" class="c8tri-sred" style="stroke-width:2.2"/>
+  <polygon points="462.0,212.0 453.0,216.2 453.0,207.8" class="c8tri-fred"/>
+  <line x1="345.0" y1="212.0" x2="294.4" y2="212.0" class="c8tri-sred" style="stroke-width:2.2"/>
+  <polygon points="286.4,212.0 295.4,207.8 295.4,216.2" class="c8tri-fred"/>
+  <text x="276.0" y="202.0" class="c8tri-tred" style="font-size:13px" text-anchor="start">1</text>
+  <text x="315.7" y="202.0" class="c8tri-tred" style="font-size:13px" text-anchor="middle">2.66</text>
+  <text x="30.0" y="245.0" class="c8tri-tink c8tri-b" style="font-size:14px" text-anchor="start">(다) 비대칭 신축</text>
+  <text x="500.0" y="245.0" class="c8tri-tink" style="font-size:14px" text-anchor="start">ω² = (k/m_A)(1 + 2m_A/m_B)</text>
+  <line x1="250.0" y1="350.0" x2="345.0" y2="350.0" class="c8tri-smuted" style="stroke-width:3"/>
+  <line x1="345.0" y1="350.0" x2="440.0" y2="350.0" class="c8tri-smuted" style="stroke-width:3"/>
+  <circle cx="250.0" cy="350.0" r="15.0" class="c8tri-fsred" style="stroke:var(--fig-red);stroke-width:1.6"/>
+  <circle cx="345.0" cy="350.0" r="12.0" class="c8tri-fsviolet" style="stroke:var(--fig-violet);stroke-width:1.6"/>
+  <circle cx="440.0" cy="350.0" r="15.0" class="c8tri-fsred" style="stroke:var(--fig-red);stroke-width:1.6"/>
+  <text x="250.0" y="355.0" class="c8tri-tink c8tri-b" style="font-size:13px" text-anchor="middle">A</text>
+  <text x="345.0" y="355.0" class="c8tri-tink c8tri-b" style="font-size:13px" text-anchor="middle">B</text>
+  <text x="440.0" y="355.0" class="c8tri-tink c8tri-b" style="font-size:13px" text-anchor="middle">A</text>
+  <line x1="250.0" y1="335.0" x2="250.0" y2="325.0" class="c8tri-sgreen" style="stroke-width:2.2"/>
+  <polygon points="250.0,317.0 254.2,326.0 245.8,326.0" class="c8tri-fgreen"/>
+  <line x1="440.0" y1="335.0" x2="440.0" y2="325.0" class="c8tri-sgreen" style="stroke-width:2.2"/>
+  <polygon points="440.0,317.0 444.2,326.0 435.8,326.0" class="c8tri-fgreen"/>
+  <line x1="345.0" y1="362.0" x2="345.0" y2="402.0" class="c8tri-sgreen" style="stroke-width:2.2"/>
+  <polygon points="345.0,410.0 340.8,401.0 349.2,401.0" class="c8tri-fgreen"/>
+  <text x="240.0" y="329.0" class="c8tri-tgreen" style="font-size:13px" text-anchor="end">1</text>
+  <text x="353.0" y="404.0" class="c8tri-tgreen" style="font-size:13px" text-anchor="start">2.66</text>
+  <text x="30.0" y="355.0" class="c8tri-tink c8tri-b" style="font-size:14px" text-anchor="start">(라) 굽힘(종이 면 안)</text>
+  <text x="500.0" y="355.0" class="c8tri-tink" style="font-size:14px" text-anchor="start"></text>
+  <line x1="250.0" y1="500.0" x2="345.0" y2="500.0" class="c8tri-smuted" style="stroke-width:3"/>
+  <line x1="345.0" y1="500.0" x2="440.0" y2="500.0" class="c8tri-smuted" style="stroke-width:3"/>
+  <circle cx="250.0" cy="500.0" r="15.0" class="c8tri-fsred" style="stroke:var(--fig-red);stroke-width:1.6"/>
+  <circle cx="345.0" cy="500.0" r="12.0" class="c8tri-fsviolet" style="stroke:var(--fig-violet);stroke-width:1.6"/>
+  <circle cx="440.0" cy="500.0" r="15.0" class="c8tri-fsred" style="stroke:var(--fig-red);stroke-width:1.6"/>
+  <circle cx="250.0" cy="500.0" r="6.5" class="c8tri-fpaper" style="stroke:var(--fig-ink);stroke-width:1.4"/>
+  <circle cx="250.0" cy="500.0" r="2.2" class="c8tri-fink" style="stroke:none"/>
+  <circle cx="345.0" cy="500.0" r="6.5" class="c8tri-fpaper" style="stroke:var(--fig-ink);stroke-width:1.4"/>
+  <line x1="340.4" y1="495.4" x2="349.6" y2="504.6" class="c8tri-sink" style="stroke-width:1.4"/>
+  <line x1="340.4" y1="504.6" x2="349.6" y2="495.4" class="c8tri-sink" style="stroke-width:1.4"/>
+  <circle cx="440.0" cy="500.0" r="6.5" class="c8tri-fpaper" style="stroke:var(--fig-ink);stroke-width:1.4"/>
+  <circle cx="440.0" cy="500.0" r="2.2" class="c8tri-fink" style="stroke:none"/>
+  <text x="250.0" y="534.0" class="c8tri-tmuted" style="font-size:12px" text-anchor="middle">나옴</text>
+  <text x="345.0" y="534.0" class="c8tri-tmuted" style="font-size:12px" text-anchor="middle">들어감</text>
+  <text x="440.0" y="534.0" class="c8tri-tmuted" style="font-size:12px" text-anchor="middle">나옴</text>
+  <text x="30.0" y="505.0" class="c8tri-tink c8tri-b" style="font-size:14px" text-anchor="start">(마) 굽힘(종이 면에 수직)</text>
+  <text x="500.0" y="505.0" class="c8tri-tink" style="font-size:14px" text-anchor="start"></text>
+  <line x1="504.0" y1="330.0" x2="514.0" y2="330.0" class="c8tri-sink" style="stroke-width:1.3"/>
+  <line x1="514.0" y1="330.0" x2="514.0" y2="520.0" class="c8tri-sink" style="stroke-width:1.3"/>
+  <line x1="504.0" y1="520.0" x2="514.0" y2="520.0" class="c8tri-sink" style="stroke-width:1.3"/>
+  <text x="524.0" y="421.0" class="c8tri-tink c8tri-b" style="font-size:14px" text-anchor="start">진동수가 같다</text>
+  <text x="524.0" y="441.0" class="c8tri-tink c8tri-b" style="font-size:14px" text-anchor="start">(축퇴)</text>
+  <text x="524.0" y="465.0" class="c8tri-tmuted" style="font-size:13px" text-anchor="start">CO₂: 약 667 cm⁻¹</text>
+  <line x1="20.0" y1="105.0" x2="700.0" y2="105.0" class="c8tri-sline" style="stroke-width:0.8;stroke-dasharray:3 5"/>
+  <line x1="20.0" y1="195.0" x2="700.0" y2="195.0" class="c8tri-sline" style="stroke-width:0.8;stroke-dasharray:3 5"/>
+  <line x1="20.0" y1="290.0" x2="700.0" y2="290.0" class="c8tri-sline" style="stroke-width:0.8;stroke-dasharray:3 5"/>
+  <line x1="20.0" y1="435.0" x2="700.0" y2="435.0" class="c8tri-sline" style="stroke-width:0.8;stroke-dasharray:3 5"/>
+  <text x="360.0" y="588.0" class="c8tri-tmuted" style="font-size:13px" text-anchor="middle">화살표 길이 ∝ 진폭(CO₂ 질량비 m_A/m_B = 16.0/12.0), A = O, B = C</text>
+</svg>

@@ -111,8 +111,8 @@ Sims.register('mj-effective-potential-orbit', {
 
     function layout() {
       var w = cv.w, h = cv.h;
-      if (w < 560) { var gh = h * 0.44; return { g: { x: 46, y: 12, w: w - 58, h: gh - 44 }, o: { x: 0, y: gh + 6, w: w, h: h - gh - 6 } }; }
-      return { g: { x: 52, y: 14, w: w * 0.5 - 70, h: h - 56 }, o: { x: w * 0.5, y: 0, w: w * 0.5, h: h } };
+      if (w < 560) { var gh = h * 0.44; return { g: { x: 46, y: 40, w: w - 58, h: gh - 72 }, o: { x: 0, y: gh + 6, w: w, h: h - gh - 6 } }; }
+      return { g: { x: 52, y: 42, w: w * 0.5 - 70, h: h - 84 }, o: { x: w * 0.5, y: 0, w: w * 0.5, h: h } };
     }
     function fmt(v, d) { return (v < 0 ? '−' : '') + Math.abs(v).toFixed(d == null ? 3 : d); }
     function draw() {
@@ -161,10 +161,11 @@ Sims.register('mj-effective-potential-orbit', {
       ctx.beginPath(); ctx.arc(gx(st.r), gy(E), 6.5, 0, 7); ctx.fillStyle = T.figRed; ctx.fill(); ctx.strokeStyle = T.figPaper; ctx.lineWidth = 1.5; ctx.stroke();
       ctx.restore();
       ctx.font = '600 12px ' + T.fontBody; ctx.textAlign = 'left';
-      ctx.fillStyle = T.figViolet; ctx.fillText('U_eff', G.x + 6, G.y + 16);
-      ctx.fillStyle = T.figBlue; ctx.fillText('U(r)', G.x + 50, G.y + 16);
-      ctx.fillStyle = T.figRed; ctx.fillText('L²/2μr²', G.x + 92, G.y + 16);
-      ctx.fillStyle = T.figGreen; ctx.fillText('E = ' + fmt(E, 3), G.x + 6, G.y + 32);
+      ctx.fillStyle = T.figViolet; ctx.fillText('U_eff', G.x, G.y - 24);
+      ctx.fillStyle = T.figBlue; ctx.fillText('U(r) 점선', G.x + 46, G.y - 24);
+      ctx.fillStyle = T.figRed; ctx.fillText('L²/2μr² 점선', G.x + 118, G.y - 24);
+      ctx.fillStyle = T.figGreen; ctx.fillText('E = ' + fmt(E, 3) + ' (굵은 부분: 갈 수 있는 r)', G.x, G.y - 8);
+      if (ylo < 0 && yhi > 0) { ctx.font = '11px ' + T.fontMono; ctx.fillStyle = T.figMuted; ctx.textAlign = 'right'; ctx.fillText('0', G.x - 4, gy(0) + 4); ctx.textAlign = 'left'; }
       // ── 궤도
       var cx = O.x + O.w / 2, cy = O.y + O.h / 2, sc = Math.min(O.w, O.h) / 2 / (RV * 1.02);
       ctx.fillStyle = T.figPanel; ctx.fillRect(O.x + 6, O.y + 6, O.w - 12, O.h - 12);
@@ -248,6 +249,5 @@ Sims.register('mj-effective-potential-orbit', {
     api.onResize(draw);
     setERange(); sE.set(-0.3);
     if (!api.reduced) { advance(14); draw(); }
-    window.__mjEPO = { st: st, advance: advance, energy: energy, reset: reset, setForce: setForce, sL: sL, sE: sE, sM: sM, extrema: extrema, Ueff: Ueff };
   },
 });

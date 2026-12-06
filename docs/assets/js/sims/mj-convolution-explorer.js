@@ -168,7 +168,7 @@ Sims.register('mj-convolution-explorer', {
       ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'right'; ctx.fillText('τ', r, bt - 4);
       ctx.textAlign = 'left'; ctx.fillStyle = T.figMuted;
       if (st.inp === 'draw') ctx.fillText('여기를 끌어 입력을 그려 보세요', l + 8, tp + 10);
-      ctx.fillText('세로 크기는 곡선마다 맞춤', narrow ? l + 8 : r - 170, bt - 6 - (st.inp === 'draw' && narrow ? 0 : 0));
+      if (!narrow) { ctx.textAlign = 'right'; } ctx.fillText(narrow ? '' : '세로 크기는 곡선마다 맞춤', r, tp - 8 < P1.y + 40 ? P1.y + 40 : tp - 8); ctx.textAlign = 'left';
 
       // ── 아래: y(t)
       l = P2.x + 40; r = P2.x + P2.w - 10; tp = P2.y + 26; bt = P2.y + P2.h - 26;
