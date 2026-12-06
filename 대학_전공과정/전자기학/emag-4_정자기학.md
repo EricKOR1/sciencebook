@@ -139,7 +139,7 @@ $$
 \end{aligned}
 $$
 
-첫 식은 $\lvert\mathbf{r}-\mathbf{r}'\rvert$ 이 $\mathbf{r}-\mathbf{r}'$ 에만 의존하므로 두 점 가운데 어느 쪽으로 미분하든 부호만 바뀐다는 뜻이다. 둘째 식은 점전하의 쿨롱 장이 원점 밖에서는 발산이 0이고 원점에 단위 원천 $4\pi$ 를 가진다는, 수학 도구 8 '디랙 델타 함수'와 「정전기학」에서 익힌 결과이다.
+첫 식은 $1/\lvert\mathbf{r}-\mathbf{r}'\rvert$ 이 $\mathbf{r}-\mathbf{r}'$ 에만 의존하므로 두 점 가운데 어느 쪽으로 미분하든 부호만 바뀐다는 뜻이다. 둘째 식은 점전하의 쿨롱 장이 원점 밖에서는 발산이 0이고 원점에 단위 원천 $4\pi$ 를 가진다는, 수학 도구 8 '디랙 델타 함수'와 「정전기학」에서 익힌 결과이다.
 
 **예** $\nabla\cdot((\mathbf{r}-\mathbf{r}')/\lvert\mathbf{r}-\mathbf{r}'\rvert^3)$ 을 원천점 둘레 반지름 $a$ 인 구 안에서 부피 적분하면, 구면에서 장의 크기가 $1/a^2$ 이고 방향이 바깥 법선이므로 발산 정리로 $\oint(1/a^2)\,a^2d\Omega=4\pi$ 이다. $a$ 를 얼마나 작게 잡든 $4\pi$ 이고 원점 밖에서는 발산이 0이므로, 이 발산은 $4\pi\delta^3$ 일 수밖에 없다.
 
@@ -420,8 +420,10 @@ $J_0=2I/\pi a^2=6.37\times10^6\ \mathrm{A/m^2}$. 평균 $I/\pi a^2=3.18\times10^
 정상 선전류가 관측점 $\mathbf{r}$ 에 만드는 자기장은 **비오–사바르 법칙(Biot–Savart law)** 으로 주어진다. 원천점 $\mathbf{r}'$ 의 전류 요소 $I\,d\mathbf{l}'$ 와 분리 벡터 $\mathbf{r}-\mathbf{r}'$ 를 쓰면
 
 $$
-\mathbf{B}(\mathbf{r}) = \frac{\mu_0}{4\pi}\int\frac{I\,d\mathbf{l}'\times(\mathbf{r}-\mathbf{r}')}{\lvert\mathbf{r}-\mathbf{r}'\rvert^3}
-= \frac{\mu_0}{4\pi}\int\frac{\mathbf{J}(\mathbf{r}')\times(\mathbf{r}-\mathbf{r}')}{\lvert\mathbf{r}-\mathbf{r}'\rvert^3}\,d\tau'
+\begin{aligned}
+\mathbf{B}(\mathbf{r}) &= \frac{\mu_0}{4\pi}\int\frac{I\,d\mathbf{l}'\times(\mathbf{r}-\mathbf{r}')}{\lvert\mathbf{r}-\mathbf{r}'\rvert^3} \\
+&= \frac{\mu_0}{4\pi}\int\frac{\mathbf{J}(\mathbf{r}')\times(\mathbf{r}-\mathbf{r}')}{\lvert\mathbf{r}-\mathbf{r}'\rvert^3}\,d\tau'
+\end{aligned}
 $$
 
 이고, 면전류이면 $\mathbf{J}\,d\tau'$ 를 $\mathbf{K}\,da'$ 로 바꾼다. $\mu_0=4\pi\times10^{-7}\ \mathrm{N/A^2}$ 은 진공의 투자율로, 2019년 SI 개정 뒤로는 측정값($1.257\times10^{-6}\ \mathrm{N/A^2}$)이지만 $4\pi\times10^{-7}$ 과의 차이는 $10^{-10}$ 수준이다. 쿨롱 법칙의 $\frac{1}{4\pi\varepsilon_0}\int\rho\,(\mathbf{r}-\mathbf{r}')/\lvert\mathbf{r}-\mathbf{r}'\rvert^3\,d\tau'$ 와 비교하면, 스칼라 원천 $\rho$ 가 벡터 원천 $\mathbf{J}$ 로 바뀌고 곱이 벡터곱이 되었다. 그래서 자기장은 원천에서 '뻗어 나가지' 않고 원천을 '감고 돈다'. 이 법칙은 정상 전류에서만 정확하다.
@@ -559,7 +561,9 @@ $R=15.0\ \mathrm{cm}$, $N=100$, $I=1.00\ \mathrm{A}$ 인 헬름홀츠 코일이 
 #### 발산: 자기 홀극은 없다
 
 $$
-\nabla\cdot\mathbf{B} = \frac{\mu_0}{4\pi}\int\nabla\cdot\left(\mathbf{J}\times\frac{\mathbf{r}-\mathbf{r}'}{\lvert\mathbf{r}-\mathbf{r}'\rvert^3}\right)d\tau'
+\begin{aligned}
+\nabla\cdot\mathbf{B} &= \frac{\mu_0}{4\pi}\int\nabla\cdot\left(\mathbf{J}\times\frac{\mathbf{r}-\mathbf{r}'}{\lvert\mathbf{r}-\mathbf{r}'\rvert^3}\right)d\tau'
+\end{aligned}
 $$
 
 STEP 2 디딤돌 1의 공식 $\nabla\cdot(\mathbf{F}\times\mathbf{G})=\mathbf{G}\cdot(\nabla\times\mathbf{F})-\mathbf{F}\cdot(\nabla\times\mathbf{G})$ 을 쓰면, 첫 항은 $\nabla\times\mathbf{J}(\mathbf{r}')=0$ 이어서 사라지고, 둘째 항의 $\nabla\times((\mathbf{r}-\mathbf{r}')/\lvert\mathbf{r}-\mathbf{r}'\rvert^3)$ 는 기울기 $-\nabla(1/\lvert\mathbf{r}-\mathbf{r}'\rvert)$ 의 회전이므로 0이다. 따라서
@@ -573,13 +577,19 @@ $$
 #### 회전: 미분형 앙페르 법칙
 
 $$
-\nabla\times\mathbf{B} = \frac{\mu_0}{4\pi}\int\nabla\times\left(\mathbf{J}\times\frac{\mathbf{r}-\mathbf{r}'}{\lvert\mathbf{r}-\mathbf{r}'\rvert^3}\right)d\tau'
+\begin{aligned}
+\nabla\times\mathbf{B} &= \frac{\mu_0}{4\pi}\int\nabla\times\left(\mathbf{J}\times\frac{\mathbf{r}-\mathbf{r}'}{\lvert\mathbf{r}-\mathbf{r}'\rvert^3}\right)d\tau'
+\end{aligned}
 $$
 
 '곱의 회전' 공식에서 $\mathbf{J}$ 의 미분이 들어간 두 항은 사라지고
 
 $$
-\nabla\times\left(\mathbf{J}\times\frac{\mathbf{r}-\mathbf{r}'}{\lvert\mathbf{r}-\mathbf{r}'\rvert^3}\right) = \mathbf{J}\left(\nabla\cdot\frac{\mathbf{r}-\mathbf{r}'}{\lvert\mathbf{r}-\mathbf{r}'\rvert^3}\right) - (\mathbf{J}\cdot\nabla)\frac{\mathbf{r}-\mathbf{r}'}{\lvert\mathbf{r}-\mathbf{r}'\rvert^3}
+\begin{aligned}
+&\nabla\times\left(\mathbf{J}\times\frac{\mathbf{r}-\mathbf{r}'}{\lvert\mathbf{r}-\mathbf{r}'\rvert^3}\right) \\
+&\quad= \mathbf{J}\left(\nabla\cdot\frac{\mathbf{r}-\mathbf{r}'}{\lvert\mathbf{r}-\mathbf{r}'\rvert^3}\right) \\
+&\qquad - (\mathbf{J}\cdot\nabla)\frac{\mathbf{r}-\mathbf{r}'}{\lvert\mathbf{r}-\mathbf{r}'\rvert^3}
+\end{aligned}
 $$
 
 가 남는다. 각 항을 따로 보자.
@@ -707,10 +717,22 @@ $$
 이다. 직교 좌표 성분마다 $\nabla^2A_x=-\mu_0J_x$ 처럼 푸아송 방정식 $\nabla^2V=-\rho/\varepsilon_0$ 과 똑같은 꼴이다. 따라서 해도 쿨롱 적분을 그대로 옮겨($\rho/\varepsilon_0\to\mu_0\mathbf{J}$) 쓸 수 있다. 전류가 국소적이면
 
 $$
-\mathbf{A}(\mathbf{r}) = \frac{\mu_0}{4\pi}\int\frac{\mathbf{J}(\mathbf{r}')}{\lvert\mathbf{r}-\mathbf{r}'\rvert}\,d\tau' = \frac{\mu_0I}{4\pi}\int\frac{d\mathbf{l}'}{\lvert\mathbf{r}-\mathbf{r}'\rvert}
+\begin{aligned}
+\mathbf{A}(\mathbf{r}) &= \frac{\mu_0}{4\pi}\int\frac{\mathbf{J}(\mathbf{r}')}{\lvert\mathbf{r}-\mathbf{r}'\rvert}\,d\tau' \\
+&= \frac{\mu_0I}{4\pi}\int\frac{d\mathbf{l}'}{\lvert\mathbf{r}-\mathbf{r}'\rvert}
+\end{aligned}
 $$
 
-이다. 이 $\mathbf{A}$ 가 실제로 쿨롱 게이지를 만족하는지는 $\nabla\cdot(\mathbf{J}/\lvert\mathbf{r}-\mathbf{r}'\rvert)=\mathbf{J}\cdot\nabla(1/\lvert\mathbf{r}-\mathbf{r}'\rvert)=-\mathbf{J}\cdot\nabla'(1/\lvert\mathbf{r}-\mathbf{r}'\rvert)=-\nabla'\cdot(\mathbf{J}/\lvert\mathbf{r}-\mathbf{r}'\rvert)+(\nabla'\cdot\mathbf{J})/\lvert\mathbf{r}-\mathbf{r}'\rvert$ 로 확인한다. 첫 항은 적분하면 표면 항이 되어 사라지고, 둘째 항은 정상 전류에서 0이다. 또 $\nabla\times(\mathbf{J}/\lvert\mathbf{r}-\mathbf{r}'\rvert)=-\mathbf{J}\times\nabla(1/\lvert\mathbf{r}-\mathbf{r}'\rvert)=\mathbf{J}\times(\mathbf{r}-\mathbf{r}')/\lvert\mathbf{r}-\mathbf{r}'\rvert^3$ 이므로 이 $\mathbf{A}$ 의 회전은 정확히 비오–사바르 법칙이다. 벡터곱이 없는 적분이라 $\mathbf{A}$ 는 **원천 전류와 같은 방향**을 향하는 경향이 있고, 계산도 대개 $\mathbf{B}$ 보다 쉽다.
+이다. 이 $\mathbf{A}$ 가 실제로 쿨롱 게이지를 만족하는지는 다음으로 확인한다($\mathbf{J}=\mathbf{J}(\mathbf{r}')$).
+
+$$
+\begin{aligned}
+\nabla\cdot\frac{\mathbf{J}}{\lvert\mathbf{r}-\mathbf{r}'\rvert} &= \mathbf{J}\cdot\nabla\frac{1}{\lvert\mathbf{r}-\mathbf{r}'\rvert} = -\mathbf{J}\cdot\nabla'\frac{1}{\lvert\mathbf{r}-\mathbf{r}'\rvert} \\
+&= -\nabla'\cdot\frac{\mathbf{J}}{\lvert\mathbf{r}-\mathbf{r}'\rvert}+\frac{\nabla'\cdot\mathbf{J}}{\lvert\mathbf{r}-\mathbf{r}'\rvert}
+\end{aligned}
+$$
+
+ 첫 항은 적분하면 표면 항이 되어 사라지고, 둘째 항은 정상 전류에서 0이다. 또 $\nabla\times(\mathbf{J}/\lvert\mathbf{r}-\mathbf{r}'\rvert)=-\mathbf{J}\times\nabla(1/\lvert\mathbf{r}-\mathbf{r}'\rvert)$ 이고 이것은 $\mathbf{J}\times(\mathbf{r}-\mathbf{r}')/\lvert\mathbf{r}-\mathbf{r}'\rvert^3$ 이므로 이 $\mathbf{A}$ 의 회전은 정확히 비오–사바르 법칙이다. 벡터곱이 없는 적분이라 $\mathbf{A}$ 는 **원천 전류와 같은 방향**을 향하는 경향이 있고, 계산도 대개 $\mathbf{B}$ 보다 쉽다.
 
 | 전위 $V$ (정전기학) | 벡터 퍼텐셜 $\mathbf{A}$ (정자기학) |
 |---|---|

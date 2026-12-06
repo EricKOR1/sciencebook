@@ -152,8 +152,7 @@ $$
 \begin{aligned}
 e^{-\epsilon} &\approx 1 - \epsilon + \frac{\epsilon^2}{2} - \frac{\epsilon^3}{6} \\
 \ln(1 + \epsilon) &\approx \epsilon - \frac{\epsilon^2}{2} \\
-U(x_0 + \xi) &\approx U(x_0) + U'(x_0)\xi \\
-&\quad + \frac{1}{2}U''(x_0)\xi^2
+U(x_0 + \xi) &\approx U(x_0) + U'\xi + \tfrac{1}{2}U''\xi^2
 \end{aligned}
 $$
 
@@ -578,10 +577,7 @@ $$
 원점 O에 대한 **각운동량**을 $\mathbf{L} = \mathbf{r}\times\mathbf{p}$, **토크**를 $\boldsymbol{\tau} = \mathbf{r}\times\mathbf{F}$로 정의한다. 시간으로 미분하면
 
 $$
-\begin{aligned}
-\frac{d\mathbf{L}}{dt} &= \dot{\mathbf{r}}\times m\dot{\mathbf{r}} + \mathbf{r}\times\dot{\mathbf{p}} \\
-&= \mathbf{r}\times\mathbf{F} = \boldsymbol{\tau}
-\end{aligned}
+\frac{d\mathbf{L}}{dt} = \dot{\mathbf{r}}\times m\dot{\mathbf{r}} + \mathbf{r}\times\dot{\mathbf{p}} = \boldsymbol{\tau}
 $$
 
 첫째 항은 같은 방향 벡터의 벡터곱이므로 0이다. 원점에 대한 토크가 0이면 그 원점에 대한 각운동량이 보존된다. 특히 힘이 언제나 원점을 향하는 **중심력** $\mathbf{F} = f(r)\hat{\mathbf{r}}$은 $\mathbf{r}\times\mathbf{F} = 0$이므로 $\mathbf{L}$이 보존된다. $\mathbf{L}$의 방향이 일정하므로 운동은 $\mathbf{L}$에 수직인 평면 안에서 일어나고, 크기가 일정하므로 위치 벡터가 쓸고 지나가는 넓이의 속도 $dA/dt = L/2m$이 일정하다(케플러 제2법칙, 「중심력과 궤도 운동」). $\mathbf{L}$과 $\boldsymbol{\tau}$는 **원점을 어디로 잡느냐에 따라 달라진다**는 점에 늘 주의한다.
@@ -883,8 +879,7 @@ $$
 $$
 \begin{aligned}
 v(t) &= v_\text{ex}\ln\frac{m_0}{m(t)} - gt \\
-y(t) &= v_\text{ex}\left[t - \frac{m(t)}{\lvert\dot{m}\rvert}\ln\frac{m_0}{m(t)}\right] \\
-&\quad - \frac{1}{2}gt^2
+y(t) &= v_\text{ex}\left[t - \frac{m}{\lvert\dot{m}\rvert}\ln\frac{m_0}{m}\right] - \frac{gt^2}{2}
 \end{aligned}
 $$
 
