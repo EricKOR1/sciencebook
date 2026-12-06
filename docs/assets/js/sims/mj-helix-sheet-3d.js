@@ -180,7 +180,7 @@ Sims.register('mj-helix-sheet-3d', {
           g.sphere(M(r.CA), 0.45, on ? T.figAmber : T.figMuted, { outline: on });
           g.sphere(M(r.C), 0.38, T.figMuted);
           g.sphere(M(r.O), 0.42, T.figRed, { outline: part || on ? T.figAmber : false });
-          if (r.H) g.sphere(M(r.H), 0.26, T.figPanel, { outline: true });
+          if (r.H) g.sphere(M(r.H), 0.26, T.dark ? T.figInk : T.figPanel, { outline: true });
           if (st.side && r.CB) {
             g.line(M(r.CA), M(r.CB), T.figAmber, { width: 2.5 });
             g.sphere(M(r.CB), 0.45, T.figAmber, { outline: true });

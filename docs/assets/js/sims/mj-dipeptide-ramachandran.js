@@ -144,7 +144,7 @@ Sims.register('mj-dipeptide-ramachandran', {
     }
     // 판정은 프롤린도 알라닌 원자 목록으로(지도와 같게), 그림에는 Cδ·Cγ 고리를 그린다
     function judgeNow() { var b = st.kind === 'Pro' ? 'Ala' : st.kind; return judge(dipeptide(st.phi, st.psi, b).atoms, pairs(st.kind)); }
-    var EC = function (T, e) { return e === 'O' ? T.figRed : e === 'N' ? T.figBlue : e === 'H' ? T.figPanel : T.figMuted; };
+    var EC = function (T, e) { return e === 'O' ? T.figRed : e === 'N' ? T.figBlue : e === 'H' ? (T.dark ? T.figInk : T.figPanel) : T.figMuted; };
     var ER = { C: 0.36, N: 0.34, O: 0.34, H: 0.22 };
     var center = [0, 0, 0];
     var sc = api.scene3d({
