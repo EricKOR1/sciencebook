@@ -95,13 +95,13 @@ Sims.register('mj-kinetic-proofreading', {
       var fh = stk ? h * 0.36 : h * 0.44;
       var bw = Math.min(104, w * 0.2), bh = 30, yb = fh * 0.38;
       var xs = [8, w * 0.27, w * 0.55, w - bw - 8];
-      var labs = ['도착', 'R·T₃', 'GTP 가수 분해 뒤', '결합'];
+      var labs = ['도착', 'R·T₃', stk ? 'GDP 상태' : 'GTP 가수 분해 뒤', '결합'], ly = stk ? yb - bh / 2 - 8 : yb - 12;
       xs.forEach(function (x, k) { box(x, yb - bh / 2, bw, bh, labs[k], k === 3 ? T.figGreen : null); });
       arrow(xs[0] + bw + 2, yb, xs[1] - 4, yb, T.figInk, 1.6);
       arrow(xs[1] + bw + 2, yb, xs[2] - 4, yb, T.figInk, 4);
-      txt('m (비가역, GTP)', (xs[1] + bw + xs[2]) / 2, yb - 12, T.figInk, 'center', false, 11);
+      txt(stk ? 'm (GTP)' : 'm (비가역, GTP)', (xs[1] + bw + xs[2]) / 2, ly, T.figInk, 'center', false, 11);
       arrow(xs[2] + bw + 2, yb, xs[3] - 4, yb, T.figInk, 1.6);
-      txt(st.pr ? '교정 통과' : '(교정 꺼짐)', (xs[2] + bw + xs[3]) / 2, yb - 12, T.figInk, 'center', false, 11);
+      txt(st.pr ? (stk ? '교정' : '교정 통과') : (stk ? '(꺼짐)' : '(교정 꺼짐)'), (xs[2] + bw + xs[3]) / 2, ly, T.figInk, 'center', false, 11);
       var yd = fh - 18;
       txt('해리 (초기 선택)', xs[1] + bw / 2, yd + 4, T.figMuted, 'center', false, 11);
       txt('버림 (GTP 소비)', xs[2] + bw / 2, yd + 4, T.figAmber, 'center', false, 11);
