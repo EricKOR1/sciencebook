@@ -148,13 +148,14 @@ Sims.register('mj-dipeptide-ramachandran', {
     var ER = { C: 0.36, N: 0.34, O: 0.34, H: 0.22 };
     var center = [0, 0, 0];
     var sc = api.scene3d({
-      yaw: 0.35, pitch: 0.25, dist: 14, scale: 0.105, label: 'Ac-X-NHMe 이펩타이드 공-막대 모형과 충돌하는 원자쌍',
-      aspect: function (w) { return w < 560 ? 0.85 : 0.46; },
+      yaw: 0.0, pitch: 0.3, dist: 22, scale: 0.12, label: 'Ac-X-NHMe 이펩타이드 공-막대 모형과 충돌하는 원자쌍',
+      aspect: function (w) { return w < 560 ? 0.8 : 0.5; },
       draw: function (g, T) {
         var d = dipeptide(st.phi, st.psi, st.kind), at = d.atoms, J = judgeNow();
-        // 가운데 Cα 를 원점에, N1→Cα1 축을 고정 틀로
-        var o = at[5][2];
-        var P = at.map(function (a) { return vsub(a[2], o); });
+        // 가운데 잔기에 고정한 틀: x = N(1)→C(1), y = 그 가운데에서 Cα(1) 쪽. φ 는 왼쪽, ψ 는 오른쪽 토막을 돌린다
+        var n1 = at[3][2], c1 = at[8][2], mid = vmul(vadd(n1, c1), 0.5);
+        var ex = vnorm(vsub(c1, n1)), ey = vsub(at[5][2], mid); ey = vnorm(vsub(ey, vmul(ex, vdot(ey, ex)))); var ez = vcross(ex, ey);
+        var P = at.map(function (a) { var q = vsub(a[2], mid); return [vdot(q, ex), vdot(q, ey) - 0.4, vdot(q, ez)]; });
         d.bonds.forEach(function (b) { g.line(P[b[0]], P[b[1]], T.figInk, { width: 3 }); });
         if (st.kind === 'Pro') {   // 고리: Cα1–Cβ–Cγ–Cδ–N1 (Cγ 는 엔벨로프 어림)
           var cb = P[7], cd = P[4], mid = vmul(vadd(cb, cd), 0.5), out = vnorm(vsub(mid, vmul(vadd(P[3], P[5]), 0.5)));
@@ -170,7 +171,7 @@ Sims.register('mj-dipeptide-ramachandran', {
           g.sphere(P[i], ER[a[1]], col, { outline: true });
         });
         J.bad.forEach(function (b) {
-          [b.i, b.j].forEach(function (i) { g.sphere(P[i], b.ol / 2 + 0.25, T.figRed, { alpha: b.hard ? 0.38 : 0.2, flat: true }); });
+          [b.i, b.j].forEach(function (i) { g.sphere(P[i], 0.85, T.figRed, { alpha: b.hard ? 0.38 : 0.2, flat: true }); });
           g.line(P[b.i], P[b.j], T.figRed, { width: 2, dash: [4, 3] });
         });
         [[1, 'C'], [3, 'N'], [5, 'Cα'], [8, 'C'], [10, 'N']].forEach(function (q) { g.text(vadd(P[q[0]], [0, -0.62, 0]), q[1], { size: 11, color: T.figMuted }); });
