@@ -18,7 +18,7 @@ Sims.register('mj-beta-oxidation-ledger', {
       return api.button(p[0], function () { setPreset(p); }, { toggle: true, pressed: p[0] === '팔미트산 16:0', parent: gP });
     });
     var sN = api.slider({ id: 'mj-beta-oxidation-ledger-n', label: '탄소 수', min: 4, max: 26, step: 1, value: st.n,
-      format: function (v) { return 'C' + v; }, onInput: function (v) { st.n = v; clean(); mark(); draw(); } });
+      format: function (v) { return 'C' + v; }, onInput: function (v) { st.n = v; mark(); draw(); } });
     var gD = api.group();
     var lab = document.createElement('label'); lab.textContent = 'cis 이중 결합 Δ 번호(쉼표로) ';
     var inp = document.createElement('input'); inp.type = 'text'; inp.id = 'mj-beta-oxidation-ledger-delta'; inp.size = 18;
@@ -36,7 +36,6 @@ Sims.register('mj-beta-oxidation-ledger', {
       a.sort(function (x, y) { return x - y; }).forEach(function (k) { if (out.indexOf(k) < 0) out.push(k); });
       return out;
     }
-    function clean() { st.d = st.d.filter(function (k) { return k >= 3 && k <= st.n - 1; }); }
     function setPreset(p) { st.n = p[1]; st.d = p[2].slice(); sN.set(p[1]); inp.value = p[2].join(', '); st.perox = false; bPx.setAttribute('aria-pressed', 'false'); mark(); draw(); }
     function mark() {
       var key = st.n + ':' + st.d.join(',');
@@ -102,7 +101,6 @@ Sims.register('mj-beta-oxidation-ledger', {
       box.innerHTML = h;
     }
     function draw() {
-      clean();
       var R = ledger(), T = api.tokens(), w = cv.w, h = cv.h;
       table(R);
       ctx.clearRect(0, 0, w, h);

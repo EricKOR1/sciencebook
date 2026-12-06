@@ -5,7 +5,7 @@ Sims.register('mj-glycolysis-energy-steps', {
     '위 막대는 반응 한 번의 ΔG이고, 색은 |ΔG| < 3 kJ/mol이면 초록(평형 근처), ΔG ≤ −10이면 빨강(비가역), ΔG ≥ +3이면 주황(이 농도에서는 역방향), 그 사이는 회색이다(0 < ΔG < 3은 평형 근처로 친다). ' +
     '아래 계단은 포도당 = 0에서 시작한 누적 G로, 6~10단계는 포도당 1분자당 두 번 일어나므로 두 배로 쌓았다(회색 점선: ΔG′°의 누적). ' +
     '농도는 M 단위로 Q에 넣고 물의 활동도는 1로 둔다. 1,3-BPG·3-PGA·2-PGA는 슬라이더 없이 프리셋 값(적혈구 0.001·0.12·0.030 mM)을 쓴다. ' +
-    '‘적혈구’ 프리셋은 원고 표의 세포 안 ΔG(−33.9, −2.9, −18.8, −0.4, +2.4, +0.5, +0.2, +0.8, +1.1, −22.7)를 재현하고, ‘모든 농도 1 M’은 ΔG′° 그 자체이다. ' +
+    '‘적혈구’ 프리셋은 원고 표의 세포 안 ΔG(−33.9, −2.9, −18.8, −0.4, +2.4, +0.5, +0.2, +0.8, +1.1, −22.7)를 재현하고(5단계는 계산값 +2.35가 화면에서 +2.3으로 반올림된다), ‘모든 농도 1 M’은 ΔG′° 그 자체이다. ' +
     '알돌레이스(4단계, 1분자 → 2분자)는 농도가 낮을수록 내리막이 되고, 1·3·10단계는 생리적 농도 범위에서 늘 크게 음수로 남는다.',
   init: function (api) {
     var RT = 2.58;
@@ -72,6 +72,9 @@ Sims.register('mj-glycolysis-energy-steps', {
       ctx.save(); ctx.translate(r.x + 12, (Tp + B) / 2); ctx.rotate(-Math.PI / 2); ctx.fillText(ylab, 0, 0); ctx.restore();
       return { L: L, R: R, Tp: Tp, B: B, sy: sy };
     }
+    function halo(T, t, x, y) {   // 점선·계단선 위에서도 숫자가 읽히게 바탕색 테두리를 두른다
+      ctx.save(); ctx.lineWidth = 3.5; ctx.lineJoin = 'round'; ctx.strokeStyle = T.figPanel; ctx.strokeText(t, x, y); ctx.restore(); ctx.fillText(t, x, y);
+    }
     function draw() {
       var T = api.tokens(), w = cv.w, h = cv.h, narrow = w < 640;
       ctx.clearRect(0, 0, w, h);
@@ -92,10 +95,10 @@ Sims.register('mj-glycolysis-energy-steps', {
         ctx.beginPath(); ctx.moveTo(x0 - 3, f.sy(DG0[i])); ctx.lineTo(x1 + 3, f.sy(DG0[i])); ctx.stroke(); ctx.setLineDash([]);
         ctx.font = '11px ' + T.fontMono; ctx.textAlign = 'center'; ctx.fillStyle = T.figInk;
         var lift = narrow && i % 2 ? 13 : 0;
-        ctx.fillText(narrow ? f1(g[i]).replace('+', '') : f1(g[i]), (x0 + x1) / 2, g[i] >= 0 ? y1 - 4 - lift : y1 + 12 + lift);
+        halo(T, narrow ? f1(g[i]).replace('+', '') : f1(g[i]), (x0 + x1) / 2, g[i] >= 0 ? y1 - 4 - lift : y1 + 12 + lift);
         ctx.font = (narrow ? '10px ' : '11px ') + T.fontBody; ctx.fillStyle = T.figMuted;
         ctx.fillText(String(i + 1), (x0 + x1) / 2, f.B + 13);
-        ctx.fillText(narrow ? SHORT[i] : NAMES[i].length > 6 ? SHORT[i] : NAMES[i], (x0 + x1) / 2, f.B + 26);
+        ctx.fillText(narrow ? SHORT[i] : NAMES[i].length > 6 ? SHORT[i] : NAMES[i], (x0 + x1) / 2, f.B + 26 + (narrow && i % 2 ? 11 : 0));
       }
       ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'right'; ctx.fillStyle = T.figMuted;
       ctx.fillText('점선 = ΔG′°', f.R - 4, f.Tp + 13);
@@ -131,8 +134,8 @@ Sims.register('mj-glycolysis-energy-steps', {
       for (i = 0; i <= n; i++) ctx.fillText(labs[i], f2.L + bw2 * (i + 0.5), f2.B + 13);
       ctx.fillText(narrow ? '단계(마지막 = 피루브산 2)' : '단계 (10단계 뒤 = 2 피루브산)', (f2.L + f2.R) / 2, f2.B + 27);
       ctx.font = '600 11px ' + T.fontMono; ctx.textAlign = 'right';
-      ctx.fillStyle = T.figBlue; ctx.fillText('끝 ' + f1(cum[n]), f2.R - 4, Math.min(f2.B - 6, f2.sy(cum[n]) + 16));
-      ctx.fillStyle = T.figMuted; ctx.fillText('ΔG′° 합 ' + f1(cum0[n]), f2.R - 4, Math.max(f2.Tp + 28, f2.sy(cum0[n]) - 8));
+      ctx.fillStyle = T.figBlue; halo(T, '끝 ' + f1(cum[n]), f2.R - 4, Math.min(f2.B - 6, f2.sy(cum[n]) + 16));
+      ctx.fillStyle = T.figMuted; halo(T, 'ΔG′° 합 ' + f1(cum0[n]), f2.R - 4, Math.max(f2.Tp + 28, f2.sy(cum0[n]) - 8));
       rTot.set(f1(cum[n]) + ' kJ/mol');
       rAld.set(f1(g[3]) + ' kJ/mol' + (g[3] < 0 ? ' (내리막)' : ' (오르막)'));
       var big = []; g.forEach(function (v, k) { if (v <= -10) big.push(k + 1); });
