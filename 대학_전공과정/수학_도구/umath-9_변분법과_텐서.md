@@ -1179,3 +1179,249 @@ $\nabla\times(\nabla\phi) = 0$과 $\nabla\cdot(\nabla\times\mathbf{A}) = 0$은 �
 **생각해 보기**
 1. $I_{zz}$가 다른 두 주값의 합과 같은 까닭은? (평면 물체의 수직축 정리)
 2. 세 주값이 모두 다르므로 물은 비대칭 팽이 분자이다. 이것이 물의 회전 스펙트럼을 복잡하게 만드는 까닭을 물리화학 「분자 분광학」에서 찾아보자.
+
+---
+
+## ✅ 개념 확인 문제
+
+### 기본
+
+**1.** 범함수 $J[y] = \displaystyle\int_0^1(y'^2 + 2y)\,dx$, $y(0) = y(1) = 0$의 극값 곡선을 구하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** $y = \tfrac12(x^2 - x)$
+
+$\partial F/\partial y = 2$, $\partial F/\partial y' = 2y'$이므로 $2 - 2y'' = 0$, $y'' = 1$. $y = \tfrac12x^2 + Bx + C$에 끝점 조건을 넣으면 $C = 0$, $B = -\tfrac12$이다.
+
+</details>
+
+**2.** 합 규약으로 다음을 간단히 하시오. (1) $\delta_{ij}A_iB_j$ (2) $\varepsilon_{ijk}\delta_{jk}$ (3) $\varepsilon_{ijk}\varepsilon_{ljk}$ (4) $\varepsilon_{ijk}A_iA_jB_k$
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $A_iB_i = \mathbf{A}\cdot\mathbf{B}$ (2) 0 (3) $2\delta_{il}$ (4) 0
+
+(2) $\varepsilon_{ijj} = 0$. (3) $\varepsilon\varepsilon$ 축약에서 $\delta_{jj}\delta_{kk}$꼴 대신 $\varepsilon_{jki}\varepsilon_{jkl} = 2\delta_{il}$. (4) $A_iA_j$는 $i$, $j$에 대칭이므로 $\varepsilon_{ijk}$와의 축약이 0, 곧 $\mathbf{A}\cdot(\mathbf{A}\times\mathbf{B}) = 0$이다.
+
+</details>
+
+**3.** 좌표축을 $z$축 둘레로 $60^\circ$ 돌렸다. (1) 옛 성분이 $(2, 0, 1)$인 벡터의 새 성분을 구하시오. (2) 길이가 보존됨을 확인하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $(1.00, -1.73, 1.00)$ (2) $\sqrt5$로 같다
+
+(1) $A'_1 = 2\cos60^\circ = 1$, $A'_2 = -2\sin60^\circ = -\sqrt3$, $A'_3 = 1$. (2) $1 + 3 + 1 = 5 = 4 + 0 + 1$.
+
+</details>
+
+**4.** 원통 좌표의 척도 인자를 써서 (1) $\nabla\cdot(s\,\hat{\mathbf{s}})$, (2) $\nabla\cdot\hat{\boldsymbol{\phi}}$, (3) $\nabla^2(\ln s)$ ($s > 0$)를 구하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) 2 (2) 0 (3) 0
+
+(1) $\frac{1}{s}\partial_s(s\cdot s) = 2$ (2) $\frac{1}{s}\partial_\phi(1) = 0$ (3) $\frac{1}{s}\partial_s(s\cdot\frac1s) = 0$. $\ln s$는 무한 직선 전하의 전위꼴로, 전하 없는 곳에서 라플라스 방정식을 만족한다.
+
+</details>
+
+**5.** 기준틀 S에서 두 사건이 시간 간격 $\Delta t = 2.0\ \mu\mathrm{s}$, 거리 $\Delta x = 900\ \mathrm{m}$만큼 떨어져 일어났다. (1) 불변 간격 $s^2$을 구하시오($c = 2.998\times10^8\ \mathrm{m/s}$). (2) 한 사건이 다른 사건의 원인이 될 수 있는가?
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $s^2 = -4.5\times10^5\ \mathrm{m^2}$ (2) 될 수 없다
+
+(1) $c\Delta t = 599.6\ \mathrm{m}$, $s^2 = 599.6^2 - 900^2 = -4.50\times10^5\ \mathrm{m^2}$. (2) $s^2 < 0$(공간꼴)이므로 빛조차 그 시간에 그 거리를 갈 수 없다. 어떤 기준틀에서는 두 사건이 동시이거나 순서가 뒤바뀐다.
+
+</details>
+
+### 응용
+
+**6.** 반지름 $4.0\ \mathrm{cm}$, 높이 $12\ \mathrm{cm}$인 원통 캔의 옆면 위에서, 개미가 바닥 가장자리의 한 점에서 꼭대기 가장자리의 반대편(방위각 $180^\circ$) 점까지 옆면만 따라 기어간다. (1) 경로를 $z(\phi)$로 놓아 길이 범함수를 세우고, 극값 곡선이 나선임을 보이시오. (2) 최단 경로의 길이를 구하시오.
+
+<!-- 그림 요청: 반지름 4.0 cm, 높이 12 cm 원통 캔의 투시도. 바닥 가장자리의 점 A와, 꼭대기 가장자리에서 방위각이 180° 떨어진 반대편의 점 B를 표시하고 원통 좌표 φ, z의 방향을 화살표로 표시한다. 경로는 그리지 않는다. -->
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) 풀이 참고 (2) 약 17.4 cm
+
+(1) $ds^2 = R^2d\phi^2 + dz^2$이므로 $\ell = \int\sqrt{R^2 + z'^2}\,d\phi$. $F$에 $z$가 없어 $z'/\sqrt{R^2 + z'^2}$이 일정, 곧 $z'$이 일정하다. $z = k\phi$ — 나선이다.
+(2) 옆면을 펼치면 나선은 가로 $\pi R = 12.57\ \mathrm{cm}$, 세로 $12\ \mathrm{cm}$인 직각삼각형의 빗변이다. $\ell = \sqrt{12^2 + 12.57^2} = 17.4\ \mathrm{cm}$. 원통은 펼쳐도 길이가 변하지 않는 곡면이라 측지선이 펼친 평면의 직선이 된다.
+
+</details>
+
+**7.** 길이 $100\ \mathrm{m}$인 울타리와 곧은 담장으로 가장 넓은 땅을 둘러싸려 한다(담장 쪽에는 울타리가 필요 없다). (1) 변분으로 울타리 모양을 정하고 넓이를 구하시오. (2) $25\ \mathrm{m}\times50\ \mathrm{m}$ 직사각형과 비교하고, 라그랑주 승수의 값을 해석하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) 반원, 약 $1.59\times10^3\ \mathrm{m^2}$ (2) 직사각형 $1250\ \mathrm{m^2}$보다 27 % 넓다, $\lambda = 31.8\ \mathrm{m}$
+
+(1) ③의 등주 문제와 같은 $H = y - \lambda\sqrt{1 + y'^2}$이므로 울타리는 원호이다. 담장에 대칭으로 비추면 둘레 $200\ \mathrm{m}$의 닫힌 곡선이 되어 원이 최적이므로, 울타리는 담장에 중심을 둔 반원이다. $\pi\rho = 100$에서 $\rho = 31.8\ \mathrm{m}$, $A = \tfrac12\pi\rho^2 = \ell^2/2\pi = 1.59\times10^3\ \mathrm{m^2}$.
+(2) $\lambda = \rho = 31.8\ \mathrm{m}$. $dA/d\ell = \ell/\pi = 31.8\ \mathrm{m}$이므로, 울타리를 1 m 늘리면 넓이가 약 $32\ \mathrm{m^2}$ 는다.
+
+</details>
+
+**8.** 질량 $0.50\ \mathrm{kg}$인 두 질점이 가벼운 막대 양 끝 $\pm(0.20, 0, 0.10)\ \mathrm{m}$에 붙어 있고, 막대 가운데가 원점이다. (1) 관성 텐서를 구하시오. (2) $z$축 둘레로 $\omega = 5.0\ \mathrm{rad/s}$로 돌릴 때 $\mathbf{L}$과, $\mathbf{L}$이 회전축과 이루는 각을 구하시오. (3) 주 관성 모멘트와 주축을 구하시오.
+
+<!-- 그림 요청: 원점을 중심으로 하는 가벼운 막대의 양 끝 (0.20, 0, 0.10) m와 (−0.20, 0, −0.10) m에 질량 0.50 kg인 공 두 개가 달린 아령. x, y, z축을 그리고 막대가 xz 평면 안에서 x축과 비스듬함을 보이며, z축 둘레의 회전 화살표 ω를 표시한다. L 벡터는 그리지 않는다. -->
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $\mathsf{I} = \begin{pmatrix}0.010 & 0 & -0.020 \\ 0 & 0.050 & 0 \\ -0.020 & 0 & 0.040\end{pmatrix}\ \mathrm{kg\cdot m^2}$ (2) $\mathbf{L} = (-0.10, 0, 0.20)\ \mathrm{kg\cdot m^2/s}$, $27^\circ$ (3) 막대 방향 0, 그에 수직인 모든 방향 $0.050\ \mathrm{kg\cdot m^2}$
+
+(1) $r^2 = 0.050\ \mathrm{m^2}$, 두 질점이 같은 기여를 한다. $I_{11} = 2(0.5)(0.050 - 0.040) = 0.010$, $I_{22} = 2(0.5)(0.050) = 0.050$, $I_{33} = 2(0.5)(0.050 - 0.010) = 0.040$, $I_{13} = -2(0.5)(0.20)(0.10) = -0.020$.
+(2) $\mathbf{L} = 5.0\times(-0.020, 0, 0.040)$. $\cos\theta = 0.20/\sqrt{0.01 + 0.04} = 0.894$, $\theta = 26.6^\circ$.
+(3) 막대 위 질점들은 막대 방향 $(2, 0, 1)/\sqrt5$에 대해 관성 모멘트가 0이고, 막대에 수직인 축에 대해서는 $2m\lvert\mathbf{r}\rvert^2 = 0.050$이다. 축벡터의 고유값 계산($\det = 0$, 대각합 $0.10 = 0 + 0.05 + 0.05$)과 맞는다.
+
+</details>
+
+**9.** (1) 무한 직선 전하의 전기장 $\mathbf{E} = \dfrac{\lambda}{2\pi\varepsilon_0s}\hat{\mathbf{s}}$ ($s > 0$)와 (2) 전하 밀도 $\rho$가 균일한 무한 원통 안의 장 $\mathbf{E} = \dfrac{\rho s}{2\varepsilon_0}\hat{\mathbf{s}}$의 발산과 회전을 원통 좌표로 구하고, 가우스 법칙 $\nabla\cdot\mathbf{E} = \rho/\varepsilon_0$과 비교하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $\nabla\cdot\mathbf{E} = 0$, $\nabla\times\mathbf{E} = 0$ (2) $\nabla\cdot\mathbf{E} = \rho/\varepsilon_0$, $\nabla\times\mathbf{E} = 0$
+
+(1) $\frac1s\partial_s\!\left(s\cdot\frac{\lambda}{2\pi\varepsilon_0s}\right) = 0$ — 전하가 없는 곳이다. (2) $\frac1s\partial_s\!\left(\frac{\rho s^2}{2\varepsilon_0}\right) = \frac{\rho}{\varepsilon_0}$로 가우스 법칙과 일치한다. 두 경우 모두 $E_s$만 있고 $s$에만 의존하므로 회전 공식의 모든 항이 0이다.
+
+</details>
+
+### 융합·서술형
+
+**10. [지구과학 연계 — 단층과 유발 지진]** 어느 지역의 수평면 안 주 변형력이 $\sigma_1 = -100\ \mathrm{MPa}$($x$ 방향), $\sigma_2 = -40\ \mathrm{MPa}$($y$ 방향)이다(누름이 음). 연직 단층면의 법선이 $x$축과 각 $\theta$를 이룬다. 단층은 $\lvert\tau\rvert > \mu\lvert\sigma_n\rvert$일 때 미끄러지며, 마찰 계수는 $\mu = 0.6$이다. (1) $\theta = 30^\circ$인 면의 $\sigma_n$, $\tau$를 구하고 미끄러지는지 판단하시오. (2) $\lvert\tau/\sigma_n\rvert$가 최대인 $\theta$와 그 값을 구하시오. (3) 지하에 물을 주입해 공극 압력 $p = 20\ \mathrm{MPa}$가 생기면 유효 변형력이 $\sigma_i + p$가 된다. 단층이 미끄러질 수 있는지 판단하고, 유체 주입이 지진을 일으킬 수 있는 까닭을 서술하시오.
+
+<!-- 그림 요청: 수평면을 위에서 본 정사각형 암석 요소. x 방향 두 면에 크기 100 MPa의 누르는 화살표 σ₁, y 방향 두 면에 40 MPa의 누르는 화살표 σ₂. 요소를 가로지르는 연직 단층면(직선)과 그 법선 n̂을 그리고 n̂과 x축 사이의 각 θ를 표시한다. 법선·전단 성분의 값은 적지 않는다. -->
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $\sigma_n = -85\ \mathrm{MPa}$, $\lvert\tau\rvert = 26\ \mathrm{MPa}$, 비 0.31 — 미끄러지지 않는다 (2) $\theta = 57.7^\circ$, 0.47 (3) 최대 비 0.75 > 0.6 — 미끄러질 수 있다
+
+(1) $\hat{\mathbf{n}} = (\cos\theta, \sin\theta)$이므로 $\sigma_n = \sigma_1\cos^2\theta + \sigma_2\sin^2\theta = -75 - 10 = -85\ \mathrm{MPa}$, $\lvert\tau\rvert = \lvert\sigma_1 - \sigma_2\rvert\sin\theta\cos\theta = 60\times0.433 = 26.0\ \mathrm{MPa}$. $26.0/85 = 0.31 < 0.6$.
+(2) $a = 100$, $b = 40$, $t = \tan\theta$로 두면 비는 $(a - b)t/(a + bt^2)$이고, $t = \sqrt{a/b}$에서 최대 $\dfrac{a - b}{2\sqrt{ab}} = \dfrac{60}{2\sqrt{4000}} = 0.47$. $\theta = \arctan\sqrt{2.5} = 57.7^\circ$. 어느 면도 $0.6$에 못 미쳐 단층은 안정하다.
+(3) **예시 답안** 유효 주 변형력은 $-80$, $-20\ \mathrm{MPa}$가 되어 최대 비가 $\dfrac{60}{2\sqrt{1600}} = 0.75 > 0.6$이다($\theta = 63.4^\circ$ 근처의 면). 공극 압력은 전단 성분($\sigma_1 - \sigma_2$의 차이)은 그대로 두고 면을 누르는 힘만 줄여, 마찰로 붙잡혀 있던 단층을 미끄러지게 할 수 있다. 실제로 지열 발전·폐수 지하 주입 지역에서 유발 지진이 보고되는 까닭이 이것이며, 주입 전에 주 변형력의 크기와 방향, 단층의 방향을 텐서로 평가해야 한다.
+
+**채점 포인트** ① 견인력의 법선·전단 성분 공식 ② 비의 최댓값을 미분(또는 $\tan\theta$ 치환)으로 구함 ③ 공극 압력이 법선 성분만 줄인다는 해석 ④ 미끄러짐 판정과 유발 지진의 연결
+
+</details>
+
+**11. [물리 연계 — 홀 효과와 반대칭 전도도]** 자기장 $\mathbf{B} = B\hat{\mathbf{z}}$ 속에서 전하 $q$, 질량 $m$인 운반자가 운동 방정식 $m\dot{\mathbf{v}} = q(\mathbf{E} + \mathbf{v}\times\mathbf{B}) - m\mathbf{v}/\tau$를 따른다(드루드 모형). (1) 정상 상태에서 $xy$ 평면의 전도도 텐서가 $\sigma = \dfrac{\sigma_0}{1 + b^2}\begin{pmatrix}1 & b \\ -b & 1\end{pmatrix}$ ($\sigma_0 = nq^2\tau/m$, $b = qB\tau/m$)임을 보이시오. (2) 이 텐서를 대칭·반대칭 부분으로 나누고, 반대칭 부분이 만드는 전류를 벡터곱으로 쓰시오. (3) 반대칭 부분이 줄 가열에 기여하지 않는 까닭과, 반대칭 성분이 자기장(축벡터)과 짝을 이루는 까닭을 서술하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) 풀이 참고 (2) $\mathbf{J}_\text{반대칭} = \dfrac{\sigma_0b}{1 + b^2}\,\mathbf{E}\times\hat{\mathbf{z}}$ (3) 서술
+
+(1) $\dot{\mathbf{v}} = 0$이면 $\mathbf{v} = \mu(\mathbf{E} + \mathbf{v}\times\mathbf{B})$ ($\mu = q\tau/m$). 성분으로 $v_x - bv_y = \mu E_x$, $bv_x + v_y = \mu E_y$이고, 풀면 $v_x = \mu(E_x + bE_y)/(1 + b^2)$, $v_y = \mu(E_y - bE_x)/(1 + b^2)$. $\mathbf{J} = nq\mathbf{v}$에서 주어진 텐서를 얻는다.
+(2) 대칭 부분 $\dfrac{\sigma_0}{1 + b^2}\delta_{ij}$, 반대칭 부분 $\dfrac{\sigma_0b}{1 + b^2}\begin{pmatrix}0 & 1 \\ -1 & 0\end{pmatrix}$. 반대칭 부분이 만드는 전류는 $\dfrac{\sigma_0b}{1 + b^2}(E_y, -E_x) = \dfrac{\sigma_0b}{1 + b^2}\,\mathbf{E}\times\hat{\mathbf{z}}$로 전기장에 수직이다(⑥의 $A_{ij}a_j = (\mathbf{w}\times\mathbf{a})_i$).
+(3) **예시 답안** 줄 가열 $\mathbf{J}\cdot\mathbf{E} = \sigma_{ij}E_iE_j$에서 $E_iE_j$는 대칭이므로 반대칭 부분과의 축약은 0이다. 곧 홀 전류는 전기장에 수직이라 일을 하지 않는다. 반대칭 2계 텐서는 3차원에서 축벡터 하나와 같으므로, 등방 물질에 반대칭 성분이 생기려면 방향을 정해 주는 축벡터가 필요하며 그것이 $\mathbf{B}$이다. $b \propto B$이므로 $B \to -B$이면 반대칭 부분의 부호가 바뀐다(대칭 부분은 $B^2$에만 의존한다). 이 반대칭 부분이 홀 전압을 만들고, $b$의 부호로 운반자 전하의 부호(전자·양공)를 알 수 있다.
+
+**채점 포인트** ① 정상 상태 연립 방정식 풀이 ② 대칭·반대칭 분해와 벡터곱 표현 ③ 대칭–반대칭 축약 0으로 줄 가열 논증 ④ 반대칭 텐서–축벡터 대응과 $B$ 부호 의존성
+
+</details>
+
+### 실력 다지기
+
+**12.** 반지름 $R = 5.0\ \mathrm{cm}$인 두 고리 사이에 비누막(현수면 $r = c\cosh(z/c)$)을 만들고 고리 사이 거리 $2h$를 천천히 늘린다. (1) 함수 $\cosh u/u$의 최솟값 1.509($u = 1.200$)를 이용해 막이 존재할 수 있는 최대 거리를 구하시오. (2) $2h = 6.0\ \mathrm{cm}$일 때 안정한 막의 $c$를 구하고(수치로 $c$ 두 개는 3.73 cm, 1.76 cm), 그 넓이를 원판 두 장의 넓이와 비교해 해석하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) 약 6.6 cm (2) $c = 3.73\ \mathrm{cm}$, 넓이 약 $175\ \mathrm{cm^2}$ > 원판 $157\ \mathrm{cm^2}$
+
+(1) $R = c\cosh(h/c)$에서 $R/h = \cosh u/u \ge 1.509$이므로 $h \le R/1.509 = 3.31\ \mathrm{cm}$, $2h \le 6.6\ \mathrm{cm}$.
+(2) 허리가 굵은 $c = 3.73\ \mathrm{cm}$가 안정한 쪽이다(예제 3). $A = \pi c[2h + c\sinh(2h/c)] = 175\ \mathrm{cm^2}$, 원판 두 장 $2\pi R^2 = 157\ \mathrm{cm^2}$. 현수면이 넓이의 **국소** 극소이지만 전체 최소는 아니다. 막은 작은 흔들림에는 버티지만, 큰 교란을 받으면 넓이가 더 작은 원판 두 장으로 갈라질 수 있는 준안정 상태이다.
+
+</details>
+
+**13. [자료 해석]** 이방성 결정 판의 $xy$ 평면 전도도를 재려고, 판 위에서 방향 $\theta$로 전기장을 걸고 그 방향의 전류 성분 $\sigma(\theta) = \hat{\mathbf{n}}\cdot\sigma\hat{\mathbf{n}}$을 쟀다(단위 $10^4\ \mathrm{S/m}$).
+
+| $\theta$ | $0^\circ$ | $45^\circ$ | $90^\circ$ |
+|---|---|---|---|
+| $\sigma(\theta)$ | 3.0 | 3.0 | 2.0 |
+
+(1) $\sigma(\theta) = \sigma_{xx}\cos^2\theta + \sigma_{yy}\sin^2\theta + 2\sigma_{xy}\sin\theta\cos\theta$임을 보이고 $\sigma_{xx}$, $\sigma_{yy}$, $\sigma_{xy}$를 구하시오. (2) 주 전도도와 주축의 방향을 구하시오.
+
+<!-- 그림 요청: 정사각형 결정 판을 위에서 본 모습. x, y축과 판 위에 θ = 0°, 45°, 90° 방향으로 그은 측정 방향 화살표 세 개(각각 전기장 E의 방향)를 그리고, 각 화살표 옆에 θ 값만 적는다. 주축은 그리지 않는다. -->
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $\sigma_{xx} = 3.0$, $\sigma_{yy} = 2.0$, $\sigma_{xy} = 0.50$ (2) $3.21$, $1.79\ (\times10^4\ \mathrm{S/m})$, 큰 값의 주축은 $x$축에서 $22.5^\circ$
+
+(1) $\hat{\mathbf{n}} = (\cos\theta, \sin\theta)$를 $n_i\sigma_{ij}n_j$에 넣으면 주어진 식이다(대칭 텐서). $\theta = 0$, $90^\circ$에서 $\sigma_{xx}$, $\sigma_{yy}$를, $45^\circ$에서 $\tfrac12(3.0 + 2.0) + \sigma_{xy} = 3.0$으로 $\sigma_{xy} = 0.50$을 얻는다.
+(2) 모어 원의 중심 2.5, 반지름 $\sqrt{0.5^2 + 0.5^2} = 0.707$이므로 주값 $3.21$, $1.79$. $\tan2\theta_\mathrm{p} = 2(0.5)/(3.0 - 2.0) = 1$, $\theta_\mathrm{p} = 22.5^\circ$. 세 방향의 측정만으로 2차원 대칭 텐서(독립 성분 3개)가 완전히 정해진다.
+
+</details>
+
+**14.** (1) 지표 표기로 $\nabla\cdot(\mathbf{A}\times\mathbf{B}) = \mathbf{B}\cdot(\nabla\times\mathbf{A}) - \mathbf{A}\cdot(\nabla\times\mathbf{B})$를 증명하시오. (2) 이 항등식에 진공의 패러데이 법칙 $\nabla\times\mathbf{E} = -\partial_t\mathbf{B}$와 앙페르–맥스웰 법칙 $\nabla\times\mathbf{B} = \mu_0\mathbf{J} + \mu_0\varepsilon_0\partial_t\mathbf{E}$를 넣어 $\nabla\cdot(\mathbf{E}\times\mathbf{B})/\mu_0$를 정리하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) 풀이 참고 (2) $\dfrac{1}{\mu_0}\nabla\cdot(\mathbf{E}\times\mathbf{B}) = -\dfrac{\partial}{\partial t}\left(\dfrac{\varepsilon_0E^2}{2} + \dfrac{B^2}{2\mu_0}\right) - \mathbf{J}\cdot\mathbf{E}$
+
+(1) $\partial_i(\varepsilon_{ijk}A_jB_k) = \varepsilon_{ijk}(\partial_iA_j)B_k + \varepsilon_{ijk}A_j(\partial_iB_k)$. 첫 항은 $B_k\varepsilon_{kij}\partial_iA_j = \mathbf{B}\cdot(\nabla\times\mathbf{A})$, 둘째 항은 $\varepsilon_{ijk} = -\varepsilon_{jik}$이므로 $-A_j\varepsilon_{jik}\partial_iB_k = -\mathbf{A}\cdot(\nabla\times\mathbf{B})$.
+(2) $\mathbf{B}\cdot(\nabla\times\mathbf{E}) = -\mathbf{B}\cdot\partial_t\mathbf{B} = -\partial_t(B^2/2)$, $\mathbf{E}\cdot(\nabla\times\mathbf{B}) = \mu_0\mathbf{J}\cdot\mathbf{E} + \mu_0\varepsilon_0\partial_t(E^2/2)$. 빼고 $\mu_0$로 나누면 정답의 식이다. 이것이 에너지 보존을 나타내는 포인팅 정리이며, 그 물리적 해석은 전자기학 「전자기장의 보존 법칙」에서 다룬다.
+
+</details>
+
+**15.** 우주선 A가 지구에 대해 $0.60c$로, 우주선 B가 A에 대해 같은 방향으로 $0.60c$로 움직인다. (1) 두 변환의 신속도를 더해 지구에 대한 B의 속력을 구하시오. (2) 상대론적 속도 덧셈 $\dfrac{u + v}{1 + uv/c^2}$와 비교하시오. (3) 신속도는 더해지는데 속력은 더해지지 않는 까닭을 회전과 견주어 설명하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $15c/17 = 0.882c$ (2) 같다 (3) 서술
+
+(1) $\varphi = \ln2$씩이므로 합 $2\ln2 = \ln4$. $\beta = \tanh(\ln4) = \dfrac{4 - 1/4}{4 + 1/4} = \dfrac{15}{17} = 0.882$.
+(2) $1.20/1.36 = 0.882$로 같다. $\tanh$의 덧셈 정리 $\tanh(\varphi_1 + \varphi_2) = \dfrac{\tanh\varphi_1 + \tanh\varphi_2}{1 + \tanh\varphi_1\tanh\varphi_2}$가 곧 속도 덧셈 공식이다.
+(3) 같은 축 둘레의 두 회전은 각이 더해지지만 기울기 $\tan\theta$는 더해지지 않는다. 로런츠 변환은 신속도에 대한 '쌍곡선 회전'이므로 신속도가 더해지고, 속력 $\beta = \tanh\varphi$는 $\varphi$가 아무리 커도 1을 넘지 못한다.
+
+</details>
+
+### 도전
+
+**16. [유도 — 구속 조건이 있는 변분과 양자역학]** 길이 $L$인 상자에서 $\psi(0) = \psi(L) = 0$인 실함수 $\psi$에 대해, 규격화 구속 $\int_0^L\psi^2dx = 1$ 아래 범함수 $J[\psi] = \int_0^L\psi'^2dx$를 최소로 하려 한다. (1) 라그랑주 승수 $\lambda$로 $\psi'' + \lambda\psi = 0$을 유도하고, 가능한 $\lambda$ 가운데 $J$의 최솟값과 그 함수를 구하시오. (2) 시험 함수 $\psi = x(L - x)$(규격화 전)에 대해 레일리 몫 $\int\psi'^2dx/\int\psi^2dx$를 계산해 (1)과 비교하시오. (3) $\hbar^2/2m$을 곱하면 $J$가 운동 에너지의 기댓값이 됨을 이용해, 길이 1.0 nm인 상자 속 전자의 바닥 상태 에너지($0.376\ \mathrm{eV}$)를 (2)의 시험 함수가 몇 eV로 어림하는지 구하고, 그 결과가 늘 정확한 값보다 큰 까닭을 서술하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $J_\text{min} = \pi^2/L^2$, $\psi = \sqrt{2/L}\sin(\pi x/L)$ (2) $10/L^2$ (1.3 % 큼) (3) 0.381 eV
+
+(1) $H = \psi'^2 - \lambda\psi^2$에서 $-2\lambda\psi - 2\psi'' = 0$. 경계 조건으로 $\lambda_n = (n\pi/L)^2$, $\psi_n \propto \sin(n\pi x/L)$. 이 해에서 부분 적분하면 $J = \int\psi'^2 = -\int\psi\psi'' = \lambda\int\psi^2 = \lambda$이므로 승수가 곧 $J$의 값이고, 최솟값은 $n = 1$의 $\pi^2/L^2$이다.
+(2) $\int_0^L(L - 2x)^2dx = L^3/3$, $\int_0^Lx^2(L - x)^2dx = L^5/30$. 몫 $= 10/L^2 = 1.013\,\pi^2/L^2$.
+(3) $E \approx 0.376\times10/\pi^2 = 0.381\ \mathrm{eV}$. **예시 답안** 임의의 시험 함수는 고유 함수들의 겹침 $\sum c_n\psi_n$으로 쓸 수 있고, 그 몫은 $\sum\lvert c_n\rvert^2\lambda_n/\sum\lvert c_n\rvert^2$이다. 모든 $\lambda_n \ge \lambda_1$이므로 몫은 언제나 $\lambda_1$ 이상이며, 시험 함수가 바닥 상태에 가까울수록(예제 1처럼 극값 근처에서 범함수가 평평하므로) 오차가 2차로 작아진다. 이것이 양자역학 변분 원리의 수학적 뿌리이다.
+
+**채점 포인트** ① 승수를 넣은 오일러–라그랑주 방정식 유도 ② 승수 = 고유값 = $J$의 값 확인 ③ 두 적분의 정확한 계산 ④ 고유 함수 전개로 상한임을 논증
+
+</details>
+
+**17. [오류 찾기]** 한 학생이 $\lvert\mathbf{A}\times\mathbf{B}\rvert^2 = A^2B^2 - (\mathbf{A}\cdot\mathbf{B})^2$을 다음과 같이 '증명'했다.
+
+> ㉠ $\lvert\mathbf{A}\times\mathbf{B}\rvert^2 = \varepsilon_{ijk}A_jB_k\,\varepsilon_{ijk}A_jB_k$
+> ㉡ $= (\delta_{jj}\delta_{kk} - \delta_{jk}\delta_{kj})A_jB_kA_jB_k$
+> ㉢ $= (9 - 3)A_jB_kA_jB_k = 6A^2B^2$
+
+(1) ㉠~㉢에서 잘못된 곳을 모두 찾고 이유를 쓰시오. (2) 올바른 증명을 쓰시오. (3) 결과를 써서 $\mathbf{L} = \mathbf{r}\times\mathbf{p}$에 대해 $L^2 = r^2p^2 - (\mathbf{r}\cdot\mathbf{p})^2$을 쓰고, 원운동에서 $L = rp$가 되는 조건을 설명하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) ㉠에서 가짜 지표를 다시 썼다, ㉡ ㉢은 그 결과 뜻이 없다 (2) 풀이 참고 (3) $\mathbf{r}\cdot\mathbf{p} = 0$
+
+(1) ㉠: 두 인수에 같은 이름의 가짜 지표 $j$, $k$를 써서 한 항에 같은 지표가 네 번 나온다. 두 번째 인수의 가짜 지표는 다른 이름($m$, $n$)이어야 한다. ㉡: $\varepsilon\varepsilon$ 축약 공식의 지표 배치를 맞추지 않고 대입했고, ㉢: $\delta_{jj}\delta_{kk} = 9$는 맞지만 남은 $A_jB_kA_jB_k$는 정의되지 않은 식이며 결과 $6A^2B^2$은 $\mathbf{A} \parallel \mathbf{B}$일 때도 0이 아니므로 틀렸음이 분명하다.
+(2) $\lvert\mathbf{A}\times\mathbf{B}\rvert^2 = \varepsilon_{ijk}A_jB_k\,\varepsilon_{imn}A_mB_n = (\delta_{jm}\delta_{kn} - \delta_{jn}\delta_{km})A_jB_kA_mB_n = A_jA_jB_kB_k - A_jB_jA_kB_k = A^2B^2 - (\mathbf{A}\cdot\mathbf{B})^2$.
+(3) $L^2 = r^2p^2 - (\mathbf{r}\cdot\mathbf{p})^2$. 원점을 중심으로 한 원운동에서는 속도가 늘 지름 방향에 수직이라 $\mathbf{r}\cdot\mathbf{p} = 0$이므로 $L = rp$이다. 지름 방향 운동량 $p_r = \mathbf{r}\cdot\mathbf{p}/r$이 있으면 $p^2 = p_r^2 + L^2/r^2$로 나뉘며, 이 분해가 중심력 문제의 유효 퍼텐셜 $L^2/2mr^2$의 출발점이다.
+
+**채점 포인트** ① 가짜 지표 중복의 오류 지적 ② 결과의 극한 점검($\mathbf{A} \parallel \mathbf{B}$)으로 모순 확인 ③ 지표를 새로 붙인 올바른 $\varepsilon\varepsilon$ 축약 ④ 각운동량에 적용하고 $p_r$ 분해 해석
+
+</details>

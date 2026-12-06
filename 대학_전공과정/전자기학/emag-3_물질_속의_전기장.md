@@ -1294,7 +1294,7 @@ $E = xk_\mathrm{B}T/p_0 = 1.80\times4.14\times10^{-21}/6.2\times10^{-30} = 1.2\t
 (1) $D = \lambda/2\pi s$, $V = \dfrac{\lambda}{2\pi\varepsilon_0}\left[\dfrac{\ln(c/a)}{\varepsilon_{r1}} + \dfrac{\ln(b/c)}{\varepsilon_{r2}}\right] = \dfrac{\lambda}{2\pi\varepsilon_0}(0.1733 + 0.3466)$. $\lambda = 10^4\times2\pi\varepsilon_0/0.5199 = 1.07\times10^{-6}\ \mathrm{C/m}$, $C/L = \lambda/V = 107\ \mathrm{pF/m}$.
 (2) 각 층 안쪽 면: $E_1(a) = \dfrac{\lambda}{2\pi\varepsilon_0\varepsilon_{r1}a} = 4.8\times10^6$, $E_2(c) = \dfrac{\lambda}{2\pi\varepsilon_0\varepsilon_{r2}c} = 4.8\times10^6\ \mathrm{V/m}$. $\varepsilon_{r1}a = \varepsilon_{r2}c$ 이어서 같다.
 (3) 층 1 바깥 면 $+P_1$, 층 2 안쪽 면 $-P_2$: $\sigma_b = \dfrac{\lambda}{2\pi c}\left[(1 - \tfrac{1}{4}) - (1 - \tfrac{1}{2})\right] = \dfrac{1.07\times10^{-6}}{2\pi\times0.002}\times0.25 = 2.1\times10^{-5}\ \mathrm{C/m^2}$. 경계를 지나며 $E$ 가 커지는 것($\varepsilon_0\Delta E_\perp = \sigma_b$)과 맞는다.
-(4) 한 가지 절연체만 쓰면 $E_\max = V/(a\ln(b/a)) = 7.2\ \mathrm{MV/m}$ ($\varepsilon_r$ 과 무관). 장이 센 안쪽에 유전율이 큰 층을 두어 장을 고르게 나누는 '등급 절연'이다.
+(4) 한 가지 절연체만 쓰면 $E_{\max} = V/(a\ln(b/a)) = 7.2\ \mathrm{MV/m}$ ($\varepsilon_r$ 과 무관). 장이 센 안쪽에 유전율이 큰 층을 두어 장을 고르게 나누는 '등급 절연'이다.
 
 </details>
 
