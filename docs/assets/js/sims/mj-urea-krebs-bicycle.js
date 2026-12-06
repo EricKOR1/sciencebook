@@ -96,8 +96,8 @@
       function wheels(T, x0, y0, w, h) {
         var L = R.last, s = R.s;
         var vert = w < 500, ROT = vert ? -90 : 0;
-        var r1 = vert ? Math.min((w - 170) / 2, (h - 120) / 3.72) : Math.min((w - 170) / 3.8, h * 0.3), r2 = r1 * 0.86;
-        var cx1 = vert ? x0 + w / 2 : x0 + 84 + r1, cy = vert ? y0 + 56 + r1 : y0 + h * 0.5;
+        var r1 = vert ? Math.min((w - 190) / 2, (h - 120) / 3.72) : Math.min((w - 170) / 3.8, h * 0.3), r2 = r1 * 0.86;
+        var cx1 = vert ? x0 + w / 2 : x0 + 84 + r1, cy = vert ? y0 + 66 + r1 : y0 + h * 0.5;
         var cx2 = vert ? cx1 : cx1 + r1 + r2 + 6, cy2 = vert ? cy + r1 + r2 + 6 : cy;
         ctx.save();
         // 바퀴 테두리와 톱니
@@ -122,7 +122,7 @@
           var lx = x + ca * (rr + 6), ly = y - sa * (rr + 6) + 4;
           ctx.textAlign = ca > 0.35 ? 'left' : ca < -0.35 ? 'right' : 'center';
           if (Math.abs(ca) <= 0.35) ly += sa > 0 ? -4 : 10;
-          ctx.fillText(lab + (sub ? ' ' + sub : ''), lx, ly);
+          if (vert && sub) { ctx.fillText(lab, lx, ly - 7); ctx.fillText(sub, lx, ly + 8); } else ctx.fillText(lab + (sub ? ' ' + sub : ''), lx, ly);
         }
         var P1 = function (deg, rr) { var a = (deg + ROT) * Math.PI / 180; return [cx1 + Math.cos(a) * (rr || r1), cy - Math.sin(a) * (rr || r1)]; };
         var P2 = function (deg) { var a = (deg + ROT) * Math.PI / 180; return [cx2 + Math.cos(a) * r2, cy2 - Math.sin(a) * r2]; };
@@ -143,10 +143,10 @@
         var pin = P1(180, r1 + 10);
         ctx.textAlign = 'center'; ctx.fillText('NH₄⁺ + HCO₃⁻ →', pin[0], pin[1] + 4);
         ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody;
-        ctx.fillText('CPS Ⅰ · 2 ATP', pin[0], pin[1] + 18);
+        ctx.fillText('CPS Ⅰ · 2 ATP', pin[0], pin[1] + (vert ? -12 : 18));
         var pu = P1(270, r1 + 36);
         ctx.fillStyle = T.figInk; ctx.font = '600 12px ' + T.fontBody; ctx.textAlign = 'right';
-        ctx.textAlign = 'center'; ctx.fillText('→ 요소 ' + f1(L.v5) + ' mmol/h', pu[0], pu[1] + 8);
+        if (vert) { ctx.textAlign = 'right'; ctx.fillText('← 요소', cx1 - r1 - 10, cy - 4); ctx.fillText(f1(L.v5) + ' mmol/h', cx1 - r1 - 10, cy + 12); } else { ctx.textAlign = 'center'; ctx.fillText('→ 요소 ' + f1(L.v5) + ' mmol/h', pu[0], pu[1] + 8); }
         ctx.fillStyle = u.ass < 0.5 ? T.figRed : T.figMuted; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'center';
         var pa = P1(90, r1 + 40);
         ctx.fillText('아르지니노석신산 합성 효소 ' + Math.round(u.ass * 100) + ' % · ATP → AMP', vert ? cx1 : pa[0] + r1 * 0.3, vert ? y0 + 14 : pa[1] - 6);
