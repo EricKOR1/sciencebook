@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" aria-labelledby="t-cmech-3-atwood d-cmech-3-atwood">
+  <title id="t-cmech-3-atwood">그림 고전역학 3-4 애트우드 기계와 이중 애트우드 기계</title>
+  <desc id="d-cmech-3-atwood">왼쪽: 천장에 고정된 반지름 R, 관성 모멘트 I 인 도르래에 m₁ 과 m₂ 가 걸려 있다. m₁ 이 x 만큼 내려가면 m₂ 는 x 만큼 올라가고 도르래는 x/R 만큼 돈다. 오른쪽(실력 문제 13): 고정 도르래 한쪽에 m₁, 다른 쪽에 가벼운 움직도르래가 걸리고 움직도르래에 m₂ 와 m₃ 가 매달린 이중 애트우드 기계. 좌표는 m₁ 이 내려간 거리 x 와 움직도르래에 대해 m₂ 가 내려간 거리 y 이다.</desc>
+  <style>
+    .cmech-3-at-ax{fill:none;stroke:var(--fig-ink);stroke-width:1.3}
+    .cmech-3-at-tk{fill:none;stroke:var(--fig-ink);stroke-width:1}
+    .cmech-3-at-gr{fill:none;stroke:var(--fig-line);stroke-width:0.7;stroke-dasharray:2 4}
+    .cmech-3-at-t{font-size:13px;fill:var(--fig-ink)}
+    .cmech-3-at-tb{font-size:14px;fill:var(--fig-ink);font-weight:600}
+    .cmech-3-at-m{font-size:13px;fill:var(--fig-muted)}
+    .cmech-3-at-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .cmech-3-at-blue{fill:var(--fig-blue)} .cmech-3-at-red{fill:var(--fig-red)} .cmech-3-at-green{fill:var(--fig-green)}
+    .cmech-3-at-amber{fill:var(--fig-amber)} .cmech-3-at-violet{fill:var(--fig-violet)} .cmech-3-at-teal{fill:var(--fig-teal)}
+    .cmech-3-at-ink{fill:var(--fig-ink)} .cmech-3-at-mut{fill:var(--fig-muted)}
+  </style>
+  <line x1="90.0" y1="34.0" x2="290.0" y2="34.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="93.0" y1="34.0" x2="87.4" y2="26.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="103.0" y1="34.0" x2="97.4" y2="26.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="113.0" y1="34.0" x2="107.4" y2="26.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="123.0" y1="34.0" x2="117.4" y2="26.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="133.0" y1="34.0" x2="127.4" y2="26.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="143.0" y1="34.0" x2="137.4" y2="26.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="153.0" y1="34.0" x2="147.4" y2="26.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="163.0" y1="34.0" x2="157.4" y2="26.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="173.0" y1="34.0" x2="167.4" y2="26.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="183.0" y1="34.0" x2="177.4" y2="26.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="193.0" y1="34.0" x2="187.4" y2="26.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="203.0" y1="34.0" x2="197.4" y2="26.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="213.0" y1="34.0" x2="207.4" y2="26.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="223.0" y1="34.0" x2="217.4" y2="26.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="233.0" y1="34.0" x2="227.4" y2="26.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="243.0" y1="34.0" x2="237.4" y2="26.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="253.0" y1="34.0" x2="247.4" y2="26.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="263.0" y1="34.0" x2="257.4" y2="26.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="273.0" y1="34.0" x2="267.4" y2="26.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="283.0" y1="34.0" x2="277.4" y2="26.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="190.0" y1="34.0" x2="190.0" y2="100.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round"/>
+  <circle cx="190.0" cy="100.0" r="42" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:2.2;stroke-linejoin:round"/>
+  <circle cx="190.0" cy="100.0" r="4" style="fill:var(--fig-ink);stroke:none;stroke-width:1.2;stroke-linejoin:round"/>
+  <line x1="190.0" y1="100.0" x2="224.7" y2="123.7" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2;stroke-linejoin:round;stroke-linecap:round"/>
+  <text x="212.0" y="122.0" text-anchor="middle" class="cmech-3-at-t"><tspan style="font-style:italic">R</tspan></text>
+  <text x="176.0" y="122.0" text-anchor="middle" class="cmech-3-at-t"><tspan style="font-style:italic">I</tspan></text>
+  <line x1="148.0" y1="100.0" x2="148.0" y2="222.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="232.0" y1="100.0" x2="232.0" y2="182.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round"/>
+  <rect x="121" y="222" width="54" height="54" style="fill:var(--fig-soft-blue);stroke:var(--fig-ink);stroke-width:1.5;stroke-linejoin:round"/>
+  <text x="148.0" y="255.0" text-anchor="middle" class="cmech-3-at-tb"><tspan style="font-style:italic">m</tspan><tspan style="font-size:72%" baseline-shift="sub">1</tspan></text>
+  <rect x="210" y="182" width="44" height="44" style="fill:var(--fig-soft-green);stroke:var(--fig-ink);stroke-width:1.5;stroke-linejoin:round"/>
+  <text x="232.0" y="210.0" text-anchor="middle" class="cmech-3-at-tb"><tspan style="font-style:italic">m</tspan><tspan style="font-size:72%" baseline-shift="sub">2</tspan></text>
+  <line x1="104.0" y1="226.0" x2="104.0" y2="264.8" style="stroke:var(--fig-blue);stroke-width:2.2;fill:none"/>
+  <path d="M104.0 272.0 L100.7 263.6 L107.3 263.6 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <text x="96.0" y="254.0" text-anchor="end" class="cmech-3-at-tb" style="fill:var(--fig-blue)"><tspan style="font-style:italic">x</tspan></text>
+  <line x1="272.0" y1="224.0" x2="272.0" y2="189.2" style="stroke:var(--fig-green);stroke-width:2.2;fill:none"/>
+  <path d="M272.0 182.0 L275.3 190.4 L268.7 190.4 Z" style="fill:var(--fig-green);stroke:none"/>
+  <text x="280.0" y="208.0" class="cmech-3-at-tb" style="fill:var(--fig-green)"><tspan style="font-style:italic">x</tspan></text>
+  <path d="M226.0 57.1 L224.0 55.5 L222.0 54.1 L219.9 52.7 L217.8 51.4 L215.6 50.2 L213.3 49.1 L211.0 48.1 L208.7 47.2 L206.3 46.4 L203.9 45.7 L201.4 45.2 L199.0 44.7 L196.5 44.4 L194.0 44.1 L191.5 44.0 L189.0 44.0 L186.5 44.1 L184.0 44.3 L181.5 44.6 L179.0 45.1 L176.6 45.6 L174.2 46.3 L171.8 47.0 L169.4 47.9 L167.1 48.9 L164.9 50.0 L162.7 51.1 L160.5 52.4 L158.4 53.8 L156.4 55.2 L154.4 56.8 L152.5 58.4 L150.7 60.1 L148.9 61.9 L147.3 63.8 L145.7 65.8 L144.2 67.8 L142.8 69.9" style="fill:none;stroke:var(--fig-red);stroke-width:2;stroke-linejoin:round;stroke-linecap:round"/>
+  <path d="M141.5 72.0 L143.2 63.2 L148.8 66.8 Z" style="fill:var(--fig-red);stroke:none"/>
+  <text x="142.0" y="48.0" text-anchor="end" class="cmech-3-at-tb cmech-3-at-halo" style="fill:var(--fig-red)"><tspan style="font-style:italic">x</tspan>/<tspan style="font-style:italic">R</tspan></text>
+  <text x="190.0" y="330.0" text-anchor="middle" class="cmech-3-at-m">도르래의 관성까지 넣은 애트우드 기계</text>
+  <line x1="370.0" y1="20.0" x2="370.0" y2="360.0" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="440.0" y1="34.0" x2="600.0" y2="34.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="443.0" y1="34.0" x2="437.4" y2="26.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="453.0" y1="34.0" x2="447.4" y2="26.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="463.0" y1="34.0" x2="457.4" y2="26.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="473.0" y1="34.0" x2="467.4" y2="26.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="483.0" y1="34.0" x2="477.4" y2="26.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="493.0" y1="34.0" x2="487.4" y2="26.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="503.0" y1="34.0" x2="497.4" y2="26.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="513.0" y1="34.0" x2="507.4" y2="26.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="523.0" y1="34.0" x2="517.4" y2="26.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="533.0" y1="34.0" x2="527.4" y2="26.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="543.0" y1="34.0" x2="537.4" y2="26.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="553.0" y1="34.0" x2="547.4" y2="26.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="563.0" y1="34.0" x2="557.4" y2="26.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="573.0" y1="34.0" x2="567.4" y2="26.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="583.0" y1="34.0" x2="577.4" y2="26.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="593.0" y1="34.0" x2="587.4" y2="26.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="520.0" y1="34.0" x2="520.0" y2="92.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round"/>
+  <circle cx="520.0" cy="92.0" r="46" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:2.2;stroke-linejoin:round"/>
+  <circle cx="520.0" cy="92.0" r="4" style="fill:var(--fig-ink);stroke:none;stroke-width:1.2;stroke-linejoin:round"/>
+  <text x="520.0" y="38.0" class="cmech-3-at-t"></text>
+  <line x1="474.0" y1="92.0" x2="474.0" y2="150.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round"/>
+  <rect x="450" y="150" width="48" height="48" style="fill:var(--fig-soft-blue);stroke:var(--fig-ink);stroke-width:1.5;stroke-linejoin:round"/>
+  <text x="474.0" y="180.0" text-anchor="middle" class="cmech-3-at-tb"><tspan style="font-style:italic">m</tspan><tspan style="font-size:72%" baseline-shift="sub">1</tspan></text>
+  <line x1="434.0" y1="154.0" x2="434.0" y2="188.8" style="stroke:var(--fig-blue);stroke-width:2.2;fill:none"/>
+  <path d="M434.0 196.0 L430.7 187.6 L437.3 187.6 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <text x="426.0" y="180.0" text-anchor="end" class="cmech-3-at-tb" style="fill:var(--fig-blue)"><tspan style="font-style:italic">x</tspan></text>
+  <line x1="566.0" y1="92.0" x2="566.0" y2="158.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round"/>
+  <path d="M558.0 158.0 L574.0 158.0 L566.0 196.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round"/>
+  <circle cx="566.0" cy="196.0" r="28" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.8;stroke-linejoin:round"/>
+  <circle cx="566.0" cy="196.0" r="3.5" style="fill:var(--fig-ink);stroke:none;stroke-width:1.2;stroke-linejoin:round"/>
+  <text x="602.0" y="192.0" class="cmech-3-at-m">가벼운</text>
+  <text x="602.0" y="209.0" class="cmech-3-at-m">움직도르래</text>
+  <line x1="538.0" y1="196.0" x2="538.0" y2="274.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="594.0" y1="196.0" x2="594.0" y2="290.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round"/>
+  <rect x="521" y="274" width="34" height="34" style="fill:var(--fig-soft-green);stroke:var(--fig-ink);stroke-width:1.5;stroke-linejoin:round"/>
+  <text x="538.0" y="296.0" text-anchor="middle" class="cmech-3-at-tb"><tspan style="font-style:italic">m</tspan><tspan style="font-size:72%" baseline-shift="sub">2</tspan></text>
+  <rect x="573" y="290" width="42" height="42" style="fill:var(--fig-soft-red);stroke:var(--fig-ink);stroke-width:1.5;stroke-linejoin:round"/>
+  <text x="594.0" y="316.0" text-anchor="middle" class="cmech-3-at-tb"><tspan style="font-style:italic">m</tspan><tspan style="font-size:72%" baseline-shift="sub">3</tspan></text>
+  <line x1="506.0" y1="278.0" x2="506.0" y2="312.8" style="stroke:var(--fig-violet);stroke-width:2.2;fill:none"/>
+  <path d="M506.0 320.0 L502.7 311.6 L509.3 311.6 Z" style="fill:var(--fig-violet);stroke:none"/>
+  <text x="498.0" y="304.0" text-anchor="end" class="cmech-3-at-tb" style="fill:var(--fig-violet)"><tspan style="font-style:italic">y</tspan></text>
+  <text x="640.0" y="350.0" text-anchor="end" class="cmech-3-at-m"><tspan style="font-style:italic">y</tspan>: 움직도르래에 대해 <tspan style="font-style:italic">m</tspan><tspan style="font-size:72%" baseline-shift="sub">2</tspan> 가 내려간 거리</text>
+</svg>

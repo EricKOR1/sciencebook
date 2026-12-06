@@ -31,7 +31,7 @@ Sims.register('mj-twin-signals', {
       if (st.tn >= W.T - 1e-9) st.tn = 0;
       st.end = false;
       if (api.reduced) { st.tn = Math.min(W.T, st.tn + W.T / 8); draw(); return; }
-      loop.play(); bP.textContent = '멈춤';
+      loop.play(); bP.textContent = '멈춤'; draw();
     }, { primary: true, parent: gp });
     api.button('처음으로', function () { loop.pause(); bP.textContent = '재생'; st.tn = 0; st.end = false; draw(); }, { parent: gp });
     api.button('끝으로', function () { loop.pause(); bP.textContent = '재생'; st.tn = W.T; draw(); }, { parent: gp });
@@ -155,7 +155,7 @@ Sims.register('mj-twin-signals', {
       }
       text('x (광년)', L.px + L.pw / 2, L.y0 + 32, T.figInk, 13, 'center');
       ctx.save(); ctx.translate(14, L.py + L.ph / 2); ctx.rotate(-Math.PI / 2); text('ct (년)', 0, 0, T.figInk, 13, 'center'); ctx.restore();
-      if (L.stretch > 1.01) text('가로 눈금 ×' + L.stretch.toFixed(1) + ' 확대 (빛 신호가 45°보다 눕는다)', L.px + 6, L.py + 16, T.figMuted, 12);
+      if (L.stretch > 1.01) text('가로 눈금 ×' + L.stretch.toFixed(1) + ' 확대 (빛 신호가 45°보다 눕는다)', L.px + L.pw - 6, L.y0 - 8, T.figMuted, 12, 'right');
       seg(st.D, 0, st.D, W.T, T.figAmber, 1.2, [4, 4]);
       text('별', X(st.D) + 4, L.py + 32, T.figAmber, 12);
       // 여행자의 생일마다 동시선 (지나간 것만, 옅게)
@@ -205,7 +205,7 @@ Sims.register('mj-twin-signals', {
         ctx.beginPath(); ctx.arc(X(0), Y(eNow), 5, 0, 2 * Math.PI); ctx.fillStyle = T.figViolet; ctx.fill();
         ctx.beginPath(); ctx.arc(X(xn), Y(tn), 6, 0, 2 * Math.PI); ctx.fillStyle = T.figRed; ctx.fill();
       }
-      text('지구', X(0) + 6, L.py + 16 + (L.stretch > 1.01 ? 16 : 0), T.figInk, 13, 'left', true);
+      text('지구', X(0) + 6, L.py + 16, T.figInk, 13, 'left', true);
       panel(tn, xn, eNow);
     }
     function panel(tn, xn, eNow) {

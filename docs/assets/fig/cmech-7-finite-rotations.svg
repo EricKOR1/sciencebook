@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" role="img" aria-labelledby="t-cmech-7-finite-rotations d-cmech-7-finite-rotations">
+  <title id="t-cmech-7-finite-rotations">그림 고전역학 7-1 유한 회전은 순서를 바꾸면 결과가 다르다</title>
+  <desc id="d-cmech-7-finite-rotations">앞표지에 A 가 적힌 책을 공간 축 x(오른쪽), y(안쪽), z(위) 둘레로 +90° 씩 두 번 돌린다. 윗줄은 x축 둘레 다음 y축 둘레, 아랫줄은 y축 둘레 다음 x축 둘레로 돌린 것이다. 마지막 자세가 달라 표지 A 가 윗줄에서는 앞쪽, 아랫줄에서는 오른쪽을 향한다.</desc>
+  <style>
+    .cm7fr-ax{stroke:var(--fig-ink);stroke-width:1.4;fill:none}
+    .cm7fr-thin{stroke:var(--fig-ink);stroke-width:1.1;fill:none}
+    .cm7fr-grid{stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:3 4;fill:none}
+    .cm7fr-dash{stroke:var(--fig-muted);stroke-width:1.3;stroke-dasharray:5 4;fill:none}
+    .cm7fr-t{font-size:14px;fill:var(--fig-ink)}
+    .cm7fr-tl{font-size:15px;fill:var(--fig-ink)}
+    .cm7fr-s{font-size:13px;fill:var(--fig-muted)}
+    .cm7fr-b{font-size:14px;fill:var(--fig-ink);font-weight:600}
+    .cm7fr-i{font-style:italic}
+    .cm7fr-bd{font-weight:700}
+    .cm7fr-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .cm7fr-tk{stroke:var(--fig-ink);stroke-width:1.2}
+    .cm7fr-cb{fill:var(--fig-blue)} .cm7fr-cr{fill:var(--fig-red)} .cm7fr-cg{fill:var(--fig-green)}
+    .cm7fr-ca{fill:var(--fig-amber)} .cm7fr-cv{fill:var(--fig-violet)} .cm7fr-ct{fill:var(--fig-teal)}
+    .cm7fr-ck{fill:var(--fig-ink)} .cm7fr-cm{fill:var(--fig-muted)}
+    .cm7fr-sb{stroke:var(--fig-blue)} .cm7fr-sr{stroke:var(--fig-red)} .cm7fr-sg{stroke:var(--fig-green)}
+    .cm7fr-sa{stroke:var(--fig-amber)} .cm7fr-sv{stroke:var(--fig-violet)} .cm7fr-st{stroke:var(--fig-teal)}
+    .cm7fr-sk{stroke:var(--fig-ink)} .cm7fr-sm{stroke:var(--fig-muted)} .cm7fr-sl{stroke:var(--fig-line)}
+  </style>
+  <text x="18" y="26" text-anchor="start" class="cm7fr-b">윗줄: x축 둘레로 먼저, 그다음 y축 둘레로</text>
+  <text x="18" y="268" text-anchor="start" class="cm7fr-b">아랫줄: 순서를 바꿈 — y축 둘레로 먼저, 그다음 x축 둘레로</text>
+  <path d="M108.6 176.9 L151 135.8 L151 120.6 L108.6 161.7 Z" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.4;stroke-linejoin:round"/>
+  <path d="M49 159.4 L108.6 176.9 L108.6 161.7 L49 144.2 Z" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.4;stroke-linejoin:round"/>
+  <path d="M49 144.2 L108.6 161.7 L151 120.6 L91.4 103.1 Z" style="fill:var(--fig-soft-blue);stroke:var(--fig-ink);stroke-width:1.4;stroke-linejoin:round"/>
+  <path d="M76.8 139 L111.2 121.5 L102 146.4" style="fill:none;stroke:var(--fig-blue);stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round"/>
+  <path d="M92 131.3 L106 135.4" style="fill:none;stroke:var(--fig-blue);stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round"/>
+  <line x1="8" y1="202" x2="25.4" y2="207.1" style="stroke:var(--fig-muted);stroke-width:1.4;fill:none;stroke-linecap:round"/>
+  <path d="M30.8 208.7 L23.8 209.5 L25.4 204.3 Z" style="fill:var(--fig-muted)"/>
+  <text x="39.4" y="215.7" text-anchor="middle" class="cm7fr-s cm7fr-i">x</text>
+  <line x1="8" y1="202" x2="16.5" y2="193.7" style="stroke:var(--fig-muted);stroke-width:1.4;fill:none;stroke-linecap:round"/>
+  <path d="M20.5 189.8 L17.8 196.3 L14 192.4 Z" style="fill:var(--fig-muted)"/>
+  <text x="27" y="188.1" text-anchor="middle" class="cm7fr-s cm7fr-i">y</text>
+  <line x1="8" y1="202" x2="8" y2="185.6" style="stroke:var(--fig-muted);stroke-width:1.4;fill:none;stroke-linecap:round"/>
+  <path d="M8 180 L10.7 186.5 L5.3 186.5 Z" style="fill:var(--fig-muted)"/>
+  <text x="8" y="175.5" text-anchor="middle" class="cm7fr-s cm7fr-i">z</text>
+  <text x="130" y="216" text-anchor="middle" class="cm7fr-s">처음</text>
+  <line x1="179.5" y1="136" x2="247.5" y2="136" style="stroke:var(--fig-ink);stroke-width:2;fill:none;stroke-linecap:round"/>
+  <path d="M255.5 136 L246.3 139.9 L246.3 132.1 Z" style="fill:var(--fig-ink)"/>
+  <text x="217.5" y="126" text-anchor="middle" class="cm7fr-t cm7fr-halo">x축 둘레 +90°</text>
+  <path d="M369.1 181.7 L369.1 107.3 L360.5 115.7 L360.5 190.2 Z" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.4;stroke-linejoin:round"/>
+  <path d="M309.5 89.8 L369.1 107.3 L360.5 115.7 L300.9 98.3 Z" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.4;stroke-linejoin:round"/>
+  <path d="M300.9 172.7 L360.5 190.2 L360.5 115.7 L300.9 98.3 Z" style="fill:var(--fig-soft-blue);stroke:var(--fig-ink);stroke-width:1.4;stroke-linejoin:round"/>
+  <path d="M318 159.1 L330.7 124.6 L343.3 166.5" style="fill:none;stroke:var(--fig-blue);stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round"/>
+  <path d="M323.7 143.8 L337.7 148" style="fill:none;stroke:var(--fig-blue);stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round"/>
+  <line x1="243" y1="202" x2="260.4" y2="207.1" style="stroke:var(--fig-muted);stroke-width:1.4;fill:none;stroke-linecap:round"/>
+  <path d="M265.8 208.7 L258.8 209.5 L260.4 204.3 Z" style="fill:var(--fig-muted)"/>
+  <text x="274.4" y="215.7" text-anchor="middle" class="cm7fr-s cm7fr-i">x</text>
+  <line x1="243" y1="202" x2="251.5" y2="193.7" style="stroke:var(--fig-muted);stroke-width:1.4;fill:none;stroke-linecap:round"/>
+  <path d="M255.5 189.8 L252.8 196.3 L249 192.4 Z" style="fill:var(--fig-muted)"/>
+  <text x="262" y="188.1" text-anchor="middle" class="cm7fr-s cm7fr-i">y</text>
+  <line x1="243" y1="202" x2="243" y2="185.6" style="stroke:var(--fig-muted);stroke-width:1.4;fill:none;stroke-linecap:round"/>
+  <path d="M243 180 L245.7 186.5 L240.3 186.5 Z" style="fill:var(--fig-muted)"/>
+  <text x="243" y="175.5" text-anchor="middle" class="cm7fr-s cm7fr-i">z</text>
+  <text x="365" y="216" text-anchor="middle" class="cm7fr-s">1번째 회전 뒤</text>
+  <line x1="414.5" y1="136" x2="482.5" y2="136" style="stroke:var(--fig-ink);stroke-width:2;fill:none;stroke-linecap:round"/>
+  <path d="M490.5 136 L481.3 139.9 L481.3 132.1 Z" style="fill:var(--fig-ink)"/>
+  <text x="452.5" y="126" text-anchor="middle" class="cm7fr-t cm7fr-halo">y축 둘레 +90°</text>
+  <path d="M535.8 95.7 L612.9 118.4 L604.2 126.8 L527.1 104.1 Z" style="fill:var(--fig-soft-amber);stroke:var(--fig-ink);stroke-width:1.4;stroke-linejoin:round"/>
+  <path d="M539.2 102.2 L600.8 120.3" style="fill:none;stroke:var(--fig-amber);stroke-width:2"/>
+  <path d="M612.9 118.4 L612.9 175.9 L604.2 184.3 L604.2 126.8 Z" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.4;stroke-linejoin:round"/>
+  <path d="M527.1 104.1 L527.1 161.6 L604.2 184.3 L604.2 126.8 Z" style="fill:var(--fig-soft-blue);stroke:var(--fig-ink);stroke-width:1.4;stroke-linejoin:round"/>
+  <path d="M546.4 126.4 L586 150.2 L546.4 150.7" style="fill:none;stroke:var(--fig-blue);stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round"/>
+  <path d="M563.9 136.9 L563.9 150.5" style="fill:none;stroke:var(--fig-blue);stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round"/>
+  <line x1="478" y1="202" x2="495.4" y2="207.1" style="stroke:var(--fig-muted);stroke-width:1.4;fill:none;stroke-linecap:round"/>
+  <path d="M500.8 208.7 L493.8 209.5 L495.4 204.3 Z" style="fill:var(--fig-muted)"/>
+  <text x="509.4" y="215.7" text-anchor="middle" class="cm7fr-s cm7fr-i">x</text>
+  <line x1="478" y1="202" x2="486.5" y2="193.7" style="stroke:var(--fig-muted);stroke-width:1.4;fill:none;stroke-linecap:round"/>
+  <path d="M490.5 189.8 L487.8 196.3 L484 192.4 Z" style="fill:var(--fig-muted)"/>
+  <text x="497" y="188.1" text-anchor="middle" class="cm7fr-s cm7fr-i">y</text>
+  <line x1="478" y1="202" x2="478" y2="185.6" style="stroke:var(--fig-muted);stroke-width:1.4;fill:none;stroke-linecap:round"/>
+  <path d="M478 180 L480.7 186.5 L475.3 186.5 Z" style="fill:var(--fig-muted)"/>
+  <text x="478" y="175.5" text-anchor="middle" class="cm7fr-s cm7fr-i">z</text>
+  <text x="600" y="216" text-anchor="middle" class="cm7fr-s">2번째 회전 뒤</text>
+  <path d="M108.6 411.9 L151 370.8 L151 355.6 L108.6 396.7 Z" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.4;stroke-linejoin:round"/>
+  <path d="M49 394.4 L108.6 411.9 L108.6 396.7 L49 379.2 Z" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.4;stroke-linejoin:round"/>
+  <path d="M49 379.2 L108.6 396.7 L151 355.6 L91.4 338.1 Z" style="fill:var(--fig-soft-blue);stroke:var(--fig-ink);stroke-width:1.4;stroke-linejoin:round"/>
+  <path d="M76.8 374 L111.2 356.5 L102 381.4" style="fill:none;stroke:var(--fig-blue);stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round"/>
+  <path d="M92 366.3 L106 370.4" style="fill:none;stroke:var(--fig-blue);stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round"/>
+  <line x1="8" y1="437" x2="25.4" y2="442.1" style="stroke:var(--fig-muted);stroke-width:1.4;fill:none;stroke-linecap:round"/>
+  <path d="M30.8 443.7 L23.8 444.5 L25.4 439.3 Z" style="fill:var(--fig-muted)"/>
+  <text x="39.4" y="450.7" text-anchor="middle" class="cm7fr-s cm7fr-i">x</text>
+  <line x1="8" y1="437" x2="16.5" y2="428.7" style="stroke:var(--fig-muted);stroke-width:1.4;fill:none;stroke-linecap:round"/>
+  <path d="M20.5 424.8 L17.8 431.3 L14 427.4 Z" style="fill:var(--fig-muted)"/>
+  <text x="27" y="423.1" text-anchor="middle" class="cm7fr-s cm7fr-i">y</text>
+  <line x1="8" y1="437" x2="8" y2="420.6" style="stroke:var(--fig-muted);stroke-width:1.4;fill:none;stroke-linecap:round"/>
+  <path d="M8 415 L10.7 421.5 L5.3 421.5 Z" style="fill:var(--fig-muted)"/>
+  <text x="8" y="410.5" text-anchor="middle" class="cm7fr-s cm7fr-i">z</text>
+  <text x="130" y="451" text-anchor="middle" class="cm7fr-s">처음</text>
+  <line x1="179.5" y1="371" x2="247.5" y2="371" style="stroke:var(--fig-ink);stroke-width:2;fill:none;stroke-linecap:round"/>
+  <path d="M255.5 371 L246.3 374.9 L246.3 367.1 Z" style="fill:var(--fig-ink)"/>
+  <text x="217.5" y="361" text-anchor="middle" class="cm7fr-t cm7fr-halo">y축 둘레 +90°</text>
+  <path d="M305.9 364.5 L348.3 323.4 L364.1 328 L321.7 369.1 Z" style="fill:var(--fig-soft-amber);stroke:var(--fig-ink);stroke-width:1.4;stroke-linejoin:round"/>
+  <path d="M318 362.7 L352 329.8" style="fill:none;stroke:var(--fig-amber);stroke-width:2"/>
+  <path d="M305.9 364.5 L305.9 422 L321.7 426.6 L321.7 369.1 Z" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.4;stroke-linejoin:round"/>
+  <path d="M321.7 369.1 L321.7 426.6 L364.1 385.5 L364.1 328 Z" style="fill:var(--fig-soft-blue);stroke:var(--fig-ink);stroke-width:1.4;stroke-linejoin:round"/>
+  <path d="M332.3 375.4 L354.1 366.5 L332.3 399.8" style="fill:none;stroke:var(--fig-blue);stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round"/>
+  <path d="M341.9 371.5 L341.9 385" style="fill:none;stroke:var(--fig-blue);stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round"/>
+  <line x1="243" y1="437" x2="260.4" y2="442.1" style="stroke:var(--fig-muted);stroke-width:1.4;fill:none;stroke-linecap:round"/>
+  <path d="M265.8 443.7 L258.8 444.5 L260.4 439.3 Z" style="fill:var(--fig-muted)"/>
+  <text x="274.4" y="450.7" text-anchor="middle" class="cm7fr-s cm7fr-i">x</text>
+  <line x1="243" y1="437" x2="251.5" y2="428.7" style="stroke:var(--fig-muted);stroke-width:1.4;fill:none;stroke-linecap:round"/>
+  <path d="M255.5 424.8 L252.8 431.3 L249 427.4 Z" style="fill:var(--fig-muted)"/>
+  <text x="262" y="423.1" text-anchor="middle" class="cm7fr-s cm7fr-i">y</text>
+  <line x1="243" y1="437" x2="243" y2="420.6" style="stroke:var(--fig-muted);stroke-width:1.4;fill:none;stroke-linecap:round"/>
+  <path d="M243 415 L245.7 421.5 L240.3 421.5 Z" style="fill:var(--fig-muted)"/>
+  <text x="243" y="410.5" text-anchor="middle" class="cm7fr-s cm7fr-i">z</text>
+  <text x="365" y="451" text-anchor="middle" class="cm7fr-s">1번째 회전 뒤</text>
+  <line x1="414.5" y1="371" x2="482.5" y2="371" style="stroke:var(--fig-ink);stroke-width:2;fill:none;stroke-linecap:round"/>
+  <path d="M490.5 371 L481.3 374.9 L481.3 367.1 Z" style="fill:var(--fig-ink)"/>
+  <text x="452.5" y="361" text-anchor="middle" class="cm7fr-t cm7fr-halo">x축 둘레 +90°</text>
+  <path d="M545.7 425.8 L545.7 351.4 L561.5 356 L561.5 430.4 Z" style="fill:var(--fig-soft-amber);stroke:var(--fig-ink);stroke-width:1.4;stroke-linejoin:round"/>
+  <path d="M553.6 420.7 L553.6 361.1" style="fill:none;stroke:var(--fig-amber);stroke-width:2"/>
+  <path d="M545.7 351.4 L578.5 319.6 L594.3 324.2 L561.5 356 Z" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.4;stroke-linejoin:round"/>
+  <path d="M561.5 430.4 L594.3 398.6 L594.3 324.2 L561.5 356 Z" style="fill:var(--fig-soft-blue);stroke:var(--fig-ink);stroke-width:1.4;stroke-linejoin:round"/>
+  <path d="M570.9 402.7 L577.9 357.7 L584.8 389.2" style="fill:none;stroke:var(--fig-blue);stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round"/>
+  <path d="M574 382.7 L581.7 375.3" style="fill:none;stroke:var(--fig-blue);stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round"/>
+  <line x1="478" y1="437" x2="495.4" y2="442.1" style="stroke:var(--fig-muted);stroke-width:1.4;fill:none;stroke-linecap:round"/>
+  <path d="M500.8 443.7 L493.8 444.5 L495.4 439.3 Z" style="fill:var(--fig-muted)"/>
+  <text x="509.4" y="450.7" text-anchor="middle" class="cm7fr-s cm7fr-i">x</text>
+  <line x1="478" y1="437" x2="486.5" y2="428.7" style="stroke:var(--fig-muted);stroke-width:1.4;fill:none;stroke-linecap:round"/>
+  <path d="M490.5 424.8 L487.8 431.3 L484 427.4 Z" style="fill:var(--fig-muted)"/>
+  <text x="497" y="423.1" text-anchor="middle" class="cm7fr-s cm7fr-i">y</text>
+  <line x1="478" y1="437" x2="478" y2="420.6" style="stroke:var(--fig-muted);stroke-width:1.4;fill:none;stroke-linecap:round"/>
+  <path d="M478 415 L480.7 421.5 L475.3 421.5 Z" style="fill:var(--fig-muted)"/>
+  <text x="478" y="410.5" text-anchor="middle" class="cm7fr-s cm7fr-i">z</text>
+  <text x="600" y="451" text-anchor="middle" class="cm7fr-s">2번째 회전 뒤</text>
+  <path d="M664 140 L672 140 L672 375 L664 375" style="fill:none;stroke:var(--fig-red);stroke-width:1.8"/>
+  <text x="679" y="252" text-anchor="start" class="cm7fr-t cm7fr-cr" style="font-weight:600">서로</text>
+  <text x="679" y="270" text-anchor="start" class="cm7fr-t cm7fr-cr" style="font-weight:600">다름</text>
+  <text x="360" y="490" text-anchor="middle" class="cm7fr-s">파란 면: 앞표지(A), 주황 면: 책등. 표지가 윗줄은 앞쪽(−y), 아랫줄은 오른쪽(+x)을 향한다.</text>
+</svg>

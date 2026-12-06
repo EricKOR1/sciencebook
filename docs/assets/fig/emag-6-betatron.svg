@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 450" role="img" aria-labelledby="t-emag-6-betatron d-emag-6-betatron">
+  <title id="t-emag-6-betatron">그림 전자기학 6-5 베타트론의 단면과 자기장 분포</title>
+  <desc id="d-emag-6-betatron">왼쪽 위: 원통 대칭 전자석의 단면. 가운데가 볼록하게 나온 위아래 자극 사이(위 S, 아래 N, 자기장 위쪽) 도넛 모양 진공관 속 전자 궤도(반지름 R). 왼쪽 아래: 위에서 본 궤도. 위쪽 자기장이 커지는 동안 유도 전기장 E 는 궤도를 따라 시계 방향, 전자는 시계 반대 방향으로 돈다. 오른쪽: B_z/B₀ = 1.5 − (s/R)² 그래프. 원판 평균 B̄ = 1.0B₀, s = R 에서 B_궤도 = 0.5B₀ = B̄/2.</desc>
+  <style>
+    .emag-6-bt-ax{fill:none;stroke:var(--fig-ink);stroke-width:1.3}
+    .emag-6-bt-tk{fill:none;stroke:var(--fig-ink);stroke-width:1}
+    .emag-6-bt-gr{fill:none;stroke:var(--fig-line);stroke-width:0.7;stroke-dasharray:2 4}
+    .emag-6-bt-t{font-size:13px;fill:var(--fig-ink)}
+    .emag-6-bt-tb{font-size:14px;fill:var(--fig-ink);font-weight:600}
+    .emag-6-bt-m{font-size:13px;fill:var(--fig-muted)}
+    .emag-6-bt-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .emag-6-bt-blue{fill:var(--fig-blue)} .emag-6-bt-red{fill:var(--fig-red)} .emag-6-bt-green{fill:var(--fig-green)}
+    .emag-6-bt-amber{fill:var(--fig-amber)} .emag-6-bt-violet{fill:var(--fig-violet)} .emag-6-bt-teal{fill:var(--fig-teal)}
+    .emag-6-bt-ink{fill:var(--fig-ink)} .emag-6-bt-mut{fill:var(--fig-muted)}
+  </style>
+  <path d="M35.0 34.0 L35.0 79.1 L40.0 82.0 L45.0 84.9 L50.0 87.6 L55.0 90.3 L60.0 92.8 L65.0 95.3 L70.0 97.6 L75.0 99.9 L80.0 102.0 L85.0 104.0 L90.0 106.0 L95.0 107.8 L100.0 109.6 L105.0 111.2 L110.0 112.8 L115.0 114.2 L120.0 115.6 L125.0 116.8 L130.0 118.0 L135.0 119.0 L140.0 120.0 L145.0 120.8 L150.0 121.6 L155.0 122.2 L160.0 122.8 L165.0 123.2 L170.0 123.6 L175.0 123.8 L180.0 124.0 L185.0 124.0 L190.0 124.0 L195.0 123.8 L200.0 123.6 L205.0 123.2 L210.0 122.8 L215.0 122.2 L220.0 121.6 L225.0 120.8 L230.0 120.0 L235.0 119.0 L240.0 118.0 L245.0 116.8 L250.0 115.6 L255.0 114.2 L260.0 112.8 L265.0 111.2 L270.0 109.6 L275.0 107.8 L280.0 106.0 L285.0 104.0 L290.0 102.0 L295.0 99.9 L300.0 97.6 L305.0 95.3 L310.0 92.8 L315.0 90.3 L320.0 87.6 L325.0 84.9 L330.0 82.0 L335.0 79.1 L335.0 34.0 Z" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6"/>
+  <path d="M35.0 246.0 L35.0 200.9 L40.0 198.0 L45.0 195.1 L50.0 192.4 L55.0 189.7 L60.0 187.2 L65.0 184.7 L70.0 182.4 L75.0 180.1 L80.0 178.0 L85.0 176.0 L90.0 174.0 L95.0 172.2 L100.0 170.4 L105.0 168.8 L110.0 167.2 L115.0 165.8 L120.0 164.4 L125.0 163.2 L130.0 162.0 L135.0 161.0 L140.0 160.0 L145.0 159.2 L150.0 158.4 L155.0 157.8 L160.0 157.2 L165.0 156.8 L170.0 156.4 L175.0 156.2 L180.0 156.0 L185.0 156.0 L190.0 156.0 L195.0 156.2 L200.0 156.4 L205.0 156.8 L210.0 157.2 L215.0 157.8 L220.0 158.4 L225.0 159.2 L230.0 160.0 L235.0 161.0 L240.0 162.0 L245.0 163.2 L250.0 164.4 L255.0 165.8 L260.0 167.2 L265.0 168.8 L270.0 170.4 L275.0 172.2 L280.0 174.0 L285.0 176.0 L290.0 178.0 L295.0 180.1 L300.0 182.4 L305.0 184.7 L310.0 187.2 L315.0 189.7 L320.0 192.4 L325.0 195.1 L330.0 198.0 L335.0 200.9 L335.0 246.0 Z" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.6"/>
+  <text x="185.0" y="56.0" text-anchor="middle" class="emag-6-bt-tb">S</text>
+  <text x="185.0" y="236.0" text-anchor="middle" class="emag-6-bt-tb">N</text>
+  <text x="343.0" y="52.0" class="emag-6-bt-m">자극</text>
+  <line x1="185.0" y1="24.0" x2="185.0" y2="258.0" style="fill:none;stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:6 4;stroke-linejoin:round;stroke-linecap:round"/>
+  <text x="189.0" y="20.0" class="emag-6-bt-m">축</text>
+  <line x1="55.0" y1="154.0" x2="55.0" y2="130.8" style="stroke:var(--fig-blue);stroke-width:1.5;fill:none"/>
+  <path d="M55.0 126.0 L57.2 131.6 L52.8 131.6 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <line x1="115.0" y1="154.0" x2="115.0" y2="130.8" style="stroke:var(--fig-blue);stroke-width:1.5;fill:none"/>
+  <path d="M115.0 126.0 L117.2 131.6 L112.8 131.6 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <line x1="150.0" y1="154.0" x2="150.0" y2="130.8" style="stroke:var(--fig-blue);stroke-width:1.5;fill:none"/>
+  <path d="M150.0 126.0 L152.2 131.6 L147.8 131.6 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <line x1="185.0" y1="154.0" x2="185.0" y2="130.8" style="stroke:var(--fig-blue);stroke-width:1.5;fill:none"/>
+  <path d="M185.0 126.0 L187.2 131.6 L182.8 131.6 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <line x1="220.0" y1="154.0" x2="220.0" y2="130.8" style="stroke:var(--fig-blue);stroke-width:1.5;fill:none"/>
+  <path d="M220.0 126.0 L222.2 131.6 L217.8 131.6 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <line x1="255.0" y1="154.0" x2="255.0" y2="130.8" style="stroke:var(--fig-blue);stroke-width:1.5;fill:none"/>
+  <path d="M255.0 126.0 L257.2 131.6 L252.8 131.6 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <line x1="315.0" y1="154.0" x2="315.0" y2="130.8" style="stroke:var(--fig-blue);stroke-width:1.5;fill:none"/>
+  <path d="M315.0 126.0 L317.2 131.6 L312.8 131.6 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <text x="35.0" y="145.0" class="emag-6-bt-tb" style="fill:var(--fig-blue)"><tspan style="font-weight:700">B</tspan></text>
+  <ellipse cx="80" cy="140" rx="15" ry="10" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.6"/>
+  <ellipse cx="290" cy="140" rx="15" ry="10" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.6"/>
+  <circle cx="80.0" cy="140.0" r="5" style="fill:var(--fig-paper);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <circle cx="80.0" cy="140.0" r="1.6" style="fill:var(--fig-violet);stroke:none"/>
+  <circle cx="290.0" cy="140.0" r="5" style="fill:var(--fig-paper);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <line x1="286.9" y1="136.9" x2="293.1" y2="143.1" style="stroke:var(--fig-violet);stroke-width:1.4"/>
+  <line x1="286.9" y1="143.1" x2="293.1" y2="136.9" style="stroke:var(--fig-violet);stroke-width:1.4"/>
+  <line x1="185.0" y1="170.0" x2="284.4" y2="170.0" style="stroke:var(--fig-ink);stroke-width:1.1;fill:none"/>
+  <path d="M290.0 170.0 L283.5 172.6 L283.5 167.4 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <text x="237.5" y="186.0" text-anchor="middle" class="emag-6-bt-t emag-6-bt-halo"><tspan style="font-style:italic">R</tspan></text>
+  <text x="80.0" y="122.0" text-anchor="middle" class="emag-6-bt-m emag-6-bt-halo">진공관</text>
+  <text x="20.0" y="276.0" class="emag-6-bt-m">전자 운동: 왼쪽 ⊙, 오른쪽 ⊗ (모식도)</text>
+  <circle cx="185.0" cy="368.0" r="58" style="fill:none;stroke:var(--fig-violet);stroke-width:2;stroke-linejoin:round;stroke-linecap:round"/>
+  <circle cx="163.0" cy="348.0" r="4.5" style="fill:var(--fig-paper);stroke:var(--fig-blue);stroke-width:1.1"/>
+  <circle cx="163.0" cy="348.0" r="1.6" style="fill:var(--fig-blue);stroke:none"/>
+  <circle cx="207.0" cy="348.0" r="4.5" style="fill:var(--fig-paper);stroke:var(--fig-blue);stroke-width:1.1"/>
+  <circle cx="207.0" cy="348.0" r="1.6" style="fill:var(--fig-blue);stroke:none"/>
+  <circle cx="185.0" cy="380.0" r="4.5" style="fill:var(--fig-paper);stroke:var(--fig-blue);stroke-width:1.1"/>
+  <circle cx="185.0" cy="380.0" r="1.6" style="fill:var(--fig-blue);stroke:none"/>
+  <circle cx="159.0" cy="392.0" r="4.5" style="fill:var(--fig-paper);stroke:var(--fig-blue);stroke-width:1.1"/>
+  <circle cx="159.0" cy="392.0" r="1.6" style="fill:var(--fig-blue);stroke:none"/>
+  <circle cx="211.0" cy="392.0" r="4.5" style="fill:var(--fig-paper);stroke:var(--fig-blue);stroke-width:1.1"/>
+  <circle cx="211.0" cy="392.0" r="1.6" style="fill:var(--fig-blue);stroke:none"/>
+  <line x1="216.1" y1="317.1" x2="230.8" y2="331.8" style="stroke:var(--fig-red);stroke-width:2.4;fill:none"/>
+  <path d="M235.9 336.9 L227.6 333.3 L232.4 328.6 Z" style="fill:var(--fig-red);stroke:none"/>
+  <line x1="134.1" y1="336.9" x2="148.8" y2="322.2" style="stroke:var(--fig-red);stroke-width:2.4;fill:none"/>
+  <path d="M153.9 317.1 L150.3 325.4 L145.6 320.6 Z" style="fill:var(--fig-red);stroke:none"/>
+  <line x1="153.9" y1="418.9" x2="139.2" y2="404.2" style="stroke:var(--fig-red);stroke-width:2.4;fill:none"/>
+  <path d="M134.1 399.1 L142.4 402.7 L137.6 407.4 Z" style="fill:var(--fig-red);stroke:none"/>
+  <line x1="235.9" y1="399.1" x2="221.2" y2="413.8" style="stroke:var(--fig-red);stroke-width:2.4;fill:none"/>
+  <path d="M216.1 418.9 L219.7 410.6 L224.4 415.4 Z" style="fill:var(--fig-red);stroke:none"/>
+  <text x="255.0" y="334.0" class="emag-6-bt-tb" style="fill:var(--fig-red)"><tspan style="font-weight:700">E</tspan></text>
+  <circle cx="185.0" cy="310.0" r="5" style="fill:var(--fig-violet);stroke:var(--fig-paper);stroke-width:1"/>
+  <line x1="185.0" y1="301.0" x2="161.4" y2="301.0" style="stroke:var(--fig-violet);stroke-width:2;fill:none"/>
+  <path d="M155.0 301.0 L162.4 298.0 L162.4 304.0 Z" style="fill:var(--fig-violet);stroke:none"/>
+  <text x="151.0" y="305.0" text-anchor="end" class="emag-6-bt-m emag-6-bt-halo">전자</text>
+  <text x="20.0" y="318.0" class="emag-6-bt-t">위에서 본 궤도</text>
+  <text x="20.0" y="338.0" class="emag-6-bt-m">(<tspan style="font-weight:700">B</tspan> ⊙ 증가)</text>
+  <line x1="477.3" y1="40.0" x2="477.3" y2="340.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="524.5" y1="40.0" x2="524.5" y2="340.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="571.8" y1="40.0" x2="571.8" y2="340.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="619.1" y1="40.0" x2="619.1" y2="340.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="666.4" y1="40.0" x2="666.4" y2="340.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="430.0" y1="246.2" x2="690.0" y2="246.2" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="430.0" y1="152.5" x2="690.0" y2="152.5" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="430.0" y1="58.8" x2="690.0" y2="58.8" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:2 4"/>
+  <path d="M430.0 40.0 L430.0 340.0 L690.0 340.0" class="emag-6-bt-ax"/>
+  <line x1="430.0" y1="340.0" x2="430.0" y2="345.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="430.0" y="359.0" text-anchor="middle" class="emag-6-bt-m">0</text>
+  <line x1="477.3" y1="340.0" x2="477.3" y2="345.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="477.3" y="359.0" text-anchor="middle" class="emag-6-bt-m">0.2</text>
+  <line x1="524.5" y1="340.0" x2="524.5" y2="345.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="524.5" y="359.0" text-anchor="middle" class="emag-6-bt-m">0.4</text>
+  <line x1="571.8" y1="340.0" x2="571.8" y2="345.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="571.8" y="359.0" text-anchor="middle" class="emag-6-bt-m">0.6</text>
+  <line x1="619.1" y1="340.0" x2="619.1" y2="345.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="619.1" y="359.0" text-anchor="middle" class="emag-6-bt-m">0.8</text>
+  <line x1="666.4" y1="340.0" x2="666.4" y2="345.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="666.4" y="359.0" text-anchor="middle" class="emag-6-bt-m">1</text>
+  <line x1="425.0" y1="340.0" x2="430.0" y2="340.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="422.0" y="344.5" text-anchor="end" class="emag-6-bt-m">0</text>
+  <line x1="425.0" y1="246.2" x2="430.0" y2="246.2" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="422.0" y="250.8" text-anchor="end" class="emag-6-bt-m">0.5</text>
+  <line x1="425.0" y1="152.5" x2="430.0" y2="152.5" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="422.0" y="157.0" text-anchor="end" class="emag-6-bt-m">1</text>
+  <line x1="425.0" y1="58.8" x2="430.0" y2="58.8" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="422.0" y="63.2" text-anchor="end" class="emag-6-bt-m">1.5</text>
+  <text x="560.0" y="380.0" text-anchor="middle" class="emag-6-bt-t"><tspan style="font-style:italic">s</tspan>/<tspan style="font-style:italic">R</tspan></text>
+  <text x="386.0" y="190.0" text-anchor="middle" class="emag-6-bt-t" transform="rotate(-90 386.0 190.0)"><tspan style="font-style:italic">B</tspan><tspan style="font-size:72%" baseline-shift="sub">z</tspan>/<tspan style="font-style:italic">B</tspan>₀</text>
+  <line x1="430.0" y1="152.5" x2="690.0" y2="152.5" style="fill:none;stroke:var(--fig-green);stroke-width:1.6;stroke-dasharray:6 4;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="430.0" y1="246.2" x2="690.0" y2="246.2" style="fill:none;stroke:var(--fig-amber);stroke-width:1.6;stroke-dasharray:6 4;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="666.4" y1="340.0" x2="666.4" y2="40.0" style="fill:none;stroke:var(--fig-muted);stroke-width:1.2;stroke-dasharray:4 4;stroke-linejoin:round;stroke-linecap:round"/>
+  <path d="M430.0 58.8 L430.9 58.8 L431.7 58.8 L432.6 58.8 L433.5 58.8 L434.3 58.8 L435.2 58.8 L436.1 58.9 L437.0 58.9 L437.8 59.0 L438.7 59.0 L439.6 59.1 L440.4 59.1 L441.3 59.2 L442.2 59.2 L443.0 59.3 L443.9 59.4 L444.8 59.5 L445.7 59.6 L446.5 59.7 L447.4 59.8 L448.3 59.9 L449.1 60.0 L450.0 60.1 L450.9 60.2 L451.7 60.3 L452.6 60.5 L453.5 60.6 L454.3 60.7 L455.2 60.9 L456.1 61.0 L457.0 61.2 L457.8 61.3 L458.7 61.5 L459.6 61.7 L460.4 61.9 L461.3 62.0 L462.2 62.2 L463.0 62.4 L463.9 62.6 L464.8 62.8 L465.7 63.0 L466.5 63.2 L467.4 63.4 L468.3 63.7 L469.1 63.9 L470.0 64.1 L470.9 64.4 L471.7 64.6 L472.6 64.8 L473.5 65.1 L474.3 65.4 L475.2 65.6 L476.1 65.9 L477.0 66.2 L477.8 66.4 L478.7 66.7 L479.6 67.0 L480.4 67.3 L481.3 67.6 L482.2 67.9 L483.0 68.2 L483.9 68.5 L484.8 68.8 L485.7 69.1 L486.5 69.5 L487.4 69.8 L488.3 70.1 L489.1 70.5 L490.0 70.8 L490.9 71.2 L491.7 71.5 L492.6 71.9 L493.5 72.3 L494.3 72.6 L495.2 73.0 L496.1 73.4 L497.0 73.8 L497.8 74.2 L498.7 74.6 L499.6 75.0 L500.4 75.4 L501.3 75.8 L502.2 76.2 L503.0 76.7 L503.9 77.1 L504.8 77.5 L505.7 78.0 L506.5 78.4 L507.4 78.9 L508.3 79.3 L509.1 79.8 L510.0 80.2 L510.9 80.7 L511.7 81.2 L512.6 81.7 L513.5 82.1 L514.3 82.6 L515.2 83.1 L516.1 83.6 L517.0 84.1 L517.8 84.6 L518.7 85.2 L519.6 85.7 L520.4 86.2 L521.3 86.7 L522.2 87.3 L523.0 87.8 L523.9 88.4 L524.8 88.9 L525.7 89.5 L526.5 90.0 L527.4 90.6 L528.3 91.2 L529.1 91.7 L530.0 92.3 L530.9 92.9 L531.7 93.5 L532.6 94.1 L533.5 94.7 L534.3 95.3 L535.2 95.9 L536.1 96.5 L537.0 97.1 L537.8 97.8 L538.7 98.4 L539.6 99.0 L540.4 99.7 L541.3 100.3 L542.2 101.0 L543.0 101.6 L543.9 102.3 L544.8 103.0 L545.7 103.6 L546.5 104.3 L547.4 105.0 L548.3 105.7 L549.1 106.4 L550.0 107.1 L550.9 107.8 L551.7 108.5 L552.6 109.2 L553.5 109.9 L554.3 110.6 L555.2 111.4 L556.1 112.1 L557.0 112.8 L557.8 113.6 L558.7 114.3 L559.6 115.1 L560.4 115.8 L561.3 116.6 L562.2 117.4 L563.0 118.2 L563.9 118.9 L564.8 119.7 L565.7 120.5 L566.5 121.3 L567.4 122.1 L568.3 122.9 L569.1 123.7 L570.0 124.5 L570.9 125.4 L571.7 126.2 L572.6 127.0 L573.5 127.8 L574.3 128.7 L575.2 129.5 L576.1 130.4 L577.0 131.2 L577.8 132.1 L578.7 133.0 L579.6 133.8 L580.4 134.7 L581.3 135.6 L582.2 136.5 L583.0 137.4 L583.9 138.3 L584.8 139.2 L585.7 140.1 L586.5 141.0 L587.4 141.9 L588.3 142.8 L589.1 143.7 L590.0 144.7 L590.9 145.6 L591.7 146.5 L592.6 147.5 L593.5 148.4 L594.3 149.4 L595.2 150.4 L596.1 151.3 L597.0 152.3 L597.8 153.3 L598.7 154.3 L599.6 155.2 L600.4 156.2 L601.3 157.2 L602.2 158.2 L603.0 159.2 L603.9 160.3 L604.8 161.3 L605.7 162.3 L606.5 163.3 L607.4 164.4 L608.3 165.4 L609.1 166.4 L610.0 167.5 L610.9 168.5 L611.7 169.6 L612.6 170.7 L613.5 171.7 L614.3 172.8 L615.2 173.9 L616.1 175.0 L617.0 176.1 L617.8 177.2 L618.7 178.2 L619.6 179.4 L620.4 180.5 L621.3 181.6 L622.2 182.7 L623.0 183.8 L623.9 184.9 L624.8 186.1 L625.7 187.2 L626.5 188.4 L627.4 189.5 L628.3 190.7 L629.1 191.8 L630.0 193.0 L630.9 194.2 L631.7 195.3 L632.6 196.5 L633.5 197.7 L634.3 198.9 L635.2 200.1 L636.1 201.3 L637.0 202.5 L637.8 203.7 L638.7 204.9 L639.6 206.1 L640.4 207.4 L641.3 208.6 L642.2 209.8 L643.0 211.1 L643.9 212.3 L644.8 213.6 L645.7 214.8 L646.5 216.1 L647.4 217.4 L648.3 218.6 L649.1 219.9 L650.0 221.2 L650.9 222.5 L651.7 223.8 L652.6 225.1 L653.5 226.4 L654.3 227.7 L655.2 229.0 L656.1 230.3 L657.0 231.6 L657.8 232.9 L658.7 234.3 L659.6 235.6 L660.4 237.0 L661.3 238.3 L662.2 239.7 L663.0 241.0 L663.9 242.4 L664.8 243.8 L665.7 245.1 L666.5 246.5 L667.4 247.9 L668.3 249.3 L669.1 250.7 L670.0 252.1 L670.9 253.5 L671.7 254.9 L672.6 256.3 L673.5 257.7 L674.3 259.1 L675.2 260.6 L676.1 262.0 L677.0 263.4 L677.8 264.9 L678.7 266.3 L679.6 267.8 L680.4 269.2 L681.3 270.7 L682.2 272.2 L683.0 273.6 L683.9 275.1 L684.8 276.6 L685.7 278.1 L686.5 279.6 L687.4 281.1 L688.3 282.6 L689.1 284.1 L690.0 285.6" style="fill:none;stroke:var(--fig-blue);stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round"/>
+  <circle cx="666.4" cy="246.2" r="4.5" style="fill:var(--fig-amber);stroke:var(--fig-paper);stroke-width:1.2"/>
+  <text x="439.5" y="144.5" class="emag-6-bt-t emag-6-bt-halo" style="fill:var(--fig-green)"><tspan style="font-style:italic">B̄</tspan> = 1.0<tspan style="font-style:italic">B</tspan>₀</text>
+  <text x="439.5" y="238.2" class="emag-6-bt-t emag-6-bt-halo" style="fill:var(--fig-amber)"><tspan style="font-style:italic">B</tspan><tspan style="font-size:72%" baseline-shift="sub">궤도</tspan> = <tspan style="font-style:italic">B̄</tspan>/2</text>
+  <text x="670.4" y="58.8" class="emag-6-bt-m emag-6-bt-halo"><tspan style="font-style:italic">s</tspan> = <tspan style="font-style:italic">R</tspan></text>
+  <text x="500.9" y="56.4" class="emag-6-bt-m emag-6-bt-halo" style="fill:var(--fig-blue)"><tspan style="font-style:italic">B</tspan><tspan style="font-size:72%" baseline-shift="sub">z</tspan> = <tspan style="font-style:italic">B</tspan>₀(1.5 − (<tspan style="font-style:italic">s</tspan>/<tspan style="font-style:italic">R</tspan>)²)</text>
+</svg>

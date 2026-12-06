@@ -7,7 +7,7 @@ Sims.register('mj-spacetime-diagram', {
       beta: 0.6, light: true, hyp: true, view: 0, viewTarget: 0, R: 4, cx: 1.0, cy: 1.2,
       ev: [{ n: 'A', x: 0, ct: 0, on: true }, { n: 'B', x: 2, ct: 1, on: true }, { n: 'C', x: 0.6, ct: 2.4, on: false }],
     };
-    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.9 : 0.62; }, label: '시공간 도표: S의 직교축과 S′의 기운 축, 끌 수 있는 사건 A, B, C, 빛원뿔과 눈금 쌍곡선' });
+    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 2.0 : 0.62; }, label: '시공간 도표: S의 직교축과 S′의 기운 축, 끌 수 있는 사건 A, B, C, 빛원뿔과 눈금 쌍곡선' });
     var ctx = cv.ctx, T;
     var rB = api.readout('β ');
     var rG = api.readout('γ ');

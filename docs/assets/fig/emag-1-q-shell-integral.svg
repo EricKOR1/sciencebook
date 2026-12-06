@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" role="img" aria-labelledby="t-emag-1-q-shell-integral d-emag-1-q-shell-integral">
+  <title id="t-emag-1-q-shell-integral">그림 전자기학 1-2 예제 5의 구 껍질과 고리 띠</title>
+  <desc id="d-emag-1-q-shell-integral">원점 O를 중심으로 한 반지름 R인 구 껍질의 단면과 z축 위, 껍질 밖(z &gt; R)의 관측점 P(0, 0, z). 극각 θ′의 원천점에서 P로 향하는 분리 벡터 r − r′, 같은 θ′에 있는 고리 띠(폭 R dθ′, 반지름 R sin θ′)를 음영으로 나타냈다. 띠의 마주 보는 두 점이 P에 만드는 장은 수평 성분이 지워지고 z 성분만 남는다. 코사인 법칙으로 |r − r′|² = R² + z² − 2Rz cos θ′이다.</desc>
+  <style>
+    .emag-1-q-sh-ax{fill:none;stroke:var(--fig-ink);stroke-width:1.3}
+    .emag-1-q-sh-tk{fill:none;stroke:var(--fig-ink);stroke-width:1}
+    .emag-1-q-sh-gr{fill:none;stroke:var(--fig-line);stroke-width:0.7;stroke-dasharray:2 4}
+    .emag-1-q-sh-t{font-size:15px;fill:var(--fig-ink)}
+    .emag-1-q-sh-tb{font-size:16px;fill:var(--fig-ink);font-weight:600}
+    .emag-1-q-sh-m{font-size:14px;fill:var(--fig-muted)}
+    .emag-1-q-sh-s{font-size:13px;fill:var(--fig-ink)}
+    .emag-1-q-sh-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .emag-1-q-sh-blue{fill:var(--fig-blue)} .emag-1-q-sh-red{fill:var(--fig-red)} .emag-1-q-sh-green{fill:var(--fig-green)}
+    .emag-1-q-sh-amber{fill:var(--fig-amber)} .emag-1-q-sh-violet{fill:var(--fig-violet)} .emag-1-q-sh-teal{fill:var(--fig-teal)}
+    .emag-1-q-sh-ink{fill:var(--fig-ink)} .emag-1-q-sh-mut{fill:var(--fig-muted)}
+  </style>
+  <line x1="80.0" y1="300.0" x2="420.0" y2="300.0" style="fill:none;stroke:var(--fig-line);stroke-width:1.2;stroke-dasharray:5 4;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="250.0" y1="422.0" x2="250.0" y2="33.2" style="stroke:var(--fig-ink);stroke-width:1.3;fill:none"/>
+  <path d="M250.0 26.0 L253.3 34.4 L246.7 34.4 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <text x="260.0" y="34.0" class="emag-1-q-sh-t"><tspan style="font-style:italic">z</tspan></text>
+  <path d="M341.9 222.9 L341.9 223.7 L341.6 224.5 L341.3 225.3 L340.8 226.1 L340.1 226.9 L339.3 227.6 L338.4 228.4 L337.3 229.2 L336.1 230.0 L334.8 230.7 L333.3 231.4 L331.7 232.2 L329.9 232.9 L328.0 233.6 L326.1 234.2 L323.9 234.9 L321.7 235.5 L319.4 236.1 L316.9 236.7 L314.4 237.3 L311.7 237.9 L308.9 238.4 L306.1 238.9 L303.1 239.4 L300.1 239.8 L297.0 240.2 L293.8 240.6 L290.6 241.0 L287.3 241.4 L283.9 241.7 L280.5 241.9 L277.0 242.2 L273.5 242.4 L269.9 242.6 L266.4 242.8 L262.8 242.9 L259.1 243.0 L255.5 243.1 L251.8 243.1 L248.2 243.1 L244.5 243.1 L240.9 243.0 L237.2 242.9 L233.6 242.8 L230.1 242.6 L226.5 242.4 L223.0 242.2 L219.5 241.9 L216.1 241.7 L212.7 241.4 L209.4 241.0 L206.2 240.6 L203.0 240.2 L199.9 239.8 L196.9 239.4 L193.9 238.9 L191.1 238.4 L188.3 237.9 L185.6 237.3 L183.1 236.7 L180.6 236.1 L178.3 235.5 L176.1 234.9 L173.9 234.2 L172.0 233.6 L170.1 232.9 L168.3 232.2 L166.7 231.4 L165.2 230.7 L163.9 230.0 L162.7 229.2 L161.6 228.4 L160.7 227.6 L159.9 226.9 L159.2 226.1 L158.7 225.3 L158.4 224.5 L158.1 223.7 L158.1 222.9 L147.1 238.2 L147.2 239.1 L147.5 240.0 L147.9 240.9 L148.4 241.8 L149.2 242.7 L150.1 243.5 L151.1 244.4 L152.3 245.3 L153.7 246.1 L155.2 247.0 L156.8 247.8 L158.6 248.6 L160.6 249.4 L162.7 250.2 L164.9 250.9 L167.3 251.6 L169.8 252.4 L172.4 253.0 L175.1 253.7 L178.0 254.4 L181.0 255.0 L184.1 255.6 L187.2 256.1 L190.5 256.7 L193.9 257.2 L197.4 257.6 L200.9 258.1 L204.6 258.5 L208.3 258.9 L212.1 259.2 L215.9 259.5 L219.8 259.8 L223.7 260.1 L227.7 260.3 L231.7 260.5 L235.7 260.6 L239.8 260.7 L243.9 260.8 L248.0 260.8 L252.0 260.8 L256.1 260.8 L260.2 260.7 L264.3 260.6 L268.3 260.5 L272.3 260.3 L276.3 260.1 L280.2 259.8 L284.1 259.5 L287.9 259.2 L291.7 258.9 L295.4 258.5 L299.1 258.1 L302.6 257.6 L306.1 257.2 L309.5 256.7 L312.8 256.1 L315.9 255.6 L319.0 255.0 L322.0 254.4 L324.9 253.7 L327.6 253.0 L330.2 252.4 L332.7 251.6 L335.1 250.9 L337.3 250.2 L339.4 249.4 L341.4 248.6 L343.2 247.8 L344.8 247.0 L346.3 246.1 L347.7 245.3 L348.9 244.4 L349.9 243.5 L350.8 242.7 L351.6 241.8 L352.1 240.9 L352.5 240.0 L352.8 239.1 L352.9 238.2 Z" style="fill:var(--fig-amber);fill-opacity:0.45;stroke:var(--fig-amber);stroke-width:1.2"/>
+  <path d="M158.1 222.9 L158.1 222.1 L158.4 221.3 L158.7 220.5 L159.2 219.7 L159.9 218.9 L160.7 218.1 L161.6 217.3 L162.7 216.5 L163.9 215.8 L165.2 215.0 L166.7 214.3 L168.3 213.6 L170.1 212.9 L172.0 212.2 L173.9 211.5 L176.1 210.8 L178.3 210.2 L180.6 209.6 L183.1 209.0 L185.6 208.4 L188.3 207.9 L191.1 207.3 L193.9 206.8 L196.9 206.4 L199.9 205.9 L203.0 205.5 L206.2 205.1 L209.4 204.7 L212.7 204.4 L216.1 204.1 L219.5 203.8 L223.0 203.5 L226.5 203.3 L230.1 203.1 L233.6 203.0 L237.2 202.8 L240.9 202.7 L244.5 202.7 L248.2 202.6 L251.8 202.6 L255.5 202.7 L259.1 202.7 L262.8 202.8 L266.4 203.0 L269.9 203.1 L273.5 203.3 L277.0 203.5 L280.5 203.8 L283.9 204.1 L287.3 204.4 L290.6 204.7 L293.8 205.1 L297.0 205.5 L300.1 205.9 L303.1 206.4 L306.1 206.8 L308.9 207.3 L311.7 207.9 L314.4 208.4 L316.9 209.0 L319.4 209.6 L321.7 210.2 L323.9 210.8 L326.1 211.5 L328.0 212.2 L329.9 212.9 L331.7 213.6 L333.3 214.3 L334.8 215.0 L336.1 215.8 L337.3 216.5 L338.4 217.3 L339.3 218.1 L340.1 218.9 L340.8 219.7 L341.3 220.5 L341.6 221.3 L341.9 222.1 L341.9 222.9" style="fill:none;stroke:var(--fig-amber);stroke-width:1.2;stroke-dasharray:4 3;stroke-linejoin:round;stroke-linecap:round"/>
+  <path d="M147.1 238.2 L147.2 237.3 L147.5 236.4 L147.9 235.5 L148.4 234.6 L149.2 233.7 L150.1 232.8 L151.1 232.0 L152.3 231.1 L153.7 230.3 L155.2 229.4 L156.8 228.6 L158.6 227.8 L160.6 227.0 L162.7 226.2 L164.9 225.5 L167.3 224.7 L169.8 224.0 L172.4 223.3 L175.1 222.7 L178.0 222.0 L181.0 221.4 L184.1 220.8 L187.2 220.3 L190.5 219.7 L193.9 219.2 L197.4 218.7 L200.9 218.3 L204.6 217.9 L208.3 217.5 L212.1 217.2 L215.9 216.8 L219.8 216.6 L223.7 216.3 L227.7 216.1 L231.7 215.9 L235.7 215.8 L239.8 215.7 L243.9 215.6 L248.0 215.6 L252.0 215.6 L256.1 215.6 L260.2 215.7 L264.3 215.8 L268.3 215.9 L272.3 216.1 L276.3 216.3 L280.2 216.6 L284.1 216.8 L287.9 217.2 L291.7 217.5 L295.4 217.9 L299.1 218.3 L302.6 218.7 L306.1 219.2 L309.5 219.7 L312.8 220.3 L315.9 220.8 L319.0 221.4 L322.0 222.0 L324.9 222.7 L327.6 223.3 L330.2 224.0 L332.7 224.7 L335.1 225.5 L337.3 226.2 L339.4 227.0 L341.4 227.8 L343.2 228.6 L344.8 229.4 L346.3 230.3 L347.7 231.1 L348.9 232.0 L349.9 232.8 L350.8 233.7 L351.6 234.6 L352.1 235.5 L352.5 236.4 L352.8 237.3 L352.9 238.2" style="fill:none;stroke:var(--fig-amber);stroke-width:1.2;stroke-dasharray:4 3;stroke-linejoin:round;stroke-linecap:round"/>
+  <circle cx="250.0" cy="300.0" r="120.0" style="fill:none;stroke:var(--fig-blue);stroke-width:3"/>
+  <path d="M341.9 222.9 L343.0 224.2 L344.1 225.5 L345.1 226.9 L346.2 228.2 L347.2 229.6 L348.2 231.0 L349.2 232.4 L350.1 233.8 L351.1 235.3 L352.0 236.7 L352.9 238.2" style="fill:none;stroke:var(--fig-red);stroke-width:6"/>
+  <path d="M158.1 222.9 L157.0 224.2 L155.9 225.5 L154.9 226.9 L153.8 228.2 L152.8 229.6 L151.8 231.0 L150.8 232.4 L149.9 233.8 L148.9 235.3 L148.0 236.7 L147.1 238.2" style="fill:none;stroke:var(--fig-red);stroke-width:6"/>
+  <circle cx="250.0" cy="300.0" r="4" style="fill:var(--fig-ink);stroke:var(--fig-paper);stroke-width:1.2"/>
+  <text x="240.0" y="320.0" text-anchor="end" class="emag-1-q-sh-t">O</text>
+  <line x1="250.0" y1="300.0" x2="165.1" y2="384.9" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4;stroke-linejoin:round;stroke-linecap:round"/>
+  <text x="197.6" y="344.4" text-anchor="end" class="emag-1-q-sh-tb emag-1-q-sh-halo"><tspan style="font-style:italic">R</tspan></text>
+  <text x="136.0" y="439.6" text-anchor="middle" class="emag-1-q-sh-t" style="fill:var(--fig-blue)">구 껍질(면전하 σ)</text>
+  <line x1="250.0" y1="300.0" x2="341.9" y2="222.9" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4;stroke-linejoin:round;stroke-linecap:round"/>
+  <path d="M250.0 266.0 L250.6 266.0 L251.3 266.0 L251.9 266.1 L252.5 266.1 L253.2 266.1 L253.8 266.2 L254.4 266.3 L255.0 266.4 L255.7 266.5 L256.3 266.6 L256.9 266.7 L257.5 266.8 L258.1 267.0 L258.7 267.1 L259.3 267.3 L260.0 267.5 L260.6 267.7 L261.2 267.9 L261.7 268.1 L262.3 268.3 L262.9 268.6 L263.5 268.8 L264.1 269.1 L264.7 269.3 L265.2 269.6 L265.8 269.9 L266.3 270.2 L266.9 270.5 L267.4 270.8 L268.0 271.1 L268.5 271.5 L269.0 271.8 L269.6 272.2 L270.1 272.6 L270.6 272.9 L271.1 273.3 L271.6 273.7 L272.0 274.1 L272.5 274.5 L273.0 275.0 L273.5 275.4 L273.9 275.8 L274.4 276.3 L274.8 276.7 L275.2 277.2 L275.6 277.7 L276.0 278.1" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4;stroke-linejoin:round;stroke-linecap:round"/>
+  <text x="271.1" y="260.7" text-anchor="middle" class="emag-1-q-sh-tb emag-1-q-sh-halo">θ′</text>
+  <line x1="255.6" y1="256.9" x2="336.3" y2="256.9" style="stroke:var(--fig-teal);stroke-width:1.4;fill:none"/>
+  <path d="M341.9 256.9 L335.4 259.5 L335.4 254.3 Z" style="fill:var(--fig-teal);stroke:none"/>
+  <path d="M250.0 256.9 L256.5 254.3 L256.5 259.5 Z" style="fill:var(--fig-teal);stroke:none"/>
+  <line x1="341.9" y1="226.9" x2="341.9" y2="262.9" style="fill:none;stroke:var(--fig-teal);stroke-width:1;stroke-dasharray:2 3;stroke-linejoin:round;stroke-linecap:round"/>
+  <text x="326.0" y="278.9" text-anchor="middle" class="emag-1-q-sh-s emag-1-q-sh-halo" style="fill:var(--fig-teal)">띠의 반지름 <tspan style="font-style:italic">R</tspan> sin θ′</text>
+  <text x="359.9" y="226.9" class="emag-1-q-sh-s emag-1-q-sh-halo" style="fill:var(--fig-red)">폭 <tspan style="font-style:italic">R</tspan> dθ′</text>
+  <line x1="341.9" y1="222.9" x2="258.9" y2="102.8" style="stroke:var(--fig-violet);stroke-width:2.6;fill:none"/>
+  <path d="M253.4 94.9 L263.4 101.6 L256.1 106.6 Z" style="fill:var(--fig-violet);stroke:none"/>
+  <line x1="158.1" y1="222.9" x2="250.0" y2="90.0" style="fill:none;stroke:var(--fig-muted);stroke-width:1.3;stroke-dasharray:6 5;stroke-linejoin:round;stroke-linecap:round"/>
+  <text x="310.0" y="154.4" class="emag-1-q-sh-tb emag-1-q-sh-halo" style="fill:var(--fig-violet)"><tspan style="font-weight:700">r</tspan> − <tspan style="font-weight:700">r</tspan>′</text>
+  <line x1="250.0" y1="90.0" x2="227.9" y2="58.1" style="stroke:var(--fig-red);stroke-width:2.2;fill:none"/>
+  <path d="M223.8 52.2 L231.3 57.1 L225.8 60.9 Z" style="fill:var(--fig-red);stroke:none"/>
+  <line x1="250.0" y1="90.0" x2="272.1" y2="58.1" style="stroke:var(--fig-red);stroke-width:2.2;fill:none"/>
+  <path d="M276.2 52.2 L274.2 60.9 L268.7 57.1 Z" style="fill:var(--fig-red);stroke:none"/>
+  <line x1="250.5" y1="90.0" x2="250.5" y2="23.1" style="stroke:var(--fig-green);stroke-width:3.2;fill:none"/>
+  <path d="M250.5 14.3 L254.6 24.6 L246.4 24.6 Z" style="fill:var(--fig-green);stroke:none"/>
+  <text x="260.0" y="26.3" class="emag-1-q-sh-s emag-1-q-sh-halo" style="fill:var(--fig-green)">합: <tspan style="font-style:italic">z</tspan> 성분만</text>
+  <circle cx="250.0" cy="90.0" r="5" style="fill:var(--fig-ink);stroke:var(--fig-paper);stroke-width:1.2"/>
+  <text x="238.0" y="112.0" text-anchor="end" class="emag-1-q-sh-tb emag-1-q-sh-halo">P(0, 0, <tspan style="font-style:italic">z</tspan>)</text>
+  <text x="448.0" y="120.0" class="emag-1-q-sh-t">관측점: <tspan style="font-style:italic">z</tspan> &gt; <tspan style="font-style:italic">R</tspan> (껍질 밖)</text>
+  <text x="448.0" y="150.0" class="emag-1-q-sh-t">원천점 <tspan style="font-weight:700">r</tspan>′ = <tspan style="font-style:italic">R</tspan>(sin θ′ cos φ′,</text>
+  <text x="544.0" y="172.0" class="emag-1-q-sh-t">sin θ′ sin φ′, cos θ′)</text>
+  <text x="448.0" y="214.0" class="emag-1-q-sh-tb" style="fill:var(--fig-violet)">|<tspan style="font-weight:700">r</tspan> − <tspan style="font-weight:700">r</tspan>′|²</text>
+  <text x="464.0" y="238.0" class="emag-1-q-sh-tb" style="fill:var(--fig-violet)">= <tspan style="font-style:italic">R</tspan>² + <tspan style="font-style:italic">z</tspan>² − 2<tspan style="font-style:italic">Rz</tspan> cos θ′</text>
+  <text x="448.0" y="280.0" class="emag-1-q-sh-t" style="fill:var(--fig-amber)">고리 띠의 넓이 2π<tspan style="font-style:italic">R</tspan>² sin θ′ dθ′</text>
+  <text x="448.0" y="318.0" class="emag-1-q-sh-s">띠 위의 마주 보는 두 점의 기여는</text>
+  <text x="448.0" y="338.0" class="emag-1-q-sh-s">수평 성분이 지워지고 <tspan style="font-style:italic">z</tspan> 성분만 남는다</text>
+</svg>

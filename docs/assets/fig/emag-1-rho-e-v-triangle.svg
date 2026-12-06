@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" role="img" aria-labelledby="t-emag-1-rho-e-v-triangle d-emag-1-rho-e-v-triangle">
+  <title id="t-emag-1-rho-e-v-triangle">그림 전자기학 1-5 ρ, E, V를 잇는 여섯 가지 관계</title>
+  <desc id="d-emag-1-rho-e-v-triangle">정전기학의 세 기본량 ρ(위), E(왼쪽 아래), V(오른쪽 아래)를 꼭짓점에 둔 삼각형. 각 변의 화살표 한 쌍이 여섯 가지 관계를 나타낸다. 파란색은 적분 관계(ρ → E 쿨롱 적분, ρ → V 전위의 적분식, E → V 선적분), 주황색은 미분 관계(E → ρ: ρ = ε₀∇·E와 ∇×E = 0, V → ρ: 푸아송 방정식 ∇²V = −ρ/ε₀, V → E: E = −∇V)이다.</desc>
+  <style>
+    .emag-1-tri-ax{fill:none;stroke:var(--fig-ink);stroke-width:1.3}
+    .emag-1-tri-tk{fill:none;stroke:var(--fig-ink);stroke-width:1}
+    .emag-1-tri-gr{fill:none;stroke:var(--fig-line);stroke-width:0.7;stroke-dasharray:2 4}
+    .emag-1-tri-t{font-size:15px;fill:var(--fig-ink)}
+    .emag-1-tri-tb{font-size:16px;fill:var(--fig-ink);font-weight:600}
+    .emag-1-tri-m{font-size:14px;fill:var(--fig-muted)}
+    .emag-1-tri-s{font-size:13px;fill:var(--fig-ink)}
+    .emag-1-tri-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .emag-1-tri-blue{fill:var(--fig-blue)} .emag-1-tri-red{fill:var(--fig-red)} .emag-1-tri-green{fill:var(--fig-green)}
+    .emag-1-tri-amber{fill:var(--fig-amber)} .emag-1-tri-violet{fill:var(--fig-violet)} .emag-1-tri-teal{fill:var(--fig-teal)}
+    .emag-1-tri-ink{fill:var(--fig-ink)} .emag-1-tri-mut{fill:var(--fig-muted)}
+  </style>
+  <line x1="330.4" y1="91.5" x2="151.1" y2="339.5" style="stroke:var(--fig-blue);stroke-width:3;fill:none"/>
+  <path d="M145.0 347.9 L148.1 335.3 L156.0 341.0 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <line x1="159.6" y1="358.5" x2="338.9" y2="110.5" style="stroke:var(--fig-amber);stroke-width:3;fill:none"/>
+  <path d="M345.0 102.1 L341.9 114.7 L334.0 109.0 Z" style="fill:var(--fig-amber);stroke:none"/>
+  <line x1="389.6" y1="91.5" x2="568.9" y2="339.5" style="stroke:var(--fig-blue);stroke-width:3;fill:none"/>
+  <path d="M575.0 347.9 L564.0 341.0 L571.9 335.3 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <line x1="560.4" y1="358.5" x2="381.1" y2="110.5" style="stroke:var(--fig-amber);stroke-width:3;fill:none"/>
+  <path d="M375.0 102.1 L386.0 109.0 L378.1 114.7 Z" style="fill:var(--fig-amber);stroke:none"/>
+  <line x1="168.0" y1="393.0" x2="541.6" y2="393.0" style="stroke:var(--fig-blue);stroke-width:3;fill:none"/>
+  <path d="M552.0 393.0 L539.9 397.8 L539.9 388.2 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <line x1="552.0" y1="375.0" x2="178.4" y2="375.0" style="stroke:var(--fig-amber);stroke-width:3;fill:none"/>
+  <path d="M168.0 375.0 L180.1 370.2 L180.1 379.8 Z" style="fill:var(--fig-amber);stroke:none"/>
+  <circle cx="360.0" cy="66.0" r="30" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:2"/>
+  <text x="360.0" y="76.0" text-anchor="middle" class="emag-1-tri-tb" style="font-size:28px">ρ</text>
+  <circle cx="130.0" cy="384.0" r="30" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:2"/>
+  <text x="130.0" y="394.0" text-anchor="middle" class="emag-1-tri-tb" style="font-size:28px"><tspan style="font-weight:700">E</tspan></text>
+  <circle cx="590.0" cy="384.0" r="30" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:2"/>
+  <text x="590.0" y="394.0" text-anchor="middle" class="emag-1-tri-tb" style="font-size:28px"><tspan style="font-style:italic">V</tspan></text>
+  <text x="238.0" y="128.0" text-anchor="end" class="emag-1-tri-tb" style="fill:var(--fig-blue)">ρ → <tspan style="font-weight:700">E</tspan>: 쿨롱 적분</text>
+  <text x="238.0" y="152.0" text-anchor="end" class="emag-1-tri-t" style="fill:var(--fig-blue)"><tspan style="font-weight:700">E</tspan> = (1/4πε₀)∫ρ(<tspan style="font-weight:700">r</tspan> − <tspan style="font-weight:700">r</tspan>′)</text>
+  <text x="238.0" y="174.0" text-anchor="end" class="emag-1-tri-t" style="fill:var(--fig-blue)">/|<tspan style="font-weight:700">r</tspan> − <tspan style="font-weight:700">r</tspan>′|³ dτ′</text>
+  <text x="262.0" y="262.0" class="emag-1-tri-tb" style="fill:var(--fig-amber)"><tspan style="font-weight:700">E</tspan> → ρ:</text>
+  <text x="262.0" y="284.0" class="emag-1-tri-t" style="fill:var(--fig-amber)">ρ = ε₀∇·<tspan style="font-weight:700">E</tspan></text>
+  <text x="262.0" y="306.0" class="emag-1-tri-t" style="fill:var(--fig-amber)">∇×<tspan style="font-weight:700">E</tspan> = 0</text>
+  <text x="482.0" y="128.0" class="emag-1-tri-tb" style="fill:var(--fig-blue)">ρ → <tspan style="font-style:italic">V</tspan>: 전위의 적분식</text>
+  <text x="482.0" y="152.0" class="emag-1-tri-t" style="fill:var(--fig-blue)"><tspan style="font-style:italic">V</tspan> = (1/4πε₀)∫ρ dτ′</text>
+  <text x="500.0" y="174.0" class="emag-1-tri-t" style="fill:var(--fig-blue)">/|<tspan style="font-weight:700">r</tspan> − <tspan style="font-weight:700">r</tspan>′|</text>
+  <text x="458.0" y="262.0" text-anchor="end" class="emag-1-tri-tb" style="fill:var(--fig-amber)"><tspan style="font-style:italic">V</tspan> → ρ:</text>
+  <text x="458.0" y="284.0" text-anchor="end" class="emag-1-tri-t" style="fill:var(--fig-amber)">∇²<tspan style="font-style:italic">V</tspan> = −ρ/ε₀</text>
+  <text x="458.0" y="306.0" text-anchor="end" class="emag-1-tri-m">(푸아송 방정식)</text>
+  <text x="360.0" y="422.0" text-anchor="middle" class="emag-1-tri-tb" style="fill:var(--fig-blue)"><tspan style="font-weight:700">E</tspan> → <tspan style="font-style:italic">V</tspan>:  <tspan style="font-style:italic">V</tspan> = −∫<tspan style="font-weight:700">E</tspan>·d<tspan style="font-weight:700">l</tspan></text>
+  <text x="360.0" y="360.0" text-anchor="middle" class="emag-1-tri-tb" style="fill:var(--fig-amber)"><tspan style="font-style:italic">V</tspan> → <tspan style="font-weight:700">E</tspan>:  <tspan style="font-weight:700">E</tspan> = −∇<tspan style="font-style:italic">V</tspan></text>
+  <line x1="560.0" y1="30.0" x2="596.0" y2="30.0" style="fill:none;stroke:var(--fig-blue);stroke-width:3;stroke-linejoin:round;stroke-linecap:round"/>
+  <text x="604.0" y="35.0" class="emag-1-tri-t">적분 관계</text>
+  <line x1="560.0" y1="54.0" x2="596.0" y2="54.0" style="fill:none;stroke:var(--fig-amber);stroke-width:3;stroke-linejoin:round;stroke-linecap:round"/>
+  <text x="604.0" y="59.0" class="emag-1-tri-t">미분 관계</text>
+</svg>

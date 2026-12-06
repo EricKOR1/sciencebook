@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" role="img" aria-labelledby="t-cmech-8-pendulum-chain-band d-cmech-8-pendulum-chain-band">
+  <title id="t-cmech-8-pendulum-chain-band">그림 고전역학 8-9 결합 진자 사슬의 통과대</title>
+  <desc id="d-cmech-8-pendulum-chain-band">예제 8의 결합 진자 사슬(ω_p² = 39.2 s⁻², ω_c² = 16.0 s⁻²)의 분산 관계 ω = √(39.2 + 64 sin²(ka/2)) (실선). ω = 6.26 rad/s (k = 0, 모든 진자가 함께 흔들림)에서 10.16 rad/s (k = π/a, 이웃이 반대로 흔들림)까지가 통과대이고, 그 아래와 위(회색)에서는 파가 진행하지 못하고 감쇠한다(에바네센트). 점선은 같은 ω_c = 4 s⁻¹ 인 구슬 사슬 ω = 8|sin(ka/2)| 로 통과대가 0 에서 시작한다. 오른쪽은 간격 a 로 용수철로 이은 진자 사슬의 모식도이다.</desc>
+  <style>
+    .c8pb-sink{fill:none;stroke:var(--fig-ink)}
+    .c8pb-fink{fill:var(--fig-ink);stroke:none}
+    .c8pb-tink{fill:var(--fig-ink)}
+    .c8pb-smuted{fill:none;stroke:var(--fig-muted)}
+    .c8pb-fmuted{fill:var(--fig-muted);stroke:none}
+    .c8pb-tmuted{fill:var(--fig-muted)}
+    .c8pb-sline{fill:none;stroke:var(--fig-line)}
+    .c8pb-fline{fill:var(--fig-line);stroke:none}
+    .c8pb-tline{fill:var(--fig-line)}
+    .c8pb-sblue{fill:none;stroke:var(--fig-blue)}
+    .c8pb-fblue{fill:var(--fig-blue);stroke:none}
+    .c8pb-tblue{fill:var(--fig-blue)}
+    .c8pb-sred{fill:none;stroke:var(--fig-red)}
+    .c8pb-fred{fill:var(--fig-red);stroke:none}
+    .c8pb-tred{fill:var(--fig-red)}
+    .c8pb-sgreen{fill:none;stroke:var(--fig-green)}
+    .c8pb-fgreen{fill:var(--fig-green);stroke:none}
+    .c8pb-tgreen{fill:var(--fig-green)}
+    .c8pb-samber{fill:none;stroke:var(--fig-amber)}
+    .c8pb-famber{fill:var(--fig-amber);stroke:none}
+    .c8pb-tamber{fill:var(--fig-amber)}
+    .c8pb-sviolet{fill:none;stroke:var(--fig-violet)}
+    .c8pb-fviolet{fill:var(--fig-violet);stroke:none}
+    .c8pb-tviolet{fill:var(--fig-violet)}
+    .c8pb-steal{fill:none;stroke:var(--fig-teal)}
+    .c8pb-fteal{fill:var(--fig-teal);stroke:none}
+    .c8pb-tteal{fill:var(--fig-teal)}
+    .c8pb-saccent{fill:none;stroke:var(--fig-accent)}
+    .c8pb-faccent{fill:var(--fig-accent);stroke:none}
+    .c8pb-taccent{fill:var(--fig-accent)}
+    .c8pb-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .c8pb-fsred{fill:var(--fig-soft-red);stroke:none}
+    .c8pb-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .c8pb-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .c8pb-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .c8pb-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .c8pb-fpaper{fill:var(--fig-paper)}
+    .c8pb-fpanel{fill:var(--fig-panel)}
+    .c8pb-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .c8pb-it{font-style:italic}
+    .c8pb-b{font-weight:600}
+  </style>
+  <polygon points="75.0,370.0 455.0,370.0 455.0,192.6 75.0,192.6" class="c8pb-fline" style="opacity:0.35"/>
+  <polygon points="75.0,82.2 455.0,82.2 455.0,30.0 75.0,30.0" class="c8pb-fline" style="opacity:0.35"/>
+  <line x1="75.0" y1="30.0" x2="75.0" y2="370.0" class="c8pb-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="170.0" y1="30.0" x2="170.0" y2="370.0" class="c8pb-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="265.0" y1="30.0" x2="265.0" y2="370.0" class="c8pb-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="360.0" y1="30.0" x2="360.0" y2="370.0" class="c8pb-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="455.0" y1="30.0" x2="455.0" y2="370.0" class="c8pb-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="75.0" y1="370.0" x2="455.0" y2="370.0" class="c8pb-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="75.0" y1="313.3" x2="455.0" y2="313.3" class="c8pb-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="75.0" y1="256.7" x2="455.0" y2="256.7" class="c8pb-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="75.0" y1="200.0" x2="455.0" y2="200.0" class="c8pb-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="75.0" y1="143.3" x2="455.0" y2="143.3" class="c8pb-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="75.0" y1="86.7" x2="455.0" y2="86.7" class="c8pb-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="75.0" y1="30.0" x2="455.0" y2="30.0" class="c8pb-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="75.0" y1="370.0" x2="455.0" y2="370.0" class="c8pb-sink" style="stroke-width:1.3"/>
+  <line x1="75.0" y1="30.0" x2="75.0" y2="370.0" class="c8pb-sink" style="stroke-width:1.3"/>
+  <line x1="75.0" y1="370.0" x2="75.0" y2="375.0" class="c8pb-sink" style="stroke-width:1"/>
+  <text x="75.0" y="389.0" class="c8pb-tink" style="font-size:13px" text-anchor="middle">0</text>
+  <line x1="170.0" y1="370.0" x2="170.0" y2="375.0" class="c8pb-sink" style="stroke-width:1"/>
+  <text x="170.0" y="389.0" class="c8pb-tink" style="font-size:13px" text-anchor="middle">π/4a</text>
+  <line x1="265.0" y1="370.0" x2="265.0" y2="375.0" class="c8pb-sink" style="stroke-width:1"/>
+  <text x="265.0" y="389.0" class="c8pb-tink" style="font-size:13px" text-anchor="middle">π/2a</text>
+  <line x1="360.0" y1="370.0" x2="360.0" y2="375.0" class="c8pb-sink" style="stroke-width:1"/>
+  <text x="360.0" y="389.0" class="c8pb-tink" style="font-size:13px" text-anchor="middle">3π/4a</text>
+  <line x1="455.0" y1="370.0" x2="455.0" y2="375.0" class="c8pb-sink" style="stroke-width:1"/>
+  <text x="455.0" y="389.0" class="c8pb-tink" style="font-size:13px" text-anchor="middle">π/a</text>
+  <line x1="70.0" y1="370.0" x2="75.0" y2="370.0" class="c8pb-sink" style="stroke-width:1"/>
+  <text x="67.0" y="374.5" class="c8pb-tink" style="font-size:13px" text-anchor="end">0</text>
+  <line x1="70.0" y1="313.3" x2="75.0" y2="313.3" class="c8pb-sink" style="stroke-width:1"/>
+  <text x="67.0" y="317.8" class="c8pb-tink" style="font-size:13px" text-anchor="end">2</text>
+  <line x1="70.0" y1="256.7" x2="75.0" y2="256.7" class="c8pb-sink" style="stroke-width:1"/>
+  <text x="67.0" y="261.2" class="c8pb-tink" style="font-size:13px" text-anchor="end">4</text>
+  <line x1="70.0" y1="200.0" x2="75.0" y2="200.0" class="c8pb-sink" style="stroke-width:1"/>
+  <text x="67.0" y="204.5" class="c8pb-tink" style="font-size:13px" text-anchor="end">6</text>
+  <line x1="70.0" y1="143.3" x2="75.0" y2="143.3" class="c8pb-sink" style="stroke-width:1"/>
+  <text x="67.0" y="147.8" class="c8pb-tink" style="font-size:13px" text-anchor="end">8</text>
+  <line x1="70.0" y1="86.7" x2="75.0" y2="86.7" class="c8pb-sink" style="stroke-width:1"/>
+  <text x="67.0" y="91.2" class="c8pb-tink" style="font-size:13px" text-anchor="end">10</text>
+  <line x1="70.0" y1="30.0" x2="75.0" y2="30.0" class="c8pb-sink" style="stroke-width:1"/>
+  <text x="67.0" y="34.5" class="c8pb-tink" style="font-size:13px" text-anchor="end">12</text>
+  <polyline points="75.0,370.0 76.3,368.8 77.5,367.6 78.8,366.4 80.1,365.2 81.4,364.0 82.6,362.9 83.9,361.7 85.2,360.5 86.4,359.3 87.7,358.1 89.0,356.9 90.3,355.7 91.5,354.5 92.8,353.3 94.1,352.2 95.3,351.0 96.6,349.8 97.9,348.6 99.1,347.4 100.4,346.2 101.7,345.0 103.0,343.9 104.2,342.7 105.5,341.5 106.8,340.3 108.0,339.1 109.3,338.0 110.6,336.8 111.9,335.6 113.1,334.4 114.4,333.2 115.7,332.1 116.9,330.9 118.2,329.7 119.5,328.6 120.8,327.4 122.0,326.2 123.3,325.0 124.6,323.9 125.8,322.7 127.1,321.6 128.4,320.4 129.6,319.2 130.9,318.1 132.2,316.9 133.5,315.8 134.7,314.6 136.0,313.4 137.3,312.3 138.5,311.1 139.8,310.0 141.1,308.8 142.4,307.7 143.6,306.6 144.9,305.4 146.2,304.3 147.4,303.1 148.7,302.0 150.0,300.9 151.3,299.7 152.5,298.6 153.8,297.5 155.1,296.3 156.3,295.2 157.6,294.1 158.9,293.0 160.2,291.9 161.4,290.7 162.7,289.6 164.0,288.5 165.2,287.4 166.5,286.3 167.8,285.2 169.0,284.1 170.3,283.0 171.6,281.9 172.9,280.8 174.1,279.7 175.4,278.6 176.7,277.5 177.9,276.4 179.2,275.3 180.5,274.3 181.8,273.2 183.0,272.1 184.3,271.0 185.6,270.0 186.8,268.9 188.1,267.8 189.4,266.8 190.7,265.7 191.9,264.7 193.2,263.6 194.5,262.6 195.7,261.5 197.0,260.5 198.3,259.4 199.5,258.4 200.8,257.4 202.1,256.3 203.4,255.3 204.6,254.3 205.9,253.2 207.2,252.2 208.4,251.2 209.7,250.2 211.0,249.2 212.3,248.2 213.5,247.2 214.8,246.2 216.1,245.2 217.3,244.2 218.6,243.2 219.9,242.2 221.2,241.2 222.4,240.3 223.7,239.3 225.0,238.3 226.2,237.3 227.5,236.4 228.8,235.4 230.1,234.5 231.3,233.5 232.6,232.6 233.9,231.6 235.1,230.7 236.4,229.7 237.7,228.8 238.9,227.9 240.2,227.0 241.5,226.0 242.8,225.1 244.0,224.2 245.3,223.3 246.6,222.4 247.8,221.5 249.1,220.6 250.4,219.7 251.7,218.8 252.9,217.9 254.2,217.0 255.5,216.2 256.7,215.3 258.0,214.4 259.3,213.6 260.6,212.7 261.8,211.8 263.1,211.0 264.4,210.1 265.6,209.3 266.9,208.5 268.2,207.6 269.4,206.8 270.7,206.0 272.0,205.2 273.3,204.3 274.5,203.5 275.8,202.7 277.1,201.9 278.3,201.1 279.6,200.3 280.9,199.6 282.2,198.8 283.4,198.0 284.7,197.2 286.0,196.4 287.2,195.7 288.5,194.9 289.8,194.2 291.1,193.4 292.3,192.7 293.6,191.9 294.9,191.2 296.1,190.5 297.4,189.8 298.7,189.0 299.9,188.3 301.2,187.6 302.5,186.9 303.8,186.2 305.0,185.5 306.3,184.8 307.6,184.1 308.8,183.5 310.1,182.8 311.4,182.1 312.7,181.5 313.9,180.8 315.2,180.1 316.5,179.5 317.7,178.8 319.0,178.2 320.3,177.6 321.6,177.0 322.8,176.3 324.1,175.7 325.4,175.1 326.6,174.5 327.9,173.9 329.2,173.3 330.5,172.7 331.7,172.1 333.0,171.6 334.3,171.0 335.5,170.4 336.8,169.9 338.1,169.3 339.3,168.7 340.6,168.2 341.9,167.7 343.2,167.1 344.4,166.6 345.7,166.1 347.0,165.6 348.2,165.0 349.5,164.5 350.8,164.0 352.1,163.5 353.3,163.1 354.6,162.6 355.9,162.1 357.1,161.6 358.4,161.2 359.7,160.7 361.0,160.2 362.2,159.8 363.5,159.4 364.8,158.9 366.0,158.5 367.3,158.1 368.6,157.6 369.8,157.2 371.1,156.8 372.4,156.4 373.7,156.0 374.9,155.6 376.2,155.3 377.5,154.9 378.7,154.5 380.0,154.1 381.3,153.8 382.6,153.4 383.8,153.1 385.1,152.7 386.4,152.4 387.6,152.1 388.9,151.7 390.2,151.4 391.5,151.1 392.7,150.8 394.0,150.5 395.3,150.2 396.5,149.9 397.8,149.6 399.1,149.4 400.4,149.1 401.6,148.8 402.9,148.6 404.2,148.3 405.4,148.1 406.7,147.8 408.0,147.6 409.2,147.4 410.5,147.2 411.8,146.9 413.1,146.7 414.3,146.5 415.6,146.3 416.9,146.1 418.1,146.0 419.4,145.8 420.7,145.6 422.0,145.4 423.2,145.3 424.5,145.1 425.8,145.0 427.0,144.8 428.3,144.7 429.6,144.6 430.9,144.5 432.1,144.3 433.4,144.2 434.7,144.1 435.9,144.0 437.2,143.9 438.5,143.9 439.7,143.8 441.0,143.7 442.3,143.6 443.6,143.6 444.8,143.5 446.1,143.5 447.4,143.4 448.6,143.4 449.9,143.4 451.2,143.4 452.5,143.3 453.7,143.3 455.0,143.3" class="c8pb-smuted" style="stroke-width:1.8;stroke-linejoin:round;stroke-dasharray:6 4"/>
+  <polyline points="75.0,192.6 76.3,192.6 77.5,192.6 78.8,192.6 80.1,192.5 81.4,192.5 82.6,192.5 83.9,192.4 85.2,192.3 86.4,192.3 87.7,192.2 89.0,192.1 90.3,192.0 91.5,191.9 92.8,191.8 94.1,191.7 95.3,191.6 96.6,191.5 97.9,191.3 99.1,191.2 100.4,191.0 101.7,190.9 103.0,190.7 104.2,190.5 105.5,190.3 106.8,190.1 108.0,189.9 109.3,189.7 110.6,189.5 111.9,189.3 113.1,189.1 114.4,188.8 115.7,188.6 116.9,188.3 118.2,188.1 119.5,187.8 120.8,187.6 122.0,187.3 123.3,187.0 124.6,186.7 125.8,186.4 127.1,186.1 128.4,185.8 129.6,185.5 130.9,185.2 132.2,184.8 133.5,184.5 134.7,184.2 136.0,183.8 137.3,183.5 138.5,183.1 139.8,182.7 141.1,182.4 142.4,182.0 143.6,181.6 144.9,181.2 146.2,180.8 147.4,180.4 148.7,180.0 150.0,179.6 151.3,179.2 152.5,178.8 153.8,178.4 155.1,177.9 156.3,177.5 157.6,177.0 158.9,176.6 160.2,176.2 161.4,175.7 162.7,175.2 164.0,174.8 165.2,174.3 166.5,173.8 167.8,173.4 169.0,172.9 170.3,172.4 171.6,171.9 172.9,171.4 174.1,170.9 175.4,170.4 176.7,169.9 177.9,169.4 179.2,168.9 180.5,168.4 181.8,167.9 183.0,167.4 184.3,166.9 185.6,166.3 186.8,165.8 188.1,165.3 189.4,164.8 190.7,164.2 191.9,163.7 193.2,163.1 194.5,162.6 195.7,162.1 197.0,161.5 198.3,161.0 199.5,160.4 200.8,159.9 202.1,159.3 203.4,158.8 204.6,158.2 205.9,157.6 207.2,157.1 208.4,156.5 209.7,155.9 211.0,155.4 212.3,154.8 213.5,154.2 214.8,153.7 216.1,153.1 217.3,152.5 218.6,152.0 219.9,151.4 221.2,150.8 222.4,150.2 223.7,149.6 225.0,149.1 226.2,148.5 227.5,147.9 228.8,147.3 230.1,146.8 231.3,146.2 232.6,145.6 233.9,145.0 235.1,144.4 236.4,143.9 237.7,143.3 238.9,142.7 240.2,142.1 241.5,141.5 242.8,141.0 244.0,140.4 245.3,139.8 246.6,139.2 247.8,138.6 249.1,138.1 250.4,137.5 251.7,136.9 252.9,136.3 254.2,135.8 255.5,135.2 256.7,134.6 258.0,134.0 259.3,133.5 260.6,132.9 261.8,132.3 263.1,131.8 264.4,131.2 265.6,130.6 266.9,130.1 268.2,129.5 269.4,129.0 270.7,128.4 272.0,127.8 273.3,127.3 274.5,126.7 275.8,126.2 277.1,125.6 278.3,125.1 279.6,124.5 280.9,124.0 282.2,123.4 283.4,122.9 284.7,122.4 286.0,121.8 287.2,121.3 288.5,120.8 289.8,120.2 291.1,119.7 292.3,119.2 293.6,118.7 294.9,118.1 296.1,117.6 297.4,117.1 298.7,116.6 299.9,116.1 301.2,115.6 302.5,115.1 303.8,114.6 305.0,114.1 306.3,113.6 307.6,113.1 308.8,112.6 310.1,112.1 311.4,111.6 312.7,111.1 313.9,110.6 315.2,110.2 316.5,109.7 317.7,109.2 319.0,108.7 320.3,108.3 321.6,107.8 322.8,107.4 324.1,106.9 325.4,106.5 326.6,106.0 327.9,105.6 329.2,105.1 330.5,104.7 331.7,104.3 333.0,103.8 334.3,103.4 335.5,103.0 336.8,102.6 338.1,102.1 339.3,101.7 340.6,101.3 341.9,100.9 343.2,100.5 344.4,100.1 345.7,99.7 347.0,99.3 348.2,98.9 349.5,98.6 350.8,98.2 352.1,97.8 353.3,97.4 354.6,97.1 355.9,96.7 357.1,96.3 358.4,96.0 359.7,95.6 361.0,95.3 362.2,94.9 363.5,94.6 364.8,94.3 366.0,93.9 367.3,93.6 368.6,93.3 369.8,93.0 371.1,92.7 372.4,92.4 373.7,92.1 374.9,91.8 376.2,91.5 377.5,91.2 378.7,90.9 380.0,90.6 381.3,90.3 382.6,90.0 383.8,89.8 385.1,89.5 386.4,89.2 387.6,89.0 388.9,88.7 390.2,88.5 391.5,88.3 392.7,88.0 394.0,87.8 395.3,87.6 396.5,87.3 397.8,87.1 399.1,86.9 400.4,86.7 401.6,86.5 402.9,86.3 404.2,86.1 405.4,85.9 406.7,85.7 408.0,85.5 409.2,85.3 410.5,85.2 411.8,85.0 413.1,84.8 414.3,84.7 415.6,84.5 416.9,84.4 418.1,84.2 419.4,84.1 420.7,84.0 422.0,83.8 423.2,83.7 424.5,83.6 425.8,83.5 427.0,83.4 428.3,83.3 429.6,83.2 430.9,83.1 432.1,83.0 433.4,82.9 434.7,82.8 435.9,82.7 437.2,82.7 438.5,82.6 439.7,82.5 441.0,82.5 442.3,82.4 443.6,82.4 444.8,82.3 446.1,82.3 447.4,82.3 448.6,82.2 449.9,82.2 451.2,82.2 452.5,82.2 453.7,82.2 455.0,82.2" class="c8pb-sblue" style="stroke-width:2.6;stroke-linejoin:round"/>
+  <line x1="75.0" y1="192.6" x2="455.0" y2="192.6" class="c8pb-sblue" style="stroke-width:1;stroke-dasharray:3 3"/>
+  <line x1="75.0" y1="82.2" x2="455.0" y2="82.2" class="c8pb-sblue" style="stroke-width:1;stroke-dasharray:3 3"/>
+  <text x="461.0" y="197.6" class="c8pb-tblue" style="font-size:13px" text-anchor="start">6.26</text>
+  <text x="461.0" y="87.2" class="c8pb-tblue" style="font-size:13px" text-anchor="start">10.16</text>
+  <text x="265.0" y="60.5" class="c8pb-tink c8pb-b" style="font-size:14px" text-anchor="middle">에바네센트(감쇠)</text>
+  <text x="265.0" y="301.3" class="c8pb-tink c8pb-b" style="font-size:14px" text-anchor="middle">에바네센트(감쇠)</text>
+  <text x="105.2" y="134.8" class="c8pb-tblue c8pb-b c8pb-halo" style="font-size:15px" text-anchor="start">통과대</text>
+  <text x="335.1" y="245.3" class="c8pb-tmuted c8pb-halo" style="font-size:13px" text-anchor="start">구슬 사슬</text>
+  <text x="335.1" y="261.3" class="c8pb-tmuted c8pb-halo" style="font-size:13px" text-anchor="start">ω = 8|sin(ka/2)|</text>
+  <text x="265.0" y="410.0" class="c8pb-tink" style="font-size:14px" text-anchor="middle">파수 k</text>
+  <text x="30.0" y="200.0" class="c8pb-tink" style="font-size:14px" text-anchor="middle" transform="rotate(-90 30.0 200.0)">ω (rad/s)</text>
+  <rect x="490.0" y="70.0" width="220.0" height="200.0" rx="8" class="c8pb-fpanel" style="stroke:var(--fig-line);stroke-width:1"/>
+  <line x1="505.0" y1="110.0" x2="695.0" y2="110.0" class="c8pb-sink" style="stroke-width:2"/>
+  <line x1="507.0" y1="110.0" x2="515.0" y2="102.0" class="c8pb-sink" style="stroke-width:1"/>
+  <line x1="517.0" y1="110.0" x2="525.0" y2="102.0" class="c8pb-sink" style="stroke-width:1"/>
+  <line x1="527.0" y1="110.0" x2="535.0" y2="102.0" class="c8pb-sink" style="stroke-width:1"/>
+  <line x1="537.0" y1="110.0" x2="545.0" y2="102.0" class="c8pb-sink" style="stroke-width:1"/>
+  <line x1="547.0" y1="110.0" x2="555.0" y2="102.0" class="c8pb-sink" style="stroke-width:1"/>
+  <line x1="557.0" y1="110.0" x2="565.0" y2="102.0" class="c8pb-sink" style="stroke-width:1"/>
+  <line x1="567.0" y1="110.0" x2="575.0" y2="102.0" class="c8pb-sink" style="stroke-width:1"/>
+  <line x1="577.0" y1="110.0" x2="585.0" y2="102.0" class="c8pb-sink" style="stroke-width:1"/>
+  <line x1="587.0" y1="110.0" x2="595.0" y2="102.0" class="c8pb-sink" style="stroke-width:1"/>
+  <line x1="597.0" y1="110.0" x2="605.0" y2="102.0" class="c8pb-sink" style="stroke-width:1"/>
+  <line x1="607.0" y1="110.0" x2="615.0" y2="102.0" class="c8pb-sink" style="stroke-width:1"/>
+  <line x1="617.0" y1="110.0" x2="625.0" y2="102.0" class="c8pb-sink" style="stroke-width:1"/>
+  <line x1="627.0" y1="110.0" x2="635.0" y2="102.0" class="c8pb-sink" style="stroke-width:1"/>
+  <line x1="637.0" y1="110.0" x2="645.0" y2="102.0" class="c8pb-sink" style="stroke-width:1"/>
+  <line x1="647.0" y1="110.0" x2="655.0" y2="102.0" class="c8pb-sink" style="stroke-width:1"/>
+  <line x1="657.0" y1="110.0" x2="665.0" y2="102.0" class="c8pb-sink" style="stroke-width:1"/>
+  <line x1="667.0" y1="110.0" x2="675.0" y2="102.0" class="c8pb-sink" style="stroke-width:1"/>
+  <line x1="677.0" y1="110.0" x2="685.0" y2="102.0" class="c8pb-sink" style="stroke-width:1"/>
+  <line x1="687.0" y1="110.0" x2="695.0" y2="102.0" class="c8pb-sink" style="stroke-width:1"/>
+  <line x1="520.0" y1="110.0" x2="520.0" y2="220.0" class="c8pb-sink" style="stroke-width:1.4"/>
+  <circle cx="520.0" cy="110.0" r="2.0" class="c8pb-fink" style="stroke:none"/>
+  <line x1="560.0" y1="110.0" x2="560.0" y2="220.0" class="c8pb-sink" style="stroke-width:1.4"/>
+  <circle cx="560.0" cy="110.0" r="2.0" class="c8pb-fink" style="stroke:none"/>
+  <line x1="600.0" y1="110.0" x2="600.0" y2="220.0" class="c8pb-sink" style="stroke-width:1.4"/>
+  <circle cx="600.0" cy="110.0" r="2.0" class="c8pb-fink" style="stroke:none"/>
+  <line x1="640.0" y1="110.0" x2="640.0" y2="220.0" class="c8pb-sink" style="stroke-width:1.4"/>
+  <circle cx="640.0" cy="110.0" r="2.0" class="c8pb-fink" style="stroke:none"/>
+  <line x1="680.0" y1="110.0" x2="680.0" y2="220.0" class="c8pb-sink" style="stroke-width:1.4"/>
+  <circle cx="680.0" cy="110.0" r="2.0" class="c8pb-fink" style="stroke:none"/>
+  <polyline points="527.0,220.0 531.0,220.0 533.2,224.0 535.5,216.0 537.8,224.0 540.0,216.0 542.2,224.0 544.5,216.0 546.8,224.0 549.0,220.0 553.0,220.0" class="c8pb-samber" style="stroke-width:1.3;stroke-linejoin:round"/>
+  <polyline points="567.0,220.0 571.0,220.0 573.2,224.0 575.5,216.0 577.8,224.0 580.0,216.0 582.2,224.0 584.5,216.0 586.8,224.0 589.0,220.0 593.0,220.0" class="c8pb-samber" style="stroke-width:1.3;stroke-linejoin:round"/>
+  <polyline points="607.0,220.0 611.0,220.0 613.2,224.0 615.5,216.0 617.8,224.0 620.0,216.0 622.2,224.0 624.5,216.0 626.8,224.0 629.0,220.0 633.0,220.0" class="c8pb-samber" style="stroke-width:1.3;stroke-linejoin:round"/>
+  <polyline points="647.0,220.0 651.0,220.0 653.2,224.0 655.5,216.0 657.8,224.0 660.0,216.0 662.2,224.0 664.5,216.0 666.8,224.0 669.0,220.0 673.0,220.0" class="c8pb-samber" style="stroke-width:1.3;stroke-linejoin:round"/>
+  <circle cx="520.0" cy="220.0" r="7.0" class="c8pb-fsblue" style="stroke:var(--fig-blue);stroke-width:1.4"/>
+  <circle cx="560.0" cy="220.0" r="7.0" class="c8pb-fsblue" style="stroke:var(--fig-blue);stroke-width:1.4"/>
+  <circle cx="600.0" cy="220.0" r="7.0" class="c8pb-fsblue" style="stroke:var(--fig-blue);stroke-width:1.4"/>
+  <circle cx="640.0" cy="220.0" r="7.0" class="c8pb-fsblue" style="stroke:var(--fig-blue);stroke-width:1.4"/>
+  <circle cx="680.0" cy="220.0" r="7.0" class="c8pb-fsblue" style="stroke:var(--fig-blue);stroke-width:1.4"/>
+  <line x1="580.0" y1="242.0" x2="594.0" y2="242.0" class="c8pb-sink" style="stroke-width:1.1"/>
+  <polygon points="600.0,242.0 593.0,245.2 593.0,238.8" class="c8pb-fink"/>
+  <line x1="580.0" y1="242.0" x2="566.0" y2="242.0" class="c8pb-sink" style="stroke-width:1.1"/>
+  <polygon points="560.0,242.0 567.0,238.8 567.0,245.2" class="c8pb-fink"/>
+  <text x="580.0" y="260.0" class="c8pb-tink c8pb-it" style="font-size:14px" text-anchor="middle">a</text>
+  <text x="508.0" y="170.0" class="c8pb-tink c8pb-it" style="font-size:14px" text-anchor="end">l</text>
+  <text x="660.0" y="210.0" class="c8pb-tamber c8pb-it" style="font-size:14px" text-anchor="middle">k</text>
+  <text x="600.0" y="90.0" class="c8pb-tink c8pb-b" style="font-size:13px" text-anchor="middle">결합 진자 사슬</text>
+</svg>
