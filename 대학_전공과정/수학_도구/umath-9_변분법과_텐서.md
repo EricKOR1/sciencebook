@@ -107,7 +107,8 @@ $$
 이다. 둘째, 도함수가 붙은 항을 **부분 적분**으로 옮긴다. 양 끝에서 0인 함수 $\eta(x)$에 대해
 
 $$
-\int_a^b g(x)\,\eta'(x)\,dx = \big[g\,\eta\big]_a^b - \int_a^b g'(x)\,\eta(x)\,dx = -\int_a^b g'(x)\,\eta(x)\,dx
+\begin{aligned}\int_a^b g\,\eta'\,dx &= \big[g\,\eta\big]_a^b - \int_a^b g'\,\eta\,dx \\
+&= -\int_a^b g'(x)\,\eta(x)\,dx\end{aligned}
 $$
 
 경계 항이 사라지는 것은 $\eta(a) = \eta(b) = 0$이기 때문이다. 이 한 줄이 오일러–라그랑주 방정식의 핵심 단계가 된다(STEP 3 ①).
@@ -131,7 +132,9 @@ $$
 수학 도구 3 '벡터 연산 요약'의 벡터곱은 순환 규칙으로 기억했다.
 
 $$
-(\mathbf{A}\times\mathbf{B})_x = A_yB_z - A_zB_y, \quad (\mathbf{A}\times\mathbf{B})_y = A_zB_x - A_xB_z, \quad (\mathbf{A}\times\mathbf{B})_z = A_xB_y - A_yB_x
+\begin{aligned}(\mathbf{A}\times\mathbf{B})_x &= A_yB_z - A_zB_y \\
+(\mathbf{A}\times\mathbf{B})_y &= A_zB_x - A_xB_z \\
+(\mathbf{A}\times\mathbf{B})_z &= A_xB_y - A_yB_x\end{aligned}
 $$
 
 $x \to y \to z \to x$ 순서로 돌린 항은 $+$, 거꾸로 돈 항은 $-$이다. STEP 3 ⑤의 레비-치비타 기호는 이 '순환이면 $+$, 거꾸로면 $-$, 겹치면 0'을 숫자 하나로 담은 것이다. 강체가 각속도 $\boldsymbol{\omega}$로 돌 때 각 점의 속도 $\mathbf{v} = \boldsymbol{\omega}\times\mathbf{r}$, 토크 $\boldsymbol{\tau} = \mathbf{r}\times\mathbf{F}$, 로런츠 힘 $q\mathbf{v}\times\mathbf{B}$가 모두 이 꼴이다.
@@ -158,7 +161,7 @@ $$
 | 가장 빨리 미끄러져 내려가는 곡선 | 시간 $\int ds/v$ | $\sqrt{1 + y'^2}/\sqrt{2gy}$ |
 | 넓이가 가장 작은 회전면(비누막) | 넓이 $2\pi\int r\,ds$ | $y\sqrt{1 + y'^2}$ |
 | 굴절률 $n(y)$인 매질의 광선 | 광학 거리 $\int n\,ds$ | $n(y)\sqrt{1 + y'^2}$ |
-| 입자의 운동(해밀턴 원리) | 작용 $\int L\,dt$ | $\tfrac12m\dot{x}^2 - V(x)$ |
+| 입자의 운동(해밀턴 원리) | 작용 $\int \mathcal{L}\,dt$ | $\tfrac12m\dot{x}^2 - U(x)$ |
 
 마지막 줄은 독립 변수가 시간 $t$이고 함수가 $x(t)$인 같은 꼴이다. 변분법의 결과는 이름만 바꾸어 역학에 그대로 쓰인다.
 
@@ -202,13 +205,13 @@ $$
 
 #### 짧은 적용 — 해밀턴 원리와 뉴턴 방정식
 
-독립 변수를 $t$, 함수를 $x(t)$, $F$를 $L = \tfrac12m\dot{x}^2 - V(x)$로 바꾸면 $\partial L/\partial x = -V'(x)$, $\partial L/\partial\dot{x} = m\dot{x}$이므로 오일러–라그랑주 방정식은
+독립 변수를 $t$, 함수를 $x(t)$, $F$를 라그랑지안 $\mathcal{L} = \tfrac12m\dot{x}^2 - U(x)$(운동 에너지 − 퍼텐셜 에너지)로 바꾸면 $\partial\mathcal{L}/\partial x = -U'(x)$, $\partial\mathcal{L}/\partial\dot{x} = m\dot{x}$이므로 오일러–라그랑주 방정식은
 
 $$
--V'(x) - \frac{d}{dt}(m\dot{x}) = 0 \quad\Longleftrightarrow\quad m\ddot{x} = -\frac{dV}{dx}
+-U'(x) - \frac{d}{dt}(m\dot{x}) = 0 \quad\Longleftrightarrow\quad m\ddot{x} = -\frac{dU}{dx}
 $$
 
-곧 뉴턴의 운동 방정식이다. "실제 운동은 작용 $\int L\,dt$를 정류로 만드는 경로"라는 **해밀턴 원리**와 일반화 좌표·구속력·대칭과 보존 법칙은 고전역학 「변분 원리와 라그랑주 역학」에서 본격적으로 다룬다. 여기서는 그 수학적 엔진이 방금 유도한 식이라는 것만 확인해 둔다.
+곧 뉴턴의 운동 방정식이다. "실제 운동은 작용 $\int\mathcal{L}\,dt$를 정류로 만드는 경로"라는 **해밀턴 원리**와 일반화 좌표·구속력·대칭과 보존 법칙은 고전역학 「변분 원리와 라그랑주 역학」에서 본격적으로 다룬다. 여기서는 그 수학적 엔진이 방금 유도한 식이라는 것만 확인해 둔다.
 
 #### 예제 1 — 평면의 최단 경로와 이웃 곡선
 
@@ -261,7 +264,7 @@ $$
 \frac{d}{dx}\!\left(F - y'\frac{\partial F}{\partial y'}\right) = y'\left[\frac{\partial F}{\partial y} - \frac{d}{dx}\frac{\partial F}{\partial y'}\right] = 0
 $$
 
-이다($\partial F/\partial y'\cdot y''$ 항이 상쇄된다). 역학에서 $L$에 $t$가 드러나지 않을 때 이 양이 (부호를 바꾼) **에너지**가 되고, $L$에 어떤 좌표가 없을 때 첫째 줄의 양이 **보존되는 운동량**이 된다. 대칭과 보존의 관계(뇌터 정리)의 씨앗이 이 표 안에 있다.
+이다($\partial F/\partial y'\cdot y''$ 항이 상쇄된다). 역학에서 $\mathcal{L}$에 $t$가 드러나지 않을 때 이 양이 (부호를 바꾼) **에너지**가 되고, $\mathcal{L}$에 어떤 좌표가 없을 때 첫째 줄의 양이 **보존되는 운동량**이 된다. 대칭과 보존의 관계(뇌터 정리)의 씨앗이 이 표 안에 있다.
 
 #### 최속 강하선 — 가장 빨리 미끄러져 내려가는 곡선
 
@@ -276,7 +279,8 @@ $$
 **풀이** $F$에 $x$가 없으므로 벨트라미 항등식을 쓴다. $\partial F/\partial y' = y'/\big(\sqrt{2gy}\sqrt{1 + y'^2}\big)$이므로
 
 $$
-F - y'\frac{\partial F}{\partial y'} = \frac{1}{\sqrt{2gy}\,\sqrt{1 + y'^2}} = \text{일정} \quad\Longrightarrow\quad y\,(1 + y'^2) = 2a
+\begin{aligned}F - y'\frac{\partial F}{\partial y'} &= \frac{1}{\sqrt{2gy}\,\sqrt{1 + y'^2}} = \text{일정} \\
+\Longrightarrow\quad y\,(1 + y'^2) &= 2a\end{aligned}
 $$
 
 ($2a$는 상수). 이 미분방정식은 매개변수 $\theta$로 풀린다.
@@ -308,7 +312,8 @@ $a = 0.50\ \mathrm{m}$인 사이클로이드의 맨 아래 점 $B(\pi a, 2a) = (
 (2) 직선의 길이 $\ell = a\sqrt{\pi^2 + 4} = 1.862\ \mathrm{m}$, 기울기 방향 가속도 $g\sin\alpha = g\cdot2a/\ell$로 일정하다. $\ell = \tfrac12(g\sin\alpha)T^2$에서
 
 $$
-T = \sqrt{\frac{2\ell}{g\sin\alpha}} = \sqrt{\frac{\ell^2}{ga}} = \sqrt{\pi^2 + 4}\,\sqrt{\frac{a}{g}} = 0.841\ \mathrm{s}
+\begin{aligned}T &= \sqrt{\frac{2\ell}{g\sin\alpha}} = \sqrt{\frac{\ell^2}{ga}} \\
+&= \sqrt{\pi^2 + 4}\,\sqrt{\frac{a}{g}} = 0.841\ \mathrm{s}\end{aligned}
 $$
 
 **의미** 길이가 가장 짧은 직선이 18 % 더 느리다. 사이클로이드는 처음에 수직으로 떨어져 속력을 빨리 얻은 뒤, 길어진 경로를 빠른 속력으로 지나간다. 두 시간의 비 $\sqrt{\pi^2 + 4}/\pi = 1.185$는 $a$와 $g$에 무관하다. 차원 점검: $\sqrt{a/g}$의 단위는 $\sqrt{\mathrm{m}/(\mathrm{m/s^2})} = \mathrm{s}$이다.
@@ -324,7 +329,8 @@ $$
 $F = r\sqrt{1 + r'^2}$에 $z$가 없으므로 벨트라미 항등식에서
 
 $$
-F - r'\frac{\partial F}{\partial r'} = \frac{r}{\sqrt{1 + r'^2}} = c \quad\Longrightarrow\quad r(z) = c\cosh\frac{z}{c}
+\begin{aligned}F - r'\frac{\partial F}{\partial r'} &= \frac{r}{\sqrt{1 + r'^2}} = c \\
+\Longrightarrow\quad r(z) &= c\cosh\frac{z}{c}\end{aligned}
 $$
 
 이다(대칭이므로 허리를 $z = 0$에 둔다. $r' = \sqrt{r^2/c^2 - 1}$을 적분하면 된다). 이 회전면을 **현수면(catenoid)** 이라 하고, 허리 반지름이 $c$이다. 고리 조건 $R = c\cosh(h/c)$가 $c$를 정한다.
@@ -359,7 +365,7 @@ $$
 \frac{\partial F}{\partial u} - \frac{\partial}{\partial x}\frac{\partial F}{\partial u_x} - \frac{\partial}{\partial y}\frac{\partial F}{\partial u_y} = 0
 $$
 
-을 얻는다. 예를 들어 $F = \tfrac12\lvert\nabla u\rvert^2$이면 $u_{xx} + u_{yy} = 0$, 곧 수학 도구 8의 **라플라스 방정식**이다. 정전기장은 장의 에너지 $\tfrac{\varepsilon_0}{2}\int\lvert\nabla V\rvert^2dV$를 최소로 하는 전위 분포이고, 기울기가 작은 비누막의 높이도 라플라스 방정식을 따른다. 장의 라그랑지안에서 맥스웰 방정식을 얻는 길이 여기서 출발한다.
+을 얻는다. 예를 들어 $F = \tfrac12\lvert\nabla u\rvert^2$이면 $u_{xx} + u_{yy} = 0$, 곧 수학 도구 8의 **라플라스 방정식**이다. 전하가 없는 영역에서 경계의 전위가 정해져 있으면, 정전기장은 장의 에너지 $\tfrac{\varepsilon_0}{2}\int\lvert\nabla V\rvert^2d\tau$($V$는 전위, $d\tau$는 부피 요소)를 최소로 하는 전위 분포이고, 기울기가 작은 비누막의 높이도 라플라스 방정식을 따른다. 장의 라그랑지안에서 맥스웰 방정식을 얻는 길이 여기서 출발한다.
 
 #### ✔ 바로 확인
 
@@ -563,7 +569,9 @@ $$
 두 지표를 맞바꾸면 부호가 바뀐다(**완전 반대칭**). 27개 원소 가운데 0이 아닌 것은 6개뿐이다. 이 기호 하나로
 
 $$
-(\mathbf{A}\times\mathbf{B})_i = \varepsilon_{ijk}A_jB_k, \qquad \mathbf{A}\cdot(\mathbf{B}\times\mathbf{C}) = \varepsilon_{ijk}A_iB_jC_k, \qquad (\nabla\times\mathbf{A})_i = \varepsilon_{ijk}\partial_jA_k
+\begin{aligned}(\mathbf{A}\times\mathbf{B})_i &= \varepsilon_{ijk}A_jB_k \\
+\mathbf{A}\cdot(\mathbf{B}\times\mathbf{C}) &= \varepsilon_{ijk}A_iB_jC_k \\
+(\nabla\times\mathbf{A})_i &= \varepsilon_{ijk}\partial_jA_k\end{aligned}
 $$
 
 를 쓸 수 있고, $3\times3$ 행렬의 행렬식은 $\det M = \varepsilon_{ijk}M_{1i}M_{2j}M_{3k}$이다. 예를 들어 $i = 1$이면 0이 아닌 항은 $\varepsilon_{123}A_2B_3 + \varepsilon_{132}A_3B_2 = A_2B_3 - A_3B_2$로 디딤돌 4의 $x$ 성분과 같다.
@@ -986,13 +994,13 @@ $$
 ct' = \gamma(ct - \beta x), \qquad x' = \gamma(x - \beta\,ct)
 $$
 
-이다. 이 변환으로 $x^2 + y^2$이 아니라 $s^2 = (ct)^2 - x^2 - y^2 - z^2$이 보존된다(직접 넣어 보면 $\gamma^2(1 - \beta^2) = 1$ 덕분에 확인된다). 회전이 '길이'를 지키는 변환이었듯, 로런츠 변환은 이 **불변 간격**을 지키는 변환이다. 닮음은 더 깊다. $\gamma = \cosh\varphi$, $\gamma\beta = \sinh\varphi$로 놓으면($\cosh^2 - \sinh^2 = 1$)
+이다. 이 변환으로 $x^2 + y^2$이 아니라 $s^2 = (ct)^2 - x^2 - y^2 - z^2$이 보존된다(직접 넣어 보면 $\gamma^2(1 - \beta^2) = 1$ 덕분에 확인된다). 회전이 '길이'를 지키는 변환이었듯, 로런츠 변환은 이 **불변 간격**을 지키는 변환이다. 닮음은 더 깊다. $\gamma = \cosh\phi$, $\gamma\beta = \sinh\phi$로 놓으면($\cosh^2 - \sinh^2 = 1$)
 
 $$
-\begin{pmatrix}ct' \\ x'\end{pmatrix} = \begin{pmatrix}\cosh\varphi & -\sinh\varphi \\ -\sinh\varphi & \cosh\varphi\end{pmatrix}\begin{pmatrix}ct \\ x\end{pmatrix}, \qquad \tanh\varphi = \beta
+\begin{pmatrix}ct' \\ x'\end{pmatrix} = \begin{pmatrix}\cosh\phi & -\sinh\phi \\ -\sinh\phi & \cosh\phi\end{pmatrix}\begin{pmatrix}ct \\ x\end{pmatrix}, \qquad \tanh\phi = \beta
 $$
 
-로 회전 행렬에서 삼각 함수를 쌍곡선 함수로 바꾼 꼴이다. $\varphi$를 **신속도(rapidity)** 라 한다. 같은 방향의 두 회전각이 더해지듯 같은 방향의 두 로런츠 변환은 신속도가 더해진다(문제 15).
+로 회전 행렬에서 삼각 함수를 쌍곡선 함수로 바꾼 꼴이다. $\phi$를 **신속도(rapidity)** 라 한다. 같은 방향의 두 회전각이 더해지듯 같은 방향의 두 로런츠 변환은 신속도가 더해진다(문제 15).
 
 #### 계량과 위·아래 지표
 
@@ -1009,7 +1017,7 @@ $$
 | 지키는 양 | $x^2 + y^2 + z^2$ | $(ct)^2 - x^2 - y^2 - z^2$ |
 | 계량 | $\delta_{ij}$ | $\eta_{\mu\nu} = \mathrm{diag}(1, -1, -1, -1)$ |
 | 변환 조건 | $R^\mathrm{T}R = I$ | $\Lambda^\mathrm{T}\eta\Lambda = \eta$ |
-| 매개변수 | 회전각 $\theta$ | 신속도 $\varphi$ ($\tanh\varphi = \beta$) |
+| 매개변수 | 회전각 $\theta$ | 신속도 $\phi$ ($\tanh\phi = \beta$) |
 | 불변량의 예 | 길이, $\mathbf{A}\cdot\mathbf{B}$ | 고유 시간, $p_\mu p^\mu = m^2c^2$ |
 
 **4-벡터의 예** 같은 규칙으로 바뀌는 네 성분 묶음은 모두 4-벡터이다. 4-운동량 $p^\mu = (E/c, \mathbf{p})$의 불변량 $p_\mu p^\mu = E^2/c^2 - p^2 = m^2c^2$에서 $E^2 = (pc)^2 + (mc^2)^2$이 나오고, 전하 밀도와 전류 밀도는 4-전류 $(c\rho, \mathbf{J})$, 전기장과 자기장은 함께 2계 반대칭 텐서 $F^{\mu\nu}$를 이룬다. 자세한 것은 고전역학 「특수 상대성 이론」과 전자기학 「전기역학과 상대성 이론」에서 다룬다.
@@ -1021,7 +1029,7 @@ $$
 **풀이**
 (1) $\gamma = 1/\sqrt{1 - 0.36} = 1.25$. $ct' = 1.25(5.0 - 0.60\times3.0) = 4.0\ \mathrm{m}$, $x' = 1.25(3.0 - 0.60\times5.0) = 0$.
 (2) S: $s^2 = 25 - 9 = 16\ \mathrm{m^2}$, S′: $s^2 = 16 - 0 = 16\ \mathrm{m^2}$.
-(3) $\varphi = \tanh^{-1}0.60 = \tfrac12\ln\dfrac{1.60}{0.40} = \ln2 = 0.693$
+(3) $\phi = \tanh^{-1}0.60 = \tfrac12\ln\dfrac{1.60}{0.40} = \ln2 = 0.693$
 
 **의미** S′에서 P는 O와 같은 장소($x' = 0$)에서 일어나므로, S′의 시계가 잰 $ct' = 4.0\ \mathrm{m}$($t' = 13\ \mathrm{ns}$)가 두 사건 사이의 **고유 시간**이고 이는 곧 $\sqrt{s^2}$이다. $s^2 > 0$(시간꼴)이면 두 사건을 같은 장소에서 일어나게 하는 기준틀이 있고, $s^2 < 0$(공간꼴)이면 어느 기준틀에서도 한쪽이 다른 쪽의 원인이 될 수 없다(문제 5).
 
@@ -1039,7 +1047,7 @@ $$
 
 1. $\mathrm{diag}(1, -1, -1, -1)$
 2. O
-3. $\gamma = 1/0.6 = 1.67$, $\varphi = \tfrac12\ln(1.8/0.2) = \ln3 = 1.10$
+3. $\gamma = 1/0.6 = 1.67$, $\phi = \tfrac12\ln(1.8/0.2) = \ln3 = 1.10$
 4. $m^2c^2$ (정지 질량의 제곱 × $c^2$), 기준틀과 무관하다.
 
 </details>
@@ -1382,9 +1390,9 @@ $\partial F/\partial y = 2$, $\partial F/\partial y' = 2y'$이므로 $2 - 2y'' =
 
 **정답** (1) $15c/17 = 0.882c$ (2) 같다 (3) 서술
 
-(1) $\varphi = \ln2$씩이므로 합 $2\ln2 = \ln4$. $\beta = \tanh(\ln4) = \dfrac{4 - 1/4}{4 + 1/4} = \dfrac{15}{17} = 0.882$.
-(2) $1.20/1.36 = 0.882$로 같다. $\tanh$의 덧셈 정리 $\tanh(\varphi_1 + \varphi_2) = \dfrac{\tanh\varphi_1 + \tanh\varphi_2}{1 + \tanh\varphi_1\tanh\varphi_2}$가 곧 속도 덧셈 공식이다.
-(3) 같은 축 둘레의 두 회전은 각이 더해지지만 기울기 $\tan\theta$는 더해지지 않는다. 로런츠 변환은 신속도에 대한 '쌍곡선 회전'이므로 신속도가 더해지고, 속력 $\beta = \tanh\varphi$는 $\varphi$가 아무리 커도 1을 넘지 못한다.
+(1) $\phi = \ln2$씩이므로 합 $2\ln2 = \ln4$. $\beta = \tanh(\ln4) = \dfrac{4 - 1/4}{4 + 1/4} = \dfrac{15}{17} = 0.882$.
+(2) $1.20/1.36 = 0.882$로 같다. $\tanh$의 덧셈 정리 $\tanh(\phi_1 + \phi_2) = \dfrac{\tanh\phi_1 + \tanh\phi_2}{1 + \tanh\phi_1\tanh\phi_2}$가 곧 속도 덧셈 공식이다.
+(3) 같은 축 둘레의 두 회전은 각이 더해지지만 기울기 $\tan\theta$는 더해지지 않는다. 로런츠 변환은 신속도에 대한 '쌍곡선 회전'이므로 신속도가 더해지고, 속력 $\beta = \tanh\phi$는 $\phi$가 아무리 커도 1을 넘지 못한다.
 
 </details>
 
@@ -1441,7 +1449,7 @@ $\partial F/\partial y = 2$, $\partial F/\partial y' = 2y'$이므로 $2 - 2y'' =
 - 물리량은 **변환 규칙**으로 분류한다: 스칼라 $\phi' = \phi$, 벡터 $A'_i = R_{ij}A_j$, 2계 텐서 $T'_{ij} = R_{ik}R_{jl}T_{kl}$. 반대칭 텐서는 **축벡터**와 짝을 이룬다.
 - 대칭 텐서는 **주축**에서 대각이 된다. 관성 텐서 $I_{ij} = \sum m(r^2\delta_{ij} - x_ix_j)$, 변형력 $t_i = \sigma_{ij}n_j$, 변형 $\varepsilon_{ij} = \frac12(\partial_ju_i + \partial_iu_j)$, 전도도 $J_i = \sigma_{ij}E_j$가 모두 그렇다.
 - 직교 곡선 좌표의 기울기·발산·회전·라플라시안은 **척도 인자** $h_i$로 한꺼번에 쓰며, 면의 넓이가 좌표에 따라 변하는 효과가 $h$의 곱으로 들어간다.
-- 로런츠 변환은 불변 간격 $s^2 = \eta_{\mu\nu}x^\mu x^\nu$를 지키는 '쌍곡선 회전'이며, 신속도 $\varphi$($\tanh\varphi = \beta$)가 더해진다.
+- 로런츠 변환은 불변 간격 $s^2 = \eta_{\mu\nu}x^\mu x^\nu$를 지키는 '쌍곡선 회전'이며, 신속도 $\phi$($\tanh\phi = \beta$)가 더해진다.
 
 | 주요 식 | 쓰임 |
 |---|---|

@@ -140,7 +140,7 @@ $$
 먼 곳의 전위를 어림할 때는 $r' \ll r$ 인 비율로 전개한다(수학 도구 2). 자주 쓰는 꼴은
 
 $$
-(1 + \epsilon)^{-1/2} \approx 1 - \frac12\epsilon + \frac38\epsilon^2, \qquad (1 + \epsilon)^{-1} \approx 1 - \epsilon + \epsilon^2
+\begin{aligned} (1 + \epsilon)^{-1/2} &\approx 1 - \frac12\epsilon + \frac38\epsilon^2 \\ (1 + \epsilon)^{-1} &\approx 1 - \epsilon + \epsilon^2 \end{aligned}
 $$
 
 **예** $z$ 축 위 $z = \pm a$ 에 전하 $q$, 원점에 $-2q$ 가 있다. 축 위 먼 점($z = r \gg a$)의 전위는
@@ -256,10 +256,10 @@ $$
 **증명** 두 해의 장 $\mathbf{E}_1$, $\mathbf{E}_2$ 의 차이 $\mathbf{E}_3 = \mathbf{E}_1 - \mathbf{E}_2 = -\nabla V_3$ 을 생각한다. 도체 사이의 영역에서 $\nabla\cdot\mathbf{E}_3 = 0$ 이고, 각 도체 표면에서 $\oint\mathbf{E}_3\cdot d\mathbf{a} = (Q_i - Q_i)/\varepsilon_0 = 0$ 이며, 각 도체는 등전위이므로 $V_3$ 도 도체마다 일정하다. 벡터 항등식 $\nabla\cdot(V_3\mathbf{E}_3) = V_3\nabla\cdot\mathbf{E}_3 + \mathbf{E}_3\cdot\nabla V_3 = -E_3^2$ 을 영역 전체에서 적분하고 발산 정리를 쓰면
 
 $$
--\int_\mathcal{V} E_3^2\,d\tau = \oint_S V_3\,\mathbf{E}_3\cdot d\mathbf{a} = \sum_i V_{3,i}\oint_{S_i}\mathbf{E}_3\cdot d\mathbf{a} = 0
+\begin{aligned} -\int_\mathcal{V} E_3^2\,d\tau &= \oint_S V_3\,\mathbf{E}_3\cdot d\mathbf{a} \\ &= \sum_i V_{3,i}\oint_{S_i}\mathbf{E}_3\cdot d\mathbf{a} = 0 \end{aligned}
 $$
 
-이다. 둘째 등호는 각 도체 표면에서 $V_3$ 이 상수여서 적분 밖으로 나오기 때문이고, 셋째 등호는 각 면적분이 0 이기 때문이다(바깥 경계가 무한히 멀면 $V_3E_3 r^2 \sim 1/r \to 0$). 피적분 함수 $E_3^2 \ge 0$ 이므로 $\mathbf{E}_3 = 0$ 이다. ∎
+이다. 둘째 등호는 각 도체 표면에서 $V_3$ 이 상수여서 적분 밖으로 나오기 때문이고, 셋째 등호는 각 면적분이 0 이기 때문이다. 영역이 무한히 먼 곳까지 뻗으면 바깥 경계를 반지름 $r$ 인 큰 구면으로 잡는다. 두 해 모두 먼 곳에서 $V \to 0$ 이므로 $V_3$ 은 $1/r$, $E_3$ 은 $1/r^2$ 보다 느리지 않게 줄고, 그 구면의 적분은 $V_3E_3\cdot4\pi r^2 \sim 1/r \to 0$ 이다. 피적분 함수 $E_3^2 \ge 0$ 이므로 $\mathbf{E}_3 = 0$ 이다. ∎
 
 같은 계산을 경계에서 $V$ 대신 법선 미분 $\partial V/\partial n$ 이 주어진 경우(노이만 조건)에 하면, 전위가 상수 하나 차이를 빼고 정해진다는 것도 알 수 있다.
 
@@ -280,7 +280,7 @@ $$
 (1) 대칭으로 보아 $V = A + B/r$ (디딤돌 1)라 **추측**한다. 경계 조건 $V(R_1) = 100$, $V(R_2) = 0$ 에서
 
 $$
-B = \frac{100\ \mathrm{V}}{1/R_1 - 1/R_2} = \frac{100}{50 - 16.67}\ \mathrm{V\cdot m} = 3.0\ \mathrm{V\cdot m}, \qquad A = -\frac{B}{R_2} = -50\ \mathrm{V}
+\begin{aligned} B &= \frac{100\ \mathrm{V}}{1/R_1 - 1/R_2} = \frac{100\ \mathrm{V\cdot m}}{50 - 16.67} = 3.0\ \mathrm{V\cdot m} \\ A &= -\frac{B}{R_2} = -50\ \mathrm{V} \end{aligned}
 $$
 
 이 함수는 라플라스 방정식과 두 경계 조건을 모두 만족하므로, 첫째 유일성 정리에 따라 **유일한 답**이다. 대칭성을 가정했는지 따질 필요도 없다.
@@ -323,7 +323,7 @@ $xy$ 평면에 접지된 무한 도체 평면이 있고, 그 위 $(0, 0, d)$ 에
 이다. 평면을 치우고 거울 위치 $(0, 0, -d)$ 에 $-q$ 를 놓아 보자.
 
 $$
-V(x, y, z) = kq\left[\frac{1}{\sqrt{x^2 + y^2 + (z - d)^2}} - \frac{1}{\sqrt{x^2 + y^2 + (z + d)^2}}\right]
+\begin{aligned} V(x, y, z) = kq\bigg[&\frac{1}{\sqrt{x^2 + y^2 + (z - d)^2}} \\ &- \frac{1}{\sqrt{x^2 + y^2 + (z + d)^2}}\bigg] \end{aligned}
 $$
 
 $z = 0$ 에서 두 항이 같아 $V = 0$ 이고, 먼 곳에서 $V \to 0$ 이며, $z > 0$ 안의 전하는 $q$ 하나뿐이다($-q$ 는 영역 밖). 세 조건을 모두 만족하므로 첫째 유일성 정리에 따라 **이것이 $z > 0$ 의 정확한 전위**이다. 도체 안($z < 0$)의 전위는 물론 0 이다. 영상 전하가 '보이는' 곳은 $z > 0$ 뿐이다.
@@ -335,7 +335,7 @@ $z = 0$ 에서 두 항이 같아 $V = 0$ 이고, 먼 곳에서 $V \to 0$ 이며,
 도체 표면의 전하 밀도는 표면 바로 바깥의 전위 기울기로 정해진다(「전자기학 1」의 경계 조건 $\sigma = -\varepsilon_0\,\partial V/\partial n$, 여기서 $n = z$). $z = 0$ 에서 미분하면 두 항이 같은 기여를 하여
 
 $$
-\left.\frac{\partial V}{\partial z}\right|_{z=0} = \frac{2kqd}{(\rho^2 + d^2)^{3/2}}, \qquad \sigma(\rho) = -\frac{qd}{2\pi(\rho^2 + d^2)^{3/2}}
+\begin{aligned} \left.\frac{\partial V}{\partial z}\right|_{z=0} &= \frac{2kqd}{(\rho^2 + d^2)^{3/2}} \\ \sigma(\rho) &= -\frac{qd}{2\pi(\rho^2 + d^2)^{3/2}} \end{aligned}
 $$
 
 이다($\rho^2 = x^2 + y^2$, 평면 위에서 원점까지의 거리). 유도 전하는 $q$ 바로 아래($\rho = 0$)에서 $-q/2\pi d^2$ 로 가장 진하고, 멀어지면 $\rho^{-3}$ 으로 옅어진다. 반지름 $\rho$ 안의 유도 전하는
@@ -423,7 +423,7 @@ $$
 이다. 곧 구면 위의 모든 점에서 $\ell_b/\ell_a = R/a$ 로 일정하고, $kq/\ell_a + kq'/\ell_b = kq/\ell_a - kq/\ell_a = 0$ 이다. 구면 전체가 0 V 이므로 유일성 정리에 따라 구 바깥의 전위는
 
 $$
-V(\mathbf{r}) = kq\left[\frac{1}{\lvert\mathbf{r} - a\hat{\mathbf{z}}\rvert} - \frac{R/a}{\lvert\mathbf{r} - (R^2/a)\hat{\mathbf{z}}\rvert}\right]
+\begin{aligned} V(\mathbf{r}) = kq\bigg[&\frac{1}{\lvert\mathbf{r} - a\hat{\mathbf{z}}\rvert} \\ &- \frac{R/a}{\lvert\mathbf{r} - (R^2/a)\hat{\mathbf{z}}\rvert}\bigg] \end{aligned}
 $$
 
 이다. (두 점까지 거리의 비가 일정한 점들의 자리가 구면이라는 것은 '아폴로니오스의 원'을 3차원으로 늘린 것이다.)
@@ -468,7 +468,7 @@ $$
 (1) $q' = -qR/a = -0.50\ \mathrm{nC}$, $b = R^2/a = 5.0\ \mathrm{cm}$.
 
 $$
-F = \frac{kqq'}{(a - b)^2} = \frac{(8.988\times10^9)(1.0\times10^{-9})(-0.50\times10^{-9})}{(0.15)^2}\ \mathrm{N} = -2.0\times10^{-7}\ \mathrm{N}
+\begin{aligned} F &= \frac{kqq'}{(a - b)^2} = \frac{(8.988\times10^9)(1.0\times10^{-9})(-0.50\times10^{-9})}{(0.15)^2}\ \mathrm{N} \\ &= -2.0\times10^{-7}\ \mathrm{N} \end{aligned}
 $$
 
 (음수는 인력, 구 쪽으로).
@@ -592,7 +592,7 @@ $$
 $V = R(r)\Theta(\theta)$ 를 디딤돌 1의 구면 라플라시안에 넣고 $r^2/(R\Theta)$ 를 곱하면
 
 $$
-\underbrace{\frac{1}{R}\frac{d}{dr}\!\left(r^2\frac{dR}{dr}\right)}_{r\ \text{만의 함수}} = \underbrace{-\frac{1}{\Theta\sin\theta}\frac{d}{d\theta}\!\left(\sin\theta\frac{d\Theta}{d\theta}\right)}_{\theta\ \text{만의 함수}} = l(l + 1)
+\begin{aligned} \underbrace{\frac{1}{R}\frac{d}{dr}\!\left(r^2\frac{dR}{dr}\right)}_{r\ \text{만의 함수}} &= \underbrace{-\frac{1}{\Theta\sin\theta}\frac{d}{d\theta}\!\left(\sin\theta\frac{d\Theta}{d\theta}\right)}_{\theta\ \text{만의 함수}} \\ &= l(l + 1) \end{aligned}
 $$
 
 이다. 분리 상수를 $l(l + 1)$ 로 쓴 것은 각 방정식(르장드르 방정식)이 $\theta = 0, \pi$ 에서 유한한 해를 가지려면 $l$ 이 0 이상의 정수여야 하기 때문이고, 그 해가 $\Theta = P_l(\cos\theta)$ 이다(수학 도구 8 ⑦). 지름 방정식 $(r^2R')' = l(l + 1)R$ 에 $R = r^\alpha$ 를 넣으면 $\alpha(\alpha + 1) = l(l + 1)$, 곧 $\alpha = l$ 또는 $\alpha = -(l + 1)$ 이다.
@@ -663,7 +663,7 @@ $$
 를 가진 것처럼 장을 일그러뜨린다. 유도 전하 밀도는
 
 $$
-\sigma = -\varepsilon_0\left.\frac{\partial V}{\partial r}\right|_R = \varepsilon_0E_0\left(1 + \frac{2R^3}{R^3}\right)\cos\theta = 3\varepsilon_0E_0\cos\theta
+\begin{aligned} \sigma = -\varepsilon_0\left.\frac{\partial V}{\partial r}\right|_R &= \varepsilon_0E_0\left(1 + \frac{2R^3}{R^3}\right)\cos\theta \\ &= 3\varepsilon_0E_0\cos\theta \end{aligned}
 $$
 
 로, 북반구는 양, 남반구는 음이며 전체는 0 이다. 표면의 장은 $\sigma/\varepsilon_0 = 3E_0\cos\theta$ 이므로 **극에서 바깥 장의 3배**로 세진다.
@@ -713,7 +713,7 @@ $$
 이다. $\phi$ 와 $\phi + 2\pi$ 는 같은 점이므로 $\Phi$ 는 주기 $2\pi$ 여야 하고, $k$ 는 0 이상의 정수이다. 지름 방정식에 $S = s^\alpha$ 를 넣으면 $\alpha = \pm k$ 이고, $k = 0$ 이면 디딤돌 1의 $\ln s$ 가 나온다.
 
 $$
-V(s, \phi) = a_0 + b_0\ln s + \sum_{k=1}^\infty\Big[s^k(a_k\cos k\phi + b_k\sin k\phi) + s^{-k}(c_k\cos k\phi + d_k\sin k\phi)\Big]
+\begin{aligned} V(s, \phi) = a_0 + b_0\ln s + \sum_{k=1}^\infty\Big[&s^k(a_k\cos k\phi + b_k\sin k\phi) \\ &+ s^{-k}(c_k\cos k\phi + d_k\sin k\phi)\Big] \end{aligned}
 $$
 
 구면 해와 나란히 놓으면 구조가 보인다. 구에서 $r^l$, $r^{-(l+1)}$ 이 짝이었다면 원통에서는 $s^k$, $s^{-k}$ 가 짝이고, 구의 $1/r$ (점전하)에 해당하는 것이 원통의 $\ln s$ (선전하)이다.
@@ -857,7 +857,7 @@ $z$ 축 위 $z = a$ 에 $+3q$, $z = -a$ 에 $-q$ 가 있다.
 원점에 쌍극자 $\mathbf{p} = p\hat{\mathbf{z}}$ 가 있으면 $V = kp\cos\theta/r^2$ 이다. 구면 좌표의 기울기로 $\mathbf{E} = -\nabla V$ 를 구하면
 
 $$
-E_r = -\frac{\partial V}{\partial r} = \frac{2kp\cos\theta}{r^3}, \qquad E_\theta = -\frac{1}{r}\frac{\partial V}{\partial\theta} = \frac{kp\sin\theta}{r^3}, \qquad E_\phi = 0
+\begin{aligned} E_r &= -\frac{\partial V}{\partial r} = \frac{2kp\cos\theta}{r^3} \\ E_\theta &= -\frac{1}{r}\frac{\partial V}{\partial\theta} = \frac{kp\sin\theta}{r^3}, \qquad E_\phi = 0 \end{aligned}
 $$
 
 이다. $\mathbf{p} = p\cos\theta\,\hat{\mathbf{r}} - p\sin\theta\,\hat{\boldsymbol{\theta}}$ 임을 쓰면 $3(\mathbf{p}\cdot\hat{\mathbf{r}})\hat{\mathbf{r}} - \mathbf{p} = 2p\cos\theta\,\hat{\mathbf{r}} + p\sin\theta\,\hat{\boldsymbol{\theta}}$ 이므로, 좌표에 무관한 꼴로
@@ -871,7 +871,7 @@ $$
 **전기력선과 등전위선** 전기력선은 장과 나란하므로 $dr/(r\,d\theta) = E_r/E_\theta = 2\cos\theta/\sin\theta$ 이다. 적분하면 $\ln r = 2\ln\sin\theta + C$, 곧
 
 $$
-r = r_0\sin^2\theta \qquad (\text{전기력선}), \qquad r^2 = C'\cos\theta \qquad (\text{등전위선})
+\begin{aligned} r &= r_0\sin^2\theta &&(\text{전기력선}) \\ r^2 &= C'\cos\theta &&(\text{등전위선}) \end{aligned}
 $$
 
 이다. 전기력선 하나는 적도면에서 원점으로부터 가장 멀리($r_0$) 나가며, 지구 자기장의 자기력선과 같은 모양이다.
@@ -928,7 +928,7 @@ $$
 간격 $h$ 인 정사각 격자의 점 $(i, j)$ 에서 $V_{i,j} = V(ih, jh)$ 라 하자. 테일러 전개
 
 $$
-V(x \pm h) = V \pm hV' + \frac{h^2}{2}V'' \pm \frac{h^3}{6}V''' + \frac{h^4}{24}V'''' + \cdots
+\begin{aligned} V(x \pm h) = V &\pm hV' + \frac{h^2}{2}V'' \\ &\pm \frac{h^3}{6}V''' + \frac{h^4}{24}V'''' + \cdots \end{aligned}
 $$
 
 에서 두 식을 더하면 홀수 차 항이 지워져 $V(x + h) + V(x - h) - 2V(x) = h^2V'' + O(h^4)$ 이다. $y$ 방향도 같으므로
@@ -940,7 +940,7 @@ $$
 이고, 오차는 $O(h^2)$ 이다. 푸아송 방정식 $\nabla^2V = -\rho/\varepsilon_0$ 을 이 식으로 바꾸면
 
 $$
-V_{i,j} = \frac14\left(V_{i+1,j} + V_{i-1,j} + V_{i,j+1} + V_{i,j-1}\right) + \frac{h^2}{4}\frac{\rho_{i,j}}{\varepsilon_0}
+\begin{aligned} V_{i,j} = \frac14\big(&V_{i+1,j} + V_{i-1,j} + V_{i,j+1} + V_{i,j-1}\big) \\ &+ \frac{h^2}{4}\frac{\rho_{i,j}}{\varepsilon_0} \end{aligned}
 $$
 
 이다. 전하가 없으면 **각 점의 값은 이웃 네 점의 평균**이다. ①의 평균값 성질을 격자에 옮긴 것이고, 예제 1의 '평균과의 차이 = $\frac{R^2}{4}\nabla^2V$' 와 같은 구조이다. 3차원에서는 이웃 6개의 평균이다.

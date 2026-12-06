@@ -67,7 +67,7 @@ flowchart LR
 
 | 이전 단원 | 그때 배운 것 | 이 단원에서 확장되는 것 |
 |---|---|---|
-| 일반물리학 「중력·진동·유체」 | 단순 조화 운동 $x = A\cos(\omega t + \phi)$, $E = \frac12kA^2$, 단진자·물리 진자, 감쇠·강제 진동의 결과 식, 공명 봉우리의 높이와 폭을 $Q$ 가 정한다는 것 | 복소 진폭·위상 공간으로 다시 쓰기, $Q$ 의 네 가지 정의와 그 같음, 흡수 일률의 유도, 큰 진폭 주기의 정확한 식 |
+| 일반물리학 「중력·진동·유체」 | 단순 조화 운동 $x = A\cos(\omega t + \phi)$, $E = \frac12kA^2$, 단진자·물리 진자, 감쇠·강제 진동의 결과 식, 공명 봉우리의 높이와 폭을 $Q$ 가 정한다는 것 | 복소 진폭·위상 공간으로 다시 쓰기, $Q$ 의 여러 정의와 그 같음, 흡수 일률의 유도, 큰 진폭 주기의 정확한 식 |
 | 수학 도구 4 「상미분방정식」 | 특성 방정식과 감쇠의 세 경우(판별식), 미정 계수법과 복소 지수로 구한 정상 상태 진폭·위상, 반치폭 $=\omega_0/Q$ | 처음 조건을 맞춘 전체 해(과도 해)의 물리, 흡수 일률의 로런츠 꼴과 선폭–수명 관계, 충격 응답과 그린 함수 |
 | 수학 도구 6 「복소수와 푸리에 해석」 | 위상자, 복소 임피던스, 푸리에 급수와 파스발 정리, 로런츠 함수 | 주기 구동력의 배음별 응답, 응답 함수 $\chi(\omega)$ 와 그린 함수의 관계 |
 | 수학 도구 8 「편미분방정식과 특수 함수」 | 디랙 델타 함수 | 충격력의 표현과 그린 함수의 정의 |
@@ -111,7 +111,10 @@ $$
 복소 진폭 $\tilde{X}$ 하나에 진폭 $X$ 와 위상 $\phi$ 가 함께 들어 있다. 시간 미분은 $i\omega$ 를 곱하는 것이므로 속도의 복소 진폭은 $i\omega\tilde{X}$ 이다. 같은 진동수로 진동하는 두 양 $a(t) = \mathrm{Re}[\tilde{A}e^{i\omega t}]$, $b(t) = \mathrm{Re}[\tilde{B}e^{i\omega t}]$ 의 **곱**은 실수부끼리 곱해야 한다(복소수끼리 곱한 뒤 실수부를 취하면 틀린다). $\mathrm{Re}\,z = (z + z^*)/2$ 를 쓰면
 
 $$
-a(t)\,b(t) = \frac14\left[\tilde{A}\tilde{B}e^{2i\omega t} + \tilde{A}\tilde{B}^* + \tilde{A}^*\tilde{B} + \tilde{A}^*\tilde{B}^*e^{-2i\omega t}\right]
+\begin{aligned}
+a(t)\,b(t) = \frac14\Big[&\tilde{A}\tilde{B}e^{2i\omega t} + \tilde{A}\tilde{B}^* \\
+&+ \tilde{A}^*\tilde{B} + \tilde{A}^*\tilde{B}^*e^{-2i\omega t}\Big]
+\end{aligned}
 $$
 
 이고, $e^{\pm2i\omega t}$ 항은 한 주기 동안 평균하면 0이다. 따라서
@@ -169,7 +172,7 @@ E &= \frac12m\dot{x}^2 + \frac12kx^2 \\
 \end{aligned}
 $$
 
-운동 에너지와 퍼텐셜 에너지는 진동수 $2\omega_0$ 로 주고받고, 한 주기 평균은 각각 $E/2$ 로 같다($\langle\cos^2\rangle = \frac12$). 이 '평균의 같음'은 퍼텐셜이 $x^2$ 에 비례하기 때문이다. 일반적으로 $U \propto x^n$ 이면 $\langle K\rangle = \frac{n}{2}\langle U\rangle$ 이며(비리얼 정리, 고전역학 6), $n = 2$ 가 조화 진동자이다.
+운동 에너지와 퍼텐셜 에너지는 진동수 $2\omega_0$ 로 주고받고, 한 주기 평균은 각각 $E/2$ 로 같다($\langle\cos^2\rangle = \frac12$). 이 '평균의 같음'은 퍼텐셜이 $x^2$ 에 비례하기 때문이다. 일반적으로 $U \propto x^n$ 이면 $\langle\frac12m\dot{x}^2\rangle = \frac{n}{2}\langle U\rangle$ 이며(비리얼 정리, 고전역학 6. 고전역학 과목은 운동 에너지를 $T$ 로 쓰지만, 이 단원에서는 $T$ 가 주기이므로 식으로 적는다), $n = 2$ 가 조화 진동자이다.
 
 #### 위상 공간 궤적
 
@@ -295,10 +298,14 @@ $$
 속도에 비례하는 저항력 $-b\dot{x}$ 를 넣으면 $m\ddot{x} + b\dot{x} + kx = 0$ 이다. 이 단원에서는 두 감쇠율을 함께 쓴다.
 
 $$
-\ddot{x} + 2\beta\dot{x} + \omega_0^2x = 0, \qquad \beta = \frac{b}{2m}\ (\text{진폭 감쇠율}), \quad \Gamma = 2\beta = \frac{b}{m}\ (\text{에너지 감쇠율})
+\begin{aligned}
+&\ddot{x} + 2\beta\dot{x} + \omega_0^2x = 0 \\
+&\beta = \frac{b}{2m}\ (\text{진폭 감쇠율}) \\
+&\Gamma = 2\beta = \frac{b}{m}\ (\text{에너지 감쇠율})
+\end{aligned}
 $$
 
-(수학 도구 4의 $\gamma$ 는 여기의 $\beta$, 수학 도구 6의 $\gamma$ 는 여기의 $\Gamma$ 이다. 책마다 다르니 식을 쓸 때 늘 정의를 확인한다.) 특성근 $\lambda = -\beta \pm \sqrt{\beta^2 - \omega_0^2}$ 에서 세 경우가 나온다는 것은 수학 도구 4에서 보았다. 여기서는 물리적 의미만 정리한다.
+(수학 도구 4·10의 $\gamma$ 는 여기의 $\beta$, 수학 도구 6의 $\gamma$ 는 여기의 $\Gamma$ 이다. 책마다 다르니 식을 쓸 때 늘 정의를 확인한다.) 특성근 $\lambda = -\beta \pm \sqrt{\beta^2 - \omega_0^2}$ 에서 세 경우가 나온다는 것은 수학 도구 4에서 보았다. 여기서는 물리적 의미만 정리한다.
 
 | 경우 | 조건 | 해의 꼴 | 물리적 그림 |
 |---|---|---|---|
@@ -327,7 +334,7 @@ $$
 
 진폭이 $e^{-\beta t}$ 로 줄고 에너지는 진폭의 제곱이므로 $e^{-2\beta t} = e^{-\Gamma t}$ 로 준다는 것과 맞는다. 실제 $E(t)$ 는 매끄러운 지수 함수가 아니라 계단 모양이다. 속도가 0인 양 끝점에서는 에너지가 줄지 않고, 평형점을 지날 때 가장 빨리 준다.
 
-#### Q 인자의 네 얼굴
+#### Q 인자의 여러 얼굴
 
 감쇠의 약함을 나타내는 **Q 인자(quality factor)** 는 여러 방식으로 정의되며, 약감쇠에서는 모두 같다.
 
@@ -407,7 +414,10 @@ $$
 이다. 힘의 복소 진폭에 곱하기만 하면 변위의 복소 진폭이 나오는 이 함수 $\chi(\omega)$ 를 **응답 함수(response function, 감수율)** 라 한다. 크기와 위상은
 
 $$
-X = \frac{F_0/m}{\sqrt{(\omega_0^2 - \omega^2)^2 + \Gamma^2\omega^2}}, \qquad \tan\delta = \frac{\Gamma\omega}{\omega_0^2 - \omega^2}\quad(0 \le \delta \le \pi)
+\begin{aligned}
+X &= \frac{F_0/m}{\sqrt{(\omega_0^2 - \omega^2)^2 + \Gamma^2\omega^2}} \\
+\tan\delta &= \frac{\Gamma\omega}{\omega_0^2 - \omega^2}\quad(0 \le \delta \le \pi)
+\end{aligned}
 $$
 
 이고 $x = X\cos(\omega t - \delta)$ 이다. 정상 상태는 **구동 진동수** $\omega$ 로 진동하며, 고유 진동수 $\omega_0$ 는 진폭과 위상만 정한다. 저주파에서는 용수철이($\delta \to 0$), 공명에서는 저항력이($\delta = 90^\circ$), 고주파에서는 관성이($\delta \to 180^\circ$) 응답을 지배한다.
@@ -423,10 +433,13 @@ $$
 $\chi = \chi' - i\chi''$ 로 쓰면 $X_\mathrm{el} = F_0\chi'$, $X_\mathrm{ab} = F_0\chi''$ 이고
 
 $$
-\chi'(\omega) = \frac{1}{m}\frac{\omega_0^2 - \omega^2}{(\omega_0^2 - \omega^2)^2 + \Gamma^2\omega^2}, \qquad \chi''(\omega) = \frac{1}{m}\frac{\Gamma\omega}{(\omega_0^2 - \omega^2)^2 + \Gamma^2\omega^2}
+\begin{aligned}
+\chi'(\omega) &= \frac{1}{m}\frac{\omega_0^2 - \omega^2}{(\omega_0^2 - \omega^2)^2 + \Gamma^2\omega^2} \\
+\chi''(\omega) &= \frac{1}{m}\frac{\Gamma\omega}{(\omega_0^2 - \omega^2)^2 + \Gamma^2\omega^2}
+\end{aligned}
 $$
 
-이다. **탄성 성분** $X_\mathrm{el}$ 은 공명에서 부호가 바뀌는 분산꼴이고, **흡수 성분** $X_\mathrm{ab}$ 는 공명에서 최대인 봉우리꼴이다. 탄성 성분은 한 주기 동안 계에 한 일을 고스란히 돌려주고, 흡수 성분만이 에너지를 실제로 빨아들인다. 빛이 물질을 지날 때 굴절률이 $\chi'$ 처럼, 흡수가 $\chi''$ 처럼 진동수에 따라 변하는 것(전자기학 8의 로런츠 진동자 모형)이 정확히 이 그림이다.
+이다. ($\chi''$ 앞의 음의 부호는 시간 의존을 $e^{i\omega t}$ 로 쓴 결과이다. 물리학의 다른 단원과 수학 도구 10 은 시간 의존을 $e^{-i\omega t}$ 로 쓰는데, 그 약속에서는 응답 함수가 $\omega \to -\omega$ 로 바뀐 $\chi(-\omega) = \chi' + i\chi''$ 가 된다. 어느 약속에서든 $\chi'$ 은 같은 분산꼴, $\chi'' > 0$ 은 같은 흡수 봉우리이다.) **탄성 성분** $X_\mathrm{el}$ 은 공명에서 부호가 바뀌는 분산꼴이고, **흡수 성분** $X_\mathrm{ab}$ 는 공명에서 최대인 봉우리꼴이다. 탄성 성분은 한 주기 동안 계에 한 일을 고스란히 돌려주고, 흡수 성분만이 에너지를 실제로 빨아들인다. 빛이 물질을 지날 때 굴절률이 $\chi'$ 처럼, 흡수가 $\chi''$ 처럼 진동수에 따라 변하는 것(전자기학 8의 로런츠 진동자 모형)이 정확히 이 그림이다.
 
 <!-- 그림 요청: 응답 함수의 두 성분. 가로축 ω/ω₀(0~2), Q = 10 (Γ = 0.1ω₀). 위: mω₀²χ′ (분산꼴, ω/ω₀ ≈ 0.95 에서 극대 약 +5, 1.05 에서 극소 약 −5, ω₀ 에서 0)과 mω₀²χ″ (봉우리꼴, ω₀ 에서 최대 10)를 같은 축에 다른 색으로. 아래: 위상 지연 δ(0~π) 곡선, ω₀ 에서 π/2 를 점선으로 표시. -->
 
@@ -435,7 +448,10 @@ $$
 구동력이 하는 평균 일률은 디딤돌 1의 공식으로 계산한다. 속도의 복소 진폭은 $i\omega\tilde{X} = i\omega\chi F_0$ 이므로
 
 $$
-\langle P\rangle = \frac12\mathrm{Re}\left[F_0\left(i\omega\chi F_0\right)^*\right] = \frac12\omega F_0^2\,\mathrm{Re}\left(-i\chi^*\right) = \frac12\omega F_0^2\,\chi''(\omega)
+\begin{aligned}
+\langle P\rangle &= \frac12\mathrm{Re}\left[F_0\left(i\omega\chi F_0\right)^*\right] \\
+&= \frac12\omega F_0^2\,\mathrm{Re}\left(-i\chi^*\right) = \frac12\omega F_0^2\,\chi''(\omega)
+\end{aligned}
 $$
 
 흡수 일률은 응답 함수의 허수부 $\chi''$ 에만 들어 있다. 대입하면
@@ -470,7 +486,7 @@ $$
 
 로 **로런츠 함수**가 된다. 분광학의 흡수선 모양이 바로 이것이다.
 
-**Q 의 다섯째 얼굴.** 공명에서의 진폭은 $X_0 = F_0/(m\Gamma\omega_0)$ 이고, 이때 저장된 에너지는 $E = \frac12kX_0^2$ 이다. 이것을 흡수 일률로 나누면
+**Q 의 또 다른 얼굴.** 공명에서의 진폭은 $X_0 = F_0/(m\Gamma\omega_0)$ 이고, 이때 저장된 에너지는 $E = \frac12kX_0^2$ 이다. 이것을 흡수 일률로 나누면
 
 $$
 \begin{aligned}
@@ -602,7 +618,10 @@ $$
 주기 $T_\mathrm{d}$ ($\omega_\mathrm{d} = 2\pi/T_\mathrm{d}$)인 힘은 수학 도구 6 '푸리에 급수'에 따라
 
 $$
-F(t) = \frac{a_0}{2} + \sum_{n=1}^{\infty}\left[a_n\cos n\omega_\mathrm{d}t + b_n\sin n\omega_\mathrm{d}t\right] = \sum_{n=-\infty}^{\infty}c_ne^{in\omega_\mathrm{d}t}
+\begin{aligned}
+F(t) &= \frac{a_0}{2} + \sum_{n=1}^{\infty}\left[a_n\cos n\omega_\mathrm{d}t + b_n\sin n\omega_\mathrm{d}t\right] \\
+&= \sum_{n=-\infty}^{\infty}c_ne^{in\omega_\mathrm{d}t}
+\end{aligned}
 $$
 
 로 쓸 수 있다. 각 성분에 대한 정상 응답은 ④의 응답 함수를 곱하면 되므로
@@ -675,10 +694,13 @@ $$
 그린 함수와 ④의 응답 함수는 같은 정보의 두 표현이다. $F = F_0e^{i\omega t}$ 를 위 적분에 넣으면
 
 $$
-x(t) = F_0e^{i\omega t}\int_0^{\infty}G(\tau)e^{-i\omega\tau}\,d\tau \quad\Longrightarrow\quad \chi(\omega) = \int_0^{\infty}G(\tau)e^{-i\omega\tau}\,d\tau
+\begin{aligned}
+&x(t) = F_0e^{i\omega t}\int_0^{\infty}G(\tau)e^{-i\omega\tau}\,d\tau \\
+&\Longrightarrow\quad \chi(\omega) = \int_0^{\infty}G(\tau)e^{-i\omega\tau}\,d\tau
+\end{aligned}
 $$
 
-로, **응답 함수는 그린 함수의 푸리에 변환**이다(직접 적분해 $\chi = 1/[m(\omega_0^2 - \omega^2 + i\Gamma\omega)]$ 가 나옴을 확인할 수 있다). 시간 영역의 '느린 감쇠($1/\Gamma$)'가 진동수 영역의 '좁은 봉우리($\Gamma$)'가 되는 것도 이 변환의 성질이다. 라플라스 변환과 유수 정리로 같은 그린 함수를 얻는 방법은 수학 도구 10 「복소 함수와 적분 변환」에서 다룬다.
+로, **응답 함수는 그린 함수의 푸리에 변환**이다(직접 적분해 $\chi = 1/[m(\omega_0^2 - \omega^2 + i\Gamma\omega)]$ 가 나옴을 확인할 수 있다). 변환의 약속에 주의하자. 이 단원은 시간 의존을 $e^{i\omega t}$ 로 썼으므로 변환의 지수가 $e^{-i\omega\tau}$ 이다(수학 도구 6 의 약속과 같다). 수학 도구 10 과 물리학의 다른 단원은 $\tilde f(\omega) = \int f(t)e^{+i\omega t}dt$ 를 쓰므로, 거기서 구하는 진동자의 $\tilde G(\omega) = 1/[m(\omega_0^2 - \omega^2 - i\Gamma\omega)]$ 와 여기의 $\chi$ 는 $\omega \to -\omega$ 로 대응한다: $\chi(\omega) = \tilde G(-\omega) = \tilde G(\omega)^*$. 그래서 여기의 $\chi$ 의 극 $\omega = \pm\omega_1 + i\beta$ 는 **위쪽** 반평면에, 수학 도구 10 의 $\tilde G$ 의 극 $\pm\omega_1 - i\beta$ 는 아래쪽 반평면에 있다. 둘 다 인과율($\tau < 0$ 에서 $G = 0$)을 나타내는 같은 사실이다. 시간 영역의 '느린 감쇠($1/\Gamma$)'가 진동수 영역의 '좁은 봉우리($\Gamma$)'가 되는 것도 이 변환의 성질이다. 라플라스 변환과 유수 정리로 같은 그린 함수를 얻는 방법은 수학 도구 10 「복소 함수와 적분 변환」에서 다룬다.
 
 <!-- 그림 요청: 그린 함수와 중첩. 위: G(τ)·mω₁ = e^{−βτ} sin ω₁τ (ω₀ = 1, Q = 5, τ = −2~25), τ < 0 에서 0 임을 굵은 선으로. 아래: 서로 다른 시각 t₁ = 0, t₂ = 4, t₃ = 7 에 크기 1, 0.6, −0.8 인 충격(세로 화살표)과 각 충격의 응답(옅은 세 곡선), 그리고 그 합(굵은 곡선). 가로축 t(0~25). -->
 
@@ -711,12 +733,15 @@ $$
 $\omega_0 = 20\ \mathrm{rad/s}$, $T_0 = 0.314\ \mathrm{s}$. 네모 펄스 $= $ ($t = 0$ 에 켠 계단) $-$ ($t = \tau$ 에 켠 계단)이므로 예제 9(감쇠 0)를 두 번 쓰면, $t > \tau$ 에서
 
 $$
-x = \frac{F_0}{k}\left[\cos\omega_0(t - \tau) - \cos\omega_0t\right], \qquad \text{진폭} = \frac{2F_0}{k}\left\lvert\sin\frac{\omega_0\tau}{2}\right\rvert
+\begin{aligned}
+x &= \frac{F_0}{k}\left[\cos\omega_0(t - \tau) - \cos\omega_0t\right] \\
+\text{진폭} &= \frac{2F_0}{k}\left\lvert\sin\frac{\omega_0\tau}{2}\right\rvert
+\end{aligned}
 $$
 
 $2F_0/k = 0.100\ \mathrm{m}$. $\tau = 0.010\ \mathrm{s}$: $0.100\sin(0.10) = 0.0100\ \mathrm{m}$. $\tau = T_0/2$: $0.100\ \mathrm{m}$ (최대). $\tau = T_0$: $0$.
 
-**점검** $\tau \ll T_0$ 이면 진폭 $\approx F_0\tau/(m\omega_0) = I/(m\omega_0) = 0.10/10 = 0.0100\ \mathrm{m}$ 로 충격량만 중요하다(**충격 극한**). $\tau = T_0$ 이면 켤 때 생긴 진동을 끌 때 정확히 지워 아무 진동도 남지 않는다. 힘을 고유 주기보다 아주 천천히 켜고 끄면 진동이 거의 남지 않는다는 **단열 극한**도 이 식에서 읽힌다. 크레인이나 로봇 팔을 움직일 때 출렁임이 남지 않도록 구동 시간을 고르는 '입력 성형' 기법이 이 원리를 쓴다.
+**점검** $\tau \ll T_0$ 이면 진폭 $\approx F_0\tau/(m\omega_0) = I/(m\omega_0) = 0.10/10 = 0.0100\ \mathrm{m}$ 로 충격량만 중요하다(**충격 극한**). $\tau = T_0$ 이면 켤 때 생긴 진동을 끌 때 정확히 지워 아무 진동도 남지 않는다. 그러나 $\tau$ 를 아무리 길게 해도 네모 펄스는 켜고 끄는 순간이 갑작스러워서 남는 진폭이 $0$ 과 $2F_0/k$ 사이를 오갈 뿐 줄어들지 않는다. 진동이 거의 남지 않으려면 힘을 켜고 끄는 과정 자체를 고유 주기보다 아주 천천히 해야 한다(**단열 극한**). 크레인이나 로봇 팔을 움직일 때 출렁임이 남지 않도록 구동 시간을 고르는 '입력 성형' 기법이 이 원리를 쓴다.
 
 #### ✔ 바로 확인
 
@@ -793,7 +818,10 @@ AM 라디오의 동조 회로가 $L = 240\ \mu\mathrm{H}$ 인 코일과 가변 �
 진자의 운동 방정식 $\ddot{\theta} = -(g/L)\sin\theta$ 는 비선형이지만, 에너지 보존으로 주기를 정확히 구할 수 있다. $\theta_0$ 에서 놓았다면 $\frac12mL^2\dot{\theta}^2 = mgL(\cos\theta - \cos\theta_0)$ 이므로
 
 $$
-T = 4\int_0^{\theta_0}\frac{d\theta}{\dot{\theta}} = 4\sqrt{\frac{L}{2g}}\int_0^{\theta_0}\frac{d\theta}{\sqrt{\cos\theta - \cos\theta_0}}
+\begin{aligned}
+T &= 4\int_0^{\theta_0}\frac{d\theta}{\dot{\theta}} \\
+&= 4\sqrt{\frac{L}{2g}}\int_0^{\theta_0}\frac{d\theta}{\sqrt{\cos\theta - \cos\theta_0}}
+\end{aligned}
 $$
 
 $\cos\theta = 1 - 2\sin^2(\theta/2)$ 와 치환 $\sin(\theta/2) = k\sin\varphi$ ($k = \sin(\theta_0/2)$)를 쓰면 $\sqrt{\cos\theta - \cos\theta_0} = \sqrt2\,k\cos\varphi$, $d\theta = 2k\cos\varphi\,d\varphi/\sqrt{1 - k^2\sin^2\varphi}$ 이 되어
@@ -829,7 +857,7 @@ $$
 
 #### 듀핑 진동자 — 진폭에 따른 진동수 이동
 
-4차 항이 있는 대칭 퍼텐셜 $U = \frac12ky^2 + \frac14m\varepsilon y^4$ 의 운동 방정식
+4차 항이 있는 대칭 퍼텐셜 $U = \frac12kx^2 + \frac14m\varepsilon x^4$ 의 운동 방정식
 
 $$
 \ddot{x} + \omega_0^2x + \varepsilon x^3 = 0
@@ -919,7 +947,7 @@ $$
 
 ### 맛보기 ① 요동–소산 정리 — 감쇠가 있으면 반드시 떨림도 있다
 
-온도 $T$ 인 기체 속에 놓인 진동자는 기체 분자에 부딪혀 감쇠($b$)되지만, 같은 분자들의 무작위한 충돌이 진동자를 끊임없이 흔든다. 열평형에서 등분배 정리는 $\frac12k\langle x^2\rangle = \frac12k_\mathrm{B}T$ 를 요구하므로, 무작위 힘의 세기는 감쇠와 따로 놀 수 없다. 계산하면 무작위 힘의 스펙트럼 세기는 $4k_\mathrm{B}Tb$ (진동수에 무관)이고, 변위의 열잡음 스펙트럼은 $(k_\mathrm{B}T/\omega)\chi''(\omega)$ 에 비례한다. **흡수(소산)를 정하는 $\chi''$ 가 요동의 크기도 정한다**는 이 관계가 **요동–소산 정리**이다. 예를 들어 용수철 상수 $0.1\ \mathrm{N/m}$ 인 부드러운 원자힘 현미경 캔틸레버는 300 K 에서 $\sqrt{k_\mathrm{B}T/k} \approx 0.2\ \mathrm{nm}$ 만큼 저절로 떨린다. 이 떨림을 재어 거꾸로 $k$ 를 보정하기도 한다. 높은 Q 의 진동자는 열잡음을 공명 근처의 좁은 띠에 몰아넣으므로, 그 밖의 진동수에서 잡음이 작다. 정밀 측정에서 높은 Q 를 찾는 또 하나의 까닭이다.
+온도 $T$ 인 기체 속에 놓인 진동자는 기체 분자에 부딪혀 감쇠($b$)되지만, 같은 분자들의 무작위한 충돌이 진동자를 끊임없이 흔든다. 열평형에서 등분배 정리는 $\frac12k\langle x^2\rangle = \frac12k_\mathrm{B}T$ 를 요구하므로, 무작위 힘의 세기는 감쇠와 따로 놀 수 없다. 계산하면 무작위 힘의 스펙트럼 세기는 $S_F = 4k_\mathrm{B}Tb$ (진동수에 무관)이다. 이 값은 양의 진동수만 세고 단위 진동수 폭($1\ \mathrm{Hz}$)당으로 잰 **한쪽 스펙트럼**이다(양·음 진동수에 고루 나눈 양쪽 스펙트럼으로 쓰면 절반인 $2k_\mathrm{B}Tb$; 저항의 존슨 잡음 $4k_\mathrm{B}TR$ 과 같은 꼴). 변위의 열잡음 스펙트럼은 같은 기준에서 $S_x = \lvert\chi\rvert^2S_F = (4k_\mathrm{B}T/\omega)\chi''(\omega)$ 이다. **흡수(소산)를 정하는 $\chi''$ 가 요동의 크기도 정한다**는 이 관계가 **요동–소산 정리**이다. 예를 들어 용수철 상수 $0.1\ \mathrm{N/m}$ 인 부드러운 원자힘 현미경 캔틸레버는 300 K 에서 $\sqrt{k_\mathrm{B}T/k} \approx 0.2\ \mathrm{nm}$ 만큼 저절로 떨린다. 이 떨림을 재어 거꾸로 $k$ 를 보정하기도 한다. 높은 Q 의 진동자는 열잡음을 공명 근처의 좁은 띠에 몰아넣으므로, 그 밖의 진동수에서 잡음이 작다. 정밀 측정에서 높은 Q 를 찾는 또 하나의 까닭이다.
 
 ### 맛보기 ② 인과율과 크라머스–크로니히 관계
 
@@ -929,7 +957,7 @@ $$
 \chi'(\omega) = \frac{2}{\pi}\,\mathcal{P}\!\int_0^{\infty}\frac{\omega'\chi''(\omega')}{\omega'^2 - \omega^2}\,d\omega'
 $$
 
-($\mathcal{P}$ 는 코시 주요값.) 흡수 스펙트럼($\chi''$)을 모든 진동수에서 재면 굴절률($\chi'$)을 계산할 수 있고, 그 반대도 된다. ④의 응답 함수에 대해 이 적분을 수치로 하면 $\chi'$ 가 정확히 재현된다. 또 $\omega \to \infty$ 에서 $\chi \to -1/(m\omega^2)$ 이 되는 것(관성만 남음)으로부터 $\int_0^{\infty}\omega\chi''(\omega)\,d\omega = \pi/2m$ 이라는 **합 규칙**이 나온다. 흡수선의 넓이는 감쇠와 무관하다(도전 문제 17). 원자 분광학의 진동자 세기 합 규칙이 같은 구조이다. 증명에는 복소 적분(수학 도구 10)이 필요하다.
+($\mathcal{P}$ 는 코시 주요값.) 이 단원의 $e^{i\omega t}$ 약속에서 $\chi(\omega) = \int_0^\infty G(\tau)e^{-i\omega\tau}d\tau$ 는 아래쪽 반평면에서 해석적이고, 수학 도구 10 의 $e^{-i\omega t}$ 약속에서는 위쪽 반평면에서 해석적이다($\omega \to -\omega$). $\chi'$ 이 짝함수, $\chi''$ 이 홀함수이고 둘 다 위와 같이 정의했으므로 이 식은 두 약속에서 똑같다. 흡수 스펙트럼($\chi''$)을 모든 진동수에서 재면 굴절률($\chi'$)을 계산할 수 있고, 그 반대도 된다. ④의 응답 함수에 대해 이 적분을 수치로 하면 $\chi'$ 가 정확히 재현된다. 또 $\omega \to \infty$ 에서 $\chi \to -1/(m\omega^2)$ 이 되는 것(관성만 남음)으로부터 $\int_0^{\infty}\omega\chi''(\omega)\,d\omega = \pi/2m$ 이라는 **합 규칙**이 나온다. 흡수선의 넓이는 감쇠와 무관하다(도전 문제 16). 원자 분광학의 진동자 세기 합 규칙이 같은 구조이다. 증명에는 복소 적분(수학 도구 10)이 필요하다.
 
 ### 학부 vs 대학원·연구
 
@@ -1256,10 +1284,13 @@ $$
 
 **정답** 유도와 서술
 
-$\langle P\rangle = \dfrac{F_0^2}{2m}\dfrac{\Gamma}{(\omega_0^2/\omega - \omega)^2 + \Gamma^2} = \dfrac{F_0^2}{2m}g(u)$ 이다. $J = \int_0^{\infty}g(u)\,d\omega$ 에서 $\omega = \omega_0^2/\omega'$ 로 치환하면 $d\omega = (\omega_0^2/\omega'^2)\,d\omega'$ 이고 $u(\omega) = -u(\omega')$, $g$ 는 짝함수이므로 $J = \int_0^{\infty}g(u(\omega'))\,(\omega_0^2/\omega'^2)\,d\omega'$ 이다. 원래 식과 더하면
+$\langle P\rangle = \dfrac{F_0^2}{2m}\dfrac{\Gamma}{(\omega_0^2/\omega - \omega)^2 + \Gamma^2} = \dfrac{F_0^2}{2m}g(u)$ 이다. $J = \int_0^{\infty}g(u)\,d\omega$ 에서 $\omega = \omega_0^2/\omega'$ 로 치환하면 $d\omega = -(\omega_0^2/\omega'^2)\,d\omega'$ 이고 적분 한계가 $\infty \to 0$ 으로 뒤집히므로 음의 부호가 사라진다. 또 $u(\omega) = -u(\omega')$, $g$ 는 짝함수이므로 $J = \int_0^{\infty}g(u(\omega'))\,(\omega_0^2/\omega'^2)\,d\omega'$ 이다. 원래 식과 더하면
 
 $$
-2J = \int_0^{\infty}g(u)\left(1 + \frac{\omega_0^2}{\omega^2}\right)d\omega = \int_{-\infty}^{\infty}g(u)\,du = \pi
+\begin{aligned}
+2J &= \int_0^{\infty}g(u)\left(1 + \frac{\omega_0^2}{\omega^2}\right)d\omega \\
+&= \int_{-\infty}^{\infty}g(u)\,du = \pi
+\end{aligned}
 $$
 
 ($du = (1 + \omega_0^2/\omega^2)d\omega$ 이고, $\omega$ 가 0에서 ∞ 로 갈 때 $u$ 는 $-\infty$ 에서 ∞ 로 단조 증가한다.) 따라서 $J = \pi/2$, $\int\langle P\rangle d\omega = \pi F_0^2/4m$.

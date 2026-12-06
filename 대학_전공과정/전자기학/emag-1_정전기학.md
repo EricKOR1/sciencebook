@@ -86,7 +86,7 @@ flowchart LR
 |---|---|---|
 | 일반물리학 「전기장과 전위」 '연속 전하 분포의 전기장' | 막대·고리·원판의 축 위 전기장을 $dq$ 적분으로 | 원천점과 관측점을 구별하는 **분리 벡터**로 임의 분포의 일반식 $\mathbf{E}(\mathbf{r}) = \frac{1}{4\pi\varepsilon_0}\int\rho(\mathbf{r}')(\mathbf{r} - \mathbf{r}')/\lvert\mathbf{r} - \mathbf{r}'\rvert^3\,d\tau'$ |
 | 일반물리학 「전기장과 전위」 '가우스 법칙', '도체의 정전 평형' | 적분형 가우스 법칙과 세 가지 대칭, 도체의 네 가지 성질 | 쿨롱 법칙에서 **미분형** $\nabla\cdot\mathbf{E} = \rho/\varepsilon_0$를 유도, 도체의 성질을 장의 방정식으로 **증명** |
-| 일반물리학 「전기장과 전위」 '전위', '축전기' | $\Delta V = -\int\mathbf{E}\cdot d\mathbf{s}$, $\mathbf{E} = -\nabla V$, $U = \sum kq_iq_j/r_{ij}$, $u = \frac{1}{2}\varepsilon_0E^2$ | 전위의 존재를 $\nabla\times\mathbf{E} = 0$에서 **증명**, 푸아송 방정식, $u = \frac{1}{2}\varepsilon_0E^2$를 $\frac{1}{2}\int\rho V$에서 **유도**하고 자체 에너지 문제를 짚는다 |
+| 일반물리학 「전기장과 전위」 '전위', '축전기' | $\Delta V = -\int\mathbf{E}\cdot d\mathbf{s}$, $\mathbf{E} = -\nabla V$, $W = \sum kq_iq_j/r_{ij}$, $u = \frac{1}{2}\varepsilon_0E^2$ | 전위의 존재를 $\nabla\times\mathbf{E} = 0$에서 **증명**, 푸아송 방정식, $u = \frac{1}{2}\varepsilon_0E^2$를 $\frac{1}{2}\int\rho V$에서 **유도**하고 자체 에너지 문제를 짚는다 |
 | 수학 도구 3 「벡터와 벡터 미적분」 '발산', '회전', '발산 정리', '스토크스 정리', '보존력과 퍼텐셜' | $\nabla\cdot$, $\nabla\times$의 계산, 두 적분 정리, $\nabla^2(1/r) = 0$ ($r \ne 0$)과 원점의 점 원천 | 두 정리를 써서 적분형 ↔ 미분형을 오가고, 원점의 점 원천을 델타 함수로 정확히 다룬다 |
 | 수학 도구 8 「편미분방정식과 특수 함수」 '디랙 델타 함수', '라플라스 방정식' | $\delta(x)$의 정의와 거르기 성질, $\delta^3(\mathbf{r})$, 라플라스 방정식의 경계값 문제 | 점전하의 밀도 $\rho = q\,\delta^3(\mathbf{r} - \mathbf{r}_0)$, 푸아송 방정식의 해를 쿨롱 적분으로. 라플라스 방정식을 **푸는 방법**은 다음 단원 |
 
@@ -174,11 +174,11 @@ $n = -2$, 즉 역제곱 장일 때만 원점 밖의 발산이 0이다. $n = 1$(�
 수학 도구 8 '디랙 델타 함수'에서 익힌 $\delta(x)$를 세 방향으로 곱한 것이 3차원 델타 함수이다.
 
 $$
-\delta^3(\mathbf{r} - \mathbf{r}_0) = \delta(x - x_0)\,\delta(y - y_0)\,\delta(z - z_0), \qquad \int_{\text{전체}}\delta^3(\mathbf{r} - \mathbf{r}_0)\,d\tau = 1
+\begin{aligned} \delta^3(\mathbf{r} - \mathbf{r}_0) &= \delta(x - x_0)\,\delta(y - y_0)\,\delta(z - z_0) \\ \int_{\text{전체}}\delta^3(\mathbf{r} - \mathbf{r}_0)\,d\tau &= 1 \end{aligned}
 $$
 
 $$
-\int_V f(\mathbf{r})\,\delta^3(\mathbf{r} - \mathbf{r}_0)\,d\tau = \begin{cases} f(\mathbf{r}_0) & \mathbf{r}_0 \text{가 } V \text{ 안에 있을 때} \\ 0 & \mathbf{r}_0 \text{가 } V \text{ 밖에 있을 때} \end{cases}
+\int_V f(\mathbf{r})\,\delta^3(\mathbf{r} - \mathbf{r}_0)\,d\tau = \begin{cases} f(\mathbf{r}_0) & (\mathbf{r}_0 \in V) \\ 0 & (\mathbf{r}_0 \notin V) \end{cases}
 $$
 
 $\delta^3$의 단위는 $\mathrm{m^{-3}}$(부피의 역수)이다. 그래서 $q\,\delta^3(\mathbf{r} - \mathbf{r}_0)$는 단위가 $\mathrm{C/m^3}$인 **전하 밀도**가 된다. 점전하·선전하·면전하를 모두 하나의 $\rho$로 쓸 수 있다는 것이 이 함수의 쓸모이다(STEP 3 ②).
@@ -207,8 +207,8 @@ $\delta^3$의 단위는 $\mathrm{m^{-3}}$(부피의 역수)이다. 그래서 $q\
 시험 전하로 나눈 $\mathbf{E} = \mathbf{F}/Q$가 **전기장**이다. 중첩 원리 덕분에 $\mathbf{E}$는 원천 전하들만의 함수가 되고, 전하 분포가 연속이면 합이 적분이 된다.
 
 $$
-\mathbf{E}(\mathbf{r}) = \frac{1}{4\pi\varepsilon_0}\int\frac{\mathbf{r} - \mathbf{r}'}{\lvert\mathbf{r} - \mathbf{r}'\rvert^3}\,dq', \qquad
-dq' = \begin{cases} \lambda(\mathbf{r}')\,dl' & \text{선전하} \\ \sigma(\mathbf{r}')\,da' & \text{면전하} \\ \rho(\mathbf{r}')\,d\tau' & \text{부피 전하} \end{cases}
+\begin{aligned} \mathbf{E}(\mathbf{r}) &= \frac{1}{4\pi\varepsilon_0}\int\frac{\mathbf{r} - \mathbf{r}'}{\lvert\mathbf{r} - \mathbf{r}'\rvert^3}\,dq' \\
+dq' &= \begin{cases} \lambda(\mathbf{r}')\,dl' & \text{선전하} \\ \sigma(\mathbf{r}')\,da' & \text{면전하} \\ \rho(\mathbf{r}')\,d\tau' & \text{부피 전하} \end{cases} \end{aligned}
 $$
 
 분리 벡터의 방향이 적분 변수 $\mathbf{r}'$에 따라 바뀌므로, 실제 계산은 **성분별로** 한다. 단위 벡터 $\hat{\mathbf{x}}, \hat{\mathbf{y}}, \hat{\mathbf{z}}$는 상수이므로 적분 밖으로 꺼낼 수 있지만, $\hat{\mathbf{r}}$, $\hat{\boldsymbol{\theta}}$ 같은 곡선 좌표의 단위 벡터는 위치에 따라 바뀌므로 적분 밖으로 꺼내면 안 된다.
@@ -227,7 +227,7 @@ $$
 ② $x'$과 $-x'$의 기여는 $x$ 성분이 서로 지워진다. $z$ 성분만 남는다.
 
 $$
-E_z = \frac{1}{4\pi\varepsilon_0}\int_{-L}^{L}\frac{\lambda\,z}{(z^2 + x'^2)^{3/2}}\,dx' = \frac{1}{4\pi\varepsilon_0}\frac{2\lambda L}{z\sqrt{z^2 + L^2}}
+\begin{aligned} E_z &= \frac{1}{4\pi\varepsilon_0}\int_{-L}^{L}\frac{\lambda\,z}{(z^2 + x'^2)^{3/2}}\,dx' \\ &= \frac{1}{4\pi\varepsilon_0}\frac{2\lambda L}{z\sqrt{z^2 + L^2}} \end{aligned}
 $$
 
 (적분 $\int dx'/(z^2 + x'^2)^{3/2} = x'/(z^2\sqrt{z^2 + x'^2})$을 썼다.)
@@ -239,7 +239,7 @@ $$
 ④ 수치: $\lambda = 1.0\times10^{-8}\ \mathrm{C/m}$이므로
 
 $$
-E_z = \frac{(8.988\times10^9)(2)(1.0\times10^{-8})(0.50)}{0.10\sqrt{0.010 + 0.25}} = 1.76\times10^3\ \mathrm{V/m}
+\begin{aligned} E_z &= \frac{(8.988\times10^9)(2)(1.0\times10^{-8})(0.50)}{0.10\sqrt{0.010 + 0.25}} \\ &= 1.76\times10^3\ \mathrm{V/m} \end{aligned}
 $$
 
 무한 직선 근사는 $\lambda/2\pi\varepsilon_0z = 1.80\times10^3\ \mathrm{V/m}$로, 차이는 약 2 %이다. 비율은 $L/\sqrt{z^2 + L^2} = 0.981$이다.
@@ -256,19 +256,19 @@ $$
 관측점을 $z$축 위에 둔다. 원천점 $\mathbf{r}' = R(\sin\theta'\cos\phi', \sin\theta'\sin\phi', \cos\theta')$, $da' = R^2\sin\theta'\,d\theta'\,d\phi'$이다. 대칭으로 $x$, $y$ 성분은 사라지고, $\lvert\mathbf{r} - \mathbf{r}'\rvert^2 = R^2 + z^2 - 2Rz\cos\theta'$, 분리 벡터의 $z$ 성분은 $z - R\cos\theta'$이다.
 
 $$
-E_z = \frac{\sigma R^2}{4\pi\varepsilon_0}\int_0^{2\pi}\!\!d\phi'\int_0^{\pi}\frac{(z - R\cos\theta')\sin\theta'}{(R^2 + z^2 - 2Rz\cos\theta')^{3/2}}\,d\theta'
+\begin{aligned} E_z = \frac{\sigma R^2}{4\pi\varepsilon_0}&\int_0^{2\pi}\!\!d\phi' \\ \times&\int_0^{\pi}\frac{(z - R\cos\theta')\sin\theta'}{(R^2 + z^2 - 2Rz\cos\theta')^{3/2}}\,d\theta' \end{aligned}
 $$
 
 $u = \cos\theta'$로 바꾸면 안쪽 적분은 $\displaystyle\int_{-1}^{1}\frac{z - Ru}{(R^2 + z^2 - 2Rzu)^{3/2}}du$이고, 원시 함수는 $\dfrac{zu - R}{z^2\sqrt{R^2 + z^2 - 2Rzu}}$이다(미분해 확인할 수 있다). 양 끝값을 넣으면
 
 $$
-\int_{-1}^{1}(\cdots)\,du = \frac{1}{z^2}\left[\frac{z - R}{\lvert z - R\rvert} + 1\right] = \begin{cases} 2/z^2 & (z > R) \\ 0 & (z < R) \end{cases}
+\begin{aligned} \int_{-1}^{1}(\cdots)\,du &= \frac{1}{z^2}\left[\frac{z - R}{\lvert z - R\rvert} + 1\right] \\ &= \begin{cases} 2/z^2 & (z > R) \\ 0 & (z < R) \end{cases} \end{aligned}
 $$
 
 $u = 1$의 제곱근이 $\sqrt{(z - R)^2} = \lvert z - R\rvert$라는 점이 결과를 둘로 가른다. 따라서
 
 $$
-E_z = \frac{\sigma R^2\cdot2\pi}{4\pi\varepsilon_0}\cdot\frac{2}{z^2} = \frac{1}{4\pi\varepsilon_0}\frac{Q}{z^2}\ (z > R), \qquad E_z = 0\ (z < R)
+\begin{aligned} E_z &= \frac{\sigma R^2\cdot2\pi}{4\pi\varepsilon_0}\cdot\frac{2}{z^2} = \frac{1}{4\pi\varepsilon_0}\frac{Q}{z^2} && (z > R) \\ E_z &= 0 && (z < R) \end{aligned}
 $$
 
 ($Q = 4\pi R^2\sigma$.)
@@ -304,9 +304,7 @@ $$
 
 > [!IMPORTANT]
 > **점 원천의 발산**
-> $$
-> \nabla\cdot\frac{\hat{\mathbf{r}}}{r^2} = 4\pi\delta^3(\mathbf{r}), \qquad \nabla\cdot\frac{\mathbf{r} - \mathbf{r}'}{\lvert\mathbf{r} - \mathbf{r}'\rvert^3} = 4\pi\delta^3(\mathbf{r} - \mathbf{r}')
-> $$
+> $$\begin{aligned} \nabla\cdot\frac{\hat{\mathbf{r}}}{r^2} &= 4\pi\delta^3(\mathbf{r}) \\ \nabla\cdot\frac{\mathbf{r} - \mathbf{r}'}{\lvert\mathbf{r} - \mathbf{r}'\rvert^3} &= 4\pi\delta^3(\mathbf{r} - \mathbf{r}') \end{aligned}$$
 > $\hat{\mathbf{r}}/r^2 = -\nabla(1/r)$이므로 같은 말을 $\nabla^2\dfrac{1}{r} = -4\pi\delta^3(\mathbf{r})$로 쓸 수 있다(수학 도구 3 '라플라시안'에서 예고한 식).
 
 **좀 더 엄밀한 확인.** 원점의 특이점을 없앤 매끄러운 장 $\mathbf{F}_\epsilon = \mathbf{r}/(r^2 + \epsilon^2)^{3/2}$을 생각하자. $\epsilon \to 0$에서 $\hat{\mathbf{r}}/r^2$이 된다. 구면 좌표의 발산은
@@ -376,17 +374,15 @@ $$
 ①의 쿨롱 적분에 관측점 좌표에 대한 발산을 취한다. $\nabla$는 $\mathbf{r}$에만 작용하므로 원천점 적분 안으로 들어간다.
 
 $$
-\nabla\cdot\mathbf{E}(\mathbf{r}) = \frac{1}{4\pi\varepsilon_0}\int\rho(\mathbf{r}')\,\nabla\cdot\frac{\mathbf{r} - \mathbf{r}'}{\lvert\mathbf{r} - \mathbf{r}'\rvert^3}\,d\tau'
-= \frac{1}{4\pi\varepsilon_0}\int\rho(\mathbf{r}')\,4\pi\delta^3(\mathbf{r} - \mathbf{r}')\,d\tau'
+\begin{aligned} \nabla\cdot\mathbf{E}(\mathbf{r}) &= \frac{1}{4\pi\varepsilon_0}\int\rho(\mathbf{r}')\,\nabla\cdot\frac{\mathbf{r} - \mathbf{r}'}{\lvert\mathbf{r} - \mathbf{r}'\rvert^3}\,d\tau' \\
+&= \frac{1}{4\pi\varepsilon_0}\int\rho(\mathbf{r}')\,4\pi\delta^3(\mathbf{r} - \mathbf{r}')\,d\tau' \end{aligned}
 $$
 
 거르기 성질로 $\mathbf{r}' = \mathbf{r}$의 값만 남는다.
 
 > [!IMPORTANT]
 > **가우스 법칙(Gauss's law)**
-> $$
-> \text{미분형: } \nabla\cdot\mathbf{E} = \frac{\rho}{\varepsilon_0}, \qquad \text{적분형: } \oint_S\mathbf{E}\cdot d\mathbf{a} = \frac{Q_{\text{안}}}{\varepsilon_0}
-> $$
+> $$\begin{aligned} \text{미분형: }& \nabla\cdot\mathbf{E} = \frac{\rho}{\varepsilon_0} \\ \text{적분형: }& \oint_S\mathbf{E}\cdot d\mathbf{a} = \frac{Q_{\text{안}}}{\varepsilon_0} \end{aligned}$$
 > 미분형을 임의의 부피 $V$에 대해 적분하고 발산 정리를 쓰면 적분형이 된다. 거꾸로 적분형이 **모든** 부피에서 성립하면 미분형이 나온다.
 
 유도 과정에서 쓴 것은 ① 쿨롱 법칙의 역제곱 꼴 ② 중첩 원리 두 가지뿐이다. 그래서 가우스 법칙은 쿨롱 법칙과 같은 내용을 다른 말투로 쓴 것이지 새로운 법칙이 아니다. 다만 미분형은 **국소적**이다. 한 점의 발산은 그 점의 전하 밀도에만 의존하고, 멀리 있는 전하는 그 점에서 장선을 솟게도 빨아들이게도 하지 않는다. 멀리 있는 전하가 그 점의 $\mathbf{E}$에는 기여하지만 $\nabla\cdot\mathbf{E}$에는 기여하지 않는 것이다.
@@ -399,7 +395,7 @@ $$
 구 대칭이면 $\mathbf{E} = E(r)\hat{\mathbf{r}}$이고, 디딤돌 2의 구면 좌표 발산에서
 
 $$
-\frac{1}{r^2}\frac{d}{dr}\left(r^2E\right) = \frac{\rho(r)}{\varepsilon_0} \quad\Longrightarrow\quad r^2E(r) = \frac{1}{\varepsilon_0}\int_0^r\rho(r')\,r'^2\,dr' + C
+\begin{aligned} &\frac{1}{r^2}\frac{d}{dr}\left(r^2E\right) = \frac{\rho(r)}{\varepsilon_0} \\ \Longrightarrow\quad &r^2E(r) = \frac{1}{\varepsilon_0}\int_0^r\rho(r')\,r'^2\,dr' + C \end{aligned}
 $$
 
 원점에서 $E$가 유한하려면(원점에 점전하가 없으면) $C = 0$이다. 그러면 $4\pi r^2E = Q_{\text{안}}/\varepsilon_0$, 적분형과 같은 결과가 나온다. 적분 상수 $C$가 바로 원점의 점전하 $q = 4\pi\varepsilon_0C$에 해당한다. 미분 방정식은 원점의 델타 함수를 '못 보고', 그 정보는 경계 조건으로 들어온다.
@@ -424,7 +420,7 @@ $$
 이다(부분 적분 두 번, 또는 $\int_0^X u^2e^{-u}du = 2 - e^{-X}(X^2 + 2X + 2)$에 $u = 2r'/a_0$). 양성자 $+e$를 더하면
 
 $$
-Q_{\text{안}}(r) = e\,e^{-2x}\left(1 + 2x + 2x^2\right), \qquad \mathbf{E} = \frac{1}{4\pi\varepsilon_0}\frac{Q_{\text{안}}(r)}{r^2}\hat{\mathbf{r}}
+\begin{aligned} Q_{\text{안}}(r) &= e\,e^{-2x}\left(1 + 2x + 2x^2\right) \\ \mathbf{E} &= \frac{1}{4\pi\varepsilon_0}\frac{Q_{\text{안}}(r)}{r^2}\hat{\mathbf{r}} \end{aligned}
 $$
 
 (2) 양성자만의 장을 $E_p = (5.141\times10^{11}\ \mathrm{V/m})/x^2$이라 하면
@@ -467,9 +463,7 @@ $$
 
 > [!IMPORTANT]
 > **정전기장의 회전**
-> $$
-> \nabla\times\mathbf{E} = 0, \qquad \oint_C\mathbf{E}\cdot d\mathbf{l} = 0 \quad (\text{스토크스 정리})
-> $$
+> $$\nabla\times\mathbf{E} = 0, \qquad \oint_C\mathbf{E}\cdot d\mathbf{l} = 0\ \ (\text{스토크스})$$
 > 정지한 전하가 만드는 전기장은 어떤 닫힌 경로를 따라 돌아도 순환이 0이다. 따라서 두 점 사이의 선적분 $\int_a^b\mathbf{E}\cdot d\mathbf{l}$은 경로에 무관하다.
 
 이 성질 역시 쿨롱 장의 **방향**(중심력, 지름 방향)에서 나온다. 역제곱이 아니어도 중심을 향하는 지름 방향 장이기만 하면 회전이 0이다. 반면 가우스 법칙의 발산은 **거리 의존성**(역제곱)에서 나왔다. 정전기학의 두 방정식은 쿨롱 법칙의 두 특징을 하나씩 나누어 맡는다.
@@ -488,7 +482,7 @@ $c$를 상수라 할 때 다음 두 장 가운데 정전기장일 수 있는 것
 회전을 계산한다.
 
 $$
-\nabla\times\mathbf{E}_1 = c\left(2z - 2z,\ 0 - 0,\ 2y - 2y\right) = 0, \qquad \nabla\times\mathbf{E}_2 = c\left(-2y,\ -3z,\ -x\right) \ne 0
+\begin{aligned} \nabla\times\mathbf{E}_1 &= c\left(2z - 2z,\ 0 - 0,\ 2y - 2y\right) = 0 \\ \nabla\times\mathbf{E}_2 &= c\left(-2y,\ -3z,\ -x\right) \ne 0 \end{aligned}
 $$
 
 (나)는 회전이 0이 아니므로 어떤 정전하 배치로도 만들 수 없다. (가)만 정전기장일 수 있다.
@@ -524,7 +518,7 @@ $$
 $\nabla\times\mathbf{E} = 0$이므로 선적분이 경로에 무관하다. 기준점 $\mathcal{O}$를 하나 정하면 각 점에 값 하나를 매길 수 있다.
 
 $$
-V(\mathbf{r}) = -\int_{\mathcal{O}}^{\mathbf{r}}\mathbf{E}\cdot d\mathbf{l}, \qquad V(\mathbf{b}) - V(\mathbf{a}) = -\int_{\mathbf{a}}^{\mathbf{b}}\mathbf{E}\cdot d\mathbf{l}
+\begin{aligned} V(\mathbf{r}) &= -\int_{\mathcal{O}}^{\mathbf{r}}\mathbf{E}\cdot d\mathbf{l} \\ V(\mathbf{b}) - V(\mathbf{a}) &= -\int_{\mathbf{a}}^{\mathbf{b}}\mathbf{E}\cdot d\mathbf{l} \end{aligned}
 $$
 
 수학 도구 3 '기울기'의 기본 정리 $\int_a^b\nabla V\cdot d\mathbf{l} = V(\mathbf{b}) - V(\mathbf{a})$와 비교하면 $\mathbf{E} = -\nabla V$이다. 기준점을 바꾸면 $V$ 전체에 상수가 더해질 뿐 $\mathbf{E}$는 바뀌지 않는다. 물리적 의미가 있는 것은 **전위차**이다.
@@ -564,7 +558,7 @@ $r \ge R$: $V = -\displaystyle\int_\infty^r\frac{Q}{4\pi\varepsilon_0r'^2}dr' = 
 $r < R$: 구 밖 구간과 구 안 구간을 나누어 적분한다.
 
 $$
-V(r) = -\int_\infty^R\frac{Q\,dr'}{4\pi\varepsilon_0r'^2} - \int_R^r\frac{Qr'\,dr'}{4\pi\varepsilon_0R^3} = \frac{1}{4\pi\varepsilon_0}\frac{Q}{2R}\left(3 - \frac{r^2}{R^2}\right)
+\begin{aligned} V(r) &= -\int_\infty^R\frac{Q\,dr'}{4\pi\varepsilon_0r'^2} - \int_R^r\frac{Qr'\,dr'}{4\pi\varepsilon_0R^3} \\ &= \frac{1}{4\pi\varepsilon_0}\frac{Q}{2R}\left(3 - \frac{r^2}{R^2}\right) \end{aligned}
 $$
 
 (2) $V(R) = \dfrac{(8.988\times10^9)(5.0\times10^{-8})}{0.15} = 3.00\times10^3\ \mathrm{V}$, $V(0) = \dfrac{3}{2}V(R) = 4.49\times10^3\ \mathrm{V}$.
@@ -605,16 +599,15 @@ $a$를 바꾸면 상수만 달라진다. 두 점의 전위차 $V(s_1) - V(s_2) =
 $\mathbf{E} = -\nabla V$를 가우스 법칙 $\nabla\cdot\mathbf{E} = \rho/\varepsilon_0$에 넣는다. 회전 방정식은 $\mathbf{E} = -\nabla V$로 쓰는 순간 저절로 만족된다.
 
 > [!IMPORTANT]
-> $$
-> \nabla^2V = -\frac{\rho}{\varepsilon_0} \quad (\textbf{푸아송 방정식, Poisson's equation}), \qquad \nabla^2V = 0 \quad (\rho = 0\text{인 곳}: \textbf{라플라스 방정식})
-> $$
+> $$\begin{aligned} \nabla^2V &= -\frac{\rho}{\varepsilon_0} \\ \nabla^2V &= 0\ \ (\rho = 0\text{인 곳}) \end{aligned}$$
+> 위 식이 **푸아송 방정식(Poisson's equation)**, 전하가 없는 곳에서 성립하는 아래 식이 **라플라스 방정식(Laplace's equation)** 이다.
 
 두 개의 벡터 미분 방정식(발산·회전)이 스칼라 2계 편미분 방정식 하나로 줄었다. 정전기학의 문제는 결국 "주어진 $\rho$와 경계 조건에서 푸아송 방정식을 푸는 것"이다.
 
 **쿨롱 적분은 푸아송 방정식의 해이다.** ⑤의 $V = \frac{1}{4\pi\varepsilon_0}\int\rho/\lvert\mathbf{r} - \mathbf{r}'\rvert\,d\tau'$에 라플라시안을 취하면 ②의 $\nabla^2(1/\lvert\mathbf{r} - \mathbf{r}'\rvert) = -4\pi\delta^3(\mathbf{r} - \mathbf{r}')$에 의해
 
 $$
-\nabla^2V = \frac{1}{4\pi\varepsilon_0}\int\rho(\mathbf{r}')\left[-4\pi\delta^3(\mathbf{r} - \mathbf{r}')\right]d\tau' = -\frac{\rho(\mathbf{r})}{\varepsilon_0}
+\begin{aligned} \nabla^2V &= \frac{1}{4\pi\varepsilon_0}\int\rho(\mathbf{r}')\left[-4\pi\delta^3(\mathbf{r} - \mathbf{r}')\right]d\tau' \\ &= -\frac{\rho(\mathbf{r})}{\varepsilon_0} \end{aligned}
 $$
 
 이다. 점전하의 전위 $1/(4\pi\varepsilon_0\lvert\mathbf{r} - \mathbf{r}'\rvert)$은 '한 점에 놓인 단위 원천에 대한 응답'이고, 임의의 분포는 그 응답을 겹친 것이다. 이런 응답 함수를 **그린 함수(Green's function)** 라 한다(수학 도구 「복소 함수와 적분 변환」).
@@ -637,7 +630,7 @@ $$
 (1) 공핍층 밖에서 $E = 0$이 되려면 공핍층 전체의 알짜 전하가 0이어야 한다: $N_Ax_p = N_Dx_n$. 1차원 가우스 법칙 $dE/dx = \rho/\varepsilon$를 $x = -x_p$($E = 0$)에서 적분하면
 
 $$
-E(x) = -\frac{eN_A}{\varepsilon}(x + x_p)\ \ (-x_p < x < 0), \qquad E(x) = -\frac{eN_D}{\varepsilon}(x_n - x)\ \ (0 < x < x_n)
+\begin{aligned} E(x) &= -\frac{eN_A}{\varepsilon}(x + x_p) && (-x_p < x < 0) \\ E(x) &= -\frac{eN_D}{\varepsilon}(x_n - x) && (0 < x < x_n) \end{aligned}
 $$
 
 전기장은 $-x$ 방향(n형의 양전하에서 p형의 음전하 쪽)이고, 크기는 $x = 0$에서 최대 $E_{\max} = eN_Ax_p/\varepsilon = eN_Dx_n/\varepsilon$이다. $V = -\int E\,dx$이므로 $V$는 두 조각의 포물선이며, n형 쪽이 높다.
@@ -657,7 +650,7 @@ $$
 (3) $\varepsilon = 11.7\times8.854\times10^{-12} = 1.036\times10^{-10}\ \mathrm{F/m}$,
 
 $$
-W = \sqrt{\frac{2(1.036\times10^{-10})(0.70)}{1.602\times10^{-19}}\cdot\frac{2.0\times10^{22}}{1.0\times10^{44}}} = 4.3\times10^{-7}\ \mathrm{m} = 0.43\ \mu\mathrm{m}
+\begin{aligned} W &= \sqrt{\frac{2(1.036\times10^{-10})(0.70)}{1.602\times10^{-19}}\cdot\frac{2.0\times10^{22}}{1.0\times10^{44}}} \\ &= 4.3\times10^{-7}\ \mathrm{m} = 0.43\ \mu\mathrm{m} \end{aligned}
 $$
 
 $E_{\max} = 2V_{bi}/W = 3.3\times10^6\ \mathrm{V/m}$.
@@ -703,9 +696,7 @@ $$
 
 > [!IMPORTANT]
 > **정전기장의 경계 조건**
-> $$
-> \mathbf{E}_{\text{위}} - \mathbf{E}_{\text{아래}} = \frac{\sigma}{\varepsilon_0}\hat{\mathbf{n}}, \qquad V_{\text{위}} = V_{\text{아래}}, \qquad \frac{\partial V_{\text{위}}}{\partial n} - \frac{\partial V_{\text{아래}}}{\partial n} = -\frac{\sigma}{\varepsilon_0}
-> $$
+> $$\begin{aligned} &\mathbf{E}_{\text{위}} - \mathbf{E}_{\text{아래}} = \frac{\sigma}{\varepsilon_0}\hat{\mathbf{n}}, \qquad V_{\text{위}} = V_{\text{아래}} \\ &\frac{\partial V_{\text{위}}}{\partial n} - \frac{\partial V_{\text{아래}}}{\partial n} = -\frac{\sigma}{\varepsilon_0} \end{aligned}$$
 > 전기장은 면전하를 지날 때 법선 성분만 $\sigma/\varepsilon_0$만큼 뛰고, 전위는 연속이며(두 점의 거리가 0으로 가면 $-\int\mathbf{E}\cdot d\mathbf{l} \to 0$), 전위의 법선 기울기가 뛴다.
 
 예제 5의 구 껍질에서 $r = R$의 장은 안쪽 0에서 바깥쪽 $\sigma/\varepsilon_0$로 뛰었다. 정확히 이 조건이다. 전위는 껍질 안에서 일정한 값 $Q/4\pi\varepsilon_0R$이고 바깥에서 $Q/4\pi\varepsilon_0r$이어서 $r = R$에서 이어진다. 부피 전하는 두께 0에 유한한 전하를 담지 못하므로, 부피 전하만 있는 곳에서는 $\mathbf{E}$ 전체가 연속이다(예제 9의 구 표면).
@@ -717,7 +708,7 @@ $xy$ 평면에 면전하 $\sigma = +3.0\ \mu\mathrm{C/m^2}$가 있다. 평면 �
 **풀이** 접선 성분은 그대로, 법선 성분은 $\sigma/\varepsilon_0 = 3.0\times10^{-6}/8.854\times10^{-12} = 3.39\times10^5\ \mathrm{V/m}$만큼 작아진다.
 
 $$
-\mathbf{E}_{\text{아래}} = (3.0\times10^4,\ 0,\ 5.0\times10^5 - 3.39\times10^5) = (3.0\times10^4,\ 0,\ 1.61\times10^5)\ \mathrm{V/m}
+\begin{aligned} \mathbf{E}_{\text{아래}} &= (3.0\times10^4,\ 0,\ 5.0\times10^5 - 3.39\times10^5) \\ &= (3.0\times10^4,\ 0,\ 1.61\times10^5)\ \mathrm{V/m} \end{aligned}
 $$
 
 법선과의 각: 위 $\tan^{-1}(0.30/5.0) = 3.4^\circ$, 아래 $\tan^{-1}(0.30/1.61) = 10.5^\circ$.
@@ -766,13 +757,13 @@ $$
 (1) 이웃한 쌍 4개(거리 $a$, 부호 반대), 대각선 쌍 2개(거리 $\sqrt{2}a$, 부호 같음).
 
 $$
-W = \frac{q^2}{4\pi\varepsilon_0a}\left(-4 + \frac{2}{\sqrt{2}}\right) = \frac{(8.988\times10^9)(4.0\times10^{-18})}{0.10}(-2.586) = -9.3\times10^{-7}\ \mathrm{J}
+\begin{aligned} W &= \frac{q^2}{4\pi\varepsilon_0a}\left(-4 + \frac{2}{\sqrt{2}}\right) \\ &= \frac{(8.988\times10^9)(4.0\times10^{-18})}{0.10}(-2.586) \\ &= -9.3\times10^{-7}\ \mathrm{J} \end{aligned}
 $$
 
 (2) 한 이온이 나머지 모든 이온에게서 받는 전위 에너지는, 좌우 대칭이므로
 
 $$
-q_iV_i = -\frac{e^2}{4\pi\varepsilon_0d}\cdot2\left(1 - \frac{1}{2} + \frac{1}{3} - \frac{1}{4} + \cdots\right) = -\frac{e^2}{4\pi\varepsilon_0d}\cdot2\ln2
+\begin{aligned} q_iV_i &= -\frac{e^2}{4\pi\varepsilon_0d}\cdot2\left(1 - \frac{1}{2} + \frac{1}{3} - \frac{1}{4} + \cdots\right) \\ &= -\frac{e^2}{4\pi\varepsilon_0d}\cdot2\ln2 \end{aligned}
 $$
 
 ($\ln(1 + x)$의 테일러 급수에 $x = 1$, 수학 도구 2 '테일러 급수'). 이온 $2N$개의 전체 에너지는 $W = \frac{1}{2}\sum q_iV_i = \frac{1}{2}(2N)(q_iV_i)$이므로 이온 쌍($N$개) 하나당 $-2\ln2\cdot e^2/4\pi\varepsilon_0d$이다.
@@ -805,16 +796,14 @@ $$
 가우스 법칙으로 $\rho = \varepsilon_0\nabla\cdot\mathbf{E}$를 넣고, 곱의 발산 $\nabla\cdot(V\mathbf{E}) = V\nabla\cdot\mathbf{E} + \mathbf{E}\cdot\nabla V$로 부분 적분한다.
 
 $$
-W = \frac{\varepsilon_0}{2}\int_V(\nabla\cdot\mathbf{E})V\,d\tau = \frac{\varepsilon_0}{2}\left[\oint_SV\mathbf{E}\cdot d\mathbf{a} - \int_V\mathbf{E}\cdot\nabla V\,d\tau\right] = \frac{\varepsilon_0}{2}\left[\oint_SV\mathbf{E}\cdot d\mathbf{a} + \int_VE^2\,d\tau\right]
+\begin{aligned} W &= \frac{\varepsilon_0}{2}\int_V(\nabla\cdot\mathbf{E})V\,d\tau \\ &= \frac{\varepsilon_0}{2}\left[\oint_SV\mathbf{E}\cdot d\mathbf{a} - \int_V\mathbf{E}\cdot\nabla V\,d\tau\right] \\ &= \frac{\varepsilon_0}{2}\left[\oint_SV\mathbf{E}\cdot d\mathbf{a} + \int_VE^2\,d\tau\right] \end{aligned}
 $$
 
 적분 영역은 전하를 모두 담기만 하면 얼마든지 크게 잡아도 된다(밖에서는 $\rho = 0$이라 왼쪽이 바뀌지 않는다). 반지름 $r$인 큰 구면을 잡으면 멀리서 $V \sim 1/r$, $E \sim 1/r^2$, 넓이 $\sim r^2$이므로 표면항은 $1/r$로 사라진다.
 
 > [!IMPORTANT]
 > **장의 에너지**
-> $$
-> W = \frac{\varepsilon_0}{2}\int_{\text{전체 공간}}E^2\,d\tau, \qquad u = \frac{\varepsilon_0}{2}E^2\ \ (\text{에너지 밀도})
-> $$
+> $$\begin{aligned} W &= \frac{\varepsilon_0}{2}\int_{\text{전체 공간}}E^2\,d\tau \\ u &= \frac{\varepsilon_0}{2}E^2\ \ (\text{에너지 밀도}) \end{aligned}$$
 
 일반물리학에서 평행판 축전기로 얻은 $u = \frac{1}{2}\varepsilon_0E^2$이 어떤 전하 분포에서나 성립하는 일반식이었던 것이다. 같은 에너지를 "전하가 있는 곳의 $\rho V$"로 셀 수도 있고, "장이 있는 모든 곳의 $E^2$"으로 셀 수도 있다. 정전기학에서는 두 셈이 같은 값을 주므로 어느 쪽이 '진짜 에너지가 있는 곳'인지 가릴 수 없다. 전자기파가 빈 공간으로 에너지를 나르는 것을 보면(「전자기장의 보존 법칙」) 장 쪽의 해석이 옳다.
 
@@ -831,12 +820,12 @@ $$
 **에너지는 중첩되지 않는다.** 두 분포의 장이 $\mathbf{E}_1$, $\mathbf{E}_2$이면
 
 $$
-W = \frac{\varepsilon_0}{2}\int(\mathbf{E}_1 + \mathbf{E}_2)^2d\tau = W_1 + W_2 + \varepsilon_0\int\mathbf{E}_1\cdot\mathbf{E}_2\,d\tau
+\begin{aligned} W &= \frac{\varepsilon_0}{2}\int(\mathbf{E}_1 + \mathbf{E}_2)^2d\tau \\ &= W_1 + W_2 + \varepsilon_0\int\mathbf{E}_1\cdot\mathbf{E}_2\,d\tau \end{aligned}
 $$
 
 마지막 교차 항이 두 분포 사이의 상호작용 에너지이다. 장은 중첩되지만, 장의 제곱인 에너지는 중첩되지 않는다.
 
-<!-- 시뮬레이션 요청: 정전기 에너지 밀도 지도(2D) — 평면 위 두 점전하. 조작 변수: 두 전하의 크기와 부호(각각 −3 ~ +3 단위, 0.5 간격), 간격(드래그로 이동). 보여 줄 것: ① 전체 에너지 밀도 ε₀E²/2 색 지도(로그 색 눈금) ② 교차 항 ε₀E₁·E₂ 색 지도(양수 빨강, 음수 파랑) 를 전환해 보기, ③ 교차 항을 공간 전체(3차원)에서 수치 적분한 값과 q₁q₂/(4πε₀d) 를 나란히 숫자로 표시해 같아짐을 확인같은 부호면 두 전하 사이에서 교차 항이 음수, 바깥에서 양수가 되는 것과 부호를 바꾸면 뒤집히는 것을 보게 한다. -->
+<!-- 시뮬레이션 요청: 정전기 에너지 밀도 지도(2D) — 평면 위 두 점전하. 조작 변수: 두 전하의 크기와 부호(각각 −3 ~ +3 단위, 0.5 간격), 간격(드래그로 이동). 보여 줄 것: ① 전체 에너지 밀도 ε₀E²/2 색 지도(로그 색 눈금) ② 교차 항 ε₀E₁·E₂ 색 지도(양수 빨강, 음수 파랑) 를 전환해 보기, ③ 교차 항을 공간 전체(3차원)에서 수치 적분한 값과 q₁q₂/(4πε₀d) 를 나란히 숫자로 표시해 같아짐을 확인. 같은 부호면 두 전하 사이에서 교차 항이 음수, 바깥에서 양수가 되는 것과 부호를 바꾸면 뒤집히는 것을 보게 한다. -->
 
 #### 예제 14 — 균일한 구의 자체 에너지와 우라늄 핵의 쿨롱 에너지
 
@@ -846,13 +835,13 @@ $$
 (1) **방법 1** $\rho = 3Q/4\pi R^3$, 예제 9의 $V = \frac{Q}{8\pi\varepsilon_0R}(3 - r^2/R^2)$.
 
 $$
-W = \frac{1}{2}\int_0^R\rho\,\frac{Q}{8\pi\varepsilon_0R}\left(3 - \frac{r^2}{R^2}\right)4\pi r^2\,dr = \frac{3Q^2}{16\pi\varepsilon_0R^4}\int_0^R\left(3r^2 - \frac{r^4}{R^2}\right)dr = \frac{3}{5}\frac{Q^2}{4\pi\varepsilon_0R}
+\begin{aligned} W &= \frac{1}{2}\int_0^R\rho\,\frac{Q}{8\pi\varepsilon_0R}\left(3 - \frac{r^2}{R^2}\right)4\pi r^2\,dr \\ &= \frac{3Q^2}{16\pi\varepsilon_0R^4}\int_0^R\left(3r^2 - \frac{r^4}{R^2}\right)dr \\ &= \frac{3}{5}\frac{Q^2}{4\pi\varepsilon_0R} \end{aligned}
 $$
 
 **방법 2** 안은 $E = \frac{Qr}{4\pi\varepsilon_0R^3}$, 밖은 $E = \frac{Q}{4\pi\varepsilon_0r^2}$.
 
 $$
-W = \frac{\varepsilon_0}{2}\left(\frac{Q}{4\pi\varepsilon_0}\right)^2 4\pi\left[\int_0^R\frac{r^4}{R^6}dr + \int_R^\infty\frac{dr}{r^2}\right] = \frac{Q^2}{8\pi\varepsilon_0}\left[\frac{1}{5R} + \frac{1}{R}\right] = \frac{3}{5}\frac{Q^2}{4\pi\varepsilon_0R}
+\begin{aligned} W &= \frac{\varepsilon_0}{2}\left(\frac{Q}{4\pi\varepsilon_0}\right)^2 4\pi\left[\int_0^R\frac{r^4}{R^6}dr + \int_R^\infty\frac{dr}{r^2}\right] \\ &= \frac{Q^2}{8\pi\varepsilon_0}\left[\frac{1}{5R} + \frac{1}{R}\right] = \frac{3}{5}\frac{Q^2}{4\pi\varepsilon_0R} \end{aligned}
 $$
 
 두 방법이 일치한다. 방법 2에서 에너지의 $\frac{5}{6}$은 구 **바깥**의 장에 있다. 방법 1에서는 같은 에너지를 구 안에서만 셌다.
@@ -860,7 +849,7 @@ $$
 (2) $R = 1.2\times238^{1/3} = 7.44\ \mathrm{fm}$.
 
 $$
-W = \frac{3}{5}\frac{Z^2e^2}{4\pi\varepsilon_0R} = 0.6\times\frac{92^2\times1.440\ \mathrm{MeV\cdot fm}}{7.44\ \mathrm{fm}} \approx 9.8\times10^2\ \mathrm{MeV}
+\begin{aligned} W &= \frac{3}{5}\frac{Z^2e^2}{4\pi\varepsilon_0R} = 0.6\times\frac{92^2\times1.440\ \mathrm{MeV\cdot fm}}{7.44\ \mathrm{fm}} \\ &\approx 9.8\times10^2\ \mathrm{MeV} \end{aligned}
 $$
 
 **의미** 약 1 GeV이다. 우라늄-238 핵의 전체 결합 에너지(약 1.80 GeV)의 절반을 넘는 크기로, 양성자들의 쿨롱 반발이 무거운 핵을 불안정하게 만들어 알파 붕괴와 핵분열을 일으키는 원동력이 된다. 핵물리의 반실험 질량 공식에 있는 쿨롱 항 $a_CZ(Z-1)/A^{1/3}$(양성자가 자기 자신과 상호작용하지 않도록 $Z^2$를 $Z(Z-1)$로 고친 것)의 계수 $a_C \approx 0.6\times1.440/1.2 = 0.72\ \mathrm{MeV}$가 바로 이 계산에서 나온다(「핵·입자물리학」에서 다룬다).
@@ -912,7 +901,7 @@ $$
 (3) 밖의 장은 중심에 $q$가 있을 때와 같다.
 
 $$
-E(0.30\ \mathrm{m}) = \frac{(8.988\times10^9)(5.0\times10^{-9})}{0.30^2} = 5.0\times10^2\ \mathrm{V/m}, \qquad V_{\text{도체}} = \frac{(8.988\times10^9)(5.0\times10^{-9})}{0.12} = 3.7\times10^2\ \mathrm{V}
+\begin{aligned} E(0.30\ \mathrm{m}) &= \frac{(8.988\times10^9)(5.0\times10^{-9})}{0.30^2} = 5.0\times10^2\ \mathrm{V/m} \\ V_{\text{도체}} &= \frac{(8.988\times10^9)(5.0\times10^{-9})}{0.12} = 3.7\times10^2\ \mathrm{V} \end{aligned}
 $$
 
 **의미** 바깥에서는 빈 공간의 모양도, 전하의 자리도 알 수 없다. 전하량만 '새어 나온다'.
@@ -939,7 +928,7 @@ $$
 면전하의 작은 조각을 떼어 생각하자. 조각 바로 위아래의 장은 '조각 자신의 장'($\pm\frac{\sigma}{2\varepsilon_0}\hat{\mathbf{n}}$, 아주 가까이에서는 무한 평면처럼 보인다)과 '나머지 모든 전하의 장' $\mathbf{E}_{\text{나머지}}$의 합이다. 조각은 자기 자신에게 힘을 줄 수 없으므로 힘을 주는 것은 $\mathbf{E}_{\text{나머지}}$뿐이다.
 
 $$
-\mathbf{E}_{\text{위}} = \mathbf{E}_{\text{나머지}} + \frac{\sigma}{2\varepsilon_0}\hat{\mathbf{n}}, \quad \mathbf{E}_{\text{아래}} = \mathbf{E}_{\text{나머지}} - \frac{\sigma}{2\varepsilon_0}\hat{\mathbf{n}} \quad\Longrightarrow\quad \mathbf{E}_{\text{나머지}} = \frac{1}{2}\left(\mathbf{E}_{\text{위}} + \mathbf{E}_{\text{아래}}\right)
+\begin{aligned} \mathbf{E}_{\text{위}} &= \mathbf{E}_{\text{나머지}} + \frac{\sigma}{2\varepsilon_0}\hat{\mathbf{n}} \\ \mathbf{E}_{\text{아래}} &= \mathbf{E}_{\text{나머지}} - \frac{\sigma}{2\varepsilon_0}\hat{\mathbf{n}} \\ \Longrightarrow\ \mathbf{E}_{\text{나머지}} &= \frac{1}{2}\left(\mathbf{E}_{\text{위}} + \mathbf{E}_{\text{아래}}\right) \end{aligned}
 $$
 
 <!-- 그림 요청: 면전하가 받는 힘의 도식. 수평한 도체 표면(아래쪽 회색이 도체 내부)의 작은 조각(진하게 칠한 원판, 면전하 σ). 조각 바로 위에 '조각 자신의 장' σ/2ε₀ 위쪽 화살표, 바로 아래에 σ/2ε₀ 아래쪽 화살표, 조각 위치에 '나머지 전하의 장' E_나머지 = σ/2ε₀ 위쪽 화살표. 그 결과 위쪽 합 σ/ε₀, 아래쪽(도체 내부) 합 0 을 이름표로. 조각이 받는 힘 f = σ²/2ε₀ 를 바깥쪽 굵은 화살표로. -->
@@ -948,12 +937,11 @@ $$
 
 > [!IMPORTANT]
 > **도체 표면의 정전기 압력**
-> $$
-> \mathbf{f} = \frac{\sigma^2}{2\varepsilon_0}\hat{\mathbf{n}}, \qquad P = \frac{\varepsilon_0}{2}E^2 \quad (E\text{: 표면 바로 밖의 전기장})
-> $$
+> $$\mathbf{f} = \frac{\sigma^2}{2\varepsilon_0}\hat{\mathbf{n}}, \qquad p = \frac{\varepsilon_0}{2}E^2$$
+> 여기서 $E$는 표면 바로 밖의 전기장, $p$는 압력이다.
 > 전하의 부호와 관계없이 언제나 **바깥쪽**으로 당긴다. 압력의 크기는 바로 밖의 에너지 밀도와 같다.
 
-압력이 에너지 밀도와 같은 것은 우연이 아니다. 표면을 바깥으로 $dx$만큼 밀면(전하 고정) 장이 있던 부피 $A\,dx$가 도체 속으로 들어가 장 에너지 $\frac{\varepsilon_0}{2}E^2A\,dx$가 사라지고, 그만큼이 표면을 미는 일 $PA\,dx$가 된다.
+압력이 에너지 밀도와 같은 것은 우연이 아니다. 표면을 바깥으로 $dx$만큼 밀면(전하 고정) 장이 있던 부피 $A\,dx$가 도체 속으로 들어가 장 에너지 $\frac{\varepsilon_0}{2}E^2A\,dx$가 사라지고, 그만큼이 표면을 미는 일 $pA\,dx$가 된다.
 
 #### 예제 16 — 반데그라프 발전기의 둥근 머리
 
@@ -961,8 +949,8 @@ $$
 
 **풀이**
 $\sigma = \varepsilon_0E = 2.66\times10^{-5}\ \mathrm{C/m^2}$, $Q = 4\pi R^2\sigma = 1.34\times10^{-5}\ \mathrm{C}$, $V = ER = 6.0\times10^5\ \mathrm{V}$.
-$P = \frac{\varepsilon_0}{2}E^2 = \frac{1}{2}(8.854\times10^{-12})(9.0\times10^{12}) = 39.8\ \mathrm{Pa}$.
-반구의 각 조각이 받는 힘의 $z$ 성분 $P\cos\theta\,da$를 더하면, 반구를 적도면에 투영한 넓이 $\pi R^2$에 $P$를 곱한 것과 같다: $F = P\pi R^2 = 5.0\ \mathrm{N}$.
+$p = \frac{\varepsilon_0}{2}E^2 = \frac{1}{2}(8.854\times10^{-12})(9.0\times10^{12}) = 39.8\ \mathrm{Pa}$.
+반구의 각 조각이 받는 힘의 $z$ 성분 $p\cos\theta\,da$를 더하면, 반구를 적도면에 투영한 넓이 $\pi R^2$에 $p$를 곱한 것과 같다: $F = p\pi R^2 = 5.0\ \mathrm{N}$.
 
 **의미** 압력은 대기압의 약 $4\times10^{-4}$배로 작다. 정전기 압력이 문제가 되는 것은 아주 센 장(정전 척, MEMS)이나 아주 가벼운 막(대전된 비눗방울, 액체 표면에서 이온 빔을 뽑는 전기 분무) 쪽이다.
 
@@ -1025,10 +1013,10 @@ $$
 에너지: $W = \frac{1}{2}CV^2$, $C = \varepsilon_0A/x$. 전위차 고정에서 $F_x = +\dfrac{\partial}{\partial x}\left(\dfrac{\varepsilon_0AV^2}{2x}\right) = -\dfrac{\varepsilon_0AV^2}{2x^2}$ (음수: 간격을 줄이는 쪽, 즉 인력).
 
 $$
-\lvert F\rvert = \frac{(8.854\times10^{-12})(0.010)(100)^2}{2(1.0\times10^{-3})^2} = 4.4\times10^{-4}\ \mathrm{N}
+\begin{aligned} \lvert F\rvert &= \frac{(8.854\times10^{-12})(0.010)(100)^2}{2(1.0\times10^{-3})^2} \\ &= 4.4\times10^{-4}\ \mathrm{N} \end{aligned}
 $$
 
-압력: $E = V/d = 1.0\times10^5\ \mathrm{V/m}$, $P = \frac{\varepsilon_0}{2}E^2 = 0.0443\ \mathrm{Pa}$, $F = PA = 4.4\times10^{-4}\ \mathrm{N}$. 일치한다.
+압력: $E = V/d = 1.0\times10^5\ \mathrm{V/m}$, $p = \frac{\varepsilon_0}{2}E^2 = 0.0443\ \mathrm{Pa}$, $F = pA = 4.4\times10^{-4}\ \mathrm{N}$. 일치한다.
 
 #### ✔ 바로 확인
 
@@ -1088,7 +1076,7 @@ $$
 전해질 용액이나 플라스마에 전하 $q$를 넣으면 주변 이온이 볼츠만 분포로 재배치된다. 농도 $n_0$인 1가 양·음이온이 있으면 $\rho = n_0e\left(e^{-eV/k_\mathrm{B}T} - e^{+eV/k_\mathrm{B}T}\right)$이고, 이것을 푸아송 방정식에 넣은 것이 **푸아송–볼츠만 방정식**이다. $eV \ll k_\mathrm{B}T$로 선형화하면
 
 $$
-\nabla^2V = \frac{V}{\lambda_D^2} - \frac{q}{\varepsilon_0}\delta^3(\mathbf{r}), \qquad \lambda_D = \sqrt{\frac{\varepsilon_0k_\mathrm{B}T}{2n_0e^2}}, \qquad V(r) = \frac{q}{4\pi\varepsilon_0}\frac{e^{-r/\lambda_D}}{r}
+\begin{aligned} \nabla^2V &= \frac{V}{\lambda_D^2} - \frac{q}{\varepsilon_0}\delta^3(\mathbf{r}), \qquad \lambda_D = \sqrt{\frac{\varepsilon_0k_\mathrm{B}T}{2n_0e^2}} \\ V(r) &= \frac{q}{4\pi\varepsilon_0}\frac{e^{-r/\lambda_D}}{r} \end{aligned}
 $$
 
 (용액에서는 $\varepsilon_0$를 물의 유전율로 바꾼다.) 전위가 디바이 길이 $\lambda_D$ 너머에서 지수적으로 사라진다. 예제 7의 수소 원자에서 전자 구름이 핵을 가렸듯, 움직이는 이온 구름이 전하를 가린다. 분석화학의 활동도 계수(디바이–휘켈 이론)와 콜로이드의 안정성이 이 식에서 나온다.
@@ -1124,7 +1112,7 @@ $$
 
 ### 사례 4. 이온 트랩 — 언쇼 정리를 우회하기
 
-- **원리** 정전기장만으로는 전하를 안정하게 가둘 수 없다는 언쇼 정리(개념 확인 문제 17).
+- **원리** 정전기장만으로는 전하를 안정하게 가둘 수 없다는 언쇼 정리(개념 확인 문제 16).
 - **어디에 쓰이나** 그래서 이온 트랩은 진동하는 전기장(폴 트랩)이나 자기장(페닝 트랩)을 함께 쓴다. 이온 한 개를 가두어 원자시계, 정밀 질량 분석, 양자 컴퓨터의 큐비트로 쓴다.
 
 ### 관련 진로
@@ -1237,9 +1225,9 @@ $\nabla^2V = (2 - 2)V_0/a^2 = 0$이므로 라플라스 방정식을 만족한다
 <details>
 <summary>정답 및 해설</summary>
 
-**정답** $\sigma = 1.8\times10^{-7}\ \mathrm{C/m^2}$, $P = 1.8\times10^{-3}\ \mathrm{Pa}$
+**정답** $\sigma = 1.8\times10^{-7}\ \mathrm{C/m^2}$, $p = 1.8\times10^{-3}\ \mathrm{Pa}$
 
-$\sigma = \varepsilon_0E = 1.77\times10^{-7}\ \mathrm{C/m^2}$, $P = \frac{\varepsilon_0}{2}E^2 = 1.77\times10^{-3}\ \mathrm{Pa}$ (바깥쪽).
+$\sigma = \varepsilon_0E = 1.77\times10^{-7}\ \mathrm{C/m^2}$, $p = \frac{\varepsilon_0}{2}E^2 = 1.77\times10^{-3}\ \mathrm{Pa}$ (바깥쪽).
 
 </details>
 
@@ -1313,7 +1301,7 @@ $W = \frac{q^2}{4\pi\varepsilon_0a}(1 - 1 - 1) = -\frac{(8.988\times10^9)(1.0\ti
 
 **정답** (1) $-27.2\ \mathrm{eV}$ (2) $8.50\ \mathrm{eV}$ (3) 서술
 
-(1) 양성자(점전하) $+e$가 전자 구름의 전위 안에 있으므로 $U = \int\rho_{\text{구름}}\frac{e}{4\pi\varepsilon_0r}d\tau = -\frac{e^2}{4\pi\varepsilon_0}\left\langle\frac{1}{r}\right\rangle$. $\langle1/r\rangle = \int_0^\infty\frac{1}{r}\frac{e^{-2r/a_0}}{\pi a_0^3}4\pi r^2dr = \frac{4}{a_0^3}\left(\frac{a_0}{2}\right)^2 = \frac{1}{a_0}$이므로 $U = -27.2\ \mathrm{eV}$. (전체 에너지 $-13.6\ \mathrm{eV}$는 여기에 운동 에너지 $+13.6\ \mathrm{eV}$를 더한 것이다. 비리얼 관계.)
+(1) 양성자(점전하) $+e$가 전자 구름의 전위 안에 있으므로 $W_{\text{상호}} = \int\rho_{\text{구름}}\frac{e}{4\pi\varepsilon_0r}d\tau = -\frac{e^2}{4\pi\varepsilon_0}\left\langle\frac{1}{r}\right\rangle$. $\langle1/r\rangle = \int_0^\infty\frac{1}{r}\frac{e^{-2r/a_0}}{\pi a_0^3}4\pi r^2dr = \frac{4}{a_0^3}\left(\frac{a_0}{2}\right)^2 = \frac{1}{a_0}$이므로 $W_{\text{상호}} = -27.2\ \mathrm{eV}$. (전체 에너지 $-13.6\ \mathrm{eV}$는 여기에 운동 에너지 $+13.6\ \mathrm{eV}$를 더한 것이다. 비리얼 관계.)
 (2) $\frac{5}{16}\times27.21 = 8.50\ \mathrm{eV}$ (구름만의 장으로 $\frac{\varepsilon_0}{2}\int E^2d\tau$를 계산하면 이 값이 나온다).
 (3) **예시 답안** 전자 구름은 전하가 실제로 퍼져 있는 것이 아니라 **전자 하나**가 어디서 발견될지에 대한 확률 분포이다. 전자는 자기 자신에게 힘을 주지 않으므로, 확률 분포의 한 부분이 다른 부분을 밀어내는 자체 에너지는 물리적으로 존재하지 않는다. 고전적인 연속 분포 $\frac{1}{2}\int\rho V$를 양자 상태의 확률 밀도에 그대로 쓰면 이런 가짜 '자기 상호작용'이 생긴다. 반면 헬륨처럼 전자가 둘이면 서로 다른 전자 사이의 반발 $\frac{5}{8}Z\frac{e^2}{4\pi\varepsilon_0a_0}$은 실제로 있다.
 
@@ -1437,7 +1425,7 @@ $$
 
 (1) $F = \frac{\varepsilon_0AV^2}{2d^2}$에서 $\varepsilon_0 = \frac{2Fd^2}{AV^2} = \frac{2(1.12\times10^{-2})(4.00\times10^{-6})}{(0.0100)(1.00\times10^6)} = 8.96\times10^{-12}\ \mathrm{F/m}$.
 (2) 곱셈 꼴의 오차 전파(수학 도구 7 '측정의 불확도와 오차 전파'): $\sqrt{(2\times1)^2 + 1^2 + (2\times0.2)^2 + 0.4^2}\ \% = 2.3\ \%$. 제곱으로 들어가는 $d$의 기여(2 %)가 가장 크다. 참값 $8.854\times10^{-12}$은 불확도 범위 안에 있다.
-(3) **예시 답안** 판 가장자리 밖으로 휘어 나가는 장선 때문에 실제 유효 넓이가 $A$보다 크고, 힘이 이상적인 값보다 커져 $\varepsilon_0$가 크게 나온다. 움직이는 판을 같은 전위의 고정된 고리(보호 고리)로 둘러싸 측정 판 위의 장을 균일하게 만들면 가장자리 효과가 측정 판 밖으로 밀려난다. 그 밖에 판이 평행하지 않거나 간격 측정이 작게 된 경우도 같은 방향의 오차를 준다.
+(3) **예시 답안** 판 가장자리 밖으로 휘어 나가는 장선 때문에 실제 유효 넓이가 $A$보다 크고, 힘이 이상적인 값보다 커져 $\varepsilon_0$가 크게 나온다. 움직이는 판을 같은 전위의 고정된 고리(보호 고리)로 둘러싸 측정 판 위의 장을 균일하게 만들면 가장자리 효과가 측정 판 밖으로 밀려난다. 그 밖에 판이 평행하지 않은 경우($1/d^2$의 평균이 커진다)나 간격을 실제보다 크게 잰 경우($\varepsilon_0 \propto d^2$)도 같은 방향의 오차를 준다.
 
 **채점 포인트** ① 식 변형과 수치 ② 지수가 2인 변수의 기여를 2배로 ③ 오차의 방향과 원인의 연결 ④ 구체적 해결책
 
@@ -1457,7 +1445,7 @@ $$
 - 면전하를 건너면 $\mathbf{E}_{\text{위}} - \mathbf{E}_{\text{아래}} = (\sigma/\varepsilon_0)\hat{\mathbf{n}}$: 법선 성분만 뛰고 접선 성분과 전위는 연속이다.
 - 정전기 에너지 $W = \frac{1}{2}\sum q_iV_i = \frac{1}{2}\int\rho V\,d\tau = \frac{\varepsilon_0}{2}\int E^2\,d\tau$. 점전하의 합은 자체 에너지를 빼고, 장 에너지는 넣는다. 에너지는 중첩되지 않는다.
 - 정전 평형 도체: 내부 $\mathbf{E} = 0$, $\rho = 0$, 전하는 표면에, 전체가 등전위, 바로 밖 $\mathbf{E} = (\sigma/\varepsilon_0)\hat{\mathbf{n}}$. 빈 공간 속 전하 $q$는 벽에 $-q$를 유도하고, 닫힌 도체는 빈 공간을 차폐한다.
-- 표면 전하는 위아래 장의 평균으로 힘을 받아 **정전기 압력** $P = \sigma^2/2\varepsilon_0 = \frac{\varepsilon_0}{2}E^2$로 바깥쪽으로 당겨진다.
+- 표면 전하는 위아래 장의 평균으로 힘을 받아 **정전기 압력** $p = \sigma^2/2\varepsilon_0 = \frac{\varepsilon_0}{2}E^2$로 바깥쪽으로 당겨진다.
 - **전기 용량** $C = Q/\Delta V$는 기하학적 양이며, 힘은 $F = -(\partial W/\partial x)_Q = +(\partial W/\partial x)_V$로 구한다.
 
 | 주제 | 식 |
@@ -1467,7 +1455,7 @@ $$
 | 장 방정식 | $\nabla\cdot\mathbf{E} = \rho/\varepsilon_0$, $\nabla\times\mathbf{E} = 0$, $\nabla^2V = -\rho/\varepsilon_0$ |
 | 경계 조건 | $\mathbf{E}_{\text{위}} - \mathbf{E}_{\text{아래}} = (\sigma/\varepsilon_0)\hat{\mathbf{n}}$, $V$ 연속 |
 | 에너지 | $W = \frac{1}{2}\int\rho V\,d\tau = \frac{\varepsilon_0}{2}\int E^2d\tau$, 균일한 구 $\frac{3}{5}\frac{Q^2}{4\pi\varepsilon_0R}$ |
-| 도체 | $\sigma = \varepsilon_0E = -\varepsilon_0\partial V/\partial n$, $P = \frac{\varepsilon_0}{2}E^2$ |
+| 도체 | $\sigma = \varepsilon_0E = -\varepsilon_0\partial V/\partial n$, $p = \frac{\varepsilon_0}{2}E^2$ |
 | 전기 용량 | 동심 구 $4\pi\varepsilon_0\frac{ab}{b - a}$, 동축 $\frac{2\pi\varepsilon_0L}{\ln(b/a)}$, $W = \frac{Q^2}{2C}$ |
 
 ### 핵심 용어

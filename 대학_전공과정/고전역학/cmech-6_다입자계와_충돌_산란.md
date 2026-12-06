@@ -77,7 +77,7 @@ flowchart LR
 
 **Q2.** 정지한 표적에 같은 질량의 공이 비스듬히 탄성 충돌하면 두 공이 갈라지는 각은 몇 도인가? 그 까닭을 운동량 벡터로 한 줄로 설명하시오.
 
-**Q3.** 고전역학 4에서 역제곱 힘 $F = -k/r^2$ 를 받는 입자의 궤도 이심률은 $\varepsilon = \sqrt{1 + 2EL^2/(\mu k^2)}$ 였다. $E > 0$ 이면 궤도는 어떤 원뿔 곡선인가?
+**Q3.** 고전역학 4에서 역제곱 힘 $F = -k/r^2$ 를 받는 입자의 궤도 이심률은 $e = \sqrt{1 + 2EL^2/(\mu k^2)}$ 였다(이 단원에서는 반발 계수와 구별하려고 이심률을 $\varepsilon$ 로 쓴다). $E > 0$ 이면 궤도는 어떤 원뿔 곡선인가?
 
 <details>
 <summary>정답 및 해설</summary>
@@ -86,7 +86,7 @@ flowchart LR
 
 **Q2.** 90°. 운동량 보존 $\mathbf{p} = \mathbf{p}_1 + \mathbf{p}_2$ 와 에너지 보존 $p^2 = p_1^2 + p_2^2$(질량이 같으므로)를 함께 만족하려면 피타고라스 정리에 따라 $\mathbf{p}_1 \perp \mathbf{p}_2$ 여야 한다.
 
-**Q3.** $E > 0$ 이면 $\varepsilon > 1$ 이므로 쌍곡선이다. 입자는 무한히 먼 곳에서 와서 무한히 먼 곳으로 떠나며, 그 사이에 방향이 꺾인다. 이 꺾인 각이 산란각이다.
+**Q3.** $E > 0$ 이면 $e > 1$ 이므로 쌍곡선이다. 입자는 무한히 먼 곳에서 와서 무한히 먼 곳으로 떠나며, 그 사이에 방향이 꺾인다. 이 꺾인 각이 산란각이다.
 
 </details>
 
@@ -127,15 +127,15 @@ $$
 
 ### 디딤돌 3. 쌍곡선 궤도 — 고전역학 4의 결과
 
-고전역학 4에서 힘 $\mathbf{F} = (k/r^2)\hat{\mathbf{r}}$ 을 받는 입자(환산 질량 $\mu$)의 궤도를 비네 방정식으로 풀었다. 그 단원은 인력을 주인공으로 $U = -k/r$, 이심률 $e$, 휘어지는 각 $\chi$ 로 썼지만, 이 단원에서는 쿨롱 **척력**이 주인공이므로 퍼텐셜을 $U = k/r$ ($k > 0$ 이면 척력)로 쓰고, $e$ 는 반발 계수와 기본 전하에 쓰므로 이심률을 $\varepsilon$, 산란각을 $\Theta$ 로 쓴다. 두 전하 $q_1$, $q_2$ 사이라면 $k = q_1q_2/4\pi\varepsilon_0$ 이다. 결과만 되짚으면 다음과 같다.
+고전역학 4에서 역제곱 힘을 받는 입자(환산 질량 $\mu$)의 궤도를 풀었다. 그 단원은 인력을 주인공으로 $F = -k/r^2$, $U = -k/r$ ($k > 0$ 이 인력), 이심률 $e$, 휘어지는 각 $\chi$ 로 썼지만, 이 단원에서는 쿨롱 **척력**이 주인공이므로 힘을 $\mathbf{F} = (k/r^2)\hat{\mathbf{r}}$, 퍼텐셜을 $U = k/r$ ($k > 0$ 이면 척력)로 쓴다. 곧 이 단원의 $k$ 는 고전역학 4의 $-k$ 이다. 또 $e$ 는 반발 계수와 기본 전하에 쓰므로 이심률을 $\varepsilon$ 로 쓰고, 고전역학 4의 휘어지는 각 $\chi$ 가 곧 이 단원의 산란각 $\Theta$ 이다. 두 전하 $q_1$, $q_2$ 사이라면 $k = q_1q_2/4\pi\varepsilon_0$ 이다. 결과만 되짚으면 다음과 같다(이심률 식에는 $k^2$ 만 들어 있어 부호가 바뀌어도 그대로이다).
 
 | 양 | 식 | 비고 |
 |---|---|---|
-| 궤도 방정식(척력) | $\dfrac{1}{r} = \dfrac{\mu k}{L^2}\left(\varepsilon\cos\varphi - 1\right)$ | $\varphi$ 는 가장 가까운 점에서 잰 각 |
+| 궤도 방정식(척력) | $\dfrac{1}{r} = \dfrac{\mu k}{L^2}\left(\varepsilon\cos\phi - 1\right)$ | $\phi$ 는 가장 가까운 점에서 잰 각 |
 | 이심률 | $\varepsilon = \sqrt{1 + \dfrac{2EL^2}{\mu k^2}}$ | $E > 0$ 이면 $\varepsilon > 1$, 쌍곡선 |
-| 점근선의 방향 | $\cos\varphi_\infty = 1/\varepsilon$ | $r\to\infty$ 인 조건 |
+| 점근선의 방향 | $\cos\phi_\infty = 1/\varepsilon$ | $r\to\infty$ 인 조건(인력에서는 $\cos\phi_\infty = -1/e$ 였다) |
 
-척력이면 $\varepsilon\cos\varphi - 1 > 0$ 인 범위, 즉 $|\varphi| < \varphi_\infty$ 에서만 궤도가 존재한다. 입자는 $\varphi = -\varphi_\infty$ 방향에서 와서 $\varphi = +\varphi_\infty$ 방향으로 떠난다. ⑧에서 이 두 점근선 사이의 각으로 산란각을 얻는다.
+척력이면 $\varepsilon\cos\phi - 1 > 0$ 인 범위, 즉 $|\phi| < \phi_\infty$ 에서만 궤도가 존재한다. 입자는 $\phi = -\phi_\infty$ 방향에서 와서 $\phi = +\phi_\infty$ 방향으로 떠난다. ⑧에서 이 두 점근선 사이의 각으로 산란각을 얻는다.
 
 ### 디딤돌 4. 유계인 양의 시간 미분은 평균이 0이다
 
@@ -182,7 +182,7 @@ $$
 연속 물체는 합을 적분으로 바꾸어 $\mathbf{R} = \frac{1}{M}\int\mathbf{r}\,dm = \frac{1}{M}\int\rho(\mathbf{r})\,\mathbf{r}\,dV$ 로 구한다.
 
 > [!IMPORTANT]
-> **이 단원의 표기** 질량 중심에 대한 상대 위치를 프라임으로 쓴다: $\mathbf{r}_i = \mathbf{R} + \mathbf{r}_i'$. 정의에서 곧바로 $\sum m_i\mathbf{r}_i' = 0$, $\sum m_i\dot{\mathbf{r}}_i' = 0$ 이다. 즉 **질량 중심 틀에서 계의 전체 운동량은 0**이다. 이 두 항등식이 ②의 분해를 모두 만들어 낸다. 운동 에너지는 라그랑주 역학의 관례대로 $T$ 로 쓴다.
+> **이 단원의 표기** 질량 중심에 대한 상대 위치를 프라임으로 쓴다: $\mathbf{r}_i = \mathbf{R} + \mathbf{r}_i'$. 정의에서 곧바로 $\sum m_i\mathbf{r}_i' = 0$, $\sum m_i\dot{\mathbf{r}}_i' = 0$ 이다. 즉 **질량 중심 틀에서 계의 전체 운동량은 0**이다. 이 두 항등식이 ②의 분해를 모두 만들어 낸다. 운동 에너지는 일반물리학의 $K$ 와 같은 것을 라그랑주 역학의 관례대로 $T$ 로 쓴다.
 
 #### 예제 1 — 지구–달 계의 질량 중심
 
@@ -445,8 +445,8 @@ $$
 이다. 표적이 받은 운동 에너지의 비율은
 
 $$
-\frac{T_2}{T_0} = \frac{\tfrac12m_2\cdot4V^2\sin^2(\Theta/2)}{\tfrac12m_1v_0^2}
-= \frac{4m_1m_2}{(m_1 + m_2)^2}\sin^2\frac{\Theta}{2}
+\begin{aligned}\frac{T_2}{T_0} &= \frac{\tfrac12m_2\cdot4V^2\sin^2(\Theta/2)}{\tfrac12m_1v_0^2} \\
+&= \frac{4m_1m_2}{(m_1 + m_2)^2}\sin^2\frac{\Theta}{2}\end{aligned}
 $$
 
 이다. 정면충돌($\Theta = \pi$)에서 최대 $4m_1m_2/(m_1 + m_2)^2$ 이 되고, 이는 일반물리학 3의 1차원 결과와 같다. 같은 질량이면 $\theta + \phi = \Theta/2 + (\pi - \Theta)/2 = 90°$ 로, 준비 운동 Q2의 '직각으로 갈라진다'가 다시 나온다. 입자 1에 남는 비율은 $T_1/T_0 = 1 - T_2/T_0$ 이다.
@@ -456,16 +456,16 @@ $$
 원자로에서 핵분열로 나온 중성자(약 2 MeV)는 열평형 에너지(약 0.025 eV)까지 느려져야 우라늄-235를 효율적으로 쪼갠다. 중성자(질량 1)가 질량수 $A$ 인 원자핵과 탄성 충돌하면 남는 에너지의 비율은 위 식에서
 
 $$
-\frac{T_1}{T_0} = \frac{1 + \alpha}{2} + \frac{1 - \alpha}{2}\cos\Theta,
-\qquad
-\alpha = \left(\frac{A - 1}{A + 1}\right)^2
+\begin{gathered}\frac{T_1}{T_0} = \frac{1 + \alpha}{2} + \frac{1 - \alpha}{2}\cos\Theta,
+\\
+\alpha = \left(\frac{A - 1}{A + 1}\right)^2\end{gathered}
 $$
 
 이다. 낮은 에너지에서 중성자 산란은 질량 중심 틀에서 거의 **등방적**($\cos\Theta$ 가 $-1$ 에서 $1$ 사이에 고르게 분포)이므로, $T_1$ 은 $\alpha T_0$ 와 $T_0$ 사이에 고르게 분포한다. 한 번 충돌의 평균 에너지 손실 비율은 $(1 - \alpha)/2 = 2A/(A+1)^2$ 이다. 에너지가 비율로 줄어들므로 로그로 세는 것이 편하다. 한 번 충돌당 $\ln T$ 의 평균 감소량(**평균 로그 에너지 감소율**)은
 
 $$
-\xi = \left\langle\ln\frac{T_0}{T_1}\right\rangle
-= 1 + \frac{(A-1)^2}{2A}\ln\frac{A-1}{A+1}
+\begin{aligned}\xi &= \left\langle\ln\frac{T_0}{T_1}\right\rangle \\
+&= 1 + \frac{(A-1)^2}{2A}\ln\frac{A-1}{A+1}\end{aligned}
 $$
 
 이다($A = 1$ 이면 $\xi = 1$). 이 적분은 문제 10에서 직접 해 본다.
@@ -650,7 +650,7 @@ $$
 
 #### (5) 질량 중심 틀과 실험실 틀의 단면적
 
-이론은 $d\sigma/d\Omega$ 를 질량 중심 틀의 각 $\Theta$ 로 주고, 검출기는 실험실 각 $\theta$ 에 있다. 같은 입자 수가 대응하는 입체각으로 나가므로 $\frac{d\sigma}{d\Omega_\text{실}}d\Omega_\text{실} = \frac{d\sigma}{d\Omega_\text{cm}}d\Omega_\text{cm}$ 이고, ④의 $\tan\theta = \sin\Theta/(\cos\Theta + \gamma)$ 를 미분해 정리하면
+이론은 $d\sigma/d\Omega$ 를 질량 중심 틀의 각 $\Theta$ 로 주고, 검출기는 실험실 각 $\theta$ 에 있다. 같은 입자 수가 대응하는 입체각으로 나가므로 $\frac{d\sigma}{d\Omega_\text{실}}d\Omega_\text{실} = \frac{d\sigma}{d\Omega_\text{cm}}d\Omega_\text{cm}$ 이다. 방위각은 두 틀에서 같으므로 $d\Omega_\text{실}/d\Omega_\text{cm} = \lvert d\cos\theta/d\cos\Theta\rvert$ 이다. ④의 속도 도형에서 $v_1 = u_1\sqrt{1 + \gamma^2 + 2\gamma\cos\Theta}$ 이므로 $\cos\theta = (\gamma + \cos\Theta)/\sqrt{1 + \gamma^2 + 2\gamma\cos\Theta}$ 이고, 이것을 $\cos\Theta$ 로 미분하면 $d\cos\theta/d\cos\Theta = (1 + \gamma\cos\Theta)/(1 + \gamma^2 + 2\gamma\cos\Theta)^{3/2}$ 이다. 따라서
 
 $$
 \frac{d\sigma}{d\Omega_\text{실}}
@@ -705,9 +705,9 @@ $$
 이고, $\lvert db/d\Theta\rvert = \frac{R}{2}\sin\frac{\Theta}{2}$, $\sin\Theta = 2\sin\frac{\Theta}{2}\cos\frac{\Theta}{2}$ 를 써서
 
 $$
-\frac{d\sigma}{d\Omega}
-= \frac{R\cos(\Theta/2)}{2\sin(\Theta/2)\cos(\Theta/2)}\cdot\frac{R}{2}\sin\frac{\Theta}{2}
-= \frac{R^2}{4}
+\begin{aligned}\frac{d\sigma}{d\Omega}
+&= \frac{R\cos(\Theta/2)}{2\sin(\Theta/2)\cos(\Theta/2)}\cdot\frac{R}{2}\sin\frac{\Theta}{2} \\
+&= \frac{R^2}{4}\end{aligned}
 $$
 
 를 얻는다. 미분 단면적이 각에 무관하다 — 단단한 공은 입자를 **모든 방향으로 고르게(등방적으로)** 흩뿌린다. 전체 단면적은
@@ -759,19 +759,19 @@ $$
 
 #### (2) 단계 1 — 이심률에서 산란각으로
 
-디딤돌 3에서 입자는 $\varphi = -\varphi_\infty$ 방향에서 와서 $\varphi = +\varphi_\infty$ 방향으로 떠나며 $\cos\varphi_\infty = 1/\varepsilon$ 이었다. 들어오는 방향(입자가 오는 쪽 점근선을 거꾸로 돌린 방향)과 나가는 방향 사이의 각, 곧 산란각은
+디딤돌 3에서 입자는 $\phi = -\phi_\infty$ 방향에서 와서 $\phi = +\phi_\infty$ 방향으로 떠나며 $\cos\phi_\infty = 1/\varepsilon$ 이었다. 들어오는 방향(입자가 오는 쪽 점근선을 거꾸로 돌린 방향)과 나가는 방향 사이의 각, 곧 산란각은
 
 $$
-\Theta = \pi - 2\varphi_\infty
+\Theta = \pi - 2\phi_\infty
 $$
 
-이다. 따라서 $\varphi_\infty = \pi/2 - \Theta/2$ 이고
+이다. 따라서 $\phi_\infty = \pi/2 - \Theta/2$ 이고
 
 $$
-\sin\frac{\Theta}{2} = \cos\varphi_\infty = \frac{1}{\varepsilon}
+\sin\frac{\Theta}{2} = \cos\phi_\infty = \frac{1}{\varepsilon}
 $$
 
-이다. 고전역학 4의 '휘어지는 각' 식 $\sin(\chi/2) = 1/e$ 와 같은 내용이다. 이심률이 1에 가까우면(포물선에 가까우면) 크게 꺾이고, 이심률이 크면 거의 직진한다.
+이다. 고전역학 4의 '휘어지는 각' 식 $\sin(\chi/2) = 1/e$ 와 같은 내용이다($\chi = \Theta$, $e = \varepsilon$. 인력에서는 $\chi = 2\phi_\infty - \pi$ 였지만 척력에서는 점근선이 반대쪽이라 $\Theta = \pi - 2\phi_\infty$ 가 된다). 이심률이 1에 가까우면(포물선에 가까우면) 크게 꺾이고, 이심률이 크면 거의 직진한다.
 
 <!-- 그림 요청: 쿨롱 척력에 의한 쌍곡선 궤도. 힘 중심(표적 핵) F를 초점으로 하고 F에서 먼 쪽 가지의 쌍곡선(척력이므로 궤도가 F를 감싸지 않고 바깥으로 휨)을 그린다. 이심률 ε = 2(따라서 Θ = 60°)로 계산해 그린다. 두 점근선을 점선으로, 들어오는 점근선과 F 사이의 수직 거리 b, 가장 가까운 점 r_min, 대칭축(F에서 가장 가까운 점으로 가는 선), 대칭축과 점근선 사이 각 φ_∞, 들어오는 방향 연장선과 나가는 방향 사이 산란각 Θ를 표시. -->
 
@@ -780,9 +780,9 @@ $$
 $\varepsilon^2 = 1 + 2EL^2/(\mu k^2)$ 에 $L = \mu v_0b$, $E = \tfrac12\mu v_0^2$ 를 넣으면
 
 $$
-\frac{2EL^2}{\mu k^2} = \frac{2E\cdot\mu^2v_0^2b^2}{\mu k^2}
-= \frac{2E\cdot2\mu E\,b^2}{\mu k^2}
-= \left(\frac{2Eb}{k}\right)^2
+\begin{aligned}\frac{2EL^2}{\mu k^2} &= \frac{2E\cdot\mu^2v_0^2b^2}{\mu k^2} \\
+&= \frac{2E\cdot2\mu E\,b^2}{\mu k^2}
+= \left(\frac{2Eb}{k}\right)^2\end{aligned}
 $$
 
 이다. 한편 $\varepsilon^2 - 1 = \dfrac{1}{\sin^2(\Theta/2)} - 1 = \cot^2\dfrac{\Theta}{2}$ 이므로
@@ -791,7 +791,7 @@ $$
 \boxed{\;b = \frac{k}{2E}\cot\frac{\Theta}{2}\;}
 $$
 
-이다. 길이 $k/E$ 는 에너지 $E$ 인 입자가 정면으로 다가가 멈추는 거리(⑵의 $r_\text{min}$ 에서 $b = 0$)이며, 산란의 길이 척도이다. 크기 어림: 알파 입자와 금 핵이면 $k = 2\times79\times1.440\ \mathrm{eV\cdot nm} = 227.5\ \mathrm{MeV\cdot fm}$ 이다.
+이다. 길이 $k/E$ 는 에너지 $E$ 인 입자가 정면으로 다가가 멈추는 거리(아래 (6)의 $r_\text{min}$ 에서 $b = 0$)이며, 산란의 길이 척도이다. 크기 어림: 알파 입자와 금 핵이면 $k = 2\times79\times1.440\ \mathrm{eV\cdot nm} = 227.5\ \mathrm{MeV\cdot fm}$ 이다.
 
 #### (4) 단계 3 — 미분 단면적
 
@@ -802,17 +802,17 @@ $$
 \frac{d\sigma}{d\Omega}
 &= \frac{b}{\sin\Theta}\left\lvert\frac{db}{d\Theta}\right\rvert \\
 &= \frac{k}{2E}\frac{\cos(\Theta/2)}{\sin(\Theta/2)}
-\cdot\frac{1}{2\sin\frac{\Theta}{2}\cos\frac{\Theta}{2}}
-\cdot\frac{k}{4E\sin^2(\Theta/2)}
+\cdot\frac{1}{2\sin\frac{\Theta}{2}\cos\frac{\Theta}{2}} \\
+&\quad\times\frac{k}{4E\sin^2(\Theta/2)}
 \end{aligned}
 $$
 
 을 정리하면 **러더퍼드 산란 공식(Rutherford scattering formula)** 을 얻는다.
 
 $$
-\boxed{\;\frac{d\sigma}{d\Omega}
-= \left(\frac{k}{4E}\right)^2\frac{1}{\sin^4(\Theta/2)}
-= \left(\frac{Z_1Z_2e^2}{16\pi\varepsilon_0E}\right)^2\frac{1}{\sin^4(\Theta/2)}\;}
+\boxed{\begin{aligned}\frac{d\sigma}{d\Omega}
+&= \left(\frac{k}{4E}\right)^2\frac{1}{\sin^4(\Theta/2)} \\
+&= \left(\frac{Z_1Z_2e^2}{16\pi\varepsilon_0E}\right)^2\frac{1}{\sin^4(\Theta/2)}\end{aligned}}
 $$
 
 여기서 $E$ 와 $\Theta$ 는 **질량 중심 틀**의 운동 에너지와 산란각이다. 표적이 입사 입자보다 훨씬 무거우면($m_2 \gg m_1$) 실험실 틀의 값으로 바꾸어 써도 된다.
@@ -837,16 +837,16 @@ $$
 큰 $b$ 에서는 입자가 거의 직진하므로 궤도를 직선으로 놓고 수직 방향 힘만 적분해도 된다(충격량 근사). 직선 위 위치 $x = v_0t$ 에서 수직 힘은 $F_\perp = \dfrac{k}{r^2}\dfrac{b}{r}$, $r = \sqrt{b^2 + x^2}$ 이므로
 
 $$
-\Delta p_\perp = \int_{-\infty}^{\infty}\frac{kb\,dt}{(b^2 + v_0^2t^2)^{3/2}}
-= \frac{kb}{v_0}\int_{-\infty}^{\infty}\frac{dx}{(b^2 + x^2)^{3/2}}
-= \frac{2k}{v_0b}
+\begin{aligned}\Delta p_\perp &= \int_{-\infty}^{\infty}\frac{kb\,dt}{(b^2 + v_0^2t^2)^{3/2}} \\
+&= \frac{kb}{v_0}\int_{-\infty}^{\infty}\frac{dx}{(b^2 + x^2)^{3/2}}
+= \frac{2k}{v_0b}\end{aligned}
 $$
 
 이다(마지막 적분은 $x = b\tan u$ 로 치환하면 $2/b^2$). 산란각은 $\Theta \approx \Delta p_\perp/p = 2k/(\mu v_0^2b) = k/(Eb)$ 이다. 정확한 식 $b = \frac{k}{2E}\cot\frac{\Theta}{2}$ 에서 $\cot(\Theta/2)\approx2/\Theta$ 로 놓은 것과 정확히 같다. 근사가 맞는 범위는 문제 18에서 따져 본다.
 
 #### (6) 가장 가까운 거리와 공식의 한계
 
-궤도 방정식에서 $\varphi = 0$ 일 때 $r$ 이 가장 작다. $1/r_\text{min} = \frac{\mu k}{L^2}(\varepsilon - 1)$ 에 위의 관계들을 넣어 정리하면
+궤도 방정식에서 $\phi = 0$ 일 때 $r$ 이 가장 작다. $1/r_\text{min} = \frac{\mu k}{L^2}(\varepsilon - 1)$ 에 위의 관계들을 넣어 정리하면
 
 $$
 r_\text{min} = \frac{k}{2E}\left(1 + \frac{1}{\sin(\Theta/2)}\right)
@@ -917,8 +917,8 @@ $$
 시간 미분은
 
 $$
-\frac{dG}{dt} = \sum_i\dot{\mathbf{p}}_i\cdot\mathbf{r}_i + \sum_i\mathbf{p}_i\cdot\dot{\mathbf{r}}_i
-= \sum_i\mathbf{F}_i\cdot\mathbf{r}_i + 2T
+\begin{aligned}\frac{dG}{dt} &= \sum_i\dot{\mathbf{p}}_i\cdot\mathbf{r}_i + \sum_i\mathbf{p}_i\cdot\dot{\mathbf{r}}_i \\
+&= \sum_i\mathbf{F}_i\cdot\mathbf{r}_i + 2T\end{aligned}
 $$
 
 이다($\mathbf{p}_i\cdot\dot{\mathbf{r}}_i = m_iv_i^2$). 계가 묶여 있어 모든 위치와 운동량이 유한하면 $G$ 가 유계이므로, 디딤돌 4에 따라 긴 시간 평균에서 $\langle\dot G\rangle = 0$ 이다. 따라서
@@ -934,8 +934,8 @@ $$
 힘이 쌍 퍼텐셜 $U_{ij} = a\,r_{ij}^{\,n}$ 에서 나온다고 하자. 디딤돌 1처럼 짝지으면
 
 $$
-\sum_i\mathbf{F}_i\cdot\mathbf{r}_i = \sum_{i<j}\mathbf{F}_{ij}\cdot(\mathbf{r}_i - \mathbf{r}_j)
-= -\sum_{i<j}r_{ij}\frac{dU_{ij}}{dr_{ij}} = -nU
+\begin{aligned}\sum_i\mathbf{F}_i\cdot\mathbf{r}_i &= \sum_{i<j}\mathbf{F}_{ij}\cdot(\mathbf{r}_i - \mathbf{r}_j) \\
+&= -\sum_{i<j}r_{ij}\frac{dU_{ij}}{dr_{ij}} = -nU\end{aligned}
 $$
 
 이다. 거듭제곱 함수에 대해 $r\,dU/dr = nU$ 이기 때문이다(오일러의 동차 함수 정리). 그러므로
@@ -958,11 +958,11 @@ $$
 부피 $V$ 인 용기 속 이상 기체(분자 사이 힘 없음)에서 힘은 벽이 미는 힘뿐이다. 벽의 넓이 요소 $d\mathbf{A}$(바깥 방향)가 기체에 주는 힘은 $-p\,d\mathbf{A}$ 이므로 발산 정리(수학 도구 3)로
 
 $$
-\Big\langle\sum_i\mathbf{F}_i\cdot\mathbf{r}_i\Big\rangle = -p\oint\mathbf{r}\cdot d\mathbf{A}
-= -p\int\nabla\cdot\mathbf{r}\,dV = -3pV
+\begin{aligned}\Big\langle\sum_i\mathbf{F}_i\cdot\mathbf{r}_i\Big\rangle &= -p\oint\mathbf{r}\cdot d\mathbf{A} \\
+&= -p\int\nabla\cdot\mathbf{r}\,dV = -3pV\end{aligned}
 $$
 
-이다. 비리얼 정리에서 $\langle T\rangle = \tfrac32pV$, 그리고 분자 하나의 평균 운동 에너지가 $\tfrac32k_\mathrm{B}T$ 이면 $pV = Nk_\mathrm{B}T$ 가 나온다. 분자 사이 힘이 있으면 비리얼에 그 기여가 더해져 실제 기체의 상태 방정식(비리얼 전개)이 된다.
+이다. 비리얼 정리에서 $\langle T\rangle = \tfrac32pV$, 그리고 분자 하나의 평균 운동 에너지가 $\tfrac32k_\mathrm{B}T$ 이면(이 식의 $T$ 는 절대 온도) $pV = Nk_\mathrm{B}T$ 가 나온다. 분자 사이 힘이 있으면 비리얼에 그 기여가 더해져 실제 기체의 상태 방정식(비리얼 전개)이 된다.
 
 #### 예제 11 — 은하단의 질량
 
@@ -1317,7 +1317,7 @@ $d\sigma/d\Omega = R^2/4 = 6.25\ \mathrm{fm^2/sr} = 0.0625\ \mathrm{b/sr}$ ($1\ 
 
 </details>
 
-**11. [천문학 연계]** 태양을 밀도가 균일한 이상 기체 공(질량 $1.989\times10^{30}\ \mathrm{kg}$, 반지름 $6.96\times10^8\ \mathrm{m}$, 입자 하나의 평균 질량 $0.6m_p$)으로 보자. (1) 비리얼 정리 $2\langle T\rangle = -U$, $U = -\tfrac35GM^2/R$, 입자당 평균 운동 에너지 $\tfrac32k_\mathrm{B}T$ 로 태양 내부의 평균 온도를 어림하시오. (2) 핵연료가 바닥난 별이 복사로 에너지를 잃으면 어떻게 되는지 비리얼 정리로 서술하시오. ($m_p = 1.673\times10^{-27}\ \mathrm{kg}$, $k_\mathrm{B} = 1.381\times10^{-23}\ \mathrm{J/K}$)
+**11. [천문학 연계]** 태양을 밀도가 균일한 이상 기체 공(질량 $1.989\times10^{30}\ \mathrm{kg}$, 반지름 $6.96\times10^8\ \mathrm{m}$, 입자 하나의 평균 질량 $0.6m_p$)으로 보자. (1) 비리얼 정리 $2\langle T\rangle = -U$, $U = -\tfrac35GM^2/R$, 입자당 평균 운동 에너지 $\tfrac32k_\mathrm{B}T$($T$ 는 온도)로 태양 내부의 평균 온도를 어림하시오. (2) 핵연료가 바닥난 별이 복사로 에너지를 잃으면 어떻게 되는지 비리얼 정리로 서술하시오. ($m_p = 1.673\times10^{-27}\ \mathrm{kg}$, $k_\mathrm{B} = 1.381\times10^{-23}\ \mathrm{J/K}$)
 
 <details>
 <summary>정답 및 해설</summary>
@@ -1358,13 +1358,13 @@ $T = \dfrac{6.674\times10^{-11}\times1.989\times10^{30}\times1.004\times10^{-27}
 <details>
 <summary>정답 및 해설</summary>
 
-**정답** (1) 50.0, 50.5, 49.5, 46.5, 35.0, 12.5 (2) 50°~60° (3) 약 9 fm
+**정답** (1) 50.0, 50.5, 49.5, 46.5, 35.0, 12.5 (2) 약 50°(40°와 50° 사이에서 벗어나기 시작) (3) 약 9~10 fm
 
 <!-- 그림 요청: 문제 13 풀이 그래프. 가로축 Θ (0°~100°), 세로축 N sin⁴(Θ/2) (0~60). 점 (20°, 50.0), (30°, 50.5), (40°, 49.5), (50°, 46.5), (60°, 35.0), (90°, 12.5). 높이 50인 수평 점선(러더퍼드 공식)을 그리고, 50° 이후 점들이 점선 아래로 떨어지는 구간을 음영으로 표시. 위쪽 보조 가로축에 각 각의 r_min(18.8, 13.5, 10.9, 9.4, 8.4, 6.7 fm) 표시. -->
 
 (1) $\sin^4(\Theta/2)$ 는 순서대로 $9.09\times10^{-4}$, $4.49\times10^{-3}$, $1.37\times10^{-2}$, $3.19\times10^{-2}$, $6.25\times10^{-2}$, $0.250$ 이다. 곱하면 위와 같다.
-(2) 20°~40°는 통계 오차(상대 오차 $1/\sqrt N$: 1~2 %) 안에서 일정하다. 50°에서 약 7 % 작아지고(오차 약 2.6 %의 두 배 이상), 60°에서는 30 % 작아진다. 50°~60°부터 벗어난다.
-(3) $k/2E = 2\times29\times1.440/30 = 2.78\ \mathrm{fm}$, $r_\text{min} = 2.78(1 + 1/\sin(\Theta/2))$: 40°에서 10.9 fm, 50°에서 9.4 fm, 60°에서 8.4 fm. 상호작용이 시작되는 거리는 약 9~10 fm이다. 핵 반지름의 경험식(「원자핵의 성질」)으로 구한 구리 핵과 알파 입자의 반지름 합(약 7 fm)에 핵력의 도달 거리(1~2 fm)를 더한 값과 비슷하다.
+(2) 20°~40°는 통계 오차(상대 오차 $1/\sqrt N$: 1~2 %) 안에서 일정하다. 50°에서 약 7 % 작아지고(오차 약 2.6 %의 두 배 이상), 60°에서는 30 % 작아진다. 따라서 40°까지는 공식과 맞고, 40°와 50° 사이에서 벗어나기 시작한다(50°에서 이미 통계적으로 뚜렷하다).
+(3) $k/2E = 2\times29\times1.440/30 = 2.78\ \mathrm{fm}$, $r_\text{min} = 2.78(1 + 1/\sin(\Theta/2))$: 40°에서 10.9 fm, 50°에서 9.4 fm, 60°에서 8.4 fm. 공식과 맞는 40°(10.9 fm)와 벗어난 50°(9.4 fm) 사이이므로 상호작용이 시작되는 거리는 약 9~10 fm이다. 핵 반지름의 경험식(「원자핵의 성질」)으로 구한 구리 핵과 알파 입자의 반지름 합(약 7 fm)에 핵력의 도달 거리(1~2 fm)를 더한 값과 비슷하다.
 
 </details>
 
@@ -1426,7 +1426,7 @@ $T = \dfrac{6.674\times10^{-11}\times1.989\times10^{30}\times1.004\times10^{-27}
 (1) $n = \dfrac{p}{k_\mathrm{B}T} = \dfrac{1.5\times10^{-2}}{1.381\times10^{-23}\times300} = 3.62\times10^{18}\ \mathrm{m^{-3}}$. $I/I_0 = e^{-n\sigma L}$ 에서 $\sigma = \dfrac{\ln(1/0.48)}{nL} = \dfrac{0.734}{3.62\times10^{18}\times0.50} = 4.1\times10^{-19}\ \mathrm{m^2}$, $d = \sqrt{\sigma/\pi} = 0.36\ \mathrm{nm}$.
 (엄밀히는 표적 원자의 열운동도 고려해야 하지만 빔이 충분히 빠르면 작은 보정이다.)
 (2) $n\sigma L$ 이 두 배이므로 $0.48^2 = 0.23$.
-(3) 산란되었는데도 검출기로 들어간 원자 때문에 측정한 세기가 커져 $\ln(I_0/I)$ 가 작아지므로 $\sigma$ 가 작게 나온다. 단단한 공은 등방 산란이라 작은 각으로 가는 비율이 작지만, 힘이 멀리 미치는 퍼텐셜은 큰 $b$ 에서 작은 각 산란이 압도적으로 많다(쿨롱이면 $d\sigma/d\Omega\propto\Theta^{-4}$). 그래서 측정한 '전체 단면적'이 검출기의 각 분해능에 크게 좌우된다. 검출기 입구를 좁히고 기체 칸에서 멀리 두어야 한다.
+(3) 산란되었는데도 검출기로 들어간 원자 때문에 측정한 세기가 커져 $\ln(I_0/I)$ 가 작아지므로 $\sigma$ 가 작게 나온다. 단단한 공은 등방 산란이라 작은 각으로 가는 비율이 작지만, 힘이 멀리 미치는 퍼텐셜은 큰 $b$ 에서 작은 각 산란이 압도적으로 많다(쿨롱이면 $d\sigma/d\Omega\propto\Theta^{-4}$). 그래서 측정한 '전체 단면적'이 검출기의 각 분해능에 크게 좌우된다. 고전역학에서는 힘이 어떤 거리에서도 0이 아니면 전체 단면적 자체가 무한대이므로(⑧ 바로 확인 4), 이런 힘에서 '전체 단면적'은 '검출기가 가려낼 수 있는 최소 각보다 크게 꺾일 단면적'으로만 뜻을 가지며 측정값에는 그 각을 함께 적어야 한다(원자 사이의 반데르발스 인력도 멀어질수록 약해질 뿐 0이 되지는 않는다. 양자역학에서는 유한한 값이 된다). 검출기 입구를 좁히고 기체 칸에서 멀리 두어야 한다.
 
 **채점 포인트** ① 이상 기체로 수 밀도 계산 ② 지수 감쇠에서 $\sigma$, $d$ ③ 오류의 방향 ④ 작은 각 산란이 많은 힘일수록 분해능 의존이 커짐
 

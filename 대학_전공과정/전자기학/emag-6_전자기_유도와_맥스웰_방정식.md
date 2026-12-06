@@ -135,7 +135,10 @@ $$
 **면이 필요 없다**는 점이 중요하다. 노이만 공식(STEP 3 ④)과 자기 에너지의 $\frac{1}{2}\oint\mathbf{A}\cdot I\,d\mathbf{l}$ 표현(⑤)이 이 식에서 나온다. 쿨롱 게이지($\nabla\cdot\mathbf{A} = 0$)에서 전류 분포가 만드는 벡터 퍼텐셜은
 
 $$
-\mathbf{A}(\mathbf{r}) = \frac{\mu_0}{4\pi}\int\frac{\mathbf{J}(\mathbf{r}')}{\lvert\mathbf{r} - \mathbf{r}'\rvert}\,d\tau', \qquad \mathbf{A} = \frac{\mu_0 I}{4\pi}\oint\frac{d\mathbf{l}'}{\lvert\mathbf{r} - \mathbf{r}'\rvert}\ (\text{가는 도선})
+\begin{aligned}
+\mathbf{A}(\mathbf{r}) &= \frac{\mu_0}{4\pi}\int\frac{\mathbf{J}(\mathbf{r}')}{\lvert\mathbf{r} - \mathbf{r}'\rvert}\,d\tau' \\
+\mathbf{A}(\mathbf{r}) &= \frac{\mu_0 I}{4\pi}\oint\frac{d\mathbf{l}'}{\lvert\mathbf{r} - \mathbf{r}'\rvert}\quad(\text{가는 도선})
+\end{aligned}
 $$
 
 이다.
@@ -154,7 +157,7 @@ $$
 | $\ddot{x} + 2\gamma\dot{x} + \omega_0^2x = 0$ | $\gamma < \omega_0$: $x = Ae^{-\gamma t}\cos(\omega_\mathrm{d}t + \delta)$, $\omega_\mathrm{d} = \sqrt{\omega_0^2 - \gamma^2}$ | RLC 회로의 전하($\gamma = R/2L$, $\omega_0 = 1/\sqrt{LC}$) |
 | 위와 같고 구동항 $\mathrm{Re}(F_0e^{i\omega t})$ | 정상 상태 $x = \mathrm{Re}(\tilde{x}e^{i\omega t})$, $\tilde{x} = \dfrac{F_0}{\omega_0^2 - \omega^2 + 2i\gamma\omega}$ | 교류 응답, 임피던스 |
 
-시간 의존을 $e^{i\omega t}$ 로 두면 $d/dt \to i\omega$ 가 되어 미분방정식이 대수 방정식이 된다. 이 단원은 수학 도구 6과 같이 $e^{i\omega t}$ 를 쓰고, 허수 단위는 $i$ 로 쓴다(전기공학에서는 $j$ 를 쓴다). (전자기파를 다루는 「전자기파」에서는 물리학 관례인 $e^{-i\omega t}$ 를 쓰는 경우가 많다. 두 관례는 $i \to -i$ 로 바뀔 뿐 물리량은 같다.)
+시간 의존을 $e^{i\omega t}$ 로 두면 $d/dt \to i\omega$ 가 되어 미분방정식이 대수 방정식이 된다. 이 단원은 수학 도구 6, 일반물리학 「전자기 유도와 전자기파」와 같이 $e^{i\omega t}$ 를 쓰고(임피던스 $Z_L = i\omega L$), 허수 단위는 $i$ 로 쓴다(전기공학에서는 $j$ 를 쓴다). (전자기파를 다루는 「전자기파」에서는 물리학 관례인 $e^{-i\omega t}$ 를 쓰는 경우가 많다. 두 관례는 $i \to -i$ 로 바뀔 뿐 물리량은 같다.)
 
 **예제 0″** $\ddot{q} + 2\gamma\dot{q} + \omega_0^2 q = 0$ 에서 $\gamma = 0.10\,\omega_0$ 이다. 한 주기가 지날 때 진폭과 에너지는 각각 몇 배가 되는가?
 
@@ -211,7 +214,10 @@ $$
 (1) 안쪽 도체에서 바깥으로 전류 $I$ 가 지름 방향으로 퍼진다. 반지름 $s$ 에서 $J = I/(2\pi s\ell)$, $E = J/\sigma$ 이므로
 
 $$
-V = \int_a^b\frac{I}{2\pi\sigma\ell s}\,ds = \frac{I\ln(b/a)}{2\pi\sigma\ell}, \qquad R = \frac{\ln(b/a)}{2\pi\sigma\ell}
+\begin{aligned}
+V &= \int_a^b\frac{I}{2\pi\sigma\ell s}\,ds = \frac{I\ln(b/a)}{2\pi\sigma\ell} \\
+R &= \frac{\ln(b/a)}{2\pi\sigma\ell}
+\end{aligned}
 $$
 
 $R = \dfrac{\ln 4}{2\pi(1.0\times10^{-12})(100)} = 2.2\times10^9\ \Omega$.
@@ -243,7 +249,7 @@ $R = \dfrac{\ln 4}{2\pi(1.0\times10^{-12})(100)} = 2.2\times10^9\ \Omega$.
 
 균일한 자기장 속에서 도체 막대가 레일 위를 움직이면 막대 속 전하가 로런츠 힘 $q\mathbf{v}\times\mathbf{B}$ 를 받아 기전력 $\mathcal{E} = Bhv$ 가 생긴다(일반물리학 「전자기 유도와 전자기파」). 그런데 자기력은 언제나 속도에 수직이어서 일을 하지 않는다. 그렇다면 전하를 회로 둘레로 미는 일은 누가 하는가?
 
-전류가 흐르기 시작하면 전하의 속도는 막대의 속도 $\mathbf{v}$ 와 막대를 따라 흐르는 유동 속도 $\mathbf{u}$ 의 합 $\mathbf{w} = \mathbf{v} + \mathbf{u}$ 이다. 자기력 $q\mathbf{w}\times\mathbf{B}$ 는 $\mathbf{w}$ 에 수직이므로 비스듬하다. 막대 방향 성분 $quB$ 가 아니라 $qvB$ 가 전하를 막대를 따라 밀고, 동시에 막대 방향과 수직인 성분 $quB$ 가 막대의 운동을 거스른다. 막대를 등속으로 끌기 위해 외부에서 가하는 힘이 바로 이 저항을 이긴다. 결국 **일을 하는 것은 막대를 끄는 손**이고, 자기력은 그 일을 막대 방향에서 회로 방향으로 '돌려 주는' 역할만 한다. 단위 전하당 일을 계산하면 손이 한 일이 정확히 $\mathcal{E}$ 이다.
+전류가 흐르기 시작하면 전하의 속도는 막대의 속도 $\mathbf{v}$ 와 막대를 따라 흐르는 유동 속도 $\mathbf{u}$ 의 합 $\mathbf{w} = \mathbf{v} + \mathbf{u}$ 이다. 자기력 $q\mathbf{w}\times\mathbf{B}$ 는 $\mathbf{w}$ 에 수직이므로 비스듬하다. 막대 방향 성분 $qvB$ 가 전하를 막대를 따라 밀고, 동시에 막대 방향과 수직인 성분 $quB$ 가 막대의 운동을 거스른다. 막대를 등속으로 끌기 위해 외부에서 가하는 힘이 바로 이 저항을 이긴다. 결국 **일을 하는 것은 막대를 끄는 손**이고, 자기력은 그 일을 막대 방향에서 회로 방향으로 '돌려 주는' 역할만 한다. 단위 전하당 일을 계산하면 손이 한 일이 정확히 $\mathcal{E}$ 이다.
 
 <!-- 그림 요청: 운동 기전력에서 힘의 분해. xy 평면, 종이를 뚫고 나오는 균일 자기장 B(점 기호 ⊙ 격자). 레일 사이의 수직(y 방향) 막대가 +x 방향 속도 v 로 움직인다. 막대 속 양전하 한 개에 대해 막대의 속도 v(+x), 막대를 따라 흐르는 유동 속도 u(−y, 유도 전류 방향), 합속도 w = v + u(오른쪽 아래 대각선) 화살표를 그린다. 자기력 F = qw×B 를 w 에 수직인 화살표(왼쪽 아래 방향)로 그리고, 이를 −y 방향 성분 qvB(전류를 미는 성분)와 −x 방향 성분 quB(막대의 운동을 거스르는 성분)로 분해해 점선으로 나타낸다. 막대를 +x 로 끄는 외력(단위 전하당 uB) 화살표를 함께 그린다. 이름표: "자기력은 w 에 수직 → 알짜 일 0", "손이 한 일 = 전하가 회로를 돌며 받은 일". -->
 
@@ -258,7 +264,7 @@ d\Phi &= \oint\mathbf{B}\cdot(\mathbf{v}\,dt\times d\mathbf{l}) \\
 \end{aligned}
 $$
 
-둘째 줄에서 스칼라 삼중곱의 순환 $\mathbf{B}\cdot(\mathbf{v}\times d\mathbf{l}) = d\mathbf{l}\cdot(\mathbf{B}\times\mathbf{v})$ 를 썼다. (처음 면과 나중 면, 그리고 띠가 닫힌 면을 이루고 그 위의 선속이 $\nabla\cdot\mathbf{B} = 0$ 때문에 0이라는 것이 이 계산의 근거이다.) 한편 회로를 따라 단위 전하가 받는 자기력의 일, 곧 운동 기전력은 $\oint(\mathbf{v}\times\mathbf{B})\cdot d\mathbf{l}$ 이다. 따라서
+둘째 줄에서 스칼라 삼중곱의 순환 $\mathbf{B}\cdot(\mathbf{v}\times d\mathbf{l}) = d\mathbf{l}\cdot(\mathbf{B}\times\mathbf{v})$ 를 썼다. 띠의 방향 $\mathbf{v}\,dt\times d\mathbf{l}$ 은 회로 면의 방향(오른손 규칙)과 맞게 잡힌다. 예제 0의 오른쪽 변에서는 $\hat{\mathbf{x}}\times\hat{\mathbf{y}} = +\hat{\mathbf{z}}$ 로, 넓이가 느는 쪽이다. (처음 면과 나중 면, 그리고 띠가 닫힌 면을 이루고 그 위의 선속이 $\nabla\cdot\mathbf{B} = 0$ 때문에 0이라는 것이 이 계산의 근거이다.) 한편 회로를 따라 단위 전하가 받는 자기력의 일, 곧 운동 기전력은 $\oint(\mathbf{v}\times\mathbf{B})\cdot d\mathbf{l}$ 이다. 따라서
 
 $$
 \mathcal{E} = -\frac{d\Phi}{dt}
@@ -283,7 +289,7 @@ $$
 (2) $I = 1.77/0.010 = 177\ \mathrm{A}$. 전류가 지름 방향으로 흐르면 반지름 $s$ 의 선소 $ds$ 가 받는 힘 $IB\,ds$ 가 회전 반대 방향 토크 $IBs\,ds$ 를 만든다. $\tau = \int_0^a IBs\,ds = \frac{1}{2}IBa^2 = 0.99\ \mathrm{N\cdot m}$. 점검: $\tau\omega = 0.99\times314.2 = 312\ \mathrm{W} = \mathcal{E}I$. 기계적 일률이 전기적 일률과 같다.
 - 의미: 이런 **단극 발전기**(homopolar generator)는 전압은 낮지만 매우 큰 전류를 낼 수 있다.
 
-<!-- 그림 요청: 패러데이 원판 발전기. 비스듬한 투시도로 수평 구리 원판(반지름 a)과 수직 회전축, 원판에 수직인 위쪽 방향 균일 자기장 B(여러 개의 평행 화살표), 각속도 ω(축 둘레 회전 화살표). 축에 닿는 브러시와 원판 가장자리에 닿는 브러시를 외부 저항 R 로 연결한다. 원판 위 반지름 방향 선(축 → 가장자리)을 따라 전류 I 화살표와, 반지름 s 위치의 전하가 받는 v×B(지름 방향) 화살표를 하나 그린다. 이름표 "𝓔 = ½ωBa²". -->
+<!-- 그림 요청: 패러데이 원판 발전기. 비스듬한 투시도로 수평 구리 원판(반지름 a)과 수직 회전축, 원판에 수직인 위쪽 방향 균일 자기장 B(여러 개의 평행 화살표), 각속도 ω(축 둘레 회전 화살표, 위에서 볼 때 시계 반대 방향 — 이때 v×B 는 바깥쪽). 축에 닿는 브러시와 원판 가장자리에 닿는 브러시를 외부 저항 R 로 연결한다. 원판 위 반지름 방향 선(축 → 가장자리)을 따라 전류 I 화살표와, 반지름 s 위치의 전하가 받는 v×B(지름 방향) 화살표를 하나 그린다. 이름표 "𝓔 = ½ωBa²". -->
 
 > [!WARNING]
 > **선속 규칙을 쓸 수 없는 경우** 패러데이 원판에서 '회로'를 어떻게 잡아야 선속이 변하는가? 원판의 전류 경로는 원판에 고정되어 돌지 않고 늘 축과 브러시를 잇는 선 근처를 지나며, 그 경로가 감싼 선속은 변하지 않는다. 그런데도 기전력은 있다. 반대로 두 도체판을 맞대고 접점만 바꾸어 회로가 감싼 선속을 갑자기 바꾸어도 물질이 움직이지 않으면 기전력은 생기지 않는다. 회로를 이루는 **물질**이 어떻게 움직이는지 분명하지 않을 때(미끄럼 접점, 넓은 도체판) 선속 규칙은 애매하거나 틀린다. 그때는 언제나 성립하는 두 식 — 로런츠 힘 $\mathbf{f} = \mathbf{E} + \mathbf{v}\times\mathbf{B}$ 와 패러데이 법칙 $\nabla\times\mathbf{E} = -\partial\mathbf{B}/\partial t$ — 로 돌아가 물질의 각 부분이 받는 힘을 적분한다.
@@ -318,7 +324,10 @@ $\mathbf{B} = kx\,\hat{\mathbf{z}}$($k = 2.0\ \mathrm{T/m}$, 시간에 일정)�
 자석을 움직이든 코일을 움직이든 상대 운동이 같으면 같은 기전력이 생긴다. 패러데이는 회로가 정지하고 **자기장이 변할 때**에도 기전력이 $-d\Phi/dt$ 라는 것을 실험으로 확인했다. 이때 정지한 전하에는 자기력이 작용하지 않으므로, 전하를 미는 것은 전기장이어야 한다.
 
 $$
-\oint_\mathcal{P}\mathbf{E}\cdot d\mathbf{l} = -\frac{d}{dt}\int_\mathcal{S}\mathbf{B}\cdot d\mathbf{a} = -\int_\mathcal{S}\frac{\partial\mathbf{B}}{\partial t}\cdot d\mathbf{a}
+\begin{aligned}
+\oint_\mathcal{P}\mathbf{E}\cdot d\mathbf{l} &= -\frac{d}{dt}\int_\mathcal{S}\mathbf{B}\cdot d\mathbf{a} \\
+&= -\int_\mathcal{S}\frac{\partial\mathbf{B}}{\partial t}\cdot d\mathbf{a}
+\end{aligned}
 $$
 
 (경로와 면이 고정되어 있으므로 시간 미분을 적분 안으로 넣었다.) 왼쪽에 스토크스 정리를 쓰면 모든 면 $\mathcal{S}$ 에 대해 $\int(\nabla\times\mathbf{E} + \partial\mathbf{B}/\partial t)\cdot d\mathbf{a} = 0$ 이고, 면이 임의이므로 피적분 함수가 0이다.
@@ -350,10 +359,10 @@ $$
 |---|---|
 | 원천: $\mu_0\mathbf{J}$ | 원천: $-\partial\mathbf{B}/\partial t$ |
 | 앙페르 고리: $\oint\mathbf{B}\cdot d\mathbf{l} = \mu_0I_\text{안}$ | 패러데이 고리: $\oint\mathbf{E}\cdot d\mathbf{l} = -d\Phi/dt$ |
-| 비오–사바르: $\mathbf{B} = \dfrac{\mu_0}{4\pi}\displaystyle\int\frac{\mathbf{J}\times\hat{\boldsymbol{\mathscr{r}}}}{\mathscr{r}^2}d\tau'$ | $\mathbf{E} = -\dfrac{1}{4\pi}\dfrac{\partial}{\partial t}\displaystyle\int\frac{\mathbf{B}\times\hat{\boldsymbol{\mathscr{r}}}}{\mathscr{r}^2}d\tau'$ |
+| 비오–사바르: $\mathbf{B} = \dfrac{\mu_0}{4\pi}\displaystyle\int\frac{\mathbf{J}\times\hat{\boldsymbol{\mathcal{R}}}}{\mathcal{R}^2}d\tau'$ | $\mathbf{E} = -\dfrac{1}{4\pi}\dfrac{\partial}{\partial t}\displaystyle\int\frac{\mathbf{B}\times\hat{\boldsymbol{\mathcal{R}}}}{\mathcal{R}^2}d\tau'$ |
 | 긴 직선 전류 둘레의 원형 $\mathbf{B}$ | 긴 솔레노이드 둘레의 원형 $\mathbf{E}$ |
 
-여기서 $\boldsymbol{\mathscr{r}} = \mathbf{r} - \mathbf{r}'$ 이다. 대칭성이 높으면 앙페르 고리처럼 패러데이 고리를 잡아 바로 풀고(준비 운동 Q1), 그렇지 않으면 비오–사바르 꼴의 적분을 한다.
+여기서 $\boldsymbol{\mathcal{R}} = \mathbf{r} - \mathbf{r}'$ 은 원천점에서 관측점으로 가는 분리 벡터이다(「정전기학」과 같은 표기). 대칭성이 높으면 앙페르 고리처럼 패러데이 고리를 잡아 바로 풀고(준비 운동 Q1), 그렇지 않으면 비오–사바르 꼴의 적분을 한다.
 
 <!-- 시뮬레이션 요청: 솔레노이드의 유도 전기장과 경로 의존 선적분(2D). 화면 가운데 반지름 a 인 솔레노이드 단면(자기장 B(t) 가 종이를 뚫고 나옴). 조작 변수: dB/dt(−1 ~ +1 T/s, 부호 포함), 솔레노이드 반지름 a, 사용자가 마우스로 그리는 닫힌 경로(원, 사각형, 솔레노이드를 감싸거나 감싸지 않는 임의 곡선). 보여 줄 것: (1) 유도 전기장 E(s) 의 장선(동심원)과 화살표 크기(안쪽 ∝ s, 바깥 ∝ 1/s), (2) 그린 경로를 따라 계산한 ∮E·dl 의 값과 −dΦ/dt(경로가 감싼 선속의 변화율)를 나란히 표시해 항상 같음을 확인, (3) 경로 위 두 점 P, Q 를 찍으면 경로의 두 갈래를 따른 ∫E·dl 값이 서로 다르게 나오는 것(전위차가 정의되지 않음)을 보여 준다. 문항 10의 두 전압계 상황과 연결된다. -->
 
@@ -432,7 +441,10 @@ $$
 을 고리 2를 따라 적분하면
 
 $$
-\Phi_2 = \oint_2\mathbf{A}_1\cdot d\mathbf{l}_2 = \frac{\mu_0I_1}{4\pi}\oint_1\oint_2\frac{d\mathbf{l}_1\cdot d\mathbf{l}_2}{\lvert\mathbf{r}_2 - \mathbf{r}_1\rvert}
+\begin{aligned}
+\Phi_2 &= \oint_2\mathbf{A}_1\cdot d\mathbf{l}_2 \\
+&= \frac{\mu_0I_1}{4\pi}\oint_1\oint_2\frac{d\mathbf{l}_1\cdot d\mathbf{l}_2}{\lvert\mathbf{r}_2 - \mathbf{r}_1\rvert}
+\end{aligned}
 $$
 
 이므로
@@ -473,7 +485,7 @@ $$
 
 (1)과 같다. 노이만 공식의 대칭성이 실제 계산에서 확인된다.
 (3) $M = \dfrac{(4\pi\times10^{-7})\pi(0.010)^2}{2(0.10)} = 1.97\times10^{-9}\ \mathrm{H}$, $\lvert\mathcal{E}\rvert = M\lvert dI/dt\rvert = 2.0\times10^{-4}\ \mathrm{V}$.
-- 점검: (2)의 결과는 작은 고리의 쌍극자장이 큰 고리 **안쪽**을 지나는 선속이다. 쌍극자의 자기력선은 닫혀 있어서, 안쪽으로 올라간 선속은 큰 고리 바깥에서 모두 내려오며 그 양은 같다.
+- 점검: (2)의 결과는 작은 고리의 쌍극자장이 큰 고리 **안쪽** 평면을 지나는 알짜 선속이다. 쌍극자의 자기력선은 닫혀 있어서, 작은 고리 속으로 올라간 선속 가운데 큰 고리 안쪽에서 되돌아 내려오지 않은 몫이 큰 고리 바깥에서 내려온다. 큰 고리 안쪽의 알짜 선속은 바깥에서 내려오는 선속과 크기가 같다.
 
 #### 예제 7 — 직선 도선과 직사각형 고리
 
@@ -577,7 +589,10 @@ $$
 (2) 부피 요소 $d\tau = 2\pi sh\,ds$ 로 적분하면
 
 $$
-W = \int_a^b\frac{1}{2\mu_0}\left(\frac{\mu_0NI}{2\pi s}\right)^2 2\pi sh\,ds = \frac{\mu_0N^2I^2h}{4\pi}\ln\frac{b}{a}
+\begin{aligned}
+W &= \int_a^b\frac{1}{2\mu_0}\left(\frac{\mu_0NI}{2\pi s}\right)^2 2\pi sh\,ds \\
+&= \frac{\mu_0N^2I^2h}{4\pi}\ln\frac{b}{a}
+\end{aligned}
 $$
 
 $= 8.11\times10^{-4}\ \mathrm{J}$ 이고, $\frac{1}{2}LI^2 = \frac{1}{2}(4.05\times10^{-4})(2.0)^2 = 8.11\times10^{-4}\ \mathrm{J}$ 과 같다.
@@ -590,7 +605,8 @@ $= 8.11\times10^{-4}\ \mathrm{J}$ 이고, $\frac{1}{2}LI^2 = \frac{1}{2}(4.05\ti
 
 $$
 \begin{aligned}
-W &= \frac{\ell}{2\mu_0}\left[\int_0^a\left(\frac{\mu_0Is}{2\pi a^2}\right)^2 2\pi s\,ds + \int_a^b\left(\frac{\mu_0I}{2\pi s}\right)^2 2\pi s\,ds\right] \\
+W &= \frac{\ell}{2\mu_0}\int_0^a\left(\frac{\mu_0Is}{2\pi a^2}\right)^2 2\pi s\,ds \\
+&\quad + \frac{\ell}{2\mu_0}\int_a^b\left(\frac{\mu_0I}{2\pi s}\right)^2 2\pi s\,ds \\
 &= \frac{\mu_0I^2\ell}{4\pi}\left[\frac{1}{4} + \ln\frac{b}{a}\right]
 \end{aligned}
 $$
@@ -636,7 +652,7 @@ $$
 \end{aligned}
 $$
 
-회전의 발산은 언제나 0이다. 셋째 식의 양변에 발산을 취하면 $0 = -\partial(\nabla\cdot\mathbf{B})/\partial t$ 로 둘째 식과 잘 맞는다. 그런데 넷째 식에 발산을 취하면
+회전의 발산은 언제나 0이다. 둘째 식(패러데이 법칙)의 양변에 발산을 취하면 $0 = -\partial(\nabla\cdot\mathbf{B})/\partial t$ 로 셋째 식과 잘 맞는다. 그런데 넷째 식에 발산을 취하면
 
 $$
 \nabla\cdot(\nabla\times\mathbf{B}) = 0 = \mu_0\nabla\cdot\mathbf{J}
@@ -737,7 +753,9 @@ $$
 
 이다. 속박 전하의 연속 방정식을 정확히 만족한다. (자기화 전류 $\nabla\times\mathbf{M}$ 은 발산이 0이므로 전하를 쌓지 않는다.)
 
-<!-- 그림 요청: 분극 전류의 원리. 두 장면을 나란히. 왼쪽(시각 t): 유전체 막대 속 분자 쌍극자(작은 타원 안에 −, + 가 짧게 떨어짐)가 오른쪽을 향해 조금 정렬, 막대 왼쪽 끝 면에 −σ_b, 오른쪽 끝 면에 +σ_b(기호 몇 개). 오른쪽(시각 t + dt, 전기장이 더 커짐): 쌍극자가 더 길게 늘어나고 양 끝 면의 기호가 늘어남. 아래에 + 전하가 오른쪽으로, − 전하가 왼쪽으로 조금씩 이동한 것을 작은 화살표로 표시하고 "J_p = ∂P/∂t" 이름표. 외부 전기장 E 는 오른쪽 방향 화살표. --> 이제 전체 전하와 전류를 자유 부분과 속박 부분으로 나눈다.
+<!-- 그림 요청: 분극 전류의 원리. 두 장면을 나란히. 왼쪽(시각 t): 유전체 막대 속 분자 쌍극자(작은 타원 안에 −, + 가 짧게 떨어짐)가 오른쪽을 향해 조금 정렬, 막대 왼쪽 끝 면에 −σ_b, 오른쪽 끝 면에 +σ_b(기호 몇 개). 오른쪽(시각 t + dt, 전기장이 더 커짐): 쌍극자가 더 길게 늘어나고 양 끝 면의 기호가 늘어남. 아래에 + 전하가 오른쪽으로, − 전하가 왼쪽으로 조금씩 이동한 것을 작은 화살표로 표시하고 "J_p = ∂P/∂t" 이름표. 외부 전기장 E 는 오른쪽 방향 화살표. -->
+
+이제 전체 전하와 전류를 자유 부분과 속박 부분으로 나눈다.
 
 $$
 \rho = \rho_f - \nabla\cdot\mathbf{P}, \qquad \mathbf{J} = \mathbf{J}_f + \nabla\times\mathbf{M} + \frac{\partial\mathbf{P}}{\partial t}
@@ -799,7 +817,7 @@ $$
 
 ### ⑧ 시간에 따라 변하는 장의 경계 조건
 
-두 매질 1, 2의 경계면에서 장이 어떻게 이어지는지는 적분형 방정식을 경계를 걸치는 아주 얇은 상자와 좁은 고리에 적용해 얻는다. $\hat{\mathbf{n}}$ 은 매질 1에서 2로 향하는 법선이다.
+두 매질 1, 2의 경계면에서 장이 어떻게 이어지는지는 적분형 방정식을 경계를 걸치는 아주 얇은 상자와 좁은 고리에 적용해 얻는다. $\hat{\mathbf{n}}$ 은 매질 1에서 2로 향하는 법선이다. (전자기학 3·4에서는 법선이 향하는 쪽, 곧 '위'를 매질 1로 불러 $D_1^\perp - D_2^\perp = \sigma_f$ 처럼 썼다. 번호만 바뀌었을 뿐 같은 조건이다.)
 
 <!-- 그림 요청: 경계 조건 유도용 두 도형. 수평 경계면(위: 매질 2, 아래: 매질 1), 법선 n̂ 은 1 → 2 로 위쪽. 왼쪽: 경계를 걸치는 납작한 원통(알약 상자), 윗면·아랫면 넓이 A, 높이 ε → 0, 윗면에 D₂, 아랫면에 D₁ 화살표, 경계면 위 자유 표면 전하 σ_f 를 + 기호로. 오른쪽: 경계를 걸치는 좁은 직사각형 고리, 가로 길이 ℓ, 세로 높이 ε → 0, 위 변에 E₂∥, 아래 변에 E₁∥(반대 방향으로 도는 경로 화살표), 고리 면을 지나는 표면 전류 K_f 를 고리 면에 수직(종이를 뚫는 ⊙)으로 표시. 이름표 "ε → 0 이면 고리를 지나는 ∂B/∂t·넓이, ∂D/∂t·넓이 → 0". -->
 
@@ -817,7 +835,7 @@ $$
 전자기학 1·3·5에서 정적인 장에 대해 따로따로 얻은 조건이 **시간에 따라 변하는 장에서도 그대로** 성립한다는 것이 이 소절의 결론이다. 「전자기파」에서 반사·투과 계수(프레넬 식)를 구할 때 이 네 조건을 쓴다.
 
 > [!TIP]
-> **완전 도체의 경계** $\sigma \to \infty$ 인 도체 속에서는 유한한 전류를 위해 $\mathbf{E} = 0$ 이어야 하고, 패러데이 법칙으로 $\partial\mathbf{B}/\partial t = 0$ 이다(진동하는 장이라면 $\mathbf{B} = 0$). 그러면 바깥 표면에서 $E^\parallel = 0$, $B^\perp = 0$ 이고, $E^\perp$ 와 $B^\parallel$ 은 표면 전하와 표면 전류가 맞춘다. 도파관과 공동 공진기의 출발 조건이다.
+> **완전 도체의 경계** $\sigma \to \infty$ 인 도체 속에서는 유한한 전류를 위해 $\mathbf{E} = 0$ 이어야 하고, 패러데이 법칙으로 $\partial\mathbf{B}/\partial t = 0$ 이다(진동하는 장이라면 $\mathbf{B} = 0$). 그러면 바깥 표면에서 $E^\parallel = 0$ 이고, 진동하는 장에서는 $B^\perp = 0$ 이며, $E^\perp$ 와 $B^\parallel$ 은 표면 전하와 표면 전류가 맞춘다. 도파관과 공동 공진기의 출발 조건이다.
 
 #### 예제 13 — 경계에서 꺾이는 장선
 
@@ -825,7 +843,7 @@ $$
 
 **풀이**
 (1) $E^\parallel = 1000\sin 40° = 643\ \mathrm{V/m}$ 는 연속이고, $D^\perp$ 연속에서 $E_2^\perp = E_1\cos 40°/\varepsilon_r = 766/5.0 = 153\ \mathrm{V/m}$. 따라서 $E_2 = \sqrt{643^2 + 153^2} = 661\ \mathrm{V/m}$, $\tan\theta_2 = \varepsilon_r\tan\theta_1$ 에서 $\theta_2 = 76.6°$. 속박 표면 전하는 $E^\perp$ 의 불연속에서 $\sigma_b = \varepsilon_0(E_2^\perp - E_1^\perp) = -(1 - 1/\varepsilon_r)\varepsilon_0E_1\cos 40° = -5.4\times10^{-9}\ \mathrm{C/m^2}$.
-(2) 같은 방법으로 $\tan\theta_\text{공기} = \tan\theta_\text{철}/\mu_r = \tan 89°/1000 = 0.0573$, $\theta_\text{공기} = 3.3°$.
+(2) 같은 방법으로 $\tan\theta_\text{공기} = \tan\theta_\text{철}/\mu_r = \tan 89°/1000 = 0.0573$, $\theta_\text{공기} = 3.3°$. (전자기학 5에서 정자기장으로 본 계산을 되짚은 것이다. 진동하는 장에서도 같은 결과가 나온다.)
 - 의미: 철 속에서는 경계에 거의 나란히 달리던 자기장선이 공기로 나올 때 거의 수직으로 나온다. 투자율이 큰 철은 자기장의 '도체'처럼 행동한다. 전동기와 변압기 철심이 자기장선을 가두어 끌고 다니는 것(전자기학 5의 자기 회로)이 이 경계 조건 때문이다.
 
 #### ✔ 바로 확인
@@ -889,7 +907,7 @@ $L = 0.50\ \mathrm{H}$ 인 전자석에 $I_0 = 2.0\ \mathrm{A}$ 가 흐른다. �
 (1) 인덕터의 전류는 순간적으로 바뀔 수 없으므로($L\,dI/dt$ 가 무한대가 될 수 없다) 직후에도 $2.0\ \mathrm{A}$ 가 전압계로 흐른다. $V = I_0R = 2.0\times10^4\ \mathrm{V}$.
 (2) $\tau = L/R = 0.50/10^4 = 50\ \mu\mathrm{s}$.
 (3) $\frac{1}{2}LI_0^2 = 1.0\ \mathrm{J}$ 이 $50\ \mu\mathrm{s}$ 정도 사이에 전압계에서 열로 바뀐다.
-- 의미: 12 V 회로에서도 인덕터를 갑자기 끊으면 수십 kV 의 '유도 킥'이 생겨 스위치 접점에 불꽃이 튀고 전자 소자가 망가진다. 그래서 계전기 코일에는 역방향 다이오드를 나란히 달아 전류가 돌 길을 만들어 준다. 자동차 점화 코일은 거꾸로 이 현상을 이용해 점화 플러그에 고전압을 만든다.
+- 의미: 12 V 회로에서도 인덕터를 갑자기 끊으면 전원 전압보다 훨씬 높은(수백 V 이상) '유도 킥'이 생겨 스위치 접점에 불꽃이 튀고 전자 소자가 망가진다. 그래서 계전기 코일에는 역방향 다이오드를 나란히 달아 전류가 돌 길을 만들어 준다. 자동차 점화 코일은 거꾸로 이 현상을 이용해 점화 플러그에 고전압을 만든다.
 
 #### RLC 회로의 과도 응답
 
@@ -901,7 +919,7 @@ $L = 0.50\ \mathrm{H}$ 인 전자석에 $I_0 = 2.0\ \mathrm{A}$ 가 흐른다. �
 | 임계 감쇠 | $R = 2\sqrt{L/C}$ | $Q = (A + Bt)e^{-\gamma t}$ — 진동 없이 가장 빨리 0으로 |
 | 과감쇠 | $R > 2\sqrt{L/C}$ | 두 지수 함수의 합, 느리게 0으로 |
 
-에너지는 축전기의 전기 에너지 $Q^2/2C$ 와 인덕터의 자기 에너지 $LI^2/2$ 사이를 오가며 저항에서 줄어든다. **품질 인자** $Q_\mathrm{f} = \omega_0L/R$(전하 $Q$ 와 섞이지 않게 아래 첨자를 붙인다)는 한 라디안 진동하는 동안 잃는 에너지 비율의 역수로, 약감쇠일 때 한 주기에 에너지가 $e^{-2\pi/Q_\mathrm{f}}$ 배 정도로 준다. 같은 방정식이 「진동」의 감쇠 진동자에 그대로 대응한다($L \leftrightarrow m$, $R \leftrightarrow b$, $1/C \leftrightarrow k$).
+에너지는 축전기의 전기 에너지 $Q^2/2C$ 와 인덕터의 자기 에너지 $LI^2/2$ 사이를 오가며 저항에서 줄어든다. **품질 인자** $Q_\mathrm{f} = \omega_0L/R$(전하 $Q$ 와 섞이지 않게 아래 첨자를 붙인다)는 한 라디안 진동하는 동안 잃는 에너지 비율의 역수로, 약감쇠일 때 한 주기에 에너지가 $e^{-2\pi/Q_\mathrm{f}}$ 배 정도로 준다. 같은 방정식이 고전역학 「진동」의 감쇠 진동자에 그대로 대응한다($L \leftrightarrow m$, $R \leftrightarrow b$, $1/C \leftrightarrow k$).
 
 <!-- 그림 요청: 직렬 RLC 회로 방전의 세 경우. 가로축 t(0 ~ 2.0 ms), 세로축 축전기 전압 V_C(V), 처음 V_C = 10 V, 전류 0. L = 10 mH, C = 1.0 μF 로 고정하고 세 곡선: R = 20 Ω(약감쇠, ω_d = 9950 rad/s 로 진동하며 포락선 10e^(−1000t)), R = 200 Ω(임계 감쇠, 10(1 + γt)e^(−γt), γ = 1.0×10⁴ s⁻¹), R = 600 Ω(과감쇠, 두 지수 함수의 합, 느리게 0으로). 각 곡선에 R 값과 경우 이름을 붙이고, 약감쇠 곡선의 포락선을 점선으로 그린다. -->
 
@@ -953,7 +971,7 @@ $$
 \end{aligned}
 $$
 
-(전류의 방향은 두 코일의 선속이 서로 더해지도록 잡았다.) 둘째 식으로 $\tilde{I}_2$ 를 없애면 1차 쪽에서 본 입력 임피던스는
+(전류의 방향은 두 코일의 선속이 서로 더해지도록 잡았다. 회로도의 **점 표시 관례**로 말하면 두 전류가 모두 점 찍힌 끝으로 들어가는 방향을 양으로 잡은 것이고, 이때 $M > 0$ 이다. 한 코일의 기준 방향을 뒤집으면 $M$ 항의 부호가 바뀐다. 아래 입력 임피던스에는 $M^2$ 만 들어가므로 이 선택과 무관하다.) 둘째 식으로 $\tilde{I}_2$ 를 없애면 1차 쪽에서 본 입력 임피던스는
 
 $$
 Z_\text{입력} = \frac{\tilde{V}_1}{\tilde{I}_1} = i\omega L_1 + \frac{\omega^2M^2}{i\omega L_2 + Z_\text{부하}}

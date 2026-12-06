@@ -158,13 +158,19 @@ $$
 구 안팎에는 전하가 없으므로 라플라스 방정식이 성립하고, 축대칭 해는 전자기학 2 의 르장드르 전개 $V = \sum_l (A_l r^l + B_l r^{-(l+1)})P_l(\cos\theta)$ 이다. 안쪽은 원점에서 유한해야 하므로 $r^l$ 항만, 바깥은 무한대에서 0 이어야 하므로 $r^{-(l+1)}$ 항만 남는다. 경계 조건은 ① $r = R$ 에서 전위가 연속, ② 법선 장의 불연속 $-\partial V_\text{밖}/\partial r + \partial V_\text{안}/\partial r = \sigma/\varepsilon_0$ 이다. $\sigma$ 가 $P_1(\cos\theta) = \cos\theta$ 하나뿐이므로 르장드르 다항식의 직교성(수학 도구 8 '르장드르 다항식과 구면 조화 함수')에 의해 $l = 1$ 항만 살아남는다.
 
 $$
-V_\text{안} = A r\cos\theta, \quad V_\text{밖} = \frac{B\cos\theta}{r^2}, \quad AR = \frac{B}{R^2}, \quad \frac{2B}{R^3} + A = \frac{\sigma_0}{\varepsilon_0}
+\begin{aligned}
+&V_\text{안} = A r\cos\theta, \qquad V_\text{밖} = \frac{B\cos\theta}{r^2},\\
+&AR = \frac{B}{R^2}, \qquad \frac{2B}{R^3} + A = \frac{\sigma_0}{\varepsilon_0}
+\end{aligned}
 $$
 
 풀면 $A = \sigma_0/3\varepsilon_0$, $B = \sigma_0R^3/3\varepsilon_0$ 이다.
 
 $$
-\boxed{\ \mathbf{E}_\text{안} = -\frac{\sigma_0}{3\varepsilon_0}\hat{\mathbf{z}}\ (\text{균일}), \qquad V_\text{밖} = \frac{1}{4\pi\varepsilon_0}\frac{p_\text{유효}\cos\theta}{r^2},\ \ p_\text{유효} = \frac{4\pi}{3}R^3\sigma_0\ }
+\boxed{\begin{aligned}
+&\mathbf{E}_\text{안} = -\frac{\sigma_0}{3\varepsilon_0}\hat{\mathbf{z}}\ (\text{균일}),\\
+&V_\text{밖} = \frac{1}{4\pi\varepsilon_0}\frac{p_\text{유효}\cos\theta}{r^2},\ \ p_\text{유효} = \frac{4\pi}{3}R^3\sigma_0
+\end{aligned}}
 $$
 
 구 안의 장은 **균일**하고 위쪽(+전하) 반구에서 아래쪽(−전하) 반구로 향한다. 바깥은 **정확히** 점쌍극자의 장이다. 전자기학 2 의 균일한 장 속 도체 구에서 유도 전하가 $3\varepsilon_0E_0\cos\theta$ 였고 그것이 안쪽에 $-E_0$ 를 만들어 외부 장을 지웠던 것과 같은 계산이다($\sigma_0 = 3\varepsilon_0E_0$ 을 넣어 보라).
@@ -235,7 +241,7 @@ $$
 E_\text{원자} \sim \frac{e}{4\pi\varepsilon_0 a_0^2} \approx 5.1\times10^{11}\ \mathrm{V/m}
 $$
 
-공기가 절연 파괴되는 장(약 $3\times10^6\ \mathrm{V/m}$)이나 고체 절연체의 한계(약 $10^8\ \mathrm{V/m}$)는 이보다 수천~수십만 배 약하다. 그래서 정전기학에서 만나는 거의 모든 경우에 선형 응답은 아주 좋은 근사이다. 비선형 응답은 강한 레이저의 장(수백 GV/m 이상)에서 비로소 두드러진다.
+공기가 절연 파괴되는 장(약 $3\times10^6\ \mathrm{V/m}$)이나 고체 절연체의 한계(약 $10^8\ \mathrm{V/m}$)는 이보다 수천~수십만 배 약하다. 그래서 정전기학에서 만나는 거의 모든 경우에 선형 응답은 아주 좋은 근사이다. 비선형 응답은 펄스 레이저 빛처럼 장이 대략 $10^8\ \mathrm{V/m}$ 를 넘을 때 측정할 만큼 나타나고(비선형 광학), 장이 $E_\text{원자}$ 에 다가가면 선형 근사가 아예 무너진다.
 
 #### 분자의 분극률은 텐서이다
 
@@ -245,7 +251,7 @@ $$
 p_i = \sum_j \alpha_{ij}E_j
 $$
 
-가 된다. $\alpha_{ij}$ 를 **분극률 텐서**라 한다. 대칭 텐서이므로(수학 도구 5 '대칭 행렬의 대각화') 알맞은 축(분자의 주축)을 잡으면 대각 성분 $\alpha_{\parallel}$, $\alpha_\perp$ 만 남는다. 기체나 액체처럼 분자가 무작위로 놓이면 평균 분극률 $\bar{\alpha} = \tfrac{1}{3}(\alpha_{xx} + \alpha_{yy} + \alpha_{zz})$ 만 거시적으로 드러난다. 결정처럼 분자가 한 방향으로 늘어선 물질에서는 텐서 성질이 거시적인 이방성(방향에 따라 다른 유전율, 빛의 복굴절)으로 나타난다.
+가 된다. $\alpha_{ij}$ 를 **분극률 텐서**라 한다. 대칭 텐서이므로(수학 도구 5 '대칭 행렬과 에르미트 행렬') 알맞은 축(분자의 주축)을 잡으면 대각 성분 $\alpha_{\parallel}$, $\alpha_\perp$ 만 남는다. 기체나 액체처럼 분자가 무작위로 놓이면 평균 분극률 $\bar{\alpha} = \tfrac{1}{3}(\alpha_{xx} + \alpha_{yy} + \alpha_{zz})$ 만 거시적으로 드러난다. 결정처럼 분자가 한 방향으로 늘어선 물질에서는 텐서 성질이 거시적인 이방성(방향에 따라 다른 유전율, 빛의 복굴절)으로 나타난다.
 
 #### 예제 2 — 수소 원자는 얼마나 늘어나나
 
@@ -289,7 +295,7 @@ $$
 \mathbf{F} = q[\mathbf{E}(\mathbf{r}+\mathbf{d}) - \mathbf{E}(\mathbf{r})] \approx q(\mathbf{d}\cdot\nabla)\mathbf{E} = (\mathbf{p}\cdot\nabla)\mathbf{E}
 $$
 
-(첫째 줄에서 둘째 줄은 다변수 테일러 전개의 1차 항, 수학 도구 1.) 정전기장은 $\nabla\times\mathbf{E} = 0$ 이므로 고정된 쌍극자에 대해 $(\mathbf{p}\cdot\nabla)\mathbf{E} = \nabla(\mathbf{p}\cdot\mathbf{E})$ 로 쓸 수 있고, 이는 $\mathbf{F} = -\nabla U$ 와 같은 말이다. 장에 나란히 선 쌍극자는 $U = -pE$ 가 작아지는 쪽, 즉 **장이 센 쪽으로** 끌려간다. 대전된 빗이 종이를 끌고, 물줄기가 대전체 쪽으로 휘는 것이 이 힘이다(빗의 전하 부호와 상관없이 언제나 끌린다).
+(근사 기호 $\approx$ 는 다변수 테일러 전개의 1차 항, 수학 도구 1.) 정전기장은 $\nabla\times\mathbf{E} = 0$ 이므로 고정된 쌍극자에 대해 $(\mathbf{p}\cdot\nabla)\mathbf{E} = \nabla(\mathbf{p}\cdot\mathbf{E})$ 로 쓸 수 있고, 이는 $\mathbf{F} = -\nabla U$ 와 같은 말이다. 장에 나란히 선 쌍극자는 $U = -pE$ 가 작아지는 쪽, 즉 **장이 센 쪽으로** 끌려간다. 대전된 빗이 종이를 끌고, 물줄기가 대전체 쪽으로 휘는 것이 이 힘이다(빗의 전하 부호와 상관없이 언제나 끌린다).
 
 #### 예제 3 — 이온 곁의 물 분자
 
@@ -313,7 +319,10 @@ $$
 3. **평균** $u = \cos\theta$ 로 치환하면
 
 $$
-\langle\cos\theta\rangle = \frac{\int_{-1}^{1}u\,e^{xu}\,du}{\int_{-1}^{1}e^{xu}\,du} = \frac{d}{dx}\ln\!\left(\int_{-1}^{1}e^{xu}\,du\right) = \frac{d}{dx}\ln\!\left(\frac{2\sinh x}{x}\right)
+\begin{aligned}
+\langle\cos\theta\rangle &= \frac{\int_{-1}^{1}u\,e^{xu}\,du}{\int_{-1}^{1}e^{xu}\,du} = \frac{d}{dx}\ln\!\left(\int_{-1}^{1}e^{xu}\,du\right)\\
+&= \frac{d}{dx}\ln\!\left(\frac{2\sinh x}{x}\right)
+\end{aligned}
 $$
 
 4. **결과** 미분하면
@@ -370,7 +379,7 @@ $$
 \mathbf{P} \equiv \frac{1}{\Delta\tau}\sum_{\Delta\tau\ \text{안}}\mathbf{p}_i = N\langle\mathbf{p}\rangle
 $$
 
-$\mathbf{P}$ 를 **편극(polarization)** 이라 한다($N$ 은 분자의 수밀도). 단위는 $\mathrm{C\cdot m/m^3 = C/m^2}$, 면전하 밀도와 같다. 이 일치는 우연이 아니며 곧 그 까닭이 드러난다. (빛의 진동 방향을 뜻하는 '편광'과 구별한다.)
+$\mathbf{P}$ 를 **편극(polarization)** 이라 한다($N$ 은 분자의 수밀도). 단위는 $\mathrm{C\cdot m/m^3 = C/m^2}$, 면전하 밀도와 같다. 이 일치는 우연이 아니며 곧 그 까닭이 드러난다. (일반물리학 「전기장과 전위」에서 유전체를 '분극시킨다'고 쓴 바로 그 현상의 양이다. 빛의 진동 방향을 뜻하는 '편광'과 구별한다.)
 
 어떤 물질이 편극되는 방식은 크게 셋이다. ① **전자 편극** 모든 원자·분자에서 전자구름이 핵에 대해 밀린다(①). ② **배향 편극** 극성 분자가 장 쪽으로 돈다(②). ③ **이온 편극** 이온 결정에서 양이온과 음이온의 부분 격자가 서로 반대로 조금 밀린다. 어느 경우든 거시적으로는 $\mathbf{P}$ 하나로 요약된다.
 
@@ -393,7 +402,10 @@ $$
 3. **부분 적분** 디딤돌 2 의 식에서 $\mathbf{A} = \mathbf{P}$, $f = 1/\lvert\mathbf{r}-\mathbf{r}'\rvert$ 로 놓으면
 
 $$
-V(\mathbf{r}) = \frac{1}{4\pi\varepsilon_0}\oint_{\mathcal{S}}\frac{\mathbf{P}\cdot\hat{\mathbf{n}}'}{\lvert\mathbf{r}-\mathbf{r}'\rvert}\,da' + \frac{1}{4\pi\varepsilon_0}\int_{\mathcal{V}}\frac{-\nabla'\cdot\mathbf{P}}{\lvert\mathbf{r}-\mathbf{r}'\rvert}\,d\tau'
+\begin{aligned}
+V(\mathbf{r}) &= \frac{1}{4\pi\varepsilon_0}\oint_{\mathcal{S}}\frac{\mathbf{P}\cdot\hat{\mathbf{n}}'}{\lvert\mathbf{r}-\mathbf{r}'\rvert}\,da'\\
+&\quad + \frac{1}{4\pi\varepsilon_0}\int_{\mathcal{V}}\frac{-\nabla'\cdot\mathbf{P}}{\lvert\mathbf{r}-\mathbf{r}'\rvert}\,d\tau'
+\end{aligned}
 $$
 
 4. **읽기** 첫째 항은 면전하 밀도 $\sigma_b$ 인 표면 전하의 전위, 둘째 항은 부피 전하 밀도 $\rho_b$ 의 전위와 꼴이 똑같다.
@@ -437,7 +449,10 @@ $$
 **다른 유도(겹친 두 공)** 전하 밀도 $+\rho$ 와 $-\rho$ 로 고르게 대전된 두 공이 $\mathbf{d}$ 만큼 어긋나 겹쳐 있다고 보자. 겹친 부분은 중성이고, 위·아래 가장자리에 얇은 초승달 모양의 $+$, $-$ 전하가 남는다. 이것이 바로 $\sigma_b = P\cos\theta$ 이다($P = \rho d$). 고르게 대전된 공 안의 장은 $\rho\mathbf{r}/3\varepsilon_0$ 이므로, 두 공의 장을 더하면
 
 $$
-\mathbf{E} = \frac{\rho\mathbf{r}_+}{3\varepsilon_0} - \frac{\rho\mathbf{r}_-}{3\varepsilon_0} = -\frac{\rho\mathbf{d}}{3\varepsilon_0} = -\frac{\mathbf{P}}{3\varepsilon_0}
+\begin{aligned}
+\mathbf{E} &= \frac{\rho\mathbf{r}_+}{3\varepsilon_0} - \frac{\rho\mathbf{r}_-}{3\varepsilon_0}\\
+&= -\frac{\rho\mathbf{d}}{3\varepsilon_0} = -\frac{\mathbf{P}}{3\varepsilon_0}
+\end{aligned}
 $$
 
 ($\mathbf{r}_\pm$ 는 각 공의 중심에서 본 위치로, $\mathbf{r}_+ - \mathbf{r}_- = -\mathbf{d}$.) 르장드르 전개 없이 같은 결과를 얻는다.
@@ -538,12 +553,12 @@ $$
 
 ### ⑤ 유전체 경계면에서의 경계 조건
 
-서로 다른 두 물질(위 1, 아래 2)이 맞닿은 면에서 장이 어떻게 이어지는지 알아야 경계값 문제를 풀 수 있다. 면의 법선 $\hat{\mathbf{n}}$ 은 2 에서 1 로 향한다.
+서로 다른 두 물질(아래 1, 위 2)이 맞닿은 면에서 장이 어떻게 이어지는지 알아야 경계값 문제를 풀 수 있다. 면의 법선 $\hat{\mathbf{n}}$ 은 1 에서 2 로(아래에서 위로) 향한다. 전자기학 1 의 '위·아래'로 쓴 경계 조건에서 아래를 1, 위를 2 라 부른 것이다.
 
 **법선 성분** 경계면을 감싸는 납작한 상자(가우스 상자)에 $\oint\mathbf{D}\cdot d\mathbf{a} = Q_f$ 를 적용한다. 상자의 높이를 0 으로 줄이면 옆면의 기여가 사라지고
 
 $$
-D_1^\perp - D_2^\perp = \sigma_f
+D_2^\perp - D_1^\perp = \sigma_f
 $$
 
 **접선 성분** 경계면을 가로지르는 납작한 직사각형 고리에 $\oint\mathbf{E}\cdot d\mathbf{l} = 0$ 을 적용하면
@@ -556,13 +571,13 @@ $$
 
 | 장 | 법선 성분 | 접선 성분 |
 |---|---|---|
-| $\mathbf{E}$ | $\varepsilon_0(E_1^\perp - E_2^\perp) = \sigma_f + \sigma_b$ (모든 전하) | 연속 |
-| $\mathbf{D}$ | $D_1^\perp - D_2^\perp = \sigma_f$ (자유 전하만) | $\mathbf{D}_1^\parallel - \mathbf{D}_2^\parallel = \mathbf{P}_1^\parallel - \mathbf{P}_2^\parallel$ |
-| $\mathbf{P}$ | $-(P_1^\perp - P_2^\perp) = \sigma_b$ | — |
+| $\mathbf{E}$ | $\varepsilon_0(E_2^\perp - E_1^\perp) = \sigma_f + \sigma_b$ (모든 전하) | 연속 |
+| $\mathbf{D}$ | $D_2^\perp - D_1^\perp = \sigma_f$ (자유 전하만) | $\mathbf{D}_2^\parallel - \mathbf{D}_1^\parallel = \mathbf{P}_2^\parallel - \mathbf{P}_1^\parallel$ |
+| $\mathbf{P}$ | $-(P_2^\perp - P_1^\perp) = \sigma_b$ | — |
 
-전위로 쓰면 ① $V_1 = V_2$(전위는 연속, 접선 성분 조건과 같은 말), ② $\varepsilon_1\dfrac{\partial V_1}{\partial n} - \varepsilon_2\dfrac{\partial V_2}{\partial n} = -\sigma_f$ 이다(②의 $\varepsilon$ 은 ⑥의 유전율). 경계값 문제에서는 이 전위 꼴이 가장 쓰기 편하다.
+($\mathbf{P}$ 행: 물질 1 의 바깥 법선은 $+\hat{\mathbf{n}}$, 물질 2 의 바깥 법선은 $-\hat{\mathbf{n}}$ 이므로 $\sigma_b = P_1^\perp - P_2^\perp$.) 전위로 쓰면 ① $V_1 = V_2$(전위는 연속, 접선 성분 조건과 같은 말), ② $\varepsilon_2\dfrac{\partial V_2}{\partial n} - \varepsilon_1\dfrac{\partial V_1}{\partial n} = -\sigma_f$ 이다($E^\perp = -\partial V/\partial n$, $\varepsilon$ 은 ⑥의 유전율). 경계값 문제에서는 이 전위 꼴이 가장 쓰기 편하다.
 
-<!-- 그림 요청: 유전체 경계면의 경계 조건 유도. 가로 경계면 위쪽은 '물질 1'(옅은 파랑), 아래쪽은 '물질 2'(옅은 노랑). 법선 n̂ 은 아래에서 위로. 왼쪽: 경계면을 가로지르는 납작한 원통형 가우스 상자(높이 ε → 0), 윗면에 D₁, 아랫면에 D₂ 화살표, 'D₁⊥ − D₂⊥ = σf'. 오른쪽: 경계면을 가로지르는 납작한 직사각형 고리(가로 길이 l, 세로 높이 → 0), 고리 위변에 E₁∥, 아래 변에 E₂∥ 화살표(반대 방향으로 도는 방향 표시), 'E₁∥ = E₂∥'. -->
+<!-- 그림 요청: 유전체 경계면의 경계 조건 유도. 가로 경계면 아래쪽은 '물질 1'(옅은 노랑), 위쪽은 '물질 2'(옅은 파랑). 법선 n̂ 은 아래(1)에서 위(2)로. 왼쪽: 경계면을 가로지르는 납작한 원통형 가우스 상자(높이 ε → 0), 윗면에 D₂, 아랫면에 D₁ 화살표, 'D₂⊥ − D₁⊥ = σf'. 오른쪽: 경계면을 가로지르는 납작한 직사각형 고리(가로 길이 l, 세로 높이 → 0), 고리 위 변에 E₂∥, 아래 변에 E₁∥ 화살표(반대 방향으로 도는 방향 표시), 'E₁∥ = E₂∥'. -->
 
 #### 장선의 굴절
 
@@ -645,7 +660,10 @@ $$
 이 된다. 일반물리학에서 배운 "유전체 속의 장은 $1/\kappa$ 로 줄어든다"는 이 특별한 경우의 결과이다. 균일한 선형 유전체 **안쪽**의 부피 속박 전하도 정해진다.
 
 $$
-\rho_b = -\nabla\cdot\mathbf{P} = -\nabla\cdot\left(\frac{\chi_e}{1+\chi_e}\mathbf{D}\right) = -\frac{\chi_e}{1+\chi_e}\rho_f
+\begin{aligned}
+\rho_b &= -\nabla\cdot\mathbf{P} = -\nabla\cdot\left(\frac{\chi_e}{1+\chi_e}\mathbf{D}\right)\\
+&= -\frac{\chi_e}{1+\chi_e}\rho_f
+\end{aligned}
 $$
 
 자유 전하가 없는 곳에는 부피 속박 전하도 없고, 속박 전하는 표면과 자유 전하 바로 곁에만 생긴다.
@@ -703,7 +721,7 @@ $$
 
 **3. 경계 조건** $r = R$ 에서 (가) 전위 연속, (나) 자유 전하가 없으므로 $D_\perp$ 연속: $\varepsilon_r\,\partial V_\text{안}/\partial r = \partial V_\text{밖}/\partial r$.
 
-**4. $l \ne 1$ 항** 외부 장에는 $P_1$ 성분만 있으므로 르장드르 다항식의 직교성에 의해 $l \ne 1$ 에서는 $A_lR^l = B_l/R^{l+1}$ 과 $\varepsilon_r lA_lR^{l-1} = -(l+1)B_l/R^{l+2}$ 가 함께 성립해야 한다. 둘을 나누면 $\varepsilon_r l = -(l+1)$ 인데 이는 양수 $\varepsilon_r$ 로 불가능하므로 $A_l = B_l = 0$.
+**4. $l \ne 1$ 항** 외부 장에는 $P_1$ 성분만 있으므로 르장드르 다항식의 직교성에 의해 $l \ne 1$ 에서는 $A_lR^l = B_l/R^{l+1}$ 과 $\varepsilon_r lA_lR^{l-1} = -(l+1)B_l/R^{l+2}$ 가 함께 성립해야 한다. 첫째 식의 $B_l = A_lR^{2l+1}$ 을 둘째 식에 넣으면 $(\varepsilon_rl + l + 1)A_lR^{l-1} = 0$ 이다. 괄호는 양수 $\varepsilon_r$ 와 $l \ge 0$ 에서 언제나 양수이므로($l = 0$ 이어도 1) $A_l = 0$, 따라서 $B_l = 0$.
 
 **5. $l = 1$ 항** $A \equiv A_1$, $B \equiv B_1$ 로 쓰면
 
@@ -720,7 +738,10 @@ $$
 **6. 결과**
 
 $$
-\boxed{\ \mathbf{E}_\text{안} = \frac{3}{\varepsilon_r + 2}\mathbf{E}_0 \ (\text{균일}), \qquad \mathbf{P} = 3\varepsilon_0\frac{\varepsilon_r - 1}{\varepsilon_r + 2}\mathbf{E}_0\ }
+\boxed{\begin{aligned}
+&\mathbf{E}_\text{안} = \frac{3}{\varepsilon_r + 2}\mathbf{E}_0 \ (\text{균일}),\\
+&\mathbf{P} = 3\varepsilon_0\frac{\varepsilon_r - 1}{\varepsilon_r + 2}\mathbf{E}_0
+\end{aligned}}
 $$
 
 공 안의 장은 균일하고 외부 장보다 약하다. 바깥은 원래의 균일한 장에 쌍극자 $\mathbf{p} = 4\pi\varepsilon_0\dfrac{\varepsilon_r - 1}{\varepsilon_r + 2}R^3\mathbf{E}_0 = \tfrac{4}{3}\pi R^3\mathbf{P}$ 의 장이 더해진 것이다. 표면의 속박 전하는 $\sigma_b = P\cos\theta$.
@@ -804,10 +825,13 @@ $$
 C(x) = \frac{\varepsilon_0w}{d}\left[l + (\varepsilon_r - 1)x\right] = \frac{\varepsilon_0w}{d}(l + \chi_ex)
 $$
 
-**전하 $Q$ 가 일정할 때**(전지를 뗐을 때) 유전체를 $dx$ 만큼 바깥으로 당기는 데 내가 하는 일 $-F\,dx$ 가 에너지 증가 $dW$ 와 같다($F$ 는 전기력, 안쪽이 $+x$). $W = Q^2/2C$ 이므로
+**전하 $Q$ 가 일정할 때**(전지를 뗐을 때) 유전체를 천천히 $dx$ 만큼 옮기려면 전기력 $F$ 와 맞서는 힘 $-F$ 를 가해야 하므로, 내가 하는 일 $-F\,dx$ 가 에너지 증가 $dW$ 와 같다($F$ 는 전기력, 안쪽이 $+x$. 바깥으로 당기면 $dx < 0$). $W = Q^2/2C$ 이므로
 
 $$
-F = -\frac{dW}{dx}\bigg\rvert_Q = \frac{Q^2}{2C^2}\frac{dC}{dx} = \frac{1}{2}V^2\frac{dC}{dx} = \frac{\varepsilon_0\chi_ewV^2}{2d}
+\begin{aligned}
+F &= -\frac{dW}{dx}\bigg\rvert_Q = \frac{Q^2}{2C^2}\frac{dC}{dx}\\
+&= \frac{1}{2}V^2\frac{dC}{dx} = \frac{\varepsilon_0\chi_ewV^2}{2d}
+\end{aligned}
 $$
 
 $dC/dx > 0$ 이므로 $F > 0$, 판은 안쪽으로 끌린다.
@@ -1056,7 +1080,12 @@ $$
 **원리** 격자 간격을 1 로 두고 점 $(i,j)$ 를 감싼 작은 상자에서 $\oint\mathbf{D}\cdot d\mathbf{a} = 0$ 을 쓰면, 이웃 네 점과의 '면'의 유전율 $\varepsilon_{i\pm1/2,j}$, $\varepsilon_{i,j\pm1/2}$ (두 점의 평균)를 가중치로 한 가중 평균이 된다. 전자기학 2 의 이완법에서 유전율이 모두 같으면 단순 평균으로 돌아간다.
 
 $$
-V_{i,j} = \frac{\varepsilon_{i+\frac12,j}V_{i+1,j} + \varepsilon_{i-\frac12,j}V_{i-1,j} + \varepsilon_{i,j+\frac12}V_{i,j+1} + \varepsilon_{i,j-\frac12}V_{i,j-1}}{\varepsilon_{i+\frac12,j} + \varepsilon_{i-\frac12,j} + \varepsilon_{i,j+\frac12} + \varepsilon_{i,j-\frac12}}
+\begin{aligned}
+V_{i,j} &= N_{i,j}/S_{i,j},\\
+N_{i,j} &= \varepsilon_{i+\frac12,j}V_{i+1,j} + \varepsilon_{i-\frac12,j}V_{i-1,j}\\
+&\quad + \varepsilon_{i,j+\frac12}V_{i,j+1} + \varepsilon_{i,j-\frac12}V_{i,j-1},\\
+S_{i,j} &= \varepsilon_{i+\frac12,j} + \varepsilon_{i-\frac12,j} + \varepsilon_{i,j+\frac12} + \varepsilon_{i,j-\frac12}
+\end{aligned}
 $$
 
 **과정**
@@ -1385,7 +1414,7 @@ $N = 1594/0.1538\times6.022\times10^{23} = 6.24\times10^{27}\ \mathrm{m^{-3}}$, 
 - **극성 분자**는 토크 $\mathbf{p}\times\mathbf{E}$, 불균일한 장에서 힘 $(\mathbf{p}\cdot\nabla)\mathbf{E}$ 를 받는다. 열평형 정렬은 랑주뱅 함수 $L(x) = \coth x - 1/x$ 이고, 약한 장에서 배향 분극률은 $p_0^2/3k_\mathrm{B}T$ 이다.
 - **편극** $\mathbf{P}$ (단위 부피당 쌍극자)의 장은 **속박 전하** $\sigma_b = \mathbf{P}\cdot\hat{\mathbf{n}}$, $\rho_b = -\nabla\cdot\mathbf{P}$ 의 장과 같다. 균일하게 편극된 구 안의 장은 $-\mathbf{P}/3\varepsilon_0$, 바깥은 쌍극자 $\tfrac{4}{3}\pi R^3\mathbf{P}$ 의 장이다.
 - **전기 변위** $\mathbf{D} = \varepsilon_0\mathbf{E} + \mathbf{P}$ 는 $\nabla\cdot\mathbf{D} = \rho_f$ 를 만족하지만 $\nabla\times\mathbf{D} = \nabla\times\mathbf{P}$ 라서 자유 전하만으로 정해지지는 않는다. 대칭이 있을 때 가우스 법칙으로 쓴다.
-- **경계 조건**: $D_1^\perp - D_2^\perp = \sigma_f$, $\mathbf{E}^\parallel$ 연속. 장선은 $\tan\theta_1/\tan\theta_2 = \varepsilon_1/\varepsilon_2$ 로 꺾인다.
+- **경계 조건**($\hat{\mathbf{n}}$: 1 → 2): $D_2^\perp - D_1^\perp = \sigma_f$, $\mathbf{E}^\parallel$ 연속. 장선은 $\tan\theta_1/\tan\theta_2 = \varepsilon_1/\varepsilon_2$ 로 꺾인다.
 - **선형 유전체**: $\mathbf{P} = \varepsilon_0\chi_e\mathbf{E}$, $\mathbf{D} = \varepsilon\mathbf{E}$, $\varepsilon_r = 1 + \chi_e$. 공간 전체를 채울 때만 장이 $1/\varepsilon_r$ 로 줄고, 균일한 유전체 속 $\rho_b = -\chi_e\rho_f/(1+\chi_e)$.
 - **유전체 구**: 균일한 장 속에서 안쪽 장 $3\mathbf{E}_0/(\varepsilon_r + 2)$, $\varepsilon_r \to \infty$ 이면 도체 구. 구 모양 빈 구멍 안은 $3\varepsilon_r\mathbf{E}_0/(2\varepsilon_r + 1)$.
 - **에너지** $W = \tfrac{1}{2}\int\mathbf{D}\cdot\mathbf{E}\,d\tau$ 는 자유 전하를 모으는 일과 편극의 '용수철' 에너지를 합친 것이다. 유전체는 장이 센 곳으로 끌리고, 힘은 $F = \tfrac{1}{2}V^2\,dC/dx$ (전하·전압 어느 조건에서도 같다).
@@ -1397,7 +1426,7 @@ $N = 1594/0.1538\times6.022\times10^{23} = 6.24\times10^{27}\ \mathrm{m^{-3}}$, 
 | $\langle\cos\theta\rangle = L(x) \approx x/3$, $x = p_0E/k_\mathrm{B}T$ | 극성 분자의 정렬 |
 | $\sigma_b = \mathbf{P}\cdot\hat{\mathbf{n}}$, $\rho_b = -\nabla\cdot\mathbf{P}$ | 속박 전하 |
 | $\mathbf{D} = \varepsilon_0\mathbf{E} + \mathbf{P}$, $\nabla\cdot\mathbf{D} = \rho_f$ | 물질 속의 가우스 법칙 |
-| $D_1^\perp - D_2^\perp = \sigma_f$, $\mathbf{E}_1^\parallel = \mathbf{E}_2^\parallel$ | 경계 조건 |
+| $D_2^\perp - D_1^\perp = \sigma_f$, $\mathbf{E}_1^\parallel = \mathbf{E}_2^\parallel$ | 경계 조건($\hat{\mathbf{n}}$: 1 → 2) |
 | $\mathbf{D} = \varepsilon\mathbf{E}$, $\varepsilon_r = 1 + \chi_e$ | 선형 유전체 |
 | $\mathbf{E}_\text{안} = 3\mathbf{E}_0/(\varepsilon_r + 2)$ | 균일한 장 속의 유전체 구 |
 | $W = \tfrac{1}{2}\int\mathbf{D}\cdot\mathbf{E}\,d\tau$, $F = \tfrac{1}{2}V^2\,dC/dx$ | 에너지와 힘 |

@@ -100,7 +100,10 @@ flowchart LR
 수학 도구 3 '벡터 연산 요약'에서 익힌 벡터곱의 성질 가운데 이 단원에서 거듭 쓰는 것은 다음 둘이다.
 
 $$
-\mathbf{a}\times(\mathbf{b}\times\mathbf{c}) = \mathbf{b}(\mathbf{a}\cdot\mathbf{c}) - \mathbf{c}(\mathbf{a}\cdot\mathbf{b}), \qquad \mathbf{a}\cdot(\mathbf{a}\times\mathbf{b}) = 0
+\begin{aligned}
+&\mathbf{a}\times(\mathbf{b}\times\mathbf{c}) = \mathbf{b}(\mathbf{a}\cdot\mathbf{c}) - \mathbf{c}(\mathbf{a}\cdot\mathbf{b})\\
+&\mathbf{a}\cdot(\mathbf{a}\times\mathbf{b}) = 0
+\end{aligned}
 $$
 
 첫째 식(흔히 'BAC–CAB 규칙')은 원심 항 $\boldsymbol{\omega}\times(\boldsymbol{\omega}\times\mathbf{r})$ 을 축에 수직한 성분으로 바꾸고, 둘째 식은 코리올리 힘이 속도에 수직이라 **일을 하지 않는다**는 것을 한 줄로 보여 준다.
@@ -193,7 +196,10 @@ $A = \mathbf{0}$ 이면($\mathbf{R}$ 이 등속 운동) 관성력이 없다. 이
 균일한 중력장 $\mathbf{g}$ 안에서 가속도 $\mathbf{A}$ 로 움직이는 기준틀에서는
 
 $$
-m\ddot{\mathbf{r}}' = m\mathbf{g} - m\mathbf{A} + \mathbf{F}_\text{기타} = m\mathbf{g}_\text{유효} + \mathbf{F}_\text{기타}, \qquad \mathbf{g}_\text{유효} = \mathbf{g} - \mathbf{A}
+\begin{aligned}
+m\ddot{\mathbf{r}}' &= m\mathbf{g} - m\mathbf{A} + \mathbf{F}_\text{기타}\\
+&= m\mathbf{g}_\text{유효} + \mathbf{F}_\text{기타}, \qquad \mathbf{g}_\text{유효} = \mathbf{g} - \mathbf{A}
+\end{aligned}
 $$
 
 중력과 관성력이 모두 질량에 비례하므로 둘은 **하나의 유효 중력**으로 합쳐진다. 특히 자유 낙하하는 기준틀($\mathbf{A} = \mathbf{g}$)에서는 $\mathbf{g}_\text{유효} = \mathbf{0}$ 이어서, 국제 우주 정거장 안의 우주인은 중력이 '없는' 것처럼 떠다닌다. 정거장 고도(약 400 km)의 중력은 지표의 약 89 %나 되는데도 그렇다. 중력과 관성력을 국소적으로 구별할 수 없다는 이 관찰을 원리로 삼은 것이 일반 상대성 이론의 **등가 원리**(equivalence principle)이다(STEP 5). 단, 균일하지 않은 중력장에서는 자유 낙하 기준틀에서도 위치에 따라 남는 힘이 있다. 이것이 ⑨의 **조석력**이다.
@@ -270,15 +276,20 @@ $$
 
 $$
 \begin{aligned}
-\mathbf{a} &= \left(\frac{d}{dt}\right)_\text{회전}\!\left(\mathbf{v}' + \boldsymbol{\omega}\times\mathbf{r}\right) + \boldsymbol{\omega}\times\left(\mathbf{v}' + \boldsymbol{\omega}\times\mathbf{r}\right)\\
-&= \mathbf{a}' + \dot{\boldsymbol{\omega}}\times\mathbf{r} + \boldsymbol{\omega}\times\mathbf{v}' + \boldsymbol{\omega}\times\mathbf{v}' + \boldsymbol{\omega}\times(\boldsymbol{\omega}\times\mathbf{r})
+\mathbf{a} &= \left(\frac{d}{dt}\right)_\text{회전}\!\left(\mathbf{v}' + \boldsymbol{\omega}\times\mathbf{r}\right)\\
+&\quad + \boldsymbol{\omega}\times\left(\mathbf{v}' + \boldsymbol{\omega}\times\mathbf{r}\right)\\
+&= \mathbf{a}' + \dot{\boldsymbol{\omega}}\times\mathbf{r} + \boldsymbol{\omega}\times\mathbf{v}'\\
+&\quad + \boldsymbol{\omega}\times\mathbf{v}' + \boldsymbol{\omega}\times(\boldsymbol{\omega}\times\mathbf{r})
 \end{aligned}
 $$
 
 여기서 $\mathbf{a}' \equiv (d\mathbf{v}'/dt)_\text{회전}$ 는 회전 기준틀에서 잰 가속도이다. 정리하면
 
 $$
-\mathbf{a} = \mathbf{a}' + 2\boldsymbol{\omega}\times\mathbf{v}' + \boldsymbol{\omega}\times(\boldsymbol{\omega}\times\mathbf{r}) + \dot{\boldsymbol{\omega}}\times\mathbf{r}
+\begin{aligned}
+\mathbf{a} = \mathbf{a}' &+ 2\boldsymbol{\omega}\times\mathbf{v}'\\
+&+ \boldsymbol{\omega}\times(\boldsymbol{\omega}\times\mathbf{r}) + \dot{\boldsymbol{\omega}}\times\mathbf{r}
+\end{aligned}
 $$
 
 **$2$ 의 기원**이 보인다. $\boldsymbol{\omega}\times\mathbf{v}'$ 하나는 '회전 기준틀에서 움직이는 속도 $\mathbf{v}'$ 자체가 관성 기준틀에서는 돌아가는 것'에서, 다른 하나는 '위치가 바뀌면 $\boldsymbol{\omega}\times\mathbf{r}$(기준틀이 그 자리에서 가지는 속도)이 바뀌는 것'에서 온다. 두 효과가 같은 크기로 더해진다.
@@ -288,7 +299,10 @@ $$
 $m\mathbf{a} = \mathbf{F}$ 에 넣고 $m\mathbf{a}'$ 만 왼쪽에 남기면, 원점까지 가속도 $\mathbf{A}_0$ 로 움직이는 일반적인 경우(①의 결과를 더한다)에
 
 $$
-\boxed{m\mathbf{a}' = \mathbf{F} - m\mathbf{A}_0 - 2m\boldsymbol{\omega}\times\mathbf{v}' - m\boldsymbol{\omega}\times(\boldsymbol{\omega}\times\mathbf{r}) - m\dot{\boldsymbol{\omega}}\times\mathbf{r}}
+\boxed{\begin{aligned}
+m\mathbf{a}' = \mathbf{F} &- m\mathbf{A}_0 - 2m\boldsymbol{\omega}\times\mathbf{v}'\\
+&- m\boldsymbol{\omega}\times(\boldsymbol{\omega}\times\mathbf{r}) - m\dot{\boldsymbol{\omega}}\times\mathbf{r}
+\end{aligned}}
 $$
 
 | 항 | 이름 | 언제 나타나나 | 크기·방향 |
@@ -306,12 +320,12 @@ $$
 
 $$
 \begin{aligned}
-L &= \tfrac12 m\lvert\mathbf{v}' + \boldsymbol{\omega}\times\mathbf{r}\rvert^2 - U(\mathbf{r})\\
+\mathcal{L} &= \tfrac12 m\lvert\mathbf{v}' + \boldsymbol{\omega}\times\mathbf{r}\rvert^2 - U(\mathbf{r})\\
 &= \tfrac12 mv'^2 + m\mathbf{v}'\cdot(\boldsymbol{\omega}\times\mathbf{r}) + \tfrac12 m\lvert\boldsymbol{\omega}\times\mathbf{r}\rvert^2 - U
 \end{aligned}
 $$
 
-이다. 일반화 운동량은 $\mathbf{p} = \partial L/\partial\mathbf{v}' = m\mathbf{v}' + m\boldsymbol{\omega}\times\mathbf{r}$ 로, 사실 관성 기준틀의 운동량 $m\mathbf{v}$ 이다. 오일러–라그랑주 방정식을 성분으로 계산하면(문제 16에서 확인한다)
+이다. 일반화 운동량은 $\mathbf{p} = \partial \mathcal{L}/\partial\mathbf{v}' = m\mathbf{v}' + m\boldsymbol{\omega}\times\mathbf{r}$ 로, 사실 관성 기준틀의 운동량 $m\mathbf{v}$ 이다. 오일러–라그랑주 방정식을 성분으로 계산하면(문제 16에서 확인한다)
 
 $$
 m\dot{\mathbf{v}}' = -\nabla U - 2m\boldsymbol{\omega}\times\mathbf{v}' - m\boldsymbol{\omega}\times(\boldsymbol{\omega}\times\mathbf{r})
@@ -320,7 +334,7 @@ $$
 로 위의 결과($\dot{\boldsymbol{\omega}} = 0$, $\mathbf{A}_0 = 0$)와 같다. 라그랑지안을 보면 구조가 더 잘 보인다. 둘째 항 $m\mathbf{v}'\cdot(\boldsymbol{\omega}\times\mathbf{r})$ 은 전하 $q$ 의 라그랑지안 $q\mathbf{v}\cdot\mathbf{A}_\text{벡터 퍼텐셜}$ 과 같은 꼴이다. 벡터 퍼텐셜을 $\tfrac{m}{q}\boldsymbol{\omega}\times\mathbf{r}$ 로 놓으면 그 회전은 $\nabla\times(\boldsymbol{\omega}\times\mathbf{r}) = 2\boldsymbol{\omega}$ 이므로, 코리올리 힘은 '자기장 $\mathbf{B} = 2m\boldsymbol{\omega}/q$ 속의 로런츠 힘'과 똑같이 행동한다. 셋째 항은 **원심 퍼텐셜** $U_\text{원심} = -\tfrac12 m\omega^2 r_\perp^2$ 를 준다.
 
 > [!IMPORTANT]
-> **코리올리 힘 ↔ 자기력.** 둘 다 속도에 수직이라 일을 하지 않고, 자유 입자를 원운동시킨다. 자기장 속 전하의 사이클로트론 진동수가 $qB/m$ 이듯, 회전 기준틀에서 코리올리 힘만 받는 입자는 각진동수 $2\omega$ 로 원을 그린다(지구 대기에서는 $2\Omega\sin\lambda = f$, ⑧의 관성 진동). 이 대응은 회전하는 원자(라머 정리)와 양자 홀 효과 연구에서 실제로 쓰인다.
+> **코리올리 힘 ↔ 자기력.** 둘 다 속도에 수직이라 일을 하지 않고, 자유 입자를 원운동시킨다. 자기장 속 전하의 사이클로트론 진동수가 $qB/m$ 이듯, 회전 기준틀에서 코리올리 힘만 받는 입자는 각진동수 $2\omega$ 로 원을 그린다(지구 대기에서는 $2\Omega\sin\lambda = f$, ⑧의 관성 진동). 이 대응은 자기장 속 원자를 회전 기준틀로 바꿔 보는 라머 정리와, 차가운 원자 기체를 돌려 양자 홀 상태를 흉내 내는 연구에서 실제로 쓰인다.
 
 #### 예제 2 — 회전목마 위를 걷는 사람
 
@@ -559,7 +573,7 @@ $$
 관성 기준틀에서 보면 탑 꼭대기(축에서 거리 $(R+h)\cos\lambda$)는 지면(거리 $R\cos\lambda$)보다 동쪽으로 $\Omega h\cos\lambda$ 만큼 빨리 움직인다. 물체는 놓이는 순간 이 여분의 동쪽 속도를 가지고 떨어지므로 동쪽으로 앞서 나간다. 그러나 "여분 속도 × 시간"으로 어림한 $\Omega h t\cos\lambda$ 는 정답의 $3/2$ 배이다. 이 어림은 반지름이 다른 두 점의 선속도를 비교했다는 데 함정이 있다. 놓는 순간 물체의 **각속도**는 지구와 같아서 처음에는 앞서 나가지 않는다. 떨어지며 축에 가까워지면 각운동량 보존 때문에 각속도가 $\Omega$ 보다 커지고, 그 초과분은 떨어진 거리에 비례해 0에서부터 커진다. 이것을 시간에 대해 적분하면 정확히 $\tfrac13\Omega g\cos\lambda\,t^3$ 이 된다(실제 동쪽 상대 속도는 $\Omega gt^2\cos\lambda$ 로, 0에서 시작해 착지 때 $2\Omega h\cos\lambda$ 가 된다). 회전 기준틀의 계산이 이 미묘한 부분을 자동으로 처리한다.
 
 > [!NOTE]
-> $\Omega$ 의 2차까지 계산하면 북반구에서 아주 작은 **남쪽** 편향도 생긴다($h = 100\ \mathrm{m}$ 에서 $10^{-2}\ \mathrm{mm}$ 수준). 또 유효 중력 $\mathbf{g}$ 의 방향이 높이에 따라 조금씩 다른 효과도 같은 차수여서, 이 값은 실험으로 가려내기 어렵다. 동쪽 편향은 19세기에 광산의 깊은 수직갱과 높은 탑에서 측정되어 지구 자전의 실험적 증거가 되었다.
+> $\Omega$ 의 2차까지 계산하면 북반구에서 아주 작은 **남쪽** 편향도 생긴다($h = 100\ \mathrm{m}$ 에서 수 μm, 곧 $10^{-2}\ \mathrm{mm}$ 이하). 또 유효 중력 $\mathbf{g}$ 의 방향이 높이에 따라 조금씩 다른 효과도 같은 차수여서, 이 값은 실험으로 가려내기 어렵다. 동쪽 편향은 19세기에 광산의 깊은 수직갱과 높은 탑에서 측정되어 지구 자전의 실험적 증거가 되었다.
 
 #### 예제 6 — 100 m 탑에서 떨어뜨린 공
 
@@ -845,7 +859,7 @@ $$
 
 #### 조석 퍼텐셜의 유도
 
-달의 퍼텐셜(단위 질량당) $\Phi_\text{달}(\mathbf{r}) = -GM/\lvert\mathbf{d} - \mathbf{r}\rvert$ 를 $r/d$ 로 전개하자. $\mathbf{r}$ 과 $\mathbf{d}$ 사이 각을 $\theta$ 라 하면, 수학 도구 8 '특수 함수 맛보기'의 르장드르 다항식 생성 함수에 의해
+달의 퍼텐셜(단위 질량당) $\Phi_\text{달}(\mathbf{r}) = -GM/\lvert\mathbf{d} - \mathbf{r}\rvert$ 를 $r/d$ 로 전개하자. $\mathbf{r}$ 과 $\mathbf{d}$ 사이 각을 $\theta$ 라 하면, 수학 도구 8 '르장드르 다항식과 구면 조화 함수'에서 본 전개에 의해
 
 $$
 \frac{1}{\lvert\mathbf{d} - \mathbf{r}\rvert} = \frac{1}{d}\sum_{n=0}^{\infty}\left(\frac{r}{d}\right)^nP_n(\cos\theta)
@@ -933,7 +947,7 @@ $$
 
 $L_1$, $L_2$, $L_3$ 는 유효 퍼텐셜의 안장점이어서 불안정하다. 그곳의 우주선은 몇 주~몇 달마다 작은 궤도 수정을 해야 한다. 놀라운 것은 $L_4$, $L_5$ 이다. 그곳은 유효 퍼텐셜의 **꼭대기(극대점)** 인데도, $M_1/M_2 > 24.96$ 이면 선형 안정하다. 꼭대기에서 굴러 내려가려는 물체를 코리올리 힘이 옆으로 꺾어 그 둘레를 돌게 만들기 때문이다(STEP 5). 태양–목성의 $L_4$, $L_5$ 둘레에는 실제로 수천 개의 **트로이 소행성군**이 모여 있다.
 
-<!-- 그림 요청: 회전 기준틀의 유효 퍼텐셜 Φ = −(1−μ)/r₁ − μ/r₂ − (x² + y²)/2 (단위: G(M₁+M₂) = d = Ω = 1)의 등고선도, 설명용으로 μ = M₂/(M₁+M₂) = 0.1. M₁은 (−μ, 0), M₂는 (1−μ, 0)에 점으로 표시. 축 x, y 범위 −1.6~1.6. 등고선 약 15개, 다섯 라그랑주 점 L₁(두 천체 사이, x ≈ 0.61), L₂(M₂ 바깥, x ≈ 1.26), L₃(M₁ 반대쪽, x ≈ −1.04), L₄(정삼각형 꼭짓점 (0.4, 0.866)), L₅((0.4, −0.866))를 표시하고 이름표. L₁ 높이의 등고선(8자 모양)은 굵게. 범례: "L₁·L₂·L₃: 안장점, L₄·L₅: 극대점(코리올리 힘으로 안정)". -->
+<!-- 그림 요청: 회전 기준틀의 유효 퍼텐셜 Φ = −(1−μ)/r₁ − μ/r₂ − (x² + y²)/2 (단위: G(M₁+M₂) = d = Ω = 1)의 등고선도, 설명용으로 μ = M₂/(M₁+M₂) = 0.1. M₁은 (−μ, 0), M₂는 (1−μ, 0)에 점으로 표시. 축 x, y 범위 −1.6~1.6. 등고선 약 15개, 다섯 라그랑주 점 L₁(두 천체 사이, x ≈ 0.61), L₂(M₂ 바깥, x ≈ 1.26), L₃(M₁ 반대쪽, x ≈ −1.04), L₄(정삼각형 꼭짓점 (0.4, 0.866)), L₅((0.4, −0.866))를 표시하고 이름표. L₁ 높이의 등고선(8자 모양)은 굵게. 범례: "L₁·L₂·L₃: 안장점, L₄·L₅: 극대점(M₁/M₂ > 약 25이면 코리올리 힘으로 안정. 그림의 μ = 0.1은 설명용이며 이 값에서는 불안정)". -->
 
 #### 예제 12 — 태양–지구와 지구–달의 $L_1$
 
@@ -943,7 +957,7 @@ $L_1$, $L_2$, $L_3$ 는 유효 퍼텐셜의 안장점이어서 불안정하다. 
 (1) $s \approx 1.496\times10^{11}\times\left(\dfrac{5.972\times10^{24}}{3\times1.989\times10^{30}}\right)^{1/3} = 1.496\times10^{11}\times(1.001\times10^{-6})^{1/3} = 1.50\times10^9\ \mathrm{m}$, 약 150만 km(달까지 거리의 약 4배).
 (2) $s \approx 3.844\times10^8\times\left(\dfrac{7.35\times10^{22}}{3\times5.972\times10^{24}}\right)^{1/3} = 3.844\times10^8\times0.160 = 6.1\times10^7\ \mathrm{m}$, 약 6만 km.
 
-**점검** 평형 조건을 근사 없이 수치로 풀면 태양–지구의 $L_1$ 은 지구에서 $1.491\times10^9\ \mathrm{m}$, $L_2$ 는 $1.501\times10^9\ \mathrm{m}$ 로 1 % 안에서 맞는다. 지구–달의 $L_1$ 은 $5.8\times10^7\ \mathrm{m}$ 로 약 5 % 차이가 난다. 질량비가 덜 극단적이어서($M_2/M_1 \approx 0.012$) $s/d \approx 0.16$ 이 아주 작지 않기 때문이다.
+**점검** 평형 조건을 근사 없이 수치로 풀면 태양–지구의 $L_1$ 은 지구에서 $1.491\times10^9\ \mathrm{m}$, $L_2$ 는 $1.501\times10^9\ \mathrm{m}$ 로 1 % 안에서 맞는다. 지구–달의 $L_1$ 은 $5.8\times10^7\ \mathrm{m}$ 로 약 6 % 차이가 난다. 질량비가 덜 극단적이어서($M_2/M_1 \approx 0.012$) $s/d \approx 0.16$ 이 아주 작지 않기 때문이다.
 **의미** 태양–지구 $L_1$ 에는 태양을 늘 정면으로 보는 태양 관측 위성(SOHO 등)이, $L_2$ 에는 태양·지구·달을 늘 등 뒤에 두어 차갑게 유지해야 하는 적외선 우주 망원경(제임스 웹 우주 망원경)이 있다. 실제로는 그 점 둘레의 큰 궤도(헤일로 궤도)를 돈다.
 
 #### ✔ 바로 확인
@@ -1039,7 +1053,7 @@ $$
 
 ### 사례 3. 라그랑주 점의 우주 망원경과 인공 중력
 
-- **원리** 태양–지구 $L_2$ 는 회전 기준틀의 유효 퍼텐셜의 안장점이어서, 작은 연료로 지구와 같은 주기로 태양을 돈다(⑩). 회전 우주 정거장은 원심력(회전 기준틀) 또는 바닥의 수직 항력(관성 기준틀)으로 중력을 흉내 낸다.
+- **원리** 태양–지구 $L_2$ 는 회전 기준틀의 유효 퍼텐셜의 평형점이어서 지구와 같은 주기로 태양을 돌 수 있다. 다만 안장점이라 불안정하므로 작은 연료로 가끔 궤도를 고쳐야 한다(⑩). 회전 우주 정거장은 원심력(회전 기준틀) 또는 바닥의 수직 항력(관성 기준틀)으로 중력을 흉내 낸다.
 - **어디에 쓰이나** 적외선 우주 망원경은 $L_2$ 에서 태양·지구·달을 한쪽에 두고 차양 하나로 가린다. 인공 중력 설계에서는 머리와 발의 원심 가속도 차와, 고개를 돌릴 때의 코리올리 효과가 멀미를 일으키지 않도록 반지름을 크게(각속도를 작게) 잡는 것이 핵심 과제이다.
 
 ### 사례 4. 수치 날씨 예보와 해양 관측
@@ -1337,15 +1351,15 @@ $T = \text{항성일}/(2\sin\lambda)$ 에서 $\sin\lambda = 23.93/(2\times14.0) 
 
 </details>
 
-**16.** 일정한 각속도 $\boldsymbol{\omega} = \omega\hat{\mathbf{z}}$ 로 도는 평면 위 입자의 라그랑지안 $L = \tfrac12 m\left[(\dot{x} - \omega y)^2 + (\dot{y} + \omega x)^2\right] - U(x, y)$ 에서 출발해 (1) $x$ 에 대한 오일러–라그랑주 방정식을 유도하시오. (2) 결과의 각 항을 원심력·코리올리 힘·실제 힘으로 구별하고, ②의 벡터식과 같음을 확인하시오.
+**16.** 일정한 각속도 $\boldsymbol{\omega} = \omega\hat{\mathbf{z}}$ 로 도는 평면 위 입자의 라그랑지안 $\mathcal{L} = \tfrac12 m\left[(\dot{x} - \omega y)^2 + (\dot{y} + \omega x)^2\right] - U(x, y)$ 에서 출발해 (1) $x$ 에 대한 오일러–라그랑주 방정식을 유도하시오. (2) 결과의 각 항을 원심력·코리올리 힘·실제 힘으로 구별하고, ②의 벡터식과 같음을 확인하시오.
 
 <details>
 <summary>정답 및 해설</summary>
 
 **정답** $m\ddot{x} = -\partial U/\partial x + 2m\omega\dot{y} + m\omega^2x$
 
-(1) 이 라그랑지안은 $\tfrac12 m\lvert\mathbf{v}' + \boldsymbol{\omega}\times\mathbf{r}\rvert^2 - U$ 를 성분으로 쓴 것이다($\boldsymbol{\omega}\times\mathbf{r} = \omega(-y, x)$). $\partial L/\partial\dot{x} = m(\dot{x} - \omega y)$, 시간 미분 $m(\ddot{x} - \omega\dot{y})$. $\partial L/\partial x = m\omega(\dot{y} + \omega x) - \partial U/\partial x$. 오일러–라그랑주 방정식 $m(\ddot{x} - \omega\dot{y}) = m\omega\dot{y} + m\omega^2x - \partial U/\partial x$ 를 정리하면 위의 답이다.
-(2) $m\omega^2x$ 는 원심력의 $x$ 성분, $2m\omega\dot{y}$ 는 코리올리 힘 $-2m\boldsymbol{\omega}\times\mathbf{v}'$ 의 $x$ 성분($-2m\omega(\hat{\mathbf{z}}\times\mathbf{v}')_x = -2m\omega(-\dot{y}) = 2m\omega\dot{y}$), $-\partial U/\partial x$ 는 실제 힘이다. $y$ 방정식도 같은 방법으로 $m\ddot{y} = -\partial U/\partial y - 2m\omega\dot{x} + m\omega^2y$ 가 되어 ②의 결과와 일치한다. 코리올리 항의 2는 $\partial L/\partial\dot{x}$ 의 시간 미분과 $\partial L/\partial x$ 에서 하나씩 나온다.
+(1) 이 라그랑지안은 $\tfrac12 m\lvert\mathbf{v}' + \boldsymbol{\omega}\times\mathbf{r}\rvert^2 - U$ 를 성분으로 쓴 것이다($\boldsymbol{\omega}\times\mathbf{r} = \omega(-y, x)$). $\partial \mathcal{L}/\partial\dot{x} = m(\dot{x} - \omega y)$, 시간 미분 $m(\ddot{x} - \omega\dot{y})$. $\partial \mathcal{L}/\partial x = m\omega(\dot{y} + \omega x) - \partial U/\partial x$. 오일러–라그랑주 방정식 $m(\ddot{x} - \omega\dot{y}) = m\omega\dot{y} + m\omega^2x - \partial U/\partial x$ 를 정리하면 위의 답이다.
+(2) $m\omega^2x$ 는 원심력의 $x$ 성분, $2m\omega\dot{y}$ 는 코리올리 힘 $-2m\boldsymbol{\omega}\times\mathbf{v}'$ 의 $x$ 성분($-2m\omega(\hat{\mathbf{z}}\times\mathbf{v}')_x = -2m\omega(-\dot{y}) = 2m\omega\dot{y}$), $-\partial U/\partial x$ 는 실제 힘이다. $y$ 방정식도 같은 방법으로 $m\ddot{y} = -\partial U/\partial y - 2m\omega\dot{x} + m\omega^2y$ 가 되어 ②의 결과와 일치한다. 코리올리 항의 2는 $\partial \mathcal{L}/\partial\dot{x}$ 의 시간 미분과 $\partial \mathcal{L}/\partial x$ 에서 하나씩 나온다.
 
 </details>
 
@@ -1395,7 +1409,7 @@ $T = \text{항성일}/(2\sin\lambda)$ 에서 $\sin\lambda = 23.93/(2\times14.0) 
 
 (1) $t = \sqrt{2\times50/9.80} = 3.19\ \mathrm{s}$, $\Delta x = \tfrac13\times7.292\times10^{-5}\times9.80\times0.7934\times3.19^3 = 6.2\times10^{-3}\ \mathrm{m}$.
 (2) $\sigma_x = \sigma_vt = 0.5\times10^{-3}\times3.19 = 1.6\times10^{-3}\ \mathrm{m}$. 평균의 표준 오차는 $\sigma_x/\sqrt{N}$ 이므로 $N = (1.6/0.2)^2 \approx 64$.
-(3) ⑤의 편향 식은 유효 중력 $\mathbf{g}$(원심력 포함) 방향을 '연직'으로 놓고 유도했다. 지구 중심 방향은 이와 최대 약 0.1° 다르며, 50 m에서 약 5 cm로 측정하려는 편향보다 훨씬 크다. 추의 실은 바로 그 $\mathbf{g}$ 방향을 준다. 공기 흐름은 공에 수평 끌림힘을 주어 체계 오차를 만든다. 갱을 덮어 흐름을 막고, 무겁고 매끈한 공을 쓰고, 공기 흐름을 따로 재거나 공을 놓는 방향을 바꾸어 가며 측정해 흐름의 영향이 평균으로 사라지는지 확인한다.
+(3) ⑤의 편향 식은 유효 중력 $\mathbf{g}$(원심력 포함) 방향을 '연직'으로 놓고 유도했다. 지구 중심 방향은 이 위도에서 이와 약 0.1°($1.7\times10^{-3}\ \mathrm{rad}$) 다르며, 50 m에서 약 8 cm로 측정하려는 편향보다 훨씬 크다. 추의 실은 바로 그 $\mathbf{g}$ 방향을 준다. 공기 흐름은 공에 수평 끌림힘을 주어 체계 오차를 만든다. 갱을 덮어 흐름을 막고, 무겁고 매끈한 공을 쓰고, 공기 흐름을 따로 재거나 공을 놓는 방향을 바꾸어 가며 측정해 흐름의 영향이 평균으로 사라지는지 확인한다.
 
 **채점 포인트** ① 편향 계산 ② 무작위 오차와 $\sqrt{N}$ 규칙 ③ 기준을 유효 중력의 연직선으로 잡는 이유 ④ 체계 오차(공기 흐름)의 판별과 대책
 
