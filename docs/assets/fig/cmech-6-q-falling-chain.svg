@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" aria-labelledby="t-cmech-6-q-falling-chain d-cmech-6-q-falling-chain">
+  <title id="t-cmech-6-q-falling-chain">그림 고전역학 6-12 예제 12 저울 위에 떨어지는 사슬</title>
+  <desc id="d-cmech-6-q-falling-chain">(가) 손이 위 끝을 잡아 길이 ℓ인 사슬을 늘어뜨리고 아래 끝이 저울 판에 막 닿게 한다. (나) 손을 놓은 뒤 길이 x만큼 떨어진 순간: 공중의 사슬(길이 ℓ − x)은 속력 v = √(2gx)로 자유 낙하하고, 저울 위에는 길이 x가 쌓여 있으며 눈금은 3λgx이다. (다) 눈금 F/Mg = 3x/ℓ는 x = ℓ에서 3에 이른 뒤, 사슬이 다 떨어져 멈추면 1로 떨어진다.</desc>
+  <style>
+    .c6-q-falling-chain-ax{stroke:var(--fig-ink);stroke-width:1.4;fill:none}
+    .c6-q-falling-chain-grid{stroke:var(--fig-line);stroke-width:0.7;stroke-dasharray:3 4;fill:none}
+    .c6-q-falling-chain-t{font-size:15px;fill:var(--fig-ink)}
+    .c6-q-falling-chain-s{font-size:14px;fill:var(--fig-muted)}
+    .c6-q-falling-chain-b{font-size:15px;fill:var(--fig-ink);font-weight:600}
+    .c6-q-falling-chain-tk{stroke:var(--fig-ink);stroke-width:1.2;fill:none}
+    .c6-q-falling-chain-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .c6-q-falling-chain-nf{fill:none}
+    .c6-q-falling-chain-dash{stroke-dasharray:6 4}
+    .c6-q-falling-chain-dot{stroke-dasharray:2 3}
+    .c6-q-falling-chain-sink{stroke:var(--fig-ink)} .c6-q-falling-chain-fink{fill:var(--fig-ink)}
+    .c6-q-falling-chain-smuted{stroke:var(--fig-muted)} .c6-q-falling-chain-fmuted{fill:var(--fig-muted)}
+    .c6-q-falling-chain-sline{stroke:var(--fig-line)} .c6-q-falling-chain-fline{fill:var(--fig-line)}
+    .c6-q-falling-chain-sblue{stroke:var(--fig-blue)} .c6-q-falling-chain-fblue{fill:var(--fig-blue)}
+    .c6-q-falling-chain-sred{stroke:var(--fig-red)} .c6-q-falling-chain-fred{fill:var(--fig-red)}
+    .c6-q-falling-chain-sgreen{stroke:var(--fig-green)} .c6-q-falling-chain-fgreen{fill:var(--fig-green)}
+    .c6-q-falling-chain-samber{stroke:var(--fig-amber)} .c6-q-falling-chain-famber{fill:var(--fig-amber)}
+    .c6-q-falling-chain-sviolet{stroke:var(--fig-violet)} .c6-q-falling-chain-fviolet{fill:var(--fig-violet)}
+    .c6-q-falling-chain-steal{stroke:var(--fig-teal)} .c6-q-falling-chain-fteal{fill:var(--fig-teal)}
+    .c6-q-falling-chain-saccent{stroke:var(--fig-accent)} .c6-q-falling-chain-faccent{fill:var(--fig-accent)}
+    .c6-q-falling-chain-qblue{fill:var(--fig-soft-blue)}
+    .c6-q-falling-chain-qred{fill:var(--fig-soft-red)}
+    .c6-q-falling-chain-qgreen{fill:var(--fig-soft-green)}
+    .c6-q-falling-chain-qamber{fill:var(--fig-soft-amber)}
+    .c6-q-falling-chain-qviolet{fill:var(--fig-soft-violet)}
+    .c6-q-falling-chain-qteal{fill:var(--fig-soft-teal)}
+    .c6-q-falling-chain-paper{fill:var(--fig-paper)} .c6-q-falling-chain-panel{fill:var(--fig-panel)}
+  </style>
+  <text x="110" y="30" text-anchor="middle" class="c6-q-falling-chain-b">(가) 놓기 전</text>
+  <rect x="60" y="300" width="100" height="8" rx="0" class="c6-q-falling-chain-sink c6-q-falling-chain-qteal" style="stroke-width:1.4"/>
+  <rect x="102" y="308" width="16" height="18" rx="0" class="c6-q-falling-chain-sink c6-q-falling-chain-qteal" style="stroke-width:1.2"/>
+  <rect x="70" y="326" width="80" height="22" rx="3" class="c6-q-falling-chain-sink c6-q-falling-chain-qteal" style="stroke-width:1.4"/>
+  <ellipse cx="110" cy="84.5" rx="3.2" ry="5.5" class="c6-q-falling-chain-sviolet c6-q-falling-chain-nf" style="stroke-width:1.5"/>
+  <line x1="110" y1="90" x2="110" y2="97" class="c6-q-falling-chain-nf c6-q-falling-chain-sviolet" style="stroke-width:2.4"/>
+  <ellipse cx="110" cy="102.5" rx="3.2" ry="5.5" class="c6-q-falling-chain-sviolet c6-q-falling-chain-nf" style="stroke-width:1.5"/>
+  <line x1="110" y1="108" x2="110" y2="115" class="c6-q-falling-chain-nf c6-q-falling-chain-sviolet" style="stroke-width:2.4"/>
+  <ellipse cx="110" cy="120.5" rx="3.2" ry="5.5" class="c6-q-falling-chain-sviolet c6-q-falling-chain-nf" style="stroke-width:1.5"/>
+  <line x1="110" y1="126" x2="110" y2="133" class="c6-q-falling-chain-nf c6-q-falling-chain-sviolet" style="stroke-width:2.4"/>
+  <ellipse cx="110" cy="138.5" rx="3.2" ry="5.5" class="c6-q-falling-chain-sviolet c6-q-falling-chain-nf" style="stroke-width:1.5"/>
+  <line x1="110" y1="144" x2="110" y2="151" class="c6-q-falling-chain-nf c6-q-falling-chain-sviolet" style="stroke-width:2.4"/>
+  <ellipse cx="110" cy="156.5" rx="3.2" ry="5.5" class="c6-q-falling-chain-sviolet c6-q-falling-chain-nf" style="stroke-width:1.5"/>
+  <line x1="110" y1="162" x2="110" y2="169" class="c6-q-falling-chain-nf c6-q-falling-chain-sviolet" style="stroke-width:2.4"/>
+  <ellipse cx="110" cy="174.5" rx="3.2" ry="5.5" class="c6-q-falling-chain-sviolet c6-q-falling-chain-nf" style="stroke-width:1.5"/>
+  <line x1="110" y1="180" x2="110" y2="187" class="c6-q-falling-chain-nf c6-q-falling-chain-sviolet" style="stroke-width:2.4"/>
+  <ellipse cx="110" cy="192.5" rx="3.2" ry="5.5" class="c6-q-falling-chain-sviolet c6-q-falling-chain-nf" style="stroke-width:1.5"/>
+  <line x1="110" y1="198" x2="110" y2="205" class="c6-q-falling-chain-nf c6-q-falling-chain-sviolet" style="stroke-width:2.4"/>
+  <ellipse cx="110" cy="210.5" rx="3.2" ry="5.5" class="c6-q-falling-chain-sviolet c6-q-falling-chain-nf" style="stroke-width:1.5"/>
+  <line x1="110" y1="216" x2="110" y2="223" class="c6-q-falling-chain-nf c6-q-falling-chain-sviolet" style="stroke-width:2.4"/>
+  <ellipse cx="110" cy="228.5" rx="3.2" ry="5.5" class="c6-q-falling-chain-sviolet c6-q-falling-chain-nf" style="stroke-width:1.5"/>
+  <line x1="110" y1="234" x2="110" y2="241" class="c6-q-falling-chain-nf c6-q-falling-chain-sviolet" style="stroke-width:2.4"/>
+  <ellipse cx="110" cy="246.5" rx="3.2" ry="5.5" class="c6-q-falling-chain-sviolet c6-q-falling-chain-nf" style="stroke-width:1.5"/>
+  <line x1="110" y1="252" x2="110" y2="259" class="c6-q-falling-chain-nf c6-q-falling-chain-sviolet" style="stroke-width:2.4"/>
+  <ellipse cx="110" cy="264.5" rx="3.2" ry="5.5" class="c6-q-falling-chain-sviolet c6-q-falling-chain-nf" style="stroke-width:1.5"/>
+  <line x1="110" y1="270" x2="110" y2="277" class="c6-q-falling-chain-nf c6-q-falling-chain-sviolet" style="stroke-width:2.4"/>
+  <ellipse cx="110" cy="282.5" rx="3.2" ry="5.5" class="c6-q-falling-chain-sviolet c6-q-falling-chain-nf" style="stroke-width:1.5"/>
+  <line x1="110" y1="288" x2="110" y2="295" class="c6-q-falling-chain-nf c6-q-falling-chain-sviolet" style="stroke-width:2.4"/>
+  <rect x="97" y="58" width="26" height="22" rx="8" class="c6-q-falling-chain-sink c6-q-falling-chain-qamber" style="stroke-width:1.3"/>
+  <text x="130" y="74" class="c6-q-falling-chain-s">손</text>
+  <line x1="80" y1="80" x2="80" y2="300" class="c6-q-falling-chain-nf c6-q-falling-chain-sink" style="stroke-width:1"/>
+  <line x1="75" y1="80" x2="85" y2="80" class="c6-q-falling-chain-nf c6-q-falling-chain-sink" style="stroke-width:1"/>
+  <line x1="75" y1="300" x2="85" y2="300" class="c6-q-falling-chain-nf c6-q-falling-chain-sink" style="stroke-width:1"/>
+  <text x="74" y="195" text-anchor="end" class="c6-q-falling-chain-t" font-style="italic">ℓ</text>
+  <text x="110" y="370" text-anchor="middle" class="c6-q-falling-chain-s">저울</text>
+  <text x="300" y="30" text-anchor="middle" class="c6-q-falling-chain-b">(나) x만큼 떨어진 순간</text>
+  <rect x="250" y="300" width="100" height="8" rx="0" class="c6-q-falling-chain-sink c6-q-falling-chain-qteal" style="stroke-width:1.4"/>
+  <rect x="292" y="308" width="16" height="18" rx="0" class="c6-q-falling-chain-sink c6-q-falling-chain-qteal" style="stroke-width:1.2"/>
+  <rect x="260" y="326" width="80" height="22" rx="3" class="c6-q-falling-chain-sink c6-q-falling-chain-qteal" style="stroke-width:1.4"/>
+  <ellipse cx="300" cy="183.5" rx="3.2" ry="5.5" class="c6-q-falling-chain-sviolet c6-q-falling-chain-nf" style="stroke-width:1.5"/>
+  <line x1="300" y1="189" x2="300" y2="196" class="c6-q-falling-chain-nf c6-q-falling-chain-sviolet" style="stroke-width:2.4"/>
+  <ellipse cx="300" cy="201.5" rx="3.2" ry="5.5" class="c6-q-falling-chain-sviolet c6-q-falling-chain-nf" style="stroke-width:1.5"/>
+  <line x1="300" y1="207" x2="300" y2="214" class="c6-q-falling-chain-nf c6-q-falling-chain-sviolet" style="stroke-width:2.4"/>
+  <ellipse cx="300" cy="219.5" rx="3.2" ry="5.5" class="c6-q-falling-chain-sviolet c6-q-falling-chain-nf" style="stroke-width:1.5"/>
+  <line x1="300" y1="225" x2="300" y2="232" class="c6-q-falling-chain-nf c6-q-falling-chain-sviolet" style="stroke-width:2.4"/>
+  <ellipse cx="300" cy="237.5" rx="3.2" ry="5.5" class="c6-q-falling-chain-sviolet c6-q-falling-chain-nf" style="stroke-width:1.5"/>
+  <line x1="300" y1="243" x2="300" y2="250" class="c6-q-falling-chain-nf c6-q-falling-chain-sviolet" style="stroke-width:2.4"/>
+  <ellipse cx="300" cy="255.5" rx="3.2" ry="5.5" class="c6-q-falling-chain-sviolet c6-q-falling-chain-nf" style="stroke-width:1.5"/>
+  <line x1="300" y1="261" x2="300" y2="268" class="c6-q-falling-chain-nf c6-q-falling-chain-sviolet" style="stroke-width:2.4"/>
+  <ellipse cx="300" cy="273.5" rx="3.2" ry="5.5" class="c6-q-falling-chain-sviolet c6-q-falling-chain-nf" style="stroke-width:1.5"/>
+  <line x1="300" y1="279" x2="300" y2="286" class="c6-q-falling-chain-nf c6-q-falling-chain-sviolet" style="stroke-width:2.4"/>
+  <ellipse cx="300" cy="291.5" rx="3.2" ry="5.5" class="c6-q-falling-chain-sviolet c6-q-falling-chain-nf" style="stroke-width:1.5"/>
+  <ellipse cx="298" cy="296" rx="30" ry="4" class="c6-q-falling-chain-sviolet c6-q-falling-chain-qviolet" style="stroke-width:1.4"/>
+  <ellipse cx="304" cy="290" rx="26" ry="4" class="c6-q-falling-chain-sviolet c6-q-falling-chain-qviolet" style="stroke-width:1.4"/>
+  <ellipse cx="298" cy="284" rx="22" ry="4" class="c6-q-falling-chain-sviolet c6-q-falling-chain-qviolet" style="stroke-width:1.4"/>
+  <ellipse cx="304" cy="278" rx="18" ry="4" class="c6-q-falling-chain-sviolet c6-q-falling-chain-qviolet" style="stroke-width:1.4"/>
+  <ellipse cx="298" cy="272" rx="14" ry="4" class="c6-q-falling-chain-sviolet c6-q-falling-chain-qviolet" style="stroke-width:1.4"/>
+  <line x1="254" y1="80" x2="264" y2="80" class="c6-q-falling-chain-nf c6-q-falling-chain-sline c6-q-falling-chain-dot" style="stroke-width:1"/>
+  <line x1="259" y1="80" x2="259" y2="179" class="c6-q-falling-chain-nf c6-q-falling-chain-sink" style="stroke-width:1"/>
+  <line x1="254" y1="179" x2="264" y2="179" class="c6-q-falling-chain-nf c6-q-falling-chain-sink" style="stroke-width:1"/>
+  <text x="252" y="134.5" text-anchor="end" class="c6-q-falling-chain-t" font-style="italic">x</text>
+  <line x1="254" y1="266" x2="264" y2="266" class="c6-q-falling-chain-nf c6-q-falling-chain-sink" style="stroke-width:1"/>
+  <line x1="259" y1="179" x2="259" y2="266" class="c6-q-falling-chain-nf c6-q-falling-chain-sink" style="stroke-width:1"/>
+  <text x="252" y="227.5" text-anchor="end" class="c6-q-falling-chain-t" font-style="italic">ℓ − x</text>
+  <line x1="322" y1="189" x2="322" y2="238" class="c6-q-falling-chain-nf c6-q-falling-chain-sred" style="stroke-width:2.4"/>
+  <path d="M322 245 L318.5 235.6 L325.5 235.6 Z" class="c6-q-falling-chain-fred" style="stroke:none"/>
+  <text x="330" y="219" class="c6-q-falling-chain-t c6-q-falling-chain-fred c6-q-falling-chain-halo">v = √(2gx)</text>
+  <text x="340" y="288" class="c6-q-falling-chain-s">쌓인 길이 x</text>
+  <text x="300" y="370" text-anchor="middle" class="c6-q-falling-chain-t c6-q-falling-chain-fteal">눈금 = 3λgx</text>
+  <text x="585" y="30" text-anchor="middle" class="c6-q-falling-chain-b">(다) 저울 눈금</text>
+  <line x1="490" y1="280" x2="690" y2="280" class="c6-q-falling-chain-grid"/>
+  <line x1="490" y1="215.3" x2="690" y2="215.3" class="c6-q-falling-chain-grid"/>
+  <line x1="490" y1="150.6" x2="690" y2="150.6" class="c6-q-falling-chain-grid"/>
+  <line x1="490" y1="85.9" x2="690" y2="85.9" class="c6-q-falling-chain-grid"/>
+  <path d="M490 60 L490 280 L690 280" class="c6-q-falling-chain-ax"/>
+  <line x1="490" y1="280" x2="490" y2="285" class="c6-q-falling-chain-tk"/>
+  <text x="490" y="299" text-anchor="middle" class="c6-q-falling-chain-s">0</text>
+  <line x1="570" y1="280" x2="570" y2="285" class="c6-q-falling-chain-tk"/>
+  <text x="570" y="299" text-anchor="middle" class="c6-q-falling-chain-s">0.5</text>
+  <line x1="650" y1="280" x2="650" y2="285" class="c6-q-falling-chain-tk"/>
+  <text x="650" y="299" text-anchor="middle" class="c6-q-falling-chain-s">1</text>
+  <line x1="485" y1="280" x2="490" y2="280" class="c6-q-falling-chain-tk"/>
+  <text x="482" y="284.5" text-anchor="end" class="c6-q-falling-chain-s">0</text>
+  <line x1="485" y1="215.3" x2="490" y2="215.3" class="c6-q-falling-chain-tk"/>
+  <text x="482" y="219.8" text-anchor="end" class="c6-q-falling-chain-s">1</text>
+  <line x1="485" y1="150.6" x2="490" y2="150.6" class="c6-q-falling-chain-tk"/>
+  <text x="482" y="155.1" text-anchor="end" class="c6-q-falling-chain-s">2</text>
+  <line x1="485" y1="85.9" x2="490" y2="85.9" class="c6-q-falling-chain-tk"/>
+  <text x="482" y="90.4" text-anchor="end" class="c6-q-falling-chain-s">3</text>
+  <text x="590" y="318" text-anchor="middle" class="c6-q-falling-chain-t">x / ℓ</text>
+  <text x="456" y="170" text-anchor="middle" transform="rotate(-90 456 170)" class="c6-q-falling-chain-t">F / Mg</text>
+  <path d="M490 280 L650 85.9" class="c6-q-falling-chain-sred c6-q-falling-chain-nf" style="stroke-width:2.4"/>
+  <line x1="650" y1="85.9" x2="650" y2="215.3" class="c6-q-falling-chain-nf c6-q-falling-chain-sred c6-q-falling-chain-dash" style="stroke-width:1.6"/>
+  <path d="M650 215.3 L690 215.3" class="c6-q-falling-chain-sred c6-q-falling-chain-nf" style="stroke-width:2.4"/>
+  <circle cx="650" cy="85.9" r="3.5" class="c6-q-falling-chain-fred" style="stroke:none"/>
+  <text x="564" y="176.9" text-anchor="end" class="c6-q-falling-chain-t c6-q-falling-chain-fred c6-q-falling-chain-halo">3x/ℓ</text>
+  <text x="656" y="89.9" class="c6-q-falling-chain-s c6-q-falling-chain-fred">3</text>
+  <text x="653.2" y="207.3" class="c6-q-falling-chain-s c6-q-falling-chain-fred c6-q-falling-chain-halo">멈춘 뒤 1</text>
+</svg>
