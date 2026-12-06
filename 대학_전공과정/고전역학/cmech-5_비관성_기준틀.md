@@ -389,7 +389,10 @@ $$
 마찰 없는 회전 원판(각속도 $\omega$, 반시계) 위의 얼음 퍽은 실제로는 아무 수평 힘도 받지 않으므로 관성 기준틀에서 **등속 직선 운동**을 한다. 원판 위 관찰자는 이 운동을 관성 직선 경로를 시간에 따라 $-\omega t$ 만큼 돌린 곡선으로 본다. 복소 좌표 $\zeta = x + iy$ 로 쓰면
 
 $$
-\zeta_\text{관성}(t) = \zeta_0 + V t, \qquad \zeta'(t) = e^{-i\omega t}\zeta_\text{관성}(t) = e^{-i\omega t}(\zeta_0 + Vt)
+\begin{aligned}
+\zeta_\text{관성}(t) &= \zeta_0 + V t\\
+\zeta'(t) &= e^{-i\omega t}\zeta_\text{관성}(t) = e^{-i\omega t}(\zeta_0 + Vt)
+\end{aligned}
 $$
 
 이다($V$ 는 관성 속도를 복소수로 쓴 것). 중심에서 출발하면($\zeta_0 = 0$) 회전 기준틀의 궤적은 $\zeta' = Vte^{-i\omega t}$, 곧 시계 방향으로 감기는 **아르키메데스 나선**이다. 짧은 시간에는 $e^{-i\omega t} \approx 1 - i\omega t$ 이므로 $\zeta' \approx Vt - i\omega Vt^2$, 진행 방향의 오른쪽으로 $\omega Vt^2$ 만큼 휜다. 이것은 코리올리 가속도 $2\omega V$ 로 등가속도 운동한 변위 $\tfrac12(2\omega V)t^2$ 와 정확히 같다.
@@ -697,7 +700,10 @@ $$
 괄호 안은 진동수 $\omega' \approx \omega_0$ 인 보통의 2차원 진자 운동이다($\Omega_z/\omega_0 \sim 10^{-4}$ 이라 $\omega'$ 과 $\omega_0$ 은 사실상 같다). 앞의 인자 $e^{-i\Omega_zt}$ 는 그 운동 전체를 **시계 방향으로 각속도 $\Omega_z$ 로 돌린다.** 정지 상태에서 $x = a$ 로 놓으면 $A + B = a$, $\dot{\eta}(0) = 0$ 에서 $A - B = a\Omega_z/\omega'$ 이 되어, 괄호 안은 폭이 진폭의 $10^{-4}$ 배 정도인 아주 가는 타원, 곧 거의 직선 진동이다. 결론은
 
 $$
-\boxed{\text{진동면의 회전 각속도} = \Omega\sin\lambda,\qquad T_\text{푸코} = \frac{2\pi}{\Omega\sin\lambda} = \frac{\text{항성일}}{\sin\lambda}}
+\boxed{\begin{aligned}
+&\text{진동면의 회전 각속도} = \Omega\sin\lambda\\
+&T_\text{푸코} = \frac{2\pi}{\Omega\sin\lambda} = \frac{\text{항성일}}{\sin\lambda}
+\end{aligned}}
 $$
 
 북반구에서는 위에서 볼 때 시계 방향, 남반구에서는 반시계 방향으로 돈다.
@@ -750,7 +756,10 @@ $$
 공기나 바닷물 한 덩어리(단위 질량)에 대해 ④의 운동 방정식을 쓰면, 실제 힘으로 압력 경도력 $-\nabla p/\rho$ 와 마찰이 들어간다. 연직 방향은 정역학 평형이 매우 좋은 근사이고(일반지구과학 「대기의 구조와 에너지·수분」), 전통 근사로 수평 방정식만 남기면
 
 $$
-\frac{D\mathbf{v}_h}{Dt} = -\frac{1}{\rho}\nabla_h p - f\hat{\mathbf{z}}\times\mathbf{v}_h + \mathbf{F}_\text{마찰},\qquad f = 2\Omega\sin\lambda
+\begin{aligned}
+\frac{D\mathbf{v}_h}{Dt} &= -\frac{1}{\rho}\nabla_h p - f\hat{\mathbf{z}}\times\mathbf{v}_h + \mathbf{F}_\text{마찰}\\
+f &= 2\Omega\sin\lambda
+\end{aligned}
 $$
 
 이다($D/Dt$ 는 유체 덩어리를 따라가며 잰 변화율). 일반지구과학 「대기의 운동과 날씨」에서 이 식을 결과로 받아들였다면, 이제 각 항의 출처를 안다. 압력 경도력은 실제 힘, $f$ 항은 회전 기준틀의 코리올리 힘, 그리고 원심력은 이미 유효 중력 $\mathbf{g}$ 안에 들어가 연직 방정식으로 갔다.
@@ -869,7 +878,8 @@ $$
 
 $$
 \begin{aligned}
-\Phi_\text{조석} &= -\frac{GM}{d} - \frac{GM}{d^2}r\cos\theta - \frac{GMr^2}{d^3}P_2(\cos\theta) - \cdots + \frac{GM}{d^2}r\cos\theta\\
+\Phi_\text{조석} &= -\frac{GM}{d} - \frac{GM}{d^2}r\cos\theta - \frac{GMr^2}{d^3}P_2(\cos\theta)\\
+&\quad - \cdots + \frac{GM}{d^2}r\cos\theta\\
 &= -\frac{GMr^2}{d^3}P_2(\cos\theta) + O\!\left(\frac{r^3}{d^4}\right) + \text{상수}
 \end{aligned}
 $$
@@ -926,7 +936,10 @@ $P_2$ 는 $-\tfrac12$ 에서 $1$ 사이를 오가므로 최고–최저 차(조�
 질량 $M_1$, $M_2$ 인 두 천체가 거리 $d$ 를 두고 공통 질량 중심 둘레를 원 궤도로 돈다(각속도 $\Omega^2 = G(M_1 + M_2)/d^3$, 고전역학 「중심력과 궤도 운동」). 여기에 두 천체에 영향을 주지 못할 만큼 가벼운 셋째 물체(위성, 소행성)를 넣은 것을 **제한 삼체 문제**(restricted three-body problem)라 한다. 관성 기준틀에서는 두 천체가 계속 움직여 퍼텐셜이 시간에 따라 변하지만, **두 천체와 함께 도는 기준틀**에서는 두 천체가 정지해 있고 문제가 시간에 무관해진다. 셋째 물체의 운동 방정식(단위 질량당)은
 
 $$
-\mathbf{a}' = -\nabla\Phi_\text{유효} - 2\boldsymbol{\Omega}\times\mathbf{v}',\qquad \Phi_\text{유효} = -\frac{GM_1}{r_1} - \frac{GM_2}{r_2} - \frac12\Omega^2\left(x^2 + y^2\right)
+\begin{aligned}
+\mathbf{a}' &= -\nabla\Phi_\text{유효} - 2\boldsymbol{\Omega}\times\mathbf{v}'\\
+\Phi_\text{유효} &= -\frac{GM_1}{r_1} - \frac{GM_2}{r_2} - \frac12\Omega^2\left(x^2 + y^2\right)
+\end{aligned}
 $$
 
 이다($r_1$, $r_2$ 는 두 천체까지의 거리, 원점은 질량 중심). ③의 야코비 적분 $C_J = \tfrac12v'^2 + \Phi_\text{유효}$ 가 보존되어, 셋째 물체는 $\Phi_\text{유효} \le C_J$ 인 영역에 갇힌다.
