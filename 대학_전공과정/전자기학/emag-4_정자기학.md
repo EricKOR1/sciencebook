@@ -200,14 +200,14 @@ $$
 $\mathbf{E}=0$, $\mathbf{B}=B\hat{\mathbf{z}}$ (균일)이라 하자. $\mathbf{v}\times\mathbf{B}=(v_yB,\,-v_xB,\,0)$ 이므로 운동 방정식 $m\dot{\mathbf{v}}=q\mathbf{v}\times\mathbf{B}$ 는 성분별로
 
 $$
-\dot{v}_x = \omega_c v_y, \qquad \dot{v}_y = -\omega_c v_x, \qquad \dot{v}_z = 0, \qquad \omega_c \equiv \frac{qB}{m}
+\begin{aligned}\dot{v}_x &= \omega_c v_y, \qquad \dot{v}_y = -\omega_c v_x, \\ \dot{v}_z &= 0, \qquad \omega_c \equiv \frac{qB}{m}\end{aligned}
 $$
 
 이다. $\omega_c$ 를 **사이클로트론 진동수(cyclotron frequency)** 라 한다(전하의 부호를 품은 양으로 둔다). 처음 두 식은 서로 얽혀 있으므로 수학 도구 6 '복소수와 복소 평면'의 방법대로 복소 속도 $w=v_x+iv_y$ 를 만들면 하나로 합쳐진다.
 
 $$
-\dot{w} = \omega_c v_y - i\omega_c v_x = -i\omega_c\,(v_x+iv_y) = -i\omega_c w
-\;\Rightarrow\; w(t) = v_\perp e^{-i(\omega_c t-\phi)}
+\begin{aligned}\dot{w} &= \omega_c v_y - i\omega_c v_x = -i\omega_c w \\
+\;\Rightarrow\; w(t) &= v_\perp e^{-i(\omega_c t-\phi)}\end{aligned}
 $$
 
 속도의 수직 성분은 크기 $v_\perp$ 를 유지한 채 각속도 $\omega_c$ 로 돈다. $q>0$ 이면 $+z$ 쪽에서 내려다볼 때 **시계 방향**, $q<0$ 이면 시계 반대 방향이다. 한 번 더 적분하면 위치도 원을 그리며, 반지름(**라모어 반지름**, 또는 회전 반지름)은
@@ -273,7 +273,7 @@ $$
 이다. 괄호가 0이 되게 $\mathbf{v}_d$ 를 고를 수 있으면 $\mathbf{u}$ 는 ①의 순수한 회전 운동을 한다. $\mathbf{v}_d=\mathbf{E}\times\mathbf{B}/B^2$ 을 넣어 보면, STEP 2 디딤돌 1의 삼중곱 공식으로
 
 $$
-\mathbf{v}_d\times\mathbf{B} = \frac{(\mathbf{E}\times\mathbf{B})\times\mathbf{B}}{B^2} = \frac{\mathbf{B}(\mathbf{E}\cdot\mathbf{B})-\mathbf{E}B^2}{B^2} = -\mathbf{E}
+\begin{aligned}\mathbf{v}_d\times\mathbf{B} &= \frac{(\mathbf{E}\times\mathbf{B})\times\mathbf{B}}{B^2} \\ &= \frac{\mathbf{B}(\mathbf{E}\cdot\mathbf{B})-\mathbf{E}B^2}{B^2} = -\mathbf{E}\end{aligned}
 $$
 
 ($\mathbf{E}\perp\mathbf{B}$ 이므로 $\mathbf{E}\cdot\mathbf{B}=0$) 가 되어 괄호가 정확히 0이다. 따라서
@@ -300,7 +300,7 @@ $$
 원점에 정지해 있던 입자는 표류틀에서 $\mathbf{u}(0)=-v_d\hat{\mathbf{x}}$ 로 출발해 크기 $v_d$ 로 시계 방향으로 돈다. 즉 $\mathbf{u}=v_d(-\cos\omega_ct,\ \sin\omega_ct)$ 이고, 여기에 $v_d\hat{\mathbf{x}}$ 를 더해 적분하면
 
 $$
-x(t) = a\left(\omega_ct - \sin\omega_ct\right), \qquad y(t) = a\left(1-\cos\omega_ct\right), \qquad a = \frac{v_d}{\omega_c} = \frac{mE}{qB^2}
+\begin{aligned}x(t) &= a\left(\omega_ct - \sin\omega_ct\right), \quad y(t) = a\left(1-\cos\omega_ct\right), \\ a &= \frac{v_d}{\omega_c} = \frac{mE}{qB^2}\end{aligned}
 $$
 
 이다. 운동 방정식에 넣어 보면 성립함을 바로 확인할 수 있다. 이것은 반지름 $a$ 인 바퀴가 $x$ 축 위를 미끄러지지 않고 굴러갈 때 바퀴 테두리의 한 점이 그리는 **사이클로이드(cycloid)** 이다. 입자는 전기장 방향으로 최대 $2a$ 까지 올라갔다가 한 주기 $2\pi/\omega_c$ 마다 $y=0$ 에서 순간적으로 멈추며(뾰족점), 한 주기에 $2\pi a$ 씩 나아간다.
@@ -386,7 +386,7 @@ $$
 (1) 두께 $ds$ 인 원통 껍질의 넓이 $2\pi s\,ds$ 를 써서 적분한다.
 
 $$
-I = \int_0^a J_0\left(1-\frac{s^2}{a^2}\right)2\pi s\,ds = 2\pi J_0\left(\frac{a^2}{2}-\frac{a^2}{4}\right) = \frac{\pi J_0a^2}{2}
+\begin{aligned}I &= \int_0^a J_0\left(1-\frac{s^2}{a^2}\right)2\pi s\,ds \\ &= 2\pi J_0\left(\frac{a^2}{2}-\frac{a^2}{4}\right) = \frac{\pi J_0a^2}{2}\end{aligned}
 $$
 
 $J_0=2I/\pi a^2=6.37\times10^6\ \mathrm{A/m^2}$. 평균 $I/\pi a^2=3.18\times10^6\ \mathrm{A/m^2}$ 의 정확히 2배이다.
@@ -430,8 +430,8 @@ $$
 $z$ 축을 따라 놓인 도선 조각에 전류 $I$ 가 $+z$ 방향으로 흐르고, 관측점은 도선에서 수직 거리 $s$ 인 점 P 이다. P 에서 도선에 내린 수선의 발을 원점으로 잡고, 원천점 $z'$ 를 P 에서 본 각 $\theta$ (수선에서 잰 각, 위쪽이 양)로 나타내면 $z'=s\tan\theta$, $dz'=s\sec^2\theta\,d\theta$, $\lvert\mathbf{r}-\mathbf{r}'\rvert=s\sec\theta$ 이다. $d\mathbf{l}'\times(\mathbf{r}-\mathbf{r}')/\lvert\mathbf{r}-\mathbf{r}'\rvert$ 의 크기는 $dz'\cos\theta$ 이고 방향은 모든 요소에서 $\hat{\boldsymbol{\phi}}$ 로 같다. 따라서
 
 $$
-B = \frac{\mu_0I}{4\pi}\int_{\theta_1}^{\theta_2}\frac{s\sec^2\theta\cos\theta}{s^2\sec^2\theta}\,d\theta
-= \frac{\mu_0I}{4\pi s}\left(\sin\theta_2-\sin\theta_1\right)
+\begin{aligned}B &= \frac{\mu_0I}{4\pi}\int_{\theta_1}^{\theta_2}\frac{s\sec^2\theta\cos\theta}{s^2\sec^2\theta}\,d\theta \\
+&= \frac{\mu_0I}{4\pi s}\left(\sin\theta_2-\sin\theta_1\right)\end{aligned}
 $$
 
 여기서 $\theta_1$, $\theta_2$ 는 도선의 아래 끝과 위 끝을 보는 각이다. 무한 도선이면 $\theta_1=-\pi/2$, $\theta_2=\pi/2$ 이고 $B=\mu_0I/2\pi s$ 로 돌아간다. 유한한 조각 하나는 정상 전류가 아니지만(끝에 전하가 쌓인다), 닫힌 회로를 조각으로 나눠 더하는 계산에서는 문제없이 쓴다.
@@ -480,7 +480,7 @@ $$
 이다. $\int du/(R^2+u^2)^{3/2}=u/(R^2\sqrt{R^2+u^2})$ (일반물리학 「전류·회로와 자기장」 STEP 2)을 쓰면
 
 $$
-B(z) = \frac{\mu_0nI}{2}\left[\frac{z_2-z}{\sqrt{R^2+(z_2-z)^2}}-\frac{z_1-z}{\sqrt{R^2+(z_1-z)^2}}\right]
+\begin{aligned}B(z) = \frac{\mu_0nI}{2}\Bigg[&\frac{z_2-z}{\sqrt{R^2+(z_2-z)^2}} \\ &-\frac{z_1-z}{\sqrt{R^2+(z_1-z)^2}}\Bigg]\end{aligned}
 $$
 
 여기서 $z_1$, $z_2$ 는 두 끝의 위치이다. 대괄호 안의 두 항은 관측점에서 두 끝의 테두리를 보는 각의 코사인이므로 $B=\tfrac{1}{2}\mu_0nI(\cos\alpha_2+\cos\alpha_1)$ 로 쓸 수도 있다($\alpha_i$ 는 축과 각 끝 테두리를 잇는 선 사이의 각). $L\gg R$ 이고 관측점이 가운데이면 두 코사인이 1에 가까워 $\mu_0nI$, 관측점이 한 끝이면 한 코사인이 0이 되어 약 $\tfrac{1}{2}\mu_0nI$ 이다.
@@ -503,7 +503,7 @@ $n=600/0.300=2000\ \mathrm{m^{-1}}$.
 반지름 $R$, 감은 수 $N$ 인 같은 고리 두 개를 같은 축 위에 거리 $d$ 만큼 떨어뜨려(중점이 원점) 같은 방향으로 전류를 흘린다. 축 위의 장은
 
 $$
-B(z) = \frac{\mu_0NIR^2}{2}\left\{\frac{1}{\left[R^2+(z-\tfrac{d}{2})^2\right]^{3/2}}+\frac{1}{\left[R^2+(z+\tfrac{d}{2})^2\right]^{3/2}}\right\}
+\begin{aligned}B(z) = \frac{\mu_0NIR^2}{2}\Bigg\{&\frac{1}{\left[R^2+(z-\tfrac{d}{2})^2\right]^{3/2}} \\ &+\frac{1}{\left[R^2+(z+\tfrac{d}{2})^2\right]^{3/2}}\Bigg\}\end{aligned}
 $$
 
 이다. 대칭 때문에 $B(z)$ 는 짝함수여서 $z=0$ 에서 1계 미분이 저절로 0이다. 2계 미분을 계산하면(검산 스크립트에서 sympy 로 확인)
@@ -684,7 +684,7 @@ $$
 $\mathbf{A}$ 에 아무 스칼라 함수 $\lambda$ 의 기울기를 더해도
 
 $$
-\mathbf{A}' = \mathbf{A} + \nabla\lambda \quad\Rightarrow\quad \nabla\times\mathbf{A}' = \nabla\times\mathbf{A} + \nabla\times\nabla\lambda = \mathbf{B}
+\begin{aligned}\mathbf{A}' &= \mathbf{A} + \nabla\lambda \quad\Rightarrow \\ \nabla\times\mathbf{A}' &= \nabla\times\mathbf{A} + \nabla\times\nabla\lambda = \mathbf{B}\end{aligned}
 $$
 
 로 자기장은 똑같다. 전위에 상수를 더해도 전기장이 같았던 것보다 훨씬 큰 자유이다. 같은 물리를 주는 퍼텐셜 사이의 이 변환을 **게이지 변환(gauge transformation)** 이라 한다. 이 자유를 써서 계산에 편한 조건을 하나 붙일 수 있다. 정자기학에서는 보통
@@ -856,7 +856,7 @@ $$
 쌍극자 항의 적분을 정리하자. 스토크스 정리의 따름 정리 $\oint f\,d\mathbf{l}=\int d\mathbf{a}\times\nabla f$ (스토크스 정리를 $f\mathbf{c}$ 에 쓰면 $\nabla\times(f\mathbf{c})=\nabla f\times\mathbf{c}$ 이므로 $\mathbf{c}\cdot\oint f\,d\mathbf{l}=\mathbf{c}\cdot\int d\mathbf{a}\times\nabla f$ 이고, $\mathbf{c}$ 는 아무 상수 벡터)에 $f=\mathbf{c}\cdot\mathbf{r}'$ ($\mathbf{c}$ 는 상수 벡터, $\nabla'f=\mathbf{c}$)를 넣으면
 
 $$
-\oint(\mathbf{c}\cdot\mathbf{r}')\,d\mathbf{l}' = \int d\mathbf{a}'\times\mathbf{c} = -\mathbf{c}\times\mathbf{a}, \qquad \mathbf{a}\equiv\int d\mathbf{a}'
+\begin{aligned}\oint(\mathbf{c}\cdot\mathbf{r}')\,d\mathbf{l}' &= \int d\mathbf{a}'\times\mathbf{c} = -\mathbf{c}\times\mathbf{a}, \\ \mathbf{a}&\equiv\int d\mathbf{a}'\end{aligned}
 $$
 
 이다. $\mathbf{a}$ 는 고리의 **벡터 넓이**로, 평면 고리이면 크기가 넓이이고 방향이 오른손 법선이다. 휘어진 고리에서도 $\mathbf{a}=\tfrac{1}{2}\oint\mathbf{r}'\times d\mathbf{l}'$ 로 테두리만으로 정해진다. $\mathbf{c}=\hat{\mathbf{r}}$ 를 넣으면
@@ -919,7 +919,7 @@ $$
 (1) 점 $\mathbf{r}'$ 의 속도는 $\boldsymbol{\omega}\times\mathbf{r}'$ 이므로 $\mathbf{K}=\sigma\omega R\sin\theta'\,\hat{\boldsymbol{\phi}}$ 이다. $\mathbf{r}'\times\hat{\boldsymbol{\phi}}=R\,\hat{\mathbf{r}}\times\hat{\boldsymbol{\phi}}=-R\hat{\boldsymbol{\theta}}$ 이고 대칭상 $z$ 성분만 남는다($\hat{\boldsymbol{\theta}}$ 의 $z$ 성분은 $-\sin\theta'$).
 
 $$
-m_z = \frac{1}{2}\int\sigma\omega R^2\sin^2\theta'\,R^2\sin\theta'\,d\theta'\,d\phi' = \frac{1}{2}\sigma\omega R^4\cdot2\pi\cdot\frac{4}{3} = \frac{4\pi}{3}\sigma\omega R^4
+\begin{aligned}m_z &= \frac{1}{2}\int\sigma\omega R^2\sin^2\theta'\,R^2\sin\theta'\,d\theta'\,d\phi' \\ &= \frac{1}{2}\sigma\omega R^4\cdot2\pi\cdot\frac{4}{3} = \frac{4\pi}{3}\sigma\omega R^4\end{aligned}
 $$
 
 (2) 안쪽 장 $B_\text{안}\hat{\mathbf{z}}=B_\text{안}(\cos\theta\,\hat{\mathbf{r}}-\sin\theta\,\hat{\boldsymbol{\theta}})$, 바깥 장은 $\frac{\mu_0m}{4\pi R^3}(2\cos\theta\,\hat{\mathbf{r}}+\sin\theta\,\hat{\boldsymbol{\theta}})$ 이다.
@@ -1238,7 +1238,7 @@ $\nabla\cdot\mathbf{F}_1=c(1+1-2)=0$ 이므로 자기장이 될 수 있다. $\na
 전자는 사이클로이드를 그리며 전기장 방향으로 최대 $2a=2mE/(eB^2)$ 까지 간다. $E=V/d$ 이므로 양극에 닿지 않으려면 $2mV/(edB^2)<d$, 즉
 
 $$
-B > \frac{1}{d}\sqrt{\frac{2mV}{e}} = \frac{1}{0.0050}\sqrt{\frac{2(9.109\times10^{-31})(1000)}{1.602\times10^{-19}}} = 0.021\ \mathrm{T}
+\begin{aligned}B &> \frac{1}{d}\sqrt{\frac{2mV}{e}} \\ &= \frac{1}{0.0050}\sqrt{\frac{2(9.109\times10^{-31})(1000)}{1.602\times10^{-19}}} \\ &= 0.021\ \mathrm{T}\end{aligned}
 $$
 
 점검: 꼭대기에서 전자의 운동 에너지는 $eV$ 이고 속력은 $2v_d$ 이다. 이 조건과 같은 식이 나온다.
@@ -1271,7 +1271,7 @@ $$
 (2) 위 코일(전류 $+$)과 아래 코일(전류 $-$)의 축 위 장의 합 $B_z(z)=\frac{\mu_0NIR^2}{2}\{[R^2+(z-\tfrac{R}{2})^2]^{-3/2}-[R^2+(z+\tfrac{R}{2})^2]^{-3/2}\}$ 을 미분한다. $\frac{d}{dz}[R^2+(z-c)^2]^{-3/2}=-3(z-c)[R^2+(z-c)^2]^{-5/2}$ 이고 $z=0$ 에서 $[R^2+R^2/4]^{-5/2}=(4/5)^{5/2}R^{-5}$ 이므로
 
 $$
-\frac{dB_z}{dz}\Big|_0 = \frac{\mu_0NIR^2}{2}\cdot2\cdot\frac{3R}{2}\left(\frac{4}{5}\right)^{5/2}R^{-5} = \frac{48\sqrt{5}}{125}\frac{\mu_0NI}{R^2}
+\begin{aligned}\frac{dB_z}{dz}\Big|_0 &= \frac{\mu_0NIR^2}{2}\cdot2\cdot\frac{3R}{2}\left(\frac{4}{5}\right)^{5/2}R^{-5} \\ &= \frac{48\sqrt{5}}{125}\frac{\mu_0NI}{R^2}\end{aligned}
 $$
 
 ($\tfrac{3}{2}(4/5)^{5/2}=\tfrac{3}{2}\cdot\tfrac{32}{25\sqrt{5}}=\tfrac{48}{25\sqrt{5}}=\tfrac{48\sqrt{5}}{125}$). 값: $0.8587\times\dfrac{4\pi\times10^{-7}\times100\times2.0}{0.050^2}=0.086\ \mathrm{T/m}$. 원자 포획 장치에서 흔히 쓰는 크기이다. (기울기가 가장 일정한 간격은 $d=\sqrt{3}R$ 이다.)

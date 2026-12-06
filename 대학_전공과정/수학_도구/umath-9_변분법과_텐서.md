@@ -420,7 +420,7 @@ $$
 길이 $\ell$, 단위 길이당 질량 $\mu$인 균일한 사슬의 두 끝을 매달면 사슬은 중력 퍼텐셜 에너지가 가장 작은 모양이 된다. $y$축을 위로 잡으면
 
 $$
-U[y] = \mu g\int y\sqrt{1 + y'^2}\,dx, \qquad \text{구속:}\ \int\sqrt{1 + y'^2}\,dx = \ell
+\begin{gathered}U[y] = \mu g\int y\sqrt{1 + y'^2}\,dx \\ \text{구속:}\ \int\sqrt{1 + y'^2}\,dx = \ell\end{gathered}
 $$
 
 $H = (y - \lambda)\sqrt{1 + y'^2}$로 놓으면($\mu g$는 승수에 흡수한다) 비누막과 꼴이 같다. 벨트라미 항등식에서 $(y - \lambda)/\sqrt{1 + y'^2} = c$이고
@@ -592,7 +592,7 @@ $$
 
 $$
 \begin{aligned}
-[\mathbf{A}\times(\mathbf{B}\times\mathbf{C})]_i &= \varepsilon_{ijk}A_j\,\varepsilon_{kmn}B_mC_n = \varepsilon_{kij}\varepsilon_{kmn}A_jB_mC_n \\
+[\mathbf{A}\times(\mathbf{B}\times\mathbf{C})]_i &= \varepsilon_{ijk}A_j\,\varepsilon_{kmn}B_mC_n \\ &= \varepsilon_{kij}\varepsilon_{kmn}A_jB_mC_n \\
 &= (\delta_{im}\delta_{jn} - \delta_{in}\delta_{jm})A_jB_mC_n \\
 &= B_i(A_jC_j) - C_i(A_jB_j)
 \end{aligned}
@@ -696,7 +696,7 @@ $$
 (1) 0이 아닌 성분은 $G_{12} = \partial v_1/\partial y = \gamma$ 하나이다.
 
 $$
-S = \begin{pmatrix}0 & \gamma/2 & 0 \\ \gamma/2 & 0 & 0 \\ 0 & 0 & 0\end{pmatrix}, \qquad A = \begin{pmatrix}0 & \gamma/2 & 0 \\ -\gamma/2 & 0 & 0 \\ 0 & 0 & 0\end{pmatrix}
+\begin{gathered}S = \begin{pmatrix}0 & \gamma/2 & 0 \\ \gamma/2 & 0 & 0 \\ 0 & 0 & 0\end{pmatrix} \\ A = \begin{pmatrix}0 & \gamma/2 & 0 \\ -\gamma/2 & 0 & 0 \\ 0 & 0 & 0\end{pmatrix}\end{gathered}
 $$
 
 $A_{12} = -\varepsilon_{123}w_3 = -w_3 = \gamma/2$에서 $\mathbf{w} = (0, 0, -\gamma/2)$. 이는 $\tfrac12\nabla\times\mathbf{v} = \tfrac12(0, 0, -\gamma)$와 같다. 예제 6처럼 반대칭 부분은 **국소 회전 속도**이다.
@@ -851,7 +851,7 @@ $xy$ 평면 안의 대칭 텐서를 각 $\theta$만큼 돌린 축에서 보면, 
 
 $$
 \begin{aligned}
-T'_{11} &= \tfrac12(T_{11} + T_{22}) + \tfrac12(T_{11} - T_{22})\cos2\theta + T_{12}\sin2\theta \\
+T'_{11} &= \tfrac12(T_{11} + T_{22}) + \tfrac12(T_{11} - T_{22})\cos2\theta \\ &\quad + T_{12}\sin2\theta \\
 T'_{12} &= -\tfrac12(T_{11} - T_{22})\sin2\theta + T_{12}\cos2\theta
 \end{aligned}
 $$
@@ -931,7 +931,7 @@ $$
 > \nabla f = \sum_i\frac{1}{h_i}\frac{\partial f}{\partial u_i}\,\hat{\mathbf{e}}_i
 > $$
 > $$
-> \nabla\cdot\mathbf{A} = \frac{1}{h_1h_2h_3}\left[\partial_1(h_2h_3A_1) + \partial_2(h_3h_1A_2) + \partial_3(h_1h_2A_3)\right]
+> \begin{aligned}\nabla\cdot\mathbf{A} &= \frac{1}{h_1h_2h_3}\big[\partial_1(h_2h_3A_1) \\ &\quad + \partial_2(h_3h_1A_2) + \partial_3(h_1h_2A_3)\big]\end{aligned}
 > $$
 > $$
 > \nabla\times\mathbf{A} = \frac{1}{h_1h_2h_3}\begin{vmatrix} h_1\hat{\mathbf{e}}_1 & h_2\hat{\mathbf{e}}_2 & h_3\hat{\mathbf{e}}_3 \\ \partial_1 & \partial_2 & \partial_3 \\ h_1A_1 & h_2A_2 & h_3A_3 \end{vmatrix}
@@ -949,7 +949,7 @@ $$
 곡선 좌표의 단위 벡터는 점마다 방향이 다르므로, 움직이는 입자의 속도·가속도를 쓸 때 단위 벡터의 시간 미분이 생긴다. 평면 극좌표에서 $\hat{\mathbf{r}} = (\cos\theta, \sin\theta)$, $\hat{\boldsymbol{\theta}} = (-\sin\theta, \cos\theta)$를 미분하면 $\dot{\hat{\mathbf{r}}} = \dot\theta\,\hat{\boldsymbol{\theta}}$, $\dot{\hat{\boldsymbol{\theta}}} = -\dot\theta\,\hat{\mathbf{r}}$이다. 따라서 $\mathbf{r} = r\hat{\mathbf{r}}$에서
 
 $$
-\mathbf{v} = \dot r\,\hat{\mathbf{r}} + r\dot\theta\,\hat{\boldsymbol{\theta}}, \qquad \mathbf{a} = (\ddot r - r\dot\theta^2)\,\hat{\mathbf{r}} + (r\ddot\theta + 2\dot r\dot\theta)\,\hat{\boldsymbol{\theta}}
+\begin{gathered}\mathbf{v} = \dot r\,\hat{\mathbf{r}} + r\dot\theta\,\hat{\boldsymbol{\theta}} \\ \mathbf{a} = (\ddot r - r\dot\theta^2)\,\hat{\mathbf{r}} + (r\ddot\theta + 2\dot r\dot\theta)\,\hat{\boldsymbol{\theta}}\end{gathered}
 $$
 
 $-r\dot\theta^2$은 구심 가속도, $2\dot r\dot\theta$는 코리올리 항의 뿌리이다. 이 식은 고전역학 「중심력과 궤도 운동」과 「비관성 기준틀」에서 바로 쓰인다.
@@ -1006,7 +1006,7 @@ $$
 이다. 이 변환으로 $x^2 + y^2$이 아니라 $s^2 = (ct)^2 - x^2 - y^2 - z^2$이 보존된다(직접 넣어 보면 $\gamma^2(1 - \beta^2) = 1$ 덕분에 확인된다). 회전이 '길이'를 지키는 변환이었듯, 로런츠 변환은 이 **불변 간격**을 지키는 변환이다. 닮음은 더 깊다. $\gamma = \cosh\phi$, $\gamma\beta = \sinh\phi$로 놓으면($\cosh^2 - \sinh^2 = 1$)
 
 $$
-\begin{pmatrix}ct' \\ x'\end{pmatrix} = \begin{pmatrix}\cosh\phi & -\sinh\phi \\ -\sinh\phi & \cosh\phi\end{pmatrix}\begin{pmatrix}ct \\ x\end{pmatrix}, \qquad \tanh\phi = \beta
+\begin{gathered}\begin{pmatrix}ct' \\ x'\end{pmatrix} = \begin{pmatrix}\cosh\phi & -\sinh\phi \\ -\sinh\phi & \cosh\phi\end{pmatrix}\begin{pmatrix}ct \\ x\end{pmatrix} \\ \tanh\phi = \beta\end{gathered}
 $$
 
 로 회전 행렬에서 삼각 함수를 쌍곡선 함수로 바꾼 꼴이다. $\phi$를 **신속도(rapidity)** 라 한다. 같은 방향의 두 회전각이 더해지듯 같은 방향의 두 로런츠 변환은 신속도가 더해진다(문제 15).

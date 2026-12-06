@@ -68,7 +68,7 @@ flowchart LR
 | 일반물리학 「전류·회로와 자기장」 ⑨~⑪ | 전류 고리의 토크 $\vec{\tau} = \vec{\mu}\times\vec{B}$, $U = -\vec{\mu}\cdot\vec{B}$, 비오–사바르 법칙, 앙페르 법칙과 솔레노이드 | 불균일한 장에서의 힘 $\nabla(\mathbf{m}\cdot\mathbf{B})$, 물질 속의 앙페르 법칙 $\oint\mathbf{H}\cdot d\mathbf{l} = I_{f}$ |
 | 물리화학 「진동·회전 운동과 수소 원자」 | 궤도 자기 모멘트 $\boldsymbol{\mu} = -(e/2m_\mathrm{e})\mathbf{L}$, 보어 마그네톤, 스핀의 $g_\mathrm{e} \approx 2$, 슈테른–게를라흐 실험 | 원자 모멘트가 **많이** 모였을 때의 거시적 반응(자기화) |
 | 무기화학 「배위 화학 Ⅱ」 ⑨ | 스핀만의 자기 모멘트, 볼츠만 분포에서 퀴리 법칙 $\chi \propto 1/T$ | 같은 법칙을 고전적 랑주뱅 함수로 유도하고 포화까지 다룸 |
-| 전자기학 3 「물질 속의 전기장」 | 편극 $\mathbf{P}$, 속박 전하 $\rho_b = -\nabla\cdot\mathbf{P}$, $\sigma_b = \mathbf{P}\cdot\hat{\mathbf{n}}$, $\mathbf{D} = \varepsilon_0\mathbf{E} + \mathbf{P}$, 균일한 장 속의 유전체 구, 랑주뱅 식 | 모든 것을 자기의 언어로 옮긴다. **대응 표**(④)로 같은 점과 다른 점을 정리 |
+| 전자기학 3 「물질 속의 전기장」 | 편극 $\mathbf{P}$, 속박 전하 $\rho_b = -\nabla\cdot\mathbf{P}$, $\sigma_b = \mathbf{P}\cdot\hat{\mathbf{n}}$, $\mathbf{D} = \varepsilon_0\mathbf{E} + \mathbf{P}$, 균일한 장 속의 유전체 구, 랑주뱅–디바이 식 | 모든 것을 자기의 언어로 옮긴다. **대응 표**(④)로 같은 점과 다른 점을 정리 |
 | 전자기학 4 「정자기학」 | $\nabla\cdot\mathbf{B} = 0$, $\nabla\times\mathbf{B} = \mu_0\mathbf{J}$, 벡터 퍼텐셜, 자기장의 경계 조건, 쌍극자의 벡터 퍼텐셜 | 쌍극자 퍼텐셜을 부피에 대해 더해 속박 전류를 얻고, 경계 조건을 $\mathbf{H}$ 로 다시 씀 |
 
 ### 준비 운동 (사전 진단)
@@ -113,7 +113,7 @@ $$
 \mathbf{B}_\text{dip}(\mathbf{r}) = \frac{\mu_0}{4\pi r^3}\Big[3(\mathbf{m}\cdot\hat{\mathbf{r}})\hat{\mathbf{r}} - \mathbf{m}\Big]
 $$
 
-이다. 쌍극자가 $\mathbf{r}'$ 에 있으면 $\hat{\mathbf{r}}/r^2$ 를 $(\mathbf{r}-\mathbf{r}')/\lvert\mathbf{r}-\mathbf{r}'\rvert^3$ 로 바꾸면 된다. 이 식이 ③에서 자기화된 물체의 퍼텐셜을 쌓아 올리는 벽돌이다. 자기장의 꼴은 전기 쌍극자 $\mathbf{E}_\text{dip} = \frac{1}{4\pi\varepsilon_0 r^3}[3(\mathbf{p}\cdot\hat{\mathbf{r}})\hat{\mathbf{r}} - \mathbf{p}]$ 와 **바깥에서는** 똑같다. 다른 점은 쌍극자 **안쪽**이다. 전기 쌍극자는 안에서 장이 $\mathbf{p}$ 와 반대로 향하지만(− 에서 + 로 가는 전하 사이), 전류 고리는 안에서 장이 $\mathbf{m}$ 과 같은 방향이다. 이 차이가 ⑦에서 자기화된 구 안의 $\mathbf{B}$ 가 $+\tfrac23\mu_0\mathbf{M}$ 이 되는(편극된 구의 $-\mathbf{P}/3\varepsilon_0$ 와 부호가 다른) 까닭이다.
+이다. 쌍극자가 $\mathbf{r}'$ 에 있으면 $\hat{\mathbf{r}}/r^2$ 를 $(\mathbf{r}-\mathbf{r}')/\lvert\mathbf{r}-\mathbf{r}'\rvert^3$ 로 바꾸면 된다. 이 식이 ③에서 자기화된 물체의 퍼텐셜을 쌓아 올리는 벽돌이다. 자기장의 꼴은 전기 쌍극자 $\mathbf{E}_\text{dip} = \frac{1}{4\pi\varepsilon_0 r^3}[3(\mathbf{p}\cdot\hat{\mathbf{r}})\hat{\mathbf{r}} - \mathbf{p}]$ 와 **바깥에서는** 똑같다. 다른 점은 쌍극자 **안쪽**이다. 전기 쌍극자는 두 전하 사이에서 장이 + 에서 − 로, 곧 $\mathbf{p}$ 와 반대로 향하지만, 전류 고리는 안에서 장이 $\mathbf{m}$ 과 같은 방향이다. 이 차이가 ⑦에서 자기화된 구 안의 $\mathbf{B}$ 가 $+\tfrac23\mu_0\mathbf{M}$ 이 되는(편극된 구의 $-\mathbf{P}/3\varepsilon_0$ 와 부호가 다른) 까닭이다.
 
 **예제 1 — 쌍극자의 극 쪽과 적도 쪽** 지구의 자기 쌍극자 모멘트를 $8.0\times10^{22}\ \mathrm{A\cdot m^2}$, 반지름을 $6.37\times10^6\ \mathrm{m}$ 라 하고 쌍극자 장으로 어림할 때 자극과 자기 적도의 지표 자기장 크기를 구하시오.
 
@@ -169,19 +169,23 @@ $$
 변의 길이가 $a$, $b$ 인 직사각형 고리에 전류 $I$ 가 흐르고, 균일한 자기장 $\mathbf{B} = B\hat{\mathbf{z}}$ 속에서 고리면의 법선이 $z$ 축과 각 $\theta$ 를 이룬다고 하자. 길이 $a$ 인 두 변(회전축과 나란한 변)이 받는 힘 $I\mathbf{a}\times\mathbf{B}$ 는 크기 $IaB$ 로 같고 방향이 반대이다. 두 힘은 지레팔 $\tfrac{b}{2}\sin\theta$ 로 같은 방향의 토크를 주므로
 
 $$
-\tau = 2\cdot IaB\cdot\frac{b}{2}\sin\theta = (Iab)B\sin\theta
-\quad\Rightarrow\quad
-\boldsymbol{\tau} = \mathbf{m}\times\mathbf{B}
+\begin{aligned}
+\tau &= 2\cdot IaB\cdot\frac{b}{2}\sin\theta = (Iab)B\sin\theta \\
+&\Rightarrow\quad \boldsymbol{\tau} = \mathbf{m}\times\mathbf{B}
+\end{aligned}
 $$
 
 이다. 길이 $b$ 인 두 변의 힘은 같은 작용선 위에서 서로 지워진다. 알짜 힘은 $I\oint d\mathbf{l}\times\mathbf{B} = I\left(\oint d\mathbf{l}\right)\times\mathbf{B} = 0$ 이다. 모양이 아무리 복잡한 고리도 작은 직사각형 고리들의 합(이웃한 변의 전류는 지워진다)으로 쪼갤 수 있으므로, 균일한 장에서는 **모든** 전류 고리에 대해 $\boldsymbol{\tau} = \mathbf{m}\times\mathbf{B}$, $\mathbf{F} = 0$ 이다.
 
-<!-- 그림 요청: 균일한 자기장 B(+z, 파란 평행 화살표 5개) 속의 직사각형 전류 고리를 비스듬히 본 3차원 그림. 고리 법선(m 방향, 빨간 화살표)이 z축과 각 θ = 35°. 회전축(x축)과 나란한 길이 a인 두 변에 크기가 같고 방향이 반대인 힘 F = IaB (녹색 화살표, 하나는 +y, 다른 하나는 −y), 지레팔 (b/2)sinθ 표시. 길이 b인 두 변의 힘은 같은 선 위에서 반대 방향(회색 화살표). 알짜 토크 τ = m × B 방향(+x 또는 −x, 오른손 규칙에 맞게)을 보라색 굽은 화살표로. -->
+<!-- 그림 요청: 균일한 자기장 B(+z, 파란 평행 화살표 5개) 속의 직사각형 전류 고리를 비스듬히 본 3차원 그림. 고리 법선(m 방향, 빨간 화살표)이 z축과 각 θ = 35°. 회전축(x축)과 나란한 길이 a인 두 변에 크기가 같고 방향이 반대인 힘 F = IaB (녹색 화살표, 하나는 +y, 다른 하나는 −y), 지레팔 (b/2)sinθ 표시. 길이 b인 두 변의 힘은 같은 선 위에서 반대 방향(회색 화살표). m은 z축에서 +y 쪽으로 기울어진 것으로 그리고, 알짜 토크 τ = m × B 는 +x 방향(m을 B 쪽으로 돌리는 방향)으로 보라색 굽은 화살표로. -->
 
 토크가 쌍극자를 $\mathbf{B}$ 쪽으로 돌리므로, 쌍극자를 $\theta$ 만큼 돌려 놓는 데 필요한 일을 퍼텐셜 에너지로 쓸 수 있다.
 
 $$
-U(\theta) = \int_{\pi/2}^{\theta} mB\sin\theta'\,d\theta' = -mB\cos\theta = -\mathbf{m}\cdot\mathbf{B}
+\begin{aligned}
+U(\theta) &= \int_{\pi/2}^{\theta} mB\sin\theta'\,d\theta' \\
+&= -mB\cos\theta = -\mathbf{m}\cdot\mathbf{B}
+\end{aligned}
 $$
 
 $\mathbf{m}\parallel\mathbf{B}$ 일 때 에너지가 가장 낮다. 상자성(②)과 강자성의 정렬은 모두 이 에너지 차이와 열운동의 경쟁이다. (전류를 일정하게 유지하는 전원이 하는 일까지 따지면 미묘한 점이 생기는데, 이것은 「전자기 유도와 맥스웰 방정식」에서 자기 에너지를 다룰 때 정리한다.)
@@ -214,7 +218,7 @@ $$
 > [!IMPORTANT]
 > **정렬된 쌍극자는 센 장 쪽으로 끌린다.** $\mathbf{m}\parallel\mathbf{B}$ 이면 $\mathbf{m}\cdot\mathbf{B} = mB$ 이므로 힘은 $B$ 가 커지는 쪽을 향한다. 상자성체·강자성체가 자석에 끌리는 것은 장 방향으로 정렬한 쌍극자가 이 힘을 받기 때문이고, 반자성체가 밀려나는 것은 유도된 쌍극자가 장과 **반대** 방향이기 때문이다(②, ⑥).
 
-<!-- 그림 요청: 막대자석의 N극 위쪽에서 위로 퍼져 나가는 불균일한 자기장선 7개(아래쪽이 촘촘, 위쪽이 성김). 장선 위에 작은 원형 전류 고리(지름은 장선 간격의 절반쯤)를 수평으로 놓고 m을 위쪽(B와 나란함) 빨간 화살표로. 고리 둘레 네 점에서 국소 B 방향(바깥쪽으로 기울어진 화살표)과 각 점의 dF = I dl × B 화살표(모두 비스듬히 아래·안쪽)를 그려, 수평 성분은 지워지고 아래쪽(센 장 쪽) 알짜 힘 F만 남는 것을 굵은 녹색 화살표로 표시. -->
+<!-- 그림 요청: 막대자석의 N극 위쪽에서 위로 퍼져 나가는 불균일한 자기장선 7개(아래쪽이 촘촘, 위쪽이 성김). 장선 위에 작은 원형 전류 고리(지름은 장선 간격의 절반쯤)를 수평으로 놓고 m을 위쪽(B와 나란함) 빨간 화살표로. 고리 둘레 네 점에서 국소 B 방향(바깥쪽으로 기울어진 화살표)과 각 점의 dF = I dl × B 화살표(모두 비스듬히 아래·바깥쪽: 수평 성분은 고리 중심에서 바깥으로, 연직 성분은 아래로)를 그려, 수평 성분은 지워지고 아래쪽(센 장 쪽) 알짜 힘 F만 남는 것을 굵은 녹색 화살표로 표시. -->
 
 > [!NOTE]
 > **자기력은 일을 하지 않는다는데, 자석은 어떻게 쇠를 들어 올리나?** 전자기학 4에서 보았듯이 로런츠 힘의 자기 부분 $q\mathbf{v}\times\mathbf{B}$ 는 일을 하지 않는다. 고리가 장이 센 쪽으로 끌려 움직이면 고리 속 전하의 속도에 고리의 운동 방향 성분이 더해지고, 그 결과 자기력이 고리를 따라 흐르는 전하를 거슬러 미는 성분(유도 기전력)이 생긴다. 고리 전체를 끄는 힘이 하는 일은 정확히 이 '전류를 거스르는' 일과 같아서, 결국 에너지는 전류를 유지하는 쪽(전원, 또는 원자 쌍극자라면 그 내부 에너지)에서 나온다. 자기력은 에너지를 한 형태에서 다른 형태로 옮기는 중개자일 뿐이다. 이 회계는 「전자기 유도와 맥스웰 방정식」에서 유도 기전력으로 완성된다.
@@ -291,9 +295,10 @@ $$
 반지름 $r$ 인 원 궤도를 속력 $v$ 로 도는 전자를 생각하자. 핵의 쿨롱 인력이 구심력이다: $\dfrac{e^2}{4\pi\varepsilon_0r^2} = \dfrac{m_\mathrm{e}v^2}{r}$. 궤도면에 수직으로 자기장 $\mathbf{B}$ 를 걸면 로런츠 힘 $-e\mathbf{v}\times\mathbf{B}$ 가 지름 방향으로 더해진다. 궤도 반지름이 그대로라고 하면(아래 TIP) 속력이 $\bar{v} = v + \Delta v$ 로 바뀌어야 하며, 로런츠 힘이 안쪽을 향하는 경우
 
 $$
-\frac{e^2}{4\pi\varepsilon_0r^2} + e\bar{v}B = \frac{m_\mathrm{e}\bar{v}^2}{r}
-\quad\Rightarrow\quad
-e\bar{v}B = \frac{m_\mathrm{e}}{r}(\bar{v}^2 - v^2) \approx \frac{2m_\mathrm{e}v\,\Delta v}{r}
+\begin{aligned}
+&\frac{e^2}{4\pi\varepsilon_0r^2} + e\bar{v}B = \frac{m_\mathrm{e}\bar{v}^2}{r} \\
+&\Rightarrow\quad e\bar{v}B = \frac{m_\mathrm{e}}{r}(\bar{v}^2 - v^2) \approx \frac{2m_\mathrm{e}v\,\Delta v}{r}
+\end{aligned}
 $$
 
 이므로 $\Delta v = \dfrac{erB}{2m_\mathrm{e}}$ 이다. 이때 전자가 도는 방향을 따져 보면 궤도 모멘트는 $\mathbf{B}$ 와 반대 방향이고 속력이 늘어 그 크기가 커진다. 로런츠 힘이 바깥을 향하는 반대 방향 궤도에서는 속력이 줄고, $\mathbf{B}$ 와 나란하던 모멘트가 작아진다. **두 경우 모두 모멘트의 변화는 $\mathbf{B}$ 와 반대**이다.
@@ -378,7 +383,7 @@ $$
 
 $x = mB/k_\mathrm{B}T = 2.62\times10^{-23}/(1.381\times10^{-23}\times300) = 6.3\times10^{-3} \ll 1$ 이므로 퀴리 법칙이 잘 맞는다.
 
-**점검** 측정값(약 $1.9\times10^{-6}$, 상온)과 잘 맞는다. 같은 조건에서 반자성 기여는 기체라 $10^{-9}$ 크기이므로 무시할 수 있다. 반면 액체 산소는 밀도가 약 800배 크고 온도가 낮아 감수율이 $10^{-3}$ 크기가 되어, 자석의 극 사이에 매달린다(문제 10).
+**점검** 측정값(약 $1.9\times10^{-6}$, 상온)과 잘 맞는다. 같은 조건에서 반자성 기여는 기체라 $10^{-9}$ 크기이므로 무시할 수 있다. 반면 액체 산소는 밀도가 약 900배 크고 온도가 낮아 감수율이 $10^{-3}$ 크기가 되어, 자석의 극 사이에 매달린다(문제 10).
 
 #### 강자성 — 저절로 줄을 서는 쌍극자
 
@@ -405,7 +410,7 @@ $x = mB/k_\mathrm{B}T = 2.62\times10^{-23}/(1.381\times10^{-23}\times300) = 6.3\
 | 구분 | 반자성 | 상자성 | 강자성 |
 |---|---|---|---|
 | 원자의 영구 모멘트 | 없음(있어도 반자성은 늘 함께 있음) | 있음, 서로 독립 | 있음, 강하게 정렬 |
-| 감수율의 부호와 크기 | 음수, $10^{-6}\sim10^{-4}$ | 양수, $10^{-5}\sim10^{-3}$ | 양수, $10^{2}\sim10^{5}$ (장에 의존) |
+| 감수율의 부호와 크기 | 음수, $10^{-6}\sim10^{-4}$ | 양수, $10^{-6}\sim10^{-3}$ (기체는 작은 쪽) | 양수, $10^{2}\sim10^{5}$ (장에 의존) |
 | 온도 의존 | 거의 없음 | $\chi \propto 1/T$ (퀴리 법칙) | $T_\mathrm{C}$ 위에서 상자성 |
 | 예(감수율, 상온, 약) | 비스무트 $-1.7\times10^{-4}$, 물 $-9.0\times10^{-6}$, 구리 $-9.7\times10^{-6}$ | 알루미늄 $+2.2\times10^{-5}$, 백금 $+2.7\times10^{-4}$, 산소 기체 $+1.9\times10^{-6}$ | 철, 니켈, 코발트, 페라이트 |
 
@@ -512,9 +517,11 @@ $$
 두 회전을 한쪽으로 모으면 $\nabla\times\left(\dfrac{\mathbf{B}}{\mu_0} - \mathbf{M}\right) = \mathbf{J}_f$ 이다. 괄호 안의 양을 **보조장**(auxiliary field) $\mathbf{H}$ 라 한다.
 
 $$
-\boxed{\mathbf{H} \equiv \frac{1}{\mu_0}\mathbf{B} - \mathbf{M}}, \qquad
-\nabla\times\mathbf{H} = \mathbf{J}_f, \qquad
+\begin{aligned}
+&\boxed{\mathbf{H} \equiv \frac{1}{\mu_0}\mathbf{B} - \mathbf{M}} \\
+&\nabla\times\mathbf{H} = \mathbf{J}_f, \qquad
 \oint\mathbf{H}\cdot d\mathbf{l} = I_{f,\text{enc}}
+\end{aligned}
 $$
 
 $\mathbf{H}$ 의 단위는 $\mathbf{M}$ 과 같은 $\mathrm{A/m}$ 이다. 실험실에서 우리가 직접 정하는 것은 코일에 흘리는 자유 전류이므로, $\mathbf{H}$ 는 "전원이 정한 장"의 역할을 한다. 전기에서 $\mathbf{D}$ 가 "자유 전하가 정한 장"이었던 것과 같다. 그래서 자성 재료의 특성은 대개 $\mathbf{H}$ 를 가로축에 둔 그래프($B$–$H$ 곡선, ⑧)로 나타낸다.
@@ -539,7 +546,10 @@ $\nabla\cdot\mathbf{H} = -\nabla\cdot\mathbf{M}$ 은 전기의 $\nabla\cdot\math
 **풀이** (1) $\nabla\cdot\mathbf{M} = \partial M_z/\partial z = 0$ 이고 원통이 무한히 길어 표면에서 $\mathbf{M}$ 이 끊기지 않으므로 $\mathbf{H}$ 는 자유 전류만으로 정해진다. 한 변이 원통 안 거리 $s$, 다른 변이 아주 먼 바깥에 있는 직사각형 경로에 $\oint\mathbf{H}\cdot d\mathbf{l} = I_f = 0$ 을 쓰면, 먼 곳에서 $\mathbf{H}\to0$ 이므로 어디서나 $\mathbf{H} = 0$ 이다. 따라서
 
 $$
-\mathbf{B} = \mu_0(\mathbf{H} + \mathbf{M}) = \mu_0ks\,\hat{\mathbf{z}}\ (s<R), \qquad \mathbf{B} = 0\ (s>R)
+\begin{aligned}
+\mathbf{B} &= \mu_0(\mathbf{H} + \mathbf{M}) = \mu_0ks\,\hat{\mathbf{z}} && (s<R) \\
+\mathbf{B} &= 0 && (s>R)
+\end{aligned}
 $$
 
 **비교** 같은 직사각형 경로에 속박 전류로 앙페르 법칙을 쓰면, 경로 안쪽 변($s$)과 바깥 사이를 지나는 단위 길이당 전류는 부피 전류 $\int_s^R(-k)\,ds' = -k(R-s)$ 와 표면 전류 $kR$ 의 합인 $ks$ 이므로 $B = \mu_0ks$ 이다. 같은 답이다.
@@ -558,7 +568,7 @@ $$
 | $D^\perp$ 의 불연속 $= \sigma_f$, $\mathbf{E}^\parallel$ 연속 | $\mathbf{H}^\parallel$ 의 불연속 $= \mathbf{K}_f\times\hat{\mathbf{n}}$, $B^\perp$ 연속 | ⑤ |
 | 선형: $\mathbf{P} = \varepsilon_0\chi_e\mathbf{E}$, $\mathbf{D} = \varepsilon\mathbf{E}$ | 선형: $\mathbf{M} = \chi_m\mathbf{H}$, $\mathbf{B} = \mu\mathbf{H}$ | $\mathbf{P}$ 는 $\mathbf{E}$ 에, $\mathbf{M}$ 은 $\mathbf{H}$ 에 비례(관례) — ⑥ |
 | $\chi_e > 0$ 언제나 | $\chi_m$ 은 음수(반자성)도 가능 | 유도 쌍극자의 방향이 다르다 |
-| 랑주뱅 식(극성 분자): $\chi_e \propto 1/T$ | 퀴리 법칙: $\chi_m \propto 1/T$ | 같은 계산 |
+| 랑주뱅–디바이 식(극성 분자): $\chi_e$ 의 배향 부분 $\propto 1/T$ | 퀴리 법칙: $\chi_m \propto 1/T$ | 같은 계산(랑주뱅 함수의 작은 $x$ 극한) |
 | 균일한 편극 구: $\mathbf{E}_\text{안} = -\mathbf{P}/3\varepsilon_0$ | 균일한 자기화 구: $\mathbf{B}_\text{안} = +\tfrac23\mu_0\mathbf{M}$, $\mathbf{H}_\text{안} = -\mathbf{M}/3$ | ⑦ |
 | 유전체 구: $\mathbf{E}_\text{안} = \dfrac{3}{\varepsilon_r+2}\mathbf{E}_0$ | 자성체 구: $\mathbf{B}_\text{안} = \dfrac{3\mu_r}{\mu_r+2}\mathbf{B}_0$ | ⑦ |
 | 영구 편극체(일렉트릿) — 드묾 | 영구 자석(강자성체) — 흔함 | 자발 자기화(②) |
@@ -604,7 +614,7 @@ $$
 
 이다($\hat{\mathbf{n}}$ 은 '아래'에서 '위'로 향하는 법선). 경계면에 자유 표면 전류가 없으면(대부분의 경우) $\mathbf{H}^\parallel$ 은 연속이다.
 
-<!-- 그림 요청: 수평 경계면(위: 물질 1, 아래: 물질 2), 법선 n은 아래→위. 왼쪽에 경계면을 걸치는 납작한 원통(위아래 뚜껑 넓이 A, 높이 ε → 0), 뚜껑을 지나는 B⊥ 화살표. 오른쪽에 경계면을 걸치는 납작한 직사각형 고리(가로 l, 세로 ε → 0), 위·아래 변을 따라 H∥ 화살표, 고리를 뚫는 표면 자유 전류 K_f (지면을 뚫는 ⊙ 기호). 식 B⊥ 연속, H∥(위) − H∥(아래) = K_f × n 을 각 도형 아래에 적는다. -->
+<!-- 그림 요청: 수평 경계면(아래: 물질 1, 위: 물질 2), 법선 n은 아래(1)→위(2). 왼쪽에 경계면을 걸치는 납작한 원통(위아래 뚜껑 넓이 A, 높이 ε → 0), 뚜껑을 지나는 B⊥ 화살표. 오른쪽에 경계면을 걸치는 납작한 직사각형 고리(가로 l, 세로 ε → 0), 위·아래 변을 따라 H∥ 화살표, 고리를 뚫는 표면 자유 전류 K_f (지면을 뚫는 ⊙ 기호). 식 B⊥ 연속, H∥(위) − H∥(아래) = K_f × n 을 각 도형 아래에 적는다. -->
 
 #### 선형 매질 사이의 장선의 굴절
 
@@ -646,11 +656,14 @@ $\mu_r = 1000$ 인 철 속에서 자기장선이 경계면의 법선과 $89^\cir
 반자성체와 상자성체에서는 장이 아주 세지 않으면 자기화가 장에 비례한다. 관례적으로 $\mathbf{H}$ 를 기준으로 쓴다.
 
 $$
-\mathbf{M} = \chi_m\mathbf{H}, \qquad
-\mathbf{B} = \mu_0(\mathbf{H} + \mathbf{M}) = \mu_0(1+\chi_m)\mathbf{H} \equiv \mu\mathbf{H}
+\begin{aligned}
+\mathbf{M} &= \chi_m\mathbf{H} \\
+\mathbf{B} &= \mu_0(\mathbf{H} + \mathbf{M}) \\
+&= \mu_0(1+\chi_m)\mathbf{H} \equiv \mu\mathbf{H}
+\end{aligned}
 $$
 
-$\chi_m$ 은 **자기 감수율**(magnetic susceptibility, 차원 없음), $\mu = \mu_0(1+\chi_m)$ 은 **투자율**(permeability), $\mu_r = \mu/\mu_0 = 1 + \chi_m$ 은 비투자율이다. 전기에서는 $\mathbf{P} = \varepsilon_0\chi_e\mathbf{E}$ 처럼 **근본 장** $\mathbf{E}$ 에 비례시켰는데 자기에서는 **보조장** $\mathbf{H}$ 에 비례시킨다. 실험에서 조절하는 것이 $\mathbf{H}$ (코일 전류)이기 때문에 생긴 관례이며, $\lvert\chi_m\rvert \sim 10^{-5}$ 인 물질에서는 $\mathbf{M} \approx \chi_m\mathbf{B}/\mu_0$ 와 구별할 필요가 없다. 강자성체는 $\mathbf{M}$ 이 $\mathbf{H}$ 에 비례하지도 않고 하나의 함수도 아니어서(이력, ⑧) 선형 매질이 **아니다.**
+$\chi_m$ 은 **자기 감수율**(magnetic susceptibility)로, 단위 부피당 정의한 **부피 감수율**이며 SI 에서 차원이 없다(무기화학 「배위 화학 Ⅱ」의 몰 감수율 $\chi_\mathrm{M}$ 은 이것에 몰 부피를 곱한 것이고, cgs 단위의 부피 감수율은 SI 값의 $1/4\pi$ 이다. 이 단원의 감수율 값은 모두 SI 부피 감수율이다). $\mu = \mu_0(1+\chi_m)$ 은 **투자율**(permeability), $\mu_r = \mu/\mu_0 = 1 + \chi_m$ 은 비투자율이다. 전기에서는 $\mathbf{P} = \varepsilon_0\chi_e\mathbf{E}$ 처럼 **근본 장** $\mathbf{E}$ 에 비례시켰는데 자기에서는 **보조장** $\mathbf{H}$ 에 비례시킨다. 실험에서 조절하는 것이 $\mathbf{H}$ (코일 전류)이기 때문에 생긴 관례이며, $\lvert\chi_m\rvert \sim 10^{-5}$ 인 물질에서는 $\mathbf{M} \approx \chi_m\mathbf{B}/\mu_0$ 와 구별할 필요가 없다. 강자성체는 $\mathbf{M}$ 이 $\mathbf{H}$ 에 비례하지도 않고 하나의 함수도 아니어서(이력, ⑧) 선형 매질이 **아니다.**
 
 #### 균일한 선형 매질 속의 속박 전류
 
@@ -670,17 +683,19 @@ $\chi_m$ 이 일정한 매질에서는 $\mathbf{J}_b = \nabla\times\mathbf{M} = 
 감수율이 작은 물체(부피 $V$)를 불균일한 장에 두면 유도되는 쌍극자는 $\mathbf{m} = \chi_mV\mathbf{H} \approx \chi_mV\mathbf{B}/\mu_0$ 이다. 이 쌍극자는 장과 함께 0에서부터 자라므로, 에너지는 ①의 $-\mathbf{m}\cdot\mathbf{B}$ 가 아니라 장을 0에서 $B$ 까지 키우며 더한 값이다.
 
 $$
-U = -\int_0^B\frac{\chi_mV}{\mu_0}B'\,dB' = -\frac{\chi_mV}{2\mu_0}B^2,
-\qquad
-\mathbf{F} = -\nabla U = \frac{\chi_mV}{2\mu_0}\nabla(B^2)
+\begin{aligned}
+U &= -\int_0^B\frac{\chi_mV}{\mu_0}B'\,dB' = -\frac{\chi_mV}{2\mu_0}B^2 \\
+\mathbf{F} &= -\nabla U = \frac{\chi_mV}{2\mu_0}\nabla(B^2)
+\end{aligned}
 $$
 
 상자성체($\chi_m > 0$)는 $B^2$ 이 커지는 쪽으로 끌리고, 반자성체($\chi_m < 0$)는 밀려난다. 반자성체를 위로 미는 힘이 무게와 같아지면 물체가 뜬다.
 
 $$
-\frac{\lvert\chi_m\rvert V}{2\mu_0}\frac{d(B^2)}{dz} = \rho Vg
-\quad\Rightarrow\quad
-B\frac{dB}{dz} = \frac{\mu_0\rho g}{\lvert\chi_m\rvert}
+\begin{aligned}
+&\frac{\lvert\chi_m\rvert V}{2\mu_0}\frac{d(B^2)}{dz} = \rho Vg \\
+&\Rightarrow\quad B\frac{dB}{dz} = \frac{\mu_0\rho g}{\lvert\chi_m\rvert}
+\end{aligned}
 $$
 
 부피 $V$ 가 지워지므로 조건은 물질(밀도와 감수율)에만 의존한다.
@@ -740,8 +755,10 @@ $$
 이다. 따라서 구 안에서 $W = \tfrac13Mz$ 이고
 
 $$
-\mathbf{H}_\text{안} = -\frac{1}{3}\mathbf{M}, \qquad
-\mathbf{B}_\text{안} = \mu_0(\mathbf{H}_\text{안} + \mathbf{M}) = \frac{2}{3}\mu_0\mathbf{M}
+\begin{aligned}
+\mathbf{H}_\text{안} &= -\frac{1}{3}\mathbf{M} \\
+\mathbf{B}_\text{안} &= \mu_0(\mathbf{H}_\text{안} + \mathbf{M}) = \frac{2}{3}\mu_0\mathbf{M}
+\end{aligned}
 $$
 
 로 **둘 다 균일하다.** 구 밖에서는 $W = \dfrac{m\cos\theta}{4\pi r^2}$ ($m = \tfrac43\pi R^3M$)로, 전기 쌍극자의 전위와 같은 꼴이므로 $\mathbf{B} = \mu_0\mathbf{H}$ 는 정확히 쌍극자 $\mathbf{m} = \tfrac43\pi R^3\mathbf{M}$ 의 장이다.
@@ -775,8 +792,10 @@ $$
 두 식에서 $\mathbf{H}_\text{안} = \dfrac{\mathbf{H}_0}{1 + \chi_m/3}$ 로 균일하므로 가정과 맞는다(유일성 정리에 의해 이것이 유일한 해이다). 그러면
 
 $$
-\mathbf{B}_\text{안} = \mu\mathbf{H}_\text{안} = \frac{3\mu_r}{\mu_r + 2}\mathbf{B}_0, \qquad
-\mathbf{M} = \frac{3\chi_m}{3 + \chi_m}\mathbf{H}_0
+\begin{aligned}
+\mathbf{B}_\text{안} &= \mu\mathbf{H}_\text{안} = \frac{3\mu_r}{\mu_r + 2}\mathbf{B}_0 \\
+\mathbf{M} &= \frac{3\chi_m}{3 + \chi_m}\mathbf{H}_0
+\end{aligned}
 $$
 
 이다. 전자기학 3의 유전체 구 $\mathbf{E}_\text{안} = \dfrac{3}{\varepsilon_r+2}\mathbf{E}_0$ 와 비교하면 $\mathbf{H}_\text{안}$ 이 $\mathbf{E}_\text{안}$ 의 자리에 있다($\mathbf{H}_\text{안} = \dfrac{3}{\mu_r+2}\mathbf{H}_0$).
@@ -796,7 +815,7 @@ $$
 
 **의미** (1) 철 구 안의 $M = 2.4\times10^5\ \mathrm{A/m}$ 는 포화($1.7\times10^6$)보다 작아 선형 근사가 아직 쓸 만하다. (3) 초전도체는 장을 밀어내 옆으로 돌리므로 적도의 장이 1.5배로 세어진다. 초전도체의 임계 자기장을 잴 때 시료 모양을 반드시 고려해야 하는 까닭이다. 극에서는 바깥 장의 수직 성분이 0이 되어($B^\perp$ 연속, 안은 0) 장선이 구를 비켜 간다.
 
-<!-- 그림 요청: 두 칸 그림, 균일한 장 B₀(왼쪽→오른쪽은 아니고 아래→위, 수직 평행선 9개)를 배경으로. (가) μ_r = 10인 구(반지름 1): 구 근처 장선이 구 안으로 모여 들어가 구 안에서 촘촘한 평행선(B_안 = 3μ_r/(μ_r+2) B₀ = 2.5 B₀), 구 위아래 바깥에서 다시 퍼짐. (나) 초전도체 구(μ_r = 0): 장선이 구를 비켜 돌아가고 구 안에는 장선 없음, 적도 양옆에서 장선이 촘촘(1.5 B₀ 표시), 극에서 장선이 표면에 닿지 않음. 장선은 밖에서 B = μ₀H = −μ₀∇W, W_밖 = −H₀ r cosθ + (C/r²) cosθ 로 계산: (가) C = (μ_r−1)/(μ_r+2) H₀R³, (나) C = −H₀R³/2. -->
+<!-- 그림 요청: 두 칸 그림, 균일한 장 B₀(아래→위로 향하는 수직 평행선 9개)를 배경으로. (가) μ_r = 10인 구(반지름 1): 구 근처 장선이 구 안으로 모여 들어가 구 안에서 촘촘한 평행선(B_안 = 3μ_r/(μ_r+2) B₀ = 2.5 B₀), 구 위아래 바깥에서 다시 퍼짐. (나) 초전도체 구(μ_r = 0): 장선이 구를 비켜 돌아가고 구 안에는 장선 없음, 적도 양옆에서 장선이 촘촘(1.5 B₀ 표시), 극에서 장선이 표면에 닿지 않음. 장선은 밖에서 B = μ₀H = −μ₀∇W, W_밖 = −H₀ r cosθ + (C/r²) cosθ 로 계산: (가) C = (μ_r−1)/(μ_r+2) H₀R³, (나) C = −H₀R³/2. -->
 
 <!-- 시뮬레이션 요청: 균일한 장 속의 선형 자성체 구. 조작 변수: 비투자율 μ_r (0 = 초전도체, 0.5, 1, 2, 10, 100, 1000; 로그 슬라이더), 표시 전환(B 장선 / H 장선 / M 화살표). 보여 줄 것: 구 안팎의 장선 모양, 구 안 B_안/B₀ = 3μ_r/(μ_r+2) 와 H_안/H₀ = 3/(μ_r+2) 의 수치, 적도·극 표면의 장 세기. 비교용으로 '유전체 구(ε_r)' 모드를 두어 E 장선이 H 장선과 같은 모양임을 보여 준다. 2D 단면이면 충분하다. -->
 
@@ -865,7 +884,7 @@ $$
 
 장을 꺼도 결함에 붙잡힌 자벽이 제자리로 돌아가지 않으므로 $B_r$ 이 남는다. 결함을 일부러 많이 넣은(또는 자구 하나 크기의 미세 입자로 만든) 재료가 경자성 재료이고, 결함을 없애 자벽이 쉽게 움직이게 한 재료가 연자성 재료이다. 퀴리 온도 위로 가열하면 자발 자기화 자체가 사라지므로, 식으면서 새로 생긴 자구는 제멋대로 향해 자석이 '지워진다'.
 
-<!-- 그림 요청: 네 칸 모식도, 각 칸은 정사각형 강자성체 단면. (가) 하나의 자구: 전체가 위쪽 화살표, 바깥에 큰 쌍극자 장선(에너지 큼). (나) 위·아래 화살표 두 자구: 바깥 장선이 줄어듦. (다) 닫힘 자구: 왼쪽 위로, 오른쪽 아래로 향하는 큰 두 자구와 위아래 삼각형 자구(오른쪽·왼쪽 방향)로 자기화가 고리를 이루고 바깥 장선 없음. (라) (다)에 오른쪽 방향 H를 걸었을 때 H와 나란한 아래쪽 삼각형 자구가 커지고 자벽이 휘며 이동한 모습(점선은 원래 자벽 위치). 자벽은 굵은 선, 각 칸 아래에 짧은 설명. -->
+<!-- 그림 요청: 네 칸 모식도, 각 칸은 정사각형 강자성체 단면. (가) 하나의 자구: 전체가 위쪽 화살표, 바깥에 큰 쌍극자 장선(에너지 큼). (나) 위·아래 화살표 두 자구: 바깥 장선이 줄어듦. (다) 닫힘 자구: 왼쪽 위로, 오른쪽 아래로 향하는 큰 두 자구와 위쪽 삼각형 자구(오른쪽 방향)·아래쪽 삼각형 자구(왼쪽 방향)로 자기화가 시계 방향 고리를 이루고 바깥 장선 없음. (라) (다)에 오른쪽 방향 H를 걸었을 때 H와 나란한 위쪽 삼각형 자구가 커지고 H와 반대인 아래쪽 삼각형 자구가 줄어들며 자벽이 휘며 이동한 모습(점선은 원래 자벽 위치). 자벽은 굵은 선, 각 칸 아래에 짧은 설명. -->
 
 <!-- 시뮬레이션 요청: 이력 곡선과 자구. 조작 변수: 걸어 주는 H의 진폭과 주기(사인꼴 또는 손으로 끌기), 재료 종류(연자성/경자성 — 자벽 고정 세기 조절), 온도(퀴리 온도에 가까워지면 M_s 감소, 넘으면 상자성). 보여 줄 것: 오른쪽에 B–H(또는 M–H) 곡선이 실시간으로 그려지고, 왼쪽에 2D 격자 자구 그림에서 자벽이 움직이고 걸렸다가 도약하는 모습. B_r, H_c, 고리 넓이(손실)를 수치로 표시. 2D면 충분하다. -->
 
@@ -893,9 +912,10 @@ $$
 투자율이 큰 철심은 장선을 거의 다 붙잡아 둔다(⑤). 그래서 철심을 따라 도는 **자기 선속** $\Phi = BA$ 는 전선 속의 전류처럼 경로를 따라 거의 일정하다. 단면적 $A$, 길이 $L$, 비투자율 $\mu_r$ 인 철심 고리에 폭 $g$ 의 공기 간극이 있고, 감은 수 $N$ 인 코일에 전류 $I$ 가 흐른다고 하자. 간극이 좁아 간극의 단면적도 $A$ 로 보면, $B^\perp$ 연속에서 철심과 간극의 $B$ 가 같다. 앙페르 법칙을 철심을 따라 한 바퀴 쓰면
 
 $$
-\oint\mathbf{H}\cdot d\mathbf{l} = \frac{B}{\mu_r\mu_0}L + \frac{B}{\mu_0}g = NI
-\quad\Rightarrow\quad
-B = \frac{\mu_0NI}{L/\mu_r + g}
+\begin{aligned}
+&\oint\mathbf{H}\cdot d\mathbf{l} = \frac{B}{\mu_r\mu_0}L + \frac{B}{\mu_0}g = NI \\
+&\Rightarrow\quad B = \frac{\mu_0NI}{L/\mu_r + g}
+\end{aligned}
 $$
 
 이다. 선속으로 쓰면 $\Phi = \dfrac{NI}{\mathcal{R}_\text{철} + \mathcal{R}_\text{간극}}$, $\mathcal{R} = \dfrac{l}{\mu A}$ 로, 전기 회로의 옴 법칙과 같은 꼴이다.
@@ -945,7 +965,7 @@ $B_r = 1.3\ \mathrm{T}$ 인 네오디뮴 자석(반자기화 곡선 $B = B_r + \
 **풀이** (1) $B = \dfrac{1.3}{1 + 1.0/5.0} = 1.08\ \mathrm{T}$, $H_m = -\dfrac{g}{L_m}\dfrac{B}{\mu_0} = -\dfrac{1}{5}\times\dfrac{1.083}{1.257\times10^{-6}} = -1.7\times10^5\ \mathrm{A/m}$.
 (2) $(BH)_\text{max} = \dfrac{B_r^2}{4\mu_0} = \dfrac{1.69}{4\times1.257\times10^{-6}} = 3.4\times10^5\ \mathrm{J/m^3}$ ($336\ \mathrm{kJ/m^3}$), $B = B_r/2$ 가 되는 $L_m/g = 1$.
 
-**의미** (1)의 $\lvert BH\rvert = 1.9\times10^5\ \mathrm{J/m^3}$ 는 최댓값의 약 55 %이다. 자석을 간극과 같은 길이로 줄이면 간극 자기장은 $0.65\ \mathrm{T}$ 로 약해지지만 자석 재료는 가장 효율적으로 쓰인다. 실제 네오디뮴 자석의 $(BH)_\text{max}$ 는 약 $200\sim440\ \mathrm{kJ/m^3}$ 이다. 자석 속의 $\lvert H_m\rvert$ 가 보자력에 가까워지면 자석이 스스로 지워지므로, 경자성 재료의 큰 보자력이 필수이다.
+**의미** (1)의 $\lvert BH\rvert = 1.9\times10^5\ \mathrm{J/m^3}$ 는 최댓값의 약 56 %이다. 자석을 간극과 같은 길이로 줄이면 간극 자기장은 $0.65\ \mathrm{T}$ 로 약해지지만 자석 재료는 가장 효율적으로 쓰인다. 실제 네오디뮴 자석의 $(BH)_\text{max}$ 는 약 $200\sim440\ \mathrm{kJ/m^3}$ 이다. 자석 속의 $\lvert H_m\rvert$ 가 보자력에 가까워지면 자석이 스스로 지워지므로, 경자성 재료의 큰 보자력이 필수이다.
 
 #### ✔ 바로 확인
 
