@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 400" class="fig-small" role="img" aria-labelledby="t-cmech-8-q-double-pendulum d-cmech-8-q-double-pendulum">
+  <title id="t-cmech-8-q-double-pendulum">그림 고전역학 8-15 문제 7의 처음 상태</title>
+  <desc id="d-cmech-8-q-double-pendulum">같은 이중 진자의 처음 상태. 받침점에 매단 위 막대(길이 l)는 연직이고, 그 끝의 추에 매단 아래 막대(길이 l)는 연직 점선과 작은 각 θ₀ 를 이루며 오른쪽으로 기울어 있다. 두 추의 질량은 m 으로 같다. 각은 보기 쉽게 키워 그렸다.</desc>
+  <style>
+    .c8qd-sink{fill:none;stroke:var(--fig-ink)}
+    .c8qd-fink{fill:var(--fig-ink);stroke:none}
+    .c8qd-tink{fill:var(--fig-ink)}
+    .c8qd-smuted{fill:none;stroke:var(--fig-muted)}
+    .c8qd-fmuted{fill:var(--fig-muted);stroke:none}
+    .c8qd-tmuted{fill:var(--fig-muted)}
+    .c8qd-sline{fill:none;stroke:var(--fig-line)}
+    .c8qd-fline{fill:var(--fig-line);stroke:none}
+    .c8qd-tline{fill:var(--fig-line)}
+    .c8qd-sblue{fill:none;stroke:var(--fig-blue)}
+    .c8qd-fblue{fill:var(--fig-blue);stroke:none}
+    .c8qd-tblue{fill:var(--fig-blue)}
+    .c8qd-sred{fill:none;stroke:var(--fig-red)}
+    .c8qd-fred{fill:var(--fig-red);stroke:none}
+    .c8qd-tred{fill:var(--fig-red)}
+    .c8qd-sgreen{fill:none;stroke:var(--fig-green)}
+    .c8qd-fgreen{fill:var(--fig-green);stroke:none}
+    .c8qd-tgreen{fill:var(--fig-green)}
+    .c8qd-samber{fill:none;stroke:var(--fig-amber)}
+    .c8qd-famber{fill:var(--fig-amber);stroke:none}
+    .c8qd-tamber{fill:var(--fig-amber)}
+    .c8qd-sviolet{fill:none;stroke:var(--fig-violet)}
+    .c8qd-fviolet{fill:var(--fig-violet);stroke:none}
+    .c8qd-tviolet{fill:var(--fig-violet)}
+    .c8qd-steal{fill:none;stroke:var(--fig-teal)}
+    .c8qd-fteal{fill:var(--fig-teal);stroke:none}
+    .c8qd-tteal{fill:var(--fig-teal)}
+    .c8qd-saccent{fill:none;stroke:var(--fig-accent)}
+    .c8qd-faccent{fill:var(--fig-accent);stroke:none}
+    .c8qd-taccent{fill:var(--fig-accent)}
+    .c8qd-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .c8qd-fsred{fill:var(--fig-soft-red);stroke:none}
+    .c8qd-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .c8qd-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .c8qd-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .c8qd-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .c8qd-fpaper{fill:var(--fig-paper)}
+    .c8qd-fpanel{fill:var(--fig-panel)}
+    .c8qd-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .c8qd-it{font-style:italic}
+    .c8qd-b{font-weight:600}
+  </style>
+  <line x1="120.0" y1="40.0" x2="240.0" y2="40.0" class="c8qd-sink" style="stroke-width:2"/>
+  <line x1="122.0" y1="40.0" x2="130.0" y2="32.0" class="c8qd-sink" style="stroke-width:1"/>
+  <line x1="132.0" y1="40.0" x2="140.0" y2="32.0" class="c8qd-sink" style="stroke-width:1"/>
+  <line x1="142.0" y1="40.0" x2="150.0" y2="32.0" class="c8qd-sink" style="stroke-width:1"/>
+  <line x1="152.0" y1="40.0" x2="160.0" y2="32.0" class="c8qd-sink" style="stroke-width:1"/>
+  <line x1="162.0" y1="40.0" x2="170.0" y2="32.0" class="c8qd-sink" style="stroke-width:1"/>
+  <line x1="172.0" y1="40.0" x2="180.0" y2="32.0" class="c8qd-sink" style="stroke-width:1"/>
+  <line x1="182.0" y1="40.0" x2="190.0" y2="32.0" class="c8qd-sink" style="stroke-width:1"/>
+  <line x1="192.0" y1="40.0" x2="200.0" y2="32.0" class="c8qd-sink" style="stroke-width:1"/>
+  <line x1="202.0" y1="40.0" x2="210.0" y2="32.0" class="c8qd-sink" style="stroke-width:1"/>
+  <line x1="212.0" y1="40.0" x2="220.0" y2="32.0" class="c8qd-sink" style="stroke-width:1"/>
+  <line x1="222.0" y1="40.0" x2="230.0" y2="32.0" class="c8qd-sink" style="stroke-width:1"/>
+  <line x1="232.0" y1="40.0" x2="240.0" y2="32.0" class="c8qd-sink" style="stroke-width:1"/>
+  <line x1="180.0" y1="40.0" x2="180.0" y2="180.0" class="c8qd-sink" style="stroke-width:2"/>
+  <line x1="180.0" y1="180.0" x2="218.6" y2="314.6" class="c8qd-sink" style="stroke-width:2"/>
+  <line x1="180.0" y1="180.0" x2="180.0" y2="340.0" class="c8qd-smuted" style="stroke-width:1.1;stroke-dasharray:4 4"/>
+  <polyline points="180.0,250.0 182.4,250.0 184.9,249.8 187.3,249.6 189.7,249.3 192.2,248.9 194.6,248.5 196.9,247.9" class="c8qd-sred" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <line x1="194.6" y1="248.5" x2="193.5" y2="248.7" class="c8qd-sred" style="stroke-width:1.5"/>
+  <polygon points="199.3,247.3 193.3,252.2 191.7,245.8" class="c8qd-fred"/>
+  <text x="192.0" y="272.0" class="c8qd-tred c8qd-halo" style="font-size:15px" text-anchor="start">θ₀</text>
+  <circle cx="180.0" cy="40.0" r="2.6" class="c8qd-fink" style="stroke:none"/>
+  <circle cx="180.0" cy="180.0" r="11.0" class="c8qd-fsblue" style="stroke:var(--fig-blue);stroke-width:1.6"/>
+  <circle cx="218.6" cy="314.6" r="11.0" class="c8qd-fsblue" style="stroke:var(--fig-blue);stroke-width:1.6"/>
+  <text x="164.0" y="115.0" class="c8qd-tink c8qd-it" style="font-size:15px" text-anchor="end">l</text>
+  <text x="185.3" y="252.3" class="c8qd-tink c8qd-it" style="font-size:15px" text-anchor="end">l</text>
+  <text x="198.0" y="185.0" class="c8qd-tblue c8qd-it" style="font-size:15px" text-anchor="start">m</text>
+  <text x="236.6" y="319.6" class="c8qd-tblue c8qd-it" style="font-size:15px" text-anchor="start">m</text>
+  <text x="210.0" y="110.0" class="c8qd-tmuted" style="font-size:12px" text-anchor="start">연직</text>
+</svg>

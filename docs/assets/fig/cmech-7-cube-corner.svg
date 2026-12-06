@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-labelledby="t-cmech-7-cube-corner d-cmech-7-cube-corner">
+  <title id="t-cmech-7-cube-corner">그림 고전역학 7-2 꼭짓점 O 에 대한 정육면체의 관성 텐서</title>
+  <desc id="d-cmech-7-cube-corner">한 변 a 인 균일한 정육면체를 꼭짓점 O 에 두고 x, y, z 축을 세 모서리 방향으로 잡았다. 점선은 O 에서 (a, a, a) 로 가는 몸체 대각선, 굵은 화살표는 x축 모서리 방향의 각속도 ω 이다. 오른쪽은 O 에 대한 관성 텐서 Ma²[[2/3, −1/4, −1/4], [−1/4, 2/3, −1/4], [−1/4, −1/4, 2/3]] 이다.</desc>
+  <style>
+    .cm7cc-ax{stroke:var(--fig-ink);stroke-width:1.4;fill:none}
+    .cm7cc-thin{stroke:var(--fig-ink);stroke-width:1.1;fill:none}
+    .cm7cc-grid{stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:3 4;fill:none}
+    .cm7cc-dash{stroke:var(--fig-muted);stroke-width:1.3;stroke-dasharray:5 4;fill:none}
+    .cm7cc-t{font-size:14px;fill:var(--fig-ink)}
+    .cm7cc-tl{font-size:15px;fill:var(--fig-ink)}
+    .cm7cc-s{font-size:13px;fill:var(--fig-muted)}
+    .cm7cc-b{font-size:14px;fill:var(--fig-ink);font-weight:600}
+    .cm7cc-i{font-style:italic}
+    .cm7cc-bd{font-weight:700}
+    .cm7cc-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .cm7cc-tk{stroke:var(--fig-ink);stroke-width:1.2}
+    .cm7cc-cb{fill:var(--fig-blue)} .cm7cc-cr{fill:var(--fig-red)} .cm7cc-cg{fill:var(--fig-green)}
+    .cm7cc-ca{fill:var(--fig-amber)} .cm7cc-cv{fill:var(--fig-violet)} .cm7cc-ct{fill:var(--fig-teal)}
+    .cm7cc-ck{fill:var(--fig-ink)} .cm7cc-cm{fill:var(--fig-muted)}
+    .cm7cc-sb{stroke:var(--fig-blue)} .cm7cc-sr{stroke:var(--fig-red)} .cm7cc-sg{stroke:var(--fig-green)}
+    .cm7cc-sa{stroke:var(--fig-amber)} .cm7cc-sv{stroke:var(--fig-violet)} .cm7cc-st{stroke:var(--fig-teal)}
+    .cm7cc-sk{stroke:var(--fig-ink)} .cm7cc-sm{stroke:var(--fig-muted)} .cm7cc-sl{stroke:var(--fig-line)}
+  </style>
+  <path d="M175 240 L122 206.7 L122 103.5 L175 136.8 Z" style="fill:var(--fig-soft-blue);fill-opacity:0.55;stroke:none"/>
+  <path d="M175 240 L271.4 221.7 L271.4 118.5 L175 136.8 Z" style="fill:var(--fig-soft-blue);fill-opacity:0.55;stroke:none"/>
+  <path d="M175 136.8 L271.4 118.5 L218.4 85.2 L122 103.5 Z" style="fill:var(--fig-soft-blue);fill-opacity:0.55;stroke:none"/>
+  <line x1="175" y1="240" x2="175" y2="136.8" style="stroke:var(--fig-ink);stroke-width:1.6"/>
+  <line x1="175" y1="240" x2="122" y2="206.7" style="stroke:var(--fig-ink);stroke-width:1.6"/>
+  <line x1="175" y1="240" x2="271.4" y2="221.7" style="stroke:var(--fig-ink);stroke-width:1.6"/>
+  <line x1="175" y1="136.8" x2="122" y2="103.5" style="stroke:var(--fig-ink);stroke-width:1.6"/>
+  <line x1="175" y1="136.8" x2="271.4" y2="118.5" style="stroke:var(--fig-ink);stroke-width:1.6"/>
+  <line x1="122" y1="206.7" x2="122" y2="103.5" style="stroke:var(--fig-ink);stroke-width:1.6"/>
+  <line x1="122" y1="206.7" x2="218.4" y2="188.4" style="stroke:var(--fig-muted);stroke-width:1.1;stroke-dasharray:4 4"/>
+  <line x1="122" y1="103.5" x2="218.4" y2="85.2" style="stroke:var(--fig-ink);stroke-width:1.6"/>
+  <line x1="271.4" y1="221.7" x2="271.4" y2="118.5" style="stroke:var(--fig-ink);stroke-width:1.6"/>
+  <line x1="271.4" y1="221.7" x2="218.4" y2="188.4" style="stroke:var(--fig-muted);stroke-width:1.1;stroke-dasharray:4 4"/>
+  <line x1="271.4" y1="118.5" x2="218.4" y2="85.2" style="stroke:var(--fig-ink);stroke-width:1.6"/>
+  <line x1="218.4" y1="188.4" x2="218.4" y2="85.2" style="stroke:var(--fig-muted);stroke-width:1.1;stroke-dasharray:4 4"/>
+  <line x1="271.4" y1="221.7" x2="307.7" y2="214.8" style="stroke:var(--fig-ink);stroke-width:1.4;fill:none;stroke-linecap:round"/>
+  <path d="M314.8 213.5 L307.3 218.4 L306 211.6 Z" style="fill:var(--fig-ink)"/>
+  <text x="326.5" y="216.2" text-anchor="middle" class="cm7cc-tl cm7cc-i">x</text>
+  <line x1="122" y1="206.7" x2="104.2" y2="195.6" style="stroke:var(--fig-ink);stroke-width:1.4;fill:none;stroke-linecap:round"/>
+  <path d="M98.1 191.7 L107 193.2 L103.3 199.1 Z" style="fill:var(--fig-ink)"/>
+  <text x="88" y="190.4" text-anchor="middle" class="cm7cc-tl cm7cc-i">y</text>
+  <line x1="175" y1="136.8" x2="175" y2="66.5" style="stroke:var(--fig-ink);stroke-width:1.4;fill:none;stroke-linecap:round"/>
+  <path d="M175 59.3 L178.5 67.6 L171.5 67.6 Z" style="fill:var(--fig-ink)"/>
+  <text x="175" y="52.3" text-anchor="middle" class="cm7cc-tl cm7cc-i">z</text>
+  <line x1="175" y1="240" x2="218.4" y2="85.2" style="stroke:var(--fig-violet);stroke-width:2;stroke-dasharray:6 4"/>
+  <text x="226.4" y="77.2" text-anchor="start" class="cm7cc-t cm7cc-halo">(a, a, a)</text>
+  <line x1="201.9" y1="144" x2="318" y2="150" style="stroke:var(--fig-violet);stroke-width:1"/>
+  <text x="322" y="154" text-anchor="start" class="cm7cc-t cm7cc-cv">몸체 대각선</text>
+  <line x1="175" y1="240" x2="238.4" y2="228" style="stroke:var(--fig-green);stroke-width:4.2;fill:none;stroke-linecap:round"/>
+  <path d="M250.2 225.7 L237.7 234 L235.5 222.6 Z" style="fill:var(--fig-green)"/>
+  <text x="214.6" y="256.9" text-anchor="middle" class="cm7cc-tl cm7cc-cg cm7cc-bd" style="font-size:18px">ω</text>
+  <circle cx="175" cy="240" r="3.5" style="fill:var(--fig-ink)"/>
+  <text x="165" y="246" text-anchor="end" class="cm7cc-tl cm7cc-i">O</text>
+  <text x="166" y="181" text-anchor="end" class="cm7cc-tl cm7cc-i">a</text>
+  <text x="279.4" y="175.1" text-anchor="start" class="cm7cc-tl cm7cc-i">a</text>
+  <text x="420" y="171" text-anchor="start" class="cm7cc-tl" style="font-size:17px">I = <tspan class="cm7cc-i">M</tspan><tspan class="cm7cc-i">a</tspan>²</text>
+  <text x="546" y="141" text-anchor="middle" class="cm7cc-tl" style="font-size:16px">2/3</text>
+  <text x="602" y="141" text-anchor="middle" class="cm7cc-tl" style="font-size:16px">−1/4</text>
+  <text x="658" y="141" text-anchor="middle" class="cm7cc-tl" style="font-size:16px">−1/4</text>
+  <text x="546" y="175" text-anchor="middle" class="cm7cc-tl" style="font-size:16px">−1/4</text>
+  <text x="602" y="175" text-anchor="middle" class="cm7cc-tl" style="font-size:16px">2/3</text>
+  <text x="658" y="175" text-anchor="middle" class="cm7cc-tl" style="font-size:16px">−1/4</text>
+  <text x="546" y="209" text-anchor="middle" class="cm7cc-tl" style="font-size:16px">−1/4</text>
+  <text x="602" y="209" text-anchor="middle" class="cm7cc-tl" style="font-size:16px">−1/4</text>
+  <text x="658" y="209" text-anchor="middle" class="cm7cc-tl" style="font-size:16px">2/3</text>
+  <path d="M522 117 Q510 170 522 223" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <path d="M682 117 Q694 170 682 223" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <text x="420" y="249" text-anchor="start" class="cm7cc-s">꼭짓점 O 에 대한 관성 텐서(좌표축은 모서리 방향)</text>
+  <text x="420" y="269" text-anchor="start" class="cm7cc-s">대각 성분: 모서리 축에 대한 관성 모멘트</text>
+  <text x="420" y="289" text-anchor="start" class="cm7cc-s">비대각 성분: 관성곱(−∫xy dm 등)</text>
+</svg>

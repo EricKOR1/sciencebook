@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 330" class="fig-small" role="img" aria-labelledby="t-cmech-1-galilean-transform d-cmech-1-galilean-transform">
+  <title id="t-cmech-1-galilean-transform">그림 고전역학 1-1 갈릴레이 변환</title>
+  <desc id="d-cmech-1-galilean-transform">관성 기준틀 S(검정 축 x, y, 원점 O)와 S에 대해 일정한 속도 V(+x 방향)로 움직이는 S′(파랑 축 x′, y′, 원점 O′). t = 0에 두 원점이 겹쳤으므로 시각 t에 O에서 O′까지의 벡터는 Vt이고 x′축은 x축 위에 놓인다. 한 점 P의 위치 벡터는 S에서 r, S′에서 r′이며 벡터 삼각형에서 r = r′ + Vt이다. 두 기준틀의 시각은 같다(t′ = t).</desc>
+  <style>
+    .cmech-1-gt-ax{fill:none;stroke:var(--fig-ink);stroke-width:1.3}
+    .cmech-1-gt-tk{fill:none;stroke:var(--fig-ink);stroke-width:1}
+    .cmech-1-gt-gr{fill:none;stroke:var(--fig-line);stroke-width:0.7;stroke-dasharray:2 4}
+    .cmech-1-gt-t{font-size:13px;fill:var(--fig-ink)}
+    .cmech-1-gt-tb{font-size:14px;fill:var(--fig-ink);font-weight:600}
+    .cmech-1-gt-m{font-size:13px;fill:var(--fig-muted)}
+    .cmech-1-gt-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .cmech-1-gt-blue{fill:var(--fig-blue)} .cmech-1-gt-red{fill:var(--fig-red)} .cmech-1-gt-green{fill:var(--fig-green)}
+    .cmech-1-gt-amber{fill:var(--fig-amber)} .cmech-1-gt-violet{fill:var(--fig-violet)} .cmech-1-gt-teal{fill:var(--fig-teal)}
+    .cmech-1-gt-ink{fill:var(--fig-ink)} .cmech-1-gt-mut{fill:var(--fig-muted)}
+  </style>
+  <line x1="52.0" y1="250.0" x2="454.0" y2="250.0" style="stroke:var(--fig-ink);stroke-width:1.8;fill:none"/>
+  <path d="M462.0 250.0 L452.7 253.7 L452.7 246.3 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <line x1="52.0" y1="250.0" x2="52.0" y2="38.0" style="stroke:var(--fig-ink);stroke-width:1.8;fill:none"/>
+  <path d="M52.0 30.0 L55.7 39.3 L48.3 39.3 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <text x="462.0" y="272.0" text-anchor="end" class="cmech-1-gt-tb"><tspan style="font-style:italic">x</tspan></text>
+  <text x="42.0" y="40.0" text-anchor="end" class="cmech-1-gt-tb"><tspan style="font-style:italic">y</tspan></text>
+  <line x1="212.0" y1="250.0" x2="452.0" y2="250.0" style="fill:none;stroke:var(--fig-blue);stroke-width:2.2;stroke-dasharray:7 5;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="212.0" y1="250.0" x2="212.0" y2="38.0" style="stroke:var(--fig-blue);stroke-width:1.8;fill:none"/>
+  <path d="M212.0 30.0 L215.7 39.3 L208.3 39.3 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <text x="440.0" y="240.0" text-anchor="end" class="cmech-1-gt-tb" style="fill:var(--fig-blue)"><tspan style="font-style:italic">x</tspan>′</text>
+  <text x="222.0" y="40.0" class="cmech-1-gt-tb" style="fill:var(--fig-blue)"><tspan style="font-style:italic">y</tspan>′</text>
+  <circle cx="52.0" cy="250.0" r="4.5" style="fill:var(--fig-ink)"/>
+  <circle cx="212.0" cy="250.0" r="4.5" style="fill:var(--fig-blue)"/>
+  <text x="46.0" y="270.0" text-anchor="end" class="cmech-1-gt-tb">O</text>
+  <text x="206.0" y="270.0" text-anchor="end" class="cmech-1-gt-tb" style="fill:var(--fig-blue)">O′</text>
+  <line x1="56.0" y1="250.0" x2="196.6" y2="250.0" style="stroke:var(--fig-green);stroke-width:4;fill:none"/>
+  <path d="M207.0 250.0 L194.9 254.8 L194.9 245.2 Z" style="fill:var(--fig-green);stroke:none"/>
+  <text x="132.0" y="274.0" text-anchor="middle" class="cmech-1-gt-tb" style="fill:var(--fig-green)"><tspan style="font-weight:700">V</tspan><tspan style="font-style:italic">t</tspan></text>
+  <line x1="212.0" y1="205.0" x2="272.8" y2="205.0" style="stroke:var(--fig-violet);stroke-width:4.5;fill:none"/>
+  <path d="M284.0 205.0 L271.0 210.2 L271.0 199.8 Z" style="fill:var(--fig-violet);stroke:none"/>
+  <text x="292.0" y="210.0" class="cmech-1-gt-tb" style="fill:var(--fig-violet)"><tspan style="font-weight:700">V</tspan></text>
+  <text x="316.0" y="210.0" class="cmech-1-gt-m">(S′의 속도)</text>
+  <line x1="55.0" y1="247.0" x2="346.7" y2="99.7" style="stroke:var(--fig-ink);stroke-width:3;fill:none"/>
+  <path d="M356.0 95.0 L347.4 104.7 L343.0 96.1 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <line x1="215.0" y1="247.0" x2="350.8" y2="104.5" style="stroke:var(--fig-blue);stroke-width:3;fill:none"/>
+  <path d="M358.0 97.0 L353.2 109.1 L346.2 102.4 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <circle cx="360.0" cy="92.0" r="5" style="fill:var(--fig-red);stroke:var(--fig-paper);stroke-width:1.2"/>
+  <text x="370.0" y="86.0" class="cmech-1-gt-tb" style="fill:var(--fig-red)">P</text>
+  <text x="170.0" y="150.0" text-anchor="middle" class="cmech-1-gt-tb"><tspan style="font-weight:700">r</tspan></text>
+  <text x="300.0" y="190.0" text-anchor="middle" class="cmech-1-gt-tb" style="fill:var(--fig-blue)"><tspan style="font-weight:700">r</tspan>′</text>
+  <text x="470.0" y="296.0" text-anchor="end" class="cmech-1-gt-tb"><tspan style="font-weight:700">r</tspan> = <tspan style="font-weight:700">r</tspan>′ + <tspan style="font-weight:700">V</tspan><tspan style="font-style:italic">t</tspan></text>
+  <text x="470.0" y="318.0" text-anchor="end" class="cmech-1-gt-tb"><tspan style="font-style:italic">t</tspan>′ = <tspan style="font-style:italic">t</tspan></text>
+  <text x="10.0" y="318.0" class="cmech-1-gt-m">(<tspan style="font-style:italic">t</tspan> = 0에 O와 O′이 겹침)</text>
+</svg>

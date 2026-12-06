@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" aria-labelledby="t-emag-7-wire-poynting d-emag-7-wire-poynting">
+  <title id="t-emag-7-wire-poynting">그림 전자기학 7-2 직류가 흐르는 저항선 둘레의 E, B, S</title>
+  <desc id="d-emag-7-wire-poynting">왼쪽: 전류 I가 오른쪽으로 흐르는 원통형 저항선을 비스듬히 본 그림. 표면 위 두 점에서 E(빨강)는 도선과 나란히 오른쪽(표면 바로 바깥에도 같은 크기), B(파랑)는 오른손 법칙에 따라 도선을 감아 돌고, S = E×B/μ₀(초록)는 표면에 수직으로 축을 향해 들어간다. 오른쪽: 전류가 보는 사람 쪽으로 나오는 끝(⊙)에서 본 단면. 초록 화살표는 단면 안의 S로, 축에서의 거리 s에 비례해 안쪽으로 갈수록 짧아진다. B는 시계 반대 방향으로 돈다.</desc>
+  <style>
+    .e7wire-poynting-t{font-size:14px;fill:var(--fig-ink)}
+    .e7wire-poynting-s{font-size:13px;fill:var(--fig-ink)}
+    .e7wire-poynting-m{font-size:13px;fill:var(--fig-muted)}
+    .e7wire-poynting-b{font-size:15px;fill:var(--fig-ink);font-weight:700}
+    .e7wire-poynting-h{font-size:15px;fill:var(--fig-ink);font-weight:600}
+    .e7wire-poynting-i{font-style:italic}
+    .e7wire-poynting-v{font-weight:700}
+    .e7wire-poynting-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+  </style>
+  <path d="M355.1 125.8 L356.2 126.0 L357.3 126.4 L358.4 127.0 L359.5 127.7 L360.5 128.6 L361.5 129.6 L362.4 130.7 L363.4 132.0 L364.2 133.5 L365.0 135.0 L365.8 136.7 L366.5 138.6 L367.2 140.5 L367.8 142.5 L368.4 144.7 L368.9 147.0 L369.4 149.3 L369.7 151.8 L370.1 154.3 L370.3 156.9 L370.5 159.6 L370.7 162.3 L370.8 165.1 L370.8 167.9 L370.7 170.8 L370.6 173.7 L370.5 176.6 L370.2 179.6 L369.9 182.5 L369.6 185.4 L369.1 188.3 L368.7 191.3 L368.1 194.1 L367.5 197.0 L366.9 199.8 L366.2 202.5 L365.4 205.2 L364.6 207.8 L363.8 210.4 L362.9 212.8 L362.0 215.2 L361.0 217.5 L360.0 219.7 L359.0 221.7 L357.9 223.7 L356.8 225.5 L355.7 227.3 L354.5 228.9 L353.4 230.3 L352.2 231.6 L351.0 232.8 L349.8 233.9 L348.6 234.8 L347.4 235.5 L346.2 236.1 L345.0 236.5 L343.8 236.8 L342.7 237.0 L341.5 236.9 L75.5 204.3 L74.3 204.1 L73.2 203.8 L72.1 203.3 L71.0 202.7 L70.0 201.9 L69.0 200.9 L68.0 199.8 L67.1 198.6 L66.2 197.3 L65.4 195.8 L64.6 194.1 L63.8 192.4 L63.1 190.5 L62.5 188.5 L61.9 186.4 L61.3 184.2 L60.9 181.9 L60.4 179.5 L60.1 177.0 L59.8 174.4 L59.5 171.8 L59.4 169.1 L59.3 166.3 L59.2 163.5 L59.2 160.6 L59.3 157.8 L59.5 154.8 L59.7 151.9 L59.9 149.0 L60.3 146.0 L60.6 143.1 L61.1 140.2 L61.6 137.3 L62.2 134.4 L62.8 131.6 L63.5 128.9 L64.2 126.1 L65.0 123.5 L65.8 120.9 L66.6 118.4 L67.6 116.0 L68.5 113.6 L69.5 111.4 L70.5 109.3 L71.6 107.3 L72.7 105.4 L73.8 103.6 L74.9 101.9 L76.0 100.4 L77.2 99.0 L78.4 97.7 L79.6 96.6 L80.8 95.7 L82.0 94.8 L83.2 94.2 L84.4 93.7 L85.6 93.3 L86.8 93.1 L87.9 93.0 L89.1 93.1 Z" style="fill:var(--fig-soft-amber);stroke:var(--fig-ink);stroke-width:1.4;stroke-linejoin:round;stroke-linecap:round"/>
+  <path d="M348.0 127.5 L346.8 128.3 L345.6 129.3 L344.4 130.4 L343.2 131.6 L342.1 133.0 L340.9 134.6 L339.8 136.2 L338.7 138.0 L337.6 139.9 L336.5 141.9 L335.5 144.1 L334.5 146.3 L333.6 148.6 L332.7 151.0 L331.8 153.5 L331.0 156.1 L330.2 158.8 L329.5 161.5 L328.8 164.3 L328.2 167.1 L327.6 170.0 L327.1 172.8 L326.7 175.8 L326.3 178.7 L325.9 181.6 L325.7 184.6 L325.5 187.5 L325.3 190.4 L325.3 193.3 L325.2 196.1 L325.3 198.9 L325.4 201.7 L325.6 204.4 L325.8 207.0 L326.1 209.6 L326.5 212.1 L326.9 214.5 L327.4 216.8 L327.9 219.0 L328.5 221.1 L329.1 223.1 L329.8 225.0 L330.6 226.8 L331.4 228.4 L332.2 229.9 L333.1 231.3 L334.0 232.5 L335.0 233.6 L336.0 234.5 L337.1 235.3 L338.1 235.9 L339.2 236.4 L340.3 236.8 L341.5 236.9 L342.7 237.0 L343.8 236.8 L345.0 236.5 L346.2 236.1 L347.4 235.5 L348.6 234.8 L349.8 233.9 L351.0 232.8 L352.2 231.6 L353.4 230.3 L354.5 228.9 L355.7 227.3 L356.8 225.5 L357.9 223.7 L359.0 221.7 L360.0 219.7 L361.0 217.5 L362.0 215.2 L362.9 212.8 L363.8 210.4 L364.6 207.8 L365.4 205.2 L366.2 202.5 L366.9 199.8 L367.5 197.0 L368.1 194.1 L368.7 191.3 L369.1 188.3 L369.6 185.4 L369.9 182.5 L370.2 179.6 L370.5 176.6 L370.6 173.7 L370.7 170.8 L370.8 167.9 L370.8 165.1 L370.7 162.3 L370.5 159.6 L370.3 156.9 L370.1 154.3 L369.7 151.8 L369.4 149.3 L368.9 147.0 L368.4 144.7 L367.8 142.5 L367.2 140.5 L366.5 138.6 L365.8 136.7 L365.0 135.0 L364.2 133.5 L363.4 132.0 L362.4 130.7 L361.5 129.6 L360.5 128.6 L359.5 127.7 L358.4 127.0 L357.3 126.4 L356.2 126.0 L355.1 125.8 L354.0 125.7 L352.8 125.7 L351.6 125.9 L350.4 126.3 L349.2 126.8 L348.0 127.5 Z" style="fill:var(--fig-soft-amber);stroke:var(--fig-ink);stroke-width:1.4;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="348.0" y1="181.3" x2="393.2" y2="186.9" style="stroke:var(--fig-ink);stroke-width:4;fill:none"/>
+  <path d="M404.3 188.2 L389.5 194.2 L391.3 178.9 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <text x="410.3" y="206.2" class="e7wire-poynting-b"><tspan class="e7wire-poynting-i">I</tspan></text>
+  <path d="M200.4 81.2 L199.6 81.9 L198.7 82.6 L197.8 83.4 L196.9 84.2 L196.1 85.1 L195.2 86.0 L194.4 87.0 L193.5 88.0 L192.6 89.0 L191.8 90.1 L191.0 91.3 L190.1 92.5 L189.3 93.7 L188.5 95.0 L187.7 96.4 L186.9 97.7 L186.1 99.2 L185.3 100.6 L184.6 102.1 L183.8 103.6 L183.1 105.2 L182.3 106.8 L181.6 108.4 L180.9 110.1 L180.2 111.8 L179.5 113.6 L178.8 115.3 L178.2 117.1 L177.6 119.0 L176.9 120.8 L176.3 122.7 L175.7 124.6 L175.2 126.5 L174.6 128.5 L174.1 130.5 L173.5 132.5 L173.0 134.5 L172.6 136.5 L172.1 138.6 L171.6 140.6 L171.2 142.7 L170.8 144.8 L170.4 146.9 L170.0 149.0 L169.7 151.2 L169.3 153.3 L169.0 155.4 L168.7 157.6 L168.5 159.7 L168.2 161.9 L168.0 164.0 L167.8 166.2 L167.6 168.3 L167.4 170.5 L167.3 172.6 L167.2 174.7 L167.1 176.9 L167.0 179.0 L166.9 181.1" style="fill:none;stroke:var(--fig-blue);stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round"/>
+  <path d="M166.9 189.4 L167.0 191.5 L167.1 193.5 L167.2 195.5 L167.3 197.5 L167.4 199.5 L167.6 201.4 L167.8 203.3 L168.0 205.2 L168.2 207.1 L168.5 208.9 L168.7 210.7 L169.0 212.5 L169.3 214.3 L169.7 216.0 L170.0 217.7 L170.4 219.3 L170.8 220.9 L171.2 222.5 L171.6 224.1 L172.1 225.6 L172.6 227.1 L173.0 228.5 L173.5 229.9 L174.1 231.2 L174.6 232.5 L175.2 233.8 L175.7 235.0 L176.3 236.2 L176.9 237.3 L177.6 238.4 L178.2 239.5 L178.8 240.5 L179.5 241.4 L180.2 242.3 L180.9 243.1 L181.6 243.9 L182.3 244.7 L183.1 245.4 L183.8 246.0 L184.6 246.6 L185.3 247.2 L186.1 247.6 L186.9 248.1 L187.7 248.5 L188.5 248.8 L189.3 249.1 L190.1 249.3 L191.0 249.5 L191.8 249.6 L192.6 249.7 L193.5 249.7 L194.4 249.6 L195.2 249.5 L196.1 249.4 L196.9 249.2 L197.8 248.9 L198.7 248.6 L199.6 248.3 L200.4 247.9" style="fill:none;stroke:var(--fig-blue);stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round"/>
+  <path d="M204.0 245.7 L204.9 245.0 L205.7 244.3 L206.6 243.5 L207.5 242.7 L208.3 241.8 L209.2 240.9 L210.1 239.9 L210.9 238.9 L211.8 237.8 L212.6 236.7 L213.5 235.6 L214.3 234.4 L215.1 233.1 L215.9 231.8 L216.7 230.5 L217.5 229.1 L218.3 227.7 L219.1 226.3 L219.9 224.8 L220.6 223.2 L221.4 221.7 L222.1 220.1 L222.8 218.4 L223.5 216.7 L224.2 215.0 L224.9 213.3 L225.6 211.5 L226.2 209.7 L226.9 207.9 L227.5 206.0 L228.1 204.2 L228.7 202.3 L229.3 200.3 L229.8 198.4 L230.4 196.4 L230.9 194.4 L231.4 192.4 L231.9 190.3 L232.3 188.3 L232.8 186.2 L233.2 184.1 L233.6 182.1 L234.0 179.9 L234.4 177.8 L234.7 175.7 L235.1 173.6 L235.4 171.4 L235.7 169.3 L235.9 167.1 L236.2 165.0 L236.4 162.8 L236.6 160.7 L236.8 158.5 L237.0 156.4 L237.1 154.3 L237.2 152.1 L237.3 150.0 L237.4 147.9 L237.5 145.8" style="fill:none;stroke:var(--fig-blue);stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:4 4"/>
+  <path d="M237.5 137.4 L237.4 135.4 L237.3 133.4 L237.2 131.4 L237.1 129.4 L237.0 127.4 L236.8 125.5 L236.6 123.5 L236.4 121.7 L236.2 119.8 L235.9 117.9 L235.7 116.1 L235.4 114.3 L235.1 112.6 L234.7 110.9 L234.4 109.2 L234.0 107.5 L233.6 105.9 L233.2 104.3 L232.8 102.8 L232.3 101.3 L231.9 99.8 L231.4 98.4 L230.9 97.0 L230.4 95.6 L229.8 94.3 L229.3 93.1 L228.7 91.8 L228.1 90.7 L227.5 89.5 L226.9 88.4 L226.2 87.4 L225.6 86.4 L224.9 85.5 L224.2 84.6 L223.5 83.7 L222.8 82.9 L222.1 82.2 L221.4 81.5 L220.6 80.8 L219.9 80.2 L219.1 79.7 L218.3 79.2 L217.5 78.8 L216.7 78.4 L215.9 78.1 L215.1 77.8 L214.3 77.5 L213.5 77.4 L212.6 77.3 L211.8 77.2 L210.9 77.2 L210.1 77.2 L209.2 77.3 L208.3 77.5 L207.5 77.7 L206.6 77.9 L205.7 78.2 L204.9 78.6 L204.0 79.0" style="fill:none;stroke:var(--fig-blue);stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:4 4"/>
+  <path d="M168.0 205.3 L161.4 195.9 L172.3 194.7 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <path d="M229.9 198.2 L232.5 209.3 L221.9 206.3 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <text x="190.2" y="250.9" text-anchor="end" class="e7wire-poynting-b" style="fill:var(--fig-blue)"><tspan class="e7wire-poynting-v">B</tspan></text>
+  <line x1="138.3" y1="34.5" x2="138.3" y2="89.7" style="stroke:var(--fig-green);stroke-width:2.6;fill:none"/>
+  <path d="M138.3 98.5 L132.2 87.5 L144.3 87.5 Z" style="fill:var(--fig-green);stroke:none"/>
+  <line x1="138.3" y1="92.1" x2="186.6" y2="98.0" style="stroke:var(--fig-red);stroke-width:2.4;fill:none"/>
+  <path d="M194.5 99.0 L183.9 103.2 L185.3 92.3 Z" style="fill:var(--fig-red);stroke:none"/>
+  <line x1="138.3" y1="92.1" x2="123.4" y2="101.2" style="stroke:var(--fig-blue);stroke-width:2.4;fill:none"/>
+  <path d="M116.6 105.5 L122.2 95.5 L128.0 104.9 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <circle cx="138.3" cy="101.8" r="3.2" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0"/>
+  <line x1="242.7" y1="280.9" x2="259.1" y2="232.1" style="stroke:var(--fig-green);stroke-width:2.6;fill:none"/>
+  <path d="M261.9 223.8 L264.1 236.1 L252.6 232.3 Z" style="fill:var(--fig-green);stroke:none"/>
+  <line x1="259.9" y1="229.5" x2="308.3" y2="235.5" style="stroke:var(--fig-red);stroke-width:2.4;fill:none"/>
+  <path d="M316.2 236.4 L305.6 240.7 L307.0 229.8 Z" style="fill:var(--fig-red);stroke:none"/>
+  <line x1="259.9" y1="229.5" x2="271.3" y2="249.3" style="stroke:var(--fig-blue);stroke-width:2.4;fill:none"/>
+  <path d="M275.2 256.2 L265.5 250.3 L275.0 244.8 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <circle cx="262.8" cy="220.9" r="3.2" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0"/>
+  <text x="130.3" y="30.5" text-anchor="end" class="e7wire-poynting-b" style="fill:var(--fig-green)"><tspan class="e7wire-poynting-v">S</tspan></text>
+  <text x="198.5" y="93.0" class="e7wire-poynting-b" style="fill:var(--fig-red)"><tspan class="e7wire-poynting-v">E</tspan></text>
+  <text x="110.6" y="121.5" text-anchor="end" class="e7wire-poynting-b" style="fill:var(--fig-blue)"><tspan class="e7wire-poynting-v">B</tspan></text>
+  <text x="234.7" y="294.9" text-anchor="end" class="e7wire-poynting-b" style="fill:var(--fig-green)"><tspan class="e7wire-poynting-v">S</tspan></text>
+  <text x="322.2" y="240.4" class="e7wire-poynting-b" style="fill:var(--fig-red)"><tspan class="e7wire-poynting-v">E</tspan></text>
+  <text x="283.2" y="262.2" class="e7wire-poynting-b" style="fill:var(--fig-blue)"><tspan class="e7wire-poynting-v">B</tspan></text>
+  <text x="40.0" y="360.0" class="e7wire-poynting-m">표면 바깥의 <tspan class="e7wire-poynting-v">E</tspan>는 도선 속과 같은 크기(접선 성분 연속)</text>
+  <circle cx="585.0" cy="175.0" r="92.0" style="fill:var(--fig-soft-amber);stroke:var(--fig-ink);stroke-width:1.5"/>
+  <line x1="677.0" y1="175.0" x2="655.8" y2="175.0" style="stroke:var(--fig-green);stroke-width:2.0;fill:none"/>
+  <path d="M649.4 175.0 L657.4 170.6 L657.4 179.4 Z" style="fill:var(--fig-green);stroke:none"/>
+  <line x1="645.7" y1="175.0" x2="633.9" y2="175.0" style="stroke:var(--fig-green);stroke-width:2.0;fill:none"/>
+  <path d="M627.5 175.0 L635.5 170.6 L635.5 179.4 Z" style="fill:var(--fig-green);stroke:none"/>
+  <line x1="618.1" y1="175.0" x2="613.0" y2="175.0" style="stroke:var(--fig-green);stroke-width:1.6;fill:none"/>
+  <path d="M608.2 175.0 L614.2 171.7 L614.2 178.3 Z" style="fill:var(--fig-green);stroke:none"/>
+  <line x1="650.1" y1="109.9" x2="635.1" y2="124.9" style="stroke:var(--fig-green);stroke-width:2.0;fill:none"/>
+  <path d="M630.5 129.5 L633.1 120.7 L639.3 126.9 Z" style="fill:var(--fig-green);stroke:none"/>
+  <line x1="627.9" y1="132.1" x2="619.6" y2="140.4" style="stroke:var(--fig-green);stroke-width:2.0;fill:none"/>
+  <path d="M615.1 144.9 L617.6 136.2 L623.8 142.4 Z" style="fill:var(--fig-green);stroke:none"/>
+  <line x1="608.4" y1="151.6" x2="604.8" y2="155.2" style="stroke:var(--fig-green);stroke-width:1.6;fill:none"/>
+  <path d="M601.4 158.6 L603.3 152.0 L608.0 156.7 Z" style="fill:var(--fig-green);stroke:none"/>
+  <line x1="585.0" y1="83.0" x2="585.0" y2="104.2" style="stroke:var(--fig-green);stroke-width:2.0;fill:none"/>
+  <path d="M585.0 110.6 L580.6 102.6 L589.4 102.6 Z" style="fill:var(--fig-green);stroke:none"/>
+  <line x1="585.0" y1="114.3" x2="585.0" y2="126.1" style="stroke:var(--fig-green);stroke-width:2.0;fill:none"/>
+  <path d="M585.0 132.5 L580.6 124.5 L589.4 124.5 Z" style="fill:var(--fig-green);stroke:none"/>
+  <line x1="585.0" y1="141.9" x2="585.0" y2="147.0" style="stroke:var(--fig-green);stroke-width:1.6;fill:none"/>
+  <path d="M585.0 151.8 L581.7 145.8 L588.3 145.8 Z" style="fill:var(--fig-green);stroke:none"/>
+  <line x1="519.9" y1="109.9" x2="534.9" y2="124.9" style="stroke:var(--fig-green);stroke-width:2.0;fill:none"/>
+  <path d="M539.5 129.5 L530.7 126.9 L536.9 120.7 Z" style="fill:var(--fig-green);stroke:none"/>
+  <line x1="542.1" y1="132.1" x2="550.4" y2="140.4" style="stroke:var(--fig-green);stroke-width:2.0;fill:none"/>
+  <path d="M554.9 144.9 L546.2 142.4 L552.4 136.2 Z" style="fill:var(--fig-green);stroke:none"/>
+  <line x1="561.6" y1="151.6" x2="565.2" y2="155.2" style="stroke:var(--fig-green);stroke-width:1.6;fill:none"/>
+  <path d="M568.6 158.6 L562.0 156.7 L566.7 152.0 Z" style="fill:var(--fig-green);stroke:none"/>
+  <line x1="493.0" y1="175.0" x2="514.2" y2="175.0" style="stroke:var(--fig-green);stroke-width:2.0;fill:none"/>
+  <path d="M520.6 175.0 L512.6 179.4 L512.6 170.6 Z" style="fill:var(--fig-green);stroke:none"/>
+  <line x1="524.3" y1="175.0" x2="536.1" y2="175.0" style="stroke:var(--fig-green);stroke-width:2.0;fill:none"/>
+  <path d="M542.5 175.0 L534.5 179.4 L534.5 170.6 Z" style="fill:var(--fig-green);stroke:none"/>
+  <line x1="551.9" y1="175.0" x2="557.0" y2="175.0" style="stroke:var(--fig-green);stroke-width:1.6;fill:none"/>
+  <path d="M561.8 175.0 L555.8 178.3 L555.8 171.7 Z" style="fill:var(--fig-green);stroke:none"/>
+  <line x1="519.9" y1="240.1" x2="534.9" y2="225.1" style="stroke:var(--fig-green);stroke-width:2.0;fill:none"/>
+  <path d="M539.5 220.5 L536.9 229.3 L530.7 223.1 Z" style="fill:var(--fig-green);stroke:none"/>
+  <line x1="542.1" y1="217.9" x2="550.4" y2="209.6" style="stroke:var(--fig-green);stroke-width:2.0;fill:none"/>
+  <path d="M554.9 205.1 L552.4 213.8 L546.2 207.6 Z" style="fill:var(--fig-green);stroke:none"/>
+  <line x1="561.6" y1="198.4" x2="565.2" y2="194.8" style="stroke:var(--fig-green);stroke-width:1.6;fill:none"/>
+  <path d="M568.6 191.4 L566.7 198.0 L562.0 193.3 Z" style="fill:var(--fig-green);stroke:none"/>
+  <line x1="585.0" y1="267.0" x2="585.0" y2="245.8" style="stroke:var(--fig-green);stroke-width:2.0;fill:none"/>
+  <path d="M585.0 239.4 L589.4 247.4 L580.6 247.4 Z" style="fill:var(--fig-green);stroke:none"/>
+  <line x1="585.0" y1="235.7" x2="585.0" y2="223.9" style="stroke:var(--fig-green);stroke-width:2.0;fill:none"/>
+  <path d="M585.0 217.5 L589.4 225.5 L580.6 225.5 Z" style="fill:var(--fig-green);stroke:none"/>
+  <line x1="585.0" y1="208.1" x2="585.0" y2="203.0" style="stroke:var(--fig-green);stroke-width:1.6;fill:none"/>
+  <path d="M585.0 198.2 L588.3 204.2 L581.7 204.2 Z" style="fill:var(--fig-green);stroke:none"/>
+  <line x1="650.1" y1="240.1" x2="635.1" y2="225.1" style="stroke:var(--fig-green);stroke-width:2.0;fill:none"/>
+  <path d="M630.5 220.5 L639.3 223.1 L633.1 229.3 Z" style="fill:var(--fig-green);stroke:none"/>
+  <line x1="627.9" y1="217.9" x2="619.6" y2="209.6" style="stroke:var(--fig-green);stroke-width:2.0;fill:none"/>
+  <path d="M615.1 205.1 L623.8 207.6 L617.6 213.8 Z" style="fill:var(--fig-green);stroke:none"/>
+  <line x1="608.4" y1="198.4" x2="604.8" y2="194.8" style="stroke:var(--fig-green);stroke-width:1.6;fill:none"/>
+  <path d="M601.4 191.4 L608.0 193.3 L603.3 198.0 Z" style="fill:var(--fig-green);stroke:none"/>
+  <circle cx="585.0" cy="175.0" r="8.0" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.6"/>
+  <circle cx="585.0" cy="175.0" r="2.2" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0"/>
+  <text x="573.0" y="163.0" text-anchor="end" class="e7wire-poynting-s"><tspan class="e7wire-poynting-i">I</tspan></text>
+  <circle cx="613.2" cy="107.0" r="5.0" style="fill:var(--fig-paper);stroke:var(--fig-red);stroke-width:1.3"/>
+  <circle cx="613.2" cy="107.0" r="1.6" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:0"/>
+  <circle cx="517.0" cy="146.8" r="5.0" style="fill:var(--fig-paper);stroke:var(--fig-red);stroke-width:1.3"/>
+  <circle cx="517.0" cy="146.8" r="1.6" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:0"/>
+  <circle cx="556.8" cy="243.0" r="5.0" style="fill:var(--fig-paper);stroke:var(--fig-red);stroke-width:1.3"/>
+  <circle cx="556.8" cy="243.0" r="1.6" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:0"/>
+  <circle cx="653.0" cy="203.2" r="5.0" style="fill:var(--fig-paper);stroke:var(--fig-red);stroke-width:1.3"/>
+  <circle cx="653.0" cy="203.2" r="1.6" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:0"/>
+  <circle cx="585.0" cy="175.0" r="112.0" style="fill:none;stroke:var(--fig-blue);stroke-width:1.6"/>
+  <path d="M664.2 95.8 L676.3 99.3 L667.7 107.9 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <path d="M505.8 254.2 L493.7 250.7 L502.3 242.1 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <text x="671.6" y="86.4" class="e7wire-poynting-b" style="fill:var(--fig-blue)"><tspan class="e7wire-poynting-v">B</tspan></text>
+  <text x="585.0" y="330.0" text-anchor="middle" class="e7wire-poynting-h">끝에서 본 단면(전류 ⊙, <tspan class="e7wire-poynting-v">E</tspan> ⊙)</text>
+  <text x="585.0" y="352.0" text-anchor="middle" class="e7wire-poynting-m">초록: 단면 안의 <tspan class="e7wire-poynting-v">S</tspan>, 크기 ∝ <tspan class="e7wire-poynting-i">s</tspan></text>
+</svg>

@@ -108,7 +108,7 @@
   <text x="72" y="100.5" text-anchor="end" class="e8rag-s">0.8</text>
   <line x1="75" y1="30" x2="80" y2="30" class="e8rag-tk"/>
   <text x="72" y="34.5" text-anchor="end" class="e8rag-s">1.0</text>
-  <text x="380" y="396" text-anchor="middle" class="e8rag-t">입사각 <tspan font-style="italic">θ</tspan><tspan font-size="11" baseline-shift="sub">I</tspan> (°)</text>
+  <text x="380" y="396" text-anchor="middle" class="e8rag-t">입사각 <tspan font-style="italic">θ</tspan><tspan font-size="11" dy="4">I</tspan><tspan dy="-4">&#8203;</tspan> (°)</text>
   <text x="36" y="195" text-anchor="middle" transform="rotate(-90 36 195)" class="e8rag-t">반사율</text>
   <path d="M80 346.8 L121.6 346.6 L161.8 346 L199.8 344.9 L235.3 343.5 L267.7 341.8 L297.5 339.6 L325.1 337 L350.5 334 L373.9 330.6 L395.5 326.8 L415.9 322.4 L434.9 317.5 L452.9 312 L469.7 306 L485.7 299.2 L500.7 291.8 L515.5 283.4 L529.7 274.1 L543.1 264 L556.2 252.9 L568.6 240.8 L580.6 227.6 L592 213.4 L603 198.2 L613.6 181.9 L624 164.1 L634 145.2 L643.6 125.2 L653 103.7 L662.2 80.7 L671.2 56.1 L680 30" class="e8rag-red"/>
   <path d="M80 346.8 L150.8 347.4 L221.2 349.2 L290.7 352.2 L412.3 358.9 L439.3 359.8 L461.5 360 L476.9 359.6 L490.9 358.7 L503.7 357.2 L515.5 355.3 L526.5 352.8 L536.9 349.7 L546.6 346 L555.8 341.6 L567.2 334.8 L578 326.6 L588.2 316.8 L597.6 305.8 L606.4 293.4 L614.8 279.3 L622.8 263.4 L630.4 245.7 L637.6 226.2 L644.6 204.4 L651.2 180.7 L657.4 155.4 L663.4 127.6 L669.2 97.3 L674.8 64.3 L680 30" class="e8rag-blued"/>
@@ -117,47 +117,47 @@
   <circle cx="613.3" cy="182.3" r="4" class="e8rag-fred"/>
   <circle cx="380" cy="357.2" r="4" class="e8rag-fblue"/>
   <circle cx="613.3" cy="281.9" r="4" class="e8rag-fblue"/>
-  <text x="605.3" y="174.3" text-anchor="end" class="e8rag-tred"><tspan font-style="italic">R</tspan><tspan font-size="11" baseline-shift="sub">s</tspan> = 0.539</text>
-  <text x="621.3" y="299.9" class="e8rag-tblue"><tspan font-style="italic">R</tspan><tspan font-size="11" baseline-shift="sub">p</tspan> = 0.237</text>
+  <text x="605.3" y="174.3" text-anchor="end" class="e8rag-tred"><tspan font-style="italic">R</tspan><tspan font-size="11" dy="4">s</tspan><tspan dy="-4">&#8203;</tspan> = 0.539</text>
+  <text x="621.3" y="299.9" class="e8rag-tblue"><tspan font-style="italic">R</tspan><tspan font-size="11" dy="4">p</tspan><tspan dy="-4">&#8203;</tspan> = 0.237</text>
   <text x="673.3" y="48" text-anchor="end" class="e8rag-s">→ 1</text>
   <line x1="455.4" y1="221.4" x2="455.4" y2="353.4" class="e8rag-dash"/>
   <path d="M455.4 358 L451.5 348.8 L459.3 348.8 Z" class="e8rag-fink"/>
-  <text x="455.4" y="214.8" text-anchor="middle" class="e8rag-t"><tspan font-style="italic">θ</tspan><tspan font-size="11" baseline-shift="sub">B</tspan> = 56.3°</text>
-  <text x="463.4" y="303.2" class="e8rag-tred"><tspan font-style="italic">R</tspan><tspan font-size="11" baseline-shift="sub">s</tspan> = 0.148</text>
-  <line x1="106.7" y1="53.1" x2="140.7" y2="53.1" class="e8rag-red"/>
-  <text x="148.7" y="58.1" class="e8rag-t"><tspan font-style="italic">R</tspan><tspan font-size="11" baseline-shift="sub">s</tspan> = |<tspan font-style="italic">r</tspan><tspan font-size="11" baseline-shift="sub">s</tspan>|²</text>
-  <line x1="106.7" y1="77.1" x2="140.7" y2="77.1" class="e8rag-blued"/>
-  <text x="148.7" y="82.1" class="e8rag-t"><tspan font-style="italic">R</tspan><tspan font-size="11" baseline-shift="sub">p</tspan> = |<tspan font-style="italic">r</tspan><tspan font-size="11" baseline-shift="sub">p</tspan>|²</text>
-  <text x="106.7" y="107.1" class="e8rag-s">공기(<tspan font-style="italic">n</tspan> = 1) → 유리(<tspan font-style="italic">n</tspan> = 1.50)</text>
-  <rect x="272" y="30" width="292" height="202" class="e8rag-panel"/>
-  <line x1="318" y1="192" x2="548" y2="192" class="e8rag-grid"/>
-  <line x1="318" y1="122" x2="548" y2="122" class="e8rag-grid"/>
-  <line x1="318" y1="52" x2="548" y2="52" class="e8rag-grid"/>
-  <path d="M318 52 L318 192 L548 192" class="e8rag-ax"/>
-  <line x1="318" y1="192" x2="318" y2="197" class="e8rag-tk"/>
-  <text x="318" y="211" text-anchor="middle" class="e8rag-s">0</text>
-  <line x1="394.7" y1="192" x2="394.7" y2="197" class="e8rag-tk"/>
-  <text x="394.7" y="211" text-anchor="middle" class="e8rag-s">30</text>
-  <line x1="471.3" y1="192" x2="471.3" y2="197" class="e8rag-tk"/>
-  <text x="471.3" y="211" text-anchor="middle" class="e8rag-s">60</text>
-  <line x1="548" y1="192" x2="548" y2="197" class="e8rag-tk"/>
-  <text x="548" y="211" text-anchor="middle" class="e8rag-s">90</text>
-  <line x1="313" y1="192" x2="318" y2="192" class="e8rag-tk"/>
-  <text x="310" y="196.5" text-anchor="end" class="e8rag-s">0.0</text>
-  <line x1="313" y1="122" x2="318" y2="122" class="e8rag-tk"/>
-  <text x="310" y="126.5" text-anchor="end" class="e8rag-s">0.1</text>
-  <line x1="313" y1="52" x2="318" y2="52" class="e8rag-tk"/>
-  <text x="310" y="56.5" text-anchor="end" class="e8rag-s">0.2</text>
-  <path d="M318 164 L329 163.8 L339.9 163.2 L350.4 162.1 L360.6 160.7 L370.2 158.8 L379.3 156.6 L387.9 154 L396.1 151 L403.7 147.6 L410.9 143.9 L417.7 139.7 L424.2 135.1 L430.4 130 L436.2 124.5 L441.8 118.4 L447.1 111.9 L452.1 104.8 L457 97.1 L461.7 88.8 L466.2 79.8 L470.6 70.1 L474.8 59.9 L482.7 37.1 L490.1 11 L497 -18.2 L503.5 -51 L509.7 -87.5" class="e8rag-red"/>
-  <path d="M318 164 L332.3 164.4 L346.6 165.4 L360.9 167.2 L375.1 169.7 L397.1 175 L439.2 188 L447.1 190 L453.8 191.3 L460.6 192 L466.6 191.7 L472.1 190.5 L477.1 188.3 L480.8 185.9 L484.3 182.7 L487.6 178.9 L490.8 174.3 L493.8 169 L496.6 162.9 L499.4 155.9 L502 148.1 L506.9 130 L511.4 108.2 L515.6 82.4 L519.6 52" class="e8rag-blued"/>
-  <circle cx="318" cy="164" r="3.5" class="e8rag-fink"/>
-  <circle cx="433" cy="127.6" r="3.5" class="e8rag-fred"/>
-  <circle cx="433" cy="186.1" r="3.5" class="e8rag-fblue"/>
-  <circle cx="461.9" cy="88.5" r="3.5" class="e8rag-fred"/>
-  <circle cx="461.9" cy="192" r="3.5" class="e8rag-fblue"/>
-  <text x="326.6" y="157" class="e8rag-s">0.040</text>
-  <text x="428" y="119.6" text-anchor="middle" class="e8rag-tred">0.092</text>
-  <text x="431" y="179.1" text-anchor="end" class="e8rag-tblue">0.0085</text>
-  <text x="465.9" y="185" class="e8rag-tblue"><tspan font-style="italic">θ</tspan><tspan font-size="11" baseline-shift="sub">B</tspan></text>
-  <text x="433" y="46" text-anchor="middle" class="e8rag-s">세로축 0~0.2 확대</text>
+  <text x="455.4" y="214.8" text-anchor="middle" class="e8rag-t"><tspan font-style="italic">θ</tspan><tspan font-size="11" dy="4">B</tspan><tspan dy="-4">&#8203;</tspan> = 56.3°</text>
+  <text x="447.4" y="303.2" text-anchor="end" class="e8rag-tred"><tspan font-style="italic">R</tspan><tspan font-size="11" dy="4">s</tspan><tspan dy="-4">&#8203;</tspan> = 0.148</text>
+  <line x1="100" y1="237.9" x2="134" y2="237.9" class="e8rag-red"/>
+  <text x="142" y="242.9" class="e8rag-t"><tspan font-style="italic">R</tspan><tspan font-size="11" dy="4">s</tspan><tspan dy="-4">&#8203;</tspan> = |<tspan font-style="italic">r</tspan><tspan font-size="11" dy="4">s</tspan><tspan dy="-4">&#8203;</tspan>|²</text>
+  <line x1="100" y1="261.9" x2="134" y2="261.9" class="e8rag-blued"/>
+  <text x="142" y="266.9" class="e8rag-t"><tspan font-style="italic">R</tspan><tspan font-size="11" dy="4">p</tspan><tspan dy="-4">&#8203;</tspan> = |<tspan font-style="italic">r</tspan><tspan font-size="11" dy="4">p</tspan><tspan dy="-4">&#8203;</tspan>|²</text>
+  <text x="100" y="291.9" class="e8rag-s">공기(<tspan font-style="italic">n</tspan> = 1) → 유리(<tspan font-style="italic">n</tspan> = 1.50)</text>
+  <rect x="104" y="34" width="302" height="190" class="e8rag-panel"/>
+  <line x1="150" y1="184" x2="390" y2="184" class="e8rag-grid"/>
+  <line x1="150" y1="120" x2="390" y2="120" class="e8rag-grid"/>
+  <line x1="150" y1="56" x2="390" y2="56" class="e8rag-grid"/>
+  <path d="M150 56 L150 184 L390 184" class="e8rag-ax"/>
+  <line x1="150" y1="184" x2="150" y2="189" class="e8rag-tk"/>
+  <text x="150" y="203" text-anchor="middle" class="e8rag-s">0</text>
+  <line x1="230" y1="184" x2="230" y2="189" class="e8rag-tk"/>
+  <text x="230" y="203" text-anchor="middle" class="e8rag-s">30</text>
+  <line x1="310" y1="184" x2="310" y2="189" class="e8rag-tk"/>
+  <text x="310" y="203" text-anchor="middle" class="e8rag-s">60</text>
+  <line x1="390" y1="184" x2="390" y2="189" class="e8rag-tk"/>
+  <text x="390" y="203" text-anchor="middle" class="e8rag-s">90</text>
+  <line x1="145" y1="184" x2="150" y2="184" class="e8rag-tk"/>
+  <text x="142" y="188.5" text-anchor="end" class="e8rag-s">0.0</text>
+  <line x1="145" y1="120" x2="150" y2="120" class="e8rag-tk"/>
+  <text x="142" y="124.5" text-anchor="end" class="e8rag-s">0.1</text>
+  <line x1="145" y1="56" x2="150" y2="56" class="e8rag-tk"/>
+  <text x="142" y="60.5" text-anchor="end" class="e8rag-s">0.2</text>
+  <path d="M150 158.4 L166.3 158 L182.2 156.8 L197.1 154.9 L211.1 152.3 L223.9 149 L235.7 144.9 L246.7 140.1 L256.8 134.6 L266 128.2 L274.7 121 L282.8 112.9 L290.4 103.8 L297.5 93.6 L304.2 82.3 L310.5 69.9 L316.5 56.2" class="e8rag-red"/>
+  <path d="M150 158.4 L165 158.7 L179.8 159.7 L194.7 161.3 L209.5 163.6 L232.5 168.4 L276.5 180.3 L284.8 182.2 L291.7 183.4 L298.8 184 L305.1 183.7 L310.8 182.6 L316 180.7 L319.9 178.4 L323.6 175.5 L327 172 L330.3 167.8 L333.4 162.9 L336.4 157.4 L339.3 151 L342 143.9 L347.1 127.3 L351.8 107.4 L356.2 83.8 L360.4 56" class="e8rag-blued"/>
+  <circle cx="150" cy="158.4" r="3.5" class="e8rag-fink"/>
+  <circle cx="270" cy="125.1" r="3.5" class="e8rag-fred"/>
+  <circle cx="270" cy="178.6" r="3.5" class="e8rag-fblue"/>
+  <circle cx="300.2" cy="89.3" r="3.5" class="e8rag-fred"/>
+  <circle cx="300.2" cy="184" r="3.5" class="e8rag-fblue"/>
+  <text x="158.7" y="151.4" class="e8rag-s">0.040</text>
+  <text x="265" y="117.1" text-anchor="middle" class="e8rag-tred">0.092</text>
+  <text x="268" y="171.6" text-anchor="end" class="e8rag-tblue">0.0085</text>
+  <text x="302.2" y="176" text-anchor="middle" class="e8rag-tblue"><tspan font-style="italic">θ</tspan><tspan font-size="11" dy="4">B</tspan><tspan dy="-4">&#8203;</tspan></text>
+  <text x="270" y="50" text-anchor="middle" class="e8rag-s">세로축 0~0.2 확대</text>
 </svg>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 350" role="img" aria-labelledby="t-emag-3-electron-cloud-model d-emag-3-electron-cloud-model">
+  <title id="t-emag-3-electron-cloud-model">그림 전자기학 3-1 균일한 전자구름 모형</title>
+  <desc id="d-emag-3-electron-cloud-model">왼쪽: 장이 없으면 반지름 a 인 전자구름(−q)의 중심에 핵(+q)이 있다. 오른쪽: 오른쪽을 향하는 장 E 를 걸면 핵은 구름 중심에서 d 만큼 오른쪽으로 어긋나 멈춘다. 핵에는 장이 주는 힘 qE(오른쪽)와 구름이 중심 쪽으로 끄는 힘(왼쪽)이 같은 크기로 작용하고, 쌍극자 모멘트 p = qd 는 오른쪽을 향한다. d 는 실제보다 크게 그린 모식도이다.</desc>
+  <style>
+    .e3ec-ax{fill:none;stroke:var(--fig-ink);stroke-width:1.3}
+    .e3ec-tk{fill:none;stroke:var(--fig-ink);stroke-width:1}
+    .e3ec-gr{fill:none;stroke:var(--fig-line);stroke-width:0.7;stroke-dasharray:2 4}
+    .e3ec-t{font-size:13px;fill:var(--fig-ink)}
+    .e3ec-tb{font-size:14px;fill:var(--fig-ink);font-weight:600}
+    .e3ec-m{font-size:13px;fill:var(--fig-muted)}
+    .e3ec-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .e3ec-blue{fill:var(--fig-blue)} .e3ec-red{fill:var(--fig-red)} .e3ec-green{fill:var(--fig-green)}
+    .e3ec-amber{fill:var(--fig-amber)} .e3ec-violet{fill:var(--fig-violet)} .e3ec-teal{fill:var(--fig-teal)}
+    .e3ec-ink{fill:var(--fig-ink)} .e3ec-mut{fill:var(--fig-muted)}
+    .e3ec-L{font-size:15px;fill:var(--fig-ink)}
+    .e3ec-Lb{font-size:15px;fill:var(--fig-ink);font-weight:700}
+    .e3ec-Lm{font-size:14px;fill:var(--fig-muted)}
+    .e3ec-Lr{font-size:15px;fill:var(--fig-red)}
+    .e3ec-Lbl{font-size:15px;fill:var(--fig-blue)}
+    .e3ec-Lg{font-size:15px;fill:var(--fig-green)}
+    .e3ec-La{font-size:15px;fill:var(--fig-amber)}
+    .e3ec-Lv{font-size:15px;fill:var(--fig-violet)}
+    .e3ec-Lt{font-size:15px;fill:var(--fig-teal)}
+    .e3ec-pm{font-size:16px;font-weight:700}
+  </style>
+  <line x1="360.0" y1="20.0" x2="360.0" y2="330.0" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:4 4;fill:none"/>
+  <text x="180.0" y="34.0" text-anchor="middle" class="e3ec-Lb">장이 없을 때</text>
+  <text x="540.0" y="34.0" text-anchor="middle" class="e3ec-Lb">오른쪽을 향하는 장을 걸었을 때</text>
+  <circle cx="180.0" cy="180.0" r="95" style="fill:var(--fig-line);fill-opacity:0.45;stroke:var(--fig-muted);stroke-width:1.5"/>
+  <circle cx="180.0" cy="180.0" r="7" style="fill:var(--fig-red);stroke:var(--fig-paper);stroke-width:1.5"/>
+  <text x="192.0" y="170.0" class="e3ec-Lr e3ec-halo">핵 +<tspan style="font-style:italic">q</tspan></text>
+  <line x1="184.6" y1="187.2" x2="253.2" y2="235.3" style="stroke:var(--fig-ink);stroke-width:1.2;fill:none"/>
+  <path d="M257.8 238.5 L251.0 236.9 L254.0 232.6 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <path d="M180.0 184.0 L186.8 185.6 L183.8 189.9 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <text x="218.9" y="211.2" text-anchor="middle" class="e3ec-L e3ec-halo"></text>
+  <text x="216.0" y="230.0" text-anchor="middle" class="e3ec-L e3ec-halo"><tspan style="font-style:italic">a</tspan></text>
+  <text x="180.0" y="301.0" text-anchor="middle" class="e3ec-L">전자구름 −<tspan style="font-style:italic">q</tspan> (고르게 퍼짐)</text>
+  <circle cx="575.0" cy="180.0" r="95" style="fill:var(--fig-line);fill-opacity:0.45;stroke:var(--fig-muted);stroke-width:1.5"/>
+  <line x1="385.0" y1="110.0" x2="453.2" y2="110.0" style="stroke:var(--fig-teal);stroke-width:2.4;fill:none"/>
+  <path d="M462.0 110.0 L451.8 114.1 L451.8 105.9 Z" style="fill:var(--fig-teal);stroke:none"/>
+  <line x1="385.0" y1="180.0" x2="453.2" y2="180.0" style="stroke:var(--fig-teal);stroke-width:2.4;fill:none"/>
+  <path d="M462.0 180.0 L451.8 184.1 L451.8 175.9 Z" style="fill:var(--fig-teal);stroke:none"/>
+  <line x1="385.0" y1="250.0" x2="453.2" y2="250.0" style="stroke:var(--fig-teal);stroke-width:2.4;fill:none"/>
+  <path d="M462.0 250.0 L451.8 254.1 L451.8 245.9 Z" style="fill:var(--fig-teal);stroke:none"/>
+  <text x="423.0" y="96.0" text-anchor="middle" class="e3ec-Lt"><tspan style="font-weight:700">E</tspan></text>
+  <line x1="569.0" y1="174.0" x2="581.0" y2="186.0" style="stroke:var(--fig-ink);stroke-width:1.6;fill:none"/>
+  <line x1="569.0" y1="186.0" x2="581.0" y2="174.0" style="stroke:var(--fig-ink);stroke-width:1.6;fill:none"/>
+  <text x="571.0" y="232.0" text-anchor="middle" class="e3ec-Lm e3ec-halo">구름 중심</text>
+  <line x1="575.0" y1="189.0" x2="575.0" y2="216.0" style="stroke:var(--fig-muted);stroke-width:1;fill:none"/>
+  <line x1="605.0" y1="146.0" x2="658.2" y2="146.0" style="stroke:var(--fig-red);stroke-width:2.6;fill:none"/>
+  <path d="M667.0 146.0 L656.8 150.1 L656.8 141.9 Z" style="fill:var(--fig-red);stroke:none"/>
+  <line x1="605.0" y1="146.0" x2="551.8" y2="146.0" style="stroke:var(--fig-blue);stroke-width:2.6;fill:none"/>
+  <path d="M543.0 146.0 L553.2 141.9 L553.2 150.1 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <line x1="605.0" y1="146.0" x2="605.0" y2="174.0" style="stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:2 2;fill:none"/>
+  <text x="642.0" y="136.0" text-anchor="middle" class="e3ec-Lr e3ec-halo"><tspan style="font-style:italic">q</tspan><tspan style="font-weight:700">E</tspan></text>
+  <text x="568.0" y="116.0" text-anchor="middle" class="e3ec-Lbl e3ec-halo">구름이 끄는 힘</text>
+  <circle cx="605.0" cy="180.0" r="7" style="fill:var(--fig-red);stroke:var(--fig-paper);stroke-width:1.5"/>
+  <text x="617.0" y="198.0" class="e3ec-Lr e3ec-halo">핵 +<tspan style="font-style:italic">q</tspan></text>
+  <line x1="580.6" y1="208.0" x2="599.4" y2="208.0" style="stroke:var(--fig-ink);stroke-width:1.2;fill:none"/>
+  <path d="M605.0 208.0 L598.5 210.6 L598.5 205.4 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <path d="M575.0 208.0 L581.5 205.4 L581.5 210.6 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <text x="590.0" y="208.0" text-anchor="middle" class="e3ec-L e3ec-halo"></text>
+  <text x="592.0" y="203.0" text-anchor="middle" class="e3ec-L e3ec-halo"><tspan style="font-style:italic">d</tspan></text>
+  <line x1="545.0" y1="300.0" x2="635.4" y2="300.0" style="stroke:var(--fig-violet);stroke-width:3;fill:none"/>
+  <path d="M645.0 300.0 L633.9 304.5 L633.9 295.5 Z" style="fill:var(--fig-violet);stroke:none"/>
+  <text x="657.0" y="305.0" class="e3ec-Lv"><tspan style="font-weight:700">p</tspan> = <tspan style="font-style:italic">q</tspan><tspan style="font-weight:700">d</tspan></text>
+  <text x="545.0" y="324.0" class="e3ec-Lm">(−에서 +로)</text>
+  <text x="385.0" y="330.0" class="e3ec-Lm">모식도: <tspan style="font-style:italic">d</tspan> 를 크게 과장</text>
+</svg>

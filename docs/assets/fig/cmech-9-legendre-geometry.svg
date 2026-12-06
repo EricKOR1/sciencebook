@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t-cmech-9-legendre-geometry d-cmech-9-legendre-geometry">
+  <title id="t-cmech-9-legendre-geometry">그림 고전역학 9-1 르장드르 변환의 기하학: 접선의 절편이 −H(p)</title>
+  <desc id="d-cmech-9-legendre-geometry">왼쪽: 라그랑지안 𝓛(q̇) = ½q̇² − 0.5(m = 1, U = 0.5)의 아래로 볼록한 곡선과, q̇ = 1.2인 점의 접선(빨강, 기울기 p = 1.2). 접선은 세로축과 𝓛 = −1.22에서 만나며 이 절편이 −H(p) = −(0.72 + 0.5)이다. 오른쪽: 같은 계의 해밀토니안 H(p) = ½p² + 0.5, p = 1.2에서 H = 1.22.</desc>
+  <style>
+    .c9lg-t{font-size:15px;fill:var(--fig-ink)}
+    .c9lg-ts{font-size:14px;fill:var(--fig-ink)}
+    .c9lg-tb{font-size:16px;fill:var(--fig-ink);font-weight:600}
+    .c9lg-m{font-size:14px;fill:var(--fig-muted)}
+    .c9lg-it{font-style:italic}
+    .c9lg-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .c9lg-f-ink{fill:var(--fig-ink)}
+    .c9lg-f-muted{fill:var(--fig-muted)}
+    .c9lg-f-line{fill:var(--fig-line)}
+    .c9lg-f-paper{fill:var(--fig-paper)}
+    .c9lg-f-panel{fill:var(--fig-panel)}
+    .c9lg-f-accent{fill:var(--fig-accent)}
+    .c9lg-f-blue{fill:var(--fig-blue)}
+    .c9lg-f-red{fill:var(--fig-red)}
+    .c9lg-f-green{fill:var(--fig-green)}
+    .c9lg-f-amber{fill:var(--fig-amber)}
+    .c9lg-f-violet{fill:var(--fig-violet)}
+    .c9lg-f-teal{fill:var(--fig-teal)}
+    .c9lg-f-soft-blue{fill:var(--fig-soft-blue)}
+    .c9lg-f-soft-red{fill:var(--fig-soft-red)}
+    .c9lg-f-soft-green{fill:var(--fig-soft-green)}
+    .c9lg-f-soft-amber{fill:var(--fig-soft-amber)}
+    .c9lg-f-soft-violet{fill:var(--fig-soft-violet)}
+    .c9lg-f-soft-teal{fill:var(--fig-soft-teal)}
+  </style>
+  <line x1="78.0" y1="30.0" x2="78.0" y2="350.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="173.0" y1="30.0" x2="173.0" y2="350.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="363.0" y1="30.0" x2="363.0" y2="350.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="458.0" y1="30.0" x2="458.0" y2="350.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="78.0" y1="340.6" x2="458.0" y2="340.6" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="78.0" y1="293.5" x2="458.0" y2="293.5" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="78.0" y1="246.5" x2="458.0" y2="246.5" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="78.0" y1="152.4" x2="458.0" y2="152.4" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="78.0" y1="105.3" x2="458.0" y2="105.3" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="78.0" y1="58.2" x2="458.0" y2="58.2" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="78.0" y1="199.4" x2="458.0" y2="199.4" style="fill:none;stroke:var(--fig-muted);stroke-width:0.8"/>
+  <line x1="268.0" y1="30.0" x2="268.0" y2="350.0" style="fill:none;stroke:var(--fig-muted);stroke-width:0.8"/>
+  <rect x="78.0" y="30.0" width="380.0" height="320.0" rx="0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <line x1="78.0" y1="350.0" x2="78.0" y2="345.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="78.0" y="367.0" text-anchor="middle" class="c9lg-ts">−2</text>
+  <line x1="173.0" y1="350.0" x2="173.0" y2="345.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="173.0" y="367.0" text-anchor="middle" class="c9lg-ts">−1</text>
+  <line x1="268.0" y1="350.0" x2="268.0" y2="345.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="268.0" y="367.0" text-anchor="middle" class="c9lg-ts">0</text>
+  <line x1="363.0" y1="350.0" x2="363.0" y2="345.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="363.0" y="367.0" text-anchor="middle" class="c9lg-ts">1</text>
+  <line x1="458.0" y1="350.0" x2="458.0" y2="345.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="458.0" y="367.0" text-anchor="middle" class="c9lg-ts">2</text>
+  <line x1="78.0" y1="340.6" x2="83.0" y2="340.6" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="72.0" y="345.1" text-anchor="end" class="c9lg-ts">−1.5</text>
+  <line x1="78.0" y1="293.5" x2="83.0" y2="293.5" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="72.0" y="298.0" text-anchor="end" class="c9lg-ts">−1</text>
+  <line x1="78.0" y1="246.5" x2="83.0" y2="246.5" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="72.0" y="251.0" text-anchor="end" class="c9lg-ts">−0.5</text>
+  <line x1="78.0" y1="199.4" x2="83.0" y2="199.4" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="72.0" y="203.9" text-anchor="end" class="c9lg-ts">0</text>
+  <line x1="78.0" y1="152.4" x2="83.0" y2="152.4" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="72.0" y="156.9" text-anchor="end" class="c9lg-ts">0.5</text>
+  <line x1="78.0" y1="105.3" x2="83.0" y2="105.3" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="72.0" y="109.8" text-anchor="end" class="c9lg-ts">1</text>
+  <line x1="78.0" y1="58.2" x2="83.0" y2="58.2" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="72.0" y="62.7" text-anchor="end" class="c9lg-ts">1.5</text>
+  <text x="268.0" y="388.0" text-anchor="middle" class="c9lg-t">q̇</text>
+  <text x="28.0" y="190.0" text-anchor="middle" class="c9lg-t">𝓛</text>
+  <path d="M78.0 58.2 L79.9 62.0 L81.8 65.7 L83.7 69.4 L85.6 73.1 L87.5 76.7 L89.5 80.3 L91.4 83.8 L93.3 87.3 L95.2 90.7 L97.1 94.2 L99.0 97.6 L100.9 100.9 L102.8 104.2 L104.7 107.5 L106.6 110.7 L108.6 113.9 L110.5 117.1 L112.4 120.2 L114.3 123.3 L116.2 126.3 L118.1 129.3 L120.0 132.3 L121.9 135.2 L123.8 138.1 L125.7 140.9 L127.6 143.8 L129.6 146.5 L131.5 149.3 L133.4 152.0 L135.3 154.6 L137.2 157.3 L139.1 159.8 L141.0 162.4 L142.9 164.9 L144.8 167.4 L146.7 169.8 L148.7 172.2 L150.6 174.6 L152.5 176.9 L154.4 179.2 L156.3 181.4 L158.2 183.6 L160.1 185.8 L162.0 187.9 L163.9 190.0 L165.8 192.1 L167.7 194.1 L169.7 196.0 L171.6 198.0 L173.5 199.9 L175.4 201.7 L177.3 203.6 L179.2 205.4 L181.1 207.1 L183.0 208.8 L184.9 210.5 L186.8 212.1 L188.8 213.7 L190.7 215.3 L192.6 216.8 L194.5 218.3 L196.4 219.7 L198.3 221.1 L200.2 222.5 L202.1 223.8 L204.0 225.1 L205.9 226.4 L207.8 227.6 L209.8 228.8 L211.7 229.9 L213.6 231.0 L215.5 232.1 L217.4 233.1 L219.3 234.1 L221.2 235.1 L223.1 236.0 L225.0 236.8 L226.9 237.7 L228.9 238.5 L230.8 239.2 L232.7 240.0 L234.6 240.6 L236.5 241.3 L238.4 241.9 L240.3 242.5 L242.2 243.0 L244.1 243.5 L246.0 244.0 L247.9 244.4 L249.9 244.8 L251.8 245.1 L253.7 245.4 L255.6 245.7 L257.5 245.9 L259.4 246.1 L261.3 246.2 L263.2 246.4 L265.1 246.4 L267.0 246.5 L269.0 246.5 L270.9 246.4 L272.8 246.4 L274.7 246.2 L276.6 246.1 L278.5 245.9 L280.4 245.7 L282.3 245.4 L284.2 245.1 L286.1 244.8 L288.1 244.4 L290.0 244.0 L291.9 243.5 L293.8 243.0 L295.7 242.5 L297.6 241.9 L299.5 241.3 L301.4 240.6 L303.3 240.0 L305.2 239.2 L307.1 238.5 L309.1 237.7 L311.0 236.8 L312.9 236.0 L314.8 235.1 L316.7 234.1 L318.6 233.1 L320.5 232.1 L322.4 231.0 L324.3 229.9 L326.2 228.8 L328.2 227.6 L330.1 226.4 L332.0 225.1 L333.9 223.8 L335.8 222.5 L337.7 221.1 L339.6 219.7 L341.5 218.3 L343.4 216.8 L345.3 215.3 L347.2 213.7 L349.2 212.1 L351.1 210.5 L353.0 208.8 L354.9 207.1 L356.8 205.4 L358.7 203.6 L360.6 201.7 L362.5 199.9 L364.4 198.0 L366.3 196.0 L368.3 194.1 L370.2 192.1 L372.1 190.0 L374.0 187.9 L375.9 185.8 L377.8 183.6 L379.7 181.4 L381.6 179.2 L383.5 176.9 L385.4 174.6 L387.3 172.2 L389.3 169.8 L391.2 167.4 L393.1 164.9 L395.0 162.4 L396.9 159.8 L398.8 157.3 L400.7 154.6 L402.6 152.0 L404.5 149.3 L406.4 146.5 L408.4 143.8 L410.3 140.9 L412.2 138.1 L414.1 135.2 L416.0 132.3 L417.9 129.3 L419.8 126.3 L421.7 123.3 L423.6 120.2 L425.5 117.1 L427.4 113.9 L429.4 110.7 L431.3 107.5 L433.2 104.2 L435.1 100.9 L437.0 97.6 L438.9 94.2 L440.8 90.7 L442.7 87.3 L444.6 83.8 L446.5 80.3 L448.5 76.7 L450.4 73.1 L452.3 69.4 L454.2 65.7 L456.1 62.0 L458.0 58.2" style="fill:none;stroke:var(--fig-blue);stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round"/>
+  <text x="82.8" y="46.9" text-anchor="start" class="c9lg-t c9lg-f-blue c9lg-halo">𝓛(q̇) = ½q̇² − 0.5</text>
+  <path d="M244.2 342.5 L458.0 88.4" style="fill:none;stroke:var(--fig-red);stroke-width:2;stroke-linejoin:round;stroke-linecap:round"/>
+  <circle cx="382.0" cy="178.7" r="4.5" style="fill:var(--fig-red);stroke:none"/>
+  <circle cx="268.0" cy="314.2" r="4.5" style="fill:var(--fig-red);stroke:none"/>
+  <path d="M405.8 150.5 L443.8 150.5 L443.8 105.3" style="fill:none;stroke:var(--fig-red);stroke-width:1;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:3 3"/>
+  <text x="391.5" y="86.5" text-anchor="end" class="c9lg-ts c9lg-f-red c9lg-halo">기울기 p = 1.2</text>
+  <line x1="393.4" y1="91.2" x2="421.9" y2="147.5" style="fill:none;stroke:var(--fig-red);stroke-width:0.9"/>
+  <text x="378.0" y="166.7" text-anchor="end" class="c9lg-ts c9lg-halo">(1.2, 0.22)</text>
+  <text x="278.0" y="334.2" text-anchor="start" class="c9lg-ts c9lg-f-red c9lg-halo">절편 = −H(p) = −(0.72 + 0.5) = −1.22</text>
+  <line x1="582.5" y1="70.0" x2="582.5" y2="310.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="657.5" y1="70.0" x2="657.5" y2="310.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="545.0" y1="263.8" x2="695.0" y2="263.8" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="545.0" y1="217.7" x2="695.0" y2="217.7" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="545.0" y1="171.5" x2="695.0" y2="171.5" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="545.0" y1="125.4" x2="695.0" y2="125.4" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="545.0" y1="79.2" x2="695.0" y2="79.2" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="620.0" y1="70.0" x2="620.0" y2="310.0" style="fill:none;stroke:var(--fig-muted);stroke-width:0.8"/>
+  <rect x="545.0" y="70.0" width="150.0" height="240.0" rx="0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <line x1="545.0" y1="310.0" x2="545.0" y2="305.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="545.0" y="327.0" text-anchor="middle" class="c9lg-ts">−2</text>
+  <line x1="620.0" y1="310.0" x2="620.0" y2="305.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="620.0" y="327.0" text-anchor="middle" class="c9lg-ts">0</text>
+  <line x1="695.0" y1="310.0" x2="695.0" y2="305.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="695.0" y="327.0" text-anchor="middle" class="c9lg-ts">2</text>
+  <line x1="545.0" y1="310.0" x2="550.0" y2="310.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="539.0" y="314.5" text-anchor="end" class="c9lg-ts">0</text>
+  <line x1="545.0" y1="125.4" x2="550.0" y2="125.4" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="539.0" y="129.9" text-anchor="end" class="c9lg-ts">2</text>
+  <path d="M545.0 79.2 L546.3 85.4 L547.5 91.4 L548.8 97.4 L550.0 103.2 L551.3 109.0 L552.6 114.6 L553.8 120.1 L555.1 125.5 L556.3 130.9 L557.6 136.1 L558.9 141.2 L560.1 146.2 L561.4 151.1 L562.6 155.9 L563.9 160.6 L565.2 165.2 L566.4 169.7 L567.7 174.0 L568.9 178.3 L570.2 182.5 L571.5 186.6 L572.7 190.5 L574.0 194.4 L575.3 198.1 L576.5 201.8 L577.8 205.3 L579.0 208.8 L580.3 212.1 L581.6 215.3 L582.8 218.5 L584.1 221.5 L585.3 224.4 L586.6 227.2 L587.9 229.9 L589.1 232.5 L590.4 235.0 L591.6 237.4 L592.9 239.7 L594.2 241.9 L595.4 244.0 L596.7 246.0 L597.9 247.9 L599.2 249.6 L600.5 251.3 L601.7 252.9 L603.0 254.3 L604.2 255.7 L605.5 256.9 L606.8 258.1 L608.0 259.1 L609.3 260.1 L610.5 260.9 L611.8 261.6 L613.1 262.3 L614.3 262.8 L615.6 263.2 L616.8 263.5 L618.1 263.7 L619.4 263.8 L620.6 263.8 L621.9 263.7 L623.2 263.5 L624.4 263.2 L625.7 262.8 L626.9 262.3 L628.2 261.6 L629.5 260.9 L630.7 260.1 L632.0 259.1 L633.2 258.1 L634.5 256.9 L635.8 255.7 L637.0 254.3 L638.3 252.9 L639.5 251.3 L640.8 249.6 L642.1 247.9 L643.3 246.0 L644.6 244.0 L645.8 241.9 L647.1 239.7 L648.4 237.4 L649.6 235.0 L650.9 232.5 L652.1 229.9 L653.4 227.2 L654.7 224.4 L655.9 221.5 L657.2 218.5 L658.4 215.3 L659.7 212.1 L661.0 208.8 L662.2 205.3 L663.5 201.8 L664.7 198.1 L666.0 194.4 L667.3 190.5 L668.5 186.6 L669.8 182.5 L671.1 178.3 L672.3 174.0 L673.6 169.7 L674.8 165.2 L676.1 160.6 L677.4 155.9 L678.6 151.1 L679.9 146.2 L681.1 141.2 L682.4 136.1 L683.7 130.9 L684.9 125.5 L686.2 120.1 L687.4 114.6 L688.7 109.0 L690.0 103.2 L691.2 97.4 L692.5 91.4 L693.7 85.4 L695.0 79.2" style="fill:none;stroke:var(--fig-violet);stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round"/>
+  <circle cx="665.0" cy="197.4" r="4.5" style="fill:var(--fig-red);stroke:none"/>
+  <line x1="665.0" y1="197.4" x2="665.0" y2="310.0" style="fill:none;stroke:var(--fig-red);stroke-width:1;stroke-dasharray:3 3"/>
+  <line x1="665.0" y1="197.4" x2="545.0" y2="197.4" style="fill:none;stroke:var(--fig-red);stroke-width:1;stroke-dasharray:3 3"/>
+  <text x="620.0" y="58.0" text-anchor="middle" class="c9lg-t c9lg-f-violet">H(p) = ½p² + 0.5</text>
+  <text x="539.0" y="202.4" text-anchor="end" class="c9lg-ts c9lg-f-red">1.22</text>
+  <text x="620.0" y="348.0" text-anchor="middle" class="c9lg-t">p</text>
+  <text x="521.0" y="195.0" text-anchor="middle" class="c9lg-t">H</text>
+  <line x1="468.0" y1="230.0" x2="500.8" y2="230.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <path d="M508.0 230.0 L499.0 234.1 L499.0 225.9 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <text x="488.0" y="220.0" text-anchor="middle" class="c9lg-ts">변환</text>
+</svg>

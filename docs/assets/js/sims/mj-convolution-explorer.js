@@ -85,8 +85,8 @@ Sims.register('mj-convolution-explorer', {
       for (var n = 0; n <= N; n++) {
         var s = 0;
         for (var j = 0; j <= n; j++) {
-          var w = (j === 0 || j === n) ? 0.5 : 1;
-          s += w * hs[n - j] * xs[j];
+          var w = (j === 0 || j === n) ? 0.5 : 1, xj = (j === n && xs[j] === 0.5 && st.inp === 'pulse') ? 1 : xs[j];
+          s += w * hs[n - j] * xj;
         }
         ys[n] = s * DT;
       }
