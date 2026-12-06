@@ -56,7 +56,7 @@
       st.prot -= protG * dt;
       var protK = 4 * protOx;
       var fatKc = E - carbK - protK;
-      var fatG = fatKc / 9;
+      var fatG = u.ex14 ? E / 9 : fatKc / 9;          // 예제 14 (1): 지방이 하루 1800 kcal 를 모두 맡는다고 놓고 따로 센다(75일)
       st.fat += aF * dt;                               // 카일로마이크론 → 지방 조직
       st.fat -= fatG * dt;
       f.glyc = glyGlc; f.aaLiv = protG; f.gutF = aF;
@@ -75,7 +75,7 @@
           liv: st.liv / LIV0, mus: st.mus / MUS0, fat: Math.max(0, st.fat) / (u.fatKg * 1000), prot: Math.max(0, st.prot) / PROT0,
           protDay: protG * 24, f: f, tf: tf });
       }
-      if (st.prot <= 0 || st.fat <= 0) break;
+      if (st.prot <= 0 || (st.fat <= 0 && !u.ex14)) break;   // 예제 14 는 지방과 단백질의 날 수를 따로 구하므로 단백질이 바닥날 때까지 센다
     }
     return { out: out, endP: endP, endF: endF, tEnd: t / 24 };
   }
@@ -87,7 +87,8 @@
       + '뇌의 포도당 요구는 마지막 흡수가 끝난 뒤부터 G = 40 + 80·e^(−t/τ) g/일로 줄고(적응 없음: 120 g/일 고정) 나머지 뇌 에너지는 케톤체가 맡는다. 뇌의 포도당은 흡수된 포도당 → 간 글리코젠 → 글리세롤(하루 16 g) → 단백질(1 g → 포도당 0.58 g) 순서로 채우고, '
       + '하루 에너지 가운데 탄수화물·단백질이 채우지 못한 몫은 지방이 낸다(예제 14·탐구 활동 A 와 같은 식). 근육 글리코젠은 혈당에 쓰이지 않으므로(포도당 6-인산 가수 분해 효소 없음) 기아 중 그대로 둔다. '
       + '혈중 포도당·지방산·케톤체와 호르몬 수준은 흐름에서 정성적으로 정한 값이다. 1형 당뇨 모드(인슐린 0)는 근육·지방 조직이 포도당을 받지 못하고 간이 하루 150 g 의 포도당 신생 합성과 많은 케톤체 생성을 멈추지 않는다고 놓아, 신장 역치(약 10 mM) 위의 포도당과 케톤체가 함께 쌓이는 모습을 보인다. '
-      + '‘예제 14’ 사전 설정은 식사와 글리코젠을 빼고 예제의 조건 그대로 계산한다(단백질이 바닥나는 날 약 22일·97일).',
+      + '‘예제 14’ 사전 설정은 식사와 글리코젠을 빼고 예제의 조건 그대로, 지방(하루 1800 kcal 를 모두 맡을 때 75일)과 단백질(약 22일·97일, τ 를 10일로 옮기면 약 63일)이 바닥나는 날을 따로 계산한다. '
+      + '다른 설정에서는 단백질이 낸 에너지만큼 지방을 덜 쓰므로 지방이 75일보다 조금 더 버틴다.',
     init: function (api) {
       var u = { mealT: 0, carb: 100, fat: 30, prot: 30, fatKg: 15, tau: 3, t1d: false, ex14: false, days: 120 };
       var view = 40, cur = 0.25, R = null;
@@ -111,7 +112,7 @@
       var sF = api.slider({ id: 'mj-ffs-fat', label: '지방', min: 0, max: 120, step: 5, value: 30, format: function (v) { return v + ' g'; }, onInput: function (v) { u.fat = v; changed(); } });
       var sPr = api.slider({ id: 'mj-ffs-prot', label: '단백질', min: 0, max: 120, step: 5, value: 30, format: function (v) { return v + ' g'; }, onInput: function (v) { u.prot = v; changed(); } });
       var sFat = api.slider({ id: 'mj-ffs-fatkg', label: '처음 체지방', min: 5, max: 40, step: 1, value: 15, format: function (v) { return v + ' kg'; }, onInput: function (v) { u.fatKg = v; changed(); } });
-      var sTau = api.slider({ id: 'mj-ffs-tau', label: '케톤체 적응 시간 상수 τ', min: 0, max: 20, step: 0.5, value: 3, format: function (v) { return u.tau === null ? '적응 없음' : (v === 0 ? '0 (처음부터 적응)' : v + ' 일'); }, onInput: function (v) { if (u.tau !== null) u.tau = v; changed(); } });
+      var sTau = api.slider({ id: 'mj-ffs-tau', label: '케톤체 적응 시간 상수 τ', min: 0, max: 20, step: 0.5, value: 3, format: function (v) { return u.tau === null ? '적응 없음' : (v === 0 ? '0 (처음부터 적응)' : v + ' 일'); }, onInput: function (v) { if (u.tau !== null) u.tau = v; changed(undefined, true); } });
       var gT = api.group();
       var bNo = api.button('적응 없음(뇌 포도당 120 g 고정)', function (b) { u.tau = u.tau === null ? +sTau.value : null; b.setAttribute('aria-pressed', String(u.tau === null)); sTau.set(sTau.value); }, { toggle: true, pressed: false, parent: gT });
       var bT1 = api.button('1형 당뇨 모드(인슐린 0)', function (b) { u.t1d = !u.t1d; b.setAttribute('aria-pressed', String(u.t1d)); changed(); }, { toggle: true, pressed: false, parent: gT });
@@ -129,8 +130,8 @@
         cur = Math.min(view, i === 3 ? 1.5 : view === 2 ? 1 : 20); sCur.set(cur);
         u.ex14 = p.ex14; changed(i);
       }
-      function changed(i) {
-        if (i === undefined) u.ex14 = false;
+      function changed(i, keepEx) {   // keepEx: τ·적응 없음만 바꿀 때는 예제 14 조건(식사·글리코젠 없음)을 유지한다
+        if (i === undefined && !keepEx) u.ex14 = false;
         pb.forEach(function (b, j) { b.setAttribute('aria-pressed', String(i === j)); });
         R = simulate(u); draw();
       }
@@ -197,7 +198,7 @@
         ctx.globalAlpha = 1;
         line(F3, 'bK', T.figInk, 2, [5, 3]);
         xaxis(T, F3); cursor(T, F3);
-        var F4 = frame(T, x0, y0 + 3 * ph, w, ph, '⑤ 남은 저장량 (처음 = 100 %)', 1, [0, 0.5, 1], function (v) { return Math.round(v * 100) + '%'; }, [['간 글리코젠', T.figBlue], ['근육 글리코젠', T.figTeal], ['체지방', T.figAmber], ['근육 단백질', T.figRed]]);
+        var F4 = frame(T, x0, y0 + 3 * ph, w, ph, '④ 남은 저장량 (처음 = 100 %)', 1, [0, 0.5, 1], function (v) { return Math.round(v * 100) + '%'; }, [['간 글리코젠', T.figBlue], ['근육 글리코젠', T.figTeal], ['체지방', T.figAmber], ['근육 단백질', T.figRed]]);
         line(F4, 'liv', T.figBlue, 2.2); line(F4, 'mus', T.figTeal, 2, [5, 3]); line(F4, 'fat', T.figAmber, 2.2); line(F4, 'prot', T.figRed, 2.2);
         xaxis(T, F4); cursor(T, F4);
       }
@@ -270,7 +271,7 @@
         rT.set(fmtT(cur) + (o.tf / 24 > 0.05 ? ' (흡수 끝난 뒤 ' + fmtT(o.tf / 24) + ')' : ' (흡수 중)'));
         rB.set('포도당 ' + o.glc.toFixed(1) + ' · 지방산 ' + o.ffa.toFixed(1) + ' · 케톤체 ' + o.K.toFixed(1) + ' mM');
         rP.set(Math.round(o.protDay) + ' g/일 (오줌 질소 약 ' + (o.protDay / 6.25).toFixed(1) + ' g/일)');
-        rE.set('단백질 ' + (R.endP !== null ? R.endP.toFixed(1) + '일' : '120일 넘음') + ' · 지방 ' + (R.endF !== null ? R.endF.toFixed(1) + '일' : (R.endP !== null ? '—' : '120일 넘음')));
+        rE.set('단백질 ' + (R.endP !== null ? R.endP.toFixed(1) + '일' : (R.endF !== null ? '남음' : '120일 넘음')) + ' · 지방 ' + (R.endF !== null ? R.endF.toFixed(1) + '일' : (R.endP !== null ? '—' : '120일 넘음')));
       }
       var loop = api.loop(function (dt) {
         cur += dt * view / 12; if (cur >= view) { cur = view; loop.pause(); bPlay.textContent = '▶ 시점 재생'; }
