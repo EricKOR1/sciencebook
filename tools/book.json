@@ -63,13 +63,49 @@
     },
     {
       "id": "major", "name": "대학 전공 과정",
+      "areas": [
+        { "id": "common", "name": "공통 기초" },
+        { "id": "phys", "name": "물리학" },
+        { "id": "chem", "name": "화학" },
+        { "id": "bio", "name": "생명과학" },
+        { "id": "earthsci", "name": "지구과학" }
+      ],
       "parts": [
-        { "id": "umath", "name": "수학 도구", "short": "수학 도구", "dir": "대학_전공과정/수학_도구", "strand": "society" },
-        { "id": "pchem", "name": "물리화학", "short": "물리화학", "dir": "대학_전공과정/물리화학", "strand": "matter" },
-        { "id": "ochem", "name": "유기화학", "short": "유기화학", "dir": "대학_전공과정/유기화학", "strand": "matter" },
-        { "id": "ichem", "name": "무기화학", "short": "무기화학", "dir": "대학_전공과정/무기화학", "strand": "matter" },
-        { "id": "achem", "name": "분석화학", "short": "분석화학", "dir": "대학_전공과정/분석화학", "strand": "matter" },
-        { "id": "bchem", "name": "생화학", "short": "생화학", "dir": "대학_전공과정/생화학", "strand": "life" }
+        { "id": "umath", "area": "common", "name": "수학 도구", "short": "수학 도구", "dir": "대학_전공과정/수학_도구", "strand": "society" },
+
+        { "id": "cmech", "area": "phys", "draft": true, "name": "고전역학", "short": "고전역학", "dir": "대학_전공과정/고전역학", "strand": "energy" },
+        { "id": "emag", "area": "phys", "draft": true, "name": "전자기학", "short": "전자기학", "dir": "대학_전공과정/전자기학", "strand": "energy" },
+        { "id": "qmech", "area": "phys", "draft": true, "name": "양자역학", "short": "양자역학", "dir": "대학_전공과정/양자역학", "strand": "energy" },
+        { "id": "tstat", "area": "phys", "draft": true, "name": "열·통계물리학", "short": "열·통계물리학", "dir": "대학_전공과정/열_통계물리학", "strand": "energy" },
+        { "id": "optics", "area": "phys", "draft": true, "name": "광학", "short": "광학", "dir": "대학_전공과정/광학", "strand": "energy" },
+        { "id": "solid", "area": "phys", "draft": true, "name": "고체물리학", "short": "고체물리학", "dir": "대학_전공과정/고체물리학", "strand": "energy" },
+        { "id": "nucl", "area": "phys", "draft": true, "name": "핵·입자물리학", "short": "핵·입자물리학", "dir": "대학_전공과정/핵_입자물리학", "strand": "energy" },
+
+        { "id": "pchem", "area": "chem", "name": "물리화학", "short": "물리화학", "dir": "대학_전공과정/물리화학", "strand": "matter" },
+        { "id": "ochem", "area": "chem", "name": "유기화학", "short": "유기화학", "dir": "대학_전공과정/유기화학", "strand": "matter" },
+        { "id": "ichem", "area": "chem", "name": "무기화학", "short": "무기화학", "dir": "대학_전공과정/무기화학", "strand": "matter" },
+        { "id": "achem", "area": "chem", "name": "분석화학", "short": "분석화학", "dir": "대학_전공과정/분석화학", "strand": "matter" },
+        { "id": "bchem", "area": "chem", "name": "생화학", "short": "생화학", "dir": "대학_전공과정/생화학", "strand": "life" },
+
+        { "id": "cbio", "area": "bio", "draft": true, "name": "세포생물학", "short": "세포생물학", "dir": "대학_전공과정/세포생물학", "strand": "life" },
+        { "id": "mbio", "area": "bio", "draft": true, "name": "분자생물학", "short": "분자생물학", "dir": "대학_전공과정/분자생물학", "strand": "life" },
+        { "id": "genet", "area": "bio", "draft": true, "name": "유전학", "short": "유전학", "dir": "대학_전공과정/유전학", "strand": "life" },
+        { "id": "aphys", "area": "bio", "draft": true, "name": "동물생리학", "short": "동물생리학", "dir": "대학_전공과정/동물생리학", "strand": "life" },
+        { "id": "pphys", "area": "bio", "draft": true, "name": "식물생리학", "short": "식물생리학", "dir": "대학_전공과정/식물생리학", "strand": "life" },
+        { "id": "micro", "area": "bio", "draft": true, "name": "미생물학", "short": "미생물학", "dir": "대학_전공과정/미생물학", "strand": "life" },
+        { "id": "immun", "area": "bio", "draft": true, "name": "면역학", "short": "면역학", "dir": "대학_전공과정/면역학", "strand": "life" },
+        { "id": "devbio", "area": "bio", "draft": true, "name": "발생생물학", "short": "발생생물학", "dir": "대학_전공과정/발생생물학", "strand": "life" },
+        { "id": "ecol", "area": "bio", "draft": true, "name": "생태학", "short": "생태학", "dir": "대학_전공과정/생태학", "strand": "life" },
+        { "id": "evol", "area": "bio", "draft": true, "name": "진화생물학", "short": "진화생물학", "dir": "대학_전공과정/진화생물학", "strand": "life" },
+
+        { "id": "minpet", "area": "earthsci", "draft": true, "name": "광물·암석학", "short": "광물·암석학", "dir": "대학_전공과정/광물_암석학", "strand": "earth" },
+        { "id": "sgeo", "area": "earthsci", "draft": true, "name": "구조지질학", "short": "구조지질학", "dir": "대학_전공과정/구조지질학", "strand": "earth" },
+        { "id": "strat", "area": "earthsci", "draft": true, "name": "퇴적·층서학", "short": "퇴적·층서학", "dir": "대학_전공과정/퇴적_층서학", "strand": "earth" },
+        { "id": "geophys", "area": "earthsci", "draft": true, "name": "지구물리학", "short": "지구물리학", "dir": "대학_전공과정/지구물리학", "strand": "earth" },
+        { "id": "geochem", "area": "earthsci", "draft": true, "name": "지구화학", "short": "지구화학", "dir": "대학_전공과정/지구화학", "strand": "earth" },
+        { "id": "atmos", "area": "earthsci", "draft": true, "name": "대기과학", "short": "대기과학", "dir": "대학_전공과정/대기과학", "strand": "earth" },
+        { "id": "ocean", "area": "earthsci", "draft": true, "name": "해양학", "short": "해양학", "dir": "대학_전공과정/해양학", "strand": "earth" },
+        { "id": "astrop", "area": "earthsci", "draft": true, "name": "천문·천체물리학", "short": "천문·천체물리학", "dir": "대학_전공과정/천문_천체물리학", "strand": "earth" }
       ]
     }
   ],

@@ -326,6 +326,10 @@ const FINDERS = [
   ...(Object.keys(photos).length ? [{ id: 'credits', out: 'credits.html', title: '사진·삽화 출처' }] : []),
 ];
 const partLessons = (part) => lessons.filter((l) => l.part === part);
+// 영역이 정해진 단계(대학 전공 과정): 영역마다 [단원이 있는 과목, 아직 준비 중인 과목]
+const areaBlocks = (g) => g.areas.map((a) => ({ area: a,
+  parts: g.parts.filter((p) => p.area === a.id && partLessons(p).length),
+  upcoming: g.parts.filter((p) => p.area === a.id && !partLessons(p).length) })).filter((b) => b.parts.length || b.upcoming.length);
 // 과목 이름이 붙은 번호("일반물리학 3")는 그 과목 목록 안에서는 숫자만 보여 준다
 const shortLabel = (l) => (l.label.startsWith(l.part.name + ' ') ? l.label.slice(l.part.name.length + 1) : l.label);
 const navItem = (l, current) => `<li><a href="${l.out}" data-id="${l.id}"${l.id === current ? ' aria-current="page"' : ''}><span class="nav-id">${escapeHtml(shortLabel(l))}</span>${escapeHtml(l.title)}</a></li>`;
@@ -338,17 +342,24 @@ function navTree(current) {
     const parts = g.parts.filter((p) => partLessons(p).length);
     if (!parts.length) continue;
     s += `<p class="nav-group">${g.name}</p>`;
-    for (const p of parts) {
-      s += `<details class="nav-part"${cur && cur.part === p ? ' open' : ''}><summary>${p.name}<span class="nav-count">${partLessons(p).length}</span></summary>`;
+    const navPart = (p) => {
+      let t = `<details class="nav-part"${cur && cur.part === p ? ' open' : ''}><summary>${p.name}<span class="nav-count">${partLessons(p).length}</span></summary>`;
       const units = p.units || [{ name: '' }];
       for (const u of units) {
         const ls = partLessons(p).filter((l) => !p.units || l.unit === u);
         if (!ls.length) continue;
-        if (u.name) s += `<p class="nav-unit">${u.name}</p>`;
-        s += `<ul>${ls.map((l) => navItem(l, current)).join('')}</ul>`;
+        if (u.name) t += `<p class="nav-unit">${u.name}</p>`;
+        t += `<ul>${ls.map((l) => navItem(l, current)).join('')}</ul>`;
       }
-      s += '</details>';
-    }
+      return t + '</details>';
+    };
+    if (g.areas) {
+      // 영역(물리학·화학·…) 안에 세부 과목을 넣는다. 아직 단원이 없는 과목은 이름만 '준비 중'으로 보인다
+      for (const b of areaBlocks(g)) {
+        s += `<p class="nav-area">${b.area.name}</p>${b.parts.map(navPart).join('')}`;
+        if (b.upcoming.length) s += `<p class="nav-soon">준비 중: ${b.upcoming.map((p) => p.name).join(' · ')}</p>`;
+      }
+    } else for (const p of parts) s += navPart(p);
   }
   s += '<p class="nav-group">찾아보기</p><ul class="nav-extra">';
   for (const e of [...FINDERS, ...EXTRA]) s += `<li><a href="${e.out}"${e.id === current ? ' aria-current="page"' : ''}>${e.title}</a></li>`;
@@ -443,7 +454,7 @@ function coverBody() {
   const groups = CFG.groups.map((g) => {
     const parts = g.parts.filter((p) => partLessons(p).length);
     if (!parts.length) return '';
-    const cards = parts.map((p) => {
+    const card = (p) => {
       const units = p.units || [{ name: '' }];
       const inner = units.map((u) => {
         const ls = partLessons(p).filter((l) => !p.units || l.unit === u);
@@ -451,12 +462,27 @@ function coverBody() {
         return `${u.name ? `<p class="toc-unit">${u.name}</p>` : ''}<ol>${ls.map((l) => `<li><a href="${l.out}" data-id="${l.id}" data-where="${escapeHtml(where(l))}"><span class="nav-id">${escapeHtml(shortLabel(l))}</span><span>${escapeHtml(l.title)}</span></a></li>`).join('')}</ol>`;
       }).join('');
       return `<section class="toc-card" id="toc-${p.id}"><h3>${p.name}<span class="nav-count">${partLessons(p).length}단원</span></h3>${inner}</section>`;
-    }).join('');
-    return `<section class="toc-group" id="toc-${g.id}"><h2>${g.name}</h2><div class="toc-grid">${cards}</div></section>`;
+    };
+    if (g.areas) {
+      const blocks = areaBlocks(g).map((b) => {
+        const n = b.parts.reduce((t, p) => t + partLessons(p).length, 0);
+        const count = b.parts.length ? `${b.parts.length}과목 · ${n}단원` : '';
+        const soon = b.upcoming.length ? `<p class="toc-soon"><b>준비 중</b>${b.upcoming.map((p) => `<span>${p.name}</span>`).join('')}</p>` : '';
+        return `<div class="toc-area" id="toc-${g.id}-${b.area.id}"><p class="toc-area-name" role="heading" aria-level="3">${b.area.name}${count ? `<span class="nav-count">${count}</span>` : ''}</p>${b.parts.length ? `<div class="toc-grid">${b.parts.map(card).join('')}</div>` : ''}${soon}</div>`;
+      }).join('');
+      return `<section class="toc-group" id="toc-${g.id}"><h2>${g.name}</h2>${blocks}</section>`;
+    }
+    return `<section class="toc-group" id="toc-${g.id}"><h2>${g.name}</h2><div class="toc-grid">${parts.map(card).join('')}</div></section>`;
   }).join('');
   const jump = CFG.groups.map((g) => {
     const parts = g.parts.filter((p) => partLessons(p).length);
-    return parts.length ? `<div class="jump-row"><span class="jump-group">${g.name}</span>${parts.map((p) => `<a href="#toc-${p.id}">${p.name}</a>`).join('')}</div>` : '';
+    if (!parts.length) return '';
+    if (g.areas) return `<div class="jump-row"><span class="jump-group">${g.name}</span>${areaBlocks(g).map((b) => {
+      // 영역 이름은 그 영역의 첫 과목과 한 줄에 붙어 다닌다
+      const links = b.parts.length ? b.parts.map((p) => `<a href="#toc-${p.id}">${p.name}</a>`) : [`<a class="soon" href="#toc-${g.id}-${b.area.id}">준비 중</a>`];
+      return `<span class="jump-head"><span class="jump-area">${b.area.name}</span>${links[0]}</span>${links.slice(1).join('')}`;
+    }).join('')}</div>`;
+    return `<div class="jump-row"><span class="jump-group">${g.name}</span>${parts.map((p) => `<a href="#toc-${p.id}">${p.name}</a>`).join('')}</div>`;
   }).join('');
   const simCount = new Set(lessons.flatMap((l) => l.sims || [])).size;
   return `<section class="cover">

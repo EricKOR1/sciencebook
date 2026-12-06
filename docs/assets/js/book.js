@@ -636,6 +636,7 @@
           [].slice.call(d.querySelectorAll('li')).forEach(function (li) { var hit = !q || li.textContent.toLowerCase().indexOf(q) >= 0; li.hidden = !hit; if (hit) any = true; });
           d.hidden = !!q && !any; d.open = q ? any : wasOpen[i];
         });
+        [].slice.call(document.querySelectorAll('.nav-soon')).forEach(function (e) { e.hidden = !!q; });
       });
     }
     // 개념 연계 지도: 올리거나 한 번 누르면 연결된 단원 강조, 한 번 더 누르면 이동
