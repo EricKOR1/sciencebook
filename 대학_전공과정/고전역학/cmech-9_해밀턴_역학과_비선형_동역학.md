@@ -15,7 +15,7 @@
 
 **학습 목표**
 
-1. 라그랑지안 $L(q,\dot q,t)$에 르장드르 변환을 하여 해밀토니안 $H(q,p,t)$를 만들고, $H$가 보존되는 조건과 $H$가 역학적 에너지와 같아지는 조건을 구별할 수 있다.
+1. 라그랑지안 $\mathcal{L}(q,\dot q,t)$에 르장드르 변환을 하여 해밀토니안 $H(q,p,t)$를 만들고, $H$가 보존되는 조건과 $H$가 역학적 에너지와 같아지는 조건을 구별할 수 있다.
 2. 해밀턴의 정준 방정식을 유도하고, 진자·중심력·자기장 속 전하의 운동에 적용하여 위상 공간 궤적을 그릴 수 있다.
 3. 해밀턴 흐름의 발산이 0임을 보여 리우빌 정리를 유도하고, 감쇠가 있는 계에서 위상 공간 부피가 줄어드는 비율을 계산할 수 있다.
 4. 푸아송 괄호를 계산하여 보존량을 판별하고, 기본 괄호 $\{q,p\}=1$이 양자역학의 교환자 $[\hat x,\hat p]=i\hbar$로 이어지는 대응을 설명할 수 있다.
@@ -46,7 +46,7 @@
 
 ```mermaid
 flowchart LR
-    A["라그랑지안 L<br/>고전역학 3"] -->|"르장드르 변환"| B["해밀토니안 H"]
+    A["라그랑지안 ℒ<br/>고전역학 3"] -->|"르장드르 변환"| B["해밀토니안 H"]
     B --> C["정준 방정식<br/>위상 공간의 흐름"]
     C --> D["리우빌 정리<br/>부피 보존"]
     C --> E["푸아송 괄호<br/>보존량"]
@@ -67,18 +67,18 @@ flowchart LR
 
 | 이전 단원 | 그때 배운 것 | 이 단원에서 확장되는 것 |
 |---|---|---|
-| 고전역학 3 「변분 원리와 라그랑주 역학」 | 해밀턴 원리, 오일러–라그랑주 방정식, 일반화 운동량 $p=\partial L/\partial\dot q$, 순환 좌표와 보존 법칙, 시간 대칭과 에너지 보존 | $p$를 독립 변수로 올려 1계 방정식 $2n$개로 다시 쓰기, 순환 좌표가 위상 공간을 바로 줄이는 방식, $H$가 에너지가 아닌 경우 |
+| 고전역학 3 「변분 원리와 라그랑주 역학」 | 해밀턴 원리, 오일러–라그랑주 방정식, 일반화 운동량 $p=\partial \mathcal{L}/\partial\dot q$, 순환 좌표와 보존 법칙, 시간 대칭과 에너지 보존 | $p$를 독립 변수로 올려 1계 방정식 $2n$개로 다시 쓰기, 순환 좌표가 위상 공간을 바로 줄이는 방식, $H$가 에너지가 아닌 경우 |
 | 고전역학 2 「진동」 | 조화 진동자의 위상 공간 궤적(타원), 감쇠 진동의 나선, 큰 진폭의 진자와 듀핑 진동자(맛보기) | 위상 초상을 체계적으로 그리고 고정점을 분류, 구동 감쇠 진자에서 혼돈까지 |
 | 고전역학 8 「결합 진동과 파동」 | 작은 진동의 일반 이론, 기준 좌표로 나누면 독립 조화 진동자들의 합 | 기준 좌표는 정준 변환의 한 예, 각 기준 모드의 작용 변수 |
-| 물리화학 3 「자유 에너지와 화학 퍼텐셜」, 수학 도구 1 | 르장드르 변환으로 $U(S,V)$에서 $H$, $A$, $G$를 만듦, 자연 변수 | 같은 변환으로 $L(q,\dot q)$에서 $H(q,p)$를 만듦 |
+| 물리화학 3 「자유 에너지와 화학 퍼텐셜」, 수학 도구 1 | 르장드르 변환으로 $U(S,V)$에서 $H$, $A$, $G$를 만듦, 자연 변수 | 같은 변환으로 $\mathcal{L}(q,\dot q)$에서 $H(q,p)$를 만듦 |
 | 수학 도구 4·5 | 상평면과 리밋 사이클(맛보기), 고유값과 고유벡터 | 고정점 근처의 선형화, 야코비 행렬의 대각합·행렬식에 따른 분류 |
 | 수학 도구 8 「편미분방정식과 특수 함수」 | 연산자와 교환자 $[\hat x,\hat p]=i\hbar$ | 그 교환자의 고전적 짝인 푸아송 괄호 |
 
 ### 준비 운동 (사전 진단)
 
-**Q1.** 질량 $m$인 입자가 퍼텐셜 $V(x)$ 속에서 움직일 때 라그랑지안과 일반화 운동량을 쓰시오.
+**Q1.** 질량 $m$인 입자가 퍼텐셜 $U(x)$ 속에서 움직일 때 라그랑지안과 일반화 운동량을 쓰시오.
 
-**Q2.** 평면 위 중심력 문제의 라그랑지안 $L=\frac12 m(\dot r^2+r^2\dot\theta^2)-V(r)$에서 순환 좌표는 무엇이고, 무엇이 보존되는가?
+**Q2.** 평면 위 중심력 문제의 라그랑지안 $\mathcal{L}=\frac12 m(\dot r^2+r^2\dot\theta^2)-U(r)$에서 순환 좌표는 무엇이고, 무엇이 보존되는가?
 
 **Q3.** 감쇠 진동자 $\ddot x+\gamma\dot x+\omega_0^2x=0$($\gamma<2\omega_0$)의 위상 공간 $(x,\dot x)$ 궤적은 어떤 모양인가?
 
@@ -87,9 +87,9 @@ flowchart LR
 <details>
 <summary>정답 및 해설</summary>
 
-**Q1.** $L=\frac12m\dot x^2-V(x)$, $p=\partial L/\partial\dot x=m\dot x$. 이 경우에는 일반화 운동량이 보통의 선운동량과 같다.
+**Q1.** $\mathcal{L}=\frac12m\dot x^2-U(x)$, $p=\partial \mathcal{L}/\partial\dot x=m\dot x$. 이 경우에는 일반화 운동량이 보통의 선운동량과 같다.
 
-**Q2.** $\theta$가 $L$에 나타나지 않으므로 순환 좌표이고, $p_\theta=mr^2\dot\theta$(각운동량)가 보존된다.
+**Q2.** $\theta$가 $\mathcal{L}$에 나타나지 않으므로 순환 좌표이고, $p_\theta=mr^2\dot\theta$(각운동량)가 보존된다.
 
 **Q3.** 원점으로 감겨 들어가는 나선. 감쇠가 없으면 닫힌 타원이다(고전역학 2).
 
@@ -121,9 +121,9 @@ $$
 |---|---|---|---|
 | $U(S,V)$ (물리화학 3) | $T=\partial U/\partial S$ | $A=U-TS$ | $\partial A/\partial T=-S$ |
 | $f(x)=\frac12 ax^2$ | $s=ax$ | $g(s)=\dfrac{s^2}{2a}$ | $dg/ds=s/a=x$ |
-| $L(\dot q)=\frac12m\dot q^2-V$ | $p=m\dot q$ | $H=\dfrac{p^2}{2m}+V$ | $\partial H/\partial p=\dot q$ |
+| $\mathcal{L}(\dot q)=\frac12m\dot q^2-U$ | $p=m\dot q$ | $H=\dfrac{p^2}{2m}+U$ | $\partial H/\partial p=\dot q$ |
 
-<!-- 그림 요청: 르장드르 변환의 기하학. 가로축 q̇(−2~2), 세로축 L. 아래로 볼록한 곡선 L(q̇) = ½·q̇² − 0.5 (m=1, V=0.5로 놓은 예)를 그리고, q̇ = 1.2인 점에서의 접선(기울기 p = 1.2)을 빨간 직선으로 그린다. 접선이 세로축과 만나는 점에 "절편 = −H(p)"라고 표시하고, 그 값 −(0.72 + 0.5) = −1.22를 적는다. 오른쪽 작은 그림: 가로축 p, 세로축 H, 곡선 H = ½p² + 0.5. -->
+<!-- 그림 요청: 르장드르 변환의 기하학. 가로축 q̇(−2~2), 세로축 ℒ. 아래로 볼록한 곡선 ℒ(q̇) = ½·q̇² − 0.5 (m=1, U=0.5로 놓은 예)를 그리고, q̇ = 1.2인 점에서의 접선(기울기 p = 1.2)을 빨간 직선으로 그린다. 접선이 세로축과 만나는 점에 "절편 = −H(p)"라고 표시하고, 그 값 −(0.72 + 0.5) = −1.22를 적는다. 오른쪽 작은 그림: 가로축 p, 세로축 H, 곡선 H = ½p² + 0.5. -->
 
 ### 디딤돌 2. 흐름의 발산과 부피 변화
 
@@ -163,16 +163,16 @@ $$
 라그랑주 역학에서 계의 상태는 $n$개의 일반화 좌표 $q_i$와 그 속도 $\dot q_i$로 정해졌다. 고전역학 3에서 정의한 **일반화 운동량(generalized momentum)**
 
 $$
-p_i = \frac{\partial L}{\partial \dot q_i}
+p_i = \frac{\partial \mathcal{L}}{\partial \dot q_i}
 $$
 
 은 라그랑지안을 속도로 미분한 것, 곧 **기울기**이다. 이 기울기를 독립 변수로 올려 세우는 것이 디딤돌 1의 르장드르 변환이다. 속도 변수 전부에 대해 변환한 함수
 
 $$
-H(q,p,t) = \sum_{i=1}^{n} p_i\dot q_i - L(q,\dot q,t)
+H(q,p,t) = \sum_{i=1}^{n} p_i\dot q_i - \mathcal{L}(q,\dot q,t)
 $$
 
-를 **해밀토니안(Hamiltonian)** 이라 한다. 오른쪽에 남은 $\dot q_i$는 $p_i=\partial L/\partial\dot q_i$를 풀어 $q$, $p$, $t$로 바꾸어 넣는다. 그래서 $H$는 $\dot q$의 함수가 아니라 **$q$와 $p$의 함수**이다. 이 점을 놓치면 다음 소절의 정준 방정식이 틀린다.
+를 **해밀토니안(Hamiltonian)** 이라 한다. 오른쪽에 남은 $\dot q_i$는 $p_i=\partial \mathcal{L}/\partial\dot q_i$를 풀어 $q$, $p$, $t$로 바꾸어 넣는다. 그래서 $H$는 $\dot q$의 함수가 아니라 **$q$와 $p$의 함수**이다. 이 점을 놓치면 다음 소절의 정준 방정식이 틀린다.
 
 #### 해밀토니안은 언제 에너지인가
 
@@ -185,37 +185,37 @@ $$
 이므로 $\sum p_i\dot q_i=2T$, 따라서
 
 $$
-H = 2T-(T-V) = T+V .
+H = 2T-(T-U) = T+U .
 $$
 
 해밀토니안이 역학적 에너지와 같다. 그러나 두 가지 조건은 서로 다른 질문에 답한다는 점에 주의하자.
 
 | 질문 | 조건 | 근거 |
 |---|---|---|
-| $H$가 보존되는가? | $L$에 시간이 드러나지 않는다($\partial L/\partial t=0$) | ②에서 보일 $dH/dt=-\partial L/\partial t$ |
-| $H$가 $T+V$와 같은가? | 구속이 고정되어 $T$가 속도의 동차 2차식이다 | 오일러 정리 |
+| $H$가 보존되는가? | $\mathcal{L}$에 시간이 드러나지 않는다($\partial \mathcal{L}/\partial t=0$) | ②에서 보일 $dH/dt=-\partial \mathcal{L}/\partial t$ |
+| $H$가 $T+U$와 같은가? | 구속이 고정되어 $T$가 속도의 동차 2차식이다 | 오일러 정리 |
 
 둘 다 만족하면 "에너지가 보존된다"는 익숙한 결론이고, 하나만 만족하는 계도 흔하다. 예제 2가 그런 계이다.
 
 #### 예제 1 — 평면 극좌표의 중심력 문제
 
-질량 $m$인 입자가 중심력 퍼텐셜 $V(r)$ 속에서 평면 운동을 한다. 해밀토니안을 구하시오.
+질량 $m$인 입자가 중심력 퍼텐셜 $U(r)$ 속에서 평면 운동을 한다. 해밀토니안을 구하시오.
 
 **풀이**
-$L=\frac12m(\dot r^2+r^2\dot\theta^2)-V(r)$에서 $p_r=m\dot r$, $p_\theta=mr^2\dot\theta$. 속도를 운동량으로 바꾸면 $\dot r=p_r/m$, $\dot\theta=p_\theta/mr^2$이다.
+$\mathcal{L}=\frac12m(\dot r^2+r^2\dot\theta^2)-U(r)$에서 $p_r=m\dot r$, $p_\theta=mr^2\dot\theta$. 속도를 운동량으로 바꾸면 $\dot r=p_r/m$, $\dot\theta=p_\theta/mr^2$이다.
 
 $$
 \begin{aligned}
-H &= p_r\dot r+p_\theta\dot\theta-L\\
-&= \frac{p_r^2}{2m}+\frac{p_\theta^2}{2mr^2}+V(r)
+H &= p_r\dot r+p_\theta\dot\theta-\mathcal{L}\\
+&= \frac{p_r^2}{2m}+\frac{p_\theta^2}{2mr^2}+U(r)
 \end{aligned}
 $$
 
-**점검** 차원: $p_\theta^2/(mr^2)$는 $(\mathrm{kg\,m^2/s})^2/(\mathrm{kg\,m^2})=\mathrm{J}$. 둘째 항은 각운동량 $\ell=p_\theta$로 쓴 회전 운동 에너지 $\ell^2/2mr^2$이며, 고전역학 4 「중심력과 궤도 운동」의 원심 퍼텐셜이 여기서 저절로 나타난다. 구속이 고정되어 있으므로 $H=T+V$이다.
+**점검** 차원: $p_\theta^2/(mr^2)$는 $(\mathrm{kg\,m^2/s})^2/(\mathrm{kg\,m^2})=\mathrm{J}$. 둘째 항은 각운동량 $\ell=p_\theta$로 쓴 회전 운동 에너지 $\ell^2/2mr^2$이며, 고전역학 4 「중심력과 궤도 운동」의 원심 퍼텐셜이 여기서 저절로 나타난다. 구속이 고정되어 있으므로 $H=T+U$이다.
 
 #### 예제 2 — 돌아가는 고리 위의 구슬: 보존되지만 에너지는 아닌 $H$
 
-반지름 $R=0.10\ \mathrm{m}$인 원형 철사 고리가 연직인 지름을 축으로 일정한 각속도 $\Omega=15\ \mathrm{rad/s}$로 모터에 의해 돌고, 질량 $m$인 구슬이 마찰 없이 고리를 따라 미끄러진다. 맨 아래에서 잰 각을 $\theta$라 하자(고전역학 3의 풀이 예). (1) 해밀토니안을 구하고, 보존되는지와 $T+V$와 같은지 판단하시오. (2) 구슬이 맨 아래가 아닌 곳에 머무르는 평형각과, 그 둘레의 작은 진동의 각진동수를 구하시오. ($g=9.80\ \mathrm{m/s^2}$)
+반지름 $R=0.10\ \mathrm{m}$인 원형 철사 고리가 연직인 지름을 축으로 일정한 각속도 $\Omega=15\ \mathrm{rad/s}$로 모터에 의해 돌고, 질량 $m$인 구슬이 마찰 없이 고리를 따라 미끄러진다. 맨 아래에서 잰 각을 $\theta$라 하자(고전역학 3의 풀이 예). (1) 해밀토니안을 구하고, 보존되는지와 $T+U$와 같은지 판단하시오. (2) 구슬이 맨 아래가 아닌 곳에 머무르는 평형각과, 그 둘레의 작은 진동의 각진동수를 구하시오. ($g=9.80\ \mathrm{m/s^2}$)
 
 <!-- 그림 요청: 연직 지름(z축)을 축으로 각속도 Ω로 도는 반지름 R의 원형 고리와 그 위의 구슬. 고리 중심 O, 맨 아래 점에서 잰 각 θ, 구슬의 회전 반지름 R sin θ(점선), 중력 mg(아래 화살표), 축 둘레의 회전 화살표 Ω를 표시한다. -->
 
@@ -223,7 +223,7 @@ $$
 (1) 구슬의 속도는 고리를 따르는 $R\dot\theta$와 축 둘레의 $R\Omega\sin\theta$로 이루어지므로
 
 $$
-L=\tfrac12mR^2(\dot\theta^2+\Omega^2\sin^2\theta)+mgR\cos\theta .
+\mathcal{L}=\tfrac12mR^2(\dot\theta^2+\Omega^2\sin^2\theta)+mgR\cos\theta .
 $$
 
 $p_\theta=mR^2\dot\theta$이고
@@ -232,7 +232,7 @@ $$
 H=\frac{p_\theta^2}{2mR^2}-\tfrac12mR^2\Omega^2\sin^2\theta-mgR\cos\theta .
 $$
 
-$L$에 시간이 드러나지 않으므로 $H$는 **보존된다.** 그러나 역학적 에너지 $T+V=\frac12mR^2(\dot\theta^2+\Omega^2\sin^2\theta)-mgR\cos\theta$와 비교하면 회전 운동 에너지 항의 부호가 반대이다. 구속(고리)이 공간에서 움직이므로 $T$가 $\dot\theta$의 동차 2차식이 아니기 때문이다. 실제로 $T+V$는 보존되지 않는다. 구슬이 바깥으로 올라가면 모터가 일을 해 주어야 $\Omega$가 일정하게 유지된다.
+$\mathcal{L}$에 시간이 드러나지 않으므로 $H$는 **보존된다.** 그러나 역학적 에너지 $T+U=\frac12mR^2(\dot\theta^2+\Omega^2\sin^2\theta)-mgR\cos\theta$와 비교하면 회전 운동 에너지 항의 부호가 반대이다. 구속(고리)이 공간에서 움직이므로 $T$가 $\dot\theta$의 동차 2차식이 아니기 때문이다. 실제로 $T+U$는 보존되지 않는다. 구슬이 바깥으로 올라가면 모터가 일을 해 주어야 $\Omega$가 일정하게 유지된다.
 (2) $H$의 $\theta$ 부분 $U_\text{유효}(\theta)=-\frac12mR^2\Omega^2\sin^2\theta-mgR\cos\theta$의 극소를 찾는다. $U'=0$에서 $\sin\theta\,(g-R\Omega^2\cos\theta)=0$이므로 $\theta=0$ 말고도
 
 $$
@@ -241,21 +241,21 @@ $$
 
 가 있다($\Omega>\sqrt{g/R}=9.90\ \mathrm{rad/s}$일 때만). $U''(\theta_0)=mR^2\Omega^2\sin^2\theta_0$이므로 작은 진동의 각진동수는 $\omega=\Omega\sin\theta_0=15\times0.900=13.5\ \mathrm{rad/s}$이다.
 
-**의미** 보존되는 양이 '에너지'라는 이름을 갖지 않을 수 있다. $H$는 고리와 함께 도는 기준틀에서 본 에너지(원심 퍼텐셜 포함)이다. 극한 점검: $\Omega\to0$이면 $H\to T+V$인 단진자로 돌아간다.
+**의미** 보존되는 양이 '에너지'라는 이름을 갖지 않을 수 있다. $H$는 고리와 함께 도는 기준틀에서 본 에너지(원심 퍼텐셜 포함)이다. 극한 점검: $\Omega\to0$이면 $H\to T+U$인 단진자로 돌아간다.
 
 #### 전자기장 속의 전하 — 운동량이 $m\mathbf{v}$가 아니다
 
-고전역학 3에서 전하 $q$의 라그랑지안을 $L=\frac12mv^2-q\phi+q\,\mathbf{v}\cdot\mathbf{A}$로 세웠다. 일반화 운동량은
+고전역학 3에서 전하 $q$의 라그랑지안을 $\mathcal{L}=\frac12mv^2-q\phi+q\,\mathbf{v}\cdot\mathbf{A}$로 세웠다. 일반화 운동량은
 
 $$
-\mathbf{p}=\frac{\partial L}{\partial\mathbf{v}}=m\mathbf{v}+q\mathbf{A}
+\mathbf{p}=\frac{\partial \mathcal{L}}{\partial\mathbf{v}}=m\mathbf{v}+q\mathbf{A}
 $$
 
 이다. 이것을 **정준 운동량(canonical momentum)** 이라 부르고, 역학적 운동량 $m\mathbf{v}$와 구별한다. $\mathbf{v}=(\mathbf{p}-q\mathbf{A})/m$을 넣으면
 
 $$
 \begin{aligned}
-H &= \mathbf{p}\cdot\mathbf{v}-L\\
+H &= \mathbf{p}\cdot\mathbf{v}-\mathcal{L}\\
 &= \frac{(\mathbf{p}-q\mathbf{A})^2}{2m}+q\phi .
 \end{aligned}
 $$
@@ -265,15 +265,15 @@ $$
 #### ✔ 바로 확인
 
 1. 해밀토니안 $H(q,p,t)$를 라그랑지안으로 나타내는 식을 쓰시오.
-2. (O/X) 라그랑지안에 시간이 드러나지 않으면 해밀토니안은 언제나 $T+V$와 같다.
+2. (O/X) 라그랑지안에 시간이 드러나지 않으면 해밀토니안은 언제나 $T+U$와 같다.
 3. 질량 $m$, 용수철 상수 $k$인 1차원 조화 진동자의 해밀토니안을 쓰시오.
 4. 빈칸: 자기장 속 전하의 정준 운동량은 $\mathbf{p}=m\mathbf{v}+(\quad)$이다.
 
 <details>
 <summary>정답</summary>
 
-1. $H=\sum_i p_i\dot q_i-L$, $\dot q_i$는 $q$, $p$, $t$로 바꾸어 넣는다.
-2. X — 그때 $H$는 보존되지만, $T+V$와 같으려면 구속이 고정되어야 한다(예제 2).
+1. $H=\sum_i p_i\dot q_i-\mathcal{L}$, $\dot q_i$는 $q$, $p$, $t$로 바꾸어 넣는다.
+2. X — 그때 $H$는 보존되지만, $T+U$와 같으려면 구속이 고정되어야 한다(예제 2).
 3. $H=\dfrac{p^2}{2m}+\dfrac12kx^2$
 4. $q\mathbf{A}$ — 벡터 퍼텐셜이 들어간다.
 
@@ -283,19 +283,19 @@ $$
 
 #### 유도
 
-$H(q,p,t)$의 미분을 두 가지로 쓴다. 먼저 정의 $H=\sum p_i\dot q_i-L$에서
+$H(q,p,t)$의 미분을 두 가지로 쓴다. 먼저 정의 $H=\sum p_i\dot q_i-\mathcal{L}$에서
 
 $$
 \begin{aligned}
 dH = \sum_i\Big(&\dot q_i\,dp_i+p_i\,d\dot q_i\\
-&-\frac{\partial L}{\partial q_i}dq_i-\frac{\partial L}{\partial\dot q_i}d\dot q_i\Big)-\frac{\partial L}{\partial t}dt .
+&-\frac{\partial \mathcal{L}}{\partial q_i}dq_i-\frac{\partial \mathcal{L}}{\partial\dot q_i}d\dot q_i\Big)-\frac{\partial \mathcal{L}}{\partial t}dt .
 \end{aligned}
 $$
 
-$p_i=\partial L/\partial\dot q_i$이므로 $d\dot q_i$ 항 둘이 지워진다. 르장드르 변환의 핵심이 바로 이 상쇄이다. 남은 식에 오일러–라그랑주 방정식 $\partial L/\partial q_i=\frac{d}{dt}\frac{\partial L}{\partial\dot q_i}=\dot p_i$를 넣으면
+$p_i=\partial \mathcal{L}/\partial\dot q_i$이므로 $d\dot q_i$ 항 둘이 지워진다. 르장드르 변환의 핵심이 바로 이 상쇄이다. 남은 식에 오일러–라그랑주 방정식 $\partial \mathcal{L}/\partial q_i=\frac{d}{dt}\frac{\partial \mathcal{L}}{\partial\dot q_i}=\dot p_i$를 넣으면
 
 $$
-dH = \sum_i\big(\dot q_i\,dp_i-\dot p_i\,dq_i\big)-\frac{\partial L}{\partial t}dt .
+dH = \sum_i\big(\dot q_i\,dp_i-\dot p_i\,dq_i\big)-\frac{\partial \mathcal{L}}{\partial t}dt .
 $$
 
 한편 $H$를 $q$, $p$, $t$의 함수로 보면 $dH=\sum(\partial H/\partial q_i\,dq_i+\partial H/\partial p_i\,dp_i)+\partial H/\partial t\,dt$이다. $dq_i$, $dp_i$, $dt$는 서로 독립이므로 계수를 맞추면
@@ -303,7 +303,7 @@ $$
 $$
 \boxed{\ \dot q_i=\frac{\partial H}{\partial p_i},\qquad \dot p_i=-\frac{\partial H}{\partial q_i}\ }
 \qquad
-\frac{\partial H}{\partial t}=-\frac{\partial L}{\partial t}
+\frac{\partial H}{\partial t}=-\frac{\partial \mathcal{L}}{\partial t}
 $$
 
 이것이 **해밀턴의 정준 방정식(Hamilton's canonical equations)** 이다. 2계 방정식 $n$개(라그랑주)가 1계 방정식 $2n$개로 바뀌었다. 또 연쇄 법칙으로
@@ -318,10 +318,10 @@ $$
 
 #### 순환 좌표는 위상 공간을 바로 줄인다
 
-$H$에 $q_k$가 없으면 $\dot p_k=-\partial H/\partial q_k=0$이므로 $p_k$는 상수 $\alpha$이다. 라그랑주 역학에서는 순환 좌표가 있어도 $L$에 $\dot q_k$가 남아 방정식의 수가 그대로였지만, 해밀토니안에서는 $p_k$ 자리에 상수 $\alpha$를 넣으면 $q_k$와 $p_k$가 **한꺼번에** 사라져 자유도가 하나 줄어든다. 예제 1에서 $p_\theta=\ell$로 두면 1차원 문제
+$H$에 $q_k$가 없으면 $\dot p_k=-\partial H/\partial q_k=0$이므로 $p_k$는 상수 $\alpha$이다. 라그랑주 역학에서는 순환 좌표가 있어도 $\mathcal{L}$에 $\dot q_k$가 남아 방정식의 수가 그대로였지만, 해밀토니안에서는 $p_k$ 자리에 상수 $\alpha$를 넣으면 $q_k$와 $p_k$가 **한꺼번에** 사라져 자유도가 하나 줄어든다. 예제 1에서 $p_\theta=\ell$로 두면 1차원 문제
 
 $$
-H=\frac{p_r^2}{2m}+\underbrace{\frac{\ell^2}{2mr^2}+V(r)}_{\text{유효 퍼텐셜}}
+H=\frac{p_r^2}{2m}+\underbrace{\frac{\ell^2}{2mr^2}+U(r)}_{\text{유효 퍼텐셜}}
 $$
 
 가 남는다. 고전역학 4의 유효 퍼텐셜 방법이 해밀턴 역학에서는 자동으로 나온다.
@@ -339,7 +339,7 @@ $$
 질량 $m=0.20\ \mathrm{kg}$, 길이 $L=0.50\ \mathrm{m}$인 단진자의 해밀토니안과 정준 방정식을 쓰고, (1) 진자가 넘어가지 않고 흔들리는 운동(진동)과 계속 한 방향으로 도는 운동(회전)을 가르는 에너지, (2) 그 경계 궤적이 $\theta=0$을 지날 때의 $p_\theta$를 구하시오. 퍼텐셜의 기준은 매달린 점이다.
 
 **풀이**
-$L=\frac12mL^2\dot\theta^2+mgL\cos\theta$에서 $p_\theta=mL^2\dot\theta$,
+$\mathcal{L}=\frac12mL^2\dot\theta^2+mgL\cos\theta$에서 $p_\theta=mL^2\dot\theta$,
 
 $$
 H=\frac{p_\theta^2}{2mL^2}-mgL\cos\theta,\qquad
@@ -491,7 +491,7 @@ $$
 
 #### 예제 6 — 각운동량의 괄호
 
-$\mathbf{L}=\mathbf{r}\times\mathbf{p}$의 성분에 대해 (1) $\{L_x,L_y\}$를 계산하고, (2) 중심력 해밀토니안 $H=p^2/2m+V(r)$에 대해 $\{L_z,H\}=0$임을 보이시오.
+$\mathbf{L}=\mathbf{r}\times\mathbf{p}$의 성분에 대해 (1) $\{L_x,L_y\}$를 계산하고, (2) 중심력 해밀토니안 $H=p^2/2m+U(r)$에 대해 $\{L_z,H\}=0$임을 보이시오.
 
 **풀이**
 (1) $L_x=yp_z-zp_y$, $L_y=zp_x-xp_z$. 곱의 규칙과 기본 괄호로 전개하면 0이 아닌 항은 $z$와 $p_z$가 만나는 두 항뿐이다.
@@ -505,7 +505,7 @@ $$
 $$
 
 순환시키면 $\{L_y,L_z\}=L_x$, $\{L_z,L_x\}=L_y$.
-(2) $L_z=xp_y-yp_x$. 운동 에너지 부분: $\{L_z,p^2\}=2p_x\{L_z,p_x\}+2p_y\{L_z,p_y\}=2p_xp_y-2p_yp_x=0$ ($\{x,p_x\}=1$에서 $\{L_z,p_x\}=p_y$, $\{L_z,p_y\}=-p_x$). 퍼텐셜 부분: $\{L_z,V(r)\}=-\frac{\partial L_z}{\partial p_x}\frac{\partial V}{\partial x}-\frac{\partial L_z}{\partial p_y}\frac{\partial V}{\partial y}=\frac{V'}{r}(yx-xy)=0$. 따라서 $L_z$는 보존된다(같은 계산으로 $L_x$, $L_y$도).
+(2) $L_z=xp_y-yp_x$. 운동 에너지 부분: $\{L_z,p^2\}=2p_x\{L_z,p_x\}+2p_y\{L_z,p_y\}=2p_xp_y-2p_yp_x=0$ ($\{x,p_x\}=1$에서 $\{L_z,p_x\}=p_y$, $\{L_z,p_y\}=-p_x$). 퍼텐셜 부분: $\{L_z,U(r)\}=-\frac{\partial L_z}{\partial p_x}\frac{\partial U}{\partial x}-\frac{\partial L_z}{\partial p_y}\frac{\partial U}{\partial y}=\frac{V'}{r}(yx-xy)=0$. 따라서 $L_z$는 보존된다(같은 계산으로 $L_x$, $L_y$도).
 
 **의미** 푸아송 정리에 따르면 $L_x$와 $L_y$가 보존되는 계에서는 $\{L_x,L_y\}=L_z$도 자동으로 보존된다. 두 축에 대한 회전 대칭이 있으면 셋째 축의 대칭도 따라온다. 또 $\{L_x,L_y\}\neq0$이라는 것은 두 성분을 동시에 새 정준 운동량으로 삼을 수 없다는 뜻인데, 양자역학에서 이것이 "$L_x$와 $L_y$는 동시에 정해지지 않는다"로 바뀐다.
 
@@ -1023,7 +1023,7 @@ $$
 
 | 오개념 | 왜 틀렸나 | 바른 이해 |
 |---|---|---|
-| 해밀토니안은 언제나 역학적 에너지 $T+V$이다 | $H=T+V$는 구속이 고정되어 $T$가 속도의 동차 2차식일 때만 성립한다 | 돌아가는 고리 위의 구슬처럼 $H$는 보존되지만 $T+V$와 다를 수 있다(예제 2) |
+| 해밀토니안은 언제나 역학적 에너지 $T+U$이다 | $H=T+U$는 구속이 고정되어 $T$가 속도의 동차 2차식일 때만 성립한다 | 돌아가는 고리 위의 구슬처럼 $H$는 보존되지만 $T+U$와 다를 수 있다(예제 2) |
 | 정준 운동량은 늘 $m\mathbf{v}$이다 | 자기장 속 전하는 $\mathbf{p}=m\mathbf{v}+q\mathbf{A}$이고 게이지에 따라 값이 달라진다 | 관측되는 운동은 역학적 운동량 $m\mathbf{v}$로 정해지고, 정준 운동량은 해밀토니안의 변수이다 |
 | 리우빌 정리는 위상 공간의 영역이 모양을 유지한다는 뜻이다 | 보존되는 것은 부피뿐이다 | 영역은 늘어나고 접힐 수 있다(진자 앙상블의 초승달 띠, 혼돈의 늘이기와 접기) |
 | 결정론적인 방정식이면 원리적으로 먼 미래까지 예측할 수 있다 | 처음 조건에는 언제나 유한한 오차가 있고, $\lambda>0$이면 그 오차가 지수적으로 자란다 | 예측 가능한 시간은 $\frac1\lambda\ln(\Delta/\delta_0)$로, 정밀도를 높여도 로그로만 늘어난다 |
@@ -1054,7 +1054,7 @@ $$
 H\Big(q,\frac{\partial S}{\partial q},t\Big)+\frac{\partial S}{\partial t}=0
 $$
 
-(**해밀턴–야코비 방정식**)이고, $S$는 실제 경로를 따라 적분한 작용 $\int L\,dt$와 같다. 슈뢰딩거 방정식에 $\psi=Ae^{iS/\hbar}$를 넣고 $\hbar\to0$인 항만 남기면 바로 이 방정식이 나온다. 고전역학은 위상 $S/\hbar$가 빠르게 변하는 파동 역학의 극한이며, 빛의 기하 광학이 파동 광학의 극한인 것과 같은 관계이다. 양자역학 10의 WKB 근사가 이 관계를 정량화한다.
+(**해밀턴–야코비 방정식**)이고, $S$는 실제 경로를 따라 적분한 작용 $\int \mathcal{L}\,dt$와 같다. 슈뢰딩거 방정식에 $\psi=Ae^{iS/\hbar}$를 넣고 $\hbar\to0$인 항만 남기면 바로 이 방정식이 나온다. 고전역학은 위상 $S/\hbar$가 빠르게 변하는 파동 역학의 극한이며, 빛의 기하 광학이 파동 광학의 극한인 것과 같은 관계이다. 양자역학 10의 WKB 근사가 이 관계를 정량화한다.
 
 ### 맛보기 ② KAM 정리와 태양계의 혼돈
 
@@ -1222,14 +1222,14 @@ for r in np.arange(3.3, 3.5697, 0.0001):
 
 ### 기본
 
-**1.** 질량 $m$인 입자가 평면에서 퍼텐셜 $V=\frac12k(x^2+y^2)$을 받는다. 극좌표 $(r,\theta)$로 해밀토니안을 쓰고, 운동 상수 두 개를 고르시오.
+**1.** 질량 $m$인 입자가 평면에서 퍼텐셜 $U=\frac12k(x^2+y^2)$을 받는다. 극좌표 $(r,\theta)$로 해밀토니안을 쓰고, 운동 상수 두 개를 고르시오.
 
 <details>
 <summary>정답 및 해설</summary>
 
 **정답** $H=\dfrac{p_r^2}{2m}+\dfrac{p_\theta^2}{2mr^2}+\dfrac12kr^2$, 운동 상수 $H$와 $p_\theta$
 
-예제 1에 $V(r)=\frac12kr^2$을 넣는다. $H$에 시간이 없으므로 $H$(이 경우 $T+V$)가 보존되고, $\theta$가 순환 좌표이므로 $p_\theta=mr^2\dot\theta$(각운동량)가 보존된다.
+예제 1에 $U(r)=\frac12kr^2$을 넣는다. $H$에 시간이 없으므로 $H$(이 경우 $T+U$)가 보존되고, $\theta$가 순환 좌표이므로 $p_\theta=mr^2\dot\theta$(각운동량)가 보존된다.
 
 </details>
 
@@ -1281,7 +1281,7 @@ $\sqrt{(4.3)(0.3)}=1.136$이므로 $x_\pm=(4.3\pm1.136)/6.6$. 확인: $3.3\times
 
 ### 응용
 
-**6.** 질량 $m$인 입자가 V자 퍼텐셜 $V=F\lvert x\rvert$($F>0$) 속에서 에너지 $E$로 왕복한다. (1) 작용 변수 $J(E)$를 구하시오. (2) $\omega=dE/dJ$로 주기를 구하고, 운동학으로 구한 주기와 비교하시오. (3) $F$를 아주 천천히 2배로 키우면 에너지와 진폭은 각각 몇 배가 되는가?
+**6.** 질량 $m$인 입자가 V자 퍼텐셜 $U=F\lvert x\rvert$($F>0$) 속에서 에너지 $E$로 왕복한다. (1) 작용 변수 $J(E)$를 구하시오. (2) $\omega=dE/dJ$로 주기를 구하고, 운동학으로 구한 주기와 비교하시오. (3) $F$를 아주 천천히 2배로 키우면 에너지와 진폭은 각각 몇 배가 되는가?
 
 <details>
 <summary>정답 및 해설</summary>
@@ -1452,7 +1452,7 @@ $dE/dt=\mu(1-\dot x^2)\dot x^2$. $x=a\cos t$, $\dot x=-a\sin t$를 넣어 한 �
 
 ### 핵심 요약
 
-- **해밀토니안** $H=\sum p_i\dot q_i-L$는 라그랑지안의 르장드르 변환이며 $q$, $p$의 함수이다. $\partial L/\partial t=0$이면 보존되고, 구속이 고정되면 $H=T+V$이다(두 조건은 별개).
+- **해밀토니안** $H=\sum p_i\dot q_i-\mathcal{L}$는 라그랑지안의 르장드르 변환이며 $q$, $p$의 함수이다. $\partial \mathcal{L}/\partial t=0$이면 보존되고, 구속이 고정되면 $H=T+U$이다(두 조건은 별개).
 - **정준 방정식** $\dot q_i=\partial H/\partial p_i$, $\dot p_i=-\partial H/\partial q_i$: 1계 방정식 $2n$개. 순환 좌표는 $q_k$와 $p_k$를 함께 없앤다. 전하는 $\mathbf{p}=m\mathbf{v}+q\mathbf{A}$.
 - **리우빌 정리**: 해밀턴 흐름의 발산은 0이므로 위상 공간 부피가 보존된다. 소산계에서는 부피가 줄고 끌개가 생긴다. 통계역학의 위상 공간 세기와 심플렉틱 적분법의 바탕이다.
 - **푸아송 괄호**: $df/dt=\{f,H\}+\partial f/\partial t$, $\{q_i,p_j\}=\delta_{ij}$, $\{L_x,L_y\}=L_z$. 양자역학에서 $\{A,B\}\to[\hat A,\hat B]/i\hbar$.
@@ -1465,7 +1465,7 @@ $dE/dt=\mu(1-\dot x^2)\dot x^2$. $x=a\cos t$, $\dot x=-a\sin t$를 넣어 한 �
 
 | 주요 식 | 쓰임 |
 |---|---|
-| $H=\sum p_i\dot q_i-L$, $p_i=\partial L/\partial\dot q_i$ | 해밀토니안 만들기 |
+| $H=\sum p_i\dot q_i-\mathcal{L}$, $p_i=\partial \mathcal{L}/\partial\dot q_i$ | 해밀토니안 만들기 |
 | $\dot q_i=\partial H/\partial p_i$, $\dot p_i=-\partial H/\partial q_i$ | 정준 방정식 |
 | $H=(\mathbf{p}-q\mathbf{A})^2/2m+q\phi$ | 전자기장 속 전하 |
 | $\nabla\cdot\mathbf{v}=0$, $d\rho/dt=0$ | 리우빌 정리 |
@@ -1479,7 +1479,7 @@ $dE/dt=\mu(1-\dot x^2)\dot x^2$. $x=a\cos t$, $\dot x=-a\sin t$를 넣어 한 �
 | 용어 | 뜻 |
 |---|---|
 | 해밀토니안(Hamiltonian) | 라그랑지안을 르장드르 변환한 $q$, $p$의 함수, 정준 방정식을 낳는다 |
-| 정준 운동량(canonical momentum) | $p=\partial L/\partial\dot q$, 전하에서는 $m\mathbf{v}+q\mathbf{A}$ |
+| 정준 운동량(canonical momentum) | $p=\partial \mathcal{L}/\partial\dot q$, 전하에서는 $m\mathbf{v}+q\mathbf{A}$ |
 | 위상 공간(phase space) | 좌표와 운동량이 이루는 $2n$차원 상태 공간 |
 | 리우빌 정리 | 해밀턴 흐름은 위상 공간 부피를 보존한다 |
 | 푸아송 괄호(Poisson bracket) | 운동 방정식과 보존량을 나타내는 미분 연산, 교환자의 고전적 짝 |

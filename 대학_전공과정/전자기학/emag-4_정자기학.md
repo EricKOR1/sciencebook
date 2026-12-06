@@ -781,46 +781,46 @@ $$
 
 ### ⑦ 자기장의 경계 조건
 
-면전류 $\mathbf{K}$ 가 흐르는 곡면을 사이에 두고 자기장은 어떻게 이어지는가? 「정전기학」에서 면전하를 지나는 $\mathbf{E}$ 의 경계 조건을 가우스 법칙과 $\nabla\times\mathbf{E}=0$ 의 적분형으로 얻었듯, 여기서는 $\nabla\cdot\mathbf{B}=0$ 과 앙페르 법칙의 적분형을 쓴다. 면의 단위 법선 $\hat{\mathbf{n}}$ 은 '아래'(2)에서 '위'(1)로 향한다고 하자.
+면전류 $\mathbf{K}$ 가 흐르는 곡면을 사이에 두고 자기장은 어떻게 이어지는가? 「정전기학」에서 면전하를 지나는 $\mathbf{E}$ 의 경계 조건을 가우스 법칙과 $\nabla\times\mathbf{E}=0$ 의 적분형으로 얻었듯, 여기서는 $\nabla\cdot\mathbf{B}=0$ 과 앙페르 법칙의 적분형을 쓴다. 면의 단위 법선 $\hat{\mathbf{n}}$ 은 아래에서 위로 향한다고 하자.
 
-- **수직 성분**: 면을 걸치는 납작한 원통(알약 상자)에 $\oint\mathbf{B}\cdot d\mathbf{a}=0$ 을 쓴다. 높이를 0으로 줄이면 옆면 기여가 사라져 $(B_1^\perp-B_2^\perp)A=0$, 즉
+- **수직 성분**: 면을 걸치는 납작한 원통(알약 상자)에 $\oint\mathbf{B}\cdot d\mathbf{a}=0$ 을 쓴다. 높이를 0으로 줄이면 옆면 기여가 사라져 $(B^\perp_\text{위}-B^\perp_\text{아래})A=0$, 즉
 
 $$
-B_1^\perp = B_2^\perp
+B^\perp_\text{위} = B^\perp_\text{아래}
 $$
 
-- **나란한 성분**: 면을 걸치고 $\mathbf{K}$ 에 수직하게 놓인 길이 $l$ 의 납작한 직사각형 고리에 앙페르 법칙을 쓴다. 높이를 0으로 줄이면 $(B_1^\parallel-B_2^\parallel)l=\mu_0Kl$ 이다. $\mathbf{K}$ 에 나란한 성분은 같은 논리로 연속이다.
+- **나란한 성분**: 면을 걸치고 $\mathbf{K}$ 에 수직하게 놓인 길이 $l$ 의 납작한 직사각형 고리에 앙페르 법칙을 쓴다. 높이를 0으로 줄이면 $(B^\parallel_\text{위}-B^\parallel_\text{아래})l=\mu_0Kl$ 이다. $\mathbf{K}$ 에 나란한 성분은 같은 논리로 연속이다.
 
-<!-- 그림 요청: 면전류 K 가 흐르는 경계면(수평 평면, K 는 화면 안쪽 ⊗ 방향 또는 비스듬한 화살표로 표시)의 경계 조건 유도 그림. 왼쪽: 면을 걸치는 납작한 원통(알약 상자, 윗면 넓이 A, 높이 ε → 0), 윗면에 B₁⊥, 아랫면에 B₂⊥ 화살표. 오른쪽: 면을 걸치고 K 에 수직하게 놓인 납작한 직사각형 고리(길이 l, 높이 ε → 0), 윗변에 B₁∥, 아랫변에 B₂∥, 순환 방향 화살표. 법선 n̂ 은 아래(2)에서 위(1)로. -->
+<!-- 그림 요청: 면전류 K 가 흐르는 경계면(수평 평면, K 는 화면 안쪽 ⊗ 방향 또는 비스듬한 화살표로 표시)의 경계 조건 유도 그림. 왼쪽: 면을 걸치는 납작한 원통(알약 상자, 윗면 넓이 A, 높이 ε → 0), 윗면에 B⊥(위), 아랫면에 B⊥(아래) 화살표. 오른쪽: 면을 걸치고 K 에 수직하게 놓인 납작한 직사각형 고리(길이 l, 높이 ε → 0), 윗변에 B∥(위), 아랫변에 B∥(아래), 순환 방향 화살표. 법선 n̂ 은 아래에서 위로. -->
 
 두 결과를 벡터 하나로 묶으면
 
 $$
-\boxed{\;\mathbf{B}_1 - \mathbf{B}_2 = \mu_0\,\mathbf{K}\times\hat{\mathbf{n}}\;}
+\boxed{\;\mathbf{B}_\text{위} - \mathbf{B}_\text{아래} = \mu_0\,\mathbf{K}\times\hat{\mathbf{n}}\;}
 $$
 
 이다. 무한 평면 전류(⑤)에서 위의 $-\tfrac{\mu_0}{2}K\hat{\mathbf{y}}$ 와 아래의 $+\tfrac{\mu_0}{2}K\hat{\mathbf{y}}$ 의 차가 $-\mu_0K\hat{\mathbf{y}}=\mu_0K\hat{\mathbf{x}}\times\hat{\mathbf{z}}$ 로 이 식과 맞는다. 전기장과 비교하면 역할이 뒤바뀌어 있다.
 
 | | 전기장 (면전하 $\sigma$) | 자기장 (면전류 $\mathbf{K}$) |
 |---|---|---|
-| 수직 성분 | $E_1^\perp-E_2^\perp=\sigma/\varepsilon_0$ (불연속) | $B_1^\perp=B_2^\perp$ (연속) |
-| 나란한 성분 | $\mathbf{E}_1^\parallel=\mathbf{E}_2^\parallel$ (연속) | $\mathbf{B}_1^\parallel-\mathbf{B}_2^\parallel=\mu_0\mathbf{K}\times\hat{\mathbf{n}}$ (불연속) |
+| 수직 성분 | $E^\perp_\text{위}-E^\perp_\text{아래}=\sigma/\varepsilon_0$ (불연속) | $B^\perp_\text{위}=B^\perp_\text{아래}$ (연속) |
+| 나란한 성분 | $\mathbf{E}^\parallel_\text{위}=\mathbf{E}^\parallel_\text{아래}$ (연속) | $\mathbf{B}^\parallel_\text{위}-\mathbf{B}^\parallel_\text{아래}=\mu_0\mathbf{K}\times\hat{\mathbf{n}}$ (불연속) |
 | 퍼텐셜 | $V$ 연속, $\partial V/\partial n$ 이 $-\sigma/\varepsilon_0$ 만큼 뜀 | $\mathbf{A}$ 연속, $\partial\mathbf{A}/\partial n$ 이 $-\mu_0\mathbf{K}$ 만큼 뜀 |
 
 $\mathbf{A}$ 의 연속성은 쿨롱 게이지에서 $\nabla\cdot\mathbf{A}=0$ (알약 상자 → 수직 성분 연속)과 $\oint\mathbf{A}\cdot d\mathbf{l}=\Phi_B$ (납작한 고리를 지나는 선속이 0으로 → 나란한 성분 연속)에서 나온다. 법선 미분의 뜀은 $\nabla^2\mathbf{A}=-\mu_0\mathbf{J}$ 를 면을 가로질러 적분해 얻는다($\nabla^2V=-\rho/\varepsilon_0$ 의 경우와 같은 계산). 물질이 있는 경계, 즉 자기화된 매질의 경계 조건은 「물질 속의 자기장」에서 보조장 $\mathbf{H}$ 와 함께 다룬다.
 
 #### 예제 10 — 면전류를 지나는 자기장의 꺾임
 
-$xy$ 평면에 면전류 $\mathbf{K}=500\ \mathrm{A/m}\ \hat{\mathbf{y}}$ 가 흐른다. 평면 바로 위($z=0^+$)의 자기장이 $\mathbf{B}_1=(2.00,\ 0,\ 3.00)\ \mathrm{mT}$ 일 때 (1) 바로 아래의 자기장 $\mathbf{B}_2$ 를 구하고, (2) 위와 아래에서 장선이 법선과 이루는 각을 비교하시오.
+$xy$ 평면에 면전류 $\mathbf{K}=500\ \mathrm{A/m}\ \hat{\mathbf{y}}$ 가 흐른다. 평면 바로 위($z=0^+$)의 자기장이 $\mathbf{B}_\text{위}=(2.00,\ 0,\ 3.00)\ \mathrm{mT}$ 일 때 (1) 바로 아래의 자기장 $\mathbf{B}_\text{아래}$ 를 구하고, (2) 위와 아래에서 장선이 법선과 이루는 각을 비교하시오.
 
 **풀이**
 (1) $\hat{\mathbf{n}}=\hat{\mathbf{z}}$, $\mathbf{K}\times\hat{\mathbf{n}}=500(\hat{\mathbf{y}}\times\hat{\mathbf{z}})=500\hat{\mathbf{x}}\ \mathrm{A/m}$, $\mu_0\mathbf{K}\times\hat{\mathbf{n}}=0.628\ \mathrm{mT}\ \hat{\mathbf{x}}$.
 
 $$
-\mathbf{B}_2 = \mathbf{B}_1 - \mu_0\mathbf{K}\times\hat{\mathbf{n}} = (1.37,\ 0,\ 3.00)\ \mathrm{mT}
+\mathbf{B}_\text{아래} = \mathbf{B}_\text{위} - \mu_0\mathbf{K}\times\hat{\mathbf{n}} = (1.37,\ 0,\ 3.00)\ \mathrm{mT}
 $$
 
-(2) 위: $\tan\theta_1=2.00/3.00$, $\theta_1=33.7^\circ$. 아래: $\tan\theta_2=1.37/3.00$, $\theta_2=24.6^\circ$.
+(2) 위: $\tan\theta_\text{위}=2.00/3.00$, $\theta_\text{위}=33.7^\circ$. 아래: $\tan\theta_\text{아래}=1.37/3.00$, $\theta_\text{아래}=24.6^\circ$.
 - 점검: 수직 성분 3.00 mT 는 그대로이고, $\mathbf{K}$ 에 나란한 $y$ 성분(0)도 그대로이며, $\mathbf{K}$ 에 수직인 나란한 성분($x$)만 $\mu_0K$ 만큼 바뀌었다. 장선은 면전류에서 꺾인다.
 
 #### ✔ 바로 확인
@@ -1380,7 +1380,7 @@ $s<a$: $I s^2/a^2$ → $B=\mu_0Is/2\pi a^2$. $a<s<b$: $I$ → $\mu_0I/2\pi s$. $
 
 **정답** (1) $\mathbf{K}=(B_0/\mu_0)\hat{\mathbf{y}}$ (2) 서술
 
-(1) $\mathbf{B}_1-\mathbf{B}_2=B_0\hat{\mathbf{x}}=\mu_0\mathbf{K}\times\hat{\mathbf{z}}$. $\mathbf{K}$ 는 면에 나란하므로 $\mathbf{K}=K_x\hat{\mathbf{x}}+K_y\hat{\mathbf{y}}$ 로 놓으면 $\mathbf{K}\times\hat{\mathbf{z}}=-K_x\hat{\mathbf{y}}+K_y\hat{\mathbf{x}}$. 따라서 $K_y=B_0/\mu_0$, $K_x=0$.
+(1) $\mathbf{B}_\text{위}-\mathbf{B}_\text{아래}=B_0\hat{\mathbf{x}}=\mu_0\mathbf{K}\times\hat{\mathbf{z}}$. $\mathbf{K}$ 는 면에 나란하므로 $\mathbf{K}=K_x\hat{\mathbf{x}}+K_y\hat{\mathbf{y}}$ 로 놓으면 $\mathbf{K}\times\hat{\mathbf{z}}=-K_x\hat{\mathbf{y}}+K_y\hat{\mathbf{x}}$. 따라서 $K_y=B_0/\mu_0$, $K_x=0$.
 (2) **예시 답안** 위쪽 $z=h$ 에 반대 방향 면전류 $-\mathbf{K}$ 가 흐르는 두 번째 평면을 두면, 두 평면 사이에는 $\mu_0K\hat{\mathbf{x}}$ 가 생기고 아래쪽 바깥은 0이 된다(기본 문제 4). 또는 아주 넓고 납작한 솔레노이드의 아래 면 근처를 생각해도 된다. 점검: $\mathbf{K}$ 를 $\hat{\mathbf{y}}$ 로 흘리면 비오–사바르 법칙상 평면 위쪽에 $+\hat{\mathbf{x}}$, 아래쪽에 $-\hat{\mathbf{x}}$ 장이 생기므로, 아래쪽을 0으로 만들려면 아래쪽에 $+\tfrac{\mu_0}{2}K\hat{\mathbf{x}}$ 를 보태는 다른 원천이 필요하다.
 
 </details>
@@ -1455,7 +1455,7 @@ $$
 - **비오–사바르 법칙**으로 유한 도선 $\frac{\mu_0I}{4\pi s}(\sin\theta_2-\sin\theta_1)$, 유한 솔레노이드, 헬름홀츠 코일($d=R$, $B_0=(4/5)^{3/2}\mu_0NI/R$)의 장을 구한다.
 - 비오–사바르 법칙을 미분하면 $\nabla\cdot\mathbf{B}=0$ (자기 홀극 없음)과 $\nabla\times\mathbf{B}=\mu_0\mathbf{J}$ (앙페르 법칙)가 나온다. 적분형 $\oint\mathbf{B}\cdot d\mathbf{l}=\mu_0I_\text{둘러쌈}$ 은 대칭이 있을 때 장을 구하는 도구이다.
 - **벡터 퍼텐셜** $\mathbf{B}=\nabla\times\mathbf{A}$ 는 게이지 변환 $\mathbf{A}\to\mathbf{A}+\nabla\lambda$ 의 자유가 있고, 쿨롱 게이지에서 $\nabla^2\mathbf{A}=-\mu_0\mathbf{J}$, $\mathbf{A}=\frac{\mu_0}{4\pi}\int\mathbf{J}/\lvert\mathbf{r}-\mathbf{r}'\rvert\,d\tau'$ 이다. $\oint\mathbf{A}\cdot d\mathbf{l}=\Phi_B$ 는 게이지 불변이다.
-- **경계 조건** $\mathbf{B}_1-\mathbf{B}_2=\mu_0\mathbf{K}\times\hat{\mathbf{n}}$: 수직 성분은 연속, 나란한 성분이 면전류만큼 뛴다. $\mathbf{A}$ 는 연속이다.
+- **경계 조건** $\mathbf{B}_\text{위}-\mathbf{B}_\text{아래}=\mu_0\mathbf{K}\times\hat{\mathbf{n}}$: 수직 성분은 연속, 나란한 성분이 면전류만큼 뛴다. $\mathbf{A}$ 는 연속이다.
 - $\mathbf{A}$ 의 **다중극 전개**에서 홀극 항은 늘 0이고 쌍극자 항 $\frac{\mu_0}{4\pi}\frac{\mathbf{m}\times\hat{\mathbf{r}}}{r^2}$ 이 앞선다. $\mathbf{m}=I\mathbf{a}=\frac{1}{2}\int\mathbf{r}'\times\mathbf{J}\,d\tau'$ 은 원점과 무관하다.
 - 쌍극자 장 $\frac{\mu_0}{4\pi r^3}[3(\mathbf{m}\cdot\hat{\mathbf{r}})\hat{\mathbf{r}}-\mathbf{m}]$ 은 바깥에서 전기 쌍극자 장과 같은 꼴이며, 지구·원자·도는 대전체의 장을 기술한다. 도는 전하의 $m/L=q/2m$ 이다.
 - 정자기학은 정전기학과 발산·회전의 역할을 맞바꾼 구조이며, 자기 효과는 전기 효과의 $v^2/c^2$ 크기이다.
@@ -1469,7 +1469,7 @@ $$
 | $\nabla\cdot\mathbf{B}=0$, $\nabla\times\mathbf{B}=\mu_0\mathbf{J}$ | 정자기학의 기본 방정식 |
 | $\oint\mathbf{B}\cdot d\mathbf{l}=\mu_0I_\text{둘러쌈}$ | 앙페르 법칙(적분형) |
 | $\nabla^2\mathbf{A}=-\mu_0\mathbf{J}$, $\mathbf{A}=\frac{\mu_0}{4\pi}\int\frac{\mathbf{J}}{\lvert\mathbf{r}-\mathbf{r}'\rvert}d\tau'$ | 벡터 퍼텐셜(쿨롱 게이지) |
-| $\mathbf{B}_1-\mathbf{B}_2=\mu_0\mathbf{K}\times\hat{\mathbf{n}}$ | 경계 조건 |
+| $\mathbf{B}_\text{위}-\mathbf{B}_\text{아래}=\mu_0\mathbf{K}\times\hat{\mathbf{n}}$ | 경계 조건 |
 | $\mathbf{A}_\text{쌍극자}=\frac{\mu_0}{4\pi}\frac{\mathbf{m}\times\hat{\mathbf{r}}}{r^2}$, $\mathbf{B}_\text{쌍극자}=\frac{\mu_0}{4\pi r^3}[3(\mathbf{m}\cdot\hat{\mathbf{r}})\hat{\mathbf{r}}-\mathbf{m}]$ | 자기 쌍극자 |
 
 ### 핵심 용어

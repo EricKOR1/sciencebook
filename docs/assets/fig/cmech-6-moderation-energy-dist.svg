@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="t-cmech-6-moderation-energy-dist d-cmech-6-moderation-energy-dist">
+  <title id="t-cmech-6-moderation-energy-dist">그림 고전역학 6-4 중성자가 한 번 탄성 충돌한 뒤 남는 에너지의 분포</title>
+  <desc id="d-cmech-6-moderation-energy-dist">질량 중심 틀에서 등방 산란을 가정하면 T₁/T₀는 α와 1 사이에 고르게 분포한다. 수소(A = 1, α = 0): 0~1에서 높이 1인 직사각형, 평균 0.50. 탄소(A = 12, α = 0.716): 0.716~1에서 높이 1/(1 − α) = 3.52인 직사각형, 평균 0.858. 점선은 각 분포의 평균이다.</desc>
+  <style>
+    .c6-moderation-energy-dist-ax{stroke:var(--fig-ink);stroke-width:1.4;fill:none}
+    .c6-moderation-energy-dist-grid{stroke:var(--fig-line);stroke-width:0.7;stroke-dasharray:3 4;fill:none}
+    .c6-moderation-energy-dist-t{font-size:15px;fill:var(--fig-ink)}
+    .c6-moderation-energy-dist-s{font-size:14px;fill:var(--fig-muted)}
+    .c6-moderation-energy-dist-b{font-size:15px;fill:var(--fig-ink);font-weight:600}
+    .c6-moderation-energy-dist-tk{stroke:var(--fig-ink);stroke-width:1.2;fill:none}
+    .c6-moderation-energy-dist-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .c6-moderation-energy-dist-nf{fill:none}
+    .c6-moderation-energy-dist-dash{stroke-dasharray:6 4}
+    .c6-moderation-energy-dist-dot{stroke-dasharray:2 3}
+    .c6-moderation-energy-dist-sink{stroke:var(--fig-ink)} .c6-moderation-energy-dist-fink{fill:var(--fig-ink)}
+    .c6-moderation-energy-dist-smuted{stroke:var(--fig-muted)} .c6-moderation-energy-dist-fmuted{fill:var(--fig-muted)}
+    .c6-moderation-energy-dist-sline{stroke:var(--fig-line)} .c6-moderation-energy-dist-fline{fill:var(--fig-line)}
+    .c6-moderation-energy-dist-sblue{stroke:var(--fig-blue)} .c6-moderation-energy-dist-fblue{fill:var(--fig-blue)}
+    .c6-moderation-energy-dist-sred{stroke:var(--fig-red)} .c6-moderation-energy-dist-fred{fill:var(--fig-red)}
+    .c6-moderation-energy-dist-sgreen{stroke:var(--fig-green)} .c6-moderation-energy-dist-fgreen{fill:var(--fig-green)}
+    .c6-moderation-energy-dist-samber{stroke:var(--fig-amber)} .c6-moderation-energy-dist-famber{fill:var(--fig-amber)}
+    .c6-moderation-energy-dist-sviolet{stroke:var(--fig-violet)} .c6-moderation-energy-dist-fviolet{fill:var(--fig-violet)}
+    .c6-moderation-energy-dist-steal{stroke:var(--fig-teal)} .c6-moderation-energy-dist-fteal{fill:var(--fig-teal)}
+    .c6-moderation-energy-dist-saccent{stroke:var(--fig-accent)} .c6-moderation-energy-dist-faccent{fill:var(--fig-accent)}
+    .c6-moderation-energy-dist-qblue{fill:var(--fig-soft-blue)}
+    .c6-moderation-energy-dist-qred{fill:var(--fig-soft-red)}
+    .c6-moderation-energy-dist-qgreen{fill:var(--fig-soft-green)}
+    .c6-moderation-energy-dist-qamber{fill:var(--fig-soft-amber)}
+    .c6-moderation-energy-dist-qviolet{fill:var(--fig-soft-violet)}
+    .c6-moderation-energy-dist-qteal{fill:var(--fig-soft-teal)}
+    .c6-moderation-energy-dist-paper{fill:var(--fig-paper)} .c6-moderation-energy-dist-panel{fill:var(--fig-panel)}
+  </style>
+  <line x1="90" y1="290" x2="680" y2="290" class="c6-moderation-energy-dist-grid"/>
+  <line x1="90" y1="227.5" x2="680" y2="227.5" class="c6-moderation-energy-dist-grid"/>
+  <line x1="90" y1="165" x2="680" y2="165" class="c6-moderation-energy-dist-grid"/>
+  <line x1="90" y1="102.5" x2="680" y2="102.5" class="c6-moderation-energy-dist-grid"/>
+  <line x1="90" y1="40" x2="680" y2="40" class="c6-moderation-energy-dist-grid"/>
+  <path d="M90 40 L90 290 L680 290" class="c6-moderation-energy-dist-ax"/>
+  <line x1="90" y1="290" x2="90" y2="295" class="c6-moderation-energy-dist-tk"/>
+  <text x="90" y="309" text-anchor="middle" class="c6-moderation-energy-dist-s">0.0</text>
+  <line x1="208" y1="290" x2="208" y2="295" class="c6-moderation-energy-dist-tk"/>
+  <text x="208" y="309" text-anchor="middle" class="c6-moderation-energy-dist-s">0.2</text>
+  <line x1="326" y1="290" x2="326" y2="295" class="c6-moderation-energy-dist-tk"/>
+  <text x="326" y="309" text-anchor="middle" class="c6-moderation-energy-dist-s">0.4</text>
+  <line x1="444" y1="290" x2="444" y2="295" class="c6-moderation-energy-dist-tk"/>
+  <text x="444" y="309" text-anchor="middle" class="c6-moderation-energy-dist-s">0.6</text>
+  <line x1="562" y1="290" x2="562" y2="295" class="c6-moderation-energy-dist-tk"/>
+  <text x="562" y="309" text-anchor="middle" class="c6-moderation-energy-dist-s">0.8</text>
+  <line x1="680" y1="290" x2="680" y2="295" class="c6-moderation-energy-dist-tk"/>
+  <text x="680" y="309" text-anchor="middle" class="c6-moderation-energy-dist-s">1.0</text>
+  <line x1="85" y1="290" x2="90" y2="290" class="c6-moderation-energy-dist-tk"/>
+  <text x="82" y="294.5" text-anchor="end" class="c6-moderation-energy-dist-s">0</text>
+  <line x1="85" y1="227.5" x2="90" y2="227.5" class="c6-moderation-energy-dist-tk"/>
+  <text x="82" y="232" text-anchor="end" class="c6-moderation-energy-dist-s">1</text>
+  <line x1="85" y1="165" x2="90" y2="165" class="c6-moderation-energy-dist-tk"/>
+  <text x="82" y="169.5" text-anchor="end" class="c6-moderation-energy-dist-s">2</text>
+  <line x1="85" y1="102.5" x2="90" y2="102.5" class="c6-moderation-energy-dist-tk"/>
+  <text x="82" y="107" text-anchor="end" class="c6-moderation-energy-dist-s">3</text>
+  <line x1="85" y1="40" x2="90" y2="40" class="c6-moderation-energy-dist-tk"/>
+  <text x="82" y="44.5" text-anchor="end" class="c6-moderation-energy-dist-s">4</text>
+  <text x="385" y="330" text-anchor="middle" class="c6-moderation-energy-dist-t">T₁/T₀ (한 번 충돌한 뒤 남는 에너지 비율)</text>
+  <text x="40" y="165" text-anchor="middle" transform="rotate(-90 40 165)" class="c6-moderation-energy-dist-t">확률 밀도</text>
+  <rect x="90" y="227.5" width="590" height="62.5" rx="0" class="c6-moderation-energy-dist-sblue c6-moderation-energy-dist-qblue" style="stroke-width:2"/>
+  <rect x="512.4" y="69.9" width="167.6" height="220.1" class="c6-moderation-energy-dist-sred c6-moderation-energy-dist-qred" style="stroke-width:2;fill-opacity:0.85"/>
+  <line x1="385" y1="290" x2="385" y2="43.1" class="c6-moderation-energy-dist-nf c6-moderation-energy-dist-sblue c6-moderation-energy-dist-dash" style="stroke-width:1.6"/>
+  <line x1="596.2" y1="290" x2="596.2" y2="43.1" class="c6-moderation-energy-dist-nf c6-moderation-energy-dist-sred c6-moderation-energy-dist-dash" style="stroke-width:1.6"/>
+  <text x="385" y="211.9" text-anchor="middle" class="c6-moderation-energy-dist-t c6-moderation-energy-dist-fblue c6-moderation-energy-dist-halo">수소(A = 1): 높이 1</text>
+  <text x="391" y="65" class="c6-moderation-energy-dist-s c6-moderation-energy-dist-fblue c6-moderation-energy-dist-halo">평균 0.50</text>
+  <text x="504.4" y="90" text-anchor="end" class="c6-moderation-energy-dist-t c6-moderation-energy-dist-fred c6-moderation-energy-dist-halo">탄소(A = 12)</text>
+  <text x="504.4" y="111.9" text-anchor="end" class="c6-moderation-energy-dist-s c6-moderation-energy-dist-fred c6-moderation-energy-dist-halo">높이 1/(1 − α) = 3.52</text>
+  <text x="596.2" y="48" text-anchor="middle" class="c6-moderation-energy-dist-s c6-moderation-energy-dist-fred c6-moderation-energy-dist-halo">평균 0.858</text>
+  <text x="512.4" y="284" text-anchor="end" class="c6-moderation-energy-dist-s c6-moderation-energy-dist-fred c6-moderation-energy-dist-halo" dx="-4">α = 0.716</text>
+</svg>

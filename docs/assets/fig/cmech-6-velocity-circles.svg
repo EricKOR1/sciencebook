@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="t-cmech-6-velocity-circles d-cmech-6-velocity-circles">
+  <title id="t-cmech-6-velocity-circles">그림 고전역학 6-3 탄성 충돌의 속도 도형(뉴턴 원) — 질량비에 따른 세 경우</title>
+  <desc id="d-cmech-6-velocity-circles">원점 O에서 질량 중심 속도 V(길이 V)를 그리고 그 끝 C를 중심으로 반지름 u₁인 원을 그리면, 충돌 뒤 입자 1의 실험실 속도 v₁은 O에서 원 위의 점 P로 가는 화살표이다. (가) γ = V/u₁ = 0.5: O가 원 안에 있어 θ가 0°~180° 모두 가능(그림은 Θ = 140°, θ = 112.5°). (나) γ = 1: O가 원 위에 있어 θ = Θ/2(그림은 Θ = 120°, θ = 60°), 최대 90°. (다) γ = 2: O가 원 밖에 있어 O에서 그은 접선이 최대 산란각 θmax = 30°(sin θmax = 1/γ, 접점에서 Θ = 120°)를 주고, θ = 18°인 직선은 원과 두 점(빠른 P와 느린 P′)에서 만난다.</desc>
+  <style>
+    .c6-velocity-circles-ax{stroke:var(--fig-ink);stroke-width:1.4;fill:none}
+    .c6-velocity-circles-grid{stroke:var(--fig-line);stroke-width:0.7;stroke-dasharray:3 4;fill:none}
+    .c6-velocity-circles-t{font-size:15px;fill:var(--fig-ink)}
+    .c6-velocity-circles-s{font-size:14px;fill:var(--fig-muted)}
+    .c6-velocity-circles-b{font-size:15px;fill:var(--fig-ink);font-weight:600}
+    .c6-velocity-circles-tk{stroke:var(--fig-ink);stroke-width:1.2;fill:none}
+    .c6-velocity-circles-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .c6-velocity-circles-nf{fill:none}
+    .c6-velocity-circles-dash{stroke-dasharray:6 4}
+    .c6-velocity-circles-dot{stroke-dasharray:2 3}
+    .c6-velocity-circles-sink{stroke:var(--fig-ink)} .c6-velocity-circles-fink{fill:var(--fig-ink)}
+    .c6-velocity-circles-smuted{stroke:var(--fig-muted)} .c6-velocity-circles-fmuted{fill:var(--fig-muted)}
+    .c6-velocity-circles-sline{stroke:var(--fig-line)} .c6-velocity-circles-fline{fill:var(--fig-line)}
+    .c6-velocity-circles-sblue{stroke:var(--fig-blue)} .c6-velocity-circles-fblue{fill:var(--fig-blue)}
+    .c6-velocity-circles-sred{stroke:var(--fig-red)} .c6-velocity-circles-fred{fill:var(--fig-red)}
+    .c6-velocity-circles-sgreen{stroke:var(--fig-green)} .c6-velocity-circles-fgreen{fill:var(--fig-green)}
+    .c6-velocity-circles-samber{stroke:var(--fig-amber)} .c6-velocity-circles-famber{fill:var(--fig-amber)}
+    .c6-velocity-circles-sviolet{stroke:var(--fig-violet)} .c6-velocity-circles-fviolet{fill:var(--fig-violet)}
+    .c6-velocity-circles-steal{stroke:var(--fig-teal)} .c6-velocity-circles-fteal{fill:var(--fig-teal)}
+    .c6-velocity-circles-saccent{stroke:var(--fig-accent)} .c6-velocity-circles-faccent{fill:var(--fig-accent)}
+    .c6-velocity-circles-qblue{fill:var(--fig-soft-blue)}
+    .c6-velocity-circles-qred{fill:var(--fig-soft-red)}
+    .c6-velocity-circles-qgreen{fill:var(--fig-soft-green)}
+    .c6-velocity-circles-qamber{fill:var(--fig-soft-amber)}
+    .c6-velocity-circles-qviolet{fill:var(--fig-soft-violet)}
+    .c6-velocity-circles-qteal{fill:var(--fig-soft-teal)}
+    .c6-velocity-circles-paper{fill:var(--fig-paper)} .c6-velocity-circles-panel{fill:var(--fig-panel)}
+  </style>
+  <text x="120" y="40" text-anchor="middle" class="c6-velocity-circles-b">(가) γ = 0.5 : O가 원 안</text>
+  <line x1="34" y1="200" x2="180" y2="200" class="c6-velocity-circles-nf c6-velocity-circles-sline c6-velocity-circles-dot" style="stroke-width:1"/>
+  <circle cx="106" cy="200" r="60" class="c6-velocity-circles-steal c6-velocity-circles-nf" style="stroke-width:1.6"/>
+  <line x1="76" y1="200" x2="99" y2="200" class="c6-velocity-circles-nf c6-velocity-circles-sgreen" style="stroke-width:2.6"/>
+  <path d="M106 200 L96.6 203.5 L96.6 196.5 Z" class="c6-velocity-circles-fgreen" style="stroke:none"/>
+  <circle cx="76" cy="200" r="3.2" class="c6-velocity-circles-fink" style="stroke:none"/>
+  <circle cx="106" cy="200" r="2.6" class="c6-velocity-circles-fteal" style="stroke:none"/>
+  <text x="70" y="220" text-anchor="end" class="c6-velocity-circles-b">O</text>
+  <text x="109" y="220" class="c6-velocity-circles-b c6-velocity-circles-fteal">C</text>
+  <text x="91" y="192" text-anchor="middle" class="c6-velocity-circles-b c6-velocity-circles-fgreen c6-velocity-circles-halo"><tspan font-weight="bold">V</tspan></text>
+  <line x1="106" y1="200" x2="60" y2="161.4" class="c6-velocity-circles-nf c6-velocity-circles-steal c6-velocity-circles-dash" style="stroke-width:1.6"/>
+  <line x1="76" y1="200" x2="63" y2="168.5" class="c6-velocity-circles-nf c6-velocity-circles-sblue" style="stroke-width:2.6"/>
+  <path d="M60 161.4 L67.6 169.5 L60.4 172.4 Z" class="c6-velocity-circles-fblue" style="stroke:none"/>
+  <circle cx="60" cy="161.4" r="3.4" class="c6-velocity-circles-fblue" style="stroke:none"/>
+  <text x="52" y="153.4" text-anchor="end" class="c6-velocity-circles-b">P</text>
+  <path d="M126 200 L126 198.9 L125.9 197.9 L125.7 196.8 L125.6 195.8 L125.3 194.8 L125 193.7 L124.6 192.7 L124.2 191.8 L123.8 190.8 L123.2 189.9 L122.7 189 L122.1 188.1 L121.4 187.3 L120.7 186.5 L120 185.7 L119.2 185 L118.4 184.3 L117.5 183.7 L116.6 183.1 L115.7 182.5 L114.8 182 L113.8 181.6 L112.8 181.2 L111.8 180.9 L110.8 180.6 L109.8 180.4 L108.7 180.2 L107.7 180.1 L106.6 180 L105.5 180 L104.5 180.1 L103.4 180.2 L102.4 180.3 L101.3 180.6 L100.3 180.8 L99.3 181.2 L98.3 181.5 L97.3 182 L96.4 182.5 L95.5 183 L94.6 183.6 L93.7 184.2 L92.9 184.9 L92.1 185.6 L91.4 186.3 L90.7 187.1" class="c6-velocity-circles-steal c6-velocity-circles-nf" style="stroke-width:1.3"/>
+  <path d="M110 200 L110 198.2 L109.8 196.4 L109.6 194.6 L109.2 192.8 L108.8 191.1 L108.3 189.4 L107.7 187.7 L107 186 L106.2 184.4 L105.3 182.8 L104.4 181.3 L103.3 179.8 L102.2 178.4 L101 177 L99.8 175.7 L98.5 174.5 L97.1 173.3 L95.6 172.2 L94.1 171.2 L92.6 170.3 L91 169.5 L89.3 168.7 L87.7 168.1 L86 167.5 L84.2 167 L82.5 166.6 L80.7 166.3 L78.9 166.1 L77.1 166 L75.3 166 L73.5 166.1 L71.7 166.3 L69.9 166.6 L68.1 166.9 L66.4 167.4 L64.7 167.9 L63 168.6" class="c6-velocity-circles-sblue c6-velocity-circles-nf" style="stroke-width:1.3"/>
+  <text x="122.3" y="167.7" class="c6-velocity-circles-t c6-velocity-circles-fteal c6-velocity-circles-halo">Θ</text>
+  <text x="80" y="156" class="c6-velocity-circles-t c6-velocity-circles-fblue c6-velocity-circles-halo">θ</text>
+  <text x="38" y="207.4" class="c6-velocity-circles-b c6-velocity-circles-fblue c6-velocity-circles-halo"><tspan font-weight="bold">v</tspan>₁</text>
+  <text x="114" y="252" class="c6-velocity-circles-t c6-velocity-circles-fteal c6-velocity-circles-halo">u₁</text>
+  <text x="120" y="310" text-anchor="middle" class="c6-velocity-circles-s">θ &gt; 90°도 가능, θ와 Θ가 일대일</text>
+  <text x="120" y="330" text-anchor="middle" class="c6-velocity-circles-s">(그림: Θ = 140°, θ = 112.5°)</text>
+  <line x1="106" y1="200" x2="144.6" y2="246" class="c6-velocity-circles-nf c6-velocity-circles-steal c6-velocity-circles-dot" style="stroke-width:1.1"/>
+  <text x="360" y="40" text-anchor="middle" class="c6-velocity-circles-b">(나) γ = 1 : O가 원 위</text>
+  <line x1="280" y1="200" x2="434" y2="200" class="c6-velocity-circles-nf c6-velocity-circles-sline c6-velocity-circles-dot" style="stroke-width:1"/>
+  <circle cx="360" cy="200" r="60" class="c6-velocity-circles-steal c6-velocity-circles-nf" style="stroke-width:1.6"/>
+  <line x1="300" y1="200" x2="353" y2="200" class="c6-velocity-circles-nf c6-velocity-circles-sgreen" style="stroke-width:2.6"/>
+  <path d="M360 200 L350.6 203.5 L350.6 196.5 Z" class="c6-velocity-circles-fgreen" style="stroke:none"/>
+  <circle cx="300" cy="200" r="3.2" class="c6-velocity-circles-fink" style="stroke:none"/>
+  <circle cx="360" cy="200" r="2.6" class="c6-velocity-circles-fteal" style="stroke:none"/>
+  <text x="294" y="220" text-anchor="middle" class="c6-velocity-circles-b">O</text>
+  <text x="363" y="220" class="c6-velocity-circles-b c6-velocity-circles-fteal">C</text>
+  <text x="330" y="192" text-anchor="middle" class="c6-velocity-circles-b c6-velocity-circles-fgreen c6-velocity-circles-halo"><tspan font-weight="bold">V</tspan></text>
+  <line x1="360" y1="200" x2="330" y2="148" class="c6-velocity-circles-nf c6-velocity-circles-steal c6-velocity-circles-dash" style="stroke-width:1.6"/>
+  <line x1="300" y1="200" x2="326.1" y2="154.7" class="c6-velocity-circles-nf c6-velocity-circles-sblue" style="stroke-width:2.6"/>
+  <path d="M330 148 L328.2 158.9 L321.5 155 Z" class="c6-velocity-circles-fblue" style="stroke:none"/>
+  <circle cx="330" cy="148" r="3.4" class="c6-velocity-circles-fblue" style="stroke:none"/>
+  <text x="338" y="140" class="c6-velocity-circles-b">P</text>
+  <path d="M380 200 L380 199 L379.9 197.9 L379.8 196.9 L379.6 195.8 L379.3 194.8 L379 193.8 L378.7 192.8 L378.3 191.9 L377.8 190.9 L377.3 190 L376.8 189.1 L376.2 188.2 L375.5 187.4 L374.9 186.6 L374.1 185.9 L373.4 185.1 L372.6 184.5 L371.8 183.8 L370.9 183.2 L370 182.7 L369.1 182.2 L368.1 181.7 L367.2 181.3 L366.2 181 L365.2 180.7 L364.2 180.4 L363.1 180.2 L362.1 180.1 L361 180 L360 180 L359 180 L357.9 180.1 L356.9 180.2 L355.8 180.4 L354.8 180.7 L353.8 181 L352.8 181.3 L351.9 181.7 L350.9 182.2 L350 182.7" class="c6-velocity-circles-steal c6-velocity-circles-nf" style="stroke-width:1.3"/>
+  <path d="M340 200 L339.9 197.8 L339.8 195.6 L339.5 193.4 L339 191.3 L338.5 189.1 L337.8 187 L337.1 184.9 L336.2 182.9 L335.2 181 L334.1 179.1 L332.9 177.2 L331.6 175.4 L330.2 173.7 L328.7 172.1 L327.1 170.6 L325.4 169.1 L323.7 167.8 L321.9 166.5 L320 165.4" class="c6-velocity-circles-sblue c6-velocity-circles-nf" style="stroke-width:1.3"/>
+  <text x="377" y="169.8" class="c6-velocity-circles-t c6-velocity-circles-fteal c6-velocity-circles-halo">Θ</text>
+  <text x="344" y="174" class="c6-velocity-circles-t c6-velocity-circles-fblue c6-velocity-circles-halo">θ</text>
+  <text x="299" y="170" class="c6-velocity-circles-b c6-velocity-circles-fblue c6-velocity-circles-halo"><tspan font-weight="bold">v</tspan>₁</text>
+  <text x="394" y="246" class="c6-velocity-circles-t c6-velocity-circles-fteal c6-velocity-circles-halo">u₁</text>
+  <text x="360" y="310" text-anchor="middle" class="c6-velocity-circles-s">θ = Θ/2, 최대 90°</text>
+  <text x="360" y="330" text-anchor="middle" class="c6-velocity-circles-s">(그림: Θ = 120°, θ = 60°)</text>
+  <line x1="360" y1="200" x2="398.6" y2="246" class="c6-velocity-circles-nf c6-velocity-circles-steal c6-velocity-circles-dot" style="stroke-width:1.1"/>
+  <text x="600" y="40" text-anchor="middle" class="c6-velocity-circles-b">(다) γ = 2 : O가 원 밖</text>
+  <line x1="465" y1="200" x2="679" y2="200" class="c6-velocity-circles-nf c6-velocity-circles-sline c6-velocity-circles-dot" style="stroke-width:1"/>
+  <circle cx="605" cy="200" r="60" class="c6-velocity-circles-steal c6-velocity-circles-nf" style="stroke-width:1.6"/>
+  <line x1="485" y1="200" x2="598" y2="200" class="c6-velocity-circles-nf c6-velocity-circles-sgreen" style="stroke-width:2.6"/>
+  <path d="M605 200 L595.6 203.5 L595.6 196.5 Z" class="c6-velocity-circles-fgreen" style="stroke:none"/>
+  <circle cx="485" cy="200" r="3.2" class="c6-velocity-circles-fink" style="stroke:none"/>
+  <circle cx="605" cy="200" r="2.6" class="c6-velocity-circles-fteal" style="stroke:none"/>
+  <text x="479" y="220" text-anchor="middle" class="c6-velocity-circles-b">O</text>
+  <text x="608" y="220" class="c6-velocity-circles-b c6-velocity-circles-fteal">C</text>
+  <text x="545" y="192" text-anchor="middle" class="c6-velocity-circles-b c6-velocity-circles-fgreen c6-velocity-circles-halo"><tspan font-weight="bold">V</tspan></text>
+  <line x1="485" y1="200" x2="597.5" y2="135" class="c6-velocity-circles-nf c6-velocity-circles-sred c6-velocity-circles-dash" style="stroke-width:1.3"/>
+  <circle cx="575" cy="148" r="3" class="c6-velocity-circles-fred" style="stroke:none"/>
+  <line x1="605" y1="200" x2="575" y2="148" class="c6-velocity-circles-nf c6-velocity-circles-steal c6-velocity-circles-dot" style="stroke-width:1.1"/>
+  <path d="M577 200 L576.9 195.2 L576.5 190.4 L575.9 185.6 L575 180.9 L573.9 176.2 L572.5 171.6 L570.9 167 L569 162.6 L567 158.2 L564.7 154" class="c6-velocity-circles-sred c6-velocity-circles-nf" style="stroke-width:1.3"/>
+  <text x="581" y="170" class="c6-velocity-circles-s c6-velocity-circles-fred c6-velocity-circles-halo">θmax = 30°</text>
+  <text x="569" y="138" text-anchor="middle" class="c6-velocity-circles-b c6-velocity-circles-fred">T</text>
+  <line x1="485" y1="200" x2="631.7" y2="152.3" class="c6-velocity-circles-nf c6-velocity-circles-sblue" style="stroke-width:2.4"/>
+  <path d="M638.4 150.2 L630.6 156.4 L628.4 149.7 Z" class="c6-velocity-circles-fblue" style="stroke:none"/>
+  <line x1="485" y1="200" x2="548.7" y2="179.3" class="c6-velocity-circles-nf c6-velocity-circles-sviolet" style="stroke-width:3.2"/>
+  <circle cx="548.7" cy="179.3" r="3.6" class="c6-velocity-circles-fviolet" style="stroke:none"/>
+  <circle cx="638.4" cy="150.2" r="3.4" class="c6-velocity-circles-fblue" style="stroke:none"/>
+  <text x="642.4" y="141.2" class="c6-velocity-circles-s c6-velocity-circles-fblue c6-velocity-circles-halo">P (빠름)</text>
+  <text x="542.7" y="167.3" text-anchor="middle" class="c6-velocity-circles-s c6-velocity-circles-fviolet c6-velocity-circles-halo">P′ (느림)</text>
+  <path d="M535 200 L535 198 L534.8 196.1 L534.7 194.1 L534.4 192.2 L534 190.2 L533.6 188.3 L533.1 186.4 L532.6 184.5" class="c6-velocity-circles-sblue c6-velocity-circles-nf" style="stroke-width:1.2"/>
+  <text x="539" y="196" class="c6-velocity-circles-t c6-velocity-circles-fblue c6-velocity-circles-halo">θ</text>
+  <text x="645" y="252" class="c6-velocity-circles-t c6-velocity-circles-fteal c6-velocity-circles-halo">u₁</text>
+  <line x1="605" y1="200" x2="643.6" y2="246" class="c6-velocity-circles-nf c6-velocity-circles-steal c6-velocity-circles-dot" style="stroke-width:1.1"/>
+  <text x="600" y="310" text-anchor="middle" class="c6-velocity-circles-s">sin θmax = 1/γ, 한 θ에 P가 둘</text>
+  <text x="600" y="330" text-anchor="middle" class="c6-velocity-circles-s">(접점 T에서 Θ = 120°)</text>
+  <text x="360" y="352" text-anchor="middle" class="c6-velocity-circles-s">γ = V/u₁ = m₁/m₂ · 세 그림 모두 u₁의 길이를 같게 그렸다</text>
+</svg>

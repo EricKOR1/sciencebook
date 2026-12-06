@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 350" role="img" aria-labelledby="t-cmech-10-compton-kinematics d-cmech-10-compton-kinematics">
+  <title id="t-cmech-10-compton-kinematics">그림 고전역학 10-12 콤프턴 산란의 운동학</title>
+  <desc id="d-cmech-10-compton-kinematics">왼쪽에서 들어온 광자(k)가 정지한 전자(p)에 산란되어 위쪽으로 각 θ 방향(k′)으로 나가고, 전자는 아래쪽으로 각 φ 방향(p′)으로 튀어 나간다. 오른쪽은 운동량 보존 k = k′ + p′의 삼각형이다.</desc>
+  <style>
+    .cm10cs-ax{stroke:var(--fig-ink);stroke-width:1.4;fill:none}
+    .cm10cs-grid{stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:3 4;fill:none}
+    .cm10cs-t{font-size:14px;fill:var(--fig-ink)}
+    .cm10cs-s{font-size:13px;fill:var(--fig-muted)}
+    .cm10cs-b{font-size:14px;fill:var(--fig-ink);font-weight:600}
+    .cm10cs-tk{stroke:var(--fig-ink);stroke-width:1.2}
+    .cm10cs-blue{stroke:var(--fig-blue);stroke-width:2;fill:none}
+    .cm10cs-red{stroke:var(--fig-red);stroke-width:2.4;fill:none}
+    .cm10cs-green{stroke:var(--fig-green);stroke-width:2.4;fill:none}
+    .cm10cs-amber{stroke:var(--fig-amber);stroke-width:2.4;fill:none}
+    .cm10cs-violet{stroke:var(--fig-violet);stroke-width:2.4;fill:none}
+    .cm10cs-gray{stroke:var(--fig-line);stroke-width:1.6;fill:none}
+    .cm10cs-light{stroke:var(--fig-amber);stroke-width:1.4;stroke-dasharray:5 4;fill:none}
+    .cm10cs-dash{stroke:var(--fig-muted);stroke-width:1.3;stroke-dasharray:5 4;fill:none}
+    .cm10cs-dotg{stroke:var(--fig-ink);stroke-width:1.2;stroke-dasharray:2 4;fill:none}
+    .cm10cs-ink{stroke:var(--fig-ink);stroke-width:2.6;fill:none}
+    .cm10cs-pt{fill:var(--fig-ink);stroke:var(--fig-paper);stroke-width:1.5}
+    .cm10cs-ptb{fill:var(--fig-blue);stroke:var(--fig-paper);stroke-width:1.5}
+    .cm10cs-ptr{fill:var(--fig-red);stroke:var(--fig-paper);stroke-width:1.5}
+    .cm10cs-ptv{fill:var(--fig-violet);stroke:var(--fig-paper);stroke-width:1.5}
+    .cm10cs-tb{font-size:14px;fill:var(--fig-blue)}
+    .cm10cs-tr{font-size:14px;fill:var(--fig-red)}
+    .cm10cs-tg{font-size:14px;fill:var(--fig-green)}
+    .cm10cs-ta{font-size:14px;fill:var(--fig-amber)}
+    .cm10cs-tv{font-size:14px;fill:var(--fig-violet)}
+    .cm10cs-box{fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1}
+    .cm10cs-hl{fill:var(--fig-soft-amber);stroke:none}
+    .cm10cs-ahb{fill:var(--fig-blue)}
+    .cm10cs-ahk{fill:var(--fig-ink)}
+    .cm10cs-arc{stroke:var(--fig-ink);stroke-width:1.2;fill:none}
+
+  </style>
+  <line x1="30" y1="190" x2="213.2" y2="190" style="stroke:var(--fig-amber);stroke-width:2.4;fill:none;stroke-dasharray:7 4"/><path d="M222 190 L211.8 194.1 L211.8 185.9 Z" style="fill:var(--fig-amber)"/>
+  <text x="120" y="178" text-anchor="middle" class="cm10cs-ta" font-weight="600">입사 광자 k</text>
+  <line x1="230" y1="190" x2="380" y2="190" class="cm10cs-dotg"/>
+  <circle cx="230" cy="190" r="7" style="fill:var(--fig-blue);stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="224" y="218" text-anchor="end" class="cm10cs-tb">정지한 전자 p</text>
+  <line x1="233.9" y1="185.4" x2="314.3" y2="89.5" style="stroke:var(--fig-amber);stroke-width:2.4;fill:none;stroke-dasharray:7 4"/><path d="M320 82.8 L316.5 93.2 L310.3 88 Z" style="fill:var(--fig-amber)"/>
+  <text x="326" y="78.8" text-anchor="start" class="cm10cs-ta" font-weight="600">산란된 광자 k′</text>
+  <line x1="230" y1="190" x2="324" y2="290.8" style="stroke:var(--fig-blue);stroke-width:2.6;fill:none"/><path d="M330 297.2 L320.1 292.6 L326 287 Z" style="fill:var(--fig-blue)"/>
+  <text x="338" y="311.2" text-anchor="start" class="cm10cs-tb" font-weight="600">튀어 나가는 전자 p′</text>
+  <path d="M276 190 A46 46 0 0 0 259.6 154.8" class="cm10cs-arc"/>
+  <text x="282" y="176" text-anchor="start" class="cm10cs-b">θ</text>
+  <path d="M276 190 A46 46 0 0 1 261.4 223.6" class="cm10cs-arc"/>
+  <text x="282" y="216" text-anchor="start" class="cm10cs-b">φ</text>
+  <text x="470" y="40" text-anchor="start" class="cm10cs-b">운동량 삼각형 k = k′ + p′</text>
+  <line x1="470" y1="230" x2="661.2" y2="230" style="stroke:var(--fig-amber);stroke-width:2.4;fill:none;stroke-dasharray:7 4"/><path d="M670 230 L659.8 234.1 L659.8 225.9 Z" style="fill:var(--fig-amber)"/>
+  <line x1="470" y1="230" x2="559.1" y2="123.9" style="stroke:var(--fig-amber);stroke-width:2.4;fill:none;stroke-dasharray:7 4"/><path d="M564.7 117.1 L561.3 127.6 L555 122.3 Z" style="fill:var(--fig-amber)"/>
+  <line x1="564.7" y1="117.1" x2="664" y2="223.6" style="stroke:var(--fig-blue);stroke-width:2.6;fill:none"/><path d="M670 230 L660 225.3 L666 219.7 Z" style="fill:var(--fig-blue)"/>
+  <text x="570" y="252" text-anchor="middle" class="cm10cs-ta" font-weight="600">k</text>
+  <text x="507.4" y="169.6" text-anchor="end" class="cm10cs-ta" font-weight="600">k′</text>
+  <text x="627.4" y="169.6" text-anchor="start" class="cm10cs-tb" font-weight="600">p′</text>
+  <text x="20" y="330" text-anchor="start" class="cm10cs-s">파선: 광자, 실선: 전자. 화살표 길이는 E = mc², θ = 50°일 때 운동량 크기에 비례(φ ≈ 47°).</text>
+</svg>

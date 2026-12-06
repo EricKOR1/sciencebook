@@ -170,14 +170,14 @@ $$
 
 $$
 \begin{aligned}
-\tau &= 2\cdot IaB\cdot\frac{b}{2}\sin\theta = (Iab)B\sin\theta \\
-&\Rightarrow\quad \boldsymbol{\tau} = \mathbf{m}\times\mathbf{B}
+N &= 2\cdot IaB\cdot\frac{b}{2}\sin\theta = (Iab)B\sin\theta \\
+&\Rightarrow\quad \mathbf{N} = \mathbf{m}\times\mathbf{B}
 \end{aligned}
 $$
 
-이다. 길이 $b$ 인 두 변의 힘은 같은 작용선 위에서 서로 지워진다. 알짜 힘은 $I\oint d\mathbf{l}\times\mathbf{B} = I\left(\oint d\mathbf{l}\right)\times\mathbf{B} = 0$ 이다. 모양이 아무리 복잡한 고리도 작은 직사각형 고리들의 합(이웃한 변의 전류는 지워진다)으로 쪼갤 수 있으므로, 균일한 장에서는 **모든** 전류 고리에 대해 $\boldsymbol{\tau} = \mathbf{m}\times\mathbf{B}$, $\mathbf{F} = 0$ 이다.
+이다(토크는 「물질 속의 전기장」처럼 $\mathbf{N}$ 으로 쓴다. 일반물리학의 $\vec{\tau}$ 와 같은 양이고, $\tau$ 는 부피 요소 $d\tau$ 에 쓴다). 길이 $b$ 인 두 변의 힘은 같은 작용선 위에서 서로 지워진다. 알짜 힘은 $I\oint d\mathbf{l}\times\mathbf{B} = I\left(\oint d\mathbf{l}\right)\times\mathbf{B} = 0$ 이다. 모양이 아무리 복잡한 고리도 작은 직사각형 고리들의 합(이웃한 변의 전류는 지워진다)으로 쪼갤 수 있으므로, 균일한 장에서는 **모든** 전류 고리에 대해 $\mathbf{N} = \mathbf{m}\times\mathbf{B}$, $\mathbf{F} = 0$ 이다.
 
-<!-- 그림 요청: 균일한 자기장 B(+z, 파란 평행 화살표 5개) 속의 직사각형 전류 고리를 비스듬히 본 3차원 그림. 고리 법선(m 방향, 빨간 화살표)이 z축과 각 θ = 35°. 회전축(x축)과 나란한 길이 a인 두 변에 크기가 같고 방향이 반대인 힘 F = IaB (녹색 화살표, 하나는 +y, 다른 하나는 −y), 지레팔 (b/2)sinθ 표시. 길이 b인 두 변의 힘은 같은 선 위에서 반대 방향(회색 화살표). m은 z축에서 +y 쪽으로 기울어진 것으로 그리고, 알짜 토크 τ = m × B 는 +x 방향(m을 B 쪽으로 돌리는 방향)으로 보라색 굽은 화살표로. -->
+<!-- 그림 요청: 균일한 자기장 B(+z, 파란 평행 화살표 5개) 속의 직사각형 전류 고리를 비스듬히 본 3차원 그림. 고리 법선(m 방향, 빨간 화살표)이 z축과 각 θ = 35°. 회전축(x축)과 나란한 길이 a인 두 변에 크기가 같고 방향이 반대인 힘 F = IaB (녹색 화살표, 하나는 +y, 다른 하나는 −y), 지레팔 (b/2)sinθ 표시. 길이 b인 두 변의 힘은 같은 선 위에서 반대 방향(회색 화살표). m은 z축에서 +y 쪽으로 기울어진 것으로 그리고, 알짜 토크 N = m × B 는 +x 방향(m을 B 쪽으로 돌리는 방향)으로 보라색 굽은 화살표로. -->
 
 토크가 쌍극자를 $\mathbf{B}$ 쪽으로 돌리므로, 쌍극자를 $\theta$ 만큼 돌려 놓는 데 필요한 일을 퍼텐셜 에너지로 쓸 수 있다.
 
@@ -1197,7 +1197,7 @@ $H = NI/2\pi s = 200/(2\pi\times0.10) = 318\ \mathrm{A/m}$ (물질과 무관). $
 
 **정답** (1) $0.087\ \mathrm{N\cdot m}$ (2) $-0.050\ \mathrm{J}$ (3) $0.20\ \mathrm{J}$ (4) 0
 
-(1) $\tau = mB\sin60^\circ = 0.0866\ \mathrm{N\cdot m}$ (2) $U = -mB\cos60^\circ = -0.050\ \mathrm{J}$ (3) $U(180^\circ) - U(0^\circ) = 2mB = 0.20\ \mathrm{J}$ (4) 장이 균일하므로 $\nabla(\mathbf{m}\cdot\mathbf{B}) = 0$.
+(1) $N = mB\sin60^\circ = 0.0866\ \mathrm{N\cdot m}$ (2) $U = -mB\cos60^\circ = -0.050\ \mathrm{J}$ (3) $U(180^\circ) - U(0^\circ) = 2mB = 0.20\ \mathrm{J}$ (4) 장이 균일하므로 $\nabla(\mathbf{m}\cdot\mathbf{B}) = 0$.
 
 </details>
 
@@ -1417,7 +1417,7 @@ $\Delta m = \dfrac{e^2a_0^2B}{4m_\mathrm{e}} = \dfrac{(1.602\times10^{-19})^2(0.
 
 | 주요 식 | 쓰임 |
 |---|---|
-| $\boldsymbol{\tau} = \mathbf{m}\times\mathbf{B}$, $\mathbf{F} = \nabla(\mathbf{m}\cdot\mathbf{B})$, $U = -\mathbf{m}\cdot\mathbf{B}$ | 쌍극자의 토크·힘·에너지 |
+| $\mathbf{N} = \mathbf{m}\times\mathbf{B}$, $\mathbf{F} = \nabla(\mathbf{m}\cdot\mathbf{B})$, $U = -\mathbf{m}\cdot\mathbf{B}$ | 쌍극자의 토크·힘·에너지 |
 | $\chi_\text{반자성} = -\mu_0n_ee^2\langle r^2\rangle/6m_\mathrm{e}$ | 반자성 어림 |
 | $M = nm\,\mathcal{L}(mB/k_\mathrm{B}T)$, $\chi = \mu_0nm^2/3k_\mathrm{B}T$ | 상자성(랑주뱅·퀴리) |
 | $\mathbf{J}_b = \nabla\times\mathbf{M}$, $\mathbf{K}_b = \mathbf{M}\times\hat{\mathbf{n}}$ | 속박 전류 |

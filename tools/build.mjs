@@ -178,7 +178,12 @@ function protectMath(md, store) {
   const parts = md.split(/(```[\s\S]*?```|`[^`\n]+`)/g);
   return parts.map((p, i) => {
     if (i % 2) return p;
-    p = p.replace(/\$\$([\s\S]+?)\$\$/g, (_, tex) => { store.push({ tex, display: true }); return `@@MATH${store.length - 1}@@`; });
+    p = p.replace(/\$\$([\s\S]+?)\$\$/g, (_, tex) => {
+      // 강조 상자(> …) 안의 여러 줄 수식: 줄 머리의 인용 표시 '>' 가 수식에 섞여 들어가지 않게 떼어 낸다.
+      const rest = tex.split('\n').slice(1);
+      if (rest.length && rest.every((l) => /^\s*>/.test(l))) tex = tex.replace(/\n[ \t]*(?:>[ \t]?)+/g, '\n');
+      store.push({ tex, display: true }); return `@@MATH${store.length - 1}@@`;
+    });
     p = p.replace(/(^|[^\\$])\$([^\s$](?:[^$\n]*?[^\s$\\])?)\$(?!\d)/g, (_, pre, tex) => { store.push({ tex, display: false }); return `${pre}@@MATH${store.length - 1}@@`; });
     return p;
   }).join('');
