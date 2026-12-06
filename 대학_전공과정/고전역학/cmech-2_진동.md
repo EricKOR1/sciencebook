@@ -163,7 +163,10 @@ $$
 #### 에너지
 
 $$
-E = \frac12m\dot{x}^2 + \frac12kx^2 = \frac12kA^2\left[\sin^2(\omega_0t + \phi) + \cos^2(\omega_0t + \phi)\right] = \frac12kA^2
+\begin{aligned}
+E &= \frac12m\dot{x}^2 + \frac12kx^2 \\
+&= \frac12kA^2\left[\sin^2(\omega_0t + \phi) + \cos^2(\omega_0t + \phi)\right] = \frac12kA^2
+\end{aligned}
 $$
 
 운동 에너지와 퍼텐셜 에너지는 진동수 $2\omega_0$ 로 주고받고, 한 주기 평균은 각각 $E/2$ 로 같다($\langle\cos^2\rangle = \frac12$). 이 '평균의 같음'은 퍼텐셜이 $x^2$ 에 비례하기 때문이다. 일반적으로 $U \propto x^n$ 이면 $\langle K\rangle = \frac{n}{2}\langle U\rangle$ 이며(비리얼 정리, 고전역학 6), $n = 2$ 가 조화 진동자이다.
@@ -301,7 +304,7 @@ $$
 |---|---|---|---|
 | 약감쇠 | $\beta < \omega_0$ | $Ae^{-\beta t}\cos(\omega_1t + \phi)$, $\omega_1 = \sqrt{\omega_0^2 - \beta^2}$ | 진동하며 진폭이 $e^{-\beta t}$ 로 준다. 진동수는 $\omega_0$ 보다 조금 느리다 |
 | 임계 감쇠 | $\beta = \omega_0$ | $(C_1 + C_2t)e^{-\omega_0t}$ | 넘치지 않고 평형으로 가장 빨리 돌아오는 경계 |
-| 과감쇠 | $\beta > \omega_0$ | $C_1e^{-\lambda_+t} + C_2e^{-\lambda_-t}$ | 끈적한 매질 속처럼 천천히 기어 돌아온다. 늦은 쪽 감쇠율 $\approx\omega_0^2/2\beta$ |
+| 과감쇠 | $\beta > \omega_0$ | $C_1e^{\lambda_+t} + C_2e^{\lambda_-t}$ ($\lambda_\pm < 0$) | 끈적한 매질 속처럼 천천히 기어 돌아온다. 늦은 쪽 감쇠율 $\approx\omega_0^2/2\beta$ |
 
 약감쇠 진동수의 이동은 2차 효과이다. $\omega_1 = \omega_0\sqrt{1 - 1/4Q^2} \approx \omega_0(1 - 1/8Q^2)$ 이므로 $Q = 10$ 이면 0.1 %밖에 느려지지 않는다.
 
@@ -310,7 +313,10 @@ $$
 역학적 에너지를 시간으로 미분하고 운동 방정식을 쓰면
 
 $$
-\frac{dE}{dt} = \frac{d}{dt}\left(\frac12m\dot{x}^2 + \frac12kx^2\right) = \dot{x}\left(m\ddot{x} + kx\right) = -b\dot{x}^2
+\begin{aligned}
+\frac{dE}{dt} &= \frac{d}{dt}\left(\frac12m\dot{x}^2 + \frac12kx^2\right) \\
+&= \dot{x}\left(m\ddot{x} + kx\right) = -b\dot{x}^2
+\end{aligned}
 $$
 
 이다. 저항력이 하는 일률 $(-b\dot{x})\dot{x}$ 그대로이며 늘 0 이하이다. 감쇠가 약하면 한 주기 동안 운동은 거의 조화 진동이므로 $\langle\frac12m\dot{x}^2\rangle \approx E/2$, 즉 $\langle\dot{x}^2\rangle \approx E/m$ 이다. 한 주기 평균을 취하면
@@ -326,7 +332,10 @@ $$
 감쇠의 약함을 나타내는 **Q 인자(quality factor)** 는 여러 방식으로 정의되며, 약감쇠에서는 모두 같다.
 
 $$
-Q = \frac{\omega_0}{\Gamma} = \frac{\omega_0}{2\beta} = 2\pi\,\frac{\text{저장된 에너지}}{\text{한 주기 동안 잃는 에너지}}
+\begin{aligned}
+Q &= \frac{\omega_0}{\Gamma} = \frac{\omega_0}{2\beta} \\
+&= 2\pi\,\frac{\text{저장된 에너지}}{\text{한 주기 동안 잃는 에너지}}
+\end{aligned}
 $$
 
 | 정의 | 식 | 쓰임 |
@@ -464,7 +473,10 @@ $$
 **Q 의 다섯째 얼굴.** 공명에서의 진폭은 $X_0 = F_0/(m\Gamma\omega_0)$ 이고, 이때 저장된 에너지는 $E = \frac12kX_0^2$ 이다. 이것을 흡수 일률로 나누면
 
 $$
-\frac{\omega_0E}{P_\mathrm{max}} = \frac{\omega_0\cdot\frac12m\omega_0^2F_0^2/(m^2\Gamma^2\omega_0^2)}{F_0^2/2m\Gamma} = \frac{\omega_0}{\Gamma} = Q
+\begin{aligned}
+\frac{\omega_0E}{P_\mathrm{max}} &= \frac{\omega_0\cdot\frac12m\omega_0^2F_0^2/(m^2\Gamma^2\omega_0^2)}{F_0^2/2m\Gamma} \\
+&= \frac{\omega_0}{\Gamma} = Q
+\end{aligned}
 $$
 
 공명에서 계는 한 주기마다 저장 에너지의 $2\pi/Q$ 만큼을 받아 그만큼을 잃는다. 자유 진동의 정의(③)와 같은 말이다.
@@ -530,7 +542,10 @@ $C_1$, $C_2$ 는 정상 해만으로는 맞지 않는 처음 조건의 '차이'�
 $\omega = \omega_0$ 이면 $\delta = \pi/2$ 이므로 정상 해는 $X_0\sin\omega_0t$ 이다. $x(0) = 0$ 에서 $C_1 = 0$, $\dot{x}(0) = 0$ 에서 $X_0\omega_0 + C_2\omega_1 = 0$ 이므로
 
 $$
-x(t) = X_0\left[\sin\omega_0t - \frac{\omega_0}{\omega_1}e^{-\beta t}\sin\omega_1t\right] \approx X_0\left(1 - e^{-\beta t}\right)\sin\omega_0t \quad (Q \gg 1)
+\begin{aligned}
+x(t) &= X_0\left[\sin\omega_0t - \frac{\omega_0}{\omega_1}e^{-\beta t}\sin\omega_1t\right] \\
+&\approx X_0\left(1 - e^{-\beta t}\right)\sin\omega_0t \quad (Q \gg 1)
+\end{aligned}
 $$
 
 진폭이 $X_0(1 - e^{-\beta t})$ 로 차오른다. 처음에는 $X_0\beta t = \dfrac{F_0}{2m\omega_0}t$ 로 시간에 비례해 커지는데, 이는 감쇠와 무관하다. 감쇠가 없으면($\beta \to 0$) 이 직선 증가가 영원히 계속된다(수학 도구 4의 $t\sin\omega_0t$). 감쇠가 있으면 들어오는 일률과 잃는 일률이 같아지는 $X_0$ 에서 멈춘다.
@@ -540,7 +555,10 @@ $$
 감쇠가 약하고 $\omega$ 가 $\omega_0$ 와 조금 다르면, 정지 상태에서 시작한 해는 (과도 해가 사라지기 전까지)
 
 $$
-x(t) \approx \frac{F_0/m}{\omega_0^2 - \omega^2}\left(\cos\omega t - \cos\omega_0t\right) = \frac{2F_0/m}{\omega_0^2 - \omega^2}\sin\frac{(\omega_0 - \omega)t}{2}\,\sin\frac{(\omega_0 + \omega)t}{2}
+\begin{aligned}
+x(t) &\approx \frac{F_0/m}{\omega_0^2 - \omega^2}\left(\cos\omega t - \cos\omega_0t\right) \\
+&= \frac{2F_0/m}{\omega_0^2 - \omega^2}\sin\frac{(\omega_0 - \omega)t}{2}\,\sin\frac{(\omega_0 + \omega)t}{2}
+\end{aligned}
 $$
 
 이다. 평균 진동수 $(\omega + \omega_0)/2$ 의 진동이 진동수 차 $\lvert\omega_0 - \omega\rvert$ 로 커졌다 작아지는 **맥놀이**이다. 진폭이 커지는 동안에는 구동력이 계에 일을 하고, 작아지는 동안에는 계가 구동원에 일을 되돌려 준다. 위상이 점점 어긋나기 때문이다. 감쇠가 과도 해를 지우고 나면 맥놀이는 사라지고 정상 진폭만 남는다.
@@ -820,7 +838,10 @@ $$
 을 **듀핑 진동자(Duffing oscillator)** 라 한다. $\varepsilon > 0$ 이면 진폭이 클수록 복원력이 세지는 **굳어지는 용수철**, $\varepsilon < 0$ 이면 **물러지는 용수철**이다. 해를 $x \approx A\cos\omega t$ 로 놓고 $\cos^3\omega t = \frac34\cos\omega t + \frac14\cos3\omega t$ 를 쓰면, $\cos\omega t$ 의 계수가 0이 되어야 하므로(**조화 균형법**)
 
 $$
--\omega^2A + \omega_0^2A + \frac34\varepsilon A^3 = 0 \quad\Longrightarrow\quad \omega^2 = \omega_0^2 + \frac34\varepsilon A^2, \qquad \omega \approx \omega_0 + \frac{3\varepsilon A^2}{8\omega_0}
+\begin{aligned}
+&-\omega^2A + \omega_0^2A + \frac34\varepsilon A^3 = 0 \\
+&\Longrightarrow\quad \omega^2 = \omega_0^2 + \frac34\varepsilon A^2, \qquad \omega \approx \omega_0 + \frac{3\varepsilon A^2}{8\omega_0}
+\end{aligned}
 $$
 
 진동수가 진폭의 제곱에 비례해 바뀐다. 남은 $\cos3\omega t$ 항은 셋째 배음을 만든다. 비선형 진동자는 **들어오지 않은 진동수를 만들어 낸다**(배음 발생). 두 진동수 $\omega_1$, $\omega_2$ 로 동시에 구동하면 $2\omega_1 - \omega_2$ 같은 섞인 진동수도 나온다. 각 힘에 대한 응답을 더해도 전체 응답이 되지 않는다. 중첩 원리가 깨진 것이다.

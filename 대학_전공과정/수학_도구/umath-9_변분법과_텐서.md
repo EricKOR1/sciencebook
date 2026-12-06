@@ -252,8 +252,8 @@ $$
 
 | $F$에 없는 변수 | 첫 적분 | 이유 |
 |---|---|---|
-| $y$ | $\dfrac{\partial F}{\partial y'} = $ 일정 | 방정식이 $\dfrac{d}{dx}\dfrac{\partial F}{\partial y'} = 0$이 된다 |
-| $x$ | $F - y'\dfrac{\partial F}{\partial y'} = $ 일정 | 아래 계산(**벨트라미 항등식**) |
+| $y$ | $\dfrac{\partial F}{\partial y'} = \text{일정}$ | 방정식이 $\dfrac{d}{dx}\dfrac{\partial F}{\partial y'} = 0$이 된다 |
+| $x$ | $F - y'\dfrac{\partial F}{\partial y'} = \text{일정}$ | 아래 계산(**벨트라미 항등식**) |
 
 둘째 줄을 확인하자. $F = F(y, y')$이면 $\dfrac{dF}{dx} = \dfrac{\partial F}{\partial y}y' + \dfrac{\partial F}{\partial y'}y''$이다. 그러면
 
@@ -349,7 +349,7 @@ $$
 \frac{n(y)}{\sqrt{1 + y'^2}} = \text{일정}
 $$
 
-광선과 연직선(층에 수직인 방향) 사이의 각을 $\theta$라 하면 $1/\sqrt{1 + y'^2} = \sin\theta$이므로 $n(y)\sin\theta = $ 일정, 곧 **연속으로 이어진 스넬 법칙**이다. 일반물리학 「빛과 광학」에서는 경계 하나에서 미분 한 번으로 얻었던 결과가, 층이 연속으로 변할 때도 그대로 성립한다. 뜨거운 도로 위의 신기루는 아래로 갈수록 $n$이 작아져 $\sin\theta$가 커지다가 1에 닿는 높이에서 빛이 되돌아 올라오는 현상이다.
+광선과 연직선(층에 수직인 방향) 사이의 각을 $\theta$라 하면 $1/\sqrt{1 + y'^2} = \sin\theta$이므로 $n(y)\sin\theta = \text{일정}$, 곧 **연속으로 이어진 스넬 법칙**이다. 일반물리학 「빛과 광학」에서는 경계 하나에서 미분 한 번으로 얻었던 결과가, 층이 연속으로 변할 때도 그대로 성립한다. 뜨거운 도로 위의 신기루는 아래로 갈수록 $n$이 작아져 $\sin\theta$가 커지다가 1에 닿는 높이에서 빛이 되돌아 올라오는 현상이다.
 
 #### 여러 독립 변수 — 장의 변분
 
@@ -1204,7 +1204,7 @@ $\partial F/\partial y = 2$, $\partial F/\partial y' = 2y'$이므로 $2 - 2y'' =
 
 **정답** (1) $A_iB_i = \mathbf{A}\cdot\mathbf{B}$ (2) 0 (3) $2\delta_{il}$ (4) 0
 
-(2) $\varepsilon_{ijj} = 0$. (3) $\varepsilon\varepsilon$ 축약에서 $\delta_{jj}\delta_{kk}$꼴 대신 $\varepsilon_{jki}\varepsilon_{jkl} = 2\delta_{il}$. (4) $A_iA_j$는 $i$, $j$에 대칭이므로 $\varepsilon_{ijk}$와의 축약이 0, 곧 $\mathbf{A}\cdot(\mathbf{A}\times\mathbf{B}) = 0$이다.
+(2) $\varepsilon_{ijj} = 0$. (3) $\varepsilon_{ijk} = \varepsilon_{jki}$로 바꾸어 $\varepsilon\varepsilon$ 축약을 쓰면 $\varepsilon_{jki}\varepsilon_{jkl} = \delta_{kk}\delta_{il} - \delta_{kl}\delta_{ik} = 3\delta_{il} - \delta_{il} = 2\delta_{il}$. (4) $A_iA_j$는 $i$, $j$에 대칭이므로 $\varepsilon_{ijk}$와의 축약이 0, 곧 $\mathbf{A}\cdot(\mathbf{A}\times\mathbf{B}) = 0$이다.
 
 </details>
 
@@ -1280,7 +1280,7 @@ $\partial F/\partial y = 2$, $\partial F/\partial y' = 2y'$이므로 $2 - 2y'' =
 
 (1) $r^2 = 0.050\ \mathrm{m^2}$, 두 질점이 같은 기여를 한다. $I_{11} = 2(0.5)(0.050 - 0.040) = 0.010$, $I_{22} = 2(0.5)(0.050) = 0.050$, $I_{33} = 2(0.5)(0.050 - 0.010) = 0.040$, $I_{13} = -2(0.5)(0.20)(0.10) = -0.020$.
 (2) $\mathbf{L} = 5.0\times(-0.020, 0, 0.040)$. $\cos\theta = 0.20/\sqrt{0.01 + 0.04} = 0.894$, $\theta = 26.6^\circ$.
-(3) 막대 위 질점들은 막대 방향 $(2, 0, 1)/\sqrt5$에 대해 관성 모멘트가 0이고, 막대에 수직인 축에 대해서는 $2m\lvert\mathbf{r}\rvert^2 = 0.050$이다. 축벡터의 고유값 계산($\det = 0$, 대각합 $0.10 = 0 + 0.05 + 0.05$)과 맞는다.
+(3) 막대 위 질점들은 막대 방향 $(2, 0, 1)/\sqrt5$에 대해 관성 모멘트가 0이고, 막대에 수직인 축에 대해서는 $2m\lvert\mathbf{r}\rvert^2 = 0.050$이다. 관성 텐서 행렬의 고유값 계산($\det = 0$, 대각합 $0.10 = 0 + 0.05 + 0.05$)과 맞는다.
 
 </details>
 
@@ -1425,3 +1425,58 @@ $\partial F/\partial y = 2$, $\partial F/\partial y' = 2y'$이므로 $2 - 2y'' =
 **채점 포인트** ① 가짜 지표 중복의 오류 지적 ② 결과의 극한 점검($\mathbf{A} \parallel \mathbf{B}$)으로 모순 확인 ③ 지표를 새로 붙인 올바른 $\varepsilon\varepsilon$ 축약 ④ 각운동량에 적용하고 $p_r$ 분해 해석
 
 </details>
+
+---
+
+## 📝 한눈에 정리
+
+### 핵심 요약
+
+- **범함수** $J[y] = \int F(x, y, y')\,dx$의 극값 곡선은 $y \to y + \epsilon\eta$로 흔들어 $dJ/d\epsilon = 0$으로 찾고, 1차 근사와 부분 적분으로 **오일러–라그랑주 방정식** $\partial F/\partial y - \frac{d}{dx}(\partial F/\partial y') = 0$을 얻는다. 이것은 정류 조건(필요조건)이다.
+- $F$에 $y$가 없으면 $\partial F/\partial y'$이, $x$가 없으면 $F - y'\partial F/\partial y'$이(**벨트라미 항등식**) 일정하다. 역학에서는 각각 보존되는 운동량과 에너지가 된다.
+- **최속 강하선**은 사이클로이드(등시 곡선, $T = \pi\sqrt{a/g}$), **비누막**은 현수면 $r = c\cosh(z/c)$, 층상 매질의 광선은 $n\sin\theta = \text{일정}$을 따른다.
+- 적분 구속 $\int G\,dx = \ell$이 있으면 $H = F - \lambda G$의 방정식을 푼다. 등주 문제의 답은 반지름 $\lambda$인 원, 매달린 사슬은 **현수선** $y = \lambda + c\cosh(x/c)$이다. $\lambda = dJ^*/d\ell$이다.
+- 좌표축의 회전은 직교 행렬 $R$($R_{ij} = \hat{\mathbf{e}}'_i\cdot\hat{\mathbf{e}}_j$, $RR^\mathrm{T} = I$)로 쓰고, 아주 작은 회전은 $\delta\mathbf{r} = \delta\boldsymbol{\phi}\times\mathbf{r}$이다.
+- **합 규약**과 $\delta_{ij}$, $\varepsilon_{ijk}$, 그리고 $\varepsilon_{ijk}\varepsilon_{imn} = \delta_{jm}\delta_{kn} - \delta_{jn}\delta_{km}$로 벡터 항등식을 몇 줄에 증명한다. 대칭과 반대칭의 축약은 0이다.
+- 물리량은 **변환 규칙**으로 분류한다: 스칼라 $\phi' = \phi$, 벡터 $A'_i = R_{ij}A_j$, 2계 텐서 $T'_{ij} = R_{ik}R_{jl}T_{kl}$. 반대칭 텐서는 **축벡터**와 짝을 이룬다.
+- 대칭 텐서는 **주축**에서 대각이 된다. 관성 텐서 $I_{ij} = \sum m(r^2\delta_{ij} - x_ix_j)$, 변형력 $t_i = \sigma_{ij}n_j$, 변형 $\varepsilon_{ij} = \frac12(\partial_ju_i + \partial_iu_j)$, 전도도 $J_i = \sigma_{ij}E_j$가 모두 그렇다.
+- 직교 곡선 좌표의 기울기·발산·회전·라플라시안은 **척도 인자** $h_i$로 한꺼번에 쓰며, 면의 넓이가 좌표에 따라 변하는 효과가 $h$의 곱으로 들어간다.
+- 로런츠 변환은 불변 간격 $s^2 = \eta_{\mu\nu}x^\mu x^\nu$를 지키는 '쌍곡선 회전'이며, 신속도 $\varphi$($\tanh\varphi = \beta$)가 더해진다.
+
+| 주요 식 | 쓰임 |
+|---|---|
+| $\dfrac{\partial F}{\partial y} - \dfrac{d}{dx}\dfrac{\partial F}{\partial y'} = 0$, $F - y'\dfrac{\partial F}{\partial y'} = \text{일정}$ | 변분 문제 |
+| $x = a(\theta - \sin\theta)$, $y = a(1 - \cos\theta)$, $T = \pi\sqrt{a/g}$ | 최속 강하선 |
+| $r = c\cosh(z/c)$, $y = \lambda + c\cosh(x/c)$, $c = T_0/\mu g$ | 비누막, 현수선 |
+| $H = F - \lambda G$, $\lambda = dJ^*/d\ell$ | 구속 조건이 있는 변분 |
+| $A'_i = R_{ij}A_j$, $T'_{ij} = R_{ik}R_{jl}T_{kl}$, $RR^\mathrm{T} = I$ | 좌표 변환 |
+| $(\mathbf{A}\times\mathbf{B})_i = \varepsilon_{ijk}A_jB_k$, $\varepsilon_{ijk}\varepsilon_{imn} = \delta_{jm}\delta_{kn} - \delta_{jn}\delta_{km}$ | 벡터 항등식 |
+| $I_{ij} = \sum m(r^2\delta_{ij} - x_ix_j)$, $L_i = I_{ij}\omega_j$, $K = \tfrac12\omega_iI_{ij}\omega_j$ | 관성 텐서 |
+| $t_i = \sigma_{ij}n_j$, $\tan2\theta_\mathrm{p} = \dfrac{2T_{12}}{T_{11} - T_{22}}$ | 변형력, 2차원 주축 |
+| $\nabla\cdot\mathbf{A} = \dfrac{1}{h_1h_2h_3}\sum_i\partial_i\!\left(\dfrac{h_1h_2h_3}{h_i}A_i\right)$ | 곡선 좌표 |
+| $s^2 = (ct)^2 - \lvert\mathbf{r}\rvert^2$, $\eta_{\mu\nu} = \mathrm{diag}(1, -1, -1, -1)$ | 4-벡터 |
+
+### 핵심 용어
+
+| 용어 | 뜻 |
+|---|---|
+| 범함수 | 함수(곡선) 전체에 수 하나를 대응시키는 규칙 $J[y]$ |
+| 변분 | 함수를 $\epsilon\eta$만큼 흔들 때 범함수의 1차 변화 |
+| 오일러–라그랑주 방정식 | 범함수가 정류일 조건을 나타내는 미분방정식 |
+| 벨트라미 항등식 | $F$에 독립 변수가 없을 때 $F - y'\partial F/\partial y'$이 일정하다는 첫 적분 |
+| 최속 강하선 | 중력 아래 가장 빨리 미끄러져 내려가는 곡선, 사이클로이드 |
+| 현수선·현수면 | 매달린 사슬의 모양 $\cosh$, 그것을 돌린 최소 넓이 곡면 |
+| 등주 문제 | 둘레가 정해진 곡선 가운데 넓이가 최대인 것을 찾는 문제 |
+| 직교 변환(회전 행렬) | 길이와 각을 보존하는 좌표 변환, $RR^\mathrm{T} = I$ |
+| 합 규약 | 한 항에 두 번 나온 지표는 더한다는 약속 |
+| 레비-치비타 기호 | 순환이면 $+1$, 거꾸로면 $-1$, 겹치면 0인 완전 반대칭 기호 $\varepsilon_{ijk}$ |
+| 2계 텐서 | 축을 돌릴 때 $T'_{ij} = R_{ik}R_{jl}T_{kl}$로 바뀌는 9성분 양 |
+| 축벡터 | 벡터곱으로 정의되어 거울 변환에서 부호가 하나 더 붙는 벡터(각속도, 자기장) |
+| 주축 | 대칭 텐서가 대각이 되는 서로 수직인 세 방향 |
+| 관성 텐서 | 각속도를 각운동량으로 보내는 2계 텐서 |
+| 변형력·변형 텐서 | 면의 방향에 따른 단위 넓이당 힘 / 변위 기울기의 대칭 부분 |
+| 척도 인자 | 곡선 좌표 하나를 $du_i$ 바꿀 때 움직이는 길이의 계수 $h_i$ |
+
+### 다음 단원으로
+
+다음 단원 수학 도구 10 「복소 함수와 적분 변환」에서는 복소 해석으로 어려운 적분을 풀고, 그린 함수로 '델타 함수에 대한 응답'을 모아 선형 방정식을 푸는 법을 익힌다. 이 단원의 변분법은 고전역학 「변분 원리와 라그랑주 역학」에서 해밀턴 원리로 역학 전체를 다시 세우는 엔진이 되고, 관성 텐서와 회전 행렬은 「강체의 운동」에서 팽이와 자이로스코프를 푸는 언어가 된다. 지표 표기와 4-벡터는 전자기학의 보존 법칙과 상대론적 전기역학에서 맥스웰 방정식을 가장 짧게 쓰는 방법으로 다시 만난다.

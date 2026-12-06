@@ -162,7 +162,10 @@ $$
 전하와 전류가 없는 진공에서 맥스웰 방정식은
 
 $$
-\nabla\cdot\mathbf{E} = 0,\quad \nabla\cdot\mathbf{B} = 0,\quad \nabla\times\mathbf{E} = -\frac{\partial\mathbf{B}}{\partial t},\quad \nabla\times\mathbf{B} = \mu_0\varepsilon_0\frac{\partial\mathbf{E}}{\partial t}
+\begin{aligned}
+&\nabla\cdot\mathbf{E} = 0, & &\nabla\times\mathbf{E} = -\frac{\partial\mathbf{B}}{\partial t} \\
+&\nabla\cdot\mathbf{B} = 0, & &\nabla\times\mathbf{B} = \mu_0\varepsilon_0\frac{\partial\mathbf{E}}{\partial t}
+\end{aligned}
 $$
 
 이다. 일반물리학에서는 작은 직사각형 경로에 적분형 법칙을 적용해 1차원 파동 방정식을 얻었다. 미분형에서는 디딤돌 1 의 항등식 한 줄이면 된다. 패러데이 법칙에 회전을 취하고, 오른쪽의 $\nabla\times\mathbf{B}$ 에 앙페르–맥스웰 법칙을 넣는다.
@@ -177,7 +180,10 @@ $$
 둘째 줄은 $\nabla\cdot\mathbf{E} = 0$ 을 썼다. 같은 방법을 앙페르–맥스웰 법칙에 적용하면 $\mathbf{B}$ 도 같은 방정식을 따른다.
 
 $$
-\nabla^2\mathbf{E} = \frac{1}{c^2}\frac{\partial^2\mathbf{E}}{\partial t^2}, \qquad \nabla^2\mathbf{B} = \frac{1}{c^2}\frac{\partial^2\mathbf{B}}{\partial t^2}, \qquad c = \frac{1}{\sqrt{\mu_0\varepsilon_0}}
+\begin{aligned}
+\nabla^2\mathbf{E} &= \frac{1}{c^2}\frac{\partial^2\mathbf{E}}{\partial t^2}, \qquad \nabla^2\mathbf{B} = \frac{1}{c^2}\frac{\partial^2\mathbf{B}}{\partial t^2} \\
+c &= \frac{1}{\sqrt{\mu_0\varepsilon_0}}
+\end{aligned}
 $$
 
 $c = 1/\sqrt{(4\pi\times10^{-7})(8.854\times10^{-12})} = 2.998\times10^8\ \mathrm{m/s}$ 이다. 차원을 확인하면 $\varepsilon_0$ 의 단위 $\mathrm{C^2/(N\cdot m^2)}$ 와 $\mu_0$ 의 단위 $\mathrm{N/A^2}$ 의 곱은 $\mathrm{s^2/m^2}$ 이다.
@@ -315,7 +321,7 @@ $$
 
 #### 복사압
 
-운동량 흐름 밀도는 $\langle S\rangle/c = I/c$ 이다. 넓이 $A$ 인 면에 빛이 각 $\theta$(법선 기준)로 비치면, 면을 지나는 빔의 단면적이 $A\cos\theta$ 이고 운동량의 법선 성분이 $\cos\theta$ 배이므로 완전 흡수면의 법선 방향 압력은 $(I/c)\cos^2\theta$, 완전 반사면은 법선 운동량이 뒤집혀 $(2I/c)\cos^2\theta$ 이다. 일반물리학의 $I/c$, $2I/c$ 는 $\theta = 0$ 인 경우이다.
+운동량 흐름 밀도는 $\langle S\rangle/c = I/c$ 이다. 전자기학 7 에서 구한 결과를 세기로 정리하면, 넓이 $A$ 인 면에 빛이 각 $\theta$(법선 기준)로 비칠 때 면을 지나는 빔의 단면적이 $A\cos\theta$ 이고 운동량의 법선 성분이 $\cos\theta$ 배이므로 완전 흡수면의 법선 방향 압력은 $(I/c)\cos^2\theta$, 완전 반사면은 법선 운동량이 뒤집혀 $(2I/c)\cos^2\theta$ 이다. 일반물리학의 $I/c$, $2I/c$ 는 $\theta = 0$ 인 경우이다.
 
 #### 예제 3 — 레이저 포인터의 장과 힘
 
@@ -887,7 +893,10 @@ $$
 이다. $\omega < \omega_{mn}$ 이면 $k$ 가 순허수가 되어 그 모드는 진행하지 못하고 지수적으로 감쇠한다. $\omega_{mn}$ 이 그 모드의 **차단 진동수(cutoff frequency)** 이다. $a > b$ 이면 가장 낮은 차단 진동수는 $\mathrm{TE}_{10}$ 의 $\omega_{10} = c\pi/a$, 곧 $f_{10} = c/2a$ 이다. 넓은 변의 길이가 진공 파장의 절반보다 커야 파동이 들어간다. 분산 관계 $\omega^2 = \omega_{mn}^2 + c^2k^2$ 는 ⑨의 플라스마와 같은 꼴이므로
 
 $$
-v_g = c\sqrt{1 - \frac{\omega_{mn}^2}{\omega^2}}, \qquad v_p = \frac{c}{\sqrt{1 - \omega_{mn}^2/\omega^2}}, \qquad \lambda_g = \frac{2\pi}{k} = \frac{\lambda_0}{\sqrt{1 - \omega_{mn}^2/\omega^2}}
+\begin{aligned}
+v_g &= c\sqrt{1 - \omega_{mn}^2/\omega^2}, \qquad v_p = \frac{c}{\sqrt{1 - \omega_{mn}^2/\omega^2}} \\
+\lambda_g &= \frac{2\pi}{k} = \frac{\lambda_0}{\sqrt{1 - \omega_{mn}^2/\omega^2}}
+\end{aligned}
 $$
 
 이다($\lambda_g$ 는 관내 파장). 직관적으로, $\mathrm{TE}_{10}$ 모드는 두 평면파가 좁은 벽 사이를 비스듬히 지그재그로 반사하며 나아가는 것과 같다. 진동수가 차단에 가까울수록 지그재그 각이 가팔라져 $z$ 방향의 실제 전진(군속도)이 느려진다.
@@ -1268,6 +1277,8 @@ $f_{mn} = \frac{c}{2}\sqrt{(m/a)^2 + (n/b)^2}$. $f_{10} = 2.998\times10^8/0.140 
 
 **12.** 기체 레이저의 방전관 양 끝에는 창을 브루스터 각으로 기울여 붙인다. 창이 용융 실리카($n = 1.457$)일 때 (1) 브루스터 각과 그 각에서 한 면의 s 편광 반사율을 구하시오. (2) 빛이 공진기를 한 번 왕복할 때 창 두 개의 네 면을 지난다면, s 편광은 왕복마다 몇 %만 살아남는가? (3) 이 레이저의 출력이 선편광인 까닭을 설명하시오.
 
+<!-- 그림 요청: 브루스터 창이 달린 기체 레이저(정답 수치 없이). 가운데 가늘고 긴 방전관, 양 끝의 창이 관의 축에 대해 비스듬히(각 θB 로만 표시) 기울어 붙어 있고, 관 밖 양쪽에 공진기 거울 두 장(왼쪽 전반사 거울, 오른쪽 부분 투과 출력 거울). 관 축을 따라 오가는 빔, 창에서 일부가 옆으로 반사되어 빠져나가는 가는 화살표에 's 편광' 이름표, 출력 빔 위에 전기장 진동 방향을 입사면에 나란한 양방향 화살표로. -->
+
 <details>
 <summary>정답 및 해설</summary>
 
@@ -1360,6 +1371,8 @@ $f_{mn} = \frac{c}{2}\sqrt{(m/a)^2 + (n/b)^2}$. $f_{10} = 2.998\times10^8/0.140 
 </details>
 
 **19.** 두 직각 프리즘($n = 1.52$)의 빗면을 간격 $d$ 의 공기층을 두고 마주 놓았다. 첫 프리즘 안에서 빛이 빗면에 $45^\circ$ 로 닿는다. (1) 공기층이 없으면 무슨 일이 일어나는가? (2) 둘째 프리즘으로 건너가는 세기의 비율을 에바네센트파의 감쇠만 고려해 $T \sim e^{-2\kappa d}$ 로 어림할 때, 633 nm 빛의 1 % 가 건너가는 간격을 구하시오. (3) 이 현상을 강의실에서 눈으로 보이려면 파장 3 cm 의 마이크로파와 파라핀 프리즘($n \approx 1.5$)을 쓰는 것이 편하다. 그 까닭을 수치로 설명하고, 간격을 바꾸며 투과 세기를 재는 실험을 설계하시오.
+
+<!-- 그림 요청: 좌절된 전반사 실험 배치(정답 수치 없이). 직각 이등변 프리즘 두 개의 빗면이 간격 d 의 얇은 공기층을 두고 평행하게 마주 봄(정사각형을 대각선으로 자른 모양). 왼쪽 프리즘의 짧은 면으로 수직 입사한 빔이 빗면에 45° 로 닿아, 대부분은 전반사되어 아래로(반사 빔 R), 일부는 둘째 프리즘으로 건너가 직진(투과 빔 T). 간격 d 를 확대한 원 안에 경계에서 지수적으로 줄어드는 에바네센트 장을 그린다. -->
 
 <details>
 <summary>정답 및 해설</summary>

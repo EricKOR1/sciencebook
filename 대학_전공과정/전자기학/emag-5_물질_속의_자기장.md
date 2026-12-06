@@ -1244,7 +1244,7 @@ $I = \dfrac{B(L/\mu_r + g)}{\mu_0N} = \dfrac{1.0\times(1.0\times10^{-4} + 2.0\ti
 
 **정답** (1) 서술 (2) 약 $450\ \mathrm{A/m}$
 
-(1) 철의 퀴리 온도(1043 K)보다 훨씬 뜨거워 자발 자기화가 없다(고압에서도 이 결론은 바뀌지 않는다고 알려져 있다). 또 액체 상태여서 자구가 고정되지도 않는다. 지구 자기장은 바깥핵의 전도성 유체가 움직이며 전류를 만드는 **다이너모** 작용으로 유지된다고 본다.
+(1) 철의 퀴리 온도(1043 K)보다 훨씬 뜨거워 자발 자기화가 없다. 또 액체 상태여서 자구가 고정되지도 않는다. 지구 자기장은 바깥핵의 전도성 유체가 움직이며 전류를 만드는 **다이너모** 작용으로 유지된다고 본다.
 (2) $M = \dfrac{m}{\tfrac43\pi R^3} = \dfrac{8.0\times10^{22}}{\tfrac43\pi(3.5\times10^6)^3} = 4.5\times10^2\ \mathrm{A/m}$. 철의 $M_s$ 의 약 4000분의 1에 불과하다. 필요한 자기화 자체는 작지만, 온도 때문에 강자성이 불가능하다는 것이 핵심이다.
 
 **채점 포인트** ① 퀴리 온도 위에서 자발 자기화 소멸 ② 다이너모(움직이는 전도체의 전류) ③ $M = m/V$ 계산과 비교
@@ -1332,7 +1332,7 @@ $\Delta m = \dfrac{e^2a_0^2B}{4m_\mathrm{e}} = \dfrac{(1.602\times10^{-19})^2(0.
 <details>
 <summary>정답 및 해설</summary>
 
-**정답** (1) 유도 (2) $-9.37\times10^{-6}$, $-9.0\times10^{-6}$ (3) 유리의 반자성이 섞인다 (4) 약 4 % 크게
+**정답** (1) 유도 (2) $-9.37\times10^{-6}$, $-9.0\times10^{-6}$ (3) 유리의 반자성이 섞인다 (4) $\lvert\chi\rvert$ 가 약 4 % 작게
 
 (1) 관을 $dz$ 내리면 장 속에 물 기둥 $A\,dz$ 가 새로 들어가고, 그 자리에 있던 공기가 밀려난다. 위 끝은 장 밖이라 변화가 없다. 에너지 변화 $dU = -\dfrac{(\chi - \chi_\text{공기})A\,dz\,B^2}{2\mu_0}$, 아래쪽 힘 $F = -dU/dz = \dfrac{(\chi - \chi_\text{공기})AB^2}{2\mu_0}$. 관의 모양이 중간에서 어떻든 결과는 양 끝의 장에만 의존한다.
 (2) 질량 감소는 위쪽 힘 $F = -24.3\times10^{-6}\times9.80 = -2.38\times10^{-4}\ \mathrm{N}$ 을 뜻한다. $\chi - \chi_\text{공기} = \dfrac{2\mu_0F}{AB^2} = \dfrac{2\times1.257\times10^{-6}\times(-2.38\times10^{-4})}{1.00\times10^{-4}\times0.640} = -9.37\times10^{-6}$. 공기를 무시하면 이것이 $\chi$, 고려하면 $\chi = -9.37\times10^{-6} + 3.7\times10^{-7} = -9.0\times10^{-6}$ (약 4 % 차이).
@@ -1342,3 +1342,57 @@ $\Delta m = \dfrac{e^2a_0^2B}{4m_\mathrm{e}} = \dfrac{(1.602\times10^{-19})^2(0.
 **채점 포인트** ① 공기 치환까지 포함한 에너지 변화 유도 ② 부호(질량 감소 = 위쪽 힘 = 반자성) ③ 공기·용기 보정의 필요성 ④ $B^2$ 의존에 따른 오차 전파
 
 </details>
+
+---
+
+## 📝 한눈에 정리
+
+### 핵심 요약
+
+- 자기 쌍극자는 균일한 장에서 토크 $\mathbf{m}\times\mathbf{B}$ 만, 불균일한 장에서는 힘 $\nabla(\mathbf{m}\cdot\mathbf{B})$ 도 받으며 에너지는 $-\mathbf{m}\cdot\mathbf{B}$ 이다. 각운동량을 가진 쌍극자는 $\omega = \lvert\gamma\rvert B$ 로 라모어 세차를 한다.
+- **반자성**은 라모어 회전이 만드는 장과 반대 방향의 유도 모멘트로, 모든 물질에 있고 $\chi \sim -10^{-5}$, 온도와 무관하다. **상자성**은 영구 모멘트의 열적 정렬로 랑주뱅 함수를 따르며 약한 장에서 퀴리 법칙 $\chi = \mu_0nm^2/3k_\mathrm{B}T$ 이다.
+- **강자성**은 자발 자기화를 가진 상태로, 쌍극자 상호작용보다 수천 배 센 교환 상호작용이 원인이다. 퀴리 온도 위에서는 상자성이 된다.
+- **자기화** $\mathbf{M}$ (쌍극자 밀도)은 **속박 전류** $\mathbf{J}_b = \nabla\times\mathbf{M}$, $\mathbf{K}_b = \mathbf{M}\times\hat{\mathbf{n}}$ 과 같은 자기장을 만든다.
+- **보조장** $\mathbf{H} = \mathbf{B}/\mu_0 - \mathbf{M}$ 은 $\nabla\times\mathbf{H} = \mathbf{J}_f$ 를 만족하지만 $\nabla\cdot\mathbf{H} = -\nabla\cdot\mathbf{M}$ 이어서 자유 전류만으로 정해지지 않는다. 영구 자석 속의 $\mathbf{H}$ 는 $\mathbf{M}$ 과 반대이다.
+- 경계에서 $B^\perp$ 연속, $\mathbf{H}^\parallel$ 의 불연속 $= \mathbf{K}_f\times\hat{\mathbf{n}}$. 선형 매질 사이에서 $\tan\theta_1/\tan\theta_2 = \mu_1/\mu_2$.
+- **선형 매질**: $\mathbf{M} = \chi_m\mathbf{H}$, $\mathbf{B} = \mu\mathbf{H}$, $\mathbf{J}_b = \chi_m\mathbf{J}_f$. 작은 물체가 받는 힘은 $\dfrac{\chi_mV}{2\mu_0}\nabla(B^2)$ 이다.
+- 균일하게 자기화된 구: $\mathbf{B}_\text{안} = \tfrac23\mu_0\mathbf{M}$, $\mathbf{H}_\text{안} = -\tfrac13\mathbf{M}$, 바깥은 쌍극자 장. 균일한 장 속 자성체 구: $\mathbf{B}_\text{안} = \dfrac{3\mu_r}{\mu_r+2}\mathbf{B}_0$ (최대 3배, 초전도체는 0).
+- 강자성체의 **이력 곡선**에서 잔류 자기장 $B_r$, 보자력 $H_c$, 손실 $\oint H\,dB$ 를 읽는다. 자구는 장의 에너지를 줄이려고 생기며, 자벽의 이동·고정·도약이 이력의 원인이다.
+- **자기 회로**: $\Phi = NI/\sum\mathcal{R}$, $\mathcal{R} = l/\mu A$ — 간극이 자기 저항을 지배한다. 영구 자석은 제2사분면의 부하선 교점에서 작동하며 성능 지표는 $(BH)_\text{max}$ 이다.
+
+| 주요 식 | 쓰임 |
+|---|---|
+| $\boldsymbol{\tau} = \mathbf{m}\times\mathbf{B}$, $\mathbf{F} = \nabla(\mathbf{m}\cdot\mathbf{B})$, $U = -\mathbf{m}\cdot\mathbf{B}$ | 쌍극자의 토크·힘·에너지 |
+| $\chi_\text{반자성} = -\mu_0n_ee^2\langle r^2\rangle/6m_\mathrm{e}$ | 반자성 어림 |
+| $M = nm\,\mathcal{L}(mB/k_\mathrm{B}T)$, $\chi = \mu_0nm^2/3k_\mathrm{B}T$ | 상자성(랑주뱅·퀴리) |
+| $\mathbf{J}_b = \nabla\times\mathbf{M}$, $\mathbf{K}_b = \mathbf{M}\times\hat{\mathbf{n}}$ | 속박 전류 |
+| $\mathbf{H} = \mathbf{B}/\mu_0 - \mathbf{M}$, $\oint\mathbf{H}\cdot d\mathbf{l} = I_{f,\text{enc}}$ | 물질 속의 앙페르 법칙 |
+| $B^\perp$ 연속, $\mathbf{H}^\parallel_\text{위} - \mathbf{H}^\parallel_\text{아래} = \mathbf{K}_f\times\hat{\mathbf{n}}$ | 경계 조건 |
+| $\mathbf{B} = \mu\mathbf{H}$, $\mu = \mu_0(1+\chi_m)$ | 선형 매질 |
+| $\mathbf{H}_\text{안} = -N\mathbf{M}$ (구 $N = \tfrac13$) | 반자기화 |
+| $B = \mu_0NI/(L/\mu_r + g)$ | 간극이 있는 전자석 |
+
+### 핵심 용어
+
+| 용어 | 뜻 |
+|---|---|
+| 자기 쌍극자 모멘트 $\mathbf{m}$ | 전류 고리의 세기와 방향, $\mathbf{m} = I\mathbf{a}$ |
+| 라모어 세차 운동 | 토크를 받은 각운동량 벡터가 자기장 축 둘레를 $\lvert\gamma\rvert B$ 로 도는 운동 |
+| 보어 마그네톤 | 원자 자기 모멘트의 단위 $e\hbar/2m_\mathrm{e} = 9.274\times10^{-24}\ \mathrm{J/T}$ |
+| 반자성 | 걸어 준 장과 반대 방향으로 유도되는 약한 자기화($\chi_m < 0$) |
+| 상자성 | 영구 모멘트가 장 방향으로 정렬하는 약한 자기화($\chi_m > 0$, 퀴리 법칙) |
+| 강자성 | 교환 상호작용으로 원자 모멘트가 저절로 정렬한 상태(자발 자기화) |
+| 랑주뱅 함수 | $\mathcal{L}(x) = \coth x - 1/x$, 열평형에서 쌍극자 정렬의 평균 |
+| 자기화 $\mathbf{M}$ | 단위 부피당 자기 쌍극자 모멘트(A/m) |
+| 속박 전류 | 자기화가 만드는 겉보기 전류 $\mathbf{J}_b = \nabla\times\mathbf{M}$, $\mathbf{K}_b = \mathbf{M}\times\hat{\mathbf{n}}$ |
+| 보조장 $\mathbf{H}$ | $\mathbf{B}/\mu_0 - \mathbf{M}$, 회전이 자유 전류만으로 정해지는 장 |
+| 자기 감수율·투자율 | $\mathbf{M} = \chi_m\mathbf{H}$, $\mathbf{B} = \mu\mathbf{H}$ 의 비례 상수 |
+| 반자기화 인자 | 균일하게 자기화된 물체 안에서 $\mathbf{H} = -N\mathbf{M}$ 의 $N$ (모양에 따라 0~1) |
+| 이력 곡선 | 강자성체의 $B$ 가 $H$ 의 이력에 따라 그리는 닫힌 고리 |
+| 잔류 자기장·보자력 | $H = 0$ 에서 남는 $B$, $B = 0$ 으로 만드는 역방향 $H$ |
+| 자구·자벽 | 자기화 방향이 같은 영역과 그 경계 |
+| 자기 저항 | 자기 회로에서 $\mathcal{R} = l/\mu A$, 선속을 막는 정도 |
+
+### 다음 단원으로
+
+이 단원의 장은 모두 **시간에 따라 변하지 않았다.** 자석을 코일 속으로 밀어 넣거나 철심의 자기화를 50 Hz 로 뒤집으면 무슨 일이 생길까? 변하는 자기 선속은 전기장을 만든다(패러데이 법칙). 다음 단원 「전자기 유도와 맥스웰 방정식」에서는 이 법칙과 변위 전류를 더해 맥스웰 방정식을 완성하고, 이 단원의 $\mathbf{D}$·$\mathbf{H}$ 를 쓴 **물질 속의 맥스웰 방정식**과 그 경계 조건을 정리한다. 이 단원에서 미뤄 둔 두 가지, 자기장의 에너지 $B^2/2\mu_0$ 와 이력 손실 $\oint H\,dB$ 의 유도도 그곳에서 마무리된다.

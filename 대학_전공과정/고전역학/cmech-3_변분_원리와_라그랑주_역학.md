@@ -264,7 +264,7 @@ $$
 $L$ 을 **라그랑지안(Lagrangian)**, $S$ 를 **작용(action)** 이라 한다. 작용의 단위는 에너지 × 시간 $= \mathrm{J\cdot s}$ 로, 플랑크 상수와 같다(STEP 5에서 이 일치가 우연이 아님을 본다).
 
 > [!IMPORTANT]
-> **해밀턴 원리(Hamilton's principle)**
+> **해밀턴 원리(Hamilton's principle)** — 1830년대에 해밀턴이 이 꼴로 정리했다.
 > 처음 배치 $q(t_1)$ 과 나중 배치 $q(t_2)$ 를 고정할 때, 계가 실제로 지나는 경로는 작용 $S$ 를 **정류**로 만드는 경로이다.
 > $$
 > \delta S = \delta\int_{t_1}^{t_2} L\,dt = 0
@@ -321,8 +321,6 @@ $$
 > [!WARNING]
 > 이 유도에서 "각 괄호가 0"이라는 결론은 $\delta q_j$ 들이 **독립**일 때만 쓸 수 있다. 일반화 좌표 사이에 아직 구속이 남아 있으면(비홀로노믹 구속, 또는 일부러 녹이지 않은 구속) $\delta q_j$ 들이 묶여 있으므로 ⑦의 미정 승수가 필요하다.
 
-해밀턴 원리는 1830년대에 해밀턴이 이 꼴로 정리했다. 이 원리를 시각화해 보자.
-
 <!-- 시뮬레이션 요청: "작용 탐험기". 1차원 계(자유 낙하 V = mgy, 또는 조화 진동자 V = ½kx² 중 선택)에서 처음·나중 점 (t₁, q₁), (t₂, q₂) 를 고정하고, 학생이 경로 위의 조절점 5~7개를 끌어 시험 경로를 만든다(스플라인 보간). 화면에 ① 시험 경로와 실제 경로의 그래프 ② 현재 작용 S 값과 실제 경로의 작용 ③ "자동 내리막" 버튼(이산화한 작용의 경사 하강으로 경로가 실제 경로로 수렴하는 과정 애니메이션)을 보인다. 조화 진동자에서 t₂ − t₁ 을 반주기보다 길게 하면 경사 하강이 수렴하지 않고 작용이 아래로 끝없이 줄어드는 방향(안장점)이 있음을 보여 주는 표시. 조작 변수: 계의 종류, t₂ − t₁, 끝점 값, 조절점. -->
 
 #### ✔ 바로 확인
@@ -349,7 +347,10 @@ $$
 입자 하나가 보존력장 $V(x, y, z)$ 속에 있으면 $L = \frac12 m(\dot{x}^2 + \dot{y}^2 + \dot{z}^2) - V$ 이다. $x$ 에 대한 라그랑주 방정식은
 
 $$
-\frac{d}{dt}(m\dot{x}) - \left(-\frac{\partial V}{\partial x}\right) = 0 \;\Longrightarrow\; m\ddot{x} = -\frac{\partial V}{\partial x} = F_x
+\begin{aligned}
+&\frac{d}{dt}(m\dot{x}) - \left(-\frac{\partial V}{\partial x}\right) = 0 \\
+&\Longrightarrow\; m\ddot{x} = -\frac{\partial V}{\partial x} = F_x
+\end{aligned}
 $$
 
 로, 뉴턴 제2법칙이다. $\partial L/\partial\dot{x} = m\dot{x}$ 는 운동량, $\partial L/\partial x$ 는 힘이다. 라그랑주 방정식은 "운동량의 시간 변화율 = 힘"을 일반화 좌표로 옮긴 것이다.
@@ -422,7 +423,10 @@ $$
 ③ 라그랑주 방정식: $m\ddot{s} - mg\sin\alpha = -\mu mg\cos\alpha$.
 
 $$
-\ddot{s} = g(\sin\alpha - \mu\cos\alpha) = 9.80\,(0.500 - 0.200 \times 0.866) = 3.20\ \mathrm{m/s^2}
+\begin{aligned}
+\ddot{s} &= g(\sin\alpha - \mu\cos\alpha) \\
+&= 9.80\,(0.500 - 0.200 \times 0.866) = 3.20\ \mathrm{m/s^2}
+\end{aligned}
 $$
 
 **점검** $\mu = 0$ 이면 $g\sin\alpha$, $\alpha = 90^\circ$ 이면 자유 낙하 $g$ 로 맞는 극한을 준다. 다만 여기서는 수직 항력 $N = mg\cos\alpha$ 를 경사면에 수직한 방향의 힘 균형에서 따로 가져왔다. 수직 항력 자체를 라그랑주 형식 안에서 구하는 방법은 ⑦에서 다룬다.
@@ -552,7 +556,10 @@ $$
 (2) $\theta = \theta_0 + \eta$ 로 놓고 1차까지 전개하면(디딤돌 4) $\ell\ddot{\eta} = -(g\cos\theta_0 - A\sin\theta_0)\eta$. $\cos\theta_0 = g/\sqrt{g^2 + A^2}$, $\sin\theta_0 = -A/\sqrt{g^2 + A^2}$ 를 넣으면
 
 $$
-\omega^2 = \frac{\sqrt{g^2 + A^2}}{\ell} = \frac{10.25}{1.00} \ \mathrm{s^{-2}}, \quad \omega = 3.20\ \mathrm{rad/s}, \quad T = 1.96\ \mathrm{s}
+\begin{aligned}
+\omega^2 &= \frac{\sqrt{g^2 + A^2}}{\ell} = 10.25\ \mathrm{s^{-2}} \\
+\omega &= 3.20\ \mathrm{rad/s}, \qquad T = 1.96\ \mathrm{s}
+\end{aligned}
 $$
 
 정지한 차의 $2.01\ \mathrm{s}$ 보다 조금 짧다.
@@ -795,9 +802,6 @@ $$
 
 가 보존된다. 그런데 $E = \frac12 mR^2(\dot{\theta}^2 + \omega^2\sin^2\theta) - mgR\cos\theta$ 와는 $mR^2\omega^2\sin^2\theta$ 만큼 다르며, $E$ 는 보존되지 않는다. 구슬이 바깥으로 나가면 각운동량이 커지는데, 고리를 일정한 각속도로 유지하려면 모터가 토크를 걸어 일을 해야 하기 때문이다(도전 문제 17). 거꾸로, 시간에 의존하는 퍼텐셜(예: 세기가 변하는 외부 장) 속에서는 $h = E$ 이지만 둘 다 보존되지 않는다. $h$ 를 $q$ 와 $p$ 의 함수로 다시 쓴 것이 해밀토니안이며, 「해밀턴 역학과 비선형 동역학」의 출발점이다.
 
-> [!TIP]
-> 💡 **요령** — 보존량 찾기의 순서: ① $L$ 에 빠진 좌표가 있나(순환 좌표 → $p_k$) ② $L$ 에 $t$ 가 빠져 있나($h$) ③ $h$ 가 $T + V$ 인가(구속과 퍼텐셜이 시간·속도에 무관한가). 보존량이 자유도만큼 있으면 운동 방정식을 적분하지 않고 1계 식으로 줄일 수 있다.
-
 #### ✔ 바로 확인
 
 1. $L = \frac12 m(\dot{x}^2 + \dot{y}^2) - mgy$ 에서 순환 좌표와 보존되는 일반화 운동량은?
@@ -865,7 +869,10 @@ $$
 ④ $\ddot{\phi} = \ddot{x}/R$ 를 넣으면 $\lambda = -I\ddot{x}/R^2$, 그리고
 
 $$
-\ddot{x} = \frac{g\sin\alpha}{1 + I/mR^2} = \frac23 g\sin\alpha = 3.27\ \mathrm{m/s^2}
+\begin{aligned}
+\ddot{x} &= \frac{g\sin\alpha}{1 + I/mR^2} \\
+&= \frac23 g\sin\alpha = 3.27\ \mathrm{m/s^2}
+\end{aligned}
 $$
 
 ⑤ $x$ 방향 구속력 $\lambda = -\frac13 mg\sin\alpha$ 는 빗면 위쪽을 향하는 정지 마찰력이다: $f = \frac13 mg\sin\alpha$. 필요한 마찰 계수는 $\mu_\text{min} = f/(mg\cos\alpha) = \frac13\tan\alpha = 0.192$.
@@ -986,7 +993,10 @@ $$
 **증명.** 변환에서 $\dot{q}_j \to \dot{q}_j + \varepsilon\dot{K}_j$ 이므로, 라그랑주 방정식 $\partial L/\partial q_j = \dot{p}_j$ 를 써서
 
 $$
-0 = \delta L = \varepsilon\sum_j\left(\frac{\partial L}{\partial q_j}K_j + p_j\dot{K}_j\right) = \varepsilon\sum_j\left(\dot{p}_jK_j + p_j\dot{K}_j\right) = \varepsilon\frac{dQ}{dt}
+\begin{aligned}
+0 = \delta L &= \varepsilon\sum_j\left(\frac{\partial L}{\partial q_j}K_j + p_j\dot{K}_j\right) \\
+&= \varepsilon\sum_j\left(\dot{p}_jK_j + p_j\dot{K}_j\right) = \varepsilon\frac{dQ}{dt}
+\end{aligned}
 $$
 
 이다. ($L$ 이 시간 전미분 $\varepsilon\,dF/dt$ 만큼 바뀌는 경우까지 넓히면 $Q - F$ 가 보존된다.)
@@ -1079,7 +1089,6 @@ $$
 | 대상 | 유한 자유도의 입자·강체 | 장(연속 무한 자유도), 상대론적 계 |
 | 대칭 | 병진·회전·시간 병진 → 운동량·각운동량·에너지 | 게이지 대칭 → 상호작용과 보존 전류, 자발적 대칭 깨짐 |
 | 구속 | 홀로노믹, 미정 승수 | 비홀로노믹 계의 기하학, 디랙의 구속 해석 |
-| 계산 | 손으로 운동 방정식 유도, 간단한 수치 적분 | 기호 계산으로 자동 유도, 변분 적분법 |
 
 ---
 
@@ -1164,7 +1173,6 @@ $$
 | 2 | | | | | |
 | 3 | | | | | |
 | 4 | | | | | |
-| 5 | | | | | |
 
 **생각해 보기**
 1. 구슬과 철사 사이의 마찰이 있으면 평형 각이 한 값이 아니라 범위로 나타난다. 속도를 올릴 때와 내릴 때의 각이 다르다면 그 까닭은?

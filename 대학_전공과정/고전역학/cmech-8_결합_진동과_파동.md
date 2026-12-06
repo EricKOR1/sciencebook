@@ -1402,7 +1402,7 @@ $1-\sin x/x<0.01$, $x=3\pi/2(N+1)$. $x^2/6<0.01$ 에서 $x<0.245$, $N+1>19.2$ �
 **정답** (2) 약 $1.19\ \mathrm{s}$ (낮은 진동수가 늦다)
 
 (1) $v_g=c\sqrt{1-\omega_p^2/\omega^2}$ 이고 $\omega_p\ll\omega$ 이므로 $\dfrac{1}{v_g}\approx\dfrac1c\left(1+\dfrac{\omega_p^2}{2\omega^2}\right)$. $t=\int dl/v_g=\dfrac{D}{c}+\dfrac{1}{2c\omega^2}\int\omega_p^2\,dl$, $\omega_p^2=n_ee^2/\varepsilon_0m_e$, $\omega=2\pi f$ 를 넣으면 $\dfrac{e^2}{8\pi^2\varepsilon_0m_ec}\dfrac{\mathrm{DM}}{f^2}$.
-(2) 상수 $e^2/(8\pi^2\varepsilon_0m_ec)=40.3\ \mathrm{m^3/s^2}$ 을 SI 로 계산하고, $\mathrm{DM}=50\times3.086\times10^{16}\times10^6=1.54\times10^{24}\ \mathrm{m^{-2}}$. $\Delta t=40.3\times1.54\times10^{24}\times\left(\dfrac{1}{(0.40\times10^9)^2}-\dfrac{1}{(1.4\times10^9)^2}\right)=1.19\ \mathrm{s}$.
+(2) 상수는 SI 로 $e^2/(8\pi^2\varepsilon_0m_ec)=1.344\times10^{-7}\ \mathrm{m^2/s}$ 이고, $\mathrm{DM}=50\times3.086\times10^{16}\times10^6=1.54\times10^{24}\ \mathrm{m^{-2}}$. $\Delta t=(1.344\times10^{-7})(1.54\times10^{24})\times\left(\dfrac{1}{(0.40\times10^9)^2}-\dfrac{1}{(1.4\times10^9)^2}\right)=1.19\ \mathrm{s}$.
 **점검** $\mathrm{DM}=1\ \mathrm{pc\,cm^{-3}}$, $f=1\ \mathrm{GHz}$ 에서 지연은 $4.15\ \mathrm{ms}$ 로, 전파 천문학에서 쓰는 값과 같다. 거꾸로 $\Delta t$ 를 재면 시선 방향의 전자 수를 알 수 있고, 성간 전자 밀도 모형과 함께 펄서까지의 거리를 어림한다.
 
 **채점 포인트** ① 군속도로 도착 시간 ② $\omega_p\ll\omega$ 전개 ③ $1/f^2$ 의존 ④ 단위 환산과 수치

@@ -154,7 +154,7 @@ $$
 | $\ddot{x} + 2\gamma\dot{x} + \omega_0^2x = 0$ | $\gamma < \omega_0$: $x = Ae^{-\gamma t}\cos(\omega_\mathrm{d}t + \delta)$, $\omega_\mathrm{d} = \sqrt{\omega_0^2 - \gamma^2}$ | RLC 회로의 전하($\gamma = R/2L$, $\omega_0 = 1/\sqrt{LC}$) |
 | 위와 같고 구동항 $\mathrm{Re}(F_0e^{i\omega t})$ | 정상 상태 $x = \mathrm{Re}(\tilde{x}e^{i\omega t})$, $\tilde{x} = \dfrac{F_0}{\omega_0^2 - \omega^2 + 2i\gamma\omega}$ | 교류 응답, 임피던스 |
 
-시간 의존을 $e^{i\omega t}$ 로 두면 $d/dt \to i\omega$ 가 되어 미분방정식이 대수 방정식이 된다. 이 책은 공학 관례에 맞추어 회로에서 $e^{i\omega t}$ 를 쓰고, 허수 단위는 $i$ 로 쓴다. (전자기파를 다루는 「전자기파」에서는 물리학 관례인 $e^{-i\omega t}$ 를 쓰는 경우가 많다. 두 관례는 $i \to -i$ 로 바뀔 뿐 물리량은 같다.)
+시간 의존을 $e^{i\omega t}$ 로 두면 $d/dt \to i\omega$ 가 되어 미분방정식이 대수 방정식이 된다. 이 단원은 수학 도구 6과 같이 $e^{i\omega t}$ 를 쓰고, 허수 단위는 $i$ 로 쓴다(전기공학에서는 $j$ 를 쓴다). (전자기파를 다루는 「전자기파」에서는 물리학 관례인 $e^{-i\omega t}$ 를 쓰는 경우가 많다. 두 관례는 $i \to -i$ 로 바뀔 뿐 물리량은 같다.)
 
 **예제 0″** $\ddot{q} + 2\gamma\dot{q} + \omega_0^2 q = 0$ 에서 $\gamma = 0.10\,\omega_0$ 이다. 한 주기가 지날 때 진폭과 에너지는 각각 몇 배가 되는가?
 
@@ -274,7 +274,10 @@ $$
 (1) 원판에서 축과 가장자리 사이의 지름 방향 선을 따라 $\lvert\mathbf{v}\times\mathbf{B}\rvert = \omega sB$ 이므로
 
 $$
-\mathcal{E} = \int_0^a\omega Bs\,ds = \frac{1}{2}\omega Ba^2 = \frac{1}{2}(314.2)(0.50)(0.15)^2 = 1.77\ \mathrm{V}
+\begin{aligned}
+\mathcal{E} &= \int_0^a\omega Bs\,ds = \frac{1}{2}\omega Ba^2 \\
+&= \tfrac{1}{2}(314.2)(0.50)(0.15)^2 = 1.77\ \mathrm{V}
+\end{aligned}
 $$
 
 (2) $I = 1.77/0.010 = 177\ \mathrm{A}$. 전류가 지름 방향으로 흐르면 반지름 $s$ 의 선소 $ds$ 가 받는 힘 $IB\,ds$ 가 회전 반대 방향 토크 $IBs\,ds$ 를 만든다. $\tau = \int_0^a IBs\,ds = \frac{1}{2}IBa^2 = 0.99\ \mathrm{N\cdot m}$. 점검: $\tau\omega = 0.99\times314.2 = 312\ \mathrm{W} = \mathcal{E}I$. 기계적 일률이 전기적 일률과 같다.
@@ -462,7 +465,10 @@ $$
 (2) 작은 고리는 자기 쌍극자 $m = I\pi b^2$ 이다. 쌍극자의 장으로 큰 고리를 지나는 선속을 구하려면 면적분이 까다롭지만, 쌍극자의 벡터 퍼텐셜 $\mathbf{A} = \dfrac{\mu_0m\sin\theta}{4\pi r^2}\hat{\boldsymbol{\phi}}$(전자기학 4)를 큰 고리($r = a$, $\theta = \pi/2$)를 따라 적분하면 한 줄이다.
 
 $$
-\Phi_\text{큰} = \oint\mathbf{A}\cdot d\mathbf{l} = \frac{\mu_0m}{4\pi a^2}(2\pi a) = \frac{\mu_0\pi b^2}{2a}I
+\begin{aligned}
+\Phi_\text{큰} &= \oint\mathbf{A}\cdot d\mathbf{l} = \frac{\mu_0m}{4\pi a^2}(2\pi a) \\
+&= \frac{\mu_0\pi b^2}{2a}I
+\end{aligned}
 $$
 
 (1)과 같다. 노이만 공식의 대칭성이 실제 계산에서 확인된다.
@@ -562,7 +568,10 @@ $$
 (1) 반지름 $s$ 인 원형 앙페르 고리에서 $B = \dfrac{\mu_0NI}{2\pi s}$($a < s < b$, 바깥은 0). 한 회의 선속은 $\displaystyle\int_a^b\frac{\mu_0NI}{2\pi s}h\,ds = \frac{\mu_0NIh}{2\pi}\ln\frac{b}{a}$ 이고 $N$ 회 감겼으므로
 
 $$
-L = \frac{\mu_0N^2h}{2\pi}\ln\frac{b}{a} = (2.0\times10^{-7})(500)^2(0.020)\ln 1.5 = 4.05\times10^{-4}\ \mathrm{H}
+\begin{aligned}
+L &= \frac{\mu_0N^2h}{2\pi}\ln\frac{b}{a} \\
+&= (2.0\times10^{-7})(500)^2(0.020)\ln 1.5 = 4.05\times10^{-4}\ \mathrm{H}
+\end{aligned}
 $$
 
 (2) 부피 요소 $d\tau = 2\pi sh\,ds$ 로 적분하면
@@ -589,7 +598,10 @@ $$
 $W = \frac{1}{2}LI^2$ 에서
 
 $$
-\frac{L}{\ell} = \frac{\mu_0}{8\pi} + \frac{\mu_0}{2\pi}\ln\frac{b}{a} = (0.50 + 2.77)\times10^{-7} = 3.27\times10^{-7}\ \mathrm{H/m}
+\begin{aligned}
+\frac{L}{\ell} &= \frac{\mu_0}{8\pi} + \frac{\mu_0}{2\pi}\ln\frac{b}{a} \\
+&= (0.50 + 2.77)\times10^{-7} = 3.27\times10^{-7}\ \mathrm{H/m}
+\end{aligned}
 $$
 
 - 의미: 첫째 항 $\mu_0/8\pi$ 는 도선 **내부**의 자기장 에너지에서 온 것으로, 선속 방법으로는 '어떤 면을 지나는 선속인가'가 애매해서 얻기 어렵다. 에너지 방법의 장점이다. 다만 진동수가 높아지면 전류가 도선 표면으로 몰려(표피 효과, 「전자기파」) 내부 항이 사라지고 $L/\ell \to (\mu_0/2\pi)\ln(b/a)$ 가 된다.
@@ -618,7 +630,10 @@ $$
 지금까지 모은 장의 법칙은 다음 넷이다.
 
 $$
-\nabla\cdot\mathbf{E} = \frac{\rho}{\varepsilon_0}, \quad \nabla\cdot\mathbf{B} = 0, \quad \nabla\times\mathbf{E} = -\frac{\partial\mathbf{B}}{\partial t}, \quad \nabla\times\mathbf{B} = \mu_0\mathbf{J}
+\begin{aligned}
+\nabla\cdot\mathbf{E} &= \frac{\rho}{\varepsilon_0}, & \nabla\times\mathbf{E} &= -\frac{\partial\mathbf{B}}{\partial t}, \\
+\nabla\cdot\mathbf{B} &= 0, & \nabla\times\mathbf{B} &= \mu_0\mathbf{J}
+\end{aligned}
 $$
 
 회전의 발산은 언제나 0이다. 셋째 식의 양변에 발산을 취하면 $0 = -\partial(\nabla\cdot\mathbf{B})/\partial t$ 로 둘째 식과 잘 맞는다. 그런데 넷째 식에 발산을 취하면
@@ -634,7 +649,10 @@ $$
 가우스 법칙으로 $\rho = \varepsilon_0\nabla\cdot\mathbf{E}$ 이므로 연속 방정식은
 
 $$
-\nabla\cdot\mathbf{J} = -\frac{\partial\rho}{\partial t} = -\nabla\cdot\left(\varepsilon_0\frac{\partial\mathbf{E}}{\partial t}\right) \quad\Longrightarrow\quad \nabla\cdot\left(\mathbf{J} + \varepsilon_0\frac{\partial\mathbf{E}}{\partial t}\right) = 0
+\begin{aligned}
+\nabla\cdot\mathbf{J} &= -\frac{\partial\rho}{\partial t} = -\nabla\cdot\left(\varepsilon_0\frac{\partial\mathbf{E}}{\partial t}\right) \\
+&\Longrightarrow\ \nabla\cdot\left(\mathbf{J} + \varepsilon_0\frac{\partial\mathbf{E}}{\partial t}\right) = 0
+\end{aligned}
 $$
 
 이다. $\mathbf{J}$ 자체는 발산이 0이 아니지만 $\mathbf{J} + \varepsilon_0\,\partial\mathbf{E}/\partial t$ 는 언제나 발산이 0이다. 그러니 앙페르 법칙의 원천을 이것으로 바꾸면 모순이 사라진다.
@@ -711,7 +729,10 @@ $$
 장이 시간에 따라 변하면 하나가 더 생긴다. 편극이 변하면 속박 전하가 실제로 움직이기 때문이다. 단위 넓이의 편극 물질 조각 양 끝에 $\pm\sigma_b = \pm P$ 가 있고, $P$ 가 늘면 그만큼 전하가 조각을 가로질러 이동했다는 뜻이다. 이 **분극 전류**(polarization current) 밀도는
 
 $$
-\mathbf{J}_p = \frac{\partial\mathbf{P}}{\partial t}, \qquad \nabla\cdot\mathbf{J}_p = \nabla\cdot\frac{\partial\mathbf{P}}{\partial t} = -\frac{\partial\rho_b}{\partial t}
+\begin{aligned}
+\mathbf{J}_p &= \frac{\partial\mathbf{P}}{\partial t}, \\
+\nabla\cdot\mathbf{J}_p &= \nabla\cdot\frac{\partial\mathbf{P}}{\partial t} = -\frac{\partial\rho_b}{\partial t}
+\end{aligned}
 $$
 
 이다. 속박 전하의 연속 방정식을 정확히 만족한다. (자기화 전류 $\nabla\times\mathbf{M}$ 은 발산이 0이므로 전하를 쌓지 않는다.)

@@ -70,8 +70,8 @@ flowchart LR
 | 일반물리학 「회전 운동과 각운동량」 | 고정축 회전, 스칼라 관성 모멘트 $I = \int r_\perp^2\,dm$, 평행축 정리 $I = I_\text{cm} + Md^2$, $\tau = I\alpha$, 각운동량 보존, 자이로스코프의 세차 $\Omega = Mgr/I\omega$(정성), 관성 텐서 맛보기 | 관성을 **텐서**로 다루고 텐서 꼴의 평행축 정리를 증명한다. 축이 자유로운 회전을 오일러 방정식으로 풀고, 세차 어림식이 무거운 팽이의 정확한 풀이의 '느린 세차' 극한임을 보인다 |
 | 수학 도구 「선형대수」 | 고유값·고유벡터, 실대칭 행렬은 실수 고유값과 직교하는 고유벡터를 가지며 직교 행렬로 대각화된다 | 관성 텐서를 대각화해 **주축**을 구한다. 겹친 고유값(대칭 팽이)에서 주축 선택의 자유를 해석한다 |
 | 수학 도구 「변분법과 텐서」 | 회전 행렬과 직교 변환, 지표 표기와 레비-치비타 기호, 2계 텐서의 변환 $\mathsf{I}' = \mathsf{R}\mathsf{I}\mathsf{R}^{\mathsf{T}}$, 주축 변환 | 변환 성질은 결과만 쓰고, 실제 물체(정육면체·판·분자)의 관성 텐서 **계산**과 회전의 **운동**에 분량을 쓴다 |
-| 고전역학 「비관성 기준틀」 | 회전 기준틀에서의 시간 미분 $(d\mathbf{A}/dt)_\text{공간} = (d\mathbf{A}/dt)_\text{회전} + \boldsymbol{\omega}\times\mathbf{A}$, 원심력·코리올리 힘 | 이 관계를 **몸체에 붙은 기준틀**의 각운동량에 적용해 오일러 방정식을 얻는다 |
-| 고전역학 「다입자계와 충돌·산란」 | 질량 중심 운동과 상대 운동의 분해: $\mathbf{L} = \mathbf{R}\times M\mathbf{V} + \mathbf{L}_\text{cm}$, $T = \tfrac12MV^2 + T_\text{cm}$, $d\mathbf{L}/dt = \boldsymbol{\tau}_\text{외부}$ | 강체는 '입자 사이 거리가 고정된 다입자계'이다. 질량 중심에 대한 부분이 회전 하나로 정리된다 |
+| 고전역학 「비관성 기준틀」 | 회전 기준틀에서의 시간 미분 $(d\mathbf{A}/dt)_\text{관성} = (d\mathbf{A}/dt)_\text{회전} + \boldsymbol{\omega}\times\mathbf{A}$, 원심력·코리올리 힘 | 이 관계를 **몸체에 붙은 기준틀**의 각운동량에 적용해 오일러 방정식을 얻는다 |
+| 고전역학 「다입자계와 충돌·산란」 | 질량 중심 운동과 상대 운동의 분해: $\mathbf{L} = \mathbf{R}\times M\mathbf{V} + \mathbf{L}'$, $T = \tfrac12MV^2 + T'$, 질량 중심에 대해서도 $d\mathbf{L}'/dt = \boldsymbol{\tau}'_\text{외부}$ | 강체는 '입자 사이 거리가 고정된 다입자계'이다. 질량 중심에 대한 $\mathbf{L}'$ 과 $T'$ 이 회전 하나로 정리되어 $\mathsf{I}\boldsymbol{\omega}$, $\tfrac12\boldsymbol{\omega}\cdot\mathsf{I}\boldsymbol{\omega}$ 가 된다 |
 | 고전역학 「변분 원리와 라그랑주 역학」 | 일반화 좌표, 순환 좌표와 보존되는 일반화 운동량, 에너지 보존 | 오일러 각을 일반화 좌표로 삼아 무거운 팽이의 라그랑지안을 쓰고 두 순환 좌표로 문제를 1차원으로 줄인다 |
 
 ### 준비 운동 (사전 진단)
@@ -142,7 +142,7 @@ $\mathsf{A} = \begin{pmatrix} 2 & -1 & 0\\ -1 & 2 & 0\\ 0 & 0 & 4\end{pmatrix}$ 
 
 ### 디딤돌 3. 회전 기준틀의 시간 미분 — 몸체에 올라타서 보기
 
-고전역학 「비관성 기준틀」에서 유도한 관계를 쓴다. 각속도 $\boldsymbol{\omega}$ 로 도는 기준틀에서 본 변화율을 $(d\mathbf{A}/dt)_\text{몸체}$ 라 하면, 관성 기준틀(공간)에서 본 변화율은
+고전역학 「비관성 기준틀」에서 유도한 관계를 쓴다. 그 단원의 '회전' 기준틀을 강체에 붙이면 '몸체' 기준틀이 된다. 각속도 $\boldsymbol{\omega}$ 로 도는 몸체 기준틀에서 본 변화율을 $(d\mathbf{A}/dt)_\text{몸체}$ 라 하면, 관성 기준틀(공간)에서 본 변화율은
 
 $$
 \left(\frac{d\mathbf{A}}{dt}\right)_\text{공간} = \left(\frac{d\mathbf{A}}{dt}\right)_\text{몸체} + \boldsymbol{\omega}\times\mathbf{A}
@@ -1422,3 +1422,55 @@ $n_\text{달} = 2\pi/(27.32\times86400) = 2.662\times10^{-6}\ \mathrm{s^{-1}}$, 
 
 ---
 
+## 📝 한눈에 정리
+
+### 핵심 요약
+
+- **강체**의 자유도는 6(병진 3 + 회전 3)이고, 모든 점의 속도는 $\mathbf{v} = \mathbf{V}_A + \boldsymbol{\omega}\times\mathbf{r}_{AP}$ 이다. 각속도 벡터는 기준점과 무관하게 하나이며, 무한소 회전이 교환되므로 벡터로 더할 수 있다.
+- **관성 텐서** $I_{ij} = \int(r^2\delta_{ij} - x_ix_j)\,dm$ 는 실대칭 행렬이고 $\mathbf{L} = \mathsf{I}\boldsymbol{\omega}$ 이다. 대각 성분은 관성 모멘트, 비대각 성분은 관성곱의 음수이다.
+- **평행축 정리**: $I_{ij}(\mathrm{O}) = I^\text{cm}_{ij} + M(d^2\delta_{ij} - d_id_j)$. 질량 중심과 다른 점 사이에서만 이 꼴이다.
+- 관성 텐서를 대각화하면 **주축**과 **주 관성 모멘트**가 나온다. 대칭면의 법선과 회전 대칭축은 주축이다. 구형·대칭(납작한/길쭉한)·비대칭 팽이로 분류한다.
+- $T = \tfrac12\boldsymbol{\omega}\cdot\mathsf{I}\boldsymbol{\omega} = \tfrac12\sum I_k\omega_k^2$. 주축이 아닌 축으로 돌리면 $\mathbf{L}$ 이 기울어 베어링이 $\boldsymbol{\tau} = \boldsymbol{\omega}\times\mathbf{L}$ 을 주어야 한다(동적 불균형).
+- **오일러 각** $(\phi, \theta, \psi)$ 로 자세를 나타내며 $\omega_3 = \dot\psi + \dot\phi\cos\theta$ 등이다. $\theta = 0$ 에서 짐벌 잠금이 생긴다.
+- **오일러 방정식** $I_1\dot\omega_1 - (I_2 - I_3)\omega_2\omega_3 = \tau_1$ (순환)은 몸체 주축에서 쓴 $d\mathbf{L}/dt = \boldsymbol{\tau}$ 이다. 자유 회전에서는 $T$ 와 $L^2$ 이 보존된다.
+- **자유 대칭 팽이**: 몸체에서 $\boldsymbol{\omega}$ 가 $\Omega_b = (I_3 - I_1)\omega_3/I_1$ 로 돌고, 공간에서 대칭축이 $\mathbf{L}$ 둘레를 $L/I_1$ 로 돈다. 지구의 오일러 주기 약 304일, 탄성 때문에 실제 챈들러 요동은 약 433일이다.
+- **중간 축 정리**: 가장 큰 축·가장 작은 축 둘레의 회전은 안정, 중간 축은 불안정하다. 에너지 소산이 있으면 가장 큰 축만 안정하다.
+- **무거운 대칭 팽이**: $L_z$, $L_3$, $E$ 보존으로 $\theta$ 만의 유효 퍼텐셜 문제가 된다. 빠른 팽이의 느린 세차 $Mg\ell/(I_3\omega_3)$, 장동 진동수 $I_3\omega_3/I_1$, 잠자는 팽이 조건 $I_3^2\omega_3^2 > 4I_1Mg\ell$.
+
+| 주요 식 | 쓰임 |
+|---|---|
+| $I_{ij} = \int(r^2\delta_{ij} - x_ix_j)\,dm$, $\mathbf{L} = \mathsf{I}\boldsymbol{\omega}$ | 관성 텐서와 각운동량 |
+| $I_{ij}(\mathrm{O}) = I^\text{cm}_{ij} + M(d^2\delta_{ij} - d_id_j)$ | 평행축 정리 |
+| $\mathsf{I}\hat{\mathbf{e}}_k = I_k\hat{\mathbf{e}}_k$, $I_{\hat n} = \hat{\mathbf{n}}\cdot\mathsf{I}\hat{\mathbf{n}}$ | 주축, 임의 축의 관성 모멘트 |
+| $T = \tfrac12\sum_k I_k\omega_k^2$, $\boldsymbol{\tau} = \boldsymbol{\omega}\times\mathbf{L}$ | 회전 에너지, 고정축의 베어링 토크 |
+| $\omega_3 = \dot\psi + \dot\phi\cos\theta$ (외 2개) | 오일러 각의 각속도 |
+| $I_1\dot\omega_1 - (I_2 - I_3)\omega_2\omega_3 = \tau_1$ (순환) | 오일러 방정식 |
+| $\Omega_b = \dfrac{I_3 - I_1}{I_1}\omega_3$, $\dot\phi = \dfrac{L}{I_1}$ | 자유 대칭 팽이의 세차 |
+| $\ddot\omega_2 = \dfrac{(I_3 - I_1)(I_1 - I_2)}{I_2I_3}\Omega^2\omega_2$ | 회전 안정성(중간 축 정리) |
+| $I_1\cos\theta\,\Omega^2 - I_3\omega_3\Omega + Mg\ell = 0$ | 무거운 팽이의 정상 세차 |
+| $\omega_\text{장동} \approx I_3\omega_3/I_1$, $\Delta\theta \approx 2I_1Mg\ell\sin\theta_0/(I_3\omega_3)^2$ | 빠른 팽이의 장동 |
+
+### 핵심 용어
+
+| 용어 | 뜻 |
+|---|---|
+| 강체(rigid body) | 입자 사이 거리가 변하지 않는 물체의 이상화, 자유도 6 |
+| 각속도 벡터 | 강체 전체의 순간 회전을 나타내는 하나의 벡터, 기준점과 무관 |
+| 관성 텐서(inertia tensor) | $\mathbf{L}$ 과 $\boldsymbol{\omega}$ 를 잇는 3×3 실대칭 행렬 $I_{ij}$ |
+| 관성곱(product of inertia) | 관성 텐서 비대각 성분의 음수 $\int x_ix_j\,dm$ |
+| 주축(principal axes) | 관성 텐서의 고유벡터 방향, 이 축 둘레로 돌 때만 $\mathbf{L} \parallel \boldsymbol{\omega}$ |
+| 주 관성 모멘트 | 관성 텐서의 고유값 $I_1, I_2, I_3$ |
+| 대칭 팽이 | 두 주 관성 모멘트가 같은 강체(납작한·길쭉한) |
+| 동적 불균형 | 회전축이 주축이 아니어서 베어링에 회전하는 토크가 걸리는 상태 |
+| 오일러 각 | 자세를 정하는 세 각(세차각 $\phi$, 기울기 $\theta$, 자전각 $\psi$) |
+| 짐벌 잠금 | $\theta = 0$ 에서 두 오일러 각을 구별할 수 없게 되는 특이점 |
+| 오일러 방정식 | 몸체 주축 기준틀에서 쓴 강체 회전의 운동 방정식 |
+| 몸체 원뿔·공간 원뿔 | 자유 대칭 팽이에서 $\boldsymbol{\omega}$ 가 몸체와 공간에서 그리는 원뿔 |
+| 챈들러 요동 | 지구 자전축이 지표에 대해 약 433일 주기로 도는 자유 세차 |
+| 중간 축 정리 | 주 관성 모멘트가 중간인 축 둘레의 자유 회전은 불안정하다는 정리 |
+| 장동(nutation) | 무거운 팽이의 기울기 $\theta$ 가 두 전환점 사이를 오르내리는 운동 |
+| 잠자는 팽이 | 똑바로 서서 흔들림 없이 도는 팽이, $I_3^2\omega_3^2 > 4I_1Mg\ell$ 일 때 안정 |
+
+### 다음 단원으로
+
+⑨에서 중간 축 둘레의 작은 흔들림을 선형화하자 $\ddot\omega_2 = k\Omega^2\omega_2$ 꼴이 나왔고, $k < 0$ 이면 흔들림이 진동했다. 강체의 회전에 국한되지 않고, 안정한 평형 근처의 **작은 진동**은 언제나 이렇게 선형 방정식으로 줄어든다. 자유도가 여럿이면 질량 행렬과 힘 상수 행렬이 나타나고, 그 문제를 푸는 도구는 이 단원에서 관성 텐서에 썼던 바로 그 **고유값 문제와 대각화**이다. 다음 단원 「결합 진동과 파동」에서는 이중 진자와 분자 진동의 기준 진동 방식을 구하고, 진동자의 수를 무한히 늘려 줄의 파동 방정식에 이른다.
