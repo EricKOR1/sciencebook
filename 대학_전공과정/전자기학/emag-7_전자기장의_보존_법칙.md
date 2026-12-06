@@ -366,13 +366,9 @@ $$
 > [!IMPORTANT]
 > **유도에 쓴 것**은 맥스웰 방정식 두 개(패러데이, 앙페르–맥스웰)와 로런츠 힘뿐이다. 포인팅 정리는 새로운 법칙이 아니라 이미 아는 법칙에서 나온 **정리**이며, 에너지 보존이 전자기 이론 안에서 자동으로 지켜진다는 것을 보여 준다.
 
-#### 해석상의 주의 — $\mathbf{S}$는 하나로 정해지지 않는다
+**해석상의 주의 — $\mathbf{S}$는 하나로 정해지지 않는다.** 포인팅 정리에 들어가는 것은 $\nabla\cdot\mathbf{S}$와 닫힌 면에서의 $\oint\mathbf{S}\cdot d\mathbf{a}$뿐이다. 임의의 벡터장 $\mathbf{F}$에 대해 $\mathbf{S}' = \mathbf{S} + \nabla\times\mathbf{F}$도 $\nabla\cdot\mathbf{S}' = \nabla\cdot\mathbf{S}$를 만족하므로 같은 정리를 준다. 측정할 수 있는 것은 닫힌 면을 지나는 전체 에너지 흐름이고, "이 한 점에서 에너지가 정확히 이 방향으로 흐른다"는 말에는 약간의 규약이 섞여 있다. 그래도 $\mathbf{E}\times\mathbf{B}/\mu_0$를 고르는 데에는 강한 이유가 있다. 장의 운동량 밀도가 $\mathbf{S}/c^2$로 결정되어야 하고(⑤), 상대성 이론의 에너지–운동량 텐서(STEP 5)가 이 선택을 요구한다. 이 책에서는 늘 $\mathbf{S} = \mathbf{E}\times\mathbf{B}/\mu_0$를 쓴다.
 
-포인팅 정리에 들어가는 것은 $\nabla\cdot\mathbf{S}$와 닫힌 면에서의 $\oint\mathbf{S}\cdot d\mathbf{a}$뿐이다. 임의의 벡터장 $\mathbf{F}$에 대해 $\mathbf{S}' = \mathbf{S} + \nabla\times\mathbf{F}$도 $\nabla\cdot\mathbf{S}' = \nabla\cdot\mathbf{S}$를 만족하므로 같은 정리를 준다. 측정할 수 있는 것은 닫힌 면을 지나는 전체 에너지 흐름이고, "이 한 점에서 에너지가 정확히 이 방향으로 흐른다"는 말에는 약간의 규약이 섞여 있다. 그래도 $\mathbf{E}\times\mathbf{B}/\mu_0$를 고르는 데에는 강한 이유가 있다. 장의 운동량 밀도가 $\mathbf{S}/c^2$로 결정되어야 하고(⑤), 상대성 이론의 에너지–운동량 텐서(STEP 5)가 이 선택을 요구한다. 이 책에서는 늘 $\mathbf{S} = \mathbf{E}\times\mathbf{B}/\mu_0$를 쓴다.
-
-#### 물질 속의 포인팅 정리
-
-선형 매질에서는 물질 속 맥스웰 방정식($\nabla\times\mathbf{H} = \mathbf{J}_f + \partial\mathbf{D}/\partial t$)으로 같은 유도를 반복해 $\partial u/\partial t + \nabla\cdot\mathbf{S} = -\mathbf{J}_f\cdot\mathbf{E}$를 얻는다. 이때 $u = \frac{1}{2}(\mathbf{E}\cdot\mathbf{D} + \mathbf{B}\cdot\mathbf{H})$는 편극·자기화에 저장된 에너지까지 포함한 값(선형·분산 없는 매질)이고, $\mathbf{S} = \mathbf{E}\times\mathbf{H}$이다. 진공에서는 앞의 식과 같아진다.
+**물질 속의 포인팅 정리.** 선형 매질에서는 물질 속 맥스웰 방정식($\nabla\times\mathbf{H} = \mathbf{J}_f + \partial\mathbf{D}/\partial t$)으로 같은 유도를 반복해 $\partial u/\partial t + \nabla\cdot\mathbf{S} = -\mathbf{J}_f\cdot\mathbf{E}$를 얻는다. 이때 $u = \frac{1}{2}(\mathbf{E}\cdot\mathbf{D} + \mathbf{B}\cdot\mathbf{H})$는 편극·자기화에 저장된 에너지까지 포함한 값(선형·분산 없는 매질)이고, $\mathbf{S} = \mathbf{E}\times\mathbf{H}$이다. 진공에서는 앞의 식과 같아진다.
 
 #### 예제 3 — 축전기를 자석 사이에 놓으면 에너지가 흐르는가
 
@@ -604,15 +600,7 @@ $E = \dfrac{R}{2}\mu_0n\dot{I} = (0.010)(4\pi\times10^{-7})(2000)(100) = 2.51\ti
 
 #### 유도 1단계 — 부피 속 전하가 받는 힘
 
-부피 $\mathcal{V}$ 속 전하와 전류가 받는 전체 전자기력은
-
-$$
-\mathbf{F} = \int_\mathcal{V}\mathbf{f}\,d\tau,
-\qquad
-\mathbf{f} = \rho\mathbf{E} + \mathbf{J}\times\mathbf{B}
-$$
-
-이다. $\mathbf{f}$는 단위 부피당 힘(**로런츠 힘 밀도**)이다.
+부피 $\mathcal{V}$ 속 전하와 전류가 받는 전체 전자기력은 $\mathbf{F} = \int_\mathcal{V}\mathbf{f}\,d\tau$이다. 여기서 $\mathbf{f} = \rho\mathbf{E} + \mathbf{J}\times\mathbf{B}$는 단위 부피당 힘(**로런츠 힘 밀도**)이다.
 
 #### 유도 2단계 — 전하와 전류를 장으로 바꾸기
 
@@ -798,12 +786,12 @@ $$
 
 <!-- 그림 요청: 균일하게 대전된 구의 두 반구와 적분면. 구(반지름 R, 내부를 연한 색으로 칠하고 + 기호 몇 개)를 측면에서 본 그림. z축은 위쪽. 북반구를 둘러싼 닫힌 면을 굵은 점선으로: (가) 적도면의 원판(반지름 R, 바깥 법선 n은 아래쪽 −z 화살표), (나) 구 표면 바로 바깥의 반구 껍질(바깥 법선 n은 지름 방향 바깥 화살표). 원판 위 한 점에 원판과 나란한 지름 방향 전기장 E(빨강), 반구 껍질 위 한 점에 지름 방향 바깥 E(빨강)를 그리고, 각 점에서 면이 받는 힘 t(주황)를 원판에서는 위쪽(압력), 껍질에서는 바깥쪽(장력)으로 표시. -->
 
-**풀이** 북반구를 담는 닫힌 면을 ⓐ 적도면 원판($r < R$, 바깥 법선 $-\hat{\mathbf{z}}$)과 ⓑ 반지름 $R$의 반구 껍질(바깥 법선 $\hat{\mathbf{r}}$)로 고른다. 대칭으로 힘은 $z$ 성분만 남는다. 장은 $r < R$에서 $\mathbf{E} = \dfrac{Qr}{4\pi\varepsilon_0R^3}\hat{\mathbf{r}}$, $r \ge R$에서 $\dfrac{Q}{4\pi\varepsilon_0r^2}\hat{\mathbf{r}}$이다.
+**풀이** 북반구를 담는 닫힌 면을 ⓐ 적도면 원판($r < R$, 바깥 법선 $-\hat{\mathbf{z}}$, 기여 $F_1$)과 ⓑ 반지름 $R$의 반구 껍질(바깥 법선 $\hat{\mathbf{r}}$, 기여 $F_2$)로 고른다. 대칭으로 힘은 $z$ 성분만 남는다. 장은 $r < R$에서 $\mathbf{E} = \dfrac{Qr}{4\pi\varepsilon_0R^3}\hat{\mathbf{r}}$, $r \ge R$에서 $\dfrac{Q}{4\pi\varepsilon_0r^2}\hat{\mathbf{r}}$이다.
 
 ⓑ 껍질: $\mathbf{E}\parallel\hat{\mathbf{n}}$이므로 장력 $\mathbf{t} = \frac{1}{2}\varepsilon_0E^2\hat{\mathbf{r}}$, $z$ 성분은 $\frac{1}{2}\varepsilon_0E^2\cos\theta$이다.
 
 $$
-F_ⓑ = \frac{\varepsilon_0}{2}\left(\frac{Q}{4\pi\varepsilon_0R^2}\right)^2\int_0^{2\pi}\!\!\int_0^{\pi/2}\cos\theta\,R^2\sin\theta\,d\theta\,d\phi = \frac{Q^2}{32\pi\varepsilon_0R^2}
+F_2 = \frac{\varepsilon_0}{2}\left(\frac{Q}{4\pi\varepsilon_0R^2}\right)^2\int_0^{2\pi}\!\!\int_0^{\pi/2}\cos\theta\,R^2\sin\theta\,d\theta\,d\phi = \frac{Q^2}{32\pi\varepsilon_0R^2}
 $$
 
 (각 적분은 $2\pi\times\frac{1}{2} = \pi$.)
@@ -811,13 +799,13 @@ $$
 ⓐ 원판: 적도면 위에서 $\mathbf{E}$는 면과 나란하므로 압력 $\mathbf{t} = -\frac{1}{2}\varepsilon_0E^2\hat{\mathbf{n}} = +\frac{1}{2}\varepsilon_0E^2\hat{\mathbf{z}}$, 북반구를 아래에서 위로 민다.
 
 $$
-F_ⓐ = \frac{\varepsilon_0}{2}\left(\frac{Q}{4\pi\varepsilon_0R^3}\right)^2\int_0^R r^2\cdot2\pi r\,dr = \frac{\varepsilon_0}{2}\cdot\frac{Q^2}{16\pi^2\varepsilon_0^2R^6}\cdot\frac{\pi R^4}{2} = \frac{Q^2}{64\pi\varepsilon_0R^2}
+F_1 = \frac{\varepsilon_0}{2}\left(\frac{Q}{4\pi\varepsilon_0R^3}\right)^2\int_0^R r^2\cdot2\pi r\,dr = \frac{\varepsilon_0}{2}\cdot\frac{Q^2}{16\pi^2\varepsilon_0^2R^6}\cdot\frac{\pi R^4}{2} = \frac{Q^2}{64\pi\varepsilon_0R^2}
 $$
 
 합하면
 
 $$
-F = F_ⓐ + F_ⓑ = \frac{3Q^2}{64\pi\varepsilon_0R^2} = \frac{1}{4\pi\varepsilon_0}\cdot\frac{3Q^2}{16R^2}
+F = F_1 + F_2 = \frac{3Q^2}{64\pi\varepsilon_0R^2} = \frac{1}{4\pi\varepsilon_0}\cdot\frac{3Q^2}{16R^2}
 $$
 
 로 위쪽, 즉 두 반구는 서로 **밀어낸다**. 수치: $F = (8.988\times10^9)\dfrac{3(1.0\times10^{-6})^2}{16(0.10)^2} = 0.17\ \mathrm{N}$.
@@ -1084,7 +1072,6 @@ $$
 | 장 이론 | 뇌터 정리: 시공간 병진 대칭 → 에너지–운동량 보존, 게이지 대칭 → 전하 보존 |
 | 양자 광학·광역학 | 빛의 스핀·궤도 각운동량, 광학 집게, 공진기 거울을 빛으로 움직이는 광역학 |
 | 플라스마 물리 | 자기 압력·자기 장력과 플라스마 압력의 비 $\beta$, 자기 유체 역학(MHD) |
-| 일반 상대성 이론 | 전자기장의 에너지–운동량 텐서가 시공간 곡률의 원천이 됨 |
 
 ### 맛보기 ① 네 보존 법칙을 하나로 — 에너지–운동량 텐서
 
@@ -1165,7 +1152,7 @@ $$
 1. 단위를 $\frac{1}{4\pi\varepsilon_0} = 1$, $Q = 1$, $R = 1$로 잡는다. 정답은 $3/16 = 0.1875$이다.
 2. **방법 1(쿨롱 법칙)**: 공 속에 고르게 분포한 점 $N$쌍을 뽑는다(정육면체에서 뽑아 공 밖은 버림). 한 점은 북반구($z > 0$), 다른 점은 남반구($z < 0$)인 쌍만 골라 $z$ 방향 힘 $\dfrac{z_1 - z_2}{\lvert\mathbf{r}_1 - \mathbf{r}_2\rvert^3}$의 평균을 구한다. 각 반구의 전하가 $1/2$이므로 평균에 $(1/2)^2$를 곱한다.
 3. **방법 2(변형력 텐서)**: 적도 원판 $\int_0^1\frac{1}{8\pi}r^2\cdot2\pi r\,dr$과 반구 껍질 $\int_0^{\pi/2}\frac{1}{8\pi}\cos\theta\cdot2\pi\sin\theta\,d\theta$를 사다리꼴 공식으로 계산해 더한다. ($\frac{1}{4\pi\varepsilon_0} = 1$이면 $\varepsilon_0 = 1/4\pi$, $\frac{1}{2}\varepsilon_0E^2 = E^2/8\pi$.)
-4. $N$을 $10^3$, $10^4$, $10^5$, $10^6$으로 늘려 방법 1의 값과 표준 오차를 기록한다.
+4. $N$을 $10^4$, $10^5$, $10^6$으로 늘려 방법 1의 값과 표준 오차를 기록한다.
 5. 반구 껍질을 반지름 $2R$, $5R$로 옮기고 원판도 그만큼 넓혀 방법 2를 다시 계산해, 면을 바꿔도 답이 같은지 확인한다.
 
 **결과 기록**
@@ -1181,7 +1168,6 @@ $$
 **생각해 보기**
 1. 몬테카를로 오차가 $1/\sqrt{N}$처럼 줄어드는지 확인하고, 같은 정확도를 얻는 데 두 방법의 계산량을 비교해 보자.
 2. 껍질을 $2R$로 옮기면 원판의 $R < r < 2R$ 부분에도 압력이 생긴다. 껍질 쪽 장력이 줄어든 만큼을 원판이 정확히 메우는 까닭을 설명해 보자.
-3. 같은 전하가 공 표면에만 있을 때(얇은 껍질)의 힘이 더 작은지 큰지 예측하고 방법 2로 확인해 보자.
 
 ### 활동 B. (계산 실습) RC 충전에서 에너지의 행방 — 포인팅 선속으로 장부 맞추기
 
