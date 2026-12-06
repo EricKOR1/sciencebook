@@ -39,12 +39,12 @@ Sims.register('mj-foucault-pendulum', {
     function draw() {
       var T = api.tokens(), Ly = layout(), M = Ly.m, Gp = Ly.g, p = par();
       ctx.clearRect(0, 0, cv.w, cv.h);
-      var cx = M.x + M.s / 2, cy = M.y + M.s / 2, R = M.s / 2 - 34;
+      var cx = M.x + M.s / 2, cy = M.y + M.s / 2, R = M.s / 2 - 40;
       ctx.fillStyle = T.figPanel; ctx.fillRect(M.x + 3, M.y + 3, M.s - 6, M.s - 6);
       ctx.beginPath(); ctx.arc(cx, cy, R * 1.08, 0, 7); ctx.fillStyle = T.figSoftAmber; ctx.fill(); ctx.strokeStyle = T.figLine; ctx.lineWidth = 1; ctx.stroke();
       // 방위
       ctx.font = '12px ' + T.fontBody; ctx.fillStyle = T.figMuted; ctx.textAlign = 'center';
-      ctx.fillText('북', cx, cy - R * 1.08 - 6); ctx.fillText('남', cx, cy + R * 1.08 + 15);
+      ctx.fillText('북', cx + 14, cy - R * 1.08 + 16); ctx.fillText('남', cx + 14, cy + R * 1.08 - 8);
       ctx.textAlign = 'left'; ctx.fillText('동', cx + R * 1.08 + 5, cy + 4); ctx.textAlign = 'right'; ctx.fillText('서', cx - R * 1.08 - 5, cy + 4);
       // 처음 진동 방향(동서)
       ctx.setLineDash([4, 4]); ctx.strokeStyle = T.figMuted; ctx.lineWidth = 1.2;
@@ -75,7 +75,7 @@ Sims.register('mj-foucault-pendulum', {
       ctx.beginPath(); ctx.arc(cx + e1[0] * R, cy - e1[1] * R, 7, 0, 7); ctx.fillStyle = T.figAmber; ctx.fill(); ctx.strokeStyle = T.figInk; ctx.lineWidth = 1; ctx.stroke();
       ctx.beginPath(); ctx.arc(cx, cy, 2.5, 0, 7); ctx.fillStyle = T.figInk; ctx.fill();
       ctx.font = 'bold 13px ' + T.fontBody; ctx.fillStyle = T.figInk; ctx.textAlign = 'left';
-      ctx.fillText(st.inertial ? '관성 기준틀(지역 연직 둘레 회전을 뺌)' : '지표 기준틀(위에서 본 모습)', M.x + 10, M.y + 20);
+      ctx.fillText(st.inertial ? '관성 기준틀(지역 연직 둘레 회전을 뺌)' : '지표 기준틀(위에서 본 모습)', M.x + 10, M.y + 17);
       ctx.font = '11px ' + T.fontBody; ctx.fillStyle = T.figViolet;
       ctx.fillText('보라 점선: 진동면', M.x + 10, M.y + M.s - 12);
       if (st.exa > 0) { ctx.fillStyle = T.figRed; ctx.textAlign = 'right'; ctx.fillText('자전 ' + Math.round(Math.pow(10, st.exa)) + '배 과장', M.x + M.s - 10, M.y + M.s - 12); }
@@ -135,6 +135,7 @@ Sims.register('mj-foucault-pendulum', {
     // 첫 화면: 자전 과장 30배로 진동 12회가 지난 모습
     sE.set(Math.log10(30)); st.t = 12 * 2 * Math.PI / Math.sqrt(G / st.L);
     if (api.reduced) st.t = 40 * 2 * Math.PI / Math.sqrt(G / st.L);
+    if (api.reduced) loop.pause(); else { st.playing = true; bGo.textContent = '멈추기'; }
     draw();
     window.__mjFP = { st: st, par: par, eta: eta, draw: draw, sLat: sLat, sL: sL, sS: sS, sE: sE };
   },
