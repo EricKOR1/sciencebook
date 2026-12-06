@@ -27,7 +27,7 @@
 | 단계 | 무엇을 하나? |
 |---|---|
 | STEP 1. 이전 학습 다시 보기 | 일반물리학의 로런츠 힘·비오–사바르·앙페르 법칙, 정전기학의 발산·회전·전위·다중극 전개 |
-| STEP 2. 기초 다지기 | 벡터 항등식, $\nabla^2(1/\xi)=-4\pi\delta^3$, 스토크스 정리, 르장드르 전개 |
+| STEP 2. 기초 다지기 | 벡터 항등식, $\nabla^2(1/\mathcal{R})=-4\pi\delta^3$, 스토크스 정리, 르장드르 전개 |
 | STEP 3. 핵심 개념 | 로런츠 힘 → 교차장 운동 → 전류 밀도와 연속 방정식 → 비오–사바르 → $\nabla\cdot\mathbf{B}$, $\nabla\times\mathbf{B}$ → 벡터 퍼텐셜 → 경계 조건 → 다중극 전개와 쌍극자 → 정전기학과의 대응 |
 | STEP 4. 오개념 바로잡기 | "자기력이 일을 해서 물체를 들어 올린다", "앙페르 법칙의 전류는 고리 안 어디로 흘러도 같다" 같은 착각 |
 | STEP 5. 대학원·연구로 | 아하로노프–봄 효과와 자기 홀극, 플라스마의 안내 중심 표류와 자기 거울 |
@@ -76,7 +76,7 @@ flowchart LR
 | 일반물리학 「전류·회로와 자기장」 '비오–사바르 법칙', '앙페르 법칙과 솔레노이드' | 무한 직선 도선, 고리의 중심과 축, 앙페르 법칙으로 구한 솔레노이드·토로이드 | 유한한 도선·솔레노이드, 헬름홀츠 코일, 면·부피 전류, 미분형 $\nabla\times\mathbf{B}=\mu_0\mathbf{J}$ 의 **유도** |
 | 일반물리학 「전류·회로와 자기장」 '전류 도선이 받는 힘과 토크' | 자기 쌍극자 모멘트 $\boldsymbol{\mu}=NI\mathbf{A}$, 먼 곳에서 $B\propto1/z^3$ | 벡터 퍼텐셜의 다중극 전개로 얻는 쌍극자 장의 완전한 식, 일반 전류 분포의 $\mathbf{m}=\frac{1}{2}\int\mathbf{r}\times\mathbf{J}\,d\tau$ |
 | 전자기학 「정전기학」 | 가우스 법칙의 미분형, $\nabla\times\mathbf{E}=0$, 전위와 푸아송 방정식, 경계 조건 | 같은 틀을 자기장에: 발산·회전, 벡터 퍼텐셜과 벡터 푸아송 방정식, $\mathbf{B}$ 의 경계 조건 |
-| 전자기학 「전위를 구하는 방법」 '다중극 전개' | $1/\xi$ 의 르장드르 전개, 홀극·쌍극자 항, 원점 의존성 | 벡터 퍼텐셜의 전개, 홀극 항이 늘 0인 까닭, 자기 쌍극자의 원점 무관성 |
+| 전자기학 「전위를 구하는 방법」 '다중극 전개' | $1/\mathcal{R}$ 의 르장드르 전개, 홀극·쌍극자 항, 원점 의존성 | 벡터 퍼텐셜의 전개, 홀극 항이 늘 0인 까닭, 자기 쌍극자의 원점 무관성 |
 | 수학 도구 3 「벡터와 벡터 미적분」 '회전', '스토크스 정리', '보존력과 퍼텐셜' | 기울기·발산·회전, 스토크스 정리, 회전이 0인 장 = 기울기 | 발산이 0인 장 = 회전(벡터 퍼텐셜), 회전의 회전 항등식, 원통·구면 좌표의 회전 |
 
 ### 준비 운동 (사전 진단)
@@ -121,22 +121,22 @@ flowchart LR
 
 **예** $\mathbf{F}=\tfrac{1}{2}\mathbf{B}_0\times\mathbf{r}$ ($\mathbf{B}_0$ 는 일정한 벡터)의 회전을 구하자. 넷째 칸이 아니라 '곱의 회전' 공식 $\nabla\times(\mathbf{a}\times\mathbf{b})=\mathbf{a}(\nabla\cdot\mathbf{b})-\mathbf{b}(\nabla\cdot\mathbf{a})+(\mathbf{b}\cdot\nabla)\mathbf{a}-(\mathbf{a}\cdot\nabla)\mathbf{b}$ 에 $\mathbf{a}=\mathbf{B}_0$, $\mathbf{b}=\mathbf{r}$ 를 넣으면 $\nabla\cdot\mathbf{r}=3$, $(\mathbf{B}_0\cdot\nabla)\mathbf{r}=\mathbf{B}_0$ 이고 나머지는 0이므로 $\nabla\times\mathbf{F}=\tfrac{1}{2}(3\mathbf{B}_0-\mathbf{B}_0)=\mathbf{B}_0$ 이다. 이 $\mathbf{F}$ 가 ⑥에서 균일한 자기장의 벡터 퍼텐셜이 된다.
 
-### 디딤돌 2. 분리 벡터와 $\nabla^2(1/\xi) = -4\pi\delta^3(\boldsymbol{\xi})$
+### 디딤돌 2. 분리 벡터와 $\nabla^2(1/\mathcal{R}) = -4\pi\delta^3(\boldsymbol{\mathcal{R}})$
 
-원천점 $\mathbf{r}'$ 에서 관측점 $\mathbf{r}$ 로 가는 **분리 벡터**를 $\boldsymbol{\xi}=\mathbf{r}-\mathbf{r}'$, 그 크기를 $\xi$, 단위 벡터를 $\hat{\boldsymbol{\xi}}$ 로 쓴다(그리스 문자 크시). 이 단원 내내 쓰는 세 가지 결과는 다음과 같다. 기울기 $\nabla$ 는 관측점 $\mathbf{r}$ 에 대한 미분, $\nabla'$ 는 원천점 $\mathbf{r}'$ 에 대한 미분이다.
-
-$$
-\nabla\frac{1}{\xi} = -\frac{\hat{\boldsymbol{\xi}}}{\xi^2} = -\nabla'\frac{1}{\xi}
-$$
+원천점 $\mathbf{r}'$ 에서 관측점 $\mathbf{r}$ 로 가는 **분리 벡터**를 $\boldsymbol{\mathcal{R}}=\mathbf{r}-\mathbf{r}'$, 그 크기를 $\mathcal{R}$, 단위 벡터를 $\hat{\boldsymbol{\mathcal{R}}}$ 로 쓴다(「정전기학」과 같은 표기). 이 단원 내내 쓰는 세 가지 결과는 다음과 같다. 기울기 $\nabla$ 는 관측점 $\mathbf{r}$ 에 대한 미분, $\nabla'$ 는 원천점 $\mathbf{r}'$ 에 대한 미분이다.
 
 $$
-\nabla\cdot\frac{\hat{\boldsymbol{\xi}}}{\xi^2} = 4\pi\delta^3(\boldsymbol{\xi}), \qquad
-\nabla^2\frac{1}{\xi} = -4\pi\delta^3(\boldsymbol{\xi})
+\nabla\frac{1}{\mathcal{R}} = -\frac{\hat{\boldsymbol{\mathcal{R}}}}{\mathcal{R}^2} = -\nabla'\frac{1}{\mathcal{R}}
 $$
 
-첫 식은 $\xi$ 이 $\mathbf{r}-\mathbf{r}'$ 에만 의존하므로 두 점 가운데 어느 쪽으로 미분하든 부호만 바뀐다는 뜻이다. 둘째 식은 점전하의 쿨롱 장이 원점 밖에서는 발산이 0이고 원점에 단위 원천 $4\pi$ 를 가진다는, 수학 도구 8 '디랙 델타 함수'와 「정전기학」에서 익힌 결과이다.
+$$
+\nabla\cdot\frac{\hat{\boldsymbol{\mathcal{R}}}}{\mathcal{R}^2} = 4\pi\delta^3(\boldsymbol{\mathcal{R}}), \qquad
+\nabla^2\frac{1}{\mathcal{R}} = -4\pi\delta^3(\boldsymbol{\mathcal{R}})
+$$
 
-**예** $\nabla\cdot(\hat{\boldsymbol{\xi}}/\xi^2)$ 을 원점(원천점) 둘레 반지름 $a$ 인 구 안에서 부피 적분하면, 발산 정리로 $\oint(\hat{\boldsymbol{\xi}}/a^2)\cdot\hat{\boldsymbol{\xi}}\,a^2d\Omega=4\pi$ 이다. $a$ 를 얼마나 작게 잡든 $4\pi$ 이고 원점 밖에서는 발산이 0이므로, 이 발산은 $4\pi\delta^3$ 일 수밖에 없다.
+첫 식은 $\mathcal{R}$ 이 $\mathbf{r}-\mathbf{r}'$ 에만 의존하므로 두 점 가운데 어느 쪽으로 미분하든 부호만 바뀐다는 뜻이다. 둘째 식은 점전하의 쿨롱 장이 원점 밖에서는 발산이 0이고 원점에 단위 원천 $4\pi$ 를 가진다는, 수학 도구 8 '디랙 델타 함수'와 「정전기학」에서 익힌 결과이다.
+
+**예** $\nabla\cdot(\hat{\boldsymbol{\mathcal{R}}}/\mathcal{R}^2)$ 을 원점(원천점) 둘레 반지름 $a$ 인 구 안에서 부피 적분하면, 발산 정리로 $\oint(\hat{\boldsymbol{\mathcal{R}}}/a^2)\cdot\hat{\boldsymbol{\mathcal{R}}}\,a^2d\Omega=4\pi$ 이다. $a$ 를 얼마나 작게 잡든 $4\pi$ 이고 원점 밖에서는 발산이 0이므로, 이 발산은 $4\pi\delta^3$ 일 수밖에 없다.
 
 ### 디딤돌 3. 스토크스 정리와 오른손 규칙
 
@@ -150,18 +150,18 @@ $$
 
 **예** $\mathbf{F}=(-y,\,x,\,0)$ 에 대해 원점 중심 반지름 $R$ 인 원을 시계 반대 방향으로 돌면 $\oint\mathbf{F}\cdot d\mathbf{l}=R\cdot2\pi R=2\pi R^2$ 이고, $\nabla\times\mathbf{F}=2\hat{\mathbf{z}}$ 이므로 오른쪽은 $2\cdot\pi R^2$ 으로 같다.
 
-### 디딤돌 4. $1/\xi$ 의 르장드르 전개
+### 디딤돌 4. $1/\mathcal{R}$ 의 르장드르 전개
 
 「전위를 구하는 방법」 '다중극 전개'에서 $r'<r$ 일 때 다음을 썼다. $\alpha$ 는 $\mathbf{r}$ 과 $\mathbf{r}'$ 사이의 각, $P_l$ 은 르장드르 다항식(수학 도구 8)이다.
 
 $$
-\frac{1}{\xi} = \frac{1}{\sqrt{r^2+r'^2-2rr'\cos\alpha}} = \sum_{l=0}^{\infty}\frac{r'^l}{r^{l+1}}P_l(\cos\alpha)
+\frac{1}{\mathcal{R}} = \frac{1}{\sqrt{r^2+r'^2-2rr'\cos\alpha}} = \sum_{l=0}^{\infty}\frac{r'^l}{r^{l+1}}P_l(\cos\alpha)
 $$
 
 앞의 두 항은 $P_0=1$, $P_1(\cos\alpha)=\cos\alpha$ 이므로
 
 $$
-\frac{1}{\xi} \approx \frac{1}{r} + \frac{r'\cos\alpha}{r^2} = \frac{1}{r}+\frac{\hat{\mathbf{r}}\cdot\mathbf{r}'}{r^2}
+\frac{1}{\mathcal{R}} \approx \frac{1}{r} + \frac{r'\cos\alpha}{r^2} = \frac{1}{r}+\frac{\hat{\mathbf{r}}\cdot\mathbf{r}'}{r^2}
 $$
 
 전기 쌍극자 항이 이 둘째 항에서 나왔듯, ⑧에서 자기 쌍극자 항도 이 항에서 나온다.
@@ -409,20 +409,20 @@ $J_0=2I/\pi a^2=6.37\times10^6\ \mathrm{A/m^2}$. 평균 $I/\pi a^2=3.18\times10^
 
 #### 법칙의 일반형
 
-정상 선전류가 관측점 $\mathbf{r}$ 에 만드는 자기장은 **비오–사바르 법칙(Biot–Savart law)** 으로 주어진다. 원천점 $\mathbf{r}'$ 의 전류 요소 $I\,d\mathbf{l}'$ 와 분리 벡터 $\boldsymbol{\xi}=\mathbf{r}-\mathbf{r}'$ 를 쓰면
+정상 선전류가 관측점 $\mathbf{r}$ 에 만드는 자기장은 **비오–사바르 법칙(Biot–Savart law)** 으로 주어진다. 원천점 $\mathbf{r}'$ 의 전류 요소 $I\,d\mathbf{l}'$ 와 분리 벡터 $\boldsymbol{\mathcal{R}}=\mathbf{r}-\mathbf{r}'$ 를 쓰면
 
 $$
-\mathbf{B}(\mathbf{r}) = \frac{\mu_0}{4\pi}\int\frac{I\,d\mathbf{l}'\times\hat{\boldsymbol{\xi}}}{\xi^2}
-= \frac{\mu_0}{4\pi}\int\frac{\mathbf{J}(\mathbf{r}')\times\hat{\boldsymbol{\xi}}}{\xi^2}\,d\tau'
+\mathbf{B}(\mathbf{r}) = \frac{\mu_0}{4\pi}\int\frac{I\,d\mathbf{l}'\times\hat{\boldsymbol{\mathcal{R}}}}{\mathcal{R}^2}
+= \frac{\mu_0}{4\pi}\int\frac{\mathbf{J}(\mathbf{r}')\times\hat{\boldsymbol{\mathcal{R}}}}{\mathcal{R}^2}\,d\tau'
 $$
 
-이고, 면전류이면 $\mathbf{J}\,d\tau'$ 를 $\mathbf{K}\,da'$ 로 바꾼다. $\mu_0=4\pi\times10^{-7}\ \mathrm{N/A^2}$ 은 진공의 투자율로, 2019년 SI 개정 뒤로는 측정값($1.257\times10^{-6}\ \mathrm{N/A^2}$)이지만 $4\pi\times10^{-7}$ 과의 차이는 $10^{-10}$ 수준이다. 쿨롱 법칙의 $\frac{1}{4\pi\varepsilon_0}\int\rho\,\hat{\boldsymbol{\xi}}/\xi^2\,d\tau'$ 와 비교하면, 스칼라 원천 $\rho$ 가 벡터 원천 $\mathbf{J}$ 로 바뀌고 곱이 벡터곱이 되었다. 그래서 자기장은 원천에서 '뻗어 나가지' 않고 원천을 '감고 돈다'. 이 법칙은 정상 전류에서만 정확하다.
+이고, 면전류이면 $\mathbf{J}\,d\tau'$ 를 $\mathbf{K}\,da'$ 로 바꾼다. $\mu_0=4\pi\times10^{-7}\ \mathrm{N/A^2}$ 은 진공의 투자율로, 2019년 SI 개정 뒤로는 측정값($1.257\times10^{-6}\ \mathrm{N/A^2}$)이지만 $4\pi\times10^{-7}$ 과의 차이는 $10^{-10}$ 수준이다. 쿨롱 법칙의 $\frac{1}{4\pi\varepsilon_0}\int\rho\,\hat{\boldsymbol{\mathcal{R}}}/\mathcal{R}^2\,d\tau'$ 와 비교하면, 스칼라 원천 $\rho$ 가 벡터 원천 $\mathbf{J}$ 로 바뀌고 곱이 벡터곱이 되었다. 그래서 자기장은 원천에서 '뻗어 나가지' 않고 원천을 '감고 돈다'. 이 법칙은 정상 전류에서만 정확하다.
 
 일반물리학에서 무한 직선 도선과 원형 고리의 결과를 얻었으므로, 여기서는 유한한 모양과 실험실 코일을 다룬다.
 
 #### 유한한 직선 도선
 
-$z$ 축을 따라 놓인 도선 조각에 전류 $I$ 가 $+z$ 방향으로 흐르고, 관측점은 도선에서 수직 거리 $s$ 인 점 P 이다. P 에서 도선에 내린 수선의 발을 원점으로 잡고, 원천점 $z'$ 를 P 에서 본 각 $\theta$ (수선에서 잰 각, 위쪽이 양)로 나타내면 $z'=s\tan\theta$, $dz'=s\sec^2\theta\,d\theta$, $\xi=s\sec\theta$ 이다. $d\mathbf{l}'\times\hat{\boldsymbol{\xi}}$ 의 크기는 $dz'\cos\theta$ 이고 방향은 모든 요소에서 $\hat{\boldsymbol{\phi}}$ 로 같다. 따라서
+$z$ 축을 따라 놓인 도선 조각에 전류 $I$ 가 $+z$ 방향으로 흐르고, 관측점은 도선에서 수직 거리 $s$ 인 점 P 이다. P 에서 도선에 내린 수선의 발을 원점으로 잡고, 원천점 $z'$ 를 P 에서 본 각 $\theta$ (수선에서 잰 각, 위쪽이 양)로 나타내면 $z'=s\tan\theta$, $dz'=s\sec^2\theta\,d\theta$, $\mathcal{R}=s\sec\theta$ 이다. $d\mathbf{l}'\times\hat{\boldsymbol{\mathcal{R}}}$ 의 크기는 $dz'\cos\theta$ 이고 방향은 모든 요소에서 $\hat{\boldsymbol{\phi}}$ 로 같다. 따라서
 
 $$
 B = \frac{\mu_0I}{4\pi}\int_{\theta_1}^{\theta_2}\frac{s\sec^2\theta\cos\theta}{s^2\sec^2\theta}\,d\theta
@@ -450,13 +450,13 @@ $$
 
 #### 원형 고리의 축 위
 
-반지름 $R$ 인 고리(중심 원점, $xy$ 평면, 전류는 $+z$ 에서 보아 시계 반대 방향)의 축 위 점 $(0,0,z)$ 을 보자. 원천점 $\mathbf{r}'=R(\cos\phi',\sin\phi',0)$, $d\mathbf{l}'=R(-\sin\phi',\cos\phi',0)\,d\phi'$, $\boldsymbol{\xi}=(-R\cos\phi',-R\sin\phi',z)$ 이므로
+반지름 $R$ 인 고리(중심 원점, $xy$ 평면, 전류는 $+z$ 에서 보아 시계 반대 방향)의 축 위 점 $(0,0,z)$ 을 보자. 원천점 $\mathbf{r}'=R(\cos\phi',\sin\phi',0)$, $d\mathbf{l}'=R(-\sin\phi',\cos\phi',0)\,d\phi'$, $\boldsymbol{\mathcal{R}}=(-R\cos\phi',-R\sin\phi',z)$ 이므로
 
 $$
-d\mathbf{l}'\times\boldsymbol{\xi} = R\,d\phi'\left(z\cos\phi',\ z\sin\phi',\ R\right)
+d\mathbf{l}'\times\boldsymbol{\mathcal{R}} = R\,d\phi'\left(z\cos\phi',\ z\sin\phi',\ R\right)
 $$
 
-이다. $\phi'$ 에 대해 $0$ 에서 $2\pi$ 까지 적분하면 $x$, $y$ 성분은 사라지고 $z$ 성분만 $2\pi R^2$ 으로 남는다. $\xi^3=(R^2+z^2)^{3/2}$ 이므로
+이다. $\phi'$ 에 대해 $0$ 에서 $2\pi$ 까지 적분하면 $x$, $y$ 성분은 사라지고 $z$ 성분만 $2\pi R^2$ 으로 남는다. $\mathcal{R}^3=(R^2+z^2)^{3/2}$ 이므로
 
 $$
 \mathbf{B}(z) = \frac{\mu_0I}{4\pi}\frac{2\pi R^2}{(R^2+z^2)^{3/2}}\hat{\mathbf{z}} = \frac{\mu_0IR^2}{2(R^2+z^2)^{3/2}}\hat{\mathbf{z}}
@@ -551,10 +551,10 @@ $R=15.0\ \mathrm{cm}$, $N=100$, $I=1.00\ \mathrm{A}$ 인 헬름홀츠 코일이 
 #### 발산: 자기 홀극은 없다
 
 $$
-\nabla\cdot\mathbf{B} = \frac{\mu_0}{4\pi}\int\nabla\cdot\left(\mathbf{J}\times\frac{\hat{\boldsymbol{\xi}}}{\xi^2}\right)d\tau'
+\nabla\cdot\mathbf{B} = \frac{\mu_0}{4\pi}\int\nabla\cdot\left(\mathbf{J}\times\frac{\hat{\boldsymbol{\mathcal{R}}}}{\mathcal{R}^2}\right)d\tau'
 $$
 
-STEP 2 디딤돌 1의 공식 $\nabla\cdot(\mathbf{F}\times\mathbf{G})=\mathbf{G}\cdot(\nabla\times\mathbf{F})-\mathbf{F}\cdot(\nabla\times\mathbf{G})$ 을 쓰면, 첫 항은 $\nabla\times\mathbf{J}(\mathbf{r}')=0$ 이어서 사라지고, 둘째 항의 $\nabla\times(\hat{\boldsymbol{\xi}}/\xi^2)$ 는 기울기 $-\nabla(1/\xi)$ 의 회전이므로 0이다. 따라서
+STEP 2 디딤돌 1의 공식 $\nabla\cdot(\mathbf{F}\times\mathbf{G})=\mathbf{G}\cdot(\nabla\times\mathbf{F})-\mathbf{F}\cdot(\nabla\times\mathbf{G})$ 을 쓰면, 첫 항은 $\nabla\times\mathbf{J}(\mathbf{r}')=0$ 이어서 사라지고, 둘째 항의 $\nabla\times(\hat{\boldsymbol{\mathcal{R}}}/\mathcal{R}^2)$ 는 기울기 $-\nabla(1/\mathcal{R})$ 의 회전이므로 0이다. 따라서
 
 $$
 \boxed{\;\nabla\cdot\mathbf{B} = 0\;} \qquad\Longleftrightarrow\qquad \oint_S\mathbf{B}\cdot d\mathbf{a} = 0
@@ -565,19 +565,19 @@ $$
 #### 회전: 미분형 앙페르 법칙
 
 $$
-\nabla\times\mathbf{B} = \frac{\mu_0}{4\pi}\int\nabla\times\left(\mathbf{J}\times\frac{\hat{\boldsymbol{\xi}}}{\xi^2}\right)d\tau'
+\nabla\times\mathbf{B} = \frac{\mu_0}{4\pi}\int\nabla\times\left(\mathbf{J}\times\frac{\hat{\boldsymbol{\mathcal{R}}}}{\mathcal{R}^2}\right)d\tau'
 $$
 
 '곱의 회전' 공식에서 $\mathbf{J}$ 의 미분이 들어간 두 항은 사라지고
 
 $$
-\nabla\times\left(\mathbf{J}\times\frac{\hat{\boldsymbol{\xi}}}{\xi^2}\right) = \mathbf{J}\left(\nabla\cdot\frac{\hat{\boldsymbol{\xi}}}{\xi^2}\right) - (\mathbf{J}\cdot\nabla)\frac{\hat{\boldsymbol{\xi}}}{\xi^2}
+\nabla\times\left(\mathbf{J}\times\frac{\hat{\boldsymbol{\mathcal{R}}}}{\mathcal{R}^2}\right) = \mathbf{J}\left(\nabla\cdot\frac{\hat{\boldsymbol{\mathcal{R}}}}{\mathcal{R}^2}\right) - (\mathbf{J}\cdot\nabla)\frac{\hat{\boldsymbol{\mathcal{R}}}}{\mathcal{R}^2}
 $$
 
 가 남는다. 각 항을 따로 보자.
 
-- **첫 항**: 디딤돌 2에 따라 $\nabla\cdot(\hat{\boldsymbol{\xi}}/\xi^2)=4\pi\delta^3(\mathbf{r}-\mathbf{r}')$ 이므로 적분하면 $\frac{\mu_0}{4\pi}\cdot4\pi\mathbf{J}(\mathbf{r})=\mu_0\mathbf{J}(\mathbf{r})$.
-- **둘째 항**: $\hat{\boldsymbol{\xi}}/\xi^2$ 은 $\mathbf{r}-\mathbf{r}'$ 의 함수이므로 $\nabla$ 를 $-\nabla'$ 로 바꿀 수 있다. 그 $x$ 성분은 $\int(\mathbf{J}\cdot\nabla')f\,d\tau'$ ($f=(x-x')/\xi^3$) 꼴이고, $\nabla'\cdot(f\mathbf{J})=(\mathbf{J}\cdot\nabla')f+f(\nabla'\cdot\mathbf{J})$ 이므로
+- **첫 항**: 디딤돌 2에 따라 $\nabla\cdot(\hat{\boldsymbol{\mathcal{R}}}/\mathcal{R}^2)=4\pi\delta^3(\mathbf{r}-\mathbf{r}')$ 이므로 적분하면 $\frac{\mu_0}{4\pi}\cdot4\pi\mathbf{J}(\mathbf{r})=\mu_0\mathbf{J}(\mathbf{r})$.
+- **둘째 항**: $\hat{\boldsymbol{\mathcal{R}}}/\mathcal{R}^2$ 은 $\mathbf{r}-\mathbf{r}'$ 의 함수이므로 $\nabla$ 를 $-\nabla'$ 로 바꿀 수 있다. 그 $x$ 성분은 $\int(\mathbf{J}\cdot\nabla')f\,d\tau'$ ($f=(x-x')/\mathcal{R}^3$) 꼴이고, $\nabla'\cdot(f\mathbf{J})=(\mathbf{J}\cdot\nabla')f+f(\nabla'\cdot\mathbf{J})$ 이므로
 
 $$
 \int(\mathbf{J}\cdot\nabla')f\,d\tau' = \oint f\,\mathbf{J}\cdot d\mathbf{a}' - \int f\,(\nabla'\cdot\mathbf{J})\,d\tau'
@@ -697,17 +697,17 @@ $$
 이다. 직교 좌표 성분마다 $\nabla^2A_x=-\mu_0J_x$ 처럼 푸아송 방정식 $\nabla^2V=-\rho/\varepsilon_0$ 과 똑같은 꼴이다. 따라서 해도 쿨롱 적분을 그대로 옮겨($\rho/\varepsilon_0\to\mu_0\mathbf{J}$) 쓸 수 있다. 전류가 국소적이면
 
 $$
-\mathbf{A}(\mathbf{r}) = \frac{\mu_0}{4\pi}\int\frac{\mathbf{J}(\mathbf{r}')}{\xi}\,d\tau' = \frac{\mu_0I}{4\pi}\int\frac{d\mathbf{l}'}{\xi}
+\mathbf{A}(\mathbf{r}) = \frac{\mu_0}{4\pi}\int\frac{\mathbf{J}(\mathbf{r}')}{\mathcal{R}}\,d\tau' = \frac{\mu_0I}{4\pi}\int\frac{d\mathbf{l}'}{\mathcal{R}}
 $$
 
-이다. 이 $\mathbf{A}$ 가 실제로 쿨롱 게이지를 만족하는지는 $\nabla\cdot(\mathbf{J}/\xi)=\mathbf{J}\cdot\nabla(1/\xi)=-\mathbf{J}\cdot\nabla'(1/\xi)=-\nabla'\cdot(\mathbf{J}/\xi)+(\nabla'\cdot\mathbf{J})/\xi$ 로 확인한다. 첫 항은 적분하면 표면 항이 되어 사라지고, 둘째 항은 정상 전류에서 0이다. 또 $\nabla\times(\mathbf{J}/\xi)=-\mathbf{J}\times\nabla(1/\xi)=\mathbf{J}\times\hat{\boldsymbol{\xi}}/\xi^2$ 이므로 이 $\mathbf{A}$ 의 회전은 정확히 비오–사바르 법칙이다. 벡터곱이 없는 적분이라 $\mathbf{A}$ 는 **원천 전류와 같은 방향**을 향하는 경향이 있고, 계산도 대개 $\mathbf{B}$ 보다 쉽다.
+이다. 이 $\mathbf{A}$ 가 실제로 쿨롱 게이지를 만족하는지는 $\nabla\cdot(\mathbf{J}/\mathcal{R})=\mathbf{J}\cdot\nabla(1/\mathcal{R})=-\mathbf{J}\cdot\nabla'(1/\mathcal{R})=-\nabla'\cdot(\mathbf{J}/\mathcal{R})+(\nabla'\cdot\mathbf{J})/\mathcal{R}$ 로 확인한다. 첫 항은 적분하면 표면 항이 되어 사라지고, 둘째 항은 정상 전류에서 0이다. 또 $\nabla\times(\mathbf{J}/\mathcal{R})=-\mathbf{J}\times\nabla(1/\mathcal{R})=\mathbf{J}\times\hat{\boldsymbol{\mathcal{R}}}/\mathcal{R}^2$ 이므로 이 $\mathbf{A}$ 의 회전은 정확히 비오–사바르 법칙이다. 벡터곱이 없는 적분이라 $\mathbf{A}$ 는 **원천 전류와 같은 방향**을 향하는 경향이 있고, 계산도 대개 $\mathbf{B}$ 보다 쉽다.
 
 | 전위 $V$ (정전기학) | 벡터 퍼텐셜 $\mathbf{A}$ (정자기학) |
 |---|---|
 | $\mathbf{E}=-\nabla V$ ($\nabla\times\mathbf{E}=0$ 에서) | $\mathbf{B}=\nabla\times\mathbf{A}$ ($\nabla\cdot\mathbf{B}=0$ 에서) |
 | 자유: $V\to V+\text{상수}$ | 자유: $\mathbf{A}\to\mathbf{A}+\nabla\lambda$ |
 | $\nabla^2V=-\rho/\varepsilon_0$ | $\nabla^2\mathbf{A}=-\mu_0\mathbf{J}$ (쿨롱 게이지) |
-| $V=\dfrac{1}{4\pi\varepsilon_0}\displaystyle\int\frac{\rho}{\xi}d\tau'$ | $\mathbf{A}=\dfrac{\mu_0}{4\pi}\displaystyle\int\frac{\mathbf{J}}{\xi}d\tau'$ |
+| $V=\dfrac{1}{4\pi\varepsilon_0}\displaystyle\int\frac{\rho}{\mathcal{R}}d\tau'$ | $\mathbf{A}=\dfrac{\mu_0}{4\pi}\displaystyle\int\frac{\mathbf{J}}{\mathcal{R}}d\tau'$ |
 | $-\int_a^b\mathbf{E}\cdot d\mathbf{l}=V(b)-V(a)$ | $\oint\mathbf{A}\cdot d\mathbf{l}=\Phi_B$ |
 | $qV$ 는 퍼텐셜 에너지 | $q\mathbf{A}$ 는 운동량의 차원(정준 운동량 $\mathbf{p}+q\mathbf{A}$) |
 
@@ -813,7 +813,7 @@ $$
 
 #### 전개
 
-크기가 $d$ 정도인 고리 전류 $I$ 를 멀리($r\gg d$)서 본다. ⑥의 $\mathbf{A}=\frac{\mu_0I}{4\pi}\oint d\mathbf{l}'/\xi$ 에 디딤돌 4의 르장드르 전개를 넣으면
+크기가 $d$ 정도인 고리 전류 $I$ 를 멀리($r\gg d$)서 본다. ⑥의 $\mathbf{A}=\frac{\mu_0I}{4\pi}\oint d\mathbf{l}'/\mathcal{R}$ 에 디딤돌 4의 르장드르 전개를 넣으면
 
 $$
 \mathbf{A}(\mathbf{r}) = \frac{\mu_0I}{4\pi}\sum_{l=0}^{\infty}\frac{1}{r^{l+1}}\oint(r')^lP_l(\cos\alpha)\,d\mathbf{l}'
@@ -942,7 +942,7 @@ $m$ 이 (1)과 정확히 같다. 안팎에서 $\nabla\cdot\mathbf{B}=0$, $\nabla
 | 항목 | 정전기학 | 정자기학 |
 |---|---|---|
 | 원천 | 전하 밀도 $\rho$ (스칼라) | 전류 밀도 $\mathbf{J}$ (벡터, $\nabla\cdot\mathbf{J}=0$) |
-| 원천의 법칙 | 쿨롱: $\frac{1}{4\pi\varepsilon_0}\int\frac{\rho\,\hat{\boldsymbol{\xi}}}{\xi^2}d\tau'$ | 비오–사바르: $\frac{\mu_0}{4\pi}\int\frac{\mathbf{J}\times\hat{\boldsymbol{\xi}}}{\xi^2}d\tau'$ |
+| 원천의 법칙 | 쿨롱: $\frac{1}{4\pi\varepsilon_0}\int\frac{\rho\,\hat{\boldsymbol{\mathcal{R}}}}{\mathcal{R}^2}d\tau'$ | 비오–사바르: $\frac{\mu_0}{4\pi}\int\frac{\mathbf{J}\times\hat{\boldsymbol{\mathcal{R}}}}{\mathcal{R}^2}d\tau'$ |
 | 발산 | $\nabla\cdot\mathbf{E}=\rho/\varepsilon_0$ | $\nabla\cdot\mathbf{B}=0$ |
 | 회전 | $\nabla\times\mathbf{E}=0$ | $\nabla\times\mathbf{B}=\mu_0\mathbf{J}$ |
 | 대칭으로 장 구하기 | 가우스 법칙(곡면) | 앙페르 법칙(고리) |
@@ -1422,7 +1422,7 @@ $$
 - 전류는 $I$, $\mathbf{K}$, $\mathbf{J}$ 로 나타내며, 전하 보존은 **연속 방정식** $\nabla\cdot\mathbf{J}=-\partial\rho/\partial t$ 이다. 정자기학은 $\nabla\cdot\mathbf{J}=0$ 인 정상 전류를 다룬다.
 - **비오–사바르 법칙**으로 유한 도선 $\frac{\mu_0I}{4\pi s}(\sin\theta_2-\sin\theta_1)$, 유한 솔레노이드, 헬름홀츠 코일($d=R$, $B_0=(4/5)^{3/2}\mu_0NI/R$)의 장을 구한다.
 - 비오–사바르 법칙을 미분하면 $\nabla\cdot\mathbf{B}=0$ (자기 홀극 없음)과 $\nabla\times\mathbf{B}=\mu_0\mathbf{J}$ (앙페르 법칙)가 나온다. 적분형 $\oint\mathbf{B}\cdot d\mathbf{l}=\mu_0I_\text{둘러쌈}$ 은 대칭이 있을 때 장을 구하는 도구이다.
-- **벡터 퍼텐셜** $\mathbf{B}=\nabla\times\mathbf{A}$ 는 게이지 변환 $\mathbf{A}\to\mathbf{A}+\nabla\lambda$ 의 자유가 있고, 쿨롱 게이지에서 $\nabla^2\mathbf{A}=-\mu_0\mathbf{J}$, $\mathbf{A}=\frac{\mu_0}{4\pi}\int\mathbf{J}/\xi\,d\tau'$ 이다. $\oint\mathbf{A}\cdot d\mathbf{l}=\Phi_B$ 는 게이지 불변이다.
+- **벡터 퍼텐셜** $\mathbf{B}=\nabla\times\mathbf{A}$ 는 게이지 변환 $\mathbf{A}\to\mathbf{A}+\nabla\lambda$ 의 자유가 있고, 쿨롱 게이지에서 $\nabla^2\mathbf{A}=-\mu_0\mathbf{J}$, $\mathbf{A}=\frac{\mu_0}{4\pi}\int\mathbf{J}/\mathcal{R}\,d\tau'$ 이다. $\oint\mathbf{A}\cdot d\mathbf{l}=\Phi_B$ 는 게이지 불변이다.
 - **경계 조건** $\mathbf{B}_1-\mathbf{B}_2=\mu_0\mathbf{K}\times\hat{\mathbf{n}}$: 수직 성분은 연속, 나란한 성분이 면전류만큼 뛴다. $\mathbf{A}$ 는 연속이다.
 - $\mathbf{A}$ 의 **다중극 전개**에서 홀극 항은 늘 0이고 쌍극자 항 $\frac{\mu_0}{4\pi}\frac{\mathbf{m}\times\hat{\mathbf{r}}}{r^2}$ 이 앞선다. $\mathbf{m}=I\mathbf{a}=\frac{1}{2}\int\mathbf{r}'\times\mathbf{J}\,d\tau'$ 은 원점과 무관하다.
 - 쌍극자 장 $\frac{\mu_0}{4\pi r^3}[3(\mathbf{m}\cdot\hat{\mathbf{r}})\hat{\mathbf{r}}-\mathbf{m}]$ 은 바깥에서 전기 쌍극자 장과 같은 꼴이며, 지구·원자·도는 대전체의 장을 기술한다. 도는 전하의 $m/L=q/2m$ 이다.
@@ -1433,10 +1433,10 @@ $$
 | $\omega_c=qB/m$, $r_c=mv_\perp/\lvert q\rvert B$ | 사이클로트론 운동 |
 | $\mathbf{v}_d=\mathbf{E}\times\mathbf{B}/B^2$, $a=mE/qB^2$ | 교차장 표류와 사이클로이드 |
 | $\nabla\cdot\mathbf{J}=-\partial\rho/\partial t$ | 연속 방정식 |
-| $\mathbf{B}=\frac{\mu_0}{4\pi}\int\frac{I\,d\mathbf{l}'\times\hat{\boldsymbol{\xi}}}{\xi^2}$ | 비오–사바르 법칙 |
+| $\mathbf{B}=\frac{\mu_0}{4\pi}\int\frac{I\,d\mathbf{l}'\times\hat{\boldsymbol{\mathcal{R}}}}{\mathcal{R}^2}$ | 비오–사바르 법칙 |
 | $\nabla\cdot\mathbf{B}=0$, $\nabla\times\mathbf{B}=\mu_0\mathbf{J}$ | 정자기학의 기본 방정식 |
 | $\oint\mathbf{B}\cdot d\mathbf{l}=\mu_0I_\text{둘러쌈}$ | 앙페르 법칙(적분형) |
-| $\nabla^2\mathbf{A}=-\mu_0\mathbf{J}$, $\mathbf{A}=\frac{\mu_0}{4\pi}\int\frac{\mathbf{J}}{\xi}d\tau'$ | 벡터 퍼텐셜(쿨롱 게이지) |
+| $\nabla^2\mathbf{A}=-\mu_0\mathbf{J}$, $\mathbf{A}=\frac{\mu_0}{4\pi}\int\frac{\mathbf{J}}{\mathcal{R}}d\tau'$ | 벡터 퍼텐셜(쿨롱 게이지) |
 | $\mathbf{B}_1-\mathbf{B}_2=\mu_0\mathbf{K}\times\hat{\mathbf{n}}$ | 경계 조건 |
 | $\mathbf{A}_\text{쌍극자}=\frac{\mu_0}{4\pi}\frac{\mathbf{m}\times\hat{\mathbf{r}}}{r^2}$, $\mathbf{B}_\text{쌍극자}=\frac{\mu_0}{4\pi r^3}[3(\mathbf{m}\cdot\hat{\mathbf{r}})\hat{\mathbf{r}}-\mathbf{m}]$ | 자기 쌍극자 |
 
