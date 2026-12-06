@@ -157,16 +157,16 @@ Sims.register('mj-helix-sheet-3d', {
       [bAxis, bDip, bPro].forEach(function (b) { b.disabled = m !== 'helix'; });
       sSel.input.max = model().res.length;
       sSel.set(m === 'helix' ? 1 : NS + 4);
-      sc.resetView();
+      sc.resetView(); sc.zoom = m === 'helix' ? 1 : 0.62; sc.redraw();
     }
     var hits = [];
     var sc = api.scene3d({
       yaw: 0.25, pitch: 0.35, dist: 60, scale: 0.056, label: 'α 나선 또는 β 병풍의 주사슬 입체 모형과 수소 결합',
-      aspect: function (w) { return w < 560 ? 1.0 : 0.5; },
+      aspect: function (w) { return w < 560 ? 1.05 : 0.56; },
       draw: function (g, T, S) {
         var md = model(), res = md.res, sel = res[st.sel], helix = st.mode === 'helix';
         // 좁은 화면에서는 나선 축(가로 x)을 세로로 세운다
-        var M = S.w < 560 && helix ? function (p) { return [-p[1], p[0], p[2]]; } : function (p) { return p; };
+        var M = S.w < 560 && helix ? function (p) { return [-p[1] * 0.74, p[0] * 0.74, p[2] * 0.74]; } : function (p) { return p; };
         hits = [];
         var partner = {};
         md.hb.forEach(function (h) { if (h.d === sel) partner[h.a.idx] = 1; if (h.a === sel) partner[h.d.idx] = 1; });
@@ -187,7 +187,7 @@ Sims.register('mj-helix-sheet-3d', {
             if (st.side === 2 && !r.pro) {
               var tip = vadd(r.CB, vmul(vnorm(vsub(r.CB, r.CA)), 1.5));
               g.line(M(r.CB), M(tip), T.figAmber, { width: 2.5 });
-              g.sphere(M(tip), 1.0, T.figSoftAmber, { alpha: 0.85, outline: T.figAmber });
+              g.sphere(M(tip), 1.0, T.figAmber, { alpha: 0.4, outline: T.figAmber });
             }
           }
           if (r.pro) {
@@ -212,7 +212,7 @@ Sims.register('mj-helix-sheet-3d', {
         } else {
           [0, 1, 2].forEach(function (k) {
             var a = res[k * NS], b = res[k * NS + NS - 1], dir = vnorm(vsub(b.CA, a.CA));
-            g.arrow(M(vadd(a.CA, [0, 0, 3.2])), M(vadd(b.CA, [0, 0, 3.2])), T.figViolet, { width: 2.4 });
+            g.arrow(M(vadd(a.CA, [0, 0, 2.0])), M(vadd(b.CA, [0, 0, 2.0])), T.figViolet, { width: 2.4 });
             g.text(M(vadd(a.N, vmul(dir, -1.6))), 'N', { size: 12, bold: true, color: T.figBlue });
             g.text(M(vadd(b.C, vmul(dir, 1.6))), 'C', { size: 12, bold: true, color: T.figRed });
           });

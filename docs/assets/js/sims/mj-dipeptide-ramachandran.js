@@ -155,7 +155,7 @@ Sims.register('mj-dipeptide-ramachandran', {
         // 가운데 잔기에 고정한 틀: x = N(1)→C(1), y = 그 가운데에서 Cα(1) 쪽. φ 는 왼쪽, ψ 는 오른쪽 토막을 돌린다
         var n1 = at[3][2], c1 = at[8][2], mid = vmul(vadd(n1, c1), 0.5);
         var ex = vnorm(vsub(c1, n1)), ey = vsub(at[5][2], mid); ey = vnorm(vsub(ey, vmul(ex, vdot(ey, ex)))); var ez = vcross(ex, ey);
-        var P = at.map(function (a) { var q = vsub(a[2], mid); return [vdot(q, ex), vdot(q, ey) - 1.3, vdot(q, ez)]; });
+        var P = at.map(function (a) { var q = vsub(a[2], mid); return [vdot(q, ex), vdot(q, ey) - 0.8, vdot(q, ez)]; });
         d.bonds.forEach(function (b) { g.line(P[b[0]], P[b[1]], T.figInk, { width: 3 }); });
         if (st.kind === 'Pro') {   // 고리: Cα1–Cβ–Cγ–Cδ–N1 (Cγ 는 엔벨로프 어림)
           var cb = P[7], cd = P[4], mid = vmul(vadd(cb, cd), 0.5), out = vnorm(vsub(mid, vmul(vadd(P[3], P[5]), 0.5)));
@@ -196,7 +196,8 @@ Sims.register('mj-dipeptide-ramachandran', {
       for (var b = 0; b < n; b++) for (var a = 0; a < n; a++) {
         var s = M[b][a]; if (!s) continue;
         ctx.fillStyle = T.figBlue; ctx.globalAlpha = s === 2 ? 1 : 0.35;
-        ctx.fillRect(x0 + a * cell, y0 + side - (b + 1) * cell, cell + 0.6, cell + 0.6);
+        var xa = Math.round(x0 + a * cell), xb = Math.round(x0 + (a + 1) * cell), ya = Math.round(y0 + side - (b + 1) * cell), yb = Math.round(y0 + side - b * cell);
+        ctx.fillRect(xa, ya, xb - xa, yb - ya);
       }
       ctx.globalAlpha = 1;
       if (st.kind === 'Pro') { ctx.strokeStyle = T.figAmber; ctx.setLineDash([4, 3]); ctx.lineWidth = 1.2; ctx.strokeRect(x0 + (102 / 360) * side, y0, (30 / 360) * side, side); ctx.setLineDash([]); }
