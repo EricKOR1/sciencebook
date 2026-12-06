@@ -51,11 +51,16 @@ Sims.register('mj-orbit-integrators', {
     var ctx = cv.ctx;
     var rT = api.readout('시간 '), rE = api.readout('ΔE/|E₀| '), rL = api.readout('ΔL/L₀ ');
     function fmt(v, d) { return (v < 0 ? '−' : '') + Math.abs(v).toFixed(d); }
-    function sci(v) { if (v === 0) return '0'; var s = v.toExponential(1).replace('e', '×10^').replace('-', '−'); return s.replace(/\^\+?(−?)(\d+)/, function (m, sg, d) { return sup(sg + d); }); }
+    function sci(v) {
+      if (v === 0) return '0';
+      var e = Math.floor(Math.log10(Math.abs(v))), m = Math.abs(v) / Math.pow(10, e);
+      if (m >= 9.95) { m /= 10; e += 1; }
+      return (v < 0 ? '−' : '') + m.toFixed(1) + '×10' + sup(String(e).replace('-', '−'));
+    }
     function sup(s) { var m = { '−': '⁻', '0': '⁰', '1': '¹', '2': '²', '3': '³', '4': '⁴', '5': '⁵', '6': '⁶', '7': '⁷', '8': '⁸', '9': '⁹' }; return s.split('').map(function (c) { return m[c] || c; }).join(''); }
     function layout() {
       var w = cv.w, h = cv.h;
-      if (w < 560) return { o: { x: 0, y: 0, w: w, h: w }, g: { x: 54, y: w + 22, w: w - 66, h: h - w - 40 } };
+      if (w < 560) return { o: { x: 0, y: 0, w: w, h: w }, g: { x: 74, y: w + 22, w: w - 84, h: h - w - 40 } };
       var ow = Math.min(h, w * 0.5);
       return { o: { x: 0, y: (h - ow) / 2, w: ow, h: ow }, g: { x: ow + 62, y: 18, w: w - ow - 76, h: h - 36 } };
     }

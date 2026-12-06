@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 240" class="fig-small" role="img" aria-labelledby="t-cmech-10-q-pole-barn d-cmech-10-q-pole-barn">
   <title id="t-cmech-10-q-pole-barn">그림 고전역학 10-8 예제 7의 장대와 헛간</title>
-  <desc id="d-cmech-10-q-pole-barn">헛간 기준틀에서 길이 10 m 헛간의 앞문(x = 0)과 뒷문(x = 10 m)이 열려 있고, 고유 길이 20 m인 장대가 β = 0.866으로 왼쪽에서 다가온다. 이 기준틀에서 장대의 길이는 10 m이다. 장대의 뒤끝은 F, 앞끝은 R로 표시했다.</desc>
+  <desc id="d-cmech-10-q-pole-barn">헛간 기준틀에서 길이 10 m 헛간의 앞문(x = 0)과 뒷문(x = 10 m)이 열려 있고, 고유 길이 20 m인 장대가 β = 0.866으로 왼쪽에서 다가온다. 이 기준틀에서 장대의 길이는 10 m이다. 장대 뒤끝이 앞문을 지나는 사건이 F, 앞끝이 뒷문에 닿는 사건이 R이다.</desc>
   <style>
     .cm10pb-ax{stroke:var(--fig-ink);stroke-width:1.4;fill:none}
     .cm10pb-grid{stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:3 4;fill:none}
@@ -49,8 +49,8 @@
   <line x1="400" y1="170" x2="400" y2="176" class="cm10pb-ax"/>
   <text x="400" y="192" text-anchor="middle" class="cm10pb-s">x = 10 m</text>
   <rect x="17.5" y="135.5" width="150" height="9" rx="2" class="cm10pb-pole"/>
-  <text x="17.5" y="128" text-anchor="middle" class="cm10pb-tb" font-weight="600">뒤끝 F</text>
-  <text x="167.5" y="128" text-anchor="middle" class="cm10pb-tb" font-weight="600">앞끝 R</text>
+  <text x="17.5" y="128" text-anchor="middle" class="cm10pb-tb" font-weight="600">뒤끝</text>
+  <text x="167.5" y="128" text-anchor="middle" class="cm10pb-tb" font-weight="600">앞끝</text>
   <line x1="173.5" y1="140" x2="207.1" y2="140" style="stroke:var(--fig-ink);stroke-width:2.2;fill:none"/><path d="M213.5 140 L206.1 143 L206.1 137 Z" style="fill:var(--fig-ink)"/>
   <text x="183.5" y="162" text-anchor="start" class="cm10pb-t">v</text>
   <text x="92.5" y="164" text-anchor="middle" class="cm10pb-s">이 기준틀에서 10 m</text>

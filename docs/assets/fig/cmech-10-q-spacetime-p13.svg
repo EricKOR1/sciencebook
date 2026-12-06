@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 360" class="fig-small" role="img" aria-labelledby="t-cmech-10-q-spacetime-p13 d-cmech-10-q-spacetime-p13">
   <title id="t-cmech-10-q-spacetime-p13">그림 고전역학 10-14 문제 13의 시공간 도표</title>
-  <desc id="d-cmech-10-q-spacetime-p13">S의 x–ct 도표(단위: 광년, 같은 눈금)에 원점 O, 사건 P(1, 2), Q(3, 2)와 빛의 선 ct = x, β = 0.50인 S′의 ct′ 축과 x′ 축(눈금 없음)을 그렸다.</desc>
+  <desc id="d-cmech-10-q-spacetime-p13">S의 x–ct 도표(단위: 광년, 같은 눈금)에 원점 O, 사건 P(1, 2), Q(3, 2)와 빛의 선 ct = x를 그렸다.</desc>
   <style>
     .cm10q13-ax{stroke:var(--fig-ink);stroke-width:1.4;fill:none}
     .cm10q13-grid{stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:3 4;fill:none}
@@ -60,15 +60,10 @@
   <text x="24" y="158" text-anchor="middle" transform="rotate(-90 24 158)" class="cm10q13-t">ct (광년)</text>
   <line x1="62" y1="296" x2="338" y2="20" class="cm10q13-light"/>
   <text x="296.6" y="33.8" text-anchor="end" class="cm10q13-ta">ct = x</text>
-  <line x1="62" y1="296" x2="200" y2="20" class="cm10q13-blue" style="stroke-width:2.2"/>
-  <line x1="62" y1="296" x2="430" y2="112" class="cm10q13-blue" style="stroke-width:2.2"/>
-  <text x="206" y="36" text-anchor="start" class="cm10q13-tb" font-weight="600">ct′</text>
-  <text x="426" y="132" text-anchor="end" class="cm10q13-tb" font-weight="600">x′</text>
   <circle cx="62" cy="296" r="5.5" class="cm10q13-ptr"/>
-  <text x="70" y="288" text-anchor="start" class="cm10q13-tr" font-weight="600">O</text>
+  <text x="84" y="293" text-anchor="start" class="cm10q13-tr" font-weight="600">O</text>
   <circle cx="154" cy="112" r="5.5" class="cm10q13-ptr"/>
   <text x="134" y="106" text-anchor="start" class="cm10q13-tr" font-weight="600">P</text>
   <circle cx="338" cy="112" r="5.5" class="cm10q13-ptr"/>
   <text x="346" y="104" text-anchor="start" class="cm10q13-tr" font-weight="600">Q</text>
-  <text x="66" y="40.2" text-anchor="start" class="cm10q13-tb">S′: β = 0.50</text>
 </svg>

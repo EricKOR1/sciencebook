@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 340" class="fig-small" role="img" aria-labelledby="t-emag-3-q-cylinder-polarization d-emag-3-q-cylinder-polarization">
+  <title id="t-emag-3-q-cylinder-polarization">그림 전자기학 3-14 문제 2의 원기둥</title>
+  <desc id="d-emag-3-q-cylinder-polarization">z 축을 따라 세운 반지름 R, 길이 L 인 원기둥(아랫면 z = 0, 윗면 z = L). 편극 P 는 위쪽(+z)을 향하고, 윗면·아랫면·옆면의 바깥 법선 n̂ 을 화살표로 나타냈다.</desc>
+  <style>
+    .e3qc-ax{fill:none;stroke:var(--fig-ink);stroke-width:1.3}
+    .e3qc-tk{fill:none;stroke:var(--fig-ink);stroke-width:1}
+    .e3qc-gr{fill:none;stroke:var(--fig-line);stroke-width:0.7;stroke-dasharray:2 4}
+    .e3qc-t{font-size:13px;fill:var(--fig-ink)}
+    .e3qc-tb{font-size:14px;fill:var(--fig-ink);font-weight:600}
+    .e3qc-m{font-size:13px;fill:var(--fig-muted)}
+    .e3qc-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .e3qc-blue{fill:var(--fig-blue)} .e3qc-red{fill:var(--fig-red)} .e3qc-green{fill:var(--fig-green)}
+    .e3qc-amber{fill:var(--fig-amber)} .e3qc-violet{fill:var(--fig-violet)} .e3qc-teal{fill:var(--fig-teal)}
+    .e3qc-ink{fill:var(--fig-ink)} .e3qc-mut{fill:var(--fig-muted)}
+    .e3qc-L{font-size:15px;fill:var(--fig-ink)}
+    .e3qc-Lb{font-size:15px;fill:var(--fig-ink);font-weight:700}
+    .e3qc-Lm{font-size:14px;fill:var(--fig-muted)}
+    .e3qc-Lr{font-size:15px;fill:var(--fig-red)}
+    .e3qc-Lbl{font-size:15px;fill:var(--fig-blue)}
+    .e3qc-Lg{font-size:15px;fill:var(--fig-green)}
+    .e3qc-La{font-size:15px;fill:var(--fig-amber)}
+    .e3qc-Lv{font-size:15px;fill:var(--fig-violet)}
+    .e3qc-Lt{font-size:15px;fill:var(--fig-teal)}
+    .e3qc-pm{font-size:16px;font-weight:700}
+  </style>
+  <path d="M130 90 L130 270 A70 20 0 0 0 270 270 L270 90" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.6"/>
+  <path d="M130 270 A70 20 0 0 1 270 270" style="fill:none;stroke:var(--fig-amber);stroke-width:1.2;stroke-dasharray:4 3"/>
+  <ellipse cx="200" cy="90" rx="70" ry="20" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.6"/>
+  <line x1="200.0" y1="316.0" x2="200.0" y2="270.0" style="stroke:var(--fig-muted);stroke-width:1.2;fill:none"/>
+  <line x1="200.0" y1="270.0" x2="200.0" y2="90.0" style="stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:4 4;fill:none"/>
+  <line x1="200.0" y1="90.0" x2="200.0" y2="29.2" style="stroke:var(--fig-ink);stroke-width:1.4;fill:none"/>
+  <path d="M200.0 22.0 L203.3 30.4 L196.7 30.4 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <text x="208.0" y="30.0" class="e3qc-L"><tspan style="font-style:italic">z</tspan></text>
+  <line x1="170.0" y1="250.0" x2="170.0" y2="130.4" style="stroke:var(--fig-violet);stroke-width:3.4;fill:none"/>
+  <path d="M170.0 120.0 L174.8 132.1 L165.2 132.1 Z" style="fill:var(--fig-violet);stroke:none"/>
+  <text x="160.0" y="185.0" text-anchor="end" class="e3qc-Lv"><tspan style="font-weight:700">P</tspan></text>
+  <line x1="226.0" y1="88.0" x2="226.0" y2="40.0" style="stroke:var(--fig-red);stroke-width:2.2;fill:none"/>
+  <path d="M226.0 32.0 L229.7 41.3 L222.3 41.3 Z" style="fill:var(--fig-red);stroke:none"/>
+  <text x="234.0" y="46.0" class="e3qc-Lr"><tspan style="font-weight:700">n̂</tspan></text>
+  <text x="282.0" y="86.0" class="e3qc-L">윗면 (<tspan style="font-style:italic">z</tspan> = <tspan style="font-style:italic">L</tspan>)</text>
+  <line x1="226.0" y1="272.0" x2="226.0" y2="316.0" style="stroke:var(--fig-red);stroke-width:2.2;fill:none"/>
+  <path d="M226.0 324.0 L222.3 314.7 L229.7 314.7 Z" style="fill:var(--fig-red);stroke:none"/>
+  <text x="234.0" y="318.0" class="e3qc-Lr"><tspan style="font-weight:700">n̂</tspan></text>
+  <text x="282.0" y="274.0" class="e3qc-L">아랫면 (<tspan style="font-style:italic">z</tspan> = 0)</text>
+  <line x1="270.0" y1="180.0" x2="318.0" y2="180.0" style="stroke:var(--fig-red);stroke-width:2.2;fill:none"/>
+  <path d="M326.0 180.0 L316.7 183.7 L316.7 176.3 Z" style="fill:var(--fig-red);stroke:none"/>
+  <text x="300.0" y="170.0" text-anchor="middle" class="e3qc-Lr"><tspan style="font-weight:700">n̂</tspan></text>
+  <text x="282.0" y="202.0" class="e3qc-L">옆면</text>
+  <line x1="200.0" y1="90.0" x2="130.0" y2="90.0" style="stroke:var(--fig-ink);stroke-width:1.2;fill:none"/>
+  <text x="165.0" y="84.0" text-anchor="middle" class="e3qc-L e3qc-halo"><tspan style="font-style:italic">R</tspan></text>
+  <line x1="108.0" y1="95.6" x2="108.0" y2="264.4" style="stroke:var(--fig-ink);stroke-width:1.2;fill:none"/>
+  <path d="M108.0 270.0 L105.4 263.5 L110.6 263.5 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <path d="M108.0 90.0 L110.6 96.5 L105.4 96.5 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <text x="108.0" y="180.0" text-anchor="middle" class="e3qc-L e3qc-halo"></text>
+  <text x="100.0" y="185.0" text-anchor="end" class="e3qc-L"><tspan style="font-style:italic">L</tspan></text>
+</svg>

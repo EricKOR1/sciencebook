@@ -7,7 +7,7 @@ Sims.register('mj-spacetime-diagram', {
       beta: 0.6, light: true, hyp: true, view: 0, viewTarget: 0, R: 4, cx: 1.0, cy: 1.2,
       ev: [{ n: 'A', x: 0, ct: 0, on: true }, { n: 'B', x: 2, ct: 1, on: true }, { n: 'C', x: 0.6, ct: 2.4, on: false }],
     };
-    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 2.0 : 0.62; }, label: '시공간 도표: S의 직교축과 S′의 기운 축, 끌 수 있는 사건 A, B, C, 빛원뿔과 눈금 쌍곡선' });
+    var cv = api.canvas({ aspect: function (w) { return w < 560 ? (w + 318) / w : 0.62; }, label: '시공간 도표: S의 직교축과 S′의 기운 축, 끌 수 있는 사건 A, B, C, 빛원뿔과 눈금 쌍곡선' });
     var ctx = cv.ctx, T;
     var rB = api.readout('β ');
     var rG = api.readout('γ ');
@@ -33,7 +33,7 @@ Sims.register('mj-spacetime-diagram', {
     }
     api.button('본문 그림 (β = 0.6)', function () { preset(0.6, [[0, 0, true], [2, 1, true], [0.6, 2.4, false]], 4, 1.0, 1.2); }, { parent: g2 });
     api.button('예제 6 (단위 100 m)', function () { preset(0.3, [[0, 0, true], [6, 3, true], [2, 3, true]], 5.5, 2.4, 1.6); }, { parent: g2 });
-    api.button('문제 13 조건 (단위 광년)', function () { preset(0.5, [[0, 0, true], [1, 2, true], [3, 2, true]], 4, 1.3, 1.2); }, { parent: g2 });
+    api.button('문제 13 조건 (단위 광년)', function () { preset(0, [[0, 0, true], [1, 2, true], [3, 2, true]], 4, 1.3, 1.2); }, { parent: g2 });
 
     var anim = api.loop(function (dt) {
       var d = st.viewTarget - st.view, s = dt / 1.2;
@@ -214,7 +214,7 @@ Sims.register('mj-spacetime-diagram', {
         else note = '   빛 신호로 정확히 이어짐';
         text(note, x0, y, T.figMuted, sz); y += lh + 4;
       });
-      if (!V.narrow) {
+      if (y < cv.h - 30) {
         y += 4;
         text('검정: S의 축 · 파랑: S′의 축과 동시선', x0, y, T.figMuted, 12); y += 17;
         text('주황: A의 빛원뿔 · 회색: (ct)² − x² = ±n²', x0, y, T.figMuted, 12);

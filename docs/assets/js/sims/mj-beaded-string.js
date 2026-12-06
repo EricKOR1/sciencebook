@@ -75,7 +75,7 @@ Sims.register('mj-beaded-string', {
       drawString(T, P.top); drawDisp(T, P.disp); drawBars(T, P.bar);
     }
     function drawString(T, r) {
-      var N = st.N, L = N + 1, x0 = r.x + 28, x1 = r.x + r.w - 28, yc = r.y + r.h * 0.55, A = r.h * 0.33;
+      var N = st.N, L = N + 1, x0 = r.x + 28, x1 = r.x + r.w - 28, yc = r.y + r.h * 0.58, A = r.h * 0.3;
       var X = function (j) { return x0 + (x1 - x0) * j / L; };
       ctx.strokeStyle = T.figLine; ctx.lineWidth = 1; ctx.setLineDash([4, 4]);
       ctx.beginPath(); ctx.moveTo(x0, yc); ctx.lineTo(x1, yc); ctx.stroke();
@@ -101,8 +101,8 @@ Sims.register('mj-beaded-string', {
       ctx.fillStyle = T.figInk; ctx.font = '600 13px ' + T.fontBody; ctx.textAlign = 'left';
       var lab = st.mode === 'mode' ? 'n = ' + st.n + ' 모드만' : st.mode === 'pull' ? '구슬 ' + Math.max(1, Math.round((N + 1) / 4)) + '만 당겼다 놓음' : 'x = L/5 에서 뜯음';
       ctx.fillText('N = ' + N + ', ' + lab, r.x + 8, r.y + 16);
-      ctx.fillStyle = T.figMuted; ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'right';
-      ctx.fillText('점선: 연속 줄 모드 sin(nπx/L), n = ' + st.n, r.x + r.w - 8, r.y + 16);
+      var nar = r.w < 560; ctx.fillStyle = T.figMuted; ctx.font = '12px ' + T.fontBody; ctx.textAlign = nar ? 'left' : 'right';
+      ctx.fillText('점선: 연속 줄 모드 sin(nπx/L), n = ' + st.n, nar ? r.x + 8 : r.x + r.w - 8, r.y + (nar ? 32 : 16));
     }
     function drawDisp(T, r) {
       var L = r.x + 46, R = r.x + r.w - 14, Tp = r.y + 20, B = r.y + r.h - 34;
@@ -130,7 +130,7 @@ Sims.register('mj-beaded-string', {
       }
       ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left'; ctx.fillStyle = T.figRed;
       ctx.fillText('차단 2ω₀', L + 4, sy(2) - 5);
-      ctx.fillStyle = T.figMuted; ctx.fillText('연속 줄 ω = aω₀k', sx(1.75) + 4, sy(1.9));
+      ctx.fillStyle = T.figMuted; ctx.textAlign = 'right'; ctx.fillText('연속 줄 ω = aω₀k', sx(1.1) - 4, sy(1.3));
       ctx.fillStyle = T.figBlue; ctx.textAlign = 'right'; ctx.fillText('ω = 2ω₀ sin(ka/2)', R - 2, sy(1.55));
     }
     function drawBars(T, r) {

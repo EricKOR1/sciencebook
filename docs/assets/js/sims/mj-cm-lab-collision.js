@@ -44,7 +44,7 @@ Sims.register('mj-cm-lab-collision', {
       var geff = e > 0 ? g / e : Infinity;
       return { V: V, u1: u1, v1: v1, v2: v2, T1: T1, T2: T2, lost: lost, Th: Th, e: e, g: g,
         th: Math.atan2(v1[1], v1[0]), ph: Math.atan2(-v2[1], v2[0]),
-        thmax: geff > 1 ? Math.asin(1 / geff) : null };
+        thmax: geff > 1 - 1e-9 ? Math.asin(Math.min(1, 1 / geff)) : null };
     }
     var S = solve();
 
@@ -160,7 +160,8 @@ Sims.register('mj-cm-lab-collision', {
       var V = S.V, R1 = S.e * S.u1, R2 = S.e * V;
       var Rm = Math.max(S.u1, V);
       var xmin = Math.min(0, V - Rm) - 0.08, xmax = V + Rm + 0.08, ymax = Rm + 0.06;
-      var pw = r.w - 24, ph = r.h - 44;
+      var narrow = r.w < 560, foot = narrow ? 34 : 18;
+      var pw = r.w - 24, ph = r.h - 44 - foot + 18;
       var sc = Math.min(pw / (xmax - xmin), ph / (2 * ymax));
       var ox = r.x + 12 + (pw - sc * (xmax - xmin)) / 2 - xmin * sc, oy = r.y + 32 + ph / 2;
       var X = function (x) { return ox + x * sc; }, Y = function (y) { return oy - y * sc; };
@@ -196,7 +197,9 @@ Sims.register('mj-cm-lab-collision', {
       label('v₁', X(P1[0]) + 6, Y(P1[1]) - 6, T.figBlue, 'left', true);
       label('v₂', X(P2[0]) + 6, Y(P2[1]) + 14, T.figRed, 'left', true);
       ctx.fillStyle = T.figMuted; ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'left';
-      ctx.fillText('실선 원: 반지름 e·u₁ (입자 1)   점선 원: 반지름 e·V (입자 2)' + (S.e < 1 ? '   흐린 원: 탄성(e = 1)' : ''), r.x + 10, r.y + r.h - 10);
+      var l1 = '실선 원: 반지름 e·u₁ (입자 1)', l2 = '점선 원: 반지름 e·V (입자 2)' + (S.e < 1 ? ',  흐린 원: e = 1' : '');
+      if (narrow) { ctx.fillText(l1, r.x + 10, r.y + r.h - 26); ctx.fillText(l2, r.x + 10, r.y + r.h - 10); }
+      else ctx.fillText(l1 + '    ' + l2, r.x + 10, r.y + r.h - 10);
     }
 
     function draw() {

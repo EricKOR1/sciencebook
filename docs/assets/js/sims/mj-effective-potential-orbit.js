@@ -224,7 +224,7 @@ Sims.register('mj-effective-potential-orbit', {
     api.button('극소에 맞추기(원 궤도)', function () { st.start = 'min'; var x = extrema(); if (x.min) { setERange(); sE.set(Ueff(startR())); } }, { parent: g2 });
     var bMax = api.button('극대에 맞추기', function () { var x = extrema(); if (x.max && x.max < RV) { st.start = 'max'; setERange(); sE.set(Ueff(x.max)); } }, { parent: g2 });
     api.button('흔들기', function () { st.vr += (st.vr >= 0 ? 0.03 : -0.03); st.E0 = energy(); st.E = st.E0; st.tp = turning(st.r); if (!st.playing && !api.reduced) togglePlay(); else draw(); }, { parent: g2 });
-    api.button('예제 4 조건', function () { setForce('yuk'); sL.set(1); st.start = 'min'; setERange(); sE.set(Ueff(1) + 0.004); }, { parent: g2 });
+    api.button('예제 4 조건', function () { setForce('yuk'); sL.set(1); st.start = 'min'; setERange(); sE.set(Ueff(1) + 0.001); }, { parent: g2 });
     var bPlay = api.button('움직이기', togglePlay, { primary: true });
     function togglePlay() {
       if (st.status) { reset(); }

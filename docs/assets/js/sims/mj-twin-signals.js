@@ -1,7 +1,7 @@
 /* 고전역학 10 특수 상대성 이론: 쌍둥이 여행의 세계선, 생일 빛 신호, 여행자의 동시선 */
 Sims.register('mj-twin-signals', {
   title: '쌍둥이 여행 — 세계선과 생일 신호, 동시선의 건너뜀',
-  caption: '지구 기준틀의 시공간 도표(가로 x, 세로 ct; 단위 광년·년, c = 1)에 지구(검정)와 여행자(빨강)의 세계선을 그린다. 두 사람은 자기 시계로 1년마다 빛 신호를 보낸다(파랑: 지구→여행자, 초록: 여행자→지구). 재생하면 지구 시각이 흐르면서 여행자의 동시선(보라)이 지구 세계선을 훑고, 순간 방향 전환에서는 반환점에서 ‘지구의 지금’이 건너뛴다. 일정 고유 가속 모드에서는 고유 가속도 g로 가속·감속(β는 슬라이더 값까지)하며, 고유 시간을 dτ = dt/γ로 수치 적분한다. 가속은 기준틀을 바꾸는 과정일 뿐, 두 사람이 받은 신호 수는 언제나 상대의 나이와 같다.',
+  caption: '지구 기준틀의 시공간 도표(가로 x, 세로 ct; 단위 광년·년, c = 1)에 지구(검정)와 여행자(빨강)의 세계선을 그린다. 두 사람은 자기 시계로 1년마다 빛 신호를 보낸다(파랑: 지구→여행자, 초록: 여행자→지구). 재생하면 지구 시각이 흐르면서 여행자의 동시선(보라)이 지구 세계선을 훑고, 순간 방향 전환에서는 반환점에서 ‘지구의 지금’이 건너뛴다. 일정 고유 가속 모드에서는 고유 가속도 g로 가속·감속(β는 슬라이더 값까지)하며, 고유 시간을 dτ = dt/γ로 수치 적분한다. 가속은 기준틀을 바꾸는 과정일 뿐, 두 사람이 받은 신호 수는 언제나 상대의 나이와 같다. 신호가 30개를 넘으면 화면이 뭉개지지 않게 신호선·동시선·생일 눈금은 몇 년(2, 5, 10, 20, 50년)마다 하나만 그리며(도표 안에 밝힘), 받은 신호 수는 모두 센다.',
   init: function (api) {
     var st = { beta: 0.6, D: 3, mode: 'inst', g: 1.03, tn: 0, end: true };
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.78 : 0.62; }, label: '쌍둥이 여행의 시공간 도표: 지구와 여행자의 세계선, 1년마다 보낸 빛 신호, 여행자의 동시선' });
@@ -141,6 +141,10 @@ Sims.register('mj-twin-signals', {
       T = api.tokens(); layout();
       var w = cv.w, h = cv.h, tn = st.tn;
       ctx.clearRect(0, 0, w, h); ctx.fillStyle = T.figPaper; ctx.fillRect(0, 0, w, h);
+      // 신호가 많으면 n년마다 하나만 그린다(세기는 모두)
+      var ks = [1, 2, 5, 10, 20, 50], K = ks[ks.length - 1];
+      for (var ki = 0; ki < ks.length; ki++) if (W.T / ks[ki] <= 30) { K = ks[ki]; break; }
+      var shown = function (n) { return n % K === 0 || (K > 1 && Math.abs(n - W.T) < 1e-6); };
       ctx.fillStyle = T.figPanel; ctx.fillRect(L.px, L.py, L.pw, L.ph);
       // 눈금
       var ts = Math.max(1, niceStep(W.T, L.narrow ? 8 : 10)), xs = niceStep(st.D * 1.12, 4);
@@ -155,12 +159,13 @@ Sims.register('mj-twin-signals', {
       }
       text('x (광년)', L.px + L.pw / 2, L.y0 + 32, T.figInk, 13, 'center');
       ctx.save(); ctx.translate(14, L.py + L.ph / 2); ctx.rotate(-Math.PI / 2); text('ct (년)', 0, 0, T.figInk, 13, 'center'); ctx.restore();
+      if (K > 1) text('신호선·동시선은 ' + K + '년마다 하나만 그림', L.px + L.pw - 6, L.y0 - 26, T.figMuted, 12, 'right');
       if (L.stretch > 1.01) text('가로 눈금 ×' + L.stretch.toFixed(1) + ' 확대 (빛 신호가 45°보다 눕는다)', L.px + L.pw - 6, L.y0 - 8, T.figMuted, 12, 'right');
       seg(st.D, 0, st.D, W.T, T.figAmber, 1.2, [4, 4]);
       text('별', X(st.D) + 4, L.py + 32, T.figAmber, 12);
       // 여행자의 생일마다 동시선 (지나간 것만, 옅게)
       W.ts.concat([{ k: 0, tk: 0, xk: 0 }]).forEach(function (s) {
-        if (s.tk > tn + 1e-9) return;
+        if (s.tk > tn + 1e-9 || !shown(s.k)) return;
         var b = bAt(s.tk + (s.tk >= W.T1 - 1e-9 && st.mode === 'inst' && Math.abs(s.tk - W.T1) < 1e-6 ? -1e-9 : 0));
         seg(0, s.tk - b * s.xk, s.xk, s.tk, T.figViolet, 1, [3, 4], 0.45);
       });
@@ -174,13 +179,13 @@ Sims.register('mj-twin-signals', {
       }
       // 신호 (지금까지 진행한 부분)
       W.es.forEach(function (s) {
-        if (s.te > tn) return;
+        if (s.te > tn || !shown(s.te)) return;
         var tt = Math.min(tn, s.ta), xx = s.te >= W.T - 1e-6 ? 0 : (tt - s.te);
         seg(0, s.te, xx, tt, T.figBlue, 1.3);
         if (tn >= s.ta) { ctx.beginPath(); ctx.arc(X(s.xa), Y(s.ta), 3.5, 0, 2 * Math.PI); ctx.fillStyle = T.figBlue; ctx.fill(); }
       });
       W.ts.forEach(function (s) {
-        if (s.tk > tn) return;
+        if (s.tk > tn || !shown(s.k)) return;
         var tt = Math.min(tn, s.ta), xx = s.xk - (tt - s.tk);
         seg(s.xk, s.tk, xx, tt, T.figGreen, 1.3);
         if (tn >= s.ta) { ctx.beginPath(); ctx.arc(X(0), Y(s.ta), 3.5, 0, 2 * Math.PI); ctx.fillStyle = T.figGreen; ctx.fill(); }
@@ -196,8 +201,8 @@ Sims.register('mj-twin-signals', {
       var xn = at(W, 'x', tn); ctx.lineTo(X(xn), Y(tn));
       ctx.strokeStyle = T.figRed; ctx.lineWidth = 3; ctx.stroke();
       // 생일 눈금
-      for (t = 1; t <= tn + 1e-9; t++) seg(-6 / L.sx, t, 6 / L.sx, t, T.figInk, 1.6);
-      W.ts.forEach(function (s) { if (s.tk <= tn + 1e-9) { ctx.beginPath(); ctx.arc(X(s.xk), Y(s.tk), 3.2, 0, 2 * Math.PI); ctx.fillStyle = T.figRed; ctx.fill(); } });
+      for (t = K; t <= tn + 1e-9; t += K) seg(-6 / L.sx, t, 6 / L.sx, t, T.figInk, 1.6);
+      W.ts.forEach(function (s) { if (s.tk <= tn + 1e-9 && shown(s.k)) { ctx.beginPath(); ctx.arc(X(s.xk), Y(s.tk), 3.2, 0, 2 * Math.PI); ctx.fillStyle = T.figRed; ctx.fill(); } });
       // 지금의 동시선
       var bn = bAt(tn), eNow = tn - bn * xn;
       if (tn > 0 && tn < W.T - 1e-9) {

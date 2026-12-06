@@ -26,7 +26,7 @@
   <rect x="10" y="210" width="510" height="180" style="fill:var(--fig-line);fill-opacity:0.35;stroke:none"/>
   <line x1="10.0" y1="210.0" x2="520.0" y2="210.0" style="stroke:var(--fig-ink);stroke-width:1.6;fill:none"/>
   <text x="20.0" y="378.0" class="e3rf-Lb">유리 <tspan style="font-style:italic">ε</tspan><tspan style="font-size:72%" baseline-shift="sub">r</tspan> = 5.0</text>
-  <text x="20.0" y="48.0" class="e3rf-Lb">공기 <tspan style="font-style:italic">ε</tspan><tspan style="font-size:72%" baseline-shift="sub">r</tspan> = 1</text>
+  <text x="20.0" y="180.0" class="e3rf-Lb">공기 <tspan style="font-style:italic">ε</tspan><tspan style="font-size:72%" baseline-shift="sub">r</tspan> = 1</text>
   <path d="M10.0 267.7 L110.0 210.0" style="fill:none;stroke:var(--fig-teal);stroke-width:2;stroke-linejoin:round"/>
   <path d="M73.9 230.8 L67.7 238.7 L64.0 232.3 Z" style="fill:var(--fig-teal);stroke:none"/>
   <path d="M10.0 328.4 L215.0 210.0" style="fill:none;stroke:var(--fig-teal);stroke-width:2;stroke-linejoin:round"/>
@@ -99,7 +99,8 @@
   <path d="M215.0 272.0 A62 62 0 0 1 161.3 241.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4"/>
   <text x="181.0" y="302.0" text-anchor="end" class="e3rf-L e3rf-halo"><tspan style="font-style:italic">θ</tspan><tspan style="font-size:72%" baseline-shift="sub">유리</tspan> = 60°</text>
   <path d="M215.0 118.0 A92 92 0 0 1 245.1 123.1" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4"/>
-  <text x="205.0" y="110.0" text-anchor="end" class="e3rf-L e3rf-halo"><tspan style="font-style:italic">θ</tspan><tspan style="font-size:72%" baseline-shift="sub">공기</tspan> = 19°</text>
+  <line x1="227.0" y1="116.0" x2="120.0" y2="70.0" style="stroke:var(--fig-muted);stroke-width:1;fill:none"/>
+  <text x="116.0" y="64.0" text-anchor="end" class="e3rf-L e3rf-halo"><tspan style="font-style:italic">θ</tspan><tspan style="font-size:72%" baseline-shift="sub">공기</tspan> = 19°</text>
   <rect x="537" y="60" width="180" height="270" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1"/>
   <text x="627.0" y="88.0" text-anchor="middle" class="e3rf-Lb">유리 속 장</text>
   <text x="627.0" y="110.0" text-anchor="middle" class="e3rf-L">1000 V/m</text>

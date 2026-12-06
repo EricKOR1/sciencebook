@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" class="fig-small" role="img" aria-labelledby="t-emag-3-q-air-gap-capacitor d-emag-3-q-air-gap-capacitor">
+  <title id="t-emag-3-q-air-gap-capacitor">그림 전자기학 3-17 문제 16의 측정 장치</title>
+  <desc id="d-emag-3-q-air-gap-capacitor">넓이 A 인 위아래 금속판 사이에 두께 t 인 플라스틱 판이 있고, 플라스틱 판과 위 금속판 사이에 아주 얇은 공기층 δ 가 있다(두께를 과장해 그림). 두 금속판은 LCR 미터에 연결되어 있다.</desc>
+  <style>
+    .e3qa-ax{fill:none;stroke:var(--fig-ink);stroke-width:1.3}
+    .e3qa-tk{fill:none;stroke:var(--fig-ink);stroke-width:1}
+    .e3qa-gr{fill:none;stroke:var(--fig-line);stroke-width:0.7;stroke-dasharray:2 4}
+    .e3qa-t{font-size:13px;fill:var(--fig-ink)}
+    .e3qa-tb{font-size:14px;fill:var(--fig-ink);font-weight:600}
+    .e3qa-m{font-size:13px;fill:var(--fig-muted)}
+    .e3qa-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .e3qa-blue{fill:var(--fig-blue)} .e3qa-red{fill:var(--fig-red)} .e3qa-green{fill:var(--fig-green)}
+    .e3qa-amber{fill:var(--fig-amber)} .e3qa-violet{fill:var(--fig-violet)} .e3qa-teal{fill:var(--fig-teal)}
+    .e3qa-ink{fill:var(--fig-ink)} .e3qa-mut{fill:var(--fig-muted)}
+    .e3qa-L{font-size:15px;fill:var(--fig-ink)}
+    .e3qa-Lb{font-size:15px;fill:var(--fig-ink);font-weight:700}
+    .e3qa-Lm{font-size:14px;fill:var(--fig-muted)}
+    .e3qa-Lr{font-size:15px;fill:var(--fig-red)}
+    .e3qa-Lbl{font-size:15px;fill:var(--fig-blue)}
+    .e3qa-Lg{font-size:15px;fill:var(--fig-green)}
+    .e3qa-La{font-size:15px;fill:var(--fig-amber)}
+    .e3qa-Lv{font-size:15px;fill:var(--fig-violet)}
+    .e3qa-Lt{font-size:15px;fill:var(--fig-teal)}
+    .e3qa-pm{font-size:16px;font-weight:700}
+  </style>
+  <rect x="40" y="58" width="260" height="12" style="fill:var(--fig-muted);stroke:none"/>
+  <rect x="40" y="92" width="260" height="110" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.4"/>
+  <rect x="40" y="202" width="260" height="12" style="fill:var(--fig-muted);stroke:none"/>
+  <text x="170.0" y="152.0" text-anchor="middle" class="e3qa-L">플라스틱 판</text>
+  <text x="170.0" y="86.0" text-anchor="middle" class="e3qa-Lm">공기층</text>
+  <text x="170.0" y="50.0" text-anchor="middle" class="e3qa-L">금속판 (넓이 <tspan style="font-style:italic">A</tspan>)</text>
+  <text x="170.0" y="236.0" text-anchor="middle" class="e3qa-L">금속판</text>
+  <line x1="24.0" y1="97.6" x2="24.0" y2="196.4" style="stroke:var(--fig-ink);stroke-width:1.2;fill:none"/>
+  <path d="M24.0 202.0 L21.4 195.5 L26.6 195.5 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <path d="M24.0 92.0 L26.6 98.5 L21.4 98.5 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <text x="24.0" y="147.0" text-anchor="middle" class="e3qa-L e3qa-halo"></text>
+  <text x="16.0" y="147.0" text-anchor="end" class="e3qa-L"><tspan style="font-style:italic">t</tspan></text>
+  <line x1="32.0" y1="70.0" x2="18.0" y2="70.0" style="stroke:var(--fig-muted);stroke-width:1;fill:none"/>
+  <line x1="30.0" y1="44.0" x2="30.0" y2="64.4" style="stroke:var(--fig-ink);stroke-width:1.2;fill:none"/>
+  <path d="M30.0 70.0 L27.4 63.5 L32.6 63.5 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <line x1="30.0" y1="118.0" x2="30.0" y2="97.6" style="stroke:var(--fig-ink);stroke-width:1.2;fill:none"/>
+  <path d="M30.0 92.0 L32.6 98.5 L27.4 98.5 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <text x="18.0" y="86.0" text-anchor="end" class="e3qa-L"><tspan style="font-style:italic">δ</tspan></text>
+  <rect x="360" y="120" width="100" height="64" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.4"/>
+  <text x="410.0" y="148.0" text-anchor="middle" class="e3qa-Lb">LCR 미터</text>
+  <text x="410.0" y="170.0" text-anchor="middle" class="e3qa-Lm">(용량 <tspan style="font-style:italic">C</tspan>)</text>
+  <path d="M300 64 L390 64 L390 120" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <path d="M300 208 L390 208 L390 184" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <circle cx="300.0" cy="64.0" r="3.5" style="fill:var(--fig-ink);stroke:none"/>
+  <circle cx="300.0" cy="208.0" r="3.5" style="fill:var(--fig-ink);stroke:none"/>
+  <text x="240.0" y="290.0" text-anchor="middle" class="e3qa-Lm">모식도: <tspan style="font-style:italic">δ</tspan> 는 과장해 그림</text>
+</svg>

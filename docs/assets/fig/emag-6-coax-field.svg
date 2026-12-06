@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t-emag-6-coax-field d-emag-6-coax-field">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" role="img" aria-labelledby="t-emag-6-coax-field d-emag-6-coax-field">
   <title id="t-emag-6-coax-field">그림 전자기학 6-7 동축 케이블의 자기장 분포</title>
   <desc id="d-emag-6-coax-field">왼쪽: 동축 케이블 단면(속이 찬 안쪽 도선 a = 0.50 mm, 얇은 바깥 원통 b = 2.0 mm). 안쪽 전류는 종이에서 나오고(⊙) 바깥 전류는 들어가며(⊗), 자기장선은 시계 반대 방향 동심원으로 도선 안과 두 도체 사이에만 있다. 오른쪽: B/B_a(B_a = μ₀I/2πa)를 s 의 함수로 그린 그래프. 0 &lt; s &lt; a 에서 s/a, a &lt; s &lt; b 에서 a/s(1 → 0.25), s &gt; b 에서 0.</desc>
   <style>
@@ -114,7 +114,7 @@
   <text x="496.7" y="263.9" class="emag-6-cx-m emag-6-cx-halo">도체 사이</text>
   <rect x="372" y="340" width="12" height="12" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber)"/>
   <text x="390.0" y="351.0" class="emag-6-cx-m">내부 에너지 → μ₀/8π</text>
-  <rect x="530" y="340" width="12" height="12" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue)"/>
-  <text x="548.0" y="351.0" class="emag-6-cx-m">도체 사이 에너지 → (μ₀/2π)ln(<tspan style="font-style:italic">b</tspan>/<tspan style="font-style:italic">a</tspan>)</text>
-  <text x="372.0" y="376.0" class="emag-6-cx-m">(단위 길이당 인덕턴스 <tspan style="font-style:italic">L</tspan>/ℓ 에 주는 몫)</text>
+  <rect x="372" y="364" width="12" height="12" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue)"/>
+  <text x="390.0" y="375.0" class="emag-6-cx-m">도체 사이 에너지 → (μ₀/2π)ln(<tspan style="font-style:italic">b</tspan>/<tspan style="font-style:italic">a</tspan>)</text>
+  <text x="372.0" y="404.0" class="emag-6-cx-m">(단위 길이당 인덕턴스 <tspan style="font-style:italic">L</tspan>/ℓ 에 주는 몫)</text>
 </svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 330" class="fig-small" role="img" aria-labelledby="t-emag-2-q-split-sphere d-emag-2-q-split-sphere">
+  <title id="t-emag-2-q-split-sphere">그림 전자기학 2-14 문제 16의 구 껍질</title>
+  <desc id="d-emag-2-q-split-sphere">반지름 R 의 구 껍질이 적도의 얇은 절연 띠로 나뉘어 있다. 북반구는 +V₀, 남반구는 −V₀ 으로 유지된다. θ 는 z 축에서 잰 극각이다.</desc>
+  <style>
+    .emag-2-q-split-sphere-ax{fill:none;stroke:var(--fig-ink);stroke-width:1.3}
+    .emag-2-q-split-sphere-tk{fill:none;stroke:var(--fig-ink);stroke-width:1}
+    .emag-2-q-split-sphere-gr{fill:none;stroke:var(--fig-line);stroke-width:0.7;stroke-dasharray:2 4}
+    .emag-2-q-split-sphere-t{font-size:13px;fill:var(--fig-ink)}
+    .emag-2-q-split-sphere-tb{font-size:14px;fill:var(--fig-ink);font-weight:600}
+    .emag-2-q-split-sphere-m{font-size:13px;fill:var(--fig-muted)}
+    .emag-2-q-split-sphere-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .emag-2-q-split-sphere-blue{fill:var(--fig-blue)} .emag-2-q-split-sphere-red{fill:var(--fig-red)} .emag-2-q-split-sphere-green{fill:var(--fig-green)}
+    .emag-2-q-split-sphere-amber{fill:var(--fig-amber)} .emag-2-q-split-sphere-violet{fill:var(--fig-violet)} .emag-2-q-split-sphere-teal{fill:var(--fig-teal)}
+    .emag-2-q-split-sphere-ink{fill:var(--fig-ink)} .emag-2-q-split-sphere-mut{fill:var(--fig-muted)}
+  </style>
+  <path d="M85 170 A115 115 0 0 1 315 170 Z" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:2.5"/>
+  <path d="M85 170 A115 115 0 0 0 315 170 Z" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:2.5"/>
+  <line x1="81.0" y1="170.0" x2="319.0" y2="170.0" style="stroke:var(--fig-ink);stroke-width:4.5"/>
+  <line x1="200.0" y1="315.0" x2="200.0" y2="28.4" style="stroke:var(--fig-ink);stroke-width:1.2;fill:none"/>
+  <path d="M200.0 22.0 L203.0 29.4 L197.0 29.4 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <text x="208.0" y="30.0" class="emag-2-q-split-sphere-t"><tspan style="font-style:italic">z</tspan></text>
+  <line x1="200.0" y1="170.0" x2="273.9" y2="81.9" style="stroke:var(--fig-ink);stroke-width:1.3"/>
+  <text x="247.0" y="134.0" class="emag-2-q-split-sphere-t emag-2-q-split-sphere-halo"><tspan style="font-style:italic">R</tspan></text>
+  <path d="M200.0 136.0 L201.2 136.0 L202.5 136.1 L203.7 136.2 L205.0 136.4 L206.2 136.6 L207.4 136.8 L208.6 137.1 L209.9 137.5 L211.0 137.8 L212.2 138.3 L213.4 138.7 L214.5 139.3 L215.6 139.8 L216.7 140.4 L217.8 141.0 L218.9 141.7 L219.9 142.4 L220.9 143.2 L221.9 144.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="210.0" y="130.0" class="emag-2-q-split-sphere-t emag-2-q-split-sphere-halo"><tspan style="font-style:italic">θ</tspan></text>
+  <circle cx="200.0" cy="170.0" r="3" style="fill:var(--fig-ink)"/>
+  <text x="152.0" y="120.0" text-anchor="middle" class="emag-2-q-split-sphere-tb" style="fill:var(--fig-red)">+<tspan style="font-style:italic">V</tspan>₀</text>
+  <text x="152.0" y="230.0" text-anchor="middle" class="emag-2-q-split-sphere-tb" style="fill:var(--fig-blue)">−<tspan style="font-style:italic">V</tspan>₀</text>
+  <line x1="321.0" y1="170.0" x2="360.0" y2="196.0" style="stroke:var(--fig-ink);stroke-width:0.9"/>
+  <text x="362.0" y="202.0" class="emag-2-q-split-sphere-m">적도의 절연 띠</text>
+  <text x="342.0" y="70.0" class="emag-2-q-split-sphere-m">북반구</text>
+  <text x="342.0" y="280.0" class="emag-2-q-split-sphere-m">남반구</text>
+</svg>
