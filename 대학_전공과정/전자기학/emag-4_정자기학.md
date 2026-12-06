@@ -51,7 +51,7 @@ $$
 
 ```mermaid
 flowchart LR
-    A["로런츠 힘<br/>F = q(E + v×B)"] --> B["입자의 운동<br/>사이클로트론, E×B 표류"]
+    A["로런츠 힘<br/>F = q·(E + v×B)"] --> B["입자의 운동<br/>사이클로트론, E×B 표류"]
     C["전류 밀도 J<br/>연속 방정식"] --> D["비오–사바르 법칙"]
     D --> E["∇·B = 0"]
     D --> F["∇×B = μ₀J<br/>앙페르 법칙"]
@@ -1413,3 +1413,53 @@ $$
 
 ---
 
+## 📝 한눈에 정리
+
+### 핵심 요약
+
+- **로런츠 힘** $\mathbf{F}=q(\mathbf{E}+\mathbf{v}\times\mathbf{B})$. 자기력은 일을 하지 않으며, 균일한 자기장 속 입자는 진동수 $\omega_c=qB/m$ (상대론적이면 $qB/\gamma m$), 반지름 $mv_\perp/\lvert q\rvert B$ 의 나선 운동을 한다.
+- 교차한 장에서는 모든 입자가 $\mathbf{v}_d=\mathbf{E}\times\mathbf{B}/B^2$ 로 표류하며, 정지에서 출발한 입자는 바퀴 반지름 $mE/qB^2$ 의 **사이클로이드**를 그린다.
+- 전류는 $I$, $\mathbf{K}$, $\mathbf{J}$ 로 나타내며, 전하 보존은 **연속 방정식** $\nabla\cdot\mathbf{J}=-\partial\rho/\partial t$ 이다. 정자기학은 $\nabla\cdot\mathbf{J}=0$ 인 정상 전류를 다룬다.
+- **비오–사바르 법칙**으로 유한 도선 $\frac{\mu_0I}{4\pi s}(\sin\theta_2-\sin\theta_1)$, 유한 솔레노이드, 헬름홀츠 코일($d=R$, $B_0=(4/5)^{3/2}\mu_0NI/R$)의 장을 구한다.
+- 비오–사바르 법칙을 미분하면 $\nabla\cdot\mathbf{B}=0$ (자기 홀극 없음)과 $\nabla\times\mathbf{B}=\mu_0\mathbf{J}$ (앙페르 법칙)가 나온다. 적분형 $\oint\mathbf{B}\cdot d\mathbf{l}=\mu_0I_\text{둘러쌈}$ 은 대칭이 있을 때 장을 구하는 도구이다.
+- **벡터 퍼텐셜** $\mathbf{B}=\nabla\times\mathbf{A}$ 는 게이지 변환 $\mathbf{A}\to\mathbf{A}+\nabla\lambda$ 의 자유가 있고, 쿨롱 게이지에서 $\nabla^2\mathbf{A}=-\mu_0\mathbf{J}$, $\mathbf{A}=\frac{\mu_0}{4\pi}\int\mathbf{J}/\xi\,d\tau'$ 이다. $\oint\mathbf{A}\cdot d\mathbf{l}=\Phi_B$ 는 게이지 불변이다.
+- **경계 조건** $\mathbf{B}_1-\mathbf{B}_2=\mu_0\mathbf{K}\times\hat{\mathbf{n}}$: 수직 성분은 연속, 나란한 성분이 면전류만큼 뛴다. $\mathbf{A}$ 는 연속이다.
+- $\mathbf{A}$ 의 **다중극 전개**에서 홀극 항은 늘 0이고 쌍극자 항 $\frac{\mu_0}{4\pi}\frac{\mathbf{m}\times\hat{\mathbf{r}}}{r^2}$ 이 앞선다. $\mathbf{m}=I\mathbf{a}=\frac{1}{2}\int\mathbf{r}'\times\mathbf{J}\,d\tau'$ 은 원점과 무관하다.
+- 쌍극자 장 $\frac{\mu_0}{4\pi r^3}[3(\mathbf{m}\cdot\hat{\mathbf{r}})\hat{\mathbf{r}}-\mathbf{m}]$ 은 바깥에서 전기 쌍극자 장과 같은 꼴이며, 지구·원자·도는 대전체의 장을 기술한다. 도는 전하의 $m/L=q/2m$ 이다.
+- 정자기학은 정전기학과 발산·회전의 역할을 맞바꾼 구조이며, 자기 효과는 전기 효과의 $v^2/c^2$ 크기이다.
+
+| 주요 식 | 쓰임 |
+|---|---|
+| $\omega_c=qB/m$, $r_c=mv_\perp/\lvert q\rvert B$ | 사이클로트론 운동 |
+| $\mathbf{v}_d=\mathbf{E}\times\mathbf{B}/B^2$, $a=mE/qB^2$ | 교차장 표류와 사이클로이드 |
+| $\nabla\cdot\mathbf{J}=-\partial\rho/\partial t$ | 연속 방정식 |
+| $\mathbf{B}=\frac{\mu_0}{4\pi}\int\frac{I\,d\mathbf{l}'\times\hat{\boldsymbol{\xi}}}{\xi^2}$ | 비오–사바르 법칙 |
+| $\nabla\cdot\mathbf{B}=0$, $\nabla\times\mathbf{B}=\mu_0\mathbf{J}$ | 정자기학의 기본 방정식 |
+| $\oint\mathbf{B}\cdot d\mathbf{l}=\mu_0I_\text{둘러쌈}$ | 앙페르 법칙(적분형) |
+| $\nabla^2\mathbf{A}=-\mu_0\mathbf{J}$, $\mathbf{A}=\frac{\mu_0}{4\pi}\int\frac{\mathbf{J}}{\xi}d\tau'$ | 벡터 퍼텐셜(쿨롱 게이지) |
+| $\mathbf{B}_1-\mathbf{B}_2=\mu_0\mathbf{K}\times\hat{\mathbf{n}}$ | 경계 조건 |
+| $\mathbf{A}_\text{쌍극자}=\frac{\mu_0}{4\pi}\frac{\mathbf{m}\times\hat{\mathbf{r}}}{r^2}$, $\mathbf{B}_\text{쌍극자}=\frac{\mu_0}{4\pi r^3}[3(\mathbf{m}\cdot\hat{\mathbf{r}})\hat{\mathbf{r}}-\mathbf{m}]$ | 자기 쌍극자 |
+
+### 핵심 용어
+
+| 용어 | 뜻 |
+|---|---|
+| 로런츠 힘(Lorentz force) | 전하가 전기장과 자기장에서 받는 힘 $q(\mathbf{E}+\mathbf{v}\times\mathbf{B})$ |
+| 사이클로트론 진동수(cyclotron frequency) | 균일한 자기장 속 하전 입자의 회전 각진동수 $qB/m$ |
+| $\mathbf{E}\times\mathbf{B}$ 표류(drift) | 교차한 전기장·자기장 속에서 전하와 질량에 무관하게 생기는 평균 이동 $\mathbf{E}\times\mathbf{B}/B^2$ |
+| 사이클로이드(cycloid) | 굴러가는 바퀴 테두리의 한 점이 그리는 곡선. 교차장 속 정지 출발 입자의 궤도 |
+| 면전류 밀도(surface current density) | 단위 폭당 흐르는 전류 $\mathbf{K}=\sigma\mathbf{v}$ |
+| 연속 방정식(continuity equation) | 국소 전하 보존 $\nabla\cdot\mathbf{J}+\partial\rho/\partial t=0$ |
+| 정상 전류(steady current) | 전하 밀도가 시간에 따라 변하지 않는 흐름, $\nabla\cdot\mathbf{J}=0$ |
+| 비오–사바르 법칙(Biot–Savart law) | 정상 전류 요소가 만드는 자기장을 주는 적분 법칙 |
+| 헬름홀츠 코일(Helmholtz coil) | 반지름만큼 떨어뜨린 두 코일로 가운데에 균일한 장을 만드는 배치 |
+| 앙페르 법칙(Ampère's law) | $\nabla\times\mathbf{B}=\mu_0\mathbf{J}$, 적분형 $\oint\mathbf{B}\cdot d\mathbf{l}=\mu_0I_\text{둘러쌈}$ |
+| 벡터 퍼텐셜(vector potential) | 회전이 자기장이 되는 벡터장 $\mathbf{A}$ |
+| 게이지 변환(gauge transformation) | 장을 바꾸지 않는 퍼텐셜의 변환 $\mathbf{A}\to\mathbf{A}+\nabla\lambda$ |
+| 쿨롱 게이지(Coulomb gauge) | $\nabla\cdot\mathbf{A}=0$ 으로 고른 게이지 |
+| 자기 쌍극자 모멘트(magnetic dipole moment) | 전류와 벡터 넓이의 곱 $\mathbf{m}=I\mathbf{a}$, 쌍극자 장의 세기를 정하는 양 |
+| 다중극 전개(multipole expansion) | 먼 곳의 퍼텐셜을 $1/r$ 의 거듭제곱으로 전개한 것. 자기에서는 홀극 항이 없다 |
+
+### 다음 단원으로
+
+이 단원에서는 진공 속 전류가 만드는 자기장을 다뤘고, 그 끝에서 원자 속 전자의 궤도 운동이 자기 쌍극자라는 것을 보았다(예제 13). 물질은 이런 원자 쌍극자를 엄청나게 많이 품고 있다. 바깥 자기장이 걸리면 그 쌍극자들이 토크와 힘을 받아 정렬하거나 반대로 유도되고, 그 결과 물질 전체가 **자기화**되어 스스로 자기장을 만든다. 다음 단원 「물질 속의 자기장」에서는 쌍극자가 받는 토크와 힘에서 시작해 반자성·상자성·강자성의 기원, 자기화 $\mathbf{M}$ 과 속박 전류, 보조장 $\mathbf{H}$ 와 물질 속의 앙페르 법칙을 세운다. 「물질 속의 전기장」에서 편극 $\mathbf{P}$ 와 전기 변위 $\mathbf{D}$ 를 세웠던 과정이 이 단원의 대응표를 따라 자기 쪽에서 한 번 더 되풀이될 것이다.

@@ -1327,7 +1327,7 @@ $I_{xx} = \int y^2\,dm = Ma^2/3$, $I_{xy} = -\int xy\,dm = -Ma^2/4$, 수직축 �
 **정답** (1) 0°, $\tfrac16Ma^2$, 토크 불필요 (2) 약 40°, $\tfrac{5}{12}Ma^2$, 토크 필요
 
 (1) 몸체 대각선은 주축(예제 4)이라 $\mathbf{L} = \tfrac16Ma^2\boldsymbol{\omega}$.
-(2) $\mathsf{I}(1,1,0)/\sqrt2 = Ma^2\left(\tfrac{5}{12}, \tfrac{5}{12}, -\tfrac12\right)/\sqrt2$. $I_{\hat n} = \hat{\mathbf{n}}\cdot\mathsf{I}\hat{\mathbf{n}} = \tfrac12\left(\tfrac{5}{12} + \tfrac{5}{12}\right) = \tfrac{5}{12}Ma^2$. $\cos\theta = \dfrac{5/12}{\sqrt{2(5/12)^2 + 1/4}/\sqrt{1}}\cdot\dfrac{1}{1}$ 을 정리하면 $\cos\theta = \dfrac{(5/6)/\sqrt2}{\sqrt{2(5/12)^2 + 1/4}} = 0.763$, $\theta = 40.3^\circ$. 주축이 아니므로 $\boldsymbol{\omega}\times\mathbf{L} \ne 0$ 의 토크가 필요하다.
+(2) $\mathsf{I}(1,1,0)/\sqrt2 = Ma^2\left(\tfrac{5}{12}, \tfrac{5}{12}, -\tfrac12\right)/\sqrt2$. $I_{\hat n} = \hat{\mathbf{n}}\cdot\mathsf{I}\hat{\mathbf{n}} = \tfrac12\left(\tfrac{5}{12} + \tfrac{5}{12}\right) = \tfrac{5}{12}Ma^2$. $\lvert\mathbf{L}\rvert = \dfrac{\sqrt{86}}{12\sqrt2}Ma^2\omega = 0.546\,Ma^2\omega$ 이므로 $\cos\theta = \dfrac{\mathbf{L}\cdot\hat{\mathbf{n}}}{\lvert\mathbf{L}\rvert} = \dfrac{5/12}{0.546} = 0.763$, $\theta = 40.3^\circ$. 주축이 아니므로 $\boldsymbol{\omega}\times\mathbf{L} \ne 0$ 의 토크가 필요하다.
 
 </details>
 
@@ -1394,11 +1394,11 @@ $n_\text{달} = 2\pi/(27.32\times86400) = 2.662\times10^{-6}\ \mathrm{s^{-1}}$, 
 <details>
 <summary>정답 및 해설</summary>
 
-**정답** (1) 유도 (2) $dT/dt = 2(I_1 - I_2)\omega_1\omega_2\omega_3 \ne 0$ (3) 성장 대신 진동이 나온다
+**정답** (1) 유도 (2) $dT/dt = 2(I_2 - I_1)\omega_1\omega_2\omega_3 \ne 0$ (3) 성장 대신 진동이 나온다
 
 (1) $\dot T = \sum I_k\omega_k\dot\omega_k = \omega_1\omega_2\omega_3[(I_2 - I_3) + (I_3 - I_1) + (I_1 - I_2)] = 0$.
 (2) 셋째 항의 부호가 바뀌면 대괄호가 $(I_2 - I_3) + (I_3 - I_1) - (I_1 - I_2) = 2(I_2 - I_1)$ 이 되어 $\dot T = 2(I_2 - I_1)\omega_1\omega_2\omega_3$ 이다. 일반적으로 0이 아니므로 $T$ 와 $L^2$ 이 수치 오차($10^{-8}$)보다 훨씬 크게 변한다. 시간 간격을 줄여도 변화가 사라지지 않으면 적분법의 오차가 아니라 식의 오류이다.
-(3) 2축 둘레의 선형화 식이 $\ddot\omega_1 = \dfrac{(I_2 - I_3)(I_2 - I_1)}{I_1I_3}\Omega^2\omega_1$ 대신 $(I_2 - I_3)(I_1 - I_2)$ 를 곱한 꼴이 되어 부호가 바뀐다. 책에서는 $(I_2 - I_3) > 0$, $(I_1 - I_2) > 0$ 이므로 계수가 음수가 되어 흔들림이 자라지 않고 진동한다. 실험(활동 B)과 정반대이다.
+(3) 2축 둘레의 선형화 식 $\ddot\omega_1 = k\,\Omega^2\omega_1$ 에서 올바른 계수 $k = \dfrac{(I_2 - I_3)(I_1 - I_2)}{I_1I_3}$ 가 잘못된 코드에서는 $\dfrac{(I_2 - I_3)(I_2 - I_1)}{I_1I_3}$ 이 되어 부호가 바뀐다. 책에서는 $(I_2 - I_3) > 0$, $(I_1 - I_2) > 0$ 이므로 계수가 음수가 되어 흔들림이 자라지 않고 진동한다. 실험(활동 B)과 정반대이다.
 
 **채점 포인트** ① 순환 대칭으로 $\dot T = 0$ 증명 ② 오류가 만드는 $\dot T$ 의 식 ③ 시간 간격을 바꿔 적분 오차와 식 오류를 구별 ④ 선형화 계수의 부호 변화
 

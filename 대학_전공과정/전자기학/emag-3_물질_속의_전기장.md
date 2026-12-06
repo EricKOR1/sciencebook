@@ -1197,7 +1197,7 @@ print("E_in/E0 =", -(V[c+3, c] - V[c-3, c])/6, "이론:", 2/(er + 1))
 
 **정답** $\varepsilon_r \approx 1.00059$, 보정은 무시할 만하다.
 
-$\chi_e = 4\pi N(\alpha/4\pi\varepsilon_0) = 4\pi\times2.687\times10^{25}\times1.74\times10^{-30} = 5.9\times10^{-4}$. 클라우지우스–모소티의 보정은 $\chi_e$ 의 상대적으로 $\chi_e/3 \approx 2\times10^{-4}$ 정도라 무시할 수 있다.
+$\chi_e = 4\pi N(\alpha/4\pi\varepsilon_0) = 4\pi\times2.687\times10^{25}\times1.74\times10^{-30} = 5.9\times10^{-4}$. 클라우지우스–모소티의 보정은 $\chi_e$ 를 상대적으로 약 $\chi_e/3 \approx 2\times10^{-4}$ 만큼 바꿀 뿐이라 무시할 수 있다.
 
 </details>
 
@@ -1353,7 +1353,7 @@ $N = 1594/0.1538\times6.022\times10^{23} = 6.24\times10^{27}\ \mathrm{m^{-3}}$, 
 **정답** (1) 약 2.83, 약 −5.7 % (2) 여러 두께로 $1/C$–$t$ 직선 (3) 대체로 크게(빈 판 보정 방식에 따라 다름)
 
 (1) 직렬 두 층: $C = \dfrac{\varepsilon_0A}{t/\varepsilon_r + \delta}$. 겉보기 값 $\varepsilon_\text{겉} = \dfrac{t}{t/\varepsilon_r + \delta} = \dfrac{1.00}{0.333 + 0.020} = 2.83$. 공기층은 두께의 2 % 인데 오차는 약 6 % 이다. 공기층의 장이 플라스틱 속보다 $\varepsilon_r$ 배 세서 전압을 크게 나눠 갖기 때문이다.
-(2) **예시 답안** 판을 1~4 장 겹쳐 $1/C = \dfrac{1}{\varepsilon_0A}\left(\dfrac{t}{\varepsilon_r} + \delta\right)$ 를 $t$ 에 대해 그리면 기울기가 $1/\varepsilon_0A\varepsilon_r$ 로 $\delta$ 와 무관하다(겹친 판 사이의 공기층이 늘어나면 기울기에 섞이므로, 판 수가 바뀔 때 늘어나는 공기층은 그것대로 따로 어림한다). 또는 금속을 판 표면에 직접 증착하거나 전도성 페이스트로 붙여 공기층을 없앤다. 가장자리 효과는 보호 고리 전극으로 줄인다.
+(2) **예시 답안** 판을 1~4 장 겹쳐 $1/C = \dfrac{1}{\varepsilon_0A}\left(\dfrac{t}{\varepsilon_r} + \delta\right)$ 를 $t$ 에 대해 그리면 기울기가 $1/\varepsilon_0A\varepsilon_r$ 로 $\delta$ 와 무관하다(단, 겹친 판 사이마다 공기층이 새로 생기면 그만큼 기울기에 섞이므로 판을 고르게 눌러 겹친다). 또는 금속을 판 표면에 직접 증착하거나 전도성 페이스트로 붙여 공기층을 없앤다. 가장자리 효과는 보호 고리 전극으로 줄인다.
 (3) 삐져나온 장은 판 바깥의 공간까지 용량에 보태므로, 이상적인 $\varepsilon_0A/t$ 를 기준으로 쓰면 겉보기 값이 커진다. 같은 간격의 빈 축전기를 실제로 재어 비($C/C_0$)를 쓰면 상당 부분 상쇄된다.
 
 **채점 포인트** ① 직렬 모형으로 겉보기 값 계산 ② 오차가 공기층 비율보다 $\varepsilon_r$ 배 가까이 증폭되는 까닭 ③ $\delta$ 에 무관한 분석(기울기) 또는 공기층 제거 방법 ④ 가장자리 효과의 방향과 보정

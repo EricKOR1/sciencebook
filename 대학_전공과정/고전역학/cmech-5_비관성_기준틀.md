@@ -1397,3 +1397,59 @@ $T = \text{항성일}/(2\sin\lambda)$ 에서 $\sin\lambda = 23.93/(2\times14.0) 
 **채점 포인트** ① 편향 계산 ② 무작위 오차와 $\sqrt{N}$ 규칙 ③ 기준을 유효 중력의 연직선으로 잡는 이유 ④ 체계 오차(공기 흐름)의 판별과 대책
 
 </details>
+
+---
+
+## 📝 한눈에 정리
+
+### 핵심 요약
+
+- 병진 가속도 $\mathbf{A}$ 인 기준틀에서는 실제 힘에 **관성력** $-m\mathbf{A}$ 를 더하면 뉴턴 법칙을 그대로 쓸 수 있다. 관성력은 질량에 비례해 중력과 합쳐지며(유효 중력 $\mathbf{g} - \mathbf{A}$), 자유 낙하 기준틀에서는 균일한 중력이 지워진다(등가 원리의 실마리).
+- 회전 기준틀의 기본 공식 $(d\mathbf{A}/dt)_\text{관성} = (d\mathbf{A}/dt)_\text{회전} + \boldsymbol{\omega}\times\mathbf{A}$ 는 기저 벡터의 회전 $d\hat{\mathbf{e}}_i/dt = \boldsymbol{\omega}\times\hat{\mathbf{e}}_i$ 에서 나온다.
+- 공식을 두 번 쓰면 $m\mathbf{a}' = \mathbf{F} - 2m\boldsymbol{\omega}\times\mathbf{v}' - m\boldsymbol{\omega}\times(\boldsymbol{\omega}\times\mathbf{r}) - m\dot{\boldsymbol{\omega}}\times\mathbf{r}$: 코리올리 힘·원심력·오일러 힘. 라그랑지안 $\tfrac12m\lvert\mathbf{v}' + \boldsymbol{\omega}\times\mathbf{r}\rvert^2 - U$ 로도 같은 식이 나온다.
+- 원심력은 퍼텐셜 $-\tfrac12m\omega^2r_\perp^2$ 을 가지고, 코리올리 힘은 일을 하지 않아(자기력과 같은 구조) 회전 기준틀에서 **야코비 적분**이 보존된다.
+- 지구에서는 원심력을 만유인력과 합친 **유효 중력**이 연직선과 $g$ 를 정한다. 연직선은 최대 약 0.1°(위도 45°) 기운다. 지역 좌표계(동·북·위)에서 코리올리 가속도는 $2\Omega(v_y\sin\lambda - v_z\cos\lambda,\ -v_x\sin\lambda,\ v_x\cos\lambda)$ 이다.
+- 낙하체는 동쪽으로 $\tfrac13\Omega\cos\lambda\sqrt{8h^3/g}$ 편향되고(100 m에서 약 2 cm), 수평으로 나는 포사체는 북반구에서 오른쪽으로 약 $\Omega\sin\lambda\,DT$ 편향된다.
+- **푸코 진자**의 진동면은 $\Omega\sin\lambda$ 로 돌아(북반구 시계 방향) 주기가 항성일$/\sin\lambda$ 이다. 서울에서 약 39시간.
+- 큰 규모의 대기·해양 흐름($Ro = U/fL \ll 1$)에서는 압력 경도력과 코리올리 힘이 균형을 이루는 **지균풍(지형류)** $\mathbf{v}_g = \hat{\mathbf{z}}\times\nabla p/\rho f$ 가 되고, 힘이 없으면 주기 $2\pi/f$ 의 **관성 진동**(푸코 주기의 절반)을 한다.
+- 조석은 자유 낙하하는 지구 기준틀에 남는 인력의 **차이**이다. 조석 퍼텐셜 $-\dfrac{GMr^2}{d^3}P_2(\cos\theta)$ 에서 평형 조차 $\tfrac32(M/M_\oplus)(R/d)^3R$(달 0.54 m, 태양 0.25 m)가 나온다.
+- 함께 도는 기준틀의 유효 퍼텐셜에는 다섯 **라그랑주 점**이 있다. $L_1$·$L_2$ 는 힐 반지름 $d(M_2/3M_1)^{1/3}$ 거리의 안장점이고, $L_4$·$L_5$ 는 퍼텐셜의 꼭대기지만 코리올리 힘 덕분에 질량비가 약 25보다 크면 안정하다.
+
+| 주요 식 | 쓰임 |
+|---|---|
+| $m\ddot{\mathbf{r}}' = \mathbf{F} - m\mathbf{A}$ | 병진 가속 기준틀 |
+| $(d\mathbf{A}/dt)_\text{관성} = (d\mathbf{A}/dt)_\text{회전} + \boldsymbol{\omega}\times\mathbf{A}$ | 회전 기준틀의 시간 미분 |
+| $\mathbf{a} = \mathbf{a}' + 2\boldsymbol{\omega}\times\mathbf{v}' + \boldsymbol{\omega}\times(\boldsymbol{\omega}\times\mathbf{r}) + \dot{\boldsymbol{\omega}}\times\mathbf{r}$ | 가속도의 변환, 세 관성력 |
+| $\tfrac12v'^2 + U/m - \tfrac12\omega^2r_\perp^2 = $ 일정 | 야코비 적분 |
+| $\alpha \approx (\Omega^2R/2g)\sin2\lambda$ | 연직선의 편향 |
+| $\Delta x = \tfrac13\Omega\cos\lambda\sqrt{8h^3/g}$ | 낙하체의 동쪽 편향 |
+| $T_\text{푸코} = 2\pi/(\Omega\sin\lambda)$ | 푸코 진자 |
+| $\mathbf{v}_g = \hat{\mathbf{z}}\times\nabla p/(\rho f)$, $f = 2\Omega\sin\lambda$ | 지균풍·지형류 |
+| $T_\text{관성} = 2\pi/f$, 반지름 $V/f$ | 관성 진동 |
+| $\Phi_\text{조석} = -(GMr^2/d^3)P_2(\cos\theta)$ | 조석 퍼텐셜 |
+| $r_H = d(M_2/3M_1)^{1/3}$ | 힐 반지름, $L_1$·$L_2$ 의 위치 |
+
+### 핵심 용어
+
+| 용어 | 뜻 |
+|---|---|
+| 관성력(inertial force) | 비관성 기준틀에서 뉴턴 법칙을 쓰기 위해 더하는, 근원 물체와 반작용이 없는 질량 비례 항 |
+| 회전 기준틀 | 관성 기준틀에 대해 축이 각속도 $\boldsymbol{\omega}$ 로 도는 기준틀 |
+| 원심력(centrifugal force) | $-m\boldsymbol{\omega}\times(\boldsymbol{\omega}\times\mathbf{r})$, 회전축에서 바깥쪽으로 향하는 관성력 |
+| 코리올리 힘(Coriolis force) | $-2m\boldsymbol{\omega}\times\mathbf{v}'$, 회전 기준틀에서 움직이는 물체의 속도에 수직인 관성력 |
+| 오일러 힘(Euler force) | $-m\dot{\boldsymbol{\omega}}\times\mathbf{r}$, 회전이 각가속할 때 나타나는 관성력 |
+| 야코비 적분(Jacobi integral) | 일정하게 도는 기준틀에서 보존되는 $\tfrac12mv'^2 + U - \tfrac12m\omega^2r_\perp^2$ |
+| 유효 중력 | 만유인력과 원심력(또는 병진 관성력)을 합친 겉보기 중력, 연직선의 방향을 정한다 |
+| 외트뵈시 효과(Eötvös effect) | 동서로 움직이는 물체의 겉보기 무게가 코리올리 힘의 연직 성분으로 달라지는 현상 |
+| 푸코 진자(Foucault pendulum) | 진동면이 $\Omega\sin\lambda$ 로 돌아 지구 자전을 보여 주는 긴 진자 |
+| 코리올리 매개변수 | $f = 2\Omega\sin\lambda$, 수평 운동을 휘게 하는 자전의 국소 연직 성분의 2배 |
+| 로스비 수(Rossby number) | $Ro = U/fL$, 가속 항과 코리올리 항의 비 |
+| 지균풍·지형류 | 압력 경도력과 코리올리 힘이 균형을 이루어 등압선(등수위선)과 나란히 부는 바람·흐르는 해류 |
+| 관성 진동(inertial oscillation) | 코리올리 힘만 받아 주기 $2\pi/f$ 로 원을 그리는 운동 |
+| 조석 퍼텐셜 | 자유 낙하 기준틀에 남는 외부 천체 퍼텐셜의 2차 항, $\propto r^2P_2(\cos\theta)/d^3$ |
+| 평형 조석 | 바다가 조석 퍼텐셜에 즉시 따른다고 가정한 해수면 모양 |
+| 라그랑주 점(Lagrange points) | 제한 삼체 문제에서 함께 도는 기준틀의 유효 퍼텐셜이 평형을 이루는 다섯 점 |
+
+### 다음 단원으로
+
+이 단원에서는 한 입자를 여러 기준틀에서 보았다. 다음 단원 「다입자계와 충돌·산란」에서는 입자가 여럿인 계로 나아가, 그 가운데 특별한 기준틀인 **질량 중심 기준틀**을 고른다. 외력이 없으면 질량 중심은 등속 운동하므로 이 기준틀은 관성 기준틀이고, 계의 운동량·각운동량·운동 에너지가 '질량 중심의 운동 + 질량 중심에 대한 운동'으로 깔끔하게 나뉜다. ⑨의 조석에서 지구–달계의 질량 중심 둘레 운동을 쓴 것처럼, 충돌과 산란 문제도 질량 중심 기준틀에서 풀고 실험실 기준틀로 옮기면 훨씬 간단해진다.
