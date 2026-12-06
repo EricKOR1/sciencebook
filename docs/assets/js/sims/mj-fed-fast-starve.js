@@ -7,7 +7,8 @@
   function clamp(x, a, b) { return Math.max(a, Math.min(b, x)); }
   function simulate(u) {
     var dt = 0.05, days = u.days || 120, T = days * 24;
-    var st = { liv: u.ex14 ? 0 : LIV0, mus: u.ex14 ? 0 : MUS0, fat: u.fatKg * 1000, prot: PROT0, gC: 0, gF: 0, gP: 0, pool: 5 * 2.7, K: 0.1 };
+    var VD = 3.2;                                        // 포도당 1 mM = 3.2 g(분포 부피 약 18 L)
+    var st = { liv: u.ex14 ? 0 : LIV0, mus: u.ex14 ? 0 : MUS0, fat: u.fatKg * 1000, prot: PROT0, gC: 0, gF: 0, gP: 0, pool: (u.t1d ? 10 : 5) * VD, K: u.t1d ? 1 : 0.1 };
     var t = 0, tf = 0, eaten = false, out = [], endP = null, endF = null, k = 0;
     var acc = { carb: 0, fat: 0, prot: 0 };
     while (t < T - 1e-9) {
@@ -33,9 +34,9 @@
         var toM = Math.min(rest, Math.max(0, (MUS0 - st.mus) / dt), 25 * I); st.mus += toM * dt; rest -= toM; f.musG += toM;
         if (rest > 0) { st.fat += rest * 4 * 0.75 / 9 * dt; f.vldl += rest * 4 * 0.75 / 9; }
         if (d > 0 && st.liv > 0) { var gl = Math.min(d, st.liv / dt, 10); st.liv -= gl * dt; d -= gl; carbK += 4 * gl; }
-        if (d > 0) { glyGlc = Math.min(d, GLY / 24 * (1 - I)); d -= glyGlc; protG = d / YLD; }
+        if (d > 0) { glyGlc = Math.min(d, GLY / 24 * (1 - clamp((I - 0.1) / 0.9, 0, 1))); d -= glyGlc; protG = d / YLD; }   // 인슐린이 바닥(0.1)이면 지방 분해의 글리세롤 16 g/일 전부
         var gg = Math.max(0, 4.6 + 2.6 * aG / (aG + 20) - 0.9 * (1 - Math.exp(-tf / 24 / 1.5)) * (1 - I));
-        st.pool = gg * 2.7;
+        st.pool = gg * VD;
         var share = clamp((120 - Gneed) / 80, 0, 1);
         st.K += ((0.1 + 6.4 * share) * (1 - I) + 0.1 * I - st.K) * dt / 6;
       } else {
@@ -43,11 +44,11 @@
         var gl2 = Math.min(st.liv / dt, 10); st.liv -= gl2 * dt;
         var gngOut = 150 / 24;                          // 하루 150 g(모형 값)
         glyGlc = GLY / 24; protG = (gngOut - glyGlc) / YLD;
-        var Gmm = st.pool / 2.7;
+        var Gmm = st.pool / VD;
         var renal = Math.max(0, Gmm - 10) * 0.5;       // 신장 역치 약 10 mM 위로 오줌에 버린다
-        var brainUse = Math.min(gB, st.pool / dt);
-        st.pool += (aG + gl2 + gngOut - brainUse - renal) * dt;
-        carbK += 4 * brainUse; f.urineG = renal;
+        var brainUse = Math.min(gB, st.pool / dt), other = 1.5;   // 적혈구·콩팥 등 인슐린과 무관한 사용 1.5 g/h
+        st.pool += (aG + gl2 + gngOut - brainUse - other - renal) * dt;
+        carbK += 4 * (brainUse + other); f.urineG = renal;
         var prod = 1.2, clear = 0.9 * st.K / (1.5 + st.K) + 0.03 * st.K;
         st.K += (prod - clear) * dt; f.urineK = 0.03 * st.K;
       }
@@ -69,7 +70,7 @@
       var ins = I, glc = u.t1d ? Math.min(1, 0.85 + 0.15 * Math.min(1, t / 24)) : clamp(0.2 + 0.75 * (1 - I), 0, 1);
       var cor = clamp(0.3 + 0.5 * (1 - Math.exp(-tf / 24 / 2)) * (1 - I) + (u.t1d ? 0.15 : 0), 0, 1);
       if (t < 48 ? (k % 5 === 0) : (k % 40 === 0)) {
-        out.push({ t: t, glc: st.pool / 2.7, ffa: ffa, K: st.K, ins: ins, gcg: glc, cor: cor,
+        out.push({ t: t, glc: st.pool / VD, ffa: ffa, K: st.K, ins: ins, gcg: glc, cor: cor,
           sC: carbK / tot, sF: Math.max(0, fatKc) / tot, sP: protK / tot, bK: ketB / 5,
           liv: st.liv / LIV0, mus: st.mus / MUS0, fat: Math.max(0, st.fat) / (u.fatKg * 1000), prot: Math.max(0, st.prot) / PROT0,
           protDay: protG * 24, f: f, tf: tf });
