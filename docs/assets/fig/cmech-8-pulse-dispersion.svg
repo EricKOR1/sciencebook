@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" role="img" aria-labelledby="t-cmech-8-pulse-dispersion d-cmech-8-pulse-dispersion">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 660" role="img" aria-labelledby="t-cmech-8-pulse-dispersion d-cmech-8-pulse-dispersion">
   <title id="t-cmech-8-pulse-dispersion">그림 고전역학 8-13 활동 A의 예시 결과: 구슬 사슬을 달리는 펄스</title>
-  <desc id="d-cmech-8-pulse-dispersion">구슬 200 개 사슬(ω₀ = 1, 양 끝 고정)에서 폭 3a 인 가우스 펄스(처음 중심 j = 20, 오른쪽으로 가도록 처음 속도를 줌)를 베를레 적분(Δt = 0.05/ω₀)으로 계산한 모습. t = 0, 40/ω₀, 80/ω₀. 펄스의 앞머리는 거의 aω₀t 만큼 나아가고(세로 점선), 짧은 파장 성분은 군속도 v cos(ka/2) 가 작아 뒤로 처져 펄스 뒤에 잔물결이 길게 끌린다. 최대 높이도 줄어든다.</desc>
+  <desc id="d-cmech-8-pulse-dispersion">구슬 200 개 사슬(ω₀ = 1, 양 끝 고정)에서 폭 3a 인 가우스 펄스(처음 중심 j = 20, 오른쪽으로 가도록 처음 속도를 줌)를 베를레 적분(Δt = 0.05/ω₀)으로 계산한 모습. t = 0, 40/ω₀, 80/ω₀. 펄스는 거의 aω₀t 만큼 나아가고(세로 점선), 짧은 파장 성분은 군속도 v cos(ka/2) 가 작아 뒤로 처져 펄스 뒤에 잔물결이 끌린다. 잔물결의 진폭은 처음 높이의 5 % 안팎으로 작아서, 맨 아래 칸에 t = 80/ω₀ 의 j = 60 ~ 110 부분을 세로로 10배 키워 다시 그렸다(펄스 본체는 칸 밖으로 잘림).</desc>
   <style>
     .c8pd-sink{fill:none;stroke:var(--fig-ink)}
     .c8pd-fink{fill:var(--fig-ink);stroke:none}
@@ -44,94 +44,159 @@
     .c8pd-it{font-style:italic}
     .c8pd-b{font-weight:600}
   </style>
-  <line x1="80.0" y1="144.0" x2="680.0" y2="144.0" class="c8pd-sink" style="stroke-width:1.3"/>
-  <line x1="80.0" y1="34.0" x2="80.0" y2="144.0" class="c8pd-sink" style="stroke-width:1.3"/>
-  <line x1="80.0" y1="144.0" x2="80.0" y2="149.0" class="c8pd-sink" style="stroke-width:1"/>
-  <line x1="140.0" y1="144.0" x2="140.0" y2="149.0" class="c8pd-sink" style="stroke-width:1"/>
-  <line x1="200.0" y1="144.0" x2="200.0" y2="149.0" class="c8pd-sink" style="stroke-width:1"/>
-  <line x1="260.0" y1="144.0" x2="260.0" y2="149.0" class="c8pd-sink" style="stroke-width:1"/>
-  <line x1="320.0" y1="144.0" x2="320.0" y2="149.0" class="c8pd-sink" style="stroke-width:1"/>
-  <line x1="380.0" y1="144.0" x2="380.0" y2="149.0" class="c8pd-sink" style="stroke-width:1"/>
-  <line x1="440.0" y1="144.0" x2="440.0" y2="149.0" class="c8pd-sink" style="stroke-width:1"/>
-  <line x1="500.0" y1="144.0" x2="500.0" y2="149.0" class="c8pd-sink" style="stroke-width:1"/>
-  <line x1="560.0" y1="144.0" x2="560.0" y2="149.0" class="c8pd-sink" style="stroke-width:1"/>
-  <line x1="620.0" y1="144.0" x2="620.0" y2="149.0" class="c8pd-sink" style="stroke-width:1"/>
-  <line x1="680.0" y1="144.0" x2="680.0" y2="149.0" class="c8pd-sink" style="stroke-width:1"/>
-  <line x1="75.0" y1="111.0" x2="80.0" y2="111.0" class="c8pd-sink" style="stroke-width:1"/>
-  <text x="72.0" y="115.5" class="c8pd-tink" style="font-size:13px" text-anchor="end">0</text>
-  <line x1="75.0" y1="74.3" x2="80.0" y2="74.3" class="c8pd-sink" style="stroke-width:1"/>
-  <text x="72.0" y="78.8" class="c8pd-tink" style="font-size:13px" text-anchor="end">0.5</text>
-  <line x1="75.0" y1="37.7" x2="80.0" y2="37.7" class="c8pd-sink" style="stroke-width:1"/>
-  <text x="72.0" y="42.2" class="c8pd-tink" style="font-size:13px" text-anchor="end">1</text>
-  <line x1="80.0" y1="111.0" x2="680.0" y2="111.0" class="c8pd-sline" style="stroke-width:0.8"/>
-  <line x1="140.0" y1="30.0" x2="140.0" y2="144.0" class="c8pd-sviolet" style="stroke-width:1.1;stroke-dasharray:4 4"/>
-  <polyline points="80.0,111.0 83.0,111.0 86.0,111.0 89.0,111.0 92.0,111.0 95.0,111.0 98.0,111.0 101.0,111.0 104.0,111.0 107.0,110.9 110.0,110.7 113.0,110.2 116.0,108.9 119.0,106.2 122.0,101.1 125.0,92.7 128.0,80.9 131.0,66.5 134.0,52.3 137.0,41.6 140.0,37.7 143.0,41.6 146.0,52.3 149.0,66.5 152.0,80.9 155.0,92.7 158.0,101.1 161.0,106.2 164.0,108.9 167.0,110.2 170.0,110.7 173.0,110.9 176.0,111.0 179.0,111.0 182.0,111.0 185.0,111.0 188.0,111.0 191.0,111.0 194.0,111.0 197.0,111.0 200.0,111.0 203.0,111.0 206.0,111.0 209.0,111.0 212.0,111.0 215.0,111.0 218.0,111.0 221.0,111.0 224.0,111.0 227.0,111.0 230.0,111.0 233.0,111.0 236.0,111.0 239.0,111.0 242.0,111.0 245.0,111.0 248.0,111.0 251.0,111.0 254.0,111.0 257.0,111.0 260.0,111.0 263.0,111.0 266.0,111.0 269.0,111.0 272.0,111.0 275.0,111.0 278.0,111.0 281.0,111.0 284.0,111.0 287.0,111.0 290.0,111.0 293.0,111.0 296.0,111.0 299.0,111.0 302.0,111.0 305.0,111.0 308.0,111.0 311.0,111.0 314.0,111.0 317.0,111.0 320.0,111.0 323.0,111.0 326.0,111.0 329.0,111.0 332.0,111.0 335.0,111.0 338.0,111.0 341.0,111.0 344.0,111.0 347.0,111.0 350.0,111.0 353.0,111.0 356.0,111.0 359.0,111.0 362.0,111.0 365.0,111.0 368.0,111.0 371.0,111.0 374.0,111.0 377.0,111.0 380.0,111.0 383.0,111.0 386.0,111.0 389.0,111.0 392.0,111.0 395.0,111.0 398.0,111.0 401.0,111.0 404.0,111.0 407.0,111.0 410.0,111.0 413.0,111.0 416.0,111.0 419.0,111.0 422.0,111.0 425.0,111.0 428.0,111.0 431.0,111.0 434.0,111.0 437.0,111.0 440.0,111.0 443.0,111.0 446.0,111.0 449.0,111.0 452.0,111.0 455.0,111.0 458.0,111.0 461.0,111.0 464.0,111.0 467.0,111.0 470.0,111.0 473.0,111.0 476.0,111.0 479.0,111.0 482.0,111.0 485.0,111.0 488.0,111.0 491.0,111.0 494.0,111.0 497.0,111.0 500.0,111.0 503.0,111.0 506.0,111.0 509.0,111.0 512.0,111.0 515.0,111.0 518.0,111.0 521.0,111.0 524.0,111.0 527.0,111.0 530.0,111.0 533.0,111.0 536.0,111.0 539.0,111.0 542.0,111.0 545.0,111.0 548.0,111.0 551.0,111.0 554.0,111.0 557.0,111.0 560.0,111.0 563.0,111.0 566.0,111.0 569.0,111.0 572.0,111.0 575.0,111.0 578.0,111.0 581.0,111.0 584.0,111.0 587.0,111.0 590.0,111.0 593.0,111.0 596.0,111.0 599.0,111.0 602.0,111.0 605.0,111.0 608.0,111.0 611.0,111.0 614.0,111.0 617.0,111.0 620.0,111.0 623.0,111.0 626.0,111.0 629.0,111.0 632.0,111.0 635.0,111.0 638.0,111.0 641.0,111.0 644.0,111.0 647.0,111.0 650.0,111.0 653.0,111.0 656.0,111.0 659.0,111.0 662.0,111.0 665.0,111.0 668.0,111.0 671.0,111.0 674.0,111.0 677.0,111.0 680.0,111.0 683.0,111.0" class="c8pd-sblue" style="stroke-width:1.6;stroke-linejoin:round"/>
+  <line x1="80.0" y1="134.0" x2="680.0" y2="134.0" class="c8pd-sink" style="stroke-width:1.3"/>
+  <line x1="80.0" y1="34.0" x2="80.0" y2="134.0" class="c8pd-sink" style="stroke-width:1.3"/>
+  <line x1="80.0" y1="134.0" x2="80.0" y2="139.0" class="c8pd-sink" style="stroke-width:1"/>
+  <line x1="140.0" y1="134.0" x2="140.0" y2="139.0" class="c8pd-sink" style="stroke-width:1"/>
+  <line x1="200.0" y1="134.0" x2="200.0" y2="139.0" class="c8pd-sink" style="stroke-width:1"/>
+  <line x1="260.0" y1="134.0" x2="260.0" y2="139.0" class="c8pd-sink" style="stroke-width:1"/>
+  <line x1="320.0" y1="134.0" x2="320.0" y2="139.0" class="c8pd-sink" style="stroke-width:1"/>
+  <line x1="380.0" y1="134.0" x2="380.0" y2="139.0" class="c8pd-sink" style="stroke-width:1"/>
+  <line x1="440.0" y1="134.0" x2="440.0" y2="139.0" class="c8pd-sink" style="stroke-width:1"/>
+  <line x1="500.0" y1="134.0" x2="500.0" y2="139.0" class="c8pd-sink" style="stroke-width:1"/>
+  <line x1="560.0" y1="134.0" x2="560.0" y2="139.0" class="c8pd-sink" style="stroke-width:1"/>
+  <line x1="620.0" y1="134.0" x2="620.0" y2="139.0" class="c8pd-sink" style="stroke-width:1"/>
+  <line x1="680.0" y1="134.0" x2="680.0" y2="139.0" class="c8pd-sink" style="stroke-width:1"/>
+  <line x1="75.0" y1="104.0" x2="80.0" y2="104.0" class="c8pd-sink" style="stroke-width:1"/>
+  <text x="72.0" y="108.5" class="c8pd-tink" style="font-size:13px" text-anchor="end">0</text>
+  <line x1="75.0" y1="70.7" x2="80.0" y2="70.7" class="c8pd-sink" style="stroke-width:1"/>
+  <text x="72.0" y="75.2" class="c8pd-tink" style="font-size:13px" text-anchor="end">0.5</text>
+  <line x1="75.0" y1="37.3" x2="80.0" y2="37.3" class="c8pd-sink" style="stroke-width:1"/>
+  <text x="72.0" y="41.8" class="c8pd-tink" style="font-size:13px" text-anchor="end">1</text>
+  <line x1="80.0" y1="104.0" x2="680.0" y2="104.0" class="c8pd-sline" style="stroke-width:0.8"/>
+  <line x1="140.0" y1="30.0" x2="140.0" y2="134.0" class="c8pd-sviolet" style="stroke-width:1.1;stroke-dasharray:4 4"/>
+  <polyline points="80.0,104.0 83.0,104.0 86.0,104.0 89.0,104.0 92.0,104.0 95.0,104.0 98.0,104.0 101.0,104.0 104.0,104.0 107.0,103.9 110.0,103.7 113.0,103.3 116.0,102.1 119.0,99.6 122.0,95.0 125.0,87.4 128.0,76.6 131.0,63.6 134.0,50.6 137.0,40.9 140.0,37.3 143.0,40.9 146.0,50.6 149.0,63.6 152.0,76.6 155.0,87.4 158.0,95.0 161.0,99.6 164.0,102.1 167.0,103.3 170.0,103.7 173.0,103.9 176.0,104.0 179.0,104.0 182.0,104.0 185.0,104.0 188.0,104.0 191.0,104.0 194.0,104.0 197.0,104.0 200.0,104.0 203.0,104.0 206.0,104.0 209.0,104.0 212.0,104.0 215.0,104.0 218.0,104.0 221.0,104.0 224.0,104.0 227.0,104.0 230.0,104.0 233.0,104.0 236.0,104.0 239.0,104.0 242.0,104.0 245.0,104.0 248.0,104.0 251.0,104.0 254.0,104.0 257.0,104.0 260.0,104.0 263.0,104.0 266.0,104.0 269.0,104.0 272.0,104.0 275.0,104.0 278.0,104.0 281.0,104.0 284.0,104.0 287.0,104.0 290.0,104.0 293.0,104.0 296.0,104.0 299.0,104.0 302.0,104.0 305.0,104.0 308.0,104.0 311.0,104.0 314.0,104.0 317.0,104.0 320.0,104.0 323.0,104.0 326.0,104.0 329.0,104.0 332.0,104.0 335.0,104.0 338.0,104.0 341.0,104.0 344.0,104.0 347.0,104.0 350.0,104.0 353.0,104.0 356.0,104.0 359.0,104.0 362.0,104.0 365.0,104.0 368.0,104.0 371.0,104.0 374.0,104.0 377.0,104.0 380.0,104.0 383.0,104.0 386.0,104.0 389.0,104.0 392.0,104.0 395.0,104.0 398.0,104.0 401.0,104.0 404.0,104.0 407.0,104.0 410.0,104.0 413.0,104.0 416.0,104.0 419.0,104.0 422.0,104.0 425.0,104.0 428.0,104.0 431.0,104.0 434.0,104.0 437.0,104.0 440.0,104.0 443.0,104.0 446.0,104.0 449.0,104.0 452.0,104.0 455.0,104.0 458.0,104.0 461.0,104.0 464.0,104.0 467.0,104.0 470.0,104.0 473.0,104.0 476.0,104.0 479.0,104.0 482.0,104.0 485.0,104.0 488.0,104.0 491.0,104.0 494.0,104.0 497.0,104.0 500.0,104.0 503.0,104.0 506.0,104.0 509.0,104.0 512.0,104.0 515.0,104.0 518.0,104.0 521.0,104.0 524.0,104.0 527.0,104.0 530.0,104.0 533.0,104.0 536.0,104.0 539.0,104.0 542.0,104.0 545.0,104.0 548.0,104.0 551.0,104.0 554.0,104.0 557.0,104.0 560.0,104.0 563.0,104.0 566.0,104.0 569.0,104.0 572.0,104.0 575.0,104.0 578.0,104.0 581.0,104.0 584.0,104.0 587.0,104.0 590.0,104.0 593.0,104.0 596.0,104.0 599.0,104.0 602.0,104.0 605.0,104.0 608.0,104.0 611.0,104.0 614.0,104.0 617.0,104.0 620.0,104.0 623.0,104.0 626.0,104.0 629.0,104.0 632.0,104.0 635.0,104.0 638.0,104.0 641.0,104.0 644.0,104.0 647.0,104.0 650.0,104.0 653.0,104.0 656.0,104.0 659.0,104.0 662.0,104.0 665.0,104.0 668.0,104.0 671.0,104.0 674.0,104.0 677.0,104.0 680.0,104.0 683.0,104.0" class="c8pd-sblue" style="stroke-width:1.6;stroke-linejoin:round"/>
   <text x="80.0" y="24.0" class="c8pd-tink c8pd-b" style="font-size:14px" text-anchor="start">t = 0</text>
-  <text x="145.0" y="42.0" class="c8pd-tviolet c8pd-halo" style="font-size:12px" text-anchor="start">j = 20</text>
-  <text x="40.0" y="94.0" class="c8pd-tink c8pd-it" style="font-size:14px" text-anchor="middle">y</text>
-  <line x1="80.0" y1="294.0" x2="680.0" y2="294.0" class="c8pd-sink" style="stroke-width:1.3"/>
-  <line x1="80.0" y1="184.0" x2="80.0" y2="294.0" class="c8pd-sink" style="stroke-width:1.3"/>
-  <line x1="80.0" y1="294.0" x2="80.0" y2="299.0" class="c8pd-sink" style="stroke-width:1"/>
-  <line x1="140.0" y1="294.0" x2="140.0" y2="299.0" class="c8pd-sink" style="stroke-width:1"/>
-  <line x1="200.0" y1="294.0" x2="200.0" y2="299.0" class="c8pd-sink" style="stroke-width:1"/>
-  <line x1="260.0" y1="294.0" x2="260.0" y2="299.0" class="c8pd-sink" style="stroke-width:1"/>
-  <line x1="320.0" y1="294.0" x2="320.0" y2="299.0" class="c8pd-sink" style="stroke-width:1"/>
-  <line x1="380.0" y1="294.0" x2="380.0" y2="299.0" class="c8pd-sink" style="stroke-width:1"/>
-  <line x1="440.0" y1="294.0" x2="440.0" y2="299.0" class="c8pd-sink" style="stroke-width:1"/>
-  <line x1="500.0" y1="294.0" x2="500.0" y2="299.0" class="c8pd-sink" style="stroke-width:1"/>
-  <line x1="560.0" y1="294.0" x2="560.0" y2="299.0" class="c8pd-sink" style="stroke-width:1"/>
-  <line x1="620.0" y1="294.0" x2="620.0" y2="299.0" class="c8pd-sink" style="stroke-width:1"/>
-  <line x1="680.0" y1="294.0" x2="680.0" y2="299.0" class="c8pd-sink" style="stroke-width:1"/>
-  <line x1="75.0" y1="261.0" x2="80.0" y2="261.0" class="c8pd-sink" style="stroke-width:1"/>
-  <text x="72.0" y="265.5" class="c8pd-tink" style="font-size:13px" text-anchor="end">0</text>
-  <line x1="75.0" y1="224.3" x2="80.0" y2="224.3" class="c8pd-sink" style="stroke-width:1"/>
-  <text x="72.0" y="228.8" class="c8pd-tink" style="font-size:13px" text-anchor="end">0.5</text>
-  <line x1="75.0" y1="187.7" x2="80.0" y2="187.7" class="c8pd-sink" style="stroke-width:1"/>
-  <text x="72.0" y="192.2" class="c8pd-tink" style="font-size:13px" text-anchor="end">1</text>
-  <line x1="80.0" y1="261.0" x2="680.0" y2="261.0" class="c8pd-sline" style="stroke-width:0.8"/>
-  <line x1="260.0" y1="180.0" x2="260.0" y2="294.0" class="c8pd-sviolet" style="stroke-width:1.1;stroke-dasharray:4 4"/>
-  <polyline points="80.0,261.0 83.0,261.0 86.0,261.0 89.0,261.0 92.0,261.0 95.0,261.0 98.0,261.0 101.0,261.0 104.0,261.0 107.0,261.0 110.0,261.0 113.0,261.0 116.0,260.9 119.0,260.8 122.0,260.7 125.0,260.7 128.0,260.9 131.0,261.2 134.0,261.4 137.0,261.5 140.0,261.4 143.0,261.3 146.0,261.1 149.0,260.9 152.0,260.9 155.0,260.8 158.0,260.8 161.0,260.9 164.0,260.9 167.0,261.0 170.0,261.0 173.0,261.0 176.0,261.0 179.0,261.0 182.0,261.0 185.0,261.0 188.0,261.0 191.0,261.0 194.0,261.0 197.0,261.0 200.0,261.0 203.0,261.0 206.0,261.0 209.0,261.0 212.0,261.0 215.0,261.0 218.0,261.0 221.0,261.0 224.0,261.0 227.0,261.0 230.0,261.2 233.0,261.3 236.0,260.8 239.0,258.2 242.0,251.9 245.0,241.0 248.0,226.2 251.0,210.3 254.0,197.1 257.0,189.7 260.0,189.8 263.0,196.6 266.0,207.9 269.0,220.7 272.0,232.8 275.0,242.7 278.0,249.9 281.0,254.7 284.0,257.7 287.0,259.3 290.0,260.2 293.0,260.7 296.0,260.9 299.0,260.9 302.0,261.0 305.0,261.0 308.0,261.0 311.0,261.0 314.0,261.0 317.0,261.0 320.0,261.0 323.0,261.0 326.0,261.0 329.0,261.0 332.0,261.0 335.0,261.0 338.0,261.0 341.0,261.0 344.0,261.0 347.0,261.0 350.0,261.0 353.0,261.0 356.0,261.0 359.0,261.0 362.0,261.0 365.0,261.0 368.0,261.0 371.0,261.0 374.0,261.0 377.0,261.0 380.0,261.0 383.0,261.0 386.0,261.0 389.0,261.0 392.0,261.0 395.0,261.0 398.0,261.0 401.0,261.0 404.0,261.0 407.0,261.0 410.0,261.0 413.0,261.0 416.0,261.0 419.0,261.0 422.0,261.0 425.0,261.0 428.0,261.0 431.0,261.0 434.0,261.0 437.0,261.0 440.0,261.0 443.0,261.0 446.0,261.0 449.0,261.0 452.0,261.0 455.0,261.0 458.0,261.0 461.0,261.0 464.0,261.0 467.0,261.0 470.0,261.0 473.0,261.0 476.0,261.0 479.0,261.0 482.0,261.0 485.0,261.0 488.0,261.0 491.0,261.0 494.0,261.0 497.0,261.0 500.0,261.0 503.0,261.0 506.0,261.0 509.0,261.0 512.0,261.0 515.0,261.0 518.0,261.0 521.0,261.0 524.0,261.0 527.0,261.0 530.0,261.0 533.0,261.0 536.0,261.0 539.0,261.0 542.0,261.0 545.0,261.0 548.0,261.0 551.0,261.0 554.0,261.0 557.0,261.0 560.0,261.0 563.0,261.0 566.0,261.0 569.0,261.0 572.0,261.0 575.0,261.0 578.0,261.0 581.0,261.0 584.0,261.0 587.0,261.0 590.0,261.0 593.0,261.0 596.0,261.0 599.0,261.0 602.0,261.0 605.0,261.0 608.0,261.0 611.0,261.0 614.0,261.0 617.0,261.0 620.0,261.0 623.0,261.0 626.0,261.0 629.0,261.0 632.0,261.0 635.0,261.0 638.0,261.0 641.0,261.0 644.0,261.0 647.0,261.0 650.0,261.0 653.0,261.0 656.0,261.0 659.0,261.0 662.0,261.0 665.0,261.0 668.0,261.0 671.0,261.0 674.0,261.0 677.0,261.0 680.0,261.0 683.0,261.0" class="c8pd-sblue" style="stroke-width:1.6;stroke-linejoin:round"/>
-  <text x="80.0" y="174.0" class="c8pd-tink c8pd-b" style="font-size:14px" text-anchor="start">t = 40/ω₀</text>
-  <text x="265.0" y="192.0" class="c8pd-tviolet c8pd-halo" style="font-size:12px" text-anchor="start">j = 60</text>
-  <text x="40.0" y="244.0" class="c8pd-tink c8pd-it" style="font-size:14px" text-anchor="middle">y</text>
-  <line x1="80.0" y1="444.0" x2="680.0" y2="444.0" class="c8pd-sink" style="stroke-width:1.3"/>
-  <line x1="80.0" y1="334.0" x2="80.0" y2="444.0" class="c8pd-sink" style="stroke-width:1.3"/>
-  <line x1="80.0" y1="444.0" x2="80.0" y2="449.0" class="c8pd-sink" style="stroke-width:1"/>
-  <text x="80.0" y="463.0" class="c8pd-tink" style="font-size:13px" text-anchor="middle">0</text>
-  <line x1="140.0" y1="444.0" x2="140.0" y2="449.0" class="c8pd-sink" style="stroke-width:1"/>
-  <text x="140.0" y="463.0" class="c8pd-tink" style="font-size:13px" text-anchor="middle">20</text>
-  <line x1="200.0" y1="444.0" x2="200.0" y2="449.0" class="c8pd-sink" style="stroke-width:1"/>
-  <text x="200.0" y="463.0" class="c8pd-tink" style="font-size:13px" text-anchor="middle">40</text>
-  <line x1="260.0" y1="444.0" x2="260.0" y2="449.0" class="c8pd-sink" style="stroke-width:1"/>
-  <text x="260.0" y="463.0" class="c8pd-tink" style="font-size:13px" text-anchor="middle">60</text>
-  <line x1="320.0" y1="444.0" x2="320.0" y2="449.0" class="c8pd-sink" style="stroke-width:1"/>
-  <text x="320.0" y="463.0" class="c8pd-tink" style="font-size:13px" text-anchor="middle">80</text>
-  <line x1="380.0" y1="444.0" x2="380.0" y2="449.0" class="c8pd-sink" style="stroke-width:1"/>
-  <text x="380.0" y="463.0" class="c8pd-tink" style="font-size:13px" text-anchor="middle">100</text>
-  <line x1="440.0" y1="444.0" x2="440.0" y2="449.0" class="c8pd-sink" style="stroke-width:1"/>
-  <text x="440.0" y="463.0" class="c8pd-tink" style="font-size:13px" text-anchor="middle">120</text>
-  <line x1="500.0" y1="444.0" x2="500.0" y2="449.0" class="c8pd-sink" style="stroke-width:1"/>
-  <text x="500.0" y="463.0" class="c8pd-tink" style="font-size:13px" text-anchor="middle">140</text>
-  <line x1="560.0" y1="444.0" x2="560.0" y2="449.0" class="c8pd-sink" style="stroke-width:1"/>
-  <text x="560.0" y="463.0" class="c8pd-tink" style="font-size:13px" text-anchor="middle">160</text>
-  <line x1="620.0" y1="444.0" x2="620.0" y2="449.0" class="c8pd-sink" style="stroke-width:1"/>
-  <text x="620.0" y="463.0" class="c8pd-tink" style="font-size:13px" text-anchor="middle">180</text>
-  <line x1="680.0" y1="444.0" x2="680.0" y2="449.0" class="c8pd-sink" style="stroke-width:1"/>
-  <text x="680.0" y="463.0" class="c8pd-tink" style="font-size:13px" text-anchor="middle">200</text>
-  <line x1="75.0" y1="411.0" x2="80.0" y2="411.0" class="c8pd-sink" style="stroke-width:1"/>
-  <text x="72.0" y="415.5" class="c8pd-tink" style="font-size:13px" text-anchor="end">0</text>
-  <line x1="75.0" y1="374.3" x2="80.0" y2="374.3" class="c8pd-sink" style="stroke-width:1"/>
-  <text x="72.0" y="378.8" class="c8pd-tink" style="font-size:13px" text-anchor="end">0.5</text>
-  <line x1="75.0" y1="337.7" x2="80.0" y2="337.7" class="c8pd-sink" style="stroke-width:1"/>
-  <text x="72.0" y="342.2" class="c8pd-tink" style="font-size:13px" text-anchor="end">1</text>
-  <line x1="80.0" y1="411.0" x2="680.0" y2="411.0" class="c8pd-sline" style="stroke-width:0.8"/>
-  <line x1="380.0" y1="330.0" x2="380.0" y2="444.0" class="c8pd-sviolet" style="stroke-width:1.1;stroke-dasharray:4 4"/>
-  <polyline points="80.0,411.0 83.0,411.0 86.0,411.0 89.0,411.0 92.0,411.0 95.0,411.0 98.0,411.0 101.0,411.0 104.0,411.0 107.0,411.0 110.0,411.0 113.0,411.0 116.0,411.0 119.0,411.0 122.0,411.0 125.0,411.0 128.0,411.0 131.0,411.0 134.0,411.0 137.0,411.0 140.0,411.0 143.0,411.0 146.0,411.0 149.0,411.0 152.0,411.0 155.0,411.0 158.0,411.0 161.0,411.0 164.0,411.0 167.0,411.0 170.0,411.0 173.0,411.0 176.0,411.0 179.0,411.0 182.0,411.0 185.0,411.0 188.0,411.0 191.0,411.0 194.0,411.0 197.0,411.0 200.0,411.0 203.0,411.0 206.0,411.0 209.0,411.0 212.0,411.0 215.0,411.0 218.0,411.0 221.0,411.0 224.0,411.1 227.0,411.1 230.0,411.0 233.0,410.9 236.0,410.7 239.0,410.6 242.0,410.7 245.0,410.9 248.0,411.1 251.0,411.3 254.0,411.4 257.0,411.4 260.0,411.3 263.0,411.2 266.0,411.0 269.0,410.9 272.0,410.9 275.0,410.9 278.0,410.9 281.0,410.9 284.0,410.9 287.0,411.0 290.0,411.0 293.0,411.0 296.0,411.0 299.0,411.0 302.0,411.0 305.0,411.0 308.0,411.0 311.0,411.0 314.0,411.0 317.0,411.0 320.0,411.0 323.0,411.0 326.0,411.0 329.0,411.0 332.0,411.1 335.0,411.2 338.0,411.0 341.0,410.6 344.0,410.4 347.0,410.9 350.0,412.5 353.0,414.2 356.0,414.3 359.0,410.2 362.0,400.7 365.0,386.4 368.0,369.8 371.0,354.6 374.0,344.2 377.0,340.3 380.0,343.1 383.0,351.0 386.0,361.8 389.0,373.4 392.0,384.0 395.0,392.7 398.0,399.3 401.0,403.9 404.0,406.9 407.0,408.7 410.0,409.8 413.0,410.4 416.0,410.7 419.0,410.9 422.0,410.9 425.0,411.0 428.0,411.0 431.0,411.0 434.0,411.0 437.0,411.0 440.0,411.0 443.0,411.0 446.0,411.0 449.0,411.0 452.0,411.0 455.0,411.0 458.0,411.0 461.0,411.0 464.0,411.0 467.0,411.0 470.0,411.0 473.0,411.0 476.0,411.0 479.0,411.0 482.0,411.0 485.0,411.0 488.0,411.0 491.0,411.0 494.0,411.0 497.0,411.0 500.0,411.0 503.0,411.0 506.0,411.0 509.0,411.0 512.0,411.0 515.0,411.0 518.0,411.0 521.0,411.0 524.0,411.0 527.0,411.0 530.0,411.0 533.0,411.0 536.0,411.0 539.0,411.0 542.0,411.0 545.0,411.0 548.0,411.0 551.0,411.0 554.0,411.0 557.0,411.0 560.0,411.0 563.0,411.0 566.0,411.0 569.0,411.0 572.0,411.0 575.0,411.0 578.0,411.0 581.0,411.0 584.0,411.0 587.0,411.0 590.0,411.0 593.0,411.0 596.0,411.0 599.0,411.0 602.0,411.0 605.0,411.0 608.0,411.0 611.0,411.0 614.0,411.0 617.0,411.0 620.0,411.0 623.0,411.0 626.0,411.0 629.0,411.0 632.0,411.0 635.0,411.0 638.0,411.0 641.0,411.0 644.0,411.0 647.0,411.0 650.0,411.0 653.0,411.0 656.0,411.0 659.0,411.0 662.0,411.0 665.0,411.0 668.0,411.0 671.0,411.0 674.0,411.0 677.0,411.0 680.0,411.0 683.0,411.0" class="c8pd-sblue" style="stroke-width:1.6;stroke-linejoin:round"/>
-  <text x="80.0" y="324.0" class="c8pd-tink c8pd-b" style="font-size:14px" text-anchor="start">t = 80/ω₀</text>
-  <text x="385.0" y="342.0" class="c8pd-tviolet c8pd-halo" style="font-size:12px" text-anchor="start">j = 100</text>
-  <text x="40.0" y="394.0" class="c8pd-tink c8pd-it" style="font-size:14px" text-anchor="middle">y</text>
-  <text x="230.0" y="374.3" class="c8pd-tred c8pd-halo" style="font-size:13px" text-anchor="middle">짧은 파장의 잔물결이 뒤에 끌린다</text>
-  <line x1="266.0" y1="383.1" x2="341.2" y2="404.9" class="c8pd-sred" style="stroke-width:1.2"/>
-  <polygon points="347.0,406.6 339.4,407.5 341.1,401.8" class="c8pd-fred"/>
-  <text x="380.0" y="494.0" class="c8pd-tink" style="font-size:14px" text-anchor="middle">구슬 번호 j</text>
+  <text x="145.0" y="42.0" class="c8pd-tviolet c8pd-halo" style="font-size:13px" text-anchor="start">j = 20</text>
+  <text x="40.0" y="89.0" class="c8pd-tink c8pd-it" style="font-size:14px" text-anchor="middle">y</text>
+  <line x1="80.0" y1="274.0" x2="680.0" y2="274.0" class="c8pd-sink" style="stroke-width:1.3"/>
+  <line x1="80.0" y1="174.0" x2="80.0" y2="274.0" class="c8pd-sink" style="stroke-width:1.3"/>
+  <line x1="80.0" y1="274.0" x2="80.0" y2="279.0" class="c8pd-sink" style="stroke-width:1"/>
+  <line x1="140.0" y1="274.0" x2="140.0" y2="279.0" class="c8pd-sink" style="stroke-width:1"/>
+  <line x1="200.0" y1="274.0" x2="200.0" y2="279.0" class="c8pd-sink" style="stroke-width:1"/>
+  <line x1="260.0" y1="274.0" x2="260.0" y2="279.0" class="c8pd-sink" style="stroke-width:1"/>
+  <line x1="320.0" y1="274.0" x2="320.0" y2="279.0" class="c8pd-sink" style="stroke-width:1"/>
+  <line x1="380.0" y1="274.0" x2="380.0" y2="279.0" class="c8pd-sink" style="stroke-width:1"/>
+  <line x1="440.0" y1="274.0" x2="440.0" y2="279.0" class="c8pd-sink" style="stroke-width:1"/>
+  <line x1="500.0" y1="274.0" x2="500.0" y2="279.0" class="c8pd-sink" style="stroke-width:1"/>
+  <line x1="560.0" y1="274.0" x2="560.0" y2="279.0" class="c8pd-sink" style="stroke-width:1"/>
+  <line x1="620.0" y1="274.0" x2="620.0" y2="279.0" class="c8pd-sink" style="stroke-width:1"/>
+  <line x1="680.0" y1="274.0" x2="680.0" y2="279.0" class="c8pd-sink" style="stroke-width:1"/>
+  <line x1="75.0" y1="244.0" x2="80.0" y2="244.0" class="c8pd-sink" style="stroke-width:1"/>
+  <text x="72.0" y="248.5" class="c8pd-tink" style="font-size:13px" text-anchor="end">0</text>
+  <line x1="75.0" y1="210.7" x2="80.0" y2="210.7" class="c8pd-sink" style="stroke-width:1"/>
+  <text x="72.0" y="215.2" class="c8pd-tink" style="font-size:13px" text-anchor="end">0.5</text>
+  <line x1="75.0" y1="177.3" x2="80.0" y2="177.3" class="c8pd-sink" style="stroke-width:1"/>
+  <text x="72.0" y="181.8" class="c8pd-tink" style="font-size:13px" text-anchor="end">1</text>
+  <line x1="80.0" y1="244.0" x2="680.0" y2="244.0" class="c8pd-sline" style="stroke-width:0.8"/>
+  <line x1="260.0" y1="170.0" x2="260.0" y2="274.0" class="c8pd-sviolet" style="stroke-width:1.1;stroke-dasharray:4 4"/>
+  <polyline points="80.0,244.0 83.0,244.0 86.0,244.0 89.0,244.0 92.0,244.0 95.0,244.0 98.0,244.0 101.0,244.0 104.0,244.0 107.0,244.0 110.0,244.0 113.0,244.0 116.0,243.9 119.0,243.8 122.0,243.7 125.0,243.8 128.0,243.9 131.0,244.2 134.0,244.3 137.0,244.4 140.0,244.4 143.0,244.3 146.0,244.1 149.0,243.9 152.0,243.9 155.0,243.8 158.0,243.9 161.0,243.9 164.0,243.9 167.0,244.0 170.0,244.0 173.0,244.0 176.0,244.0 179.0,244.0 182.0,244.0 185.0,244.0 188.0,244.0 191.0,244.0 194.0,244.0 197.0,244.0 200.0,244.0 203.0,244.0 206.0,244.0 209.0,244.0 212.0,244.0 215.0,244.0 218.0,244.0 221.0,244.0 224.0,244.0 227.0,244.0 230.0,244.2 233.0,244.3 236.0,243.8 239.0,241.4 242.0,235.7 245.0,225.8 248.0,212.4 251.0,197.9 254.0,185.9 257.0,179.2 260.0,179.3 263.0,185.5 266.0,195.7 269.0,207.4 272.0,218.4 275.0,227.3 278.0,233.9 281.0,238.3 284.0,241.0 287.0,242.5 290.0,243.3 293.0,243.7 296.0,243.9 299.0,243.9 302.0,244.0 305.0,244.0 308.0,244.0 311.0,244.0 314.0,244.0 317.0,244.0 320.0,244.0 323.0,244.0 326.0,244.0 329.0,244.0 332.0,244.0 335.0,244.0 338.0,244.0 341.0,244.0 344.0,244.0 347.0,244.0 350.0,244.0 353.0,244.0 356.0,244.0 359.0,244.0 362.0,244.0 365.0,244.0 368.0,244.0 371.0,244.0 374.0,244.0 377.0,244.0 380.0,244.0 383.0,244.0 386.0,244.0 389.0,244.0 392.0,244.0 395.0,244.0 398.0,244.0 401.0,244.0 404.0,244.0 407.0,244.0 410.0,244.0 413.0,244.0 416.0,244.0 419.0,244.0 422.0,244.0 425.0,244.0 428.0,244.0 431.0,244.0 434.0,244.0 437.0,244.0 440.0,244.0 443.0,244.0 446.0,244.0 449.0,244.0 452.0,244.0 455.0,244.0 458.0,244.0 461.0,244.0 464.0,244.0 467.0,244.0 470.0,244.0 473.0,244.0 476.0,244.0 479.0,244.0 482.0,244.0 485.0,244.0 488.0,244.0 491.0,244.0 494.0,244.0 497.0,244.0 500.0,244.0 503.0,244.0 506.0,244.0 509.0,244.0 512.0,244.0 515.0,244.0 518.0,244.0 521.0,244.0 524.0,244.0 527.0,244.0 530.0,244.0 533.0,244.0 536.0,244.0 539.0,244.0 542.0,244.0 545.0,244.0 548.0,244.0 551.0,244.0 554.0,244.0 557.0,244.0 560.0,244.0 563.0,244.0 566.0,244.0 569.0,244.0 572.0,244.0 575.0,244.0 578.0,244.0 581.0,244.0 584.0,244.0 587.0,244.0 590.0,244.0 593.0,244.0 596.0,244.0 599.0,244.0 602.0,244.0 605.0,244.0 608.0,244.0 611.0,244.0 614.0,244.0 617.0,244.0 620.0,244.0 623.0,244.0 626.0,244.0 629.0,244.0 632.0,244.0 635.0,244.0 638.0,244.0 641.0,244.0 644.0,244.0 647.0,244.0 650.0,244.0 653.0,244.0 656.0,244.0 659.0,244.0 662.0,244.0 665.0,244.0 668.0,244.0 671.0,244.0 674.0,244.0 677.0,244.0 680.0,244.0 683.0,244.0" class="c8pd-sblue" style="stroke-width:1.6;stroke-linejoin:round"/>
+  <text x="80.0" y="164.0" class="c8pd-tink c8pd-b" style="font-size:14px" text-anchor="start">t = 40/ω₀</text>
+  <text x="265.0" y="182.0" class="c8pd-tviolet c8pd-halo" style="font-size:13px" text-anchor="start">j = 60</text>
+  <text x="40.0" y="229.0" class="c8pd-tink c8pd-it" style="font-size:14px" text-anchor="middle">y</text>
+  <line x1="80.0" y1="414.0" x2="680.0" y2="414.0" class="c8pd-sink" style="stroke-width:1.3"/>
+  <line x1="80.0" y1="314.0" x2="80.0" y2="414.0" class="c8pd-sink" style="stroke-width:1.3"/>
+  <line x1="80.0" y1="414.0" x2="80.0" y2="419.0" class="c8pd-sink" style="stroke-width:1"/>
+  <text x="80.0" y="433.0" class="c8pd-tink" style="font-size:13px" text-anchor="middle">0</text>
+  <line x1="140.0" y1="414.0" x2="140.0" y2="419.0" class="c8pd-sink" style="stroke-width:1"/>
+  <text x="140.0" y="433.0" class="c8pd-tink" style="font-size:13px" text-anchor="middle">20</text>
+  <line x1="200.0" y1="414.0" x2="200.0" y2="419.0" class="c8pd-sink" style="stroke-width:1"/>
+  <text x="200.0" y="433.0" class="c8pd-tink" style="font-size:13px" text-anchor="middle">40</text>
+  <line x1="260.0" y1="414.0" x2="260.0" y2="419.0" class="c8pd-sink" style="stroke-width:1"/>
+  <text x="260.0" y="433.0" class="c8pd-tink" style="font-size:13px" text-anchor="middle">60</text>
+  <line x1="320.0" y1="414.0" x2="320.0" y2="419.0" class="c8pd-sink" style="stroke-width:1"/>
+  <text x="320.0" y="433.0" class="c8pd-tink" style="font-size:13px" text-anchor="middle">80</text>
+  <line x1="380.0" y1="414.0" x2="380.0" y2="419.0" class="c8pd-sink" style="stroke-width:1"/>
+  <text x="380.0" y="433.0" class="c8pd-tink" style="font-size:13px" text-anchor="middle">100</text>
+  <line x1="440.0" y1="414.0" x2="440.0" y2="419.0" class="c8pd-sink" style="stroke-width:1"/>
+  <text x="440.0" y="433.0" class="c8pd-tink" style="font-size:13px" text-anchor="middle">120</text>
+  <line x1="500.0" y1="414.0" x2="500.0" y2="419.0" class="c8pd-sink" style="stroke-width:1"/>
+  <text x="500.0" y="433.0" class="c8pd-tink" style="font-size:13px" text-anchor="middle">140</text>
+  <line x1="560.0" y1="414.0" x2="560.0" y2="419.0" class="c8pd-sink" style="stroke-width:1"/>
+  <text x="560.0" y="433.0" class="c8pd-tink" style="font-size:13px" text-anchor="middle">160</text>
+  <line x1="620.0" y1="414.0" x2="620.0" y2="419.0" class="c8pd-sink" style="stroke-width:1"/>
+  <text x="620.0" y="433.0" class="c8pd-tink" style="font-size:13px" text-anchor="middle">180</text>
+  <line x1="680.0" y1="414.0" x2="680.0" y2="419.0" class="c8pd-sink" style="stroke-width:1"/>
+  <text x="680.0" y="433.0" class="c8pd-tink" style="font-size:13px" text-anchor="middle">200</text>
+  <line x1="75.0" y1="384.0" x2="80.0" y2="384.0" class="c8pd-sink" style="stroke-width:1"/>
+  <text x="72.0" y="388.5" class="c8pd-tink" style="font-size:13px" text-anchor="end">0</text>
+  <line x1="75.0" y1="350.7" x2="80.0" y2="350.7" class="c8pd-sink" style="stroke-width:1"/>
+  <text x="72.0" y="355.2" class="c8pd-tink" style="font-size:13px" text-anchor="end">0.5</text>
+  <line x1="75.0" y1="317.3" x2="80.0" y2="317.3" class="c8pd-sink" style="stroke-width:1"/>
+  <text x="72.0" y="321.8" class="c8pd-tink" style="font-size:13px" text-anchor="end">1</text>
+  <line x1="80.0" y1="384.0" x2="680.0" y2="384.0" class="c8pd-sline" style="stroke-width:0.8"/>
+  <line x1="380.0" y1="310.0" x2="380.0" y2="414.0" class="c8pd-sviolet" style="stroke-width:1.1;stroke-dasharray:4 4"/>
+  <polyline points="80.0,384.0 83.0,384.0 86.0,384.0 89.0,384.0 92.0,384.0 95.0,384.0 98.0,384.0 101.0,384.0 104.0,384.0 107.0,384.0 110.0,384.0 113.0,384.0 116.0,384.0 119.0,384.0 122.0,384.0 125.0,384.0 128.0,384.0 131.0,384.0 134.0,384.0 137.0,384.0 140.0,384.0 143.0,384.0 146.0,384.0 149.0,384.0 152.0,384.0 155.0,384.0 158.0,384.0 161.0,384.0 164.0,384.0 167.0,384.0 170.0,384.0 173.0,384.0 176.0,384.0 179.0,384.0 182.0,384.0 185.0,384.0 188.0,384.0 191.0,384.0 194.0,384.0 197.0,384.0 200.0,384.0 203.0,384.0 206.0,384.0 209.0,384.0 212.0,384.0 215.0,384.0 218.0,384.0 221.0,384.0 224.0,384.0 227.0,384.1 230.0,384.0 233.0,383.9 236.0,383.8 239.0,383.7 242.0,383.7 245.0,383.9 248.0,384.1 251.0,384.3 254.0,384.4 257.0,384.4 260.0,384.3 263.0,384.2 266.0,384.0 269.0,383.9 272.0,383.9 275.0,383.9 278.0,383.9 281.0,383.9 284.0,383.9 287.0,384.0 290.0,384.0 293.0,384.0 296.0,384.0 299.0,384.0 302.0,384.0 305.0,384.0 308.0,384.0 311.0,384.0 314.0,384.0 317.0,384.0 320.0,384.0 323.0,384.0 326.0,384.0 329.0,384.0 332.0,384.1 335.0,384.1 338.0,384.0 341.0,383.6 344.0,383.4 347.0,383.9 350.0,385.3 353.0,387.0 356.0,387.0 359.0,383.3 362.0,374.6 365.0,361.6 368.0,346.5 371.0,332.7 374.0,323.3 377.0,319.7 380.0,322.3 383.0,329.5 386.0,339.3 389.0,349.8 392.0,359.4 395.0,367.4 398.0,373.3 401.0,377.5 404.0,380.2 407.0,381.9 410.0,382.9 413.0,383.4 416.0,383.7 419.0,383.9 422.0,383.9 425.0,384.0 428.0,384.0 431.0,384.0 434.0,384.0 437.0,384.0 440.0,384.0 443.0,384.0 446.0,384.0 449.0,384.0 452.0,384.0 455.0,384.0 458.0,384.0 461.0,384.0 464.0,384.0 467.0,384.0 470.0,384.0 473.0,384.0 476.0,384.0 479.0,384.0 482.0,384.0 485.0,384.0 488.0,384.0 491.0,384.0 494.0,384.0 497.0,384.0 500.0,384.0 503.0,384.0 506.0,384.0 509.0,384.0 512.0,384.0 515.0,384.0 518.0,384.0 521.0,384.0 524.0,384.0 527.0,384.0 530.0,384.0 533.0,384.0 536.0,384.0 539.0,384.0 542.0,384.0 545.0,384.0 548.0,384.0 551.0,384.0 554.0,384.0 557.0,384.0 560.0,384.0 563.0,384.0 566.0,384.0 569.0,384.0 572.0,384.0 575.0,384.0 578.0,384.0 581.0,384.0 584.0,384.0 587.0,384.0 590.0,384.0 593.0,384.0 596.0,384.0 599.0,384.0 602.0,384.0 605.0,384.0 608.0,384.0 611.0,384.0 614.0,384.0 617.0,384.0 620.0,384.0 623.0,384.0 626.0,384.0 629.0,384.0 632.0,384.0 635.0,384.0 638.0,384.0 641.0,384.0 644.0,384.0 647.0,384.0 650.0,384.0 653.0,384.0 656.0,384.0 659.0,384.0 662.0,384.0 665.0,384.0 668.0,384.0 671.0,384.0 674.0,384.0 677.0,384.0 680.0,384.0 683.0,384.0" class="c8pd-sblue" style="stroke-width:1.6;stroke-linejoin:round"/>
+  <text x="80.0" y="304.0" class="c8pd-tink c8pd-b" style="font-size:14px" text-anchor="start">t = 80/ω₀</text>
+  <text x="385.0" y="322.0" class="c8pd-tviolet c8pd-halo" style="font-size:13px" text-anchor="start">j = 100</text>
+  <text x="40.0" y="369.0" class="c8pd-tink c8pd-it" style="font-size:14px" text-anchor="middle">y</text>
+  <rect x="260.0" y="370.7" width="150.0" height="26.7" rx="3" class="c8pd-fsamber" style="stroke:var(--fig-amber);stroke-width:1.2"/>
+  <line x1="80.0" y1="610.0" x2="680.0" y2="610.0" class="c8pd-sink" style="stroke-width:1.3"/>
+  <line x1="80.0" y1="500.0" x2="80.0" y2="610.0" class="c8pd-sink" style="stroke-width:1.3"/>
+  <line x1="80.0" y1="610.0" x2="80.0" y2="615.0" class="c8pd-sink" style="stroke-width:1"/>
+  <text x="80.0" y="629.0" class="c8pd-tink" style="font-size:13px" text-anchor="middle">60</text>
+  <line x1="200.0" y1="610.0" x2="200.0" y2="615.0" class="c8pd-sink" style="stroke-width:1"/>
+  <text x="200.0" y="629.0" class="c8pd-tink" style="font-size:13px" text-anchor="middle">70</text>
+  <line x1="320.0" y1="610.0" x2="320.0" y2="615.0" class="c8pd-sink" style="stroke-width:1"/>
+  <text x="320.0" y="629.0" class="c8pd-tink" style="font-size:13px" text-anchor="middle">80</text>
+  <line x1="440.0" y1="610.0" x2="440.0" y2="615.0" class="c8pd-sink" style="stroke-width:1"/>
+  <text x="440.0" y="629.0" class="c8pd-tink" style="font-size:13px" text-anchor="middle">90</text>
+  <line x1="560.0" y1="610.0" x2="560.0" y2="615.0" class="c8pd-sink" style="stroke-width:1"/>
+  <text x="560.0" y="629.0" class="c8pd-tink" style="font-size:13px" text-anchor="middle">100</text>
+  <line x1="680.0" y1="610.0" x2="680.0" y2="615.0" class="c8pd-sink" style="stroke-width:1"/>
+  <text x="680.0" y="629.0" class="c8pd-tink" style="font-size:13px" text-anchor="middle">110</text>
+  <line x1="75.0" y1="607.4" x2="80.0" y2="607.4" class="c8pd-sink" style="stroke-width:1"/>
+  <text x="72.0" y="611.9" class="c8pd-tink" style="font-size:13px" text-anchor="end">−0.1</text>
+  <line x1="75.0" y1="555.0" x2="80.0" y2="555.0" class="c8pd-sink" style="stroke-width:1"/>
+  <text x="72.0" y="559.5" class="c8pd-tink" style="font-size:13px" text-anchor="end">0</text>
+  <line x1="75.0" y1="502.6" x2="80.0" y2="502.6" class="c8pd-sink" style="stroke-width:1"/>
+  <text x="72.0" y="507.1" class="c8pd-tink" style="font-size:13px" text-anchor="end">0.1</text>
+  <line x1="80.0" y1="555.0" x2="680.0" y2="555.0" class="c8pd-sline" style="stroke-width:0.8"/>
+  <polyline points="80.0,557.3 92.0,556.3 104.0,555.3 116.0,554.5 128.0,554.1 140.0,554.0 152.0,554.1 164.0,554.3 176.0,554.5 188.0,554.7 200.0,554.8 212.0,554.9 224.0,554.9 236.0,555.0 248.0,555.0 260.0,555.0 272.0,555.0 284.0,555.0 296.0,555.0 308.0,555.0 320.0,555.1 332.0,555.0 344.0,554.7 356.0,554.8 368.0,555.5 380.0,556.1 392.0,555.0 404.0,552.2 416.0,550.4 428.0,554.2 440.0,565.4 452.0,578.2 464.0,578.3 476.0,549.3" class="c8pd-sblue" style="stroke-width:1.8;stroke-linejoin:round"/>
+  <polyline points="644.0,504.1 656.0,525.5 668.0,538.7 680.0,546.4" class="c8pd-sblue" style="stroke-width:1.8;stroke-linejoin:round"/>
+  <circle cx="80.0" cy="557.3" r="2.4" class="c8pd-fblue" style="stroke:none"/>
+  <circle cx="92.0" cy="556.3" r="2.4" class="c8pd-fblue" style="stroke:none"/>
+  <circle cx="104.0" cy="555.3" r="2.4" class="c8pd-fblue" style="stroke:none"/>
+  <circle cx="116.0" cy="554.5" r="2.4" class="c8pd-fblue" style="stroke:none"/>
+  <circle cx="128.0" cy="554.1" r="2.4" class="c8pd-fblue" style="stroke:none"/>
+  <circle cx="140.0" cy="554.0" r="2.4" class="c8pd-fblue" style="stroke:none"/>
+  <circle cx="152.0" cy="554.1" r="2.4" class="c8pd-fblue" style="stroke:none"/>
+  <circle cx="164.0" cy="554.3" r="2.4" class="c8pd-fblue" style="stroke:none"/>
+  <circle cx="176.0" cy="554.5" r="2.4" class="c8pd-fblue" style="stroke:none"/>
+  <circle cx="188.0" cy="554.7" r="2.4" class="c8pd-fblue" style="stroke:none"/>
+  <circle cx="200.0" cy="554.8" r="2.4" class="c8pd-fblue" style="stroke:none"/>
+  <circle cx="212.0" cy="554.9" r="2.4" class="c8pd-fblue" style="stroke:none"/>
+  <circle cx="224.0" cy="554.9" r="2.4" class="c8pd-fblue" style="stroke:none"/>
+  <circle cx="236.0" cy="555.0" r="2.4" class="c8pd-fblue" style="stroke:none"/>
+  <circle cx="248.0" cy="555.0" r="2.4" class="c8pd-fblue" style="stroke:none"/>
+  <circle cx="260.0" cy="555.0" r="2.4" class="c8pd-fblue" style="stroke:none"/>
+  <circle cx="272.0" cy="555.0" r="2.4" class="c8pd-fblue" style="stroke:none"/>
+  <circle cx="284.0" cy="555.0" r="2.4" class="c8pd-fblue" style="stroke:none"/>
+  <circle cx="296.0" cy="555.0" r="2.4" class="c8pd-fblue" style="stroke:none"/>
+  <circle cx="308.0" cy="555.0" r="2.4" class="c8pd-fblue" style="stroke:none"/>
+  <circle cx="320.0" cy="555.1" r="2.4" class="c8pd-fblue" style="stroke:none"/>
+  <circle cx="332.0" cy="555.0" r="2.4" class="c8pd-fblue" style="stroke:none"/>
+  <circle cx="344.0" cy="554.7" r="2.4" class="c8pd-fblue" style="stroke:none"/>
+  <circle cx="356.0" cy="554.8" r="2.4" class="c8pd-fblue" style="stroke:none"/>
+  <circle cx="368.0" cy="555.5" r="2.4" class="c8pd-fblue" style="stroke:none"/>
+  <circle cx="380.0" cy="556.1" r="2.4" class="c8pd-fblue" style="stroke:none"/>
+  <circle cx="392.0" cy="555.0" r="2.4" class="c8pd-fblue" style="stroke:none"/>
+  <circle cx="404.0" cy="552.2" r="2.4" class="c8pd-fblue" style="stroke:none"/>
+  <circle cx="416.0" cy="550.4" r="2.4" class="c8pd-fblue" style="stroke:none"/>
+  <circle cx="428.0" cy="554.2" r="2.4" class="c8pd-fblue" style="stroke:none"/>
+  <circle cx="440.0" cy="565.4" r="2.4" class="c8pd-fblue" style="stroke:none"/>
+  <circle cx="452.0" cy="578.2" r="2.4" class="c8pd-fblue" style="stroke:none"/>
+  <circle cx="464.0" cy="578.3" r="2.4" class="c8pd-fblue" style="stroke:none"/>
+  <circle cx="476.0" cy="549.3" r="2.4" class="c8pd-fblue" style="stroke:none"/>
+  <circle cx="644.0" cy="504.1" r="2.4" class="c8pd-fblue" style="stroke:none"/>
+  <circle cx="656.0" cy="525.5" r="2.4" class="c8pd-fblue" style="stroke:none"/>
+  <circle cx="668.0" cy="538.7" r="2.4" class="c8pd-fblue" style="stroke:none"/>
+  <circle cx="680.0" cy="546.4" r="2.4" class="c8pd-fblue" style="stroke:none"/>
+  <text x="80.0" y="488.0" class="c8pd-tamber c8pd-b" style="font-size:14px" text-anchor="start">t = 80/ω₀ 확대: j = 60 ~ 110, 세로 10배</text>
+  <text x="542.0" y="515.7" class="c8pd-tmuted c8pd-halo" style="font-size:13px" text-anchor="end">펄스 본체(칸 밖)</text>
+  <text x="320.0" y="594.3" class="c8pd-tred c8pd-halo" style="font-size:13px" text-anchor="middle">짧은 파장의 잔물결이 펄스 뒤에 끌린다</text>
+  <line x1="392.0" y1="586.4" x2="440.1" y2="576.2" class="c8pd-sred" style="stroke-width:1.2"/>
+  <polygon points="446.0,574.9 439.8,579.3 438.5,573.4" class="c8pd-fred"/>
+  <text x="40.0" y="560.0" class="c8pd-tink c8pd-it" style="font-size:14px" text-anchor="middle">y</text>
+  <text x="380.0" y="652.0" class="c8pd-tink" style="font-size:14px" text-anchor="middle">구슬 번호 j</text>
 </svg>

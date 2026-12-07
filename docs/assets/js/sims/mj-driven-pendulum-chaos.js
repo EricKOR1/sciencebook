@@ -183,8 +183,8 @@ Sims.register('mj-driven-pendulum-chaos', {
       frame(T_, A, 't', 'θ', [[t0, t0.toFixed(0)], [t0 + span, (t0 + span).toFixed(0)]], [[lo, lo.toFixed(1).replace('-', '−')], [0, '0'], [hi, hi.toFixed(1).replace('-', '−')]]);
     }
     function drawD(T_, b) {
-      panel(T_, b[0], b[1], b[2], b[3], '쌍둥이: |Δθ| (로그 눈금)');
-      var tNow = sim.n * T() / NS, tmax = Math.max(500, tNow);
+      panel(T_, b[0], b[1], b[2], b[3], '쌍둥이: |Δθ| (로그 눈금, t ≤ 1000)');
+      var tNow = sim.n * T() / NS, tmax = Math.min(1000, Math.max(500, tNow));
       var A = axesBox(T_, b, [0, tmax], [-8, 1], [40, 22, 8, 28]);
       if (!st.twin) {
         ctx.fillStyle = T_.figMuted; ctx.textAlign = 'center';
@@ -198,7 +198,7 @@ Sims.register('mj-driven-pendulum-chaos', {
       ctx.strokeStyle = T_.figRed; ctx.lineWidth = 1.2; ctx.beginPath(); var first = true;
       ctx.save(); ctx.beginPath(); ctx.rect(A.x0, A.y0, A.w, A.h); ctx.clip();
       ctx.beginPath();
-      sim.dhist.forEach(function (p) { var v = Math.log10(Math.max(p[1], 1e-12)); var x = A.X(p[0]), y = A.Y(v); if (first) { ctx.moveTo(x, y); first = false; } else ctx.lineTo(x, y); });
+      sim.dhist.forEach(function (p) { if (p[0] > tmax) return; var v = Math.log10(Math.max(p[1], 1e-12)); var x = A.X(p[0]), y = A.Y(v); if (first) { ctx.moveTo(x, y); first = false; } else ctx.lineTo(x, y); });
       ctx.stroke(); ctx.restore();
       frame(T_, A, 't', '', [[0, '0'], [tmax, tmax.toFixed(0)]], [[-8, '10⁻⁸'], [-6, '10⁻⁶'], [-4, '10⁻⁴'], [-2, '10⁻²'], [0, '1']]);
     }

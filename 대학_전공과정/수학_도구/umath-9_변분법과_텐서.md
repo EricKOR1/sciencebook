@@ -1161,7 +1161,7 @@ $\nabla\times(\nabla\phi) = 0$과 $\nabla\cdot(\nabla\times\mathbf{A}) = 0$은 �
 4. 해 찾기로 $y_1, \dots, y_9$를 바꾸어 $T$를 최소화한다.
 5. 같은 $x_k$에서 사이클로이드의 깊이(매개변수 $\theta$를 $x = a(\theta - \sin\theta)$에서 수치로 풀어 $y = a(1 - \cos\theta)$)를 D열에 계산해 B열과 겹쳐 그린다.
 
-<!-- fig:umath-9-activity-a -->
+<details><summary>결과 예시</summary><!-- fig:umath-9-activity-a --></details>
 
 **결과 기록**
 

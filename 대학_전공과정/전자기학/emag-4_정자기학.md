@@ -310,8 +310,6 @@ $$
 
 <!-- fig:emag-4-crossed-field-orbits -->
 
-<!-- sim:mj-exb-drift -->
-
 #### 예제 2 — 전자와 양성자의 사이클로이드
 
 $\mathbf{E}=1.00\times10^4\ \mathrm{V/m}\ \hat{\mathbf{y}}$, $\mathbf{B}=0.0100\ \mathrm{T}\ \hat{\mathbf{z}}$ 인 영역의 원점에 전자와 양성자를 각각 정지 상태로 놓는다. (1) 표류 속도, (2) 각 입자의 바퀴 반지름 $a$ 와 주기, (3) 각 입자가 전기장 방향으로 벗어나는 최대 거리를 구하시오.
@@ -337,6 +335,8 @@ $\mathbf{E}=1.00\times10^4\ \mathrm{V/m}\ \hat{\mathbf{y}}$, $\mathbf{B}=0.0100\
 3. $a=mE/(qB^2)$
 
 </details>
+
+<!-- sim:mj-exb-drift -->
 
 ### ③ 전류 밀도와 연속 방정식
 

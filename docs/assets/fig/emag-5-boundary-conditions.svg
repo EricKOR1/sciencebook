@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t-emag-5-boundary-conditions d-emag-5-boundary-conditions">
+  <title id="t-emag-5-boundary-conditions">그림 전자기학 5-8 자기장의 경계 조건을 얻는 원통과 고리</title>
+  <desc id="d-emag-5-boundary-conditions">수평 경계면의 아래는 물질 1, 위는 물질 2 이고 법선 n̂ 은 아래(1)에서 위(2)로 향한다. 왼쪽: 경계면을 걸치는 납작한 원통(뚜껑 넓이 A, 높이 ε → 0)에 ∮B·da = 0 을 쓰면 두 뚜껑을 지나는 B⊥ 가 같다. 오른쪽: 경계면을 걸치는 납작한 직사각형 고리(가로 l, 세로 ε → 0)에 ∮H·dl = I_f,enc 를 쓰면, 고리를 뚫는 표면 자유 전류 K_f(⊙, 지면 밖)가 위·아래 변의 H∥ 차이를 만든다: H∥(위) − H∥(아래) = K_f × n̂. 그림에서는 K_f × n̂ 이 왼쪽을 향하므로 위의 H∥ 가 아래보다 작다.</desc>
+  <style>
+    .emag-5-boundary-conditions-ax{fill:none;stroke:var(--fig-ink);stroke-width:1.3}
+    .emag-5-boundary-conditions-tk{fill:none;stroke:var(--fig-ink);stroke-width:1}
+    .emag-5-boundary-conditions-gr{fill:none;stroke:var(--fig-line);stroke-width:0.7;stroke-dasharray:2 4}
+    .emag-5-boundary-conditions-t{font-size:15px;fill:var(--fig-ink)}
+    .emag-5-boundary-conditions-tb{font-size:16px;fill:var(--fig-ink);font-weight:600}
+    .emag-5-boundary-conditions-m{font-size:15px;fill:var(--fig-muted)}
+    .emag-5-boundary-conditions-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .emag-5-boundary-conditions-blue{fill:var(--fig-blue)} .emag-5-boundary-conditions-red{fill:var(--fig-red)} .emag-5-boundary-conditions-green{fill:var(--fig-green)}
+    .emag-5-boundary-conditions-amber{fill:var(--fig-amber)} .emag-5-boundary-conditions-violet{fill:var(--fig-violet)} .emag-5-boundary-conditions-teal{fill:var(--fig-teal)}
+    .emag-5-boundary-conditions-ink{fill:var(--fig-ink)} .emag-5-boundary-conditions-mut{fill:var(--fig-muted)}
+  </style>
+  <rect x="20" y="40" width="680" height="150" style="fill:var(--fig-soft-blue);fill-opacity:0.6;stroke:none"/>
+  <rect x="20" y="190" width="680" height="150" style="fill:var(--fig-soft-amber);fill-opacity:0.7;stroke:none"/>
+  <line x1="20.0" y1="190.0" x2="700.0" y2="190.0" style="stroke:var(--fig-ink);stroke-width:1.6"/>
+  <text x="30.0" y="62.0" class="emag-5-boundary-conditions-tb">물질 2 (위)</text>
+  <text x="30.0" y="330.0" class="emag-5-boundary-conditions-tb">물질 1 (아래)</text>
+  <line x1="46.0" y1="190.0" x2="46.0" y2="146.0" style="stroke:var(--fig-ink);stroke-width:2.2;fill:none"/>
+  <path d="M46.0 138.0 L49.7 147.3 L42.3 147.3 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <text x="54.0" y="154.0" class="emag-5-boundary-conditions-tb"><tspan style="font-weight:700">n̂</tspan></text>
+  <path d="M126 164 L126 216 A74 16 0 0 0 274 216 L274 164" style="fill:var(--fig-panel);fill-opacity:0.6;stroke:var(--fig-violet);stroke-width:1.6"/>
+  <ellipse cx="200" cy="164" rx="74" ry="16" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.6"/>
+  <line x1="162.0" y1="268.0" x2="162.0" y2="230.0" style="stroke:var(--fig-blue);stroke-width:2.2;fill:none"/>
+  <path d="M162.0 222.0 L165.7 231.3 L158.3 231.3 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <line x1="162.0" y1="160.0" x2="162.0" y2="122.0" style="stroke:var(--fig-blue);stroke-width:2.2;fill:none"/>
+  <path d="M162.0 114.0 L165.7 123.3 L158.3 123.3 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <line x1="200.0" y1="268.0" x2="200.0" y2="230.0" style="stroke:var(--fig-blue);stroke-width:2.2;fill:none"/>
+  <path d="M200.0 222.0 L203.7 231.3 L196.3 231.3 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <line x1="200.0" y1="160.0" x2="200.0" y2="122.0" style="stroke:var(--fig-blue);stroke-width:2.2;fill:none"/>
+  <path d="M200.0 114.0 L203.7 123.3 L196.3 123.3 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <line x1="238.0" y1="268.0" x2="238.0" y2="230.0" style="stroke:var(--fig-blue);stroke-width:2.2;fill:none"/>
+  <path d="M238.0 222.0 L241.7 231.3 L234.3 231.3 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <line x1="238.0" y1="160.0" x2="238.0" y2="122.0" style="stroke:var(--fig-blue);stroke-width:2.2;fill:none"/>
+  <path d="M238.0 114.0 L241.7 123.3 L234.3 123.3 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <text x="282.0" y="134.0" class="emag-5-boundary-conditions-t emag-5-boundary-conditions-halo" style="fill:var(--fig-blue)"><tspan style="font-style:italic">B</tspan><tspan style="font-size:72%" baseline-shift="super">⊥</tspan>(위)</text>
+  <text x="282.0" y="256.0" class="emag-5-boundary-conditions-t emag-5-boundary-conditions-halo" style="fill:var(--fig-blue)"><tspan style="font-style:italic">B</tspan><tspan style="font-size:72%" baseline-shift="super">⊥</tspan>(아래)</text>
+  <text x="118.0" y="169.0" text-anchor="end" class="emag-5-boundary-conditions-t emag-5-boundary-conditions-halo">넓이 <tspan style="font-style:italic">A</tspan></text>
+  <line x1="280.0" y1="164.0" x2="280.0" y2="216.0" style="stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="284.0" y="195.0" class="emag-5-boundary-conditions-m emag-5-boundary-conditions-halo">ε → 0</text>
+  <text x="200.0" y="370.0" text-anchor="middle" class="emag-5-boundary-conditions-t">∮<tspan style="font-weight:700">B</tspan>·d<tspan style="font-weight:700">a</tspan> = 0 → <tspan style="font-style:italic">B</tspan><tspan style="font-size:72%" baseline-shift="super">⊥</tspan>(위) = <tspan style="font-style:italic">B</tspan><tspan style="font-size:72%" baseline-shift="super">⊥</tspan>(아래)</text>
+  <text x="200.0" y="392.0" text-anchor="middle" class="emag-5-boundary-conditions-m">(<tspan style="font-style:italic">B</tspan><tspan style="font-size:72%" baseline-shift="super">⊥</tspan> 연속)</text>
+  <rect x="470" y="166" width="160" height="48" style="fill:none;stroke:var(--fig-violet);stroke-width:1.8"/>
+  <path d="M500.0 166.0 L509.3 162.3 L509.3 169.7 Z" style="fill:var(--fig-violet);stroke:none"/>
+  <path d="M600.0 214.0 L590.7 217.7 L590.7 210.3 Z" style="fill:var(--fig-violet);stroke:none"/>
+  <path d="M630.0 186.0 L633.3 194.4 L626.7 194.4 Z" style="fill:var(--fig-violet);stroke:none"/>
+  <path d="M470.0 194.0 L466.7 185.6 L473.3 185.6 Z" style="fill:var(--fig-violet);stroke:none"/>
+  <line x1="510.0" y1="148.0" x2="526.2" y2="148.0" style="stroke:var(--fig-green);stroke-width:2.6;fill:none"/>
+  <path d="M535.0 148.0 L524.8 152.1 L524.8 143.9 Z" style="fill:var(--fig-green);stroke:none"/>
+  <text x="541.0" y="153.0" class="emag-5-boundary-conditions-t emag-5-boundary-conditions-halo" style="fill:var(--fig-green)"><tspan style="font-weight:700">H</tspan><tspan style="font-size:72%" baseline-shift="super">∥</tspan>(위)</text>
+  <line x1="510.0" y1="234.0" x2="576.2" y2="234.0" style="stroke:var(--fig-green);stroke-width:2.6;fill:none"/>
+  <path d="M585.0 234.0 L574.8 238.1 L574.8 229.9 Z" style="fill:var(--fig-green);stroke:none"/>
+  <text x="591.0" y="239.0" class="emag-5-boundary-conditions-t emag-5-boundary-conditions-halo" style="fill:var(--fig-green)"><tspan style="font-weight:700">H</tspan><tspan style="font-size:72%" baseline-shift="super">∥</tspan>(아래)</text>
+  <circle cx="550.0" cy="190.0" r="8" style="fill:var(--fig-paper);stroke:var(--fig-red);stroke-width:1.4"/>
+  <circle cx="550.0" cy="190.0" r="1.9" style="fill:var(--fig-red);stroke:none"/>
+  <text x="562.0" y="184.0" class="emag-5-boundary-conditions-tb emag-5-boundary-conditions-halo" style="fill:var(--fig-red)"><tspan style="font-weight:700">K</tspan><tspan style="font-size:72%" baseline-shift="sub">f</tspan></text>
+  <text x="464.0" y="162.0" text-anchor="end" class="emag-5-boundary-conditions-t emag-5-boundary-conditions-halo"><tspan style="font-style:italic">l</tspan></text>
+  <text x="638.0" y="195.0" class="emag-5-boundary-conditions-m emag-5-boundary-conditions-halo">ε → 0</text>
+  <text x="520.0" y="370.0" text-anchor="middle" class="emag-5-boundary-conditions-t">∮<tspan style="font-weight:700">H</tspan>·d<tspan style="font-weight:700">l</tspan> = <tspan style="font-style:italic">I</tspan><tspan style="font-size:72%" baseline-shift="sub">f,enc</tspan> → <tspan style="font-weight:700">H</tspan><tspan style="font-size:72%" baseline-shift="super">∥</tspan>(위) − <tspan style="font-weight:700">H</tspan><tspan style="font-size:72%" baseline-shift="super">∥</tspan>(아래) = <tspan style="font-weight:700">K</tspan><tspan style="font-size:72%" baseline-shift="sub">f</tspan> × <tspan style="font-weight:700">n̂</tspan></text>
+  <text x="520.0" y="392.0" text-anchor="middle" class="emag-5-boundary-conditions-m">(<tspan style="font-weight:700">K</tspan><tspan style="font-size:72%" baseline-shift="sub">f</tspan> ⊙ 이면 <tspan style="font-weight:700">K</tspan><tspan style="font-size:72%" baseline-shift="sub">f</tspan> × <tspan style="font-weight:700">n̂</tspan> 은 왼쪽)</text>
+</svg>
