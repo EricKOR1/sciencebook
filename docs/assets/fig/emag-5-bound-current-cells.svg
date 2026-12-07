@@ -1,0 +1,228 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" aria-labelledby="t-emag-5-bound-current-cells d-emag-5-bound-current-cells">
+  <title id="t-emag-5-bound-current-cells">그림 전자기학 5-5 칸마다 도는 고리 전류와 속박 전류</title>
+  <desc id="d-emag-5-bound-current-cells">왼쪽: 지면 밖(⊙)으로 균일하게 자기화된 판을 4 × 3 칸으로 나누고 각 칸의 쌍극자를 시계 반대 방향 고리 전류로 바꾸었다. 맞닿은 칸 경계에서는 두 전류가 반대 방향이라 지워지고(회색), 바깥 둘레를 따라 시계 반대 방향 전류(빨강) K_b = M × n̂ 만 남는다. 오른쪽: M 이 +x 쪽으로 갈수록 작아지면(화살표 굵기) 세로 경계마다 왼쪽 칸의 +y 전류가 오른쪽 칸의 −y 전류보다 커서 알짜 +y 전류(녹색) J_b = ∇ × M 이 남는다.</desc>
+  <style>
+    .emag-5-bound-current-cells-ax{fill:none;stroke:var(--fig-ink);stroke-width:1.3}
+    .emag-5-bound-current-cells-tk{fill:none;stroke:var(--fig-ink);stroke-width:1}
+    .emag-5-bound-current-cells-gr{fill:none;stroke:var(--fig-line);stroke-width:0.7;stroke-dasharray:2 4}
+    .emag-5-bound-current-cells-t{font-size:13px;fill:var(--fig-ink)}
+    .emag-5-bound-current-cells-tb{font-size:14px;fill:var(--fig-ink);font-weight:600}
+    .emag-5-bound-current-cells-m{font-size:13px;fill:var(--fig-muted)}
+    .emag-5-bound-current-cells-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .emag-5-bound-current-cells-blue{fill:var(--fig-blue)} .emag-5-bound-current-cells-red{fill:var(--fig-red)} .emag-5-bound-current-cells-green{fill:var(--fig-green)}
+    .emag-5-bound-current-cells-amber{fill:var(--fig-amber)} .emag-5-bound-current-cells-violet{fill:var(--fig-violet)} .emag-5-bound-current-cells-teal{fill:var(--fig-teal)}
+    .emag-5-bound-current-cells-ink{fill:var(--fig-ink)} .emag-5-bound-current-cells-mut{fill:var(--fig-muted)}
+  </style>
+  <rect x="40" y="70" width="248" height="186" style="fill:var(--fig-soft-violet);fill-opacity:0.5;stroke:none"/>
+  <path d="M49.0 123.0 L93.0 123.0 L93.0 79.0 L49.0 79.0 Z" style="fill:none;stroke:var(--fig-muted);stroke-width:2.0"/>
+  <path d="M75.0 123.0 L67.6 126.0 L67.6 120.0 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <path d="M93.0 97.0 L96.0 104.4 L90.0 104.4 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <path d="M67.0 79.0 L74.4 76.0 L74.4 82.0 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <path d="M49.0 105.0 L46.0 97.6 L52.0 97.6 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <circle cx="71.0" cy="101.0" r="6" style="fill:var(--fig-paper);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <circle cx="71.0" cy="101.0" r="1.9" style="fill:var(--fig-violet);stroke:none"/>
+  <path d="M49.0 185.0 L93.0 185.0 L93.0 141.0 L49.0 141.0 Z" style="fill:none;stroke:var(--fig-muted);stroke-width:2.0"/>
+  <path d="M75.0 185.0 L67.6 188.0 L67.6 182.0 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <path d="M93.0 159.0 L96.0 166.4 L90.0 166.4 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <path d="M67.0 141.0 L74.4 138.0 L74.4 144.0 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <path d="M49.0 167.0 L46.0 159.6 L52.0 159.6 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <circle cx="71.0" cy="163.0" r="6" style="fill:var(--fig-paper);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <circle cx="71.0" cy="163.0" r="1.9" style="fill:var(--fig-violet);stroke:none"/>
+  <path d="M49.0 247.0 L93.0 247.0 L93.0 203.0 L49.0 203.0 Z" style="fill:none;stroke:var(--fig-muted);stroke-width:2.0"/>
+  <path d="M75.0 247.0 L67.6 250.0 L67.6 244.0 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <path d="M93.0 221.0 L96.0 228.4 L90.0 228.4 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <path d="M67.0 203.0 L74.4 200.0 L74.4 206.0 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <path d="M49.0 229.0 L46.0 221.6 L52.0 221.6 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <circle cx="71.0" cy="225.0" r="6" style="fill:var(--fig-paper);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <circle cx="71.0" cy="225.0" r="1.9" style="fill:var(--fig-violet);stroke:none"/>
+  <path d="M111.0 123.0 L155.0 123.0 L155.0 79.0 L111.0 79.0 Z" style="fill:none;stroke:var(--fig-muted);stroke-width:2.0"/>
+  <path d="M137.0 123.0 L129.6 126.0 L129.6 120.0 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <path d="M155.0 97.0 L158.0 104.4 L152.0 104.4 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <path d="M129.0 79.0 L136.4 76.0 L136.4 82.0 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <path d="M111.0 105.0 L108.0 97.6 L114.0 97.6 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <circle cx="133.0" cy="101.0" r="6" style="fill:var(--fig-paper);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <circle cx="133.0" cy="101.0" r="1.9" style="fill:var(--fig-violet);stroke:none"/>
+  <path d="M111.0 185.0 L155.0 185.0 L155.0 141.0 L111.0 141.0 Z" style="fill:none;stroke:var(--fig-muted);stroke-width:2.0"/>
+  <path d="M137.0 185.0 L129.6 188.0 L129.6 182.0 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <path d="M155.0 159.0 L158.0 166.4 L152.0 166.4 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <path d="M129.0 141.0 L136.4 138.0 L136.4 144.0 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <path d="M111.0 167.0 L108.0 159.6 L114.0 159.6 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <circle cx="133.0" cy="163.0" r="6" style="fill:var(--fig-paper);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <circle cx="133.0" cy="163.0" r="1.9" style="fill:var(--fig-violet);stroke:none"/>
+  <path d="M111.0 247.0 L155.0 247.0 L155.0 203.0 L111.0 203.0 Z" style="fill:none;stroke:var(--fig-muted);stroke-width:2.0"/>
+  <path d="M137.0 247.0 L129.6 250.0 L129.6 244.0 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <path d="M155.0 221.0 L158.0 228.4 L152.0 228.4 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <path d="M129.0 203.0 L136.4 200.0 L136.4 206.0 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <path d="M111.0 229.0 L108.0 221.6 L114.0 221.6 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <circle cx="133.0" cy="225.0" r="6" style="fill:var(--fig-paper);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <circle cx="133.0" cy="225.0" r="1.9" style="fill:var(--fig-violet);stroke:none"/>
+  <path d="M173.0 123.0 L217.0 123.0 L217.0 79.0 L173.0 79.0 Z" style="fill:none;stroke:var(--fig-muted);stroke-width:2.0"/>
+  <path d="M199.0 123.0 L191.6 126.0 L191.6 120.0 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <path d="M217.0 97.0 L220.0 104.4 L214.0 104.4 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <path d="M191.0 79.0 L198.4 76.0 L198.4 82.0 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <path d="M173.0 105.0 L170.0 97.6 L176.0 97.6 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <circle cx="195.0" cy="101.0" r="6" style="fill:var(--fig-paper);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <circle cx="195.0" cy="101.0" r="1.9" style="fill:var(--fig-violet);stroke:none"/>
+  <path d="M173.0 185.0 L217.0 185.0 L217.0 141.0 L173.0 141.0 Z" style="fill:none;stroke:var(--fig-muted);stroke-width:2.0"/>
+  <path d="M199.0 185.0 L191.6 188.0 L191.6 182.0 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <path d="M217.0 159.0 L220.0 166.4 L214.0 166.4 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <path d="M191.0 141.0 L198.4 138.0 L198.4 144.0 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <path d="M173.0 167.0 L170.0 159.6 L176.0 159.6 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <circle cx="195.0" cy="163.0" r="6" style="fill:var(--fig-paper);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <circle cx="195.0" cy="163.0" r="1.9" style="fill:var(--fig-violet);stroke:none"/>
+  <path d="M173.0 247.0 L217.0 247.0 L217.0 203.0 L173.0 203.0 Z" style="fill:none;stroke:var(--fig-muted);stroke-width:2.0"/>
+  <path d="M199.0 247.0 L191.6 250.0 L191.6 244.0 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <path d="M217.0 221.0 L220.0 228.4 L214.0 228.4 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <path d="M191.0 203.0 L198.4 200.0 L198.4 206.0 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <path d="M173.0 229.0 L170.0 221.6 L176.0 221.6 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <circle cx="195.0" cy="225.0" r="6" style="fill:var(--fig-paper);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <circle cx="195.0" cy="225.0" r="1.9" style="fill:var(--fig-violet);stroke:none"/>
+  <path d="M235.0 123.0 L279.0 123.0 L279.0 79.0 L235.0 79.0 Z" style="fill:none;stroke:var(--fig-muted);stroke-width:2.0"/>
+  <path d="M261.0 123.0 L253.6 126.0 L253.6 120.0 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <path d="M279.0 97.0 L282.0 104.4 L276.0 104.4 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <path d="M253.0 79.0 L260.4 76.0 L260.4 82.0 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <path d="M235.0 105.0 L232.0 97.6 L238.0 97.6 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <circle cx="257.0" cy="101.0" r="6" style="fill:var(--fig-paper);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <circle cx="257.0" cy="101.0" r="1.9" style="fill:var(--fig-violet);stroke:none"/>
+  <path d="M235.0 185.0 L279.0 185.0 L279.0 141.0 L235.0 141.0 Z" style="fill:none;stroke:var(--fig-muted);stroke-width:2.0"/>
+  <path d="M261.0 185.0 L253.6 188.0 L253.6 182.0 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <path d="M279.0 159.0 L282.0 166.4 L276.0 166.4 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <path d="M253.0 141.0 L260.4 138.0 L260.4 144.0 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <path d="M235.0 167.0 L232.0 159.6 L238.0 159.6 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <circle cx="257.0" cy="163.0" r="6" style="fill:var(--fig-paper);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <circle cx="257.0" cy="163.0" r="1.9" style="fill:var(--fig-violet);stroke:none"/>
+  <path d="M235.0 247.0 L279.0 247.0 L279.0 203.0 L235.0 203.0 Z" style="fill:none;stroke:var(--fig-muted);stroke-width:2.0"/>
+  <path d="M261.0 247.0 L253.6 250.0 L253.6 244.0 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <path d="M279.0 221.0 L282.0 228.4 L276.0 228.4 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <path d="M253.0 203.0 L260.4 200.0 L260.4 206.0 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <path d="M235.0 229.0 L232.0 221.6 L238.0 221.6 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <circle cx="257.0" cy="225.0" r="6" style="fill:var(--fig-paper);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <circle cx="257.0" cy="225.0" r="1.9" style="fill:var(--fig-violet);stroke:none"/>
+  <path d="M36.0 260.0 L292.0 260.0 L292.0 66.0 L36.0 66.0 Z" style="fill:none;stroke:var(--fig-red);stroke-width:3.4"/>
+  <path d="M118.8 260.0 L106.7 264.8 L106.7 255.2 Z" style="fill:var(--fig-red);stroke:none"/>
+  <path d="M221.2 260.0 L209.1 264.8 L209.1 255.2 Z" style="fill:var(--fig-red);stroke:none"/>
+  <path d="M292.0 195.8 L296.8 207.9 L287.2 207.9 Z" style="fill:var(--fig-red);stroke:none"/>
+  <path d="M292.0 118.2 L296.8 130.3 L287.2 130.3 Z" style="fill:var(--fig-red);stroke:none"/>
+  <path d="M209.2 66.0 L221.3 61.2 L221.3 70.8 Z" style="fill:var(--fig-red);stroke:none"/>
+  <path d="M106.8 66.0 L118.9 61.2 L118.9 70.8 Z" style="fill:var(--fig-red);stroke:none"/>
+  <path d="M36.0 130.2 L31.2 118.1 L40.8 118.1 Z" style="fill:var(--fig-red);stroke:none"/>
+  <path d="M36.0 207.8 L31.2 195.7 L40.8 195.7 Z" style="fill:var(--fig-red);stroke:none"/>
+  <text x="164.0" y="54.0" text-anchor="middle" class="emag-5-bound-current-cells-tb emag-5-bound-current-cells-halo" style="fill:var(--fig-red)"><tspan style="font-weight:700">K</tspan><tspan style="font-size:72%" baseline-shift="sub">b</tspan> = <tspan style="font-weight:700">M</tspan> × <tspan style="font-weight:700">n̂</tspan> (바깥 둘레만 남음)</text>
+  <text x="164.0" y="286.0" text-anchor="middle" class="emag-5-bound-current-cells-m">회색: 맞닿은 경계에서 반대 방향 → 지워짐</text>
+  <text x="164.0" y="306.0" text-anchor="middle" class="emag-5-bound-current-cells-t"><tspan style="font-weight:700">M</tspan> ⊙ 균일</text>
+  <rect x="400" y="70" width="248" height="186" style="fill:var(--fig-soft-violet);fill-opacity:0.5;stroke:none"/>
+  <path d="M409.0 123.0 L453.0 123.0 L453.0 79.0 L409.0 79.0 Z" style="fill:none;stroke:var(--fig-ink);stroke-width:3.6"/>
+  <path d="M435.0 123.0 L426.1 126.6 L426.1 119.4 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <path d="M453.0 97.0 L456.6 105.9 L449.4 105.9 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <path d="M427.0 79.0 L435.9 75.4 L435.9 82.6 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <path d="M409.0 105.0 L405.4 96.1 L412.6 96.1 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <circle cx="431.0" cy="101.0" r="7.43" style="fill:var(--fig-paper);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <circle cx="431.0" cy="101.0" r="1.9" style="fill:var(--fig-violet);stroke:none"/>
+  <path d="M409.0 185.0 L453.0 185.0 L453.0 141.0 L409.0 141.0 Z" style="fill:none;stroke:var(--fig-ink);stroke-width:3.6"/>
+  <path d="M435.0 185.0 L426.1 188.6 L426.1 181.4 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <path d="M453.0 159.0 L456.6 167.9 L449.4 167.9 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <path d="M427.0 141.0 L435.9 137.4 L435.9 144.6 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <path d="M409.0 167.0 L405.4 158.1 L412.6 158.1 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <circle cx="431.0" cy="163.0" r="7.43" style="fill:var(--fig-paper);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <circle cx="431.0" cy="163.0" r="1.9" style="fill:var(--fig-violet);stroke:none"/>
+  <path d="M409.0 247.0 L453.0 247.0 L453.0 203.0 L409.0 203.0 Z" style="fill:none;stroke:var(--fig-ink);stroke-width:3.6"/>
+  <path d="M435.0 247.0 L426.1 250.6 L426.1 243.4 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <path d="M453.0 221.0 L456.6 229.9 L449.4 229.9 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <path d="M427.0 203.0 L435.9 199.4 L435.9 206.6 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <path d="M409.0 229.0 L405.4 220.1 L412.6 220.1 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <circle cx="431.0" cy="225.0" r="7.43" style="fill:var(--fig-paper);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <circle cx="431.0" cy="225.0" r="1.9" style="fill:var(--fig-violet);stroke:none"/>
+  <path d="M471.0 123.0 L515.0 123.0 L515.0 79.0 L471.0 79.0 Z" style="fill:none;stroke:var(--fig-ink);stroke-width:2.6"/>
+  <path d="M497.0 123.0 L489.0 126.2 L489.0 119.8 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <path d="M515.0 97.0 L518.2 105.0 L511.8 105.0 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <path d="M489.0 79.0 L497.0 75.8 L497.0 82.2 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <path d="M471.0 105.0 L467.8 97.0 L474.2 97.0 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <circle cx="493.0" cy="101.0" r="6.53" style="fill:var(--fig-paper);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <circle cx="493.0" cy="101.0" r="1.9" style="fill:var(--fig-violet);stroke:none"/>
+  <path d="M471.0 185.0 L515.0 185.0 L515.0 141.0 L471.0 141.0 Z" style="fill:none;stroke:var(--fig-ink);stroke-width:2.6"/>
+  <path d="M497.0 185.0 L489.0 188.2 L489.0 181.8 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <path d="M515.0 159.0 L518.2 167.0 L511.8 167.0 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <path d="M489.0 141.0 L497.0 137.8 L497.0 144.2 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <path d="M471.0 167.0 L467.8 159.0 L474.2 159.0 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <circle cx="493.0" cy="163.0" r="6.53" style="fill:var(--fig-paper);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <circle cx="493.0" cy="163.0" r="1.9" style="fill:var(--fig-violet);stroke:none"/>
+  <path d="M471.0 247.0 L515.0 247.0 L515.0 203.0 L471.0 203.0 Z" style="fill:none;stroke:var(--fig-ink);stroke-width:2.6"/>
+  <path d="M497.0 247.0 L489.0 250.2 L489.0 243.8 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <path d="M515.0 221.0 L518.2 229.0 L511.8 229.0 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <path d="M489.0 203.0 L497.0 199.8 L497.0 206.2 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <path d="M471.0 229.0 L467.8 221.0 L474.2 221.0 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <circle cx="493.0" cy="225.0" r="6.53" style="fill:var(--fig-paper);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <circle cx="493.0" cy="225.0" r="1.9" style="fill:var(--fig-violet);stroke:none"/>
+  <path d="M533.0 123.0 L577.0 123.0 L577.0 79.0 L533.0 79.0 Z" style="fill:none;stroke:var(--fig-ink);stroke-width:1.7"/>
+  <path d="M559.0 123.0 L551.8 125.9 L551.8 120.1 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <path d="M577.0 97.0 L579.9 104.2 L574.1 104.2 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <path d="M551.0 79.0 L558.2 76.1 L558.2 81.9 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <path d="M533.0 105.0 L530.1 97.8 L535.9 97.8 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <circle cx="555.0" cy="101.0" r="5.72" style="fill:var(--fig-paper);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <circle cx="555.0" cy="101.0" r="1.9" style="fill:var(--fig-violet);stroke:none"/>
+  <path d="M533.0 185.0 L577.0 185.0 L577.0 141.0 L533.0 141.0 Z" style="fill:none;stroke:var(--fig-ink);stroke-width:1.7"/>
+  <path d="M559.0 185.0 L551.8 187.9 L551.8 182.1 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <path d="M577.0 159.0 L579.9 166.2 L574.1 166.2 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <path d="M551.0 141.0 L558.2 138.1 L558.2 143.9 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <path d="M533.0 167.0 L530.1 159.8 L535.9 159.8 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <circle cx="555.0" cy="163.0" r="5.72" style="fill:var(--fig-paper);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <circle cx="555.0" cy="163.0" r="1.9" style="fill:var(--fig-violet);stroke:none"/>
+  <path d="M533.0 247.0 L577.0 247.0 L577.0 203.0 L533.0 203.0 Z" style="fill:none;stroke:var(--fig-ink);stroke-width:1.7"/>
+  <path d="M559.0 247.0 L551.8 249.9 L551.8 244.1 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <path d="M577.0 221.0 L579.9 228.2 L574.1 228.2 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <path d="M551.0 203.0 L558.2 200.1 L558.2 205.9 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <path d="M533.0 229.0 L530.1 221.8 L535.9 221.8 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <circle cx="555.0" cy="225.0" r="5.72" style="fill:var(--fig-paper);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <circle cx="555.0" cy="225.0" r="1.9" style="fill:var(--fig-violet);stroke:none"/>
+  <path d="M595.0 123.0 L639.0 123.0 L639.0 79.0 L595.0 79.0 Z" style="fill:none;stroke:var(--fig-ink);stroke-width:0.9"/>
+  <path d="M621.0 123.0 L614.6 125.6 L614.6 120.4 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <path d="M639.0 97.0 L641.6 103.4 L636.4 103.4 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <path d="M613.0 79.0 L619.4 76.4 L619.4 81.6 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <path d="M595.0 105.0 L592.4 98.6 L597.6 98.6 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <circle cx="617.0" cy="101.0" r="5.0" style="fill:var(--fig-paper);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <circle cx="617.0" cy="101.0" r="1.9" style="fill:var(--fig-violet);stroke:none"/>
+  <path d="M595.0 185.0 L639.0 185.0 L639.0 141.0 L595.0 141.0 Z" style="fill:none;stroke:var(--fig-ink);stroke-width:0.9"/>
+  <path d="M621.0 185.0 L614.6 187.6 L614.6 182.4 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <path d="M639.0 159.0 L641.6 165.4 L636.4 165.4 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <path d="M613.0 141.0 L619.4 138.4 L619.4 143.6 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <path d="M595.0 167.0 L592.4 160.6 L597.6 160.6 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <circle cx="617.0" cy="163.0" r="5.0" style="fill:var(--fig-paper);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <circle cx="617.0" cy="163.0" r="1.9" style="fill:var(--fig-violet);stroke:none"/>
+  <path d="M595.0 247.0 L639.0 247.0 L639.0 203.0 L595.0 203.0 Z" style="fill:none;stroke:var(--fig-ink);stroke-width:0.9"/>
+  <path d="M621.0 247.0 L614.6 249.6 L614.6 244.4 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <path d="M639.0 221.0 L641.6 227.4 L636.4 227.4 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <path d="M613.0 203.0 L619.4 200.4 L619.4 205.6 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <path d="M595.0 229.0 L592.4 222.6 L597.6 222.6 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <circle cx="617.0" cy="225.0" r="5.0" style="fill:var(--fig-paper);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <circle cx="617.0" cy="225.0" r="1.9" style="fill:var(--fig-violet);stroke:none"/>
+  <line x1="462.0" y1="114.0" x2="462.0" y2="96.0" style="stroke:var(--fig-green);stroke-width:3;fill:none"/>
+  <path d="M462.0 88.0 L465.7 97.3 L458.3 97.3 Z" style="fill:var(--fig-green);stroke:none"/>
+  <line x1="462.0" y1="176.0" x2="462.0" y2="158.0" style="stroke:var(--fig-green);stroke-width:3;fill:none"/>
+  <path d="M462.0 150.0 L465.7 159.3 L458.3 159.3 Z" style="fill:var(--fig-green);stroke:none"/>
+  <line x1="462.0" y1="238.0" x2="462.0" y2="220.0" style="stroke:var(--fig-green);stroke-width:3;fill:none"/>
+  <path d="M462.0 212.0 L465.7 221.3 L458.3 221.3 Z" style="fill:var(--fig-green);stroke:none"/>
+  <line x1="524.0" y1="114.0" x2="524.0" y2="96.0" style="stroke:var(--fig-green);stroke-width:3;fill:none"/>
+  <path d="M524.0 88.0 L527.7 97.3 L520.3 97.3 Z" style="fill:var(--fig-green);stroke:none"/>
+  <line x1="524.0" y1="176.0" x2="524.0" y2="158.0" style="stroke:var(--fig-green);stroke-width:3;fill:none"/>
+  <path d="M524.0 150.0 L527.7 159.3 L520.3 159.3 Z" style="fill:var(--fig-green);stroke:none"/>
+  <line x1="524.0" y1="238.0" x2="524.0" y2="220.0" style="stroke:var(--fig-green);stroke-width:3;fill:none"/>
+  <path d="M524.0 212.0 L527.7 221.3 L520.3 221.3 Z" style="fill:var(--fig-green);stroke:none"/>
+  <line x1="586.0" y1="114.0" x2="586.0" y2="96.0" style="stroke:var(--fig-green);stroke-width:3;fill:none"/>
+  <path d="M586.0 88.0 L589.7 97.3 L582.3 97.3 Z" style="fill:var(--fig-green);stroke:none"/>
+  <line x1="586.0" y1="176.0" x2="586.0" y2="158.0" style="stroke:var(--fig-green);stroke-width:3;fill:none"/>
+  <path d="M586.0 150.0 L589.7 159.3 L582.3 159.3 Z" style="fill:var(--fig-green);stroke:none"/>
+  <line x1="586.0" y1="238.0" x2="586.0" y2="220.0" style="stroke:var(--fig-green);stroke-width:3;fill:none"/>
+  <path d="M586.0 212.0 L589.7 221.3 L582.3 221.3 Z" style="fill:var(--fig-green);stroke:none"/>
+  <text x="524.0" y="54.0" text-anchor="middle" class="emag-5-bound-current-cells-tb emag-5-bound-current-cells-halo" style="fill:var(--fig-green)"><tspan style="font-weight:700">J</tspan><tspan style="font-size:72%" baseline-shift="sub">b</tspan> = ∇ × <tspan style="font-weight:700">M</tspan> (녹색, +<tspan style="font-style:italic">y</tspan>)</text>
+  <text x="524.0" y="286.0" text-anchor="middle" class="emag-5-bound-current-cells-m"><tspan style="font-weight:700">M</tspan> ⊙ 이 +<tspan style="font-style:italic">x</tspan> 쪽으로 갈수록 작아짐(선 굵기)</text>
+  <text x="524.0" y="306.0" text-anchor="middle" class="emag-5-bound-current-cells-m">세로 경계: 왼쪽 칸의 +<tspan style="font-style:italic">y</tspan> 전류 &gt; 오른쪽 칸의 −<tspan style="font-style:italic">y</tspan> 전류</text>
+  <line x1="340.0" y1="300.0" x2="367.6" y2="300.0" style="stroke:var(--fig-ink);stroke-width:1.4;fill:none"/>
+  <path d="M374.0 300.0 L366.6 303.0 L366.6 297.0 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <text x="378.0" y="305.0" class="emag-5-bound-current-cells-t"><tspan style="font-style:italic">x</tspan></text>
+  <line x1="340.0" y1="300.0" x2="340.0" y2="272.4" style="stroke:var(--fig-ink);stroke-width:1.4;fill:none"/>
+  <path d="M340.0 266.0 L343.0 273.4 L337.0 273.4 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <text x="344.0" y="262.0" class="emag-5-bound-current-cells-t"><tspan style="font-style:italic">y</tspan></text>
+  <circle cx="340.0" cy="300.0" r="5" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.4"/>
+  <circle cx="340.0" cy="300.0" r="1.9" style="fill:var(--fig-ink);stroke:none"/>
+  <text x="331.0" y="318.0" text-anchor="middle" class="emag-5-bound-current-cells-t"><tspan style="font-style:italic">z</tspan></text>
+</svg>

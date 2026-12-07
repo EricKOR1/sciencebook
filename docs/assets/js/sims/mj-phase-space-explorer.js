@@ -1,304 +1,299 @@
-/* 고전역학 2 진동: 위상 공간과 2차원 궤적 탐색기 — (가) 감쇠 진동자 (나) 큰 진폭 진자 (다) 2차원 진동자(리사주 도형) */
+/* 고전역학 9 해밀턴 역학과 비선형 동역학: 위상 공간 탐색기 — 흐름의 화살표장, 고정점, 궤적, 앙상블 넓이(리우빌 정리) */
 Sims.register('mj-phase-space-explorer', {
-  title: '위상 공간과 2차원 궤적 탐색기 — 타원, 나선, 분리선, 리사주 도형',
-  caption: '위의 단추로 세 모드를 고른다. (가) 1차원 진동자: 오른쪽 위상 공간을 눌러 처음 상태를 고르고 감쇠 β/ω₀를 바꾸면, 감쇠가 없을 때의 타원(이 축에서는 원)이 약감쇠에서는 시계 방향 나선으로, 임계·과감쇠에서는 진동 없이 원점으로 들어가는 곡선으로 바뀌고 에너지 막대 E/E₀가 함께 준다. (나) 큰 진폭 진자: 처음 각 θ₀에서 가만히 놓은 진자의 궤적을 에너지 등고선과 분리선(빨강) 위에 그리고, 정확한 주기 T/T₀ = 2K(sin(θ₀/2))/π 를 1 + θ₀²/16 과 비교한다. θ₀ 가 180°에 가까우면 궤적이 분리선에 붙고 주기가 길어진다. (다) 2차원 진동자: 진동수 비 ω_y/ω_x 와 위상차 δ를 바꾸면 리사주 도형이 그려지고, 비가 유리수 p/q 이면 공통 주기 뒤 닫히며 √2 이면 상자를 채워 간다. 단위는 ω₀ = 1(또는 ω_x = 1), m = k = 1이고, 운동 방정식은 4차 룽게–쿠타법으로 적분한다.',
+  title: '위상 공간 탐색기 — 흐름, 고정점, 앙상블의 넓이',
+  caption: '계를 고르고 위상 평면을 누르면 그 점에서 출발한 궤적이 그려진다. 「앙상블」을 켠 뒤 누르면 그 점 둘레 반지름 0.3인 원판 속 점 500개가 함께 흘러가고, 원판 경계(처음 원 위의 점들을 따라가며 벌어지면 사이 점을 다시 계산해 채움)로 잰 넓이 A/A₀를 보여 준다. 조화 진동자와 단진자(해밀턴계)에서는 모양이 늘어나도 넓이가 1로 유지되고(리우빌 정리), 감쇠 진자에서는 발산이 어디서나 −γ이므로 e^(−γt)로 줄며, 반데르폴 진동자에서는 발산 μ(1 − x²)의 부호가 곳에 따라 바뀐다. 단위는 m = 1, 진자는 시간을 1/ω₀ 단위로 잰 무차원 식 θ̈ + γθ̇ + sin θ = 0이고, 4차 룽게–쿠타법(Δt = 0.01)으로 적분한다. 화살표는 흐름의 방향만 나타낸다(길이는 일정).',
   init: function (api) {
-    var TAU = 2 * Math.PI;
-    var st = { mode: 'osc', beta: 0.1, x0: 1, v0: 0, th0: 120, ratio: 2 / 3, irr: false, delta: Math.PI / 2, t: 0 };
-    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.45 : 0.52; }, label: '시간 그래프와 위상 공간 궤적' });
-    var ctx = cv.ctx;
-
-    // ── 모드 단추
-    var gm = api.group();
-    var modes = [['osc', '(가) 1차원 감쇠 진동자'], ['pend', '(나) 큰 진폭 진자'], ['liss', '(다) 2차원 진동자']];
-    var mBtns = modes.map(function (m) {
-      return api.button(m[1], function () { setMode(m[0]); }, { parent: gm, toggle: true });
-    });
-
-    // ── 읽기 값 (모드별)
-    function ro(label) { var r = api.readout(label); r.el = api.readouts.lastChild; return r; }
-    var R = {
-      osc: [ro('경우'), ro('Q = ω₀/2β'), ro('E / E₀')],
-      pend: [ro('정확한 T / T₀'), ro('근사 1 + θ₀²/16'), ro('운동')],
-      liss: [ro('진동수 비 ω_y : ω_x'), ro('궤적'), ro('공통 주기')],
+    var SYS = {
+      ho: { name: '조화 진동자', xl: 'x', yl: 'p', xr: [-3.2, 3.2], yr: [-3, 3],
+        f: function (x, y) { return [y, -x]; }, div: function () { return 0; }, divTxt: function () { return '0'; } },
+      pend: { name: '단진자', xl: 'θ', yl: 'p', xr: [-7, 7], yr: [-3.2, 3.2],
+        f: function (x, y) { return [y, -Math.sin(x)]; }, div: function () { return 0; }, divTxt: function () { return '0'; } },
+      damp: { name: '감쇠 진자', xl: 'θ', yl: 'p', xr: [-7, 7], yr: [-3.2, 3.2],
+        f: function (x, y) { return [y, -Math.sin(x) - st.gam * y]; }, div: function () { return -st.gam; }, divTxt: function () { return '−γ = ' + fmt(-st.gam, 2); } },
+      vdp: { name: '반데르폴 진동자', xl: 'x', yl: 'ẋ', xr: [-4, 4], yr: [-6, 6],
+        f: function (x, y) { return [y, st.mu * (1 - x * x) * y - x]; }, div: function (x) { return st.mu * (1 - x * x); }, divTxt: function () { return 'μ(1 − x²)'; } },
     };
+    var st = { sys: 'pend', gam: 0.2, mu: 1.0, ens: true, trajs: [], E: null, playing: !api.reduced, speed: 2 };
+    var DT = 0.01, R0 = 0.3;
+    function S() { return SYS[st.sys]; }
+    function fmt(v, d) { return (v < 0 ? '−' : '') + Math.abs(v).toFixed(d); }
 
-    // ── 조작부 (모드별)
-    function lab(s) { return s.input.parentNode; }
-    var C = { osc: [], pend: [], liss: [] };
-    var sB = api.slider({ id: 'mj-phase-space-explorer-beta', label: '감쇠 β / ω₀', min: 0, max: 1.5, step: 0.01, value: st.beta,
-      format: function (v) { return v.toFixed(2); }, onInput: function (v) { st.beta = v; resetOsc(); } });
-    C.osc.push(lab(sB));
-    var gO = api.group(); C.osc.push(gO);
-    api.button('감쇠 없음', function () { sB.set(0); }, { parent: gO });
-    api.button('Q = 5 (β = 0.1)', function () { sB.set(0.1); }, { parent: gO });
-    api.button('임계 (β = 1)', function () { sB.set(1); }, { parent: gO });
-    api.button('과감쇠 (β = 1.5)', function () { sB.set(1.5); }, { parent: gO });
-    var sT = api.slider({ id: 'mj-phase-space-explorer-theta', label: '처음 각 θ₀ (°, 가만히 놓음)', min: 1, max: 179, step: 1, value: st.th0,
-      format: function (v) { return v.toFixed(0) + '°'; }, onInput: function (v) { st.th0 = v; resetPend(); } });
-    C.pend.push(lab(sT));
-    var gP = api.group(); C.pend.push(gP);
-    [10, 60, 90, 150, 170].forEach(function (d) { api.button(d + '°', function () { sT.set(d); }, { parent: gP }); });
-    var sR = api.slider({ id: 'mj-phase-space-explorer-ratio', label: '진동수 비 ω_y / ω_x', min: 0.5, max: 3, step: 0.01, value: st.ratio,
-      format: function (v) { return st.irr ? '√2 ≈ 1.414' : v.toFixed(2); }, onInput: function (v) { if (!setting) st.irr = false; st.ratio = v; resetLiss(); } });
-    var sD = api.slider({ id: 'mj-phase-space-explorer-delta', label: '위상차 δ', min: 0, max: Math.PI, step: Math.PI / 48, value: st.delta,
-      format: function (v) { return (v / Math.PI).toFixed(2) + 'π'; }, onInput: function (v) { st.delta = v; resetLiss(); } });
-    C.liss.push(lab(sR), lab(sD));
-    var gL = api.group(); C.liss.push(gL);
-    var setting = false;
-    [['1/1', 1], ['1/2', 0.5], ['2/3', 2 / 3], ['3/4', 0.75], ['√2', Math.SQRT2]].forEach(function (b) {
-      api.button(b[0], function () { setting = true; st.irr = b[0] === '√2'; sR.set(b[1]); if (st.irr) st.ratio = Math.SQRT2; setting = false; resetLiss(); }, { parent: gL });
+    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 0.95 : 0.58; }, label: '위상 평면의 흐름 화살표, 고정점, 궤적과 앙상블' });
+    var ctx = cv.ctx, c = cv.canvas;
+    c.style.cursor = 'crosshair';
+    c.style.touchAction = 'none';
+
+    var rSys = api.readout('계 ');
+    var rT = api.readout('t ');
+    var rA = api.readout('앙상블 넓이 A/A₀ ');
+    var rTh = api.readout('이론값 ');
+    var rDiv = api.readout('발산 ∇·v ');
+
+    var gSys = api.group();
+    var sysBtns = {};
+    ['ho', 'pend', 'damp', 'vdp'].forEach(function (k) {
+      sysBtns[k] = api.button(SYS[k].name, function () { setSys(k); }, { toggle: true, parent: gSys, pressed: k === st.sys });
     });
-    var gC = api.group();
-    var playBtn = api.button('일시 정지', function () { if (loop.wanted) { loop.pause(); } else { loop.play(); } updPlay(); }, { parent: gC, primary: true });
-    api.button('처음부터', function () { reset(); }, { parent: gC });
-    function updPlay() { playBtn.textContent = loop.wanted ? '일시 정지' : '재생'; }
+    var gPar = api.group();
+    var sG = api.slider({ id: 'mj-phase-space-explorer-gam', label: '감쇠 γ', min: 0, max: 1, step: 0.01, value: st.gam, parent: gPar,
+      format: function (v) { return v.toFixed(2); }, onInput: function (v) { st.gam = v; restartAll(); } });
+    var sM = api.slider({ id: 'mj-phase-space-explorer-mu', label: '반데르폴 μ', min: 0, max: 3, step: 0.05, value: st.mu, parent: gPar,
+      format: function (v) { return v.toFixed(2); }, onInput: function (v) { st.mu = v; restartAll(); } });
+    var gAct = api.group();
+    var bEns = api.button('앙상블', function () { st.ens = !st.ens; bEns.setAttribute('aria-pressed', st.ens ? 'true' : 'false'); }, { toggle: true, parent: gAct, pressed: st.ens });
+    var bPlay = api.button(st.playing ? '멈춤' : '재생', function () {
+      st.playing = !st.playing; bPlay.textContent = st.playing ? '멈춤' : '재생';
+      if (st.playing) loop.play(); else loop.pause();
+    }, { parent: gAct });
+    api.button('지우기', function () { st.trajs = []; st.E = null; draw(); }, { parent: gAct });
 
-    // ── 계산
-    function rk4(f, y, h) {
-      var k1 = f(y), y2 = [], i, n = y.length;
-      for (i = 0; i < n; i++) y2[i] = y[i] + h / 2 * k1[i];
-      var k2 = f(y2); for (i = 0; i < n; i++) y2[i] = y[i] + h / 2 * k2[i];
-      var k3 = f(y2); for (i = 0; i < n; i++) y2[i] = y[i] + h * k3[i];
-      var k4 = f(y2), out = [];
-      for (i = 0; i < n; i++) out[i] = y[i] + h / 6 * (k1[i] + 2 * k2[i] + 2 * k3[i] + k4[i]);
+    function updSliders() {
+      sG.input.disabled = st.sys !== 'damp';
+      sM.input.disabled = st.sys !== 'vdp';
+      sG.input.parentNode.style.opacity = st.sys === 'damp' ? 1 : 0.45;
+      sM.input.parentNode.style.opacity = st.sys === 'vdp' ? 1 : 0.45;
+    }
+
+    // ── 적분 ──
+    function rk4(x, y, h) {
+      var f = S().f;
+      var k1 = f(x, y), k2 = f(x + h / 2 * k1[0], y + h / 2 * k1[1]);
+      var k3 = f(x + h / 2 * k2[0], y + h / 2 * k2[1]), k4 = f(x + h * k3[0], y + h * k3[1]);
+      return [x + h * (k1[0] + 2 * k2[0] + 2 * k3[0] + k4[0]) / 6, y + h * (k1[1] + 2 * k2[1] + 2 * k3[1] + k4[1]) / 6];
+    }
+    function flowTo(x, y, t) {   // 처음 점에서 시간 t 만큼(정확히 DT 걸음 수만큼)
+      var n = Math.round(t / DT), p = [x, y];
+      for (var i = 0; i < n; i++) p = rk4(p[0], p[1], DT);
+      return p;
+    }
+
+    // ── 궤적 ──
+    function addTraj(x, y) {
+      st.trajs.push({ x0: x, y0: y, x: x, y: y, pts: [[x, y]], t: 0, done: false });
+      if (st.trajs.length > 10) st.trajs.shift();
+    }
+    function inRange(x, y) {
+      var s = S(), wx = s.xr[1] - s.xr[0], wy = s.yr[1] - s.yr[0];
+      return x > s.xr[0] - wx && x < s.xr[1] + wx && y > s.yr[0] - wy && y < s.yr[1] + wy;
+    }
+    function stepTraj(tr, nsteps) {
+      for (var i = 0; i < nsteps && !tr.done; i++) {
+        var p = rk4(tr.x, tr.y, DT); tr.x = p[0]; tr.y = p[1]; tr.t += DT;
+        if (i % 3 === 0) tr.pts.push([tr.x, tr.y]);
+        if (!inRange(tr.x, tr.y) || tr.t > 80 || tr.pts.length > 9000) tr.done = true;
+      }
+    }
+
+    // ── 앙상블 ──
+    function makeEns(x, y) {
+      var pts = [], i, j;
+      for (i = 1; i <= 10; i++) {       // 고리 10개 × 50점 = 500점
+        var r = R0 * (i - 0.5) / 10;
+        for (j = 0; j < 50; j++) { var a = 2 * Math.PI * (j + 0.5 * (i % 2)) / 50; pts.push([x + r * Math.cos(a), y + r * Math.sin(a)]); }
+      }
+      var M = 400, bnd = [];
+      for (i = 0; i < M; i++) { var a2 = 2 * Math.PI * i / M; bnd.push({ a: a2, x: x + R0 * Math.cos(a2), y: y + R0 * Math.sin(a2) }); }
+      st.E = { cx: x, cy: y, pts: pts, bnd: bnd, t: 0, A0: area(bnd), done: false };
+    }
+    function area(b) {
+      var s = 0, n = b.length;
+      for (var i = 0; i < n; i++) { var p = b[i], q = b[(i + 1) % n]; s += p.x * q.y - q.x * p.y; }
+      return Math.abs(s) / 2;
+    }
+    function refine(E) {   // 경계 점 사이가 벌어지면 처음 원 위의 가운데 각에서 다시 적분해 채운다
+      var s = S(), sx = cv.w / (s.xr[1] - s.xr[0]), sy = cv.h / (s.yr[1] - s.yr[0]);
+      var tol2 = 36, added = 0;
+      for (var i = 0; i < E.bnd.length && E.bnd.length < 6000 && added < 400; i++) {
+        var p = E.bnd[i], q = E.bnd[(i + 1) % E.bnd.length];
+        var dx = (q.x - p.x) * sx, dy = (q.y - p.y) * sy;
+        if (dx * dx + dy * dy > tol2) {
+          var qa = q.a < p.a ? q.a + 2 * Math.PI : q.a, am = (p.a + qa) / 2;
+          var z = flowTo(E.cx + R0 * Math.cos(am), E.cy + R0 * Math.sin(am), E.t);
+          E.bnd.splice(i + 1, 0, { a: am % (2 * Math.PI), x: z[0], y: z[1] }); added++; i++;
+        }
+      }
+    }
+    function stepEns(E, nsteps) {
+      for (var k = 0; k < nsteps; k++) {
+        var i, p;
+        for (i = 0; i < E.pts.length; i++) { p = E.pts[i]; var z = rk4(p[0], p[1], DT); p[0] = z[0]; p[1] = z[1]; }
+        for (i = 0; i < E.bnd.length; i++) { p = E.bnd[i]; var w = rk4(p.x, p.y, DT); p.x = w[0]; p.y = w[1]; }
+        E.t += DT;
+      }
+      refine(E);
+      if (E.t > 40 || E.bnd.length >= 6000) E.done = true;
+    }
+
+    // ── 고정점 ──
+    function fixedPoints() {
+      var s = st.sys, out = [];
+      if (s === 'ho') out.push({ x: 0, y: 0, k: 'center' });
+      else if (s === 'pend' || s === 'damp') {
+        for (var k = -2; k <= 2; k++) {
+          var kind = s === 'pend' || st.gam === 0 ? 'center' : (st.gam >= 2 ? 'snode' : 'sspiral');
+          out.push({ x: 2 * Math.PI * k, y: 0, k: kind });
+        }
+        for (var m = -2; m <= 1; m++) out.push({ x: Math.PI * (2 * m + 1), y: 0, k: 'saddle' });
+      } else {
+        out.push({ x: 0, y: 0, k: st.mu === 0 ? 'center' : (st.mu >= 2 ? 'unode' : 'uspiral') });
+      }
       return out;
     }
-    var OSC_T = 30, OSC_H = 0.01, osc = [];
-    function resetOsc() {
-      var b = st.beta, y = [st.x0, st.v0];
-      osc = [y];
-      var f = function (s) { return [s[1], -2 * b * s[1] - s[0]]; };
-      for (var i = 0; i < OSC_T / OSC_H; i++) { y = rk4(f, y, OSC_H); osc.push(y); }
-      st.t = startT(); draw();
-    }
-    function ellK(k) {   // 제1종 완전 타원 적분 (산술–기하 평균)
-      var a = 1, g = Math.sqrt(1 - k * k);
-      for (var i = 0; i < 40; i++) { var a2 = (a + g) / 2; g = Math.sqrt(a * g); a = a2; }
-      return Math.PI / (2 * a);
-    }
-    var pend = [], pendT = 0;
-    function resetPend() {
-      var th = st.th0 * Math.PI / 180;
-      pendT = 4 * ellK(Math.sin(th / 2));
-      var n = 2000, h = pendT / n, y = [th, 0];
-      pend = [y];
-      var f = function (s) { return [s[1], -Math.sin(s[0])]; };
-      for (var i = 0; i < n; i++) { y = rk4(f, y, h); pend.push(y); }
-      st.t = startT(); draw();
-    }
-    function frac(r) {   // 분모 ≤ 100 인 기약 분수
-      for (var q = 1; q <= 100; q++) { var p = Math.round(r * q); if (Math.abs(p / q - r) < 1e-6) { var g = gcd(p, q); return [p / g, q / g]; } }
-      return null;
-    }
-    function gcd(a, b) { return b ? gcd(b, a % b) : a; }
-    var lissP = null;
-    function resetLiss() { lissP = st.irr ? null : frac(st.ratio); st.t = startT(); draw(); }
-    function startT() {   // 움직임 줄이기: 최종 상태를 바로 보인다
-      if (!api.reduced) return 0;
-      return st.mode === 'osc' ? OSC_T : st.mode === 'pend' ? pendT * 0.999 : (lissP ? TAU * lissP[1] : 80 * TAU);
-    }
-    function reset() { if (st.mode === 'osc') resetOsc(); else if (st.mode === 'pend') resetPend(); else resetLiss(); }
+    var KIND = { center: '중심', sspiral: '안정 나선점', snode: '안정 마디점', uspiral: '불안정 나선점', unode: '불안정 마디점', saddle: '안장점' };
 
-    function setMode(m) {
-      st.mode = m;
-      mBtns.forEach(function (b, i) { b.setAttribute('aria-pressed', modes[i][0] === m ? 'true' : 'false'); });
-      Object.keys(C).forEach(function (k) { C[k].forEach(function (e) { e.style.display = k === m ? '' : 'none'; }); });
-      Object.keys(R).forEach(function (k) { R[k].forEach(function (r) { r.el.style.display = k === m ? '' : 'none'; }); });
-      reset();
+    // ── 그리기 ──
+    function X(x) { var s = S(); return (x - s.xr[0]) / (s.xr[1] - s.xr[0]) * cv.w; }
+    function Y(y) { var s = S(); return cv.h - (y - s.yr[0]) / (s.yr[1] - s.yr[0]) * cv.h; }
+    function symbol(T, x, y, k) {
+      ctx.lineWidth = 2;
+      if (k === 'saddle') {
+        ctx.beginPath(); ctx.moveTo(x, y - 7); ctx.lineTo(x + 7, y); ctx.lineTo(x, y + 7); ctx.lineTo(x - 7, y); ctx.closePath();
+        ctx.fillStyle = T.figPaper; ctx.fill(); ctx.strokeStyle = T.figRed; ctx.stroke();
+      } else if (k === 'center') {
+        ctx.beginPath(); ctx.arc(x, y, 6, 0, 2 * Math.PI); ctx.fillStyle = T.figPaper; ctx.fill(); ctx.strokeStyle = T.figInk; ctx.stroke();
+      } else if (k === 'sspiral' || k === 'snode') {
+        ctx.beginPath(); ctx.arc(x, y, 6, 0, 2 * Math.PI); ctx.fillStyle = T.figInk; ctx.fill();
+      } else {
+        ctx.beginPath(); ctx.arc(x, y, 6.5, 0, 2 * Math.PI); ctx.fillStyle = T.figPaper; ctx.fill(); ctx.strokeStyle = T.figAmber; ctx.stroke();
+        ctx.beginPath(); ctx.arc(x, y, 2, 0, 2 * Math.PI); ctx.fillStyle = T.figAmber; ctx.fill();
+      }
     }
-
-    // ── 그리기 도우미
-    function fr(T, x, y, w, h) {
-      ctx.strokeStyle = T.figLine; ctx.lineWidth = 1; ctx.strokeRect(x, y, w, h);
-    }
-    function txt(T, s, x, y, al, col, bold) {
-      ctx.fillStyle = col || T.figInk; ctx.font = (bold ? '600 ' : '') + '12px ' + T.fontBody; ctx.textAlign = al || 'left'; ctx.fillText(s, x, y);
-    }
-    function layout() {
-      var W = cv.w, H = cv.h, nar = W < 560;
-      if (nar) { var sN = Math.min(W - 70, H * 0.52); return { nar: true, A: { x: 40, y: 22, w: W - 52, h: H * 0.3 }, B: { x: (W - sN) / 2 + 10, y: 22 + H * 0.3 + 52, s: sN } }; }
-      var s = Math.min(H - 50, W * 0.42);
-      return { nar: false, A: { x: 46, y: 24, w: W - s - 130, h: H - 60 }, B: { x: W - s - 40, y: 18, s: s } };
-    }
-
     function draw() {
-      var T = api.tokens();
-      ctx.clearRect(0, 0, cv.w, cv.h);
-      if (st.mode === 'osc') drawOsc(T); else if (st.mode === 'pend') drawPend(T); else drawLiss(T);
-    }
-
-    function drawOsc(T) {
-      var L = layout(), A = L.A, B = L.B, n = Math.min(osc.length - 1, Math.round(st.t / OSC_H));
-      var E0 = st.x0 * st.x0 + st.v0 * st.v0 || 1, E = (osc[n][0] * osc[n][0] + osc[n][1] * osc[n][1]) / E0;
-      // 시간 그래프
-      var bw = L.nar ? 0 : 0;
-      var xm = 1.6;
-      var X = function (t) { return A.x + t / OSC_T * A.w; }, Y = function (v) { return A.y + A.h / 2 - v / xm * A.h / 2; };
-      fr(T, A.x, A.y, A.w, A.h);
-      ctx.strokeStyle = T.figLine; ctx.beginPath(); ctx.moveTo(A.x, Y(0)); ctx.lineTo(A.x + A.w, Y(0)); ctx.stroke();
-      ctx.font = '11px ' + T.fontMono; ctx.fillStyle = T.figMuted; ctx.textAlign = 'center';
-      for (var k = 0; k <= 30; k += 10) ctx.fillText(String(k), X(k), A.y + A.h + 13);
-      ctx.textAlign = 'right'; [-1, 0, 1].forEach(function (v) { ctx.fillText(v < 0 ? '−1' : String(v), A.x - 4, Y(v) + 4); });
-      txt(T, 'x(t)', A.x + 4, A.y - 6, 'left', T.figInk, true);
-      txt(T, 't (단위 1/ω₀)', A.x + A.w, A.y + A.h + 26, 'right', T.figMuted);
-      if (st.beta < 1 && st.beta > 0) {
-        var a0 = Math.sqrt(st.x0 * st.x0 + Math.pow((st.v0 + st.beta * st.x0) / Math.sqrt(1 - st.beta * st.beta), 2));
-        ctx.setLineDash([4, 4]); ctx.strokeStyle = T.figMuted; ctx.lineWidth = 1;
-        [1, -1].forEach(function (s) { ctx.beginPath(); for (var t = 0; t <= OSC_T; t += 0.2) { var yy = Y(s * a0 * Math.exp(-st.beta * t)); if (t === 0) ctx.moveTo(X(t), yy); else ctx.lineTo(X(t), yy); } ctx.stroke(); });
+      var T = api.tokens(), s = S(), w = cv.w, h = cv.h;
+      ctx.clearRect(0, 0, w, h);
+      ctx.fillStyle = T.figPaper; ctx.fillRect(0, 0, w, h);
+      ctx.font = '12px ' + T.fontBody;
+      // 눈금선과 축
+      ctx.strokeStyle = T.figLine; ctx.lineWidth = 0.6; ctx.setLineDash([2, 4]);
+      var xt = (s.xl === 'θ') ? [-2 * Math.PI, -Math.PI, Math.PI, 2 * Math.PI] : [];
+      if (!xt.length) for (var q = Math.ceil(s.xr[0]); q <= s.xr[1]; q++) if (q) xt.push(q);
+      xt.forEach(function (v) { ctx.beginPath(); ctx.moveTo(X(v), 0); ctx.lineTo(X(v), h); ctx.stroke(); });
+      ctx.setLineDash([]);
+      ctx.strokeStyle = T.figMuted; ctx.lineWidth = 1;
+      ctx.beginPath(); ctx.moveTo(0, Y(0)); ctx.lineTo(w, Y(0)); ctx.moveTo(X(0), 0); ctx.lineTo(X(0), h); ctx.stroke();
+      ctx.fillStyle = T.figMuted; ctx.textAlign = 'center';
+      xt.forEach(function (v) {
+        var lab = s.xl === 'θ' ? ({ '-2': '−2π', '-1': '−π', '1': 'π', '2': '2π' })[Math.round(v / Math.PI)] : (v < 0 ? '−' + (-v) : '' + v);
+        ctx.fillText(lab, X(v), Y(0) + 15);
+      });
+      ctx.textAlign = 'left';
+      ctx.fillText(s.yl, X(0) + 6, 14); ctx.textAlign = 'right'; ctx.fillText(s.xl, w - 6, Y(0) - 6); ctx.textAlign = 'left';
+      // 화살표장
+      var nx = w < 560 ? 15 : 24, ny = Math.round(nx * h / w);
+      ctx.strokeStyle = T.figLine; ctx.fillStyle = T.figLine; ctx.lineWidth = 1.1;
+      for (var i = 0; i < nx; i++) for (var j = 0; j < ny; j++) {
+        var px = (i + 0.5) / nx * w, py = (j + 0.5) / ny * h;
+        var xx = s.xr[0] + px / w * (s.xr[1] - s.xr[0]), yy = s.yr[1] - py / h * (s.yr[1] - s.yr[0]);
+        var v = s.f(xx, yy), vx = v[0] / (s.xr[1] - s.xr[0]) * w, vy = -v[1] / (s.yr[1] - s.yr[0]) * h, L = Math.hypot(vx, vy);
+        if (L < 1e-9) continue;
+        var ux = vx / L, uy = vy / L, a = Math.min(w / nx, h / ny) * 0.36;
+        ctx.beginPath(); ctx.moveTo(px - ux * a, py - uy * a); ctx.lineTo(px + ux * a, py + uy * a); ctx.stroke();
+        ctx.beginPath(); ctx.moveTo(px + ux * a, py + uy * a); ctx.lineTo(px + ux * a - ux * 4 - uy * 2.6, py + uy * a - uy * 4 + ux * 2.6);
+        ctx.lineTo(px + ux * a - ux * 4 + uy * 2.6, py + uy * a - uy * 4 - ux * 2.6); ctx.closePath(); ctx.fill();
+      }
+      // 궤적
+      st.trajs.forEach(function (tr) {
+        ctx.strokeStyle = T.figBlue; ctx.lineWidth = 1.8; ctx.beginPath();
+        tr.pts.forEach(function (p, k) { if (k) ctx.lineTo(X(p[0]), Y(p[1])); else ctx.moveTo(X(p[0]), Y(p[1])); });
+        ctx.lineTo(X(tr.x), Y(tr.y)); ctx.stroke();
+        ctx.fillStyle = T.figBlue; ctx.beginPath(); ctx.arc(X(tr.x0), Y(tr.y0), 3, 0, 2 * Math.PI); ctx.fill();
+        if (!tr.done) { ctx.beginPath(); ctx.arc(X(tr.x), Y(tr.y), 4.5, 0, 2 * Math.PI); ctx.fill(); }
+      });
+      // 앙상블
+      if (st.E) {
+        var E = st.E;
+        ctx.beginPath();
+        E.bnd.forEach(function (p, k) { if (k) ctx.lineTo(X(p.x), Y(p.y)); else ctx.moveTo(X(p.x), Y(p.y)); });
+        ctx.closePath();
+        ctx.fillStyle = T.figSoftRed; ctx.fill(); ctx.strokeStyle = T.figRed; ctx.lineWidth = 1.4; ctx.stroke();
+        ctx.fillStyle = T.figRed;
+        E.pts.forEach(function (p) { ctx.fillRect(X(p[0]) - 1, Y(p[1]) - 1, 2, 2); });
+        ctx.strokeStyle = T.figRed; ctx.setLineDash([3, 3]); ctx.lineWidth = 1;
+        ctx.beginPath(); ctx.ellipse(X(E.cx), Y(E.cy), R0 / (s.xr[1] - s.xr[0]) * w, R0 / (s.yr[1] - s.yr[0]) * h, 0, 0, 2 * Math.PI); ctx.stroke();
         ctx.setLineDash([]);
       }
-      ctx.strokeStyle = T.figBlue; ctx.lineWidth = 2; ctx.beginPath();
-      for (var i = 0; i <= n; i += 2) { var p = osc[i]; if (i === 0) ctx.moveTo(X(i * OSC_H), Y(p[0])); else ctx.lineTo(X(i * OSC_H), Y(p[0])); }
-      ctx.stroke();
-      // 에너지 막대
-      var ex = L.nar ? A.x + A.w - 18 : A.x + A.w + 20, ey = L.nar ? B.y : A.y, eh = L.nar ? B.s : A.h;
-      ctx.fillStyle = T.figPanel; ctx.fillRect(ex, ey, 16, eh); fr(T, ex, ey, 16, eh);
-      ctx.fillStyle = T.figAmber; ctx.fillRect(ex, ey + eh * (1 - Math.min(E, 1)), 16, eh * Math.min(E, 1));
-      txt(T, 'E/E₀', ex + 8, ey + eh + 14, 'center', T.figMuted);
-      // 위상 공간
-      var pm = 1.6, s = L.nar ? B.s : B.s, bx = L.nar ? B.x - 20 : B.x;
-      var PX = function (v) { return bx + (v + pm) / (2 * pm) * s; }, PY = function (v) { return B.y + (pm - v) / (2 * pm) * s; };
-      fr(T, bx, B.y, s, s);
-      ctx.strokeStyle = T.figLine; ctx.beginPath(); ctx.moveTo(bx, PY(0)); ctx.lineTo(bx + s, PY(0)); ctx.moveTo(PX(0), B.y); ctx.lineTo(PX(0), B.y + s); ctx.stroke();
-      ctx.setLineDash([3, 4]); ctx.strokeStyle = T.figLine;
-      var r0 = Math.sqrt(E0);
-      ctx.beginPath(); ctx.arc(PX(0), PY(0), r0 / (2 * pm) * s, 0, TAU); ctx.stroke(); ctx.setLineDash([]);
-      ctx.strokeStyle = T.figViolet; ctx.lineWidth = 2; ctx.beginPath();
-      for (i = 0; i <= n; i++) { p = osc[i]; if (i === 0) ctx.moveTo(PX(p[0]), PY(p[1])); else ctx.lineTo(PX(p[0]), PY(p[1])); }
-      ctx.stroke();
-      p = osc[n];
-      ctx.beginPath(); ctx.arc(PX(p[0]), PY(p[1]), 5.5, 0, TAU); ctx.fillStyle = T.figRed; ctx.fill();
-      ctx.beginPath(); ctx.arc(PX(st.x0), PY(st.v0), 3.5, 0, TAU); ctx.fillStyle = T.figInk; ctx.fill();
-      txt(T, '위상 공간 (x, p/mω₀) — 눌러서 처음 상태 고르기', bx, B.y - 5, 'left', T.figInk, true);
-      ctx.font = '11px ' + T.fontBody; ctx.fillStyle = T.figMuted; ctx.textAlign = 'right'; ctx.fillText('x', bx + s - 4, PY(0) - 4);
-      ctx.textAlign = 'left'; ctx.fillText('p/mω₀', PX(0) + 4, B.y + 12);
-      ctx.fillText('점선: 처음 에너지의 궤적', bx + 4, B.y + s - 6);
-      geomB = { x: bx, y: B.y, s: s, pm: pm };
-      var b = st.beta;
-      R.osc[0].set(b === 0 ? '감쇠 없음 (닫힌 궤적)' : b < 1 ? '약감쇠 (나선)' : b === 1 ? '임계 감쇠' : '과감쇠');
-      R.osc[1].set(b === 0 ? '∞' : (1 / (2 * b)).toFixed(2));
-      R.osc[2].set(E.toFixed(3));
-    }
-    var geomB = null;
-    cv.canvas.addEventListener('pointerdown', function (e) {
-      if (st.mode !== 'osc' || !geomB) return;
-      var r = cv.canvas.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top, g = geomB;
-      if (x < g.x || x > g.x + g.s || y < g.y || y > g.y + g.s) return;
-      st.x0 = Math.max(-1.5, Math.min(1.5, (x - g.x) / g.s * 2 * g.pm - g.pm));
-      st.v0 = Math.max(-1.5, Math.min(1.5, g.pm - (y - g.y) / g.s * 2 * g.pm));
-      resetOsc(); if (!api.reduced) { loop.play(); updPlay(); }
-    });
-
-    var CONT = [0.2, 0.5, 0.8, 1.2, 1.5, 1.8, 2.5, 3.0];
-    function drawPend(T) {
-      var L = layout(), A = L.A, B = L.B;
-      var n = pend.length - 1, i = Math.round(((st.t % pendT) / pendT) * n), p = pend[i];
-      // 왼쪽: 진자 그림
-      var cx = A.x + A.w / 2, cy = A.y + A.h * 0.42, len = Math.min(A.w, A.h) * 0.38;
-      ctx.strokeStyle = T.figLine; ctx.setLineDash([3, 4]);
-      ctx.beginPath(); ctx.arc(cx, cy, len, 0, TAU); ctx.stroke();
-      ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(cx, cy + len + 10); ctx.stroke(); ctx.setLineDash([]);
-      var th0 = st.th0 * Math.PI / 180;
-      ctx.strokeStyle = T.figAmber; ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(cx, cy, len, Math.PI / 2 - th0, Math.PI / 2 + th0); ctx.stroke();
-      var bxp = cx + len * Math.sin(p[0]), byp = cy + len * Math.cos(p[0]);
-      ctx.strokeStyle = T.figInk; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(bxp, byp); ctx.stroke();
-      ctx.beginPath(); ctx.arc(bxp, byp, 9, 0, TAU); ctx.fillStyle = T.figBlue; ctx.fill();
-      ctx.beginPath(); ctx.arc(cx, cy, 3, 0, TAU); ctx.fillStyle = T.figInk; ctx.fill();
-      txt(T, '주황 호: 진폭 ±θ₀', A.x + 4, A.y + A.h - 4, 'left', T.figMuted);
-      // 오른쪽: 위상 평면
-      var s = B.s, bx = L.nar ? B.x - 20 : B.x, thm = 1.15 * Math.PI, wm = 2.6;
-      var PX = function (v) { return bx + (v + thm) / (2 * thm) * s; }, PY = function (v) { return B.y + (wm - v) / (2 * wm) * s; };
-      fr(T, bx, B.y, s, s);
-      ctx.save(); ctx.beginPath(); ctx.rect(bx, B.y, s, s); ctx.clip();
-      ctx.strokeStyle = T.figLine; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(bx, PY(0)); ctx.lineTo(bx + s, PY(0)); ctx.moveTo(PX(0), B.y); ctx.lineTo(PX(0), B.y + s); ctx.stroke();
-      function contour(e, col, w) {
-        ctx.strokeStyle = col; ctx.lineWidth = w;
-        [1, -1].forEach(function (sg) {
-          ctx.beginPath(); var on = false;
-          for (var j = 0; j <= 400; j++) {
-            var th = -thm + 2 * thm * j / 400, q = 2 * (e - (1 - Math.cos(th)));
-            if (q < 0) { on = false; continue; }
-            var xx = PX(th), yy = PY(sg * Math.sqrt(q));
-            if (!on) { ctx.moveTo(xx, yy); on = true; } else ctx.lineTo(xx, yy);
-          }
-          ctx.stroke();
-        });
-      }
-      CONT.forEach(function (e) { contour(e, T.figLine, 1); });
-      contour(2, T.figRed, 2.2);
-      ctx.strokeStyle = T.figViolet; ctx.lineWidth = 2.4; ctx.beginPath();
-      for (var j = 0; j <= i; j++) { var q = pend[j]; if (j === 0) ctx.moveTo(PX(q[0]), PY(q[1])); else ctx.lineTo(PX(q[0]), PY(q[1])); }
-      if (st.t >= pendT) { for (j = i; j <= n; j++) { q = pend[j]; ctx.lineTo(PX(q[0]), PY(q[1])); } }
-      ctx.stroke();
-      ctx.beginPath(); ctx.arc(PX(p[0]), PY(p[1]), 5.5, 0, TAU); ctx.fillStyle = T.figRed; ctx.fill();
-      [-Math.PI, Math.PI].forEach(function (th) { ctx.beginPath(); ctx.arc(PX(th), PY(0), 4.5, 0, TAU); ctx.fillStyle = T.figPaper; ctx.fill(); ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.5; ctx.stroke(); });
-      ctx.beginPath(); ctx.arc(PX(0), PY(0), 4, 0, TAU); ctx.fillStyle = T.figInk; ctx.fill();
-      ctx.restore();
-      ctx.font = '11px ' + T.fontMono; ctx.fillStyle = T.figMuted; ctx.textAlign = 'center';
-      ctx.fillText('−π', PX(-Math.PI), B.y + s + 13); ctx.fillText('0', PX(0), B.y + s + 13); ctx.fillText('π', PX(Math.PI), B.y + s + 13);
-      txt(T, 'θ–θ̇/ω₀ 평면 (빨강: 분리선)', bx, B.y - 5, 'left', T.figInk, true);
-      ctx.font = '11px ' + T.fontBody; ctx.fillStyle = T.figMuted; ctx.textAlign = 'right'; ctx.fillText('θ', bx + s - 4, PY(0) - 4);
-      var ex = 2 * ellK(Math.sin(th0 / 2)) / Math.PI;
-      R.pend[0].set(ex.toFixed(4));
-      R.pend[1].set((1 + th0 * th0 / 16).toFixed(4));
-      R.pend[2].set(st.th0 < 30 ? '거의 조화 진동 (타원)' : '왕복 (닫힌 고리, 분리선 안쪽)');
-    }
-
-    function drawLiss(T) {
-      var L = layout(), A = L.A, B = L.B, rr = st.irr ? Math.SQRT2 : st.ratio;
-      var Tc = lissP ? TAU * lissP[1] : Infinity;      // ω_x = 1: 공통 주기 = q·T_x
-      var tmax = Math.min(st.t, isFinite(Tc) ? Tc : 80 * TAU);
-      // 왼쪽: x(t), y(t)
-      var hh = (A.h - 20) / 2, win = 4 * TAU;
-      var t0 = Math.max(0, st.t - win);
-      [['x(t) = cos t', function (t) { return Math.cos(t); }, T.figBlue, A.y], ['y(t) = cos(ω_y t − δ)', function (t) { return Math.cos(rr * t - st.delta); }, T.figGreen, A.y + hh + 20]].forEach(function (g) {
-        fr(T, A.x, g[3], A.w, hh);
-        ctx.strokeStyle = g[2]; ctx.lineWidth = 2; ctx.beginPath();
-        for (var j = 0; j <= 300; j++) { var t = t0 + win * j / 300, xx = A.x + j / 300 * A.w, yy = g[3] + hh / 2 - g[1](t) * hh * 0.42; if (j === 0) ctx.moveTo(xx, yy); else ctx.lineTo(xx, yy); }
-        ctx.stroke();
-        txt(T, g[0], A.x + 4, g[3] + 13, 'left', g[2], true);
+      // 고정점과 범례
+      var fps = fixedPoints(), used = {};
+      fps.forEach(function (fp) { if (fp.x >= s.xr[0] && fp.x <= s.xr[1]) { symbol(T, X(fp.x), Y(fp.y), fp.k); used[fp.k] = 1; } });
+      var lx = 10, ly = h - 12;
+      ctx.font = '12px ' + T.fontBody;
+      Object.keys(used).forEach(function (k) {
+        var tw = ctx.measureText(KIND[k]).width;
+        ctx.fillStyle = T.figPaper; ctx.globalAlpha = 0.85; ctx.fillRect(lx - 4, ly - 12, tw + 26, 18); ctx.globalAlpha = 1;
+        symbol(T, lx + 6, ly - 3, k);
+        ctx.fillStyle = T.figInk; ctx.textAlign = 'left'; ctx.fillText(KIND[k], lx + 16, ly + 1);
+        lx += tw + 34;
       });
-      txt(T, '시간 창: 최근 4T_x', A.x + A.w, A.y + A.h + 14, 'right', T.figMuted);
-      // 오른쪽: 리사주
-      var s = B.s, bx = L.nar ? B.x - 20 : B.x, m = 10;
-      var PX = function (v) { return bx + m + (v + 1) / 2 * (s - 2 * m); }, PY = function (v) { return B.y + m + (1 - v) / 2 * (s - 2 * m); };
-      fr(T, bx, B.y, s, s);
-      ctx.strokeStyle = T.figLine; ctx.setLineDash([3, 4]); ctx.strokeRect(PX(-1), PY(1), PX(1) - PX(-1), PY(-1) - PY(1)); ctx.setLineDash([]);
-      ctx.strokeStyle = T.figViolet; ctx.lineWidth = isFinite(Tc) ? 2 : 1.2; ctx.beginPath();
-      var N = Math.max(2, Math.ceil(tmax / 0.02));
-      for (var j = 0; j <= N; j++) { var t = tmax * j / N, X = PX(Math.cos(t)), Y = PY(Math.cos(rr * t - st.delta)); if (j === 0) ctx.moveTo(X, Y); else ctx.lineTo(X, Y); }
-      ctx.stroke();
-      var tc = st.t;
-      ctx.beginPath(); ctx.arc(PX(Math.cos(tc)), PY(Math.cos(rr * tc - st.delta)), 5.5, 0, TAU); ctx.fillStyle = T.figRed; ctx.fill();
-      txt(T, '궤적 (x, y) — 점선 상자 −1 ~ 1', bx, B.y - 5, 'left', T.figInk, true);
-      if (lissP) {
-        R.liss[0].set(lissP[0] + ' : ' + lissP[1] + ' (ω_x : ω_y = ' + lissP[1] + ' : ' + lissP[0] + ')');
-        R.liss[1].set(st.t >= Tc ? '닫힌 곡선 (한 바퀴 완성)' : '닫힌다 — 그리는 중');
-        R.liss[2].set(lissP[1] + 'T_x = ' + lissP[0] + 'T_y' + (lissP[1] > 10 ? ' (길다)' : ''));
-      } else {
-        R.liss[0].set('√2 (무리수)');
-        R.liss[1].set('닫히지 않고 상자를 채워 감');
-        R.liss[2].set('없음');
+      if (!st.trajs.length && !st.E) {
+        ctx.fillStyle = T.figMuted; ctx.textAlign = 'center'; ctx.font = '13px ' + T.fontBody;
+        ctx.fillText('평면을 눌러 궤적(또는 앙상블)을 출발시키세요', w / 2, 20); ctx.textAlign = 'left';
       }
+      readouts();
+    }
+    function readouts() {
+      var s = S();
+      rSys.set(s.name + (st.sys === 'damp' ? ' (γ = ' + st.gam.toFixed(2) + ')' : st.sys === 'vdp' ? ' (μ = ' + st.mu.toFixed(2) + ')' : ''));
+      rDiv.set(s.divTxt());
+      if (st.E) {
+        var r = area(st.E.bnd) / st.E.A0;
+        rT.set(st.E.t.toFixed(2));
+        rA.set(r.toFixed(3));
+        if (st.sys === 'ho' || st.sys === 'pend') rTh.set('1 (리우빌)');
+        else if (st.sys === 'damp') rTh.set('e^(−γt) = ' + Math.exp(-st.gam * st.E.t).toFixed(3));
+        else rTh.set('식 없음(발산이 곳마다 다름)');
+      } else { rT.set('–'); rA.set('–'); rTh.set('–'); }
     }
 
-    // ── 시간 진행
+    // ── 진행 ──
     var loop = api.loop(function (dt) {
-      if (dt <= 0) return;
-      if (st.mode === 'osc') { st.t += dt * 4; if (st.t > OSC_T) { st.t = OSC_T; } }
-      else if (st.mode === 'pend') st.t += dt * 2.5;
-      else {
-        st.t += dt * 2.5;
-        if (!lissP && st.t > 80 * TAU) st.t = 0;
-        if (lissP && st.t > 3 * TAU * lissP[1] + 20 * TAU) st.t = TAU * lissP[1];
-      }
+      if (!st.playing) return;
+      var n = Math.max(1, Math.round(st.speed * dt / DT));
+      st.trajs.forEach(function (tr) { stepTraj(tr, n); });
+      if (st.E && !st.E.done) stepEns(st.E, n);
       draw();
     });
+    function restartAll() {
+      var old = st.trajs.map(function (t) { return [t.x0, t.y0]; });
+      st.trajs = []; old.forEach(function (p) { addTraj(p[0], p[1]); });
+      if (st.E) makeEns(st.E.cx, st.E.cy);
+      if (api.reduced) finish();
+      draw();
+    }
+    function finish() {   // 움직임 줄이기: 바로 t = 10 상태를 그린다
+      st.trajs.forEach(function (tr) { stepTraj(tr, 4000); });
+      if (st.E) { while (!st.E.done && st.E.t < 10 - 1e-9) stepEns(st.E, 50); }
+    }
+    function setSys(k) {
+      st.sys = k; st.trajs = []; st.E = null;
+      Object.keys(sysBtns).forEach(function (q) { sysBtns[q].setAttribute('aria-pressed', q === k ? 'true' : 'false'); });
+      updSliders();
+      seed();
+      draw();
+    }
+    function seed() {   // 처음 화면: 몇 개의 궤적과 앙상블 하나
+      var s = st.sys;
+      if (s === 'ho') { addTraj(1, 0); addTraj(2, 0); makeEns(1.5, 0); }
+      else if (s === 'pend') { addTraj(1.0, 0); addTraj(Math.PI - 0.01, 0); addTraj(-6.8, 2.3); makeEns(2.0, 0); }
+      else if (s === 'damp') { addTraj(-6.5, 2.6); addTraj(3.0, 0); makeEns(2.0, 0); }
+      else { addTraj(0.1, 0); addTraj(3.8, 0); makeEns(1.0, 1.0); }
+      // 궤적은 미리 끝까지 그려 둔다(정지 화면에서도 위상 초상이 보이게)
+      st.trajs.forEach(function (tr) { stepTraj(tr, 3000); });
+      if (api.reduced) finish();
+    }
+    function pick(ev) {
+      var r = c.getBoundingClientRect(), s = S();
+      var x = s.xr[0] + (ev.clientX - r.left) / r.width * (s.xr[1] - s.xr[0]);
+      var y = s.yr[1] - (ev.clientY - r.top) / r.height * (s.yr[1] - s.yr[0]);
+      if (st.ens) makeEns(x, y); else addTraj(x, y);
+      if (api.reduced || !st.playing) { finish(); }
+      draw();
+    }
+    c.addEventListener('pointerdown', pick);
+
+    updSliders();
+    seed();
     api.onResize(draw);
-    if (api.onTheme) api.onTheme(draw);
-    setMode('osc');
-    if (api.reduced) loop.pause();
-    updPlay();
+    draw();
+    if (!st.playing) loop.pause();
   },
 });

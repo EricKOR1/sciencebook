@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" role="img" aria-labelledby="t-emag-5-loop-torque d-emag-5-loop-torque">
+  <title id="t-emag-5-loop-torque">그림 전자기학 5-1 균일한 자기장 속 직사각형 고리가 받는 힘과 토크</title>
+  <desc id="d-emag-5-loop-torque">균일한 자기장 B(+z) 속에서 법선(m 방향)이 z축과 θ = 35° 를 이루며 +y 쪽으로 기운 직사각형 고리를 비스듬히 본 그림. 회전축(x축)과 나란한 길이 a 인 두 변은 크기 IaB 이고 방향이 +y, −y 로 반대인 힘을 받으며, 두 힘의 작용선은 회전축에서 (b/2)sinθ 만큼 떨어져 있어 같은 방향의 토크를 준다. 길이 b 인 두 변의 힘(회색)은 x축 위의 같은 선에서 서로 반대 방향이다. 알짜 토크 N = m × B 는 +x 방향으로, m 을 B 쪽으로 돌린다. 힘은 전류 I dl × B 를 외적으로 계산해 그렸다.</desc>
+  <style>
+    .emag-5-loop-torque-ax{fill:none;stroke:var(--fig-ink);stroke-width:1.3}
+    .emag-5-loop-torque-tk{fill:none;stroke:var(--fig-ink);stroke-width:1}
+    .emag-5-loop-torque-gr{fill:none;stroke:var(--fig-line);stroke-width:0.7;stroke-dasharray:2 4}
+    .emag-5-loop-torque-t{font-size:13px;fill:var(--fig-ink)}
+    .emag-5-loop-torque-tb{font-size:14px;fill:var(--fig-ink);font-weight:600}
+    .emag-5-loop-torque-m{font-size:13px;fill:var(--fig-muted)}
+    .emag-5-loop-torque-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .emag-5-loop-torque-blue{fill:var(--fig-blue)} .emag-5-loop-torque-red{fill:var(--fig-red)} .emag-5-loop-torque-green{fill:var(--fig-green)}
+    .emag-5-loop-torque-amber{fill:var(--fig-amber)} .emag-5-loop-torque-violet{fill:var(--fig-violet)} .emag-5-loop-torque-teal{fill:var(--fig-teal)}
+    .emag-5-loop-torque-ink{fill:var(--fig-ink)} .emag-5-loop-torque-mut{fill:var(--fig-muted)}
+  </style>
+  <line x1="133.5" y1="335.4" x2="133.5" y2="82.2" style="stroke:var(--fig-blue);stroke-width:1.8;fill:none"/>
+  <path d="M133.5 74.2 L137.2 83.4 L129.8 83.4 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <line x1="182.3" y1="366.4" x2="182.3" y2="113.1" style="stroke:var(--fig-blue);stroke-width:1.8;fill:none"/>
+  <path d="M182.3 105.1 L186.0 114.4 L178.6 114.4 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <line x1="443.2" y1="360.5" x2="443.2" y2="107.2" style="stroke:var(--fig-blue);stroke-width:1.8;fill:none"/>
+  <path d="M443.2 99.2 L447.0 108.5 L439.5 108.5 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <line x1="473.3" y1="397.0" x2="473.3" y2="143.7" style="stroke:var(--fig-blue);stroke-width:1.8;fill:none"/>
+  <path d="M473.3 135.7 L477.0 145.0 L469.6 145.0 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <line x1="414.1" y1="312.7" x2="414.1" y2="59.4" style="stroke:var(--fig-blue);stroke-width:1.8;fill:none"/>
+  <path d="M414.1 51.4 L417.8 60.7 L410.4 60.7 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <text x="481.3" y="139.7" class="emag-5-loop-torque-tb emag-5-loop-torque-halo" style="fill:var(--fig-blue)"><tspan style="font-weight:700">B</tspan></text>
+  <line x1="398.2" y1="180.9" x2="169.1" y2="314.1" style="stroke:var(--fig-muted);stroke-width:1.2;stroke-dasharray:6 4"/>
+  <path d="M169.1 314.1 L174.7 307.0 L178.0 312.8 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <text x="163.1" y="332.1" text-anchor="middle" class="emag-5-loop-torque-t emag-5-loop-torque-halo"><tspan style="font-style:italic">x</tspan> (회전축)</text>
+  <line x1="300.0" y1="238.0" x2="510.9" y2="272.7" style="stroke:var(--fig-muted);stroke-width:1.2;fill:none;stroke-dasharray:5 4"/>
+  <path d="M517.2 273.7 L509.4 275.4 L510.4 269.6 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <text x="523.2" y="278.7" class="emag-5-loop-torque-t emag-5-loop-torque-halo"><tspan style="font-style:italic">y</tspan></text>
+  <line x1="300.0" y1="238.0" x2="300.0" y2="72.8" style="stroke:var(--fig-muted);stroke-width:1.2;fill:none;stroke-dasharray:5 4"/>
+  <path d="M300.0 66.4 L303.0 73.9 L297.0 73.9 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <text x="306.0" y="64.4" class="emag-5-loop-torque-t emag-5-loop-torque-halo"><tspan style="font-style:italic">z</tspan></text>
+  <path d="M203.4 218.5 L304.2 311.2 L396.6 257.5 L295.8 164.8 Z" style="fill:var(--fig-soft-amber);fill-opacity:0.65;stroke:none"/>
+  <line x1="203.4" y1="218.5" x2="304.2" y2="311.2" style="stroke:var(--fig-amber);stroke-width:3"/>
+  <path d="M258.2 268.9 L247.9 265.0 L253.5 259.0 Z" style="fill:var(--fig-amber);stroke:none"/>
+  <line x1="304.2" y1="311.2" x2="396.6" y2="257.5" style="stroke:var(--fig-amber);stroke-width:3"/>
+  <path d="M355.6 281.3 L348.8 290.0 L344.7 282.9 Z" style="fill:var(--fig-amber);stroke:none"/>
+  <line x1="396.6" y1="257.5" x2="295.8" y2="164.8" style="stroke:var(--fig-amber);stroke-width:3"/>
+  <path d="M341.8 207.1 L352.1 211.0 L346.5 217.0 Z" style="fill:var(--fig-amber);stroke:none"/>
+  <line x1="295.8" y1="164.8" x2="203.4" y2="218.5" style="stroke:var(--fig-amber);stroke-width:3"/>
+  <path d="M244.4 194.7 L251.2 186.0 L255.3 193.1 Z" style="fill:var(--fig-amber);stroke:none"/>
+  <line x1="253.8" y1="264.8" x2="233.2" y2="276.8" style="stroke:var(--fig-muted);stroke-width:2.2;fill:none"/>
+  <path d="M224.9 281.6 L232.3 272.2 L236.8 279.9 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <line x1="350.4" y1="284.3" x2="424.2" y2="296.4" style="stroke:var(--fig-green);stroke-width:3;fill:none"/>
+  <path d="M433.7 298.0 L422.0 300.6 L423.4 291.8 Z" style="fill:var(--fig-green);stroke:none"/>
+  <text x="443.7" y="303.0" class="emag-5-loop-torque-t emag-5-loop-torque-halo" style="fill:var(--fig-green)"><tspan style="font-weight:700">F</tspan> = <tspan style="font-style:italic">IaB</tspan> (+<tspan style="font-style:italic">y</tspan>)</text>
+  <line x1="346.2" y1="211.2" x2="366.8" y2="199.2" style="stroke:var(--fig-muted);stroke-width:2.2;fill:none"/>
+  <path d="M375.1 194.4 L367.7 203.8 L363.2 196.1 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <line x1="249.6" y1="191.7" x2="175.8" y2="179.6" style="stroke:var(--fig-green);stroke-width:3;fill:none"/>
+  <path d="M166.3 178.0 L178.0 175.4 L176.6 184.2 Z" style="fill:var(--fig-green);stroke:none"/>
+  <text x="156.3" y="183.0" text-anchor="end" class="emag-5-loop-torque-t emag-5-loop-torque-halo" style="fill:var(--fig-green)"><tspan style="font-weight:700">F</tspan> = <tspan style="font-style:italic">IaB</tspan> (−<tspan style="font-style:italic">y</tspan>)</text>
+  <line x1="350.4" y1="284.3" x2="350.4" y2="246.3" style="stroke:var(--fig-ink);stroke-width:1.2;stroke-dasharray:3 3"/>
+  <line x1="300.0" y1="238.0" x2="350.4" y2="246.3" style="stroke:var(--fig-ink);stroke-width:1;stroke-dasharray:2 3"/>
+  <text x="362.4" y="287.3" class="emag-5-loop-torque-t emag-5-loop-torque-halo">지레팔 (<tspan style="font-style:italic">b</tspan>/2) sin θ</text>
+  <text x="234.0" y="188.4" text-anchor="end" class="emag-5-loop-torque-tb emag-5-loop-torque-halo"><tspan style="font-style:italic">a</tspan></text>
+  <text x="256.6" y="282.5" text-anchor="end" class="emag-5-loop-torque-tb emag-5-loop-torque-halo"><tspan style="font-style:italic">b</tspan></text>
+  <line x1="300.0" y1="238.0" x2="367.0" y2="145.9" style="stroke:var(--fig-red);stroke-width:3;fill:none"/>
+  <path d="M372.7 138.1 L369.7 149.8 L362.5 144.5 Z" style="fill:var(--fig-red);stroke:none"/>
+  <text x="380.7" y="140.1" class="emag-5-loop-torque-tb emag-5-loop-torque-halo" style="fill:var(--fig-red)"><tspan style="font-weight:700">m</tspan></text>
+  <line x1="300.0" y1="238.0" x2="300.0" y2="121.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-dasharray:4 3"/>
+  <path d="M300.0 167.8 L302.1 168.2 L304.2 168.6 L306.3 169.2 L308.4 169.8 L310.4 170.4 L312.5 171.2 L314.5 172.0 L316.6 172.8 L318.6 173.8 L320.6 174.8 L322.6 175.9 L324.5 177.0 L326.4 178.2 L328.3 179.5 L330.2 180.8 L332.1 182.2 L333.9 183.6 L335.6 185.1 L337.4 186.6" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="325.9" y="161.7" class="emag-5-loop-torque-t emag-5-loop-torque-halo">θ</text>
+  <path d="M234.4 315.8 L236.8 314.5 L239.1 313.0 L241.2 311.1 L243.1 309.1 L244.8 306.8 L246.3 304.3 L247.5 301.6 L248.4 298.8 L249.1 295.8 L249.5 292.8 L249.6 289.6 L249.4 286.5 L248.9 283.3 L248.2 280.1 L247.2 277.0 L246.0 273.9 L244.5 271.0 L242.7 268.2 L240.8 265.5 L238.6 263.0 L236.3 260.7 L233.8 258.7 L231.2 256.9 L228.4 255.3 L225.6 254.0 L222.7 253.0 L219.8 252.3 L216.9 251.9 L214.0 251.9 L211.1 252.1 L208.4 252.6 L205.7 253.4 L203.1 254.5 L200.7 255.9 L198.5 257.6 L196.4 259.5 L194.6 261.6 L193.0 264.0 L191.6 266.6 L190.5 269.3 L189.7 272.2 L189.1 275.2 L188.8 278.2 L188.8 281.4 L189.0 284.6 L189.6 287.8 L190.4 290.9 L191.5 294.0 L192.8 297.0" style="fill:none;stroke:var(--fig-violet);stroke-width:2.4"/>
+  <path d="M192.8 297.0 L184.2 288.6 L192.4 285.0 Z" style="fill:var(--fig-violet);stroke:none"/>
+  <line x1="219.2" y1="285.0" x2="192.8" y2="300.3" style="stroke:var(--fig-violet);stroke-width:3;fill:none"/>
+  <path d="M184.5 305.1 L191.9 295.7 L196.4 303.4 Z" style="fill:var(--fig-violet);stroke:none"/>
+  <text x="180.5" y="329.1" text-anchor="middle" class="emag-5-loop-torque-tb emag-5-loop-torque-halo" style="fill:var(--fig-violet)"><tspan style="font-weight:700">N</tspan> = <tspan style="font-weight:700">m</tspan> × <tspan style="font-weight:700">B</tspan> (+<tspan style="font-style:italic">x</tspan>)</text>
+  <text x="548.0" y="40.0" class="emag-5-loop-torque-t">θ = 35°</text>
+  <text x="548.0" y="64.0" class="emag-5-loop-torque-t">전류는 <tspan style="font-weight:700">m</tspan> 둘레로</text>
+  <text x="548.0" y="82.0" class="emag-5-loop-torque-t">시계 반대 방향</text>
+  <text x="548.0" y="112.0" class="emag-5-loop-torque-t" style="fill:var(--fig-green)">녹색: <tspan style="font-style:italic">a</tspan> 변의 힘 <tspan style="font-style:italic">IaB</tspan></text>
+  <text x="548.0" y="130.0" class="emag-5-loop-torque-m">(서로 반대, 다른 작용선)</text>
+  <text x="548.0" y="156.0" class="emag-5-loop-torque-t" style="fill:var(--fig-muted)">회색: <tspan style="font-style:italic">b</tspan> 변의 힘</text>
+  <text x="548.0" y="174.0" class="emag-5-loop-torque-m">(같은 선 위에서 반대)</text>
+  <text x="548.0" y="200.0" class="emag-5-loop-torque-t" style="fill:var(--fig-violet)">보라: 알짜 토크 <tspan style="font-weight:700">N</tspan></text>
+  <text x="548.0" y="218.0" class="emag-5-loop-torque-m"><tspan style="font-weight:700">m</tspan> 을 <tspan style="font-weight:700">B</tspan> 쪽으로 돌림</text>
+  <text x="548.0" y="248.0" class="emag-5-loop-torque-t"><tspan style="font-style:italic">N</tspan> = <tspan style="font-style:italic">IaB</tspan>·2·(<tspan style="font-style:italic">b</tspan>/2) sin θ</text>
+  <text x="548.0" y="268.0" class="emag-5-loop-torque-t">= <tspan style="font-style:italic">mB</tspan> sin θ</text>
+</svg>
