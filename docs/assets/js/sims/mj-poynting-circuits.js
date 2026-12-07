@@ -179,7 +179,6 @@ Sims.register('mj-poynting-circuits', {
         });
       }
       var Ssurf = Ssz(WA), Pin = Ssurf * 2 * Math.PI * WA * WL;
-      rA.set ? null : null;
       setRo('E = ', si(E, 'V/m'), 'B(표면) = ', si(Bs(WA), 'T'), 'S(표면) = ', si(Ssurf, 'W/m²') + ' (축을 향해 안쪽)');
       rP.set(sgnW(Pin));
       rQ.set(' 비교: I²R = ' + si(I * I * R, 'W'));

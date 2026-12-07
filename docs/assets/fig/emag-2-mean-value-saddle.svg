@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 410" role="img" aria-labelledby="t-emag-2-mean-value-saddle d-emag-2-mean-value-saddle">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" role="img" aria-labelledby="t-emag-2-mean-value-saddle d-emag-2-mean-value-saddle">
   <title id="t-emag-2-mean-value-saddle">그림 전자기학 2-1 평균값 성질과 안장점</title>
   <desc id="d-emag-2-mean-value-saddle">왼쪽: 전하가 없는 영역 안의 점 P 를 중심으로 한 반지름 R 의 구면과, 영역 밖 거리 z 에 있는 점전하 q. 구면 위 극각 θ 인 점까지의 거리가 ℓ 이다. 오른쪽: 라플라스 방정식의 해 V = x² − y² 의 안장 모양 곡면. 원점은 x 방향으로는 최소, y 방향으로는 최대이고, 원점 둘레 반지름 0.5 인 원 위의 평균은 0 으로 V(0, 0) 과 같다.</desc>
   <style>
     .emag-2-mean-value-saddle-ax{fill:none;stroke:var(--fig-ink);stroke-width:1.3}
     .emag-2-mean-value-saddle-tk{fill:none;stroke:var(--fig-ink);stroke-width:1}
     .emag-2-mean-value-saddle-gr{fill:none;stroke:var(--fig-line);stroke-width:0.7;stroke-dasharray:2 4}
-    .emag-2-mean-value-saddle-t{font-size:13px;fill:var(--fig-ink)}
-    .emag-2-mean-value-saddle-tb{font-size:14px;fill:var(--fig-ink);font-weight:600}
-    .emag-2-mean-value-saddle-m{font-size:13px;fill:var(--fig-muted)}
+    .emag-2-mean-value-saddle-t{font-size:15px;fill:var(--fig-ink)}
+    .emag-2-mean-value-saddle-tb{font-size:15px;fill:var(--fig-ink);font-weight:600}
+    .emag-2-mean-value-saddle-m{font-size:15px;fill:var(--fig-muted)}
     .emag-2-mean-value-saddle-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
     .emag-2-mean-value-saddle-blue{fill:var(--fig-blue)} .emag-2-mean-value-saddle-red{fill:var(--fig-red)} .emag-2-mean-value-saddle-green{fill:var(--fig-green)}
     .emag-2-mean-value-saddle-amber{fill:var(--fig-amber)} .emag-2-mean-value-saddle-violet{fill:var(--fig-violet)} .emag-2-mean-value-saddle-teal{fill:var(--fig-teal)}
@@ -439,6 +439,7 @@
   <text x="573.5" y="305.7" text-anchor="end" class="emag-2-mean-value-saddle-t">−<tspan style="font-style:italic">y</tspan></text>
   <text x="540.0" y="32.0" text-anchor="middle" class="emag-2-mean-value-saddle-tb"><tspan style="font-style:italic">V</tspan>(<tspan style="font-style:italic">x</tspan>, <tspan style="font-style:italic">y</tspan>) = <tspan style="font-style:italic">x</tspan>² − <tspan style="font-style:italic">y</tspan>²   (<tspan style="font-style:italic">x</tspan>, <tspan style="font-style:italic">y</tspan> = −1 ~ 1)</text>
   <text x="548.0" y="340.0" text-anchor="middle" class="emag-2-mean-value-saddle-t">검은 점(원점): <tspan style="font-style:italic">x</tspan> 방향 최소, <tspan style="font-style:italic">y</tspan> 방향 최대</text>
-  <text x="548.0" y="360.0" text-anchor="middle" class="emag-2-mean-value-saddle-t" style="fill:var(--fig-red)">빨간 원(반지름 0.5) 위 평균 = 0 = <tspan style="font-style:italic">V</tspan>(0, 0)</text>
-  <text x="548.0" y="380.0" text-anchor="middle" class="emag-2-mean-value-saddle-m">초록: <tspan style="font-style:italic">y</tspan> = 0 단면(아래로 볼록)   주황: <tspan style="font-style:italic">x</tspan> = 0 단면(위로 볼록)</text>
+  <text x="548.0" y="362.0" text-anchor="middle" class="emag-2-mean-value-saddle-t" style="fill:var(--fig-red)">빨간 원(반지름 0.5) 위 평균 = 0 = <tspan style="font-style:italic">V</tspan>(0, 0)</text>
+  <text x="548.0" y="384.0" text-anchor="middle" class="emag-2-mean-value-saddle-m">초록: <tspan style="font-style:italic">y</tspan> = 0 단면(아래로 볼록)</text>
+  <text x="548.0" y="406.0" text-anchor="middle" class="emag-2-mean-value-saddle-m">주황: <tspan style="font-style:italic">x</tspan> = 0 단면(위로 볼록)</text>
 </svg>

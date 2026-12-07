@@ -45,6 +45,7 @@ Sims.register('mj-pn-junction', {
     var rW = api.readout('공핍층 폭 W '), rXP = api.readout('x_p '), rXN = api.readout('x_n '), rEm = api.readout('최대 전기장 |E|max ');
     var half = 0.5;   // 현재 가로 반폭(μm)
 
+    function htext(T, s, x, y) { ctx.save(); ctx.lineWidth = 4; ctx.strokeStyle = T.figPaper; ctx.lineJoin = 'round'; ctx.strokeText(s, x, y); ctx.restore(); ctx.fillText(s, x, y); }
     function draw() {
       var T = api.tokens(), c = calc(), w = cv.w, h = cv.h;
       ctx.clearRect(0, 0, w, h);
@@ -72,8 +73,8 @@ Sims.register('mj-pn-junction', {
       ctx.fillStyle = T.figSoftRed; ctx.strokeStyle = T.figRed;
       ctx.fillRect(X(0), y0 - rD * sc, X(c.xn) - X(0), rD * sc); ctx.strokeRect(X(0), y0 - rD * sc, X(c.xn) - X(0), rD * sc);
       ctx.font = '600 12px ' + T.fontBody;
-      ctx.fillStyle = T.figBlue; ctx.textAlign = 'right'; ctx.fillText('−eN_A = ' + sci(-rA, 2) + ' C/m³', X(0) - 6, p.y + ph - 6);
-      ctx.fillStyle = T.figRed; ctx.textAlign = 'left'; ctx.fillText('+eN_D = ' + sci(rD, 2) + ' C/m³', X(0) + 6, p.y + 14);
+      ctx.fillStyle = T.figBlue; ctx.textAlign = 'right'; htext(T, '−eN_A = ' + sci(-rA, 2) + ' C/m³', X(0) - 6, p.y + ph - 6);
+      ctx.fillStyle = T.figRed; ctx.textAlign = 'left'; htext(T, '+eN_D = ' + sci(rD, 2) + ' C/m³', X(0) + 6, p.y + 14);
       ctx.fillStyle = T.figInk; ctx.font = '600 14px ' + T.fontBody;
       ctx.textAlign = 'left'; ctx.fillText('p형', L + 6, p.y + 18); ctx.textAlign = 'right'; ctx.fillText('n형', w - R - 6, p.y + ph - 8);
       ylab(p, 'ρ(x)');
@@ -83,17 +84,20 @@ Sims.register('mj-pn-junction', {
       ctx.strokeStyle = T.figMuted; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(L, EY(0)); ctx.lineTo(w - R, EY(0)); ctx.stroke();
       var N = 400, xm0 = -half * 1e-6, dx = 2 * half * 1e-6 / N;
       ctx.strokeStyle = T.figViolet; ctx.lineWidth = 2.6; ctx.beginPath();
-      for (i = 0; i <= N; i++) { var xx = xm0 + i * dx; if (i) ctx.lineTo(X(xx), EY(E(c, xx))); else ctx.moveTo(X(xx), EY(E(c, xx))); }
-      ctx.lineTo(X(0), EY(-c.Em)); ctx.stroke();
+      var pts = [];
+      for (i = 0; i <= N; i++) pts.push(xm0 + i * dx);
+      pts.push(-c.xp, 0, c.xn); pts.sort(function (a, b) { return a - b; });
+      pts.forEach(function (xx, k) { var yy = xx === 0 ? EY(-c.Em) : EY(E(c, xx)); if (k) ctx.lineTo(X(xx), yy); else ctx.moveTo(X(xx), yy); });
+      ctx.stroke();
       ctx.fillStyle = T.figViolet; ctx.beginPath(); ctx.arc(X(0), EY(-c.Em), 4, 0, 7); ctx.fill();
       ctx.font = '600 12px ' + T.fontBody; ctx.textAlign = X(0) > w * 0.6 ? 'right' : 'left';
-      ctx.fillText('E(0) = ' + sci(-c.Em, 2) + ' V/m', X(0) + (X(0) > w * 0.6 ? -8 : 8), EY(-c.Em) - 2);
+      htext(T, 'E(0) = ' + sci(-c.Em, 2) + ' V/m', X(0) + (X(0) > w * 0.6 ? -8 : 8), EY(-c.Em) - 4);
       ylab(p, 'E(x)');
       // ── V(x)
       p = panels[2]; ytop = p.y + 14; ybot = p.y + ph - 8;
       var VY = function (v) { return ybot - v / c.Vt * (ybot - ytop); };
       ctx.strokeStyle = T.figGreen; ctx.lineWidth = 2.6; ctx.beginPath();
-      for (i = 0; i <= N; i++) { xx = xm0 + i * dx; if (i) ctx.lineTo(X(xx), VY(V(c, xx))); else ctx.moveTo(X(xx), VY(V(c, xx))); }
+      pts.forEach(function (xx, k) { if (k) ctx.lineTo(X(xx), VY(V(c, xx))); else ctx.moveTo(X(xx), VY(V(c, xx))); });
       ctx.stroke();
       ctx.fillStyle = T.figGreen; ctx.font = '600 12px ' + T.fontBody;
       ctx.textAlign = 'left'; ctx.fillText('0 V', L + 6, VY(0) - 6);
