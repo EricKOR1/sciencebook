@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 450" role="img" aria-labelledby="t-umath-9-cube-inertia d-umath-9-cube-inertia">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 480" role="img" aria-labelledby="t-umath-9-cube-inertia d-umath-9-cube-inertia">
   <title id="t-umath-9-cube-inertia">그림 수학 도구 9-9 꼭짓점을 축으로 도는 정육면체의 ω와 L</title>
   <desc id="d-umath-9-cube-inertia">꼭짓점 O에서 세 모서리를 x, y, z축으로 잡은 한 변 a인 정육면체(반투명, 가려진 모서리는 점선). x축 방향의 각속도 ω(검정)와 각운동량 L = Ma²ω(2/3, −1/4, −1/4)(빨강)는 28° 어긋난다. 몸체 대각선(보라 점선) 방향이 주축 I₁ = Ma²/6이고, 그에 수직인 평면(보라 원판) 안의 모든 방향이 I₂ = I₃ = 11Ma²/12인 주축이다.</desc>
   <style>.u9cube-inertia-t{font-size:14px;fill:var(--fig-ink)} .u9cube-inertia-s{font-size:13px;fill:var(--fig-muted)} .u9cube-inertia-b{font-size:14px;fill:var(--fig-ink);font-weight:600} .u9cube-inertia-i{font-style:italic} .u9cube-inertia-h{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round} </style>
@@ -41,8 +41,9 @@
   <path d="M264.6 291.3 L263.8 292.4 L263 293.5 L262.1 294.6 L261.3 295.7 L260.5 296.8 L259.6 297.9 L258.7 298.9 L257.8 300 L256.9 301 L256 302 L255.1 303 L254.2 304 L253.2 304.9 L252.3 305.9 L251.3 306.8 L250.4 307.7 L249.4 308.6 L248.4 309.5 L247.4 310.4 L246.4 311.2 L245.3 312.1 L244.3 312.9 L243.3 313.7 L242.2 314.5 L241.2 315.2 L240.1 316 L239 316.7 L238 317.4 L236.9 318.1" style="fill:none;stroke:var(--fig-red);stroke-width:1.6"/>
   <text x="265.7" y="328.4" class="u9cube-inertia-t u9cube-inertia-h" style="fill:var(--fig-red)">28°</text>
   <text x="205" y="254" class="u9cube-inertia-t u9cube-inertia-i" text-anchor="end">O</text>
-  <text x="221.7" y="203" class="u9cube-inertia-b u9cube-inertia-h" text-anchor="middle" style="fill:var(--fig-violet)">I₂ = I₃ = 11Ma²/12</text>
-  <text x="221.7" y="221" class="u9cube-inertia-s u9cube-inertia-h" text-anchor="middle" style="fill:var(--fig-violet)">(원판 안의 모든 방향)</text>
+  <line x1="227.7" y1="183" x2="70" y2="405" style="stroke:var(--fig-violet);stroke-width:1"/>
+  <text x="14" y="420" class="u9cube-inertia-b u9cube-inertia-h" style="fill:var(--fig-violet)">I₂ = I₃ = 11Ma²/12</text>
+  <text x="14" y="438" class="u9cube-inertia-s u9cube-inertia-h" style="fill:var(--fig-violet)">(원판 안의 모든 방향)</text>
   <text x="388.2" y="218.7" class="u9cube-inertia-s u9cube-inertia-i u9cube-inertia-h">a</text>
-  <text x="280" y="440" class="u9cube-inertia-s" text-anchor="middle">L = Ma²ω(2/3, −1/4, −1/4)은 y, z 성분도 있어 회전축(x)에서 벗어난다</text>
+  <text x="280" y="470" class="u9cube-inertia-s" text-anchor="middle">L = Ma²ω(2/3, −1/4, −1/4)은 y, z 성분도 있어 회전축(x)에서 벗어난다</text>
 </svg>

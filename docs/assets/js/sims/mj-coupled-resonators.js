@@ -90,26 +90,23 @@ Sims.register('mj-coupled-resonators', {
       var c1, c2;
       if (vertical) { c1 = [cx, cy - h * 0.15]; c2 = [cx, cy + h * 0.15]; }
       else { c1 = [cx - w * 0.17, cy]; c2 = [cx + w * 0.17, cy]; }
-      var Ntot = 8, Nsh = Math.round(Ntot * st.k);
-      ctx.lineWidth = 1.3;
-      // 새는 선속: 각 코일만 감는 작은 고리
-      function leak(c, n, col) {
-        for (var i = 0; i < n; i++) {
-          var s = 1 + 0.18 * i;
-          ctx.strokeStyle = col; ctx.beginPath();
-          if (vertical) ctx.ellipse(c[0], c[1], cw * 0.55 * s, ch * 0.9 * s * 0.75, 0, 0, 2 * Math.PI);
-          else ctx.ellipse(c[0], c[1], cw * 0.9 * s * 0.75, ch * 0.55 * s, 0, 0, 2 * Math.PI);
-          ctx.stroke();
-        }
+      var Ntot = 6, Nsh = Math.round(Ntot * st.k);
+      // 두 코일을 잇는 축 방향 단위 벡터(e)와 그 수직(f)으로 타원을 그린다
+      var ex = vertical ? 0 : 1, ey = vertical ? 1 : 0, half = vertical ? ch * 0.375 : cw * 0.375, side = vertical ? cw / 2 : ch / 2;
+      var gap = Math.hypot(c2[0] - c1[0], c2[1] - c1[1]) / 2;
+      function ell(cxp, cyp, along, across, col, lw) {
+        ctx.strokeStyle = col; ctx.lineWidth = lw; ctx.beginPath();
+        ctx.ellipse(cxp, cyp, ex ? along : across, ex ? across : along, 0, 0, 2 * Math.PI); ctx.stroke();
       }
-      leak(c1, Ntot - Nsh, T.figBlue); leak(c2, Ntot - Nsh, T.figRed);
-      // 공유 선속: 두 코일을 함께 감싸는 고리
-      for (var i = 0; i < Nsh; i++) {
-        var s = 1 + 0.14 * i;
-        ctx.strokeStyle = T.figViolet; ctx.lineWidth = 2; ctx.beginPath();
-        if (vertical) ctx.ellipse(cx, cy, cw * 0.42 * s, (Math.abs(c2[1] - c1[1]) / 2 + ch * 0.6) * (0.9 + 0.1 * s), 0, 0, 2 * Math.PI);
-        else ctx.ellipse(cx, cy, (Math.abs(c2[0] - c1[0]) / 2 + cw * 0.6) * (0.9 + 0.1 * s), ch * 0.42 * s, 0, 0, 2 * Math.PI);
-        ctx.stroke();
+      // 새는 선속: 자기 코일만 감싸고 돌아온다
+      for (var i = 0; i < Ntot - Nsh; i++) {
+        var across = side * (0.35 + 0.28 * i), along = half + 8 + 3 * i;
+        ell(c1[0], c1[1], along, across, T.figBlue, 1.2);
+        ell(c2[0], c2[1], along, across, T.figRed, 1.2);
+      }
+      // 공유 선속: 두 코일을 함께 지난다
+      for (i = 0; i < Nsh; i++) {
+        ell(cx, cy, gap + half + 10 + 4 * i, side * (0.3 + 0.3 * i), T.figViolet, 2.2);
       }
       // 코일
       [[c1, T.figBlue, '1차'], [c2, T.figRed, '2차']].forEach(function (o) {

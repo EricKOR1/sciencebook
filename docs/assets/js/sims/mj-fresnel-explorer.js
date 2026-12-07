@@ -1,7 +1,7 @@
 /* 전자기학 8 전자기파: 프레넬 반사율 탐색기 — 입사각·두 매질의 굴절률·편광을 바꾸며 반사·투과 광선의 세기, Rs·Rp 곡선, 반사 위상, 브루스터 각·임계각, 전반사의 침투 깊이를 본다 */
 Sims.register('mj-fresnel-explorer', {
   title: '프레넬 반사율 탐색기 — 입사각·굴절률·편광과 반사',
-  caption: '입사각과 두 매질의 굴절률을 바꿔 보자. 왼쪽 그림의 광선 굵기는 세기에 비례하고(입사광 = 1), 오른쪽은 같은 매질 쌍의 Rs(실선)·Rp(점선)와 반사 위상이다. p 편광은 브루스터 각 θB = arctan(n₂/n₁)에서 반사가 0 이 되고, n₁ > n₂ 로 바꾸면 임계각 θc 부터 R = 1 인 전반사가 되며 반사 위상이 0° 에서 −180° 쪽으로 연속적으로 바뀐다. 이때 둘째 매질에는 침투 깊이 1/κ 의 에바네센트파가 생긴다. 계산은 이 단원의 프레넬 식 그대로이고(수직 입사에서 rp = −rs 인 부호 약속, 위상은 e^{i(k·r−ωt)} 약속에서 arg r), 흡수 없는 비자성(μr = 1) 매질을 가정했다.',
+  caption: '입사각과 두 매질의 굴절률을 바꿔 보자. 왼쪽 그림의 광선 굵기는 세기에 비례하고(입사광 = 1), 오른쪽은 같은 매질 쌍의 Rs(실선)·Rp(점선)와 반사 위상이다. p 편광은 브루스터 각 θB = arctan(n₂/n₁)에서 반사가 0 이 되고, n₁ > n₂ 로 바꾸면 임계각 θc 부터 R = 1 인 전반사가 되며 반사 위상이 0° 에서 −180° 쪽으로 연속적으로 바뀐다. 이때 둘째 매질에는 침투 깊이 1/κ 의 에바네센트파가 생긴다. 계산은 이 단원의 프레넬 식 그대로이고(수직 입사에서 rp = −rs 인 부호 약속, 위상은 e^(i(k·r − ωt)) 약속에서 arg r), 흡수 없는 비자성(μr = 1) 매질을 가정했다.',
   init: function (api) {
     var st = { th: 45, n1: 1.0, n2: 1.5, pol: 'u', lam: 633 };
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.75 : 0.62; }, label: '경계에서의 반사·투과 광선, 입사각에 따른 반사율과 반사 위상 그래프' });
@@ -128,12 +128,12 @@ Sims.register('mj-fresnel-explorer', {
       ray(cx, cy, cx + L * Math.sin(th), cy - L * Math.cos(th), W0 * Rsel, T.figRed);
       if (!F.tir) { var tt = F.thT * Math.PI / 180; ray(cx, cy, cx + L * Math.sin(tt), cy + L * Math.cos(tt), W0 * Tsel, T.figRed); }
       ctx.fillStyle = T.figInk; ctx.textAlign = 'center';
-      ctx.fillText('입사 (1)', cx - L * Math.sin(th) * 0.7 - 22, cy - L * Math.cos(th) * 0.7 - 6);
+      ctx.fillText('입사 (1)', cx - L * Math.sin(th) * 0.7 + 30, cy - L * Math.cos(th) * 0.7 - 14);
       ctx.fillText('반사 R = ' + Rsel.toFixed(3), cx + L * Math.sin(th) * 0.7 + 10, cy - L * Math.cos(th) * 0.7 - 12);
       if (!F.tir) ctx.fillText('투과 T = ' + Tsel.toFixed(3), cx + L * Math.sin(F.thT * Math.PI / 180) * 0.7 + 34, cy + L * Math.cos(F.thT * Math.PI / 180) * 0.7 + 4);
       else { ctx.fillStyle = T.figRed; ctx.fillText('전반사 (θI > θc)', cx + 70, cy + 34); }
       ctx.fillStyle = T.figMuted; ctx.textAlign = 'left';
-      ctx.fillText('θI = ' + st.th.toFixed(1) + '°' + (F.tir ? '' : ',  θT = ' + F.thT.toFixed(1) + '°'), A.x + 6, cy - 8);
+      ctx.fillText('θI = ' + st.th.toFixed(1) + '°' + (F.tir ? '' : ',  θT = ' + F.thT.toFixed(1) + '°'), A.x + 6, A.y + 52);
       ctx.fillText(st.pol === 's' ? 's 편광' : st.pol === 'p' ? 'p 편광' : '비편광', A.x + 6, A.y + 34);
     }
 
@@ -190,14 +190,14 @@ Sims.register('mj-fresnel-explorer', {
       if (isR && st.pol === 'u') dot((F.Rs + F.Rp) / 2, T.figViolet);
       // 범례
       ctx.textAlign = 'left'; ctx.font = '12px ' + T.fontBody;
-      var lx = A.x + A.w - 150, ly = isR ? A.y + 14 : A.y + 14;
+      var lx = A.x + 10, ly = isR ? A.y + 16 : A.y + A.h - 22;
       if (isR) {
         ctx.fillStyle = T.figRed; ctx.fillText('— Rs (s 편광)', lx, ly);
         ctx.fillStyle = T.figBlue; ctx.fillText('- - Rp (p 편광)', lx, ly + 15);
         if (st.pol === 'u') { ctx.fillStyle = T.figViolet; ctx.fillText('··· 비편광 평균', lx, ly + 30); }
       } else {
-        ctx.fillStyle = T.figRed; ctx.fillText('— arg rs', lx + 50, ly);
-        ctx.fillStyle = T.figBlue; ctx.fillText('- - arg rp', lx + 50, ly + 15);
+        ctx.fillStyle = T.figRed; ctx.fillText('— arg rs', lx, ly);
+        ctx.fillStyle = T.figBlue; ctx.fillText('- - arg rp', lx + 70, ly);
       }
     }
 

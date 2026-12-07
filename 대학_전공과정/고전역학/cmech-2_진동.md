@@ -263,7 +263,7 @@ $$
 
 <!-- fig:cmech-2-lissajous-table -->
 
-<!-- sim:mj-phase-space-explorer -->
+<!-- sim:mj-oscillation-orbits -->
 
 #### 예제 2 — 오실로스코프로 진동수 재기
 

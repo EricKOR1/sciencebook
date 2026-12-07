@@ -522,3 +522,300 @@ $$
 
 </details>
 
+### ⑥ 전기 쌍극자 복사
+
+#### 모형과 세 가지 근사
+
+$z$ 축 위 $\pm d/2$ 에 놓인 두 금속 공이 가는 도선으로 이어져 있고, 전하가 $\pm q(t) = \pm q_0\cos\omega t$ 로 오간다. 쌍극자 모멘트는 $\mathbf{p}(t) = p_0\cos\omega t\,\hat{\mathbf{z}}$ ($p_0 = q_0d$), 도선의 전류는 $I(t) = \dot{q} = -q_0\omega\sin\omega t$ 이다. 다음 세 조건을 둔다.
+
+| 근사 | 조건 | 쓰는 곳 |
+|---|---|---|
+| ① 원천이 작다 | $d \ll r$ | 분모의 거리를 $r$ 로 |
+| ② 원천이 파장보다 작다 | $d \ll \lambda$ ($\omega d/c \ll 1$) | 위상 차이 $\omega d\cos\theta/2c$ 를 1차까지만 |
+| ③ 복사 구역 | $r \gg \lambda$ ($kr \gg 1$) | $1/r$ 항만 남김(디딤돌 3) |
+
+#### 퍼텐셜
+
+두 전하에서 관측점까지의 거리는 디딤돌 2 로 $r \mp (d/2)\cos\theta$ 이다. 지연 퍼텐셜에서 $t_0 = t - r/c$ 로 두고 ①·②로 전개하면
+
+$$
+\begin{aligned}
+V &\approx \frac{p_0\cos\theta}{4\pi\varepsilon_0r}\left[-\frac{\omega}{c}\sin\omega t_0 + \frac{1}{r}\cos\omega t_0\right]
+\end{aligned}
+$$
+
+이다. $\omega \to 0$ 이면 정적 쌍극자 전위 $p_0\cos\theta/(4\pi\varepsilon_0r^2)$ 로 돌아가고, ③에서는 첫째 항만 남는다. 벡터 퍼텐셜은 도선 전류에서 오는데, 도선 길이 $d$ 가 작으므로 ①·②에서 곧바로
+
+$$
+\mathbf{A} \approx \frac{\mu_0}{4\pi r}I(t_0)\,d\,\hat{\mathbf{z}} = -\frac{\mu_0p_0\omega}{4\pi r}\sin\omega t_0\,\hat{\mathbf{z}}
+$$
+
+이다.
+
+#### 장
+
+③에 따라 위상($t_0 = t - r/c$)만 미분한다. $-\nabla V$ 의 지름 성분과 $-\partial\mathbf{A}/\partial t$ 의 지름 성분($\hat{\mathbf{z}} = \cos\theta\,\hat{\mathbf{r}} - \sin\theta\,\hat{\boldsymbol{\theta}}$)이 정확히 상쇄되어 가로 성분만 남는다.
+
+$$
+\begin{aligned}
+\mathbf{E} &= -\frac{\mu_0p_0\omega^2}{4\pi}\,\frac{\sin\theta}{r}\,\cos\omega\!\left(t - \frac{r}{c}\right)\hat{\boldsymbol{\theta}} \\
+\mathbf{B} &= -\frac{\mu_0p_0\omega^2}{4\pi c}\,\frac{\sin\theta}{r}\,\cos\omega\!\left(t - \frac{r}{c}\right)\hat{\boldsymbol{\phi}}
+\end{aligned}
+$$
+
+($\mathbf{B} = \nabla\times\mathbf{A} \approx (\partial A_z/\partial r)\,\hat{\mathbf{r}}\times\hat{\mathbf{z}}$.) 지름 방향으로 나아가는 구면파이고, $\mathbf{E}\perp\mathbf{B}\perp\hat{\mathbf{r}}$, $E = cB$ 로 먼 곳에서는 국소적으로 평면파와 같다. 임의의 시간 의존에 대해서는 $\mathbf{p}$ 의 둘째 도함수로
+
+$$
+\mathbf{E}(\mathbf{r}, t) = \frac{\mu_0}{4\pi r}\Big[\hat{\mathbf{r}}\times\big(\hat{\mathbf{r}}\times\ddot{\mathbf{p}}\big)\Big]_{t - r/c}
+$$
+
+로 쓸 수 있다($\hat{\mathbf{r}}\times(\hat{\mathbf{r}}\times\hat{\mathbf{z}}) = \sin\theta\,\hat{\boldsymbol{\theta}}$ 로 위 결과와 같다). 복사장은 $\ddot{\mathbf{p}}$ 의 '시선에 수직인 성분'이다.
+
+<!-- 그림 요청: 전기 쌍극자 복사의 좌표와 장. z 축을 따라 놓인 짧은 쌍극자(+q 와 −q 공, 도선), 관측점까지 r, 극각 θ. 관측점에서 세 단위 벡터 r̂(바깥), θ̂(θ 가 커지는 방향, 남쪽), φ̂(지면 밖으로, ⊙ 기호). E 화살표는 θ̂ 축 위, B 화살표는 φ̂ 축 위에 그리고, 진행 방향 r̂ 에 "S = E × B/μ₀" 라벨. 아래에 근사 조건 "d ≪ λ ≪ r" 를 적는다. -->
+
+#### 각 분포와 전체 일률
+
+$$
+\begin{aligned}
+\mathbf{S} &= \frac{\mathbf{E}\times\mathbf{B}}{\mu_0} = \frac{\mu_0}{c}\left[\frac{p_0\omega^2\sin\theta}{4\pi r}\cos\omega t_0\right]^2\hat{\mathbf{r}} \\
+\langle\mathbf{S}\rangle &= \frac{\mu_0p_0^2\omega^4}{32\pi^2c}\,\frac{\sin^2\theta}{r^2}\,\hat{\mathbf{r}}
+\end{aligned}
+$$
+
+세기는 쌍극자 축($\theta = 0, \pi$)에서 0이고 적도면에서 가장 크다. **쌍극자는 자기 축 방향으로 복사하지 않는다.** 전자기학 8 에서 브루스터 각을 설명할 때 빌려 쓴 사실이 이것이다. 디딤돌 4 의 $\oint\sin^2\theta\,d\Omega = 8\pi/3$ 로 적분하면
+
+$$
+\langle P\rangle = \frac{\mu_0p_0^2\omega^4}{12\pi c}, \qquad P(t) = \frac{\mu_0\,\ddot{p}^{\,2}}{6\pi c}\ (\text{일반})
+$$
+
+이다. 일률은 **진동수의 네제곱**에 비례한다. 진동수를 두 배로 올리면 같은 쌍극자가 16 배의 일률을 낸다. 하늘이 파란 까닭(⑪)과 짧은 안테나가 비효율적인 까닭(⑩)이 모두 여기에 있다.
+
+<!-- 그림 요청: 쌍극자 복사의 각 분포. 왼쪽: 극좌표 그림(세로축이 쌍극자 축 z), r(θ) = sin²θ 인 '8 자를 옆으로 누인' 두 엽, θ = 30°, 60°, 90° 에서 상대 세기 0.25, 0.75, 1 을 눈금으로 표시. 오른쪽: 같은 분포를 z 축 둘레로 돌린 3D 도넛(토러스 모양, 축 방향에 구멍) — 반투명 표면, z 축 화살표. -->
+
+<!-- 시뮬레이션 요청: 쌍극자 복사 무늬와 선형 안테나(2D, 애니메이션). 탭 1 — 진동하는 전기 쌍극자의 전기장선: 지연 퍼텐셜로 계산한 근접장·중간 구역·복사 구역 전체를 보여 주고, 보이는 영역의 반지름을 0.2λ ~ 3λ 로 바꾸는 슬라이더, 시간 재생/정지, 한 주기를 8 단계로 넘기는 버튼. 장선이 쌍극자 근처에서 닫힌 고리로 떨어져 나가 λ/2 간격으로 바깥으로 퍼지는 모습과 축 방향에는 장선이 없음을 보인다. 탭 2 — 중앙 급전 선형 안테나: 길이 L/λ(0.05 ~ 1.5) 슬라이더, 전류 분포 I(z) = I₀ sin k(L/2 − |z|) 그림, 복사 무늬 극좌표 그래프와 그 값(복사 저항 R, 지향성 D)을 표시. 짧은 쌍극자 sin²θ 와 겹쳐 비교하는 토글. -->
+
+#### 예제 6 — 헤르츠형 쌍극자
+
+간격 $d = 0.20\ \mathrm{m}$ 인 두 공에 전하가 진폭 $q_0 = 2.0\ \mathrm{nC}$, 진동수 $75\ \mathrm{MHz}$ 로 오간다. (1) 세 근사가 성립하는 거리 범위를 판단하시오. (2) 평균 복사 일률을 구하시오. (3) 적도면 $100\ \mathrm{m}$ 에서 전기장 진폭과 세기를 구하시오.
+
+**풀이**
+(1) $\lambda = c/f = 4.0\ \mathrm{m}$, $d/\lambda = 0.05$ 로 ②는 성립한다. ③은 $r \gg \lambda/2\pi = 0.64\ \mathrm{m}$, 넉넉히 수 m 이상이면 복사 구역이다.
+(2) $p_0 = 4.0\times10^{-10}\ \mathrm{C\cdot m}$, $\omega = 4.71\times10^8\ \mathrm{rad/s}$.
+
+$$
+\langle P\rangle = \frac{(4\pi\times10^{-7})(4.0\times10^{-10})^2(4.71\times10^8)^4}{12\pi(2.998\times10^8)} = 0.88\ \mathrm{W}
+$$
+
+(3) $E_0 = \dfrac{\mu_0p_0\omega^2}{4\pi r} = 8.9\times10^{-2}\ \mathrm{V/m}$, $I = E_0^2/(2Z_0) = 1.05\times10^{-5}\ \mathrm{W/m^2}$ ($Z_0 = \mu_0c = 376.7\ \Omega$).
+
+**점검** 고르게 퍼진다면 $\langle P\rangle/4\pi r^2 = 7.0\times10^{-6}\ \mathrm{W/m^2}$ 인데 적도면의 값은 그 1.5 배이다(디딤돌 4) ✓. 도선 전류 진폭 $I_0 = q_0\omega = 0.94\ \mathrm{A}$ 로 쓰면 $\langle P\rangle = \tfrac12I_0^2R$ 에서 $R = 2.0\ \Omega$ 이다. 이 '복사 저항'은 ⑩의 주제이다.
+
+#### ✔ 바로 확인
+
+1. 전기 쌍극자 복사의 세기가 0인 방향은?
+2. 진동수를 3 배로 하면 같은 진폭의 쌍극자가 내는 일률은 몇 배인가?
+3. (O/X) 복사 구역에서 $\mathbf{E}$ 는 $\hat{\boldsymbol{\theta}}$ 방향, $\mathbf{B}$ 는 $\hat{\boldsymbol{\phi}}$ 방향이다.
+
+<details>
+<summary>정답</summary>
+
+1. 쌍극자 축 방향($\theta = 0, \pi$)
+2. $3^4 = 81$ 배
+3. O
+
+</details>
+
+### ⑦ 자기 쌍극자 복사
+
+반지름 $b$ 인 도선 고리($xy$ 평면, 중심이 원점)에 교류 $I(t) = I_0\cos\omega t$ 가 흐른다. 고리는 전체적으로 중성이므로 $V = 0$ 이고, 자기 쌍극자 모멘트는 $\mathbf{m}(t) = m_0\cos\omega t\,\hat{\mathbf{z}}$, $m_0 = \pi b^2I_0$ 이다(전자기학 4 '자기 쌍극자').
+
+#### 유도의 뼈대
+
+$\mathbf{A}$ 의 지연 적분에서 고리 요소까지의 거리는 $r - b\sin\theta\cos\phi'$ 이다(디딤돌 2). 전기 쌍극자와 같은 세 근사($b \ll r$, $b \ll \lambda$, $r \gg \lambda$)로 $\cos\omega(t - R/c)$ 와 $1/R$ 을 1차까지 전개하면, $\phi'$ 적분에서 0차 항은 고리를 한 바퀴 돌며 상쇄되고($\oint d\mathbf{l}' = 0$) $\cos\phi'$ 에 비례하는 1차 항만 남는다. 복사 구역에서 살아남는 것은 위상 전개에서 온 항이다.
+
+$$
+\mathbf{A} = -\frac{\mu_0m_0\omega}{4\pi c}\,\frac{\sin\theta}{r}\,\sin\omega\!\left(t - \frac{r}{c}\right)\hat{\boldsymbol{\phi}}
+$$
+
+$\mathbf{E} = -\partial\mathbf{A}/\partial t$, $\mathbf{B} = \nabla\times\mathbf{A}$ 에서 위상만 미분하면
+
+$$
+\begin{aligned}
+\mathbf{E} &= \frac{\mu_0m_0\omega^2}{4\pi c}\,\frac{\sin\theta}{r}\cos\omega t_0\,\hat{\boldsymbol{\phi}} \\
+\mathbf{B} &= -\frac{\mu_0m_0\omega^2}{4\pi c^2}\,\frac{\sin\theta}{r}\cos\omega t_0\,\hat{\boldsymbol{\theta}}
+\end{aligned}
+$$
+
+이다. 전기 쌍극자와 비교하면 $\mathbf{E}$ 와 $c\mathbf{B}$ 의 역할이 바뀌고 $p_0 \to m_0/c$ 로 바뀌었다(**쌍대성**). 각 분포는 똑같이 $\sin^2\theta$ 이고
+
+$$
+\langle P\rangle = \frac{\mu_0m_0^2\omega^4}{12\pi c^3}, \qquad P(t) = \frac{\mu_0\,\ddot{m}^{\,2}}{6\pi c^3}
+$$
+
+이다. 같은 무늬에서 두 복사를 가르는 것은 **편광**이다. 전기 쌍극자의 $\mathbf{E}$ 는 축을 포함하는 평면(자오면) 안에, 자기 쌍극자의 $\mathbf{E}$ 는 축 둘레 방향($\hat{\boldsymbol{\phi}}$)에 있다.
+
+<!-- 그림 요청: 자기 쌍극자 복사. xy 평면의 원형 고리(반지름 b, 전류 I 방향 화살표), z 축 방향의 m 화살표. 관측점에서 E 화살표를 φ̂ 방향(고리 전류와 나란한 방향), B 화살표를 θ̂ 방향으로 그리고, 옆에 ⑥ 그림과 같은 시점의 전기 쌍극자 장(E 가 θ̂, B 가 φ̂)을 작게 놓아 "E 와 cB 의 역할 교환" 을 대비. -->
+
+#### 예제 7 — 작은 고리 안테나와 짧은 막대 안테나
+
+$30\ \mathrm{MHz}$ 에서 (1) 반지름 $b = 5.0\ \mathrm{cm}$ 고리에 진폭 $I_0$ 의 전류가 흐를 때 복사 저항 $R = 2\langle P\rangle/I_0^2$ 을 구하시오. (2) 길이 $\ell = 2b = 10\ \mathrm{cm}$ 인 짧은 쌍극자에 같은 진폭의 고른 전류가 흐를 때와 비교하시오.
+
+**풀이**
+(1) $m_0 = \pi b^2I_0$, $Z_0 = \mu_0c$, $k = \omega/c$ 로 정리하면
+
+$$
+R = \frac{\mu_0\pi^2b^4\omega^4}{6\pi c^3} = \frac{\pi Z_0}{6}(kb)^4
+$$
+
+$kb = 2\pi b/\lambda = C/\lambda$ (둘레/파장) $= 0.0314$ 이므로 $R = 197\,(C/\lambda)^4 = 1.9\times10^{-4}\ \Omega$.
+(2) 짧은 쌍극자는 $p_0 = I_0\ell/\omega$ 이므로 $R = \tfrac{2\pi}{3}Z_0(\ell/\lambda)^2 = 789\,(\ell/\lambda)^2 = 7.9\times10^{-2}\ \Omega$. 같은 크기와 전류에서 막대가 고리보다 약 410 배 잘 복사한다.
+
+**점검** 두 일률의 비는 $(m_0/p_0c)^2 \sim (kb)^2$ 정도로, 원천이 파장보다 작을수록 자기 쌍극자 복사가 더 약하다. 그래서 작은 고리는 송신에는 비효율적이지만, 대신 전기장보다 자기장에 결합하므로 잡음이 적은 수신 안테나·방향 탐지에 쓰인다.
+
+#### ✔ 바로 확인
+
+1. (O/X) 자기 쌍극자 복사의 각 분포는 전기 쌍극자와 같은 $\sin^2\theta$ 이다.
+2. 자기 쌍극자 복사에서 전기장의 방향은?
+3. 같은 원자 안에서 자기 쌍극자 전이가 전기 쌍극자 전이보다 훨씬 약한 까닭을 한 줄로 쓰시오.
+
+<details>
+<summary>정답</summary>
+
+1. O
+2. $\hat{\boldsymbol{\phi}}$ (축 둘레 방향)
+3. 일률이 $m^2/c^2$ 에 비례하는데 원자에서 $m/c$ 는 $p$ 보다 미세 구조 상수 정도($\sim\alpha$)만큼 작다(문제 7).
+
+</details>
+
+### ⑧ 가속 전하의 복사 — 라머 공식
+
+#### 느린 전하
+
+$\beta \ll 1$ 이면 ⑤의 가속도장에서 $\boldsymbol{\beta}$ 를 버리고 $\kappa \approx 1$ 로 둔다.
+
+$$
+\mathbf{E}_\text{rad} = \frac{q}{4\pi\varepsilon_0c^2r}\,\hat{\mathbf{n}}\times(\hat{\mathbf{n}}\times\mathbf{a}), \qquad \mathbf{B}_\text{rad} = \frac{1}{c}\hat{\mathbf{n}}\times\mathbf{E}_\text{rad}
+$$
+
+크기는 $E_\text{rad} = qa\sin\theta/(4\pi\varepsilon_0c^2r)$ ($\theta$: $\mathbf{a}$ 와 $\hat{\mathbf{n}}$ 사이 각)이다. 포인팅 벡터와 일률은
+
+$$
+\begin{aligned}
+\frac{dP}{d\Omega} &= r^2\,\frac{E_\text{rad}^2}{\mu_0c} = \frac{\mu_0q^2a^2}{16\pi^2c}\sin^2\theta \\
+P &= \frac{\mu_0q^2a^2}{6\pi c} = \frac{q^2a^2}{6\pi\varepsilon_0c^3}
+\end{aligned}
+$$
+
+이다. 이것이 **라머 공식(Larmor formula)** 이다. 점전하는 $\mathbf{p} = q\mathbf{w}$ 인 쌍극자이고 $\ddot{\mathbf{p}} = q\mathbf{a}$ 이므로 ⑥의 $P = \mu_0\ddot{p}^2/6\pi c$ 와 같은 식이다. 일률은 가속도의 제곱에 비례하고 가속도의 방향(부호)과 무관하다. 가속하든 감속하든 복사한다. 장선 꺾임 그림(⑤)으로도 같은 결과가 나온다. 꺾인 껍질에서 가로 성분과 지름 성분의 비가 $a\,t\sin\theta/c$ ($t = r/c$)이므로 가로 장이 $(q/4\pi\varepsilon_0r^2)(ar\sin\theta/c^2)$, 곧 위의 $E_\text{rad}$ 가 된다.
+
+#### 빠른 전하 — 리에나르 공식과 앞쪽 빔
+
+$\beta$ 를 남겨 두고 같은 계산을 하면(전하가 **내보낸** 시간 기준의 일률)
+
+$$
+P = \frac{\mu_0q^2\gamma^6}{6\pi c}\left(a^2 - \frac{\lvert\mathbf{v}\times\mathbf{a}\rvert^2}{c^2}\right)
+$$
+
+이다(**리에나르 공식**). 두 경우가 중요하다.
+
+| 운동 | $\mathbf{a}$ 와 $\mathbf{v}$ | 일률 | 예 |
+|---|---|---|---|
+| 직선 가속·감속 | 나란 | $\dfrac{\mu_0q^2}{6\pi c}\gamma^6a^2$ | 선형 가속기, 제동 복사 |
+| 원운동 | 수직 | $\dfrac{\mu_0q^2}{6\pi c}\gamma^4a^2$ | 싱크로트론 |
+
+각 분포는 $\kappa^{-5}$ 인수 때문에 진행 방향으로 쏠린다. $\beta \to 1$ 이면 복사의 대부분이 반각 약 $1/\gamma$ 인 앞쪽 원뿔 안에 몰린다. 느린 전하의 '도넛'($\sin^2\theta$)이 빠른 전하에서는 '서치라이트'가 된다.
+
+<!-- 그림 요청: 가속 전하의 복사 각 분포(극좌표, 각 그림을 1 로 규격화). 위 줄: a ∥ v (진행 방향 +x), β = 0, 0.5, 0.9 — β = 0 은 x 축을 따라 0 인 도넛 단면(sin²θ), β 가 커지면 두 엽이 앞쪽으로 접혀 세기 최대 방향 θ_max = arccos[(√(1 + 15β²) − 1)/3β] 에 몰림(β = 0.5 에서 38°, β = 0.9 에서 13°). 아래 줄: a ⊥ v (v 는 +x, a 는 +y), β = 0, 0.5, 0.9 — 앞쪽 원뿔 반각 약 1/γ(β = 0.9 에서 약 25°). 분포 식: dP/dΩ ∝ |n̂ × ((n̂ − β) × β̇)|²/κ⁵. -->
+
+#### 예제 8 — 고전 원자의 붕괴
+
+수소 원자의 전자가 반지름 $a_0 = 0.5292\ \text{Å}$ 의 원 궤도를 돈다고 하자. (1) 라머 공식으로 복사 일률을 구하시오. (2) 한 바퀴 동안 잃는 에너지는 결합 에너지 13.6 eV 의 몇 배인가? (3) 궤도가 천천히 줄어든다고 보고, 전자가 핵에 떨어지는 시간을 구하시오.
+
+**풀이**
+(1) $a = \dfrac{e^2}{4\pi\varepsilon_0m_ea_0^2} = 9.04\times10^{22}\ \mathrm{m/s^2}$, $P = \dfrac{e^2a^2}{6\pi\varepsilon_0c^3} = 4.7\times10^{-8}\ \mathrm{W}$.
+(2) 주기 $T = 2\pi a_0/v = 1.52\times10^{-16}\ \mathrm{s}$ ($v = 2.19\times10^6\ \mathrm{m/s}$), $PT = 4.4\times10^{-5}\ \mathrm{eV}$, 결합 에너지의 $3.3\times10^{-6}$ 배. 한 바퀴에는 거의 변하지 않으므로 '천천히 줄어든다'는 가정이 맞다.
+(3) $E = -e^2/(8\pi\varepsilon_0r)$, $dE/dt = -P$ 에서 고전 전자 반지름 $r_e = e^2/(4\pi\varepsilon_0m_ec^2) = 2.818\times10^{-15}\ \mathrm{m}$ 으로 정리하면 $\dfrac{dr}{dt} = -\dfrac{4r_e^2c}{3r^2}$ 이다. 적분하면
+
+$$
+t_\text{붕괴} = \frac{a_0^3}{4r_e^2c} = 1.6\times10^{-11}\ \mathrm{s}
+$$
+
+**점검** 원자는 고전 전자기학으로는 수십 피코초 만에 무너진다. 실제 원자가 안정한 것은 바닥 상태에서 더 내려갈 상태가 없다는 양자역학의 결론이다(물리화학 7). 그래도 들뜬 상태가 빛을 내는 빠르기는 이 고전 계산과 크기가 통한다(⑫).
+
+#### ✔ 바로 확인
+
+1. 가속도가 두 배가 되면 라머 일률은 몇 배인가?
+2. (O/X) 감속하는 전하는 에너지를 흡수하므로 복사하지 않는다.
+3. 같은 크기의 힘이 작용할 때 $\gamma \gg 1$ 인 전하의 복사가 더 큰 쪽은 직선 가속인가, 원운동인가?
+
+<details>
+<summary>정답</summary>
+
+1. 4 배
+2. X — 일률은 $a^2$ 에 비례해 방향과 무관하다.
+3. 원운동 — 직선에서는 $\mathbf{F} = \gamma^3m\mathbf{a}$ 라서 $P \propto \gamma^6a^2 = F^2/m^2$ 이지만, 원운동에서는 $F = \gamma ma$ 라서 $P \propto \gamma^4a^2 = \gamma^2F^2/m^2$ 이다.
+
+</details>
+
+### ⑨ 제동 복사와 싱크로트론 복사
+
+#### 제동 복사
+
+빠른 전자가 물질 속 원자핵 근처를 지나며 쿨롱 힘으로 휘거나 감속할 때 내는 복사가 **제동 복사(bremsstrahlung, 독일어로 '브레이크 복사')** 이다. 짧은 충돌 동안의 가속도가 넓은 진동수 범위의 펄스를 만들므로 스펙트럼은 연속이고, 광자 하나의 에너지는 전자의 운동 에너지 $eV$ 를 넘을 수 없어 가장 짧은 파장 $\lambda_\text{min} = hc/eV$ 이 있다(100 kV 관에서 12.4 pm). 핵(전하 $Ze$) 근처에서 받는 가속도가 $Zeq/m$ 에 비례하므로 라머 일률은 $Z^2q^4/m^2$ 에 비례한다. 같은 조건에서 양성자는 전자보다 $(1836)^2$ 배 적게 복사하고, 무거운 원소의 과녁일수록 많이 복사한다. 의료용 X선관은 텅스텐 과녁에서 이 복사를 쓰는데, 전자의 운동 에너지 가운데 X선으로 나오는 것은 100 kV 에서 약 1 % 뿐이고 나머지는 열이 된다. 그래서 과녁을 회전시키고 냉각한다.
+
+#### 싱크로트론 복사
+
+자기장 속에서 원운동(반지름 $\rho$)하는 전하는 $a = v^2/\rho$ 이고 $\mathbf{a}\perp\mathbf{v}$ 이므로
+
+$$
+P = \frac{\mu_0q^2c}{6\pi}\,\frac{\beta^4\gamma^4}{\rho^2}
+$$
+
+을 낸다. 한 바퀴($2\pi\rho/v$) 동안 잃는 에너지는
+
+$$
+\Delta E = \frac{q^2\beta^3\gamma^4}{3\varepsilon_0\rho}
+$$
+
+이다. 같은 에너지에서 $\gamma = E/mc^2$ 이므로 손실은 질량의 네제곱에 반비례한다. 전자는 양성자보다 $(1836)^4 \approx 10^{13}$ 배 많이 잃는다. 복사는 접선 방향 폭 $1/\gamma$ 인 원뿔로 나가므로 관측자는 전자가 자기를 향할 때마다 아주 짧은 섬광을 본다. 섬광의 길이가 약 $\rho/(c\gamma^3)$ 이어서 스펙트럼은 특성 진동수 $\omega_c = \tfrac32\gamma^3c/\rho$ 근처까지 넓게 퍼진다. 수 GeV 전자 고리에서 $\hbar\omega_c$ 는 수 keV 로, X선 영역의 밝고 편광된 빛이 나온다(STEP 6 의 방사광 가속기).
+
+<!-- 그림 요청: 싱크로트론 복사. 위에서 본 원형 궤도(반지름 ρ)와 궤도 위 전자 한 점, 속도는 접선 방향. 전자에서 접선 방향으로 나가는 좁은 원뿔(반각 1/γ, 과장해서 10° 로)과, 멀리 놓인 관측자(눈 기호). 오른쪽 작은 그래프: 관측자가 받는 전기장의 시간 변화 — 회전 주기 2πρ/v 마다 반복되는 아주 좁은 펄스(폭 ~ρ/cγ³), 가로축 시간. -->
+
+#### 예제 9 — 전자 고리와 양성자 고리
+
+(1) 휨 반지름 약 3.1 km 인 고리에서 100 GeV 전자가 한 바퀴에 잃는 에너지를 구하시오. (2) 휨 반지름 2.8 km 인 고리의 7 TeV 양성자는? (3) (2)의 고리에 7 TeV 전자를 넣는다면?
+
+**풀이** $\beta \approx 1$, $\gamma = E/mc^2$.
+(1) $\gamma = 100/0.000511 = 1.96\times10^5$. $\Delta E = \dfrac{e^2\gamma^4}{3\varepsilon_0\rho} = 2.9\ \mathrm{GeV}$, 에너지의 약 3 %.
+(2) $\gamma = 7000/0.938 = 7.46\times10^3$, $\Delta E = 6.7\ \mathrm{keV}$, 에너지의 $10^{-9}$ 배.
+(3) $\gamma = 1.37\times10^7$, $\Delta E \approx 7.6\times10^4\ \mathrm{TeV}$ — 한 바퀴도 돌 수 없다.
+
+**점검** 실제로 휨 반지름 약 3.1 km 의 전자–양전자 충돌기는 약 100 GeV 에서 바퀴마다 약 3 GeV 를 잃었고, 이 손실을 고주파 공동으로 채우는 것이 에너지의 한계를 정했다. 그 뒤 같은 터널에는 양성자 충돌기가 들어섰다. 전자로 더 높은 에너지에 가려면 고리를 훨씬 크게 하거나 직선(선형 충돌기)으로 가야 한다.
+
+#### 예제 10 — 선형 가속기의 제동 복사는 무시해도 되는가
+
+전기장 $20\ \mathrm{MV/m}$ 로 전자를 직선 가속한다. 복사 일률과 전자가 얻는 일률의 비를 구하시오.
+
+**풀이** 직선에서 $F = dp/dt = \gamma^3m_ea$ 이므로 $\gamma^6a^2 = F^2/m_e^2$, $P = \mu_0e^2F^2/(6\pi cm_e^2)$. 얻는 일률은 $Fv \approx Fc$. 비는
+
+$$
+\frac{P}{Fc} = \frac{2}{3}\,\frac{r_eF}{m_ec^2} = \frac{2}{3}\cdot\frac{(2.818\times10^{-15})(2.0\times10^7\ \mathrm{eV/m})}{0.511\times10^6\ \mathrm{eV}} = 7\times10^{-14}
+$$
+
+**점검** 직선 가속에서 $\gamma^6$ 은 '같은 힘에 대해' 커지는 것이 아니라 같은 가속도에 대해서이다. 같은 힘이면 복사는 에너지와 무관하다. 비가 1 이 되려면 고전 전자 반지름만큼의 거리에서 정지 에너지만큼을 얻는 엄청난 장($\sim10^{20}\ \mathrm{V/m}$)이 필요하다.
+
+#### ✔ 바로 확인
+
+1. 같은 고리·같은 에너지에서 뮤온($m_\mu \approx 207m_e$)의 싱크로트론 손실은 전자의 몇 배인가?
+2. X선관 스펙트럼에 가장 짧은 파장이 있는 까닭은?
+3. (O/X) 싱크로트론 복사는 궤도면 위의 관측자에게 고르게 이어지는 빛으로 보인다.
+
+<details>
+<summary>정답</summary>
+
+1. $(1/207)^4 \approx 5\times10^{-10}$ 배
+2. 광자 하나의 에너지가 전자의 운동 에너지 $eV$ 를 넘을 수 없어서($\lambda_\text{min} = hc/eV$)
+3. X — 폭 $1/\gamma$ 인 원뿔이 관측자를 스칠 때마다 짧은 섬광으로 보인다.
+
+</details>
+

@@ -53,7 +53,7 @@ Sims.register('mj-waveguide-modes', {
       } else {
         A1 = { x: 10, y: 22, w: w * 0.42 - 20, h: h * 0.56 - 30 };
         A2 = { x: w * 0.42 + 46, y: 22, w: w * 0.58 - 60, h: h * 0.56 - 52 };
-        A3 = { x: 10, y: h * 0.56 + 24, w: w - 20, h: h * 0.44 - 50 };
+        A3 = { x: 10, y: h * 0.56 + 24, w: w - 20, h: h * 0.44 - 64 };
       }
       ctx.fillStyle = T.figInk; ctx.textAlign = 'left';
       ctx.fillText('① 단면 (z = 0) 의 가로 전기장', A1.x, A1.y - 8);
@@ -129,7 +129,8 @@ Sims.register('mj-waveguide-modes', {
         ctx.fillText((st.tm ? 'TM' : 'TE') + st.m + '' + st.n + (prop ? '' : ' (차단 아래: 진행 못 함)'), px2 + 8, Y(st.f) - 7);
       }
       ctx.fillStyle = T.figMuted; ctx.textAlign = 'right';
-      ctx.fillText('점선: 빛의 선 f = ck/2π, 회색: TE 모드들', A2.x + A2.w - 4, A2.y + 14);
+      ctx.fillText('점선: 빛의 선', A2.x + A2.w - 4, A2.y + A2.h - 22);
+      ctx.fillText('회색: TE 모드들', A2.x + A2.w - 4, A2.y + A2.h - 8);
 
       // ③ 위에서 본 장 무늬
       var LZ = 150, zx = A3.x, zw = A3.w, zh = Math.min(A3.h, Math.max(30, zw * st.a / LZ * 1.0));
@@ -157,10 +158,10 @@ Sims.register('mj-waveguide-modes', {
         if (prop) {
           var lg = 2 * Math.PI / kz * 1e3;
           if (lg < LZ) {
-            var x1 = zx + 4, x2 = zx + 4 + lg / LZ * zw, yb = zy - 4;
+            var x1 = zx + 4, x2 = zx + 4 + lg / LZ * zw, yb = zy + zh + 30;
             ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.2;
             ctx.beginPath(); ctx.moveTo(x1, yb); ctx.lineTo(x2, yb); ctx.moveTo(x1, yb - 4); ctx.lineTo(x1, yb + 2); ctx.moveTo(x2, yb - 4); ctx.lineTo(x2, yb + 2); ctx.stroke();
-            ctx.fillStyle = T.figInk; ctx.textAlign = 'right'; ctx.fillText('λg', x2 - 3, yb - 4);
+            ctx.fillStyle = T.figInk; ctx.textAlign = 'left'; ctx.fillText('λg', x2 + 4, yb + 4);
           }
         }
       }

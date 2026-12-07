@@ -10,6 +10,7 @@ Sims.register('mj-green-response-builder', {
     var rA = api.readout('힘이 끝난 뒤 남은 진폭');
     var rU = api.readout('x 의 단위');
     var rN = api.readout('더한 막대 수');
+    var rF = api.readout('감쇠 없을 때 식 2|sin(πτ/T₀)|'); var rFel = api.readouts.lastChild;
 
     var gS = api.group();
     var shapes = [['one', '충격 하나'], ['two', '충격 둘'], ['pulse', '네모 펄스'], ['step', '계단 힘'], ['train', '주기 충격 열']];
@@ -145,6 +146,8 @@ Sims.register('mj-green-response-builder', {
       // 읽기 값
       rU.set(unitImp ? 'I₀/(mω₀)' : 'F₀/k');
       rN.set(st.k + ' / ' + imp.length);
+      rFel.style.display = st.shape === 'pulse' ? '' : 'none';
+      rF.set((2 * Math.abs(Math.sin(Math.PI * st.tau))).toFixed(3));
       if (!isFinite(tEnd)) rA.set(st.shape === 'step' ? '힘이 계속됨 (새 평형 x = F₀/k)' : '힘이 계속됨');
       else rA.set(st.k >= imp.length ? residual().toFixed(3) : '쌓는 중…');
     }

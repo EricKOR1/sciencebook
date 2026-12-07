@@ -1,12 +1,12 @@
 /* 전자기학 3 물질 속의 전기장: 극성 분자 기체의 정렬 — 볼츠만 가중 몬테카를로와 랑주뱅 함수 */
 Sims.register('mj-langevin-alignment', {
   title: '극성 분자 기체의 정렬 — 몬테카를로 표본과 랑주뱅 함수',
-  caption: '장 E(위쪽), 온도 T, 쌍극자 모멘트 p₀ 를 바꾸어 보자. 쌍극자 200 개의 방향을 메트로폴리스 몬테카를로(볼츠만 가중치 e^{x cosθ}, x = p₀E/k_BT)로 뽑으면, 표본 평균 ⟨cosθ⟩(빨간 점)가 랑주뱅 함수 L(x) = coth x − 1/x(파란 곡선) 위에 놓인다. '
+  caption: '장 E(위쪽), 온도 T, 쌍극자 모멘트 p₀ 를 바꾸어 보자. 쌍극자 200 개의 방향을 메트로폴리스 몬테카를로(볼츠만 가중치 exp(x cosθ), x = p₀E/k_BT)로 뽑으면, 표본 평균 ⟨cosθ⟩(빨간 점)가 랑주뱅 함수 L(x) = coth x − 1/x(파란 곡선) 위에 놓인다. '
     + '보통의 장(10⁶ V/m 안팎)에서는 x ≪ 1 이라 거의 정렬하지 않고(x/3), 이온 곁처럼 10⁹ V/m 를 넘는 장에서야 포화에 다가간다. '
     + '분자는 3차원에서 아무 방향이나 가질 수 있고(분자 사이 상호작용 없는 묽은 기체), 왼쪽 화살표는 그 방향을 화면에 비춘 모습이라 보는 쪽으로 기운 분자는 짧게 보인다. 표본이 200 개뿐이라 평균은 0.03 안팎으로 흔들리므로 최근 여러 걸음의 평균을 함께 보인다.',
   init: function (api) {
     var N = 200, D = 3.336e-30, KB = 1.381e-23;
-    var st = { logE: 8.0, Eon: true, T: 300, p0: 1.86 };
+    var st = { logE: 9.3, Eon: true, T: 300, p0: 1.86 };
     var ux = new Float64Array(N), uy = new Float64Array(N), uz = new Float64Array(N);
     var avg = 0, wsum = 0, inst = 0, sweeps = 0, acc = 0, tries = 0, step = 0.7;
 
@@ -75,8 +75,8 @@ Sims.register('mj-langevin-alignment', {
       ctx.font = '13px ' + T.fontBody;
       // 영역
       var A, G;
-      if (narrow) { A = { x: 8, y: 8, w: w - 16, h: h * 0.47 }; G = { x: 52, y: h * 0.53, w: w - 70, h: h * 0.47 - 46 }; }
-      else { A = { x: 8, y: 8, w: w * 0.48, h: h - 16 }; G = { x: w * 0.56, y: 18, w: w * 0.42, h: h - 66 }; }
+      if (narrow) { A = { x: 8, y: 8, w: w - 16, h: h * 0.47 }; G = { x: 58, y: h * 0.53, w: w - 70, h: h * 0.47 - 46 }; }
+      else { A = { x: 8, y: 8, w: w * 0.48, h: h - 16 }; G = { x: w * 0.585, y: 18, w: w * 0.395, h: h - 66 }; }
       // 쌍극자 상자
       ctx.fillStyle = T.figPanel; ctx.strokeStyle = T.figLine; ctx.lineWidth = 1;
       ctx.fillRect(A.x, A.y, A.w, A.h); ctx.strokeRect(A.x, A.y, A.w, A.h);
@@ -118,7 +118,7 @@ Sims.register('mj-langevin-alignment', {
       for (gy = 0; gy <= 1.001; gy += 0.25) ctx.fillText(gy.toFixed(2), X(0) - 5, Y(gy) + 4);
       ctx.fillStyle = T.figInk; ctx.textAlign = 'center';
       ctx.fillText('x = p₀E / k_BT', G.x + G.w / 2, Y(0) + 34);
-      ctx.save(); ctx.translate(G.x - 40, G.y + G.h / 2); ctx.rotate(-Math.PI / 2); ctx.fillText('⟨cos θ⟩', 0, 0); ctx.restore();
+      ctx.save(); ctx.translate(G.x - 44, G.y + G.h / 2); ctx.rotate(-Math.PI / 2); ctx.fillText('⟨cos θ⟩', 0, 0); ctx.restore();
       // x/3
       ctx.strokeStyle = T.figAmber; ctx.lineWidth = 1.8; ctx.setLineDash([6, 4]);
       ctx.beginPath(); ctx.moveTo(X(0), Y(0)); ctx.lineTo(X(3), Y(1)); ctx.stroke(); ctx.setLineDash([]);
