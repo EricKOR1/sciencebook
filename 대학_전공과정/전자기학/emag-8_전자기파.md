@@ -276,8 +276,6 @@ $$
 
 원편광에서 $\lvert\mathbf{E}\rvert$ 는 일정하고 방향만 각속도 $\omega$ 로 돈다. 원편광을 '오른쪽·왼쪽'으로 부르는 약속은 분야마다 반대이므로 이 단원에서는 "빛을 마주 보는 관찰자에게 시계 방향/반시계 방향"으로만 말한다. 편광 상태를 2성분 벡터(존스 벡터)로 다루고 편광 소자를 행렬로 계산하는 일, 부분 편광과 스토크스 매개변수는 「광학 2. 빛의 파동성과 편광」에서 한다. 햇빛 같은 **비편광** 빛은 $\delta$ 와 진폭 비가 결맞음 시간(수 fs) 안에 무작위로 바뀌는 빛이다.
 
-<!-- fig:emag-8-polarization-states -->
-
 #### 예제 2 — 복소 진폭에서 편광과 자기장 읽기
 
 진공에서 $\tilde{\mathbf{E}} = \frac{E_0}{\sqrt{2}}(\hat{\mathbf{x}} + i\hat{\mathbf{y}})e^{i(kz - \omega t)}$ 이다. (1) 실제 전기장을 쓰고 편광 상태와 회전 방향을 판정하시오. (2) $\tilde{\mathbf{B}}$ 와 실제 자기장을 구하시오.
@@ -287,6 +285,8 @@ $$
 (2) $\tilde{\mathbf{B}}_0 = \frac{1}{c}\hat{\mathbf{z}}\times\frac{E_0}{\sqrt{2}}(\hat{\mathbf{x}} + i\hat{\mathbf{y}}) = \frac{E_0}{\sqrt{2}c}(\hat{\mathbf{y}} - i\hat{\mathbf{x}})$. 실수부를 취하면 $B_x = \frac{E_0}{\sqrt{2}c}\sin(kz - \omega t)$, $B_y = \frac{E_0}{\sqrt{2}c}\cos(kz - \omega t)$.
 
 **점검** 매 순간 $\mathbf{E}\cdot\mathbf{B} = \frac{E_0^2}{2c}[\cos\sin - \sin\cos] = 0$, $\lvert\mathbf{B}\rvert = \lvert\mathbf{E}\rvert/c$ ✓. 원편광에서는 $\mathbf{E}$ 와 $\mathbf{B}$ 가 크기를 유지한 채 함께 돈다.
+
+<!-- fig:emag-8-polarization-states -->
 
 #### ✔ 바로 확인
 

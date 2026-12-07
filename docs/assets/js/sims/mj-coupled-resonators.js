@@ -155,7 +155,7 @@ Sims.register('mj-coupled-resonators', {
       return { lab: lab, X: function (v) { return x0 + (v - xr[0]) / (xr[1] - xr[0]) * w; }, Y: function (v) { return y0 + h - (v - yr[0]) / (yr[1] - yr[0]) * h; } };
     }
     function niceTicks(max) {
-      var step = max > 300 ? 100 : max > 150 ? 50 : max > 60 ? 20 : 10, a = [];
+      var step = max > 300 ? 100 : max > 150 ? 50 : max > 60 ? 20 : max > 25 ? 10 : max > 10 ? 5 : 2, a = [];
       for (var v = 0; v <= max + 1e-9; v += step) a.push(v);
       return a;
     }

@@ -3,7 +3,7 @@ Sims.register('mj-hysteresis-domains', {
   title: '자구의 움직임과 이력 고리 — 격자 모형',
   caption: '48×48 격자의 각 칸은 +1(빨강, H 의 + 방향) 또는 −1(파랑)의 자기 모멘트이다. 이웃끼리 나란하려는 결합(J), 칸마다 다른 작은 무작위 장, '
     + '뒤집힐 때 넘어야 하는 고정 장벽(결함에 의한 자벽 고정), 전체 자기화에 비례해 거꾸로 걸리는 반자기화 장을 넣고, 온도에 따라 확률적으로 뒤집는다(몬테카를로). '
-    + '고정 장벽을 작게 하면 연자성, 크게 하면 경자성 재료처럼 행동한다. 온도 T/T_C 가 1을 넘으면 자구가 사라지고 고리가 닫힌다(상자성). '
+    + '고정 장벽을 작게 하면 연자성, 크게 하면 경자성 재료처럼 행동한다. 온도가 퀴리 온도를 넘으면 자구가 사라지고 고리가 닫힌다(상자성). '
     + '그래프 위를 끌면 H 를 손으로 정할 수 있다. 실제 재료의 결정 이방성, 자기 쌍극자 상호작용, 3차원 구조는 생략한 모형이므로 단위는 모두 모형 단위(H 는 J 단위, M 은 포화값 1)이다.',
   init: function (api) {
     var N = 48, n = N * N, s = new Int8Array(n), hr = new Float32Array(n), b0 = new Float32Array(n);
@@ -46,7 +46,7 @@ Sims.register('mj-hysteresis-domains', {
     var rH = api.readout('H ');
     var rM = api.readout('M/Mₛ ');
     var rMr = api.readout('잔류 Mᵣ ');
-    var rHc = api.readout('보자력 H_c ');
+    var rHc = api.readout('보자력 Hc ');
     var rA = api.readout('고리 넓이 ∮M dH ');
 
     var gb = api.group();
@@ -56,7 +56,7 @@ Sims.register('mj-hysteresis-domains', {
     var bHard = api.button('경자성', function () { slP.set(3.5); }, { parent: gb });
     var slP = api.slider({ id: 'mj-hysteresis-domains-pin', label: '고정 장벽(결함) 세기', min: 0, max: 5, step: 0.05, value: st.p,
       format: function (v) { return v.toFixed(2) + ' J'; }, onInput: function (v) { st.p = v; restartCycle(); } });
-    api.slider({ id: 'mj-hysteresis-domains-t', label: '온도 T/T_C', min: 0.05, max: 1.5, step: 0.01, value: st.t,
+    api.slider({ id: 'mj-hysteresis-domains-t', label: '온도 (퀴리 온도의 몇 배)', min: 0.05, max: 1.5, step: 0.01, value: st.t,
       format: function (v) { return v.toFixed(2) + (v >= 1 ? ' (퀴리 온도 위)' : ''); }, onInput: function (v) { st.t = v; restartCycle(); } });
     api.slider({ id: 'mj-hysteresis-domains-amp', label: 'H 진폭', min: 0.5, max: HMAX, step: 0.1, value: st.A,
       format: function (v) { return v.toFixed(1) + ' J'; }, onInput: function (v) { st.A = v; restartCycle(); } });

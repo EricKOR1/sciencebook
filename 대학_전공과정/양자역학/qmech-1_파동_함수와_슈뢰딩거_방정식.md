@@ -128,7 +128,10 @@ flowchart LR
 이 단원의 증명은 거의 모두 한 가지 손놀림으로 이루어진다. 정규화할 수 있는 파동 함수는 $\lvert x\rvert\to\infty$ 에서 0으로 가므로, 부분 적분의 경계항이 사라진다.
 
 $$
-\int_{-\infty}^{\infty}f\,g'\,dx=\Big[fg\Big]_{-\infty}^{\infty}-\int_{-\infty}^{\infty}f'g\,dx=-\int_{-\infty}^{\infty}f'g\,dx
+\begin{aligned}
+\int_{-\infty}^{\infty}f\,g'\,dx&=\Big[fg\Big]_{-\infty}^{\infty}-\int_{-\infty}^{\infty}f'g\,dx\\
+&=-\int_{-\infty}^{\infty}f'g\,dx
+\end{aligned}
 $$
 
 미분을 한 함수에서 다른 함수로 '옮기면' 부호가 바뀐다. 두 번 옮기면 부호가 돌아온다. 3차원에서는 발산 정리(수학 도구 3)가 같은 일을 한다. $\int\nabla\cdot\mathbf{F}\,d^3r=\oint\mathbf{F}\cdot d\mathbf{a}$ 의 면적분이 무한히 먼 곳에서 0이 된다.
@@ -269,9 +272,10 @@ $p=\sqrt{2(9.109\times10^{-31})(50.0\times10^3)(1.602\times10^{-19})(1.0489)}=1.
 질량 $m$ 인 입자가 퍼텐셜 $V(\mathbf{r},t)$ 속에서 움직일 때, 상태는 **파동 함수**(wave function) $\Psi(\mathbf{r},t)$ 로 나타내고 그 시간 변화는 **슈뢰딩거 방정식**이 정한다.
 
 $$
-i\hbar\frac{\partial\Psi}{\partial t}=\hat H\Psi,
-\qquad
-\hat H=-\frac{\hbar^2}{2m}\nabla^2+V(\mathbf{r},t)
+\begin{aligned}
+&i\hbar\frac{\partial\Psi}{\partial t}=\hat H\Psi\\
+&\hat H=-\frac{\hbar^2}{2m}\nabla^2+V(\mathbf{r},t)
+\end{aligned}
 $$
 
 물리화학 7 '슈뢰딩거 방정식'에서 평면파와 $E=p^2/2m+V$ 로부터 이 꼴에 이르는 길을 따라가 보았다. 방정식은 유도되는 것이 아니라 기본 가설이다. 물리학의 눈으로는 이 방정식의 **구조**가 무엇을 보장하는지가 중요하다.
@@ -303,7 +307,10 @@ $$
 **1단계** 방정식과 그 켤레 $-i\hbar\,\partial_t\Psi^*=(\hat H\Psi)^*$ 를 써서
 
 $$
-\frac{d}{dt}\int\Psi^*\Psi\,d^3r=\frac{1}{i\hbar}\int\Big[\Psi^*(\hat H\Psi)-(\hat H\Psi)^*\Psi\Big]d^3r
+\begin{aligned}
+&\frac{d}{dt}\int\Psi^*\Psi\,d^3r\\
+&=\frac{1}{i\hbar}\int\Big[\Psi^*(\hat H\Psi)-(\hat H\Psi)^*\Psi\Big]d^3r
+\end{aligned}
 $$
 
 **2단계** $V$ 가 실수이면 $\Psi^*V\Psi-(V\Psi)^*\Psi=0$ 이다. 운동 에너지 항은 그린 항등식 $f^*\nabla^2g-g\nabla^2f^*=\nabla\cdot(f^*\nabla g-g\nabla f^*)$ 와 발산 정리로 무한히 먼 곳의 면적분이 되어 사라진다(디딤돌 1).
@@ -359,9 +366,10 @@ $$
 > [!IMPORTANT]
 > **연속 방정식과 확률 흐름 밀도**
 > $$
-> \frac{\partial\rho}{\partial t}+\nabla\cdot\mathbf{j}=0,
-> \qquad
-> \mathbf{j}=\frac{\hbar}{m}\,\mathrm{Im}\left(\Psi^*\nabla\Psi\right)
+> \begin{aligned}
+> &\frac{\partial\rho}{\partial t}+\nabla\cdot\mathbf{j}=0\\
+> &\mathbf{j}=\frac{\hbar}{m}\,\mathrm{Im}\left(\Psi^*\nabla\Psi\right)
+> \end{aligned}
 > $$
 > $\mathbf{j}$ 를 **확률 흐름 밀도**(probability current density)라 한다. 3차원에서 단위는 $\mathrm{m^{-2}\,s^{-1}}$ (1차원에서는 $\mathrm{s^{-1}}$).
 
@@ -374,9 +382,10 @@ $$
 파동 함수를 크기와 위상으로 나누어 $\Psi=\sqrt{\rho}\,e^{iS/\hbar}$ ($S$ 는 실수 함수)로 쓰면 $\Psi^*\nabla\Psi=\tfrac12\nabla\rho+\dfrac{i}{\hbar}\rho\nabla S$ 이므로
 
 $$
-\mathbf{j}=\rho\,\frac{\nabla S}{m}\equiv\rho\,\mathbf{v}(\mathbf{r},t),
-\qquad
-\mathbf{v}=\frac{\nabla S}{m}
+\begin{aligned}
+&\mathbf{j}=\rho\,\frac{\nabla S}{m}\equiv\rho\,\mathbf{v}(\mathbf{r},t)\\
+&\mathbf{v}=\frac{\nabla S}{m}
+\end{aligned}
 $$
 
 이다. 확률은 **위상의 기울기**가 정하는 속도장 $\mathbf{v}$ 를 따라 흐르는 유체처럼 움직인다. 여기서 세 가지가 곧바로 나온다.
@@ -450,7 +459,10 @@ $$
 첫 줄에서 연속 방정식을, 둘째 줄에서 부분 적분(경계항 0)을 썼다. 디딤 예제 1에 따라 $\int\Psi^*\Psi'dx$ 는 순허수이므로 $\hbar\,\mathrm{Im}\int\Psi^*\Psi'dx=-i\hbar\int\Psi^*\Psi'dx$ 이다. 따라서
 
 $$
-\langle p\rangle\equiv m\frac{d\langle x\rangle}{dt}=\int\Psi^*\left(-i\hbar\frac{\partial}{\partial x}\right)\Psi\,dx
+\begin{aligned}
+\langle p\rangle&\equiv m\frac{d\langle x\rangle}{dt}\\
+&=\int\Psi^*\left(-i\hbar\frac{\partial}{\partial x}\right)\Psi\,dx
+\end{aligned}
 $$
 
 운동량의 기댓값은 $\Psi^*$ 와 $\Psi$ 사이에 $-i\hbar\,\partial_x$ 를 끼워 적분한 것이다. 확률이 흐르는 정도($\int j\,dx$)가 곧 평균 운동량이다.
@@ -462,7 +474,10 @@ $$
 에너지의 기댓값은 $\langle H\rangle=\langle T\rangle+\langle V\rangle$ 이고, 운동 에너지는 부분 적분으로 늘 쓰기 좋은 꼴로 바꿀 수 있다.
 
 $$
-\langle T\rangle=-\frac{\hbar^2}{2m}\int\Psi^*\Psi''dx=\frac{\hbar^2}{2m}\int\lvert\Psi'\rvert^2dx\ \ge0
+\begin{aligned}
+\langle T\rangle&=-\frac{\hbar^2}{2m}\int\Psi^*\Psi''dx\\
+&=\frac{\hbar^2}{2m}\int\lvert\Psi'\rvert^2dx\ \ge0
+\end{aligned}
 $$
 
 | 양 | 위치 공간에서의 계산 | 비고 |
@@ -512,8 +527,10 @@ $\sigma_x\sigma_p=\dfrac{a}{\sqrt2}\cdot\dfrac{\hbar}{a}=\dfrac{\hbar}{\sqrt2}\a
 $$
 \begin{aligned}
 \frac{d\langle Q\rangle}{dt}
-&=\int\left[\frac{\partial\Psi^*}{\partial t}\hat Q\Psi+\Psi^*\hat Q\frac{\partial\Psi}{\partial t}\right]dx+\left\langle\frac{\partial\hat Q}{\partial t}\right\rangle\\
-&=\frac{1}{i\hbar}\int\Big[\Psi^*\hat Q\hat H\Psi-(\hat H\Psi)^*\hat Q\Psi\Big]dx+\left\langle\frac{\partial\hat Q}{\partial t}\right\rangle
+&=\int\left[\frac{\partial\Psi^*}{\partial t}\hat Q\Psi+\Psi^*\hat Q\frac{\partial\Psi}{\partial t}\right]dx\\
+&\quad+\left\langle\frac{\partial\hat Q}{\partial t}\right\rangle\\
+&=\frac{1}{i\hbar}\int\Big[\Psi^*\hat Q\hat H\Psi-(\hat H\Psi)^*\hat Q\Psi\Big]dx\\
+&\quad+\left\langle\frac{\partial\hat Q}{\partial t}\right\rangle
 \end{aligned}
 $$
 
@@ -532,9 +549,10 @@ $$
 $\hat Q=\hat x$ 와 $\hat Q=\hat p$ 를 넣고 디딤 예제 4의 교환자 $[\hat x,\hat H]=i\hbar\hat p/m$, $[\hat p,\hat H]=-i\hbar V'(\hat x)$ 를 쓰면
 
 $$
-\frac{d\langle x\rangle}{dt}=\frac{\langle p\rangle}{m},
-\qquad
-\frac{d\langle p\rangle}{dt}=-\left\langle\frac{\partial V}{\partial x}\right\rangle
+\begin{aligned}
+&\frac{d\langle x\rangle}{dt}=\frac{\langle p\rangle}{m}\\
+&\frac{d\langle p\rangle}{dt}=-\left\langle\frac{\partial V}{\partial x}\right\rangle
+\end{aligned}
 $$
 
 이것이 **에렌페스트 정리**(Ehrenfest theorem)이다. 첫 식은 ④에서 연속 방정식으로 이미 보았다. 둘째 식은 "평균 운동량은 평균 힘으로 변한다"이다. 3차원에서는 $d\langle\mathbf{p}\rangle/dt=-\langle\nabla V\rangle$ 이다.
@@ -594,15 +612,19 @@ $V(x)=\lambda x^4$ ($\lambda>0$) 속에서 중심 $X$, 표준 편차 $\sigma$ �
 위치를 재면 $\lvert\Psi(x)\rvert^2$ 의 분포를 얻는다. 운동량을 재면 어떤 분포를 얻을까? 운동량 연산자의 고유 함수는 평면파이다. 디딤돌 3의 정규화를 따라
 
 $$
-\psi_p(x)=\frac{1}{\sqrt{2\pi\hbar}}e^{ipx/\hbar},
-\qquad
-\hat p\,\psi_p=p\,\psi_p
+\begin{aligned}
+&\psi_p(x)=\frac{1}{\sqrt{2\pi\hbar}}e^{ipx/\hbar}\\
+&\hat p\,\psi_p=p\,\psi_p
+\end{aligned}
 $$
 
 로 두면, 임의의 $\psi$ 는 이 고유 함수들의 '연속 중첩' $\psi(x)=\int\phi(p)\psi_p(x)\,dp$ 로 쓸 수 있고, 그 계수가 푸리에 변환
 
 $$
-\phi(p)=\int\psi_p^*(x)\,\psi(x)\,dx=\frac{1}{\sqrt{2\pi\hbar}}\int\psi(x)\,e^{-ipx/\hbar}dx
+\begin{aligned}
+\phi(p)&=\int\psi_p^*(x)\,\psi(x)\,dx\\
+&=\frac{1}{\sqrt{2\pi\hbar}}\int\psi(x)\,e^{-ipx/\hbar}dx
+\end{aligned}
 $$
 
 이다. 물리화학 7의 전개 $\psi=\sum c_n\varphi_n$ 에서 $\lvert c_n\rvert^2$ 이 측정 확률이었던 것처럼, 연속 고유값에서는 **$\lvert\phi(p)\rvert^2dp$ 가 운동량이 $p$ 와 $p+dp$ 사이로 측정될 확률**이다. 파스발 정리가 $\int\lvert\phi\rvert^2dp=1$ 을 보장한다. $\phi(p)$ 를 **운동량 공간의 파동 함수**라 하고, 시간에 따라 변하면 $\Phi(p,t)$ 로 쓴다. $\psi$ 와 $\phi$ 는 같은 상태를 두 가지 '좌표'로 쓴 것이고 정보의 양은 같다.
@@ -658,15 +680,19 @@ $\phi(p)=\sqrt{\dfrac{2a}{\pi\hbar}}\,\dfrac{1}{1+(pa/\hbar)^2}$. $u=pa/\hbar$ �
 **1단계(중심 옮기기)** $\psi(x)$ 대신 $\tilde\psi(x)=e^{-i\langle p\rangle x/\hbar}\psi(x+\langle x\rangle)$ 를 쓰면 위치·운동량 분포가 평행 이동만 하므로 $\sigma_x$, $\sigma_p$ 는 그대로이고 $\langle x\rangle=\langle p\rangle=0$ 이 된다(디딤 예제 3). 그러면
 
 $$
-\sigma_x^2=\int\lvert x\psi\rvert^2dx,
-\qquad
-\sigma_p^2=\hbar^2\int\lvert\psi'\rvert^2dx
+\begin{aligned}
+&\sigma_x^2=\int\lvert x\psi\rvert^2dx\\
+&\sigma_p^2=\hbar^2\int\lvert\psi'\rvert^2dx
+\end{aligned}
 $$
 
 **2단계(슈바르츠 부등식)** 함수에 대한 슈바르츠 부등식 $\int\lvert f\rvert^2\int\lvert g\rvert^2\ge\left\lvert\int f^*g\right\rvert^2$ 을 $f=x\psi$, $g=\psi'$ 에 쓰고, 복소수의 크기가 실수부의 크기보다 작지 않음을 쓴다.
 
 $$
-\frac{\sigma_x^2\sigma_p^2}{\hbar^2}\ \ge\ \left\lvert\int x\psi^*\psi'dx\right\rvert^2\ \ge\ \left(\mathrm{Re}\int x\psi^*\psi'dx\right)^2
+\begin{aligned}
+\frac{\sigma_x^2\sigma_p^2}{\hbar^2}&\ge\left\lvert\int x\psi^*\psi'dx\right\rvert^2\\
+&\ge\left(\mathrm{Re}\int x\psi^*\psi'dx\right)^2
+\end{aligned}
 $$
 
 **3단계(실수부 계산)** $\mathrm{Re}(\psi^*\psi')=\tfrac12(\lvert\psi\rvert^2)'$ 이므로 부분 적분으로 $\mathrm{Re}\int x\psi^*\psi'dx=\tfrac12\int x(\lvert\psi\rvert^2)'dx=-\tfrac12\int\lvert\psi\rvert^2dx=-\tfrac12$.
@@ -692,9 +718,10 @@ $$
 가우스 포락선에 $x$ 에 대해 2차인 위상을 곱한 $\psi=(2\pi\sigma^2)^{-1/4}e^{-x^2/4\sigma^2}e^{i\beta x^2}$ 을 생각하자. 국소 파수 $dS/dx\,/\hbar=2\beta x$ 가 자리에 따라 변하는 이런 상태를 **처프**(chirp)된 묶음이라 한다(새소리처럼 높이가 미끄러지는 신호에서 온 말). $\psi'=(-x/2\sigma^2+2i\beta x)\psi$ 이므로
 
 $$
-\sigma_p^2=\hbar^2\left(\frac{1}{4\sigma^2}+4\beta^2\sigma^2\right),
-\qquad
-\sigma_x\sigma_p=\frac{\hbar}{2}\sqrt{1+16\beta^2\sigma^4}
+\begin{aligned}
+&\sigma_p^2=\hbar^2\left(\frac{1}{4\sigma^2}+4\beta^2\sigma^2\right)\\
+&\sigma_x\sigma_p=\frac{\hbar}{2}\sqrt{1+16\beta^2\sigma^4}
+\end{aligned}
 $$
 
 위치 분포는 같은데 운동량 분포가 넓어져 곱이 하한보다 커진다. 이때 $\tfrac12\langle\hat x\hat p+\hat p\hat x\rangle=2\hbar\beta\sigma^2\ne0$ 이다. 위치와 운동량이 **상관**되어 있다(오른쪽에 있는 부분일수록 운동량이 크다). ⑪에서 퍼지는 자유 묶음이 바로 이런 처프를 스스로 만들어 낸다.
@@ -733,9 +760,10 @@ $$
 $V$ 가 시간에 무관하면 $\Psi=\psi(x)e^{-iEt/\hbar}$ 꼴의 해가 있고, $\psi$ 는 **시간 무관 슈뢰딩거 방정식** $\hat H\psi=E\psi$ 를 따른다(물리화학 7 '변수 분리와 정상 상태', 수학 도구 8 '변수 분리법'). 이 해를 **정상 상태**라 한다. 방정식이 선형이므로 정상 상태들의 중첩
 
 $$
-\Psi(x,t)=\sum_nc_n\,\psi_n(x)\,e^{-iE_nt/\hbar},
-\qquad
-c_n=\int\psi_n^*(x)\,\Psi(x,0)\,dx
+\begin{aligned}
+&\Psi(x,t)=\sum_nc_n\,\psi_n(x)\,e^{-iE_nt/\hbar}\\
+&c_n=\int\psi_n^*(x)\,\Psi(x,0)\,dx
+\end{aligned}
 $$
 
 도 해이다. 고유 함수 $\psi_n$ 이 정규 직교하고 완비 집합을 이룬다면(구체적인 퍼텐셜에서는 「1차원 퍼텐셜 문제」에서 확인하고, 일반 이론은 「양자역학의 형식 체계」에서 다룬다) **이것이 일반해**이다. 시간 의존 문제를 푸는 절차는 세 걸음이다. ① $\hat H\psi_n=E_n\psi_n$ 을 푼다. ② 처음 상태를 전개해 $c_n$ 을 구한다. ③ 각 항에 $e^{-iE_nt/\hbar}$ 를 붙인다. 에너지 측정에서 $E_n$ 이 나올 확률 $\lvert c_n\rvert^2$ 과 $\langle H\rangle=\sum\lvert c_n\rvert^2E_n$ 은 시간에 무관하다.
@@ -788,10 +816,10 @@ $V(x)=E+\dfrac{\hbar^2}{2ma^2}-\dfrac{\hbar^2}{ma^2}\mathrm{sech}^2\dfrac{x}{a}$
 
 $$
 \begin{aligned}
-\rho&=\lvert c_1\rvert^2\psi_1^2+\lvert c_2\rvert^2\psi_2^2+2\lvert c_1c_2\rvert\,\psi_1\psi_2\cos(\omega_{21}t-\theta)\\
-j&=\frac{\hbar}{m}\lvert c_1c_2\rvert\,W(x)\sin(\omega_{21}t-\theta),
-\qquad
-W=\psi_2\psi_1'-\psi_1\psi_2'
+\rho&=\lvert c_1\rvert^2\psi_1^2+\lvert c_2\rvert^2\psi_2^2\\
+&\quad+2\lvert c_1c_2\rvert\,\psi_1\psi_2\cos(\omega_{21}t-\theta)\\
+j&=\frac{\hbar}{m}\lvert c_1c_2\rvert\,W(x)\sin(\omega_{21}t-\theta)\\
+W&=\psi_2\psi_1'-\psi_1\psi_2'
 \end{aligned}
 $$
 
@@ -858,9 +886,10 @@ $\phi(p)$ 가 $p_0$ 근처에 몰려 있으면 적분은 위상 $(px-p^2t/2m)/\h
 ⑤의 공식으로 $\langle x^2\rangle$ 을 계산하자. $\hat H=\hat p^2/2m$ 에서 디딤돌 4의 규칙으로 $[\hat x^2,\hat H]=\frac{i\hbar}{m}(\hat x\hat p+\hat p\hat x)$, $[\hat x\hat p+\hat p\hat x,\hat H]=\frac{2i\hbar}{m}\hat p^2$ 이므로
 
 $$
-\frac{d\langle x^2\rangle}{dt}=\frac{\langle xp+px\rangle}{m},
-\qquad
-\frac{d\langle xp+px\rangle}{dt}=\frac{2\langle p^2\rangle}{m}
+\begin{aligned}
+&\frac{d\langle x^2\rangle}{dt}=\frac{\langle xp+px\rangle}{m}\\
+&\frac{d\langle xp+px\rangle}{dt}=\frac{2\langle p^2\rangle}{m}
+\end{aligned}
 $$
 
 이고 $\langle p^2\rangle$ 은 일정하다. 두 번 적분하고 $\langle x\rangle^2=(x_0+\langle p\rangle t/m)^2$ 을 빼면
@@ -868,9 +897,10 @@ $$
 > [!IMPORTANT]
 > **자유 묶음의 폭** (처음 모양과 무관하게 정확함)
 > $$
-> \sigma_x^2(t)=\sigma_0^2+\frac{2C}{m}t+\frac{\sigma_p^2}{m^2}t^2,
-> \qquad
-> C=\tfrac12\langle xp+px\rangle_0-\langle x\rangle_0\langle p\rangle
+> \begin{aligned}
+> &\sigma_x^2(t)=\sigma_0^2+\frac{2C}{m}t+\frac{\sigma_p^2}{m^2}t^2\\
+> &C=\tfrac12\langle xp+px\rangle_0-\langle x\rangle_0\langle p\rangle
+> \end{aligned}
 > $$
 > $C$ 는 처음 순간 위치와 운동량의 **공분산**이다.
 
@@ -924,7 +954,10 @@ $p=\hbar k$, $k=k_0+q$ 로 두면 지수의 위상은
 $kx-\dfrac{\hbar k^2t}{2m}=(k_0x-\omega_0t)+q(x-v_gt)-\dfrac{\hbar t}{2m}q^2$ ($\omega_0=\hbar k_0^2/2m$, $v_g=\hbar k_0/m$) 이다. 운동량 분포의 지수 $-\sigma_0^2q^2$ 과 합치면 $q$ 에 대한 가우스 적분의 계수가 복소수 $\alpha=\sigma_0^2+i\hbar t/2m$ 이 된다.
 
 $$
-\Psi(x,t)=\frac{(8\pi\sigma_0^2)^{1/4}}{2\pi}e^{i(k_0x-\omega_0t)}\int e^{-\alpha q^2+iq(x-v_gt)}dq
+\begin{aligned}
+\Psi(x,t)&=\frac{(8\pi\sigma_0^2)^{1/4}}{2\pi}e^{i(k_0x-\omega_0t)}\\
+&\quad\times\int e^{-\alpha q^2+iq(x-v_gt)}dq
+\end{aligned}
 $$
 
 디딤돌 2를 쓰고 상수를 정리하면
@@ -933,7 +966,8 @@ $$
 > **자유 가우스 파동 묶음**
 > $$
 > \begin{aligned}
-> \Psi(x,t)&=\frac{(2\pi\sigma_0^2)^{-1/4}}{\sqrt{1+it/\tau}}\exp\!\left[-\frac{(x-v_gt)^2}{4\sigma_0^2(1+it/\tau)}\right]e^{i(k_0x-\omega_0t)}\\
+> \Psi(x,t)&=\frac{(2\pi\sigma_0^2)^{-1/4}}{\sqrt{1+it/\tau}}\,e^{i(k_0x-\omega_0t)}\\
+> &\quad\times\exp\!\left[-\frac{(x-v_gt)^2}{4\sigma_0^2(1+it/\tau)}\right]\\
 > \tau&=\frac{2m\sigma_0^2}{\hbar}
 > \end{aligned}
 > $$
@@ -1153,3 +1187,284 @@ for n in range(1, 2001):
 **생각해 보기**
 1. 과정 3의 비가 1보다 수백 배 크게 나온다. 이 구름이 하나의 순수한 파동 묶음이 아니라 여러 상태가 섞인 열적 혼합 상태라는 뜻임을 설명해 보자.
 2. ⑩의 식이 이런 혼합 상태에도 그대로 쓰이는 까닭은 무엇일까? (식이 처음 분포의 2차 모멘트만 쓴다는 점을 생각한다.)
+
+---
+
+## ✅ 개념 확인 문제
+
+### 기본
+
+**1.** $\Psi(x,0)=\dfrac{A}{x^2+b^2}$ 이다. (1) 정규화 상수 $A$ 를 구하시오. (2) $\lvert x\rvert<\sqrt3\,b$ 에서 입자를 발견할 확률을 구하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $A=\sqrt{2b^3/\pi}$ (2) $\dfrac23+\dfrac{\sqrt3}{2\pi}=0.942$
+
+(1) $u=x/b$ 로 바꾸면 $\int\dfrac{dx}{(x^2+b^2)^2}=\dfrac{1}{b^3}\int\dfrac{du}{(1+u^2)^2}=\dfrac{\pi}{2b^3}$ 이므로 $A^2=2b^3/\pi$.
+(2) $P=\dfrac{2}{\pi}\displaystyle\int_{-\sqrt3}^{\sqrt3}\frac{du}{(1+u^2)^2}=\frac{4}{\pi}\left[\frac{u}{2(1+u^2)}+\frac12\arctan u\right]_0^{\sqrt3}=\frac4\pi\left(\frac{\sqrt3}{8}+\frac\pi6\right)$.
+
+</details>
+
+**2.** $\psi(x)=A(\cos kx+i\alpha\sin kx)$ ($\alpha$ 는 실수)의 확률 흐름을 구하고, $\alpha=1$, $0$, $-1$ 일 때의 뜻을 쓰시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** $j=\dfrac{\hbar k\alpha}{m}\lvert A\rvert^2$
+
+$\psi^*\psi'=\lvert A\rvert^2k(\cos kx-i\alpha\sin kx)(-\sin kx+i\alpha\cos kx)$ 의 허수부는 $\lvert A\rvert^2k\alpha(\cos^2kx+\sin^2kx)=\lvert A\rvert^2k\alpha$. $\alpha=1$ 은 오른쪽으로 가는 평면파 $Ae^{ikx}$, $\alpha=-1$ 은 왼쪽으로 가는 평면파, $\alpha=0$ 은 흐름이 없는 정상파(실수 함수)이다.
+
+</details>
+
+**3.** 전자가 $\psi(x)=(2\pi\sigma^2)^{-1/4}e^{-x^2/4\sigma^2}e^{ik_0x}$ 상태에 있다($\sigma=0.20\ \mathrm{nm}$, $k_0=2.0\times10^{10}\ \mathrm{m^{-1}}$). $\langle p\rangle$ 과 $\langle T\rangle$ (eV)을 구하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** $\langle p\rangle=2.11\times10^{-24}\ \mathrm{kg\cdot m/s}$, $\langle T\rangle=15.5\ \mathrm{eV}$
+
+$\langle p\rangle=\hbar k_0$. $\langle p^2\rangle=\langle p\rangle^2+\sigma_p^2=\hbar^2(k_0^2+1/4\sigma^2)$ 이므로 $\langle T\rangle=\dfrac{\hbar^2k_0^2}{2m_e}+\dfrac{\hbar^2}{8m_e\sigma^2}=15.25+0.24=15.5\ \mathrm{eV}$. 묶음으로 가두는 데 드는 운동 에너지(0.24 eV)가 덧붙는다.
+
+</details>
+
+**4.** 조화 퍼텐셜 $V=\tfrac12m\omega^2x^2$ 에서 처음 $\langle x\rangle=x_0$, $\langle p\rangle=p_0$ 인 임의의 상태에 대해 $\langle x\rangle(t)$ 를 구하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** $\langle x\rangle=x_0\cos\omega t+\dfrac{p_0}{m\omega}\sin\omega t$
+
+에렌페스트 정리에서 $d\langle x\rangle/dt=\langle p\rangle/m$, $d\langle p\rangle/dt=-m\omega^2\langle x\rangle$. 힘이 $x$ 의 1차 함수이므로 $\langle V'\rangle=V'(\langle x\rangle)$ 가 정확하고, 두 식은 고전 진동자의 방정식과 같다. 묶음의 모양과 무관하다.
+
+</details>
+
+**5.** 드브로이 파장 $0.50\ \mathrm{nm}$ 인 자유 전자에 대해 (1) 군속도와 위상 속도, (2) 처음 폭 $\sigma_0=1.0\ \mathrm{nm}$ 인 최소 불확정 묶음의 퍼짐 시간과 $1.0\ \mathrm{ps}$ 뒤의 폭을 구하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $v_g=1.46\times10^6\ \mathrm{m/s}$, $v_p=7.3\times10^5\ \mathrm{m/s}$ (2) $\tau=1.7\times10^{-14}\ \mathrm{s}$, $\sigma\approx58\ \mathrm{nm}$
+
+(1) $v_g=h/m_e\lambda=6.626\times10^{-34}/(9.109\times10^{-31}\times0.50\times10^{-9})=1.46\times10^6\ \mathrm{m/s}$, $v_p=v_g/2$.
+(2) $\tau=2m_e\sigma_0^2/\hbar=1.73\times10^{-14}\ \mathrm{s}$, $t/\tau=57.9$ 이므로 $\sigma=\sigma_0\sqrt{1+57.9^2}=58\ \mathrm{nm}$.
+
+</details>
+
+### 응용
+
+**6.** 폭 $a=0.50\ \mathrm{nm}$ 인 무한 우물의 전자가 $\Psi(x,0)=\sqrt{0.8}\,\psi_1+\sqrt{0.2}\,\psi_2$ 상태이다. 왼쪽 절반의 확률 $P_\text{L}(t)$ 의 진폭과 주기, 가운데를 지나는 흐름의 최댓값을 구하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** 진폭 $0.340$, 주기 $0.916\ \mathrm{fs}$, $j_\text{max}=2.3\times10^{15}\ \mathrm{s^{-1}}$
+
+$P_\text{L}=\frac12+2\lvert c_1c_2\rvert\dfrac{4}{3\pi}\cos\omega_{21}t$, $2(0.4)(0.4244)=0.340$. $E_1=\pi^2\hbar^2/2m_ea^2=1.506\ \mathrm{eV}$, 주기 $h/3E_1=0.916\ \mathrm{fs}$. 흐름은 ⑨의 식에서 $W(a/2)=4\pi/a^2$ 이므로 $j_\text{max}=\dfrac{\hbar}{m_e}(0.4)\dfrac{4\pi}{a^2}=2.3\times10^{15}\ \mathrm{s^{-1}}$. 점검: $0.340\,\omega_{21}=0.340\times(2\pi/0.916\ \mathrm{fs})=2.3\times10^{15}\ \mathrm{s^{-1}}$ 로 $dP_\text{L}/dt$ 의 최댓값과 같다.
+
+</details>
+
+**7.** 무한 우물($0<x<a$)의 바닥 상태 $\psi_1=\sqrt{2/a}\sin(\pi x/a)$ 의 운동량 분포 $\lvert\phi_1(p)\rvert^2$ 을 구하고, $p=\pm\pi\hbar/a$ 와 $p=0$ 에서의 값의 비를 구하시오. 고전적으로 '왕복하는 입자의 운동량은 $\pm\pi\hbar/a$ 둘뿐'이라고 예상하는 것과 비교하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** $\lvert\phi_1\rvert^2=\dfrac{4\pi a}{\hbar}\dfrac{\cos^2(pa/2\hbar)}{[\pi^2-(pa/\hbar)^2]^2}$, 비 $\pi^2/16=0.617$
+
+$k=\pi/a$, $q=p/\hbar$ 로 두면 $\int_0^a\sin kx\,e^{-iqx}dx=\dfrac{k(1+e^{-iqa})}{k^2-q^2}$ (적분 안의 함수를 $e^{-iqx}(-iq\sin kx-k\cos kx)/(k^2-q^2)$ 의 도함수로 확인). $\lvert1+e^{-iqa}\rvert^2=4\cos^2(qa/2)$ 이므로 위 식이 된다. $p=0$ 에서 $4a/\pi^3\hbar$, $p\to\pi\hbar/a$ 에서 분모와 분자가 함께 0이 되어 극한 $a/4\pi\hbar$. 비는 $\pi^2/16$.
+$\psi_1$ 은 $e^{\pm i\pi x/a}$ 의 합이지만 길이 $a$ 로 잘려 있어 각 성분이 폭 $\sim\hbar/a$ 로 넓어지고, 두 봉우리가 겹쳐 $p=0$ 에서 최대인 하나의 봉우리가 된다. 상태가 높아지면($n$ 이 커지면) $\pm n\pi\hbar/a$ 근처의 두 봉우리가 뚜렷해져 고전적 예상에 다가간다.
+
+<!-- 그림 요청: 문제 7 풀이용 그래프. 가로축 pa/ħ (−4π~4π), 세로축 |φ|²(ħ/a 단위). n=1: (4π)cos²(u/2)/(π²−u²)² 한 봉우리(0에서 최대 4/π³ = 0.129). n=3: 같은 방식의 |φ₃|²로 u = ±3π 근처 두 봉우리. 고전 예상 위치 ±π, ±3π에 세로 점선. -->
+
+</details>
+
+**8.** (1) 에렌페스트 정리를 확장해 $\dfrac{d}{dt}\left\langle\tfrac12(xp+px)\right\rangle=2\langle T\rangle-\langle xV'\rangle$ 임을 보이시오. (2) 정상 상태에서 이 식이 주는 **비리얼 정리**를 쓰고, $V=\lambda x^4$ 에서 $\langle T\rangle$, $\langle V\rangle$ 을 $E$ 로 나타내시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (2) $2\langle T\rangle=\langle xV'\rangle$; $\langle T\rangle=\tfrac23E$, $\langle V\rangle=\tfrac13E$
+
+(1) $[\hat x\hat p,\hat H]=[\hat x,\hat H]\hat p+\hat x[\hat p,\hat H]=\dfrac{i\hbar}{m}\hat p^2-i\hbar\hat xV'$. $\hat p\hat x=\hat x\hat p-i\hbar$ 이므로 $\tfrac12(\hat x\hat p+\hat p\hat x)$ 의 교환자도 같다. ⑤의 공식으로 $\dfrac{1}{i\hbar}\langle\cdot\rangle=\langle p^2\rangle/m-\langle xV'\rangle$.
+(2) 정상 상태에서 왼쪽이 0이다. $xV'=4\lambda x^4=4V$ 이므로 $\langle T\rangle=2\langle V\rangle$, $E=3\langle V\rangle$. 조화 진동자($xV'=2V$)에서는 $\langle T\rangle=\langle V\rangle=E/2$ 이다.
+
+</details>
+
+**9.** 3차원 구면파 $\psi=A\,e^{ikr}/r$ 의 확률 흐름을 구하고, 반지름 $r$ 인 구면을 지나는 전체 흐름이 $r$ 에 무관함을 보이시오. 이것이 $r>0$ 에서 연속 방정식과 어떻게 맞는지 쓰시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** $\mathbf{j}=\dfrac{\hbar k\lvert A\rvert^2}{mr^2}\hat{\mathbf{r}}$, 전체 흐름 $4\pi\hbar k\lvert A\rvert^2/m$
+
+지름 방향 기울기만 있으므로 $\psi^*\partial_r\psi=\lvert A\rvert^2(ik-1/r)/r^2$, 허수부 $\lvert A\rvert^2k/r^2$. 구면 넓이 $4\pi r^2$ 을 곱하면 $r$ 이 사라진다. 정상 상태($\partial\rho/\partial t=0$)이므로 $\nabla\cdot\mathbf{j}=0$ 이어야 하고, $1/r^2$ 장의 발산은 $r>0$ 에서 0이다. 원점에서 나온 확률이 줄지도 늘지도 않고 바깥으로 흘러간다. 산란 단면적을 정의할 때 이 흐름을 쓴다.
+
+</details>
+
+### 융합·서술형
+
+**10.** 슈뢰딩거 방정식이 (가) 시간에 대해 1계이고 (나) 허수 $i$ 를 포함해야 하는 까닭을, 2계 파동 방정식이나 확산 방정식 $\partial\Psi/\partial t=D\,\partial^2\Psi/\partial x^2$ 와 비교하여 서술하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**모범 답안** 자유 입자는 $E=p^2/2m$, 즉 $\omega=\hbar k^2/2m$ 을 따라야 한다. 2계 시간 미분의 파동 방정식은 $\omega^2\propto k^2$, 곧 $\omega\propto k$ 를 주어 이 관계와 맞지 않으므로 시간 미분은 1계여야 한다. 그런데 실수 계수의 1계 방정식인 확산 방정식에 $e^{ikx}$ 를 넣으면 $e^{-Dk^2t}$ 로 줄어들 뿐 진동하지 않고, 전체 확률이 보존되지 않는다. 계수에 $i$ 를 넣어야 $e^{-i\omega t}$ 의 진동이 되고, $\hat H$ 의 에르미트성과 함께 $\int\lvert\Psi\rvert^2dx$ 가 보존된다(②). 그 대가로 $\Psi$ 는 복소 함수가 되며, 위상의 기울기가 확률 흐름과 운동량을 나른다(③). 실수 함수는 흐름이 0이므로 진행하는 입자를 나타낼 수 없다.
+
+**채점 포인트** ① $\omega\propto k^2$ 과 2계 방정식의 불일치 ② 확산 방정식은 감쇠하고 확률을 보존하지 않음 ③ $i$ 와 에르미트성으로 정규화 보존 ④ 복소 위상이 흐름·운동량을 나름
+
+</details>
+
+**11.** 에렌페스트 정리로부터 고전역학이 회복되는 조건을 서술하시오. 또 $V=\lambda x^4$ 꼴 덫 안에서 (가) 질량 $1\ \mu\mathrm{g}$ 인 알갱이가 중심에서 $X=10\ \mu\mathrm{m}$ 에 폭 $\sigma=1.0\ \mathrm{nm}$ 로, (나) 전자가 $X=0.10\ \mathrm{nm}$ 에 폭 $\sigma=0.050\ \mathrm{nm}$ 로 있을 때 평균 힘의 상대 보정을 구하고 비교하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**모범 답안** 에렌페스트 정리 $m\,d^2\langle x\rangle/dt^2=\langle F\rangle$ 는 언제나 정확하지만, 중심이 고전 궤도를 따르려면 $\langle F(x)\rangle\approx F(\langle x\rangle)$ 이어야 한다. 전개하면 보정은 $\tfrac12F''\sigma_x^2$ 이므로 묶음의 폭이 힘이 눈에 띄게 변하는 길이보다 충분히 작아야 하고, 그 조건이 운동하는 동안 유지되어야 한다(퍼짐 시간 $\tau=2m\sigma^2/\hbar$ 가 관측 시간보다 길어야 한다). 예제 6에서 보정은 $3\sigma^2/X^2$ 이다. (가) $3(10^{-9}/10^{-5})^2=3\times10^{-8}$ — 측정할 수 없을 만큼 작고, 퍼짐 시간도 예제 12에 따라 실험 시간보다 비교할 수 없이 길다. (나) $3(0.5)^2=0.75$ — 평균 힘이 75 % 달라져 '전자의 궤도'라는 고전적 그림이 의미를 잃고, 퍼짐 시간도 $2m_e\sigma^2/\hbar\approx4\times10^{-17}\ \mathrm{s}$ 로 짧다.
+
+**채점 포인트** ① $\langle F(x)\rangle$ 와 $F(\langle x\rangle)$ 의 구별 ② 폭 조건과 1차 함수 힘의 예외 ③ 퍼짐 시간 조건 ④ 두 보정값 $3\times10^{-8}$, $0.75$
+
+</details>
+
+### 실력 다지기
+
+**12.** 어떤 무한 우물 속 전자의 상태가 $c_1\psi_1+c_2\psi_2$ ($c_1$, $c_2$ 는 양의 실수)이다. 수치 계산으로 얻은 왼쪽 절반의 확률이 다음과 같다(모의 자료).
+
+| $t$ (fs) | 0 | 0.3 | 0.6 | 0.9 | 1.2 | 1.5 | 1.8 | 2.1 | 2.4 | 2.7 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| $P_\text{L}$ | 0.800 | 0.708 | 0.489 | 0.277 | 0.201 | 0.308 | 0.533 | 0.738 | 0.797 | 0.674 |
+
+(1) 진동 주기와 진폭을 읽고, 우물의 폭 $a$ 를 구하시오. (2) $\lvert c_1\rvert^2$ 을 구하시오. 자료만으로 하나로 정해지지 않는다면 무엇을 더 재야 하는가?
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) 주기 약 $2.35\ \mathrm{fs}$, 진폭 $0.30$, $a\approx0.80\ \mathrm{nm}$ (2) $0.854$ 또는 $0.146$
+
+(1) 최소(0.20)가 약 1.17 fs, 다음 최대가 약 2.35 fs 이다. $\hbar\omega_{21}=3E_1$ 이므로 $E_1=h/3T=4.136\times10^{-15}\ \mathrm{eV\cdot s}/(3\times2.35\times10^{-15}\ \mathrm{s})=0.587\ \mathrm{eV}$, $a=\pi\hbar/\sqrt{2m_eE_1}=0.80\ \mathrm{nm}$.
+(2) 진폭 $2c_1c_2(4/3\pi)=0.30$ 에서 $c_1c_2=0.353$, $c_1^2(1-c_1^2)=0.125$ 이므로 $c_1^2=0.854$ 또는 $0.146$. $P_\text{L}$ 은 $c_1\leftrightarrow c_2$ 를 바꿔도 같으므로 구별되지 않는다. 에너지의 기댓값 $\langle H\rangle=(c_1^2+4c_2^2)E_1$ (1.03 eV 또는 2.09 eV)을 재거나, 에너지 측정을 되풀이해 $E_1$ 이 나오는 비율을 재면 정해진다.
+
+<!-- 그림 요청: 문제 12의 자료 그래프. 가로축 t(0~3 fs), 세로축 P_L(0~1). 표의 10개 점만 찍고(곡선은 그리지 않는다), 가로 점선 0.5를 넣는다. -->
+
+</details>
+
+**13.** 퍼텐셜에 허수부가 있는 $V=V_R(x)-i\Gamma/2$ ($\Gamma>0$ 상수)를 생각하자. (1) 연속 방정식이 $\partial\rho/\partial t+\nabla\cdot\mathbf{j}=-(\Gamma/\hbar)\rho$ 로 바뀜을 보이고, 전체 확률 $N(t)$ 를 구하시오. (2) $\Gamma=1.0\ \mathrm{meV}$ 일 때 확률이 $1/e$ 로 줄어드는 시간을 구하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $N(t)=N(0)e^{-\Gamma t/\hbar}$ (2) $0.66\ \mathrm{ps}$
+
+(1) ③의 유도에서 $V$ 항이 상쇄되지 않고 $\frac{1}{i\hbar}[\Psi^*V\Psi-(V\Psi)^*\Psi]=\frac{1}{i\hbar}(V-V^*)\rho=\frac{1}{i\hbar}(-i\Gamma)\rho=-\frac{\Gamma}{\hbar}\rho$ 가 남는다. 전체를 적분하면 흐름 항이 사라져 $dN/dt=-(\Gamma/\hbar)N$.
+(2) $\hbar/\Gamma=1.055\times10^{-34}/1.602\times10^{-22}=6.6\times10^{-13}\ \mathrm{s}$.
+허수 퍼텐셜은 입자가 '다른 통로로 빠져나감'(흡수·붕괴)을 나타낸다. 정상 상태의 에너지가 $E-i\Gamma/2$ 가 되어 ⑧의 성질 (가)가 깨지고, 이 상태의 에너지 폭이 $\Gamma$ 이다. 수명 $\hbar/\Gamma$ 와 폭 $\Gamma$ 의 관계는 물리화학 7의 자연 선 너비와 같다.
+
+</details>
+
+**14.** 처음 상태가 $\Psi(x,0)=(2\pi\sigma_0^2)^{-1/4}e^{-x^2/4\sigma_0^2}e^{-i\beta x^2}$ ($\beta>0$)인 자유 입자가 있다. (1) $C$ 와 $\sigma_p$ 를 구하시오. (2) 폭이 최소가 되는 시각 $t^*$ 와 최소 폭 $\sigma_\text{min}$ 을 구하고, 그 순간 $\sigma_\text{min}\sigma_p=\hbar/2$ 임을 보이시오. (3) 전자, $\sigma_0=10\ \mathrm{nm}$, $\beta=1.0\times10^{15}\ \mathrm{m^{-2}}$ 일 때 $t^*$ 와 $\sigma_\text{min}$ 을 구하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $C=-2\hbar\beta\sigma_0^2$, $\sigma_p=\hbar\sqrt{1/4\sigma_0^2+4\beta^2\sigma_0^2}$ (2) $t^*=\dfrac{8m\beta\sigma_0^4}{\hbar(1+16\beta^2\sigma_0^4)}$, $\sigma_\text{min}=\dfrac{\sigma_0}{\sqrt{1+16\beta^2\sigma_0^4}}$ (3) $t^*=0.60\ \mathrm{ps}$, $\sigma_\text{min}=9.3\ \mathrm{nm}$
+
+(1) ⑦의 처프 계산에서 $\beta\to-\beta$. $\tfrac12\langle xp+px\rangle=\hbar\,\mathrm{Re}\!\int x\psi^*(-i\psi')dx=\hbar(-2\beta)\langle x^2\rangle$, $\langle x\rangle=\langle p\rangle=0$.
+(2) ⑩의 식에서 $t^*=-mC/\sigma_p^2$, $\sigma_\text{min}^2=\sigma_0^2-C^2/\sigma_p^2=\sigma_0^2\left[1-\dfrac{16\beta^2\sigma_0^4}{1+16\beta^2\sigma_0^4}\right]$. $\sigma_\text{min}^2\sigma_p^2=\dfrac{\sigma_0^2}{1+16\beta^2\sigma_0^4}\cdot\dfrac{\hbar^2(1+16\beta^2\sigma_0^4)}{4\sigma_0^2}=\dfrac{\hbar^2}{4}$.
+(3) $16\beta^2\sigma_0^4=0.16$, $t^*=\dfrac{8(9.109\times10^{-31})(10^{15})(10^{-8})^4}{(1.055\times10^{-34})(1.16)}=6.0\times10^{-13}\ \mathrm{s}$, $\sigma_\text{min}=10/\sqrt{1.16}=9.3\ \mathrm{nm}$.
+초점에서 처프가 사라지며 최소 불확정 가우스가 된다. 거꾸로 된 처프는 ⑪의 묶음을 시간을 거슬러 돌린 것이다.
+
+</details>
+
+**15.** 삼각형 모양 $\psi(x)=A(1-\lvert x\rvert/a)$ ($\lvert x\rvert<a$, 바깥은 0)에서 $\sigma_x$, $\sigma_p$ 와 곱 $\sigma_x\sigma_p$ 를 구하고, 가우스(0.5ħ)·지수(예제 5, 0.707ħ) 모양과 비교하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** $\sigma_x=a/\sqrt{10}$, $\sigma_p=\sqrt3\,\hbar/a$, $\sigma_x\sigma_p=\sqrt{3/10}\,\hbar=0.548\hbar$
+
+$\int\lvert\psi\rvert^2=\tfrac23A^2a=1$ 에서 $A^2=3/2a$. $\langle x^2\rangle=2A^2\int_0^ax^2(1-x/a)^2dx=2A^2a^3/30=a^2/10$. $\psi'=\mp A/a$ 이므로 $\langle p^2\rangle=\hbar^2\cdot2a\cdot A^2/a^2=3\hbar^2/a^2$ (뾰족점의 델타 함수는 $\int\lvert\psi'\rvert^2$ 꼴에서 문제가 되지 않는다). 곱 $0.548\hbar$ 는 하한에 가깝다. 모양이 가우스에 가까울수록 하한에 다가가고, 꼭짓점이 날카로운 지수 모양은 운동량 꼬리가 길어 곱이 크다.
+
+</details>
+
+### 도전
+
+**16.** (1) 자유 입자에서 충분히 긴 시간 뒤 $\lvert\Psi(x,t)\rvert^2\to\dfrac{m}{t}\left\lvert\phi\!\left(\dfrac{mx}{t}\right)\right\rvert^2$ 이 됨을 보이시오(⑩의 적분에서 위상을 $p$ 에 대한 완전제곱으로 고치고, $\phi(p)$ 가 정류점 둘레에서 천천히 변한다고 본다). '충분히 긴 시간'의 조건을 처음 폭 $\sigma_0$ 로 쓰시오. (2) 처음 상태가 예제 7의 $e^{-\lvert x\rvert/a}$ 인 입자를 놓아주면 먼 훗날 위치 분포는 어떤 모양인가? (3) 이 결과가 비행 시간 영상(STEP 6)의 원리임을 설명하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답·해설**
+(1) $px-\dfrac{p^2t}{2m}=-\dfrac{t}{2m}\left(p-\dfrac{mx}{t}\right)^2+\dfrac{mx^2}{2t}$. 지수 $-\dfrac{it}{2m\hbar}(p-p_x)^2$ ($p_x=mx/t$)은 $t$ 가 크면 $p_x$ 둘레 폭 $\sqrt{2m\hbar/t}$ 의 좁은 구간 밖에서 빠르게 진동해 상쇄된다. 이 폭이 $\phi$ 가 변하는 운동량 눈금 $\hbar/\sigma_0$ 보다 훨씬 작으면, 곧 $t\gg m\sigma_0^2/\hbar\sim\tau$ 이면 $\phi(p)\approx\phi(p_x)$ 를 밖으로 꺼낼 수 있다. 남은 프레넬 적분 $\int e^{-it(p-p_x)^2/2m\hbar}dp=\sqrt{2\pi m\hbar/it}$ 를 쓰면 $\Psi\approx\sqrt{\dfrac{m}{it}}\,\phi\!\left(\dfrac{mx}{t}\right)e^{imx^2/2\hbar t}$, 따라서 $\lvert\Psi\rvert^2\approx\dfrac{m}{t}\lvert\phi(mx/t)\rvert^2$. (정규화: $\int\frac{m}{t}\lvert\phi(mx/t)\rvert^2dx=\int\lvert\phi\rvert^2dp=1$.)
+(2) $\lvert\phi\rvert^2\propto[1+(pa/\hbar)^2]^{-2}$ 이므로 위치 분포는 $[1+(mxa/\hbar t)^2]^{-2}$ 꼴, 폭은 $\hbar t/ma$ 로 자란다. 처음의 뾰족한 지수 모양이 아니라 운동량 분포의 모양이 나타난다.
+(3) 위치 $x$ 에 도착한 부분은 운동량 $mx/t$ 를 가진 성분이다. 그러므로 긴 시간 뒤 사진 한 장의 밀도 분포를 $x\to mx/t$ 로 눈금만 바꾸면 처음 상태의 운동량 분포가 된다. 원자 간섭계·보스–아인슈타인 응축 실험에서 운동량 분포를 이렇게 잰다.
+
+**채점 포인트** ① 완전제곱과 정류점 $p=mx/t$ ② 시간 조건 $t\gg m\sigma_0^2/\hbar$ ③ 인자 $m/t$ 와 정규화 점검 ④ 운동량 분포가 위치로 옮겨진다는 해석
+
+</details>
+
+**17.** 한 학생이 $\hbar=m=1$ 단위에서 격자 간격 $\Delta x=0.1$, 시간 간격 $\Delta t=0.001$ 로 슈뢰딩거 방정식을 **앞쪽 오일러법** $\Psi_{n+1}=\Psi_n-\dfrac{i\Delta t}{\hbar}\hat H\Psi_n$ 으로 풀었더니, 가우스 묶음의 정규화가 몇백 걸음 만에 폭발적으로 커졌다. (1) 에너지 $E$ 인 고유 성분 하나가 한 걸음에 몇 배가 되는지 구하고, 정규화가 커지는 까닭을 설명하시오. (2) 격자가 나타낼 수 있는 가장 큰 파수 $\pi/\Delta x$ 성분에서 그 배수와 100걸음 뒤의 배수를 구하시오. (3) 이 문제를 고치는 방법 두 가지를 제안하고, 각각이 정규화를 보존하는 까닭을 쓰시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답·해설**
+(1) 고유 성분에 $\hat H\to E$ 이므로 한 걸음에 $g=1-iE\Delta t/\hbar$ 배, $\lvert g\rvert=\sqrt{1+(E\Delta t/\hbar)^2}>1$. 모든 성분이 조금씩 커지므로 정규화가 매 걸음 늘어난다. 정확한 전개 인자 $e^{-iE\Delta t/\hbar}$ 는 크기가 1이다(②의 정규화 보존).
+(2) $E_\text{max}=\tfrac12(\pi/0.1)^2=493$, $E\Delta t=0.493$, $\lvert g\rvert=1.115$. 100걸음 뒤 $1.115^{100}\approx5\times10^4$ 배. 처음에 이 성분이 반올림 오차 정도로만 있어도 몇백~몇천 걸음 뒤에는 묶음 전체를 압도한다.
+(3) ① 크랭크–니컬슨법 $(1+\frac{i\Delta t}{2\hbar}\hat H)\Psi_{n+1}=(1-\frac{i\Delta t}{2\hbar}\hat H)\Psi_n$: 고유 성분의 배수가 $\dfrac{1-iE\Delta t/2\hbar}{1+iE\Delta t/2\hbar}$ 로 크기가 정확히 1이다. ② 분할 연산자법(탐구 활동 A): 위치·운동량 공간에서 각각 크기 1인 위상만 곱한다. 두 방법 모두 $\hat H$ 의 에르미트성을 수치 계산에서도 지키는 '유니터리' 방법이다.
+
+**채점 포인트** ① 증폭 인자 $\lvert1-iE\Delta t/\hbar\rvert>1$ ② 가장 높은 파수 성분이 가장 빨리 자람(수치 값) ③ 크기 1인 전개 인자를 주는 두 방법 ④ 정규화 보존과 에르미트성의 연결
+
+</details>
+
+---
+
+## 📝 한눈에 정리
+
+### 핵심 요약
+
+- 전자를 하나씩 보내도 간섭 무늬가 쌓인다. 구별할 수 없는 경로는 **확률 진폭을 더한 뒤 제곱**한다. 이것이 선형이고 위상을 가진 파동 함수를 요구한다.
+- 슈뢰딩거 방정식 $i\hbar\,\partial_t\Psi=\hat H\Psi$ 는 선형·시간 1계·복소이다. $\hat H$ 가 에르미트(실수 $V$)이므로 정규화가 시간이 지나도 유지된다.
+- 확률은 국소적으로 보존된다: $\partial\rho/\partial t+\nabla\cdot\mathbf{j}=0$, $\mathbf{j}=\frac{\hbar}{m}\mathrm{Im}(\Psi^*\nabla\Psi)=\rho\nabla S/m$. 실수 파동 함수는 흐르지 않고, 반대로 가는 두 평면파의 흐름은 간섭 항 없이 빼진다.
+- 기댓값은 $\langle Q\rangle=\int\Psi^*\hat Q\Psi\,dx$, $\hat p=-i\hbar\partial_x$ 이다. $m\,d\langle x\rangle/dt=m\int j\,dx$ 가 운동량 연산자의 꼴을 정해 준다.
+- $d\langle Q\rangle/dt=\langle[\hat Q,\hat H]\rangle/i\hbar+\langle\partial_t\hat Q\rangle$ 은 푸아송 괄호 식의 양자판이다. 여기서 **에렌페스트 정리** $d\langle x\rangle/dt=\langle p\rangle/m$, $d\langle p\rangle/dt=-\langle V'\rangle$ 가 나온다. 고전 극한에는 $\langle F(x)\rangle\approx F(\langle x\rangle)$, 곧 좁은 묶음이 필요하다.
+- 운동량 공간의 파동 함수 $\phi(p)=(2\pi\hbar)^{-1/2}\int\psi e^{-ipx/\hbar}dx$ 의 $\lvert\phi\rvert^2$ 은 운동량 측정의 확률 밀도이다. 두 공간에서 $\hat x$ 와 $\hat p$ 는 곱셈과 미분의 역할을 바꾼다.
+- 푸리에 폭 관계에서 $\sigma_x\sigma_p\ge\hbar/2$ 이고, 등호는 일정한 파수를 가진 가우스 묶음뿐이다. 위상이 휘면(처프) 운동량이 넓어진다.
+- 정상 상태 $\psi e^{-iEt/\hbar}$ 의 에너지는 실수이고 $E>V_\text{min}$ 이며, 1차원에서 흐름이 일정하다. 일반해는 $\sum c_n\psi_ne^{-iE_nt/\hbar}$ 이고, 두 상태의 중첩은 밀도와 흐름이 보어 진동수 $\omega_{21}$ 로 함께 출렁인다.
+- 자유 입자는 운동량 공간에서 $\Phi=\phi e^{-ip^2t/2m\hbar}$ 로 풀리고, 운동량 분포는 변하지 않는다. 묶음의 폭은 모양과 무관하게 $\sigma_x^2(t)=\sigma_0^2+2Ct/m+\sigma_p^2t^2/m^2$ 이다.
+- 가우스 묶음은 복소 폭 $\sigma_0^2(1+it/\tau)$, 퍼짐 시간 $\tau=2m\sigma_0^2/\hbar$ 로 퍼지며 처프와 속도장 $v=v_g+(x-v_gt)t/(t^2+\tau^2)$ 을 스스로 만든다. 오랜 시간 뒤 위치 분포는 운동량 분포의 모양이 된다.
+
+| 주요 식 | 쓰임 |
+|---|---|
+| $i\hbar\,\partial_t\Psi=\left[-\frac{\hbar^2}{2m}\nabla^2+V\right]\Psi$, $\int\lvert\Psi\rvert^2d^3r=1$ | 운동 방정식과 정규화 |
+| $\partial_t\rho+\nabla\cdot\mathbf{j}=0$, $\mathbf{j}=\frac{\hbar}{m}\mathrm{Im}(\Psi^*\nabla\Psi)$ | 확률 흐름, 반사·투과·단면적 |
+| $\dfrac{d\langle Q\rangle}{dt}=\dfrac{\langle[\hat Q,\hat H]\rangle}{i\hbar}+\left\langle\dfrac{\partial\hat Q}{\partial t}\right\rangle$ | 기댓값의 운동 방정식 |
+| $\dfrac{d\langle x\rangle}{dt}=\dfrac{\langle p\rangle}{m}$, $\dfrac{d\langle p\rangle}{dt}=-\langle V'\rangle$ | 에렌페스트 정리 |
+| $\phi(p)=\dfrac{1}{\sqrt{2\pi\hbar}}\displaystyle\int\psi e^{-ipx/\hbar}dx$, $\int\lvert\psi\rvert^2dx=\int\lvert\phi\rvert^2dp$ | 운동량 공간, 파스발 정리 |
+| $\sigma_x\sigma_p\ge\hbar/2$ | 불확정성(가우스에서 등호) |
+| $\Psi=\sum c_n\psi_ne^{-iE_nt/\hbar}$, $c_n=\int\psi_n^*\Psi(x,0)dx$ | 정상 상태 전개 |
+| $\sigma_x^2(t)=\sigma_0^2+2Ct/m+\sigma_p^2t^2/m^2$ | 자유 묶음의 폭 |
+| $\sigma(t)=\sigma_0\sqrt{1+t^2/\tau^2}$, $\tau=2m\sigma_0^2/\hbar$ | 가우스 묶음의 퍼짐 |
+
+### 핵심 용어
+
+| 용어 | 뜻 |
+|---|---|
+| 파동 함수(wave function) | 입자의 상태를 나타내는 복소 함수, 절댓값 제곱이 확률 밀도 |
+| 확률 진폭 | 제곱하면 확률이 되는 복소수, 구별할 수 없는 경로끼리 더한다 |
+| 정규화(규격화) | 전체 확률이 1이 되도록 파동 함수의 크기를 맞추는 것 |
+| 에르미트 연산자 | $\int f^*(\hat Ag)=\int(\hat Af)^*g$ 를 만족하는 연산자, 정규화 보존과 실수 기댓값의 근거 |
+| 확률 흐름 밀도(probability current density) | 단위 시간에 단위 넓이를 지나는 확률, $\frac{\hbar}{m}\mathrm{Im}(\Psi^*\nabla\Psi)$ |
+| 연속 방정식 | 밀도의 변화율과 흐름의 발산이 상쇄된다는 국소 보존 법칙 |
+| 기댓값(expectation value) | 같은 상태를 많이 준비해 같은 측정을 했을 때의 평균 |
+| 에렌페스트 정리(Ehrenfest theorem) | 위치·운동량의 기댓값이 따르는 뉴턴 법칙 꼴의 운동 방정식 |
+| 운동량 공간의 파동 함수 | 위치 파동 함수의 푸리에 변환 $\phi(p)$, $\lvert\phi\rvert^2$ 이 운동량 분포 |
+| 파스발(플랑슈렐) 정리 | 위치 공간과 운동량 공간의 전체 확률이 같다는 정리 |
+| 최소 불확정 상태 | $\sigma_x\sigma_p=\hbar/2$ 인 가우스 묶음 |
+| 처프(chirp) | 위상이 위치의 2차 함수여서 국소 파수가 자리에 따라 변하는 것 |
+| 정상 상태(stationary state) | 확률 분포가 시간에 무관한 에너지 고유 상태 |
+| 파동 묶음(wave packet) | 여러 평면파를 겹쳐 공간에 모은 파동 |
+| 군속도(group velocity) | 묶음의 중심이 움직이는 속력 $d\omega/dk$, 자유 입자에서 $p/m$ |
+| 퍼짐 시간 | 가우스 묶음의 폭이 $\sqrt2$ 배가 되는 시간 $\tau=2m\sigma_0^2/\hbar$ |
+
+### 다음 단원으로
+
+이 단원에서는 슈뢰딩거 방정식의 일반 성질을 세우고 자유 입자를 끝까지 풀었다. 정상 상태가 $E>V_\text{min}$ 을 만족하고, 1차원에서 확률 흐름이 일정하며, 짝 퍼텐셜에서 짝·홀 해로 나눌 수 있다는 것을 증명했지만, 실제로 퍼텐셜이 있을 때 어떤 에너지가 허용되는지는 아직 묻지 않았다. 다음 단원 「1차원 퍼텐셜 문제」에서는 무한·유한 우물, 델타 함수 퍼텐셜, 계단과 장벽, 조화 진동자의 시간 무관 방정식을 직접 풀어 속박 상태의 양자화와 산란 상태의 반사·투과를 구한다. 그때 이 단원의 확률 흐름이 반사·투과 계수를 정의하고, 정상 상태 전개가 우물 속 파동 묶음의 되살아남을 설명한다. 연산자와 운동량 표현, 불확정성의 일반 이론은 「양자역학의 형식 체계」에서 디랙 표기로 다시 정리한다.
