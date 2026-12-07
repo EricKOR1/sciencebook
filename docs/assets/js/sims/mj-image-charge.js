@@ -169,8 +169,8 @@ Sims.register('mj-image-charge', {
     }
     function head(x, y, a, col, hs) {
       ctx.fillStyle = col; ctx.beginPath(); ctx.moveTo(x, y);
-      ctx.lineTo(x - hs * Math.cos(a) + hs * 0.45 * Math.sin(a), y + hs * Math.sin(a) + hs * 0.45 * Math.cos(a));
-      ctx.lineTo(x - hs * Math.cos(a) - hs * 0.45 * Math.sin(a), y + hs * Math.sin(a) - hs * 0.45 * Math.cos(a));
+      ctx.lineTo(x - hs * Math.cos(a) + hs * 0.45 * Math.sin(a), y - hs * Math.sin(a) - hs * 0.45 * Math.cos(a));
+      ctx.lineTo(x - hs * Math.cos(a) - hs * 0.45 * Math.sin(a), y - hs * Math.sin(a) + hs * 0.45 * Math.cos(a));
       ctx.closePath(); ctx.fill();
     }
     function contour(G, xs, zs, lv, L, col) {

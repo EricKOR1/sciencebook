@@ -44,6 +44,8 @@
     .c8dp-it{font-style:italic}
     .c8dp-b{font-weight:600}
   </style>
+  <polygon points="206.0,197.7 206.0,307.7 208.3,307.7 210.6,307.6 212.8,307.5 215.1,307.3 217.3,307.1 219.6,306.9 221.8,306.6 224.1,306.2 226.3,305.8 228.5,305.4 230.7,304.9 232.9,304.4" class="c8dp-fsblue"/>
+  <polygon points="180.0,50.0 180.0,165.0 181.7,165.0 183.3,165.0 185.0,164.9 186.7,164.8 188.4,164.7 190.0,164.6 191.7,164.4 193.4,164.2 195.0,164.0 196.7,163.8 198.3,163.5 200.0,163.3" class="c8dp-fsblue"/>
   <line x1="130.0" y1="50.0" x2="230.0" y2="50.0" class="c8dp-sink" style="stroke-width:2"/>
   <line x1="132.0" y1="50.0" x2="140.0" y2="42.0" class="c8dp-sink" style="stroke-width:1"/>
   <line x1="142.0" y1="50.0" x2="150.0" y2="42.0" class="c8dp-sink" style="stroke-width:1"/>
@@ -62,20 +64,22 @@
   <circle cx="180.0" cy="50.0" r="2.6" class="c8dp-fink" style="stroke:none"/>
   <circle cx="206.0" cy="197.7" r="11.0" class="c8dp-fsblue" style="stroke:var(--fig-blue);stroke-width:1.6"/>
   <circle cx="242.7" cy="343.2" r="11.0" class="c8dp-fsblue" style="stroke:var(--fig-blue);stroke-width:1.6"/>
-  <polyline points="180.0,145.0 182.1,145.0 184.1,144.9 186.2,144.8 188.3,144.6 190.3,144.4 192.4,144.2 194.5,143.9" class="c8dp-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
-  <line x1="192.4" y1="144.2" x2="190.6" y2="144.5" class="c8dp-sblue" style="stroke-width:1.5"/>
-  <polygon points="196.5,143.6 190.1,147.9 189.1,141.4" class="c8dp-fblue"/>
-  <text x="195.5" y="163.6" class="c8dp-tblue c8dp-halo" style="font-size:14px" text-anchor="start">θ₁ = 10°</text>
-  <polyline points="206.0,287.7 208.8,287.7 211.6,287.5 214.4,287.3 217.1,287.0 219.9,286.7 222.6,286.2 225.3,285.6" class="c8dp-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
-  <line x1="222.6" y1="286.2" x2="222.2" y2="286.3" class="c8dp-sblue" style="stroke-width:1.5"/>
-  <polygon points="228.0,285.0 221.9,289.7 220.5,283.3" class="c8dp-fblue"/>
-  <text x="224.8" y="305.9" class="c8dp-tblue c8dp-halo" style="font-size:14px" text-anchor="start">θ₂ = 14.1°</text>
+  <polyline points="180.0,165.0 182.5,165.0 185.0,164.9 187.5,164.8 190.0,164.6 192.5,164.3 195.0,164.0 197.5,163.7" class="c8dp-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <line x1="195.0" y1="164.0" x2="194.0" y2="164.2" class="c8dp-sblue" style="stroke-width:1.5"/>
+  <polygon points="200.0,163.3 193.6,167.6 192.5,161.1" class="c8dp-fblue"/>
+  <text x="197.2" y="183.5" class="c8dp-tblue c8dp-halo" style="font-size:14px" text-anchor="start">θ₁ = 10°</text>
+  <polyline points="206.0,307.7 209.4,307.7 212.8,307.5 216.2,307.3 219.6,306.9 222.9,306.4 226.3,305.8 229.6,305.2" class="c8dp-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <line x1="226.3" y1="305.8" x2="227.1" y2="305.7" class="c8dp-sblue" style="stroke-width:1.5"/>
+  <polygon points="232.9,304.4 226.8,309.1 225.4,302.7" class="c8dp-fblue"/>
+  <text x="227.3" y="325.8" class="c8dp-tblue c8dp-halo" style="font-size:14px" text-anchor="start">θ₂ = 14.1°</text>
   <text x="180.0" y="32.0" class="c8dp-tink c8dp-b" style="font-size:14px" text-anchor="middle">(가) 느린 모드: θ₂ = √2 θ₁</text>
   <text x="166.0" y="125.0" class="c8dp-tink c8dp-it" style="font-size:15px" text-anchor="end">l</text>
   <text x="192.0" y="282.7" class="c8dp-tink c8dp-it" style="font-size:15px" text-anchor="end">l</text>
   <text x="222.0" y="191.7" class="c8dp-tblue c8dp-it" style="font-size:14px" text-anchor="start">m</text>
   <text x="258.7" y="348.2" class="c8dp-tblue c8dp-it" style="font-size:14px" text-anchor="start">m</text>
   <text x="180.0" y="425.0" class="c8dp-tblue c8dp-b" style="font-size:15px" text-anchor="middle">ω = 0.765√(g/l)</text>
+  <polygon points="566.0,197.7 566.0,307.7 563.8,307.7 561.5,307.6 559.3,307.5 557.0,307.3 554.8,307.1 552.5,306.9 550.3,306.6 548.0,306.2 545.8,305.8 543.6,305.4 541.4,304.9 539.2,304.4" class="c8dp-fsred"/>
+  <polygon points="540.0,50.0 540.0,165.0 541.7,165.0 543.3,165.0 545.0,164.9 546.7,164.8 548.4,164.7 550.0,164.6 551.7,164.4 553.4,164.2 555.0,164.0 556.7,163.8 558.3,163.5 560.0,163.3" class="c8dp-fsred"/>
   <line x1="490.0" y1="50.0" x2="590.0" y2="50.0" class="c8dp-sink" style="stroke-width:2"/>
   <line x1="492.0" y1="50.0" x2="500.0" y2="42.0" class="c8dp-sink" style="stroke-width:1"/>
   <line x1="502.0" y1="50.0" x2="510.0" y2="42.0" class="c8dp-sink" style="stroke-width:1"/>
@@ -94,14 +98,14 @@
   <circle cx="540.0" cy="50.0" r="2.6" class="c8dp-fink" style="stroke:none"/>
   <circle cx="566.0" cy="197.7" r="11.0" class="c8dp-fsblue" style="stroke:var(--fig-blue);stroke-width:1.6"/>
   <circle cx="529.4" cy="343.2" r="11.0" class="c8dp-fsblue" style="stroke:var(--fig-blue);stroke-width:1.6"/>
-  <polyline points="540.0,145.0 542.1,145.0 544.1,144.9 546.2,144.8 548.3,144.6 550.3,144.4 552.4,144.2 554.5,143.9" class="c8dp-sred" style="stroke-width:1.5;stroke-linejoin:round"/>
-  <line x1="552.4" y1="144.2" x2="550.6" y2="144.5" class="c8dp-sred" style="stroke-width:1.5"/>
-  <polygon points="556.5,143.6 550.1,147.9 549.1,141.4" class="c8dp-fred"/>
-  <text x="555.5" y="163.6" class="c8dp-tred c8dp-halo" style="font-size:14px" text-anchor="start">θ₁ = 10°</text>
-  <polyline points="566.0,287.7 563.3,287.7 560.5,287.5 557.7,287.3 555.0,287.0 552.2,286.7 549.5,286.2 546.8,285.6" class="c8dp-sred" style="stroke-width:1.5;stroke-linejoin:round"/>
-  <line x1="549.5" y1="286.2" x2="549.9" y2="286.3" class="c8dp-sred" style="stroke-width:1.5"/>
-  <polygon points="544.1,285.0 551.6,283.3 550.2,289.7" class="c8dp-fred"/>
-  <text x="531.2" y="305.9" class="c8dp-tred c8dp-halo" style="font-size:14px" text-anchor="end">θ₂ = −14.1°</text>
+  <polyline points="540.0,165.0 542.5,165.0 545.0,164.9 547.5,164.8 550.0,164.6 552.5,164.3 555.0,164.0 557.5,163.7" class="c8dp-sred" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <line x1="555.0" y1="164.0" x2="554.0" y2="164.2" class="c8dp-sred" style="stroke-width:1.5"/>
+  <polygon points="560.0,163.3 553.6,167.6 552.5,161.1" class="c8dp-fred"/>
+  <text x="557.2" y="183.5" class="c8dp-tred c8dp-halo" style="font-size:14px" text-anchor="start">θ₁ = 10°</text>
+  <polyline points="566.0,307.7 562.7,307.7 559.3,307.5 555.9,307.3 552.5,306.9 549.1,306.4 545.8,305.8 542.5,305.2" class="c8dp-sred" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <line x1="545.8" y1="305.8" x2="545.0" y2="305.7" class="c8dp-sred" style="stroke-width:1.5"/>
+  <polygon points="539.2,304.4 546.7,302.7 545.3,309.1" class="c8dp-fred"/>
+  <text x="528.8" y="325.8" class="c8dp-tred c8dp-halo" style="font-size:14px" text-anchor="end">θ₂ = −14.1°</text>
   <text x="540.0" y="32.0" class="c8dp-tink c8dp-b" style="font-size:14px" text-anchor="middle">(나) 빠른 모드: θ₂ = −√2 θ₁</text>
   <text x="526.0" y="125.0" class="c8dp-tink c8dp-it" style="font-size:15px" text-anchor="end">l</text>
   <text x="580.0" y="282.7" class="c8dp-tink c8dp-it" style="font-size:15px" text-anchor="start">l</text>
