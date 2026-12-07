@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t-emag-6-rlc-discharge d-emag-6-rlc-discharge">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="t-emag-6-rlc-discharge d-emag-6-rlc-discharge">
   <title id="t-emag-6-rlc-discharge">그림 전자기학 6-11 직렬 RLC 회로 방전의 세 경우</title>
   <desc id="d-emag-6-rlc-discharge">L = 10 mH, C = 1.0 μF 인 직렬 RLC 회로에서 처음 V_C = 10 V, 전류 0 으로 방전할 때 축전기 전압. R = 20 Ω(약감쇠, ω_d ≈ 9950 rad/s 로 진동, 포락선 ≈ 10e^(−1000t)), R = 200 Ω(임계 감쇠, 10(1 + γt)e^(−γt), γ = 1.0×10⁴ s⁻¹), R = 600 Ω(과감쇠, 두 지수 함수의 합으로 느리게 0으로). 시간 범위 0 ~ 2.0 ms.</desc>
   <style>
@@ -57,5 +57,5 @@
   <text x="488.2" y="97.6" class="emag-6-rl-t"><tspan style="font-style:italic">R</tspan> = 600 Ω (과감쇠)</text>
   <line x1="452.2" y1="118.6" x2="480.2" y2="118.6" style="fill:none;stroke:var(--fig-blue);stroke-width:1.4;stroke-dasharray:5 4;stroke-linejoin:round;stroke-linecap:round"/>
   <text x="488.2" y="122.6" class="emag-6-rl-m">약감쇠의 포락선 ±10<tspan style="font-style:italic">e</tspan><tspan style="font-size:72%" baseline-shift="super">−1000<tspan style="font-style:italic">t</tspan></tspan></text>
-  <text x="694.0" y="372.0" text-anchor="end" class="emag-6-rl-m"><tspan style="font-style:italic">L</tspan> = 10 mH, <tspan style="font-style:italic">C</tspan> = 1.0 μF, <tspan style="font-style:italic">V</tspan><tspan style="font-size:72%" baseline-shift="sub">C</tspan>(0) = 10 V, <tspan style="font-style:italic">I</tspan>(0) = 0</text>
+  <text x="694.0" y="408.0" text-anchor="end" class="emag-6-rl-m"><tspan style="font-style:italic">L</tspan> = 10 mH, <tspan style="font-style:italic">C</tspan> = 1.0 μF, <tspan style="font-style:italic">V</tspan><tspan style="font-size:72%" baseline-shift="sub">C</tspan>(0) = 10 V, <tspan style="font-style:italic">I</tspan>(0) = 0</text>
 </svg>

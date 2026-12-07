@@ -40,6 +40,8 @@ Sims.register('mj-driven-pendulum-chaos', {
     function skip() {
       sim.P = []; sim.trail = []; sim.hist = [];
       for (var k = 0; k < 1000 * NS; k++) oneStep(false);
+      sim.P = [];
+      for (var m = 0; m < 40 * NS; m++) oneStep(false);
       sim.skipped += 1000;
       for (var j = 0; j < 3 * NS; j++) oneStep(true);
       draw();
