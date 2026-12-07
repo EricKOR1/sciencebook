@@ -341,10 +341,6 @@ $$
 
 약한 장에서는 극성 분자도 **선형**으로 응답하고, 그 '배향 분극률'은 $p_0^2/3k_\mathrm{B}T$ 이다. 분모의 3 은 디딤돌 4 의 $\langle\cos^2\theta\rangle = 1/3$ 에서 왔다($e^{xu} \approx 1 + xu$ 로 전개하면 $\langle u\rangle \approx x\langle u^2\rangle_0 = x/3$). 온도가 높을수록 열운동이 정렬을 흩트리므로 $1/T$ 에 비례한다. 이것이 전자 분극률(온도에 거의 무관)과 배향 분극(온도에 반비례)을 실험으로 가르는 열쇠이며 ⑨에서 다시 쓴다.
 
-<!-- fig:emag-3-langevin-function -->
-
-<!-- sim:mj-langevin-alignment -->
-
 #### 예제 4 — 정렬 정도 계산
 
 예제 3 의 두 상황에서 $\langle\cos\theta\rangle$ 를 구하시오.
@@ -353,6 +349,10 @@ $$
 - 수화 껍질: $x = 13.5$. $\coth 13.5 = 1.0000$ 이므로 $L = 1 - 1/13.5 = 0.926$. 쌍극자의 평균 방향 성분이 최댓값의 93 % 이다.
 - 실험실의 장: $x = 1.50\times10^{-3}$. $L \approx x/3 = 5.0\times10^{-4}$. 분자 2000 개 중 '1 개 몫'만 정렬한 셈이다.
 - **점검** 둘째 경우 다음 항 $x^3/45 \approx 7\times10^{-11}$ 은 첫째 항에 비해 $10^{-7}$ 배로, 선형 근사가 극히 정확하다.
+
+<!-- fig:emag-3-langevin-function -->
+
+<!-- sim:mj-langevin-alignment -->
 
 #### ✔ 바로 확인
 

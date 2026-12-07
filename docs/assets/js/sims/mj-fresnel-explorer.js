@@ -20,7 +20,7 @@ Sims.register('mj-fresnel-explorer', {
     });
     var gq = api.group();
     api.button('예제 5 조건(공기 → 유리)', function () { preset(1.0, 1.5, 45, 633); }, { parent: gq });
-    api.button('예제 6 조건(유리 → 공기)', function () { preset(1.5, 1.0, 45, 633); }, { parent: gq });
+    api.button('유리 → 공기(n₁ = 1.50)', function () { preset(1.5, 1.0, 45, 633); }, { parent: gq });
     var sTh = api.slider({ id: 'mj-fresnel-explorer-th', label: '입사각 θI', min: 0, max: 89.9, step: 0.1, value: st.th, format: function (v) { return v.toFixed(1) + '°'; }, onInput: function (v) { st.th = v; draw(); } });
     var sN1 = api.slider({ id: 'mj-fresnel-explorer-n1', label: '매질 1 굴절률 n₁', min: 1, max: 4, step: 0.01, value: st.n1, format: function (v) { return v.toFixed(2); }, onInput: function (v) { st.n1 = v; draw(); } });
     var sN2 = api.slider({ id: 'mj-fresnel-explorer-n2', label: '매질 2 굴절률 n₂', min: 1, max: 4, step: 0.01, value: st.n2, format: function (v) { return v.toFixed(2); }, onInput: function (v) { st.n2 = v; draw(); } });

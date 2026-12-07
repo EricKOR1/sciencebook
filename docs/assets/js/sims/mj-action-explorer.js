@@ -1,7 +1,7 @@
 /* 고전역학 3 변분 원리와 라그랑주 역학: 작용 탐험기 — 끝점을 고정한 시험 경로의 작용 S 와, 작용의 내리막으로 찾는 실제 경로 */
 Sims.register('mj-action-explorer', {
   title: '작용 탐험기 — 경로를 바꾸면 작용 S 가 어떻게 변하나',
-  caption: '처음 점 (0, q₁)과 나중 점 (T, q₂)을 고정하고, 주황 조절점을 위아래로 끌어 시험 경로(파랑, 조절점을 잇는 3차 스플라인)를 만들어 보자. 오른쪽 위에 그 경로의 작용 S 와 실제 경로(빨강 점선)의 작용 S₀ 이 나온다. 「자동 내리막」은 이산화한 작용을 경사 하강(운동 에너지 항으로 크기를 맞춘 걸음)으로 줄여 가며, 오른쪽 그래프에 S 의 변화를 그린다. 자유 낙하에서는 어떤 경로에서 출발해도 실제 경로로 내려간다. 조화 진동자에서 T 를 반주기(0.50 s)보다 길게 하면 실제 경로는 안장점이 되어, 내리막이 실제 경로를 지나쳐 작용이 끝없이 줄어드는 쪽으로 달아난다. 계산: m = 1 kg, 자유 낙하 U = mgq (g = 9.80 m/s²), 조화 진동자 U = ½mω²q² (ω = 2π rad/s), 시간 구간을 60칸으로 나눈 이산 작용 Σ[½m(Δq/Δt)² − U(중점)]Δt(탐구 활동 A와 같은 식).',
+  caption: '처음 점 (0, q₁)과 나중 점 (T, q₂)을 고정하고, 주황 조절점을 위아래로 끌어 시험 경로(파랑, 조절점을 잇는 3차 스플라인)를 만들어 보자. 그래프 아래에 그 경로의 작용 S 와 실제 경로(빨강 점선)의 작용 S₀ 이 나온다. 「자동 내리막」은 이산화한 작용을 경사 하강(운동 에너지 항으로 크기를 맞춘 걸음)으로 줄여 가며, 오른쪽 그래프에 S 의 변화를 그린다. 자유 낙하에서는 어떤 경로에서 출발해도 실제 경로로 내려간다. 조화 진동자에서 T 를 반주기(0.50 s)보다 길게 하면 실제 경로는 안장점이 되어, 내리막이 실제 경로를 지나쳐 작용이 끝없이 줄어드는 쪽으로 달아난다. 계산: m = 1 kg, 자유 낙하 U = mgq (g = 9.80 m/s²), 조화 진동자 U = ½mω²q² (ω = 2π rad/s), 시간 구간을 60칸으로 나눈 이산 작용 Σ[½m(Δq/Δt)² − U(중점)]Δt(탐구 활동 A와 같은 식).',
   init: function (api) {
     var N = 60, K = 5, m = 1, g = 9.8, W = 2 * Math.PI;
     var SYS = {
@@ -101,7 +101,7 @@ Sims.register('mj-action-explorer', {
       var pw = w * 0.6;
       return { P: { x: 56, y: 16, w: pw - 70, h: h - 62 }, H: { x: pw + 52, y: 16, w: w - pw - 66, h: h - 62 } };
     }
-    function fmt(v) { var a = Math.abs(v); if (a === 0) return '0'; if (a >= 100) return v.toFixed(0); if (a >= 10) return v.toFixed(1); if (a >= 1) return v.toFixed(2); if (a >= 0.01) return v.toFixed(3); return v.toExponential(2).replace('e', '×10^'); }
+    function fmt(v) { var a = Math.abs(v); if (a === 0) return '0'; if (a >= 100) return v.toFixed(0); if (a >= 10) return v.toFixed(1); if (a >= 1) return v.toFixed(2); if (a >= 0.01) return v.toFixed(3); var ex = v.toExponential(2).split('e'), sup = { '-': '⁻', '+': '', 0: '⁰', 1: '¹', 2: '²', 3: '³', 4: '⁴', 5: '⁵', 6: '⁶', 7: '⁷', 8: '⁸', 9: '⁹' }; return ex[0] + '×10' + ex[1].split('').map(function (c) { return sup[c]; }).join(''); }
     function niceTicks(a, b, n) {
       var span = b - a, step = Math.pow(10, Math.floor(Math.log10(span / n))), r = span / n / step;
       step *= r > 5 ? 10 : r > 2 ? 5 : r > 1 ? 2 : 1;

@@ -161,3 +161,209 @@ $$
 
 ## STEP 3. 📘 핵심 개념
 
+### ① 퍼텐셜로 쓴 맥스웰 방정식
+
+맥스웰 방정식은 장 $\mathbf{E}$, $\mathbf{B}$ 의 성분 여섯 개에 대한 1계 방정식 여덟 개이다. 그런데 그 가운데 두 개(동차 방정식)는 퍼텐셜을 도입하는 순간 저절로 풀린다. 그러고 나면 남은 미지 함수는 네 개($V$ 와 $\mathbf{A}$ 의 세 성분)뿐이다.
+
+#### 동차 방정식 두 개는 공짜로 만족된다
+
+$\nabla\cdot\mathbf{B} = 0$ 이므로 $\mathbf{B} = \nabla\times\mathbf{A}$ 로 쓸 수 있다(전자기학 4 '벡터 퍼텐셜과 게이지 자유'). 이것을 패러데이 법칙에 넣으면 $\nabla\times(\mathbf{E} + \partial\mathbf{A}/\partial t) = 0$ 이므로 괄호 속은 어떤 스칼라의 기울기이다(전자기학 6 '유도 전기장의 계산 ②').
+
+$$
+\mathbf{B} = \nabla\times\mathbf{A}, \qquad \mathbf{E} = -\nabla V - \frac{\partial\mathbf{A}}{\partial t}
+$$
+
+어떤 $V$, $\mathbf{A}$ 를 골라도 이 두 식으로 만든 장은 $\nabla\cdot\mathbf{B} = 0$ 과 패러데이 법칙을 **항등적으로** 만족한다. 발산의 회전·기울기의 회전이 0이라는 항등식 덕분이다.
+
+#### 원천이 있는 두 방정식
+
+나머지 두 방정식에 위 표현을 넣는다. 가우스 법칙 $\nabla\cdot\mathbf{E} = \rho/\varepsilon_0$ 은
+
+$$
+\nabla^2V + \frac{\partial}{\partial t}(\nabla\cdot\mathbf{A}) = -\frac{\rho}{\varepsilon_0}
+$$
+
+가 된다. 앙페르–맥스웰 법칙 $\nabla\times\mathbf{B} = \mu_0\mathbf{J} + \mu_0\varepsilon_0\,\partial\mathbf{E}/\partial t$ 의 왼쪽에 회전의 회전 항등식(전자기학 8 디딤돌 1)을 쓰고 오른쪽에 $\mathbf{E}$ 를 넣으면
+
+$$
+\begin{aligned}
+\nabla(\nabla\cdot\mathbf{A}) - \nabla^2\mathbf{A} &= \mu_0\mathbf{J} - \mu_0\varepsilon_0\nabla\frac{\partial V}{\partial t} \\
+&\quad - \mu_0\varepsilon_0\frac{\partial^2\mathbf{A}}{\partial t^2}
+\end{aligned}
+$$
+
+이고, 정리하면
+
+$$
+\begin{aligned}
+&\left(\nabla^2 - \frac{1}{c^2}\frac{\partial^2}{\partial t^2}\right)\mathbf{A} \\
+&\quad - \nabla\left(\nabla\cdot\mathbf{A} + \frac{1}{c^2}\frac{\partial V}{\partial t}\right) = -\mu_0\mathbf{J}
+\end{aligned}
+$$
+
+이다($\mu_0\varepsilon_0 = 1/c^2$). 맥스웰 방정식의 모든 내용이 이 두 식에 들어 있다. 다만 두 식이 $V$ 와 $\mathbf{A}$ 를 뒤섞고 있어 그대로는 풀기 어렵다. 다음 소절의 게이지 선택이 이 엉킴을 푼다.
+
+> [!TIP]
+> 💡 **왜 퍼텐셜인가** 장 여섯 성분 대신 퍼텐셜 네 성분으로 일하면 미지수가 줄 뿐 아니라, 원천($\rho$, $\mathbf{J}$)에서 퍼텐셜로 가는 길이 정전기의 쿨롱 적분과 똑같은 '적분 공식'이 된다(③). 장은 마지막에 미분해서 얻는다. 양자역학에서는 해밀토니안에 $\mathbf{E}$, $\mathbf{B}$ 가 아니라 $V$, $\mathbf{A}$ 가 들어가므로 퍼텐셜이 더욱 근본적이다.
+
+#### 예제 1 — 평면파를 퍼텐셜로
+
+$V = 0$, $\mathbf{A} = A_0\sin(kz - \omega t)\,\hat{\mathbf{x}}$ 인 퍼텐셜이 진공(원천 없음)에 있다. $A_0 = 1.0\times10^{-13}\ \mathrm{V\cdot s/m}$, $\lambda = 600\ \mathrm{nm}$ 이다. (1) $\mathbf{E}$, $\mathbf{B}$ 를 구하시오. (2) 원천이 있는 두 방정식이 요구하는 조건을 구하시오. (3) 전기장 진폭과 세기를 구하시오.
+
+**풀이**
+(1) $\mathbf{E} = -\partial\mathbf{A}/\partial t = A_0\omega\cos(kz - \omega t)\,\hat{\mathbf{x}}$. $\mathbf{B} = \nabla\times\mathbf{A} = (\partial A_x/\partial z)\,\hat{\mathbf{y}} = A_0k\cos(kz - \omega t)\,\hat{\mathbf{y}}$.
+(2) $\nabla\cdot\mathbf{A} = \partial A_x/\partial x = 0$ 이고 $V = 0$ 이므로 첫 방정식은 자동으로 만족된다. 둘째 방정식의 괄호도 0이므로 $(\nabla^2 - c^{-2}\partial_t^2)\mathbf{A} = (-k^2 + \omega^2/c^2)\mathbf{A} = 0$, 곧 $\omega = ck$ 이어야 한다.
+(3) $\omega = 2\pi c/\lambda = 3.14\times10^{15}\ \mathrm{rad/s}$, $E_0 = A_0\omega = 314\ \mathrm{V/m}$, $B_0 = A_0k = 1.05\times10^{-6}\ \mathrm{T}$, $I = \tfrac12c\varepsilon_0E_0^2 = 131\ \mathrm{W/m^2}$.
+
+**점검** $E_0/B_0 = \omega/k = c$ ✓, $\mathbf{E}\times\mathbf{B} \parallel +\hat{\mathbf{z}}$ 로 진행 방향과 맞다. 평면파는 $V = 0$ 으로도 완전히 기술된다. 장은 가로이고 $\mathbf{A}$ 도 가로이다.
+
+#### ✔ 바로 확인
+
+1. (O/X) 어떤 $V$, $\mathbf{A}$ 를 골라도 $\mathbf{E} = -\nabla V - \partial\mathbf{A}/\partial t$, $\mathbf{B} = \nabla\times\mathbf{A}$ 는 패러데이 법칙을 만족한다.
+2. 빈칸: 퍼텐셜로 쓴 가우스 법칙은 $\nabla^2V + \partial(\ \ \ \ )/\partial t = -\rho/\varepsilon_0$ 이다.
+3. 예제 1 에서 $A_0$ 을 두 배로 하면 세기는 몇 배가 되는가?
+
+<details>
+<summary>정답</summary>
+
+1. O — $\nabla\times(-\nabla V) = 0$ 이고 $\nabla\times(-\partial\mathbf{A}/\partial t) = -\partial\mathbf{B}/\partial t$.
+2. $\nabla\cdot\mathbf{A}$
+3. 4 배 — 세기는 $A_0^2$ 에 비례한다.
+
+</details>
+
+### ② 게이지 변환 — 쿨롱 게이지와 로런츠 게이지
+
+#### 같은 장을 주는 퍼텐셜은 무수히 많다
+
+임의의 스칼라 함수 $\lambda(\mathbf{r}, t)$ 로
+
+$$
+\mathbf{A}' = \mathbf{A} + \nabla\lambda, \qquad V' = V - \frac{\partial\lambda}{\partial t}
+$$
+
+로 바꾸면 $\nabla\times\mathbf{A}' = \nabla\times\mathbf{A}$ 이고, $-\nabla V' - \partial\mathbf{A}'/\partial t = -\nabla V + \nabla\dot\lambda - \partial\mathbf{A}/\partial t - \nabla\dot\lambda$ 로 전기장도 그대로이다. 이것이 **게이지 변환(gauge transformation)** 이다. 정자기학에서는 $\mathbf{A}$ 만 바뀌었지만, 시간에 따라 변하는 장에서는 $\mathbf{A}$ 를 바꾼 대가로 $V$ 도 함께 바꿔야 한다. 역으로 같은 장을 주는 두 퍼텐셜 쌍은 언제나 이런 $\lambda$ 로 이어진다. 이 자유를 써서 $\nabla\cdot\mathbf{A}$ 를 마음대로 정할 수 있다.
+
+#### 쿨롱 게이지 $\nabla\cdot\mathbf{A} = 0$
+
+전자기학 4 의 선택이다. 첫 방정식이 푸아송 방정식이 된다.
+
+$$
+\nabla^2V = -\frac{\rho}{\varepsilon_0} \quad\Longrightarrow\quad V(\mathbf{r}, t) = \frac{1}{4\pi\varepsilon_0}\int\frac{\rho(\mathbf{r}', t)}{\lvert\mathbf{r}-\mathbf{r}'\rvert}d\tau'
+$$
+
+전위는 **같은 시각** $t$ 의 전하 분포로 정해진다. 멀리서 전하를 움직이면 $V$ 가 그 순간 온 우주에서 바뀐다. 이것이 인과율에 어긋나지 않는 까닭은 $V$ 가 측정량이 아니기 때문이다. 둘째 방정식에는 $\nabla(\partial V/\partial t)$ 가 남아 $\mathbf{A}$ 의 원천 노릇을 하고, $\mathbf{E} = -\nabla V - \partial\mathbf{A}/\partial t$ 에서 순간적인 부분이 정확히 상쇄되어 관측되는 장은 빛의 속력으로 전해진다. 쿨롱 게이지는 원천이 없거나 느리게 움직이는 문제(원자 물리, 양자 광학)에서 편하다.
+
+#### 로런츠 게이지 $\nabla\cdot\mathbf{A} + \dfrac{1}{c^2}\dfrac{\partial V}{\partial t} = 0$
+
+둘째 방정식의 괄호를 0으로 두는 선택이다. 그러면 첫 방정식의 $\partial(\nabla\cdot\mathbf{A})/\partial t$ 도 $-c^{-2}\partial^2V/\partial t^2$ 가 되어, 두 방정식이 **똑같은 꼴**로 갈라진다. 달랑베르 연산자 $\Box^2 \equiv \nabla^2 - \dfrac{1}{c^2}\dfrac{\partial^2}{\partial t^2}$ 를 쓰면
+
+$$
+\Box^2V = -\frac{\rho}{\varepsilon_0}, \qquad \Box^2\mathbf{A} = -\mu_0\mathbf{J}
+$$
+
+네 성분 모두 원천이 있는 파동 방정식(수학 도구 8 의 파동 방정식에 원천을 더한 것)을 따른다. $V$ 와 $\mathbf{A}$ 가 같은 대접을 받는다는 것은 둘이 상대성 이론에서 하나의 4-벡터로 묶인다는 신호이다(「전자기학 10」). 이 단원은 앞으로 로런츠 게이지를 쓴다(덴마크의 로렌즈(Lorenz)가 먼저 썼으므로 '로렌즈 게이지'라고도 한다).
+
+로런츠 게이지를 만족하는 퍼텐셜은 언제나 찾을 수 있다. 주어진 퍼텐셜이 $\nabla\cdot\mathbf{A} + c^{-2}\dot{V} = f$ 이면 $\Box^2\lambda = -f$ 를 푸는 $\lambda$ 로 게이지 변환하면 된다. 그러고도 $\Box^2\lambda = 0$ 인 $\lambda$ 만큼의 자유가 남는다.
+
+| 게이지 | 조건 | $V$ 의 방정식 | 쓰임 |
+|---|---|---|---|
+| 쿨롱 | $\nabla\cdot\mathbf{A} = 0$ | $\nabla^2V = -\rho/\varepsilon_0$ (순간적) | 정자기학, 원자·양자 광학 |
+| 로런츠 | $\nabla\cdot\mathbf{A} + c^{-2}\dot{V} = 0$ | $\Box^2V = -\rho/\varepsilon_0$ (지연) | 복사, 상대성 이론 |
+| 시간 게이지 | $V = 0$ | (없음) | 평면파(예제 1), 플라스마 |
+
+#### 예제 2 — 정지한 점전하를 $V = 0$ 으로 쓰기
+
+원점에 정지한 점전하의 $V = q/(4\pi\varepsilon_0r)$, $\mathbf{A} = 0$ 을 게이지 변환해 $V' = 0$ 으로 만드시오. (1) $\lambda$ 와 $\mathbf{A}'$ 을 구하시오. (2) 새 퍼텐셜에서 장을 계산해 확인하시오. (3) 새 퍼텐셜은 로런츠 게이지를 만족하는가?
+
+**풀이**
+(1) $V' = V - \partial\lambda/\partial t = 0$ 이려면 $\lambda = \dfrac{qt}{4\pi\varepsilon_0r}$ (더할 수 있는 시간 무관 함수는 0으로 둔다). $\mathbf{A}' = \nabla\lambda = -\dfrac{qt}{4\pi\varepsilon_0r^2}\hat{\mathbf{r}}$.
+(2) $\mathbf{E} = -\partial\mathbf{A}'/\partial t = \dfrac{q}{4\pi\varepsilon_0r^2}\hat{\mathbf{r}}$ ✓. $\mathbf{A}'$ 은 지름 방향이고 $r$ 에만 의존하므로 $\nabla\times\mathbf{A}' = 0$ ✓.
+(3) $\nabla\cdot(\hat{\mathbf{r}}/r^2) = 4\pi\delta^3(\mathbf{r})$ (전자기학 1)이므로 $\nabla\cdot\mathbf{A}' + c^{-2}\dot{V}' = -qt\,\delta^3(\mathbf{r})/\varepsilon_0$ 이다. 원점에서 0이 아니므로 로런츠 게이지가 아니다.
+
+**점검** 시간이 지날수록 커지는 $\mathbf{A}'$ 이 정적인 전기장을 만든다. 퍼텐셜이 시간에 따라 변한다고 해서 물리가 변하는 것은 아니다. 게이지를 고르는 기준은 계산의 편리함뿐이다.
+
+#### ✔ 바로 확인
+
+1. (O/X) 게이지 변환을 하면 전기장은 변하지 않지만 자기장은 변할 수 있다.
+2. 빈칸: 로런츠 게이지에서 $V$ 와 $\mathbf{A}$ 의 각 성분은 원천이 있는 (    ) 방정식을 따른다.
+3. 쿨롱 게이지에서 $V$ 가 순간적으로 변하는데도 인과율이 깨지지 않는 까닭을 한 문장으로 쓰시오.
+
+<details>
+<summary>정답</summary>
+
+1. X — 두 장 모두 변하지 않는다.
+2. 파동(달랑베르)
+3. $V$ 는 관측량이 아니고, 관측되는 $\mathbf{E}$ 에서는 $\mathbf{A}$ 의 기여가 순간적인 부분을 상쇄해 장의 변화가 빛의 속력으로 전해지기 때문이다.
+
+</details>
+
+### ③ 지연 퍼텐셜
+
+#### 그린 함수에서 바로
+
+로런츠 게이지의 방정식은 수학 도구 10 ⑧ 에서 푼 꼴 $(\nabla^2 - c^{-2}\partial_t^2)\psi = -s$ 이다(그 단원의 부호 약속: 파동 방정식의 그린 함수는 $-\delta$ 를 원천으로 둔다). 거기서 얻은 지연 그린 함수 $G = \delta(t - R/c)/4\pi R$ 을 겹치면 $s = \rho/\varepsilon_0$, $s = \mu_0J_i$ 에 대해
+
+$$
+\begin{aligned}
+V(\mathbf{r}, t) &= \frac{1}{4\pi\varepsilon_0}\int\frac{\rho(\mathbf{r}', t_r)}{\lvert\mathbf{r}-\mathbf{r}'\rvert}d\tau' \\
+\mathbf{A}(\mathbf{r}, t) &= \frac{\mu_0}{4\pi}\int\frac{\mathbf{J}(\mathbf{r}', t_r)}{\lvert\mathbf{r}-\mathbf{r}'\rvert}d\tau'
+\end{aligned}
+$$
+
+이다. 여기서 **지연 시각(retarded time)** 은
+
+$$
+t_r = t - \frac{\lvert\mathbf{r}-\mathbf{r}'\rvert}{c}
+$$
+
+이다. 정전기의 쿨롱 적분, 정자기의 $\mathbf{A}$ 적분과 모양이 같고, 원천을 '지금'이 아니라 빛이 $\mathbf{r}'$ 에서 $\mathbf{r}$ 까지 오는 시간만큼 **앞선 과거**에서 읽는다는 점만 다르다. 이것이 **지연 퍼텐셜(retarded potential)** 이다. 원천 점마다 지연이 다르므로, 관측점은 같은 순간이 아니라 '자기를 향해 수렴하는 빛의 구면'이 지나간 시각들의 원천을 모아 본다.
+
+<!-- 그림 요청: 지연 시각의 기하. 왼쪽: 원천 분포(회색 얼룩)와 관측점 r(검은 점). 관측점을 중심으로 반지름이 줄어드는 동심원 3개(과거 광원뿔의 단면, 화살표로 관측점을 향해 수렴)를 그리고, 원천 안의 두 점 r'₁, r'₂ 에 각각 "t_r = t − |r − r'₁|/c", "t_r = t − |r − r'₂|/c" 라벨. 오른쪽: 시공간 도표(가로축 x, 세로축 ct), 관측 사건 (x, ct) 에서 아래로 그은 45° 의 과거 광원뿔 두 선과, 원천의 세계선(세로선)이 광원뿔과 만나는 점을 '지연 사건'으로 표시. -->
+
+#### 지연 퍼텐셜이 정말 해인가
+
+미분 연산자가 $t_r$ 을 통해서도 $\mathbf{r}$ 에 의존하므로 대입해 확인하는 것은 조심해야 한다. 그린 함수로 얻었으니 해인 것은 보장되고, 남은 질문은 이 해가 **로런츠 게이지 조건**을 만족하는가이다. $\nabla\cdot\mathbf{A}$ 를 계산할 때 $\mathbf{J}(\mathbf{r}', t_r)$ 의 미분을 $\nabla'$ 으로 옮기고 부분 적분하면 $\nabla'\cdot\mathbf{J} + \partial\rho/\partial t$ 가 나타나는데, 연속 방정식(전자기학 7) 때문에 이것이 0이다. 곧 **전하 보존이 지연 퍼텐셜을 로런츠 게이지에 붙들어 둔다.** 반대로 전하가 보존되지 않는 '원천'(예: 갑자기 나타나는 점전하)을 넣으면 맥스웰 방정식 자체가 모순이 된다.
+
+> [!WARNING]
+> 같은 방식으로 장을 '지연시켜' $\mathbf{E} = \frac{1}{4\pi\varepsilon_0}\int\rho(\mathbf{r}', t_r)\,\frac{\mathbf{r}-\mathbf{r}'}{\lvert\mathbf{r}-\mathbf{r}'\rvert^3}d\tau'$ 로 쓰면 **틀린다**. 지연 퍼텐셜을 미분하면 $t_r$ 의 미분에서 $\dot\rho$, $\dot{\mathbf{J}}$ 를 담은 항이 더 나온다(이 항들을 모두 적은 것을 제피메코 식이라 한다). 그 추가 항이 $1/\lvert\mathbf{r}-\mathbf{r}'\rvert$ 로 줄어드는 복사장이다. 퍼텐셜은 단순히 지연시켜도 되지만 장은 그렇지 않다.
+
+정적인 원천이면 $t_r$ 이 의미를 잃어 정전기·정자기의 결과로 돌아가고, 원천이 천천히 변해 원천 크기를 빛이 지나는 시간 동안 거의 변하지 않으면 지연을 무시한 준정적 근사(전자기학 6)가 된다.
+
+#### 예제 3 — 갑자기 켠 면전류
+
+$xy$ 평면 전체에 면전류 $\mathbf{K} = K_0\,\Theta(t)\,\hat{\mathbf{x}}$ 가 $t = 0$ 에 갑자기 흐르기 시작한다($\Theta$ 는 계단 함수). (1) 지연 퍼텐셜로 $\mathbf{A}(z, t)$ 를 구하시오. (2) $\mathbf{E}$, $\mathbf{B}$ 를 구하시오. (3) $K_0 = 10\ \mathrm{A/m}$ 일 때 장의 크기와, 면전류에 단위 넓이당 공급해야 하는 일률을 구하시오.
+
+**풀이**
+(1) 평면 위 전하 밀도는 0 이므로 $V = 0$. 관측점 $(0, 0, z)$ 에서 반지름 $s$ 인 고리까지 거리는 $R = \sqrt{s^2 + z^2}$ 이고, 그 고리의 전류가 '켜져 보이는' 조건은 $t - R/c > 0$, 곧 $s < \sqrt{c^2t^2 - z^2}$ 이다.
+
+$$
+\begin{aligned}
+\mathbf{A} &= \frac{\mu_0K_0}{4\pi}\hat{\mathbf{x}}\int_0^{\sqrt{c^2t^2 - z^2}}\frac{2\pi s\,ds}{\sqrt{s^2 + z^2}} \\
+&= \frac{\mu_0K_0}{2}\left(ct - \lvert z\rvert\right)\hat{\mathbf{x}} \qquad (ct > \lvert z\rvert)
+\end{aligned}
+$$
+
+$ct < \lvert z\rvert$ 에서는 $\mathbf{A} = 0$ 이다.
+(2) $ct > \lvert z\rvert$ 에서 $\mathbf{E} = -\partial\mathbf{A}/\partial t = -\dfrac{\mu_0cK_0}{2}\hat{\mathbf{x}}$, $\mathbf{B} = \dfrac{\partial A_x}{\partial z}\hat{\mathbf{y}} = \mp\dfrac{\mu_0K_0}{2}\hat{\mathbf{y}}$ ($z \gtrless 0$). 장은 면에서 양쪽으로 속력 $c$ 로 퍼져 나가는 앞면 뒤에만 있다.
+(3) $E = \tfrac12\mu_0cK_0 = (188.4\ \Omega)(10\ \mathrm{A/m}) = 1.88\times10^3\ \mathrm{V/m}$, $B = \tfrac12\mu_0K_0 = 6.28\times10^{-6}\ \mathrm{T}$. 전기장이 전류와 반대 방향이므로 전원은 전류를 밀며 $\lvert\mathbf{E}\cdot\mathbf{K}\rvert = \tfrac12\mu_0cK_0^2 = 1.88\times10^4\ \mathrm{W/m^2}$ 의 일률을 공급해야 한다.
+
+**점검** $z > 0$ 쪽 $\mathbf{S} = \mathbf{E}\times\mathbf{B}/\mu_0 = (-\hat{\mathbf{x}})\times(-\hat{\mathbf{y}})\,EB/\mu_0 = +\hat{\mathbf{z}}\,(9.42\times10^3\ \mathrm{W/m^2})$ 로 면에서 멀어지고, 양쪽을 더하면 공급 일률과 같다 ✓. 정자기학의 면전류 장 $B = \mu_0K/2$ 가 앞면 뒤에서 그대로 재현되지만, 그와 함께 **영원히 남는 전기장**이 있다. 무한 평면 전류는 양쪽으로 평면파를 끝없이 내보내며, $E/K = \mu_0c/2 = Z_0/2$ 가 이 '평면 안테나'의 복사 저항(단위 정사각형당)이다.
+
+<!-- 그림 요청: 예제 3 의 장. 가로축 z(−2ct₀ ~ +2ct₀), 세로축 장의 크기. 시각 t₀ 에서 E_x 는 |z| < ct₀ 에서 −μ₀cK₀/2 인 평평한 고원, 바깥에서 0(계단 모양). B_y 는 0 < z < ct₀ 에서 −μ₀K₀/2, −ct₀ < z < 0 에서 +μ₀K₀/2(부호가 바뀌는 계단). z = ±ct₀ 의 앞면에 "속력 c 로 진행" 화살표, 위쪽에 xy 평면의 면전류 K(+x 방향 화살표)를 단면으로 표시. -->
+
+#### ✔ 바로 확인
+
+1. 관측점에서 10 m 떨어진 원천 요소의 지연은 몇 ns 인가?
+2. (O/X) 쿨롱 법칙의 $\rho(\mathbf{r}')$ 를 $\rho(\mathbf{r}', t_r)$ 로 바꾸기만 하면 시간에 따라 변하는 전기장을 얻는다.
+3. 빈칸: 지연 퍼텐셜이 로런츠 게이지를 만족하는 것은 (    ) 방정식 덕분이다.
+
+<details>
+<summary>정답</summary>
+
+1. $10/2.998\times10^8 = 33.4\ \mathrm{ns}$
+2. X — 퍼텐셜에서는 맞지만 장에서는 $\dot\rho$, $\dot{\mathbf{J}}$ 항이 빠져 틀린다.
+3. 연속(전하 보존)
+
+</details>
+
