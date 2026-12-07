@@ -58,7 +58,7 @@ Sims.register('mj-period-integral', {
 
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.35 : 0.78; }, label: '퍼텐셜 곡선과 왕복 운동, 주기 함수 T(E) 그래프' });
     var ctx = cv.ctx;
-    var rTp = api.readout('전환점 '), rT = api.readout('주기 T(E) '), rS = api.readout('작은 진동 주기 '), rR = api.readout('T / (작은 진동 주기) ');
+    var rTp = api.readout('전환점 '), rT = api.readout('주기 T(E) '), rS = api.readout('작은 진동 주기(초록 점선) '), rR = api.readout('T / (작은 진동 주기) ');
 
     function fmt(v, d) { if (!isFinite(v)) return '∞'; return (v < 0 ? '−' : '') + Math.abs(v).toFixed(d); }
     function axes(T, b, xr, yr, xt, yt, xl, yl) {
@@ -130,7 +130,7 @@ Sims.register('mj-period-integral', {
       if (isFinite(st.T)) { ctx.beginPath(); ctx.arc(B.X(st.E), B.Y(Math.min(st.T, tmax)), 6, 0, 7); ctx.fillStyle = T.figRed; ctx.fill(); }
       ctx.restore();
       ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'left';
-      if (p.small) { ctx.fillStyle = T.figGreen; ctx.fillText('작은 진동 2π/√(U″/m)', bot.x + 8, Math.min(bot.y + bot.h - 22, B.Y(p.small) + 16)); }   // 선 아래: T(E) ≥ 작은 진동 주기이므로 곡선과 겹치지 않는다
+      if (p.small) { if (!narrow) { ctx.fillStyle = T.figGreen; ctx.fillText('작은 진동 2π/√(U″/m)', bot.x + 8, Math.min(bot.y + bot.h - 22, B.Y(p.small) + 16)); } }   // 선 아래(T(E) ≥ 작은 진동 주기). 좁은 화면에서는 읽기 줄의 '초록 점선'으로 대신한다
       else { ctx.fillStyle = T.figMuted; ctx.fillText(p.smallNote, bot.x + 8, bot.y + 12); }
       if (st.k === 'dw') { ctx.fillStyle = T.figMuted; ctx.textAlign = 'center'; ctx.fillText('언덕 높이 E = 0', B.X(0), bot.y + bot.h - 8); }
       // 읽기 값

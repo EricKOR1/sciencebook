@@ -163,7 +163,7 @@
     try { def.init(api); } catch (e) { console.error('애니메이션 오류:', name, e); }
     if ('IntersectionObserver' in window) {
       new IntersectionObserver(function (ents) {
-        visible = ents[0].isIntersecting;
+        visible = ents[ents.length - 1].isIntersecting; // 한꺼번에 여러 건이 오면 가장 나중 상태를 따른다
         loops.forEach(function (L) { if (visible) L._run(); else L._stop(); });
       }, { rootMargin: '80px' }).observe(fig);
     } else { visible = true; loops.forEach(function (L) { L._run(); }); }

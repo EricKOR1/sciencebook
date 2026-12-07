@@ -10,7 +10,8 @@
 <link rel="stylesheet" href="assets/katex/katex.min.css">
 <link rel="stylesheet" href="assets/book.css">
 <script src="assets/js/book.js" defer></script>
-
+<script src="assets/js/sims/mj-magnetic-sphere.js" defer></script>
+<script src="assets/js/sims/mj-hysteresis-domains.js" defer></script>
 </head>
 <body class="" data-lesson="emag-5" data-title="물질 속의 자기장" data-where="전자기학">
 <header class="topbar">
@@ -1725,7 +1726,7 @@ c-10,0,-16.667,5,-20,15z M188 15 H145 v585 v600 v585 h43z'/></svg></span></span>
 </svg>
 </div><figcaption><b>그림 전자기학 5-11 균일한 장 속의 자성체 구와 초전도체 구</b> 아래에서 위로 향하는 균일한 장 B₀ 속에 반지름 R 인 구를 놓았을 때의 B 장선(단면). 장선은 구 밖에서 B = −μ₀∇W, W = −H₀ r cosθ + (C/r²) cosθ 의 흐름 함수 등고선으로 계산했다. (가) μ_r = 10 인 구(C = (μ_r−1)/(μ_r+2) H₀R³ = 0.75 H₀R³): 장선이 구 안으로 모여 들어가 구 안은 B_안 = 2.5 B₀ 의 균일한 장이 된다. (나) 초전도체 구(μ_r = 0, C = −H₀R³/2): 장선이 구를 비켜 가고 구 안에는 장이 없으며, 적도 표면에서 장이 1.5 B₀ 로 가장 세다. 극에서는 표면에 수직인 성분이 0이다.</figcaption></figure>
 
-
+<figure class="sim" id="sim-mj-magnetic-sphere" data-sim="mj-magnetic-sphere"><noscript>이 애니메이션은 자바스크립트가 필요하다.</noscript></figure>
 
 <h4 id="바로-확인-7" class="quick-h"><span class="qc-badge">바로 확인</span><span class="qc-note">방금 읽은 내용, 바로 점검하기</span></h4>
 <ol>
@@ -2012,7 +2013,7 @@ c-10,0,-16.667,5,-20,15z M188 15 H145 v585 v600 v585 h43z'/></svg></span></span>
 </svg>
 </div><figcaption><b>그림 전자기학 5-13 자구가 생기는 까닭과 자벽의 이동</b> 정사각형에 가까운 강자성체 단면의 네 모식도. (가) 하나의 자구: 전체가 위쪽으로 자기화되어 바깥에 큰 쌍극자 장(에너지 큼)이 생긴다. (나) 위·아래 두 자구: 바깥 장선이 표면 가까이로 줄어든다. (다) 닫힘 자구: 왼쪽(위쪽), 오른쪽(아래쪽) 두 큰 자구와 위쪽 삼각형(오른쪽), 아래쪽 삼각형(왼쪽) 자구의 자기화가 시계 방향 고리를 이루어 바깥 장이 없다. (라) (다)에 오른쪽 방향 H 를 걸면 H 와 나란한 위쪽 삼각형 자구가 커지고 반대인 아래쪽 삼각형 자구가 줄어들며 자벽이 휘며 이동한다(점선은 원래 자벽). 굵은 선이 자벽이다.</figcaption></figure>
 
-
+<figure class="sim" id="sim-mj-hysteresis-domains" data-sim="mj-hysteresis-domains"><noscript>이 애니메이션은 자바스크립트가 필요하다.</noscript></figure>
 
 <h4 id="바로-확인-8" class="quick-h"><span class="qc-badge">바로 확인</span><span class="qc-note">방금 읽은 내용, 바로 점검하기</span></h4>
 <ol>
@@ -2881,10 +2882,6 @@ M834 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
   <path d="M55.0 142.0 L58.3 150.4 L51.7 150.4 Z" style="fill:var(--fig-red);stroke:none"/>
   <line x1="55.0" y1="258.0" x2="55.0" y2="229.2" style="stroke:var(--fig-red);stroke-width:2;fill:none"/>
   <path d="M55.0 222.0 L58.3 230.4 L51.7 230.4 Z" style="fill:var(--fig-red);stroke:none"/>
-  <line x1="195.0" y1="98.0" x2="195.0" y2="69.2" style="stroke:var(--fig-red);stroke-width:2;fill:none"/>
-  <path d="M195.0 62.0 L198.3 70.4 L191.7 70.4 Z" style="fill:var(--fig-red);stroke:none"/>
-  <line x1="195.0" y1="178.0" x2="195.0" y2="149.2" style="stroke:var(--fig-red);stroke-width:2;fill:none"/>
-  <path d="M195.0 142.0 L198.3 150.4 L191.7 150.4 Z" style="fill:var(--fig-red);stroke:none"/>
   <line x1="195.0" y1="258.0" x2="195.0" y2="229.2" style="stroke:var(--fig-red);stroke-width:2;fill:none"/>
   <path d="M195.0 222.0 L198.3 230.4 L191.7 230.4 Z" style="fill:var(--fig-red);stroke:none"/>
   <line x1="335.0" y1="258.0" x2="335.0" y2="229.2" style="stroke:var(--fig-red);stroke-width:2;fill:none"/>

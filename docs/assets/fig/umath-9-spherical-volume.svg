@@ -2,40 +2,42 @@
   <title id="t-umath-9-spherical-volume">그림 수학 도구 9-11 구면 좌표의 부피 요소와 척도 인자</title>
   <desc id="d-umath-9-spherical-volume">점 (r, θ, φ)에서 r, θ, φ를 각각 dr, dθ, dφ만큼 늘려 만든 휘어진 작은 상자(크기는 과장했다). 세 변의 길이는 h₁du₁ = dr, h₂du₂ = r dθ, h₃du₃ = r sin θ dφ이다. r 방향으로 마주 보는 안쪽 면(파랑)과 바깥쪽 면(주황)의 넓이는 r² sin θ dθ dφ로, 바깥 면이 더 넓다. 세 단위 벡터 r̂, θ̂, φ̂는 서로 수직이다.</desc>
   <style>.u9spherical-volume-t{font-size:14px;fill:var(--fig-ink)} .u9spherical-volume-s{font-size:13px;fill:var(--fig-muted)} .u9spherical-volume-b{font-size:14px;fill:var(--fig-ink);font-weight:600} .u9spherical-volume-i{font-style:italic} .u9spherical-volume-h{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round} </style>
-  <line x1="270.8" y1="318.5" x2="120.9" y2="342.4" style="stroke:var(--fig-muted);stroke-width:1.2;fill:none"/>
-  <path d="M114.6 343.4 L121.5 339.3 L122.4 345.2 Z" style="fill:var(--fig-muted);stroke:none"/>
-  <text x="102.1" y="350.4" class="u9spherical-volume-s u9spherical-volume-i" text-anchor="middle">x</text>
-  <line x1="270.8" y1="318.5" x2="355.3" y2="358.8" style="stroke:var(--fig-muted);stroke-width:1.2;fill:none"/>
-  <path d="M361 361.6 L353 361.1 L355.6 355.7 Z" style="fill:var(--fig-muted);stroke:none"/>
-  <text x="368.2" y="370" class="u9spherical-volume-s u9spherical-volume-i" text-anchor="middle">y</text>
-  <line x1="270.8" y1="318.5" x2="270.8" y2="64.8" style="stroke:var(--fig-muted);stroke-width:1.2;fill:none"/>
-  <path d="M270.8 58.4 L273.8 65.8 L267.9 65.8 Z" style="fill:var(--fig-muted);stroke:none"/>
-  <text x="270.8" y="42.6" class="u9spherical-volume-s u9spherical-volume-i" text-anchor="middle">z</text>
-  <text x="260.8" y="334.5" class="u9spherical-volume-t u9spherical-volume-i" text-anchor="end">O</text>
-  <line x1="270.8" y1="318.5" x2="202.3" y2="168.3" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4"/>
-  <line x1="270.8" y1="318.5" x2="229.5" y2="175.3" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4"/>
-  <line x1="270.8" y1="318.5" x2="151.1" y2="224.3" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4"/>
-  <line x1="270.8" y1="318.5" x2="198.6" y2="236.5" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4"/>
-  <line x1="270.8" y1="318.5" x2="168.9" y2="337.5" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:2 3"/>
-  <line x1="202.3" y1="168.3" x2="202.3" y2="331.3" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:2 3"/>
-  <path d="M270.8 255.5 L269.5 255.7 L268.2 256 L266.9 256.4 L265.6 256.7 L264.3 257.1 L263.1 257.6 L261.8 258 L260.5 258.5 L259.2 259.1 L258 259.7 L256.7 260.3 L255.5 260.9 L254.2 261.6 L253 262.3 L251.8 263 L250.5 263.8 L249.3 264.6 L248.2 265.4 L247 266.3" style="fill:none;stroke:var(--fig-muted);stroke-width:1.3"/>
-  <text x="260.3" y="246.3" class="u9spherical-volume-t u9spherical-volume-i" style="fill:var(--fig-muted)">θ</text>
-  <path d="M199.8 329.8 L200.1 330 L200.3 330.1 L200.6 330.2 L200.9 330.3 L201.1 330.4 L201.4 330.6 L201.7 330.7 L202 330.8 L202.3 330.9 L202.6 331 L202.8 331.2" style="fill:none;stroke:var(--fig-muted);stroke-width:1.3"/>
-  <text x="192.9" y="350.3" class="u9spherical-volume-t u9spherical-volume-i" style="fill:var(--fig-muted)">φ</text>
-  <path d="M202.3 168.3 L203.4 168.8 L204.6 169.2 L205.8 169.6 L207 170.1 L208.3 170.5 L209.6 170.9 L210.9 171.3 L212.3 171.7 L213.7 172.1 L215.2 172.4 L216.6 172.8 L218.1 173.1 L219.7 173.5 L221.3 173.8 L222.8 174.1 L224.5 174.5 L226.1 174.8 L227.8 175 L229.5 175.3 L229.5 175.3 L226.3 180 L223.2 184.9 L220.1 189.9 L217.1 195.2 L214.2 200.6 L211.4 206.2 L208.6 212 L206 217.9 L203.4 224 L200.9 230.2 L198.6 236.5 L198.6 236.5 L195.6 236 L192.7 235.5 L189.8 235 L187 234.4 L184.2 233.9 L181.5 233.3 L178.8 232.7 L176.1 232.1 L173.6 231.4 L171 230.8 L168.6 230.1 L166.2 229.4 L163.8 228.7 L161.5 228 L159.3 227.3 L157.1 226.6 L155 225.8 L153 225 L151.1 224.3 L151.1 224.3 L155 218.3 L159 212.5 L163.3 206.9 L167.7 201.4 L172.2 196.1 L176.9 191 L181.8 186.1 L186.7 181.3 L191.8 176.8 L197 172.5 L202.3 168.3 Z" style="fill:var(--fig-soft-blue);fill-opacity:0.95;stroke:var(--fig-blue);stroke-width:1.8"/>
-  <line x1="202.3" y1="168.3" x2="172.5" y2="103" style="stroke:var(--fig-ink);stroke-width:1.3"/>
-  <line x1="229.5" y1="175.3" x2="211.5" y2="113.1" style="stroke:var(--fig-ink);stroke-width:1.3"/>
-  <line x1="151.1" y1="224.3" x2="99" y2="183.3" style="stroke:var(--fig-ink);stroke-width:1.3"/>
-  <line x1="198.6" y1="236.5" x2="167.2" y2="200.8" style="stroke:var(--fig-ink);stroke-width:1.3"/>
-  <path d="M172.5 103 L174.1 103.7 L175.8 104.3 L177.5 104.9 L179.3 105.5 L181.1 106.1 L183 106.7 L184.9 107.3 L186.9 107.8 L188.9 108.4 L191 108.9 L193.1 109.4 L195.2 109.9 L197.5 110.4 L199.7 110.9 L202 111.4 L204.3 111.8 L206.7 112.2 L209.1 112.7 L211.5 113.1 L211.5 113.1 L206.9 119.8 L202.4 126.7 L198 134 L193.7 141.5 L189.6 149.3 L185.5 157.4 L181.6 165.6 L177.8 174.1 L174.1 182.8 L170.6 191.7 L167.2 200.8 L167.2 200.8 L162.9 200.1 L158.7 199.4 L154.6 198.6 L150.5 197.9 L146.5 197.1 L142.6 196.2 L138.8 195.4 L135 194.5 L131.3 193.6 L127.7 192.6 L124.1 191.7 L120.7 190.7 L117.3 189.7 L114 188.7 L110.8 187.7 L107.7 186.6 L104.7 185.5 L101.8 184.4 L99 183.3 L99 183.3 L104.6 174.8 L110.4 166.5 L116.5 158.4 L122.8 150.5 L129.4 142.9 L136.1 135.6 L143 128.5 L150.1 121.7 L157.4 115.2 L164.9 108.9 L172.5 103 Z" style="fill:var(--fig-soft-amber);fill-opacity:0.6;stroke:var(--fig-amber);stroke-width:1.8"/>
-  <path d="M198.6 236.5 L167.2 200.8" style="fill:none;stroke:var(--fig-red);stroke-width:3.6"/>
-  <text x="163.4" y="240.8" class="u9spherical-volume-b u9spherical-volume-h" text-anchor="middle" style="fill:var(--fig-red)">h₁du₁ = dr</text>
-  <path d="M211.5 113.1 L207.6 118.7 L203.8 124.6 L200.1 130.6 L196.4 136.9 L192.8 143.3 L189.3 149.9 L185.8 156.7 L182.5 163.7 L179.2 170.8 L176.1 178.1 L173 185.5 L170 193.1 L167.2 200.8" style="fill:none;stroke:var(--fig-green);stroke-width:3.6"/>
-  <text x="209" y="173.5" class="u9spherical-volume-b u9spherical-volume-h" text-anchor="middle" style="fill:var(--fig-green)">h₂du₂ = r dθ</text>
-  <path d="M99 183.3 L103.1 184.9 L107.5 186.5 L112 188.1 L116.8 189.6 L121.7 191 L126.8 192.4 L132.1 193.8 L137.6 195.1 L143.2 196.4 L149 197.6 L154.9 198.7 L161 199.8 L167.2 200.8" style="fill:none;stroke:var(--fig-violet);stroke-width:3.6"/>
-  <text x="126.6" y="220.1" class="u9spherical-volume-b u9spherical-volume-h" text-anchor="middle" style="fill:var(--fig-violet)">h₃du₃ = r sin θ dφ</text>
-  <circle cx="167.2" cy="200.8" r="4" style="fill:var(--fig-ink);stroke:none"/>
-  <text x="176.2" y="206.8" class="u9spherical-volume-t u9spherical-volume-i">Q</text>
+  <line x1="317.6" y1="357.6" x2="179.8" y2="379.5" style="stroke:var(--fig-muted);stroke-width:1.2;fill:none"/>
+  <path d="M173.5 380.5 L180.3 376.4 L181.3 382.3 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <text x="161.9" y="387.3" class="u9spherical-volume-s u9spherical-volume-i" text-anchor="middle">x</text>
+  <line x1="317.6" y1="357.6" x2="384.6" y2="389.6" style="stroke:var(--fig-muted);stroke-width:1.2;fill:none"/>
+  <path d="M390.4 392.3 L382.4 391.8 L385 386.5 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <text x="396.2" y="400.1" class="u9spherical-volume-s u9spherical-volume-i" text-anchor="middle">y</text>
+  <line x1="317.6" y1="357.6" x2="317.6" y2="64.1" style="stroke:var(--fig-muted);stroke-width:1.2;fill:none"/>
+  <path d="M317.6 57.7 L320.5 65.1 L314.6 65.1 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <text x="317.6" y="38.7" class="u9spherical-volume-s u9spherical-volume-i" text-anchor="middle">z</text>
+  <text x="307.6" y="373.6" class="u9spherical-volume-t u9spherical-volume-i" text-anchor="end">O</text>
+  <line x1="317.6" y1="357.6" x2="230.6" y2="167.1" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4"/>
+  <line x1="317.6" y1="357.6" x2="265.2" y2="175.9" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4"/>
+  <line x1="317.6" y1="357.6" x2="165.7" y2="238" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4"/>
+  <line x1="317.6" y1="357.6" x2="226" y2="253.5" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4"/>
+  <line x1="317.6" y1="357.6" x2="188.2" y2="381.6" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:2 3"/>
+  <line x1="230.6" y1="167.1" x2="230.6" y2="373.7" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:2 3"/>
+  <path d="M317.6 277.6 L315.9 277.9 L314.3 278.3 L312.6 278.7 L311 279.2 L309.4 279.7 L307.7 280.3 L306.1 280.9 L304.5 281.5 L302.9 282.2 L301.3 282.9 L299.7 283.7 L298.1 284.5 L296.5 285.3 L294.9 286.2 L293.4 287.2 L291.9 288.2 L290.3 289.2 L288.8 290.2 L287.3 291.3" style="fill:none;stroke:var(--fig-muted);stroke-width:1.3"/>
+  <text x="303.2" y="266.5" class="u9spherical-volume-t u9spherical-volume-i" style="fill:var(--fig-muted)">θ</text>
+  <path d="M227.5 371.9 L227.8 372.1 L228.2 372.2 L228.5 372.4 L228.9 372.5 L229.2 372.7 L229.6 372.8 L229.9 373 L230.3 373.2 L230.6 373.3 L231 373.5 L231.4 373.6" style="fill:none;stroke:var(--fig-muted);stroke-width:1.3"/>
+  <text x="218.2" y="393" class="u9spherical-volume-t u9spherical-volume-i" style="fill:var(--fig-muted)">φ</text>
+  <path d="M230.6 167.1 L232.1 167.6 L233.5 168.2 L235.1 168.8 L236.6 169.3 L238.3 169.8 L239.9 170.3 L241.6 170.8 L243.4 171.3 L245.2 171.8 L247 172.3 L248.9 172.7 L250.8 173.2 L252.7 173.6 L254.7 174 L256.7 174.5 L258.8 174.8 L260.9 175.2 L263 175.6 L265.2 175.9 L265.2 175.9 L261.1 181.9 L257.1 188 L253.2 194.5 L249.4 201.1 L245.8 208 L242.2 215.1 L238.7 222.4 L235.3 229.9 L232.1 237.6 L229 245.5 L226 253.5 L226 253.5 L222.2 252.9 L218.5 252.3 L214.8 251.6 L211.2 250.9 L207.7 250.2 L204.2 249.5 L200.8 248.7 L197.5 247.9 L194.2 247.1 L191 246.3 L187.9 245.5 L184.8 244.6 L181.9 243.7 L179 242.8 L176.1 241.9 L173.4 240.9 L170.7 240 L168.2 239 L165.7 238 L165.7 238 L170.6 230.5 L175.8 223.2 L181.2 216 L186.8 209.1 L192.5 202.4 L198.5 195.9 L204.6 189.6 L210.9 183.6 L217.3 177.8 L223.9 172.3 L230.6 167.1 Z" style="fill:var(--fig-soft-blue);fill-opacity:0.95;stroke:var(--fig-blue);stroke-width:1.8"/>
+  <line x1="230.6" y1="167.1" x2="192.9" y2="84.3" style="stroke:var(--fig-ink);stroke-width:1.3"/>
+  <line x1="265.2" y1="175.9" x2="242.4" y2="97" style="stroke:var(--fig-ink);stroke-width:1.3"/>
+  <line x1="165.7" y1="238" x2="99.6" y2="186" style="stroke:var(--fig-ink);stroke-width:1.3"/>
+  <line x1="226" y1="253.5" x2="186.1" y2="208.3" style="stroke:var(--fig-ink);stroke-width:1.3"/>
+  <path d="M165.7 238 L170 239.7 L174.6 241.4 L179.5 243 L184.6 244.5 L189.9 246 L195.4 247.4 L201.1 248.8 L207.1 250.1 L213.2 251.3 L219.5 252.4 L226 253.5 L186.1 208.3 L176.8 206.7 L167.8 205.1 L159 203.3 L150.5 201.5 L142.3 199.5 L134.4 197.5 L126.7 195.4 L119.4 193.1 L112.5 190.9 L105.9 188.5 L99.6 186 Z" style="fill:var(--fig-muted);fill-opacity:0.12;stroke:none"/>
+  <path d="M265.2 175.9 L261.1 181.9 L257.1 188 L253.2 194.5 L249.4 201.1 L245.8 208 L242.2 215.1 L238.7 222.4 L235.3 229.9 L232.1 237.6 L229 245.5 L226 253.5 L186.1 208.3 L190.4 196.8 L194.9 185.5 L199.6 174.4 L204.4 163.7 L209.4 153.2 L214.5 143 L219.8 133.1 L225.3 123.6 L230.8 114.3 L236.5 105.5 L242.4 97 Z" style="fill:var(--fig-muted);fill-opacity:0.12;stroke:none"/>
+  <path d="M192.9 84.3 L194.9 85.1 L197 85.9 L199.2 86.7 L201.4 87.4 L203.8 88.2 L206.1 88.9 L208.6 89.6 L211.1 90.4 L213.7 91.1 L216.3 91.7 L219 92.4 L221.7 93 L224.5 93.6 L227.4 94.2 L230.3 94.8 L233.2 95.4 L236.2 95.9 L239.3 96.5 L242.4 97 L242.4 97 L236.5 105.5 L230.8 114.3 L225.3 123.6 L219.8 133.1 L214.5 143 L209.4 153.2 L204.4 163.7 L199.6 174.4 L194.9 185.5 L190.4 196.8 L186.1 208.3 L186.1 208.3 L180.7 207.4 L175.4 206.5 L170.2 205.5 L165 204.5 L159.9 203.5 L155 202.5 L150.1 201.4 L145.3 200.3 L140.6 199.1 L136 197.9 L131.5 196.7 L127.1 195.5 L122.8 194.2 L118.7 192.9 L114.6 191.6 L110.7 190.2 L106.9 188.9 L103.2 187.5 L99.6 186 L99.6 186 L106.7 175.3 L114.2 164.7 L121.9 154.5 L129.9 144.5 L138.2 134.9 L146.7 125.6 L155.5 116.6 L164.5 107.9 L173.8 99.7 L183.2 91.8 L192.9 84.3 Z" style="fill:var(--fig-soft-amber);fill-opacity:0.6;stroke:var(--fig-amber);stroke-width:1.8"/>
+  <path d="M226 253.5 L186.1 208.3" style="fill:none;stroke:var(--fig-red);stroke-width:3.6"/>
+  <text x="150.5" y="272.4" class="u9spherical-volume-b u9spherical-volume-h" text-anchor="middle" style="fill:var(--fig-red)">h₁du₁ = dr</text>
+  <path d="M242.4 97 L237.4 104.1 L232.6 111.6 L227.8 119.3 L223.2 127.2 L218.6 135.4 L214.1 143.8 L209.8 152.4 L205.5 161.2 L201.4 170.3 L197.4 179.5 L193.5 188.9 L189.7 198.5 L186.1 208.3" style="fill:none;stroke:var(--fig-green);stroke-width:3.6"/>
+  <text x="168.7" y="136.6" class="u9spherical-volume-b u9spherical-volume-h" text-anchor="middle" style="fill:var(--fig-green)">h₂du₂ = r dθ</text>
+  <path d="M99.6 186 L104.9 188.1 L110.4 190.1 L116.2 192.1 L122.2 194 L128.5 195.9 L134.9 197.6 L141.7 199.4 L148.6 201 L155.7 202.6 L163 204.1 L170.6 205.6 L178.3 207 L186.1 208.3" style="fill:none;stroke:var(--fig-violet);stroke-width:3.6"/>
+  <text x="135.2" y="229.6" class="u9spherical-volume-b u9spherical-volume-h" text-anchor="middle" style="fill:var(--fig-violet)">h₃du₃ = r sin θ dφ</text>
+  <circle cx="186.1" cy="208.3" r="4" style="fill:var(--fig-ink);stroke:none"/>
+  <text x="195.1" y="214.3" class="u9spherical-volume-t u9spherical-volume-i">Q</text>
   <rect x="380" y="32" width="172" height="196" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1"/>
   <text x="466" y="56" class="u9spherical-volume-s" text-anchor="middle">Q에서의 단위 벡터</text>
   <line x1="462" y1="120" x2="443.5" y2="99" style="stroke:var(--fig-red);stroke-width:2.6;fill:none"/>

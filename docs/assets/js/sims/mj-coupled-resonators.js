@@ -1,12 +1,12 @@
 /* 전자기학 6 결합 회로: 상호 인덕턴스로 결합된 두 RLC 회로 — 에너지 맥놀이와 공명 봉우리의 갈라짐 */
 Sims.register('mj-coupled-resonators', {
   title: '상호 인덕턴스로 묶인 두 LC 회로 — 에너지가 오가고 봉우리가 갈라진다',
-  caption: '결합 계수 k, 두 회로의 공명 진동수 비 f₂/f₁, 품질 인자 Q, 2차 회로의 부하 저항을 바꾸고 재생해 보자. 위 그래프는 1차 회로의 축전기만 처음에 충전했을 때 두 회로의 전류와 에너지이다. 두 회로의 공명 진동수가 같으면 에너지가 약 2π/(kω₀) 의 주기로 두 회로 사이를 오간다(k 가 작을수록 느리다). 아래 그래프는 1차 회로를 일정한 진폭의 교류 전압으로 구동할 때 2차 부하의 평균 전력으로, k 가 커지면 ω₀ 의 봉우리 하나가 ω₀/√(1 ± k) 근처의 두 봉우리로 갈라진다(점선은 두 회로가 같을 때의 이 값). 왼쪽 그림의 공유 선속 선의 수는 k 에 비례한다. 두 회로는 L₁ = L₂ = L 로 같고, 각 회로의 저항은 R = ω L/Q 이며 부하 저항은 2차 회로에 직렬로 더했다. 시간은 1차 회로의 공명 주기 T₀ = 2π/ω₀ 단위이고, 에너지는 처음 에너지로 나눈 값이며, 상호 인덕턴스에 저장된 몫 M I₁I₂ 는 어느 회로에도 넣지 않았다.',
+  caption: '결합 계수 k, 두 회로의 공명 진동수 비 f₂/f₁, 품질 인자 Q, 2차 회로의 부하 저항을 바꾸고 재생해 보자. 위 그래프는 1차 회로의 축전기만 처음에 충전했을 때 두 회로의 전류와 에너지이다. 에너지는 두 정상 모드 진동수의 차 Δω 로 정해지는 주기 2π/Δω 로 두 회로 사이를 오가고, 두 회로의 공명 진동수가 같으면 이 주기는 약 2π/(kω₀) 이다(k 가 작을수록 느리다). 아래 그래프는 1차 회로를 일정한 진폭의 교류 전압으로 구동할 때 2차 부하의 평균 전력으로, k 가 커지면 ω₀ 의 봉우리 하나가 ω₀/√(1 ± k) 근처의 두 봉우리로 갈라진다(점선은 두 회로가 같을 때의 이 값). 왼쪽 그림의 공유 선속 선의 수는 k 에 비례한다. 두 회로는 L₁ = L₂ = L 로 같고, 각 회로의 저항은 R = ω L/Q 이며 부하 저항은 2차 회로에 직렬로 더했다. 시간은 1차 회로의 공명 주기 T₀ = 2π/ω₀ 단위이고, 에너지는 처음 에너지로 나눈 값이다. 상호 인덕턴스에 저장된 에너지 M I₁I₂ 는 두 회로에 반씩 나누어 넣었으므로 두 곡선의 합(회색 점선)이 회로 전체의 에너지이다. 이 몫은 음수일 수 있어서, 결합이 강하면 한 회로의 곡선이 잠깐 0 아래로 조금 내려간다.',
   init: function (api) {
     var st = { k: 0.2, r: 1.0, Q: 100, RL: 0.02, cursor: 1 };
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.75 : 0.64; }, label: '두 코일과 공유 선속, 시간에 따른 전류와 에너지, 진동수에 따른 부하 전력' });
     var ctx = cv.ctx;
-    var rBeat = api.readout('에너지 교환 주기 2π/(kω₀) ');
+    var rBeat = api.readout('에너지 교환 주기 2π/Δω ');
     var rMax = api.readout('2차 회로 에너지 최대 ');
     var rPk = api.readout('부하 전력 봉우리 ');
     function f2(v) { return v.toFixed(2); }
@@ -36,8 +36,9 @@ Sims.register('mj-coupled-resonators', {
     function timeRun() {
       var p = params(), Tw = st.k > 0.005 ? Math.min(Math.max(2.6 * 2 * Math.PI / st.k, 60), 500) : 500;
       var dt = 0.02, N = Math.ceil(Tw / dt), y = [1, 0, 0, 0], E0 = 0.5;
-      var t = new Float64Array(N + 1), I1 = new Float32Array(N + 1), I2 = new Float32Array(N + 1), E1 = new Float32Array(N + 1), E2 = new Float32Array(N + 1);
-      function rec(n) { t[n] = n * dt; I1[n] = y[2]; I2[n] = y[3]; E1[n] = (0.5 * y[2] * y[2] + 0.5 * y[0] * y[0] / p.C1) / E0; E2[n] = (0.5 * y[3] * y[3] + 0.5 * y[1] * y[1] / p.C2) / E0; }
+      var t = new Float64Array(N + 1), I1 = new Float32Array(N + 1), I2 = new Float32Array(N + 1), E1 = new Float32Array(N + 1), E2 = new Float32Array(N + 1), Et = new Float32Array(N + 1);
+      // 상호 에너지 M I₁I₂(L = 1 이므로 M = k)는 두 회로에 반씩 나눈다 → E1 + E2 = 전체 에너지
+      function rec(n) { var hm = 0.5 * p.k * y[2] * y[3]; t[n] = n * dt; I1[n] = y[2]; I2[n] = y[3]; E1[n] = (0.5 * y[2] * y[2] + 0.5 * y[0] * y[0] / p.C1 + hm) / E0; E2[n] = (0.5 * y[3] * y[3] + 0.5 * y[1] * y[1] / p.C2 + hm) / E0; Et[n] = E1[n] + E2[n]; }
       rec(0);
       for (var n = 1; n <= N; n++) {
         var k1 = deriv(p, y), y2 = y.map(function (v, i) { return v + dt / 2 * k1[i]; });
@@ -48,7 +49,7 @@ Sims.register('mj-coupled-resonators', {
         rec(n);
       }
       var mx = 0; for (n = 0; n <= N; n++) if (E2[n] > mx) mx = E2[n];
-      return { Tw: Tw, N: N, t: t, I1: I1, I2: I2, E1: E1, E2: E2, E2max: mx };
+      return { Tw: Tw, N: N, t: t, I1: I1, I2: I2, E1: E1, E2: E2, Et: Et, E2max: mx };
     }
     function freqRun() {
       var p = params(), M = 240, w = [], P = [], mx = 0;
@@ -65,10 +66,15 @@ Sims.register('mj-coupled-resonators', {
       for (i = 1; i < M; i++) if (P[i] > P[i - 1] && P[i] >= P[i + 1] && P[i] > 0.05 * mx) pk.push(w[i]);
       return { w: w, P: P, mx: mx, pk: pk };
     }
+    // 손실이 없을 때 두 정상 모드: (1 − k²)x² − (ω₁² + ω₂²)x + ω₁²ω₂² = 0, x = ω² (ω₁ = 1, ω₂ = r)
+    function beatT() {
+      var a = 1 - st.k * st.k, b = 1 + st.r * st.r, c = st.r * st.r, dq = Math.sqrt(b * b - 4 * a * c);
+      return 1 / (Math.sqrt((b + dq) / (2 * a)) - Math.sqrt((b - dq) / (2 * a)));   // T₀ 단위: 2π/Δω ÷ 2π
+    }
     function recompute() {
       D = timeRun(); F = freqRun();
       if (!loop.wanted) st.cursor = 1;
-      rBeat.set(st.k > 0.005 ? (1 / st.k).toFixed(1) + ' T₀' : '— (k = 0)');
+      rBeat.set(st.k > 0.005 ? beatT().toFixed(1) + ' T₀' : '— (k = 0)');
       rMax.set(Math.round(D.E2max * 100) + ' %');
       rPk.set(st.RL > 0 && F.pk.length ? F.pk.map(function (v) { return v.toFixed(2) + 'ω₀'; }).join(', ') : '—');
       draw();
@@ -163,7 +169,7 @@ Sims.register('mj-coupled-resonators', {
       var bI = [tb[0], tb[1], tb[2], half], bE = [tb[0], tb[1] + half + 8, tb[2], tb[3] - half - 8];
       var xt = niceTicks(Tw);
       var aI = axes(T, bI, [0, Tw], [-1.1, 1.1], [], [-1, 0, 1], '', '전류 I₁, I₂', function (v) { return String(v).replace('-', '−'); });
-      var aE = axes(T, bE, [0, Tw], [0, 1.05], xt, [0, 0.5, 1], 't / T₀', '에너지 / 처음 에너지');
+      var aE = axes(T, bE, [0, Tw], [-0.1, 1.05], xt, [0, 0.5, 1], 't / T₀', '에너지 / 처음 에너지');
       var nShow = Math.floor(D.N * st.cursor), W = Math.max(1, Math.round(tb[2]));
       function band(arr, col) {
         ctx.fillStyle = col; ctx.globalAlpha = 0.75;
@@ -180,17 +186,17 @@ Sims.register('mj-coupled-resonators', {
       }
       // 전류는 √(L/C₁)·처음 전하 = 1 로 나눈 값
       band(D.I1, T.figBlue); band(D.I2, T.figRed);
-      function line(arr, col) {
-        ctx.strokeStyle = col; ctx.lineWidth = 2; ctx.beginPath();
+      function line(arr, col, dash) {
+        ctx.strokeStyle = col; ctx.lineWidth = dash ? 1.4 : 2; ctx.setLineDash(dash || []); ctx.beginPath();
         var per = D.N / W, started = false;
         for (var px = 0; px < W; px++) {
           var i = Math.floor(px * per); if (i > nShow) break;
-          var X = tb[0] + px, Yv = aE.Y(Math.min(1.05, arr[i]));
+          var X = tb[0] + px, Yv = aE.Y(Math.max(-0.1, Math.min(1.05, arr[i])));
           if (!started) { ctx.moveTo(X, Yv); started = true; } else ctx.lineTo(X, Yv);
         }
-        ctx.stroke();
+        ctx.stroke(); ctx.setLineDash([]);
       }
-      line(D.E1, T.figBlue); line(D.E2, T.figRed);
+      line(D.Et, T.figMuted, [4, 4]); line(D.E1, T.figBlue); line(D.E2, T.figRed);
       aI.lab(); aE.lab();
       ctx.font = '600 12px ' + T.fontBody; ctx.textAlign = 'right';
       ctx.fillStyle = T.figBlue; ctx.fillText('1차', tb[0] + tb[2] - 40, tb[1] + 12);

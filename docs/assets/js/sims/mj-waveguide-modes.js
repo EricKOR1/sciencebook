@@ -47,11 +47,11 @@ Sims.register('mj-waveguide-modes', {
       var kz = ok ? 2 * Math.PI * 1e9 * Math.sqrt(Math.abs(st.f * st.f - fc * fc)) / C0 : 0;   // rad/m (감쇠면 |k|)
       var A1, A2, A3;
       if (narrow) {
-        A1 = { x: 10, y: 22, w: w - 20, h: h * 0.27 };
+        A1 = { x: 26, y: 22, w: w - 36, h: h * 0.27 };
         A2 = { x: 46, y: h * 0.27 + 52, w: w - 62, h: h * 0.30 };
         A3 = { x: 10, y: h * 0.57 + 104, w: w - 20, h: h * 0.43 - 130 };
       } else {
-        A1 = { x: 10, y: 22, w: w * 0.42 - 20, h: h * 0.56 - 30 };
+        A1 = { x: 26, y: 22, w: w * 0.42 - 36, h: h * 0.56 - 30 };
         A2 = { x: w * 0.42 + 46, y: 22, w: w * 0.58 - 60, h: h * 0.56 - 52 };
         A3 = { x: 10, y: h * 0.56 + 24, w: w - 20, h: h * 0.44 - 64 };
       }
@@ -63,7 +63,7 @@ Sims.register('mj-waveguide-modes', {
         ctx.fillStyle = T.figRed;
         ctx.fillText(st.tm ? 'TM 모드는 m, n 이 모두 1 이상이어야 한다' : 'TE 모드는 m, n 이 모두 0 일 수 없다', A1.x + 6, A1.y + 30);
       }
-      var tf = prop ? Math.cos(st.ph) : Math.cos(st.ph);
+      var tf = Math.cos(st.ph);
       // ① 단면
       var sc = Math.min(A1.w / st.a, A1.h / st.b), bw = st.a * sc, bh = st.b * sc;
       var bx = A1.x + (A1.w - bw) / 2, by = A1.y + (A1.h - bh) / 2;
@@ -95,7 +95,7 @@ Sims.register('mj-waveguide-modes', {
       ctx.strokeStyle = T.figInk; ctx.lineWidth = 3; ctx.strokeRect(bx, by, bw, bh);
       ctx.fillStyle = T.figMuted; ctx.textAlign = 'center';
       ctx.fillText('a = ' + st.a.toFixed(2) + ' mm', bx + bw / 2, by + bh + 15);
-      ctx.save(); ctx.translate(bx - 6, by + bh / 2); ctx.rotate(-Math.PI / 2); ctx.fillText('b', 0, 0); ctx.restore();
+      ctx.save(); ctx.translate(bx - 6, by + bh / 2); ctx.rotate(-Math.PI / 2); ctx.fillText('b = ' + st.b.toFixed(2) + ' mm', 0, 0); ctx.restore();
 
       // ② 분산 곡선
       var KM = 2 * Math.PI * 30e9 / C0;   // 629 rad/m

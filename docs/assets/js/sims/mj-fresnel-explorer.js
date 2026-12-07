@@ -63,9 +63,9 @@ Sims.register('mj-fresnel-explorer', {
 
       var A1, A2, A3;
       if (narrow) {
-        A1 = { x: 8, y: 8, w: w - 16, h: h * 0.40 };
-        A2 = { x: 48, y: h * 0.40 + 30, w: w - 64, h: h * 0.24 };
-        A3 = { x: 48, y: h * 0.64 + 62, w: w - 64, h: h * 0.24 };
+        A1 = { x: 8, y: 8, w: w - 16, h: h * 0.38 };
+        A2 = { x: 48, y: h * 0.38 + 28, w: w - 64, h: h * 0.22 };
+        A3 = { x: 48, y: h * 0.60 + 62, w: w - 64, h: h * 0.22 };
       } else {
         A1 = { x: 8, y: 8, w: w * 0.42 - 16, h: h - 16 };
         A2 = { x: w * 0.42 + 46, y: 14, w: w * 0.58 - 62, h: h * 0.44 - 18 };
@@ -78,8 +78,8 @@ Sims.register('mj-fresnel-explorer', {
       function pf(x) { return x.toFixed(4); }
       rR.set('Rs = ' + pf(F.Rs) + ', Rp = ' + pf(F.Rp) + (st.pol === 'u' ? ', 비편광 R = ' + pf((F.Rs + F.Rp) / 2) : ''));
       rT.set('Ts = ' + pf(F.Ts) + ', Tp = ' + pf(F.Tp) + ' (R + T = ' + (Rsel + Tsel).toFixed(4) + ')');
-      rS.set(Math.sqrt(F.Rs).toFixed(3) + ', ' + phase(F.rs).toFixed(1) + '°');
-      rP.set(Math.sqrt(F.Rp).toFixed(3) + ', ' + phase(F.rp).toFixed(1) + '°');
+      rS.set(Math.sqrt(F.Rs).toFixed(3) + ', ' + phase(F.rs).toFixed(1).replace('-', '−') + '°');
+      rP.set(Math.sqrt(F.Rp).toFixed(3) + ', ' + phase(F.rp).toFixed(1).replace('-', '−') + '°');
       rA.set('θB = ' + thB.toFixed(1) + '°, θc = ' + (thc === null ? '없음 (n₁ ≤ n₂)' : thc.toFixed(1) + '°'));
       if (F.tir) {
         var kap = 2 * Math.PI / st.lam * Math.sqrt(n1 * n1 * Math.pow(Math.sin(st.th * Math.PI / 180), 2) - n2 * n2);
@@ -133,7 +133,7 @@ Sims.register('mj-fresnel-explorer', {
       if (!F.tir) ctx.fillText('투과 T = ' + Tsel.toFixed(3), cx + L * Math.sin(F.thT * Math.PI / 180) * 0.7 + 34, cy + L * Math.cos(F.thT * Math.PI / 180) * 0.7 + 4);
       else { ctx.fillStyle = T.figRed; ctx.fillText('전반사 (θI > θc)', cx + 70, cy + 34); }
       ctx.fillStyle = T.figMuted; ctx.textAlign = 'left';
-      ctx.fillText('θI = ' + st.th.toFixed(1) + '°' + (F.tir ? '' : ',  θT = ' + F.thT.toFixed(1) + '°'), A.x + 6, A.y + 52);
+      ctx.fillText('θI = ' + st.th.toFixed(1) + '°' + (F.tir ? '' : ',  θT = ' + F.thT.toFixed(1) + '°'), A.x + 6, A.y + A.h - 26);
       ctx.fillText(st.pol === 's' ? 's 편광' : st.pol === 'p' ? 'p 편광' : '비편광', A.x + 6, A.y + 34);
     }
 

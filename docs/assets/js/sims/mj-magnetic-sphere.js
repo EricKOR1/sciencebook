@@ -43,6 +43,12 @@ Sims.register('mj-magnetic-sphere', {
       Array.prototype.forEach.call(gp.children, function (b, i) { b.textContent = (d ? 'εr = ' : 'μr = ') + [0, 0.5, 1, 2, 10, 100, 1000][i]; b.disabled = d && i < 2; });
     }
 
+    function sci(x) {
+      if (x === 0) return '0';
+      var e = Math.floor(Math.log10(Math.abs(x))), mnt = x / Math.pow(10, e), sup = '⁰¹²³⁴⁵⁶⁷⁸⁹';
+      var es = String(Math.abs(e)).split('').map(function (c) { return sup[+c]; }).join('');
+      return (mnt < 0 ? '−' : '') + Math.abs(mnt).toFixed(2) + '×10' + (e < 0 ? '⁻' : '') + es;
+    }
     function params() {
       var m = mu();
       return { m: m, Hin: 3 / (m + 2), Bin: 3 * m / (m + 2), C: (m - 1) / (m + 2), M: 3 * (m - 1) / (m + 2) };
@@ -175,8 +181,8 @@ Sims.register('mj-magnetic-sphere', {
       if (st.tesla && !d) {
         var B0 = 0.10, H0 = B0 / (4e-7 * Math.PI);
         rB.set((P.Bin * B0).toFixed(3) + ' T');
-        rH.set((P.Hin * H0).toExponential(2) + ' A/m');
-        rM.set((P.M * H0).toExponential(2) + ' A/m');
+        rH.set(sci(P.Hin * H0) + ' A/m');
+        rM.set(sci(P.M * H0) + ' A/m');
         rP.set((P.Bin * B0).toFixed(3) + ' T');
         rE.set((eq * B0).toFixed(3) + ' T');
       } else {

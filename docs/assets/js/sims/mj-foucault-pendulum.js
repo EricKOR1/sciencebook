@@ -105,7 +105,7 @@ Sims.register('mj-foucault-pendulum', {
       rR.set(fmt(Ozr * 3600 / D2R, 2) + '°/h' + (Math.abs(Ozr) < 1e-12 ? '' : Ozr > 0 ? ' (시계)' : ' (반시계)'));
       rF.set(Math.abs(Ozr) < 1e-12 ? '돌지 않음' : (SID / 3600 / Math.abs(Math.sin(st.lat * D2R))).toFixed(1) + ' h(항성일/|sin λ|)');
       var turned = -Ozr * st.t / D2R;   // 판독값은 실제 Ω 로(화면의 진동면만 과장)
-      rA.set((st.t / 3600).toFixed(2) + ' h · ' + fmt(Math.abs(turned) % 360, 1) + '°' + (Math.abs(turned) < 0.05 ? '' : turned < 0 ? ' 시계' : ' 반시계'));
+      rA.set((st.t / 3600).toFixed(2) + ' h · ' + fmt(Math.abs(turned) % 360, 1) + '°' + (Math.abs(turned) < 0.05 ? '' : turned < 0 ? ' 시계' : ' 반시계') + (st.exa > 0 && Math.abs(turned) >= 0.05 ? ' (화면은 ' + Math.round(Math.pow(10, st.exa)) + '배)' : ''));
     }
     var loop = api.loop(function (dt) {
       if (!(dt > 0)) return;
