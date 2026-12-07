@@ -485,3 +485,229 @@ $$
 3. $1/\gamma$
 
 </details>
+
+### ⑤ 4-전류와 4-퍼텐셜
+
+#### 4-전류
+
+정지 기준틀에서 전하 밀도가 $\rho_0$ 인 전하 구름이 속도 $\mathbf{u}$ 로 움직인다. ①의 논리(전하 불변, 부피의 길이 수축)로 $\rho = \gamma_u\rho_0$ 이고 전류 밀도는 $\mathbf{J} = \rho\mathbf{u} = \gamma_u\rho_0\mathbf{u}$ 이다. 두 식을 4-속도 $U^\mu = \gamma_u(c, \mathbf{u})$ 로 묶으면
+
+$$
+J^\mu \equiv \rho_0U^\mu = (c\rho,\ \mathbf{J})
+$$
+
+이다. $\rho_0$ 은 불변량이고 $U^\mu$ 는 4-벡터이므로 $J^\mu$ 는 4-벡터, **4-전류**(four-current)이다. 여러 성분(이온과 전자처럼)이 섞여 있어도 각각의 4-전류를 더하면 되므로 결론은 같다. 변환은 $(ct, x)$ 와 같다.
+
+$$
+c\rho' = \gamma(c\rho - \beta J_x), \qquad J'_x = \gamma(J_x - \beta c\rho)
+$$
+
+②의 결과가 한 줄에 나온다. 도선에서 $\rho = 0$, $J_x = I/A$ 이면 $\rho' = -\gamma vI/(c^2A)$ 이다. 전자기학 7 의 연속 방정식은 4-발산이 0 이라는 불변식이 된다.
+
+$$
+\partial_\mu J^\mu = \frac{\partial\rho}{\partial t} + \nabla\cdot\mathbf{J} = 0
+$$
+
+불변량 $J_\mu J^\mu = c^2\rho_0^2$ 은 전하 구름의 정지 밀도를 준다. 중성 도선처럼 $\rho = 0$, $\mathbf{J} \ne 0$ 이면 $J^2 < 0$(공간꼴)이어서 전하 밀도가 0 이 되는 기준틀은 있어도 전류가 0 이 되는 기준틀은 없다.
+
+#### 4-퍼텐셜과 로런츠 게이지
+
+전자기학 「퍼텐셜과 복사」에서 로런츠 게이지의 퍼텐셜은 두 파동 방정식
+
+$$
+\Box V = \frac{\rho}{\varepsilon_0}, \qquad \Box\mathbf{A} = \mu_0\mathbf{J}
+$$
+
+을 만족했다. 첫 식을 $c$ 로 나누면 $\Box(V/c) = \mu_0(c\rho)$ ($1/\varepsilon_0c = \mu_0c$)이므로, 두 식은 하나로 묶인다.
+
+$$
+A^\mu \equiv \left(\frac{V}{c},\ \mathbf{A}\right), \qquad \Box A^\mu = \mu_0J^\mu
+$$
+
+$\Box$ 는 불변 연산자, $J^\mu$ 는 4-벡터이므로 $A^\mu$ 도 4-벡터인 **4-퍼텐셜**이다. 로런츠 게이지 조건 역시 불변식이다.
+
+$$
+\partial_\mu A^\mu = \frac{1}{c^2}\frac{\partial V}{\partial t} + \nabla\cdot\mathbf{A} = 0
+$$
+
+로런츠 게이지가 '로런츠'라는 이름에 걸맞게 모든 관성 기준틀에서 같은 조건인 까닭이다(이름은 덴마크의 로렌츠(Lorenz)에서 왔다는 지적이 있지만 이 책은 앞 단원과 같은 이름을 쓴다). 쿨롱 게이지 $\nabla\cdot\mathbf{A} = 0$ 은 3차원 발산만 보므로 한 기준틀에서 정한 조건이 다른 기준틀에서는 깨진다.
+
+#### 예제 6 — 움직이는 점전하의 퍼텐셜
+
+전하 $q$ 가 $+x$ 방향으로 $v$ 로 움직인다. (1) 정지 기준틀의 쿨롱 퍼텐셜을 4-퍼텐셜로 변환해 $S$ 의 $V$, $\mathbf{A}$ 를 구하시오. (2) 이 퍼텐셜이 로런츠 게이지 조건을 만족함을 보이시오.
+
+**풀이**
+1. 정지 기준틀에서 $A'^\mu = \left(\dfrac{q}{4\pi\varepsilon_0cr'},\ \mathbf{0}\right)$. $S$ 로의 변환(속도 $-v$)은 $A^0 = \gamma A'^0$, $A^1 = \gamma\beta A'^0$ 이므로
+
+$$
+V = \frac{\gamma q}{4\pi\varepsilon_0 r'}, \qquad \mathbf{A} = \frac{\mathbf{v}}{c^2}V
+$$
+
+이고 $r' = \sqrt{\gamma^2(x - vt)^2 + y^2 + z^2}$ 이다.
+2. $V$ 는 $x - vt$ 의 함수이므로 $\partial V/\partial t = -v\,\partial V/\partial x$. $\nabla\cdot\mathbf{A} = \dfrac{v}{c^2}\dfrac{\partial V}{\partial x}$. 둘을 넣으면 $\dfrac{1}{c^2}\left(-v\dfrac{\partial V}{\partial x}\right) + \dfrac{v}{c^2}\dfrac{\partial V}{\partial x} = 0$.
+
+**점검** $\mathbf{E} = -\nabla V - \partial\mathbf{A}/\partial t$ 를 계산하면 ④의 장이 나온다(검산 스크립트에서 확인). 전자기학 「퍼텐셜과 복사」의 리에나르–비헤르트 퍼텐셜을 등속 운동에 적용한 결과와 같다. $\mathbf{A} = \mathbf{v}V/c^2$ 은 4-속도에 나란한 4-퍼텐셜, 곧 $A^\mu \propto U^\mu$ 라는 뜻이다.
+
+#### ✔ 바로 확인
+
+1. 정지 전하 밀도 $\rho_0$ 인 구름이 $\beta = 0.60$ 으로 움직일 때 $\rho$ 와 $J$ 는?
+2. (O/X) 쿨롱 게이지 조건은 모든 관성 기준틀에서 성립한다.
+3. 빈칸: 4-퍼텐셜은 $A^\mu = (\quad,\ \mathbf{A})$ 이다.
+
+<details>
+<summary>정답</summary>
+
+1. $\rho = 1.25\rho_0$, $J = 1.25\rho_0\times0.60c = 0.75\rho_0c$
+2. X — 로런츠 게이지만 불변 조건이다.
+3. $V/c$
+
+</details>
+
+### ⑥ 전자기장 텐서
+
+#### 퍼텐셜에서 텐서로
+
+$\mathbf{B} = \nabla\times\mathbf{A}$, $\mathbf{E} = -\nabla V - \partial\mathbf{A}/\partial t$ 를 4-퍼텐셜로 쓰려면, 두 4-벡터 $\partial^\mu$ 와 $A^\nu$ 로 만든 반대칭 조합이 필요하다. 디딤돌 2 에서 회전이 반대칭 텐서였다는 것을 떠올리면 자연스러운 후보는
+
+$$
+F^{\mu\nu} \equiv \partial^\mu A^\nu - \partial^\nu A^\mu
+$$
+
+이다. 4-벡터 둘의 곱이므로 2계 텐서이고 반대칭이다. 성분을 직접 계산한다($\partial^0 = \frac{1}{c}\partial_t$, $\partial^i = -\partial_i$).
+
+- **시간–공간 성분** $F^{0i} = \dfrac{1}{c}\dfrac{\partial A_i}{\partial t} - \left(-\partial_i\dfrac{V}{c}\right) = \dfrac{1}{c}\left(\partial_iV + \dfrac{\partial A_i}{\partial t}\right) = -\dfrac{E_i}{c}$
+- **공간–공간 성분** $F^{ij} = -\partial_iA_j + \partial_jA_i = -\varepsilon_{ijk}B_k$ (디딤돌 2)
+
+여기서 $A_i$ 는 3차원 벡터 $\mathbf{A}$ 의 직교 성분이다(4차원 아래 지표가 아니다). 행렬로 쓰면 ($\mu$ 가 행, $\nu$ 가 열)
+
+$$
+F^{\mu\nu} =
+\begin{pmatrix}
+0 & -E_x/c & -E_y/c & -E_z/c \\
+E_x/c & 0 & -B_z & B_y \\
+E_y/c & B_z & 0 & -B_x \\
+E_z/c & -B_y & B_x & 0
+\end{pmatrix}
+$$
+
+이다. 이것이 **전자기장 텐서**(electromagnetic field tensor)이다. 첫 행·첫 열에 전기장이, 오른쪽 아래 3×3 블록에 자기장이 들어 있다. 지표를 둘 다 내리면($F_{\mu\nu} = \eta_{\mu\alpha}\eta_{\nu\beta}F^{\alpha\beta}$) 시간–공간 성분의 부호만 바뀌어 $F_{0i} = +E_i/c$, $F_{ij} = F^{ij}$ 이다. sympy 로 $F^{\mu\nu}$ 를 $V$, $\mathbf{A}$ 의 임의 함수에서 계산해 위 행렬과 같음을 확인하였다.
+
+> [!WARNING]
+> 성분의 부호는 계량 부호, $F^{\mu\nu}$ 의 정의 순서, $x^0 = ct$ 의 선택에 따라 교재마다 다르다. 다른 책의 식을 옮겨 올 때는 그 책의 약속을 먼저 확인한다. 이 책은 $(+,-,-,-)$, $F^{\mu\nu} = \partial^\mu A^\nu - \partial^\nu A^\mu$ 이다.
+
+#### 장의 변환 법칙 다시 얻기
+
+2계 텐서이므로 $F' = \Lambda F\Lambda^\mathsf{T}$ 이다. 표준 배치의 $\Lambda$ 로 몇 성분을 계산해 보자. $\Lambda$ 는 0·1 행만 섞으므로
+
+$$
+\begin{aligned}
+F'^{01} &= \gamma^2(F^{01} + \beta^2F^{10}) = \gamma^2(1 - \beta^2)F^{01} \\
+F'^{02} &= \gamma(F^{02} - \beta F^{12}) \\
+F'^{12} &= \gamma(F^{12} - \beta F^{02})
+\end{aligned}
+$$
+
+이다. 첫 줄은 $E'_x = E_x$. 둘째 줄에 성분을 넣으면 $-E'_y/c = \gamma(-E_y/c + \beta B_z)$, 곧 $E'_y = \gamma(E_y - vB_z)$. 셋째 줄은 $-B'_z = \gamma(-B_z + \beta E_y/c)$, 곧 $B'_z = \gamma(B_z - vE_y/c^2)$. ③의 표와 같다. 나머지 성분도 마찬가지이다. ③에서는 로런츠 힘의 불변성을 가정해 변환을 얻었고, 여기서는 $A^\mu$ 가 4-벡터라는 사실에서 얻었다. 두 길이 같은 결과에 이른다.
+
+**기억법** 4-벡터의 시간 성분과 $x$ 성분이 섞이듯, 텐서에서는 '0 지표와 1 지표'가 섞인다. $F^{01}$($E_x$)과 $F^{23}$($B_x$)은 섞일 상대가 자기 자신뿐이라 변하지 않고, $F^{02}$($E_y$)는 $F^{12}$($B_z$)와, $F^{03}$($E_z$)은 $F^{13}$($B_y$)과 짝지어 섞인다.
+
+#### 쌍대 텐서
+
+$\mathbf{E}/c \to \mathbf{B}$, $\mathbf{B} \to -\mathbf{E}/c$ 로 바꾼 텐서를 **쌍대 텐서**(dual tensor) $G^{\mu\nu}$ 라 한다.
+
+$$
+G^{\mu\nu} =
+\begin{pmatrix}
+0 & -B_x & -B_y & -B_z \\
+B_x & 0 & E_z/c & -E_y/c \\
+B_y & -E_z/c & 0 & E_x/c \\
+B_z & E_y/c & -E_x/c & 0
+\end{pmatrix}
+$$
+
+4차원 레비-치비타 기호($\varepsilon^{0123} = +1$, 지표 두 개를 바꿀 때마다 부호가 바뀜)로는 $G^{\mu\nu} = \frac{1}{2}\varepsilon^{\mu\nu\alpha\beta}F_{\alpha\beta}$ 이다(sympy 로 확인). ③의 요령 "$\mathbf{E} \to c\mathbf{B}$, $c\mathbf{B} \to -\mathbf{E}$"가 바로 이 쌍대성이다.
+
+#### 예제 7 — 텐서로 장 변환하기
+
+$S$ 에서 $\mathbf{E} = 4.0\times10^5\ \mathrm{V/m}\ \hat{\mathbf{y}}$, $\mathbf{B} = 2.0\ \mathrm{mT}\ \hat{\mathbf{z}}$ 이다. $\beta = 0.60$ 으로 $+x$ 방향으로 움직이는 $S'$ 에서 장을 구하고, $E^2 - c^2B^2$ 이 두 기준틀에서 같은지 확인하시오.
+
+**풀이**
+1. $\gamma = 1.25$, $v = 0.60c = 1.80\times10^8\ \mathrm{m/s}$. $F'^{02}$ 에서 $E'_y = \gamma(E_y - vB_z) = 1.25(4.0\times10^5 - 1.80\times10^8\times2.0\times10^{-3}) = 5.0\times10^4\ \mathrm{V/m}$.
+2. $F'^{12}$ 에서 $B'_z = \gamma(B_z - vE_y/c^2) = 1.25\left(2.0\times10^{-3} - \dfrac{0.60\times4.0\times10^5}{2.998\times10^8}\right) = 1.50\times10^{-3}\ \mathrm{T}$.
+3. $S$: $E^2 - c^2B^2 = 1.60\times10^{11} - (5.996\times10^5)^2 = -2.00\times10^{11}\ \mathrm{V^2/m^2}$. $S'$: $(5.0\times10^4)^2 - (2.998\times10^8\times1.499\times10^{-3})^2 = 2.5\times10^9 - 2.02\times10^{11} = -2.00\times10^{11}\ \mathrm{V^2/m^2}$.
+
+**점검** 전기장은 8 분의 1 로 줄고 자기장은 4 분의 3 으로 줄었지만 $E^2 - c^2B^2$ 은 그대로이다. 이 기준틀은 ④의 '표류 기준틀'($\beta = E/cB = 0.667$)에 가까워 전기장이 거의 사라졌다. ⑨에서 이 불변성을 일반적으로 보인다.
+
+#### ✔ 바로 확인
+
+1. $F^{\mu\nu}$ 의 독립 성분은 몇 개인가?
+2. $F^{03}$ 과 $F^{31}$ 을 장의 성분으로 쓰시오.
+3. (O/X) 표준 배치의 부스트에서 $F^{23}$ 은 변하지 않는다.
+
+<details>
+<summary>정답</summary>
+
+1. 6 개 — 반대칭 4×4 행렬
+2. $F^{03} = -E_z/c$, $F^{31} = -\varepsilon_{31k}B_k = -B_y$
+3. O — $B'_x = B_x$
+
+</details>
+
+### ⑦ 공변 꼴의 맥스웰 방정식
+
+#### 비균질 방정식: $\partial_\mu F^{\mu\nu} = \mu_0 J^\nu$
+
+텐서의 4-발산 $\partial_\mu F^{\mu\nu}$ 는 4-벡터이고 원천 $J^\nu$ 도 4-벡터이다. 둘을 같다고 놓은
+
+$$
+\partial_\mu F^{\mu\nu} = \mu_0 J^\nu
+$$
+
+를 성분으로 풀어 보자.
+
+- **$\nu = 0$**: $\partial_iF^{i0} = \partial_i(E_i/c) = \mu_0c\rho$ 이므로 $\nabla\cdot\mathbf{E} = \mu_0c^2\rho = \rho/\varepsilon_0$. **가우스 법칙**이다.
+- **$\nu = 1$**: $\partial_0F^{01} + \partial_2F^{21} + \partial_3F^{31} = -\dfrac{1}{c^2}\dfrac{\partial E_x}{\partial t} + \dfrac{\partial B_z}{\partial y} - \dfrac{\partial B_y}{\partial z} = \mu_0J_x$. 곧 $(\nabla\times\mathbf{B})_x = \mu_0J_x + \mu_0\varepsilon_0\,\partial E_x/\partial t$, **앙페르–맥스웰 법칙**의 $x$ 성분이다. $\nu = 2, 3$ 도 같다.
+
+#### 균질 방정식: $\partial_\mu G^{\mu\nu} = 0$
+
+쌍대 텐서로 같은 계산을 하면
+
+- **$\nu = 0$**: $\partial_iG^{i0} = \nabla\cdot\mathbf{B} = 0$.
+- **$\nu = 1$**: $\dfrac{1}{c}\left(-\dfrac{\partial B_x}{\partial t} + \dfrac{\partial E_y}{\partial z} - \dfrac{\partial E_z}{\partial y}\right) = 0$, 곧 $(\nabla\times\mathbf{E})_x = -\partial B_x/\partial t$, **패러데이 법칙**이다.
+
+네 맥스웰 방정식이 두 줄의 텐서 방정식이 되었다(sympy 로 네 성분씩 모두 확인). 각 식의 양변이 같은 종류의 텐서이므로 **한 기준틀에서 성립하면 모든 관성 기준틀에서 성립한다.** ①에서 남겨 둔 숙제가 이것으로 끝난다.
+
+| 3차원 꼴 | 공변 꼴 |
+|---|---|
+| $\nabla\cdot\mathbf{E} = \rho/\varepsilon_0$, $\nabla\times\mathbf{B} - \mu_0\varepsilon_0\partial_t\mathbf{E} = \mu_0\mathbf{J}$ | $\partial_\mu F^{\mu\nu} = \mu_0J^\nu$ |
+| $\nabla\cdot\mathbf{B} = 0$, $\nabla\times\mathbf{E} + \partial_t\mathbf{B} = 0$ | $\partial_\mu G^{\mu\nu} = 0$ |
+| $\partial_t\rho + \nabla\cdot\mathbf{J} = 0$ | $\partial_\nu J^\nu = 0$ |
+| $\mathbf{B} = \nabla\times\mathbf{A}$, $\mathbf{E} = -\nabla V - \partial_t\mathbf{A}$ | $F^{\mu\nu} = \partial^\mu A^\nu - \partial^\nu A^\mu$ |
+| 게이지 변환 $V \to V - \partial_t\lambda$, $\mathbf{A} \to \mathbf{A} + \nabla\lambda$ | $A^\mu \to A^\mu - \partial^\mu\lambda$ |
+
+#### 구조에서 나오는 세 가지
+
+1. **전하 보존**. $\partial_\nu\partial_\mu F^{\mu\nu}$ 는 대칭인 $\partial_\nu\partial_\mu$ 와 반대칭인 $F^{\mu\nu}$ 의 완전 축약이므로 0 이다. 따라서 $\partial_\nu J^\nu = 0$ 이 맥스웰 방정식에서 저절로 나온다(전자기학 7 의 3차원 증명과 같은 내용).
+2. **균질 방정식은 퍼텐셜이 있으면 저절로 성립한다**. $F$ 를 $\partial A$ 로 쓰면 $\partial_\mu G^{\mu\nu} = \frac{1}{2}\varepsilon^{\nu\mu\alpha\beta}\partial_\mu(\partial_\alpha A_\beta - \partial_\beta A_\alpha) = 0$ (반대칭 $\varepsilon$ 과 대칭 $\partial_\mu\partial_\alpha$ 의 축약). 3차원의 '회전의 발산 = 0', '기울기의 회전 = 0' 이 한 식이 되었다.
+3. **게이지 불변성과 로런츠 게이지**. $A^\mu \to A^\mu - \partial^\mu\lambda$ 이면 $F^{\mu\nu}$ 에 $-\partial^\mu\partial^\nu\lambda + \partial^\nu\partial^\mu\lambda = 0$ 이 더해질 뿐이다. 비균질 방정식에 $F = \partial A - \partial A$ 를 넣으면
+
+$$
+\Box A^\nu - \partial^\nu(\partial_\mu A^\mu) = \mu_0J^\nu
+$$
+
+이고(sympy 로 확인), 로런츠 게이지 $\partial_\mu A^\mu = 0$ 을 고르면 ⑤의 $\Box A^\nu = \mu_0J^\nu$ 가 된다. 전자기학 「퍼텐셜과 복사」의 지연 퍼텐셜은 이 방정식의 해이다.
+
+#### ✔ 바로 확인
+
+1. $\partial_\mu F^{\mu\nu} = \mu_0J^\nu$ 의 $\nu = 0$ 성분은 어떤 법칙인가?
+2. (O/X) 공변 꼴의 맥스웰 방정식에서 전하 보존은 따로 가정해야 한다.
+3. 패러데이 법칙과 $\nabla\cdot\mathbf{B} = 0$ 을 함께 담은 공변 방정식을 쓰시오.
+
+<details>
+<summary>정답</summary>
+
+1. 가우스 법칙
+2. X — $F^{\mu\nu}$ 의 반대칭성에서 저절로 나온다.
+3. $\partial_\mu G^{\mu\nu} = 0$
+
+</details>

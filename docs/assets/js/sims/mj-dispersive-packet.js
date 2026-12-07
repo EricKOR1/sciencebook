@@ -92,10 +92,11 @@ Sims.register('mj-dispersive-packet', {
       var p0 = 0, p1 = 0, p2 = 0;
       for (i = 0; i < NX; i++) { re[i] /= norm; im[i] /= norm; var p = re[i] * re[i] + im[i] * im[i], x = XL + i * dx; p0 += p; p1 += p * x; p2 += p * x * x; }
       cen = p1 / p0; sig = Math.sqrt(Math.max(0, p2 / p0 - cen * cen));
-      // 따라갈 마루: x = v_p t + off (off 는 파장의 정수배), 묶음 안에 머물도록 옮긴다
-      var lam = 2 * Math.PI / st.k0, xc = vp() * st.t + st.off;
-      while (xc - cen > 1.6 * sig + lam / 2) { st.off -= lam; xc -= lam; }
-      while (cen - xc > 1.6 * sig + lam / 2) { st.off += lam; xc += lam; }
+      // 따라갈 마루: x = v_p t + off (off 는 파장의 정수배). 마루가 묶음 앞(뒤)으로 빠져나가면
+      // 묶음 반대쪽 끝(뒤·앞) 가장자리 안쪽의 마루로 옮겨, 마루가 묶음을 가로지르는 모습을 되풀이해 보여 준다
+      var lam = 2 * Math.PI / st.k0, xc = vp() * st.t + st.off, edge = 1.6 * sig;
+      if (xc - cen > edge + lam / 2) { while (xc - cen > lam - edge) { st.off -= lam; xc -= lam; } }
+      else if (cen - xc > edge + lam / 2) { while (cen - xc > lam - edge) { st.off += lam; xc += lam; } }
       readouts();
     }
     function readouts() {

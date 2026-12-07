@@ -67,7 +67,7 @@ Sims.register('mj-langevin-alignment', {
     api.button('예제 3 의 수화 껍질 조건', function () { st.Eon = true; bOff.setAttribute('aria-pressed', 'false'); sP.set(1.86); sT.set(300); sE.set(Math.log10(9.0e9)); }, { parent: g2 });
     api.button('예제 3 의 실험실 장 조건', function () { st.Eon = true; bOff.setAttribute('aria-pressed', 'false'); sP.set(1.86); sT.set(300); sE.set(6); }, { parent: g2 });
 
-    function changed() { resetAvg(); if (!loop.wanted) equilibrate(400); draw(); }
+    function changed() { equilibrate(loop.wanted ? 10 : 400); draw(); }
 
     function draw() {
       var T = api.tokens(), w = cv.w, h = cv.h, narrow = w < 560;
