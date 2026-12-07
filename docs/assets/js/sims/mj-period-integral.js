@@ -130,7 +130,7 @@ Sims.register('mj-period-integral', {
       if (isFinite(st.T)) { ctx.beginPath(); ctx.arc(B.X(st.E), B.Y(Math.min(st.T, tmax)), 6, 0, 7); ctx.fillStyle = T.figRed; ctx.fill(); }
       ctx.restore();
       ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'left';
-      if (p.small) { ctx.fillStyle = T.figGreen; ctx.fillText('작은 진동 2π/√(U″/m)', bot.x + 8, Math.max(bot.y + 12, B.Y(p.small) - 6)); }
+      if (p.small) { ctx.fillStyle = T.figGreen; ctx.fillText('작은 진동 2π/√(U″/m)', bot.x + 8, Math.min(bot.y + bot.h - 22, B.Y(p.small) + 16)); }   // 선 아래: T(E) ≥ 작은 진동 주기이므로 곡선과 겹치지 않는다
       else { ctx.fillStyle = T.figMuted; ctx.fillText(p.smallNote, bot.x + 8, bot.y + 12); }
       if (st.k === 'dw') { ctx.fillStyle = T.figMuted; ctx.textAlign = 'center'; ctx.fillText('언덕 높이 E = 0', B.X(0), bot.y + bot.h - 8); }
       // 읽기 값
