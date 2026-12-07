@@ -2,11 +2,11 @@
   <title id="t-emag-7-q-static-poynting">그림 전자기학 7-1 자석 사이에 놓인 축전기의 포인팅 벡터</title>
   <desc id="d-emag-7-q-static-poynting">위: 전자석의 N극(왼쪽)과 S극(오른쪽) 사이 틈에 평행판 축전기(위판 +, 아래판 −)를 놓은 측면도. 판 사이의 E는 아래쪽, B는 오른쪽이므로 S = E×B/μ₀는 지면에서 나오는 방향(⊙)이다. 아래: 같은 축전기를 N극 쪽에서 B 방향으로 본 단면(B는 지면으로 들어감). 두 판의 장을 계산해 그린 S의 흐름선은 등전위선과 같아서, 판 사이를 한쪽으로 지난 뒤 가장자리 장에서 휘어 판 바깥쪽으로 되돌아오는 닫힌 고리를 이룬다(크기는 모식적).</desc>
   <style>
-    .e7q-static-poynting-t{font-size:14px;fill:var(--fig-ink)}
-    .e7q-static-poynting-s{font-size:13px;fill:var(--fig-ink)}
-    .e7q-static-poynting-m{font-size:13px;fill:var(--fig-muted)}
-    .e7q-static-poynting-b{font-size:15px;fill:var(--fig-ink);font-weight:700}
-    .e7q-static-poynting-h{font-size:15px;fill:var(--fig-ink);font-weight:600}
+    .e7q-static-poynting-t{font-size:15px;fill:var(--fig-ink)}
+    .e7q-static-poynting-s{font-size:15px;fill:var(--fig-ink)}
+    .e7q-static-poynting-m{font-size:15px;fill:var(--fig-muted)}
+    .e7q-static-poynting-b{font-size:16px;fill:var(--fig-ink);font-weight:700}
+    .e7q-static-poynting-h{font-size:16px;fill:var(--fig-ink);font-weight:600}
     .e7q-static-poynting-i{font-style:italic}
     .e7q-static-poynting-v{font-weight:700}
     .e7q-static-poynting-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
@@ -115,7 +115,7 @@
   <line x1="625.1" y1="525.3" x2="632.5" y2="517.9" style="stroke:var(--fig-blue);stroke-width:1.4;fill:none"/>
   <text x="102.2" y="363.4" class="e7q-static-poynting-s" style="fill:var(--fig-blue)"><tspan class="e7q-static-poynting-v">B</tspan>(지면으로 들어감)</text>
   <text x="360.0" y="322.0" text-anchor="middle" class="e7q-static-poynting-h">N극 쪽에서 <tspan class="e7q-static-poynting-v">B</tspan> 방향으로 본 단면</text>
-  <text x="360.0" y="568.0" text-anchor="middle" class="e7q-static-poynting-m">초록 고리: 계산한 <tspan class="e7q-static-poynting-v">S</tspan> 흐름선(= 등전위선). 판 사이를 지나 가장자리 장에서 휘어 되돌아온다</text>
+  <text x="360.0" y="568.0" text-anchor="middle" class="e7q-static-poynting-m">초록: 계산한 <tspan class="e7q-static-poynting-v">S</tspan> 흐름선(= 등전위선), 가장자리 장에서 휘어 되돌아온다</text>
   <line x1="40.0" y1="545.0" x2="68.4" y2="545.0" style="stroke:var(--fig-muted);stroke-width:1.4;fill:none"/>
   <path d="M74.0 545.0 L67.0 548.9 L67.0 541.1 Z" style="fill:var(--fig-muted);stroke:none"/>
   <text x="78.0" y="550.0" class="e7q-static-poynting-m"><tspan class="e7q-static-poynting-i">z</tspan></text>

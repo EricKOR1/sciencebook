@@ -4,60 +4,60 @@
   <style>
     .e8te-ax{stroke:var(--fig-ink);stroke-width:1.4;fill:none}
     .e8te-grid{stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:3 4;fill:none}
-    .e8te-t{font-size:14px;fill:var(--fig-ink)}
-    .e8te-s{font-size:13px;fill:var(--fig-muted)}
-    .e8te-b{font-size:14px;fill:var(--fig-ink);font-weight:700}
+    .e8te-t{font-size:15px;fill:var(--fig-ink)}
+    .e8te-s{font-size:15px;fill:var(--fig-muted)}
+    .e8te-b{font-size:15px;fill:var(--fig-ink);font-weight:700}
     .e8te-tk{stroke:var(--fig-ink);stroke-width:1.2}
     .e8te-ink{stroke:var(--fig-ink);stroke-width:2.2;fill:none}
     .e8te-inkd{stroke:var(--fig-ink);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8te-inkth{stroke:var(--fig-ink);stroke-width:1.2;fill:none}
     .e8te-fink{fill:var(--fig-ink);stroke:none}
-    .e8te-tink{font-size:14px;fill:var(--fig-ink)}
+    .e8te-tink{font-size:15px;fill:var(--fig-ink)}
     .e8te-muted{stroke:var(--fig-muted);stroke-width:2.2;fill:none}
     .e8te-mutedd{stroke:var(--fig-muted);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8te-mutedth{stroke:var(--fig-muted);stroke-width:1.2;fill:none}
     .e8te-fmuted{fill:var(--fig-muted);stroke:none}
-    .e8te-tmuted{font-size:14px;fill:var(--fig-muted)}
+    .e8te-tmuted{font-size:15px;fill:var(--fig-muted)}
     .e8te-line{stroke:var(--fig-line);stroke-width:2.2;fill:none}
     .e8te-lined{stroke:var(--fig-line);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8te-lineth{stroke:var(--fig-line);stroke-width:1.2;fill:none}
     .e8te-fline{fill:var(--fig-line);stroke:none}
-    .e8te-tline{font-size:14px;fill:var(--fig-line)}
+    .e8te-tline{font-size:15px;fill:var(--fig-line)}
     .e8te-blue{stroke:var(--fig-blue);stroke-width:2.2;fill:none}
     .e8te-blued{stroke:var(--fig-blue);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8te-blueth{stroke:var(--fig-blue);stroke-width:1.2;fill:none}
     .e8te-fblue{fill:var(--fig-blue);stroke:none}
-    .e8te-tblue{font-size:14px;fill:var(--fig-blue)}
+    .e8te-tblue{font-size:15px;fill:var(--fig-blue)}
     .e8te-red{stroke:var(--fig-red);stroke-width:2.2;fill:none}
     .e8te-redd{stroke:var(--fig-red);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8te-redth{stroke:var(--fig-red);stroke-width:1.2;fill:none}
     .e8te-fred{fill:var(--fig-red);stroke:none}
-    .e8te-tred{font-size:14px;fill:var(--fig-red)}
+    .e8te-tred{font-size:15px;fill:var(--fig-red)}
     .e8te-green{stroke:var(--fig-green);stroke-width:2.2;fill:none}
     .e8te-greend{stroke:var(--fig-green);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8te-greenth{stroke:var(--fig-green);stroke-width:1.2;fill:none}
     .e8te-fgreen{fill:var(--fig-green);stroke:none}
-    .e8te-tgreen{font-size:14px;fill:var(--fig-green)}
+    .e8te-tgreen{font-size:15px;fill:var(--fig-green)}
     .e8te-amber{stroke:var(--fig-amber);stroke-width:2.2;fill:none}
     .e8te-amberd{stroke:var(--fig-amber);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8te-amberth{stroke:var(--fig-amber);stroke-width:1.2;fill:none}
     .e8te-famber{fill:var(--fig-amber);stroke:none}
-    .e8te-tamber{font-size:14px;fill:var(--fig-amber)}
+    .e8te-tamber{font-size:15px;fill:var(--fig-amber)}
     .e8te-violet{stroke:var(--fig-violet);stroke-width:2.2;fill:none}
     .e8te-violetd{stroke:var(--fig-violet);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8te-violetth{stroke:var(--fig-violet);stroke-width:1.2;fill:none}
     .e8te-fviolet{fill:var(--fig-violet);stroke:none}
-    .e8te-tviolet{font-size:14px;fill:var(--fig-violet)}
+    .e8te-tviolet{font-size:15px;fill:var(--fig-violet)}
     .e8te-teal{stroke:var(--fig-teal);stroke-width:2.2;fill:none}
     .e8te-teald{stroke:var(--fig-teal);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8te-tealth{stroke:var(--fig-teal);stroke-width:1.2;fill:none}
     .e8te-fteal{fill:var(--fig-teal);stroke:none}
-    .e8te-tteal{font-size:14px;fill:var(--fig-teal)}
+    .e8te-tteal{font-size:15px;fill:var(--fig-teal)}
     .e8te-accent{stroke:var(--fig-accent);stroke-width:2.2;fill:none}
     .e8te-accentd{stroke:var(--fig-accent);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8te-accentth{stroke:var(--fig-accent);stroke-width:1.2;fill:none}
     .e8te-faccent{fill:var(--fig-accent);stroke:none}
-    .e8te-taccent{font-size:14px;fill:var(--fig-accent)}
+    .e8te-taccent{font-size:15px;fill:var(--fig-accent)}
     .e8te-softblue{fill:var(--fig-soft-blue);stroke:none}
     .e8te-softred{fill:var(--fig-soft-red);stroke:none}
     .e8te-softgreen{fill:var(--fig-soft-green);stroke:none}
@@ -210,11 +210,11 @@
   <line x1="426.2" y1="322" x2="625.5" y2="322" class="e8te-inkth"/>
   <path d="M420.6 322 L427.1 319.3 L427.1 324.7 Z" class="e8te-fink"/>
   <path d="M631.1 322 L624.6 324.7 L624.6 319.3 Z" class="e8te-fink"/>
-  <text x="525.8" y="340" text-anchor="middle" class="e8te-t"><tspan font-style="italic">λ</tspan><tspan font-size="11" dy="4">g</tspan><tspan dy="-4">&#8203;</tspan> (관내 파장)</text>
+  <text x="525.8" y="340" text-anchor="middle" class="e8te-t"><tspan font-style="italic">λ</tspan><tspan font-size="12" dy="4">g</tspan><tspan dy="-4">&#8203;</tspan> (관내 파장)</text>
   <line x1="426.2" y1="166.8" x2="520.2" y2="166.8" class="e8te-inkth"/>
   <path d="M420.6 166.8 L427.1 164.1 L427.1 169.6 Z" class="e8te-fink"/>
   <path d="M525.8 166.8 L519.4 169.6 L519.4 164.1 Z" class="e8te-fink"/>
-  <text x="473.2" y="160.8" text-anchor="middle" class="e8te-t"><tspan font-style="italic">λ</tspan><tspan font-size="11" dy="4">g</tspan><tspan dy="-4">&#8203;</tspan>/2</text>
+  <text x="473.2" y="160.8" text-anchor="middle" class="e8te-t"><tspan font-style="italic">λ</tspan><tspan font-size="12" dy="4">g</tspan><tspan dy="-4">&#8203;</tspan>/2</text>
   <line x1="697.7" y1="295.2" x2="697.7" y2="183.6" class="e8te-inkth"/>
   <path d="M697.7 300 L695.3 294.5 L700 294.5 Z" class="e8te-fink"/>
   <path d="M697.7 178.8 L700 184.4 L695.3 184.4 Z" class="e8te-fink"/>
@@ -225,6 +225,6 @@
   <path d="M380 342 L382.3 347.5 L377.7 347.5 Z" class="e8te-fink"/>
   <text x="418" y="377" class="e8te-t"><tspan font-style="italic">z</tspan></text>
   <text x="376" y="338" class="e8te-t"><tspan font-style="italic">x</tspan></text>
-  <text x="440" y="364" class="e8te-s">파랑: <tspan font-weight="700">B</tspan> 장선(방향이 <tspan font-style="italic">λ</tspan><tspan font-size="11" dy="4">g</tspan><tspan dy="-4">&#8203;</tspan>/2 마다 바뀜)</text>
-  <text x="440" y="384" class="e8te-s">⊙·⊗: <tspan font-style="italic">E</tspan><tspan font-size="11" dy="4">y</tspan><tspan dy="-4">&#8203;</tspan> (크기 ∝ 세기), 한 순간의 모습</text>
+  <text x="440" y="364" class="e8te-s">파랑: <tspan font-weight="700">B</tspan> 장선(방향이 <tspan font-style="italic">λ</tspan><tspan font-size="12" dy="4">g</tspan><tspan dy="-4">&#8203;</tspan>/2 마다 바뀜)</text>
+  <text x="440" y="384" class="e8te-s">⊙·⊗: <tspan font-style="italic">E</tspan><tspan font-size="12" dy="4">y</tspan><tspan dy="-4">&#8203;</tspan> (크기 ∝ 세기)</text>
 </svg>

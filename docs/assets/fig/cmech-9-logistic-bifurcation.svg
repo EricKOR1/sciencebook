@@ -2,10 +2,10 @@
   <title id="t-cmech-9-logistic-bifurcation">그림 고전역학 9-14 로지스틱 사상의 갈래질 도표와 랴푸노프 지수</title>
   <desc id="d-cmech-9-logistic-bifurcation">위: r 간격 0.001마다 x₀ = 0.5에서 1000번 반복을 버리고 다음 300개의 xₙ을 찍었다(수치 계산). r = 3에서 주기 2, 3.449에서 주기 4, 3.544에서 주기 8로 갈라지고 3.5699에서 혼돈이 시작되며, r = 1 + √8 = 3.828에서 3-주기 창이 열린다. 아래: 같은 r에서 계산한 랴푸노프 지수 λ(r)(5000번 평균). 배가점에서 λ가 0에 닿고, 혼돈 영역에서 양수, r = 4에서 ln 2 = 0.693이다.</desc>
   <style>
-    .c9lb-t{font-size:15px;fill:var(--fig-ink)}
-    .c9lb-ts{font-size:14px;fill:var(--fig-ink)}
+    .c9lb-t{font-size:16px;fill:var(--fig-ink)}
+    .c9lb-ts{font-size:15px;fill:var(--fig-ink)}
     .c9lb-tb{font-size:16px;fill:var(--fig-ink);font-weight:600}
-    .c9lb-m{font-size:14px;fill:var(--fig-muted)}
+    .c9lb-m{font-size:15px;fill:var(--fig-muted)}
     .c9lb-it{font-style:italic}
     .c9lb-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
     .c9lb-f-ink{fill:var(--fig-ink)}

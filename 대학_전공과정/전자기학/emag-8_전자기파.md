@@ -960,10 +960,6 @@ $$
 
 <!-- fig:emag-8-te10-fields -->
 
-<!-- fig:emag-8-waveguide-dispersion -->
-
-<!-- sim:mj-waveguide-modes -->
-
 #### 예제 12 — X 대역 도파관
 
 표준 X 대역 도파관의 안쪽 치수는 $a = 22.86\ \mathrm{mm}$, $b = 10.16\ \mathrm{mm}$ 이다. (1) 낮은 쪽부터 차단 진동수 세 개를 구하고 단일 모드 대역을 쓰시오. (2) 10.0 GHz 신호의 관내 파장, 위상 속도, 군속도를 구하시오. (3) 이 도파관 5.0 m 를 지나는 신호의 지연 시간은?
@@ -974,6 +970,10 @@ $$
 (3) $t = 5.0/(0.755\times2.998\times10^8) = 22\ \mathrm{ns}$.
 
 **점검** $v_pv_g = c^2$ ✓. 실제 X 대역 도파관은 8.2~12.4 GHz 에서 쓴다. 차단 근처는 군속도가 작고 벽 손실이 커지며, $\mathrm{TE}_{20}$ 차단 근처는 둘째 모드가 섞이기 때문에 양쪽에 여유를 둔다.
+
+<!-- fig:emag-8-waveguide-dispersion -->
+
+<!-- sim:mj-waveguide-modes -->
 
 #### ✔ 바로 확인
 

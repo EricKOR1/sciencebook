@@ -1,63 +1,63 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" role="img" aria-labelledby="t-emag-8-plasma-dispersion d-emag-8-plasma-dispersion">
   <title id="t-emag-8-plasma-dispersion">그림 전자기학 8-9 플라스마의 분산 관계</title>
-  <desc id="d-emag-8-plasma-dispersion">곡선 ω = √(ωp² + c²k²)는 k = 0 에서 ω = ωp 이고 큰 k 에서 빛의 선 ω = ck 에 다가간다. ω &lt; ωp 에서는 전파하지 못하고 반사된다. ω = 2ωp 인 점에서 원점까지 그은 선의 기울기(위상 속도)는 1.155c, 접선의 기울기(군속도)는 0.866c 이다.</desc>
+  <desc id="d-emag-8-plasma-dispersion">곡선 ω = √(ωp² + c²k²)는 k = 0 에서 ω = ωp 이고 큰 k 에서 빛의 선 ω = ck 에 다가간다. ω &lt; ωp 에서는 전파하지 못하고 반사된다. ω = 2ωp 인 점에서 원점까지 그은 선의 기울기는 위상 속도(c 보다 큼), 접선의 기울기는 군속도(c 보다 작음)이고 둘의 곱은 c² 이다.</desc>
   <style>
     .e8pl-ax{stroke:var(--fig-ink);stroke-width:1.4;fill:none}
     .e8pl-grid{stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:3 4;fill:none}
-    .e8pl-t{font-size:14px;fill:var(--fig-ink)}
-    .e8pl-s{font-size:13px;fill:var(--fig-muted)}
-    .e8pl-b{font-size:14px;fill:var(--fig-ink);font-weight:700}
+    .e8pl-t{font-size:15px;fill:var(--fig-ink)}
+    .e8pl-s{font-size:15px;fill:var(--fig-muted)}
+    .e8pl-b{font-size:15px;fill:var(--fig-ink);font-weight:700}
     .e8pl-tk{stroke:var(--fig-ink);stroke-width:1.2}
     .e8pl-ink{stroke:var(--fig-ink);stroke-width:2.2;fill:none}
     .e8pl-inkd{stroke:var(--fig-ink);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8pl-inkth{stroke:var(--fig-ink);stroke-width:1.2;fill:none}
     .e8pl-fink{fill:var(--fig-ink);stroke:none}
-    .e8pl-tink{font-size:14px;fill:var(--fig-ink)}
+    .e8pl-tink{font-size:15px;fill:var(--fig-ink)}
     .e8pl-muted{stroke:var(--fig-muted);stroke-width:2.2;fill:none}
     .e8pl-mutedd{stroke:var(--fig-muted);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8pl-mutedth{stroke:var(--fig-muted);stroke-width:1.2;fill:none}
     .e8pl-fmuted{fill:var(--fig-muted);stroke:none}
-    .e8pl-tmuted{font-size:14px;fill:var(--fig-muted)}
+    .e8pl-tmuted{font-size:15px;fill:var(--fig-muted)}
     .e8pl-line{stroke:var(--fig-line);stroke-width:2.2;fill:none}
     .e8pl-lined{stroke:var(--fig-line);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8pl-lineth{stroke:var(--fig-line);stroke-width:1.2;fill:none}
     .e8pl-fline{fill:var(--fig-line);stroke:none}
-    .e8pl-tline{font-size:14px;fill:var(--fig-line)}
+    .e8pl-tline{font-size:15px;fill:var(--fig-line)}
     .e8pl-blue{stroke:var(--fig-blue);stroke-width:2.2;fill:none}
     .e8pl-blued{stroke:var(--fig-blue);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8pl-blueth{stroke:var(--fig-blue);stroke-width:1.2;fill:none}
     .e8pl-fblue{fill:var(--fig-blue);stroke:none}
-    .e8pl-tblue{font-size:14px;fill:var(--fig-blue)}
+    .e8pl-tblue{font-size:15px;fill:var(--fig-blue)}
     .e8pl-red{stroke:var(--fig-red);stroke-width:2.2;fill:none}
     .e8pl-redd{stroke:var(--fig-red);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8pl-redth{stroke:var(--fig-red);stroke-width:1.2;fill:none}
     .e8pl-fred{fill:var(--fig-red);stroke:none}
-    .e8pl-tred{font-size:14px;fill:var(--fig-red)}
+    .e8pl-tred{font-size:15px;fill:var(--fig-red)}
     .e8pl-green{stroke:var(--fig-green);stroke-width:2.2;fill:none}
     .e8pl-greend{stroke:var(--fig-green);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8pl-greenth{stroke:var(--fig-green);stroke-width:1.2;fill:none}
     .e8pl-fgreen{fill:var(--fig-green);stroke:none}
-    .e8pl-tgreen{font-size:14px;fill:var(--fig-green)}
+    .e8pl-tgreen{font-size:15px;fill:var(--fig-green)}
     .e8pl-amber{stroke:var(--fig-amber);stroke-width:2.2;fill:none}
     .e8pl-amberd{stroke:var(--fig-amber);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8pl-amberth{stroke:var(--fig-amber);stroke-width:1.2;fill:none}
     .e8pl-famber{fill:var(--fig-amber);stroke:none}
-    .e8pl-tamber{font-size:14px;fill:var(--fig-amber)}
+    .e8pl-tamber{font-size:15px;fill:var(--fig-amber)}
     .e8pl-violet{stroke:var(--fig-violet);stroke-width:2.2;fill:none}
     .e8pl-violetd{stroke:var(--fig-violet);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8pl-violetth{stroke:var(--fig-violet);stroke-width:1.2;fill:none}
     .e8pl-fviolet{fill:var(--fig-violet);stroke:none}
-    .e8pl-tviolet{font-size:14px;fill:var(--fig-violet)}
+    .e8pl-tviolet{font-size:15px;fill:var(--fig-violet)}
     .e8pl-teal{stroke:var(--fig-teal);stroke-width:2.2;fill:none}
     .e8pl-teald{stroke:var(--fig-teal);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8pl-tealth{stroke:var(--fig-teal);stroke-width:1.2;fill:none}
     .e8pl-fteal{fill:var(--fig-teal);stroke:none}
-    .e8pl-tteal{font-size:14px;fill:var(--fig-teal)}
+    .e8pl-tteal{font-size:15px;fill:var(--fig-teal)}
     .e8pl-accent{stroke:var(--fig-accent);stroke-width:2.2;fill:none}
     .e8pl-accentd{stroke:var(--fig-accent);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8pl-accentth{stroke:var(--fig-accent);stroke-width:1.2;fill:none}
     .e8pl-faccent{fill:var(--fig-accent);stroke:none}
-    .e8pl-taccent{font-size:14px;fill:var(--fig-accent)}
+    .e8pl-taccent{font-size:15px;fill:var(--fig-accent)}
     .e8pl-softblue{fill:var(--fig-soft-blue);stroke:none}
     .e8pl-softred{fill:var(--fig-soft-red);stroke:none}
     .e8pl-softgreen{fill:var(--fig-soft-green);stroke:none}
@@ -91,29 +91,29 @@
   <text x="82" y="144.5" text-anchor="end" class="e8pl-s">2</text>
   <line x1="85" y1="30" x2="90" y2="30" class="e8pl-tk"/>
   <text x="82" y="34.5" text-anchor="end" class="e8pl-s">3</text>
-  <text x="290" y="396" text-anchor="middle" class="e8pl-t"><tspan font-style="italic">ck</tspan>/<tspan font-style="italic">ω</tspan><tspan font-size="11" dy="4">p</tspan><tspan dy="-4">&#8203;</tspan></text>
-  <text x="46" y="195" text-anchor="middle" transform="rotate(-90 46 195)" class="e8pl-t">ω/<tspan font-style="italic">ω</tspan><tspan font-size="11" dy="4">p</tspan><tspan dy="-4">&#8203;</tspan></text>
+  <text x="290" y="396" text-anchor="middle" class="e8pl-t"><tspan font-style="italic">ck</tspan>/<tspan font-style="italic">ω</tspan><tspan font-size="12" dy="4">p</tspan><tspan dy="-4">&#8203;</tspan></text>
+  <text x="46" y="195" text-anchor="middle" transform="rotate(-90 46 195)" class="e8pl-t">ω/<tspan font-style="italic">ω</tspan><tspan font-size="12" dy="4">p</tspan><tspan dy="-4">&#8203;</tspan></text>
   <path d="M90 360 L490 30" class="e8pl-dash"/>
   <path d="M90 250 L105 249.3 L120.1 247.2 L135.1 243.9 L151.2 239 L168.2 232.5 L185.2 224.8 L203.3 215.7 L223.3 204.4 L245.4 191.1 L268.4 176.2 L294.5 158.6 L322.6 138.8 L353.7 116.2 L387.7 90.9 L466.9 30.1" class="e8pl-blue"/>
   <text x="290" y="310" text-anchor="middle" class="e8pl-t">전파 불가(반사)</text>
-  <text x="290" y="329" text-anchor="middle" class="e8pl-s">ω &lt; <tspan font-style="italic">ω</tspan><tspan font-size="11" dy="4">p</tspan><tspan dy="-4">&#8203;</tspan>: <tspan font-style="italic">k</tspan> 가 허수</text>
+  <text x="290" y="329" text-anchor="middle" class="e8pl-s">ω &lt; <tspan font-style="italic">ω</tspan><tspan font-size="12" dy="4">p</tspan><tspan dy="-4">&#8203;</tspan>: <tspan font-style="italic">k</tspan> 가 허수</text>
   <text x="430" y="122" class="e8pl-s">ω = <tspan font-style="italic">ck</tspan></text>
-  <text x="100.7" y="242" class="e8pl-tblue"><tspan font-style="italic">ω</tspan><tspan font-size="11" dy="4">p</tspan><tspan dy="-4">&#8203;</tspan></text>
+  <text x="100.7" y="242" class="e8pl-tblue"><tspan font-style="italic">ω</tspan><tspan font-size="12" dy="4">p</tspan><tspan dy="-4">&#8203;</tspan></text>
   <line x1="90" y1="360" x2="320.9" y2="140" class="e8pl-red"/>
   <line x1="220.9" y1="211.4" x2="394.3" y2="87.6" class="e8pl-green"/>
   <circle cx="320.9" cy="140" r="5" class="e8pl-pt"/>
-  <text x="330.9" y="158" class="e8pl-t">ω = 2<tspan font-style="italic">ω</tspan><tspan font-size="11" dy="4">p</tspan><tspan dy="-4">&#8203;</tspan></text>
-  <text x="520" y="70" class="e8pl-tblue">곡선 ω = √(<tspan font-style="italic">ω</tspan><tspan font-size="11" dy="4">p</tspan><tspan dy="-4">&#8203;</tspan>² + <tspan font-style="italic">c</tspan>²<tspan font-style="italic">k</tspan>²)</text>
+  <text x="330.9" y="158" class="e8pl-t">ω = 2<tspan font-style="italic">ω</tspan><tspan font-size="12" dy="4">p</tspan><tspan dy="-4">&#8203;</tspan></text>
+  <text x="520" y="70" class="e8pl-tblue">곡선 ω = √(<tspan font-style="italic">ω</tspan><tspan font-size="12" dy="4">p</tspan><tspan dy="-4">&#8203;</tspan>² + <tspan font-style="italic">c</tspan>²<tspan font-style="italic">k</tspan>²)</text>
   <line x1="520" y1="104" x2="550" y2="104" class="e8pl-red"/>
   <text x="558" y="109" class="e8pl-t">원점까지의 기울기</text>
-  <text x="558" y="129" class="e8pl-t">= 위상 속도 <tspan font-style="italic">v</tspan><tspan font-size="11" dy="4">p</tspan><tspan dy="-4">&#8203;</tspan> = ω/<tspan font-style="italic">k</tspan></text>
-  <text x="558" y="149" class="e8pl-tred">= 1.155<tspan font-style="italic">c</tspan> (&gt; <tspan font-style="italic">c</tspan>)</text>
+  <text x="558" y="129" class="e8pl-t">= 위상 속도 <tspan font-style="italic">v</tspan><tspan font-size="12" dy="4">p</tspan><tspan dy="-4">&#8203;</tspan> = ω/<tspan font-style="italic">k</tspan></text>
+  <text x="558" y="149" class="e8pl-tred">&gt; <tspan font-style="italic">c</tspan></text>
   <line x1="520" y1="184" x2="550" y2="184" class="e8pl-green"/>
   <text x="558" y="189" class="e8pl-t">접선의 기울기</text>
-  <text x="558" y="209" class="e8pl-t">= 군속도 <tspan font-style="italic">v</tspan><tspan font-size="11" dy="4">g</tspan><tspan dy="-4">&#8203;</tspan> = <tspan font-style="italic">d</tspan>ω/<tspan font-style="italic">dk</tspan></text>
-  <text x="558" y="229" class="e8pl-tgreen">= 0.866<tspan font-style="italic">c</tspan> (&lt; <tspan font-style="italic">c</tspan>)</text>
+  <text x="558" y="209" class="e8pl-t">= 군속도 <tspan font-style="italic">v</tspan><tspan font-size="12" dy="4">g</tspan><tspan dy="-4">&#8203;</tspan> = <tspan font-style="italic">d</tspan>ω/<tspan font-style="italic">dk</tspan></text>
+  <text x="558" y="229" class="e8pl-tgreen">&lt; <tspan font-style="italic">c</tspan></text>
   <line x1="520" y1="264" x2="550" y2="264" class="e8pl-dash"/>
   <text x="558" y="269" class="e8pl-t">빛의 선 ω = <tspan font-style="italic">ck</tspan></text>
-  <text x="558" y="289" class="e8pl-s">(기울기 <tspan font-style="italic">c</tspan>, 큰 <tspan font-style="italic">k</tspan> 에서 점근선)</text>
-  <text x="520" y="330" class="e8pl-t"><tspan font-style="italic">v</tspan><tspan font-size="11" dy="4">p</tspan><tspan dy="-4">&#8203;</tspan><tspan font-style="italic">v</tspan><tspan font-size="11" dy="4">g</tspan><tspan dy="-4">&#8203;</tspan> = <tspan font-style="italic">c</tspan>²</text>
+  <text x="558" y="289" class="e8pl-s">(큰 <tspan font-style="italic">k</tspan> 의 점근선)</text>
+  <text x="520" y="330" class="e8pl-t"><tspan font-style="italic">v</tspan><tspan font-size="12" dy="4">p</tspan><tspan dy="-4">&#8203;</tspan><tspan font-style="italic">v</tspan><tspan font-size="12" dy="4">g</tspan><tspan dy="-4">&#8203;</tspan> = <tspan font-style="italic">c</tspan>²</text>
 </svg>

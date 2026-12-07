@@ -4,60 +4,60 @@
   <style>
     .e8lz-ax{stroke:var(--fig-ink);stroke-width:1.4;fill:none}
     .e8lz-grid{stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:3 4;fill:none}
-    .e8lz-t{font-size:14px;fill:var(--fig-ink)}
-    .e8lz-s{font-size:13px;fill:var(--fig-muted)}
-    .e8lz-b{font-size:14px;fill:var(--fig-ink);font-weight:700}
+    .e8lz-t{font-size:15px;fill:var(--fig-ink)}
+    .e8lz-s{font-size:15px;fill:var(--fig-muted)}
+    .e8lz-b{font-size:15px;fill:var(--fig-ink);font-weight:700}
     .e8lz-tk{stroke:var(--fig-ink);stroke-width:1.2}
     .e8lz-ink{stroke:var(--fig-ink);stroke-width:2.2;fill:none}
     .e8lz-inkd{stroke:var(--fig-ink);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8lz-inkth{stroke:var(--fig-ink);stroke-width:1.2;fill:none}
     .e8lz-fink{fill:var(--fig-ink);stroke:none}
-    .e8lz-tink{font-size:14px;fill:var(--fig-ink)}
+    .e8lz-tink{font-size:15px;fill:var(--fig-ink)}
     .e8lz-muted{stroke:var(--fig-muted);stroke-width:2.2;fill:none}
     .e8lz-mutedd{stroke:var(--fig-muted);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8lz-mutedth{stroke:var(--fig-muted);stroke-width:1.2;fill:none}
     .e8lz-fmuted{fill:var(--fig-muted);stroke:none}
-    .e8lz-tmuted{font-size:14px;fill:var(--fig-muted)}
+    .e8lz-tmuted{font-size:15px;fill:var(--fig-muted)}
     .e8lz-line{stroke:var(--fig-line);stroke-width:2.2;fill:none}
     .e8lz-lined{stroke:var(--fig-line);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8lz-lineth{stroke:var(--fig-line);stroke-width:1.2;fill:none}
     .e8lz-fline{fill:var(--fig-line);stroke:none}
-    .e8lz-tline{font-size:14px;fill:var(--fig-line)}
+    .e8lz-tline{font-size:15px;fill:var(--fig-line)}
     .e8lz-blue{stroke:var(--fig-blue);stroke-width:2.2;fill:none}
     .e8lz-blued{stroke:var(--fig-blue);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8lz-blueth{stroke:var(--fig-blue);stroke-width:1.2;fill:none}
     .e8lz-fblue{fill:var(--fig-blue);stroke:none}
-    .e8lz-tblue{font-size:14px;fill:var(--fig-blue)}
+    .e8lz-tblue{font-size:15px;fill:var(--fig-blue)}
     .e8lz-red{stroke:var(--fig-red);stroke-width:2.2;fill:none}
     .e8lz-redd{stroke:var(--fig-red);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8lz-redth{stroke:var(--fig-red);stroke-width:1.2;fill:none}
     .e8lz-fred{fill:var(--fig-red);stroke:none}
-    .e8lz-tred{font-size:14px;fill:var(--fig-red)}
+    .e8lz-tred{font-size:15px;fill:var(--fig-red)}
     .e8lz-green{stroke:var(--fig-green);stroke-width:2.2;fill:none}
     .e8lz-greend{stroke:var(--fig-green);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8lz-greenth{stroke:var(--fig-green);stroke-width:1.2;fill:none}
     .e8lz-fgreen{fill:var(--fig-green);stroke:none}
-    .e8lz-tgreen{font-size:14px;fill:var(--fig-green)}
+    .e8lz-tgreen{font-size:15px;fill:var(--fig-green)}
     .e8lz-amber{stroke:var(--fig-amber);stroke-width:2.2;fill:none}
     .e8lz-amberd{stroke:var(--fig-amber);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8lz-amberth{stroke:var(--fig-amber);stroke-width:1.2;fill:none}
     .e8lz-famber{fill:var(--fig-amber);stroke:none}
-    .e8lz-tamber{font-size:14px;fill:var(--fig-amber)}
+    .e8lz-tamber{font-size:15px;fill:var(--fig-amber)}
     .e8lz-violet{stroke:var(--fig-violet);stroke-width:2.2;fill:none}
     .e8lz-violetd{stroke:var(--fig-violet);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8lz-violetth{stroke:var(--fig-violet);stroke-width:1.2;fill:none}
     .e8lz-fviolet{fill:var(--fig-violet);stroke:none}
-    .e8lz-tviolet{font-size:14px;fill:var(--fig-violet)}
+    .e8lz-tviolet{font-size:15px;fill:var(--fig-violet)}
     .e8lz-teal{stroke:var(--fig-teal);stroke-width:2.2;fill:none}
     .e8lz-teald{stroke:var(--fig-teal);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8lz-tealth{stroke:var(--fig-teal);stroke-width:1.2;fill:none}
     .e8lz-fteal{fill:var(--fig-teal);stroke:none}
-    .e8lz-tteal{font-size:14px;fill:var(--fig-teal)}
+    .e8lz-tteal{font-size:15px;fill:var(--fig-teal)}
     .e8lz-accent{stroke:var(--fig-accent);stroke-width:2.2;fill:none}
     .e8lz-accentd{stroke:var(--fig-accent);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8lz-accentth{stroke:var(--fig-accent);stroke-width:1.2;fill:none}
     .e8lz-faccent{fill:var(--fig-accent);stroke:none}
-    .e8lz-taccent{font-size:14px;fill:var(--fig-accent)}
+    .e8lz-taccent{font-size:15px;fill:var(--fig-accent)}
     .e8lz-softblue{fill:var(--fig-soft-blue);stroke:none}
     .e8lz-softred{fill:var(--fig-soft-red);stroke:none}
     .e8lz-softgreen{fill:var(--fig-soft-green);stroke:none}
@@ -93,7 +93,7 @@
   <text x="82" y="137.4" text-anchor="end" class="e8lz-s">0.5</text>
   <line x1="85" y1="47.1" x2="90" y2="47.1" class="e8lz-tk"/>
   <text x="82" y="51.6" text-anchor="end" class="e8lz-s">1.0</text>
-  <text x="385" y="366" text-anchor="middle" class="e8lz-t">ω/<tspan font-style="italic">ω</tspan><tspan font-size="11" dy="4">0</tspan><tspan dy="-4">&#8203;</tspan></text>
+  <text x="385" y="366" text-anchor="middle" class="e8lz-t">ω/<tspan font-style="italic">ω</tspan><tspan font-size="12" dy="4">0</tspan><tspan dy="-4">&#8203;</tspan></text>
   <text x="46" y="180" text-anchor="middle" transform="rotate(-90 46 180)" class="e8lz-t">상대 크기 (κ 의 봉우리 = 1)</text>
   <line x1="90" y1="218.6" x2="680" y2="218.6" class="e8lz-inkth"/>
   <path d="M90 209.1 L129.3 207.8 L163.5 206.3 L193.1 204.6 L218.8 202.6 L241.3 200.3 L260.7 197.6 L269.5 196.1 L277.7 194.5 L285.4 192.8 L292.5 191 L298.8 189.2 L304.7 187.2 L310.2 185.1 L315.5 182.9 L320.4 180.5 L325 177.9 L329.5 175.1 L333.6 172.2 L337.4 169.1 L341.1 165.9 L344.7 162.3 L348.1 158.6 L353.4 151.9 L362.8 138.6 L366 134.6 L367.4 133.2 L368.7 132.4 L369.9 132 L370.9 132.1 L372.1 132.8 L373.2 134.2 L374.2 136.2 L375.3 139.1 L376.2 142.7 L377.2 147.2 L379 158.6 L380.5 170.5 L382.1 185.5 L388.5 257.3 L390.2 272.4 L391.9 284.2 L393.6 292.7 L394.5 296.1 L395.5 298.8 L396.4 300.9 L397.4 302.2 L398.4 303.1 L399.6 303.4 L400.7 303.2 L401.9 302.6 L403.2 301.5 L404.8 299.8 L407.3 296.4 L416.8 283.1 L420.2 278.8 L423.6 274.8 L429.5 268.9 L435.8 263.6 L440 260.6 L444.4 257.8 L449.1 255.2 L454 252.7 L459.3 250.5 L464.9 248.3 L470.8 246.3 L477.2 244.5 L484.3 242.6 L492 240.9 L500.2 239.3 L509 237.8 L528.5 235.2 L550.9 232.9 L576.7 230.9 L606.4 229.1 L640.6 227.6 L680 226.3" class="e8lz-red"/>
@@ -109,7 +109,7 @@
   <text x="208" y="108" text-anchor="middle" class="e8lz-s">(ω 가 커지면 <tspan font-style="italic">n</tspan> 증가)</text>
   <text x="562" y="90" text-anchor="middle" class="e8lz-t">정상 분산</text>
   <text x="562" y="108" text-anchor="middle" class="e8lz-s">(<tspan font-style="italic">n</tspan> &lt; 1 쪽에서 1 로 접근)</text>
-  <text x="104.8" y="304.3" class="e8lz-s">Γ = 0.02<tspan font-style="italic">ω</tspan><tspan font-size="11" dy="4">0</tspan><tspan dy="-4">&#8203;</tspan>, 묽은 기체 근사</text>
+  <text x="104.8" y="304.3" class="e8lz-s">Γ = 0.02<tspan font-style="italic">ω</tspan><tspan font-size="12" dy="4">0</tspan><tspan dy="-4">&#8203;</tspan>, 묽은 기체 근사</text>
   <line x1="584.1" y1="273.4" x2="614.1" y2="273.4" class="e8lz-red"/>
   <text x="622.1" y="278.4" class="e8lz-t"><tspan font-style="italic">n</tspan> − 1</text>
   <line x1="584.1" y1="295.4" x2="614.1" y2="295.4" class="e8lz-blued"/>

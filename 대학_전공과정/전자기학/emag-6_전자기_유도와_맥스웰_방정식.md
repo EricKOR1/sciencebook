@@ -921,8 +921,6 @@ $L = 0.50\ \mathrm{H}$ 인 전자석에 $I_0 = 2.0\ \mathrm{A}$ 가 흐른다. �
 
 에너지는 축전기의 전기 에너지 $Q^2/2C$ 와 인덕터의 자기 에너지 $LI^2/2$ 사이를 오가며 저항에서 줄어든다. **품질 인자** $Q_\mathrm{f} = \omega_0L/R$(전하 $Q$ 와 섞이지 않게 아래 첨자를 붙인다)는 한 라디안 진동하는 동안 잃는 에너지 비율의 역수로, 약감쇠일 때 한 주기에 에너지가 $e^{-2\pi/Q_\mathrm{f}}$ 배 정도로 준다. 같은 방정식이 고전역학 「진동」의 감쇠 진동자에 그대로 대응한다($L \leftrightarrow m$, $R \leftrightarrow b$, $1/C \leftrightarrow k$).
 
-<!-- fig:emag-6-rlc-discharge -->
-
 #### 예제 15 — RLC 회로의 방전
 
 $L = 10\ \mathrm{mH}$, $C = 1.0\ \mu\mathrm{F}$, $R = 20\ \Omega$ 이 직렬로 연결된 회로에서 $10\ \mathrm{V}$ 로 충전된 축전기를 $t = 0$ 에 방전시킨다. (1) $\omega_0$, $\gamma$, $\omega_\mathrm{d}$, $Q_\mathrm{f}$ 를 구하라. (2) 한 주기 뒤 축전기 전압의 최댓값과 남은 에너지 비율은? (3) 임계 감쇠가 되는 저항은?
@@ -932,6 +930,8 @@ $L = 10\ \mathrm{mH}$, $C = 1.0\ \mu\mathrm{F}$, $R = 20\ \Omega$ 이 직렬로 
 (2) $T = 2\pi/\omega_\mathrm{d} = 0.631\ \mathrm{ms}$. 진폭은 $e^{-\gamma T} = 0.53$ 배이므로 약 $5.3\ \mathrm{V}$, 에너지는 $e^{-2\gamma T} = 0.28$ 배. ($\gamma = 0.10\,\omega_0$ 이므로 STEP 2 예제 0″과 같은 수치이다.)
 (3) $R_\mathrm{c} = 2\sqrt{L/C} = 2\sqrt{10^4} = 200\ \Omega$.
 - 점검: $Q_\mathrm{f} = 5$ 이면 $e^{-2\pi/5} = 0.28$ 로 (2)와 맞는다.
+
+<!-- fig:emag-6-rlc-discharge -->
 
 #### ✔ 바로 확인
 

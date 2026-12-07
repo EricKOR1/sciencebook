@@ -2,10 +2,10 @@
   <title id="t-cmech-9-driven-theta-t">그림 고전역학 9-10 구동 감쇠 진자의 θ(t): 주기 1, 2, 4와 혼돈</title>
   <desc id="d-cmech-9-driven-theta-t">θ̈ + 0.4θ̇ + sin θ = F cos(0.75t)를 θ(0) = 0, θ̇(0) = 0에서 출발해 수치 적분하고 t = 8000 ~ 8250 구간만 그렸다(세로축은 2π로 접지 않은 θ, rad). 세로 점선은 구동 주기 T = 2π/0.75 = 8.38 간격이다. 위에서부터 F = 0.90(주기 1), 1.12(주기 2, 2T마다 되풀이), 1.130(주기 4, 4T마다 되풀이), 1.14(혼돈, 되풀이되지 않음).</desc>
   <style>
-    .c9tt-t{font-size:15px;fill:var(--fig-ink)}
-    .c9tt-ts{font-size:14px;fill:var(--fig-ink)}
+    .c9tt-t{font-size:16px;fill:var(--fig-ink)}
+    .c9tt-ts{font-size:15px;fill:var(--fig-ink)}
     .c9tt-tb{font-size:16px;fill:var(--fig-ink);font-weight:600}
-    .c9tt-m{font-size:14px;fill:var(--fig-muted)}
+    .c9tt-m{font-size:15px;fill:var(--fig-muted)}
     .c9tt-it{font-style:italic}
     .c9tt-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
     .c9tt-f-ink{fill:var(--fig-ink)}

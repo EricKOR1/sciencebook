@@ -2,10 +2,10 @@
   <title id="t-cmech-9-damped-pendulum-portrait">그림 고전역학 9-8 감쇠 진자의 위상 초상과 끌림 영역</title>
   <desc id="d-cmech-9-damped-pendulum-portrait">감쇠 진자 θ̈ + 0.5θ̇ + 9.8 sin θ = 0(수치 적분). 가로축 θ(−3π ~ 3π), 세로축 θ̇(−10 ~ 10 rad/s). 검은 점 θ = 0, ±2π는 안정 나선점이고 파란 궤적들이 그리로 감겨 든다. 흰 점 θ = ±π(그리고 가장자리의 ±3π)는 안장점이며, 빨간 굵은 선은 안장점에 정확히 들어가는 안정 다양체이다. 연한 파랑으로 칠한 띠가 θ = 0의 끌림 영역(여기서 출발하면 θ = 0에 멈춘다)이다.</desc>
   <style>
-    .c9dp-t{font-size:15px;fill:var(--fig-ink)}
-    .c9dp-ts{font-size:14px;fill:var(--fig-ink)}
+    .c9dp-t{font-size:16px;fill:var(--fig-ink)}
+    .c9dp-ts{font-size:15px;fill:var(--fig-ink)}
     .c9dp-tb{font-size:16px;fill:var(--fig-ink);font-weight:600}
-    .c9dp-m{font-size:14px;fill:var(--fig-muted)}
+    .c9dp-m{font-size:15px;fill:var(--fig-muted)}
     .c9dp-it{font-style:italic}
     .c9dp-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
     .c9dp-f-ink{fill:var(--fig-ink)}

@@ -4,60 +4,60 @@
   <style>
     .e8qf-ax{stroke:var(--fig-ink);stroke-width:1.4;fill:none}
     .e8qf-grid{stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:3 4;fill:none}
-    .e8qf-t{font-size:14px;fill:var(--fig-ink)}
-    .e8qf-s{font-size:13px;fill:var(--fig-muted)}
-    .e8qf-b{font-size:14px;fill:var(--fig-ink);font-weight:700}
+    .e8qf-t{font-size:15px;fill:var(--fig-ink)}
+    .e8qf-s{font-size:15px;fill:var(--fig-muted)}
+    .e8qf-b{font-size:15px;fill:var(--fig-ink);font-weight:700}
     .e8qf-tk{stroke:var(--fig-ink);stroke-width:1.2}
     .e8qf-ink{stroke:var(--fig-ink);stroke-width:2.2;fill:none}
     .e8qf-inkd{stroke:var(--fig-ink);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8qf-inkth{stroke:var(--fig-ink);stroke-width:1.2;fill:none}
     .e8qf-fink{fill:var(--fig-ink);stroke:none}
-    .e8qf-tink{font-size:14px;fill:var(--fig-ink)}
+    .e8qf-tink{font-size:15px;fill:var(--fig-ink)}
     .e8qf-muted{stroke:var(--fig-muted);stroke-width:2.2;fill:none}
     .e8qf-mutedd{stroke:var(--fig-muted);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8qf-mutedth{stroke:var(--fig-muted);stroke-width:1.2;fill:none}
     .e8qf-fmuted{fill:var(--fig-muted);stroke:none}
-    .e8qf-tmuted{font-size:14px;fill:var(--fig-muted)}
+    .e8qf-tmuted{font-size:15px;fill:var(--fig-muted)}
     .e8qf-line{stroke:var(--fig-line);stroke-width:2.2;fill:none}
     .e8qf-lined{stroke:var(--fig-line);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8qf-lineth{stroke:var(--fig-line);stroke-width:1.2;fill:none}
     .e8qf-fline{fill:var(--fig-line);stroke:none}
-    .e8qf-tline{font-size:14px;fill:var(--fig-line)}
+    .e8qf-tline{font-size:15px;fill:var(--fig-line)}
     .e8qf-blue{stroke:var(--fig-blue);stroke-width:2.2;fill:none}
     .e8qf-blued{stroke:var(--fig-blue);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8qf-blueth{stroke:var(--fig-blue);stroke-width:1.2;fill:none}
     .e8qf-fblue{fill:var(--fig-blue);stroke:none}
-    .e8qf-tblue{font-size:14px;fill:var(--fig-blue)}
+    .e8qf-tblue{font-size:15px;fill:var(--fig-blue)}
     .e8qf-red{stroke:var(--fig-red);stroke-width:2.2;fill:none}
     .e8qf-redd{stroke:var(--fig-red);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8qf-redth{stroke:var(--fig-red);stroke-width:1.2;fill:none}
     .e8qf-fred{fill:var(--fig-red);stroke:none}
-    .e8qf-tred{font-size:14px;fill:var(--fig-red)}
+    .e8qf-tred{font-size:15px;fill:var(--fig-red)}
     .e8qf-green{stroke:var(--fig-green);stroke-width:2.2;fill:none}
     .e8qf-greend{stroke:var(--fig-green);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8qf-greenth{stroke:var(--fig-green);stroke-width:1.2;fill:none}
     .e8qf-fgreen{fill:var(--fig-green);stroke:none}
-    .e8qf-tgreen{font-size:14px;fill:var(--fig-green)}
+    .e8qf-tgreen{font-size:15px;fill:var(--fig-green)}
     .e8qf-amber{stroke:var(--fig-amber);stroke-width:2.2;fill:none}
     .e8qf-amberd{stroke:var(--fig-amber);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8qf-amberth{stroke:var(--fig-amber);stroke-width:1.2;fill:none}
     .e8qf-famber{fill:var(--fig-amber);stroke:none}
-    .e8qf-tamber{font-size:14px;fill:var(--fig-amber)}
+    .e8qf-tamber{font-size:15px;fill:var(--fig-amber)}
     .e8qf-violet{stroke:var(--fig-violet);stroke-width:2.2;fill:none}
     .e8qf-violetd{stroke:var(--fig-violet);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8qf-violetth{stroke:var(--fig-violet);stroke-width:1.2;fill:none}
     .e8qf-fviolet{fill:var(--fig-violet);stroke:none}
-    .e8qf-tviolet{font-size:14px;fill:var(--fig-violet)}
+    .e8qf-tviolet{font-size:15px;fill:var(--fig-violet)}
     .e8qf-teal{stroke:var(--fig-teal);stroke-width:2.2;fill:none}
     .e8qf-teald{stroke:var(--fig-teal);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8qf-tealth{stroke:var(--fig-teal);stroke-width:1.2;fill:none}
     .e8qf-fteal{fill:var(--fig-teal);stroke:none}
-    .e8qf-tteal{font-size:14px;fill:var(--fig-teal)}
+    .e8qf-tteal{font-size:15px;fill:var(--fig-teal)}
     .e8qf-accent{stroke:var(--fig-accent);stroke-width:2.2;fill:none}
     .e8qf-accentd{stroke:var(--fig-accent);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8qf-accentth{stroke:var(--fig-accent);stroke-width:1.2;fill:none}
     .e8qf-faccent{fill:var(--fig-accent);stroke:none}
-    .e8qf-taccent{font-size:14px;fill:var(--fig-accent)}
+    .e8qf-taccent{font-size:15px;fill:var(--fig-accent)}
     .e8qf-softblue{fill:var(--fig-soft-blue);stroke:none}
     .e8qf-softred{fill:var(--fig-soft-red);stroke:none}
     .e8qf-softgreen{fill:var(--fig-soft-green);stroke:none}

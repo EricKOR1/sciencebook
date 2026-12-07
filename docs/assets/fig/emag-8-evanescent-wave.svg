@@ -1,63 +1,63 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 600" role="img" aria-labelledby="t-emag-8-evanescent-wave d-emag-8-evanescent-wave">
   <title id="t-emag-8-evanescent-wave">그림 전자기학 8-5 전반사와 에바네센트파</title>
-  <desc id="d-emag-8-evanescent-wave">유리(n1 = 1.50)에서 공기로 45°(임계각 41.8°보다 큼)로 입사한 빛은 모두 반사되지만, 공기 쪽에는 경계를 따라 진행하며 경계에서 멀어질수록 e^(−κz) 로 옅어지는 장이 있다. 진폭이 1/e 가 되는 깊이는 1/κ = 0.45λ0 이다. 아래는 둘째 유리를 간격 d 로 가까이 댄 좌절된 전반사 배치이다.</desc>
+  <desc id="d-emag-8-evanescent-wave">유리(n1 = 1.50)에서 공기로 임계각보다 큰 45°로 입사한 빛은 모두 반사되지만, 공기 쪽에는 경계를 따라 진행하며 경계에서 멀어질수록 e^(−κz) 로 옅어지는 장이 있다. 진폭이 1/e 가 되는 깊이가 침투 깊이 1/κ 이다(진공 파장 λ0 의 축척 막대와 비교). 아래는 둘째 유리를 간격 d 로 가까이 댄 좌절된 전반사 배치이다.</desc>
   <style>
     .e8ev-ax{stroke:var(--fig-ink);stroke-width:1.4;fill:none}
     .e8ev-grid{stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:3 4;fill:none}
-    .e8ev-t{font-size:14px;fill:var(--fig-ink)}
-    .e8ev-s{font-size:13px;fill:var(--fig-muted)}
-    .e8ev-b{font-size:14px;fill:var(--fig-ink);font-weight:700}
+    .e8ev-t{font-size:15px;fill:var(--fig-ink)}
+    .e8ev-s{font-size:15px;fill:var(--fig-muted)}
+    .e8ev-b{font-size:15px;fill:var(--fig-ink);font-weight:700}
     .e8ev-tk{stroke:var(--fig-ink);stroke-width:1.2}
     .e8ev-ink{stroke:var(--fig-ink);stroke-width:2.2;fill:none}
     .e8ev-inkd{stroke:var(--fig-ink);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8ev-inkth{stroke:var(--fig-ink);stroke-width:1.2;fill:none}
     .e8ev-fink{fill:var(--fig-ink);stroke:none}
-    .e8ev-tink{font-size:14px;fill:var(--fig-ink)}
+    .e8ev-tink{font-size:15px;fill:var(--fig-ink)}
     .e8ev-muted{stroke:var(--fig-muted);stroke-width:2.2;fill:none}
     .e8ev-mutedd{stroke:var(--fig-muted);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8ev-mutedth{stroke:var(--fig-muted);stroke-width:1.2;fill:none}
     .e8ev-fmuted{fill:var(--fig-muted);stroke:none}
-    .e8ev-tmuted{font-size:14px;fill:var(--fig-muted)}
+    .e8ev-tmuted{font-size:15px;fill:var(--fig-muted)}
     .e8ev-line{stroke:var(--fig-line);stroke-width:2.2;fill:none}
     .e8ev-lined{stroke:var(--fig-line);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8ev-lineth{stroke:var(--fig-line);stroke-width:1.2;fill:none}
     .e8ev-fline{fill:var(--fig-line);stroke:none}
-    .e8ev-tline{font-size:14px;fill:var(--fig-line)}
+    .e8ev-tline{font-size:15px;fill:var(--fig-line)}
     .e8ev-blue{stroke:var(--fig-blue);stroke-width:2.2;fill:none}
     .e8ev-blued{stroke:var(--fig-blue);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8ev-blueth{stroke:var(--fig-blue);stroke-width:1.2;fill:none}
     .e8ev-fblue{fill:var(--fig-blue);stroke:none}
-    .e8ev-tblue{font-size:14px;fill:var(--fig-blue)}
+    .e8ev-tblue{font-size:15px;fill:var(--fig-blue)}
     .e8ev-red{stroke:var(--fig-red);stroke-width:2.2;fill:none}
     .e8ev-redd{stroke:var(--fig-red);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8ev-redth{stroke:var(--fig-red);stroke-width:1.2;fill:none}
     .e8ev-fred{fill:var(--fig-red);stroke:none}
-    .e8ev-tred{font-size:14px;fill:var(--fig-red)}
+    .e8ev-tred{font-size:15px;fill:var(--fig-red)}
     .e8ev-green{stroke:var(--fig-green);stroke-width:2.2;fill:none}
     .e8ev-greend{stroke:var(--fig-green);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8ev-greenth{stroke:var(--fig-green);stroke-width:1.2;fill:none}
     .e8ev-fgreen{fill:var(--fig-green);stroke:none}
-    .e8ev-tgreen{font-size:14px;fill:var(--fig-green)}
+    .e8ev-tgreen{font-size:15px;fill:var(--fig-green)}
     .e8ev-amber{stroke:var(--fig-amber);stroke-width:2.2;fill:none}
     .e8ev-amberd{stroke:var(--fig-amber);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8ev-amberth{stroke:var(--fig-amber);stroke-width:1.2;fill:none}
     .e8ev-famber{fill:var(--fig-amber);stroke:none}
-    .e8ev-tamber{font-size:14px;fill:var(--fig-amber)}
+    .e8ev-tamber{font-size:15px;fill:var(--fig-amber)}
     .e8ev-violet{stroke:var(--fig-violet);stroke-width:2.2;fill:none}
     .e8ev-violetd{stroke:var(--fig-violet);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8ev-violetth{stroke:var(--fig-violet);stroke-width:1.2;fill:none}
     .e8ev-fviolet{fill:var(--fig-violet);stroke:none}
-    .e8ev-tviolet{font-size:14px;fill:var(--fig-violet)}
+    .e8ev-tviolet{font-size:15px;fill:var(--fig-violet)}
     .e8ev-teal{stroke:var(--fig-teal);stroke-width:2.2;fill:none}
     .e8ev-teald{stroke:var(--fig-teal);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8ev-tealth{stroke:var(--fig-teal);stroke-width:1.2;fill:none}
     .e8ev-fteal{fill:var(--fig-teal);stroke:none}
-    .e8ev-tteal{font-size:14px;fill:var(--fig-teal)}
+    .e8ev-tteal{font-size:15px;fill:var(--fig-teal)}
     .e8ev-accent{stroke:var(--fig-accent);stroke-width:2.2;fill:none}
     .e8ev-accentd{stroke:var(--fig-accent);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8ev-accentth{stroke:var(--fig-accent);stroke-width:1.2;fill:none}
     .e8ev-faccent{fill:var(--fig-accent);stroke:none}
-    .e8ev-taccent{font-size:14px;fill:var(--fig-accent)}
+    .e8ev-taccent{font-size:15px;fill:var(--fig-accent)}
     .e8ev-softblue{fill:var(--fig-soft-blue);stroke:none}
     .e8ev-softred{fill:var(--fig-soft-red);stroke:none}
     .e8ev-softgreen{fill:var(--fig-soft-green);stroke:none}
@@ -93,11 +93,11 @@
   <path d="M323.7 96.3 L318.9 108.3 L311.7 101.1 Z" class="e8ev-famber"/>
   <line x1="200" y1="50" x2="200" y2="383.4" class="e8ev-dash"/>
   <line x1="114.7" y1="124.6" x2="200" y2="220" class="e8ev-violetd"/>
-  <text x="194" y="116" text-anchor="end" class="e8ev-tviolet"><tspan font-style="italic">θ</tspan><tspan font-size="11" dy="4">c</tspan><tspan dy="-4">&#8203;</tspan> = 41.8°</text>
+  <text x="194" y="116" text-anchor="end" class="e8ev-tviolet">임계각 <tspan font-style="italic">θ</tspan><tspan font-size="12" dy="4">c</tspan><tspan dy="-4">&#8203;</tspan></text>
   <path d="M159 179 L162.5 175.8 L167.5 172 L172.8 168.8 L177.1 166.7 L183 164.6 L187.5 163.4 L193.7 162.3 L200 162" class="e8ev-inkth"/>
-  <text x="170" y="154" text-anchor="middle" class="e8ev-t"><tspan font-style="italic">θ</tspan><tspan font-size="11" dy="4">I</tspan><tspan dy="-4">&#8203;</tspan> = 45°</text>
-  <text x="462" y="62" text-anchor="end" class="e8ev-t">유리 <tspan font-style="italic">n</tspan><tspan font-size="11" dy="4">1</tspan><tspan dy="-4">&#8203;</tspan> = 1.50</text>
-  <text x="462" y="373.4" text-anchor="end" class="e8ev-t">공기 <tspan font-style="italic">n</tspan><tspan font-size="11" dy="4">2</tspan><tspan dy="-4">&#8203;</tspan> = 1.00</text>
+  <text x="170" y="154" text-anchor="middle" class="e8ev-t"><tspan font-style="italic">θ</tspan><tspan font-size="12" dy="4">I</tspan><tspan dy="-4">&#8203;</tspan> = 45°</text>
+  <text x="462" y="62" text-anchor="end" class="e8ev-t">유리 <tspan font-style="italic">n</tspan><tspan font-size="12" dy="4">1</tspan><tspan dy="-4">&#8203;</tspan> = 1.50</text>
+  <text x="462" y="373.4" text-anchor="end" class="e8ev-t">공기 <tspan font-style="italic">n</tspan><tspan font-size="12" dy="4">2</tspan><tspan dy="-4">&#8203;</tspan> = 1.00</text>
   <text x="70.3" y="114.3" text-anchor="end" class="e8ev-s">입사</text>
   <text x="325.7" y="88.3" text-anchor="middle" class="e8ev-s">반사 (|<tspan font-style="italic">r</tspan>| = 1)</text>
   <line x1="70" y1="405.4" x2="192.8" y2="405.4" class="e8ev-ink"/>
@@ -113,13 +113,13 @@
   <line x1="625" y1="216" x2="625" y2="224" class="e8ev-tk"/>
   <line x1="430" y1="269.5" x2="599.1" y2="269.5" class="e8ev-dash"/>
   <circle cx="549.1" cy="269.5" r="4" class="e8ev-fred"/>
-  <text x="603.1" y="263.5" class="e8ev-t">1/κ = 0.45<tspan font-style="italic">λ</tspan><tspan font-size="11" dy="4">0</tspan><tspan dy="-4">&#8203;</tspan></text>
+  <text x="603.1" y="263.5" class="e8ev-t"><tspan font-style="italic">z</tspan> = 1/κ</text>
   <text x="603.1" y="283.5" class="e8ev-s">(진폭 1/<tspan font-style="italic">e</tspan>)</text>
   <text x="539" y="359.4" class="e8ev-tred">∝ <tspan font-style="italic">e</tspan><tspan font-size="11" dy="-6">−κ<tspan font-style="italic">z</tspan></tspan></text>
   <line x1="525" y1="120" x2="635" y2="120" class="e8ev-ink"/>
   <line x1="525" y1="114" x2="525" y2="126" class="e8ev-ink"/>
   <line x1="635" y1="114" x2="635" y2="126" class="e8ev-ink"/>
-  <text x="580" y="110" text-anchor="middle" class="e8ev-s">축척: <tspan font-style="italic">λ</tspan><tspan font-size="11" dy="4">0</tspan><tspan dy="-4">&#8203;</tspan></text>
+  <text x="580" y="110" text-anchor="middle" class="e8ev-s">축척: <tspan font-style="italic">λ</tspan><tspan font-size="12" dy="4">0</tspan><tspan dy="-4">&#8203;</tspan></text>
   <text x="580" y="144" text-anchor="middle" class="e8ev-s">(진공 파장)</text>
   <text x="30" y="464" class="e8ev-b">좌절된 전반사: 간격 <tspan font-style="italic">d</tspan> 가 1/κ 정도이면 둘째 유리로 일부가 건너간다</text>
   <rect x="30" y="472" width="440" height="52" class="e8ev-softteal"/>

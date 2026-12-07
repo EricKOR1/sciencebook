@@ -4,60 +4,60 @@
   <style>
     .e8pw-ax{stroke:var(--fig-ink);stroke-width:1.4;fill:none}
     .e8pw-grid{stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:3 4;fill:none}
-    .e8pw-t{font-size:14px;fill:var(--fig-ink)}
-    .e8pw-s{font-size:13px;fill:var(--fig-muted)}
-    .e8pw-b{font-size:14px;fill:var(--fig-ink);font-weight:700}
+    .e8pw-t{font-size:15px;fill:var(--fig-ink)}
+    .e8pw-s{font-size:15px;fill:var(--fig-muted)}
+    .e8pw-b{font-size:15px;fill:var(--fig-ink);font-weight:700}
     .e8pw-tk{stroke:var(--fig-ink);stroke-width:1.2}
     .e8pw-ink{stroke:var(--fig-ink);stroke-width:2.2;fill:none}
     .e8pw-inkd{stroke:var(--fig-ink);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8pw-inkth{stroke:var(--fig-ink);stroke-width:1.2;fill:none}
     .e8pw-fink{fill:var(--fig-ink);stroke:none}
-    .e8pw-tink{font-size:14px;fill:var(--fig-ink)}
+    .e8pw-tink{font-size:15px;fill:var(--fig-ink)}
     .e8pw-muted{stroke:var(--fig-muted);stroke-width:2.2;fill:none}
     .e8pw-mutedd{stroke:var(--fig-muted);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8pw-mutedth{stroke:var(--fig-muted);stroke-width:1.2;fill:none}
     .e8pw-fmuted{fill:var(--fig-muted);stroke:none}
-    .e8pw-tmuted{font-size:14px;fill:var(--fig-muted)}
+    .e8pw-tmuted{font-size:15px;fill:var(--fig-muted)}
     .e8pw-line{stroke:var(--fig-line);stroke-width:2.2;fill:none}
     .e8pw-lined{stroke:var(--fig-line);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8pw-lineth{stroke:var(--fig-line);stroke-width:1.2;fill:none}
     .e8pw-fline{fill:var(--fig-line);stroke:none}
-    .e8pw-tline{font-size:14px;fill:var(--fig-line)}
+    .e8pw-tline{font-size:15px;fill:var(--fig-line)}
     .e8pw-blue{stroke:var(--fig-blue);stroke-width:2.2;fill:none}
     .e8pw-blued{stroke:var(--fig-blue);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8pw-blueth{stroke:var(--fig-blue);stroke-width:1.2;fill:none}
     .e8pw-fblue{fill:var(--fig-blue);stroke:none}
-    .e8pw-tblue{font-size:14px;fill:var(--fig-blue)}
+    .e8pw-tblue{font-size:15px;fill:var(--fig-blue)}
     .e8pw-red{stroke:var(--fig-red);stroke-width:2.2;fill:none}
     .e8pw-redd{stroke:var(--fig-red);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8pw-redth{stroke:var(--fig-red);stroke-width:1.2;fill:none}
     .e8pw-fred{fill:var(--fig-red);stroke:none}
-    .e8pw-tred{font-size:14px;fill:var(--fig-red)}
+    .e8pw-tred{font-size:15px;fill:var(--fig-red)}
     .e8pw-green{stroke:var(--fig-green);stroke-width:2.2;fill:none}
     .e8pw-greend{stroke:var(--fig-green);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8pw-greenth{stroke:var(--fig-green);stroke-width:1.2;fill:none}
     .e8pw-fgreen{fill:var(--fig-green);stroke:none}
-    .e8pw-tgreen{font-size:14px;fill:var(--fig-green)}
+    .e8pw-tgreen{font-size:15px;fill:var(--fig-green)}
     .e8pw-amber{stroke:var(--fig-amber);stroke-width:2.2;fill:none}
     .e8pw-amberd{stroke:var(--fig-amber);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8pw-amberth{stroke:var(--fig-amber);stroke-width:1.2;fill:none}
     .e8pw-famber{fill:var(--fig-amber);stroke:none}
-    .e8pw-tamber{font-size:14px;fill:var(--fig-amber)}
+    .e8pw-tamber{font-size:15px;fill:var(--fig-amber)}
     .e8pw-violet{stroke:var(--fig-violet);stroke-width:2.2;fill:none}
     .e8pw-violetd{stroke:var(--fig-violet);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8pw-violetth{stroke:var(--fig-violet);stroke-width:1.2;fill:none}
     .e8pw-fviolet{fill:var(--fig-violet);stroke:none}
-    .e8pw-tviolet{font-size:14px;fill:var(--fig-violet)}
+    .e8pw-tviolet{font-size:15px;fill:var(--fig-violet)}
     .e8pw-teal{stroke:var(--fig-teal);stroke-width:2.2;fill:none}
     .e8pw-teald{stroke:var(--fig-teal);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8pw-tealth{stroke:var(--fig-teal);stroke-width:1.2;fill:none}
     .e8pw-fteal{fill:var(--fig-teal);stroke:none}
-    .e8pw-tteal{font-size:14px;fill:var(--fig-teal)}
+    .e8pw-tteal{font-size:15px;fill:var(--fig-teal)}
     .e8pw-accent{stroke:var(--fig-accent);stroke-width:2.2;fill:none}
     .e8pw-accentd{stroke:var(--fig-accent);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8pw-accentth{stroke:var(--fig-accent);stroke-width:1.2;fill:none}
     .e8pw-faccent{fill:var(--fig-accent);stroke:none}
-    .e8pw-taccent{font-size:14px;fill:var(--fig-accent)}
+    .e8pw-taccent{font-size:15px;fill:var(--fig-accent)}
     .e8pw-softblue{fill:var(--fig-soft-blue);stroke:none}
     .e8pw-softred{fill:var(--fig-soft-red);stroke:none}
     .e8pw-softgreen{fill:var(--fig-soft-green);stroke:none}
@@ -184,5 +184,5 @@
   <text x="674.4" y="106" class="e8pw-t"><tspan font-weight="700">k</tspan></text>
   <text x="635" y="42" text-anchor="middle" class="e8pw-t"><tspan font-weight="700">E</tspan> × <tspan font-weight="700">B</tspan> ∥ <tspan font-weight="700">k</tspan></text>
   <text x="635" y="156" text-anchor="middle" class="e8pw-s">오른손 계</text>
-  <text x="20" y="360" class="e8pw-s">두 곡선은 같은 위상: 마루가 같은 <tspan font-style="italic">z</tspan> 에 있다. 시각 <tspan font-style="italic">t</tspan> 를 고정한 순간 모습(<tspan font-style="italic">y</tspan> 축은 종이에서 나오는 방향).</text>
+  <text x="20" y="360" class="e8pw-s">같은 위상: 마루가 같은 <tspan font-style="italic">z</tspan> 에 있다. 한 순간의 모습(<tspan font-style="italic">y</tspan> 축은 종이에서 나옴).</text>
 </svg>

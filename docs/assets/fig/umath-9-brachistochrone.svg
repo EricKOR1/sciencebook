@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" role="img" aria-labelledby="t-umath-9-brachistochrone d-umath-9-brachistochrone">
   <title id="t-umath-9-brachistochrone">그림 수학 도구 9-2 최속 강하선(사이클로이드)과 직선·포물선</title>
   <desc id="d-umath-9-brachistochrone">a = 0.50 m. 출발점 A(0, 0)에서 도착점 B(πa, 2a) = (1.571 m, 1.000 m)까지 직선(회색), 사이클로이드 x = a(θ − sin θ), y = a(1 − cos θ)(파란 굵은 선), B에서 수평 접선을 갖는 포물선(주황)을 그렸다. y축은 아래쪽이 양이다. 천장선 아래에 붙어 굴러가는 반지름 a인 바퀴(θ = π/3, 2π/3일 때) 위의 점 P가 사이클로이드를 그린다.</desc>
-  <style>.u9brachistochrone-t{font-size:14px;fill:var(--fig-ink)} .u9brachistochrone-s{font-size:13px;fill:var(--fig-muted)} .u9brachistochrone-b{font-size:14px;fill:var(--fig-ink);font-weight:600} .u9brachistochrone-i{font-style:italic} .u9brachistochrone-h{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round} </style>
+  <style>.u9brachistochrone-t{font-size:15px;fill:var(--fig-ink)} .u9brachistochrone-s{font-size:15px;fill:var(--fig-muted)} .u9brachistochrone-b{font-size:15.5px;fill:var(--fig-ink);font-weight:600} .u9brachistochrone-i{font-style:italic} .u9brachistochrone-h{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round} </style>
   <line x1="90" y1="70" x2="90" y2="444" style="stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:3 4"/>
   <text x="90" y="464" class="u9brachistochrone-s" text-anchor="middle">0</text>
   <line x1="226" y1="70" x2="226" y2="444" style="stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:3 4"/>
@@ -71,7 +71,7 @@
   <line x1="604" y1="70" x2="613" y2="61" style="stroke:var(--fig-muted);stroke-width:1"/>
   <line x1="617" y1="70" x2="626" y2="61" style="stroke:var(--fig-muted);stroke-width:1"/>
   <line x1="630" y1="70" x2="639" y2="61" style="stroke:var(--fig-muted);stroke-width:1"/>
-  <text x="648" y="75" class="u9brachistochrone-s">천장선 y = 0</text>
+  <text x="710" y="54" class="u9brachistochrone-s" text-anchor="end">천장선 y = 0</text>
   <circle cx="268" cy="240" r="170" style="fill:var(--fig-soft-blue);fill-opacity:0.35;stroke:var(--fig-blue);stroke-width:1;stroke-opacity:0.6;stroke-dasharray:4 3"/>
   <line x1="268" y1="240" x2="120.8" y2="155" style="stroke:var(--fig-blue);stroke-width:1;stroke-opacity:0.8"/>
   <circle cx="268" cy="240" r="2.5" style="fill:var(--fig-blue);stroke:none"/>

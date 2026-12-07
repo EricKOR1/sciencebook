@@ -7,8 +7,8 @@
     .emag-1-q-sh-gr{fill:none;stroke:var(--fig-line);stroke-width:0.7;stroke-dasharray:2 4}
     .emag-1-q-sh-t{font-size:15px;fill:var(--fig-ink)}
     .emag-1-q-sh-tb{font-size:16px;fill:var(--fig-ink);font-weight:600}
-    .emag-1-q-sh-m{font-size:14px;fill:var(--fig-muted)}
-    .emag-1-q-sh-s{font-size:13px;fill:var(--fig-ink)}
+    .emag-1-q-sh-m{font-size:15px;fill:var(--fig-muted)}
+    .emag-1-q-sh-s{font-size:15px;fill:var(--fig-ink)}
     .emag-1-q-sh-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
     .emag-1-q-sh-blue{fill:var(--fig-blue)} .emag-1-q-sh-red{fill:var(--fig-red)} .emag-1-q-sh-green{fill:var(--fig-green)}
     .emag-1-q-sh-amber{fill:var(--fig-amber)} .emag-1-q-sh-violet{fill:var(--fig-violet)} .emag-1-q-sh-teal{fill:var(--fig-teal)}
@@ -53,10 +53,11 @@
   <text x="238.0" y="134.0" text-anchor="end" class="emag-1-q-sh-tb emag-1-q-sh-halo">P(0, 0, <tspan style="font-style:italic">z</tspan>)</text>
   <text x="470.0" y="120.0" class="emag-1-q-sh-t">관측점: <tspan style="font-style:italic">z</tspan> &gt; <tspan style="font-style:italic">R</tspan> (껍질 밖)</text>
   <text x="470.0" y="150.0" class="emag-1-q-sh-t">원천점 <tspan style="font-weight:700">r</tspan>′ = <tspan style="font-style:italic">R</tspan>(sin θ′ cos φ′,</text>
-  <text x="566.0" y="172.0" class="emag-1-q-sh-t">sin θ′ sin φ′, cos θ′)</text>
+  <text x="510.0" y="172.0" class="emag-1-q-sh-t">sin θ′ sin φ′, cos θ′)</text>
   <text x="470.0" y="214.0" class="emag-1-q-sh-tb" style="fill:var(--fig-violet)">|<tspan style="font-weight:700">r</tspan> − <tspan style="font-weight:700">r</tspan>′|²</text>
   <text x="486.0" y="238.0" class="emag-1-q-sh-tb" style="fill:var(--fig-violet)">= <tspan style="font-style:italic">R</tspan>² + <tspan style="font-style:italic">z</tspan>² − 2<tspan style="font-style:italic">Rz</tspan> cos θ′</text>
   <text x="470.0" y="280.0" class="emag-1-q-sh-t" style="fill:var(--fig-amber)">고리 띠의 넓이 2π<tspan style="font-style:italic">R</tspan>² sin θ′ dθ′</text>
   <text x="470.0" y="318.0" class="emag-1-q-sh-s">띠 위의 마주 보는 두 점의 기여는</text>
-  <text x="470.0" y="338.0" class="emag-1-q-sh-s">수평 성분이 지워지고 <tspan style="font-style:italic">z</tspan> 성분만 남는다</text>
+  <text x="470.0" y="340.0" class="emag-1-q-sh-s">수평 성분이 지워지고</text>
+  <text x="470.0" y="362.0" class="emag-1-q-sh-s"><tspan style="font-style:italic">z</tspan> 성분만 남는다</text>
 </svg>

@@ -4,60 +4,60 @@
   <style>
     .e8cx-ax{stroke:var(--fig-ink);stroke-width:1.4;fill:none}
     .e8cx-grid{stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:3 4;fill:none}
-    .e8cx-t{font-size:14px;fill:var(--fig-ink)}
-    .e8cx-s{font-size:13px;fill:var(--fig-muted)}
-    .e8cx-b{font-size:14px;fill:var(--fig-ink);font-weight:700}
+    .e8cx-t{font-size:15px;fill:var(--fig-ink)}
+    .e8cx-s{font-size:15px;fill:var(--fig-muted)}
+    .e8cx-b{font-size:15px;fill:var(--fig-ink);font-weight:700}
     .e8cx-tk{stroke:var(--fig-ink);stroke-width:1.2}
     .e8cx-ink{stroke:var(--fig-ink);stroke-width:2.2;fill:none}
     .e8cx-inkd{stroke:var(--fig-ink);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8cx-inkth{stroke:var(--fig-ink);stroke-width:1.2;fill:none}
     .e8cx-fink{fill:var(--fig-ink);stroke:none}
-    .e8cx-tink{font-size:14px;fill:var(--fig-ink)}
+    .e8cx-tink{font-size:15px;fill:var(--fig-ink)}
     .e8cx-muted{stroke:var(--fig-muted);stroke-width:2.2;fill:none}
     .e8cx-mutedd{stroke:var(--fig-muted);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8cx-mutedth{stroke:var(--fig-muted);stroke-width:1.2;fill:none}
     .e8cx-fmuted{fill:var(--fig-muted);stroke:none}
-    .e8cx-tmuted{font-size:14px;fill:var(--fig-muted)}
+    .e8cx-tmuted{font-size:15px;fill:var(--fig-muted)}
     .e8cx-line{stroke:var(--fig-line);stroke-width:2.2;fill:none}
     .e8cx-lined{stroke:var(--fig-line);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8cx-lineth{stroke:var(--fig-line);stroke-width:1.2;fill:none}
     .e8cx-fline{fill:var(--fig-line);stroke:none}
-    .e8cx-tline{font-size:14px;fill:var(--fig-line)}
+    .e8cx-tline{font-size:15px;fill:var(--fig-line)}
     .e8cx-blue{stroke:var(--fig-blue);stroke-width:2.2;fill:none}
     .e8cx-blued{stroke:var(--fig-blue);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8cx-blueth{stroke:var(--fig-blue);stroke-width:1.2;fill:none}
     .e8cx-fblue{fill:var(--fig-blue);stroke:none}
-    .e8cx-tblue{font-size:14px;fill:var(--fig-blue)}
+    .e8cx-tblue{font-size:15px;fill:var(--fig-blue)}
     .e8cx-red{stroke:var(--fig-red);stroke-width:2.2;fill:none}
     .e8cx-redd{stroke:var(--fig-red);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8cx-redth{stroke:var(--fig-red);stroke-width:1.2;fill:none}
     .e8cx-fred{fill:var(--fig-red);stroke:none}
-    .e8cx-tred{font-size:14px;fill:var(--fig-red)}
+    .e8cx-tred{font-size:15px;fill:var(--fig-red)}
     .e8cx-green{stroke:var(--fig-green);stroke-width:2.2;fill:none}
     .e8cx-greend{stroke:var(--fig-green);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8cx-greenth{stroke:var(--fig-green);stroke-width:1.2;fill:none}
     .e8cx-fgreen{fill:var(--fig-green);stroke:none}
-    .e8cx-tgreen{font-size:14px;fill:var(--fig-green)}
+    .e8cx-tgreen{font-size:15px;fill:var(--fig-green)}
     .e8cx-amber{stroke:var(--fig-amber);stroke-width:2.2;fill:none}
     .e8cx-amberd{stroke:var(--fig-amber);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8cx-amberth{stroke:var(--fig-amber);stroke-width:1.2;fill:none}
     .e8cx-famber{fill:var(--fig-amber);stroke:none}
-    .e8cx-tamber{font-size:14px;fill:var(--fig-amber)}
+    .e8cx-tamber{font-size:15px;fill:var(--fig-amber)}
     .e8cx-violet{stroke:var(--fig-violet);stroke-width:2.2;fill:none}
     .e8cx-violetd{stroke:var(--fig-violet);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8cx-violetth{stroke:var(--fig-violet);stroke-width:1.2;fill:none}
     .e8cx-fviolet{fill:var(--fig-violet);stroke:none}
-    .e8cx-tviolet{font-size:14px;fill:var(--fig-violet)}
+    .e8cx-tviolet{font-size:15px;fill:var(--fig-violet)}
     .e8cx-teal{stroke:var(--fig-teal);stroke-width:2.2;fill:none}
     .e8cx-teald{stroke:var(--fig-teal);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8cx-tealth{stroke:var(--fig-teal);stroke-width:1.2;fill:none}
     .e8cx-fteal{fill:var(--fig-teal);stroke:none}
-    .e8cx-tteal{font-size:14px;fill:var(--fig-teal)}
+    .e8cx-tteal{font-size:15px;fill:var(--fig-teal)}
     .e8cx-accent{stroke:var(--fig-accent);stroke-width:2.2;fill:none}
     .e8cx-accentd{stroke:var(--fig-accent);stroke-width:2;stroke-dasharray:6 4;fill:none}
     .e8cx-accentth{stroke:var(--fig-accent);stroke-width:1.2;fill:none}
     .e8cx-faccent{fill:var(--fig-accent);stroke:none}
-    .e8cx-taccent{font-size:14px;fill:var(--fig-accent)}
+    .e8cx-taccent{font-size:15px;fill:var(--fig-accent)}
     .e8cx-softblue{fill:var(--fig-soft-blue);stroke:none}
     .e8cx-softred{fill:var(--fig-soft-red);stroke:none}
     .e8cx-softgreen{fill:var(--fig-soft-green);stroke:none}
@@ -125,7 +125,7 @@
   <text x="207.5" y="187.6" text-anchor="middle" class="e8cx-t"><tspan font-style="italic">a</tspan></text>
   <line x1="165" y1="165" x2="119.8" y2="274" class="e8cx-inkd2"/>
   <text x="120.9" y="252.2" text-anchor="middle" class="e8cx-t"><tspan font-style="italic">b</tspan></text>
-  <text x="235" y="243" class="e8cx-t"><tspan font-style="italic">ε</tspan><tspan font-size="11" dy="4">r</tspan><tspan dy="-4">&#8203;</tspan></text>
+  <text x="235" y="243" class="e8cx-t"><tspan font-style="italic">ε</tspan><tspan font-size="12" dy="4">r</tspan><tspan dy="-4">&#8203;</tspan></text>
   <text x="310" y="40" class="e8cx-t">속 도체: 전류 ⊙</text>
   <text x="310" y="58" class="e8cx-s">(종이에서 나옴)</text>
   <line x1="310" y1="92" x2="334.4" y2="92" class="e8cx-red"/>
@@ -138,6 +138,6 @@
   <text x="336" y="173" class="e8cx-t">진행 방향 <tspan font-style="italic">z</tspan></text>
   <text x="310" y="206" class="e8cx-t"><tspan font-weight="700">S</tspan> = <tspan font-weight="700">E</tspan> × <tspan font-weight="700">B</tspan> /μ</text>
   <text x="310" y="226" class="e8cx-t">= +<tspan font-style="italic">z</tspan> 방향(⊙)</text>
-  <text x="310" y="258" class="e8cx-s">겉 도체 안쪽 반지름 <tspan font-style="italic">b</tspan></text>
-  <text x="310" y="278" class="e8cx-s">사이: 절연체</text>
+  <text x="310" y="258" class="e8cx-s"><tspan font-style="italic">b</tspan>: 겉 도체의</text>
+  <text x="310" y="278" class="e8cx-s">안쪽 반지름</text>
 </svg>

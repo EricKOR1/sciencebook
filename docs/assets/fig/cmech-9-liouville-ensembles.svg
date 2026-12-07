@@ -2,10 +2,10 @@
   <title id="t-cmech-9-liouville-ensembles">그림 고전역학 9-4 위상 공간 영역(앙상블)의 시간 변화</title>
   <desc id="d-cmech-9-liouville-ensembles">반지름 0.3인 원판 모양의 앙상블을 흐름을 따라 옮긴 결과(수치 계산). (가) 조화 진동자(m = ω = 1): 중심 (1.5, 0)의 원판이 t = 0, π/2, π에 원점 둘레를 시계 방향으로 돌며 모양과 넓이(0.283)가 그대로이다. (나) 단진자(θ̈ = −sin θ): 중심 (2.0, 0)의 원판이 t = 0, 5, 10에 진폭에 따라 주기가 달라 가늘고 긴 초승달 띠로 늘어나지만 넓이는 0.283 그대로이다. (다) 감쇠 진동자(γ = 0.2): 같은 원판이 나선을 따라 원점으로 가며 넓이가 e^(−γt)배(0.283 → 0.104 → 0.038)로 줄어든다.</desc>
   <style>
-    .c9lv-t{font-size:15px;fill:var(--fig-ink)}
-    .c9lv-ts{font-size:14px;fill:var(--fig-ink)}
+    .c9lv-t{font-size:16px;fill:var(--fig-ink)}
+    .c9lv-ts{font-size:15px;fill:var(--fig-ink)}
     .c9lv-tb{font-size:16px;fill:var(--fig-ink);font-weight:600}
-    .c9lv-m{font-size:14px;fill:var(--fig-muted)}
+    .c9lv-m{font-size:15px;fill:var(--fig-muted)}
     .c9lv-it{font-style:italic}
     .c9lv-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
     .c9lv-f-ink{fill:var(--fig-ink)}
@@ -42,7 +42,7 @@
   <line x1="528.0" y1="140.5" x2="713.0" y2="140.5" style="fill:none;stroke:var(--fig-muted);stroke-width:0.8"/>
   <line x1="620.5" y1="48.0" x2="620.5" y2="233.0" style="fill:none;stroke:var(--fig-muted);stroke-width:0.8"/>
   <rect x="528.0" y="48.0" width="185.0" height="185.0" rx="0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
-  <text x="528.0" y="34.0" text-anchor="start" class="c9lv-t" style="font-weight:600">(다) 감쇠 진동자 γ = 0.2</text>
+  <text x="528.0" y="34.0" text-anchor="start" class="c9lv-t" style="font-weight:600">(다) 감쇠 진동자</text>
   <text x="620.5" y="269.0" text-anchor="middle" class="c9lv-t">x</text>
   <text x="498.0" y="145.5" text-anchor="middle" class="c9lv-t">p</text>
   <line x1="52.0" y1="233.0" x2="52.0" y2="228.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
