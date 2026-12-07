@@ -66,7 +66,7 @@ Sims.register('mj-poynting-circuits', {
       if (st.cV <= 0) { st.cV = 0; loop.pause(); sync(); }
       draw();
     });
-    loop.pause();
+    loop.pause(); window.__L = loop; window.__st = st;
 
     function sync() {
       sbtn.forEach(function (b, i) { b.setAttribute('aria-pressed', SCENES[i][0] === st.scene ? 'true' : 'false'); });

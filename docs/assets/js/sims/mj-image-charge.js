@@ -127,7 +127,7 @@ Sims.register('mj-image-charge', {
       if (st.mode === 'plane') {
         ctx.globalAlpha = 0.9; ctx.beginPath(); ctx.moveTo(m.x, L.Y(0)); ctx.lineTo(m.x + m.s, L.Y(0)); ctx.lineWidth = 4; ctx.stroke(); ctx.globalAlpha = 1;
       } else {
-        ctx.globalAlpha = 0.55; ctx.beginPath(); ctx.arc(L.X(0), L.Y(0), L.sc, 0, 7); ctx.fill(); ctx.globalAlpha = 1; ctx.stroke();
+        ctx.beginPath(); ctx.arc(L.X(0), L.Y(0), L.sc, 0, 7); ctx.fillStyle = T.figPaper; ctx.fill(); ctx.fillStyle = T.figLine; ctx.globalAlpha = 0.55; ctx.fill(); ctx.globalAlpha = 1; ctx.stroke();
       }
       // 유도 전하 기호(단면 선밀도 ∝ σ)
       drawInduced(T, L);
@@ -293,7 +293,7 @@ Sims.register('mj-image-charge', {
       ctx.restore();
       ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'right';
       ctx.fillText('척력 ↑', g.x + g.w - 2, A.Y(0) - 5); ctx.fillText('인력 ↓', g.x + g.w - 2, A.Y(0) + 13);
-      if (!plane) { ctx.textAlign = 'left'; ctx.fillText('점선: 평면 공식 −kq²/4x²', g.x + 6, g.y + g.h - 6); }
+      if (!plane) { ctx.textAlign = 'right'; ctx.fillText('점선: 평면 공식 −kq²/4x²', g.x + g.w - 2, g.y + g.h - 6); }
     }
     function sci(v) {
       if (v === 0) return '0';
