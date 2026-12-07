@@ -61,7 +61,7 @@ Sims.register('mj-langevin-alignment', {
       format: function (v) { return v.toFixed(2) + ' D'; }, onInput: function (v) { st.p0 = v; changed(); } });
     var g = api.group();
     var bPlay = api.button(api.reduced ? '재생' : '멈춤', function () { if (loop.wanted) { loop.pause(); bPlay.textContent = '재생'; } else { loop.play(); bPlay.textContent = '멈춤'; } }, { parent: g, primary: true });
-    var bOff = api.button('장 끄기 (E = 0)', function () { st.Eon = !st.Eon; bOff.setAttribute('aria-pressed', st.Eon ? 'false' : 'true'); sE.set(st.logE); }, { parent: g, toggle: true });
+    var bOff = api.button('장 끄기 (E = 0)', function () { st.Eon = !st.Eon; bOff.setAttribute('aria-pressed', st.Eon ? 'false' : 'true'); var o = api.root.querySelector('output[for=mj-langevin-alignment-E]'); if (o) o.textContent = st.Eon ? fmtE(st.logE) : '0 (꺼짐)'; changed(); }, { parent: g, toggle: true });
     api.button('무작위 방향에서 다시', function () { randomize(); if (!loop.wanted) { for (var k = 0; k < 3; k++) sweep(); } draw(); }, { parent: g });
     var g2 = api.group();
     api.button('예제 3 의 수화 껍질 조건', function () { st.Eon = true; bOff.setAttribute('aria-pressed', 'false'); sP.set(1.86); sT.set(300); sE.set(Math.log10(9.0e9)); }, { parent: g2 });

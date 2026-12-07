@@ -27,7 +27,7 @@ Sims.register('mj-hoop-bead-bifurcation', {
     // ── 3D 장면 ──
     var HR = 2;
     var S = api.scene3d({
-      yaw: 0.35, pitch: 0.28, dist: 11, scale: 0.15,
+      yaw: 0.55, pitch: 0.28, dist: 11, scale: 0.105,
       aspect: function (w) { return w < 560 ? 0.95 : 0.5; },
       label: '연직축 둘레로 도는 고리와 그 위의 구슬',
       draw: function (G, T) {

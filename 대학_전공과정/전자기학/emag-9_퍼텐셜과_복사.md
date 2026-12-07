@@ -367,3 +367,158 @@ $ct < \lvert z\rvert$ 에서는 $\mathbf{A} = 0$ 이다.
 
 </details>
 
+### ④ 움직이는 점전하 — 리에나르–비헤르트 퍼텐셜
+
+전하 $q$ 가 궤적 $\mathbf{w}(t)$ 를 따라 움직인다(속도 $\mathbf{v} = \dot{\mathbf{w}}$, $\boldsymbol{\beta} = \mathbf{v}/c$). 관측점 $\mathbf{r}$ 에서 시각 $t$ 에 '보이는' 전하의 위치는 빛이 출발한 **지연 위치** $\mathbf{r}' = \mathbf{w}(t_r)$ 이고, $t_r$ 은
+
+$$
+c\,(t - t_r) = \lvert\mathbf{r} - \mathbf{w}(t_r)\rvert
+$$
+
+로 정해진다. 전하가 빛보다 느리면($v < c$) 이 식의 근은 **하나뿐**이다. 왼쪽은 $t_r$ 이 줄면 기울기 $c$ 로 커지고, 오른쪽은 그보다 느리게($v$ 이하로) 변하기 때문이다. 관측자는 매 순간 전하를 딱 한 곳에서만 본다. 이 소절에서 $\hat{\mathbf{n}} = (\mathbf{r}-\mathbf{r}')/\lvert\mathbf{r}-\mathbf{r}'\rvert$ 는 지연 위치에서 관측점을 향하는 단위 벡터이고, 모든 양($\mathbf{r}'$, $\boldsymbol{\beta}$)은 $t_r$ 에서 잰다.
+
+#### 유도 — 델타 함수의 기울기 인수
+
+점전하의 밀도 $\rho(\mathbf{r}', t') = q\,\delta^3(\mathbf{r}' - \mathbf{w}(t'))$ 를 지연 퍼텐셜에 넣는다. 지연 조건을 시간 델타 함수로 따로 떼어 쓰면
+
+$$
+\begin{aligned}
+V &= \frac{1}{4\pi\varepsilon_0}\int\!\!\int\frac{\rho(\mathbf{r}', t')}{\lvert\mathbf{r}-\mathbf{r}'\rvert}\,\delta\!\left(t' - t + \frac{\lvert\mathbf{r}-\mathbf{r}'\rvert}{c}\right)d\tau'\,dt' \\
+&= \frac{q}{4\pi\varepsilon_0}\int\frac{\delta\big(f(t')\big)}{\lvert\mathbf{r} - \mathbf{w}(t')\rvert}\,dt'
+\end{aligned}
+$$
+
+이다. 둘째 줄은 공간 적분을 먼저 해서 $\mathbf{r}' \to \mathbf{w}(t')$ 로 바꾼 것이고, $f(t') = t' - t + \lvert\mathbf{r} - \mathbf{w}(t')\rvert/c$ 이다. $f$ 의 근은 $t_r$ 하나이며 기울기는
+
+$$
+f'(t_r) = 1 + \frac{1}{c}\frac{d}{dt'}\lvert\mathbf{r}-\mathbf{w}\rvert = 1 - \hat{\mathbf{n}}\cdot\boldsymbol{\beta} \equiv \kappa
+$$
+
+이다($\lvert\mathbf{r}-\mathbf{w}\rvert$ 의 시간 변화율은 $-\hat{\mathbf{n}}\cdot\mathbf{v}$). 디딤돌 1 에 따라
+
+$$
+\boxed{\;
+\begin{aligned}
+V(\mathbf{r}, t) &= \frac{q}{4\pi\varepsilon_0}\,\frac{1}{\kappa\,\lvert\mathbf{r}-\mathbf{r}'\rvert} \\
+\mathbf{A}(\mathbf{r}, t) &= \frac{\mathbf{v}}{c^2}\,V(\mathbf{r}, t)
+\end{aligned}\;}
+$$
+
+이다($\mathbf{J} = \rho\mathbf{v}$ 이므로 $\mathbf{A}$ 는 같은 계산에 $\mu_0\mathbf{v}$ 가 곱해진다). 이것이 **리에나르–비헤르트 퍼텐셜(Liénard–Wiechert potential)** 이다.
+
+#### 인수 $\kappa$ 의 뜻
+
+$\kappa = 1 - \hat{\mathbf{n}}\cdot\boldsymbol{\beta}$ 는 상대론적 효과가 아니라 **기하학적** 효과이다. 크기가 있는 전하 덩어리가 관측자를 향해 다가오면, 수렴하는 빛 구면이 덩어리의 뒤쪽을 지날 때와 앞쪽을 지날 때 사이에 덩어리가 앞으로 움직이므로, 구면이 덩어리를 '쓸고 지나가는' 시간이 길어져 실제보다 큰 부피를 보게 된다. 그 비율이 $1/\kappa$ 이다. 다가오는 전하($\hat{\mathbf{n}}\cdot\boldsymbol{\beta} > 0$)의 퍼텐셜은 커지고 멀어지는 전하는 작아진다. 점전하의 극한을 취해도 이 인수는 남는다.
+
+<!-- 그림 요청: 리에나르–비헤르트 기하. x 축을 따라 +x 방향으로 움직이는 전하의 궤적(점선)과 세 위치: 지연 위치 r' = w(t_r)(속이 빈 원), 현재 위치 w(t)(속이 찬 원), 그 사이 거리 v(t − t_r) 표시. 관측점 r(별표)과 지연 위치를 잇는 선분에 "|r − r'| = c(t − t_r)", 단위 벡터 n̂ 화살표, 속도 β 화살표, n̂ 와 β 사이 각 표시. 관측점과 현재 위치를 잇는 점선도 그린다. -->
+
+#### 예제 4 — 지나가는 전하의 지연 위치와 퍼텐셜
+
+양성자가 $\beta = 0.60$ 으로 $x$ 축을 따라 움직이며 $t = 0$ 에 원점을 지난다. 관측점은 $(0, d, 0)$, $d = 3.0\ \mathrm{cm}$ 이다. (1) $t = 0$ 에 관측점이 '보는' 지연 시각과 지연 위치를 구하시오. (2) $\kappa$ 와 $V$ 를 구하고 정지한 양성자의 전위와 비교하시오. (3) $\mathbf{A}$ 를 구하시오.
+
+**풀이**
+(1) $c(0 - t_r) = \sqrt{(vt_r)^2 + d^2}$ 를 제곱하면 $c^2t_r^2(1 - \beta^2) = d^2$, $t_r = -\gamma d/c$ ($\gamma = 1.25$). $t_r = -1.25\times0.030/2.998\times10^8 = -1.25\times10^{-10}\ \mathrm{s}$, 지연 위치 $x' = vt_r = -\beta\gamma d = -0.75d = -2.25\ \mathrm{cm}$.
+(2) $\lvert\mathbf{r}-\mathbf{r}'\rvert = \sqrt{(0.75d)^2 + d^2} = 1.25d$, $\hat{\mathbf{n}} = (0.60, 0.80, 0)$, $\hat{\mathbf{n}}\cdot\boldsymbol{\beta} = 0.36$, $\kappa = 0.64$. $\kappa\lvert\mathbf{r}-\mathbf{r}'\rvert = 0.80d$ 이므로
+
+$$
+V = \frac{e}{4\pi\varepsilon_0(0.80d)} = \gamma\,\frac{e}{4\pi\varepsilon_0d} = 6.0\times10^{-8}\ \mathrm{V}
+$$
+
+정지한 양성자($4.8\times10^{-8}\ \mathrm{V}$)의 $\gamma = 1.25$ 배이다.
+(3) $\mathbf{A} = (\mathbf{v}/c^2)V = (\beta V/c)\hat{\mathbf{x}} = 1.2\times10^{-16}\ \mathrm{V\cdot s/m}\ \hat{\mathbf{x}}$.
+
+**점검** $\beta \to 0$ 이면 $t_r \to -d/c$, $V \to e/(4\pi\varepsilon_0 d)$ 로 쿨롱 전위 ✓. 지연 거리는 $d$ 보다 길지만($1.25d$) 다가오는 전하의 $\kappa < 1$ 이 그것을 넘어서서 결과는 오히려 커졌다.
+
+#### ✔ 바로 확인
+
+1. (O/X) 빛보다 느린 전하는 한 관측점에서 매 순간 두 곳 이상에 보일 수 있다.
+2. 관측점에서 정면으로 멀어지는($\hat{\mathbf{n}}\cdot\boldsymbol{\beta} = -\beta$) 전하의 $\kappa$ 는?
+3. 리에나르–비헤르트의 $\mathbf{A}$ 와 $V$ 의 관계를 쓰시오.
+
+<details>
+<summary>정답</summary>
+
+1. X — $v < c$ 이면 지연 조건의 근이 하나뿐이다.
+2. $1 + \beta$ — 퍼텐셜이 정지 전하보다 작아진다.
+3. $\mathbf{A} = \mathbf{v}V/c^2$ ($\mathbf{v}$ 는 지연 시각의 속도)
+
+</details>
+
+### ⑤ 움직이는 점전하의 장 — 속도장과 가속도장
+
+#### 미분의 뼈대
+
+$\mathbf{E} = -\nabla V - \partial\mathbf{A}/\partial t$ 를 계산할 때 어려운 점은 $V$, $\mathbf{A}$ 가 $\mathbf{r}$, $t$ 에 직접 의존할 뿐 아니라 $t_r(\mathbf{r}, t)$ 를 통해서도 의존한다는 것이다. 필요한 미분 두 개는 지연 조건 $c(t - t_r) = \lvert\mathbf{r} - \mathbf{w}(t_r)\rvert$ 를 미분해 얻는다.
+
+- $t$ 로 미분: $c(1 - \partial_tt_r) = -\hat{\mathbf{n}}\cdot\mathbf{v}\,\partial_tt_r$ 이므로 $\dfrac{\partial t_r}{\partial t} = \dfrac{1}{\kappa}$.
+- 기울기: $-c\nabla t_r = \hat{\mathbf{n}} - (\hat{\mathbf{n}}\cdot\mathbf{v})\nabla t_r$ 이므로 $\nabla t_r = -\dfrac{\hat{\mathbf{n}}}{c\kappa}$.
+
+첫 식은 '관측 시간 $dt$ 동안 원천 시간은 $dt/\kappa$ 흐른다'는 뜻으로, 다가오는 원천의 변화가 압축되어 보이는 도플러 효과의 근원이다. 이 두 식과 연쇄 법칙으로 $\nabla(\kappa\lvert\mathbf{r}-\mathbf{r}'\rvert)$, $\partial_t\mathbf{v}(t_r) = \mathbf{a}/\kappa$ 등을 차례로 계산해 정리하면(대수가 길 뿐 새 발상은 없다) 다음 결과에 이른다.
+
+$$
+\begin{aligned}
+\mathbf{E} &= \frac{q}{4\pi\varepsilon_0}\left[\frac{(\hat{\mathbf{n}} - \boldsymbol{\beta})(1 - \beta^2)}{\kappa^3\lvert\mathbf{r}-\mathbf{r}'\rvert^2}\right. \\
+&\qquad\left. + \frac{\hat{\mathbf{n}}\times\big((\hat{\mathbf{n}} - \boldsymbol{\beta})\times\dot{\boldsymbol{\beta}}\big)}{c\,\kappa^3\lvert\mathbf{r}-\mathbf{r}'\rvert}\right]_{t_r} \\
+\mathbf{B} &= \frac{1}{c}\,\hat{\mathbf{n}}\times\mathbf{E}
+\end{aligned}
+$$
+
+($\dot{\boldsymbol{\beta}} = \mathbf{a}/c$.) 자기장은 언제나 지연 방향 $\hat{\mathbf{n}}$ 과 전기장에 수직이다. 이 식을 임의의 궤적에서 퍼텐셜의 수치 미분과 비교해 보면 유효 숫자 여섯 자리까지 일치한다(탐구 활동 A 의 '생각해 보기').
+
+#### 두 부분 — 거리 의존이 다르다
+
+| | 첫째 항: **속도장** | 둘째 항: **가속도장** |
+|---|---|---|
+| 무엇에 의존 | $\boldsymbol{\beta}$ 만 | $\dot{\boldsymbol{\beta}}$ 에 비례 |
+| 거리 의존 | $1/\lvert\mathbf{r}-\mathbf{r}'\rvert^2$ | $1/\lvert\mathbf{r}-\mathbf{r}'\rvert$ |
+| 방향 | $\hat{\mathbf{n}} - \boldsymbol{\beta}$ | $\hat{\mathbf{n}}$ 에 수직(가로) |
+| 정지 극한 | 쿨롱 장 | 0 |
+
+반지름 $R$ 인 큰 구면을 지나는 에너지 선속 $\oint\mathbf{S}\cdot d\mathbf{a} \sim R^2\cdot E^2$ 을 생각하자. 속도장끼리의 곱은 $R^2/R^4 \to 0$, 속도장과 가속도장의 곱도 $R^2/R^3 \to 0$ 이다. **가속도장끼리의 곱만** $R^2/R^2$ 로 거리에 무관한 값이 남는다. 무한히 먼 곳까지 빠져나가 돌아오지 않는 에너지, 곧 **복사(radiation)** 는 가속도장에서만 나온다. 등속 운동하는 전하는 복사하지 않는다. 등속 운동하는 전하는 정지한 기준틀로 옮겨 보면 쿨롱 장만 있으므로 당연한 결론이다.
+
+#### 등속 운동하는 전하의 장 — 결과와 뜻
+
+$\dot{\boldsymbol{\beta}} = 0$ 이면 속도장만 남는다. $\hat{\mathbf{n}} - \boldsymbol{\beta}$ 에 $\lvert\mathbf{r}-\mathbf{r}'\rvert$ 를 곱하면 $(\mathbf{r} - \mathbf{r}') - \mathbf{v}(t - t_r) = \mathbf{r} - \mathbf{w}(t)$, 곧 **현재 위치**에서 관측점으로 가는 벡터 $\mathbf{R}_0$ 이다. 지연 위치로 계산했는데 장은 전하가 '지금' 있는 곳에서 곧게 뻗어 나온다. 이를 현재 위치로 정리한 결과는
+
+$$
+\mathbf{E} = \frac{q}{4\pi\varepsilon_0}\,\frac{1 - \beta^2}{\left(1 - \beta^2\sin^2\psi\right)^{3/2}}\,\frac{\hat{\mathbf{R}}_0}{R_0^2}
+$$
+
+이다($\psi$ 는 $\mathbf{R}_0$ 과 $\mathbf{v}$ 사이의 각). 진행 방향($\psi = 0$)에서는 쿨롱 장의 $1/\gamma^2$ 배로 약해지고, 옆($\psi = 90^\circ$)에서는 $\gamma$ 배로 세진다. 빠른 전하의 장선은 진행 방향에 수직인 얇은 원반으로 납작해진다. 이 결과를 로런츠 변환으로 다시 얻고 자기장 $\mathbf{B} = \mathbf{v}\times\mathbf{E}/c^2$ 의 상대론적 뜻을 밝히는 일은 「전자기학 10」에서 한다.
+
+<!-- 그림 요청: 등속 운동하는 양전하의 전기장선(현재 위치에서 곧게 뻗는 지름 방향 선 16개). 세 패널: β = 0(고르게 퍼짐), β = 0.6, β = 0.9. 장선의 밀도는 각 ψ 방향의 장 세기 (1 − β²)/(1 − β² sin²ψ)^{3/2} 에 비례하도록 배치(β = 0.9 에서 진행 방향 ±x 근처는 매우 성기고 ψ = 90° 근처에 몰림). 각 패널 아래에 "앞쪽: 1/γ², 옆: γ" 의 값(β=0.6: 0.64, 1.25 / β=0.9: 0.19, 2.29)을 적고 속도 화살표를 +x 로. -->
+
+#### 장선의 꺾임 — 복사를 눈으로 보기
+
+등속으로 움직이던 전하가 시각 0 부터 짧은 시간 $\Delta t$ 동안 감속해 멈췄다고 하자. 시각 $T$ 에 반지름 $c(T - \Delta t)$ 안쪽에는 '멈췄다'는 소식이 도착해 장선이 정지한 위치에서 뻗어 나온다. 반지름 $cT$ 바깥은 아직 소식이 닿지 않아 장선이 '계속 움직였다면 있었을' 위치에서 뻗는다. 장선은 끊어질 수 없으므로(가우스 법칙) 두 구면 사이의 두께 $c\Delta t$ 인 껍질에서 장선이 옆으로 **꺾인다**. 꺾인 부분의 가로 성분은 껍질이 커질수록 지름 성분보다 천천히 줄어($1/r$ 대 $1/r^2$) 먼 곳에서는 장이 거의 가로가 된다. 이 바깥으로 퍼지는 가로 장의 껍질이 복사 펄스이다. ⑧에서 이 그림을 정량화하면 라머 공식이 나온다.
+
+<!-- 그림 요청: 장선 꺾임(톰슨 그림). 처음에 +x 로 v = 0.5c 로 움직이던 양전하가 원점 근처에서 짧은 시간 Δt 에 멈춘 뒤 시각 T 의 모습. 정지 위치 O 를 중심으로 반지름 c(T − Δt) 인 안쪽 원(점선)과, '계속 움직였다면 있었을 위치' O′(x = vT, 속이 빈 원)을 중심으로 하는 반지름 cT 의 바깥 원(점선). 안쪽 원 안에서는 O 에서 뻗는 지름 방향 장선 12개, 바깥 원 밖에서는 O′ 에서 뻗는 장선(β=0.5 로 약간 납작), 두 원 사이 껍질에서 같은 번호의 장선을 이어 옆으로 크게 꺾인 선분. 껍질에 "두께 cΔt, 가로 장 ∝ 1/r" 라벨. -->
+
+<!-- 시뮬레이션 요청: 가속 전하의 장선 꺾임과 복사(2D, 애니메이션). 전하 하나의 운동을 세 가지 중에서 고른다 — (가) 정지 → 짧은 시간 Δt 에 속도 v 까지 가속, (나) 속도 v 로 운동 → Δt 동안 감속해 정지, (다) x 축 위 사인 진동(진폭 A, 주기 T). 조작 변수: v/c(0 ~ 0.9), Δt(0.05 ~ 1, 화면 시간 단위), 진동 진폭과 주기, 장선 개수(8 ~ 32), 재생 속도. 보여 줄 것: 매 순간 장선(지연 위치 기준으로 계산한 리에나르–비헤르트 전기장을 따라 그린 선), 바깥으로 속력 c 로 퍼지는 꺾임 껍질, 화면의 한 탐침 점에서 E 의 지름 성분과 가로 성분의 시간 그래프(가로 성분이 1/r, 지름 성분이 1/r² 로 줄어듦을 탐침 거리 슬라이더로 비교). 진동 모드에서는 쌍극자 복사처럼 진동 축 방향으로 꺾임이 생기지 않음을 확인할 수 있게 한다. -->
+
+#### 예제 5 — 빠른 양성자 옆을 지나는 전기장
+
+(1) 예제 4 에서 $t = 0$ 의 속도장 방향이 현재 위치(원점)에서 관측점을 향함을 확인하고, 크기를 구하시오. (2) $\beta = 0.99$ 인 양성자의 장은 진행 방향과 옆에서 각각 쿨롱 장의 몇 배인가? (3) 옆 방향 장이 그 최대값의 절반 이상인 각 범위를 어림하시오.
+
+**풀이**
+(1) $\hat{\mathbf{n}} - \boldsymbol{\beta} = (0.60 - 0.60,\ 0.80) = (0, 0.80)$ 으로 $+y$, 곧 원점에서 관측점 쪽이다 ✓. 크기는 $\dfrac{e}{4\pi\varepsilon_0}\dfrac{0.80\times0.64}{0.64^3(1.25d)^2} = 1.25\,\dfrac{e}{4\pi\varepsilon_0d^2}$, 곧 $\gamma$ 배이다(위 공식에서 $\psi = 90^\circ$).
+(2) $\gamma = 1/\sqrt{1 - 0.9801} = 7.09$. 옆: $\gamma = 7.09$ 배, 앞: $1/\gamma^2 = 0.0199$ 배.
+(3) $(1 - \beta^2)/(1 - \beta^2\sin^2\psi)^{3/2}$ 이 $\psi = 90^\circ$ 값의 절반이 되는 각을 수치로 풀면 $\psi = 90^\circ \pm 6.3^\circ$ 이다. 크기 어림으로는 $1/\gamma = 0.14\ \mathrm{rad} = 8^\circ$.
+
+**점검** 장선은 폭이 약 $1/\gamma$ 인 원반에 몰린다. 고에너지 양성자가 옆을 지나는 원자에 주는 전기장은 시간 폭 약 $b/(\gamma v)$($b$: 거리)의 짧고 센 펄스이며, 이 펄스를 가상 광자의 다발로 보는 방법이 입자 물리의 '등가 광자 근사'이다.
+
+#### ✔ 바로 확인
+
+1. 복사를 만드는 것은 속도장인가, 가속도장인가? 그 근거가 되는 거리 의존은?
+2. (O/X) 등속 운동하는 전하의 전기장은 지연 위치에서 뻗어 나온다.
+3. $\beta \to 0$ 에서 가속도장의 크기는 $q$, $a$, 거리 $r$, 각 $\theta$ 로 어떻게 쓰이는가?
+
+<details>
+<summary>정답</summary>
+
+1. 가속도장 — $1/r$ 로 줄어 $r^2E^2$ 이 거리에 무관하다.
+2. X — 현재 위치에서 곧게 뻗어 나온다(지연 위치로 계산했지만 결과가 그렇다).
+3. $\dfrac{qa\sin\theta}{4\pi\varepsilon_0c^2r}$ ($\theta$: $\mathbf{a}$ 와 $\hat{\mathbf{n}}$ 사이 각)
+
+</details>
+
