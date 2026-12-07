@@ -6,7 +6,7 @@ Sims.register('mj-heavy-top-nutation', {
     var I1 = 6.34e-5, H = 5e-5, D2R = Math.PI / 180, ELL = 3.0, RD = 2.5, TIP = 4.6;   // 장면 길이 단위: cm
     var P = { w3: 300, th0: 20, k: 0, mgl: 0.01764, ratio: 1.875e-5 / 6.34e-5, mode: 'k' };   // mode: k(느린 세차의 k배) | slow | fast
     var st = { playing: true, speed: 0.05, t: 0 };
-    var e3, Lv, e1, I3, E0, pphi0, ppsi0, acc = 0, trail = [], hist = [], sampleAcc = 0, phid0 = 0, note = '';
+    var e3 = [0, 0, 1], Lv = [0, 0, 1e-3], e1 = [1, 0, 0], I3 = 1.875e-5, E0 = 1, pphi0 = 1, ppsi0 = 1, acc = 0, trail = [], hist = [], sampleAcc = 0, phid0 = 0, note = '';
     var rT = api.readout('시간 '), rTh = api.readout('θ '), rPd = api.readout('φ̇ '), rP0 = api.readout('처음 φ̇₀ '), rC = api.readout('E′·p_φ·p_ψ 의 상대 변화 ');
 
     function cross(a, b) { return [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]]; }

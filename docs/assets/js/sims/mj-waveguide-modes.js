@@ -126,7 +126,7 @@ Sims.register('mj-waveguide-modes', {
         var px2 = prop ? X(Math.min(kz, KM)) : X(0);
         ctx.beginPath(); ctx.arc(px2, Y(st.f), 5, 0, 2 * Math.PI); ctx.fill(); ctx.stroke();
         ctx.fillStyle = T.figInk; ctx.textAlign = 'left';
-        ctx.fillText((st.tm ? 'TM' : 'TE') + st.m + '' + st.n + (prop ? '' : ' (차단 아래: 진행 못 함)'), px2 + 8, Y(st.f) - 7);
+        ctx.fillText((st.tm ? 'TM' : 'TE') + st.m + '' + st.n + (prop ? '' : ' (차단 아래)'), px2 + 8, Y(st.f) - 7);
       }
       ctx.fillStyle = T.figMuted; ctx.textAlign = 'right';
       ctx.fillText('점선: 빛의 선', A2.x + A2.w - 4, A2.y + A2.h - 22);
