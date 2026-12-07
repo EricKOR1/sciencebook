@@ -1,7 +1,7 @@
 /* 고전역학 5 비관성 기준틀: 푸코 진자 — 위도에 따라 진동면이 Ω sin λ 로 도는 모습(위에서 본 2D) */
 Sims.register('mj-foucault-pendulum', {
   title: '푸코 진자 — 위도에 따라 진동면이 도는 빠르기',
-  caption: '위도 λ와 진자 길이 L을 정하고 시간 배속을 올려 보자. 위에서 내려다본 추의 궤적(최근 진동 12회)과 진동면 방향(보라 점선)이 북반구에서는 시계 방향, 남반구에서는 반시계 방향으로 돌고, 적도에서는 돌지 않는다. 오른쪽 그림처럼 진동면을 돌리는 것은 자전 각속도의 국소 연직 성분 Ω sin λ뿐이다. 실제 회전은 진동 한 번에 10⁻⁴ rad 정도로 느리므로, \'자전 과장\' 배율을 올리면 Ω를 그만큼 키워 장미꼴 궤적이 보이게 한다(판독값의 회전 주기는 실제 Ω로 계산한 값이다). \'관성 기준틀\' 화면은 지역 연직 둘레의 회전을 되돌려, 진동면이 거의 고정되어 보이는 모습을 보여 준다. 작은 진폭의 진자 방정식 η̈ + 2iΩ_z η̇ + ω₀²η = 0(Ω_z = Ω sin λ)의 정확한 해 η = e^(−iΩ_z t)(Ae^(iω′t) + Be^(−iω′t))를 그대로 계산하며, 공기 저항과 진폭 감소는 무시한다.',
+  caption: '위도 λ와 진자 길이 L을 정하고 시간 배속을 올려 보자. 위에서 내려다본 추의 궤적(최근 진동 12회)과 진동면 방향(보라 점선)이 북반구에서는 시계 방향, 남반구에서는 반시계 방향으로 돌고, 적도에서는 돌지 않는다. 오른쪽 그림처럼 진동면을 돌리는 것은 자전 각속도의 국소 연직 성분 Ω sin λ뿐이다. 실제 회전은 진동 한 번에 10⁻⁴ rad 정도로 느리므로, \'자전 과장\' 배율을 올리면 Ω를 그만큼 키워 장미꼴 궤적이 보이게 한다(판독값은 모두 실제 Ω로 계산한 값이고, 화면의 궤적과 진동면만 과장 배율만큼 빨리 돈다). \'관성 기준틀\' 화면은 지역 연직 둘레의 회전을 되돌려, 진동면이 거의 고정되어 보이는 모습을 보여 준다. 작은 진폭의 진자 방정식 η̈ + 2iΩ_z η̇ + ω₀²η = 0(Ω_z = Ω sin λ)의 정확한 해 η = e^(−iΩ_z t)(Ae^(iω′t) + Be^(−iω′t))를 그대로 계산하며, 공기 저항과 진폭 감소는 무시한다.',
   init: function (api) {
     var OM = 7.292e-5, G = 9.80, SID = 86164.1;
     var st = { lat: 37.57, L: 20, spd: 3, exa: 0, push: false, inertial: false, t: 0, playing: false };
@@ -104,7 +104,7 @@ Sims.register('mj-foucault-pendulum', {
       rP.set((2 * Math.PI / p.w0).toFixed(2) + ' s');
       rR.set(fmt(Ozr * 3600 / D2R, 2) + '°/h' + (Math.abs(Ozr) < 1e-12 ? '' : Ozr > 0 ? ' (시계)' : ' (반시계)'));
       rF.set(Math.abs(Ozr) < 1e-12 ? '돌지 않음' : (SID / 3600 / Math.abs(Math.sin(st.lat * D2R))).toFixed(1) + ' h(항성일/|sin λ|)');
-      var turned = -p.Oz * st.t / D2R;
+      var turned = -Ozr * st.t / D2R;   // 판독값은 실제 Ω 로(화면의 진동면만 과장)
       rA.set((st.t / 3600).toFixed(2) + ' h · ' + fmt(Math.abs(turned) % 360, 1) + '°' + (Math.abs(turned) < 0.05 ? '' : turned < 0 ? ' 시계' : ' 반시계'));
     }
     var loop = api.loop(function (dt) {
@@ -130,7 +130,7 @@ Sims.register('mj-foucault-pendulum', {
     api.button('예제 8 조건', function () { sLat.set(37.57); sL.set(20); }, { parent: g2 });
     api.button('북극', function () { sLat.set(90); }, { parent: g2 });
     api.button('적도', function () { sLat.set(0); }, { parent: g2 });
-    api.button('30°S', function () { sLat.set(-30); }, { parent: g2 });
+    api.button('37.57°S', function () { sLat.set(-37.57); }, { parent: g2 });
     api.onResize(draw);
     // 첫 화면: 자전 과장 30배로 진동 12회가 지난 모습
     sE.set(Math.log10(30)); st.t = 12 * 2 * Math.PI / Math.sqrt(G / st.L);

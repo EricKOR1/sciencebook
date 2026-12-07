@@ -50,7 +50,7 @@ Sims.register('mj-rotating-disk-frames', {
 
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.9 : 0.5; }, label: '관성 기준틀과 원판 기준틀에서 본 퍽의 경로' });
     var ctx = cv.ctx;
-    var rT = api.readout('경과 시간 '), rVI = api.readout('관성 속력 |v| '), rVR = api.readout('원판 기준틀 속력 |v′| '), rJ = api.readout('야코비 적분 ½v′² − ½ω²r² ');
+    var rT = api.readout('경과 시간 '), rAng = api.readout('원판 기준틀 위치각(표시선에서, 반시계 +) '), rVI = api.readout('관성 속력 |v| '), rVR = api.readout('원판 기준틀 속력 |v′| '), rJ = api.readout('야코비 적분 ½v′² − ½ω²r² ');
     function panels() {
       var w = cv.w, h = cv.h;
       if (w < 560) { var s = Math.min(w, h / 2); return [{ x: (w - s) / 2, y: 0, s: s }, { x: (w - s) / 2, y: s, s: s }]; }
@@ -121,6 +121,7 @@ Sims.register('mj-rotating-disk-frames', {
       var Ps = panels(); drawPanel(Ps[0], true, T); drawPanel(Ps[1], false, T);
       var I = toInertial(st.s, st.t);
       rT.set(st.t.toFixed(2) + ' s' + (st.done && Math.hypot(st.s[0], st.s[1]) >= RD - 1e-6 ? ' (가장자리)' : ''));
+      rAng.set(Math.hypot(st.s[0], st.s[1]) < 1e-9 ? '—' : fmt(Math.atan2(st.s[1], st.s[0]) * 180 / Math.PI, 1) + '°');
       rVI.set(Math.hypot(I[2], I[3]).toFixed(3) + ' m/s');
       rVR.set(Math.hypot(st.s[2], st.s[3]).toFixed(3) + ' m/s');
       rJ.set(fmt(jac(st.s), 4) + ' J/kg (처음 ' + fmt(st.J0, 4) + ')');

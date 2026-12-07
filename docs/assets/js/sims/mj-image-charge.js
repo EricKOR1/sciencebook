@@ -7,7 +7,7 @@ Sims.register('mj-image-charge', {
     var st = { mode: 'gnd', q: 1.0, Q: 1.0, a: 2.0, img: true };
     var MODES = [['plane', '접지된 평면'], ['gnd', '구: 접지'], ['neu', '구: 고립·전하 0'], ['chg', '구: 고립·전하 Q']];
 
-    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.62 : 0.6; }, label: '도체 앞 점전하의 전기력선과 등전위선, 유도 전하 밀도와 힘의 그래프' });
+    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 2.0 : 0.6; }, label: '도체 앞 점전하의 전기력선과 등전위선, 유도 전하 밀도와 힘의 그래프' });
     var ctx = cv.ctx, c = cv.canvas;
     c.style.touchAction = 'none';
 
@@ -147,8 +147,8 @@ Sims.register('mj-image-charge', {
         label(T, t, L.X(0) + 12, L.Y(c0.z) + (c0.center ? 18 : 4), T.figMuted);
       });
       ctx.fillStyle = T.figMuted; ctx.textAlign = 'left'; ctx.font = '11px ' + T.fontBody;
-      ctx.fillText('전하를 위아래로 끌어 보자', m.x + 8, m.y + 16);
-      ctx.fillText('실선 보라: 전기력선   빨강/파랑: 등전위선(+/−)', m.x + 8, m.y + m.s - 8);
+      ctx.lineWidth = 3.5; ctx.strokeStyle = T.figPanel; ctx.lineJoin = 'round';
+      ['전하를 위아래로 끌어 보자', '실선 보라: 전기력선   빨강/파랑: 등전위선(+/−)'].forEach(function (t, i) { ctx.strokeText(t, m.x + 8, m.y + 16 + 15 * i); ctx.fillText(t, m.x + 8, m.y + 16 + 15 * i); });
       if (st.mode === 'plane') ctx.fillText('도체 (V = 0)', m.x + 8, L.Y(0) + 16);
       else { ctx.textAlign = 'center'; ctx.fillText('V = ' + (vs * Vu).toFixed(0).replace('-', '−') + ' V', L.X(0), L.Y(-0.55)); }
       graphs(T, L);
@@ -265,14 +265,14 @@ Sims.register('mj-image-charge', {
       return { X: X, Y: Y };
     }
     function nice(v) { var a = Math.abs(v); var s = a === 0 ? '0' : (a >= 100 ? v.toFixed(0) : a >= 10 ? v.toFixed(0) : a >= 1 ? v.toFixed(1) : v.toFixed(2)); return s.replace('-', '−'); }
-    function ticks(lo, hi) { var span = hi - lo, st0 = Math.pow(10, Math.floor(Math.log10(span / 4))), m = span / st0; var step = m > 20 ? st0 * 5 : m > 8 ? st0 * 2 : st0; var o = []; for (var v = Math.ceil(lo / step) * step; v <= hi + 1e-9; v += step) o.push(+v.toFixed(10)); return o; }
+    function ticks(lo, hi, few) { var span = hi - lo, st0 = Math.pow(10, Math.floor(Math.log10(span / (few ? 2 : 4)))), m = span / st0; var step = m > 20 ? st0 * 5 : m > 8 ? st0 * 2 : st0; var o = []; for (var v = Math.ceil(lo / step) * step; v <= hi + 1e-9; v += step) o.push(+v.toFixed(10)); return o; }
     function graphs(T, L) {
       // ① σ
       var g = L.g1, plane = st.mode === 'plane', xr = plane ? [0, 30] : [0, 180], i, M = 180, xs = [], ys = [];
       for (i = 0; i <= M; i++) { var x = xr[0] + (xr[1] - xr[0]) * i / M; xs.push(x); ys.push(sigma(plane ? x / 10 : x * Math.PI / 180)); }
       var lo = Math.min(0, Math.min.apply(null, ys)), hi = Math.max(0, Math.max.apply(null, ys)); if (hi - lo < 1e-9) { hi = 1; lo = -1; }
       var pad = 0.08 * (hi - lo); lo -= pad; hi += pad;
-      var A = axes(T, g, xr, [lo, hi], plane ? [0, 10, 20, 30] : [0, 45, 90, 135, 180], ticks(lo, hi), plane ? 'ρ (cm, 평면 위 거리)' : 'θ (°, q 쪽이 0°)', 'σ (nC/m²)');
+      var A = axes(T, g, xr, [lo, hi], plane ? [0, 10, 20, 30] : [0, 45, 90, 135, 180], ticks(lo, hi, g.h < 130), plane ? 'ρ (cm, 평면 위 거리)' : 'θ (°, q 쪽이 0°)', 'σ (nC/m²)');
       ctx.strokeStyle = T.figRed; ctx.lineWidth = 2; ctx.beginPath();
       xs.forEach(function (x, k) { var X = A.X(x), Y = A.Y(ys[k]); if (k) ctx.lineTo(X, Y); else ctx.moveTo(X, Y); }); ctx.stroke();
       // ② F(a)

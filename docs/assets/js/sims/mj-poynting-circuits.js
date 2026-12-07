@@ -216,7 +216,7 @@ Sims.register('mj-poynting-circuits', {
       label('−Q', cx - Rp - 6, yT, T.figBlue, 'right', T, true);
       label('+Q', cx - Rp - 6, yB + 8, T.figRed, 'right', T, true);
       // 기준 크기
-      var Eref = VMAX / CD, Bref = MU0 * 0.1 / (2 * Math.PI * CR), Sref = Eref * Bref / MU0;
+      var Eref = VMAX / CD, Bref = MU0 * 0.1 / (2 * Math.PI * CR), Sref = Eref * MU0 * Math.max(I, 0.01) / (2 * Math.PI * CR) / MU0;   // S는 현재 전류에서 V = 200 V일 때를 기준으로
       var gap = yB - yT, nc = 5, Lmax = Math.min(Rp / nc * 0.85, 60);
       for (var side = -1; side <= 1; side += 2) {
         for (var j = 1; j <= nc; j++) {

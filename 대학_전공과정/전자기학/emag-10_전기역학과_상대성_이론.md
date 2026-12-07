@@ -455,7 +455,10 @@ $$
 $\gamma \gg 1$ 이면 장은 운동에 수직인 얇은 원판(**팬케이크**)에 모이고, 그 각 폭은 약 $1/\gamma$ 이다. 그래도 가우스 법칙은 그대로 성립한다. 반지름 $R$ 인 구면을 지나는 선속은
 
 $$
-\oint\mathbf{E}\cdot d\mathbf{a} = \frac{q}{4\pi\varepsilon_0}\,2\pi\int_0^\pi\frac{(1 - \beta^2)\sin\theta}{(1 - \beta^2\sin^2\theta)^{3/2}}\,d\theta = \frac{q}{\varepsilon_0}
+\begin{aligned}
+\oint\mathbf{E}\cdot d\mathbf{a} &= \frac{q}{2\varepsilon_0}\int_0^\pi\frac{(1 - \beta^2)\sin\theta\,d\theta}{(1 - \beta^2\sin^2\theta)^{3/2}} \\
+&= \frac{q}{\varepsilon_0}
+\end{aligned}
 $$
 
 이다(적분은 $\beta$ 에 무관하게 2 이다. 문제 15). 장선이 앞뒤에서 옆으로 몰릴 뿐 그 총수는 그대로이다.
@@ -933,7 +936,10 @@ $$
 $\mathbf{E} = E\hat{\mathbf{x}}$ 에서 정지 상태로 출발한 입자는 $dp/dt = qE$ 로 일정한 힘을 받는다. 고전역학 10 '상대론적 힘과 일정한 가속도 운동'의 쌍곡선 운동에 $g = qE/m$ 을 넣으면 된다.
 
 $$
-p = qEt, \qquad K = qEx, \qquad x = \frac{mc^2}{qE}\left[\sqrt{1 + \left(\frac{qEt}{mc}\right)^2} - 1\right]
+\begin{aligned}
+p &= qEt, \qquad K = qEx \\
+x &= \frac{mc^2}{qE}\left[\sqrt{1 + \left(\frac{qEt}{mc}\right)^2} - 1\right]
+\end{aligned}
 $$
 
 **에너지 증가는 속력과 무관하게 '전기장 × 간 거리'** 로 정해진다. 공변 꼴로 보면 $dU^\mu/d\tau = (q/m)F^\mu{}_\nu U^\nu$ 에서 $F^\mu{}_\nu$ 는 $(t, x)$ 평면의 '쌍곡 회전' 생성원이고, 4-속도는 $U^0 = c\cosh(qE\tau/mc)$ 로 신속도가 고유 시간에 비례해 자란다(문제 16). 전자는 $1\ \mathrm{MeV}$ 남짓만 얻어도 $\beta > 0.9$ 가 되어 그 뒤로는 속력이 거의 변하지 않으므로, **선형 가속기**(linac)의 가속 공동을 같은 간격으로 늘어놓고 같은 진동수로 구동할 수 있다.
