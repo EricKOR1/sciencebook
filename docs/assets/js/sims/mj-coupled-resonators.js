@@ -140,8 +140,13 @@ Sims.register('mj-coupled-resonators', {
       ctx.textAlign = 'center';
       xt.forEach(function (v) { var X = x0 + (v - xr[0]) / (xr[1] - xr[0]) * w; ctx.fillText(String(v).replace('-', '−'), X, y0 + h + 14); });
       ctx.fillStyle = T.figInk; ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'right'; ctx.fillText(xl, x0 + w, y0 + h + 28);
-      ctx.textAlign = 'left'; ctx.fillText(yl, x0 + 6, y0 + 12);
-      return { X: function (v) { return x0 + (v - xr[0]) / (xr[1] - xr[0]) * w; }, Y: function (v) { return y0 + h - (v - yr[0]) / (yr[1] - yr[0]) * h; } };
+      function lab() {
+        ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'left';
+        var tw = ctx.measureText(yl).width;
+        ctx.fillStyle = T.figPaper; ctx.globalAlpha = 0.85; ctx.fillRect(x0 + 3, y0 + 1, tw + 6, 15); ctx.globalAlpha = 1;
+        ctx.fillStyle = T.figInk; ctx.fillText(yl, x0 + 6, y0 + 12);
+      }
+      return { lab: lab, X: function (v) { return x0 + (v - xr[0]) / (xr[1] - xr[0]) * w; }, Y: function (v) { return y0 + h - (v - yr[0]) / (yr[1] - yr[0]) * h; } };
     }
     function niceTicks(max) {
       var step = max > 300 ? 100 : max > 150 ? 50 : max > 60 ? 20 : 10, a = [];
@@ -186,6 +191,7 @@ Sims.register('mj-coupled-resonators', {
         ctx.stroke();
       }
       line(D.E1, T.figBlue); line(D.E2, T.figRed);
+      aI.lab(); aE.lab();
       ctx.font = '600 12px ' + T.fontBody; ctx.textAlign = 'right';
       ctx.fillStyle = T.figBlue; ctx.fillText('1차', tb[0] + tb[2] - 40, tb[1] + 12);
       ctx.fillStyle = T.figRed; ctx.fillText('2차', tb[0] + tb[2], tb[1] + 12);
@@ -205,6 +211,7 @@ Sims.register('mj-coupled-resonators', {
         ctx.fillStyle = T.figMuted; ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'center';
         ctx.fillText('부하 저항이 0 이면 부하 전력도 0', fb[0] + fb[2] / 2, fb[1] + fb[3] / 2);
       }
+      aF.lab();
       ctx.textAlign = 'left';
     }
 

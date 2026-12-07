@@ -316,3 +316,172 @@ $S$ 에서 계산한 자기력과 **정확히 같다.** $S$ 의 관찰자가 '�
 3. $\gamma_u$
 
 </details>
+
+### ③ 전기장·자기장의 변환 법칙
+
+#### 유도 — 로런츠 힘이 모든 기준틀에서 성립한다면
+
+②는 특별한 배치였다. 일반적인 변환 법칙을 얻기 위해 다음을 가정한다. **로런츠 힘 $\mathbf{F} = q(\mathbf{E} + \mathbf{u}\times\mathbf{B})$, $\mathbf{F} = d\mathbf{p}/dt$ 는 모든 관성 기준틀에서 같은 꼴로 성립한다**(상대성 원리). $S$ 에서 장이 $\mathbf{E}$, $\mathbf{B}$ 이고, $S'$ 은 $S$ 에 대해 속도 $\mathbf{v}$ 로 움직인다.
+
+**1단계: $\mathbf{E}'$.** $S'$ 에 순간 정지한 시험 전하를 생각한다. $S'$ 에서는 정지해 있으므로 $\mathbf{F}' = q\mathbf{E}'$ 이고, $S$ 에서는 속도 $\mathbf{v}$ 로 움직이므로 $\mathbf{F} = q(\mathbf{E} + \mathbf{v}\times\mathbf{B})$ 이다. 디딤돌 3 의 힘의 변환($F'_\parallel = F_\parallel$, $\mathbf{F}'_\perp = \gamma\mathbf{F}_\perp$)에 넣고, $\mathbf{v}\times\mathbf{B}$ 가 $\mathbf{v}$ 에 수직임을 쓰면
+
+$$
+\mathbf{E}'_\parallel = \mathbf{E}_\parallel, \qquad \mathbf{E}'_\perp = \gamma\left(\mathbf{E} + \mathbf{v}\times\mathbf{B}\right)_\perp
+$$
+
+**2단계: $\mathbf{B}'_\perp$.** 상대성 원리에 따라 역변환은 $\mathbf{v} \to -\mathbf{v}$ 로 얻는다: $\mathbf{E}_\perp = \gamma(\mathbf{E}' - \mathbf{v}\times\mathbf{B}')_\perp$. 1단계의 $\mathbf{E}'_\perp$ 를 넣어 $\mathbf{v}\times\mathbf{B}'_\perp$ 에 대해 풀면
+
+$$
+\mathbf{v}\times\mathbf{B}'_\perp = \gamma\left(\mathbf{E} + \mathbf{v}\times\mathbf{B}\right)_\perp - \frac{1}{\gamma}\mathbf{E}_\perp
+$$
+
+이다. 양변에 다시 $\mathbf{v}\times$ 를 취하고 $\mathbf{v}\times(\mathbf{v}\times\mathbf{X}_\perp) = -v^2\mathbf{X}_\perp$, $\gamma - 1/\gamma = \gamma\beta^2$ 을 쓰면
+
+$$
+\begin{aligned}
+-v^2\mathbf{B}'_\perp &= \gamma\beta^2\,\mathbf{v}\times\mathbf{E} - \gamma v^2\mathbf{B}_\perp \\
+\Rightarrow\ \mathbf{B}'_\perp &= \gamma\left(\mathbf{B} - \frac{\mathbf{v}\times\mathbf{E}}{c^2}\right)_\perp
+\end{aligned}
+$$
+
+**3단계: $\mathbf{B}'_\parallel$.** 운동 방향을 축으로 하는 긴 솔레노이드를 생각한다. 축 방향 자기장은 $B = \mu_0nI$ 이다. 축을 따라 움직이는 관찰자에게 감은 수 밀도 $n$ 은 길이 수축으로 $\gamma$ 배, 전류 $I$(단위 시간에 한 단면을 지나는 전하)는 시간 팽창으로 $1/\gamma$ 배가 되어 곱은 그대로이다. 따라서 $\mathbf{B}'_\parallel = \mathbf{B}_\parallel$.
+
+정리하면 **장의 변환 법칙**은
+
+$$
+\begin{aligned}
+\mathbf{E}'_\parallel &= \mathbf{E}_\parallel, \qquad \mathbf{E}'_\perp = \gamma\left(\mathbf{E} + \mathbf{v}\times\mathbf{B}\right)_\perp \\
+\mathbf{B}'_\parallel &= \mathbf{B}_\parallel, \qquad \mathbf{B}'_\perp = \gamma\left(\mathbf{B} - \frac{\mathbf{v}\times\mathbf{E}}{c^2}\right)_\perp
+\end{aligned}
+$$
+
+이다. 표준 배치($\mathbf{v} = v\hat{\mathbf{x}}$)에서 성분으로 쓰면 다음 표와 같다. ⑥에서 장 텐서를 변환해 같은 결과를 다시 얻는다(sympy 로 검산한 결과가 일치한다).
+
+| 성분 | 변환 |
+|---|---|
+| $x$ | $E'_x = E_x$, $\quad B'_x = B_x$ |
+| $y$ | $E'_y = \gamma(E_y - vB_z)$, $\quad B'_y = \gamma(B_y + vE_z/c^2)$ |
+| $z$ | $E'_z = \gamma(E_z + vB_y)$, $\quad B'_z = \gamma(B_z - vE_y/c^2)$ |
+
+> [!TIP]
+> 💡 **요령** — $\mathbf{E}$ 와 $c\mathbf{B}$ 를 같은 단위로 놓으면 두 식이 거의 대칭이다. "$\mathbf{E} \to c\mathbf{B}$, $c\mathbf{B} \to -\mathbf{E}$ 로 바꾸면 한 식에서 다른 식이 나온다"고 외운다. 운동 방향 성분은 변하지 않고, 가로 성분은 $\gamma$ 배 되면서 상대편 장과 섞인다.
+
+#### 낮은 속력의 극한과 '자석과 도체'
+
+$v \ll c$ 이면 $\gamma \approx 1$ 이고 $v/c^2$ 항을 버릴 수 있어
+
+$$
+\mathbf{E}' \approx \mathbf{E} + \mathbf{v}\times\mathbf{B}, \qquad \mathbf{B}' \approx \mathbf{B} - \frac{\mathbf{v}\times\mathbf{E}}{c^2}
+$$
+
+이다. 첫 식이 단원 들어가기의 수수께끼를 푼다. 자석의 기준틀($\mathbf{E} = 0$)에서 고리 속 전자가 받는 '자기력' $q\mathbf{v}\times\mathbf{B}$ 는, 고리의 기준틀에서는 전기장 $\mathbf{E}' = \mathbf{v}\times\mathbf{B}$ 가 주는 힘이다. 전자기학 6 의 운동 기전력 $\oint(\mathbf{v}\times\mathbf{B})\cdot d\mathbf{l}$ 과 유도 기전력 $\oint\mathbf{E}'\cdot d\mathbf{l}$ 은 한 현상을 두 기준틀에서 본 것이다. 둘째 식의 $\mathbf{v}\times\mathbf{E}/c^2$ 는 움직이는 전하가 만드는 자기장의 씨앗이다(④).
+
+#### 예제 3 — 움직이는 대전 평면
+
+$S$ 에서 정지한 무한 평면($xz$ 평면)이 면전하 밀도 $\sigma_0$ 를 가진다. $S'$ 은 $+x$ 방향으로 $v$ 로 움직인다. (1) 변환 법칙으로 $S'$ 에서의 장을 구하시오. (2) $S'$ 에서 직접 계산한 장(면전하와 면전류의 장)과 비교하시오. (3) $\sigma_0 = 1.0\ \mu\mathrm{C/m^2}$, $\beta = 0.60$ 일 때 평면 위쪽($y > 0$)의 $E'$, $B'$ 을 구하시오.
+
+**풀이**
+1. $S$ 에서 평면 위쪽의 장은 $\mathbf{E} = \dfrac{\sigma_0}{2\varepsilon_0}\hat{\mathbf{y}}$, $\mathbf{B} = 0$. $\mathbf{E}$ 는 $\mathbf{v}$ 에 수직이므로 $\mathbf{E}' = \gamma\dfrac{\sigma_0}{2\varepsilon_0}\hat{\mathbf{y}}$, $\mathbf{B}' = -\gamma\dfrac{\mathbf{v}\times\mathbf{E}}{c^2} = -\gamma\dfrac{v\sigma_0}{2\varepsilon_0c^2}\hat{\mathbf{z}}$.
+2. $S'$ 에서 평면은 $-x$ 방향으로 $v$ 로 움직이며 길이 수축으로 면전하 밀도가 $\sigma' = \gamma\sigma_0$ 이고, 면전류 $\mathbf{K}' = -\sigma'v\hat{\mathbf{x}}$ 가 흐른다. 전기장은 $\sigma'/2\varepsilon_0 = \gamma\sigma_0/2\varepsilon_0$ 로 같다. 면전류의 자기장 크기는 $\mu_0K'/2 = \mu_0\gamma\sigma_0 v/2 = \gamma v\sigma_0/(2\varepsilon_0c^2)$ 이고, 방향은 전자기학 4 의 면전류 결과($\mathbf{B} = \frac{\mu_0}{2}\mathbf{K}\times\hat{\mathbf{n}}$, $\hat{\mathbf{n}}$ 은 면에서 관측점 쪽)로 $\frac{\mu_0}{2}(-K'\hat{\mathbf{x}})\times\hat{\mathbf{y}} = -\frac{\mu_0K'}{2}\hat{\mathbf{z}}$ 이다. 크기와 방향 모두 일치한다.
+3. $\gamma = 1.25$, $E' = 1.25\times\dfrac{1.0\times10^{-6}}{2\times8.854\times10^{-12}} = 7.1\times10^4\ \mathrm{V/m}$, $B' = \beta E'/c = 0.60\times7.06\times10^4/2.998\times10^8 = 1.4\times10^{-4}\ \mathrm{T}$.
+
+**점검** $B' = \beta E'/c$, 곧 $c B' < E'$ 이다. 정지한 전하만 있는 기준틀이 존재하면 다른 모든 기준틀에서 $cB < E$ 이다(⑨의 불변량). $\beta \to 0$ 이면 $B' \to 0$.
+
+#### 예제 4 — 교차장의 표류 기준틀
+
+$S$ 에서 $\mathbf{E} = E\hat{\mathbf{y}}$, $\mathbf{B} = B\hat{\mathbf{z}}$ 이고 $E < cB$ 이다. (1) $\mathbf{v} = (E/B)\hat{\mathbf{x}}$ 로 움직이는 기준틀의 장을 구하시오. (2) 전자기학 4 예제 2 의 $E = 1.00\times10^4\ \mathrm{V/m}$, $B = 0.0100\ \mathrm{T}$ 에서 $\beta$ 와 $B'/B$ 를 구하시오.
+
+**풀이**
+1. 표의 $y$ 성분: $E'_y = \gamma(E - vB) = 0$. $z$ 성분: $B'_z = \gamma(B - vE/c^2) = \gamma B\left(1 - \dfrac{E^2}{c^2B^2}\right) = \gamma B(1 - \beta^2) = \dfrac{B}{\gamma}$. 나머지 성분은 0 이다. 따라서 $\mathbf{E}' = 0$, $B' = B\sqrt{1 - E^2/c^2B^2} = \sqrt{B^2 - E^2/c^2}$.
+2. $\beta = 1.00\times10^6/2.998\times10^8 = 3.34\times10^{-3}$, $B'/B = \sqrt{1 - \beta^2} = 1 - 5.6\times10^{-6}$.
+
+**점검** 이 기준틀에는 자기장만 있으므로 입자는 순수한 원운동을 한다. 전자기학 4 에서 '전기장의 효과가 사라지는 기준틀'로 옮긴 것은 이 변환의 저속 극한이었다. $E \to cB$ 이면 $v \to c$ 이고 그런 기준틀은 없다(⑪).
+
+#### ✔ 바로 확인
+
+1. (O/X) 운동 방향에 나란한 전기장 성분은 기준틀이 바뀌어도 변하지 않는다.
+2. $S$ 에서 $\mathbf{E} = 0$, $\mathbf{B} = B\hat{\mathbf{z}}$ 이면 $+x$ 방향으로 $v$ 로 움직이는 기준틀의 전기장은?
+3. $v \ll c$ 일 때 움직이는 도체 속 전하가 느끼는 전기장을 $\mathbf{E}$, $\mathbf{B}$, $\mathbf{v}$ 로 쓰시오.
+
+<details>
+<summary>정답</summary>
+
+1. O
+2. $\mathbf{E}' = \gamma\,\mathbf{v}\times\mathbf{B} = -\gamma vB\hat{\mathbf{y}}$
+3. $\mathbf{E} + \mathbf{v}\times\mathbf{B}$ — 운동 기전력의 근원
+
+</details>
+
+### ④ 등속 운동하는 점전하의 장
+
+#### 쿨롱 장을 변환하기
+
+점전하 $q$ 가 $S$ 에서 $+x$ 방향으로 일정한 속력 $v$ 로 움직이고 $t = 0$ 에 원점을 지난다. 전하의 정지 기준틀 $S'$ 에서 장은 쿨롱 장뿐이다.
+
+$$
+\mathbf{E}' = \frac{q}{4\pi\varepsilon_0}\frac{\mathbf{r}'}{r'^3}, \qquad \mathbf{B}' = 0
+$$
+
+$S$ 는 $S'$ 에 대해 $-x$ 방향으로 움직이므로, ③의 변환에서 $\mathbf{v} \to -\mathbf{v}$ 로 바꿔 쓰면 $E_x = E'_x$, $\mathbf{E}_\perp = \gamma\mathbf{E}'_\perp$, $\mathbf{B} = \gamma\,\mathbf{v}\times\mathbf{E}'_\perp/c^2$ 이다. $S$ 의 시각 $t = 0$ 에 관측점 $\mathbf{R} = (x, y, z)$ 의 좌표는 $S'$ 에서 $x' = \gamma x$, $y' = y$, $z' = z$ 이다. 그러면
+
+$$
+E_x = \frac{q}{4\pi\varepsilon_0}\frac{\gamma x}{r'^3}, \qquad E_y = \gamma\frac{q}{4\pi\varepsilon_0}\frac{y}{r'^3}, \qquad E_z = \gamma\frac{q}{4\pi\varepsilon_0}\frac{z}{r'^3}
+$$
+
+로 세 성분이 모두 $\gamma\mathbf{R}/r'^3$ 에 비례한다. **전기장은 전하의 현재 위치에서 곧게 뻗어 나온다.** $\mathbf{R}$ 과 운동 방향 사이의 각을 $\theta$ 라 하면 $r'^2 = \gamma^2x^2 + y^2 + z^2 = \gamma^2R^2(1 - \beta^2\sin^2\theta)$ 이므로
+
+$$
+\begin{aligned}
+\mathbf{E} &= \frac{q}{4\pi\varepsilon_0}\frac{1 - \beta^2}{(1 - \beta^2\sin^2\theta)^{3/2}}\frac{\hat{\mathbf{R}}}{R^2} \\
+\mathbf{B} &= \frac{1}{c^2}\mathbf{v}\times\mathbf{E}
+\end{aligned}
+$$
+
+이다. 시각이 $t$ 이면 $\mathbf{R}$ 을 현재 위치에서 잰 벡터 $\mathbf{r} - \mathbf{v}t$ 로 바꾼다.
+
+전자기학 「퍼텐셜과 복사」에서 리에나르–비헤르트 장의 속도장을 등속 운동에 적용하면 같은 결과가 나온다. 그 계산은 지연 시각의 위치에서 출발하지만, 등속 운동이면 지연 위치에서 출발한 빛이 도착하는 동안 전하가 정확히 '현재 위치'로 옮겨 가므로 결과가 현재 위치를 가리킨다. 여기서는 지연 퍼텐셜 없이 변환만으로 같은 답을 얻었다.
+
+<!-- 그림 요청: 등속 운동하는 점전하의 전기장선 세 칸(β = 0, 0.6, 0.95). 각 칸에서 전하는 중앙에 있고 오른쪽 화살표 v, 장선 16개를 전하에서 방사형으로 그리되 장선의 각 간격은 장선 밀도가 E ∝ (1−β²)/(1−β²sin²θ)^{3/2} 에 비례하도록 정한다(β = 0.95 에서는 운동 방향 근처에 장선이 거의 없고 수직 방향 ±20° 안에 몰린다). 각 칸 아래에 "앞쪽 E/E₀ = 1−β² (1, 0.64, 0.0975)", "옆쪽 E/E₀ = γ (1, 1.25, 3.20)". 자기장은 운동 축을 감는 원(오른손 규칙, 양전하)으로 β = 0.6 칸에만 점선 원 3개로 표시한다. -->
+
+#### 납작해진 장
+
+- 운동 방향($\theta = 0, \pi$): $E = (1 - \beta^2)\,E_\text{쿨롱} = E_\text{쿨롱}/\gamma^2$.
+- 수직 방향($\theta = \pi/2$): $E = \gamma\,E_\text{쿨롱}$.
+
+$\gamma \gg 1$ 이면 장은 운동에 수직인 얇은 원판(**팬케이크**)에 모이고, 그 각 폭은 약 $1/\gamma$ 이다. 그래도 가우스 법칙은 그대로 성립한다. 반지름 $R$ 인 구면을 지나는 선속은
+
+$$
+\oint\mathbf{E}\cdot d\mathbf{a} = \frac{q}{4\pi\varepsilon_0}\,2\pi\int_0^\pi\frac{(1 - \beta^2)\sin\theta}{(1 - \beta^2\sin^2\theta)^{3/2}}\,d\theta = \frac{q}{\varepsilon_0}
+$$
+
+이다(적분은 $\beta$ 에 무관하게 2 이다. 문제 15). 장선이 앞뒤에서 옆으로 몰릴 뿐 그 총수는 그대로이다.
+
+낮은 속력에서 $\mathbf{B} = \dfrac{\mu_0}{4\pi}\dfrac{q\mathbf{v}\times\hat{\mathbf{R}}}{R^2}$ 이고, 이것은 전자기학 4 의 비오–사바르 법칙을 점전하에 적용한 꼴이다. 그 법칙은 정상 전류에만 성립했는데, 등속 점전하에서는 $1/\gamma^2$ 차수까지 맞고 그 너머는 위의 정확한 식이 바로잡는다.
+
+<!-- 시뮬레이션 요청: 등속 운동하는 점전하의 장(2D 단면, 운동 축을 포함하는 평면). 조작 변수: 속력 β(0 ~ 0.99 슬라이더), 전하 부호(+/−), 표시 방식(장선 / 화살표 격자 / |E| 색지도), 관측점 하나를 끌어 놓기. 화면: 전하가 화면 중앙에 고정되고(전하의 '현재 위치') 장선이 β 에 따라 수직 방향으로 몰리는 모습, 자기장 B = v×E/c² 의 크기를 운동 축을 감는 방향 기호(⊙·⊗)와 색으로 함께 표시, 관측점에서 E 와 cB 의 크기와 각 θ 읽기 값, 앞쪽과 옆쪽의 E/E_쿨롱 값(1/γ², γ), 구면 선속이 늘 q/ε₀ 임을 보이는 막대. 보조 모드: 전하가 화면을 가로질러 지나갈 때 고정된 관측점(충격 매개변수 b)에서 잰 E_⊥(t) 와 E_∥(t) 그래프(펄스 폭 b/γv 가 γ 에 따라 좁아짐). 고전역학 10 의 mj-spacetime-diagram, mj-twin-signals(시공간 도표)와 겹치지 않는 장 시각화이다. -->
+
+#### 예제 5 — 대형 강입자 충돌기의 양성자가 지나갈 때
+
+에너지 $7.0\ \mathrm{TeV}$ 인 양성자($m_pc^2 = 938.3\ \mathrm{MeV}$)가 직선으로 지나간다. 궤도에서 $b = 1.0\ \mathrm{mm}$ 떨어진 점에서 (1) 양성자가 가장 가까울 때의 전기장과 자기장, (2) 장이 큰 값을 유지하는 시간 규모 $b/(\gamma c)$, (3) 같은 거리의 운동 방향 앞쪽 장과 옆쪽 장의 비를 구하시오.
+
+**풀이**
+1. $\gamma = 7.0\times10^{12}/938.3\times10^6 = 7.46\times10^3$. 쿨롱 장 $e/(4\pi\varepsilon_0b^2) = 8.988\times10^9\times1.602\times10^{-19}/(1.0\times10^{-3})^2 = 1.44\times10^{-3}\ \mathrm{V/m}$, 옆쪽 장은 $\gamma$ 배인 $10.7\ \mathrm{V/m}$, $B = \beta E/c = 3.6\times10^{-8}\ \mathrm{T}$.
+2. 관측점에서 본 장은 전하가 $\lvert x\rvert \lesssim b/\gamma$ 안에 있을 때만 크므로 $\Delta t \sim b/(\gamma c) = 1.0\times10^{-3}/(7.46\times10^3\times2.998\times10^8) = 4.5\times10^{-16}\ \mathrm{s}$.
+3. 앞쪽/옆쪽 $= (1/\gamma^2)/\gamma = 1/\gamma^3 = 2.4\times10^{-12}$.
+
+**점검** $E = cB$ 에 가깝고($\beta \approx 1$) $\mathbf{E}\perp\mathbf{B}$ 이며 $10^{-16}\ \mathrm{s}$ 짜리 펄스이므로, 관측점에서 이 장은 지나가는 **전자기파 펄스**처럼 보인다. 빠른 전하를 '광자 구름'으로 보는 등가 광자 방법(STEP 5)의 출발점이다.
+
+#### ✔ 바로 확인
+
+1. (O/X) 등속 운동하는 점전하의 전기장은 전하의 지연 위치(빛이 출발한 위치)를 향한다.
+2. $\beta = 0.80$ 인 전하의 옆쪽 장은 같은 거리의 정지 쿨롱 장의 몇 배인가?
+3. 빈칸: 빠른 전하의 장은 운동에 수직인 방향으로 각 폭 약 (    ) 안에 몰린다.
+
+<details>
+<summary>정답</summary>
+
+1. X — 현재 위치에서 곧게 뻗어 나온다(등속 운동일 때).
+2. $\gamma = 1.67$ 배
+3. $1/\gamma$
+
+</details>
