@@ -4,7 +4,7 @@ Sims.register('mj-mohr-circle', {
   caption: '대칭 텐서 T의 성분 T₁₁, T₂₂, T₁₂를 정하고 좌표축을 각 θ만큼 돌린다(수동 변환: T′ = RTRᵀ, R₁₁ = R₂₂ = cos θ, R₁₂ = −R₂₁ = sin θ). 왼쪽은 돌린 축에 맞춘 작은 정사각형 요소에 작용하는 법선 성분(바깥쪽이 +)과 전단 성분, 가운데는 점 (T′₁₁, T′₁₂)가 그리는 모어 원, 오른쪽은 단위원 위의 a = ê′₁과 그 상 Ta(크기는 줄여 그림)이다. 전단 성분이 0이 되는 각에서 점은 가로축 위의 주값에 놓이고, a와 Ta가 나란해진다. 대각합과 행렬식은 θ와 무관하다.',
   init: function (api) {
     var st = { a: 30, b: -10, s: 20, th: 0, snap: 0 };
-    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 2.05 : 0.42; }, label: '돌린 요소의 변형력, 모어 원, 벡터 a와 Ta' });
+    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 2.9 : (w < 900 ? 1.0 : 0.42); }, label: '돌린 요소의 변형력, 모어 원, 벡터 a와 Ta' });
     var ctx = cv.ctx;
     var rP = api.readout('T′₁₁, T′₂₂, T′₁₂ ');
     var rL = api.readout('주값과 주축 ');
@@ -45,19 +45,28 @@ Sims.register('mj-mohr-circle', {
       ctx.beginPath(); ctx.moveTo(x2, y2); ctx.lineTo(x2 - ux * hs - uy * hs * 0.42, y2 - uy * hs + ux * hs * 0.42);
       ctx.lineTo(x2 - ux * hs + uy * hs * 0.42, y2 - uy * hs - ux * hs * 0.42); ctx.closePath(); ctx.fillStyle = col; ctx.fill();
     }
+    function wrap(s, x, y, maxw, col, size) {
+      ctx.font = (size || 12) + 'px ' + T.fontBody; ctx.fillStyle = col; ctx.textAlign = 'left';
+      var words = s.split(' '), line = '', n = 0;
+      words.forEach(function (wd) { var t = line ? line + ' ' + wd : wd; if (ctx.measureText(t).width > maxw && line) { ctx.fillText(line, x, y + n * 16); n++; line = wd; } else line = t; });
+      if (line) ctx.fillText(line, x, y + n * 16);
+    }
     function text(s, x, y, col, al, bold, size) { ctx.font = (bold ? '600 ' : '') + (size || 13) + 'px ' + T.fontBody; ctx.fillStyle = col; ctx.textAlign = al || 'left'; ctx.fillText(s, x, y); }
 
     function draw() {
       T = api.tokens();
       var w = cv.w, h = cv.h, narrow = w < 560;
       ctx.clearRect(0, 0, w, h);
-      var pw = narrow ? w : w / 3, ph = narrow ? h / 3 : h;
-      var boxes = [0, 1, 2].map(function (i) { return narrow ? { x: 0, y: i * ph, w: pw, h: ph } : { x: i * pw, y: 0, w: pw, h: ph }; });
+      var mid = !narrow && w < 900, boxes;
+      if (narrow) boxes = [0, 1, 2].map(function (i) { return { x: 0, y: i * h / 3, w: w, h: h / 3 }; });
+      else if (mid) boxes = [{ x: 0, y: 0, w: w / 2, h: h / 2 }, { x: w / 2, y: 0, w: w / 2, h: h / 2 }, { x: 0, y: h / 2, w: w / 2, h: h / 2 }];
+      else boxes = [0, 1, 2].map(function (i) { return { x: i * w / 3, y: 0, w: w / 3, h: h }; });
+      var NH = 56;   // 패널 아래 설명 칸
       var R = rotated(st.th), P = principal(), t = st.th * Math.PI / 180, c = Math.cos(t), s = Math.sin(t);
       boxes.forEach(function (b) { ctx.fillStyle = T.figPaper; ctx.fillRect(b.x + 4, b.y + 4, b.w - 8, b.h - 8); ctx.strokeStyle = T.figLine; ctx.lineWidth = 1; ctx.strokeRect(b.x + 4, b.y + 4, b.w - 8, b.h - 8); });
       var e1 = [c, s], e2 = [-s, c];   // 화면에서는 y가 위로
       // ① 돌린 요소
-      var b = boxes[0], cx = b.x + b.w / 2, cy = b.y + b.h / 2 + 8, half = Math.min(b.w, b.h) * 0.16, k = Math.min(b.w, b.h) * 0.2 / 100;
+      var b = boxes[0], cx = b.x + b.w / 2, cy = b.y + (b.h - NH) / 2 + 14, half = Math.min(b.w, b.h - NH) * 0.15, k = Math.min(b.w, b.h - NH) * 0.24 / 100;
       text('① 돌린 축에 맞춘 요소', b.x + 14, b.y + 24, T.figInk, 'left', true);
       function S(p) { return [cx + p[0], cy - p[1]]; }
       ctx.strokeStyle = T.figLine; ctx.setLineDash([3, 4]); ctx.beginPath(); ctx.moveTo(cx - half * 2.3, cy); ctx.lineTo(cx + half * 2.3, cy); ctx.moveTo(cx, cy - half * 2.3); ctx.lineTo(cx, cy + half * 2.3); ctx.stroke(); ctx.setLineDash([]);
@@ -81,32 +90,30 @@ Sims.register('mj-mohr-circle', {
         });
       });
       [[e1, 'ê′₁'], [e2, 'ê′₂']].forEach(function (f) { var q = S([f[0][0] * half * 2.15, f[0][1] * half * 2.15]); var o = S([0, 0]); arrow(o[0], o[1], q[0], q[1], T.figInk, 1.3); var q2 = S([f[0][0] * half * 2.45, f[0][1] * half * 2.45]); text(f[1], q2[0], q2[1] + 5, T.figInk, 'center', true); });
-      text('빨강: 법선 성분 (바깥쪽이 +)   파랑: 전단 성분', b.x + 14, b.y + b.h - 16, T.figMuted, 'left', false, 12);
+      wrap('빨강: 법선 성분 (바깥쪽이 +), 파랑: 전단 성분. 회색 점선은 원래 x, y축', b.x + 14, b.y + b.h - NH + 18, b.w - 28, T.figMuted);
       // ② 모어 원
       b = boxes[1];
       text('② 모어 원', b.x + 14, b.y + 24, T.figInk, 'left', true);
       var ext = Math.max(50, Math.ceil((Math.max(Math.abs(P.m + P.r), Math.abs(P.m - P.r), P.r) + 5) / 50) * 50);
-      var mx = b.x + b.w / 2, my = b.y + b.h / 2 + 8, ms = Math.min(b.w, b.h - 70) / 2 / ext * 0.92;
+      var mx = b.x + b.w / 2, my = b.y + (b.h - NH) / 2 + 14, ms = Math.min(b.w - 40, b.h - NH - 60) / 2 / ext;
       function M(u, v) { return [mx + u * ms, my - v * ms]; }
       ctx.strokeStyle = T.figInk; ctx.lineWidth = 1;
       var a1 = M(-ext, 0), a2 = M(ext, 0); arrow(a1[0], a1[1], a2[0] + 6, a2[1], T.figInk, 1.1);
       var a3 = M(0, -ext), a4 = M(0, ext); arrow(a3[0], a3[1], a4[0], a4[1] - 6, T.figInk, 1.1);
       text('T′₁₁', a2[0] + 2, a2[1] + 18, T.figInk, 'right', false, 12); text('T′₁₂', a4[0] + 6, a4[1] + 8, T.figInk, 'left', false, 12);
-      text(fm(-ext, 0), a1[0], a1[1] + 16, T.figMuted, 'center', false, 11); text(fm(ext, 0), a2[0] - 6, a2[1] - 6, T.figMuted, 'center', false, 11);
       var C0 = M(P.m, 0);
       ctx.beginPath(); ctx.arc(C0[0], C0[1], P.r * ms, 0, 2 * Math.PI); ctx.strokeStyle = T.figBlue; ctx.lineWidth = 2; ctx.stroke();
       var p1 = M(R.p11, R.p12), p2 = M(R.p22, -R.p12);
       ctx.strokeStyle = T.figMuted; ctx.lineWidth = 1.2; ctx.setLineDash([4, 3]); ctx.beginPath(); ctx.moveTo(p1[0], p1[1]); ctx.lineTo(p2[0], p2[1]); ctx.stroke(); ctx.setLineDash([]);
       var r0 = M(st.a, st.s); ctx.beginPath(); ctx.arc(r0[0], r0[1], 4, 0, 2 * Math.PI); ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.5; ctx.stroke();
-      [[P.l1, 'λ₁'], [P.l2, 'λ₂']].forEach(function (q, n) { var Q = M(q[0], 0); ctx.beginPath(); ctx.arc(Q[0], Q[1], 5, 0, 2 * Math.PI); ctx.fillStyle = T.figViolet; ctx.fill(); if (P.r > 1) text(q[1] + ' = ' + fm(q[0]), Q[0] + (n ? -6 : 6), Q[1] + 18, T.figViolet, n ? 'right' : 'left', true, 12); });
+      [[P.l1, 'λ₁'], [P.l2, 'λ₂']].forEach(function (q, n) { var Q = M(q[0], 0); ctx.beginPath(); ctx.arc(Q[0], Q[1], 5, 0, 2 * Math.PI); ctx.fillStyle = T.figViolet; ctx.fill(); if (P.r > 1) text(q[1], Q[0] + (n ? -6 : 6), Q[1] - 8, T.figViolet, n ? 'right' : 'left', true, 13); });
       ctx.beginPath(); ctx.arc(p1[0], p1[1], 7, 0, 2 * Math.PI); ctx.fillStyle = T.figRed; ctx.fill();
       ctx.beginPath(); ctx.arc(p2[0], p2[1], 5, 0, 2 * Math.PI); ctx.fillStyle = T.figPanel; ctx.fill(); ctx.strokeStyle = T.figRed; ctx.lineWidth = 2; ctx.stroke();
-      text('빨간 점 (T′₁₁, T′₁₂), 속 빈 점 (T′₂₂, −T′₁₂)', b.x + 14, b.y + b.h - 34, T.figMuted, 'left', false, 12);
-      text('검은 원 = θ = 0의 점. θ가 늘면 점은 원을 2θ만큼 돈다', b.x + 14, b.y + b.h - 16, T.figMuted, 'left', false, 12);
+      wrap('빨간 점 (T′₁₁, T′₁₂), 속 빈 점 (T′₂₂, −T′₁₂), 검은 고리는 θ = 0의 점. θ가 늘면 점은 원을 2θ만큼 (시계 방향으로) 돈다. 보라: 주값 λ₁, λ₂', b.x + 14, b.y + b.h - NH + 2, b.w - 28, T.figMuted);
       // ③ a = ê′₁ 과 Ta
       b = boxes[2];
       text('③ a = ê′₁ 과 Ta', b.x + 14, b.y + 24, T.figInk, 'left', true);
-      var qx = b.x + b.w / 2, qy = b.y + b.h / 2 + 8, ru = Math.min(b.w, b.h - 70) * 0.36, lam = Math.max(Math.abs(P.l1), Math.abs(P.l2), 1);
+      var qx = b.x + b.w / 2, qy = b.y + (b.h - NH) / 2 + 14, ru = Math.min(b.w - 60, b.h - NH - 60) * 0.42, lam = Math.max(Math.abs(P.l1), Math.abs(P.l2), 1);
       ctx.beginPath(); ctx.arc(qx, qy, ru, 0, 2 * Math.PI); ctx.strokeStyle = T.figInk; ctx.lineWidth = 1; ctx.setLineDash([4, 4]); ctx.stroke(); ctx.setLineDash([]);
       ctx.beginPath();
       for (var i = 0; i <= 120; i++) { var an = i / 120 * 2 * Math.PI, vx = Math.cos(an), vy = Math.sin(an), X = (st.a * vx + st.s * vy) / lam, Y = (st.s * vx + st.b * vy) / lam; var pp = [qx + X * ru, qy - Y * ru]; if (i) ctx.lineTo(pp[0], pp[1]); else ctx.moveTo(pp[0], pp[1]); }
@@ -117,8 +124,8 @@ Sims.register('mj-mohr-circle', {
       arrow(qx, qy, qx + c * ru, qy - s * ru, T.figInk, 2.6);
       text('a', qx + c * (ru + 14), qy - s * (ru + 14) + 5, T.figInk, 'center', true);
       text('Ta', qx + Ta[0] * ru + (Ta[0] >= 0 ? 10 : -10), qy - Ta[1] * ru - 8, T.figRed, Ta[0] >= 0 ? 'left' : 'right', true);
-      text('Ta의 크기는 1/' + fm(lam, 1) + '로 줄여 그림', b.x + 14, b.y + b.h - 34, T.figMuted, 'left', false, 12);
-      text(par ? 'a ∥ Ta: a가 주축 (전단 성분 0)' : 'a·Ta = T′₁₁,  a에 수직인 성분 = T′₁₂', b.x + 14, b.y + b.h - 16, par ? T.figViolet : T.figMuted, 'left', par, 12);
+      wrap('Ta와 타원(단위원의 상)은 1/' + fm(lam, 1) + '로 줄여 그림. a·Ta = T′₁₁, ê′₂·Ta = T′₁₂', b.x + 14, b.y + b.h - NH + 2, b.w - 28, T.figMuted);
+      if (par) text('a ∥ Ta: a가 주축 (전단 성분 0)', b.x + 14, b.y + 46, T.figViolet, 'left', true, 13);
       // 읽기 값
       rP.set(fm(R.p11) + ', ' + fm(R.p22) + ', ' + fm(R.p12));
       rL.set(P.r < 0.05 ? fm(P.m) + ' (중근, 모든 방향이 주축)' : fm(P.l1) + ' (θ = ' + fm(P.t1) + '°), ' + fm(P.l2) + ' (θ = ' + fm(P.t2) + '°)');

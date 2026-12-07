@@ -49,7 +49,7 @@ Sims.register('mj-brachistochrone-race', {
       var userP = [[0, 0]].concat(st.user.map(function (q) { return [q[0] * L, q[1] * H]; }), [[L, H]]);
       curves = [
         { key: 'line', name: '직선', col: 'figMuted', P: [[0, 0], [L, H]] },
-        { key: 'arc', name: '원호', col: 'figTeal', P: sample(function (u) { var p = u * ph1; return [R - R * Math.cos(p), R * Math.sin(p)]; }, 600) },
+        { key: 'arc', name: '원호', col: 'figViolet', P: sample(function (u) { var p = u * ph1; return [R - R * Math.cos(p), R * Math.sin(p)]; }, 600) },
         { key: 'par', name: '포물선', col: 'figGreen', P: sample(function (u) { var x = u * L; return [x, H * (1 - (1 - x / L) * (1 - x / L))]; }, 600) },
         { key: 'cyc', name: '사이클로이드', col: 'figBlue', P: sample(function (u) { var t = u * th1; return [a * (t - Math.sin(t)), a * (1 - Math.cos(t))]; }, 800),
           exact: th1 * Math.sqrt(a / G), a: a, th1: th1 },
@@ -110,7 +110,7 @@ Sims.register('mj-brachistochrone-race', {
       U.P.slice(1, -1).forEach(function (p) { var q = X(p); ctx.beginPath(); ctx.arc(q[0], q[1], 8, 0, 2 * Math.PI); ctx.strokeStyle = T.figAmber; ctx.lineWidth = 2; ctx.fillStyle = T.figSoftAmber; ctx.fill(); ctx.stroke(); });
       curves.forEach(function (cu) { if (cu.T || cu.exact != null) bead(posAt(cu, st.t), T[cu.col], T); });
       ctx.fillStyle = T.figInk; [O, E].forEach(function (q) { ctx.beginPath(); ctx.arc(q[0], q[1], 4, 0, 2 * Math.PI); ctx.fill(); });
-      ctx.font = '13px ' + T.fontBody; ctx.textAlign = 'left'; ctx.fillText('출발', O[0] + 8, O[1] + 16);
+      ctx.font = '13px ' + T.fontBody; ctx.textAlign = 'left'; ctx.fillText('출발', O[0] + 10, O[1] - 6);
       ctx.textAlign = 'right'; ctx.fillText('도착 (L, H)', E[0] - 8, E[1] + (E[1] > V.plot.y + V.plot.h - 30 ? -10 : 18));
       // 표
       var sorted = curves.slice().sort(function (p, q) { return p.time - q.time; });
@@ -130,9 +130,10 @@ Sims.register('mj-brachistochrone-race', {
       ctx.font = '12px ' + T.fontBody; ctx.fillStyle = T.figMuted;
       var notes = ['경과 시간 ' + f3(Math.min(st.t, maxTime())) + ' s', 'L/H = ' + (st.L / st.H).toFixed(3) + (st.L / st.H > Math.PI / 2 + 1e-3 ? ' > π/2: 사이클로이드가' : ''), st.L / st.H > Math.PI / 2 + 1e-3 ? '도착점보다 더 내려갔다 올라온다' : ''];
       notes.forEach(function (s, n) { if (s) ctx.fillText(s, tx, ty + 26 + 5 * 24 + 6 + n * 18); });
+      if (!st.done) { rFast.set('경주 중…'); rCyc.set('…'); rUser.set('…'); return; }
       rFast.set(sorted[0].name + ' ' + f3(sorted[0].time) + ' s');
-      rCyc.set(f3(curves[3].time) + ' s (θ₁ = ' + (st.cyc.th1 * 180 / Math.PI).toFixed(1) + '°, a = ' + st.cyc.a.toFixed(3) + ' m)');
-      rUser.set(isFinite(U.time) ? f3(U.time) + ' s' : '출발 높이까지 올라가 멈춘다');
+      rCyc.set(f3(curves[3].time) + ' s (a = ' + st.cyc.a.toFixed(3) + ' m)');
+      rUser.set(isFinite(U.time) ? f3(U.time) + ' s' : '출발 높이에 닿아 멈춘다');
     }
     var isoStarts = [0.02, Math.PI / 4, Math.PI / 2, 3 * Math.PI / 4];
     function drawIso(T) {
