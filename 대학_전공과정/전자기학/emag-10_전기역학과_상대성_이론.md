@@ -711,3 +711,161 @@ $$
 3. $\partial_\mu G^{\mu\nu} = 0$
 
 </details>
+
+### ⑧ 공변 꼴의 로런츠 힘
+
+#### $dp^\mu/d\tau = qF^{\mu\nu}U_\nu$
+
+장이 전하를 움직이는 법칙도 4차원 꼴로 쓸 수 있다. 4-운동량의 고유 시간 변화율 $dp^\mu/d\tau$ 는 4-벡터이고, 전하 $q$ (불변량)와 장 $F^{\mu\nu}$ 와 입자의 4-속도 $U_\nu$ 로 만들 수 있는 가장 단순한 4-벡터는 $qF^{\mu\nu}U_\nu$ 이다.
+
+$$
+\frac{dp^\mu}{d\tau} = qF^{\mu\nu}U_\nu, \qquad U_\nu = \gamma_u(c,\ -\mathbf{u})
+$$
+
+성분을 풀어 확인한다.
+
+- **공간 성분($\mu = i$)**: $q\left[F^{i0}U_0 + F^{ij}U_j\right] = q\gamma_u\left[E_i + \varepsilon_{ijk}u_jB_k\right] = q\gamma_u(\mathbf{E} + \mathbf{u}\times\mathbf{B})_i$. 왼쪽은 $d\mathbf{p}/d\tau = \gamma_u\,d\mathbf{p}/dt$ 이므로 $d\mathbf{p}/dt = q(\mathbf{E} + \mathbf{u}\times\mathbf{B})$, 상대론적 운동량 $\mathbf{p} = \gamma_um\mathbf{u}$ 에 대한 **로런츠 힘**이다.
+- **시간 성분($\mu = 0$)**: $qF^{0j}U_j = q(-E_j/c)(-\gamma_uu_j) = q\gamma_u\mathbf{E}\cdot\mathbf{u}/c$. 왼쪽은 $\dfrac{d}{d\tau}\dfrac{E}{c} = \dfrac{\gamma_u}{c}\dfrac{dE}{dt}$ 이므로 $dE/dt = q\mathbf{E}\cdot\mathbf{u}$. **일률 식**이며, 자기장이 일을 하지 않는다는 전자기학 4 의 결론이 들어 있다.
+
+(sympy 로 $qF^{\mu\nu}U_\nu$ 의 네 성분을 계산해 확인하였다. 여기서 $E$ 는 입자 에너지, $E_j$ 는 전기장 성분이다.) 이 식이 로런츠 힘의 '정의'로서 모든 기준틀에서 성립하므로, ③에서 가정으로 썼던 "로런츠 힘이 모든 기준틀에서 같은 꼴"이 텐서 구조로 정당화된다.
+
+$F^{\mu\nu}$ 가 반대칭이므로 $U_\mu\,dp^\mu/d\tau = qF^{\mu\nu}U_\mu U_\nu = 0$ 이다. 고전역학 10 에서 본 대로 4-가속도는 4-속도에 '수직'이어야 하고($U^2 = c^2$ 이 일정하므로), 전자기력은 이 조건을 자동으로 만족한다. **전자기력은 입자의 정지 질량을 바꾸지 않는다.**
+
+> [!NOTE]
+> **라그랑지안과 작용** 고전역학 3 '속도 의존 퍼텐셜'의 전하의 라그랑지안 $\mathcal{L} = -mc^2/\gamma_u - qV + q\mathbf{u}\cdot\mathbf{A}$ 를 시간으로 적분한 작용은 $S = -mc\int d\tau - q\int A_\mu\,dx^\mu$ 로, 두 항이 모두 불변량이다. 공변 로런츠 힘은 이 작용의 오일러–라그랑주 방정식이다. 일반화 운동량은 $\mathbf{p} + q\mathbf{A}$ 이며, 이것이 양자역학에서 $\mathbf{p} \to \mathbf{p} - q\mathbf{A}$ 로 들어간다.
+
+#### 힘 밀도
+
+전하 구름이면 $q U_\nu$ 를 $J_\nu$ 로 바꾼 $f^\mu = F^{\mu\nu}J_\nu$ 가 단위 부피당 4-힘이다. 공간 성분은 $\rho\mathbf{E} + \mathbf{J}\times\mathbf{B}$, 시간 성분은 $\mathbf{J}\cdot\mathbf{E}/c$ 로, 전자기학 7 의 운동량·에너지 보존 식에 나온 힘 밀도와 일률 밀도이다.
+
+#### ✔ 바로 확인
+
+1. (O/X) $dp^\mu/d\tau = qF^{\mu\nu}U_\nu$ 의 시간 성분은 전기장이 하는 일률을 준다.
+2. 전자기력이 정지 질량을 바꾸지 않는 까닭을 $F^{\mu\nu}$ 의 성질로 한 줄로 쓰시오.
+3. 빈칸: 전하 밀도·전류 밀도에 작용하는 힘 밀도 4-벡터는 $f^\mu = (\qquad)$ 이다.
+
+<details>
+<summary>정답</summary>
+
+1. O — $dE/dt = q\mathbf{E}\cdot\mathbf{u}$
+2. 반대칭이므로 $U_\mu F^{\mu\nu}U_\nu = 0$, 곧 $d(U^2)/d\tau = 0$.
+3. $F^{\mu\nu}J_\nu$
+
+</details>
+
+### ⑨ 장의 불변량
+
+#### 두 불변량
+
+4-벡터에서 $A_\mu A^\mu$ 가 불변량이었듯, 텐서에서도 지표를 모두 축약하면 불변량이 된다.
+
+$$
+\begin{aligned}
+F_{\mu\nu}F^{\mu\nu} &= 2\left(B^2 - \frac{E^2}{c^2}\right) \\
+F_{\mu\nu}G^{\mu\nu} &= -\frac{4}{c}\,\mathbf{E}\cdot\mathbf{B}
+\end{aligned}
+$$
+
+(sympy 로 계산하였다.) 그러므로 **$E^2 - c^2B^2$ 과 $\mathbf{E}\cdot\mathbf{B}$ 는 모든 관성 기준틀에서 같다.** 임의의 장과 임의 방향의 부스트에 대해 수치로 확인한 결과도 소수점 끝자리까지 같았다(검산 스크립트). 이 두 불변량만으로 다음이 결정된다.
+
+| 불변량 | 결론 |
+|---|---|
+| $\mathbf{E}\cdot\mathbf{B} = 0$, $E < cB$ | 전기장이 0 인 기준틀이 있다($B' = \sqrt{B^2 - E^2/c^2}$) |
+| $\mathbf{E}\cdot\mathbf{B} = 0$, $E > cB$ | 자기장이 0 인 기준틀이 있다($E' = \sqrt{E^2 - c^2B^2}$) |
+| $\mathbf{E}\cdot\mathbf{B} = 0$, $E = cB$ | 모든 기준틀에서 $E = cB$, $\mathbf{E}\perp\mathbf{B}$ (평면파와 같은 '빛꼴' 장) |
+| $\mathbf{E}\cdot\mathbf{B} \ne 0$ | 어떤 기준틀에서도 $\mathbf{E}$ 나 $\mathbf{B}$ 가 0 이 될 수 없다. 대신 $\mathbf{E}\parallel\mathbf{B}$ 인 기준틀이 있다 |
+
+- 한 기준틀에서 수직인 두 장은 모든 기준틀에서 수직이다($\mathbf{E}\cdot\mathbf{B} = 0$ 유지).
+- 전기장만 있는 정전기 배치(정지 전하)는 어느 기준틀에서 보아도 $E > cB$ 이고, 정자기 배치(정상 전류만, 알짜 전하 0)는 $E < cB$ 이다.
+- 진공 속 평면파는 두 불변량이 모두 0 이어서, 어떤 기준틀로도 '빛이 아닌 것'으로 바꿀 수 없다. 빛을 따라잡아도 장이 정지해 보이지 않는다(아인슈타인의 16 세 때 질문).
+
+#### $\mathbf{E}\parallel\mathbf{B}$ 인 기준틀 찾기
+
+$\mathbf{E}\times\mathbf{B} \ne 0$ 이면 그 방향으로 움직이는 기준틀을 찾는다. 속도 $\mathbf{v} \parallel \mathbf{E}\times\mathbf{B}$ 는 두 장에 모두 수직이므로 두 장이 가로 성분만 갖고, 변환 뒤 $\mathbf{E}'\times\mathbf{B}' = 0$ 을 요구하면
+
+$$
+\frac{\beta}{1 + \beta^2} = \frac{c\,\lvert\mathbf{E}\times\mathbf{B}\rvert}{E^2 + c^2B^2}
+$$
+
+이다. 오른쪽은 전자기학 7 의 '운동량 밀도 × $c$ ÷ 에너지 밀도', 곧 $c\,g/u$ 이며 늘 $\frac{1}{2}$ 이하이다. 따라서 $\beta < 1$ 인 근이 늘 있다.
+
+#### 예제 8 — 장을 나란하게 만드는 기준틀
+
+$\mathbf{E} = 3.00\times10^5\ \mathrm{V/m}\ \hat{\mathbf{x}}$, $\mathbf{B} = 1.00\ \mathrm{mT}\ (\hat{\mathbf{x}} + \hat{\mathbf{y}})$ 이다. (1) 두 불변량을 구하고 어떤 기준틀이 가능한지 판정하시오. (2) $\mathbf{E}'\parallel\mathbf{B}'$ 인 기준틀의 속도를 구하시오. (3) 그 기준틀의 $E'$, $B'$ 를 구하고 불변량을 확인하시오.
+
+**풀이**
+1. $\mathbf{E}\cdot\mathbf{B} = 3.00\times10^5\times1.00\times10^{-3} = 300\ \mathrm{V\cdot T/m} \ne 0$ 이므로 장 하나를 없앨 수는 없다. $E^2 - c^2B^2 = 9.00\times10^{10} - (2.998\times10^5)^2\times2 = -8.98\times10^{10}\ \mathrm{V^2/m^2}$.
+2. $\mathbf{E}\times\mathbf{B} = 300\,\hat{\mathbf{z}}$, $c\lvert\mathbf{E}\times\mathbf{B}\rvert/(E^2 + c^2B^2) = 8.994\times10^{10}/2.698\times10^{11} = 0.3334$. $\beta^2 - 3.000\beta + 1 = 0$ 의 작은 근 $\beta = 0.382$, $+z$ 방향.
+3. $\gamma = 1.082$. 변환하면 $\mathbf{E}' = (2.01\times10^5,\ 1.24\times10^5,\ 0)\ \mathrm{V/m}$, $\mathbf{B}' = (1.08,\ 0.668,\ 0)\ \mathrm{mT}$ 로 둘의 성분 비가 같다(나란하다). $E' = 2.36\times10^5\ \mathrm{V/m}$, $B' = 1.27\ \mathrm{mT}$, $E'B' = 300$, $E'^2 - c^2B'^2 = -8.98\times10^{10}$ 으로 불변량이 그대로이다.
+
+**점검** $\mathbf{E}\parallel\mathbf{B}$ 기준틀에서 $E'B' = \mathbf{E}\cdot\mathbf{B}$, $E'^2 - c^2B'^2$ 이 불변량이므로 $E'$, $B'$ 는 두 불변량만으로 정해진다(그 기준틀에서 장의 '정규형'). 나란한 방향으로 더 부스트해도 두 장은 바뀌지 않으므로 그런 기준틀은 무수히 많다.
+
+#### ✔ 바로 확인
+
+1. (O/X) 어떤 기준틀에서 $\mathbf{E}\perp\mathbf{B}$ 이면 모든 기준틀에서 $\mathbf{E}\perp\mathbf{B}$ 이다.
+2. 정지한 점전하의 장을 어떤 기준틀에서 보아도 $cB < E$ 인 까닭은?
+3. $\mathbf{E}\cdot\mathbf{B} \ne 0$ 인 장에서 자기장이 0 인 기준틀이 있는가?
+
+<details>
+<summary>정답</summary>
+
+1. O — $\mathbf{E}\cdot\mathbf{B}$ 가 불변량
+2. 정지 기준틀에서 $E^2 - c^2B^2 = E^2 > 0$ 이고 이 값이 불변이므로
+3. 없다 — 있다면 그 기준틀에서 $\mathbf{E}\cdot\mathbf{B} = 0$ 이 되어 불변성에 어긋난다.
+
+</details>
+
+### ⑩ 균일한 자기장 속의 상대론적 입자 — 사이클로트론과 싱크로트론
+
+#### 사이클로트론 진동수와 자기 강성
+
+$\mathbf{E} = 0$ 이면 ⑧의 시간 성분에서 $E$ 와 $\gamma_u$ 가 일정하다. 공간 성분은 $\gamma_um\,d\mathbf{u}/dt = q\mathbf{u}\times\mathbf{B}$ 로, 전자기학 4 의 식에서 $m$ 을 $\gamma_um$ 으로 바꾼 것이다. 따라서
+
+$$
+\omega = \frac{qB}{\gamma_um}, \qquad r = \frac{\gamma_umu_\perp}{\lvert q\rvert B} = \frac{p_\perp}{\lvert q\rvert B}
+$$
+
+이다. 공변 꼴에서도 같은 결론이 나온다. $dU^\mu/d\tau = (q/m)F^\mu{}_\nu U^\nu$ 에서 $F^\mu{}_\nu$ 는 자기장만 있을 때 $xy$ 공간의 회전 생성원이고, 4-속도는 **고유 시간**에 대해 비상대론적 진동수 $qB/m$ 으로 돈다(문제 16). 실험실 시간으로는 $d\tau = dt/\gamma_u$ 이므로 $qB/\gamma_um$ 이다.
+
+반지름 식을 뒤집으면 $B r = p/q$ 이다. 이 곱 **자기 강성**(magnetic rigidity) $B\rho$ 는 원하는 운동량의 입자를 반지름 $\rho$ 로 휘는 데 필요한 장을 정한다. 단전하 입자에 대해
+
+$$
+B\rho\ [\mathrm{T\cdot m}] = 3.336\ p\ [\mathrm{GeV}/c]
+$$
+
+이다($1\ \mathrm{GeV}/c$ 의 운동량을 $e$ 로 나눈 값 $10^9/c$).
+
+<!-- 그림 요청: 운동 에너지에 따른 사이클로트론 진동수 그래프. 가로축 운동 에너지 K(0 ~ 2000 MeV, 로그 눈금 아님), 세로축 f/f₀ = 1/γ = mc²/(mc² + K)(0 ~ 1). 양성자 곡선(mc² = 938.3 MeV) 하나를 실선으로, K = 9.38 MeV 에서 f/f₀ = 0.990(1 % 감소) 점과 K = 938.3 MeV 에서 0.5 점을 표시. 작은 삽입 그래프에 전자 곡선(mc² = 0.511 MeV, 가로축 0 ~ 2 MeV)과 K = 5.11 keV 의 1 % 점. -->
+
+#### 사이클로트론의 한계와 싱크로트론
+
+고정된 교류 진동수로 가속하는 사이클로트론은 '진동수가 에너지와 무관하다'는 비상대론적 성질에 기대므로 $\gamma$ 가 커지면 입자가 가속 전압과 박자를 잃는다. 해결책은 두 가지이다.
+
+- **싱크로사이클로트론**: 입자 묶음이 가속되는 동안 교류 진동수를 $qB/\gamma m$ 에 맞춰 낮춘다.
+- **싱크로트론**: 반지름 $\rho$ 를 고정하고 자기장을 운동량에 비례해 올린다($B = p/q\rho$). 가속 공동의 진동수는 회전 진동수 $\beta c/2\pi R$ ($R$ 은 평균 반지름)에 맞춘다. 입자가 $\beta \approx 1$ 이 되면 회전 진동수는 거의 일정하다.
+
+#### 예제 9 — 사이클로트론의 한계와 대형 강입자 충돌기의 자석
+
+(1) 양성자와 전자의 회전 진동수가 비상대론적 값보다 1 % 줄어드는 운동 에너지를 구하시오. (2) 대형 강입자 충돌기는 둘레 $26.66\ \mathrm{km}$ 이고, 휘는 자석 구간의 곡률 반지름이 $2804\ \mathrm{m}$ 이다. $7.0\ \mathrm{TeV}$ 양성자에 필요한 자기장과, 주입 에너지 $450\ \mathrm{GeV}$ 에서의 자기장을 구하시오. (3) 자석 속에서의 $\omega/2\pi$ 와 실제 회전 진동수 $c/26.66\ \mathrm{km}$ 를 비교하고 차이를 설명하시오.
+
+**풀이**
+1. $1/\gamma = 0.99$ 이면 $K = (\gamma - 1)mc^2 = 0.0101mc^2$: 양성자 $9.5\ \mathrm{MeV}$, 전자 $5.2\ \mathrm{keV}$.
+2. $p \approx E/c$ 이므로 $B = 3.336\times7000/2804 = 8.33\ \mathrm{T}$, 주입 때는 $3.336\times450/2804 = 0.535\ \mathrm{T}$. 가속하는 동안 자기장을 약 16 배 올린다.
+3. $\gamma = 7.46\times10^3$, $\omega/2\pi = eB/(2\pi\gamma m_p) = 17.0\ \mathrm{kHz}$. 실제 회전 진동수는 $2.998\times10^8/26\,660 = 11.25\ \mathrm{kHz}$ 이다. 비 $0.661$ 은 $2\pi\times2804/26\,660 = 0.661$ 과 같다. 둘레의 약 3 분의 2 만 휘는 자석이고 나머지는 직선 구간(가속 공동, 검출기, 집속 자석)이기 때문이다.
+
+**점검** 전자 사이클로트론은 수 keV 에서 이미 박자를 잃으므로 쓸모가 없고, 전자는 처음부터 선형 가속기나 싱크로트론으로 가속한다. 8.33 T 는 초전도 자석이라야 낼 수 있는 값으로, 충돌기의 최고 에너지는 결국 터널 둘레와 자석 기술이 정한다.
+
+#### ✔ 바로 확인
+
+1. (O/X) 균일한 자기장 속 상대론적 입자의 회전 진동수는 에너지가 커질수록 줄어든다.
+2. 운동량 $1.0\ \mathrm{GeV}/c$ 인 양성자를 $1.0\ \mathrm{T}$ 로 휠 때 곡률 반지름은?
+3. 싱크로트론에서 입자가 가속되는 동안 반지름을 일정하게 두려면 무엇을 바꾸는가?
+
+<details>
+<summary>정답</summary>
+
+1. O — $\omega = qB/\gamma_um$
+2. $3.3\ \mathrm{m}$ — $B\rho = 3.336\ \mathrm{T\cdot m}$
+3. 자기장을 운동량에 비례해 올린다(가속 진동수도 맞춘다).
+
+</details>
