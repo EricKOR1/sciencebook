@@ -359,10 +359,10 @@ $$
 |---|---|
 | 원천: $\mu_0\mathbf{J}$ | 원천: $-\partial\mathbf{B}/\partial t$ |
 | 앙페르 고리: $\oint\mathbf{B}\cdot d\mathbf{l} = \mu_0I_\text{안}$ | 패러데이 고리: $\oint\mathbf{E}\cdot d\mathbf{l} = -d\Phi/dt$ |
-| 비오–사바르: $\mathbf{B} = \dfrac{\mu_0}{4\pi}\displaystyle\int\frac{\mathbf{J}\times\hat{\boldsymbol{\mathcal{R}}}}{\mathcal{R}^2}d\tau'$ | $\mathbf{E} = -\dfrac{1}{4\pi}\dfrac{\partial}{\partial t}\displaystyle\int\frac{\mathbf{B}\times\hat{\boldsymbol{\mathcal{R}}}}{\mathcal{R}^2}d\tau'$ |
+| 비오–사바르: $\mathbf{B} = \dfrac{\mu_0}{4\pi}\displaystyle\int\frac{\mathbf{J}\times(\mathbf{r}-\mathbf{r}')}{\lvert\mathbf{r}-\mathbf{r}'\rvert^3}d\tau'$ | $\mathbf{E} = -\dfrac{1}{4\pi}\dfrac{\partial}{\partial t}\displaystyle\int\frac{\mathbf{B}\times(\mathbf{r}-\mathbf{r}')}{\lvert\mathbf{r}-\mathbf{r}'\rvert^3}d\tau'$ |
 | 긴 직선 전류 둘레의 원형 $\mathbf{B}$ | 긴 솔레노이드 둘레의 원형 $\mathbf{E}$ |
 
-여기서 $\boldsymbol{\mathcal{R}} = \mathbf{r} - \mathbf{r}'$ 은 원천점에서 관측점으로 가는 분리 벡터이다(「정전기학」과 같은 표기). 대칭성이 높으면 앙페르 고리처럼 패러데이 고리를 잡아 바로 풀고(준비 운동 Q1), 그렇지 않으면 비오–사바르 꼴의 적분을 한다.
+여기서 $\mathbf{r} - \mathbf{r}'$ 은 원천점에서 관측점으로 가는 분리 벡터이다(「정전기학」과 같은 표기). 대칭성이 높으면 앙페르 고리처럼 패러데이 고리를 잡아 바로 풀고(준비 운동 Q1), 그렇지 않으면 비오–사바르 꼴의 적분을 한다.
 
 <!-- sim:mj-induced-e-path -->
 
