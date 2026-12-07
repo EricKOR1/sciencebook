@@ -7,7 +7,7 @@ Sims.register('mj-relaxation-lab', {
       it: 0, res: [], hist: [], probe: [0.5, 0.75], shapes: [], cmp: null };
     var V, fixed, fval;
 
-    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.55 : 0.6; }, label: '격자 위 전위의 색 지도와 등전위선, 잔차와 관찰 점의 값 그래프' });
+    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 2.0 : 0.6; }, label: '격자 위 전위의 색 지도와 등전위선, 잔차와 관찰 점의 값 그래프' });
     var ctx = cv.ctx, c = cv.canvas;
     c.style.touchAction = 'none';
     var rIt = api.readout('반복 횟수 ');
@@ -226,7 +226,7 @@ Sims.register('mj-relaxation-lab', {
       rIt.set(String(st.it));
       var last = st.res.length ? st.res[st.res.length - 1] : NaN;
       rRes.set(isFinite(last) ? expo(last) + ' V' : '–');
-      rP.set('(' + st.probe[0].toFixed(3) + 'a, ' + st.probe[1].toFixed(3) + 'a) → ' + probeVal().toFixed(3).replace('-', '−') + ' V');
+      rP.set('(' + st.probe[0].toFixed(3) + 'a, ' + st.probe[1].toFixed(3) + 'a) → ' + (Math.abs(probeVal()) < 5e-4 ? 0 : probeVal()).toFixed(3).replace('-', '−') + ' V');
       if (st.cmp) {
         var c16 = st.cmp[0], c32 = st.cmp[1], c64 = st.cmp[2], r = (c32 - c16) / ((c64 - c32) || 1e-12);
         rCmp.set('16: ' + c16.toFixed(3) + ', 32: ' + c32.toFixed(3) + ', 64: ' + c64.toFixed(3) + ' V (차이의 비 ' + r.toFixed(1) + ')');
@@ -246,7 +246,7 @@ Sims.register('mj-relaxation-lab', {
     function niceMax(n) { var c0 = [100, 200, 500, 1000, 2000, 5000, 10000, 20000, 50000, 100000]; for (var i = 0; i < c0.length; i++) if (n <= c0[i]) return c0[i]; return n; }
     function graphs(T, L) {
       var xmax = niceMax(Math.max(st.it, 1));
-      var A = frame(T, L.g1, xmax, [-10, 2], [-10, -8, -6, -4, -2, 0, 2], '최대 변화 (V, 로그)', '반복 횟수', function (v) { return '10' + String(v).replace('-', '⁻').replace(/[0-9]/g, function (d) { return '⁰¹²³⁴⁵⁶⁷⁸⁹'[d]; }); });
+      var A = frame(T, L.g1, xmax, [-10, 2], L.g1.h < 150 ? [-10, -6, -2, 2] : [-10, -8, -6, -4, -2, 0, 2], '최대 변화 (V, 로그)', '반복 횟수', function (v) { return '10' + String(v).replace('-', '⁻').replace(/[0-9]/g, function (d) { return '⁰¹²³⁴⁵⁶⁷⁸⁹'[d]; }); });
       ctx.save(); ctx.beginPath(); ctx.rect(L.g1.x, L.g1.y, L.g1.w, L.g1.h); ctx.clip();
       ctx.strokeStyle = T.figBlue; ctx.lineWidth = 2; ctx.beginPath();
       var off0 = st.it - st.res.length, stepk = Math.max(1, Math.floor(st.res.length / 800));

@@ -249,7 +249,10 @@ $$
 전자기학 4 의 선택이다. 첫 방정식이 푸아송 방정식이 된다.
 
 $$
-\nabla^2V = -\frac{\rho}{\varepsilon_0} \quad\Longrightarrow\quad V(\mathbf{r}, t) = \frac{1}{4\pi\varepsilon_0}\int\frac{\rho(\mathbf{r}', t)}{\lvert\mathbf{r}-\mathbf{r}'\rvert}d\tau'
+\begin{aligned}
+&\nabla^2V = -\frac{\rho}{\varepsilon_0} \\
+&\Longrightarrow\ V(\mathbf{r}, t) = \frac{1}{4\pi\varepsilon_0}\int\frac{\rho(\mathbf{r}', t)}{\lvert\mathbf{r}-\mathbf{r}'\rvert}d\tau'
+\end{aligned}
 $$
 
 전위는 **같은 시각** $t$ 의 전하 분포로 정해진다. 멀리서 전하를 움직이면 $V$ 가 그 순간 온 우주에서 바뀐다. 이것이 인과율에 어긋나지 않는 까닭은 $V$ 가 측정량이 아니기 때문이다. 둘째 방정식에는 $\nabla(\partial V/\partial t)$ 가 남아 $\mathbf{A}$ 의 원천 노릇을 하고, $\mathbf{E} = -\nabla V - \partial\mathbf{A}/\partial t$ 에서 순간적인 부분이 정확히 상쇄되어 관측되는 장은 빛의 속력으로 전해진다. 쿨롱 게이지는 원천이 없거나 느리게 움직이는 문제(원자 물리, 양자 광학)에서 편하다.
@@ -326,7 +329,7 @@ $$
 미분 연산자가 $t_r$ 을 통해서도 $\mathbf{r}$ 에 의존하므로 대입해 확인하는 것은 조심해야 한다. 그린 함수로 얻었으니 해인 것은 보장되고, 남은 질문은 이 해가 **로런츠 게이지 조건**을 만족하는가이다. $\nabla\cdot\mathbf{A}$ 를 계산할 때 $\mathbf{J}(\mathbf{r}', t_r)$ 의 미분을 $\nabla'$ 으로 옮기고 부분 적분하면 $\nabla'\cdot\mathbf{J} + \partial\rho/\partial t$ 가 나타나는데, 연속 방정식(전자기학 7) 때문에 이것이 0이다. 곧 **전하 보존이 지연 퍼텐셜을 로런츠 게이지에 붙들어 둔다.** 반대로 전하가 보존되지 않는 '원천'(예: 갑자기 나타나는 점전하)을 넣으면 맥스웰 방정식 자체가 모순이 된다.
 
 > [!WARNING]
-> 같은 방식으로 장을 '지연시켜' $\mathbf{E} = \frac{1}{4\pi\varepsilon_0}\int\rho(\mathbf{r}', t_r)\,\frac{\mathbf{r}-\mathbf{r}'}{\lvert\mathbf{r}-\mathbf{r}'\rvert^3}d\tau'$ 로 쓰면 **틀린다**. 지연 퍼텐셜을 미분하면 $t_r$ 의 미분에서 $\dot\rho$, $\dot{\mathbf{J}}$ 를 담은 항이 더 나온다(이 항들을 모두 적은 것을 제피메코 식이라 한다). 그 추가 항이 $1/\lvert\mathbf{r}-\mathbf{r}'\rvert$ 로 줄어드는 복사장이다. 퍼텐셜은 단순히 지연시켜도 되지만 장은 그렇지 않다.
+> 같은 방식으로 장을 '지연시켜' $\mathbf{E} = \frac{1}{4\pi\varepsilon_0}\int\rho(\mathbf{r}', t_r)\,\frac{\mathbf{r}-\mathbf{r}'}{\lvert\mathbf{r}-\mathbf{r}'\rvert^3}d\tau'$ 로 쓰면 **틀린다**. 지연 퍼텐셜을 미분하면 $t_r$ 의 미분에서 $\dot\rho$, $\dot{\mathbf{J}}$ 를 담은 항이 더 나온다(이 항들을 모두 적은 것을 제피멘코(Jefimenko) 식이라 한다). 그 추가 항이 $1/\lvert\mathbf{r}-\mathbf{r}'\rvert$ 로 줄어드는 복사장이다. 퍼텐셜은 단순히 지연시켜도 되지만 장은 그렇지 않다.
 
 정적인 원천이면 $t_r$ 이 의미를 잃어 정전기·정자기의 결과로 돌아가고, 원천이 천천히 변해 원천 크기를 빛이 지나는 시간 동안 거의 변하지 않으면 지연을 무시한 준정적 근사(전자기학 6)가 된다.
 
@@ -383,7 +386,8 @@ $$
 
 $$
 \begin{aligned}
-V &= \frac{1}{4\pi\varepsilon_0}\int\!\!\int\frac{\rho(\mathbf{r}', t')}{\lvert\mathbf{r}-\mathbf{r}'\rvert}\,\delta\!\left(t' - t + \frac{\lvert\mathbf{r}-\mathbf{r}'\rvert}{c}\right)d\tau'\,dt' \\
+V &= \frac{1}{4\pi\varepsilon_0}\int\!\!\int\frac{\rho(\mathbf{r}', t')}{\lvert\mathbf{r}-\mathbf{r}'\rvert} \\
+&\qquad\times\delta\!\left(t' - t + \frac{\lvert\mathbf{r}-\mathbf{r}'\rvert}{c}\right)d\tau'\,dt' \\
 &= \frac{q}{4\pi\varepsilon_0}\int\frac{\delta\big(f(t')\big)}{\lvert\mathbf{r} - \mathbf{w}(t')\rvert}\,dt'
 \end{aligned}
 $$
@@ -421,7 +425,10 @@ $\kappa = 1 - \hat{\mathbf{n}}\cdot\boldsymbol{\beta}$ 는 상대론적 효과�
 (2) $\lvert\mathbf{r}-\mathbf{r}'\rvert = \sqrt{(0.75d)^2 + d^2} = 1.25d$, $\hat{\mathbf{n}} = (0.60, 0.80, 0)$, $\hat{\mathbf{n}}\cdot\boldsymbol{\beta} = 0.36$, $\kappa = 0.64$. $\kappa\lvert\mathbf{r}-\mathbf{r}'\rvert = 0.80d$ 이므로
 
 $$
-V = \frac{e}{4\pi\varepsilon_0(0.80d)} = \gamma\,\frac{e}{4\pi\varepsilon_0d} = 6.0\times10^{-8}\ \mathrm{V}
+\begin{aligned}
+V &= \frac{e}{4\pi\varepsilon_0(0.80d)} = \gamma\,\frac{e}{4\pi\varepsilon_0d} \\
+&= 6.0\times10^{-8}\ \mathrm{V}
+\end{aligned}
 $$
 
 정지한 양성자($4.8\times10^{-8}\ \mathrm{V}$)의 $\gamma = 1.25$ 배이다.
@@ -453,7 +460,27 @@ $\mathbf{E} = -\nabla V - \partial\mathbf{A}/\partial t$ 를 계산할 때 어�
 - $t$ 로 미분: $c(1 - \partial_tt_r) = -\hat{\mathbf{n}}\cdot\mathbf{v}\,\partial_tt_r$ 이므로 $\dfrac{\partial t_r}{\partial t} = \dfrac{1}{\kappa}$.
 - 기울기: $-c\nabla t_r = \hat{\mathbf{n}} - (\hat{\mathbf{n}}\cdot\mathbf{v})\nabla t_r$ 이므로 $\nabla t_r = -\dfrac{\hat{\mathbf{n}}}{c\kappa}$.
 
-첫 식은 '관측 시간 $dt$ 동안 원천 시간은 $dt/\kappa$ 흐른다'는 뜻으로, 다가오는 원천의 변화가 압축되어 보이는 도플러 효과의 근원이다. 이 두 식과 연쇄 법칙으로 $\nabla(\kappa\lvert\mathbf{r}-\mathbf{r}'\rvert)$, $\partial_t\mathbf{v}(t_r) = \mathbf{a}/\kappa$ 등을 차례로 계산해 정리하면(대수가 길 뿐 새 발상은 없다) 다음 결과에 이른다.
+첫 식은 '관측 시간 $dt$ 동안 원천 시간은 $dt/\kappa$ 흐른다'는 뜻으로, 다가오는 원천의 변화가 압축되어 보이는 도플러 효과의 근원이다.
+
+이제 분모를 $s \equiv \kappa\lvert\mathbf{r}-\mathbf{r}'\rvert = \lvert\mathbf{r}-\mathbf{r}'\rvert - (\mathbf{r}-\mathbf{r}')\cdot\boldsymbol{\beta}$ 로 줄여 쓰면 $V = q/4\pi\varepsilon_0s$, $\mathbf{A} = \mathbf{v}V/c^2$ 이다. 두 식과 연쇄 법칙에서 $\nabla\lvert\mathbf{r}-\mathbf{r}'\rvert = -c\nabla t_r = \hat{\mathbf{n}}/\kappa$, $\partial_t\lvert\mathbf{r}-\mathbf{r}'\rvert = c(1 - 1/\kappa)$, $\partial_t\mathbf{v}(t_r) = \mathbf{a}/\kappa$ 이고, $(\mathbf{r}-\mathbf{r}')\cdot\boldsymbol{\beta}$ 를 미분할 때 $\boldsymbol{\beta}(t_r)$ 의 미분에서 $\mathbf{a}$ 가 들어온다. $\eta \equiv (\mathbf{r}-\mathbf{r}')\cdot\mathbf{a}/c^2$ 로 두고 정리하면
+
+$$
+\begin{aligned}
+\nabla s &= \frac{(1 - \beta^2 + \eta)\,\hat{\mathbf{n}} - \kappa\boldsymbol{\beta}}{\kappa} \\
+\frac{1}{c}\frac{\partial s}{\partial t} &= \frac{\beta^2 - \hat{\mathbf{n}}\cdot\boldsymbol{\beta} - \eta}{\kappa}
+\end{aligned}
+$$
+
+이다. $-\nabla V = q\nabla s/4\pi\varepsilon_0s^2$ 와 $-\partial_t\mathbf{A} = \dfrac{q}{4\pi\varepsilon_0s^2}\Big[\boldsymbol{\beta}\,\dfrac{1}{c}\dfrac{\partial s}{\partial t} - \dfrac{s\,\mathbf{a}}{c^2\kappa}\Big]$ 를 더하면, $-\kappa\boldsymbol{\beta} - (\hat{\mathbf{n}}\cdot\boldsymbol{\beta})\boldsymbol{\beta} = -\boldsymbol{\beta}$ 덕분에 괄호가 $(\hat{\mathbf{n}} - \boldsymbol{\beta})$ 로 묶인다.
+
+$$
+\begin{aligned}
+\mathbf{E} &= \frac{q}{4\pi\varepsilon_0\kappa s^2}\Big[(1 - \beta^2)(\hat{\mathbf{n}} - \boldsymbol{\beta}) \\
+&\quad + \frac{\lvert\mathbf{r}-\mathbf{r}'\rvert}{c^2}\big\{(\hat{\mathbf{n}}\cdot\mathbf{a})(\hat{\mathbf{n}} - \boldsymbol{\beta}) - \kappa\,\mathbf{a}\big\}\Big]
+\end{aligned}
+$$
+
+중괄호는 BAC−CAB 항등식으로 $\hat{\mathbf{n}}\times\big((\hat{\mathbf{n}} - \boldsymbol{\beta})\times\mathbf{a}\big)$ 와 같고($\hat{\mathbf{n}}\cdot(\hat{\mathbf{n}} - \boldsymbol{\beta}) = \kappa$), $s^2 = \kappa^2\lvert\mathbf{r}-\mathbf{r}'\rvert^2$ 이므로 다음 결과에 이른다.
 
 $$
 \begin{aligned}
@@ -590,7 +617,7 @@ $$
 
 이다. 일률은 **진동수의 네제곱**에 비례한다. 진동수를 두 배로 올리면 같은 쌍극자가 16 배의 일률을 낸다. 하늘이 파란 까닭(⑪)과 짧은 안테나가 비효율적인 까닭(⑩)이 모두 여기에 있다.
 
-<!-- 그림 요청: 쌍극자 복사의 각 분포. 왼쪽: 극좌표 그림(세로축이 쌍극자 축 z), r(θ) = sin²θ 인 '8 자를 옆으로 누인' 두 엽, θ = 30°, 60°, 90° 에서 상대 세기 0.25, 0.75, 1 을 눈금으로 표시. 오른쪽: 같은 분포를 z 축 둘레로 돌린 3D 도넛(토러스 모양, 축 방향에 구멍) — 반투명 표면, z 축 화살표. -->
+<!-- 그림 요청: 쌍극자 복사의 각 분포. 왼쪽: 극좌표 그림(세로축이 쌍극자 축 z), r(θ) = sin²θ 인 '8 자를 옆으로 누인' 두 엽, θ = 45°, 60°, 90° 에서 상대 세기 0.50, 0.75, 1 을 눈금으로 표시. 오른쪽: 같은 분포를 z 축 둘레로 돌린 3D 도넛(토러스 모양, 축 방향에 구멍) — 반투명 표면, z 축 화살표. -->
 
 <!-- 시뮬레이션 요청: 쌍극자 복사 무늬와 선형 안테나(2D, 애니메이션). 탭 1 — 진동하는 전기 쌍극자의 전기장선: 지연 퍼텐셜로 계산한 근접장·중간 구역·복사 구역 전체를 보여 주고, 보이는 영역의 반지름을 0.2λ ~ 3λ 로 바꾸는 슬라이더, 시간 재생/정지, 한 주기를 8 단계로 넘기는 버튼. 장선이 쌍극자 근처에서 닫힌 고리로 떨어져 나가 λ/2 간격으로 바깥으로 퍼지는 모습과 축 방향에는 장선이 없음을 보인다. 탭 2 — 중앙 급전 선형 안테나: 길이 L/λ(0.05 ~ 1.5) 슬라이더, 전류 분포 I(z) = I₀ sin k(L/2 − |z|) 그림, 복사 무늬 극좌표 그래프와 그 값(복사 저항 R, 지향성 D)을 표시. 짧은 쌍극자 sin²θ 와 겹쳐 비교하는 토글. -->
 
@@ -603,7 +630,10 @@ $$
 (2) $p_0 = 4.0\times10^{-10}\ \mathrm{C\cdot m}$, $\omega = 4.71\times10^8\ \mathrm{rad/s}$.
 
 $$
-\langle P\rangle = \frac{(4\pi\times10^{-7})(4.0\times10^{-10})^2(4.71\times10^8)^4}{12\pi(2.998\times10^8)} = 0.88\ \mathrm{W}
+\begin{aligned}
+\langle P\rangle &= \frac{(4\pi\times10^{-7})(4.0\times10^{-10})^2(4.71\times10^8)^4}{12\pi(2.998\times10^8)} \\
+&= 0.88\ \mathrm{W}
+\end{aligned}
 $$
 
 (3) $E_0 = \dfrac{\mu_0p_0\omega^2}{4\pi r} = 8.9\times10^{-2}\ \mathrm{V/m}$, $I = E_0^2/(2Z_0) = 1.05\times10^{-5}\ \mathrm{W/m^2}$ ($Z_0 = \mu_0c = 376.7\ \Omega$).
@@ -768,7 +798,7 @@ $$
 자기장 속에서 원운동(반지름 $\rho$)하는 전하는 $a = v^2/\rho$ 이고 $\mathbf{a}\perp\mathbf{v}$ 이므로
 
 $$
-P = \frac{\mu_0q^2c}{6\pi}\,\frac{\beta^4\gamma^4}{\rho^2}
+P = \frac{q^2c}{6\pi\varepsilon_0}\,\frac{\beta^4\gamma^4}{\rho^2}
 $$
 
 을 낸다. 한 바퀴($2\pi\rho/v$) 동안 잃는 에너지는
@@ -799,7 +829,11 @@ $$
 **풀이** 직선에서 $F = dp/dt = \gamma^3m_ea$ 이므로 $\gamma^6a^2 = F^2/m_e^2$, $P = \mu_0e^2F^2/(6\pi cm_e^2)$. 얻는 일률은 $Fv \approx Fc$. 비는
 
 $$
-\frac{P}{Fc} = \frac{2}{3}\,\frac{r_eF}{m_ec^2} = \frac{2}{3}\cdot\frac{(2.818\times10^{-15})(2.0\times10^7\ \mathrm{eV/m})}{0.511\times10^6\ \mathrm{eV}} = 7\times10^{-14}
+\begin{aligned}
+\frac{P}{Fc} &= \frac{2}{3}\,\frac{r_eF}{m_ec^2} \\
+&= \frac{2}{3}\cdot\frac{(2.818\times10^{-15})(2.0\times10^7\ \mathrm{eV/m})}{0.511\times10^6\ \mathrm{eV}} \\
+&= 7\times10^{-14}
+\end{aligned}
 $$
 
 **점검** 직선 가속에서 $\gamma^6$ 은 '같은 힘에 대해' 커지는 것이 아니라 같은 가속도에 대해서이다. 같은 힘이면 복사는 에너지와 무관하다. 비가 1 이 되려면 고전 전자 반지름만큼의 거리에서 정지 에너지만큼을 얻는 엄청난 장($\sim10^{20}\ \mathrm{V/m}$)이 필요하다.
@@ -848,7 +882,8 @@ $$
 
 $$
 \begin{aligned}
-\langle P\rangle &= \frac{Z_0I_0^2}{4\pi}\int_0^\pi\frac{\cos^2\!\left(\frac{\pi}{2}\cos\theta\right)}{\sin\theta}d\theta = \frac{Z_0I_0^2}{4\pi}(1.219) \\
+\langle P\rangle &= \frac{Z_0I_0^2}{4\pi}\int_0^\pi\frac{\cos^2\!\left(\frac{\pi}{2}\cos\theta\right)}{\sin\theta}d\theta \\
+&= \frac{Z_0I_0^2}{4\pi}(1.219) \\
 R_\text{rad} &= \frac{1.219\,Z_0}{2\pi} = 73.1\ \Omega
 \end{aligned}
 $$
@@ -1093,17 +1128,17 @@ $$
 **과정**
 1. 길이 $L$ 인 중앙 급전 안테나의 전류를 $I(z) = I_0\sin k(L/2 - \lvert z\rvert)$ 로 둔다(양 끝에서 0인 정상파. $L = \lambda/2$ 이면 ⑩의 $\cos kz$ 이다).
 2. ⑩처럼 요소 쌍극자를 겹치면 $\lvert\tilde{E}_\theta\rvert = \dfrac{Z_0I_0}{2\pi r}\,\dfrac{\lvert\cos(\frac{kL}{2}\cos\theta) - \cos\frac{kL}{2}\rvert}{\sin\theta}$ 임을 확인한다.
-3. `scipy.integrate.quad` 로 $\langle P\rangle$ 를 적분해 전류 최대값 기준의 $R = 2\langle P\rangle/I_0^2$ 을 구하고, 무늬를 극좌표로 그린다.
-4. $L/\lambda = 0.1$ 의 결과를 짧은 쌍극자의 공식 $197(L/\lambda)^2\ \Omega$ 와 비교한다.
+3. `scipy.integrate.quad` 로 $\langle P\rangle$ 를 적분해 정상파 진폭 $I_0$ 기준의 $R = 2\langle P\rangle/I_0^2$ 을 구하고, 무늬를 극좌표로 그린다($L \ge \lambda/2$ 이면 $I_0$ 은 도선 위 전류의 최댓값이다).
+4. $L < \lambda/2$ 이면 급전점 전류는 $I_0\sin(kL/2)$ 이다. $L/\lambda = 0.1$ 의 결과를 급전점 기준 $R/\sin^2(kL/2)$ 로 바꾸어 짧은 쌍극자(삼각형 전류)의 공식 $197(L/\lambda)^2\ \Omega$ 와 비교한다.
 
 **결과 기록**
 
 | $L/\lambda$ | 0.1 | 0.5 | 1.0 | 1.5 |
 |---|---|---|---|---|
-| $R$ (Ω, 전류 최대 기준) | | | | |
+| $R$ (Ω, $I_0$ 기준) | | | | |
 | 무늬의 특징(엽의 수, 최대 방향) | | | | |
 
-(참고값: 0.19, 73.1, 199, 105 Ω.)
+(참고값: 0.19, 73.1, 199, 105 Ω. $L/\lambda = 0.1$ 을 급전점 기준으로 바꾸면 2.0 Ω 으로 $197\times0.01 = 1.97\ \Omega$ 과 맞는다.)
 
 **생각해 보기**
 1. $L = \lambda$ 일 때 급전점의 전류는 얼마인가? 급전점에서 본 입력 저항은 어떻게 되겠는가?

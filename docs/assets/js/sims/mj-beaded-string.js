@@ -16,7 +16,7 @@ Sims.register('mj-beaded-string', {
     var sN = api.slider({ id: 'mj-beaded-string-N', label: '구슬 수 N', min: 1, max: 30, step: 1, value: 5,
       format: function (v) { return v + '개'; },
       onInput: function (v) { st.N = v; sn.input.max = v; if (st.n > v) { st.n = v; sn.input.value = v; } setup(); } });
-    var sn = api.slider({ id: 'mj-beaded-string-n', label: '모드 번호 n', min: 1, max: 5, step: 1, value: 1,
+    var sn = api.slider({ id: 'mj-beaded-string-n', label: '모드 번호', min: 1, max: 5, step: 1, value: 1,
       format: function (v) { return 'n = ' + v; },
       onInput: function (v) { st.n = Math.min(v, st.N); setup(); } });
     var g = api.group();

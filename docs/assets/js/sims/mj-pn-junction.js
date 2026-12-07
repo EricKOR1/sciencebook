@@ -66,7 +66,7 @@ Sims.register('mj-pn-junction', {
       function ylab(p, s) { ctx.save(); ctx.fillStyle = T.figInk; ctx.font = '12px ' + T.fontBody; ctx.translate(14, p.y + ph / 2); ctx.rotate(-Math.PI / 2); ctx.textAlign = 'center'; ctx.fillText(s, 0, 0); ctx.restore(); }
       // ── ρ(x)
       var p = panels[0], rA = QE * c.NA, rD = QE * c.ND, rm = Math.max(rA, rD);
-      var y0 = p.y + ph / 2, sc = (ph / 2 - 8) / rm;
+      var y0 = p.y + ph / 2, sc = (ph / 2 - 22) / rm;   // 위아래 이름표가 직사각형 테두리와 겹치지 않게 여백
       ctx.strokeStyle = T.figMuted; ctx.beginPath(); ctx.moveTo(L, y0); ctx.lineTo(w - R, y0); ctx.stroke();
       ctx.fillStyle = T.figSoftBlue; ctx.strokeStyle = T.figBlue; ctx.lineWidth = 2;
       ctx.fillRect(X(-c.xp), y0, X(0) - X(-c.xp), rA * sc); ctx.strokeRect(X(-c.xp), y0, X(0) - X(-c.xp), rA * sc);
