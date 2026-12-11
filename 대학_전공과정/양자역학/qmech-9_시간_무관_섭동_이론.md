@@ -500,3 +500,297 @@ $\beta\xi^4$ 진동자에서 바닥 상태 에너지를 $\beta$ 로 전개한 �
 
 </details>
 
+### ⑤ 축퇴 섭동 이론과 '좋은' 상태
+
+#### 무엇이 잘못되나
+
+준위 $E_n^0$ 에 정규 직교 상태 $\lvert n_1^0\rangle,\ldots,\lvert n_g^0\rangle$ 이 $g$ 겹으로 축퇴해 있으면, 그 선형 결합도 모두 같은 에너지의 고유 상태이다. 섭동을 켜면 정확한 고유 상태는 $\lambda\to0$ 에서 **특정한** 결합으로 다가간다. 그 결합을 미리 알 수 없으므로 0차 상태를 미지의 계수로 쓴다.
+
+$$
+\lvert\psi^0\rangle=\sum_{i=1}^{g}c_i\lvert n_i^0\rangle
+$$
+
+①의 1차 식 $(\hat H^0-E_n^0)\lvert\psi^{(1)}\rangle=(E^{(1)}-\hat H')\lvert\psi^0\rangle$ 에 왼쪽에서 $\langle n_j^0\vert$ 를 곱하면 왼쪽은 0이다. 따라서
+
+$$
+\sum_{i=1}^{g}W_{ji}\,c_i=E^{(1)}c_j,\qquad W_{ji}=\langle n_j^0\vert\hat H'\vert n_i^0\rangle
+$$
+
+**1차 에너지 보정은 축퇴 부분 공간에서 섭동의 행렬 $W$ 의 고유값이고, 올바른 0차 상태는 그 고유 벡터이다.** 아무 결합이나 고르면 오른쪽에 축퇴 부분 공간 성분이 남아 1차 식이 풀리지 않는다. 비축퇴 식의 분모 0은 이 모순이 드러난 것이다. $W$ 의 고유값이 서로 다르면 축퇴가 풀리고, 그 뒤의 2차 보정은 부분 공간 **밖의** 상태에 대해서만 비축퇴 식으로 더하면 된다.
+
+#### '좋은' 상태를 미리 고르는 정리
+
+$W$ 를 대각화하지 않고도 답을 알 때가 많다.
+
+> [!IMPORTANT]
+> 📌 **정리** 에르미트 연산자 $\hat A$ 가 $\hat H^0$, $\hat H'$ 과 모두 교환하고, 축퇴 상태들 $\lvert n_i^0\rangle$ 이 $\hat A$ 의 고유 상태로서 고유값 $a_i$ 가 서로 다르면, $W$ 는 이 기저에서 대각이다.
+
+**증명** $0=\langle n_i^0\vert[\hat A,\hat H']\vert n_j^0\rangle=(a_i-a_j)W_{ij}$. $a_i\ne a_j$ 이면 $W_{ij}=0$.
+
+그러면 이 상태들은 처음부터 '좋은' 상태이고 비축퇴 식 $E^{(1)}=W_{ii}$ 를 그대로 쓸 수 있다. 섭동이 깨뜨리지 않는 **대칭**을 찾는 것이 축퇴 섭동 계산의 지름길이다. 수소 원자의 응용에서 쓸 좋은 양자수를 미리 정리해 두자.
+
+| 섭동 | 교환하는 연산자 | 좋은 기저 |
+|---|---|---|
+| 미세 구조(⑥~⑧) | $\hat L^2$, $\hat S^2$, $\hat J^2$, $\hat J_z$ | $\lvert n\,l\,j\,m_j\rangle$ |
+| 강한 장 제이만(⑩) | $\hat L^2$, $\hat L_z$, $\hat S_z$ | $\lvert n\,l\,m_l\,m_s\rangle$ |
+| 초미세(⑪) | $\hat F^2$, $\hat F_z$ ($\hat{\mathbf F}=\hat{\mathbf S}_e+\hat{\mathbf S}_p$) | 삼중항·단일항 |
+| 슈타르크(⑫) | $\hat L_z$ (패리티는 깨진다) | $m$ 이 같은 $l$ 끼리의 섞임 |
+
+#### 예제 7 — 정사각 우물의 첫째 들뜬 준위
+
+한 변이 $a$ 인 2차원 정사각 무한 우물($0<x,y<a$)에 $\hat H'=\kappa(x-a/2)(y-a/2)$ 를 더한다. (1) 바닥 준위의 1차 보정 (2) 2겹 축퇴한 첫째 들뜬 준위($\psi_{12}$, $\psi_{21}$)의 갈라짐과 좋은 상태를 구하시오. ($\psi_{n_xn_y}=\tfrac2a\sin\tfrac{n_x\pi x}{a}\sin\tfrac{n_y\pi y}{a}$)
+
+**풀이**
+1차원 적분 두 개면 충분하다. $\tfrac2a\int_0^a(x-\tfrac a2)\sin^2\tfrac{\pi x}{a}dx=0$ (가운데에 대해 홀함수), $\tfrac2a\int_0^a(x-\tfrac a2)\sin\tfrac{\pi x}{a}\sin\tfrac{2\pi x}{a}dx=-\dfrac{16a}{9\pi^2}$.
+(1) $E_{11}^{(1)}=\kappa\cdot0\cdot0=0$.
+(2) $W_{11}=W_{22}=0$ 이고 $W_{12}=\kappa\left(-\dfrac{16a}{9\pi^2}\right)^2=\dfrac{256}{81\pi^4}\kappa a^2=0.0324\kappa a^2$. 그러므로
+
+$$
+W=0.0324\,\kappa a^2\begin{pmatrix}0&1\\1&0\end{pmatrix},\qquad E^{(1)}=\pm0.0324\,\kappa a^2
+$$
+
+이고 좋은 상태는 $\tfrac{1}{\sqrt2}(\psi_{12}\pm\psi_{21})$ 이다.
+
+**의미** 좋은 상태는 $x\leftrightarrow y$ 맞바꿈 $\hat P$ 의 고유 상태(대칭·반대칭)이다. $\hat P$ 는 정사각 우물과 섭동 $(x-\tfrac a2)(y-\tfrac a2)$ 을 모두 바꾸지 않으므로 정리에 따라 처음부터 이 기저를 고를 수 있었다. 섭동이 $x$ 방향 축퇴를 '어느 쪽으로' 풀지는 그 섭동의 대칭이 정한다.
+
+<!-- 그림 요청: 예제 7의 좋은 상태. 두 칸으로 나란히 정사각형(한 변 a)을 그리고 왼쪽에 (ψ₁₂ + ψ₂₁)/√2, 오른쪽에 (ψ₁₂ − ψ₂₁)/√2 의 부호를 색으로 칠한다(양수 빨강, 음수 파랑, 등고선 5개). 왼쪽은 마디선이 대각선 x + y = a, 오른쪽은 마디선이 대각선 y = x 이다. 각 칸 아래에 섭동 κ(x − a/2)(y − a/2) 의 부호(1·3사분면 +, 2·4사분면 −)를 작은 정사각형 그림으로 함께 그리고 "+0.0324κa²", "−0.0324κa²" 라고 적는다. -->
+
+#### ✔ 바로 확인
+
+1. (O/X) 축퇴 준위의 1차 에너지 보정은 축퇴 부분 공간에서 $\hat H'$ 의 행렬을 대각화해 얻는다.
+2. 빈칸: $\hat H^0$ 과 $\hat H'$ 에 모두 교환하는 에르미트 연산자의 고유값이 서로 다른 축퇴 상태들은 (    ) 상태이다.
+3. 예제 7에서 섭동이 $\kappa xy$ 라면 $W_{11}$ 이 0이 아니게 된다. 그래도 좋은 상태가 $\tfrac{1}{\sqrt2}(\psi_{12}\pm\psi_{21})$ 인 까닭은?
+
+<details>
+<summary>정답</summary>
+
+1. O
+2. 좋은('good')
+3. $\kappa xy$ 도 $x\leftrightarrow y$ 맞바꿈에 대해 바뀌지 않으므로 $\hat P$ 가 여전히 섭동과 교환한다. 대각 원소는 둘 다 같은 값($\kappa a^2/4$)만큼 더해질 뿐이다.
+
+</details>
+
+### ⑥ 수소 원자의 미세 구조 Ⅰ — 상대론적 운동 에너지 보정
+
+#### 섭동 항
+
+「3차원 문제와 수소 원자」의 해밀토니안은 운동 에너지를 $p^2/2m$ 으로 썼다. 상대론적 운동 에너지를 $p/mc$ 로 펼치면
+
+$$
+\begin{aligned}
+T&=\sqrt{p^2c^2+m^2c^4}-mc^2\\
+&=\frac{p^2}{2m}-\frac{p^4}{8m^3c^3}c\cdot\frac1{c}\cdot c+\cdots
+\end{aligned}
+$$
+
+이 아니라 정확히 $T=\dfrac{p^2}{2m}-\dfrac{p^4}{8m^3c^2}+\cdots$ 이다. 따라서 가장 낮은 차수의 상대론 보정은
+
+$$
+\hat H'_r=-\frac{\hat p^4}{8m^3c^2}
+$$
+
+이다(이 단원의 $m$ 은 전자 질량 $m_e$). 디딤 예제 3에서 보았듯이 이 항은 보어 에너지의 $\alpha^2$ 배 정도이다.
+
+#### 축퇴가 있어도 비축퇴 식을 쓸 수 있는 까닭
+
+준위 $n$ 은 $n^2$ 겹(스핀까지 $2n^2$ 겹) 축퇴해 있다. 그러나 $\hat p^4=(\hat{\mathbf p}\cdot\hat{\mathbf p})^2$ 은 회전에 대해 불변이므로 $\hat L^2$, $\hat L_z$ 와 교환하고, 스핀에는 작용하지 않는다. $\lvert n\,l\,m_l\,m_s\rangle$ 들은 $(l,m_l,m_s)$ 로 모두 구별되므로 ⑤의 정리에 따라 좋은 상태이다. 비축퇴 식을 그대로 쓴다.
+
+$$
+E_r^{(1)}=-\frac{1}{8m^3c^2}\langle\hat p^4\rangle=-\frac{1}{2mc^2}\left\langle\left(\frac{\hat p^2}{2m}\right)^2\right\rangle
+$$
+
+#### 적분을 피하는 손놀림
+
+$\hat p^2/2m$ 은 에르미트이므로 $\langle\psi\vert\hat p^4\vert\psi\rangle=\langle\hat p^2\psi\vert\hat p^2\psi\rangle$ 이다. 고유 상태에서는 슈뢰딩거 방정식에 따라 $\dfrac{\hat p^2}{2m}\psi=(E_n-V)\psi$ 이므로
+
+$$
+\begin{aligned}
+E_r^{(1)}&=-\frac{1}{2mc^2}\left\langle(E_n-V)^2\right\rangle\\
+&=-\frac{1}{2mc^2}\left[E_n^2-2E_n\langle V\rangle+\langle V^2\rangle\right]
+\end{aligned}
+$$
+
+가 된다. 미분 네 번이 기댓값 두 개로 바뀌었다. $V=-ke^2/r$ ($k=1/4\pi\varepsilon_0$)이고 필요한 것은 「3차원 문제와 수소 원자」에서 구한
+
+$$
+\left\langle\frac1r\right\rangle=\frac{1}{n^2a_0},\qquad\left\langle\frac1{r^2}\right\rangle=\frac{1}{(l+\frac12)n^3a_0^2}
+$$
+
+이다. 뒤의 것은 지름 방정식의 유효 퍼텐셜에 들어 있는 $l$ 을 매개변수로 보고 파인만–헬만 정리 $\partial E_n/\partial l=\langle\partial\hat H/\partial l\rangle$ 를 적용해 얻은 값이다. $E_n=-ke^2/2a_0n^2$ 에서 $ke^2/a_0=-2n^2E_n$ 이므로
+
+$$
+\langle V\rangle=2E_n,\qquad\langle V^2\rangle=\frac{(ke^2/a_0)^2}{(l+\frac12)n^3}=\frac{4nE_n^2}{l+\frac12}
+$$
+
+를 넣으면
+
+$$
+\boxed{E_r^{(1)}=-\frac{E_n^2}{2mc^2}\left[\frac{4n}{l+\frac12}-3\right]}
+$$
+
+이다. 상대론 보정은 언제나 음수이고(괄호는 $n\ge l+1$ 에서 양수), $l$ 이 작을수록 크다. 핵 가까이 들어오는 궤도일수록 전자가 빨라지기 때문이다. 같은 $n$ 안에서 $l$ 에 대한 축퇴가 풀린다.
+
+> [!WARNING]
+> ⚠️ $l=0$ 상태는 원점에서 $\psi\ne0$ 이어서 $\hat p^4$ 의 에르미트성이 미묘해진다($\nabla^2(1/r)$ 의 델타 함수). 정밀하게 따지면 문제가 없고 결과식도 그대로 맞는다. 디랙 방정식의 결과와 비교해 확인된다(⑧).
+
+#### 예제 8 — 상대론 보정의 크기
+
+수소의 $1s$, $2s$, $2p$ 에서 $E_r^{(1)}$ 을 eV 단위로 구하고, $1s$ 의 보정이 $E_1$ 의 몇 배인지 $\alpha^2$ 으로 나타내시오. ($E_1=-13.61\ \mathrm{eV}$, $mc^2=0.5110\ \mathrm{MeV}$)
+
+**풀이**
+$1s$: $E_1^2/2mc^2=13.61^2/(1.022\times10^6)=1.812\times10^{-4}\ \mathrm{eV}$, 괄호 $=8-3=5$ 이므로 $E_r^{(1)}=-9.06\times10^{-4}\ \mathrm{eV}$.
+$2s$: $E_2^2/2mc^2=1.133\times10^{-5}\ \mathrm{eV}$, 괄호 $=16-3=13$, $-1.47\times10^{-4}\ \mathrm{eV}$.
+$2p$: 괄호 $=\tfrac{8}{1.5}-3=2.33$, $-2.64\times10^{-5}\ \mathrm{eV}$.
+비율: $E_1=-\tfrac12\alpha^2mc^2$ 이므로 $\dfrac{E_r^{(1)}(1s)}{E_1}=\dfrac{5E_1}{2mc^2}\cdot(-1)\cdot(-1)=\tfrac54\alpha^2=6.66\times10^{-5}$.
+
+**의미** $2s$ 가 $2p$ 보다 $1.2\times10^{-4}\ \mathrm{eV}$ 아래로 내려간다. 그런데 실제 $2s_{1/2}$ 와 $2p_{1/2}$ 는 (램 이동을 빼면) 같은 에너지이다. 스핀–궤도 결합이 이 차이를 정확히 메운다(⑧).
+
+#### ✔ 바로 확인
+
+1. (O/X) 상대론적 운동 에너지 보정은 $l$ 이 작을수록 크기가 크다.
+2. 빈칸: $\langle\hat p^4\rangle$ 을 기댓값 $\langle V\rangle$ 과 $\langle V^2\rangle$ 로 바꿀 때 쓰는 것은 $\hat p^2/2m$ 의 (    )성과 슈뢰딩거 방정식이다.
+3. 수소꼴 이온(핵전하 $Ze$)에서 상대론 보정은 $Z$ 의 몇 제곱에 비례하는가?
+
+<details>
+<summary>정답</summary>
+
+1. O — 괄호 $4n/(l+\tfrac12)-3$ 이 $l$ 이 작을수록 크다.
+2. 에르미트
+3. $Z^4$ — $E_n\propto Z^2$ 이고 보정은 $E_n^2/mc^2$ 에 비례한다.
+
+</details>
+
+### ⑦ 수소 원자의 미세 구조 Ⅱ — 스핀–궤도 결합
+
+#### 전자가 느끼는 자기장
+
+전자와 함께 움직이는 틀에서 보면 양성자가 전자 둘레를 돈다. 반지름 $r$, 주기 $\tau$ 로 도는 전하 $e$ 는 전류 $I=e/\tau$ 의 고리이고, 고리 중심(전자 자리)에 비오–사바르 법칙의 자기장 $B=\mu_0I/2r$ 을 만든다. 전자의 궤도 각운동량 $L=mr^2(2\pi/\tau)$ 으로 $\tau$ 를 지우고 $\mu_0\varepsilon_0=1/c^2$ 을 쓰면
+
+$$
+\mathbf B=\frac{1}{4\pi\varepsilon_0}\frac{e}{mc^2r^3}\,\mathbf L
+$$
+
+이고 방향은 $\mathbf L$ 과 같다. 전자의 스핀 자기 모멘트는 $g=2$ 로 $\boldsymbol\mu=-\dfrac{e}{m}\mathbf S$ 이다(물리화학 「진동·회전 운동과 수소 원자」 ⑩). 에너지 $-\boldsymbol\mu\cdot\mathbf B$ 는 $\dfrac{e^2}{4\pi\varepsilon_0}\dfrac{1}{m^2c^2r^3}\mathbf S\cdot\mathbf L$ 이 된다.
+
+#### 토머스 인자
+
+그런데 전자의 틀은 원운동하는, 곧 **가속하는** 틀이다. 가속하는 틀로 연달아 로런츠 변환을 하면 틀 자체가 회전한다(**토머스 세차**). 이 운동학적 회전이 위 에너지의 정확히 절반을 지운다. 그래서
+
+$$
+\boxed{\hat H'_\mathrm{so}=\frac{e^2}{8\pi\varepsilon_0}\frac{1}{m^2c^2r^3}\,\hat{\mathbf S}\cdot\hat{\mathbf L}}
+$$
+
+이다. 인자 $\tfrac12$ 을 손으로 붙이는 것이 어색해 보이지만, 디랙 방정식을 비상대론 극한으로 펼치면 이 계수가 저절로 나온다.
+
+#### 좋은 상태와 기댓값
+
+$\hat{\mathbf S}\cdot\hat{\mathbf L}=\tfrac12(\hat J^2-\hat L^2-\hat S^2)$ 이므로 $\hat H'_\mathrm{so}$ 는 $\hat L^2$, $\hat S^2$, $\hat J^2$, $\hat J_z$ 와 교환하지만 $\hat L_z$, $\hat S_z$ 와는 교환하지 않는다. 좋은 상태는 $\lvert n\,l\,j\,m_j\rangle$ 이다. ⑥의 $\hat H'_r$ 도 이 연산자들과 교환하므로 두 섭동은 같은 기저에서 함께 대각이다. 디딤돌 4에서
+
+$$
+\langle\hat{\mathbf S}\cdot\hat{\mathbf L}\rangle=\frac{\hbar^2}{2}\left[j(j+1)-l(l+1)-\tfrac34\right]
+$$
+
+이고, 지름 부분은 ($l\ge1$)
+
+$$
+\left\langle\frac{1}{r^3}\right\rangle=\frac{1}{l(l+\frac12)(l+1)\,n^3a_0^3}
+$$
+
+이다. 이 값은 지름 방정식에서 나오는 크라머르스 관계(「3차원 문제와 수소 원자」)에 $s=-1$ 을 넣어 $\langle1/r^2\rangle$ 로부터 얻는다. 둘을 곱하고 $\hbar^2/ma_0=ke^2$ 과 $E_n^2/mc^2=k^2e^4/4a_0^2n^4mc^2$ 를 쓰면
+
+$$
+\begin{aligned}
+E_\mathrm{so}^{(1)}&=\frac{ke^2}{2m^2c^2}\left\langle\frac{1}{r^3}\right\rangle\langle\hat{\mathbf S}\cdot\hat{\mathbf L}\rangle\\
+&=\frac{E_n^2}{mc^2}\,\frac{n\left[j(j+1)-l(l+1)-\frac34\right]}{l(l+\frac12)(l+1)}
+\end{aligned}
+$$
+
+이다.
+
+#### 예제 9 — $2p$ 전자가 느끼는 자기장과 스핀–궤도 갈라짐
+
+(1) $2p$ 전자에 대해 위 자기장 식의 크기를 $\langle1/r^3\rangle$ 과 $L=\sqrt2\hbar$ 로 어림하시오. (2) $2p_{3/2}$, $2p_{1/2}$ 의 $E_\mathrm{so}^{(1)}$ 을 구하고, 상태 수로 가중한 평균이 0임을 확인하시오.
+
+**풀이**
+(1) $\langle1/r^3\rangle=\dfrac{1}{24a_0^3}=2.81\times10^{29}\ \mathrm{m^{-3}}$. $B=\dfrac{(8.988\times10^9)(1.602\times10^{-19})}{(9.109\times10^{-31})(2.998\times10^8)^2}(2.81\times10^{29})(1.414)(1.055\times10^{-34})\approx0.74\ \mathrm{T}$.
+(2) $E_2^2/mc^2=2.27\times10^{-5}\ \mathrm{eV}$, $n=2$, $l=1$ 에서 분모 $l(l+\tfrac12)(l+1)=3$.
+$j=\tfrac32$: 대괄호 $\tfrac{15}{4}-2-\tfrac34=1$, $E_\mathrm{so}=2.27\times10^{-5}\times\tfrac23=+1.51\times10^{-5}\ \mathrm{eV}$.
+$j=\tfrac12$: 대괄호 $=-2$, $E_\mathrm{so}=-3.02\times10^{-5}\ \mathrm{eV}$.
+가중 평균: $4(+1.51)+2(-3.02)=0$.
+
+**의미** 원자 안의 전자는 실험실의 센 영구 자석에 맞먹는 자기장을 느낀다. 그래서 1 T 근처의 바깥 자기장에서 제이만 효과가 미세 구조와 맞먹는다(⑩). 무게 중심이 그대로인 것은 물리화학 9 ⑦의 란데 간격 규칙과 같은 성질이다.
+
+#### ✔ 바로 확인
+
+1. (O/X) 스핀–궤도 결합이 있으면 $m_l$ 과 $m_s$ 는 더 이상 좋은 양자수가 아니다.
+2. 빈칸: 전자의 틀이 가속하기 때문에 생기는 운동학적 회전을 (    ) 세차라 하며, 스핀–궤도 에너지에 인자 (    )을 준다.
+3. $l=0$ 상태의 스핀–궤도 결합 에너지는?
+
+<details>
+<summary>정답</summary>
+
+1. O — $\hat H'_\mathrm{so}$ 는 $\hat J_z$ 와는 교환하지만 $\hat L_z$, $\hat S_z$ 와는 교환하지 않는다.
+2. 토머스, $\tfrac12$
+3. 0 — $\hat{\mathbf L}\vert\psi\rangle=0$. (대신 ⑧의 다윈 항이 $l=0$ 에만 생긴다.)
+
+</details>
+
+### ⑧ 수소 원자의 미세 구조 Ⅲ — 결과 식과 그 너머
+
+#### 두 보정의 합
+
+$j=l\pm\tfrac12$ 두 경우를 나누어 ⑥과 ⑦을 더한다. 공통 인자 $E_n^2/2mc^2$ 을 앞으로 빼면
+- $j=l+\tfrac12$: ⑦의 대괄호가 $l$ 이므로 $E_\mathrm{so}=\dfrac{E_n^2}{2mc^2}\cdot\dfrac{2n}{(l+\frac12)(l+1)}$. 합의 괄호는 $3-\dfrac{4n}{l+\frac12}+\dfrac{2n}{(l+\frac12)(l+1)}=3-\dfrac{4n}{l+1}$.
+- $j=l-\tfrac12$: 대괄호가 $-(l+1)$ 이므로 합의 괄호는 $3-\dfrac{4n}{l+\frac12}-\dfrac{2n}{l(l+\frac12)}=3-\dfrac{4n}{l}$.
+
+두 경우 모두 분모가 $j+\tfrac12$ 이다. 따라서
+
+$$
+\boxed{E_\mathrm{fs}^{(1)}=\frac{E_n^2}{2mc^2}\left(3-\frac{4n}{j+\frac12}\right)}
+$$
+
+$l$ 이 사라지고 $j$ 만 남았다. $l=0$ 에서는 스핀–궤도 항이 없지만, 디랙 방정식에서 나오는 또 하나의 항(전자의 위치가 콤프턴 파장 정도로 '떨리는' 효과로 해석되는 **다윈 항**)이 원점의 $\lvert\psi(0)\rvert^2$ 에 비례하는 보정을 주어 같은 식을 완성한다. $E_n/mc^2=-\alpha^2/2n^2$ 을 쓰면 미세 구조까지의 준위는
+
+$$
+E_{nj}=-\frac{13.6\ \mathrm{eV}}{n^2}\left[1+\frac{\alpha^2}{n^2}\left(\frac{n}{j+\frac12}-\frac34\right)\right]
+$$
+
+이다. 읽어 낼 것은 셋이다. (1) 모든 준위가 보어 값보다 조금 내려간다. (2) 준위는 $n$ 과 $j$ 로만 정해진다. 그래서 $2s_{1/2}$ 와 $2p_{1/2}$ 는 여전히 같은 에너지이다. (3) 같은 $n$ 에서 $j$ 가 클수록 높다.
+
+#### 예제 10 — $n=2$, $3$ 의 미세 구조
+
+(1) $n=2$ 의 $j=\tfrac12$, $\tfrac32$ 준위의 $E_\mathrm{fs}^{(1)}$ 과 $2p_{3/2}$–$2p_{1/2}$ 간격(eV, GHz, cm⁻¹)을 구하시오. (2) $n=3$ 의 세 준위 사이 간격을 GHz 로 구하시오.
+
+**풀이**
+(1) $E_2^2/2mc^2=1.133\times10^{-5}\ \mathrm{eV}$ 이고 괄호는 $j=\tfrac12$ 에서 $3-8=-5$, $j=\tfrac32$ 에서 $3-4=-1$. $E_\mathrm{fs}=-5.66\times10^{-5}$, $-1.13\times10^{-5}\ \mathrm{eV}$. 간격 $4\times1.133\times10^{-5}=4.53\times10^{-5}\ \mathrm{eV}$, $\nu=\Delta E/h=10.96\ \mathrm{GHz}$, $\Delta E/hc=0.365\ \mathrm{cm^{-1}}$.
+(2) $E_3^2/2mc^2=2.237\times10^{-6}\ \mathrm{eV}$, 괄호는 $j=\tfrac12,\tfrac32,\tfrac52$ 에서 $-9$, $-3$, $-1$. 간격은 $6\times2.237\times10^{-6}=1.34\times10^{-5}\ \mathrm{eV}$ ($3.25\ \mathrm{GHz}$)와 $2\times2.237\times10^{-6}=4.47\times10^{-6}\ \mathrm{eV}$ ($1.08\ \mathrm{GHz}$).
+
+**의미** Hα 선($n=3\to2$)은 이 준위들 사이의 전이 여러 개의 묶음이고, 그 퍼짐은 0.3~0.4 cm⁻¹ 정도이다. 상온 수소 기체의 도플러 넓어짐(약 0.2 cm⁻¹)과 비슷하여, 미세 구조를 분해하려면 원자를 식히거나 도플러 효과를 없애는 분광법이 필요하다.
+
+<!-- 그림 요청: 수소 n = 1, 2 준위의 미세 구조 도식(축척 무시, 세 칸). 왼쪽 칸 '보어': n = 2 한 줄(2s, 2p 표시), n = 1 한 줄. 가운데 칸 '미세 구조': n = 2 가 2P₃/₂(위)와 2S₁/₂·2P₁/₂(아래, 같은 높이)로 갈라지고 간격 '10.9 GHz', 보어 준위에서 아래로 내려간 양 '−1.13×10⁻⁵ eV', '−5.66×10⁻⁵ eV' 를 적는다. 1S₁/₂ 은 '−1.81×10⁻⁴ eV'. 오른쪽 칸 '램 이동': 2S₁/₂ 가 2P₁/₂ 보다 '1.06 GHz' 위로 올라감. 각 칸 사이를 점선으로 잇는다. -->
+
+#### 디랙 방정식과 램 이동 — 맛보기
+
+전자의 상대론적 파동 방정식인 디랙 방정식은 수소 원자를 정확히 풀어
+
+$$
+E_{nj}=mc^2\left\{\left[1+\left(\frac{\alpha}{n-(j+\frac12)+\sqrt{(j+\frac12)^2-\alpha^2}}\right)^2\right]^{-1/2}-1\right\}
+$$
+
+를 준다. 이것을 $\alpha^2$ 까지 펼치면 위의 $E_{nj}$ 와 정확히 같다. 섭동 이론의 세 항(상대론·스핀–궤도·다윈)이 디랙 이론의 첫 보정이었던 것이다. 그러나 1947년 램(Lamb)과 러더퍼드(Retherford)는 $2s_{1/2}$ 가 $2p_{1/2}$ 보다 약 $1.06\ \mathrm{GHz}$ 높다는 것을 마이크로파 실험으로 보였다. 이 **램 이동**은 전자기장의 양자 요동이 만드는 효과로, 양자 전기역학이 설명한다.
+
+#### ✔ 바로 확인
+
+1. (O/X) 미세 구조까지 넣은 수소 원자의 에너지는 $n$ 과 $l$ 에 따라 정해진다.
+2. 빈칸: 디랙 이론에서도 같은 에너지인 $2s_{1/2}$ 와 $2p_{1/2}$ 를 갈라 놓는 효과를 (    )이라 한다.
+3. $n=2$ 의 미세 구조 간격은 $n=3$ 의 $j=\tfrac12$–$\tfrac32$ 간격의 몇 배인가?
+
+<details>
+<summary>정답</summary>
+
+1. X — $n$ 과 $j$ 로 정해진다.
+2. 램 이동
+3. $4.53/1.34=3.375$ 배 $=\tfrac{27}{8}$.
+
+</details>
+
