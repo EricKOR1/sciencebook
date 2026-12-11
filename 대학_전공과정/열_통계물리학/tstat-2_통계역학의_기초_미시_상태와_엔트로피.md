@@ -140,7 +140,10 @@ $$
 큰 $N$에서 마지막 항은 앞의 두 항에 비해 무시할 수 있어 보통 $\ln N! \approx N\ln N - N$만 쓴다. 다만 이 단원에서는 **겹침수 자체**(로그가 아닌 값)의 앞에 붙는 인자를 구할 때 마지막 항이 필요한 경우가 있다. 또 한 가지 도구는 수학 도구 2 '테일러 급수'의 로그 전개이다.
 
 $$
-\ln(1 + x) = x - \frac{x^2}{2} + \frac{x^3}{3} - \cdots \qquad (\lvert x\rvert < 1)
+\begin{gathered}
+\ln(1 + x) = x - \frac{x^2}{2} + \frac{x^3}{3} - \cdots \\
+(\lvert x\rvert < 1)
+\end{gathered}
 $$
 
 겹침수 봉우리 근처를 볼 때 $x$는 '봉우리에서 상대적으로 얼마나 벗어났는가'이고, 2차 항이 가우스 함수의 너비를 정한다.
@@ -285,13 +288,19 @@ $$
 **2상태 계(two-state system)** 는 서로 독립인 요소 $N$개가 각각 두 상태 중 하나만 가질 수 있는 계이다. 물리적 예는 **이상적인 상자성체(ideal paramagnet)** 이다. 결정 속에 서로 멀리 떨어진 스핀 1/2 이온(또는 홀전자)이 $N$개 박혀 있고, 각 스핀의 자기 모멘트가 자기장 $\mathbf{B} = B\hat{\mathbf{z}}$와 나란하거나(위, ↑) 반대이다(아래, ↓). 전자 스핀이면 자기 모멘트의 $z$ 성분 크기가 보어 마그네톤 $\mu_\mathrm{B}$와 거의 같으므로, 한 스핀의 에너지는
 
 $$
-\varepsilon_\uparrow = -\mu_\mathrm{B}B, \qquad \varepsilon_\downarrow = +\mu_\mathrm{B}B
+\begin{gathered}
+\varepsilon_\uparrow = -\mu_\mathrm{B}B \\
+\varepsilon_\downarrow = +\mu_\mathrm{B}B
+\end{gathered}
 $$
 
 이다(자기 모멘트가 장과 나란할 때 에너지가 낮다. 이 단원에서는 $\mu$가 화학 퍼텐셜이므로 자기 모멘트를 $\mu_\mathrm{B}$로 쓴다. 핵스핀처럼 모멘트가 다른 계는 $\mu_\mathrm{B}$를 그 계의 모멘트로 바꾸어 읽으면 된다). 스핀끼리의 상호작용은 무시한다. 위 스핀이 $N_\uparrow$개, 아래 스핀이 $N_\downarrow = N - N_\uparrow$개이면 전체 에너지와 전체 자기 모멘트는
 
 $$
-U = \mu_\mathrm{B}B\,(N_\downarrow - N_\uparrow) = \mu_\mathrm{B}B\,(N - 2N_\uparrow), \qquad M = \mu_\mathrm{B}(N_\uparrow - N_\downarrow) = -\frac{U}{B}
+\begin{gathered}
+U = \mu_\mathrm{B}B\,(N_\downarrow - N_\uparrow) = \mu_\mathrm{B}B\,(N - 2N_\uparrow) \\
+M = \mu_\mathrm{B}(N_\uparrow - N_\downarrow) = -\frac{U}{B}
+\end{gathered}
 $$
 
 이다. 거시 상태는 $N_\uparrow$(또는 $U$, 또는 $M$) 하나로 정해진다.
@@ -343,7 +352,11 @@ $N = 100$인 2상태 상자성체에서 (1) $N_\uparrow = 50, 60, 80, 100$인 �
 **아인슈타인 고체(Einstein solid)** 는 고체의 원자들이 각자 자기 평형 자리 둘레에서 **같은 각진동수 $\omega$로 독립적으로** 진동한다고 보는 모형이다(1907년 아인슈타인이 고체 열용량이 저온에서 줄어드는 현상을 설명하려고 제안했다). 원자 하나는 세 방향으로 진동하므로 원자 $N/3$개의 고체는 1차원 양자 조화 진동자 $N$개와 같다. 각 진동자의 에너지 준위는 물리화학 8에서 배운 대로 $(n + \tfrac12)\hbar\omega$이다. 영점 에너지 $\tfrac12N\hbar\omega$는 모든 미시 상태에 똑같이 있으므로 빼고 재면, 진동자 $i$의 에너지는 $n_i\varepsilon$이고
 
 $$
-\varepsilon \equiv \hbar\omega, \qquad U = q\,\varepsilon, \qquad q = n_1 + n_2 + \cdots + n_N
+\begin{gathered}
+\varepsilon \equiv \hbar\omega \\
+U = q\,\varepsilon \\
+q = n_1 + n_2 + \cdots + n_N
+\end{gathered}
 $$
 
 이다. 이 단원에서는 에너지 양자의 크기를 끝까지 $\varepsilon$로 쓴다. 고체 전체의 에너지는 **에너지 양자의 수 $q$** 로 정해지고, 미시 상태는 $(n_1, n_2, \dots, n_N)$의 묶음이다.
@@ -481,13 +494,19 @@ $$
 이다. 이것을 $q$로 미분하면
 
 $$
-\frac{\partial\ln\Omega}{\partial q} = \ln\frac{q + N}{q}, \qquad \frac{\partial^2\ln\Omega}{\partial q^2} = -\frac{N}{q(q + N)}
+\begin{gathered}
+\frac{\partial\ln\Omega}{\partial q} = \ln\frac{q + N}{q} \\
+\frac{\partial^2\ln\Omega}{\partial q^2} = -\frac{N}{q(q + N)}
+\end{gathered}
 $$
 
 이다. 가장 간단한 경우로 두 고체가 같은 크기($N_A = N_B = N$)이면 봉우리는 $\bar q_A = q/2$에 있고
 
 $$
-\sigma^2 = \frac{(q/2)(q/2 + N)}{2N}, \qquad \frac{\sigma}{q} = \sqrt{\frac{1 + 2N/q}{8N}} .
+\begin{gathered}
+\sigma^2 = \frac{(q/2)(q/2 + N)}{2N} \\
+\frac{\sigma}{q} = \sqrt{\frac{1 + 2N/q}{8N}} .
+\end{gathered}
 $$
 
 진동자당 양자 수 $q/2N$이 어떤 값이든 **상대 너비 $\sigma/q$는 $1/\sqrt{N}$에 비례**한다. 예를 들어 $q = 2N$(진동자당 양자 1개)이면 $\sigma/q = 1/(2\sqrt{N})$이다. 정확한 계산과 비교하면
@@ -574,7 +593,10 @@ $$
 평형에 이르기 전, A가 에너지 $dU_A$를 받는다고 하자. 전체 엔트로피 변화는
 
 $$
-dS_\text{전체} = \frac{\partial S_A}{\partial U_A}dU_A + \frac{\partial S_B}{\partial U_B}dU_B = \left(\frac{1}{T_A} - \frac{1}{T_B}\right)dU_A
+\begin{aligned}
+dS_\text{전체} &= \frac{\partial S_A}{\partial U_A}dU_A + \frac{\partial S_B}{\partial U_B}dU_B\\
+&= \left(\frac{1}{T_A} - \frac{1}{T_B}\right)dU_A
+\end{aligned}
 $$
 
 이다. 계는 겹침수가 큰 쪽으로(④의 봉우리를 향해) 압도적인 확률로 움직이므로 $dS_\text{전체} > 0$이다. 따라서 $T_A < T_B$이면 $dU_A > 0$, 곧 **에너지는 온도가 높은 쪽에서 낮은 쪽으로 흐른다.** 열역학 제2법칙은 "고립계는 겹침수가 더 큰 거시 상태로 간다"는 통계적 진술이 큰 $N$에서 확실성으로 바뀐 것이다. 거꾸로 가는 일이 금지된 것이 아니라 확률이 $e^{-(\text{엄청난 수})}$일 뿐이다.
@@ -586,7 +608,10 @@ $$
 **풀이** $U = q\varepsilon$이므로 $1/T = k_\mathrm{B}\,\partial\ln\Omega/\partial U \approx (k_\mathrm{B}/\varepsilon)\,\Delta\ln\Omega/\Delta q$이다. 양자 2개 차이의 중심 차분을 쓰면
 
 $$
-\frac{k_\mathrm{B}T_A}{\varepsilon} = \frac{2}{1.939} = 1.03, \qquad \frac{k_\mathrm{B}T_B}{\varepsilon} = \frac{2}{1.206} = 1.66 .
+\begin{gathered}
+\frac{k_\mathrm{B}T_A}{\varepsilon} = \frac{2}{1.939} = 1.03 \\
+\frac{k_\mathrm{B}T_B}{\varepsilon} = \frac{2}{1.206} = 1.66 .
+\end{gathered}
 $$
 
 $T_B > T_A$이므로 에너지는 B에서 A로 흐른다. $q_A$가 커지면 $T_A$는 오르고 $T_B$는 내려가, $q_A = 100$에서 둘 다 $k_\mathrm{B}T/\varepsilon \approx 1.45$가 된다.
@@ -606,7 +631,10 @@ $$
 볼츠만 인자도 분배 함수도 쓰지 않고 **양자를 세는 것만으로** 아인슈타인 고체의 에너지를 얻었다. 미분하면 열용량은
 
 $$
-C_V = \frac{dU}{dT} = Nk_\mathrm{B}\,\frac{x^2e^x}{(e^x - 1)^2}, \qquad x = \frac{\varepsilon}{k_\mathrm{B}T} = \frac{\theta_\mathrm{E}}{T}
+\begin{gathered}
+C_V = \frac{dU}{dT} = Nk_\mathrm{B}\,\frac{x^2e^x}{(e^x - 1)^2} \\
+x = \frac{\varepsilon}{k_\mathrm{B}T} = \frac{\theta_\mathrm{E}}{T}
+\end{gathered}
 $$
 
 이고, $\theta_\mathrm{E} = \varepsilon/k_\mathrm{B}$를 **아인슈타인 온도**라 한다. 두 극한을 보자.
@@ -660,13 +688,19 @@ $3R = 24.9\ \mathrm{J/(mol\cdot K)}$에 비해 300 K에서는 90 %, 100 K에서�
 ②의 2상태 상자성체에 같은 방법을 쓰자. 스털링 근사로
 
 $$
-\frac{S}{k_\mathrm{B}} = \ln\frac{N!}{N_\uparrow!\,N_\downarrow!} \approx N\ln N - N_\uparrow\ln N_\uparrow - N_\downarrow\ln N_\downarrow
+\begin{aligned}
+\frac{S}{k_\mathrm{B}} &= \ln\frac{N!}{N_\uparrow!\,N_\downarrow!}\\
+&\approx N\ln N - N_\uparrow\ln N_\uparrow - N_\downarrow\ln N_\downarrow
+\end{aligned}
 $$
 
 이고, 에너지와는 $N_\uparrow = \tfrac12(N - U/\mu_\mathrm{B}B)$로 이어진다. 연쇄 법칙으로 미분하면 $\partial S/\partial N_\uparrow = k_\mathrm{B}\ln(N_\downarrow/N_\uparrow)$, $\partial N_\uparrow/\partial U = -1/(2\mu_\mathrm{B}B)$이므로
 
 $$
-\frac{1}{T} = \left(\frac{\partial S}{\partial U}\right)_{N,B} = \frac{k_\mathrm{B}}{2\mu_\mathrm{B}B}\ln\frac{N_\uparrow}{N_\downarrow} .
+\begin{aligned}
+\frac{1}{T} &= \left(\frac{\partial S}{\partial U}\right)_{N,B}\\
+&= \frac{k_\mathrm{B}}{2\mu_\mathrm{B}B}\ln\frac{N_\uparrow}{N_\downarrow} .
+\end{aligned}
 $$
 
 (자기 계에서는 부피 대신 외부 자기장 $B$를 고정한다.) 이것을 거꾸로 풀면
@@ -773,13 +807,16 @@ $$
 질량 $m$인 단원자 분자 $N$개가 부피 $V$인 상자에 있고 분자 사이의 상호작용은 무시한다. 에너지는 운동 에너지뿐이다.
 
 $$
-U = \sum_{i=1}^{N}\frac{\lvert\mathbf{p}_i\rvert^2}{2m} = \frac{1}{2m}\left(p_{1x}^2 + p_{1y}^2 + \cdots + p_{Nz}^2\right)
+\begin{aligned}
+U &= \sum_{i=1}^{N}\frac{\lvert\mathbf{p}_i\rvert^2}{2m}\\
+&= \frac{1}{2m}\left(p_{1x}^2 + p_{1y}^2 + \cdots + p_{Nz}^2\right)
+\end{aligned}
 $$
 
 에너지가 $U$ 이하인 영역의 위상 공간 부피는 위치 적분과 운동량 적분의 곱이다. 위치는 각 분자가 상자 안 어디든 있을 수 있으므로 $V^N$이다. 운동량은 $3N$개의 성분이 $\sum p^2 \le 2mU$를 만족해야 하므로 반지름 $\sqrt{2mU}$인 **$3N$차원 구의 부피**이고, 디딤돌 3의 공식에서 $\pi^{3N/2}(2mU)^{3N/2}/(3N/2)!$이다. 이것을 칸의 부피 $h^{3N}$으로 나누고, 마지막으로 $N!$로 나눈다.
 
 $$
-\boxed{\;\Omega(U, V, N) = \frac{1}{N!}\,\frac{V^N}{h^{3N}}\,\frac{\pi^{3N/2}}{(3N/2)!}\,(2mU)^{3N/2}\;}
+\boxed{\;\Omega = \frac{1}{N!}\,\frac{V^N}{h^{3N}}\,\frac{\pi^{3N/2}}{(3N/2)!}\,(2mU)^{3N/2}\;}
 $$
 
 엄밀하게는 에너지가 $U$와 $U + \delta U$ 사이인 얇은 껍질의 상태 수를 세야 한다. 그러나 디딤돌 예제 3에서 보았듯 차원이 $3N$이면 구의 부피는 거의 전부 표면 근처에 있어서, 껍질의 상태 수는 위 값에 $(3N/2)(\delta U/U)$를 곱한 것이다. 이 인자의 로그는 많아야 수십이고 $\ln\Omega \sim 10^{24}$에 비해 아무 의미가 없다(⑨의 예제 12).
@@ -805,7 +842,7 @@ $$
 따라서 단원자 이상 기체의 엔트로피는
 
 $$
-\boxed{\;S = Nk_\mathrm{B}\left[\ln\!\left(\frac{V}{N}\left(\frac{4\pi mU}{3Nh^2}\right)^{3/2}\right) + \frac52\right]\;}
+\boxed{\;\frac{S}{Nk_\mathrm{B}} = \ln\!\left[\frac{V}{N}\left(\frac{4\pi mU}{3Nh^2}\right)^{3/2}\right] + \frac52\;}
 $$
 
 이다. 이것이 **자쿠어–테트로데 식(Sackur–Tetrode equation)** 이다(1912년 무렵 자쿠어와 테트로데가 각각 얻었다). 물리화학 11에서는 분배 함수에서 같은 식을 얻었고, 여기서는 **고립계의 미시 상태를 직접 세어** 얻었다. 식을 읽어 보자.
@@ -814,7 +851,10 @@ $$
 - 곧 보게 될 $U = \tfrac32Nk_\mathrm{B}T$를 넣으면 괄호 안은 $(V/N)(2\pi mk_\mathrm{B}T/h^2)^{3/2}$이다. 열·통계물리학 과목의 약속대로 **양자 농도** $n_Q$와 **열 파장** $\lambda_\mathrm{th}$를
 
 $$
-n_Q = \left(\frac{mk_\mathrm{B}T}{2\pi\hbar^2}\right)^{3/2} = \frac{1}{\lambda_\mathrm{th}^3}, \qquad \lambda_\mathrm{th} = \frac{h}{\sqrt{2\pi mk_\mathrm{B}T}}
+\begin{gathered}
+n_Q = \left(\frac{mk_\mathrm{B}T}{2\pi\hbar^2}\right)^{3/2} = \frac{1}{\lambda_\mathrm{th}^3} \\
+\lambda_\mathrm{th} = \frac{h}{\sqrt{2\pi mk_\mathrm{B}T}}
+\end{gathered}
 $$
 
 로 정의하면(물리화학 11의 열적 파장 $\Lambda$와 같은 양이다), $n = N/V$로
@@ -834,14 +874,20 @@ $$
 $m = 4.0026\times1.661\times10^{-27} = 6.648\times10^{-27}\ \mathrm{kg}$.
 
 $$
-\lambda_\mathrm{th} = \frac{6.626\times10^{-34}}{\sqrt{2\pi\times6.648\times10^{-27}\times1.381\times10^{-23}\times298.15}} = 5.05\times10^{-11}\ \mathrm{m}
+\begin{aligned}
+\lambda_\mathrm{th} &= \frac{6.626\times10^{-34}}{\sqrt{2\pi(6.648\times10^{-27})(1.381\times10^{-23})(298.15)}}\\
+&= 5.05\times10^{-11}\ \mathrm{m}
+\end{aligned}
 $$
 
 $n_Q = \lambda_\mathrm{th}^{-3} = 7.75\times10^{30}\ \mathrm{m^{-3}}$, $n = p/k_\mathrm{B}T = 10^5/(1.381\times10^{-23}\times298.15) = 2.43\times10^{25}\ \mathrm{m^{-3}}$.
 $\ln(n_Q/n) = \ln(3.19\times10^5) = 12.67$이므로
 
 $$
-S_\mathrm{m} = R\left(12.67 + 2.50\right) = 8.314\times15.17 = 126.2\ \mathrm{J/(mol\cdot K)} .
+\begin{aligned}
+S_\mathrm{m} &= R\left(12.67 + 2.50\right) = 8.314\times15.17\\
+&= 126.2\ \mathrm{J/(mol\cdot K)} .
+\end{aligned}
 $$
 
 **점검** 측정값과 0.1 % 안에서 맞는다. 측정값은 0 K 근처부터 열용량과 상전이 열을 적분하여(물리화학 2 '열역학 제3법칙과 절대 엔트로피') 얻은 것이고, 계산값은 플랑크 상수와 원자 질량만으로 얻은 것이다. $n/n_Q = 3\times10^{-6}$이므로 고전 기체 근사는 아주 좋다. 원자 사이 거리 $3.5\ \mathrm{nm}$가 열 파장 $0.05\ \mathrm{nm}$의 70배이다. 물리화학 11의 예제 13(아르곤)과 같은 방법을 가장 가벼운 기체에 쓴 것인데, 가벼울수록 $n_Q$가 작아 엔트로피가 작다.
