@@ -721,3 +721,92 @@ $$
 3. 1, 0
 
 </details>
+
+### ⑧ 각운동량 덧셈의 일반 규칙과 클렙슈–고르단 계수
+
+#### 두 기저
+
+각운동량 $j_1$ 과 $j_2$ 를 가진 두 계(두 입자, 또는 한 입자의 궤도와 스핀)를 생각하자. 곱 공간의 차원은 $(2j_1+1)(2j_2+1)$ 이고, 자연스러운 기저가 두 가지 있다.
+
+| 기저 | 상태 | 함께 정해지는 관측량 | 언제 편한가 |
+|---|---|---|---|
+| 곱 기저(따로 정해진 기저) | $\lvert j_1m_1\rangle\lvert j_2m_2\rangle$ | $\hat J_1^2$, $\hat J_{1z}$, $\hat J_2^2$, $\hat J_{2z}$ | 각 계를 따로 재거나 상호작용이 없을 때 |
+| 결합 기저 | $\lvert j_1j_2;jm\rangle$ | $\hat J_1^2$, $\hat J_2^2$, $\hat J^2$, $\hat J_z$ | 전체가 회전 대칭인 상호작용($\hat{\mathbf J}_1\cdot\hat{\mathbf J}_2$)이 있을 때 |
+
+$\hat J^2=\hat J_1^2+\hat J_2^2+2\hat{\mathbf J}_1\cdot\hat{\mathbf J}_2$ 는 $\hat J_{1z}$ 와 교환하지 않는다($\hat{\mathbf J}_1\cdot\hat{\mathbf J}_2$ 의 가로 성분이 $m_1$ 을 바꾼다). 그래서 두 기저는 서로 다르고, 한 기저를 다른 기저로 전개하는 계수가 필요하다.
+
+#### 어떤 $j$ 가 나오는가 — 상태 세기
+
+$\hat J_z=\hat J_{1z}+\hat J_{2z}$ 이므로 곱 상태는 $m=m_1+m_2$ 인 $\hat J_z$ 의 고유 상태이다. $j_1\ge j_2$ 라 하고 각 $m$ 값을 가진 곱 상태의 수 $n(m)$ 을 세자. $m=j_1+j_2$ 는 $(m_1,m_2)=(j_1,j_2)$ 하나, $m=j_1+j_2-1$ 은 둘이고, 한 칸 내려갈 때마다 하나씩 늘다가 $m=j_1-j_2$ 에서 $2j_2+1$ 개가 된 뒤 $m=-(j_1-j_2)$ 까지 그대로이다. 결합 기저에서 각 $j$ 는 $m=j$ 부터 $-j$ 까지 상태를 하나씩 가지므로, $n(m)$ 이 하나 늘어나는 자리마다 새로운 $j$ 가 하나 시작된다. 따라서
+
+$$
+j=j_1+j_2,\ j_1+j_2-1,\ \dots,\ \lvert j_1-j_2\rvert
+$$
+
+이고 각 $j$ 는 한 번씩 나온다. 상태 수를 맞추어 보면 $\sum_{j=j_1-j_2}^{j_1+j_2}(2j+1)=(2j_1+1)(2j_2+1)$ 이다. 이것이 물리화학 9에서 결과로 쓴 '클렙시–고르단 계열'의 증명이다. 벡터 모형으로는 길이 $j_1$, $j_2$ 인 두 벡터를 이어 붙일 때 합의 길이가 삼각형 부등식 $\lvert j_1-j_2\rvert\le j\le j_1+j_2$ 를 만족하되 정수 간격으로만 허용된다는 그림이다.
+
+<!-- 그림 요청: 각운동량 덧셈의 벡터 모형과 상태 세기 두 칸. 왼쪽: j₁ = 1, j₂ = 1/2 일 때 길이 √2 인 J₁ 화살표 끝에 길이 √3/2 인 J₂ 화살표를 이어 붙여 합 J 의 길이가 √15/2 (j = 3/2) 와 √3/2 (j = 1/2) 인 두 경우를 그린다(길이 단위 ħ). 오른쪽: 가로축 m₁ (−1, 0, 1), 세로축 m₂ (−1/2, 1/2) 의 격자점 6개를 찍고, m = m₁ + m₂ 가 같은 점들을 대각선으로 묶어 각 대각선 옆에 m 값(3/2, 1/2, −1/2, −3/2)과 점의 수(1, 2, 2, 1)를 적는다. -->
+
+#### 상태를 만드는 방법과 클렙슈–고르단 계수
+
+⑦과 같은 순서로 만든다. ① 꼭대기 $\lvert j_1+j_2,\,j_1+j_2\rangle=\lvert j_1j_1\rangle\lvert j_2j_2\rangle$ 에서 출발해 $\hat J_-=\hat J_{1-}+\hat J_{2-}$ 로 사다리를 끝까지 내려간다. ② $m=j_1+j_2-1$ 공간(2차원)에서 ①의 상태에 직교하는 것이 $j=j_1+j_2-1$ 의 꼭대기이다. 다시 사다리를 내려간다. ③ 같은 일을 $j=\lvert j_1-j_2\rvert$ 까지 되풀이한다. 그 결과를
+
+$$
+\lvert j_1j_2;jm\rangle=\sum_{m_1,m_2}\langle j_1m_1j_2m_2\vert jm\rangle\,\lvert j_1m_1\rangle\lvert j_2m_2\rangle
+$$
+
+로 쓰고, 전개 계수 $\langle j_1m_1j_2m_2\vert jm\rangle$ 를 **클렙슈–고르단 계수**(Clebsch–Gordan coefficient)라 한다. 그 성질은 다음과 같다.
+
+| 성질 | 내용 |
+|---|---|
+| 선택 규칙 | $m\neq m_1+m_2$ 이거나 $j$ 가 삼각형 조건을 어기면 0 |
+| 위상 약속 | ②에서 직교하는 상태의 부호는 정해지지 않는다. 표준 약속(콘던–쇼틀리)은 모든 계수를 실수로 잡고 $\langle j_1j_1\,j_2(j-j_1)\vert jj\rangle>0$ 으로 정한다 |
+| 직교성 | 두 기저가 모두 정규 직교이므로 계수의 표는 직교 행렬이다. 거꾸로 $\lvert j_1m_1\rangle\lvert j_2m_2\rangle=\sum_j\langle j_1m_1j_2m_2\vert jm\rangle\lvert j_1j_2;jm\rangle$ |
+| 확률 | 곱 상태에서 전체 각운동량 $j$ 가 나올 확률은 $\lvert\langle j_1m_1j_2m_2\vert jm\rangle\rvert^2$ |
+
+#### 예제 10 — $1\otimes\tfrac12$ 의 여섯 상태
+
+$j_1=1$, $j_2=\tfrac12$ 인 결합 상태를 모두 곱 상태 $\lvert m_1\rangle\lvert m_2\rangle$ 로 전개하시오(곱 상태는 $\lvert1\rangle\lvert\uparrow\rangle$ 처럼 줄여 쓴다).
+
+**풀이**
+① $\lvert\tfrac32,\tfrac32\rangle=\lvert1\rangle\lvert\uparrow\rangle$. 왼쪽에 $\hat J_-$ ($j=\tfrac32$ 계수 $\sqrt3\hbar$), 오른쪽에 $\hat J_{1-}+\hat J_{2-}$ ($j_1=1$ 계수 $\sqrt2\hbar$, $j_2=\tfrac12$ 계수 $\hbar$)를 걸면
+$\sqrt3\,\lvert\tfrac32,\tfrac12\rangle=\sqrt2\,\lvert0\rangle\lvert\uparrow\rangle+\lvert1\rangle\lvert\downarrow\rangle$ 이므로
+$\lvert\tfrac32,\tfrac12\rangle=\sqrt{\tfrac23}\lvert0\rangle\lvert\uparrow\rangle+\sqrt{\tfrac13}\lvert1\rangle\lvert\downarrow\rangle$.
+한 번 더 내리면($\hat J_-$ 계수 $2\hbar$) $2\lvert\tfrac32,-\tfrac12\rangle=\sqrt{\tfrac23}(\sqrt2\lvert{-1}\rangle\lvert\uparrow\rangle+\lvert0\rangle\lvert\downarrow\rangle)+\sqrt{\tfrac13}\sqrt2\lvert0\rangle\lvert\downarrow\rangle$ 이고
+$\lvert\tfrac32,-\tfrac12\rangle=\sqrt{\tfrac13}\lvert{-1}\rangle\lvert\uparrow\rangle+\sqrt{\tfrac23}\lvert0\rangle\lvert\downarrow\rangle$, 마지막은 $\lvert\tfrac32,-\tfrac32\rangle=\lvert{-1}\rangle\lvert\downarrow\rangle$.
+② $m=\tfrac12$ 에서 $\lvert\tfrac32,\tfrac12\rangle$ 에 직교하고 $\lvert1\rangle\lvert\downarrow\rangle$ 의 계수가 양수인 것: $\lvert\tfrac12,\tfrac12\rangle=\sqrt{\tfrac23}\lvert1\rangle\lvert\downarrow\rangle-\sqrt{\tfrac13}\lvert0\rangle\lvert\uparrow\rangle$.
+③ 내리면 $\lvert\tfrac12,-\tfrac12\rangle=\sqrt{\tfrac13}\lvert0\rangle\lvert\downarrow\rangle-\sqrt{\tfrac23}\lvert{-1}\rangle\lvert\uparrow\rangle$.
+
+**점검** 모든 상태의 계수 제곱합이 1이고, 같은 $m$ 의 두 상태는 직교한다. $\lvert\tfrac12,\tfrac12\rangle$ 에 $\hat J_+$ 를 걸면 $\sqrt{\tfrac23}\hbar\lvert1\rangle\lvert\uparrow\rangle-\sqrt{\tfrac13}\sqrt2\hbar\lvert1\rangle\lvert\uparrow\rangle=0$ 으로 꼭대기임이 확인된다.
+
+$j_2=\tfrac12$ 인 경우는 ①~③을 일반 $j_1$ 에 대해 할 수 있다(문제 17). 결과는 다음 표와 같고, 예제 10은 $j_1=1$ 인 경우이다.
+
+| | $\lvert m-\tfrac12\rangle\lvert\uparrow\rangle$ 의 계수 | $\lvert m+\tfrac12\rangle\lvert\downarrow\rangle$ 의 계수 |
+|---|---|---|
+| $j=j_1+\tfrac12$ | $\sqrt{\dfrac{j_1+m+\frac12}{2j_1+1}}$ | $\sqrt{\dfrac{j_1-m+\frac12}{2j_1+1}}$ |
+| $j=j_1-\tfrac12$ | $-\sqrt{\dfrac{j_1-m+\frac12}{2j_1+1}}$ | $\sqrt{\dfrac{j_1+m+\frac12}{2j_1+1}}$ |
+
+#### 예제 11 — 곱 상태에서 전체 각운동량 재기
+
+어떤 계가 곱 상태 $\lvert1\rangle\lvert\downarrow\rangle$ ($j_1=1$, $m_1=1$, $m_2=-\tfrac12$)에 있다. (1) $\hat J^2$ 을 재면 어떤 값이 어떤 확률로 나오는가? (2) $\langle\hat J^2\rangle$ 을 (1)의 결과와 $\hat J^2=\hat J_1^2+\hat J_2^2+2\hat J_{1z}\hat J_{2z}+\hat J_{1+}\hat J_{2-}+\hat J_{1-}\hat J_{2+}$ 로 각각 구해 비교하시오.
+
+**풀이**
+(1) 예제 10을 거꾸로 쓰면 $\lvert1\rangle\lvert\downarrow\rangle=\sqrt{\tfrac13}\lvert\tfrac32,\tfrac12\rangle+\sqrt{\tfrac23}\lvert\tfrac12,\tfrac12\rangle$ 이다. $j=\tfrac32$ ($\hat J^2=\tfrac{15}{4}\hbar^2$)가 확률 $\tfrac13$, $j=\tfrac12$ ($\tfrac34\hbar^2$)가 $\tfrac23$.
+(2) $\langle\hat J^2\rangle=\tfrac13\cdot\tfrac{15}{4}\hbar^2+\tfrac23\cdot\tfrac34\hbar^2=\tfrac74\hbar^2$. 직접 계산하면 사다리 항의 기댓값은 0이고, $2\hbar^2+\tfrac34\hbar^2+2(1)(-\tfrac12)\hbar^2=\tfrac74\hbar^2$ 로 같다.
+
+**의미** 곱 상태에서 두 각운동량이 '반대 방향'이라고 해서 $j=\tfrac12$ 만 나오는 것이 아니다. $z$ 성분만 반대로 정해져 있고 가로 성분은 불확정하므로 두 가지 $j$ 가 섞인다.
+
+#### ✔ 바로 확인
+
+1. $j_1=2$, $j_2=1$ 을 더할 때 가능한 $j$ 와 상태 수 확인을 쓰시오.
+2. (O/X) $\langle j_1m_1j_2m_2\vert jm\rangle$ 은 $m=m_1+m_2$ 가 아니면 0이다.
+3. 예제 10에서 $\lvert\tfrac32,\tfrac12\rangle$ 상태의 스핀을 재면 위가 나올 확률은?
+
+<details>
+<summary>정답</summary>
+
+1. $j=3,2,1$, $7+5+3=15=5\times3$
+2. O
+3. $\tfrac23$ — $\lvert0\rangle\lvert\uparrow\rangle$ 의 계수 제곱.
+
+</details>

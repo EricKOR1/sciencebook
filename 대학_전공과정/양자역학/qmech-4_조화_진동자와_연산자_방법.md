@@ -171,7 +171,10 @@ $x_0$ 는 바닥 상태 파동 함수의 폭(정확히는 $\sigma_x=x_0/\sqrt2$)
 수학 도구 7 '세 가지 대표 분포'에서 평균이 $\lambda$ 인 **푸아송 분포**를 배웠다.
 
 $$
-P(n)=e^{-\lambda}\frac{\lambda^n}{n!},\qquad \sum_{n=0}^{\infty}P(n)=e^{-\lambda}e^{\lambda}=1,\qquad \langle n\rangle=\sigma_n^2=\lambda
+\begin{gathered}
+P(n)=e^{-\lambda}\frac{\lambda^n}{n!},\qquad \langle n\rangle=\sigma_n^2=\lambda\\
+\sum_{n=0}^{\infty}P(n)=e^{-\lambda}e^{\lambda}=1
+\end{gathered}
 $$
 
 규격화는 지수 급수 $e^\lambda=\sum\lambda^n/n!$ 그 자체이다. 평균은 $\sum nP(n)=\lambda\sum_{n\ge1}e^{-\lambda}\lambda^{n-1}/(n-1)!=\lambda$ 로, 첨자를 한 칸 옮기면 나온다. 결맞는 상태(⑥)에서 이 분포가 그대로 나타나는데, 그 까닭은 $\hat{a}$ 가 수 상태를 한 칸 내리며 $\sqrt n$ 을 곱하는 것이 바로 '첨자를 한 칸 옮기기'와 같기 때문이다.

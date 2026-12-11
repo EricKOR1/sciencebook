@@ -1266,18 +1266,18 @@ $\partial\hat H/\partial\omega=\mu\omega r^2$, $\partial E/\partial\omega=E/\ome
 
 </details>
 
-**19. [크라머르스 관계의 뼈대]** 원자 단위($a=1$, $Z=1$)에서 지름 방정식은 $u''=\left[\dfrac{l(l+1)}{r^2}-\dfrac2r+\dfrac{1}{n^2}\right]u$ 이다. (1) 양변에 $r^su'$ 를 곱하고 부분 적분하여 $\int r^su'u''dr=-\dfrac s2\int r^{s-1}u'^2dr$ 임을 보이시오. (2) 같은 방식으로 $\int r^{s}u\,u'\,dr=-\dfrac s2\langle r^{s-1}\rangle$ 임을 보이시오. (3) 이 결과들과 방정식에 $r^{s-1}u$ 를 곱해 얻는 식을 결합하면 크라머르스 관계가 나온다. $s=0$ 의 경우를 끝까지 계산해 $\langle1/r\rangle=1/n^2$ 을 확인하시오.
+**19. [크라머르스 관계의 뼈대]** 원자 단위($a=1$, $Z=1$)에서 지름 방정식은 $u''=\left[\dfrac{l(l+1)}{r^2}-\dfrac2r+\dfrac{1}{n^2}\right]u$ 이다. (1) $s\ge1$ 일 때 $\int_0^\infty r^su'u''\,dr=-\dfrac s2\int_0^\infty r^{s-1}u'^2dr$ 임을 보이시오. (2) $\int_0^\infty r^{s}u\,u'\,dr=-\dfrac s2\langle r^{s-1}\rangle$ 임을 보이시오. (이런 적분들을 방정식에 $r^su'$, $r^{s-1}u$ 를 곱한 식에 넣어 정리한 것이 크라머르스 관계이다.) (3) 가장 간단한 경우로, 방정식에 $u$ 를 곱해 적분한 식과 비리얼 정리 $\langle T\rangle=\tfrac12\langle1/r\rangle$ 을 결합해 $\langle1/r\rangle=1/n^2$ 을 확인하시오. 원자 단위에서 $\langle T\rangle=\tfrac12\int u'^2dr+\tfrac12l(l+1)\langle r^{-2}\rangle$ 이다.
 
 <details>
 <summary>정답 및 해설</summary>
 
 **정답** 풀이
 
-(1) $u'u''=\tfrac12(u'^2)'$ 이므로 $\int r^s\tfrac12(u'^2)'dr=\big[\tfrac12r^su'^2\big]-\tfrac s2\int r^{s-1}u'^2dr$. 경계항은 $u$ 가 원점에서 $r^{l+1}$, 무한대에서 지수적으로 0 이므로 ($s>-2l-1$ 에서) 사라진다.
-(2) $uu'=\tfrac12(u^2)'$ 이므로 $\int r^suu'dr=-\tfrac s2\int r^{s-1}u^2dr=-\tfrac s2\langle r^{s-1}\rangle$.
-(3) $s=0$: 방정식에 $u'$ 를 곱해 적분하면 왼쪽은 (1)에서 0, 오른쪽은 (2)를 각 항에 적용해 $l(l+1)\cdot\big(-\tfrac{-2}{2}\big)\langle r^{-3}\rangle$ … 와 같이 계산해야 하므로, 대신 $u$ 를 곱하는 길을 쓴다. 방정식에 $u$ 를 곱해 적분하면 $\int uu''dr=-\int u'^2dr=-2\langle T\rangle$ (원자 단위에서 $\langle T\rangle=\tfrac12\int u'^2dr+\tfrac{l(l+1)}{2}\langle r^{-2}\rangle$ 의 지름 부분), 오른쪽은 $l(l+1)\langle r^{-2}\rangle-2\langle r^{-1}\rangle+1/n^2$. 정리하면 $-2\langle T\rangle=-2\langle r^{-1}\rangle+1/n^2$, 즉 $E=-1/2n^2=\langle T\rangle-\langle r^{-1}\rangle$ 이라는 에너지 식이다. 여기에 방정식에 $ru'$ 를 곱한 식($s=1$, 비리얼 정리와 같은 내용) $\langle T\rangle=\tfrac12\langle r^{-1}\rangle$ 을 쓰면 $-\tfrac12\langle r^{-1}\rangle=-\tfrac{1}{2n^2}$, 곧 $\langle1/r\rangle=1/n^2$.
+(1) $u'u''=\tfrac12(u'^2)'$ 이므로 $\int r^s\tfrac12(u'^2)'dr=\big[\tfrac12r^su'^2\big]_0^\infty-\tfrac s2\int r^{s-1}u'^2dr$. 무한대에서는 $u$ 가 지수적으로 줄어 경계항이 0 이고, 원점에서는 $u'\approx(l+1)r^l$ 이므로 $r^su'^2\sim r^{s+2l}\to0$ ($s\ge1$). ($s=0$, $l=0$ 이면 $u'(0)^2$ 이 남는다. 크라머르스 관계의 완전한 유도에서는 이런 항이 따로 처리된다.)
+(2) $uu'=\tfrac12(u^2)'$ 이고 $r^su^2\sim r^{s+2l+2}\to0$ 이므로 $\int r^suu'dr=-\tfrac s2\int r^{s-1}u^2dr=-\tfrac s2\langle r^{s-1}\rangle$.
+(3) 방정식에 $u$ 를 곱해 적분하면 왼쪽은 부분 적분으로 $\int uu''dr=-\int u'^2dr$, 오른쪽은 $l(l+1)\langle r^{-2}\rangle-2\langle r^{-1}\rangle+1/n^2$. 왼쪽을 $-2\langle T\rangle+l(l+1)\langle r^{-2}\rangle$ 로 쓰면 $\langle r^{-2}\rangle$ 항이 지워져 $\langle T\rangle-\langle r^{-1}\rangle=-\dfrac{1}{2n^2}$, 곧 $\langle T\rangle+\langle V\rangle=E_n$ 이다. 비리얼 정리를 넣으면 $-\tfrac12\langle r^{-1}\rangle=-\dfrac{1}{2n^2}$, $\langle1/r\rangle=1/n^2$.
 
-**채점 포인트** ① 완전 미분으로 바꾸는 부분 적분 ② 경계항이 사라지는 조건 ③ 두 적분식을 결합해 $\langle1/r\rangle$ 을 얻는 과정
+**채점 포인트** ① 완전 미분으로 바꾸는 부분 적분 ② 경계항이 사라지는 조건($r^{s+2l}$) ③ 두 식을 결합해 $\langle1/r\rangle$ 을 얻는 과정
 
 </details>
 
