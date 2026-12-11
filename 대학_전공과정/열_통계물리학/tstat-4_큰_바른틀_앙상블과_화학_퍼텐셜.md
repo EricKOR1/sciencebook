@@ -45,7 +45,7 @@
 
 ```mermaid
 flowchart LR
-    A["이상 기체의 μ<br/>kT ln(n/n_Q Z_int)"] --> B["내부·외부 μ<br/>중력장·전기장"]
+    A["이상 기체의 μ<br/>밀도 n 과 n_Q 의 비"] --> B["내부·외부 μ<br/>중력장·전기장"]
     B --> C["기압 공식<br/>p–n 접합 내부 전위"]
     A --> D["깁스 인자<br/>e^(−β(E−μN))"]
     D --> E["큰 분배 함수 𝒵<br/>Φ_G = −kT ln 𝒵 = −pV"]
@@ -1107,3 +1107,280 @@ def run(x, J=0.0, steps=400_000):     # x = beta*(mu - eps), J = beta*(이웃 �
 2. 밀도를 $10^{22}\ \mathrm{m^{-3}}$로 바꾸면 최대 온도가 어느 쪽으로 움직이는가? 그 까닭은?
 
 ---
+
+## ✅ 개념 확인 문제
+
+### 기본
+
+**1.** 분자 0개 또는 1개가 붙는 자리가 있다. 붙은 분자의 에너지는 $\varepsilon = -0.10\ \mathrm{eV}$(내부 상태 없음), 주위 기체의 화학 퍼텐셜은 $\mu = -0.15\ \mathrm{eV}$, 온도는 300 K이다. 깁스 합과 점유율을 구하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** $\mathcal{Z} = 1.14$, $f = 0.13$
+
+$e^{-\beta(\varepsilon - \mu)} = e^{-0.05/0.02586} = e^{-1.93} = 0.145$이므로 $\mathcal{Z} = 1 + 0.145 = 1.145$, $f = 0.145/1.145 = 0.126$. 결합 에너지가 $\mu$보다 높아($\varepsilon - \mu > 0$) 자리는 대부분 비어 있다.
+
+</details>
+
+**2.** 300 K, 1.00 bar의 네온($m = 20.18\ \mathrm{u}$)의 양자 농도와 화학 퍼텐셜(eV)을 구하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** $n_Q = 8.85\times10^{31}\ \mathrm{m^{-3}}$, $\mu = -0.391\ \mathrm{eV}$
+
+$n = p/k_\mathrm{B}T = 2.41\times10^{25}\ \mathrm{m^{-3}}$, $n_Q/n = 3.67\times10^6$, $\mu = -0.02586\ln(3.67\times10^6) = -0.02586\times15.11 = -0.391\ \mathrm{eV}$. 헬륨(예제 1, $-0.328\ \mathrm{eV}$)보다 무거워 더 음수이다.
+
+</details>
+
+**3.** 270 K의 등온 대기에서 질소의 눈금 높이와, 질소 분압이 해수면의 절반이 되는 높이를 구하시오. ($g = 9.80\ \mathrm{m/s^2}$)
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** $H = 8.18\ \mathrm{km}$, 5.67 km
+
+$H = k_\mathrm{B}T/mg = 1.381\times10^{-23}\times270/(28.01\times1.661\times10^{-27}\times9.80) = 8.18\ \mathrm{km}$. $z_{1/2} = H\ln2 = 5.67\ \mathrm{km}$.
+
+</details>
+
+**4.** 열린 영역 속 고전 이상 기체에 대하여 (1) 평균 분자 수가 100일 때 분자 수의 표준 편차, (2) 평균 분자 수가 2일 때 분자가 하나도 없을 확률을 구하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) 10 (2) 0.135
+
+입자 수는 푸아송 분포를 따르므로 분산이 평균과 같다. (1) $\sqrt{100} = 10$ (상대 요동 10 %) (2) $e^{-2} = 0.135$
+
+</details>
+
+**5.** 300 K 저마늄($n_i \approx 2.0\times10^{13}\ \mathrm{cm^{-3}}$)으로 만든 p–n 접합에서 $N_A = N_D = 1.0\times10^{16}\ \mathrm{cm^{-3}}$일 때 내부 전위를 구하고, 같은 도핑의 규소(예제 3)와 비교하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** 약 0.32 V
+
+$V_{bi} = 0.02586\ln\dfrac{10^{32}}{(2.0\times10^{13})^2} = 0.02586\times12.43 = 0.32\ \mathrm{V}$. 저마늄은 띠틈이 작아(약 0.66 eV) $n_i$가 규소보다 2000배쯤 크므로 소수 운반자가 많고, 내부 전위가 규소(0.715 V)의 절반 아래이다.
+
+</details>
+
+### 응용
+
+**6.** 예제 7의 흡착에서 반 점유 압력을 180 K에서 6.8 kPa, 200 K에서 61 kPa로 측정했다. (1) $\ln p_0$를 $1/T$에 대해 직선으로 보고(아레니우스 꼴) 결합 에너지를 구하시오. (2) $p_0 \propto T^{5/2}e^{\varepsilon/k_\mathrm{B}T}$임을 고려해 다시 구하고, 두 값이 다른 까닭을 쓰시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $-0.34\ \mathrm{eV}$ (2) $-0.30\ \mathrm{eV}$
+
+(1) $\varepsilon = k_\mathrm{B}\dfrac{\ln(p_2/p_1)}{1/T_2 - 1/T_1}$: $\ln(61/6.8) = 2.194$, $1/T_2 - 1/T_1 = -5.56\times10^{-4}\ \mathrm{K^{-1}}$ → $\varepsilon = -0.34\ \mathrm{eV}$
+(2) $\ln(p_2/p_1) = \tfrac52\ln(T_2/T_1) + \dfrac{\varepsilon}{k_\mathrm{B}}\left(\dfrac{1}{T_2} - \dfrac{1}{T_1}\right)$에서 $\tfrac52\ln(200/180) = 0.263$을 빼면 $\varepsilon = -0.30\ \mathrm{eV}$
+앞 인자 $k_\mathrm{B}Tn_Q \propto T^{5/2}$도 온도에 따라 커지는데 (1)은 그 몫까지 지수에 떠넘겨 $|\varepsilon|$을 약 $\tfrac52k_\mathrm{B}T$(0.04 eV)만큼 크게 잡았다.
+
+</details>
+
+**7.** 규소에 인을 $N_D = 1.0\times10^{17}\ \mathrm{cm^{-3}}$ 넣었다. 예제 9와 같은 모형으로 300 K에서 이온화된 주개의 비율을 구하고, $1.0\times10^{16}\ \mathrm{cm^{-3}}$일 때(0.996)보다 작은 까닭을 쓰시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** 약 0.96
+
+$2e^{\beta\Delta}N_cy^2 + N_cy - N_D = 0$ ($e^{\beta\Delta} = 5.70$, $N_c = 2.8\times10^{19}$, $N_D = 10^{17}$)의 양의 근 $y = 3.44\times10^{-3}$, $n = N_cy = 9.6\times10^{16}$ → 비율 0.96. 전자가 많아지면 $\mu$가 $E_c$ 쪽으로 올라가($\mu - E_c = -0.147\ \mathrm{eV}$) 주개 준위가 전자로 다시 채워질 확률이 커진다. 질량 작용 법칙 $nN_D^+/N_D^0 = (N_c/2)e^{-\beta\Delta}$에서 $n$이 크면 $N_D^0$의 몫이 커지는 것과 같은 말이다.
+
+</details>
+
+**8.** 1000 K에서 $\mathrm{H_2 + D_2 \rightleftharpoons 2HD}$의 $K = 3.92$이다. $\mathrm{H_2}$와 $\mathrm{D_2}$를 같은 몰수로 섞어 평형에 이르게 하면 전체 분자 가운데 HD의 비율은 얼마인가?
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** 약 0.50
+
+처음 각 1, 반응한 양을 $a$라 하면 $\mathrm{H_2}$, $\mathrm{D_2}$는 $1 - a$, HD는 $2a$, 전체 2. $(2a)^2/(1 - a)^2 = 3.92$ → $2a/(1 - a) = 1.98$, $a = 0.497$. HD 비율 $2a/2 = 0.497$. $K = 4$이면 정확히 1/2로, H와 D 원자를 아무렇게나 짝지은 것과 같다(무작위 짝짓기에서 HD 확률 $2\times\tfrac12\times\tfrac12$).
+
+</details>
+
+**9.** 수소 원자핵 수 밀도 $1.0\times10^{23}\ \mathrm{m^{-3}}$인 순수 수소 기체가 10000 K일 때 이온화도를 사하 식으로 구하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** 약 0.056
+
+$k_\mathrm{B}T = 0.862\ \mathrm{eV}$, $e^{-13.61/0.862} = 1.39\times10^{-7}$, $n_Q(m_e) = 2.41\times10^{27}\ \mathrm{m^{-3}}$ → $r = n_Qe^{-I/k_\mathrm{B}T}/n = 3.36\times10^{-3}$. $x^2/(1 - x) = r$를 풀면 $x = (-r + \sqrt{r^2 + 4r})/2 = 0.056$. 5800 K(예제 11)보다 400배쯤 크다.
+
+</details>
+
+### 융합·서술형
+
+**10. [생명과학 연계]** 신경 세포 안팎의 농도가 $\mathrm{K^+}$ 140 mM/5.0 mM, $\mathrm{Na^+}$ 12 mM/145 mM(안/밖)이고 체온은 37 ℃이다. (1) 두 이온의 네른스트 전위(안 − 밖)를 구하시오. (2) 휴지 전위(약 −70 mV)가 $\mathrm{K^+}$ 쪽에 가까운 까닭과, 그래도 두 이온이 평형이 아닌데 농도 차가 유지되는 까닭을 전기화학 퍼텐셜로 서술하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $\mathrm{K^+}$ −89 mV, $\mathrm{Na^+}$ +67 mV (2) 서술
+
+(1) $V = (k_\mathrm{B}T/e)\ln(c_\text{밖}/c_\text{안})$, $k_\mathrm{B}T/e = 26.7\ \mathrm{mV}$. $\mathrm{K^+}$: $26.7\ln(5/140) = -89\ \mathrm{mV}$, $\mathrm{Na^+}$: $26.7\ln(145/12) = +67\ \mathrm{mV}$
+(2) **예시 답안** 휴지 상태의 막은 $\mathrm{K^+}$를 훨씬 잘 통과시키므로, 막 전위가 $\mathrm{K^+}$의 전기화학 퍼텐셜이 안팎에서 거의 같아지는 값 쪽으로 끌린다. 실제 전위 −70 mV에서는 $\mathrm{K^+}$의 $\tilde\mu$가 안쪽이 조금 높아 천천히 새어 나가고, $\mathrm{Na^+}$는 $\tilde\mu$가 바깥이 훨씬 높아 조금씩 들어온다. 이온 펌프가 ATP의 자유 에너지로 두 이온을 거꾸로 퍼 올려 이 정상 상태(평형이 아님)를 유지한다.
+
+**채점 포인트** ① 네른스트 식의 부호와 값 ② 투과성이 큰 이온의 평형 전위로 끌림 ③ $\tilde\mu$의 차가 남아 있어 펌프가 필요하다는 점(평형과 정상 상태의 구별)
+
+</details>
+
+**11. [천문학 연계]** 수소 원자핵 수 밀도 $1.0\times10^{20}\ \mathrm{m^{-3}}$인 별의 대기에서 발머 흡수선은 $n = 2$ 준위의 중성 수소가 만든다. 6000 K, 9000 K, 20000 K에서 이온화도 $x$와, 전체 수소 가운데 $n = 2$ 준위 원자의 비율 $(1 - x)\times4e^{-10.20\ \mathrm{eV}/k_\mathrm{B}T}$을 구하고, 발머선이 중간 온도의 별에서 가장 강한 까닭을 서술하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** 6000 K: $x = 0.0065$, 비율 $1.1\times10^{-8}$ / 9000 K: $x = 0.50$, $3.9\times10^{-6}$ / 20000 K: $x \approx 1 - 4\times10^{-5}$, $4.2\times10^{-7}$
+
+**예시 답안** 낮은 온도에서는 원자가 거의 다 중성이지만 10.2 eV 위의 $n = 2$ 준위로 들뜬 원자가 볼츠만 인자 때문에 극히 적다. 온도가 오르면 들뜬 원자의 비율이 지수적으로 늘지만, 사하 식에 따라 이온화가 시작되면 중성 원자 자체가 사라진다. 두 경향의 곱이 약 $10^4$ K 근처에서 최대가 되어(활동 B), 발머선은 A형 별에서 가장 강하고 더 뜨거운 별에서는 오히려 약해진다. 9000 K의 비율은 6000 K의 약 360배이다.
+
+**채점 포인트** ① 사하 식으로 $x$ 계산 ② 볼츠만 인자(겹침수 비 4)로 $n = 2$ 비율 ③ 두 경향의 곱으로 최대를 설명
+
+</details>
+
+**12. [의학·화학 연계]** 헴 자리에 $\mathrm{O_2}$와 CO가 경쟁할 때(⑧ 상자) (1) 깁스 합 $1 + x_{\mathrm{O_2}} + x_\mathrm{CO}$에서 $[\text{CO 결합}]/[\mathrm{O_2}\ \text{결합}] = Mp_\mathrm{CO}/p_{\mathrm{O_2}}$을 유도하고 $M$을 두 기체의 $n_Q$, $Z_\mathrm{int}$, 유효 결합 에너지로 나타내시오. (2) 37 ℃에서 $M = 250$일 때, 기체 쪽 상태 수의 비($\mathrm{O_2}$: 회전 특성 온도 2.07 K, 대칭수 2, 축퇴도 3 / CO: 2.78 K, 대칭수 1, 축퇴도 1)를 넣어 두 유효 결합 에너지의 차를 구하시오. (3) CO가 아주 적은 농도에서도 위험한 까닭을 서술하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $M = \dfrac{(n_QZ_\mathrm{int})_{\mathrm{O_2}}}{(n_QZ_\mathrm{int})_\mathrm{CO}}e^{\beta(\varepsilon_{\mathrm{O_2}} - \varepsilon_\mathrm{CO})}$ (2) CO가 약 0.12 eV 더 깊다 (3) 서술
+
+(1) 각 상태의 확률은 $x_J/\mathcal{Z}$이므로 비는 $x_\mathrm{CO}/x_{\mathrm{O_2}}$이다. $x_J = e^{-\beta(\varepsilon_J - \mu_J)}$(유효 에너지에 $Z_\mathrm{ads}$를 포함), $e^{\beta\mu_J} = p_J/(k_\mathrm{B}Tn_{Q,J}Z_{\mathrm{int},J})$를 넣으면 위의 $M$이 나온다.
+(2) 질량비 $(32/28)^{3/2} = 1.22$, 내부 상태 비 $\dfrac{3/(2\times2.07)}{1/2.78} = 2.01$, 곱 2.46. $e^{\beta(\varepsilon_{\mathrm{O_2}} - \varepsilon_\mathrm{CO})} = 250/2.46 = 102$ → $\varepsilon_{\mathrm{O_2}} - \varepsilon_\mathrm{CO} = 0.0267\ln102 = 0.12\ \mathrm{eV}$
+(3) **예시 답안** 0.12 eV는 $k_\mathrm{B}T$의 4.6배여서 친화도가 100배 넘게 커진다. 그래서 CO 분압이 산소의 수백분의 일이어도 자리의 상당 부분을 차지한다. 게다가 CO는 잘 떨어지지 않으므로(깊은 결합) 신선한 공기로 옮겨도 천천히 빠진다.
+
+**채점 포인트** ① 깁스 합에서 비를 유도 ② 기체 쪽 상태 수 인자 계산 ③ 에너지 차를 $k_\mathrm{B}T$와 비교해 해석
+
+</details>
+
+### 실력 다지기
+
+**13.** 서로 독립인 자리 $M$개에 입자가 0개 또는 1개씩 붙는다(⑦). (1) 표면 전체의 큰 분배 함수가 $\mathcal{Z} = (1 + x)^M$($x = Z_\mathrm{ads}e^{-\beta(\varepsilon - \mu)}$)임을 보이고, $\langle N\rangle$과 $\langle(\Delta N)^2\rangle$을 구하시오. (2) 상대 요동을 같은 $\langle N\rangle$의 고전 이상 기체와 비교하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $\langle N\rangle = Mf$, $\langle(\Delta N)^2\rangle = Mf(1 - f)$ (2) 이상 기체보다 $(1 - f)$배
+
+(1) 자리마다 상태가 독립이므로 미시 상태의 깁스 인자가 자리별 인자의 곱이고, 합이 곱으로 나뉜다. $\ln\mathcal{Z} = M\ln(1 + x)$, $\partial x/\partial(\beta\mu) = x$이므로 $\langle N\rangle = Mx/(1 + x) = Mf$. 한 번 더 미분하면 $Mx/(1 + x)^2 = Mf(1 - f)$.
+(2) 상대 분산 $\langle(\Delta N)^2\rangle/\langle N\rangle = 1 - f$. 이상 기체(푸아송)는 1이다. 자리가 차면 들어올 곳이 줄어드는 '배제' 효과로 요동이 작아지며, $f \to 1$이면 요동이 사라진다. ⑥의 액체(물)와 같은 이치이다.
+
+</details>
+
+**14.** 태양 광구(5800 K)의 자유 전자 밀도가 금속 원소 때문에 $n_\mathrm{e} = 1.0\times10^{20}\ \mathrm{m^{-3}}$로 정해져 있다고 하자(모형 값). 사하 식으로 $n_\mathrm{p}/n_\mathrm{H}$를 구하고, 순수 수소로 본 예제 11의 결과와 비교하시오. 왜 이렇게 놓아도 되는가?
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** $1.6\times10^{-5}$, 예제 11($1.3\times10^{-4}$)의 약 1/8
+
+$n_\mathrm{p}/n_\mathrm{H} = n_Q(m_e)e^{-I/k_\mathrm{B}T}/n_\mathrm{e} = 1.61\times10^{15}/1.0\times10^{20} = 1.6\times10^{-5}$. 사하 식은 화학 퍼텐셜의 균형이므로 전자가 어디서 왔든 같은 $n_\mathrm{e}$만 넣으면 된다. 수소가 직접 내놓는 전자($n_\mathrm{p} \approx 1.6\times10^{18}\ \mathrm{m^{-3}}$)가 $n_\mathrm{e}$보다 훨씬 적어 자기 일관성도 맞는다. 전자가 많으면 재결합 쪽으로 기울어 수소 이온화가 줄어든다(르샤틀리에 원리의 통계적 모습).
+
+</details>
+
+**15.** ⑧의 두 자리 모형에서 (1) 반 포화가 $x = c^{-1/2}$에서 일어남을 보이시오. (2) $c = 25$일 때 힐 계수를 구하시오. (3) 실험에서 힐 계수 1.67을 얻었다면, 37 ℃에서 상호작용 에너지 $J$는 얼마인가?
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (2) 1.67 (3) $J \approx -0.086\ \mathrm{eV}$
+
+(1) $f = 1/2$이면 $2(x + cx^2) = 1 + 2x + cx^2$, 곧 $cx^2 = 1$.
+(2) $n_\mathrm{H} = 2\sqrt{c}/(1 + \sqrt{c}) = 10/6 = 1.67$
+(3) (2)에서 $c = 25$이므로 $J = -k_\mathrm{B}T\ln25 = -0.0267\times3.22 = -0.086\ \mathrm{eV}$. 결합 에너지보다 훨씬 작은 상호작용 에너지로도 곡선이 눈에 띄게 S자가 된다.
+
+</details>
+
+### 도전
+
+**16. [처음 보는 상황·자료 해석]** 수소 분자는 금속 표면에서 원자 두 개로 갈라져 자리 두 개에 하나씩 붙는다($\mathrm{H_2(g)} \rightleftharpoons 2\mathrm{H}_\text{붙음}$). (1) 붙은 원자의 화학 퍼텐셜이 $\mu_\mathrm{H} = \tfrac12\mu_{\mathrm{H_2}}$이어야 하는 까닭을 쓰고, 독립 자리 모형으로 점유율이 $f = \dfrac{\sqrt{p/p_0}}{1 + \sqrt{p/p_0}}$ 꼴임을 보이시오. (2) 다음 모의 자료가 랭뮤어 식과 (1)의 식 가운데 어느 것을 따르는지 판단하고 $p_0$를 구하시오.
+
+| $p$ (Pa) | 1 | 4 | 16 | 64 | 256 |
+|---|---|---|---|---|---|
+| $f$ | 0.091 | 0.167 | 0.286 | 0.444 | 0.615 |
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) 서술·유도 (2) (1)의 식, $p_0 \approx 100\ \mathrm{Pa}$
+
+(1) 기체 분자 하나가 사라지면 붙은 원자 둘이 생기므로 평형 조건은 $\mu_{\mathrm{H_2}} = 2\mu_\mathrm{H}$(⑩의 $\sum\nu\mu = 0$)이다. 자리 하나의 깁스 합은 $1 + Z_\mathrm{ads}e^{-\beta(\varepsilon_\mathrm{H} - \mu_\mathrm{H})}$이고, $e^{\beta\mu_\mathrm{H}} = (e^{\beta\mu_{\mathrm{H_2}}})^{1/2} \propto p^{1/2}$이므로 $f = \sqrt{p/p_0}/(1 + \sqrt{p/p_0})$이다($p_0$에 $\varepsilon_\mathrm{H}$, $Z_\mathrm{ads}$, 수소 분자의 $n_QZ_\mathrm{int}$가 모인다).
+(2) $f/(1 - f)$를 계산하면 0.100, 0.200, 0.400, 0.80, 1.60으로, $p$가 4배일 때 2배씩 커진다. 곧 $f/(1 - f) \propto p^{1/2}$이다(랭뮤어라면 4배씩 커져야 한다). $\sqrt{p/p_0} = f/(1 - f)$에서 $p = 1$일 때 $0.1$이므로 $p_0 = 100\ \mathrm{Pa}$.
+
+**채점 포인트** ① $\mu_{\mathrm{H_2}} = 2\mu_\mathrm{H}$의 근거 ② $p^{1/2}$ 의존 유도 ③ $f/(1-f)$ 또는 로그 그래프 기울기(1/2)로 모형 판별 ④ $p_0$ 계산
+
+</details>
+
+**17. [유도·오류 찾기]** 예제 12의 아르곤 모형에 대하여 (1) 70 K의 증기 압력을 구하고 83.8 K의 값과의 비를 구하시오. (2) 이 모형에서 증기 압력이 69 kPa가 되는 온도를 어림하시오. (3) 한 학생이 고체의 분배 함수에도 기체처럼 $1/N!$을 붙여 $Z_s = (e^{\beta\varepsilon_0}\zeta^3)^N/N!$로 계산했다. 어떤 비물리적 결과가 나오는지 쓰고, 고체에는 왜 $1/N!$을 붙이지 않는지 설명하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) 약 9.0 kPa, 비 약 1/10 (2) 약 82 K (3) 서술
+
+(1) $k_\mathrm{B}Tn_Q = 2.69\times10^{10}\ \mathrm{Pa}$, $e^{-0.080/0.00603} = 1.75\times10^{-6}$, $(1 - e^{-60/70})^3 = 0.191$ → $p = 9.0\ \mathrm{kPa}$. 83.8 K(87 kPa)의 약 1/10로, 온도가 16 % 내려갈 때 지수 인자 때문에 열 배가 줄어든다.
+(2) $p(T) = 69\ \mathrm{kPa}$를 수치로 풀면 $T \approx 82\ \mathrm{K}$(실측 삼중점 83.8 K).
+(3) $F_s = -k_\mathrm{B}T[N\ln(e^{\beta\varepsilon_0}\zeta^3) - N\ln N + N]$이 되어 $\mu_s = -k_\mathrm{B}T\ln(e^{\beta\varepsilon_0}\zeta^3/N)$이 $N$에 의존한다. 그러면 증기 압력이 고체 시료의 원자 수 $N$에 비례하게 되어, 큰 덩어리일수록 증기 압력이 커지는 터무니없는 결과(세기 변수가 크기에 의존)가 나온다. 결정의 원자는 각자 정해진 격자 자리에 있어 자리 번호로 구별되므로, 두 원자를 맞바꾼 배치는 기체와 달리 '같은 상태를 두 번 센 것'이 아니다. $1/N!$은 기체에서 입자가 같은 공간을 공유할 때만 붙는다(열·통계물리학 3).
+
+**채점 포인트** ① 세 인자로 나누어 정확히 계산 ② 지수 인자가 온도 의존을 지배함을 지적 ③ $\mu_s$가 $N$에 의존하는 모순 발견 ④ 국소화된 입자의 구별 가능성으로 설명
+
+</details>
+
+---
+
+## 📝 한눈에 정리
+
+### 핵심 요약
+
+- **화학 퍼텐셜**은 입자 하나의 값이다: $\mu = (\partial F/\partial N)_{T,V} = G/N$. 입자는 $\mu$가 높은 곳에서 낮은 곳으로 흐르고, 같아지면 멈춘다.
+- 이상 기체는 $\mu = E_0 + k_\mathrm{B}T\ln(n/n_QZ_\mathrm{int})$. 고전 극한($n \ll n_Q$)에서 $\mu - E_0$는 $k_\mathrm{B}T$의 여러 배만큼 음수이고, 표준 화학 퍼텐셜 $\mu^\circ(T)$를 분자 자료로 계산할 수 있다.
+- 외부 퍼텐셜이 있으면 $\mu_\text{전체} = \mu_\text{내부} + U_\mathrm{ext}$. 평형에서는 **전체** 화학 퍼텐셜이 같다 → 기압 공식 $n \propto e^{-mgz/k_\mathrm{B}T}$, 네른스트 전위, p–n 접합의 $V_{bi} = (k_\mathrm{B}T/e)\ln(N_AN_D/n_i^2)$.
+- 열과 입자를 주고받는 계의 확률은 **깁스 인자** $e^{-\beta(E - \mu N)}$에 비례하고, 규격화 상수가 **큰 분배 함수** $\mathcal{Z}$이다. $\langle N\rangle = k_\mathrm{B}T\,\partial\ln\mathcal{Z}/\partial\mu$.
+- **큰 퍼텐셜** $\Phi_G = U - TS - \mu N = -k_\mathrm{B}T\ln\mathcal{Z} = -pV$. 고전 이상 기체는 $\ln\mathcal{Z} = e^{\beta\mu}Z_1$이고 입자 수가 푸아송 분포를 따른다.
+- **입자 수 요동** $\langle(\Delta N)^2\rangle = k_\mathrm{B}T\,\partial\langle N\rangle/\partial\mu$, $\langle(\Delta N)^2\rangle/\langle N\rangle = nk_\mathrm{B}T\kappa_T$. 거시계에서는 앙상블이 같은 결과를 준다.
+- 한 자리를 계로 보면 **랭뮤어 등온식** $f = p/(p + p_0)$, 마이오글로빈의 쌍곡선, 협동 결합의 S자(두 자리 모형의 $n_\mathrm{H} = 2\sqrt c/(1 + \sqrt c)$), 주개 이온화 $1/(1 + 2e^{-\beta(E_d - \mu)})$가 나온다.
+- 화학 평형은 $\sum\nu_J\mu_J = 0$에서 **질량 작용 법칙** $\prod n_J^{\nu_J} = \prod(n_QZ_\mathrm{int})^{\nu_J}e^{-\Delta E_0/k_\mathrm{B}T}$. 평형 상수는 질량·내부 상태 수·에너지의 세 인자로 읽는다.
+- **사하 식** $n_\mathrm{e}n_\mathrm{p}/n_\mathrm{H} = n_Q(m_e)e^{-I/k_\mathrm{B}T}$: 엔트로피 덕분에 $k_\mathrm{B}T \approx I/10$에서도 이온화가 크게 일어난다.
+- **상평형**은 $\mu_s = \mu_g$. 아인슈타인 고체 모형은 증기 압력의 크기와 클라우지우스–클라페이롱 꼴($L = \varepsilon_0 - \tfrac12k_\mathrm{B}T$)을 함께 준다. 양자 준위 하나를 계로 보면 양자 통계로 넘어간다.
+
+| 주요 식 | 쓰임 |
+|---|---|
+| $\mu = E_0 + k_\mathrm{B}T\ln(n/n_QZ_\mathrm{int}) + U_\mathrm{ext}$ | 이상 기체의 화학 퍼텐셜, 외부 장 |
+| $P(s) = e^{-\beta(E_s - \mu N_s)}/\mathcal{Z}$ | 큰 바른틀 앙상블 |
+| $\Phi_G = -k_\mathrm{B}T\ln\mathcal{Z} = -pV$ | 열역학으로 가는 다리 |
+| $\langle N\rangle = k_\mathrm{B}T\,\partial\ln\mathcal{Z}/\partial\mu$, $\langle(\Delta N)^2\rangle = k_\mathrm{B}T\,\partial\langle N\rangle/\partial\mu$ | 평균과 요동 |
+| $f = p/(p + p_0)$, $p_0 = (k_\mathrm{B}Tn_QZ_\mathrm{int}/Z_\mathrm{ads})e^{\beta\varepsilon}$ | 랭뮤어 흡착, 단일 자리 결합 |
+| $V_{bi} = (k_\mathrm{B}T/e)\ln(N_AN_D/n_i^2)$ | p–n 접합 |
+| $\prod_Jn_J^{\nu_J} = \prod_J(n_{Q,J}Z_{\mathrm{int},J})^{\nu_J}e^{-\Delta E_0/k_\mathrm{B}T}$ | 질량 작용 법칙 |
+| $n_\mathrm{e}n_\mathrm{p}/n_\mathrm{H} = n_Q(m_e)e^{-I/k_\mathrm{B}T}$ | 사하 식 |
+| $p = k_\mathrm{B}Tn_Qe^{-\varepsilon_0/k_\mathrm{B}T}(1 - e^{-\theta_\mathrm{E}/T})^3$ | 아인슈타인 고체의 증기 압력 |
+
+### 핵심 용어
+
+| 용어 | 뜻 |
+|---|---|
+| 화학 퍼텐셜(chemical potential) | 입자 하나를 더할 때의 자유 에너지 변화, $\mu = G/N$. 입자 흐름의 방향을 정한다 |
+| 양자 농도(quantum concentration) | $n_Q = (mk_\mathrm{B}T/2\pi\hbar^2)^{3/2} = 1/\lambda_\mathrm{th}^3$. 이보다 묽으면 고전 기체 |
+| 내부 화학 퍼텐셜 | 밀도·온도·분자 구조로 정해지는 $\mu$의 몫 |
+| 외부 화학 퍼텐셜 | 위치의 퍼텐셜 에너지($mgz$, $qV$)로 정해지는 $\mu$의 몫 |
+| 전기화학 퍼텐셜 | 대전 입자의 전체 화학 퍼텐셜 $\tilde\mu = \mu_\text{내부} + qV$ |
+| 눈금 높이(scale height) | 등온 대기에서 밀도가 $1/e$로 줄어드는 높이 $k_\mathrm{B}T/mg$ |
+| 깁스 인자(Gibbs factor) | 열과 입자를 주고받는 계의 상태 확률 인자 $e^{-\beta(E - \mu N)}$ |
+| 큰 분배 함수(grand partition function) | 깁스 인자를 모든 상태(모든 입자 수)에 대해 더한 $\mathcal{Z}$ |
+| 큰 바른틀 앙상블 | $T$, $V$, $\mu$가 고정된 계의 앙상블(대정준 앙상블) |
+| 큰 퍼텐셜(grand potential) | $\Phi_G = U - TS - \mu N = -pV$ |
+| 랭뮤어 흡착 등온식 | 독립 자리 흡착의 점유율 $f = p/(p + p_0)$ |
+| 협동성·힐 계수 | 한 리간드의 결합이 다음 결합을 돕는 성질과, 반 포화에서의 곡선 기울기 $n_\mathrm{H}$ |
+| 운반자 얼어붙음 | 저온에서 전도 전자가 주개 준위로 돌아가 묶이는 현상 |
+| 질량 작용 법칙(law of mass action) | 평형에서 농도의 곱이 온도만의 함수 $K_n(T)$와 같다는 법칙 |
+| 사하 식(Saha equation) | 이온화 평형의 질량 작용 법칙 |
+
+### 다음 단원으로
+
+이 단원의 마지막에서 양자 준위 하나를 계로 보았다. 페르미온 준위의 깁스 합 $1 + e^{-\beta(\varepsilon - \mu)}$은 랭뮤어 자리와 같은 꼴이었고, 보손 준위의 깁스 합은 등비급수였다. 다음 단원 「양자 통계와 페르미 기체」에서는 이 두 깁스 합에서 평균 채움수, 곧 **페르미–디랙 분포**와 **보스–아인슈타인 분포**를 유도하고, 화학 퍼텐셜이 양자 농도에 다가가며 고전 극한이 무너지는 모습을 본다. 그다음 상태 밀도를 써서 금속의 전도 전자, 백색 왜성과 중성자별의 축퇴 압력을 계산한다. 이 단원에서 고전 기체로 다룬 반도체 전자도, 거기서 '분포의 꼬리'로 다시 만나게 된다.
