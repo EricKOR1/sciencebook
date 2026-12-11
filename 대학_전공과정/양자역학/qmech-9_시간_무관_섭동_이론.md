@@ -220,7 +220,8 @@ $$
 \begin{aligned}
 \lambda^0&:\ (\hat H^0-E_n^0)\lvert n^0\rangle=0\\
 \lambda^1&:\ (\hat H^0-E_n^0)\lvert n^{(1)}\rangle=(E_n^{(1)}-\hat H')\lvert n^0\rangle\\
-\lambda^2&:\ (\hat H^0-E_n^0)\lvert n^{(2)}\rangle=(E_n^{(1)}-\hat H')\lvert n^{(1)}\rangle+E_n^{(2)}\lvert n^0\rangle
+\lambda^2&:\ (\hat H^0-E_n^0)\lvert n^{(2)}\rangle\\
+&\quad=(E_n^{(1)}-\hat H')\lvert n^{(1)}\rangle+E_n^{(2)}\lvert n^0\rangle
 \end{aligned}
 $$
 
@@ -546,7 +547,7 @@ $W$ 를 대각화하지 않고도 답을 알 때가 많다.
 (2) $W_{11}=W_{22}=0$ 이고 $W_{12}=\kappa\left(-\dfrac{16a}{9\pi^2}\right)^2=\dfrac{256}{81\pi^4}\kappa a^2=0.0324\kappa a^2$. 그러므로
 
 $$
-W=0.0324\,\kappa a^2\begin{pmatrix}0&1\\1&0\end{pmatrix},\qquad E^{(1)}=\pm0.0324\,\kappa a^2
+W=0.0324\,\kappa a^2\begin{pmatrix}0&1\\1&0\end{pmatrix},\quad E^{(1)}=\pm0.0324\,\kappa a^2
 $$
 
 이고 좋은 상태는 $\tfrac{1}{\sqrt2}(\psi_{12}\pm\psi_{21})$ 이다.
@@ -830,7 +831,7 @@ $$
 양자역학에서도 같은 $j$ 안의 행렬 원소에 대해 이 식이 정확히 성립한다(벡터 연산자에 대한 위그너–에카르트 정리의 한 결과). $\hat{\mathbf S}\cdot\hat{\mathbf J}=\tfrac12(\hat J^2+\hat S^2-\hat L^2)$ 을 넣으면
 
 $$
-\boxed{E_Z^{(1)}=g_J\,\mu_BB\,m_j,\qquad g_J=1+\frac{j(j+1)-l(l+1)+\frac34}{2j(j+1)}}
+\boxed{\begin{aligned}E_Z^{(1)}&=g_J\,\mu_BB\,m_j\\ g_J&=1+\frac{j(j+1)-l(l+1)+\frac34}{2j(j+1)}\end{aligned}}
 $$
 
 이다. $g_J$ 를 **랑데 $g$ 인자**(Landé g-factor)라 한다(물리화학 9 의 '란데 간격 규칙'과 같은 사람이다). 각 $(n,l,j)$ 준위가 $2j+1$ 개의 같은 간격으로 갈라지는데, 간격이 준위마다 다르다. 이것이 역사적으로 '이상 제이만 효과'라 불린 것이다.

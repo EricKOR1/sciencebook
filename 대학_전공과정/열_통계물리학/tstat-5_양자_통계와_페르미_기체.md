@@ -397,3 +397,330 @@ $$
 3. $2^{3/2} = 2.83$배 — $n_Q \propto T^{3/2}$
 
 </details>
+
+### ④ 상태 밀도 — 1·2·3차원과 상대론적 입자
+
+#### 합을 적분으로
+
+거시적인 상자에서는 준위가 아주 촘촘하므로 준위 합을 에너지 적분으로 바꾼다.
+
+$$
+\sum_kF(\varepsilon_k) \;\longrightarrow\; \int_0^\infty F(\varepsilon)\,g(\varepsilon)\,d\varepsilon
+$$
+
+여기서 **상태 밀도(density of states)** $g(\varepsilon)$는 **계 전체에서 에너지 $\varepsilon$와 $\varepsilon + d\varepsilon$ 사이에 있는 한 입자 상태의 수를 $d\varepsilon$으로 나눈 것이고, 이 단원에서는 스핀 겹침 $g_s$를 포함한다.** (양자역학 8 '자유 전자 기체 Ⅰ'의 $g(E)$는 단위 부피당 값이었다. 이 단원의 $g(\varepsilon)/V$가 그것이다.)
+
+#### $d$차원 상자
+
+한 변 $L$인 $d$차원 상자에 주기 경계 조건을 쓰면 허락된 파수는 $\mathbf{k} = (2\pi/L)(n_1, \ldots, n_d)$로, 파수 공간에서 점 하나가 부피 $(2\pi/L)^d$를 차지한다(양자역학 8 '파수 공간에서 상태 세기'). 크기가 $k$보다 작은 상태의 수는 반지름 $k$인 $d$차원 공의 부피를 칸 부피로 나누고 스핀을 곱한 것이다.
+
+$$
+\mathcal{N}(k) = g_s\frac{L^d\,c_dk^d}{(2\pi)^d},\qquad c_1 = 2,\ \ c_2 = \pi,\ \ c_3 = \tfrac43\pi
+$$
+
+$c_d$는 단위 공의 부피(1차원은 길이 2인 선분)이다. 비상대론적 입자 $\varepsilon = \hbar^2k^2/2m$이면 $k \propto \varepsilon^{1/2}$이므로 $\mathcal{N} \propto \varepsilon^{d/2}$, 미분하면 $g(\varepsilon) = d\mathcal{N}/d\varepsilon \propto \varepsilon^{d/2 - 1}$이다. 계산하면
+
+$$
+\begin{aligned}
+g_{1\mathrm{D}}(\varepsilon) &= \frac{g_sL}{2\pi\hbar}\sqrt{\frac{2m}{\varepsilon}},\qquad
+g_{2\mathrm{D}}(\varepsilon) = \frac{g_sAm}{2\pi\hbar^2},\\
+g_{3\mathrm{D}}(\varepsilon) &= \frac{g_sV}{4\pi^2}\left(\frac{2m}{\hbar^2}\right)^{3/2}\sqrt\varepsilon
+\end{aligned}
+$$
+
+이다($A = L^2$, $V = L^3$). 1차원은 바닥에서 $\varepsilon^{-1/2}$로 뾰족하고(반 호브 특이점), 2차원은 **에너지와 무관한 상수**, 3차원은 $\sqrt\varepsilon$로 늘어난다. 이 차이가 ⑦에서 화학 퍼텐셜의 온도 의존을 차원마다 다르게 만든다.
+
+<!-- 그림 요청: 1·2·3차원 상태 밀도를 나란히 그린 세 칸 그래프. 가로축 ε/ε₀ (0~3), 세로축 g(ε) (임의 단위). (가) 1D: g ∝ ε^(−1/2), ε → 0 에서 위로 발산. (나) 2D: 가로 직선(상수). (다) 3D: g ∝ √ε. 각 칸에 ε ≤ 1 부분(채워진 상태, T = 0 에서 ε_F = 1 로 둔 경우)을 칠하고, 위쪽에 해당 차원의 파수 공간 그림(1D: 선 위 두 점 ±k_F, 2D: 반지름 k_F 원, 3D: 구)을 작게 넣는다. -->
+
+#### 상대론적 입자
+
+광자나 아주 빠른 전자처럼 $\varepsilon = \hbar ck$ (정지 에너지를 무시할 수 있는 극상대론적 입자)이면 3차원에서 $\mathcal{N} = g_sVk^3/6\pi^2$에 $k = \varepsilon/\hbar c$를 넣어
+
+$$
+g_\text{극상대론}(\varepsilon) = \frac{g_sV}{2\pi^2(\hbar c)^3}\,\varepsilon^2
+$$
+
+이다. 일반적인 $\varepsilon = \sqrt{(pc)^2 + (mc^2)^2} - mc^2$에서는 두 극한 사이를 잇는다. 상태 수는 운동량 공간의 부피로 정해지고, 에너지와 운동량의 관계만 달라진다는 점을 기억하자. ⑨에서 이것이 찬드라세카르 한계를 만든다.
+
+#### 상태 밀도의 꼴이 정하는 압력과 에너지의 관계
+
+$g(\varepsilon) = C\varepsilon^{a}$이고 $C \propto V$이면, 큰 퍼텐셜을 부분 적분하여 압력을 에너지로 쓸 수 있다. FD(위 부호)와 BE(아래 부호)를 함께 쓰면
+
+$$
+\begin{aligned}
+\Phi_G &= \mp k_\mathrm{B}T\int_0^\infty g(\varepsilon)\ln\!\left(1 \pm e^{-\beta(\varepsilon - \mu)}\right)d\varepsilon\\
+&= -\frac{1}{a+1}\int_0^\infty\varepsilon\,g(\varepsilon)\,\bar n(\varepsilon)\,d\varepsilon
+= -\frac{U}{a+1}
+\end{aligned}
+$$
+
+이다(경계 항은 0이고, $\ln$의 미분에서 $\bar n$이 나온다). $\Phi_G = -pV$이므로
+
+$$
+pV = \frac{U}{a+1}:\qquad
+\text{비상대론 3차원 }(a = \tfrac12)\ \ pV = \tfrac23U,\qquad
+\text{극상대론 }(a = 2)\ \ pV = \tfrac13U
+$$
+
+이다. 이 관계는 온도, 통계(FD·BE·볼츠만)와 무관하고 오직 에너지–운동량 관계와 차원에서 나온다. 고전 기체에서는 $U = \tfrac32Nk_\mathrm{B}T$이므로 $pV = Nk_\mathrm{B}T$가 되고, 광자 기체에서는 열·통계물리학 1의 복사압 $p = u/3$이 된다.
+
+#### 예제 4 — 반도체 이종 접합의 2차원 전자 기체
+
+GaAs/AlGaAs 이종 접합 경계면에 갇힌 전자는 면 안에서만 자유롭게 움직이는 2차원 전자 기체를 이룬다. 유효 질량 $m^* = 0.067m_e$, 면 밀도 $n_{2\mathrm{D}} = 3.0\times10^{15}\ \mathrm{m^{-2}}$일 때 (1) 단위 넓이당 상태 밀도(스핀 포함)를 $\mathrm{eV^{-1}cm^{-2}}$로, (2) $T = 0$의 페르미 에너지와 페르미 온도를, (3) 페르미 파장 $2\pi/k_\mathrm{F}$를 구하시오.
+
+**풀이**
+(1) $g/A = m^*/\pi\hbar^2 = \dfrac{0.067\times9.109\times10^{-31}}{\pi(1.055\times10^{-34})^2} = 1.75\times10^{36}\ \mathrm{J^{-1}m^{-2}} = 2.80\times10^{13}\ \mathrm{eV^{-1}cm^{-2}}$
+(2) 상태 밀도가 상수이므로 $n_{2\mathrm{D}} = (g/A)\,\varepsilon_\mathrm{F}$: $\varepsilon_\mathrm{F} = 3.0\times10^{15}/1.75\times10^{36} = 1.72\times10^{-21}\ \mathrm{J} = 10.7\ \mathrm{meV}$, $T_\mathrm{F} = \varepsilon_\mathrm{F}/k_\mathrm{B} = 125\ \mathrm{K}$
+(3) $n_{2\mathrm{D}} = 2\cdot\pi k_\mathrm{F}^2/(2\pi)^2$에서 $k_\mathrm{F} = \sqrt{2\pi n_{2\mathrm{D}}} = 1.37\times10^8\ \mathrm{m^{-1}}$, $2\pi/k_\mathrm{F} = 46\ \mathrm{nm}$
+
+**점검** 페르미 에너지가 금속보다 수백 배 작아 액체 헬륨 온도(4.2 K)에서는 강하게 축퇴되어 있지만 상온에서는 그렇지 않다(⑦ 예제 8). 페르미 파장이 수십 nm로 길어서, 이 정도 크기의 구조를 만들면 전자의 파동성이 직접 드러난다. 양자 홀 효과 실험이 이런 시료에서 이루어진다.
+
+#### ✔ 바로 확인
+
+1. (O/X) 이 단원의 상태 밀도 $g(\varepsilon)$는 스핀 겹침을 포함한 계 전체의 값이다.
+2. 빈칸: 비상대론적 입자의 $d$차원 상태 밀도는 $\varepsilon^{(\quad)}$에 비례한다.
+3. 극상대론적 이상 기체에서 $p$와 에너지 밀도 $u = U/V$의 관계는?
+
+<details>
+<summary>정답</summary>
+
+1. O
+2. $d/2 - 1$
+3. $p = u/3$
+
+</details>
+
+### ⑤ 축퇴 페르미 기체 Ⅰ — 절대 영도의 페르미 에너지와 축퇴 압력
+
+#### 계단 분포가 정하는 양들
+
+$T \to 0$이면 페르미–디랙 분포는 $\varepsilon < \mu$에서 1, 위에서 0인 계단이다. 이때의 화학 퍼텐셜을 **페르미 에너지** $\varepsilon_\mathrm{F} \equiv \mu(T = 0)$라 한다(양자역학 8 「동일 입자」의 $E_F$와 같은 양이다). 입자 수와 에너지는
+
+$$
+N = \int_0^{\varepsilon_\mathrm{F}}g(\varepsilon)\,d\varepsilon,\qquad
+U_0 = \int_0^{\varepsilon_\mathrm{F}}\varepsilon\,g(\varepsilon)\,d\varepsilon
+$$
+
+이다. 3차원 비상대론적 기체에서 ④의 $g_{3\mathrm{D}}$를 넣으면 양자역학 8에서 파수 공간의 페르미 구를 세어 얻은 결과가 그대로 나온다.
+
+$$
+\begin{aligned}
+\varepsilon_\mathrm{F} &= \frac{\hbar^2}{2m}\left(\frac{6\pi^2n}{g_s}\right)^{2/3},\qquad
+U_0 = \frac35N\varepsilon_\mathrm{F},\\
+g(\varepsilon_\mathrm{F}) &= \frac{3N}{2\varepsilon_\mathrm{F}},\qquad
+p_0 = \frac{2}{3}\frac{U_0}{V} = \frac25n\varepsilon_\mathrm{F}
+\end{aligned}
+$$
+
+전자($g_s = 2$)이면 $(6\pi^2n/g_s)^{2/3} = (3\pi^2n)^{2/3}$이다. 페르미 파수 $k_\mathrm{F}$, 페르미 속도 $v_\mathrm{F} = \hbar k_\mathrm{F}/m$, 페르미 온도 $T_\mathrm{F} = \varepsilon_\mathrm{F}/k_\mathrm{B}$도 함께 쓴다. 양자역학 8에서는 압력을 $-\partial E/\partial V$로 구했는데, 여기서는 ④의 일반 관계 $pV = \tfrac23U$에 $U_0$를 넣었을 뿐이다. 같은 압력이 두 길에서 나온다는 것은 $T = 0$에서 $\Phi_G = U - \mu N$이고 $-pV = \tfrac35N\varepsilon_\mathrm{F} - N\varepsilon_\mathrm{F} = -\tfrac25N\varepsilon_\mathrm{F}$임으로도 확인된다.
+
+$\varepsilon_\mathrm{F}$는 $n$만으로 정해지고 질량에 반비례한다. 그래서 '축퇴되어 있는가'는 $T$와 $T_\mathrm{F}$의 비교 하나로 판정한다. $T \ll T_\mathrm{F}$이면 분포가 거의 계단이고(**강하게 축퇴**), $T \gg T_\mathrm{F}$이면 ③의 고전 기체이다. 두 판정은 같은 것이다. $n/g_sn_Q = \tfrac{4}{3\sqrt\pi}(T_\mathrm{F}/T)^{3/2}$이기 때문이다.
+
+<!-- 그림 요청: 3차원 자유 전자 기체의 g(ε)n̄(ε) 그래프. 가로축 ε/ε_F (0~1.6), 세로축 g(ε)/g(ε_F) (0~1.3). 회색 점선: g(ε) ∝ √ε. 굵은 실선: T = 0 의 g(ε)·θ(ε_F − ε) (ε_F 에서 수직으로 끊김, 아래 칠함). 파란 실선: k_BT = 0.05ε_F 의 g(ε)n̄_FD(ε) (μ ≈ 0.998ε_F). ε_F 바로 아래 빠진 넓이와 바로 위 더해진 넓이를 각각 다른 색으로 칠하고 '들뜬 전자는 폭 ~ k_BT 껍질 안에서만' 이름표. -->
+
+#### 예제 5 — 세 페르미 기체를 한 눈금에
+
+다음 페르미 기체의 $\varepsilon_\mathrm{F}$, $T_\mathrm{F}$, $v_\mathrm{F}$와 $T = 0$의 축퇴 압력을 구하시오. 모두 $g_s = 2$이다.
+(가) 나트륨의 전도 전자: $n = 2.65\times10^{28}\ \mathrm{m^{-3}}$
+(나) 액체 헬륨-3(맛보기, 자유 페르미 기체로 본다): 밀도 $0.081\ \mathrm{g/cm^3}$, 몰 질량 $3.016\ \mathrm{g/mol}$
+(다) 원자핵 속의 중성자: $n = 0.08\ \mathrm{fm^{-3}}$ ($m_n = 1.675\times10^{-27}\ \mathrm{kg}$)
+
+**풀이** $\varepsilon_\mathrm{F} = \dfrac{\hbar^2}{2m}(3\pi^2n)^{2/3}$, $p_0 = \tfrac25n\varepsilon_\mathrm{F}$
+
+| 계 | $n$ ($\mathrm{m^{-3}}$) | $\varepsilon_\mathrm{F}$ | $T_\mathrm{F}$ (K) | $v_\mathrm{F}$ (m/s) | $p_0$ (Pa) |
+|---|---|---|---|---|---|
+| (가) Na 전자 | $2.65\times10^{28}$ | 3.24 eV | $3.76\times10^4$ | $1.07\times10^6$ | $5.5\times10^9$ |
+| (나) 헬륨-3 | $1.62\times10^{28}$ | $4.2\times10^{-4}$ eV | 4.9 | 165 | $4.4\times10^5$ |
+| (다) 핵 속 중성자 | $8.0\times10^{43}$ | 36.9 MeV | $4.3\times10^{11}$ | $8.4\times10^7$ | $1.9\times10^{32}$ |
+
+(나)의 $n = (0.081\times10^3/3.016\times10^{-3})\times6.022\times10^{23} = 1.62\times10^{28}\ \mathrm{m^{-3}}$.
+
+**점검** 밀도가 비슷한 (가)와 (나)의 $T_\mathrm{F}$가 7600배 다른 것은 질량비 $m_{\mathrm{He}}/m_e = 5500$에 $n^{2/3}$의 차이가 곱해진 결과이다. 헬륨-3은 원자 사이 상호작용이 강해서 실제로는 유효 질량이 수 배 커지고 $T_\mathrm{F}$가 이 값보다 낮지만, 1 K 아래에서 열용량이 $T$에 비례하는 페르미 액체의 모습을 보인다. (다)의 $v_\mathrm{F}/c = 0.28$은 핵 속 핵자가 광속의 4분의 1 넘게로 움직인다는 뜻이다. 핵·입자물리학의 '페르미 기체 모형'이 이 값을 쓴다. 상온의 금속($T/T_\mathrm{F} \sim 10^{-2}$)과 핵($T/T_\mathrm{F} \sim 0$)은 모두 '차가운' 페르미 기체이다.
+
+#### ✔ 바로 확인
+
+1. (O/X) 페르미 에너지는 온도에 따라 변하는 양이다.
+2. $T = 0$ 페르미 기체에서 입자 하나의 평균 에너지는 $\varepsilon_\mathrm{F}$의 몇 배인가? 2차원이면?
+3. 질량만 2배인 페르미온 기체(밀도, 스핀 같음)의 $T_\mathrm{F}$는 몇 배인가?
+
+<details>
+<summary>정답</summary>
+
+1. X — $\varepsilon_\mathrm{F}$는 $\mu(T=0)$으로 정의한 상수이다. 온도에 따라 변하는 것은 $\mu(T)$이다(⑦).
+2. 3차원 $\tfrac35$, 2차원 $\tfrac12$ — 2차원은 상태 밀도가 상수이므로 평균이 가운데이다.
+3. $\tfrac12$배
+
+</details>
+
+### ⑥ 조머펠트 전개 — 무딘 계단의 적분을 $k_\mathrm{B}T$의 급수로
+
+#### 풀어야 할 적분
+
+유한 온도에서 $N$과 $U$는 모두 다음 꼴이다.
+
+$$
+I = \int_0^\infty\phi(\varepsilon)\,\bar n_\mathrm{FD}(\varepsilon)\,d\varepsilon,
+\qquad \phi = g\ \ (N),\quad \phi = \varepsilon g\ \ (U)
+$$
+
+$\bar n_\mathrm{FD}$가 계단이면 $I = \int_0^\mu\phi\,d\varepsilon$로 끝난다. $T \ll T_\mathrm{F}$이면 계단이 $\mu$ 근처 폭 몇 $k_\mathrm{B}T$에서만 무뎌져 있으므로, 그 무뎌진 몫을 $k_\mathrm{B}T/\mu$의 거듭제곱으로 계산하면 된다. 조머펠트(Sommerfeld)가 금속 전자에 쓴 방법이다. 뼈대는 세 단계이다.
+
+**1단계 — 부분 적분으로 봉우리를 꺼낸다.** $\Phi(\varepsilon) = \int_0^\varepsilon\phi(\varepsilon')\,d\varepsilon'$로 두면
+
+$$
+I = \Big[\Phi\,\bar n\Big]_0^\infty + \int_0^\infty\Phi(\varepsilon)\left(-\frac{\partial\bar n}{\partial\varepsilon}\right)d\varepsilon
+$$
+
+이다. $\Phi(0) = 0$이고 $\bar n(\infty) = 0$이므로 경계 항은 사라진다. 계단의 경사 $-\partial\bar n/\partial\varepsilon$는 디딤돌 3의 좁은 봉우리이다(변수 $x = \beta(\varepsilon - \mu)$로 $-\partial\bar n/\partial\varepsilon = \beta\,f(1-f)$).
+
+**2단계 — 봉우리 근처에서 $\Phi$를 테일러 전개한다.** 봉우리가 $\mu$ 근처에만 있으므로
+
+$$
+\Phi(\varepsilon) = \Phi(\mu) + \phi(\mu)(\varepsilon - \mu) + \tfrac12\phi'(\mu)(\varepsilon - \mu)^2 + \tfrac16\phi''(\mu)(\varepsilon - \mu)^3 + \cdots
+$$
+
+를 넣고, 적분 하한 $\varepsilon = 0$($x = -\beta\mu$)을 $-\infty$로 늘린다. 그 오차는 $e^{-\mu/k_\mathrm{B}T}$ 정도로 어떤 거듭제곱보다도 작다.
+
+**3단계 — 봉우리의 모멘트를 넣는다.** 디딤돌 3에서 넓이 1, 홀수 모멘트 0, 둘째 모멘트 $\pi^2/3$, 넷째 모멘트 $7\pi^4/15$이므로
+
+$$
+\boxed{\;\int_0^\infty\phi(\varepsilon)\,\bar n_\mathrm{FD}\,d\varepsilon
+= \int_0^\mu\phi\,d\varepsilon + \frac{\pi^2}{6}(k_\mathrm{B}T)^2\phi'(\mu) + \frac{7\pi^4}{360}(k_\mathrm{B}T)^4\phi'''(\mu) + \cdots\;}
+$$
+
+이다. 첫 항은 계단 값, 둘째 항이 열적 보정의 주인공이다. 홀수 모멘트가 없으므로 보정은 $T^2$, $T^4$, …으로만 나온다. 둘째 항의 뜻은 그림으로 읽을 수 있다. $\mu$ 아래 폭 $k_\mathrm{B}T$에서 빠진 입자가 $\mu$ 위로 옮겨 가는데, $\phi$가 기울어 있으면($\phi' \ne 0$) 위쪽에 자리가 더 많아 같은 확률로 채워도 개수가 달라진다. 그 차이가 $\phi'\times(\text{폭})^2$에 비례한다.
+
+<!-- 그림 요청: 조머펠트 전개의 뜻을 보이는 도식. 가로축 ε, μ 를 가운데에 둔다. 위 칸: 계단 θ(μ − ε) (회색 점선)와 n̄_FD (실선, k_BT = 0.1μ), μ 아래에서 빠진 부분(파란 칠)과 위에서 더해진 부분(빨간 칠)이 μ 에 대해 점대칭. 아래 칸: 기울어진 φ(ε) (오른쪽으로 올라가는 직선)와 φ(ε)n̄(ε), 같은 두 영역을 칠하면 빨간 넓이가 파란 넓이보다 크다. 이름표 '차이 = (π²/6)(k_BT)²φ′(μ)'. -->
+
+#### 예제 6 — $\phi(\varepsilon) = \varepsilon$이면 전개는 어디서 끝나는가
+
+$\phi = \varepsilon$일 때 정확한 값은 $\int_0^\infty\varepsilon\,\bar n_\mathrm{FD}\,d\varepsilon = -(k_\mathrm{B}T)^2\,\mathrm{Li}_2(-e^{\beta\mu})$이다($\mathrm{Li}_2$는 이중 로그 함수). (1) 조머펠트 전개를 쓰시오. (2) $\beta\mu = 10, 5, 2$에서 전개의 상대 오차를 구하시오. 정확한 값은 $(k_\mathrm{B}T)^2$ 단위로 각각 51.6449, 14.1382, 3.5139이다.
+
+**풀이**
+(1) $\phi' = 1$, $\phi''' = 0$이므로 전개는 $\dfrac{\mu^2}{2} + \dfrac{\pi^2}{6}(k_\mathrm{B}T)^2$에서 **끝난다**.
+(2) $(k_\mathrm{B}T)^2$ 단위로 $\tfrac12(\beta\mu)^2 + \pi^2/6$은 51.6449, 14.1449, 3.6449. 상대 오차는 $9\times10^{-7}$, $4.8\times10^{-4}$, $3.7\times10^{-2}$.
+
+**점검** 남은 차이는 거듭제곱이 아니라 $e^{-\beta\mu}$로 줄어든다($\beta\mu = 5$에서 $e^{-5} = 0.0067$). 하한을 $-\infty$로 늘린 대가이다. 금속에서는 $\beta\mu \sim 100$이므로 이 오차는 완전히 무시된다. $\beta\mu = 2$처럼 축퇴가 약하면 전개가 듣지 않는다.
+
+#### ✔ 바로 확인
+
+1. (O/X) 조머펠트 전개에는 $k_\mathrm{B}T$의 홀수 거듭제곱 항이 없다.
+2. 빈칸: 조머펠트 전개의 $\pi^2/6$은 봉우리 $-\partial\bar n/\partial\varepsilon$의 (    ) 모멘트 $\pi^2/3$의 절반에서 온다.
+3. $\phi(\varepsilon) = \varepsilon^{1/2}$일 때 $\int_0^\infty\phi\,\bar n_\mathrm{FD}\,d\varepsilon$의 $T^2$ 보정 항을 쓰시오.
+
+<details>
+<summary>정답</summary>
+
+1. O — 봉우리가 짝함수라서 홀수 모멘트가 0이다.
+2. 둘째
+3. $\dfrac{\pi^2}{6}(k_\mathrm{B}T)^2\cdot\dfrac{1}{2\sqrt\mu}$
+
+</details>
+
+### ⑦ 화학 퍼텐셜의 온도 의존과 전자 열용량
+
+#### $\mu(T)$ — 입자 수를 고정하는 조건
+
+입자 수는 온도가 변해도 그대로이다. 조머펠트 전개를 $\phi = g$에 쓰면
+
+$$
+N = \int_0^\mu g\,d\varepsilon + \frac{\pi^2}{6}(k_\mathrm{B}T)^2g'(\mu) = \int_0^{\varepsilon_\mathrm{F}}g\,d\varepsilon
+$$
+
+이다. $\mu$가 $\varepsilon_\mathrm{F}$에서 조금만 벗어난다고 보고 $\int_{\varepsilon_\mathrm{F}}^\mu g\,d\varepsilon \approx (\mu - \varepsilon_\mathrm{F})g(\varepsilon_\mathrm{F})$로 쓰면
+
+$$
+\mu(T) = \varepsilon_\mathrm{F} - \frac{\pi^2}{6}(k_\mathrm{B}T)^2\frac{g'(\varepsilon_\mathrm{F})}{g(\varepsilon_\mathrm{F})}
+$$
+
+이다. 상태 밀도가 위로 갈수록 늘면($g' > 0$) 위에 자리가 많아 들뜬 전자를 받아 주므로, 입자 수를 맞추려면 $\mu$가 내려가야 한다. 3차원 비상대론 기체($g \propto \varepsilon^{1/2}$, $g'/g = 1/2\varepsilon$)이면
+
+$$
+\boxed{\;\mu(T) = \varepsilon_\mathrm{F}\left[1 - \frac{\pi^2}{12}\left(\frac{T}{T_\mathrm{F}}\right)^2 + \cdots\right]\;}
+$$
+
+이다. 2차원에서는 $g' = 0$이므로 $T^2$ 항이 없다(아래 예제 8에서 정확히 확인한다). 1차원은 $g' < 0$이라 $\mu$가 올라간다(문제 16). 온도가 $T_\mathrm{F}$ 정도로 오르면 전개가 깨지고, 더 높은 온도에서 $\mu$는 ③의 고전값 $k_\mathrm{B}T\ln(n/g_sn_Q)$로 이어져 음수가 된다.
+
+#### 에너지와 열용량
+
+$\phi = \varepsilon g$로 전개하고 $\mu$의 이동을 넣는다.
+
+$$
+\begin{aligned}
+U &= \int_0^\mu\varepsilon g\,d\varepsilon + \frac{\pi^2}{6}(k_\mathrm{B}T)^2\big[g + \varepsilon g'\big]_{\varepsilon_\mathrm{F}}\\
+&\approx U_0 + (\mu - \varepsilon_\mathrm{F})\,\varepsilon_\mathrm{F}\,g(\varepsilon_\mathrm{F})
++ \frac{\pi^2}{6}(k_\mathrm{B}T)^2\big[g + \varepsilon_\mathrm{F}g'\big]\\
+&= U_0 + \frac{\pi^2}{6}(k_\mathrm{B}T)^2\,g(\varepsilon_\mathrm{F})
+\end{aligned}
+$$
+
+셋째 줄에서 $\mu$의 이동이 만든 항과 $\varepsilon_\mathrm{F}g'$ 항이 정확히 지워진다. 그래서 결과는 상태 밀도의 꼴에 상관없이 **페르미 에너지에서의 상태 밀도 $g(\varepsilon_\mathrm{F})$ 하나**로만 정해진다. $T$로 미분하면
+
+$$
+\boxed{\;C_V = \frac{\pi^2}{3}k_\mathrm{B}^2\,g(\varepsilon_\mathrm{F})\,T \equiv \gamma T\;}
+\qquad
+\text{3차원 자유 기체: } C_V = \frac{\pi^2}{2}Nk_\mathrm{B}\frac{T}{T_\mathrm{F}}
+$$
+
+이다. 비례 계수 $\gamma$를 **조머펠트 계수(Sommerfeld coefficient)** 또는 전자 열용량 계수라 한다(비열비 $\gamma$와는 다른 양이다. 이 단원에서 $\gamma$는 이 뜻으로만 쓴다). 엔트로피도 $S = \int_0^T(C_V/T')\,dT' = \gamma T$로 온도에 비례하며, $T \to 0$에서 0이 되어 열역학 제3법칙을 지킨다. 압력은 $pV = \tfrac23U$에서 $p = p_0[1 + \tfrac{5\pi^2}{12}(T/T_\mathrm{F})^2]$이다.
+
+#### 왜 $T/T_\mathrm{F}$배로 작은가 — 어림으로 보기
+
+전자 $N$개 가운데 열 에너지를 받을 수 있는 것은 위로 빈자리가 있는 전자, 곧 $\varepsilon_\mathrm{F}$ 아래 폭 $k_\mathrm{B}T$ 안에 있는 $g(\varepsilon_\mathrm{F})k_\mathrm{B}T \sim N(T/T_\mathrm{F})$개뿐이다. 이들이 각각 $k_\mathrm{B}T$ 정도를 받으므로 $\Delta U \sim N k_\mathrm{B}T^2/T_\mathrm{F}$, 열용량은 $Nk_\mathrm{B}(T/T_\mathrm{F})$ 정도이다. 깊이 묻힌 대부분의 전자는 위의 준위가 모두 차 있어 꼼짝하지 못한다. 고전 이론이 기대한 $\tfrac32Nk_\mathrm{B}$가 나오지 않는 까닭이 이것이다. 정확한 계수 $\pi^2/2$를 주는 것이 조머펠트 전개의 몫이다.
+
+<!-- 그림 요청: 3차원 자유 페르미 기체의 μ(T)/ε_F 와 C_V/(Nk_B) 를 T/T_F 의 함수로 그린 두 칸 그래프(가로축 T/T_F, 0~2). 왼쪽: 정확한 수치 곡선 μ/ε_F (1 에서 시작해 T/T_F ≈ 0.99 근처에서 0 을 지나 음수로), 조머펠트 근사 1 − (π²/12)(T/T_F)² 를 점선으로, 고전 극한 (T/T_F)ln[(4/3√π)(T_F/T)^(3/2)] 을 파선으로 겹침. 확인용 수치: T/T_F = 0.1 에서 0.992, 0.5 에서 0.743. 오른쪽: C_V/(Nk_B) 정확 곡선(0 에서 시작해 1.5 로 다가감), (π²/2)(T/T_F) 직선(점선), 3/2 가로 점선. -->
+
+#### 예제 7 — 나트륨 전자의 열용량과 화학 퍼텐셜
+
+나트륨($T_\mathrm{F} = 3.76\times10^4\ \mathrm K$, 원자당 전도 전자 1개)에 대해 (1) 자유 전자 모형의 조머펠트 계수 $\gamma$를 $\mathrm{mJ/(mol\cdot K^2)}$로, (2) 300 K의 전자 열용량과 그것이 격자의 뒬롱–프티 값 $3R$의 몇 %인지, (3) 300 K에서 $\mu$가 $\varepsilon_\mathrm{F}$보다 얼마나 낮은지 구하시오.
+
+**풀이**
+(1) 1몰이면 $Nk_\mathrm{B} = R$: $\gamma = \dfrac{\pi^2R}{2T_\mathrm{F}} = \dfrac{9.870\times8.314}{2\times3.763\times10^4} = 1.09\times10^{-3}\ \mathrm{J/(mol\cdot K^2)} = 1.09\ \mathrm{mJ/(mol\cdot K^2)}$
+(2) $C = \gamma T = 0.327\ \mathrm{J/(mol\cdot K)}$, $3R = 24.9$이므로 1.3 %
+(3) $\varepsilon_\mathrm{F} - \mu = \dfrac{\pi^2}{12}\left(\dfrac{300}{3.76\times10^4}\right)^2\times3.24\ \mathrm{eV} = 1.7\times10^{-4}\ \mathrm{eV}$
+
+**점검** 상온에서 전자 열용량은 격자 열용량의 1 % 남짓이어서 보이지 않는다. 그러나 격자 열용량은 저온에서 $T^3$으로 줄어드는데(열·통계물리학 6의 디바이 모형) 전자의 몫은 $T$로만 줄어드므로, 수 K 아래에서는 전자가 이긴다(문제 5, 12). $\mu$의 이동은 $\varepsilon_\mathrm{F}$의 $5\times10^{-5}$로 아주 작다. 그래서 금속에서는 $\mu$와 $\varepsilon_\mathrm{F}$를 흔히 섞어 쓴다.
+
+#### 실제 금속과 비교 — 열적 유효 질량
+
+저온에서 측정한 $\gamma$는 자유 전자 값과 자릿수가 맞지만 조금씩 크다(측정값은 문헌마다 조금 다르므로 '약'으로 적는다).
+
+| 금속 | 원자당 전자 | 자유 전자 $\varepsilon_\mathrm{F}$ (eV) | $\gamma$ 자유 전자 계산 | $\gamma$ 측정(약) | 비 |
+|---|---|---|---|---|---|
+| Na | 1 | 3.24 | 1.09 | 1.38 | 1.27 |
+| K | 1 | 2.12 | 1.67 | 2.08 | 1.25 |
+| Cu | 1 | 7.04 | 0.50 | 0.70 | 1.38 |
+| Al | 3 | 11.7 | 0.91 | 1.35 | 1.49 |
+
+($\gamma$의 단위는 $\mathrm{mJ/(mol\cdot K^2)}$, 원자 1몰당. Al은 $\gamma = \tfrac{\pi^2}{2}\cdot3R/T_\mathrm{F}$.) $\gamma \propto g(\varepsilon_\mathrm{F}) \propto m$이므로 비 $\gamma_\text{측정}/\gamma_\text{자유}$를 **열적 유효 질량** $m^*_\text{열}/m_e$라 부른다. 띠 구조(격자의 주기 퍼텐셜), 전자–포논 상호작용, 전자끼리의 상호작용이 이 값을 1에서 밀어낸다. 그 내용은 「금속의 자유 전자 모형」과 고체물리학의 뒤 단원에서 다룬다.
+
+#### 예제 8 — 2차원에서는 $\mu(T)$가 정확히 풀린다
+
+④의 2차원 상태 밀도 $g = g_0$ (상수)로 (1) $\mu(T)$의 정확한 식을 구하고, (2) 예제 4의 GaAs 2차원 전자 기체($\varepsilon_\mathrm{F} = 10.7\ \mathrm{meV}$, $T_\mathrm{F} = 125\ \mathrm K$)에서 4.2 K, 77 K, 300 K의 $\mu$를 구하시오. (3) 조머펠트 전개의 결과와 어떻게 맞는가?
+
+**풀이**
+(1) $N = g_0\displaystyle\int_0^\infty\frac{d\varepsilon}{e^{\beta(\varepsilon - \mu)} + 1} = g_0k_\mathrm{B}T\ln\!\left(1 + e^{\beta\mu}\right)$이고 $N = g_0\varepsilon_\mathrm{F}$이므로
+
+$$
+\mu(T) = k_\mathrm{B}T\ln\!\left(e^{T_\mathrm{F}/T} - 1\right)
+$$
+
+(2) $T/T_\mathrm{F} = 0.034$: $\mu = 10.7\ \mathrm{meV}$ ($\varepsilon_\mathrm{F}$와의 차이는 약 $5\times10^{-17}$ eV). $0.62$: $9.26\ \mathrm{meV}$. $2.41$: $-17.2\ \mathrm{meV}$
+(3) $T \ll T_\mathrm{F}$이면 $\mu = \varepsilon_\mathrm{F} + k_\mathrm{B}T\ln(1 - e^{-T_\mathrm{F}/T}) \approx \varepsilon_\mathrm{F} - k_\mathrm{B}Te^{-T_\mathrm{F}/T}$로, 보정이 $T$의 어떤 거듭제곱보다도 빨리 사라진다. 조머펠트 전개에서 $g' = g''' = 0$이라 모든 거듭제곱 보정이 0이라는 것과 정확히 맞는다.
+
+**점검** $T \gg T_\mathrm{F}$이면 $\mu \approx k_\mathrm{B}T\ln(T_\mathrm{F}/T)$로 음수가 되며, 2차원 고전 기체의 $k_\mathrm{B}T\ln(n_{2\mathrm{D}}\lambda_\mathrm{th}^2/g_s)$와 같다. $\mu = 0$이 되는 온도는 $e^{T_\mathrm{F}/T} = 2$, 곧 $T = T_\mathrm{F}/\ln2$이다(문제 15).
+
+#### ✔ 바로 확인
+
+1. (O/X) 3차원 자유 전자 기체의 화학 퍼텐셜은 온도가 오르면 조금 내려간다.
+2. 빈칸: 전자 열용량은 $C_V = \frac{\pi^2}{3}k_\mathrm{B}^2\,(\quad)\,T$로, 페르미 에너지의 상태 밀도만으로 정해진다.
+3. 칼륨($T_\mathrm{F} = 2.46\times10^4\ \mathrm K$)의 자유 전자 $\gamma$는?
+
+<details>
+<summary>정답</summary>
+
+1. O — $g' > 0$이기 때문이다.
+2. $g(\varepsilon_\mathrm{F})$
+3. $\pi^2R/2T_\mathrm{F} = 1.67\ \mathrm{mJ/(mol\cdot K^2)}$
+
+</details>

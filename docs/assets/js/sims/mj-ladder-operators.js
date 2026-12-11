@@ -101,7 +101,7 @@ Sims.register('mj-ladder-operators', {
       var lo = Math.max(0, n - 3), hi = lo + 6, nl = hi - lo + 1;
       var gap = (L.h - 50) / nl, lyB = L.y + L.h - 22;
       var ly = function (m) { return lyB - (m - lo) * gap; };
-      var cx = L.x + L.w * (narrow ? 0.38 : 0.42), half = Math.min(60, L.w * 0.2);
+      var cx = L.x + Math.max(58, L.w * 0.36), half = Math.min(56, L.w * 0.18);
       txt('사다리 (간격 ħω)', L.x + 6, L.y + 15, T.figInk, 12, 'left', true);
       for (var m = lo; m <= hi; m++) {
         ctx.strokeStyle = m === n ? T.figBlue : T.figLine; ctx.lineWidth = m === n ? 3 : 1.6;
@@ -111,16 +111,20 @@ Sims.register('mj-ladder-operators', {
       if (lo === 0) { txt('바닥', cx + half + 6, ly(0) + 4, T.figMuted, 11); }
       ctx.fillStyle = T.figBlue; ctx.beginPath(); ctx.arc(cx, ly(n), 6, 0, 7); ctx.fill();
       if (st.last) {
-        var lf = st.last, ax = cx + half + 18;
+        var lf = st.last, ax = cx + half + 12;
         if (lf.zero) {
           arrow(ax, ly(0) - 2, ax, ly(0) + 14, T.figRed, 2);
           txt('â|0⟩ = 0', ax + 8, ly(0) + 14, T.figRed, 12, 'left', true);
         } else if (lf.up) {
           arrow(ax, ly(lf.from) - 3, ax, ly(lf.from + 1) + 3, T.figGreen, 2.4);
-          txt('â† : ×√' + (lf.from + 1) + ' = ' + f2(Math.sqrt(lf.from + 1)), ax + 8, (ly(lf.from) + ly(lf.from + 1)) / 2 + 4, T.figGreen, 12, 'left', true);
+          var ym = (ly(lf.from) + ly(lf.from + 1)) / 2;
+          txt('â†', ax + 8, ym - 4, T.figGreen, 13, 'left', true);
+          txt('×√' + (lf.from + 1) + ' = ' + f2(Math.sqrt(lf.from + 1)), ax + 8, ym + 12, T.figGreen, 12, 'left', true);
         } else {
           arrow(ax, ly(lf.from) + 3, ax, ly(lf.from - 1) - 3, T.figRed, 2.4);
-          txt('â : ×√' + lf.from + ' = ' + f2(Math.sqrt(lf.from)), ax + 8, (ly(lf.from) + ly(lf.from - 1)) / 2 + 4, T.figRed, 12, 'left', true);
+          var yn = (ly(lf.from) + ly(lf.from - 1)) / 2;
+          txt('â', ax + 8, yn - 4, T.figRed, 13, 'left', true);
+          txt('×√' + lf.from + ' = ' + f2(Math.sqrt(lf.from)), ax + 8, yn + 12, T.figRed, 12, 'left', true);
         }
       }
       if (st.paths) {
