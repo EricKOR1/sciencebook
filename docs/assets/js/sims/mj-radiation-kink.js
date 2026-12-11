@@ -5,8 +5,8 @@ Sims.register('mj-radiation-kink', {
     + '오른쪽 그래프는 탐침 점(전하가 가속하는 곳에서 축에 수직으로 거리 r)의 E 를 지름 성분(탐침 방향)과 가로 성분으로 나눈 것이다. 탐침 거리를 바꾸면 펄스의 가로 성분은 1/r, 지름 성분은 1/r² 로 줄어든다(아래 읽기 값의 곱을 비교). 단위는 c = 1, q/4πε₀ = 1, 길이는 화면의 칸. 가속도는 시작과 끝이 매끈한 꼴 a ∝ 1 − cos(2πt/Δt) 로 두었다. 등속 상태의 장선이 옆으로 납작해지는 모습은 덤이다.',
   init: function (api) {
     var TWO_PI = 2 * Math.PI;
-    var st = { mode: 'dec', V: 0.6, Dt: 0.25, A: 0.8, Tp: 2.5, N: 16, speed: 1, rp: 4, t: -0.5 };
-    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.45 : 0.6; }, label: '움직이는 전하의 전기장선과 탐침 점의 전기장 그래프' });
+    var st = { mode: 'dec', V: 0.6, Dt: 0.25, A: 0.4, Tp: 5, N: 16, speed: 1, rp: 4, t: -0.5 };
+    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.6 : 0.6; }, label: '움직이는 전하의 전기장선과 탐침 점의 전기장 그래프' });
     var ctx = cv.ctx;
     var rT = api.readout('시각 t ');
     var rTr = api.readout('펄스 가로 성분 최대 × r ');
@@ -145,7 +145,7 @@ Sims.register('mj-radiation-kink', {
       ctx.clearRect(0, 0, w, h);
       ctx.font = '12px ' + T.fontBody;
       var F, G;
-      if (narrow) { F = { x: 6, y: 6, w: w - 12, h: h * 0.62 }; G = { x: 44, y: h * 0.62 + 40, w: w - 60, h: h * 0.38 - 76 }; }
+      if (narrow) { F = { x: 6, y: 6, w: w - 12, h: h * 0.58 }; G = { x: 44, y: h * 0.58 + 34, w: w - 60, h: h * 0.42 - 104 }; }
       else { F = { x: 6, y: 6, w: w * 0.64, h: h - 12 }; G = { x: w * 0.64 + 52, y: 34, w: w * 0.36 - 64, h: h - 92 }; }
       var Yh = narrow ? 5 : 5, sc = F.h / (2 * Yh), Xh = F.w / (2 * sc);
       var cxw = st.mode === 'acc' ? 0.5 : 0;     // 화면 중심의 x
