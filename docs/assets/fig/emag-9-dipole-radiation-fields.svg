@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="t-emag-9-dipole-radiation-fields d-emag-9-dipole-radiation-fields">
   <title id="t-emag-9-dipole-radiation-fields">그림 전자기학 9-6 전기 쌍극자 복사의 좌표와 장</title>
-  <desc id="d-emag-9-dipole-radiation-fields">z 축을 따라 놓인 짧은 쌍극자(+q, −q 공과 도선, 길이 d)와 거리 r, 극각 θ 의 관측점. 관측점에서 r̂ 는 바깥, θ̂ 는 θ 가 커지는 쪽, φ̂ 는 지면에서 나오는 쪽(⊙)이다. 복사장의 E 는 θ̂ 축 위, B 는 φ̂ 축 위에 있고, 포인팅 벡터 S = E × B/μ₀ 는 r̂ 방향(바깥)이다. 근사 조건은 d ≪ λ ≪ r.</desc>
+  <desc id="d-emag-9-dipole-radiation-fields">z 축을 따라 놓인 짧은 쌍극자(+q, −q 공과 도선, 길이 d)와 거리 r, 극각 θ 의 관측점. 관측점에서 r̂ 는 바깥, θ̂ 는 θ 가 커지는 쪽, φ̂ 는 지면에서 나오는 쪽(⊙)이다. 복사장의 E 는 θ̂ 축 위, B 는 φ̂ 축 위에 있다(화살표는 지연 시각에 p̈ 가 +z 를 향하는 순간으로, 이때 E 는 +θ̂, B 는 +φ̂). 포인팅 벡터 S = E × B/μ₀ 는 r̂ 방향(바깥)이다. 근사 조건은 d ≪ λ ≪ r.</desc>
   <style>
     .e9dr-ax{stroke:var(--fig-ink);stroke-width:1.4;fill:none}
     .e9dr-grid{stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:3 4;fill:none}
@@ -103,6 +103,7 @@
   <line x1="246.3" y1="91.8" x2="207.5" y2="61.5" class="e9dr-green"/>
   <path d="M200.6 56 L211.2 58.9 L205.9 65.7 Z" class="e9dr-fgreen"/>
   <text x="194.6" y="52" text-anchor="end" class="e9dr-tgreen"><tspan font-weight="700">S</tspan> = <tspan font-weight="700">E</tspan> × <tspan font-weight="700">B</tspan>/<tspan font-style="italic">μ</tspan><tspan font-size="12" dy="4">0</tspan><tspan dy="-4">&#8203;</tspan></text>
+  <text x="20" y="382" class="e9dr-s"><tspan font-weight="700">E</tspan>, <tspan font-weight="700">B</tspan> 화살표는 <tspan font-weight="700">p̈</tspan> 가 +<tspan font-style="italic">z</tspan> 를 향하는 (지연) 순간의 방향</text>
   <text x="20" y="408" class="e9dr-t">근사 조건: <tspan font-style="italic">d</tspan> ≪ <tspan font-style="italic">λ</tspan> ≪ <tspan font-style="italic">r</tspan>  (거리는 모식적)</text>
   <text x="560" y="408" class="e9dr-s">관측점은 <tspan font-style="italic">xz</tspan> 평면 위</text>
 </svg>

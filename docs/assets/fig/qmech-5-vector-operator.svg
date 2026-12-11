@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-labelledby="t-qmech-5-vector-operator d-qmech-5-vector-operator">
+  <title id="t-qmech-5-vector-operator">그림 양자역학 5-1 회전에서 벡터는 성분이 바뀌고 스칼라는 그대로이다</title>
+  <desc id="d-qmech-5-vector-operator">z 축 둘레로 작은 각 ε 만큼 돌리면 위치 벡터 r 의 성분은 x′ = x − εy, y′ = y + εx 로 서로 섞인다(왼쪽). 같은 회전에서 길이 |r| 는 바뀌지 않는다(오른쪽). 이것이 [L̂_z, x̂] = iħŷ, [L̂_z, ŷ] = −iħx̂ 와 [L̂_z, r̂²] = 0 의 기하학적 뜻이다. 그림에서는 ε 를 크게 과장했다.</desc>
+  <style>
+    .q5vo-sink{fill:none;stroke:var(--fig-ink)}
+    .q5vo-fink{fill:var(--fig-ink);stroke:none}
+    .q5vo-tink{fill:var(--fig-ink)}
+    .q5vo-smuted{fill:none;stroke:var(--fig-muted)}
+    .q5vo-fmuted{fill:var(--fig-muted);stroke:none}
+    .q5vo-tmuted{fill:var(--fig-muted)}
+    .q5vo-sline{fill:none;stroke:var(--fig-line)}
+    .q5vo-fline{fill:var(--fig-line);stroke:none}
+    .q5vo-tline{fill:var(--fig-line)}
+    .q5vo-sblue{fill:none;stroke:var(--fig-blue)}
+    .q5vo-fblue{fill:var(--fig-blue);stroke:none}
+    .q5vo-tblue{fill:var(--fig-blue)}
+    .q5vo-sred{fill:none;stroke:var(--fig-red)}
+    .q5vo-fred{fill:var(--fig-red);stroke:none}
+    .q5vo-tred{fill:var(--fig-red)}
+    .q5vo-sgreen{fill:none;stroke:var(--fig-green)}
+    .q5vo-fgreen{fill:var(--fig-green);stroke:none}
+    .q5vo-tgreen{fill:var(--fig-green)}
+    .q5vo-samber{fill:none;stroke:var(--fig-amber)}
+    .q5vo-famber{fill:var(--fig-amber);stroke:none}
+    .q5vo-tamber{fill:var(--fig-amber)}
+    .q5vo-sviolet{fill:none;stroke:var(--fig-violet)}
+    .q5vo-fviolet{fill:var(--fig-violet);stroke:none}
+    .q5vo-tviolet{fill:var(--fig-violet)}
+    .q5vo-steal{fill:none;stroke:var(--fig-teal)}
+    .q5vo-fteal{fill:var(--fig-teal);stroke:none}
+    .q5vo-tteal{fill:var(--fig-teal)}
+    .q5vo-saccent{fill:none;stroke:var(--fig-accent)}
+    .q5vo-faccent{fill:var(--fig-accent);stroke:none}
+    .q5vo-taccent{fill:var(--fig-accent)}
+    .q5vo-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .q5vo-fsred{fill:var(--fig-soft-red);stroke:none}
+    .q5vo-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .q5vo-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .q5vo-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .q5vo-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .q5vo-fpaper{fill:var(--fig-paper)}
+    .q5vo-fpanel{fill:var(--fig-panel)}
+    .q5vo-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .q5vo-it{font-style:italic}
+    .q5vo-b{font-weight:600}
+  </style>
+  <line x1="40.0" y1="250.0" x2="297.0" y2="250.0" class="q5vo-sink" style="stroke-width:1.4"/>
+  <polygon points="305.0,250.0 296.0,254.0 296.0,246.0" class="q5vo-fink"/>
+  <line x1="60.0" y1="270.0" x2="60.0" y2="43.0" class="q5vo-sink" style="stroke-width:1.4"/>
+  <polygon points="60.0,35.0 64.0,44.0 56.0,44.0" class="q5vo-fink"/>
+  <text x="310.0" y="255.0" class="q5vo-tink" style="font-size:16px" text-anchor="start"><tspan style="font-style:italic">x</tspan></text>
+  <text x="54.0" y="30.0" class="q5vo-tink" style="font-size:16px" text-anchor="end"><tspan style="font-style:italic">y</tspan></text>
+  <circle cx="60.0" cy="250.0" r="7.0" class="q5vo-fpaper" style="stroke:var(--fig-ink);stroke-width:1.3"/>
+  <circle cx="60.0" cy="250.0" r="2.0" class="q5vo-fink" style="stroke:none"/>
+  <text x="50.0" y="270.0" class="q5vo-tink" style="font-size:15px" text-anchor="end"><tspan style="font-style:italic">z</tspan></text>
+  <line x1="60.0" y1="250.0" x2="195.7" y2="165.2" class="q5vo-sblue" style="stroke-width:2.4"/>
+  <polygon points="204.2,159.9 197.5,170.0 192.2,161.5" class="q5vo-fblue"/>
+  <line x1="60.0" y1="250.0" x2="164.6" y2="128.9" class="q5vo-sred" style="stroke-width:2.4"/>
+  <polygon points="171.1,121.3 167.7,132.9 160.1,126.4" class="q5vo-fred"/>
+  <polyline points="111.4,215.3 110.3,213.8 109.2,212.2 108.0,210.7 106.7,209.2 105.4,207.8 104.1,206.4 102.7,205.1" class="q5vo-sink" style="stroke-width:1.3;stroke-linejoin:round"/>
+  <line x1="104.1" y1="206.4" x2="105.7" y2="207.9" class="q5vo-sink" style="stroke-width:1.3"/>
+  <polygon points="101.3,203.8 108.7,206.2 104.1,211.0" class="q5vo-fink"/>
+  <text x="111.6" y="205.8" class="q5vo-tink" style="font-size:16px" text-anchor="middle"><tspan style="font-style:italic">ε</tspan></text>
+  <line x1="204.2" y1="159.9" x2="204.2" y2="250.0" class="q5vo-sblue" style="stroke-width:1.1;stroke-dasharray:4 3"/>
+  <line x1="204.2" y1="159.9" x2="60.0" y2="159.9" class="q5vo-sblue" style="stroke-width:1.1;stroke-dasharray:4 3"/>
+  <line x1="171.1" y1="121.3" x2="171.1" y2="250.0" class="q5vo-sred" style="stroke-width:1.1;stroke-dasharray:4 3"/>
+  <line x1="171.1" y1="121.3" x2="60.0" y2="121.3" class="q5vo-sred" style="stroke-width:1.1;stroke-dasharray:4 3"/>
+  <text x="212.2" y="163.9" class="q5vo-tblue q5vo-b" style="font-size:17px" text-anchor="start"><tspan style="font-weight:700">r</tspan></text>
+  <text x="167.1" y="113.3" class="q5vo-tred" style="font-size:17px" text-anchor="end"><tspan style="font-weight:700">r</tspan>′</text>
+  <text x="206.2" y="270.0" class="q5vo-tblue" style="font-size:15px" text-anchor="middle"><tspan style="font-style:italic">x</tspan></text>
+  <text x="167.1" y="270.0" class="q5vo-tred" style="font-size:15px" text-anchor="end"><tspan style="font-style:italic">x</tspan>′</text>
+  <text x="52.0" y="164.9" class="q5vo-tblue" style="font-size:15px" text-anchor="end"><tspan style="font-style:italic">y</tspan></text>
+  <text x="52.0" y="126.3" class="q5vo-tred" style="font-size:15px" text-anchor="end"><tspan style="font-style:italic">y</tspan>′</text>
+  <text x="168.0" y="40.0" class="q5vo-tred" style="font-size:16px" text-anchor="start"><tspan style="font-style:italic">x</tspan>′ = <tspan style="font-style:italic">x</tspan> − <tspan style="font-style:italic">εy</tspan></text>
+  <text x="168.0" y="62.0" class="q5vo-tred" style="font-size:16px" text-anchor="start"><tspan style="font-style:italic">y</tspan>′ = <tspan style="font-style:italic">y</tspan> + <tspan style="font-style:italic">εx</tspan></text>
+  <text x="168.0" y="84.0" class="q5vo-tmuted" style="font-size:14px" text-anchor="start">(작은 <tspan style="font-style:italic">ε</tspan> 에서 1차까지)</text>
+  <text x="175.0" y="312.0" class="q5vo-tink" style="font-size:16px" text-anchor="middle">[<tspan style="font-style:italic">L̂</tspan><tspan dy="5" style="font-size:12px"><tspan style="font-style:italic">z</tspan></tspan><tspan dy="-5">​</tspan>, <tspan style="font-style:italic">x̂</tspan>] = <tspan style="font-style:italic">iħŷ</tspan>,  [<tspan style="font-style:italic">L̂</tspan><tspan dy="5" style="font-size:12px"><tspan style="font-style:italic">z</tspan></tspan><tspan dy="-5">​</tspan>, <tspan style="font-style:italic">ŷ</tspan>] = −<tspan style="font-style:italic">iħx̂</tspan></text>
+  <line x1="400.0" y1="250.0" x2="657.0" y2="250.0" class="q5vo-sink" style="stroke-width:1.4"/>
+  <polygon points="665.0,250.0 656.0,254.0 656.0,246.0" class="q5vo-fink"/>
+  <line x1="420.0" y1="270.0" x2="420.0" y2="43.0" class="q5vo-sink" style="stroke-width:1.4"/>
+  <polygon points="420.0,35.0 424.0,44.0 416.0,44.0" class="q5vo-fink"/>
+  <text x="670.0" y="255.0" class="q5vo-tink" style="font-size:16px" text-anchor="start"><tspan style="font-style:italic">x</tspan></text>
+  <text x="414.0" y="30.0" class="q5vo-tink" style="font-size:16px" text-anchor="end"><tspan style="font-style:italic">y</tspan></text>
+  <circle cx="420.0" cy="250.0" r="7.0" class="q5vo-fpaper" style="stroke:var(--fig-ink);stroke-width:1.3"/>
+  <circle cx="420.0" cy="250.0" r="2.0" class="q5vo-fink" style="stroke:none"/>
+  <text x="410.0" y="270.0" class="q5vo-tink" style="font-size:15px" text-anchor="end"><tspan style="font-style:italic">z</tspan></text>
+  <polyline points="589.8,258.5 589.9,254.9 590.0,251.3 590.0,247.7 589.9,244.1 589.7,240.5 589.5,236.9 589.2,233.4 588.8,229.8 588.3,226.2 587.8,222.7 587.2,219.1 586.5,215.6 585.7,212.1 584.9,208.6 584.0,205.1 583.0,201.7 581.9,198.2 580.8,194.8 579.6,191.4 578.3,188.1 577.0,184.7 575.6,181.4 574.1,178.1 572.5,174.9 570.9,171.7 569.2,168.5 567.4,165.4 565.6,162.3 563.7,159.2 561.8,156.2 559.8,153.2 557.7,150.3 555.5,147.4 553.3,144.6 551.1,141.8 548.8,139.0 546.4,136.3 544.0,133.7 541.5,131.1 538.9,128.5 536.3,126.0 533.7,123.6 531.0,121.2 528.2,118.9 525.4,116.7 522.6,114.5 519.7,112.3 516.8,110.2 513.8,108.2 510.8,106.3 507.7,104.4 504.6,102.6 501.5,100.8 498.3,99.1 495.1,97.5 491.9,95.9 488.6,94.4 485.3,93.0 481.9,91.7 478.6,90.4 475.2,89.2 471.8,88.1 468.3,87.0 464.9,86.0 461.4,85.1 457.9,84.3 454.4,83.5 450.9,82.8 447.3,82.2 443.8,81.7 440.2,81.2 436.6,80.8 433.1,80.5 429.5,80.3 425.9,80.1 422.3,80.0 418.7,80.0 415.1,80.1 411.5,80.2" class="q5vo-smuted" style="stroke-width:1.2;stroke-linejoin:round;stroke-dasharray:5 4"/>
+  <line x1="420.0" y1="250.0" x2="555.7" y2="165.2" class="q5vo-sblue" style="stroke-width:2.4"/>
+  <polygon points="564.2,159.9 557.5,170.0 552.2,161.5" class="q5vo-fblue"/>
+  <line x1="420.0" y1="250.0" x2="524.6" y2="128.9" class="q5vo-sred" style="stroke-width:2.4"/>
+  <polygon points="531.1,121.3 527.7,132.9 520.1,126.4" class="q5vo-fred"/>
+  <polyline points="471.4,215.3 470.3,213.8 469.2,212.2 468.0,210.7 466.7,209.2 465.4,207.8 464.1,206.4 462.7,205.1" class="q5vo-sink" style="stroke-width:1.3;stroke-linejoin:round"/>
+  <line x1="464.1" y1="206.4" x2="465.7" y2="207.9" class="q5vo-sink" style="stroke-width:1.3"/>
+  <polygon points="461.3,203.8 468.7,206.2 464.1,211.0" class="q5vo-fink"/>
+  <text x="471.6" y="205.8" class="q5vo-tink" style="font-size:16px" text-anchor="middle"><tspan style="font-style:italic">ε</tspan></text>
+  <text x="572.2" y="163.9" class="q5vo-tblue" style="font-size:17px" text-anchor="start"><tspan style="font-weight:700">r</tspan></text>
+  <text x="527.1" y="113.3" class="q5vo-tred" style="font-size:17px" text-anchor="end"><tspan style="font-weight:700">r</tspan>′</text>
+  <text x="458.8" y="98.5" class="q5vo-tink q5vo-halo" style="font-size:15px" text-anchor="end">|<tspan style="font-weight:700">r</tspan>′| = |<tspan style="font-weight:700">r</tspan>|</text>
+  <text x="560.0" y="40.0" class="q5vo-tink q5vo-b" style="font-size:16px" text-anchor="start">스칼라는 그대로</text>
+  <text x="560.0" y="62.0" class="q5vo-tink" style="font-size:15px" text-anchor="start"><tspan style="font-style:italic">r</tspan><tspan dy="-6" style="font-size:11px">2</tspan><tspan dy="6">​</tspan> = <tspan style="font-style:italic">x</tspan><tspan dy="-6" style="font-size:11px">2</tspan><tspan dy="6">​</tspan> + <tspan style="font-style:italic">y</tspan><tspan dy="-6" style="font-size:11px">2</tspan><tspan dy="6">​</tspan> + <tspan style="font-style:italic">z</tspan><tspan dy="-6" style="font-size:11px">2</tspan><tspan dy="6">​</tspan></text>
+  <text x="535.0" y="312.0" class="q5vo-tink" style="font-size:16px" text-anchor="middle">[<tspan style="font-style:italic">L̂</tspan><tspan dy="5" style="font-size:12px"><tspan style="font-style:italic">z</tspan></tspan><tspan dy="-5">​</tspan>, <tspan style="font-style:italic">r̂</tspan><tspan dy="-7" style="font-size:12px">2</tspan><tspan dy="7">​</tspan>] = 0</text>
+  <line x1="380.0" y1="20.0" x2="380.0" y2="320.0" class="q5vo-sline" style="stroke-width:1;stroke-dasharray:3 4"/>
+</svg>
