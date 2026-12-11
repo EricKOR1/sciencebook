@@ -222,7 +222,7 @@ Sims.register('mj-einstein-solids-exchange', {
       list.forEach(function (t) {
         if (!/_[^\s]/.test(t.nodeValue)) return;
         var fr = document.createDocumentFragment();
-        t.nodeValue.split(/_(전체|[A-Za-z]+)/).forEach(function (p, i) {
+        t.nodeValue.split(/_(전체|[A-Za-z])/).forEach(function (p, i) {
           if (i % 2) { var s = document.createElement('sub'); s.textContent = p; fr.appendChild(s); } else if (p) fr.appendChild(document.createTextNode(p));
         });
         t.parentNode.replaceChild(fr, t);

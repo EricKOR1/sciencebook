@@ -433,7 +433,10 @@ $$
 (이 단원의 부호 약속)의 해 가운데 바깥으로 나가는 것이 $G(\mathbf r)=\dfrac{e^{ikr}}{4\pi r}$ 임을 유수 정리로 얻었다(극을 $k\to k+i\epsilon$ 로 옮긴 처방). 그러면 자유 해 $e^{i\mathbf k\cdot\mathbf r}$ 에 그린 함수의 겹침을 더한
 
 $$
-\psi(\mathbf r)=e^{i\mathbf k\cdot\mathbf r}-\int\frac{e^{ik\lvert\mathbf r-\mathbf r'\rvert}}{4\pi\lvert\mathbf r-\mathbf r'\rvert}\,U(\mathbf r')\,\psi(\mathbf r')\,d^3r'
+\begin{aligned}
+\psi(\mathbf r)&=e^{i\mathbf k\cdot\mathbf r}\\
+&\quad-\int\frac{e^{ik\lvert\mathbf r-\mathbf r'\rvert}}{4\pi\lvert\mathbf r-\mathbf r'\rvert}\,U(\mathbf r')\,\psi(\mathbf r')\,d^3r'
+\end{aligned}
 $$
 
 이 슈뢰딩거 방정식과 '나가는 파동' 경계 조건을 동시에 만족한다. 이것이 **리프먼–슈윙거 식**(Lippmann–Schwinger equation)이다. 미지의 $\psi$ 가 적분 안에도 있으므로 풀린 것은 아니지만, 경계 조건이 식 안에 들어가 있다는 것이 장점이다.
@@ -443,7 +446,10 @@ $$
 검출기는 $r\gg r'$ (표적 크기)에 있다. $\lvert\mathbf r-\mathbf r'\rvert\approx r-\hat{\mathbf r}\cdot\mathbf r'$ 로 두고, 분모에서는 $r$ 만 남긴다. 나가는 방향의 파동 벡터를 $\mathbf k'=k\hat{\mathbf r}$ 라 하면
 
 $$
-\psi\to e^{i\mathbf k\cdot\mathbf r}+\frac{e^{ikr}}{r}\left[-\frac{1}{4\pi}\int e^{-i\mathbf k'\cdot\mathbf r'}U(\mathbf r')\psi(\mathbf r')\,d^3r'\right]
+\begin{aligned}
+\psi\to\ &e^{i\mathbf k\cdot\mathbf r}\\
+&+\frac{e^{ikr}}{r}\left[-\frac{1}{4\pi}\int e^{-i\mathbf k'\cdot\mathbf r'}U\psi\,d^3r'\right]
+\end{aligned}
 $$
 
 이고 대괄호가 정확한 $f$ 이다.
@@ -457,7 +463,7 @@ $$
 퍼텐셜이 약하면 표적 안의 $\psi$ 가 입사파와 크게 다르지 않을 것이다. $\psi(\mathbf r')\approx e^{i\mathbf k\cdot\mathbf r'}$ 로 바꾸면 운동량 전달 $\mathbf q=\mathbf k'-\mathbf k$ 만 남는다.
 
 $$
-\boxed{\;f_\mathrm{B}(\mathbf q)=-\frac{m}{2\pi\hbar^2}\int e^{-i\mathbf q\cdot\mathbf r}\,V(\mathbf r)\,d^3r=-\frac{m}{2\pi\hbar^2}\,\tilde V(\mathbf q)\;}
+\boxed{\begin{aligned}f_\mathrm{B}(\mathbf q)&=-\frac{m}{2\pi\hbar^2}\int e^{-i\mathbf q\cdot\mathbf r}\,V(\mathbf r)\,d^3r\\&=-\frac{m}{2\pi\hbar^2}\,\tilde V(\mathbf q)\end{aligned}}
 $$
 
 **산란 진폭은 퍼텐셜의 푸리에 변환이다.** 이 한 줄이 산란 실험이 '현미경'인 이유이다. 운동량 전달 $\hbar q$ 로 재면 크기 $1/q$ 정도의 구조가 보이고, 더 작은 구조를 보려면 $q$ 를 키워야 한다($q\le2k$ 이므로 더 높은 에너지). 탄성 산란이면 $\lvert\mathbf k'\rvert=\lvert\mathbf k\rvert$ 이므로 이등변 삼각형에서
@@ -687,7 +693,7 @@ $$
 를 생각하자. $B$ 와 $B'$ 이 같으면 첫 괄호가 0, 둘째가 $\pm2$ 이고, 다르면 첫 괄호가 $\pm2$, 둘째가 0 이다. 어느 경우든 $s(\lambda)=\pm2$ 이다. 이것을 $\rho(\lambda)$ 로 평균하면 평균의 절댓값은 최댓값을 넘지 못하므로
 
 $$
-\boxed{\;\lvert S\rvert=\big\lvert E(\mathbf a,\mathbf b)-E(\mathbf a,\mathbf b')+E(\mathbf a',\mathbf b)+E(\mathbf a',\mathbf b')\big\rvert\le2\;}
+\boxed{\begin{aligned}S&=E(\mathbf a,\mathbf b)-E(\mathbf a,\mathbf b')\\&\quad+E(\mathbf a',\mathbf b)+E(\mathbf a',\mathbf b')\\ \lvert S\rvert&\le2\end{aligned}}
 $$
 
 이다. **CHSH 부등식**(클라우저·혼·시모니·홀트, 1969)이다. 유도에 쓴 것은 (가) 결과가 측정 전에 $\lambda$ 로 정해져 있다(실재성), (나) 한쪽 결과가 다른 쪽 설정에 무관하다(국소성), (다) 설정을 $\lambda$ 와 무관하게 고른다(선택의 자유) — 이 세 가지뿐이다. 양자역학이 무엇이든, 실험 결과가 $\lvert S\rvert>2$ 이면 이 세 가정 중 적어도 하나가 틀린 것이다.

@@ -198,7 +198,7 @@ Sims.register('mj-radiation-kink', {
       ctx.strokeStyle = T.figInk; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(F.x + 10, F.y + F.h - 12); ctx.lineTo(F.x + 10 + sc, F.y + F.h - 12); ctx.stroke();
       ctx.fillText('1 칸', F.x + 16 + sc, F.y + F.h - 8);
       // ── 그래프
-      ctx.fillStyle = T.figInk; ctx.fillText('탐침 점의 E (가로 축 시간)', G.x - 40, G.y - 14);
+      ctx.fillStyle = T.figInk; ctx.fillText('탐침 점의 E (가로축: 시간 t)', G.x - 40, G.y - 14);
       ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.2; ctx.beginPath(); ctx.moveTo(G.x, G.y); ctx.lineTo(G.x, G.y + G.h); ctx.stroke();
       var y0 = G.y + G.h / 2; ctx.beginPath(); ctx.moveTo(G.x, y0); ctx.lineTo(G.x + G.w, y0); ctx.stroke();
       function gx(tt) { return G.x + (tt - H.t0) / (H.t1 - H.t0) * G.w; }

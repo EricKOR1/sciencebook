@@ -49,7 +49,7 @@ flowchart LR
     B --> D["보스–아인슈타인<br/>1/(e^x − 1)"]
     C --> E["고전 극한<br/>n ≪ n_Q"]
     D --> E
-    C --> F["상태 밀도 g(ε)<br/>1·2·3차원"]
+    C --> F["상태 밀도<br/>1·2·3차원"]
     F --> G["T = 0<br/>ε_F, 축퇴 압력"]
     G --> H["조머펠트 전개<br/>μ(T), C_V = γT"]
     H --> I["금속 전자<br/>파울리 상자성"]
@@ -1328,10 +1328,63 @@ $\chi_\mathrm{P} = \mu_0\mu_\mathrm{B}^2g(\varepsilon_\mathrm{F})/V \propto n/\v
 
 **정답** (1) $\mu_e$는 핵 하나의 질량이 아니라 **전자 하나당** 질량을 $m_\mathrm{u}$ 단위로 잰 것이다. $\mu_e = 1$은 순수한 수소에 해당한다. (2) $1.46\,M_\odot$, $1.26\,M_\odot$ (3) 주장은 거꾸로이다.
 
-(2) $5.83/2^2 = 1.46$, $5.83/(56/26)^2 = 5.83/4.64 = 1.26$. (3) 압력은 전자가, 무게는 핵자가 맡는다. 철은 핵자 56개당 전자가 26개로 탄소(12개당 6개)보다 전자 비율이 낮으므로, 같은 질량에서 압력을 내는 전자가 적다. 그래서 한계가 **낮아진다**. 무거운 별의 철 핵이 약 $1.3\,M_\odot$ 근처에서 무너져 중성자별이 되는 것(초신성)과 맞는다. 학생의 $\mu_e = 1$은 전자가 가장 많은 극단의 경우로, 실제 별의 끝 상태에는 해당하지 않는다.
+(2) $5.83/2^2 = 1.46$, $5.83/(56/26)^2 = 5.83/4.64 = 1.26$. (3) 압력은 전자가, 무게는 핵자가 맡는다. 철은 핵자 56개당 전자가 26개로 탄소(12개당 6개)보다 전자 비율이 낮으므로, 같은 질량에서 압력을 내는 전자가 적다. 그래서 한계가 **낮아진다**. 무거운 별의 철 핵이 대략 이 정도 질량에 이르면 무너져 중성자별이 되는 것(핵붕괴 초신성)과 맞는다. 학생의 $\mu_e = 1$은 전자가 가장 많은 극단의 경우로, 실제 별의 끝 상태에는 해당하지 않는다.
 
 **채점 포인트** ① $\mu_e$의 정의(전자당 질량) 지적 ② 두 경우의 수치 ③ 전자 비율이 낮을수록 한계가 낮다는 판정 ④ 압력은 전자, 무게는 핵자라는 역할 구분
 
 </details>
 
 ---
+
+## 📝 한눈에 정리
+
+### 핵심 요약
+
+- 같은 입자 계의 상태는 준위마다의 채움수 $\{n_k\}$로 정해진다. 페르미온은 $n_k = 0, 1$, 보손은 $n_k = 0, 1, 2, \ldots$이다. $Z_1^N/N!$은 준위를 나눠 쓰는 배치를 잘못 세므로 $n \ll n_Q$에서만 맞는다.
+- 큰 바른틀에서는 $\mathcal{Z} = \prod_k\mathcal{Z}_k$로 준위마다 갈라지고, 한 준위의 깁스 합에서 $\bar n_\mathrm{FD} = 1/(e^{\beta(\varepsilon - \mu)} + 1)$, $\bar n_\mathrm{BE} = 1/(e^{\beta(\varepsilon - \mu)} - 1)$이 나온다. 채움수 분산은 $\bar n(1 \mp \bar n)$, 보손은 $\mu < \varepsilon_0$이어야 한다.
+- $n/g_sn_Q \ll 1$이면 두 분포는 볼츠만 분포로 돌아가고, 첫째 양자 보정은 $p/nk_\mathrm{B}T = 1 \pm (n/g_sn_Q)/2^{5/2}$(페르미온 +, 보손 −)이다.
+- 상태 밀도 $g(\varepsilon)$(이 단원에서는 계 전체, 스핀 포함)는 비상대론 $d$차원에서 $\varepsilon^{d/2-1}$, 극상대론 3차원에서 $\varepsilon^2$에 비례한다. $g \propto \varepsilon^a$이면 통계와 온도에 상관없이 $pV = U/(a+1)$이다.
+- $T = 0$ 페르미 기체: $\varepsilon_\mathrm{F} = \frac{\hbar^2}{2m}(6\pi^2n/g_s)^{2/3}$, $U_0 = \frac35N\varepsilon_\mathrm{F}$, $p_0 = \frac25n\varepsilon_\mathrm{F}$. 축퇴 여부는 $T$와 $T_\mathrm{F}$의 비교로 판정한다.
+- 조머펠트 전개 $\int\phi\bar n\,d\varepsilon = \int_0^\mu\phi\,d\varepsilon + \frac{\pi^2}{6}(k_\mathrm{B}T)^2\phi'(\mu) + \cdots$는 부분 적분과 좁은 봉우리 $-\partial\bar n/\partial\varepsilon$의 둘째 모멘트 $\pi^2/3$에서 나온다.
+- 3차원에서 $\mu = \varepsilon_\mathrm{F}[1 - \frac{\pi^2}{12}(T/T_\mathrm{F})^2]$, 2차원에서는 $\mu = k_\mathrm{B}T\ln(e^{T_\mathrm{F}/T} - 1)$로 정확히 풀린다. 전자 열용량은 $C_V = \frac{\pi^2}{3}k_\mathrm{B}^2g(\varepsilon_\mathrm{F})T = \gamma T$로, 페르미 면 근처 전자만 참여하여 고전값의 $T/T_\mathrm{F}$배 정도이다.
+- 파울리 감수율 $\chi_\mathrm{P} = \mu_0\mu_\mathrm{B}^2g(\varepsilon_\mathrm{F})/V = 3n\mu_0\mu_\mathrm{B}^2/2\varepsilon_\mathrm{F}$는 온도에 거의 무관하고 퀴리 값의 $\frac32T/T_\mathrm{F}$배이다.
+- 백색 왜성은 전자 축퇴 압력으로 버티며 비상대론에서 $R \propto M^{-1/3}$이다. 전자가 상대론적이 되면 $p \propto n^{4/3}$으로 약해져 찬드라세카르 한계 $M_\mathrm{Ch} \approx 5.83/\mu_e^2\,M_\odot$ (약 $1.4\,M_\odot$) 위에서는 무너진다. 그 뒤에 중성자 축퇴 압력과 핵력이 버티는 반지름 십여 km의 중성자별이 남는다.
+
+| 주요 식 | 뜻 |
+|---|---|
+| $\bar n_\mathrm{FD,BE} = \dfrac{1}{e^{\beta(\varepsilon - \mu)} \pm 1}$ | 페르미–디랙·보스–아인슈타인 분포 |
+| $\Phi_G = \mp k_\mathrm{B}T\sum_k\ln(1 \pm e^{-\beta(\varepsilon_k - \mu)})$ | 양자 이상 기체의 큰 퍼텐셜 |
+| $\dfrac{p}{nk_\mathrm{B}T} = 1 \pm \dfrac{1}{2^{5/2}}\dfrac{n}{g_sn_Q}$ | 고전 극한의 첫째 양자 보정 |
+| $g_{3\mathrm{D}} = \dfrac{g_sV}{4\pi^2}\left(\dfrac{2m}{\hbar^2}\right)^{3/2}\sqrt\varepsilon$, $g_{2\mathrm{D}} = \dfrac{g_sAm}{2\pi\hbar^2}$ | 상태 밀도(스핀 포함) |
+| $pV = \tfrac23U$ (비상대론), $pV = \tfrac13U$ (극상대론) | 상태 밀도가 정하는 상태 방정식 |
+| $\varepsilon_\mathrm{F} = \dfrac{\hbar^2}{2m}(3\pi^2n)^{2/3}$, $p_0 = \tfrac25n\varepsilon_\mathrm{F}$ | 3차원 전자 기체($g_s = 2$)의 $T = 0$ 값 |
+| $\displaystyle\int_0^\infty\phi\,\bar n\,d\varepsilon \approx \int_0^\mu\phi\,d\varepsilon + \frac{\pi^2}{6}(k_\mathrm{B}T)^2\phi'(\mu)$ | 조머펠트 전개 |
+| $\mu = \varepsilon_\mathrm{F}\left[1 - \frac{\pi^2}{12}\left(\frac{T}{T_\mathrm{F}}\right)^2\right]$ | 화학 퍼텐셜의 온도 의존(3차원) |
+| $C_V = \frac{\pi^2}{3}k_\mathrm{B}^2g(\varepsilon_\mathrm{F})T = \frac{\pi^2}{2}Nk_\mathrm{B}\frac{T}{T_\mathrm{F}}$ | 전자 열용량(조머펠트 계수 $\gamma$) |
+| $\chi_\mathrm{P} = \dfrac{3n\mu_0\mu_\mathrm{B}^2}{2\varepsilon_\mathrm{F}}$ | 파울리 상자성 |
+| $M_\mathrm{Ch} = \frac{\sqrt{3\pi}}{2}\omega_3\left(\frac{\hbar c}{G}\right)^{3/2}\frac{1}{(\mu_em_\mathrm{u})^2}$ | 찬드라세카르 한계 |
+
+### 핵심 용어
+
+| 용어 | 뜻 |
+|---|---|
+| 채움수 (occupation number) $n_k$ | 한 입자 준위 $k$에 들어 있는 입자 수 |
+| 채움수 표현 | 같은 입자 계의 상태를 준위별 채움수 $\lvert n_1, n_2, \ldots\rangle$로 나타내는 방법 |
+| 페르미–디랙 분포 | 페르미온 준위의 평균 채움수 $1/(e^{\beta(\varepsilon - \mu)} + 1)$ |
+| 보스–아인슈타인 분포 | 보손 준위의 평균 채움수 $1/(e^{\beta(\varepsilon - \mu)} - 1)$, $\mu < \varepsilon_0$ |
+| 고전 극한 | $n/g_sn_Q \ll 1$, 두 분포가 볼츠만 분포로 돌아가는 영역 |
+| 축퇴 (기체의) | $n \gtrsim n_Q$ 또는 $T \lesssim T_\mathrm{F}$로 양자 통계가 중요해진 상태 |
+| 상태 밀도 $g(\varepsilon)$ | 단위 에너지당 한 입자 상태의 수(이 단원에서는 계 전체, 스핀 포함) |
+| 페르미 에너지 $\varepsilon_\mathrm{F}$ | 절대 영도의 화학 퍼텐셜, 채워진 가장 높은 준위의 에너지 |
+| 페르미 온도 $T_\mathrm{F}$ | $\varepsilon_\mathrm{F}/k_\mathrm{B}$, 축퇴 여부의 온도 눈금 |
+| 축퇴 압력 | 파울리 원리 때문에 $T = 0$에서도 남는 페르미 기체의 압력 |
+| 조머펠트 전개 | 페르미–디랙 적분을 $k_\mathrm{B}T/\mu$의 짝수 거듭제곱으로 펼치는 방법 |
+| 조머펠트 계수 $\gamma$ | 전자 열용량 $C_V = \gamma T$의 계수, $g(\varepsilon_\mathrm{F})$에 비례 |
+| 열적 유효 질량 | $\gamma_\text{측정}/\gamma_\text{자유}$로 정의한 전자의 유효 질량 |
+| 파울리 상자성 | 페르미 면 근처 전자의 스핀이 장에 정렬하여 생기는 온도 무관 상자성 |
+| 찬드라세카르 한계 | 전자 축퇴 압력이 버틸 수 있는 최대 질량, $5.83/\mu_e^2\,M_\odot$ |
+| 중성자별 | 중성자 축퇴 압력과 핵력이 버티는 반지름 십여 km의 천체 |
+
+### 다음 단원으로
+
+이 단원은 한 준위의 깁스 합에서 두 양자 분포를 세우고, 페르미 쪽을 끝까지 밀어 금속 전자의 열용량과 자성, 축퇴 별의 구조를 계산했다. 보스–아인슈타인 분포는 유도와 고전 극한까지만 보았다. 다음 단원 「보스 기체와 복사」에서는 화학 퍼텐셜이 0인 보손인 광자와 포논에서 플랑크 분포, 슈테판–볼츠만 법칙, 디바이 모형을 얻고, 입자 수가 보존되는 보손에서 $\mu$가 바닥 준위에 닿을 때 일어나는 보스–아인슈타인 응축을 다룬다. 이 단원의 상태 밀도, $pV = U/(a+1)$, 그리고 $\bar n(1 + \bar n)$의 요동이 그곳에서 그대로 쓰인다. 금속 전자의 이야기는 「금속의 자유 전자 모형」이 전기 전도와 열전도로 이어 간다.
