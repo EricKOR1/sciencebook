@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" aria-labelledby="t-emag-2-relaxation-convergence d-emag-2-relaxation-convergence">
   <title id="t-emag-2-relaxation-convergence">그림 전자기학 2-10 이완법의 격자와 수렴</title>
-  <desc id="d-emag-2-relaxation-convergence">왼쪽: 간격 h 인 정사각 격자의 5점 격자식. 가운데 점 (i, j) 의 값은 이웃 네 점 (i±1, j), (i, j±1) 의 평균이다. 채운 사각형은 값이 고정된 경계 점, 빈 원은 안쪽 점. 오른쪽: N = 50 정사각형(위 벽 100 V, 나머지 0 V, 처음 안쪽 값 0)에서 반복 횟수에 따른 최대 오차(격자 방정식의 정확한 해와의 차, 로그 눈금)를 직접 계산한 것. 야코비는 4000번에 약 0.015 V, 가우스–자이델은 약 6×10⁻⁶ V, SOR(ω = 1.88)은 약 200번 만에 10⁻⁶ V 에 이른다.</desc>
+  <desc id="d-emag-2-relaxation-convergence">왼쪽: 간격 h 인 정사각 격자의 5점 격자식. 가운데 점 (i, j) 의 값은 이웃 네 점 (i±1, j), (i, j±1) 의 평균이다. 채운 사각형은 값이 고정된 경계 점, 빈 원은 안쪽 점. 오른쪽: N = 50 정사각형(위 벽 100 V, 나머지 0 V, 처음 안쪽 값 0)에서 반복 횟수에 따른 최대 오차(격자 방정식의 정확한 해와의 차, 로그 눈금)를 직접 계산한 것. 야코비는 4000번에 약 0.015 V, 가우스–자이델은 약 6×10⁻⁶ V, SOR(ω = 1.88)은 약 200번 만에 10⁻⁶ V(처음 오차의 약 10⁻⁸ 배)에 이른다.</desc>
   <style>
     .emag-2-relaxation-convergence-ax{fill:none;stroke:var(--fig-ink);stroke-width:1.3}
     .emag-2-relaxation-convergence-tk{fill:none;stroke:var(--fig-ink);stroke-width:1}

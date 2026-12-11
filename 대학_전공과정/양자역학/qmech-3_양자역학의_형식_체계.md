@@ -787,3 +787,221 @@ $$
 
 </details>
 
+### ⑨ 시간 전개 연산자
+
+#### 슈뢰딩거 방정식을 연산자로 풀기
+
+켓의 시간 변화는 $i\hbar\,\tfrac{d}{dt}\lvert\psi(t)\rangle=\hat H\lvert\psi(t)\rangle$ 이다. 방정식이 선형이므로 처음 켓을 나중 켓으로 보내는 선형 연산자 $\lvert\psi(t)\rangle=\hat U(t)\lvert\psi(0)\rangle$ 이 있다. 대입하면 $i\hbar\,d\hat U/dt=\hat H\hat U$, $\hat U(0)=\hat 1$ 이고, $\hat H$ 가 시간에 무관하면 해는
+
+$$
+\hat U(t)=e^{-i\hat Ht/\hbar}=\sum_ne^{-iE_nt/\hbar}\,\lvert n\rangle\langle n\rvert
+$$
+
+이다(둘째 꼴은 ③의 스펙트럼 분해, $\hat H\lvert n\rangle=E_n\lvert n\rangle$). 이것을 처음 켓에 작용시키면 양자역학 1 ⑧의 세 걸음(고유 상태 구하기 → 전개 → 위상 붙이기)이 한 줄이 된다: $\lvert\psi(t)\rangle=\sum_ne^{-iE_nt/\hbar}\lvert n\rangle\langle n\vert\psi(0)\rangle$.
+
+| 성질 | 식 | 물리적 뜻 |
+|---|---|---|
+| 유니터리 | $\hat U^\dagger\hat U=\hat 1$ ($\hat H$ 가 에르미트이므로) | 정규화·안쪽 곱(확률) 보존 |
+| 합성 | $\hat U(t_2)\hat U(t_1)=\hat U(t_1+t_2)$ | 시간 변화를 나눠서 해도 같다 |
+| 역 | $\hat U(t)^{-1}=\hat U(-t)=\hat U(t)^\dagger$ | 측정이 없으면 시간 변화는 되돌릴 수 있다 |
+| 생성원 | $\hat U(dt)=\hat 1-\tfrac{i}{\hbar}\hat H\,dt$ | 해밀토니안은 시간 병진의 생성원 |
+
+마지막 줄은 ⑤의 "운동량은 공간 병진의 생성원"($\hat T(a)=e^{-i\hat pa/\hbar}$)과 짝을 이룬다. 측정의 투영은 유니터리가 아니라서 되돌릴 수 없다. 이 두 종류의 변화가 어떻게 한 이론 안에 있는가가 측정 문제이다.
+
+$\hat H$ 가 시간에 따라 변하면(빛을 쬘 때) $\hat U$ 는 $e^{-i\int\hat Hdt/\hbar}$ 가 아니다. 서로 다른 시각의 $\hat H$ 가 교환하지 않기 때문이다. 이 경우는 「시간 의존 섭동 이론과 빛–물질 상호작용」에서 근사로 다룬다.
+
+#### 예제 13 — 세 상태 중첩의 진동수 성분
+
+무한 우물의 상태 $\lvert\psi(0)\rangle=\tfrac{1}{\sqrt3}(\lvert1\rangle+\lvert2\rangle+\lvert3\rangle)$ 에서 (1) $\hat U(t)$ 로 $\langle\hat x\rangle(t)=\sum_{m,n}c_m^*c_nx_{mn}e^{i(E_m-E_n)t/\hbar}$ 를 유도하고, (2) $\langle\hat x\rangle(t)$ 에 들어 있는 진동수와 진폭을 구하시오. ($E_n=n^2E_1$, 예제 2의 $x_{mn}$)
+
+**풀이**
+(1) $\langle\psi(t)\vert\hat x\vert\psi(t)\rangle=\langle\psi(0)\vert\hat U^\dagger\hat x\hat U\vert\psi(0)\rangle$ 에 $\hat U=\sum e^{-iE_nt/\hbar}\lvert n\rangle\langle n\rvert$ 와 그 수반을 넣으면 위 식이 된다.
+(2) $c_n=1/\sqrt3$. 대각 항은 $\tfrac13\cdot3\cdot\tfrac a2=\tfrac a2$. $x_{13}=0$ ($m+n$ 짝수)이므로 비대각 항은 (1,2)와 (2,3) 쌍뿐이고, 쌍마다 $2\cdot\tfrac13x_{mn}\cos\omega_{nm}t$ 이다.
+
+$$
+\langle\hat x\rangle(t)=\frac a2-0.120a\cos\frac{3E_1t}{\hbar}-0.130a\cos\frac{5E_1t}{\hbar}
+$$
+
+($\tfrac23\times0.180=0.120$, $\tfrac23\times0.1945=0.130$.)
+
+**의미** 기댓값에는 보어 진동수 $(E_m-E_n)/\hbar$ 만 나타나고, 그 진폭은 행렬 원소 $x_{mn}$ 이 정한다. $x_{13}=0$ 이라서 $8E_1/\hbar$ 성분은 없다. 원자가 내는 빛의 진동수와 세기(선택 규칙)가 정확히 이 구조를 따른다. 두 진동수의 비가 3 : 5로 정수이므로 $\langle\hat x\rangle$ 은 주기 $h/E_1$ 마다 되풀이된다.
+
+#### ✔ 바로 확인
+
+1. (O/X) 시간 전개 연산자는 에르미트 연산자이다.
+2. 정상 상태 $\lvert n\rangle$ 에 $\hat U(t)$ 를 작용시키면?
+3. 빈칸: $\hat H$ 가 에르미트이면 $\hat U(t)=e^{-i\hat Ht/\hbar}$ 는 (    ) 연산자이다.
+
+<details>
+<summary>정답</summary>
+
+1. X — 유니터리이다. 고유값이 $e^{-iE_nt/\hbar}$ 로 크기 1인 복소수이다.
+2. $e^{-iE_nt/\hbar}\lvert n\rangle$ — 전체 위상만 돌므로 물리적으로 같은 상태이다.
+3. 유니터리
+
+</details>
+
+### ⑩ 슈뢰딩거 묘사와 하이젠베르크 묘사
+
+#### 누가 움직이는가
+
+측정으로 확인되는 것은 기댓값과 확률뿐이다. 그런데
+
+$$
+\langle\psi(t)\vert\hat A\vert\psi(t)\rangle=\langle\psi(0)\vert\,\hat U^\dagger\hat A\hat U\,\vert\psi(0)\rangle
+$$
+
+이므로, 같은 숫자를 두 가지로 읽을 수 있다. **슈뢰딩거 묘사**에서는 상태 $\lvert\psi(t)\rangle=\hat U\lvert\psi(0)\rangle$ 이 움직이고 연산자는 고정된다. **하이젠베르크 묘사**에서는 상태가 $\lvert\psi(0)\rangle$ 에 고정되고 연산자가 움직인다.
+
+$$
+\hat A_H(t)=\hat U^\dagger(t)\,\hat A\,\hat U(t)
+$$
+
+화살표를 돌리느냐 좌표축을 거꾸로 돌리느냐의 차이와 같다. 고전역학에서 위치·운동량이 시간에 따라 움직이는 것과 닮은 쪽이 하이젠베르크 묘사이다.
+
+<!-- 그림 요청: 두 묘사의 비교. 왼쪽 그림(슈뢰딩거 묘사): 2차원 평면에 고정된 관측량의 고유 기저 축 {|a₁⟩, |a₂⟩}(검은색)과, 시간에 따라 각 ωt만큼 돌아가는 상태 화살표 |ψ(t)⟩(t = 0, t₁, t₂ 세 위치, 옅은 색에서 진한 색으로). 오른쪽 그림(하이젠베르크 묘사): 고정된 상태 화살표 |ψ(0)⟩와, 반대 방향으로 −ωt만큼 돌아가는 기저 축(세 시각). 두 그림 아래에 "상태와 축의 사잇각 → 같은 확률"이라고 적는다. -->
+
+#### 하이젠베르크 운동 방정식
+
+$\hat A_H(t)=\hat U^\dagger\hat A\hat U$ 를 미분하고 $d\hat U/dt=\hat H\hat U/i\hbar$, $d\hat U^\dagger/dt=-\hat U^\dagger\hat H/i\hbar$ 를 쓰면($\hat H$ 는 $\hat U$ 와 교환하므로 $\hat H_H=\hat H$)
+
+> [!IMPORTANT]
+> **하이젠베르크 운동 방정식**
+> $$
+> \frac{d\hat A_H}{dt}=\frac{1}{i\hbar}\big[\hat A_H,\hat H\big]+\left(\frac{\partial\hat A}{\partial t}\right)_H
+> $$
+
+양변의 기댓값을 고정된 $\lvert\psi(0)\rangle$ 에서 취하면 $d\langle\hat A\rangle/dt=\langle[\hat A,\hat H]\rangle/i\hbar+\langle\partial\hat A/\partial t\rangle$, 곧 양자역학 1 ⑤의 **일반화된 에렌페스트 정리**가 된다. 고전역학 9 '교환자와의 대응'에서 표로만 보았던 $df/dt=\{f,H\}+\partial f/\partial t$ 와 $\{\,,\}\to[\,,]/i\hbar$ 의 대응이 이제 **연산자 방정식**으로 성립한다. $[\hat A,\hat H]=0$ 이고 $\hat A$ 가 시간을 드러내지 않으면 $\hat A_H$ 자체가 일정하다(보존량). 또 교환 관계는 같은 시각끼리 보존된다: $[\hat x_H(t),\hat p_H(t)]=\hat U^\dagger[\hat x,\hat p]\hat U=i\hbar$.
+
+#### 예제 14 — 자유 입자의 하이젠베르크 연산자와 퍼짐
+
+자유 입자 $\hat H=\hat p^2/2m$ 에서 (1) $\hat x_H(t)$, $\hat p_H(t)$ 를 구하고, (2) $\sigma_x^2(t)$ 를 처음 상태의 양으로 쓰시오. (3) $[\hat x_H(t),\hat x_H(0)]$ 을 구하고, 그것이 말해 주는 불확정성 관계를 쓰시오.
+
+**풀이**
+(1) $d\hat p_H/dt=[\hat p_H,\hat H]/i\hbar=0$ 이므로 $\hat p_H=\hat p$. $d\hat x_H/dt=[\hat x_H,\hat p_H^2]/2mi\hbar=\hat p_H/m$ 이므로 $\hat x_H(t)=\hat x+\hat pt/m$. 고전 운동 $x=x_0+p_0t/m$ 과 같은 꼴의 **연산자** 식이다.
+(2) $\langle\hat x_H\rangle=\langle x\rangle+\langle p\rangle t/m$ 이고 $\langle\hat x_H^2\rangle=\langle x^2\rangle+\tfrac tm\langle\hat x\hat p+\hat p\hat x\rangle+\tfrac{t^2}{m^2}\langle p^2\rangle$ 이므로
+
+$$
+\sigma_x^2(t)=\sigma_x^2(0)+\frac{2t}{m}\,\mathrm{cov}_{xp}+\frac{\sigma_p^2t^2}{m^2}
+$$
+
+($\mathrm{cov}_{xp}=\tfrac12\langle\{\hat x,\hat p\}\rangle-\langle x\rangle\langle p\rangle$.) 양자역학 1 ⑩에서 파동 함수로 얻은 포물선 퍼짐이 세 줄로 나온다.
+(3) $[\hat x+\hat pt/m,\ \hat x]=\tfrac tm[\hat p,\hat x]=-\tfrac{i\hbar t}{m}$. 로버트슨 부등식으로 $\sigma_x(t)\,\sigma_x(0)\ge\dfrac{\hbar t}{2m}$.
+
+**의미** (3)은 퍼짐의 '이유'를 교환자로 보여 준다. 처음에 좁게 가둔 묶음일수록($\sigma_x(0)$ 작음) 나중 위치가 넓게 퍼질 수밖에 없다. 서로 다른 시각의 위치는 교환하지 않는 관측량이다.
+
+#### 예제 15 — 조화 진동자 속 가우스 묶음의 숨쉬기
+
+$\hat H=\tfrac{\hat p^2}{2m}+\tfrac12m\omega^2\hat x^2$ 에서 (1) 하이젠베르크 방정식을 풀어 $\hat x_H(t)$ 를 구하시오. (2) 처음 상태가 $\langle x\rangle=\langle p\rangle=0$, $\mathrm{cov}_{xp}=0$, $\sigma_x(0)=x_0/2$ 인 최소 불확정 가우스 묶음일 때 $\sigma_x(t)$ 를 구하시오($x_0=\sqrt{\hbar/m\omega}$).
+
+**풀이**
+(1) $d\hat x_H/dt=\hat p_H/m$, $d\hat p_H/dt=-m\omega^2\hat x_H$. 고전 진동자와 같은 연립 방정식이므로 $\hat x_H(t)=\hat x\cos\omega t+\dfrac{\hat p}{m\omega}\sin\omega t$.
+(2) $\sigma_x^2(t)=\sigma_x^2\cos^2\omega t+\dfrac{\sigma_p^2}{m^2\omega^2}\sin^2\omega t$ (공분산 항은 0). 최소 불확정 상태이므로 $\sigma_p=\hbar/2\sigma_x=\hbar/x_0$, $\sigma_p/m\omega=x_0$. 따라서 $\sigma_x^2(t)=\tfrac{x_0^2}{4}\cos^2\omega t+x_0^2\sin^2\omega t$, $\sigma_x$ 는 $x_0/2$ 와 $x_0$ 사이를 진동수 $2\omega$ 로 오간다.
+
+**의미** 묶음의 중심은 에렌페스트 정리대로 고전 진동을 하지만(여기서는 원점에 머문다), 폭은 '숨을 쉰다'. $\sigma_x=x_0/\sqrt2$ 로 시작하면 $\sigma_x^2(t)$ 가 상수가 되어 숨쉬기가 멈춘다. 그 상태가 바닥 상태이며, 그것을 옮겨 놓은 결맞는 상태와 이 단원의 숨 쉬는 묶음(쥐어짠 상태)은 「조화 진동자와 연산자 방법」에서 사다리 연산자로 다시 만난다.
+
+#### ✔ 바로 확인
+
+1. (O/X) 하이젠베르크 묘사에서는 상태 켓이 시간에 따라 변하지 않는다.
+2. $[\hat A,\hat H]=0$ 이고 $\partial\hat A/\partial t=0$ 이면 $\hat A_H(t)$ 는?
+3. 균일한 힘 $F$ 를 받는 입자($\hat H=\hat p^2/2m-F\hat x$)의 $d\hat p_H/dt$ 는?
+
+<details>
+<summary>정답</summary>
+
+1. O — 연산자가 $\hat U^\dagger\hat A\hat U$ 로 움직인다.
+2. $\hat A$ 와 같다(일정) — $\hat U$ 와 교환하므로.
+3. $F$ — $[\hat p,-F\hat x]/i\hbar=F$.
+
+</details>
+
+### ⑪ 2준위계의 행렬 역학 — 암모니아, 결합된 두 우물, 중성미자
+
+#### 일반적인 2준위계
+
+두 상태만 중요한 계는 놀랄 만큼 많다. 이중 우물의 왼쪽·오른쪽, 두 분자 배치, 두 종류의 중성미자, 광자의 두 편광. 기저 $\{\lvert1\rangle,\lvert2\rangle\}$ 를 '처음에 생각한' 상태(왼쪽·오른쪽 우물처럼 우리가 준비하거나 검출하는 상태)로 잡으면 해밀토니안은 2×2 에르미트 행렬이다. 비대각 원소를 실수로 고를 수 있는 흔한 경우를 쓰자.
+
+$$
+\hat H\doteq\begin{pmatrix}E_1&-A\\-A&E_2\end{pmatrix}
+=\bar E\,\hat 1-\delta\,\hat\tau_z-A\,\hat\tau_x
+$$
+
+($\doteq$ 는 '이 기저에서의 행렬'이라는 뜻, $\bar E=\tfrac12(E_1+E_2)$, $\delta=\tfrac12(E_2-E_1)$, $\hat\tau$ 는 예제 10의 행렬.) 디딤돌 2에서 고유값은 $E_\mp=\bar E\mp\sqrt{\delta^2+A^2}$, 갈라짐은 $\Delta E=E_+-E_-=2\sqrt{\delta^2+A^2}$, 고유 켓은
+
+$$
+\begin{aligned}
+\lvert-\rangle&=\cos\theta\,\lvert1\rangle+\sin\theta\,\lvert2\rangle\\
+\lvert+\rangle&=-\sin\theta\,\lvert1\rangle+\cos\theta\,\lvert2\rangle
+\end{aligned}
+\qquad\tan2\theta=\frac{A}{\delta}
+$$
+
+이다.
+
+#### 오가는 확률
+
+$t=0$ 에 $\lvert1\rangle$ 을 준비하자. 고유 기저로 전개하면 $\lvert1\rangle=\cos\theta\lvert-\rangle-\sin\theta\lvert+\rangle$ 이고, ⑨에 따라 각 성분에 위상을 붙인다.
+
+$$
+\lvert\psi(t)\rangle=\cos\theta\,e^{-iE_-t/\hbar}\lvert-\rangle-\sin\theta\,e^{-iE_+t/\hbar}\lvert+\rangle
+$$
+
+$\lvert2\rangle$ 에서 발견될 진폭은 $\langle2\vert-\rangle=\sin\theta$, $\langle2\vert+\rangle=\cos\theta$ 를 써서 $\sin\theta\cos\theta\big(e^{-iE_-t/\hbar}-e^{-iE_+t/\hbar}\big)$ 이고, 크기 제곱을 정리하면
+
+> [!IMPORTANT]
+> **2준위계의 진동 공식**
+> $$
+> P_{1\to2}(t)=\sin^22\theta\;\sin^2\!\left(\frac{\Delta E\,t}{2\hbar}\right),
+> \qquad
+> \sin^22\theta=\frac{A^2}{\delta^2+A^2}
+> $$
+
+이다($\lvert e^{-i\alpha}-e^{-i\beta}\rvert^2=4\sin^2\tfrac{\alpha-\beta}{2}$). 진폭은 섞임의 정도가, 진동수는 고유 에너지의 갈라짐이 정한다. 두 기저 상태의 에너지가 같으면($\delta=0$) 확률이 0과 1 사이를 완전히 오가고, 많이 다르면($\lvert\delta\rvert\gg A$) 조금만 새어 나갔다 돌아온다. 이것은 외부에서 흔들어 주지 않아도 생기는 진동이다(바깥 진동장에 의한 2준위 진동은 「스핀과 각운동량의 덧셈」과 「시간 의존 섭동 이론과 빛–물질 상호작용」에서 다룬다).
+
+<!-- 그림 요청: 회피 교차. 가로축 δ/A(−4~4), 세로축 (E − Ē)/A(−4.5~4.5). 대각 원소 E₁ − Ē = −δ, E₂ − Ē = +δ를 서로 교차하는 두 점선 직선으로, 고유값 ±√(δ² + A²)을 두 실선 쌍곡선으로 그린다. δ = 0에서 간격 2A를 양쪽 화살표로 표시. 아래 칸에 같은 가로축으로 sin²2θ = 1/(1 + (δ/A)²)(최댓값 1, δ = ±A에서 0.5)을 그린다. -->
+
+#### 예제 16 — 암모니아 분자의 뒤집힘
+
+암모니아 $\mathrm{NH_3}$ 의 질소 원자는 수소 세 개가 이루는 평면의 위(배치 $\lvert1\rangle$) 또는 아래(배치 $\lvert2\rangle$)에 있을 수 있다. 「1차원 퍼텐셜 문제」의 이중 우물처럼 두 배치는 에너지가 같고($\delta=0$), 장벽을 뚫는 터널링이 비대각 원소 $-A$ 를 준다. 관측된 뒤집힘 전이 진동수는 약 $f=23.9\ \mathrm{GHz}$ (파장 약 1.26 cm)이다. (1) 갈라짐 $\Delta E$ 와 $A$ 를 eV로 구하시오. (2) 질소가 위에 있는 상태로 준비하면 처음으로 완전히 아래로 가는 데 걸리는 시간은? (3) 세기 $\mathcal{E}$ 인 전기장을 걸면 쌍극자 에너지가 대각 원소를 $\pm\mu\mathcal{E}$ 만큼 바꾼다($\delta=\mu\mathcal{E}$, 여기서 $\mathcal{E}$ 는 전기장의 크기). 쌍극자 모멘트 $\mu=1.47\ \mathrm{D}=4.90\times10^{-30}\ \mathrm{C\cdot m}$ 로 어림해 $\mu\mathcal{E}=A$ 가 되는 전기장을 구하시오.
+
+**풀이**
+(1) $\Delta E=hf=6.626\times10^{-34}\times2.387\times10^{10}=1.58\times10^{-23}\ \mathrm{J}=9.87\times10^{-5}\ \mathrm{eV}$, $A=\Delta E/2=4.94\times10^{-5}\ \mathrm{eV}$.
+(2) $\theta=45°$ 이므로 $P_{1\to2}=\sin^2(\Delta E\,t/2\hbar)=\sin^2(\pi ft)$. 처음으로 1이 되는 때는 $t=1/2f=2.09\times10^{-11}\ \mathrm{s}\approx21\ \mathrm{ps}$.
+(3) $\mathcal{E}=A/\mu=7.91\times10^{-24}/4.90\times10^{-30}=1.6\times10^6\ \mathrm{V/m}$ (16 kV/cm).
+
+**의미** 에너지 고유 상태 $\lvert\mp\rangle=\tfrac{1}{\sqrt2}(\lvert1\rangle\pm\lvert2\rangle)$ 은 질소가 위와 아래에 **동시에** 걸쳐 있는 상태로, 쌍극자 모멘트의 기댓값이 0이다. 약한 전기장($\mu\mathcal{E}\ll A$)에서 준위는 $E_\mp\approx\bar E\mp(A+\mu^2\mathcal{E}^2/2A)$ 로 장의 **제곱**에 비례해 움직이고, 강한 장($\mu\mathcal{E}\gg A$)에서는 $\pm\mu\mathcal{E}$ 로 **1차** 슈타르크 효과가 된다. 두 준위가 장의 기울기에서 반대 방향의 힘을 받으므로 분자 빔을 위·아래 상태로 가를 수 있고, 이것이 STEP 6의 암모니아 메이저의 출발점이다. (실제 분자에서는 회전 상태에 따라 유효 쌍극자가 이보다 작으므로 (3)은 크기의 어림이다.)
+
+<!-- 그림 요청: 암모니아의 두 배치와 준위. 왼쪽: NH₃ 삼각뿔 구조 두 개 — 질소(파란 공)가 세 수소(흰 공)의 평면 위에 있는 |1⟩과 아래에 있는 |2⟩. 가운데: 가로축 '질소의 평면에서의 높이 z(약 −0.4~0.4 Å)', 세로축 퍼텐셜 에너지의 대칭 이중 우물(두 바닥 z ≈ ±0.38 Å, 가운데 장벽 약 0.25 eV — 정성적). 오른쪽: 준위 도식 — 갈라지기 전 E₀ 한 줄, 갈라진 뒤 E₋ = E₀ − A(대칭 조합 (|1⟩ + |2⟩)/√2)와 E₊ = E₀ + A(반대칭 조합), 간격 ΔE = 9.87 × 10⁻⁵ eV ↔ 23.9 GHz를 화살표로. -->
+
+#### 예제 17 — 중성미자 진동
+
+두 종류(맛깔)의 중성미자 $\lvert\nu_\alpha\rangle$, $\lvert\nu_\beta\rangle$ 은 약한 상호작용에서 만들어지고 검출되는 상태이지만, 질량이 정해진 상태(해밀토니안의 고유 켓) $\lvert\nu_1\rangle$, $\lvert\nu_2\rangle$ (질량 $m_1$, $m_2$)과는 섞임각 $\theta$ 만큼 돌아가 있다: $\lvert\nu_\alpha\rangle=\cos\theta\lvert\nu_1\rangle+\sin\theta\lvert\nu_2\rangle$. 운동량 $p$ 가 같고 $pc\gg m_ic^2$ 이면 $E_i=\sqrt{p^2c^2+m_i^2c^4}\approx pc+\dfrac{m_i^2c^4}{2pc}$ 이다. (1) 거리 $L$ 을 날아간 뒤 $\nu_\beta$ 로 검출될 확률을 유도하시오. (2) 실용 단위로 $P=\sin^22\theta\,\sin^2\!\big(1.27\,\Delta m^2[\mathrm{eV^2}]\,L[\mathrm{km}]/E[\mathrm{GeV}]\big)$ 임을 보이시오($\hbar c=1.973\times10^{-7}\ \mathrm{eV\cdot m}$). (3) 대기 중성미자에서 $\Delta m^2c^4\approx2.5\times10^{-3}\ \mathrm{eV^2}$, $\sin^22\theta\approx1$ 이다. $E=1\ \mathrm{GeV}$ 인 뮤온 중성미자가 처음으로 최대로 바뀌는 거리와, 머리 위 대기에서 온 경우($L\approx15\ \mathrm{km}$)의 확률을 구하시오.
+
+**풀이**
+(1) 위의 진동 공식에서 $\Delta E=E_2-E_1=\dfrac{\Delta m^2c^4}{2pc}\approx\dfrac{\Delta m^2c^4}{2E}$, $t=L/c$ 이므로 $P_{\alpha\to\beta}=\sin^22\theta\,\sin^2\!\left(\dfrac{\Delta m^2c^4L}{4\hbar cE}\right)$.
+(2) $\dfrac{\Delta m^2c^4L}{4\hbar cE}=\dfrac{(\Delta m^2\ \mathrm{eV^2})(L\times10^3\ \mathrm{m})}{4(1.973\times10^{-7}\ \mathrm{eV\cdot m})(E\times10^9\ \mathrm{eV})}=1.267\,\dfrac{\Delta m^2L}{E}$.
+(3) 첫 최대는 $1.267\times2.5\times10^{-3}\times L/1=\pi/2$ 에서 $L=496\ \mathrm{km}$. $L=15\ \mathrm{km}$ 이면 위상 $0.0475$, $P=\sin^2(0.0475)=2.3\times10^{-3}$.
+
+**의미** 머리 위에서 온 뮤온 중성미자는 거의 그대로 도착하지만, 지구 반대편에서 지구를 뚫고 온 것($L\approx1.27\times10^4\ \mathrm{km}$, 위상 약 40 rad)은 여러 번 진동해 에너지 분포에 대해 평균하면 약 절반이 사라진 것처럼 보인다. 1998년 슈퍼가미오칸데 실험이 바로 이 위·아래 비대칭을 보고, 중성미자에 **질량이 있다**는 것($\Delta m^2\ne0$)을 보였다. 진동이 일어나려면 질량 차와 섞임(만들어지는 기저와 에너지 기저가 다름)이 둘 다 있어야 한다. 실제로는 세 가지 맛깔이 있어 3×3 섞임 행렬을 쓴다.
+
+<!-- 그림 요청: 중성미자 진동 확률. 가로축 L/E(km/GeV, 0~2000), 세로축 P(ν_μ → ν_τ)(0~1). 곡선 P = sin²(1.267 × 2.5×10⁻³ × L/E)(sin²2θ = 1). 첫 최대 L/E = 496에 점선과 이름표, 오른쪽 위 구간에 "에너지 퍼짐으로 평균하면 1/2"이라는 수평 점선. 위쪽 가로축에 E = 1 GeV일 때의 예: '머리 위 L ≈ 15 km', '지구 지름 L ≈ 12 700 km'(그래프 밖이면 화살표로). -->
+
+<!-- 시뮬레이션 요청: 2준위계의 시간 변화와 회피 교차. 슬라이더: 반차이 δ(−3A~3A), 결합 A(0~2, 임의 에너지 단위), 시간 배속. 왼쪽 위 그래프: 고유값 E± = ±√(δ² + A²)을 δ의 함수로 그린 회피 교차 곡선 위에 현재 δ를 점으로 표시. 왼쪽 아래: 시간에 따른 P₁(t)와 P₂(t) = sin²2θ·sin²(ΔE t/2ħ) 곡선이 실시간으로 그려진다. 오른쪽: 두 우물(또는 암모니아의 위·아래 배치) 그림에서 각 쪽의 확률을 원의 크기로 보이고, '측정' 버튼을 누르면 왼쪽/오른쪽 중 하나로 무너졌다가 다시 진동을 시작하게 한다. 프리셋: '암모니아(δ = 0)', '전기장 속 암모니아(δ = A)', '중성미자(가로축을 L/E로 바꾸어 표시)'. -->
+
+#### ✔ 바로 확인
+
+1. (O/X) 2준위계에서 두 기저 상태의 에너지가 같으면 확률이 0과 1 사이를 완전히 오간다.
+2. $\delta=A$ 일 때 $P_{1\to2}$ 의 최댓값은?
+3. 중성미자의 질량이 모두 같다면 맛깔 진동이 일어나는가?
+
+<details>
+<summary>정답</summary>
+
+1. O — $\delta=0$ 이면 $\sin^22\theta=1$.
+2. $\tfrac12$ — $A^2/(A^2+A^2)$.
+3. 아니다 — $\Delta E=0$ 이라 위상 차가 생기지 않는다.
+
+</details>
+
+---
+

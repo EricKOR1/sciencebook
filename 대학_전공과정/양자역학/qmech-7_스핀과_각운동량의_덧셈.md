@@ -90,7 +90,7 @@ flowchart LR
 <details>
 <summary>정답 및 해설</summary>
 
-**Q1.** $\hbar\sqrt{\tfrac34-(-\tfrac12)(\tfrac12)}=\hbar$ 이므로 $\hat J_+\lvert\tfrac12,-\tfrac12\rangle=\hbar\lvert\tfrac12,\tfrac12\rangle$. 꼭대기에서는 $\tfrac34-\tfrac12\cdot\tfrac32=0$ 이므로 $\hat J_+\lvert\tfrac12,\tfrac12\rangle=0$. ③에서 이것으로 $\hat S_x$, $\hat S_y$ 행렬을 만든다.
+**Q1.** $\hbar\sqrt{\tfrac34-(-\tfrac12)(\tfrac12)}=\hbar$ 이므로 $\hat J_+\lvert\tfrac12,-\tfrac12\rangle=\hbar\lvert\tfrac12,\tfrac12\rangle$. 꼭대기에서는 $\tfrac34-\tfrac12\cdot\tfrac32=0$ 이므로 $\hat J_+\lvert\tfrac12,\tfrac12\rangle=0$. ②에서 이것으로 $\hat S_x$, $\hat S_y$ 행렬을 만든다.
 
 **Q2.** 고유값 $\pm1$, 고유벡터 $(1,1)/\sqrt2$ 와 $(1,-1)/\sqrt2$. ②에서 이것이 $\hat S_x$ 의 고유 상태가 된다.
 
@@ -160,7 +160,7 @@ $$
 
 $j=1$ 에서 $\langle1,1\vert\hat J_x\vert1,0\rangle$ 을 구하시오.
 
-**풀이** $\hat J_x=\tfrac12(\hat J_++\hat J_-)$ 이고 $\hat J_+\lvert1,0\rangle=\sqrt2\hbar\lvert1,1\rangle$, $\hat J_-\lvert1,0\rangle=\sqrt2\hbar\lvert1,-1\rangle$ 이므로 $\langle1,1\vert\hat J_x\vert1,0\rangle=\hbar/\sqrt2$. 「각운동량」의 $j=1$ 행렬에서 본 값과 같다. ③에서 같은 방법을 $j=\tfrac12$ 에 쓴다.
+**풀이** $\hat J_x=\tfrac12(\hat J_++\hat J_-)$ 이고 $\hat J_+\lvert1,0\rangle=\sqrt2\hbar\lvert1,1\rangle$, $\hat J_-\lvert1,0\rangle=\sqrt2\hbar\lvert1,-1\rangle$ 이므로 $\langle1,1\vert\hat J_x\vert1,0\rangle=\hbar/\sqrt2$. 「각운동량」의 $j=1$ 행렬에서 본 값과 같다. ②에서 같은 방법을 $j=\tfrac12$ 에 쓴다.
 
 ---
 

@@ -485,3 +485,239 @@ $\lvert\psi\rangle=\tfrac{1}{\sqrt2}\left(\lvert1,1\rangle+\lvert1,0\rangle\righ
 
 </details>
 
+### ④ 구면 좌표의 각운동량 연산자와 구면 조화 함수
+
+#### 연산자를 구면 좌표로 옮기기
+
+디딤돌 3에서 $\hat L_z=-i\hbar\,\partial_\phi$ 를 얻었다. 같은 방법으로 $\partial_\theta=r\cos\theta\cos\phi\,\partial_x+r\cos\theta\sin\phi\,\partial_y-r\sin\theta\,\partial_z$ 와 $\partial_\phi=-y\partial_x+x\partial_y$ 를 조합하면, $\sin\phi\,\partial_\theta+\cot\theta\cos\phi\,\partial_\phi$ 에서 $\partial_x$ 의 계수는 $r\cos\theta\sin\phi\cos\phi-r\cos\theta\cos\phi\sin\phi=0$, $\partial_y$ 의 계수는 $r\cos\theta(\sin^2\phi+\cos^2\phi)=z$, $\partial_z$ 의 계수는 $-y$ 가 된다. 곧 $z\partial_y-y\partial_z$ 이고, $\hat L_x=-i\hbar(y\partial_z-z\partial_y)$ 이므로
+
+$$
+\begin{aligned}
+\hat L_x&=i\hbar\left(\sin\phi\,\frac{\partial}{\partial\theta}+\cot\theta\cos\phi\,\frac{\partial}{\partial\phi}\right)\\
+\hat L_y&=i\hbar\left(-\cos\phi\,\frac{\partial}{\partial\theta}+\cot\theta\sin\phi\,\frac{\partial}{\partial\phi}\right)
+\end{aligned}
+$$
+
+이다. 지름 $r$ 에 대한 미분이 없다. 각운동량은 방향만 바꾸는 연산자이기 때문이다. 사다리 연산자로 묶으면 $\sin\phi\mp i\cos\phi=\mp ie^{\pm i\phi}$ 이므로 깔끔해진다.
+
+$$
+\hat L_\pm=\pm\hbar\,e^{\pm i\phi}\left(\frac{\partial}{\partial\theta}\pm i\cot\theta\,\frac{\partial}{\partial\phi}\right)
+$$
+
+$\hat L^2=\hat L_-\hat L_++\hat L_z^2+\hbar\hat L_z$ 에 넣는다. 직접 전개하면 $\hat L_-\hat L_+=-\hbar^2\left(\partial_\theta^2+\cot\theta\,\partial_\theta+\cot^2\theta\,\partial_\phi^2-i\partial_\phi\right)$ 이고, $\hat L_z^2+\hbar\hat L_z=-\hbar^2(\partial_\phi^2+i\partial_\phi)$ 를 더하면 $-i\partial_\phi$ 항이 지워지고 $\cot^2\theta+1=1/\sin^2\theta$ 가 되어
+
+$$
+\hat L^2=-\hbar^2\left[\frac{1}{\sin\theta}\frac{\partial}{\partial\theta}\left(\sin\theta\frac{\partial}{\partial\theta}\right)+\frac{1}{\sin^2\theta}\frac{\partial^2}{\partial\phi^2}\right]
+$$
+
+물리화학 8에서 강체 회전자의 해밀토니안으로 만났던 각 연산자 $\Lambda^2$ 에 $-\hbar^2$ 을 곱한 것이다. 그래서 구면 좌표의 라플라시안은
+
+$$
+\nabla^2=\frac{1}{r^2}\frac{\partial}{\partial r}\left(r^2\frac{\partial}{\partial r}\right)-\frac{\hat L^2}{\hbar^2r^2}
+$$
+
+로 쓸 수 있다. 중심력 $V(r)$ 의 슈뢰딩거 방정식에서 각 부분은 $\hat L^2$ 의 고유값 문제 그 자체이고, 지름 부분에는 $\hat L^2$ 대신 고유값 $l(l+1)\hbar^2$ 이 들어간다. 다음 단원 「3차원 문제와 수소 원자」가 이 분리에서 출발해 지름 방정식을 푼다.
+
+#### 사다리로 구면 조화 함수 만들기
+
+이제 미분방정식을 풀지 않고 $Y_l^m$ 을 만든다. 꼭대기 상태는 $\hat L_+Y_l^l=0$, $\hat L_zY_l^l=l\hbar Y_l^l$ 을 만족한다. 둘째 조건에서 $Y_l^l=\Theta(\theta)e^{il\phi}$, 첫째 조건에 넣으면 1계 미분방정식
+
+$$
+\frac{d\Theta}{d\theta}-l\cot\theta\,\Theta=0\ \Rightarrow\ \Theta\propto\sin^l\theta
+$$
+
+을 얻는다. 2계 연관 르장드르 방정식 대신 **1계** 방정식 하나이다. 정규화 적분 $2\pi\int_0^\pi\sin^{2l+1}\theta\,d\theta=2\pi\cdot2^{2l+1}(l!)^2/(2l+1)!$ 과 콘던–쇼틀리 위상 $(-1)^l$ 을 붙이면
+
+$$
+Y_l^l(\theta,\phi)=\frac{(-1)^l}{2^l\,l!}\sqrt{\frac{(2l+1)!}{4\pi}}\;\sin^l\theta\;e^{il\phi}
+$$
+
+이다. 나머지는 ③의 사다리 계수로 내려가며 얻는다.
+
+$$
+Y_l^{m-1}=\frac{\hat L_-Y_l^m}{\hbar\sqrt{(l+m)(l-m+1)}}
+$$
+
+이렇게 만든 함수는 물리화학 8과 수학 도구 8의 표($l\le2$)와 부호까지 정확히 같다(검산 스크립트로 $l\le3$ 의 모든 $m$ 을 확인했다). 수학 도구 8에서 "콘던–쇼틀리 위상 규약"이라고만 했던 $\mp$ 부호의 정체가 이것이다. **사다리 계수를 양수로 고르고 $Y_l^0$ 이 북극에서 양수가 되도록** 정한 규약이다.
+
+<!-- 그림 요청: l = 2 구면 조화 함수를 사다리로 만드는 흐름도. 가로로 다섯 칸: Y₂², Y₂¹, Y₂⁰, Y₂⁻¹, Y₂⁻². 각 칸에 |Y₂ᵐ| 의 극좌표 3D 모양(z 축 위로, Y₂^±2 는 xy 평면에 펼쳐진 도넛, Y₂^±1 은 위아래 두 고리, Y₂⁰ 은 z 축 방향 두 엽과 가운데 고리)을 작게 그리고, 칸 아래에 식: Y₂² = (1/4)√(15/2π) sin²θ e^{2iφ}, Y₂¹ = −√(15/8π) sinθ cosθ e^{iφ}, Y₂⁰ = √(5/16π)(3cos²θ − 1). 칸 사이에 오른쪽 화살표 "L₋/(2ħ)", "L₋/(√6 ħ)", "L₋/(√6 ħ)", "L₋/(2ħ)". 맨 왼쪽 위에 "출발: L₊Y₂² = 0 → sin²θ" 라고 쓴다. -->
+
+#### 예제 7 — $Y_2^2$ 에서 $Y_2^1$ 내려오기
+
+$Y_2^2=\tfrac14\sqrt{15/2\pi}\,\sin^2\theta\,e^{2i\phi}$ 에 $\hat L_-$ 를 작용시켜 $Y_2^1$ 을 구하시오.
+
+**풀이** $\hat L_-=\hbar e^{-i\phi}(-\partial_\theta+i\cot\theta\,\partial_\phi)$ 이다. $-\partial_\theta\sin^2\theta=-2\sin\theta\cos\theta$, $i\cot\theta\,\partial_\phi$ 는 $i\cdot2i\cot\theta\sin^2\theta=-2\sin\theta\cos\theta$. 합은 $-4\sin\theta\cos\theta$, 위상은 $e^{-i\phi}e^{2i\phi}=e^{i\phi}$. 따라서 $\hat L_-Y_2^2=\tfrac14\sqrt{15/2\pi}\,\hbar(-4\sin\theta\cos\theta)e^{i\phi}$. 사다리 계수 $\hbar\sqrt{(2+2)(2-2+1)}=2\hbar$ 로 나누면
+
+$$
+Y_2^1=-\frac12\sqrt{\frac{15}{2\pi}}\sin\theta\cos\theta\,e^{i\phi}=-\sqrt{\frac{15}{8\pi}}\sin\theta\cos\theta\,e^{i\phi}
+$$
+
+**의미** 표의 값과 같다. 앞의 음의 부호는 정규화로는 정해지지 않는다. 사다리를 따라 내려온다는 규칙이 정한 것이다. 화학의 실수 오비탈 $\mathrm d_{xz}\propto\sin\theta\cos\theta\cos\phi$ 를 $Y_2^{\pm1}$ 로 쓸 때 부호가 $(Y_2^{-1}-Y_2^1)/\sqrt2$ 처럼 붙는 까닭이다.
+
+#### 반정수 $l$ 은 왜 없는가
+
+$j=\tfrac12$ 를 궤도 각운동량으로 만들어 보자. 꼭대기 조건에서 $Y_{1/2}^{1/2}\propto\sin^{1/2}\theta\,e^{i\phi/2}$ 이다. 이것은 이미 문제가 있다. $\phi$ 를 $2\pi$ 늘리면 $e^{i\pi}=-1$ 이 곱해져 **같은 점에서 값이 두 개**가 된다. 그래도 계속 가 보자. $\hat L_-$ 를 한 번 작용시키면
+
+$$
+\hat L_-\left(\sin^{1/2}\theta\,e^{i\phi/2}\right)=-\hbar\,\frac{\cos\theta}{\sin^{1/2}\theta}\,e^{-i\phi/2}
+$$
+
+로 $m=-\tfrac12$ 상태가 나온다. 대수에 따르면 이것이 바닥이므로 $\hat L_-$ 를 한 번 더 작용시키면 0이어야 한다. 그런데 계산하면
+
+$$
+\hat L_-\left(\frac{\cos\theta}{\sin^{1/2}\theta}e^{-i\phi/2}\right)=\hbar\,\frac{e^{-3i\phi/2}}{\sin^{3/2}\theta}\ne0
+$$
+
+이다. 사다리가 멈추지 않고, 그 결과는 양 극에서 무한대로 발산한다. 미분 연산자로서의 $\hat L_\pm$ 는 **한 값이고 매끄러운 함수** 위에서만 대수가 요구하는 대로 행동하며, 그런 함수 공간에는 반정수 사다리가 들어갈 자리가 없다. 정리하면
+
+| 조건 | 결과 |
+|---|---|
+| 교환 관계 $[\hat J_i,\hat J_j]=i\hbar\epsilon_{ijk}\hat J_k$ 만 | $j=0,\tfrac12,1,\tfrac32,\dots$ |
+| 여기에 $\hat{\mathbf J}=\hat{\mathbf r}\times\hat{\mathbf p}$, 파동 함수가 공간의 한 값 함수 | $l=0,1,2,\dots$ 만 |
+| 공간 좌표에 의존하지 않는 내부 자유도 | 반정수가 실현될 수 있다 → 스핀 (「스핀과 각운동량의 덧셈」) |
+
+#### 홀짝성
+
+공간 반전 $\mathbf r\to-\mathbf r$ 은 구면 좌표에서 $\theta\to\pi-\theta$, $\phi\to\phi+\pi$ 이다. $Y_l^l\propto\sin^l\theta\,e^{il\phi}$ 에서 $\sin(\pi-\theta)=\sin\theta$ 이고 $e^{il\pi}=(-1)^l$ 이다. 한편 $\hat{\mathbf L}=\hat{\mathbf r}\times\hat{\mathbf p}$ 는 반전에서 $\hat{\mathbf r}$, $\hat{\mathbf p}$ 가 모두 부호를 바꾸므로 그대로이다. 그래서 $\hat L_-$ 로 내려가도 홀짝성이 바뀌지 않는다.
+
+$$
+Y_l^m(\pi-\theta,\phi+\pi)=(-1)^l\,Y_l^m(\theta,\phi)
+$$
+
+s, d 오비탈은 짝, p, f 오비탈은 홀이다. 이 홀짝성이 전기 쌍극자 전이에서 $\Delta l$ 이 홀수여야 한다는 선택 규칙(「시간 의존 섭동 이론과 빛–물질 상호작용」)과, ⑦의 동핵 이원자 분자에서 두 핵을 맞바꿀 때의 부호를 정한다.
+
+#### 예제 8 — 실수 조합 상태에서 무엇이 측정되는가
+
+입자의 각 부분 파동 함수가 $\psi\propto(x+2iy)/r$ 이다. $x/r=\sqrt{2\pi/3}\,(Y_1^{-1}-Y_1^1)$, $y/r=i\sqrt{2\pi/3}\,(Y_1^{-1}+Y_1^1)$ 을 써서 (1) $L^2$ 측정의 결과, (2) $L_z$ 측정의 결과와 확률, (3) $\langle L_z\rangle$ 를 구하시오.
+
+**풀이** $x+2iy\propto(Y_1^{-1}-Y_1^1)+2i\cdot i(Y_1^{-1}+Y_1^1)=-Y_1^{-1}-3Y_1^1$.
+(1) $l=1$ 성분만 있으므로 확실히 $2\hbar^2$.
+(2) 계수 제곱 $9:1$ 이므로 $L_z=+\hbar$ 의 확률 $9/10$, $-\hbar$ 의 확률 $1/10$, $0$ 은 나오지 않는다.
+(3) $\langle L_z\rangle=\hbar(0.9-0.1)=0.8\hbar$.
+
+**의미** $x+2iy$ 는 $x$ 방향 진폭 1, $y$ 방향 진폭 2이고 위상이 $90°$ 어긋난 '타원 회전'이다. 고전적으로 $xy$ 평면에서 시계 반대 방향으로 도는 운동에 대응하므로 $\langle L_z\rangle>0$ 이다. 원형 $x+iy$ 이면 $+\hbar$ 만, 직선형 $x$ 이면 $\pm\hbar$ 가 반반이다. 같은 계산을 $(x+y+2z)/r$ 에 하면 $m=1,0,-1$ 의 확률이 $1/6,\,2/3,\,1/6$ 이다(문제 2).
+
+#### ✔ 바로 확인
+
+1. $\hat L_+$ 를 구면 좌표로 쓰시오.
+2. (O/X) $\hat L^2$ 의 구면 좌표 표현에는 $r$ 에 대한 미분이 들어 있다.
+3. $Y_3^m$ 의 홀짝성은?
+4. 빈칸: $\hat L_+Y_l^l=0$ 에서 $\theta$ 부분은 (    ) 에 비례한다.
+
+<details>
+<summary>정답</summary>
+
+1. $\hbar e^{i\phi}(\partial_\theta+i\cot\theta\,\partial_\phi)$
+2. X — 각운동량 연산자는 방향만 다룬다.
+3. 홀 — $(-1)^3=-1$.
+4. $\sin^l\theta$
+
+</details>
+
+### ⑤ 각운동량과 회전 — 생성원
+
+#### 평행 이동에서 회전으로
+
+함수를 $a$ 만큼 옮긴 것은 $\psi(x-a)$ 이다. 테일러 급수로 쓰면
+
+$$
+\psi(x-a)=\sum_n\frac{(-a)^n}{n!}\frac{d^n\psi}{dx^n}=e^{-a\,d/dx}\psi=e^{-ia\hat p/\hbar}\psi(x)
+$$
+
+이다. 운동량은 평행 이동을 만드는 연산자, 곧 **평행 이동의 생성원(generator)** 이다. 같은 일을 회전에 한다. 상태를 회전 $R$ 만큼 돌린 새 파동 함수는 '돌린 뒤 $\mathbf r$ 에 있는 값 = 돌리기 전 $R^{-1}\mathbf r$ 에 있던 값'이므로 $\psi'(\mathbf r)=\psi(R^{-1}\mathbf r)$ 이다. $z$ 축 둘레 작은 각 $\epsilon$ 이면 $R^{-1}\mathbf r=(x+\epsilon y,\ y-\epsilon x,\ z)$ 이고
+
+$$
+\psi'=\psi+\epsilon\left(y\frac{\partial\psi}{\partial x}-x\frac{\partial\psi}{\partial y}\right)=\left(1-\frac{i\epsilon}{\hbar}\hat L_z\right)\psi
+$$
+
+이다. 큰 각은 작은 회전을 $N$ 번 겹친 극한 $(1-i\phi\hat L_z/N\hbar)^N\to e^{-i\phi\hat L_z/\hbar}$ 이다. 임의의 축 $\hat{\mathbf n}$ 둘레의 회전 연산자는
+
+$$
+\hat U(\hat{\mathbf n},\phi)=e^{-i\phi\,\hat{\mathbf n}\cdot\hat{\mathbf J}/\hbar}
+$$
+
+이다. 궤도 각운동량이면 $\hat{\mathbf J}=\hat{\mathbf L}$ 이고, 일반적으로는 이것을 **각운동량의 정의**로 삼는다. "회전을 만드는 에르미트 연산자"가 각운동량이다. $\hat{\mathbf J}$ 가 에르미트이므로 $\hat U$ 는 유니터리이고 확률을 보존한다. 확인: $\hat U(\hat{\mathbf z},\alpha)Y_l^m=e^{-im\alpha}Y_l^m=Y_l^m(\theta,\phi-\alpha)$, 함수가 $\alpha$ 만큼 돌아간 것이다.
+
+#### 교환 관계는 회전의 기하학이다
+
+$x$ 축 둘레로 $\epsilon$, $y$ 축 둘레로 $\epsilon$ 돌린 뒤 차례로 되돌리는 회전 $R_x(\epsilon)R_y(\epsilon)R_x(-\epsilon)R_y(-\epsilon)$ 을 생각하자. 순서가 상관없다면 제자리로 돌아오겠지만, 회전 행렬을 2차까지 전개하면(디딤돌 4의 $[A_x,A_y]=A_z$)
+
+$$
+R_x(\epsilon)R_y(\epsilon)R_x(-\epsilon)R_y(-\epsilon)=1+\epsilon^2[A_x,A_y]+O(\epsilon^3)=R_z(\epsilon^2)+O(\epsilon^3)
+$$
+
+이다(검산: $\epsilon=10^{-3}$ 에서 차이 $5\times10^{-10}$, 곧 $\epsilon^3$ 차수). 상태 공간의 회전 연산자도 같은 곱셈을 따라야 하므로 $\hat U=e^{-i\epsilon\hat J/\hbar}$ 를 2차까지 넣는다.
+
+$$
+\begin{aligned}
+\hat U_x\hat U_y\hat U_x^{-1}\hat U_y^{-1}&\approx1-\frac{\epsilon^2}{\hbar^2}[\hat J_x,\hat J_y]\\
+\hat U_z(\epsilon^2)&\approx1-\frac{i\epsilon^2}{\hbar}\hat J_z
+\end{aligned}
+$$
+
+두 식이 같으려면 $[\hat J_x,\hat J_y]=i\hbar\hat J_z$ 이다. 각운동량의 교환 관계는 "3차원 회전은 순서를 바꾸면 결과가 다르다"는 공간의 성질을 연산자의 말로 옮긴 것이다. 그래서 회전하는 것이라면 무엇이든(궤도, 스핀, 분자 전체, 장의 편광) 같은 대수를 따른다.
+
+마찬가지로 ①의 벡터 연산자 조건은 '회전시키면 벡터처럼 바뀐다'는 뜻이다. $z$ 축 둘레 작은 회전에서
+
+$$
+\hat U^\dagger\hat V_x\hat U\approx\hat V_x+\frac{i\epsilon}{\hbar}[\hat J_z,\hat V_x]=\hat V_x-\epsilon\hat V_y
+$$
+
+이고, 이것은 고전 벡터를 돌린 성분의 변환과 같다. 스칼라 연산자는 각운동량과 교환하므로 회전해도 변하지 않는다.
+
+#### 회전 대칭과 축퇴
+
+해밀토니안이 모든 회전에 대해 불변이면 $\hat U^\dagger\hat H\hat U=\hat H$, 작은 회전으로 쓰면 $[\hat H,\hat J_i]=0$ 이다. 그러면 ①처럼 각운동량이 보존되고, 또 $\hat H\hat J_\pm\lvert E,j,m\rangle=\hat J_\pm\hat H\lvert E,j,m\rangle=E\,\hat J_\pm\lvert E,j,m\rangle$ 이므로 **사다리 전체가 같은 에너지**를 가진다. 중심력 문제의 준위가 $m$ 에 무관하게 $2l+1$ 겹 축퇴인 까닭이다. 대칭이 깨지면 축퇴가 풀린다. $z$ 방향 자기장은 $\hat L_x$, $\hat L_y$ 대칭을 깨서 $m$ 이 다른 준위를 가른다(제이만 효과, 「시간 무관 섭동 이론」). 수소 원자에서 $l$ 이 다른 준위까지 겹치는 $n^2$ 축퇴는 회전 대칭보다 큰 숨은 대칭 때문이다(「3차원 문제와 수소 원자」).
+
+#### $2\pi$ 회전의 부호
+
+$z$ 축 둘레로 $2\pi$ 돌리면
+
+$$
+e^{-2\pi i\hat J_z/\hbar}\lvert j,m\rangle=e^{-2\pi im}\lvert j,m\rangle=(-1)^{2j}\lvert j,m\rangle
+$$
+
+이다($m$ 과 $j$ 는 정수만큼 차이 나므로 $e^{-2\pi im}=e^{-2\pi ij}$). 정수 $j$ 는 $+1$ 로 제자리이지만, **반정수 $j$ 는 $-1$** 이 곱해진다. $4\pi$ 를 돌려야 처음으로 돌아온다. 전체 위상 $-1$ 은 혼자서는 측정되지 않지만, 상태를 둘로 나눠 한쪽만 돌린 뒤 다시 합치면 간섭 무늬로 드러난다. 1970년대 중반 중성자 간섭계 실험이 중성자 스핀을 자기장 속에서 $2\pi$ 돌리면 간섭 무늬가 반대로 뒤집히고 $4\pi$ 에서야 돌아옴을 보여 주었다. 반정수 각운동량은 수학적 가능성이 아니라 자연의 사실이다(「스핀과 각운동량의 덧셈」).
+
+#### 예제 9 — $\mathrm p_z$ 상태를 $y$ 축 둘레로 돌리기
+
+$Y_1^0$ ($\mathrm p_z$) 상태를 $y$ 축 둘레로 $\beta$ 만큼 돌렸다. 돌린 상태에서 $L_z$ 를 측정하면 각 값의 확률은?
+
+**풀이** 각 부분이 $\cos\theta=z/r$ 에 비례하는 함수를 돌리면, 엽의 방향이 $z$ 축에서 $x$ 쪽으로 $\beta$ 기운 $(\sin\beta,0,\cos\beta)$ 가 된다. 새 함수는 $(x\sin\beta+z\cos\beta)/r$ 에 비례한다. 예제 8의 전개를 쓰면
+
+$$
+\frac{x\sin\beta+z\cos\beta}{r}=\sqrt{\frac{4\pi}{3}}\left[\cos\beta\,Y_1^0+\frac{\sin\beta}{\sqrt2}\left(Y_1^{-1}-Y_1^1\right)\right]
+$$
+
+확률은 $m=0$: $\cos^2\beta$, $m=\pm1$: 각각 $\tfrac12\sin^2\beta$ 이다.
+
+**의미** 회전은 $l$ 을 바꾸지 않고 같은 $l$ 안의 $m$ 만 섞는다(회전 연산자가 $\hat J^2$ 과 교환하므로). $\beta=90°$ 이면 $\mathrm p_x$ 가 되어 $m=\pm1$ 이 반반이다. ⑥에서 이 계수들을 행렬 $d^1(\beta)$ 의 한 열로 다시 얻는다.
+
+<!-- 시뮬레이션 요청: (3D) 회전 연산자가 상태를 섞는 모습. 조작: l(1, 2), 처음 상태(Y_l^m 하나 또는 실수 오비탈 하나를 고른다), 회전축(x, y, z 또는 극각·방위각으로 정한 임의 축), 회전각 β(0~4π, 끌기 또는 재생). 보여 줄 것: 왼쪽에 돌아가는 오비탈의 3D 모양(크기 = |ψ|, 색 = 위상), 오른쪽에 |l, m′⟩ 성분의 확률 |d^l_{m′m}(β)|² 막대그래프(합 = 1, l 은 변하지 않음을 강조)와 ⟨L_z⟩ 값. z 축 회전을 고르면 막대는 그대로이고 위상 색만 도는 것, x·y 축 회전이면 막대가 섞이는 것을 대비한다. 'j = 1/2 보기'를 켜면 두 성분 막대와 함께 상태 벡터의 전체 위상 화살표를 보여 β = 2π 에서 −1, 4π 에서 +1 이 됨을 표시한다. 기존 구면 조화 함수 시뮬레이션(정적인 모양과 마디 세기)과 달리 회전에 따른 성분 섞임이 초점이다. -->
+
+#### 예제 10 — 기울어진 $\lvert1,1\rangle$
+
+$\lvert1,1\rangle$ 을 $y$ 축 둘레로 $60°$ 돌린 상태에서 $L_z$ 측정 확률이 $\tfrac{(1+\cos\beta)^2}{4}$, $\tfrac{\sin^2\beta}{2}$, $\tfrac{(1-\cos\beta)^2}{4}$ ($m=1,0,-1$) 이다(⑥에서 유도). (1) 확률을 구하고, (2) $\langle L_z\rangle$ 가 각운동량 벡터를 돌린 고전적 결과와 같음을 보이시오.
+
+**풀이** (1) $\cos60°=0.5$: $m=1$: $0.5625$, $m=0$: $0.375$, $m=-1$: $0.0625$. 합 1.
+(2) $\langle L_z\rangle=\hbar\left[\tfrac{(1+c)^2-(1-c)^2}{4}\right]=\hbar\cos\beta=0.5\hbar$. 처음 $\langle\mathbf L\rangle=\hbar\hat{\mathbf z}$ 를 $60°$ 돌리면 $z$ 성분이 $\hbar\cos60°$ 이다.
+
+**의미** 기댓값은 고전 벡터처럼 돈다(벡터 연산자의 성질). 그러나 개별 측정은 여전히 $\hbar$, $0$, $-\hbar$ 의 셋 중 하나이다. 이렇게 돌린 $\lvert1,1\rangle$ 은 $\hat{\mathbf n}\cdot\hat{\mathbf L}$ 의 고유값 $+\hbar$ 상태로, 새 축 방향으로 '가장 정렬된' 상태이다.
+
+#### ✔ 바로 확인
+
+1. 평행 이동의 생성원과 회전의 생성원을 쓰시오.
+2. (O/X) 회전 연산자는 $l$ 이 다른 상태를 섞을 수 있다.
+3. $j=\tfrac32$ 상태를 $4\pi$ 돌리면 곱해지는 위상은?
+4. 빈칸: $[\hat H,\hat J_i]=0$ 이면 같은 $j$ 의 (    )개 상태가 같은 에너지를 가진다.
+
+<details>
+<summary>정답</summary>
+
+1. 운동량 $\hat{\mathbf p}$, 각운동량 $\hat{\mathbf J}$ — $e^{-i\mathbf a\cdot\hat{\mathbf p}/\hbar}$, $e^{-i\phi\hat{\mathbf n}\cdot\hat{\mathbf J}/\hbar}$.
+2. X — $\hat U$ 는 $\hat J^2$ 과 교환하므로 $j$(궤도이면 $l$)를 보존한다.
+3. $+1$ — $(-1)^{2j\cdot2}=(-1)^6$.
+4. $2j+1$
+
+</details>
+

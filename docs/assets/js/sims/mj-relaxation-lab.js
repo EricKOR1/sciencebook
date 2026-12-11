@@ -89,7 +89,7 @@ Sims.register('mj-relaxation-lab', {
       for (var k = 0; k < V.length; k++) V[k] = fixed[k] ? fval[k] : 0;
       st.it = 0; st.res = []; st.hist = [probeVal()];
     }
-    function loadPreset(p) { stop(); st.preset = p; st.shapes = presetShapes(p); st.probe = p === 'box' ? [0.5, 0.75] : p === 'cyl' ? [0.5, 0.64] : [0.5, 0.55]; rebuild(); }
+    function loadPreset(p) { stop(); st.preset = p; st.shapes = presetShapes(p); st.probe = p === 'box' ? [0.5, 0.75] : p === 'cyl' ? [0.66, 0.5] : [0.5, 0.55]; rebuild(); }
 
     /* ── 반복 ── */
     function sweepArr(N, A, fx, method, om) {
