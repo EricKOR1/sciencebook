@@ -180,7 +180,7 @@ Sims.register('mj-complex-gauss-packet', {
         ctx.font = '11px ' + T.fontMono; ctx.fillStyle = T.figViolet; ctx.textAlign = 'left'; ctx.fillText(v.toFixed(1).replace('-', '−'), R + 4, yv + 3);
       });
       lab(T, 'j (1/τ)', L + 6, b2.y + 12, T.figTeal);
-      lab(T, '— v = j/ρ (σ₀/τ, |x − ⟨x⟩| ≤ 2σₓ)', L + 62, b2.y + 12, T.figViolet);
+      lab(T, narrow ? '— v = j/ρ (σ₀/τ)' : '— v = j/ρ (σ₀/τ, |x − ⟨x⟩| ≤ 2σₓ)', L + 62, b2.y + 12, T.figViolet);
       ctx.font = '11px ' + T.fontMono; ctx.fillStyle = T.figMuted; ctx.textAlign = 'center';
       for (var xt = -5; xt <= 25; xt += 5) ctx.fillText(String(xt).replace('-', '−'), X(xt), b2.y + b2.h + 13);
       lab(T, 'x/σ₀', R, b2.y + b2.h + 26, T.figInk, 'right', 'italic 12px ' + T.fontBody);

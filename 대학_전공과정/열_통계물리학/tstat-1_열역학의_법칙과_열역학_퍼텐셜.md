@@ -75,7 +75,7 @@ flowchart LR
 | 7. 상호작용하는 계와 상전이 | 입자들이 서로 영향을 주면? | 판데르발스, 이징 모형, 평균장, 임계 지수 |
 | 8. 운동론과 비평형 현상 | 평형으로 가는 과정은? | 평균 자유 거리, 확산, 랑주뱅 방정식 |
 
-이 단원의 결과는 뒤 단원에서 "계산 목표"가 된다. 예를 들어 ⑫의 "자유 스핀의 엔트로피는 $B/T$의 함수"와 ⑬의 $u=aT^4$은 열역학이 꼴만 정해 주는 결과이고, 함수의 구체적인 모양과 상수 $a$의 값은 열·통계물리학 3과 6이 계산한다.
+이 단원의 결과는 뒤 단원에서 "계산 목표"가 된다. 예를 들어 ⑫의 "자유 스핀의 엔트로피는 $B/T$의 함수"와 ⑬의 $u=aT^4$은 열역학이 꼴만 정해 주는 결과이고, 함수의 구체적인 모양과 상수 $a$의 값은 열·통계물리학 2·3과 6이 계산한다.
 
 ### 연계 개념표
 
@@ -153,7 +153,7 @@ $$
 물리화학 3 디딤돌 3과 고전역학 9 디딤돌 1에서 본 대로, $f(x)$의 기울기 $s=f'(x)$를 독립 변수로 삼을 때는 **기울기 $s$인 접선의 세로축 절편**을 새 함수로 삼는다. 열역학의 부호 관례는
 
 $$
-g(s)=f(x)-s\,x,\qquad dg=-x\,ds,\qquad \frac{dg}{ds}=-x
+\begin{aligned}g(s)&=f(x)-s\,x,\\ dg&=-x\,ds,\quad \frac{dg}{ds}=-x\end{aligned}
 $$
 
 이다. 고전역학의 해밀토니안 $H=p\dot q-\mathcal{L}$은 같은 변환에 부호를 바꾼 것($-g$)이다. 두 관례는 수학적으로 같고, 열역학 쪽이 "$U$에서 $TS$를 빼서 $F$를 만든다"는 꼴에 맞다.
@@ -279,7 +279,7 @@ $$
 
 ### ③ 제2법칙 — 카르노 정리와 열역학적 온도
 
-물리화학 「열역학 제2·3법칙과 엔트로피」의 '카르노 순환과 열효율'에서 켈빈–플랑크 표현과 클라우지우스 표현이 같은 말임을 보이고, 이상 기체로 카르노 효율 $1-T_\mathrm{c}/T_\mathrm{h}$를 계산했으며, **카르노 정리**(같은 두 열원 사이의 가역 기관은 작동 물질과 관계없이 효율이 같고, 어떤 기관도 그보다 효율이 크지 않다)를 증명했다. 여기서는 그 정리를 거꾸로 써서, **어떤 물질에도 기대지 않고** 온도 눈금을 세운다.
+물리화학 「열역학 제2·3법칙과 엔트로피」는 '자발적 변화의 방향'에서 켈빈–플랑크 표현과 클라우지우스 표현이 같은 말임을 보이고, '카르노 순환과 열효율'에서 이상 기체로 카르노 효율 $1-T_\mathrm{c}/T_\mathrm{h}$를 계산한 뒤 **카르노 정리**(같은 두 열원 사이의 가역 기관은 작동 물질과 관계없이 효율이 같고, 어떤 기관도 그보다 효율이 크지 않다)를 증명해 켈빈의 온도 정의를 소개했다. 여기서는 열의 비가 왜 '두 온도 함수의 비'로 나뉘어야 하는지를 보여, **어떤 물질에도 기대지 않고** 온도 눈금을 세운다.
 
 #### 함수 방정식으로 세우는 열역학적 온도
 
@@ -355,7 +355,7 @@ $$
 이 된다. 단순한 계의 모든 평형 성질은 함수 $S(U,V,N)$ 하나에 들어 있고, 그 기울기가
 
 $$
-\begin{aligned}\left(\frac{\partial S}{\partial U}\right)_{V,N}&=\frac1T,\qquad \left(\frac{\partial S}{\partial V}\right)_{U,N}=\frac pT,\\
+\begin{aligned}\left(\frac{\partial S}{\partial U}\right)_{V,N}&=\frac1T,\\ \left(\frac{\partial S}{\partial V}\right)_{U,N}&=\frac pT,\\
 \left(\frac{\partial S}{\partial N}\right)_{U,V}&=-\frac{\mu}{T}\end{aligned}
 $$
 
@@ -372,7 +372,7 @@ $dU_2=-dU_1$, $dV_2=-dV_1$, $dN_2=-dN_1$을 넣으면
 
 $$
 \begin{aligned}
-dS&=\Bigl(\frac{1}{T_1}-\frac{1}{T_2}\Bigr)dU_1+\Bigl(\frac{p_1}{T_1}-\frac{p_2}{T_2}\Bigr)dV_1\\
+dS&=\Bigl(\frac{1}{T_1}-\frac{1}{T_2}\Bigr)dU_1\\ &\quad+\Bigl(\frac{p_1}{T_1}-\frac{p_2}{T_2}\Bigr)dV_1\\
 &\quad-\Bigl(\frac{\mu_1}{T_1}-\frac{\mu_2}{T_2}\Bigr)dN_1
 \end{aligned}
 $$
@@ -397,7 +397,7 @@ $$
 $$
 \begin{aligned}
 \Delta S&=\frac a3\bigl(2T_f^3-T_1^3-T_2^3\bigr)\\
-&=\frac{2.0\times10^{-3}}{3}(9957-1000-8000)=0.64\ \mathrm{J/K}
+&=\frac{2.0\times10^{-3}}{3}(9956-1000-8000)=0.64\ \mathrm{J/K}
 \end{aligned}
 $$
 
@@ -521,8 +521,8 @@ $$
 $N$이 고정된 단순한 계에서 측정하기 쉬운 응답 함수는
 
 $$
-\begin{aligned}C_p=T\Bigl(\frac{\partial S}{\partial T}\Bigr)_p,\quad \alpha=\frac1V\Bigl(\frac{\partial V}{\partial T}\Bigr)_p,\\
-\kappa_T=-\frac1V\Bigl(\frac{\partial V}{\partial p}\Bigr)_T\end{aligned}
+\begin{aligned}C_p&=T\Bigl(\frac{\partial S}{\partial T}\Bigr)_p,\\ \alpha&=\frac1V\Bigl(\frac{\partial V}{\partial T}\Bigr)_p,\\
+\kappa_T&=-\frac1V\Bigl(\frac{\partial V}{\partial p}\Bigr)_T\end{aligned}
 $$
 
 셋이다. 모두 $(T,p)$를 독립 변수로 쓴 $S$와 $V$의 1계 미분이다. 이 넷 가운데 $(\partial S/\partial p)_T$는 맥스웰 관계로 $-V\alpha$가 되므로, $(T,p)$에서 $S$와 $V$의 1계 미분은 $C_p$, $\alpha$, $\kappa_T$로 모두 표현된다. 그런데 $T,p,V,S$ 가운데 어떤 두 변수 사이의 편미분이든 디딤돌 1의 연쇄 법칙으로 $\partial(\cdot,\cdot)/\partial(T,p)$들의 비로 바꿀 수 있다. 따라서 다음 결론이 나온다.
@@ -565,13 +565,13 @@ $$
 
 #### 예제 6 — 에탄올의 음속
 
-20 ℃ 에탄올의 자료가 밀도 $\rho=789\ \mathrm{kg/m^3}$, $\alpha=1.09\times10^{-3}\ \mathrm{K^{-1}}$, $\kappa_T=1.12\times10^{-9}\ \mathrm{Pa^{-1}}$, 비열 $c_p=2.44\ \mathrm{kJ/(kg\cdot K)}$이다(모두 약). (1) $c_p-c_V$와 $\gamma$ (2) 음속을 구하고, 등온 압축률로 계산한 값(뉴턴의 값)과 비교하시오.
+20 ℃ 에탄올의 자료가 밀도 $\rho=789\ \mathrm{kg/m^3}$, $\alpha=1.09\times10^{-3}\ \mathrm{K^{-1}}$, $\kappa_T=1.12\times10^{-9}\ \mathrm{Pa^{-1}}$, 비열 $c_p=2.44\ \mathrm{kJ/(kg\cdot K)}$이다(모두 약). (1) $c_p-c_V$와 $\gamma$(물리화학 3의 확인 문제에서 25 ℃ 몰당 값으로 한 계산을 질량당으로 되짚는다) (2) 음속을 구하고, 등온 압축률로 계산한 값(뉴턴의 값)과 비교하시오.
 
 **풀이**
 (1) 단위 질량당 부피는 $1/\rho$이므로
 
 $$
-\begin{aligned}c_p-c_V&=\frac{T\alpha^2}{\rho\kappa_T}=\frac{293\times(1.09\times10^{-3})^2}{789\times1.12\times10^{-9}}\\
+\begin{aligned}c_p-c_V&=\frac{T\alpha^2}{\rho\kappa_T}\\ &=\frac{293\times(1.09\times10^{-3})^2}{789\times1.12\times10^{-9}}\\
 &=394\ \mathrm{J/(kg\cdot K)}\end{aligned}
 $$
 
@@ -777,7 +777,7 @@ $$
 이다(**오일러 관계**). 퍼텐셜의 정의에 넣으면 놀랍도록 간단한 결과들이 나온다.
 
 $$
-G=U-TS+pV=\mu N,\qquad \Phi_G=U-TS-\mu N=-pV
+\begin{aligned}G&=U-TS+pV=\mu N,\\ \Phi_G&=U-TS-\mu N=-pV\end{aligned}
 $$
 
 한 성분계의 화학 퍼텐셜은 **입자 하나당 깁스 자유 에너지**이고(물리화학 3이 '부분 몰 깁스 에너지'로 정의한 것과 같다), 큰 퍼텐셜은 $-pV$이다. 열·통계물리학 4는 이 관계로 큰 분배 함수에서 곧바로 상태 방정식 $pV=k_\mathrm{B}T\ln\mathcal{Z}$를 얻는다.
@@ -951,7 +951,7 @@ $$
 이다. 첫째 항은 시료가 없어도 진공에 저장되는 자기장 에너지이므로 시료의 에너지가 아니다. 둘째 항을 시료 전체로 모으면 **시료가 받은 자기 일**
 
 $$
-\delta W=B\,d\mathcal{M}\qquad(B=\mu_0H:\ \text{걸어 준 자기장})
+\begin{aligned}&\delta W=B\,d\mathcal{M}\\ &(B=\mu_0H:\ \text{걸어 준 자기장})\end{aligned}
 $$
 
 을 얻는다. 이 과목은 이 정의를 쓰고, 항등식은 $dU=T\,dS+B\,d\mathcal{M}$이다. 짝을 보면 $(-p,V)\leftrightarrow(B,\mathcal{M})$이다.
@@ -981,12 +981,12 @@ $$
 
 #### 단열 소자 냉각
 
-자유 스핀은 제이만 에너지(모멘트와 자기장의 상호작용) 말고는 에너지가 없으므로, 스핀 계의 상태는 '자기 에너지 ÷ 열에너지', 곧 $B/T$만으로 정해진다. 열·통계물리학 3에서 분배 함수로 확인하겠지만, 퀴리 엔트로피 $-\mathcal{C}B^2/2T^2$이 $(B/T)^2$의 함수인 것이 그 신호이다. 따라서 자유 스핀의 엔트로피는 $S=S(B/T)$이고, 단열 과정($S$ 일정)에서는 $B/T$가 일정하다. 이것을 쓰는 냉각이 **단열 소자**(adiabatic demagnetization)이다.
+자유 스핀은 제이만 에너지(모멘트와 자기장의 상호작용) 말고는 에너지가 없으므로, 스핀 계의 상태는 '자기 에너지 ÷ 열에너지', 곧 $B/T$만으로 정해진다. 열·통계물리학 2(겹침수 세기)와 3(분배 함수)에서 확인하겠지만, 퀴리 엔트로피 $-\mathcal{C}B^2/2T^2$이 $(B/T)^2$의 함수인 것이 그 신호이다. 따라서 자유 스핀의 엔트로피는 $S=S(B/T)$이고, 단열 과정($S$ 일정)에서는 $B/T$가 일정하다. 이것을 쓰는 냉각이 **단열 소자**(adiabatic demagnetization)이다.
 
 1. **등온 자기화**: 시료를 열원(예: 1 K의 액체 헬륨)에 닿게 한 채 자기장을 $B_i$까지 올린다. 엔트로피가 줄고 열이 열원으로 빠져나간다.
 2. **단열 소자**: 열 스위치를 끊고 자기장을 천천히 줄인다. $B/T$가 일정하므로 $T_f=T_iB_f/B_i$로 식는다.
 
-$B_f=0$이면 0 K가 될 것 같지만, 실제 염에서는 이온 사이의 상호작용이 작은 **내부 자기장** $b$처럼 작용해 엔트로피가 $\sqrt{B^2+b^2}/T$의 함수가 된다. 그래서
+$B_f=0$이면 0 K가 될 것 같지만, 실제 염에서는 이온 사이의 상호작용이 작은 **내부 자기장** $b$처럼 작용해 엔트로피가 근사적으로 $\sqrt{B^2+b^2}/T$의 함수가 된다(현상론적 모형). 그래서
 
 $$
 T_f=T_i\,\frac{\sqrt{B_f^2+b^2}}{\sqrt{B_i^2+b^2}}
@@ -1006,7 +1006,7 @@ $$
 (1) $\mathcal{C}=6.022\times10^{23}\times(9.274\times10^{-24})^2/1.381\times10^{-23}=3.75\ \mathrm{J\cdot K/T^2}$. 퀴리 법칙의 조건 $\mu_\mathrm{B}B/k_\mathrm{B}T=0.080\ll1$이 만족된다.
 
 $$
-\begin{aligned}\Delta S&=-\frac{\mathcal{C}B^2}{2T^2}=-\frac{3.75\times0.25}{2\times4.2^2}=-0.027\ \mathrm{J/K},\\
+\begin{aligned}\Delta S&=-\frac{\mathcal{C}B^2}{2T^2}=-\frac{3.75\times0.25}{2\times4.2^2}\\ &=-0.027\ \mathrm{J/K},\\
 Q_\text{내놓음}&=T\lvert\Delta S\rvert=0.11\ \mathrm{J}\end{aligned}
 $$
 
@@ -1065,7 +1065,7 @@ $$
 $dS=(dU+p\,dV)/T$에 넣어 적분하면($S(0)=0$, 제3법칙)
 
 $$
-S=\frac43aT^3V,\qquad F=U-TS=-\frac13aT^4V=-pV
+\begin{aligned}S&=\frac43aT^3V,\\ F&=U-TS=-\frac13aT^4V=-pV\end{aligned}
 $$
 
 이다. 오일러 관계 $G=F+pV=\mu N$에서 $G=0$이므로 **광자의 화학 퍼텐셜은 0**이다. 벽이 광자를 마음대로 흡수·방출해 광자 수가 고정되지 않으므로, $F$를 $N$에 대해 최소로 만든 결과가 $\mu=(\partial F/\partial N)=0$이기도 하다. 단열 과정에서는 $VT^3$이 일정하고, $p\propto T^4$이므로 $pV^{4/3}=$ 일정, 곧 비열비가 $4/3$인 기체처럼 행동한다.
