@@ -45,7 +45,7 @@
     .q3nh-b{font-weight:600}
   </style>
   <text x="100.0" y="26.0" class="q3nh-tink q3nh-b" style="font-size:15px" text-anchor="middle">두 배치</text>
-  <polygon points="93.7,111.6 107.6,141.4 32.7,131.0" class="fsteal" style="stroke-width:1;stroke-linejoin:round;stroke-dasharray:3 3;stroke:var(--fig-muted)"/>
+  <polygon points="93.7,111.6 107.6,141.4 32.7,131.0" class="q3nh-fsteal" style="stroke-width:1;stroke-linejoin:round;stroke-dasharray:3 3;stroke:var(--fig-muted)"/>
   <line x1="78.0" y1="82.0" x2="93.7" y2="111.6" class="q3nh-sink" style="stroke-width:2.2"/>
   <line x1="78.0" y1="82.0" x2="32.7" y2="131.0" class="q3nh-sink" style="stroke-width:2.2"/>
   <line x1="78.0" y1="82.0" x2="107.6" y2="141.4" class="q3nh-sink" style="stroke-width:2.2"/>
@@ -59,7 +59,7 @@
   <text x="78.0" y="87.0" class="q3nh-tblue q3nh-b" style="font-size:13px" text-anchor="middle">N</text>
   <text x="146.0" y="133.0" class="q3nh-tink q3nh-b" style="font-size:18px" text-anchor="start">|1⟩</text>
   <text x="100.0" y="196.0" class="q3nh-tmuted" style="font-size:13px" text-anchor="middle">질소가 평면 위</text>
-  <polygon points="93.7,251.6 107.6,281.4 32.7,271.0" class="fsteal" style="stroke-width:1;stroke-linejoin:round;stroke-dasharray:3 3;stroke:var(--fig-muted)"/>
+  <polygon points="93.7,251.6 107.6,281.4 32.7,271.0" class="q3nh-fsteal" style="stroke-width:1;stroke-linejoin:round;stroke-dasharray:3 3;stroke:var(--fig-muted)"/>
   <line x1="78.0" y1="314.0" x2="93.7" y2="251.6" class="q3nh-sink" style="stroke-width:2.2"/>
   <line x1="78.0" y1="314.0" x2="32.7" y2="271.0" class="q3nh-sink" style="stroke-width:2.2"/>
   <line x1="78.0" y1="314.0" x2="107.6" y2="281.4" class="q3nh-sink" style="stroke-width:2.2"/>
@@ -102,8 +102,7 @@
   <text x="375.3" y="236.7" class="q3nh-tred q3nh-halo" style="font-size:13px" text-anchor="start">≈ 0.25 eV</text>
   <line x1="304.7" y1="330.0" x2="304.7" y2="336.0" class="q3nh-sink" style="stroke-width:1"/>
   <line x1="431.3" y1="330.0" x2="431.3" y2="336.0" class="q3nh-sink" style="stroke-width:1"/>
-  <text x="304.7" y="322.0" class="q3nh-tmuted q3nh-halo" style="font-size:12px" text-anchor="middle">−0.38</text>
-  <text x="431.3" y="322.0" class="q3nh-tmuted q3nh-halo" style="font-size:12px" text-anchor="middle">0.38</text>
+  <text x="274.0" y="68.7" class="q3nh-tink q3nh-halo" style="font-size:13px" text-anchor="start">바닥 <tspan class="q3nh-it">z</tspan> ≈ ±0.38 Å</text>
   <line x1="290.3" y1="299.7" x2="323.3" y2="299.7" class="q3nh-sblue" style="stroke-width:1.8"/>
   <line x1="412.7" y1="299.7" x2="445.7" y2="299.7" class="q3nh-sblue" style="stroke-width:1.8"/>
   <line x1="287.7" y1="285.7" x2="328.7" y2="285.7" class="q3nh-sred" style="stroke-width:1.8"/>

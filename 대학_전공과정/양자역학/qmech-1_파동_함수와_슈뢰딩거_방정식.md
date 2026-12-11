@@ -847,7 +847,7 @@ $$
 (1) $\displaystyle\int_0^{a/2}\psi_1\psi_2\,dx=\frac{2}{\pi}\int_0^{\pi/2}\sin u\sin2u\,du=\frac{2}{\pi}\cdot\frac23=\frac{4}{3\pi}$ 이고 각 정상 상태는 왼쪽 절반에 $\tfrac12$ 씩 있으므로 $P_\text{L}=\dfrac12+\dfrac{4}{3\pi}\cos\omega_{21}t=0.5+0.424\cos\omega_{21}t$.
 (2) $x=a/2$ 에서 $\psi_1=\sqrt{2/a}$, $\psi_1'=0$, $\psi_2=0$, $\psi_2'=-\sqrt{2/a}\,(2\pi/a)$ 이므로 $W=-\psi_1\psi_2'=4\pi/a^2$. $\lvert c_1c_2\rvert=\tfrac12$, $\theta=0$ 에서 $j(a/2,t)=\dfrac{2\pi\hbar}{ma^2}\sin\omega_{21}t$.
 확인: $\omega_{21}=3E_1/\hbar=\dfrac{3\pi^2\hbar}{2ma^2}$ 이므로 $\dfrac{dP_\text{L}}{dt}=-\dfrac{4}{3\pi}\cdot\dfrac{3\pi^2\hbar}{2ma^2}\sin\omega_{21}t=-\dfrac{2\pi\hbar}{ma^2}\sin\omega_{21}t$. 일치한다.
-(3) $E_1=0.376\ \mathrm{eV}$, $\omega_{21}=1.71\times10^{15}\ \mathrm{s^{-1}}$, 주기 $2\pi/\omega_{21}=3.66\ \mathrm{fs}$. $j_\text{max}=\dfrac{2\pi(1.055\times10^{-34})}{(9.109\times10^{-31})(1.00\times10^{-9})^2}=7.3\times10^{14}\ \mathrm{s^{-1}}$, 전류 $ej_\text{max}=1.2\times10^{-4}\ \mathrm{A}$.
+(3) $E_1=0.376\ \mathrm{eV}$, $\omega_{21}=1.71\times10^{15}\ \mathrm{s^{-1}}$, 주기 $2\pi/\omega_{21}=3.67\ \mathrm{fs}$. $j_\text{max}=\dfrac{2\pi(1.055\times10^{-34})}{(9.109\times10^{-31})(1.00\times10^{-9})^2}=7.3\times10^{14}\ \mathrm{s^{-1}}$, 전류 $ej_\text{max}=1.2\times10^{-4}\ \mathrm{A}$.
 
 **의미** 전자 하나가 3.7 fs 주기로 우물의 두 반쪽을 오가며, 가운데 단면을 지나는 '확률 전류'는 최대 약 0.12 mA에 해당한다. 확률이 왼쪽에서 사라지는 비율이 가운데를 지나는 흐름과 정확히 같다. 연속 방정식이 우물 안에서 국소적으로 성립하는 모습이다. **점검**: 흐름은 $P_\text{L}$ 이 가장 빨리 변하는 순간($\cos$ 가 0을 지날 때) 최대이고, $P_\text{L}$ 이 최대·최소일 때 0이다.
 

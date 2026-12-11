@@ -58,8 +58,16 @@ Sims.register('mj-field-boost-invariants', {
         aspect: function (w) { return w < 560 ? 0.78 : 0.4; }, yaw: view.yaw, pitch: view.pitch, dist: 10, scale: 0.15,
         viewButtons: !isPrime,
         label: isPrime ? '움직이는 기준틀 S′ 의 전기장과 자기장 화살표' : '실험실 기준틀 S 의 전기장과 자기장 화살표',
-        draw: function (g, T, S) {
+        draw: function (g0, T, S) {
           syncView(S);
+          // 물리 좌표(x, y, z 위) → 장면 좌표(x 오른쪽, y 위, z 보는 사람 쪽): (x, z, −y), 오른손 좌표계 유지
+          function P(v) { return [v[0], v[2], -v[1]]; }
+          var g = {
+            line: function (a, b, c, o) { g0.line(P(a), P(b), c, o); },
+            arrow: function (a, b, c, o) { g0.arrow(P(a), P(b), c, o); },
+            text: function (a, t, o) { g0.text(P(a), t, o); },
+            sphere: function (a, r, c, o) { g0.sphere(P(a), r, c, o); },
+          };
           if (!cur) compute();
           axesG(g, T);
           if (!isPrime) {

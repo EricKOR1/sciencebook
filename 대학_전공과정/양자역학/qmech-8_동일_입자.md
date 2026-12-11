@@ -227,7 +227,10 @@ $$
 **(다) 동일 입자의 해밀토니안과 교환된다.** 동일 입자의 해밀토니안은 두 입자의 이름표를 바꾸어도 같은 꼴이다. 예를 들어 헬륨에서
 
 $$
-\hat H=\frac{\hat{\mathbf p}_1^2}{2m}+\frac{\hat{\mathbf p}_2^2}{2m}-\frac{Ze^2}{4\pi\varepsilon_0r_1}-\frac{Ze^2}{4\pi\varepsilon_0r_2}+\frac{e^2}{4\pi\varepsilon_0\lvert\mathbf r_1-\mathbf r_2\rvert}
+\begin{aligned}
+\hat H&=\frac{\hat{\mathbf p}_1^2}{2m}+\frac{\hat{\mathbf p}_2^2}{2m}-\frac{Ze^2}{4\pi\varepsilon_0r_1}-\frac{Ze^2}{4\pi\varepsilon_0r_2}\\
+&\quad+\frac{e^2}{4\pi\varepsilon_0\lvert\mathbf r_1-\mathbf r_2\rvert}
+\end{aligned}
 $$
 
 는 $1\leftrightarrow2$ 에 대해 대칭이다. 그러므로 $\hat P_{12}\hat H\psi=\hat H\hat P_{12}\psi$, 곧 $[\hat P_{12},\hat H]=0$ 이다. 「양자역학의 형식 체계」에서 본 것처럼 해밀토니안과 교환되는 관측량의 기댓값과 고유값은 시간이 지나도 변하지 않는다. **처음에 대칭이던 상태는 영원히 대칭이고, 반대칭이던 상태는 영원히 반대칭이다.** 어떤 상호작용도 두 부류를 섞지 못한다.
@@ -299,7 +302,10 @@ $+$ 가 보손, $-$ 가 페르미온이다. 정규화 인자 $1/\sqrt2$ 는 두 
 두 입자가 **같은** 상태 $a=b$ 에 있으면 사정이 갈린다.
 
 $$
-\psi_+=\psi_a(1)\psi_a(2)\quad(\text{보손, 정규화 그대로}),\qquad \psi_-=0\quad(\text{페르미온})
+\begin{aligned}
+\psi_+&=\psi_a(1)\psi_a(2)\quad(\text{보손, 정규화 그대로}),\\
+\psi_-&=0\quad(\text{페르미온})
+\end{aligned}
 $$
 
 > [!IMPORTANT]
@@ -508,8 +514,10 @@ $$
 ($\int_0^\infty\rho^ne^{-c\rho}d\rho=n!/c^{n+1}$ 을 썼다. 「3차원 문제와 수소 원자」의 감마 적분이다.) 따라서
 
 $$
-\boxed{\;\langle V_{ee}\rangle=\frac58\,\frac{Ze^2}{4\pi\varepsilon_0a_0}=\frac54\,Z\,\mathrm{Ry}\;},\qquad
-E\approx-2Z^2\,\mathrm{Ry}+\frac54Z\,\mathrm{Ry}
+\begin{aligned}
+&\boxed{\;\langle V_{ee}\rangle=\frac58\,\frac{Ze^2}{4\pi\varepsilon_0a_0}=\frac54\,Z\,\mathrm{Ry}\;},\\
+&E\approx-2Z^2\,\mathrm{Ry}+\frac54Z\,\mathrm{Ry}
+\end{aligned}
 $$
 
 이다. 수소 바닥 에너지 $E_1=-\mathrm{Ry}$ 로 쓰면 $\langle V_{ee}\rangle=-\tfrac54ZE_1$ 이다.
@@ -591,8 +599,8 @@ $a=1s$, $b=2s$ 이면 두 적분 모두 $s$ 상태끼리여서 $l=0$ 항만 남�
 
 $$
 \begin{aligned}
-J_{1s2s}&=\frac{17Z}{81}\frac{e^2}{4\pi\varepsilon_0a_0},\qquad K_{1s2s}=\frac{16Z}{729}\frac{e^2}{4\pi\varepsilon_0a_0},\\
-J_{1s2p}&=\frac{59Z}{243}\frac{e^2}{4\pi\varepsilon_0a_0},\qquad K_{1s2p}=\frac{112Z}{6561}\frac{e^2}{4\pi\varepsilon_0a_0}
+J_{1s2s}&=\frac{17Z}{81}\frac{e^2}{4\pi\varepsilon_0a_0},\quad K_{1s2s}=\frac{16Z}{729}\frac{e^2}{4\pi\varepsilon_0a_0},\\
+J_{1s2p}&=\frac{59Z}{243}\frac{e^2}{4\pi\varepsilon_0a_0},\quad K_{1s2p}=\frac{112Z}{6561}\frac{e^2}{4\pi\varepsilon_0a_0}
 \end{aligned}
 $$
 
@@ -728,7 +736,10 @@ $$
 같은 계산을 에너지로 바꾸면 **상태 밀도**(단위 에너지·단위 부피당 상태 수, 스핀 포함)를 얻는다. $N(E)=\dfrac{V}{3\pi^2}\left(\dfrac{2m_eE}{\hbar^2}\right)^{3/2}$ 을 미분하면
 
 $$
-g(E)=\frac{1}{V}\frac{dN}{dE}=\frac{1}{2\pi^2}\left(\frac{2m_e}{\hbar^2}\right)^{3/2}\sqrt E,\qquad g(E_F)=\frac{3n}{2E_F}
+\begin{aligned}
+g(E)&=\frac{1}{V}\frac{dN}{dE}=\frac{1}{2\pi^2}\left(\frac{2m_e}{\hbar^2}\right)^{3/2}\sqrt E,\\
+g(E_F)&=\frac{3n}{2E_F}
+\end{aligned}
 $$
 
 이다. 3차원에서 상태 밀도는 $\sqrt E$ 에 비례해 늘어난다.
@@ -894,7 +905,7 @@ $$
 결정이 $N$ 개의 칸으로 이루어진 고리라고 보면(주기 경계 조건, 디딤돌 4와 같은 생각) $\psi(x+Na)=\psi(x)$ 이어야 하므로 $e^{iqNa}=1$, 곧
 
 $$
-q=\frac{2\pi j}{Na},\qquad j=0,\pm1,\dots\quad(\text{브릴루앙 영역 안에 } N \text{ 개})
+q=\frac{2\pi j}{Na},\quad j=0,\pm1,\dots\ (\text{영역 안에 } N \text{ 개})
 $$
 
 이다. ⑩에서 보듯 에너지는 각 $q$ 에서 여러 값 $E_1(q)<E_2(q)<\cdots$ 을 갖고, 같은 번호의 값들이 $q$ 를 따라 이어져 **에너지띠**를 이룬다. **띠 하나에는 $N$ 개의 공간 상태, 스핀을 넣으면 $2N$ 개의 전자 자리가 있다.** 이 한 줄이 금속과 절연체를 가르는 열쇠이다(⑩의 끝).
