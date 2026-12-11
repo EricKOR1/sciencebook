@@ -1246,3 +1246,200 @@ for NR in (10, 100, 1000):
 **생각해 보기**
 1. 봉우리($k_\mathrm{B}T/\Delta \approx 0.42$) 근처에서 에너지의 출렁임이 가장 큰 까닭을 설명해 보자.
 2. 기록 간격을 너무 짧게 잡으면(연속한 배치가 서로 닮으면) 분산의 추정에 어떤 문제가 생기는가?
+
+---
+
+## ✅ 개념 확인 문제
+
+### 기본
+
+**1.** 어떤 원자의 바닥 준위(에너지 0, 겹침 1) 위에 0.0200 eV 높이의 들뜬 준위(겹침 3)가 있고, 다른 준위는 무시할 수 있다. 300 K 에서 분배 함수 $Z_1$, 바닥 준위의 점유 확률, 원자 하나의 평균 에너지를 구하시오.
+
+<!-- 그림 요청: 두 준위 에너지 사다리. 아래 가로선 하나(에너지 0, 겹침 1), 0.0200 eV 위에 가까이 붙은 가로선 세 개(겹침 3)를 그리고, 오른쪽에 'k_BT (300 K)' 길이의 화살표를 비교용으로 둔다. 점유 확률 값은 적지 않는다. -->
+
+<details><summary>정답 및 해설</summary>
+
+$k_\mathrm{B}T = 0.02585\ \mathrm{eV}$ 이므로 $x = 0.0200/0.02585 = 0.773$. $Z_1 = 1 + 3e^{-0.773} = 2.384$. 바닥 준위 확률 $1/Z_1 = 0.419$, 들뜬 준위 쪽 확률 $0.581$. 평균 에너지 $\langle E\rangle = 0.0200 \times 0.581 = 0.0116\ \mathrm{eV} = 11.6\ \mathrm{meV}$. 들뜬 준위가 더 높은데도 겹침이 3 이라 점유가 절반을 넘는다.
+
+</details>
+
+**2.** 어떤 계의 분배 함수가 $Z = A\,V^N\beta^{-3N/2}$ ($A$ 는 상수)이다. 평균 에너지 $U$, 압력 $p$, 정적 열용량 $C_V$ 를 구하시오.
+
+<details><summary>정답 및 해설</summary>
+
+$\ln Z = \ln A + N\ln V - \tfrac32N\ln\beta$. $U = -\partial\ln Z/\partial\beta = \tfrac32N/\beta = \tfrac32Nk_\mathrm{B}T$. $F = -k_\mathrm{B}T\ln Z$ 에서 $p = -\partial F/\partial V = k_\mathrm{B}T\,N/V$, 곧 $pV = Nk_\mathrm{B}T$. $C_V = \tfrac32Nk_\mathrm{B}$. 단원자 이상 기체이다(상수 $A$ 는 $S$ 와 $F$ 에만 들어간다).
+
+</details>
+
+**3.** 서로 상호작용하지 않는 전자 스핀(모멘트 크기 $\mu_\mathrm{B}$)이 4.2 K, 2.0 T 에 있다. 편극 $\langle\mathcal{M}\rangle/N\mu_\mathrm{B}$ 를 구하고, 퀴리 법칙(선형 근사)이 몇 % 틀리는지 구하시오.
+
+<details><summary>정답 및 해설</summary>
+
+$x = \mu_\mathrm{B}B/k_\mathrm{B}T = (9.274\times10^{-24})(2.0)/[(1.381\times10^{-23})(4.2)] = 0.320$. 편극 $\tanh 0.320 = 0.309$. 퀴리 법칙은 $x = 0.320$ 을 주므로 약 3 % 크게 잡는다.
+
+</details>
+
+**4.** 293.15 K 의 감속재와 평형을 이룬 열중성자($m_n = 1.675\times10^{-27}\ \mathrm{kg}$)의 가장 확률이 높은 속력 $v_p$, 그 속력의 운동 에너지, 드브로이 파장을 구하시오.
+
+<details><summary>정답 및 해설</summary>
+
+$v_p = \sqrt{2k_\mathrm{B}T/m_n} = 2.20\times10^3\ \mathrm{m/s}$. 운동 에너지 $\tfrac12m_nv_p^2 = k_\mathrm{B}T = 25.3\ \mathrm{meV}$. $\lambda = h/m_nv_p = 1.80\times10^{-10}\ \mathrm{m} = 1.80\ \text{Å}$ 로 원자 간격과 비슷하여, 열중성자가 결정 구조 분석에 쓰인다.
+
+</details>
+
+**5.** 고전 등분배 정리로 높은 온도의 입자당 열용량을 구하시오. (1) 표면 위를 자유롭게 미끄러지는 단원자 흡착 기체 (2) 표면의 한 자리에 묶여 세 방향으로 조화 진동하는 원자 (3) 회전은 자유롭고 진동은 얼어 있는 직선 분자 기체
+
+<details><summary>정답 및 해설</summary>
+
+(1) 운동 에너지 제곱항 2 개 → $k_\mathrm{B}$. (2) 운동 3 + 퍼텐셜 3 → $3k_\mathrm{B}$. (3) 병진 3 + 회전 2 → $\tfrac52k_\mathrm{B}$. 제곱항 하나가 $\tfrac12k_\mathrm{B}$ 이다. (1)과 (2)는 같은 원자라도 '붙잡혀 있는가'에 따라 열용량이 다르다.
+
+</details>
+
+### 응용
+
+**6.** 원자 $N_a$ 개로 된 나노 결정을 아인슈타인 모형($3N_a$ 개의 진동자, $\theta_E$)으로 다룬다. $N_a = 500$, $T = \theta_E$ 에서 영점 에너지를 뺀 열 에너지의 상대 요동 $\sqrt{\langle(\Delta E)^2\rangle}/(U - E_0)$ 를 구하고, $N_a$ 의존성을 말하시오.
+
+<details><summary>정답 및 해설</summary>
+
+$x = 1$ 에서 진동자 하나의 평균 양자 수 $\bar n = 1/(e - 1) = 0.582$, 분산 $\langle(\Delta n)^2\rangle = e/(e - 1)^2 = 0.921$. 독립 진동자 $3N_a$ 개이므로
+
+$$
+\frac{\sqrt{3N_a(0.921)}}{3N_a(0.582)} = \frac{1}{0.582}\sqrt{\frac{0.921}{1500}} = 0.043 .
+$$
+
+약 4 % 이다. 상대 요동은 $1/\sqrt{N_a}$ 에 비례하므로 1 mol 이면 $10^{-12}$ 정도로 줄어든다.
+
+</details>
+
+**7.** 어떤 상자성 소금의 저온 열용량이 아래와 같이 봉우리를 보인다. 봉우리는 $T^* = 1.50\ \mathrm{K}$, 높이 $8.5\ \mathrm{J/(mol\cdot K)}$ 이고, 이온의 준위는 두 무리(겹침 $g_0$, $g_1$)로 나뉜다고 본다. ④ 의 봉우리 표로 $g_1/g_0$ 와 간격 $\Delta/k_\mathrm{B}$ 를 정하고, 봉우리 아래 넓이 $\int (C/T)\,dT$ 가 얼마여야 하는지 말하시오. (바닥은 겹치지 않는다고 한다.)
+
+<!-- 그림 요청: 실험 열용량 자료처럼 보이는 그래프. 가로축 T (0~6 K), 세로축 C (J/(mol·K), 0~10). 0.3~6 K 사이에 점 20 개 정도가 g₁/g₀ = 3, Δ/k_B = 4.27 K 의 쇼트키 곡선을 따라 찍혀 있고, 봉우리 (1.50 K, 8.5 J/(mol·K)) 에 눈금선. 곡선 식이나 g, Δ 값은 적지 않는다. -->
+
+<details><summary>정답 및 해설</summary>
+
+$C^*/R = 8.5/8.314 = 1.02$ 로 표의 $g_1/g_0 = 3$ 열(1.023)과 맞는다. 그 열의 $x^* = 2.84$ 에서 $\Delta/k_\mathrm{B} = 2.84 \times 1.50 = 4.27\ \mathrm{K}$. $g_0 = 1$ 이면 $g_1 = 3$ 으로 이온당 상태가 4 개이므로, $T \to 0$ 에서 $\infty$ 까지 엔트로피 증가는 $\int(C/T)\,dT = R\ln 4 = 11.5\ \mathrm{J/(mol\cdot K)}$ 여야 한다. 이 넓이 확인이 '준위 개수 세기'의 독립 검증이 된다.
+
+</details>
+
+**8.** $\mathrm{Cr^{3+}}$ 이온은 결정장 때문에 궤도가 얼어 $J = S = 3/2$, $g_J = 2.00$ 으로 행동한다. (1) $\mu_\text{eff}$ 와 몰 퀴리 상수 (2) 300 K 의 몰 감수율 (3) 2.0 K 에서 $M/M_\text{sat} = 0.50$ 이 되는 자기장을 구하시오. ($B_{3/2}(x) = 0.50$ 의 해는 $x = 1.01$)
+
+<details><summary>정답 및 해설</summary>
+
+(1) $\mu_\text{eff} = 2\sqrt{\tfrac32\cdot\tfrac52}\,\mu_\mathrm{B} = 3.87\,\mu_\mathrm{B}$. 예제 5 의 $1.571\times10^{-6}$ 에 $\mu_\text{eff}^2/\mu_\mathrm{B}^2 = 15$ 를 곱해 $C_\text{mol} = 2.36\times10^{-5}\ \mathrm{m^3\,K/mol}$. (2) $\chi_\text{mol} = C_\text{mol}/T = 7.85\times10^{-8}\ \mathrm{m^3/mol}$. (3) $x = g_J\mu_\mathrm{B}JB/k_\mathrm{B}T = 1.01$ 에서
+
+$$
+B = \frac{1.01\,(1.381\times10^{-23})(2.0)}{2.00\,(9.274\times10^{-24})(1.5)} = 1.0\ \mathrm{T}.
+$$
+
+퀴리 법칙 $(J+1)x/3J$ 은 이 $x$ 에서 0.56 을 주어 이미 10 % 넘게 어긋난다.
+
+</details>
+
+**9.** $\mathrm{F_2}$ ($\theta_V \approx 1319\ \mathrm{K}$, $\theta_R \approx 1.3\ \mathrm{K}$)의 정적 몰 열용량을 300 K 와 1000 K 에서 구하시오(전자 들뜸 무시).
+
+<details><summary>정답 및 해설</summary>
+
+회전은 완전히 풀려 병진·회전 몫이 $\tfrac52R$. 진동 몫은 아인슈타인 함수 $x^2e^x/(e^x - 1)^2$ 이다. 300 K: $x = 4.40$, 진동 몫 $0.244R$ → $C_{V,m} = 2.744R = 22.8\ \mathrm{J/(mol\cdot K)}$. 1000 K: $x = 1.32$, 진동 몫 $0.867R$ → $3.367R = 28.0\ \mathrm{J/(mol\cdot K)}$. 결합이 약한 $\mathrm{F_2}$ 는 실온에서도 진동이 조금 풀려 있다.
+
+</details>
+
+### 융합·서술형
+
+**10.** [천문] 1941 년 성간 구름의 $\mathrm{CN}$ 분자 흡수선에서, 회전 준위 $J = 1$ 과 $J = 0$ 에 있는 분자 수의 비가 약 0.41 로 측정되었다. $\mathrm{CN}$ 의 회전 상수는 $\tilde B = 1.891\ \mathrm{cm^{-1}}$ ($\theta_R = hc\tilde B/k_\mathrm{B}$)이다. (1) 회전 온도를 구하시오. (2) 그 온도에서 $N_{J=2}/N_{J=0}$ 은? (3) 이 측정이 나중에 어떤 의미로 재해석되었는지 서술하시오.
+
+<!-- 그림 요청: 성간 CN 흡수선 개념도. 밝은 별 → 성간 구름(CN 분자) → 지구 망원경 경로를 그리고, 아래에 회전 준위 J = 0, 1, 2 사다리와 J = 0 → 1(R(0)), J = 1 → 2(R(1)) 흡수 화살표, 그 옆에 R(0) 선이 깊고 R(1) 선이 얕은 흡수 스펙트럼 모식도. 측정 비율이나 온도는 적지 않는다. -->
+
+<details><summary>정답 및 해설</summary>
+
+(1) $\theta_R = (1.4388\ \mathrm{cm\,K})(1.891\ \mathrm{cm^{-1}}) = 2.72\ \mathrm{K}$. $N_1/N_0 = 3e^{-2\theta_R/T} = 0.41$ 에서 $T = 2\theta_R/\ln(3/0.41) = 2.73\ \mathrm{K}$.
+(2) $N_2/N_0 = 5e^{-6\theta_R/T} = 5e^{-5.98} = 0.013$. 그래서 $J = 2$ 선은 거의 보이지 않는다.
+(3) 성간 공간은 충돌이 드물어 분자의 회전 준위가 주변 복사장과 평형을 이룬다. 당시에는 '의미를 알 수 없는 온도'로 남았으나, 1965 년 우주 배경 복사(약 2.7 K)가 발견된 뒤 이 값이 그 복사의 온도를 처음 잰 것으로 재해석되었다.
+
+**채점 포인트** ① 겹침 $2J + 1$ 을 넣은 볼츠만 비 ② $T$ 를 풀어 2.7 K 근처 ③ $J = 2$ 의 작은 점유 ④ 분자-복사 평형과 우주 배경 복사의 연결
+
+</details>
+
+**11.** [생물물리] 298 K 물속에서 광학 집게에 잡힌 지름 1 μm 구슬의 한 방향 위치 표준 편차가 20.0 nm 이다. (1) 덫의 용수철 상수 $K$ 를 pN/μm 단위로 구하시오. (2) 분자 모터가 구슬을 50 nm 끌어당겼다면 모터의 힘은? (3) 이 방법에 고전 등분배 정리를 써도 되는 까닭을 진동수 크기로 서술하시오.
+
+<!-- 그림 요청: 광학 집게 모식도와 위치 분포. 위: 집속 레이저 빔 속에 잡힌 구슬, 구슬에 붙은 DNA 가닥이 유리판의 분자 모터로 이어진 그림. 아래: 구슬 x 위치의 히스토그램(가운데 0, 가우스 모양)과 그것에 맞춘 종 모양 곡선. 표준 편차 값은 적지 않는다. -->
+
+<details><summary>정답 및 해설</summary>
+
+(1) $K\langle x^2\rangle = k_\mathrm{B}T$ 에서 $K = (1.381\times10^{-23})(298)/(20.0\times10^{-9})^2 = 1.03\times10^{-5}\ \mathrm{N/m} = 10.3\ \mathrm{pN/\mu m}$.
+(2) $F = K\,\Delta x = 0.51\ \mathrm{pN}$.
+(3) 구슬의 운동은 물속에서 과감쇠되어 특성 진동수가 kHz 정도이고, $\hbar\omega$ 는 $k_\mathrm{B}T$ 의 $10^{-10}$ 배쯤에 지나지 않는다. 준위 간격이 $k_\mathrm{B}T$ 보다 한없이 작으므로 고전 극한이 정확하며, 퍼텐셜이 제곱항이므로 ⑦ 의 등분배가 그대로 성립한다.
+
+**채점 포인트** ① $\tfrac12K\langle x^2\rangle = \tfrac12k_\mathrm{B}T$ ② 단위 환산 ③ $\hbar\omega \ll k_\mathrm{B}T$ 라는 고전 조건 ④ 제곱 퍼텐셜(조화 근사) 언급
+
+</details>
+
+### 실력 다지기
+
+**12.** 맥스웰 분포를 따르는 기체에서 병진 운동 에너지가 $5k_\mathrm{B}T$ 보다 큰 분자의 비율을 구하고, $e^{-5}$ 와 비교하시오. 그 분자들의 평균 운동 에너지도 구하시오. ($\int_y^\infty 2\sqrt{\epsilon/\pi}\,e^{-\epsilon}d\epsilon = \operatorname{erfc}\sqrt y + 2\sqrt{y/\pi}\,e^{-y}$)
+
+<details><summary>정답 및 해설</summary>
+
+$\epsilon = E/k_\mathrm{B}T$ 의 분포는 $2\sqrt{\epsilon/\pi}\,e^{-\epsilon}$ 이다. $y = 5$: $\operatorname{erfc}\sqrt5 = 0.0016$, $2\sqrt{5/\pi}\,e^{-5} = 0.0170$ 이므로 합 $0.0186$. $e^{-5} = 0.0067$ 의 약 2.8 배이다. 높은 에너지 쪽 상태 밀도 $\propto\sqrt E$ 가 볼츠만 인자를 키우기 때문이다. 이 분자들의 평균 에너지는 수치 적분으로 $6.08\,k_\mathrm{B}T$ 이다. 문턱 바로 위에 몰려 있으므로 대략 $(5 + 1)k_\mathrm{B}T$ 로 어림할 수 있다.
+
+</details>
+
+**13.** 아인슈타인 고체 1 mol 이 $T = \theta_E$ 에 있다. 분배 함수로 몰 엔트로피를 구하고, 열·통계물리학 2 의 겹침수 식 $S/3Nk_\mathrm{B} = (1 + \bar q)\ln(1 + \bar q) - \bar q\ln\bar q$ 와 같은 값인지 확인하시오. 또 $(F - E_0)$ 와 $(U - E_0)$ 를 $R\theta_E$ 단위로 구하시오($E_0$ 는 영점 에너지).
+
+<details><summary>정답 및 해설</summary>
+
+$x = 1$: $S/3Nk_\mathrm{B} = x/(e^x - 1) - \ln(1 - e^{-x}) = 0.5820 + 0.4587 = 1.0407$, $S_m = 3R(1.0407) = 25.96\ \mathrm{J/(mol\cdot K)}$. 겹침수 식에 $\bar q = 0.5820$ 을 넣으면 $1.5820\ln1.5820 - 0.5820\ln0.5820 = 0.7256 + 0.3151 = 1.0407$ 로 같다. $(F - E_0)/R\theta_E = 3\ln(1 - e^{-1}) = -1.376$, $(U - E_0)/R\theta_E = 3/(e - 1) = 1.746$. 확인: $(U - F)/T = R(1.746 + 1.376) = 3.122R = S_m$.
+
+</details>
+
+**14.** 단원자 이상 기체 1 mol 이 300 K 에 있다. 자쿠어–테트로데 식만 써서 (1) 가역 단열 팽창으로 부피를 두 배로 할 때의 나중 온도 (2) 같은 부피 증가를 자유 팽창으로 할 때의 엔트로피 변화를 구하시오.
+
+<details><summary>정답 및 해설</summary>
+
+$S = Nk_\mathrm{B}[\ln(V/N\lambda_\mathrm{th}^3) + \tfrac52]$ 이고 $\lambda_\mathrm{th}^3 \propto T^{-3/2}$ 이다. (1) $S$ 일정이면 $VT^{3/2}$ 일정, $T_2 = 300\times2^{-2/3} = 189\ \mathrm{K}$. (2) $T$ 가 그대로이므로 $\Delta S = R\ln2 = 5.76\ \mathrm{J/K}$. 같은 부피 변화라도 $\lambda_\mathrm{th}$ 를 통해 온도가 엔트로피에 들어가는 방식이 두 결과를 가른다.
+
+</details>
+
+### 도전
+
+**15.** ③ 의 $p = \langle -\partial E_s/\partial V\rangle$ 를 이용하여, 상자 속 비상대론적 자유 입자 기체(상호작용 없음)는 양자 통계와 상관없이 $pV = \tfrac23U$ 임을 보이시오. 에너지가 운동량에 비례하는 초상대론적 입자이면 어떻게 되는가?
+
+<details><summary>정답 및 해설</summary>
+
+한 변 $L$ 인 상자의 준위는 $\varepsilon = \hbar^2k^2/2m$, $k \propto 1/L = V^{-1/3}$ 이므로 각 다체 상태의 에너지 $E_s \propto V^{-2/3}$, 곧 $\partial E_s/\partial V = -\tfrac23E_s/V$. 평균하면 $p = \tfrac23\langle E_s\rangle/V$, 즉 $pV = \tfrac23U$. 상태의 점유 방식(보스·페르미·고전)은 $E_s$ 의 $V$ 의존성을 바꾸지 않으므로 어느 통계에서나 성립한다. 초상대론적이면 $\varepsilon = \hbar ck \propto V^{-1/3}$ 이므로 $pV = \tfrac13U$ (광자 기체의 복사압).
+
+**채점 포인트** ① 준위의 $V^{-2/3}$ 비례 ② 다체 상태 에너지로의 확장 ③ 평균을 취해 $pV = 2U/3$ ④ 통계와 무관한 까닭 ⑤ 초상대론 $\tfrac13$
+
+</details>
+
+**16.** 상호작용하지 않는 자기 모멘트 계의 분배 함수 $Z = \sum_s e^{\beta B\mathcal{M}_s}$ 에서 출발하여 요동–응답 관계
+
+$$
+\frac{\partial\langle\mathcal{M}\rangle}{\partial B} = \beta\,\langle(\Delta\mathcal{M})^2\rangle
+$$
+
+를 증명하시오. 이것을 $B \to 0$ 의 스핀 $J$ 이온 $N$ 개에 적용하여 퀴리 법칙을 다시 얻으시오.
+
+<details><summary>정답 및 해설</summary>
+
+$\langle\mathcal{M}\rangle = \beta^{-1}\partial\ln Z/\partial B$ 이므로 $\partial\langle\mathcal{M}\rangle/\partial B = \beta^{-1}\partial^2\ln Z/\partial B^2 = \beta^{-1}\cdot\beta^2(\langle\mathcal{M}^2\rangle - \langle\mathcal{M}\rangle^2)$. ② 의 $\langle(\Delta E)^2\rangle = k_\mathrm{B}T^2C_V$ 와 같은 구조로, 이번에는 $\beta B$ 가 '미분 변수'이다. $B = 0$ 에서는 모든 $m_J$ 가 같은 확률이고 이온끼리 독립이므로 $\langle\mathcal{M}\rangle = 0$, $\langle(\Delta\mathcal{M})^2\rangle = N g_J^2\mu_\mathrm{B}^2\langle m_J^2\rangle$, $\langle m_J^2\rangle = \tfrac13J(J+1)$. 따라서 $\partial\langle\mathcal{M}\rangle/\partial B = Ng_J^2\mu_\mathrm{B}^2J(J+1)/3k_\mathrm{B}T$ 로 ⑤ 의 퀴리 법칙과 같다. 자기장을 걸지 않은 계의 '출렁임'이 자기장에 대한 응답을 정한다.
+
+**채점 포인트** ① $\ln Z$ 의 2 차 도함수 = 분산 ② $\langle m_J^2\rangle = J(J+1)/3$ ③ 이온 사이의 독립성(분산의 덧셈) ④ 퀴리 상수 일치
+
+</details>
+
+**17.** 겹치지 않은 한 입자 상태가 $M$ 개이고(에너지 모두 0) 같은 입자가 두 개 있다. (1) 입자를 구별하면 상태 수는 $M^2$, 고전 근사 $Z_1^2/2!$ 은 $M^2/2$ 이다. 보스 입자와 페르미 입자의 정확한 상태 수를 구하고 비교하시오. (2) 에너지가 다른 일반적인 경우 정확한 두 입자 분배 함수가 $\tfrac12[Z_1(\beta)^2 \pm Z_1(2\beta)]$ 임을 보이고, 상자 속 병진 운동에서 보정의 상대 크기 $Z_1(2\beta)/Z_1(\beta)^2$ 을 $\lambda_\mathrm{th}$ 로 나타내어 ⑩ 의 묽은 기체 조건과 연결하시오.
+
+<details><summary>정답 및 해설</summary>
+
+(1) 보스: 서로 다른 상태 $\binom M2$ + 같은 상태 $M$ = $M(M+1)/2$. 페르미: $\binom M2 = M(M-1)/2$. $M^2/2$ 는 둘의 산술 평균이고, 상대 차이 $1/M$ 은 $M \gg 1$ 이면 사라진다.
+(2) 두 입자가 다른 상태 $i \ne j$ 에 있는 항은 순서 무관하게 한 번: $\tfrac12[(\sum_i e^{-\beta\varepsilon_i})^2 - \sum_i e^{-2\beta\varepsilon_i}]$. 보스는 같은 상태 항 $\sum_i e^{-2\beta\varepsilon_i}$ 를 더하고, 페르미는 더하지 않는다. 그러므로 $Z_2 = \tfrac12[Z_1(\beta)^2 \pm Z_1(2\beta)]$. 병진에서는 $Z_1(\beta) = V/\lambda_\mathrm{th}^3$ 이고 $\beta \to 2\beta$ 이면 $\lambda_\mathrm{th}$ 가 $\sqrt2$ 배이므로 $Z_1(2\beta) = V/(2^{3/2}\lambda_\mathrm{th}^3)$, 따라서
+
+$$
+\frac{Z_1(2\beta)}{Z_1(\beta)^2} = \frac{\lambda_\mathrm{th}^3}{2^{3/2}V}.
+$$
+
+$N$ 개로 일반화하면 보정의 크기는 $n\lambda_\mathrm{th}^3 = n/n_Q$ 정도이다. ⑩ 의 조건 $n \ll n_Q$ 가 바로 $Z_1^N/N!$ 이 정확해지는 조건이며, 이 보정을 체계적으로 다루는 일은 열·통계물리학 5 에서 한다.
+
+**채점 포인트** ① 보스·페르미 상태 수 ② $Z_1^2/2$ 가 둘의 평균이라는 관찰 ③ $Z_1(2\beta)$ 항의 출처 ④ $\lambda_\mathrm{th}^3/V$ 와 $n/n_Q$ 의 연결
+
+</details>

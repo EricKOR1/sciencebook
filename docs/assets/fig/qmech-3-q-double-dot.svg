@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 330" class="fig-small" role="img" aria-labelledby="t-qmech-3-q-double-dot d-qmech-3-q-double-dot">
+  <title id="t-qmech-3-q-double-dot">그림 양자역학 3-12 문제 8의 이중 양자 점</title>
+  <desc id="d-qmech-3-q-double-dot">가로축 위치, 세로축 전자의 퍼텐셜 에너지. 네모 우물 두 개(왼쪽 L, 오른쪽 R) 사이에 얇은 장벽이 있다. 왼쪽 우물의 준위는 +ε/2, 오른쪽은 −ε/2 높이에 있고, 장벽을 사이에 둔 터널 결합이 t_c이다. 우물 아래 두 게이트 전극의 전압으로 ε을 조절한다.</desc>
+  <style>
+    .q3dd-sink{fill:none;stroke:var(--fig-ink)}
+    .q3dd-fink{fill:var(--fig-ink);stroke:none}
+    .q3dd-tink{fill:var(--fig-ink)}
+    .q3dd-smuted{fill:none;stroke:var(--fig-muted)}
+    .q3dd-fmuted{fill:var(--fig-muted);stroke:none}
+    .q3dd-tmuted{fill:var(--fig-muted)}
+    .q3dd-sline{fill:none;stroke:var(--fig-line)}
+    .q3dd-fline{fill:var(--fig-line);stroke:none}
+    .q3dd-tline{fill:var(--fig-line)}
+    .q3dd-sblue{fill:none;stroke:var(--fig-blue)}
+    .q3dd-fblue{fill:var(--fig-blue);stroke:none}
+    .q3dd-tblue{fill:var(--fig-blue)}
+    .q3dd-sred{fill:none;stroke:var(--fig-red)}
+    .q3dd-fred{fill:var(--fig-red);stroke:none}
+    .q3dd-tred{fill:var(--fig-red)}
+    .q3dd-sgreen{fill:none;stroke:var(--fig-green)}
+    .q3dd-fgreen{fill:var(--fig-green);stroke:none}
+    .q3dd-tgreen{fill:var(--fig-green)}
+    .q3dd-samber{fill:none;stroke:var(--fig-amber)}
+    .q3dd-famber{fill:var(--fig-amber);stroke:none}
+    .q3dd-tamber{fill:var(--fig-amber)}
+    .q3dd-sviolet{fill:none;stroke:var(--fig-violet)}
+    .q3dd-fviolet{fill:var(--fig-violet);stroke:none}
+    .q3dd-tviolet{fill:var(--fig-violet)}
+    .q3dd-steal{fill:none;stroke:var(--fig-teal)}
+    .q3dd-fteal{fill:var(--fig-teal);stroke:none}
+    .q3dd-tteal{fill:var(--fig-teal)}
+    .q3dd-saccent{fill:none;stroke:var(--fig-accent)}
+    .q3dd-faccent{fill:var(--fig-accent);stroke:none}
+    .q3dd-taccent{fill:var(--fig-accent)}
+    .q3dd-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .q3dd-fsred{fill:var(--fig-soft-red);stroke:none}
+    .q3dd-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .q3dd-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .q3dd-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .q3dd-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .q3dd-fpaper{fill:var(--fig-paper)}
+    .q3dd-fpanel{fill:var(--fig-panel)}
+    .q3dd-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .q3dd-it{font-style:italic}
+    .q3dd-b{font-weight:600}
+  </style>
+  <polyline points="30.0,50.0 70.0,50.0 70.0,200.0 210.0,200.0 210.0,70.0 240.0,70.0 240.0,200.0 380.0,200.0 380.0,50.0 420.0,50.0" class="q3dd-sink" style="stroke-width:2.4;stroke-linejoin:round"/>
+  <line x1="15.0" y1="135.0" x2="450.0" y2="135.0" class="q3dd-smuted" style="stroke-width:1;stroke-dasharray:3 4"/>
+  <text x="452.0" y="139.0" class="q3dd-tmuted" style="font-size:13px" text-anchor="start">0</text>
+  <line x1="95.0" y1="107.0" x2="185.0" y2="107.0" class="q3dd-sblue" style="stroke-width:3"/>
+  <line x1="265.0" y1="163.0" x2="355.0" y2="163.0" class="q3dd-sred" style="stroke-width:3"/>
+  <text x="140.0" y="97.0" class="q3dd-tblue" style="font-size:15px" text-anchor="middle">+<tspan class="q3dd-it">ε</tspan>/2</text>
+  <text x="310.0" y="185.0" class="q3dd-tred" style="font-size:15px" text-anchor="middle">−<tspan class="q3dd-it">ε</tspan>/2</text>
+  <line x1="225.0" y1="129.0" x2="256.0" y2="129.0" class="q3dd-sviolet" style="stroke-width:1.6"/>
+  <polygon points="262.0,129.0 255.0,132.4 255.0,125.6" class="q3dd-fviolet"/>
+  <line x1="225.0" y1="129.0" x2="194.0" y2="129.0" class="q3dd-sviolet" style="stroke-width:1.6"/>
+  <polygon points="188.0,129.0 195.0,125.6 195.0,132.4" class="q3dd-fviolet"/>
+  <text x="225.0" y="149.0" class="q3dd-tviolet q3dd-halo" style="font-size:15px" text-anchor="middle"><tspan class="q3dd-it">t</tspan><tspan dy="4" style="font-size:11px">c</tspan><tspan dy="-4">​</tspan></text>
+  <text x="140.0" y="190.0" class="q3dd-tink q3dd-b" style="font-size:15px" text-anchor="middle">L</text>
+  <text x="310.0" y="190.0" class="q3dd-tink q3dd-b" style="font-size:15px" text-anchor="middle">R</text>
+  <rect x="90.0" y="240.0" width="100.0" height="26.0" rx="3" class="q3dd-fsamber" style="stroke:var(--fig-amber);stroke-width:1.4"/>
+  <text x="140.0" y="258.0" class="q3dd-tink" style="font-size:13px" text-anchor="middle">게이트</text>
+  <rect x="260.0" y="240.0" width="100.0" height="26.0" rx="3" class="q3dd-fsamber" style="stroke:var(--fig-amber);stroke-width:1.4"/>
+  <text x="310.0" y="258.0" class="q3dd-tink" style="font-size:13px" text-anchor="middle">게이트</text>
+  <text x="225.0" y="292.0" class="q3dd-tmuted" style="font-size:13px" text-anchor="middle">두 게이트 전압의 차로 <tspan class="q3dd-it">ε</tspan> 조절</text>
+  <line x1="22.0" y1="230.0" x2="22.0" y2="47.0" class="q3dd-sink" style="stroke-width:1.3"/>
+  <polygon points="22.0,40.0 25.6,48.0 18.4,48.0" class="q3dd-fink"/>
+  <text x="14.0" y="135.0" class="q3dd-tink" style="font-size:13px" text-anchor="middle" transform="rotate(-90 14.0 135.0)">전자의 퍼텐셜 에너지</text>
+  <line x1="30.0" y1="316.0" x2="443.0" y2="316.0" class="q3dd-sink" style="stroke-width:1.3"/>
+  <polygon points="450.0,316.0 442.0,319.6 442.0,312.4" class="q3dd-fink"/>
+  <text x="446.0" y="308.0" class="q3dd-tink" style="font-size:13px" text-anchor="end">위치</text>
+</svg>
