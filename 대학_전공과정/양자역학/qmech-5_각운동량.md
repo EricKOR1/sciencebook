@@ -52,7 +52,7 @@ flowchart LR
     D --> E["구면 조화 함수<br/>Y_l^m"]
     C --> E
     E --> F["반정수가 빠지는 까닭<br/>홀짝성"]
-    B --> G["회전의 생성원<br/>exp(−iφ n·J/ħ)"]
+    B --> G["회전의 생성원<br/>회전 연산자 U"]
     G --> H["행렬 표현<br/>j = 1, d¹(β)"]
     C --> H
     C --> I["강체 회전자<br/>원심력 뒤틀림·대칭 팽이"]
@@ -216,10 +216,10 @@ $$
 여기에 $\epsilon_{lab}$ 을 곱해 더하고 디딤돌 1의 축약 공식을 쓴다. 첫 항은 $\epsilon_{lab}\epsilon_{iac}=\delta_{bc}\delta_{li}-\delta_{bi}\delta_{lc}$ 이므로 $\delta_{il}\hat{\mathbf r}\cdot\hat{\mathbf p}-\hat x_l\hat p_i$, 둘째 항은 $\epsilon_{lab}\epsilon_{ibc}=\delta_{lc}\delta_{ai}-\delta_{li}\delta_{ac}$ 이므로 $\hat x_i\hat p_l-\delta_{il}\hat{\mathbf r}\cdot\hat{\mathbf p}$ 가 된다. $\hat{\mathbf r}\cdot\hat{\mathbf p}$ 항은 지워지고 $\hat x_i\hat p_l-\hat x_l\hat p_i=\epsilon_{ilk}\hat L_k$ 만 남는다.
 
 $$
-\boxed{\;[\hat L_i,\hat L_j]=i\hbar\,\epsilon_{ijk}\hat L_k\;}\qquad\text{곧}\quad [\hat L_x,\hat L_y]=i\hbar\hat L_z\ \text{와 그 순환}
+\boxed{\;[\hat L_i,\hat L_j]=i\hbar\,\epsilon_{ijk}\hat L_k\;}
 $$
 
-물리화학 8 '각운동량의 양자역학'에서 한 성분을 직접 전개해 얻은 결과를 세 성분 모두에 대해 한 번에 얻었다.
+곧 $[\hat L_x,\hat L_y]=i\hbar\hat L_z$ 와 그 순환($x\to y\to z\to x$)이다. 물리화학 8 '각운동량의 양자역학'에서 한 성분을 직접 전개해 얻은 결과를 세 성분 모두에 대해 한 번에 얻었다.
 
 #### 벡터 연산자와 스칼라 연산자
 
@@ -243,6 +243,8 @@ $$
 | $\hat p_x,\ \hat p_y,\ \hat p_z$ | 벡터 | $i\hbar\hat p_y,\ -i\hbar\hat p_x,\ 0$ |
 | $\hat r^2,\ \hat p^2,\ \hat L^2,\ V(\lvert\hat{\mathbf r}\rvert)$ | 스칼라 | 0 |
 | $\hat x^2+\hat y^2$ | $z$ 축 둘레로만 불변 | 0 ($\hat L_x$ 와는 교환하지 않는다) |
+
+<!-- 그림 요청: 벡터 연산자의 뜻을 보이는 그림. 왼쪽: xy 평면에서 위치 벡터 r 을 z 축 둘레로 작은 각 ε 만큼 돌린 r′ (성분 x′ = x − εy, y′ = y + εx 를 표시). 오른쪽: 같은 회전에서 길이 |r| 만 표시하고 "스칼라는 그대로". 두 그림 아래에 각각 "[L_z, x] = iħy, [L_z, y] = −iħx" 와 "[L_z, r²] = 0". -->
 
 #### 각운동량의 보존과 양자 토크
 
@@ -270,6 +272,8 @@ $$
 **풀이** (1) $V(r)$ 이므로 $\hat L_x,\hat L_y,\hat L_z$ 와 $\hat L^2$ 이 모두 보존된다.
 (2) $V$ 는 $z$ 와 $\sqrt{x^2+y^2}$ 에만 의존한다. $\phi$ 에 무관하므로 $\partial_\phi V=0$, 곧 $[\hat L_z,V]=0$ 이고 $\hat L_z$ 만 보존된다. $\hat L^2$ 은 보존되지 않는다. 토크는 $\hat{\mathbf r}\times(-\nabla V)$ 의 $x$, $y$ 성분이다. 이원자 분자의 전자 상태를 $l$ 이 아니라 $z$ 성분 양자수(분자 분광학의 $\Lambda$)로 분류하는 까닭이다.
 (3) $eEz$ 는 $\phi$ 에 무관하므로 $\hat L_z$ 는 보존된다. 그러나 $\hat{\mathbf r}\times(-eE\hat{\mathbf z})=-eE(y,-x,0)$ 이므로 $\hat L_x$, $\hat L_y$ 에는 토크 $-eEy$, $+eEx$ 가 걸린다.
+
+<!-- 그림 요청: 예제 2의 세 퍼텐셜 대칭 비교. (1) 수소 원자: 원점의 핵과 동심 구면 등퍼텐셜선, (2) H₂⁺: z 축 위 ±R/2 의 두 양성자와 z 축을 감싸는 회전 타원체 모양 등퍼텐셜선, z 축 둘레 회전 화살표, (3) 전기장 E ẑ 속 원자: 원점의 핵, 위쪽을 향한 평행한 전기장선, 아래쪽으로 조금 치우친 등퍼텐셜선. 각 그림 아래에 '보존: L_x, L_y, L_z', '보존: L_z', '보존: L_z'. -->
 
 **의미** 보존량은 대칭이 정한다. (3)에서 전기장은 $l$ 이 다른 상태를 섞지만(슈타르크 효과, 「시간 무관 섭동 이론」) $m$ 이 다른 상태는 섞지 않는다. 대칭을 먼저 보면 섭동 계산의 행렬 원소 대부분이 0임을 미리 안다.
 
@@ -392,7 +396,12 @@ $$
 같은 논리로 바닥 $m=j'$ 에서 $\hat J_-\lvert\lambda,j'\rangle=0$ 이고, $\hat J_+\hat J_-=\hat J^2-\hat J_z^2+\hbar\hat J_z$ 에서 $\lambda=j'(j'-1)$ 이다. 두 식을 같게 놓으면 $j(j+1)=j'(j'-1)$, 곧 $(j+j')(j-j'+1)=0$ 이다. $j'\le j$ 이므로 $j'=-j$ 이다. 바닥에서 꼭대기까지 $\hat J_+$ 로 정수 번($N$ 번) 올라가야 하므로 $j-(-j)=2j=N$ 이다.
 
 $$
-\boxed{\;\hat J^2\lvert j,m\rangle=j(j+1)\hbar^2\lvert j,m\rangle,\quad \hat J_z\lvert j,m\rangle=m\hbar\lvert j,m\rangle,\quad j=0,\tfrac12,1,\tfrac32,\dots,\quad m=-j,-j+1,\dots,j\;}
+\boxed{\;\begin{aligned}
+\hat J^2\lvert j,m\rangle&=j(j+1)\hbar^2\lvert j,m\rangle\\
+\hat J_z\lvert j,m\rangle&=m\hbar\lvert j,m\rangle\\
+j&=0,\tfrac12,1,\tfrac32,\dots\\
+m&=-j,-j+1,\dots,j
+\end{aligned}\;}
 $$
 
 이제부터 상태를 $\lvert j,m\rangle$ 로 쓴다. 이것이 물리화학 8 '각운동량 양자수는 정수만이 아니다'에서 결과로만 보았던 내용의 증명이다. 교환 관계는 반정수를 **금지하지 않는다.** 금지하는 것이 있다면 그것은 교환 관계 밖의 추가 조건이다(④).
@@ -410,7 +419,10 @@ $$
 위상은 자유롭게 고를 수 있는데, 관례로 $C_\pm$ 를 **양의 실수**로 고른다(콘던–쇼틀리 규약). 그러면
 
 $$
-\boxed{\;\hat J_\pm\lvert j,m\rangle=\hbar\sqrt{j(j+1)-m(m\pm1)}\;\lvert j,m\pm1\rangle=\hbar\sqrt{(j\mp m)(j\pm m+1)}\;\lvert j,m\pm1\rangle\;}
+\boxed{\;\begin{aligned}
+\hat J_\pm\lvert j,m\rangle&=\hbar\sqrt{j(j+1)-m(m\pm1)}\;\lvert j,m\pm1\rangle\\
+&=\hbar\sqrt{(j\mp m)(j\pm m+1)}\;\lvert j,m\pm1\rangle
+\end{aligned}\;}
 $$
 
 이다. $m=j$ 에서 $\hat J_+$ 의 계수, $m=-j$ 에서 $\hat J_-$ 의 계수가 저절로 0이 된다. 이 공식 하나로 $\hat J_x$, $\hat J_y$ 의 모든 행렬 원소가 정해진다(⑥).
@@ -439,6 +451,8 @@ $$
 
 이다. $j$ 가 커지면 $\theta_\text{min}\approx1/\sqrt j\to0$, 각운동량이 한 방향을 가리키는 고전적 모습에 다가간다.
 
+<!-- 그림 요청: j = 1 과 j = 3/2 의 벡터 모형 비교(같은 축척). 왼쪽 j = 1: 길이 √2 ≈ 1.41 인 벡터가 놓이는 원뿔 3개(m = 1: z 축과 45°, m = 0: xy 평면의 원판, m = −1: 135°). 오른쪽 j = 3/2: 길이 √15/2 ≈ 1.94, 원뿔 4개(m = 3/2: 39.2°, m = 1/2: 75.0°, m = −1/2: 105.0°, m = −3/2: 140.8°). z 축에 눈금 m 값을 표시하고 반지름 √(j(j+1)) 인 반원을 점선으로 그린다. j = 3/2 에는 xy 평면에 누운 원뿔이 없음을 화살표로 강조. -->
+
 <!-- 시뮬레이션 요청: (3D) 각운동량 벡터 모형과 사다리. 조작: j(1/2부터 4까지 1/2 간격), m(−j~j), '올림 J₊'·'내림 J₋' 단추, 표시 전환('원뿔'·'요동 벡터'). 보여 줄 것: 길이 √(j(j+1)) 인 벡터가 z 축과 cos θ = m/√(j(j+1)) 인 원뿔 위를 천천히 도는 모습(방위각은 정해지지 않음을 강조), 같은 j 의 2j+1 개 원뿔을 옅게 함께 표시, 단추를 누르면 벡터가 이웃 원뿔로 옮겨 가며 사다리 계수 ħ√(j(j+1) − m(m±1)) 을 표시하고 꼭대기·바닥에서는 '0 — 사다리 끝'을 표시. 옆 패널에 ⟨J_x²⟩ = ⟨J_y²⟩ = ½[j(j+1) − m²]ħ², 불확정성 곱과 하한 ½|m|ħ², 원뿔 반각을 수치로 표시해 m = ±j 에서만 등호가 됨을 보인다. 물리화학 8의 정적인 벡터 모형 그림과 달리 사다리 연산과 반정수 j 를 다루는 것이 초점이다. -->
 
 #### 예제 4 — $j=\tfrac32$ 의 사다리 계수
@@ -457,7 +471,7 @@ $\lvert\psi\rangle=\tfrac{1}{\sqrt2}\left(\lvert1,1\rangle+\lvert1,0\rangle\righ
 **풀이** (1) $\hat J_+\lvert1,0\rangle=\sqrt2\hbar\lvert1,1\rangle$, $\hat J_-\lvert1,1\rangle=\sqrt2\hbar\lvert1,0\rangle$ 이고 나머지 조합은 겹침이 없다. $\langle\hat J_+\rangle=\tfrac12\langle1,1\vert\hat J_+\vert1,0\rangle=\tfrac{\sqrt2}{2}\hbar$, $\langle\hat J_-\rangle=\langle\hat J_+\rangle^*=\tfrac{\sqrt2}{2}\hbar$. 따라서 $\langle J_x\rangle=\tfrac12(\langle\hat J_+\rangle+\langle\hat J_-\rangle)=\tfrac{\hbar}{\sqrt2}=0.707\hbar$, $\langle J_y\rangle=\tfrac{1}{2i}(\langle\hat J_+\rangle-\langle\hat J_-\rangle)=0$, $\langle J_z\rangle=\tfrac12(\hbar+0)=0.5\hbar$. 각은 $\tan\theta=0.707/0.5$ 에서 $\theta=54.7°$.
 (2) 왼쪽 $\sigma_{J_x}\sigma_{J_y}=\tfrac{\sqrt3}{4}\hbar^2=0.433\hbar^2$, 오른쪽 $\tfrac{\hbar}{2}\lvert\langle J_z\rangle\rvert=0.25\hbar^2$. 성립한다.
 
-**의미** 평균 벡터의 길이는 $\sqrt{0.5+0.25}\,\hbar=0.87\hbar$ 로, $\sqrt{j(j+1)}\hbar=1.41\hbar$ 보다 짧다. 겹친 상태의 벡터는 $xz$ 평면 쪽으로 기울어 있지만 요동이 커서 '평균'이 짧아진 것이다. ⑤에서 이렇게 기운 상태를 $\lvert1,1\rangle$ 을 회전시켜 정확히 만들 수 있는지 살펴본다(답: 이 상태는 회전으로 만들 수 없다. 문제 15).
+**의미** 평균 벡터의 길이는 $\sqrt{0.5+0.25}\,\hbar=0.87\hbar$ 로, $\sqrt{j(j+1)}\hbar=1.41\hbar$ 보다 짧다. 겹친 상태의 벡터는 $xz$ 평면 쪽으로 기울어 있지만 요동이 커서 '평균'이 짧아진 것이다. ⑤에서 이렇게 기운 상태를 $\lvert1,1\rangle$ 을 회전시켜 정확히 만들 수 있는지 살펴본다(답: 이 상태는 회전으로 만들 수 없다. 문제 14).
 
 #### 예제 6 — 팽이의 원뿔과 분자의 원뿔
 
@@ -665,6 +679,8 @@ $$
 
 이고, 이것은 고전 벡터를 돌린 성분의 변환과 같다. 스칼라 연산자는 각운동량과 교환하므로 회전해도 변하지 않는다.
 
+<!-- 그림 요청: 회전의 순서가 결과를 바꾸는 모습. 책(앞표지에 'A' 글자)을 두 줄로: 위 줄은 x 축 둘레 90° 회전 → y 축 둘레 90° 회전, 아래 줄은 y 축 둘레 90° → x 축 둘레 90°. 각 단계에 좌표축 x(오른쪽), y(안쪽), z(위)와 회전 화살표를 그리고 마지막 모습이 서로 다름을 보인다. 아래에 "R_x R_y ≠ R_y R_x → [J_x, J_y] = iħJ_z". -->
+
 #### 회전 대칭과 축퇴
 
 해밀토니안이 모든 회전에 대해 불변이면 $\hat U^\dagger\hat H\hat U=\hat H$, 작은 회전으로 쓰면 $[\hat H,\hat J_i]=0$ 이다. 그러면 ①처럼 각운동량이 보존되고, 또 $\hat H\hat J_\pm\lvert E,j,m\rangle=\hat J_\pm\hat H\lvert E,j,m\rangle=E\,\hat J_\pm\lvert E,j,m\rangle$ 이므로 **사다리 전체가 같은 에너지**를 가진다. 중심력 문제의 준위가 $m$ 에 무관하게 $2l+1$ 겹 축퇴인 까닭이다. 대칭이 깨지면 축퇴가 풀린다. $z$ 방향 자기장은 $\hat L_x$, $\hat L_y$ 대칭을 깨서 $m$ 이 다른 준위를 가른다(제이만 효과, 「시간 무관 섭동 이론」). 수소 원자에서 $l$ 이 다른 준위까지 겹치는 $n^2$ 축퇴는 회전 대칭보다 큰 숨은 대칭 때문이다(「3차원 문제와 수소 원자」).
@@ -690,6 +706,8 @@ $$
 $$
 
 확률은 $m=0$: $\cos^2\beta$, $m=\pm1$: 각각 $\tfrac12\sin^2\beta$ 이다.
+
+<!-- 그림 요청: 예제 9 풀이 그림. xz 평면 단면에서 z 축을 향한 p_z 아령(점선)과, y 축 둘레로 β = 50° 돌린 아령(실선, 엽의 방향 (sin β, 0, cos β)). 오른쪽에 막대그래프: m = 1, 0, −1 의 확률 ½sin²β = 0.29, cos²β = 0.41, ½sin²β = 0.29. -->
 
 **의미** 회전은 $l$ 을 바꾸지 않고 같은 $l$ 안의 $m$ 만 섞는다(회전 연산자가 $\hat J^2$ 과 교환하므로). $\beta=90°$ 이면 $\mathrm p_x$ 가 되어 $m=\pm1$ 이 반반이다. ⑥에서 이 계수들을 행렬 $d^1(\beta)$ 의 한 열로 다시 얻는다.
 
@@ -750,6 +768,8 @@ $$
 $$
 
 로 이어진다($Y_1^{\pm1}\propto\mp(x\pm iy)$, $Y_1^0\propto z$ 와 같은 대응). 빛의 원편광 단위 벡터 $(\hat{\mathbf x}\pm i\hat{\mathbf y})/\sqrt2$ 가 광자의 $m=\pm1$ 상태인 까닭이다.
+
+<!-- 그림 요청: j = 1 의 직교 기저와 구면 기저 대응. 왼쪽: 직교 단위 벡터 x̂, ŷ, ẑ. 오른쪽: ẑ 는 |1,0⟩, xy 평면에서 시계 반대 방향으로 도는 회전 벡터 그림에 "−(x̂ + iŷ)/√2 ↔ |1,1⟩", 시계 방향에 "(x̂ − iŷ)/√2 ↔ |1,−1⟩". 아래에 원편광 빛의 전기장 벡터가 도는 그림을 곁들여 "광자의 m = ±1". -->
 
 #### 회전 행렬 $d^1(\beta)$
 
@@ -830,7 +850,9 @@ $$
 \frac{E_J}{hc}=\tilde BJ(J+1)-\tilde D\,[J(J+1)]^2,\qquad \tilde D=\frac{4\tilde B^3}{\tilde\nu^2}
 $$
 
-이다. 물리화학 10 '원심력 뒤틀림'에서 결과로 주었던 식이다. 회전선은 $\tilde\nu_{J\to J+1}=2\tilde B(J+1)-4\tilde D(J+1)^3$ 으로 높은 $J$ 에서 간격이 좁아진다. $\tilde D/\tilde B=4(\tilde B/\tilde\nu)^2$ 이 작은 것은 회전 준위 간격이 진동 준위 간격보다 훨씬 작기(회전이 느리기) 때문이다.
+이다. 물리화학 10 '원심력 뒤틀림'에서 결과로 주었던 식이다.
+
+<!-- 그림 요청: 원심력 뒤틀림의 유효 퍼텐셜. 가로축 r(pm) 80~105, 세로축 E(r) = L²/(2μr²) + ½k(r − r_e)² 를 HF 값(μ = 0.957 u, k = 966 N/m, r_e = 91.68 pm)으로 J = 0, 10, 20 (L² = J(J+1)ħ²) 에 대해 세 곡선. 각 곡선의 최솟값 위치를 점으로 표시: J = 0 은 91.68 pm, J = 10 은 약 92.7 pm, J = 20 은 약 95.6 pm. 세로축은 각 곡선의 최솟값 근처가 보이도록 J 별로 위아래로 띄워 그리고, "회전이 빠를수록 결합이 늘어난다" 라는 화살표를 단다. --> 회전선은 $\tilde\nu_{J\to J+1}=2\tilde B(J+1)-4\tilde D(J+1)^3$ 으로 높은 $J$ 에서 간격이 좁아진다. $\tilde D/\tilde B=4(\tilde B/\tilde\nu)^2$ 이 작은 것은 회전 준위 간격이 진동 준위 간격보다 훨씬 작기(회전이 느리기) 때문이다.
 
 #### 예제 12 — HF 의 회전 스펙트럼과 뒤틀림
 
@@ -955,7 +977,7 @@ $$
 \hat J_+=\hbar\hat a_1^\dagger\hat a_2,\qquad \hat J_-=\hbar\hat a_2^\dagger\hat a_1,\qquad \hat J_z=\frac{\hbar}{2}\left(\hat a_1^\dagger\hat a_1-\hat a_2^\dagger\hat a_2\right)
 $$
 
-$[\hat a_i,\hat a_j^\dagger]=\delta_{ij}$ 만으로 이 셋이 각운동량 교환 관계를 만족함을 확인할 수 있다. 진동 양자가 모두 $n_1+n_2=N$ 개이면 $j=N/2$, $m=(n_1-n_2)/2$ 이다. 양자를 한쪽 진동자에서 다른 쪽으로 하나 옮기는 것이 사다리이고, $N$ 이 홀수이면 반정수 $j$ 가 저절로 나온다. 두 진동자의 물리적 정체가 무엇이든(빛의 두 편광, 이중 우물의 두 자리에 있는 보스 원자) 그 계는 각운동량처럼 행동한다. 그래서 편광 광학과 보스–아인슈타인 응축의 간섭계가 '스핀'의 언어로 기술된다. 2차원 등방 진동자의 축퇴 준위가 $\hat L_z$ 의 고유값 $N,N-2,\dots,-N$ 으로 갈리는 것(문제 17)도 같은 구조이다.
+$[\hat a_i,\hat a_j^\dagger]=\delta_{ij}$ 만으로 이 셋이 각운동량 교환 관계를 만족함을 확인할 수 있다. 진동 양자가 모두 $n_1+n_2=N$ 개이면 $j=N/2$, $m=(n_1-n_2)/2$ 이다. 양자를 한쪽 진동자에서 다른 쪽으로 하나 옮기는 것이 사다리이고, $N$ 이 홀수이면 반정수 $j$ 가 저절로 나온다. 두 진동자의 물리적 정체가 무엇이든(빛의 두 편광, 이중 우물의 두 자리에 있는 보스 원자) 그 계는 각운동량처럼 행동한다. 그래서 편광 광학과 보스–아인슈타인 응축의 간섭계가 '스핀'의 언어로 기술된다. 2차원 등방 진동자의 축퇴 준위가 $\hat L_z$ 의 고유값 $N,N-2,\dots,-N$ 으로 갈리는 것(문제 16)도 같은 구조이다.
 
 ### 맛보기 ② 위그너–에카르트 정리 — 기하와 동역학을 가르기
 
@@ -978,11 +1000,11 @@ $[\hat a_i,\hat a_j^\dagger]=\delta_{ij}$ 만으로 이 셋이 각운동량 교�
 ### 사례 1. 액체 수소 저장과 오르토·파라 변환
 
 - **원리** 동핵 분자의 회전 상태와 핵스핀 상태가 짝지어져 오르토($J$ 홀수)와 파라($J$ 짝수)가 생긴다(⑦, 예제 14).
-- **어디에 쓰이나** 실온의 수소는 오르토가 75 % 이다. 이것을 그대로 액화하면 탱크 속에서 오르토가 천천히 파라로 바뀌며 $J=1\to0$ 에너지(몰당 약 1.4 kJ)를 내놓는다. 정상 수소 몰당 약 1.06 kJ 로 수소의 증발열(약 0.90 kJ/mol)보다 크므로, 액체가 저절로 끓어 없어진다(문제 14). 그래서 수소 액화 공정은 산화 철 같은 상자성 촉매로 변환을 미리 끝낸 파라수소를 저장한다. 수소 에너지 운반의 효율을 좌우하는 문제가 각운동량의 홀짝성에서 나온다.
+- **어디에 쓰이나** 실온의 수소는 오르토가 75 % 이다. 이것을 그대로 액화하면 탱크 속에서 오르토가 천천히 파라로 바뀌며 $J=1\to0$ 에너지(몰당 약 1.4 kJ)를 내놓는다. 정상 수소 몰당 약 1.06 kJ 로 수소의 증발열(약 0.90 kJ/mol)보다 크므로, 액체가 저절로 끓어 없어진다(문제 13). 그래서 수소 액화 공정은 산화 철 같은 상자성 촉매로 변환을 미리 끝낸 파라수소를 저장한다. 수소 에너지 운반의 효율을 좌우하는 문제가 각운동량의 홀짝성에서 나온다.
 
 ### 사례 2. 레이저로 정렬한 분자와 회전 되살아남
 
-- **원리** 강체 회전자의 준위 $E_J=hc\tilde BJ(J+1)$ 에서 $J(J+1)$ 이 늘 짝수이므로 모든 위상 $e^{-iE_Jt/\hbar}$ 가 $t=1/2c\tilde B$ 마다 함께 처음으로 돌아온다(문제 18).
+- **원리** 강체 회전자의 준위 $E_J=hc\tilde BJ(J+1)$ 에서 $J(J+1)$ 이 늘 짝수이므로 모든 위상 $e^{-iE_Jt/\hbar}$ 가 $t=1/2c\tilde B$ 마다 함께 처음으로 돌아온다(문제 17).
 - **어디에 쓰이나** 짧고 센 레이저 펄스로 기체 분자들을 한 방향으로 순간 정렬시키면, 정렬은 곧 흩어졌다가 정확히 이 주기마다 되살아난다. 질소는 약 8.4 ps 이다. 이 '회전 되살아남'은 분자 축이 정렬된 순간에 분자를 이온화하거나 높은 차수 조화파를 만들어 분자 오비탈의 모양을 찍는 실험, 기체 속 빛의 펄스 압축에 쓰인다.
 
 ### 사례 3. 마이크로파 회전 분광과 성간 분자
@@ -1059,3 +1081,287 @@ $[\hat a_i,\hat a_j^\dagger]=\delta_{ij}$ 만으로 이 셋이 각운동량 교�
 
 ---
 
+## ✅ 개념 확인 문제
+
+### 기본
+
+**1.** 다음 교환자를 구하시오. (1) $[\hat L_z,\hat x\hat y]$ (2) $[\hat L_x,\hat p_y]$ (3) $[\hat L_z,\hat r^2]$
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $i\hbar(\hat y^2-\hat x^2)$ (2) $i\hbar\hat p_z$ (3) 0
+
+(1) $[\hat L_z,\hat x]\hat y+\hat x[\hat L_z,\hat y]=i\hbar\hat y^2-i\hbar\hat x^2$. $xy$ 는 $z$ 축 둘레 회전에서 $x^2-y^2$ 과 섞인다($\mathrm d_{xy}$ 와 $\mathrm d_{x^2-y^2}$ 이 같은 $\lvert m\rvert=2$ 의 실수 조합인 까닭).
+(2) $[\hat L_i,\hat p_l]=i\hbar\epsilon_{ilj}\hat p_j$ 에서 $\epsilon_{xyz}=1$.
+(3) $\hat r^2$ 은 스칼라 연산자이다.
+
+</details>
+
+**2.** 각 부분이 $\psi\propto(x+y+2z)/r$ 인 상태에서 (1) $L^2$ 측정값, (2) $L_z$ 측정의 확률 분포, (3) $\langle L_z\rangle$ 를 구하시오. (예제 8의 $x/r$, $y/r$ 전개와 $z/r=\sqrt{4\pi/3}\,Y_1^0$ 을 쓴다.)
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $2\hbar^2$ (2) $m=1,0,-1$: $\tfrac16,\ \tfrac23,\ \tfrac16$ (3) 0
+
+$x+y+2z\propto\sqrt{2\pi/3}\,[(-1+i)Y_1^1+(1+i)Y_1^{-1}]+2\sqrt{4\pi/3}\,Y_1^0$. 계수 제곱은 $\tfrac{4\pi}{3}$, $\tfrac{4\pi}{3}$, $\tfrac{16\pi}{3}$ 이고 합이 $8\pi$ 이다. 실수 함수이므로 $m$ 과 $-m$ 의 확률이 같아 $\langle L_z\rangle=0$ 이다. 실수 파동 함수는 어느 방향으로도 '돌지' 않는다.
+
+</details>
+
+**3.** $j=\tfrac52$ 인 각운동량에 대하여 (1) 가능한 $m$ 값과 그 개수, (2) 벡터의 크기($\hbar$ 단위), (3) 가장 정렬된 상태에서 벡터가 $z$ 축과 이루는 각을 구하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $\pm\tfrac52,\pm\tfrac32,\pm\tfrac12$, 6개 (2) $\sqrt{35}/2\approx2.96$ (3) 약 $32.3°$
+
+(2) $\sqrt{j(j+1)}=\sqrt{35/4}$. (3) $\tan\theta=1/\sqrt j=1/\sqrt{2.5}$, $\theta=32.3°$. $m=0$ 이 없으므로 $xy$ 평면에 누운 원뿔은 없다.
+
+</details>
+
+**4.** $j=1$ 의 $\hat J_x$ 행렬로 $\lvert1,0\rangle$ 에서 $\langle J_x^2\rangle$ 을 계산하고 ③의 공식과 비교하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** $\hbar^2$
+
+$\hat J_x(0,1,0)^T=\tfrac{\hbar}{\sqrt2}(1,0,1)^T$ 이므로 $\langle J_x^2\rangle=\lVert\hat J_x\lvert1,0\rangle\rVert^2=\tfrac{\hbar^2}{2}(1+1)=\hbar^2$. 공식 $\tfrac12[j(j+1)-m^2]\hbar^2=\tfrac12\cdot2\hbar^2$ 과 같다.
+
+</details>
+
+**5.** 어떤 선형 분자의 순수 회전 스펙트럼에서 $J=5\to6$ 선이 $132.0\ \mathrm{cm^{-1}}$ 에 나타났다(강체 근사). (1) $\tilde B$ 를 구하시오. (2) $J=0\to1$ 선의 위치와, $J=2$ 준위의 에너지($\mathrm{cm^{-1}}$)를 구하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $11.0\ \mathrm{cm^{-1}}$ (2) $22.0\ \mathrm{cm^{-1}}$, $66.0\ \mathrm{cm^{-1}}$
+
+(1) $2\tilde B(J+1)=12\tilde B=132.0$. (2) $2\tilde B=22.0$, $E_2/hc=\tilde B\cdot2\cdot3=66.0$.
+
+</details>
+
+### 응용
+
+**6.** $Y_1^0=\sqrt{3/4\pi}\cos\theta$ 에 $\hat L_+$ 를 작용시켜 $Y_1^1$ 을 구하고, 물리화학 8의 표와 부호까지 같은지 확인하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** $Y_1^1=-\sqrt{3/8\pi}\,\sin\theta\,e^{i\phi}$ (같다)
+
+$\hat L_+Y_1^0=\hbar e^{i\phi}\partial_\theta(\sqrt{3/4\pi}\cos\theta)=-\hbar\sqrt{3/4\pi}\sin\theta\,e^{i\phi}$. 사다리 계수 $\hbar\sqrt{1\cdot2-0}=\sqrt2\hbar$ 로 나누면 $-\sqrt{3/8\pi}\sin\theta\,e^{i\phi}$. 음의 부호는 사다리 계수를 양수로 잡은 콘던–쇼틀리 규약의 결과이다.
+
+</details>
+
+**7.** $j=1$ 상태 $\lvert\psi\rangle=\tfrac{1}{\sqrt2}(\lvert1,1\rangle+\lvert1,-1\rangle)$ 에서 (1) $\langle\mathbf J\rangle$, (2) $\langle J_x^2\rangle$, $\langle J_y^2\rangle$, $\langle J_z^2\rangle$ 를 구하시오. (3) 이 상태는 어느 성분의 고유 상태인가? ⑥의 직교–구면 기저 대응으로 해석하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) 0 (2) $\hbar^2$, $0$, $\hbar^2$ (3) $\hat J_y$ 의 고유값 0 상태
+
+(1) 두 성분의 $m$ 이 2 차이 나므로 $\hat J_\pm$ 의 기댓값이 0, $\langle J_z\rangle=\tfrac12(\hbar-\hbar)=0$.
+(2) $\hat J_x\lvert\psi\rangle=\tfrac{\hbar}{\sqrt2}\cdot\tfrac{1}{\sqrt2}(2\lvert1,0\rangle)=\hbar\lvert1,0\rangle$ 이므로 $\langle J_x^2\rangle=\hbar^2$. $\hat J_y\lvert\psi\rangle=\tfrac{\hbar}{\sqrt2 i}\cdot\tfrac{1}{\sqrt2}(-\lvert1,0\rangle+\lvert1,0\rangle)=0$. $\langle J_z^2\rangle=\hbar^2$. 합 $2\hbar^2$ 이 맞는다.
+(3) $\hat J_y\lvert\psi\rangle=0$. 대응 $\lvert1,\pm1\rangle\leftrightarrow\mp(\hat{\mathbf x}\pm i\hat{\mathbf y})/\sqrt2$ 에서 $\lvert\psi\rangle\leftrightarrow-i\hat{\mathbf y}$, 곧 $\mathrm p_y$ 오비탈이다. $y$ 축을 향한 아령은 $y$ 축 둘레로 돌려도 그대로이므로 $L_y=0$ 이다.
+
+</details>
+
+**8.** $j=1$ 의 $d^1(\beta)$ 를 써서 (1) $\lvert1,1\rangle$ 을 $y$ 축 둘레로 $180°$ 돌린 상태, (2) $\lvert1,0\rangle$ 을 같은 회전으로 돌린 상태를 구하시오. (3) 결과를 $\mathrm p$ 오비탈의 모양으로 해석하시오.
+
+<!-- 그림 요청: 오른손 좌표계 x, y, z 축과 y 축 둘레 회전 화살표(각 β), 그리고 z 축을 따라 놓인 p_z 아령(위쪽 엽 +, 아래쪽 엽 −)만 그린다. 회전 결과는 그리지 않는다. -->
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $\lvert1,-1\rangle$ (2) $-\lvert1,0\rangle$ (3) 서술
+
+$\beta=\pi$ 에서 $\cos\beta=-1$, $\sin\beta=0$ 이므로 $d^1(\pi)$ 는 반대각 원소가 $1,-1,1$ 인 행렬이다. (1) 첫 열 $(0,0,1)$. (2) 가운데 열 $(0,-1,0)$.
+(3) $z$ 축을 $y$ 축 둘레로 뒤집으면 $-z$ 가 된다. $\mathrm p_z$ 아령의 $+$ 엽이 아래로 가므로 $-\mathrm p_z$ 이다. $\lvert1,1\rangle$ 은 $z$ 축 둘레로 도는 상태인데, 회전축을 뒤집으면 반대로 도는 $\lvert1,-1\rangle$ 이 된다.
+
+</details>
+
+**9.** 어떤 이원자 분자의 회전선이 $J=0\to1$ 에서 $15.023\ \mathrm{cm^{-1}}$, $J=9\to10$ 에서 $146.826\ \mathrm{cm^{-1}}$ 에 관측되었다. (1) $\tilde B$ 와 $\tilde D$ 를 구하시오. (2) 진동 파수를 어림하시오. (3) 강체 모형으로 $J=9\to10$ 선을 예측하면 얼마나 어긋나는가?
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $\tilde B=7.513\ \mathrm{cm^{-1}}$, $\tilde D=8.6\times10^{-4}\ \mathrm{cm^{-1}}$ (2) 약 $1.40\times10^3\ \mathrm{cm^{-1}}$ (3) 약 $3.4\ \mathrm{cm^{-1}}$ 높게
+
+(1) $2\tilde B-4\tilde D=15.023$, $20\tilde B-4000\tilde D=146.826$. 첫 식에 10을 곱해 빼면 $3960\tilde D=3.404$, $\tilde D=8.60\times10^{-4}$, $\tilde B=7.513$.
+(2) $\tilde\nu=\sqrt{4\tilde B^3/\tilde D}=\sqrt{4\times424.1/8.60\times10^{-4}}\approx1.40\times10^3\ \mathrm{cm^{-1}}$. (LiH 의 값이다. 실측 약 $1406\ \mathrm{cm^{-1}}$.)
+(3) 강체 $20\tilde B=150.26$, 실제와 $3.44\ \mathrm{cm^{-1}}$ 차이($4000\tilde D$).
+점검: $\tilde D/\tilde B\approx10^{-4}$ 로 $4(\tilde B/\tilde\nu)^2$ 과 같은 크기이다.
+
+</details>
+
+### 융합·서술형
+
+**10. [무기화학 연계]** 자유 원자의 d 오비탈($l=2$)은 5겹 축퇴이다. 이 원자를 여섯 리간드가 $\pm x,\pm y,\pm z$ 에 놓인 정팔면체 배위 환경에 두면 축퇴가 3겹과 2겹으로 갈린다(결정장 갈라짐). (1) 자유 원자의 5겹 축퇴를 회전 대칭과 사다리 연산자로 설명하시오. (2) 팔면체 환경에서 $\hat L_x$, $\hat L_y$, $\hat L_z$ 가 해밀토니안과 교환하는가? 축퇴가 갈리는 까닭을 서술하시오. (3) 그런데도 5개가 모두 갈리지 않고 3+2 로 남는 까닭을 정성적으로 설명하시오.
+
+<!-- 그림 요청: 정팔면체 배위 환경. 중심 금속 원자와 x, y, z 축 위 ±방향에 리간드 6개(같은 거리)를 공 모형으로 그리고 좌표축 이름만 단다. 오비탈과 에너지 준위는 그리지 않는다. -->
+
+<details>
+<summary>정답 및 해설</summary>
+
+**예시 답안** (1) 자유 원자의 퍼텐셜은 모든 회전에 불변이므로 $[\hat H,\hat L_i]=0$ 이고, $\hat L_\pm$ 가 에너지를 바꾸지 않고 $m=-2,\dots,2$ 다섯 상태를 잇는다. 그래서 다섯 상태가 같은 에너지이다.
+(2) 리간드 배치는 임의의 각 회전에 불변이 아니다(예: $z$ 축 둘레 $45°$ 회전은 $\pm x,\pm y$ 리간드를 축 사이로 옮긴다). 따라서 $\hat L_i$ 가 해밀토니안과 교환하지 않고, $\hat L_\pm$ 로 이어지던 상태들이 더는 같은 에너지일 필요가 없다. 리간드를 향하는 오비탈($\mathrm d_{z^2}$, $\mathrm d_{x^2-y^2}$)과 축 사이를 향하는 오비탈($\mathrm d_{xy},\mathrm d_{yz},\mathrm d_{zx}$)의 전자–리간드 반발이 다르다.
+(3) 팔면체는 $90°$ 회전과 대각선 둘레 $120°$ 회전 같은 유한한 회전에는 여전히 불변이다. $120°$ 회전은 $x\to y\to z\to x$ 로 돌려 $\mathrm d_{xy},\mathrm d_{yz},\mathrm d_{zx}$ 를 서로 바꾸므로 셋은 같은 에너지이고, $\mathrm d_{z^2}$ 과 $\mathrm d_{x^2-y^2}$ 도 이런 회전으로 서로 섞여 짝을 이룬다. 남은 대칭이 남은 축퇴를 정한다(「분자 대칭과 군론」의 기약 표현).
+
+**채점 포인트** ① 연속 회전 대칭 → $\hat L_\pm$ 로 이어진 같은 에너지 ② 팔면체는 연속 회전 대칭을 깨므로 교환하지 않음 ③ 유한 회전 대칭이 3+2 축퇴를 남김
+
+</details>
+
+**11. [고전역학 연계]** 지구의 공전 각운동량은 약 $2.66\times10^{40}\ \mathrm{J\cdot s}$ 이다. (1) 이것을 각운동량 양자수 $l$ 로 나타내고 가장 정렬된 상태의 원뿔 반각을 구하시오. (2) 이웃한 $l$ 준위 사이의 에너지 간격 $\Delta E\approx\hbar^2(2l)/2I$ 가 회전 에너지 $L^2/2I$ 의 몇 분의 일인지 어림하고, 지구 궤도에서 각운동량의 양자화가 관측되지 않는 까닭을 서술하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $l\approx2.5\times10^{74}$, 약 $6\times10^{-38}\ \mathrm{rad}$ (2) 약 $2/l\approx8\times10^{-75}$
+
+(1) $l\approx L/\hbar=2.66\times10^{40}/1.055\times10^{-34}=2.5\times10^{74}$. $\theta\approx1/\sqrt l=6.3\times10^{-38}\ \mathrm{rad}$.
+(2) **예시 답안** $\Delta E/E\approx(2l\hbar^2)/(l^2\hbar^2)=2/l\approx10^{-74}$. 준위가 이렇게 촘촘하면 어떤 측정도 계단을 가릴 수 없고, 원뿔 반각은 어떤 방향 측정의 정밀도보다도 작다. 따라서 큰 $l$ 극한에서 양자 각운동량은 연속적이고 방향이 정해진 고전 각운동량과 구별되지 않는다(대응 원리).
+
+**채점 포인트** ① $l$ 의 크기 계산 ② $1/\sqrt l$ 로 방향 불확정성 ③ 상대 준위 간격 $\sim1/l$ 로 연속성 설명
+
+</details>
+
+### 실력 다지기
+
+**12.** $j=\tfrac32$ 에서 (1) $\hat J_+$ 의 $4\times4$ 행렬을 쓰고, (2) $\langle\tfrac32,\tfrac12\vert\hat J_x^2\vert\tfrac32,\tfrac12\rangle$ 를 행렬로 계산해 ③의 공식과 비교하시오. (3) $\hat J_x$ 의 고유값은 무엇이어야 하는가? 근거를 대시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) 대각선 위 원소 $\sqrt3,\,2,\,\sqrt3$ ($\hbar$ 단위) (2) $\tfrac74\hbar^2$ (3) $\pm\tfrac32\hbar,\ \pm\tfrac12\hbar$
+
+(1) 기저 $m=\tfrac32,\tfrac12,-\tfrac12,-\tfrac32$ 에서 $(1,2)=\sqrt3$, $(2,3)=2$, $(3,4)=\sqrt3$ (예제 4).
+(2) $\hat J_x\lvert\tfrac12\rangle=\tfrac12(\hat J_++\hat J_-)\lvert\tfrac12\rangle=\tfrac{\hbar}{2}(\sqrt3\lvert\tfrac32\rangle+2\lvert-\tfrac12\rangle)$. 노름 제곱 $\tfrac{\hbar^2}{4}(3+4)=\tfrac74\hbar^2$. 공식: $\tfrac12(\tfrac{15}{4}-\tfrac14)\hbar^2=\tfrac74\hbar^2$.
+(3) $\hat J_x$ 는 $\hat J_z$ 를 $y$ 축 둘레로 $90°$ 돌린 것($\hat U^\dagger\hat J_z\hat U$)이므로 유니터리 변환으로 이어져 고유값이 같다. 수치 대각화로도 확인된다.
+
+</details>
+
+**13. [자료 해석]** 액체 수소(20 K)의 증발열은 약 $0.90\ \mathrm{kJ/mol}$ 이다. $\mathrm H_2$ 의 $J=1$ 준위는 $J=0$ 보다 약 $118.6\ \mathrm{cm^{-1}}$ 위에 있다($1\ \mathrm{cm^{-1}}=11.96\ \mathrm{J/mol}$). (1) 오르토수소 1 mol 이 파라로 바뀔 때 내는 열을 구하시오. (2) 실온에서 액화한 정상 수소가 20 K 에서 평형에 이를 때 내는 열을 구하고 증발열과 비교하시오. (3) 이 결과가 저장 공정에 주는 시사점을 쓰시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) 약 1.42 kJ (2) 약 1.06 kJ/mol, 증발열보다 크다 (3) 서술
+
+(1) $118.6\times11.96=1.42\times10^3\ \mathrm J$.
+(2) 정상 수소는 오르토 75 %, 20 K 평형은 파라 99.8 %(예제 14의 방법)이므로 거의 모든 오르토가 바뀐다. $0.75\times1.42=1.06\ \mathrm{kJ/mol}$ 로 증발열 0.90 kJ/mol 보다 크다.
+(3) 변환 열만으로 저장한 액체를 모두 증발시킬 수 있으므로, 액화 과정에서 촉매로 오르토–파라 변환을 끝낸 뒤 저장해야 한다. 변환은 핵스핀을 뒤집어야 해서 촉매 없이는 며칠에 걸쳐 천천히 일어나기 때문에 '나중에' 문제가 된다.
+
+</details>
+
+**14.** 예제 5의 상태 $\tfrac{1}{\sqrt2}(\lvert1,1\rangle+\lvert1,0\rangle)$ 은 $\lvert1,1\rangle$ 또는 $\lvert1,0\rangle$ 을 어떤 축 둘레로 돌려서 만들 수 없음을 보이시오. (힌트: 회전 $\hat U$ 에서 $\langle\mathbf J\rangle$ 는 고전 벡터처럼 돌므로 그 길이 $\lvert\langle\mathbf J\rangle\rvert$ 는 변하지 않는다.)
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** $\lvert\langle\mathbf J\rangle\rvert$ 가 $\hbar$ 도 0도 아니므로 불가능하다.
+
+벡터 연산자는 $\hat U^\dagger\hat J_i\hat U=R_{ij}\hat J_j$ 로 바뀌므로 돌린 상태의 $\langle\mathbf J\rangle$ 는 처음 $\langle\mathbf J\rangle$ 를 $R$ 로 돌린 벡터이고 길이가 같다. $\lvert1,1\rangle$ 은 $\lvert\langle\mathbf J\rangle\rvert=\hbar$, $\lvert1,0\rangle$ 은 0이다. 예제 5의 상태는 $\sqrt{0.5+0.25}\,\hbar=0.866\hbar$ 이므로 어느 쪽도 될 수 없다. $j=1$ 의 상태는 회전으로 서로 바뀌지 않는 여러 종류로 나뉘며, '어떤 축으로 정렬된 상태'는 그 일부일 뿐이다.
+
+</details>
+
+**15.** 암모니아는 납작한 대칭 팽이($I_3>I_\perp$)로 회전 상수가 약 $\tilde B=9.94\ \mathrm{cm^{-1}}$, $\tilde C=6.23\ \mathrm{cm^{-1}}$ 이다(대칭축 성분의 상수를 $\tilde C$ 로 쓰며, $E/hc=\tilde BJ(J+1)+(\tilde C-\tilde B)K^2$). (1) $J=3$ 의 네 $K$ 준위의 에너지를 구하고 순서를 쓰시오. (2) 길쭉한 팽이(CH₃F)와 순서가 반대인 까닭을 관성 모멘트로 설명하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $K=0$: 119.3, $K=1$: 115.6, $K=2$: 104.5, $K=3$: 85.9 cm⁻¹. $K$ 가 클수록 낮다. (2) 서술
+
+(1) $9.94\times12+(6.23-9.94)K^2=119.3-3.71K^2$.
+(2) 납작한 팽이는 대칭축 둘레 관성 모멘트가 가장 커서, 같은 $J$ 라면 각운동량을 대칭축 쪽으로 몰아줄수록(큰 $\lvert K\rvert$) 회전 에너지 $J_3^2/2I_3$ 이 작아진다. 길쭉한 팽이는 대칭축 둘레 관성 모멘트가 가장 작아 큰 $\lvert K\rvert$ 가 비싸다.
+
+</details>
+
+### 도전
+
+**16. [양자역학 4 연계]** 2차원 등방 진동자에서 $\hat L_z=\hat x\hat p_y-\hat y\hat p_x$ 이다. (1) 양자역학 4의 $\hat x=\tfrac{x_0}{\sqrt2}(\hat a_x+\hat a_x^\dagger)$, $\hat p_x=\tfrac{i\hbar}{\sqrt2x_0}(\hat a_x^\dagger-\hat a_x)$ 를 써서 $\hat L_z=i\hbar(\hat a_x\hat a_y^\dagger-\hat a_x^\dagger\hat a_y)$ 임을 보이시오. (2) $\hat a_\pm=(\hat a_x\mp i\hat a_y)/\sqrt2$ 로 정의하면 $\hat L_z=\hbar(\hat a_+^\dagger\hat a_+-\hat a_-^\dagger\hat a_-)$ 이고 $\hat N=\hat a_+^\dagger\hat a_++\hat a_-^\dagger\hat a_-$ 임을 보이시오. (3) 에너지 $(N+1)\hbar\omega$ 인 준위의 $N+1$ 겹 축퇴 상태들이 갖는 $L_z$ 값을 모두 쓰시오.
+
+<!-- 그림 요청: 2차원 등방 진동자의 준위 사다리. 세로축 E/ħω = 1, 2, 3, 4 의 가로선 네 개, 각 선 옆에 축퇴도 1, 2, 3, 4 만 적는다. L_z 값은 적지 않는다. -->
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1)(2) 아래 (3) $L_z=N\hbar,(N-2)\hbar,\dots,-N\hbar$
+
+(1) $\hat x\hat p_y=\tfrac{i\hbar}{2}(\hat a_x+\hat a_x^\dagger)(\hat a_y^\dagger-\hat a_y)$, $\hat y\hat p_x=\tfrac{i\hbar}{2}(\hat a_y+\hat a_y^\dagger)(\hat a_x^\dagger-\hat a_x)$. 다른 축의 연산자는 교환하므로 빼면 $\hat a_x\hat a_y$, $\hat a_x^\dagger\hat a_y^\dagger$ 항은 상쇄되고 $\tfrac{i\hbar}{2}(2\hat a_x\hat a_y^\dagger-2\hat a_x^\dagger\hat a_y)$ 가 남는다.
+(2) $\hat a_+^\dagger\hat a_+=\tfrac12(\hat a_x^\dagger+i\hat a_y^\dagger)(\hat a_x-i\hat a_y)=\tfrac12(\hat N_x+\hat N_y-i\hat a_x^\dagger\hat a_y+i\hat a_y^\dagger\hat a_x)$, $\hat a_-^\dagger\hat a_-$ 는 $i$ 의 부호가 반대이다. 차이는 $i(\hat a_y^\dagger\hat a_x-\hat a_x^\dagger\hat a_y)=\hat L_z/\hbar$, 합은 $\hat N_x+\hat N_y$. $[\hat a_\pm,\hat a_\pm^\dagger]=1$, $[\hat a_+,\hat a_-^\dagger]=0$ 도 확인된다.
+(3) $n_++n_-=N$ 이고 $L_z=\hbar(n_+-n_-)=\hbar(2n_+-N)$, $n_+=0,\dots,N$. 예: $N=3$ 이면 $3\hbar,\hbar,-\hbar,-3\hbar$ (수치 대각화로 확인). $\hat a_\pm^\dagger$ 는 각운동량 $\pm\hbar$ 를 가진 '원형' 진동 양자를 하나 만든다.
+
+**채점 포인트** ① 교차 항의 상쇄 ② 원형 양자 연산자로의 변환과 교환 관계 ③ 축퇴 준위 안의 $L_z$ 값이 2씩 차이 남
+
+</details>
+
+**17. [실험 설계]** 기체 분자 집단을 짧은 레이저 펄스로 순간 정렬시킨 뒤, 탐침 펄스로 시간에 따른 정렬 정도를 잰다. (1) 강체 회전자 상태들의 중첩 $\sum_Jc_J\lvert J,M\rangle$ 에서 모든 상대 위상이 처음으로 함께 돌아오는 시간이 $T_\text{rev}=1/(2c\tilde B)$ 임을 보이시오. (2) $\mathrm N_2$ ($\tilde B=1.990\ \mathrm{cm^{-1}}$) 의 $T_\text{rev}$ 를 구하시오. (3) 어떤 미지의 기체에서 되살아남이 11.60 ps 마다 관측되었다. 회전 상수를 구하고, 원심력 뒤틀림이 있다면 되살아남 신호가 시간이 지나며 어떻게 변할지 예측하시오.
+
+<!-- 그림 요청: 레이저 정렬 실험의 개략도. 왼쪽에서 들어오는 '정렬 펄스'(빨간 짧은 펄스)와 지연 시간 τ 뒤의 '탐침 펄스'(파란 짧은 펄스)가 기체 셀을 지나고, 셀 안에 무작위 방향의 막대 모양 분자들을 그린다. 오른쪽에 검출기와 "정렬 신호 ⟨cos²θ⟩ 대 τ" 라는 빈 그래프 틀(축 이름만, 곡선 없음). -->
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) 아래 (2) 약 8.38 ps (3) $\tilde B\approx1.438\ \mathrm{cm^{-1}}$ (산소 분자의 값), 서술
+
+(1) 각 성분의 위상은 $e^{-iE_Jt/\hbar}=e^{-2\pi ic\tilde BJ(J+1)t}$ 이다. $J(J+1)$ 은 연속한 두 정수의 곱이라 늘 짝수이므로 $t=1/(2c\tilde B)$ 에서 모든 위상이 $e^{-i\pi J(J+1)}=1$ 이 된다. $J=1$ 성분의 위상($e^{-4\pi ic\tilde Bt}$)이 이보다 먼저 1로 돌아오는 일은 없으므로 이것이 처음 시간이다. 정렬은 중첩의 위상 관계로 정해지므로 처음 모양이 그대로 되살아난다.
+(2) $T=1/(2\times2.998\times10^{10}\times1.990)=8.38\times10^{-12}\ \mathrm s$.
+(3) $\tilde B=1/(2cT)=1/(2\times2.998\times10^{10}\times11.60\times10^{-12})=1.438\ \mathrm{cm^{-1}}$. 원심력 뒤틀림이 있으면 $E_J$ 에 $-\tilde D[J(J+1)]^2$ 이 더해져 위상이 정확한 정수배로 맞지 않는다. 되살아남이 회를 거듭할수록 높은 $J$ 성분부터 어긋나 신호가 작아지고 모양이 일그러진다. 이 어긋남의 시간 변화를 재면 $\tilde D$ 를 얻을 수 있다.
+
+**채점 포인트** ① $J(J+1)$ 이 짝수라는 핵심 ② 수치 계산 ③ 뒤틀림 항이 위상의 정수배 관계를 깨뜨림을 근거로 신호 감쇠 예측
+
+</details>
+
+---
+
+## 📝 한눈에 정리
+
+### 핵심 요약
+
+- 궤도 각운동량 $\hat L_i=\epsilon_{ijk}\hat x_j\hat p_k$ 는 $[\hat L_i,\hat L_j]=i\hbar\epsilon_{ijk}\hat L_k$ 를 따르고, $\hat{\mathbf r}$, $\hat{\mathbf p}$, $\hat{\mathbf L}$ 은 벡터 연산자, $\hat r^2$, $\hat p^2$, $\hat L^2$ 은 스칼라 연산자이다.
+- $d\hat{\mathbf L}/dt=\hat{\mathbf r}\times\hat{\mathbf F}$: 퍼텐셜의 회전 대칭이 보존되는 성분을 정한다.
+- 교환 관계만으로 정의한 $\hat{\mathbf J}$ 에서 사다리 $\hat J_\pm=\hat J_x\pm i\hat J_y$ 는 $m$ 을 한 칸씩 바꾸고, 위아래가 막힌 사다리에서 $j=0,\tfrac12,1,\dots$, $m=-j,\dots,j$ 가 나온다.
+- 사다리 계수 $\hbar\sqrt{j(j+1)-m(m\pm1)}$ 이 모든 행렬 원소를 정한다. $\langle J_x^2\rangle=\tfrac12[j(j+1)-m^2]\hbar^2$, 최소 불확정 상태는 $m=\pm j$, 원뿔 반각 $\tan\theta=1/\sqrt j$.
+- 구면 좌표에서 $\hat L_\pm=\pm\hbar e^{\pm i\phi}(\partial_\theta\pm i\cot\theta\,\partial_\phi)$, $\hat L^2=-\hbar^2\Lambda^2$. $\hat L_+Y_l^l=0$ 에서 $Y_l^l\propto\sin^l\theta\,e^{il\phi}$, 내려가며 모든 $Y_l^m$ 을 얻는다.
+- 궤도 각운동량에서 반정수가 빠지는 것은 한 값·매끄러운 파동 함수 조건 때문이다. $Y_l^m$ 의 홀짝성은 $(-1)^l$.
+- 각운동량은 회전의 생성원 $\hat U=e^{-i\phi\hat{\mathbf n}\cdot\hat{\mathbf J}/\hbar}$ 이고, 교환 관계는 3차원 회전의 비가환성이다. 회전 대칭은 $2j+1$ 겹 축퇴를 만들고, $2\pi$ 회전은 $(-1)^{2j}$ 를 곱한다.
+- $j=1$ 행렬과 $d^1(\beta)$ 로 측정 확률과 회전을 계산한다. 회전은 같은 $j$ 안의 $m$ 만 섞는다.
+- 강체 회전자 $E_J=hc\tilde BJ(J+1)$, 원심력 뒤틀림 $\tilde D=4\tilde B^3/\tilde\nu^2$, 대칭 팽이 $E_{JK}/hc=\tilde BJ(J+1)+(\tilde A-\tilde B)K^2$, 동핵 분자의 핵스핀 통계(오르토·파라)가 모두 각운동량 대수에서 나온다.
+
+| 주요 식 | 쓰임 |
+|---|---|
+| $[\hat J_i,\hat J_j]=i\hbar\epsilon_{ijk}\hat J_k$ | 각운동량의 정의 |
+| $[\hat J_z,\hat J_\pm]=\pm\hbar\hat J_\pm$, $\hat J_\mp\hat J_\pm=\hat J^2-\hat J_z^2\mp\hbar\hat J_z$ | 사다리 대수 |
+| $\hat J_\pm\lvert j,m\rangle=\hbar\sqrt{j(j+1)-m(m\pm1)}\lvert j,m\pm1\rangle$ | 행렬 원소 |
+| $\sigma_{J_x}\sigma_{J_y}\ge\tfrac{\hbar}{2}\lvert\langle J_z\rangle\rvert$ | 각운동량의 불확정성 |
+| $\hat L_\pm=\pm\hbar e^{\pm i\phi}(\partial_\theta\pm i\cot\theta\,\partial_\phi)$ | 구면 조화 함수 만들기 |
+| $\nabla^2=\frac{1}{r^2}\partial_r(r^2\partial_r)-\hat L^2/\hbar^2r^2$ | 중심력 문제의 분리 |
+| $\hat U(\hat{\mathbf n},\phi)=e^{-i\phi\hat{\mathbf n}\cdot\hat{\mathbf J}/\hbar}$ | 회전 연산자 |
+| $\tilde\nu_{J\to J+1}=2\tilde B(J+1)-4\tilde D(J+1)^3$ | 회전 스펙트럼 |
+
+### 핵심 용어
+
+| 용어 | 뜻 |
+|---|---|
+| 각운동량(angular momentum) 연산자 | $[\hat J_i,\hat J_j]=i\hbar\epsilon_{ijk}\hat J_k$ 를 만족하는 세 에르미트 연산자, 회전의 생성원 |
+| 궤도 각운동량 | $\hat{\mathbf L}=\hat{\mathbf r}\times\hat{\mathbf p}$, 공간 운동에서 오는 각운동량. $l$ 은 정수만 |
+| 레비-치비타 기호 | 순열의 부호 $\epsilon_{ijk}$, 벡터곱과 교환 관계를 한 줄로 쓰게 한다 |
+| 벡터 연산자 | $[\hat J_i,\hat V_j]=i\hbar\epsilon_{ijk}\hat V_k$ 를 만족해 회전에서 벡터처럼 바뀌는 연산자 |
+| 스칼라 연산자 | 각운동량과 교환해 회전에 불변인 연산자 |
+| 사다리 연산자(ladder operator) | $\hat J_\pm=\hat J_x\pm i\hat J_y$, $m$ 을 한 칸 올리거나 내린다 |
+| 사다리 계수 | $\hbar\sqrt{j(j+1)-m(m\pm1)}$ |
+| 콘던–쇼틀리 위상 | 사다리 계수를 양의 실수로 고르는 위상 규약 |
+| 구면 조화 함수(spherical harmonics) | $\hat L^2$, $\hat L_z$ 의 공통 고유 함수 $Y_l^m(\theta,\phi)$ |
+| 홀짝성(parity) | 공간 반전에서의 부호, $Y_l^m$ 은 $(-1)^l$ |
+| 생성원(generator) | 작은 변환을 만드는 연산자. 평행 이동은 $\hat{\mathbf p}$, 회전은 $\hat{\mathbf J}$ |
+| 회전 연산자 | $e^{-i\phi\hat{\mathbf n}\cdot\hat{\mathbf J}/\hbar}$, 상태를 축 $\hat{\mathbf n}$ 둘레로 $\phi$ 돌린다 |
+| 위그너 회전 행렬 | 회전 연산자의 $\lvert j,m\rangle$ 기저 행렬 원소, 예: $d^1(\beta)$ |
+| 원심력 뒤틀림 | 회전이 결합을 늘여 준위가 낮아지는 효과, $\tilde D=4\tilde B^3/\tilde\nu^2$ |
+| 대칭 팽이(symmetric top) | 두 주 관성 모멘트가 같은 분자, 몸체 축 양자수 $K$ |
+| 핵스핀 통계 | 동핵 분자에서 회전 상태의 홀짝성과 핵스핀 상태가 짝지어지는 규칙(오르토·파라) |
+
+### 다음 단원으로
+
+이 단원에서 중심력 문제의 각 부분은 끝났다. 라플라시안이 $\frac{1}{r^2}\partial_r(r^2\partial_r)-\hat L^2/\hbar^2r^2$ 로 갈리므로, 어떤 중심력이든 파동 함수는 $R(r)Y_l^m(\theta,\phi)$ 이고 남은 일은 원심력 장벽 $l(l+1)\hbar^2/2mr^2$ 이 더해진 1차원 지름 방정식을 푸는 것이다. 다음 단원 「3차원 문제와 수소 원자」에서는 무한 구형 우물과 쿨롱 퍼텐셜의 지름 방정식을 풀어 수소 원자의 준위와 $n^2$ 축퇴를 얻는다. 그리고 이 단원 ③에서 '대수가 허락했지만 궤도 운동에는 쓰이지 않은' 반정수 $j=\tfrac12$ 는 그다음 단원 「스핀과 각운동량의 덧셈」에서 전자의 스핀으로 다시 나타나, $2\pi$ 회전의 부호와 함께 실험실에서 측정된다.

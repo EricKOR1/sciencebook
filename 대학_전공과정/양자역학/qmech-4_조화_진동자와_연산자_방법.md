@@ -130,13 +130,19 @@ flowchart LR
 연산자 $\hat A$ 의 **에르미트 수반**(Hermitian adjoint) $\hat A^\dagger$ 는 모든 상태에 대해 $\langle\phi\vert\hat A\psi\rangle=\langle\hat A^\dagger\phi\vert\psi\rangle$ 가 되는 연산자이다. 행렬이면 켤레 전치이다. 성질은 다음과 같다.
 
 $$
-(\hat A\hat B)^\dagger=\hat B^\dagger\hat A^\dagger,\qquad (c\hat A)^\dagger=c^*\hat A^\dagger,\qquad (\hat A^\dagger)^\dagger=\hat A
+\begin{gathered}
+(\hat A\hat B)^\dagger=\hat B^\dagger\hat A^\dagger\\
+(c\hat A)^\dagger=c^*\hat A^\dagger,\qquad (\hat A^\dagger)^\dagger=\hat A
+\end{gathered}
 $$
 
 관측량 $\hat x$, $\hat p$ 는 에르미트($\hat x^\dagger=\hat x$, $\hat p^\dagger=\hat p$)이다. 이 단원에서 가장 많이 쓰는 사실은 **어떤 연산자든 $\hat A^\dagger\hat A$ 의 기댓값은 음수가 아니다**라는 것이다.
 
 $$
-\langle\psi\vert\hat A^\dagger\hat A\vert\psi\rangle=\langle\hat A\psi\vert\hat A\psi\rangle=\big\lVert\hat A\lvert\psi\rangle\big\rVert^2\ge0
+\begin{aligned}
+\langle\psi\vert\hat A^\dagger\hat A\vert\psi\rangle&=\langle\hat A\psi\vert\hat A\psi\rangle\\
+&=\big\lVert\hat A\lvert\psi\rangle\big\rVert^2\ge0
+\end{aligned}
 $$
 
 등호는 $\hat A\lvert\psi\rangle=0$ 일 때만 성립한다. 사다리의 바닥은 바로 이 등호 조건에서 정해진다.
@@ -197,7 +203,10 @@ $\lambda=0.50$ 일 때 $P(0)$, $P(1)$, $P(n\ge2)$ 를 구하시오.
 진동자의 해밀토니안은 $\hat H=\dfrac{\hat p^2}{2m}+\dfrac12m\omega^2\hat x^2$ 이다. 디딤돌 3의 눈금으로 $\hat\xi=\hat x/x_0$, $\hat\pi=x_0\hat p/\hbar$ 라 두면 $\hat p^2/2m=(\hbar^2/2mx_0^2)\hat\pi^2=\tfrac12\hbar\omega\,\hat\pi^2$, $\tfrac12m\omega^2\hat x^2=\tfrac12\hbar\omega\,\hat\xi^2$ 이므로
 
 $$
-\hat H=\frac{\hbar\omega}{2}\left(\hat\xi^2+\hat\pi^2\right),\qquad [\hat\xi,\hat\pi]=\frac{x_0}{x_0\hbar}[\hat x,\hat p]=i
+\begin{gathered}
+\hat H=\frac{\hbar\omega}{2}\left(\hat\xi^2+\hat\pi^2\right)\\
+[\hat\xi,\hat\pi]=\frac{x_0}{x_0\hbar}[\hat x,\hat p]=i
+\end{gathered}
 $$
 
 이다. 이제 $m$, $\omega$, $\hbar$ 는 앞의 $\hbar\omega$ 하나에만 남았다.
@@ -215,8 +224,10 @@ $$
 > [!IMPORTANT]
 > **사다리 연산자(ladder operator)**
 > $$
-> \hat{a}=\frac{1}{\sqrt2}\left(\frac{\hat x}{x_0}+\frac{ix_0}{\hbar}\hat p\right),\qquad
-> \hat{a}^\dagger=\frac{1}{\sqrt2}\left(\frac{\hat x}{x_0}-\frac{ix_0}{\hbar}\hat p\right)
+> \begin{aligned}
+> \hat{a}&=\frac{1}{\sqrt2}\left(\frac{\hat x}{x_0}+\frac{ix_0}{\hbar}\hat p\right)\\
+> \hat{a}^\dagger&=\frac{1}{\sqrt2}\left(\frac{\hat x}{x_0}-\frac{ix_0}{\hbar}\hat p\right)
+> \end{aligned}
 > $$
 > $$
 > [\hat{a},\hat{a}^\dagger]=1,\qquad \hat H=\hbar\omega\left(\hat{a}^\dagger\hat{a}+\tfrac12\right)
@@ -236,8 +247,10 @@ $$
 거꾸로 풀면 위치와 운동량은
 
 $$
-\hat x=\frac{x_0}{\sqrt2}\left(\hat{a}+\hat{a}^\dagger\right),\qquad
-\hat p=\frac{\hbar}{i\sqrt2\,x_0}\left(\hat{a}-\hat{a}^\dagger\right)
+\begin{aligned}
+\hat x&=\frac{x_0}{\sqrt2}\left(\hat{a}+\hat{a}^\dagger\right)\\
+\hat p&=\frac{\hbar}{i\sqrt2\,x_0}\left(\hat{a}-\hat{a}^\dagger\right)
+\end{aligned}
 $$
 
 이다. 위치 표현에서는 $\hat p=-i\hbar\,d/dx$ 이므로
@@ -421,7 +434,7 @@ $$
 
 로 급수 풀이의 결과와 정규화 상수까지 같다. $\hat{a}^\dagger$ 는 $\xi\to-\xi$ 에서 부호가 바뀌는(홀) 연산자이므로 한 번 작용할 때마다 반전성이 뒤집혀 $\psi_n$ 의 반전성은 $(-1)^n$ 이다.
 
-<!-- 그림 요청: 올림 연산자로 만든 파동 함수. 가로축 ξ(−4.5~4.5). ψ₀, ψ₁, ψ₂, ψ₃ (ψₙ = Hₙ(ξ)e^(−ξ²/2)/√(2ⁿn!√π), x₀ = 1)을 각각 세로로 E/ħω = 0.5, 1.5, 2.5, 3.5 높이에 기준선을 두고 그린다(진폭은 0.8배로 줄여 겹치지 않게). 포물선 ξ²/2 를 회색으로 함께 그리고, 이웃한 그래프 사이에 "â† = (ξ − d/dξ)/√2" 화살표를 넣는다. ψ₃ 의 마디 ξ = 0, ±1.22 에 점을 찍는다. -->
+<!-- 그림 요청: 올림 연산자로 만든 파동 함수. 가로축 ξ(−4.5~4.5). ψ₀, ψ₁, ψ₂, ψ₃ (ψₙ = Hₙ(ξ)e^(−ξ²/2)/√(2ⁿn!√π), x₀ = 1)을 각각 세로로 E/ħω = 0.5, 1.5, 2.5, 3.5 높이에 기준선을 두고 그린다(진폭은 0.8배로 줄여 겹치지 않게). 포물선 ξ²/2 를 회색으로 함께 그리고, 이웃한 그래프 사이에 "â† = (ξ − d/dξ)/√2" 화살표를 넣는다. 각 ψₙ 의 마디에 작은 점을 찍되 마디의 좌표 값은 적지 않는다(바로 아래 예제 3의 답). -->
 
 <!-- 시뮬레이션 요청: 사다리 연산자 탐색기. 버튼 "â†"(올리기)와 "â"(내리기)로 n 을 0~15 사이에서 바꾸면 ψₙ(ξ)와 |ψₙ|², 마디 수, 반전성이 바뀐다. 아래에는 x̂ 의 행렬(가로·세로 0~10, 0이 아닌 원소 √n/√2 만 색칠한 띠 행렬)을 보여 주고, 현재 n 의 행에서 ⟨n±1|x̂|n⟩ 값을 강조한다. "⟨x²⟩ 경로 세기" 단추를 누르면 n 에서 출발해 n 으로 돌아오는 두 칸 경로(위·아래, 아래·위)와 그 가중치 (n+1)/2, n/2 를 사다리 그림 위에 보여 준다. 이미 있는 mj-harmonic-oscillator(준위·고전 분포·동위 원소)와 달리 연산자 작용과 행렬 원소에 초점을 둔다. -->
 
@@ -541,7 +554,10 @@ $$
 「양자역학의 형식 체계」의 하이젠베르크 묘사에서 연산자는 $d\hat A/dt=(i/\hbar)[\hat H,\hat A]$ 를 따른다. ②의 교환자 $[\hat H,\hat{a}]=-\hbar\omega\hat{a}$ 를 넣으면
 
 $$
-\frac{d\hat{a}}{dt}=-i\omega\,\hat{a}\;\Rightarrow\;\hat{a}(t)=\hat{a}\,e^{-i\omega t},\qquad \hat{a}^\dagger(t)=\hat{a}^\dagger e^{i\omega t}
+\begin{gathered}
+\frac{d\hat{a}}{dt}=-i\omega\,\hat{a}\;\Rightarrow\;\hat{a}(t)=\hat{a}\,e^{-i\omega t}\\
+\hat{a}^\dagger(t)=\hat{a}^\dagger e^{i\omega t}
+\end{gathered}
 $$
 
 연산자 방정식이 수의 방정식처럼 한 줄에 풀린다. $\hat x$, $\hat p$ 로 되돌리면
@@ -613,7 +629,10 @@ $$
 #### 수 분포는 푸아송
 
 $$
-P(n)=\lvert c_n\rvert^2=e^{-\lvert\alpha\rvert^2}\frac{\lvert\alpha\rvert^{2n}}{n!},\qquad \langle n\rangle=\lvert\alpha\rvert^2,\qquad \sigma_n=\lvert\alpha\rvert
+\begin{gathered}
+P(n)=\lvert c_n\rvert^2=e^{-\lvert\alpha\rvert^2}\frac{\lvert\alpha\rvert^{2n}}{n!}\\
+\langle n\rangle=\lvert\alpha\rvert^2,\qquad \sigma_n=\lvert\alpha\rvert
+\end{gathered}
 $$
 
 디딤돌 4의 푸아송 분포이다. $\langle n\rangle$ 은 계산 없이도 나온다. $\langle\alpha\vert\hat{a}^\dagger\hat{a}\vert\alpha\rangle=(\hat{a}\lvert\alpha\rangle)^\dagger(\hat{a}\lvert\alpha\rangle)=\lvert\alpha\rvert^2$. 에너지는 $\langle H\rangle=\hbar\omega(\lvert\alpha\rvert^2+\tfrac12)$ 이고 그 퍼짐은 $\sigma_E=\hbar\omega\lvert\alpha\rvert$ 이므로 상대 퍼짐 $\sigma_E/\langle H\rangle\approx1/\lvert\alpha\rvert$ 은 진폭이 클수록 작아진다. 결맞는 상태는 에너지 고유 상태가 아니다.
@@ -625,7 +644,8 @@ $\langle\alpha\vert\hat{a}^\dagger=\alpha^*\langle\alpha\vert$ 를 함께 쓰면
 $$
 \begin{aligned}
 \langle x\rangle&=\sqrt2\,x_0\,\mathrm{Re}\,\alpha,\qquad \langle p\rangle=\sqrt2\,\frac{\hbar}{x_0}\,\mathrm{Im}\,\alpha\\
-\langle x^2\rangle&=\frac{x_0^2}{2}\left(\alpha^2+\alpha^{*2}+2\lvert\alpha\rvert^2+1\right)=\langle x\rangle^2+\frac{x_0^2}{2}
+\langle x^2\rangle&=\frac{x_0^2}{2}\left(\alpha^2+\alpha^{*2}+2\lvert\alpha\rvert^2+1\right)\\
+&=\langle x\rangle^2+\frac{x_0^2}{2}
 \end{aligned}
 $$
 
@@ -677,11 +697,13 @@ $$
 \lvert\Psi(t)\rangle=e^{-i\omega t/2}\,\big\lvert\alpha e^{-i\omega t}\big\rangle
 $$
 
-**결맞는 상태는 시간이 지나도 결맞는 상태이다.** 복소수 $\alpha$ 가 복소 평면에서 시계 방향으로 각속도 $\omega$ 로 돌 뿐이고, 폭 $x_0/\sqrt2$ 는 변하지 않는다. $\alpha=\lvert\alpha\rvert e^{i\varphi_0}$ 로 쓰면
+**결맞는 상태는 시간이 지나도 결맞는 상태이다.** 복소수 $\alpha$ 가 복소 평면에서 시계 방향으로 각속도 $\omega$ 로 돌 뿐이고, 폭 $x_0/\sqrt2$ 는 변하지 않는다. $\alpha=\lvert\alpha\rvert e^{i\phi_0}$ 로 쓰면
 
 $$
-\langle x\rangle(t)=\sqrt2\,x_0\lvert\alpha\rvert\cos(\omega t-\varphi_0),\qquad
-\langle p\rangle(t)=-m\omega\sqrt2\,x_0\lvert\alpha\rvert\sin(\omega t-\varphi_0)
+\begin{aligned}
+\langle x\rangle(t)&=\sqrt2\,x_0\lvert\alpha\rvert\cos(\omega t-\phi_0)\\
+\langle p\rangle(t)&=-m\omega\sqrt2\,x_0\lvert\alpha\rvert\sin(\omega t-\phi_0)
+\end{aligned}
 $$
 
 #### 고전 진동자와의 대응
@@ -689,7 +711,10 @@ $$
 고전역학 「진동」의 진폭 $A$ 와 복소 진폭 $\tilde A$ ($x=\mathrm{Re}[\tilde Ae^{i\omega t}]$)와 비교하면
 
 $$
-A=\sqrt2\,x_0\lvert\alpha\rvert,\qquad \tilde A=\sqrt2\,x_0\,\alpha^*,\qquad \tfrac12m\omega^2A^2=\hbar\omega\lvert\alpha\rvert^2
+\begin{gathered}
+A=\sqrt2\,x_0\lvert\alpha\rvert,\qquad \tilde A=\sqrt2\,x_0\,\alpha^*\\
+\tfrac12m\omega^2A^2=\hbar\omega\lvert\alpha\rvert^2
+\end{gathered}
 $$
 
 이다. 고전 에너지는 $\langle H\rangle$ 에서 영점 에너지를 뺀 것과 같다. 위상 공간 $(x,p)$ 에서 결맞는 상태는 고전 타원 위를 시계 방향으로 도는 '불확정성 원판'이다. 원판의 크기($\sigma_x\sigma_p=\hbar/2$)는 타원의 크기와 무관하므로, 에너지가 커질수록 원판은 상대적으로 점이 되고 상태는 고전 궤도와 구별할 수 없어진다.
@@ -699,7 +724,10 @@ $$
 $\hat{a}\lvert\alpha\rangle=\alpha\lvert\alpha\rangle$ 을 위치 표현으로 쓰면 $(\xi+d/d\xi)\psi=\sqrt2\alpha\psi$ 이고, $\alpha=a+ib$ 로 두어 풀면
 
 $$
-\psi_\alpha(\xi)=Ce^{-\xi^2/2+\sqrt2\alpha\xi}=C'\exp\!\left[-\frac{(\xi-\sqrt2a)^2}{2}+i\sqrt2\,b\,\xi\right]
+\begin{aligned}
+\psi_\alpha(\xi)&=Ce^{-\xi^2/2+\sqrt2\alpha\xi}\\
+&=C'\exp\!\left[-\frac{(\xi-\sqrt2a)^2}{2}+i\sqrt2\,b\,\xi\right]
+\end{aligned}
 $$
 
 중심 $\xi_c=\sqrt2a$ 에 놓인 바닥 상태 폭의 가우스 묶음에, 운동량 $\sqrt2b\,\hbar/x_0$ 를 주는 평면파 인자가 곱해진 꼴이다. 결맞는 상태는 바닥 상태를 위상 공간에서 평행 이동한 것이며, 이 이동을 하는 유니터리 연산자가 **변위 연산자** $\hat D(\alpha)=\exp(\alpha\hat{a}^\dagger-\alpha^*\hat{a})$, $\lvert\alpha\rangle=\hat D(\alpha)\lvert0\rangle$ 이다. ⑨에서 전기장이 바로 이 이동을 일으킨다.
@@ -718,7 +746,7 @@ $x_0=\sqrt{\hbar/m\omega}=\sqrt{1.055\times10^{-34}/4.00}=5.14\times10^{-18}\ \m
 $\sigma_x/A=7.3\times10^{-17}$, $\sigma_E/E\approx1/\lvert\alpha\rvert=1.5\times10^{-16}$.
 **점검** $A=\sqrt2x_0\lvert\alpha\rvert=\sqrt2\times5.14\times10^{-18}\times6.88\times10^{15}=0.0500\ \mathrm{m}$ 로 맞는다.
 
-**의미** 위치의 양자 퍼짐은 양성자 크기($10^{-15}\ \mathrm{m}$)보다 천 배 작다. 거시 진동자에서 양자 효과가 보이지 않는 것은 양자역학이 틀려서가 아니라, 결맞는 상태의 원판이 궤도에 비해 $10^{-16}$ 배로 작기 때문이다. 실제 물체는 주위와의 상호작용 때문에 결맞는 상태보다 훨씬 '열적인' 혼합 상태에 있다(「산란 이론과 양자역학의 기초 문제」의 결어긋남).
+**의미** 위치의 양자 퍼짐은 양성자 크기(약 $10^{-15}\ \mathrm{m}$)보다 수백 배 작다. 거시 진동자에서 양자 효과가 보이지 않는 것은 양자역학이 틀려서가 아니라, 결맞는 상태의 원판이 궤도에 비해 $10^{-16}$ 배로 작기 때문이다. 실제 물체는 주위와의 상호작용 때문에 결맞는 상태보다 훨씬 '열적인' 혼합 상태에 있다(「산란 이론과 양자역학의 기초 문제」의 결어긋남).
 
 #### ✔ 바로 확인
 
@@ -768,7 +796,7 @@ $$
 
 **비등방 진동자** $\omega_x\ne\omega_y$ 이면 $E=(n_x+\tfrac12)\hbar\omega_x+(n_y+\tfrac12)\hbar\omega_y$ 로 축퇴가 대개 풀린다. 진동수 비가 유리수일 때만 서로 다른 $(n_x,n_y)$ 가 우연히 같은 에너지를 가진다. 고전역학 「진동」에서 진동수 비가 유리수일 때만 리사주 도형이 닫혔던 것과 짝을 이루는 사실이다.
 
-<!-- 그림 요청: 3차원 등방 진동자의 준위 도식. 세로축 E/ħω(0~6). 준위 N = 0~4 (E/ħω = 1.5, 2.5, 3.5, 4.5, 5.5)를 가로선으로, 오른쪽에 축퇴도 1, 3, 6, 10, 15 와 스핀을 포함한 수용 인원 2, 6, 12, 20, 30, 그리고 누적 2, 8, 20, 40, 70 을 적는다. 누적 2, 8, 20 은 초록색으로, 40, 70 은 회색으로 표시한다. -->
+<!-- 그림 요청: 3차원 등방 진동자의 준위 도식. 세로축 E/ħω(0~6). 준위 N = 0~4 (E/ħω = 1.5, 2.5, 3.5, 4.5, 5.5)를 가로선으로, 오른쪽에 축퇴도 1, 3, 6, 10, 15 를 적고, 왼쪽에 각 준위에 든 각운동량 l 값(N = 0: l = 0, N = 1: l = 1, N = 2: l = 2, 0, N = 3: l = 3, 1, N = 4: l = 4, 2, 0)을 적는다. 핵자 수용 인원과 누적 수(바로 아래 예제 8의 답)는 적지 않는다. -->
 
 #### 예제 8 — 원자핵의 마법수
 
@@ -801,7 +829,8 @@ $$
 $$
 \begin{aligned}
 V(x)&=\tfrac12m\omega^2x^2-q\mathcal{E}x\\
-&=\tfrac12m\omega^2(x-d)^2-\frac{q^2\mathcal{E}^2}{2m\omega^2},\qquad d=\frac{q\mathcal{E}}{m\omega^2}
+&=\tfrac12m\omega^2(x-d)^2-\frac{q^2\mathcal{E}^2}{2m\omega^2}\\
+d&=\frac{q\mathcal{E}}{m\omega^2}
 \end{aligned}
 $$
 
@@ -870,7 +899,10 @@ $$
 이원자 분자의 진동을 진동자로 보면($m$ 은 환산 질량, $x$ 는 결합 길이의 변위) 적외선 흡수의 세기는 전이 쌍극자 $\langle n'\vert\hat\mu\vert n\rangle$ 의 제곱에 비례한다(물리화학 「분자 분광학」). 쌍극자를 $\mu(x)=\mu_0+\mu_1x+\mu_2x^2+\cdots$ 로 전개하면 ($\mu_1=(d\mu/dx)_0$)
 
 $$
-\langle n'\vert\hat\mu\vert n\rangle\approx\mu_1\langle n'\vert\hat x\vert n\rangle=\mu_1\frac{x_0}{\sqrt2}\Big(\sqrt{n+1}\,\delta_{n',n+1}+\sqrt n\,\delta_{n',n-1}\Big)
+\begin{aligned}
+\langle n'\vert\hat\mu\vert n\rangle&\approx\mu_1\langle n'\vert\hat x\vert n\rangle\\
+&=\mu_1\frac{x_0}{\sqrt2}\Big(\sqrt{n+1}\,\delta_{n',n+1}+\sqrt n\,\delta_{n',n-1}\Big)
+\end{aligned}
 $$
 
 선택 규칙 $\Delta n=\pm1$ 이 $\hat x\propto\hat{a}+\hat{a}^\dagger$ 에서 한 줄로 나온다. 물리화학에서 에르미트 다항식의 점화식으로 얻은 결과와 같지만, 여기서는 **세기**까지 얻는다. $n\to n+1$ 흡수의 전이 쌍극자 제곱은 $(n+1)\mu_1^2x_0^2/2$ 로, 위 준위일수록 $n+1$ 배 강하다.
@@ -880,7 +912,10 @@ $$
 온도 $T$ 에서 준위 $n$ 의 점유 확률은 $p_n=(1-e^{-u})e^{-nu}$ ($u=\hbar\omega/k_\mathrm{B}T$)이다. $n\to n+1$ 흡수에서 같은 전이의 유도 방출을 빼면 알짜 흡수 세기는
 
 $$
-I_{n\to n+1}\propto(n+1)\,(p_n-p_{n+1})=(n+1)\,p_n\left(1-e^{-u}\right)
+\begin{aligned}
+I_{n\to n+1}&\propto(n+1)\,(p_n-p_{n+1})\\
+&=(n+1)\,p_n\left(1-e^{-u}\right)
+\end{aligned}
 $$
 
 이다. $0\to1$ 을 **기본음**, $1\to2$, $2\to3$ 등을 **뜨거운 띠**(hot band)라 한다. 진동자에서는 모든 전이가 같은 진동수에 겹치는데, 그 합은
@@ -889,7 +924,7 @@ $$
 \sum_{n=0}^{\infty}(n+1)(p_n-p_{n+1})=\sum_{n=0}^{\infty}p_n=1
 $$
 
-로 **온도와 무관하다**. 들뜬 분자가 늘어 기본음이 약해지는 만큼, $\sqrt{n+1}$ 덕분에 강한 뜨거운 띠가 정확히 메운다. 실제 분자에서는 비조화성 때문에 뜨거운 띠가 기본음보다 조금 낮은 파수로 갈라져 나온다.
+로 **온도와 무관하다**. 들뜬 분자가 늘어 기본음이 약해지는 만큼, $\sqrt{n+1}$ 덕분에 강한 뜨거운 띠가 정확히 메운다. 이 결론은 행렬 원소가 정확히 $\propto n+1$ 이고(조화 퍼텐셜, 쌍극자의 1차 항만) 모든 전이가 한 진동수에 모이는 조화 근사에서만 정확하다. 실제 분자에서는 비조화성 때문에 뜨거운 띠가 기본음보다 조금 낮은 파수로 갈라져 나오고, 행렬 원소도 $n+1$ 에서 조금 벗어난다.
 
 #### 배음과 비조화 항 — 예고
 
@@ -900,7 +935,7 @@ $\Delta n=\pm2$ 인 배음이 약하게 보이는 원인은 두 가지이다.
 | 전기적 비조화성: 쌍극자의 $\mu_2x^2$ 항 | $\hat x^2\propto\hat{a}^2+\hat{a}^{\dagger2}+2\hat N+1$ | $\Delta n=0,\pm2$ | 이 소절(문제 13) |
 | 역학적 비조화성: 퍼텐셜의 $x^3$ 항 | $\hat x^3$: $\langle1\vert\hat x^3\vert0\rangle=\tfrac{3}{2\sqrt2}x_0^3$, $\langle3\vert\hat x^3\vert0\rangle=\tfrac{\sqrt3}{2}x_0^3$ | $\Delta n=\pm1,\pm3$ | 상태가 섞이는 1차 보정은 「시간 무관 섭동 이론」 |
 
-<!-- 그림 요청: 뜨거운 띠의 준위 도식. 왼쪽에 진동자 준위 n = 0~3 (가로선)과 각 준위의 점유 확률 막대(NaCl, 1000 K: 0.409, 0.242, 0.143, 0.084). 위로 향하는 화살표 0→1(굵기 1), 1→2(굵기 1.18), 2→3(굵기 1.05)에 "알짜 흡수 세기 ∝ (n+1)(pₙ − pₙ₊₁)" 를 적는다. 오른쪽 작은 칸: 비조화성이 있을 때 세 선이 파수가 조금씩 낮아지며 갈라진 스펙트럼 모식도(가로축 파수, 선 위치에는 숫자를 쓰지 않는다). -->
+<!-- 그림 요청: 뜨거운 띠의 준위 도식. 왼쪽에 진동자 준위 n = 0~3 (가로선)과 각 준위의 점유 확률 막대(u = ħω/k_BT = 0.50 인 경우 pₙ = (1 − e^(−0.5))e^(−0.5n): 0.393, 0.239, 0.145, 0.088). 위로 향하는 화살표 0→1(굵기 1), 1→2(굵기 2e^(−0.5) = 1.21), 2→3(굵기 3e^(−1) = 1.10)에 "알짜 흡수 세기 ∝ (n+1)(pₙ − pₙ₊₁)" 를 적는다. 오른쪽 작은 칸: 비조화성이 있을 때 세 선이 파수가 조금씩 낮아지며 갈라진 스펙트럼 모식도(가로축 파수, 선 위치에는 숫자를 쓰지 않는다). -->
 
 #### 예제 10 — 뜨거운 염화 나트륨 증기의 흡수
 
@@ -1146,7 +1181,7 @@ $$
 
 **정답** (1) $\hat{a}$ (2) $3(\hat{a}^\dagger)^2$
 
-(1) $[\hat{a},\hat{a}^\dagger\hat{a}]=[\hat{a},\hat{a}^\dagger]\hat{a}=\hat{a}$. (2) 디딤돌 1의 거듭제곱 규칙. 위치 표현에서 $\hat{a}$ 가 $\hat{a}^\dagger$ 에 대한 미분처럼 작용한다는 뜻이다.
+(1) $[\hat{a},\hat{a}^\dagger\hat{a}]=[\hat{a},\hat{a}^\dagger]\hat{a}=\hat{a}$. (2) 디딤돌 1의 거듭제곱 규칙. 교환자 안에서 $\hat{a}$ 가 $\hat{a}^\dagger$ 에 대한 미분 $\partial/\partial\hat{a}^\dagger$ 처럼 작용한다는 뜻이다.
 
 </details>
 
@@ -1296,7 +1331,7 @@ A: $P(1)/P(0)=1$, $P(2)/P(1)=0.5$, $P(3)/P(2)=0.33$ 으로 $\lvert\alpha\rvert^2
 <details>
 <summary>정답 및 해설</summary>
 
-**정답** (1) 결맞는 상태, $\lvert\lambda\rvert^2=0.79$ (2) 0.45, 0.36 (3) $0.79\hbar\omega$
+**정답** (1) 결맞는 상태, $\lvert\alpha\rvert^2=0.79$ (2) 0.45, 0.36 (3) $0.79\hbar\omega$
 
 (1) 원래 바닥 상태는 새 중심에서 $-20\ \mathrm{nm}$ 떨어진 같은 폭의 가우스 묶음이므로 새 덫의 결맞는 상태이다(⑦의 파동 함수). $\lvert\alpha\rvert=d/\sqrt2x_0=20/(\sqrt2\times15.9)=0.890$, $\lvert\alpha\rvert^2=0.791$.
 (2) $P_0=e^{-0.791}=0.453$, $P_1=0.791e^{-0.791}=0.359$.
@@ -1345,9 +1380,16 @@ $\hat{a}^\dagger\lvert\beta\rangle=\sum c_n\sqrt{n+1}\lvert n+1\rangle$ 에는 $
 
 (1) 두 가우스의 겹침 $\int\psi_0^{(1)}\psi_0^{(2)}dx=\sqrt{2\sqrt{\omega_1\omega_2}/(\omega_1+\omega_2)}=\sqrt{4/5}$, 확률 $0.80$.
 (2) 처음 상태에서 $\langle p^2\rangle/2m=\tfrac14\hbar\omega_1$, $\langle x^2\rangle=\hbar/2m\omega_1$ 이므로 $\langle H_2\rangle=\tfrac14\hbar\omega_1+\tfrac12m\omega_2^2\cdot\dfrac{\hbar}{2m\omega_1}=\dfrac{\hbar}{4}\left(\omega_1+\dfrac{\omega_2^2}{\omega_1}\right)=4.25\hbar\omega_1$. 새 바닥 에너지 $2\hbar\omega_1$ 보다 크다.
-(3) ⑤의 식을 $\omega_2$ 로 쓰고 처음 상태에서 $\langle\hat x\hat p+\hat p\hat x\rangle=0$ 이므로
-$\sigma_x^2(t)=\dfrac{\hbar}{2m\omega_1}\Big[\cos^2\omega_2t+\dfrac{\omega_1^2}{\omega_2^2}\sin^2\omega_2t\Big]$, $\sigma_p^2(t)=\dfrac{m\hbar\omega_1}{2}\Big[\cos^2\omega_2t+\dfrac{\omega_2^2}{\omega_1^2}\sin^2\omega_2t\Big]$.
-$\omega_2t=\pi/2$ 에서 $\sigma_x$ 는 처음의 $1/4$, $\sigma_p$ 는 4배로 곱은 $\hbar/2$ 이다. 폭이 진동수 $2\omega_2$ 로 숨 쉬는 최소 불확정성 타원, 곧 압착 상태이다(STEP 5).
+(3) ⑤의 식을 $\omega_2$ 로 쓰고 처음 상태에서 $\langle x\rangle=\langle p\rangle=0$, $\langle\hat x\hat p+\hat p\hat x\rangle=0$ 이므로
+
+$$
+\begin{aligned}
+\sigma_x^2(t)&=\frac{\hbar}{2m\omega_1}\Big[\cos^2\omega_2t+\frac{\omega_1^2}{\omega_2^2}\sin^2\omega_2t\Big]\\
+\sigma_p^2(t)&=\frac{m\hbar\omega_1}{2}\Big[\cos^2\omega_2t+\frac{\omega_2^2}{\omega_1^2}\sin^2\omega_2t\Big]
+\end{aligned}
+$$
+
+$\omega_2t=\pi/2$ 에서 $\sigma_x$ 는 처음의 $1/4$, $\sigma_p$ 는 4배로 곱은 $\hbar/2$ 이다($\omega_2t=0$ 에서도 $\hbar/2$). 그 사이 순간에는 $x$–$p$ 상관 때문에 $\sigma_x\sigma_p>\hbar/2$ 이지만, 상관 항을 넣은 로버트슨–슈뢰딩거 부등식(「양자역학의 형식 체계」)은 늘 등호이다. 폭이 진동수 $2\omega_2$ 로 숨 쉬는 최소 불확정성 타원, 곧 압착 상태이다(STEP 5).
 
 **채점 포인트** ① 가우스 겹침 적분 ② 처음 상태의 $\langle x^2\rangle$, $\langle p^2\rangle$ 로 $\langle H_2\rangle$ ③ 하이젠베르크 해로 분산 계산 ④ 곱이 $\hbar/2$ 임을 확인하고 해석
 

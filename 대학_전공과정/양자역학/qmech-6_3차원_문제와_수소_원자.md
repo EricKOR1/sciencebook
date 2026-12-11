@@ -45,7 +45,7 @@
 
 ```mermaid
 flowchart LR
-    A["중심력 문제<br/>V(r)"] --> B["변수 분리<br/>R(r) Y(θ,φ)"]
+    A["중심력 문제<br/>V는 r만의 함수"] --> B["변수 분리<br/>R 곱하기 Y"]
     B --> C["지름 방정식<br/>u = rR, 원심 장벽"]
     C --> D["자유 입자·구형 우물<br/>구면 베셀 함수"]
     C --> E["쿨롱 퍼텐셜<br/>점근 꼴과 급수"]
@@ -165,7 +165,7 @@ $\hbar c=197.3\ \mathrm{eV\cdot nm}$, $m_ec^2=0.5110\ \mathrm{MeV}$, $\alpha=1/1
 $r\to0$ 에서 가장 센 항만 남긴 방정식에 $u\approx r^s$ 를 넣어 지수 $s$ 를 정하는 방법이다(프로베니우스 방법의 첫 단계). 지름 방정식에서는 원심 항이 $1/r^2$ 로 가장 세다.
 
 $$
-u''\approx\frac{l(l+1)}{r^2}u\ \Rightarrow\ s(s-1)=l(l+1)\ \Rightarrow\ s=l+1\ \text{또는}\ s=-l
+\begin{aligned}&u''\approx\frac{l(l+1)}{r^2}u\ \Rightarrow\ s(s-1)=l(l+1)\\&\Rightarrow\ s=l+1\ \text{또는}\ s=-l\end{aligned}
 $$
 
 $V$ 가 $1/r$ 처럼 원심 항보다 약하게 발산하거나 유한하면 이 결론은 바뀌지 않는다.
@@ -187,7 +187,7 @@ $l=1$ 일 때 $u\approx r^{-1}$ 해를 고르면 $R=u/r\approx r^{-2}$ 이다. �
 퍼텐셜이 $r$ 에만 의존하는 **중심력** 문제 $\hat H=-\dfrac{\hbar^2}{2m}\nabla^2+V(r)$ 에 디딤돌 1을 넣으면
 
 $$
-\hat H=-\frac{\hbar^2}{2m}\frac{1}{r^2}\frac{\partial}{\partial r}\!\left(r^2\frac{\partial}{\partial r}\right)+\frac{\hat L^2}{2mr^2}+V(r)
+\begin{aligned}\hat H=&-\frac{\hbar^2}{2m}\frac{1}{r^2}\frac{\partial}{\partial r}\!\left(r^2\frac{\partial}{\partial r}\right)\\&+\frac{\hat L^2}{2mr^2}+V(r)\end{aligned}
 $$
 
 이다. 첫 항은 지름 방향 운동 에너지, 둘째 항은 각운동량에 묶인 회전 에너지이다. $\hat L^2$ 은 각 변수에만 작용하고 $V(r)$ 은 각을 모르므로 $[\hat H,\hat L^2]=0$, $[\hat H,\hat L_z]=0$ 이다. 따라서 $\hat H$, $\hat L^2$, $\hat L_z$ 의 **공통 고유 함수**를 찾을 수 있다(「양자역학의 형식 체계」의 양립하는 관측량).
@@ -199,7 +199,7 @@ $$
 $\hat L^2Y_l^m=l(l+1)\hbar^2Y_l^m$ 을 쓰면 각 변수가 모두 사라지고, 지름 함수 $R(r)$ 만의 방정식이 남는다. 여기서 $u(r)=rR(r)$ 로 바꾸고 디딤돌 1의 항등식을 쓰면
 
 $$
-\boxed{\;-\frac{\hbar^2}{2m}\frac{d^2u}{dr^2}+V_\text{eff}(r)\,u=Eu,\qquad V_\text{eff}=V(r)+\frac{\hbar^2l(l+1)}{2mr^2}\;}
+\boxed{\begin{aligned}&-\frac{\hbar^2}{2m}\frac{d^2u}{dr^2}+V_\text{eff}(r)\,u=Eu\\&V_\text{eff}=V(r)+\frac{\hbar^2l(l+1)}{2mr^2}\end{aligned}}
 $$
 
 이 된다. 이것이 **지름 방정식(radial equation)** 이다. $m$ 은 들어 있지 않다. 그래서 같은 $l$ 의 $2l+1$ 개 상태는 **어떤 중심력에서든** 같은 에너지를 가진다. 이 $(2l+1)$ 겹 축퇴는 구 대칭의 직접적인 결과이다(④에서 이것을 넘는 축퇴를 본다).
@@ -211,7 +211,7 @@ $V_\text{eff}$ 의 둘째 항이 **원심 장벽(centrifugal barrier)** 이다. 
 지름 방정식이 1차원 슈뢰딩거 방정식처럼 보이는 것은 우연이 아니다. 에르미트인 지름 방향 운동량은 $\hat p_r=-i\hbar\left(\dfrac{\partial}{\partial r}+\dfrac1r\right)=-i\hbar\dfrac1r\dfrac{\partial}{\partial r}r$ 이고, $\hat p_r^2$ 은 $u=rR$ 에 대해 $-\hbar^2d^2/dr^2$ 로 작용한다($-i\hbar\,\partial_r$ 그대로는 부피 요소 $r^2dr$ 에 대해 에르미트가 아니다). 정규화도 1차원처럼 된다.
 
 $$
-\int\lvert\psi\rvert^2d^3r=\int_0^\infty\lvert R\rvert^2r^2dr\int\lvert Y\rvert^2d\Omega=\int_0^\infty\lvert u\rvert^2dr=1
+\begin{aligned}\int\lvert\psi\rvert^2d^3r&=\int_0^\infty\lvert R\rvert^2r^2dr\int\lvert Y\rvert^2d\Omega\\&=\int_0^\infty\lvert u\rvert^2dr=1\end{aligned}
 $$
 
 따라서 $\lvert u(r)\rvert^2$ 이 곧 지름 분포 함수 $P(r)$ 이다(물리화학 8 ⑨의 $r^2R^2$).
@@ -274,7 +274,7 @@ n_l(x)&=-(-x)^l\left(\frac1x\frac{d}{dx}\right)^l\frac{\cos x}{x}
 \end{aligned}
 $$
 
-이 **레일리 공식**은 $j_{l+1}=-x^l\dfrac{d}{dx}\big(x^{-l}j_l\big)$ 을 거듭 적용해 $l$ 을 하나씩 올린 것이다(각운동량을 올리는 사다리와 같은 구실이다. 증명은 문제 18).
+이 **레일리 공식**은 $j_{l+1}=-x^l\dfrac{d}{dx}\big(x^{-l}j_l\big)$ 을 거듭 적용해 $l$ 을 하나씩 올린 것이다(각운동량을 올리는 사다리와 같은 구실이다. 확인은 문제 18).
 
 | $l$ | $j_l(x)$ | $n_l(x)$ | $x\to0$ | $x\to\infty$ |
 |---|---|---|---|---|
@@ -364,7 +364,7 @@ $$
 핵전하 $Ze$ 와 전자(환산 질량 $\mu$)의 퍼텐셜은 $V=-Zk/r$ ($k=e^2/4\pi\varepsilon_0$)이다. 속박 상태 $E<0$ 에서 $\kappa=\sqrt{-2\mu E}/\hbar$ 로 두고 $\rho=2\kappa r$ 로 바꾸면
 
 $$
-\frac{d^2u}{d\rho^2}=\left[\frac14-\frac{\lambda}{\rho}+\frac{l(l+1)}{\rho^2}\right]u,\qquad \lambda=\frac{Z}{\kappa a_\mu},\quad a_\mu=\frac{\hbar^2}{\mu k}
+\begin{aligned}&\frac{d^2u}{d\rho^2}=\left[\frac14-\frac{\lambda}{\rho}+\frac{l(l+1)}{\rho^2}\right]u\\&\lambda=\frac{Z}{\kappa a_\mu},\quad a_\mu=\frac{\hbar^2}{\mu k}\end{aligned}
 $$
 
 이다. 에너지는 이제 $\lambda$ 하나에 들어 있다. **에너지를 묻는 것은 어떤 $\lambda$ 에서 두 경계 조건을 함께 만족하는 해가 있는가를 묻는 것**이다.
@@ -416,7 +416,7 @@ $$
 $\lambda=Z/(\kappa a_\mu)=n$ 이므로 $\kappa=Z/(na_\mu)$, 그리고
 
 $$
-\boxed{\;E_n=-\frac{\hbar^2\kappa^2}{2\mu}=-\frac{Z^2}{n^2}\frac{\hbar^2}{2\mu a_\mu^2}=-\frac{\mu c^2(Z\alpha)^2}{2n^2}\;}
+\boxed{\begin{aligned}E_n&=-\frac{\hbar^2\kappa^2}{2\mu}=-\frac{Z^2}{n^2}\frac{\hbar^2}{2\mu a_\mu^2}\\&=-\frac{\mu c^2(Z\alpha)^2}{2n^2}\end{aligned}}
 $$
 
 이다. $\mu=m_e$, $Z=1$ 이면 $E_n=-E_\mathrm{R}/n^2=-13.6\ \mathrm{eV}/n^2$ 이다. 정수 $n_r=n-l-1$ 은 다항식 $w$ 의 차수, 곧 **지름 마디의 수**이다. 양자화를 만든 것은 쿨롱 퍼텐셜 자체가 아니라 '원점에서 유한, 무한대에서 0' 이라는 **두 경계 조건의 동시 만족**이다. 아무 $E$ 에서나 한쪽 조건은 맞출 수 있지만 둘을 함께 맞추는 $E$ 는 띄엄띄엄하다.
@@ -430,7 +430,7 @@ $$
 끊긴 다항식 $w$ 는 **라게르 버금 다항식(associated Laguerre polynomial)** 이다. 이 책은 수학 도구 8 과 같은 정의 관례를 쓴다.
 
 $$
-L_k^{\alpha}(x)=\sum_{j=0}^{k}(-1)^j\binom{k+\alpha}{k-j}\frac{x^j}{j!},\qquad L_0^\alpha=1,\ L_1^\alpha=1+\alpha-x
+\begin{aligned}&L_k^{\alpha}(x)=\sum_{j=0}^{k}(-1)^j\binom{k+\alpha}{k-j}\frac{x^j}{j!}\\&L_0^\alpha=1,\quad L_1^\alpha=1+\alpha-x\end{aligned}
 $$
 
 (같은 다항식을 $L_{n+l}^{2l+1}$ 처럼 다른 첨자와 부호로 쓰는 오래된 관례도 있다. 차수가 $n-l-1$ 이라는 것은 관례와 무관하다.) 이 관례에서 정규화된 지름 함수는
@@ -607,12 +607,12 @@ $$
 **$\langle1/r^2\rangle$** 지름 방정식의 해밀토니안 $\hat H_l=\hat p_r^2/2\mu+\hbar^2l(l+1)/2\mu r^2-Zk/r$ 에서 $l$ 을 연속 매개변수로 본다(지름 방정식은 어떤 실수 $l$ 에서도 풀린다). $\partial\hat H_l/\partial l=\hbar^2(2l+1)/2\mu r^2$ 이고, $n_r$ 을 고정하면 $n=n_r+l+1$ 이므로 $\partial E/\partial l=\partial E/\partial n=Z^2\hbar^2/\mu a_\mu^2n^3$ 이다.
 
 $$
-\frac{\hbar^2(2l+1)}{2\mu}\left\langle\frac{1}{r^2}\right\rangle=\frac{Z^2\hbar^2}{\mu a_\mu^2n^3}\ \Rightarrow\ \left\langle\frac{1}{r^2}\right\rangle=\frac{Z^2}{n^3(l+\frac12)a_\mu^2}
+\begin{aligned}&\frac{\hbar^2(2l+1)}{2\mu}\left\langle\frac{1}{r^2}\right\rangle=\frac{Z^2\hbar^2}{\mu a_\mu^2n^3}\\&\Rightarrow\ \left\langle\frac{1}{r^2}\right\rangle=\frac{Z^2}{n^3(l+\frac12)a_\mu^2}\end{aligned}
 $$
 
 #### 정리 3 — 크라머르스 관계
 
-지름 방정식에 $r^su'$ 와 $r^{s-1}u$ 를 곱해 적분하고 부분 적분을 거듭하면(경계항은 $u(0)=0$, $u(\infty)=0$ 으로 사라진다; 문제 19), 이웃한 세 거듭제곱의 기댓값 사이에 다음 관계가 나온다.
+지름 방정식에 $r^su'$ 와 $r^{s-1}u$ 를 곱해 적분하고 부분 적분을 거듭하면(경계항은 $u(0)=0$, $u(\infty)=0$ 덕분에 대부분 사라진다. 뼈대는 문제 19), 이웃한 세 거듭제곱의 기댓값 사이에 다음 관계가 나온다.
 
 $$
 \begin{aligned}
@@ -624,7 +624,7 @@ $$
 $s=0$ 에 넣으면 $\langle1/r\rangle=1/n^2a$ 가 다시 나온다. $s=1$ 이면 $(2l+1)^2-1=4l(l+1)$ 이므로
 
 $$
-\frac{2}{n^2}\langle r\rangle=3a-l(l+1)\,a^2\cdot\frac{1}{n^2a}\ \Rightarrow\ \langle r\rangle=\frac a2\left[3n^2-l(l+1)\right]
+\begin{aligned}&\frac{2}{n^2}\langle r\rangle=3a-l(l+1)\,a^2\cdot\frac{1}{n^2a}\\&\Rightarrow\ \langle r\rangle=\frac a2\left[3n^2-l(l+1)\right]\end{aligned}
 $$
 
 $s=2$ 는 $\langle r\rangle$ 에서 $\langle r^2\rangle$ 을, $s=-1$ 은 $\langle1/r^2\rangle$ 에서 $\langle1/r^3\rangle=\langle1/r^2\rangle/[l(l+1)a]$ 를 준다. 한 번의 적분($\langle1/r\rangle$)과 한 번의 미분($\langle1/r^2\rangle$)으로 모든 거듭제곱이 사다리처럼 이어진다.
@@ -687,7 +687,7 @@ $\sigma_r$: 3s $\sqrt{207-182.25}=4.97$, 3p $\sqrt{180-156.25}=4.87$, 3d $\sqrt{
 ③의 결과에 들어 있는 계의 성질은 핵전하 $Z$ 와 환산 질량 $\mu=m_1m_2/(m_1+m_2)$ 둘뿐이다(질량 중심 운동을 떼어 내는 일은 고전역학 4 ①과 물리화학 8 ①에서 했다). 그러므로 전자 하나와 점전하 하나로 된 계는 모두 같은 눈금 규칙을 따른다.
 
 $$
-E_n=-\frac{\mu}{m_e}\,\frac{Z^2}{n^2}\,E_\mathrm{R},\qquad a_\mu=\frac{m_e}{\mu}a_0,\qquad \langle r\rangle\propto\frac{a_\mu}{Z}
+\begin{aligned}&E_n=-\frac{\mu}{m_e}\,\frac{Z^2}{n^2}\,E_\mathrm{R}\\&a_\mu=\frac{m_e}{\mu}a_0,\qquad \langle r\rangle\propto\frac{a_\mu}{Z}\end{aligned}
 $$
 
 분광학에서는 이것을 뤼드베리 상수로 쓴다. 핵이 무한히 무거운 극한의 $R_\infty=109\,737.3\ \mathrm{cm^{-1}}$ 에 $\mu/m_e$ 를 곱한 $R_M=R_\infty\,\mu/m_e$ 가 각 원자의 값이고, 수소는 $R_\mathrm{H}=109\,677.6\ \mathrm{cm^{-1}}$ 이다.
@@ -803,7 +803,7 @@ $$
 이므로, 양쪽에 $\langle n'l'm'\vert$, $\vert nlm\rangle$ 을 끼우면 $(m'-m)\hbar\langle z\rangle=0$, $(m'-m\mp1)\hbar\langle x\pm iy\rangle=0$ 이다. 따라서
 
 $$
-\Delta m=m'-m=0\ (z\ \text{편광, }\pi\ \text{전이}),\qquad \Delta m=\pm1\ (x\pm iy,\ \sigma^\pm\ \text{전이})
+\begin{aligned}&\Delta m=0\ \ (z\ \text{편광, }\pi\ \text{전이})\\&\Delta m=\pm1\ \ (x\pm iy,\ \sigma^\pm\ \text{전이})\end{aligned}
 $$
 
 이고 그 밖의 $\Delta m$ 에서는 세 성분이 모두 0 이다. $\Delta m=0$ 전이의 빛은 $z$ 축 방향으로 선편광된 쌍극자 복사이고, $\Delta m=\pm1$ 은 $z$ 축 둘레로 도는 원편광이다. 원자가 잃은 $\hbar$ 의 $z$ 성분을 광자가 가져간다.
@@ -852,6 +852,8 @@ $$
 (1) $3s\to2p$, $3p\to2s$, $3d\to2p$ 의 세 가지. $3s\to2s$, $3d\to2s$ ($\Delta l=0,-2$), $3p\to2p$ ($\Delta l=0$)는 금지이다.
 (2) 3s 는 $l=1$ 인 아래 준위, 곧 2p 로만 간다. 3d 도 2p 로만 간다($3d\to1s$ 는 $\Delta l=-2$). 3p 는 2s 와 1s 둘 다로 갈 수 있다(라이먼 β 와 경쟁).
 (3) 2s 아래에는 1s 뿐인데 $\Delta l=0$ 이므로 쌍극자 전이가 금지된다. 광자 두 개를 동시에 내는 훨씬 느린 과정으로만 떨어져 수명이 약 0.12 s 로, 2p(약 1.6 ns)보다 약 $10^8$ 배 길다. 이런 상태를 **준안정 상태(metastable state)** 라 한다.
+
+<!-- 그림 요청: 발머 α 를 이루는 전이(풀이용). n = 3 열에 3s, 3p, 3d, n = 2 열에 2s, 2p, n = 1 에 1s 를 l 별 열로 배치. 허용 전이 3s → 2p, 3p → 2s, 3d → 2p 를 실선, 3p → 1s(라이먼 β)를 파선, 금지 전이 3s → 2s, 3d → 2s, 3p → 2p 를 회색 점선에 × 표로 그린다. -->
 
 **의미** 수소의 축퇴 때문에 세 전이의 파장은 (이 단원의 근사에서) 모두 같아 한 줄의 선으로 보인다. 실제 발머 α 선을 고분해능으로 보면 미세 구조 때문에 여러 성분으로 갈라진다(「시간 무관 섭동 이론」). 2s 의 긴 수명은 거꾸로 이용된다. 2s 상태 원자를 만들어 두 광자로 1s 와 잇는 $1s$–$2s$ 분광은 자연 선폭이 아주 좁아 물리학에서 가장 정밀한 측정의 하나가 되었다.
 
@@ -910,7 +912,7 @@ $$
 전자를 상대론적으로 다루는 디랙 방정식은 쿨롱 퍼텐셜에서도 정확히 풀리고, 에너지는
 
 $$
-E_{nj}=m_ec^2\left[1+\left(\frac{Z\alpha}{n-\delta_j}\right)^2\right]^{-1/2},\qquad \delta_j=j+\tfrac12-\sqrt{(j+\tfrac12)^2-(Z\alpha)^2}
+\begin{aligned}E_{nj}&=m_ec^2\left[1+\left(\frac{Z\alpha}{n-\delta_j}\right)^2\right]^{-1/2}\\ \delta_j&=j+\tfrac12-\sqrt{(j+\tfrac12)^2-(Z\alpha)^2}\end{aligned}
 $$
 
 이다. $Z\alpha$ 로 전개하면 첫 항이 정지 에너지, 둘째 항이 이 단원의 $-m_ec^2(Z\alpha)^2/2n^2$, 셋째 항이 $(Z\alpha)^4$ 차의 미세 구조이다. 에너지는 $n$ 과 전체 각운동량 $j$ 에만 의존하므로 $n^2$ 축퇴의 일부($2s_{1/2}$ 와 $2p_{1/2}$)는 살아남는다. 1947년 램과 러더퍼드는 이 둘이 약 1 GHz 갈라져 있음을 마이크로파로 쟀고, 이 **램 이동**을 설명하려는 노력이 양자 전기역학을 낳았다.
@@ -1113,6 +1115,8 @@ $\sigma_r(2p)=\sqrt{30-25}=\sqrt5\,a_0$. 일반식 $\tfrac{n^2}{2}[5n^2+1-3l(l+1
 
 **8.** 양성자–중성자 힘을 깊이 $V_0=40\ \mathrm{MeV}$, 반지름 $a=2.0\ \mathrm{fm}$ 인 구형 우물로 본다($\mu c^2=469.5\ \mathrm{MeV}$, $\hbar c=197.3\ \mathrm{MeV\cdot fm}$). (1) $z_0=a\sqrt{2\mu V_0}/\hbar$ 를 구하고, (2) $l=0$ 속박 상태의 수를 정하시오.
 
+<!-- 그림 요청: 문항용 구형 우물 단면. 가로축 r(fm) 0~5, 세로축 V(MeV) −45~10. r < 2.0 fm 에서 V = −40 MeV, r > 2.0 fm 에서 V = 0 인 계단 퍼텐셜만 그리고 깊이 40 MeV 와 반지름 2.0 fm 를 치수선으로 표시. 준위는 그리지 않는다. -->
+
 <details>
 <summary>정답 및 해설</summary>
 
@@ -1183,17 +1187,21 @@ $\sigma_r(2p)=\sqrt{30-25}=\sqrt5\,a_0$. 일반식 $\tfrac{n^2}{2}[5n^2+1-3l(l+1
 
 **13.** 전자 하나와 핵 하나로 된 어떤 계에서 같은 아래 준위로 떨어지는 연속한 세 선의 파장이 30.38 nm, 25.63 nm, 24.30 nm 로 측정되었다(모의 자료). (1) 파장의 비로 아래 준위와 위 준위의 $n$ 을 정하시오. (2) 이 계의 $Z^2\mu/m_e$ 를 구하고 무엇인지 판별하시오. ($R_\infty=109\,737.3\ \mathrm{cm^{-1}}$)
 
+<!-- 그림 요청: 문항용 모의 선 스펙트럼. 가로축 파장 23~32 nm, 세 개의 세로 막대를 30.38, 25.63, 24.30 nm 에 같은 높이로 그리고 파장 값만 적는다. 준위나 n 값은 적지 않는다. -->
+
 <details>
 <summary>정답 및 해설</summary>
 
-**정답** (1) $n=2,3,4\to1$ (2) $Z^2\mu/m_e\approx3.9995$, $\mathrm{He^+}$
+**정답** (1) $n=2,3,4\to1$ (2) $Z^2\mu/m_e\approx3.999$, $\mathrm{He^+}$
 
-(1) 아래 준위 $n_1$ 에 대해 $1/\lambda\propto1/n_1^2-1/n^2$. $n_1=1$ 이면 비 $\tfrac34:\tfrac89:\tfrac{15}{16}=1:1.185:1.250$ 이고, 측정한 $1/\lambda$ 의 비 $1:30.38/25.63:30.38/24.30=1:1.185:1.250$ 과 맞는다. ($n_1=2$ 면 $1:1.35:1.40$ 으로 맞지 않는다.)
-(2) $\dfrac{1}{\lambda}=Z^2\dfrac{\mu}{m_e}R_\infty\cdot\dfrac34$ → $Z^2\dfrac{\mu}{m_e}=\dfrac{4}{3\times30.38\times10^{-7}\ \mathrm{cm}\times109\,737.3}=3.9995$. $Z=2$, $\mu/m_e=0.99986$ 이 알파 입자 핵과 맞으므로 $\mathrm{He^+}$ 이다.
+(1) 아래 준위 $n_1$ 에 대해 $1/\lambda\propto1/n_1^2-1/n^2$. $n_1=1$ 이면 비 $\tfrac34:\tfrac89:\tfrac{15}{16}=1:1.185:1.250$ 이고, 측정한 $1/\lambda$ 의 비 $1:30.38/25.63:30.38/24.30=1:1.185:1.250$ 과 맞는다. ($n_1=2$ 면 $1:1.35:1.51$ 로 맞지 않는다.)
+(2) $\dfrac{1}{\lambda}=Z^2\dfrac{\mu}{m_e}R_\infty\cdot\dfrac34$ → $Z^2\dfrac{\mu}{m_e}=\dfrac{4}{3\times30.38\times10^{-7}\ \mathrm{cm}\times109\,737.3}=3.999$. $Z=2$, $\mu/m_e=0.99986$ 이 알파 입자 핵과 맞으므로 $\mathrm{He^+}$ 이다.
 
 </details>
 
 **14.** 반지름 $a=2.0\ \mathrm{nm}$ 인 반도체 나노 결정 속 전자를 유효 질량 $m^*=0.13m_e$ 인 무한 구형 우물로 본다(모형 값, $\hbar^2/2m_e=0.0381\ \mathrm{eV\cdot nm^2}$). (1) $1s$ 준위와 $1s\to1p$ 간격을 구하시오. (2) 이 전이가 쌍극자 허용인지 판단하시오. (3) 반지름을 $3.0\ \mathrm{nm}$ 로 키우면 간격은 몇 eV 가 되는가?
+
+<!-- 그림 요청: 문항용 나노 결정 모형. 반지름 2.0 nm 인 구(결정)를 그리고 안쪽은 V = 0, 바깥은 V = ∞ 라는 이름표, 안쪽에 전자 하나(점)와 "m* = 0.13 m_e" 이름표. 준위는 그리지 않는다. -->
 
 <details>
 <summary>정답 및 해설</summary>
@@ -1283,3 +1291,52 @@ $\partial\hat H/\partial\omega=\mu\omega r^2$, $\partial E/\partial\omega=E/\ome
 
 ---
 
+## 📝 한눈에 정리
+
+### 핵심 요약
+
+- 중심력 문제는 $\psi=R_{nl}(r)Y_l^m(\theta,\phi)$ 로 분리되고, $u=rR$ 은 원심 장벽 $\hbar^2l(l+1)/2mr^2$ 이 더해진 1차원 지름 방정식을 따른다. 고전역학의 유효 퍼텐셜과 같은 생각이다.
+- 경계 조건은 모든 $l$ 에서 $u(0)=0$, $u(\infty)=0$ 이다. 원점 근처에서 $u\propto r^{l+1}$ 이므로 $l=0$ 상태만 핵 위치에 확률 밀도를 가진다. 같은 $l$ 의 $2l+1$ 겹 축퇴는 구 대칭이면 언제나 생긴다.
+- 자유 입자의 지름 함수는 구면 베셀 함수 $j_l(kr)$ 이고, 무한 구형 우물의 준위는 $E=\hbar^2\beta_{Nl}^2/2ma^2$ ($\beta$ 는 $j_l$ 의 영점)이다. 구형 우물의 $l=0$ 해는 1차원 우물의 홀 해이므로 얕은 3차원 우물에는 속박 상태가 없을 수 있다($V_0a^2<\pi^2\hbar^2/8m$).
+- 수소의 지름 방정식은 점근 꼴($e^{-\rho/2}$, $\rho^{l+1}$)을 떼고 급수로 풀면 점화식 $c_{j+1}=\frac{j+l+1-\lambda}{(j+1)(j+2l+2)}c_j$ 를 얻는다. 끊기지 않으면 $e^{+\rho/2}$ 로 발산하므로 $\lambda=n$ 이어야 하고, $E_n=-\mu c^2(Z\alpha)^2/2n^2$ 이다.
+- 지름 함수는 $\rho^le^{-\rho/2}L_{n-l-1}^{2l+1}(\rho)$, $\rho=2Zr/na_\mu$ 이며, 지름 마디는 $n-l-1$ 개이다.
+- 서로 다른 $l$ 끼리의 축퇴($n^2$)는 $1/r$ 퍼텐셜의 숨은 대칭(양자 라플라스–룽게–렌츠 벡터, SO(4))에서 온다. 퍼텐셜이 $1/r$ 에서 벗어나면 풀린다. 등방 진동자는 $l$ 이 2씩 다른 상태끼리 축퇴한다.
+- 비리얼 정리로 $\langle1/r\rangle=Z/n^2a_\mu$, 파인만–헬만 정리로 $\langle1/r^2\rangle$, 크라머르스 관계로 $\langle r\rangle$, $\langle r^2\rangle$, $\langle1/r^3\rangle$ 을 적분 없이 얻는다. 원 궤도 상태의 $\sigma_r/\langle r\rangle=1/\sqrt{2n+1}$ 은 대응 원리를 보여 준다.
+- 수소꼴 계는 $Z$ 와 환산 질량 $\mu$ 로만 달라진다: $E\propto Z^2\mu$, 크기 $\propto1/Z\mu$. 뮤온 수소는 186배 작고, 포지트로늄은 두 배 크다. 크기가 핵 반지름에 가까워지면 점전하 모형이 무너진다.
+- 쌍극자 행렬 원소는 지름 적분 × 각 적분이고, 선택 규칙 $\Delta l=\pm1$, $\Delta m=0,\pm1$ 은 각 적분(반전성, $\cos\theta\,Y_l^m$ 점화식, $\hat L_z$ 교환자)에서 나온다. 2s 는 $\Delta l=0$ 때문에 준안정하다.
+
+| 주요 식 | 쓰임 |
+|---|---|
+| $-\frac{\hbar^2}{2m}u''+\left[V+\frac{\hbar^2l(l+1)}{2mr^2}\right]u=Eu$ | 지름 방정식 |
+| $E_{Nl}=\hbar^2\beta_{Nl}^2/2ma^2$, $j_l(\beta_{Nl})=0$ | 무한 구형 우물 |
+| $E_n=-\frac{\mu}{m_e}\frac{Z^2}{n^2}E_\mathrm{R}$, $a_\mu=\frac{m_e}{\mu}a_0$ | 수소꼴 계의 준위와 크기 |
+| $c_{j+1}=\frac{j+l+1-n}{(j+1)(j+2l+2)}c_j$ | 지름 다항식 만들기 |
+| $\langle1/r\rangle=\frac{Z}{n^2a_\mu}$, $\langle1/r^2\rangle=\frac{Z^2}{n^3(l+1/2)a_\mu^2}$ | 비리얼·파인만–헬만 |
+| $\langle r\rangle=\frac{a_\mu}{2Z}[3n^2-l(l+1)]$ | 크라머르스 관계 |
+| $\Delta l=\pm1$, $\Delta m=0,\pm1$ | 전기 쌍극자 선택 규칙 |
+
+### 핵심 용어
+
+| 용어 | 뜻 |
+|---|---|
+| 중심력 문제 | 퍼텐셜이 거리 $r$ 에만 의존하는 문제. $\hat L^2$, $\hat L_z$ 와 $\hat H$ 가 교환한다 |
+| 지름 방정식 | $u=rR$ 이 따르는 1차원 꼴의 방정식 |
+| 원심 장벽 | 지름 방정식의 $\hbar^2l(l+1)/2mr^2$ 항 |
+| 유효 퍼텐셜 | $V_\text{eff}=V+\hbar^2l(l+1)/2mr^2$ |
+| 구면 베셀 함수 | 자유 입자 지름 방정식의 원점에서 유한한 해 $j_l(kr)$ |
+| 무한 구형 우물 | 반지름 $a$ 의 구 안에서만 $V=0$ 인 퍼텐셜 |
+| 끊김 조건 | 급수 해가 다항식으로 끊겨야 정규화된다는 조건. 양자화의 근원 |
+| 라게르 버금 다항식 | 수소 지름 함수의 다항식 부분 $L_{n-l-1}^{2l+1}$ |
+| 우연 축퇴 | 대칭에서 바로 보이지 않는 축퇴. 수소의 다른 $l$ 끼리의 축퇴 |
+| 숨은 대칭 | 수소 원자에서 라플라스–룽게–렌츠 벡터가 만드는 SO(4) 대칭 |
+| 비리얼 정리 | 정상 상태에서 $2\langle T\rangle=\langle\mathbf r\cdot\nabla V\rangle$ |
+| 파인만–헬만 정리 | $dE/d\lambda=\langle\partial\hat H/\partial\lambda\rangle$ |
+| 크라머르스 관계 | 수소에서 $\langle r^s\rangle$, $\langle r^{s-1}\rangle$, $\langle r^{s-2}\rangle$ 를 잇는 점화식 |
+| 환산 질량 효과 | 핵의 유한한 질량 때문에 준위와 크기가 $\mu/m_e$ 만큼 바뀌는 것 |
+| 특이 원자 | 뮤온 수소, 포지트로늄, 뮤오늄처럼 전자나 양성자 대신 다른 입자로 된 원자 |
+| 선택 규칙 | 전이 행렬 원소가 0 이 아니기 위한 양자수 변화의 조건 |
+| 준안정 상태 | 쌍극자 전이가 금지되어 오래 사는 들뜬 상태(수소 2s) |
+
+### 다음 단원으로
+
+이 단원에서 수소 원자의 상태는 $n$, $l$, $m_l$ 세 양자수로 완전히 정해졌다. 그러나 실제 수소의 스펙트럼선을 확대하면 더 잔 갈라짐이 보이고, 자기장 속에서는 이 단원의 $m_l$ 로 설명되지 않는 짝수 개의 갈라짐이 나타난다. 전자에게는 공간 속 운동과 무관한 각운동량, 곧 **스핀**이 있기 때문이다. 다음 단원 「스핀과 각운동량의 덧셈」에서는 스핀 1/2 의 상태와 측정, 자기장 속 세차와 자기 공명을 다루고, 궤도 각운동량 $\mathbf L$ 과 스핀 $\mathbf S$ 를 더해 전체 각운동량 $\mathbf J$ 를 만드는 규칙(클렙슈–고르단 계수)을 세운다. ⑦에서 맛본 '$l=1$ 짜리 함수 × $Y_l$ 은 $l\pm1$, $l$ 성분만 갖는다'는 사실이 그 규칙의 첫 예이며, 이 준비가 「시간 무관 섭동 이론」의 미세 구조 계산으로 이어진다.
