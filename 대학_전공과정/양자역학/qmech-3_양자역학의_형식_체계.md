@@ -626,3 +626,164 @@ $$
 
 </details>
 
+### ⑦ 일반화된 불확정성 원리 — 증명과 등호 조건
+
+#### 증명
+
+물리화학 7은 로버트슨 부등식을 적분으로 유도했고, 양자역학 1 ⑦은 위치–운동량 쌍을 푸리에 폭으로 증명했다. 디랙 표기로는 한 단계 더 센 부등식이 같은 길이로 나온다. 임의의 상태 $\lvert\psi\rangle$ 와 두 관측량 $\hat A$, $\hat B$ 에 대해
+
+$$
+\lvert f\rangle=(\hat A-\langle\hat A\rangle)\lvert\psi\rangle,
+\qquad
+\lvert g\rangle=(\hat B-\langle\hat B\rangle)\lvert\psi\rangle
+$$
+
+로 두면 $\sigma_A^2=\langle f\vert f\rangle$, $\sigma_B^2=\langle g\vert g\rangle$ 이다(에르미트이므로 $\langle\psi\rvert(\hat A-\langle A\rangle)^\dagger=\langle f\rvert$). 슈바르츠 부등식(디딤돌 1)으로 $\sigma_A^2\sigma_B^2\ge\lvert\langle f\vert g\rangle\rvert^2$ 이고, 복소수 $z=\langle f\vert g\rangle$ 의 크기 제곱을 실수부와 허수부로 나눈다.
+
+$$
+\begin{aligned}
+z&=\langle\hat A\hat B\rangle-\langle\hat A\rangle\langle\hat B\rangle\\
+\mathrm{Re}\,z&=\tfrac12\langle\{\hat A,\hat B\}\rangle-\langle\hat A\rangle\langle\hat B\rangle\equiv\mathrm{cov}_{AB}\\
+\mathrm{Im}\,z&=\tfrac{1}{2i}\langle[\hat A,\hat B]\rangle
+\end{aligned}
+$$
+
+($z^*=\langle g\vert f\rangle=\langle\hat B\hat A\rangle-\langle A\rangle\langle B\rangle$ 를 써서 $z\pm z^*$ 를 계산했다. $\{\hat A,\hat B\}=\hat A\hat B+\hat B\hat A$ 는 **반교환자**이다.)
+
+> [!IMPORTANT]
+> **일반화된 불확정성 원리**
+> $$
+> \sigma_A^2\sigma_B^2\ \ge\ \mathrm{cov}_{AB}^2+\left(\frac{\langle[\hat A,\hat B]\rangle}{2i}\right)^2
+> \ \ge\ \left(\frac{\langle[\hat A,\hat B]\rangle}{2i}\right)^2
+> $$
+> 첫 부등식을 **로버트슨–슈뢰딩거 부등식**, 공분산 항을 버린 둘째를 **로버트슨 부등식** $\sigma_A\sigma_B\ge\tfrac12\lvert\langle[\hat A,\hat B]\rangle\rvert$ 이라 한다.
+
+$\hat A=\hat x$, $\hat B=\hat p$ 이면 $\langle[\hat x,\hat p]\rangle/2i=\hbar/2$ 로 상태와 무관한 하한 $\sigma_x\sigma_p\ge\hbar/2$ 가 된다. 그러나 일반적으로 하한은 **상태에 따라 달라진다**. 교환자의 기댓값이 0인 상태에서는 로버트슨 부등식이 아무 말도 하지 않는다.
+
+#### 등호 조건과 최소 불확정 상태
+
+로버트슨 부등식의 등호에는 두 조건이 필요하다. 슈바르츠 등호: $\lvert g\rangle=c\lvert f\rangle$. 공분산 0: $\mathrm{Re}\,z=c\langle f\vert f\rangle$ 의 실수부가 0, 곧 $c$ 가 순허수. $c=i\lambda$ ($\lambda$ 실수)로 쓰면 위치–운동량에서
+
+$$
+(\hat p-\langle p\rangle)\lvert\psi\rangle=i\lambda(\hat x-\langle x\rangle)\lvert\psi\rangle
+$$
+
+이다. 위치 표현에서 $-i\hbar\psi'=\big[i\lambda(x-x_0)+p_0\big]\psi$, 곧 $\psi'=\big[-\tfrac{\lambda}{\hbar}(x-x_0)+\tfrac{ip_0}{\hbar}\big]\psi$ 를 풀면
+
+$$
+\psi(x)\propto\exp\!\left[-\frac{\lambda(x-x_0)^2}{2\hbar}+\frac{ip_0x}{\hbar}\right]
+$$
+
+이고, 정규화하려면 $\lambda>0$ 이다($\lambda=\hbar/2\sigma_x^2$). 양자역학 1 ⑦에서 푸리에 폭으로 얻은 가우스 묶음이 연산자 방정식 하나에서 나왔다. $c$ 가 실수 부분을 가지면(처프된 묶음) 로버트슨 등호는 깨지지만 로버트슨–슈뢰딩거 부등식은 여전히 등호일 수 있다(문제 16).
+
+#### 예제 10 — 2준위계의 불확정성: 강화된 부등식이 등호가 되는 경우
+
+결합된 두 우물의 왼쪽·오른쪽 상태 $\lvert L\rangle$, $\lvert R\rangle$ 을 기저로 하는 2준위계에서 세 관측량
+
+$$
+\hat\tau_z=\begin{pmatrix}1&0\\0&-1\end{pmatrix},\quad
+\hat\tau_x=\begin{pmatrix}0&1\\1&0\end{pmatrix},\quad
+\hat\tau_y=\begin{pmatrix}0&-i\\i&0\end{pmatrix}
+$$
+
+을 생각하자. $\hat\tau_z$ 는 '어느 쪽 우물인가'($+1$ 왼쪽, $-1$ 오른쪽), $\hat\tau_x$ 는 대칭·반대칭 조합을 가르는 관측량이다. (같은 행렬들이 「스핀과 각운동량의 덧셈」에서 파울리 행렬로 다시 나온다.) 상태 $\lvert\psi\rangle=\cos\tfrac\theta2\lvert L\rangle+e^{i\varphi}\sin\tfrac\theta2\lvert R\rangle$ 에서 $\theta=60°$, $\varphi=45°$ 일 때 (1) $[\hat\tau_z,\hat\tau_x]$ 를 구하고 (2) 로버트슨 부등식과 (3) 로버트슨–슈뢰딩거 부등식을 확인하시오.
+
+**풀이**
+(1) 행렬 곱으로 $\hat\tau_z\hat\tau_x=\begin{pmatrix}0&1\\-1&0\end{pmatrix}=i\hat\tau_y$, $\hat\tau_x\hat\tau_z=-i\hat\tau_y$ 이므로 $[\hat\tau_z,\hat\tau_x]=2i\hat\tau_y$, $\{\hat\tau_z,\hat\tau_x\}=0$.
+(2) 성분을 넣으면 $\langle\hat\tau_z\rangle=\cos\theta=0.500$, $\langle\hat\tau_x\rangle=\sin\theta\cos\varphi=0.612$, $\langle\hat\tau_y\rangle=\sin\theta\sin\varphi=0.612$. $\hat\tau^2=1$ 이므로 $\sigma_z=\sqrt{1-0.25}=0.866$, $\sigma_x=\sqrt{1-0.375}=0.791$, 곱 $0.685$. 하한 $\lvert\langle\hat\tau_y\rangle\rvert=0.612$ 보다 크다.
+(3) $\mathrm{cov}=0-\langle\hat\tau_z\rangle\langle\hat\tau_x\rangle=-0.306$. 오른쪽 $=0.306^2+0.612^2=0.0938+0.375=0.469$, 왼쪽 $\sigma_z^2\sigma_x^2=0.75\times0.625=0.469$. 등호가 성립한다.
+
+**의미** 2준위계의 순수한 상태에서는 강화된 부등식이 **언제나** 등호이다(문제 10에서 일반 $\theta$, $\varphi$ 로 확인). 로버트슨 부등식만 보면 '여유'가 있는 것 같지만, 그 여유는 두 관측량 사이의 상관(공분산)이 채우고 있다. 또 $\varphi=0$ 이면 $\langle\hat\tau_y\rangle=0$ 이 되어 로버트슨 하한이 0인데, 이때도 $\sigma_z\sigma_x=\lvert\mathrm{cov}\rvert>0$ 일 수 있다.
+
+<!-- 그림 요청: 예제 10의 불확정성 곱. 가로축 φ(0~180°), θ = 60°로 고정. 세 곡선: σ_zσ_x = 0.866·√(1 − 0.75cos²φ)(실선), 로버트슨 하한 |⟨τ_y⟩| = 0.866·sinφ(점선), 로버트슨–슈뢰딩거 하한 √(cov² + ⟨τ_y⟩²)(굵은 점선, 실선과 완전히 겹침). φ = 45°에 세로 점선과 값 0.685, 0.612를 표시. φ = 0에서 로버트슨 하한이 0인데 곱은 0.433임을 화살표로 강조. -->
+
+#### ✔ 바로 확인
+
+1. (O/X) 로버트슨 부등식의 하한은 상태와 무관하다.
+2. $[\hat A,\hat B]=i\hbar$ 인 두 관측량에 대해 $\sigma_A\sigma_B$ 의 최솟값은?
+3. 빈칸: 로버트슨 부등식에서 버린 항은 두 관측량의 (    )이다.
+
+<details>
+<summary>정답</summary>
+
+1. X — $\langle[\hat A,\hat B]\rangle$ 이 상태에 따라 다르다. $\hat x$, $\hat p$ 처럼 교환자가 상수일 때만 무관하다.
+2. $\hbar/2$
+3. 공분산 $\tfrac12\langle\{\hat A,\hat B\}\rangle-\langle A\rangle\langle B\rangle$
+
+</details>
+
+### ⑧ 에너지–시간 불확정성
+
+#### 시간은 연산자가 아니다
+
+$\sigma_x\sigma_p\ge\hbar/2$ 와 나란히 $\Delta E\,\Delta t\gtrsim\hbar$ 를 쓰곤 하지만, 시간은 측정되는 관측량이 아니라 슈뢰딩거 방정식의 **매개변수**이다. 그래서 이 관계는 ⑦의 한 경우가 아니고, $\Delta t$ 의 뜻부터 정해야 한다. 물리화학 7은 "상태가 눈에 띄게 변하는 시간"이라는 말로 설명했다. 여기서는 그것을 정확한 식으로 만든다.
+
+#### 만델스탐–탐 관계
+
+시간을 드러내지 않는 관측량 $\hat Q$ 의 기댓값은 양자역학 1 ⑤에서 유도한 운동 방정식을 따른다(⑩에서 디랙 표기로 다시 유도한다).
+
+$$
+\frac{d\langle\hat Q\rangle}{dt}=\frac{1}{i\hbar}\langle[\hat Q,\hat H]\rangle
+$$
+
+로버트슨 부등식에 $\hat A=\hat H$, $\hat B=\hat Q$ 를 넣으면 $\sigma_E\sigma_Q\ge\tfrac12\lvert\langle[\hat H,\hat Q]\rangle\rvert=\tfrac\hbar2\lvert d\langle\hat Q\rangle/dt\rvert$ 이다. $\hat Q$ 의 기댓값이 표준 편차 하나만큼 변하는 데 걸리는 시간을 $\tau_Q=\sigma_Q/\lvert d\langle\hat Q\rangle/dt\rvert$ 로 정의하면
+
+$$
+\boxed{\;\sigma_E\,\tau_Q\ \ge\ \frac{\hbar}{2}\;}
+$$
+
+이다(**만델스탐–탐 관계**). 여기서 $\sigma_E$ 는 상태의 에너지 퍼짐으로, 시간에 따라 변하지 않는다. 에너지가 확정된 정상 상태($\sigma_E=0$)에서는 어떤 기댓값도 변하지 않고($\tau_Q=\infty$), 빨리 변하는 상태는 반드시 에너지가 넓게 퍼져 있다.
+
+#### 직교 시간 — 상태는 얼마나 빨리 달라질 수 있나
+
+$\hat Q$ 로 처음 상태로의 투영 $\hat P_0=\lvert\psi(0)\rangle\langle\psi(0)\rvert$ 을 고르면 $\langle\hat P_0\rangle=S(t)=\lvert\langle\psi(0)\vert\psi(t)\rangle\rvert^2$ 은 **생존 확률**이고, $\hat P_0^2=\hat P_0$ 이므로 $\sigma_P^2=S-S^2$ 이다. 만델스탐–탐 관계는
+
+$$
+\left\lvert\frac{dS}{dt}\right\rvert\le\frac{2\sigma_E}{\hbar}\sqrt{S(1-S)}
+$$
+
+가 된다. $S=\cos^2\vartheta$ 로 놓으면 $\lvert dS/dt\rvert=2\cos\vartheta\sin\vartheta\,\lvert d\vartheta/dt\rvert$ 이고 오른쪽은 $\tfrac{2\sigma_E}{\hbar}\cos\vartheta\sin\vartheta$ 이므로 $\lvert d\vartheta/dt\rvert\le\sigma_E/\hbar$. 적분하면 $S(t)\ge\cos^2(\sigma_Et/\hbar)$ 이고, 상태가 처음 상태와 **직교**하게 되는($S=0$) 데 걸리는 시간은
+
+$$
+t_\perp\ \ge\ \frac{\pi\hbar}{2\sigma_E}
+$$
+
+이다. 양자역학이 허락하는 '변화의 속도 제한'이다. 수명이 $\tau$ 인 들뜬 상태의 에너지 폭 $\Gamma\approx\hbar/\tau$ (물리화학 7의 자연 선 너비)도 같은 정신의 관계이며, 정확한 로런츠 꼴은 「시간 의존 섭동 이론과 빛–물질 상호작용」에서 유도한다.
+
+#### 예제 11 — 우물 속 두 상태 중첩의 속도 제한
+
+너비 $a=1.00\ \mathrm{nm}$ 인 무한 우물의 전자가 $\lvert\psi(0)\rangle=\tfrac{1}{\sqrt2}(\lvert1\rangle+\lvert2\rangle)$ 이다. (1) $\sigma_E$ 를 구하시오($E_1=0.376\ \mathrm{eV}$). (2) $\langle\hat x\rangle(t)$ 를 구하고, $\hat Q=\hat x$ 에 대해 만델스탐–탐 관계가 $\sigma_x(t)\ge0.180a\,\lvert\sin\omega t\rvert$ 와 같음을 보이시오($\omega=(E_2-E_1)/\hbar$). (3) 생존 확률과 직교 시간을 구하고 하한과 비교하시오.
+
+**풀이**
+(1) 확률 $\tfrac12$, $\tfrac12$ 로 $E_1$, $4E_1$ 이므로 $\sigma_E=\tfrac12(E_2-E_1)=\tfrac32E_1=0.564\ \mathrm{eV}$.
+(2) $\langle\hat x\rangle=\tfrac12(x_{11}+x_{22})+\mathrm{Re}\big(x_{12}e^{-i\omega t}\big)=\tfrac a2-0.180a\cos\omega t$ (예제 2의 $x_{12}$). $\lvert d\langle x\rangle/dt\rvert=0.180a\,\omega\lvert\sin\omega t\rvert$, $\sigma_E=\hbar\omega/2$ 이므로 $\sigma_E\sigma_x\ge\tfrac\hbar2\lvert d\langle x\rangle/dt\rvert$ 는 $\sigma_x\ge0.180a\lvert\sin\omega t\rvert$ 이다. 실제 $\sigma_x(t)$ 를 계산하면 언제나 $0.18a$ 이상이다(그림).
+(3) $\langle\psi(0)\vert\psi(t)\rangle=\tfrac12(e^{-iE_1t/\hbar}+e^{-iE_2t/\hbar})$ 이므로 $S=\cos^2(\omega t/2)$. 처음으로 0이 되는 때는 $t_\perp=\pi/\omega=\pi\hbar/(E_2-E_1)=\pi\hbar/2\sigma_E$ 로 하한과 **정확히 같다**. 값은 $t_\perp=h/(2\times1.128\ \mathrm{eV})=1.83\ \mathrm{fs}$.
+
+**의미** 같은 무게로 섞인 두 상태는 양자역학이 허락하는 가장 빠른 속도로 변한다. 에너지 퍼짐이 같아도 여러 상태에 흩어져 있으면 직교 시간은 하한보다 길어진다. 양자 컴퓨터의 연산 하나에 필요한 최소 시간을 어림할 때 이 한계가 쓰인다.
+
+<!-- 그림 요청: 예제 11의 시간 변화. 가로축 ωt(0~2π). 위 칸: ⟨x⟩/a = 0.5 − 0.180cosωt(실선)와 그 둘레의 띠 ⟨x⟩ ± σ_x(t)(옅은 색, σ_x는 ⟨x²⟩ − ⟨x⟩²로 계산: ⟨x²⟩ = ½(x²₁₁ + x²₂₂) + (x²)₁₂cosωt, a = 1에서 x²₁₁ = 1/3 − 1/(2π²), x²₂₂ = 1/3 − 1/(8π²), (x²)₁₂ = −16/(9π²)). 가운데 칸: σ_x(t)/a(실선)와 하한 0.180|sinωt|(점선). 아래 칸: 생존 확률 S = cos²(ωt/2)(실선)와 만델스탐–탐 하한 cos²(σ_E t/ħ) = cos²(ωt/2)(겹침), ωt = π에 "t⊥ = πħ/2σ_E"라고 적는다. -->
+
+#### 예제 12 — 폭에서 수명으로: Z 보손
+
+전자–양전자 충돌에서 측정한 Z 보손 공명의 에너지 폭은 약 $\Gamma=2.50\ \mathrm{GeV}$ 이다. (1) 수명 $\tau=\hbar/\Gamma$ 를 구하시오($\hbar=6.582\times10^{-16}\ \mathrm{eV\cdot s}$). (2) 광속으로 움직여도 이 시간에 갈 수 있는 거리는?
+
+**풀이**
+(1) $\tau=6.582\times10^{-16}/2.50\times10^{9}=2.6\times10^{-25}\ \mathrm{s}$. (2) $c\tau=7.9\times10^{-17}\ \mathrm{m}$, 양성자 반지름(약 $0.8\times10^{-15}\ \mathrm{m}$)의 10분의 1 정도이다.
+
+**의미** 이렇게 짧은 시간은 시계로 잴 수 없지만, 에너지 폭은 충돌 에너지를 훑으며 단면적 곡선의 너비로 잴 수 있다. 입자물리에서 수명이 짧은 입자의 '수명'은 대부분 이렇게 에너지 쪽에서 측정된다. 반대 극단은 문제 5의 뫼스바우어 준위이다.
+
+#### ✔ 바로 확인
+
+1. (O/X) 에너지–시간 불확정성은 $\hat A=\hat H$, $\hat B=\hat t$ 로 놓은 로버트슨 부등식이다.
+2. 정상 상태에서 $\tau_Q$ 는 얼마인가?
+3. $\sigma_E=1.0\ \mathrm{meV}$ 인 상태가 처음 상태와 직교하게 되는 데 걸리는 최소 시간은?
+
+<details>
+<summary>정답</summary>
+
+1. X — 시간 연산자는 없다. 다른 관측량의 변화 속도로 $\Delta t$ 를 정의한 만델스탐–탐 관계이다.
+2. 무한대 — 모든 기댓값이 일정하다.
+3. $\pi\hbar/2\sigma_E=\pi\times6.582\times10^{-13}\ \mathrm{eV\cdot s}/(2\times1.0)\approx1.0\times10^{-12}\ \mathrm{s}$ — 약 1 ps.
+
+</details>
+
