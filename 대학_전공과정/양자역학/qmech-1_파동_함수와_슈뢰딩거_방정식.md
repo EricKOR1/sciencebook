@@ -1172,7 +1172,7 @@ for n in range(1, 2001):
 
 **생각해 보기**
 1. 상자 길이 $L_\text{box}$ 가 묶음이 퍼지는 폭보다 작아지면 무슨 일이 생길까? (FFT는 주기 경계 조건을 쓴다.)
-2. 과정 4에서 두 힘 곡선이 갈라지기 시작하는 시각을 ⑤의 조건 $\sigma_x^2\lvert F''\rvert\sim\lvert F\rvert$ 로 어림해 보자.
+2. 과정 4의 두 힘 곡선은 처음 순간에도 같지 않다($\langle F(x)\rangle\ne F(\langle x\rangle)$). 처음 두 값의 비를 예제 6의 $1+3\sigma^2/X^2$ 와 비교하고, 그 차이가 크게 벌어지기 시작하는 시각을 ⑤의 조건 $\sigma_x^2\lvert F''\rvert\sim\lvert F\rvert$ 로 어림해 보자.
 
 ### 활동 B. (자료 분석) 비행 시간 영상으로 원자 구름의 온도 재기
 

@@ -387,7 +387,7 @@ $S$ 에서 정지한 무한 평면($xz$ 평면)이 면전하 밀도 $\sigma_0$ �
 2. $S'$ 에서 평면은 $-x$ 방향으로 $v$ 로 움직이며 길이 수축으로 면전하 밀도가 $\sigma' = \gamma\sigma_0$ 이고, 면전류 $\mathbf{K}' = -\sigma'v\hat{\mathbf{x}}$ 가 흐른다. 전기장은 $\sigma'/2\varepsilon_0 = \gamma\sigma_0/2\varepsilon_0$ 로 같다. 면전류의 자기장 크기는 $\mu_0K'/2 = \mu_0\gamma\sigma_0 v/2 = \gamma v\sigma_0/(2\varepsilon_0c^2)$ 이고, 방향은 전자기학 4 의 면전류 결과($\mathbf{B} = \frac{\mu_0}{2}\mathbf{K}\times\hat{\mathbf{n}}$, $\hat{\mathbf{n}}$ 은 면에서 관측점 쪽)로 $\frac{\mu_0}{2}(-K'\hat{\mathbf{x}})\times\hat{\mathbf{y}} = -\frac{\mu_0K'}{2}\hat{\mathbf{z}}$ 이다. 크기와 방향 모두 일치한다.
 3. $\gamma = 1.25$, $E' = 1.25\times\dfrac{1.0\times10^{-6}}{2\times8.854\times10^{-12}} = 7.1\times10^4\ \mathrm{V/m}$, $B' = \beta E'/c = 0.60\times7.06\times10^4/2.998\times10^8 = 1.4\times10^{-4}\ \mathrm{T}$.
 
-<!-- fig:emag-10-q-ex3-moving-sheet -->
+<!-- fig:emag-10-ex3-moving-sheet -->
 
 **점검** $B' = \beta E'/c$, 곧 $c B' < E'$ 이다. 정지한 전하만 있는 기준틀이 존재하면 다른 모든 기준틀에서 $cB < E$ 이다(⑨의 불변량). $\beta \to 0$ 이면 $B' \to 0$.
 
