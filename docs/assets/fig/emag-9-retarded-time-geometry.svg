@@ -99,29 +99,30 @@
   <text x="20" y="300" class="e9rt-t"><tspan font-style="italic">t</tspan><tspan font-size="12" dy="4">r</tspan><tspan dy="-4">&#8203;</tspan> = <tspan font-style="italic">t</tspan> − |<tspan font-weight="700">r</tspan> − <tspan font-weight="700">r</tspan>′<tspan font-size="12" dy="4">1</tspan><tspan dy="-4">&#8203;</tspan>|/<tspan font-style="italic">c</tspan>  (가까운 점: 덜 지연)</text>
   <text x="20" y="326" class="e9rt-t"><tspan font-style="italic">t</tspan><tspan font-size="12" dy="4">r</tspan><tspan dy="-4">&#8203;</tspan> = <tspan font-style="italic">t</tspan> − |<tspan font-weight="700">r</tspan> − <tspan font-weight="700">r</tspan>′<tspan font-size="12" dy="4">2</tspan><tspan dy="-4">&#8203;</tspan>|/<tspan font-style="italic">c</tspan>  (먼 점: 더 지연)</text>
   <text x="20" y="62" class="e9rt-tblue">빛 구면(과거 광원뿔의 단면)</text>
-  <line x1="410" y1="310" x2="692.8" y2="310" class="e9rt-ax"/>
+  <line x1="392" y1="310" x2="692.8" y2="310" class="e9rt-ax"/>
   <path d="M700 310 L691.7 313.5 L691.7 306.5 Z" class="e9rt-fink"/>
-  <line x1="410" y1="310" x2="410" y2="53.2" class="e9rt-ax"/>
-  <path d="M410 46 L413.5 54.3 L406.5 54.3 Z" class="e9rt-fink"/>
+  <line x1="392" y1="310" x2="392" y2="53.2" class="e9rt-ax"/>
+  <path d="M392 46 L395.5 54.3 L388.5 54.3 Z" class="e9rt-fink"/>
   <text x="700" y="332" text-anchor="end" class="e9rt-t"><tspan font-style="italic">x</tspan></text>
-  <text x="402" y="56" text-anchor="end" class="e9rt-t"><tspan font-style="italic">ct</tspan></text>
-  <line x1="600" y1="92" x2="395" y2="297" class="e9rt-blue"/>
-  <line x1="600" y1="92" x2="692" y2="184" class="e9rt-blue"/>
-  <text x="618" y="224" class="e9rt-tblue">과거 광원뿔</text>
-  <text x="618" y="244" class="e9rt-tblue">(기울기 45°)</text>
-  <circle cx="600" cy="92" r="5.5" class="e9rt-fink"/>
-  <text x="604" y="78" text-anchor="middle" class="e9rt-t">관측 사건 (<tspan font-style="italic">x</tspan>, <tspan font-style="italic">ct</tspan>)</text>
-  <line x1="470" y1="310" x2="470" y2="60" class="e9rt-red"/>
-  <circle cx="470" cy="222" r="5.5" class="e9rt-fred"/>
-  <text x="480" y="240" class="e9rt-tred">지연 사건 1</text>
-  <text x="470" y="332" text-anchor="middle" class="e9rt-tred"><tspan font-style="italic">x</tspan>′<tspan font-size="12" dy="4">1</tspan><tspan dy="-4">&#8203;</tspan></text>
-  <line x1="530" y1="310" x2="530" y2="60" class="e9rt-red"/>
-  <circle cx="530" cy="162" r="5.5" class="e9rt-fred"/>
-  <text x="540" y="180" class="e9rt-tred">지연 사건 2</text>
-  <text x="530" y="332" text-anchor="middle" class="e9rt-tred"><tspan font-style="italic">x</tspan>′<tspan font-size="12" dy="4">2</tspan><tspan dy="-4">&#8203;</tspan></text>
-  <text x="464" y="290" text-anchor="end" class="e9rt-tred">원천 점의 세계선</text>
-  <line x1="452" y1="92" x2="452" y2="222" class="e9rt-dash"/>
-  <line x1="446" y1="92" x2="470" y2="92" class="e9rt-dash"/>
-  <text x="446" y="151" text-anchor="end" class="e9rt-s"><tspan font-style="italic">c</tspan>(<tspan font-style="italic">t</tspan> − <tspan font-style="italic">t</tspan><tspan font-size="12" dy="4">r</tspan><tspan dy="-4">&#8203;</tspan>)</text>
-  <text x="446" y="171" text-anchor="end" class="e9rt-s">= |<tspan font-style="italic">x</tspan> − <tspan font-style="italic">x</tspan>′|</text>
+  <text x="400" y="56" class="e9rt-t"><tspan font-style="italic">ct</tspan></text>
+  <line x1="650" y1="92" x2="445" y2="297" class="e9rt-blue"/>
+  <line x1="650" y1="92" x2="700" y2="142" class="e9rt-blue"/>
+  <text x="660" y="172" text-anchor="middle" class="e9rt-tblue">과거 광원뿔</text>
+  <text x="660" y="192" text-anchor="middle" class="e9rt-tblue">(기울기 45°)</text>
+  <circle cx="650" cy="92" r="5.5" class="e9rt-fink"/>
+  <text x="708" y="78" text-anchor="end" class="e9rt-t">관측 사건 (<tspan font-style="italic">x</tspan>, <tspan font-style="italic">ct</tspan>)</text>
+  <line x1="500" y1="310" x2="500" y2="60" class="e9rt-red"/>
+  <circle cx="500" cy="242" r="5.5" class="e9rt-fred"/>
+  <text x="510" y="260" class="e9rt-tred">지연 사건 1</text>
+  <text x="500" y="332" text-anchor="middle" class="e9rt-tred"><tspan font-style="italic">x</tspan>′<tspan font-size="12" dy="4">1</tspan><tspan dy="-4">&#8203;</tspan></text>
+  <line x1="560" y1="310" x2="560" y2="60" class="e9rt-red"/>
+  <circle cx="560" cy="182" r="5.5" class="e9rt-fred"/>
+  <text x="570" y="200" class="e9rt-tred">지연 사건 2</text>
+  <text x="560" y="332" text-anchor="middle" class="e9rt-tred"><tspan font-style="italic">x</tspan>′<tspan font-size="12" dy="4">2</tspan><tspan dy="-4">&#8203;</tspan></text>
+  <text x="493" y="300" class="e9rt-tred" transform="rotate(-90 493 300)">세계선</text>
+  <text x="553" y="300" class="e9rt-tred" transform="rotate(-90 553 300)">세계선</text>
+  <line x1="484" y1="92" x2="484" y2="242" class="e9rt-dash"/>
+  <line x1="478" y1="92" x2="500" y2="92" class="e9rt-dash"/>
+  <text x="478" y="161" text-anchor="end" class="e9rt-s"><tspan font-style="italic">c</tspan>(<tspan font-style="italic">t</tspan> − <tspan font-style="italic">t</tspan><tspan font-size="12" dy="4">r</tspan><tspan dy="-4">&#8203;</tspan>)</text>
+  <text x="478" y="181" text-anchor="end" class="e9rt-s">= |<tspan font-style="italic">x</tspan> − <tspan font-style="italic">x</tspan>′|</text>
 </svg>

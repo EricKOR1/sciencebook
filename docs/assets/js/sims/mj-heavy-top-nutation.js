@@ -85,7 +85,7 @@ Sims.register('mj-heavy-top-nutation', {
       label: '고정점 위에서 세차하고 장동하는 원판 팽이와 대칭축 끝의 자취',
       aspect: function (wd) { return wd < 560 ? 1.0 : 0.55; },
       draw: function (g, T) {
-        g.circle(sc([0, 0, 0]), 4.2, [0, 1, 0], T.figLine, { fill: T.figLine, alpha: 0.35, width: 1 });
+        g.circle(sc([0, 0, 0]), 3.2, [0, 1, 0], T.figLine, { fill: T.figLine, alpha: 0.35, width: 1 });
         g.line(sc([0, 0, 0]), sc([0, 0, 6.2]), T.figMuted, { width: 1.2, dash: [5, 4] });
         g.text(sc([0, 0, 6.6]), 'z (연직)', { color: T.figMuted, size: 12 });
         if (trail.length > 1) g.path(trail.map(sc), T.figBlue, { width: 1.6 });
@@ -204,8 +204,8 @@ Sims.register('mj-heavy-top-nutation', {
     var sW = api.slider({ id: 'mj-htn-w3', label: '자전 각속도 ω₃', min: 50, max: 600, step: 5, value: P.w3, format: function (v) { return v + ' rad/s'; }, onInput: function (v) { P.w3 = v; reset(); } });
     var sTh = api.slider({ id: 'mj-htn-th', label: '처음 기울기 θ₀', min: 0.5, max: 80, step: 0.5, value: P.th0, format: function (v) { return v.toFixed(1) + '°'; }, onInput: function (v) { P.th0 = v; reset(); } });
     var sK = api.slider({ id: 'mj-htn-k', label: '처음 세차 φ̇₀ (느린 세차 Mgℓ/I₃ω₃ 의 몇 배)', min: -2, max: 2, step: 0.05, value: 0, format: function (v) { return (v < 0 ? '−' : '') + Math.abs(v).toFixed(2) + ' 배'; }, onInput: function (v) { P.k = v; P.mode = 'k'; reset(); } });
-    var sM = api.slider({ id: 'mj-htn-mgl', label: 'Mgℓ', min: 0.005, max: 0.04, step: 0.0005, value: P.mgl, format: function (v) { return v.toFixed(4) + ' N·m'; }, onInput: function (v) { P.mgl = v; reset(); } });
-    var sR = api.slider({ id: 'mj-htn-ratio', label: 'I₃/I₁', min: 0.1, max: 1.5, step: 0.005, value: +P.ratio.toFixed(3), format: function (v) { return v.toFixed(3); }, onInput: function (v) { P.ratio = v; reset(); } });
+    var sM = api.slider({ id: 'mj-htn-mgl', label: 'Mgℓ', min: 0.005, max: 0.04, step: 0.00002, value: P.mgl, format: function (v) { return v.toFixed(5) + ' N·m'; }, onInput: function (v) { P.mgl = v; reset(); } });
+    var sR = api.slider({ id: 'mj-htn-ratio', label: 'I₃/I₁', min: 0.1, max: 1.5, step: 0.001, value: +P.ratio.toFixed(3), format: function (v) { return v.toFixed(3); }, onInput: function (v) { P.ratio = v; reset(); } });
     var gB = api.group();
     api.button('다시 놓기', function () { reset(); st.playing = true; pb.setAttribute('aria-pressed', 'false'); }, { primary: true, parent: gB });
     var pb = api.button('멈춤', function () { st.playing = !st.playing; pb.setAttribute('aria-pressed', st.playing ? 'false' : 'true'); }, { toggle: true, parent: gB });

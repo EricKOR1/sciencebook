@@ -99,7 +99,7 @@ Sims.register('mj-rigid-intermediate-axis', {
     var cv = api.canvas({ aspect: function (wd) { return wd < 560 ? 1.55 : 0.42; }, label: '몸체 기준틀에서 본 각운동량 방향의 궤적과 각속도 성분의 시간 그래프' });
     var ctx = cv.ctx;
     var V = [0.55, 1, 0.5], vn = Math.hypot(V[0], V[1], V[2]); V = V.map(function (x) { return x / vn; });
-    var RV = [V[1], -V[0], 0], rn = Math.hypot(RV[0], RV[1]); RV = [RV[0] / rn, RV[1] / rn, 0];   // up(0,0,1) × V
+    var RV = [-V[1], V[0], 0], rn = Math.hypot(RV[0], RV[1]); RV = [RV[0] / rn, RV[1] / rn, 0];   // up(0,0,1) × V
     var UV = [V[1] * RV[2] - V[2] * RV[1], V[2] * RV[0] - V[0] * RV[2], V[0] * RV[1] - V[1] * RV[0]];
     function pj(p, cx, cy, R) { return [cx + R * (p[0] * RV[0] + p[1] * RV[1] + p[2] * RV[2]), cy - R * (p[0] * UV[0] + p[1] * UV[1] + p[2] * UV[2]), p[0] * V[0] + p[1] * V[1] + p[2] * V[2]]; }
     function drawSphere(T, x0, y0, sz) {
