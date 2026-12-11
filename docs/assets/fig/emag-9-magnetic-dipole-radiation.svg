@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t-emag-9-magnetic-dipole-radiation d-emag-9-magnetic-dipole-radiation">
   <title id="t-emag-9-magnetic-dipole-radiation">그림 전자기학 9-8 자기 쌍극자 복사와 전기 쌍극자 복사의 비교</title>
-  <desc id="d-emag-9-magnetic-dipole-radiation">(가) xy 평면의 원형 고리(반지름 b)에 위에서 볼 때 반시계 방향 전류 I 가 흘러 자기 쌍극자 m 이 +z 를 향하는 순간. 같은 시점에서 본 관측점의 복사장은 E 가 φ̂ 방향(지면 밖, 고리 전류와 나란한 방향), B 가 −θ̂ 방향이고 S 는 바깥이다. (나) 같은 시점의 전기 쌍극자 복사장은 E 가 θ̂, B 가 φ̂ 방향이다. 두 복사는 E 와 cB 의 역할이 바뀌어 있다.</desc>
+  <desc id="d-emag-9-magnetic-dipole-radiation">(가) xy 평면의 원형 고리(반지름 b)에 위에서 볼 때 반시계 방향 전류 I 가 흘러 자기 쌍극자 m 이 +z 를 향하는 순간. 같은 시점에서 본 관측점의 복사장은 E 가 φ̂ 방향(지면 밖, 고리 전류와 나란한 방향), B 가 −θ̂ 방향이고 S 는 바깥이다. (나) p 가 +z 를 향하는 같은 시점의 전기 쌍극자 복사장은 E 가 −θ̂, B 가 −φ̂(지면 속) 방향이다. 자기 쌍극자의 cB 는 전기 쌍극자의 E 와 같은 방향(−θ̂)이고 자기 쌍극자의 E 는 전기 쌍극자의 B 와 반대 방향이어서, E → cB, B → −E/c 로 역할이 바뀐다.</desc>
   <style>
     .e9md-ax{stroke:var(--fig-ink);stroke-width:1.4;fill:none}
     .e9md-grid{stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:3 4;fill:none}
@@ -98,17 +98,18 @@
   <text x="662" y="304" class="e9md-t"><tspan font-weight="700">p</tspan></text>
   <line x1="650" y1="300" x2="547.6" y2="228.3" class="e9md-dash"/>
   <circle cx="547.6" cy="228.3" r="4.5" class="e9md-fink"/>
-  <circle cx="564.8" cy="203.7" r="9" class="e9md-blue"/>
-  <circle cx="564.8" cy="203.7" r="2.5" class="e9md-fblue"/>
-  <text x="577.8" y="208.7" class="e9md-tblue"><tspan font-weight="700">B</tspan> ∥ <tspan font-weight="700">φ</tspan><tspan dx="-7.5" dy="-8" font-size="12" font-weight="700">^</tspan><tspan dy="8">&#8203;</tspan></text>
-  <line x1="547.6" y1="228.3" x2="512.6" y2="278.3" class="e9md-red"/>
-  <path d="M508 284.8 L510.1 275 L516.5 279.5 Z" class="e9md-fred"/>
-  <text x="512" y="302.8" class="e9md-tred"><tspan font-weight="700">E</tspan> ∥ <tspan font-weight="700">θ</tspan><tspan dx="-7.5" dy="-8" font-size="12" font-weight="700">^</tspan><tspan dy="8">&#8203;</tspan></text>
+  <circle cx="530.4" cy="252.9" r="9" class="e9md-blue"/>
+  <line x1="524.3" y1="246.8" x2="536.5" y2="259" class="e9md-blue"/>
+  <line x1="524.3" y1="259" x2="536.5" y2="246.8" class="e9md-blue"/>
+  <text x="516.4" y="257.9" text-anchor="end" class="e9md-tblue"><tspan font-weight="700">B</tspan> ∥ −<tspan font-weight="700">φ</tspan><tspan dx="-7.5" dy="-8" font-size="12" font-weight="700">^</tspan><tspan dy="8">&#8203;</tspan></text>
+  <line x1="547.6" y1="228.3" x2="582.6" y2="178.3" class="e9md-red"/>
+  <path d="M587.2 171.8 L585.1 181.6 L578.7 177.1 Z" class="e9md-fred"/>
+  <text x="595.2" y="173.8" class="e9md-tred"><tspan font-weight="700">E</tspan> ∥ −<tspan font-weight="700">θ</tspan><tspan dx="-7.5" dy="-8" font-size="12" font-weight="700">^</tspan><tspan dy="8">&#8203;</tspan></text>
   <line x1="510.7" y1="202.5" x2="492.1" y2="189.4" class="e9md-green"/>
   <path d="M486.2 185.3 L495 187.2 L490.9 192.9 Z" class="e9md-fgreen"/>
   <text x="480.2" y="181.3" text-anchor="end" class="e9md-tgreen"><tspan font-weight="700">S</tspan></text>
   <text x="20" y="26" class="e9md-b">(가) 자기 쌍극자: 고리 전류</text>
   <text x="520" y="26" class="e9md-b">(나) 전기 쌍극자(비교)</text>
   <line x1="500" y1="40" x2="500" y2="380" class="e9md-grid"/>
-  <text x="20" y="386" class="e9md-t"><tspan font-weight="700">E</tspan> 와 <tspan font-style="italic">c</tspan><tspan font-weight="700">B</tspan> 의 역할이 바뀐다 (각 분포는 둘 다 sin²θ)</text>
+  <text x="20" y="386" class="e9md-t">같은 순간(<tspan font-weight="700">m</tspan>, <tspan font-weight="700">p</tspan> 가 위): <tspan font-weight="700">E</tspan> 와 <tspan font-style="italic">c</tspan><tspan font-weight="700">B</tspan> 의 역할이 바뀐다 (각 분포는 둘 다 sin²θ)</text>
 </svg>

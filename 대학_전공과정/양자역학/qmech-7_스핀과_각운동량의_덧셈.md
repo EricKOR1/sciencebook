@@ -1,5 +1,5 @@
 # 양자역학 7. 스핀과 각운동량의 덧셈 — 두 갈래로 갈라지는 빔에서 라비 진동과 클렙슈–고르단 계수까지
-<!-- prev: qmech-6, qmech-5, pchem-8, pchem-10, emag-5, umath-5 -->
+<!-- prev: qmech-6, qmech-5, pchem-8, pchem-10, umath-5 -->
 <!-- next: qmech-8 -->
 
 > [!NOTE]
@@ -236,12 +236,12 @@ $$
 **풀이**
 (1) $F=\tfrac{g_e}{2}\mu_BG=1.0012\times9.274\times10^{-24}\times100=9.28\times10^{-22}\ \mathrm{N}$, $a=F/m=5.55\times10^5\ \mathrm{m/s^2}$.
 (2) 자석 통과 시간 $t_1=0.10/2.0\times10^3=5.0\times10^{-5}\ \mathrm{s}$. 자석 끝에서 $z_1=\tfrac12at_1^2=0.69\ \mathrm{mm}$, 세로 속도 $v_z=at_1=27.7\ \mathrm{m/s}$. 남은 비행 시간 $0.50/2.0\times10^3=2.5\times10^{-4}\ \mathrm{s}$ 동안 $27.7\times2.5\times10^{-4}=6.93\ \mathrm{mm}$ 더 벌어진다. 한 빔의 휨은 $7.6\ \mathrm{mm}$, 두 자국 사이는 $15\ \mathrm{mm}$ 이다.
-(3) 전체 비행 시간 $3.0\times10^{-4}\ \mathrm{s}$ 에서 $\tfrac12gt^2=4.4\times10^{-7}\ \mathrm{m}$. 자기력의 $10^{-4}$ 배 남짓으로 무시할 수 있다.
+(3) 전체 비행 시간 $3.0\times10^{-4}\ \mathrm{s}$ 에서 $\tfrac12gt^2=4.4\times10^{-7}\ \mathrm{m}$. 자기력에 의한 휨($7.6\ \mathrm{mm}$)의 $10^{-4}$ 배에도 못 미쳐 무시할 수 있다.
 
 **점검** 차원: $\mathrm{J/T}\times\mathrm{T/m}=\mathrm{N}$. 수소는 은(물리화학 8의 예)보다 약 100배 가벼워 같은 힘에서 훨씬 크게 휜다. 두 자국의 거리는 $\mu_BG$ 에 비례하고 속력의 제곱에 반비례하므로, 빔이 뜨거울수록(빠를수록) 갈라짐이 작다. 실제 빔은 속력 분포 때문에 자국이 번지는데, 그래도 두 자국 사이에 원자가 오지 않는다는 것이 핵심이다.
 
 > [!TIP]
-> 💡 **왜 자유 전자로는 하지 않나** — 전자 자체를 장치에 넣으면 같은 장에서 로런츠 힘 $evB$ 가 스핀의 힘 $\mu_BG$ 보다 수억 배 크고, 빔의 폭과 장의 불균일이 만드는 로런츠 힘의 퍼짐이 스핀에 의한 갈라짐을 덮는다(문제 10). 그래서 전하가 0이고 홑전자를 하나 가진 원자(은, 수소, 칼륨)를 쓴다. 안쪽 전자들은 스핀과 궤도 각운동량이 모두 짝을 이루어 0이므로, 원자의 모멘트가 홑전자의 스핀 모멘트 하나와 같다.
+> 💡 **왜 자유 전자로는 하지 않나** — 전자 자체를 장치에 넣으면 같은 장에서 로런츠 힘 $evB$ 가 스핀의 힘 $\mu_BG$ 보다 천만 배 이상 크고(속력 $10^5\ \mathrm{m/s}$ 에서 약 $10^7$ 배, 빠를수록 더 크다), 빔의 폭과 장의 불균일이 만드는 로런츠 힘의 퍼짐이 스핀에 의한 갈라짐을 덮는다(문제 10). 그래서 전하가 0이고 홑전자를 하나 가진 원자(은, 수소, 칼륨)를 쓴다. 안쪽 전자들은 스핀과 궤도 각운동량이 모두 짝을 이루어 0이므로, 원자의 모멘트가 홑전자의 스핀 모멘트 하나와 같다.
 
 #### ✔ 바로 확인
 
@@ -267,18 +267,23 @@ $$
 기저를 $\chi_+=\lvert\uparrow\rangle=\begin{pmatrix}1\\0\end{pmatrix}$, $\chi_-=\lvert\downarrow\rangle=\begin{pmatrix}0\\1\end{pmatrix}$ 로 잡으면 $\hat S_z=\tfrac{\hbar}{2}\mathrm{diag}(1,-1)$ 이다. $\hat S_x$, $\hat S_y$ 는 사다리 연산자로 만든다. 디딤돌 4에서 0이 아닌 사다리는 $\hat S_+\lvert\downarrow\rangle=\hbar\lvert\uparrow\rangle$, $\hat S_-\lvert\uparrow\rangle=\hbar\lvert\downarrow\rangle$ 둘뿐이므로
 
 $$
-\hat S_+=\hbar\begin{pmatrix}0&1\\0&0\end{pmatrix},\qquad \hat S_-=\hbar\begin{pmatrix}0&0\\1&0\end{pmatrix}
+\begin{aligned}
+\hat S_+&=\hbar\begin{pmatrix}0&1\\0&0\end{pmatrix}\\
+\hat S_-&=\hbar\begin{pmatrix}0&0\\1&0\end{pmatrix}
+\end{aligned}
 $$
 
 이다. $\hat S_x=\tfrac12(\hat S_++\hat S_-)$, $\hat S_y=\tfrac{1}{2i}(\hat S_+-\hat S_-)$ 에서 $\hat{\mathbf S}=\tfrac{\hbar}{2}\boldsymbol\sigma$ 이고 **파울리 행렬**(Pauli matrices)은
 
 $$
-\sigma_x=\begin{pmatrix}0&1\\1&0\end{pmatrix},\quad
-\sigma_y=\begin{pmatrix}0&-i\\i&0\end{pmatrix},\quad
-\sigma_z=\begin{pmatrix}1&0\\0&-1\end{pmatrix}
+\begin{aligned}
+&\sigma_x=\begin{pmatrix}0&1\\1&0\end{pmatrix},\quad
+\sigma_y=\begin{pmatrix}0&-i\\i&0\end{pmatrix}\\
+&\sigma_z=\begin{pmatrix}1&0\\0&-1\end{pmatrix}
+\end{aligned}
 $$
 
-이다. 두 성분 열벡터 $\chi=\begin{pmatrix}a\\b\end{pmatrix}$ 를 **스피너**(spinor)라 한다. 「각운동량」의 $j=1$ 행렬을 만든 것과 똑같은 방법이며, 결과가 2×2 라는 것만 다르다.
+이다. 두 성분 열벡터 $\chi=\begin{pmatrix}a\\b\end{pmatrix}$ 를 **스피너**(spinor)라 한다. 「각운동량」의 $j=1$ 행렬을 만든 것과 똑같은 방법이며, 결과가 2×2 라는 것만 다르다. 양자역학 3에서 이중 우물의 2준위 관측량으로 쓴 $\hat\tau_x$, $\hat\tau_y$, $\hat\tau_z$ 가 바로 이 세 행렬이다. 그때는 '어느 우물인가'를 재는 관측량이었고, 여기서는 스핀 성분을 $\hbar/2$ 단위로 잰 것이다.
 
 #### 파울리 행렬의 대수
 
@@ -352,8 +357,10 @@ $$
 이다. ②의 항등식에서 $(\hat{\mathbf n}\cdot\boldsymbol\sigma)^2=\hat 1$ 이므로 고유값은 어느 방향이든 $\pm\hbar/2$ 이다. 고유값 $+\hbar/2$ 의 방정식 첫 줄 $(\cos\theta-1)a+\sin\theta\,e^{-i\phi}b=0$ 에 반각 공식 $1-\cos\theta=2\sin^2\tfrac\theta2$, $\sin\theta=2\sin\tfrac\theta2\cos\tfrac\theta2$ 를 넣으면 $b/a=e^{i\phi}\tan\tfrac\theta2$ 이다.
 
 $$
-\chi_+^{(n)}=\begin{pmatrix}\cos\frac\theta2\\ e^{i\phi}\sin\frac\theta2\end{pmatrix},\qquad
-\chi_-^{(n)}=\begin{pmatrix}\sin\frac\theta2\\ -e^{i\phi}\cos\frac\theta2\end{pmatrix}
+\begin{aligned}
+\chi_+^{(n)}&=\begin{pmatrix}\cos\frac\theta2\\ e^{i\phi}\sin\frac\theta2\end{pmatrix}\\
+\chi_-^{(n)}&=\begin{pmatrix}\sin\frac\theta2\\ -e^{i\phi}\cos\frac\theta2\end{pmatrix}
+\end{aligned}
 $$
 
 $\theta=\pi/2$, $\phi=0$ 이면 $\hat S_x$ 의 고유 상태 $\chi_\pm^{(x)}=(1,\pm1)/\sqrt2$, $\phi=\pi/2$ 이면 $\hat S_y$ 의 고유 상태 $\chi_\pm^{(y)}=(1,\pm i)/\sqrt2$ 이다. 각도가 모두 **반각** $\theta/2$ 로 들어간다는 점을 기억하자. 위($\theta=0$)와 아래($\theta=\pi$)는 공간에서 $180°$ 떨어져 있지만 상태 공간에서는 직교, 곧 $90°$ 떨어져 있다.
@@ -598,7 +605,7 @@ $$
 \tilde H=\frac\hbar2\big(\Delta\,\sigma_z-\Omega\,\sigma_x\big)
 $$
 
-둘째 항 $i\hbar\hat U^\dagger\dot{\hat U}$ 가 디딤돌 3의 $\boldsymbol\omega_f\times\mathbf A$ 에 해당하는 '틀의 회전이 만드는 가짜 장'이다. ②의 말로 하면 회전 틀의 스핀은 **유효 장** 속에서 세차한다. 그 장은 $z$ 성분이 $-\Delta/\gamma$ (공명에서 0), $x$ 성분이 $B_1$ 이고, 세차 각속도의 크기는 일반화된 라비 진동수 $W\equiv\sqrt{\Omega^2+\Delta^2}$ 이다.
+둘째 항 $-i\hbar\hat U^\dagger\dot{\hat U}=\tfrac{\hbar\omega}{2}\sigma_z$ 가 디딤돌 3의 $\boldsymbol\omega_f\times\mathbf A$ 에 해당하는 '틀의 회전이 만드는 가짜 장'이다. ②의 말로 하면 회전 틀의 스핀은 **유효 장** 속에서 세차한다. 그 장은 $z$ 성분이 $-\Delta/\gamma$ (공명에서 0), $x$ 성분이 $B_1$ 이고, 세차 각속도의 크기는 일반화된 라비 진동수 $W\equiv\sqrt{\Omega^2+\Delta^2}$ 이다.
 
 <!-- 그림 요청: 회전 틀의 유효 장. 왼쪽 칸(실험실 틀): z 축의 큰 B₀ 와 xy 평면에서 시계 방향으로 도는 작은 B₁ 화살표. 오른쪽 칸(회전 틀, 축 x′, y′, z): B₀ 가 −Δ/γ 길이의 작은 z 성분으로 줄어들고, x′ 축에 멈춘 B₁, 두 벡터의 합인 유효 장 B_eff 화살표(z 축과 각 arctan(Ω/Δ) 를 이룬다). 북극에서 출발한 스핀 화살표의 끝이 B_eff 둘레로 원뿔을 그리며 도는 점선 궤적. 아래에 Δ = 0 인 경우를 작은 그림으로: B_eff 가 x′ 축에 놓이고 스핀이 y′z 평면의 대원을 따라 북극에서 남극으로 도는 모습. -->
 
