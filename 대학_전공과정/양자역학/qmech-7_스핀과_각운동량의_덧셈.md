@@ -106,13 +106,13 @@ flowchart LR
 
 ### 디딤돌 1. 2×2 에르미트 행렬 — 대각화와 지수 함수
 
-양자역학 3 디딤돌 2·3에서 2×2 에르미트 행렬을 평균과 반차이로 대각화하고, 제곱이 단위 행렬인 행렬 $M$ 에 대해 $e^{i\alpha M}=\cos\alpha\,\mathbb 1+i\sin\alpha\,M$ 을 얻었다. 이 단원의 계산은 거의 모두 이 두 가지이다. 고유값은 대각합 $\mathrm{tr}$ 과 행렬식 $\det$ 만으로 정해진다: $\lambda^2-(\mathrm{tr})\lambda+\det=0$. 대각합이 0인 에르미트 행렬이면 고유값은 $\pm\sqrt{-\det}$ 이다.
+양자역학 3 디딤돌 2·3에서 2×2 에르미트 행렬을 평균과 반차이로 대각화하고, 제곱이 단위 행렬인 행렬 $M$ 에 대해 $e^{i\alpha M}=\cos\alpha\,\hat 1+i\sin\alpha\,M$ 을 얻었다. 이 단원의 계산은 거의 모두 이 두 가지이다. 고유값은 대각합 $\mathrm{tr}$ 과 행렬식 $\det$ 만으로 정해진다: $\lambda^2-(\mathrm{tr})\lambda+\det=0$. 대각합이 0인 에르미트 행렬이면 고유값은 $\pm\sqrt{-\det}$ 이다.
 
 #### 디딤 예제 1 — 대각합이 0인 행렬의 지수 함수
 
 $K=\begin{pmatrix}3&4\\4&-3\end{pmatrix}$ 에 대해 $K^2$ 을 계산하고 $e^{-i\alpha K}$ 를 구하시오.
 
-**풀이** $K^2=\begin{pmatrix}25&0\\0&25\end{pmatrix}=25\,\mathbb 1$ 이다. $M=K/5$ 로 두면 $M^2=\mathbb 1$ 이므로 $e^{-i\alpha K}=e^{-i(5\alpha)M}=\cos5\alpha\,\mathbb 1-i\sin5\alpha\,K/5$ 이다. 대각합이 0인 2×2 행렬은 늘 제곱이 단위 행렬의 몇 배가 된다(케일리–해밀턴 정리: $K^2-(\mathrm{tr}K)K+(\det K)\mathbb 1=0$). ③에서 $\hat{\mathbf n}\cdot\boldsymbol\sigma$ 가 바로 이런 행렬이다.
+**풀이** $K^2=\begin{pmatrix}25&0\\0&25\end{pmatrix}=25\,\hat 1$ 이다. $M=K/5$ 로 두면 $M^2=\hat 1$ 이므로 $e^{-i\alpha K}=e^{-i(5\alpha)M}=\cos5\alpha\,\hat 1-i\sin5\alpha\,K/5$ 이다. 대각합이 0인 2×2 행렬은 늘 제곱이 단위 행렬의 몇 배가 된다(케일리–해밀턴 정리: $K^2-(\mathrm{tr}K)K+(\det K)\hat 1=0$). ③에서 $\hat{\mathbf n}\cdot\boldsymbol\sigma$ 가 바로 이런 행렬이다.
 
 ### 디딤돌 2. 곱 공간과 크로네커 곱
 
@@ -126,9 +126,9 @@ $$
 
 #### 디딤 예제 2 — 4×4 행렬 만들기
 
-$Z=\mathrm{diag}(1,-1)$, $\mathbb 1=\mathrm{diag}(1,1)$ 일 때 $Z\otimes\mathbb 1+\mathbb 1\otimes Z$ 를 쓰고, 기저 순서 $(\uparrow\uparrow,\uparrow\downarrow,\downarrow\uparrow,\downarrow\downarrow)$ 에서 대각 원소의 뜻을 말하시오.
+$Z=\mathrm{diag}(1,-1)$, $\hat 1=\mathrm{diag}(1,1)$ 일 때 $Z\otimes\hat 1+\hat 1\otimes Z$ 를 쓰고, 기저 순서 $(\uparrow\uparrow,\uparrow\downarrow,\downarrow\uparrow,\downarrow\downarrow)$ 에서 대각 원소의 뜻을 말하시오.
 
-**풀이** $Z\otimes\mathbb 1=\mathrm{diag}(1,1,-1,-1)$, $\mathbb 1\otimes Z=\mathrm{diag}(1,-1,1,-1)$ 이므로 합은 $\mathrm{diag}(2,0,0,-2)$ 이다. 첫째 칸은 첫째 입자, 둘째 칸은 둘째 입자의 위·아래이므로, 대각 원소는 두 입자의 $z$ 성분(단위 $\hbar/2$)의 합이다. ⑦에서 $\hat S_z=\hat S_{1z}+\hat S_{2z}$ 가 이 행렬의 $\hbar/2$ 배이다.
+**풀이** $Z\otimes\hat 1=\mathrm{diag}(1,1,-1,-1)$, $\hat 1\otimes Z=\mathrm{diag}(1,-1,1,-1)$ 이므로 합은 $\mathrm{diag}(2,0,0,-2)$ 이다. 첫째 칸은 첫째 입자, 둘째 칸은 둘째 입자의 위·아래이므로, 대각 원소는 두 입자의 $z$ 성분(단위 $\hbar/2$)의 합이다. ⑦에서 $\hat S_z=\hat S_{1z}+\hat S_{2z}$ 가 이 행렬의 $\hbar/2$ 배이다.
 
 ### 디딤돌 3. 회전 틀에서의 시간 미분
 
@@ -279,26 +279,26 @@ $$
 
 | 성질 | 식 | 뜻 |
 |---|---|---|
-| 제곱 | $\sigma_x^2=\sigma_y^2=\sigma_z^2=\mathbb 1$ | 고유값은 $\pm1$, 어느 성분을 재도 $\pm\hbar/2$ |
-| 곱 | $\sigma_x\sigma_y=i\sigma_z$ (순환) | $\sigma_x\sigma_y\sigma_z=i\,\mathbb 1$ |
-| 반교환 | $\sigma_i\sigma_j+\sigma_j\sigma_i=2\delta_{ij}\mathbb 1$ | 서로 다른 두 행렬은 반교환한다 |
+| 제곱 | $\sigma_x^2=\sigma_y^2=\sigma_z^2=\hat 1$ | 고유값은 $\pm1$, 어느 성분을 재도 $\pm\hbar/2$ |
+| 곱 | $\sigma_x\sigma_y=i\sigma_z$ (순환) | $\sigma_x\sigma_y\sigma_z=i\,\hat 1$ |
+| 반교환 | $\sigma_i\sigma_j+\sigma_j\sigma_i=2\delta_{ij}\hat 1$ | 서로 다른 두 행렬은 반교환한다 |
 | 교환자 | $[\sigma_i,\sigma_j]=2i\epsilon_{ijk}\sigma_k$ | $[\hat S_x,\hat S_y]=i\hbar\hat S_z$ 와 같다 |
 | 대각합 | $\mathrm{tr}\,\sigma_i=0$, $\mathrm{tr}(\sigma_i\sigma_j)=2\delta_{ij}$ | 성분을 뽑아내는 도구 |
 
-곱과 반교환을 하나로 묶으면 $\sigma_i\sigma_j=\delta_{ij}\mathbb 1+i\epsilon_{ijk}\sigma_k$ 이다. 여기에 실수 벡터 $\mathbf a$, $\mathbf b$ 의 성분을 곱해 더하면 매우 쓸모 있는 항등식이 나온다.
+곱과 반교환을 하나로 묶으면 $\sigma_i\sigma_j=\delta_{ij}\hat 1+i\epsilon_{ijk}\sigma_k$ 이다. 여기에 실수 벡터 $\mathbf a$, $\mathbf b$ 의 성분을 곱해 더하면 매우 쓸모 있는 항등식이 나온다.
 
 $$
-(\mathbf a\cdot\boldsymbol\sigma)(\mathbf b\cdot\boldsymbol\sigma)=(\mathbf a\cdot\mathbf b)\,\mathbb 1+i\,(\mathbf a\times\mathbf b)\cdot\boldsymbol\sigma
+(\mathbf a\cdot\boldsymbol\sigma)(\mathbf b\cdot\boldsymbol\sigma)=(\mathbf a\cdot\mathbf b)\,\hat 1+i\,(\mathbf a\times\mathbf b)\cdot\boldsymbol\sigma
 $$
 
-$\mathbf a=\mathbf b$ 로 놓으면 $(\mathbf a\cdot\boldsymbol\sigma)^2=\lvert\mathbf a\rvert^2\mathbb 1$ 이다. 또 $\hat S^2=\tfrac{\hbar^2}{4}(\sigma_x^2+\sigma_y^2+\sigma_z^2)=\tfrac34\hbar^2\mathbb 1$ 로, 어떤 스피너든 $\hat S^2$ 의 고유 상태이다.
+$\mathbf a=\mathbf b$ 로 놓으면 $(\mathbf a\cdot\boldsymbol\sigma)^2=\lvert\mathbf a\rvert^2\hat 1$ 이다. 또 $\hat S^2=\tfrac{\hbar^2}{4}(\sigma_x^2+\sigma_y^2+\sigma_z^2)=\tfrac34\hbar^2\hat 1$ 로, 어떤 스피너든 $\hat S^2$ 의 고유 상태이다.
 
 #### 모든 2×2 에르미트 행렬은 $a_0+\mathbf a\cdot\boldsymbol\sigma$
 
-$\mathbb 1$ 과 세 파울리 행렬은 2×2 에르미트 행렬 공간(실수 차원 4)의 기저이다. 어떤 에르미트 행렬 $M$ 이든
+$\hat 1$ 과 세 파울리 행렬은 2×2 에르미트 행렬 공간(실수 차원 4)의 기저이다. 어떤 에르미트 행렬 $M$ 이든
 
 $$
-M=a_0\mathbb 1+\mathbf a\cdot\boldsymbol\sigma,\qquad a_0=\tfrac12\mathrm{tr}M,\quad a_i=\tfrac12\mathrm{tr}(M\sigma_i)
+M=a_0\hat 1+\mathbf a\cdot\boldsymbol\sigma,\qquad a_0=\tfrac12\mathrm{tr}M,\quad a_i=\tfrac12\mathrm{tr}(M\sigma_i)
 $$
 
 로 쓰이고, 고유값은 $a_0\pm\lvert\mathbf a\rvert$ 이다. 이것은 강력한 결론이다. **어떤 2준위계의 해밀토니안도 '가상의 자기장 속 스핀'과 같다.** 양자역학 3의 암모니아 분자도, 이 단원의 자기 공명도, 「시간 의존 섭동 이론과 빛–물질 상호작용」의 2준위 원자도 모두 $\hat H=a_0+\mathbf a\cdot\boldsymbol\sigma$ 이고, 벡터 $\mathbf a$ 가 가상의 장 역할을 한다.
@@ -336,7 +336,7 @@ $$
 \hat S_n=\frac{\hbar}{2}\begin{pmatrix}\cos\theta&\sin\theta\,e^{-i\phi}\\ \sin\theta\,e^{i\phi}&-\cos\theta\end{pmatrix}
 $$
 
-이다. ②의 항등식에서 $(\hat{\mathbf n}\cdot\boldsymbol\sigma)^2=\mathbb 1$ 이므로 고유값은 어느 방향이든 $\pm\hbar/2$ 이다. 고유값 $+\hbar/2$ 의 방정식 첫 줄 $(\cos\theta-1)a+\sin\theta\,e^{-i\phi}b=0$ 에 반각 공식 $1-\cos\theta=2\sin^2\tfrac\theta2$, $\sin\theta=2\sin\tfrac\theta2\cos\tfrac\theta2$ 를 넣으면 $b/a=e^{i\phi}\tan\tfrac\theta2$ 이다.
+이다. ②의 항등식에서 $(\hat{\mathbf n}\cdot\boldsymbol\sigma)^2=\hat 1$ 이므로 고유값은 어느 방향이든 $\pm\hbar/2$ 이다. 고유값 $+\hbar/2$ 의 방정식 첫 줄 $(\cos\theta-1)a+\sin\theta\,e^{-i\phi}b=0$ 에 반각 공식 $1-\cos\theta=2\sin^2\tfrac\theta2$, $\sin\theta=2\sin\tfrac\theta2\cos\tfrac\theta2$ 를 넣으면 $b/a=e^{i\phi}\tan\tfrac\theta2$ 이다.
 
 $$
 \chi_+^{(n)}=\begin{pmatrix}\cos\frac\theta2\\ e^{i\phi}\sin\frac\theta2\end{pmatrix},\qquad
@@ -361,7 +361,7 @@ $$
 \lvert\langle\chi_+^{(m)}\vert\chi_+^{(n)}\rangle\rvert^2=\frac{1+\hat{\mathbf m}\cdot\hat{\mathbf n}}{2}=\cos^2\frac\Theta2
 $$
 
-이다. 증명은 투영 연산자로 한 줄이다. $\lvert\chi_+^{(m)}\rangle\langle\chi_+^{(m)}\vert=\tfrac12(\mathbb 1+\hat{\mathbf m}\cdot\boldsymbol\sigma)$ (고유값 $+1$ 에서 1, $-1$ 에서 0이 되는 행렬)이므로 기댓값을 취하면 $\tfrac12(1+\hat{\mathbf m}\cdot\hat{\mathbf n})$ 이다.
+이다. 증명은 투영 연산자로 한 줄이다. $\lvert\chi_+^{(m)}\rangle\langle\chi_+^{(m)}\vert=\tfrac12(\hat 1+\hat{\mathbf m}\cdot\boldsymbol\sigma)$ (고유값 $+1$ 에서 1, $-1$ 에서 0이 되는 행렬)이므로 기댓값을 취하면 $\tfrac12(1+\hat{\mathbf m}\cdot\hat{\mathbf n})$ 이다.
 
 <!-- 그림 요청: 블로흐 구. 반지름 1인 구에 x, y, z 축을 그리고 북극에 |↑⟩, 남극에 |↓⟩, +x 축 끝에 (|↑⟩+|↓⟩)/√2, +y 축 끝에 (|↑⟩+i|↓⟩)/√2 이름표. 구면 위 한 점 n̂ 을 극각 θ = 60°, 방위각 φ = 45° 에 찍고 원점에서의 화살표, θ 와 φ 각을 호로 표시, 옆에 "χ = (cos θ/2, e^{iφ} sin θ/2)" 를 적는다. 북극과 남극을 잇는 지름 옆에 "공간에서 180° → 상태 공간에서 직교" 메모. -->
 
@@ -370,10 +370,10 @@ $$
 「각운동량」 '각운동량과 회전'에서 $\hat{\mathbf n}$ 축 둘레로 각 $\alpha$ 만큼 돌리는 연산자가 $e^{-i\alpha\hat{\mathbf n}\cdot\hat{\mathbf J}/\hbar}$ 이고, 반정수 각운동량은 $2\pi$ 회전에서 부호가 바뀐다는 것을 보았다. 스핀 1/2 에서는 디딤돌 1의 지름길로 이 연산자가 닫힌 꼴이 된다.
 
 $$
-\hat U_{\hat{\mathbf n}}(\alpha)=e^{-i\alpha\,\hat{\mathbf n}\cdot\boldsymbol\sigma/2}=\cos\frac\alpha2\,\mathbb 1-i\sin\frac\alpha2\,\hat{\mathbf n}\cdot\boldsymbol\sigma
+\hat U_{\hat{\mathbf n}}(\alpha)=e^{-i\alpha\,\hat{\mathbf n}\cdot\boldsymbol\sigma/2}=\cos\frac\alpha2\,\hat 1-i\sin\frac\alpha2\,\hat{\mathbf n}\cdot\boldsymbol\sigma
 $$
 
-예를 들어 $y$ 축 둘레로 $\theta$ 만큼 돌리면 $\hat U_y(\theta)\chi_+=(\cos\tfrac\theta2,\ \sin\tfrac\theta2)$ 로, 북극의 스피너가 $xz$ 평면에서 $\theta$ 만큼 기운 방향의 고유 스피너가 된다. 그리고 $\alpha=2\pi$ 에서 $\hat U=-\mathbb 1$, $\alpha=4\pi$ 에서야 $\hat U=+\mathbb 1$ 이다. 전체 위상 $-1$ 은 혼자서는 관측되지 않지만, 돌린 빔과 돌리지 않은 빔을 **간섭**시키면 드러난다. ⑤의 라모어 세차가 바로 이 회전을 실제로 일으키는 방법이다.
+예를 들어 $y$ 축 둘레로 $\theta$ 만큼 돌리면 $\hat U_y(\theta)\chi_+=(\cos\tfrac\theta2,\ \sin\tfrac\theta2)$ 로, 북극의 스피너가 $xz$ 평면에서 $\theta$ 만큼 기운 방향의 고유 스피너가 된다. 그리고 $\alpha=2\pi$ 에서 $\hat U=-\hat 1$, $\alpha=4\pi$ 에서야 $\hat U=+\hat 1$ 이다. 전체 위상 $-1$ 은 혼자서는 관측되지 않지만, 돌린 빔과 돌리지 않은 빔을 **간섭**시키면 드러난다. ⑤의 라모어 세차가 바로 이 회전을 실제로 일으키는 방법이다.
 
 #### 예제 3 — 스피너가 가리키는 방향과 측정 확률
 
@@ -569,7 +569,7 @@ $$
 $\tilde H/(\hbar W/2)$ 는 제곱이 단위 행렬이므로(②), 디딤돌 1의 지름길로 시간 전개가 닫힌 꼴이 된다.
 
 $$
-e^{-i\tilde Ht/\hbar}=\cos\frac{Wt}{2}\,\mathbb 1-i\sin\frac{Wt}{2}\,\frac{\Delta\sigma_z-\Omega\sigma_x}{W}
+e^{-i\tilde Ht/\hbar}=\cos\frac{Wt}{2}\,\hat 1-i\sin\frac{Wt}{2}\,\frac{\Delta\sigma_z-\Omega\sigma_x}{W}
 $$
 
 $t=0$ 에 $\lvert\uparrow\rangle$ 에서 출발하면 아래 성분은 $\tilde b(t)=i(\Omega/W)\sin(Wt/2)$ 이다. $\hat U$ 는 대각 행렬이라 위·아래의 확률을 바꾸지 않으므로, 실험실 틀에서 아래로 뒤집혀 있을 확률은
@@ -591,7 +591,7 @@ $$
 마지막 줄의 반치폭은 $\Delta=\pm\Omega$ 에서 $P_\text{max}=\tfrac12$ 이 되는 데서 나온다. 펄스가 짧고 셀수록(큰 $\Omega$) 넓은 진동수 범위를 한꺼번에 뒤집고, 길고 약할수록 좁은 범위만 골라 뒤집는다. 양자역학 3의 에너지–시간 관계를 공명선에서 직접 보는 셈이다.
 
 > [!NOTE]
-> **진동하는 장도 쓸 수 있는 까닭** — 실제 코일은 한 방향으로 진동하는 장 $2B_1\cos\omega t\,\hat{\mathbf x}$ 를 만든다. 이것은 세기 $B_1$ 인 두 회전 장, 곧 시계 방향 성분과 반시계 방향 성분의 합이다. 회전 틀에서 반대로 도는 성분은 $2\omega\approx2\omega_0$ 로 빠르게 돌아 평균이 거의 0이 된다. 이것을 버리는 것을 **회전파 근사**(rotating-wave approximation)라 하며, $\Omega\ll\omega_0$ 이면 아주 좋다(NMR에서 $\Omega/\omega_0\sim10^{-5}$). 남는 효과는 공명 진동수가 $\Omega^2/4\omega_0$ 정도 밀리는 것(블로흐–지게르트 이동)뿐이다. 탐구 활동 A에서 수치로 확인한다.
+> **진동하는 장도 쓸 수 있는 까닭** — 실제 코일은 한 방향으로 진동하는 장 $2B_1\cos\omega t\,\hat{\mathbf x}$ 를 만든다. 이것은 세기 $B_1$ 인 두 회전 장, 곧 시계 방향 성분과 반시계 방향 성분의 합이다. 회전 틀에서 반대로 도는 성분은 $2\omega\approx2\omega_0$ 로 빠르게 돌아 평균이 거의 0이 된다. 이것을 버리는 것을 **회전파 근사**(rotating-wave approximation)라 하며, $\Omega\ll\omega_0$ 이면 아주 좋다(NMR에서 $\Omega/\omega_0\sim10^{-5}$). 남는 효과는 공명 진동수가 $\omega_0$ 의 $(\Omega/\omega_0)^2$ 배 정도 밀리는 것(블로흐–지게르트 이동)과 진동수 $2\omega$ 의 작은 출렁임뿐이다. 탐구 활동 A에서 수치로 확인한다.
 
 <!-- 그림 요청: 라비 진동 그래프 두 칸. 왼쪽: 가로축 Ωt (0~4π), 세로축 P(t) (0~1). 곡선 세 개 — Δ/Ω = 0 (실선, sin²(Ωt/2), Ωt = π 에서 1), Δ/Ω = 1 (파선, 최댓값 0.5, 주기 2π/√2), Δ/Ω = 2 (점선, 최댓값 0.2, 주기 2π/√5). Ωt = π/2, π 에 세로 보조선과 "π/2 펄스", "π 펄스" 이름표. 오른쪽: 가로축 Δ/Ω (−5~5), 세로축 P_max = 1/(1+(Δ/Ω)²) 로런츠 곡선, 반치폭 2Ω 를 양쪽 화살표로 표시. -->
 
@@ -984,7 +984,7 @@ for d in [-0.10, -0.05, 0.0, 0.05, 0.10]:
 
 **과정**
 1. 코드를 실행해 어긋남 $\Delta/\omega_0=-0.10\sim+0.10$ 에서 수치 결과와 라비 공식을 기록한다. 공명에서 둘이 거의 같은지 확인한다.
-2. 어긋남을 $\pm0.01$ 간격으로 더 촘촘히 바꾸어 $\pi$ 펄스 뒤의 $P$ 가 최대가 되는 $\omega$ 를 찾는다. 그 값이 $\omega_0$ 보다 약간 큰지 확인하고, 블로흐–지게르트 이동 $\Omega^2/4\omega_0$ 와 비교한다.
+2. 어긋남을 $\pm0.01$ 간격으로 더 촘촘히 바꾸어, 수치 곡선이 $\Delta=0$ 을 중심으로 좌우 대칭인지(라비 공식은 대칭이다) 확인한다.
 3. `Om` 을 $2\pi\times0.2$, $2\pi\times0.5$ 로 키워 과정 1을 되풀이한다. 라비 공식이 어디서부터 틀리기 시작하는가?
 4. (선택) $P(t)$ 를 시간에 대해 그려, 라비 진동 위에 진동수 $2\omega$ 의 작은 출렁임이 겹쳐 있는 것을 확인한다.
 
@@ -1001,7 +1001,7 @@ for d in [-0.10, -0.05, 0.0, 0.05, 0.10]:
 1. 과정 1에서 $\Delta=+0.05\omega_0$ 와 $-0.05\omega_0$ 의 결과가 조금 다르다. 라비 공식은 왜 이 차이를 보여 주지 못하는가?
 2. NMR($\Omega/\omega_0\sim10^{-5}$)과 강한 마이크로파로 구동하는 초전도 큐비트($\Omega/\omega_0\sim10^{-2}$)에서 회전파 근사의 오차를 어림해 보자.
 
-<!-- 그림 요청: 탐구 활동 A의 예상 결과. 가로축 Δ/ω₀ (−0.15~+0.15), 세로축 π 펄스 뒤의 P. 실선: 라비 공식 (Ω/ω₀ = 0.05, Ωt = π) 곡선(가운데 1, 양쪽으로 줄며 작은 곁봉우리). 점: 수치 결과(Δ/ω₀ = −0.10 에서 0.032, −0.05 에서 0.322, 0 에서 1.000, +0.05 에서 0.311, +0.10 에서 0.022). 곁에 "Ω/ω₀ = 0.5" 인 경우의 수치 곡선을 점선으로 그려 봉우리가 오른쪽으로 뚜렷이 밀리고 모양이 비대칭이 되는 것을 보인다(정성적). -->
+<!-- 그림 요청: 탐구 활동 A의 예상 결과. 가로축 Δ/ω₀ (−0.15~+0.15), 세로축 π 펄스 뒤의 P. 실선: 라비 공식 (Ω/ω₀ = 0.05, Ωt = π) 곡선(가운데 1, 양쪽으로 줄며 작은 곁봉우리). 점: 수치 결과(Δ/ω₀ = −0.10 에서 0.032, −0.05 에서 0.322, 0 에서 1.000, +0.05 에서 0.311, +0.10 에서 0.022). 곁에 "Ω/ω₀ = 0.5" 인 경우의 수치 곡선을 점선으로 그려 라비 공식과 크게 어긋나고 좌우가 비대칭이 되는 것을 보인다(정성적. 그림 담당이 활동 A의 코드로 계산해 그린다). -->
 
 ### 활동 B. (계산 실습) 행렬 대각화로 클렙슈–고르단 계수 구하기
 

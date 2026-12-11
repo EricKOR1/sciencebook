@@ -392,3 +392,206 @@ $$
 3. $V_\text{안} - V_\text{밖} = (k_\mathrm{B}T/e)\ln(5.0/140) = 0.02672\times(-3.33) = -89\ \mathrm{mV}$
 
 </details>
+
+### ④ 입자를 주고받는 계 — 깁스 인자와 큰 분배 함수
+
+#### 유도 — 볼츠만 인자와 나란한 논리
+
+작은 계 S가 아주 큰 **저장고(reservoir)** R와 맞닿아 에너지와 입자를 함께 주고받는다고 하자. 둘을 합친 전체는 고립되어 있어 에너지 $U_0$와 입자 수 $N_0$가 일정하다. 계가 에너지 $E_s$, 입자 수 $N_s$인 미시 상태 $s$ **하나**에 있을 확률은, 그때 저장고가 가질 수 있는 미시 상태의 수에 비례한다(같은 선험 확률).
+
+$$
+P(s) \propto \Omega_R(U_0 - E_s,\ N_0 - N_s) = \exp\!\left[\frac{S_R(U_0 - E_s,\ N_0 - N_s)}{k_\mathrm{B}}\right]
+$$
+
+저장고는 계보다 훨씬 크므로 $E_s \ll U_0$, $N_s \ll N_0$이다. 디딤돌 1처럼 저장고의 엔트로피를 두 변수에 대해 1차까지 전개하고, 열·통계물리학 2의 정의 $\partial S_R/\partial U = 1/T$, $\partial S_R/\partial N = -\mu/T$를 쓰면
+
+$$
+\begin{aligned}
+S_R(U_0 - E_s, N_0 - N_s) &\approx S_R(U_0, N_0) - E_s\frac{\partial S_R}{\partial U} - N_s\frac{\partial S_R}{\partial N}\\
+&= S_R(U_0, N_0) - \frac{E_s}{T} + \frac{\mu N_s}{T}
+\end{aligned}
+$$
+
+이다. 첫 항은 상태 $s$와 무관한 상수이므로
+
+$$
+\boxed{\;P(s) = \frac{1}{\mathcal{Z}}e^{-\beta(E_s - \mu N_s)}, \qquad \mathcal{Z} = \sum_s e^{-\beta(E_s - \mu N_s)}\;}
+$$
+
+이다. $e^{-\beta(E - \mu N)}$을 **깁스 인자(Gibbs factor)**, 규격화 상수 $\mathcal{Z}$를 **큰 분배 함수(grand partition function)** 또는 깁스 합이라 한다. 이렇게 $T$와 $\mu$가 저장고로 고정된 계의 모임을 **큰 바른틀 앙상블(grand canonical ensemble)** 이라 한다(대정준 앙상블이라고도 한다). 여기서 $T$와 $\mu$는 **저장고의** 온도와 화학 퍼텐셜이다. 계가 작아서 계 자신의 $\mu$를 정의하기 어려워도(흡착 자리 하나, 원자 하나) 깁스 인자는 쓸 수 있다.
+
+<!-- 그림 요청: 큰 바른틀 앙상블의 개념도. 큰 직사각형 저장고 R(온도 T, 화학 퍼텐셜 μ, 점으로 그린 많은 입자) 안에 점선 테두리의 작은 계 S. 점선 경계를 가로지르는 양방향 화살표 두 개에 각각 '에너지 E'와 '입자 N' 이름표. 오른쪽에 비교용으로 열·통계물리학 3의 바른틀(실선 테두리, 에너지 화살표만)을 작게 그린다. 전체 바깥 테두리에 '고립계: U₀, N₀ 일정'. -->
+
+입자 수별로 묶으면 $\mathcal{Z}$는 바른틀 분배 함수 $Z(N)$의 가중합이다.
+
+$$
+\mathcal{Z}(T, V, \mu) = \sum_{N=0}^{\infty}e^{\beta\mu N}Z(T, V, N)
+$$
+
+$\mu$가 클수록 입자가 많은 상태에 무게가 실린다. 디딤돌 2에서 $\alpha = \beta\mu$로 두면 바로
+
+$$
+\langle N\rangle = k_\mathrm{B}T\left(\frac{\partial\ln\mathcal{Z}}{\partial\mu}\right)_{T,V}, \qquad
+\left(\frac{\partial\ln\mathcal{Z}}{\partial\beta}\right)_{\mu,V} = -\langle E - \mu N\rangle
+$$
+
+이다. 두 식에서 $\langle N\rangle$과 $U = \langle E\rangle$이 모두 나온다.
+
+| 앙상블 | 고정한 것 | 미시 상태 $s$의 확률 | 규격화 상수 | 연결되는 퍼텐셜 |
+|---|---|---|---|---|
+| 작은 바른틀 | $U, V, N$ | $1/\Omega$ | $\Omega$ | $S = k_\mathrm{B}\ln\Omega$ |
+| 바른틀 | $T, V, N$ | $e^{-\beta E_s}/Z$ | $Z$ | $F = -k_\mathrm{B}T\ln Z$ |
+| 큰 바른틀 | $T, V, \mu$ | $e^{-\beta(E_s - \mu N_s)}/\mathcal{Z}$ | $\mathcal{Z}$ | $\Phi_G = -k_\mathrm{B}T\ln\mathcal{Z}$ (⑤) |
+
+#### 예제 4 — 분자가 둘까지 들어가는 결합 주머니
+
+단백질의 결합 주머니 하나에 분자가 0개, 1개, 2개 들어갈 수 있다. 분자 하나가 들어가면 에너지가 $\varepsilon = -0.20\ \mathrm{eV}$이고, 둘이 들어가면 서로 밀어내어 $2\varepsilon + U$ ($U = +0.15\ \mathrm{eV}$)이다. 주위 용액의 분자 화학 퍼텐셜이 $\mu = -0.15\ \mathrm{eV}$, 온도 300 K일 때 세 상태의 확률과 $\langle N\rangle$을 구하시오. (분자의 내부 상태는 결합 전후에 같다고 본다.)
+
+**풀이** $k_\mathrm{B}T = 0.02586\ \mathrm{eV}$
+깁스 인자: $N = 0$: $1$; $N = 1$: $e^{-\beta(\varepsilon - \mu)} = e^{0.05/0.02586} = 6.91$; $N = 2$: $e^{-\beta(2\varepsilon + U - 2\mu)} = e^{-0.05/0.02586} = 0.145$
+$\mathcal{Z} = 1 + 6.91 + 0.145 = 8.06$
+$P_0 = 0.124$, $P_1 = 0.858$, $P_2 = 0.018$, $\langle N\rangle = P_1 + 2P_2 = 0.894$
+
+**점검** $\mu$를 올리면 $N = 2$의 인자가 $e^{2\beta\,\delta\mu}$로, $N = 1$보다 빨리 커진다. 화학 퍼텐셜은 '입자 하나를 저장고에서 빌려 오는 값'이고, 두 개를 빌리면 두 번 값을 치른다(또는 받는다). 반발 에너지 $U$가 $|\varepsilon - \mu|$보다 크면 둘째 분자는 거의 들어가지 않는다.
+
+> [!TIP]
+> 💡 **비유** — 볼츠만 인자가 '에너지 요금표'라면 깁스 인자는 '에너지 요금에서 입자 보조금을 뺀 요금표'이다. 저장고는 입자 하나를 내줄 때마다 $\mu$만큼을 돌려받는 셈이어서, 상태의 실질 비용은 $E - \mu N$이다. $\mu$가 높을수록(입자가 흔할수록) 입자를 많이 품은 상태가 싸진다.
+
+#### ✔ 바로 확인
+
+1. (O/X) 깁스 인자의 $T$와 $\mu$는 작은 계 자신의 온도와 화학 퍼텐셜이다.
+2. 빈칸: $\langle N\rangle = k_\mathrm{B}T\,\partial(\quad)/\partial\mu$
+3. 예제 4에서 $\mu$를 $-0.10\ \mathrm{eV}$로 올리면 $N = 2$ 상태의 깁스 인자는 몇 배가 되는가?
+
+<details>
+<summary>정답</summary>
+
+1. X — 저장고의 값이다. 평형에서는 계의 값도 같아지지만, 계가 너무 작아 그 값을 정의하기 어려울 때도 식은 쓸 수 있다.
+2. $\ln\mathcal{Z}$ ($T$, $V$ 일정)
+3. $e^{2\times0.05/0.02586} = e^{3.87} \approx 48$배
+
+</details>
+
+### ⑤ 큰 퍼텐셜과 이상 기체 — $\Phi_G = -k_\mathrm{B}T\ln\mathcal{Z} = -pV$
+
+#### 큰 퍼텐셜의 통계적 표현
+
+깁스 엔트로피 $S = -k_\mathrm{B}\sum_sP(s)\ln P(s)$(열·통계물리학 3)에 깁스 분포의 $\ln P(s) = -\beta(E_s - \mu N_s) - \ln\mathcal{Z}$를 넣으면
+
+$$
+S = \frac{U - \mu\langle N\rangle}{T} + k_\mathrm{B}\ln\mathcal{Z}
+\quad\Longrightarrow\quad
+-k_\mathrm{B}T\ln\mathcal{Z} = U - TS - \mu\langle N\rangle
+$$
+
+이다. 오른쪽은 디딤돌 3에서 정의한 **큰 퍼텐셜(grand potential)** $\Phi_G$이다(란다우 퍼텐셜이라고도 한다).
+
+$$
+\boxed{\;\Phi_G = -k_\mathrm{B}T\ln\mathcal{Z} = -pV\;}, \qquad d\Phi_G = -S\,dT - p\,dV - \langle N\rangle\,d\mu
+$$
+
+$F = -k_\mathrm{B}T\ln Z$가 $T$, $V$, $N$을 고정한 계의 '다리'였듯, $\Phi_G$는 $T$, $V$, $\mu$를 고정한 계의 다리이다. 미분에서 $S$, $p$, $\langle N\rangle$을 읽고, 오일러 정리 덕분에 상태 방정식이 한 줄로 나온다.
+
+$$
+pV = k_\mathrm{B}T\ln\mathcal{Z}
+$$
+
+#### 고전 이상 기체의 큰 분배 함수
+
+$Z(N) = Z_1^N/N!$을 넣으면 합이 지수 함수의 급수가 된다.
+
+$$
+\mathcal{Z} = \sum_{N=0}^\infty\frac{(e^{\beta\mu}Z_1)^N}{N!} = \exp\!\left(e^{\beta\mu}Z_1\right), \qquad \ln\mathcal{Z} = e^{\beta\mu}Z_1
+$$
+
+$\mu$로 미분하면 $\langle N\rangle = e^{\beta\mu}Z_1$, 곧 $\mu = k_\mathrm{B}T\ln(\langle N\rangle/Z_1)$으로 ①의 결과가 다시 나온다. 그리고 $pV = k_\mathrm{B}T\ln\mathcal{Z} = \langle N\rangle k_\mathrm{B}T$, 이상 기체 법칙이다. 바른틀에서는 $\ln Z_1^N/N!$을 스털링 근사로 다루어야 했지만 큰 바른틀에서는 근사 없이 합이 닫힌다. 입자 수의 분포도 바로 나온다.
+
+$$
+P(N) = \frac{e^{\beta\mu N}Z_1^N/N!}{\mathcal{Z}} = \frac{\langle N\rangle^N}{N!}e^{-\langle N\rangle}
+$$
+
+열린 부피 속 고전 이상 기체의 입자 수는 **푸아송 분포**를 따른다(디딤돌 예제 2). 분자들이 서로 독립적으로 들어오고 나가기 때문이다.
+
+#### 예제 5 — 공기 속 작은 정육면체에 든 분자 수
+
+300 K, 1 atm의 공기($n = 2.445\times10^{25}\ \mathrm{m^{-3}}$)에서 한 변이 (1) 3 nm, (2) 10 nm인 정육면체 영역을 열린 계로 보자. 각 영역의 $\langle N\rangle$, 분자가 하나도 없을 확률, 상대 요동 $\sqrt{\langle(\Delta N)^2\rangle}/\langle N\rangle$을 구하시오.
+
+**풀이** 푸아송 분포에서 $P(0) = e^{-\langle N\rangle}$, 분산 $= \langle N\rangle$이다.
+(1) $\langle N\rangle = 2.445\times10^{25}\times(3\times10^{-9})^3 = 0.66$, $P(0) = e^{-0.66} = 0.52$, 상대 요동 $1/\sqrt{0.66} = 1.2$
+(2) $\langle N\rangle = 24.5$, $P(0) = e^{-24.5} = 2\times10^{-11}$, 상대 요동 $1/\sqrt{24.5} = 0.20$
+
+**점검** 3 nm 상자는 절반 넘게 비어 있다. 이런 영역에서 '밀도'나 '압력'은 평균으로만 뜻이 있다. 10 nm 상자에서도 입자 수가 20 %씩 흔들린다. 상대 요동이 $1/\sqrt{\langle N\rangle}$로 줄어드는 것이 거시 열역학이 성립하는 근거이다(⑥).
+
+<!-- 그림 요청: 푸아송 분포 P(N) = ⟨N⟩^N e^(−⟨N⟩)/N! 의 막대그래프 세 개를 나란히. (가) ⟨N⟩ = 0.66 (N = 0~5), (나) ⟨N⟩ = 5 (N = 0~15), (다) ⟨N⟩ = 24.5 (N = 5~45, 같은 평균·분산의 가우스 곡선을 겹쳐 그린다). 각 그래프에 평균 위치를 세로 점선으로, ±√⟨N⟩ 폭을 가로 화살표로 표시. -->
+
+#### ✔ 바로 확인
+
+1. (O/X) 큰 퍼텐셜은 $\Phi_G = U - TS - \mu N$이고, 평형에서 $-pV$와 같다.
+2. 고전 이상 기체에서 $\ln\mathcal{Z} = e^{\beta\mu}Z_1$일 때 $pV$를 $\langle N\rangle$으로 쓰면?
+3. 평균 분자 수가 4인 열린 영역에 분자가 하나도 없을 확률은?
+
+<details>
+<summary>정답</summary>
+
+1. O
+2. $pV = k_\mathrm{B}T\ln\mathcal{Z} = \langle N\rangle k_\mathrm{B}T$
+3. $e^{-4} = 0.018$
+
+</details>
+
+### ⑥ 입자 수 요동 — 등온 압축률과 앙상블의 같음
+
+#### 요동의 일반식
+
+디딤돌 2를 큰 분배 함수에 쓰면($\alpha = \beta\mu$)
+
+$$
+\langle(\Delta N)^2\rangle = (k_\mathrm{B}T)^2\frac{\partial^2\ln\mathcal{Z}}{\partial\mu^2} = k_\mathrm{B}T\left(\frac{\partial\langle N\rangle}{\partial\mu}\right)_{T,V}
+$$
+
+이다. **입자 수가 화학 퍼텐셜에 민감하게 반응하는 계일수록 입자 수가 크게 요동한다.** 열·통계물리학 3에서 에너지 요동이 열용량 $\langle(\Delta E)^2\rangle = k_\mathrm{B}T^2C_V$로 정해진 것과 같은 구조로, 요동(왼쪽)과 응답(오른쪽)이 같은 양으로 묶인다.
+
+오른쪽을 측정할 수 있는 양으로 바꾸자. 온도가 일정할 때 깁스–뒤앙 관계는 $\langle N\rangle\,d\mu = V\,dp$, 곧 $d\mu = dp/n$이다. 부피를 고정하고 $N$을 바꾸는 것은 밀도 $n$을 바꾸는 것이므로
+
+$$
+\left(\frac{\partial\langle N\rangle}{\partial\mu}\right)_{T,V} = V n\left(\frac{\partial n}{\partial p}\right)_T = Vn^2\kappa_T
+$$
+
+이다. 마지막 단계는 등온 압축률 $\kappa_T = -\frac1V(\partial V/\partial p)_{T,N} = \frac1n(\partial n/\partial p)_T$를 쓴 것이다. 따라서
+
+$$
+\boxed{\;\frac{\langle(\Delta N)^2\rangle}{\langle N\rangle} = nk_\mathrm{B}T\kappa_T\;}
+$$
+
+이상 기체는 $\kappa_T = 1/p$이므로 오른쪽이 1이 되어 푸아송 분포(⑤)와 맞는다. 잘 눌리지 않는 액체는 1보다 훨씬 작고, 기체–액체 임계점에서는 $\kappa_T \to \infty$이므로 밀도 요동이 거시적 크기로 자라 빛을 강하게 산란한다. 임계 단백광(critical opalescence)이라 부르는 이 현상은 열·통계물리학 7에서 다룬다.
+
+#### 예제 6 — 1 μm³의 공기와 물
+
+부피 $1\ \mu\mathrm{m^3}$인 열린 영역 안의 분자 수의 상대 요동을 (1) 300 K, 1 atm의 공기, (2) 25 ℃의 물($\rho = 997\ \mathrm{kg/m^3}$, $\kappa_T = 4.52\times10^{-10}\ \mathrm{Pa^{-1}}$)에 대해 구하시오.
+
+**풀이**
+(1) $\langle N\rangle = 2.445\times10^{25}\times10^{-18} = 2.45\times10^7$, 상대 요동 $= 1/\sqrt{\langle N\rangle} = 2.0\times10^{-4}$
+(2) $n = 997/(18.015\times1.661\times10^{-27}) = 3.33\times10^{28}\ \mathrm{m^{-3}}$, $\langle N\rangle = 3.33\times10^{10}$
+$nk_\mathrm{B}T\kappa_T = 3.33\times10^{28}\times(1.381\times10^{-23}\times298.15)\times4.52\times10^{-10} = 0.062$
+상대 요동 $= \sqrt{0.062/3.33\times10^{10}} = 1.4\times10^{-6}$
+
+**점검** 물은 분자가 서로 밀착해 있어 하나가 들어오려면 다른 하나가 나가야 한다. 그래서 같은 분자 수의 이상 기체보다 분산이 $0.062$배, 표준 편차는 약 4분의 1로 줄어든다. 차원 점검: $nk_\mathrm{B}T$는 압력의 차원, $\kappa_T$는 압력의 역수이므로 곱은 무차원이다.
+
+#### 앙상블의 같음
+
+큰 바른틀에서는 입자 수가 요동하고 바른틀에서는 고정되어 있다. 그런데 거시계에서는 상대 요동이 $1/\sqrt{N} \sim 10^{-12}$이므로, $\langle N\rangle$을 $N$으로 놓으면 두 앙상블이 주는 열역학($F$와 $\Phi_G$를 르장드르 변환으로 오가는 관계)이 같다. 그러니 **계산하기 쉬운 앙상블을 고르면 된다**. 입자 수가 고정된 바른틀에서는 $\sum$에 '합이 $N$'이라는 제약이 붙어 계산이 어려운 문제(양자 기체, 흡착, 반응)가, 큰 바른틀에서는 자리나 준위마다 따로 인수분해된다. 다음 소절부터 그 힘을 쓴다. 예외는 임계점 근처, 그리고 나노 기공이나 단백질 하나처럼 계가 작아 요동이 평균과 비슷한 경우이다.
+
+#### ✔ 바로 확인
+
+1. (O/X) 입자 수 요동의 분산은 $(\partial\langle N\rangle/\partial\mu)_{T,V}$에 비례하므로 언제나 0 이상이다.
+2. 빈칸: $\langle(\Delta N)^2\rangle/\langle N\rangle = nk_\mathrm{B}T\times(\quad)$
+3. 이상 기체에서 위 식의 값은?
+
+<details>
+<summary>정답</summary>
+
+1. O — 그래서 열역학적 안정성은 $(\partial\mu/\partial N)_{T,V} > 0$, 곧 $\kappa_T > 0$을 요구한다.
+2. 등온 압축률 $\kappa_T$
+3. 1 ($\kappa_T = 1/p$, $nk_\mathrm{B}T = p$)
+
+</details>

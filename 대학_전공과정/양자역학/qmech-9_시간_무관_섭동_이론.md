@@ -579,11 +579,12 @@ $$
 $$
 \begin{aligned}
 T&=\sqrt{p^2c^2+m^2c^4}-mc^2\\
-&=\frac{p^2}{2m}-\frac{p^4}{8m^3c^3}c\cdot\frac1{c}\cdot c+\cdots
+&=mc^2\left[\sqrt{1+(p/mc)^2}-1\right]\\
+&=\frac{p^2}{2m}-\frac{p^4}{8m^3c^2}+\cdots
 \end{aligned}
 $$
 
-이 아니라 정확히 $T=\dfrac{p^2}{2m}-\dfrac{p^4}{8m^3c^2}+\cdots$ 이다. 따라서 가장 낮은 차수의 상대론 보정은
+이다($\sqrt{1+u}=1+\tfrac u2-\tfrac{u^2}{8}+\cdots$). 따라서 가장 낮은 차수의 상대론 보정은
 
 $$
 \hat H'_r=-\frac{\hat p^4}{8m^3c^2}
@@ -641,7 +642,7 @@ $$
 $1s$: $E_1^2/2mc^2=13.61^2/(1.022\times10^6)=1.812\times10^{-4}\ \mathrm{eV}$, 괄호 $=8-3=5$ 이므로 $E_r^{(1)}=-9.06\times10^{-4}\ \mathrm{eV}$.
 $2s$: $E_2^2/2mc^2=1.133\times10^{-5}\ \mathrm{eV}$, 괄호 $=16-3=13$, $-1.47\times10^{-4}\ \mathrm{eV}$.
 $2p$: 괄호 $=\tfrac{8}{1.5}-3=2.33$, $-2.64\times10^{-5}\ \mathrm{eV}$.
-비율: $E_1=-\tfrac12\alpha^2mc^2$ 이므로 $\dfrac{E_r^{(1)}(1s)}{E_1}=\dfrac{5E_1}{2mc^2}\cdot(-1)\cdot(-1)=\tfrac54\alpha^2=6.66\times10^{-5}$.
+비율: $E_r^{(1)}(1s)=-5E_1^2/2mc^2$ 이고 $E_1/mc^2=-\tfrac12\alpha^2$ 이므로 $\dfrac{E_r^{(1)}(1s)}{E_1}=-\dfrac{5E_1}{2mc^2}=\tfrac54\alpha^2=6.66\times10^{-5}$.
 
 **의미** $2s$ 가 $2p$ 보다 $1.2\times10^{-4}\ \mathrm{eV}$ 아래로 내려간다. 그런데 실제 $2s_{1/2}$ 와 $2p_{1/2}$ 는 (램 이동을 빼면) 같은 에너지이다. 스핀–궤도 결합이 이 차이를 정확히 메운다(⑧).
 

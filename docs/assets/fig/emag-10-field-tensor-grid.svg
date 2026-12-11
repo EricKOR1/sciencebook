@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 372" role="img" aria-labelledby="t-emag-10-field-tensor-grid d-emag-10-field-tensor-grid">
+  <title id="t-emag-10-field-tensor-grid">그림 전자기학 10-6 전자기장 텐서 F^μν 의 성분과 x 방향 부스트에서 섞이는 짝</title>
+  <desc id="d-emag-10-field-tensor-grid">4×4 반대칭 행렬 F^μν(μ 가 행, ν 가 열). 대각선은 0, 첫 행·첫 열(파랑)은 전기장 ±E_i/c, 오른쪽 아래 3×3 블록(빨강)은 자기장 ±B_k 이다. x 방향 부스트는 지표 0 과 1 만 섞으므로 F^02(E_y)는 F^12(B_z)와, F^03(E_z)은 F^13(B_y)과 짝지어 섞이고(초록·주황 화살표), F^01(E_x)과 F^23(B_x)은 변하지 않는다(굵은 테두리). 반대칭인 아래 삼각형의 짝도 같다.</desc>
+  <style>
+    .e10fieldtenso-ink{stroke:var(--fig-ink);stroke-width:2.2;fill:none}
+    .e10fieldtenso-inktk{stroke:var(--fig-ink);stroke-width:3.2;fill:none}
+    .e10fieldtenso-tmuted{font-size:15px;fill:var(--fig-muted)}
+    .e10fieldtenso-line{stroke:var(--fig-line);stroke-width:2.2;fill:none}
+    .e10fieldtenso-lineth{stroke:var(--fig-line);stroke-width:1.3;fill:none}
+    .e10fieldtenso-blue{stroke:var(--fig-blue);stroke-width:2.2;fill:none}
+    .e10fieldtenso-blueth{stroke:var(--fig-blue);stroke-width:1.3;fill:none}
+    .e10fieldtenso-tblue{font-size:15px;fill:var(--fig-blue)}
+    .e10fieldtenso-red{stroke:var(--fig-red);stroke-width:2.2;fill:none}
+    .e10fieldtenso-redth{stroke:var(--fig-red);stroke-width:1.3;fill:none}
+    .e10fieldtenso-tred{font-size:15px;fill:var(--fig-red)}
+    .e10fieldtenso-green{stroke:var(--fig-green);stroke-width:2.2;fill:none}
+    .e10fieldtenso-greentk{stroke:var(--fig-green);stroke-width:3.2;fill:none}
+    .e10fieldtenso-greend{stroke:var(--fig-green);stroke-width:1.8;stroke-dasharray:6 4;fill:none}
+    .e10fieldtenso-fgreen{fill:var(--fig-green);stroke:none}
+    .e10fieldtenso-amber{stroke:var(--fig-amber);stroke-width:2.2;fill:none}
+    .e10fieldtenso-ambertk{stroke:var(--fig-amber);stroke-width:3.2;fill:none}
+    .e10fieldtenso-amberd{stroke:var(--fig-amber);stroke-width:1.8;stroke-dasharray:6 4;fill:none}
+    .e10fieldtenso-famber{fill:var(--fig-amber);stroke:none}
+    .e10fieldtenso-sblue{fill:var(--fig-soft-blue);stroke:none}
+    .e10fieldtenso-sred{fill:var(--fig-soft-red);stroke:none}
+    .e10fieldtenso-spaper{fill:var(--fig-paper);stroke:none}
+    .e10fieldtenso-t{font-size:15px;fill:var(--fig-ink)}
+    .e10fieldtenso-s{font-size:14px;fill:var(--fig-muted)}
+    .e10fieldtenso-b{font-size:15px;fill:var(--fig-ink);font-weight:700}
+  </style>
+  <rect x="92" y="70" width="88" height="58" class="e10fieldtenso-spaper"/>
+  <rect x="92" y="70" width="88" height="58" class="e10fieldtenso-lineth"/>
+  <text x="142" y="105" text-anchor="middle" class="e10fieldtenso-tmuted" style="font-size:16px">0</text>
+  <rect x="180" y="70" width="88" height="58" class="e10fieldtenso-sblue"/>
+  <rect x="180" y="70" width="88" height="58" class="e10fieldtenso-lineth"/>
+  <text x="230" y="105" text-anchor="middle" class="e10fieldtenso-tblue" style="font-size:16px">−<tspan font-style="italic">E</tspan><tspan baseline-shift="sub" style="font-size:72%">x</tspan>/<tspan font-style="italic">c</tspan></text>
+  <rect x="268" y="70" width="88" height="58" class="e10fieldtenso-sblue"/>
+  <rect x="268" y="70" width="88" height="58" class="e10fieldtenso-lineth"/>
+  <text x="318" y="105" text-anchor="middle" class="e10fieldtenso-tblue" style="font-size:16px">−<tspan font-style="italic">E</tspan><tspan baseline-shift="sub" style="font-size:72%">y</tspan>/<tspan font-style="italic">c</tspan></text>
+  <rect x="356" y="70" width="88" height="58" class="e10fieldtenso-sblue"/>
+  <rect x="356" y="70" width="88" height="58" class="e10fieldtenso-lineth"/>
+  <text x="406" y="105" text-anchor="middle" class="e10fieldtenso-tblue" style="font-size:16px">−<tspan font-style="italic">E</tspan><tspan baseline-shift="sub" style="font-size:72%">z</tspan>/<tspan font-style="italic">c</tspan></text>
+  <rect x="92" y="128" width="88" height="58" class="e10fieldtenso-sblue"/>
+  <rect x="92" y="128" width="88" height="58" class="e10fieldtenso-lineth"/>
+  <text x="142" y="163" text-anchor="middle" class="e10fieldtenso-tblue" style="font-size:16px"><tspan font-style="italic">E</tspan><tspan baseline-shift="sub" style="font-size:72%">x</tspan>/<tspan font-style="italic">c</tspan></text>
+  <rect x="180" y="128" width="88" height="58" class="e10fieldtenso-spaper"/>
+  <rect x="180" y="128" width="88" height="58" class="e10fieldtenso-lineth"/>
+  <text x="230" y="163" text-anchor="middle" class="e10fieldtenso-tmuted" style="font-size:16px">0</text>
+  <rect x="268" y="128" width="88" height="58" class="e10fieldtenso-sred"/>
+  <rect x="268" y="128" width="88" height="58" class="e10fieldtenso-lineth"/>
+  <text x="318" y="163" text-anchor="middle" class="e10fieldtenso-tred" style="font-size:16px">−<tspan font-style="italic">B</tspan><tspan baseline-shift="sub" style="font-size:72%">z</tspan></text>
+  <rect x="356" y="128" width="88" height="58" class="e10fieldtenso-sred"/>
+  <rect x="356" y="128" width="88" height="58" class="e10fieldtenso-lineth"/>
+  <text x="406" y="163" text-anchor="middle" class="e10fieldtenso-tred" style="font-size:16px"><tspan font-style="italic">B</tspan><tspan baseline-shift="sub" style="font-size:72%">y</tspan></text>
+  <rect x="92" y="186" width="88" height="58" class="e10fieldtenso-sblue"/>
+  <rect x="92" y="186" width="88" height="58" class="e10fieldtenso-lineth"/>
+  <text x="142" y="221" text-anchor="middle" class="e10fieldtenso-tblue" style="font-size:16px"><tspan font-style="italic">E</tspan><tspan baseline-shift="sub" style="font-size:72%">y</tspan>/<tspan font-style="italic">c</tspan></text>
+  <rect x="180" y="186" width="88" height="58" class="e10fieldtenso-sred"/>
+  <rect x="180" y="186" width="88" height="58" class="e10fieldtenso-lineth"/>
+  <text x="230" y="221" text-anchor="middle" class="e10fieldtenso-tred" style="font-size:16px"><tspan font-style="italic">B</tspan><tspan baseline-shift="sub" style="font-size:72%">z</tspan></text>
+  <rect x="268" y="186" width="88" height="58" class="e10fieldtenso-spaper"/>
+  <rect x="268" y="186" width="88" height="58" class="e10fieldtenso-lineth"/>
+  <text x="318" y="221" text-anchor="middle" class="e10fieldtenso-tmuted" style="font-size:16px">0</text>
+  <rect x="356" y="186" width="88" height="58" class="e10fieldtenso-sred"/>
+  <rect x="356" y="186" width="88" height="58" class="e10fieldtenso-lineth"/>
+  <text x="406" y="221" text-anchor="middle" class="e10fieldtenso-tred" style="font-size:16px">−<tspan font-style="italic">B</tspan><tspan baseline-shift="sub" style="font-size:72%">x</tspan></text>
+  <rect x="92" y="244" width="88" height="58" class="e10fieldtenso-sblue"/>
+  <rect x="92" y="244" width="88" height="58" class="e10fieldtenso-lineth"/>
+  <text x="142" y="279" text-anchor="middle" class="e10fieldtenso-tblue" style="font-size:16px"><tspan font-style="italic">E</tspan><tspan baseline-shift="sub" style="font-size:72%">z</tspan>/<tspan font-style="italic">c</tspan></text>
+  <rect x="180" y="244" width="88" height="58" class="e10fieldtenso-sred"/>
+  <rect x="180" y="244" width="88" height="58" class="e10fieldtenso-lineth"/>
+  <text x="230" y="279" text-anchor="middle" class="e10fieldtenso-tred" style="font-size:16px">−<tspan font-style="italic">B</tspan><tspan baseline-shift="sub" style="font-size:72%">y</tspan></text>
+  <rect x="268" y="244" width="88" height="58" class="e10fieldtenso-sred"/>
+  <rect x="268" y="244" width="88" height="58" class="e10fieldtenso-lineth"/>
+  <text x="318" y="279" text-anchor="middle" class="e10fieldtenso-tred" style="font-size:16px"><tspan font-style="italic">B</tspan><tspan baseline-shift="sub" style="font-size:72%">x</tspan></text>
+  <rect x="356" y="244" width="88" height="58" class="e10fieldtenso-spaper"/>
+  <rect x="356" y="244" width="88" height="58" class="e10fieldtenso-lineth"/>
+  <text x="406" y="279" text-anchor="middle" class="e10fieldtenso-tmuted" style="font-size:16px">0</text>
+  <text x="78" y="105" text-anchor="middle" class="e10fieldtenso-s">0</text>
+  <text x="136" y="58" text-anchor="middle" class="e10fieldtenso-s">0</text>
+  <text x="78" y="163" text-anchor="middle" class="e10fieldtenso-s">1</text>
+  <text x="224" y="58" text-anchor="middle" class="e10fieldtenso-s">1</text>
+  <text x="78" y="221" text-anchor="middle" class="e10fieldtenso-s">2</text>
+  <text x="312" y="58" text-anchor="middle" class="e10fieldtenso-s">2</text>
+  <text x="78" y="279" text-anchor="middle" class="e10fieldtenso-s">3</text>
+  <text x="400" y="58" text-anchor="middle" class="e10fieldtenso-s">3</text>
+  <text x="54" y="192" text-anchor="middle" class="e10fieldtenso-t"><tspan font-style="italic">μ</tspan></text>
+  <text x="268" y="32" text-anchor="middle" class="e10fieldtenso-t"><tspan font-style="italic">ν</tspan></text>
+  <rect x="183" y="73" width="82" height="52" class="e10fieldtenso-inktk"/>
+  <rect x="95" y="131" width="82" height="52" class="e10fieldtenso-inktk"/>
+  <rect x="359" y="189" width="82" height="52" class="e10fieldtenso-inktk"/>
+  <rect x="271" y="247" width="82" height="52" class="e10fieldtenso-inktk"/>
+  <path d="M280.0 103.0 Q274.0 128.0 280.0 153.0" class="e10fieldtenso-greentk"/>
+  <path d="M280 101 L281.2 109.9 L274.7 108.3 Z" class="e10fieldtenso-fgreen"/>
+  <path d="M280 155 L274.7 147.7 L281.2 146.1 Z" class="e10fieldtenso-fgreen"/>
+  <path d="M368.0 103.0 Q362.0 128.0 368.0 153.0" class="e10fieldtenso-ambertk"/>
+  <path d="M368 101 L369.2 109.9 L362.7 108.3 Z" class="e10fieldtenso-famber"/>
+  <path d="M368 155 L362.7 147.7 L369.2 146.1 Z" class="e10fieldtenso-famber"/>
+  <path d="M140.0 197.0 Q180.0 191.0 220.0 197.0" class="e10fieldtenso-greend"/>
+  <path d="M138 197 L145.9 195.6 L144.7 201.4 Z" class="e10fieldtenso-fgreen"/>
+  <path d="M222 197 L215.3 201.4 L214.1 195.6 Z" class="e10fieldtenso-fgreen"/>
+  <path d="M140.0 255.0 Q180.0 249.0 220.0 255.0" class="e10fieldtenso-amberd"/>
+  <path d="M138 255 L145.9 253.6 L144.7 259.4 Z" class="e10fieldtenso-famber"/>
+  <path d="M222 255 L215.3 259.4 L214.1 253.6 Z" class="e10fieldtenso-famber"/>
+  <rect x="462" y="62" width="18" height="18" class="e10fieldtenso-sblue"/>
+  <rect x="462" y="62" width="18" height="18" class="e10fieldtenso-blueth"/>
+  <text x="490" y="77" class="e10fieldtenso-t">시간–공간 성분 <tspan font-style="italic">F</tspan><tspan baseline-shift="super" style="font-size:72%">0<tspan font-style="italic">i</tspan></tspan> = −<tspan font-style="italic">E</tspan><tspan baseline-shift="sub" style="font-size:72%"><tspan font-style="italic">i</tspan></tspan>/<tspan font-style="italic">c</tspan></text>
+  <rect x="462" y="96" width="18" height="18" class="e10fieldtenso-sred"/>
+  <rect x="462" y="96" width="18" height="18" class="e10fieldtenso-redth"/>
+  <text x="490" y="111" class="e10fieldtenso-t">공간–공간 성분 <tspan font-style="italic">F</tspan><tspan baseline-shift="super" style="font-size:72%"><tspan font-style="italic">ij</tspan></tspan> = −<tspan font-style="italic">ε</tspan><tspan baseline-shift="sub" style="font-size:72%"><tspan font-style="italic">ijk</tspan></tspan><tspan font-style="italic">B</tspan><tspan baseline-shift="sub" style="font-size:72%"><tspan font-style="italic">k</tspan></tspan></text>
+  <text x="462" y="152" class="e10fieldtenso-b"><tspan font-style="italic">x</tspan> 방향 부스트에서 섞이는 짝</text>
+  <line x1="462" y1="172" x2="488" y2="172" class="e10fieldtenso-greentk"/>
+  <text x="496" y="177" class="e10fieldtenso-t"><tspan font-style="italic">F</tspan><tspan baseline-shift="super" style="font-size:72%">02</tspan>(<tspan font-style="italic">E</tspan><tspan baseline-shift="sub" style="font-size:72%">y</tspan>) ↔ <tspan font-style="italic">F</tspan><tspan baseline-shift="super" style="font-size:72%">12</tspan>(<tspan font-style="italic">B</tspan><tspan baseline-shift="sub" style="font-size:72%">z</tspan>)</text>
+  <line x1="462" y1="200" x2="488" y2="200" class="e10fieldtenso-ambertk"/>
+  <text x="496" y="205" class="e10fieldtenso-t"><tspan font-style="italic">F</tspan><tspan baseline-shift="super" style="font-size:72%">03</tspan>(<tspan font-style="italic">E</tspan><tspan baseline-shift="sub" style="font-size:72%">z</tspan>) ↔ <tspan font-style="italic">F</tspan><tspan baseline-shift="super" style="font-size:72%">13</tspan>(<tspan font-style="italic">B</tspan><tspan baseline-shift="sub" style="font-size:72%">y</tspan>)</text>
+  <rect x="462" y="222" width="26" height="20" class="e10fieldtenso-inktk"/>
+  <text x="496" y="238" class="e10fieldtenso-t"><tspan font-style="italic">F</tspan><tspan baseline-shift="super" style="font-size:72%">01</tspan>(<tspan font-style="italic">E</tspan><tspan baseline-shift="sub" style="font-size:72%">x</tspan>), <tspan font-style="italic">F</tspan><tspan baseline-shift="super" style="font-size:72%">23</tspan>(<tspan font-style="italic">B</tspan><tspan baseline-shift="sub" style="font-size:72%">x</tspan>):</text>
+  <text x="496" y="260" class="e10fieldtenso-t">변하지 않음</text>
+  <text x="462" y="296" class="e10fieldtenso-s">점선: 반대칭인 아래 삼각형의 짝</text>
+  <text x="462" y="318" class="e10fieldtenso-s">(<tspan font-style="italic">F</tspan><tspan baseline-shift="super" style="font-size:72%">20</tspan> ↔ <tspan font-style="italic">F</tspan><tspan baseline-shift="super" style="font-size:72%">21</tspan>, <tspan font-style="italic">F</tspan><tspan baseline-shift="super" style="font-size:72%">30</tspan> ↔ <tspan font-style="italic">F</tspan><tspan baseline-shift="super" style="font-size:72%">31</tspan>)</text>
+  <text x="268" y="334" text-anchor="middle" class="e10fieldtenso-s">행렬은 본문과 같은 부호: <tspan font-style="italic">μ</tspan> 가 행, <tspan font-style="italic">ν</tspan> 가 열</text>
+</svg>
