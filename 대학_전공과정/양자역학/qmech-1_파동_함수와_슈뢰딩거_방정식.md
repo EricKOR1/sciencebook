@@ -175,7 +175,17 @@ $$
 \int_{-\infty}^{\infty}\lvert\psi(x)\rvert^2dx=\int_{-\infty}^{\infty}\lvert\phi(p)\rvert^2dp
 $$
 
-증명에는 디랙 델타 함수의 적분 표현(수학 도구 8)이 쓰인다. $\int e^{i(p-p')x/\hbar}dx=2\pi\hbar\,\delta(p-p')$ 이므로, 역변환을 두 번 넣으면 $\int\lvert\psi\rvert^2dx=\frac{1}{2\pi\hbar}\iint\phi^*(p')\phi(p)\left[\int e^{i(p-p')x/\hbar}dx\right]dp\,dp'=\int\lvert\phi\rvert^2dp$ 이다.
+증명에는 디랙 델타 함수의 적분 표현(수학 도구 8)이 쓰인다. $\int e^{i(p-p')x/\hbar}dx=2\pi\hbar\,\delta(p-p')$ 이므로, 역변환을 두 번 넣으면
+
+$$
+\begin{aligned}
+\int\lvert\psi\rvert^2dx&=\frac{1}{2\pi\hbar}\iint\phi^*(p')\phi(p)\\
+&\qquad\times\left[\int e^{i(p-p')x/\hbar}dx\right]dp\,dp'\\
+&=\int\lvert\phi\rvert^2dp
+\end{aligned}
+$$
+
+이다.
 
 #### 디딤 예제 3 — 이동과 위상은 서로 바뀐다
 
@@ -241,7 +251,7 @@ $50.0\ \mathrm{kV}$ 로 가속한 전자를 쓴다. 두 가상 광원 사이 거
 
 **풀이**
 (1) $pc=\sqrt{K(K+2m_ec^2)}$ 이므로 $p=\sqrt{2m_eK(1+K/2m_ec^2)}$. $K/2m_ec^2=50.0/1022=0.0489$ 이고
-$p=\sqrt{2(9.109\times10^{-31})(50.0\times10^3)(1.602\times10^{-19})(1.0489)}=1.237\times10^{-22}\ \mathrm{kg\cdot m/s}$, $\lambda=h/p=5.36\times10^{-12}\ \mathrm{m}=5.36\ \mathrm{pm}$.
+$K=50.0\ \mathrm{keV}=8.01\times10^{-15}\ \mathrm{J}$ 을 넣으면 $p=\sqrt{2m_eK\times1.0489}=1.237\times10^{-22}\ \mathrm{kg\cdot m/s}$, $\lambda=h/p=5.36\times10^{-12}\ \mathrm{m}=5.36\ \mathrm{pm}$.
 (2) $\Delta y=\lambda D/d=(5.36\times10^{-12})(1.5)/(1.0\times10^{-6})=8.0\times10^{-6}\ \mathrm{m}=8.0\ \mu\mathrm{m}$. (실제 실험은 이 무늬를 전자 렌즈로 확대해 기록한다.)
 (3) 초당 전자 수 $I/e=1.0\times10^3\ \mathrm{s^{-1}}$. 전체 에너지 $561\ \mathrm{keV}$, $\gamma=1.098$ 에서 $v=c\sqrt{1-1/\gamma^2}=0.413c=1.24\times10^8\ \mathrm{m/s}$. 평균 거리는 $v/(I/e)=1.2\times10^5\ \mathrm{m}$, 약 $120\ \mathrm{km}$ 이다.
 
@@ -1409,7 +1419,7 @@ $\int\lvert\psi\rvert^2=\tfrac23A^2a=1$ 에서 $A^2=3/2a$. $\langle x^2\rangle=2
 
 **정답·해설**
 (1) 고유 성분에 $\hat H\to E$ 이므로 한 걸음에 $g=1-iE\Delta t/\hbar$ 배, $\lvert g\rvert=\sqrt{1+(E\Delta t/\hbar)^2}>1$. 모든 성분이 조금씩 커지므로 정규화가 매 걸음 늘어난다. 정확한 전개 인자 $e^{-iE\Delta t/\hbar}$ 는 크기가 1이다(②의 정규화 보존).
-(2) $E_\text{max}=\tfrac12(\pi/0.1)^2=493$, $E\Delta t=0.493$, $\lvert g\rvert=1.115$. 100걸음 뒤 $1.115^{100}\approx5\times10^4$ 배. 처음에 이 성분이 반올림 오차 정도로만 있어도 몇백~몇천 걸음 뒤에는 묶음 전체를 압도한다.
+(2) $E_\text{max}=\tfrac12(\pi/0.1)^2=493$, $E\Delta t=0.493$, $\lvert g\rvert=1.115$. 100걸음 뒤 $1.115^{100}\approx5\times10^4$ 배. 처음에 이 성분이 반올림 오차 정도로만 있어도 몇백~몇천 걸음 뒤에는 묶음 전체를 압도한다. (2차 도함수를 3점 차분으로 계산했다면 가장 큰 고유값이 $2/\Delta x^2=200$ 이라 $\lvert g\rvert=1.020$, 100걸음 뒤 약 7배로 자람이 느릴 뿐 결론은 같다.)
 (3) ① 크랭크–니컬슨법 $(1+\frac{i\Delta t}{2\hbar}\hat H)\Psi_{n+1}=(1-\frac{i\Delta t}{2\hbar}\hat H)\Psi_n$: 고유 성분의 배수가 $\dfrac{1-iE\Delta t/2\hbar}{1+iE\Delta t/2\hbar}$ 로 크기가 정확히 1이다. ② 분할 연산자법(탐구 활동 A): 위치·운동량 공간에서 각각 크기 1인 위상만 곱한다. 두 방법 모두 $\hat H$ 의 에르미트성을 수치 계산에서도 지키는 '유니터리' 방법이다.
 
 **채점 포인트** ① 증폭 인자 $\lvert1-iE\Delta t/\hbar\rvert>1$ ② 가장 높은 파수 성분이 가장 빨리 자람(수치 값) ③ 크기 1인 전개 인자를 주는 두 방법 ④ 정규화 보존과 에르미트성의 연결
