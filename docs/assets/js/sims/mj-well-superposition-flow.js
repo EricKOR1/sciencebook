@@ -220,7 +220,7 @@ Sims.register('mj-well-superposition-flow', {
       rP.set(pl.toFixed(3));
       rD.set(fmtS(d) + ' /T₁');
       rJ.set(fmtS(jm) + ' /T₁');
-      if (same()) rS.set('한 정상 상태 — 아무것도 변하지 않는다');
+      if (same() || st.w === 0 || st.w === 1) rS.set('한 정상 상태 — 아무것도 변하지 않는다');
       else if ((st.n1 + st.n2) % 2 === 0) rS.set('우짝성 같음 → P_left = 1/2 로 일정');
       else rS.set('우짝성 다름 → 좌우로 오감, 주기 T₁/' + Math.abs(st.n2 * st.n2 - st.n1 * st.n1));
     }

@@ -218,9 +218,9 @@ Sims.register('mj-uniform-charge-frames', {
         ctx.beginPath(); ctx.moveTo(M3.X(0), M3.Y(0)); ctx.lineTo(M3.X(0), M3.Y(b0)); ctx.stroke(); ctx.setLineDash([]);
         graph(T, p, g);
         var Ep2 = Elab(-st.xq, b0);
-        rObs.set('x_q = vt = ' + st.xq.toFixed(2) + 'b');
+        rObs.set('x_q = vt = ' + st.xq.toFixed(2).replace('-', '−') + 'b');
         rPrime.set('E⊥/E₀ = ' + fmt(Ep2[1]) + ', E∥/E₀ = ' + fmt(Ep2[0]));
-        rLab.set('최대 E⊥/E₀ = γ = ' + fmt(g) + ', 반치폭 ≈ ' + fmt(1.533 / g) + 'b (∝ b/γ)');
+        rLab.set('최대 |E⊥|/E₀ = γ = ' + fmt(g) + ', 반치폭 ≈ ' + fmt(1.533 / g) + 'b (∝ b/γ)');
         rFS.set('cB⊥ = βE⊥, 앞쪽 1/γ² = ' + fmt(1 / (g * g)) + ' · 옆쪽 γ = ' + fmt(g));
       }
       // 선속 막대

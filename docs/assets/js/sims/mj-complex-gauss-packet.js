@@ -97,6 +97,7 @@ Sims.register('mj-complex-gauss-packet', {
 
     function sci(v, unit) {
       if (!isFinite(v)) return '–';
+      if (v === 0) return '0 ' + unit;
       var e = Math.floor(Math.log10(Math.abs(v))), m = v / Math.pow(10, e);
       if (m >= 9.95) { m /= 10; e += 1; }
       if (e >= -2 && e <= 3) return (Math.abs(v) < 10 ? v.toPrecision(2) : v.toFixed(0)) + ' ' + unit;
@@ -177,7 +178,7 @@ Sims.register('mj-complex-gauss-packet', {
       ctx.strokeStyle = T.figViolet; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(R, b2.y); ctx.lineTo(R, b2.y + b2.h); ctx.stroke();
       [scale.vlo, (scale.vlo + scale.vhi) / 2, scale.vhi].forEach(function (v, k) {
         var yv = Yv(v); if (k === 0) yv -= 2; if (k === 2) yv += 8;
-        ctx.font = '11px ' + T.fontMono; ctx.fillStyle = T.figViolet; ctx.textAlign = 'left'; ctx.fillText(v.toFixed(1).replace('-', '−'), R + 4, yv + 3);
+        ctx.font = '11px ' + T.fontMono; ctx.fillStyle = T.figViolet; ctx.textAlign = 'left'; ctx.fillText((Math.abs(v) < 0.05 ? 0 : v).toFixed(1).replace('-', '−'), R + 4, yv + 3);
       });
       lab(T, 'j (1/τ)', L + 6, b2.y + 12, T.figTeal);
       lab(T, narrow ? '— v = j/ρ (σ₀/τ)' : '— v = j/ρ (σ₀/τ, |x − ⟨x⟩| ≤ 2σₓ)', L + 62, b2.y + 12, T.figViolet);
@@ -202,7 +203,7 @@ Sims.register('mj-complex-gauss-packet', {
       curve(function (tt) { return sigp() * sigx(tt); }, T.figInk, 1.8);
       [[sigx(t), T.figBlue], [sigp() * sigx(t), T.figInk]].forEach(function (q) { ctx.fillStyle = q[1]; ctx.beginPath(); ctx.arc(Xt(t), Yt(q[0]), 4, 0, 2 * Math.PI); ctx.fill(); });
       frame(T, L, b3.y, pw, b3.h);
-      tick(T, '0', L - 5, Yt(0) + 4); tick(T, '0.5', L - 5, Yt(0.5) + 4); tick(T, String(ymax), L - 5, Yt(ymax) + 8);
+      tick(T, '0', L - 5, Yt(0) + 4); if (Yt(0) - Yt(0.5) >= 12) tick(T, '0.5', L - 5, Yt(0.5) + 4); tick(T, String(ymax), L - 5, Yt(ymax) + 8);
       ctx.font = '11px ' + T.fontMono; ctx.fillStyle = T.figMuted; ctx.textAlign = 'center';
       for (var k = 0; k <= Math.floor(tm + 1e-9); k++) ctx.fillText(String(k), Xt(k), b3.y + b3.h + 13);
       lab(T, 't/τ', R, b3.y + b3.h + 26, T.figInk, 'right', 'italic 12px ' + T.fontBody);

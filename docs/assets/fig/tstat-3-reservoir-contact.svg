@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-labelledby="t-tstat-3-reservoir-contact d-tstat-3-reservoir-contact">
+  <title id="t-tstat-3-reservoir-contact">그림 열·통계물리학 3-1 열원과 접촉한 계</title>
+  <desc id="d-tstat-3-reservoir-contact">단열 벽으로 둘러싸인 전체(총에너지 U₀ 일정) 안에서 작은 계 S 가 큰 열원 R 과 열만 주고받는다. S 가 에너지 E(s) 인 특정한 상태 s 에 있으면 열원은 에너지 U₀ − E(s) 를 가지며, 그런 열원의 미시 상태 수는 Ω_R(U₀ − E(s)) 이다. 그래서 S 가 상태 s 에 있을 확률은 Ω_R(U₀ − E(s)) 에 비례한다.</desc>
+  <style>
+    .t3rc-sink{fill:none;stroke:var(--fig-ink)}
+    .t3rc-fink{fill:var(--fig-ink);stroke:none}
+    .t3rc-tink{fill:var(--fig-ink)}
+    .t3rc-smuted{fill:none;stroke:var(--fig-muted)}
+    .t3rc-fmuted{fill:var(--fig-muted);stroke:none}
+    .t3rc-tmuted{fill:var(--fig-muted)}
+    .t3rc-sline{fill:none;stroke:var(--fig-line)}
+    .t3rc-fline{fill:var(--fig-line);stroke:none}
+    .t3rc-tline{fill:var(--fig-line)}
+    .t3rc-sblue{fill:none;stroke:var(--fig-blue)}
+    .t3rc-fblue{fill:var(--fig-blue);stroke:none}
+    .t3rc-tblue{fill:var(--fig-blue)}
+    .t3rc-sred{fill:none;stroke:var(--fig-red)}
+    .t3rc-fred{fill:var(--fig-red);stroke:none}
+    .t3rc-tred{fill:var(--fig-red)}
+    .t3rc-sgreen{fill:none;stroke:var(--fig-green)}
+    .t3rc-fgreen{fill:var(--fig-green);stroke:none}
+    .t3rc-tgreen{fill:var(--fig-green)}
+    .t3rc-samber{fill:none;stroke:var(--fig-amber)}
+    .t3rc-famber{fill:var(--fig-amber);stroke:none}
+    .t3rc-tamber{fill:var(--fig-amber)}
+    .t3rc-sviolet{fill:none;stroke:var(--fig-violet)}
+    .t3rc-fviolet{fill:var(--fig-violet);stroke:none}
+    .t3rc-tviolet{fill:var(--fig-violet)}
+    .t3rc-steal{fill:none;stroke:var(--fig-teal)}
+    .t3rc-fteal{fill:var(--fig-teal);stroke:none}
+    .t3rc-tteal{fill:var(--fig-teal)}
+    .t3rc-saccent{fill:none;stroke:var(--fig-accent)}
+    .t3rc-faccent{fill:var(--fig-accent);stroke:none}
+    .t3rc-taccent{fill:var(--fig-accent)}
+    .t3rc-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .t3rc-fsred{fill:var(--fig-soft-red);stroke:none}
+    .t3rc-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .t3rc-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .t3rc-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .t3rc-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .t3rc-fpaper{fill:var(--fig-paper)}
+    .t3rc-fpanel{fill:var(--fig-panel)}
+    .t3rc-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .t3rc-it{font-style:italic}
+    .t3rc-b{font-weight:600}
+  </style>
+  <rect x="24.0" y="52.0" width="446.0" height="252.0" rx="6" class="t3rc-fsblue" style="stroke:var(--fig-ink);stroke-width:5"/>
+  <text x="247.0" y="36.0" class="t3rc-tink t3rc-b" style="font-size:16px" text-anchor="middle">단열 벽: 총에너지 <tspan class="t3rc-it">U</tspan><tspan dy="4" style="font-size:12px">0</tspan><tspan dy="-4">​</tspan> 일정</text>
+  <text x="44.0" y="84.0" class="t3rc-tblue t3rc-b" style="font-size:16px" text-anchor="start">열원 R</text>
+  <text x="44.0" y="106.0" class="t3rc-tink" style="font-size:15px" text-anchor="start">에너지 <tspan class="t3rc-it">U</tspan><tspan dy="4" style="font-size:11px">0</tspan><tspan dy="-4">​</tspan> − <tspan class="t3rc-it">E</tspan>(<tspan class="t3rc-it">s</tspan>)</text>
+  <text x="44.0" y="282.0" class="t3rc-tink" style="font-size:15px" text-anchor="start">겹침수 <tspan class="t3rc-it">Ω</tspan><tspan dy="4" style="font-size:11px">R</tspan><tspan dy="-4">​</tspan>(<tspan class="t3rc-it">U</tspan><tspan dy="4" style="font-size:11px">0</tspan><tspan dy="-4">​</tspan> − <tspan class="t3rc-it">E</tspan>(<tspan class="t3rc-it">s</tspan>))</text>
+  <rect x="150.0" y="140.0" width="190.0" height="104.0" rx="4" class="t3rc-fsamber" style="stroke:var(--fig-amber);stroke-width:2.2"/>
+  <text x="245.0" y="172.0" class="t3rc-tamber t3rc-b" style="font-size:16px" text-anchor="middle">계 S</text>
+  <text x="245.0" y="198.0" class="t3rc-tink" style="font-size:15px" text-anchor="middle">상태 <tspan class="t3rc-it">s</tspan></text>
+  <text x="245.0" y="222.0" class="t3rc-tink" style="font-size:15px" text-anchor="middle">에너지 <tspan class="t3rc-it">E</tspan>(<tspan class="t3rc-it">s</tspan>)</text>
+  <polyline points="304.0,197.5 305.5,197.8 307.0,198.0 308.5,198.0 310.0,197.8 311.5,197.4 312.9,196.8 314.4,196.1 315.9,195.3 317.4,194.4 318.9,193.4 320.4,192.4 321.9,191.4 323.4,190.4 324.9,189.4 326.4,188.5 327.9,187.7 329.4,187.0 330.8,186.5 332.3,186.2 333.8,186.0 335.3,186.0 336.8,186.2 338.3,186.6 339.8,187.1 341.3,187.8 342.8,188.6 344.3,189.5 345.8,190.5 347.3,191.5 348.7,192.5 350.2,193.5 351.7,194.5 353.2,195.4 354.7,196.2 356.2,196.9 357.7,197.4 359.2,197.8 360.7,198.0 362.2,198.0 363.7,197.8 365.2,197.5 366.6,197.0 368.1,196.3 369.6,195.5 371.1,194.6 372.6,193.6 374.1,192.6 375.6,191.6 377.1,190.6 378.6,189.6 380.1,188.7 381.6,187.9 383.1,187.2 384.5,186.6 386.0,186.2 387.5,186.0 389.0,186.0 390.5,186.2 392.0,186.5" class="t3rc-sred" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <line x1="390.5" y1="186.2" x2="394.0" y2="187.9" class="t3rc-sred" style="stroke-width:2.2"/>
+  <polygon points="402.0,192.0 390.8,191.9 395.3,183.0" class="t3rc-fred"/>
+  <line x1="305.5" y1="197.8" x2="302.0" y2="196.1" class="t3rc-sred" style="stroke-width:2.2"/>
+  <polygon points="294.0,192.0 305.2,192.1 300.7,201.0" class="t3rc-fred"/>
+  <text x="376.0" y="176.0" class="t3rc-tred t3rc-b t3rc-halo" style="font-size:16px" text-anchor="middle">열</text>
+  <rect x="494.0" y="116.0" width="210.0" height="128.0" rx="8" class="t3rc-fpanel" style="stroke:var(--fig-violet);stroke-width:1.8"/>
+  <text x="599.0" y="150.0" class="t3rc-tink" style="font-size:15px" text-anchor="middle">S가 상태 <tspan class="t3rc-it">s</tspan>에</text>
+  <text x="599.0" y="172.0" class="t3rc-tink" style="font-size:15px" text-anchor="middle">있을 확률</text>
+  <text x="599.0" y="208.0" class="t3rc-tviolet t3rc-b" style="font-size:16px" text-anchor="middle">∝ <tspan class="t3rc-it">Ω</tspan><tspan dy="4" style="font-size:12px">R</tspan><tspan dy="-4">​</tspan>(<tspan class="t3rc-it">U</tspan><tspan dy="4" style="font-size:12px">0</tspan><tspan dy="-4">​</tspan> − <tspan class="t3rc-it">E</tspan>(<tspan class="t3rc-it">s</tspan>))</text>
+  <line x1="470.0" y1="180.0" x2="484.0" y2="180.0" class="t3rc-sviolet" style="stroke-width:1.8"/>
+  <polygon points="492.0,180.0 483.0,184.2 483.0,175.8" class="t3rc-fviolet"/>
+</svg>
