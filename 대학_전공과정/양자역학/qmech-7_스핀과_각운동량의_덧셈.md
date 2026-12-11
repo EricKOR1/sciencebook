@@ -1054,3 +1054,246 @@ for m in sorted(set(M), reverse=True):
 ## ✅ 개념 확인 문제
 
 ### 기본
+
+**1.** (1) $\hat S_y$ 의 고유값과 정규화된 고유 스피너를 구하시오. (2) 행렬을 직접 곱해 $[\hat S_x,\hat S_y]=i\hbar\hat S_z$ 와 $\hat S_x^2=\tfrac{\hbar^2}{4}\hat 1$ 을 확인하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $\pm\hbar/2$, $\chi_\pm^{(y)}=\tfrac{1}{\sqrt2}(1,\ \pm i)$ (2) 아래
+
+(1) $\sigma_y$ 는 대각합 0, 행렬식 $-1$ 이므로 고유값 $\pm1$. $+1$: $-ib=a$ 에서 $b=ia$. (2) $\sigma_x\sigma_y=\begin{pmatrix}i&0\\0&-i\end{pmatrix}=i\sigma_z$, $\sigma_y\sigma_x=-i\sigma_z$ 이므로 $[\sigma_x,\sigma_y]=2i\sigma_z$, 여기에 $(\hbar/2)^2$ 을 곱하면 $i\hbar\hat S_z$. $\sigma_x^2=\hat 1$ 이므로 $\hat S_x^2=\tfrac{\hbar^2}{4}\hat 1$: $\hat S_x$ 를 재면 늘 $\pm\hbar/2$ 이므로 그 제곱은 확실히 $\hbar^2/4$ 이다.
+
+</details>
+
+**2.** 전자의 스핀 상태가 $\chi=A\begin{pmatrix}3i\\4\end{pmatrix}$ 이다. (1) $A$ (양의 실수), (2) $\hat S_z$ 측정의 확률과 $\langle\hat S_z\rangle$, (3) $\langle\hat S_x\rangle$, $\langle\hat S_y\rangle$ 를 구하고, $\lvert\langle\hat{\mathbf S}\rangle\rvert=\hbar/2$ 임을 확인하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $A=\tfrac15$ (2) 위 $\tfrac{9}{25}$, 아래 $\tfrac{16}{25}$, $\langle\hat S_z\rangle=-\tfrac{7}{50}\hbar$ (3) $\langle\hat S_x\rangle=0$, $\langle\hat S_y\rangle=-\tfrac{12}{25}\hbar$
+
+(1) $\lvert A\rvert^2(9+16)=1$. (2) $\tfrac\hbar2(\tfrac{9}{25}-\tfrac{16}{25})$. (3) $\chi=(a,b)$ 에서 $\langle\sigma_x\rangle=2\,\mathrm{Re}(a^*b)$, $\langle\sigma_y\rangle=2\,\mathrm{Im}(a^*b)$ 이다. $a^*b=(-3i)(4)/25=-12i/25$ 이므로 $\langle\sigma_x\rangle=0$, $\langle\sigma_y\rangle=-24/25$. 크기: $\tfrac\hbar2\sqrt{(24/25)^2+(7/25)^2}=\tfrac\hbar2$. 이 상태는 $yz$ 평면에서 $-y$ 쪽으로 기운 방향의 '위'이다(③).
+
+</details>
+
+**3.** $\lvert\uparrow\rangle$ 원자를 $xz$ 평면에서 $z$ 축과 $120°$ 를 이루는 분석기에 넣어 $+$ 통로만 남기고, 다시 $z$ 분석기에 넣는다. 처음 원자 수에 대해 $z$ 위와 $z$ 아래로 나오는 비율을 구하시오.
+
+<!-- 그림 요청: 문제 3의 장치 배치. 왼쪽에서 화살표 "|↑⟩" 가 들어와 상자 "n̂ (z 축과 120°, xz 평면)" 에 들어가고, 이 상자의 − 출구는 검은 막대로 막혀 있으며 + 출구만 다음 상자 "Z" 로 이어진다. Z 상자의 두 출구에 물음표를 단 계수기 두 개. 상자 위에 작은 좌표 그림으로 z 축과 n̂ 이 120° 를 이루는 모습. 확률 값은 적지 않는다. -->
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** $z$ 위 $\tfrac{1}{16}$, $z$ 아래 $\tfrac{3}{16}$
+
+첫 분석기: $\cos^260°=\tfrac14$. $+n$ 상태와 $z$ 축 사이 각도 $120°$ 이므로 $z$ 위 $\cos^260°=\tfrac14$, 아래 $\sin^260°=\tfrac34$. 곱하면 위 $\tfrac{1}{16}$, 아래 $\tfrac{3}{16}$. 나머지 $\tfrac34$ 는 첫 분석기에서 버려졌다.
+
+</details>
+
+**4.** $7.0\ \mathrm{T}$ 자석에서 (1) 양성자의 공명 진동수, (2) 자유 전자의 공명 진동수를 구하고 (3) 두 값의 비를 자기 회전 비율로 설명하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $298\ \mathrm{MHz}$ (2) $196\ \mathrm{GHz}$ (3) $\lvert\gamma_e/\gamma_p\rvert=658$
+
+(1) $2.675\times10^8\times7.0/2\pi=2.98\times10^8\ \mathrm{Hz}$. (2) $g_e\mu_BB/h=2.0023\times9.274\times10^{-24}\times7.0/6.626\times10^{-34}=1.96\times10^{11}\ \mathrm{Hz}$. (3) 진동수는 $\lvert\gamma\rvert B/2\pi$ 이므로 비는 $\lvert\gamma_e\rvert/\gamma_p$ 이다. 전자의 자기 모멘트가 크기 때문이다(질량이 양성자의 1/1836 이지만 $g_p/g_e$ 가 약 2.8 이라 1836 보다 작다). 그래서 같은 장에서 NMR은 라디오파, ESR은 마이크로파~테라헤르츠파를 쓴다.
+
+</details>
+
+**5.** $j_1=2$ 와 $j_2=\tfrac32$ 를 더할 때 가능한 $j$ 를 모두 쓰고 상태 수가 맞는지 확인하시오. $m=\tfrac32$ 인 곱 상태는 몇 개인가?
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** $j=\tfrac72,\tfrac52,\tfrac32,\tfrac12$; $8+6+4+2=20=5\times4$; $m=\tfrac32$ 곱 상태 3개
+
+$m=\tfrac32$ 인 $(m_1,m_2)$ 는 $(2,-\tfrac12)$, $(1,\tfrac12)$, $(0,\tfrac32)$ 의 3개이다. $j\ge\tfrac32$ 인 세 결합 상태($j=\tfrac72,\tfrac52,\tfrac32$)가 이 3차원 공간을 나누어 가진다(⑧의 상태 세기).
+
+</details>
+
+### 응용
+
+**6.** Q 띠 ESR 분광기는 $34\ \mathrm{GHz}$ 의 마이크로파를 쓴다. (1) 자유 전자가 공명하는 자기장 $B_0$, (2) 회전 장의 세기 $B_1=0.040\ \mathrm{mT}$ 일 때 $\pi/2$ 펄스의 길이, (3) 진동수를 $\Delta=\Omega$ 만큼 어긋나게 했을 때 뒤집힐 확률의 최댓값과 그 값에 처음 이르는 시간을 구하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $1.21\ \mathrm{T}$ (2) $223\ \mathrm{ns}$ (3) $\tfrac12$, $315\ \mathrm{ns}$
+
+(1) $B_0=hf/g_e\mu_B=6.626\times10^{-34}\times34\times10^9/(2.0023\times9.274\times10^{-24})=1.213\ \mathrm{T}$.
+(2) $\Omega=\lvert\gamma_e\rvert B_1=1.761\times10^{11}\times4.0\times10^{-5}=7.04\times10^6\ \mathrm{rad/s}$, $t=\pi/2\Omega=223\ \mathrm{ns}$.
+(3) $P_\text{max}=\Omega^2/2\Omega^2=\tfrac12$. $W=\sqrt2\Omega$ 이므로 $\sin^2(Wt/2)=1$ 에서 $t=\pi/\sqrt2\Omega=315\ \mathrm{ns}$.
+
+</details>
+
+**7.** 단일항 $\lvert0,0\rangle=(\lvert\uparrow\downarrow\rangle-\lvert\downarrow\uparrow\rangle)/\sqrt2$ 를 $x$ 방향의 위·아래 상태 $\lvert\pm\rangle=(\lvert\uparrow\rangle\pm\lvert\downarrow\rangle)/\sqrt2$ 로 다시 쓰시오. 두 입자의 $\hat S_x$ 를 각각 잴 때 같은 값이 나올 확률은?
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** $\lvert0,0\rangle=(\lvert{+}{-}\rangle-\lvert{-}{+}\rangle)/\sqrt2$ (전체 부호까지 같다), 같은 값이 나올 확률 0
+
+$\lvert\uparrow\rangle=(\lvert+\rangle+\lvert-\rangle)/\sqrt2$, $\lvert\downarrow\rangle=(\lvert+\rangle-\lvert-\rangle)/\sqrt2$ 를 넣으면 $\lvert\uparrow\downarrow\rangle-\lvert\downarrow\uparrow\rangle=\tfrac12[(\lvert+\rangle+\lvert-\rangle)(\lvert+\rangle-\lvert-\rangle)-(\lvert+\rangle-\lvert-\rangle)(\lvert+\rangle+\lvert-\rangle)]=\lvert{-}{+}\rangle\cdot(-1)+\lvert{+}{-}\rangle$ 이다($\lvert{+}{+}\rangle$, $\lvert{-}{-}\rangle$ 항은 지워진다). 따라서 $x$ 로 재도 결과는 언제나 반대이다. 단일항이 회전에 대해 변하지 않는 $s=0$ 상태이기 때문이다.
+
+</details>
+
+**8.** 스핀 1/2 입자 셋의 전체 스핀 $s$ 로 가능한 값과 각각이 몇 번 나오는지 구하고, 상태 수를 확인하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** $s=\tfrac32$ 한 번, $s=\tfrac12$ 두 번; $4+2+2=8=2^3$
+
+먼저 두 개를 더하면 $1\oplus0$. 여기에 셋째를 더하면 $1\otimes\tfrac12=\tfrac32\oplus\tfrac12$, $0\otimes\tfrac12=\tfrac12$. 두 개의 $s=\tfrac12$ 는 처음 두 스핀이 삼중항이냐 단일항이냐로 구별된다. 같은 $s$ 가 여러 번 나오면 $s$, $m$ 만으로는 상태가 정해지지 않고 '중간 단계의 양자수'가 더 필요하다.
+
+</details>
+
+**9.** 이웃한 두 양자점의 전자 스핀이 $\hat H=\dfrac{A}{\hbar^2}\hat{\mathbf S}_1\cdot\hat{\mathbf S}_2$ 로 결합한다($A=1.0\ \mu\mathrm{eV}$, 자기장은 무시). $t=0$ 에 $\lvert\uparrow\downarrow\rangle$ 이면 (1) 시간 $t$ 에 $\lvert\downarrow\uparrow\rangle$ 에 있을 확률, (2) 두 스핀이 처음으로 완전히 맞바뀌는 시간을 구하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $\sin^2(At/2\hbar)$ (2) $t=\pi\hbar/A=2.1\ \mathrm{ns}$
+
+(1) $\lvert\uparrow\downarrow\rangle=(\lvert1,0\rangle+\lvert0,0\rangle)/\sqrt2$ 이고 두 상태의 에너지는 $A/4$, $-3A/4$ 이다. 시간 $t$ 뒤 $\tfrac{1}{\sqrt2}(e^{-iAt/4\hbar}\lvert1,0\rangle+e^{3iAt/4\hbar}\lvert0,0\rangle)$ 에서 $\lvert\downarrow\uparrow\rangle$ 의 진폭은 $\tfrac12(e^{-iAt/4\hbar}-e^{3iAt/4\hbar})$, 제곱은 $\tfrac12(1-\cos(At/\hbar))=\sin^2(At/2\hbar)$.
+(2) $At/2\hbar=\pi/2$: $t=\pi\times1.055\times10^{-34}/(1.0\times10^{-6}\times1.602\times10^{-19})=2.1\times10^{-9}\ \mathrm{s}$. 결합을 이 시간만큼만 켜면 두 큐비트의 상태를 맞바꾸는 '스왑 게이트'가 된다. 절반의 시간이면 두 스핀을 얽는 게이트가 된다.
+
+</details>
+
+### 융합·서술형
+
+**10.** 자유 전자의 빔으로 슈테른–게를라흐 실험을 하면 스핀에 의한 갈라짐을 볼 수 없는 까닭을 정량적으로 설명하시오. 속력 $1.0\times10^5\ \mathrm{m/s}$ 의 전자가 $B\approx1\ \mathrm{T}$, $G=100\ \mathrm{T/m}$ 인 장치를 지난다고 보고 두 힘의 크기를 비교하고, 로런츠 힘이 빔 전체를 똑같이 휘게 할 뿐이라면 왜 문제가 되는지(장의 불균일과 $\nabla\cdot\mathbf B=0$)를 쓰시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** 스핀 힘 $\mu_BG\approx9\times10^{-22}\ \mathrm{N}$, 로런츠 힘 $evB\approx1.6\times10^{-14}\ \mathrm{N}$ 로 약 $10^7$ 배 차이. 로런츠 힘의 자리 의존성이 스핀 갈라짐보다 큰 빔 번짐을 만든다.
+
+로런츠 힘이 모든 전자에 똑같다면 빔 전체가 휘기만 하고 갈라짐은 남는다. 그러나 장에 기울기 $G$ 가 있으면 $\nabla\cdot\mathbf B=0$ 때문에 가로 방향에도 같은 크기의 기울기가 있고, 빔 폭 $\delta x$ 안에서 $B$ 가 $G\,\delta x$ 만큼 달라진다. 로런츠 힘의 차이 $evG\,\delta x$ 가 스핀 힘 $\mu_BG$ 보다 작으려면 $\delta x<\mu_B/ev=\hbar/2m_ev$ 이어야 하는데, 이것은 전자의 드브로이 파장 정도(여기서 약 $0.6\ \mathrm{nm}$)이다. 그렇게 좁은 빔은 회절로 그만큼 퍼지므로 갈라짐이 번짐에 묻힌다(보어와 파울리가 제시한 논증의 요지).
+
+**채점 포인트** ① 두 힘의 크기 비교(수치) ② 로런츠 힘 자체가 아니라 그 자리 의존성이 문제임 ③ $\nabla\cdot\mathbf B=0$ 으로 가로 기울기가 생김 ④ 필요한 빔 폭이 드브로이 파장 정도라는 불확정성 결론
+
+</details>
+
+**11.** MRI는 $z$ 방향 기울기 $G=10\ \mathrm{mT/m}$ 를 걸어 공명 진동수가 자리마다 다르게 한 뒤, 진동수를 고른 펄스로 한 단면만 들뜨게 한다. 예제 7의 펄스($B_1=5.0\ \mu\mathrm{T}$)를 쓸 때, 뒤집힐 확률의 최댓값이 $\tfrac12$ 이상인 단면의 두께를 구하고, 단면을 얇게 하는 두 가지 방법을 쓰시오.
+
+<!-- 그림 요청: 문제 11의 단면 선택 개념도. 왼쪽: 사람 몸통을 옆에서 본 윤곽과 z 축(머리 → 발), 그 옆에 B_z(z) = B₀ + Gz 가 z 에 대해 기울어진 직선 그래프. 오른쪽: 공명 진동수 축에 펄스가 덮는 진동수 띠(가운데 ω, 폭은 문자 "2Ω" 로만 표시)를 그리고, 그 띠가 몸통에서 얇은 판 하나에 대응하는 모습을 점선으로 연결. 두께 값은 적지 않는다. -->
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** $1.0\ \mathrm{mm}$; $G$ 를 키우거나 $B_1$ 을 줄이고 펄스를 길게 한다
+
+$P_\text{max}\ge\tfrac12$ 은 $\lvert\Delta\rvert\le\Omega$ 이다. 자리 $z$ 의 어긋남은 $\lvert\Delta\rvert=\gamma_pG\lvert z-z_0\rvert$ 이므로 두께는 $2\Omega/\gamma_pG=2B_1/G=2\times5.0\times10^{-6}/0.010=1.0\times10^{-3}\ \mathrm{m}$. 진동수로 보면 $1\ \mathrm{mm}$ 당 $42.58\ \mathrm{MHz/T}\times0.010\ \mathrm{T/m}\times10^{-3}\ \mathrm{m}=426\ \mathrm{Hz}$ 이고 펄스의 띠 폭 $2\Omega/2\pi=426\ \mathrm{Hz}$ 와 같다. 두께 $2B_1/G$ 에서 기울기를 키우거나 $B_1$ 을 줄이면 얇아지는데, $B_1$ 을 줄이면 같은 펄스 각을 위해 펄스가 길어진다.
+
+**채점 포인트** ① 반치폭 조건 $\lvert\Delta\rvert\le\Omega$ ② 진동수 차를 위치로 바꾸기 ③ $2B_1/G=1.0\ \mathrm{mm}$ ④ 두 방법과 그 대가(펄스 시간)
+
+</details>
+
+**12.** "전자는 작은 공이 자전하는 것"이라는 그림을 정량적으로 검토하시오. 전자를 고전 전자 반지름 $r_e=2.82\ \mathrm{fm}$ 의 균일한 공으로 보고 각운동량 $\hbar/2$ 를 갖게 하려면 적도의 속력이 얼마여야 하는가? 이 그림이 설명하지 못하는 다른 사실도 하나 쓰시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** 약 $5\times10^{10}\ \mathrm{m/s}$ (빛의 약 170배)
+
+균일한 공의 관성 모멘트 $\tfrac25m_er_e^2$ 에서 $\tfrac25m_er_e^2\omega=\hbar/2$, 적도 속력 $v=\omega r_e=\dfrac{5\hbar}{4m_er_e}=\dfrac{5\times1.055\times10^{-34}}{4\times9.109\times10^{-31}\times2.82\times10^{-15}}=5.1\times10^{10}\ \mathrm{m/s}$. 빛보다 훨씬 빠르므로 불가능하다. 또 도는 전하 분포는 질량과 전하의 분포가 같으면 언제나 $g=1$ (전자기학 4)을 주므로 $g_e\approx2$ 를 설명하지 못한다. 반정수 각운동량이 $2\pi$ 회전에 부호를 바꾼다는 것(③)도 공간 속의 회전 운동으로는 설명할 수 없다.
+
+**채점 포인트** ① 관성 모멘트로 속력 계산 ② 광속과 비교 ③ $g$ 인자 또는 반정수·$4\pi$ 주기 중 하나로 반박
+
+</details>
+
+### 실력 다지기
+
+**13.** 반도체 양자점의 전자 스핀에 공명 마이크로파 펄스를 길이 $t$ 만큼 건 뒤 스핀이 뒤집힌 확률을 쟀다(모의 자료).
+
+| $t$ (ns) | 0 | 40 | 80 | 120 | 160 | 200 | 240 | 280 | 320 | 360 | 400 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| $P$ | 0.02 | 0.08 | 0.36 | 0.64 | 0.86 | 0.94 | 0.82 | 0.63 | 0.37 | 0.22 | 0.12 |
+
+(1) $\pi$ 펄스와 $\pi/2$ 펄스의 길이, 라비 진동수 $\Omega/2\pi$ 를 어림하시오. (2) 이 전자의 $g$ 를 2.0 으로 보고 회전 장의 세기 $B_1$ 을 구하시오. (3) 최댓값이 1에 못 미치고 $t=400\ \mathrm{ns}$ 의 최솟값이 0까지 내려가지 않는 까닭을 쓰시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $t_\pi\approx200\ \mathrm{ns}$, $t_{\pi/2}\approx100\ \mathrm{ns}$, $\Omega/2\pi\approx2.5\ \mathrm{MHz}$ (2) 약 $0.09\ \mathrm{mT}$ (3) 결어긋남(라비 진동의 감쇠)
+
+(1) 첫 최대가 $200\ \mathrm{ns}$ 근처이고 $P$ 가 $0.5$ 를 지나는 시간이 약 $100\ \mathrm{ns}$ 이다. $\Omega t_\pi=\pi$ 에서 $\Omega=\pi/200\ \mathrm{ns}=1.57\times10^7\ \mathrm{rad/s}$, $\Omega/2\pi=2.5\ \mathrm{MHz}$.
+(2) $B_1=\Omega/\lvert\gamma\rvert$, $\lvert\gamma\rvert\approx g\mu_B/\hbar=1.76\times10^{11}\ \mathrm{rad\,s^{-1}T^{-1}}$ 이므로 $B_1\approx8.9\times10^{-5}\ \mathrm{T}$.
+(3) 라비 공식은 진폭이 줄지 않지만, 실제로는 주위 핵스핀이 만드는 요동하는 장 때문에 공명 진동수가 측정마다 조금씩 달라지고(어긋남이 섞임) 에너지 이완도 있어 진동이 $\tfrac12$ 쪽으로 감쇠한다. 감쇠 시간이 펄스 하나의 길이보다 훨씬 길어야 쓸 만한 큐비트이다.
+
+</details>
+
+**14.** 스핀 1인 입자 빔(예: $m=+1$ 로 고른 상태)을 $z$ 축과 각 $\beta$ 를 이루는 분석기(세 갈래로 가른다)에 넣는다. 「각운동량」의 회전 행렬 $d^1(\beta)$ 의 첫째 열 $\big(\tfrac{1+\cos\beta}{2},\ \tfrac{\sin\beta}{\sqrt2},\ \tfrac{1-\cos\beta}{2}\big)$ 을 써서 $\beta=60°$ 와 $90°$ 에서 세 통로의 확률을 구하고, 같은 각도의 스핀 1/2 결과와 비교하시오.
+
+<!-- 그림 요청: 문제 14의 장치. "m = +1 (z)" 빔이 왼쪽에서 들어가 z 축과 β 만큼 기운 분석기 상자로 들어가고, 상자에서 세 출구(m′ = +1, 0, −1)가 부채꼴로 나와 계수기 세 개에 닿는다. 상자 위에 z 축과 분석기 축 n̂ 사이의 각 β 를 표시. 확률은 적지 않는다. -->
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** $\beta=60°$: $\tfrac{9}{16},\tfrac38,\tfrac{1}{16}$; $\beta=90°$: $\tfrac14,\tfrac12,\tfrac14$. 스핀 1/2 은 $\tfrac34,\tfrac14$ 와 $\tfrac12,\tfrac12$.
+
+확률은 성분의 제곱이다. $60°$: $(0.75)^2$, $(0.866/1.414)^2=0.375$, $(0.25)^2$. $90°$: $\tfrac14,\tfrac12,\tfrac14$. 합은 늘 1이다. 스핀 1의 $m=+1$ 확률 $\big(\tfrac{1+\cos\beta}{2}\big)^2=\cos^4(\beta/2)$ 는 스핀 1/2 의 위 확률 $\cos^2(\beta/2)$ 의 제곱이다. 스핀 1의 $\lvert1,1\rangle$ 이 두 스핀 1/2 의 $\lvert\uparrow\uparrow\rangle$ 과 같은 방식으로 돌기 때문이다(⑦: $\lvert1,1\rangle=\lvert\uparrow\uparrow\rangle$).
+
+</details>
+
+**15.** 전자의 $p$ 상태에서 각도 분포를 비교하자. 스핀은 재지 않고 전자의 방향만 본다고 하면 각도 확률 밀도는 두 스핀 성분의 $\lvert Y\rvert^2$ 을 클렙슈–고르단 계수의 제곱으로 가중해 더한 것이다. (1) $\lvert j=\tfrac12,m_j=\tfrac12\rangle$ 과 (2) $\lvert\tfrac32,\tfrac12\rangle$ 의 각도 분포를 $\lvert Y_1^0\rvert^2=\tfrac{3}{4\pi}\cos^2\theta$, $\lvert Y_1^{\pm1}\rvert^2=\tfrac{3}{8\pi}\sin^2\theta$ 로 구하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $\dfrac{1}{4\pi}$ (등방) (2) $\dfrac{1+3\cos^2\theta}{8\pi}$
+
+예제 10에서 $\lvert\tfrac12,\tfrac12\rangle=\sqrt{\tfrac23}\lvert1\rangle\lvert\downarrow\rangle-\sqrt{\tfrac13}\lvert0\rangle\lvert\uparrow\rangle$ 이므로 분포는 $\tfrac23\cdot\tfrac{3}{8\pi}\sin^2\theta+\tfrac13\cdot\tfrac{3}{4\pi}\cos^2\theta=\tfrac{1}{4\pi}$. $\lvert\tfrac32,\tfrac12\rangle$ 은 계수 제곱이 $\tfrac23$ ($m_l=0$), $\tfrac13$ ($m_l=1$)이므로 $\tfrac{1}{2\pi}\cos^2\theta+\tfrac{1}{8\pi}\sin^2\theta$. 두 스핀 성분은 직교하므로 간섭 항이 없다. $p_{1/2}$ 전자는 $p$ 오비탈인데도 구 대칭으로 퍼져 있다. $j=\tfrac12$ 상태에는 특정 방향을 가리킬 '사극자' 성질이 없기 때문이다.
+
+</details>
+
+**16.** 라비 공식에서 어긋남 $\Delta$ 를 아는 두 펄스로 다음을 하였다: (가) 공명 $\pi/2$ 펄스를 걸고, (나) 시간 $\tau$ 동안 기다린 뒤, (다) 같은 $\pi/2$ 펄스를 다시 건다(**램지 방법**). 펄스가 아주 짧아 펄스 동안의 어긋남은 무시할 수 있고, 회전 틀에서 기다리는 동안의 해밀토니안은 $\tfrac\hbar2\Delta\sigma_z$, 펄스는 $e^{i\pi\sigma_x/4}$ 이다. (1) 마지막에 스핀이 뒤집혀 있을 확률을 $\Delta\tau$ 로 구하시오. (2) 세슘 원자시계에서 $\tau=10\ \mathrm{ms}$ 일 때 가운데 무늬의 반치폭(Hz)과, $9\,192\,631\,770\ \mathrm{Hz}$ 에 대한 비를 구하시오.
+
+<!-- 그림 요청: 문제 16의 램지 펄스열. 가로축 시간. 폭이 좁은 직사각형 펄스 두 개("π/2") 사이에 길이 τ 의 빈 구간("자유 세차")을 두고, 각 구간 아래에 블로흐 구 작은 그림 세 개: (1) 북극 → 적도의 −y′ 방향으로 눕는 화살표, (2) 적도에서 각 Δτ 만큼 도는 화살표(각은 문자로만), (3) 두 번째 펄스 뒤의 화살표(위치는 '?'). 결과 확률은 적지 않는다. -->
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $P=\cos^2(\Delta\tau/2)$ (2) 반치폭 $50\ \mathrm{Hz}$, 비 $5.4\times10^{-9}$
+
+(1) $R=e^{i\pi\sigma_x/4}=(\hat 1+i\sigma_x)/\sqrt2$, $F=\mathrm{diag}(e^{-i\Delta\tau/2},e^{i\Delta\tau/2})$. $R\lvert\uparrow\rangle=(1,\ i)/\sqrt2$, $F$ 를 걸면 $(e^{-i\Delta\tau/2},\ ie^{i\Delta\tau/2})/\sqrt2$. 다시 $R$ 을 걸면 아래 성분은 $\tfrac12(ie^{-i\Delta\tau/2}+ie^{i\Delta\tau/2})=i\cos(\Delta\tau/2)$, 확률 $\cos^2(\Delta\tau/2)$. $\Delta=0$ 이면 두 $\pi/2$ 가 합쳐 $\pi$ 펄스가 되어 1이다.
+(2) $\cos^2(\Delta\tau/2)=\tfrac12$ 은 $\Delta\tau=\pm\pi/2$, 반치폭 $\Delta=\pi/\tau$, 진동수로 $1/2\tau=50\ \mathrm{Hz}$. 비 $50/9.19\times10^9=5.4\times10^{-9}$. 한 번의 긴 펄스(길이 $\tau$)보다 무늬가 좁고, 기다리는 동안에는 장을 걸지 않으므로 장에 의한 이동도 없다.
+
+**채점 포인트** ① 세 연산자의 순서 곱 ② $\cos^2(\Delta\tau/2)$ 와 $\Delta=0$ 점검 ③ 반치폭 $1/2\tau$ 계산
+
+</details>
+
+### 도전
+
+**17.** $j_1=l$ 과 $j_2=\tfrac12$ 를 더한 $\lvert l+\tfrac12,m\rangle=a\,\lvert m-\tfrac12\rangle\lvert\uparrow\rangle+b\,\lvert m+\tfrac12\rangle\lvert\downarrow\rangle$ 의 계수를 다음 순서로 구하시오. (1) $\hat J^2=\hat L^2+\hat S^2+2\hat L_z\hat S_z+\hat L_+\hat S_-+\hat L_-\hat S_+$ 를 이 상태에 작용시켜 $a$, $b$ 가 따르는 2×2 고유값 방정식을 쓰시오. (2) 고유값 $(l+\tfrac12)(l+\tfrac32)\hbar^2$ 에 대한 해를 구해 ⑧의 표와 일치함을 보이시오. (3) 다른 고유값이 $j=l-\tfrac12$ 에 해당함을 확인하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** $a=\sqrt{\dfrac{l+m+\frac12}{2l+1}}$, $b=\sqrt{\dfrac{l-m+\frac12}{2l+1}}$
+
+(1) $\hbar^2$ 단위로, $\lvert m-\tfrac12\rangle\lvert\uparrow\rangle$ 에서 대각 원소는 $l(l+1)+\tfrac34+(m-\tfrac12)$, $\lvert m+\tfrac12\rangle\lvert\downarrow\rangle$ 에서는 $l(l+1)+\tfrac34-(m+\tfrac12)$. 비대각 원소는 $\hat L_-\hat S_+$ 가 $\lvert m+\tfrac12\rangle\lvert\downarrow\rangle$ 을 $\sqrt{l(l+1)-(m+\tfrac12)(m-\tfrac12)}\,\lvert m-\tfrac12\rangle\lvert\uparrow\rangle$ 로 보내므로 $c\equiv\sqrt{(l+\tfrac12)^2-m^2}$ 이다.
+(2) $l(l+1)+\tfrac34=(l+\tfrac12)^2+\tfrac12$ 을 쓰면 고유값 방정식에서 $\lambda=(l+\tfrac12)(l+\tfrac32)=(l+\tfrac12)^2+(l+\tfrac12)$ 일 때 첫 줄은 $[\,m-(l+\tfrac12)\,]a+cb=0$, 곧 $b/a=\dfrac{l+\frac12-m}{\sqrt{(l+\frac12-m)(l+\frac12+m)}}=\sqrt{\dfrac{l-m+\frac12}{l+m+\frac12}}$. 정규화하면 위 답. $l=1$, $m=\tfrac12$ 이면 $a=\sqrt{2/3}$, $b=\sqrt{1/3}$ 로 예제 10과 같다.
+(3) 대각합이 $2(l+\tfrac12)^2+1-1=2(l+\tfrac12)^2$ 이므로 다른 고유값은 $2(l+\tfrac12)^2-(l+\tfrac12)^2-(l+\tfrac12)=(l-\tfrac12)(l+\tfrac12)$, 곧 $j(j+1)$ 에서 $j=l-\tfrac12$. 고유 벡터는 직교하는 $(-b,a)$ 이고 콘던–쇼틀리 약속($\lvert l\rangle$ 성분, 곧 $\lvert m+\tfrac12\rangle\lvert\downarrow\rangle$ 쪽이 꼭대기에서 양수)으로 부호를 정하면 ⑧의 표가 된다.
+
+**채점 포인트** ① 대각·비대각 원소를 바르게 구함 ② 고유값 방정식에서 비 $b/a$ ③ 정규화와 예제 10 점검 ④ 다른 고유값과 부호 약속
+
+</details>
+
+**18.** 수소 원자의 바닥 상태에서 전자와 양성자의 스핀은 $\hat H_\text{hf}=\dfrac{A}{\hbar^2}\hat{\mathbf S}_e\cdot\hat{\mathbf S}_p$ 로 결합해 있고, 그 갈라짐이 진동수 $1420\ \mathrm{MHz}$ (21 cm 선)에 해당한다. 여기에 약한 자기장 $B$ 를 $z$ 방향으로 걸면 제만 항 $\tfrac{g_e\mu_B}{\hbar}B\hat S_{ez}$ 가 더해진다(양성자의 제만 항은 658 배 작아 무시). (1) 곱 기저에서 $m=m_e+m_p=\pm1$ 인 상태의 에너지를 구하시오. (2) $m=0$ 인 두 상태 사이의 2×2 행렬을 쓰고 고유값을 구하시오. (3) $B\to0$ 과 $g_e\mu_BB\gg A$ 의 두 극한에서 고유 상태가 각각 무엇이 되는지 설명하시오. (4) $A$ 를 $\mu\mathrm{eV}$ 로 구하고, 두 극한이 바뀌는 자기장의 크기를 어림하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $E_{\pm1}=\tfrac A4\pm\tfrac12g_e\mu_BB$ (2) $\begin{pmatrix}-\frac A4+\frac{\varepsilon}{2}&\frac A2\\ \frac A2&-\frac A4-\frac{\varepsilon}{2}\end{pmatrix}$ ($\varepsilon\equiv g_e\mu_BB$, 기저 $\lvert\uparrow\downarrow\rangle$, $\lvert\downarrow\uparrow\rangle$, 앞이 전자), 고유값 $-\tfrac A4\pm\tfrac12\sqrt{A^2+\varepsilon^2}$ (3) 아래 (4) $A=5.87\ \mu\mathrm{eV}$, 약 $0.05\ \mathrm{T}$
+
+(1) $\lvert\uparrow\uparrow\rangle$: $\hat{\mathbf S}_e\cdot\hat{\mathbf S}_p=\tfrac{\hbar^2}{4}$ 이고 $\hat S_{ez}=\tfrac\hbar2$. $\lvert\downarrow\downarrow\rangle$ 은 제만 항의 부호만 반대.
+(2) ⑦의 $\hat{\mathbf S}_1\cdot\hat{\mathbf S}_2$ 행렬의 가운데 블록에 제만 항 $\pm\varepsilon/2$ 를 더한 것이다. 대각합 $-A/2$, 고유값은 평균 $-A/4$ 에서 $\pm\tfrac12\sqrt{A^2+\varepsilon^2}$ 이다(디딤돌 1).
+(3) $B\to0$: 고유값 $A/4$ (삼중항 $\lvert1,0\rangle$)와 $-3A/4$ (단일항). 에너지 고유 상태는 결합 기저이고 좋은 양자수는 전체 스핀 $s$, $m$ 이다. $\varepsilon\gg A$: 비대각 원소가 상대적으로 작아져 고유 상태는 곱 상태 $\lvert\uparrow\downarrow\rangle$, $\lvert\downarrow\uparrow\rangle$ 에 가까워지고, 좋은 양자수는 $m_e$, $m_p$ 이다. 상호작용의 세기에 따라 '좋은 양자수'가 바뀌는 예이며, ⑨의 $\mathbf J=\mathbf L+\mathbf S$ 와 자기장 사이에서도 똑같은 일이 일어난다(「시간 무관 섭동 이론」의 제만 효과).
+(4) 갈라짐 $A=h\nu=6.626\times10^{-34}\times1.420\times10^9/1.602\times10^{-19}=5.87\times10^{-6}\ \mathrm{eV}$. 교차는 $\varepsilon\sim A$, 곧 $B\sim A/g_e\mu_B=5.87\times10^{-6}\times1.602\times10^{-19}/(2.0023\times9.274\times10^{-24})\approx0.05\ \mathrm{T}$.
+
+**채점 포인트** ① $m=\pm1$ 상태의 에너지 ② $m=0$ 블록과 고유값 ③ 두 극한에서의 고유 상태와 좋은 양자수 ④ $A$ 와 교차 자기장의 수치
+
+</details>

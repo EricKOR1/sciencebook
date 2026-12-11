@@ -2,48 +2,48 @@
   <title id="t-umath-9-cube-inertia">그림 수학 도구 9-9 꼭짓점을 축으로 도는 정육면체의 ω와 L</title>
   <desc id="d-umath-9-cube-inertia">꼭짓점 O에서 세 모서리를 x, y, z축으로 잡은 한 변 a인 정육면체(반투명, 가려진 모서리는 점선). x축 방향의 각속도 ω(검정)와 각운동량 L = Ma²ω(2/3, −1/4, −1/4)(빨강)는 28° 어긋난다. 몸체 대각선(보라 점선) 방향이 주축 I₁ = Ma²/6이고, 그에 수직인 평면(보라 원판) 안의 모든 방향이 I₂ = I₃ = 11Ma²/12인 주축이다.</desc>
   <style>.u9cube-inertia-t{font-size:14px;fill:var(--fig-ink)} .u9cube-inertia-s{font-size:13px;fill:var(--fig-muted)} .u9cube-inertia-b{font-size:14px;fill:var(--fig-ink);font-weight:600} .u9cube-inertia-i{font-style:italic} .u9cube-inertia-h{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round} </style>
-  <path d="M253.4 343.6 L256.8 345.2 L260 346.6 L263.1 347.7 L266.1 348.6 L268.9 349.2 L271.6 349.5 L274.1 349.5 L276.4 349.2 L278.6 348.7 L280.6 347.9 L282.5 346.8 L284.1 345.5 L285.5 343.8 L286.8 342 L287.8 339.8 L288.7 337.5 L289.3 334.8 L289.7 332 L290 328.9 L290 325.6 L289.8 322 L289.4 318.3 L288.8 314.4 L288 310.3 L286.9 306 L285.7 301.6 L284.3 297.1 L282.7 292.4 L280.9 287.6 L278.9 282.6 L276.7 277.6 L274.4 272.5 L271.9 267.4 L269.3 262.2 L266.4 257 L263.5 251.7 L260.4 246.5 L257.2 241.2 L253.9 236 L250.4 230.8 L246.9 225.7 L243.3 220.6 L239.5 215.7 L235.8 210.8 L231.9 206 L228.1 201.4 L224.1 196.8 L220.2 192.5 L216.2 188.3 L212.3 184.2 L208.3 180.4 L204.4 176.7 L200.5 173.3 L196.6 170 L192.8 167 L189.1 164.2 L185.4 161.7 L181.8 159.4 L178.3 157.4 L174.9 155.6 L171.6 154 L168.4 152.8 L165.4 151.8 L162.5 151.1 L159.7 150.6 L157.1 150.5 L154.7 150.6 L152.4 151 L150.3 151.7 L148.4 152.6 L146.7 153.8 L145.2 155.3 L143.8 157.1 L142.7 159.1 L141.7 161.3 L141 163.8 L140.4 166.6 L140.1 169.6 L140 172.8 L140.1 176.2 L140.4 179.8 L140.9 183.6 L141.6 187.6 L142.5 191.8 L143.7 196.2 L145 200.6 L146.5 205.3 L148.2 210 L150.1 214.9 L152.2 219.9 L154.4 224.9 L156.8 230 L159.4 235.2 L162.1 240.4 L165 245.7 L168 250.9 L171.2 256.2 L174.5 261.4 L177.8 266.6 L181.3 271.7 L184.9 276.8 L188.6 281.9 L192.3 286.8 L196.1 291.6 L200 296.3 L203.9 300.9 L207.8 305.4 L211.8 309.6 L215.7 313.8 L219.7 317.7 L223.6 321.5 L227.6 325 L231.4 328.4 L235.3 331.5 L239.1 334.4 L242.8 337.1 L246.4 339.5 L250 341.7 L253.4 343.6 Z" style="fill:var(--fig-soft-violet);fill-opacity:0.7;stroke:var(--fig-violet);stroke-width:1.4"/>
-  <line x1="321.1" y1="293.4" x2="394.7" y2="323.5" style="stroke:var(--fig-ink);stroke-width:1.2;fill:none"/>
-  <path d="M400.6 325.9 L392.6 325.9 L394.8 320.4 Z" style="fill:var(--fig-ink);stroke:none"/>
-  <text x="413.3" y="336.1" class="u9cube-inertia-t u9cube-inertia-i" text-anchor="middle">x</text>
-  <line x1="266.7" y1="161.1" x2="279" y2="139.9" style="stroke:var(--fig-ink);stroke-width:1.2;fill:none"/>
-  <path d="M282.2 134.4 L281.1 142.3 L275.9 139.3 Z" style="fill:var(--fig-ink);stroke:none"/>
-  <text x="288.5" y="128.7" class="u9cube-inertia-t u9cube-inertia-i" text-anchor="middle">y</text>
-  <line x1="215" y1="185.7" x2="215" y2="156.8" style="stroke:var(--fig-ink);stroke-width:1.2;fill:none"/>
-  <path d="M215 150.4 L218 157.8 L212 157.8 Z" style="fill:var(--fig-ink);stroke:none"/>
-  <text x="215" y="147.7" class="u9cube-inertia-t u9cube-inertia-i" text-anchor="middle">z</text>
-  <path d="M321.1 293.4 L372.8 204.4 L372.8 140.2 L321.1 229.1 Z" style="fill:var(--fig-soft-blue);fill-opacity:0.5;stroke:none"/>
-  <path d="M215 250 L321.1 293.4 L321.1 229.1 L215 185.7 Z" style="fill:var(--fig-soft-blue);fill-opacity:0.5;stroke:none"/>
-  <path d="M215 185.7 L321.1 229.1 L372.8 140.2 L266.7 96.8 Z" style="fill:var(--fig-soft-blue);fill-opacity:0.5;stroke:none"/>
-  <line x1="215" y1="250" x2="215" y2="185.7" style="stroke:var(--fig-blue);stroke-width:1.6"/>
-  <line x1="215" y1="250" x2="266.7" y2="161.1" style="stroke:var(--fig-blue);stroke-width:1.6;stroke-dasharray:4 4"/>
-  <line x1="215" y1="250" x2="321.1" y2="293.4" style="stroke:var(--fig-blue);stroke-width:1.6"/>
-  <line x1="215" y1="185.7" x2="266.7" y2="96.8" style="stroke:var(--fig-blue);stroke-width:1.6"/>
-  <line x1="215" y1="185.7" x2="321.1" y2="229.1" style="stroke:var(--fig-blue);stroke-width:1.6"/>
-  <line x1="266.7" y1="161.1" x2="266.7" y2="96.8" style="stroke:var(--fig-blue);stroke-width:1.6;stroke-dasharray:4 4"/>
-  <line x1="266.7" y1="161.1" x2="372.8" y2="204.4" style="stroke:var(--fig-blue);stroke-width:1.6;stroke-dasharray:4 4"/>
-  <line x1="266.7" y1="96.8" x2="372.8" y2="140.2" style="stroke:var(--fig-blue);stroke-width:1.6"/>
-  <line x1="321.1" y1="293.4" x2="321.1" y2="229.1" style="stroke:var(--fig-blue);stroke-width:1.6"/>
-  <line x1="321.1" y1="293.4" x2="372.8" y2="204.4" style="stroke:var(--fig-blue);stroke-width:1.6"/>
-  <line x1="321.1" y1="229.1" x2="372.8" y2="140.2" style="stroke:var(--fig-blue);stroke-width:1.6"/>
-  <line x1="372.8" y1="204.4" x2="372.8" y2="140.2" style="stroke:var(--fig-blue);stroke-width:1.6"/>
-  <line x1="215" y1="250" x2="372.8" y2="140.2" style="stroke:var(--fig-violet);stroke-width:1.6;stroke-dasharray:4 4"/>
-  <line x1="372.8" y1="140.2" x2="428" y2="101.7" style="stroke:var(--fig-violet);stroke-width:2.2;stroke-dasharray:7 4"/>
-  <circle cx="372.8" cy="140.2" r="3.5" style="fill:var(--fig-violet);stroke:none"/>
-  <text x="418" y="75.7" class="u9cube-inertia-b u9cube-inertia-h" text-anchor="middle" style="fill:var(--fig-violet)">주축 I₁ = Ma²/6</text>
-  <text x="418" y="92.7" class="u9cube-inertia-s u9cube-inertia-h" text-anchor="middle" style="fill:var(--fig-violet)">(몸체 대각선)</text>
-  <line x1="215" y1="250" x2="359.2" y2="309" style="stroke:var(--fig-ink);stroke-width:4;fill:none"/>
-  <path d="M368.8 312.9 L355.8 312.8 L359.4 303.9 Z" style="fill:var(--fig-ink);stroke:none"/>
-  <text x="364.8" y="336.9" class="u9cube-inertia-b u9cube-inertia-i u9cube-inertia-h" text-anchor="middle" style="font-size:18px">ω</text>
-  <line x1="215" y1="250" x2="319.2" y2="371.3" style="stroke:var(--fig-red);stroke-width:3.4;fill:none"/>
-  <path d="M326 379.2 L314.5 373.2 L321.8 366.9 Z" style="fill:var(--fig-red);stroke:none"/>
-  <text x="314" y="385.2" class="u9cube-inertia-b u9cube-inertia-h" text-anchor="end" style="fill:var(--fig-red);font-size:18px">L</text>
-  <path d="M289.2 280.4 L288.8 281.6 L288.3 282.9 L287.9 284.2 L287.4 285.4 L286.8 286.6 L286.3 287.9 L285.7 289.1 L285.1 290.3 L284.5 291.5 L283.9 292.6 L283.3 293.8 L282.6 295 L281.9 296.1 L281.2 297.2 L280.5 298.3 L279.8 299.4 L279 300.5 L278.2 301.6 L277.4 302.6 L276.6 303.7 L275.8 304.7 L275 305.7 L274.1 306.7 L273.2 307.7 L272.3 308.7 L271.4 309.6 L270.5 310.6 L269.5 311.5 L268.6 312.4" style="fill:none;stroke:var(--fig-red);stroke-width:1.6"/>
-  <text x="301" y="318" class="u9cube-inertia-t u9cube-inertia-h" style="fill:var(--fig-red)">28°</text>
-  <text x="205" y="254" class="u9cube-inertia-t u9cube-inertia-i" text-anchor="end">O</text>
-  <line x1="172.6" y1="162.4" x2="70" y2="405" style="stroke:var(--fig-violet);stroke-width:1"/>
-  <text x="14" y="420" class="u9cube-inertia-b u9cube-inertia-h" style="fill:var(--fig-violet)">I₂ = I₃ = 11Ma²/12</text>
-  <text x="14" y="438" class="u9cube-inertia-s u9cube-inertia-h" style="fill:var(--fig-violet)">(원판 안의 모든 방향)</text>
-  <text x="380.8" y="172.3" class="u9cube-inertia-s u9cube-inertia-i u9cube-inertia-h">a</text>
+  <path d="M253.4 361.6 L256.8 363.2 L260 364.6 L263.1 365.7 L266.1 366.6 L268.9 367.2 L271.6 367.5 L274.1 367.5 L276.4 367.2 L278.6 366.7 L280.6 365.9 L282.5 364.8 L284.1 363.5 L285.5 361.8 L286.8 360 L287.8 357.8 L288.7 355.5 L289.3 352.8 L289.7 350 L290 346.9 L290 343.6 L289.8 340 L289.4 336.3 L288.8 332.4 L288 328.3 L286.9 324 L285.7 319.6 L284.3 315.1 L282.7 310.4 L280.9 305.6 L278.9 300.6 L276.7 295.6 L274.4 290.5 L271.9 285.4 L269.3 280.2 L266.4 275 L263.5 269.7 L260.4 264.5 L257.2 259.2 L253.9 254 L250.4 248.8 L246.9 243.7 L243.3 238.6 L239.5 233.7 L235.8 228.8 L231.9 224 L228.1 219.4 L224.1 214.8 L220.2 210.5 L216.2 206.3 L212.3 202.2 L208.3 198.4 L204.4 194.7 L200.5 191.3 L196.6 188 L192.8 185 L189.1 182.2 L185.4 179.7 L181.8 177.4 L178.3 175.4 L174.9 173.6 L171.6 172 L168.4 170.8 L165.4 169.8 L162.5 169.1 L159.7 168.6 L157.1 168.5 L154.7 168.6 L152.4 169 L150.3 169.7 L148.4 170.6 L146.7 171.8 L145.2 173.3 L143.8 175.1 L142.7 177.1 L141.7 179.3 L141 181.8 L140.4 184.6 L140.1 187.6 L140 190.8 L140.1 194.2 L140.4 197.8 L140.9 201.6 L141.6 205.6 L142.5 209.8 L143.7 214.2 L145 218.6 L146.5 223.3 L148.2 228 L150.1 232.9 L152.2 237.9 L154.4 242.9 L156.8 248 L159.4 253.2 L162.1 258.4 L165 263.7 L168 268.9 L171.2 274.2 L174.5 279.4 L177.8 284.6 L181.3 289.7 L184.9 294.8 L188.6 299.9 L192.3 304.8 L196.1 309.6 L200 314.3 L203.9 318.9 L207.8 323.4 L211.8 327.6 L215.7 331.8 L219.7 335.7 L223.6 339.5 L227.6 343 L231.4 346.4 L235.3 349.5 L239.1 352.4 L242.8 355.1 L246.4 357.5 L250 359.7 L253.4 361.6 Z" style="fill:var(--fig-soft-violet);fill-opacity:0.7;stroke:var(--fig-violet);stroke-width:1.4"/>
+  <line x1="321.1" y1="311.4" x2="394.7" y2="341.5" style="stroke:var(--fig-ink);stroke-width:1.2;fill:none"/>
+  <path d="M400.6 343.9 L392.6 343.9 L394.8 338.4 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <text x="413.3" y="354.1" class="u9cube-inertia-t u9cube-inertia-i" text-anchor="middle">x</text>
+  <line x1="266.7" y1="179.1" x2="279" y2="157.9" style="stroke:var(--fig-ink);stroke-width:1.2;fill:none"/>
+  <path d="M282.2 152.4 L281.1 160.3 L275.9 157.3 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <text x="288.5" y="146.7" class="u9cube-inertia-t u9cube-inertia-i" text-anchor="middle">y</text>
+  <line x1="215" y1="203.7" x2="215" y2="174.8" style="stroke:var(--fig-ink);stroke-width:1.2;fill:none"/>
+  <path d="M215 168.4 L218 175.8 L212 175.8 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <text x="215" y="165.7" class="u9cube-inertia-t u9cube-inertia-i" text-anchor="middle">z</text>
+  <path d="M321.1 311.4 L372.8 222.4 L372.8 158.2 L321.1 247.1 Z" style="fill:var(--fig-soft-blue);fill-opacity:0.5;stroke:none"/>
+  <path d="M215 268 L321.1 311.4 L321.1 247.1 L215 203.7 Z" style="fill:var(--fig-soft-blue);fill-opacity:0.5;stroke:none"/>
+  <path d="M215 203.7 L321.1 247.1 L372.8 158.2 L266.7 114.8 Z" style="fill:var(--fig-soft-blue);fill-opacity:0.5;stroke:none"/>
+  <line x1="215" y1="268" x2="215" y2="203.7" style="stroke:var(--fig-blue);stroke-width:1.6"/>
+  <line x1="215" y1="268" x2="266.7" y2="179.1" style="stroke:var(--fig-blue);stroke-width:1.6;stroke-dasharray:4 4"/>
+  <line x1="215" y1="268" x2="321.1" y2="311.4" style="stroke:var(--fig-blue);stroke-width:1.6"/>
+  <line x1="215" y1="203.7" x2="266.7" y2="114.8" style="stroke:var(--fig-blue);stroke-width:1.6"/>
+  <line x1="215" y1="203.7" x2="321.1" y2="247.1" style="stroke:var(--fig-blue);stroke-width:1.6"/>
+  <line x1="266.7" y1="179.1" x2="266.7" y2="114.8" style="stroke:var(--fig-blue);stroke-width:1.6;stroke-dasharray:4 4"/>
+  <line x1="266.7" y1="179.1" x2="372.8" y2="222.4" style="stroke:var(--fig-blue);stroke-width:1.6;stroke-dasharray:4 4"/>
+  <line x1="266.7" y1="114.8" x2="372.8" y2="158.2" style="stroke:var(--fig-blue);stroke-width:1.6"/>
+  <line x1="321.1" y1="311.4" x2="321.1" y2="247.1" style="stroke:var(--fig-blue);stroke-width:1.6"/>
+  <line x1="321.1" y1="311.4" x2="372.8" y2="222.4" style="stroke:var(--fig-blue);stroke-width:1.6"/>
+  <line x1="321.1" y1="247.1" x2="372.8" y2="158.2" style="stroke:var(--fig-blue);stroke-width:1.6"/>
+  <line x1="372.8" y1="222.4" x2="372.8" y2="158.2" style="stroke:var(--fig-blue);stroke-width:1.6"/>
+  <line x1="215" y1="268" x2="372.8" y2="158.2" style="stroke:var(--fig-violet);stroke-width:1.6;stroke-dasharray:4 4"/>
+  <line x1="372.8" y1="158.2" x2="428" y2="119.7" style="stroke:var(--fig-violet);stroke-width:2.2;stroke-dasharray:7 4"/>
+  <circle cx="372.8" cy="158.2" r="3.5" style="fill:var(--fig-violet);stroke:none"/>
+  <text x="418" y="93.7" class="u9cube-inertia-b u9cube-inertia-h" text-anchor="middle" style="fill:var(--fig-violet)">주축 I₁ = Ma²/6</text>
+  <text x="418" y="110.7" class="u9cube-inertia-s u9cube-inertia-h" text-anchor="middle" style="fill:var(--fig-violet)">(몸체 대각선)</text>
+  <line x1="215" y1="268" x2="359.2" y2="327" style="stroke:var(--fig-ink);stroke-width:4;fill:none"/>
+  <path d="M368.8 330.9 L355.8 330.8 L359.4 321.9 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <text x="364.8" y="354.9" class="u9cube-inertia-b u9cube-inertia-i u9cube-inertia-h" text-anchor="middle" style="font-size:18px">ω</text>
+  <line x1="215" y1="268" x2="319.2" y2="389.3" style="stroke:var(--fig-red);stroke-width:3.4;fill:none"/>
+  <path d="M326 397.2 L314.5 391.2 L321.8 384.9 Z" style="fill:var(--fig-red);stroke:none"/>
+  <text x="314" y="403.2" class="u9cube-inertia-b u9cube-inertia-h" text-anchor="end" style="fill:var(--fig-red);font-size:18px">L</text>
+  <path d="M289.2 298.4 L288.8 299.6 L288.3 300.9 L287.9 302.2 L287.4 303.4 L286.8 304.6 L286.3 305.9 L285.7 307.1 L285.1 308.3 L284.5 309.5 L283.9 310.6 L283.3 311.8 L282.6 313 L281.9 314.1 L281.2 315.2 L280.5 316.3 L279.8 317.4 L279 318.5 L278.2 319.6 L277.4 320.6 L276.6 321.7 L275.8 322.7 L275 323.7 L274.1 324.7 L273.2 325.7 L272.3 326.7 L271.4 327.6 L270.5 328.6 L269.5 329.5 L268.6 330.4" style="fill:none;stroke:var(--fig-red);stroke-width:1.6"/>
+  <text x="301" y="336" class="u9cube-inertia-t u9cube-inertia-h" style="fill:var(--fig-red)">28°</text>
+  <text x="205" y="272" class="u9cube-inertia-t u9cube-inertia-i" text-anchor="end">O</text>
+  <line x1="172.6" y1="180.4" x2="70" y2="392" style="stroke:var(--fig-violet);stroke-width:1"/>
+  <text x="14" y="408" class="u9cube-inertia-b u9cube-inertia-h" style="fill:var(--fig-violet)">I₂ = I₃ = 11Ma²/12</text>
+  <text x="14" y="426" class="u9cube-inertia-s u9cube-inertia-h" style="fill:var(--fig-violet)">(원판 안의 모든 방향)</text>
+  <text x="380.8" y="190.3" class="u9cube-inertia-s u9cube-inertia-i u9cube-inertia-h">a</text>
   <text x="280" y="470" class="u9cube-inertia-s" text-anchor="middle">L = Ma²ω(2/3, −1/4, −1/4)은 y, z 성분도 있어 회전축(x)에서 벗어난다</text>
 </svg>

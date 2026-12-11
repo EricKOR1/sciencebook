@@ -30,7 +30,7 @@
 ### 조정자가 정한 표기 — 추가(검토 1차 뒤)
 - 전자기학 분리 벡터: **글자를 붙이지 않고 늘 $\mathbf{r}-\mathbf{r}'$, 크기는 $\lvert\mathbf{r}-\mathbf{r}'\rvert$** (emag-1·2·4·5·6 이 이렇게 쓴다. 앞의 "𝓡" 메모는 폐기).
 - 전자기학 경계 조건: 첨자를 **위/아래**(emag-1·4·5)로 쓰거나 **아래 = 매질 1, 위 = 매질 2**(emag-3·6·8)로 쓴다. 법선 $\hat{\mathbf{n}}$ 은 언제나 아래 → 위(1 → 2). 예: $D^\perp_2-D^\perp_1=\sigma_f$, $\mathbf{B}_\text{위}-\mathbf{B}_\text{아래}=\mu_0\mathbf{K}\times\hat{\mathbf{n}}$, $\mathbf{H}^\parallel_2-\mathbf{H}^\parallel_1=\mathbf{K}_f\times\hat{\mathbf{n}}$.
-- 전자기학의 토크는 $\mathbf{N}$ (부피 요소가 $d\tau$ 라서). 고전역학의 토크는 $\boldsymbol{\tau}$(장력은 기울임 $\tau$) 또는 cmech-7 처럼 $\mathbf{N}$ — 단원 안에서 한 가지.
+- 전자기학의 토크는 $\mathbf{N}$ (부피 요소가 $d\tau$ 라서). 고전역학의 토크는 $\boldsymbol{\tau}$(장력은 기울임 $\tau$) 로 쓴다(cmech-7 도 실제 원고는 $\boldsymbol{\tau}$ 이고, $\hat{\mathbf{N}}$ 은 오일러 각의 교선 기호다).
 - 전자기학의 압력 $p$, 정전기 에너지 $W$, 부피 요소 $d\tau$, 회로의 감쇠 $\gamma=R/2L$(일반물리학 10·수학 도구 4 와 같다. 고전역학의 $\beta$ 와 같은 양이라고 한 번 밝힌다), 물질의 감쇠율은 $\Gamma$.
 - 라그랑지안 밀도는 $\mathscr{L}$ ($\mathcal{L}=\int\mathscr{L}\,dx$).
 - 그린 함수의 부호 약속($\nabla^2G=\mp\delta$)은 단원마다 쓰는 자리에서 밝힌다(emag-2 는 $-\delta$, umath-10 은 $+\delta$).
