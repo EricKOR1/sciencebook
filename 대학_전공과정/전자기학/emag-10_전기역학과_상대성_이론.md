@@ -1254,7 +1254,7 @@ $\gamma = 1 + 2.0/0.511 = 4.91$. $pc = \sqrt{K^2 + 2Km_ec^2} = 2.46\ \mathrm{MeV
 
 **정답** (1) $1.4\ \mathrm{T}$ (2) $3.0\ \mathrm{GeV}/c$, 약 $2.2\ \mathrm{GeV}$ (3) 약 $9\times10^{-14}$ 배
 
-(1) $pc \approx 3.0\ \mathrm{GeV}$, $B = 3.336\times3.0/7.0 = 1.43\ \mathrm{T}$. (2) 자기 강성 $B\rho = p/e$ 가 같으므로 운동량도 $3.0\ \mathrm{GeV}/c$ 로 같다. $E_p = \sqrt{3.0^2 + 0.938^2} = 3.14\ \mathrm{GeV}$, $K = 3.14 - 0.94 = 2.2\ \mathrm{GeV}$. (3) 전자 $\gamma_e = 3.0/0.000511 = 5.87\times10^3$, $\beta_e \approx 1$. 양성자 $\gamma_p = 3.14/0.938 = 3.35$, $\beta_p = 3.0/3.14 = 0.954$. 비 $= \beta_p^3\gamma_p^4/\gamma_e^4 = 0.869\times126/(1.19\times10^{15}) = 9.2\times10^{-14}$. 같은 에너지일 때의 비 $(m_e/m_p)^4 \approx 9\times10^{-14}$ 와 거의 같은 크기이다(양성자의 $\beta < 1$ 이 조금 더 줄인다). 참고로 전자의 손실은 $88.5\times3.0^4/7.0 \approx 1.0\times10^3\ \mathrm{keV}$ 이다.
+(1) $pc \approx 3.0\ \mathrm{GeV}$, $B = 3.336\times3.0/7.0 = 1.43\ \mathrm{T}$. (2) 자기 강성 $B\rho = p/e$ 가 같으므로 운동량도 $3.0\ \mathrm{GeV}/c$ 로 같다. $E_p = \sqrt{3.0^2 + 0.938^2} = 3.14\ \mathrm{GeV}$, $K = 3.14 - 0.94 = 2.2\ \mathrm{GeV}$. (3) 전자 $\gamma_e = 3.0/0.000511 = 5.87\times10^3$, $\beta_e \approx 1$. 양성자 $\gamma_p = 3.14/0.938 = 3.35$, $\beta_p = 3.0/3.14 = 0.954$. 비 $= \beta_p^3\gamma_p^4/\gamma_e^4 = 0.869\times126/(1.19\times10^{15}) = 9.2\times10^{-14}$. 같은 에너지일 때의 비 $(m_e/m_p)^4 \approx 9\times10^{-14}$ 와 거의 같은 크기이다. 같은 자석이라도 전자의 복사 손실이 압도적이다. 참고로 전자의 손실은 $88.5\times3.0^4/7.0 \approx 1.0\times10^3\ \mathrm{keV}$ 이다.
 
 </details>
 

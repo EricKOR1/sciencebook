@@ -391,3 +391,238 @@ $\lambda=1$: $u+(1-i)v=0$ 에서 $\lvert a_1\rangle=\tfrac{1}{\sqrt6}(2,\ -1-i)$
 
 </details>
 
+### ④ 측정 가설과 통계적 해석
+
+#### 측정의 규칙
+
+물리화학 7 '양자역학의 가설'의 여섯 줄을 켓의 언어로 다시 쓰면 다음과 같다. 이 단원에서는 이것을 계산의 **규칙**으로 받아들인다. 측정에서 실제로 무엇이 일어나는지, 왜 확률이 나오는지에 관한 논쟁(측정 문제와 해석들)은 「산란 이론과 양자역학의 기초 문제」에서 다룬다.
+
+| 규칙 | 디랙 표기 |
+|---|---|
+| 상태 | 정규화된 켓 $\lvert\psi\rangle$ (전체 위상은 무의미) |
+| 관측량 | 고유 켓이 완전한 에르미트 연산자 $\hat A=\sum_aa\,\hat P_a$ |
+| 측정값 | $\hat A$ 의 고유값 $a$ 가운데 하나 |
+| 확률(보른 규칙) | $P(a)=\langle\psi\vert\hat P_a\vert\psi\rangle=\sum_{a_n=a}\lvert\langle a_n\vert\psi\rangle\rvert^2$ |
+| 측정 뒤의 상태 | $\lvert\psi\rangle\to\hat P_a\lvert\psi\rangle/\sqrt{P(a)}$ (투영 가설) |
+| 측정 사이의 변화 | $i\hbar\,\dfrac{d}{dt}\lvert\psi(t)\rangle=\hat H\lvert\psi(t)\rangle$ (⑨) |
+
+축퇴가 없으면 확률은 $\lvert\langle a\vert\psi\rangle\rvert^2$ 이고 측정 뒤 상태는 $\lvert a\rangle$ 이다. 축퇴가 있으면 측정 결과 $a$ 는 고유 공간 안의 **어느 켓인지까지는** 알려 주지 않으므로, 상태는 그 고유 공간으로 투영될 뿐 처음 상태의 '모양'을 일부 간직한다(예제 6). 확률을 모두 더하면 $\sum_a\langle\psi\vert\hat P_a\vert\psi\rangle=\langle\psi\vert\psi\rangle=1$ 로 완전성 관계가 확률의 보존이 된다.
+
+#### 기댓값과 표준 편차
+
+같은 상태로 준비한 많은 계에서 측정한 값의 평균은
+
+$$
+\langle\hat A\rangle=\sum_aa\,P(a)=\langle\psi\vert\hat A\vert\psi\rangle
+$$
+
+이다. 양자역학 1의 $\int\Psi^*\hat Q\Psi\,dx$ 는 이것을 위치 기저에서 쓴 것이다(⑤). 퍼짐은 $\sigma_A^2=\langle(\hat A-\langle\hat A\rangle)^2\rangle=\langle\hat A^2\rangle-\langle\hat A\rangle^2$ 이고, $\sigma_A=0$ 일 필요충분조건은 $\lvert\psi\rangle$ 가 $\hat A$ 의 고유 켓인 것이다($\sigma_A^2=\lVert(\hat A-\langle A\rangle)\psi\rVert^2$ 이므로). 기댓값은 **한 번**의 측정값이 아니라 **앙상블**의 평균이다. 한 번 재면 고유값 하나가 나오고, 그 직후 같은 것을 다시 재면 같은 값이 확실히 나온다.
+
+#### 이어지는 측정 — 기저가 다르면 기억이 지워진다
+
+$\hat A$ 를 재서 $a$ 를 얻은 뒤 $\hat B$ 를 재면, 확률은 처음 상태가 아니라 **투영된 상태** $\lvert a\rangle$ 로 계산한다: $P(b\,\vert\,a)=\lvert\langle b\vert a\rangle\rvert^2$. 이어서 다시 $\hat A$ 를 재면 $a$ 가 다시 나온다는 보장이 없다. $\hat A$ 와 $\hat B$ 가 공통 고유 기저를 가지면(⑥) 이런 '지워짐'이 없다.
+
+<!-- 시뮬레이션 요청: 상태 벡터, 측정 기저, 무너짐. 2차원(편광) 또는 3준위 상태 공간에서 사용자가 상태 켓을 정한다(2준위: 편광각 0~180°와 상대 위상 0~360° 슬라이더, 3준위: 세 성분의 크기·위상). 측정 기저를 고른다(HV, DA, RL 또는 임의 각도 θ의 선형 편광 기저, 3준위에서는 두 가지 미리 정한 기저). 화면 왼쪽에는 상태를 화살표(2준위 실수 경우)와 성분 표로, 가운데에는 선택한 기저의 확률 막대 |⟨a_n|ψ⟩|²를 보인다. '한 번 측정' 버튼을 누르면 확률에 따라 결과 하나가 무작위로 나오고 상태가 그 기저 켓으로 바뀌며(무너짐 애니메이션), '1000번 측정' 버튼은 같은 상태로 준비한 1000개 계의 결과 히스토그램을 확률 막대 옆에 쌓는다. 측정 뒤 기저를 바꿔 다시 재면 처음 상태와 다른 분포가 나옴을 확인하게 한다(세 편광자 실험: H 준비 → D 측정 → V 측정의 통과 확률 1/4을 히스토그램으로). -->
+
+#### 예제 5 — 편광자 세 장
+
+수평 편광 광자 $\lvert H\rangle$ 를 투과축이 수직(V)인 편광자에 보낸다. (1) 통과 확률은? (2) 그 앞에 투과축 45°(D) 편광자를 끼우면 마지막 편광자를 통과할 확률은? (3) 0°에서 90°까지를 $N$ 등분한 각도의 편광자 $N$ 장을 차례로 놓으면 통과 확률은? $N=10$, $100$ 일 때 값을 구하시오.
+
+**풀이**
+편광자는 투과축 방향 $\lvert\theta\rangle=\cos\theta\lvert H\rangle+\sin\theta\lvert V\rangle$ 에 대한 측정이고, 통과한 광자의 상태는 $\lvert\theta\rangle$ 이다. $\lvert\langle\theta'\vert\theta\rangle\rvert^2=\cos^2(\theta'-\theta)$ (말뤼스 법칙이 보른 규칙이다).
+(1) $\lvert\langle V\vert H\rangle\rvert^2=0$.
+(2) $\lvert\langle D\vert H\rangle\rvert^2\cdot\lvert\langle V\vert D\rangle\rvert^2=\tfrac12\cdot\tfrac12=\tfrac14$.
+(3) 한 단계마다 $\cos^2(\pi/2N)$ 이므로 $P_N=\cos^{2N}(\pi/2N)$. $P_{10}=0.781$, $P_{100}=0.976$.
+
+**의미** 측정을 촘촘하게 할수록 상태를 원하는 방향으로 '끌고 갈' 수 있다. $N\to\infty$ 에서 $P_N\to1$ 이다. 거꾸로 상태가 스스로 변하려는 계를 자주 측정해 변화를 붙잡아 두는 것을 **양자 제논 효과**라 하며, 문제 17에서 암모니아로 계산한다.
+
+<!-- 그림 요청: 편광자 세 장 실험. 왼쪽에서 수평 편광 광자(화살표 가로)가 들어온다. 첫째 배치(위 줄): 투과축 90° 편광자 하나 → 통과 0. 둘째 배치(아래 줄): 투과축 45° 편광자, 그다음 90° 편광자. 각 편광자 뒤에 통과한 광자의 편광 방향 화살표와 누적 통과 확률(1 → 1/2 → 1/4)을 적는다. 편광자는 투과축을 줄무늬로 표시한 원판으로 그린다. -->
+
+#### 예제 6 — 축퇴가 있는 측정: 거울 대칭 연산자
+
+세 자리 1, 2, 3에 놓일 수 있는 전자를 생각하자. 자리 1은 거울면 위에, 자리 2와 3은 거울면에 대해 서로 대칭인 곳에 있다. 거울 반사 연산자 $\hat\Pi$ 는 $\lvert1\rangle\to\lvert1\rangle$, $\lvert2\rangle\leftrightarrow\lvert3\rangle$ 이다. 상태 $\lvert\psi\rangle=\tfrac13(2\lvert1\rangle+2\lvert2\rangle-\lvert3\rangle)$ 에서 (1) $\hat\Pi$ 의 고유값과 고유 켓을 구하고, (2) 각 고유값이 나올 확률과 (3) $+1$ 을 얻은 뒤의 상태를 구하시오.
+
+**풀이**
+(1) $\hat\Pi^2=\hat 1$ 이므로 고유값은 $\pm1$. $+1$: $\lvert1\rangle$, $\lvert s\rangle=\tfrac{1}{\sqrt2}(\lvert2\rangle+\lvert3\rangle)$ (2겹 축퇴). $-1$: $\lvert u\rangle=\tfrac{1}{\sqrt2}(\lvert2\rangle-\lvert3\rangle)$.
+(2) $\langle1\vert\psi\rangle=\tfrac23$, $\langle s\vert\psi\rangle=\tfrac{1}{3\sqrt2}$, $\langle u\vert\psi\rangle=\tfrac{3}{3\sqrt2}=\tfrac{1}{\sqrt2}$. $P(+1)=\tfrac49+\tfrac1{18}=\tfrac12$, $P(-1)=\tfrac12$.
+(3) $\hat P_+\lvert\psi\rangle=\tfrac23\lvert1\rangle+\tfrac{1}{3\sqrt2}\lvert s\rangle=\tfrac13\big(2\lvert1\rangle+\tfrac12\lvert2\rangle+\tfrac12\lvert3\rangle\big)$, 길이 제곱 $\tfrac12$. 정규화하면 $\tfrac{1}{3}\big(2\sqrt2\lvert1\rangle+\tfrac{1}{\sqrt2}\lvert2\rangle+\tfrac{1}{\sqrt2}\lvert3\rangle\big)$.
+
+**의미** 측정 뒤 상태는 $\lvert1\rangle$ 도 $\lvert s\rangle$ 도 아니고, 처음 상태에서 $+1$ 고유 공간에 들어 있던 부분을 그대로 살린 결합이다. 이어서 '어느 자리인가'를 재면 자리 1이 $\tfrac89$ 의 확률로 나온다. 축퇴된 측정은 정보를 덜 빼앗는다.
+
+#### ✔ 바로 확인
+
+1. (O/X) 기댓값 $\langle\hat A\rangle$ 은 언제나 $\hat A$ 의 고유값 가운데 하나이다.
+2. $\lvert\psi\rangle=\tfrac{1}{\sqrt3}\lvert a_1\rangle+\sqrt{\tfrac23}\lvert a_2\rangle$ ($a_1=1$, $a_2=-2$)에서 $\langle\hat A\rangle$ 과 $\sigma_A$ 는?
+3. 빈칸: $\sigma_A=0$ 이면 상태는 $\hat A$ 의 (    )이다.
+
+<details>
+<summary>정답</summary>
+
+1. X — 예제 4의 $\lvert1\rangle$ 에서 $\langle\hat A\rangle=2$ 인데 고유값은 1, 4이다.
+2. $\langle\hat A\rangle=\tfrac13-\tfrac43=-1$, $\langle\hat A^2\rangle=\tfrac13+\tfrac83=3$, $\sigma_A=\sqrt2$.
+3. 고유 켓
+
+</details>
+
+### ⑤ 연속 스펙트럼 — 위치·운동량 표현과 푸리에 변환
+
+#### 위치 기저와 파동 함수
+
+위치 연산자의 고유 켓 $\hat x\lvert x\rangle=x\lvert x\rangle$ 은 고유값 $x$ 가 연속이다. 합은 적분으로, 크로네커 델타는 디랙 델타로 바뀐다.
+
+$$
+\langle x\vert x'\rangle=\delta(x-x'),
+\qquad
+\int_{-\infty}^{\infty}\lvert x\rangle\langle x\rvert\,dx=\hat 1
+$$
+
+그러면 상태의 '성분'은 연속 함수가 된다. 그것이 바로 파동 함수이다.
+
+$$
+\psi(x)=\langle x\vert\psi\rangle,
+\qquad
+\langle\phi\vert\psi\rangle=\int\langle\phi\vert x\rangle\langle x\vert\psi\rangle dx=\int\phi^*(x)\psi(x)\,dx
+$$
+
+$\lvert\psi(x)\rvert^2dx$ 가 $x$ 와 $x+dx$ 사이에서 발견될 확률이라는 보른 해석은 ④의 규칙을 연속 고유값에 쓴 것이다. 주의할 점이 있다. $\langle x\vert x\rangle=\delta(0)$ 은 무한대이므로 $\lvert x\rangle$ 자체는 정규화할 수 있는 물리적 상태가 아니다. 위치를 '정확히' 재는 장치는 없고, 실제 측정 뒤의 상태는 장치의 분해능만큼 폭을 가진 좁은 묶음이다. $\lvert x\rangle$ 는 물리적 상태를 짜는 **이상화된 기저**이다.
+
+#### 운동량 연산자는 병진의 생성원이다
+
+교환 관계 $[\hat x,\hat p]=i\hbar$ 만 가지고 위치 기저에서 $\hat p$ 의 꼴을 이끌어 내 보자. **병진 연산자** $\hat T(a)=e^{-i\hat pa/\hbar}$ 를 정의한다. 양자역학 1 디딤돌 4의 규칙을 운동량 함수에 쓰면 $[\hat x,f(\hat p)]=i\hbar f'(\hat p)$ 이므로 $[\hat x,\hat T(a)]=a\,\hat T(a)$, 곧
+
+$$
+\hat x\big(\hat T(a)\lvert x\rangle\big)=\hat T(a)\hat x\lvert x\rangle+a\hat T(a)\lvert x\rangle=(x+a)\,\hat T(a)\lvert x\rangle
+$$
+
+이다. $\hat T(a)\lvert x\rangle$ 는 고유값 $x+a$ 의 위치 고유 켓, 곧 $\hat T(a)\lvert x\rangle=\lvert x+a\rangle$ 이다($\hat T$ 가 유니터리라서 정규화가 그대로이고, 위상은 이렇게 고를 수 있다). 따라서 $\langle x\vert\hat T(a)\vert\psi\rangle=\big(\hat T(a)^\dagger\lvert x\rangle\big)^\dagger\lvert\psi\rangle=\langle x-a\vert\psi\rangle=\psi(x-a)$. $a$ 가 작을 때 양변을 1차까지 전개하면
+
+$$
+\psi(x)-\frac{ia}{\hbar}\langle x\vert\hat p\vert\psi\rangle=\psi(x)-a\psi'(x)
+\ \Longrightarrow\
+\langle x\vert\hat p\vert\psi\rangle=-i\hbar\frac{d\psi}{dx}
+$$
+
+물리화학 7과 양자역학 1에서 평면파나 연속 방정식에서 얻은 $\hat p=-i\hbar\,d/dx$ 가 '운동량은 공간 병진을 만든다'는 구조에서 나왔다. 고전역학 3·9에서 공간 병진 대칭이 운동량 보존을 준 것과 같은 짝이다.
+
+#### $\langle x\vert p\rangle$ 와 운동량 표현
+
+운동량 고유 켓 $\hat p\lvert p\rangle=p\lvert p\rangle$ 의 위치 성분 $u_p(x)=\langle x\vert p\rangle$ 은 $-i\hbar u_p'=pu_p$ 를 풀어 $u_p=Ne^{ipx/\hbar}$ 이다. 운동량 고유 켓도 $\langle p\vert p'\rangle=\delta(p-p')$ 로 정규화하면 디딤돌 4의 적분 표현에서 $\lvert N\rvert^22\pi\hbar\,\delta(p-p')=\delta(p-p')$, 곧
+
+$$
+\langle x\vert p\rangle=\frac{1}{\sqrt{2\pi\hbar}}\,e^{ipx/\hbar}
+$$
+
+이다. 이제 운동량 공간의 파동 함수는 같은 상태의 다른 성분일 뿐이다. 완전성 관계를 끼워 넣으면 양자역학 1 ⑥의 푸리에 변환이 그대로 나온다.
+
+$$
+\phi(p)=\langle p\vert\psi\rangle=\int\langle p\vert x\rangle\langle x\vert\psi\rangle dx=\frac{1}{\sqrt{2\pi\hbar}}\int\psi(x)\,e^{-ipx/\hbar}dx
+$$
+
+파스발 정리는 $\langle\psi\vert\psi\rangle$ 를 두 기저에서 계산한 것이 같다는 말이다. 운동량 표현에서 $\hat x$ 는 $\langle p\vert\hat x\vert\psi\rangle=i\hbar\,\partial\phi/\partial p$ 로 작용한다(같은 논리를 $\hat p$ 의 병진 $e^{i\hat xb/\hbar}$ 에 쓰면 된다).
+
+| 이산 기저 $\{\lvert n\rangle\}$ | 연속 기저 $\{\lvert x\rangle\}$, $\{\lvert p\rangle\}$ |
+|---|---|
+| $\langle m\vert n\rangle=\delta_{mn}$ | $\langle x\vert x'\rangle=\delta(x-x')$ |
+| $\sum_n\lvert n\rangle\langle n\rvert=\hat 1$ | $\int\lvert x\rangle\langle x\rvert dx=\hat 1$ |
+| 성분 $c_n=\langle n\vert\psi\rangle$ | 성분 $\psi(x)=\langle x\vert\psi\rangle$, $\phi(p)=\langle p\vert\psi\rangle$ |
+| 확률 $\lvert c_n\rvert^2$ | 확률 밀도 $\lvert\psi(x)\rvert^2$, $\lvert\phi(p)\rvert^2$ |
+| 기저 바꾸기 행렬 $\langle m'\vert n\rangle$ | 변환 핵 $\langle p\vert x\rangle=e^{-ipx/\hbar}/\sqrt{2\pi\hbar}$ |
+
+<!-- 그림 요청: 위치 기저와 운동량 기저. 왼쪽 위: 위치 고유 켓 |x₀⟩의 파동 함수 δ(x − x₀)를 x₀ = 1에 세운 화살표(가로축 x, −3~3). 왼쪽 아래: 같은 켓의 운동량 성분 ⟨p|x₀⟩의 실수부 cos(p x₀/ħ)/√(2πħ)(가로축 p, −10~10, ħ = 1) — 모든 p에 고르게 퍼짐. 오른쪽 위: 운동량 고유 켓 |p₀⟩의 위치 성분 Re⟨x|p₀⟩ = cos(p₀x/ħ)/√(2πħ)(p₀ = 3, 가로축 x, −3~3) — 모든 x에 고르게 퍼짐. 오른쪽 아래: δ(p − p₀) 화살표. 가운데에 "⟨x|p⟩ = e^{ipx/ħ}/√(2πħ)가 두 기저를 잇는 변환 행렬"이라고 적는다. -->
+
+#### 예제 7 — 무한 우물 바닥 상태의 운동량 분포
+
+무한 우물($0<x<a$)의 바닥 상태 $\psi_1=\sqrt{2/a}\,\sin(\pi x/a)$ 에서 (1) $\lvert\phi_1(p)\rvert^2$ 을 구하시오. (2) 이 분포의 최댓값은 어디인가? 고전적으로 기대하는 $p=\pm\pi\hbar/a$ 와 비교하시오. (3) $\lvert p\rvert<\pi\hbar/a$ 로 측정될 확률은 0.698이다(수치 적분). $\langle p^2\rangle$ 을 운동량 표현으로 계산하면 얼마가 나와야 하는가?
+
+**풀이**
+(1) $u=pa/\hbar$ 로 쓰면 $\int_0^a\sin\tfrac{\pi x}{a}e^{-ipx/\hbar}dx=\dfrac{a\pi(1+e^{-iu})}{\pi^2-u^2}$ 이고 $\lvert1+e^{-iu}\rvert^2=4\cos^2(u/2)$ 이므로
+
+$$
+\lvert\phi_1(p)\rvert^2=\frac{a}{\hbar}\cdot\frac{4\pi\cos^2(pa/2\hbar)}{\big[\pi^2-(pa/\hbar)^2\big]^2}
+$$
+
+($u=\pm\pi$ 에서는 분모와 분자가 함께 0이 되어 유한한 값 $a/4\pi\hbar$ 를 가진다.)
+(2) $u=0$ 에서 $\tfrac{a}{\hbar}\cdot\tfrac{4}{\pi^3}=0.129\,a/\hbar$ 로 가장 크고, $u=\pm\pi$ 에서는 $0.080\,a/\hbar$ 이다.
+(3) $\langle p^2\rangle=2m\langle H\rangle=2mE_1=\pi^2\hbar^2/a^2$. 수치로 $\int p^2\lvert\phi_1\rvert^2dp$ 를 계산해도 $9.87\,\hbar^2/a^2$ 가 나온다.
+
+**의미** 우물 속 입자는 '오른쪽으로 $\pi\hbar/a$ 또는 왼쪽으로 $\pi\hbar/a$' 로 움직이는 것처럼 보이지만($\sin$ 은 두 평면파의 합), 운동량 측정 분포는 0에서 가장 크다. 우물 밖에서 파동 함수가 0으로 잘린 탓에 두 평면파 성분이 넓게 번지고 서로 겹치기 때문이다. 양자수가 커질수록 분포의 봉우리가 $\pm n\pi\hbar/a$ 로 옮겨 가며 고전적 그림이 돌아온다(문제 14).
+
+#### ✔ 바로 확인
+
+1. (O/X) $\lvert p\rangle$ 은 힐베르트 공간 안의 정규화된 상태이다.
+2. $\langle x\vert\hat x^2\vert\psi\rangle$ 과 $\langle p\vert\hat x\vert\psi\rangle$ 을 쓰시오.
+3. 빈칸: $\hat T(a)=e^{-i\hat pa/\hbar}$ 에 대해 $\langle x\vert\hat T(a)\vert\psi\rangle=(\quad)$.
+
+<details>
+<summary>정답</summary>
+
+1. X — $\langle p\vert p\rangle=\delta(0)$ 이 발산한다. 델타 정규화되는 이상화된 기저이다.
+2. $x^2\psi(x)$, $i\hbar\,\partial\phi/\partial p$
+3. $\psi(x-a)$ — 상태 전체가 $+a$ 만큼 옮겨진다.
+
+</details>
+
+### ⑥ 교환자, 양립하는 관측량과 공통 고유 상태
+
+#### 교환자의 대수
+
+교환자 $[\hat A,\hat B]=\hat A\hat B-\hat B\hat A$ 는 고전역학 9의 푸아송 괄호와 같은 규칙(반대칭, 선형성, 곱의 규칙 $[\hat A,\hat B\hat C]=[\hat A,\hat B]\hat C+\hat B[\hat A,\hat C]$, 야코비 항등식)을 따른다. 두 에르미트 연산자의 교환자는 반에르미트이므로 $[\hat A,\hat B]=i\hat C$ ($\hat C$ 에르미트)로 쓸 수 있다. $[\hat x,\hat p]=i\hbar$ 에서는 $\hat C=\hbar\hat 1$ 이다.
+
+#### 정리: 교환하는 관측량은 공통 고유 기저를 가진다
+
+**(가) 공통 고유 기저가 있으면 교환한다.** 기저의 모든 켓에서 $\hat A\hat B\lvert n\rangle=a_nb_n\lvert n\rangle=\hat B\hat A\lvert n\rangle$ 이고, 기저에서 성립하면 모든 켓에서 성립한다.
+
+**(나) 교환하면 공통 고유 기저를 고를 수 있다.** $[\hat A,\hat B]=0$, $\hat A\lvert a\rangle=a\lvert a\rangle$ 이라 하자. 그러면
+
+$$
+\hat A\big(\hat B\lvert a\rangle\big)=\hat B\hat A\lvert a\rangle=a\big(\hat B\lvert a\rangle\big)
+$$
+
+이므로 $\hat B\lvert a\rangle$ 도 고유값 $a$ 의 고유 켓이다. $\hat B$ 는 $\hat A$ 의 각 고유 공간을 **자기 자신으로** 보낸다.
+- $a$ 가 축퇴되지 않았으면 그 고유 공간은 1차원이므로 $\hat B\lvert a\rangle\propto\lvert a\rangle$, 곧 $\lvert a\rangle$ 은 이미 $\hat B$ 의 고유 켓이다.
+- $a$ 가 $g$ 겹 축퇴되었으면 $\hat B$ 는 그 $g$ 차원 고유 공간 안의 에르미트 연산자($g\times g$ 에르미트 행렬)이다. 이 행렬을 대각화하면(스펙트럼 정리) 그 공간 안에 $\hat B$ 의 고유 켓 $g$ 개가 나오고, 이들은 모두 여전히 $\hat A$ 의 고유값 $a$ 를 가진다.
+모든 고유 공간에서 이렇게 하면 $\hat A$ 와 $\hat B$ 의 공통 고유 기저 $\lvert a,b\rangle$ 가 얻어진다.
+
+교환하는 관측량은 차례로 재도 서로의 결과를 지우지 않으므로 **양립한다**(compatible)고 한다. 공통 고유 켓을 하나로 정해 줄 때까지 양립하는 관측량을 모은 것을 **완전한 교환 관측량 집합**(CSCO)이라 하고, 그 고유값들이 상태의 이름표, 곧 **양자수**가 된다. 수소 원자의 $\lvert n,l,m_l\rangle$ 은 $\{\hat H,\hat L^2,\hat L_z\}$ 의 공통 고유 켓이다(「3차원 문제와 수소 원자」).
+
+교환하지 않는 관측량에 대해 흔한 착각은 "공통 고유 켓이 하나도 없다"는 것이다. 공통 고유 **기저**가 없을 뿐, 몇몇 공통 고유 켓은 있을 수 있다. 예를 들어 「각운동량」에서 $l=0$ 상태는 $[\hat L_x,\hat L_y]\ne0$ 인데도 세 성분 모두의 고유 켓이다(고유값 0).
+
+#### 예제 8 — 자유 입자의 축퇴는 왜 생기는가
+
+1차원 자유 입자 $\hat H=\hat p^2/2m$ 과 운동량 $\hat p$, 반전 연산자 $\hat\Pi$ ($\langle x\vert\hat\Pi\vert\psi\rangle=\psi(-x)$)를 생각하자. (1) $[\hat H,\hat p]$, $[\hat H,\hat\Pi]$ 를 구하시오. (2) $\hat\Pi\hat p\hat\Pi=-\hat p$ 임을 보이고, $\hat p$ 와 $\hat\Pi$ 는 교환하지 않음을 보이시오. (3) 이 결과로 $E>0$ 인 에너지 준위가 2겹 축퇴임을 설명하시오.
+
+**풀이**
+(1) $\hat p^2$ 은 $\hat p$ 와 교환하므로 $[\hat H,\hat p]=0$. 위치 표현에서 $\hat\Pi\hat H\psi=-\tfrac{\hbar^2}{2m}\psi''(-x)=\hat H\hat\Pi\psi$ 이므로 $[\hat H,\hat\Pi]=0$.
+(2) $\hat\Pi\hat p\hat\Pi\psi$: 먼저 $\psi(-x)$, 미분하면 $-i\hbar\,\tfrac{d}{dx}\psi(-x)=i\hbar\psi'(-x)$, 다시 반전하면 $i\hbar\psi'(x)=-\hat p\psi$. $\hat\Pi^2=\hat 1$ 이므로 $\hat p\hat\Pi=-\hat\Pi\hat p$, 곧 $\{\hat p,\hat\Pi\}=0$ 이고 $[\hat p,\hat\Pi]=2\hat p\hat\Pi\ne0$.
+(3) $\hat H$ 의 고유 켓 $\lvert E\rangle$ 을 $\hat p$ 의 고유 켓 $\lvert p\rangle$ 로 고르면 $\hat\Pi\lvert p\rangle$ 은 운동량 $-p$ 의 켓이면서 같은 에너지를 가진다. $p\ne0$ 이면 $\lvert p\rangle$ 와 $\lvert-p\rangle$ 은 다른 켓이므로 준위는 적어도 2겹이다.
+
+**의미** 해밀토니안과 교환하지만 **서로는** 교환하지 않는 두 대칭이 있으면 축퇴가 반드시 생긴다. 같은 에너지 공간에서 공통 고유 기저를 $\{\lvert p\rangle,\lvert-p\rangle\}$ ($\hat H$, $\hat p$ 의 CSCO)로 고를 수도 있고, $\{\cos px/\hbar,\ \sin px/\hbar\}$ ($\hat H$, $\hat\Pi$)로 고를 수도 있다. 같은 축퇴 공간 안의 기저 바꾸기일 뿐이다.
+
+<!-- 그림 요청: 자유 입자의 축퇴. 가로축 p(−3~3), 세로축 E = p²/2m 포물선. E = 2(임의 단위)에서 가로선을 긋고 포물선과 만나는 두 점 p = ±2에 |+p⟩, |−p⟩ 이름표. 두 점 사이를 잇는 양쪽 화살표에 "반전 Π̂"라고 적는다. 오른쪽에 같은 에너지 공간의 두 기저를 나란히 적는다: {|+p⟩, |−p⟩}(Ĥ, p̂의 공통 고유 켓)와 {cos, sin}(Ĥ, Π̂의 공통 고유 켓, 고유값 Π = +1, −1). -->
+
+#### 예제 9 — 교환자 계산 연습
+
+(1) $[\hat x,\hat p^n]=i\hbar n\hat p^{n-1}$ 을 수학적 귀납법으로 보이시오. (2) 조화 진동자 $\hat H=\tfrac{\hat p^2}{2m}+\tfrac12m\omega^2\hat x^2$ 에서 $[\hat H,\hat x\hat p]$ 를 구하고, 정상 상태에서 $\langle T\rangle=\langle V\rangle$ 임을 보이시오. (3) $x_0=\sqrt{\hbar/m\omega}$ 일 때 $\hat a=\tfrac{1}{\sqrt2}\big(\hat x/x_0+ix_0\hat p/\hbar\big)$ 에 대해 $[\hat a,\hat a^\dagger]$ 와 $[\hat H,\hat a]$ 를 구하시오.
+
+**풀이**
+(1) $n=1$ 은 성립. $[\hat x,\hat p^{n+1}]=[\hat x,\hat p^n]\hat p+\hat p^n[\hat x,\hat p]=i\hbar n\hat p^n+i\hbar\hat p^n=i\hbar(n+1)\hat p^n$.
+(2) $[\hat p^2,\hat x\hat p]=[\hat p^2,\hat x]\hat p=-2i\hbar\hat p^2$, $[\hat x^2,\hat x\hat p]=\hat x[\hat x^2,\hat p]=2i\hbar\hat x^2$. 따라서 $[\hat H,\hat x\hat p]=-2i\hbar\big(\tfrac{\hat p^2}{2m}-\tfrac12m\omega^2\hat x^2\big)=-2i\hbar(\hat T-\hat V)$. 정상 상태 $\lvert E\rangle$ 에서 $\langle E\vert[\hat H,\hat Q]\vert E\rangle=(E-E)\langle E\vert\hat Q\vert E\rangle=0$ 이므로 $\langle T\rangle=\langle V\rangle$ (비리얼 정리).
+(3) $\hat a^\dagger=\tfrac{1}{\sqrt2}(\hat x/x_0-ix_0\hat p/\hbar)$. $[\hat a,\hat a^\dagger]=\tfrac12\big(-\tfrac{i}{\hbar}[\hat x,\hat p]+\tfrac{i}{\hbar}[\hat p,\hat x]\big)=\tfrac12(1+1)=1$. $\hat H=\tfrac{\hbar\omega}{2}\big(\hat x^2/x_0^2+x_0^2\hat p^2/\hbar^2\big)$ 를 쓰면 $[\hat x^2,\hat p]=2i\hbar\hat x$, $[\hat p^2,\hat x]=-2i\hbar\hat p$ 에서 $[\hat H,\hat a]=-\hbar\omega\,\hat a$.
+
+**의미** (2)는 연산자 하나로 얻은 비리얼 정리이다. (3)의 두 교환자 $[\hat a,\hat a^\dagger]=1$, $[\hat H,\hat a]=-\hbar\omega\hat a$ 가 무엇을 낳는지, 곧 $\hat a$ 가 에너지를 $\hbar\omega$ 씩 깎는 사다리라는 것과 그로부터 준위 전체를 대수적으로 얻는 과정은 다음 단원 「조화 진동자와 연산자 방법」의 주제이다.
+
+#### ✔ 바로 확인
+
+1. (O/X) 교환하지 않는 두 관측량은 공통 고유 켓을 하나도 가질 수 없다.
+2. $[\hat x\hat p,\hat p]$ 를 구하시오.
+3. 빈칸: 상태의 이름표가 되는 양립하는 관측량의 최소 모임을 (    )이라 한다.
+
+<details>
+<summary>정답</summary>
+
+1. X — 공통 고유 **기저**가 없을 뿐, $l=0$ 상태처럼 공통 고유 켓이 있을 수 있다.
+2. $i\hbar\hat p$ — $[\hat x,\hat p]\hat p$.
+3. 완전한 교환 관측량 집합(CSCO)
+
+</details>
+
