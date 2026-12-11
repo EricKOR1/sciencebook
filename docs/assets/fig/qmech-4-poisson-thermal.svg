@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" aria-labelledby="t-qmech-4-poisson-thermal d-qmech-4-poisson-thermal">
+  <title id="t-qmech-4-poisson-thermal">그림 양자역학 4-6 결맞는 상태와 열적 상태의 수 분포</title>
+  <desc id="d-qmech-4-poisson-thermal">평균 수가 똑같이 4인 두 분포. 결맞는 상태(파랑)는 푸아송 분포 P(n) = e⁻⁴4ⁿ/n! 로 n = 3, 4 에서 가장 크고 σₙ = 2 이다. 열적 상태(주황)는 P(n) = (1/5)(4/5)ⁿ 로 n = 0 이 가장 많고 꼬리가 길어 σₙ = √20 ≈ 4.5 이다.</desc>
+  <style>
+    .q4pt-sink{fill:none;stroke:var(--fig-ink)}
+    .q4pt-fink{fill:var(--fig-ink);stroke:none}
+    .q4pt-tink{fill:var(--fig-ink)}
+    .q4pt-smuted{fill:none;stroke:var(--fig-muted)}
+    .q4pt-fmuted{fill:var(--fig-muted);stroke:none}
+    .q4pt-tmuted{fill:var(--fig-muted)}
+    .q4pt-sline{fill:none;stroke:var(--fig-line)}
+    .q4pt-fline{fill:var(--fig-line);stroke:none}
+    .q4pt-tline{fill:var(--fig-line)}
+    .q4pt-sblue{fill:none;stroke:var(--fig-blue)}
+    .q4pt-fblue{fill:var(--fig-blue);stroke:none}
+    .q4pt-tblue{fill:var(--fig-blue)}
+    .q4pt-sred{fill:none;stroke:var(--fig-red)}
+    .q4pt-fred{fill:var(--fig-red);stroke:none}
+    .q4pt-tred{fill:var(--fig-red)}
+    .q4pt-sgreen{fill:none;stroke:var(--fig-green)}
+    .q4pt-fgreen{fill:var(--fig-green);stroke:none}
+    .q4pt-tgreen{fill:var(--fig-green)}
+    .q4pt-samber{fill:none;stroke:var(--fig-amber)}
+    .q4pt-famber{fill:var(--fig-amber);stroke:none}
+    .q4pt-tamber{fill:var(--fig-amber)}
+    .q4pt-sviolet{fill:none;stroke:var(--fig-violet)}
+    .q4pt-fviolet{fill:var(--fig-violet);stroke:none}
+    .q4pt-tviolet{fill:var(--fig-violet)}
+    .q4pt-steal{fill:none;stroke:var(--fig-teal)}
+    .q4pt-fteal{fill:var(--fig-teal);stroke:none}
+    .q4pt-tteal{fill:var(--fig-teal)}
+    .q4pt-saccent{fill:none;stroke:var(--fig-accent)}
+    .q4pt-faccent{fill:var(--fig-accent);stroke:none}
+    .q4pt-taccent{fill:var(--fig-accent)}
+    .q4pt-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .q4pt-fsred{fill:var(--fig-soft-red);stroke:none}
+    .q4pt-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .q4pt-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .q4pt-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .q4pt-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .q4pt-fpaper{fill:var(--fig-paper)}
+    .q4pt-fpanel{fill:var(--fig-panel)}
+    .q4pt-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .q4pt-it{font-style:italic}
+    .q4pt-b{font-weight:600}
+  </style>
+  <line x1="80.0" y1="300.0" x2="690.0" y2="300.0" class="q4pt-sink" style="stroke-width:1.3"/>
+  <line x1="80.0" y1="30.0" x2="80.0" y2="300.0" class="q4pt-sink" style="stroke-width:1.3"/>
+  <line x1="107.7" y1="300.0" x2="107.7" y2="305.0" class="q4pt-sink" style="stroke-width:1"/>
+  <text x="107.7" y="319.0" class="q4pt-tink" style="font-size:15px" text-anchor="middle">0</text>
+  <line x1="153.9" y1="300.0" x2="153.9" y2="305.0" class="q4pt-sink" style="stroke-width:1"/>
+  <text x="153.9" y="319.0" class="q4pt-tink" style="font-size:15px" text-anchor="middle">1</text>
+  <line x1="200.2" y1="300.0" x2="200.2" y2="305.0" class="q4pt-sink" style="stroke-width:1"/>
+  <text x="200.2" y="319.0" class="q4pt-tink" style="font-size:15px" text-anchor="middle">2</text>
+  <line x1="246.4" y1="300.0" x2="246.4" y2="305.0" class="q4pt-sink" style="stroke-width:1"/>
+  <text x="246.4" y="319.0" class="q4pt-tink" style="font-size:15px" text-anchor="middle">3</text>
+  <line x1="292.6" y1="300.0" x2="292.6" y2="305.0" class="q4pt-sink" style="stroke-width:1"/>
+  <text x="292.6" y="319.0" class="q4pt-tink" style="font-size:15px" text-anchor="middle">4</text>
+  <line x1="338.8" y1="300.0" x2="338.8" y2="305.0" class="q4pt-sink" style="stroke-width:1"/>
+  <text x="338.8" y="319.0" class="q4pt-tink" style="font-size:15px" text-anchor="middle">5</text>
+  <line x1="385.0" y1="300.0" x2="385.0" y2="305.0" class="q4pt-sink" style="stroke-width:1"/>
+  <text x="385.0" y="319.0" class="q4pt-tink" style="font-size:15px" text-anchor="middle">6</text>
+  <line x1="431.2" y1="300.0" x2="431.2" y2="305.0" class="q4pt-sink" style="stroke-width:1"/>
+  <text x="431.2" y="319.0" class="q4pt-tink" style="font-size:15px" text-anchor="middle">7</text>
+  <line x1="477.4" y1="300.0" x2="477.4" y2="305.0" class="q4pt-sink" style="stroke-width:1"/>
+  <text x="477.4" y="319.0" class="q4pt-tink" style="font-size:15px" text-anchor="middle">8</text>
+  <line x1="523.6" y1="300.0" x2="523.6" y2="305.0" class="q4pt-sink" style="stroke-width:1"/>
+  <text x="523.6" y="319.0" class="q4pt-tink" style="font-size:15px" text-anchor="middle">9</text>
+  <line x1="569.8" y1="300.0" x2="569.8" y2="305.0" class="q4pt-sink" style="stroke-width:1"/>
+  <text x="569.8" y="319.0" class="q4pt-tink" style="font-size:15px" text-anchor="middle">10</text>
+  <line x1="616.1" y1="300.0" x2="616.1" y2="305.0" class="q4pt-sink" style="stroke-width:1"/>
+  <text x="616.1" y="319.0" class="q4pt-tink" style="font-size:15px" text-anchor="middle">11</text>
+  <line x1="662.3" y1="300.0" x2="662.3" y2="305.0" class="q4pt-sink" style="stroke-width:1"/>
+  <text x="662.3" y="319.0" class="q4pt-tink" style="font-size:15px" text-anchor="middle">12</text>
+  <line x1="75.0" y1="300.0" x2="80.0" y2="300.0" class="q4pt-sink" style="stroke-width:1"/>
+  <text x="72.0" y="304.5" class="q4pt-tink" style="font-size:15px" text-anchor="end">0</text>
+  <line x1="75.0" y1="246.0" x2="80.0" y2="246.0" class="q4pt-sink" style="stroke-width:1"/>
+  <text x="72.0" y="250.5" class="q4pt-tink" style="font-size:15px" text-anchor="end">0.05</text>
+  <line x1="75.0" y1="192.0" x2="80.0" y2="192.0" class="q4pt-sink" style="stroke-width:1"/>
+  <text x="72.0" y="196.5" class="q4pt-tink" style="font-size:15px" text-anchor="end">0.10</text>
+  <line x1="75.0" y1="138.0" x2="80.0" y2="138.0" class="q4pt-sink" style="stroke-width:1"/>
+  <text x="72.0" y="142.5" class="q4pt-tink" style="font-size:15px" text-anchor="end">0.15</text>
+  <line x1="75.0" y1="84.0" x2="80.0" y2="84.0" class="q4pt-sink" style="stroke-width:1"/>
+  <text x="72.0" y="88.5" class="q4pt-tink" style="font-size:15px" text-anchor="end">0.20</text>
+  <line x1="75.0" y1="30.0" x2="80.0" y2="30.0" class="q4pt-sink" style="stroke-width:1"/>
+  <text x="72.0" y="34.5" class="q4pt-tink" style="font-size:15px" text-anchor="end">0.25</text>
+  <line x1="80.0" y1="246.0" x2="690.0" y2="246.0" class="q4pt-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="80.0" y1="192.0" x2="690.0" y2="192.0" class="q4pt-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="80.0" y1="138.0" x2="690.0" y2="138.0" class="q4pt-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="80.0" y1="84.0" x2="690.0" y2="84.0" class="q4pt-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="80.0" y1="30.0" x2="690.0" y2="30.0" class="q4pt-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <rect x="91.1" y="280.2" width="16.6" height="19.8" rx="0" class="q4pt-fblue" style="stroke:none"/>
+  <rect x="107.7" y="84.0" width="16.6" height="216.0" rx="0" class="q4pt-famber" style="stroke:none"/>
+  <rect x="137.3" y="220.9" width="16.6" height="79.1" rx="0" class="q4pt-fblue" style="stroke:none"/>
+  <rect x="153.9" y="127.2" width="16.6" height="172.8" rx="0" class="q4pt-famber" style="stroke:none"/>
+  <rect x="183.5" y="141.8" width="16.6" height="158.2" rx="0" class="q4pt-fblue" style="stroke:none"/>
+  <rect x="200.2" y="161.8" width="16.6" height="138.2" rx="0" class="q4pt-famber" style="stroke:none"/>
+  <rect x="229.7" y="89.0" width="16.6" height="211.0" rx="0" class="q4pt-fblue" style="stroke:none"/>
+  <rect x="246.4" y="189.4" width="16.6" height="110.6" rx="0" class="q4pt-famber" style="stroke:none"/>
+  <rect x="275.9" y="89.0" width="16.6" height="211.0" rx="0" class="q4pt-fblue" style="stroke:none"/>
+  <rect x="292.6" y="211.5" width="16.6" height="88.5" rx="0" class="q4pt-famber" style="stroke:none"/>
+  <rect x="322.2" y="131.2" width="16.6" height="168.8" rx="0" class="q4pt-fblue" style="stroke:none"/>
+  <rect x="338.8" y="229.2" width="16.6" height="70.8" rx="0" class="q4pt-famber" style="stroke:none"/>
+  <rect x="368.4" y="187.5" width="16.6" height="112.5" rx="0" class="q4pt-fblue" style="stroke:none"/>
+  <rect x="385.0" y="243.4" width="16.6" height="56.6" rx="0" class="q4pt-famber" style="stroke:none"/>
+  <rect x="414.6" y="235.7" width="16.6" height="64.3" rx="0" class="q4pt-fblue" style="stroke:none"/>
+  <rect x="431.2" y="254.7" width="16.6" height="45.3" rx="0" class="q4pt-famber" style="stroke:none"/>
+  <rect x="460.8" y="267.8" width="16.6" height="32.2" rx="0" class="q4pt-fblue" style="stroke:none"/>
+  <rect x="477.4" y="263.8" width="16.6" height="36.2" rx="0" class="q4pt-famber" style="stroke:none"/>
+  <rect x="507.0" y="285.7" width="16.6" height="14.3" rx="0" class="q4pt-fblue" style="stroke:none"/>
+  <rect x="523.6" y="271.0" width="16.6" height="29.0" rx="0" class="q4pt-famber" style="stroke:none"/>
+  <rect x="553.2" y="294.3" width="16.6" height="5.7" rx="0" class="q4pt-fblue" style="stroke:none"/>
+  <rect x="569.8" y="276.8" width="16.6" height="23.2" rx="0" class="q4pt-famber" style="stroke:none"/>
+  <rect x="599.4" y="297.9" width="16.6" height="2.1" rx="0" class="q4pt-fblue" style="stroke:none"/>
+  <rect x="616.1" y="281.4" width="16.6" height="18.6" rx="0" class="q4pt-famber" style="stroke:none"/>
+  <rect x="645.6" y="299.3" width="16.6" height="0.7" rx="0" class="q4pt-fblue" style="stroke:none"/>
+  <rect x="662.3" y="285.2" width="16.6" height="14.8" rx="0" class="q4pt-famber" style="stroke:none"/>
+  <text x="24.0" y="165.0" class="q4pt-tink" style="font-size:16px" text-anchor="middle" transform="rotate(-90 24.0 165.0)"><tspan style="font-style:italic">P</tspan>(<tspan style="font-style:italic">n</tspan>)</text>
+  <text x="385.0" y="352.0" class="q4pt-tink" style="font-size:16px" text-anchor="middle">수 <tspan style="font-style:italic">n</tspan></text>
+  <rect x="440.5" y="46.0" width="18.0" height="14.0" rx="0" class="q4pt-fblue" style="stroke:none"/>
+  <text x="466.5" y="58.0" class="q4pt-tink" style="font-size:16px" text-anchor="start">결맞는 상태 <tspan style="font-style:italic">σ</tspan><tspan dy="5" style="font-size:12px"><tspan style="font-style:italic">n</tspan></tspan><tspan dy="-5">​</tspan> = 2</text>
+  <rect x="440.5" y="74.0" width="18.0" height="14.0" rx="0" class="q4pt-famber" style="stroke:none"/>
+  <text x="466.5" y="86.0" class="q4pt-tink" style="font-size:16px" text-anchor="start">열적 상태 <tspan style="font-style:italic">σ</tspan><tspan dy="5" style="font-size:12px"><tspan style="font-style:italic">n</tspan></tspan><tspan dy="-5">​</tspan> = √20 ≈ 4.5</text>
+  <text x="440.5" y="118.0" class="q4pt-tmuted" style="font-size:15px" text-anchor="start">두 분포 모두 평균 ⟨<tspan style="font-style:italic">n</tspan>⟩ = 4</text>
+</svg>
