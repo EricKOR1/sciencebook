@@ -756,7 +756,7 @@ $$
 
 **풀이**
 (1) 확률 $\tfrac12$, $\tfrac12$ 로 $E_1$, $4E_1$ 이므로 $\sigma_E=\tfrac12(E_2-E_1)=\tfrac32E_1=0.564\ \mathrm{eV}$.
-(2) $\langle\hat x\rangle=\tfrac12(x_{11}+x_{22})+\mathrm{Re}\big(x_{12}e^{-i\omega t}\big)=\tfrac a2-0.180a\cos\omega t$ (예제 2의 $x_{12}$). $\lvert d\langle x\rangle/dt\rvert=0.180a\,\omega\lvert\sin\omega t\rvert$, $\sigma_E=\hbar\omega/2$ 이므로 $\sigma_E\sigma_x\ge\tfrac\hbar2\lvert d\langle x\rangle/dt\rvert$ 는 $\sigma_x\ge0.180a\lvert\sin\omega t\rvert$ 이다. 실제 $\sigma_x(t)$ 를 계산하면 언제나 $0.18a$ 이상이다(그림).
+(2) $\langle\hat x\rangle=\tfrac12(x_{11}+x_{22})+\mathrm{Re}\big(x_{12}e^{-i\omega t}\big)=\tfrac a2-0.180a\cos\omega t$ (예제 2의 $x_{12}$). $\lvert d\langle x\rangle/dt\rvert=0.180a\,\omega\lvert\sin\omega t\rvert$, $\sigma_E=\hbar\omega/2$ 이므로 $\sigma_E\sigma_x\ge\tfrac\hbar2\lvert d\langle x\rangle/dt\rvert$ 는 $\sigma_x\ge0.180a\lvert\sin\omega t\rvert$ 이다. 실제로 $\sigma_x(t)$ 를 계산하면 $0.139a$ 와 $0.227a$ 사이에서 출렁이며, 모든 순간에 이 하한보다 크다(그림).
 (3) $\langle\psi(0)\vert\psi(t)\rangle=\tfrac12(e^{-iE_1t/\hbar}+e^{-iE_2t/\hbar})$ 이므로 $S=\cos^2(\omega t/2)$. 처음으로 0이 되는 때는 $t_\perp=\pi/\omega=\pi\hbar/(E_2-E_1)=\pi\hbar/2\sigma_E$ 로 하한과 **정확히 같다**. 값은 $t_\perp=h/(2\times1.128\ \mathrm{eV})=1.83\ \mathrm{fs}$.
 
 **의미** 같은 무게로 섞인 두 상태는 양자역학이 허락하는 가장 빠른 속도로 변한다. 에너지 퍼짐이 같아도 여러 상태에 흩어져 있으면 직교 시간은 하한보다 길어진다. 양자 컴퓨터의 연산 하나에 필요한 최소 시간을 어림할 때 이 한계가 쓰인다.
@@ -783,7 +783,7 @@ $$
 
 1. X — 시간 연산자는 없다. 다른 관측량의 변화 속도로 $\Delta t$ 를 정의한 만델스탐–탐 관계이다.
 2. 무한대 — 모든 기댓값이 일정하다.
-3. $\pi\hbar/2\sigma_E=\pi\times6.582\times10^{-13}\ \mathrm{eV\cdot s}/(2\times1.0)\approx1.0\times10^{-12}\ \mathrm{s}$ — 약 1 ps.
+3. $\pi\hbar/2\sigma_E=\pi\times6.582\times10^{-13}\ \mathrm{meV\cdot s}/(2\times1.0\ \mathrm{meV})\approx1.0\times10^{-12}\ \mathrm{s}$ — 약 1 ps.
 
 </details>
 

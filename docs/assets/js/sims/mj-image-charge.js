@@ -1,7 +1,7 @@
 /* 전자기학 2 전위를 구하는 방법: 영상 전하 탐색기(2D 단면) — 접지된 평면, 접지·고립된 도체 구 */
 Sims.register('mj-image-charge', {
   title: '영상 전하 탐색기 — 도체 앞의 점전하',
-  caption: '도체를 고르고 점전하 q 를 위아래로 끌어(또는 거리 슬라이더로) 옮겨 보자. 실제 영역(도체 바깥)의 전기력선과 등전위선은 실제 전하와 영상 전하의 장을 더해 계산했고, 도체 표면에서는 전기력선이 늘 수직이다. 오른쪽 위는 표면 유도 전하 밀도 σ, 오른쪽 아래는 q 가 받는 힘 F(위쪽 +는 척력, 아래쪽 −는 인력)를 거리에 따라 그린 것이며, 구에서 점선은 표면까지 거리 x = a − R 를 쓴 평면 공식 −kq²/4x² 이다. 구의 반지름은 R = 10 cm, 전하의 단위는 nC 로 잡았다. 고립·전하 Q 에서 q 와 Q 를 같은 부호로 두고 전하를 구에 가까이 가져가면 힘의 부호가 바뀌는 거리를 찾을 수 있다. 영상 전하는 도체 안(실재하지 않는 곳)에 둔 계산 도구이다.',
+  caption: '도체를 고르고 점전하 q 를 위아래로 끌어(또는 거리 슬라이더로) 옮겨 보자. 실제 영역(도체 바깥)의 전기력선과 등전위선은 실제 전하와 영상 전하의 장을 더해 계산했고, 도체 표면에서는 전기력선이 늘 수직이다. "σ (nC/m²)" 그래프는 표면 유도 전하 밀도를, "F" 그래프는 q 가 받는 힘(+는 척력, −는 인력)을 거리에 따라 그린 것이며, 구에서 점선은 표면까지 거리 x = a − R 를 쓴 평면 공식 −kq²/4x² 이다. 구의 반지름은 R = 10 cm, 전하의 단위는 nC 로 잡았다. 고립·전하 Q 에서 q 와 Q 를 같은 부호로 두고 전하를 구에 가까이 가져가면 힘의 부호가 바뀌는 거리를 찾을 수 있다. 영상 전하는 도체 안(실재하지 않는 곳)에 둔 계산 도구이다.',
   init: function (api) {
     var K = 8.988e9, Rm = 0.10, NC = 1e-9;          // 쿨롱 상수, 구의 반지름(m), 전하 단위
     var st = { mode: 'gnd', q: 1.0, Q: 1.0, a: 2.0, img: true };
@@ -147,8 +147,12 @@ Sims.register('mj-image-charge', {
         label(T, t, L.X(0) + 12, L.Y(c0.z) + (c0.center ? 18 : 4), T.figMuted);
       });
       ctx.fillStyle = T.figMuted; ctx.textAlign = 'left'; ctx.font = '11px ' + T.fontBody;
-      ctx.lineWidth = 3.5; ctx.strokeStyle = T.figPanel; ctx.lineJoin = 'round';
-      ['전하를 위아래로 끌어 보자', '실선 보라: 전기력선   빨강/파랑: 등전위선(+/−)'].forEach(function (t, i) { ctx.strokeText(t, m.x + 8, m.y + 16 + 15 * i); ctx.fillText(t, m.x + 8, m.y + 16 + 15 * i); });
+      var LG = ['전하를 위아래로 끌어 보자', '실선 보라: 전기력선   빨강/파랑: 등전위선(+/−)'];
+      var lgw = Math.max.apply(null, LG.map(function (t) { return ctx.measureText(t).width; })) + 12;
+      ctx.fillStyle = T.figPanel; ctx.globalAlpha = 0.88; ctx.fillRect(m.x + 2, m.y + 2, lgw, 38); ctx.globalAlpha = 1;
+      ctx.strokeStyle = T.figLine; ctx.lineWidth = 1; ctx.strokeRect(m.x + 2.5, m.y + 2.5, lgw, 38);
+      ctx.fillStyle = T.figMuted;
+      LG.forEach(function (t, i) { ctx.fillText(t, m.x + 8, m.y + 17 + 15 * i); });
       if (st.mode === 'plane') ctx.fillText('도체 (V = 0)', m.x + 8, L.Y(0) + 16);
       else { ctx.textAlign = 'center'; ctx.fillText('V = ' + (vs * Vu).toFixed(0).replace('-', '−') + ' V', L.X(0), L.Y(-0.55)); }
       graphs(T, L);

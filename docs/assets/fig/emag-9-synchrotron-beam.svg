@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" aria-labelledby="t-emag-9-synchrotron-beam d-emag-9-synchrotron-beam">
+  <title id="t-emag-9-synchrotron-beam">그림 전자기학 9-10 싱크로트론 복사의 빔과 섬광</title>
+  <desc id="d-emag-9-synchrotron-beam">왼쪽: 위에서 본 반지름 ρ 의 원궤도와 전자. 복사는 속도 방향(접선)으로 반각 약 1/γ 의 좁은 원뿔로 나간다(여기서는 10° 로 과장). 원뿔이 먼 관측자를 스칠 때만 빛이 닿는다. 오른쪽: 궤도면 위 먼 관측자가 받는 전기장(가속도장)을 β = 0.9 의 원운동에 대해 계산한 것. 회전 주기 2πρ/v 마다 폭 약 ρ/cγ³ 의 좁은 펄스가 반복된다.</desc>
+  <style>
+    .e9sy-ax{stroke:var(--fig-ink);stroke-width:1.4;fill:none}
+    .e9sy-grid{stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:3 4;fill:none}
+    .e9sy-t{font-size:15px;fill:var(--fig-ink)}
+    .e9sy-s{font-size:15px;fill:var(--fig-muted)}
+    .e9sy-b{font-size:15px;fill:var(--fig-ink);font-weight:700}
+    .e9sy-tk{stroke:var(--fig-ink);stroke-width:1.2}
+    .e9sy-ink{stroke:var(--fig-ink);stroke-width:2.2;fill:none}
+    .e9sy-inkd{stroke:var(--fig-ink);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9sy-inkth{stroke:var(--fig-ink);stroke-width:1.2;fill:none}
+    .e9sy-fink{fill:var(--fig-ink);stroke:none}
+    .e9sy-tink{font-size:15px;fill:var(--fig-ink)}
+    .e9sy-muted{stroke:var(--fig-muted);stroke-width:2.2;fill:none}
+    .e9sy-mutedd{stroke:var(--fig-muted);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9sy-mutedth{stroke:var(--fig-muted);stroke-width:1.2;fill:none}
+    .e9sy-fmuted{fill:var(--fig-muted);stroke:none}
+    .e9sy-tmuted{font-size:15px;fill:var(--fig-muted)}
+    .e9sy-line{stroke:var(--fig-line);stroke-width:2.2;fill:none}
+    .e9sy-lined{stroke:var(--fig-line);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9sy-lineth{stroke:var(--fig-line);stroke-width:1.2;fill:none}
+    .e9sy-fline{fill:var(--fig-line);stroke:none}
+    .e9sy-tline{font-size:15px;fill:var(--fig-line)}
+    .e9sy-blue{stroke:var(--fig-blue);stroke-width:2.2;fill:none}
+    .e9sy-blued{stroke:var(--fig-blue);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9sy-blueth{stroke:var(--fig-blue);stroke-width:1.2;fill:none}
+    .e9sy-fblue{fill:var(--fig-blue);stroke:none}
+    .e9sy-tblue{font-size:15px;fill:var(--fig-blue)}
+    .e9sy-red{stroke:var(--fig-red);stroke-width:2.2;fill:none}
+    .e9sy-redd{stroke:var(--fig-red);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9sy-redth{stroke:var(--fig-red);stroke-width:1.2;fill:none}
+    .e9sy-fred{fill:var(--fig-red);stroke:none}
+    .e9sy-tred{font-size:15px;fill:var(--fig-red)}
+    .e9sy-green{stroke:var(--fig-green);stroke-width:2.2;fill:none}
+    .e9sy-greend{stroke:var(--fig-green);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9sy-greenth{stroke:var(--fig-green);stroke-width:1.2;fill:none}
+    .e9sy-fgreen{fill:var(--fig-green);stroke:none}
+    .e9sy-tgreen{font-size:15px;fill:var(--fig-green)}
+    .e9sy-amber{stroke:var(--fig-amber);stroke-width:2.2;fill:none}
+    .e9sy-amberd{stroke:var(--fig-amber);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9sy-amberth{stroke:var(--fig-amber);stroke-width:1.2;fill:none}
+    .e9sy-famber{fill:var(--fig-amber);stroke:none}
+    .e9sy-tamber{font-size:15px;fill:var(--fig-amber)}
+    .e9sy-violet{stroke:var(--fig-violet);stroke-width:2.2;fill:none}
+    .e9sy-violetd{stroke:var(--fig-violet);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9sy-violetth{stroke:var(--fig-violet);stroke-width:1.2;fill:none}
+    .e9sy-fviolet{fill:var(--fig-violet);stroke:none}
+    .e9sy-tviolet{font-size:15px;fill:var(--fig-violet)}
+    .e9sy-teal{stroke:var(--fig-teal);stroke-width:2.2;fill:none}
+    .e9sy-teald{stroke:var(--fig-teal);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9sy-tealth{stroke:var(--fig-teal);stroke-width:1.2;fill:none}
+    .e9sy-fteal{fill:var(--fig-teal);stroke:none}
+    .e9sy-tteal{font-size:15px;fill:var(--fig-teal)}
+    .e9sy-accent{stroke:var(--fig-accent);stroke-width:2.2;fill:none}
+    .e9sy-accentd{stroke:var(--fig-accent);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9sy-accentth{stroke:var(--fig-accent);stroke-width:1.2;fill:none}
+    .e9sy-faccent{fill:var(--fig-accent);stroke:none}
+    .e9sy-taccent{font-size:15px;fill:var(--fig-accent)}
+    .e9sy-softblue{fill:var(--fig-soft-blue);stroke:none}
+    .e9sy-softred{fill:var(--fig-soft-red);stroke:none}
+    .e9sy-softgreen{fill:var(--fig-soft-green);stroke:none}
+    .e9sy-softamber{fill:var(--fig-soft-amber);stroke:none}
+    .e9sy-softviolet{fill:var(--fig-soft-violet);stroke:none}
+    .e9sy-softteal{fill:var(--fig-soft-teal);stroke:none}
+    .e9sy-panel{fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1}
+    .e9sy-paper{fill:var(--fig-paper);stroke:none}
+    .e9sy-dash{stroke:var(--fig-muted);stroke-width:1.3;stroke-dasharray:5 4;fill:none}
+    .e9sy-pt{fill:var(--fig-ink);stroke:var(--fig-paper);stroke-width:1.5}
+  </style>
+  <circle cx="170" cy="200" r="120" class="e9sy-ink" style="fill:none"/>
+  <circle cx="170" cy="200" r="3" class="e9sy-fink"/>
+  <line x1="170" y1="200" x2="57.2" y2="241" class="e9sy-dash"/>
+  <text x="109.6" y="212.5" text-anchor="middle" class="e9sy-t"><tspan font-style="italic">ρ</tspan></text>
+  <path d="M57.2 241 L207.2 500.9 L109.3 536.5 Z" class="e9sy-softamber"/>
+  <line x1="57.2" y1="241" x2="207.2" y2="500.9" class="e9sy-amber"/>
+  <line x1="57.2" y1="241" x2="109.3" y2="536.5" class="e9sy-amber"/>
+  <line x1="57.2" y1="241" x2="75.3" y2="290.7" class="e9sy-green"/>
+  <path d="M77.8 297.4 L71.6 290.8 L78.2 288.4 Z" class="e9sy-fgreen"/>
+  <circle cx="57.2" cy="241" r="7" class="e9sy-fblue"/>
+  <text x="45.2" y="261" text-anchor="end" class="e9sy-tblue">전자</text>
+  <text x="87.1" y="305.2" class="e9sy-tgreen"><tspan font-weight="700">v</tspan></text>
+  <path d="M102 317.8 L113.1 323.5 L124.7 328.2 L130.6 330.2 L142.7 333.2 L148.8 334.3 L161.3 335.7 L173.7 335.9 L186.2 335 L192.4 334.1 L204.6 331.5 L216.5 327.8" class="e9sy-ink"/>
+  <path d="M216.5 327.8 L210.5 333.1 L208.5 327.2 Z" class="e9sy-fink"/>
+  <text x="143.6" y="453" class="e9sy-tamber">반각 1/γ (10° 로 과장)</text>
+  <ellipse cx="167.4" cy="543.6" rx="14" ry="8" class="e9sy-ink" style="fill:var(--fig-panel)"/>
+  <circle cx="167.4" cy="543.6" r="4" class="e9sy-fink"/>
+  <text x="167.4" y="527.6" text-anchor="middle" class="e9sy-t">관측자</text>
+  <text x="20" y="26" class="e9sy-b">위에서 본 원궤도</text>
+  <text x="486" y="26" class="e9sy-b">관측자가 받는 전기장</text>
+  <line x1="500" y1="246.9" x2="708" y2="246.9" class="e9sy-ax"/>
+  <line x1="500" y1="80" x2="500" y2="300" class="e9sy-ax"/>
+  <path d="M500 95.2 L500.5 230.4 L500.8 248.8 L501 252.5 L501.2 253.8 L501.5 253.6 L502.8 251.1 L503.9 249.9 L505.7 248.9 L508.1 248.3 L511.7 247.8 L517.1 247.6 L536.6 247.3 L558.4 247.5 L564.4 247.8 L568.4 248.2 L571 248.8 L572.8 249.8 L574 250.9 L575.4 253.6 L575.6 253.8 L575.7 253.7 L576 252 L576.2 247.9 L576.4 228.9 L576.9 95.2 L577.4 229.8 L577.7 248.4 L577.9 252.3 L578.1 253.8 L578.4 253.6 L579.8 251.1 L580.9 249.9 L582.6 248.9 L585.1 248.3 L588.8 247.8 L594.2 247.6 L614.1 247.3 L635.5 247.5 L641.4 247.8 L645.4 248.2 L647.9 248.8 L649.8 249.8 L650.9 250.9 L652.4 253.6 L652.5 253.8 L652.7 253.7 L652.9 252 L653.1 247.9 L653.4 228.9 L653.8 95.2 L654.3 227.8 L654.6 247.2 L654.7 251.6 L655 253.6 L655.1 253.8 L655.3 253.7 L656.7 251.1 L658.2 249.6 L660.1 248.7 L663 248.1 L667.6 247.7 L674.6 247.5 L700 247.3" class="e9sy-red"/>
+  <text x="710" y="251.9" class="e9sy-t"><tspan font-style="italic">t</tspan></text>
+  <text x="494" y="92" text-anchor="end" class="e9sy-t"><tspan font-style="italic">E</tspan></text>
+  <line x1="504.8" y1="86.1" x2="572.1" y2="86.1" class="e9sy-inkth"/>
+  <path d="M500 86.1 L505.5 83.7 L505.5 88.4 Z" class="e9sy-fink"/>
+  <path d="M576.9 86.1 L571.4 88.4 L571.4 83.7 Z" class="e9sy-fink"/>
+  <text x="538.5" y="78.1" text-anchor="middle" class="e9sy-t">2π<tspan font-style="italic">ρ</tspan>/<tspan font-style="italic">v</tspan></text>
+  <text x="600" y="328" text-anchor="middle" class="e9sy-t">펄스 폭 ~ <tspan font-style="italic">ρ</tspan>/<tspan font-style="italic">c</tspan>γ³</text>
+  <text x="600" y="352" text-anchor="middle" class="e9sy-s">β = 0.9 로 계산(실제 고리는</text>
+  <text x="600" y="372" text-anchor="middle" class="e9sy-s">훨씬 좁다)</text>
+</svg>

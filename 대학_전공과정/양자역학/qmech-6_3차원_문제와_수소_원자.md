@@ -549,3 +549,120 @@ $$
 
 </details>
 
+### ⑤ 파동 함수와 기댓값 — 적분 없이 구하는 $\langle r^s\rangle$
+
+지름 분포 함수 $P(r)=\lvert u\rvert^2=r^2R_{nl}^2$ 의 그림, 가장 그럴듯한 반지름, 침투는 물리화학 8 ⑨에서 다루었다. 여기서는 그 표에 결과로만 나온 기댓값들이 **어디서 오는지**를 세 가지 일반 정리로 유도한다. 결과를 먼저 모아 둔다($a=a_\mu/Z$ 로 줄여 쓴다).
+
+| 기댓값 | 결과 | 유도 방법 | 쓰이는 곳 |
+|---|---|---|---|
+| $\langle 1/r\rangle$ | $\dfrac{1}{n^2a}$ | 비리얼 정리 | 퍼텐셜 에너지, 가려막기 |
+| $\langle 1/r^2\rangle$ | $\dfrac{1}{n^3(l+\frac12)a^2}$ | 파인만–헬만 정리 | 상대론 보정(미세 구조) |
+| $\langle 1/r^3\rangle$ | $\dfrac{1}{n^3l(l+\frac12)(l+1)a^3}$ ($l\ge1$) | 크라머르스 관계 | 스핀–궤도 결합 |
+| $\langle r\rangle$ | $\dfrac{a}{2}\left[3n^2-l(l+1)\right]$ | 크라머르스 관계 | 원자 크기 |
+| $\langle r^2\rangle$ | $\dfrac{a^2n^2}{2}\left[5n^2+1-3l(l+1)\right]$ | 크라머르스 관계 | 반자성, 편극률 어림 |
+
+$\langle 1/r\rangle$ 은 $n$ 에만, $\langle 1/r^2\rangle$ 은 $l$ 에도 의존한다. 그래서 퍼텐셜 에너지(곧 전체 에너지)는 $l$ 축퇴를 지키지만, $1/r^2$ 꼴의 보정(상대론)은 $l$ 축퇴를 푼다. 「시간 무관 섭동 이론」에서 이 표를 그대로 쓴다.
+
+#### 정리 1 — 3차원 비리얼 정리
+
+정상 상태에서는 시간에 무관한 어떤 연산자 $\hat Q$ 에 대해서도 $\langle[\hat H,\hat Q]\rangle=0$ 이다($\hat H\lvert\psi\rangle=E\lvert\psi\rangle$ 을 양쪽에 쓰면 $E\langle Q\rangle-E\langle Q\rangle$). $\hat Q=\hat{\mathbf r}\cdot\hat{\mathbf p}$ 를 고르면 STEP 2의 교환자 규칙으로
+
+$$
+\begin{aligned}
+[\hat H,\hat{\mathbf r}\cdot\hat{\mathbf p}]&=\left[\frac{\hat p^2}{2m},\hat{\mathbf r}\cdot\hat{\mathbf p}\right]+[V,\hat{\mathbf r}\cdot\hat{\mathbf p}]\\
+&=-2i\hbar\,\hat T+i\hbar\,\mathbf r\cdot\nabla V
+\end{aligned}
+$$
+
+이므로 $2\langle T\rangle=\langle\mathbf r\cdot\nabla V\rangle$ 이다(「조화 진동자와 연산자 방법」의 1차원 비리얼 관계의 3차원판). $V=-Zk/r$ 이면 $\mathbf r\cdot\nabla V=Zk/r=-V$ 이므로
+
+$$
+2\langle T\rangle=-\langle V\rangle,\qquad E_n=\tfrac12\langle V\rangle=-\langle T\rangle
+$$
+
+이고, $\langle V\rangle=-Zk\langle1/r\rangle=2E_n$ 에서 $\langle1/r\rangle=Z/n^2a_\mu$ 를 얻는다. 같은 결과를 핵전하 $Z$ 를 매개변수로 보는 다음 정리로도 얻을 수 있다.
+
+#### 정리 2 — 파인만–헬만 정리
+
+해밀토니안이 매개변수 $\lambda$ 에 의존하고 $\hat H(\lambda)\lvert\psi\rangle=E(\lambda)\lvert\psi\rangle$, $\langle\psi\vert\psi\rangle=1$ 이면
+
+$$
+\frac{dE}{d\lambda}=\left\langle\psi\middle\vert\frac{\partial\hat H}{\partial\lambda}\middle\vert\psi\right\rangle
+$$
+
+이다. 증명: $E=\langle\psi\vert\hat H\vert\psi\rangle$ 을 미분하면 $\langle\partial_\lambda\psi\vert\hat H\vert\psi\rangle+\langle\psi\vert\hat H\vert\partial_\lambda\psi\rangle=E\,\partial_\lambda\langle\psi\vert\psi\rangle=0$ 이 남아 $\partial_\lambda\hat H$ 항만 남는다.
+
+**$\langle1/r^2\rangle$** 지름 방정식의 해밀토니안 $\hat H_l=\hat p_r^2/2\mu+\hbar^2l(l+1)/2\mu r^2-Zk/r$ 에서 $l$ 을 연속 매개변수로 본다(지름 방정식은 어떤 실수 $l$ 에서도 풀린다). $\partial\hat H_l/\partial l=\hbar^2(2l+1)/2\mu r^2$ 이고, $n_r$ 을 고정하면 $n=n_r+l+1$ 이므로 $\partial E/\partial l=\partial E/\partial n=Z^2\hbar^2/\mu a_\mu^2n^3$ 이다.
+
+$$
+\frac{\hbar^2(2l+1)}{2\mu}\left\langle\frac{1}{r^2}\right\rangle=\frac{Z^2\hbar^2}{\mu a_\mu^2n^3}\ \Rightarrow\ \left\langle\frac{1}{r^2}\right\rangle=\frac{Z^2}{n^3(l+\frac12)a_\mu^2}
+$$
+
+#### 정리 3 — 크라머르스 관계
+
+지름 방정식에 $r^su'$ 와 $r^{s-1}u$ 를 곱해 적분하고 부분 적분을 거듭하면(경계항은 $u(0)=0$, $u(\infty)=0$ 으로 사라진다; 문제 19), 이웃한 세 거듭제곱의 기댓값 사이에 다음 관계가 나온다.
+
+$$
+\begin{aligned}
+&\frac{s+1}{n^2}\langle r^s\rangle-(2s+1)\,a\,\langle r^{s-1}\rangle\\
+&\quad+\frac{s}{4}\left[(2l+1)^2-s^2\right]a^2\langle r^{s-2}\rangle=0
+\end{aligned}
+$$
+
+$s=0$ 에 넣으면 $\langle1/r\rangle=1/n^2a$ 가 다시 나온다. $s=1$ 이면 $(2l+1)^2-1=4l(l+1)$ 이므로
+
+$$
+\frac{2}{n^2}\langle r\rangle=3a-l(l+1)\,a^2\cdot\frac{1}{n^2a}\ \Rightarrow\ \langle r\rangle=\frac a2\left[3n^2-l(l+1)\right]
+$$
+
+$s=2$ 는 $\langle r\rangle$ 에서 $\langle r^2\rangle$ 을, $s=-1$ 은 $\langle1/r^2\rangle$ 에서 $\langle1/r^3\rangle=\langle1/r^2\rangle/[l(l+1)a]$ 를 준다. 한 번의 적분($\langle1/r\rangle$)과 한 번의 미분($\langle1/r^2\rangle$)으로 모든 거듭제곱이 사다리처럼 이어진다.
+
+#### 예제 7 — 수소 1s 의 불확정성 곱
+
+수소 1s ($a=a_0$)에서 $\langle r^2\rangle=3a_0^2$, $\langle T\rangle=E_\mathrm{R}=\hbar^2/2m_ea_0^2$ 이다. 구 대칭을 써서 $\sigma_x$, $\sigma_{p_x}$ 를 구하고 $\sigma_x\sigma_{p_x}$ 를 $\hbar/2$ 와 비교하시오.
+
+**풀이** 구 대칭이므로 $\langle x\rangle=\langle p_x\rangle=0$, $\langle x^2\rangle=\tfrac13\langle r^2\rangle=a_0^2$ → $\sigma_x=a_0$.
+$\langle p^2\rangle=2m_e\langle T\rangle=\hbar^2/a_0^2$, $\langle p_x^2\rangle=\hbar^2/3a_0^2$ → $\sigma_{p_x}=\hbar/\sqrt3\,a_0$.
+$\sigma_x\sigma_{p_x}=\hbar/\sqrt3=0.577\hbar>0.5\hbar$.
+
+**의미** 바닥 상태는 불확정성의 하한에 가깝지만 등호는 아니다(등호는 가우스 함수, 1s 는 $e^{-r}$). 반대로 '원자 크기 $\sim\sigma_x$, 운동량 $\sim\hbar/\sigma_x$' 로 에너지 $\hbar^2/2m\sigma^2-k/\sigma$ 를 최소화하면 $\sigma=a_0$, $E=-E_\mathrm{R}$ 이 나오는데, 이 어림이 정확한 답과 같아진 것은 운이 좋은 경우이다. 원자가 붕괴하지 않는 까닭이 불확정성이라는 것은 이 정도 수준에서 맞다.
+
+#### 예제 8 — 원 궤도 리드베리 상태와 대응 원리
+
+$l=n-1$ 인 상태(지름 마디가 없는 '원 궤도' 상태)에 대하여
+(1) 표의 식으로 $\langle r\rangle$, $\langle r^2\rangle$ 을 구하고 $\sigma_r/\langle r\rangle=1/\sqrt{2n+1}$ 임을 보이시오.
+(2) 수소에서 $n=50$ 일 때 $\langle r\rangle$ (μm), $\sigma_r/\langle r\rangle$, 결합 에너지를 구하시오.
+
+**풀이**
+(1) $l(l+1)=n(n-1)$ 을 넣으면 $\langle r\rangle=\dfrac a2(2n^2+n)=n(n+\tfrac12)a$, $\langle r^2\rangle=\dfrac{a^2n^2}{2}(2n^2+3n+1)=n^2(n+1)(n+\tfrac12)a^2$.
+$\sigma_r^2=n^2(n+\tfrac12)a^2\left[(n+1)-(n+\tfrac12)\right]=\tfrac12n^2(n+\tfrac12)a^2$, 따라서 $\dfrac{\sigma_r}{\langle r\rangle}=\dfrac{\sqrt{(n+\frac12)/2}}{n+\frac12}=\dfrac{1}{\sqrt{2n+1}}$.
+(2) $\langle r\rangle=50\times50.5\times52.92\ \mathrm{pm}=1.34\times10^5\ \mathrm{pm}=0.134\ \mu\mathrm{m}$, $\sigma_r/\langle r\rangle=1/\sqrt{101}=0.0995$, 결합 에너지 $13.61/2500=5.44\ \mathrm{meV}$.
+
+**의미** $n$ 이 커지면 전자 구름이 반지름 $n^2a$ 의 얇은 고리로 좁아진다. 이것이 보어 모형의 원 궤도가 $n\to\infty$ 에서 정당해지는 대응 원리의 모습이다. $n=50$ 원자는 바이러스만 한 크기에, 실온의 열에너지(25 meV)보다 작은 결합 에너지를 가진다.
+
+#### 예제 9 — 같은 껍질, 다른 퍼짐
+
+수소 $n=3$ 의 3s, 3p, 3d 에 대해 크라머르스 관계의 결과로 $\langle r^2\rangle$ 과 $\sigma_r=\sqrt{\langle r^2\rangle-\langle r\rangle^2}$ 을 $a_0$ 단위로 구하시오.
+
+**풀이** $\langle r\rangle=\tfrac12(27-l(l+1))$: 13.5, 12.5, 10.5. $\langle r^2\rangle=\tfrac92(46-3l(l+1))$: 3s $207$, 3p $180$, 3d $126$.
+$\sigma_r$: 3s $\sqrt{207-182.25}=4.97$, 3p $\sqrt{180-156.25}=4.87$, 3d $\sqrt{126-110.25}=3.97$ ($a_0$).
+
+**의미** 3s 는 평균이 크고 퍼짐도 크다. 지름 마디 둘을 사이에 둔 세 봉우리가 안쪽(침투)과 바깥쪽으로 함께 뻗기 때문이다. 3d 는 마디가 없어 가장 좁다. 평균값 하나만으로는 '침투'를 볼 수 없고, 분포의 폭이나 안쪽 꼬리를 보아야 한다.
+
+#### ✔ 바로 확인
+
+1. 수소 2s 와 2p 의 $\langle1/r\rangle$ 은 각각 $1/a_0$ 의 몇 배인가?
+2. (O/X) 비리얼 정리에 따르면 수소 원자의 들뜬 상태에서는 $\langle T\rangle=-\tfrac12\langle V\rangle$ 이 성립하지 않는다.
+3. $\mathrm{He^+}$ 1s 의 $\langle r\rangle$ 은 수소 1s 의 몇 배인가?
+4. 파인만–헬만 정리를 핵전하 $Z$ 에 적용하면 $\partial E/\partial Z$ 는 어떤 기댓값에 비례하는가?
+
+<details>
+<summary>정답</summary>
+
+1. 둘 다 $1/4$ — $\langle1/r\rangle=1/n^2a$ 는 $l$ 에 무관하다.
+2. X — 모든 속박 정상 상태에서 성립한다.
+3. $1/2$ 배 — $\langle r\rangle\propto a_\mu/Z$.
+4. $\langle1/r\rangle$ — $\partial\hat H/\partial Z=-k/r$.
+
+</details>
+

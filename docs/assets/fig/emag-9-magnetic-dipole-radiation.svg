@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t-emag-9-magnetic-dipole-radiation d-emag-9-magnetic-dipole-radiation">
+  <title id="t-emag-9-magnetic-dipole-radiation">그림 전자기학 9-8 자기 쌍극자 복사와 전기 쌍극자 복사의 비교</title>
+  <desc id="d-emag-9-magnetic-dipole-radiation">(가) xy 평면의 원형 고리(반지름 b)에 위에서 볼 때 반시계 방향 전류 I 가 흘러 자기 쌍극자 m 이 +z 를 향하는 순간. 같은 시점에서 본 관측점의 복사장은 E 가 φ̂ 방향(지면 밖, 고리 전류와 나란한 방향), B 가 −θ̂ 방향이고 S 는 바깥이다. (나) 같은 시점의 전기 쌍극자 복사장은 E 가 θ̂, B 가 φ̂ 방향이다. 두 복사는 E 와 cB 의 역할이 바뀌어 있다.</desc>
+  <style>
+    .e9md-ax{stroke:var(--fig-ink);stroke-width:1.4;fill:none}
+    .e9md-grid{stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:3 4;fill:none}
+    .e9md-t{font-size:15px;fill:var(--fig-ink)}
+    .e9md-s{font-size:15px;fill:var(--fig-muted)}
+    .e9md-b{font-size:15px;fill:var(--fig-ink);font-weight:700}
+    .e9md-tk{stroke:var(--fig-ink);stroke-width:1.2}
+    .e9md-ink{stroke:var(--fig-ink);stroke-width:2.2;fill:none}
+    .e9md-inkd{stroke:var(--fig-ink);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9md-inkth{stroke:var(--fig-ink);stroke-width:1.2;fill:none}
+    .e9md-fink{fill:var(--fig-ink);stroke:none}
+    .e9md-tink{font-size:15px;fill:var(--fig-ink)}
+    .e9md-muted{stroke:var(--fig-muted);stroke-width:2.2;fill:none}
+    .e9md-mutedd{stroke:var(--fig-muted);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9md-mutedth{stroke:var(--fig-muted);stroke-width:1.2;fill:none}
+    .e9md-fmuted{fill:var(--fig-muted);stroke:none}
+    .e9md-tmuted{font-size:15px;fill:var(--fig-muted)}
+    .e9md-line{stroke:var(--fig-line);stroke-width:2.2;fill:none}
+    .e9md-lined{stroke:var(--fig-line);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9md-lineth{stroke:var(--fig-line);stroke-width:1.2;fill:none}
+    .e9md-fline{fill:var(--fig-line);stroke:none}
+    .e9md-tline{font-size:15px;fill:var(--fig-line)}
+    .e9md-blue{stroke:var(--fig-blue);stroke-width:2.2;fill:none}
+    .e9md-blued{stroke:var(--fig-blue);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9md-blueth{stroke:var(--fig-blue);stroke-width:1.2;fill:none}
+    .e9md-fblue{fill:var(--fig-blue);stroke:none}
+    .e9md-tblue{font-size:15px;fill:var(--fig-blue)}
+    .e9md-red{stroke:var(--fig-red);stroke-width:2.2;fill:none}
+    .e9md-redd{stroke:var(--fig-red);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9md-redth{stroke:var(--fig-red);stroke-width:1.2;fill:none}
+    .e9md-fred{fill:var(--fig-red);stroke:none}
+    .e9md-tred{font-size:15px;fill:var(--fig-red)}
+    .e9md-green{stroke:var(--fig-green);stroke-width:2.2;fill:none}
+    .e9md-greend{stroke:var(--fig-green);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9md-greenth{stroke:var(--fig-green);stroke-width:1.2;fill:none}
+    .e9md-fgreen{fill:var(--fig-green);stroke:none}
+    .e9md-tgreen{font-size:15px;fill:var(--fig-green)}
+    .e9md-amber{stroke:var(--fig-amber);stroke-width:2.2;fill:none}
+    .e9md-amberd{stroke:var(--fig-amber);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9md-amberth{stroke:var(--fig-amber);stroke-width:1.2;fill:none}
+    .e9md-famber{fill:var(--fig-amber);stroke:none}
+    .e9md-tamber{font-size:15px;fill:var(--fig-amber)}
+    .e9md-violet{stroke:var(--fig-violet);stroke-width:2.2;fill:none}
+    .e9md-violetd{stroke:var(--fig-violet);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9md-violetth{stroke:var(--fig-violet);stroke-width:1.2;fill:none}
+    .e9md-fviolet{fill:var(--fig-violet);stroke:none}
+    .e9md-tviolet{font-size:15px;fill:var(--fig-violet)}
+    .e9md-teal{stroke:var(--fig-teal);stroke-width:2.2;fill:none}
+    .e9md-teald{stroke:var(--fig-teal);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9md-tealth{stroke:var(--fig-teal);stroke-width:1.2;fill:none}
+    .e9md-fteal{fill:var(--fig-teal);stroke:none}
+    .e9md-tteal{font-size:15px;fill:var(--fig-teal)}
+    .e9md-accent{stroke:var(--fig-accent);stroke-width:2.2;fill:none}
+    .e9md-accentd{stroke:var(--fig-accent);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9md-accentth{stroke:var(--fig-accent);stroke-width:1.2;fill:none}
+    .e9md-faccent{fill:var(--fig-accent);stroke:none}
+    .e9md-taccent{font-size:15px;fill:var(--fig-accent)}
+    .e9md-softblue{fill:var(--fig-soft-blue);stroke:none}
+    .e9md-softred{fill:var(--fig-soft-red);stroke:none}
+    .e9md-softgreen{fill:var(--fig-soft-green);stroke:none}
+    .e9md-softamber{fill:var(--fig-soft-amber);stroke:none}
+    .e9md-softviolet{fill:var(--fig-soft-violet);stroke:none}
+    .e9md-softteal{fill:var(--fig-soft-teal);stroke:none}
+    .e9md-panel{fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1}
+    .e9md-paper{fill:var(--fig-paper);stroke:none}
+    .e9md-dash{stroke:var(--fig-muted);stroke-width:1.3;stroke-dasharray:5 4;fill:none}
+    .e9md-pt{fill:var(--fig-ink);stroke:var(--fig-paper);stroke-width:1.5}
+  </style>
+  <line x1="360" y1="320" x2="360" y2="107.2" class="e9md-ax"/>
+  <path d="M360 100 L363.5 108.3 L356.5 108.3 Z" class="e9md-fink"/>
+  <path d="M406 250 L405.4 247.8 L404.4 246.3 L402.9 244.9 L398.5 242.2 L392.3 239.9 L384.7 238 L376 236.7 L366.7 235.9 L359.4 235.8 L352.1 236 L342.8 236.8 L334.3 238.2 L326.8 240.1 L320.9 242.5 L317.6 244.5 L315.9 245.9 L314.8 247.4 L314 249.6 L314.1 251.1 L314.8 252.6 L316.7 254.8 L318.6 256.2 L320.9 257.5 L326.8 259.9 L332.3 261.3 L340.6 262.9 L349.8 263.9 L359.4 264.2 L369 263.9 L378.3 263 L384.7 262 L392.3 260.1 L398.5 257.8 L402.9 255.1 L404.4 253.7 L405.4 252.2 L406 250 Z" style="stroke-width:3" class="e9md-violet"/>
+  <path d="M371.4 263.8 L361.2 268.1 L361.2 259.5 Z" class="e9md-fviolet"/>
+  <text x="377.4" y="285.8" class="e9md-tviolet"><tspan font-style="italic">I</tspan></text>
+  <line x1="360" y1="250" x2="406" y2="250" class="e9md-inkth"/>
+  <text x="387" y="244" class="e9md-t"><tspan font-style="italic">b</tspan></text>
+  <line x1="364" y1="250" x2="364" y2="192" class="e9md-ink"/>
+  <path d="M364 184 L367.9 193.2 L360.1 193.2 Z" class="e9md-fink"/>
+  <text x="372" y="198" class="e9md-t"><tspan font-weight="700">m</tspan></text>
+  <line x1="360" y1="250" x2="155.2" y2="106.6" class="e9md-dash"/>
+  <circle cx="155.2" cy="106.6" r="4.5" class="e9md-fink"/>
+  <circle cx="141.9" cy="55.8" r="10" class="e9md-red"/>
+  <circle cx="141.9" cy="55.8" r="2.8" class="e9md-fred"/>
+  <text x="126.9" y="60.8" text-anchor="end" class="e9md-tred"><tspan font-weight="700">E</tspan> ∥ <tspan font-weight="700">φ&#770;</tspan></text>
+  <line x1="155.2" y1="106.6" x2="203.4" y2="37.8" class="e9md-blue"/>
+  <path d="M208 31.2 L205.9 41 L199.5 36.6 Z" class="e9md-fblue"/>
+  <text x="200" y="25.2" text-anchor="end" class="e9md-tblue"><tspan font-weight="700">B</tspan> ∥ −<tspan font-weight="700">θ&#770;</tspan></text>
+  <line x1="106.1" y1="72.2" x2="79.2" y2="53.4" class="e9md-green"/>
+  <path d="M73.3 49.2 L82.1 51.1 L78.1 56.9 Z" class="e9md-fgreen"/>
+  <text x="77.3" y="45.2" class="e9md-tgreen"><tspan font-weight="700">S</tspan></text>
+  <line x1="640" y1="332" x2="640" y2="207.2" class="e9md-ax"/>
+  <path d="M640 200 L643.5 208.3 L636.5 208.3 Z" class="e9md-fink"/>
+  <line x1="640" y1="272" x2="640" y2="308" style="stroke-width:2.5" class="e9md-ink"/>
+  <circle cx="640" cy="270" r="6" class="e9md-fred"/>
+  <circle cx="640" cy="310" r="6" class="e9md-fblue"/>
+  <text x="652" y="294" class="e9md-t"><tspan font-weight="700">p</tspan></text>
+  <line x1="640" y1="290" x2="537.6" y2="218.3" class="e9md-dash"/>
+  <circle cx="537.6" cy="218.3" r="4.5" class="e9md-fink"/>
+  <circle cx="529.6" cy="187.8" r="9" class="e9md-blue"/>
+  <circle cx="529.6" cy="187.8" r="2.5" class="e9md-fblue"/>
+  <text x="516.6" y="192.8" text-anchor="end" class="e9md-tblue"><tspan font-weight="700">B</tspan> ∥ <tspan font-weight="700">φ&#770;</tspan></text>
+  <line x1="537.6" y1="218.3" x2="510.5" y2="257" class="e9md-red"/>
+  <path d="M505.9 263.5 L508 253.7 L514.4 258.2 Z" class="e9md-fred"/>
+  <text x="509.9" y="281.5" class="e9md-tred"><tspan font-weight="700">E</tspan> ∥ <tspan font-weight="700">θ&#770;</tspan></text>
+  <line x1="508.1" y1="197.7" x2="494.4" y2="188" class="e9md-green"/>
+  <path d="M488.5 183.9 L497.3 185.8 L493.2 191.5 Z" class="e9md-fgreen"/>
+  <text x="492.5" y="179.9" class="e9md-tgreen"><tspan font-weight="700">S</tspan></text>
+  <text x="20" y="26" class="e9md-b">(가) 자기 쌍극자: 고리 전류</text>
+  <text x="520" y="26" class="e9md-b">(나) 전기 쌍극자(비교)</text>
+  <line x1="500" y1="40" x2="500" y2="380" class="e9md-grid"/>
+  <text x="20" y="386" class="e9md-t"><tspan font-weight="700">E</tspan> 와 <tspan font-style="italic">c</tspan><tspan font-weight="700">B</tspan> 의 역할이 바뀐다 (각 분포는 둘 다 sin²θ)</text>
+</svg>
