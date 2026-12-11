@@ -49,7 +49,7 @@ flowchart LR
     B --> E["연속 기저<br/>위치·운동량 표현"]
     C --> F["교환자<br/>양립성"]
     F --> G["일반화된<br/>불확정성 원리"]
-    C --> H["시간 전개 연산자<br/>U = exp(−iHt/ħ)"]
+    C --> H["시간 전개 연산자<br/>U = e^−iHt/ħ"]
     H --> I["슈뢰딩거 묘사와<br/>하이젠베르크 묘사"]
     G --> J["에너지–시간<br/>불확정성"]
     H --> K["2준위계<br/>암모니아·중성미자"]
@@ -434,7 +434,7 @@ $\hat A$ 를 재서 $a$ 를 얻은 뒤 $\hat B$ 를 재면, 확률은 처음 상
 (2) $\lvert\langle D\vert H\rangle\rvert^2\cdot\lvert\langle V\vert D\rangle\rvert^2=\tfrac12\cdot\tfrac12=\tfrac14$.
 (3) 한 단계마다 $\cos^2(\pi/2N)$ 이므로 $P_N=\cos^{2N}(\pi/2N)$. $P_{10}=0.781$, $P_{100}=0.976$.
 
-**의미** 측정을 촘촘하게 할수록 상태를 원하는 방향으로 '끌고 갈' 수 있다. $N\to\infty$ 에서 $P_N\to1$ 이다. 거꾸로 상태가 스스로 변하려는 계를 자주 측정해 변화를 붙잡아 두는 것을 **양자 제논 효과**라 하며, 문제 17에서 암모니아로 계산한다.
+**의미** 측정을 촘촘하게 할수록 상태를 원하는 방향으로 '끌고 갈' 수 있다. $N\to\infty$ 에서 $P_N\to1$ 이다. 거꾸로 상태가 스스로 변하려는 계를 자주 측정해 변화를 붙잡아 두는 것을 **양자 제논 효과**라 하며, 문제 16에서 암모니아로 계산한다.
 
 <!-- 그림 요청: 편광자 세 장 실험. 왼쪽에서 수평 편광 광자(화살표 가로)가 들어온다. 첫째 배치(위 줄): 투과축 90° 편광자 하나 → 통과 0. 둘째 배치(아래 줄): 투과축 45° 편광자, 그다음 90° 편광자. 각 편광자 뒤에 통과한 광자의 편광 방향 화살표와 누적 통과 확률(1 → 1/2 → 1/4)을 적는다. 편광자는 투과축을 줄무늬로 표시한 원판으로 그린다. -->
 
@@ -545,7 +545,7 @@ $$
 (2) $u=0$ 에서 $\tfrac{a}{\hbar}\cdot\tfrac{4}{\pi^3}=0.129\,a/\hbar$ 로 가장 크고, $u=\pm\pi$ 에서는 $0.080\,a/\hbar$ 이다.
 (3) $\langle p^2\rangle=2m\langle H\rangle=2mE_1=\pi^2\hbar^2/a^2$. 수치로 $\int p^2\lvert\phi_1\rvert^2dp$ 를 계산해도 $9.87\,\hbar^2/a^2$ 가 나온다.
 
-**의미** 우물 속 입자는 '오른쪽으로 $\pi\hbar/a$ 또는 왼쪽으로 $\pi\hbar/a$' 로 움직이는 것처럼 보이지만($\sin$ 은 두 평면파의 합), 운동량 측정 분포는 0에서 가장 크다. 우물 밖에서 파동 함수가 0으로 잘린 탓에 두 평면파 성분이 넓게 번지고 서로 겹치기 때문이다. 양자수가 커질수록 분포의 봉우리가 $\pm n\pi\hbar/a$ 로 옮겨 가며 고전적 그림이 돌아온다(문제 14).
+**의미** 우물 속 입자는 '오른쪽으로 $\pi\hbar/a$ 또는 왼쪽으로 $\pi\hbar/a$' 로 움직이는 것처럼 보이지만($\sin$ 은 두 평면파의 합), 운동량 측정 분포는 0에서 가장 크다. 우물 밖에서 파동 함수가 0으로 잘린 탓에 두 평면파 성분이 넓게 번지고 서로 겹치기 때문이다. 양자수가 커질수록 분포의 봉우리가 $\pm n\pi\hbar/a$ 로 옮겨 가며 고전적 그림이 돌아온다(문제 13).
 
 #### ✔ 바로 확인
 
@@ -674,7 +674,7 @@ $$
 \psi(x)\propto\exp\!\left[-\frac{\lambda(x-x_0)^2}{2\hbar}+\frac{ip_0x}{\hbar}\right]
 $$
 
-이고, 정규화하려면 $\lambda>0$ 이다($\lambda=\hbar/2\sigma_x^2$). 양자역학 1 ⑦에서 푸리에 폭으로 얻은 가우스 묶음이 연산자 방정식 하나에서 나왔다. $c$ 가 실수 부분을 가지면(처프된 묶음) 로버트슨 등호는 깨지지만 로버트슨–슈뢰딩거 부등식은 여전히 등호일 수 있다(문제 16).
+이고, 정규화하려면 $\lambda>0$ 이다($\lambda=\hbar/2\sigma_x^2$). 양자역학 1 ⑦에서 푸리에 폭으로 얻은 가우스 묶음이 연산자 방정식 하나에서 나왔다. $c$ 가 실수 부분을 가지면(처프된 묶음) 로버트슨 등호는 깨지지만 로버트슨–슈뢰딩거 부등식은 여전히 등호일 수 있다(문제 15).
 
 #### 예제 10 — 2준위계의 불확정성: 강화된 부등식이 등호가 되는 경우
 
@@ -1160,3 +1160,269 @@ print(np.linalg.eigvalsh(H)[:3])
 
 ---
 
+## ✅ 개념 확인 문제
+
+### 기본
+
+**1.** 정규 직교 기저 $\{\lvert1\rangle,\lvert2\rangle,\lvert3\rangle\}$ 에서 $\lvert\psi\rangle=N(\lvert1\rangle+2i\lvert2\rangle-\lvert3\rangle)$ 이다. (1) $N>0$ 을 구하시오. (2) $\lvert\phi\rangle=\tfrac{1}{\sqrt2}(\lvert1\rangle+\lvert2\rangle)$ 와의 안쪽 곱 $\langle\phi\vert\psi\rangle$ 과 $\lvert\langle\phi\vert\psi\rangle\rvert^2$ 을 구하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $N=1/\sqrt6$ (2) $\langle\phi\vert\psi\rangle=\dfrac{1+2i}{\sqrt{12}}$, $\lvert\cdot\rvert^2=\dfrac{5}{12}=0.417$
+
+(1) $\langle\psi\vert\psi\rangle=N^2(1+4+1)=1$. (2) $\langle\phi\rvert$ 의 성분은 실수라 켤레가 그대로이다. 공통 성분 $\lvert1\rangle$, $\lvert2\rangle$ 에서 $\tfrac{1}{\sqrt2}\cdot\tfrac{1}{\sqrt6}(1+2i)$.
+
+</details>
+
+**2.** 다음 가운데 에르미트 연산자를 모두 고르시오($\hat A$, $\hat B$ 는 에르미트). (가) $\begin{pmatrix}1&i\\-i&2\end{pmatrix}$ (나) $\begin{pmatrix}0&i\\i&0\end{pmatrix}$ (다) $\hat x\hat p$ (라) $\hat x\hat p+\hat p\hat x$ (마) $i[\hat A,\hat B]$
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (가), (라), (마)
+
+(가) 켤레 전치가 자기 자신. (나) 켤레 전치는 $\begin{pmatrix}0&-i\\-i&0\end{pmatrix}$, 곧 자기 자신의 $-1$ 배(반에르미트). (다) $(\hat x\hat p)^\dagger=\hat p\hat x=\hat x\hat p-i\hbar$ 로 다르다. (라) 수반을 취하면 두 항이 자리를 바꿀 뿐이다. (마) $(i[\hat A,\hat B])^\dagger=-i[\hat B,\hat A]=i[\hat A,\hat B]$.
+
+</details>
+
+**3.** 다음 교환자를 구하시오. (1) $[\hat x,\hat p^3]$ (2) $[\hat x^2,\hat p]$ (3) $[\hat x\hat p,\hat x]$ (4) $\hat H=\hat p^2/2m+V(\hat x)$ 일 때 $[\hat H,\hat p]$
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $3i\hbar\hat p^2$ (2) $2i\hbar\hat x$ (3) $-i\hbar\hat x$ (4) $i\hbar V'(\hat x)$
+
+(1) 예제 9 (1)에서 $n=3$. (2) $\hat x[\hat x,\hat p]+[\hat x,\hat p]\hat x$. (3) $\hat x[\hat p,\hat x]$. (4) $[V,\hat p]=-[\hat p,V]=i\hbar V'$ (양자역학 1 디딤돌 4).
+
+</details>
+
+**4.** 2준위계에서 관측량 $\hat B\doteq b\begin{pmatrix}0&-i\\i&0\end{pmatrix}$ 이고 상태가 $\lvert\psi\rangle=\tfrac12(\sqrt3\lvert1\rangle+i\lvert2\rangle)$ 이다. (1) $\hat B$ 의 고유값과 고유 켓은? (2) 각 값이 나올 확률과 $\langle\hat B\rangle$ 을 구하시오. (3) $+b$ 를 얻은 직후 $\{\lvert1\rangle,\lvert2\rangle\}$ 기저로 재면 $\lvert1\rangle$ 이 나올 확률은?
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $\pm b$, $\lvert\pm\rangle=\tfrac{1}{\sqrt2}(\lvert1\rangle\pm i\lvert2\rangle)$ (2) $P(+b)=\tfrac{2+\sqrt3}{4}=0.933$, $P(-b)=0.067$, $\langle\hat B\rangle=\tfrac{\sqrt3}{2}b$ (3) $\tfrac12$
+
+(2) $\langle+\vert\psi\rangle=\tfrac{1}{2\sqrt2}\big(\sqrt3+(-i)(i)\big)=\tfrac{\sqrt3+1}{2\sqrt2}$, 제곱 $\tfrac{4+2\sqrt3}{8}$. $\langle\hat B\rangle=b(0.933-0.067)=0.866b$. 직접 $\langle\psi\vert\hat B\vert\psi\rangle$ 로 계산해도 같다. (3) 측정 뒤 상태 $\lvert+\rangle$ 에서 $\lvert\langle1\vert+\rangle\rvert^2=\tfrac12$. 처음 상태에서는 $\tfrac34$ 이었으므로 중간 측정이 그 정보를 지웠다.
+
+</details>
+
+**5.** 철-57의 14.4 keV 들뜬 준위는 반감기가 약 98 ns이다(뫼스바우어 분광에 쓰인다). (1) 평균 수명 $\tau$ 와 에너지 폭 $\Gamma=\hbar/\tau$ 를 구하시오($\hbar=6.582\times10^{-16}\ \mathrm{eV\cdot s}$). (2) 상대 폭 $\Gamma/E$ 를 구하고 예제 12의 Z 보손과 비교하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $\tau=141\ \mathrm{ns}$, $\Gamma=4.7\times10^{-9}\ \mathrm{eV}$ (2) $3.2\times10^{-13}$
+
+(1) $\tau=t_{1/2}/\ln2=98/0.693=141\ \mathrm{ns}$, $\Gamma=6.582\times10^{-16}/1.41\times10^{-7}=4.7\times10^{-9}\ \mathrm{eV}$. (2) $4.7\times10^{-9}/1.44\times10^{4}=3.2\times10^{-13}$. Z 보손은 $2.50/91.2\approx0.027$ 로 비교할 수 없이 넓다. 이렇게 좁은 선이라서 뫼스바우어 분광은 원자핵 주위의 아주 작은 에너지 이동(화학 환경, 중력 적색 이동)까지 잴 수 있다.
+
+</details>
+
+### 응용
+
+**6.** 무한 우물 $n$ 번째 상태에서 $\sigma_x^2=a^2\left(\dfrac{1}{12}-\dfrac{1}{2n^2\pi^2}\right)$, $\sigma_p=n\pi\hbar/a$ 이다. (1) $\sigma_x\sigma_p$ 를 $n$ 의 식으로 쓰고 $n=1,\ 2$ 의 값을 구하시오. (2) 이 상태들이 최소 불확정 상태가 아님을 ⑦의 등호 조건으로 설명하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $\sigma_x\sigma_p=\dfrac\hbar2\sqrt{\dfrac{n^2\pi^2}{3}-2}$, $n=1$: $0.568\hbar$, $n=2$: $1.67\hbar$ (2) 서술
+
+(1) $\sigma_x\sigma_p=\hbar\sqrt{\tfrac{n^2\pi^2}{12}-\tfrac12}$. $n=1$: $\sqrt{0.8225-0.5}=0.568$. $n=2$: $\sqrt{3.290-0.5}=1.670$.
+(2) 등호는 가우스 꼴 파동 함수에서만 성립한다. 사인 함수는 가우스가 아니고 우물 벽에서 0으로 잘려 있다. $n$ 이 클수록 마디가 많아 $\sigma_p$ 가 빨리 커진다.
+
+</details>
+
+**7.** 원편광 광자 $\lvert R\rangle=\tfrac{1}{\sqrt2}(\lvert H\rangle+i\lvert V\rangle)$ 을 투과축이 각 $\theta$ 인 선형 편광자에 보낸다. (1) 통과 확률을 $\theta$ 의 함수로 구하시오. (2) 통과한 광자를 다시 원편광 분석기($\{\lvert R\rangle,\lvert L\rangle\}$ 측정)로 재면 $\lvert R\rangle$ 이 나올 확률은? (3) 같은 장치로 '광자 하나'가 $\lvert R\rangle$ 인지 $\lvert D\rangle$ 인지 확실히 가려낼 수 있는가?
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $\tfrac12$ (모든 $\theta$) (2) $\tfrac12$ (3) 없다
+
+(1) $\langle\theta\vert R\rangle=\tfrac{1}{\sqrt2}(\cos\theta+i\sin\theta)=\tfrac{1}{\sqrt2}e^{i\theta}$, 크기 제곱 $\tfrac12$. (2) 통과 뒤 상태는 $\lvert\theta\rangle$ 이고 $\lvert\langle R\vert\theta\rangle\rvert^2=\tfrac12$. (3) $\lvert R\rangle$ 와 $\lvert D\rangle$ 은 직교하지 않으므로($\lvert\langle D\vert R\rangle\rvert^2=\tfrac12$), 어떤 투영 측정도 한 번에 확실히 가를 수 없다. 직교하는 상태만 확실히 구별된다.
+
+</details>
+
+**8.** 이웃한 두 양자 점에 전자 하나가 있다. 왼쪽·오른쪽 기저에서 $\hat H\doteq\begin{pmatrix}\varepsilon/2&-t_c\\-t_c&-\varepsilon/2\end{pmatrix}$ 이고 $t_c=10\ \mu\mathrm{eV}$, $\varepsilon=20\ \mu\mathrm{eV}$ 이다. (1) 고유 에너지의 갈라짐 $\Delta E$ 는? (2) 왼쪽에 준비한 전자가 오른쪽에서 발견될 확률의 최댓값과, 처음 그 값에 이르는 시간을 구하시오($h=4.136\times10^{-15}\ \mathrm{eV\cdot s}$). (3) 오른쪽으로 완전히 옮기려면 $\varepsilon$ 을 어떻게 해야 하는가?
+
+<!-- 그림 요청: 문제 8의 이중 양자 점. 가로축 위치, 세로축 전자의 퍼텐셜 에너지. 두 개의 네모 우물(왼쪽 L, 오른쪽 R)과 가운데 얇은 장벽. 왼쪽 우물의 준위를 +ε/2, 오른쪽을 −ε/2 높이에 짧은 가로선으로 그리고, 장벽을 가로지르는 양쪽 화살표에 "t_c"라고 적는다. 우물 아래에 게이트 전극 두 개(ε 조절)를 네모로 그린다. 수치는 적지 않는다. -->
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $28.3\ \mu\mathrm{eV}$ (2) $0.50$, 약 73 ps (3) $\varepsilon=0$
+
+(1) ⑪의 꼴에서 $\delta=-\varepsilon/2$, $A=t_c$. $\Delta E=2\sqrt{\varepsilon^2/4+t_c^2}=\sqrt{\varepsilon^2+4t_c^2}=\sqrt{400+400}=28.3\ \mu\mathrm{eV}$.
+(2) $\sin^22\theta=t_c^2/(\varepsilon^2/4+t_c^2)=100/200=0.50$. 최댓값에 처음 이르는 때는 $\Delta E\,t/2\hbar=\pi/2$, $t=h/2\Delta E=4.136\times10^{-15}/(2\times2.83\times10^{-5})=7.3\times10^{-11}\ \mathrm{s}$.
+(3) 두 점의 준위를 맞추면($\delta=0$) 완전히 오간다. 이때 걸리는 시간은 $h/4t_c=103\ \mathrm{ps}$.
+
+</details>
+
+**9.** 균일한 힘 $F$ 를 받는 입자 $\hat H=\hat p^2/2m-F\hat x$ 에서 (1) 하이젠베르크 방정식으로 $\hat x_H(t)$ 를 구하시오. (2) $\sigma_x(t)$ 가 $F$ 와 무관함을 보이시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $\hat x_H(t)=\hat x+\dfrac{\hat p}{m}t+\dfrac{F}{2m}t^2$ (2) 서술
+
+(1) $d\hat p_H/dt=[\hat p,-F\hat x]/i\hbar=F$ 이므로 $\hat p_H=\hat p+Ft$, $d\hat x_H/dt=\hat p_H/m$ 를 적분한다.
+(2) $F$ 는 숫자(단위 연산자의 배수)로만 들어가므로 $\hat x_H-\langle\hat x_H\rangle=(\hat x-\langle x\rangle)+(\hat p-\langle p\rangle)t/m$ 은 자유 입자와 같다. 묶음은 자유 낙하하면서 자유 입자와 똑같이 퍼진다(양자역학 1 ⑤: 힘이 1차 이하이면 중심이 정확히 고전 궤도를 따른다).
+
+</details>
+
+### 융합·서술형
+
+**10.** 예제 10의 2준위 상태 $\lvert\psi\rangle=\cos\tfrac\theta2\lvert L\rangle+e^{i\varphi}\sin\tfrac\theta2\lvert R\rangle$ 에서 (1) 모든 $\theta$, $\varphi$ 에 대해 $\hat\tau_z$, $\hat\tau_x$ 의 로버트슨–슈뢰딩거 부등식이 등호임을 보이시오. (2) 이 결과가 슈바르츠 부등식의 등호 조건과 어떻게 이어지는지 2차원 공간의 성질로 설명하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) 양변 모두 $\sin^2\theta\,(1-\sin^2\theta\cos^2\varphi)$ (2) 서술
+
+(1) $\langle\hat\tau_z\rangle=\cos\theta$, $\langle\hat\tau_x\rangle=\sin\theta\cos\varphi$, $\langle\hat\tau_y\rangle=\sin\theta\sin\varphi$, $\{\hat\tau_z,\hat\tau_x\}=0$. 왼쪽 $=\sin^2\theta\,(1-\sin^2\theta\cos^2\varphi)$. 오른쪽 $=\cos^2\theta\sin^2\theta\cos^2\varphi+\sin^2\theta\sin^2\varphi=\sin^2\theta\big(\cos^2\varphi-\sin^2\theta\cos^2\varphi+\sin^2\varphi\big)$ 로 같다.
+(2) $\lvert f\rangle=(\hat\tau_z-\langle\tau_z\rangle)\lvert\psi\rangle$, $\lvert g\rangle$ 은 모두 $\lvert\psi\rangle$ 와 직교한다($\langle\psi\vert f\rangle=0$). 2차원 공간에서 $\lvert\psi\rangle$ 와 직교하는 방향은 하나뿐이므로 $\lvert f\rangle$ 와 $\lvert g\rangle$ 은 언제나 평행하고 슈바르츠 부등식이 등호가 된다. 로버트슨 부등식은 그중 실수부(공분산)를 버리므로 등호가 아닐 수 있다.
+
+**채점 포인트** ① 세 기댓값과 반교환자 0을 바르게 씀 ② 양변 정리로 등식 확인 ③ $\lvert f\rangle,\lvert g\rangle\perp\lvert\psi\rangle$ 과 2차원에서의 평행성으로 설명
+
+</details>
+
+**11.** 한 학생이 "위치와 운동량을 충분히 큰 $N\times N$ 행렬로 나타내면 $[\hat x,\hat p]=i\hbar\,\hat 1$ 을 만족하게 할 수 있고, 그러면 양자역학을 모두 유한 행렬로 계산할 수 있다"고 주장한다. 이 주장을 평가하고, 예제 2·탐구 활동 A의 결과와 함께 무한 차원 힐베르트 공간이 필요한 까닭을 쓰시오. 그런데도 2준위계를 유한 행렬로 다루어도 되는 까닭은 무엇인가?
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** 서술
+
+유한 행렬에서는 $\mathrm{tr}(XP)=\mathrm{tr}(PX)$ 이므로 교환자의 대각합이 0이지만, $i\hbar\,\hat 1$ 의 대각합은 $i\hbar N\ne0$ 이다. 따라서 어떤 $N$ 으로도 불가능하다. 잘라 낸 행렬에서는 왼쪽 위 원소들이 $i\hbar$ 에 다가가는 대신 마지막 대각 원소가 큰 음수(예를 들어 $N=20$ 에서 약 $-16.5i\hbar$)가 되어 대각합을 0으로 맞춘다(탐구 활동 A). 정준 교환 관계는 위치·운동량이 연속이고 한없이 클 수 있음을 뜻하며, 무한 차원과 연속 스펙트럼이 필요하다. 2준위계는 연속 변수 전체를 다루는 것이 아니라 에너지가 가까운 두 상태만 남기고 나머지와의 섞임을 무시한 **근사 모형**이다. 다른 준위가 멀리 떨어져 있으면(암모니아에서 진동 들뜸은 뒤집힘 갈라짐보다 훨씬 크다) 그 근사가 정확하다. 편광처럼 상태 공간이 원래 2차원인 자유도도 있다.
+
+**채점 포인트** ① 대각합 논증 ② 잘린 행렬의 오차가 가장자리에 몰림을 자료로 설명 ③ 2준위 근사의 조건(다른 준위와의 간격)과 본래 유한 차원인 자유도 구별
+
+</details>
+
+### 실력 다지기
+
+**12.** 예제 16의 암모니아 모형($A=4.94\times10^{-5}\ \mathrm{eV}$, $\mu=4.90\times10^{-30}\ \mathrm{C\cdot m}$)에서 (1) $\mathcal{E}=1.0\times10^5\ \mathrm{V/m}$ 일 때 위쪽 준위의 에너지 이동을 정확한 식과 근사식 $\mu^2\mathcal{E}^2/2A$ 로 구해 비교하시오. (2) $\mathcal{E}=1.0\times10^7\ \mathrm{V/m}$ 에서는 어느 근사가 맞는가? (3) 약한 장에서 에너지 고유 상태의 쌍극자 기댓값이 장에 비례함을 섞임각으로 설명하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) 둘 다 $9.5\times10^{-8}\ \mathrm{eV}$ (2) 1차 근사 $\mu\mathcal{E}=3.06\times10^{-4}\ \mathrm{eV}$ (정확한 값 $3.10\times10^{-4}$) (3) 서술
+
+(1) $\mu\mathcal{E}=4.90\times10^{-25}\ \mathrm{J}=3.06\times10^{-6}\ \mathrm{eV}\ll A$. 정확히 $\sqrt{A^2+\mu^2\mathcal{E}^2}-A=9.48\times10^{-8}\ \mathrm{eV}$, 근사 $\mu^2\mathcal{E}^2/2A=9.49\times10^{-8}\ \mathrm{eV}$.
+(2) $\mu\mathcal{E}=3.06\times10^{-4}\ \mathrm{eV}\approx6.2A$. $\sqrt{A^2+\mu^2\mathcal{E}^2}=3.10\times10^{-4}\ \mathrm{eV}$ 로 $\mu\mathcal{E}$ 에 가깝고, 2차 근사는 $9.5\times10^{-4}$ 로 크게 틀린다.
+(3) 쌍극자 연산자는 $\mu\hat\tau_z$ (기저 $\lvert1\rangle,\lvert2\rangle$)이고, 고유 켓 $\lvert-\rangle$ 에서 기댓값은 $\mu(\cos^2\theta-\sin^2\theta)=\mu\cos2\theta$ 이다. $\tan2\theta=A/\delta$ 에서 $\delta=\mu\mathcal{E}\ll A$ 이면 $\cos2\theta\approx\mu\mathcal{E}/A$, 곧 $\langle\text{쌍극자}\rangle\approx\mu^2\mathcal{E}/A$ 로 장에 비례한다(유도 쌍극자, 분극률 $\mu^2/A$).
+
+</details>
+
+**13.** 무한 우물의 $n$ 번째 상태의 운동량 분포는 $\lvert\phi_n(p)\rvert^2=\dfrac{a}{\hbar}\cdot\dfrac{2\pi n^2\big[1-(-1)^n\cos(pa/\hbar)\big]}{\big[n^2\pi^2-(pa/\hbar)^2\big]^2}$ 이다. (1) $n=1$ 일 때 예제 7의 식과 같음을 보이시오. (2) 수치 계산에 따르면 $n=10$ 에서 분포의 봉우리는 $p\approx\pm0.994\,n\pi\hbar/a$ 에 있고, $\lvert p\rvert$ 가 $n\pi\hbar/a$ 의 ±10 % 안에 있을 확률은 0.78이다($n=1$ 에서는 0.10). 이 결과를 대응 원리로 해석하시오. (3) $\lvert p\rvert$ 가 정확히 $n\pi\hbar/a$ 인 값만 나오지 않는 까닭을 ⑤의 말로 쓰시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $1+\cos u=2\cos^2(u/2)$ 로 같다 (2)·(3) 서술
+
+(1) $n=1$: $2\pi(1+\cos u)/(\pi^2-u^2)^2=4\pi\cos^2(u/2)/(\pi^2-u^2)^2$.
+(2) 고전 입자는 벽 사이를 일정한 속력으로 오가므로 운동량이 $\pm p_\text{고전}$ 둘뿐이다. $n$ 이 크면 양자 분포가 그 두 값 둘레에 몰려 고전 그림이 돌아온다. $n=1$ 에서는 0 근처가 가장 커서 고전 그림과 전혀 다르다.
+(3) $\sin(n\pi x/a)$ 는 우물 안에서만 두 평면파의 합이고 밖에서는 0이다. 유한한 구간으로 잘린 평면파는 운동량 기저에서 폭 $\sim\hbar/a$ 로 번진다(위치에서 갇힌 만큼 운동량이 퍼진다). 그 폭이 $n\pi\hbar/a$ 에 비해 작아질수록 봉우리가 뚜렷해진다.
+
+</details>
+
+**14.** 균일한 힘의 퍼텐셜 $V(x)=Fx$ ($F>0$)에서 에너지 $E$ 의 정상 상태를 운동량 표현으로 구하려 한다. (1) ⑤의 표를 써서 운동량 공간의 시간 무관 방정식을 쓰시오. (2) 그것을 풀어 $\phi_E(p)$ 를 구하고, $\langle\phi_E\vert\phi_{E'}\rangle=\delta(E-E')$ 가 되도록 정규화 상수를 정하시오. (3) $\lvert\phi_E(p)\rvert^2$ 이 $p$ 와 무관하다는 결과를 고전 운동으로 해석하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $\dfrac{p^2}{2m}\phi+i\hbar F\dfrac{d\phi}{dp}=E\phi$ (2) $\phi_E(p)=\dfrac{1}{\sqrt{2\pi\hbar F}}\exp\!\left[-\dfrac{i}{\hbar F}\left(Ep-\dfrac{p^3}{6m}\right)\right]$ (3) 서술
+
+(1) 운동량 표현에서 $\hat x=i\hbar\,d/dp$. 위치 표현에서는 2계 미분방정식(에어리 방정식)이지만 운동량 표현에서는 1계이다.
+(2) $d\phi/dp=-\tfrac{i}{\hbar F}\big(E-\tfrac{p^2}{2m}\big)\phi$ 를 적분한다. $\int\phi_E^*\phi_{E'}dp=\lvert C\rvert^2\int e^{-i(E'-E)p/\hbar F}dp=\lvert C\rvert^2\,2\pi\hbar F\,\delta(E-E')$ 이므로 $C=1/\sqrt{2\pi\hbar F}$. (위치 공간 파동 함수는 이것의 푸리에 변환인 에어리 함수이다.)
+(3) 고전 입자는 일정한 힘을 받아 운동량이 $dp/dt=-F$ 로 고르게 변한다. 모든 운동량 값에 같은 시간을 머무르므로 운동량 분포가 균일하다. 위치 분포는 전환점 근처에 몰리지만 운동량 분포는 평평하다.
+
+</details>
+
+### 도전
+
+**15. [강화된 부등식]** 양자역학 1 ⑦의 처프된 가우스 묶음 $\psi=(2\pi\sigma^2)^{-1/4}e^{-x^2/4\sigma^2}e^{i\beta x^2}$ 은 $\sigma_x=\sigma$, $\sigma_p^2=\hbar^2\big(\tfrac{1}{4\sigma^2}+4\beta^2\sigma^2\big)$, $\tfrac12\langle\{\hat x,\hat p\}\rangle=2\hbar\beta\sigma^2$ 이다. (1) 이 상태가 로버트슨 부등식의 등호는 아니지만 로버트슨–슈뢰딩거 부등식의 등호임을 보이시오. (2) ⑦의 등호 조건 $\lvert g\rangle=c\lvert f\rangle$ 에서 $c$ 를 구하고, $c$ 의 실수부가 무엇을 뜻하는지 설명하시오. (3) 자유 입자의 묶음은 시간이 지나도 강화된 부등식의 등호를 유지하는가? 예제 14로 판단하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $\sigma_x^2\sigma_p^2=\tfrac{\hbar^2}{4}(1+16\beta^2\sigma^4)=\mathrm{cov}^2+\tfrac{\hbar^2}{4}$ (2) $c=\hbar\big(2\beta+\tfrac{i}{2\sigma^2}\big)$, 실수부 = 위치–운동량 상관 (3) 유지한다
+
+(1) $\sigma_x^2\sigma_p^2=\hbar^2\big(\tfrac14+4\beta^2\sigma^4\big)$. $\langle x\rangle=\langle p\rangle=0$ 이므로 $\mathrm{cov}=2\hbar\beta\sigma^2$, $\mathrm{cov}^2+\hbar^2/4=\hbar^2(4\beta^2\sigma^4+\tfrac14)$ 로 같다. $\beta\ne0$ 이면 로버트슨 하한 $\hbar^2/4$ 보다 크다.
+(2) $\hat p\psi=-i\hbar\psi'=-i\hbar\big(-\tfrac{x}{2\sigma^2}+2i\beta x\big)\psi=\hbar\big(2\beta+\tfrac{i}{2\sigma^2}\big)x\psi$. 곧 $\lvert g\rangle=c\lvert f\rangle$ 로 슈바르츠 등호가 성립한다. 순허수 부분은 가우스 폭을, 실수부 $2\hbar\beta$ 는 "오른쪽에 있을수록 운동량이 크다"는 선형 상관(공분산)을 나타낸다.
+(3) 예제 14에서 $\hat x_H=\hat x+\hat pt/m$ 이므로 $(\hat x_H-\langle x_H\rangle)\lvert\psi\rangle=(1+ct/m)(\hat x-\langle x\rangle)\lvert\psi\rangle$ 이 되어 여전히 $\lvert g\rangle\propto\lvert f\rangle$ 이다. 가우스 묶음은 퍼지는 동안 처프만 바뀔 뿐 강화된 부등식의 등호를 늘 유지한다.
+
+**채점 포인트** ① 공분산 항을 넣어 등식 확인 ② $c$ 를 연산자 작용으로 직접 구함 ③ 실수부를 상관으로 해석 ④ 하이젠베르크 연산자로 시간이 지나도 비례 관계가 유지됨을 보임
+
+</details>
+
+**16. [양자 제논 효과]** 질소가 위에 있는 상태 $\lvert1\rangle$ 로 준비한 암모니아 분자(예제 16)는 측정하지 않으면 $t_f=21\ \mathrm{ps}$ 뒤에 확률 1로 $\lvert2\rangle$ 가 된다. 이 시간 동안 같은 간격으로 $N$ 번 '위인가 아래인가'를 측정한다. (1) 한 번의 간격 동안 $\lvert1\rangle$ 에 남을 확률을 쓰고, $N$ 번 모두 $\lvert1\rangle$ 이 나올 확률 $P_N$ 을 구하시오. (2) $N=10$, $100$ 일 때 $P_N$ 과 측정 간격을 구하시오. (3) $N$ 이 클 때 $P_N\approx1-\pi^2/4N$ 임을 보이고, 짧은 시간에서 생존 확률이 $1-(t/t_0)^2$ 꼴(시간의 **제곱**)로 줄어드는 것이 왜 핵심인지 설명하시오. (4) 방사성 붕괴처럼 생존 확률이 처음부터 $e^{-t/\tau}$ (시간의 1차)로 준다면 같은 효과가 생기겠는가?
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $\cos^2(\pi/2N)$, $P_N=\cos^{2N}(\pi/2N)$ (2) $0.781$ (2.1 ps 간격), $0.976$ (0.21 ps 간격) (3)·(4) 서술
+
+(1) $\delta=0$ 이므로 $\lvert1\rangle$ 에 남을 확률은 $\cos^2(At/\hbar)$ 이고, $At_f/\hbar=\pi/2$. 간격 $t_f/N$ 동안 $\cos^2(\pi/2N)$. 측정마다 상태가 $\lvert1\rangle$ 로 투영되어 다시 시작하므로 확률이 곱해진다.
+(2) 예제 5와 같은 수: $P_{10}=0.781$, $P_{100}=0.976$.
+(3) $\cos^2\epsilon\approx1-\epsilon^2$ 이므로 $P_N\approx(1-\pi^2/4N^2)^N\approx1-\pi^2/4N$. 한 간격의 손실이 간격의 제곱에 비례하므로, 간격을 $1/N$ 로 줄이면 간격마다 손실이 $1/N^2$, 모두 합쳐도 $1/N$ 로 사라진다. 짧은 시간의 제곱 감소는 $\lvert\langle\psi(0)\vert\psi(t)\rangle\rvert^2\approx1-\sigma_E^2t^2/\hbar^2$ 에서 나오는 일반적 성질이다(⑧의 만델스탐–탐 관계와 같은 뿌리).
+(4) 생기지 않는다. 손실이 간격에 1차로 비례하면 $N$ 번의 손실 합이 간격과 무관하게 $t_f/\tau$ 로 같다. 실제 붕괴도 아주 짧은 시간에는 제곱 꼴에서 벗어나므로 원리적으로는 효과가 있지만, 그 시간이 극히 짧아 관측이 어렵다.
+
+**채점 포인트** ① 측정마다 투영 후 재출발하는 곱의 구조 ② 수치 계산 ③ 제곱 감소와 $1/N$ 손실의 연결 ④ 1차 감소와의 대비
+
+</details>
+
+---
+
+## 📝 한눈에 정리
+
+### 핵심 요약
+
+- 상태는 힐베르트 공간의 정규화된 **켓** $\lvert\psi\rangle$ 이고, 파동 함수 $\psi(x)=\langle x\vert\psi\rangle$, 운동량 파동 함수 $\phi(p)=\langle p\vert\psi\rangle$, 전개 계수 $c_n=\langle n\vert\psi\rangle$ 은 같은 켓의 서로 다른 기저 성분이다. 전체 위상은 무의미하고 상대 위상은 의미가 있다.
+- **완전성 관계** $\sum_n\lvert n\rangle\langle n\rvert=\hat 1$ (연속 기저는 $\int\lvert x\rangle\langle x\rvert dx=\hat 1$)을 끼워 넣으면 안쪽 곱·행렬 원소·기저 바꾸기가 모두 계산된다. 기저 바꾸기는 유니터리 변환이다.
+- 관측량은 고유 켓이 완전한 **에르미트 연산자**이다. 고유값은 실수, 다른 고유값의 고유 켓은 직교하며, $\hat A=\sum a_n\hat P_n$ (스펙트럼 분해)로 연산자의 함수를 정의한다.
+- **측정 가설**: 측정값은 고유값, 확률은 $\langle\psi\vert\hat P_a\vert\psi\rangle$, 측정 뒤 상태는 $\hat P_a\lvert\psi\rangle$ 를 정규화한 것. 축퇴된 측정은 고유 공간으로만 투영한다.
+- 운동량은 공간 병진의 생성원이고, $[\hat x,\hat p]=i\hbar$ 에서 $\langle x\vert\hat p\vert\psi\rangle=-i\hbar\psi'$, $\langle x\vert p\rangle=e^{ipx/\hbar}/\sqrt{2\pi\hbar}$ 가 나온다. 두 표현은 푸리에 변환으로 이어진다.
+- 교환하는 관측량은 공통 고유 기저를 가지며(축퇴 공간 안에서 대각화), 그 고유값들이 양자수가 된다(CSCO).
+- **일반화된 불확정성 원리** $\sigma_A^2\sigma_B^2\ge\mathrm{cov}_{AB}^2+\big(\langle[\hat A,\hat B]\rangle/2i\big)^2$. 로버트슨 등호의 조건 $(\hat p-\langle p\rangle)\lvert\psi\rangle=i\lambda(\hat x-\langle x\rangle)\lvert\psi\rangle$ 에서 가우스 묶음이 나온다.
+- **에너지–시간 불확정성**은 만델스탐–탐 관계 $\sigma_E\tau_Q\ge\hbar/2$ 이며, 직교 시간은 $t_\perp\ge\pi\hbar/2\sigma_E$ 이다.
+- 시간 전개 연산자 $\hat U=e^{-i\hat Ht/\hbar}$ 는 유니터리이다. 하이젠베르크 묘사에서는 $\hat A_H=\hat U^\dagger\hat A\hat U$ 가 $d\hat A_H/dt=[\hat A_H,\hat H]/i\hbar$ 를 따르며, 이것이 푸아송 괄호 운동 방정식의 양자판이다.
+- **2준위계**: 갈라짐 $\Delta E=2\sqrt{\delta^2+A^2}$, 섞임각 $\tan2\theta=A/\delta$, 오가는 확률 $P_{1\to2}=\sin^22\theta\sin^2(\Delta Et/2\hbar)$. 암모니아의 뒤집힘(23.9 GHz)과 중성미자 진동($1.27\,\Delta m^2L/E$)이 같은 식이다.
+
+| 주요 식 | 쓰임 |
+|---|---|
+| $\sum_n\lvert n\rangle\langle n\rvert=\hat 1$, $\int\lvert x\rangle\langle x\rvert dx=\hat 1$ | 완전성 관계 |
+| $\hat A=\sum_na_n\lvert a_n\rangle\langle a_n\rvert$, $f(\hat A)=\sum f(a_n)\lvert a_n\rangle\langle a_n\rvert$ | 스펙트럼 분해 |
+| $P(a)=\langle\psi\vert\hat P_a\vert\psi\rangle$, $\lvert\psi\rangle\to\hat P_a\lvert\psi\rangle/\sqrt{P(a)}$ | 측정 가설 |
+| $\langle x\vert p\rangle=e^{ipx/\hbar}/\sqrt{2\pi\hbar}$, $\phi(p)=\langle p\vert\psi\rangle$ | 위치·운동량 표현 |
+| $\sigma_A\sigma_B\ge\tfrac12\lvert\langle[\hat A,\hat B]\rangle\rvert$ | 일반화된 불확정성 원리 |
+| $\sigma_E\,\tau_Q\ge\hbar/2$, $t_\perp\ge\pi\hbar/2\sigma_E$ | 에너지–시간 불확정성 |
+| $\hat U(t)=e^{-i\hat Ht/\hbar}$, $d\hat A_H/dt=[\hat A_H,\hat H]/i\hbar$ | 시간 변화의 두 묘사 |
+| $P_{1\to2}=\sin^22\theta\,\sin^2(\Delta E\,t/2\hbar)$ | 2준위계의 진동 |
+
+### 핵심 용어
+
+| 용어 | 뜻 |
+|---|---|
+| 켓·브라 | 상태 벡터 $\lvert\psi\rangle$ 와 그 켤레 짝 $\langle\psi\rvert$ |
+| 힐베르트 공간 | 안쪽 곱이 있고 완비인 (보통 무한 차원의) 복소 벡터 공간 |
+| 안쪽 곱 | $\langle\phi\vert\psi\rangle$, 순서를 바꾸면 켤레가 되는 복소수 |
+| 완전성 관계 | 정규 직교 기저의 투영 연산자를 모두 더하면 단위 연산자 |
+| 투영 연산자 | $\hat P^2=\hat P=\hat P^\dagger$ 인 연산자, 예: $\lvert n\rangle\langle n\rvert$ |
+| 에르미트 수반 | $\langle\phi\vert\hat A^\dagger\vert\psi\rangle=\langle\psi\vert\hat A\vert\phi\rangle^*$ 로 정의한 연산자 |
+| 관측량 | 고유 켓이 완전한 기저를 이루는 에르미트 연산자 |
+| 스펙트럼 분해 | 관측량을 고유값 × 투영 연산자의 합으로 쓴 것 |
+| 투영 가설 | 측정 뒤 상태가 측정값의 고유 공간으로 투영된다는 규칙 |
+| 델타 정규화 | 연속 고유값의 고유 켓을 $\langle x\vert x'\rangle=\delta(x-x')$ 로 맞추는 것 |
+| 병진 연산자 | $\hat T(a)=e^{-i\hat pa/\hbar}$, 상태를 $a$ 만큼 옮기는 유니터리 연산자 |
+| 양립하는 관측량 | 서로 교환하여 공통 고유 기저를 가지는 관측량 |
+| 완전한 교환 관측량 집합(CSCO) | 공통 고유 켓을 하나로 정하는 양립하는 관측량의 모임 |
+| 로버트슨–슈뢰딩거 부등식 | 공분산 항까지 포함한 일반화된 불확정성 원리 |
+| 만델스탐–탐 관계 | 에너지 퍼짐과 관측량이 변하는 시간의 곱의 하한 |
+| 하이젠베르크 묘사 | 상태를 고정하고 연산자가 시간에 따라 변하게 쓰는 방식 |
+
+### 다음 단원으로
+
+이 단원은 상태·관측량·측정·시간 변화를 기저와 무관한 연산자의 언어로 세웠다. 그 언어의 진가는 미분방정식을 풀지 않고 **교환 관계만으로** 스펙트럼을 얻을 때 드러난다. 예제 9에서 조화 진동자에 대해 $[\hat a,\hat a^\dagger]=1$, $[\hat H,\hat a]=-\hbar\omega\hat a$ 를 계산하는 데서 멈추었다. 다음 단원 「조화 진동자와 연산자 방법」에서는 이 두 교환자에서 출발해 $\hat a$ 와 $\hat a^\dagger$ 가 에너지를 $\hbar\omega$ 씩 내리고 올리는 사다리임을 보이고, 「1차원 퍼텐셜 문제」에서 급수로 풀었던 준위 $E_n=(n+\tfrac12)\hbar\omega$ 와 고유 상태, 행렬 원소를 대수로만 다시 얻는다. 예제 15의 숨 쉬는 묶음과 결맞는 상태도 그때 사다리 연산자로 만난다.

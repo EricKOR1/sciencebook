@@ -522,3 +522,202 @@ $\chi(0)=\chi_+^{(x)}$ 인 전자가 $B_0=0.20\ \mathrm{T}$ ($+z$ 방향) 속에
 3. $-y$ — $\gamma>0$ 이면 $\phi=-\omega_0t$, 시계 방향.
 
 </details>
+
+### ⑥ 자기 공명과 라비 진동
+
+⑤의 세차는 장과의 각 $\theta$ 를 바꾸지 못한다. 위 스핀을 아래로 뒤집으려면, 곧 두 준위 사이의 전이를 일으키려면 무엇이 필요한가? 물리화학 10은 "라모어 진동수의 라디오파를 쪼이면 공명 흡수가 일어난다"고 했다. 여기서는 그 과정을 슈뢰딩거 방정식으로 **정확히** 푼다. 이것이 양자역학에서 시간에 따라 변하는 해밀토니안을 엄밀히 푸는 첫 예이다.
+
+#### 회전하는 장
+
+큰 장 $B_0\hat{\mathbf z}$ 에 더해, $xy$ 평면에서 각진동수 $\omega$ 로 도는 작은 장 $B_1$ 을 건다. 유도는 $\gamma>0$ (양성자)로 하고, 장은 스핀의 세차와 같은 방향(위에서 보아 시계 방향)으로 돈다.
+
+$$
+\mathbf B(t)=B_0\hat{\mathbf z}+B_1\big(\cos\omega t\,\hat{\mathbf x}-\sin\omega t\,\hat{\mathbf y}\big)
+$$
+
+**라비 진동수** $\Omega\equiv\lvert\gamma\rvert B_1$ 을 정의하면 해밀토니안은
+
+$$
+\hat H(t)=-\frac\hbar2\Big[\omega_0\sigma_z+\Omega\big(\cos\omega t\,\sigma_x-\sin\omega t\,\sigma_y\big)\Big]
+$$
+
+이다. ($\gamma<0$ 인 전자는 세차가 반대 방향이므로 장도 반대 방향으로 돌려야 공명한다. 아래 결과는 $\omega$ 와 $\omega_0$ 를 모두 크기로 읽으면 그대로 쓰인다.)
+
+#### 회전 틀로 옮기기
+
+디딤돌 3처럼 장과 함께 도는 틀로 옮기면 장이 멈춰 보일 것이다. 양자역학에서 '틀을 돌리는 것'은 ③의 회전 연산자로 상태를 바꾸는 것이다. $z$ 축 둘레로 $-\omega t$ 만큼 돌리는 $\hat U(t)=e^{i\omega t\sigma_z/2}$ 로 $\chi(t)=\hat U(t)\tilde\chi(t)$ 라 두자. 회전 행렬은 $\hat U^\dagger(\cos\omega t\,\sigma_x-\sin\omega t\,\sigma_y)\hat U=\sigma_x$ 를 만족한다(돌아가던 가로 성분이 회전 틀에서 $x$ 축에 멈춘다). 슈뢰딩거 방정식 $i\hbar\dot\chi=\hat H\chi$ 에 넣고 왼쪽에 $\hat U^\dagger$ 를 곱하면
+
+$$
+\begin{aligned}
+i\hbar\dot{\tilde\chi}&=\big(\hat U^\dagger\hat H\hat U-i\hbar\,\hat U^\dagger\dot{\hat U}\big)\tilde\chi\\
+&=\Big[-\frac\hbar2(\omega_0\sigma_z+\Omega\sigma_x)+\frac{\hbar\omega}{2}\sigma_z\Big]\tilde\chi
+\end{aligned}
+$$
+
+이다. 어긋남(detuning) $\Delta\equiv\omega-\omega_0$ 로 쓰면 회전 틀의 해밀토니안은 **시간에 무관**하다.
+
+$$
+\tilde H=\frac\hbar2\big(\Delta\,\sigma_z-\Omega\,\sigma_x\big)
+$$
+
+둘째 항 $i\hbar\hat U^\dagger\dot{\hat U}$ 가 디딤돌 3의 $\boldsymbol\omega_f\times\mathbf A$ 에 해당하는 '틀의 회전이 만드는 가짜 장'이다. ②의 말로 하면 회전 틀의 스핀은 **유효 장** 속에서 세차한다. 그 장은 $z$ 성분이 $-\Delta/\gamma$ (공명에서 0), $x$ 성분이 $B_1$ 이고, 세차 각속도의 크기는 일반화된 라비 진동수 $W\equiv\sqrt{\Omega^2+\Delta^2}$ 이다.
+
+<!-- 그림 요청: 회전 틀의 유효 장. 왼쪽 칸(실험실 틀): z 축의 큰 B₀ 와 xy 평면에서 시계 방향으로 도는 작은 B₁ 화살표. 오른쪽 칸(회전 틀, 축 x′, y′, z): B₀ 가 −Δ/γ 길이의 작은 z 성분으로 줄어들고, x′ 축에 멈춘 B₁, 두 벡터의 합인 유효 장 B_eff 화살표(z 축과 각 arctan(Ω/Δ) 를 이룬다). 북극에서 출발한 스핀 화살표의 끝이 B_eff 둘레로 원뿔을 그리며 도는 점선 궤적. 아래에 Δ = 0 인 경우를 작은 그림으로: B_eff 가 x′ 축에 놓이고 스핀이 y′z 평면의 대원을 따라 북극에서 남극으로 도는 모습. -->
+
+#### 라비 공식
+
+$\tilde H/(\hbar W/2)$ 는 제곱이 단위 행렬이므로(②), 디딤돌 1의 지름길로 시간 전개가 닫힌 꼴이 된다.
+
+$$
+e^{-i\tilde Ht/\hbar}=\cos\frac{Wt}{2}\,\mathbb 1-i\sin\frac{Wt}{2}\,\frac{\Delta\sigma_z-\Omega\sigma_x}{W}
+$$
+
+$t=0$ 에 $\lvert\uparrow\rangle$ 에서 출발하면 아래 성분은 $\tilde b(t)=i(\Omega/W)\sin(Wt/2)$ 이다. $\hat U$ 는 대각 행렬이라 위·아래의 확률을 바꾸지 않으므로, 실험실 틀에서 아래로 뒤집혀 있을 확률은
+
+$$
+\boxed{\,P(t)=\frac{\Omega^2}{\Omega^2+\Delta^2}\,\sin^2\!\Big(\frac{\sqrt{\Omega^2+\Delta^2}}{2}\,t\Big)\,}
+$$
+
+이다. 이것을 **라비 공식**(Rabi formula)이라 한다. 확률이 진동수 $W$ 로 0과 최댓값 사이를 오가는 것을 **라비 진동**이라 한다. 결과를 읽어 보자.
+
+| 조건 | 결과 | 뜻 |
+|---|---|---|
+| 공명 $\Delta=0$ | $P=\sin^2(\Omega t/2)$ | 아무리 약한 $B_1$ 이라도 완전히 뒤집힌다. 시간만 걸린다 |
+| $\Omega t=\pi/2$ (**$\pi/2$ 펄스**) | 위·아래 반반, 스핀이 가로 평면에 눕는다 | 물리화학 10의 펄스 NMR에서 FID를 만드는 펄스 |
+| $\Omega t=\pi$ (**$\pi$ 펄스**) | $P=1$, 완전한 뒤집기 | 개체 수 뒤바꾸기, 스핀 메아리(STEP 5) |
+| 어긋남 $\lvert\Delta\rvert\gg\Omega$ | $P\le\Omega^2/\Delta^2\ll1$, 빠르게 출렁임 | 공명에서 먼 스핀은 거의 건드리지 않는다 |
+| 최댓값 $P_\text{max}=\Omega^2/(\Omega^2+\Delta^2)$ | 로런츠 꼴, 반치폭 $2\Omega$ | 센 $B_1$ 은 공명선을 넓힌다(일률 넓어짐) |
+
+마지막 줄의 반치폭은 $\Delta=\pm\Omega$ 에서 $P_\text{max}=\tfrac12$ 이 되는 데서 나온다. 펄스가 짧고 셀수록(큰 $\Omega$) 넓은 진동수 범위를 한꺼번에 뒤집고, 길고 약할수록 좁은 범위만 골라 뒤집는다. 양자역학 3의 에너지–시간 관계를 공명선에서 직접 보는 셈이다.
+
+> [!NOTE]
+> **진동하는 장도 쓸 수 있는 까닭** — 실제 코일은 한 방향으로 진동하는 장 $2B_1\cos\omega t\,\hat{\mathbf x}$ 를 만든다. 이것은 세기 $B_1$ 인 두 회전 장, 곧 시계 방향 성분과 반시계 방향 성분의 합이다. 회전 틀에서 반대로 도는 성분은 $2\omega\approx2\omega_0$ 로 빠르게 돌아 평균이 거의 0이 된다. 이것을 버리는 것을 **회전파 근사**(rotating-wave approximation)라 하며, $\Omega\ll\omega_0$ 이면 아주 좋다(NMR에서 $\Omega/\omega_0\sim10^{-5}$). 남는 효과는 공명 진동수가 $\Omega^2/4\omega_0$ 정도 밀리는 것(블로흐–지게르트 이동)뿐이다. 탐구 활동 A에서 수치로 확인한다.
+
+<!-- 그림 요청: 라비 진동 그래프 두 칸. 왼쪽: 가로축 Ωt (0~4π), 세로축 P(t) (0~1). 곡선 세 개 — Δ/Ω = 0 (실선, sin²(Ωt/2), Ωt = π 에서 1), Δ/Ω = 1 (파선, 최댓값 0.5, 주기 2π/√2), Δ/Ω = 2 (점선, 최댓값 0.2, 주기 2π/√5). Ωt = π/2, π 에 세로 보조선과 "π/2 펄스", "π 펄스" 이름표. 오른쪽: 가로축 Δ/Ω (−5~5), 세로축 P_max = 1/(1+(Δ/Ω)²) 로런츠 곡선, 반치폭 2Ω 를 양쪽 화살표로 표시. -->
+
+#### 예제 7 — 3.0 T MRI의 펄스 길이
+
+$3.0\ \mathrm{T}$ MRI에서 코일이 양성자에 세기 $B_1=5.0\ \mu\mathrm{T}$ 의 회전 장을 만든다. (1) 공명 진동수, (2) 라비 진동수 $\Omega$ 와 $\Omega/2\pi$, (3) $\pi/2$ 펄스와 $\pi$ 펄스의 길이를 구하시오.
+
+**풀이**
+(1) $\omega_0/2\pi=\gamma_pB_0/2\pi=127.7\ \mathrm{MHz}$.
+(2) $\Omega=\gamma_pB_1=2.675\times10^8\times5.0\times10^{-6}=1.34\times10^3\ \mathrm{rad/s}$, $\Omega/2\pi=213\ \mathrm{Hz}$.
+(3) $t_{\pi/2}=\pi/2\Omega=1.17\ \mathrm{ms}$, $t_\pi=\pi/\Omega=2.35\ \mathrm{ms}$.
+
+**점검** 펄스 동안 스핀은 실험실 틀에서 $127.7\ \mathrm{MHz}$ 로 수십만 바퀴 세차하면서, 회전 틀에서는 천천히 $90°$ 를 눕는다. 두 진동수의 비 $\Omega/\omega_0=1.7\times10^{-6}$ 이 회전파 근사가 좋은 까닭이다. 펄스 각은 $\gamma B_1t_p$ 로 정해지므로 장을 두 배로 하면 시간은 절반이 된다.
+
+#### 예제 8 — 물만 뒤집고 지방은 남기기
+
+인체의 지방 속 양성자는 물의 양성자보다 공명 진동수가 약 $3.4\ \mathrm{ppm}$ 낮다(화학적 이동, 물리화학 10). 예제 7의 장치에서 물에 정확히 맞춘 $\pi$ 펄스($\Omega/2\pi=213\ \mathrm{Hz}$)를 걸 때 (1) 지방 양성자의 어긋남 $\Delta/2\pi$, (2) 지방 양성자가 뒤집힐 확률의 최댓값과 펄스 끝에서의 실제 확률을 구하시오.
+
+**풀이**
+(1) $\lvert\Delta\rvert/2\pi=3.4\times10^{-6}\times127.7\times10^6=434\ \mathrm{Hz}$.
+(2) $\Delta/\Omega=434/213=2.04$ 이므로 $P_\text{max}=1/(1+2.04^2)=0.19$. 펄스 길이 $t_\pi=\pi/\Omega$ 에서 $Wt_\pi/2=\tfrac\pi2\sqrt{1+(\Delta/\Omega)^2}=\tfrac\pi2(2.27)$ 이므로 $P=0.194\times\sin^2(3.57)=0.033$.
+
+**의미** 물은 확률 1로 뒤집히고 지방은 3 % 남짓만 건드려진다. 펄스를 더 길고 약하게 하면 공명선이 좁아져 선택성이 더 좋아진다. 반대로 짧고 센 펄스($\Omega\gg\lvert\Delta\rvert$)는 물과 지방을 함께 뒤집는다. 실제 MRI의 지방 억제 기법은 이 진동수 선택성을 쓴다.
+
+<!-- 시뮬레이션 요청: 블로흐 구 위의 스핀 세차와 라비 진동(3D). 조작: B₀(라모어 진동수 ω₀), 회전 장의 세기 B₁(라비 진동수 Ω), 회전 장의 진동수 ω(어긋남 Δ = ω − ω₀ 를 함께 표시), 실험실 틀/회전 틀 전환 단추, 'π/2 펄스'·'π 펄스'·'연속 조사' 단추와 펄스 길이 슬라이더. 보여 줄 것: 블로흐 구 안에서 ⟨S⟩ 화살표 끝이 그리는 궤적(실험실 틀에서는 빠른 세차가 겹친 나선, 회전 틀에서는 유효 장 B_eff 둘레의 원뿔), B_eff 화살표, 옆 그래프에 P(t) 곡선과 라비 공식의 이론 곡선, P_max 대 Δ 의 로런츠 곡선 위에 현재 Δ 를 점으로. Δ = 0 에서 π 펄스가 북극→남극, Δ = Ω 에서 최대 0.5 까지만 가는 것을 비교하게 한다. -->
+
+#### ✔ 바로 확인
+
+1. (O/X) 공명 조건에서는 회전 장이 아무리 약해도 스핀을 완전히 뒤집을 수 있다.
+2. 빈칸: 공명에서 $\pi/2$ 펄스의 길이는 $t=(\qquad)/\Omega$ 이다.
+3. $\Delta=\sqrt3\,\Omega$ 일 때 뒤집힐 확률의 최댓값은?
+
+<details>
+<summary>정답</summary>
+
+1. O — $P=\sin^2(\Omega t/2)$ 가 $t=\pi/\Omega$ 에서 1이 된다.
+2. $\pi/2$
+3. $\tfrac14$ — $\Omega^2/(\Omega^2+3\Omega^2)$.
+
+</details>
+
+### ⑦ 두 스핀의 합성 — 삼중항과 단일항
+
+#### 곱 공간과 전체 스핀
+
+스핀 1/2 입자 둘(예: 수소 원자의 전자와 양성자, 헬륨의 두 전자)의 스핀 상태는 디딤돌 2의 곱 공간에 있다. 기저는 $\lvert\uparrow\uparrow\rangle$, $\lvert\uparrow\downarrow\rangle$, $\lvert\downarrow\uparrow\rangle$, $\lvert\downarrow\downarrow\rangle$ 넷이다(왼쪽이 입자 1). 전체 스핀은
+
+$$
+\hat{\mathbf S}=\hat{\mathbf S}_1+\hat{\mathbf S}_2\qquad(\text{정확히는 }\hat{\mathbf S}_1\otimes\hat 1+\hat 1\otimes\hat{\mathbf S}_2)
+$$
+
+이다. 서로 다른 입자의 연산자는 교환하므로 $\hat{\mathbf S}$ 의 성분도 $[\hat S_x,\hat S_y]=i\hbar\hat S_z$ 를 따른다. 곧 $\hat{\mathbf S}$ 는 「각운동량」의 의미에서 진짜 각운동량이고, 공통 고유 상태 $\lvert s,m\rangle$ 을 가진다. 문제는 그 $s$ 가 무엇이고, $\lvert s,m\rangle$ 이 곱 기저로 어떻게 쓰이는가이다.
+
+$\hat S_z=\hat S_{1z}+\hat S_{2z}$ 는 곱 기저에서 이미 대각이다. 고유값은 $m=m_1+m_2$ 로 각각 $1,0,0,-1$ (단위 $\hbar$)이다(디딤 예제 2). $m=1$ 은 하나뿐인데 $\lvert s,m\rangle$ 은 $m=-s,\dots,s$ 로 사다리를 이루므로, $\lvert\uparrow\uparrow\rangle$ 은 $s=1$ 사다리의 꼭대기 $\lvert1,1\rangle$ 이어야 한다.
+
+#### 사다리를 내려가며 상태 만들기
+
+$\hat S_-=\hat S_{1-}+\hat S_{2-}$ 를 꼭대기에 작용시킨다. 왼쪽은 디딤돌 4의 $j=1$ 계수, 오른쪽은 각 입자의 $j=\tfrac12$ 계수이다.
+
+$$
+\begin{aligned}
+\hat S_-\lvert1,1\rangle&=\sqrt2\,\hbar\,\lvert1,0\rangle\\
+(\hat S_{1-}+\hat S_{2-})\lvert\uparrow\uparrow\rangle&=\hbar\big(\lvert\downarrow\uparrow\rangle+\lvert\uparrow\downarrow\rangle\big)
+\end{aligned}
+$$
+
+두 줄을 같다고 놓으면 $\lvert1,0\rangle=(\lvert\uparrow\downarrow\rangle+\lvert\downarrow\uparrow\rangle)/\sqrt2$ 이다. 한 번 더 내리면 $\lvert1,-1\rangle=\lvert\downarrow\downarrow\rangle$ 이다. 남은 상태는 $m=0$ 공간에서 $\lvert1,0\rangle$ 에 직교하는 $(\lvert\uparrow\downarrow\rangle-\lvert\downarrow\uparrow\rangle)/\sqrt2$ 하나이다. 여기에 $\hat S_+$ 를 걸면 $\hbar(\lvert\uparrow\uparrow\rangle-\lvert\uparrow\uparrow\rangle)=0$ 이므로 이 상태는 꼭대기이자 바닥, 곧 $s=0$ 이다.
+
+$$
+\begin{aligned}
+\text{삼중항}\ (s=1):&\quad \lvert1,1\rangle=\lvert\uparrow\uparrow\rangle\\
+&\quad \lvert1,0\rangle=\tfrac{1}{\sqrt2}\big(\lvert\uparrow\downarrow\rangle+\lvert\downarrow\uparrow\rangle\big)\\
+&\quad \lvert1,-1\rangle=\lvert\downarrow\downarrow\rangle\\
+\text{단일항}\ (s=0):&\quad \lvert0,0\rangle=\tfrac{1}{\sqrt2}\big(\lvert\uparrow\downarrow\rangle-\lvert\downarrow\uparrow\rangle\big)
+\end{aligned}
+$$
+
+상태 수가 $3+1=4=2\times2$ 로 맞는다. 이것을 $\tfrac12\otimes\tfrac12=1\oplus0$ 으로 쓴다. 물리화학 9 '파울리 원리'에서 결과로 받아들인 네 스핀 함수가 이렇게 **유도**된다. 두 입자의 이름표 1↔2 를 맞바꾸면 삼중항은 그대로(대칭), 단일항은 부호가 바뀐다(반대칭). 이 대칭성이 공간 파동 함수의 대칭성과 짝지어져 동일 입자의 성질을 정하는 이야기는 「동일 입자」에서 한다.
+
+> [!IMPORTANT]
+> **$\lvert1,0\rangle$ 과 $\lvert0,0\rangle$ 의 차이는 부호 하나뿐이다.** 두 상태 모두 "하나는 위, 하나는 아래"이고 $\hat S_z$ 의 값도 같다(0). 다른 것은 두 성분 사이의 **상대 위상**이며, 그것이 전체 스핀의 크기($\sqrt2\hbar$ 대 0)를 가른다. 곱 상태 $\lvert\uparrow\downarrow\rangle$ 은 $\hat S^2$ 의 고유 상태가 아니다. $\lvert\uparrow\downarrow\rangle=(\lvert1,0\rangle+\lvert0,0\rangle)/\sqrt2$ 로, 전체 스핀을 재면 $s=1$ 과 $s=0$ 이 반반 나온다.
+
+#### $\hat{\mathbf S}_1\cdot\hat{\mathbf S}_2$ 로 확인하기
+
+$\hat S^2=\hat S_1^2+\hat S_2^2+2\hat{\mathbf S}_1\cdot\hat{\mathbf S}_2$ 이고, 사다리 연산자로 쓰면 $\hat{\mathbf S}_1\cdot\hat{\mathbf S}_2=\hat S_{1z}\hat S_{2z}+\tfrac12(\hat S_{1+}\hat S_{2-}+\hat S_{1-}\hat S_{2+})$ 이다. 둘째 항은 위아래가 다른 두 스핀을 **맞바꾼다**. 예를 들어 $\hat{\mathbf S}_1\cdot\hat{\mathbf S}_2\lvert\uparrow\downarrow\rangle=-\tfrac{\hbar^2}{4}\lvert\uparrow\downarrow\rangle+\tfrac{\hbar^2}{2}\lvert\downarrow\uparrow\rangle$ 이다. 곱 기저에서 행렬로 쓰면
+
+$$
+\hat{\mathbf S}_1\cdot\hat{\mathbf S}_2=\frac{\hbar^2}{4}\begin{pmatrix}1&0&0&0\\0&-1&2&0\\0&2&-1&0\\0&0&0&1\end{pmatrix}
+$$
+
+이고, 가운데 2×2 블록의 고유값 $1$ ($(1,1)$ 방향)과 $-3$ ($(1,-1)$ 방향)에서 바로 삼중항과 단일항이 나온다. 정리하면
+
+$$
+\hat{\mathbf S}_1\cdot\hat{\mathbf S}_2=\frac12\big(\hat S^2-\hat S_1^2-\hat S_2^2\big)=
+\begin{cases}+\tfrac14\hbar^2&(\text{삼중항})\\ -\tfrac34\hbar^2&(\text{단일항})\end{cases}
+$$
+
+이다. 두 스핀 사이의 상호작용이 $\hat{\mathbf S}_1\cdot\hat{\mathbf S}_2$ 에 비례하면(전자 스핀 사이의 교환 상호작용, 전자와 핵 스핀의 초미세 상호작용) 에너지 고유 상태는 곱 상태가 아니라 삼중항과 단일항이다. 수소 원자의 초미세 갈라짐과 21 cm 선이 이 구조이며, 그 크기는 「시간 무관 섭동 이론」에서 계산한다.
+
+> [!NOTE]
+> **단일항은 방향이 없다.** $\lvert0,0\rangle$ 은 $s=0$ 이므로 회전해도 변하지 않는다. 그래서 $z$ 대신 어떤 축 $\hat{\mathbf n}$ 의 위·아래로 써도 똑같이 $(\lvert{+n},{-n}\rangle-\lvert{-n},{+n}\rangle)/\sqrt2$ 이다(문제 7). 두 입자를 멀리 떼어 놓고 **같은 방향**으로 스핀을 재면, 어느 방향을 고르든 결과는 언제나 반대이다. 그러면서도 한 입자만 보면 어느 방향으로든 위·아래가 반반이다. 단일항은 두 입자 각각의 상태로 나누어 쓸 수 없는 **얽힌 상태**(entangled state)이며, 이것이 벨 부등식으로 이어지는 이야기는 「산란 이론과 양자역학의 기초 문제」에서 다룬다.
+
+#### 예제 9 — 두 스핀 계의 준위 교차
+
+반강자성 결합을 한 두 전자 스핀의 모형 해밀토니안이 $\hat H=\dfrac{J}{\hbar^2}\hat{\mathbf S}_1\cdot\hat{\mathbf S}_2+\dfrac{g_e\mu_BB}{\hbar}\hat S_z$ ($J=0.50\ \mathrm{meV}>0$, $\hat S_z$ 는 전체 스핀)이다. (1) 고유 상태와 에너지를 $B$ 의 함수로 구하시오. (2) 바닥 상태가 바뀌는 자기장을 구하시오. (3) $J$ 를 온도 $J/k_\mathrm{B}$ 로 바꾸시오.
+
+**풀이**
+(1) $\hat{\mathbf S}_1\cdot\hat{\mathbf S}_2$ 와 $\hat S_z$ 는 모두 $\lvert s,m\rangle$ 에서 대각이다($\hat S_z$ 는 $\hat S^2$ 과 교환). 에너지는 삼중항 $E_{1,m}=J/4+g_e\mu_BBm$ ($m=1,0,-1$), 단일항 $E_{0,0}=-3J/4$.
+(2) $B=0$ 에서는 단일항이 $J$ 만큼 낮다. $B$ 가 커지면 $\lvert1,-1\rangle$ 이 내려와 $J/4-g_e\mu_BB=-3J/4$, 곧 $B_c=J/g_e\mu_B$ 에서 교차한다. $B_c=0.50\times10^{-3}\times1.602\times10^{-19}/(2.0023\times9.274\times10^{-24})=4.3\ \mathrm{T}$.
+(3) $J/k_\mathrm{B}=5.8\ \mathrm{K}$.
+
+**의미** $4.3\ \mathrm{T}$ 아래에서는 바닥 상태가 자기 모멘트 0인 단일항이고, 그 위에서는 두 스핀이 장 방향으로 정렬한 $\lvert1,-1\rangle$ (전자는 $\gamma<0$ 이라 $m=-1$ 의 모멘트가 장 방향)이다. 낮은 온도에서 이런 계의 자기화는 $B_c$ 에서 계단처럼 뛴다. 「열·통계물리학」의 분배 함수로 이 계단이 온도에 따라 무뎌지는 것을 계산할 수 있다.
+
+<!-- 그림 요청: 예제 9의 에너지 준위 대 자기장 그래프. 가로축 B (0~8 T), 세로축 E (meV, −0.6~+1.2). 단일항 E = −0.375 meV 수평선(이름표 |0,0⟩), 삼중항 세 직선 E = 0.125 + 0.1159 m B (meV, B 는 T) — m = +1 은 올라가고, m = 0 은 0.125 수평, m = −1 은 내려가서 B = 4.31 T 에서 단일항과 교차. 교차점에 원과 "B_c = J/g_eμ_B ≈ 4.3 T" 이름표, B < B_c 에서 바닥 상태를 굵은 선으로 표시. -->
+
+#### ✔ 바로 확인
+
+1. (O/X) $\lvert\uparrow\downarrow\rangle$ 은 전체 스핀 $\hat S^2$ 의 고유 상태이다.
+2. 단일항에서 $\langle\hat{\mathbf S}_1\cdot\hat{\mathbf S}_2\rangle$ 은?
+3. 빈칸: 두 스핀 1/2 을 더하면 $s=(\quad)$ 인 상태 3개와 $s=(\quad)$ 인 상태 1개가 된다.
+
+<details>
+<summary>정답</summary>
+
+1. X — 삼중항 $\lvert1,0\rangle$ 과 단일항의 반반 중첩이다.
+2. $-\tfrac34\hbar^2$
+3. 1, 0
+
+</details>

@@ -569,3 +569,265 @@ $$
 
 </details>
 
+### ⑥ 맥스웰 관계와 응답 함수 사이의 관계
+
+네 퍼텐셜의 2계 교차 미분이 같다는 데서 나오는 네 **맥스웰 관계**는 물리화학 3 '맥스웰 관계식'에서 유도했다. 이 단원의 기호로 다시 모으면($N$ 고정) 다음과 같다.
+
+| 출발 | 맥스웰 관계 |
+|---|---|
+| $dU=T\,dS-p\,dV$ | $(\partial T/\partial V)_S=-(\partial p/\partial S)_V$ |
+| $dH=T\,dS+V\,dp$ | $(\partial T/\partial p)_S=(\partial V/\partial S)_p$ |
+| $dF=-S\,dT-p\,dV$ | $(\partial S/\partial V)_T=(\partial p/\partial T)_V$ |
+| $dG=-S\,dT+V\,dp$ | $(\partial S/\partial p)_T=-(\partial V/\partial T)_p$ |
+
+물리화학 3은 이것으로 내부 압력과 $C_p-C_V=TV\alpha^2/\kappa_T$를 얻었다. 여기서는 한 걸음 더 나아가, 이런 관계가 **몇 개나** 있는지와 그것을 **기계적으로** 찾는 방법을 본다.
+
+#### 세 응답 함수로 모든 것을
+
+$N$이 고정된 단순한 계에서 측정하기 쉬운 응답 함수는
+
+$$
+C_p=T\Bigl(\frac{\partial S}{\partial T}\Bigr)_p,\quad \alpha=\frac1V\Bigl(\frac{\partial V}{\partial T}\Bigr)_p,\quad \kappa_T=-\frac1V\Bigl(\frac{\partial V}{\partial p}\Bigr)_T
+$$
+
+셋이다. 모두 $(T,p)$를 독립 변수로 쓴 $S$와 $V$의 1계 미분이다. 이 넷 가운데 $(\partial S/\partial p)_T$는 맥스웰 관계로 $-V\alpha$가 되므로, $(T,p)$에서 $S$와 $V$의 1계 미분은 $C_p$, $\alpha$, $\kappa_T$로 모두 표현된다. 그런데 $T,p,V,S$ 가운데 어떤 두 변수 사이의 편미분이든 디딤돌 1의 연쇄 법칙으로 $\partial(\cdot,\cdot)/\partial(T,p)$들의 비로 바꿀 수 있다. 따라서 다음 결론이 나온다.
+
+> [!IMPORTANT]
+> 조성이 고정된 단순한 계에서 $T$, $p$, $V$, $S$ (그리고 $U$, $H$, $F$, $G$) 사이의 어떤 1계 편미분도 **$C_p$, $\alpha$, $\kappa_T$와 상태 변수**로 나타낼 수 있다. 독립인 2계 성질은 이 셋뿐이다.
+
+#### 야코비안으로 다시 보는 $C_V$
+
+$C_V=T(\partial S/\partial T)_V$를 $(T,p)$의 야코비안으로 바꾼다.
+
+$$
+C_V=T\,\frac{\partial(S,V)}{\partial(T,V)}=T\,\frac{\partial(S,V)/\partial(T,p)}{\partial(T,V)/\partial(T,p)}
+$$
+
+분자는 $(\partial S/\partial T)_p(\partial V/\partial p)_T-(\partial S/\partial p)_T(\partial V/\partial T)_p=-\dfrac{C_pV\kappa_T}{T}+V^2\alpha^2$이고 분모는 $(\partial V/\partial p)_T=-V\kappa_T$이다. 나누면
+
+$$
+C_V=C_p-\frac{TV\alpha^2}{\kappa_T}
+$$
+
+로, 물리화학 3이 내부 압력을 거쳐 얻은 결과가 몇 줄 만에 나온다. 위 분자는 앞으로도 쓰이니 $-\dfrac{V\kappa_TC_V}{T}$와 같다는 것을 기억해 두자.
+
+#### 단열 압축률과 $C_p/C_V$
+
+**단열 압축률** $\kappa_S=-\frac1V(\partial V/\partial p)_S$에도 같은 방법을 쓴다.
+
+$$
+\kappa_S=-\frac1V\,\frac{\partial(V,S)/\partial(T,p)}{\partial(p,S)/\partial(T,p)}
+$$
+
+분자는 $\partial(V,S)/\partial(T,p)=-\partial(S,V)/\partial(T,p)=V\kappa_TC_V/T$, 분모는 $\partial(p,S)/\partial(T,p)=-(\partial S/\partial T)_p=-C_p/T$이므로
+
+$$
+\frac{\kappa_S}{\kappa_T}=\frac{C_V}{C_p}=\frac1\gamma
+$$
+
+이다(**리시의 관계**). 단열 압축이 등온 압축보다 어렵다. 누르면 데워지고, 데워지면 다시 부풀려 하기 때문이다. 이상 기체이면 $\kappa_T=1/p$이므로 $\kappa_S=1/\gamma p$, 곧 $pV^\gamma=$ 일정이 다시 나온다.
+
+음파는 진동이 빨라 열이 파장만큼 옮겨 갈 틈이 없으므로 단열 과정이다. 그래서 음속은 $\kappa_S$로 정해진다.
+
+$$
+c_\text{음}=\frac{1}{\sqrt{\rho\,\kappa_S}}=\sqrt{\frac{\gamma}{\rho\,\kappa_T}}
+$$
+
+#### 예제 6 — 에탄올의 음속
+
+20 ℃ 에탄올의 자료가 밀도 $\rho=789\ \mathrm{kg/m^3}$, $\alpha=1.09\times10^{-3}\ \mathrm{K^{-1}}$, $\kappa_T=1.12\times10^{-9}\ \mathrm{Pa^{-1}}$, 비열 $c_p=2.44\ \mathrm{kJ/(kg\cdot K)}$이다(모두 약). (1) $c_p-c_V$와 $\gamma$ (2) 음속을 구하고, 등온 압축률로 계산한 값(뉴턴의 값)과 비교하시오.
+
+**풀이**
+(1) 단위 질량당 부피는 $1/\rho$이므로
+
+$$
+c_p-c_V=\frac{T\alpha^2}{\rho\kappa_T}=\frac{293\times(1.09\times10^{-3})^2}{789\times1.12\times10^{-9}}=394\ \mathrm{J/(kg\cdot K)}
+$$
+
+$\gamma=2440/(2440-394)=1.19$.
+(2) $\kappa_S=\kappa_T/\gamma=9.39\times10^{-10}\ \mathrm{Pa^{-1}}$, $c_\text{음}=1/\sqrt{789\times9.39\times10^{-10}}=1.16\times10^3\ \mathrm{m/s}$. 등온 값은 $1/\sqrt{\rho\kappa_T}=1.06\times10^3\ \mathrm{m/s}$이다.
+
+**의미** 측정된 에탄올의 음속(약 1160 m/s)과 맞는 것은 단열 값이다. 액체의 $\gamma$는 1에 가까워 보이지만 이 액체에서는 그 차이가 음속을 9 % 바꾼다. 열팽창 계수와 압축률이라는 '정적인' 측정에서 음속이라는 '동적인' 양이 나온 것이 열역학의 힘이다.
+
+#### 단열 압축의 가열과 행성 내부의 온도 기울기
+
+$H$의 맥스웰 관계에 연쇄 법칙을 쓰면
+
+$$
+\Bigl(\frac{\partial T}{\partial p}\Bigr)_S=\Bigl(\frac{\partial V}{\partial S}\Bigr)_p=\frac{(\partial V/\partial T)_p}{(\partial S/\partial T)_p}=\frac{TV\alpha}{C_p}
+$$
+
+이다. 열팽창 계수가 양수인 물질은 단열 압축하면 데워진다.
+
+#### 예제 7 — 맨틀의 단열 온도 기울기
+
+대류하는 맨틀 속의 물질은 위아래로 천천히 움직이며 거의 단열적으로 압력이 바뀐다. 깊이 $z$에 따른 압력 증가는 $dp/dz=\rho g$이다. 맨틀 물질의 $\alpha\approx3\times10^{-5}\ \mathrm{K^{-1}}$, $T\approx1600\ \mathrm{K}$, $c_p\approx1.2\ \mathrm{kJ/(kg\cdot K)}$, $g=9.8\ \mathrm{m/s^2}$로 단열 온도 기울기를 어림하시오.
+
+**풀이** 단위 질량당 $V=1/\rho$이므로 $(\partial T/\partial p)_S=T\alpha/(\rho c_p)$이고
+
+$$
+\frac{dT}{dz}=\frac{T\alpha}{\rho c_p}\,\rho g=\frac{g\alpha T}{c_p}=\frac{9.8\times3\times10^{-5}\times1600}{1200}\approx0.4\ \mathrm{K/km}
+$$
+
+**의미** 밀도가 약분되어 사라졌다. 지구 물리학에서 맨틀의 '단열선'은 약 0.3~0.5 K/km로 어림되고, 지각 근처의 실제 지온 기울기(수십 K/km)는 전도가 열을 나르는 얇은 층에서만 나타난다. 같은 식을 대기에 쓰면 이상 기체($T\alpha=1$)의 건조 단열 감률 $g/c_p\approx9.8\ \mathrm{K/km}$가 나온다.
+
+> [!TIP]
+> 💡 **요령** — 처음 보는 편미분은 (1) 퍼텐셜이 들어 있으면 그 미분 식으로 없애고, (2) $(\partial S/\cdot)$나 $(\cdot/\partial S)$가 남으면 맥스웰 관계나 $C/T$로 바꾸고, (3) 남은 것을 야코비안으로 $\partial(\cdot,\cdot)/\partial(T,p)$의 비로 만든다. 이 세 단계면 언제나 $C_p$, $\alpha$, $\kappa_T$에 닿는다.
+
+#### ✔ 바로 확인
+
+1. 빈칸: $\kappa_S/\kappa_T=(\quad)$이다.
+2. (O/X) 음속은 등온 압축률로 정해진다.
+3. 열팽창 계수가 음수인 물질(4 ℃ 아래의 물)을 단열 압축하면 온도는 어떻게 되는가?
+
+<details>
+<summary>정답</summary>
+
+1. $C_V/C_p=1/\gamma$
+2. X — 음파는 단열 과정이므로 $\kappa_S$로 정해진다.
+3. 내려간다 — $(\partial T/\partial p)_S=TV\alpha/C_p<0$.
+
+</details>
+
+### ⑦ 평형과 안정성 조건
+
+④에서 평형은 엔트로피의 **극대**라고 했다. 1계 조건($dS=0$)은 $T$, $p$, $\mu$가 같다는 것이었다. 2계 조건, 곧 정말 **최대**라는 조건은 물질의 응답 함수에 부호 제약을 준다.
+
+#### $C_V>0$ — 엔트로피는 에너지의 위로 볼록한 함수
+
+고립된 균일한 계를 같은 두 반쪽으로 나누어 생각하자. 한쪽에서 다른 쪽으로 에너지 $\delta U$가 저절로 옮겨 가는 요동이 일어났다고 하면 전체 엔트로피의 변화는
+
+$$
+\Delta S=S(U+\delta U)+S(U-\delta U)-2S(U)\approx\frac{\partial^2S}{\partial U^2}\,\delta U^2
+$$
+
+이다(반쪽의 $V$, $N$은 고정). 처음 상태가 안정한 평형이면 $\Delta S<0$이어야 한다. 그런데
+
+$$
+\frac{\partial^2S}{\partial U^2}=\frac{\partial}{\partial U}\Bigl(\frac1T\Bigr)=-\frac{1}{T^2}\Bigl(\frac{\partial T}{\partial U}\Bigr)_V=-\frac{1}{T^2C_V}
+$$
+
+이므로 **$C_V>0$** 이어야 한다. 만약 $C_V<0$이면 에너지를 조금 받은 반쪽이 오히려 식어서 더 많은 에너지를 끌어들이고, 균일한 상태가 무너진다.
+
+#### $\kappa_T>0$ — 등온에서 부피를 나누어 갖기
+
+계가 온도 $T$인 열원과 닿아 있으면 ⑤에 따라 $F$가 최소여야 한다. 두 반쪽이 칸막이를 움직여 부피 $\delta V$를 주고받으면
+
+$$
+\Delta F\approx\frac{\partial^2F}{\partial V^2}\,\delta V^2=-\Bigl(\frac{\partial p}{\partial V}\Bigr)_T\delta V^2=\frac{\delta V^2}{V\kappa_T}
+$$
+
+이므로 **$\kappa_T>0$** 이어야 한다. 누르면 부피가 줄어야 한다는 당연한 성질이 제2법칙의 결과이다.
+
+#### 한꺼번에 — $U(S,V)$의 볼록성
+
+두 조건은 "$U(S,V)$가 아래로 볼록하다", 곧 헤세 행렬이 양의 정부호라는 하나의 조건이다(디딤돌 4). $U_{SS}=(\partial T/\partial S)_V=T/C_V$이고, 헤세 행렬식은 야코비안으로
+
+$$
+U_{SS}U_{VV}-U_{SV}^2=\frac{\partial(T,-p)}{\partial(S,V)}=\frac{T}{VC_V\kappa_T}
+$$
+
+이다(분모·분자를 $\partial(\cdot)/\partial(T,V)$로 바꾸어 계산한다). 두 값이 양수일 조건이 바로 $C_V>0$, $\kappa_T>0$이다. 여기에 ⑥의 결과를 더하면
+
+$$
+C_p\ \ge\ C_V>0,\qquad \kappa_T\ \ge\ \kappa_S>0
+$$
+
+이다. 르장드르 변환은 볼록성을 뒤집으므로(디딤돌 2) $F(T,V)$는 $T$에 대해 위로 볼록($\partial^2F/\partial T^2=-C_V/T<0$)하고 $V$에 대해서는 아래로 볼록하다.
+
+#### 르샤틀리에의 원리
+
+안정성 조건은 **르샤틀리에의 원리**의 정량적 표현이다. 계를 데우면($\delta Q>0$) 온도가 올라가($C>0$) 열이 더 들어오는 것을 막고, 누르면 부피가 줄어($\kappa_T>0$) 압력이 올라가 더 눌리는 것을 막는다. 판데르발스 등온선에서 $(\partial p/\partial V)_T>0$인 구간은 $\kappa_T<0$이므로 균일한 상태로 존재할 수 없고, 계는 액체와 기체로 나뉜다. 그 계산(맥스웰 작도)은 물리화학 「순물질의 상평형」과 열·통계물리학 7의 몫이다.
+
+<!-- 그림 요청: 안정성의 기하학. 왼쪽: 가로축 U, 세로축 S. 위로 볼록한 곡선 S(U)를 그리고, 두 점 U−δU, U+δU 를 잇는 현(chord)의 가운데 점이 곡선 위의 점 S(U)보다 아래에 있음을 표시, 이름표 "S(U−δU) + S(U+δU) < 2S(U) → C_V > 0". 오른쪽: 가로축 V, 세로축 F(T 고정). 아래로 볼록한 곡선 F(V)와 그 기울기 −p, 이름표 "∂²F/∂V² = 1/(Vκ_T) > 0". -->
+
+#### 예제 8 — 음의 열용량을 가진 별
+
+자기 중력으로 묶인 이상 기체 공(별의 단순 모형)은 비리얼 정리에 따라 전체 운동 에너지 $K$와 중력 퍼텐셜 에너지 $U_g$ 사이에 $2K+U_g=0$이 성립한다. 기체의 평균 온도를 $K=\tfrac32Nk_\mathrm{B}T$로 정의할 때 (1) 전체 에너지와 열용량을 구하시오. (2) 별이 복사로 에너지를 잃으면 온도는 어떻게 되는가? (3) 이 결과가 안정성 조건과 모순되지 않는 까닭을 설명하시오.
+
+**풀이**
+(1) $E=K+U_g=K-2K=-K=-\tfrac32Nk_\mathrm{B}T$이므로 $C=dE/dT=-\tfrac32Nk_\mathrm{B}<0$이다.
+(2) $dE<0$이면 $dT=dE/C>0$, 곧 **데워진다.** 잃은 에너지의 두 배만큼 중력 에너지가 줄고, 그 절반이 운동 에너지로 간다. 별이 수축하며 중심 온도가 올라가 핵융합에 불이 붙는 과정이 이것이다.
+(3) 안정성 증명은 계를 두 반쪽으로 나누어도 에너지와 엔트로피가 **더해진다**(크기 성질)는 가정을 썼다. 중력은 먼 거리까지 미쳐서 두 반쪽의 상호작용 에너지를 무시할 수 없으므로 이 가정이 깨진다.
+
+**의미** 음의 열용량을 가진 계는 열원과 열평형을 이룰 수 없다. 열원보다 조금 뜨거워지면 열을 내주며 더 뜨거워지기 때문이다. 별이 우주 공간(차가운 열원)과 평형에 이르지 않고 진화하는 까닭이다. 이 단원과 이 과목의 열역학은 짧은 거리 힘으로 이루어져 크기 성질이 성립하는 계를 다룬다.
+
+#### ✔ 바로 확인
+
+1. (O/X) 안정한 평형 상태의 물질에서 $C_p<C_V$일 수 있다.
+2. 빈칸: 일정한 온도에서 평형이 안정하려면 $F$가 $V$에 대해 아래로 볼록, 곧 $(\partial p/\partial V)_T(\quad)0$이어야 한다.
+3. 판데르발스 등온선의 어느 구간이 균일한 상태로 존재할 수 없는가?
+
+<details>
+<summary>정답</summary>
+
+1. X — $C_p-C_V=TV\alpha^2/\kappa_T\ge0$이고 $\kappa_T>0$이다.
+2. $<$
+3. 부피가 늘수록 압력이 커지는 구간($(\partial p/\partial V)_T>0$, $\kappa_T<0$).
+
+</details>
+
+### ⑧ 제3법칙과 그 귀결
+
+물리화학 2 '열역학 제3법칙과 절대 엔트로피'에서 네른스트의 열 정리와 플랑크의 표현($T\to0$에서 완전한 결정의 $S\to0$), 열량 측정으로 구하는 절대 엔트로피, 디바이 외삽과 잔류 엔트로피를 배웠다. 물리학의 눈으로 다시 쓰면 제3법칙은 다음과 같다.
+
+> [!IMPORTANT]
+> **열역학 제3법칙** $T\to0$에서 평형 상태의 엔트로피는 다른 변수($V$, $p$, $B$, $L$ …)의 값과 관계없는 상수 $S_0$으로 간다. 완전한 결정처럼 바닥 상태가 하나뿐이면 $S_0=0$이다.
+
+핵심은 **다른 변수와 관계없다**는 부분이다. 여기서 맥스웰 관계를 거치면 실험으로 확인할 수 있는 귀결이 줄줄이 나온다.
+
+#### 귀결 1 — 열용량은 0으로 간다
+
+$S(T)-S_0=\displaystyle\int_0^T\frac{C_X}{T'}dT'$가 유한해야 하므로 $T\to0$에서 $C_X\to0$이어야 한다. 상수 열용량(뒬롱–프티 법칙, 고전적인 $\tfrac32Nk_\mathrm{B}$)을 그대로 쓰면 적분이 $\ln T$로 발산한다. 실제로 절연체는 $C\propto T^3$, 금속은 $C\propto T$로 0이 된다.
+
+#### 귀결 2 — 열팽창 계수와 압력 계수도 0으로 간다
+
+맥스웰 관계로
+
+$$
+V\alpha=-\Bigl(\frac{\partial S}{\partial p}\Bigr)_T\to0,\qquad \Bigl(\frac{\partial p}{\partial T}\Bigr)_V=\Bigl(\frac{\partial S}{\partial V}\Bigr)_T\to0
+$$
+
+이다. $S$가 $T=0$에서 $p$, $V$와 관계없으니 그 미분이 0이다. 실제로 고체의 열팽창 계수는 저온에서 열용량처럼 $T^3$으로 사라진다.
+
+#### 귀결 3 — 고전적인 이상 기체와 퀴리 법칙은 끝까지 맞을 수 없다
+
+예제 5의 이상 기체 엔트로피 $Nk_\mathrm{B}\ln[(V/N)T^{3/2}\cdots]$는 $T\to0$에서 $-\infty$로 가고 $V$에 의존하므로 제3법칙을 어긴다. 이상 기체 식은 저온에서 깨져야 하고, 그 자리를 양자 통계(열·통계물리학 5·6)가 채운다. 자기 계에서도 ⑫에서 볼 맥스웰 관계 $(\partial S/\partial B)_T=(\partial\mathcal{M}/\partial T)_B$가 0으로 가야 하는데, 퀴리 법칙 $\mathcal{M}\propto B/T$이면 $(\partial\mathcal{M}/\partial T)_B\propto-B/T^2$이 발산한다. 충분히 낮은 온도에서는 스핀 사이의 상호작용이 스핀을 정렬시켜 퀴리 법칙이 반드시 무너진다.
+
+#### 귀결 4 — 절대 영도에는 유한한 단계로 도달할 수 없다
+
+변수 $X$(자기장, 압력)를 바꾸며 냉각하는 과정을 $S$–$T$ 도표에 그려 보자. $X=X_1$과 $X=X_2$의 두 곡선 $S(T,X_1)$, $S(T,X_2)$ 사이를 등온 과정(수직선)과 단열 과정(수평선)으로 지그재그로 오가면 온도가 낮아진다. 제3법칙에 따라 두 곡선이 $T=0$에서 **같은 점 $S_0$에서 만나므로**, 지그재그의 걸음은 갈수록 작아지고 유한한 횟수로는 $T=0$에 닿지 못한다. 만약 두 곡선이 $T=0$에서 다른 값으로 끝난다면 한 번의 단열 과정으로 0 K에 닿을 수 있을 것이다. 이것이 물리화학 2에서 '다른 얼굴'로 소개한 도달 불가능성의 내용이다. ⑫의 단열 소자 냉각이 바로 이 지그재그의 한 걸음이다.
+
+<!-- 그림 요청: 제3법칙과 도달 불가능성. 가로축 T(0~1, 임의 단위), 세로축 S(0~1). 원점에서 만나는 두 곡선 S₁(T) = T^0.5 (위)와 S₂(T) = T^1.5 (아래)를 0~1 범위로 그리고 각각 "X = X₁", "X = X₂ (센 장)"이라 표시. T = 0.8 에서 출발해 아래로(등온, S₁ → S₂) 내린 뒤 왼쪽으로(단열, S 일정) S₁ 곡선까지 가는 지그재그를 4걸음 그려 걸음이 점점 작아지는 모습. 오른쪽 작은 그림: 두 곡선이 T = 0에서 다른 값(0.3과 0)으로 끝나는 가상의 경우, 단열선 한 번으로 T = 0 에 닿는 화살표와 "제3법칙이 금지" 표시. -->
+
+#### 예제 9 — 저온 구리의 엔트로피
+
+구리의 저온 몰 열용량은 $C=\gamma_\mathrm{e}T+aT^3$로 쓰이고, $\gamma_\mathrm{e}\approx0.695\ \mathrm{mJ/(mol\cdot K^2)}$(전도 전자), $a=1944\ \mathrm{J/(mol\cdot K)}/\theta_\mathrm{D}^3$, $\theta_\mathrm{D}\approx343\ \mathrm{K}$(격자 진동)이다. (1) $S(T)$를 구하고 2.0 K에서 계산하시오. (2) 전자와 격자의 열용량이 같아지는 온도는?
+
+**풀이**
+$a=1944/343^3=4.82\times10^{-5}\ \mathrm{J/(mol\cdot K^4)}$.
+(1) $S=\displaystyle\int_0^T\Bigl(\gamma_\mathrm{e}+aT'^2\Bigr)dT'=\gamma_\mathrm{e}T+\frac a3T^3$이다. 2.0 K에서
+
+$$
+S=1.39\times10^{-3}+1.29\times10^{-4}=1.52\times10^{-3}\ \mathrm{J/(mol\cdot K)}
+$$
+
+(2) $\gamma_\mathrm{e}T=aT^3$에서 $T=\sqrt{\gamma_\mathrm{e}/a}=3.8\ \mathrm{K}$.
+
+**의미** 두 항 모두 $T\to0$에서 0으로 가며 제3법칙을 만족한다. 2 K 아래의 금속에서는 전도 전자가 엔트로피의 대부분을 갖는다. 전자의 $C\propto T$는 페르미 기체의 결과로, 열·통계물리학 5에서 유도한다. 점검: 상온 엔트로피(약 $33\ \mathrm{J/(mol\cdot K)}$)에 비하면 2 K의 엔트로피는 2만분의 1 정도이다.
+
+#### ✔ 바로 확인
+
+1. (O/X) 제3법칙은 $T\to0$에서 $C_V$가 유한한 상수로 간다는 것을 요구한다.
+2. 빈칸: 제3법칙과 맥스웰 관계에서 $T\to0$일 때 열팽창 계수 $\alpha\to(\quad)$이다.
+3. 열용량이 $C=bT^2$인 2차원 결정의 $S(T)$는?
+
+<details>
+<summary>정답</summary>
+
+1. X — $C\to0$이어야 엔트로피 적분이 수렴한다.
+2. 0
+3. $S=bT^2/2$ — $\int_0^TbT'\,dT'$.
+
+</details>
+

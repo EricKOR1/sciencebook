@@ -1024,3 +1024,262 @@ $$
 
 ---
 
+## ✅ 개념 확인 문제
+
+### 기본
+
+**1.** 질량 $\mu$, 진동수 $\omega$ 인 3차원 등방 진동자의 유효 퍼텐셜 $V_\text{eff}=\tfrac12\mu\omega^2r^2+\hbar^2l(l+1)/2\mu r^2$ 에 대하여 (1) 최소가 되는 반지름과 최솟값을 $x_0=\sqrt{\hbar/\mu\omega}$, $\hbar\omega$ 로 나타내고, (2) 그 최솟값이 같은 $l$ 의 가장 낮은 준위 $(l+\tfrac32)\hbar\omega$ 보다 낮음을 $l=1$ 에서 확인하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $r_\text{min}=[l(l+1)]^{1/4}x_0$, $V_\text{min}=\sqrt{l(l+1)}\,\hbar\omega$ (2) $l=1$: $1.41\hbar\omega<2.5\hbar\omega$
+
+(1) $dV_\text{eff}/dr=\mu\omega^2r-\hbar^2l(l+1)/\mu r^3=0$ 에서 $r^4=x_0^4\,l(l+1)$. 대입하면 두 항이 각각 $\tfrac12\hbar\omega\sqrt{l(l+1)}$ 이 되어 합이 $\sqrt{l(l+1)}\hbar\omega$.
+(2) $\sqrt2=1.41<2.5$. 우물 바닥보다 높은 만큼이 지름 방향 영점 에너지이다.
+
+</details>
+
+**2.** 무한 구형 우물에 대하여 (1) $E_{1d}/E_{1s}$ 를 구하고, (2) $2s$ 준위보다 아래에 있는 준위를 모두 쓰시오. (3) 스핀까지 세어 전자 18개를 넣으면 가장 높은 채워진 준위는?
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) 3.37 (2) $1s$, $1p$, $1d$ (3) $1d$
+
+(1) $(5.763/3.142)^2=3.37$. (2) $\beta$ 가 $6.283$ 보다 작은 것: $3.142$, $4.493$, $5.763$. (3) $2+6+10=18$ 이므로 $1d$ 까지 꼭 찬다. 원자의 18(아르곤)과 같은 수가 나오는 것은 우연이다. 원자는 쿨롱 퍼텐셜에 가까워 준위 순서가 다르다.
+
+</details>
+
+**3.** $\mathrm{He^+}$ ($\mu\approx m_e$)에 대하여 (1) $n=3$ 준위의 에너지와 공간 상태 수, (2) $n=2$ 에서 이온화시키는 데 드는 에너지를 구하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $-6.05\ \mathrm{eV}$, 9개 (2) $13.6\ \mathrm{eV}$
+
+(1) $-13.61\times4/9=-6.05\ \mathrm{eV}$, $n^2=9$. (2) $13.61\times4/4=13.6\ \mathrm{eV}$. $\mathrm{He^+}$ 의 $n=2$ 는 수소의 $n=1$ 과 같은 에너지이다($Z^2/n^2$ 가 같다).
+
+</details>
+
+**4.** 수소 3p 상태에서 $\langle r\rangle$, $\langle1/r\rangle$, $\langle V\rangle$, $\langle T\rangle$ 를 구하시오. ($\mu\approx m_e$)
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** $12.5a_0$, $1/9a_0$, $-3.02\ \mathrm{eV}$, $+1.51\ \mathrm{eV}$
+
+$\langle r\rangle=\tfrac12(27-2)a_0$. $\langle1/r\rangle=1/n^2a_0$. $\langle V\rangle=-k\langle1/r\rangle=-27.21/9=-3.02\ \mathrm{eV}=2E_3$, $\langle T\rangle=-E_3=1.51\ \mathrm{eV}$. $\langle1/r\rangle\ne1/\langle r\rangle$ 임에 주의($1/12.5\ne1/9$).
+
+</details>
+
+**5.** 수소의 4d 상태가 빛을 내며 내려갈 수 있는 아래 상태를 쌍극자 선택 규칙으로 모두 고르시오. (가) 1s (나) 2s (다) 2p (라) 3s (마) 3p (바) 3d
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (다), (마)
+
+$\Delta l=\pm1$ 이므로 $l=1$ 인 2p, 3p 만 된다($l=3$ 인 아래 상태는 없다). 1s, 2s, 3s 는 $\Delta l=-2$, 3d 는 $\Delta l=0$ 이다. 같은 $n=4$ 의 4p 는 에너지가 같아(이 단원의 근사에서) 빛이 나오지 않는다.
+
+</details>
+
+### 응용
+
+**6.** 양의 뮤온과 전자로 된 **뮤오늄**($\mu^+e^-$)은 '가벼운 수소'이다. ($m_\mu=206.77m_e$, 수소의 $\mu/m_e=0.99946$, $E_\mathrm{R}=13.606\ \mathrm{eV}$) (1) 환산 질량과 이온화 에너지를 구하시오. (2) 라이먼 α 선의 파장이 수소보다 얼마나 긴지 구하시오(수소 121.57 nm).
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $0.99519m_e$, $13.540\ \mathrm{eV}$ (2) 약 $0.52\ \mathrm{nm}$ 길다(122.09 nm)
+
+(1) $\mu/m_e=206.77/207.77=0.99519$, $13.606\times0.99519=13.540\ \mathrm{eV}$ (수소 13.598 eV).
+(2) 파장은 $\mu$ 에 반비례하므로 $121.57\times0.99946/0.99519=122.09\ \mathrm{nm}$. 차이는 중수소–수소($33\ \mathrm{pm}$)보다 열 배 이상 크다. 뮤오늄은 핵 구조가 없는 순수한 렙톤 원자라 양자 전기역학 검증에 쓰인다.
+
+</details>
+
+**7.** 크라머르스 관계의 $s=2$ 식으로 수소 2s 와 2p 의 $\langle r^2\rangle$ 을 구하고, 2p 에서 $\sigma_r$ 을 구하시오. ($\langle r\rangle_{2s}=6a_0$, $\langle r\rangle_{2p}=5a_0$)
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** $\langle r^2\rangle_{2s}=42a_0^2$, $\langle r^2\rangle_{2p}=30a_0^2$, $\sigma_r(2p)=\sqrt5\,a_0=2.24a_0$
+
+$s=2$: $\dfrac{3}{n^2}\langle r^2\rangle=5a\langle r\rangle-\dfrac12\left[(2l+1)^2-4\right]a^2$.
+2s ($l=0$): $\tfrac34\langle r^2\rangle=30+\tfrac32$ → $42a_0^2$. 2p ($l=1$): $\tfrac34\langle r^2\rangle=25-\tfrac52$ → $30a_0^2$.
+$\sigma_r(2p)=\sqrt{30-25}=\sqrt5\,a_0$. 일반식 $\tfrac{n^2}{2}[5n^2+1-3l(l+1)]$ 와 맞는다. 원 궤도 상태의 $\sigma_r/\langle r\rangle=1/\sqrt5$ 와도 맞는다.
+
+</details>
+
+**8.** 양성자–중성자 힘을 깊이 $V_0=40\ \mathrm{MeV}$, 반지름 $a=2.0\ \mathrm{fm}$ 인 구형 우물로 본다($\mu c^2=469.5\ \mathrm{MeV}$, $\hbar c=197.3\ \mathrm{MeV\cdot fm}$). (1) $z_0=a\sqrt{2\mu V_0}/\hbar$ 를 구하고, (2) $l=0$ 속박 상태의 수를 정하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $1.96$ (2) 1개
+
+(1) $z_0=\dfrac{2.0\sqrt{2\times469.5\times40}}{197.3}=\dfrac{2.0\times193.8}{197.3}=1.96$.
+(2) $l=0$ 해는 1차원 유한 우물의 홀 해이므로 $z_0>\pi/2=1.57$ 이면 하나, $z_0>3\pi/2=4.71$ 이면 둘이다. $1.57<1.96<4.71$ 이므로 하나. 문턱을 조금 넘었으므로 결합 에너지는 우물 깊이보다 훨씬 작다.
+
+</details>
+
+**9.** ⑦의 점화식으로 (1) $\cos\theta\,Y_1^0$ 을 $Y_2^0$ 와 $Y_0^0$ 로 전개하고, (2) $\lvert\langle Y_2^0\vert\cos\theta\vert Y_1^0\rangle\rvert^2+\lvert\langle Y_0^0\vert\cos\theta\vert Y_1^0\rangle\rvert^2$ 이 $Y_1^0$ 상태의 $\langle\cos^2\theta\rangle$ 와 같음을 확인하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $\cos\theta\,Y_1^0=\dfrac{2}{\sqrt{15}}Y_2^0+\dfrac{1}{\sqrt3}Y_0^0$ (2) 둘 다 $3/5$
+
+(1) $l=1$, $m=0$: 첫 계수 $\sqrt{4/15}$, 둘째 계수 $\sqrt{1/3}$.
+(2) $\tfrac{4}{15}+\tfrac13=\tfrac35$. 직접: $\langle\cos^2\theta\rangle=\dfrac{3}{4\pi}\displaystyle\int\cos^4\theta\,d\Omega=\dfrac{3}{4\pi}\cdot2\pi\cdot\dfrac25=\dfrac35$. $\cos\theta\,Y_1^0$ 을 완전한 기저로 전개하면 두 성분만 있으므로 노름 제곱이 두 계수 제곱의 합이 된다. 다른 $l$ 성분이 없다는 것이 선택 규칙이다.
+
+</details>
+
+### 융합·서술형
+
+**10. [천문학 연계]** 성간 전리 수소 구름에서는 전자가 매우 높은 준위로 재결합하며 전파를 낸다. (1) 수소의 $n=110\to109$ 선(H109α)의 진동수를 구하시오($R_\mathrm{H}=109\,677.6\ \mathrm{cm^{-1}}$). (2) $n=110$ 원자의 크기를 $n^2a_0$ 로 어림하고 결합 에너지를 구하시오. (3) 이런 원자가 지구 실험실의 보통 기체 속에서는 관측되기 어렵고 성간 공간에서는 선을 내는 까닭을 서술하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) 약 $5.01\ \mathrm{GHz}$ (2) 약 $0.64\ \mu\mathrm{m}$, $1.1\ \mathrm{meV}$ (3) 서술
+
+(1) $\nu=cR_\mathrm{H}\left(\dfrac{1}{109^2}-\dfrac{1}{110^2}\right)=2.998\times10^{10}\times109\,677.6\times1.523\times10^{-6}=5.01\times10^9\ \mathrm{Hz}$ (파장 약 6 cm).
+(2) $110^2\times52.9\ \mathrm{pm}=6.4\times10^{-7}\ \mathrm{m}$. 결합 에너지 $13.6/12\,100=1.1\ \mathrm{meV}$.
+(3) **예시 답안** 크기가 0.6 μm 로, 대기압 기체의 분자 간 거리(약 3 nm)보다 훨씬 커서 이웃 분자와 겹치고 충돌로 금방 이온화된다. 결합 에너지(1 meV)도 실온 열에너지(25 meV)보다 작다. 성간 구름은 밀도가 $\mathrm{cm^{-3}}$ 당 수십~수천 개로 매우 낮아 원자 사이 거리가 이 크기보다 훨씬 크고 충돌이 드물어, 원자가 준위를 하나씩 내려가며 전파를 낼 시간이 있다.
+
+**채점 포인트** ① 뤼드베리 식의 큰 $n$ 계산 ② 크기 $\propto n^2$, 결합 에너지 $\propto1/n^2$ ③ 밀도·충돌·열에너지와 비교한 논리
+
+</details>
+
+**11. [고체물리 연계]** GaAs 에서 주개 불순물의 전자는 유효 질량 $m^*=0.067m_e$, 상대 유전율 $\varepsilon_r=12.9$ 인 매질 속 수소 원자처럼 행동한다. (1) $k\to k/\varepsilon_r$, $m_e\to m^*$ 로 바꾸어 결합 에너지와 보어 반지름을 구하시오. (2) GaAs 의 격자 상수가 약 0.565 nm 일 때 이 '연속 매질 수소 모형'이 정당한지 서술하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) 약 $5.5\ \mathrm{meV}$, 약 $10\ \mathrm{nm}$ (2) 서술
+
+(1) $E=E_\mathrm{R}\dfrac{m^*/m_e}{\varepsilon_r^2}=13.61\times\dfrac{0.067}{166.4}=5.5\times10^{-3}\ \mathrm{eV}$. $a^*=a_0\varepsilon_r\dfrac{m_e}{m^*}=0.0529\times\dfrac{12.9}{0.067}=10.2\ \mathrm{nm}$.
+(2) **예시 답안** 전자 구름의 크기가 격자 상수의 약 18배이므로 전자는 수천 개의 단위 세포에 걸쳐 퍼져 있다. 그래서 결정을 유전율과 유효 질량으로 평균한 연속 매질로 보아도 된다. 실측 결합 에너지(약 6 meV)와도 잘 맞는다. 반대로 규소 속 인처럼 구름이 작아지면 핵 근처의 실제 원자 구조가 중요해져 모형의 오차가 커진다.
+
+**채점 포인트** ① 눈금 규칙 $E\propto\mu/\varepsilon_r^2$, $a\propto\varepsilon_r/\mu$ ② 크기와 격자 상수의 비교 ③ 근사가 성립하는 조건의 서술
+
+</details>
+
+**12. [화학 연계]** 수소에서 2s 와 2p 는 같은 에너지이지만 리튬에서는 바깥 전자가 2s 에 들어간다(2s < 2p). (1) 수소에서 $\langle1/r\rangle$ 이 $l$ 에 무관하다는 사실이 축퇴와 어떻게 관련되는지, (2) 리튬에서 축퇴가 풀리는 까닭을 이 단원의 개념(숨은 대칭, 침투, 유효 퍼텐셜)으로 서술하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** 서술
+
+**예시 답안** (1) 비리얼 정리로 $E=\tfrac12\langle V\rangle=-\tfrac12k\langle1/r\rangle$ 이므로, $\langle1/r\rangle=1/n^2a_0$ 가 $l$ 에 무관한 것은 에너지가 $l$ 에 무관한 것과 같은 말이다. 이 같음은 퍼텐셜이 정확히 $1/r$ 일 때만 성립하며, 그 뿌리는 라플라스–룽게–렌츠 벡터라는 숨은 보존량이다. (2) 리튬의 바깥 전자는 1s² 전자가 가린 퍼텐셜을 느낀다. 멀리서는 $-k/r$, 1s 구름 안쪽에서는 $-3k/r$ 에 가까워 퍼텐셜이 $1/r$ 꼴에서 벗어나고 숨은 대칭이 깨진다. 2s 는 원심 장벽이 없어 핵 근처로 침투하는 안쪽 봉우리를 가지므로 더 깊은 퍼텐셜을 느끼고, 2p 는 장벽 때문에 밀려나 가려진 퍼텐셜만 느낀다. 그래서 2s 가 아래로 내려간다.
+
+**채점 포인트** ① 비리얼 정리로 $\langle1/r\rangle$ 과 에너지 연결 ② $1/r$ 에서의 벗어남 = 대칭 깨짐 ③ 원심 장벽과 침투로 순서 설명
+
+</details>
+
+### 실력 다지기
+
+**13.** 전자 하나와 핵 하나로 된 어떤 계에서 같은 아래 준위로 떨어지는 연속한 세 선의 파장이 30.38 nm, 25.63 nm, 24.30 nm 로 측정되었다(모의 자료). (1) 파장의 비로 아래 준위와 위 준위의 $n$ 을 정하시오. (2) 이 계의 $Z^2\mu/m_e$ 를 구하고 무엇인지 판별하시오. ($R_\infty=109\,737.3\ \mathrm{cm^{-1}}$)
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $n=2,3,4\to1$ (2) $Z^2\mu/m_e\approx3.9995$, $\mathrm{He^+}$
+
+(1) 아래 준위 $n_1$ 에 대해 $1/\lambda\propto1/n_1^2-1/n^2$. $n_1=1$ 이면 비 $\tfrac34:\tfrac89:\tfrac{15}{16}=1:1.185:1.250$ 이고, 측정한 $1/\lambda$ 의 비 $1:30.38/25.63:30.38/24.30=1:1.185:1.250$ 과 맞는다. ($n_1=2$ 면 $1:1.35:1.40$ 으로 맞지 않는다.)
+(2) $\dfrac{1}{\lambda}=Z^2\dfrac{\mu}{m_e}R_\infty\cdot\dfrac34$ → $Z^2\dfrac{\mu}{m_e}=\dfrac{4}{3\times30.38\times10^{-7}\ \mathrm{cm}\times109\,737.3}=3.9995$. $Z=2$, $\mu/m_e=0.99986$ 이 알파 입자 핵과 맞으므로 $\mathrm{He^+}$ 이다.
+
+</details>
+
+**14.** 반지름 $a=2.0\ \mathrm{nm}$ 인 반도체 나노 결정 속 전자를 유효 질량 $m^*=0.13m_e$ 인 무한 구형 우물로 본다(모형 값, $\hbar^2/2m_e=0.0381\ \mathrm{eV\cdot nm^2}$). (1) $1s$ 준위와 $1s\to1p$ 간격을 구하시오. (2) 이 전이가 쌍극자 허용인지 판단하시오. (3) 반지름을 $3.0\ \mathrm{nm}$ 로 키우면 간격은 몇 eV 가 되는가?
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $0.72\ \mathrm{eV}$, $0.76\ \mathrm{eV}$ (2) 허용 (3) $0.34\ \mathrm{eV}$
+
+(1) $E_{1s}=\dfrac{0.0381}{0.13}\cdot\dfrac{\pi^2}{4}=0.72\ \mathrm{eV}$. 간격 $=\dfrac{0.0381}{0.13}\cdot\dfrac{20.19-9.87}{4}=0.76\ \mathrm{eV}$.
+(2) $\Delta l=+1$ 이므로 허용.
+(3) $1/a^2$ 에 비례하므로 $0.76\times(2/3)^2=0.34\ \mathrm{eV}$.
+작은 결정일수록 준위 간격이 커져 빛의 색이 파란 쪽으로 간다(양자점 디스플레이의 원리). 실제 양자점은 우물이 유한하고 양공도 있어 더 정교한 계산이 필요하다.
+
+</details>
+
+**15.** $\langle1/r^3\rangle=\dfrac{1}{n^3l(l+\frac12)(l+1)a^3}$ 에 대하여 (1) 수소 2p, 3p, 3d 의 값을 $a_0^{-3}$ 단위로 구하시오. (2) 스핀–궤도 결합 에너지가 $\langle1/r^3\rangle$ 에 비례한다면 2p 와 3p 의 갈라짐의 비는? (3) 크라머르스 관계의 $s=-1$ 식에서 이 식을 $\langle1/r^2\rangle$ 로부터 유도하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $1/24$, $1/81$, $1/405$ (2) $27/8=3.4$ (3) 풀이
+
+(1) 2p: $1/(8\cdot1\cdot\tfrac32\cdot2)=1/24$. 3p: $1/(27\cdot3)=1/81$. 3d: $1/(27\cdot2\cdot\tfrac52\cdot3)=1/405$.
+(2) $(1/24)/(1/81)=81/24=3.375$, 곧 $n^3$ 의 비 $27/8$.
+(3) $s=-1$: 첫 항의 계수 $s+1=0$, 둘째 항 $-(2s+1)a\langle r^{-2}\rangle=+a\langle r^{-2}\rangle$, 셋째 항 $-\tfrac14[(2l+1)^2-1]a^2\langle r^{-3}\rangle=-l(l+1)a^2\langle r^{-3}\rangle$. 따라서 $\langle r^{-3}\rangle=\dfrac{\langle r^{-2}\rangle}{l(l+1)a}=\dfrac{1}{n^3l(l+\frac12)(l+1)a^3}$.
+$l=0$ 이면 발산한다. s 상태는 원점에서 $R\ne0$ 이라 $\int r^{-3}r^2dr$ 이 로그 발산하기 때문이다(스핀–궤도 결합은 s 상태에서 0 이다).
+
+</details>
+
+**16.** 파인만–헬만 정리를 3차원 등방 진동자($E=(2n_r+l+\tfrac32)\hbar\omega$)의 매개변수 $\omega$ 에 적용하여 $\langle r^2\rangle$ 을 구하고, (1) 바닥 상태에서 $\langle T\rangle=\langle V\rangle$ 임을, (2) $N=2$ 준위의 $l=0$ 과 $l=2$ 상태가 같은 $\langle r^2\rangle$ 을 가짐을 보이시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** $\langle r^2\rangle=(2n_r+l+\tfrac32)x_0^2$ (1)(2) 풀이
+
+$\partial\hat H/\partial\omega=\mu\omega r^2$, $\partial E/\partial\omega=E/\omega$ 이므로 $\mu\omega\langle r^2\rangle=E/\omega$, $\langle r^2\rangle=E/\mu\omega^2=(2n_r+l+\tfrac32)\hbar/\mu\omega$.
+(1) $\langle V\rangle=\tfrac12\mu\omega^2\langle r^2\rangle=\tfrac12E$, 따라서 $\langle T\rangle=\tfrac12E=\langle V\rangle$ (비리얼 정리 $2\langle T\rangle=\langle\mathbf r\cdot\nabla V\rangle=2\langle V\rangle$ 과 일치). 바닥 상태는 $\tfrac34\hbar\omega$ 씩.
+(2) $\langle r^2\rangle$ 은 $N=2n_r+l$ 에만 의존하므로 $(1,0)$ 과 $(0,2)$ 모두 $\tfrac72x_0^2$. 쿨롱에서 $\langle1/r\rangle$ 이 $n$ 에만 의존했던 것과 같은 구조이다.
+
+</details>
+
+### 도전
+
+**17. [선택 규칙의 대수적 증명]** 연산자 항등식 $[\hat L^2,[\hat L^2,\hat{\mathbf r}]]=2\hbar^2(\hat{\mathbf r}\hat L^2+\hat L^2\hat{\mathbf r})$ 이 성립한다(증명은 교환자 계산으로 할 수 있다). (1) 양쪽에 $\langle n'l'm'\vert$ 와 $\vert nlm\rangle$ 을 끼워, $\langle\hat{\mathbf r}\rangle\ne0$ 이면 $\lambda=l(l+1)$, $\lambda'=l'(l'+1)$ 사이에 $(\lambda'-\lambda)^2=2(\lambda'+\lambda)$ 가 성립함을 보이시오. (2) $A=(l'+l+1)^2$, $B=(l'-l)^2$ 으로 놓고 이 식이 $(A-1)(B-1)=0$ 과 같음을 보여 $\Delta l=\pm1$ 을 유도하시오. (3) $A=1$ 인 경우는 왜 배제되는가?
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** 풀이
+
+(1) $\hat L^2$ 은 에르미트이고 $\vert nlm\rangle$ 에 $\hbar^2\lambda$ 를, $\langle n'l'm'\vert$ 에 $\hbar^2\lambda'$ 를 준다. 왼쪽: $[\hat L^2,[\hat L^2,\hat{\mathbf r}]]$ 의 행렬 원소는 $\hbar^4(\lambda'-\lambda)^2\langle\hat{\mathbf r}\rangle$. 오른쪽: $2\hbar^4(\lambda+\lambda')\langle\hat{\mathbf r}\rangle$. $\langle\hat{\mathbf r}\rangle\ne0$ 이면 $(\lambda'-\lambda)^2=2(\lambda'+\lambda)$.
+(2) $\lambda'-\lambda=(l'-l)(l'+l+1)$ 이므로 왼쪽은 $AB$. 또 $\lambda'+\lambda=\tfrac12(A+B-1)$ 이므로 (직접 전개해 확인) 오른쪽은 $A+B-1$. $AB-A-B+1=(A-1)(B-1)=0$. $B=1$ 이면 $\lvert l'-l\rvert=1$.
+(3) $A=1$ 이면 $l'+l=0$, 곧 $l=l'=0$ 인데, 이때는 반전성 때문에(또는 $Y_0^0$ 끼리의 각 적분 $\int\hat{\mathbf r}\,d\Omega=0$) 행렬 원소가 0 이다. 따라서 0 이 아닌 쌍극자 행렬 원소는 $\Delta l=\pm1$ 에서만 생긴다.
+
+**채점 포인트** ① 행렬 원소에서 고유값을 꺼내는 과정 ② $A$, $B$ 로의 인수분해 ③ $l=l'=0$ 의 배제 근거
+
+</details>
+
+**18. [구면 베셀 함수의 사다리]** $j_l$ 이 $x^2j''+2xj'+[x^2-l(l+1)]j=0$ 을 만족한다고 하자. (1) $j_{l+1}=-x^l\dfrac{d}{dx}(x^{-l}j_l)$ 로 정의한 함수가 $l+1$ 의 방정식을 만족함을 보이는 대신, $j_0=\sin x/x$ 에서 이 규칙으로 $j_1$ 을 만들고 그것이 $l=1$ 의 방정식을 만족함을 직접 확인하시오. (2) 작은 $x$ 에서 $j_l\approx x^l/(2l+1)!!$ 이 이 규칙과 맞는지 $j_0\to j_1$ 에서 확인하시오. (3) 무한 구형 우물의 $1p$ 준위를 정하는 초월 방정식 $\tan x=x$ 를 유도하고 첫 양의 근이 4.493 임을 그래프로 어림하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** 풀이
+
+(1) $j_1=-\dfrac{d}{dx}\dfrac{\sin x}{x}=\dfrac{\sin x}{x^2}-\dfrac{\cos x}{x}$. $u=xj_1=\dfrac{\sin x}{x}-\cos x$ 로 두면 방정식은 $u''=(2/x^2-1)u$ 이다. $u'=\dfrac{\cos x}{x}-\dfrac{\sin x}{x^2}+\sin x$, $u''=-\dfrac{\sin x}{x}-\dfrac{2\cos x}{x^2}+\dfrac{2\sin x}{x^3}+\cos x$. $(2/x^2-1)u=\dfrac{2\sin x}{x^3}-\dfrac{2\cos x}{x^2}-\dfrac{\sin x}{x}+\cos x$ 로 같다.
+(2) $\sin x/x\approx1-x^2/6$ 이므로 $j_1\approx-\dfrac{d}{dx}(1-x^2/6)=x/3=x/3!!$. 맞다.
+(3) $j_1(x)=0$ ⇔ $\sin x/x^2=\cos x/x$ ⇔ $\tan x=x$. $y=\tan x$ 와 $y=x$ 의 교점은 $\pi<x<3\pi/2$ 에서 $3\pi/2$ 에 가까운 곳에 있고, $x=4.49$ 에서 $\tan4.49\approx4.4$, $x=4.50$ 에서 약 4.6 이므로 근은 약 4.493.
+
+**채점 포인트** ① 레일리 규칙의 적용 ② 방정식 대입의 정확성 ③ 영점 조건과 근의 구간 판단
+
+</details>
+
+**19. [크라머르스 관계의 뼈대]** 원자 단위($a=1$, $Z=1$)에서 지름 방정식은 $u''=\left[\dfrac{l(l+1)}{r^2}-\dfrac2r+\dfrac{1}{n^2}\right]u$ 이다. (1) 양변에 $r^su'$ 를 곱하고 부분 적분하여 $\int r^su'u''dr=-\dfrac s2\int r^{s-1}u'^2dr$ 임을 보이시오. (2) 같은 방식으로 $\int r^{s}u\,u'\,dr=-\dfrac s2\langle r^{s-1}\rangle$ 임을 보이시오. (3) 이 결과들과 방정식에 $r^{s-1}u$ 를 곱해 얻는 식을 결합하면 크라머르스 관계가 나온다. $s=0$ 의 경우를 끝까지 계산해 $\langle1/r\rangle=1/n^2$ 을 확인하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** 풀이
+
+(1) $u'u''=\tfrac12(u'^2)'$ 이므로 $\int r^s\tfrac12(u'^2)'dr=\big[\tfrac12r^su'^2\big]-\tfrac s2\int r^{s-1}u'^2dr$. 경계항은 $u$ 가 원점에서 $r^{l+1}$, 무한대에서 지수적으로 0 이므로 ($s>-2l-1$ 에서) 사라진다.
+(2) $uu'=\tfrac12(u^2)'$ 이므로 $\int r^suu'dr=-\tfrac s2\int r^{s-1}u^2dr=-\tfrac s2\langle r^{s-1}\rangle$.
+(3) $s=0$: 방정식에 $u'$ 를 곱해 적분하면 왼쪽은 (1)에서 0, 오른쪽은 (2)를 각 항에 적용해 $l(l+1)\cdot\big(-\tfrac{-2}{2}\big)\langle r^{-3}\rangle$ … 와 같이 계산해야 하므로, 대신 $u$ 를 곱하는 길을 쓴다. 방정식에 $u$ 를 곱해 적분하면 $\int uu''dr=-\int u'^2dr=-2\langle T\rangle$ (원자 단위에서 $\langle T\rangle=\tfrac12\int u'^2dr+\tfrac{l(l+1)}{2}\langle r^{-2}\rangle$ 의 지름 부분), 오른쪽은 $l(l+1)\langle r^{-2}\rangle-2\langle r^{-1}\rangle+1/n^2$. 정리하면 $-2\langle T\rangle=-2\langle r^{-1}\rangle+1/n^2$, 즉 $E=-1/2n^2=\langle T\rangle-\langle r^{-1}\rangle$ 이라는 에너지 식이다. 여기에 방정식에 $ru'$ 를 곱한 식($s=1$, 비리얼 정리와 같은 내용) $\langle T\rangle=\tfrac12\langle r^{-1}\rangle$ 을 쓰면 $-\tfrac12\langle r^{-1}\rangle=-\tfrac{1}{2n^2}$, 곧 $\langle1/r\rangle=1/n^2$.
+
+**채점 포인트** ① 완전 미분으로 바꾸는 부분 적분 ② 경계항이 사라지는 조건 ③ 두 적분식을 결합해 $\langle1/r\rangle$ 을 얻는 과정
+
+</details>
+
+---
+

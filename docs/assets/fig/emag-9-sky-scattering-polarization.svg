@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="t-emag-9-sky-scattering-polarization d-emag-9-sky-scattering-polarization">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="t-emag-9-sky-scattering-polarization d-emag-9-sky-scattering-polarization">
   <title id="t-emag-9-sky-scattering-polarization">그림 전자기학 9-13 하늘의 색과 편광의 기하</title>
   <desc id="d-emag-9-sky-scattering-polarization">왼쪽에서 오는 편광되지 않은 햇빛(지면 안의 진동과 지면에 수직인 진동 ⊙)이 공기 분자에 닿는다. (가) 햇빛 진행 방향 앞쪽으로 가는 산란광은 두 진동이 다 있어 편광되지 않는다. (나) 90° 옆쪽의 관측자에게 가는 산란광에서는 시선 방향의 쌍극자 성분이 복사하지 못해 산란면(지면)에 수직인 진동만 남아 선편광된다. 오른쪽 아래(모식도): 둥근 지구와 얇은 대기층에서 정오의 짧은 빛길과 해 질 녘 지평선을 스치는 긴 빛길(약 38 배)을 비교한다.</desc>
   <style>
@@ -70,6 +70,7 @@
     .e9sk-pt{fill:var(--fig-ink);stroke:var(--fig-paper);stroke-width:1.5}
     .e9sk-panelline{fill:none;stroke:var(--fig-line);stroke-width:1}
   </style>
+  <g transform="translate(0,-60)">
   <line x1="30" y1="190" x2="223.2" y2="190" class="e9sk-amber"/>
   <path d="M232 190 L221.9 194.3 L221.9 185.7 Z" class="e9sk-famber"/>
   <text x="34" y="138" class="e9sk-tamber">햇빛(편광되지 않음)</text>
@@ -99,7 +100,7 @@
   <circle cx="250" cy="386" r="4.5" class="e9sk-fink"/>
   <text x="226" y="390" text-anchor="end" class="e9sk-t">관측자</text>
   <path d="M272 190 L272 212 L250 212" class="e9sk-inkth"/>
-  <text x="30" y="26" class="e9sk-s">산란면 = 지면, ⊙ 는 지면에 수직인 진동</text>
+  <text x="30" y="88" class="e9sk-s">산란면 = 지면, ⊙ 는 지면에 수직인 진동</text>
   <defs><clipPath id="e9sk-clip"><rect x="530" y="250" width="186" height="166"/></clipPath></defs>
   <g clip-path="url(#e9sk-clip)">
   <circle cx="620" cy="530" r="208" class="e9sk-softblue"/>
@@ -115,4 +116,5 @@
   <text x="540" y="400" class="e9sk-s">해 질 녘 빛길은</text>
   <text x="540" y="268" class="e9sk-s">모식도</text>
   <text x="706" y="400" text-anchor="end" class="e9sk-s">약 38 배</text>
+  </g>
 </svg>
