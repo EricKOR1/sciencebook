@@ -541,3 +541,75 @@ $$
 3. 어긋남이 라비 진동수보다 훨씬 클 때($\lvert\Delta\rvert\gg\Omega$).
 
 </details>
+
+### ⑤ 전자기파에 의한 흡수와 유도 방출 — 전기 쌍극자 근사
+
+#### 전기 쌍극자 근사의 근거
+
+진행하는 빛의 장은 $\mathbf E=E_0\hat{\boldsymbol\varepsilon}\cos(\mathbf k\cdot\mathbf r-\omega t)$ 이다. 원자 크기 $a\approx0.1\ \mathrm{nm}$ 위에서 위상 $\mathbf k\cdot\mathbf r$ 의 변화는 $2\pi a/\lambda$ 인데, 가시광선($\lambda\approx500\ \mathrm{nm}$)에서 약 $10^{-3}$ 이다. 그래서 원자핵 위치를 원점으로 잡고 $\cos(\mathbf k\cdot\mathbf r-\omega t)\approx\cos\omega t$ 로 둔다. 원자 전체가 **균일하게 진동하는 전기장**을 받는다는 이 근사가 **전기 쌍극자 근사**이고, 섭동은 ②의 $\hat H'=-q\hat{\mathbf r}\cdot\mathbf E$ 이다. 빛의 자기장이 주는 힘은 전기력의 $v/c\sim\alpha\approx1/137$ 배라서 따로 버린다. 버린 $\mathbf k\cdot\mathbf r$ 의 1차 항이 자기 쌍극자·전기 사중극자 전이를 만들며, 그 세기는 쌍극자 전이의 $(ka)^2\sim10^{-6}$ 배 정도이다(⑧).
+
+#### 비결맞는 빛 — 진폭이 아니라 확률을 더한다
+
+햇빛이나 램프 빛은 넓은 진동수 범위에 걸쳐 있고, 진동수 성분들의 위상이 서로 무작위이다. 각 성분이 만드는 진폭을 더한 뒤 제곱하면 서로 다른 성분 사이의 간섭 항이 생기지만, 위상이 무작위이므로 평균하면 0 이 된다. 결국 **성분마다의 확률을 더하면** 된다. 진동수 폭 $d\omega$ 에 든 빛의 시간 평균 에너지 밀도는 $\rho(\omega)d\omega$ 이고, 단색광에서 $\langle u\rangle=\tfrac12\varepsilon_0E_0^2$ (전자기학 8 '에너지·운동량 수송과 세기')이므로 $E_0^2\to(2/\varepsilon_0)\rho(\omega)d\omega$ 로 바꾸어 ④의 결과를 더한다.
+
+$$
+\begin{aligned}
+P_{a\to b}(t)&=\frac{2\lvert\boldsymbol{\wp}\cdot\hat{\boldsymbol\varepsilon}\rvert^2}{\varepsilon_0\hbar^2}\int\rho(\omega)\,\frac{\sin^2[(\omega_0-\omega)t/2]}{(\omega_0-\omega)^2}\,d\omega\\
+&\approx\frac{2\lvert\boldsymbol{\wp}\cdot\hat{\boldsymbol\varepsilon}\rvert^2}{\varepsilon_0\hbar^2}\,\rho(\omega_0)\cdot\frac{\pi t}{2}
+\end{aligned}
+$$
+
+둘째 줄은 $\rho(\omega)$ 가 봉우리 폭($\sim2\pi/t$)보다 훨씬 넓은 범위에서 거의 일정하다고 보고 디딤돌 1 의 넓이 $\pi t/2$ 를 쓴 것이다. 확률이 **시간에 비례**한다. 봉우리의 높이는 $t^2$ 으로 자라지만 폭이 $1/t$ 로 좁아져 넓이가 $t$ 로만 늘기 때문이다. 단위 시간당 확률, 곧 **전이율**이 일정해진다.
+
+$$
+R_{a\to b}=\frac{dP_{a\to b}}{dt}=\frac{\pi}{\varepsilon_0\hbar^2}\,\lvert\boldsymbol{\wp}\cdot\hat{\boldsymbol\varepsilon}\rvert^2\,\rho(\omega_0)
+$$
+
+마지막으로 빛이 모든 방향에서 오고 편광도 무작위이면(열복사, 기체 속 무작위 방향의 원자) 디딤돌 3 의 평균 $\lvert\boldsymbol{\wp}\cdot\hat{\boldsymbol\varepsilon}\rvert^2\to\lvert\boldsymbol{\wp}\rvert^2/3$ 을 쓴다.
+
+> [!IMPORTANT]
+> **흡수율과 아인슈타인 $B$ 계수(전기 쌍극자 근사)**
+> $$
+> R_{a\to b}=B_{ab}\,\rho(\omega_0),
+> \qquad B_{ab}=\frac{\pi\lvert\boldsymbol{\wp}\rvert^2}{3\varepsilon_0\hbar^2}
+> $$
+> 여기서 $\rho(\omega)$ 는 단위 각진동수당 에너지 밀도이다. 물리화학 10 처럼 $\rho(\nu)$ 로 정의하면 $B^{(\nu)}=B_{ab}/2\pi=\lvert\boldsymbol{\wp}\rvert^2/6\varepsilon_0\hbar^2$ 이고, 전이율 $B_{ab}\rho(\omega_0)=B^{(\nu)}\rho(\nu_0)$ 은 같다.
+
+#### 유도 방출 — 같은 계수, 같은 광자
+
+처음에 원자가 위 준위 $\lvert b\rangle$ 에 있으면 같은 계산에서 $\omega_0$ 의 부호만 바뀐다. 이번에는 $e^{-i(\omega_0-\omega)t}$ 항이 공명 항이 되고, 행렬 원소의 크기는 $\lvert H'_{ab}\rvert=\lvert H'_{ba}\rvert$ 로 같다. 그러므로
+
+$$
+R_{b\to a}=B_{ba}\,\rho(\omega_0),\qquad B_{ba}=B_{ab}
+$$
+
+이다(두 준위의 축퇴도가 $g_a$, $g_b$ 이면 $g_aB_{ab}=g_bB_{ba}$). 빛이 원자를 아래로 내려 보내는 이 과정이 **유도 방출**(stimulated emission)이다. 원자가 잃은 에너지 $\hbar\omega_0$ 는 쪼인 빛에 더해진다. 진동하는 장이 원자의 쌍극자를 **그 장과 같은 진동수·위상으로** 흔들고, 그 쌍극자가 내는 복사가 원래 빛과 같은 방향·편광·위상으로 겹쳐 빛을 키우기 때문이다. 광자의 말로 하면 유도 방출로 생긴 광자는 들어온 광자와 같은 방식(진동수·방향·편광·위상)에 들어간다. 흡수와 유도 방출의 계수가 같으므로, 빛만 쪼여서는 위 준위 원자가 아래 준위보다 많아질 수 없다. 밀도 반전을 만들어 이 증폭을 쓰는 레이저의 비율 방정식은 「레이저와 현대 광학」에서 다룬다.
+
+<!-- 그림 요청: 두 준위 사이의 세 과정 도식. 세 칸을 나란히: (가) 흡수 — 아래 준위 a 의 점(원자)과 들어오는 물결선 화살표 ħω₀ 하나, 위 준위 b 로 올라가는 위 화살표. (나) 유도 방출 — b 의 점, 들어오는 물결선 하나, 나가는 물결선 두 개가 같은 방향·같은 위상으로 나란히(마루를 맞춰 그림), 아래 화살표. (다) 자발 방출 — b 의 점, 들어오는 빛 없음, 무작위 방향(비스듬히)으로 나가는 물결선 하나. 각 칸 아래에 비율 "B_{ab} ρ(ω₀)", "B_{ba} ρ(ω₀)", "A" 를 적는다. 물리화학 10 의 그림과 구별되도록 (나)에서 두 광자의 위상이 맞는 것을 강조한다. -->
+
+#### 예제 7 — 넓은 띠의 빛으로 루비듐 원자를 들뜨게 하기
+
+예제 2 의 루비듐 전이($\lvert\boldsymbol{\wp}\rvert=2.54\times10^{-29}\ \mathrm{C\cdot m}$, 수명 약 26 ns)를 단위 진동수당 세기 $I_\nu=1.0\ \mathrm{mW\,cm^{-2}\,GHz^{-1}}$ 인 넓은 띠 광원으로 무작위 방향에서 비춘다. (1) 흡수율 $R_{a\to b}$ (2) 자발 방출률 $A=1/\tau$ 와의 비를 구하시오.
+
+**풀이**
+(1) $I_\nu=10\ \mathrm{W\,m^{-2}}/10^9\ \mathrm{Hz}=1.0\times10^{-8}\ \mathrm{W\,m^{-2}\,Hz^{-1}}$, $\rho(\nu)=I_\nu/c=3.3\times10^{-17}\ \mathrm{J\,s\,m^{-3}}$. $B^{(\nu)}=\lvert\boldsymbol{\wp}\rvert^2/6\varepsilon_0\hbar^2=(2.54\times10^{-29})^2/(6\times8.854\times10^{-12}\times(1.055\times10^{-34})^2)=1.09\times10^{21}\ \mathrm{m^3\,J^{-1}\,s^{-2}}$. $R=B^{(\nu)}\rho(\nu)=3.6\times10^4\ \mathrm{s^{-1}}$. ($\rho(\omega)=\rho(\nu)/2\pi$ 와 $B_{ab}=2\pi B^{(\nu)}$ 로 계산해도 같다.)
+(2) $A=1/26\ \mathrm{ns}=3.8\times10^7\ \mathrm{s^{-1}}$ 이므로 $R/A=1\times10^{-3}$.
+
+**의미** 원자는 평균 28 μs 에 한 번 들뜨고 26 ns 만에 돌아온다. 위 준위에 있는 비율은 약 $R/A=0.1\ \%$ 이다. 같은 세기라도 원자 선폭(약 6 MHz) 안에 몰린 레이저(예제 2)는 위 준위를 절반 가까이 채운다. 비결맞는 빛은 선폭 밖의 에너지를 대부분 버리기 때문이다.
+
+#### ✔ 바로 확인
+
+1. (O/X) 비결맞는 빛에서는 진동수 성분마다의 전이 확률을 더한다.
+2. 빈칸: 무작위 방향·편광의 빛에 대해 $\lvert\boldsymbol{\wp}\cdot\hat{\boldsymbol\varepsilon}\rvert^2$ 의 평균은 (    ) 이다.
+3. $B$ 계수를 $\rho(\nu)$ 기준으로 정의한 값은 $\rho(\omega)$ 기준 값의 몇 배인가?
+4. 유도 방출로 생긴 광자는 들어온 광자와 무엇이 같은가?
+
+<details>
+<summary>정답</summary>
+
+1. O — 위상이 무작위라 간섭 항이 평균 0 이다.
+2. $\lvert\boldsymbol{\wp}\rvert^2/3$
+3. $1/2\pi$ 배
+4. 진동수·진행 방향·편광·위상(같은 방식).
+
+</details>

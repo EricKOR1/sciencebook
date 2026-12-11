@@ -1170,9 +1170,9 @@ $\lvert\uparrow\rangle=(\lvert+\rangle+\lvert-\rangle)/\sqrt2$, $\lvert\downarro
 
 **정답** 스핀 힘 $\mu_BG\approx9\times10^{-22}\ \mathrm{N}$, 로런츠 힘 $evB\approx1.6\times10^{-14}\ \mathrm{N}$ 로 약 $10^7$ 배 차이. 로런츠 힘의 자리 의존성이 스핀 갈라짐보다 큰 빔 번짐을 만든다.
 
-로런츠 힘이 모든 전자에 똑같다면 빔 전체가 휘기만 하고 갈라짐은 남는다. 그러나 장에 기울기 $G$ 가 있으면 $\nabla\cdot\mathbf B=0$ 때문에 가로 방향에도 같은 크기의 기울기가 있고, 빔 폭 $\delta x$ 안에서 $B$ 가 $G\,\delta x$ 만큼 달라진다. 로런츠 힘의 차이 $evG\,\delta x$ 가 스핀 힘 $\mu_BG$ 보다 작으려면 $\delta x<\mu_B/ev=\hbar/2m_ev$ 이어야 하는데, 이것은 전자의 드브로이 파장 정도(여기서 약 $0.6\ \mathrm{nm}$)이다. 그렇게 좁은 빔은 회절로 그만큼 퍼지므로 갈라짐이 번짐에 묻힌다(보어와 파울리가 제시한 논증의 요지).
+로런츠 힘이 모든 전자에 똑같다면 빔 전체가 휘기만 하고 갈라짐은 남는다. 그러나 장에 기울기 $G$ 가 있으면 $\nabla\cdot\mathbf B=0$ 때문에 가로 방향에도 같은 크기의 기울기가 있고, 빔 폭 $\delta x$ 안에서 $B$ 가 $G\,\delta x$ 만큼 달라진다. 로런츠 힘의 차이 $evG\,\delta x$ 가 스핀 힘 $\mu_BG$ 보다 작으려면 $\delta x<\mu_B/ev=\hbar/2m_ev$ 이어야 하는데, 이것은 전자의 드브로이 파장의 $1/4\pi$, 곧 드브로이 파장과 같은 크기(여기서 약 $0.6\ \mathrm{nm}$)이다. 그렇게 좁은 빔은 회절로 그만큼 퍼지므로 갈라짐이 번짐에 묻힌다(보어와 파울리가 제시한 논증의 요지).
 
-**채점 포인트** ① 두 힘의 크기 비교(수치) ② 로런츠 힘 자체가 아니라 그 자리 의존성이 문제임 ③ $\nabla\cdot\mathbf B=0$ 으로 가로 기울기가 생김 ④ 필요한 빔 폭이 드브로이 파장 정도라는 불확정성 결론
+**채점 포인트** ① 두 힘의 크기 비교(수치) ② 로런츠 힘 자체가 아니라 그 자리 의존성이 문제임 ③ $\nabla\cdot\mathbf B=0$ 으로 가로 기울기가 생김 ④ 필요한 빔 폭이 드브로이 파장 크기라는 불확정성 결론
 
 </details>
 
@@ -1251,7 +1251,7 @@ $P_\text{max}\ge\tfrac12$ 은 $\lvert\Delta\rvert\le\Omega$ 이다. 자리 $z$ �
 
 **16.** 라비 공식에서 어긋남 $\Delta$ 를 아는 두 펄스로 다음을 하였다: (가) 공명 $\pi/2$ 펄스를 걸고, (나) 시간 $\tau$ 동안 기다린 뒤, (다) 같은 $\pi/2$ 펄스를 다시 건다(**램지 방법**). 펄스가 아주 짧아 펄스 동안의 어긋남은 무시할 수 있고, 회전 틀에서 기다리는 동안의 해밀토니안은 $\tfrac\hbar2\Delta\sigma_z$, 펄스는 $e^{i\pi\sigma_x/4}$ 이다. (1) 마지막에 스핀이 뒤집혀 있을 확률을 $\Delta\tau$ 로 구하시오. (2) 세슘 원자시계에서 $\tau=10\ \mathrm{ms}$ 일 때 가운데 무늬의 반치폭(Hz)과, $9\,192\,631\,770\ \mathrm{Hz}$ 에 대한 비를 구하시오.
 
-<!-- 그림 요청: 문제 16의 램지 펄스열. 가로축 시간. 폭이 좁은 직사각형 펄스 두 개("π/2") 사이에 길이 τ 의 빈 구간("자유 세차")을 두고, 각 구간 아래에 블로흐 구 작은 그림 세 개: (1) 북극 → 적도의 −y′ 방향으로 눕는 화살표, (2) 적도에서 각 Δτ 만큼 도는 화살표(각은 문자로만), (3) 두 번째 펄스 뒤의 화살표(위치는 '?'). 결과 확률은 적지 않는다. -->
+<!-- 그림 요청: 문제 16의 램지 펄스열. 가로축 시간. 폭이 좁은 직사각형 펄스 두 개("π/2") 사이에 길이 τ 의 빈 구간("자유 세차")을 두고, 각 구간 아래에 블로흐 구 작은 그림 세 개: (1) 북극 → 적도의 +y′ 방향으로 눕는 화살표, (2) 적도에서 각 Δτ 만큼 도는 화살표(각은 문자로만), (3) 두 번째 펄스 뒤의 화살표(위치는 '?'). 결과 확률은 적지 않는다. -->
 
 <details>
 <summary>정답 및 해설</summary>
@@ -1276,7 +1276,7 @@ $P_\text{max}\ge\tfrac12$ 은 $\lvert\Delta\rvert\le\Omega$ 이다. 자리 $z$ �
 
 (1) $\hbar^2$ 단위로, $\lvert m-\tfrac12\rangle\lvert\uparrow\rangle$ 에서 대각 원소는 $l(l+1)+\tfrac34+(m-\tfrac12)$, $\lvert m+\tfrac12\rangle\lvert\downarrow\rangle$ 에서는 $l(l+1)+\tfrac34-(m+\tfrac12)$. 비대각 원소는 $\hat L_-\hat S_+$ 가 $\lvert m+\tfrac12\rangle\lvert\downarrow\rangle$ 을 $\sqrt{l(l+1)-(m+\tfrac12)(m-\tfrac12)}\,\lvert m-\tfrac12\rangle\lvert\uparrow\rangle$ 로 보내므로 $c\equiv\sqrt{(l+\tfrac12)^2-m^2}$ 이다.
 (2) $l(l+1)+\tfrac34=(l+\tfrac12)^2+\tfrac12$ 을 쓰면 고유값 방정식에서 $\lambda=(l+\tfrac12)(l+\tfrac32)=(l+\tfrac12)^2+(l+\tfrac12)$ 일 때 첫 줄은 $[\,m-(l+\tfrac12)\,]a+cb=0$, 곧 $b/a=\dfrac{l+\frac12-m}{\sqrt{(l+\frac12-m)(l+\frac12+m)}}=\sqrt{\dfrac{l-m+\frac12}{l+m+\frac12}}$. 정규화하면 위 답. $l=1$, $m=\tfrac12$ 이면 $a=\sqrt{2/3}$, $b=\sqrt{1/3}$ 로 예제 10과 같다.
-(3) 대각합이 $2(l+\tfrac12)^2+1-1=2(l+\tfrac12)^2$ 이므로 다른 고유값은 $2(l+\tfrac12)^2-(l+\tfrac12)^2-(l+\tfrac12)=(l-\tfrac12)(l+\tfrac12)$, 곧 $j(j+1)$ 에서 $j=l-\tfrac12$. 고유 벡터는 직교하는 $(-b,a)$ 이고 콘던–쇼틀리 약속($\lvert l\rangle$ 성분, 곧 $\lvert m+\tfrac12\rangle\lvert\downarrow\rangle$ 쪽이 꼭대기에서 양수)으로 부호를 정하면 ⑧의 표가 된다.
+(3) 대각합이 $2(l+\tfrac12)^2$ 이므로 다른 고유값은 $2(l+\tfrac12)^2-(l+\tfrac12)^2-(l+\tfrac12)=(l-\tfrac12)(l+\tfrac12)$, 곧 $j(j+1)$ 에서 $j=l-\tfrac12$. 고유 벡터는 직교하는 $(-b,a)$ 이고 콘던–쇼틀리 약속($\lvert l\rangle$ 성분, 곧 $\lvert m+\tfrac12\rangle\lvert\downarrow\rangle$ 쪽이 꼭대기에서 양수)으로 부호를 정하면 ⑧의 표가 된다.
 
 **채점 포인트** ① 대각·비대각 원소를 바르게 구함 ② 고유값 방정식에서 비 $b/a$ ③ 정규화와 예제 10 점검 ④ 다른 고유값과 부호 약속
 
@@ -1297,3 +1297,58 @@ $P_\text{max}\ge\tfrac12$ 은 $\lvert\Delta\rvert\le\Omega$ 이다. 자리 $z$ �
 **채점 포인트** ① $m=\pm1$ 상태의 에너지 ② $m=0$ 블록과 고유값 ③ 두 극한에서의 고유 상태와 좋은 양자수 ④ $A$ 와 교차 자기장의 수치
 
 </details>
+
+---
+
+## 📝 한눈에 정리
+
+### 핵심 요약
+
+- 슈테른–게를라흐 장치는 $\hat H=-\hat{\boldsymbol\mu}\cdot\mathbf B$ 의 기울기로 $\hat\mu_z$ 에 비례하는 힘을 주어 스핀과 위치를 짝짓는다. 두 갈래는 $s=\tfrac12$, 곧 스핀의 상태 공간이 2차원이라는 뜻이다. $\hat{\boldsymbol\mu}=\gamma\hat{\mathbf S}$ 이고 전자는 $\gamma_e=-g_ee/2m_e<0$ 이다.
+- 스핀 연산자는 $\hat{\mathbf S}=\tfrac\hbar2\boldsymbol\sigma$ 이고 파울리 행렬은 $\sigma_i\sigma_j=\delta_{ij}+i\epsilon_{ijk}\sigma_k$ 를 따른다. 모든 2×2 에르미트 행렬은 $a_0+\mathbf a\cdot\boldsymbol\sigma$ 로, 고유값은 $a_0\pm\lvert\mathbf a\rvert$ 이다.
+- 모든 스피너는 블로흐 구 위의 한 방향 $\hat{\mathbf n}$ 으로 '위'인 상태 $(\cos\tfrac\theta2,\ e^{i\phi}\sin\tfrac\theta2)$ 이고, 각 $\Theta$ 만큼 다른 방향으로 재면 위가 나올 확률은 $\cos^2(\Theta/2)$ 이다. 스피너는 $2\pi$ 회전에 부호가 바뀐다.
+- 연속 장치에서 측정은 상태를 투영하고, 기록 없이 다시 합친 통로는 간섭해 처음 상태를 되살린다. 측정 가설의 세 요소(고유값, 보른 규칙, 투영)가 모두 드러난다.
+- 균일한 장 속의 스핀은 $\omega_0=\gamma B_0$ 로 세차한다(각속도 벡터 $-\gamma\mathbf B$, 양성자는 위에서 보아 시계 방향). 기댓값은 고전 식 $d\langle\hat{\mathbf S}\rangle/dt=\gamma\langle\hat{\mathbf S}\rangle\times\mathbf B$ 를 정확히 따른다.
+- 회전하는 장은 회전 틀에서 멈추고, 유효 장 속의 세차로 라비 공식 $P=\tfrac{\Omega^2}{\Omega^2+\Delta^2}\sin^2\tfrac{Wt}{2}$ 가 나온다. 공명에서 $\pi/2$·$\pi$ 펄스로 스핀을 눕히거나 뒤집고, 공명선의 반치폭은 $2\Omega$ 이다.
+- 두 스핀 1/2 은 삼중항($s=1$, 대칭)과 단일항($s=0$, 반대칭)으로 나뉘고 $\hat{\mathbf S}_1\cdot\hat{\mathbf S}_2=\tfrac14\hbar^2$, $-\tfrac34\hbar^2$ 이다. 단일항은 방향이 없는 얽힌 상태이다.
+- 각운동량을 더하면 $j=j_1+j_2,\dots,\lvert j_1-j_2\rvert$ 가 한 번씩 나오고, 결합 상태는 클렙슈–고르단 계수로 곱 상태에 전개된다. 꼭대기에서 사다리로 내려가고 직교 조건으로 다음 꼭대기를 찾아 만든다.
+- $\hat{\mathbf J}=\hat{\mathbf L}+\hat{\mathbf S}$ 의 상태는 $j=l\pm\tfrac12$ 이고, 해밀토니안에 $\hat{\mathbf L}\cdot\hat{\mathbf S}$ 가 있으면 좋은 양자수는 $m_l$, $m_s$ 가 아니라 $j$, $m_j$ 이다.
+
+| 주요 식 | 내용 |
+|---|---|
+| $\hat{\mathbf S}=\tfrac\hbar2\boldsymbol\sigma$, $\hat S^2=\tfrac34\hbar^2$ | 스핀 1/2 의 연산자 |
+| $(\mathbf a\cdot\boldsymbol\sigma)(\mathbf b\cdot\boldsymbol\sigma)=\mathbf a\cdot\mathbf b+i(\mathbf a\times\mathbf b)\cdot\boldsymbol\sigma$ | 파울리 행렬의 곱 |
+| $\chi_+^{(n)}=(\cos\tfrac\theta2,\ e^{i\phi}\sin\tfrac\theta2)$ | $\hat{\mathbf n}$ 방향 고유 스피너 |
+| $P=\cos^2(\Theta/2)$ | 기울인 분석기의 통과 확률 |
+| $e^{-i\alpha\hat{\mathbf n}\cdot\boldsymbol\sigma/2}=\cos\tfrac\alpha2-i\sin\tfrac\alpha2\,\hat{\mathbf n}\cdot\boldsymbol\sigma$ | 스피너의 회전 |
+| $\hat H=-\gamma\mathbf B\cdot\hat{\mathbf S}$, $\omega_0=\gamma B_0$ | 라모어 세차 |
+| $\tilde H=\tfrac\hbar2(\Delta\sigma_z-\Omega\sigma_x)$, $\Omega=\lvert\gamma\rvert B_1$ | 회전 틀의 해밀토니안 |
+| $P(t)=\dfrac{\Omega^2}{\Omega^2+\Delta^2}\sin^2\dfrac{\sqrt{\Omega^2+\Delta^2}\,t}{2}$ | 라비 공식 |
+| $\lvert1,0\rangle=\tfrac{1}{\sqrt2}(\lvert\uparrow\downarrow\rangle+\lvert\downarrow\uparrow\rangle)$, $\lvert0,0\rangle=\tfrac{1}{\sqrt2}(\lvert\uparrow\downarrow\rangle-\lvert\downarrow\uparrow\rangle)$ | 삼중항과 단일항 |
+| $\lvert jm\rangle=\sum\langle j_1m_1j_2m_2\vert jm\rangle\lvert j_1m_1\rangle\lvert j_2m_2\rangle$ | 클렙슈–고르단 전개 |
+| $\hat{\mathbf L}\cdot\hat{\mathbf S}=\tfrac12(\hat J^2-\hat L^2-\hat S^2)$ | 좋은 양자수 $j$, $m_j$ |
+
+### 핵심 용어
+
+| 용어 | 뜻 |
+|---|---|
+| 스핀(spin) | 공간 운동과 무관한 입자의 고유 각운동량. 전자는 $s=\tfrac12$ |
+| 슈테른–게를라흐 장치 | 불균일한 자기장으로 원자를 $\hat\mu_z$ 에 따라 가르는 장치 |
+| 자기 회전 비율 $\gamma$ | 자기 모멘트와 각운동량의 비, $\gamma=gq/2m$ |
+| $g$ 인자 | 자기 회전 비율을 $q/2m$ 단위로 잰 값. 전자 2.0023 |
+| 파울리 행렬 | $\hat{\mathbf S}=\tfrac\hbar2\boldsymbol\sigma$ 인 세 2×2 행렬 |
+| 스피너 | 스핀 1/2 상태를 나타내는 두 성분 열벡터 |
+| 블로흐 구 | 스핀 1/2 상태와 단위 구면의 점을 짝지은 그림 |
+| 라모어 세차 | 자기장 속에서 스핀 기댓값이 장 둘레를 $\omega_0=\gamma B_0$ 로 도는 운동 |
+| 회전 틀 | 회전 장과 함께 도는 틀. 시간에 무관한 유효 해밀토니안을 준다 |
+| 라비 진동 | 공명 근처의 회전 장에 의해 두 준위의 확률이 오가는 진동 |
+| 어긋남 $\Delta$ | 구동 진동수와 공명 진동수의 차 $\omega-\omega_0$ |
+| $\pi/2$ 펄스·$\pi$ 펄스 | 스핀을 $90°$ 눕히는·$180°$ 뒤집는 공명 펄스 |
+| 삼중항·단일항 | 두 스핀 1/2 의 전체 스핀 $s=1$ (3개)과 $s=0$ (1개) 상태 |
+| 곱 공간 | 두 계의 상태 공간을 곱한 공간. 차원은 두 차원의 곱 |
+| 클렙슈–고르단 계수 | 결합 상태를 곱 상태로 전개하는 계수 $\langle j_1m_1j_2m_2\vert jm\rangle$ |
+| 좋은 양자수 | 해밀토니안과 교환하는 관측량의 양자수. 에너지 고유 상태의 이름 |
+
+### 다음 단원으로
+
+이 단원에서 두 스핀을 더해 삼중항(대칭)과 단일항(반대칭)을 만들었다. 두 입자가 **같은 종류**의 입자이면 이 대칭성은 선택 사항이 아니다. 전자 둘의 전체 파동 함수는 맞바꿈에 대해 반드시 반대칭이어야 하므로, 스핀이 삼중항이면 공간 부분은 반대칭, 단일항이면 대칭이어야 한다. 이 짝짓기가 전자들을 떼어 놓거나 모으며 '교환 힘'을 만들고, 헬륨의 파라·오르토 상태와 주기율표, 금속의 자유 전자 기체를 정한다. 다음 단원 「동일 입자」에서 이 이야기를 이어 간다. ⑨에서 미뤄 둔 스핀–궤도 결합의 크기와 미세 구조는 그다음 「시간 무관 섭동 이론」에서, 라비 진동을 일반 2준위 원자와 빛으로 넓히는 일은 「시간 의존 섭동 이론과 빛–물질 상호작용」에서 계산한다.

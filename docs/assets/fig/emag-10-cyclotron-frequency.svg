@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" aria-labelledby="t-emag-10-cyclotron-frequency d-emag-10-cyclotron-frequency">
+  <title id="t-emag-10-cyclotron-frequency">그림 전자기학 10-8 운동 에너지에 따른 사이클로트론 진동수</title>
+  <desc id="d-emag-10-cyclotron-frequency">균일한 자기장 속 회전 진동수를 비상대론적 값 f₀ = qB/2πm 으로 나눈 f/f₀ = 1/γ = mc²/(mc² + K). 양성자(mc² = 938.3 MeV)는 K = 104 MeV 에서 10 % 줄어 0.90, K = mc² 에서 0.5 가 된다. 작은 그래프는 전자(mc² = 0.511 MeV)로, K = 56.8 keV 에서 0.90, K = 0.511 MeV 에서 0.5 이다.</desc>
+  <style>
+    .e10cyclotronf-ink{stroke:var(--fig-ink);stroke-width:2.2;fill:none}
+    .e10cyclotronf-inkth{stroke:var(--fig-ink);stroke-width:1.3;fill:none}
+    .e10cyclotronf-line{stroke:var(--fig-line);stroke-width:2.2;fill:none}
+    .e10cyclotronf-lineth{stroke:var(--fig-line);stroke-width:1.3;fill:none}
+    .e10cyclotronf-blue{stroke:var(--fig-blue);stroke-width:2.2;fill:none}
+    .e10cyclotronf-bluetk{stroke:var(--fig-blue);stroke-width:3.2;fill:none}
+    .e10cyclotronf-blued{stroke:var(--fig-blue);stroke-width:1.8;stroke-dasharray:6 4;fill:none}
+    .e10cyclotronf-fblue{fill:var(--fig-blue);stroke:none}
+    .e10cyclotronf-tblue{font-size:15px;fill:var(--fig-blue)}
+    .e10cyclotronf-red{stroke:var(--fig-red);stroke-width:2.2;fill:none}
+    .e10cyclotronf-fred{fill:var(--fig-red);stroke:none}
+    .e10cyclotronf-tred{font-size:15px;fill:var(--fig-red)}
+    .e10cyclotronf-spanel{fill:var(--fig-panel);stroke:none}
+    .e10cyclotronf-t{font-size:15px;fill:var(--fig-ink)}
+    .e10cyclotronf-s{font-size:14px;fill:var(--fig-muted)}
+    .e10cyclotronf-b{font-size:15px;fill:var(--fig-ink);font-weight:700}
+    .e10cyclotronf-grid{stroke:var(--fig-line);stroke-width:0.7;stroke-dasharray:3 4;fill:none}
+  </style>
+  <line x1="84" y1="318" x2="660" y2="318" class="e10cyclotronf-grid"/>
+  <line x1="84" y1="260" x2="660" y2="260" class="e10cyclotronf-grid"/>
+  <line x1="84" y1="202" x2="660" y2="202" class="e10cyclotronf-grid"/>
+  <line x1="84" y1="144" x2="660" y2="144" class="e10cyclotronf-grid"/>
+  <line x1="84" y1="86" x2="660" y2="86" class="e10cyclotronf-grid"/>
+  <line x1="84" y1="28" x2="660" y2="28" class="e10cyclotronf-grid"/>
+  <line x1="84" y1="28" x2="84" y2="318" class="e10cyclotronf-grid"/>
+  <line x1="228" y1="28" x2="228" y2="318" class="e10cyclotronf-grid"/>
+  <line x1="372" y1="28" x2="372" y2="318" class="e10cyclotronf-grid"/>
+  <line x1="516" y1="28" x2="516" y2="318" class="e10cyclotronf-grid"/>
+  <line x1="660" y1="28" x2="660" y2="318" class="e10cyclotronf-grid"/>
+  <path d="M84 28 L84 318 L660 318" class="e10cyclotronf-inkth"/>
+  <line x1="84" y1="318" x2="84" y2="323" class="e10cyclotronf-inkth"/>
+  <text x="84" y="339" text-anchor="middle" class="e10cyclotronf-s">0</text>
+  <line x1="228" y1="318" x2="228" y2="323" class="e10cyclotronf-inkth"/>
+  <text x="228" y="339" text-anchor="middle" class="e10cyclotronf-s">500</text>
+  <line x1="372" y1="318" x2="372" y2="323" class="e10cyclotronf-inkth"/>
+  <text x="372" y="339" text-anchor="middle" class="e10cyclotronf-s">1000</text>
+  <line x1="516" y1="318" x2="516" y2="323" class="e10cyclotronf-inkth"/>
+  <text x="516" y="339" text-anchor="middle" class="e10cyclotronf-s">1500</text>
+  <line x1="660" y1="318" x2="660" y2="323" class="e10cyclotronf-inkth"/>
+  <text x="660" y="339" text-anchor="middle" class="e10cyclotronf-s">2000</text>
+  <line x1="79" y1="318" x2="84" y2="318" class="e10cyclotronf-inkth"/>
+  <text x="76" y="323" text-anchor="end" class="e10cyclotronf-s">0.0</text>
+  <line x1="79" y1="260" x2="84" y2="260" class="e10cyclotronf-inkth"/>
+  <text x="76" y="265" text-anchor="end" class="e10cyclotronf-s">0.2</text>
+  <line x1="79" y1="202" x2="84" y2="202" class="e10cyclotronf-inkth"/>
+  <text x="76" y="207" text-anchor="end" class="e10cyclotronf-s">0.4</text>
+  <line x1="79" y1="144" x2="84" y2="144" class="e10cyclotronf-inkth"/>
+  <text x="76" y="149" text-anchor="end" class="e10cyclotronf-s">0.6</text>
+  <line x1="79" y1="86" x2="84" y2="86" class="e10cyclotronf-inkth"/>
+  <text x="76" y="91" text-anchor="end" class="e10cyclotronf-s">0.8</text>
+  <line x1="79" y1="28" x2="84" y2="28" class="e10cyclotronf-inkth"/>
+  <text x="76" y="33" text-anchor="end" class="e10cyclotronf-s">1.0</text>
+  <text x="372" y="358" text-anchor="middle" class="e10cyclotronf-t">운동 에너지 <tspan font-style="italic">K</tspan> (MeV)</text>
+  <text x="30" y="173" text-anchor="middle" class="e10cyclotronf-t" transform="rotate(-90 30 173)"><tspan font-style="italic">f</tspan>/<tspan font-style="italic">f</tspan><tspan baseline-shift="sub" style="font-size:72%">0</tspan> = 1/<tspan font-style="italic">γ</tspan></text>
+  <path d="M84 28 L94.1 38.4 L104.2 48.2 L115 57.8 L125.8 66.9 L148.9 84.1 L173.4 100.1 L200.1 115.1 L228.2 128.9 L258.5 141.8 L291.6 154 L326.9 165.3 L365.2 175.9 L405.5 185.6 L449.5 194.7 L497.1 203.3 L547.5 211.2 L601.6 218.5 L660 225.4" class="e10cyclotronf-bluetk"/>
+  <line x1="114" y1="57" x2="114" y2="318" class="e10cyclotronf-blued"/>
+  <circle cx="114" cy="57" r="5" class="e10cyclotronf-fblue"/>
+  <text x="128" y="47" class="e10cyclotronf-tblue"><tspan font-style="italic">K</tspan> = 104 MeV: 0.90 (10 % 감소)</text>
+  <line x1="354.2" y1="173" x2="354.2" y2="318" class="e10cyclotronf-blued"/>
+  <circle cx="354.2" cy="173" r="5" class="e10cyclotronf-fblue"/>
+  <text x="342.2" y="199" text-anchor="end" class="e10cyclotronf-tblue"><tspan font-style="italic">K</tspan> = <tspan font-style="italic">mc</tspan><tspan baseline-shift="super" style="font-size:72%">2</tspan>: 0.50</text>
+  <text x="516" y="232.7" text-anchor="middle" class="e10cyclotronf-tblue">양성자</text>
+  <rect x="424" y="34" width="232" height="136" class="e10cyclotronf-spanel"/>
+  <rect x="424" y="34" width="232" height="136" class="e10cyclotronf-lineth"/>
+  <text x="434" y="54" class="e10cyclotronf-tred" style="font-size:14px">전자 (<tspan font-style="italic">mc</tspan><tspan baseline-shift="super" style="font-size:72%">2</tspan> = 0.511 MeV)</text>
+  <path d="M470 72 L470 138 L640 138" class="e10cyclotronf-inkth"/>
+  <line x1="470" y1="138" x2="470" y2="143" class="e10cyclotronf-inkth"/>
+  <text x="470" y="159" text-anchor="middle" class="e10cyclotronf-s">0</text>
+  <line x1="512.5" y1="138" x2="512.5" y2="143" class="e10cyclotronf-inkth"/>
+  <text x="512.5" y="159" text-anchor="middle" class="e10cyclotronf-s">0.5</text>
+  <line x1="555" y1="138" x2="555" y2="143" class="e10cyclotronf-inkth"/>
+  <text x="555" y="159" text-anchor="middle" class="e10cyclotronf-s">1</text>
+  <line x1="597.5" y1="138" x2="597.5" y2="143" class="e10cyclotronf-inkth"/>
+  <text x="597.5" y="159" text-anchor="middle" class="e10cyclotronf-s">1.5</text>
+  <line x1="640" y1="138" x2="640" y2="143" class="e10cyclotronf-inkth"/>
+  <text x="640" y="159" text-anchor="middle" class="e10cyclotronf-s">2</text>
+  <line x1="465" y1="138" x2="470" y2="138" class="e10cyclotronf-inkth"/>
+  <text x="462" y="143" text-anchor="end" class="e10cyclotronf-s">0</text>
+  <line x1="465" y1="105" x2="470" y2="105" class="e10cyclotronf-inkth"/>
+  <text x="462" y="110" text-anchor="end" class="e10cyclotronf-s">0.5</text>
+  <line x1="465" y1="72" x2="470" y2="72" class="e10cyclotronf-inkth"/>
+  <text x="462" y="77" text-anchor="end" class="e10cyclotronf-s">1</text>
+  <path d="M470 72 L474.7 78.4 L479.8 84.1 L485.3 89.2 L491.3 93.7 L498.1 97.9 L505.4 101.6 L513.5 105 L522.8 108.2 L533.1 111.1 L544.1 113.6 L569.7 118 L601.2 121.6 L640 124.6" class="e10cyclotronf-red"/>
+  <circle cx="474.8" cy="78.6" r="4" class="e10cyclotronf-fred"/>
+  <text x="483.8" y="82.6" class="e10cyclotronf-tred" style="font-size:13px">56.8 keV: 0.90</text>
+  <circle cx="513.4" cy="105" r="4" class="e10cyclotronf-fred"/>
+  <text x="523.4" y="99" class="e10cyclotronf-tred" style="font-size:13px">0.511 MeV: 0.5</text>
+</svg>

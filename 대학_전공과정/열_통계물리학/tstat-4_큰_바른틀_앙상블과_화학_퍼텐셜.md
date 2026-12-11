@@ -630,7 +630,7 @@ $$
 
 **풀이**
 (1) $p_0 = k_\mathrm{B}Tn_Qe^{\varepsilon/k_\mathrm{B}T}$
-180 K: $k_\mathrm{B}Tn_Q = 2.48\times10^{-21}\times2.07\times10^{32}$, $e^{-0.30/0.01551} = e^{-19.34}$ → $p_0 = 6.8\ \mathrm{kPa}$
+180 K: $k_\mathrm{B}T = 2.49\times10^{-21}\ \mathrm{J}$, $n_Q = 6.83\times10^{32}\ \mathrm{m^{-3}}$이므로 $k_\mathrm{B}Tn_Q = 1.70\times10^{12}\ \mathrm{Pa}$, $e^{-0.30/0.01551} = e^{-19.33} = 4.0\times10^{-9}$ → $p_0 = 6.8\ \mathrm{kPa}$
 200 K: $p_0 = 61\ \mathrm{kPa}$
 (2) 180 K: $f = 10/(10 + 6.8) = 0.59$, 200 K: $f = 10/(10 + 61) = 0.14$
 
@@ -680,9 +680,9 @@ $$
 **풀이** $k_\mathrm{B}T = 0.02672\ \mathrm{eV}$, $n = p/k_\mathrm{B}T = 8.72\times10^{22}\ \mathrm{m^{-3}}$, $n_Q = 1.86\times10^{32}\ \mathrm{m^{-3}}$
 (1) $Z_\mathrm{int} = 3\times\dfrac{310}{2\times2.07} = 3\times74.9 = 225$
 $\mu = k_\mathrm{B}T\ln\dfrac{n}{n_QZ_\mathrm{int}} = 0.02672\times\ln(2.09\times10^{-12}) = -0.72\ \mathrm{eV}$, 따라서 $\varepsilon_\text{유효} \approx -0.72\ \mathrm{eV}$
-(2) $Z_\mathrm{int} = 1$로 두면 $\mu = 0.02672\times\ln(4.70\times10^{-10}) = -0.57\ \mathrm{eV}$로, 0.15 eV 덜 음수가 된다.
+(2) $Z_\mathrm{int} = 1$로 두면 $\mu = 0.02672\times\ln(4.70\times10^{-10}) = -0.57\ \mathrm{eV}$로, 0.14 eV 덜 음수가 된다.
 
-**점검** 산소의 회전·스핀 상태 225개는 $k_\mathrm{B}T\ln225 = 0.14\ \mathrm{eV}$만큼 '기체로 남으려는' 경향을 더한다. 0.15 eV의 차이는 $e^{0.15/0.0267} \approx 250$배의 친화도 차에 해당하므로, 결합 세기를 논할 때 기체 쪽의 내부 상태를 빠뜨리면 안 된다.
+**점검** 산소의 회전·스핀 상태 225개는 $k_\mathrm{B}T\ln225 = 0.14\ \mathrm{eV}$만큼 '기체로 남으려는' 경향을 더한다. 이 0.14 eV를 빠뜨리면 반 포화 압력을 225배나 틀리게 예측하게 되므로, 결합 세기를 논할 때 기체 쪽의 내부 상태를 빠뜨리면 안 된다.
 
 #### 헤모글로빈 — 협동성을 깁스 합으로
 

@@ -3,7 +3,7 @@ Sims.register('mj-magnetic-sphere', {
   title: '균일한 장 속의 자성 구 — B 선, H 선, 자기화 M',
   caption: '비투자율 μr 를 0(완전 반자성, 초전도체 모형)에서 1000(연철)까지 바꿔 보자. 구 안의 장은 해석해 B안 = 3μr B₀/(μr+2), H안 = 3H₀/(μr+2) 로 균일하고, '
     + '바깥은 균일한 장에 쌍극자 장(세기 계수 (μr−1)/(μr+2))을 더한 것이다. B 선은 끊기지 않지만 H 선은 표면의 자기 전하 σM = M·n̂ 에서 시작하거나 끝난다. '
-    + '‘유전체 구로 보기’를 켜면 같은 그림이 εr 인 유전체 구의 D 선·E 선이 된다(E 선과 H 선의 모양이 같다). 3차원 축대칭 장의 단면이므로 선 간격의 비는 세기 비의 제곱근이다. '
+    + '‘유전체 구로 보기’는 전자기학 3 의 유전체 구와 같은 수학(μr↔εr, B↔D, H↔E, M↔P/ε₀)임을 보이려고 이름표만 바꾼 것이다(E 선과 H 선의 모양이 같다). 3차원 축대칭 장의 단면이므로 균일한 곳의 선 간격은 세기의 제곱근에 반비례한다. '
     + '‘B₀ = 0.10 T 로 읽기’를 누르면 계산 결과를 실제 단위로 보여 준다.',
   init: function (api) {
     var st = { v: Math.log10(1000), show: 'B', sig: true, diel: false, tesla: false };
@@ -186,7 +186,7 @@ Sims.register('mj-magnetic-sphere', {
         rP.set((P.Bin * B0).toFixed(3) + ' T');
         rE.set((eq * B0).toFixed(3) + ' T');
       } else {
-        rB.set(P.Bin.toFixed(3) + u1); rH.set(P.Hin.toFixed(3) + u2); rM.set(P.M.toFixed(3) + u3);
+        rB.set(P.Bin.toFixed(3) + u1); rH.set(P.Hin.toFixed(3) + u2); rM.set(P.M.toFixed(3).replace('-', '−') + u3);
         rP.set(P.Bin.toFixed(3) + u1); rE.set(eq.toFixed(3) + u1);
       }
     }

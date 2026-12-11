@@ -175,7 +175,8 @@ $$
 두 변수 함수 $\Phi(x,y)$가 한 점에서 극소이려면 1차 미분이 0이고, 2차 변화
 
 $$
-\delta^2\Phi=\tfrac12\bigl(\Phi_{xx}\,\delta x^2+2\Phi_{xy}\,\delta x\,\delta y+\Phi_{yy}\,\delta y^2\bigr)
+\begin{aligned}\delta^2\Phi=\tfrac12\bigl(&\Phi_{xx}\,\delta x^2+2\Phi_{xy}\,\delta x\,\delta y\\
+&+\Phi_{yy}\,\delta y^2\bigr)\end{aligned}
 $$
 
 가 모든 $(\delta x,\delta y)\ne0$에서 양수여야 한다(수학 도구 1 '극값'). 이 **2차 형식이 양의 정부호**일 조건은 $\Phi_{xx}>0$, $\Phi_{xx}\Phi_{yy}-\Phi_{xy}^2>0$이다. $\Phi_{xx}>0$이면 $\delta^2\Phi$를 $\Phi_{xx}(\delta x+\Phi_{xy}\delta y/\Phi_{xx})^2+(\Phi_{yy}-\Phi_{xy}^2/\Phi_{xx})\delta y^2$로 완전제곱하여 확인한다. 두 조건이 함께 성립하면 $\Phi_{yy}>0$도 저절로 따라온다. ⑦에서 $\Phi=U(S,V)$에 이 조건을 쓴다.
@@ -291,7 +292,8 @@ $$
 이어야 한다. 왼쪽에 $\theta_2$가 없으므로 오른쪽에서도 $\theta_2$가 약분되어야 한다. 기준 온도 $\theta_0$을 하나 정해 $\theta_2=\theta_0$으로 놓고 $\Theta(\theta_0,\theta_3)=1/\Theta(\theta_3,\theta_0)$(기관을 거꾸로 돌린 것)을 쓰면
 
 $$
-\Theta(\theta_1,\theta_3)=\frac{\Theta(\theta_1,\theta_0)}{\Theta(\theta_3,\theta_0)}\equiv\frac{\phi(\theta_3)}{\phi(\theta_1)},\qquad \phi(\theta)\equiv\frac{1}{\Theta(\theta,\theta_0)}
+\begin{aligned}\Theta(\theta_1,\theta_3)&=\frac{\Theta(\theta_1,\theta_0)}{\Theta(\theta_3,\theta_0)}\equiv\frac{\phi(\theta_3)}{\phi(\theta_1)},\\
+\phi(\theta)&\equiv\frac{1}{\Theta(\theta,\theta_0)}\end{aligned}
 $$
 
 로 나뉜다. 켈빈은 이 함수 $\phi$를 **온도 그 자체**로 정했다.
@@ -353,7 +355,8 @@ $$
 이 된다. 단순한 계의 모든 평형 성질은 함수 $S(U,V,N)$ 하나에 들어 있고, 그 기울기가
 
 $$
-\left(\frac{\partial S}{\partial U}\right)_{V,N}=\frac1T,\qquad \left(\frac{\partial S}{\partial V}\right)_{U,N}=\frac pT,\qquad \left(\frac{\partial S}{\partial N}\right)_{U,V}=-\frac{\mu}{T}
+\begin{aligned}\left(\frac{\partial S}{\partial U}\right)_{V,N}&=\frac1T,\qquad \left(\frac{\partial S}{\partial V}\right)_{U,N}=\frac pT,\\
+\left(\frac{\partial S}{\partial N}\right)_{U,V}&=-\frac{\mu}{T}\end{aligned}
 $$
 
 이다. 이 식들은 다음 단원에서 **온도·압력·화학 퍼텐셜의 통계적 정의**가 된다. 열·통계물리학 2는 $S=k_\mathrm{B}\ln\Omega(U,V,N)$로 미시 상태를 세어 이 기울기들을 계산한다.
@@ -385,7 +388,8 @@ $$
 **풀이** 에너지는 $U(T)=\int_0^TaT'^3dT'=aT^4/4$이고 두 덩어리의 에너지 합이 보존된다.
 
 $$
-T_f=\left(\frac{T_1^4+T_2^4}{2}\right)^{1/4}=\left(\frac{10^4+20^4}{2}\right)^{1/4}=17.1\ \mathrm{K}
+\begin{aligned}T_f&=\left(\frac{T_1^4+T_2^4}{2}\right)^{1/4}\\
+&=\left(\frac{10^4+20^4}{2}\right)^{1/4}=17.1\ \mathrm{K}\end{aligned}
 $$
 
 옮겨 간 열은 $Q=\tfrac a4(T_2^4-T_f^4)=\tfrac a4\cdot\tfrac{T_2^4-T_1^4}{2}=37.5\ \mathrm{J}$이다. 엔트로피는 $S(T)=\int_0^T(aT'^3/T')dT'=aT^3/3$이므로
@@ -517,7 +521,8 @@ $$
 $N$이 고정된 단순한 계에서 측정하기 쉬운 응답 함수는
 
 $$
-C_p=T\Bigl(\frac{\partial S}{\partial T}\Bigr)_p,\quad \alpha=\frac1V\Bigl(\frac{\partial V}{\partial T}\Bigr)_p,\quad \kappa_T=-\frac1V\Bigl(\frac{\partial V}{\partial p}\Bigr)_T
+\begin{aligned}C_p=T\Bigl(\frac{\partial S}{\partial T}\Bigr)_p,\quad \alpha=\frac1V\Bigl(\frac{\partial V}{\partial T}\Bigr)_p,\\
+\kappa_T=-\frac1V\Bigl(\frac{\partial V}{\partial p}\Bigr)_T\end{aligned}
 $$
 
 셋이다. 모두 $(T,p)$를 독립 변수로 쓴 $S$와 $V$의 1계 미분이다. 이 넷 가운데 $(\partial S/\partial p)_T$는 맥스웰 관계로 $-V\alpha$가 되므로, $(T,p)$에서 $S$와 $V$의 1계 미분은 $C_p$, $\alpha$, $\kappa_T$로 모두 표현된다. 그런데 $T,p,V,S$ 가운데 어떤 두 변수 사이의 편미분이든 디딤돌 1의 연쇄 법칙으로 $\partial(\cdot,\cdot)/\partial(T,p)$들의 비로 바꿀 수 있다. 따라서 다음 결론이 나온다.
@@ -530,7 +535,8 @@ $$
 $C_V=T(\partial S/\partial T)_V$를 $(T,p)$의 야코비안으로 바꾼다.
 
 $$
-C_V=T\,\frac{\partial(S,V)}{\partial(T,V)}=T\,\frac{\partial(S,V)/\partial(T,p)}{\partial(T,V)/\partial(T,p)}
+\begin{aligned}C_V&=T\,\frac{\partial(S,V)}{\partial(T,V)}\\
+&=T\,\frac{\partial(S,V)/\partial(T,p)}{\partial(T,V)/\partial(T,p)}\end{aligned}
 $$
 
 분자는 $(\partial S/\partial T)_p(\partial V/\partial p)_T-(\partial S/\partial p)_T(\partial V/\partial T)_p=-\dfrac{C_pV\kappa_T}{T}+V^2\alpha^2$이고 분모는 $(\partial V/\partial p)_T=-V\kappa_T$이다. 나누면 $C_V=C_p-TV\alpha^2/\kappa_T$로, 물리화학 3이 내부 압력을 거쳐 얻은 결과가 몇 줄 만에 나온다. 위 분자는 앞으로도 쓰이니 $-\dfrac{V\kappa_TC_V}{T}$와 같다는 것을 기억해 두자.
@@ -565,7 +571,8 @@ $$
 (1) 단위 질량당 부피는 $1/\rho$이므로
 
 $$
-c_p-c_V=\frac{T\alpha^2}{\rho\kappa_T}=\frac{293\times(1.09\times10^{-3})^2}{789\times1.12\times10^{-9}}=394\ \mathrm{J/(kg\cdot K)}
+\begin{aligned}c_p-c_V&=\frac{T\alpha^2}{\rho\kappa_T}=\frac{293\times(1.09\times10^{-3})^2}{789\times1.12\times10^{-9}}\\
+&=394\ \mathrm{J/(kg\cdot K)}\end{aligned}
 $$
 
 $\gamma=2440/(2440-394)=1.19$.
@@ -578,7 +585,8 @@ $\gamma=2440/(2440-394)=1.19$.
 $H$의 맥스웰 관계에 연쇄 법칙을 쓰면
 
 $$
-\Bigl(\frac{\partial T}{\partial p}\Bigr)_S=\Bigl(\frac{\partial V}{\partial S}\Bigr)_p=\frac{(\partial V/\partial T)_p}{(\partial S/\partial T)_p}=\frac{TV\alpha}{C_p}
+\begin{aligned}\Bigl(\frac{\partial T}{\partial p}\Bigr)_S&=\Bigl(\frac{\partial V}{\partial S}\Bigr)_p\\
+&=\frac{(\partial V/\partial T)_p}{(\partial S/\partial T)_p}=\frac{TV\alpha}{C_p}\end{aligned}
 $$
 
 이다. 열팽창 계수가 양수인 물질은 단열 압축하면 데워진다.
@@ -590,7 +598,8 @@ $$
 **풀이** 단위 질량당 $V=1/\rho$이므로 $(\partial T/\partial p)_S=T\alpha/(\rho c_p)$이고
 
 $$
-\frac{dT}{dz}=\frac{T\alpha}{\rho c_p}\,\rho g=\frac{g\alpha T}{c_p}=\frac{9.8\times3\times10^{-5}\times1600}{1200}\approx0.4\ \mathrm{K/km}
+\begin{aligned}\frac{dT}{dz}&=\frac{T\alpha}{\rho c_p}\,\rho g=\frac{g\alpha T}{c_p}\\
+&=\frac{9.8\times3\times10^{-5}\times1600}{1200}\approx0.4\ \mathrm{K/km}\end{aligned}
 $$
 
 **의미** 밀도가 약분되어 사라졌다. 지구 물리학에서 맨틀의 '단열선'은 약 0.3~0.5 K/km로 어림되고, 지각 근처의 실제 지온 기울기(수십 K/km)는 전도가 열을 나르는 얇은 층에서만 나타난다. 같은 식을 대기에 쓰면 이상 기체($T\alpha=1$)의 건조 단열 감률 $g/c_p\approx9.8\ \mathrm{K/km}$가 나온다.
@@ -622,13 +631,15 @@ $$
 고립된 균일한 계를 같은 두 반쪽으로 나누어 생각하자. 한쪽에서 다른 쪽으로 에너지 $\delta U$가 저절로 옮겨 가는 요동이 일어났다고 하면 전체 엔트로피의 변화는
 
 $$
-\Delta S=S(U+\delta U)+S(U-\delta U)-2S(U)\approx\frac{\partial^2S}{\partial U^2}\,\delta U^2
+\begin{aligned}\Delta S&=S(U+\delta U)+S(U-\delta U)-2S(U)\\
+&\approx\frac{\partial^2S}{\partial U^2}\,\delta U^2\end{aligned}
 $$
 
 이다(반쪽의 $V$, $N$은 고정). 처음 상태가 안정한 평형이면 $\Delta S<0$이어야 한다. 그런데
 
 $$
-\frac{\partial^2S}{\partial U^2}=\frac{\partial}{\partial U}\Bigl(\frac1T\Bigr)=-\frac{1}{T^2}\Bigl(\frac{\partial T}{\partial U}\Bigr)_V=-\frac{1}{T^2C_V}
+\begin{aligned}\frac{\partial^2S}{\partial U^2}&=\frac{\partial}{\partial U}\Bigl(\frac1T\Bigr)\\
+&=-\frac{1}{T^2}\Bigl(\frac{\partial T}{\partial U}\Bigr)_V=-\frac{1}{T^2C_V}\end{aligned}
 $$
 
 이므로 **$C_V>0$** 이어야 한다. 만약 $C_V<0$이면 에너지를 조금 받은 반쪽이 오히려 식어서 더 많은 에너지를 끌어들이고, 균일한 상태가 무너진다.
@@ -638,7 +649,8 @@ $$
 계가 온도 $T$인 열원과 닿아 있으면 ⑤에 따라 $F$가 최소여야 한다. 두 반쪽이 칸막이를 움직여 부피 $\delta V$를 주고받으면
 
 $$
-\Delta F\approx\frac{\partial^2F}{\partial V^2}\,\delta V^2=-\Bigl(\frac{\partial p}{\partial V}\Bigr)_T\delta V^2=\frac{\delta V^2}{V\kappa_T}
+\begin{aligned}\Delta F&\approx\frac{\partial^2F}{\partial V^2}\,\delta V^2\\
+&=-\Bigl(\frac{\partial p}{\partial V}\Bigr)_T\delta V^2=\frac{\delta V^2}{V\kappa_T}\end{aligned}
 $$
 
 이므로 **$\kappa_T>0$** 이어야 한다. 누르면 부피가 줄어야 한다는 당연한 성질이 제2법칙의 결과이다.
@@ -703,7 +715,8 @@ $S(T)-S_0=\displaystyle\int_0^T\frac{C_X}{T'}dT'$가 유한해야 하므로 $T\t
 맥스웰 관계로
 
 $$
-V\alpha=-\Bigl(\frac{\partial S}{\partial p}\Bigr)_T\to0,\qquad \Bigl(\frac{\partial p}{\partial T}\Bigr)_V=\Bigl(\frac{\partial S}{\partial V}\Bigr)_T\to0
+\begin{aligned}V\alpha&=-\Bigl(\frac{\partial S}{\partial p}\Bigr)_T\to0,\\
+\Bigl(\frac{\partial p}{\partial T}\Bigr)_V&=\Bigl(\frac{\partial S}{\partial V}\Bigr)_T\to0\end{aligned}
 $$
 
 이다. $S$가 $T=0$에서 $p$, $V$와 관계없으니 그 미분이 0이다. 실제로 고체의 열팽창 계수는 저온에서 열용량처럼 $T^3$으로 사라진다.
@@ -751,7 +764,8 @@ $a=1944/343^3=4.82\times10^{-5}\ \mathrm{J/(mol\cdot K^4)}$.
 $U(S,V,N)$은 크기 변수들의 1차 동차 함수이다. 같은 계를 두 개 붙이면 $S$, $V$, $N$, $U$가 모두 두 배가 된다. 디딤돌 3의 오일러 정리를 $k=1$로 쓰면
 
 $$
-U=S\Bigl(\frac{\partial U}{\partial S}\Bigr)+V\Bigl(\frac{\partial U}{\partial V}\Bigr)+N\Bigl(\frac{\partial U}{\partial N}\Bigr)
+\begin{aligned}U=S\Bigl(\frac{\partial U}{\partial S}\Bigr)&+V\Bigl(\frac{\partial U}{\partial V}\Bigr)\\
+&+N\Bigl(\frac{\partial U}{\partial N}\Bigr)\end{aligned}
 $$
 
 이므로
@@ -793,7 +807,7 @@ $T=2U/3Nk_\mathrm{B}$, $p=2U/3V$를 함께 쓰면 $TS-pV+\mu N=\dfrac{2US}{3Nk_\
 (2) $U/N=\tfrac32k_\mathrm{B}T$와 예제 5 (3)의 $S$를 넣으면
 
 $$
-\mu=k_\mathrm{B}T\left\{\frac52-\ln\!\left[\frac VN\Bigl(\frac{3k_\mathrm{B}T}{2c}\Bigr)^{3/2}\right]\right\}
+\frac{\mu}{k_\mathrm{B}T}=\frac52-\ln\!\left[\frac VN\Bigl(\frac{3k_\mathrm{B}T}{2c}\Bigr)^{3/2}\right]
 $$
 
 $T$를 고정하면 $\mu=-k_\mathrm{B}T\ln(V/N)+(\text{T만의 함수})=k_\mathrm{B}T\ln p+(\text{T만의 함수})$이므로 $d\mu/dp=k_\mathrm{B}T/p=V/N=v$이다.
@@ -820,7 +834,8 @@ $T$를 고정하면 $\mu=-k_\mathrm{B}T\ln(V/N)+(\text{T만의 함수})=k_\mathr
 고무줄의 항등식은 $dU=T\,dS+f\,dL$이다(고무는 늘여도 부피가 거의 변하지 않으므로 $p\,dV$는 무시한다). 일정한 온도에서 다루려면 $F=U-TS$를 쓴다.
 
 $$
-dF=-S\,dT+f\,dL\qquad\Longrightarrow\qquad \Bigl(\frac{\partial S}{\partial L}\Bigr)_T=-\Bigl(\frac{\partial f}{\partial T}\Bigr)_L
+\begin{aligned}&dF=-S\,dT+f\,dL\\
+\Longrightarrow\ &\Bigl(\frac{\partial S}{\partial L}\Bigr)_T=-\Bigl(\frac{\partial f}{\partial T}\Bigr)_L\end{aligned}
 $$
 
 장력을 $f=(\partial F/\partial L)_T=(\partial U/\partial L)_T-T(\partial S/\partial L)_T$로 쓰고 맥스웰 관계를 넣으면
@@ -838,7 +853,8 @@ $$
 단열($S$ 일정)로 늘일 때의 온도 변화는 순환 관계와 맥스웰 관계로
 
 $$
-\Bigl(\frac{\partial T}{\partial L}\Bigr)_S=-\frac{(\partial S/\partial L)_T}{(\partial S/\partial T)_L}=\frac{T}{C_L}\Bigl(\frac{\partial f}{\partial T}\Bigr)_L
+\begin{aligned}\Bigl(\frac{\partial T}{\partial L}\Bigr)_S&=-\frac{(\partial S/\partial L)_T}{(\partial S/\partial T)_L}\\
+&=\frac{T}{C_L}\Bigl(\frac{\partial f}{\partial T}\Bigr)_L\end{aligned}
 $$
 
 이다($C_L$은 길이 일정 열용량). 고무는 $(\partial f/\partial T)_L>0$이므로 **늘이면 데워진다.** 쇠줄은 열팽창 때문에 $(\partial f/\partial T)_L<0$이어서 단열로 늘이면 아주 조금 식는다(열탄성 효과). 장력을 일정하게 두고 데울 때의 길이 변화는
@@ -860,7 +876,8 @@ $b=10/(300\times1.75)=1.90\times10^{-2}\ \mathrm{N/K}$, $C_L=0.50\times10^{-3}\t
 (1) 이상 고무는 $U=U(T)$이므로 받은 일이 모두 내부 에너지, 곧 온도 상승이 된다. 온도 변화가 작으면 $T\approx300\ \mathrm{K}$로 두고
 
 $$
-W=\int f\,dL=bTL_0\int_1^2\Bigl(x-\frac{1}{x^2}\Bigr)dx=bTL_0\Bigl(\frac32-\frac12\Bigr)=0.571\ \mathrm{J}
+\begin{aligned}W&=\int f\,dL=bTL_0\int_1^2\Bigl(x-\frac{1}{x^2}\Bigr)dx\\
+&=bTL_0\Bigl(\frac32-\frac12\Bigr)=0.571\ \mathrm{J}\end{aligned}
 $$
 
 $\Delta T\approx W/C_L=0.67\ \mathrm{K}$이다. (위 미분식을 적분한 정확한 값 $T[\exp(bL_0/C_L)-1]$도 $0.67\ \mathrm{K}$이다.)
@@ -945,7 +962,8 @@ $$
 온도와 자기장을 조절하는 실험에는 $G=U-TS-B\mathcal{M}$이 알맞다.
 
 $$
-dG=-S\,dT-\mathcal{M}\,dB\qquad\Longrightarrow\qquad\Bigl(\frac{\partial S}{\partial B}\Bigr)_T=\Bigl(\frac{\partial\mathcal{M}}{\partial T}\Bigr)_B
+\begin{aligned}&dG=-S\,dT-\mathcal{M}\,dB\\
+\Longrightarrow\ &\Bigl(\frac{\partial S}{\partial B}\Bigr)_T=\Bigl(\frac{\partial\mathcal{M}}{\partial T}\Bigr)_B\end{aligned}
 $$
 
 유체의 $(\partial S/\partial p)_T=-(\partial V/\partial T)_p$와 같은 자리의 관계이다.
@@ -955,7 +973,8 @@ $$
 상호작용이 약한 상자성체는 퀴리 법칙 $\mathcal{M}=\mathcal{C}B/T$를 따른다($\mathcal{C}$는 시료 전체의 퀴리 상수, 단위 $\mathrm{J\cdot K/T^2}$). 맥스웰 관계에 넣으면
 
 $$
-\Bigl(\frac{\partial S}{\partial B}\Bigr)_T=-\frac{\mathcal{C}B}{T^2}\quad\Longrightarrow\quad S(T,B)=S(T,0)-\frac{\mathcal{C}B^2}{2T^2}
+\begin{aligned}&\Bigl(\frac{\partial S}{\partial B}\Bigr)_T=-\frac{\mathcal{C}B}{T^2}\\
+\Longrightarrow\ &S(T,B)=S(T,0)-\frac{\mathcal{C}B^2}{2T^2}\end{aligned}
 $$
 
 이다. 자기장을 걸면 모멘트가 정렬해 엔트로피가 줄고, 등온으로 자기화하면 열 $\mathcal{C}B^2/2T$를 열원에 내놓는다.
@@ -987,7 +1006,8 @@ $$
 (1) $\mathcal{C}=6.022\times10^{23}\times(9.274\times10^{-24})^2/1.381\times10^{-23}=3.75\ \mathrm{J\cdot K/T^2}$. 퀴리 법칙의 조건 $\mu_\mathrm{B}B/k_\mathrm{B}T=0.080\ll1$이 만족된다.
 
 $$
-\Delta S=-\frac{\mathcal{C}B^2}{2T^2}=-\frac{3.75\times0.25}{2\times4.2^2}=-0.027\ \mathrm{J/K},\qquad Q_\text{내놓음}=T\lvert\Delta S\rvert=0.11\ \mathrm{J}
+\begin{aligned}\Delta S&=-\frac{\mathcal{C}B^2}{2T^2}=-\frac{3.75\times0.25}{2\times4.2^2}=-0.027\ \mathrm{J/K},\\
+Q_\text{내놓음}&=T\lvert\Delta S\rvert=0.11\ \mathrm{J}\end{aligned}
 $$
 
 (2) $T_f=1.0\times0.01/\sqrt{1.0^2+0.01^2}\approx0.010\ \mathrm{K}=10\ \mathrm{mK}$.
@@ -1034,7 +1054,8 @@ $$
 이다. 적분 상수 $a$는 열역학이 정할 수 없고, 플랑크 분포를 적분하는 열·통계물리학 6이 $a=\pi^2k_\mathrm{B}^4/(15\hbar^3c^3)$로 계산한다. 구멍으로 새어 나오는 복사의 에너지 흐름은 $\tfrac14uc$이므로
 
 $$
-j=\frac{c}{4}aT^4=\sigma T^4,\qquad a=\frac{4\sigma}{c}=7.57\times10^{-16}\ \mathrm{J/(m^3\cdot K^4)}
+\begin{aligned}j&=\frac{c}{4}aT^4=\sigma T^4,\\
+a&=\frac{4\sigma}{c}=7.57\times10^{-16}\ \mathrm{J/(m^3\cdot K^4)}\end{aligned}
 $$
 
 ($\sigma=5.670\times10^{-8}\ \mathrm{W/(m^2\cdot K^4)}$)로, 일반물리학 7에서 결과로 쓴 **슈테판–볼츠만 법칙**이 나온다.
@@ -1282,6 +1303,8 @@ $d\mu=-s\,dT+v\,dp$이므로 $v=(\partial\mu/\partial p)_T=k_\mathrm{B}T/p$, 곧
 
 **7.** 내부 상호작용을 무시할 수 있는 자유 스핀 염이 있다. (1) 3.0 K, 2.0 T에서 단열로 0.50 T까지 소자하면 나중 온도는? (2) 내부 자기장이 0.05 T인 염을 1.0 K, 2.0 T에서 0 T까지 단열 소자하면 나중 온도는?
 
+<!-- 그림 요청: 문항용 S–T 도표(값은 적지 않는 개념도). 가로축 T(로그 눈금), 세로축 S. 원점 쪽에서 함께 0으로 모이는 두 곡선 "B = 0"(위)과 "B = 2.0 T"(아래). B = 2.0 T 곡선 위 T = 1.0 K 인 점에 "처음 상태" 점만 찍고, 화살표나 나중 점은 그리지 않는다. -->
+
 <details>
 <summary>정답 및 해설</summary>
 
@@ -1370,6 +1393,8 @@ $s_A=(\partial S/\partial A)_T=-d\gamma_s/dT=\gamma_0/T_c$. $u_s=\gamma_s-T\,d\g
 |---|---|---|---|---|
 | $f$ (N) | 4.64 | 4.95 | 5.26 | 5.57 |
 
+<!-- 그림 요청: 문항 14의 모의 자료 산점도. 가로축 T (270~350 K), 세로축 f (4.5~5.7 N). 점 (280, 4.64), (300, 4.95), (320, 5.26), (340, 5.57) 네 개만 찍고 맞춤 직선이나 절편은 그리지 않는다. -->
+
 300 K에서 (1) $(\partial f/\partial T)_L$ (2) 장력의 에너지 탄성 부분과 엔트로피 탄성 부분 (3) $(\partial S/\partial L)_T$를 구하시오.
 
 <details>
@@ -1393,6 +1418,9 @@ $s_A=(\partial S/\partial A)_T=-d\gamma_s/dT=\gamma_0/T_c$. $u_s=\gamma_s-T\,d\g
 (1) $B/T$ 일정: $0.20\times2/4=0.10\ \mathrm{T}$, $1.0\times2/4=0.50\ \mathrm{T}$.
 (2) 등온에서 $Q=T\Delta S=T\cdot\dfrac{\mathcal{C}}{2}\dfrac{B_\text{큼}^2-B_\text{작음}^2}{T^2}$. 2.0 K: $\dfrac{3.75}{2}\cdot\dfrac{0.25-0.01}{2.0}=0.225\ \mathrm{J}$ (소자하며 흡수). 4.0 K: $\dfrac{3.75}{2}\cdot\dfrac{1.0-0.04}{4.0}=0.450\ \mathrm{J}$ (자기화하며 방출).
 (3) $W=Q_\mathrm{h}-Q_\mathrm{c}=0.225\ \mathrm{J}$, 성능 계수 $Q_\mathrm{c}/W=1.0=T_\mathrm{c}/(T_\mathrm{h}-T_\mathrm{c})$로 카르노 값과 같다.
+
+<!-- 그림 요청: 문항 15 풀이용 S–T 도표. 가로축 T (1.5~4.5 K), 세로축 S − S₀ (J/K). 카르노 순환이 직사각형: T = 4.0 K 의 수직선(S − S₀ = −0.0047 에서 −0.117, B = 0.20 T → 1.0 T 등온 자기화, 아래 방향 화살표 "Q_h = 0.450 J 방출"), T = 2.0 K 의 수직선(같은 S 범위, B = 0.50 T → 0.10 T 등온 소자, 위 방향 화살표 "Q_c = 0.225 J 흡수"), 두 수평 단열선(B/T 일정). 직사각형 넓이 = 일 0.225 J 로 표시. -->
+
 (4) 가장 큰 $\mu_\mathrm{B}B/k_\mathrm{B}T$는 $0.6717\times1.0/4.0=0.17$(2.0 K, 0.5 T에서도 0.17)로 1보다 충분히 작다.
 
 **채점 포인트** ① 단열선에서 $B/T$ 일정 적용 ② 등온 열을 엔트로피 식으로 계산 ③ 성능 계수가 카르노 값과 같음 ④ 퀴리 근사의 조건 점검
@@ -1407,7 +1435,7 @@ $s_A=(\partial S/\partial A)_T=-d\gamma_s/dT=\gamma_0/T_c$. $u_s=\gamma_s-T\,d\g
 **정답** (1) 둘 다 1차 동차 (2) (가) 안정, (나) 불안정 (3) $C_V=S/2$, $\kappa_T=2/p$
 
 (1) (가) $\lambda^3/\lambda^2=\lambda$, (나) $\sqrt{\lambda^2}=\lambda$.
-(2) 디딤돌 4와 ⑦의 조건 $U_{SS}>0$, $U_{SS}U_{VV}-U_{SV}^2>0$. (가) $U_{SS}=6AS/(NV)>0$, 행렬식 $=36A^2S^4/(N^2V^4)\cdot\tfrac13-9A^2S^4/(N^2V^4)=3A^2S^4/(N^2V^4)>0$이므로 안정. (나) $U_{SS}=-\tfrac14AV^{1/2}S^{-3/2}<0$이므로 $C_V<0$, 불안정하다(행렬식도 0).
+(2) 디딤돌 4와 ⑦의 조건 $U_{SS}>0$, $U_{SS}U_{VV}-U_{SV}^2>0$. (가) $U_{SS}=6AS/(NV)>0$, $U_{VV}=2AS^3/(NV^3)$, $U_{SV}=-3AS^2/(NV^2)$이므로 행렬식 $=(12-9)A^2S^4/(N^2V^4)>0$이므로 안정. (나) $U_{SS}=-\tfrac14AV^{1/2}S^{-3/2}<0$이므로 $C_V<0$, 불안정하다(행렬식도 0).
 (3) (가) $T=3AS^2/(NV)$, $C_V=T/(\partial T/\partial S)_V=S/2>0$. $p=AS^3/(NV^2)$이고 $T$ 일정이면 $S\propto V^{1/2}$이므로 $p\propto V^{-1/2}$, $\kappa_T=-\frac1V(\partial V/\partial p)_T=2/p>0$.
 
 **채점 포인트** ① 동차성 확인 ② 헤세 행렬의 두 조건 계산 ③ (나)의 $C_V<0$ 판정 ④ $C_V$, $\kappa_T$의 부호까지 확인
