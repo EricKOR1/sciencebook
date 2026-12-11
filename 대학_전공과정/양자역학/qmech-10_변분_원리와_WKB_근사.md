@@ -310,11 +310,11 @@ $$
 
 #### 예제 2 — 얇은 층에 붙잡힌 전자
 
-반도체 속 아주 얇은 층이 전자를 델타 우물처럼 붙잡아 결합 에너지가 $0.50\ \mathrm{eV}$ 라고 하자. (1) 가우스 시험 함수가 주는 결합 에너지와 (2) 최적 가우스 함수의 폭 $\sigma=1/(2\sqrt b)$ ($\lvert\psi_t\rvert^2$ 의 표준 편차)를 참 해의 감쇠 길이 $1/\kappa$ 와 비교하시오. ($\hbar^2/2m_e=0.03810\ \mathrm{eV\,nm^2}$)
+반도체 속 아주 얇은 층이 전자를 델타 우물처럼 붙잡아 결합 에너지가 $0.50\ \mathrm{eV}$ 라고 하자. (1) 가우스 시험 함수가 주는 결합 에너지와 (2) 최적 가우스 함수의 폭 $\sigma=1/(2\sqrt b)$ ($\lvert\psi_t\rvert^2$ 의 표준 편차)를 참 해의 감쇠 길이 $1/\kappa$ 와 비교하시오. ($\hbar^2/2m_e=0.03814\ \mathrm{eV\,nm^2}$)
 
 **풀이**
 (1) $\frac2\pi\times0.50=0.318\ \mathrm{eV}$. 참값보다 0.18 eV 덜 묶인다(상한이므로 결합 에너지는 작게 나온다).
-(2) $\kappa=\sqrt{0.50/0.03810}=3.62\ \mathrm{nm^{-1}}$, $1/\kappa=0.276\ \mathrm{nm}$. $\kappa=m\lambda/\hbar^2$ 이므로 $b_\text{opt}=2\kappa^2/\pi=8.35\ \mathrm{nm^{-2}}$, $\sigma=1/(2\sqrt{b})=0.173\ \mathrm{nm}$. 참 해의 $\lvert\psi\rvert^2=e^{-2\kappa\lvert x\rvert}$ 의 표준 편차는 $1/(\sqrt2\kappa)=0.195\ \mathrm{nm}$ 이다.
+(2) $\kappa=\sqrt{0.50/0.03814}=3.62\ \mathrm{nm^{-1}}$, $1/\kappa=0.276\ \mathrm{nm}$. $\kappa=m\lambda/\hbar^2$ 이므로 $b_\text{opt}=2\kappa^2/\pi=8.35\ \mathrm{nm^{-2}}$, $\sigma=1/(2\sqrt{b})=0.173\ \mathrm{nm}$. 참 해의 $\lvert\psi\rvert^2=e^{-2\kappa\lvert x\rvert}$ 의 표준 편차는 $1/(\sqrt2\kappa)=0.195\ \mathrm{nm}$ 이다.
 
 **의미** 폭은 11 %만 틀렸는데 에너지는 36 % 틀렸다. ①의 '2차 오차'는 퍼텐셜이 매끈할 때 이야기이고, 델타 함수처럼 한 점에 몰린 퍼텐셜에서는 그 점의 함수값이 그대로 에너지가 된다. 시험 함수는 퍼텐셜이 '보는' 곳에서 정확해야 한다.
 
