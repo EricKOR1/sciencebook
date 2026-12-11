@@ -702,3 +702,233 @@ $\Delta E_+(R)$ 의 평형점 곡률을 수치로 구하면 $k=d^2E/dR^2=0.0628\
 
 </details>
 
+### ⑦ WKB 근사의 유도와 적용 조건
+
+#### 국소 파장이라는 생각
+
+$V$ 가 일정하면 해는 $e^{\pm ipx/\hbar}$ 이다. $V(x)$ 가 천천히 변하면 각 자리에서 그 자리의 운동량 $p(x)=\sqrt{2m(E-V(x))}$ 로 진동하는 '국소 평면파'를 이어 붙이면 될 것 같다. 1926년 벤첼(Wentzel)·크라머르스(Kramers)·브릴루앙(Brillouin)이 각각 이 생각을 체계화했고, 그 이름 머리글자를 따서 **WKB 근사**라 부른다. 고전 극한($\hbar\to0$)에서 출발하는 근사이므로 **준고전 근사**라고도 한다.
+
+#### $\hbar$ 의 거듭제곱 전개
+
+시간 무관 슈뢰딩거 방정식 $-\frac{\hbar^2}{2m}\psi''+V\psi=E\psi$, 곧 $\psi''=-\frac{p^2}{\hbar^2}\psi$ 에 $\psi=e^{i\sigma(x)/\hbar}$ 를 넣으면 ($\sigma$ 는 복소 함수)
+
+$$
+\sigma'^2-i\hbar\,\sigma''=p(x)^2
+$$
+
+이다. 이 식은 아직 정확하다. $\hbar$ 를 작은 양으로 보고 $\sigma=\sigma_0+\hbar\sigma_1+\cdots$ 를 넣어 같은 차수끼리 모은다.
+
+$$
+\begin{aligned}
+\hbar^0:&\quad\sigma_0'^2=p^2\;\Rightarrow\;\sigma_0=\pm\int p\,dx\\
+\hbar^1:&\quad2\sigma_0'\sigma_1'=i\sigma_0''\;\Rightarrow\;\sigma_1=\frac i2\ln p
+\end{aligned}
+$$
+
+$e^{i\sigma_1}=p^{-1/2}$ 이므로 두 차수까지의 해는
+
+$$
+\boxed{\;\psi(x)\approx\frac{C}{\sqrt{p(x)}}\exp\Bigl(\pm\frac{i}{\hbar}\int^xp\,dx'\Bigr)\;}
+$$
+
+이다. 고전적으로 금지된 곳($E<V$)에서는 $p=i\lvert p\rvert$ 로 바뀌어 $\psi\approx\frac{C}{\sqrt{\lvert p\rvert}}\exp\bigl(\pm\frac1\hbar\int^x\lvert p\rvert dx'\bigr)$ 이다. 위상은 고전 작용 $\int p\,dx$ 를 $\hbar$ 로 나눈 것이다.
+
+**진폭의 뜻** 진동하는 두 해를 겹친 정상파에서 $\lvert\psi\rvert^2$ 를 몇 파장에 걸쳐 평균하면 $\propto1/p\propto1/v$ 이다. 고전 입자가 느리게 지나가는 곳(전환점 근처)에 오래 머무는 것과 같다(준비 운동 Q3). 진행파 하나의 확률 흐름은 양자역학 1의 식으로 $j=\frac{\hbar}{m}\mathrm{Im}(\psi^*\psi')=\frac{\lvert C\rvert^2}{m}$ 이 되어 **자리에 무관하다.** 진폭 $1/\sqrt p$ 는 확률 보존이 요구하는 바로 그 인자이다.
+
+#### 적용 조건
+
+전개가 의미 있으려면 둘째 항이 첫째 항보다 훨씬 작아야 한다: $\hbar\lvert\sigma_0''\rvert\ll\sigma_0'^2$, 곧 $\hbar\lvert p'\rvert\ll p^2$ 이다. 국소 파장 $\lambda=h/p$ 로 쓰면
+
+$$
+\frac{1}{2\pi}\left\lvert\frac{d\lambda}{dx}\right\rvert\ll1
+\quad\Longleftrightarrow\quad
+\frac{\hbar m\lvert V'(x)\rvert}{p(x)^3}\ll1
+$$
+
+이다($p'=-mV'/p$). **한 파장을 지나는 동안 파장이 거의 변하지 않아야 한다.** 이 조건은 $p\to0$ 인 **전환점**에서 반드시 깨진다. 전환점에서 $1/\sqrt p$ 가 발산하는 것은 근사가 무너졌다는 신호일 뿐 실제 파동 함수는 유한하다. 전환점을 건너는 방법이 ⑧의 주제이다.
+
+#### 예제 8 — 균일한 전기장 속 전자의 WKB 영역
+
+전자가 크기 $10\ \mathrm{MV/m}$ 인 균일한 전기장에 맞서 움직여 전환점 $x_t$ 에서 멈춘다. (1) 전환점에서 거리 $s$ 인 곳의 $\delta\equiv\hbar m\lvert V'\rvert/p^3$ 을 $s$ 와 길이 $\ell=(\hbar^2/2mF)^{1/3}$ ($F=e\mathcal{E}$)로 나타내고 (2) $\ell$ 과 $\delta<0.1$ 이 되는 거리, 그곳의 운동 에너지를 구하시오.
+
+**풀이**
+(1) $V'=F$, $p=\sqrt{2mFs}$ 이므로 $\delta=\dfrac{\hbar mF}{(2mFs)^{3/2}}=\dfrac{\hbar}{2\sqrt{2mF}}\,s^{-3/2}=\dfrac12\Bigl(\dfrac{\ell}{s}\Bigr)^{3/2}$.
+(2) $F=1.602\times10^{-12}\ \mathrm{N}$, $\ell=\Bigl(\dfrac{(1.055\times10^{-34})^2}{2(9.109\times10^{-31})(1.602\times10^{-12})}\Bigr)^{1/3}=1.56\ \mathrm{nm}$. $\delta<0.1$ 이면 $(\ell/s)^{3/2}<0.2$, $s>\ell/0.2^{2/3}=2.92\ell=4.57\ \mathrm{nm}$. 그곳의 운동 에너지 $Fs=0.010\ \mathrm{eV/nm}\times4.57\ \mathrm{nm}=0.046\ \mathrm{eV}$.
+
+**의미** 전환점에서 $\ell$ 의 몇 배 이상 떨어지면 WKB 가 잘 맞는다. $\ell$ 은 퍼텐셜이 $F\ell$ 만큼 변하는 거리와 그 에너지의 드브로이 파장이 같아지는 길이로, 선형 퍼텐셜의 유일한 길이 눈금이다. ⑧에서 이 $\ell$ 이 에어리 함수의 변수 눈금으로 다시 나온다.
+
+#### ✔ 바로 확인
+
+1. WKB 파동 함수의 진폭이 $1/\sqrt{p}$ 에 비례하는 까닭을 확률 흐름으로 설명하시오.
+2. (O/X) WKB 근사는 입자의 질량이 클수록, 에너지가 높을수록 잘 맞는다.
+3. 금지 영역의 WKB 해를 쓰시오.
+
+<details>
+<summary>정답</summary>
+
+1. 진행파의 흐름은 $j=\lvert\psi\rvert^2v=\lvert C\rvert^2/m$ 이어야 일정하다. $v\propto p$ 이므로 $\lvert\psi\rvert^2\propto1/p$.
+2. O — $p$ 가 클수록 $\hbar m\lvert V'\rvert/p^3$ 이 작다. 고전 극한일수록 정확하다.
+3. $\psi\approx\dfrac{C}{\sqrt{\lvert p\rvert}}\exp\Bigl(\pm\dfrac1\hbar\int^x\lvert p\rvert dx'\Bigr)$, $\lvert p\rvert=\sqrt{2m(V-E)}$
+
+</details>
+
+### ⑧ 전환점의 연결 공식과 양자화 조건
+
+#### 전환점 근처에서는 정확히 푼다
+
+오른쪽 전환점 $x_2$ ($V(x_2)=E$, 오른쪽이 금지 영역)를 보자. 전환점 근처에서는 퍼텐셜을 직선으로 근사할 수 있다: $V(x)\approx E+F(x-x_2)$, $F=V'(x_2)>0$. 그러면 방정식은 $\psi''=\frac{2mF}{\hbar^2}(x-x_2)\psi$ 이고, 예제 8의 길이 $\ell=(\hbar^2/2mF)^{1/3}$ 로 $z=(x-x_2)/\ell$ 을 쓰면
+
+$$
+\frac{d^2\psi}{dz^2}=z\,\psi
+$$
+
+곧 에어리 방정식이다(디딤돌 3). 금지 영역으로 갈수록 감쇠해야 하므로 $\psi=A\,\mathrm{Ai}(z)$ 이다.
+
+#### 점근 꼴을 맞추기
+
+직선 근사가 맞으면서 전환점에서 충분히 먼 곳($\ell\ll\lvert x-x_2\rvert$, 예제 8)에서는 WKB 와 에어리 함수의 점근 꼴이 둘 다 맞으므로 둘을 비교할 수 있다. 직선 퍼텐셜에서 $\lvert p\rvert=\frac\hbar\ell\lvert z\rvert^{1/2}$ 이고
+
+$$
+\frac1\hbar\int_{x_2}^{x}\lvert p\rvert\,dx'=\int_0^z z'^{1/2}dz'=\frac23z^{3/2}
+$$
+
+이다. 이것은 $\mathrm{Ai}$ 의 점근 꼴에 있는 지수 그대로이고, 진폭 $z^{-1/4}$ 도 $1/\sqrt{\lvert p\rvert}$ 그대로이다. 디딤돌 3의 상자에서 금지 쪽 계수 $\frac1{2\sqrt\pi}$ 와 허용 쪽 계수 $\frac1{\sqrt\pi}$, 허용 쪽 위상 $-\pi/4$ 를 그대로 옮기면 **연결 공식**을 얻는다.
+
+$$
+\begin{aligned}
+&\frac{2C}{\sqrt{p}}\cos\Bigl(\frac1\hbar\int_x^{x_2}p\,dx'-\frac\pi4\Bigr)\\
+&\qquad\longleftrightarrow\;\;
+\frac{C}{\sqrt{\lvert p\rvert}}\exp\Bigl(-\frac1\hbar\int_{x_2}^{x}\lvert p\rvert\,dx'\Bigr)
+\end{aligned}
+$$
+
+왼쪽은 허용 영역($x<x_2$), 오른쪽은 금지 영역($x>x_2$)이다. $\mathrm{Bi}$ 에서는 같은 방법으로 $-\frac{1}{\sqrt p}\sin\bigl(\frac1\hbar\int_x^{x_2}p\,dx'-\frac\pi4\bigr)\leftrightarrow\frac1{\sqrt{\lvert p\rvert}}\exp\bigl(+\frac1\hbar\int_{x_2}^x\lvert p\rvert dx'\bigr)$ 이 나온다(⑩에서 쓴다). 왼쪽 전환점(왼쪽이 금지 영역)은 거울에 비춘 같은 공식이다.
+
+<!-- 그림 요청: 전환점 근처의 연결. 위 칸: 퍼텐셜 V(x)가 오른쪽으로 올라가는 곡선과 에너지 E의 가로선, 교점 x₂에 "전환점". x₂ 주위 폭 약 ±1.5ℓ 구간을 회색 띠로 칠하고 "WKB가 깨지는 곳, 에어리 함수로 푼다", 그 바깥 양쪽을 "WKB 영역", 두 영역이 겹치는 곳(ℓ ≪ |x − x₂| 이지만 직선 근사가 맞는 곳)을 빗금으로 "맞추는 영역"이라 표시한다. 아래 칸: 정확한 해 Ai((x − x₂)/ℓ)(검은 실선)와 WKB 근사(허용 쪽 2/√p · cos(…− π/4), 금지 쪽 1/√|p| · e^(−…), 빨간 파선; 전환점 바로 옆에서 발산)를 겹친다. -->
+
+#### 양자화 조건
+
+전환점이 둘인 우물 $x_1<x<x_2$ 를 생각하자. 왼쪽 전환점에서 이어 온 해와 오른쪽 전환점에서 이어 온 해가 우물 속에서 같아야 한다.
+
+$$
+\begin{aligned}
+\psi&\approx\frac{2C_1}{\sqrt p}\cos\bigl(\theta(x)-\tfrac\pi4\bigr),\qquad\theta(x)\equiv\frac1\hbar\int_{x_1}^xp\,dx'\\
+\psi&\approx\frac{2C_2}{\sqrt p}\cos\bigl(\Theta-\theta(x)-\tfrac\pi4\bigr),\qquad\Theta\equiv\frac1\hbar\int_{x_1}^{x_2}p\,dx
+\end{aligned}
+$$
+
+두 코사인이 모든 $x$ 에서 비례하려면 $\cos(\theta-\frac\pi4)$ 와 $\cos\bigl(\theta-(\Theta-\frac\pi4)\bigr)$ 의 위상 차가 $\pi$ 의 정수배, 곧 $\Theta-\frac\pi4=\frac\pi4+n\pi$ 이어야 한다.
+
+$$
+\boxed{\;\oint p\,dx=2\int_{x_1}^{x_2}p\,dx=\Bigl(n+\frac12\Bigr)h,\qquad n=0,1,2,\ldots\;}
+$$
+
+이것이 WKB **양자화 조건**이다. 고전역학 9의 작용 변수 $J=\oint p\,dx$ 가 $h$ 단위로 양자화된다는 옛 양자론의 보어–조머펠트 조건에 $\frac12$ 이 붙은 꼴이다. $\frac12$ 은 전환점마다 파동이 금지 영역으로 스며들며 얻는 위상 $\pi/4$ 두 개에서 왔다. $n$ 은 파동 함수의 마디 수이다.
+
+벽이 무한히 높으면 스며듦이 없고 그 자리에서 $\psi=0$, 곧 $\psi\propto\sin\theta=\cos(\theta-\frac\pi2)$ 이다. 위상 $\pi/4$ 대신 $\pi/2$ 가 들어가므로 조건이 달라진다.
+
+| 우물의 양 끝 | 끝마다의 위상 | 양자화 조건 $\oint p\,dx$ | 예 |
+|---|---|---|---|
+| 매끄러운 벽 둘 | $\pi/4$, $\pi/4$ | $(n+\frac12)h$ | 조화 진동자 |
+| 매끄러운 벽 하나 + 수직 벽 하나 | $\pi/4$, $\pi/2$ | $(n+\frac34)h$ | 바닥에서 튀는 공, 반쪽 진동자 |
+| 수직 벽 둘 | $\pi/2$, $\pi/2$ | $(n+1)h$ | 무한 네모 우물(정확) |
+
+<!-- 시뮬레이션 요청: WKB 대 정확한 해 — 퍼텐셜(조화 진동자, 바닥이 막힌 선형 퍼텐셜, 사차 퍼텐셜, 모스 퍼텐셜, 이중 우물)을 고르고 준위 번호 n(0~15)을 슬라이더로 바꾼다. 위 창에 퍼텐셜, 수치로 푼 정확한 고유 함수(검은 실선), 연결 공식으로 이은 WKB 파동 함수(빨간 파선; 전환점 근처에서 발산하는 것을 그대로 보이고, 선택하면 전환점 근처만 에어리 함수로 바꾼 '균일 근사'를 초록선으로)를 겹쳐 그리고 전환점 x₁, x₂에 세로선을 긋는다. 아래 창에는 n별 정확한 준위와 양자화 조건(벽 보정 포함)으로 얻은 WKB 준위를 막대로 나란히 놓고 상대 오차(%)를 적어, n이 커질수록 오차가 줄고 진동자에서는 0임을 확인하게 한다. -->
+
+#### 예제 9 — 반쪽 진동자: 벽이 하나인 경우
+
+$x<0$ 에 무한히 높은 벽이 있고 $x>0$ 에서 $V=\frac12m\omega^2x^2$ 인 퍼텐셜의 준위를 WKB 로 구하고, 정확한 준위와 비교하시오.
+
+**풀이** 전환점은 수직 벽 $x=0$ 과 매끄러운 $x_t=\sqrt{2E/m\omega^2}$ 이다. $\int_0^{x_t}p\,dx$ 는 STEP 1 Q4의 타원 넓이의 $\frac14$, 곧 $\frac{\pi E}{2\omega}$ 이다. 표의 둘째 줄 조건 $2\int_0^{x_t}p\,dx=(n+\frac34)h$ 에서
+
+$$
+\frac{\pi E}{\omega}=\Bigl(n+\frac34\Bigr)2\pi\hbar
+\;\;\Longrightarrow\;\;
+E_n=\Bigl(2n+\frac32\Bigr)\hbar\omega
+$$
+
+정확한 답은 온전한 진동자의 홀 상태($x=0$ 에서 0인 것)들, 곧 $\frac32\hbar\omega,\ \frac72\hbar\omega,\ldots$ 이므로 WKB 가 **정확하다.** 벽 보정 $\frac34$ 을 잊고 $\frac12$ 을 쓰면 $(2n+1)\hbar\omega$ 로 틀린다.
+
+#### ✔ 바로 확인
+
+1. 양자화 조건의 $\frac12$ 은 어디에서 오는가?
+2. (O/X) 연결 공식을 쓰려면 전환점 근처에서 퍼텐셜이 직선으로 근사되는 구간이 $\ell$ 보다 충분히 넓어야 한다.
+3. 무한 네모 우물(너비 $a$)에 수직 벽 둘의 조건을 쓰면 어떤 준위가 나오는가?
+
+<details>
+<summary>정답</summary>
+
+1. 두 전환점에서 파동이 금지 영역으로 스며들며 각각 위상 $\pi/4$ 를 얻기 때문이다(에어리 함수의 점근 꼴).
+2. O — 직선 근사가 맞는 구간 안에 WKB 가 맞는 곳($\lvert x-x_2\rvert\gg\ell$)이 있어야 둘을 맞출 수 있다.
+3. $2pa=(n+1)h$, $p=\frac{(n+1)\pi\hbar}{a}$, $E=\frac{(n+1)^2\pi^2\hbar^2}{2ma^2}$ — 정확한 준위와 같다.
+
+</details>
+
+### ⑨ 양자화 조건의 응용 — 진동자, 튀는 중성자, 수소 원자
+
+#### 조화 진동자와 상태 세기
+
+$\oint p\,dx=2\pi E/\omega$ (Q4)이므로 조건은 $E_n=(n+\frac12)\hbar\omega$ 로 **모든 $n$ 에서 정확하다.** 진동자는 전환점 근처까지 퍼텐셜이 정확히 '직선 + 매끄러운 곡선'이어서 우연이 아니라 구조적으로 맞는 특별한 경우이다(모스 퍼텐셜도 WKB 가 정확한 준위를 준다). 양자화 조건은 또 하나의 쓸모가 있다. 에너지 $E$ 아래의 상태 수는 $N(E)\approx\oint p\,dx/h$, 곧 **위상 공간 넓이를 $h$ 로 나눈 것**이다. 위상 공간의 넓이 $h$ 마다 상태가 하나 있다는 이 규칙이 열·통계물리학에서 상태 밀도를 세는 출발점이 된다.
+
+#### 선형 퍼텐셜 — 바닥에서 튀는 입자
+
+수직 벽(바닥) 위에서 중력 $V=mgz$ ($z>0$)를 받는 입자를 보자. 정확한 해는 에어리 함수 $\psi=\mathrm{Ai}\bigl(\frac{z}{z_0}-\frac{E}{mgz_0}\bigr)$, $z_0=(\hbar^2/2m^2g)^{1/3}$ 이다(예제 8의 $\ell$ 과 같은 것). 바닥에서 $\psi(0)=0$ 이려면 $\mathrm{Ai}$ 의 영점에 맞아야 하므로
+
+$$
+E_n=a_n\,mgz_0=a_n\Bigl(\frac{mg^2\hbar^2}{2}\Bigr)^{1/3},\qquad n=1,2,\ldots
+$$
+
+이다($a_n$ 은 디딤돌 3의 영점). WKB 는 벽 하나의 조건 $2\int_0^{z_t}p\,dz=(n-\frac14)h$ ($n=1,2,\ldots$; 표의 $n+\frac34$ 에서 번호를 1부터 센 것)에 디딤돌 4의 둘째 적분 $\int_0^{z_t}\sqrt{2m(E-mgz)}\,dz=\frac23\sqrt{2m}\,E^{3/2}/mg$ 를 넣어
+
+$$
+E_n^\text{WKB}=\Bigl[\frac{3\pi}{2}\Bigl(n-\frac14\Bigr)\Bigr]^{2/3}\Bigl(\frac{mg^2\hbar^2}{2}\Bigr)^{1/3}
+$$
+
+이다. 계수 $[\frac{3\pi}2(n-\frac14)]^{2/3}$ 는 $n=1\sim4$ 에서 $2.320,\ 4.082,\ 5.517,\ 6.784$ 로 정확한 $a_n=2.338,\ 4.088,\ 5.521,\ 6.787$ 과 0.8 %, 0.15 %, 0.06 %, 0.03 % 차이이다. 바닥 상태에서도 1 % 안쪽이다.
+
+#### 예제 10 — 중성자의 중력 양자 상태
+
+아주 느린(초저온) 중성자를 수평 거울 위에 떨어뜨리면 중성자는 거울에 튀어 오르며 중력 퍼텐셜 속에 갇힌다. 2002년 프랑스 그르노블의 연구용 원자로에서 이 '중력 우물'의 양자화된 준위가 처음 관측되었다. ($m_n=1.675\times10^{-27}\ \mathrm{kg}$, $g=9.80\ \mathrm{m/s^2}$) (1) 에너지 눈금 $mgz_0$ 와 길이 눈금 $z_0$, (2) 바닥 상태의 에너지와 고전 전환점 높이 $z_1=E_1/mg$, (3) $1\to2$ 전이 진동수를 구하시오.
+
+**풀이**
+(1) $z_0=\Bigl(\dfrac{(1.055\times10^{-34})^2}{2(1.675\times10^{-27})^2(9.80)}\Bigr)^{1/3}=5.87\ \mu\mathrm{m}$, $mgz_0=1.675\times10^{-27}\times9.80\times5.87\times10^{-6}=9.64\times10^{-32}\ \mathrm{J}=0.602\ \mathrm{peV}$.
+(2) $E_1=2.338\times0.602=1.41\ \mathrm{peV}$ ($1\ \mathrm{peV}=10^{-12}\ \mathrm{eV}$), $z_1=2.338z_0=13.7\ \mu\mathrm{m}$.
+(3) $E_2-E_1=(4.088-2.338)\times9.64\times10^{-32}\ \mathrm{J}=1.69\times10^{-31}\ \mathrm{J}$, $f=\Delta E/h=254\ \mathrm{Hz}$.
+
+**의미** 바닥 상태 중성자는 높이 약 $14\ \mu\mathrm{m}$ 까지밖에 '튀지' 못하고, 그 속력은 $\sqrt{2gz_1}=1.6\ \mathrm{cm/s}$ 에 불과하다. 실험에서는 거울 위에 흡수체를 높이 $h$ 로 덮고 통과하는 중성자 수를 세었는데, $h$ 가 약 $15\ \mu\mathrm{m}$ 보다 낮으면 거의 통과하지 못했다. 바닥 상태가 그 틈에 들어갈 수 없기 때문이다. 이후 준위 사이 전이를 수백 Hz 의 기계적 진동으로 일으키는 공명 분광으로 간격을 정밀하게 재어, 마이크로미터 거리에서 중력이 뉴턴 법칙에서 벗어나는지(새로운 힘이 있는지) 검사하고 있다.
+
+<!-- 그림 요청: 중성자의 중력 양자 상태. 가로축 높이 z (0~50 μm), 세로축 에너지 (peV, 0~4.5). z = 0에 수직 벽(거울, 빗금), 퍼텐셜 V = mgz (기울기 0.1025 peV/μm) 직선. 준위 E₁ = 1.41, E₂ = 2.46, E₃ = 3.32, E₄ = 4.08 peV를 가로선으로 그리고, 각 준위를 기준선으로 |ψ_n(z)|² ∝ Ai²(z/z₀ − a_n) (z₀ = 5.87 μm)를 그린다. 고전 전환점 z_n = a_n z₀ (13.7, 24.0, 32.4, 39.8 μm)에 작은 세로 눈금. -->
+
+#### 수소 원자 지름 방정식 맛보기
+
+3차원 중심력 문제는 $u(r)=rR(r)$ 에 대한 1차원 문제 $-\frac{\hbar^2}{2m}u''+V_\text{eff}u=Eu$ 로 바뀐다(양자역학 6). 이것에 WKB 를 그대로 쓰면 원점 근처($r\to0$ 이 경계)에서 잘 맞지 않는다. 원심 항의 $l(l+1)$ 을 $(l+\frac12)^2$ 로 바꾸는 **랑어(Langer) 보정**을 하면 $r=0$ 근처가 올바르게 처리된다고 알려져 있다. 그러면
+
+$$
+\int_{r_1}^{r_2}\sqrt{2m\Bigl(E+\frac kr\Bigr)-\frac{\hbar^2(l+\frac12)^2}{r^2}}\;dr=\Bigl(n_r+\frac12\Bigr)\pi\hbar
+$$
+
+이다($n_r$ 은 지름 마디 수). 왼쪽 적분은 $\int_{r_1}^{r_2}\sqrt{A+B/r-C/r^2}\,dr=\pi\bigl(\frac{B}{2\sqrt{-A}}-\sqrt C\bigr)$ ($A<0$)로 닫힌 꼴이 되어
+
+$$
+\frac{mk}{\hbar\sqrt{-2mE}}=n_r+l+1\equiv n
+\;\;\Longrightarrow\;\;
+E_n=-\frac{mk^2}{2\hbar^2n^2}
+$$
+
+곧 정확한 보어 준위가 나온다. 진동자와 함께 WKB 가 정확한 드문 예이며, 준고전 그림이 원자 물리의 리드베리 상태(큰 $n$)에서 특히 쓸모 있는 까닭이다.
+
+#### ✔ 바로 확인
+
+1. (O/X) WKB 양자화 조건은 조화 진동자에서 $n$ 이 클 때만 정확하다.
+2. 바닥이 막힌 중력 우물에서 질량을 8배로 하면 에너지 눈금 $(mg^2\hbar^2/2)^{1/3}$ 은 몇 배가 되는가?
+3. 상태 수 $N(E)\approx\oint p\,dx/h$ 의 뜻을 한 문장으로 쓰시오.
+
+<details>
+<summary>정답</summary>
+
+1. X — 모든 $n$ 에서 정확하다.
+2. 2배 — $m^{1/3}$ 에 비례한다. 길이 눈금 $z_0\propto m^{-2/3}$ 은 4분의 1이 된다.
+3. 위상 공간에서 넓이 $h$ 마다 양자 상태가 하나씩 있다.
+
+</details>
+

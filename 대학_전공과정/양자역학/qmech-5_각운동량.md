@@ -773,8 +773,11 @@ $\lvert1,1\rangle$ 을 $y$ 축 둘레로 $60°$ 돌린 상태에서 $L_z$ 측정
 $j$ 가 정해지면 상태 공간은 $\lvert j,j\rangle,\dots,\lvert j,-j\rangle$ 이 펼치는 $2j+1$ 차원이다. 이 기저에서 연산자의 행렬 원소 $\langle j,m'\vert\hat J_i\vert j,m\rangle$ 은 ③의 공식으로 모두 정해진다. $\hat J_z$ 는 대각 행렬, $\hat J_+$ 는 대각선 바로 위에만, $\hat J_-$ 는 바로 아래에만 원소가 있다. $j=1$ 에서 기저를 $(\lvert1,1\rangle,\lvert1,0\rangle,\lvert1,-1\rangle)$ 순서로 쓰면 계수가 모두 $\sqrt2\hbar$ 이므로
 
 $$
+\begin{gathered}
 \hat J_z=\hbar\begin{pmatrix}1&0&0\\0&0&0\\0&0&-1\end{pmatrix},\qquad
-\hat J_+=\sqrt2\hbar\begin{pmatrix}0&1&0\\0&0&1\\0&0&0\end{pmatrix},\qquad \hat J_-=\hat J_+^\dagger
+\hat J_+=\sqrt2\hbar\begin{pmatrix}0&1&0\\0&0&1\\0&0&0\end{pmatrix}\\
+\hat J_-=\hat J_+^\dagger
+\end{gathered}
 $$
 
 $$

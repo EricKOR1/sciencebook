@@ -1204,3 +1204,261 @@ for u in [0.5, 1, 2, 5, 10]:
 
 ---
 
+## ✅ 개념 확인 문제
+
+### 기본
+
+**1.** 너비 $a$ 인 무한 우물의 바닥이 $\hat H'=\epsilon x$ 로 기울었다. (1) 모든 준위의 1차 보정을 구하고 $n$ 에 무관한 까닭을 쓰시오. (2) 바닥 상태 2차 보정의 첫 항($m=2$)을 구하시오. ($E_m^0=m^2E_1$)
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $\epsilon a/2$ (2) $-0.0108\,(\epsilon a)^2/E_1$
+
+(1) $E_n^{(1)}=\epsilon\langle x\rangle$ 이고 $\lvert\psi_n^0\rvert^2$ 이 가운데에 대해 대칭이므로 $\langle x\rangle=a/2$.
+(2) $H'_{21}=\epsilon\tfrac2a\int_0^ax\sin\tfrac{\pi x}{a}\sin\tfrac{2\pi x}{a}dx=-\dfrac{16\epsilon a}{9\pi^2}=-0.180\epsilon a$, $E_1^{(2)}\approx\dfrac{(0.180\epsilon a)^2}{E_1-4E_1}=-0.0108\dfrac{(\epsilon a)^2}{E_1}$. 높은 항까지 더해도 $-0.01083$ 으로 거의 같다.
+
+</details>
+
+**2.** 무한 우물 가운데에 $\hat H'=g\,\delta(x-a/2)$ 가 있다. $E_n^{(1)}$ 을 구하고, 짝수 $n$ 에서 0인 까닭을 쓰시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** $E_n^{(1)}=\dfrac{2g}{a}\sin^2\dfrac{n\pi}{2}$: 홀수 $n$ 은 $2g/a$, 짝수 $n$ 은 0.
+
+$\int\delta(x-a/2)\lvert\psi_n^0\rvert^2dx=\lvert\psi_n^0(a/2)\rvert^2$. 짝수 $n$ 은 가운데에 마디가 있어 델타 함수를 '느끼지' 못한다. 1차 보정은 섭동이 있는 자리의 확률 밀도이다.
+
+</details>
+
+**3.** 진동자의 용수철이 조금 단단해져 $\hat H'=\tfrac12\epsilon m\omega^2\hat x^2$ 이 되었다. (1) $E_n^{(1)}$ (2) $E_0^{(2)}$ 를 구하고 (3) 엄밀해 $E_n=(n+\tfrac12)\hbar\omega\sqrt{1+\epsilon}$ 의 전개와 비교하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $\tfrac{\epsilon}{2}(n+\tfrac12)\hbar\omega$ (2) $-\tfrac{\epsilon^2}{16}\hbar\omega$ (3) 일치
+
+$\hat H'=\tfrac{\epsilon\hbar\omega}{4}(\hat a+\hat a^\dagger)^2$. (1) 대각 원소 $\tfrac{\epsilon\hbar\omega}{4}(2n+1)$. (2) $\langle2\vert(\hat a+\hat a^\dagger)^2\vert0\rangle=\sqrt2$ 이므로 $E_0^{(2)}=\dfrac{(\sqrt2\epsilon\hbar\omega/4)^2}{-2\hbar\omega}=-\dfrac{\epsilon^2\hbar\omega}{16}$. (3) $\tfrac12\sqrt{1+\epsilon}=\tfrac12+\tfrac\epsilon4-\tfrac{\epsilon^2}{16}+\cdots$.
+
+</details>
+
+**4.** (1) $^2D_{5/2}$ 준위의 $g_J$ 와 약한 장에서 갈라지는 준위 수를 쓰시오. (2) $B=0.50\ \mathrm{T}$ 에서 이웃 준위 간격을 GHz 로 구하시오. ($\mu_B/h=14.00\ \mathrm{GHz/T}$)
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $6/5$, 6개 (2) $8.40\ \mathrm{GHz}$
+
+(1) $g_J=1+\dfrac{\frac{35}{4}-6+\frac34}{2\cdot\frac{35}{4}}=1+\dfrac{3.5}{17.5}=1.2$, $m_j=\pm\tfrac52,\pm\tfrac32,\pm\tfrac12$. (2) $1.2\times14.00\times0.50=8.40\ \mathrm{GHz}$.
+
+</details>
+
+**5.** 다음 상황에서 좋은 양자수(또는 좋은 상태)를 쓰시오. (1) 약한 자기장 속 수소의 $n=2$ (2) 10 T 자기장 속 수소의 $n=2$ (3) 자기장이 없는 수소 바닥 상태의 초미세 구조 (4) 미세 구조를 무시한 수소 $n=2$ 의 1차 슈타르크 효과
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $l,j,m_j$ (2) $l,m_l,m_s$ (3) $F$ (삼중항·단일항), $m_F$ (4) $m$ 과, $m=0$ 에서는 $\tfrac{1}{\sqrt2}(\lvert200\rangle\pm\lvert210\rangle)$ ($l$ 은 좋은 양자수가 아니다)
+
+각 경우 섭동과 교환하고 축퇴 상태를 구별해 주는 연산자를 찾는다(⑤의 정리).
+
+</details>
+
+### 응용
+
+**6.** 2차원 등방 진동자에 $\hat H'=\epsilon xy$ 를 더한다. (1) 첫째 들뜬 준위($\lvert1,0\rangle$, $\lvert0,1\rangle$)의 1차 갈라짐과 좋은 상태를 구하시오. (2) 좌표를 45° 돌리면 엄밀해의 진동수가 $\omega_\pm=\omega\sqrt{1\pm\epsilon/m\omega^2}$ 이다. $\epsilon/m\omega^2=0.10$ 에서 엄밀해와 1차 결과를 $\hbar\omega$ 단위로 비교하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $E=2\hbar\omega\pm\tfrac12\epsilon x_0^2$, 좋은 상태 $\tfrac{1}{\sqrt2}(\lvert1,0\rangle\pm\lvert0,1\rangle)$ (2) 엄밀해 $2.0476$, $1.9474$ / 1차 $2.05$, $1.95$
+
+(1) $\langle1,0\vert xy\vert0,1\rangle=\langle1\vert x\vert0\rangle\langle0\vert y\vert1\rangle=\tfrac{x_0^2}{2}$, 대각 원소는 0. $W=\tfrac{\epsilon x_0^2}{2}\begin{pmatrix}0&1\\1&0\end{pmatrix}$. $\epsilon x_0^2/2=\tfrac12(\epsilon/m\omega^2)\hbar\omega=0.05\hbar\omega$.
+(2) $\omega_+=1.0488\omega$, $\omega_-=0.9487\omega$. 바닥 $\tfrac12(\omega_++\omega_-)\hbar=0.9987\hbar\omega$ 에 $\hbar\omega_\pm$ 를 더하면 $2.0476$, $1.9474$. 차이 $2.5\times10^{-3}$ 는 2차 보정($\propto\epsilon^2$)이다.
+
+</details>
+
+**7.** $\mathcal{E}=1.0\times10^7\ \mathrm{V/m}$ 에서 (1) 수소 바닥 상태의 슈타르크 이동과 유도 쌍극자($ea_0$ 단위) (2) $n=2$ 의 1차 갈라짐을 구하시오. ($\alpha_\mathrm{pol}=4.5\times4\pi\varepsilon_0a_0^3$)
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $-2.3\times10^{-8}\ \mathrm{eV}$, $8.8\times10^{-5}ea_0$ (2) $\pm1.6\times10^{-3}\ \mathrm{eV}$
+
+(1) $\alpha_\mathrm{pol}=7.42\times10^{-41}\ \mathrm{C\cdot m^2/V}$, $-\tfrac12\alpha_\mathrm{pol}\mathcal{E}^2=-3.7\times10^{-27}\ \mathrm{J}$. 쌍극자 $\alpha_\mathrm{pol}\mathcal{E}=7.4\times10^{-34}\ \mathrm{C\cdot m}$ 를 $ea_0=8.48\times10^{-30}$ 으로 나누면 $8.8\times10^{-5}$. 전자 구름의 중심이 보어 반지름의 1만분의 1쯤 밀린다.
+(2) $3ea_0\mathcal{E}=1.59\times10^{-3}\ \mathrm{eV}$.
+
+</details>
+
+**8.** 나트륨 D선 $^2P_{1/2}\to{}^2S_{1/2}$ (D1)과 $^2P_{3/2}\to{}^2S_{1/2}$ (D2)이 약한 자기장 속에서 몇 줄로 갈라지는지, 각 줄의 이동을 $\mu_BB$ 단위로 구하시오. 전기 쌍극자 전이의 선택 규칙 $\Delta m_j=0,\pm1$ 을 쓴다.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** D1: 4줄, $\pm\tfrac23,\pm\tfrac43$ / D2: 6줄, $\pm\tfrac13,\pm1,\pm\tfrac53$
+
+이동 $=(g_um_u-g_lm_l)\mu_BB$, $g(^2S_{1/2})=2$, $g(^2P_{1/2})=\tfrac23$, $g(^2P_{3/2})=\tfrac43$. D1: $(m_u,m_l)=(\tfrac12,\tfrac12)$: $\tfrac13-1=-\tfrac23$, $(\tfrac12,-\tfrac12)$: $\tfrac43$ 등. D2: $m_u=\tfrac32\to m_l=\tfrac12$: $2-1=1$, $m_u=\tfrac12$: $\tfrac23-1=-\tfrac13$, $\tfrac23+1=\tfrac53$, 나머지는 부호만 반대. 선의 편광과 세기는 「시간 의존 섭동 이론과 빛–물질 상호작용」에서 다룬다.
+
+</details>
+
+**9.** 뮤온늄은 양성자 대신 양의 뮤온($g_\mu=2.00$, $m_\mu=206.8m_e$)에 전자가 묶인 원자이다. ⑪의 식을 써서 바닥 상태 초미세 전이 진동수를 수소의 값(이 단원의 식으로 $1422\ \mathrm{MHz}$)에서 어림하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** 약 $4.5\times10^3\ \mathrm{MHz}$
+
+$\Delta E\propto g/m$ (가벼운 쪽의 $\lvert\psi(0)\rvert^2$ 은 거의 같다). 비율 $\dfrac{2.00/m_\mu}{5.586/m_p}=\dfrac{2.00\times1836}{5.586\times206.8}=3.18$, $1422\times3.18=4.52\times10^3\ \mathrm{MHz}$. 측정값은 약 $4463\ \mathrm{MHz}$ 로, 환산 질량 효과(뮤온이 양성자보다 가벼워 더 크다)를 넣으면 가까워진다.
+
+</details>
+
+### 융합·서술형
+
+**10.** 「동일 입자」에서 헬륨 바닥 상태 에너지를 $-108.8\ \mathrm{eV}+34.0\ \mathrm{eV}=-74.8\ \mathrm{eV}$ 로 어림했다(실험 $-79.0\ \mathrm{eV}$). (1) 이 어림이 섭동 이론의 어느 차수인지와 그 근거를 쓰시오. (2) 섭동 $34.0\ \mathrm{eV}$ 가 0차 에너지의 31 % 나 되는데도 결과가 5 % 안에 드는 까닭과, 2차 보정의 부호를 논하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답·해설**
+(1) 1차. 0차 상태(두 전자 모두 $Z=2$ 의 $1s$)로 섭동 $e^2/4\pi\varepsilon_0r_{12}$ 의 기댓값을 더했으므로 $E^{(1)}=\langle\psi^0\vert\hat H'\vert\psi^0\rangle$ 이다.
+(2) 섭동 이론의 기준은 섭동의 크기 자체가 아니라 들뜬 상태와의 결합 $\lvert H'_{m0}\rvert$ 과 간격의 비이다. 전자 반발의 큰 부분은 대각 원소(평균값)로 들어가고, 바닥 상태를 들뜬 상태와 잇는 비대각 부분은 상대적으로 작다. 또 $E^0+E^{(1)}$ 은 변분 상한이므로 참값보다 높고, 바닥 상태의 2차 보정은 음수이므로 실험값 쪽으로 내려간다(전자들이 서로 피하도록 파동 함수가 적응하는 효과).
+
+**채점 포인트** ① 1차 보정의 정의와 연결 ② 수렴 기준은 $\lvert H'_{m0}\rvert/\Delta E$ ③ 상한과 2차 보정의 부호
+
+</details>
+
+**11.** 21 cm 선의 자발 방출 수명은 약 1000만 년이다. (1) 이렇게 느린 전이가 전파 천문학에서 밝게 관측되는 까닭 (2) 두 준위의 채움 비가 거의 $3:1$ 인 까닭 (3) 이 선으로 은하의 회전을 재는 방법을 서술하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답·해설**
+(1) 은하 원반에는 수소 원자가 엄청나게 많고 선이 먼지에 흡수되지 않아, 시선 방향의 모든 원자의 방출이 쌓인다. 충돌이 드문 저밀도 기체라 들뜬 원자가 방출 전에 충돌로 에너지를 잃는 일도 적다.
+(2) $\Delta E/k_\mathrm{B}=0.068\ \mathrm{K}$ 로 성간 기체의 온도(수십~수천 K)보다 훨씬 작아 볼츠만 인자가 거의 1이므로, 채움 비가 상태 수의 비 $3:1$ 이 된다.
+(3) 관측 진동수의 도플러 이동 $\Delta\nu/\nu=-v_r/c$ 로 시선 속도를 구하고, 은하 원반의 여러 방향·거리에서 모아 회전 곡선을 그린다.
+
+**채점 포인트** ① 원자 수와 투명성 ② $k_\mathrm{B}T\gg\Delta E$ 와 겹침도 ③ 도플러 이동
+
+</details>
+
+### 실력 다지기
+
+**12.** $\hat H'=c\hat x^3$ 의 2차 보정 식 $E_n^{(2)}=-\dfrac{c^2x_0^6}{8\hbar\omega}(30n^2+30n+11)$ 을 $n=0$, $1$ 에서 ③의 행렬 원소로 직접 확인하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** $n=0$: $-\tfrac{11}{8}$, $n=1$: $-\tfrac{71}{8}$ (단위 $c^2x_0^6/\hbar\omega$)
+
+$\lvert\langle m\vert\hat x^3\vert n\rangle\rvert^2$ 을 $x_0^6/8$ 단위로 쓴다. $n=0$: $m=1$ 은 $9$, 분모 $-1$; $m=3$ 은 $1\cdot2\cdot3=6$, 분모 $-3$. 합 $-9-2=-11$.
+$n=1$: $m=0$ 은 $9$, 분모 $+1$; $m=2$ 는 $9\cdot2^3=72$, 분모 $-1$; $m=4$ 는 $2\cdot3\cdot4=24$, 분모 $-3$. 합 $9-72-8=-71$. 식의 $30+30+11=71$ 과 같다.
+
+</details>
+
+**13.** $B=10.0\ \mathrm{T}$ 에서 수소 $n=2$ 의 여덟 준위를 강한 장 근사(⑩의 두 식)로 $\gamma$ 단위로 구하시오($\beta/\gamma=51.1$). 8×8 대각화 결과 $-103.21,-56.10,-53.51,-3.73,-3.60,46.10,48.84,101.21$ 과 비교하고, 가장 큰 차이가 생기는 준위와 그 까닭을 쓰시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** $101.2,\ 48.77,\ 46.10,\ -3.67\ (\text{두 겹}),\ -53.44,\ -56.10,\ -103.2$
+
+대괄호 안의 분수는 $l=0$ 에서 1, $l=1$ 에서 $(2-m_lm_s)/3$ 이므로 $E_\mathrm{fs}=3\gamma-8\gamma\times$(분수): $2s$ 는 $-5\gamma$, $2p$ 는 $m_lm_s=\tfrac12,0,-\tfrac12$ 에서 $-\gamma,-\tfrac73\gamma,-\tfrac{11}{3}\gamma$. 여기에 $\beta(m_l+2m_s)$ 를 더한다: $(1,\uparrow)$ $2\beta-\gamma$, $(0,\uparrow)$ $\beta-\tfrac73\gamma$, $2s\uparrow$ $\beta-5\gamma$, $(-1,\uparrow)$·$(1,\downarrow)$ $-\tfrac{11}{3}\gamma$, $(0,\downarrow)$ $-\beta-\tfrac73\gamma$, $2s\downarrow$ $-\beta-5\gamma$, $(-1,\downarrow)$ $-2\beta-\gamma$.
+대부분 $0.1\gamma$ 안에서 맞는다. 두 겹인 $-3.67\gamma$ 가 $-3.73$, $-3.60$ 으로 갈라진 것이 가장 큰 차이이다. 이 두 상태는 $m_j=-\tfrac12$, $+\tfrac12$ 로 서로 다르므로 섞이지 않지만, 각자 $m_l+2m_s$ 가 $\pm1$ 다른 상태(간격 $\beta$)와 스핀–궤도 결합으로 이어져 2차 보정 $\pm\sim\gamma^2/\beta$ 를 받는다.
+
+</details>
+
+**14.** 맛보기 ①의 판데르발스 상호작용에서 (1) 1차 보정이 0인 까닭 (2) 모든 중간 상태의 에너지를 가장 낮은 값 $2(E_2-E_1)$ 로 바꾸어 $\lvert E^{(2)}\rvert\le C_6^\text{위}/R^6$ 의 $C_6^\text{위}$ 를 $ke^2a_0^5$ 단위로 구하시오($1s$ 에서 $\langle x^2\rangle=a_0^2$). (3) 정확한 값 $6.5ke^2a_0^5$ 를 써서 $R=10a_0$ 의 에너지를 eV 로 구하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $\langle x_1\rangle=0$ 등 (2) $8$ (3) $-1.8\times10^{-4}\ \mathrm{eV}$
+
+(1) $\langle x_1x_2\rangle=\langle x_1\rangle\langle x_2\rangle=0$.
+(2) 디딤 예제 1처럼 $\sum\lvert H'_{m0}\rvert^2=\langle\hat H'^2\rangle=\left(\tfrac{ke^2}{R^3}\right)^2(a_0^4+a_0^4+4a_0^4)$ (교차 항은 0). $2(E_2-E_1)=\tfrac34\,ke^2/a_0$ 로 나누면 $\dfrac{6(ke^2)^2a_0^4}{R^6}\cdot\dfrac{4a_0}{3ke^2}=\dfrac{8ke^2a_0^5}{R^6}$.
+(3) $ke^2/a_0=27.2\ \mathrm{eV}$ 이므로 $-6.5\times27.2\times10^{-6}=-1.77\times10^{-4}\ \mathrm{eV}$.
+
+</details>
+
+### 도전
+
+**15.** 모스 퍼텐셜 $V=D(1-e^{-ax})^2$ 을 $x$ 로 펼치면 $Da^2x^2-Da^3x^3+\tfrac{7}{12}Da^4x^4+\cdots$ 이다. 3차 항의 2차 보정과 4차 항의 1차 보정을 더하면 $E_n$ 의 비조화 부분이 $-\dfrac{\hbar^2a^2}{2m}\left(n+\tfrac12\right)^2$ 이 됨을 보이시오(이것은 모스 퍼텐셜의 엄밀해와 같다). 물리화학 「분자 분광학」의 비조화 상수 $\tilde\nu x_e$ 와의 관계를 쓰시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답·해설**
+$m\omega^2=2Da^2$, $x_0^2=\hbar/m\omega$. ③의 식에 $c=-Da^3$, $b=\tfrac7{12}Da^4$ 를 넣는다.
+4차 1차: $\tfrac34bx_0^4(2n^2+2n+1)=\tfrac{7}{16}Da^4x_0^4(2n^2+2n+1)$.
+3차 2차: $-\dfrac{D^2a^6x_0^6}{8\hbar\omega}(30n^2+30n+11)$. $Dx_0^2a^2=\tfrac12m\omega^2x_0^2=\tfrac12\hbar\omega$ 이므로 $\dfrac{D^2a^6x_0^6}{\hbar\omega}=\tfrac14\hbar\omega\,a^2x_0^2\cdot\dfrac{\hbar\omega}{\hbar\omega}$, 곧 두 항 모두 $\epsilon\equiv\tfrac14\hbar\omega a^2x_0^2=\dfrac{\hbar^2a^2}{4m}$ 의 배수이다: 4차 1차 $=\tfrac{7}{8}\epsilon(2n^2+2n+1)$, 3차 2차 $=-\tfrac{1}{8}\epsilon(30n^2+30n+11)\cdot\tfrac{1}{1}$. 합 $=\tfrac{\epsilon}{8}\left[14n^2+14n+7-30n^2-30n-11\right]=-\tfrac{\epsilon}{8}(16n^2+16n+4)=-2\epsilon(n+\tfrac12)^2=-\dfrac{\hbar^2a^2}{2m}(n+\tfrac12)^2$.
+분광학의 $E=hc\tilde\nu(n+\tfrac12)-hc\tilde\nu x_e(n+\tfrac12)^2$ 과 비교하면 $hc\tilde\nu x_e=\hbar^2a^2/2m$ 이다. 3차 항이 4차 항보다 비조화성에 더 크게 기여하고 부호를 정한다.
+
+**채점 포인트** ① 두 보정의 단위를 $\hbar^2a^2/4m$ 로 통일 ② $n^2$, $n$, 상수항이 모두 $(n+\tfrac12)^2$ 로 묶임 ③ $\tilde\nu x_e$ 와의 대응
+
+</details>
+
+**16.** 한 학생이 수소 $n=2$ 의 슈타르크 효과를 비축퇴 식으로 계산해 "$2s$ 의 1차 보정은 0이고, 2차 보정은 $\lvert\langle210\vert\hat z\vert200\rangle\rvert^2/(E_2-E_2)$ 때문에 발산한다"고 썼다. (1) 잘못을 지적하고 바른 1차 결과를 쓰시오. (2) 실제로는 램 이동 때문에 $2s_{1/2}$ 가 $2p_{1/2}$ 보다 $\Delta=4.38\times10^{-6}\ \mathrm{eV}$ 높다. 두 상태($m_j=\tfrac12$) 사이의 행렬 원소가 $\sqrt3ea_0\mathcal{E}$ 임을 보이고, 2×2 행렬로 에너지를 구하시오. (3) 슈타르크 효과가 2차(이차 함수)에서 1차(직선)로 넘어가는 전기장을 어림하시오. ($2p_{3/2}$ 는 10배 더 멀어 무시한다.)
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답·해설**
+(1) $2s$ 와 $2p_0$ 이 축퇴해 있으므로 비축퇴 식을 쓸 수 없다. 축퇴 부분 공간에서 $W$ 를 대각화하면 $E=E_2\pm3ea_0\mathcal{E}$, 좋은 상태 $\tfrac{1}{\sqrt2}(\lvert200\rangle\mp\lvert210\rangle)$ (⑫).
+(2) 디딤돌 4와 같은 방법으로 $\lvert2p_{1/2},\tfrac12\rangle=-\sqrt{\tfrac13}\lvert210\rangle\lvert\uparrow\rangle+\sqrt{\tfrac23}\lvert211\rangle\lvert\downarrow\rangle$. $\hat z$ 는 스핀과 $m_l$ 을 바꾸지 않으므로 $\langle200\uparrow\vert e\mathcal{E}\hat z\vert2p_{1/2}\rangle=-\sqrt{\tfrac13}(-3ea_0\mathcal{E})=\sqrt3ea_0\mathcal{E}\equiv w$. 행렬 $\begin{pmatrix}\Delta/2&w\\w&-\Delta/2\end{pmatrix}$ (가운데를 0으로)의 고유값은 $\pm\sqrt{\Delta^2/4+w^2}$.
+(3) $w\ll\Delta/2$ 이면 $\pm(\Delta/2+w^2/\Delta)$ 로 이차, $w\gg\Delta/2$ 이면 $\pm w$ 로 직선이다. 경계 $w=\Delta/2$: $\mathcal{E}=\dfrac{\Delta}{2\sqrt3ea_0}=\dfrac{4.38\times10^{-6}\ \mathrm{V}}{2(1.732)(0.529\times10^{-10}\ \mathrm{m})}\approx2.4\times10^4\ \mathrm{V/m}$.
+
+**채점 포인트** ① 축퇴에서 비축퇴 식을 쓴 잘못 ② 클렙슈–고르단 계수로 행렬 원소 $\sqrt3ea_0\mathcal{E}$ ③ 2×2 고유값과 두 극한 ④ 넘어가는 전기장의 수치
+
+</details>
+
+---
+
+## 📝 한눈에 정리
+
+### 핵심 요약
+
+- $\hat H=\hat H^0+\lambda\hat H'$ 를 $\lambda$ 의 차수로 나누면 모든 차수의 식이 $(\hat H^0-E_n^0)\lvert n^{(k)}\rangle=$ (아는 것) 꼴이고, 중간 정규화에서 보정은 $\lvert n^0\rangle$ 에 수직하다.
+- 1차 에너지는 섭동을 처음 상태로 평균한 $H'_{nn}$ 이다. 「동일 입자」의 헬륨 어림이 바로 이것이고, $E^0+E^{(1)}$ 은 바닥 상태의 상한이다.
+- 1차 파동 함수는 다른 상태를 $H'_{mn}/(E_n^0-E_m^0)$ 만큼 섞고, 2차 에너지는 $\sum\lvert H'_{mn}\rvert^2/(E_n^0-E_m^0)$ 로 준위 반발을 나타낸다. 바닥 상태에서만 음수가 보장된다.
+- 전개는 $\lvert H'_{mn}\rvert\ll\lvert E_n^0-E_m^0\rvert$ 일 때 믿을 수 있다. 턱이 있는 우물은 $V_0\lesssim2E_1$ 까지 2차가 1 % 안이고, $\beta\xi^4$ 진동자의 급수는 점근 급수이다.
+- 진동자에서 $x^4$ 는 1차, $x^3$ 은 2차가 주인공이며 $x^3$ 이 열팽창을 낳는다. 전기장 속 진동자는 2차 섭동이 엄밀해이다.
+- 축퇴 준위에서는 부분 공간의 $W$ 를 대각화한다. 섭동과 $\hat H^0$ 에 교환하는 에르미트 연산자의 고유 상태(서로 다른 고유값)가 '좋은' 상태이다.
+- 미세 구조 = 상대론 보정 $-\hat p^4/8m^3c^2$ + 스핀–궤도 $\frac{e^2}{8\pi\varepsilon_0m^2c^2r^3}\hat{\mathbf S}\cdot\hat{\mathbf L}$ (토머스 인자 $\tfrac12$). 합은 $E_\mathrm{fs}=\frac{E_n^2}{2mc^2}(3-\frac{4n}{j+1/2})$ 로 $j$ 에만 의존하고, $n=2$ 의 갈라짐은 $10.9\ \mathrm{GHz}$ 이다.
+- 제이만 효과: 약한 장 $g_J\mu_BBm_j$, 강한 장 $\mu_BB(m_l+2m_s)$ + 미세 구조, 1 T 근처의 중간 장은 $n=2$ 의 8×8 행렬(2×2 덩어리) 대각화.
+- 초미세 갈라짐은 접촉 항에서 나오며 수소 바닥 상태에서 $5.9\times10^{-6}\ \mathrm{eV}$, $1420\ \mathrm{MHz}$, $21\ \mathrm{cm}$ 이다.
+- 슈타르크 효과: 바닥 상태는 2차 $-\tfrac12\alpha_\mathrm{pol}\mathcal{E}^2$ ($\alpha_\mathrm{pol}=4.5\times4\pi\varepsilon_0a_0^3$, 위아래 한계 $2.96$·$5.33$), $n=2$ 는 축퇴 덕분에 1차 $\pm3ea_0\mathcal{E}$ 이다.
+
+| 주요 식 | 쓰임 |
+|---|---|
+| $E_n^{(1)}=H'_{nn}$, $\lvert n^{(1)}\rangle=\sum_{m\ne n}\dfrac{H'_{mn}}{E_n^0-E_m^0}\lvert m^0\rangle$ | 비축퇴 1차 |
+| $E_n^{(2)}=\sum_{m\ne n}\dfrac{\lvert H'_{mn}\rvert^2}{E_n^0-E_m^0}$ | 비축퇴 2차 |
+| $\sum_iW_{ji}c_i=E^{(1)}c_j$ | 축퇴 섭동 |
+| $E_{nj}=-\dfrac{13.6\ \mathrm{eV}}{n^2}\left[1+\dfrac{\alpha^2}{n^2}\left(\dfrac{n}{j+\frac12}-\dfrac34\right)\right]$ | 미세 구조 |
+| $g_J=1+\dfrac{j(j+1)-l(l+1)+\frac34}{2j(j+1)}$ | 약한 장 제이만 |
+| $\Delta E_\mathrm{hf}=\dfrac{\mu_0g_pe^2\hbar^2}{3\pi m_pm_ea_0^3}$ | 21 cm 선 |
+| $E^{(2)}=-\tfrac12\alpha_\mathrm{pol}\mathcal{E}^2$, $E^{(1)}_{n=2}=\pm3ea_0\mathcal{E}$ | 슈타르크 효과 |
+
+### 핵심 용어
+
+| 용어 | 뜻 |
+|---|---|
+| 섭동(perturbation) | 정확히 풀리는 해밀토니안에 더해진 작은 항 |
+| 중간 정규화 | $\langle n^0\vert n\rangle=1$ 로 맞추어 보정을 처음 상태에 수직하게 두는 약속 |
+| 1차 에너지 보정 | 섭동을 0차 상태로 평균한 값 $H'_{nn}$ |
+| 2차 에너지 보정 | 다른 상태가 섞여 생기는 에너지 변화, 준위 반발 |
+| 점근 급수 | 수렴하지 않지만 처음 몇 항이 좋은 근사를 주는 급수 |
+| 축퇴 섭동 이론 | 축퇴 부분 공간에서 섭동 행렬 $W$ 를 대각화하는 방법 |
+| 좋은 상태(good state) | 섭동을 켤 때 연속적으로 이어지는 올바른 0차 상태 |
+| 미세 구조(fine structure) | 상대론 보정과 스핀–궤도 결합이 만드는 $\alpha^2$ 크기의 갈라짐 |
+| 토머스 세차 | 가속하는 전자의 틀이 회전하는 운동학적 효과, 스핀–궤도 에너지를 절반으로 |
+| 램 이동(Lamb shift) | $2s_{1/2}$ 와 $2p_{1/2}$ 의 갈라짐, 양자 전기역학 효과 |
+| 제이만 효과(Zeeman effect) | 자기장에 따른 원자 준위의 갈라짐 |
+| 랑데 $g$ 인자 | 약한 장에서 준위의 자기 모멘트를 정하는 $g_J$ |
+| 파셴–바크 효과 | 미세 구조보다 센 자기장에서 $m_l$, $m_s$ 로 정해지는 갈라짐 |
+| 초미세 갈라짐(hyperfine splitting) | 핵 스핀의 자기 모멘트와 전자의 상호작용에 따른 갈라짐 |
+| 슈타르크 효과(Stark effect) | 전기장에 따른 원자 준위의 이동과 갈라짐 |
+| 편극률(polarizability) | 유도 쌍극자와 전기장의 비례 계수 $\alpha_\mathrm{pol}$ |
+
+### 다음 단원으로
+
+섭동 이론은 '거의 풀린 문제'에 강하다. 헬륨처럼 섭동이 크거나, 출발점으로 삼을 풀린 문제가 마땅치 않으면 다른 길이 필요하다. 다음 단원 「변분 원리와 WKB 근사」에서는 이 단원에서 본 상한 성질($E^0+E^{(1)}\ge E_\text{바닥}$)을 변분 원리로 세워 헬륨 바닥 상태와 수소 분자 이온을 계산하고, 퍼텐셜이 천천히 변하는 계에서는 파동의 위상을 직접 근사하는 WKB 방법으로 터널링과 양자화 조건을 다룬다. 시간에 따라 변하는 섭동이 상태 사이의 전이를 일으키는 문제, 곧 이 단원에서 계산한 갈라진 준위들 사이를 빛이 잇는 과정은 「시간 의존 섭동 이론과 빛–물질 상호작용」에서 다룬다.

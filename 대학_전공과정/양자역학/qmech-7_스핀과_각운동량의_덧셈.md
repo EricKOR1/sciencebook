@@ -135,7 +135,10 @@ $Z=\mathrm{diag}(1,-1)$, $\hat 1=\mathrm{diag}(1,1)$ 일 때 $Z\otimes\hat 1+\ha
 고전역학 「비관성 기준틀」에서 각속도 $\boldsymbol\omega_f$ 로 도는 틀에서 본 벡터 $\mathbf A$ 의 변화율은
 
 $$
-\left(\frac{d\mathbf A}{dt}\right)_\text{관성}=\left(\frac{d\mathbf A}{dt}\right)_\text{회전}+\boldsymbol\omega_f\times\mathbf A
+\begin{aligned}
+\left(\frac{d\mathbf A}{dt}\right)_\text{관성}&=\left(\frac{d\mathbf A}{dt}\right)_\text{회전}\\
+&\quad+\boldsymbol\omega_f\times\mathbf A
+\end{aligned}
 $$
 
 였다. 이것을 세차 운동 $d\mathbf A/dt=\boldsymbol\omega_p\times\mathbf A$ 에 쓰면 회전 틀에서는 $(d\mathbf A/dt)_\text{회전}=(\boldsymbol\omega_p-\boldsymbol\omega_f)\times\mathbf A$ 이다. 세차와 **같은 각속도로 돌면** 벡터가 멈춰 보인다. ⑥에서 회전하는 자기장을 멈춰 세우는 데 이 생각을 양자역학판으로 쓴다.
@@ -195,15 +198,19 @@ $\hat{\boldsymbol\mu}=\gamma\hat{\mathbf S}$ 이므로 힘은 $G\gamma\hat S_z$ 
 
 $$
 \begin{aligned}
-\hat S^2\lvert\uparrow\rangle&=\tfrac34\hbar^2\lvert\uparrow\rangle,\quad \hat S_z\lvert\uparrow\rangle=+\tfrac{\hbar}{2}\lvert\uparrow\rangle\\
-\hat S^2\lvert\downarrow\rangle&=\tfrac34\hbar^2\lvert\downarrow\rangle,\quad \hat S_z\lvert\downarrow\rangle=-\tfrac{\hbar}{2}\lvert\downarrow\rangle
+\hat S^2\lvert\uparrow\downarrow\rangle&=\tfrac34\hbar^2\lvert\uparrow\downarrow\rangle\\
+\hat S_z\lvert\uparrow\rangle&=+\tfrac{\hbar}{2}\lvert\uparrow\rangle\\
+\hat S_z\lvert\downarrow\rangle&=-\tfrac{\hbar}{2}\lvert\downarrow\rangle
 \end{aligned}
 $$
 
 더 중요한 결론은 **스핀의 상태 공간이 2차원**이라는 것이다. 어떤 스핀 상태든 $\lvert\chi\rangle=a\lvert\uparrow\rangle+b\lvert\downarrow\rangle$ ($\lvert a\rvert^2+\lvert b\rvert^2=1$)로 쓰인다. 원자 전체의 상태는 공간 부분과 스핀 부분의 곱 공간(디딤돌 2)에 있고, 장치에 들어가기 전의 곱 상태 $\psi_0(\mathbf r)\lvert\chi\rangle$ 은 장치를 지나며
 
 $$
-a\,\psi_\text{위}(\mathbf r,t)\lvert\uparrow\rangle+b\,\psi_\text{아래}(\mathbf r,t)\lvert\downarrow\rangle
+\begin{aligned}
+&a\,\psi_\text{위}(\mathbf r,t)\lvert\uparrow\rangle\\
+&+b\,\psi_\text{아래}(\mathbf r,t)\lvert\downarrow\rangle
+\end{aligned}
 $$
 
 로 바뀐다. $\psi_\text{위}$ 는 위로, $\psi_\text{아래}$ 는 아래로 휘는 파동 묶음이다. 스핀과 위치가 짝지어졌으므로, 검출판의 **위치**를 보는 것이 곧 $\hat S_z$ 를 재는 것이다. 위쪽 자국에 맞을 확률은 $\lvert a\rvert^2$ 이다(양자역학 3의 보른 규칙). 장치 자체는 아무것도 '고르지' 않는다. 스핀과 위치를 짝짓는 유니터리 시간 변화일 뿐이고, 측정은 검출판에서 일어난다. ④에서 이 사실이 결정적이 된다.
@@ -288,7 +295,10 @@ $$
 곱과 반교환을 하나로 묶으면 $\sigma_i\sigma_j=\delta_{ij}\hat 1+i\epsilon_{ijk}\sigma_k$ 이다. 여기에 실수 벡터 $\mathbf a$, $\mathbf b$ 의 성분을 곱해 더하면 매우 쓸모 있는 항등식이 나온다.
 
 $$
-(\mathbf a\cdot\boldsymbol\sigma)(\mathbf b\cdot\boldsymbol\sigma)=(\mathbf a\cdot\mathbf b)\,\hat 1+i\,(\mathbf a\times\mathbf b)\cdot\boldsymbol\sigma
+\begin{aligned}
+(\mathbf a\cdot\boldsymbol\sigma)(\mathbf b\cdot\boldsymbol\sigma)&=(\mathbf a\cdot\mathbf b)\,\hat 1\\
+&\quad+i\,(\mathbf a\times\mathbf b)\cdot\boldsymbol\sigma
+\end{aligned}
 $$
 
 $\mathbf a=\mathbf b$ 로 놓으면 $(\mathbf a\cdot\boldsymbol\sigma)^2=\lvert\mathbf a\rvert^2\hat 1$ 이다. 또 $\hat S^2=\tfrac{\hbar^2}{4}(\sigma_x^2+\sigma_y^2+\sigma_z^2)=\tfrac34\hbar^2\hat 1$ 로, 어떤 스피너든 $\hat S^2$ 의 고유 상태이다.
@@ -298,7 +308,10 @@ $\mathbf a=\mathbf b$ 로 놓으면 $(\mathbf a\cdot\boldsymbol\sigma)^2=\lvert\
 $\hat 1$ 과 세 파울리 행렬은 2×2 에르미트 행렬 공간(실수 차원 4)의 기저이다. 어떤 에르미트 행렬 $M$ 이든
 
 $$
-M=a_0\hat 1+\mathbf a\cdot\boldsymbol\sigma,\qquad a_0=\tfrac12\mathrm{tr}M,\quad a_i=\tfrac12\mathrm{tr}(M\sigma_i)
+\begin{aligned}
+M&=a_0\hat 1+\mathbf a\cdot\boldsymbol\sigma\\
+a_0&=\tfrac12\mathrm{tr}M,\quad a_i=\tfrac12\mathrm{tr}(M\sigma_i)
+\end{aligned}
 $$
 
 로 쓰이고, 고유값은 $a_0\pm\lvert\mathbf a\rvert$ 이다. 이것은 강력한 결론이다. **어떤 2준위계의 해밀토니안도 '가상의 자기장 속 스핀'과 같다.** 양자역학 3의 암모니아 분자도, 이 단원의 자기 공명도, 「시간 의존 섭동 이론과 빛–물질 상호작용」의 2준위 원자도 모두 $\hat H=a_0+\mathbf a\cdot\boldsymbol\sigma$ 이고, 벡터 $\mathbf a$ 가 가상의 장 역할을 한다.
@@ -350,7 +363,10 @@ $\theta=\pi/2$, $\phi=0$ 이면 $\hat S_x$ 의 고유 상태 $\chi_\pm^{(x)}=(1,
 거꾸로, 아무 스피너 $\chi=(a,b)$ 나 주어지면 전체 위상을 골라 $a$ 를 0 이상의 실수로 만들 수 있다. 그러면 $a=\cos\tfrac\theta2$, $b=e^{i\phi}\sin\tfrac\theta2$ 를 만족하는 $\theta\in[0,\pi]$, $\phi\in[0,2\pi)$ 가 언제나 하나 있다. 따라서 **모든 스핀 1/2 상태는 어떤 방향 $\hat{\mathbf n}$ 으로 '위'인 상태**이다. 단위 구면 위의 점 하나와 상태 하나가 짝지어지는데, 이 구를 **블로흐 구**(Bloch sphere)라 한다. 기댓값을 계산하면 그 방향이 그대로 나온다.
 
 $$
-\langle\hat{\mathbf S}\rangle=\frac{\hbar}{2}\,\hat{\mathbf n}=\frac{\hbar}{2}(\sin\theta\cos\phi,\ \sin\theta\sin\phi,\ \cos\theta)
+\begin{aligned}
+\langle\hat{\mathbf S}\rangle&=\frac{\hbar}{2}\,\hat{\mathbf n}\\
+&=\frac{\hbar}{2}(\sin\theta\cos\phi,\ \sin\theta\sin\phi,\ \cos\theta)
+\end{aligned}
 $$
 
 스핀 1의 상태는 이렇지 않다. 「각운동량」에서 본 $\lvert1,0\rangle$ 은 $\langle\hat{\mathbf J}\rangle=0$ 이어서 어느 방향으로도 '최대로 위'가 아니다. "모든 상태가 어떤 방향을 가리킨다"는 스핀 1/2 만의 성질이다.
@@ -358,7 +374,10 @@ $$
 두 방향 $\hat{\mathbf n}$, $\hat{\mathbf m}$ 사이의 각을 $\Theta$ 라 하면, $\hat{\mathbf n}$ 으로 위인 상태를 $\hat{\mathbf m}$ 장치로 잴 때 위가 나올 확률은
 
 $$
-\lvert\langle\chi_+^{(m)}\vert\chi_+^{(n)}\rangle\rvert^2=\frac{1+\hat{\mathbf m}\cdot\hat{\mathbf n}}{2}=\cos^2\frac\Theta2
+\begin{aligned}
+\lvert\langle\chi_+^{(m)}\vert\chi_+^{(n)}\rangle\rvert^2&=\frac{1+\hat{\mathbf m}\cdot\hat{\mathbf n}}{2}\\
+&=\cos^2\frac\Theta2
+\end{aligned}
 $$
 
 이다. 증명은 투영 연산자로 한 줄이다. $\lvert\chi_+^{(m)}\rangle\langle\chi_+^{(m)}\vert=\tfrac12(\hat 1+\hat{\mathbf m}\cdot\boldsymbol\sigma)$ (고유값 $+1$ 에서 1, $-1$ 에서 0이 되는 행렬)이므로 기댓값을 취하면 $\tfrac12(1+\hat{\mathbf m}\cdot\hat{\mathbf n})$ 이다.
@@ -370,7 +389,10 @@ $$
 「각운동량」 '각운동량과 회전'에서 $\hat{\mathbf n}$ 축 둘레로 각 $\alpha$ 만큼 돌리는 연산자가 $e^{-i\alpha\hat{\mathbf n}\cdot\hat{\mathbf J}/\hbar}$ 이고, 반정수 각운동량은 $2\pi$ 회전에서 부호가 바뀐다는 것을 보았다. 스핀 1/2 에서는 디딤돌 1의 지름길로 이 연산자가 닫힌 꼴이 된다.
 
 $$
-\hat U_{\hat{\mathbf n}}(\alpha)=e^{-i\alpha\,\hat{\mathbf n}\cdot\boldsymbol\sigma/2}=\cos\frac\alpha2\,\hat 1-i\sin\frac\alpha2\,\hat{\mathbf n}\cdot\boldsymbol\sigma
+\begin{aligned}
+\hat U_{\hat{\mathbf n}}(\alpha)&=e^{-i\alpha\,\hat{\mathbf n}\cdot\boldsymbol\sigma/2}\\
+&=\cos\frac\alpha2\,\hat 1-i\sin\frac\alpha2\,\hat{\mathbf n}\cdot\boldsymbol\sigma
+\end{aligned}
 $$
 
 예를 들어 $y$ 축 둘레로 $\theta$ 만큼 돌리면 $\hat U_y(\theta)\chi_+=(\cos\tfrac\theta2,\ \sin\tfrac\theta2)$ 로, 북극의 스피너가 $xz$ 평면에서 $\theta$ 만큼 기운 방향의 고유 스피너가 된다. 그리고 $\alpha=2\pi$ 에서 $\hat U=-\hat 1$, $\alpha=4\pi$ 에서야 $\hat U=+\hat 1$ 이다. 전체 위상 $-1$ 은 혼자서는 관측되지 않지만, 돌린 빔과 돌리지 않은 빔을 **간섭**시키면 드러난다. ⑤의 라모어 세차가 바로 이 회전을 실제로 일으키는 방법이다.
@@ -465,20 +487,29 @@ $\chi=\dfrac{1}{\sqrt5}\begin{pmatrix}2\\ i\end{pmatrix}$ 이다. (1) 블로흐 
 균일한 자기장 $\mathbf B=B_0\hat{\mathbf z}$ 속에서 공간 운동은 스핀과 상관없으므로 스핀 부분만 보면 된다.
 
 $$
-\hat H=-\hat{\boldsymbol\mu}\cdot\mathbf B=-\gamma B_0\hat S_z=-\frac{\hbar\omega_0}{2}\sigma_z,\qquad \omega_0\equiv\gamma B_0
+\begin{aligned}
+\hat H&=-\hat{\boldsymbol\mu}\cdot\mathbf B=-\gamma B_0\hat S_z\\
+&=-\frac{\hbar\omega_0}{2}\sigma_z,\qquad \omega_0\equiv\gamma B_0
+\end{aligned}
 $$
 
 이 단원에서는 **라모어 진동수 $\omega_0=\gamma B_0$ 를 부호가 있는 양**으로 정한다. 양성자는 $\omega_0>0$, 전자와 중성자는 $\omega_0<0$ 이다. 에너지 준위는 $E_\pm=\mp\hbar\omega_0/2$ 이고 간격은 $\hbar\lvert\omega_0\rvert$ 이다. 물리화학 10의 제만 갈라짐 $\Delta E=\gamma\hbar B_0$ 와 $h\nu=g\mu_BB_0$ 가 이것이다. $\hat H$ 가 대각 행렬이므로 시간 전개는 바로 적힌다.
 
 $$
-\chi(t)=\begin{pmatrix}\cos\frac\theta2\,e^{+i\omega_0t/2}\\ e^{i\phi_0}\sin\frac\theta2\,e^{-i\omega_0t/2}\end{pmatrix}
-=e^{i\omega_0t/2}\begin{pmatrix}\cos\frac\theta2\\ e^{i(\phi_0-\omega_0t)}\sin\frac\theta2\end{pmatrix}
+\begin{aligned}
+\chi(t)&=\begin{pmatrix}\cos\frac\theta2\,e^{+i\omega_0t/2}\\ e^{i\phi_0}\sin\frac\theta2\,e^{-i\omega_0t/2}\end{pmatrix}\\
+&=e^{i\omega_0t/2}\begin{pmatrix}\cos\frac\theta2\\ e^{i(\phi_0-\omega_0t)}\sin\frac\theta2\end{pmatrix}
+\end{aligned}
 $$
 
 전체 위상을 떼어 내면 블로흐 구의 극각 $\theta$ 는 그대로이고 방위각만 $\phi(t)=\phi_0-\omega_0t$ 로 변한다. 곧
 
 $$
-\langle\hat{\mathbf S}\rangle(t)=\frac\hbar2\big(\sin\theta\cos(\phi_0-\omega_0t),\ \sin\theta\sin(\phi_0-\omega_0t),\ \cos\theta\big)
+\begin{aligned}
+\langle\hat S_x\rangle&=\tfrac\hbar2\sin\theta\cos(\phi_0-\omega_0t)\\
+\langle\hat S_y\rangle&=\tfrac\hbar2\sin\theta\sin(\phi_0-\omega_0t)\\
+\langle\hat S_z\rangle&=\tfrac\hbar2\cos\theta
+\end{aligned}
 $$
 
 이다. 스핀은 장과의 각을 유지한 채 $z$ 축 둘레를 각속도 $-\omega_0\hat{\mathbf z}=-\gamma\mathbf B$ 로 돈다. 이것이 **라모어 세차**(Larmor precession)이다. 방향을 정리하면, $+z$ 쪽에서 내려다볼 때 $\gamma>0$ 인 양성자는 **시계 방향**, $\gamma<0$ 인 전자는 **시계 반대 방향**으로 세차한다. 세차 각속도의 크기 $\lvert\omega_0\rvert$ 는 처음 기울기 $\theta$ 와 상관없고, 에너지 간격을 $\hbar$ 로 나눈 것과 같다.
@@ -532,13 +563,19 @@ $\chi(0)=\chi_+^{(x)}$ 인 전자가 $B_0=0.20\ \mathrm{T}$ ($+z$ 방향) 속에
 큰 장 $B_0\hat{\mathbf z}$ 에 더해, $xy$ 평면에서 각진동수 $\omega$ 로 도는 작은 장 $B_1$ 을 건다. 유도는 $\gamma>0$ (양성자)로 하고, 장은 스핀의 세차와 같은 방향(위에서 보아 시계 방향)으로 돈다.
 
 $$
-\mathbf B(t)=B_0\hat{\mathbf z}+B_1\big(\cos\omega t\,\hat{\mathbf x}-\sin\omega t\,\hat{\mathbf y}\big)
+\begin{aligned}
+\mathbf B(t)&=B_0\hat{\mathbf z}\\
+&\quad+B_1\big(\cos\omega t\,\hat{\mathbf x}-\sin\omega t\,\hat{\mathbf y}\big)
+\end{aligned}
 $$
 
 **라비 진동수** $\Omega\equiv\lvert\gamma\rvert B_1$ 을 정의하면 해밀토니안은
 
 $$
-\hat H(t)=-\frac\hbar2\Big[\omega_0\sigma_z+\Omega\big(\cos\omega t\,\sigma_x-\sin\omega t\,\sigma_y\big)\Big]
+\begin{aligned}
+\hat H(t)=-\frac\hbar2\Big[&\omega_0\sigma_z\\
+&+\Omega\big(\cos\omega t\,\sigma_x-\sin\omega t\,\sigma_y\big)\Big]
+\end{aligned}
 $$
 
 이다. ($\gamma<0$ 인 전자는 세차가 반대 방향이므로 장도 반대 방향으로 돌려야 공명한다. 아래 결과는 $\omega$ 와 $\omega_0$ 를 모두 크기로 읽으면 그대로 쓰인다.)
@@ -550,7 +587,8 @@ $$
 $$
 \begin{aligned}
 i\hbar\dot{\tilde\chi}&=\big(\hat U^\dagger\hat H\hat U-i\hbar\,\hat U^\dagger\dot{\hat U}\big)\tilde\chi\\
-&=\Big[-\frac\hbar2(\omega_0\sigma_z+\Omega\sigma_x)+\frac{\hbar\omega}{2}\sigma_z\Big]\tilde\chi
+&=\Big[-\frac\hbar2(\omega_0\sigma_z+\Omega\sigma_x)\\
+&\qquad+\frac{\hbar\omega}{2}\sigma_z\Big]\tilde\chi
 \end{aligned}
 $$
 
@@ -569,13 +607,16 @@ $$
 $\tilde H/(\hbar W/2)$ 는 제곱이 단위 행렬이므로(②), 디딤돌 1의 지름길로 시간 전개가 닫힌 꼴이 된다.
 
 $$
-e^{-i\tilde Ht/\hbar}=\cos\frac{Wt}{2}\,\hat 1-i\sin\frac{Wt}{2}\,\frac{\Delta\sigma_z-\Omega\sigma_x}{W}
+\begin{aligned}
+e^{-i\tilde Ht/\hbar}&=\cos\frac{Wt}{2}\,\hat 1\\
+&\quad-i\sin\frac{Wt}{2}\,\frac{\Delta\sigma_z-\Omega\sigma_x}{W}
+\end{aligned}
 $$
 
 $t=0$ 에 $\lvert\uparrow\rangle$ 에서 출발하면 아래 성분은 $\tilde b(t)=i(\Omega/W)\sin(Wt/2)$ 이다. $\hat U$ 는 대각 행렬이라 위·아래의 확률을 바꾸지 않으므로, 실험실 틀에서 아래로 뒤집혀 있을 확률은
 
 $$
-\boxed{\,P(t)=\frac{\Omega^2}{\Omega^2+\Delta^2}\,\sin^2\!\Big(\frac{\sqrt{\Omega^2+\Delta^2}}{2}\,t\Big)\,}
+\boxed{\,P(t)=\frac{\Omega^2}{W^2}\,\sin^2\frac{Wt}{2},\quad W=\sqrt{\Omega^2+\Delta^2}\,}
 $$
 
 이다. 이것을 **라비 공식**(Rabi formula)이라 한다. 확률이 진동수 $W$ 로 0과 최댓값 사이를 오가는 것을 **라비 진동**이라 한다. 결과를 읽어 보자.
@@ -640,7 +681,10 @@ $3.0\ \mathrm{T}$ MRI에서 코일이 양성자에 세기 $B_1=5.0\ \mu\mathrm{T
 스핀 1/2 입자 둘(예: 수소 원자의 전자와 양성자, 헬륨의 두 전자)의 스핀 상태는 디딤돌 2의 곱 공간에 있다. 기저는 $\lvert\uparrow\uparrow\rangle$, $\lvert\uparrow\downarrow\rangle$, $\lvert\downarrow\uparrow\rangle$, $\lvert\downarrow\downarrow\rangle$ 넷이다(왼쪽이 입자 1). 전체 스핀은
 
 $$
-\hat{\mathbf S}=\hat{\mathbf S}_1+\hat{\mathbf S}_2\qquad(\text{정확히는 }\hat{\mathbf S}_1\otimes\hat 1+\hat 1\otimes\hat{\mathbf S}_2)
+\begin{aligned}
+\hat{\mathbf S}&=\hat{\mathbf S}_1+\hat{\mathbf S}_2\\
+&\equiv\hat{\mathbf S}_1\otimes\hat 1+\hat 1\otimes\hat{\mathbf S}_2
+\end{aligned}
 $$
 
 이다. 서로 다른 입자의 연산자는 교환하므로 $\hat{\mathbf S}$ 의 성분도 $[\hat S_x,\hat S_y]=i\hbar\hat S_z$ 를 따른다. 곧 $\hat{\mathbf S}$ 는 「각운동량」의 의미에서 진짜 각운동량이고, 공통 고유 상태 $\lvert s,m\rangle$ 을 가진다. 문제는 그 $s$ 가 무엇이고, $\lvert s,m\rangle$ 이 곱 기저로 어떻게 쓰이는가이다.
@@ -654,7 +698,7 @@ $\hat S_-=\hat S_{1-}+\hat S_{2-}$ 를 꼭대기에 작용시킨다. 왼쪽은 �
 $$
 \begin{aligned}
 \hat S_-\lvert1,1\rangle&=\sqrt2\,\hbar\,\lvert1,0\rangle\\
-(\hat S_{1-}+\hat S_{2-})\lvert\uparrow\uparrow\rangle&=\hbar\big(\lvert\downarrow\uparrow\rangle+\lvert\uparrow\downarrow\rangle\big)
+(\hat S_{1-}+\hat S_{2-})\lvert\uparrow\uparrow\rangle&=\hbar\lvert\downarrow\uparrow\rangle+\hbar\lvert\uparrow\downarrow\rangle
 \end{aligned}
 $$
 
@@ -662,10 +706,10 @@ $$
 
 $$
 \begin{aligned}
-\text{삼중항}\ (s=1):&\quad \lvert1,1\rangle=\lvert\uparrow\uparrow\rangle\\
-&\quad \lvert1,0\rangle=\tfrac{1}{\sqrt2}\big(\lvert\uparrow\downarrow\rangle+\lvert\downarrow\uparrow\rangle\big)\\
-&\quad \lvert1,-1\rangle=\lvert\downarrow\downarrow\rangle\\
-\text{단일항}\ (s=0):&\quad \lvert0,0\rangle=\tfrac{1}{\sqrt2}\big(\lvert\uparrow\downarrow\rangle-\lvert\downarrow\uparrow\rangle\big)
+\lvert1,1\rangle&=\lvert\uparrow\uparrow\rangle\\
+\lvert1,0\rangle&=\tfrac{1}{\sqrt2}\big(\lvert\uparrow\downarrow\rangle+\lvert\downarrow\uparrow\rangle\big)\\
+\lvert1,-1\rangle&=\lvert\downarrow\downarrow\rangle\\
+\lvert0,0\rangle&=\tfrac{1}{\sqrt2}\big(\lvert\uparrow\downarrow\rangle-\lvert\downarrow\uparrow\rangle\big)
 \end{aligned}
 $$
 
@@ -685,8 +729,10 @@ $$
 이고, 가운데 2×2 블록의 고유값 $1$ ($(1,1)$ 방향)과 $-3$ ($(1,-1)$ 방향)에서 바로 삼중항과 단일항이 나온다. 정리하면
 
 $$
-\hat{\mathbf S}_1\cdot\hat{\mathbf S}_2=\frac12\big(\hat S^2-\hat S_1^2-\hat S_2^2\big)=
-\begin{cases}+\tfrac14\hbar^2&(\text{삼중항})\\ -\tfrac34\hbar^2&(\text{단일항})\end{cases}
+\begin{aligned}
+\hat{\mathbf S}_1\cdot\hat{\mathbf S}_2&=\tfrac12\big(\hat S^2-\hat S_1^2-\hat S_2^2\big)\\
+&=\begin{cases}+\tfrac14\hbar^2&(\text{삼중항})\\ -\tfrac34\hbar^2&(\text{단일항})\end{cases}
+\end{aligned}
 $$
 
 이다. 두 스핀 사이의 상호작용이 $\hat{\mathbf S}_1\cdot\hat{\mathbf S}_2$ 에 비례하면(전자 스핀 사이의 교환 상호작용, 전자와 핵 스핀의 초미세 상호작용) 에너지 고유 상태는 곱 상태가 아니라 삼중항과 단일항이다. 수소 원자의 초미세 갈라짐과 21 cm 선이 이 구조이며, 그 크기는 「시간 무관 섭동 이론」에서 계산한다.
@@ -752,7 +798,10 @@ $$
 ⑦과 같은 순서로 만든다. ① 꼭대기 $\lvert j_1+j_2,\,j_1+j_2\rangle=\lvert j_1j_1\rangle\lvert j_2j_2\rangle$ 에서 출발해 $\hat J_-=\hat J_{1-}+\hat J_{2-}$ 로 사다리를 끝까지 내려간다. ② $m=j_1+j_2-1$ 공간(2차원)에서 ①의 상태에 직교하는 것이 $j=j_1+j_2-1$ 의 꼭대기이다. 다시 사다리를 내려간다. ③ 같은 일을 $j=\lvert j_1-j_2\rvert$ 까지 되풀이한다. 그 결과를
 
 $$
-\lvert j_1j_2;jm\rangle=\sum_{m_1,m_2}\langle j_1m_1j_2m_2\vert jm\rangle\,\lvert j_1m_1\rangle\lvert j_2m_2\rangle
+\begin{aligned}
+\lvert j_1j_2;jm\rangle=\sum_{m_1,m_2}&\langle j_1m_1j_2m_2\vert jm\rangle\\
+&\times\lvert j_1m_1\rangle\lvert j_2m_2\rangle
+\end{aligned}
 $$
 
 로 쓰고, 전개 계수 $\langle j_1m_1j_2m_2\vert jm\rangle$ 를 **클렙슈–고르단 계수**(Clebsch–Gordan coefficient)라 한다. 그 성질은 다음과 같다.
@@ -818,7 +867,10 @@ $j_2=\tfrac12$ 인 경우는 ①~③을 일반 $j_1$ 에 대해 할 수 있다(�
 수소 원자의 전자처럼 궤도 각운동량 $l$ 과 스핀 $\tfrac12$ 을 함께 가진 입자의 상태는 공간 파동 함수와 스피너의 곱 공간에 있다. 각 부분의 상태 수는 $(2l+1)\times2$ 이다. 전체 각운동량 $\hat{\mathbf J}=\hat{\mathbf L}+\hat{\mathbf S}$ 의 양자수는 ⑧의 규칙에서 $j=l\pm\tfrac12$ ($l=0$ 이면 $j=\tfrac12$ 하나)이고, 상태는 ⑧의 $j_2=\tfrac12$ 표에 $j_1=l$ 을 넣은 것이다. 위치 표현으로 쓰면 각 상태는 두 성분이 서로 다른 구면 조화 함수인 스피너 값 함수이다.
 
 $$
-\psi_{nljm_j}(\mathbf r)=R_{nl}(r)\begin{pmatrix}c_\uparrow\,Y_l^{m_j-1/2}(\theta,\phi)\\ c_\downarrow\,Y_l^{m_j+1/2}(\theta,\phi)\end{pmatrix}
+\begin{aligned}
+&\psi_{nljm_j}(\mathbf r)\\
+&=R_{nl}(r)\begin{pmatrix}c_\uparrow\,Y_l^{m_j-1/2}(\theta,\phi)\\ c_\downarrow\,Y_l^{m_j+1/2}(\theta,\phi)\end{pmatrix}
+\end{aligned}
 $$
 
 여기서 $c_\uparrow$, $c_\downarrow$ 는 ⑧의 표의 클렙슈–고르단 계수이다. 분광학에서는 $j$ 를 아래 첨자로 붙여 $s_{1/2}$, $p_{1/2}$, $p_{3/2}$, $d_{3/2}$, $d_{5/2}$ 로 쓰고, 주 양자수까지 붙여 $2p_{3/2}$ 처럼 쓴다. 상태 수를 세면 $p$ 는 $2+4=6=3\times2$, $d$ 는 $4+6=10=5\times2$ 로 맞는다. 물리화학 9의 항 기호 ${}^{2S+1}L_J$ 는 이것을 여러 전자의 $L$ 과 $S$ 로 넓힌 것이다(전자가 하나이면 ${}^2P_{3/2}$ 처럼 다중도 2가 붙는다).
@@ -829,7 +881,8 @@ $$
 
 $$
 \begin{aligned}
-[\hat{\mathbf L}\cdot\hat{\mathbf S},\hat L_z]&=[\hat L_x,\hat L_z]\hat S_x+[\hat L_y,\hat L_z]\hat S_y\\
+[\hat{\mathbf L}\cdot\hat{\mathbf S},\hat L_z]&=[\hat L_x,\hat L_z]\hat S_x\\
+&\quad+[\hat L_y,\hat L_z]\hat S_y\\
 &=i\hbar\big(\hat L_x\hat S_y-\hat L_y\hat S_x\big)\neq0
 \end{aligned}
 $$
@@ -837,8 +890,10 @@ $$
 같은 계산으로 $[\hat{\mathbf L}\cdot\hat{\mathbf S},\hat S_z]=-i\hbar(\hat L_x\hat S_y-\hat L_y\hat S_x)$ 이므로, 둘을 더한 $\hat J_z$ 는 교환한다. 회전 대칭인 양 $\hat{\mathbf L}\cdot\hat{\mathbf S}=\tfrac12(\hat J^2-\hat L^2-\hat S^2)$ 은 $\hat J^2$, $\hat J_z$, $\hat L^2$, $\hat S^2$ 와 모두 교환한다. 따라서 이때 에너지 고유 상태를 이름 짓는 데 쓸 수 있는 양자수, 곧 **좋은 양자수**(good quantum number)는 $n$, $l$, $j$, $m_j$ 이고 $m_l$, $m_s$ 는 더 이상 좋은 양자수가 아니다. 결합 기저에서 $\hat{\mathbf L}\cdot\hat{\mathbf S}$ 는 대각이다.
 
 $$
-\langle\hat{\mathbf L}\cdot\hat{\mathbf S}\rangle=\frac{\hbar^2}{2}\Big[j(j+1)-l(l+1)-\tfrac34\Big]=
-\begin{cases}\ \ \tfrac{l}{2}\hbar^2&(j=l+\tfrac12)\\ -\tfrac{l+1}{2}\hbar^2&(j=l-\tfrac12)\end{cases}
+\begin{aligned}
+\langle\hat{\mathbf L}\cdot\hat{\mathbf S}\rangle&=\frac{\hbar^2}{2}\Big[j(j+1)-l(l+1)-\tfrac34\Big]\\
+&=\begin{cases}\ \ \tfrac{l}{2}\hbar^2&(j=l+\tfrac12)\\ -\tfrac{l+1}{2}\hbar^2&(j=l-\tfrac12)\end{cases}
+\end{aligned}
 $$
 
 스핀–궤도 결합이 준위를 얼마나 갈라놓는지(앞에 붙는 계수의 크기와 그 기원)는 「시간 무관 섭동 이론」의 미세 구조에서 계산한다. 이 단원에서 할 일은 **어느 기저가 대각화하는지**를 아는 것까지이다. 같은 생각이 여러 전자에도 쓰인다. 가벼운 원자에서는 전자 사이 반발이 먼저 $L$ 과 $S$ 를 좋은 양자수로 만들고(물리화학 9의 러셀–손더스 결합), 무거운 원자에서는 각 전자의 스핀–궤도 결합이 먼저 각 전자의 $j$ 를 정한다($jj$ 결합).
