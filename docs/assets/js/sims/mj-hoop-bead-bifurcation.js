@@ -108,7 +108,7 @@ Sims.register('mj-hoop-bead-bifurcation', {
       // 오른쪽
       if (st.view === 'phase') {
         var wm = 3 * wc(), wt = [];
-        var ws = wm > 30 ? 10 : 5;
+        var ws = (wm > 30 || L.B.h < 220) ? 10 : 5;
         for (var q = -Math.floor(wm / ws) * ws; q <= wm; q += ws) wt.push(q);
         var B = frame(T, L.B, [-180, 180], [-wm, wm], [-180, -90, 0, 90, 180], wt, 'θ (°)', 'θ̇ (rad/s)', deg, function (v) { return String(v); });
         ctx.save(); ctx.beginPath(); ctx.rect(L.B.x, L.B.y, L.B.w, L.B.h); ctx.clip();

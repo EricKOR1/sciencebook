@@ -42,7 +42,7 @@ Sims.register('mj-exb-drift', {
     preset('예제 2 (전자)', { p: 0, E: 10000, B: 0.010, v0kms: 0 });
     preset('예제 2 (양성자)', { p: 1, E: 10000, B: 0.010, v0kms: 0 });
     preset('v₀ = v_d', { p: 1, E: 10000, B: 0.010, v0kms: 1000 });
-    preset('v₀ = 3v_d', { p: 1, E: 10000, B: 0.010, v0kms: 3000 });
+    preset('v₀ = 2.5v_d', { p: 1, E: 10000, B: 0.010, v0kms: 2500 });
 
     var rVd = api.readout('표류 속도 E/B ');
     var rW = api.readout('사이클로트론 진동수 |ω_c| ');
@@ -120,7 +120,7 @@ Sims.register('mj-exb-drift', {
       rT.set(tm(M.T));
       rR.set(len(M.r));
       var u = Math.hypot(M.ux, M.uy), vd = Math.abs(M.vd), k;
-      if (u < 1e-6 * Math.max(vd, 1)) k = '직선(속도 선택기)';
+      if (u < 1e-6 * Math.max(vd, 1)) k = vd < 1e-9 ? '정지(힘이 0)' : '직선(속도 선택기)';
       else if (vd < 1e-9) k = '원(표류 없음)';
       else if (Math.abs(u - vd) / vd < 0.005) k = '뾰족점이 있는 사이클로이드';
       else if (u < vd) k = '물결 모양 트로코이드';

@@ -164,3 +164,230 @@ $\delta(k-k')$ 와 $\delta(p-p')$ ($p=\hbar k$) 의 관계를 쓰시오.
 
 ## STEP 3. 📘 핵심 개념
 
+### ① 힐베르트 공간과 디랙 표기 — 켓, 브라, 안쪽 곱
+
+#### 상태는 벡터이다
+
+양자역학 1에서 슈뢰딩거 방정식이 **선형**이라는 것을 보았다. 두 해 $\Psi_1$, $\Psi_2$ 의 아무 선형 결합 $c_1\Psi_1+c_2\Psi_2$ 도 해이다. 더하고 복소수배 할 수 있는 대상의 모임이 곧 **벡터 공간**(수학 도구 5 '벡터 공간과 기저')이다. 디랙은 물리적 상태를 이 공간의 벡터로 보고, 그 벡터를 **켓**(ket) $\lvert\psi\rangle$ 으로 썼다. 켓은 특정한 좌표(위치, 운동량, 에너지 준위)를 고르기 **전의** 상태 자체이다. 화살표가 좌표축을 정하기 전에도 존재하는 것과 같다.
+
+켓마다 짝이 되는 **브라**(bra) $\langle\psi\rvert$ 가 있다. 유한 차원에서 켓이 열벡터라면 브라는 그 켤레 전치인 행벡터이다. 브라와 켓을 맞붙이면 **안쪽 곱**(inner product) $\langle\phi\vert\psi\rangle$ 이 된다('괄호' bracket을 반으로 쪼개 bra와 ket이라 부른다). 안쪽 곱은 디딤돌 1의 성질을 그대로 가진다.
+
+| 성질 | 식 | 뜻 |
+|---|---|---|
+| 켤레 대칭 | $\langle\phi\vert\psi\rangle=\langle\psi\vert\phi\rangle^*$ | 순서를 바꾸면 켤레 |
+| 오른쪽 선형 | $\langle\phi\vert(a\psi_1+b\psi_2)\rangle=a\langle\phi\vert\psi_1\rangle+b\langle\phi\vert\psi_2\rangle$ | 켓 자리는 선형 |
+| 왼쪽 켤레 선형 | $\lvert\phi\rangle\to c\lvert\phi\rangle$ 이면 $\langle\phi\rvert\to c^*\langle\phi\rvert$ | 브라 자리는 켤레 선형 |
+| 양의 정부호 | $\langle\psi\vert\psi\rangle\ge0$, 0은 $\lvert\psi\rangle=0$ 일 때만 | 길이 $\lVert\psi\rVert=\sqrt{\langle\psi\vert\psi\rangle}$ |
+| 슈바르츠 부등식 | $\lvert\langle\phi\vert\psi\rangle\rvert^2\le\langle\phi\vert\phi\rangle\langle\psi\vert\psi\rangle$ | 등호는 평행할 때만 |
+
+안쪽 곱이 정의되고, 길이가 유한한 벡터의 무한 수열이 수렴하면 그 극한도 공간 안에 있는(완비성) 벡터 공간을 **힐베르트 공간**(Hilbert space)이라 한다. 1차원 입자의 상태 공간은 제곱 적분 가능한 함수의 공간이고, 안쪽 곱은 양자역학 1·2에서 써 온 적분이다.
+
+$$
+\langle\phi\vert\psi\rangle=\int_{-\infty}^{\infty}\phi^*(x)\,\psi(x)\,dx
+$$
+
+물리적 상태는 정규화된 켓 $\langle\psi\vert\psi\rangle=1$ 로 나타낸다. 또 $\lvert\psi\rangle$ 와 $e^{i\alpha}\lvert\psi\rangle$ 는 어떤 측정에서도 같은 확률을 주므로(④) **같은 상태**이다. 전체 위상은 의미가 없고, 중첩 안의 **상대** 위상만 의미가 있다.
+
+#### 정규 직교 기저와 성분
+
+서로 직교하고 길이가 1인 켓들 $\{\lvert n\rangle\}$, 곧 $\langle m\vert n\rangle=\delta_{mn}$ 이 공간을 다 채우면(아무 켓이나 이들의 결합으로 쓸 수 있으면) **정규 직교 기저**라 한다. 그러면
+
+$$
+\lvert\psi\rangle=\sum_nc_n\lvert n\rangle,
+\qquad
+c_n=\langle n\vert\psi\rangle
+$$
+
+이다. 둘째 식은 첫 식에 $\langle m\rvert$ 를 곱하고 직교성을 쓰면 나온다. 무한 우물이라면 $\lvert n\rangle$ 은 고유 함수 $\psi_n(x)$ 가 나타내는 켓이고, $c_n=\langle n\vert\psi\rangle=\int\psi_n^*\psi\,dx$ 는 「1차원 퍼텐셜 문제」에서 처음 상태를 전개할 때 계산한 바로 그 계수이다. 두 켓의 안쪽 곱과 길이는 성분으로 쓰면 수학 도구 5의 공식이 된다.
+
+$$
+\langle\phi\vert\psi\rangle=\sum_nb_n^*c_n,
+\qquad
+\langle\psi\vert\psi\rangle=\sum_n\lvert c_n\rvert^2=1
+$$
+
+($b_n=\langle n\vert\phi\rangle$.) 파동 함수의 적분과 성분의 합은 같은 안쪽 곱을 서로 다른 기저에서 계산한 것이다. 이것을 수학적으로 보증하는 것이 ②의 완전성 관계이다.
+
+<!-- 그림 요청: 디랙 표기의 기하. 2차원 실수 평면에 길이 1인 화살표 |ψ⟩(x축에서 35°)를 그린다. 두 정규 직교 기저를 겹쳐 그린다: 검은 축 {|1⟩, |2⟩}(가로·세로)와 파란 축 {|1′⟩, |2′⟩}(가로축에서 30° 돌린 것). |ψ⟩에서 각 축으로 내린 수선의 발을 점선으로 표시하고, 성분 ⟨1|ψ⟩ = cos35° = 0.819, ⟨2|ψ⟩ = sin35° = 0.574, ⟨1′|ψ⟩ = cos5° = 0.996, ⟨2′|ψ⟩ = sin5° = 0.087을 적는다. 오른쪽 아래에 "같은 켓, 다른 성분"이라고 적는다. -->
+
+#### 예제 1 — 무한 우물 상태의 성분과 안쪽 곱
+
+무한 우물의 두 상태 $\lvert\alpha\rangle=\tfrac{1}{\sqrt5}(\lvert1\rangle+2i\lvert2\rangle)$, $\lvert\beta\rangle=\tfrac{1}{\sqrt2}(\lvert1\rangle-\lvert3\rangle)$ 에서 (1) 두 켓이 정규화되었음을 확인하고, (2) $\langle\alpha\vert\beta\rangle$ 와 $\langle\beta\vert\alpha\rangle$ 를, (3) $\lvert\gamma\rangle=\tfrac{1}{\sqrt2}(\lvert1\rangle+i\lvert2\rangle)$ 에 대해 $\lvert\langle\gamma\vert\alpha\rangle\rvert^2$ 을 구하시오. (4) $\lvert\alpha\rangle$ 의 파동 함수 $\langle x\vert\alpha\rangle$ 를 쓰시오.
+
+**풀이**
+(1) $\langle\alpha\vert\alpha\rangle=\tfrac15(1+\lvert2i\rvert^2)=1$, $\langle\beta\vert\beta\rangle=\tfrac12(1+1)=1$.
+(2) 브라는 성분에 켤레를 취한다: $\langle\alpha\rvert=\tfrac{1}{\sqrt5}(\langle1\rvert-2i\langle2\rvert)$. 공통 성분은 $\lvert1\rangle$ 뿐이므로 $\langle\alpha\vert\beta\rangle=\tfrac{1}{\sqrt{10}}=0.316$, $\langle\beta\vert\alpha\rangle=0.316$ (실수라 켤레가 같다).
+(3) $\langle\gamma\vert\alpha\rangle=\tfrac{1}{\sqrt{10}}\big[1+(-i)(2i)\big]=\tfrac{3}{\sqrt{10}}$, $\lvert\cdot\rvert^2=0.9$.
+(4) ⑤에서 정식화하지만, $\langle x\vert n\rangle=\psi_n(x)$ 이므로 $\langle x\vert\alpha\rangle=\sqrt{\tfrac{2}{5a}}\left[\sin\tfrac{\pi x}{a}+2i\sin\tfrac{2\pi x}{a}\right]$.
+
+**의미** (3)에서 $\lvert\gamma\rangle$ 를 $\tfrac{1}{\sqrt2}(\lvert1\rangle-i\lvert2\rangle)$ 로 바꾸면 $\langle\gamma\vert\alpha\rangle=\tfrac{1}{\sqrt{10}}(1-2)$, 겹침 확률이 0.1로 떨어진다. 두 켓의 에너지 확률 분포는 똑같지만(성분의 크기가 같다) 상대 위상이 다르면 다른 상태이고, 다른 측정에서 구별된다.
+
+#### ✔ 바로 확인
+
+1. (O/X) $\lvert\psi\rangle$ 와 $-\lvert\psi\rangle$ 는 물리적으로 다른 상태이다.
+2. $\lvert\psi\rangle=3\lvert1\rangle+4i\lvert2\rangle$ 를 정규화하시오.
+3. 빈칸: $\langle\phi\vert\psi\rangle^*=(\quad)$.
+
+<details>
+<summary>정답</summary>
+
+1. X — 전체 위상 $e^{i\pi}$ 만 다르므로 모든 측정 확률이 같다.
+2. $\tfrac15(3\lvert1\rangle+4i\lvert2\rangle)$ — 길이 제곱이 $9+16=25$.
+3. $\langle\psi\vert\phi\rangle$
+
+</details>
+
+### ② 연산자와 행렬 표현 — 완전성 관계를 끼워 넣는 기술
+
+#### 선형 연산자와 행렬 원소
+
+선형 연산자 $\hat A$ 는 켓을 켓으로 보낸다: $\hat A\lvert\psi\rangle=\lvert\psi'\rangle$. 기저 $\{\lvert n\rangle\}$ 에서 $\hat A$ 는 **행렬 원소**
+
+$$
+A_{mn}=\langle m\vert\hat A\vert n\rangle
+$$
+
+로 완전히 정해진다. $\lvert\psi'\rangle$ 의 성분은 $c'_m=\sum_nA_{mn}c_n$ 으로, 행렬 곱 그대로이다. 하이젠베르크가 1925년에 처음 세운 '행렬 역학'은 이 행렬로만 쓴 양자역학이었다.
+
+**에르미트 수반**(Hermitian adjoint) $\hat A^\dagger$ 은 모든 켓에 대해 $\langle\phi\vert\hat A^\dagger\vert\psi\rangle=\langle\psi\vert\hat A\vert\phi\rangle^*$ 를 만족하는 연산자로, 행렬로는 켤레 전치이다. 켓 $\hat A\lvert\psi\rangle$ 의 브라는 $\langle\psi\rvert\hat A^\dagger$ 이고, $(\hat A\hat B)^\dagger=\hat B^\dagger\hat A^\dagger$ 이다.
+
+#### 바깥 곱, 투영 연산자, 완전성 관계
+
+켓 뒤에 브라를 붙인 $\lvert a\rangle\langle b\rvert$ 를 **바깥 곱**(outer product)이라 한다. 이것은 숫자가 아니라 연산자이다: $(\lvert a\rangle\langle b\rvert)\lvert\psi\rangle=\lvert a\rangle\,\langle b\vert\psi\rangle$. 특히 정규화된 켓으로 만든 $\hat P_n=\lvert n\rangle\langle n\rvert$ 은 $\lvert n\rangle$ 방향으로의 **투영 연산자**이다. $\hat P_n^2=\hat P_n$ (두 번 투영해도 같다), $\hat P_n^\dagger=\hat P_n$ 이다.
+
+전개식 $\lvert\psi\rangle=\sum_n\lvert n\rangle\langle n\vert\psi\rangle$ 은 모든 $\lvert\psi\rangle$ 에 대해 성립하므로 연산자 등식으로 쓸 수 있다.
+
+> [!IMPORTANT]
+> **완전성 관계**(closure relation)
+> $$
+> \sum_n\lvert n\rangle\langle n\rvert=\hat 1
+> $$
+> 기저의 투영 연산자를 모두 더하면 단위 연산자이다. 어떤 식 한가운데에든 $\hat 1$ 을 끼워 넣을 수 있으므로, 이 한 줄이 디랙 표기 계산의 거의 모든 기술이다.
+
+예를 들어 $\langle\phi\vert\psi\rangle=\langle\phi\vert\hat 1\vert\psi\rangle=\sum_n\langle\phi\vert n\rangle\langle n\vert\psi\rangle=\sum_nb_n^*c_n$ 이고, $\langle m\vert\hat A\hat B\vert n\rangle=\sum_kA_{mk}B_{kn}$ 은 행렬 곱이다. 연산자 자신도 $\hat A=\hat 1\hat A\hat 1=\sum_{m,n}A_{mn}\lvert m\rangle\langle n\rvert$ 로 펼쳐진다.
+
+#### 기저 바꾸기
+
+다른 정규 직교 기저 $\{\lvert n'\rangle\}$ 이 있으면 새 성분은 $c'_m=\langle m'\vert\psi\rangle=\sum_n\langle m'\vert n\rangle c_n$ 이다. 변환 행렬 $S_{mn}=\langle m'\vert n\rangle$ 은 **유니터리**이다: $(SS^\dagger)_{mk}=\sum_n\langle m'\vert n\rangle\langle n\vert k'\rangle=\langle m'\vert k'\rangle=\delta_{mk}$ (가운데에 완전성 관계). 연산자의 행렬은 $A'=SAS^\dagger$ 로 바뀐다. 수학 도구 5 '직교·유니터리 변환'의 닮음 변환이며, 고유값·대각합·행렬식은 기저와 무관하다.
+
+#### 예제 2 — 무한 우물 기저에서 본 $\hat x$ 와 $\hat p$ 의 행렬
+
+무한 우물($0<x<a$) 고유 함수 기저에서 $x_{mn}=\langle m\vert\hat x\vert n\rangle$, $p_{mn}=\langle m\vert\hat p\vert n\rangle$ 은 다음과 같다(적분 $\int_0^a\psi_m x\psi_n dx$ 와 $\int_0^a\psi_m(-i\hbar\psi_n')dx$ 로 계산).
+
+$$
+\begin{aligned}
+x_{nn}&=\frac a2,\qquad
+x_{mn}=-\frac{8a\,mn}{\pi^2(m^2-n^2)^2}\ \ (m+n\ \text{홀수})\\
+p_{mn}&=\frac{4i\hbar\,mn}{a\,(n^2-m^2)}\ \ (m+n\ \text{홀수})
+\end{aligned}
+$$
+
+$m+n$ 이 짝수인 비대각 원소는 0이다. (1) 1, 2번 상태만 남긴 2×2 행렬 $X$, $P$ 를 쓰고 에르미트임을 확인하시오. (2) $XP-PX$ 를 계산해 $i\hbar\,\hat 1$ 과 비교하시오.
+
+**풀이**
+(1) $x_{12}=-\tfrac{16a}{9\pi^2}=-0.180a$, $p_{12}=\tfrac{4i\hbar\cdot2}{3a}=\tfrac{8i\hbar}{3a}$, $p_{21}=-\tfrac{8i\hbar}{3a}$.
+
+$$
+X=a\begin{pmatrix}0.5&-0.180\\-0.180&0.5\end{pmatrix},
+\qquad
+P=\frac{\hbar}{a}\begin{pmatrix}0&2.667i\\-2.667i&0\end{pmatrix}
+$$
+
+$X$ 는 실수 대칭, $P$ 는 순허수 반대칭이므로 둘 다 켤레 전치가 자기 자신이다.
+(2) 곱을 계산하면 $XP-PX=i\hbar\begin{pmatrix}0.961&0\\0&-0.961\end{pmatrix}$ 이다. 첫 대각 원소는 $i\hbar$ 에 가깝지만 둘째는 부호가 반대이다.
+
+**의미** 유한 행렬로는 $[\hat x,\hat p]=i\hbar\,\hat 1$ 을 결코 만들 수 없다. 교환자의 대각합은 언제나 0인데($\mathrm{tr}\,XP=\mathrm{tr}\,PX$), $i\hbar\,\hat 1$ 의 대각합은 $i\hbar N\ne0$ 이기 때문이다. 위치와 운동량의 상태 공간은 반드시 **무한 차원**이어야 한다. 기저를 많이 남길수록 왼쪽 위 원소들은 $i\hbar$ 에 다가가고, 잘라 낸 가장자리에서 오차가 몰린다(탐구 활동 A).
+
+#### 예제 3 — 편광의 세 가지 기저
+
+광자의 편광 상태 공간은 2차원이다. 수평·수직 편광 $\lvert H\rangle$, $\lvert V\rangle$ 을 기저로 삼고, 대각선 편광 $\lvert D\rangle=\tfrac{1}{\sqrt2}(\lvert H\rangle+\lvert V\rangle)$, $\lvert A\rangle=\tfrac{1}{\sqrt2}(\lvert H\rangle-\lvert V\rangle)$ 과 원편광 $\lvert R\rangle=\tfrac{1}{\sqrt2}(\lvert H\rangle+i\lvert V\rangle)$, $\lvert L\rangle=\tfrac{1}{\sqrt2}(\lvert H\rangle-i\lvert V\rangle)$ 을 쓴다(어느 쪽을 '오른' 원편광이라 부를지는 분야마다 약속이 다르다). (1) $\{\lvert D\rangle,\lvert A\rangle\}$ 이 정규 직교임을 보이고 $HV$ 기저에서 $DA$ 기저로 가는 변환 행렬 $S$ 를 쓰시오. (2) $\lvert R\rangle$ 의 $DA$ 성분을 구하시오.
+
+**풀이**
+(1) $\langle D\vert A\rangle=\tfrac12(1-1)=0$, $\langle D\vert D\rangle=1$. $S_{mn}=\langle m'\vert n\rangle$ 이므로 $S=\tfrac{1}{\sqrt2}\begin{pmatrix}1&1\\1&-1\end{pmatrix}$ (행: $D$, $A$ / 열: $H$, $V$). $S^\dagger S=1$ 이다.
+(2) $\lvert R\rangle$ 의 $HV$ 성분은 $\tfrac{1}{\sqrt2}(1,i)$ 이다. $S$ 를 곱하면 $\tfrac12(1+i,\ 1-i)$. 두 성분의 크기 제곱은 모두 $\tfrac12$ 이다.
+
+**의미** 원편광은 $HV$ 로 재든 $DA$ 로 재든 반반이다. 세 기저는 서로 "가장 멀리 떨어진"(한 기저의 상태가 다른 기저에서 늘 반반으로 갈리는) 짝을 이루며, STEP 6의 양자 키 분배가 바로 이 성질을 쓴다.
+
+<!-- 그림 요청: 편광의 세 기저. 세 칸으로 나누어, 왼쪽 칸에 전기장 진동 방향 화살표로 |H⟩(가로)와 |V⟩(세로), 가운데 칸에 |D⟩(+45°)와 |A⟩(−45°), 오른쪽 칸에 |R⟩과 |L⟩을 서로 반대 방향으로 도는 원과 회전 화살표로 그린다. 각 칸 아래에 성분을 적는다: |D⟩ = (1, 1)/√2, |A⟩ = (1, −1)/√2, |R⟩ = (1, i)/√2, |L⟩ = (1, −i)/√2 (HV 기저). -->
+
+#### ✔ 바로 확인
+
+1. $\lvert a\rangle\langle b\rvert$ 는 숫자인가, 연산자인가?
+2. 빈칸: 투영 연산자 $\hat P$ 는 $\hat P^2=(\quad)$ 를 만족한다.
+3. (O/X) 유한 차원 행렬로도 $[\hat x,\hat p]=i\hbar\,\hat 1$ 을 만족하게 할 수 있다.
+
+<details>
+<summary>정답</summary>
+
+1. 연산자 — 켓에 작용하면 $\lvert a\rangle$ 방향의 켓을 돌려준다. 숫자는 $\langle b\vert a\rangle$.
+2. $\hat P$
+3. X — 교환자의 대각합은 0이지만 $i\hbar\,\hat 1$ 의 대각합은 0이 아니다.
+
+</details>
+
+### ③ 관측량과 에르미트 연산자 — 실수 고유값, 직교성, 완전성
+
+#### 에르미트 연산자의 두 정리
+
+$\hat A^\dagger=\hat A$ 인 연산자를 **에르미트 연산자**라 한다. 물리화학 7 '에르미트 연산자'에서 적분으로 증명한 두 정리를 디랙 표기로 쓰면 한 줄씩이다. $\hat A\lvert a\rangle=a\lvert a\rangle$ 이라 하자.
+
+- **고유값은 실수**: $a\langle a\vert a\rangle=\langle a\vert\hat A\vert a\rangle=\langle a\vert\hat A^\dagger\vert a\rangle^*=\langle a\vert\hat A\vert a\rangle^*=a^*\langle a\vert a\rangle$.
+- **다른 고유값의 고유 켓은 직교**: $\langle a'\vert\hat A\vert a\rangle$ 를 오른쪽으로 작용시키면 $a\langle a'\vert a\rangle$, 왼쪽으로($\langle a'\rvert\hat A=a'\langle a'\rvert$, $a'$ 실수) 작용시키면 $a'\langle a'\vert a\rangle$. 따라서 $(a-a')\langle a'\vert a\rangle=0$.
+
+같은 고유값에 고유 켓이 여럿이면(**축퇴**) 그 고유 공간 안에서 그람–슈미트로 직교하게 고른다. 이렇게 에르미트 연산자의 고유 켓은 정규 직교 집합 $\langle a_m\vert a_n\rangle=\delta_{mn}$ 을 이룬다.
+
+#### 완전성 — 관측량의 조건
+
+유한 차원에서는 수학 도구 5의 스펙트럼 정리가 고유 켓이 기저를 이룸(**완전성**)을 보증한다. 무한 차원에서는 그렇지 않을 수 있다. 그래서 양자역학은 "고유 켓들이 완전한 기저를 이루는 에르미트 연산자"를 **관측량**(observable)이라 부르고, 측정할 수 있는 물리량은 모두 관측량이라고 **가정**한다. 해밀토니안·위치·운동량은 이 조건을 만족하며, 위치·운동량처럼 고유값이 연속인 경우는 ⑤에서 다룬다. 무한 우물의 고유 함수가 완비임을 「1차원 퍼텐셜 문제」에서 푸리에 사인 급수로 확인한 것이 그 구체적인 예이다.
+
+#### 스펙트럼 분해와 연산자의 함수
+
+고유 켓이 완전하면 완전성 관계 $\sum_n\lvert a_n\rangle\langle a_n\rvert=\hat 1$ 을 $\hat A$ 의 오른쪽에 붙여
+
+$$
+\hat A=\sum_na_n\,\lvert a_n\rangle\langle a_n\rvert=\sum_na_n\hat P_n
+$$
+
+을 얻는다(**스펙트럼 분해**). 관측량은 "서로 수직인 방향들로 투영해서 각 방향에 실수(측정값)를 곱하는 일"을 한다. 축퇴된 고유값 $a$ 에는 그 고유 공간 전체로의 투영 $\hat P_a=\sum_{a_n=a}\lvert a_n\rangle\langle a_n\rvert$ 이 붙는다. 이 꼴에서 연산자의 함수가 자연스럽게 정의된다.
+
+$$
+f(\hat A)=\sum_nf(a_n)\,\lvert a_n\rangle\langle a_n\rvert
+$$
+
+$\hat A^2$, $\hat A^{-1}$, $e^{-i\hat Ht/\hbar}$ (⑨) 가 모두 이렇게 계산된다. 거듭제곱 급수로 정의한 것과 같은 결과이다.
+
+| 연산자의 종류 | 정의 | 고유값 | 예 |
+|---|---|---|---|
+| 에르미트 | $\hat A^\dagger=\hat A$ | 실수 | $\hat H$, $\hat x$, $\hat p$ |
+| 반에르미트 | $\hat A^\dagger=-\hat A$ | 순허수 | $d/dx$, $[\hat A,\hat B]$ ($\hat A$, $\hat B$ 에르미트) |
+| 유니터리 | $\hat U^\dagger\hat U=\hat 1$ | 크기 1인 복소수 $e^{i\theta}$ | 시간 전개 $\hat U(t)$, 병진 $\hat T(a)$ |
+| 투영 | $\hat P^2=\hat P=\hat P^\dagger$ | 0 또는 1 | $\lvert n\rangle\langle n\rvert$ |
+
+#### 예제 4 — 2×2 관측량의 스펙트럼 분해
+
+어떤 2준위계의 기저 $\{\lvert1\rangle,\lvert2\rangle\}$ 에서 관측량이 $A=\begin{pmatrix}2&1-i\\1+i&3\end{pmatrix}$ (단위는 생략)으로 주어졌다. (1) 고유값과 정규화된 고유 켓을 구하시오. (2) 투영 연산자로 스펙트럼 분해를 쓰고 $\hat P_1+\hat P_2=\hat 1$ 을 확인하시오. (3) $\sqrt{\hat A}$ 를 행렬로 구하고 제곱해 확인하시오.
+
+**풀이**
+(1) $\mathrm{tr}A=5$, $\det A=6-\lvert1-i\rvert^2=4$ 이므로 $\lambda^2-5\lambda+4=0$, $\lambda=1,\ 4$.
+$\lambda=4$: $-2u+(1-i)v=0$ 에서 $v=(1+i)u$, $\lvert a_4\rangle=\tfrac{1}{\sqrt3}(1,\ 1+i)$.
+$\lambda=1$: $u+(1-i)v=0$ 에서 $\lvert a_1\rangle=\tfrac{1}{\sqrt6}(2,\ -1-i)$. 안쪽 곱 $\tfrac{1}{\sqrt{18}}[2+(-1+i)(1+i)]=\tfrac{1}{\sqrt{18}}(2-2)=0$ 으로 직교한다.
+(2) $\hat P_4=\tfrac13\begin{pmatrix}1&1-i\\1+i&2\end{pmatrix}$, $\hat P_1=\tfrac13\begin{pmatrix}2&-1+i\\-1-i&1\end{pmatrix}$. 더하면 단위 행렬이고, $1\cdot\hat P_1+4\hat P_4=A$ 이다.
+(3) $\sqrt{\hat A}=1\cdot\hat P_1+2\hat P_4=\tfrac13\begin{pmatrix}4&1-i\\1+i&5\end{pmatrix}$. 제곱하면 $\tfrac19\begin{pmatrix}16+2&9(1-i)\\9(1+i)&2+25\end{pmatrix}=A$.
+
+**의미** 고유값이 모두 양수라서 $\sqrt{\hat A}$ 도 에르미트이다. 고유 기저에서는 함수를 대각 원소에 적용하기만 하면 되고, 원래 기저로 돌아올 때 투영 연산자가 그 일을 대신한다. ⑨에서 같은 방법으로 $e^{-i\hat Ht/\hbar}$ 를 만든다.
+
+#### ✔ 바로 확인
+
+1. (O/X) 두 에르미트 연산자의 곱 $\hat A\hat B$ 는 언제나 에르미트이다.
+2. 고유값이 0, 1뿐인 에르미트 연산자는 무엇인가?
+3. $\hat A=\sum_na_n\lvert a_n\rangle\langle a_n\rvert$ 일 때 $\hat A^{-1}$ 이 존재할 조건은?
+
+<details>
+<summary>정답</summary>
+
+1. X — $(\hat A\hat B)^\dagger=\hat B\hat A$ 이므로 두 연산자가 교환할 때만 에르미트이다.
+2. 투영 연산자 — $\hat P^2=\hat P$ 이면 고유값 $\lambda^2=\lambda$.
+3. 0인 고유값이 없을 것 — $\hat A^{-1}=\sum a_n^{-1}\lvert a_n\rangle\langle a_n\rvert$.
+
+</details>
+

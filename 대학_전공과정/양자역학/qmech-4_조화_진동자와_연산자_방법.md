@@ -184,3 +184,344 @@ $\lambda=0.50$ 일 때 $P(0)$, $P(1)$, $P(n\ge2)$ 를 구하시오.
 **의미** 평균이 1보다 작아도 2 이상이 9 % 나 된다. '평균 반 개'인 빛 펄스로 광자 하나만 보내려 하면 이런 일이 생긴다(STEP 6).
 
 ---
+
+## STEP 3. 📘 핵심 개념
+
+### ① 해밀토니안의 인수분해 — 사다리 연산자 만들기
+
+#### 무차원으로 쓴 해밀토니안
+
+진동자의 해밀토니안은 $\hat H=\dfrac{\hat p^2}{2m}+\dfrac12m\omega^2\hat x^2$ 이다. 디딤돌 3의 눈금으로 $\hat\xi=\hat x/x_0$, $\hat\pi=x_0\hat p/\hbar$ 라 두면 $\hat p^2/2m=(\hbar^2/2mx_0^2)\hat\pi^2=\tfrac12\hbar\omega\,\hat\pi^2$, $\tfrac12m\omega^2\hat x^2=\tfrac12\hbar\omega\,\hat\xi^2$ 이므로
+
+$$
+\hat H=\frac{\hbar\omega}{2}\left(\hat\xi^2+\hat\pi^2\right),\qquad [\hat\xi,\hat\pi]=\frac{x_0}{x_0\hbar}[\hat x,\hat p]=i
+$$
+
+이다. 이제 $m$, $\omega$, $\hbar$ 는 앞의 $\hbar\omega$ 하나에만 남았다.
+
+#### 수라면 $u^2+v^2=(u-iv)(u+iv)$
+
+두 제곱의 합은 복소수로 인수분해된다. 연산자에서도 같은 일을 해 보면 디딤 예제 2처럼 교환자가 한 항 남는다.
+
+$$
+(\hat\xi-i\hat\pi)(\hat\xi+i\hat\pi)=\hat\xi^2+\hat\pi^2+i[\hat\xi,\hat\pi]=\hat\xi^2+\hat\pi^2-1
+$$
+
+그래서 다음 두 연산자를 정의한다.
+
+> [!IMPORTANT]
+> **사다리 연산자(ladder operator)**
+> $$
+> \hat{a}=\frac{1}{\sqrt2}\left(\frac{\hat x}{x_0}+\frac{ix_0}{\hbar}\hat p\right),\qquad
+> \hat{a}^\dagger=\frac{1}{\sqrt2}\left(\frac{\hat x}{x_0}-\frac{ix_0}{\hbar}\hat p\right)
+> $$
+> $$
+> [\hat{a},\hat{a}^\dagger]=1,\qquad \hat H=\hbar\omega\left(\hat{a}^\dagger\hat{a}+\tfrac12\right)
+> $$
+
+$\hat x$, $\hat p$ 가 에르미트이므로 $\hat{a}^\dagger$ 는 정말로 $\hat{a}$ 의 에르미트 수반이다. 그러나 $\hat{a}$ 자신은 에르미트가 아니어서 관측량이 아니다. 교환자는
+
+$$
+\begin{aligned}
+[\hat{a},\hat{a}^\dagger]&=\tfrac12[\hat\xi+i\hat\pi,\;\hat\xi-i\hat\pi]\\
+&=\tfrac12\big(-i[\hat\xi,\hat\pi]+i[\hat\pi,\hat\xi]\big)=\tfrac12(1+1)=1
+\end{aligned}
+$$
+
+이고, 위의 인수분해에서 $\hat{a}^\dagger\hat{a}=\tfrac12(\hat\xi^2+\hat\pi^2-1)$ 이므로 $\hat H=\hbar\omega(\hat{a}^\dagger\hat{a}+\tfrac12)$ 가 된다. 끝의 $\tfrac12$ 이 교환자 $i[\hat\xi,\hat\pi]=-1$ 에서 온 것임을 기억해 두자. **영점 에너지는 $\hat x$ 와 $\hat p$ 가 교환하지 않는다는 사실의 직접적인 흔적이다.**
+
+거꾸로 풀면 위치와 운동량은
+
+$$
+\hat x=\frac{x_0}{\sqrt2}\left(\hat{a}+\hat{a}^\dagger\right),\qquad
+\hat p=\frac{\hbar}{i\sqrt2\,x_0}\left(\hat{a}-\hat{a}^\dagger\right)
+$$
+
+이다. 위치 표현에서는 $\hat p=-i\hbar\,d/dx$ 이므로
+
+$$
+\hat{a}=\frac{1}{\sqrt2}\left(\xi+\frac{d}{d\xi}\right),\qquad \hat{a}^\dagger=\frac{1}{\sqrt2}\left(\xi-\frac{d}{d\xi}\right)
+$$
+
+| 고전 진동자 | 양자 진동자 |
+|---|---|
+| 복소 변수 $z=(\xi+i\pi)/\sqrt2$, $H=\hbar\omega\lvert z\rvert^2$ | $\hat{a}=(\hat\xi+i\hat\pi)/\sqrt2$, $\hat H=\hbar\omega(\hat{a}^\dagger\hat{a}+\tfrac12)$ |
+| $z$ 와 $z^*$ 는 교환한다 | $[\hat{a},\hat{a}^\dagger]=1$ |
+| 바닥 에너지 0 ($z=0$) | 바닥 에너지 $\tfrac12\hbar\omega$ |
+
+<!-- 그림 요청: 조화 진동자의 사다리. 가로축 ξ(−4~4), 세로축 E/ħω(0~5). 포물선 V = ξ²/2 와 준위 E = 0.5, 1.5, 2.5, 3.5, 4.5 의 가로선(포물선 안쪽 구간만). 오른쪽에 위로 향하는 화살표 "â†: +ħω, ×√(n+1)" 과 아래로 향하는 화살표 "â: −ħω, ×√n" 을 이웃 준위 사이에 그리고, 맨 아래 준위 밑에 "â|0⟩ = 0" 이라 적고 ×표로 더 내려갈 수 없음을 표시한다. -->
+
+#### 예제 1 — 이온 덫과 양자점의 눈금
+
+(1) 질량 40 u 인 $\mathrm{^{40}Ca^+}$ 이온이 진동수 $\omega/2\pi=1.00\ \mathrm{MHz}$ 인 덫에 잡혀 있다. $x_0$, $\hbar\omega$ (J 과 neV), $\hbar\omega/k_\mathrm{B}$ 를 구하시오. (2) GaAs 양자점 속 전자(유효 질량 $0.067m_e$)가 $\hbar\omega=3.0\ \mathrm{meV}$ 인 진동자 퍼텐셜에 갇혀 있다. $x_0$ 와 $\hbar\omega/k_\mathrm{B}$ 를 구하시오.
+
+**풀이**
+(1) $m=40\times1.661\times10^{-27}=6.644\times10^{-26}\ \mathrm{kg}$, $\omega=6.283\times10^6\ \mathrm{s^{-1}}$.
+$x_0=\sqrt{\dfrac{1.055\times10^{-34}}{6.644\times10^{-26}\times6.283\times10^{6}}}=1.59\times10^{-8}\ \mathrm{m}=15.9\ \mathrm{nm}$
+$\hbar\omega=6.63\times10^{-28}\ \mathrm{J}=4.14\ \mathrm{neV}$, $\hbar\omega/k_\mathrm{B}=4.80\times10^{-5}\ \mathrm{K}=48\ \mu\mathrm{K}$.
+(2) $\omega=\hbar\omega/\hbar=4.81\times10^{-22}/1.055\times10^{-34}=4.56\times10^{12}\ \mathrm{s^{-1}}$, $x_0=\sqrt{\hbar/(0.067m_e\omega)}=19.5\ \mathrm{nm}$, $\hbar\omega/k_\mathrm{B}=34.8\ \mathrm{K}$.
+
+**의미** 이온 덫의 바닥 상태 폭은 원자보다 백 배 넘게 크지만, 이 바닥 상태에 이르려면 운동을 수십 μK 아래로 식혀야 한다(STEP 6의 레이저 냉각). 양자점은 액체 헬륨 온도(4 K)에서 이미 $k_\mathrm{B}T\ll\hbar\omega$ 여서 전자가 아래 준위에만 머문다. 같은 식 $x_0=\sqrt{\hbar/m\omega}$ 가 원자핵(fm)부터 이온 덫(수십 nm)까지 쓰인다.
+
+#### ✔ 바로 확인
+
+1. (O/X) $\hat{a}$ 는 에르미트 연산자이므로 관측량이다.
+2. $\hat x$ 와 $\hat p$ 를 $\hat{a}$, $\hat{a}^\dagger$ 로 나타내시오.
+3. 빈칸: $\hat H=\hbar\omega(\hat{a}^\dagger\hat{a}+\tfrac12)$ 의 $\tfrac12$ 은 (    ) $[\hat x,\hat p]=i\hbar$ 에서 생긴다.
+4. 질량이 4배, 진동수가 같으면 $x_0$ 는 몇 배가 되는가?
+
+<details>
+<summary>정답</summary>
+
+1. X — $\hat{a}^\dagger\ne\hat{a}$ 이다. 관측량은 $\hat{a}+\hat{a}^\dagger\propto\hat x$ 같은 에르미트 조합이다.
+2. $\hat x=(x_0/\sqrt2)(\hat{a}+\hat{a}^\dagger)$, $\hat p=(\hbar/i\sqrt2x_0)(\hat{a}-\hat{a}^\dagger)$
+3. 교환자(교환 관계)
+4. $1/2$ 배 — $x_0\propto m^{-1/2}$.
+
+</details>
+
+### ② 수 연산자의 고유값 — 사다리의 계단과 바닥
+
+#### 수 연산자와 두 교환자
+
+$\hat N=\hat{a}^\dagger\hat{a}$ 를 **수 연산자**(number operator)라 한다. $\hat N^\dagger=\hat{a}^\dagger\hat{a}^{\dagger\dagger}=\hat N$ 이므로 에르미트이고, $\hat H=\hbar\omega(\hat N+\tfrac12)$ 이므로 $\hat N$ 의 고유값만 알면 에너지가 모두 정해진다. 곱 규칙으로
+
+$$
+[\hat N,\hat{a}]=[\hat{a}^\dagger,\hat{a}]\hat{a}=-\hat{a},\qquad
+[\hat N,\hat{a}^\dagger]=\hat{a}^\dagger[\hat{a},\hat{a}^\dagger]=\hat{a}^\dagger
+$$
+
+#### 한 칸 내리고 올리기
+
+$\hat N\lvert\nu\rangle=\nu\lvert\nu\rangle$ 이라 하자($\nu$ 는 아직 어떤 실수인지 모른다). 위 교환자를 쓰면
+
+$$
+\begin{aligned}
+\hat N\hat{a}\lvert\nu\rangle&=(\hat{a}\hat N-\hat{a})\lvert\nu\rangle=(\nu-1)\,\hat{a}\lvert\nu\rangle\\
+\hat N\hat{a}^\dagger\lvert\nu\rangle&=(\hat{a}^\dagger\hat N+\hat{a}^\dagger)\lvert\nu\rangle=(\nu+1)\,\hat{a}^\dagger\lvert\nu\rangle
+\end{aligned}
+$$
+
+$\hat{a}\lvert\nu\rangle$ 은 (0이 아니라면) 고유값이 정확히 1 작은 고유 상태이고, $\hat{a}^\dagger\lvert\nu\rangle$ 은 1 큰 고유 상태이다. 에너지로는 $\hbar\omega$ 씩 내리고 올린다. 그래서 $\hat{a}$ 를 **내림 연산자**(소멸 연산자), $\hat{a}^\dagger$ 를 **올림 연산자**(생성 연산자)라 한다. 준위 간격이 정확히 같은 것은 $[\hat H,\hat{a}^\dagger]=\hbar\omega\,\hat{a}^\dagger$ 라는 교환자 하나의 결과이다.
+
+#### 바닥이 있어야 한다
+
+디딤돌 2에서 노름은 음수가 아니다. 정규화된 $\lvert\nu\rangle$ 에 대해
+
+$$
+\big\lVert\hat{a}\lvert\nu\rangle\big\rVert^2=\langle\nu\vert\hat{a}^\dagger\hat{a}\vert\nu\rangle=\nu\ge0,\qquad
+\big\lVert\hat{a}^\dagger\lvert\nu\rangle\big\rVert^2=\langle\nu\vert\hat{a}\hat{a}^\dagger\vert\nu\rangle=\nu+1
+$$
+
+($\hat{a}\hat{a}^\dagger=\hat N+1$). 따라서 모든 고유값은 $\nu\ge0$ 이다. 그런데 $\hat{a}$ 를 거듭 작용하면 고유값이 $\nu-1,\nu-2,\dots$ 로 끝없이 내려가 언젠가 음수가 된다. 이 모순을 피하는 길은 하나뿐이다. 어느 단계에서 $\hat{a}\lvert\nu_\text{min}\rangle=0$ 이 되어 사다리가 끊겨야 한다. 그러면 $\nu_\text{min}=\lVert\hat{a}\lvert\nu_\text{min}\rangle\rVert^2=0$ 이다. 바닥이 0이고 계단이 1이므로 $\nu$ 는 $0,1,2,\dots$ 의 정수이다. 위쪽은 $\lVert\hat{a}^\dagger\lvert n\rangle\rVert^2=n+1>0$ 이어서 끝없이 이어진다.
+
+> [!IMPORTANT]
+> **조화 진동자의 준위**
+> $$
+> \hat N\lvert n\rangle=n\lvert n\rangle,\qquad E_n=\left(n+\tfrac12\right)\hbar\omega,\qquad n=0,1,2,\dots
+> $$
+
+미분방정식도, 급수도, 끊김 조건도 쓰지 않았다. 「1차원 퍼텐셜 문제」의 '급수가 끊겨야 한다'는 조건이 여기서는 '사다리가 바닥에서 끊겨야 한다'로 바뀌었다. 바닥 상태가 하나뿐임(축퇴가 없음)은 ③에서 $\hat{a}\lvert0\rangle=0$ 이 1계 미분방정식이어서 정규화되는 해가 하나뿐이라는 것으로 확인한다.
+
+<!-- 그림 요청: 사다리가 끊겨야 하는 까닭. 세로 수직선(고유값 ν 축, −2~3)에 ν = 2.3, 1.3, 0.3 (파란 점)과 −0.7 (빨간 점, "노름² < 0 — 불가능")을 찍고 그 사이를 아래로 향하는 화살표 "â" 로 잇는다. 옆에 나란히 ν = 2, 1, 0 (초록 점)을 찍고 0 아래에 "â|0⟩ = 0, 여기서 멈춤" 이라 쓴다. -->
+
+#### 예제 2 — 정수가 아닌 고유값이 있다면
+
+어떤 학생이 $\hat N$ 의 고유값으로 $\nu=0.3$ 이 가능하다고 주장한다. $\hat{a}^k\lvert\nu\rangle$ 의 노름 제곱을 $k=1,2$ 에 대해 계산하여 반박하시오.
+
+**풀이** $\hat{a}\lvert\nu\rangle$ 은 고유값 $\nu-1$ 인 상태이고 노름 제곱은 $\nu$ 이다. 이것을 다시 내리면 노름 제곱은 (고유값 $\nu-1$ 인 상태의 노름 제곱 $\nu$) × (그 고유값 $\nu-1$) 이 된다. 일반적으로
+
+$$
+\big\lVert\hat{a}^k\lvert\nu\rangle\big\rVert^2=\nu(\nu-1)\cdots(\nu-k+1)
+$$
+
+$\nu=0.3$ 이면 $k=1$ 에서 0.3, $k=2$ 에서 $0.3\times(-0.7)=-0.21<0$ 이다. 노름 제곱이 음수인 상태는 없으므로 모순이다. $\nu$ 가 정수 $n$ 이면 곱 안에 0이 나타나($k=n+1$) 사다리가 그 자리에서 끝나므로 모순이 생기지 않는다.
+
+**의미** 고유값을 정수로 묶는 것은 '노름은 음수가 아니다'라는 확률 해석의 요구이다. 「각운동량」에서 $\hat J_\pm$ 로 $m_j$ 의 범위를 정할 때 똑같은 논증이 위·아래 두 곳에서 쓰인다.
+
+#### ✔ 바로 확인
+
+1. $[\hat H,\hat{a}]$ 를 구하시오.
+2. (O/X) $\hat{a}^\dagger$ 를 거듭 작용하면 언젠가 0 이 된다.
+3. $\langle n\vert\hat{a}\hat{a}^\dagger\vert n\rangle$ 은?
+4. 빈칸: 바닥 상태는 $\hat{a}\lvert0\rangle=(\quad)$ 으로 정의된다.
+
+<details>
+<summary>정답</summary>
+
+1. $-\hbar\omega\,\hat{a}$ — $[\hat N,\hat{a}]=-\hat{a}$ 에 $\hbar\omega$ 를 곱한다.
+2. X — 노름 제곱이 $n+1>0$ 이어서 위쪽 사다리는 끝이 없다.
+3. $n+1$ — $\hat{a}\hat{a}^\dagger=\hat N+1$.
+4. 0 (영벡터)
+
+</details>
+
+### ③ 고유 상태 만들기와 파동 함수
+
+#### 계수 $\sqrt n$ 과 $\sqrt{n+1}$
+
+$\hat{a}^\dagger\lvert n\rangle$ 은 $\lvert n+1\rangle$ 에 비례하고 노름 제곱이 $n+1$ 이다. 위상을 실수 양수로 고르는 약속에서
+
+$$
+\hat{a}^\dagger\lvert n\rangle=\sqrt{n+1}\,\lvert n+1\rangle,\qquad \hat{a}\lvert n\rangle=\sqrt n\,\lvert n-1\rangle
+$$
+
+이다. 첫 식을 바닥부터 되풀이하면 모든 상태를 바닥 상태 하나로 쓸 수 있다.
+
+$$
+\lvert n\rangle=\frac{(\hat{a}^\dagger)^n}{\sqrt{n!}}\lvert0\rangle
+$$
+
+서로 다른 $n$ 의 상태는 에르미트 연산자 $\hat N$ 의 다른 고유값에 속하므로 자동으로 직교한다. $\langle n'\vert n\rangle=\delta_{n'n}$.
+
+#### 바닥 상태 — 1계 미분방정식 하나
+
+$\hat{a}\lvert0\rangle=0$ 을 위치 표현으로 쓰면
+
+$$
+\frac{1}{\sqrt2}\left(\xi+\frac{d}{d\xi}\right)\psi_0=0
+\;\Rightarrow\;
+\frac{d\psi_0}{d\xi}=-\xi\psi_0
+\;\Rightarrow\;
+\psi_0=Ce^{-\xi^2/2}
+$$
+
+1계 방정식이므로 해는 상수배를 빼고 하나뿐이다. 정규화 $\int\lvert\psi_0\rvert^2dx=C^2\sqrt\pi\,x_0=1$ 에서
+
+$$
+\psi_0(x)=\left(\frac{1}{\pi x_0^2}\right)^{1/4}e^{-x^2/2x_0^2}
+$$
+
+급수 풀이에서 '큰 $\xi$ 의 점근 꼴'로 떼어 냈던 가우스 함수가 여기서는 미분 한 번으로 나온다.
+
+#### 들뜬 상태 — 올림 연산자가 에르미트 다항식을 만든다
+
+$\psi_n=\dfrac{1}{\sqrt{n!}}\left[\dfrac{1}{\sqrt2}\left(\xi-\dfrac{d}{d\xi}\right)\right]^n\psi_0$ 이다. 다항식 $f$ 에 대해
+
+$$
+\left(\xi-\frac{d}{d\xi}\right)\left[f(\xi)e^{-\xi^2/2}\right]=\big(2\xi f-f'\big)e^{-\xi^2/2}
+$$
+
+이므로, $\xi-d/d\xi$ 는 가우스 인자를 그대로 두고 앞의 다항식만 $f\to2\xi f-f'$ 로 바꾼다. $f=1$ 에서 출발하면 $1\to2\xi\to4\xi^2-2\to8\xi^3-12\xi\to\cdots$ 로 에르미트 다항식이 차례로 나온다. 곧 점화식
+
+$$
+H_{n+1}(\xi)=2\xi H_n(\xi)-H_n'(\xi)
+$$
+
+이 올림 연산자의 작용 그 자체이다. 여기에 $H_n'=2nH_{n-1}$ (「1차원 퍼텐셜 문제」의 생성 함수에서 얻은 관계)를 넣으면 세 항 점화식 $H_{n+1}=2\xi H_n-2nH_{n-1}$ 이 된다. 앞의 인수 $2^{-n/2}/\sqrt{n!}$ 를 모으면
+
+$$
+\psi_n(x)=\frac{1}{\sqrt{2^nn!\,\sqrt\pi\,x_0}}\,H_n(\xi)\,e^{-\xi^2/2}
+$$
+
+로 급수 풀이의 결과와 정규화 상수까지 같다. $\hat{a}^\dagger$ 는 $\xi\to-\xi$ 에서 부호가 바뀌는(홀) 연산자이므로 한 번 작용할 때마다 반전성이 뒤집혀 $\psi_n$ 의 반전성은 $(-1)^n$ 이다.
+
+<!-- 그림 요청: 올림 연산자로 만든 파동 함수. 가로축 ξ(−4.5~4.5). ψ₀, ψ₁, ψ₂, ψ₃ (ψₙ = Hₙ(ξ)e^(−ξ²/2)/√(2ⁿn!√π), x₀ = 1)을 각각 세로로 E/ħω = 0.5, 1.5, 2.5, 3.5 높이에 기준선을 두고 그린다(진폭은 0.8배로 줄여 겹치지 않게). 포물선 ξ²/2 를 회색으로 함께 그리고, 이웃한 그래프 사이에 "â† = (ξ − d/dξ)/√2" 화살표를 넣는다. ψ₃ 의 마디 ξ = 0, ±1.22 에 점을 찍는다. -->
+
+<!-- 시뮬레이션 요청: 사다리 연산자 탐색기. 버튼 "â†"(올리기)와 "â"(내리기)로 n 을 0~15 사이에서 바꾸면 ψₙ(ξ)와 |ψₙ|², 마디 수, 반전성이 바뀐다. 아래에는 x̂ 의 행렬(가로·세로 0~10, 0이 아닌 원소 √n/√2 만 색칠한 띠 행렬)을 보여 주고, 현재 n 의 행에서 ⟨n±1|x̂|n⟩ 값을 강조한다. "⟨x²⟩ 경로 세기" 단추를 누르면 n 에서 출발해 n 으로 돌아오는 두 칸 경로(위·아래, 아래·위)와 그 가중치 (n+1)/2, n/2 를 사다리 그림 위에 보여 준다. 이미 있는 mj-harmonic-oscillator(준위·고전 분포·동위 원소)와 달리 연산자 작용과 행렬 원소에 초점을 둔다. -->
+
+#### 예제 3 — 올림 연산자로 $\psi_3$ 만들기
+
+$\psi_2\propto(4\xi^2-2)e^{-\xi^2/2}$ 에 $\xi-d/d\xi$ 를 작용해 $\psi_3$ 의 다항식 부분을 구하고, 마디의 위치를 $x_0$ 단위로 구하시오. 마디가 고전적 전환점 안에 있는지도 확인하시오.
+
+**풀이** $f=4\xi^2-2$, $f'=8\xi$ 이므로 $2\xi f-f'=8\xi^3-4\xi-8\xi=8\xi^3-12\xi=H_3$. 마디는 $4\xi(2\xi^2-3)=0$ 에서 $\xi=0$, $\pm\sqrt{3/2}=\pm1.22$. $n=3$ 의 전환점은 $\tfrac12\xi^2=\tfrac72$ 에서 $\xi=\pm\sqrt7=\pm2.65$ 이므로 마디는 모두 전환점 안쪽에 있다.
+
+**점검** $\psi_n$ 의 마디는 $n$ 개이고 모두 고전적으로 허용된 영역 안에 있다(「1차원 퍼텐셜 문제」의 마디 정리). 홀함수이므로 원점이 마디이다.
+
+#### ✔ 바로 확인
+
+1. $\hat{a}^\dagger\hat{a}^\dagger\lvert1\rangle$ 은?
+2. $H_4=2\xi H_3-H_3'$ 를 계산하시오.
+3. (O/X) $\hat{a}\lvert0\rangle=0$ 의 정규화되는 해는 상수배를 빼고 하나뿐이다.
+
+<details>
+<summary>정답</summary>
+
+1. $\sqrt2\sqrt3\,\lvert3\rangle=\sqrt6\,\lvert3\rangle$
+2. $2\xi(8\xi^3-12\xi)-(24\xi^2-12)=16\xi^4-48\xi^2+12$
+3. O — 1계 선형 미분방정식이다. 그래서 1차원 진동자의 준위는 축퇴가 없다.
+
+</details>
+
+### ④ 행렬 원소 계산 — 적분 대신 경로 세기
+
+#### $\hat x$ 와 $\hat p$ 의 행렬
+
+$\hat x=(x_0/\sqrt2)(\hat{a}+\hat{a}^\dagger)$ 에 ③의 계수를 넣으면 행렬 원소가 바로 나온다.
+
+$$
+\begin{aligned}
+\langle n'\vert\hat x\vert n\rangle&=\frac{x_0}{\sqrt2}\Big(\sqrt n\,\delta_{n',n-1}+\sqrt{n+1}\,\delta_{n',n+1}\Big)\\
+\langle n'\vert\hat p\vert n\rangle&=\frac{i\hbar}{\sqrt2\,x_0}\Big(\sqrt{n+1}\,\delta_{n',n+1}-\sqrt n\,\delta_{n',n-1}\Big)
+\end{aligned}
+$$
+
+수 상태 기저에서 $\hat x$ 는 대각선 바로 위아래에만 원소가 있는 띠 행렬이다.
+
+$$
+\hat x\doteq\frac{x_0}{\sqrt2}\begin{pmatrix}0&1&0&0&\cdots\\1&0&\sqrt2&0&\cdots\\0&\sqrt2&0&\sqrt3&\cdots\\0&0&\sqrt3&0&\cdots\\\vdots&&&&\ddots\end{pmatrix}
+$$
+
+$\hat x$ 는 $n$ 을 정확히 한 칸만 바꾼다. 이것이 선택 규칙 $\Delta n=\pm1$ 의 뿌리이다(⑩).
+
+#### $\langle x^2\rangle$ 과 $\langle p^2\rangle$
+
+$\hat{a}\hat{a}^\dagger=\hat N+1$ 을 쓰면
+
+$$
+\begin{aligned}
+\hat x^2&=\frac{x_0^2}{2}\left(\hat{a}^2+\hat{a}^{\dagger2}+2\hat N+1\right)\\
+\hat p^2&=-\frac{\hbar^2}{2x_0^2}\left(\hat{a}^2+\hat{a}^{\dagger2}-2\hat N-1\right)
+\end{aligned}
+$$
+
+$\hat{a}^2$, $\hat{a}^{\dagger2}$ 는 $n$ 을 두 칸 바꾸므로 대각 원소에 기여하지 않는다. 따라서
+
+$$
+\langle x^2\rangle_n=\left(n+\tfrac12\right)x_0^2,\qquad \langle p^2\rangle_n=\left(n+\tfrac12\right)\frac{\hbar^2}{x_0^2},\qquad \langle x\rangle_n=\langle p\rangle_n=0
+$$
+
+준비 운동 Q1의 가우스 적분이 한 줄로 끝났다. 여기서 세 가지를 읽는다.
+
+1. **불확정성 곱**: $\sigma_x\sigma_p=(n+\tfrac12)\hbar$. 바닥 상태만 하한 $\hbar/2$ 를 정확히 채우는 최소 불확정성 상태이다(「양자역학의 형식 체계」의 등호 조건).
+2. **비리얼 관계**: $\langle T\rangle=\langle p^2\rangle/2m=\tfrac12\hbar\omega(n+\tfrac12)$ ($\hbar^2/mx_0^2=\hbar\omega$), $\langle V\rangle=\tfrac12m\omega^2\langle x^2\rangle=\tfrac12\hbar\omega(n+\tfrac12)$. 운동 에너지와 퍼텐셜 에너지가 정확히 반씩이다. 일반 증명은 정상 상태에서 $d\langle\hat x\hat p\rangle/dt=\langle[\hat x\hat p,\hat H]\rangle/i\hbar=2\langle T\rangle-\langle xV'\rangle=0$ 이고, $xV'=2V$ 이므로 $\langle T\rangle=\langle V\rangle$.
+3. **크기**: 들뜬 상태일수록 위치와 운동량의 퍼짐이 $\sqrt{n+\frac12}$ 로 함께 커진다.
+
+#### 경로 세기 — 높은 거듭제곱
+
+$\langle n\vert\hat x^k\vert n\rangle$ 은 $(\hat{a}+\hat{a}^\dagger)^k$ 를 펼친 $2^k$ 항 가운데, 사다리를 $k$ 걸음 오르내려 $n$ 으로 돌아오는 경로만 남긴 합이다. 올라가는 걸음 $m\to m+1$ 은 $\sqrt{m+1}$, 내려가는 걸음 $m\to m-1$ 은 $\sqrt m$ 을 곱한다. 예를 들어 바닥 상태의 $\langle x^4\rangle$ 에서 0으로 돌아오는 4걸음 경로는 '위위아래아래'($1\cdot\sqrt2\cdot\sqrt2\cdot1=2$)와 '위아래위아래'($1$) 두 가지뿐이어서
+
+$$
+\langle0\vert\hat x^4\vert0\rangle=\frac{x_0^4}{4}(2+1)=\frac34x_0^4
+$$
+
+이다. 일반적으로 경로 여섯 가지를 모두 세면 $\langle n\vert\hat x^4\vert n\rangle=\dfrac{x_0^4}{4}(6n^2+6n+3)$ 이다.
+
+<!-- 그림 요청: ⟨0|x⁴|0⟩ 의 경로 세기. 세로축 n(0~2), 가로축 걸음 수(0~4)의 격자에서 0 → 1 → 2 → 1 → 0 경로(가중치 1·√2·√2·1 = 2)와 0 → 1 → 0 → 1 → 0 경로(가중치 1)를 두 색 꺾은선으로 그리고 각 선분에 √ 계수를 적는다. 아래에 "합 3 → ⟨x⁴⟩ = 3x₀⁴/4" 라고 쓴다. -->
+
+#### 예제 4 — 양자 분포가 고전 분포에 다가가는 모습
+
+(1) $n=3$ 상태에서 $\sigma_x$, $\sigma_p$, $\sigma_x\sigma_p$ 를 구하시오. (2) 첨도를 재는 비 $K=\langle x^4\rangle/\langle x^2\rangle^2$ 를 $n=0$, $n=3$ 에서 구하고, 진폭 $A$ 인 고전 진동자의 시간 평균값 $\langle x^4\rangle/\langle x^2\rangle^2$ 과 비교하시오.
+
+**풀이**
+(1) $\sigma_x=\sqrt{3.5}\,x_0=1.87x_0$, $\sigma_p=1.87\hbar/x_0$, $\sigma_x\sigma_p=3.5\hbar$ (하한의 7배).
+(2) $n=0$: $K=(3/4)/(1/2)^2=3$ (가우스 분포의 값). $n=3$: $\langle x^4\rangle=\tfrac14(54+18+3)x_0^4=18.75x_0^4$, $\langle x^2\rangle=3.5x_0^2$, $K=18.75/12.25=1.53$. 고전: $x=A\cos\omega t$ 에서 $\langle\cos^4\rangle=3/8$, $\langle\cos^2\rangle=1/2$ 이므로 $K=(3/8)/(1/4)=1.5$.
+
+**의미** 바닥 상태는 가운데가 뾰족한 가우스 분포(꼬리가 길어 $K=3$)이지만, $n=3$ 만 되어도 전환점 쪽에 몰린 고전 분포의 값 1.5 에 거의 닿는다. 대응 원리를 적분 하나 없이 숫자로 확인한 셈이다. 비조화 항 $\lambda x^4$ 의 기댓값 $\lambda\langle x^4\rangle$ 이 에너지의 1차 보정이 된다는 것은 「시간 무관 섭동 이론」에서 보인다.
+
+#### ✔ 바로 확인
+
+1. $\langle2\vert\hat x\vert3\rangle$ 과 $\langle1\vert\hat p\vert0\rangle$ 을 구하시오.
+2. (O/X) 모든 정상 상태 $\lvert n\rangle$ 은 최소 불확정성 상태이다.
+3. $n=2$ 에서 $\langle V\rangle$ 은 $\hbar\omega$ 의 몇 배인가?
+4. $\langle0\vert\hat x^3\vert0\rangle$ 은? 경로로 설명하시오.
+
+<details>
+<summary>정답</summary>
+
+1. $\sqrt3\,x_0/\sqrt2=1.22x_0$, $i\hbar/(\sqrt2x_0)$
+2. X — $\sigma_x\sigma_p=(n+\tfrac12)\hbar$ 이므로 바닥 상태만 그렇다.
+3. $5/4$ 배 — $\tfrac12\hbar\omega(2+\tfrac12)$.
+4. 0 — 홀수 걸음으로는 출발한 칸으로 돌아올 수 없다.
+
+</details>

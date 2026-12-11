@@ -162,7 +162,7 @@ Sims.register('mj-action-explorer', {
       ctx.strokeStyle = T.figBlue; ctx.lineWidth = 2.6; ctx.beginPath(); ctx.moveTo(lx, ly); ctx.lineTo(lx + 22, ly); ctx.stroke();
       ctx.fillStyle = T.figInk; ctx.fillText('시험 경로', lx + 28, ly);
       ctx.strokeStyle = T.figRed; ctx.setLineDash([6, 5]); ctx.lineWidth = 2.2; ctx.beginPath(); ctx.moveTo(lx, ly + 18); ctx.lineTo(lx + 22, ly + 18); ctx.stroke(); ctx.setLineDash([]);
-      ctx.fillText(isFinite(ta[1]) ? '실제 경로' : '실제 경로 없음(T ≈ 반주기)', lx + 28, ly + 18);
+      ctx.fillText(isFinite(ta[1]) ? '실제 경로' : '실제 경로 없음(T ≈ 반주기의 정수배)', lx + 28, ly + 18);
       // 작용 변화 그래프
       var S0 = isFinite(ta[1]) ? action(ta) : NaN, hs = st.hist;
       var lo = Math.min.apply(null, hs.concat(isFinite(S0) ? [S0] : [])), hi = Math.max.apply(null, hs.concat(isFinite(S0) ? [S0] : []));
@@ -188,7 +188,7 @@ Sims.register('mj-action-explorer', {
       rS0.set(isFinite(S0) ? fmt(S0) + ' J·s' : '—');
       rD.set(isFinite(S0) ? fmt(S - S0) + ' J·s' : '—');
       var nm = negModes();
-      rK.set(!isFinite(S0) ? '정해지지 않음(T 가 반주기에 가깝다)' : nm === 0 ? '작용의 최소' : '안장점 — 작용을 줄이는 변형 방향 ' + nm + '개');
+      rK.set(!isFinite(S0) ? '정해지지 않음(T 가 반주기의 정수배에 가깝다)' : nm === 0 ? '작용의 최소' : '안장점 — 작용을 줄이는 변형 방향 ' + nm + '개');
     }
     api.onResize(draw);
 
