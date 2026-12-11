@@ -978,7 +978,7 @@ $$
 
 **과정**
 1. 원자 단위($\hbar=m_e=k=1$, 길이 $a_0$, 에너지 $E_\mathrm{h}=2E_\mathrm{R}$)에서 지름 방정식은 $u''=f(r)u$, $f=2[V_\text{eff}(r)-E]$ 이다. 수소는 $V=-1/r$.
-2. 격자 $r_i=ih$ ($h=0.01$, $r_\text{max}=40$)를 잡고 $u_0=0$, $u_1=h^{l+1}$ 로 출발한다.
+2. 격자 $r_i=ih$ ($h=0.01$, $r_\text{max}=40$)를 잡고 $u_0=0$, $u_1=h^{l+1}$ 로 출발한다. $r_0=0$ 에서는 $f$ 가 발산하므로 첫 걸음의 $u_0(1-\frac{h^2}{12}f_0)$ 항은 0 으로 둔다(코드에서는 $r_0$ 을 $10^{-12}$ 같은 아주 작은 수로 바꾸어도 된다).
 3. 누메로프 공식 $u_{i+1}=\dfrac{2u_i(1+\frac{5h^2}{12}f_i)-u_{i-1}(1-\frac{h^2}{12}f_{i-1})}{1-\frac{h^2}{12}f_{i+1}}$ 으로 끝까지 적분하고, $u(r_\text{max})$ 의 부호를 기록한다.
 4. $l=0$ 에서 $E$ 를 $-0.60$ 부터 $-0.01$ 까지 바꾸며 $u(r_\text{max})$ 의 부호가 바뀌는 구간을 찾고, 이분법으로 고유값을 소수 넷째 자리까지 구한다. $l=1$, $l=2$ 에서 반복한다.
 5. $V$ 를 무한 구형 우물($r<1$ 에서 0, $r=1$ 에서 적분을 멈추고 $u(1)=0$ 을 조건으로)로 바꾸어 $l=0,1,2$ 의 첫 고유값을 구하고 $\beta^2/2$ 와 비교한다.
@@ -1274,15 +1274,15 @@ $\partial\hat H/\partial\omega=\mu\omega r^2$, $\partial E/\partial\omega=E/\ome
 
 </details>
 
-**19. [크라머르스 관계의 뼈대]** 원자 단위($a=1$, $Z=1$)에서 지름 방정식은 $u''=\left[\dfrac{l(l+1)}{r^2}-\dfrac2r+\dfrac{1}{n^2}\right]u$ 이다. (1) $s\ge1$ 일 때 $\int_0^\infty r^su'u''\,dr=-\dfrac s2\int_0^\infty r^{s-1}u'^2dr$ 임을 보이시오. (2) $\int_0^\infty r^{s}u\,u'\,dr=-\dfrac s2\langle r^{s-1}\rangle$ 임을 보이시오. (이런 적분들을 방정식에 $r^su'$, $r^{s-1}u$ 를 곱한 식에 넣어 정리한 것이 크라머르스 관계이다.) (3) 가장 간단한 경우로, 방정식에 $u$ 를 곱해 적분한 식과 비리얼 정리 $\langle T\rangle=\tfrac12\langle1/r\rangle$ 을 결합해 $\langle1/r\rangle=1/n^2$ 을 확인하시오. 원자 단위에서 $\langle T\rangle=\tfrac12\int u'^2dr+\tfrac12l(l+1)\langle r^{-2}\rangle$ 이다.
+**19. [크라머르스 관계의 뼈대]** 원자 단위($a=1$, $Z=1$)에서 지름 방정식은 $u''=\left[\dfrac{l(l+1)}{r^2}-\dfrac2r+\dfrac{1}{n^2}\right]u$ 이다. (1) $s\ge1$ (더 일반적으로 $s+2l>0$)일 때 $\int_0^\infty r^su'u''\,dr=-\dfrac s2\int_0^\infty r^{s-1}u'^2dr$ 임을 보이시오. (2) $\int_0^\infty r^{s}u\,u'\,dr=-\dfrac s2\langle r^{s-1}\rangle$ 임을 보이시오. (이런 적분들을 방정식에 $r^su'$, $r^{s-1}u$ 를 곱한 식에 넣어 정리한 것이 크라머르스 관계이다.) (3) 가장 간단한 경우로, 방정식에 $u$ 를 곱해 적분한 식과 비리얼 정리 $\langle T\rangle=\tfrac12\langle1/r\rangle$ 을 결합해 $\langle1/r\rangle=1/n^2$ 을 확인하시오. 원자 단위에서 $\langle T\rangle=\tfrac12\int u'^2dr+\tfrac12l(l+1)\langle r^{-2}\rangle$ 이다.
 
 <details>
 <summary>정답 및 해설</summary>
 
 **정답** 풀이
 
-(1) $u'u''=\tfrac12(u'^2)'$ 이므로 $\int r^s\tfrac12(u'^2)'dr=\big[\tfrac12r^su'^2\big]_0^\infty-\tfrac s2\int r^{s-1}u'^2dr$. 무한대에서는 $u$ 가 지수적으로 줄어 경계항이 0 이고, 원점에서는 $u'\approx(l+1)r^l$ 이므로 $r^su'^2\sim r^{s+2l}\to0$ ($s\ge1$). ($s=0$, $l=0$ 이면 $u'(0)^2$ 이 남는다. 크라머르스 관계의 완전한 유도에서는 이런 항이 따로 처리된다.)
-(2) $uu'=\tfrac12(u^2)'$ 이고 $r^su^2\sim r^{s+2l+2}\to0$ 이므로 $\int r^suu'dr=-\tfrac s2\int r^{s-1}u^2dr=-\tfrac s2\langle r^{s-1}\rangle$.
+(1) $u'u''=\tfrac12(u'^2)'$ 이므로 $\int r^s\tfrac12(u'^2)'dr=\big[\tfrac12r^su'^2\big]_0^\infty-\tfrac s2\int r^{s-1}u'^2dr$. 무한대에서는 $u$ 가 지수적으로 줄어 경계항이 0 이고, 원점에서는 $u'\approx(l+1)r^l$ 이므로 $r^su'^2\sim r^{s+2l}$ 이고, 이것이 0 으로 가는(그리고 오른쪽 적분 $\int r^{s-1}u'^2dr$ 이 원점에서 수렴하는) 조건은 정확히 $s+2l>0$ 이다. $s\ge1$ 이면 모든 $l$ 에서 성립하고, $l\ge1$ 이면 $s=-1$ 도 허용된다(문제 15 의 $\langle1/r^3\rangle$). ($s=0$, $l=0$ 이면 $u'(0)^2$ 이 남는다. 크라머르스 관계의 완전한 유도에서는 이런 항이 따로 처리된다.)
+(2) $uu'=\tfrac12(u^2)'$ 이고 $r^su^2\sim r^{s+2l+2}\to0$ ($s+2l+2>0$) 이므로 $\int r^suu'dr=-\tfrac s2\int r^{s-1}u^2dr=-\tfrac s2\langle r^{s-1}\rangle$.
 (3) 방정식에 $u$ 를 곱해 적분하면 왼쪽은 부분 적분으로 $\int uu''dr=-\int u'^2dr$, 오른쪽은 $l(l+1)\langle r^{-2}\rangle-2\langle r^{-1}\rangle+1/n^2$. 왼쪽을 $-2\langle T\rangle+l(l+1)\langle r^{-2}\rangle$ 로 쓰면 $\langle r^{-2}\rangle$ 항이 지워져 $\langle T\rangle-\langle r^{-1}\rangle=-\dfrac{1}{2n^2}$, 곧 $\langle T\rangle+\langle V\rangle=E_n$ 이다. 비리얼 정리를 넣으면 $-\tfrac12\langle r^{-1}\rangle=-\dfrac{1}{2n^2}$, $\langle1/r\rangle=1/n^2$.
 
 **채점 포인트** ① 완전 미분으로 바꾸는 부분 적분 ② 경계항이 사라지는 조건($r^{s+2l}$) ③ 두 식을 결합해 $\langle1/r\rangle$ 을 얻는 과정
