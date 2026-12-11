@@ -195,9 +195,9 @@ $$
 이다. 따라서 엔트로피를 **자연 변수** $(U, V, N)$의 함수 $S(U, V, N)$로 알면
 
 $$
-\frac1T = \left(\frac{\partial S}{\partial U}\right)_{V,N},\qquad
-\frac pT = \left(\frac{\partial S}{\partial V}\right)_{U,N},\qquad
-\frac\mu T = -\left(\frac{\partial S}{\partial N}\right)_{U,V}
+\begin{gathered}\frac1T = \left(\frac{\partial S}{\partial U}\right)_{V,N},\qquad
+\frac pT = \left(\frac{\partial S}{\partial V}\right)_{U,N},\\
+\frac\mu T = -\left(\frac{\partial S}{\partial N}\right)_{U,V}\end{gathered}
 $$
 
 로 세 양이 모두 나온다. 이 단원의 전략은 $S(U, V, N)$을 **미시 상태 세기로** 얻는 것이다. 그러면 위 세 식이 각각 열평형·역학적 평형·확산 평형의 조건에서 저절로 나타나는 것을 보게 된다(STEP 3 ⑤, ⑧).
@@ -306,7 +306,7 @@ $$
 
 $N = 4$이면 $N_\uparrow = 4, 3, 2, 1, 0$의 겹침수는 $1, 4, 6, 4, 1$이다. 에너지가 $-4\mu_\mathrm{B}B$인 바닥 상태는 하나뿐이고, $U = 0$(반반)인 거시 상태가 가장 많은 6개의 미시 상태를 가진다. 에너지 축으로 보면 $\Omega(U)$는 $U = 0$에서 최대이고 양쪽 끝에서 1로 떨어지는 **좌우 대칭인 산** 모양이다. 대부분의 계(기체, 진동자)는 에너지가 클수록 겹침수가 계속 커지는데, 2상태 계는 에너지의 **상한**($U = +N\mu_\mathrm{B}B$)이 있어서 위쪽 절반에서 겹침수가 다시 줄어든다. 이 특이함이 ⑥의 음의 절대 온도를 낳는다.
 
-<!-- 그림 요청: 2상태 상자성체의 겹침수 막대그래프 두 장을 나란히. (가) N = 4: 가로축 N_↑ = 0, 1, 2, 3, 4 (위쪽 보조 눈금에 에너지 U/μ_B B = +4, +2, 0, −2, −4), 세로축 Ω, 막대 높이 1, 4, 6, 4, 1. (나) N = 100: 가로축 N_↑ = 0~100, 세로축 Ω/2^100(0~0.08), N_↑ = 50에서 높이 0.0796인 봉우리, N_↑ = 40과 60에 점선(이 사이에 전체의 96.5 %). 두 그림 모두 막대 위에 값 표기는 (가)만. -->
+<!-- 그림 요청: 2상태 상자성체의 겹침수 막대그래프 두 장을 나란히. (가) N = 4: 가로축 N_↑ = 0, 1, 2, 3, 4 (위쪽 보조 눈금에 에너지 U/μ_B B = +4, +2, 0, −2, −4), 세로축 Ω, 막대 높이 1, 4, 6, 4, 1. (나) N = 100: 가로축 N_↑ = 0~100, 세로축 Ω/2^100(0~0.08), N_↑ = 50에서 높이 0.0796인 봉우리, N_↑ = 40과 60에 점선(비율 값은 적지 않는다: 예제 2의 답). 두 그림 모두 막대 위에 값 표기는 (가)만. -->
 
 #### 예제 2 — 스핀 100개의 겹침수
 
@@ -481,7 +481,8 @@ $$
 이다. 이것을 $q$로 미분하면
 
 $$
-\frac{\partial\ln\Omega}{\partial q} = \ln\frac{q + N}{q}, \quad \frac{\partial^2\ln\Omega}{\partial q^2} = -\frac{N}{q(q + N)}
+\begin{gathered}\frac{\partial\ln\Omega}{\partial q} = \ln\frac{q + N}{q},\\
+\frac{\partial^2\ln\Omega}{\partial q^2} = -\frac{N}{q(q + N)}\end{gathered}
 $$
 
 이다. 가장 간단한 경우로 두 고체가 같은 크기($N_A = N_B = N$)이면 봉우리는 $\bar q_A = q/2$에 있고
@@ -544,9 +545,9 @@ $N_A = N_B = 1.0\times10^{22}$, $q = 2.0\times10^{22}$인 두 아인슈타인 �
 ④에서 본 대로 큰 계에서는 $\Omega_\text{전체} = \Omega_A\Omega_B$가 최대인 에너지 나눔이 사실상 유일하게 관측된다. 아인슈타인 고체에 한정하지 않고 일반적으로, 두 계가 에너지 $U_A$, $U_B = U - U_A$를 나누어 가질 때 그 최대 조건을 쓰자. 곱보다 로그의 합이 다루기 쉬우므로
 
 $$
-\frac{\partial}{\partial U_A}\big[\ln\Omega_A(U_A) + \ln\Omega_B(U - U_A)\big] = 0
-\;\Longrightarrow\;
-\frac{\partial\ln\Omega_A}{\partial U_A} = \frac{\partial\ln\Omega_B}{\partial U_B} .
+\begin{aligned}&\frac{\partial}{\partial U_A}\big[\ln\Omega_A(U_A) + \ln\Omega_B(U - U_A)\big] = 0\\
+&\Longrightarrow\;
+\frac{\partial\ln\Omega_A}{\partial U_A} = \frac{\partial\ln\Omega_B}{\partial U_B} .\end{aligned}
 $$
 
 평형에서 두 계가 공유하는 양은 각 계의 **$\ln\Omega$를 에너지로 미분한 값**이다. 이것이 평형에서 같아지는 양, 곧 온도의 정체이다.
@@ -604,9 +605,9 @@ $T_B > T_A$이므로 에너지는 B에서 A로 흐른다. $q_A$가 커지면 $T_
 스털링 근사로 쓴 $\ln\Omega$의 1차 도함수 $\partial\ln\Omega/\partial q = \ln(1 + N/q)$를 정의에 넣으면
 
 $$
-\frac{1}{T} = \frac{k_\mathrm{B}}{\varepsilon}\ln\!\left(1 + \frac{N}{q}\right)
-\quad\Longrightarrow\quad
-U = q\varepsilon = \frac{N\varepsilon}{e^{\varepsilon/k_\mathrm{B}T} - 1} .
+\begin{gathered}\frac{1}{T} = \frac{k_\mathrm{B}}{\varepsilon}\ln\!\left(1 + \frac{N}{q}\right)\\
+\Longrightarrow\quad
+U = q\varepsilon = \frac{N\varepsilon}{e^{\varepsilon/k_\mathrm{B}T} - 1} .\end{gathered}
 $$
 
 볼츠만 인자도 분배 함수도 쓰지 않고 **양자를 세는 것만으로** 아인슈타인 고체의 에너지를 얻었다. 미분하면 열용량은
@@ -687,11 +688,10 @@ $$
 (자기 계에서는 부피 대신 외부 자기장 $B$를 고정한다.) 이것을 거꾸로 풀면
 
 $$
-\frac{N_\uparrow}{N_\downarrow} = e^{2\mu_\mathrm{B}B/k_\mathrm{B}T},
-\qquad
-M = N\mu_\mathrm{B}\tanh\frac{\mu_\mathrm{B}B}{k_\mathrm{B}T},
-\qquad
-U = -MB .
+\begin{gathered}
+\frac{N_\uparrow}{N_\downarrow} = e^{2\mu_\mathrm{B}B/k_\mathrm{B}T}\\
+M = N\mu_\mathrm{B}\tanh\frac{\mu_\mathrm{B}B}{k_\mathrm{B}T},\qquad U = -MB .
+\end{gathered}
 $$
 
 이다. 높은 온도($\mu_\mathrm{B}B \ll k_\mathrm{B}T$)에서는 $\tanh x \approx x$이므로 $M \approx N\mu_\mathrm{B}^2B/k_\mathrm{B}T$, 곧 자기화가 $B/T$에 비례하는 **퀴리 법칙(Curie's law)** 이 나온다. 낮은 온도에서는 $M \to N\mu_\mathrm{B}$로 포화한다. 같은 결과를 분배 함수로 다시 얻고, 스핀이 1/2보다 큰 경우(브릴루앙 함수)와 열용량(쇼트키 봉우리)으로 넓히는 일은 열·통계물리학 3에서 한다.
@@ -781,7 +781,7 @@ $$
 
 **점검** 두 셈이 같은 수 $2Lp/h = Lp/\pi\hbar$를 준다. 정상파 하나는 $+p$와 $-p$로 움직이는 두 진행파의 겹침이어서 위상 공간에서 넓이 $2\times(L\cdot\pi\hbar/L) = h$를 차지하기 때문이다. 상태 수가 많을수록(우물이 넓거나 에너지가 클수록) 정수로 끊는 차이가 상대적으로 작아진다. 3차원이면 자유도 3개이므로 칸의 부피는 $h^3$이다.
 
-<!-- 그림 요청: 1차원 상자 속 입자의 위상 공간. 가로축 x = 0~L, 세로축 p = −p_최대~+p_최대. 에너지 E 이하인 영역을 넓이 2Lp_최대인 직사각형으로 칠하고, 그 안을 높이 h/L(= 2πħ/L)인 가로 띠들로 나누어 각 띠에 n = 1, 2, 3, …을 적는다(각 n 상태는 위아래 ±p_n의 띠 두 개 반쪽씩, 합쳐 넓이 h). 오른쪽에 '상태 수 ≈ 넓이 / h'. -->
+<!-- 그림 요청: 1차원 상자 속 입자의 위상 공간. 가로축 x = 0~L, 세로축 p = −p_최대~+p_최대. 에너지 E 이하인 영역을 넓이 2Lp_최대인 직사각형으로 칠하고, 그 안을 높이 h/2L(= πħ/L)인 가로 띠들로 나누고, p = 0 위쪽(+p)과 아래쪽(−p)에서 같은 순서의 띠 한 쌍에 같은 번호 n = 1, 2, 3, …을 적는다(한 쌍의 넓이 2 × L × h/2L = h가 양자 상태 하나). 오른쪽에 '상태 수 ≈ 넓이 / h'. -->
 
 #### $N$개 입자의 겹침수
 

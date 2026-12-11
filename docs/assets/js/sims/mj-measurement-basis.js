@@ -175,16 +175,13 @@ Sims.register('mj-measurement-basis', {
       if (st.chain) {
         ctx.textAlign = 'left'; ctx.fillStyle = T.figInk; ctx.font = '600 12px ' + T.fontBody;
         ctx.fillText('|H⟩ 광자 1000개 → 45° 편광자 → 90° 편광자', Rg.x, Rg.y + 16);
-        var nm = ['끝까지 통과', '45°에서 흡수', '90°에서 흡수'], th = [0.25, 0.5, 0.25], cols = [T.figGreen, T.figMuted, T.figMuted];
+        var nm = ['끝까지 통과', '45°에서 흡수', '90°에서 흡수'], cols = [T.figGreen, T.figMuted, T.figMuted];
         for (var k = 0; k < 3; k++) {
           var bx = x0 + W * (k + 0.5) / 3, bw = Math.min(46, W / 8);
           ctx.fillStyle = cols[k]; ctx.globalAlpha = 0.85; ctx.fillRect(bx - bw / 2, base - st.chain[k] / 1000 * H, bw, st.chain[k] / 1000 * H); ctx.globalAlpha = 1;
-          ctx.strokeStyle = T.figInk; ctx.setLineDash([4, 3]); ctx.beginPath(); ctx.moveTo(bx - bw, base - th[k] * H); ctx.lineTo(bx + bw, base - th[k] * H); ctx.stroke(); ctx.setLineDash([]);
           ctx.fillStyle = T.figInk; ctx.textAlign = 'center'; ctx.font = '12px ' + T.fontBody;
           ctx.fillText(nm[k], bx, base + 16); ctx.fillText(st.chain[k] + '개', bx, base - st.chain[k] / 1000 * H - 6);
         }
-        ctx.fillStyle = T.figMuted; ctx.textAlign = 'left'; ctx.font = '11px ' + T.fontBody;
-        ctx.fillText('점선: 이론 확률', Rg.x + Rg.w - 90, Rg.y + 32);
       } else {
         var p = probs(psi);
         ctx.textAlign = 'left'; ctx.fillStyle = T.figInk; ctx.font = '600 12px ' + T.fontBody;
@@ -209,7 +206,7 @@ Sims.register('mj-measurement-basis', {
       if (st.log.length) { ctx.fillStyle = T.figMuted; ctx.textAlign = 'left'; ctx.font = '11px ' + T.fontBody; ctx.fillText('최근 결과: ' + st.log.join(' → '), Rg.x, Rg.y + Rg.h - 2); }
       rS.set(fmtC(psi[0]) + ', ' + fmtC(psi[1]));
       var pp = probs(psi);
-      rP.set(st.chain ? '1/2 × 1/2' : 'P(' + B.names[0] + ') = ' + pp[0].toFixed(3) + ', P(' + B.names[1] + ') = ' + pp[1].toFixed(3));
+      rP.set(st.chain ? '통과 비율 ' + (st.chain[0] / 1000).toFixed(3) : 'P(' + B.names[0] + ') = ' + pp[0].toFixed(3) + ', P(' + B.names[1] + ') = ' + pp[1].toFixed(3));
       rN.set(st.chain ? '끝까지 통과 ' + st.chain[0] + ' / 1000' : st.total ? B.names[0] + ' ' + st.counts[0] + ', ' + B.names[1] + ' ' + st.counts[1] : (st.last >= 0 ? '1번 (결과 |' + B.names[st.last] + '⟩)' : '아직 없음'));
     }
     api.onResize(draw);

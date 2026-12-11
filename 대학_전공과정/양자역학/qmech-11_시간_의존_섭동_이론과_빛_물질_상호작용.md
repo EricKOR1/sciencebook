@@ -46,7 +46,7 @@
 
 ```mermaid
 flowchart LR
-    A["시간에 따라 변하는 H′(t)"] --> B["계수의 운동 방정식<br/>c_a(t), c_b(t)"]
+    A["시간에 따라 변하는 H′(t)"] --> B["계수의 운동 방정식<br/>c_a, c_b"]
     B --> C["2준위 엄밀해<br/>라비 진동"]
     B --> D["1차 섭동 이론<br/>c_b ∝ ∫H′e^(iω₀t)dt"]
     C -->|"약한 장의 극한"| E["사인꼴 섭동<br/>sinc² 공명"]
@@ -1125,3 +1125,279 @@ $$
 2. $v=0.05$ 에서 붕괴 폭이 에너지 띠 전체 너비($N\delta=4$)에 비해 무시할 만한지 따져 보고, 띠 끝 효과가 언제 나타날지 예상해 보자.
 
 ---
+
+## ✅ 개념 확인 문제
+
+### 기본
+
+**1.** 크기가 일정한 실수 결합 $V$ 를 $t=0$ 에 켠 2준위계($H'_{ab}=H'_{ba}=V$, 대각 원소 0)에서 (1) 1차 섭동 이론의 $P_{a\to b}(t)$ 를 구하고 (2) 양자역학 3 의 정적 결합 공식 $P=\dfrac{A^2}{\delta^2+A^2}\sin^2\dfrac{\sqrt{\delta^2+A^2}\,t}{\hbar}$ 에서 어떤 극한과 같은지 밝히시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $P=\dfrac{4V^2}{\hbar^2\omega_0^2}\sin^2\dfrac{\omega_0t}{2}$ (2) $A=V$, $\delta=\hbar\omega_0/2$ 로 두고 $V\ll\delta$ 인 극한
+
+(1) ③의 식 $c_b^{(1)}=-\dfrac{V}{\hbar\omega_0}(e^{i\omega_0t}-1)$ 의 크기 제곱. (2) $\sqrt{\delta^2+A^2}\approx\delta$ 이면 $\dfrac{V^2}{\delta^2}\sin^2\dfrac{\delta t}{\hbar}=\dfrac{4V^2}{\hbar^2\omega_0^2}\sin^2\dfrac{\omega_0t}{2}$. 확률은 쌓이지 않고 작게 출렁인다.
+
+</details>
+
+**2.** 라비 진동수와 어긋남이 모두 $2\pi\times2.0\ \mathrm{MHz}$ 이다. $\Omega_R/2\pi$, 위 준위 확률의 최댓값, 처음 최댓값에 이르는 시각을 구하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** $2.83\ \mathrm{MHz}$, 0.50, 177 ns
+
+$\Omega_R=\sqrt2\,\Omega$. 최댓값 $\Omega^2/\Omega_R^2=1/2$. $t=\pi/\Omega_R=1/(2\times2.83\ \mathrm{MHz})=177\ \mathrm{ns}$.
+
+</details>
+
+**3.** 어떤 전이의 쌍극자 행렬 원소가 다른 전이의 2 배이고 전이 진동수는 절반이다. 자발 방출률과 수명은 각각 몇 배인가? 흡수의 $B$ 계수는?
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** $A$ 는 1/2 배, 수명 2 배, $B$ 는 4 배
+
+$A\propto\omega_0^3\lvert\boldsymbol{\wp}\rvert^2=(1/8)(4)=1/2$. $B\propto\lvert\boldsymbol{\wp}\rvert^2$ 이고 진동수에 무관하다.
+
+</details>
+
+**4.** 수소에서 다음 전이 가운데 전기 쌍극자 허용인 것을 모두 고르고, 금지된 것은 그 까닭을 쓰시오. (가) 3d → 1s (나) 3d → 2p (다) 4f → 2s (라) 4s → 3p (마) 2p → 2s (같은 $n$)
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (나), (라), (마)
+
+(가) $\Delta l=-2$ (다) $\Delta l=-3$ 으로 금지. (마)는 규칙상 허용이지만(2p 가 2s 보다 아래인 $2p_{1/2}$ 쪽은 없다 — 실제로는 2s 가 약간 위) 진동수가 아주 작아 비율은 무시할 만하다(예제 11).
+
+</details>
+
+**5.** 수소 3p 의 수명은 5.27 ns 이다. (1) 이 상태에서 나오는 선의 자연 선폭(Hz)을 구하시오(아래 준위의 폭은 무시). (2) 선 중심에서 60 MHz 떨어진 곳의 세기는 중심의 몇 배인가?
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) 30.2 MHz (2) 0.060
+
+(1) $\Delta\nu=1/2\pi\tau=30.2\ \mathrm{MHz}$. (2) 로런츠 함수에서 $\dfrac{1}{1+(2\times60/30.2)^2}=0.060$. 가우스 모양이면 거의 0 일 거리에서도 6 % 가 남는다(긴 꼬리).
+
+</details>
+
+### 응용
+
+**6.** 예제 4 의 가우스 펄스에서 (1) $P_{0\to1}$ 이 최대인 $\omega\tau$ 를 유도하고, (2) $\omega\tau=2$ 일 때 값이 최댓값의 몇 배인지 구하시오. (3) 펄스 대신 같은 $E_0$ 의 계단 모양 전기장을 갑자기 켜고 그대로 두면, 오랜 시간 뒤 $P_{0\to1}$ 의 시간 평균은 얼마인가? (양자역학 4 '균일한 전기장 속의 진동자' 참고)
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $\omega\tau=\sqrt2$ (2) 0.74 배 (3) $\overline{P}=\dfrac{e^2E_0^2}{m\hbar\omega^3}$ 정도(1차)
+
+(1) $x^2e^{-x^2/2}$ 를 미분: $2x-x^3=0$. (2) $\dfrac{4e^{-2}}{2e^{-1}}=2e^{-1}=0.74$. (3) 1차 섭동: $c_1=-\dfrac{V_{10}}{\hbar\omega}(e^{i\omega t}-1)$, $V_{10}=-eE_0x_0/\sqrt2$. $\lvert c_1\rvert^2=\dfrac{4V_{10}^2}{\hbar^2\omega^2}\sin^2\dfrac{\omega t}{2}$ 의 평균은 $\dfrac{2V_{10}^2}{\hbar^2\omega^2}=\dfrac{e^2E_0^2x_0^2}{\hbar^2\omega^2}=\dfrac{e^2E_0^2}{m\hbar\omega^3}$. 이것은 '옮겨진 바닥 상태'의 기준에서 본 결맞는 상태가 원래 바닥 상태 기준으로 출렁이는 것이다(양자역학 4).
+
+</details>
+
+**7.** 수소의 라이먼 α 전이에서 열복사 속 유도 방출률이 자발 방출률과 같아지는 온도를 구하시오. 태양 표면(약 5800 K)에서 그 비는 얼마인가?
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** $1.7\times10^5\ \mathrm{K}$, 약 $1\times10^{-9}$
+
+$\bar n=1$ 이면 $e^{\hbar\omega_0/k_\mathrm{B}T}=2$, $T=\hbar\omega_0/(k_\mathrm{B}\ln2)=10.2\times1.602\times10^{-19}/(1.381\times10^{-23}\times0.693)=1.7\times10^5\ \mathrm{K}$. 5800 K 에서 $\bar n=e^{-20.4}=1.4\times10^{-9}$. 광학 전이에서는 별 표면에서도 자발 방출이 지배한다.
+
+</details>
+
+**8.** 공명에서 세기가 시간에 따라 변하는 펄스 $\Omega(t)$ (실수)를 쪼인다. (1) 회전파 근사의 식이 $c_b(t)=-i\sin[\theta(t)/2]$, $\theta(t)=\int_{-\infty}^t\Omega\,dt'$ 로 풀림을 보이시오. (2) $\Omega(t)=\Omega_0e^{-t^2/T^2}$, $T=10\ \mathrm{ns}$ 인 펄스가 $\pi$ 펄스가 되는 $\Omega_0$ 를 구하시오. (3) 이 펄스를 1차 섭동 이론으로 계산하면 확률이 얼마로 나오는가?
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (2) $1.77\times10^8\ \mathrm{s^{-1}}$ (3) $\pi^2/4=2.47$ (엉터리)
+
+(1) $\Delta=0$ 이면 $\dot c_a=-\tfrac i2\Omega c_b$, $\dot c_b=-\tfrac i2\Omega c_a$. $c_a=\cos(\theta/2)$, $c_b=-i\sin(\theta/2)$ 를 넣으면 $\dot\theta=\Omega$ 로 만족한다. 확률은 펄스 모양과 상관없이 **펄스 넓이** $\theta$ 만으로 정해진다. (2) $\sqrt\pi\,\Omega_0T=\pi$ 에서 $\Omega_0=\sqrt\pi/T=1.77\times10^8\ \mathrm{s^{-1}}$. (3) 1차: $\lvert c_b\rvert^2=\theta^2/4=\pi^2/4$. 확률이 1 을 넘으므로 이 세기에서는 섭동 이론을 쓸 수 없다.
+
+</details>
+
+**9.** 부피 $1.0\ \mathrm{cm^3}$ 상자 속 자유 전자(스핀 제외)의 상태 밀도를 운동 에너지 1.0 eV 에서 구하시오($\mathrm{eV^{-1}}$ 단위). 이 값이 광이온화의 황금률에서 '연속 상태'로 다룰 근거가 되는 까닭을 설명하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** $3.4\times10^{21}\ \mathrm{eV^{-1}}$
+
+$g=\mathcal Vm_e\sqrt{2m_eE}/2\pi^2\hbar^3=2.1\times10^{40}\ \mathrm{J^{-1}}=3.4\times10^{21}\ \mathrm{eV^{-1}}$. 준위 간격이 $3\times10^{-22}\ \mathrm{eV}$ 로, 되살아남 시간 $2\pi\hbar/\delta$ 가 수 초 이상이 되어 실험의 어떤 시간보다 길고, 봉우리 폭($\sim\hbar/t$)에 엄청난 수의 상태가 든다. 상자 부피는 결과에서 지워진다(행렬 원소의 정규화 인자 $1/\mathcal V$ 와 상쇄).
+
+</details>
+
+### 융합·서술형
+
+**10.** "원자만 양자화하고 빛을 고전적인 장으로 둔 이론으로는 어두운 곳에서 들뜬 원자가 빛을 내는 것을 설명할 수 없다." 이 주장을 (1) 계수의 운동 방정식 (2) 쌍극자 기댓값 (3) 방출률 $A(\bar n+1)$ 의 세 관점에서 논하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**모범 답안** (1) $\mathbf E=0$ 이면 $\hat H'=0$ 이고 $\dot c_n=0$ 이므로 $\lvert b\rangle$ 은 영원히 남는다. (2) 순수한 $\lvert b\rangle$ 의 쌍극자 기댓값은 반전성 때문에 0 이어서 고전적으로 복사할 원천도 없다. 중첩 상태가 되면 진폭 $2\lvert c_ac_b\rvert\lvert\boldsymbol{\wp}\rvert$ 로 진동하고 그 고전 복사는 크기가 맞지만, 처음의 중첩을 만들 무언가가 필요하다. (3) 빛을 양자화하면 방출 행렬 원소에 $\sqrt{n+1}$ 이 들어가 $n=0$ 에서도 비율 $A$ 가 남는다. 이것이 진공 요동의 효과이고, 아인슈타인의 열평형 논증은 바로 이 '+1' 이 있어야 플랑크 분포와 맞는다는 것을 보였다.
+
+**채점 포인트** ① 장이 없으면 계수가 변하지 않음 ② 정상 상태의 쌍극자 기댓값 0 과 중첩의 진동 ③ $\sqrt{n+1}$ 과 진공 요동 ④ 아인슈타인 논증과의 연결
+
+</details>
+
+**11.** 전자기학 9 의 고전 전자 진동자는 에너지 감쇠율 $\Gamma_\mathrm{cl}=e^2\omega_0^2/6\pi\varepsilon_0m_ec^3$ 을 가진다. (1) $A=3(g_a/g_b)f_{ab}\Gamma_\mathrm{cl}$ 을 ⑥의 진동자 세기 정의와 $A$ 의 식에서 보이시오($g_a\sum_b=g_b\sum_a$ 를 쓴다). (2) 수소 라이먼 α 에서 $\Gamma_\mathrm{cl}$ 을 계산하고 $f=0.416$, $g_a=1$, $g_b=3$ 으로 $A$ 를 구해 예제 9 와 비교하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (2) $\Gamma_\mathrm{cl}=1.51\times10^9\ \mathrm{s^{-1}}$, $A=0.416\Gamma_\mathrm{cl}=6.27\times10^8\ \mathrm{s^{-1}}$ (예제 9 와 같다)
+
+(1) 위 상태 하나에서 $A=\dfrac{\omega_0^3e^2}{3\pi\varepsilon_0\hbar c^3}\sum_a\lvert\mathbf r_{ab}\rvert^2$. 모든 상태 쌍의 합에서 $g_b\sum_a\lvert\mathbf r\rvert^2=g_a\sum_b\lvert\mathbf r\rvert^2=g_a\dfrac{3\hbar}{2m_e\omega_0}f_{ab}$. 넣으면 $A=\dfrac{g_a}{g_b}f_{ab}\dfrac{e^2\omega_0^2}{2\pi\varepsilon_0m_ec^3}=3\dfrac{g_a}{g_b}f_{ab}\Gamma_\mathrm{cl}$. (2) $\omega_0=1.550\times10^{16}\ \mathrm{s^{-1}}$ 를 넣는다. 양자 원자의 방출은 고전 진동자보다 약하다 — 흡수 세기를 이웃 전이들이 나누어 가지기 때문이다(모든 전이의 $f$ 의 합은 1, 토머스–라이헤–쿤 합 규칙).
+
+**채점 포인트** ① 축퇴 합의 바꿈 ② 인수 3 과 $g$ 비 ③ 수치 대입과 예제 9 와의 일치 ④ $f<1$ 의 해석
+
+</details>
+
+**12.** 두 준위만 가진 원자 기체에 아무리 센 비결맞는 빛을 쪼여도 빛을 증폭할 수 없는 까닭을 $B_{ab}=B_{ba}$ 로 설명하고, 유도 방출이 '빛을 키운다'는 말이 무엇을 뜻하는지(광자의 방식) 쓰시오. 레이저가 셋째 준위를 쓰는 까닭을 한 문장으로 덧붙이시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**모범 답안** 지나가는 빛의 알짜 변화율은 $(N_b-N_a)B\rho$ 에 비례한다. 빛이 세지면 위로 가는 흐름과 아래로 오는 흐름이 함께 커져 $N_b\to N_a$ 로 다가갈 뿐 $N_b>N_a$ 가 되지 않으므로 알짜 흡수가 0 에 가까워질 뿐(포화) 증폭이 되지 않는다. 유도 방출로 생긴 광자는 들어온 광자와 같은 진동수·방향·편광·위상의 방식에 더해지므로, $N_b>N_a$ 이면 같은 빛이 결맞게 커진다. 레이저는 다른 준위를 거쳐 위 준위를 채우고 아래 준위를 비워 밀도 반전을 만든다(비율 방정식은 광학 6).
+
+**채점 포인트** ① 알짜율 $(N_b-N_a)B\rho$ ② 포화와 반전 불가 ③ 같은 방식의 광자 ④ 셋째 준위의 역할
+
+</details>
+
+### 실력 다지기
+
+**13.** 수소의 3s 와 3d 는 모두 2p 로만 떨어진다. 지름 적분은 $\int R_{21}R_{30}r^3dr=0.938\,a_0$, $\int R_{21}R_{32}r^3dr=4.748\,a_0$ 이다. 각 인자는 위 상태 하나에서 아래 준위의 모든 $m$ 으로의 합을 취하면 s → p 가 1, d → p 가 2/5 이다. 두 상태의 자발 방출률과 수명을 구하고, 발머 α 선을 이루는 세 전이(3s → 2p, 3p → 2s, 3d → 2p) 가운데 어느 상태의 수명이 가장 긴지 쓰시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** 3s: $6.3\times10^6\ \mathrm{s^{-1}}$, 158 ns. 3d: $6.5\times10^7\ \mathrm{s^{-1}}$, 15.5 ns. 3s 가 가장 길다(3p 5.27 ns).
+
+$\hbar\omega_0=1.89\ \mathrm{eV}$ ($\omega_0=2.87\times10^{15}\ \mathrm{s^{-1}}$). 3s: $\sum\lvert\boldsymbol{\wp}\rvert^2=0.938^2e^2a_0^2=0.880\,e^2a_0^2$. 3d: $\tfrac25\times4.748^2=9.02\,e^2a_0^2$. $A=\omega_0^3\sum\lvert\boldsymbol{\wp}\rvert^2/(3\pi\varepsilon_0\hbar c^3)$ 에 넣는다. 3s 는 아래로 갈 길이 하나뿐이고 지름 적분도 작아 오래 산다.
+
+<!-- 그림 요청: 문제 13 의 해설용(정답 안). 예제 10 의 붕괴 도식에 3s → 2p "6.3×10⁶ s⁻¹", 3d → 2p "6.5×10⁷ s⁻¹" 값과 수명 3s 158 ns, 3d 15.5 ns 를 채운 완성판. -->
+
+</details>
+
+**14.** 어떤 원자의 라비 진동을 측정했더니(모의 자료) 위 준위 확률이 0 과 0.64 사이를 주기 50 ns 로 오갔다. (1) $\Omega_R$, $\Omega$, $\lvert\Delta\rvert$ 를 각각 $2\pi\times$MHz 로 구하시오. (2) 이 자료만으로 $\Delta$ 의 부호를 알 수 있는가? 알아내려면 어떻게 하면 되는가?
+
+<!-- 그림 요청: 문제 14 의 모의 자료. 가로축 시간 0 ~ 150 ns, 세로축 위 준위 확률 0 ~ 1. 0.64 sin²(πt/50 ns) 를 따르는 점 30 개(작은 흩어짐 ±0.03)와 매끈한 맞춤 곡선. 봉우리(25, 75, 125 ns) 위치에 눈금. 정답 값(Ω, Δ)은 그리지 않는다. -->
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $\Omega_R/2\pi=20\ \mathrm{MHz}$, $\Omega/2\pi=16\ \mathrm{MHz}$, $\lvert\Delta\rvert/2\pi=12\ \mathrm{MHz}$ (2) 알 수 없다
+
+(1) 확률의 주기는 $2\pi/\Omega_R=50\ \mathrm{ns}$ ($\sin^2$ 의 주기). $\Omega^2/\Omega_R^2=0.64$ 에서 $\Omega=0.8\Omega_R$, $\lvert\Delta\rvert=0.6\Omega_R$. (2) 라비 공식은 $\Delta^2$ 만 포함한다. 레이저 진동수를 조금 올려 보아 진폭이 커지면(공명에 다가가면) $\Delta<0$ 이었다.
+
+</details>
+
+**15.** 루비듐 원자 빔(속력 약 300 m/s)이 지름 1.0 mm 의 약한 공명 레이저 빔을 수직으로 지난다. (1) 통과 시간 넓어짐(반치 전폭)을 구하고 (2) 자연 선폭(수명 약 26 ns)과 비교하시오. (3) 어느 쪽이 관측 선폭을 정하는가?
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) 0.27 MHz (2) 자연 선폭 6.1 MHz (3) 자연 선폭
+
+(1) 통과 시간 $t=3.3\ \mathrm{\mu s}$, 디딤 예제 1 의 $0.886/t=0.27\ \mathrm{MHz}$. (2) $1/2\pi\tau=6.1\ \mathrm{MHz}$. (3) 원자가 빔 안에 있는 동안 수명의 100 배 이상을 지내므로 $\mathrm{sinc}^2$ 폭은 묻힌다. 반대로 수명이 긴 시계 전이(초미세 전이 등)에서는 통과 시간이 선폭을 정해, 원자시계는 쪼임 시간을 늘리려 애쓴다.
+
+</details>
+
+**16. [갑작스러운 변화 근사]** 삼중 수소 원자($^3\mathrm{H}$, 전자는 1s)의 핵이 베타 붕괴로 $^3\mathrm{He}^+$ 가 된다. 붕괴는 전자의 궤도 운동보다 훨씬 빨라서 전자의 파동 함수는 그 순간 그대로이다. 새 핵($Z=2$) 둘레의 (1) 1s (2) 2s 에서 전자를 발견할 확률을 구하시오. ($\psi_{1s}^{(Z)}=\sqrt{Z^3/\pi a_0^3}\,e^{-Zr/a_0}$, $\psi_{2s}^{(Z)}=\sqrt{Z^3/8\pi a_0^3}\,(1-Zr/2a_0)e^{-Zr/2a_0}$)
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $512/729=0.702$ (2) $1/4$
+
+(1) $\langle1s^{(2)}\vert1s^{(1)}\rangle=\dfrac{\sqrt8}{\pi a_0^3}\displaystyle\int e^{-3r/a_0}4\pi r^2dr=\dfrac{\sqrt8\cdot4\cdot2}{27}=\left(\dfrac{2\sqrt2}{3}\right)^3$, 제곱 $512/729$. (2) $Z=2$ 의 2s 는 $\tfrac{1}{\sqrt\pi a_0^{3/2}}(1-r/a_0)e^{-r/a_0}$ 이고 겹침 적분 $\dfrac{4}{a_0^3}\displaystyle\int(1-r/a_0)e^{-2r/a_0}r^2dr=4\left(\dfrac14-\dfrac38\right)=-\dfrac12$, 제곱 $1/4$. 나머지 약 5 % 는 더 높은 상태와 이온화로 간다. 갑작스러운 근사는 ③의 표에서 '아주 빠름' 극한의 정확한 판이다(상태가 변할 틈이 없다).
+
+**채점 포인트** ① 파동 함수가 그대로라는 가정 ② 겹침 적분 계산 ③ 확률의 합이 1 보다 작음의 해석
+
+</details>
+
+### 도전
+
+**17. [스핀 1 의 베리 위상과 간섭]** (1) 장 방향 $\hat{\mathbf n}(\theta,\phi)$ 으로 $m=+1$ 인 스핀 1 상태 $\big(\cos^2\tfrac\theta2,\ \sqrt2e^{i\phi}\sin\tfrac\theta2\cos\tfrac\theta2,\ e^{2i\phi}\sin^2\tfrac\theta2\big)$ 의 베리 위상이 $-\Omega_\text{입체}$ 임을 보이시오. (2) 스핀 1/2 원자 빔을 둘로 나누어 한쪽은 $\theta=60^\circ$, 다른 쪽은 $\theta=120^\circ$ 의 원뿔을 따라 장을 단열적으로 돌린 뒤 합친다. 두 경로의 장 세기와 시간이 같다면 기하학적 위상차는 얼마인가? 이 간섭 실험이 동역학적 위상과 기하학적 위상을 구별하는 원리를 설명하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $\chi^\dagger\partial_\phi\chi=i\big(2\sin^2\tfrac\theta2\cos^2\tfrac\theta2+2\sin^4\tfrac\theta2\big)=2i\sin^2\tfrac\theta2$, $\gamma=i\cdot2\pi\cdot2i\sin^2\tfrac\theta2=-2\pi(1-\cos\theta)=-\Omega_\text{입체}$ (2) $\pi$
+
+(2) $\Omega_\text{입체}$ 는 $\pi$ 와 $3\pi$ 이므로 $\gamma=-\pi/2$ 와 $-3\pi/2$, 차이 $\pi$. 장 세기와 시간이 같아 동역학적 위상 $-E t/\hbar$ 는 두 경로에서 같으므로 간섭 무늬에는 기하학적 위상차만 남아 밝은 무늬가 어두운 무늬로 바뀐다. 한 바퀴 시간을 바꾸어 무늬가 그대로이면 그 위상이 기하학적이라는 확인이 된다.
+
+**채점 포인트** ① 스피너 미분과 확률 가중 합 ② 입체각 계산 ③ 동역학적 위상의 상쇄 조건 ④ 시간 의존성으로 구별하는 실험 논리
+
+</details>
+
+**18. [오류 찾기와 실험 설계]** 학생이 "루비듐 원자에 공명 레이저를 $t=\pi/\Omega$ 동안 쪼이면 1차 섭동 이론으로 $P=\Omega^2t^2/4=\pi^2/4$ 이므로 원자가 확실히 들뜬다"고 썼다. (1) 무엇이 틀렸는지 쓰고 바른 결과를 쓰시오. (2) 수명 약 26 ns 인 이 전이에서 깨끗한 $\pi$ 펄스(펄스 길이가 수명의 1/20 이하)를 만들려면 레이저 세기가 얼마 이상이어야 하는가? 예제 2 의 값($10\ \mathrm{mW/cm^2}$ 에서 $\Omega=6.60\times10^7\ \mathrm{s^{-1}}$)을 쓰시오. (3) 이 세기에서 회전파 근사는 여전히 좋은가?
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) 섭동 이론의 적용 범위 밖, 바른 값 $P=1$ (2) 약 $13\ \mathrm{W/cm^2}$ (3) 좋다
+
+(1) $P\ll1$ 의 조건을 어겼고 확률이 1 을 넘는 값이 나왔다. 라비 공식 $\sin^2(\pi/2)=1$ 이 바른 결과이다(우연히 결론은 맞지만 수치는 틀렸다). (2) $t_\pi=\pi/\Omega\le26.2/20\ \mathrm{ns}=1.31\ \mathrm{ns}$ → $\Omega\ge2.40\times10^9\ \mathrm{s^{-1}}$. $I\propto\Omega^2$ 이므로 $I\ge10\ \mathrm{mW/cm^2}\times(2.40\times10^9/6.60\times10^7)^2=13\ \mathrm{W/cm^2}$. (3) $\omega_0=2.42\times10^{15}\ \mathrm{s^{-1}}$ 에 비해 $\Omega/\omega_0\sim10^{-6}$ 이므로 블로흐–시게르트 이동 $\Omega^2/4\omega_0\approx600\ \mathrm{s^{-1}}$ 은 무시할 만하다.
+
+**채점 포인트** ① 섭동 이론의 조건 위반 지적 ② 라비 공식으로 바른 값 ③ $\Omega\propto\sqrt I$ 를 써서 세기 계산 ④ 회전파 근사의 정량 점검
+
+</details>
+
+---
+
+## 📝 한눈에 정리
+
+### 핵심 요약
+
+- 시간에 따라 변하는 섭동이 있으면 $\Psi=\sum c_n\psi_ne^{-iE_nt/\hbar}$ 의 계수가 $i\hbar\dot c_m=\sum_nH'_{mn}e^{i\omega_{mn}t}c_n$ 을 따른다(근사 없음). 전이를 만드는 것은 비대각 행렬 원소이다.
+- 사인꼴 구동의 2준위계는 회전파 근사에서 정확히 풀려 라비 공식 $P=\dfrac{\Omega^2}{\Omega^2+\Delta^2}\sin^2\dfrac{\Omega_Rt}{2}$ 가 된다. 스핀 자기 공명(양자역학 7)과 수학이 같다.
+- 1차 섭동 이론의 전이 진폭은 섭동의 전이 진동수 성분 $-(i/\hbar)\tilde H'_{ba}(\omega_0)$ 이다. 느린 섭동은 단열 극한, 빠른 섭동은 갑작스러운 극한을 준다.
+- 사인꼴 섭동의 확률은 $\Omega^2\sin^2[(\omega_0-\omega)t/2]/(\omega_0-\omega)^2$: 공명 폭 $\sim2\pi/t$ (에너지–시간), $P\ll1$ (공명에서 $\Omega t\lesssim1$) 일 때만 맞는다.
+- 비결맞는 빛에서는 확률을 더해 전이율이 일정해진다: $R=B\rho(\omega_0)$, $B=\pi\lvert\boldsymbol{\wp}\rvert^2/3\varepsilon_0\hbar^2$ (방향·편광 평균 1/3, $\rho(\omega)$ 기준). 흡수와 유도 방출의 계수는 같다.
+- 열평형 논증에서 $A/B=\hbar\omega_0^3/\pi^2c^3$, $A=\omega_0^3\lvert\boldsymbol{\wp}\rvert^2/3\pi\varepsilon_0\hbar c^3$. 유도/자발 = $\bar n$, 방출 $\propto\bar n+1$ ('+1' 은 진공 요동).
+- 수소 2p → 1s: $A=6.27\times10^8\ \mathrm{s^{-1}}$, $\tau=1.60\ \mathrm{ns}$, 자연 선폭 100 MHz. 선 모양은 반치 전폭 $1/\tau$ 의 로런츠 함수이다.
+- E1 선택 규칙: 반전성 바뀜, $\Delta l=\pm1$, $\Delta m=0,\pm1$, $\Delta S=0$. 2s 는 E1 으로 갈 곳이 없어 두 광자로 약 0.12 s 만에 붕괴하는 준안정 상태이다.
+- 페르미 황금률 $R=(2\pi/\hbar)\lvert V_{fi}\rvert^2g(E_f)$ 는 연속 상태로의 전이율이며, 처음 상태는 지수 붕괴한다.
+- 단열 변화에서 계는 순간 고유 상태를 따라가며 기하학적 위상을 얻는다. 스핀 1/2 은 입체각의 절반 $\mp\Omega_\text{입체}/2$.
+
+| 주요 식 | 쓰임 |
+|---|---|
+| $c_b^{(1)}=-\dfrac{i}{\hbar}\displaystyle\int_0^tH'_{ba}e^{i\omega_0t'}dt'$ | 1차 전이 진폭 |
+| $\Omega=\lvert\boldsymbol{\wp}\cdot\hat{\boldsymbol\varepsilon}\rvert E_0/\hbar$, $\Omega_R=\sqrt{\Omega^2+\Delta^2}$ | 라비 진동 |
+| $P\approx\Omega^2\dfrac{\sin^2[(\omega_0-\omega)t/2]}{(\omega_0-\omega)^2}$ | 약한 사인꼴 섭동 |
+| $B_{ab}=B_{ba}=\dfrac{\pi\lvert\boldsymbol{\wp}\rvert^2}{3\varepsilon_0\hbar^2}$ ($\rho(\omega)$ 기준; $\rho(\nu)$ 기준은 $1/2\pi$ 배) | 흡수·유도 방출 |
+| $A=\dfrac{\omega_0^3\lvert\boldsymbol{\wp}\rvert^2}{3\pi\varepsilon_0\hbar c^3}$, $\tau=1/\sum A_i$ | 자발 방출, 수명 |
+| $\mathcal{L}(\omega)=\dfrac{\Gamma/2\pi}{(\omega-\omega_0)^2+\Gamma^2/4}$, $\Gamma=1/\tau$ | 자연 선 모양 |
+| $R=\dfrac{2\pi}{\hbar}\lvert V_{fi}\rvert^2g(E_f)$ | 페르미 황금률 |
+| $\gamma_n=i\oint\langle n\vert\nabla_{\mathbf R}n\rangle\cdot d\mathbf R$ | 베리 위상 |
+
+### 핵심 용어
+
+| 용어 | 뜻 |
+|---|---|
+| 시간 의존 섭동 이론 | 시간에 따라 변하는 작은 섭동에 의한 계수의 변화를 차수별로 구하는 방법 |
+| 라비 진동(Rabi oscillation) | 진동하는 장 속 2준위계가 두 상태 사이를 주기적으로 오가는 것 |
+| 라비 진동수 $\Omega$ | 공명에서 그 진동의 각진동수, $\lvert\boldsymbol{\wp}\cdot\hat{\boldsymbol\varepsilon}\rvert E_0/\hbar$ |
+| 어긋남(detuning) $\Delta$ | 구동 진동수와 전이 진동수의 차 $\omega-\omega_0$ |
+| 회전파 근사 | $\omega_0+\omega$ 로 빨리 도는 항을 버리는 근사 |
+| $\pi$ 펄스 | 펄스 넓이 $\int\Omega dt=\pi$ 인 펄스, 아래 상태를 위 상태로 완전히 옮긴다 |
+| 전기 쌍극자 근사 | 원자 위에서 빛의 전기장이 균일하다고 보고 $-q\mathbf r\cdot\mathbf E$ 만 남기는 근사 |
+| 쌍극자 행렬 원소 $\boldsymbol{\wp}$ | $q\langle b\vert\hat{\mathbf r}\vert a\rangle$, 전이 쌍극자 모멘트 |
+| 유도 방출 | 빛이 위 상태 원자를 아래로 내리며 같은 방식의 광자를 더하는 과정 |
+| 자발 방출 | 빛이 없어도 일어나는 방출, 진공 요동의 효과 |
+| 아인슈타인 계수 $A$, $B$ | 자발 방출률과, 흡수·유도 방출률을 스펙트럼 에너지 밀도로 나눈 값 |
+| 자연 선폭 | 들뜬 상태의 유한한 수명이 만드는 로런츠 선의 폭 $1/2\pi\tau$ |
+| 진동자 세기 | 양자 전이가 고전 전자 진동자 몇 개 분의 세기로 빛과 결합하는지 나타내는 수 |
+| 준안정 상태 | 쌍극자 전이가 금지되어 수명이 아주 긴 들뜬 상태(수소 2s) |
+| 페르미 황금률 | 연속 상태로의 전이율 $(2\pi/\hbar)\lvert V_{fi}\rvert^2g(E_f)$ |
+| 단열 정리 | 충분히 느린 변화에서 계가 순간 고유 상태를 따라간다는 정리 |
+| 베리 위상 | 매개변수가 닫힌 고리를 돌 때 경로에만 의존해 남는 기하학적 위상 |
+
+### 다음 단원으로
+
+이 단원은 처음 상태와 나중 상태가 모두 **에너지 고유 상태**인 전이를 다뤘고, 나중 상태가 연속일 때 페르미 황금률을 얻었다. 다음 단원 「산란 이론과 양자역학의 기초 문제」에서는 그 연속 상태 자체가 주인공이 된다. 들어오는 평면파가 퍼텐셜에 부딪혀 나가는 구면파의 세기를 산란 진폭과 미분 단면적으로 나타내고, 황금률을 평면파 상태 사이에 쓰면 그대로 **보른 근사**가 된다는 것을 보게 된다. 이어서 두 입자의 얽힘과 측정의 문제로, 양자역학의 기초를 다시 묻는다.
