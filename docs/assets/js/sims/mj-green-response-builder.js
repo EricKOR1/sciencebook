@@ -1,7 +1,7 @@
 /* 고전역학 2 진동: 그린 함수로 쌓는 응답 — 힘을 짧은 충격 막대로 나누고 각 막대의 응답 G(t − t′)F(t′)Δt′ 를 더한다 */
 Sims.register('mj-green-response-builder', {
   title: '그린 함수로 쌓는 응답 — x(t) = Σ G(t − t′) F(t′) Δt′',
-  caption: '힘의 모양을 고르고 재생해 보자. 위 칸의 힘은 짧은 충격 막대들로 나뉘어 있고, 재생하면 막대 하나하나의 응답(옅은 곡선, 각각 감쇠 사인꼴)이 차례로 더해지며 전체 응답 x(t)(굵은 선)가 쌓인다. 네모 펄스에서는 폭 τ/T₀ 를 바꾸며 펄스가 끝난 뒤 남는 진동 진폭이 오른쪽 곡선 2|sin(πτ/T₀)|(감쇠 무시) 위의 어디에 오는지 보자. τ = T₀ 이면 켤 때 생긴 진동을 끌 때 지운다. 충격 둘에서는 간격과 둘째 충격의 크기로, 주기 충격 열에서는 T_d/T₀ 로 진동을 지우거나 키워 볼 수 있다. 단위: T₀ = 2π/ω₀ = 1, m = 1. 충격은 크기 I₀ 단위로 x 를 I₀/(mω₀) 로, 펄스·계단 힘은 크기 F₀ 로 x 를 F₀/k 로 나타냈다. 연속한 힘은 폭 T₀/40 인 막대로 나누었다.',
+  caption: '힘의 모양을 고르고 재생해 보자. 위 칸의 힘은 짧은 충격 막대들로 나뉘어 있고, 재생하면 막대 하나하나의 응답(옅은 곡선, 각각 감쇠 사인꼴)이 차례로 더해지며 전체 응답 x(t)(굵은 선)가 쌓인다. 네모 펄스에서는 폭 τ/T₀ 를 바꾸며 펄스가 끝난 뒤 남는 진동 진폭이 오른쪽 곡선 2|sin(πτ/T₀)|(감쇠 무시) 위의 어디에 오는지 보자. τ = T₀ 이면 켤 때 생긴 진동을 끌 때 지운다. 예제 10 조건 단추는 감쇠가 아주 약한 Q = 50 으로 두므로, 남은 진폭이 감쇠 없는 값 2(원고의 2F₀/k = 0.100 m)보다 조금 작은 약 1.97 로 읽힌다(펄스 동안의 감쇠 몫). 충격 둘에서는 간격과 둘째 충격의 크기로, 주기 충격 열에서는 T_d/T₀ 로 진동을 지우거나 키워 볼 수 있다. 단위: T₀ = 2π/ω₀ = 1, m = 1. 충격은 크기 I₀ 단위로 x 를 I₀/(mω₀) 로, 펄스·계단 힘은 크기 F₀ 로 x 를 F₀/k 로 나타냈다. 연속한 힘은 폭 T₀/40 인 막대로 나누었다.',
   init: function (api) {
     var TAU = 2 * Math.PI, W0 = TAU, TW = 8, H = 1 / 40;
     var st = { shape: 'pulse', Q: 20, dt: 0.5, r2: 1, tau: 0.5, td: 1, k: 0 };
@@ -29,7 +29,7 @@ Sims.register('mj-green-response-builder', {
     var ctl = { one: [], two: [lab(sDt), lab(sR2)], pulse: [lab(sTau)], step: [], train: [lab(sTd)] };
     var gP = api.group();
     api.button('예제 10 조건 (τ = T₀/2, 감쇠 거의 없음)', function () { setShape('pulse'); sQ.set(50); sTau.set(0.5); }, { parent: gP });
-    api.button('문제 15 조건 (Q = 10)', function () { setShape('two'); sQ.set(10); }, { parent: gP });
+    api.button('문제 15 조건 (Q = 10)', function () { setShape('two'); sQ.set(10); sDt.set(0.25); sR2.set(1); }, { parent: gP });
     var gC = api.group();
     var playBtn = api.button('재생', function () { if (loop.wanted) loop.pause(); else { if (st.k >= imp.length) { st.k = 0; acc = 0; } loop.play(); } upd(); }, { parent: gC, primary: true });
     api.button('처음부터', function () { st.k = 0; acc = 0; draw(); }, { parent: gC });

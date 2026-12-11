@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 350" role="img" aria-labelledby="t-emag-9-uniform-charge-field-lines d-emag-9-uniform-charge-field-lines">
+  <title id="t-emag-9-uniform-charge-field-lines">그림 전자기학 9-4 등속 운동하는 양전하의 전기장선</title>
+  <desc id="d-emag-9-uniform-charge-field-lines">같은 양전하가 +x 방향으로 β = 0, 0.6, 0.9 로 등속 운동할 때 현재 위치에서 곧게 뻗는 장선 16개. 장선의 밀도를 각 방향의 장 세기 (1 − β²)/(1 − β² sin²ψ)^{3/2} 에 비례하게 배치했다. β 가 커질수록 진행 방향(±x) 쪽은 성기고 옆(ψ = 90°) 쪽에 장선이 몰려, 진행 방향에 수직인 납작한 원반 꼴이 된다. β = 0.9 에서 앞쪽 장은 쿨롱 장의 0.19 배, 옆은 2.29 배이다.</desc>
+  <style>
+    .e9uc-ax{stroke:var(--fig-ink);stroke-width:1.4;fill:none}
+    .e9uc-grid{stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:3 4;fill:none}
+    .e9uc-t{font-size:15px;fill:var(--fig-ink)}
+    .e9uc-s{font-size:15px;fill:var(--fig-muted)}
+    .e9uc-b{font-size:15px;fill:var(--fig-ink);font-weight:700}
+    .e9uc-tk{stroke:var(--fig-ink);stroke-width:1.2}
+    .e9uc-ink{stroke:var(--fig-ink);stroke-width:2.2;fill:none}
+    .e9uc-inkd{stroke:var(--fig-ink);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9uc-inkth{stroke:var(--fig-ink);stroke-width:1.2;fill:none}
+    .e9uc-fink{fill:var(--fig-ink);stroke:none}
+    .e9uc-tink{font-size:15px;fill:var(--fig-ink)}
+    .e9uc-muted{stroke:var(--fig-muted);stroke-width:2.2;fill:none}
+    .e9uc-mutedd{stroke:var(--fig-muted);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9uc-mutedth{stroke:var(--fig-muted);stroke-width:1.2;fill:none}
+    .e9uc-fmuted{fill:var(--fig-muted);stroke:none}
+    .e9uc-tmuted{font-size:15px;fill:var(--fig-muted)}
+    .e9uc-line{stroke:var(--fig-line);stroke-width:2.2;fill:none}
+    .e9uc-lined{stroke:var(--fig-line);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9uc-lineth{stroke:var(--fig-line);stroke-width:1.2;fill:none}
+    .e9uc-fline{fill:var(--fig-line);stroke:none}
+    .e9uc-tline{font-size:15px;fill:var(--fig-line)}
+    .e9uc-blue{stroke:var(--fig-blue);stroke-width:2.2;fill:none}
+    .e9uc-blued{stroke:var(--fig-blue);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9uc-blueth{stroke:var(--fig-blue);stroke-width:1.2;fill:none}
+    .e9uc-fblue{fill:var(--fig-blue);stroke:none}
+    .e9uc-tblue{font-size:15px;fill:var(--fig-blue)}
+    .e9uc-red{stroke:var(--fig-red);stroke-width:2.2;fill:none}
+    .e9uc-redd{stroke:var(--fig-red);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9uc-redth{stroke:var(--fig-red);stroke-width:1.2;fill:none}
+    .e9uc-fred{fill:var(--fig-red);stroke:none}
+    .e9uc-tred{font-size:15px;fill:var(--fig-red)}
+    .e9uc-green{stroke:var(--fig-green);stroke-width:2.2;fill:none}
+    .e9uc-greend{stroke:var(--fig-green);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9uc-greenth{stroke:var(--fig-green);stroke-width:1.2;fill:none}
+    .e9uc-fgreen{fill:var(--fig-green);stroke:none}
+    .e9uc-tgreen{font-size:15px;fill:var(--fig-green)}
+    .e9uc-amber{stroke:var(--fig-amber);stroke-width:2.2;fill:none}
+    .e9uc-amberd{stroke:var(--fig-amber);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9uc-amberth{stroke:var(--fig-amber);stroke-width:1.2;fill:none}
+    .e9uc-famber{fill:var(--fig-amber);stroke:none}
+    .e9uc-tamber{font-size:15px;fill:var(--fig-amber)}
+    .e9uc-violet{stroke:var(--fig-violet);stroke-width:2.2;fill:none}
+    .e9uc-violetd{stroke:var(--fig-violet);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9uc-violetth{stroke:var(--fig-violet);stroke-width:1.2;fill:none}
+    .e9uc-fviolet{fill:var(--fig-violet);stroke:none}
+    .e9uc-tviolet{font-size:15px;fill:var(--fig-violet)}
+    .e9uc-teal{stroke:var(--fig-teal);stroke-width:2.2;fill:none}
+    .e9uc-teald{stroke:var(--fig-teal);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9uc-tealth{stroke:var(--fig-teal);stroke-width:1.2;fill:none}
+    .e9uc-fteal{fill:var(--fig-teal);stroke:none}
+    .e9uc-tteal{font-size:15px;fill:var(--fig-teal)}
+    .e9uc-accent{stroke:var(--fig-accent);stroke-width:2.2;fill:none}
+    .e9uc-accentd{stroke:var(--fig-accent);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9uc-accentth{stroke:var(--fig-accent);stroke-width:1.2;fill:none}
+    .e9uc-faccent{fill:var(--fig-accent);stroke:none}
+    .e9uc-taccent{font-size:15px;fill:var(--fig-accent)}
+    .e9uc-softblue{fill:var(--fig-soft-blue);stroke:none}
+    .e9uc-softred{fill:var(--fig-soft-red);stroke:none}
+    .e9uc-softgreen{fill:var(--fig-soft-green);stroke:none}
+    .e9uc-softamber{fill:var(--fig-soft-amber);stroke:none}
+    .e9uc-softviolet{fill:var(--fig-soft-violet);stroke:none}
+    .e9uc-softteal{fill:var(--fig-soft-teal);stroke:none}
+    .e9uc-panel{fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1}
+    .e9uc-paper{fill:var(--fig-paper);stroke:none}
+    .e9uc-dash{stroke:var(--fig-muted);stroke-width:1.3;stroke-dasharray:5 4;fill:none}
+    .e9uc-pt{fill:var(--fig-ink);stroke:var(--fig-paper);stroke-width:1.5}
+    .e9uc-tpaper{font-size:15px;fill:var(--fig-paper);font-weight:700}
+  </style>
+  <line x1="131.8" y1="147.7" x2="222" y2="129.7" class="e9uc-red"/>
+  <path d="M188.7 136.3 L182 140.8 L180.8 134.7 Z" class="e9uc-fred"/>
+  <line x1="130" y1="143.3" x2="206.5" y2="92.2" class="e9uc-red"/>
+  <path d="M178.2 111.1 L173.8 117.8 L170.3 112.6 Z" class="e9uc-fred"/>
+  <line x1="126.7" y1="140" x2="177.8" y2="63.5" class="e9uc-red"/>
+  <path d="M158.9 91.8 L157.4 99.7 L152.2 96.2 Z" class="e9uc-fred"/>
+  <line x1="122.3" y1="138.2" x2="140.3" y2="48" class="e9uc-red"/>
+  <path d="M133.7 81.3 L135.3 89.2 L129.2 88 Z" class="e9uc-fred"/>
+  <line x1="117.7" y1="138.2" x2="99.7" y2="48" class="e9uc-red"/>
+  <path d="M106.3 81.3 L110.8 88 L104.7 89.2 Z" class="e9uc-fred"/>
+  <line x1="113.3" y1="140" x2="62.2" y2="63.5" class="e9uc-red"/>
+  <path d="M81.1 91.8 L87.8 96.2 L82.6 99.7 Z" class="e9uc-fred"/>
+  <line x1="110" y1="143.3" x2="33.5" y2="92.2" class="e9uc-red"/>
+  <path d="M61.8 111.1 L69.7 112.6 L66.2 117.8 Z" class="e9uc-fred"/>
+  <line x1="108.2" y1="147.7" x2="18" y2="129.7" class="e9uc-red"/>
+  <path d="M51.3 136.3 L59.2 134.7 L58 140.8 Z" class="e9uc-fred"/>
+  <line x1="108.2" y1="152.3" x2="18" y2="170.3" class="e9uc-red"/>
+  <path d="M51.3 163.7 L58 159.2 L59.2 165.3 Z" class="e9uc-fred"/>
+  <line x1="110" y1="156.7" x2="33.5" y2="207.8" class="e9uc-red"/>
+  <path d="M61.8 188.9 L66.2 182.2 L69.7 187.4 Z" class="e9uc-fred"/>
+  <line x1="113.3" y1="160" x2="62.2" y2="236.5" class="e9uc-red"/>
+  <path d="M81.1 208.2 L82.6 200.3 L87.8 203.8 Z" class="e9uc-fred"/>
+  <line x1="117.7" y1="161.8" x2="99.7" y2="252" class="e9uc-red"/>
+  <path d="M106.3 218.7 L104.7 210.8 L110.8 212 Z" class="e9uc-fred"/>
+  <line x1="122.3" y1="161.8" x2="140.3" y2="252" class="e9uc-red"/>
+  <path d="M133.7 218.7 L129.2 212 L135.3 210.8 Z" class="e9uc-fred"/>
+  <line x1="126.7" y1="160" x2="177.8" y2="236.5" class="e9uc-red"/>
+  <path d="M158.9 208.2 L152.2 203.8 L157.4 200.3 Z" class="e9uc-fred"/>
+  <line x1="130" y1="156.7" x2="206.5" y2="207.8" class="e9uc-red"/>
+  <path d="M178.2 188.9 L170.3 187.4 L173.8 182.2 Z" class="e9uc-fred"/>
+  <line x1="131.8" y1="152.3" x2="222" y2="170.3" class="e9uc-red"/>
+  <path d="M188.7 163.7 L180.8 165.3 L182 159.2 Z" class="e9uc-fred"/>
+  <circle cx="120" cy="150" r="9" class="e9uc-fred"/>
+  <text x="120" y="155" text-anchor="middle" class="e9uc-tpaper">+</text>
+  <text x="120" y="282" text-anchor="middle" class="e9uc-b">β = 0</text>
+  <text x="120" y="306" text-anchor="middle" class="e9uc-s">쿨롱 장: 고르게 퍼짐</text>
+  <line x1="371.6" y1="146.8" x2="460.1" y2="121.9" class="e9uc-red"/>
+  <path d="M427.4 131.1 L421.1 136.1 L419.5 130.1 Z" class="e9uc-fred"/>
+  <line x1="368.8" y1="141.8" x2="435.9" y2="78.9" class="e9uc-red"/>
+  <path d="M411.1 102.2 L407.9 109.5 L403.6 104.9 Z" class="e9uc-fred"/>
+  <line x1="365.2" y1="139.2" x2="405" y2="56.3" class="e9uc-red"/>
+  <path d="M390.3 86.9 L389.9 94.9 L384.3 92.2 Z" class="e9uc-fred"/>
+  <line x1="361.7" y1="138.1" x2="374.8" y2="47.1" class="e9uc-red"/>
+  <path d="M369.9 80.7 L372 88.4 L365.8 87.6 Z" class="e9uc-fred"/>
+  <line x1="358.3" y1="138.1" x2="345.2" y2="47.1" class="e9uc-red"/>
+  <path d="M350.1 80.7 L354.2 87.6 L348 88.4 Z" class="e9uc-fred"/>
+  <line x1="354.8" y1="139.2" x2="315" y2="56.3" class="e9uc-red"/>
+  <path d="M329.7 86.9 L335.7 92.2 L330.1 94.9 Z" class="e9uc-fred"/>
+  <line x1="351.2" y1="141.8" x2="284.1" y2="78.9" class="e9uc-red"/>
+  <path d="M308.9 102.2 L316.4 104.9 L312.1 109.5 Z" class="e9uc-fred"/>
+  <line x1="348.4" y1="146.8" x2="259.9" y2="121.9" class="e9uc-red"/>
+  <path d="M292.6 131.1 L300.5 130.1 L298.9 136.1 Z" class="e9uc-fred"/>
+  <line x1="348.4" y1="153.2" x2="259.9" y2="178.1" class="e9uc-red"/>
+  <path d="M292.6 168.9 L298.9 163.9 L300.5 169.9 Z" class="e9uc-fred"/>
+  <line x1="351.2" y1="158.2" x2="284.1" y2="221.1" class="e9uc-red"/>
+  <path d="M308.9 197.8 L312.1 190.5 L316.4 195.1 Z" class="e9uc-fred"/>
+  <line x1="354.8" y1="160.8" x2="315" y2="243.7" class="e9uc-red"/>
+  <path d="M329.7 213.1 L330.1 205.1 L335.7 207.8 Z" class="e9uc-fred"/>
+  <line x1="358.3" y1="161.9" x2="345.2" y2="252.9" class="e9uc-red"/>
+  <path d="M350.1 219.3 L348 211.6 L354.2 212.4 Z" class="e9uc-fred"/>
+  <line x1="361.7" y1="161.9" x2="374.8" y2="252.9" class="e9uc-red"/>
+  <path d="M369.9 219.3 L365.8 212.4 L372 211.6 Z" class="e9uc-fred"/>
+  <line x1="365.2" y1="160.8" x2="405" y2="243.7" class="e9uc-red"/>
+  <path d="M390.3 213.1 L384.3 207.8 L389.9 205.1 Z" class="e9uc-fred"/>
+  <line x1="368.8" y1="158.2" x2="435.9" y2="221.1" class="e9uc-red"/>
+  <path d="M411.1 197.8 L403.6 195.1 L407.9 190.5 Z" class="e9uc-fred"/>
+  <line x1="371.6" y1="153.2" x2="460.1" y2="178.1" class="e9uc-red"/>
+  <path d="M427.4 168.9 L419.5 169.9 L421.1 163.9 Z" class="e9uc-fred"/>
+  <circle cx="360" cy="150" r="9" class="e9uc-fred"/>
+  <text x="360" y="155" text-anchor="middle" class="e9uc-tpaper">+</text>
+  <text x="360" y="282" text-anchor="middle" class="e9uc-b">β = 0.6</text>
+  <text x="360" y="306" text-anchor="middle" class="e9uc-s">앞쪽 1/γ², 옆 γ</text>
+  <line x1="330" y1="250" x2="382.8" y2="250" class="e9uc-ink"/>
+  <path d="M390 250 L381.7 253.5 L381.7 246.5 Z" class="e9uc-fink"/>
+  <text x="396" y="255" class="e9uc-t"><tspan font-weight="700">v</tspan></text>
+  <line x1="609.6" y1="142.8" x2="683.3" y2="87.7" class="e9uc-red"/>
+  <path d="M656 108.1 L652 115 L648.3 110 Z" class="e9uc-fred"/>
+  <line x1="604.9" y1="139" x2="642.4" y2="55" class="e9uc-red"/>
+  <path d="M628.5 86.1 L628.4 94.1 L622.7 91.5 Z" class="e9uc-fred"/>
+  <line x1="602.5" y1="138.3" x2="621.5" y2="48.2" class="e9uc-red"/>
+  <path d="M614.5 81.5 L616 89.4 L609.9 88.1 Z" class="e9uc-fred"/>
+  <line x1="600.8" y1="138" x2="606.7" y2="46.2" class="e9uc-red"/>
+  <path d="M604.5 80.1 L607.1 87.7 L600.9 87.3 Z" class="e9uc-fred"/>
+  <line x1="599.2" y1="138" x2="593.3" y2="46.2" class="e9uc-red"/>
+  <path d="M595.5 80.1 L599.1 87.3 L592.9 87.7 Z" class="e9uc-fred"/>
+  <line x1="597.5" y1="138.3" x2="578.5" y2="48.2" class="e9uc-red"/>
+  <path d="M585.5 81.5 L590.1 88.1 L584 89.4 Z" class="e9uc-fred"/>
+  <line x1="595.1" y1="139" x2="557.6" y2="55" class="e9uc-red"/>
+  <path d="M571.5 86.1 L577.3 91.5 L571.6 94.1 Z" class="e9uc-fred"/>
+  <line x1="590.4" y1="142.8" x2="516.7" y2="87.7" class="e9uc-red"/>
+  <path d="M544 108.1 L551.7 110 L548 115 Z" class="e9uc-fred"/>
+  <line x1="590.4" y1="157.2" x2="516.7" y2="212.3" class="e9uc-red"/>
+  <path d="M544 191.9 L548 185 L551.7 190 Z" class="e9uc-fred"/>
+  <line x1="595.1" y1="161" x2="557.6" y2="245" class="e9uc-red"/>
+  <path d="M571.5 213.9 L571.6 205.9 L577.3 208.5 Z" class="e9uc-fred"/>
+  <line x1="597.5" y1="161.7" x2="578.5" y2="251.8" class="e9uc-red"/>
+  <path d="M585.5 218.5 L584 210.6 L590.1 211.9 Z" class="e9uc-fred"/>
+  <line x1="599.2" y1="162" x2="593.3" y2="253.8" class="e9uc-red"/>
+  <path d="M595.5 219.9 L592.9 212.3 L599.1 212.7 Z" class="e9uc-fred"/>
+  <line x1="600.8" y1="162" x2="606.7" y2="253.8" class="e9uc-red"/>
+  <path d="M604.5 219.9 L600.9 212.7 L607.1 212.3 Z" class="e9uc-fred"/>
+  <line x1="602.5" y1="161.7" x2="621.5" y2="251.8" class="e9uc-red"/>
+  <path d="M614.5 218.5 L609.9 211.9 L616 210.6 Z" class="e9uc-fred"/>
+  <line x1="604.9" y1="161" x2="642.4" y2="245" class="e9uc-red"/>
+  <path d="M628.5 213.9 L622.7 208.5 L628.4 205.9 Z" class="e9uc-fred"/>
+  <line x1="609.6" y1="157.2" x2="683.3" y2="212.3" class="e9uc-red"/>
+  <path d="M656 191.9 L648.3 190 L652 185 Z" class="e9uc-fred"/>
+  <circle cx="600" cy="150" r="9" class="e9uc-fred"/>
+  <text x="600" y="155" text-anchor="middle" class="e9uc-tpaper">+</text>
+  <text x="600" y="282" text-anchor="middle" class="e9uc-b">β = 0.9</text>
+  <text x="600" y="306" text-anchor="middle" class="e9uc-s">앞쪽 0.19, 옆 2.29</text>
+  <line x1="570" y1="250" x2="622.8" y2="250" class="e9uc-ink"/>
+  <path d="M630 250 L621.7 253.5 L621.7 246.5 Z" class="e9uc-fink"/>
+  <text x="636" y="255" class="e9uc-t"><tspan font-weight="700">v</tspan></text>
+  <text x="360" y="334" text-anchor="middle" class="e9uc-s">값은 쿨롱 장 대비. 장선(16개)은 현재 위치에서 곧게 뻗고, 밀도를 그 방향의 장 세기에 비례하게 놓았다.</text>
+</svg>

@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" role="img" aria-labelledby="t-emag-9-lw-geometry d-emag-9-lw-geometry">
+  <title id="t-emag-9-lw-geometry">그림 전자기학 9-3 리에나르–비헤르트 퍼텐셜의 기하</title>
+  <desc id="d-emag-9-lw-geometry">+x 로 움직이는 전하의 지연 위치 r′ = w(t_r)(속이 빈 원)와 현재 위치 w(t)(속이 찬 원), 그 사이 거리 v(t − t_r). 지연 위치에서 관측점 r 까지의 거리는 빛이 오는 데 걸린 시간에 c 를 곱한 c(t − t_r) 이고, 그 방향의 단위 벡터가 n̂ 이다. n̂ 와 속도 β 사이의 각(주황 호)이 κ = 1 − n̂·β 를 정한다. 점선은 현재 위치에서 관측점까지. β = 0.5 로 계산한 배치이다.</desc>
+  <style>
+    .e9lw-ax{stroke:var(--fig-ink);stroke-width:1.4;fill:none}
+    .e9lw-grid{stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:3 4;fill:none}
+    .e9lw-t{font-size:15px;fill:var(--fig-ink)}
+    .e9lw-s{font-size:15px;fill:var(--fig-muted)}
+    .e9lw-b{font-size:15px;fill:var(--fig-ink);font-weight:700}
+    .e9lw-tk{stroke:var(--fig-ink);stroke-width:1.2}
+    .e9lw-ink{stroke:var(--fig-ink);stroke-width:2.2;fill:none}
+    .e9lw-inkd{stroke:var(--fig-ink);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9lw-inkth{stroke:var(--fig-ink);stroke-width:1.2;fill:none}
+    .e9lw-fink{fill:var(--fig-ink);stroke:none}
+    .e9lw-tink{font-size:15px;fill:var(--fig-ink)}
+    .e9lw-muted{stroke:var(--fig-muted);stroke-width:2.2;fill:none}
+    .e9lw-mutedd{stroke:var(--fig-muted);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9lw-mutedth{stroke:var(--fig-muted);stroke-width:1.2;fill:none}
+    .e9lw-fmuted{fill:var(--fig-muted);stroke:none}
+    .e9lw-tmuted{font-size:15px;fill:var(--fig-muted)}
+    .e9lw-line{stroke:var(--fig-line);stroke-width:2.2;fill:none}
+    .e9lw-lined{stroke:var(--fig-line);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9lw-lineth{stroke:var(--fig-line);stroke-width:1.2;fill:none}
+    .e9lw-fline{fill:var(--fig-line);stroke:none}
+    .e9lw-tline{font-size:15px;fill:var(--fig-line)}
+    .e9lw-blue{stroke:var(--fig-blue);stroke-width:2.2;fill:none}
+    .e9lw-blued{stroke:var(--fig-blue);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9lw-blueth{stroke:var(--fig-blue);stroke-width:1.2;fill:none}
+    .e9lw-fblue{fill:var(--fig-blue);stroke:none}
+    .e9lw-tblue{font-size:15px;fill:var(--fig-blue)}
+    .e9lw-red{stroke:var(--fig-red);stroke-width:2.2;fill:none}
+    .e9lw-redd{stroke:var(--fig-red);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9lw-redth{stroke:var(--fig-red);stroke-width:1.2;fill:none}
+    .e9lw-fred{fill:var(--fig-red);stroke:none}
+    .e9lw-tred{font-size:15px;fill:var(--fig-red)}
+    .e9lw-green{stroke:var(--fig-green);stroke-width:2.2;fill:none}
+    .e9lw-greend{stroke:var(--fig-green);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9lw-greenth{stroke:var(--fig-green);stroke-width:1.2;fill:none}
+    .e9lw-fgreen{fill:var(--fig-green);stroke:none}
+    .e9lw-tgreen{font-size:15px;fill:var(--fig-green)}
+    .e9lw-amber{stroke:var(--fig-amber);stroke-width:2.2;fill:none}
+    .e9lw-amberd{stroke:var(--fig-amber);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9lw-amberth{stroke:var(--fig-amber);stroke-width:1.2;fill:none}
+    .e9lw-famber{fill:var(--fig-amber);stroke:none}
+    .e9lw-tamber{font-size:15px;fill:var(--fig-amber)}
+    .e9lw-violet{stroke:var(--fig-violet);stroke-width:2.2;fill:none}
+    .e9lw-violetd{stroke:var(--fig-violet);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9lw-violetth{stroke:var(--fig-violet);stroke-width:1.2;fill:none}
+    .e9lw-fviolet{fill:var(--fig-violet);stroke:none}
+    .e9lw-tviolet{font-size:15px;fill:var(--fig-violet)}
+    .e9lw-teal{stroke:var(--fig-teal);stroke-width:2.2;fill:none}
+    .e9lw-teald{stroke:var(--fig-teal);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9lw-tealth{stroke:var(--fig-teal);stroke-width:1.2;fill:none}
+    .e9lw-fteal{fill:var(--fig-teal);stroke:none}
+    .e9lw-tteal{font-size:15px;fill:var(--fig-teal)}
+    .e9lw-accent{stroke:var(--fig-accent);stroke-width:2.2;fill:none}
+    .e9lw-accentd{stroke:var(--fig-accent);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9lw-accentth{stroke:var(--fig-accent);stroke-width:1.2;fill:none}
+    .e9lw-faccent{fill:var(--fig-accent);stroke:none}
+    .e9lw-taccent{font-size:15px;fill:var(--fig-accent)}
+    .e9lw-softblue{fill:var(--fig-soft-blue);stroke:none}
+    .e9lw-softred{fill:var(--fig-soft-red);stroke:none}
+    .e9lw-softgreen{fill:var(--fig-soft-green);stroke:none}
+    .e9lw-softamber{fill:var(--fig-soft-amber);stroke:none}
+    .e9lw-softviolet{fill:var(--fig-soft-violet);stroke:none}
+    .e9lw-softteal{fill:var(--fig-soft-teal);stroke:none}
+    .e9lw-panel{fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1}
+    .e9lw-paper{fill:var(--fig-paper);stroke:none}
+    .e9lw-dash{stroke:var(--fig-muted);stroke-width:1.3;stroke-dasharray:5 4;fill:none}
+    .e9lw-pt{fill:var(--fig-ink);stroke:var(--fig-paper);stroke-width:1.5}
+  </style>
+  <line x1="40" y1="270" x2="690" y2="270" class="e9lw-dash"/>
+  <line x1="640" y1="270" x2="693.6" y2="270" class="e9lw-ink"/>
+  <path d="M700 270 L692.6 273.1 L692.6 266.9 Z" class="e9lw-fink"/>
+  <text x="704" y="275" class="e9lw-t"><tspan font-style="italic">x</tspan></text>
+  <text x="60" y="260" class="e9lw-s">전하의 궤적</text>
+  <line x1="209.1" y1="270" x2="580" y2="30" class="e9lw-ink"/>
+  <line x1="430" y1="270" x2="580" y2="30" class="e9lw-dash"/>
+  <line x1="214.7" y1="296" x2="424.4" y2="296" class="e9lw-inkth"/>
+  <path d="M209.1 296 L215.6 293.3 L215.6 298.7 Z" class="e9lw-fink"/>
+  <path d="M430 296 L423.6 298.7 L423.6 293.3 Z" class="e9lw-fink"/>
+  <text x="319.6" y="318" text-anchor="middle" class="e9lw-t"><tspan font-style="italic">v</tspan>(<tspan font-style="italic">t</tspan> − <tspan font-style="italic">t</tspan><tspan font-size="12" dy="4">r</tspan><tspan dy="-4">&#8203;</tspan>)</text>
+  <circle cx="209.1" cy="270" r="8" class="e9lw-paper"/>
+  <circle cx="209.1" cy="270" r="8" class="e9lw-red" style="fill:var(--fig-paper)"/>
+  <circle cx="430" cy="270" r="8" class="e9lw-fred"/>
+  <text x="203.1" y="320" text-anchor="middle" class="e9lw-tred">지연 위치 <tspan font-weight="700">r</tspan>′ = <tspan font-weight="700">w</tspan>(<tspan font-style="italic">t</tspan><tspan font-size="12" dy="4">r</tspan><tspan dy="-4">&#8203;</tspan>)</text>
+  <text x="444" y="320" class="e9lw-tred">현재 위치 <tspan font-weight="700">w</tspan>(<tspan font-style="italic">t</tspan>)</text>
+  <line x1="209.1" y1="270" x2="254.5" y2="240.7" class="e9lw-blue"/>
+  <path d="M261.2 236.3 L255.6 244.6 L251.3 238.1 Z" class="e9lw-fblue"/>
+  <text x="235.2" y="238.3" text-anchor="middle" class="e9lw-tblue"><tspan font-weight="700">n̂</tspan></text>
+  <line x1="209.1" y1="270" x2="276.1" y2="270" class="e9lw-green"/>
+  <path d="M284.1 270 L274.9 273.9 L274.9 266.1 Z" class="e9lw-fgreen"/>
+  <text x="271.1" y="260" text-anchor="middle" class="e9lw-tgreen"><tspan font-weight="700">β</tspan></text>
+  <path d="M243.1 270 L242.8 265.3 L241.6 260 L239.9 255.7 L237.7 251.5" class="e9lw-amber"/>
+  <path d="M580 19 L577.3 26.3 L569.5 26.6 L575.6 31.4 L573.5 38.9 L580 34.6 L586.5 38.9 L584.4 31.4 L590.5 26.6 L582.7 26.3 Z" class="e9lw-fink"/>
+  <text x="594" y="26" class="e9lw-t">관측점 <tspan font-weight="700">r</tspan>, 시각 <tspan font-style="italic">t</tspan></text>
+  <text x="378.6" y="144" text-anchor="end" class="e9lw-t">|<tspan font-weight="700">r</tspan> − <tspan font-weight="700">r</tspan>′| = <tspan font-style="italic">c</tspan>(<tspan font-style="italic">t</tspan> − <tspan font-style="italic">t</tspan><tspan font-size="12" dy="4">r</tspan><tspan dy="-4">&#8203;</tspan>)</text>
+  <text x="494" y="180" class="e9lw-s">현재 위치에서</text>
+  <text x="494" y="200" class="e9lw-s">관측점까지</text>
+  <text x="40" y="30" class="e9lw-s">β = 0.5 로 축척을 맞춰 그림</text>
+</svg>
