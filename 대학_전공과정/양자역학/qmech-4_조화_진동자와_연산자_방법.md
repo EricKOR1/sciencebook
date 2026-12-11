@@ -312,8 +312,10 @@ $\hat{a}\lvert\nu\rangle$ 은 (0이 아니라면) 고유값이 정확히 1 작�
 디딤돌 2에서 노름은 음수가 아니다. 정규화된 $\lvert\nu\rangle$ 에 대해
 
 $$
-\big\lVert\hat{a}\lvert\nu\rangle\big\rVert^2=\langle\nu\vert\hat{a}^\dagger\hat{a}\vert\nu\rangle=\nu\ge0,\qquad
-\big\lVert\hat{a}^\dagger\lvert\nu\rangle\big\rVert^2=\langle\nu\vert\hat{a}\hat{a}^\dagger\vert\nu\rangle=\nu+1
+\begin{aligned}
+\big\lVert\hat{a}\lvert\nu\rangle\big\rVert^2&=\langle\nu\vert\hat{a}^\dagger\hat{a}\vert\nu\rangle=\nu\ge0\\
+\big\lVert\hat{a}^\dagger\lvert\nu\rangle\big\rVert^2&=\langle\nu\vert\hat{a}\hat{a}^\dagger\vert\nu\rangle=\nu+1
+\end{aligned}
 $$
 
 ($\hat{a}\hat{a}^\dagger=\hat N+1$). 따라서 모든 고유값은 $\nu\ge0$ 이다. 그런데 $\hat{a}$ 를 거듭 작용하면 고유값이 $\nu-1,\nu-2,\dots$ 로 끝없이 내려가 언젠가 음수가 된다. 이 모순을 피하는 길은 하나뿐이다. 어느 단계에서 $\hat{a}\lvert\nu_\text{min}\rangle=0$ 이 되어 사다리가 끊겨야 한다. 그러면 $\nu_\text{min}=\lVert\hat{a}\lvert\nu_\text{min}\rangle\rVert^2=0$ 이다. 바닥이 0이고 계단이 1이므로 $\nu$ 는 $0,1,2,\dots$ 의 정수이다. 위쪽은 $\lVert\hat{a}^\dagger\lvert n\rangle\rVert^2=n+1>0$ 이어서 끝없이 이어진다.
@@ -382,11 +384,11 @@ $$
 $\hat{a}\lvert0\rangle=0$ 을 위치 표현으로 쓰면
 
 $$
-\frac{1}{\sqrt2}\left(\xi+\frac{d}{d\xi}\right)\psi_0=0
-\;\Rightarrow\;
-\frac{d\psi_0}{d\xi}=-\xi\psi_0
-\;\Rightarrow\;
-\psi_0=Ce^{-\xi^2/2}
+\begin{aligned}
+&\frac{1}{\sqrt2}\left(\xi+\frac{d}{d\xi}\right)\psi_0=0\\
+&\Rightarrow\;\frac{d\psi_0}{d\xi}=-\xi\psi_0
+\;\Rightarrow\;\psi_0=Ce^{-\xi^2/2}
+\end{aligned}
 $$
 
 1계 방정식이므로 해는 상수배를 빼고 하나뿐이다. 정규화 $\int\lvert\psi_0\rvert^2dx=C^2\sqrt\pi\,x_0=1$ 에서
@@ -481,7 +483,10 @@ $$
 $\hat{a}^2$, $\hat{a}^{\dagger2}$ 는 $n$ 을 두 칸 바꾸므로 대각 원소에 기여하지 않는다. 따라서
 
 $$
-\langle x^2\rangle_n=\left(n+\tfrac12\right)x_0^2,\qquad \langle p^2\rangle_n=\left(n+\tfrac12\right)\frac{\hbar^2}{x_0^2},\qquad \langle x\rangle_n=\langle p\rangle_n=0
+\begin{gathered}
+\langle x^2\rangle_n=\left(n+\tfrac12\right)x_0^2,\qquad \langle p^2\rangle_n=\left(n+\tfrac12\right)\frac{\hbar^2}{x_0^2}\\
+\langle x\rangle_n=\langle p\rangle_n=0
+\end{gathered}
 $$
 
 준비 운동 Q1의 가우스 적분이 한 줄로 끝났다. 여기서 세 가지를 읽는다.
