@@ -1390,7 +1390,7 @@ $n=1$: $m=0$ 은 $9$, 분모 $+1$; $m=2$ 는 $9\cdot2^3=72$, 분모 $-1$; $m=4$ 
 **정답·해설**
 $m\omega^2=2Da^2$, $x_0^2=\hbar/m\omega$. ③의 식에 $c=-Da^3$, $b=\tfrac7{12}Da^4$ 를 넣는다.
 4차 1차: $\tfrac34bx_0^4(2n^2+2n+1)=\tfrac{7}{16}Da^4x_0^4(2n^2+2n+1)$.
-3차 2차: $-\dfrac{D^2a^6x_0^6}{8\hbar\omega}(30n^2+30n+11)$. $Dx_0^2a^2=\tfrac12m\omega^2x_0^2=\tfrac12\hbar\omega$ 이므로 $\dfrac{D^2a^6x_0^6}{\hbar\omega}=\tfrac14\hbar\omega\,a^2x_0^2\cdot\dfrac{\hbar\omega}{\hbar\omega}$, 곧 두 항 모두 $\epsilon\equiv\tfrac14\hbar\omega a^2x_0^2=\dfrac{\hbar^2a^2}{4m}$ 의 배수이다: 4차 1차 $=\tfrac{7}{8}\epsilon(2n^2+2n+1)$, 3차 2차 $=-\tfrac{1}{8}\epsilon(30n^2+30n+11)\cdot\tfrac{1}{1}$. 합 $=\tfrac{\epsilon}{8}\left[14n^2+14n+7-30n^2-30n-11\right]=-\tfrac{\epsilon}{8}(16n^2+16n+4)=-2\epsilon(n+\tfrac12)^2=-\dfrac{\hbar^2a^2}{2m}(n+\tfrac12)^2$.
+3차 2차: $-\dfrac{D^2a^6x_0^6}{8\hbar\omega}(30n^2+30n+11)$. $Da^2x_0^2=\tfrac12m\omega^2x_0^2=\tfrac12\hbar\omega$ 이므로 $\dfrac{D^2a^6x_0^6}{\hbar\omega}=\tfrac14\hbar\omega\,a^2x_0^2\equiv\epsilon=\dfrac{\hbar^2a^2}{4m}$ 이고, 4차 1차도 $\tfrac{7}{16}Da^4x_0^4=\tfrac78\epsilon$ 의 배수이다: 4차 1차 $=\tfrac{7}{8}\epsilon(2n^2+2n+1)$, 3차 2차 $=-\tfrac{1}{8}\epsilon(30n^2+30n+11)$. 합 $=\tfrac{\epsilon}{8}\left[14n^2+14n+7-30n^2-30n-11\right]=-\tfrac{\epsilon}{8}(16n^2+16n+4)=-2\epsilon(n+\tfrac12)^2=-\dfrac{\hbar^2a^2}{2m}(n+\tfrac12)^2$.
 분광학의 $E=hc\tilde\nu(n+\tfrac12)-hc\tilde\nu x_e(n+\tfrac12)^2$ 과 비교하면 $hc\tilde\nu x_e=\hbar^2a^2/2m$ 이다. 3차 항이 4차 항보다 비조화성에 더 크게 기여하고 부호를 정한다.
 
 **채점 포인트** ① 두 보정의 단위를 $\hbar^2a^2/4m$ 로 통일 ② $n^2$, $n$, 상수항이 모두 $(n+\tfrac12)^2$ 로 묶임 ③ $\tilde\nu x_e$ 와의 대응

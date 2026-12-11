@@ -198,7 +198,7 @@ $\hat{\boldsymbol\mu}=\gamma\hat{\mathbf S}$ 이므로 힘은 $G\gamma\hat S_z$ 
 
 $$
 \begin{aligned}
-\hat S^2\lvert\uparrow\downarrow\rangle&=\tfrac34\hbar^2\lvert\uparrow\downarrow\rangle\\
+\hat S^2\chi_\pm&=\tfrac34\hbar^2\chi_\pm\\
 \hat S_z\lvert\uparrow\rangle&=+\tfrac{\hbar}{2}\lvert\uparrow\rangle\\
 \hat S_z\lvert\downarrow\rangle&=-\tfrac{\hbar}{2}\lvert\downarrow\rangle
 \end{aligned}
