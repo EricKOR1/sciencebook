@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" role="img" aria-labelledby="t-qmech-6-degeneracy-compare d-qmech-6-degeneracy-compare">
+  <title id="t-qmech-6-degeneracy-compare">그림 양자역학 6-9 세 퍼텐셜의 준위와 축퇴 비교</title>
+  <desc id="d-qmech-6-degeneracy-compare">왼쪽: 무한 구형 우물(E/E_1s: 1s 1, 1p 2.05, 1d 3.37, 2s 4, 1f 4.95, 2p 6.05). 서로 다른 l 이 같은 높이에 오지 않아 축퇴는 같은 l 안의 2l+1 겹뿐이다. 가운데: 3차원 등방 진동자(E/ħω: 1.5 에 s, 2.5 에 p, 3.5 에 s·d, 4.5 에 p·f). l 이 2씩 다른 상태끼리 묶이고 축퇴도는 (N+1)(N+2)/2. 오른쪽: 쿨롱 퍼텐셜(E/E_R: −1 에 1s, −1/4 에 2s·2p, −1/9 에 3s·3p·3d). l 이 1씩 다른 모든 상태가 묶이고 축퇴도는 n². 상자는 서로 다른 l 이 한 준위에 묶인 것.</desc>
+  <style>
+    .q6dc-sink{fill:none;stroke:var(--fig-ink)}
+    .q6dc-fink{fill:var(--fig-ink);stroke:none}
+    .q6dc-tink{fill:var(--fig-ink)}
+    .q6dc-smuted{fill:none;stroke:var(--fig-muted)}
+    .q6dc-fmuted{fill:var(--fig-muted);stroke:none}
+    .q6dc-tmuted{fill:var(--fig-muted)}
+    .q6dc-sline{fill:none;stroke:var(--fig-line)}
+    .q6dc-fline{fill:var(--fig-line);stroke:none}
+    .q6dc-tline{fill:var(--fig-line)}
+    .q6dc-sblue{fill:none;stroke:var(--fig-blue)}
+    .q6dc-fblue{fill:var(--fig-blue);stroke:none}
+    .q6dc-tblue{fill:var(--fig-blue)}
+    .q6dc-sred{fill:none;stroke:var(--fig-red)}
+    .q6dc-fred{fill:var(--fig-red);stroke:none}
+    .q6dc-tred{fill:var(--fig-red)}
+    .q6dc-sgreen{fill:none;stroke:var(--fig-green)}
+    .q6dc-fgreen{fill:var(--fig-green);stroke:none}
+    .q6dc-tgreen{fill:var(--fig-green)}
+    .q6dc-samber{fill:none;stroke:var(--fig-amber)}
+    .q6dc-famber{fill:var(--fig-amber);stroke:none}
+    .q6dc-tamber{fill:var(--fig-amber)}
+    .q6dc-sviolet{fill:none;stroke:var(--fig-violet)}
+    .q6dc-fviolet{fill:var(--fig-violet);stroke:none}
+    .q6dc-tviolet{fill:var(--fig-violet)}
+    .q6dc-steal{fill:none;stroke:var(--fig-teal)}
+    .q6dc-fteal{fill:var(--fig-teal);stroke:none}
+    .q6dc-tteal{fill:var(--fig-teal)}
+    .q6dc-saccent{fill:none;stroke:var(--fig-accent)}
+    .q6dc-faccent{fill:var(--fig-accent);stroke:none}
+    .q6dc-taccent{fill:var(--fig-accent)}
+    .q6dc-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .q6dc-fsred{fill:var(--fig-soft-red);stroke:none}
+    .q6dc-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .q6dc-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .q6dc-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .q6dc-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .q6dc-fpaper{fill:var(--fig-paper)}
+    .q6dc-fpanel{fill:var(--fig-panel)}
+    .q6dc-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .q6dc-it{font-style:italic}
+    .q6dc-b{font-weight:600}
+  </style>
+  <line x1="60.0" y1="390.0" x2="60.0" y2="50.0" class="q6dc-sink" style="stroke-width:1.3"/>
+  <line x1="55.0" y1="390.0" x2="60.0" y2="390.0" class="q6dc-sink" style="stroke-width:1"/>
+  <text x="52.0" y="395.0" class="q6dc-tink" style="font-size:13px" text-anchor="end">0</text>
+  <line x1="55.0" y1="292.9" x2="60.0" y2="292.9" class="q6dc-sink" style="stroke-width:1"/>
+  <text x="52.0" y="297.9" class="q6dc-tink" style="font-size:13px" text-anchor="end">2</text>
+  <line x1="55.0" y1="195.7" x2="60.0" y2="195.7" class="q6dc-sink" style="stroke-width:1"/>
+  <text x="52.0" y="200.7" class="q6dc-tink" style="font-size:13px" text-anchor="end">4</text>
+  <line x1="55.0" y1="98.6" x2="60.0" y2="98.6" class="q6dc-sink" style="stroke-width:1"/>
+  <text x="52.0" y="103.6" class="q6dc-tink" style="font-size:13px" text-anchor="end">6</text>
+  <text x="145.0" y="28.0" class="q6dc-tink q6dc-b" style="font-size:15px" text-anchor="middle">무한 구형 우물</text>
+  <text x="70.0" y="46.0" class="q6dc-tmuted" style="font-size:13px" text-anchor="start"><tspan style="font-style:italic">E</tspan>/<tspan style="font-style:italic">E</tspan><tspan dy="4" style="font-size:9px">1s</tspan><tspan dy="-4">​</tspan></text>
+  <text x="81.2" y="408.0" class="q6dc-tink q6dc-b" style="font-size:14px" text-anchor="middle">s</text>
+  <text x="123.8" y="408.0" class="q6dc-tink q6dc-b" style="font-size:14px" text-anchor="middle">p</text>
+  <text x="166.2" y="408.0" class="q6dc-tink q6dc-b" style="font-size:14px" text-anchor="middle">d</text>
+  <text x="208.8" y="408.0" class="q6dc-tink q6dc-b" style="font-size:14px" text-anchor="middle">f</text>
+  <line x1="67.2" y1="341.4" x2="95.2" y2="341.4" class="q6dc-sblue" style="stroke-width:3"/>
+  <text x="81.2" y="335.4" class="q6dc-tink q6dc-halo" style="font-size:12px" text-anchor="middle">1s</text>
+  <line x1="109.8" y1="290.4" x2="137.8" y2="290.4" class="q6dc-sblue" style="stroke-width:3"/>
+  <text x="123.8" y="284.4" class="q6dc-tink q6dc-halo" style="font-size:12px" text-anchor="middle">1p</text>
+  <line x1="152.2" y1="226.3" x2="180.2" y2="226.3" class="q6dc-sblue" style="stroke-width:3"/>
+  <text x="166.2" y="220.3" class="q6dc-tink q6dc-halo" style="font-size:12px" text-anchor="middle">1d</text>
+  <line x1="67.2" y1="195.7" x2="95.2" y2="195.7" class="q6dc-sblue" style="stroke-width:3"/>
+  <text x="81.2" y="189.7" class="q6dc-tink q6dc-halo" style="font-size:12px" text-anchor="middle">2s</text>
+  <line x1="194.8" y1="149.6" x2="222.8" y2="149.6" class="q6dc-sblue" style="stroke-width:3"/>
+  <text x="208.8" y="143.6" class="q6dc-tink q6dc-halo" style="font-size:12px" text-anchor="middle">1f</text>
+  <line x1="109.8" y1="96.1" x2="137.8" y2="96.1" class="q6dc-sblue" style="stroke-width:3"/>
+  <text x="123.8" y="90.1" class="q6dc-tink q6dc-halo" style="font-size:12px" text-anchor="middle">2p</text>
+  <text x="145.0" y="440.0" class="q6dc-tviolet q6dc-b" style="font-size:14px" text-anchor="middle">축퇴도 2<tspan style="font-style:italic">l</tspan> + 1</text>
+  <line x1="290.0" y1="390.0" x2="290.0" y2="50.0" class="q6dc-sink" style="stroke-width:1.3"/>
+  <line x1="285.0" y1="390.0" x2="290.0" y2="390.0" class="q6dc-sink" style="stroke-width:1"/>
+  <text x="282.0" y="395.0" class="q6dc-tink" style="font-size:13px" text-anchor="end">0</text>
+  <line x1="285.0" y1="322.0" x2="290.0" y2="322.0" class="q6dc-sink" style="stroke-width:1"/>
+  <text x="282.0" y="327.0" class="q6dc-tink" style="font-size:13px" text-anchor="end">1</text>
+  <line x1="285.0" y1="254.0" x2="290.0" y2="254.0" class="q6dc-sink" style="stroke-width:1"/>
+  <text x="282.0" y="259.0" class="q6dc-tink" style="font-size:13px" text-anchor="end">2</text>
+  <line x1="285.0" y1="186.0" x2="290.0" y2="186.0" class="q6dc-sink" style="stroke-width:1"/>
+  <text x="282.0" y="191.0" class="q6dc-tink" style="font-size:13px" text-anchor="end">3</text>
+  <line x1="285.0" y1="118.0" x2="290.0" y2="118.0" class="q6dc-sink" style="stroke-width:1"/>
+  <text x="282.0" y="123.0" class="q6dc-tink" style="font-size:13px" text-anchor="end">4</text>
+  <line x1="285.0" y1="50.0" x2="290.0" y2="50.0" class="q6dc-sink" style="stroke-width:1"/>
+  <text x="282.0" y="55.0" class="q6dc-tink" style="font-size:13px" text-anchor="end">5</text>
+  <text x="375.0" y="28.0" class="q6dc-tink q6dc-b" style="font-size:15px" text-anchor="middle">3차원 등방 진동자</text>
+  <text x="300.0" y="46.0" class="q6dc-tmuted" style="font-size:13px" text-anchor="start"><tspan style="font-style:italic">E</tspan>/ħ<tspan style="font-style:italic">ω</tspan></text>
+  <text x="311.2" y="408.0" class="q6dc-tink q6dc-b" style="font-size:14px" text-anchor="middle">s</text>
+  <text x="353.8" y="408.0" class="q6dc-tink q6dc-b" style="font-size:14px" text-anchor="middle">p</text>
+  <text x="396.2" y="408.0" class="q6dc-tink q6dc-b" style="font-size:14px" text-anchor="middle">d</text>
+  <text x="438.8" y="408.0" class="q6dc-tink q6dc-b" style="font-size:14px" text-anchor="middle">f</text>
+  <line x1="297.2" y1="288.0" x2="325.2" y2="288.0" class="q6dc-sblue" style="stroke-width:3"/>
+  <text x="311.2" y="282.0" class="q6dc-tink q6dc-halo" style="font-size:12px" text-anchor="middle">s</text>
+  <line x1="339.8" y1="220.0" x2="367.8" y2="220.0" class="q6dc-sblue" style="stroke-width:3"/>
+  <text x="353.8" y="214.0" class="q6dc-tink q6dc-halo" style="font-size:12px" text-anchor="middle">p</text>
+  <rect x="291.2" y="130.0" width="125.0" height="28.0" rx="5" class="q6dc-fsamber" style="stroke:var(--fig-amber);stroke-width:1.4"/>
+  <line x1="297.2" y1="152.0" x2="325.2" y2="152.0" class="q6dc-sblue" style="stroke-width:3"/>
+  <text x="311.2" y="146.0" class="q6dc-tink q6dc-halo" style="font-size:12px" text-anchor="middle">s</text>
+  <line x1="382.2" y1="152.0" x2="410.2" y2="152.0" class="q6dc-sblue" style="stroke-width:3"/>
+  <text x="396.2" y="146.0" class="q6dc-tink q6dc-halo" style="font-size:12px" text-anchor="middle">d</text>
+  <rect x="333.8" y="62.0" width="125.0" height="28.0" rx="5" class="q6dc-fsamber" style="stroke:var(--fig-amber);stroke-width:1.4"/>
+  <line x1="339.8" y1="84.0" x2="367.8" y2="84.0" class="q6dc-sblue" style="stroke-width:3"/>
+  <text x="353.8" y="78.0" class="q6dc-tink q6dc-halo" style="font-size:12px" text-anchor="middle">p</text>
+  <line x1="424.8" y1="84.0" x2="452.8" y2="84.0" class="q6dc-sblue" style="stroke-width:3"/>
+  <text x="438.8" y="78.0" class="q6dc-tink q6dc-halo" style="font-size:12px" text-anchor="middle">f</text>
+  <text x="375.0" y="440.0" class="q6dc-tviolet q6dc-b" style="font-size:14px" text-anchor="middle">축퇴도 (<tspan style="font-style:italic">N</tspan>+1)(<tspan style="font-style:italic">N</tspan>+2)/2</text>
+  <line x1="520.0" y1="390.0" x2="520.0" y2="50.0" class="q6dc-sink" style="stroke-width:1.3"/>
+  <line x1="515.0" y1="359.1" x2="520.0" y2="359.1" class="q6dc-sink" style="stroke-width:1"/>
+  <text x="512.0" y="364.1" class="q6dc-tink" style="font-size:13px" text-anchor="end">−1</text>
+  <line x1="515.0" y1="281.8" x2="520.0" y2="281.8" class="q6dc-sink" style="stroke-width:1"/>
+  <text x="512.0" y="286.8" class="q6dc-tink" style="font-size:13px" text-anchor="end">−0.75</text>
+  <line x1="515.0" y1="204.5" x2="520.0" y2="204.5" class="q6dc-sink" style="stroke-width:1"/>
+  <text x="512.0" y="209.5" class="q6dc-tink" style="font-size:13px" text-anchor="end">−0.5</text>
+  <line x1="515.0" y1="127.3" x2="520.0" y2="127.3" class="q6dc-sink" style="stroke-width:1"/>
+  <text x="512.0" y="132.3" class="q6dc-tink" style="font-size:13px" text-anchor="end">−0.25</text>
+  <line x1="515.0" y1="50.0" x2="520.0" y2="50.0" class="q6dc-sink" style="stroke-width:1"/>
+  <text x="512.0" y="55.0" class="q6dc-tink" style="font-size:13px" text-anchor="end">0</text>
+  <text x="605.0" y="28.0" class="q6dc-tink q6dc-b" style="font-size:15px" text-anchor="middle">쿨롱</text>
+  <text x="530.0" y="46.0" class="q6dc-tmuted" style="font-size:13px" text-anchor="start"><tspan style="font-style:italic">E</tspan>/<tspan style="font-style:italic">E</tspan><tspan dy="4" style="font-size:9px">R</tspan><tspan dy="-4">​</tspan></text>
+  <text x="541.2" y="408.0" class="q6dc-tink q6dc-b" style="font-size:14px" text-anchor="middle">s</text>
+  <text x="583.8" y="408.0" class="q6dc-tink q6dc-b" style="font-size:14px" text-anchor="middle">p</text>
+  <text x="626.2" y="408.0" class="q6dc-tink q6dc-b" style="font-size:14px" text-anchor="middle">d</text>
+  <text x="668.8" y="408.0" class="q6dc-tink q6dc-b" style="font-size:14px" text-anchor="middle">f</text>
+  <line x1="527.2" y1="359.1" x2="555.2" y2="359.1" class="q6dc-sblue" style="stroke-width:3"/>
+  <text x="541.2" y="353.1" class="q6dc-tink q6dc-halo" style="font-size:12px" text-anchor="middle">1s</text>
+  <rect x="521.2" y="105.3" width="82.5" height="28.0" rx="5" class="q6dc-fsamber" style="stroke:var(--fig-amber);stroke-width:1.4"/>
+  <line x1="527.2" y1="127.3" x2="555.2" y2="127.3" class="q6dc-sblue" style="stroke-width:3"/>
+  <text x="541.2" y="121.3" class="q6dc-tink q6dc-halo" style="font-size:12px" text-anchor="middle">2s</text>
+  <line x1="569.8" y1="127.3" x2="597.8" y2="127.3" class="q6dc-sblue" style="stroke-width:3"/>
+  <text x="583.8" y="121.3" class="q6dc-tink q6dc-halo" style="font-size:12px" text-anchor="middle">2p</text>
+  <rect x="521.2" y="62.3" width="125.0" height="28.0" rx="5" class="q6dc-fsamber" style="stroke:var(--fig-amber);stroke-width:1.4"/>
+  <line x1="527.2" y1="84.3" x2="555.2" y2="84.3" class="q6dc-sblue" style="stroke-width:3"/>
+  <text x="541.2" y="78.3" class="q6dc-tink q6dc-halo" style="font-size:12px" text-anchor="middle">3s</text>
+  <line x1="569.8" y1="84.3" x2="597.8" y2="84.3" class="q6dc-sblue" style="stroke-width:3"/>
+  <text x="583.8" y="78.3" class="q6dc-tink q6dc-halo" style="font-size:12px" text-anchor="middle">3p</text>
+  <line x1="612.2" y1="84.3" x2="640.2" y2="84.3" class="q6dc-sblue" style="stroke-width:3"/>
+  <text x="626.2" y="78.3" class="q6dc-tink q6dc-halo" style="font-size:12px" text-anchor="middle">3d</text>
+  <text x="605.0" y="440.0" class="q6dc-tviolet q6dc-b" style="font-size:14px" text-anchor="middle">축퇴도 <tspan style="font-style:italic">n</tspan><tspan dy="-6" style="font-size:10px">2</tspan><tspan dy="6">​</tspan></text>
+</svg>

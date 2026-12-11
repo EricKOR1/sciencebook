@@ -69,7 +69,7 @@ flowchart LR
 |---|---|---|
 | 물리화학 8 「진동·회전 운동과 수소 원자」 '스핀과 슈테른–게를라흐 실험' | 은 원자 빔의 두 갈래, $s=\tfrac12$, $\mu_z=-g_em_s\mu_B$, 연속 장치의 결과(말로) | 장치 속 힘의 양자역학적 유도, 스피너와 파울리 행렬, 임의 각도에서의 통과 확률 $\cos^2(\Theta/2)$ 계산 |
 | 물리화학 9 「다전자 원자와 화학 결합」 '파울리 원리', '각운동량의 결합과 항 기호' | 삼중항·일중항 스핀 함수(결과), 클렙시–고르단 계열 $J=j_1+j_2,\dots,\lvert j_1-j_2\rvert$, 항 기호 | 삼중항·단일항을 사다리 연산자로 **만들고**, 덧셈 규칙을 증명하며, 클렙슈–고르단 계수를 계산한다 |
-| 물리화학 10 「분자 분광학」 '핵자기 공명의 원리', 'ESR 개관' | 제만 준위, $\nu_\mathrm{L}=\gamma B_0/2\pi$, 펄스 NMR과 $T_1$·$T_2$, $h\nu=g\mu_BB_0$ | 펄스가 스핀을 '기울이는' 과정을 슈뢰딩거 방정식으로 정확히 풀어 라비 진동과 펄스 각을 얻는다 |
+| 물리화학 10 「분자 분광학」 '핵자기 공명의 원리', 'ESR 개관' | 제이만 준위, $\nu_\mathrm{L}=\gamma B_0/2\pi$, 펄스 NMR과 $T_1$·$T_2$, $h\nu=g\mu_BB_0$ | 펄스가 스핀을 '기울이는' 과정을 슈뢰딩거 방정식으로 정확히 풀어 라비 진동과 펄스 각을 얻는다 |
 | 전자기학 5 「물질 속의 자기장」 '자기 쌍극자가 받는 토크와 힘' | $\mathbf N=\mathbf m\times\mathbf B$, $\mathbf F=\nabla(\mathbf m\cdot\mathbf B)$, $U=-\mathbf m\cdot\mathbf B$, 고전적 라모어 세차 $\boldsymbol\omega=-\gamma\mathbf B$ | 같은 식을 연산자의 기댓값이 따르는 정확한 식으로 다시 얻고, 회전 틀로 자기 공명을 푼다 |
 | 양자역학 3 「양자역학의 형식 체계」 | 디랙 표기, 측정 가설(보른 규칙·투영), 시간 전개 연산자, 2준위계의 대각화와 섞임각 | 스핀 1/2 을 가장 깨끗한 2준위계로 써서 측정 가설과 시간 전개를 손으로 끝까지 계산한다 |
 | 양자역학 5 「각운동량」 | $\hat J^2$, $\hat J_z$ 의 고유값(정수·반정수), 사다리 계수, 회전 연산자, $j=1$ 의 행렬과 $d^1(\beta)$ | $j=\tfrac12$ 의 행렬(파울리 행렬), 각운동량의 덧셈 |
@@ -500,7 +500,7 @@ $$
 \end{aligned}
 $$
 
-이 단원에서는 **라모어 진동수 $\omega_0=\gamma B_0$ 를 부호가 있는 양**으로 정한다. 양성자는 $\omega_0>0$, 전자와 중성자는 $\omega_0<0$ 이다. 에너지 준위는 $E_\pm=\mp\hbar\omega_0/2$ 이고 간격은 $\hbar\lvert\omega_0\rvert$ 이다. 물리화학 10의 제만 갈라짐 $\Delta E=\gamma\hbar B_0$ 와 $h\nu=g\mu_BB_0$ 가 이것이다. $\hat H$ 가 대각 행렬이므로 시간 전개는 바로 적힌다.
+이 단원에서는 **라모어 진동수 $\omega_0=\gamma B_0$ 를 부호가 있는 양**으로 정한다. 양성자는 $\omega_0>0$, 전자와 중성자는 $\omega_0<0$ 이다. 에너지 준위는 $E_\pm=\mp\hbar\omega_0/2$ 이고 간격은 $\hbar\lvert\omega_0\rvert$ 이다. 물리화학 10의 제이만 갈라짐 $\Delta E=\gamma\hbar B_0$ 와 $h\nu=g\mu_BB_0$ 가 이것이다. $\hat H$ 가 대각 행렬이므로 시간 전개는 바로 적힌다.
 
 $$
 \begin{aligned}
@@ -1344,16 +1344,16 @@ $P_\text{max}\ge\tfrac12$ 은 $\lvert\Delta\rvert\le\Omega$ 이다. 자리 $z$ �
 
 </details>
 
-**18.** 수소 원자의 바닥 상태에서 전자와 양성자의 스핀은 $\hat H_\text{hf}=\dfrac{A}{\hbar^2}\hat{\mathbf S}_e\cdot\hat{\mathbf S}_p$ 로 결합해 있고, 그 갈라짐이 진동수 $1420\ \mathrm{MHz}$ (21 cm 선)에 해당한다. 여기에 약한 자기장 $B$ 를 $z$ 방향으로 걸면 제만 항 $\tfrac{g_e\mu_B}{\hbar}B\hat S_{ez}$ 가 더해진다(양성자의 제만 항은 658 배 작아 무시). (1) 곱 기저에서 $m=m_e+m_p=\pm1$ 인 상태의 에너지를 구하시오. (2) $m=0$ 인 두 상태 사이의 2×2 행렬을 쓰고 고유값을 구하시오. (3) $B\to0$ 과 $g_e\mu_BB\gg A$ 의 두 극한에서 고유 상태가 각각 무엇이 되는지 설명하시오. (4) $A$ 를 $\mu\mathrm{eV}$ 로 구하고, 두 극한이 바뀌는 자기장의 크기를 어림하시오.
+**18.** 수소 원자의 바닥 상태에서 전자와 양성자의 스핀은 $\hat H_\text{hf}=\dfrac{A}{\hbar^2}\hat{\mathbf S}_e\cdot\hat{\mathbf S}_p$ 로 결합해 있고, 그 갈라짐이 진동수 $1420\ \mathrm{MHz}$ (21 cm 선)에 해당한다. 여기에 약한 자기장 $B$ 를 $z$ 방향으로 걸면 제이만 항 $\tfrac{g_e\mu_B}{\hbar}B\hat S_{ez}$ 가 더해진다(양성자의 제이만 항은 658 배 작아 무시). (1) 곱 기저에서 $m=m_e+m_p=\pm1$ 인 상태의 에너지를 구하시오. (2) $m=0$ 인 두 상태 사이의 2×2 행렬을 쓰고 고유값을 구하시오. (3) $B\to0$ 과 $g_e\mu_BB\gg A$ 의 두 극한에서 고유 상태가 각각 무엇이 되는지 설명하시오. (4) $A$ 를 $\mu\mathrm{eV}$ 로 구하고, 두 극한이 바뀌는 자기장의 크기를 어림하시오.
 
 <details>
 <summary>정답 및 해설</summary>
 
 **정답** (1) $E_{\pm1}=\tfrac A4\pm\tfrac12g_e\mu_BB$ (2) $\begin{pmatrix}-\frac A4+\frac{\varepsilon}{2}&\frac A2\\ \frac A2&-\frac A4-\frac{\varepsilon}{2}\end{pmatrix}$ ($\varepsilon\equiv g_e\mu_BB$, 기저 $\lvert\uparrow\downarrow\rangle$, $\lvert\downarrow\uparrow\rangle$, 앞이 전자), 고유값 $-\tfrac A4\pm\tfrac12\sqrt{A^2+\varepsilon^2}$ (3) 아래 (4) $A=5.87\ \mu\mathrm{eV}$, 약 $0.05\ \mathrm{T}$
 
-(1) $\lvert\uparrow\uparrow\rangle$: $\hat{\mathbf S}_e\cdot\hat{\mathbf S}_p=\tfrac{\hbar^2}{4}$ 이고 $\hat S_{ez}=\tfrac\hbar2$. $\lvert\downarrow\downarrow\rangle$ 은 제만 항의 부호만 반대.
-(2) ⑦의 $\hat{\mathbf S}_1\cdot\hat{\mathbf S}_2$ 행렬의 가운데 블록에 제만 항 $\pm\varepsilon/2$ 를 더한 것이다. 대각합 $-A/2$, 고유값은 평균 $-A/4$ 에서 $\pm\tfrac12\sqrt{A^2+\varepsilon^2}$ 이다(디딤돌 1).
-(3) $B\to0$: 고유값 $A/4$ (삼중항 $\lvert1,0\rangle$)와 $-3A/4$ (단일항). 에너지 고유 상태는 결합 기저이고 좋은 양자수는 전체 스핀 $s$, $m$ 이다. $\varepsilon\gg A$: 비대각 원소가 상대적으로 작아져 고유 상태는 곱 상태 $\lvert\uparrow\downarrow\rangle$, $\lvert\downarrow\uparrow\rangle$ 에 가까워지고, 좋은 양자수는 $m_e$, $m_p$ 이다. 상호작용의 세기에 따라 '좋은 양자수'가 바뀌는 예이며, ⑨의 $\mathbf J=\mathbf L+\mathbf S$ 와 자기장 사이에서도 똑같은 일이 일어난다(「시간 무관 섭동 이론」의 제만 효과).
+(1) $\lvert\uparrow\uparrow\rangle$: $\hat{\mathbf S}_e\cdot\hat{\mathbf S}_p=\tfrac{\hbar^2}{4}$ 이고 $\hat S_{ez}=\tfrac\hbar2$. $\lvert\downarrow\downarrow\rangle$ 은 제이만 항의 부호만 반대.
+(2) ⑦의 $\hat{\mathbf S}_1\cdot\hat{\mathbf S}_2$ 행렬의 가운데 블록에 제이만 항 $\pm\varepsilon/2$ 를 더한 것이다. 대각합 $-A/2$, 고유값은 평균 $-A/4$ 에서 $\pm\tfrac12\sqrt{A^2+\varepsilon^2}$ 이다(디딤돌 1).
+(3) $B\to0$: 고유값 $A/4$ (삼중항 $\lvert1,0\rangle$)와 $-3A/4$ (단일항). 에너지 고유 상태는 결합 기저이고 좋은 양자수는 전체 스핀 $s$, $m$ 이다. $\varepsilon\gg A$: 비대각 원소가 상대적으로 작아져 고유 상태는 곱 상태 $\lvert\uparrow\downarrow\rangle$, $\lvert\downarrow\uparrow\rangle$ 에 가까워지고, 좋은 양자수는 $m_e$, $m_p$ 이다. 상호작용의 세기에 따라 '좋은 양자수'가 바뀌는 예이며, ⑨의 $\mathbf J=\mathbf L+\mathbf S$ 와 자기장 사이에서도 똑같은 일이 일어난다(「시간 무관 섭동 이론」의 제이만 효과).
 (4) 갈라짐 $A=h\nu=6.626\times10^{-34}\times1.420\times10^9/1.602\times10^{-19}=5.87\times10^{-6}\ \mathrm{eV}$. 교차는 $\varepsilon\sim A$, 곧 $B\sim A/g_e\mu_B=5.87\times10^{-6}\times1.602\times10^{-19}/(2.0023\times9.274\times10^{-24})\approx0.05\ \mathrm{T}$.
 
 **채점 포인트** ① $m=\pm1$ 상태의 에너지 ② $m=0$ 블록과 고유값 ③ 두 극한에서의 고유 상태와 좋은 양자수 ④ $A$ 와 교차 자기장의 수치

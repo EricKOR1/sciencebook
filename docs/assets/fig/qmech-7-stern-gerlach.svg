@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="t-qmech-7-stern-gerlach d-qmech-7-stern-gerlach">
+  <title id="t-qmech-7-stern-gerlach">그림 양자역학 7-1 슈테른–게를라흐 장치</title>
+  <desc id="d-qmech-7-stern-gerlach">왼쪽: 옆에서 본 장치(yz 평면, x 는 종이 밖으로). 오븐에서 나온 원자 빔이 두 슬릿을 지나 +y 방향으로 날아가고, 자석 사이에서 위·아래 두 갈래로 휘어 검출판에 자국 두 개를 남긴다. 위 자국은 μ_z &gt; 0, 아래 자국은 μ_z &lt; 0 인 원자이다. 오른쪽: 빔 방향에서 본 자석의 xz 단면. 뾰족한 위쪽 극 근처로 장선이 몰려 B 가 위로 갈수록 세다(∂B_z/∂z &gt; 0). 모식도이며 휨은 과장했다.</desc>
+  <style>
+    .q7sg-sink{fill:none;stroke:var(--fig-ink)}
+    .q7sg-fink{fill:var(--fig-ink);stroke:none}
+    .q7sg-tink{fill:var(--fig-ink)}
+    .q7sg-smuted{fill:none;stroke:var(--fig-muted)}
+    .q7sg-fmuted{fill:var(--fig-muted);stroke:none}
+    .q7sg-tmuted{fill:var(--fig-muted)}
+    .q7sg-sline{fill:none;stroke:var(--fig-line)}
+    .q7sg-fline{fill:var(--fig-line);stroke:none}
+    .q7sg-tline{fill:var(--fig-line)}
+    .q7sg-sblue{fill:none;stroke:var(--fig-blue)}
+    .q7sg-fblue{fill:var(--fig-blue);stroke:none}
+    .q7sg-tblue{fill:var(--fig-blue)}
+    .q7sg-sred{fill:none;stroke:var(--fig-red)}
+    .q7sg-fred{fill:var(--fig-red);stroke:none}
+    .q7sg-tred{fill:var(--fig-red)}
+    .q7sg-sgreen{fill:none;stroke:var(--fig-green)}
+    .q7sg-fgreen{fill:var(--fig-green);stroke:none}
+    .q7sg-tgreen{fill:var(--fig-green)}
+    .q7sg-samber{fill:none;stroke:var(--fig-amber)}
+    .q7sg-famber{fill:var(--fig-amber);stroke:none}
+    .q7sg-tamber{fill:var(--fig-amber)}
+    .q7sg-sviolet{fill:none;stroke:var(--fig-violet)}
+    .q7sg-fviolet{fill:var(--fig-violet);stroke:none}
+    .q7sg-tviolet{fill:var(--fig-violet)}
+    .q7sg-steal{fill:none;stroke:var(--fig-teal)}
+    .q7sg-fteal{fill:var(--fig-teal);stroke:none}
+    .q7sg-tteal{fill:var(--fig-teal)}
+    .q7sg-saccent{fill:none;stroke:var(--fig-accent)}
+    .q7sg-faccent{fill:var(--fig-accent);stroke:none}
+    .q7sg-taccent{fill:var(--fig-accent)}
+    .q7sg-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .q7sg-fsred{fill:var(--fig-soft-red);stroke:none}
+    .q7sg-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .q7sg-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .q7sg-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .q7sg-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .q7sg-fpaper{fill:var(--fig-paper)}
+    .q7sg-fpanel{fill:var(--fig-panel)}
+    .q7sg-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .q7sg-it{font-style:italic}
+    .q7sg-b{font-weight:600}
+  </style>
+  <text x="14.0" y="28.0" class="q7sg-tink q7sg-b" style="font-size:15px" text-anchor="start">옆에서 본 모습 (<tspan style="font-style:italic">yz</tspan> 평면)</text>
+  <rect x="24.0" y="181.0" width="56.0" height="68.0" rx="6" class="q7sg-fsamber" style="stroke:var(--fig-amber);stroke-width:1.4"/>
+  <text x="52.0" y="271.0" class="q7sg-tamber" style="font-size:14px" text-anchor="middle">오븐</text>
+  <line x1="112.0" y1="169.0" x2="112.0" y2="211.0" class="q7sg-sink" style="stroke-width:3"/>
+  <line x1="112.0" y1="219.0" x2="112.0" y2="261.0" class="q7sg-sink" style="stroke-width:3"/>
+  <line x1="150.0" y1="169.0" x2="150.0" y2="211.0" class="q7sg-sink" style="stroke-width:3"/>
+  <line x1="150.0" y1="219.0" x2="150.0" y2="261.0" class="q7sg-sink" style="stroke-width:3"/>
+  <text x="131.0" y="281.0" class="q7sg-tink" style="font-size:14px" text-anchor="middle">슬릿</text>
+  <rect x="196.0" y="123.0" width="104.0" height="70.0" rx="4" class="q7sg-fsred" style="stroke:var(--fig-red);stroke-width:1.4"/>
+  <polygon points="196,193 300,193 300,201 196,201" class="q7sg-fred" style="opacity:0.85"/>
+  <rect x="196.0" y="239.0" width="104.0" height="70.0" rx="4" class="q7sg-fsblue" style="stroke:var(--fig-blue);stroke-width:1.4"/>
+  <text x="248.0" y="163.0" class="q7sg-tred q7sg-b" style="font-size:18px" text-anchor="middle">S</text>
+  <text x="248.0" y="281.0" class="q7sg-tblue q7sg-b" style="font-size:18px" text-anchor="middle">N</text>
+  <text x="248.0" y="111.0" class="q7sg-tink" style="font-size:14px" text-anchor="middle">자석</text>
+  <line x1="80.0" y1="215.0" x2="196.0" y2="215.0" class="q7sg-smuted" style="stroke-width:2.4"/>
+  <polyline points="196.0,215.0 199.6,215.0 203.2,214.9 206.8,214.8 210.3,214.7 213.9,214.5 217.5,214.3 221.1,214.0 224.7,213.7 228.3,213.3 231.9,212.9 235.4,212.5 239.0,212.0 242.6,211.5 246.2,211.0 249.8,210.4 253.4,209.7 257.0,209.1 260.6,208.3 264.1,207.6 267.7,206.8 271.3,205.9 274.9,205.0 278.5,204.1 282.1,203.1 285.7,202.1 289.2,201.1 292.8,200.0 296.4,198.9 300.0,197.7 300.0,197.7 315.6,192.5 331.1,187.3 346.7,182.2 362.2,177.0 377.8,171.8 393.3,166.6 408.9,161.5 424.4,156.3 440.0,151.1" class="q7sg-sgreen" style="stroke-width:2.4;stroke-linejoin:round"/>
+  <circle cx="440.0" cy="151.1" r="6.0" class="q7sg-fgreen" style="stroke:none"/>
+  <polyline points="196.0,215.0 199.6,215.0 203.2,215.1 206.8,215.2 210.3,215.3 213.9,215.5 217.5,215.7 221.1,216.0 224.7,216.3 228.3,216.7 231.9,217.1 235.4,217.5 239.0,218.0 242.6,218.5 246.2,219.0 249.8,219.6 253.4,220.3 257.0,220.9 260.6,221.7 264.1,222.4 267.7,223.2 271.3,224.1 274.9,225.0 278.5,225.9 282.1,226.9 285.7,227.9 289.2,228.9 292.8,230.0 296.4,231.1 300.0,232.3 300.0,232.3 315.6,237.5 331.1,242.7 346.7,247.8 362.2,253.0 377.8,258.2 393.3,263.4 408.9,268.5 424.4,273.7 440.0,278.9" class="q7sg-sviolet" style="stroke-width:2.4;stroke-linejoin:round"/>
+  <circle cx="440.0" cy="278.9" r="6.0" class="q7sg-fviolet" style="stroke:none"/>
+  <rect x="444.0" y="95.0" width="10.0" height="240.0" rx="2" class="q7sg-fpanel" style="stroke:var(--fig-ink);stroke-width:1.4"/>
+  <text x="449.0" y="355.0" class="q7sg-tink" style="font-size:14px" text-anchor="middle">검출판</text>
+  <text x="430.0" y="139.1" class="q7sg-tgreen" style="font-size:15px" text-anchor="end"><tspan style="font-style:italic">μ</tspan><tspan dy="4" style="font-size:11px"><tspan style="font-style:italic">z</tspan></tspan><tspan dy="-4">​</tspan> &gt; 0</text>
+  <text x="430.0" y="302.9" class="q7sg-tviolet" style="font-size:15px" text-anchor="end"><tspan style="font-style:italic">μ</tspan><tspan dy="4" style="font-size:11px"><tspan style="font-style:italic">z</tspan></tspan><tspan dy="-4">​</tspan> &lt; 0</text>
+  <line x1="40.0" y1="360.0" x2="85.0" y2="360.0" class="q7sg-sink" style="stroke-width:1.5"/>
+  <polygon points="92.0,360.0 84.0,363.6 84.0,356.4" class="q7sg-fink"/>
+  <line x1="40.0" y1="360.0" x2="40.0" y2="315.0" class="q7sg-sink" style="stroke-width:1.5"/>
+  <polygon points="40.0,308.0 43.6,316.0 36.4,316.0" class="q7sg-fink"/>
+  <circle cx="40.0" cy="360.0" r="6.0" class="q7sg-fpaper" style="stroke:var(--fig-ink);stroke-width:1.4"/>
+  <circle cx="40.0" cy="360.0" r="2.2" class="q7sg-fink" style="stroke:none"/>
+  <text x="98.0" y="365.0" class="q7sg-tink" style="font-size:14px" text-anchor="start"><tspan style="font-style:italic">y</tspan> (빔 방향)</text>
+  <text x="48.0" y="310.0" class="q7sg-tink" style="font-size:14px" text-anchor="start"><tspan style="font-style:italic">z</tspan></text>
+  <text x="30.0" y="382.0" class="q7sg-tink" style="font-size:14px" text-anchor="start"><tspan style="font-style:italic">x</tspan> (종이 밖으로)</text>
+  <text x="250.0" y="395.0" class="q7sg-tmuted" style="font-size:13px" text-anchor="middle">모식도 (휨은 과장)</text>
+  <line x1="484.0" y1="40.0" x2="484.0" y2="400.0" class="q7sg-sline" style="stroke-width:1;stroke-dasharray:3 4"/>
+  <text x="500.0" y="28.0" class="q7sg-tink q7sg-b" style="font-size:15px" text-anchor="start">빔 방향에서 본 단면 (<tspan style="font-style:italic">xz</tspan>)</text>
+  <polygon points="520,80 680,80 680,120 600,186 520,120" class="q7sg-fsred" style="stroke:var(--fig-red);stroke-width:1.4;stroke-linejoin:round"/>
+  <text x="662.0" y="106.0" class="q7sg-tred q7sg-b" style="font-size:17px" text-anchor="middle">S</text>
+  <path d="M510,270 L574,270 Q600,300 626,270 L690,270 L690,314 L510,314 Z" class="q7sg-fsblue" style="stroke:var(--fig-blue);stroke-width:1.4"/>
+  <text x="670.0" y="302.0" class="q7sg-tblue q7sg-b" style="font-size:17px" text-anchor="middle">N</text>
+  <polyline points="589.9,270.0 589.9,267.8 589.9,265.7 590.0,263.5 590.0,261.3 590.1,259.1 590.2,257.0 590.2,254.8 590.3,252.6 590.5,250.4 590.6,248.3 590.7,246.1 590.9,243.9 591.0,241.8 591.2,239.6 591.4,237.4 591.6,235.3 591.8,233.1 592.1,230.9 592.3,228.8 592.6,226.6 592.9,224.5 593.1,222.3 593.4,220.2 593.7,218.0 594.1,215.9 594.4,213.7 594.8,211.6 595.1,209.4 595.5,207.3 595.9,205.1 596.3,203.0 596.7,200.9 597.1,198.7 597.6,196.6 598.0,194.5 598.5,192.4 599.0,190.2 599.5,188.1 600.0,186.0" class="q7sg-steal" style="stroke-width:1.2;stroke-linejoin:round"/>
+  <line x1="592.1" y1="230.9" x2="591.9" y2="232.6" class="q7sg-steal" style="stroke-width:1.2"/>
+  <polygon points="592.6,226.6 594.9,233.9 588.6,233.2" class="q7sg-fteal"/>
+  <polyline points="570.6,270.0 570.6,267.7 570.7,265.3 570.8,263.0 570.9,260.7 571.1,258.4 571.3,256.1 571.6,253.8 571.9,251.5 572.2,249.2 572.6,246.9 573.0,244.6 573.5,242.3 574.0,240.0 574.5,237.8 575.1,235.5 575.7,233.3 576.4,231.0 577.1,228.8 577.8,226.6 578.6,224.4 579.4,222.2 580.2,220.1 581.1,217.9 582.0,215.8 583.0,213.6 583.9,211.5 585.0,209.5 586.0,207.4 587.1,205.3 588.3,203.3 589.4,201.3 590.6,199.3 591.9,197.3 593.1,195.4 594.5,193.5 595.8,191.6 597.2,189.7 598.6,187.8 600.0,186.0" class="q7sg-steal" style="stroke-width:1.2;stroke-linejoin:round"/>
+  <line x1="577.1" y1="228.8" x2="576.6" y2="230.1" class="q7sg-steal" style="stroke-width:1.2"/>
+  <polygon points="578.6,224.4 579.3,232.1 573.3,230.0" class="q7sg-fteal"/>
+  <polyline points="545.4,270.0 545.4,267.3 545.6,264.6 545.8,261.9 546.0,259.2 546.4,256.5 546.8,253.8 547.4,251.1 548.0,248.5 548.6,245.8 549.4,243.2 550.2,240.6 551.1,238.1 552.1,235.5 553.2,233.0 554.3,230.6 555.5,228.1 556.8,225.7 558.1,223.4 559.5,221.1 561.0,218.8 562.5,216.5 564.2,214.4 565.8,212.2 567.6,210.1 569.4,208.1 571.2,206.1 573.1,204.2 575.1,202.3 577.1,200.5 579.2,198.8 581.4,197.1 583.5,195.5 585.8,193.9 588.0,192.4 590.4,191.0 592.7,189.6 595.1,188.4 597.5,187.1 600.0,186.0" class="q7sg-steal" style="stroke-width:1.2;stroke-linejoin:round"/>
+  <line x1="558.1" y1="223.4" x2="557.8" y2="223.9" class="q7sg-steal" style="stroke-width:1.2"/>
+  <polygon points="561.0,218.8 560.0,226.4 554.6,223.0" class="q7sg-fteal"/>
+  <polyline points="516.0,270.0 516.1,266.6 516.3,263.2 516.6,259.9 517.1,256.5 517.7,253.2 518.4,249.9 519.3,246.6 520.3,243.4 521.5,240.2 522.7,237.1 524.1,234.0 525.6,231.0 527.3,228.0 529.0,225.1 530.9,222.3 532.8,219.5 534.9,216.9 537.1,214.3 539.4,211.8 541.8,209.4 544.3,207.1 546.9,204.9 549.5,202.8 552.3,200.9 555.1,199.0 558.0,197.3 561.0,195.6 564.0,194.1 567.1,192.7 570.2,191.5 573.4,190.3 576.6,189.3 579.9,188.4 583.2,187.7 586.5,187.1 589.9,186.6 593.2,186.3 596.6,186.1 600.0,186.0" class="q7sg-steal" style="stroke-width:1.2;stroke-linejoin:round"/>
+  <line x1="537.1" y1="214.3" x2="537.7" y2="213.7" class="q7sg-steal" style="stroke-width:1.2"/>
+  <polygon points="541.8,209.4 539.3,216.7 534.7,212.3" class="q7sg-fteal"/>
+  <polyline points="610.1,270.0 610.1,267.8 610.1,265.7 610.0,263.5 610.0,261.3 609.9,259.1 609.8,257.0 609.8,254.8 609.7,252.6 609.5,250.4 609.4,248.3 609.3,246.1 609.1,243.9 609.0,241.8 608.8,239.6 608.6,237.4 608.4,235.3 608.2,233.1 607.9,230.9 607.7,228.8 607.4,226.6 607.1,224.5 606.9,222.3 606.6,220.2 606.3,218.0 605.9,215.9 605.6,213.7 605.2,211.6 604.9,209.4 604.5,207.3 604.1,205.1 603.7,203.0 603.3,200.9 602.9,198.7 602.4,196.6 602.0,194.5 601.5,192.4 601.0,190.2 600.5,188.1 600.0,186.0" class="q7sg-steal" style="stroke-width:1.2;stroke-linejoin:round"/>
+  <line x1="607.9" y1="230.9" x2="608.1" y2="232.6" class="q7sg-steal" style="stroke-width:1.2"/>
+  <polygon points="607.4,226.6 611.4,233.2 605.1,233.9" class="q7sg-fteal"/>
+  <polyline points="629.4,270.0 629.4,267.7 629.3,265.3 629.2,263.0 629.1,260.7 628.9,258.4 628.7,256.1 628.4,253.8 628.1,251.5 627.8,249.2 627.4,246.9 627.0,244.6 626.5,242.3 626.0,240.0 625.5,237.8 624.9,235.5 624.3,233.3 623.6,231.0 622.9,228.8 622.2,226.6 621.4,224.4 620.6,222.2 619.8,220.1 618.9,217.9 618.0,215.8 617.0,213.6 616.1,211.5 615.0,209.5 614.0,207.4 612.9,205.3 611.7,203.3 610.6,201.3 609.4,199.3 608.1,197.3 606.9,195.4 605.5,193.5 604.2,191.6 602.8,189.7 601.4,187.8 600.0,186.0" class="q7sg-steal" style="stroke-width:1.2;stroke-linejoin:round"/>
+  <line x1="622.9" y1="228.8" x2="623.4" y2="230.1" class="q7sg-steal" style="stroke-width:1.2"/>
+  <polygon points="621.4,224.4 626.7,230.0 620.7,232.1" class="q7sg-fteal"/>
+  <polyline points="654.6,270.0 654.6,267.3 654.4,264.6 654.2,261.9 654.0,259.2 653.6,256.5 653.2,253.8 652.6,251.1 652.0,248.5 651.4,245.8 650.6,243.2 649.8,240.6 648.9,238.1 647.9,235.5 646.8,233.0 645.7,230.6 644.5,228.1 643.2,225.7 641.9,223.4 640.5,221.1 639.0,218.8 637.5,216.5 635.8,214.4 634.2,212.2 632.4,210.1 630.6,208.1 628.8,206.1 626.9,204.2 624.9,202.3 622.9,200.5 620.8,198.8 618.6,197.1 616.5,195.5 614.2,193.9 612.0,192.4 609.6,191.0 607.3,189.6 604.9,188.4 602.5,187.1 600.0,186.0" class="q7sg-steal" style="stroke-width:1.2;stroke-linejoin:round"/>
+  <line x1="641.9" y1="223.4" x2="642.2" y2="223.9" class="q7sg-steal" style="stroke-width:1.2"/>
+  <polygon points="639.0,218.8 645.4,223.0 640.0,226.4" class="q7sg-fteal"/>
+  <polyline points="684.0,270.0 683.9,266.6 683.7,263.2 683.4,259.9 682.9,256.5 682.3,253.2 681.6,249.9 680.7,246.6 679.7,243.4 678.5,240.2 677.3,237.1 675.9,234.0 674.4,231.0 672.7,228.0 671.0,225.1 669.1,222.3 667.2,219.5 665.1,216.9 662.9,214.3 660.6,211.8 658.2,209.4 655.7,207.1 653.1,204.9 650.5,202.8 647.7,200.9 644.9,199.0 642.0,197.3 639.0,195.6 636.0,194.1 632.9,192.7 629.8,191.5 626.6,190.3 623.4,189.3 620.1,188.4 616.8,187.7 613.5,187.1 610.1,186.6 606.8,186.3 603.4,186.1 600.0,186.0" class="q7sg-steal" style="stroke-width:1.2;stroke-linejoin:round"/>
+  <line x1="662.9" y1="214.3" x2="662.3" y2="213.7" class="q7sg-steal" style="stroke-width:1.2"/>
+  <polygon points="658.2,209.4 665.3,212.3 660.7,216.7" class="q7sg-fteal"/>
+  <circle cx="600.0" cy="230.0" r="7.0" class="q7sg-fpaper" style="stroke:var(--fig-ink);stroke-width:1.4"/>
+  <line x1="595.1" y1="225.1" x2="604.9" y2="234.9" class="q7sg-sink" style="stroke-width:1.4"/>
+  <line x1="595.1" y1="234.9" x2="604.9" y2="225.1" class="q7sg-sink" style="stroke-width:1.4"/>
+  <text x="588.0" y="235.0" class="q7sg-tink q7sg-halo" style="font-size:13px" text-anchor="end">빔</text>
+  <text x="500.0" y="338.0" class="q7sg-tteal" style="font-size:14px" text-anchor="start">위로 갈수록 <tspan style="font-style:italic">B</tspan> 가 셈</text>
+  <text x="500.0" y="360.0" class="q7sg-tteal" style="font-size:15px" text-anchor="start">∂<tspan style="font-style:italic">B</tspan><tspan dy="4" style="font-size:11px"><tspan style="font-style:italic">z</tspan></tspan><tspan dy="-4">​</tspan>/∂<tspan style="font-style:italic">z</tspan> &gt; 0</text>
+  <line x1="676.0" y1="380.0" x2="705.0" y2="380.0" class="q7sg-sink" style="stroke-width:1.5"/>
+  <polygon points="712.0,380.0 704.0,383.6 704.0,376.4" class="q7sg-fink"/>
+  <line x1="676.0" y1="380.0" x2="676.0" y2="351.0" class="q7sg-sink" style="stroke-width:1.5"/>
+  <polygon points="676.0,344.0 679.6,352.0 672.4,352.0" class="q7sg-fink"/>
+  <circle cx="676.0" cy="380.0" r="6.0" class="q7sg-fpaper" style="stroke:var(--fig-ink);stroke-width:1.4"/>
+  <line x1="671.8" y1="375.8" x2="680.2" y2="384.2" class="q7sg-sink" style="stroke-width:1.4"/>
+  <line x1="671.8" y1="384.2" x2="680.2" y2="375.8" class="q7sg-sink" style="stroke-width:1.4"/>
+  <text x="716.0" y="385.0" class="q7sg-tink" style="font-size:14px" text-anchor="start"><tspan style="font-style:italic">x</tspan></text>
+  <text x="682.0" y="344.0" class="q7sg-tink" style="font-size:14px" text-anchor="start"><tspan style="font-style:italic">z</tspan></text>
+  <text x="664.0" y="385.0" class="q7sg-tink" style="font-size:13px" text-anchor="end"><tspan style="font-style:italic">y</tspan> (안으로)</text>
+</svg>

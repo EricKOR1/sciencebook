@@ -190,7 +190,10 @@ Sims.register('mj-radiation-kink', {
       ctx.strokeStyle = T.figLine; ctx.lineWidth = 1; ctx.strokeRect(F.x, F.y, F.w, F.h);
       ctx.fillStyle = T.figInk;
       var msg = st.mode === 'osc' ? '진동: 최고 속력 ' + (Aeff() * omega()).toFixed(2) + 'c' + (Aeff() < st.A - 1e-9 ? ' (0.9c 로 제한)' : '') : (t < 0 ? (st.mode === 'acc' ? '정지 상태' : '등속 운동 중') : (t < st.Dt ? (st.mode === 'acc' ? '가속 중' : '감속 중') : (st.mode === 'acc' ? '가속 끝: 등속 운동' : '감속 끝: 정지')));
-      ctx.fillText(msg + '   현재 속력 ' + Math.abs(b).toFixed(2) + 'c', F.x + 8, F.y + 16);
+      var msgT = msg + '   현재 속력 ' + Math.abs(b).toFixed(2) + 'c';
+      ctx.fillStyle = T.figPanel; ctx.globalAlpha = 0.85; ctx.fillRect(F.x + 2, F.y + 2, ctx.measureText(msgT).width + 12, 20); ctx.globalAlpha = 1;   // 장선 위에서도 읽히게
+      ctx.fillStyle = T.figInk;
+      ctx.fillText(msgT, F.x + 8, F.y + 16);
       // 1칸 눈금
       ctx.strokeStyle = T.figInk; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(F.x + 10, F.y + F.h - 12); ctx.lineTo(F.x + 10 + sc, F.y + F.h - 12); ctx.stroke();
       ctx.fillText('1 칸', F.x + 16 + sc, F.y + F.h - 8);

@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-labelledby="t-tstat-2-temperature-scale d-tstat-2-temperature-scale">
+  <title id="t-tstat-2-temperature-scale">그림 열·통계물리학 2-9 온도의 눈금과 −1/T의 눈금</title>
+  <desc id="d-tstat-2-temperature-scale">위 줄은 온도 T를 차가운 것부터 늘어놓은 것으로, +0 K에서 +∞ K까지 간 뒤 −∞ K로 건너뛰어 −0 K에서 끝난다. 아래 줄은 같은 상태들을 −1/T로 늘어놓은 것으로, −∞에서 0을 지나 +∞까지 끊김 없이 이어진다. 점선은 같은 상태를 잇는다. 오른쪽으로 갈수록 뜨겁다.</desc>
+  <style>
+    .tstat-2-temperature-scale-sink{fill:none;stroke:var(--fig-ink)}
+    .tstat-2-temperature-scale-fink{fill:var(--fig-ink);stroke:none}
+    .tstat-2-temperature-scale-tink{fill:var(--fig-ink)}
+    .tstat-2-temperature-scale-smuted{fill:none;stroke:var(--fig-muted)}
+    .tstat-2-temperature-scale-fmuted{fill:var(--fig-muted);stroke:none}
+    .tstat-2-temperature-scale-tmuted{fill:var(--fig-muted)}
+    .tstat-2-temperature-scale-sline{fill:none;stroke:var(--fig-line)}
+    .tstat-2-temperature-scale-fline{fill:var(--fig-line);stroke:none}
+    .tstat-2-temperature-scale-tline{fill:var(--fig-line)}
+    .tstat-2-temperature-scale-sblue{fill:none;stroke:var(--fig-blue)}
+    .tstat-2-temperature-scale-fblue{fill:var(--fig-blue);stroke:none}
+    .tstat-2-temperature-scale-tblue{fill:var(--fig-blue)}
+    .tstat-2-temperature-scale-sred{fill:none;stroke:var(--fig-red)}
+    .tstat-2-temperature-scale-fred{fill:var(--fig-red);stroke:none}
+    .tstat-2-temperature-scale-tred{fill:var(--fig-red)}
+    .tstat-2-temperature-scale-sgreen{fill:none;stroke:var(--fig-green)}
+    .tstat-2-temperature-scale-fgreen{fill:var(--fig-green);stroke:none}
+    .tstat-2-temperature-scale-tgreen{fill:var(--fig-green)}
+    .tstat-2-temperature-scale-samber{fill:none;stroke:var(--fig-amber)}
+    .tstat-2-temperature-scale-famber{fill:var(--fig-amber);stroke:none}
+    .tstat-2-temperature-scale-tamber{fill:var(--fig-amber)}
+    .tstat-2-temperature-scale-sviolet{fill:none;stroke:var(--fig-violet)}
+    .tstat-2-temperature-scale-fviolet{fill:var(--fig-violet);stroke:none}
+    .tstat-2-temperature-scale-tviolet{fill:var(--fig-violet)}
+    .tstat-2-temperature-scale-steal{fill:none;stroke:var(--fig-teal)}
+    .tstat-2-temperature-scale-fteal{fill:var(--fig-teal);stroke:none}
+    .tstat-2-temperature-scale-tteal{fill:var(--fig-teal)}
+    .tstat-2-temperature-scale-saccent{fill:none;stroke:var(--fig-accent)}
+    .tstat-2-temperature-scale-faccent{fill:var(--fig-accent);stroke:none}
+    .tstat-2-temperature-scale-taccent{fill:var(--fig-accent)}
+    .tstat-2-temperature-scale-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .tstat-2-temperature-scale-fsred{fill:var(--fig-soft-red);stroke:none}
+    .tstat-2-temperature-scale-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .tstat-2-temperature-scale-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .tstat-2-temperature-scale-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .tstat-2-temperature-scale-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .tstat-2-temperature-scale-fpaper{fill:var(--fig-paper)}
+    .tstat-2-temperature-scale-fpanel{fill:var(--fig-panel)}
+    .tstat-2-temperature-scale-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .tstat-2-temperature-scale-it{font-style:italic}
+    .tstat-2-temperature-scale-b{font-weight:600}
+  </style>
+  <line x1="60.0" y1="80.0" x2="353.0" y2="80.0" class="tstat-2-temperature-scale-sink" style="stroke-width:2"/>
+  <line x1="367.0" y1="80.0" x2="660.0" y2="80.0" class="tstat-2-temperature-scale-sink" style="stroke-width:2"/>
+  <line x1="349.0" y1="87.0" x2="357.0" y2="73.0" class="tstat-2-temperature-scale-sink" style="stroke-width:1.6"/>
+  <line x1="363.0" y1="87.0" x2="371.0" y2="73.0" class="tstat-2-temperature-scale-sink" style="stroke-width:1.6"/>
+  <line x1="56.0" y1="190.0" x2="662.0" y2="190.0" class="tstat-2-temperature-scale-sink" style="stroke-width:2"/>
+  <polygon points="670.0,190.0 661.0,194.2 661.0,185.8" class="tstat-2-temperature-scale-fink"/>
+  <line x1="121.4" y1="74.0" x2="121.4" y2="86.0" class="tstat-2-temperature-scale-sink" style="stroke-width:1.6"/>
+  <line x1="121.4" y1="184.0" x2="121.4" y2="196.0" class="tstat-2-temperature-scale-sink" style="stroke-width:1.6"/>
+  <line x1="121.4" y1="90.0" x2="121.4" y2="180.0" class="tstat-2-temperature-scale-smuted" style="stroke-width:1;stroke-dasharray:3 4"/>
+  <text x="121.4" y="66.0" class="tstat-2-temperature-scale-tblue" style="font-size:14px" text-anchor="middle">+100 K</text>
+  <text x="121.4" y="216.0" class="tstat-2-temperature-scale-tink" style="font-size:13px" text-anchor="middle">−0.01</text>
+  <line x1="210.0" y1="74.0" x2="210.0" y2="86.0" class="tstat-2-temperature-scale-sink" style="stroke-width:1.6"/>
+  <line x1="210.0" y1="184.0" x2="210.0" y2="196.0" class="tstat-2-temperature-scale-sink" style="stroke-width:1.6"/>
+  <line x1="210.0" y1="90.0" x2="210.0" y2="180.0" class="tstat-2-temperature-scale-smuted" style="stroke-width:1;stroke-dasharray:3 4"/>
+  <text x="210.0" y="66.0" class="tstat-2-temperature-scale-tblue" style="font-size:14px" text-anchor="middle">+300 K</text>
+  <text x="210.0" y="216.0" class="tstat-2-temperature-scale-tink" style="font-size:13px" text-anchor="middle">−0.003</text>
+  <line x1="304.3" y1="74.0" x2="304.3" y2="86.0" class="tstat-2-temperature-scale-sink" style="stroke-width:1.6"/>
+  <line x1="304.3" y1="184.0" x2="304.3" y2="196.0" class="tstat-2-temperature-scale-sink" style="stroke-width:1.6"/>
+  <line x1="304.3" y1="90.0" x2="304.3" y2="180.0" class="tstat-2-temperature-scale-smuted" style="stroke-width:1;stroke-dasharray:3 4"/>
+  <text x="304.3" y="66.0" class="tstat-2-temperature-scale-tblue" style="font-size:14px" text-anchor="middle">+1000 K</text>
+  <text x="304.3" y="216.0" class="tstat-2-temperature-scale-tink" style="font-size:13px" text-anchor="middle">−0.001</text>
+  <line x1="415.7" y1="74.0" x2="415.7" y2="86.0" class="tstat-2-temperature-scale-sink" style="stroke-width:1.6"/>
+  <line x1="415.7" y1="184.0" x2="415.7" y2="196.0" class="tstat-2-temperature-scale-sink" style="stroke-width:1.6"/>
+  <line x1="415.7" y1="90.0" x2="415.7" y2="180.0" class="tstat-2-temperature-scale-smuted" style="stroke-width:1;stroke-dasharray:3 4"/>
+  <text x="415.7" y="66.0" class="tstat-2-temperature-scale-tred" style="font-size:14px" text-anchor="middle">−1000 K</text>
+  <text x="415.7" y="216.0" class="tstat-2-temperature-scale-tink" style="font-size:13px" text-anchor="middle">+0.001</text>
+  <line x1="510.0" y1="74.0" x2="510.0" y2="86.0" class="tstat-2-temperature-scale-sink" style="stroke-width:1.6"/>
+  <line x1="510.0" y1="184.0" x2="510.0" y2="196.0" class="tstat-2-temperature-scale-sink" style="stroke-width:1.6"/>
+  <line x1="510.0" y1="90.0" x2="510.0" y2="180.0" class="tstat-2-temperature-scale-smuted" style="stroke-width:1;stroke-dasharray:3 4"/>
+  <text x="510.0" y="66.0" class="tstat-2-temperature-scale-tred" style="font-size:14px" text-anchor="middle">−300 K</text>
+  <text x="510.0" y="216.0" class="tstat-2-temperature-scale-tink" style="font-size:13px" text-anchor="middle">+0.003</text>
+  <line x1="598.6" y1="74.0" x2="598.6" y2="86.0" class="tstat-2-temperature-scale-sink" style="stroke-width:1.6"/>
+  <line x1="598.6" y1="184.0" x2="598.6" y2="196.0" class="tstat-2-temperature-scale-sink" style="stroke-width:1.6"/>
+  <line x1="598.6" y1="90.0" x2="598.6" y2="180.0" class="tstat-2-temperature-scale-smuted" style="stroke-width:1;stroke-dasharray:3 4"/>
+  <text x="598.6" y="66.0" class="tstat-2-temperature-scale-tred" style="font-size:14px" text-anchor="middle">−100 K</text>
+  <text x="598.6" y="216.0" class="tstat-2-temperature-scale-tink" style="font-size:13px" text-anchor="middle">+0.01</text>
+  <text x="60.0" y="66.0" class="tstat-2-temperature-scale-tblue tstat-2-temperature-scale-b" style="font-size:14px" text-anchor="middle">+0 K</text>
+  <text x="660.0" y="66.0" class="tstat-2-temperature-scale-tred tstat-2-temperature-scale-b" style="font-size:14px" text-anchor="middle">−0 K</text>
+  <text x="360.0" y="50.0" class="tstat-2-temperature-scale-tink tstat-2-temperature-scale-b" style="font-size:14px" text-anchor="middle">+∞ K │ −∞ K</text>
+  <line x1="360.0" y1="90.0" x2="360.0" y2="180.0" class="tstat-2-temperature-scale-smuted" style="stroke-width:1;stroke-dasharray:3 4"/>
+  <line x1="60.0" y1="90.0" x2="60.0" y2="180.0" class="tstat-2-temperature-scale-smuted" style="stroke-width:1;stroke-dasharray:3 4"/>
+  <line x1="660.0" y1="90.0" x2="660.0" y2="180.0" class="tstat-2-temperature-scale-smuted" style="stroke-width:1;stroke-dasharray:3 4"/>
+  <line x1="360.0" y1="184.0" x2="360.0" y2="196.0" class="tstat-2-temperature-scale-sink" style="stroke-width:1.6"/>
+  <text x="360.0" y="216.0" class="tstat-2-temperature-scale-tink tstat-2-temperature-scale-b" style="font-size:14px" text-anchor="middle">0</text>
+  <text x="60.0" y="216.0" class="tstat-2-temperature-scale-tink tstat-2-temperature-scale-b" style="font-size:14px" text-anchor="middle">−∞</text>
+  <text x="660.0" y="216.0" class="tstat-2-temperature-scale-tink tstat-2-temperature-scale-b" style="font-size:14px" text-anchor="middle">+∞</text>
+  <text x="16.0" y="111.0" class="tstat-2-temperature-scale-tink" style="font-size:15px" text-anchor="start"><tspan style="font-style:italic">T</tspan></text>
+  <text x="16.0" y="169.0" class="tstat-2-temperature-scale-tink" style="font-size:15px" text-anchor="start"><tspan style="font-style:normal">−1/</tspan><tspan style="font-style:italic">T</tspan></text>
+  <text x="16.0" y="187.0" class="tstat-2-temperature-scale-tmuted" style="font-size:12px" text-anchor="start"><tspan style="font-style:normal">(K</tspan><tspan dy="-5" style="font-size:8px;font-style:normal">−1</tspan><tspan dy="5">​</tspan><tspan style="font-style:normal">)</tspan></text>
+  <line x1="160.0" y1="262.0" x2="545.0" y2="262.0" class="tstat-2-temperature-scale-samber" style="stroke-width:5"/>
+  <polygon points="560.0,262.0 544.0,271.0 544.0,253.0" class="tstat-2-temperature-scale-famber"/>
+  <text x="150.0" y="268.0" class="tstat-2-temperature-scale-tblue tstat-2-temperature-scale-b" style="font-size:15px" text-anchor="end">차가움</text>
+  <text x="574.0" y="268.0" class="tstat-2-temperature-scale-tred tstat-2-temperature-scale-b" style="font-size:15px" text-anchor="start">뜨거움</text>
+</svg>

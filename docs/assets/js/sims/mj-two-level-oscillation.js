@@ -1,7 +1,7 @@
 /* 양자역학 3 2준위계: 반차이 δ와 결합 A를 바꾸며 회피 교차 위의 위치, 오가는 확률 P₂(t) = sin²2θ sin²(ΔE t/2ħ), 측정에 의한 무너짐과 다시 시작하는 진동을 본다 */
 Sims.register('mj-two-level-oscillation', {
   title: '2준위계의 오감과 회피 교차 — 측정하면 다시 처음부터',
-  caption: '반차이 δ와 결합 A를 움직이면 왼쪽 위 회피 교차 그래프의 점이 움직이고, 왼쪽 아래 P₂(t) 곡선의 진폭(sin²2θ = A²/(δ² + A²), 점선)과 빠르기(ΔE = 2√(δ² + A²))가 바뀐다. 오른쪽 원의 넓이가 각 쪽에서 발견될 확률이다. \'측정\'을 누르면 확률에 따라 한쪽으로 무너지고, 그 상태에서 진동이 다시 시작된다. \'중성미자\' 사전 설정에서는 시간 축을 L/E(km/GeV, Δm²c⁴ = 2.5 × 10⁻³ eV² 일 때)로 바꿔 읽는다. 해밀토니안은 Ē를 뺀 −δτ̂_z − Aτ̂_x(에너지 임의 단위, ħ = 1)이고 시간 전개는 정확한 2×2 유니터리 행렬로 계산한다. 도중에 δ나 A를 바꾸면 그 순간의 상태에서 새 해밀토니안으로 이어서 굴러간다.',
+  caption: '반차이 δ와 결합 A를 움직이면 왼쪽 위 회피 교차 그래프의 점이 움직이고, 왼쪽 아래 P₂(t) 곡선의 진폭(sin²2θ = A²/(δ² + A²), 점선)과 빠르기(ΔE = 2√(δ² + A²))가 바뀐다. 오른쪽 원의 넓이가 각 쪽에서 발견될 확률이다. \'측정\'을 누르면 확률에 따라 한쪽으로 무너지고, 그 상태에서 진동이 다시 시작된다. \'중성미자\' 사전 설정에서는 시간 축을 L/E(km/GeV, Δm²c⁴ = 2.5 × 10⁻³ eV² 일 때)로 바꿔 읽는다. 해밀토니안은 Ē를 뺀 행렬 [[−δ, −A], [−A, δ]](기저 |1⟩, |2⟩, 에너지 임의 단위, ħ = 1)이고 시간 전개는 정확한 2×2 유니터리 행렬로 계산한다. 도중에 δ나 A를 바꾸면 그 순간의 상태에서 새 해밀토니안으로 이어서 굴러간다.',
   init: function (api) {
     var st = { d: 0, A: 1, speed: 1, mode: 'nh3', c: [[1, 0], [0, 0]], t: 0, hist: [], playing: !api.reduced };
     var WIN = 12;
@@ -21,7 +21,7 @@ Sims.register('mj-two-level-oscillation', {
       st.c = [[n1[0] / n, n1[1] / n], [n2[0] / n, n2[1] / n]]; st.t += dt;
     }
     function P2() { return st.c[1][0] * st.c[1][0] + st.c[1][1] * st.c[1][1]; }
-    function push() { st.hist.push([st.t, P2()]); while (st.hist.length && st.hist[0][0] < st.t - WIN) st.hist.shift(); }
+    function push() { st.hist.push([st.t, P2()]); while (st.hist.length && (st.hist[0] === null || st.hist[0][0] < st.t - WIN)) st.hist.shift(); }
     function restart(k) { st.c = k === 1 ? [[0, 0], [1, 0]] : [[1, 0], [0, 0]]; st.hist.push(null); push(); }
     function prefill() { // 움직임 줄이기: 한 창 분량을 미리 계산
       st.hist = []; for (var i = 0; i <= 600; i++) { push(); step(WIN / 600); }
@@ -69,7 +69,7 @@ Sims.register('mj-two-level-oscillation', {
     if (!st.playing) loop.pause();
 
     function names() {
-      if (st.mode === 'nu') return ['ν_μ', 'ν_τ'];
+      if (st.mode === 'nu') return ['νμ (뮤온 중성미자)', 'ντ (타우 중성미자)'];
       if (st.mode === 'nh3' || st.mode === 'nh3e') return ['|1⟩ 질소 위', '|2⟩ 질소 아래'];
       return ['|1⟩', '|2⟩'];
     }

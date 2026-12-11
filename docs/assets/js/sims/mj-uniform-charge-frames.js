@@ -1,7 +1,7 @@
 /* 전자기학 10 전기역학과 상대성 이론: 등속 운동하는 점전하의 장 — 정지 기준틀(쿨롱 장)과 실험실(납작한 장)을 나란히 */
 Sims.register('mj-uniform-charge-frames', {
   title: '등속 운동하는 점전하의 장 — 두 기준틀에서',
-  caption: '속력 β 를 올려 보자. 왼쪽은 전하의 정지 기준틀 S′ 의 둥근 쿨롱 장, 오른쪽은 전하가 +x 쪽으로 등속 운동하는 실험실 S 의 장이다(같은 순간 t = 0 의 단면). 실험실의 관측점(초록 점)을 끌어 옮기면 S′ 의 같은 사건 위치(x′ = γx, y′ = y)가 함께 표시되고, E_∥ = E′_∥, E_⊥ = γE′_⊥, cB = βE_⊥ 의 변환 값을 읽을 수 있다. 장선은 정지 기준틀에서 고르게 그린 16개를 운동 방향으로 1/γ 만큼 줄인 것으로, 이웃한 장선 사이의 선속이 같다. ⊙·⊗ 는 단면에서 자기장 B = v×E/c² 의 방향이고 크기가 클수록 진하다. 아래 막대는 구면 전체의 선속(늘 q/ε₀)과 그중 적도 ±30° 띠를 지나는 몫이다. "지나가는 전하" 모드는 충격 매개변수 b 인 고정 관측점에서 잰 E_⊥, E_∥ 를 전하 위치에 따라 그린다(펄스 폭 ∝ 1/γ). 전하는 늘 등속이며 가속·복사는 다루지 않는다. 길이는 임의 단위 a, 장은 kq/a² 단위이다.',
+  caption: '속력 β 를 올려 보자. 왼쪽은 전하의 정지 기준틀 S′ 의 둥근 쿨롱 장, 오른쪽은 전하가 +x 쪽으로 등속 운동하는 실험실 S 의 장이다(같은 순간 t = 0 의 단면). 실험실의 관측점(초록 점)을 끌어 옮기면 S′ 의 같은 사건 위치(x′ = γx, y′ = y)가 함께 표시되고, E∥ = E′∥, E⊥ = γE′⊥, cB = βE⊥ 의 변환 값을 읽을 수 있다. 장선은 정지 기준틀에서 고르게 그린 16개를 운동 방향으로 1/γ 만큼 줄인 것으로, 이웃한 장선 사이의 선속이 같다. ⊙·⊗ 는 단면에서 자기장 B = v×E/c² 의 방향이고 크기가 클수록 진하다. 아래 막대는 구면 전체의 선속(늘 q/ε₀)과 그중 적도 ±30° 띠를 지나는 몫이다. "지나가는 전하" 모드는 충격 매개변수 b 인 고정 관측점에서 잰 E⊥, E∥ 를 전하 위치에 따라 그린다(펄스 폭 ∝ 1/γ). 전하는 늘 등속이며 가속·복사는 다루지 않는다. 길이는 임의 단위 a, 장은 kq/a² 단위이다.',
   init: function (api) {
     var H = 3;                                   // 화면 반폭(a 단위)
     var st = { b: 0.6, sgn: 1, mode: 'lines', pulse: false, ox: 1.2, oy: 0.9, xq: -3, play: false };
@@ -14,6 +14,13 @@ Sims.register('mj-uniform-charge-frames', {
     var rLab = api.readout('S 의 장 ');
     var rFS = api.readout('같은 거리 쿨롱 장 대비 ');
     var rFlux = api.readout('구면 선속 ');
+    // 모드에 따라 읽기 값 이름표를 바꾼다
+    var LAB = [['관측점(S) ', '전하 위치 '], ['S′ 의 같은 점 ', '관측점의 장 '], ['S 의 장 ', '펄스 '], ['같은 거리 쿨롱 장 대비 ', '쿨롱 장 대비 ']], labMode = null;
+    function setLabels(pulse) {
+      if (labMode === pulse) return; labMode = pulse;
+      var sp = api.readouts.children;
+      for (var i = 0; i < LAB.length; i++) if (sp[i] && sp[i].firstChild) sp[i].firstChild.nodeValue = LAB[i][pulse ? 1 : 0];
+    }
 
     api.slider({ id: 'mj-uniform-charge-frames-beta', label: '속력 β', min: 0, max: 0.99, step: 0.01, value: st.b,
       format: function (v) { return v.toFixed(2) + ' (γ = ' + (1 / Math.sqrt(1 - v * v)).toFixed(3) + ')'; },
@@ -182,6 +189,7 @@ Sims.register('mj-uniform-charge-frames', {
       ctx.clearRect(0, 0, w, h); ctx.fillStyle = T.figPanel; ctx.fillRect(0, 0, w, h);
       ctx.font = '600 14px ' + T.fontBody; ctx.textBaseline = 'alphabetic'; ctx.textAlign = 'left'; ctx.fillStyle = T.figInk;
       var x = st.ox, y = st.oy;
+      setLabels(!!st.pulse);
       if (!st.pulse) {
         ctx.fillText('정지 기준틀 S′ (쿨롱 장)', L.p1.x, L.p1.y - 9);
         ctx.fillText('실험실 S (전하가 +x 로 β = ' + st.b.toFixed(2) + ')', L.p2.x, L.p2.y - 9);
@@ -210,8 +218,8 @@ Sims.register('mj-uniform-charge-frames', {
         ctx.beginPath(); ctx.moveTo(M3.X(0), M3.Y(0)); ctx.lineTo(M3.X(0), M3.Y(b0)); ctx.stroke(); ctx.setLineDash([]);
         graph(T, p, g);
         var Ep2 = Elab(-st.xq, b0);
-        rObs.set('전하 위치 x_q = vt = ' + st.xq.toFixed(2) + 'b');
-        rPrime.set('E⊥/E₀ = ' + fmt(Ep2[1] * st.sgn) + ', E∥/E₀ = ' + fmt(Ep2[0] * st.sgn));
+        rObs.set('x_q = vt = ' + st.xq.toFixed(2) + 'b');
+        rPrime.set('E⊥/E₀ = ' + fmt(Ep2[1]) + ', E∥/E₀ = ' + fmt(Ep2[0]));
         rLab.set('최대 E⊥/E₀ = γ = ' + fmt(g) + ', 반치폭 ≈ ' + fmt(1.533 / g) + 'b (∝ b/γ)');
         rFS.set('cB⊥ = βE⊥, 앞쪽 1/γ² = ' + fmt(1 / (g * g)) + ' · 옆쪽 γ = ' + fmt(g));
       }
@@ -221,7 +229,8 @@ Sims.register('mj-uniform-charge-frames', {
       ctx.fillStyle = T.figBlue; var bw = B.w * band / tot; ctx.fillRect(B.x + (B.w - bw) / 2, B.y, bw, 16);
       ctx.strokeStyle = T.figLine; ctx.strokeRect(B.x + 0.5, B.y + 0.5, B.w - 1, 15);
       ctx.fillStyle = T.figInk; ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'left';
-      ctx.fillText('구면 선속 전체 = ' + tot.toFixed(4) + ' q/ε₀   진한 부분: 적도 ±30° 띠 ' + (100 * band / tot).toFixed(1) + '%', B.x, B.y + 32);
+      var pc = (100 * band / tot).toFixed(1) + '%';
+      ctx.fillText(B.w < 460 ? '선속 ' + tot.toFixed(4) + ' q/ε₀ · 진한 부분(±30° 띠) ' + pc : '구면 선속 전체 = ' + tot.toFixed(4) + ' q/ε₀ · 진한 부분(적도 ±30° 띠) ' + pc, B.x, B.y + 32);
       rFlux.set(tot.toFixed(4) + ' q/ε₀ (±30° 띠 ' + (100 * band / tot).toFixed(1) + '%)');
     }
 

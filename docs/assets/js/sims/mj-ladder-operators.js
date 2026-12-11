@@ -26,12 +26,12 @@ Sims.register('mj-ladder-operators', {
     function sub(n) { return String(n).replace(/\d/g, function (d) { return '₀₁₂₃₄₅₆₇₈₉'[+d]; }); }
     function f2(x) { return x.toFixed(2); }
 
-    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.9 : 0.8; }, label: '수 상태의 파동 함수, 사다리, x 연산자의 행렬' });
+    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 2.15 : 0.8; }, label: '수 상태의 파동 함수, 사다리, x 연산자의 행렬' });
     var ctx = cv.ctx;
     var rN = api.readout('상태 '), rE = api.readout('에너지 '), rNode = api.readout('마디 수 '), rPar = api.readout('반전성 '), rX = api.readout('⟨n±1|x̂|n⟩ ');
     var g1 = api.group();
     api.button('â† (올리기)', function () {
-      if (st.n >= NMAX) { st.msg = '이 도구는 n = ' + NMAX + ' 까지만 보여 준다(사다리 자체는 끝이 없다)'; st.last = null; }
+      if (st.n >= NMAX) { st.msg = 'n = ' + NMAX + ' 까지만 보인다(사다리는 끝없다)'; st.last = null; }
       else { st.last = { from: st.n, up: true }; st.n++; st.msg = ''; }
       draw();
     }, { primary: true, parent: g1 });
@@ -60,8 +60,8 @@ Sims.register('mj-ladder-operators', {
       ctx.clearRect(0, 0, w, h);
       var W, L, M;   // 파동 함수, 사다리, 행렬 칸
       if (narrow) {
-        W = { x: 36, y: 22, w: w - 46, h: h * 0.30 };
-        L = { x: 10, y: W.y + W.h + 34, w: w - 20, h: h * 0.27 };
+        W = { x: 36, y: 22, w: w - 46, h: h * 0.24 };
+        L = { x: 10, y: W.y + W.h + 34, w: w - 20, h: h * 0.38 };
         M = { x: 10, y: L.y + L.h + 26, w: w - 20, h: h - (L.y + L.h + 26) - 8 };
       } else {
         var lw = w * 0.6;
@@ -99,7 +99,7 @@ Sims.register('mj-ladder-operators', {
       // ── 사다리
       ctx.strokeStyle = T.rule; ctx.strokeRect(L.x, L.y, L.w, L.h);
       var lo = Math.max(0, n - 3), hi = lo + 6, nl = hi - lo + 1;
-      var gap = (L.h - 50) / nl, lyB = L.y + L.h - 22;
+      var head = (st.paths ? 72 : 24) + (st.msg ? 16 : 0), gap = (L.h - head - 24) / (nl - 1 + 0.4), lyB = L.y + L.h - 18;
       var ly = function (m) { return lyB - (m - lo) * gap; };
       var cx = L.x + Math.max(58, L.w * 0.36), half = Math.min(56, L.w * 0.18);
       txt('사다리 (간격 ħω)', L.x + 6, L.y + 15, T.figInk, 12, 'left', true);
@@ -108,7 +108,7 @@ Sims.register('mj-ladder-operators', {
         ctx.beginPath(); ctx.moveTo(cx - half, ly(m)); ctx.lineTo(cx + half, ly(m)); ctx.stroke();
         txt('|' + m + '⟩', cx - half - 6, ly(m) + 4, m === n ? T.figBlue : T.figMuted, 12, 'right', m === n);
       }
-      if (lo === 0) { txt('바닥', cx + half + 6, ly(0) + 4, T.figMuted, 11); }
+      if (lo === 0 && !(st.last && st.last.zero)) { txt('바닥', cx + half + 6, ly(0) + 4, T.figMuted, 11); }
       ctx.fillStyle = T.figBlue; ctx.beginPath(); ctx.arc(cx, ly(n), 6, 0, 7); ctx.fill();
       if (st.last) {
         var lf = st.last, ax = cx + half + 12;
@@ -144,9 +144,7 @@ Sims.register('mj-ladder-operators', {
         txt('합 ⟨ξ²⟩ = n + ½ = ' + (n + 0.5), L.x + 6, by + 32, T.figInk, 12, 'left', true);
       }
       if (st.msg) {
-        ctx.font = '600 12px ' + T.fontBody; var mw = Math.min(L.w - 8, ctx.measureText(st.msg).width + 10);
-        ctx.fillStyle = T.figPaper; ctx.globalAlpha = 0.9; ctx.fillRect(L.x + 4, L.y + L.h - 18, mw, 16); ctx.globalAlpha = 1;
-        txt(st.msg, L.x + 8, L.y + L.h - 6, T.figRed, 11.5, 'left', true);
+        txt(st.msg, L.x + 6, L.y + (st.paths ? 82 : 32), T.figRed, 11.5, 'left', true);
       }
 
       // ── x̂ 행렬

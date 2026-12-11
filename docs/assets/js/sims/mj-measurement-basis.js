@@ -1,7 +1,7 @@
 /* 양자역학 3 측정 가설: 편광 상태 켓을 정하고 측정 기저(HV·DA·RL·임의 각 θ)를 골라 보른 확률, 한 번 측정의 무너짐, 1000번 측정의 히스토그램, 세 편광자 실험을 본다 */
 Sims.register('mj-measurement-basis', {
   title: '상태 켓, 측정 기저, 무너짐 — 편광 광자 측정 실험실',
-  caption: '편광각 α와 상대 위상 χ로 상태 |ψ⟩ = cos α|H⟩ + e^{iχ} sin α|V⟩ 를 정하고 측정 기저를 고른 뒤 \'한 번 측정\'을 눌러 보자. 결과는 보른 확률 |⟨a_n|ψ⟩|² 에 따라 무작위로 나오고, 상태는 그 기저 켓으로 바뀐다(왼쪽 그림이 바뀐다). 그다음 기저를 바꿔 다시 재면 처음 상태와 다른 분포가 나온다. \'1000번 측정\'은 같은 상태로 준비한 1000개 계를 재서 막대(이론 확률) 옆에 빈도를 쌓는다. \'세 편광자 1000개\'는 |H⟩ 광자 1000개를 45° 편광자와 90° 편광자에 차례로 보내 끝까지 통과한 비율을 센다. 왼쪽 그림은 전기장 끝이 그리는 자취(빛이 보는 사람 쪽으로 다가올 때, 시간 인자 e^{−iωt})이다. 이상적인 편광자와 검출기를 가정했다.',
+  caption: '편광각 α와 상대 위상 χ로 상태 |ψ⟩ = cos α|H⟩ + e^(iχ) sin α|V⟩ 를 정하고 측정 기저를 고른 뒤 \'한 번 측정\'을 눌러 보자. 결과는 보른 확률 |⟨a_n|ψ⟩|² 에 따라 무작위로 나오고, 상태는 그 기저 켓으로 바뀐다(왼쪽 그림이 바뀐다). 그다음 기저를 바꿔 다시 재면 처음 상태와 다른 분포가 나온다. \'1000번 측정\'은 같은 상태로 준비한 1000개 계를 재서 막대(이론 확률) 옆에 빈도를 쌓는다. \'세 편광자 1000개\'는 |H⟩ 광자 1000개를 45° 편광자와 90° 편광자에 차례로 보내 끝까지 통과한 비율을 센다. 왼쪽 그림은 전기장 끝이 그리는 자취(빛이 보는 사람 쪽으로 다가올 때, 시간 인자 e^(−iωt))이다. 이상적인 편광자와 검출기를 가정했다.',
   init: function (api) {
     var D2R = Math.PI / 180;
     // 복소수 [re, im]
@@ -48,10 +48,10 @@ Sims.register('mj-measurement-basis', {
     var g = api.group();
     var keys = ['HV', 'DA', 'RL', 'TH'], labels = ['HV 기저', 'DA 기저', 'RL 기저', '각 θ 기저'];
     var bb = keys.map(function (k, i) {
-      return api.button(labels[i], function () { st.basis = k; resetCounts(); sync(); draw(); }, { toggle: true, pressed: k === st.basis, parent: g });
+      return api.button(labels[i], function () { st.basis = k; st.last = -1; resetCounts(); sync(); draw(); }, { toggle: true, pressed: k === st.basis, parent: g });
     });
     var sT = api.slider({ id: 'mj-measurement-basis-th', label: '기저 각 θ', min: 0, max: 180, step: 1, value: st.th,
-      format: function (v) { return v.toFixed(0) + '°'; }, onInput: function (v) { st.th = v; if (st.basis === 'TH') { resetCounts(); draw(); } } });
+      format: function (v) { return v.toFixed(0) + '°'; }, onInput: function (v) { st.th = v; if (st.basis === 'TH') { st.last = -1; resetCounts(); draw(); } } });
     var g2 = api.group();
     api.button('한 번 측정', measureOnce, { primary: true, parent: g2 });
     api.button('1000번 측정', measureMany, { parent: g2 });
@@ -131,7 +131,7 @@ Sims.register('mj-measurement-basis', {
       ctx.strokeStyle = T.figLine; ctx.lineWidth = 1;
       ctx.beginPath(); ctx.moveTo(cx - R - 14, cy); ctx.lineTo(cx + R + 14, cy); ctx.moveTo(cx, cy - R - 14); ctx.lineTo(cx, cy + R + 14); ctx.stroke();
       ctx.font = '12px ' + T.fontBody; ctx.fillStyle = T.figMuted;
-      ctx.fillText('H', cx + R + 4, cy - 6); ctx.fillText('V', cx + 6, cy - R - 4);
+      if (st.basis !== 'HV') { ctx.fillText('H', cx + R + 4, cy - 6); ctx.fillText('V', cx + 6, cy - R - 4); }
       // 측정 기저 축(선형 기저)
       if (B.ang) {
         B.ang.forEach(function (a, i) {

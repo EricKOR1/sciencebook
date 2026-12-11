@@ -1,0 +1,208 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" role="img" aria-labelledby="t-tstat-1-generalized-work d-tstat-1-generalized-work">
+  <title id="t-tstat-1-generalized-work">그림 열·통계물리학 1-2 일반화된 일 — 네 가지 짝 변수</title>
+  <desc id="d-tstat-1-generalized-work">(가) 바깥 압력 p 가 피스톤을 밀어 부피가 줄면(dV &lt; 0) 기체가 일 δW = −p dV 를 받는다. (나) 위가 고정된 고무줄이 장력 f 로 추를 당기고, 고무줄이 dL 늘어나면 δW = f dL. (다) ㄷ자 틀에 걸린 비누막의 막대(길이 l)를 dx 당기면 앞뒤 두 면이 함께 넓어져 δW = γ_s dA (A 는 두 면을 합친 넓이, dA = 2l dx). (라) 솔레노이드의 전류 I 가 만드는 걸어 준 자기장 B 속에서 상자성 시료의 전체 자기 모멘트 ℳ 가 늘면 δW = B dℳ. 모식도이다.</desc>
+  <style>
+    .t1gw-sink{fill:none;stroke:var(--fig-ink)}
+    .t1gw-fink{fill:var(--fig-ink);stroke:none}
+    .t1gw-tink{fill:var(--fig-ink)}
+    .t1gw-smuted{fill:none;stroke:var(--fig-muted)}
+    .t1gw-fmuted{fill:var(--fig-muted);stroke:none}
+    .t1gw-tmuted{fill:var(--fig-muted)}
+    .t1gw-sline{fill:none;stroke:var(--fig-line)}
+    .t1gw-fline{fill:var(--fig-line);stroke:none}
+    .t1gw-tline{fill:var(--fig-line)}
+    .t1gw-sblue{fill:none;stroke:var(--fig-blue)}
+    .t1gw-fblue{fill:var(--fig-blue);stroke:none}
+    .t1gw-tblue{fill:var(--fig-blue)}
+    .t1gw-sred{fill:none;stroke:var(--fig-red)}
+    .t1gw-fred{fill:var(--fig-red);stroke:none}
+    .t1gw-tred{fill:var(--fig-red)}
+    .t1gw-sgreen{fill:none;stroke:var(--fig-green)}
+    .t1gw-fgreen{fill:var(--fig-green);stroke:none}
+    .t1gw-tgreen{fill:var(--fig-green)}
+    .t1gw-samber{fill:none;stroke:var(--fig-amber)}
+    .t1gw-famber{fill:var(--fig-amber);stroke:none}
+    .t1gw-tamber{fill:var(--fig-amber)}
+    .t1gw-sviolet{fill:none;stroke:var(--fig-violet)}
+    .t1gw-fviolet{fill:var(--fig-violet);stroke:none}
+    .t1gw-tviolet{fill:var(--fig-violet)}
+    .t1gw-steal{fill:none;stroke:var(--fig-teal)}
+    .t1gw-fteal{fill:var(--fig-teal);stroke:none}
+    .t1gw-tteal{fill:var(--fig-teal)}
+    .t1gw-saccent{fill:none;stroke:var(--fig-accent)}
+    .t1gw-faccent{fill:var(--fig-accent);stroke:none}
+    .t1gw-taccent{fill:var(--fig-accent)}
+    .t1gw-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .t1gw-fsred{fill:var(--fig-soft-red);stroke:none}
+    .t1gw-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .t1gw-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .t1gw-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .t1gw-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .t1gw-fpaper{fill:var(--fig-paper)}
+    .t1gw-fpanel{fill:var(--fig-panel)}
+    .t1gw-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .t1gw-it{font-style:italic}
+    .t1gw-b{font-weight:600}
+  </style>
+  <rect x="5.0" y="5.0" width="350.0" height="270.0" rx="8" class="t1gw-fpaper" style="stroke:var(--fig-line);stroke-width:1"/>
+  <rect x="365.0" y="5.0" width="350.0" height="270.0" rx="8" class="t1gw-fpaper" style="stroke:var(--fig-line);stroke-width:1"/>
+  <rect x="5.0" y="285.0" width="350.0" height="270.0" rx="8" class="t1gw-fpaper" style="stroke:var(--fig-line);stroke-width:1"/>
+  <rect x="365.0" y="285.0" width="350.0" height="270.0" rx="8" class="t1gw-fpaper" style="stroke:var(--fig-line);stroke-width:1"/>
+  <text x="19.0" y="31.0" class="t1gw-tink t1gw-b" style="font-size:16px" text-anchor="start">(가) 유체</text>
+  <rect x="65.0" y="115.0" width="120.0" height="105.0" rx="0" class="t1gw-fsblue" style="stroke:none"/>
+  <circle cx="77.0" cy="127.0" r="3.0" class="t1gw-fblue" style="stroke:none"/>
+  <circle cx="114.0" cy="150.0" r="3.0" class="t1gw-fblue" style="stroke:none"/>
+  <circle cx="151.0" cy="173.0" r="3.0" class="t1gw-fblue" style="stroke:none"/>
+  <circle cx="92.0" cy="196.0" r="3.0" class="t1gw-fblue" style="stroke:none"/>
+  <circle cx="129.0" cy="136.0" r="3.0" class="t1gw-fblue" style="stroke:none"/>
+  <circle cx="166.0" cy="159.0" r="3.0" class="t1gw-fblue" style="stroke:none"/>
+  <circle cx="107.0" cy="182.0" r="3.0" class="t1gw-fblue" style="stroke:none"/>
+  <circle cx="144.0" cy="205.0" r="3.0" class="t1gw-fblue" style="stroke:none"/>
+  <circle cx="85.0" cy="145.0" r="3.0" class="t1gw-fblue" style="stroke:none"/>
+  <circle cx="122.0" cy="168.0" r="3.0" class="t1gw-fblue" style="stroke:none"/>
+  <circle cx="159.0" cy="191.0" r="3.0" class="t1gw-fblue" style="stroke:none"/>
+  <circle cx="100.0" cy="131.0" r="3.0" class="t1gw-fblue" style="stroke:none"/>
+  <circle cx="137.0" cy="154.0" r="3.0" class="t1gw-fblue" style="stroke:none"/>
+  <circle cx="78.0" cy="177.0" r="3.0" class="t1gw-fblue" style="stroke:none"/>
+  <line x1="65.0" y1="75.0" x2="65.0" y2="220.0" class="t1gw-sink" style="stroke-width:2.4"/>
+  <line x1="185.0" y1="75.0" x2="185.0" y2="220.0" class="t1gw-sink" style="stroke-width:2.4"/>
+  <line x1="65.0" y1="220.0" x2="185.0" y2="220.0" class="t1gw-sink" style="stroke-width:2.4"/>
+  <rect x="67.0" y="103.0" width="116.0" height="12.0" rx="0" class="t1gw-fline" style="stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="125.0" y1="103.0" x2="125.0" y2="73.0" class="t1gw-sink" style="stroke-width:4"/>
+  <line x1="91.0" y1="43.0" x2="91.0" y2="91.0" class="t1gw-sred" style="stroke-width:2.0"/>
+  <polygon points="91.0,99.0 86.8,90.0 95.2,90.0" class="t1gw-fred"/>
+  <line x1="159.0" y1="43.0" x2="159.0" y2="91.0" class="t1gw-sred" style="stroke-width:2.0"/>
+  <polygon points="159.0,99.0 154.8,90.0 163.2,90.0" class="t1gw-fred"/>
+  <text x="165.0" y="55.0" class="t1gw-tred t1gw-halo" style="font-size:14px" text-anchor="start">바깥 압력 <tspan class="t1gw-it">p</tspan></text>
+  <line x1="211.0" y1="105.0" x2="211.0" y2="129.0" class="t1gw-sink" style="stroke-width:1.8"/>
+  <polygon points="211.0,137.0 206.8,128.0 215.2,128.0" class="t1gw-fink"/>
+  <text x="219.0" y="125.0" class="t1gw-tmuted" style="font-size:13px" text-anchor="start">피스톤 이동</text>
+  <text x="219.0" y="143.0" class="t1gw-tink" style="font-size:14px" text-anchor="start"><tspan class="t1gw-it">dV</tspan> &lt; 0</text>
+  <text x="125.0" y="206.0" class="t1gw-tblue t1gw-halo" style="font-size:14px" text-anchor="middle">기체</text>
+  <text x="180.0" y="261.0" class="t1gw-tink t1gw-b" style="font-size:17px" text-anchor="middle"><tspan class="t1gw-it">δW</tspan> = −<tspan class="t1gw-it">p dV</tspan></text>
+  <text x="379.0" y="31.0" class="t1gw-tink t1gw-b" style="font-size:16px" text-anchor="start">(나) 고무줄</text>
+  <line x1="445.0" y1="55.0" x2="545.0" y2="55.0" class="t1gw-sink" style="stroke-width:2"/>
+  <line x1="447.0" y1="55.0" x2="455.0" y2="47.0" class="t1gw-sink" style="stroke-width:1"/>
+  <line x1="457.0" y1="55.0" x2="465.0" y2="47.0" class="t1gw-sink" style="stroke-width:1"/>
+  <line x1="467.0" y1="55.0" x2="475.0" y2="47.0" class="t1gw-sink" style="stroke-width:1"/>
+  <line x1="477.0" y1="55.0" x2="485.0" y2="47.0" class="t1gw-sink" style="stroke-width:1"/>
+  <line x1="487.0" y1="55.0" x2="495.0" y2="47.0" class="t1gw-sink" style="stroke-width:1"/>
+  <line x1="497.0" y1="55.0" x2="505.0" y2="47.0" class="t1gw-sink" style="stroke-width:1"/>
+  <line x1="507.0" y1="55.0" x2="515.0" y2="47.0" class="t1gw-sink" style="stroke-width:1"/>
+  <line x1="517.0" y1="55.0" x2="525.0" y2="47.0" class="t1gw-sink" style="stroke-width:1"/>
+  <line x1="527.0" y1="55.0" x2="535.0" y2="47.0" class="t1gw-sink" style="stroke-width:1"/>
+  <line x1="537.0" y1="55.0" x2="545.0" y2="47.0" class="t1gw-sink" style="stroke-width:1"/>
+  <polyline points="489.0,55.0 489.0,175.0" class="t1gw-samber" style="stroke-width:4;stroke-linejoin:round"/>
+  <polyline points="501.0,55.0 501.0,175.0" class="t1gw-samber" style="stroke-width:4;stroke-linejoin:round"/>
+  <rect x="469.0" y="175.0" width="52.0" height="40.0" rx="4" class="t1gw-fsviolet" style="stroke:var(--fig-violet);stroke-width:1.6"/>
+  <text x="495.0" y="200.0" class="t1gw-tviolet" style="font-size:14px" text-anchor="middle">추</text>
+  <line x1="517.0" y1="171.0" x2="517.0" y2="137.0" class="t1gw-sred" style="stroke-width:2.2"/>
+  <polygon points="517.0,129.0 521.2,138.0 512.8,138.0" class="t1gw-fred"/>
+  <text x="525.0" y="141.0" class="t1gw-tred t1gw-halo" style="font-size:14px" text-anchor="start">장력 <tspan class="t1gw-it">f</tspan></text>
+  <text x="525.0" y="159.0" class="t1gw-tmuted" style="font-size:13px" text-anchor="start">(고무줄이 당김)</text>
+  <line x1="525.0" y1="175.0" x2="623.0" y2="175.0" class="t1gw-sline" style="stroke-width:1;stroke-dasharray:3 3"/>
+  <line x1="525.0" y1="203.0" x2="623.0" y2="203.0" class="t1gw-sline" style="stroke-width:1;stroke-dasharray:3 3"/>
+  <line x1="615.0" y1="189.0" x2="615.0" y2="197.0" class="t1gw-sink" style="stroke-width:1.4"/>
+  <polygon points="615.0,203.0 611.8,196.0 618.2,196.0" class="t1gw-fink"/>
+  <line x1="615.0" y1="189.0" x2="615.0" y2="181.0" class="t1gw-sink" style="stroke-width:1.4"/>
+  <polygon points="615.0,175.0 618.2,182.0 611.8,182.0" class="t1gw-fink"/>
+  <text x="623.0" y="194.0" class="t1gw-tink" style="font-size:14px" text-anchor="start"><tspan class="t1gw-it">dL</tspan> &gt; 0</text>
+  <line x1="455.0" y1="165.0" x2="455.0" y2="197.0" class="t1gw-sink" style="stroke-width:1.8"/>
+  <polygon points="455.0,205.0 450.8,196.0 459.2,196.0" class="t1gw-fink"/>
+  <text x="449.0" y="179.0" class="t1gw-tmuted" style="font-size:13px" text-anchor="end">늘어남</text>
+  <text x="540.0" y="261.0" class="t1gw-tink t1gw-b" style="font-size:17px" text-anchor="middle"><tspan class="t1gw-it">δW</tspan> = <tspan class="t1gw-it">f dL</tspan></text>
+  <text x="19.0" y="311.0" class="t1gw-tink t1gw-b" style="font-size:16px" text-anchor="start">(다) 비누막</text>
+  <rect x="45.0" y="355.0" width="160.0" height="100.0" rx="0" class="t1gw-fsteal" style="stroke:none"/>
+  <polyline points="205.0,355.0 45.0,355.0 45.0,455.0 205.0,455.0" class="t1gw-sink" style="stroke-width:3;stroke-linejoin:round"/>
+  <polyline points="205.0,355.0 235.0,355.0" class="t1gw-sink" style="stroke-width:3;stroke-linejoin:round"/>
+  <polyline points="205.0,455.0 235.0,455.0" class="t1gw-sink" style="stroke-width:3;stroke-linejoin:round"/>
+  <rect x="202.0" y="347.0" width="7.0" height="116.0" rx="0" class="t1gw-fviolet" style="stroke:var(--fig-violet);stroke-width:1"/>
+  <rect x="225.0" y="355.0" width="1.0" height="100.0" rx="0" class="t1gw-fline" style="stroke:none"/>
+  <line x1="227.0" y1="355.0" x2="227.0" y2="455.0" class="t1gw-sviolet" style="stroke-width:1.3;stroke-dasharray:4 3"/>
+  <line x1="211.0" y1="405.0" x2="237.0" y2="405.0" class="t1gw-sred" style="stroke-width:2.2"/>
+  <polygon points="245.0,405.0 236.0,409.2 236.0,400.8" class="t1gw-fred"/>
+  <text x="231.0" y="395.0" class="t1gw-tred t1gw-halo" style="font-size:13px" text-anchor="start">당김</text>
+  <line x1="216.0" y1="473.0" x2="221.0" y2="473.0" class="t1gw-sink" style="stroke-width:1.3"/>
+  <polygon points="227.0,473.0 220.0,476.2 220.0,469.8" class="t1gw-fink"/>
+  <line x1="216.0" y1="473.0" x2="211.0" y2="473.0" class="t1gw-sink" style="stroke-width:1.3"/>
+  <polygon points="205.0,473.0 212.0,469.8 212.0,476.2" class="t1gw-fink"/>
+  <text x="216.0" y="493.0" class="t1gw-tink" style="font-size:14px" text-anchor="middle"><tspan class="t1gw-it">dx</tspan></text>
+  <line x1="187.0" y1="405.0" x2="187.0" y2="449.0" class="t1gw-sviolet" style="stroke-width:1.3"/>
+  <polygon points="187.0,455.0 183.8,448.0 190.2,448.0" class="t1gw-fviolet"/>
+  <line x1="187.0" y1="405.0" x2="187.0" y2="361.0" class="t1gw-sviolet" style="stroke-width:1.3"/>
+  <polygon points="187.0,355.0 190.2,362.0 183.8,362.0" class="t1gw-fviolet"/>
+  <text x="181.0" y="410.0" class="t1gw-tviolet t1gw-halo" style="font-size:16px" text-anchor="end"><tspan class="t1gw-it">l</tspan></text>
+  <text x="115.0" y="377.0" class="t1gw-tteal" style="font-size:14px" text-anchor="middle">막</text>
+  <text x="295.0" y="348.0" class="t1gw-tmuted" style="font-size:13px" text-anchor="middle">옆에서 본 막</text>
+  <rect x="288.0" y="360.0" width="14.0" height="90.0" rx="0" class="t1gw-fsteal" style="stroke:none"/>
+  <line x1="288.0" y1="360.0" x2="288.0" y2="450.0" class="t1gw-steal" style="stroke-width:2.4"/>
+  <line x1="302.0" y1="360.0" x2="302.0" y2="450.0" class="t1gw-steal" style="stroke-width:2.4"/>
+  <text x="283.0" y="472.0" class="t1gw-tteal" style="font-size:13px" text-anchor="end">앞면</text>
+  <text x="307.0" y="472.0" class="t1gw-tteal" style="font-size:13px" text-anchor="start">뒷면</text>
+  <text x="180.0" y="521.0" class="t1gw-tink t1gw-b" style="font-size:17px" text-anchor="middle"><tspan class="t1gw-it">δW</tspan> = <tspan class="t1gw-it">γ</tspan><tspan dy="5" style="font-size:12px">s</tspan><tspan dy="-5">​</tspan> <tspan class="t1gw-it">dA</tspan></text>
+  <text x="180.0" y="543.0" class="t1gw-tmuted" style="font-size:13px" text-anchor="middle">(<tspan class="t1gw-it">A</tspan>: 두 면을 합친 넓이, <tspan class="t1gw-it">dA</tspan> = 2<tspan class="t1gw-it">l dx</tspan>)</text>
+  <text x="379.0" y="311.0" class="t1gw-tink t1gw-b" style="font-size:16px" text-anchor="start">(라) 상자성체</text>
+  <rect x="415.0" y="365.0" width="250.0" height="90.0" rx="0" class="t1gw-fpanel" style="stroke:none"/>
+  <circle cx="429.0" cy="365.0" r="7.0" class="t1gw-fpaper" style="stroke:var(--fig-amber);stroke-width:1.4"/>
+  <circle cx="429.0" cy="365.0" r="2.2" class="t1gw-famber" style="stroke:none"/>
+  <circle cx="429.0" cy="455.0" r="7.0" class="t1gw-fpaper" style="stroke:var(--fig-amber);stroke-width:1.4"/>
+  <line x1="424.1" y1="450.1" x2="433.9" y2="459.9" class="t1gw-samber" style="stroke-width:1.4"/>
+  <line x1="424.1" y1="459.9" x2="433.9" y2="450.1" class="t1gw-samber" style="stroke-width:1.4"/>
+  <circle cx="456.8" cy="365.0" r="7.0" class="t1gw-fpaper" style="stroke:var(--fig-amber);stroke-width:1.4"/>
+  <circle cx="456.8" cy="365.0" r="2.2" class="t1gw-famber" style="stroke:none"/>
+  <circle cx="456.8" cy="455.0" r="7.0" class="t1gw-fpaper" style="stroke:var(--fig-amber);stroke-width:1.4"/>
+  <line x1="451.8" y1="450.1" x2="461.7" y2="459.9" class="t1gw-samber" style="stroke-width:1.4"/>
+  <line x1="451.8" y1="459.9" x2="461.7" y2="450.1" class="t1gw-samber" style="stroke-width:1.4"/>
+  <circle cx="484.5" cy="365.0" r="7.0" class="t1gw-fpaper" style="stroke:var(--fig-amber);stroke-width:1.4"/>
+  <circle cx="484.5" cy="365.0" r="2.2" class="t1gw-famber" style="stroke:none"/>
+  <circle cx="484.5" cy="455.0" r="7.0" class="t1gw-fpaper" style="stroke:var(--fig-amber);stroke-width:1.4"/>
+  <line x1="479.6" y1="450.1" x2="489.4" y2="459.9" class="t1gw-samber" style="stroke-width:1.4"/>
+  <line x1="479.6" y1="459.9" x2="489.4" y2="450.1" class="t1gw-samber" style="stroke-width:1.4"/>
+  <circle cx="512.2" cy="365.0" r="7.0" class="t1gw-fpaper" style="stroke:var(--fig-amber);stroke-width:1.4"/>
+  <circle cx="512.2" cy="365.0" r="2.2" class="t1gw-famber" style="stroke:none"/>
+  <circle cx="512.2" cy="455.0" r="7.0" class="t1gw-fpaper" style="stroke:var(--fig-amber);stroke-width:1.4"/>
+  <line x1="507.3" y1="450.1" x2="517.2" y2="459.9" class="t1gw-samber" style="stroke-width:1.4"/>
+  <line x1="507.3" y1="459.9" x2="517.2" y2="450.1" class="t1gw-samber" style="stroke-width:1.4"/>
+  <circle cx="540.0" cy="365.0" r="7.0" class="t1gw-fpaper" style="stroke:var(--fig-amber);stroke-width:1.4"/>
+  <circle cx="540.0" cy="365.0" r="2.2" class="t1gw-famber" style="stroke:none"/>
+  <circle cx="540.0" cy="455.0" r="7.0" class="t1gw-fpaper" style="stroke:var(--fig-amber);stroke-width:1.4"/>
+  <line x1="535.1" y1="450.1" x2="544.9" y2="459.9" class="t1gw-samber" style="stroke-width:1.4"/>
+  <line x1="535.1" y1="459.9" x2="544.9" y2="450.1" class="t1gw-samber" style="stroke-width:1.4"/>
+  <circle cx="567.8" cy="365.0" r="7.0" class="t1gw-fpaper" style="stroke:var(--fig-amber);stroke-width:1.4"/>
+  <circle cx="567.8" cy="365.0" r="2.2" class="t1gw-famber" style="stroke:none"/>
+  <circle cx="567.8" cy="455.0" r="7.0" class="t1gw-fpaper" style="stroke:var(--fig-amber);stroke-width:1.4"/>
+  <line x1="562.8" y1="450.1" x2="572.7" y2="459.9" class="t1gw-samber" style="stroke-width:1.4"/>
+  <line x1="562.8" y1="459.9" x2="572.7" y2="450.1" class="t1gw-samber" style="stroke-width:1.4"/>
+  <circle cx="595.5" cy="365.0" r="7.0" class="t1gw-fpaper" style="stroke:var(--fig-amber);stroke-width:1.4"/>
+  <circle cx="595.5" cy="365.0" r="2.2" class="t1gw-famber" style="stroke:none"/>
+  <circle cx="595.5" cy="455.0" r="7.0" class="t1gw-fpaper" style="stroke:var(--fig-amber);stroke-width:1.4"/>
+  <line x1="590.6" y1="450.1" x2="600.4" y2="459.9" class="t1gw-samber" style="stroke-width:1.4"/>
+  <line x1="590.6" y1="459.9" x2="600.4" y2="450.1" class="t1gw-samber" style="stroke-width:1.4"/>
+  <circle cx="623.2" cy="365.0" r="7.0" class="t1gw-fpaper" style="stroke:var(--fig-amber);stroke-width:1.4"/>
+  <circle cx="623.2" cy="365.0" r="2.2" class="t1gw-famber" style="stroke:none"/>
+  <circle cx="623.2" cy="455.0" r="7.0" class="t1gw-fpaper" style="stroke:var(--fig-amber);stroke-width:1.4"/>
+  <line x1="618.3" y1="450.1" x2="628.2" y2="459.9" class="t1gw-samber" style="stroke-width:1.4"/>
+  <line x1="618.3" y1="459.9" x2="628.2" y2="450.1" class="t1gw-samber" style="stroke-width:1.4"/>
+  <circle cx="651.0" cy="365.0" r="7.0" class="t1gw-fpaper" style="stroke:var(--fig-amber);stroke-width:1.4"/>
+  <circle cx="651.0" cy="365.0" r="2.2" class="t1gw-famber" style="stroke:none"/>
+  <circle cx="651.0" cy="455.0" r="7.0" class="t1gw-fpaper" style="stroke:var(--fig-amber);stroke-width:1.4"/>
+  <line x1="646.1" y1="450.1" x2="655.9" y2="459.9" class="t1gw-samber" style="stroke-width:1.4"/>
+  <line x1="646.1" y1="459.9" x2="655.9" y2="450.1" class="t1gw-samber" style="stroke-width:1.4"/>
+  <rect x="490.0" y="394.0" width="100.0" height="32.0" rx="5" class="t1gw-fsviolet" style="stroke:var(--fig-violet);stroke-width:1.4"/>
+  <line x1="507.0" y1="410.0" x2="565.0" y2="410.0" class="t1gw-sviolet" style="stroke-width:2.6"/>
+  <polygon points="573.0,410.0 564.0,414.2 564.0,405.8" class="t1gw-fviolet"/>
+  <text x="540.0" y="388.0" class="t1gw-tviolet t1gw-halo" style="font-size:13px" text-anchor="middle">시료</text>
+  <text x="583.0" y="415.0" class="t1gw-tviolet t1gw-halo" style="font-size:16px" text-anchor="start">ℳ</text>
+  <line x1="611.0" y1="384.0" x2="653.0" y2="384.0" class="t1gw-sblue" style="stroke-width:2.2"/>
+  <polygon points="661.0,384.0 652.0,388.2 652.0,379.8" class="t1gw-fblue"/>
+  <line x1="611.0" y1="436.0" x2="653.0" y2="436.0" class="t1gw-sblue" style="stroke-width:2.2"/>
+  <polygon points="661.0,436.0 652.0,440.2 652.0,431.8" class="t1gw-fblue"/>
+  <text x="637.0" y="415.0" class="t1gw-tblue t1gw-halo" style="font-size:17px" text-anchor="middle"><tspan class="t1gw-it">B</tspan></text>
+  <line x1="431.0" y1="384.0" x2="473.0" y2="384.0" class="t1gw-sblue" style="stroke-width:2.2"/>
+  <polygon points="481.0,384.0 472.0,388.2 472.0,379.8" class="t1gw-fblue"/>
+  <line x1="431.0" y1="436.0" x2="473.0" y2="436.0" class="t1gw-sblue" style="stroke-width:2.2"/>
+  <polygon points="481.0,436.0 472.0,440.2 472.0,431.8" class="t1gw-fblue"/>
+  <text x="423.0" y="351.0" class="t1gw-tamber" style="font-size:13px" text-anchor="start">전류 <tspan class="t1gw-it">I</tspan>: 위 ⊙, 아래 ⊗</text>
+  <text x="540.0" y="521.0" class="t1gw-tink t1gw-b" style="font-size:17px" text-anchor="middle"><tspan class="t1gw-it">δW</tspan> = <tspan class="t1gw-it">B d</tspan>ℳ</text>
+  <text x="540.0" y="543.0" class="t1gw-tmuted" style="font-size:13px" text-anchor="middle">(<tspan class="t1gw-it">B</tspan>: 걸어 준 자기장, ℳ: 전체 자기 모멘트)</text>
+</svg>

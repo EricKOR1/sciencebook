@@ -40,12 +40,12 @@ Sims.register('mj-field-boost-invariants', {
       var E = vec(st.E), cB = vec(st.B), bv = vec(st.V), r = boost(E, cB, bv);
       cur = { E: E, cB: cB, bv: bv, E2: r[0], B2: r[1] };
       var mx = Math.max(norm(E), norm(cB), norm(r[0]), norm(r[1]), 1);
-      cur.k = 1.9 / mx;
+      cur.k = 1.55 / mx;
     }
     function axesG(g, T) {
-      g.line([-0.4, 0, 0], [2.2, 0, 0], T.figLine, { width: 1 }); g.text([2.4, 0, 0], 'x', { color: T.figMuted, size: 12 });
-      g.line([0, -0.4, 0], [0, 2.2, 0], T.figLine, { width: 1 }); g.text([0, 2.4, 0], 'y', { color: T.figMuted, size: 12 });
-      g.line([0, 0, -0.4], [0, 0, 2.2], T.figLine, { width: 1 }); g.text([0, 0, 2.4], 'z', { color: T.figMuted, size: 12 });
+      g.line([-0.4, 0, 0], [1.9, 0, 0], T.figLine, { width: 1 }); g.text([2.05, 0, 0], 'x', { color: T.figMuted, size: 12 });
+      g.line([0, -0.4, 0], [0, 1.9, 0], T.figLine, { width: 1 }); g.text([0, 2.05, 0], 'y', { color: T.figMuted, size: 12 });
+      g.line([0, 0, -0.4], [0, 0, 1.9], T.figLine, { width: 1 }); g.text([0, 0, 2.05], 'z', { color: T.figMuted, size: 12 });
     }
     function arrowG(g, v, k, col, lab, T) {
       var p = sc(v, k);
@@ -55,7 +55,7 @@ Sims.register('mj-field-boost-invariants', {
     }
     function mk(isPrime) {
       return api.scene3d({
-        aspect: function (w) { return w < 560 ? 0.78 : 0.4; }, yaw: view.yaw, pitch: view.pitch, dist: 10, scale: 0.15,
+        aspect: function (w) { return w < 560 ? 0.8 : 0.46; }, yaw: view.yaw, pitch: view.pitch, dist: 10, scale: 0.2,
         viewButtons: !isPrime,
         label: isPrime ? '움직이는 기준틀 S′ 의 전기장과 자기장 화살표' : '실험실 기준틀 S 의 전기장과 자기장 화살표',
         draw: function (g0, T, S) {
@@ -148,7 +148,7 @@ Sims.register('mj-field-boost-invariants', {
       var sp = { '-': '⁻', 0: '⁰', 1: '¹', 2: '²', 3: '³', 4: '⁴', 5: '⁵', 6: '⁶', 7: '⁷', 8: '⁸', 9: '⁹' };
       return (m.toFixed(3) + '×10' + String(e).split('').map(function (ch) { return sp[ch]; }).join('')).replace(/^-/, '−');
     }
-    function vs(v) { return '(' + v.map(function (x) { return (x / 1e5).toFixed(2).replace('-', '−'); }).join(', ') + ')'; }
+    function vs(v) { return '(' + v.map(function (x) { var t = (x / 1e5).toFixed(2); return (t === '-0.00' ? '0.00' : t).replace('-', '−'); }).join(', ') + ')'; }
     function update() {
       compute();
       var c = cur;

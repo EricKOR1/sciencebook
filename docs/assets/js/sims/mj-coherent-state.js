@@ -161,7 +161,7 @@ Sims.register('mj-coherent-state', {
         ctx.fillStyle = T.figBlue; ctx.beginPath(); ctx.arc(qx(S.x), qy(S.p), 2.2, 0, 7); ctx.fill();
         txt('위상 공간', Pq.x + 6, Pq.y + 15, T.figInk, 12, 'left', true);
         txt(scaleA ? '가로 ⟨x⟩/A, 세로 ⟨p⟩/(mωA)' : '가로 ⟨ξ⟩, 세로 ⟨p⟩x₀/ħ', Pq.x + 6, Pq.y + Pq.h - 6, T.figMuted, 11);
-        txt('원판 반지름: ' + (scaleA ? 'σ_x/A = ' + sci(1 / (2 * A)) : '1/√2'), Pq.x + Pq.w - 6, Pq.y + 15, T.figBlue, 11, 'right');
+        txt('원판 반지름: ' + (scaleA ? 'σ_x/A = ' + sci(1 / (2 * A)) : '1/√2'), narrow ? Pq.x + 6 : Pq.x + Pq.w - 6, narrow ? Pq.y + 30 : Pq.y + 15, T.figBlue, 11, narrow ? 'left' : 'right');
       } else {
         // ⟨ξ⟩(t), 고전 궤도, σ_ξ(t) — 한 주기
         var S0 = stats(0), Ymax = 0, k, tt, NT = 200, qs = [];
@@ -199,7 +199,7 @@ Sims.register('mj-coherent-state', {
       }
       var pmax = 0, nn; for (nn = nlo; nn <= nhi; nn++) pmax = Math.max(pmax, Pn(nn));
       pmax *= 1.15;
-      var bx = function (v) { return Pb.x + 6 + (v - nlo + 0.5) / (nhi - nlo + 1) * (Pb.w - 12); }, byy = function (v) { return Pb.y + Pb.h - v / pmax * (Pb.h - 22); };
+      var bx = function (v) { return Pb.x + 6 + (v - nlo + 0.5) / (nhi - nlo + 1) * (Pb.w - 12); }, byy = function (v) { return Pb.y + Pb.h - v / pmax * (Pb.h - (narrow ? 36 : 22)); };
       var nb = nhi - nlo + 1, bwid = (Pb.w - 12) / nb;
       if (nb <= 70) {
         ctx.fillStyle = T.figBlue;
@@ -212,12 +212,13 @@ Sims.register('mj-coherent-state', {
       ctx.strokeStyle = T.figRed; ctx.setLineDash([4, 3]); ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(bx(mean), Pb.y + 18); ctx.lineTo(bx(mean), Pb.y + Pb.h); ctx.stroke(); ctx.setLineDash([]);
       ctx.font = '11px ' + T.fontMono; ctx.fillStyle = T.figMuted; ctx.textAlign = 'center';
       var lstep = Math.max(1, Math.ceil(nb / 12)); if (lstep > 1) { var p10 = Math.pow(10, Math.floor(Math.log10(lstep))); lstep = Math.ceil(lstep / p10) * p10; }
-      for (nn = Math.ceil(nlo / lstep) * lstep; nn <= nhi; nn += lstep) ctx.fillText(nb > 70 ? sci(nn) : String(nn), bx(nn), Pb.y + Pb.h + 13);
+      if (nb > 70) { [Math.round(mean - 3 * sd), Math.round(mean), Math.round(mean + 3 * sd)].forEach(function (v, j) { ctx.fillText(j === 1 ? sci(v) : (j ? '+3σₙ' : '−3σₙ'), bx(v), Pb.y + Pb.h + 13); }); }
+      else for (nn = Math.ceil(nlo / lstep) * lstep; nn <= nhi; nn += lstep) ctx.fillText(String(nn), bx(nn), Pb.y + Pb.h + 13);
       txt('수 상태 분포 P(n) = |⟨n|Ψ⟩|²' + (st.mode === 2 ? '' : ' — 푸아송'), Pb.x + 6, Pb.y + 14, T.figInk, 12, 'left', true);
-      txt('빨간 점선: 평균 ⟨n⟩ = ' + sci(mean), Pb.x + Pb.w - 6, Pb.y + 14, T.figRed, 11, 'right');
+      txt('빨간 점선: 평균 ⟨n⟩ = ' + sci(mean), narrow ? Pb.x + 6 : Pb.x + Pb.w - 6, narrow ? Pb.y + 29 : Pb.y + 14, T.figRed, 11, narrow ? 'left' : 'right');
 
       rA.set(sci(mean) + (st.mode !== 2 ? ' (= |α|²)' : ''));
-      rX.set(fmt(S.x));
+      rX.set(st.mode === 3 ? fmt(S.x / (SQ2 * A)) + 'A' : fmt(S.x));
       rS.set(fmt(S.sx, 3));
       rU.set(fmt(S.sx * S.sp, 3) + ' ħ');
       rT.set(fmt(((t % (2 * Math.PI)) + 2 * Math.PI) % (2 * Math.PI) / Math.PI, 2) + 'π');

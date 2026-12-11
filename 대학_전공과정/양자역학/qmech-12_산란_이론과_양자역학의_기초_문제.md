@@ -350,6 +350,8 @@ $$
 
 <!-- 그림 요청: 단단한 공의 양자 전체 단면적. 가로축 ka (0~30, 앞부분 0~5 를 넓게 보이도록 로그 눈금 0.1~30 으로), 세로축 σ/πa² (0~4.5). 위 표의 점 (0.1, 3.99), (0.5, 3.74), (1, 3.38), (3, 2.81), (10, 2.40), (30, 2.20)을 지나는 매끄러운 곡선(완만한 잔물결 포함). 가로 점선 세 개: y = 4 ("낮은 에너지 4πa²"), y = 2 ("높은 에너지 2πa²"), y = 1 ("고전 πa²"). -->
 
+<!-- 시뮬레이션 요청: 부분파 위상 이동과 단면적. 조작: 퍼텐셜 선택(단단한 공 / 끌림 구형 우물 / 밀침 구형 장벽), 무차원 세기 K₀a = √(2mV₀)a/ħ (0~10) 슬라이더, ka (0.01~10, 로그 눈금) 슬라이더, 표시할 부분파 l (0~5) 체크 상자. 왼쪽 패널: 선택한 l 의 지름 함수 u_l(r) (0 ≤ r ≤ 6a, 안쪽은 우물 속 해, 바깥은 cos δ_l kr j_l − sin δ_l kr n_l)를 자유 해 kr j_l(kr) (회색 점선)과 겹쳐 그려 바깥 사인파의 위상 어긋남 δ_l 을 화살표로 보인다. 오른쪽 위 패널: ka 에 따른 δ_l (l = 0~3, 모듈로 π 를 풀어 연속으로), 오른쪽 아래 패널: σ/πa² 와 각 부분파의 기여 4(2l+1) sin²δ_l /(ka)², 유니터리 한계 곡선(점선), 낮은 에너지 극한 4a_s²/a² 의 가로선. 끌림 우물에서 K₀a 를 π/2 근처로 옮기면 a_s 가 ±∞ 로 뛰고, 어떤 K₀a 에서 δ₀ = π 가 되어 s파 기여가 0 으로 떨어지는(람자우어 극소) 모습을 보이게 한다. 기존 mj-impact-scattering(고전 궤도와 충격 매개변수)과 달리 파동의 위상으로 단면적을 보이는 도구이다. -->
+
 #### 낮은 에너지와 산란 길이
 
 어떤 단거리 퍼텐셜이든 $ka\ll1$ 이면 s파만 남고, $\delta_0$ 는 $k$ 에 비례한다. 그 비례 상수로 **산란 길이**(scattering length) $a_s$ 를 정의한다.
@@ -577,7 +579,7 @@ $$
 
 **의미** 가림은 $\theta_0$ 아래의 작은 각에서만 중요하고, $30°$ 에서는 러더퍼드 값의 92 % 이다. 전자 현미경에서 높은 각으로 산란된 전자의 세기가 원자 번호에 민감한(대략 $Z^2$ 에 가까운) 까닭이 이 식에 있다(STEP 6). 같은 각의 러더퍼드 값은 $\big(Ze^2/4\pi\varepsilon_0\cdot\tfrac{1}{4E}\big)^2/\sin^4 15°=4.2\times10^{-5}\ \mathrm{nm^2/sr}$ 이다.
 
-<!-- 그림 요청: 예제 6의 각분포. 가로축 θ (0.5°~60°, 로그 눈금), 세로축 dσ/dΩ (nm²/sr, 로그 눈금 10⁻⁵~10²). 점선: 러더퍼드 (Z e²/4πε₀ /4E)² / sin⁴(θ/2), 4E = 20 keV, Z e²/4πε₀ = 8.64 eV·nm. 실선: 가려진 결과 (2Z/a₀)² / (μ² + q²)², μ = 38.8 nm⁻¹, q = 724 sin(θ/2) nm⁻¹. θ₀ = 6.1° 에 세로 점선과 "θ₀ = 1/kR" 이름표. 작은 각에서 실선이 평평해지고(θ → 0 에서 0.0227 nm²/sr 근처) 30° 근처에서 두 선이 거의 겹치는 모습. -->
+<!-- 그림 요청: 예제 6의 각분포. 가로축 θ (0.5°~60°, 로그 눈금), 세로축 dσ/dΩ (nm²/sr, 로그 눈금 10⁻⁵~10³). 점선: 러더퍼드 (Z e²/4πε₀ /4E)² / sin⁴(θ/2), 4E = 20 keV, Z e²/4πε₀ = 8.64 eV·nm. 실선: 가려진 결과 (2Z/a₀)² / (μ² + q²)², μ = 38.8 nm⁻¹, q = 724 sin(θ/2) nm⁻¹. θ₀ = 6.1° 에 세로 점선과 "θ₀ = 1/kR" 이름표. 작은 각에서 실선이 평평해지고(θ → 0 에서 0.0227 nm²/sr 근처) 30° 근처에서 두 선이 거의 겹치는 모습. -->
 
 #### ✔ 바로 확인
 
@@ -591,5 +593,424 @@ $$
 1. X — $\mu>0$ 이면 유한하다. 발산은 $\mu\to0$ (순수 쿨롱)에서.
 2. 길이
 3. $(\mu^2+q^2)^2=2\mu^4$ 에서 $q=\mu\sqrt{\sqrt2-1}=0.64\mu$
+
+</details>
+
+### ⑥ 얽힘과 EPR 논증
+
+#### 곱 상태와 얽힌 상태
+
+두 입자의 상태가 $\lvert\psi\rangle=\lvert a\rangle\otimes\lvert b\rangle$ 처럼 각자의 상태의 곱으로 쓰이면 **곱 상태**(product state), 어떻게 해도 그렇게 쓸 수 없으면 **얽힌 상태**(entangled state)라 한다. 두 큐비트에서 $\lvert\psi\rangle=\sum_{ij}c_{ij}\lvert ij\rangle$ 가 곱 상태 $(\alpha_0\lvert0\rangle+\alpha_1\lvert1\rangle)(\beta_0\lvert0\rangle+\beta_1\lvert1\rangle)$ 이면 $c_{ij}=\alpha_i\beta_j$ 이므로 계수 행렬 $C=(c_{ij})$ 의 두 행이 비례한다. 따라서
+
+$$
+\text{곱 상태}\iff\det C=c_{00}c_{11}-c_{01}c_{10}=0
+$$
+
+이다. 벨 상태는 모두 $\lvert\det C\rvert=\tfrac12$ 로, 가장 많이 얽힌 상태이다. 얽힌 상태에서는 디딤 예제 3 처럼 부분계의 $\hat\rho_A$ 가 섞인 상태가 된다. 곱 상태이면 $\hat\rho_A=\lvert a\rangle\langle a\rvert$ 로 순수하다. 같은 얽힘을 측정 결과로 보면, 두 입자의 결과 사이에 고전적인 '미리 정해 둔 짝'으로 설명되지 않는 상관이 있다는 뜻이고, 이것이 ⑦의 주제이다.
+
+#### 단일항의 상관
+
+단일항 $\lvert\Psi^-\rangle$ 에서 앨리스는 방향 $\mathbf a$, 밥은 방향 $\mathbf b$ 로 스핀을 재고 결과를 $\pm1$ (단위 $\hbar/2$)로 적는다. 결과의 곱의 평균, **상관 계수** $E(\mathbf a,\mathbf b)=\langle(\boldsymbol\sigma\cdot\mathbf a)\otimes(\boldsymbol\sigma\cdot\mathbf b)\rangle$ 를 구하자. 단일항은 회전해도 변하지 않으므로(양자역학 7) $\mathbf a=\hat{\mathbf z}$, $\mathbf b$ 는 $xz$ 평면에서 $z$ 축과 각 $\theta_{ab}$ 로 놓아도 된다. $(\sigma_z\otimes\sigma_z)\lvert\Psi^-\rangle=-\lvert\Psi^-\rangle$, $(\sigma_z\otimes\sigma_x)\lvert\Psi^-\rangle$ 은 $\lvert\Psi^-\rangle$ 과 직교하므로
+
+$$
+\begin{aligned}
+E(\mathbf a,\mathbf b)&=\cos\theta_{ab}\langle\sigma_z\sigma_z\rangle+\sin\theta_{ab}\langle\sigma_z\sigma_x\rangle\\
+&=-\cos\theta_{ab}=-\mathbf a\cdot\mathbf b
+\end{aligned}
+$$
+
+이다. 같은 방향($\theta_{ab}=0$)이면 언제나 반대, 직각이면 상관이 없다. 결과가 같을 확률은 $P_\text{같음}=\tfrac12(1+E)=\sin^2(\theta_{ab}/2)$ 이다.
+
+#### EPR 논증
+
+1935년 아인슈타인(Einstein)·포돌스키(Podolsky)·로젠(Rosen)은 위치와 운동량이 얽힌 두 입자로 논증을 폈다. 여기서는 봄(Bohm)이 스핀으로 바꾼 판으로 쓴다.
+
+1. **완벽한 상관**: 단일항에서 앨리스가 $z$ 로 재어 $+1$ 을 얻으면, 밥의 $z$ 결과가 $-1$ 이라는 것을 **밥을 전혀 건드리지 않고** 확실히 예측할 수 있다. $x$ 로 재도 마찬가지이다.
+2. **실재의 기준**: "계를 교란하지 않고 확실히 예측할 수 있는 물리량에는 그에 대응하는 실재의 요소가 있다."
+3. **국소성**: 멀리 떨어진 앨리스가 무엇을 재기로 정하든 밥의 입자는 영향을 받지 않는다.
+4. 따라서 밥의 입자는 $S_z$ 값과 $S_x$ 값을 **동시에** 미리 가지고 있어야 한다. 그런데 양자역학은 $[\hat S_x,\hat S_z]\neq0$ 이라 두 값을 동시에 주지 않는다. 그러므로 양자역학의 기술은 **불완전**하다.
+
+EPR 의 결론은 '양자역학이 틀렸다'가 아니라 '더 완전한 이론(숨은 변수 $\lambda$)이 있어야 한다'였다. 보어(Bohr)는 측정 장치의 배치까지 포함해야 물리량을 말할 수 있다고 답했지만, 당시에는 어느 쪽이 옳은지 가릴 실험이 없어 보였다. 1964년 벨(Bell)은 **국소적인 숨은 변수 이론이면 반드시 지켜야 하는 부등식**을 찾아 이 논쟁을 실험의 문제로 바꾸었다.
+
+<!-- 그림 요청: EPR–봄 실험 배치. 가운데 원천(별 모양 "단일항 원천")에서 왼쪽·오른쪽으로 입자가 날아간다. 왼쪽 끝에 앨리스의 슈테른–게를라흐 장치(자석 기호, 방향 화살표 a 를 돌릴 수 있게 원형 눈금 표시)와 두 출구 "+1", "−1" 의 검출기, 오른쪽 끝에 밥의 장치(방향 b). 두 장치 사이 거리 L 을 긴 화살표로 표시하고 "결과는 각자 무작위, 곱의 평균 E(a,b) 를 비교"라는 설명을 아래에 단다. 두 장치 위에 각 θ_ab 를 보여 주는 작은 화살표 쌍을 그린다. -->
+
+#### 예제 7 — 얽혔는가, 상관은 얼마인가
+
+(1) $\lvert\chi_1\rangle=\tfrac12(\lvert00\rangle+\lvert01\rangle+\lvert10\rangle+\lvert11\rangle)$, $\lvert\chi_2\rangle=\tfrac12(\lvert00\rangle+\lvert01\rangle+\lvert10\rangle-\lvert11\rangle)$ 가 얽힌 상태인지 판정하고, $\lvert\chi_2\rangle$ 의 $\hat\rho_A$ 를 구하시오. (2) 단일항에서 $\theta_{ab}=60°$ 일 때 $E$ 와 두 결과가 같을 확률은?
+
+**풀이**
+(1) $\lvert\chi_1\rangle$: $\det C=\tfrac14(1\cdot1-1\cdot1)=0$ — 곱 상태이다. 실제로 $\lvert\chi_1\rangle=\lvert+\rangle\lvert+\rangle$, $\lvert+\rangle=(\lvert0\rangle+\lvert1\rangle)/\sqrt2$. $\lvert\chi_2\rangle$: $\det C=\tfrac14(-1-1)=-\tfrac12\neq0$ — 얽힌 상태이다. $(\rho_A)_{00}=\tfrac14(1+1)=\tfrac12$, $(\rho_A)_{11}=\tfrac12$, $(\rho_A)_{01}=c_{00}c_{10}^*+c_{01}c_{11}^*=\tfrac14(1-1)=0$. $\hat\rho_A=\tfrac12\hat1$ 로 최대로 얽혀 있다($\lvert\det C\rvert=\tfrac12$).
+(2) $E=-\cos60°=-0.50$, $P_\text{같음}=\sin^230°=0.25$.
+
+**의미** 부호 하나가 곱 상태와 최대 얽힘을 가른다. 얽힘은 겉모양(몇 항인가)이 아니라 계수 사이의 관계로 정해진다. $\lvert\chi_2\rangle$ 은 아다마르 게이트로 벨 상태를 바꾼 것이다(⑪).
+
+#### ✔ 바로 확인
+
+1. (O/X) $\tfrac{1}{\sqrt2}(\lvert00\rangle+\lvert01\rangle)$ 은 얽힌 상태이다.
+2. 단일항에서 두 사람이 서로 $90°$ 다른 방향으로 재면 상관 계수는?
+3. EPR 논증에서 쓴 두 가정을 쓰시오.
+
+<details>
+<summary>정답</summary>
+
+1. X — $\lvert0\rangle\otimes\tfrac{1}{\sqrt2}(\lvert0\rangle+\lvert1\rangle)$, $\det C=0$.
+2. $-\cos90°=0$
+3. 실재의 기준(교란 없이 확실히 예측되면 실재의 요소가 있다)과 국소성(멀리 떨어진 측정의 선택이 영향을 주지 않는다).
+
+</details>
+
+### ⑦ 벨 부등식 — CHSH 부등식의 유도와 양자 예측 $2\sqrt2$
+
+#### 국소 숨은 변수 이론의 틀
+
+EPR 이 바란 이론을 가장 일반적으로 써 보자. 원천에서 짝마다 숨은 변수 $\lambda$ 가 확률 분포 $\rho(\lambda)$ ($\rho\ge0$, $\int\rho\,d\lambda=1$)로 정해져 두 입자에 실려 간다. 앨리스의 결과는 자기 장치의 방향과 $\lambda$ 만으로 정해지고 $A(\mathbf a,\lambda)=\pm1$, 밥의 결과는 $B(\mathbf b,\lambda)=\pm1$ 이다. **국소성**은 $A$ 가 $\mathbf b$ 에, $B$ 가 $\mathbf a$ 에 의존하지 않는다는 것이고, **측정 선택의 자유**는 $\rho(\lambda)$ 가 $\mathbf a$, $\mathbf b$ 에 의존하지 않는다는 것이다. 그러면 상관 계수는
+
+$$
+E(\mathbf a,\mathbf b)=\int\rho(\lambda)\,A(\mathbf a,\lambda)\,B(\mathbf b,\lambda)\,d\lambda
+$$
+
+이다. $\lambda$ 가 무엇인지, 몇 개인지, 어떤 법칙을 따르는지는 묻지 않는다.
+
+#### CHSH 부등식의 유도
+
+앨리스는 $\mathbf a$, $\mathbf a'$ 중 하나, 밥은 $\mathbf b$, $\mathbf b'$ 중 하나를 고른다. 같은 $\lambda$ 에 대해 네 값 $A=A(\mathbf a,\lambda)$, $A'$, $B$, $B'$ 이 모두 $\pm1$ 로 정해져 있으므로
+
+$$
+\begin{aligned}
+s(\lambda)&=A(B-B')+A'(B+B')
+\end{aligned}
+$$
+
+를 생각하자. $B$ 와 $B'$ 이 같으면 첫 괄호가 0, 둘째가 $\pm2$ 이고, 다르면 첫 괄호가 $\pm2$, 둘째가 0 이다. 어느 경우든 $s(\lambda)=\pm2$ 이다. 이것을 $\rho(\lambda)$ 로 평균하면 평균의 절댓값은 최댓값을 넘지 못하므로
+
+$$
+\boxed{\;\lvert S\rvert=\big\lvert E(\mathbf a,\mathbf b)-E(\mathbf a,\mathbf b')+E(\mathbf a',\mathbf b)+E(\mathbf a',\mathbf b')\big\rvert\le2\;}
+$$
+
+이다. **CHSH 부등식**(클라우저·혼·시모니·홀트, 1969)이다. 유도에 쓴 것은 (가) 결과가 측정 전에 $\lambda$ 로 정해져 있다(실재성), (나) 한쪽 결과가 다른 쪽 설정에 무관하다(국소성), (다) 설정을 $\lambda$ 와 무관하게 고른다(선택의 자유) — 이 세 가지뿐이다. 양자역학이 무엇이든, 실험 결과가 $\lvert S\rvert>2$ 이면 이 세 가정 중 적어도 하나가 틀린 것이다.
+
+#### 양자역학의 예측
+
+단일항이면 $E=-\cos\theta$ 이다. 네 방향을 한 평면에 두고 각을 $\mathbf a=0°$, $\mathbf b=45°$, $\mathbf a'=90°$, $\mathbf b'=135°$ 로 고르면
+
+$$
+\begin{aligned}
+S&=-\cos45°+\cos135°-\cos45°-\cos45°\\
+&=-4\cdot\frac{1}{\sqrt2}=-2\sqrt2\approx-2.83
+\end{aligned}
+$$
+
+로 고전 한계 2를 41 % 넘는다. 이웃한 설정 사이의 각이 모두 $\theta$ ($\mathbf a$–$\mathbf b$, $\mathbf b$–$\mathbf a'$, $\mathbf a'$–$\mathbf b'$ 이 $\theta$, $\mathbf a$–$\mathbf b'$ 이 $3\theta$)이면 $\lvert S\rvert=3\cos\theta-\cos3\theta$ 이고, 미분하면 $\sin\theta=\sin3\theta$ 에서 $\theta=45°$ 일 때 최대 $2\sqrt2$ 이다. 양자역학이 어떤 상태와 측정으로도 $2\sqrt2$ 를 넘지 못한다는 것을 **치렐손 한계**라 한다(문제 17).
+
+> [!NOTE]
+> 광자의 편광으로 실험할 때는 $\lvert\Phi^+\rangle=\tfrac{1}{\sqrt2}(\lvert HH\rangle+\lvert VV\rangle)$ 에서 편광자 각 $\alpha$, $\beta$ 로 재어 $E=\cos2(\alpha-\beta)$ 이다. 편광은 '반각'이 아니라 각 그대로 들어가므로 최적 각이 $0°$, $22.5°$, $45°$, $67.5°$ 로 절반이 된다(문제 8).
+
+<!-- 그림 요청: 상관 계수 곡선. 가로축 두 장치 사이 각 θ (0°~180°), 세로축 E(θ) (−1~1). 실선: 양자역학 단일항 E = −cos θ. 파선: 가장 단순한 국소 숨은 변수 모형(λ 를 원 위 무작위 방향으로 두고 A = sign(a·λ), B = −sign(b·λ)) 의 E = −1 + 2θ/π (θ = 0 에서 −1, 90° 에서 0, 180° 에서 +1 인 직선). θ = 45° 와 135° 에 세로 점선, 45° 에서 두 곡선의 값 −0.707 과 −0.5 를 표시하고 그 차이를 화살표로 강조한다. -->
+
+<!-- 시뮬레이션 요청: CHSH 실험 도구. 조작: 앨리스의 두 설정 a, a′ 와 밥의 두 설정 b, b′ 의 각도(0~180°, 원형 다이얼 4개), 얽힌 상태 선택(스핀 단일항 E = −cos θ / 광자 Φ⁺ E = cos 2θ), 상태의 가시도 V (0.5~1, E 에 곱한다), 국소 숨은 변수 모형 선택(위 그림의 sign 모형). '짝 1000쌍 쏘기' 버튼을 누를 때마다 각 짝에 대해 네 조합 중 하나를 무작위로 골라 결과 (±1, ±1) 를 양자 확률 P(같음) = (1 + E)/2 로 또는 숨은 변수 모형으로 뽑는다. 화면: 네 조합별 N₊₊, N₊₋, N₋₊, N₋₋ 표와 E 값, 누적 S 와 통계 오차 막대가 시간에 따라 쌓이는 그래프(y = ±2 고전 한계, ±2√2 치렐손 한계 가로선). 숨은 변수 모형은 어떤 각을 골라도 |S| ≤ 2 에 머물고, 양자 모형은 45° 간격에서 2.83 에 다가가며 V < 0.71 이면 위반이 사라지는 것을 보여 준다. -->
+
+#### 예제 8 — 모의 자료로 $S$ 구하기
+
+다음은 단일항 원천으로 얻은 **모의 자료**(설정마다 약 1000쌍)이다. 각 설정의 $E=(N_{++}+N_{--}-N_{+-}-N_{-+})/N$ 과 $S$, 통계 오차를 구하고, 고전 한계를 몇 표준 편차 넘는지 판정하시오. 각은 위와 같다.
+
+| 설정 | $N_{++}$ | $N_{+-}$ | $N_{-+}$ | $N_{--}$ |
+|---|---|---|---|---|
+| $(\mathbf a,\mathbf b)$ | 110 | 412 | 398 | 104 |
+| $(\mathbf a,\mathbf b')$ | 398 | 95 | 118 | 405 |
+| $(\mathbf a',\mathbf b)$ | 102 | 401 | 421 | 96 |
+| $(\mathbf a',\mathbf b')$ | 108 | 389 | 412 | 111 |
+
+**풀이** $E(\mathbf a,\mathbf b)=(214-810)/1024=-0.582$, $E(\mathbf a,\mathbf b')=(803-213)/1016=+0.581$, $E(\mathbf a',\mathbf b)=(198-822)/1020=-0.612$, $E(\mathbf a',\mathbf b')=(219-801)/1020=-0.571$.
+$S=-0.582-0.581-0.612-0.571=-2.35$.
+결과의 곱이 $\pm1$ 인 시행의 평균이므로 $E$ 하나의 분산은 $(1-E^2)/N$ 이다. 네 설정은 서로 다른 짝으로 재었으므로 분산을 더해 $\sigma_S=\sqrt{\sum(1-E_i^2)/N_i}=0.051$. 고전 한계를 $(2.35-2)/0.051=6.8$ 표준 편차 넘는다.
+
+**의미** 측정된 $\lvert E\rvert\approx0.59$ 는 이상적인 $0.707$ 보다 작다. 원천의 불완전함과 배경 잡음으로 상관의 가시도 $\mathcal V\approx0.83$ 이 곱해진 셈이고, $\lvert S\rvert=2\sqrt2\,\mathcal V$ 이므로 $\mathcal V>1/\sqrt2\approx0.71$ 이어야 위반이 보인다. 실제 실험은 이 가시도를 높이고 짝의 수를 늘려 수십 표준 편차의 위반을 얻는다.
+
+#### ✔ 바로 확인
+
+1. (O/X) CHSH 부등식의 유도에는 양자역학의 식이 하나도 쓰이지 않는다.
+2. 단일항에서 $\mathbf a=\mathbf b$, $\mathbf a'=\mathbf b'$ 이고 $\mathbf a\perp\mathbf a'$ 이면 $S$ 는?
+3. 가시도 $\mathcal V=0.90$ 인 원천으로 최적 각에서 얻는 $\lvert S\rvert$ 는?
+
+<details>
+<summary>정답</summary>
+
+1. O — $\pm1$ 값과 국소성·실재성·선택의 자유만 쓴다.
+2. $E(\mathbf a,\mathbf b)=-1$, $E(\mathbf a,\mathbf b')=0$, $E(\mathbf a',\mathbf b)=0$, $E(\mathbf a',\mathbf b')=-1$ 이므로 $S=-2$ (위반 없음)
+3. $2\sqrt2\times0.90=2.55$
+
+</details>
+
+### ⑧ 벨 실험과 허점
+
+#### 반세기의 실험
+
+| 시기 | 실험 | 무엇을 보였나 |
+|---|---|---|
+| 1972 | 프리드먼(Freedman)·클라우저(Clauser): 칼슘 원자의 연쇄 방출로 만든 광자 짝 | 벨 부등식의 위반을 처음 관측 |
+| 1981~1982 | 아스페(Aspect) 등(프랑스 오르세): 같은 종류의 광자 짝, 마지막 실험에서는 광자가 날아가는 동안 편광자 설정을 빠르게 바꿈 | 큰 통계적 유의성의 위반, 국소성 허점을 처음으로 겨냥 |
+| 1998 | 차일링거(Zeilinger) 등(오스트리아 인스브루크): 약 400 m 떨어진 두 측정소에서 설정을 무작위로 빠르게 고름 | 국소성 허점을 더 엄격하게 닫음 |
+| 2015 | 네덜란드 델프트(약 1.3 km 떨어진 두 다이아몬드 결함의 전자 스핀), 오스트리아 빈과 미국 NIST(광자, 고효율 검출기) | 국소성과 검출 허점을 **한 실험에서 동시에** 닫은 '허점 없는' 위반 |
+| 2022 | 노벨 물리학상: 아스페, 클라우저, 차일링거 | "얽힌 광자 실험으로 벨 부등식의 위반을 확립하고 양자 정보 과학을 개척한 공로" |
+
+델프트 실험은 짝을 만드는 효율이 낮아 시행 수가 약 250번에 그쳤고 $S\approx2.4$ (오차 약 0.2)를 얻었다. 광자 실험들은 훨씬 많은 시행으로 매우 작은 우연 확률을 보고했다.
+
+#### 허점
+
+실험이 위반을 보여도, 실험이 유도의 가정을 그대로 구현하지 못하면 국소 숨은 변수 이론이 빠져나갈 '허점'(loophole)이 남는다.
+
+- **국소성(통신) 허점**: 앨리스의 설정 선택과 결과 기록이 끝나기 전에 그 정보가 빛의 속도로 밥에게 닿을 수 있으면, 숨은 변수가 서로 '연락'했다고 볼 수 있다. 두 측정 사건이 **공간꼴로 떨어져 있어야** 한다(고전역학 「특수 상대성 이론」). 설정은 짝이 날아가는 동안 무작위로 골라야 한다.
+- **검출(공정 표본) 허점**: 검출기가 일부 짝만 잡으면, 숨은 변수가 '불리한 짝은 검출되지 않게' 고를 수 있다. CHSH 에서 최대 얽힘 상태로 이 허점을 닫으려면 검출 효율이 $2/(1+\sqrt2)\approx82.8\ \%$ 를 넘어야 한다.
+- **선택의 자유 허점**: 설정을 고르는 난수 자체가 $\lambda$ 와 상관되어 있을 가능성. 원리적으로 완전히 닫을 수는 없고, 멀리 떨어진 별빛으로 설정을 고르는 실험 등으로 그 가능성을 수백 년 이전의 과거로 밀어냈다.
+
+#### 예제 9 — 공간꼴 조건과 검출 효율
+
+(1) 델프트 실험처럼 두 측정소가 $1.3\ \mathrm{km}$ 떨어져 있다. 한쪽의 설정 선택부터 결과 기록까지 허용되는 최대 시간은? (2) 검출 효율이 $\eta_d$ 일 때 두 쪽 모두 검출되는 짝의 비율이 $\eta_d^2$ 이다. $\eta_d=0.75$ 이면 짝의 몇 %가 버려지고, 이 실험이 검출 허점을 닫을 수 있는가?
+
+**풀이**
+(1) $t=L/c=1.3\times10^3/2.998\times10^8=4.3\ \mathrm{\mu s}$. 선택·측정·기록이 모두 이보다 짧아야 한다(실제로는 원천에서 각 측정소까지 거리 차이를 고려해 더 빠듯하다).
+(2) $1-0.75^2=0.44$, 곧 44 % 가 버려진다. $0.75<0.828$ 이므로 최대 얽힘 상태의 CHSH 로는 검출 허점을 닫지 못한다. 그래서 2015년 광자 실험들은 효율이 90 % 안팎인 초전도 검출기를 썼고, 전자 스핀 실험은 효율이 거의 1인 단일 스핀 판독을 썼다.
+
+#### ✔ 바로 확인
+
+1. (O/X) 2015년 이전의 실험은 모두 벨 부등식을 위반하지 못했다.
+2. 국소성 허점을 닫으려면 두 측정 사건이 어떤 관계로 떨어져 있어야 하는가?
+3. 2022년 노벨 물리학상을 받은 세 사람은?
+
+<details>
+<summary>정답</summary>
+
+1. X — 1972년부터 위반은 관측되었다. 2015년 실험은 주요 허점을 동시에 닫은 것이다.
+2. 공간꼴(빛 신호가 서로에게 닿기 전에 측정이 끝나는 관계)
+3. 아스페, 클라우저, 차일링거
+
+</details>
+
+### ⑨ 측정 문제와 결어긋남
+
+#### 무엇이 문제인가
+
+양자역학 3 의 규칙은 두 가지 변화를 말한다. 측정 사이에는 슈뢰딩거 방정식에 따른 **유니터리** 변화, 측정에서는 확률적인 **무너짐**(투영). 그런데 측정 장치도 원자로 되어 있다. 장치를 계에 포함해 슈뢰딩거 방정식으로 기술하면 어떻게 될까? 스핀 $\alpha\lvert\uparrow\rangle+\beta\lvert\downarrow\rangle$ 을 재는 장치가 처음에 '준비' 상태 $\lvert M_0\rangle$ 이고, $\lvert\uparrow\rangle\lvert M_0\rangle\to\lvert\uparrow\rangle\lvert M_\uparrow\rangle$, $\lvert\downarrow\rangle\lvert M_0\rangle\to\lvert\downarrow\rangle\lvert M_\downarrow\rangle$ 처럼 바늘이 움직인다고 하자. 선형성 때문에
+
+$$
+\big(\alpha\lvert\uparrow\rangle+\beta\lvert\downarrow\rangle\big)\lvert M_0\rangle\;\to\;\alpha\lvert\uparrow\rangle\lvert M_\uparrow\rangle+\beta\lvert\downarrow\rangle\lvert M_\downarrow\rangle
+$$
+
+이다. 바늘이 위와 아래를 **동시에** 가리키는 얽힌 상태가 된다. 그러나 실험자는 늘 하나의 결과를 본다. 이 차이, 곧 "언제, 어떻게, 왜 하나의 결과가 정해지는가, 그리고 확률이 왜 $\lvert\alpha\rvert^2$ 인가"가 **측정 문제**(measurement problem)이다. 장치를 보는 사람까지 포함해도 사슬은 계속 길어질 뿐이다(폰 노이만 사슬).
+
+#### 밀도 연산자 — 순수한 상태와 섞인 상태
+
+스핀 하나의 2×2 밀도 연산자는
+
+$$
+\hat\rho=\begin{pmatrix}\rho_{\uparrow\uparrow}&\rho_{\uparrow\downarrow}\\ \rho_{\downarrow\uparrow}&\rho_{\downarrow\downarrow}\end{pmatrix},\qquad \mathrm{Tr}\,\hat\rho=1,\quad \hat\rho^\dagger=\hat\rho
+$$
+
+이고 확률은 $P(a)=\mathrm{Tr}(\hat\rho\hat P_a)$ 이다. 순수한 상태 $\alpha\lvert\uparrow\rangle+\beta\lvert\downarrow\rangle$ 이면 $\rho_{\uparrow\downarrow}=\alpha\beta^*$ 이고, 반반 섞인 상태(반은 $\lvert\uparrow\rangle$, 반은 $\lvert\downarrow\rangle$ 로 준비한 모음)이면 $\rho_{\uparrow\downarrow}=0$ 이다. 대각 원소(**모집단**)는 $z$ 측정 확률이라 두 경우가 같고, 비대각 원소(**결맞음**)가 $x$ 방향 측정 같은 간섭을 정한다. 순도 $\mathrm{Tr}\,\hat\rho^2$ 은 순수한 상태에서 1, 그 밖에서는 1보다 작다(2×2 에서 최소 $\tfrac12$). 블로흐 벡터 $\mathbf r$ 로 $\hat\rho=\tfrac12(\hat1+\mathbf r\cdot\boldsymbol\sigma)$ 라 쓰면 $\mathrm{Tr}\,\hat\rho^2=\tfrac12(1+\lvert\mathbf r\rvert^2)$ 이고, 순수한 상태는 블로흐 구의 겉면($\lvert\mathbf r\rvert=1$), 섞인 상태는 속이다.
+
+#### 결어긋남
+
+장치(또는 공기 분자, 열복사 같은 환경) 상태 $\lvert E_\uparrow\rangle$, $\lvert E_\downarrow\rangle$ 와 얽힌 뒤 스핀만의 밀도 연산자를 부분 대각합으로 구하면
+
+$$
+\hat\rho_S=\begin{pmatrix}\lvert\alpha\rvert^2&\alpha\beta^*\langle E_\downarrow\vert E_\uparrow\rangle\\ \alpha^*\beta\langle E_\uparrow\vert E_\downarrow\rangle&\lvert\beta\rvert^2\end{pmatrix}
+$$
+
+이다. 환경이 '어느 쪽이었는지'를 잘 기록할수록 두 환경 상태가 직교에 가까워지고 결맞음이 사라진다. 환경 입자 $N$ 개가 각각 겹침 $\varepsilon_1$ 만큼만 구별해도 전체 겹침은 $\varepsilon_1^N$ 이므로, 거시적인 물체에서는 결맞음이 상상할 수 없이 빠르게(흔히 $e^{-t/\tau_D}$ 꼴로) 사라진다. 이것이 **결어긋남**(decoherence)이다. 양자역학 7 의 연속 슈테른–게를라흐 실험에서 '통로 기록이 남으면 간섭이 사라진다'고 한 것, 이중 슬릿에서 어느 슬릿을 지났는지 알면 무늬가 사라지는 것이 모두 이 식이다.
+
+> [!WARNING]
+> **결어긋남이 측정 문제를 다 풀지는 않는다.** 결어긋남은 간섭이 왜 보이지 않는지, 왜 특정한 기저(바늘의 위치처럼 환경과 잘 짝지어지는 '포인터 기저')가 고전적으로 보이는지를 슈뢰딩거 방정식만으로 설명한다. 그러나 전체(계 + 환경)는 여전히 두 갈래가 모두 있는 순수한 상태이고, $\hat\rho_S$ 의 대각 행렬은 '둘 중 하나가 정해졌는데 모를 뿐'인 섞임과 **수학적으로 같아 보일 뿐**이다. 왜 하나의 결과를 보는가에 대한 답은 아래의 해석들이 저마다 다르게 준다.
+
+#### 예제 10 — 반쯤 기록된 경로
+
+스핀 $\tfrac{1}{\sqrt2}(\lvert\uparrow\rangle+\lvert\downarrow\rangle)$ 이 환경과 짝지어져 $\langle E_\downarrow\vert E_\uparrow\rangle=\varepsilon=0.60$ (실수)이 되었다. (1) $\hat\rho_S$ 와 순도 (2) $\hat S_x$ 를 재어 $+\hbar/2$ 가 나올 확률 (3) 블로흐 벡터의 길이를 구하시오.
+
+**풀이**
+(1) $\hat\rho_S=\begin{pmatrix}0.50&0.30\\0.30&0.50\end{pmatrix}$, $\mathrm{Tr}\,\hat\rho_S^2=2(0.25)+2(0.09)=0.68$.
+(2) $\lvert+x\rangle=(1,1)/\sqrt2$, $P=\tfrac12(\rho_{\uparrow\uparrow}+\rho_{\downarrow\downarrow}+2\rho_{\uparrow\downarrow})=\tfrac12(1+0.60)=0.80$.
+(3) $\mathbf r=(2\mathrm{Re}\,\rho_{\uparrow\downarrow},\,-2\mathrm{Im}\,\rho_{\uparrow\downarrow},\,\rho_{\uparrow\uparrow}-\rho_{\downarrow\downarrow})=(0.60,0,0)$, $\lvert\mathbf r\rvert=0.60$. 확인: $\tfrac12(1+0.36)=0.68$.
+
+**의미** 기록이 없으면($\varepsilon=1$) $x$ 측정에서 늘 $+$ 가 나오고, 완전히 기록되면($\varepsilon=0$) 반반이다. 간섭 무늬의 가시도가 $\lvert\varepsilon\rvert$ 로 줄어드는 것과 같은 식이다(문제 16).
+
+#### ✔ 바로 확인
+
+1. (O/X) $\hat\rho=\tfrac12\hat1$ 인 스핀은 어느 방향으로 재도 결과가 반반이다.
+2. $\hat\rho=\begin{pmatrix}0.9&0\\0&0.1\end{pmatrix}$ 의 순도는?
+3. 결어긋남이 설명하는 것과 설명하지 못하는 것을 하나씩 쓰시오.
+
+<details>
+<summary>정답</summary>
+
+1. O — $\mathrm{Tr}(\tfrac12\hat P)=\tfrac12$.
+2. $0.81+0.01=0.82$
+3. 설명하는 것: 간섭 항(비대각 원소)이 빠르게 사라지는 것, 포인터 기저가 고르는 것. 설명하지 못하는 것: 왜 한 가지 결과만 실현되는가.
+
+</details>
+
+### ⑩ 해석들 — 개관
+
+측정 문제에 대한 답을 **해석**(interpretation)이라 한다. 아래의 주요 해석들은 지금까지 행해진 모든 실험에서 같은 예측을 낸다. 따라서 물리학 안에서는 어느 하나가 옳다고 말할 수 없다. (객관적 무너짐 이론처럼 원리적으로 다른 예측을 내는 것은 엄밀히 말하면 해석이 아니라 다른 이론이고, 실험으로 검증되고 있다.)
+
+| 해석 | 핵심 주장 | 무너짐 | 대가로 받아들이는 것 |
+|---|---|---|---|
+| 코펜하겐 해석(보어·하이젠베르크 계열) | 파동 함수는 측정 결과를 예측하는 도구. 측정은 고전적으로 기술되는 장치와의 상호작용 | 측정에서 일어난다(규칙) | 양자와 고전의 경계가 이론 안에서 정해지지 않는다 |
+| 다세계 해석(에버렛, 1957) | 파동 함수가 전부이고 늘 유니터리하게 변한다. 측정은 관측자를 포함한 세계가 갈래로 얽히는 것 | 없다 | 관측되지 않는 수많은 갈래, 보른 규칙의 확률을 어떻게 얻는지에 대한 논의 |
+| 길잡이 파동 이론(드브로이·봄, 1952) | 입자는 늘 정해진 위치를 갖고, 파동 함수가 그 운동을 안내한다 | 겉보기로만(빈 갈래는 영향이 없어짐) | 명시적으로 **비국소적**인 안내 방정식(벨 정리와 모순되지 않는다) |
+| 객관적 무너짐(GRW 계열, 1986~) | 슈뢰딩거 방정식에 드문 자발적 무너짐을 더한다. 입자가 많으면 무너짐이 빨라진다 | 물리적 과정 | 새 상수 도입. 아주 작은 차이(미세한 가열 등)를 예측하여 실험으로 범위를 좁히는 중 |
+| 정보·인식론적 해석(QBism 등) | 양자 상태는 관측자의 지식·믿음을 나타낸다 | 지식의 갱신 | '무엇에 대한 정보인가'에 대한 답을 미룸 |
+
+벨 실험은 이 해석들 가운데 하나를 고르지 않는다. 벨 실험이 배제한 것은 **국소적이면서 결과가 미리 정해진** 숨은 변수 이론이다. 길잡이 파동 이론은 비국소적이라 살아남고, 다세계 해석은 '하나의 결과'라는 전제를 받아들이지 않아 벨의 가정과 맞물리지 않는다. 어느 해석을 택하든, 얽힘으로 **신호**를 빛보다 빨리 보낼 수는 없다(문제 12). 이 단원의 계산은 어느 해석으로도 같다.
+
+#### ✔ 바로 확인
+
+1. (O/X) 벨 실험의 결과는 다세계 해석이 옳다는 것을 증명했다.
+2. 길잡이 파동 이론이 벨 정리와 모순되지 않는 까닭은?
+3. '해석'과 '다른 이론'은 무엇으로 갈리는가?
+
+<details>
+<summary>정답</summary>
+
+1. X — 국소 숨은 변수 이론을 배제했을 뿐이고, 주요 해석들은 같은 예측을 낸다.
+2. 안내 방정식이 비국소적이어서 국소성 가정을 만족하지 않기 때문이다.
+3. 실험으로 구별되는 예측의 차이가 있는가. 같은 예측이면 해석, 다르면 다른 이론이다.
+
+</details>
+
+### ⑪ 큐비트와 복제 불가 정리
+
+#### 큐비트와 게이트
+
+두 준위로 된 양자계를 정보의 단위로 보면 **큐비트**(qubit)라 한다. 스핀 1/2, 광자의 편광, 원자의 두 준위, 초전도 회로의 두 상태가 모두 큐비트이다. 상태 $\alpha\lvert0\rangle+\beta\lvert1\rangle$ 은 블로흐 구의 한 점이고(양자역학 7 '블로흐 구'), 재면 0 또는 1 하나만 나온다. 큐비트를 바꾸는 유니터리 연산을 **게이트**라 한다.
+
+$$
+X=\begin{pmatrix}0&1\\1&0\end{pmatrix},\quad Z=\begin{pmatrix}1&0\\0&-1\end{pmatrix},\quad H=\frac{1}{\sqrt2}\begin{pmatrix}1&1\\1&-1\end{pmatrix}
+$$
+
+$X$ ($=\sigma_x$)는 비트 뒤집기, $Z$ ($=\sigma_z$)는 위상 뒤집기, **아다마르 게이트** $H$ 는 $\lvert0\rangle\to\lvert+\rangle$, $\lvert1\rangle\to\lvert-\rangle$ 으로 계산 기저와 $x$ 기저를 맞바꾼다. 두 큐비트 게이트 **CNOT** 은 첫째(제어) 큐비트가 1일 때만 둘째(목표)에 $X$ 를 건다: $\lvert00\rangle\to\lvert00\rangle$, $\lvert01\rangle\to\lvert01\rangle$, $\lvert10\rangle\to\lvert11\rangle$, $\lvert11\rangle\to\lvert10\rangle$. $H$ 다음에 CNOT 을 걸면 $\lvert00\rangle\to\tfrac{1}{\sqrt2}(\lvert0\rangle+\lvert1\rangle)\lvert0\rangle\to\lvert\Phi^+\rangle$ 이다. 곱 상태에서 얽힌 상태를 만드는 가장 짧은 회로이다. 거꾸로 CNOT 다음에 첫째 큐비트에 $H$ 를 걸면 벨 기저가 계산 기저로 바뀌므로, 두 큐비트를 0/1 로 재기만 하면 **벨 측정**이 된다.
+
+<!-- 그림 요청: 양자 회로 두 개를 위아래로. (가) 벨 상태 만들기: 가로선 두 개(위 큐비트 |0⟩, 아래 큐비트 |0⟩), 위 선에 H 상자, 이어서 위 선의 검은 점(제어)과 아래 선의 ⊕(목표)를 세로선으로 이은 CNOT, 오른쪽 끝에 "|Φ⁺⟩". (나) 벨 측정: 두 선에 CNOT(위가 제어), 위 선에 H, 두 선 끝에 계기판 모양의 측정 기호와 "m₁", "m₂". 회로 아래에 "(m₁ m₂) = 00, 01, 10, 11 ↔ Φ⁺, Ψ⁺, Φ⁻, Ψ⁻" 대응표를 작게 적는다. -->
+
+#### 복제 불가 정리
+
+알 수 없는 큐비트 상태를 그대로 베끼는 기계가 있을까? 기계가 유니터리 $\hat U$ 로 작동하여 어떤 상태 $\lvert\psi\rangle$ 든 빈 큐비트 $\lvert e\rangle$ (와 기계 자신의 상태 $\lvert M\rangle$)에 대해
+
+$$
+\hat U\big(\lvert\psi\rangle\lvert e\rangle\lvert M\rangle\big)=\lvert\psi\rangle\lvert\psi\rangle\lvert M_\psi\rangle
+$$
+
+를 만든다고 하자. 두 상태 $\lvert\psi\rangle$, $\lvert\phi\rangle$ 에 대한 결과의 안쪽 곱을 비교한다. 유니터리는 안쪽 곱을 보존하므로
+
+$$
+\langle\phi\vert\psi\rangle=\langle\phi\vert\psi\rangle^2\,\langle M_\phi\vert M_\psi\rangle
+$$
+
+이다. 절댓값을 취하면 $\lvert\langle\phi\vert\psi\rangle\rvert\,(1-\lvert\langle\phi\vert\psi\rangle\rvert\,\lvert\langle M_\phi\vert M_\psi\rangle\rvert)=0$ 이고, $\lvert\langle M_\phi\vert M_\psi\rangle\rvert\le1$ 이므로 $\lvert\langle\phi\vert\psi\rangle\rvert$ 은 0 또는 1이어야 한다. 곧 **서로 직교하거나 같은 상태들만 복제할 수 있다.** 임의의 미지 상태를 복제하는 기계는 없다. 이것이 **복제 불가 정리**(no-cloning theorem, 우터스·주렉, 디크스, 1982)이다. 측정 뒤 결과를 보고 다시 만드는 방법도 안 된다. 한 번의 측정으로는 $\alpha$, $\beta$ 를 알아낼 수 없기 때문이다(양자역학 3 의 측정 규칙).
+
+선형성만으로도 같은 결론이 나온다. $\lvert0\rangle\to\lvert00\rangle$, $\lvert1\rangle\to\lvert11\rangle$ 를 하는 기계는 선형이므로 $\alpha\lvert0\rangle+\beta\lvert1\rangle\to\alpha\lvert00\rangle+\beta\lvert11\rangle$ 을 만든다. 원하는 복사본 $(\alpha\lvert0\rangle+\beta\lvert1\rangle)^{\otimes2}$ 에는 $\alpha\beta\lvert01\rangle$ 같은 항이 있어야 하지만 없다. 기계는 복제 대신 **얽힘**을 만든다.
+
+#### 이 정리가 지키는 것
+
+- **신호의 인과율**: 복제가 가능하면 얽힌 짝의 한쪽을 많이 복제해 앨리스가 어느 기저로 쟀는지 알아낼 수 있고, 빛보다 빠른 신호가 된다. 복제 불가가 이것을 막는다.
+- **양자 키 분배**: 앨리스가 무작위로 고른 두 기저($z$ 또는 $x$)로 큐비트를 보내고 밥도 무작위 기저로 잰 뒤 기저가 같았던 경우만 남기는 방법(BB84, 1984)에서, 엿듣는 사람은 기저를 모른 채 큐비트를 재거나 복제할 수 없으므로 반드시 흔적(오류율)을 남긴다. 엿듣는 사람이 매번 무작위 기저로 재서 다시 보내면 남긴 비트의 25 % 가 틀린다.
+
+#### 예제 11 — CNOT 은 무엇을 '복사'하나
+
+CNOT 으로 $\lvert\psi\rangle=\alpha\lvert0\rangle+\beta\lvert1\rangle$ 을 빈 큐비트 $\lvert0\rangle$ 에 복사하려 한다. (1) 결과 상태와 첫째 큐비트의 $\hat\rho_A$ 를 구하시오. (2) 원래 상태와의 일치도 $F=\langle\psi\vert\hat\rho_A\vert\psi\rangle$ 를 구하고, $\lvert\psi\rangle$ 이 $\lvert0\rangle$, $\lvert+\rangle$ 일 때 값을 쓰시오. (3) 블로흐 구 위에서 고르게 평균한 $F$ 는?
+
+**풀이**
+(1) $\alpha\lvert00\rangle+\beta\lvert11\rangle$. $c_{00}=\alpha$, $c_{11}=\beta$ 에서 $\hat\rho_A=\begin{pmatrix}\lvert\alpha\rvert^2&0\\0&\lvert\beta\rvert^2\end{pmatrix}$ — 비대각 원소(결맞음)가 사라졌다.
+(2) $F=\lvert\alpha\rvert^4+\lvert\beta\rvert^4$. $\lvert0\rangle$: $F=1$ (기저 상태는 복제된다). $\lvert+\rangle$: $F=\tfrac12$.
+(3) $\lvert\alpha\rvert^2=\cos^2(\theta/2)=\tfrac12(1+\cos\theta)$, 구 위에서 $u=\cos\theta$ 는 $[-1,1]$ 에 고르게 퍼져 있다. $\bar F=\tfrac12\int_{-1}^{1}\tfrac14\big[(1+u)^2+(1-u)^2\big]du=\tfrac12\int_{-1}^1\tfrac12(1+u^2)du=\tfrac23$.
+
+**의미** CNOT 은 $z$ 기저의 정보만 베끼고 나머지는 얽힘으로 바꾼다. 원본의 상태도 망가진다(결맞음 상실). 일치도 $\tfrac23$ 은 '재서 그 결과대로 다시 만들기'의 평균 성능과 같다. 최선의 근사 복제기도 한계가 있다(STEP 5).
+
+#### ✔ 바로 확인
+
+1. (O/X) 서로 직교하는 두 상태 $\lvert0\rangle$, $\lvert1\rangle$ 중 하나라는 것을 알면 복제할 수 있다.
+2. $H\lvert1\rangle$ 은?
+3. $\lvert10\rangle$ 에 CNOT(첫째가 제어)을 건 결과는?
+
+<details>
+<summary>정답</summary>
+
+1. O — 재서 그대로 만들면 된다. 정리가 금하는 것은 임의의 미지 상태의 복제이다.
+2. $\lvert-\rangle=(\lvert0\rangle-\lvert1\rangle)/\sqrt2$
+3. $\lvert11\rangle$
+
+</details>
+
+### ⑫ 양자 순간 이동
+
+#### 문제와 착상
+
+앨리스는 미지의 큐비트 $\lvert\psi\rangle_1=\alpha\lvert0\rangle+\beta\lvert1\rangle$ 을 멀리 있는 밥에게 넘기고 싶다. 큐비트를 직접 보낼 수 없고 고전 통신만 쓸 수 있다. 재면 $\alpha$, $\beta$ 를 알 수 없고 복제도 안 된다. 그러나 두 사람이 미리 얽힌 짝 $\lvert\Phi^+\rangle_{23}$ (큐비트 2는 앨리스, 3은 밥)을 나눠 가졌다면 가능하다. 이것이 **양자 순간 이동**(quantum teleportation, 베넷 등 1993 제안, 1997년 광자로 처음 시연)이다.
+
+#### 상태 전개
+
+세 큐비트의 처음 상태를 쓰고, 큐비트 1·2 를 디딤돌 3 의 역변환으로 벨 기저로 바꾼다.
+
+$$
+\begin{aligned}
+\lvert\psi\rangle_1\lvert\Phi^+\rangle_{23}
+&=\tfrac{1}{\sqrt2}\big(\alpha\lvert000\rangle+\alpha\lvert011\rangle\\
+&\qquad+\beta\lvert100\rangle+\beta\lvert111\rangle\big)
+\end{aligned}
+$$
+
+여기서 $\lvert00\rangle_{12}=\tfrac{1}{\sqrt2}(\lvert\Phi^+\rangle+\lvert\Phi^-\rangle)$, $\lvert01\rangle_{12}=\tfrac{1}{\sqrt2}(\lvert\Psi^+\rangle+\lvert\Psi^-\rangle)$, $\lvert10\rangle_{12}=\tfrac{1}{\sqrt2}(\lvert\Psi^+\rangle-\lvert\Psi^-\rangle)$, $\lvert11\rangle_{12}=\tfrac{1}{\sqrt2}(\lvert\Phi^+\rangle-\lvert\Phi^-\rangle)$ 를 넣고 같은 벨 상태끼리 모으면
+
+$$
+\begin{aligned}
+=\tfrac12\Big[&\lvert\Phi^+\rangle_{12}\big(\alpha\lvert0\rangle+\beta\lvert1\rangle\big)_3\\
++&\lvert\Phi^-\rangle_{12}\big(\alpha\lvert0\rangle-\beta\lvert1\rangle\big)_3\\
++&\lvert\Psi^+\rangle_{12}\big(\beta\lvert0\rangle+\alpha\lvert1\rangle\big)_3\\
++&\lvert\Psi^-\rangle_{12}\big(-\beta\lvert0\rangle+\alpha\lvert1\rangle\big)_3\Big]
+\end{aligned}
+$$
+
+이다. 아직 아무것도 하지 않았다. 같은 상태를 다른 기저로 다시 쓴 것뿐이다. 그런데 밥의 큐비트 3 자리에 이미 $\alpha$, $\beta$ 가 '거의' 들어가 있다.
+
+#### 프로토콜
+
+1. 앨리스가 큐비트 1·2 에 벨 측정을 한다. 네 결과가 각각 확률 $\tfrac14$ 로 나오고, 결과에 따라 밥의 큐비트는 위 네 상태 중 하나로 무너진다.
+2. 앨리스가 결과(2비트)를 고전 통신으로 밥에게 알린다.
+3. 밥이 결과에 맞는 게이트를 건다.
+
+| 앨리스의 결과 | 밥의 상태 | 밥의 보정 |
+|---|---|---|
+| $\lvert\Phi^+\rangle$ | $\alpha\lvert0\rangle+\beta\lvert1\rangle$ | 없음 |
+| $\lvert\Phi^-\rangle$ | $\alpha\lvert0\rangle-\beta\lvert1\rangle$ | $Z$ |
+| $\lvert\Psi^+\rangle$ | $\beta\lvert0\rangle+\alpha\lvert1\rangle$ | $X$ |
+| $\lvert\Psi^-\rangle$ | $-\beta\lvert0\rangle+\alpha\lvert1\rangle$ | $X$ 다음 $Z$ (곧 $ZX$) |
+
+보정 뒤 밥의 큐비트는 정확히 $\lvert\psi\rangle$ 이다. 앨리스의 큐비트 1은 벨 측정으로 원래 상태를 잃었으므로 복제 불가 정리와 모순되지 않는다. 옮겨진 것은 물질이 아니라 **상태**이다.
+
+> [!IMPORTANT]
+> **빛보다 빠르지 않다.** 앨리스의 측정 직후, 결과를 모르는 밥의 큐비트는 네 상태가 $\tfrac14$ 씩 섞인 것이고, 그 밀도 연산자는 $\tfrac14\sum\lvert\cdot\rangle\langle\cdot\rvert=\tfrac12\hat1$ 이다(문제 12). $\alpha$, $\beta$ 에 관한 정보가 전혀 없다. 2비트의 고전 정보가 빛의 속도 이하로 도착해야만 밥은 어떤 보정을 할지 안다. 얽힘 1쌍 + 고전 2비트 = 큐비트 1개.
+
+<!-- 그림 요청: 양자 순간 이동의 시공간 도식. 세로축 시간(위로), 가로축 공간. 왼쪽 세계선 두 개(큐비트 1 "|ψ⟩", 큐비트 2), 오른쪽 세계선 하나(큐비트 3). 아래쪽 가운데 원천에서 큐비트 2 와 3 이 V 자로 갈라져 나감("|Φ⁺⟩₂₃"). 왼쪽 위에서 큐비트 1·2 가 만나는 점에 "벨 측정" 상자, 그 점에서 오른쪽 위로 45° 기울기 이하의 이중선 화살표 "고전 2비트 (빛의 속도 이하)", 오른쪽 세계선 위 화살표 도착점에 "보정 Z^{m₁} X^{m₂}" 상자(X 를 먼저 건다), 그 위에 "|ψ⟩". 빛원뿔을 옅은 점선으로 그려 보정이 측정의 미래 빛원뿔 안에 있음을 보인다. -->
+
+#### 예제 12 — 숫자로 따라가는 순간 이동
+
+$\lvert\psi\rangle=\tfrac{\sqrt3}{2}\lvert0\rangle+\tfrac{i}{2}\lvert1\rangle$ 을 순간 이동한다. (1) 앨리스가 $\lvert\Psi^-\rangle$ 을 얻었을 때 밥의 상태를 쓰고, 보정 $ZX$ 가 $\lvert\psi\rangle$ 을 돌려줌을 확인하시오. (2) 각 결과의 확률이 $\alpha$, $\beta$ 에 무관함을 보이시오.
+
+**풀이**
+(1) 표에서 밥의 상태는 $-\beta\lvert0\rangle+\alpha\lvert1\rangle=-\tfrac{i}{2}\lvert0\rangle+\tfrac{\sqrt3}{2}\lvert1\rangle$. $X$ 를 걸면 $\tfrac{\sqrt3}{2}\lvert0\rangle-\tfrac{i}{2}\lvert1\rangle$, 이어서 $Z$ 를 걸면 $\tfrac{\sqrt3}{2}\lvert0\rangle+\tfrac{i}{2}\lvert1\rangle=\lvert\psi\rangle$.
+(2) 결과마다 계수 $\tfrac12$ 와 밥의 정규화된 상태($\lvert\alpha\rvert^2+\lvert\beta\rvert^2=1$)가 곱해져 있으므로 확률은 $\lvert\tfrac12\rvert^2\times1=\tfrac14$ 로 모두 같다.
+
+**의미** 결과의 확률이 $\lvert\psi\rangle$ 에 무관하다는 것은 앨리스의 측정 결과(2비트)에 $\lvert\psi\rangle$ 에 관한 정보가 **전혀 없다**는 뜻이다. 엿듣는 사람이 2비트를 가로채도 아무것도 알 수 없다. 정보는 얽힘과 고전 비트 사이에 '나뉘어' 건너간다.
+
+#### ✔ 바로 확인
+
+1. (O/X) 순간 이동이 끝난 뒤 앨리스에게도 $\lvert\psi\rangle$ 의 복사본이 남는다.
+2. 앨리스의 결과가 $\lvert\Phi^-\rangle$ 이면 밥은 어떤 게이트를 거는가?
+3. 큐비트 하나를 순간 이동하는 데 필요한 자원은?
+
+<details>
+<summary>정답</summary>
+
+1. X — 벨 측정으로 큐비트 1 의 상태는 사라진다(복제 불가 정리).
+2. $Z$
+3. 미리 나눈 얽힌 짝 1쌍과 고전 통신 2비트
 
 </details>
