@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="t-emag-9-sky-scattering-polarization d-emag-9-sky-scattering-polarization">
+  <title id="t-emag-9-sky-scattering-polarization">그림 전자기학 9-13 하늘의 색과 편광의 기하</title>
+  <desc id="d-emag-9-sky-scattering-polarization">왼쪽에서 오는 편광되지 않은 햇빛(지면 안의 진동과 지면에 수직인 진동 ⊙)이 공기 분자에 닿는다. (가) 햇빛 진행 방향 앞쪽으로 가는 산란광은 두 진동이 다 있어 편광되지 않는다. (나) 90° 옆쪽의 관측자에게 가는 산란광에서는 시선 방향의 쌍극자 성분이 복사하지 못해 산란면(지면)에 수직인 진동만 남아 선편광된다. 오른쪽 아래(모식도): 둥근 지구와 얇은 대기층에서 정오의 짧은 빛길과 해 질 녘 지평선을 스치는 긴 빛길(약 38 배)을 비교한다.</desc>
+  <style>
+    .e9sk-ax{stroke:var(--fig-ink);stroke-width:1.4;fill:none}
+    .e9sk-grid{stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:3 4;fill:none}
+    .e9sk-t{font-size:15px;fill:var(--fig-ink)}
+    .e9sk-s{font-size:15px;fill:var(--fig-muted)}
+    .e9sk-b{font-size:15px;fill:var(--fig-ink);font-weight:700}
+    .e9sk-tk{stroke:var(--fig-ink);stroke-width:1.2}
+    .e9sk-ink{stroke:var(--fig-ink);stroke-width:2.2;fill:none}
+    .e9sk-inkd{stroke:var(--fig-ink);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9sk-inkth{stroke:var(--fig-ink);stroke-width:1.2;fill:none}
+    .e9sk-fink{fill:var(--fig-ink);stroke:none}
+    .e9sk-tink{font-size:15px;fill:var(--fig-ink)}
+    .e9sk-muted{stroke:var(--fig-muted);stroke-width:2.2;fill:none}
+    .e9sk-mutedd{stroke:var(--fig-muted);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9sk-mutedth{stroke:var(--fig-muted);stroke-width:1.2;fill:none}
+    .e9sk-fmuted{fill:var(--fig-muted);stroke:none}
+    .e9sk-tmuted{font-size:15px;fill:var(--fig-muted)}
+    .e9sk-line{stroke:var(--fig-line);stroke-width:2.2;fill:none}
+    .e9sk-lined{stroke:var(--fig-line);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9sk-lineth{stroke:var(--fig-line);stroke-width:1.2;fill:none}
+    .e9sk-fline{fill:var(--fig-line);stroke:none}
+    .e9sk-tline{font-size:15px;fill:var(--fig-line)}
+    .e9sk-blue{stroke:var(--fig-blue);stroke-width:2.2;fill:none}
+    .e9sk-blued{stroke:var(--fig-blue);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9sk-blueth{stroke:var(--fig-blue);stroke-width:1.2;fill:none}
+    .e9sk-fblue{fill:var(--fig-blue);stroke:none}
+    .e9sk-tblue{font-size:15px;fill:var(--fig-blue)}
+    .e9sk-red{stroke:var(--fig-red);stroke-width:2.2;fill:none}
+    .e9sk-redd{stroke:var(--fig-red);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9sk-redth{stroke:var(--fig-red);stroke-width:1.2;fill:none}
+    .e9sk-fred{fill:var(--fig-red);stroke:none}
+    .e9sk-tred{font-size:15px;fill:var(--fig-red)}
+    .e9sk-green{stroke:var(--fig-green);stroke-width:2.2;fill:none}
+    .e9sk-greend{stroke:var(--fig-green);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9sk-greenth{stroke:var(--fig-green);stroke-width:1.2;fill:none}
+    .e9sk-fgreen{fill:var(--fig-green);stroke:none}
+    .e9sk-tgreen{font-size:15px;fill:var(--fig-green)}
+    .e9sk-amber{stroke:var(--fig-amber);stroke-width:2.2;fill:none}
+    .e9sk-amberd{stroke:var(--fig-amber);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9sk-amberth{stroke:var(--fig-amber);stroke-width:1.2;fill:none}
+    .e9sk-famber{fill:var(--fig-amber);stroke:none}
+    .e9sk-tamber{font-size:15px;fill:var(--fig-amber)}
+    .e9sk-violet{stroke:var(--fig-violet);stroke-width:2.2;fill:none}
+    .e9sk-violetd{stroke:var(--fig-violet);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9sk-violetth{stroke:var(--fig-violet);stroke-width:1.2;fill:none}
+    .e9sk-fviolet{fill:var(--fig-violet);stroke:none}
+    .e9sk-tviolet{font-size:15px;fill:var(--fig-violet)}
+    .e9sk-teal{stroke:var(--fig-teal);stroke-width:2.2;fill:none}
+    .e9sk-teald{stroke:var(--fig-teal);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9sk-tealth{stroke:var(--fig-teal);stroke-width:1.2;fill:none}
+    .e9sk-fteal{fill:var(--fig-teal);stroke:none}
+    .e9sk-tteal{font-size:15px;fill:var(--fig-teal)}
+    .e9sk-accent{stroke:var(--fig-accent);stroke-width:2.2;fill:none}
+    .e9sk-accentd{stroke:var(--fig-accent);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9sk-accentth{stroke:var(--fig-accent);stroke-width:1.2;fill:none}
+    .e9sk-faccent{fill:var(--fig-accent);stroke:none}
+    .e9sk-taccent{font-size:15px;fill:var(--fig-accent)}
+    .e9sk-softblue{fill:var(--fig-soft-blue);stroke:none}
+    .e9sk-softred{fill:var(--fig-soft-red);stroke:none}
+    .e9sk-softgreen{fill:var(--fig-soft-green);stroke:none}
+    .e9sk-softamber{fill:var(--fig-soft-amber);stroke:none}
+    .e9sk-softviolet{fill:var(--fig-soft-violet);stroke:none}
+    .e9sk-softteal{fill:var(--fig-soft-teal);stroke:none}
+    .e9sk-panel{fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1}
+    .e9sk-paper{fill:var(--fig-paper);stroke:none}
+    .e9sk-dash{stroke:var(--fig-muted);stroke-width:1.3;stroke-dasharray:5 4;fill:none}
+    .e9sk-pt{fill:var(--fig-ink);stroke:var(--fig-paper);stroke-width:1.5}
+    .e9sk-panelline{fill:none;stroke:var(--fig-line);stroke-width:1}
+  </style>
+  <line x1="30" y1="190" x2="223.2" y2="190" class="e9sk-amber"/>
+  <path d="M232 190 L221.9 194.3 L221.9 185.7 Z" class="e9sk-famber"/>
+  <text x="34" y="138" class="e9sk-tamber">햇빛(편광되지 않음)</text>
+  <line x1="100" y1="169.6" x2="100" y2="210.4" class="e9sk-red"/>
+  <path d="M100 164 L102.7 170.4 L97.3 170.4 Z" class="e9sk-fred"/>
+  <path d="M100 216 L97.3 209.6 L102.7 209.6 Z" class="e9sk-fred"/>
+  <circle cx="134" cy="174" r="8" class="e9sk-red"/>
+  <circle cx="134" cy="174" r="2.2" class="e9sk-fred"/>
+  <circle cx="250" cy="190" r="7" class="e9sk-fink"/>
+  <text x="240" y="216" text-anchor="end" class="e9sk-t">공기 분자</text>
+  <line x1="268" y1="190" x2="511.2" y2="190" class="e9sk-amber"/>
+  <path d="M520 190 L509.9 194.3 L509.9 185.7 Z" class="e9sk-famber"/>
+  <line x1="440" y1="169.6" x2="440" y2="210.4" class="e9sk-red"/>
+  <path d="M440 164 L442.7 170.4 L437.3 170.4 Z" class="e9sk-fred"/>
+  <path d="M440 216 L437.3 209.6 L442.7 209.6 Z" class="e9sk-fred"/>
+  <circle cx="474" cy="174" r="8" class="e9sk-red"/>
+  <circle cx="474" cy="174" r="2.2" class="e9sk-fred"/>
+  <text x="400" y="240" class="e9sk-t">(가) 앞쪽: 편광되지 않음</text>
+  <line x1="250" y1="208" x2="250" y2="351.2" class="e9sk-blue"/>
+  <path d="M250 360 L245.7 349.9 L254.3 349.9 Z" class="e9sk-fblue"/>
+  <circle cx="280" cy="300" r="8" class="e9sk-red"/>
+  <circle cx="280" cy="300" r="2.2" class="e9sk-fred"/>
+  <text x="296" y="296" class="e9sk-t">산란면(지면)에 수직인</text>
+  <text x="296" y="316" class="e9sk-t">진동만 남음: 선편광</text>
+  <text x="296" y="360" class="e9sk-t">(나) 90° 옆쪽</text>
+  <ellipse cx="250" cy="386" rx="15" ry="9" class="e9sk-ink" style="fill:var(--fig-panel)"/>
+  <circle cx="250" cy="386" r="4.5" class="e9sk-fink"/>
+  <text x="226" y="390" text-anchor="end" class="e9sk-t">관측자</text>
+  <path d="M272 190 L272 212 L250 212" class="e9sk-inkth"/>
+  <text x="30" y="26" class="e9sk-s">산란면 = 지면, ⊙ 는 지면에 수직인 진동</text>
+  <defs><clipPath id="e9sk-clip"><rect x="530" y="250" width="186" height="166"/></clipPath></defs>
+  <g clip-path="url(#e9sk-clip)">
+  <circle cx="620" cy="530" r="208" class="e9sk-softblue"/>
+  <circle cx="620" cy="530" r="190" class="e9sk-softgreen"/>
+  </g>
+  <rect x="530" y="250" width="186" height="166" class="e9sk-panelline"/>
+  <line x1="620" y1="308" x2="620" y2="332.4" class="e9sk-amber"/>
+  <path d="M620 338 L617.3 331.6 L622.7 331.6 Z" class="e9sk-famber"/>
+  <text x="626" y="320" class="e9sk-s">정오</text>
+  <line x1="535.4" y1="340" x2="617" y2="340" class="e9sk-amber"/>
+  <path d="M618 340 L611.6 342.7 L611.6 337.3 Z" class="e9sk-famber"/>
+  <circle cx="620" cy="340" r="3" class="e9sk-fink"/>
+  <text x="540" y="400" class="e9sk-s">해 질 녘 빛길은</text>
+  <text x="540" y="268" class="e9sk-s">모식도</text>
+  <text x="706" y="400" text-anchor="end" class="e9sk-s">약 38 배</text>
+</svg>

@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 300" class="fig-small" role="img" aria-labelledby="t-emag-9-q-short-antenna-current d-emag-9-q-short-antenna-current">
+  <title id="t-emag-9-q-short-antenna-current">그림 전자기학 9-15 문제 12 의 짧은 안테나</title>
+  <desc id="d-emag-9-q-short-antenna-current">길이 ℓ 의 세로 도선 가운데에 급전 틈이 있고, 옆에 그린 전류 진폭은 급전점에서 I₀, 양 끝에서 0 인 삼각형 분포이다.</desc>
+  <style>
+    .e9q12-ax{stroke:var(--fig-ink);stroke-width:1.4;fill:none}
+    .e9q12-grid{stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:3 4;fill:none}
+    .e9q12-t{font-size:15px;fill:var(--fig-ink)}
+    .e9q12-s{font-size:15px;fill:var(--fig-muted)}
+    .e9q12-b{font-size:15px;fill:var(--fig-ink);font-weight:700}
+    .e9q12-tk{stroke:var(--fig-ink);stroke-width:1.2}
+    .e9q12-ink{stroke:var(--fig-ink);stroke-width:2.2;fill:none}
+    .e9q12-inkd{stroke:var(--fig-ink);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9q12-inkth{stroke:var(--fig-ink);stroke-width:1.2;fill:none}
+    .e9q12-fink{fill:var(--fig-ink);stroke:none}
+    .e9q12-tink{font-size:15px;fill:var(--fig-ink)}
+    .e9q12-muted{stroke:var(--fig-muted);stroke-width:2.2;fill:none}
+    .e9q12-mutedd{stroke:var(--fig-muted);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9q12-mutedth{stroke:var(--fig-muted);stroke-width:1.2;fill:none}
+    .e9q12-fmuted{fill:var(--fig-muted);stroke:none}
+    .e9q12-tmuted{font-size:15px;fill:var(--fig-muted)}
+    .e9q12-line{stroke:var(--fig-line);stroke-width:2.2;fill:none}
+    .e9q12-lined{stroke:var(--fig-line);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9q12-lineth{stroke:var(--fig-line);stroke-width:1.2;fill:none}
+    .e9q12-fline{fill:var(--fig-line);stroke:none}
+    .e9q12-tline{font-size:15px;fill:var(--fig-line)}
+    .e9q12-blue{stroke:var(--fig-blue);stroke-width:2.2;fill:none}
+    .e9q12-blued{stroke:var(--fig-blue);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9q12-blueth{stroke:var(--fig-blue);stroke-width:1.2;fill:none}
+    .e9q12-fblue{fill:var(--fig-blue);stroke:none}
+    .e9q12-tblue{font-size:15px;fill:var(--fig-blue)}
+    .e9q12-red{stroke:var(--fig-red);stroke-width:2.2;fill:none}
+    .e9q12-redd{stroke:var(--fig-red);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9q12-redth{stroke:var(--fig-red);stroke-width:1.2;fill:none}
+    .e9q12-fred{fill:var(--fig-red);stroke:none}
+    .e9q12-tred{font-size:15px;fill:var(--fig-red)}
+    .e9q12-green{stroke:var(--fig-green);stroke-width:2.2;fill:none}
+    .e9q12-greend{stroke:var(--fig-green);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9q12-greenth{stroke:var(--fig-green);stroke-width:1.2;fill:none}
+    .e9q12-fgreen{fill:var(--fig-green);stroke:none}
+    .e9q12-tgreen{font-size:15px;fill:var(--fig-green)}
+    .e9q12-amber{stroke:var(--fig-amber);stroke-width:2.2;fill:none}
+    .e9q12-amberd{stroke:var(--fig-amber);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9q12-amberth{stroke:var(--fig-amber);stroke-width:1.2;fill:none}
+    .e9q12-famber{fill:var(--fig-amber);stroke:none}
+    .e9q12-tamber{font-size:15px;fill:var(--fig-amber)}
+    .e9q12-violet{stroke:var(--fig-violet);stroke-width:2.2;fill:none}
+    .e9q12-violetd{stroke:var(--fig-violet);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9q12-violetth{stroke:var(--fig-violet);stroke-width:1.2;fill:none}
+    .e9q12-fviolet{fill:var(--fig-violet);stroke:none}
+    .e9q12-tviolet{font-size:15px;fill:var(--fig-violet)}
+    .e9q12-teal{stroke:var(--fig-teal);stroke-width:2.2;fill:none}
+    .e9q12-teald{stroke:var(--fig-teal);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9q12-tealth{stroke:var(--fig-teal);stroke-width:1.2;fill:none}
+    .e9q12-fteal{fill:var(--fig-teal);stroke:none}
+    .e9q12-tteal{font-size:15px;fill:var(--fig-teal)}
+    .e9q12-accent{stroke:var(--fig-accent);stroke-width:2.2;fill:none}
+    .e9q12-accentd{stroke:var(--fig-accent);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9q12-accentth{stroke:var(--fig-accent);stroke-width:1.2;fill:none}
+    .e9q12-faccent{fill:var(--fig-accent);stroke:none}
+    .e9q12-taccent{font-size:15px;fill:var(--fig-accent)}
+    .e9q12-softblue{fill:var(--fig-soft-blue);stroke:none}
+    .e9q12-softred{fill:var(--fig-soft-red);stroke:none}
+    .e9q12-softgreen{fill:var(--fig-soft-green);stroke:none}
+    .e9q12-softamber{fill:var(--fig-soft-amber);stroke:none}
+    .e9q12-softviolet{fill:var(--fig-soft-violet);stroke:none}
+    .e9q12-softteal{fill:var(--fig-soft-teal);stroke:none}
+    .e9q12-panel{fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1}
+    .e9q12-paper{fill:var(--fig-paper);stroke:none}
+    .e9q12-dash{stroke:var(--fig-muted);stroke-width:1.3;stroke-dasharray:5 4;fill:none}
+    .e9q12-pt{fill:var(--fig-ink);stroke:var(--fig-paper);stroke-width:1.5}
+  </style>
+  <line x1="170" y1="40" x2="170" y2="143" style="stroke-width:4" class="e9q12-ink"/>
+  <line x1="170" y1="157" x2="170" y2="260" style="stroke-width:4" class="e9q12-ink"/>
+  <line x1="170" y1="143" x2="110" y2="143" class="e9q12-inkth"/>
+  <line x1="170" y1="157" x2="110" y2="157" class="e9q12-inkth"/>
+  <text x="106" y="155" text-anchor="end" class="e9q12-s">급전</text>
+  <line x1="186" y1="40" x2="186" y2="260" class="e9q12-redth"/>
+  <path d="M186 40 L306 150 L186 260" class="e9q12-red"/>
+  <line x1="186" y1="205" x2="246" y2="205" class="e9q12-redth"/>
+  <line x1="186" y1="95" x2="246" y2="95" class="e9q12-redth"/>
+  <text x="314" y="155" class="e9q12-tred"><tspan font-style="italic">I</tspan><tspan font-size="12" dy="4">0</tspan><tspan dy="-4">&#8203;</tspan></text>
+  <text x="192" y="30" class="e9q12-tred">0</text>
+  <text x="192" y="280" class="e9q12-tred">0</text>
+  <line x1="144" y1="40" x2="144" y2="124.4" class="e9q12-inkth"/>
+  <path d="M144 130 L141.3 123.6 L146.7 123.6 Z" class="e9q12-fink"/>
+  <line x1="144" y1="170" x2="144" y2="254.4" class="e9q12-inkth"/>
+  <path d="M144 260 L141.3 253.6 L146.7 253.6 Z" class="e9q12-fink"/>
+  <line x1="138" y1="40" x2="150" y2="40" class="e9q12-inkth"/>
+  <line x1="138" y1="260" x2="150" y2="260" class="e9q12-inkth"/>
+  <text x="136" y="110" text-anchor="end" class="e9q12-t"><tspan font-style="italic">ℓ</tspan></text>
+</svg>

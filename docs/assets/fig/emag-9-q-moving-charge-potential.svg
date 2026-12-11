@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 200" class="fig-small" role="img" aria-labelledby="t-emag-9-q-moving-charge-potential d-emag-9-q-moving-charge-potential">
+  <title id="t-emag-9-q-moving-charge-potential">그림 전자기학 9-14 문제 6 의 배치</title>
+  <desc id="d-emag-9-q-moving-charge-potential">+x 방향(β)으로 움직이는 전하의 지연 위치(속이 빈 원)에서 오른쪽으로 거리 d 에 관측점 A, 왼쪽으로 거리 d 에 관측점 B 가 있다.</desc>
+  <style>
+    .e9q6-ax{stroke:var(--fig-ink);stroke-width:1.4;fill:none}
+    .e9q6-grid{stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:3 4;fill:none}
+    .e9q6-t{font-size:15px;fill:var(--fig-ink)}
+    .e9q6-s{font-size:15px;fill:var(--fig-muted)}
+    .e9q6-b{font-size:15px;fill:var(--fig-ink);font-weight:700}
+    .e9q6-tk{stroke:var(--fig-ink);stroke-width:1.2}
+    .e9q6-ink{stroke:var(--fig-ink);stroke-width:2.2;fill:none}
+    .e9q6-inkd{stroke:var(--fig-ink);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9q6-inkth{stroke:var(--fig-ink);stroke-width:1.2;fill:none}
+    .e9q6-fink{fill:var(--fig-ink);stroke:none}
+    .e9q6-tink{font-size:15px;fill:var(--fig-ink)}
+    .e9q6-muted{stroke:var(--fig-muted);stroke-width:2.2;fill:none}
+    .e9q6-mutedd{stroke:var(--fig-muted);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9q6-mutedth{stroke:var(--fig-muted);stroke-width:1.2;fill:none}
+    .e9q6-fmuted{fill:var(--fig-muted);stroke:none}
+    .e9q6-tmuted{font-size:15px;fill:var(--fig-muted)}
+    .e9q6-line{stroke:var(--fig-line);stroke-width:2.2;fill:none}
+    .e9q6-lined{stroke:var(--fig-line);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9q6-lineth{stroke:var(--fig-line);stroke-width:1.2;fill:none}
+    .e9q6-fline{fill:var(--fig-line);stroke:none}
+    .e9q6-tline{font-size:15px;fill:var(--fig-line)}
+    .e9q6-blue{stroke:var(--fig-blue);stroke-width:2.2;fill:none}
+    .e9q6-blued{stroke:var(--fig-blue);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9q6-blueth{stroke:var(--fig-blue);stroke-width:1.2;fill:none}
+    .e9q6-fblue{fill:var(--fig-blue);stroke:none}
+    .e9q6-tblue{font-size:15px;fill:var(--fig-blue)}
+    .e9q6-red{stroke:var(--fig-red);stroke-width:2.2;fill:none}
+    .e9q6-redd{stroke:var(--fig-red);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9q6-redth{stroke:var(--fig-red);stroke-width:1.2;fill:none}
+    .e9q6-fred{fill:var(--fig-red);stroke:none}
+    .e9q6-tred{font-size:15px;fill:var(--fig-red)}
+    .e9q6-green{stroke:var(--fig-green);stroke-width:2.2;fill:none}
+    .e9q6-greend{stroke:var(--fig-green);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9q6-greenth{stroke:var(--fig-green);stroke-width:1.2;fill:none}
+    .e9q6-fgreen{fill:var(--fig-green);stroke:none}
+    .e9q6-tgreen{font-size:15px;fill:var(--fig-green)}
+    .e9q6-amber{stroke:var(--fig-amber);stroke-width:2.2;fill:none}
+    .e9q6-amberd{stroke:var(--fig-amber);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9q6-amberth{stroke:var(--fig-amber);stroke-width:1.2;fill:none}
+    .e9q6-famber{fill:var(--fig-amber);stroke:none}
+    .e9q6-tamber{font-size:15px;fill:var(--fig-amber)}
+    .e9q6-violet{stroke:var(--fig-violet);stroke-width:2.2;fill:none}
+    .e9q6-violetd{stroke:var(--fig-violet);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9q6-violetth{stroke:var(--fig-violet);stroke-width:1.2;fill:none}
+    .e9q6-fviolet{fill:var(--fig-violet);stroke:none}
+    .e9q6-tviolet{font-size:15px;fill:var(--fig-violet)}
+    .e9q6-teal{stroke:var(--fig-teal);stroke-width:2.2;fill:none}
+    .e9q6-teald{stroke:var(--fig-teal);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9q6-tealth{stroke:var(--fig-teal);stroke-width:1.2;fill:none}
+    .e9q6-fteal{fill:var(--fig-teal);stroke:none}
+    .e9q6-tteal{font-size:15px;fill:var(--fig-teal)}
+    .e9q6-accent{stroke:var(--fig-accent);stroke-width:2.2;fill:none}
+    .e9q6-accentd{stroke:var(--fig-accent);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9q6-accentth{stroke:var(--fig-accent);stroke-width:1.2;fill:none}
+    .e9q6-faccent{fill:var(--fig-accent);stroke:none}
+    .e9q6-taccent{font-size:15px;fill:var(--fig-accent)}
+    .e9q6-softblue{fill:var(--fig-soft-blue);stroke:none}
+    .e9q6-softred{fill:var(--fig-soft-red);stroke:none}
+    .e9q6-softgreen{fill:var(--fig-soft-green);stroke:none}
+    .e9q6-softamber{fill:var(--fig-soft-amber);stroke:none}
+    .e9q6-softviolet{fill:var(--fig-soft-violet);stroke:none}
+    .e9q6-softteal{fill:var(--fig-soft-teal);stroke:none}
+    .e9q6-panel{fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1}
+    .e9q6-paper{fill:var(--fig-paper);stroke:none}
+    .e9q6-dash{stroke:var(--fig-muted);stroke-width:1.3;stroke-dasharray:5 4;fill:none}
+    .e9q6-pt{fill:var(--fig-ink);stroke:var(--fig-paper);stroke-width:1.5}
+  </style>
+  <line x1="30" y1="100" x2="450" y2="100" class="e9q6-dash"/>
+  <circle cx="240" cy="100" r="9" class="e9q6-red" style="fill:var(--fig-paper)"/>
+  <line x1="240" y1="70" x2="288.8" y2="70" class="e9q6-green"/>
+  <path d="M296 70 L287.7 73.5 L287.7 66.5 Z" class="e9q6-fgreen"/>
+  <text x="302" y="75" class="e9q6-tgreen"><tspan font-weight="700">β</tspan></text>
+  <text x="240" y="132" text-anchor="middle" class="e9q6-tred">지연 위치</text>
+  <circle cx="400" cy="100" r="5" class="e9q6-fink"/>
+  <text x="400" y="86" text-anchor="middle" class="e9q6-b">A</text>
+  <line x1="252" y1="158" x2="394.4" y2="158" class="e9q6-inkth"/>
+  <path d="M400 158 L393.6 160.7 L393.6 155.3 Z" class="e9q6-fink"/>
+  <text x="320" y="180" text-anchor="middle" class="e9q6-t"><tspan font-style="italic">d</tspan></text>
+  <circle cx="80" cy="100" r="5" class="e9q6-fink"/>
+  <text x="80" y="86" text-anchor="middle" class="e9q6-b">B</text>
+  <line x1="228" y1="158" x2="85.6" y2="158" class="e9q6-inkth"/>
+  <path d="M80 158 L86.4 155.3 L86.4 160.7 Z" class="e9q6-fink"/>
+  <text x="160" y="180" text-anchor="middle" class="e9q6-t"><tspan font-style="italic">d</tspan></text>
+</svg>

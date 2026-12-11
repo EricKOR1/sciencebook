@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 320" class="fig-small" role="img" aria-labelledby="t-emag-9-q-pulsar-dipole d-emag-9-q-pulsar-dipole">
+  <title id="t-emag-9-q-pulsar-dipole">그림 전자기학 9-17 문제 16 의 중성자별</title>
+  <desc id="d-emag-9-q-pulsar-dipole">세로 자전축을 가진 반지름 R 의 중성자별. 자기 쌍극자 m 이 자전축에 수직으로 놓여 별과 함께 각속도 Ω 로 돈다.</desc>
+  <style>
+    .e9q16-ax{stroke:var(--fig-ink);stroke-width:1.4;fill:none}
+    .e9q16-grid{stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:3 4;fill:none}
+    .e9q16-t{font-size:15px;fill:var(--fig-ink)}
+    .e9q16-s{font-size:15px;fill:var(--fig-muted)}
+    .e9q16-b{font-size:15px;fill:var(--fig-ink);font-weight:700}
+    .e9q16-tk{stroke:var(--fig-ink);stroke-width:1.2}
+    .e9q16-ink{stroke:var(--fig-ink);stroke-width:2.2;fill:none}
+    .e9q16-inkd{stroke:var(--fig-ink);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9q16-inkth{stroke:var(--fig-ink);stroke-width:1.2;fill:none}
+    .e9q16-fink{fill:var(--fig-ink);stroke:none}
+    .e9q16-tink{font-size:15px;fill:var(--fig-ink)}
+    .e9q16-muted{stroke:var(--fig-muted);stroke-width:2.2;fill:none}
+    .e9q16-mutedd{stroke:var(--fig-muted);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9q16-mutedth{stroke:var(--fig-muted);stroke-width:1.2;fill:none}
+    .e9q16-fmuted{fill:var(--fig-muted);stroke:none}
+    .e9q16-tmuted{font-size:15px;fill:var(--fig-muted)}
+    .e9q16-line{stroke:var(--fig-line);stroke-width:2.2;fill:none}
+    .e9q16-lined{stroke:var(--fig-line);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9q16-lineth{stroke:var(--fig-line);stroke-width:1.2;fill:none}
+    .e9q16-fline{fill:var(--fig-line);stroke:none}
+    .e9q16-tline{font-size:15px;fill:var(--fig-line)}
+    .e9q16-blue{stroke:var(--fig-blue);stroke-width:2.2;fill:none}
+    .e9q16-blued{stroke:var(--fig-blue);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9q16-blueth{stroke:var(--fig-blue);stroke-width:1.2;fill:none}
+    .e9q16-fblue{fill:var(--fig-blue);stroke:none}
+    .e9q16-tblue{font-size:15px;fill:var(--fig-blue)}
+    .e9q16-red{stroke:var(--fig-red);stroke-width:2.2;fill:none}
+    .e9q16-redd{stroke:var(--fig-red);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9q16-redth{stroke:var(--fig-red);stroke-width:1.2;fill:none}
+    .e9q16-fred{fill:var(--fig-red);stroke:none}
+    .e9q16-tred{font-size:15px;fill:var(--fig-red)}
+    .e9q16-green{stroke:var(--fig-green);stroke-width:2.2;fill:none}
+    .e9q16-greend{stroke:var(--fig-green);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9q16-greenth{stroke:var(--fig-green);stroke-width:1.2;fill:none}
+    .e9q16-fgreen{fill:var(--fig-green);stroke:none}
+    .e9q16-tgreen{font-size:15px;fill:var(--fig-green)}
+    .e9q16-amber{stroke:var(--fig-amber);stroke-width:2.2;fill:none}
+    .e9q16-amberd{stroke:var(--fig-amber);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9q16-amberth{stroke:var(--fig-amber);stroke-width:1.2;fill:none}
+    .e9q16-famber{fill:var(--fig-amber);stroke:none}
+    .e9q16-tamber{font-size:15px;fill:var(--fig-amber)}
+    .e9q16-violet{stroke:var(--fig-violet);stroke-width:2.2;fill:none}
+    .e9q16-violetd{stroke:var(--fig-violet);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9q16-violetth{stroke:var(--fig-violet);stroke-width:1.2;fill:none}
+    .e9q16-fviolet{fill:var(--fig-violet);stroke:none}
+    .e9q16-tviolet{font-size:15px;fill:var(--fig-violet)}
+    .e9q16-teal{stroke:var(--fig-teal);stroke-width:2.2;fill:none}
+    .e9q16-teald{stroke:var(--fig-teal);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9q16-tealth{stroke:var(--fig-teal);stroke-width:1.2;fill:none}
+    .e9q16-fteal{fill:var(--fig-teal);stroke:none}
+    .e9q16-tteal{font-size:15px;fill:var(--fig-teal)}
+    .e9q16-accent{stroke:var(--fig-accent);stroke-width:2.2;fill:none}
+    .e9q16-accentd{stroke:var(--fig-accent);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9q16-accentth{stroke:var(--fig-accent);stroke-width:1.2;fill:none}
+    .e9q16-faccent{fill:var(--fig-accent);stroke:none}
+    .e9q16-taccent{font-size:15px;fill:var(--fig-accent)}
+    .e9q16-softblue{fill:var(--fig-soft-blue);stroke:none}
+    .e9q16-softred{fill:var(--fig-soft-red);stroke:none}
+    .e9q16-softgreen{fill:var(--fig-soft-green);stroke:none}
+    .e9q16-softamber{fill:var(--fig-soft-amber);stroke:none}
+    .e9q16-softviolet{fill:var(--fig-soft-violet);stroke:none}
+    .e9q16-softteal{fill:var(--fig-soft-teal);stroke:none}
+    .e9q16-panel{fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1}
+    .e9q16-paper{fill:var(--fig-paper);stroke:none}
+    .e9q16-dash{stroke:var(--fig-muted);stroke-width:1.3;stroke-dasharray:5 4;fill:none}
+    .e9q16-pt{fill:var(--fig-ink);stroke:var(--fig-paper);stroke-width:1.5}
+  </style>
+  <circle cx="220" cy="170" r="90" class="e9q16-softviolet"/>
+  <circle cx="220" cy="170" r="90" style="fill:none" class="e9q16-violetth"/>
+  <path d="M310 170 L309.5 172.7 L308 175.3 L306.8 176.6 L303.8 179.2 L299.9 181.6 L295 183.9 L286.1 187.1 L279.3 189 L271.7 190.6 L263.6 192 L255 193.2 L241.4 194.5 L222.4 195.2 L208.1 195 L189.5 193.7 L180.6 192.7 L172.3 191.4 L164.4 189.8 L157.2 188.1 L147.8 185 L142.5 182.8 L138 180.4 L134.6 177.9 L132 175.3 L130.5 172.7 L130 170" class="e9q16-violetth"/>
+  <path d="M130 170 L130.1 168.7 L131.1 166 L133.2 163.4 L136.2 160.8 L140.1 158.4 L145 156.1 L150.7 153.9 L157.2 151.9 L164.4 150.2 L172.3 148.6 L185 146.8 L198.6 145.5 L217.6 144.8 L236.7 145.2 L255 146.8 L263.6 148 L271.7 149.4 L282.8 151.9 L289.3 153.9 L295 156.1 L302 159.6 L305.4 162.1 L308 164.7 L309.5 167.3 L310 170" class="e9q16-dash"/>
+  <line x1="220" y1="300" x2="220" y2="37.2" class="e9q16-ax"/>
+  <path d="M220 30 L223.5 38.3 L216.5 38.3 Z" class="e9q16-fink"/>
+  <text x="230" y="42" class="e9q16-t">자전축</text>
+  <path d="M191.8 61.1 L193.9 62.5 L196.8 63.7 L202.3 65.3 L211.3 66.6 L218.7 67 L228.7 66.6 L237.7 65.3 L243.2 63.7 L246.1 62.5 L248.2 61.1" class="e9q16-ink"/>
+  <path d="M248.2 61.1 L244.1 67.9 L240.4 62.9 Z" class="e9q16-fink"/>
+  <text x="180" y="62" text-anchor="end" class="e9q16-t"><tspan font-style="italic">Ω</tspan></text>
+  <line x1="220" y1="170" x2="329.3" y2="190.4" class="e9q16-red"/>
+  <path d="M338 192 L327.3 194.4 L328.8 185.9 Z" class="e9q16-fred"/>
+  <text x="344" y="198" class="e9q16-tred"><tspan font-weight="700">m</tspan></text>
+  <line x1="220" y1="170" x2="146.3" y2="118.4" class="e9q16-inkth"/>
+  <text x="175.1" y="142.2" text-anchor="end" class="e9q16-t"><tspan font-style="italic">R</tspan></text>
+  <circle cx="220" cy="170" r="3" class="e9q16-fink"/>
+  <text x="20" y="306" class="e9q16-s"><tspan font-weight="700">m</tspan> 은 자전축에 수직이고 별과 함께 돈다.</text>
+</svg>
