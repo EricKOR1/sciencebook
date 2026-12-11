@@ -414,3 +414,182 @@ $\sigma=\dfrac{4\pi}{k^2}\big(3\sin^2\delta_1+5\sin^2\delta_2\big)=\dfrac{4\pi}{
 3. $-0.20\ \mathrm{rad}$
 
 </details>
+
+### ④ 리프먼–슈윙거 식과 보른 근사
+
+#### 미분방정식을 적분 방정식으로
+
+부분파 분석은 낮은 에너지에서 강력하지만, 에너지가 높으면 부분파가 너무 많아진다. 다른 길은 슈뢰딩거 방정식 $(\nabla^2+k^2)\psi=U\psi$ 의 우변을 '원천'으로 보고 그린 함수로 푸는 것이다. 수학 도구 10 '그린 함수 Ⅱ'에서
+
+$$
+(\nabla^2+k^2)\,G(\mathbf r)=-\delta^3(\mathbf r)
+$$
+
+(이 단원의 부호 약속)의 해 가운데 바깥으로 나가는 것이 $G(\mathbf r)=\dfrac{e^{ikr}}{4\pi r}$ 임을 유수 정리로 얻었다(극을 $k\to k+i\epsilon$ 로 옮긴 처방). 그러면 자유 해 $e^{i\mathbf k\cdot\mathbf r}$ 에 그린 함수의 겹침을 더한
+
+$$
+\psi(\mathbf r)=e^{i\mathbf k\cdot\mathbf r}-\int\frac{e^{ik\lvert\mathbf r-\mathbf r'\rvert}}{4\pi\lvert\mathbf r-\mathbf r'\rvert}\,U(\mathbf r')\,\psi(\mathbf r')\,d^3r'
+$$
+
+이 슈뢰딩거 방정식과 '나가는 파동' 경계 조건을 동시에 만족한다. 이것이 **리프먼–슈윙거 식**(Lippmann–Schwinger equation)이다. 미지의 $\psi$ 가 적분 안에도 있으므로 풀린 것은 아니지만, 경계 조건이 식 안에 들어가 있다는 것이 장점이다.
+
+#### 멀리서 본 모양 — 산란 진폭의 정확한 식
+
+검출기는 $r\gg r'$ (표적 크기)에 있다. $\lvert\mathbf r-\mathbf r'\rvert\approx r-\hat{\mathbf r}\cdot\mathbf r'$ 로 두고, 분모에서는 $r$ 만 남긴다. 나가는 방향의 파동 벡터를 $\mathbf k'=k\hat{\mathbf r}$ 라 하면
+
+$$
+\psi\to e^{i\mathbf k\cdot\mathbf r}+\frac{e^{ikr}}{r}\left[-\frac{1}{4\pi}\int e^{-i\mathbf k'\cdot\mathbf r'}U(\mathbf r')\psi(\mathbf r')\,d^3r'\right]
+$$
+
+이고 대괄호가 정확한 $f$ 이다.
+
+$$
+f(\theta,\phi)=-\frac{m}{2\pi\hbar^2}\int e^{-i\mathbf k'\cdot\mathbf r'}\,V(\mathbf r')\,\psi(\mathbf r')\,d^3r'
+$$
+
+#### 1차 보른 근사
+
+퍼텐셜이 약하면 표적 안의 $\psi$ 가 입사파와 크게 다르지 않을 것이다. $\psi(\mathbf r')\approx e^{i\mathbf k\cdot\mathbf r'}$ 로 바꾸면 운동량 전달 $\mathbf q=\mathbf k'-\mathbf k$ 만 남는다.
+
+$$
+\boxed{\;f_\mathrm{B}(\mathbf q)=-\frac{m}{2\pi\hbar^2}\int e^{-i\mathbf q\cdot\mathbf r}\,V(\mathbf r)\,d^3r=-\frac{m}{2\pi\hbar^2}\,\tilde V(\mathbf q)\;}
+$$
+
+**산란 진폭은 퍼텐셜의 푸리에 변환이다.** 이 한 줄이 산란 실험이 '현미경'인 이유이다. 운동량 전달 $\hbar q$ 로 재면 크기 $1/q$ 정도의 구조가 보이고, 더 작은 구조를 보려면 $q$ 를 키워야 한다($q\le2k$ 이므로 더 높은 에너지). 탄성 산란이면 $\lvert\mathbf k'\rvert=\lvert\mathbf k\rvert$ 이므로 이등변 삼각형에서
+
+$$
+q=2k\sin\frac\theta2
+$$
+
+이다. 구 대칭이면 디딤돌 2 로 $f_\mathrm{B}(\theta)=-\dfrac{2m}{\hbar^2q}\displaystyle\int_0^\infty rV(r)\sin(qr)\,dr$.
+
+| 성질 | 1차 보른 근사의 결과 | 까닭 |
+|---|---|---|
+| $f$ 의 위상 | 실수(구 대칭 $V$) | $\tilde V$ 가 실수. 그래서 광학 정리는 다음 차수에서야 맞는다 |
+| 에너지·각 의존 | $q$ 하나로만 | 진폭이 $\mathbf q$ 의 함수 |
+| $V\to-V$ | $d\sigma/d\Omega$ 불변 | $\lvert f\rvert^2$ 에 $V^2$ 만 들어간다 |
+| 낮은 에너지 | $f\to-\dfrac{m}{2\pi\hbar^2}\int V\,d^3r$ (등방) | $q\to0$ |
+
+#### 언제 믿을 수 있나
+
+근사는 표적 안에서 산란파가 입사파보다 훨씬 작을 때 맞다. 원점에서 리프먼–슈윙거 식의 적분 항을 어림하면 두 가지 조건이 나온다.
+
+- 낮은 에너지($ka\lesssim1$): $\dfrac{m\lvert V_0\rvert a^2}{\hbar^2}\ll1$. 퍼텐셜이 속박 상태를 만들기에 한참 모자랄 만큼 얕아야 한다(구형 우물의 문턱은 $2mV_0a^2/\hbar^2=\pi^2/4$).
+- 높은 에너지($ka\gg1$): $\dfrac{\lvert V_0\rvert a}{\hbar v}\ll1$. 입자가 범위 $a$ 를 지나는 시간 $a/v$ 동안 퍼텐셜이 쌓는 위상 $V_0a/\hbar v$ 가 작아야 한다. 에너지가 높을수록 좋아진다.
+
+같은 식을 한 번 더 되먹이면(적분 안의 $\psi$ 에 1차 결과를 넣으면) 2차, 3차 … 보른 근사가 되고, 이 급수를 **보른 급수**라 한다. 그림으로 쓰면 '한 번 산란 + 두 번 산란 + …'이고, 양자 장론의 파인먼 도표가 같은 구조를 가진다.
+
+#### 예제 5 — 얕은 우물에서 보른 근사와 엄밀해
+
+예제 3의 모형에서 $V_0=5.0\ \mathrm{MeV}$ 이다. (1) 보른 진폭을 구하고 $k\to0$ 극한을 쓰시오. (2) 엄밀한 $a_s$ 와 비교하고, 낮은 에너지 조건으로 차이를 설명하시오.
+
+**풀이**
+(1) $V=-V_0$ ($r<a$) 이므로
+$$
+\begin{aligned}
+f_\mathrm{B}&=\frac{2mV_0}{\hbar^2q}\int_0^ar\sin qr\,dr\\
+&=\frac{2mV_0}{\hbar^2}\,\frac{\sin qa-qa\cos qa}{q^3}
+\end{aligned}
+$$
+$q\to0$ 에서 $\sin x-x\cos x\approx x^3/3$ 이므로 $f_\mathrm{B}\to\dfrac{2mV_0a^3}{3\hbar^2}=\dfrac{K_0^2a^3}{3}$. 수치로 $K_0^2a^2=5.0/10.37=0.482$, $f_\mathrm{B}=0.482\times2.0/3=0.32\ \mathrm{fm}$, 곧 보른 근사의 산란 길이는 $-0.32\ \mathrm{fm}$.
+(2) 엄밀: $K_0a=0.6945$, $\tan(0.6945)/0.6945=1.199$, $a_s=2.0(1-1.199)=-0.40\ \mathrm{fm}$. 보른 값이 약 19 % 작다. $mV_0a^2/\hbar^2=0.24$ 로 1보다 아주 작지는 않다. 엄밀식을 전개하면 $a_s=-\tfrac13K_0^2a^3\big(1+\tfrac25K_0^2a^2+\cdots\big)$ 이고, 둘째 항($0.19$)이 바로 2차 보른 보정이다.
+
+**의미** 보른 근사는 '퍼텐셜 세기의 1차'이다. 오차는 $mV_0a^2/\hbar^2$ 정도의 비율로 생긴다. 끌림 우물에서는 더 깊어질수록 파동이 안으로 끌려 들어와 보른 근사보다 더 세게 산란된다.
+
+#### ✔ 바로 확인
+
+1. (O/X) 1차 보른 근사에서는 끌림 퍼텐셜과 그것의 부호를 바꾼 밀침 퍼텐셜이 같은 미분 단면적을 준다.
+2. $k=5.0\ \mathrm{\AA^{-1}}$ 인 전자가 $60°$ 로 산란될 때 $q$ 는?
+3. 1차 보른 근사의 $f$ 가 실수라면 광학 정리는 왜 어긋나는가?
+
+<details>
+<summary>정답</summary>
+
+1. O — $\lvert\tilde V\rvert^2$ 만 들어간다.
+2. $q=2\times5.0\times\sin30°=5.0\ \mathrm{\AA^{-1}}$
+3. $\mathrm{Im}\,f(0)$ 는 $V^2$ 차수의 양인데 1차 근사는 $V$ 의 1차만 담는다. 광학 정리는 2차 보른 항을 넣어야 같은 차수에서 맞는다.
+
+</details>
+
+### ⑤ 유카와 퍼텐셜과 러더퍼드 공식의 재현
+
+#### 유카와 퍼텐셜의 단면적
+
+$$
+V(r)=\beta\,\frac{e^{-\mu r}}{r}
+$$
+
+를 **유카와 퍼텐셜**(Yukawa potential)이라 한다. $1/\mu$ 가 힘이 미치는 거리이다. 유카와(湯川)는 핵력을 질량 $m_\pi$ 인 입자의 교환으로 설명하며 $1/\mu=\hbar/m_\pi c$ 를 제안했다($m_\pi c^2\approx140\ \mathrm{MeV}$ 이면 약 $1.4\ \mathrm{fm}$). 원자 속에서 전자가 핵 전하를 가린 퍼텐셜, 금속·플라스마 속의 가려진 쿨롱 퍼텐셜도 이 꼴로 어림한다. 디딤 예제 2 의 $\tilde V=4\pi\beta/(\mu^2+q^2)$ 을 넣으면
+
+$$
+\begin{aligned}
+f_\mathrm{B}&=-\frac{2m\beta}{\hbar^2}\,\frac{1}{\mu^2+q^2}\\
+\frac{d\sigma}{d\Omega}&=\left(\frac{2m\beta}{\hbar^2}\right)^2\frac{1}{\big(\mu^2+4k^2\sin^2\frac\theta2\big)^2}
+\end{aligned}
+$$
+
+이다. $d\Omega=2\pi\sin\theta\,d\theta$ 로 적분하면($x=\sin^2(\theta/2)$ 로 치환) 전체 단면적은
+
+$$
+\sigma=\left(\frac{2m\beta}{\hbar^2}\right)^2\frac{4\pi}{\mu^2(\mu^2+4k^2)}
+$$
+
+로 **유한**하다. 각분포는 $\theta\lesssim\theta_0=\mu/k$ 에서 평평하고 그 바깥에서 $1/\sin^4(\theta/2)$ 처럼 떨어진다. 꺾이는 각이 $1/(k\cdot\text{범위})$ 인 것은 파동의 회절 각과 같은 이치이다.
+
+#### 쿨롱 극한 — 러더퍼드 공식
+
+$\mu\to0$, $\beta=Z_1Z_2e^2/4\pi\varepsilon_0$ 로 놓으면 순수한 쿨롱 퍼텐셜이다. $\hbar k=mv$, $E=\hbar^2k^2/2m$ 이므로 $2m\beta/\hbar^2\cdot1/(4k^2)=\beta/(4E)$, 곧
+
+$$
+\frac{d\sigma}{d\Omega}=\left(\frac{Z_1Z_2e^2}{16\pi\varepsilon_0E}\right)^2\frac{1}{\sin^4(\theta/2)}
+$$
+
+이다. 고전역학 6 '러더퍼드 산란 공식의 유도'의 결과와 **한 글자도 다르지 않다.** $\hbar$ 가 식에서 완전히 지워졌다. 쿨롱 퍼텐셜에는 길이 눈금이 없어서, $\hbar$ 를 넣어 만들 수 있는 무차원 조합이 하나뿐($\eta=Z_1Z_2e^2/4\pi\varepsilon_0\hbar v$, **좀머펠트 변수**)이기 때문이다.
+
+> [!IMPORTANT]
+> **러더퍼드 공식은 세 번 맞는다.** 고전 궤도 계산, 1차 보른 근사, 그리고 쿨롱 문제의 엄밀한 양자 풀이가 모두 같은 $\lvert f\rvert^2$ 을 준다. 엄밀해의 진폭에는 로그 위상 $e^{-i\eta\ln\sin^2(\theta/2)}$ 이 더 붙지만 크기는 같다. 그래서 알파 입자–금 핵처럼 $\eta\gg1$ 이어서 보른 근사의 조건이 성립하지 않는 경우에도 러더퍼드 공식이 맞는다. 다만 순수한 쿨롱 퍼텐셜은 범위가 무한하여 전체 단면적이 발산하고 $\theta\to0$ 의 점근 꼴도 보통의 구면파가 아니다. 실제로는 원자 전자의 가림이 이 발산을 막는다(위의 유한한 $\sigma$).
+
+#### 형상 인자 — 「원자핵의 성질」로 가는 다리
+
+전하가 점이 아니라 밀도 $\rho_c(\mathbf r)$ ($\int\rho_c=1$)로 퍼져 있으면, 쿨롱 퍼텐셜은 점전하 퍼텐셜과 $\rho_c$ 의 합성곱이다. 합성곱의 푸리에 변환은 곱이므로(수학 도구 10 '합성곱')
+
+$$
+\frac{d\sigma}{d\Omega}=\left(\frac{d\sigma}{d\Omega}\right)_\text{러더퍼드}\lvert F(q)\rvert^2,\qquad F(q)=\int\rho_c(\mathbf r)e^{-i\mathbf q\cdot\mathbf r}d^3r
+$$
+
+이다. **형상 인자** $F(q)$ 가 러더퍼드 공식에서 벗어나는 정도로 전하 분포를 잰다. 전자 산란으로 원자핵의 전하 분포를 재는 본론은 「원자핵의 성질」에서 다룬다. 원자 속 전자 구름이 핵을 가리는 효과도 같은 식으로 쓸 수 있다(문제 15).
+
+#### 예제 6 — 가려진 탄소 핵에 흩어지는 5.0 keV 전자
+
+$5.0\ \mathrm{keV}$ 전자가 탄소 원자($Z=6$)에 산란된다. 전자 구름의 가림을 유카와 꼴로 어림하고 가림 거리는 $R=0.885\,a_0Z^{-1/3}$ 로 둔다. (1) $k$, $R$, 꺾이는 각 $\theta_0=1/kR$ 을 구하시오. (2) $\theta=1°$, $5°$, $30°$ 에서 가림이 있을 때와 없을 때(러더퍼드)의 $d\sigma/d\Omega$ 비를 구하시오. (3) 전체 단면적은? (4) 보른 근사를 쓸 만한지 $\eta$ 로 판단하시오. ($\hbar^2/2m_e=0.0381\ \mathrm{eV\cdot nm^2}$, $a_0=0.05292\ \mathrm{nm}$)
+
+**풀이**
+(1) $k=\sqrt{5000/0.0381}=362\ \mathrm{nm^{-1}}$ (파장 $17\ \mathrm{pm}$). $R=0.885\times0.05292/6^{1/3}=0.0258\ \mathrm{nm}$, $\mu=1/R$. $\theta_0=1/(362\times0.0258)=0.107\ \mathrm{rad}=6.1°$.
+(2) 비는 $\left(\dfrac{q^2}{\mu^2+q^2}\right)^2$, $q=2k\sin(\theta/2)$. $1°$: $qR=0.163$, 비 $=6.7\times10^{-4}$. $5°$: $qR=0.814$, 비 $=0.16$. $30°$: $qR=2.42$, 비 $=0.92$.
+(3) 전자–핵이므로 $\beta=-Ze^2/4\pi\varepsilon_0$ 이고 $a_0=4\pi\varepsilon_0\hbar^2/m_ee^2$ 에서 $2m\lvert\beta\rvert/\hbar^2=2Z/a_0$. 따라서
+$$
+\begin{aligned}
+\sigma&=\frac{16\pi Z^2}{a_0^2}\,\frac{1}{\mu^2(\mu^2+4k^2)}\\
+&=8.2\times10^{-4}\ \mathrm{nm^2}=0.082\ \mathrm{\AA^2}
+\end{aligned}
+$$
+(4) $v/c=\sqrt{2\times5.0/511}=0.140$, $\eta=Z\alpha c/v=6/(137.04\times0.140)=0.31$. 1보다 작아 1차 근사로 어림할 만하다(비상대론 근사도 약 2 % 수준의 오차).
+
+**의미** 가림은 $\theta_0$ 아래의 작은 각에서만 중요하고, $30°$ 에서는 러더퍼드 값의 92 % 이다. 전자 현미경에서 높은 각으로 산란된 전자의 세기가 원자 번호에 민감한(대략 $Z^2$ 에 가까운) 까닭이 이 식에 있다(STEP 6). 같은 각의 러더퍼드 값은 $\big(Ze^2/4\pi\varepsilon_0\cdot\tfrac{1}{4E}\big)^2/\sin^4 15°=4.2\times10^{-5}\ \mathrm{nm^2/sr}$ 이다.
+
+<!-- 그림 요청: 예제 6의 각분포. 가로축 θ (0.5°~60°, 로그 눈금), 세로축 dσ/dΩ (nm²/sr, 로그 눈금 10⁻⁵~10²). 점선: 러더퍼드 (Z e²/4πε₀ /4E)² / sin⁴(θ/2), 4E = 20 keV, Z e²/4πε₀ = 8.64 eV·nm. 실선: 가려진 결과 (2Z/a₀)² / (μ² + q²)², μ = 38.8 nm⁻¹, q = 724 sin(θ/2) nm⁻¹. θ₀ = 6.1° 에 세로 점선과 "θ₀ = 1/kR" 이름표. 작은 각에서 실선이 평평해지고(θ → 0 에서 0.0216 nm²/sr 근처) 30° 근처에서 두 선이 거의 겹치는 모습. -->
+
+#### ✔ 바로 확인
+
+1. (O/X) 유카와 퍼텐셜의 1차 보른 전체 단면적은 무한대이다.
+2. 빈칸: 러더퍼드 공식에 $\hbar$ 가 나타나지 않는 까닭은 쿨롱 퍼텐셜에 (    ) 눈금이 없기 때문이다.
+3. 유카와 퍼텐셜의 미분 단면적이 $\theta=0$ 일 때의 절반이 되는 $q$ 는 $\mu$ 의 몇 배인가?
+
+<details>
+<summary>정답</summary>
+
+1. X — $\mu>0$ 이면 유한하다. 발산은 $\mu\to0$ (순수 쿨롱)에서.
+2. 길이
+3. $(\mu^2+q^2)^2=2\mu^4$ 에서 $q=\mu\sqrt{\sqrt2-1}=0.64\mu$
+
+</details>
