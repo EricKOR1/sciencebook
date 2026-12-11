@@ -103,7 +103,7 @@ Sims.register('mj-rigid-intermediate-axis', {
     var UV = [V[1] * RV[2] - V[2] * RV[1], V[2] * RV[0] - V[0] * RV[2], V[0] * RV[1] - V[1] * RV[0]];
     function pj(p, cx, cy, R) { return [cx + R * (p[0] * RV[0] + p[1] * RV[1] + p[2] * RV[2]), cy - R * (p[0] * UV[0] + p[1] * UV[1] + p[2] * UV[2]), p[0] * V[0] + p[1] * V[1] + p[2] * V[2]]; }
     function drawSphere(T, x0, y0, sz) {
-      var cx = x0 + sz / 2, cy = y0 + sz / 2 + 6, R = sz * 0.36;
+      var cx = x0 + sz / 2, cy = y0 + sz / 2 + 16, R = sz * 0.33;
       ctx.fillStyle = T.figSoftBlue; ctx.globalAlpha = 0.35; ctx.beginPath(); ctx.arc(cx, cy, R, 0, 2 * Math.PI); ctx.fill(); ctx.globalAlpha = 1;
       ctx.strokeStyle = T.figMuted; ctx.lineWidth = 1; ctx.beginPath(); ctx.arc(cx, cy, R, 0, 2 * Math.PI); ctx.stroke();
       function curve(fn, col, lw, dash) {
