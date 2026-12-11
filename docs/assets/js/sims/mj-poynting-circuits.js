@@ -151,7 +151,7 @@ Sims.register('mj-poynting-circuits', {
       ctx.fillStyle = T.figSoftAmber; ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.5;
       ctx.fillRect(x0, y0 - A, x1 - x0, 2 * A); ctx.strokeRect(x0, y0 - A, x1 - x0, 2 * A);
       ctx.setLineDash([4, 4]); ctx.strokeStyle = T.figMuted; ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x1, y0); ctx.stroke(); ctx.setLineDash([]);
-      label('전류 I →', x1 - 4, y0 + A + 18, T.figInk, 'right', T, true);
+      label('전류 I →', x1, h - 8, T.figInk, 'right', T, true);
       label('저항선 단면(축을 품은 면)', x0, h - 8, T.figMuted, 'left', T);
       // 기준 크기(조작 범위의 최댓값)
       var Imax = 6, Rmax = 60, Eref = Imax * Rmax / WL, Bref = MU0 * Imax / (2 * Math.PI * WA), Sref = Eref * Bref / MU0;

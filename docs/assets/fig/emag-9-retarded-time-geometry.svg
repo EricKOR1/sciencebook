@@ -73,7 +73,7 @@
   <text x="392" y="26" class="e9rt-b">(나) 시공간 도표</text>
   <line x1="372" y1="40" x2="372" y2="340" class="e9rt-grid"/>
   <path d="M185.5 178 L186.6 181.6 L186.7 183.4 L186.3 186.9 L185.7 188.6 L183.9 191.9 L182.7 193.5 L180 196.4 L175.2 200.2 L162.4 208.4 L151.4 216.1 L147 218.7 L142.1 220.7 L136.9 221.8 L133.2 221.9 L129.5 221.7 L124.2 220.6 L113.1 217.3 L110.1 216.8 L107 216.6 L102 217 L89.5 219.4 L84.6 220.1 L79.5 220.4 L74.4 220.2 L69.5 219.3 L65.1 217.8 L61.3 215.5 L59.8 214.1 L58.5 212.5 L56.6 209 L55.8 205.2 L56 201.1 L57.1 197 L60 191.1 L62.4 187.5 L69.1 178.6 L71 175 L71.6 172.6 L71.7 170.1 L70.4 160.3 L70.4 155.6 L71.5 151 L73.8 146.8 L77.2 143.2 L79.9 141.1 L82.9 139.3 L107.7 127.4 L113.4 125 L117.5 123.8 L121.7 123 L126 122.7 L130.3 123.2 L132.3 123.7 L136.3 125.2 L139.7 127.5 L142.7 130.4 L145.1 133.8 L146.9 137.5 L148.6 143.2 L150.4 152.9 L151.3 155.2 L152.7 157.2 L156 159.5 L170.8 165.4 L176.9 168.7 L180.5 171.5 L182.1 173 L184.6 176.3 L185.5 178 Z" class="e9rt-panel"/>
-  <text x="112" y="208" text-anchor="middle" class="e9rt-s">원천 ρ, <tspan font-weight="700">J</tspan></text>
+  <text x="66" y="180" class="e9rt-s">원천 ρ, <tspan font-weight="700">J</tspan></text>
   <path d="M104.3 260.6 L98.4 248.3 L94 237.8 L90.1 227.1 L86.7 216.3 L83.8 205.2 L81.5 194.1 L79.7 182.9 L78.4 171.6 L77.6 160.2 L77.4 146.6 L77.8 135.2 L78.8 123.9 L80.3 112.6 L82.3 101.4 L85.5 88.1 L88.7 77.2" class="e9rt-blued"/>
   <line x1="100.3" y1="252.4" x2="118.4" y2="243.9" class="e9rt-blue"/>
   <path d="M125.6 240.5 L119 248 L115.6 240.9 Z" class="e9rt-fblue"/>
@@ -107,20 +107,19 @@
   <text x="400" y="56" class="e9rt-t"><tspan font-style="italic">ct</tspan></text>
   <line x1="650" y1="92" x2="445" y2="297" class="e9rt-blue"/>
   <line x1="650" y1="92" x2="700" y2="142" class="e9rt-blue"/>
-  <text x="660" y="172" text-anchor="middle" class="e9rt-tblue">과거 광원뿔</text>
-  <text x="660" y="192" text-anchor="middle" class="e9rt-tblue">(기울기 45°)</text>
+  <text x="650" y="236" text-anchor="middle" class="e9rt-tblue">과거 광원뿔</text>
+  <text x="650" y="256" text-anchor="middle" class="e9rt-tblue">(기울기 45°)</text>
   <circle cx="650" cy="92" r="5.5" class="e9rt-fink"/>
   <text x="708" y="78" text-anchor="end" class="e9rt-t">관측 사건 (<tspan font-style="italic">x</tspan>, <tspan font-style="italic">ct</tspan>)</text>
-  <line x1="500" y1="310" x2="500" y2="60" class="e9rt-red"/>
+  <line x1="500" y1="310" x2="500" y2="128" class="e9rt-red"/>
   <circle cx="500" cy="242" r="5.5" class="e9rt-fred"/>
   <text x="510" y="260" class="e9rt-tred">지연 사건 1</text>
   <text x="500" y="332" text-anchor="middle" class="e9rt-tred"><tspan font-style="italic">x</tspan>′<tspan font-size="12" dy="4">1</tspan><tspan dy="-4">&#8203;</tspan></text>
-  <line x1="560" y1="310" x2="560" y2="60" class="e9rt-red"/>
+  <line x1="560" y1="310" x2="560" y2="128" class="e9rt-red"/>
   <circle cx="560" cy="182" r="5.5" class="e9rt-fred"/>
   <text x="570" y="200" class="e9rt-tred">지연 사건 2</text>
   <text x="560" y="332" text-anchor="middle" class="e9rt-tred"><tspan font-style="italic">x</tspan>′<tspan font-size="12" dy="4">2</tspan><tspan dy="-4">&#8203;</tspan></text>
-  <text x="493" y="300" class="e9rt-tred" transform="rotate(-90 493 300)">세계선</text>
-  <text x="553" y="300" class="e9rt-tred" transform="rotate(-90 553 300)">세계선</text>
+  <text x="506" y="118" class="e9rt-tred">원천의 세계선</text>
   <line x1="484" y1="92" x2="484" y2="242" class="e9rt-dash"/>
   <line x1="478" y1="92" x2="500" y2="92" class="e9rt-dash"/>
   <text x="478" y="161" text-anchor="end" class="e9rt-s"><tspan font-style="italic">c</tspan>(<tspan font-style="italic">t</tspan> − <tspan font-style="italic">t</tspan><tspan font-size="12" dy="4">r</tspan><tspan dy="-4">&#8203;</tspan>)</text>

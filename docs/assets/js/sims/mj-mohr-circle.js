@@ -1,7 +1,7 @@
 /* 수학 도구 9 텐서: 2차원 대칭 텐서의 축 회전(수동 변환)과 모어 원, 주축 */
 Sims.register('mj-mohr-circle', {
   title: '축을 돌리면 성분이 어떻게 바뀔까 — 모어 원과 주축',
-  caption: '대칭 텐서 T의 성분 T₁₁, T₂₂, T₁₂를 정하고 좌표축을 각 θ만큼 돌린다(수동 변환: T′ = RTRᵀ, R₁₁ = R₂₂ = cos θ, R₁₂ = −R₂₁ = sin θ). 왼쪽은 돌린 축에 맞춘 작은 정사각형 요소에 작용하는 법선 성분(바깥쪽이 +)과 전단 성분, 가운데는 점 (T′₁₁, T′₁₂)가 그리는 모어 원, 오른쪽은 단위원 위의 a = ê′₁과 그 상 Ta(크기는 줄여 그림)이다. 전단 성분이 0이 되는 각에서 점은 가로축 위의 주값에 놓이고, a와 Ta가 나란해진다. 대각합과 행렬식은 θ와 무관하다.',
+  caption: '대칭 텐서 T의 성분 T₁₁, T₂₂, T₁₂를 정하고 좌표축을 각 θ만큼 돌린다(수동 변환: T′ = RTRᵀ, R₁₁ = R₂₂ = cos θ, R₁₂ = −R₂₁ = sin θ). ①은 돌린 축에 맞춘 작은 정사각형 요소에 작용하는 법선 성분(바깥쪽이 +)과 전단 성분, ②는 점 (T′₁₁, T′₁₂)가 그리는 모어 원, ③은 단위원 위의 a = ê′₁과 그 상 Ta(크기는 줄여 그림)이다. 전단 성분이 0이 되는 각에서 점은 가로축 위의 주값에 놓이고, a와 Ta가 나란해진다. 대각합과 행렬식은 θ와 무관하다.',
   init: function (api) {
     var st = { a: 30, b: -10, s: 20, th: 0, snap: 0 };
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 2.9 : (w < 900 ? 1.0 : 0.42); }, label: '돌린 요소의 변형력, 모어 원, 벡터 a와 Ta' });
@@ -126,6 +126,16 @@ Sims.register('mj-mohr-circle', {
       text('Ta', qx + Ta[0] * ru + (Ta[0] >= 0 ? 10 : -10), qy - Ta[1] * ru - 8, T.figRed, Ta[0] >= 0 ? 'left' : 'right', true);
       wrap('Ta와 타원(단위원의 상)은 1/' + fm(lam, 1) + '로 줄여 그림. a·Ta = T′₁₁, ê′₂·Ta = T′₁₂', b.x + 14, b.y + b.h - NH + 2, b.w - 28, T.figMuted);
       if (par) text('a ∥ Ta: a가 주축 (전단 성분 0)', b.x + 14, b.y + 46, T.figViolet, 'left', true, 13);
+      if (mid) {   // 남는 칸: 행렬 표
+        var bx = w / 2 + 18, by = h / 2 + 34;
+        text('T (θ = 0)', bx, by, T.figInk, 'left', true, 14);
+        text('[ ' + fm(st.a, 0) + ',  ' + fm(st.s, 0) + ' ]', bx + 8, by + 26, T.figInk, 'left', false, 14);
+        text('[ ' + fm(st.s, 0) + ',  ' + fm(st.b, 0) + ' ]', bx + 8, by + 48, T.figInk, 'left', false, 14);
+        text('T′ (θ = ' + fm(st.th) + '°)', bx, by + 88, T.figRed, 'left', true, 14);
+        text('[ ' + fm(R.p11) + ',  ' + fm(R.p12) + ' ]', bx + 8, by + 114, T.figInk, 'left', false, 14);
+        text('[ ' + fm(R.p12) + ',  ' + fm(R.p22) + ' ]', bx + 8, by + 136, T.figInk, 'left', false, 14);
+        wrap('T′ = RTRᵀ, R = [[cos θ, sin θ], [−sin θ, cos θ]]', bx, by + 176, w / 2 - 36, T.figMuted, 12);
+      }
       // 읽기 값
       rP.set(fm(R.p11) + ', ' + fm(R.p22) + ', ' + fm(R.p12));
       rL.set(P.r < 0.05 ? fm(P.m) + ' (중근, 모든 방향이 주축)' : fm(P.l1) + ' (θ = ' + fm(P.t1) + '°), ' + fm(P.l2) + ' (θ = ' + fm(P.t2) + '°)');

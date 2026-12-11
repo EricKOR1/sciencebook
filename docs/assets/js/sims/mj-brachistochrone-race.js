@@ -6,7 +6,7 @@ Sims.register('mj-brachistochrone-race', {
     var G = 9.80, SLOW = 0.4;
     var st = { L: 2.0, H: 1.0, mode: 'race', t: 0, done: false,
       user: [[0.12, 0.55], [0.32, 0.85], [0.58, 1.0], [0.8, 1.02]] };   // L, H에 대한 비율
-    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.3 : 0.56; }, label: '최속 강하선 경주: 다섯 철사와 구슬, 도착 시간 표' });
+    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.72 : 0.56; }, label: '최속 강하선 경주: 다섯 철사와 구슬, 도착 시간 표' });
     var ctx = cv.ctx, c = cv.canvas;
     var rFast = api.readout('가장 빠른 철사 ');
     var rCyc = api.readout('사이클로이드 ');
@@ -76,8 +76,8 @@ Sims.register('mj-brachistochrone-race', {
     function layout() {
       var w = cv.w, h = cv.h, narrow = w < 560;
       V.narrow = narrow;
-      V.plot = narrow ? { x: 12, y: 30, w: w - 24, h: h * 0.6 } : { x: 14, y: 30, w: w * 0.63, h: h - 50 };
-      V.tab = narrow ? { x: 12, y: 30 + h * 0.6 + 20, w: w - 24 } : { x: w * 0.63 + 34, y: 34, w: w * 0.37 - 46 };
+      V.plot = narrow ? { x: 12, y: 30, w: w - 24, h: h * 0.5 } : { x: 14, y: 30, w: w * 0.63, h: h - 50 };
+      V.tab = narrow ? { x: 12, y: 30 + h * 0.5 + 26, w: w - 24 } : { x: w * 0.63 + 34, y: 34, w: w * 0.37 - 46 };
       var xmax, ymax;
       if (st.mode === 'iso') { var a = st.H / 2; xmax = 2 * Math.PI * a; ymax = 2 * a; }
       else {

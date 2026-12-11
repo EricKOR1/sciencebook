@@ -525,3 +525,204 @@ $$
 4. 0 — 홀수 걸음으로는 출발한 칸으로 돌아올 수 없다.
 
 </details>
+
+### ⑤ 시간 변화 — 하이젠베르크 묘사와 중첩 상태
+
+#### 사다리 연산자의 운동 방정식
+
+「양자역학의 형식 체계」의 하이젠베르크 묘사에서 연산자는 $d\hat A/dt=(i/\hbar)[\hat H,\hat A]$ 를 따른다. ②의 교환자 $[\hat H,\hat{a}]=-\hbar\omega\hat{a}$ 를 넣으면
+
+$$
+\frac{d\hat{a}}{dt}=-i\omega\,\hat{a}\;\Rightarrow\;\hat{a}(t)=\hat{a}\,e^{-i\omega t},\qquad \hat{a}^\dagger(t)=\hat{a}^\dagger e^{i\omega t}
+$$
+
+연산자 방정식이 수의 방정식처럼 한 줄에 풀린다. $\hat x$, $\hat p$ 로 되돌리면
+
+$$
+\begin{aligned}
+\hat x(t)&=\hat x(0)\cos\omega t+\frac{\hat p(0)}{m\omega}\sin\omega t\\
+\hat p(t)&=\hat p(0)\cos\omega t-m\omega\,\hat x(0)\sin\omega t
+\end{aligned}
+$$
+
+고전역학 「진동」의 해와 글자 하나 다르지 않다. 어떤 상태에서 기댓값을 취해도
+
+$$
+\langle x\rangle(t)=\langle x\rangle_0\cos\omega t+\frac{\langle p\rangle_0}{m\omega}\sin\omega t
+$$
+
+이므로 **조화 진동자에서는 어떤 파동 묶음이든 중심이 정확히 고전 궤도를 따른다.** 「파동 함수와 슈뢰딩거 방정식」의 에렌페스트 정리에서 힘이 $x$ 의 1차 함수일 때만 그렇다고 했던 바로 그 경우이다. 분산도 $\sigma_x^2(t)=\langle\hat x(t)^2\rangle-\langle x\rangle^2$ 에 위 식을 넣으면 $\cos^2$, $\sin^2$, $\sin2\omega t$ 의 조합으로 주기 $\pi/\omega$ 마다 되돌아온다. 자유 입자처럼 끝없이 퍼지는 일은 없다. 모든 $E_n$ 이 $\tfrac12\hbar\omega$ 에 $\hbar\omega$ 의 정수배를 더한 값이어서, 주기 $2\pi/\omega$ 가 지나면 어떤 상태든 전체 위상 $e^{-i\pi}$ 만 빼고 처음으로 돌아온다.
+
+#### 예제 5 — 두 수 상태의 중첩
+
+덫 속 $\mathrm{^{40}Ca^+}$ 이온(예제 1, $x_0=15.9\ \mathrm{nm}$)을 $\lvert\Psi(0)\rangle=(\lvert0\rangle+\lvert1\rangle)/\sqrt2$ 로 준비했다. $\langle x\rangle(t)$ 와 $\sigma_x(t)$ 를 구하시오.
+
+**풀이** $\langle\hat{a}\rangle_0=\tfrac12\langle0\vert\hat{a}\vert1\rangle=\tfrac12$ 이므로 $\langle\hat{a}\rangle(t)=\tfrac12e^{-i\omega t}$.
+$\langle x\rangle=\dfrac{x_0}{\sqrt2}\cdot2\,\mathrm{Re}\langle\hat{a}\rangle=\dfrac{x_0}{\sqrt2}\cos\omega t$, 진폭 $11.2\ \mathrm{nm}$.
+$\langle x^2\rangle=\dfrac{x_0^2}{2}\big(2\,\mathrm{Re}\langle\hat{a}^2\rangle+2\langle N\rangle+1\big)=\dfrac{x_0^2}{2}(0+1+1)=x_0^2$ ($\hat{a}^2$ 은 두 칸을 바꾸므로 0).
+$\sigma_x^2=x_0^2\left(1-\tfrac12\cos^2\omega t\right)$: 양 끝($\cos=\pm1$)에서 $\sigma_x=x_0/\sqrt2=11.2\ \mathrm{nm}$, 가운데를 지날 때 $\sigma_x=x_0=15.9\ \mathrm{nm}$.
+
+**의미** 정상 상태 둘을 섞으면 확률 분포가 진동수 $\omega$ 로 왕복한다(「파동 함수와 슈뢰딩거 방정식」의 출렁이는 확률). 그러나 폭이 시간에 따라 바뀌고 진폭이 $x_0$ 보다 작아 '고전 입자'라 부르기는 어렵다. 폭을 바꾸지 않으면서 큰 진폭으로 왕복하는 상태를 찾는 것이 ⑥의 과제이다.
+
+<!-- 그림 요청: (|0⟩+|1⟩)/√2 상태의 시간 변화. 가로축 ξ(−4~4), |Ψ(ξ,t)|² = ½[ψ₀² + ψ₁² + 2ψ₀ψ₁cos ωt] 를 ωt = 0, π/2, π 세 시각에 세 색으로 겹쳐 그린다(ψ₀ = π^(−1/4)e^(−ξ²/2), ψ₁ = √2 π^(−1/4) ξ e^(−ξ²/2)). 각 곡선의 중심 ⟨ξ⟩ = 0.71, 0, −0.71 에 같은 색 세로 점선. -->
+
+#### ✔ 바로 확인
+
+1. 하이젠베르크 묘사에서 $\hat{a}^\dagger(t)$ 는?
+2. (O/X) 조화 진동자에서 $\langle x\rangle(t)$ 가 고전 궤도를 따르는 것은 특별한 처음 상태에서만이다.
+3. $\lvert\Psi(0)\rangle=\lvert2\rangle$ 이면 $\langle x\rangle(t)$ 는?
+
+<details>
+<summary>정답</summary>
+
+1. $\hat{a}^\dagger e^{i\omega t}$
+2. X — 연산자 $\hat x(t)$ 자체가 고전 해의 꼴이어서 모든 상태에서 그렇다.
+3. 언제나 0 — 정상 상태이고 $\langle2\vert\hat x\vert2\rangle=0$ 이다.
+
+</details>
+
+### ⑥ 결맞는 상태 Ⅰ — 내림 연산자의 고유 상태
+
+#### 정의와 수 상태 전개
+
+⑤에서 $\langle\hat{a}\rangle(t)=\langle\hat{a}\rangle_0e^{-i\omega t}$ 이고 $\langle x\rangle\propto\mathrm{Re}\langle\hat{a}\rangle$ 이었다. 진폭을 크게 하려면 $\lvert\langle\hat{a}\rangle\rvert$ 이 커야 하고, 폭을 작게 유지하려면 상태가 $\hat{a}$ 를 작용해도 '모양이 그대로'여야 한다. 그래서 다음 상태를 정의한다.
+
+> [!IMPORTANT]
+> **결맞는 상태(coherent state)**
+> $$
+> \hat{a}\lvert\alpha\rangle=\alpha\lvert\alpha\rangle,\qquad
+> \lvert\alpha\rangle=e^{-\lvert\alpha\rvert^2/2}\sum_{n=0}^{\infty}\frac{\alpha^n}{\sqrt{n!}}\lvert n\rangle
+> $$
+
+$\hat{a}$ 는 에르미트가 아니므로 고유값 $\alpha$ 는 어떤 복소수든 될 수 있다. 전개 계수 $c_n=\langle n\vert\alpha\rangle$ 은 $\langle n\vert\hat{a}\vert\alpha\rangle$ 을 두 가지로 계산해 얻는다. $\hat{a}$ 를 왼쪽 브라에 넘기면 $\langle n\vert\hat{a}=\sqrt{n+1}\langle n+1\vert$ 이므로
+
+$$
+\sqrt{n+1}\,c_{n+1}=\alpha\,c_n\;\Rightarrow\;c_n=\frac{\alpha^n}{\sqrt{n!}}c_0
+$$
+
+정규화 $\sum\lvert c_n\rvert^2=\lvert c_0\rvert^2e^{\lvert\alpha\rvert^2}=1$ 에서 $c_0=e^{-\lvert\alpha\rvert^2/2}$ 이다. $\alpha=0$ 이면 바닥 상태이다.
+
+#### 수 분포는 푸아송
+
+$$
+P(n)=\lvert c_n\rvert^2=e^{-\lvert\alpha\rvert^2}\frac{\lvert\alpha\rvert^{2n}}{n!},\qquad \langle n\rangle=\lvert\alpha\rvert^2,\qquad \sigma_n=\lvert\alpha\rvert
+$$
+
+디딤돌 4의 푸아송 분포이다. $\langle n\rangle$ 은 계산 없이도 나온다. $\langle\alpha\vert\hat{a}^\dagger\hat{a}\vert\alpha\rangle=(\hat{a}\lvert\alpha\rangle)^\dagger(\hat{a}\lvert\alpha\rangle)=\lvert\alpha\rvert^2$. 에너지는 $\langle H\rangle=\hbar\omega(\lvert\alpha\rvert^2+\tfrac12)$ 이고 그 퍼짐은 $\sigma_E=\hbar\omega\lvert\alpha\rvert$ 이므로 상대 퍼짐 $\sigma_E/\langle H\rangle\approx1/\lvert\alpha\rvert$ 은 진폭이 클수록 작아진다. 결맞는 상태는 에너지 고유 상태가 아니다.
+
+#### 최소 불확정성
+
+$\langle\alpha\vert\hat{a}^\dagger=\alpha^*\langle\alpha\vert$ 를 함께 쓰면 모든 기댓값이 $\alpha$, $\alpha^*$ 의 다항식이 된다. 정규 순서($\hat{a}^\dagger$ 를 왼쪽으로)로 바꾼 뒤 $\hat{a}\to\alpha$, $\hat{a}^\dagger\to\alpha^*$ 로 바꾸면 된다.
+
+$$
+\begin{aligned}
+\langle x\rangle&=\sqrt2\,x_0\,\mathrm{Re}\,\alpha,\qquad \langle p\rangle=\sqrt2\,\frac{\hbar}{x_0}\,\mathrm{Im}\,\alpha\\
+\langle x^2\rangle&=\frac{x_0^2}{2}\left(\alpha^2+\alpha^{*2}+2\lvert\alpha\rvert^2+1\right)=\langle x\rangle^2+\frac{x_0^2}{2}
+\end{aligned}
+$$
+
+따라서 $\sigma_x=x_0/\sqrt2$, 같은 계산으로 $\sigma_p=\hbar/(\sqrt2x_0)$, 곧 $\sigma_x\sigma_p=\hbar/2$ 이다. 결맞는 상태는 **바닥 상태와 똑같은 폭을 가진 채 중심만 $(\langle x\rangle,\langle p\rangle)$ 로 옮겨 놓은 최소 불확정성 상태**이다.
+
+> [!TIP]
+> 💡 **요령** — 결맞는 상태끼리는 직교하지 않는다. 위의 전개로 계산하면 $\lvert\langle\beta\vert\alpha\rangle\rvert^2=e^{-\lvert\alpha-\beta\rvert^2}$ 이다. 위상 공간에서 두 원판이 겹치는 정도라고 읽으면 된다. 중심이 $\lvert\alpha-\beta\rvert\gg1$ 만큼 떨어지면 사실상 직교한다.
+
+#### 예제 6 — 평균 4인 결맞는 상태
+
+$\alpha=2$ 인 결맞는 상태에서 (1) $P(n)$ 을 $n=0\sim7$ 에 대해 구하고, (2) $\langle H\rangle$, $\sigma_E$, (3) $\langle x\rangle$, $\langle p\rangle$, $\sigma_x$ 를 $x_0$, $\hbar/x_0$ 단위로 구하시오.
+
+**풀이**
+(1) $P(n)=e^{-4}4^n/n!$:
+
+| $n$ | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+|---|---|---|---|---|---|---|---|---|
+| $P(n)$ | 0.018 | 0.073 | 0.147 | 0.195 | 0.195 | 0.156 | 0.104 | 0.060 |
+
+(2) $\langle H\rangle=4.5\hbar\omega$, $\sigma_E=2\hbar\omega$.
+(3) $\langle x\rangle=2\sqrt2\,x_0=2.83x_0$, $\langle p\rangle=0$, $\sigma_x=0.707x_0$.
+
+**점검** 확률의 합은 $n\le7$ 까지 0.949, 나머지 5 % 는 $n\ge8$ 에 있다. $n=3$ 과 $n=4$ 의 확률이 같은 것은 $P(4)/P(3)=\lvert\alpha\rvert^2/4=1$ 이기 때문이다.
+
+<!-- 그림 요청: 수 상태 분포 비교. 가로축 n(0~12), 세로축 P(n)(0~0.25). 평균 4인 푸아송 분포 P(n) = e^(−4)4ⁿ/n! (결맞는 상태, 파란 막대)와 평균 4인 열적 분포 P(n) = (1/5)(4/5)ⁿ (주황 막대)를 나란히 그린다. 범례 "결맞는 상태 σₙ = 2", "열적 상태 σₙ = √20 ≈ 4.5". -->
+
+#### ✔ 바로 확인
+
+1. $\alpha=3i$ 인 결맞는 상태의 $\langle n\rangle$ 과 $\langle x\rangle$ 은?
+2. (O/X) 결맞는 상태 $\lvert\alpha\rangle$ ($\alpha\ne0$)은 에너지 고유 상태이다.
+3. 결맞는 상태의 $\sigma_x\sigma_p$ 는?
+
+<details>
+<summary>정답</summary>
+
+1. 9, 0 — $\langle x\rangle\propto\mathrm{Re}\,\alpha=0$ (대신 $\langle p\rangle=3\sqrt2\,\hbar/x_0$)
+2. X — 여러 $\lvert n\rangle$ 의 중첩이며 에너지가 $\hbar\omega\lvert\alpha\rvert$ 만큼 퍼져 있다.
+3. $\hbar/2$ (최소)
+
+</details>
+
+### ⑦ 결맞는 상태 Ⅱ — 퍼지지 않는 묶음과 고전 진동
+
+#### 시간 변화
+
+각 성분에 $e^{-iE_nt/\hbar}=e^{-i\omega t/2}e^{-in\omega t}$ 를 곱하면 $\alpha^n$ 이 $(\alpha e^{-i\omega t})^n$ 으로 바뀔 뿐이다.
+
+$$
+\lvert\Psi(t)\rangle=e^{-i\omega t/2}\,\big\lvert\alpha e^{-i\omega t}\big\rangle
+$$
+
+**결맞는 상태는 시간이 지나도 결맞는 상태이다.** 복소수 $\alpha$ 가 복소 평면에서 시계 방향으로 각속도 $\omega$ 로 돌 뿐이고, 폭 $x_0/\sqrt2$ 는 변하지 않는다. $\alpha=\lvert\alpha\rvert e^{i\varphi_0}$ 로 쓰면
+
+$$
+\langle x\rangle(t)=\sqrt2\,x_0\lvert\alpha\rvert\cos(\omega t-\varphi_0),\qquad
+\langle p\rangle(t)=-m\omega\sqrt2\,x_0\lvert\alpha\rvert\sin(\omega t-\varphi_0)
+$$
+
+#### 고전 진동자와의 대응
+
+고전역학 「진동」의 진폭 $A$ 와 복소 진폭 $\tilde A$ ($x=\mathrm{Re}[\tilde Ae^{i\omega t}]$)와 비교하면
+
+$$
+A=\sqrt2\,x_0\lvert\alpha\rvert,\qquad \tilde A=\sqrt2\,x_0\,\alpha^*,\qquad \tfrac12m\omega^2A^2=\hbar\omega\lvert\alpha\rvert^2
+$$
+
+이다. 고전 에너지는 $\langle H\rangle$ 에서 영점 에너지를 뺀 것과 같다. 위상 공간 $(x,p)$ 에서 결맞는 상태는 고전 타원 위를 시계 방향으로 도는 '불확정성 원판'이다. 원판의 크기($\sigma_x\sigma_p=\hbar/2$)는 타원의 크기와 무관하므로, 에너지가 커질수록 원판은 상대적으로 점이 되고 상태는 고전 궤도와 구별할 수 없어진다.
+
+#### 파동 함수
+
+$\hat{a}\lvert\alpha\rangle=\alpha\lvert\alpha\rangle$ 을 위치 표현으로 쓰면 $(\xi+d/d\xi)\psi=\sqrt2\alpha\psi$ 이고, $\alpha=a+ib$ 로 두어 풀면
+
+$$
+\psi_\alpha(\xi)=Ce^{-\xi^2/2+\sqrt2\alpha\xi}=C'\exp\!\left[-\frac{(\xi-\sqrt2a)^2}{2}+i\sqrt2\,b\,\xi\right]
+$$
+
+중심 $\xi_c=\sqrt2a$ 에 놓인 바닥 상태 폭의 가우스 묶음에, 운동량 $\sqrt2b\,\hbar/x_0$ 를 주는 평면파 인자가 곱해진 꼴이다. 결맞는 상태는 바닥 상태를 위상 공간에서 평행 이동한 것이며, 이 이동을 하는 유니터리 연산자가 **변위 연산자** $\hat D(\alpha)=\exp(\alpha\hat{a}^\dagger-\alpha^*\hat{a})$, $\lvert\alpha\rangle=\hat D(\alpha)\lvert0\rangle$ 이다. ⑨에서 전기장이 바로 이 이동을 일으킨다.
+
+<!-- 그림 요청: 결맞는 상태의 왕복. 위 칸: 가로축 ξ(−5~5), 포물선 ξ²/2 위에 α = 2 인 결맞는 상태의 |ψ|² = π^(−1/2) exp[−(ξ − 2√2 cos ωt)²] 를 ωt = 0, π/2, π, 3π/2 네 시각에 그린다(중심 2.83, 0, −2.83, 0; 모양은 모두 같다). 아래 칸: 위상 공간(가로 ⟨ξ⟩, 세로 ⟨p⟩x₀/ħ, 범위 −4~4)에 반지름 2.83 인 원 궤도와, 그 위 네 시각의 위치에 반지름 0.71 인 불확정성 원판, 시계 방향 화살표. -->
+
+<!-- 시뮬레이션 요청: 결맞는 상태와 중첩 상태의 시간 변화. 모드 ① 결맞는 상태: |α|(0~4)와 위상을 바꾸면 포물선 퍼텐셜 속 |Ψ(x,t)|² 가 모양을 유지하며 왕복하고, 옆 칸에 위상 공간의 불확정성 원판이 원을 돈다. 아래 막대그래프에 수 상태 분포 P(n)(푸아송)과 평균 |α|². 모드 ② 수 상태의 임의 중첩: c₀~c₄ 의 크기를 슬라이더로 정하면 같은 그림에서 폭이 바뀌며 출렁이는 모습과 ⟨x⟩(t)(고전 궤도와 비교)를 보여 준다. 모드 ③ "질량 키우기": m 을 10의 거듭제곱으로 늘리면 같은 진폭에서 원판이 궤도에 비해 점점 작아진다. -->
+
+#### 예제 7 — 용수철에 매단 물체는 얼마나 '결맞는' 상태인가
+
+고전역학 「진동」의 예제 1(질량 $0.200\ \mathrm{kg}$, $\omega=20.0\ \mathrm{rad/s}$, 진폭 $A=0.0500\ \mathrm{m}$, $E=0.100\ \mathrm{J}$)의 물체를 결맞는 상태로 본다. $\langle n\rangle$, $\lvert\alpha\rvert$, $\sigma_x$, $\sigma_x/A$, $\sigma_E/E$ 를 구하시오.
+
+**풀이**
+$\langle n\rangle\approx E/\hbar\omega=0.100/(1.055\times10^{-34}\times20.0)=4.74\times10^{31}$, $\lvert\alpha\rvert=6.88\times10^{15}$.
+$x_0=\sqrt{\hbar/m\omega}=\sqrt{1.055\times10^{-34}/4.00}=5.14\times10^{-18}\ \mathrm{m}$, $\sigma_x=x_0/\sqrt2=3.63\times10^{-18}\ \mathrm{m}$.
+$\sigma_x/A=7.3\times10^{-17}$, $\sigma_E/E\approx1/\lvert\alpha\rvert=1.5\times10^{-16}$.
+**점검** $A=\sqrt2x_0\lvert\alpha\rvert=\sqrt2\times5.14\times10^{-18}\times6.88\times10^{15}=0.0500\ \mathrm{m}$ 로 맞는다.
+
+**의미** 위치의 양자 퍼짐은 양성자 크기($10^{-15}\ \mathrm{m}$)보다 천 배 작다. 거시 진동자에서 양자 효과가 보이지 않는 것은 양자역학이 틀려서가 아니라, 결맞는 상태의 원판이 궤도에 비해 $10^{-16}$ 배로 작기 때문이다. 실제 물체는 주위와의 상호작용 때문에 결맞는 상태보다 훨씬 '열적인' 혼합 상태에 있다(「산란 이론과 양자역학의 기초 문제」의 결어긋남).
+
+#### ✔ 바로 확인
+
+1. $t=0$ 에 $\alpha=2$ 이면 반 주기 뒤의 $\alpha$ 는?
+2. (O/X) 결맞는 상태의 파동 묶음은 시간이 지나면 자유 입자처럼 퍼진다.
+3. 고전 진폭 $A$ 와 $\lvert\alpha\rvert$ 의 관계를 쓰시오.
+
+<details>
+<summary>정답</summary>
+
+1. $-2$ — $\alpha e^{-i\pi}$.
+2. X — 늘 결맞는 상태이고 폭 $x_0/\sqrt2$ 가 그대로이다.
+3. $A=\sqrt2\,x_0\lvert\alpha\rvert$
+
+</details>

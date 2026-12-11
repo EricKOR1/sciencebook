@@ -12,7 +12,7 @@ Sims.register('mj-dielectric-sphere', {
     var rPole = api.readout('극 바로 바깥의 장 / E₀ ');
     var rEq = api.readout('적도 바로 바깥의 장 / E₀ ');
 
-    api.slider({ id: 'mj-dielectric-sphere-er', label: '비유전율 εr (로그 눈금)', min: 0, max: 2, step: 0.005, value: st.lg,
+    api.slider({ id: 'mj-dielectric-sphere-er', label: '비유전율 εr (로그 눈금)', min: 0, max: 2, step: 0.001, value: st.lg,
       format: function (v) { var e = Math.pow(10, v); return e < 10 ? e.toFixed(2) : e.toFixed(1); }, onInput: function (v) { st.lg = v; draw(); } });
     var g1 = api.group();
     var bS = api.button('유전체 구', function () { st.mode = 'sphere'; sync(); draw(); }, { parent: g1, toggle: true, pressed: true });
