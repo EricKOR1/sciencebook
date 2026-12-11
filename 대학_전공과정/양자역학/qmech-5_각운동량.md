@@ -111,7 +111,10 @@ flowchart LR
 수학 도구 9 '레비-치비타 기호'에서 $\epsilon_{ijk}$ 를 익혔다. $(i,j,k)$ 가 $(1,2,3)$ 의 짝수 순열이면 $+1$, 홀수 순열이면 $-1$, 같은 첨자가 있으면 0이다. 반복되는 첨자는 1~3에 대해 더한다(합 규약).
 
 $$
-(\mathbf A\times\mathbf B)_i=\epsilon_{ijk}A_jB_k,\qquad \epsilon_{ijk}\epsilon_{ilm}=\delta_{jl}\delta_{km}-\delta_{jm}\delta_{kl}
+\begin{aligned}
+(\mathbf A\times\mathbf B)_i&=\epsilon_{ijk}A_jB_k\\
+\epsilon_{ijk}\epsilon_{ilm}&=\delta_{jl}\delta_{km}-\delta_{jm}\delta_{kl}
+\end{aligned}
 $$
 
 이 단원에서는 $\hat L_i=\epsilon_{ijk}\hat x_j\hat p_k$ 로 쓴다. $\hat x_j$ 와 $\hat p_k$ 는 $j\ne k$ 이면 교환하고, $\epsilon_{ijk}$ 는 $j=k$ 이면 0이므로 곱의 순서를 걱정할 필요가 없다. 그래서 $\hat{\mathbf L}$ 은 에르미트 연산자이다.
@@ -146,7 +149,10 @@ $[\hat A,\hat B]=i\hat C$ 이고 $\hat C$ 가 $\hat B$ 와 교환하지 않을 �
 $x=r\sin\theta\cos\phi$, $y=r\sin\theta\sin\phi$, $z=r\cos\theta$ 이다. 연쇄 법칙(수학 도구 1)으로 $\partial/\partial\phi$ 를 직교 좌표의 미분으로 쓰면
 
 $$
-\frac{\partial}{\partial\phi}=\frac{\partial x}{\partial\phi}\frac{\partial}{\partial x}+\frac{\partial y}{\partial\phi}\frac{\partial}{\partial y}+\frac{\partial z}{\partial\phi}\frac{\partial}{\partial z}=-y\frac{\partial}{\partial x}+x\frac{\partial}{\partial y}
+\begin{aligned}
+\frac{\partial}{\partial\phi}&=\frac{\partial x}{\partial\phi}\frac{\partial}{\partial x}+\frac{\partial y}{\partial\phi}\frac{\partial}{\partial y}+\frac{\partial z}{\partial\phi}\frac{\partial}{\partial z}\\
+&=-y\frac{\partial}{\partial x}+x\frac{\partial}{\partial y}
+\end{aligned}
 $$
 
 이다. 이 결과 하나가 $\hat L_z=-i\hbar(x\partial_y-y\partial_x)=-i\hbar\,\partial/\partial\phi$ 를 준다. ④에서 같은 방법으로 $\hat L_x$, $\hat L_y$ 를 바꾼다. 거꾸로 직교 좌표의 미분을 구면 좌표로 쓰는 공식은 수학 도구 9 '곡선 좌표계'의 척도 인자로 얻는다. 기울기 연산자는
@@ -190,8 +196,10 @@ $(A_k)_{ij}=-\epsilon_{kij}$ 로 정의하면 $A_z$ 가 위의 행렬과 같음�
 고전 각운동량 $\mathbf L=\mathbf r\times\mathbf p$ 에서 $\mathbf r$, $\mathbf p$ 를 연산자로 바꾼다.
 
 $$
-\hat L_i=\epsilon_{ijk}\hat x_j\hat p_k,\qquad
-\hat L_z=\hat x\hat p_y-\hat y\hat p_x=-i\hbar\left(x\frac{\partial}{\partial y}-y\frac{\partial}{\partial x}\right)
+\begin{aligned}
+\hat L_i&=\epsilon_{ijk}\hat x_j\hat p_k\\
+\hat L_z&=\hat x\hat p_y-\hat y\hat p_x=-i\hbar\left(x\frac{\partial}{\partial y}-y\frac{\partial}{\partial x}\right)
+\end{aligned}
 $$
 
 디딤돌 1에서 보았듯 곱 안의 두 연산자는 늘 교환하므로 $\hat L_i^\dagger=\epsilon_{ijk}\hat p_k\hat x_j=\hat L_i$, 각 성분은 에르미트이다. 먼저 위치·운동량과의 교환자를 구한다. $[\hat p_k,\hat x_l]=-i\hbar\delta_{kl}$ 이므로
@@ -324,7 +332,8 @@ $$
 
 $$
 \begin{aligned}
-[\hat J_z,\hat J_\pm]&=[\hat J_z,\hat J_x]\pm i[\hat J_z,\hat J_y]=i\hbar\hat J_y\pm\hbar\hat J_x=\pm\hbar\hat J_\pm\\
+[\hat J_z,\hat J_\pm]&=[\hat J_z,\hat J_x]\pm i[\hat J_z,\hat J_y]\\
+&=i\hbar\hat J_y\pm\hbar\hat J_x=\pm\hbar\hat J_\pm\\
 [\hat J_+,\hat J_-]&=-2i[\hat J_x,\hat J_y]=2\hbar\hat J_z,\qquad [\hat J^2,\hat J_\pm]=0
 \end{aligned}
 $$
@@ -338,7 +347,10 @@ $$
 이다. 이 네 줄이 이 단원 대수의 전부이다. 첫 줄의 뜻은 양자역학 4의 $[\hat N,\hat a^\dagger]=\hat a^\dagger$ 와 같다.
 
 $$
-\hat J_z\left(\hat J_\pm\lvert\lambda,m\rangle\right)=\left(\hat J_\pm\hat J_z\pm\hbar\hat J_\pm\right)\lvert\lambda,m\rangle=(m\pm1)\hbar\left(\hat J_\pm\lvert\lambda,m\rangle\right)
+\begin{aligned}
+\hat J_z\left(\hat J_\pm\lvert\lambda,m\rangle\right)&=\left(\hat J_\pm\hat J_z\pm\hbar\hat J_\pm\right)\lvert\lambda,m\rangle\\
+&=(m\pm1)\hbar\left(\hat J_\pm\lvert\lambda,m\rangle\right)
+\end{aligned}
 $$
 
 $\hat J_+$ 는 $m$ 을 1 올리고 $\hat J_-$ 는 1 내린다. $[\hat J^2,\hat J_\pm]=0$ 이므로 $\lambda$ 는 그대로이다. 각운동량 벡터의 길이는 그대로 두고 $z$ 성분만 한 칸씩 바꾸는 연산자이다.
@@ -390,7 +402,10 @@ $$
 $\lambda$ 가 같은 사다리에서 $\hat J_+$ 를 거듭 써서 $m$ 을 계속 올리면 언젠가 이 부등식이 깨진다. 이것을 피하는 유일한 길은 어떤 꼭대기 $m=j$ 에서 $\hat J_+\lvert\lambda,j\rangle=0$ 이 되는 것이다. 그러면 $\hat J_-\hat J_+\lvert\lambda,j\rangle=0$ 이고, ②의 공식으로
 
 $$
-0=\left(\hat J^2-\hat J_z^2-\hbar\hat J_z\right)\lvert\lambda,j\rangle=\hbar^2(\lambda-j^2-j)\lvert\lambda,j\rangle\ \Rightarrow\ \lambda=j(j+1)
+\begin{aligned}
+0&=\left(\hat J^2-\hat J_z^2-\hbar\hat J_z\right)\lvert\lambda,j\rangle\\
+&=\hbar^2(\lambda-j^2-j)\lvert\lambda,j\rangle\ \Rightarrow\ \lambda=j(j+1)
+\end{aligned}
 $$
 
 같은 논리로 바닥 $m=j'$ 에서 $\hat J_-\lvert\lambda,j'\rangle=0$ 이고, $\hat J_+\hat J_-=\hat J^2-\hat J_z^2+\hbar\hat J_z$ 에서 $\lambda=j'(j'-1)$ 이다. 두 식을 같게 놓으면 $j(j+1)=j'(j'-1)$, 곧 $(j+j')(j-j'+1)=0$ 이다. $j'\le j$ 이므로 $j'=-j$ 이다. 바닥에서 꼭대기까지 $\hat J_+$ 로 정수 번($N$ 번) 올라가야 하므로 $j-(-j)=2j=N$ 이다.
@@ -432,7 +447,10 @@ $$
 예제 3의 표현을 쓰면 $\lvert j,m\rangle$ 에서
 
 $$
-\langle J_x^2\rangle=\tfrac14\langle\hat J_+\hat J_-+\hat J_-\hat J_+\rangle=\tfrac14\left(\lvert C_-\rvert^2+\lvert C_+\rvert^2\right)=\tfrac12\hbar^2\left[j(j+1)-m^2\right]
+\begin{aligned}
+\langle J_x^2\rangle&=\tfrac14\langle\hat J_+\hat J_-+\hat J_-\hat J_+\rangle=\tfrac14\left(\lvert C_-\rvert^2+\lvert C_+\rvert^2\right)\\
+&=\tfrac12\hbar^2\left[j(j+1)-m^2\right]
+\end{aligned}
 $$
 
 이고 $\langle J_y^2\rangle$ 도 같다. $\langle J_x\rangle=0$ 이므로 $\sigma_{J_x}=\sigma_{J_y}=\hbar\sqrt{[j(j+1)-m^2]/2}$ 이다. 양자역학 3의 일반화된 불확정성 원리 $\sigma_A\sigma_B\ge\tfrac12\lvert\langle[\hat A,\hat B]\rangle\rvert$ 를 각운동량에 쓰면
@@ -635,7 +653,10 @@ s, d 오비탈은 짝, p, f 오비탈은 홀이다. 이 홀짝성이 전기 쌍�
 함수를 $a$ 만큼 옮긴 것은 $\psi(x-a)$ 이다. 테일러 급수로 쓰면
 
 $$
-\psi(x-a)=\sum_n\frac{(-a)^n}{n!}\frac{d^n\psi}{dx^n}=e^{-a\,d/dx}\psi=e^{-ia\hat p/\hbar}\psi(x)
+\begin{aligned}
+\psi(x-a)&=\sum_n\frac{(-a)^n}{n!}\frac{d^n\psi}{dx^n}\\
+&=e^{-a\,d/dx}\psi=e^{-ia\hat p/\hbar}\psi(x)
+\end{aligned}
 $$
 
 이다. 운동량은 평행 이동을 만드는 연산자, 곧 **평행 이동의 생성원(generator)** 이다. 같은 일을 회전에 한다. 상태를 회전 $R$ 만큼 돌린 새 파동 함수는 '돌린 뒤 $\mathbf r$ 에 있는 값 = 돌리기 전 $R^{-1}\mathbf r$ 에 있던 값'이므로 $\psi'(\mathbf r)=\psi(R^{-1}\mathbf r)$ 이다. $z$ 축 둘레 작은 각 $\epsilon$ 이면 $R^{-1}\mathbf r=(x+\epsilon y,\ y-\epsilon x,\ z)$ 이고
@@ -657,7 +678,10 @@ $$
 $x$ 축 둘레로 $\epsilon$, $y$ 축 둘레로 $\epsilon$ 돌린 뒤 차례로 되돌리는 회전 $R_x(\epsilon)R_y(\epsilon)R_x(-\epsilon)R_y(-\epsilon)$ 을 생각하자. 순서가 상관없다면 제자리로 돌아오겠지만, 회전 행렬을 2차까지 전개하면(디딤돌 4의 $[A_x,A_y]=A_z$)
 
 $$
-R_x(\epsilon)R_y(\epsilon)R_x(-\epsilon)R_y(-\epsilon)=1+\epsilon^2[A_x,A_y]+O(\epsilon^3)=R_z(\epsilon^2)+O(\epsilon^3)
+\begin{aligned}
+R_x(\epsilon)R_y(\epsilon)R_x(-\epsilon)R_y(-\epsilon)&=1+\epsilon^2[A_x,A_y]+O(\epsilon^3)\\
+&=R_z(\epsilon^2)+O(\epsilon^3)
+\end{aligned}
 $$
 
 이다(검산: $\epsilon=10^{-3}$ 에서 차이 $5\times10^{-10}$, 곧 $\epsilon^3$ 차수). 위에서 $\psi'(\mathbf r)=\psi(R^{-1}\mathbf r)$ 로 정한 **능동 회전**에서는 $\hat U(R_1)\hat U(R_2)\psi(\mathbf r)=\psi(R_2^{-1}R_1^{-1}\mathbf r)=\hat U(R_1R_2)\psi(\mathbf r)$ 이므로, 상태 공간의 회전 연산자도 회전 행렬과 같은 곱셈을 따른다. 생성원끼리는 $R=e^{\epsilon A}\leftrightarrow\hat U=e^{-i\epsilon\hat J/\hbar}$, 곧 $A_k\leftrightarrow-i\hat J_k/\hbar$ 로 대응한다(디딤 예제 4의 $\hat J_k=i\hbar A_k$). 그러므로 $\hat U=e^{-i\epsilon\hat J/\hbar}$ 를 2차까지 넣는다.
@@ -702,7 +726,10 @@ $Y_1^0$ ($\mathrm p_z$) 상태를 $y$ 축 둘레로 $\beta$ 만큼 돌렸다. �
 **풀이** 각 부분이 $\cos\theta=z/r$ 에 비례하는 함수를 돌리면, 엽의 방향이 $z$ 축에서 $x$ 쪽으로 $\beta$ 기운 $(\sin\beta,0,\cos\beta)$ 가 된다. 새 함수는 $(x\sin\beta+z\cos\beta)/r$ 에 비례한다. 예제 8의 전개를 쓰면
 
 $$
-\frac{x\sin\beta+z\cos\beta}{r}=\sqrt{\frac{4\pi}{3}}\left[\cos\beta\,Y_1^0+\frac{\sin\beta}{\sqrt2}\left(Y_1^{-1}-Y_1^1\right)\right]
+\begin{aligned}
+&\frac{x\sin\beta+z\cos\beta}{r}\\
+&=\sqrt{\frac{4\pi}{3}}\left[\cos\beta\,Y_1^0+\frac{\sin\beta}{\sqrt2}\left(Y_1^{-1}-Y_1^1\right)\right]
+\end{aligned}
 $$
 
 확률은 $m=0$: $\cos^2\beta$, $m=\pm1$: 각각 $\tfrac12\sin^2\beta$ 이다.
@@ -794,7 +821,11 @@ $j=1$ 계가 $\lvert1,1\rangle$ 에 있다. (1) $\hat J_x$ 의 고유값과 정�
 **풀이** (1) $\hat J_x$ 행렬의 특성 방정식 $-\lambda(\lambda^2-\hbar^2)=0$ 에서 $\lambda=\hbar,0,-\hbar$. 고유 벡터(위 기저의 성분)는
 
 $$
-\lambda=\hbar:\ \tfrac12(1,\sqrt2,1),\qquad \lambda=0:\ \tfrac{1}{\sqrt2}(1,0,-1),\qquad \lambda=-\hbar:\ \tfrac12(1,-\sqrt2,1)
+\begin{aligned}
+\lambda=\hbar&:\ \tfrac12(1,\sqrt2,1)\\
+\lambda=0&:\ \tfrac{1}{\sqrt2}(1,0,-1)\\
+\lambda=-\hbar&:\ \tfrac12(1,-\sqrt2,1)
+\end{aligned}
 $$
 
 (2) $\lvert1,1\rangle=(1,0,0)$ 과의 겹침의 제곱은 $\tfrac14,\ \tfrac12,\ \tfrac14$. $\langle J_x\rangle=\hbar(\tfrac14-\tfrac14)=0$.
@@ -825,7 +856,10 @@ $$
 결합 길이가 고정된 이원자 분자의 회전 에너지는 고전적으로 $L^2/2I$ ($I=\mu r_\mathrm e^2$) 이다. 연산자로 바꾸면 $\hat H=\hat L^2/2I$ 이고, ③에서 이미 $\hat L^2$ 의 고유값을 알고 있다.
 
 $$
-E_J=\frac{\hbar^2}{2I}J(J+1)=hc\tilde BJ(J+1),\qquad \tilde B=\frac{\hbar}{4\pi cI},\qquad g_J=2J+1
+\begin{aligned}
+E_J&=\frac{\hbar^2}{2I}J(J+1)=hc\tilde BJ(J+1)\\
+\tilde B&=\frac{\hbar}{4\pi cI},\qquad g_J=2J+1
+\end{aligned}
 $$
 
 물리화학 8에서 연관 르장드르 방정식을 풀어 얻은 결과를 미분방정식 없이 한 줄로 얻었다. 고유 함수가 구면 조화 함수라는 것은 ④가 말해 준다. 회전 스펙트럼의 선택 규칙 $\Delta J=\pm1$ 과 선 위치 $\tilde\nu=2\tilde B(J+1)$ 은 물리화학 10 '회전 분광학'에서 다루었다. 여기서는 강체 모형을 넘어서는 두 가지를 각운동량의 눈으로 유도한다.
@@ -917,7 +951,12 @@ CH₃F 의 회전 상수는 약 $\tilde A=5.18\ \mathrm{cm^{-1}}$, $\tilde B=0.8
 
 $\mathrm H_2$ 의 바닥 진동 상태 회전 상수는 약 $\tilde B=59.3\ \mathrm{cm^{-1}}$ 이다(물리화학 8 표의 60.9 cm⁻¹ 는 평형 결합 길이로 계산한 값이다. 영점 진동 때문에 $1/r^2$ 의 평균이 $1/r_\mathrm e^2$ 보다 작아 실제 회전 상수가 조금 작다). 오르토와 파라가 서로 바뀌어 평형에 이르렀다면 77 K 에서 파라수소의 분율은? ($hc/k_\mathrm B=1.4388\ \mathrm{cm\cdot K}$)
 
-**풀이** $x=hc\tilde B/k_\mathrm BT=59.3\times1.4388/77=1.108$. 파라 분율 $=\dfrac{\sum_{J\text{ 짝}}(2J+1)e^{-xJ(J+1)}}{\sum_{J\text{ 짝}}(2J+1)e^{-xJ(J+1)}+3\sum_{J\text{ 홀}}(2J+1)e^{-xJ(J+1)}}$.
+**풀이** $x=hc\tilde B/k_\mathrm BT=59.3\times1.4388/77=1.108$. 짝수 $J$ 와 홀수 $J$ 의 합을 $S_\text{짝}=\sum_{J\text{ 짝}}(2J+1)e^{-xJ(J+1)}$, $S_\text{홀}$ 로 쓰면 핵스핀 무게 1 : 3 을 넣어
+
+$$
+\text{파라 분율}=\frac{S_\text{짝}}{S_\text{짝}+3S_\text{홀}}
+$$
+
 짝수 합: $1+5e^{-6.65}+\dots=1+0.0065=1.0065$. 홀수 합: $3e^{-2.216}+7e^{-13.3}+\dots=0.327$. 분율 $=1.0065/(1.0065+0.982)=0.506$, 약 51 %.
 
 **의미** 실온에서는 $3:1$ 무게만 남아 파라가 25 % 이지만(정상 수소), 77 K 에서는 절반, 20 K 에서는 99.8 % 가 파라이다. 냉각하면 오르토가 파라로 바뀌며 $J=1\to0$ 에너지를 내놓는데, 이 변환은 촉매 없이는 매우 느리다. STEP 6 사례 1이 이 사실이 액체 수소 저장에서 왜 중요한지 보여 준다.
@@ -976,7 +1015,10 @@ $\mathrm H_2$ 의 바닥 진동 상태 회전 상수는 약 $\tilde B=59.3\ \mat
 양자역학 4의 진동자 둘($\hat a_1$, $\hat a_2$)로 각운동량을 만들 수 있다.
 
 $$
-\hat J_+=\hbar\hat a_1^\dagger\hat a_2,\qquad \hat J_-=\hbar\hat a_2^\dagger\hat a_1,\qquad \hat J_z=\frac{\hbar}{2}\left(\hat a_1^\dagger\hat a_1-\hat a_2^\dagger\hat a_2\right)
+\begin{aligned}
+\hat J_+&=\hbar\hat a_1^\dagger\hat a_2,\qquad \hat J_-=\hbar\hat a_2^\dagger\hat a_1\\
+\hat J_z&=\frac{\hbar}{2}\left(\hat a_1^\dagger\hat a_1-\hat a_2^\dagger\hat a_2\right)
+\end{aligned}
 $$
 
 $[\hat a_i,\hat a_j^\dagger]=\delta_{ij}$ 만으로 이 셋이 각운동량 교환 관계를 만족함을 확인할 수 있다. 진동 양자가 모두 $n_1+n_2=N$ 개이면 $j=N/2$, $m=(n_1-n_2)/2$ 이다. 양자를 한쪽 진동자에서 다른 쪽으로 하나 옮기는 것이 사다리이고, $N$ 이 홀수이면 반정수 $j$ 가 저절로 나온다. 두 진동자의 물리적 정체가 무엇이든(빛의 두 편광, 이중 우물의 두 자리에 있는 보스 원자) 그 계는 각운동량처럼 행동한다. 그래서 편광 광학과 보스–아인슈타인 응축의 간섭계가 '스핀'의 언어로 기술된다. 2차원 등방 진동자의 축퇴 준위가 $\hat L_z$ 의 고유값 $N,N-2,\dots,-N$ 으로 갈리는 것(문제 16)도 같은 구조이다.

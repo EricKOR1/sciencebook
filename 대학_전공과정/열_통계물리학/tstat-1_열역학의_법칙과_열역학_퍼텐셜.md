@@ -168,7 +168,7 @@ $$
 
 **연습 2** $f(x,y)=x^2y/(x+y)$는 몇 차 동차 함수인가? 오일러 정리를 확인하시오.
 
-**풀이** $f(\lambda x,\lambda y)=\lambda^3x^2y/(\lambda(x+y))=\lambda^2f$이므로 2차이다. $x f_x+y f_y=\dfrac{x(2xy(x+y)-x^2y)+y(x^2(x+y)-x^2y)}{(x+y)^2}=\dfrac{2x^2y(x+y)}{(x+y)^2}=2f$.
+**풀이** $f(\lambda x,\lambda y)=\lambda^3x^2y/(\lambda(x+y))=\lambda^2f$이므로 2차이다. 직접 미분하면 $f_x=(x^2y+2xy^2)/(x+y)^2$, $f_y=x^3/(x+y)^2$이고, $xf_x+yf_y=2x^2y(x+y)/(x+y)^2=2f$이다.
 
 ### 디딤돌 4. 2차 형식의 양의 정부호 — 최솟값의 2차 조건
 
