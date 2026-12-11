@@ -165,3 +165,246 @@ $j=1$ 에서 $\langle1,1\vert\hat J_x\vert1,0\rangle$ 을 구하시오.
 ---
 
 ## STEP 3. 📘 핵심 개념
+
+### ① 슈테른–게를라흐 실험과 스핀 1/2
+
+물리화학 8 '스핀과 슈테른–게를라흐 실험'에서 은 원자 빔의 두 갈래와 그 해석($s=\tfrac12$)을 보았다. 여기서는 장치 속에서 원자가 받는 힘을 양자역학으로 유도하고, "두 갈래"라는 관측이 상태 공간에 대해 무엇을 말하는지 정확히 읽는다.
+
+#### 장치 속의 해밀토니안과 힘
+
+자기 모멘트 $\hat{\boldsymbol\mu}$ 를 가진 중성 원자가 자기장 $\mathbf B(\mathbf r)$ 속에 있으면 해밀토니안은 $\hat H=\hat{\mathbf p}^2/2m-\hat{\boldsymbol\mu}\cdot\mathbf B(\hat{\mathbf r})$ 이다(전자기학 5의 $U=-\mathbf m\cdot\mathbf B$ 를 연산자로 옮긴 것). 날 모양 자석 사이의 장을 빔이 지나는 곳 근처에서 1차까지 쓰자. 가운데에서 $\mathbf B\approx B_0\hat{\mathbf z}$ 이고 세기가 $z$ 방향으로 기울기 $G=\partial B_z/\partial z$ 를 가진다. $\nabla\cdot\mathbf B=0$ 이므로 다른 성분도 반드시 생긴다. 가장 간단한 꼴은
+
+$$
+\mathbf B\approx -Gx\,\hat{\mathbf x}+(B_0+Gz)\,\hat{\mathbf z}
+$$
+
+이다. 양자역학 1 '에렌페스트 정리'처럼 운동량의 기댓값은 $d\langle\hat{\mathbf p}\rangle/dt=\langle\nabla(\hat{\boldsymbol\mu}\cdot\mathbf B)\rangle$ 를 따른다. 성분으로 쓰면
+
+$$
+\begin{aligned}
+\frac{d\langle\hat p_z\rangle}{dt}&=G\langle\hat\mu_z\rangle\\
+\frac{d\langle\hat p_x\rangle}{dt}&=-G\langle\hat\mu_x\rangle
+\end{aligned}
+$$
+
+이다. 둘째 식이 문제처럼 보이지만, 큰 $B_0$ 속에서 $\hat\mu_x$ 는 ⑤의 라모어 세차로 초당 $10^{10}$ 번 가까이 부호를 바꾸므로 평균이 0이 된다. 통과 시간($10^{-4}$ s 정도) 동안 남는 힘은 $z$ 성분 $G\hat\mu_z$ 뿐이다. 그래서 장치는 $\hat\mu_z$, 곧 $\hat S_z$ 를 잰다.
+
+#### 두 갈래가 말하는 것
+
+$\hat{\boldsymbol\mu}=\gamma\hat{\mathbf S}$ 이므로 힘은 $G\gamma\hat S_z$ 이고, $\hat S_z$ 의 고유값 $m_s\hbar$ 마다 서로 다른 힘을 받는다. 자국이 정확히 두 개라는 것은 $\hat S_z$ 의 고유값이 둘, 곧 $2s+1=2$ 라는 뜻이다. 「각운동량」의 사다리에서 이 조건은 $s=\tfrac12$, $m_s=\pm\tfrac12$ 를 고른다.
+
+$$
+\begin{aligned}
+\hat S^2\lvert\uparrow\rangle&=\tfrac34\hbar^2\lvert\uparrow\rangle,\quad \hat S_z\lvert\uparrow\rangle=+\tfrac{\hbar}{2}\lvert\uparrow\rangle\\
+\hat S^2\lvert\downarrow\rangle&=\tfrac34\hbar^2\lvert\downarrow\rangle,\quad \hat S_z\lvert\downarrow\rangle=-\tfrac{\hbar}{2}\lvert\downarrow\rangle
+\end{aligned}
+$$
+
+더 중요한 결론은 **스핀의 상태 공간이 2차원**이라는 것이다. 어떤 스핀 상태든 $\lvert\chi\rangle=a\lvert\uparrow\rangle+b\lvert\downarrow\rangle$ ($\lvert a\rvert^2+\lvert b\rvert^2=1$)로 쓰인다. 원자 전체의 상태는 공간 부분과 스핀 부분의 곱 공간(디딤돌 2)에 있고, 장치에 들어가기 전의 곱 상태 $\psi_0(\mathbf r)\lvert\chi\rangle$ 은 장치를 지나며
+
+$$
+a\,\psi_\text{위}(\mathbf r,t)\lvert\uparrow\rangle+b\,\psi_\text{아래}(\mathbf r,t)\lvert\downarrow\rangle
+$$
+
+로 바뀐다. $\psi_\text{위}$ 는 위로, $\psi_\text{아래}$ 는 아래로 휘는 파동 묶음이다. 스핀과 위치가 짝지어졌으므로, 검출판의 **위치**를 보는 것이 곧 $\hat S_z$ 를 재는 것이다. 위쪽 자국에 맞을 확률은 $\lvert a\rvert^2$ 이다(양자역학 3의 보른 규칙). 장치 자체는 아무것도 '고르지' 않는다. 스핀과 위치를 짝짓는 유니터리 시간 변화일 뿐이고, 측정은 검출판에서 일어난다. ④에서 이 사실이 결정적이 된다.
+
+#### 자기 회전 비율과 $g$ 인자
+
+자기 모멘트와 각운동량의 비 $\gamma$ 를 **자기 회전 비율**(gyromagnetic ratio)이라 한다. 전하 $q$, 질량 $m$ 인 입자에 대해 $\gamma=gq/2m$ 으로 쓰고 $g$ 를 **$g$ 인자**라 한다. 궤도 운동은 $g=1$ 이다(물리화학 8, 전자기학 4). 이 단원에서 쓰는 값은 다음과 같다.
+
+| 입자 | $g$ | $\gamma$ ($\mathrm{rad\,s^{-1}\,T^{-1}}$) | $\gamma/2\pi$ | 부호의 뜻 |
+|---|---|---|---|---|
+| 전자 | $g_e=2.0023$ | $-1.761\times10^{11}$ | $-28.02\ \mathrm{GHz/T}$ | $\boldsymbol\mu$ 가 $\mathbf S$ 와 반대 |
+| 양성자 | $5.586$ | $+2.675\times10^8$ | $+42.58\ \mathrm{MHz/T}$ | 나란함 |
+| 중성자 | $-3.826$ | $-1.832\times10^8$ | $-29.16\ \mathrm{MHz/T}$ | 반대(전하가 0인데도 모멘트가 있다) |
+
+전자는 $q=-e$ 이므로 $\gamma_e=-g_ee/2m_e=-g_e\mu_B/\hbar<0$ 이다. 위 스핀 전자의 $\mu_z=\gamma_e\hbar/2=-\tfrac{g_e}{2}\mu_B\approx-\mu_B$ 로 아래를 향한다. 그래서 $\lvert\uparrow\rangle$ 전자는 자기장이 **약해지는** 쪽으로 밀린다. 양성자와 중성자의 $g$ 는 핵자의 $g$ 를 $q=+e$, $m=m_p$ 에 대해 정의한 값(핵 마그네톤 기준)이며, 중성자가 0이 아닌 모멘트를 가진다는 것은 중성자에 내부 구조(쿼크)가 있다는 증거이다.
+
+<!-- 그림 요청: 슈테른–게를라흐 장치의 단면과 빔 경로. 왼쪽에 오븐과 두 개의 좁은 슬릿(빔은 +y 방향으로 진행), 가운데에 날 모양(뾰족한 위쪽 극, 홈이 파인 아래쪽 극) 자석의 xz 단면(빔 방향에서 본 단면)을 별도 칸으로 그리고 장선이 위쪽 날 근처에 몰려 B 가 위로 갈수록 세지는 모양(∂B_z/∂z > 0)을 표시. 옆에서 본 그림(yz 평면)에서 빔이 자석을 지나며 위·아래 두 갈래로 휘어 검출판에 두 자국을 남기는 모습. 위쪽 자국에 "μ_z > 0", 아래쪽에 "μ_z < 0" 이름표. 좌표축 x(종이 밖으로), y(빔 방향), z(위)를 표시. -->
+
+#### 예제 1 — 수소 원자 빔의 갈라짐
+
+바닥 상태 수소 원자(궤도 각운동량 0, 질량 $1.674\times10^{-27}\ \mathrm{kg}$)가 속력 $2.0\ \mathrm{km/s}$ 로 길이 $10\ \mathrm{cm}$, 기울기 $G=100\ \mathrm{T/m}$ 인 자석을 지난 뒤 $50\ \mathrm{cm}$ 를 더 날아 검출판에 닿는다. 원자의 자기 모멘트는 전자 스핀의 것($\lvert\mu_z\rvert=\tfrac{g_e}{2}\mu_B$)으로 본다. (1) 원자가 받는 힘과 가속도, (2) 검출판에서 두 자국 사이의 거리, (3) 같은 시간 동안 중력에 의한 낙하를 구하시오.
+
+**풀이**
+(1) $F=\tfrac{g_e}{2}\mu_BG=1.0012\times9.274\times10^{-24}\times100=9.28\times10^{-22}\ \mathrm{N}$, $a=F/m=5.55\times10^5\ \mathrm{m/s^2}$.
+(2) 자석 통과 시간 $t_1=0.10/2.0\times10^3=5.0\times10^{-5}\ \mathrm{s}$. 자석 끝에서 $z_1=\tfrac12at_1^2=0.69\ \mathrm{mm}$, 세로 속도 $v_z=at_1=27.7\ \mathrm{m/s}$. 남은 비행 시간 $0.50/2.0\times10^3=2.5\times10^{-4}\ \mathrm{s}$ 동안 $27.7\times2.5\times10^{-4}=6.93\ \mathrm{mm}$ 더 벌어진다. 한 빔의 휨은 $7.6\ \mathrm{mm}$, 두 자국 사이는 $15\ \mathrm{mm}$ 이다.
+(3) 전체 비행 시간 $3.0\times10^{-4}\ \mathrm{s}$ 에서 $\tfrac12gt^2=4.4\times10^{-7}\ \mathrm{m}$. 자기력의 $10^{-4}$ 배 남짓으로 무시할 수 있다.
+
+**점검** 차원: $\mathrm{J/T}\times\mathrm{T/m}=\mathrm{N}$. 수소는 은(물리화학 8의 예)보다 약 100배 가벼워 같은 힘에서 훨씬 크게 휜다. 두 자국의 거리는 $\mu_BG$ 에 비례하고 속력의 제곱에 반비례하므로, 빔이 뜨거울수록(빠를수록) 갈라짐이 작다. 실제 빔은 속력 분포 때문에 자국이 번지는데, 그래도 두 자국 사이에 원자가 오지 않는다는 것이 핵심이다.
+
+> [!TIP]
+> 💡 **왜 자유 전자로는 하지 않나** — 전자 자체를 장치에 넣으면 같은 장에서 로런츠 힘 $evB$ 가 스핀의 힘 $\mu_BG$ 보다 수억 배 크고, 빔의 폭과 장의 불균일이 만드는 로런츠 힘의 퍼짐이 스핀에 의한 갈라짐을 덮는다(문제 10). 그래서 전하가 0이고 홑전자를 하나 가진 원자(은, 수소, 칼륨)를 쓴다. 안쪽 전자들은 스핀과 궤도 각운동량이 모두 짝을 이루어 0이므로, 원자의 모멘트가 홑전자의 스핀 모멘트 하나와 같다.
+
+#### ✔ 바로 확인
+
+1. (O/X) 슈테른–게를라흐 장치에서 원자를 휘게 하는 것은 자기장의 크기가 아니라 기울기이다.
+2. 빈칸: 장치가 재는 것은 장의 방향 성분 $\hat S_z$ 이고, 가로 성분 $\hat\mu_x$ 가 주는 힘은 빠른 (    ) 때문에 평균이 0이 된다.
+3. 위 스핀($m_s=+\tfrac12$) 전자의 자기 모멘트 $z$ 성분은 양수인가 음수인가?
+4. 예제 1에서 원자의 속력을 절반으로 줄이면 두 자국 사이 거리는 몇 배가 되는가?
+
+<details>
+<summary>정답</summary>
+
+1. O — 균일한 장은 토크만 주고 알짜 힘을 주지 않는다.
+2. 라모어 세차 — $\hat\mu_x$ 가 $\lvert\omega_0\rvert$ 로 부호를 바꾼다.
+3. 음수 — $\gamma_e<0$ 이므로 $\mu_z=\gamma_e\hbar/2\approx-\mu_B$.
+4. 4배 — 모든 비행 시간이 2배가 되고 휨은 시간의 제곱에 비례한다.
+
+</details>
+
+### ② 파울리 행렬과 스피너
+
+#### 사다리 연산자에서 행렬로
+
+기저를 $\chi_+=\lvert\uparrow\rangle=\begin{pmatrix}1\\0\end{pmatrix}$, $\chi_-=\lvert\downarrow\rangle=\begin{pmatrix}0\\1\end{pmatrix}$ 로 잡으면 $\hat S_z=\tfrac{\hbar}{2}\mathrm{diag}(1,-1)$ 이다. $\hat S_x$, $\hat S_y$ 는 사다리 연산자로 만든다. 디딤돌 4에서 0이 아닌 사다리는 $\hat S_+\lvert\downarrow\rangle=\hbar\lvert\uparrow\rangle$, $\hat S_-\lvert\uparrow\rangle=\hbar\lvert\downarrow\rangle$ 둘뿐이므로
+
+$$
+\hat S_+=\hbar\begin{pmatrix}0&1\\0&0\end{pmatrix},\qquad \hat S_-=\hbar\begin{pmatrix}0&0\\1&0\end{pmatrix}
+$$
+
+이다. $\hat S_x=\tfrac12(\hat S_++\hat S_-)$, $\hat S_y=\tfrac{1}{2i}(\hat S_+-\hat S_-)$ 에서 $\hat{\mathbf S}=\tfrac{\hbar}{2}\boldsymbol\sigma$ 이고 **파울리 행렬**(Pauli matrices)은
+
+$$
+\sigma_x=\begin{pmatrix}0&1\\1&0\end{pmatrix},\quad
+\sigma_y=\begin{pmatrix}0&-i\\i&0\end{pmatrix},\quad
+\sigma_z=\begin{pmatrix}1&0\\0&-1\end{pmatrix}
+$$
+
+이다. 두 성분 열벡터 $\chi=\begin{pmatrix}a\\b\end{pmatrix}$ 를 **스피너**(spinor)라 한다. 「각운동량」의 $j=1$ 행렬을 만든 것과 똑같은 방법이며, 결과가 2×2 라는 것만 다르다.
+
+#### 파울리 행렬의 대수
+
+세 행렬은 다음 성질을 가진다. 모두 직접 곱해 확인할 수 있다.
+
+| 성질 | 식 | 뜻 |
+|---|---|---|
+| 제곱 | $\sigma_x^2=\sigma_y^2=\sigma_z^2=\mathbb 1$ | 고유값은 $\pm1$, 어느 성분을 재도 $\pm\hbar/2$ |
+| 곱 | $\sigma_x\sigma_y=i\sigma_z$ (순환) | $\sigma_x\sigma_y\sigma_z=i\,\mathbb 1$ |
+| 반교환 | $\sigma_i\sigma_j+\sigma_j\sigma_i=2\delta_{ij}\mathbb 1$ | 서로 다른 두 행렬은 반교환한다 |
+| 교환자 | $[\sigma_i,\sigma_j]=2i\epsilon_{ijk}\sigma_k$ | $[\hat S_x,\hat S_y]=i\hbar\hat S_z$ 와 같다 |
+| 대각합 | $\mathrm{tr}\,\sigma_i=0$, $\mathrm{tr}(\sigma_i\sigma_j)=2\delta_{ij}$ | 성분을 뽑아내는 도구 |
+
+곱과 반교환을 하나로 묶으면 $\sigma_i\sigma_j=\delta_{ij}\mathbb 1+i\epsilon_{ijk}\sigma_k$ 이다. 여기에 실수 벡터 $\mathbf a$, $\mathbf b$ 의 성분을 곱해 더하면 매우 쓸모 있는 항등식이 나온다.
+
+$$
+(\mathbf a\cdot\boldsymbol\sigma)(\mathbf b\cdot\boldsymbol\sigma)=(\mathbf a\cdot\mathbf b)\,\mathbb 1+i\,(\mathbf a\times\mathbf b)\cdot\boldsymbol\sigma
+$$
+
+$\mathbf a=\mathbf b$ 로 놓으면 $(\mathbf a\cdot\boldsymbol\sigma)^2=\lvert\mathbf a\rvert^2\mathbb 1$ 이다. 또 $\hat S^2=\tfrac{\hbar^2}{4}(\sigma_x^2+\sigma_y^2+\sigma_z^2)=\tfrac34\hbar^2\mathbb 1$ 로, 어떤 스피너든 $\hat S^2$ 의 고유 상태이다.
+
+#### 모든 2×2 에르미트 행렬은 $a_0+\mathbf a\cdot\boldsymbol\sigma$
+
+$\mathbb 1$ 과 세 파울리 행렬은 2×2 에르미트 행렬 공간(실수 차원 4)의 기저이다. 어떤 에르미트 행렬 $M$ 이든
+
+$$
+M=a_0\mathbb 1+\mathbf a\cdot\boldsymbol\sigma,\qquad a_0=\tfrac12\mathrm{tr}M,\quad a_i=\tfrac12\mathrm{tr}(M\sigma_i)
+$$
+
+로 쓰이고, 고유값은 $a_0\pm\lvert\mathbf a\rvert$ 이다. 이것은 강력한 결론이다. **어떤 2준위계의 해밀토니안도 '가상의 자기장 속 스핀'과 같다.** 양자역학 3의 암모니아 분자도, 이 단원의 자기 공명도, 「시간 의존 섭동 이론과 빛–물질 상호작용」의 2준위 원자도 모두 $\hat H=a_0+\mathbf a\cdot\boldsymbol\sigma$ 이고, 벡터 $\mathbf a$ 가 가상의 장 역할을 한다.
+
+#### 예제 2 — 파울리 분해로 고유값과 고유 방향 구하기
+
+$M=\begin{pmatrix}1&1-i\\1+i&-1\end{pmatrix}$ 를 $a_0+\mathbf a\cdot\boldsymbol\sigma$ 로 분해해 고유값을 구하고, $M$ 과 $\sigma_z$ 의 교환자를 파울리 대수로 계산하시오.
+
+**풀이** $a_0=\tfrac12\mathrm{tr}M=0$. 비대각 원소 $a_x-ia_y=1-i$ 에서 $a_x=1$, $a_y=1$, 대각 원소에서 $a_z=1$. 따라서 $M=\sigma_x+\sigma_y+\sigma_z=\mathbf a\cdot\boldsymbol\sigma$, $\mathbf a=(1,1,1)$ 이고 고유값은 $\pm\lvert\mathbf a\rvert=\pm\sqrt3$ 이다. 교환자는 $[\sigma_x,\sigma_z]=-2i\sigma_y$, $[\sigma_y,\sigma_z]=2i\sigma_x$ 이므로 $[M,\sigma_z]=2i(\sigma_x-\sigma_y)$.
+
+**점검** $\det M=-1-(1-i)(1+i)=-3$ 이고 대각합 0이므로 고유값 $\pm\sqrt3$ 이 디딤돌 1의 방법과 맞는다. $M/\sqrt3$ 은 ③의 $\hat{\mathbf n}\cdot\boldsymbol\sigma$ ($\hat{\mathbf n}=(1,1,1)/\sqrt3$)이므로, $M$ 의 고유 상태는 정육면체의 대각선 방향으로 위·아래인 스핀이다.
+
+#### ✔ 바로 확인
+
+1. $\sigma_y\sigma_z$ 를 다른 파울리 행렬 하나로 쓰시오.
+2. (O/X) $\sigma_x$ 와 $\sigma_y$ 는 교환하지 않지만 $\sigma_x^2$ 과 $\sigma_y^2$ 은 교환한다.
+3. 행렬 $\begin{pmatrix}2&3\\3&-2\end{pmatrix}$ 의 고유값은?
+
+<details>
+<summary>정답</summary>
+
+1. $i\sigma_x$
+2. O — 둘 다 단위 행렬이다.
+3. $\pm\sqrt{13}$ — $\mathbf a=(3,0,2)$.
+
+</details>
+
+### ③ 임의 방향의 스핀 측정 — 블로흐 구
+
+#### $\hat{\mathbf n}$ 방향의 고유 스피너
+
+장치를 돌려 단위 벡터 $\hat{\mathbf n}=(\sin\theta\cos\phi,\ \sin\theta\sin\phi,\ \cos\theta)$ 방향의 성분 $\hat S_n=\hat{\mathbf n}\cdot\hat{\mathbf S}$ 를 잰다고 하자. 행렬은
+
+$$
+\hat S_n=\frac{\hbar}{2}\begin{pmatrix}\cos\theta&\sin\theta\,e^{-i\phi}\\ \sin\theta\,e^{i\phi}&-\cos\theta\end{pmatrix}
+$$
+
+이다. ②의 항등식에서 $(\hat{\mathbf n}\cdot\boldsymbol\sigma)^2=\mathbb 1$ 이므로 고유값은 어느 방향이든 $\pm\hbar/2$ 이다. 고유값 $+\hbar/2$ 의 방정식 첫 줄 $(\cos\theta-1)a+\sin\theta\,e^{-i\phi}b=0$ 에 반각 공식 $1-\cos\theta=2\sin^2\tfrac\theta2$, $\sin\theta=2\sin\tfrac\theta2\cos\tfrac\theta2$ 를 넣으면 $b/a=e^{i\phi}\tan\tfrac\theta2$ 이다.
+
+$$
+\chi_+^{(n)}=\begin{pmatrix}\cos\frac\theta2\\ e^{i\phi}\sin\frac\theta2\end{pmatrix},\qquad
+\chi_-^{(n)}=\begin{pmatrix}\sin\frac\theta2\\ -e^{i\phi}\cos\frac\theta2\end{pmatrix}
+$$
+
+$\theta=\pi/2$, $\phi=0$ 이면 $\hat S_x$ 의 고유 상태 $\chi_\pm^{(x)}=(1,\pm1)/\sqrt2$, $\phi=\pi/2$ 이면 $\hat S_y$ 의 고유 상태 $\chi_\pm^{(y)}=(1,\pm i)/\sqrt2$ 이다. 각도가 모두 **반각** $\theta/2$ 로 들어간다는 점을 기억하자. 위($\theta=0$)와 아래($\theta=\pi$)는 공간에서 $180°$ 떨어져 있지만 상태 공간에서는 직교, 곧 $90°$ 떨어져 있다.
+
+#### 블로흐 구 — 모든 스피너는 어떤 방향을 가리킨다
+
+거꾸로, 아무 스피너 $\chi=(a,b)$ 나 주어지면 전체 위상을 골라 $a$ 를 0 이상의 실수로 만들 수 있다. 그러면 $a=\cos\tfrac\theta2$, $b=e^{i\phi}\sin\tfrac\theta2$ 를 만족하는 $\theta\in[0,\pi]$, $\phi\in[0,2\pi)$ 가 언제나 하나 있다. 따라서 **모든 스핀 1/2 상태는 어떤 방향 $\hat{\mathbf n}$ 으로 '위'인 상태**이다. 단위 구면 위의 점 하나와 상태 하나가 짝지어지는데, 이 구를 **블로흐 구**(Bloch sphere)라 한다. 기댓값을 계산하면 그 방향이 그대로 나온다.
+
+$$
+\langle\hat{\mathbf S}\rangle=\frac{\hbar}{2}\,\hat{\mathbf n}=\frac{\hbar}{2}(\sin\theta\cos\phi,\ \sin\theta\sin\phi,\ \cos\theta)
+$$
+
+스핀 1의 상태는 이렇지 않다. 「각운동량」에서 본 $\lvert1,0\rangle$ 은 $\langle\hat{\mathbf J}\rangle=0$ 이어서 어느 방향으로도 '최대로 위'가 아니다. "모든 상태가 어떤 방향을 가리킨다"는 스핀 1/2 만의 성질이다.
+
+두 방향 $\hat{\mathbf n}$, $\hat{\mathbf m}$ 사이의 각을 $\Theta$ 라 하면, $\hat{\mathbf n}$ 으로 위인 상태를 $\hat{\mathbf m}$ 장치로 잴 때 위가 나올 확률은
+
+$$
+\lvert\langle\chi_+^{(m)}\vert\chi_+^{(n)}\rangle\rvert^2=\frac{1+\hat{\mathbf m}\cdot\hat{\mathbf n}}{2}=\cos^2\frac\Theta2
+$$
+
+이다. 증명은 투영 연산자로 한 줄이다. $\lvert\chi_+^{(m)}\rangle\langle\chi_+^{(m)}\vert=\tfrac12(\mathbb 1+\hat{\mathbf m}\cdot\boldsymbol\sigma)$ (고유값 $+1$ 에서 1, $-1$ 에서 0이 되는 행렬)이므로 기댓값을 취하면 $\tfrac12(1+\hat{\mathbf m}\cdot\hat{\mathbf n})$ 이다.
+
+<!-- 그림 요청: 블로흐 구. 반지름 1인 구에 x, y, z 축을 그리고 북극에 |↑⟩, 남극에 |↓⟩, +x 축 끝에 (|↑⟩+|↓⟩)/√2, +y 축 끝에 (|↑⟩+i|↓⟩)/√2 이름표. 구면 위 한 점 n̂ 을 극각 θ = 60°, 방위각 φ = 45° 에 찍고 원점에서의 화살표, θ 와 φ 각을 호로 표시, 옆에 "χ = (cos θ/2, e^{iφ} sin θ/2)" 를 적는다. 북극과 남극을 잇는 지름 옆에 "공간에서 180° → 상태 공간에서 직교" 메모. -->
+
+#### 스피너의 회전과 $4\pi$ 주기
+
+「각운동량」 '각운동량과 회전'에서 $\hat{\mathbf n}$ 축 둘레로 각 $\alpha$ 만큼 돌리는 연산자가 $e^{-i\alpha\hat{\mathbf n}\cdot\hat{\mathbf J}/\hbar}$ 이고, 반정수 각운동량은 $2\pi$ 회전에서 부호가 바뀐다는 것을 보았다. 스핀 1/2 에서는 디딤돌 1의 지름길로 이 연산자가 닫힌 꼴이 된다.
+
+$$
+\hat U_{\hat{\mathbf n}}(\alpha)=e^{-i\alpha\,\hat{\mathbf n}\cdot\boldsymbol\sigma/2}=\cos\frac\alpha2\,\mathbb 1-i\sin\frac\alpha2\,\hat{\mathbf n}\cdot\boldsymbol\sigma
+$$
+
+예를 들어 $y$ 축 둘레로 $\theta$ 만큼 돌리면 $\hat U_y(\theta)\chi_+=(\cos\tfrac\theta2,\ \sin\tfrac\theta2)$ 로, 북극의 스피너가 $xz$ 평면에서 $\theta$ 만큼 기운 방향의 고유 스피너가 된다. 그리고 $\alpha=2\pi$ 에서 $\hat U=-\mathbb 1$, $\alpha=4\pi$ 에서야 $\hat U=+\mathbb 1$ 이다. 전체 위상 $-1$ 은 혼자서는 관측되지 않지만, 돌린 빔과 돌리지 않은 빔을 **간섭**시키면 드러난다. ⑤의 라모어 세차가 바로 이 회전을 실제로 일으키는 방법이다.
+
+#### 예제 3 — 스피너가 가리키는 방향과 측정 확률
+
+$\chi=\dfrac{1}{\sqrt5}\begin{pmatrix}2\\ i\end{pmatrix}$ 이다. (1) 블로흐 구에서의 방향 $(\theta,\phi)$ 와 $\langle\hat{\mathbf S}\rangle$, (2) $\hat S_x$ 와 $\hat S_y$ 를 쟀을 때 $+\hbar/2$ 가 나올 확률을 구하시오.
+
+**풀이**
+(1) $a=2/\sqrt5$ 가 이미 양의 실수이므로 $\cos\tfrac\theta2=2/\sqrt5$, $e^{i\phi}\sin\tfrac\theta2=i/\sqrt5$ 에서 $\phi=90°$, $\theta=2\arccos(2/\sqrt5)=53.1°$. $\cos\theta=2\cos^2\tfrac\theta2-1=0.6$, $\sin\theta=0.8$ 이므로 $\langle\hat{\mathbf S}\rangle=\tfrac\hbar2(0,\ 0.8,\ 0.6)$.
+(2) $\hat S_x$: $\hat{\mathbf m}=\hat{\mathbf x}$ 이므로 $\tfrac12(1+0)=0.50$. $\hat S_y$: $\tfrac12(1+0.8)=0.90$. 직접 계산으로 확인하면 $\lvert(1,-i)\chi/\sqrt2\rvert^2=\lvert2+1\rvert^2/10=0.90$.
+
+**의미** 이 상태는 $yz$ 평면에서 $z$ 축으로부터 $53°$ 기운 방향으로 '위'이다. 그 방향에 장치를 맞추면 확률 1로 위가 나온다. 확률이 1이 아닌 측정은 장치 방향과 스핀 방향이 어긋난 만큼의 $\cos^2(\Theta/2)$ 이다.
+
+#### 예제 4 — 중성자 스핀을 $2\pi$ 와 $4\pi$ 돌리는 자기장
+
+속력 $2200\ \mathrm{m/s}$ 인 열중성자가 길이 $2.0\ \mathrm{cm}$ 의 균일한 자기장 구역을 지난다. 스핀이 장 둘레로 세차하는 각 $\alpha=\lvert\gamma_n\rvert BL/v$ (⑤에서 유도)가 $2\pi$ 와 $4\pi$ 가 되는 자기장을 구하시오. 중성자 간섭계의 한쪽 길에만 이 장을 걸면 무엇이 관측되겠는가?
+
+**풀이** $B=\alpha v/(\lvert\gamma_n\rvert L)$. $\alpha=2\pi$: $B=2\pi\times2200/(1.832\times10^8\times0.020)=3.77\times10^{-3}\ \mathrm{T}=3.8\ \mathrm{mT}$. $\alpha=4\pi$: $7.5\ \mathrm{mT}$.
+간섭계 출구의 세기는 두 길의 진폭의 상대 위상에 따라 $\cos^2$ 꼴로 변한다. 한쪽 스피너에 $\hat U(\alpha)$ 가 곱해지면 상대 위상이 $\alpha/2$ 만큼 바뀌므로, 장을 키우면 세기는 $\alpha$ 가 $4\pi$ 바뀔 때마다 한 번씩 되풀이된다. $3.8\ \mathrm{mT}$ 에서는 간섭 무늬가 반 주기 밀려(부호 $-1$) 밝은 곳과 어두운 곳이 뒤바뀐다.
+
+**의미** 1975년 무렵 중성자 간섭계 실험에서 실제로 세기의 주기가 $2\pi$ 가 아니라 $4\pi$ 에 해당하는 장에서 되풀이되는 것이 확인되었다. "$360°$ 돌리면 제자리"는 스피너에게는 참이 아니다.
+
+#### ✔ 바로 확인
+
+1. $\hat S_x$ 로 위인 상태를 $\hat S_z$ 로 재면 위가 나올 확률은?
+2. 빈칸: 블로흐 구에서 정반대인 두 점은 상태 공간에서 (    )한다.
+3. (O/X) 스피너를 $z$ 축 둘레로 $2\pi$ 돌리면 처음과 똑같은 열벡터가 된다.
+
+<details>
+<summary>정답</summary>
+
+1. $\tfrac12$ — $\Theta=90°$, $\cos^245°$.
+2. 직교
+3. X — $-1$ 배가 된다. $4\pi$ 돌려야 같아진다.
+
+</details>
