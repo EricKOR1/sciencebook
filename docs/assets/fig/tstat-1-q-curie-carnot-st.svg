@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="t-tstat-1-q-curie-carnot-st d-tstat-1-q-curie-carnot-st">
+  <title id="t-tstat-1-q-curie-carnot-st">그림 열·통계물리학 1-12 문제 15 풀이 — 상자성 카르노 냉동기의 S–T 도표</title>
+  <desc id="d-tstat-1-q-curie-carnot-st">가로축 T, 세로축 S − S₀. 순환은 직사각형이다. 4.0 K 에서 0.20 T → 1.0 T 등온 자기화(S − S₀: −0.0047 → −0.117 J/K, Q_h = 0.450 J 방출), 단열 소자(1.0 T → 0.50 T, 4.0 K → 2.0 K), 2.0 K 에서 0.50 T → 0.10 T 등온 소자(Q_c = 0.225 J 흡수), 단열 자기화(0.10 T → 0.20 T, 2.0 K → 4.0 K). 단열선에서는 B/T 가 일정하다. 직사각형의 넓이가 한 순환에 받은 일 W = 0.225 J 이다.</desc>
+  <style>
+    .t1q15-sink{fill:none;stroke:var(--fig-ink)}
+    .t1q15-fink{fill:var(--fig-ink);stroke:none}
+    .t1q15-tink{fill:var(--fig-ink)}
+    .t1q15-smuted{fill:none;stroke:var(--fig-muted)}
+    .t1q15-fmuted{fill:var(--fig-muted);stroke:none}
+    .t1q15-tmuted{fill:var(--fig-muted)}
+    .t1q15-sline{fill:none;stroke:var(--fig-line)}
+    .t1q15-fline{fill:var(--fig-line);stroke:none}
+    .t1q15-tline{fill:var(--fig-line)}
+    .t1q15-sblue{fill:none;stroke:var(--fig-blue)}
+    .t1q15-fblue{fill:var(--fig-blue);stroke:none}
+    .t1q15-tblue{fill:var(--fig-blue)}
+    .t1q15-sred{fill:none;stroke:var(--fig-red)}
+    .t1q15-fred{fill:var(--fig-red);stroke:none}
+    .t1q15-tred{fill:var(--fig-red)}
+    .t1q15-sgreen{fill:none;stroke:var(--fig-green)}
+    .t1q15-fgreen{fill:var(--fig-green);stroke:none}
+    .t1q15-tgreen{fill:var(--fig-green)}
+    .t1q15-samber{fill:none;stroke:var(--fig-amber)}
+    .t1q15-famber{fill:var(--fig-amber);stroke:none}
+    .t1q15-tamber{fill:var(--fig-amber)}
+    .t1q15-sviolet{fill:none;stroke:var(--fig-violet)}
+    .t1q15-fviolet{fill:var(--fig-violet);stroke:none}
+    .t1q15-tviolet{fill:var(--fig-violet)}
+    .t1q15-steal{fill:none;stroke:var(--fig-teal)}
+    .t1q15-fteal{fill:var(--fig-teal);stroke:none}
+    .t1q15-tteal{fill:var(--fig-teal)}
+    .t1q15-saccent{fill:none;stroke:var(--fig-accent)}
+    .t1q15-faccent{fill:var(--fig-accent);stroke:none}
+    .t1q15-taccent{fill:var(--fig-accent)}
+    .t1q15-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .t1q15-fsred{fill:var(--fig-soft-red);stroke:none}
+    .t1q15-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .t1q15-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .t1q15-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .t1q15-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .t1q15-fpaper{fill:var(--fig-paper)}
+    .t1q15-fpanel{fill:var(--fig-panel)}
+    .t1q15-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .t1q15-it{font-style:italic}
+    .t1q15-b{font-weight:600}
+  </style>
+  <line x1="100.0" y1="30.0" x2="100.0" y2="350.0" class="t1q15-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="186.7" y1="30.0" x2="186.7" y2="350.0" class="t1q15-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="273.3" y1="30.0" x2="273.3" y2="350.0" class="t1q15-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="360.0" y1="30.0" x2="360.0" y2="350.0" class="t1q15-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="446.7" y1="30.0" x2="446.7" y2="350.0" class="t1q15-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="533.3" y1="30.0" x2="533.3" y2="350.0" class="t1q15-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="620.0" y1="30.0" x2="620.0" y2="350.0" class="t1q15-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="100.0" y1="325.4" x2="620.0" y2="325.4" class="t1q15-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="100.0" y1="276.2" x2="620.0" y2="276.2" class="t1q15-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="100.0" y1="226.9" x2="620.0" y2="226.9" class="t1q15-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="100.0" y1="177.7" x2="620.0" y2="177.7" class="t1q15-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="100.0" y1="128.5" x2="620.0" y2="128.5" class="t1q15-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="100.0" y1="79.2" x2="620.0" y2="79.2" class="t1q15-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="100.0" y1="30.0" x2="620.0" y2="30.0" class="t1q15-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="100.0" y1="350.0" x2="620.0" y2="350.0" class="t1q15-sink" style="stroke-width:1.3"/>
+  <line x1="100.0" y1="30.0" x2="100.0" y2="350.0" class="t1q15-sink" style="stroke-width:1.3"/>
+  <line x1="100.0" y1="350.0" x2="100.0" y2="355.0" class="t1q15-sink" style="stroke-width:1"/>
+  <text x="100.0" y="369.0" class="t1q15-tink" style="font-size:13px" text-anchor="middle">1.5</text>
+  <line x1="186.7" y1="350.0" x2="186.7" y2="355.0" class="t1q15-sink" style="stroke-width:1"/>
+  <text x="186.7" y="369.0" class="t1q15-tink" style="font-size:13px" text-anchor="middle">2</text>
+  <line x1="273.3" y1="350.0" x2="273.3" y2="355.0" class="t1q15-sink" style="stroke-width:1"/>
+  <text x="273.3" y="369.0" class="t1q15-tink" style="font-size:13px" text-anchor="middle">2.5</text>
+  <line x1="360.0" y1="350.0" x2="360.0" y2="355.0" class="t1q15-sink" style="stroke-width:1"/>
+  <text x="360.0" y="369.0" class="t1q15-tink" style="font-size:13px" text-anchor="middle">3</text>
+  <line x1="446.7" y1="350.0" x2="446.7" y2="355.0" class="t1q15-sink" style="stroke-width:1"/>
+  <text x="446.7" y="369.0" class="t1q15-tink" style="font-size:13px" text-anchor="middle">3.5</text>
+  <line x1="533.3" y1="350.0" x2="533.3" y2="355.0" class="t1q15-sink" style="stroke-width:1"/>
+  <text x="533.3" y="369.0" class="t1q15-tink" style="font-size:13px" text-anchor="middle">4</text>
+  <line x1="620.0" y1="350.0" x2="620.0" y2="355.0" class="t1q15-sink" style="stroke-width:1"/>
+  <text x="620.0" y="369.0" class="t1q15-tink" style="font-size:13px" text-anchor="middle">4.5</text>
+  <line x1="95.0" y1="325.4" x2="100.0" y2="325.4" class="t1q15-sink" style="stroke-width:1"/>
+  <text x="92.0" y="329.9" class="t1q15-tink" style="font-size:13px" text-anchor="end">−0.12</text>
+  <line x1="95.0" y1="276.2" x2="100.0" y2="276.2" class="t1q15-sink" style="stroke-width:1"/>
+  <text x="92.0" y="280.7" class="t1q15-tink" style="font-size:13px" text-anchor="end">−0.10</text>
+  <line x1="95.0" y1="226.9" x2="100.0" y2="226.9" class="t1q15-sink" style="stroke-width:1"/>
+  <text x="92.0" y="231.4" class="t1q15-tink" style="font-size:13px" text-anchor="end">−0.08</text>
+  <line x1="95.0" y1="177.7" x2="100.0" y2="177.7" class="t1q15-sink" style="stroke-width:1"/>
+  <text x="92.0" y="182.2" class="t1q15-tink" style="font-size:13px" text-anchor="end">−0.06</text>
+  <line x1="95.0" y1="128.5" x2="100.0" y2="128.5" class="t1q15-sink" style="stroke-width:1"/>
+  <text x="92.0" y="133.0" class="t1q15-tink" style="font-size:13px" text-anchor="end">−0.04</text>
+  <line x1="95.0" y1="79.2" x2="100.0" y2="79.2" class="t1q15-sink" style="stroke-width:1"/>
+  <text x="92.0" y="83.7" class="t1q15-tink" style="font-size:13px" text-anchor="end">−0.02</text>
+  <line x1="95.0" y1="30.0" x2="100.0" y2="30.0" class="t1q15-sink" style="stroke-width:1"/>
+  <text x="92.0" y="34.5" class="t1q15-tink" style="font-size:13px" text-anchor="end">0</text>
+  <rect x="186.7" y="41.5" width="346.7" height="276.9" rx="0" class="t1q15-fsgreen" style="stroke:none"/>
+  <line x1="533.3" y1="41.5" x2="533.3" y2="318.5" class="t1q15-sred" style="stroke-width:2.6"/>
+  <line x1="533.3" y1="170.0" x2="533.3" y2="178.0" class="t1q15-sred" style="stroke-width:2.6"/>
+  <polygon points="533.3,189.0 527.8,177.0 538.8,177.0" class="t1q15-fred"/>
+  <line x1="533.3" y1="318.5" x2="186.7" y2="318.5" class="t1q15-sviolet" style="stroke-width:2.6"/>
+  <line x1="370.0" y1="318.5" x2="362.0" y2="318.5" class="t1q15-sviolet" style="stroke-width:2.6"/>
+  <polygon points="351.0,318.5 363.0,313.0 363.0,324.0" class="t1q15-fviolet"/>
+  <line x1="186.7" y1="318.5" x2="186.7" y2="41.5" class="t1q15-sblue" style="stroke-width:2.6"/>
+  <line x1="186.7" y1="190.0" x2="186.7" y2="182.0" class="t1q15-sblue" style="stroke-width:2.6"/>
+  <polygon points="186.7,171.0 192.2,183.0 181.2,183.0" class="t1q15-fblue"/>
+  <line x1="186.7" y1="41.5" x2="533.3" y2="41.5" class="t1q15-sviolet" style="stroke-width:2.6"/>
+  <line x1="350.0" y1="41.5" x2="358.0" y2="41.5" class="t1q15-sviolet" style="stroke-width:2.6"/>
+  <polygon points="369.0,41.5 357.0,47.0 357.0,36.0" class="t1q15-fviolet"/>
+  <circle cx="533.3" cy="41.5" r="5.0" class="t1q15-fink" style="stroke:none"/>
+  <text x="543.3" y="33.5" class="t1q15-tink t1q15-halo" style="font-size:14px" text-anchor="start">0.20 T</text>
+  <circle cx="533.3" cy="318.5" r="5.0" class="t1q15-fink" style="stroke:none"/>
+  <text x="543.3" y="338.5" class="t1q15-tink t1q15-halo" style="font-size:14px" text-anchor="start">1.0 T</text>
+  <circle cx="186.7" cy="318.5" r="5.0" class="t1q15-fink" style="stroke:none"/>
+  <text x="176.7" y="338.5" class="t1q15-tink t1q15-halo" style="font-size:14px" text-anchor="end">0.50 T</text>
+  <circle cx="186.7" cy="41.5" r="5.0" class="t1q15-fink" style="stroke:none"/>
+  <text x="176.7" y="33.5" class="t1q15-tink t1q15-halo" style="font-size:14px" text-anchor="end">0.10 T</text>
+  <text x="547.3" y="172.0" class="t1q15-tred t1q15-halo" style="font-size:14px" text-anchor="start">등온 자기화</text>
+  <text x="547.3" y="194.0" class="t1q15-tred t1q15-halo" style="font-size:15px" text-anchor="start"><tspan class="t1q15-it">Q</tspan><tspan dy="4" style="font-size:11px">h</tspan><tspan dy="-4">​</tspan> = 0.450 J 방출</text>
+  <text x="172.7" y="172.0" class="t1q15-tblue t1q15-halo" style="font-size:14px" text-anchor="end">등온 소자</text>
+  <text x="172.7" y="194.0" class="t1q15-tblue t1q15-halo" style="font-size:15px" text-anchor="end"><tspan class="t1q15-it">Q</tspan><tspan dy="4" style="font-size:11px">c</tspan><tspan dy="-4">​</tspan> = 0.225 J 흡수</text>
+  <text x="360.0" y="67.5" class="t1q15-tviolet t1q15-halo" style="font-size:14px" text-anchor="middle">단열 자기화 (<tspan class="t1q15-it">B</tspan>/<tspan class="t1q15-it">T</tspan> 일정)</text>
+  <text x="360.0" y="306.5" class="t1q15-tviolet t1q15-halo" style="font-size:14px" text-anchor="middle">단열 소자 (<tspan class="t1q15-it">B</tspan>/<tspan class="t1q15-it">T</tspan> 일정)</text>
+  <text x="360.0" y="184.0" class="t1q15-tgreen t1q15-b t1q15-halo" style="font-size:16px" text-anchor="middle">넓이 = 받은 일 <tspan class="t1q15-it">W</tspan> = 0.225 J</text>
+  <text x="360.0" y="392.0" class="t1q15-tink" style="font-size:15px" text-anchor="middle"><tspan class="t1q15-it">T</tspan> (K)</text>
+  <text x="26.0" y="190.0" class="t1q15-tink" style="font-size:15px" text-anchor="middle" transform="rotate(-90 26.0 190.0)"><tspan class="t1q15-it">S</tspan> − <tspan class="t1q15-it">S</tspan><tspan dy="4" style="font-size:11px">0</tspan><tspan dy="-4">​</tspan> (J/K)</text>
+</svg>
