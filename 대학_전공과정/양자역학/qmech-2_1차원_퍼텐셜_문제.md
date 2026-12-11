@@ -248,10 +248,10 @@ $W=\psi_m\psi_{-m}'-\psi_{-m}\psi_m'=\frac{1}{2\pi}\left[e^{im\phi}(-im)e^{-im\p
 $0<x<a$ 에서 $V=0$, 바깥에서 $V=\infty$ 인 우물의 풀이는 물리화학 7 '1차원 상자 속 입자'에서 했다.
 
 $$
-\psi_n(x)=\sqrt{\frac2a}\sin\frac{n\pi x}{a},
-\qquad
-E_n=\frac{n^2\pi^2\hbar^2}{2ma^2},
-\qquad n=1,2,3,\ldots
+\begin{aligned}
+\psi_n(x)&=\sqrt{\frac2a}\sin\frac{n\pi x}{a}\\
+E_n&=\frac{n^2\pi^2\hbar^2}{2ma^2},\qquad n=1,2,3,\ldots
+\end{aligned}
 $$
 
 여기서는 이 함수들이 **기저**가 된다는 것을 보이고, 그것으로 시간 의존 문제를 푼다.
@@ -264,7 +264,8 @@ $$
 \begin{aligned}
 \int_0^a\psi_m\psi_n\,dx
 &=\frac1a\int_0^a\Bigl[\cos\frac{(m-n)\pi x}{a}-\cos\frac{(m+n)\pi x}{a}\Bigr]dx\\
-&=\frac1a\Bigl[\frac{a\sin(m-n)\pi x/a}{(m-n)\pi}-\frac{a\sin(m+n)\pi x/a}{(m+n)\pi}\Bigr]_0^a=0
+&=\frac1\pi\Bigl[\frac{\sin(m-n)\pi x/a}{m-n}-\frac{\sin(m+n)\pi x/a}{m+n}\Bigr]_0^a\\
+&=0
 \end{aligned}
 $$
 
@@ -275,9 +276,10 @@ $$
 수학 도구 6의 푸리에 사인 급수에 따르면 $f(0)=f(a)=0$ 인 조각마다 매끄러운 함수는 $f=\sum_nc_n\psi_n$ 으로 전개된다. 계수는 직교성으로 하나씩 꺼낸다.
 
 $$
-c_n=\int_0^a\psi_n(x)\,\Psi(x,0)\,dx,
-\qquad
-\sum_{n=1}^{\infty}\lvert c_n\rvert^2=\int_0^a\lvert\Psi\rvert^2dx=1
+\begin{aligned}
+c_n&=\int_0^a\psi_n(x)\,\Psi(x,0)\,dx\\
+\sum_{n=1}^{\infty}\lvert c_n\rvert^2&=\int_0^a\lvert\Psi\rvert^2dx=1
+\end{aligned}
 $$
 
 뒤의 식(파스발 등식)은 에너지 측정 확률 $\lvert c_n\rvert^2$ 의 합이 1이라는 뜻이다. 전개를 다시 쓰면 $\Psi(x)=\int_0^a\bigl[\sum_n\psi_n(x)\psi_n(x')\bigr]\Psi(x')\,dx'$ 이므로, 대괄호는 모든 함수를 그대로 돌려주는 핵, 곧
@@ -345,9 +347,10 @@ $c_n=2\sqrt{\tfrac2a}\sqrt{\tfrac{12}{a^3}}\cdot\dfrac{a^2}{n^2\pi^2}\sin\dfrac{
 처음 상태를 전개하면 시간 변화는 각 항에 위상을 붙이는 것으로 끝난다(양자역학 1 ⑧의 세 걸음).
 
 $$
-\Psi(x,t)=\sum_{n=1}^{\infty}c_n\,\psi_n(x)\,e^{-in^2\omega_1t},
-\qquad
-\omega_1=\frac{E_1}{\hbar}=\frac{\pi^2\hbar}{2ma^2}
+\begin{aligned}
+\Psi(x,t)&=\sum_{n=1}^{\infty}c_n\,\psi_n(x)\,e^{-in^2\omega_1t}\\
+\omega_1&=\frac{E_1}{\hbar}=\frac{\pi^2\hbar}{2ma^2}
+\end{aligned}
 $$
 
 자유 입자의 묶음은 한없이 퍼졌다(양자역학 1 ⑩·⑪). 우물 속 묶음도 벽에서 반사되며 곧 퍼지고 뒤엉킨다. 그런데 무한 우물에는 특별한 사정이 있다. **모든 위상의 진동수가 $\omega_1$ 의 정수배**($n^2$ 배)이다.
@@ -363,7 +366,10 @@ $$
 이것을 **양자 되살아남(quantum revival)** 이라 한다. 고전 입자의 왕복 주기와 비교해 보자. 에너지가 $E_{n_0}$ 근처에 모인 묶음의 속력은 $v=p/m=n_0\pi\hbar/ma$ 이므로
 
 $$
-T_\text{cl}=\frac{2a}{v}=\frac{2ma^2}{n_0\pi\hbar}=\frac{T_\text{rev}}{2n_0}
+\begin{aligned}
+T_\text{cl}&=\frac{2a}{v}=\frac{2ma^2}{n_0\pi\hbar}\\
+&=\frac{T_\text{rev}}{2n_0}
+\end{aligned}
 $$
 
 이다. 같은 값이 $T_\text{cl}=2\pi\big/\bigl(\tfrac{d\omega_n}{dn}\bigr)_{n_0}=2\pi/(2n_0\omega_1)$ 으로도 나온다(위상이 이웃 항끼리 어긋나는 빠르기, 곧 군속도). 묶음은 처음 몇 번은 고전 입자처럼 왕복하지만, $n^2$ 의 2차 항(분산) 때문에 퍼져서 우물 전체에 흩어진다. 그리고 $T_\text{rev}$ 의 시간 규모가 되면 다시 모인다.
@@ -373,7 +379,11 @@ $$
 $t=T_\text{rev}/2$ 에서는 $e^{-in^2\pi}=(-1)^{n^2}=(-1)^n$ 이다. 한편 $\psi_n(a-x)=\sqrt{2/a}\sin(n\pi-n\pi x/a)=(-1)^{n+1}\psi_n(x)$ 이므로
 
 $$
-\Psi\!\left(x,\tfrac{T_\text{rev}}{2}\right)=\sum_nc_n(-1)^n\psi_n(x)=-\sum_nc_n\psi_n(a-x)=-\Psi(a-x,0)
+\begin{aligned}
+\Psi\!\left(x,\tfrac{T_\text{rev}}{2}\right)&=\sum_nc_n(-1)^n\psi_n(x)\\
+&=-\sum_nc_n\psi_n(a-x)\\
+&=-\Psi(a-x,0)
+\end{aligned}
 $$
 
 이다. 반 주기에 처음 묶음의 **거울상**이 정확히 나타난다(전체 위상 $-1$ 은 관측되지 않는다). 그 사이의 $T_\text{rev}\times p/q$ 에서는 처음 묶음의 복제본 여러 개가 겹친 **분수 되살아남**이 나타난다. $T_\text{rev}/4$ 에서 복제본 두 개가 생기는 것은 문제 18에서 보인다. 확률 밀도를 $x$–$t$ 평면에 색으로 칠하면 이 구조가 융단 무늬처럼 보여 '양자 융단(quantum carpet)'이라 부른다. 빛의 회절에서 격자의 상이 일정 거리마다 되살아나는 탤벗 효과와 수학적으로 같은 현상이다.
@@ -424,11 +434,12 @@ $$
 속박 상태는 $-V_0<E<0$ 이다(양자역학 1 ⑧의 $E>V_\text{min}$). 안과 밖의 파수를
 
 $$
-k=\frac{\sqrt{2m(E+V_0)}}{\hbar},
+\begin{aligned}
+&k=\frac{\sqrt{2m(E+V_0)}}{\hbar},
 \qquad
-\kappa=\frac{\sqrt{-2mE}}{\hbar},
-\qquad
-k^2+\kappa^2=\frac{2mV_0}{\hbar^2}
+\kappa=\frac{\sqrt{-2mE}}{\hbar}\\
+&k^2+\kappa^2=\frac{2mV_0}{\hbar^2}
+\end{aligned}
 $$
 
 로 두면 안에서는 $\cos kx$, $\sin kx$, 밖에서는 감쇠하는 $e^{-\kappa\lvert x\rvert}$ 이다. ①에서 모든 속박 상태가 짝 또는 홀이므로 둘을 따로 푼다.
@@ -531,11 +542,12 @@ $$
 $E<0$ 이면 $x\ne0$ 에서 $\psi''=\kappa^2\psi$ 이고, 양쪽에서 감쇠하며 $x=0$ 에서 연속인 해는 $\psi=Ae^{-\kappa\lvert x\rvert}$ 뿐이다(홀 해 $\mathrm{sgn}(x)e^{-\kappa\lvert x\rvert}$ 는 원점에서 끊긴다). 도함수 뜀은 $-\kappa A-\kappa A=-2\beta A$ 이므로
 
 $$
-\kappa=\beta=\frac{m\alpha}{\hbar^2},
+\begin{aligned}
+&\kappa=\beta=\frac{m\alpha}{\hbar^2},
 \qquad
-E_b=-\frac{m\alpha^2}{2\hbar^2},
-\qquad
-\psi=\sqrt\beta\,e^{-\beta\lvert x\rvert}
+E_b=-\frac{m\alpha^2}{2\hbar^2}\\
+&\psi=\sqrt\beta\,e^{-\beta\lvert x\rvert}
+\end{aligned}
 $$
 
 이다. 속박 상태는 **정확히 하나**이고, 그 에너지는 ④의 얕은 극한과 일치한다. 크기는 $1/\beta$ 정도이다.
@@ -559,9 +571,10 @@ $$
 양쪽 파수가 같으므로(⑥에서 보듯 흐름의 비가 곧 진폭 제곱의 비) 
 
 $$
-T=\lvert t\rvert^2=\frac{1}{1+\beta^2/k^2}=\frac{1}{1+\lvert E_b\rvert/E},
-\qquad
-R=\frac{1}{1+E/\lvert E_b\rvert}
+\begin{aligned}
+T&=\lvert t\rvert^2=\frac{1}{1+\beta^2/k^2}=\frac{1}{1+\lvert E_b\rvert/E}\\
+R&=\frac{1}{1+E/\lvert E_b\rvert}
+\end{aligned}
 $$
 
 이고 $R+T=1$ 이다. 세 가지를 읽는다. ① 에너지가 속박 에너지의 크기 $\lvert E_b\rvert$ 와 같을 때 $T=R=\frac12$ 이다. 산란 실험만으로 속박 에너지의 규모를 안다. ② $T$ 는 $\alpha^2$ 에만 의존하므로 **밀어내는 델타 장벽**($\alpha<0$)도 같은 $T$ 를 준다. 고전적으로는 넘을 수 없는 무한히 높은 장벽인데도 입자가 지나간다. 장벽의 '넓이'가 유한하기 때문이다. ③ $t(k)$ 를 복소수 $k$ 로 늘리면 $k=i\beta$ 에서 분모가 0, 곧 **극**을 가진다. $k=i\kappa$ 는 $E=-\hbar^2\kappa^2/2m$ 이므로 이 극이 정확히 속박 상태이다. 산란 진폭의 극에서 속박 상태를 읽는 방법은 「산란 이론과 양자역학의 기초 문제」로 이어진다.
@@ -615,13 +628,14 @@ $$
 $V=0$ ($x<0$), $V_0$ ($x>0$)인 계단에 $E>V_0$ 인 입자가 왼쪽에서 온다. $k=\sqrt{2mE}/\hbar$, $q=\sqrt{2m(E-V_0)}/\hbar$ 로 $\psi=e^{ikx}+re^{-ikx}$ ($x<0$), $te^{iqx}$ ($x>0$). $x=0$ 에서 $1+r=t$, $k(1-r)=qt$ 를 풀면
 
 $$
-r=\frac{k-q}{k+q},
+\begin{aligned}
+&r=\frac{k-q}{k+q},
 \qquad
-t=\frac{2k}{k+q},
-\qquad
-R=\left(\frac{k-q}{k+q}\right)^2,
+t=\frac{2k}{k+q}\\
+&R=\left(\frac{k-q}{k+q}\right)^2,
 \qquad
 T=\frac{q}{k}\lvert t\rvert^2=\frac{4kq}{(k+q)^2}
+\end{aligned}
 $$
 
 이다. $R+T=\frac{(k-q)^2+4kq}{(k+q)^2}=1$ 이 확인된다. 고전적으로는 모두 넘어가야 하지만 퍼텐셜이 **갑자기** 바뀌는 곳에서 파동은 일부 반사된다. 빛이 굴절률이 다른 경계에서 반사되는 것과 같은 수식이다($k$, $q$ 가 굴절률 노릇). $R$ 은 $k\leftrightarrow q$ 에 대칭이므로 **내려가는 계단**($V_0<0$)에서도 같은 비율로 반사된다. 반사는 퍼텐셜이 파장보다 짧은 거리에서 변할 때 크고, 파장에 비해 완만하게 변하면 거의 사라진다.
@@ -865,7 +879,11 @@ $$
 두 생성 함수의 곱을 무게 $e^{-\xi^2}$ 와 적분한다. 지수를 완전제곱으로 묶으면 $-\xi^2+2\xi(s+t)-s^2-t^2=-(\xi-s-t)^2+2st$ 이므로
 
 $$
-\int_{-\infty}^{\infty}G(\xi,s)G(\xi,t)e^{-\xi^2}d\xi=\sqrt\pi\,e^{2st}=\sqrt\pi\sum_n\frac{2^ns^nt^n}{n!}
+\begin{aligned}
+\int_{-\infty}^{\infty}G(\xi,s)G(\xi,t)e^{-\xi^2}d\xi
+&=\sqrt\pi\,e^{2st}\\
+&=\sqrt\pi\sum_n\frac{2^ns^nt^n}{n!}
+\end{aligned}
 $$
 
 이다. 왼쪽은 $\sum_{m,n}\frac{s^mt^n}{m!\,n!}\int H_mH_ne^{-\xi^2}d\xi$ 이다. 오른쪽에 $s^mt^n$ ($m\ne n$) 항이 없으므로 직교하고, $s^nt^n$ 의 계수를 비교하면
@@ -941,9 +959,10 @@ $$
 이다(홀 해는 $\sinh\kappa x$). 간격이 넓으면($\beta b\gg1$) $\tanh\kappa b\approx1-2e^{-2\kappa b}$, $\coth\kappa b\approx1+2e^{-2\kappa b}$ 이므로 $\kappa_\pm\approx\beta(1\pm e^{-2\beta b})$, 따라서 홑 우물의 $E_0=-\hbar^2\beta^2/2m$ 에 대해
 
 $$
-E_\pm\approx E_0\bigl(1\pm2e^{-\beta d}\bigr),
-\qquad
-\Delta E=E_--E_+\approx4\lvert E_0\rvert\,e^{-\beta d}
+\begin{aligned}
+E_\pm&\approx E_0\bigl(1\pm2e^{-\beta d}\bigr)\\
+\Delta E&=E_--E_+\approx4\lvert E_0\rvert\,e^{-\beta d}
+\end{aligned}
 $$
 
 이다. **갈라짐은 장벽을 지나는 터널링 진폭 $e^{-\kappa d}$ 에 비례해 지수적으로 작다.** 일반적인 이중 우물에서도 갈라짐은 장벽 투과 진폭($\sqrt T$ 의 규모)에 비례한다.
@@ -953,9 +972,10 @@ $$
 처음에 왼쪽 우물에 있는 상태는 $\psi_L=(\psi_++\psi_-)/\sqrt2$ 이다($\psi_-$ 를 왼쪽에서 양수가 되게 고른다). 양자역학 1 ⑨의 중첩 시간 변화를 적용하면
 
 $$
-\Psi(x,t)=\frac{e^{-iE_+t/\hbar}}{\sqrt2}\Bigl[\psi_++\psi_-e^{-i\Delta Et/\hbar}\Bigr],
-\qquad
-P_R(t)=\sin^2\frac{\Delta E\,t}{2\hbar}
+\begin{aligned}
+\Psi(x,t)&=\frac{e^{-iE_+t/\hbar}}{\sqrt2}\Bigl[\psi_++\psi_-e^{-i\Delta Et/\hbar}\Bigr]\\
+P_R(t)&=\sin^2\frac{\Delta E\,t}{2\hbar}
+\end{aligned}
 $$
 
 이다. 입자는 주기 $T_\text{tun}=2\pi\hbar/\Delta E=h/\Delta E$ 로 두 우물 사이를 오간다. 같은 문제를 두 상태 $\psi_L$, $\psi_R$ 의 $2\times2$ 행렬로 쓰는 방법은 「양자역학의 형식 체계」의 2준위계에서 다룬다.

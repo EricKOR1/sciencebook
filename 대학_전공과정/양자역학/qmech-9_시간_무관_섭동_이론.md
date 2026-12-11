@@ -795,3 +795,280 @@ $$
 
 </details>
 
+### ⑨ 제이만 효과 Ⅰ — 약한 장과 랑데 $g_J$
+
+#### 섭동 항
+
+궤도 운동과 스핀의 자기 모멘트는 $\boldsymbol\mu_l=-\dfrac{e}{2m}\mathbf L$, $\boldsymbol\mu_s=-\dfrac{e}{m}\mathbf S$ ($g_s=2$)이다. 바깥 자기장 $\mathbf B=B\hat{\mathbf z}$ 속에서 에너지는
+
+$$
+\begin{aligned}
+\hat H'_Z&=-(\boldsymbol\mu_l+\boldsymbol\mu_s)\cdot\mathbf B=\frac{e}{2m}(\hat{\mathbf L}+2\hat{\mathbf S})\cdot\mathbf B\\
+&=\frac{\mu_B B}{\hbar}(\hat L_z+2\hat S_z),\qquad \mu_B=\frac{e\hbar}{2m}
+\end{aligned}
+$$
+
+이다($\mu_B=9.274\times10^{-24}\ \mathrm{J/T}=5.788\times10^{-5}\ \mathrm{eV/T}$). 스핀의 $g$ 가 2 라서 $\hat{\mathbf L}+2\hat{\mathbf S}$ 는 $\hat{\mathbf J}$ 와 나란하지 않다. 제이만 효과의 모든 복잡함이 여기서 나온다. 무엇이 좋은 상태인지는 $\hat H'_Z$ 와 미세 구조 가운데 어느 쪽이 큰지에 달려 있다.
+
+#### 약한 장: $\mu_BB\ll$ 미세 구조
+
+미세 구조가 크면 그것까지 넣은 $\lvert n\,l\,j\,m_j\rangle$ 이 비섭동 상태이고, $\hat H'_Z$ 가 섭동이다. 남은 축퇴는 $m_j$ 의 $2j+1$ 겹이다. $\hat H'_Z$ 는 $\hat J_z$ 와 교환하고 그 상태들은 $m_j$ 로 구별되므로 좋은 상태이다. 1차 에너지는
+
+$$
+E_Z^{(1)}=\frac{\mu_BB}{\hbar}\langle\hat J_z+\hat S_z\rangle=\mu_BB\left(m_j+\frac{\langle\hat S_z\rangle}{\hbar}\right)
+$$
+
+이다. $\langle\hat S_z\rangle$ 을 구하는 데는 **투영 정리**를 쓴다. 고전적인 그림으로 말하면, $\mathbf L$ 과 $\mathbf S$ 는 스핀–궤도 결합 때문에 보존되는 $\mathbf J$ 둘레를 빠르게 세차하므로 $\mathbf S$ 의 시간 평균은 $\mathbf J$ 방향 성분만 남는다.
+
+$$
+\langle\hat{\mathbf S}\rangle=\frac{\langle\hat{\mathbf S}\cdot\hat{\mathbf J}\rangle}{j(j+1)\hbar^2}\,\langle\hat{\mathbf J}\rangle
+$$
+
+양자역학에서도 같은 $j$ 안의 행렬 원소에 대해 이 식이 정확히 성립한다(벡터 연산자에 대한 위그너–에카르트 정리의 한 결과). $\hat{\mathbf S}\cdot\hat{\mathbf J}=\tfrac12(\hat J^2+\hat S^2-\hat L^2)$ 을 넣으면
+
+$$
+\boxed{E_Z^{(1)}=g_J\,\mu_BB\,m_j,\qquad g_J=1+\frac{j(j+1)-l(l+1)+\frac34}{2j(j+1)}}
+$$
+
+이다. $g_J$ 를 **랑데 $g$ 인자**(Landé g-factor)라 한다(물리화학 9 의 '란데 간격 규칙'과 같은 사람이다). 각 $(n,l,j)$ 준위가 $2j+1$ 개의 같은 간격으로 갈라지는데, 간격이 준위마다 다르다. 이것이 역사적으로 '이상 제이만 효과'라 불린 것이다.
+
+| 준위 | $^2S_{1/2}$ | $^2P_{1/2}$ | $^2P_{3/2}$ | $^2D_{3/2}$ | $^2D_{5/2}$ |
+|---|---|---|---|---|---|
+| $g_J$ | 2 | 2/3 | 4/3 | 4/5 | 6/5 |
+
+디딤 예제 4에서 클렙슈–고르단 계수로 직접 구한 $\lvert\tfrac12,\tfrac12\rangle$ 의 $\langle\hat L_z+2\hat S_z\rangle=\tfrac13\hbar$ 는 $g_Jm_j=\tfrac23\cdot\tfrac12$ 과 같다. 같은 방법으로 $\lvert\tfrac32,\tfrac12\rangle$ 에서 $\tfrac23(1)+\tfrac13(0)=\tfrac23=\tfrac43\cdot\tfrac12$ 이다.
+
+#### 예제 11 — 0.10 T 에서 수소 $n=2$ 의 갈라짐
+
+$B=0.10\ \mathrm{T}$ 에서 $2s_{1/2}$, $2p_{1/2}$, $2p_{3/2}$ 준위가 각각 몇 개로 갈라지는지와 이웃 $m_j$ 사이 간격(GHz)을 구하시오. 이 자기장이 '약한 장'인지 판단하시오.
+
+**풀이**
+$\mu_BB=5.79\times10^{-6}\ \mathrm{eV}$, $\mu_BB/h=1.40\ \mathrm{GHz}$.
+$2s_{1/2}$: 2개, 간격 $g_J\mu_BB/h=2\times1.40=2.80\ \mathrm{GHz}$. $2p_{1/2}$: 2개, $0.933\ \mathrm{GHz}$. $2p_{3/2}$: 4개, $1.87\ \mathrm{GHz}$.
+판단: 미세 구조 간격 $4.53\times10^{-5}\ \mathrm{eV}$ 에 비해 $\mu_BB$ 는 0.13 배이다. 약한 장 근사는 대체로 맞지만 2차 효과(⑩의 $j$ 섞임)가 몇 % 생긴다.
+
+**의미** 미세 구조 덕분에 같은 에너지였던 $2s_{1/2}$ 와 $2p_{1/2}$ 도 $g_J$ 가 달라(2 와 2/3) 자기장에서 서로 다른 간격으로 갈라진다. $\hat H'_Z$ 는 $l$ 을 바꾸지 않으므로 두 준위가 같은 에너지여도 서로 섞이지 않는다.
+
+<!-- 그림 요청: 약한 자기장에서 수소 n = 2 준위의 제이만 갈라짐 도식. 왼쪽에 B = 0 의 세 준위 2P₃/₂(위), 2S₁/₂ 와 2P₁/₂(아래 같은 높이, 옆으로 조금 떼어 그림). 오른쪽에 B > 0 에서 각 준위가 m_j 별로 갈라진 짧은 가로선: 2P₃/₂ 는 m_j = +3/2, +1/2, −1/2, −3/2 의 4개(간격 (4/3)μ_B B), 2S₁/₂ 는 ±1/2 의 2개(간격 2μ_B B), 2P₁/₂ 는 ±1/2 의 2개(간격 (2/3)μ_B B). 각 선에 m_j 값을 적고, 세 준위의 간격을 'g_J μ_B B' 꼴로 표시한다. 미세 구조 간격(10.9 GHz)이 제이만 간격보다 훨씬 크게 보이도록 세로 축척을 끊어 그린다. -->
+
+#### ✔ 바로 확인
+
+1. (O/X) 약한 장에서 좋은 양자수는 $l$, $j$, $m_j$ 이다.
+2. 빈칸: $^2P_{3/2}$ 준위의 랑데 인자는 (    )이다.
+3. $^2S_{1/2}$ 의 $g_J=2$ 가 전자 스핀의 $g$ 와 같은 까닭은?
+
+<details>
+<summary>정답</summary>
+
+1. O
+2. $4/3$
+3. $l=0$ 이면 궤도 자기 모멘트가 없어 원자의 자기 모멘트가 전부 스핀에서 오기 때문이다.
+
+</details>
+
+### ⑩ 제이만 효과 Ⅱ — 강한 장(파셴–바크)과 중간 장
+
+#### 강한 장: $\mu_BB\gg$ 미세 구조
+
+자기장이 미세 구조보다 훨씬 세면 순서를 바꾼다. 보어 해밀토니안에 $\hat H'_Z$ 를 더한 것이 정확히 풀린다. $\lvert n\,l\,m_l\,m_s\rangle$ 은 $\hat L_z$, $\hat S_z$ 의 고유 상태이므로
+
+$$
+E_{n,m_l,m_s}=-\frac{13.6\ \mathrm{eV}}{n^2}+\mu_BB\,(m_l+2m_s)
+$$
+
+이다. 이것이 **파셴–바크 효과**(Paschen–Back effect)이다. 이제 미세 구조가 섭동이다. 남은 축퇴(예: $l$ 이 다르거나, $(m_l,m_s)=(1,-\tfrac12)$ 와 $(-1,+\tfrac12)$ 처럼 $m_l+2m_s$ 가 같은 상태)가 있지만, $\hat{\mathbf S}\cdot\hat{\mathbf L}=\hat S_z\hat L_z+\tfrac12(\hat S_+\hat L_-+\hat S_-\hat L_+)$ 의 비대각 부분은 $m_l+2m_s$ 를 $\pm1$ 바꾸므로 축퇴한 상태끼리는 잇지 않는다. 따라서 대각 원소 $\langle\hat{\mathbf S}\cdot\hat{\mathbf L}\rangle=\hbar^2m_lm_s$ 만 쓰면 된다. ⑥과 ⑦을 이 기저에서 다시 계산하면($l=0$ 은 다윈 항과 함께 대괄호 안 분수가 1)
+
+$$
+E_\mathrm{fs}^{(1)}=\frac{13.6\ \mathrm{eV}\,\alpha^2}{n^3}\left\{\frac{3}{4n}-\frac{l(l+1)-m_lm_s}{l(l+\frac12)(l+1)}\right\}
+$$
+
+이다. 문제 13에서 이 식을 $n=2$, $B=10\ \mathrm{T}$ 에 써 본다.
+
+#### 중간 장: $n=2$ 의 8×8 행렬
+
+두 효과가 비슷하면 어느 것도 섭동으로 둘 수 없다. 축퇴 섭동 이론의 정신대로, $n=2$ 의 여덟 상태 전체에서 $\hat H'_\mathrm{fs}+\hat H'_Z$ 의 행렬을 만들어 대각화한다. 기저는 $\lvert l\,j\,m_j\rangle$ 로 잡고 $\gamma=E_2^2/2mc^2=(\alpha/8)^2\,13.6\ \mathrm{eV}=1.13\times10^{-5}\ \mathrm{eV}$, $\beta=\mu_BB$ 라 쓴다. 미세 구조는 대각($2s_{1/2}$, $2p_{1/2}$ 는 $-5\gamma$, $2p_{3/2}$ 는 $-\gamma$)이다. $\hat H'_Z$ 는 $m_j$ 와 $l$ 을 바꾸지 않으므로 행렬은 작은 덩어리로 나뉜다.
+- $2s_{1/2}$, $m_j=\pm\tfrac12$: $1\times1$, $E=-5\gamma\pm\beta$.
+- $2p_{3/2}$, $m_j=\pm\tfrac32$: $1\times1$ ($\lvert\pm1,\pm\tfrac12\rangle$ 하나뿐), $E=-\gamma\pm2\beta$.
+- $2p$, $m_j=\pm\tfrac12$: $j=\tfrac32$ 와 $j=\tfrac12$ 가 섞이는 $2\times2$ 두 개.
+
+$m_j=+\tfrac12$ 덩어리를 디딤돌 4의 클렙슈–고르단 계수로 계산하자. $\hat L_z+2\hat S_z=\hat J_z+\hat S_z$ 이고, 대각 원소는 ⑨에서 구한 $\tfrac23\beta$, $\tfrac13\beta$ 이다. 비대각 원소는
+
+$$
+\begin{aligned}
+\langle\tfrac32,\tfrac12\vert\hat S_z\vert\tfrac12,\tfrac12\rangle&=\sqrt{\tfrac23}\left(-\sqrt{\tfrac13}\right)\tfrac{\hbar}{2}+\sqrt{\tfrac13}\sqrt{\tfrac23}\left(-\tfrac{\hbar}{2}\right)\\
+&=-\frac{\sqrt2}{3}\hbar
+\end{aligned}
+$$
+
+이므로
+
+$$
+W_{m_j=\frac12}=\begin{pmatrix}-\gamma+\frac23\beta&-\frac{\sqrt2}{3}\beta\\[2pt]-\frac{\sqrt2}{3}\beta&-5\gamma+\frac13\beta\end{pmatrix}
+$$
+
+이고 고유값은
+
+$$
+E_\pm=E_2-3\gamma+\frac{\beta}{2}\pm\sqrt{4\gamma^2+\frac23\gamma\beta+\frac{\beta^2}{4}}
+$$
+
+이다. $m_j=-\tfrac12$ 덩어리는 $\beta\to-\beta$ 로 바꾼 같은 꼴이다. 두 극한을 확인하자. $\beta\ll\gamma$ 이면 제곱근 $\approx2\gamma+\beta/6$ 이므로 $E_+\approx E_2-\gamma+\tfrac23\beta$ ($2p_{3/2}$, $g_Jm_j=\tfrac43\cdot\tfrac12$), $E_-\approx E_2-5\gamma+\tfrac13\beta$ ($2p_{1/2}$, $\tfrac23\cdot\tfrac12$)로 ⑨와 같다. $\beta\gg\gamma$ 이면 $E_\pm\approx E_2+\tfrac{\beta}{2}\pm\tfrac{\beta}{2}$, 곧 $m_l+2m_s=1$ 과 $0$ 으로 파셴–바크 결과와 같다.
+
+#### 예제 12 — 1 T 에서의 $n=2$ 준위
+
+$B=1.00\ \mathrm{T}$ 에서 $m_j=+\tfrac12$ 의 두 $2p$ 준위를 $\gamma$ 단위로 구하고, 1차 약한 장 근사와 비교하시오.
+
+**풀이**
+$\beta/\gamma=5.789\times10^{-5}/1.133\times10^{-5}=5.11$.
+$E_\pm-E_2=\gamma\left[-3+2.555\pm\sqrt{4+3.41+6.53}\right]=\gamma(-0.445\pm3.733)=+3.29\gamma,\ -4.18\gamma$.
+약한 장 1차 근사: $-1+\tfrac23(5.11)=+2.41\gamma$, $-5+\tfrac13(5.11)=-3.30\gamma$.
+
+**의미** 1 T 에서는 약한 장 근사가 $\gamma$ 의 0.9 배나 틀린다. 실험실의 전자석 범위가 정확히 중간 장이고, 이 영역의 준위는 대각화로만 정확히 구할 수 있다. 8×8 행렬을 직접 대각화하면 여덟 준위가 $B=0$ 의 $\lvert j,m_j\rangle$ 이름표에서 센 장의 $\lvert m_l,m_s\rangle$ 이름표로 끊김 없이 이어진다. 같은 $m_j$ 끼리는 서로 피해 가고(준위 반발), $m_j$ 가 다른 준위는 엇갈려 지나간다.
+
+<!-- 그림 요청: 수소 n = 2 준위의 자기장 의존(중간 장). 가로축 B (0~4 T), 세로축 (E − E₂)/γ (−30~25), γ = 1.13×10⁻⁵ eV, β = μ_B B = 5.11γ·(B/1 T). 여덟 곡선: −5γ ± β (2S₁/₂, 직선), −γ ± 2β (2P, m_j = ±3/2, 직선), −3γ + β/2 ± √(4γ² + (2/3)γβ + β²/4) (m_j = +1/2), −3γ − β/2 ± √(4γ² − (2/3)γβ + β²/4) (m_j = −1/2). B = 0 쪽 끝에 |l, j, m_j⟩ 이름표, B = 4 T 쪽 끝에 |m_l, m_s⟩ 이름표를 단다. B ≈ 0.78 T (β = 4γ, 미세 구조 간격과 같은 곳)에 세로 점선. -->
+
+<!-- 시뮬레이션 요청: 수소 n = 2 준위의 제이만 효과 — 약한 장에서 강한 장까지. 슬라이더로 B (0~5 T, 로그 눈금 선택 가능)를 바꾸면 |l, m_l, m_s⟩ 기저 8개에서 미세 구조(γ = 1.13×10⁻⁵ eV, 2S₁/₂·2P₁/₂ 는 −5γ, 2P₃/₂ 는 −γ, 클렙슈–고르단 계수로 투영)와 μ_B B(L_z + 2S_z)/ħ 를 더한 8×8 행렬을 실시간으로 대각화한다. 위 패널: 0~B_max 의 여덟 준위 곡선과 현재 B 의 세로선, 각 곡선의 색은 m_j 로 구분. 아래 패널: 선택한 준위의 고유 벡터를 |j, m_j⟩ 성분과 |m_l, m_s⟩ 성분 두 막대그래프로 보여 주어 이름표가 넘어가는 모습을 보인다. 체크 상자로 약한 장 1차 근사(g_J μ_B B m_j)와 강한 장 근사(μ_B B(m_l + 2m_s) + 미세 구조 1차)를 점선으로 겹친다. -->
+
+#### ✔ 바로 확인
+
+1. (O/X) 강한 장에서는 $m_l$ 과 $m_s$ 가 좋은 양자수이다.
+2. 빈칸: 중간 장에서 $\hat H'_Z$ 가 섞는 것은 같은 $l$, 같은 (    ) 를 가진 $j=l\pm\tfrac12$ 상태들이다.
+3. $2p_{3/2}$, $m_j=+\tfrac32$ 준위의 에너지가 모든 자기장에서 직선 $E_2-\gamma+2\beta$ 인 까닭은?
+
+<details>
+<summary>정답</summary>
+
+1. O
+2. $m_j$
+3. $m_j=\tfrac32$ 를 만드는 $\lvert m_l,m_s\rangle$ 은 $\lvert1,\tfrac12\rangle$ 하나뿐이어서 섞일 상대가 없다. 그 상태는 $\lvert\tfrac32,\tfrac32\rangle$ 이면서 동시에 $\hat L_z$, $\hat S_z$ 의 고유 상태이다.
+
+</details>
+
+### ⑪ 초미세 갈라짐과 21 cm 선
+
+#### 양성자도 작은 자석이다
+
+양성자도 스핀 $\tfrac12$ 을 갖고 자기 모멘트 $\boldsymbol\mu_p=\dfrac{g_pe}{2m_p}\hat{\mathbf S}_p$ 를 갖는다. 양성자는 쿼크로 이루어진 복합 입자여서 $g_p=5.59$ 로 2와 거리가 멀다. 질량이 $m_p$ 이므로 전자 자기 모멘트보다 약 $g_pm_e/2m_p\approx1/660$ 배 작다. 전자는 이 쌍극자가 만드는 자기장 속에 있다. 점 자기 쌍극자의 장은
+
+$$
+\mathbf B=\frac{\mu_0}{4\pi r^3}\left[3(\boldsymbol\mu_p\cdot\hat{\mathbf r})\hat{\mathbf r}-\boldsymbol\mu_p\right]+\frac{2\mu_0}{3}\boldsymbol\mu_p\,\delta^3(\mathbf r)
+$$
+
+이다. 마지막 **접촉 항**은 쌍극자를 작은 고리 전류의 극한으로 볼 때 그 안쪽의 장에서 나온다(균일하게 자기화된 공 안의 장이 $\tfrac23\mu_0\mathbf M$ 인 것과 같은 계수). 에너지 $\hat H'_\mathrm{hf}=-\boldsymbol\mu_e\cdot\mathbf B$ 에 $\boldsymbol\mu_e=-\dfrac{e}{m_e}\hat{\mathbf S}_e$ 를 넣는다.
+
+#### 바닥 상태에서의 1차 보정
+
+$1s$ 상태는 구 대칭이다. 첫째 항의 각 부분 $3\hat r_i\hat r_j-\delta_{ij}$ 을 구면에서 평균하면 0이므로 첫째 항은 사라지고 접촉 항만 남는다. $\lvert\psi_{100}(0)\rvert^2=1/\pi a_0^3$ 을 쓰면
+
+$$
+\hat H'_\mathrm{hf}\to\frac{\mu_0g_pe^2}{3\pi m_pm_ea_0^3}\,\hat{\mathbf S}_p\cdot\hat{\mathbf S}_e
+$$
+
+이다. 바닥 상태는 두 스핀 때문에 4겹 축퇴해 있다. $\hat{\mathbf S}_p\cdot\hat{\mathbf S}_e$ 는 전체 스핀 $\hat{\mathbf F}=\hat{\mathbf S}_e+\hat{\mathbf S}_p$ 의 $\hat F^2$, $\hat F_z$ 와 교환하므로, 좋은 상태는 「스핀과 각운동량의 덧셈」의 **삼중항**($F=1$)과 **단일항**($F=0$)이다. $\hat{\mathbf S}_p\cdot\hat{\mathbf S}_e=\tfrac12(\hat F^2-\hat S_e^2-\hat S_p^2)$ 는 삼중항에서 $+\tfrac14\hbar^2$, 단일항에서 $-\tfrac34\hbar^2$ 이다. 따라서 삼중항이 위, 단일항이 아래이고 간격은
+
+$$
+\Delta E_\mathrm{hf}=\frac{\mu_0g_pe^2\hbar^2}{3\pi m_pm_ea_0^3}
+$$
+
+이다.
+
+#### 예제 13 — 21 cm 선
+
+$\Delta E_\mathrm{hf}$ 를 eV 로 구하고, 이 간격의 전이에 해당하는 진동수와 파장, 같은 에너지의 온도 $\Delta E/k_\mathrm{B}$ 를 구하시오. ($g_p=5.586$)
+
+**풀이**
+
+$$
+\begin{aligned}
+\Delta E_\mathrm{hf}&=\frac{(1.257\times10^{-6})(5.586)(1.602\times10^{-19})^2(1.055\times10^{-34})^2}{3\pi(1.673\times10^{-27})(9.109\times10^{-31})(0.5292\times10^{-10})^3}\\
+&=9.42\times10^{-25}\ \mathrm{J}=5.88\times10^{-6}\ \mathrm{eV}
+\end{aligned}
+$$
+
+$\nu=\Delta E/h=1.42\times10^9\ \mathrm{Hz}$, $\lambda=c/\nu=0.211\ \mathrm{m}=21.1\ \mathrm{cm}$, $\Delta E/k_\mathrm{B}=0.068\ \mathrm{K}$.
+
+**의미** 측정값은 $1420.4\ \mathrm{MHz}$ 이다(환산 질량과 전자의 $g$ 가 2보다 조금 큰 것을 넣으면 맞아진다). 차가운 성간 수소에서도 $k_\mathrm{B}T\gg\Delta E$ 이므로 두 준위가 $3:1$ 로 채워지고, 삼중항에서 단일항으로의 전이가 21 cm 전파를 낸다. 한 원자의 자발 방출 수명은 약 1000만 년이지만 은하에는 수소가 엄청나게 많아서 이 선이 은하의 나선 팔과 회전 곡선을 그려 낸다(STEP 6).
+
+<!-- 그림 요청: 수소 1s 준위의 초미세 갈라짐 도식. 왼쪽 한 줄 '1S₁/₂ (미세 구조까지)', 오른쪽에 위 'F = 1 (삼중항, 3개 상태)'은 +ΔE/4, 아래 'F = 0 (단일항, 1개 상태)'은 −3ΔE/4 로 갈라진 두 줄. 두 줄 사이 아래로 향하는 물결 화살표 '1420 MHz, 21 cm'. 각 줄 옆에 전자 스핀과 양성자 스핀을 작은 화살표 쌍(↑↑ 와 ↑↓−↓↑ 꼴)으로 그린다. 무게 중심(3 × ΔE/4 − 3ΔE/4 = 0)이 원래 높이임을 점선으로 표시한다. -->
+
+#### ✔ 바로 확인
+
+1. (O/X) 수소 바닥 상태의 초미세 갈라짐에서는 단일항이 삼중항보다 에너지가 낮다.
+2. 빈칸: $l=0$ 상태에서 초미세 상호작용을 만드는 것은 쌍극자 장의 (    ) 항이다.
+3. 초미세 갈라짐이 미세 구조보다 훨씬 작은 주된 까닭은?
+
+<details>
+<summary>정답</summary>
+
+1. O — $\hat{\mathbf S}_p\cdot\hat{\mathbf S}_e=-\tfrac34\hbar^2$ 이고 계수가 양수이다.
+2. 접촉(델타 함수)
+3. 양성자의 자기 모멘트가 질량비 $m_e/m_p$ 만큼(약 1/660 배) 작기 때문이다.
+
+</details>
+
+### ⑫ 슈타르크 효과
+
+#### 섭동 항
+
+전기장 $\mathcal{E}\hat{\mathbf z}$ 속에서 전자(전하 $-e$)의 퍼텐셜 에너지는 $+e\mathcal{E}z$ 이다.
+
+$$
+\hat H'_S=e\mathcal{E}\,\hat z=e\mathcal{E}\,r\cos\theta
+$$
+
+(전기장 세기를 에너지와 구별해 $\mathcal{E}$ 로 쓴다.) $\hat z$ 는 패리티를 뒤집고 $\hat L_z$ 와 교환한다. 그러므로 $\langle n\,l\,m\vert\hat z\vert n'\,l'\,m'\rangle$ 은 $m=m'$ 이고 $l'=l\pm1$ 일 때만 0이 아니다(구면 조화 함수의 곱의 적분).
+
+#### 바닥 상태: 2차 효과와 편극률
+
+$E_1^{(1)}=e\mathcal{E}\langle100\vert\hat z\vert100\rangle=0$ 이다(패리티). 영구 쌍극자가 없다. 2차 보정은 $l=1$, $m=0$ 상태만 거쳐
+
+$$
+E_1^{(2)}=e^2\mathcal{E}^2\sum_{n\ge2}\frac{\lvert\langle n10\vert\hat z\vert100\rangle\rvert^2}{E_1-E_n}\equiv-\frac12\alpha_\mathrm{pol}\mathcal{E}^2
+$$
+
+이다(연속 상태까지 합한다). 전기장이 쌍극자 $\alpha_\mathrm{pol}\mathcal{E}$ 를 유도하고, 그 에너지가 $-\tfrac12\alpha_\mathrm{pol}\mathcal{E}^2$ 이다. 「조화 진동자와 연산자 방법」 ⑨의 진동자 결과와 같은 꼴이다. 무한 합을 직접 하지 않고도 $\alpha_\mathrm{pol}$ 을 위아래로 묶을 수 있다.
+- **아래 한계**: 합의 첫 항($2p_0$)만 남긴다. $\langle210\vert\hat z\vert100\rangle=\dfrac{2^7\sqrt2}{3^5}a_0=0.745a_0$, $E_2-E_1=\tfrac38\,ke^2/a_0$ 이므로 $\alpha_\mathrm{pol}\ge\dfrac{2(0.745)^2}{3/8}(4\pi\varepsilon_0a_0^3)=2.96\,(4\pi\varepsilon_0a_0^3)$.
+- **위 한계**: 모든 분모를 가장 작은 간격 $E_2-E_1$ 로 바꾸면 크기가 커진다. 그러면 남은 합은 디딤 예제 1에서 $\langle z^2\rangle-\langle z\rangle^2=a_0^2$ 이 되므로 $\alpha_\mathrm{pol}\le\dfrac{2a_0^2}{3/8}\cdot\dfrac{1}{a_0^3}(4\pi\varepsilon_0a_0^3)=\tfrac{16}{3}(4\pi\varepsilon_0a_0^3)$.
+
+정확한 값은 $\alpha_\mathrm{pol}=\tfrac92(4\pi\varepsilon_0a_0^3)=0.667\ \text{Å}^3\times4\pi\varepsilon_0$ 이다(1차 파동 함수를 미분방정식으로 직접 푸는 방법으로 얻는다). 두 한계 $2.96\le4.5\le5.33$ 사이에 들어간다.
+
+#### $n=2$: 1차 효과
+
+$n=2$ 의 네 공간 상태 $\lvert200\rangle$, $\lvert211\rangle$, $\lvert210\rangle$, $\lvert21,-1\rangle$ 은 축퇴해 있다(스핀과 미세 구조는 잠시 무시). $W$ 의 원소 가운데 0이 아닌 것은 $m$ 이 같고 $l$ 이 하나 다른 $\langle200\vert\hat z\vert210\rangle$ 하나뿐이다. 지름 적분 $\int_0^\infty R_{20}R_{21}r^3dr=-3\sqrt3\,a_0$ 과 각 적분 $\langle Y_0^0\vert\cos\theta\vert Y_1^0\rangle=1/\sqrt3$ 을 곱하면 $-3a_0$ 이다. 따라서
+
+$$
+W=-3ea_0\mathcal{E}\begin{pmatrix}0&1\\1&0\end{pmatrix}\ (\lvert200\rangle,\lvert210\rangle),\qquad E^{(1)}=\pm3ea_0\mathcal{E}
+$$
+
+이고 $m=\pm1$ 은 1차에서 움직이지 않는다. 좋은 상태 $\tfrac{1}{\sqrt2}(\lvert200\rangle\pm\lvert210\rangle)$ 은 $s$ 와 $p$ 가 섞여 전자 구름이 핵의 한쪽으로 치우친 상태이다. 영구 쌍극자 $\mp3ea_0$ 이 생겨 에너지가 전기장에 **비례**한다. 축퇴가 있는 수소에서만 생기는 1차 슈타르크 효과이다.
+
+#### 예제 14 — 10 kV/cm 에서의 슈타르크 이동
+
+$\mathcal{E}=1.0\times10^6\ \mathrm{V/m}$ 에서 (1) $n=2$ 의 1차 갈라짐 (2) 바닥 상태의 2차 이동을 eV 로 구하고 (3) 1차 효과를 쓸 수 있는 전기장의 조건을 미세 구조와 비교해 쓰시오. ($4\pi\varepsilon_0a_0^3=1.649\times10^{-41}\ \mathrm{C\cdot m^2/V}$)
+
+**풀이**
+(1) $3ea_0\mathcal{E}=3(0.5292\times10^{-10}\ \mathrm{m})(1.0\times10^6\ \mathrm{V/m})\,e=1.59\times10^{-4}\ \mathrm{eV}$. 준위는 $E_2\pm1.59\times10^{-4}\ \mathrm{eV}$ 와 그대로인 두 준위.
+(2) $\alpha_\mathrm{pol}=4.5\times1.649\times10^{-41}=7.42\times10^{-41}$. $-\tfrac12\alpha_\mathrm{pol}\mathcal{E}^2=-3.7\times10^{-29}\ \mathrm{J}=-2.3\times10^{-10}\ \mathrm{eV}$.
+(3) 미세 구조를 무시하려면 $3ea_0\mathcal{E}\gg4.53\times10^{-5}\ \mathrm{eV}$, 곧 $\mathcal{E}\gg2.9\times10^5\ \mathrm{V/m}$.
+
+**의미** 같은 전기장에서 $n=2$ 의 이동은 바닥 상태의 약 70만 배이다. 1차와 2차의 차이가 이렇게 크다. 전기장이 약하면 $n=2$ 에서도 미세 구조가 먼저이므로 $\lvert j\,m_j\rangle$ 을 기저로 다시 계산해야 하고(문제 16), 갈라짐으로 생기는 스펙트럼선의 편광과 세기는 선택 규칙으로 정해진다(「3차원 문제와 수소 원자」의 미리 보기, 「시간 의존 섭동 이론과 빛–물질 상호작용」).
+
+<!-- 그림 요청: 수소 n = 2 준위의 1차 슈타르크 효과. 가로축 전기장 𝓔 (0~2×10⁶ V/m), 세로축 (E − E₂) (meV, −0.35~0.35). 세 직선: +3ea₀𝓔 (기울기 0.159 meV per 10⁶ V/m, 이름표 '(|200⟩ − |210⟩)/√2'), 0 (두 겹, 이름표 '|21±1⟩'), −3ea₀𝓔 (이름표 '(|200⟩ + |210⟩)/√2'). 위·아래 직선 옆에 전자 구름이 핵의 아래쪽·위쪽으로 치우친 작은 그림(핵은 점, 𝓔 화살표는 +z)을 곁들인다. 같은 축에 바닥 상태 이동 −½α𝓔² 이 이 눈금에서 보이지 않을 만큼 작음을 '1s: −2.3×10⁻¹⁰ eV (10⁶ V/m)' 라는 주석으로 적는다. -->
+
+#### ✔ 바로 확인
+
+1. (O/X) 수소 바닥 상태의 슈타르크 이동은 전기장의 1제곱에 비례한다.
+2. 빈칸: $\hat z$ 의 행렬 원소가 0이 아니려면 $m$ 이 (    ) $l$ 이 (    ) 달라야 한다.
+3. 수소의 1차 슈타르크 효과가 다른 원자(예: 나트륨의 $3s$, $3p$)에서는 보통 2차 효과가 되는 까닭은?
+
+<details>
+<summary>정답</summary>
+
+1. X — 2제곱이다(1차 보정이 패리티 때문에 0).
+2. 같고, 1만큼
+3. 다른 원자에서는 가려막기 때문에 $l$ 축퇴가 풀려 $s$ 와 $p$ 준위가 멀리 떨어져 있다. 비축퇴이므로 1차 보정이 0이고 2차가 주된 효과가 된다.
+
+</details>
+
+---
+
