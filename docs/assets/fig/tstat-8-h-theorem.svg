@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="t-tstat-8-h-theorem d-tstat-8-h-theorem">
   <title id="t-tstat-8-h-theorem">그림 열·통계물리학 8-11 H 정리와 되돌림 반론</title>
-  <desc id="d-tstat-8-h-theorem">왼쪽 절반에 몰려 있던 기체(t = 0)가 퍼지면서 H_B가 빠르게 줄어 평형값 근처에서 작게 출렁인다(실선). t = t₁에 모든 속도를 정확히 뒤집으면 H_B가 거울 대칭으로 다시 올라가 t = 2t₁에 처음 값으로 돌아온다(파선). 뒤집을 때 속도 방향을 0.001 라디안 남짓 흔드는 아주 작은 교란을 함께 주면 잠깐 올라가다가 곧 다시 내려간다(회색 실선). 모형 계산: 고정된 원판 9개가 있는 상자 속에서 튕기는 분자 2000개(원판 충돌이 혼돈을 만든다), H_B는 위치를 8×8 칸으로 나누어 센 Σp ln p이다. 위의 상자는 t = 0, t₁, 2t₁(정확히 뒤집은 경우)의 분자 배치이다.</desc>
+  <desc id="d-tstat-8-h-theorem">왼쪽 절반에 몰려 있던 기체(t = 0)가 퍼지면서 H가 빠르게 줄고, 분자 수가 유한하므로 평형값 근처에서 작게 출렁인다(실선). t = t₁에 모든 속도를 정확히 뒤집으면 H가 거울 대칭으로 다시 올라가 t = 2t₁에 처음 값으로 돌아온다(파선). 뒤집을 때 속도 방향을 0.001 라디안 남짓 흔드는 아주 작은 교란을 함께 주면 잠깐 올라가다가 곧 다시 내려간다(회색 실선). 모형 계산: 고정된 원판 9개가 있는 상자 속에서 튕기는 분자 2000개(원판 충돌이 혼돈을 만든다). 이 모형에서는 분자의 속력이 바뀌지 않으므로, 속도 분포로 정의한 본문의 H_B 대신 위치를 8×8 칸으로 나누어 센 H = Σp ln p를 그렸다(같은 구실을 하는 거칠게 센 H). 위의 상자는 t = 0, t₁, 2t₁(정확히 뒤집은 경우)의 분자 배치이다.</desc>
   <style>
     .tstat-8-h-theorem-sink{fill:none;stroke:var(--fig-ink)}
     .tstat-8-h-theorem-fink{fill:var(--fig-ink);stroke:none}
@@ -53,7 +53,7 @@
   <text x="330.0" y="381.0" class="tstat-8-h-theorem-tink" style="font-size:15px" text-anchor="middle"><tspan style="font-style:italic">t</tspan><tspan dy="4" style="font-size:10px;font-style:normal">1</tspan><tspan dy="-4">​</tspan></text>
   <text x="580.0" y="381.0" class="tstat-8-h-theorem-tink" style="font-size:15px" text-anchor="middle"><tspan style="font-style:normal">2</tspan><tspan style="font-style:italic">t</tspan><tspan dy="4" style="font-size:10px;font-style:normal">1</tspan><tspan dy="-4">​</tspan></text>
   <text x="380.0" y="408.0" class="tstat-8-h-theorem-tink" style="font-size:15px" text-anchor="middle"><tspan style="font-style:normal">시간 </tspan><tspan style="font-style:italic">t</tspan></text>
-  <text x="30.0" y="275.0" class="tstat-8-h-theorem-tink" style="font-size:15px" text-anchor="middle" transform="rotate(-90 30.0 275.0)"><tspan style="font-style:italic">H</tspan><tspan dy="4" style="font-size:10px;font-style:normal">B</tspan><tspan dy="-4">​</tspan><tspan style="font-style:normal">(</tspan><tspan style="font-style:italic">t</tspan><tspan style="font-style:normal">)</tspan></text>
+  <text x="30.0" y="275.0" class="tstat-8-h-theorem-tink" style="font-size:15px" text-anchor="middle" transform="rotate(-90 30.0 275.0)"><tspan style="font-style:italic">H</tspan><tspan style="font-style:normal">(</tspan><tspan style="font-style:italic">t</tspan><tspan style="font-style:normal">) (위치 칸으로 셈)</tspan></text>
   <line x1="80.0" y1="343.5" x2="680.0" y2="343.5" class="tstat-8-h-theorem-smuted" style="stroke-width:1;stroke-dasharray:2 4"/>
   <text x="110.0" y="337.5" class="tstat-8-h-theorem-tmuted" style="font-size:13px" text-anchor="start"><tspan style="font-style:normal">평형값</tspan></text>
   <line x1="80.0" y1="210.7" x2="130.0" y2="210.7" class="tstat-8-h-theorem-smuted" style="stroke-width:1;stroke-dasharray:2 4"/>
