@@ -95,8 +95,8 @@ Sims.register('mj-two-particle-density', {
       if (narrow) {
         var side = Math.min(W - 60, H * 0.46);
         map = { x: (W - side) / 2 + 14, y: 22, s: side };
-        cut = { x: 48, y: map.y + side + 48, w: W - 62, h: H * 0.17 };
-        bar = { x: 48, y: cut.y + cut.h + 42, w: W - 62, h: H - (cut.y + cut.h + 42) - 34 };
+        cut = { x: 48, y: map.y + side + 64, w: W - 62, h: H * 0.16 };
+        bar = { x: 48, y: cut.y + cut.h + 50, w: W - 62, h: H - (cut.y + cut.h + 50) - 30 };
       } else {
         var s2 = H - 70;
         map = { x: 58, y: 22, s: s2 };
@@ -157,9 +157,9 @@ Sims.register('mj-two-particle-density', {
       });
       lab(T, '대각선 x₁ = x₂ = x 를 따라 자른 밀도', cut.x, cut.y - 8, T.figInk, 'left', 12);
       lab(T, 'x / ' + unit, cut.x + cut.w, cut.y + cut.h + 14, T.figMuted, 'right', 11);
-      lab(T, '보손', cut.x + cut.w - 70, cut.y + 12, T.figBlue, 'left', 11);
-      lab(T, '구별', cut.x + cut.w - 70, cut.y + 26, T.figMuted, 'left', 11);
-      lab(T, '페르미온 (0)', cut.x + cut.w - 70, cut.y + 40, T.figRed, 'left', 11);
+      lab(T, '보손', cut.x, cut.y + cut.h + 14, T.figBlue, 'left', 11);
+      lab(T, '구별(점선)', cut.x + 34, cut.y + cut.h + 14, T.figMuted, 'left', 11);
+      lab(T, '페르미온(0)', cut.x + 98, cut.y + cut.h + 14, T.figRed, 'left', 11);
       // 막대그래프
       var vals = [['구별', S.dist, T.figMuted], ['보손', S.bos, T.figBlue], ['페르미온', S.fer, T.figRed], ['교환 항', S.ex, T.figAmber]];
       var vm = st.pot === 'well' ? 0.3 : Math.max(4, (S.fer || S.dist) * 1.15);

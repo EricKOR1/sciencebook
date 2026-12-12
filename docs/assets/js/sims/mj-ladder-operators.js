@@ -174,7 +174,7 @@ Sims.register('mj-ladder-operators', {
         });
         txt('|' + n + '⟩ 열', mx0 + n * cs + cs / 2, my0 + cs * (MAT + 1) + 13, T.figAmber, 11, 'center', true);
       } else {
-        txt('n > ' + MAT + ' 은 잘라 낸 바깥', mx0 + cs * (MAT + 1) / 2, my0 + cs * (MAT + 1) / 2, T.figRed, 12, 'center', true);
+        txt('|' + n + '⟩ 열은 잘라 낸 바깥 (n > ' + MAT + ')', mx0 + cs * (MAT + 1) / 2, my0 + cs * (MAT + 1) + 13, T.figRed, 11, 'center', true);
       }
 
       rN.set('|' + n + '⟩');

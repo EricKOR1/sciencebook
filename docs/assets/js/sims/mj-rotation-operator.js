@@ -124,6 +124,7 @@ Sims.register('mj-rotation-operator', {
       label: '돌린 상태의 각 부분 파동 함수(크기와 위상) 또는 j = 1/2 상태의 방향',
       aspect: function (w) { return w < 560 ? 0.95 : 0.55; },
       draw: function (g, T, S) {
+        if (!c) return;   // 첫 그리기는 update() 전에 불린다
         var ax = 2.6;
         [[[ax, 0, 0], 'x'], [[0, ax, 0], 'y'], [[0, 0, ax], 'z']].forEach(function (a) {
           var e = P(a[0][0], a[0][1], a[0][2]);

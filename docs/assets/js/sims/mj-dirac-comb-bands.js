@@ -119,8 +119,8 @@ Sims.register('mj-dirac-comb-bands', {
       ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.8; ctx.beginPath();
       for (i = 0; i <= 900; i++) { var EE = Ew[0] + (Ew[1] - Ew[0]) * i / 900, fv = Math.max(-fr * 1.5, Math.min(fr * 1.5, fE(EE))); if (i) ctx.lineTo(Xf(fv), Y(EE)); else ctx.moveTo(Xf(fv), Y(EE)); }
       ctx.stroke(); ctx.restore();
-      lab(T, 'E(q) 띠 (실선)  · 접은 자유 전자 (점선)', L + 2, top - 8, T.figInk, 'left', narrow ? 10.5 : 12);
-      lab(T, '띠 조건 f', gx + 2, top - 8, T.figInk, 'left', 12);
+      lab(T, narrow ? 'E(q) 띠 · 자유 전자(점선)' : 'E(q) 띠 (실선)  · 접은 자유 전자 (점선)', L + 2, top - 8, T.figInk, 'left', narrow ? 10.5 : 12);
+      lab(T, narrow ? 'f' : '띠 조건 f', gx + 2, top - 8, T.figInk, 'left', 12);
       // 읽기 값
       function band(i) { return Bs[i] ? fmt(Bs[i].lo) + ' ~ ' + (Bs[i].cut ? '…' : fmt(Bs[i].hi)) + ' eV' : '—'; }
       function gap(i) { return Bs[i] && Bs[i + 1] && !Bs[i].cut ? fmt(Bs[i + 1].lo - Bs[i].hi) + ' eV' : '—'; }

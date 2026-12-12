@@ -27,7 +27,7 @@ Sims.register('mj-radial-shooting', {
       if (st.pot === 'inf') return 1;
       var k = Math.sqrt(Math.max(-eps, 1e-6));
       if (st.pot === 'coul') { var rt = outerTurn(eps, 400 / st.Z); return Math.min(rt + 7 / k, 260 / st.Z); }
-      if (st.pot === 'fin') return Math.min(1 + 7 / k, 8);
+      if (st.pot === 'fin') { var want = 1 + 7 / k, opts = [2, 3, 4, 5, 6, 8]; for (var q = 0; q < opts.length; q++) if (opts[q] >= want) return opts[q]; return 8; }  // r = a 가 격자점에 오도록
       return Math.sqrt(Math.max(eps, 1)) + 3.2;
     }
     function outerTurn(eps, rmax) { // V_eff = ε 의 가장 바깥 점
@@ -47,30 +47,44 @@ Sims.register('mj-radial-shooting', {
     }
     function tail(eps, rEnd) { var s = integrate(eps, rEnd); return s.u[N]; }
 
-    function findEigen() {
-      var eps = POT[st.pot].eps(st.D), rEnd = rEndFor(eps) * 1.15, R = POT[st.pot].rng();
-      var lo = POT[st.pot].eps(R[0]), hi = POT[st.pot].eps(R[1]);
-      var d = (hi - lo) / 600, g0 = tail(eps, rEnd), a = null, b = null;
-      for (var k = 1; k <= 600 && a === null; k++) {
-        var up = eps + k * d, dn = eps - k * d, g;
-        if (up <= hi) { g = tail(up, rEnd); if (g * g0 <= 0) { a = up - d; b = up; } }
-        if (a === null && dn >= lo) { g = tail(dn, rEnd); if (g * g0 <= 0) { a = dn; b = dn + d; } }
-      }
-      if (a === null) { st.msg = '이 범위에서 고유값을 찾지 못했다'; draw(); return; }
+    function bisect(a, b, rEnd) {
       var ga = tail(a, rEnd);
-      for (k = 0; k < 60; k++) { var m = (a + b) / 2, gm = tail(m, rEnd); if (gm * ga <= 0) b = m; else { a = m; ga = gm; } }
-      var e = (a + b) / 2, D = POT[st.pot].disp(e);
+      for (var k = 0; k < 60; k++) { var m = (a + b) / 2, gm = tail(m, rEnd); if (gm * ga <= 0) b = m; else { a = m; ga = gm; } }
+      return (a + b) / 2;
+    }
+    function bracket(eps, rEnd, d, kmax, lo, hi) {
+      var g0 = tail(eps, rEnd);
+      for (var k = 1; k <= kmax; k++) {
+        var up = eps + k * d, dn = eps - k * d;
+        if (up <= hi && tail(up, rEnd) * g0 <= 0) return [up - d, up];
+        if (dn >= lo && tail(dn, rEnd) * g0 <= 0) return [dn, dn + d];
+      }
+      return null;
+    }
+    function findEigen() {
+      var eps = POT[st.pot].eps(st.D), R = POT[st.pot].rng();
+      var lo = POT[st.pot].eps(R[0]), hi = POT[st.pot].eps(R[1]), d = (hi - lo) / 600;
+      var br = bracket(eps, rEndFor(eps), d, 600, lo, hi);
+      if (!br) { st.msg = '이 범위에서 고유값을 찾지 못했다'; draw(); return; }
+      var e = bisect(br[0], br[1], rEndFor(eps));
+      // 끝점 r 을 고유값에 맞춰 다시 잡고 한 번 더 다듬는다(그림과 같은 격자)
+      for (var it = 0; it < 2; it++) {
+        var rE2 = rEndFor(e), b2 = bracket(e, rE2, d / 50, 100, lo, hi);
+        if (b2) e = bisect(b2[0], b2[1], rE2);
+      }
+      var D = POT[st.pot].disp(e);
       eSl.set(D);
-      var nodes = countNodes(integrate(e, rEnd));
+      var nodes = countNodes(integrate(e, rEndFor(e)), e);
       var dup = st.found.some(function (q) { return q.pot === st.pot && q.l === st.l && q.Z === st.Z && Math.abs(q.D - D) < 1e-4 * Math.max(1, Math.abs(D)); });
       if (!dup) st.found.push({ pot: st.pot, l: st.l, Z: st.Z, D: D, nodes: nodes });
       st.msg = '고유값 E = ' + fmt(D) + ' ' + POT[st.pot].unit + ' (l = ' + st.l + ', 마디 ' + nodes + '개' + (st.pot === 'coul' ? ', n = ' + (nodes + st.l + 1) : '') + ')';
       draw();
     }
-    function countNodes(s) {
+    function countNodes(s, eps) {
+      // 마디는 바깥 전환점 안쪽(조금 너머까지)에서만 센다 — 먼 곳에서 발산하며 생기는 부호 바뀜은 빼고 센다
       var u = s.u, mx = 0, i, n = 0, last = 0, lim;
-      for (i = 1; i <= N; i++) mx = Math.max(mx, Math.abs(u[i]));
-      lim = st.pot === 'inf' ? N - 3 : N;
+      lim = st.pot === 'inf' ? N - 3 : Math.min(N, Math.round(outerTurn(eps, s.rEnd) * 1.25 / s.h));
+      for (i = 1; i <= lim; i++) mx = Math.max(mx, Math.abs(u[i]));
       for (i = 2; i <= lim; i++) {
         if (u[i] === 0) continue;
         var sg = u[i] > 0 ? 1 : -1;
@@ -180,7 +194,7 @@ Sims.register('mj-radial-shooting', {
       ladder(T, G3);
       rE.set(fmt(st.D) + ' ' + P.unit);
       rS.set(state);
-      rN.set(countNodes(s) + '개' + (st.msg ? ' · ' + st.msg : ''));
+      rN.set(countNodes(s, eps) + '개' + (st.msg ? ' · ' + st.msg : ''));
     }
     function ladder(T, G) {
       box(T, G);
