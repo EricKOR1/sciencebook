@@ -43,6 +43,8 @@ async function check(pg, cfg) {
   await p.setViewport({ width: cfg.width, height: 900, deviceScaleFactor: 1 });
   await p.emulateMediaFeatures([{ name: 'prefers-color-scheme', value: cfg.theme }]);
   await p.goto('file://' + path.join(OUT, pg), { waitUntil: 'load' });
+  // 글꼴이 다 실린 뒤에 잰다(KaTeX 근호 꼬리가 잠깐 넘쳐 보이는 거짓 경보를 막는다). 3초를 넘기지 않는다.
+  await Promise.race([p.evaluate(() => (document.fonts ? document.fonts.ready.then(() => true) : true)).catch(() => {}), new Promise((r) => setTimeout(r, 3000))]);
   await new Promise((r) => setTimeout(r, 250));
   // 시뮬레이션을 하나씩 화면에 올려 움직여 본다
   const n = await p.$$eval('figure.sim', (fs) => fs.length);
