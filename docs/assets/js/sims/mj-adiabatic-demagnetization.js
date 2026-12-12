@@ -14,7 +14,12 @@ Sims.register('mj-adiabatic-demagnetization', {
     function fmtT(T) {
       if (T >= 1) return T.toFixed(2) + ' K';
       if (T >= 1e-3) return (T * 1e3).toPrecision(3) + ' mK';
-      return (T * 1e6).toPrecision(3) + ' μK';
+      if (T >= 1e-6) return (T * 1e6).toPrecision(3) + ' μK';
+      return (T * 1e9).toPrecision(3) + ' nK';
+    }
+    function fmtTick(e) {   // 로그 축 눈금 10^e K
+      var u = e >= 0 ? [0, ' K'] : e >= -3 ? [3, ' mK'] : e >= -6 ? [6, ' μK'] : [9, ' nK'];
+      return Math.round(Math.pow(10, e + u[0])) + u[1];
     }
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 0.95 : 0.52; }, label: '상자성 염의 S–T 도표와 냉각 경로' });
     var ctx = cv.ctx;
@@ -37,7 +42,6 @@ Sims.register('mj-adiabatic-demagnetization', {
     var g2 = api.group();
     var bAxis = api.button('온도축: 로그', function () { st.lin = !st.lin; bAxis.textContent = st.lin ? '온도축: 선형' : '온도축: 로그'; draw(); }, { parent: g2 });
     api.button('예제 13 조건', function () { preset(1.0, 1.0, -2); }, { parent: g2 });
-    api.button('문제 7 (2) 조건', function () { preset(1.0, 2.0, Math.log10(0.05)); }, { parent: g2 });
 
     function preset(Ti, Bi, lb) { st.Ti = Ti; st.Bi = Bi; sTi.input.value = Ti; sBi.input.value = Bi; sb.input.value = lb;
       sTi.set(Ti); sBi.set(Bi); sb.set(lb); st.lb = lb; restart(); }
@@ -85,25 +89,27 @@ Sims.register('mj-adiabatic-demagnetization', {
       var T = api.tokens(), w = cv.w, h = cv.h, narrow = w < 560;
       ctx.clearRect(0, 0, w, h); ctx.fillStyle = T.figPaper; ctx.fillRect(0, 0, w, h);
       var r = { x: 52, y: 14, w: w - 70, h: h - 56 };
-      var lo = -5, hi = 1, tmax = Math.max(st.Ti * 1.15, 0.35);
+      /* 로그 축의 왼쪽 끝: 되풀이해 더 식으면 넓힌다(10 μK 보다 낮아질 때) */
+      var tlow = st.T; st.path.forEach(function (q) { if (q[0] < tlow) tlow = q[0]; });
+      var lo = Math.max(-12, Math.min(-5, Math.floor(Math.log10(Math.max(tlow, 1e-12)) - 0.3))), hi = 1, tmax = Math.max(st.Ti * 1.15, 0.35);
       function X(Tk) {
         if (st.lin) return r.x + Tk / tmax * r.w;
         return r.x + (Math.log10(Math.max(Tk, 1e-12)) - lo) / (hi - lo) * r.w;
       }
       function Y(s) { return r.y + r.h - s / 0.75 * r.h; }
       // 눈금
-      ctx.font = '11px ' + T.fontBody; ctx.lineWidth = 1; ctx.strokeStyle = T.rule; ctx.fillStyle = T.figMuted;
+      ctx.font = '12px ' + T.fontBody; ctx.lineWidth = 1; ctx.strokeStyle = T.rule; ctx.fillStyle = T.figMuted;
       ctx.textAlign = 'center';
-      var xt = st.lin ? niceTicks(tmax) : [-5, -4, -3, -2, -1, 0, 1];
+      var xt = st.lin ? niceTicks(tmax) : []; if (!st.lin) for (var e = lo; e <= hi; e++) xt.push(e);
       xt.forEach(function (v, i) {
         var Tk = st.lin ? v : Math.pow(10, v), x = X(Tk);
         ctx.beginPath(); ctx.moveTo(x, r.y); ctx.lineTo(x, r.y + r.h); ctx.stroke();
-        if (!narrow || st.lin || i % 2 === 0) ctx.fillText(st.lin ? (v === 0 ? '0' : fmtT(v)) : fmtT(Tk), x, r.y + r.h + 14);
+        if ((!narrow && xt.length <= 8) || st.lin || (hi - v) % 2 === 0) ctx.fillText(st.lin ? (v === 0 ? '0' : fmtT(v)) : fmtTick(v), x, r.y + r.h + 14);
       });
       ctx.textAlign = 'right';
       [0, 0.2, 0.4, 0.6].forEach(function (s) { ctx.beginPath(); ctx.moveTo(r.x, Y(s)); ctx.lineTo(r.x + r.w, Y(s)); ctx.stroke(); ctx.fillText(s.toFixed(1), r.x - 5, Y(s) + 4); });
       ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.2; ctx.strokeRect(r.x, r.y, r.w, r.h);
-      ctx.fillStyle = T.figInk; ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'center';
+      ctx.fillStyle = T.figInk; ctx.font = '13px ' + T.fontBody; ctx.textAlign = 'center';
       ctx.fillText('온도 T (' + (st.lin ? '선형' : '로그') + ' 눈금)', r.x + r.w / 2, r.y + r.h + 32);
       ctx.save(); ctx.translate(16, r.y + r.h / 2); ctx.rotate(-Math.PI / 2); ctx.fillText('S/R', 0, 0); ctx.restore();
       ctx.save(); ctx.beginPath(); ctx.rect(r.x, r.y, r.w, r.h); ctx.clip();
@@ -126,11 +132,11 @@ Sims.register('mj-adiabatic-demagnetization', {
       ctx.stroke();
       ctx.fillStyle = T.figInk; ctx.beginPath(); ctx.arc(X(st.T), Y(Sr(st.T, st.B)), 5.5, 0, 2 * Math.PI); ctx.fill();
       ctx.restore();
-      ctx.font = 'italic 12px ' + T.fontBody; ctx.textAlign = 'left';
+      ctx.font = 'italic 13px ' + T.fontBody; ctx.textAlign = 'left';
       ctx.lineWidth = 3; ctx.strokeStyle = T.figPaper;
       var lb0 = 'B = 0', lb1 = 'B = ' + st.Bi.toFixed(1) + ' T';
       ctx.strokeText(lb0, r.x + 8, r.y + 16); ctx.fillStyle = T.figBlue; ctx.fillText(lb0, r.x + 8, r.y + 16);
-      ctx.strokeText(lb1, r.x + 70, r.y + 16); ctx.fillStyle = T.figRed; ctx.fillText(lb1, r.x + 70, r.y + 16);
+      ctx.strokeText(lb1, r.x + 74, r.y + 16); ctx.fillStyle = T.figRed; ctx.fillText(lb1, r.x + 74, r.y + 16);
       ctx.font = '12px ' + T.fontBody; ctx.fillStyle = T.figMuted; ctx.textAlign = 'right';
       ctx.fillText('ln 2', r.x + r.w - 6, Y(Math.LN2) - 5);
       rT.set(fmtT(st.T)); rB.set(st.B.toFixed(2) + ' T'); rS.set(Sr(st.T, st.B).toFixed(3));

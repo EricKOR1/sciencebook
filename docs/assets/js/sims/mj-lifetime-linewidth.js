@@ -11,7 +11,7 @@ Sims.register('mj-lifetime-linewidth', {
     var rW = api.readout('반치 전폭 Γ/2π ');
     var rN = api.readout('남은 들뜬 원자 ');
     var rP = api.readout('낸 광자 (창 밖) ');
-    api.slider({ id: 'mj-lifetime-linewidth-tau', label: '수명 τ', min: Math.log10(0.5), max: Math.log10(50), step: 0.01, value: 1,
+    api.slider({ id: 'mj-lifetime-linewidth-tau', label: '수명 τ', min: -0.3, max: 1.7, step: 0.01, value: 1,
       format: function (v) { var t = Math.pow(10, v); return (t < 10 ? t.toFixed(2) : t.toFixed(1)) + ' ns'; },
       onInput: function (v) { st.tau = Math.pow(10, v); start(); } });
     api.slider({ id: 'mj-lifetime-linewidth-n', label: '원자 수 N', min: 10, max: 2000, step: 10, value: st.N,

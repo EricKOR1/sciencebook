@@ -172,7 +172,7 @@ Sims.register('mj-bloch-sphere-rabi', {
     // ── 조작부
     var s0 = api.slider({ id: 'mj-bsr-f0', label: 'B₀ (라모어 진동수 ω₀/2π)', min: 2, max: 20, step: 0.5, value: P.f0, format: function (v) { return v.toFixed(1) + ' MHz'; }, onInput: function (v) { P.f0 = v; reset(); } });
     var sR = api.slider({ id: 'mj-bsr-fr', label: 'B₁ (라비 진동수 Ω/2π)', min: 0.2, max: 2, step: 0.05, value: P.fR, format: function (v) { return v.toFixed(2) + ' MHz'; }, onInput: function (v) { P.fR = v; reset(); } });
-    var sD = api.slider({ id: 'mj-bsr-fd', label: '회전 장의 진동수 ω/2π = ω₀/2π + Δ/2π, 어긋남 Δ/2π', min: -3, max: 3, step: 0.05, value: P.fD, format: function (v) { return fmt(v, 2) + ' MHz (ω/2π = ' + (P.f0 + v).toFixed(2) + ' MHz)'; }, onInput: function (v) { P.fD = v; reset(); } });
+    var sD = api.slider({ id: 'mj-bsr-fd', label: '회전 장의 어긋남 Δ/2π = (ω − ω₀)/2π', min: -3, max: 3, step: 0.05, value: P.fD, format: function (v) { return fmt(v, 2) + ' MHz (ω/2π = ' + (P.f0 + v).toFixed(2) + ' MHz)'; }, onInput: function (v) { P.fD = v; reset(); } });
     var sA = api.slider({ id: 'mj-bsr-ang', label: '펄스 길이 (펄스 각 Ωt_p)', min: 10, max: 720, step: 5, value: P.ang, format: function (v) { return v + '° (' + (v * D2R / (TAU * P.fR)).toFixed(3) + ' μs)'; }, onInput: function (v) { P.ang = v; P.mode = 'pulse'; setMode(); reset(); } });
     var gM = api.group();
     var bH = api.button('π/2 펄스', function () { sA.set(90); }, { toggle: true, parent: gM });

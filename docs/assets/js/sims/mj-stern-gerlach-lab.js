@@ -134,13 +134,14 @@ Sims.register('mj-stern-gerlach-lab', {
             }
           });
           if (m === 'r') {
-            rect((s.Bn - s.R2 + s.Bn) / 2 - 2, 0, s.R2 + 8, 2 * G.d + 16, null, T.figMuted, 1.2, [4, 3]);
-            if (G.hor) text(s.Bn - 2, -(G.d + 9), '되돌림', -1, T, { size: 12, color: T.figMuted, align: 'right' });
+            rect((s.Bn - s.R2 + s.Bn) / 2 - 2, 0, s.R2 + 8, 2 * G.d + 10, null, T.figMuted, 1.2, [4, 3]);
+            if (G.hor) text(s.Bn - 2, G.d + 9, '되돌림', 1, T, { size: 12, color: T.figMuted, align: 'right' });
             else text((s.Bn - s.R2 + s.Bn) / 2 - 2, -(G.d + 10), '되돌림', -1, T, { size: 12, color: T.figMuted });
             if (st.rec) {
               var vr = vOf(i, s.blk, 1);
               rect(s.blk + 2, vr, 12, 12, T.figSoftAmber, T.figAmber, 1.4);
-              text(s.blk + 2, vr + (G.hor ? 10 : 12), '기록', 1, T, { size: 12, color: T.figAmber, bold: true });
+              if (G.hor) text(s.blk + 2, 0, '기록', 0, T, { size: 12, color: T.figAmber, bold: true });
+              else text(s.blk + 2, vr + 12, '기록', 1, T, { size: 12, color: T.figAmber, bold: true });
             }
           }
           // 분석기 뒤 상태
@@ -158,7 +159,7 @@ Sims.register('mj-stern-gerlach-lab', {
         var cq = P((s.b0 + s.bE) / 2, 0), nn = pj(nvec(a));
         arrow2(cq[0] - 11 * nn[0], cq[1] - 11 * nn[1], cq[0] + 13 * nn[0], cq[1] + 13 * nn[1], T.figRed, 2, 6);
         var ttl = '분석기 ' + (i + 1), ang = 'θ ' + a.th + '°, φ ' + a.ph + '°';
-        if (G.hor) { text((s.b0 + s.bE) / 2, -G.BX / 2 - 18, ttl, -1, T, { size: 12, bold: true, color: sel ? T.figAccent : T.figInk }); text((s.b0 + s.bE) / 2, -G.BX / 2 - 4, ang, -1, T, { size: 12 }); }
+        if (G.hor) { text((s.b0 + s.bE) / 2, -G.BX / 2 - 21, ttl, -1, T, { size: 12, bold: true, color: sel ? T.figAccent : T.figInk }); text((s.b0 + s.bE) / 2, -G.BX / 2 - 7, ang, -1, T, { size: 12 }); }
         else { text((s.b0 + s.bE) / 2 - 8, G.BX / 2 + 8, ttl, 1, T, { size: 12, bold: true, color: sel ? T.figAccent : T.figInk }); text((s.b0 + s.bE) / 2 + 9, G.BX / 2 + 8, ang, 1, T, { size: 12 }); }
         // + / − 표시
         var lu = s.bE + (G.hor ? 7 : Math.min(s.R1 + 6, 20));

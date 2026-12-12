@@ -119,10 +119,11 @@ Sims.register('mj-perturbation-vs-rabi', {
       ctx.strokeStyle = T.figViolet; ctx.lineWidth = 1.2; ctx.setLineDash([3, 3]);
       ctx.beginPath(); ctx.moveTo(B.X(st.De), B.y); ctx.lineTo(B.X(st.De), B.y + B.h); ctx.stroke(); ctx.setLineDash([]);
       var pk = st.Om * st.Om * st.tm * st.tm / 4;
-      ctx.fillStyle = T.figAmber; ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'center';
-      if (pk > 1.2) ctx.fillText('↑ 섭동 봉우리 ' + (pk < 100 ? pk.toFixed(1) : pk.toExponential(1)), B.X(0), B.y + 12);
-      ctx.fillStyle = T.figViolet; ctx.textAlign = 'left';
-      ctx.fillText('지금 Δ', Math.min(B.X(st.De) + 4, B.x + B.w - 44), B.y + B.h - 8);
+      ctx.fillStyle = T.figAmber; ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'left';
+      if (pk > 1.2) ctx.fillText('↑ 섭동 봉우리 Ω²t²/4 = ' + (pk < 100 ? pk.toFixed(1) : pk.toExponential(1)), B.x + 6, B.y + 12);
+      ctx.fillStyle = T.figViolet; var rightSide = B.X(st.De) < B.x + B.w - 60;
+      ctx.textAlign = rightSide ? 'left' : 'right';
+      ctx.fillText('지금 Δ', B.X(st.De) + (rightSide ? 4 : -4), B.y + 30);
       // 읽기 값
       var ex = Pe(st.tm, st.Om, st.De), pp = Pp(st.tm, st.Om, st.De);
       rOt.set((st.Om * st.tm).toFixed(2));

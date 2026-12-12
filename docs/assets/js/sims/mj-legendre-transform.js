@@ -145,6 +145,7 @@ Sims.register('mj-legendre-transform', {
       label('F(T)', R.X(2.2) + 8, R.Y(Fof(2.2).F) - 8, T.figViolet, 'left', true);
       var ySl = R.Y(best.F + slope * Math.min(dT, 2.95 - Tm)) + (slope < 0 ? 17 : -8);
       if (ySl < P[1].y + 16) ySl += 26;   // 위 테두리 밖으로 나가지 않게
+      ySl = Math.min(ySl, P[1].y + P[1].h - 6);
       label('기울기 −S', R.X(Math.min(Tm + dT, 2.95)), ySl, T.figAmber, 'right', false);
       if (trans) label('꺾임 T ≈ ' + trans.T.toFixed(2), R.X(trans.T) + 5, P[1].y + P[1].h - 8, T.figGreen, 'left', false);
       function m(v, k) { return v.toFixed(k).replace('-', '−'); }
