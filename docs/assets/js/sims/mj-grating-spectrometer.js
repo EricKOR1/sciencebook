@@ -96,7 +96,7 @@
           ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'right'; ctx.fillStyle = dip < 0.98 ? T.figGreen : T.figMuted;
           ctx.fillText(dip < 0.98 ? '골: 봉우리의 ' + (dip * 100).toFixed(0) + ' % — 분해됨' : '골 없음 — 한 봉우리로 보임', R, gT - 6);
           ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontMono; ctx.textAlign = 'center';
-          (narrow ? [-0.6, 0, 0.6] : [-1, -0.5, 0, 0.5, 1]).forEach(function (f) { var t = tc + f * span; ctx.fillText((t / D2R).toFixed(span / D2R < 0.01 ? 4 : span / D2R < 0.1 ? 3 : 2) + '°', SX(t), gB + 14); });
+          (narrow ? [-0.6, 0, 0.6] : [-1, -0.5, 0, 0.5, 1]).forEach(function (f) { var t = tc + f * span; ctx.textAlign = f === 1 ? 'right' : 'center'; ctx.fillText((t / D2R).toFixed(span / D2R < 0.01 ? 4 : span / D2R < 0.1 ? 3 : 2) + '°', SX(t), gB + 14); });
           ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left'; ctx.fillStyle = T.figBlue;
           ctx.fillText(st.l1 + ' nm', L + 6, gT + 12); ctx.fillStyle = T.figRed; ctx.fillText(st.l2 + ' nm', L + 6, gT + 26);
           ctx.fillStyle = T.figMuted; ctx.fillText('세로: 상대 세기(포락선 ' + (envc * 100).toFixed(0) + ' % 포함)', L + 6, gT + 40);
