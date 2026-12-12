@@ -46,20 +46,48 @@
     return { y: y, steps: steps };
   }
 
+  // 로젠브록 2(3) (Shampine–Reichelt ode23s, 자율계). 뻣뻣한 구간(문턱 아래의 씨앗 항)에서도 안정하다.
+  function ros23(f, jac, y0, T, rtol, atol, hmax, onStep, maxSteps) {
+    var d = 1 / (2 + Math.SQRT2), e32 = 6 + Math.SQRT2;
+    var y = y0.slice(), t = 0, h = 1e-7, steps = 0, J = [0, 0, 0, 0], F0 = [0, 0], F1 = [0, 0], F2 = [0, 0], yt = [0, 0];
+    function solve(W, b) { var det = W[0] * W[3] - W[1] * W[2]; return [(W[3] * b[0] - W[1] * b[1]) / det, (W[0] * b[1] - W[2] * b[0]) / det]; }
+    while (t < T && steps < maxSteps) {
+      if (t + h > T) h = T - t;
+      f(y, F0); jac(y, J);
+      var W = [1 - h * d * J[0], -h * d * J[1], -h * d * J[2], 1 - h * d * J[3]];
+      var k1 = solve(W, F0);
+      yt[0] = y[0] + 0.5 * h * k1[0]; yt[1] = y[1] + 0.5 * h * k1[1]; f(yt, F1);
+      var k2 = solve(W, [F1[0] - k1[0], F1[1] - k1[1]]); k2[0] += k1[0]; k2[1] += k1[1];
+      var yn = [y[0] + h * k2[0], y[1] + h * k2[1]]; f(yn, F2);
+      var k3 = solve(W, [F2[0] - e32 * (k2[0] - F1[0]) - 2 * (k1[0] - F0[0]), F2[1] - e32 * (k2[1] - F1[1]) - 2 * (k1[1] - F0[1])]);
+      var err = 0;
+      for (var i = 0; i < 2; i++) {
+        var ei = h / 6 * (k1[i] - 2 * k2[i] + k3[i]);
+        err = Math.max(err, Math.abs(ei) / (atol + rtol * Math.max(Math.abs(y[i]), Math.abs(yn[i]))));
+      }
+      steps++;
+      if (err <= 1 || h < 1e-13) { t += h; y = yn; onStep(t, y); }
+      h = Math.min(hmax, h * Math.min(4, Math.max(0.2, 0.8 * Math.pow(Math.max(err, 1e-12), -1 / 3))));
+    }
+    return { y: y, steps: steps };
+  }
+
   // 연속 펌핑. scheme 4: x = N2/N_th, 3: x = (N2−N1)/N_th. 시간 단위 τ2. u = ln y (y = Φ/N_th).
   // Φ 표시 단위: φ = κy (4준위) 또는 2κy/(ν+1) (3준위) → 정상값이 r − 1.
   function runCW(scheme, r, kap, nu, T, NB) {
-    var x0, f, wth, w, phiScale;
+    var x0, f, jac, wth, w, phiScale;
     if (scheme === 4) {
       x0 = 0; phiScale = kap;
-      f = function (t, s, d) { var y = Math.exp(s[1]); d[0] = r - s[0] - kap * s[0] * y; d[1] = kap * (s[0] - 1) + BETA * s[0] / y; };
+      f = function (s, d) { var y = Math.exp(s[1]); d[0] = r - s[0] - kap * s[0] * y; d[1] = kap * (s[0] - 1) + BETA * s[0] / y; };
+      jac = function (s, J) { var y = Math.exp(s[1]); J[0] = -1 - kap * y; J[1] = -kap * s[0] * y; J[2] = kap + BETA / y; J[3] = -BETA * s[0] / y; };
     } else {
       wth = (nu + 1) / (nu - 1); w = r * wth; x0 = -nu; phiScale = 2 * kap / (nu + 1);
-      f = function (t, s, d) { var y = Math.exp(s[1]); d[0] = w * (nu - s[0]) - (nu + s[0]) - 2 * kap * s[0] * y; d[1] = kap * (s[0] - 1) + BETA * (nu + s[0]) / 2 / y; };
+      f = function (s, d) { var y = Math.exp(s[1]); d[0] = w * (nu - s[0]) - (nu + s[0]) - 2 * kap * s[0] * y; d[1] = kap * (s[0] - 1) + BETA * (nu + s[0]) / 2 / y; };
+      jac = function (s, J) { var y = Math.exp(s[1]); J[0] = -w - 1 - 2 * kap * y; J[1] = -2 * kap * s[0] * y; J[2] = kap + BETA / 2 / y; J[3] = -BETA * (nu + s[0]) / 2 / y; };
     }
     var bins = { xmin: new Float64Array(NB).fill(NaN), xmax: new Float64Array(NB).fill(NaN), pmin: new Float64Array(NB).fill(NaN), pmax: new Float64Array(NB).fill(NaN) };
     var peaks = [], prev = -Infinity, rising = false, pss = Math.max(r - 1, 0);
-    var res = dopri(f, 0, [x0, Math.log(1e-12)], T, 1e-7, 1e-9, 2 / kap, function (t, s) {
+    var res = ros23(f, jac, [x0, Math.log(1e-12)], T, 2e-8, 2e-10, 0.02, function (t, s) {
       var p = phiScale * Math.exp(s[1]);
       var b = Math.min(NB - 1, Math.floor(t / T * NB));
       if (!(bins.xmin[b] <= s[0])) bins.xmin[b] = s[0];
@@ -100,7 +128,7 @@
     return 1 - (lo + hi) / 2;
   }
 
-  var core = { cavity: cavity, R2_A: R2_A, ATOT_REF: ATOT_REF, nuOf: nuOf, runCW: runCW, runQ: runQ, extraction: extraction };
+  var core = { ros23: ros23, cavity: cavity, R2_A: R2_A, ATOT_REF: ATOT_REF, nuOf: nuOf, runCW: runCW, runQ: runQ, extraction: extraction };
 
   Sims.register('mj-laser-rate-equations', {
     _core: core,

@@ -54,7 +54,7 @@ Sims.register('mj-gaussian-beam-resonator', {
       draw();
     }
 
-    function fmtLen(m) { var a = Math.abs(m), t = a >= 1 ? m.toFixed(3) + ' m' : a >= 1e-3 ? (m * 1e3).toFixed(2) + ' mm' : (m * 1e6).toFixed(1) + ' μm'; return t.replace('-', '−'); }
+    function fmtLen(m) { var a = Math.abs(m), t = a >= 1 ? m.toFixed(3) + ' m' : a >= 1e-3 ? (m * 1e3).toFixed(3) + ' mm' : (m * 1e6).toFixed(1) + ' μm'; return t.replace('-', '−'); }
     function resonator() {
       var L = st.L, g1 = st.p1 ? 1 : 1 - L / st.r1, g2 = st.p2 ? 1 : 1 - L / st.r2, G = g1 * g2;
       var conf = Math.abs(g1) < 1e-9 && Math.abs(g2) < 1e-9;      // 공초점: 두 경계가 만나는 점이지만 방식이 있다
@@ -85,7 +85,7 @@ Sims.register('mj-gaussian-beam-resonator', {
     function mirrorPath(x, yc, H, rhoPx, sgn, plane) {
       ctx.beginPath();
       for (var i = 0; i <= 30; i++) {
-        var y = -H + 2 * H * i / 30, sag = plane ? 0 : (rhoPx > H ? rhoPx - Math.sqrt(rhoPx * rhoPx - y * y) : 0);
+        var y = -H + 2 * H * i / 30, sag = plane ? 0 : rhoPx - Math.sqrt(rhoPx * rhoPx - Math.min(y * y, rhoPx * rhoPx));
         var xx = x - sgn * sag;
         if (i === 0) ctx.moveTo(xx, yc + y); else ctx.lineTo(xx, yc + y);
       }
