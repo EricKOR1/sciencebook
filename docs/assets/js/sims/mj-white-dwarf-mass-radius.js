@@ -5,7 +5,7 @@ Sims.register('mj-white-dwarf-mass-radius', {
     '왼쪽에 별 속 밀도·압력 분포를, 오른쪽 위에 그 별의 (M, R) 점과 같은 상태 방정식의 질량–반지름 곡선을 그린다. 정확한 상대론 상태 방정식에서는 x_c 를 아무리 키워도 M 이 M_Ch 에서 멈추고 R 은 0 으로 줄어든다. ' +
     '비상대론 상태 방정식은 질량에 한계가 없고, 극상대론 상태 방정식은 x_c 와 상관없이 질량이 하나로 정해진다. ' +
     '오른쪽 아래는 질량 M 인 고른 밀도 공의 전자당 에너지 E(R)(정확한 상대론 운동 에너지 + 중력)이다. 고른 공 어림은 한계를 조금 크게 주므로 중력 계수를 M_Ch 에 맞췄다. M > M_Ch 이면 극소가 사라진다. ' +
-    'T = 0, 전자–이온 쿨롱 상호작용과 일반 상대론은 무시했고, μ_e 는 전자 하나당 질량(원자 질량 단위)이다.',
+    'T = 0, 전자–이온 쿨롱 상호작용과 일반 상대론은 무시했고, μ_e 는 전자 하나당 질량(원자 질량 단위)이다. 철(μ_e = 56/26)을 고르면 이 별의 질량은 그 조성의 M_Ch 에 대한 비로 읽는다.',
   init: function (api) {
     var hb = 1.054571817e-34, c = 2.99792458e8, G = 6.6743e-11, me = 9.1093837015e-31, mu_ = 1.6605390666e-27, Msun = 1.989e30;
     var lam = hb / (me * c), n0 = 1 / (3 * Math.PI * Math.PI * lam * lam * lam);
@@ -153,7 +153,7 @@ Sims.register('mj-white-dwarf-mass-radius', {
       // 읽은 값
       var rhoc = mue * mu_ * n0 * xc * xc * xc;
       rS.set('x_c = ' + (xc < 10 ? xc.toFixed(2) : xc.toFixed(0)) + ', ρ_c = ' + rhoc.toExponential(2).replace('e+', '×10^') + ' kg/m³');
-      rMR.set('M = ' + S.M.toFixed(3) + ' M_⊙, R = ' + Math.round(S.R) + ' km');
+      rMR.set((st.mue === 2 ? 'M = ' + S.M.toFixed(3) + ' M_⊙' : 'M = ' + (S.M / MC).toFixed(3) + ' M_Ch(이 조성)') + ', R = ' + Math.round(S.R) + ' km');
       rE.set(xm ? ('R ≈ ' + Math.round(R1 / xm) + ' km (고른 공 어림)') : '없음 (M ≥ M_Ch)');
     }
     api.onResize(draw);

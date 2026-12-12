@@ -3,7 +3,7 @@ Sims.register('mj-three-statistics', {
   title: '세 통계 비교기: 페르미–디랙, 보스–아인슈타인, 볼츠만',
   caption: '온도 k_BT/ε₀ 와 화학 퍼텐셜 μ/ε₀ 를 바꾸며 세 분포의 평균 채움수(위)를 겹쳐 보고, 아래 칸에서 고른 분포의 에너지 분포 g(ε)n̄(ε) 와 그 넓이 N 을 보자. ' +
     '\'입자 수 고정\'을 켜면 그때의 N 을 붙잡아 두고, 온도를 바꿀 때마다 μ 를 다시 풀어 넓이를 일정하게 지킨다. 오른쪽 아래 작은 그래프는 그 N 에서의 μ(T) 곡선이다. ' +
-    '낮은 온도에서 FD 는 계단이 되고, 높은 온도(μ 가 크게 음수)에서는 세 곡선이 겹친다. 2차원 FD 에서는 μ 가 T_F 근처까지 거의 평평하다. ' +
+    '낮은 온도에서 FD 는 계단이 되고, 높은 온도(μ 가 크게 음수)에서는 세 곡선이 겹친다. 2차원 FD 에서는 μ 가 0.3T_F 근처까지 거의 평평하다(3차원보다 오래 버틴다). ' +
     '상태 밀도는 g(ε) ∝ ε^(d/2 − 1)(비상대론적 자유 입자, 임의 단위), 가장 낮은 준위는 ε = 0 이다. 보손은 μ < 0 에서만 다루며, μ 가 0 에 붙는 보스 응축은 열·통계물리학 6 의 몫이다.',
   init: function (api) {
     var st = { lt: Math.log10(0.3), mu: 1.0, d: 3, sel: 'FD', fix: false, N0: 0 };
@@ -132,7 +132,7 @@ Sims.register('mj-three-statistics', {
       var N = Nof(mu), U = integ(mu, t, k, 1);
       rN.set(N.toFixed(4) + (st.fix ? ' (고정 ' + st.N0.toFixed(4) + ')' : ''));
       rU.set((U / N).toFixed(3));
-      rM.set(mu.toFixed(3) + (st.stuck ? ' — 0 에 붙음(응축 영역, 다음 단원)' : ''));
+      rM.set(mu.toFixed(3) + (st.stuck ? (st.d === 3 ? ' — 0 에 붙음(응축 영역, 다음 단원)' : ' — 0 에 아주 가까움(계산 한계 −0.005)') : ''));
       var eF = epsF(N); rF.set(k === 'FD' ? (t / eF).toFixed(3) + ' (ε_F = ' + eF.toFixed(3) + 'ε₀)' : '–');
       // μ(T) 작은 그래프 (같은 N)
       var Nfix = st.fix ? st.N0 : N, lt0 = -2, lt1 = Math.log10(3);

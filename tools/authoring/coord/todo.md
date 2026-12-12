@@ -17,3 +17,10 @@
 - 끝남: qmech-1·3·4·8, tstat-2·3. 그림까지: qmech-7(VR 진행). emag 공개분 배포 확인됨(a424fd5 success).
 - 한도로 멈춘 채 대기(자리 나면 SendMessage 로 재개): W optics-1 acf8c8ecf84008ac9, optics-2 aaff32b8f76c0e1ad, optics-3 ab76c655bb3066553, optics-4 acb16c32fe014c914, R tstat-8 aaa6d904901812269, W optics-5 ac82b81141957639b, W optics-6 a7cedccee67857f78.
 - qmech-7: "제이만" 확인됨, `\epsilon_{ijk}` 5곳은 VR qmech-7 에 맡김.
+
+## 2026-12-12 저녁 — 상태
+- 양자역학: 1~9·11·12 끝. qmech-10 만 VR 진행 → 끝나면 공개(renumber 사본 정규식 `qmech-`).
+- 열·통계: 1~4 끝. 5·6 VR, 7·8 V 진행.
+- 광학: 1 V, 2·3 R, 4·5·6 W 진행. 약속은 phys_common.md 끝 "광학 — optics-1/2/3 이 실제로 쓴 약속".
+- 고체: solid-1 W 진행. solid-2~8, nucl-1~6 은 자리 나면(동시 12개 안팎).
+- qa.mjs 가 글꼴 로딩을 기다리게 고침(가로 넘침 거짓 경보 해결).
