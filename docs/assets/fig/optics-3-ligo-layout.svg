@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" role="img" aria-labelledby="t-optics-3-ligo-layout d-optics-3-ligo-layout">
+  <title id="t-optics-3-ligo-layout">그림 광학 3-12 LIGO 간섭계의 구성(모식도, 축척 무시)</title>
+  <desc id="d-optics-3-ligo-layout">1064 nm 레이저 빛이 일률 재순환 거울을 지나 빛살 가르개에서 서로 수직인 두 팔(각 4 km)로 나뉜다. 각 팔의 입력 거울과 끝 거울은 패브리–페로 공진기를 이루어 빛이 여러 번 오간다. 되돌아온 빛은 가르개에서 합쳐져 아래 출구가 어둡게 맞춰지고, 광원 쪽으로 돌아가는 빛은 일률 재순환 거울이 다시 넣는다. 중력파가 지나가면 한 팔은 늘고 다른 팔은 줄어 ΔL = hL 이 생긴다.</desc>
+  <style>
+    .optics-3-ligo-layout-sink{fill:none;stroke:var(--fig-ink)}
+    .optics-3-ligo-layout-fink{fill:var(--fig-ink);stroke:none}
+    .optics-3-ligo-layout-tink{fill:var(--fig-ink)}
+    .optics-3-ligo-layout-smuted{fill:none;stroke:var(--fig-muted)}
+    .optics-3-ligo-layout-fmuted{fill:var(--fig-muted);stroke:none}
+    .optics-3-ligo-layout-tmuted{fill:var(--fig-muted)}
+    .optics-3-ligo-layout-sline{fill:none;stroke:var(--fig-line)}
+    .optics-3-ligo-layout-fline{fill:var(--fig-line);stroke:none}
+    .optics-3-ligo-layout-tline{fill:var(--fig-line)}
+    .optics-3-ligo-layout-sblue{fill:none;stroke:var(--fig-blue)}
+    .optics-3-ligo-layout-fblue{fill:var(--fig-blue);stroke:none}
+    .optics-3-ligo-layout-tblue{fill:var(--fig-blue)}
+    .optics-3-ligo-layout-sred{fill:none;stroke:var(--fig-red)}
+    .optics-3-ligo-layout-fred{fill:var(--fig-red);stroke:none}
+    .optics-3-ligo-layout-tred{fill:var(--fig-red)}
+    .optics-3-ligo-layout-sgreen{fill:none;stroke:var(--fig-green)}
+    .optics-3-ligo-layout-fgreen{fill:var(--fig-green);stroke:none}
+    .optics-3-ligo-layout-tgreen{fill:var(--fig-green)}
+    .optics-3-ligo-layout-samber{fill:none;stroke:var(--fig-amber)}
+    .optics-3-ligo-layout-famber{fill:var(--fig-amber);stroke:none}
+    .optics-3-ligo-layout-tamber{fill:var(--fig-amber)}
+    .optics-3-ligo-layout-sviolet{fill:none;stroke:var(--fig-violet)}
+    .optics-3-ligo-layout-fviolet{fill:var(--fig-violet);stroke:none}
+    .optics-3-ligo-layout-tviolet{fill:var(--fig-violet)}
+    .optics-3-ligo-layout-steal{fill:none;stroke:var(--fig-teal)}
+    .optics-3-ligo-layout-fteal{fill:var(--fig-teal);stroke:none}
+    .optics-3-ligo-layout-tteal{fill:var(--fig-teal)}
+    .optics-3-ligo-layout-saccent{fill:none;stroke:var(--fig-accent)}
+    .optics-3-ligo-layout-faccent{fill:var(--fig-accent);stroke:none}
+    .optics-3-ligo-layout-taccent{fill:var(--fig-accent)}
+    .optics-3-ligo-layout-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .optics-3-ligo-layout-fsred{fill:var(--fig-soft-red);stroke:none}
+    .optics-3-ligo-layout-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .optics-3-ligo-layout-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .optics-3-ligo-layout-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .optics-3-ligo-layout-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .optics-3-ligo-layout-fpaper{fill:var(--fig-paper)}
+    .optics-3-ligo-layout-fpanel{fill:var(--fig-panel)}
+    .optics-3-ligo-layout-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .optics-3-ligo-layout-it{font-style:italic}
+    .optics-3-ligo-layout-b{font-weight:600}
+  </style>
+  <rect x="16.0" y="358.0" width="92.0" height="44.0" rx="5" class="optics-3-ligo-layout-fsred" style="stroke:var(--fig-red);stroke-width:1.2"/>
+  <text x="62.0" y="378.0" class="optics-3-ligo-layout-tred" style="font-size:14px" text-anchor="middle">레이저</text>
+  <text x="62.0" y="395.0" class="optics-3-ligo-layout-tred" style="font-size:13px" text-anchor="middle">1064 nm</text>
+  <line x1="108.0" y1="380.0" x2="142.0" y2="380.0" class="optics-3-ligo-layout-sred" style="stroke-width:2"/>
+  <polygon points="150.0,380.0 141.0,384.2 141.0,375.8" class="optics-3-ligo-layout-fred"/>
+  <line x1="160.0" y1="346.0" x2="160.0" y2="414.0" class="optics-3-ligo-layout-sviolet" style="stroke-width:3"/>
+  <line x1="158.0" y1="348.0" x2="151.0" y2="354.0" class="optics-3-ligo-layout-sviolet" style="stroke-width:1"/>
+  <line x1="158.0" y1="355.0" x2="151.0" y2="361.0" class="optics-3-ligo-layout-sviolet" style="stroke-width:1"/>
+  <line x1="158.0" y1="362.0" x2="151.0" y2="368.0" class="optics-3-ligo-layout-sviolet" style="stroke-width:1"/>
+  <line x1="158.0" y1="369.0" x2="151.0" y2="375.0" class="optics-3-ligo-layout-sviolet" style="stroke-width:1"/>
+  <line x1="158.0" y1="376.0" x2="151.0" y2="382.0" class="optics-3-ligo-layout-sviolet" style="stroke-width:1"/>
+  <line x1="158.0" y1="383.0" x2="151.0" y2="389.0" class="optics-3-ligo-layout-sviolet" style="stroke-width:1"/>
+  <line x1="158.0" y1="390.0" x2="151.0" y2="396.0" class="optics-3-ligo-layout-sviolet" style="stroke-width:1"/>
+  <line x1="158.0" y1="397.0" x2="151.0" y2="403.0" class="optics-3-ligo-layout-sviolet" style="stroke-width:1"/>
+  <line x1="158.0" y1="404.0" x2="151.0" y2="410.0" class="optics-3-ligo-layout-sviolet" style="stroke-width:1"/>
+  <text x="160.0" y="434.0" class="optics-3-ligo-layout-tviolet" style="font-size:14px" text-anchor="middle">일률 재순환 거울</text>
+  <line x1="160.0" y1="380.0" x2="250.0" y2="380.0" class="optics-3-ligo-layout-sred" style="stroke-width:2.4"/>
+  <line x1="180.0" y1="380.0" x2="192.0" y2="380.0" class="optics-3-ligo-layout-sred" style="stroke-width:2"/>
+  <polygon points="200.0,380.0 191.0,384.2 191.0,375.8" class="optics-3-ligo-layout-fred"/>
+  <polygon points="226.3,398.7 268.7,356.3 273.7,361.3 231.3,403.7" class="optics-3-ligo-layout-fsblue" style="stroke-width:1.1;stroke-linejoin:round;stroke:var(--fig-blue)"/>
+  <line x1="273.7" y1="361.3" x2="231.3" y2="403.7" class="optics-3-ligo-layout-sink" style="stroke-width:3.2"/>
+  <text x="274.0" y="420.0" class="optics-3-ligo-layout-tink" style="font-size:14px" text-anchor="start">빛살 가르개</text>
+  <line x1="250.0" y1="380.0" x2="330.0" y2="380.0" class="optics-3-ligo-layout-sred" style="stroke-width:2.4"/>
+  <line x1="330.0" y1="350.0" x2="330.0" y2="410.0" class="optics-3-ligo-layout-sblue" style="stroke-width:3"/>
+  <line x1="332.0" y1="352.0" x2="339.0" y2="358.0" class="optics-3-ligo-layout-sblue" style="stroke-width:1"/>
+  <line x1="332.0" y1="359.0" x2="339.0" y2="365.0" class="optics-3-ligo-layout-sblue" style="stroke-width:1"/>
+  <line x1="332.0" y1="366.0" x2="339.0" y2="372.0" class="optics-3-ligo-layout-sblue" style="stroke-width:1"/>
+  <line x1="332.0" y1="373.0" x2="339.0" y2="379.0" class="optics-3-ligo-layout-sblue" style="stroke-width:1"/>
+  <line x1="332.0" y1="380.0" x2="339.0" y2="386.0" class="optics-3-ligo-layout-sblue" style="stroke-width:1"/>
+  <line x1="332.0" y1="387.0" x2="339.0" y2="393.0" class="optics-3-ligo-layout-sblue" style="stroke-width:1"/>
+  <line x1="332.0" y1="394.0" x2="339.0" y2="400.0" class="optics-3-ligo-layout-sblue" style="stroke-width:1"/>
+  <line x1="332.0" y1="401.0" x2="339.0" y2="407.0" class="optics-3-ligo-layout-sblue" style="stroke-width:1"/>
+  <line x1="660.0" y1="350.0" x2="660.0" y2="410.0" class="optics-3-ligo-layout-sblue" style="stroke-width:3"/>
+  <line x1="662.0" y1="352.0" x2="669.0" y2="358.0" class="optics-3-ligo-layout-sblue" style="stroke-width:1"/>
+  <line x1="662.0" y1="359.0" x2="669.0" y2="365.0" class="optics-3-ligo-layout-sblue" style="stroke-width:1"/>
+  <line x1="662.0" y1="366.0" x2="669.0" y2="372.0" class="optics-3-ligo-layout-sblue" style="stroke-width:1"/>
+  <line x1="662.0" y1="373.0" x2="669.0" y2="379.0" class="optics-3-ligo-layout-sblue" style="stroke-width:1"/>
+  <line x1="662.0" y1="380.0" x2="669.0" y2="386.0" class="optics-3-ligo-layout-sblue" style="stroke-width:1"/>
+  <line x1="662.0" y1="387.0" x2="669.0" y2="393.0" class="optics-3-ligo-layout-sblue" style="stroke-width:1"/>
+  <line x1="662.0" y1="394.0" x2="669.0" y2="400.0" class="optics-3-ligo-layout-sblue" style="stroke-width:1"/>
+  <line x1="662.0" y1="401.0" x2="669.0" y2="407.0" class="optics-3-ligo-layout-sblue" style="stroke-width:1"/>
+  <polyline points="334.0,358.0 656.0,363.5 334.0,369.0 656.0,374.5 334.0,380.0 656.0,385.5 334.0,391.0 656.0,396.5 334.0,402.0" class="optics-3-ligo-layout-sred" style="stroke-width:1.1;stroke-linejoin:round"/>
+  <line x1="478.9" y1="360.5" x2="505.1" y2="360.9" class="optics-3-ligo-layout-sred" style="stroke-width:1.1"/>
+  <polygon points="511.1,361.0 504.0,363.9 504.2,357.9" class="optics-3-ligo-layout-fred"/>
+  <line x1="478.9" y1="371.5" x2="505.1" y2="371.9" class="optics-3-ligo-layout-sred" style="stroke-width:1.1"/>
+  <polygon points="511.1,372.0 504.0,374.9 504.2,368.9" class="optics-3-ligo-layout-fred"/>
+  <line x1="478.9" y1="382.5" x2="505.1" y2="382.9" class="optics-3-ligo-layout-sred" style="stroke-width:1.1"/>
+  <polygon points="511.1,383.0 504.0,385.9 504.2,379.9" class="optics-3-ligo-layout-fred"/>
+  <line x1="478.9" y1="393.5" x2="505.1" y2="393.9" class="optics-3-ligo-layout-sred" style="stroke-width:1.1"/>
+  <polygon points="511.1,394.0 504.0,396.9 504.2,390.9" class="optics-3-ligo-layout-fred"/>
+  <text x="330.0" y="430.0" class="optics-3-ligo-layout-tblue" style="font-size:13px" text-anchor="middle">입력 거울</text>
+  <text x="660.0" y="430.0" class="optics-3-ligo-layout-tblue" style="font-size:13px" text-anchor="middle">끝 거울</text>
+  <text x="495.0" y="340.0" class="optics-3-ligo-layout-tink" style="font-size:14px" text-anchor="middle">팔 공진기(패브리–페로), 4 km</text>
+  <line x1="250.0" y1="380.0" x2="250.0" y2="310.0" class="optics-3-ligo-layout-sred" style="stroke-width:2.4"/>
+  <line x1="220.0" y1="310.0" x2="280.0" y2="310.0" class="optics-3-ligo-layout-sblue" style="stroke-width:3"/>
+  <line x1="222.0" y1="312.0" x2="228.0" y2="319.0" class="optics-3-ligo-layout-sblue" style="stroke-width:1"/>
+  <line x1="229.0" y1="312.0" x2="235.0" y2="319.0" class="optics-3-ligo-layout-sblue" style="stroke-width:1"/>
+  <line x1="236.0" y1="312.0" x2="242.0" y2="319.0" class="optics-3-ligo-layout-sblue" style="stroke-width:1"/>
+  <line x1="243.0" y1="312.0" x2="249.0" y2="319.0" class="optics-3-ligo-layout-sblue" style="stroke-width:1"/>
+  <line x1="250.0" y1="312.0" x2="256.0" y2="319.0" class="optics-3-ligo-layout-sblue" style="stroke-width:1"/>
+  <line x1="257.0" y1="312.0" x2="263.0" y2="319.0" class="optics-3-ligo-layout-sblue" style="stroke-width:1"/>
+  <line x1="264.0" y1="312.0" x2="270.0" y2="319.0" class="optics-3-ligo-layout-sblue" style="stroke-width:1"/>
+  <line x1="271.0" y1="312.0" x2="277.0" y2="319.0" class="optics-3-ligo-layout-sblue" style="stroke-width:1"/>
+  <line x1="220.0" y1="60.0" x2="280.0" y2="60.0" class="optics-3-ligo-layout-sblue" style="stroke-width:3"/>
+  <line x1="222.0" y1="58.0" x2="228.0" y2="51.0" class="optics-3-ligo-layout-sblue" style="stroke-width:1"/>
+  <line x1="229.0" y1="58.0" x2="235.0" y2="51.0" class="optics-3-ligo-layout-sblue" style="stroke-width:1"/>
+  <line x1="236.0" y1="58.0" x2="242.0" y2="51.0" class="optics-3-ligo-layout-sblue" style="stroke-width:1"/>
+  <line x1="243.0" y1="58.0" x2="249.0" y2="51.0" class="optics-3-ligo-layout-sblue" style="stroke-width:1"/>
+  <line x1="250.0" y1="58.0" x2="256.0" y2="51.0" class="optics-3-ligo-layout-sblue" style="stroke-width:1"/>
+  <line x1="257.0" y1="58.0" x2="263.0" y2="51.0" class="optics-3-ligo-layout-sblue" style="stroke-width:1"/>
+  <line x1="264.0" y1="58.0" x2="270.0" y2="51.0" class="optics-3-ligo-layout-sblue" style="stroke-width:1"/>
+  <line x1="271.0" y1="58.0" x2="277.0" y2="51.0" class="optics-3-ligo-layout-sblue" style="stroke-width:1"/>
+  <polyline points="228.0,306.0 233.5,64.0 239.0,306.0 244.5,64.0 250.0,306.0 255.5,64.0 261.0,306.0 266.5,64.0 272.0,306.0" class="optics-3-ligo-layout-sred" style="stroke-width:1.1;stroke-linejoin:round"/>
+  <line x1="230.5" y1="197.1" x2="230.9" y2="178.9" class="optics-3-ligo-layout-sred" style="stroke-width:1.1"/>
+  <polygon points="231.0,172.9 233.9,180.0 227.9,179.8" class="optics-3-ligo-layout-fred"/>
+  <line x1="241.5" y1="197.1" x2="241.9" y2="178.9" class="optics-3-ligo-layout-sred" style="stroke-width:1.1"/>
+  <polygon points="242.0,172.9 244.9,180.0 238.9,179.8" class="optics-3-ligo-layout-fred"/>
+  <line x1="252.5" y1="197.1" x2="252.9" y2="178.9" class="optics-3-ligo-layout-sred" style="stroke-width:1.1"/>
+  <polygon points="253.0,172.9 255.9,180.0 249.9,179.8" class="optics-3-ligo-layout-fred"/>
+  <line x1="263.5" y1="197.1" x2="263.9" y2="178.9" class="optics-3-ligo-layout-sred" style="stroke-width:1.1"/>
+  <polygon points="264.0,172.9 266.9,180.0 260.9,179.8" class="optics-3-ligo-layout-fred"/>
+  <text x="210.0" y="315.0" class="optics-3-ligo-layout-tblue" style="font-size:13px" text-anchor="end">입력 거울</text>
+  <text x="210.0" y="65.0" class="optics-3-ligo-layout-tblue" style="font-size:13px" text-anchor="end">끝 거울</text>
+  <text x="210.0" y="177.0" class="optics-3-ligo-layout-tink" style="font-size:14px" text-anchor="end">팔 공진기</text>
+  <text x="210.0" y="195.0" class="optics-3-ligo-layout-tink" style="font-size:14px" text-anchor="end">(패브리–페로), 4 km</text>
+  <line x1="250.0" y1="386.0" x2="250.0" y2="463.0" class="optics-3-ligo-layout-smuted" style="stroke-width:1.4;stroke-dasharray:4 3"/>
+  <polygon points="250.0,470.0 246.4,462.0 253.6,462.0" class="optics-3-ligo-layout-fmuted"/>
+  <rect x="228.0" y="472.0" width="44.0" height="26.0" rx="4" class="optics-3-ligo-layout-fsgreen" style="stroke:var(--fig-green);stroke-width:1.2"/>
+  <text x="280.0" y="484.0" class="optics-3-ligo-layout-tgreen" style="font-size:14px" text-anchor="start">광검출기</text>
+  <text x="280.0" y="502.0" class="optics-3-ligo-layout-tmuted" style="font-size:13px" text-anchor="start">"어두운 출구"</text>
+  <line x1="672.0" y1="330.0" x2="702.0" y2="330.0" class="optics-3-ligo-layout-samber" style="stroke-width:2"/>
+  <polygon points="710.0,330.0 701.0,334.2 701.0,325.8" class="optics-3-ligo-layout-famber"/>
+  <line x1="710.0" y1="440.0" x2="679.0" y2="440.0" class="optics-3-ligo-layout-samber" style="stroke-width:1.2;stroke-dasharray:3 3"/>
+  <polygon points="672.0,440.0 680.0,436.4 680.0,443.6" class="optics-3-ligo-layout-famber"/>
+  <text x="706.0" y="318.0" class="optics-3-ligo-layout-tamber" style="font-size:13px" text-anchor="end">늘어남</text>
+  <line x1="300.0" y1="26.0" x2="300.0" y2="48.0" class="optics-3-ligo-layout-samber" style="stroke-width:2"/>
+  <polygon points="300.0,56.0 295.8,47.0 304.2,47.0" class="optics-3-ligo-layout-famber"/>
+  <text x="310.0" y="40.0" class="optics-3-ligo-layout-tamber" style="font-size:13px" text-anchor="start">줄어듦</text>
+  <rect x="420.0" y="120.0" width="286.0" height="116.0" rx="6" class="optics-3-ligo-layout-fpanel" style="stroke:var(--fig-line);stroke-width:1"/>
+  <text x="432.0" y="146.0" class="optics-3-ligo-layout-tamber optics-3-ligo-layout-b" style="font-size:14px" text-anchor="start">중력파가 지날 때</text>
+  <text x="432.0" y="170.0" class="optics-3-ligo-layout-tink" style="font-size:14px" text-anchor="start">한 팔은 늘고 다른 팔은 준다:</text>
+  <text x="432.0" y="194.0" class="optics-3-ligo-layout-tink" style="font-size:14px" text-anchor="start">Δ<tspan class="optics-3-ligo-layout-it">L</tspan> = <tspan class="optics-3-ligo-layout-it">hL</tspan> (반 주기 뒤에는 반대로)</text>
+  <text x="432.0" y="218.0" class="optics-3-ligo-layout-tink" style="font-size:14px" text-anchor="start">어두운 출구의 세기가 변한다</text>
+</svg>

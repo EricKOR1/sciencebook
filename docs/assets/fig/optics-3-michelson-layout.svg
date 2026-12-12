@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" role="img" aria-labelledby="t-optics-3-michelson-layout d-optics-3-michelson-layout">
+  <title id="t-optics-3-michelson-layout">그림 광학 3-6 마이컬슨 간섭계(모식도)</title>
+  <desc id="d-optics-3-michelson-layout">확산판을 지난 광원의 빛이 45° 빛살 가르개에서 고정 거울 M₁ 쪽과 움직이는 거울 M₂ 쪽으로 나뉘었다가 되돌아와 아래쪽 렌즈와 화면에서 겹친다. 보상판은 두 팔이 지나는 유리 두께를 같게 한다. 가르개에 비친 M₂ 의 상 M₂′ 은 M₁ 앞 간격 d 에 있어, 무늬는 M₁ 과 M₂′ 사이 공기층의 무늬와 같다.</desc>
+  <style>
+    .optics-3-michelson-layout-sink{fill:none;stroke:var(--fig-ink)}
+    .optics-3-michelson-layout-fink{fill:var(--fig-ink);stroke:none}
+    .optics-3-michelson-layout-tink{fill:var(--fig-ink)}
+    .optics-3-michelson-layout-smuted{fill:none;stroke:var(--fig-muted)}
+    .optics-3-michelson-layout-fmuted{fill:var(--fig-muted);stroke:none}
+    .optics-3-michelson-layout-tmuted{fill:var(--fig-muted)}
+    .optics-3-michelson-layout-sline{fill:none;stroke:var(--fig-line)}
+    .optics-3-michelson-layout-fline{fill:var(--fig-line);stroke:none}
+    .optics-3-michelson-layout-tline{fill:var(--fig-line)}
+    .optics-3-michelson-layout-sblue{fill:none;stroke:var(--fig-blue)}
+    .optics-3-michelson-layout-fblue{fill:var(--fig-blue);stroke:none}
+    .optics-3-michelson-layout-tblue{fill:var(--fig-blue)}
+    .optics-3-michelson-layout-sred{fill:none;stroke:var(--fig-red)}
+    .optics-3-michelson-layout-fred{fill:var(--fig-red);stroke:none}
+    .optics-3-michelson-layout-tred{fill:var(--fig-red)}
+    .optics-3-michelson-layout-sgreen{fill:none;stroke:var(--fig-green)}
+    .optics-3-michelson-layout-fgreen{fill:var(--fig-green);stroke:none}
+    .optics-3-michelson-layout-tgreen{fill:var(--fig-green)}
+    .optics-3-michelson-layout-samber{fill:none;stroke:var(--fig-amber)}
+    .optics-3-michelson-layout-famber{fill:var(--fig-amber);stroke:none}
+    .optics-3-michelson-layout-tamber{fill:var(--fig-amber)}
+    .optics-3-michelson-layout-sviolet{fill:none;stroke:var(--fig-violet)}
+    .optics-3-michelson-layout-fviolet{fill:var(--fig-violet);stroke:none}
+    .optics-3-michelson-layout-tviolet{fill:var(--fig-violet)}
+    .optics-3-michelson-layout-steal{fill:none;stroke:var(--fig-teal)}
+    .optics-3-michelson-layout-fteal{fill:var(--fig-teal);stroke:none}
+    .optics-3-michelson-layout-tteal{fill:var(--fig-teal)}
+    .optics-3-michelson-layout-saccent{fill:none;stroke:var(--fig-accent)}
+    .optics-3-michelson-layout-faccent{fill:var(--fig-accent);stroke:none}
+    .optics-3-michelson-layout-taccent{fill:var(--fig-accent)}
+    .optics-3-michelson-layout-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .optics-3-michelson-layout-fsred{fill:var(--fig-soft-red);stroke:none}
+    .optics-3-michelson-layout-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .optics-3-michelson-layout-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .optics-3-michelson-layout-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .optics-3-michelson-layout-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .optics-3-michelson-layout-fpaper{fill:var(--fig-paper)}
+    .optics-3-michelson-layout-fpanel{fill:var(--fig-panel)}
+    .optics-3-michelson-layout-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .optics-3-michelson-layout-it{font-style:italic}
+    .optics-3-michelson-layout-b{font-weight:600}
+  </style>
+  <circle cx="52.0" cy="250.0" r="16.0" class="optics-3-michelson-layout-fsamber" style="stroke:var(--fig-amber);stroke-width:1.4"/>
+  <text x="52.0" y="286.0" class="optics-3-michelson-layout-tamber" style="font-size:14px" text-anchor="middle">광원</text>
+  <rect x="92.0" y="216.0" width="7.0" height="68.0" rx="0" class="optics-3-michelson-layout-fpanel" style="stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:3 2"/>
+  <text x="96.0" y="208.0" class="optics-3-michelson-layout-tmuted" style="font-size:14px" text-anchor="middle">확산판</text>
+  <line x1="70.0" y1="250.0" x2="286.0" y2="250.0" class="optics-3-michelson-layout-samber" style="stroke-width:2"/>
+  <polygon points="294.0,250.0 285.0,254.2 285.0,245.8" class="optics-3-michelson-layout-famber"/>
+  <line x1="300.0" y1="247.0" x2="560.0" y2="247.0" class="optics-3-michelson-layout-sred" style="stroke-width:1.6"/>
+  <line x1="560.0" y1="253.0" x2="312.0" y2="253.0" class="optics-3-michelson-layout-sred" style="stroke-width:1.6"/>
+  <polygon points="304.0,253.0 313.0,248.8 313.0,257.2" class="optics-3-michelson-layout-fred"/>
+  <line x1="297.0" y1="250.0" x2="297.0" y2="72.0" class="optics-3-michelson-layout-sblue" style="stroke-width:1.6"/>
+  <line x1="303.0" y1="72.0" x2="303.0" y2="238.0" class="optics-3-michelson-layout-sblue" style="stroke-width:1.6"/>
+  <polygon points="303.0,246.0 298.8,237.0 307.2,237.0" class="optics-3-michelson-layout-fblue"/>
+  <line x1="297.0" y1="256.0" x2="297.0" y2="432.0" class="optics-3-michelson-layout-sblue" style="stroke-width:1.6"/>
+  <polygon points="297.0,440.0 292.8,431.0 301.2,431.0" class="optics-3-michelson-layout-fblue"/>
+  <line x1="303.0" y1="256.0" x2="303.0" y2="432.0" class="optics-3-michelson-layout-sred" style="stroke-width:1.6"/>
+  <polygon points="303.0,440.0 298.8,431.0 307.2,431.0" class="optics-3-michelson-layout-fred"/>
+  <polygon points="274.9,270.2 320.2,224.9 325.1,229.8 279.8,275.1" class="optics-3-michelson-layout-fsblue" style="stroke-width:1.1;stroke-linejoin:round;stroke:var(--fig-blue)"/>
+  <line x1="325.1" y1="229.8" x2="279.8" y2="275.1" class="optics-3-michelson-layout-sink" style="stroke-width:3.2"/>
+  <text x="260.0" y="290.0" class="optics-3-michelson-layout-tink" style="font-size:14px" text-anchor="end">빛살 가르개</text>
+  <text x="260.0" y="308.0" class="optics-3-michelson-layout-tmuted" style="font-size:13px" text-anchor="end">(굵은 선: 반투명 막 면)</text>
+  <polygon points="369.9,270.2 415.2,224.9 420.1,229.8 374.8,275.1" class="optics-3-michelson-layout-fsblue" style="stroke-width:1.1;stroke-linejoin:round;stroke:var(--fig-blue)"/>
+  <text x="395.0" y="298.0" class="optics-3-michelson-layout-tblue" style="font-size:14px" text-anchor="middle">보상판</text>
+  <line x1="560.0" y1="200.0" x2="560.0" y2="300.0" class="optics-3-michelson-layout-sink" style="stroke-width:3"/>
+  <line x1="562.0" y1="202.0" x2="569.0" y2="208.0" class="optics-3-michelson-layout-sink" style="stroke-width:1"/>
+  <line x1="562.0" y1="209.0" x2="569.0" y2="215.0" class="optics-3-michelson-layout-sink" style="stroke-width:1"/>
+  <line x1="562.0" y1="216.0" x2="569.0" y2="222.0" class="optics-3-michelson-layout-sink" style="stroke-width:1"/>
+  <line x1="562.0" y1="223.0" x2="569.0" y2="229.0" class="optics-3-michelson-layout-sink" style="stroke-width:1"/>
+  <line x1="562.0" y1="230.0" x2="569.0" y2="236.0" class="optics-3-michelson-layout-sink" style="stroke-width:1"/>
+  <line x1="562.0" y1="237.0" x2="569.0" y2="243.0" class="optics-3-michelson-layout-sink" style="stroke-width:1"/>
+  <line x1="562.0" y1="244.0" x2="569.0" y2="250.0" class="optics-3-michelson-layout-sink" style="stroke-width:1"/>
+  <line x1="562.0" y1="251.0" x2="569.0" y2="257.0" class="optics-3-michelson-layout-sink" style="stroke-width:1"/>
+  <line x1="562.0" y1="258.0" x2="569.0" y2="264.0" class="optics-3-michelson-layout-sink" style="stroke-width:1"/>
+  <line x1="562.0" y1="265.0" x2="569.0" y2="271.0" class="optics-3-michelson-layout-sink" style="stroke-width:1"/>
+  <line x1="562.0" y1="272.0" x2="569.0" y2="278.0" class="optics-3-michelson-layout-sink" style="stroke-width:1"/>
+  <line x1="562.0" y1="279.0" x2="569.0" y2="285.0" class="optics-3-michelson-layout-sink" style="stroke-width:1"/>
+  <line x1="562.0" y1="286.0" x2="569.0" y2="292.0" class="optics-3-michelson-layout-sink" style="stroke-width:1"/>
+  <line x1="562.0" y1="293.0" x2="569.0" y2="299.0" class="optics-3-michelson-layout-sink" style="stroke-width:1"/>
+  <text x="576.0" y="255.0" class="optics-3-michelson-layout-tink" style="font-size:14px" text-anchor="start">고정 거울 M₁</text>
+  <line x1="250.0" y1="72.0" x2="350.0" y2="72.0" class="optics-3-michelson-layout-sink" style="stroke-width:3"/>
+  <line x1="252.0" y1="70.0" x2="258.0" y2="63.0" class="optics-3-michelson-layout-sink" style="stroke-width:1"/>
+  <line x1="259.0" y1="70.0" x2="265.0" y2="63.0" class="optics-3-michelson-layout-sink" style="stroke-width:1"/>
+  <line x1="266.0" y1="70.0" x2="272.0" y2="63.0" class="optics-3-michelson-layout-sink" style="stroke-width:1"/>
+  <line x1="273.0" y1="70.0" x2="279.0" y2="63.0" class="optics-3-michelson-layout-sink" style="stroke-width:1"/>
+  <line x1="280.0" y1="70.0" x2="286.0" y2="63.0" class="optics-3-michelson-layout-sink" style="stroke-width:1"/>
+  <line x1="287.0" y1="70.0" x2="293.0" y2="63.0" class="optics-3-michelson-layout-sink" style="stroke-width:1"/>
+  <line x1="294.0" y1="70.0" x2="300.0" y2="63.0" class="optics-3-michelson-layout-sink" style="stroke-width:1"/>
+  <line x1="301.0" y1="70.0" x2="307.0" y2="63.0" class="optics-3-michelson-layout-sink" style="stroke-width:1"/>
+  <line x1="308.0" y1="70.0" x2="314.0" y2="63.0" class="optics-3-michelson-layout-sink" style="stroke-width:1"/>
+  <line x1="315.0" y1="70.0" x2="321.0" y2="63.0" class="optics-3-michelson-layout-sink" style="stroke-width:1"/>
+  <line x1="322.0" y1="70.0" x2="328.0" y2="63.0" class="optics-3-michelson-layout-sink" style="stroke-width:1"/>
+  <line x1="329.0" y1="70.0" x2="335.0" y2="63.0" class="optics-3-michelson-layout-sink" style="stroke-width:1"/>
+  <line x1="336.0" y1="70.0" x2="342.0" y2="63.0" class="optics-3-michelson-layout-sink" style="stroke-width:1"/>
+  <line x1="343.0" y1="70.0" x2="349.0" y2="63.0" class="optics-3-michelson-layout-sink" style="stroke-width:1"/>
+  <text x="360.0" y="77.0" class="optics-3-michelson-layout-tink" style="font-size:14px" text-anchor="start">움직이는 거울 M₂</text>
+  <line x1="230.0" y1="72.0" x2="230.0" y2="88.0" class="optics-3-michelson-layout-sviolet" style="stroke-width:1.5"/>
+  <polygon points="230.0,94.0 226.8,87.0 233.2,87.0" class="optics-3-michelson-layout-fviolet"/>
+  <line x1="230.0" y1="72.0" x2="230.0" y2="56.0" class="optics-3-michelson-layout-sviolet" style="stroke-width:1.5"/>
+  <polygon points="230.0,50.0 233.2,57.0 226.8,57.0" class="optics-3-michelson-layout-fviolet"/>
+  <text x="222.0" y="77.0" class="optics-3-michelson-layout-tviolet" style="font-size:15px" text-anchor="end">Δ<tspan class="optics-3-michelson-layout-it">d</tspan></text>
+  <line x1="478.0" y1="200.0" x2="478.0" y2="300.0" class="optics-3-michelson-layout-sviolet" style="stroke-width:2;stroke-dasharray:5 4"/>
+  <text x="474.0" y="192.0" class="optics-3-michelson-layout-tviolet" style="font-size:15px" text-anchor="end">M₂′</text>
+  <text x="474.0" y="174.0" class="optics-3-michelson-layout-tviolet" style="font-size:13px" text-anchor="end">M₂ 의 상</text>
+  <line x1="519.0" y1="314.0" x2="554.0" y2="314.0" class="optics-3-michelson-layout-sviolet" style="stroke-width:1.2"/>
+  <polygon points="560.0,314.0 553.0,317.2 553.0,310.8" class="optics-3-michelson-layout-fviolet"/>
+  <line x1="519.0" y1="314.0" x2="484.0" y2="314.0" class="optics-3-michelson-layout-sviolet" style="stroke-width:1.2"/>
+  <polygon points="478.0,314.0 485.0,310.8 485.0,317.2" class="optics-3-michelson-layout-fviolet"/>
+  <text x="519.0" y="332.0" class="optics-3-michelson-layout-tviolet" style="font-size:15px" text-anchor="middle"><tspan class="optics-3-michelson-layout-it">d</tspan></text>
+  <text x="519.0" y="350.0" class="optics-3-michelson-layout-tviolet" style="font-size:14px" text-anchor="middle">M₁–M₂′ 공기층</text>
+  <ellipse cx="300" cy="392" rx="40" ry="8" class="optics-3-michelson-layout-fsteal" style="stroke:var(--fig-teal);stroke-width:1.4"/>
+  <text x="348.0" y="397.0" class="optics-3-michelson-layout-tteal" style="font-size:14px" text-anchor="start">렌즈</text>
+  <line x1="240.0" y1="446.0" x2="360.0" y2="446.0" class="optics-3-michelson-layout-sink" style="stroke-width:3"/>
+  <text x="368.0" y="451.0" class="optics-3-michelson-layout-tink" style="font-size:14px" text-anchor="start">화면</text>
+  <circle cx="470.0" cy="430.0" r="46.0" class="optics-3-michelson-layout-fpaper" style="stroke:var(--fig-line);stroke-width:1"/>
+  <circle cx="470.0" cy="430.0" r="0.24" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.35"/>
+  <circle cx="470.0" cy="430.0" r="0.73" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.35"/>
+  <circle cx="470.0" cy="430.0" r="1.22" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.36"/>
+  <circle cx="470.0" cy="430.0" r="1.71" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.37"/>
+  <circle cx="470.0" cy="430.0" r="2.20" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.39"/>
+  <circle cx="470.0" cy="430.0" r="2.69" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.41"/>
+  <circle cx="470.0" cy="430.0" r="3.18" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.43"/>
+  <circle cx="470.0" cy="430.0" r="3.67" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.46"/>
+  <circle cx="470.0" cy="430.0" r="4.16" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.50"/>
+  <circle cx="470.0" cy="430.0" r="4.64" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.54"/>
+  <circle cx="470.0" cy="430.0" r="5.13" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.58"/>
+  <circle cx="470.0" cy="430.0" r="5.62" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.62"/>
+  <circle cx="470.0" cy="430.0" r="6.11" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.67"/>
+  <circle cx="470.0" cy="430.0" r="6.60" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.72"/>
+  <circle cx="470.0" cy="430.0" r="7.09" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.78"/>
+  <circle cx="470.0" cy="430.0" r="7.58" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.83"/>
+  <circle cx="470.0" cy="430.0" r="8.07" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.87"/>
+  <circle cx="470.0" cy="430.0" r="8.56" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.92"/>
+  <circle cx="470.0" cy="430.0" r="9.04" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.96"/>
+  <circle cx="470.0" cy="430.0" r="9.53" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.98"/>
+  <circle cx="470.0" cy="430.0" r="10.02" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:1.00"/>
+  <circle cx="470.0" cy="430.0" r="10.51" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:1.00"/>
+  <circle cx="470.0" cy="430.0" r="11.00" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.98"/>
+  <circle cx="470.0" cy="430.0" r="11.49" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.95"/>
+  <circle cx="470.0" cy="430.0" r="11.98" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.89"/>
+  <circle cx="470.0" cy="430.0" r="12.47" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.81"/>
+  <circle cx="470.0" cy="430.0" r="12.96" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.72"/>
+  <circle cx="470.0" cy="430.0" r="13.44" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.61"/>
+  <circle cx="470.0" cy="430.0" r="13.93" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.50"/>
+  <circle cx="470.0" cy="430.0" r="14.42" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.37"/>
+  <circle cx="470.0" cy="430.0" r="14.91" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.25"/>
+  <circle cx="470.0" cy="430.0" r="15.40" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.15"/>
+  <circle cx="470.0" cy="430.0" r="15.89" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.07"/>
+  <circle cx="470.0" cy="430.0" r="17.84" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.10"/>
+  <circle cx="470.0" cy="430.0" r="18.33" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.22"/>
+  <circle cx="470.0" cy="430.0" r="18.82" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.36"/>
+  <circle cx="470.0" cy="430.0" r="19.31" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.53"/>
+  <circle cx="470.0" cy="430.0" r="19.80" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.69"/>
+  <circle cx="470.0" cy="430.0" r="20.29" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.84"/>
+  <circle cx="470.0" cy="430.0" r="20.78" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.95"/>
+  <circle cx="470.0" cy="430.0" r="21.27" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:1.00"/>
+  <circle cx="470.0" cy="430.0" r="21.76" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.98"/>
+  <circle cx="470.0" cy="430.0" r="22.24" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.89"/>
+  <circle cx="470.0" cy="430.0" r="22.73" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.75"/>
+  <circle cx="470.0" cy="430.0" r="23.22" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.56"/>
+  <circle cx="470.0" cy="430.0" r="23.71" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.35"/>
+  <circle cx="470.0" cy="430.0" r="24.20" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.17"/>
+  <circle cx="470.0" cy="430.0" r="24.69" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.05"/>
+  <circle cx="470.0" cy="430.0" r="25.67" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.05"/>
+  <circle cx="470.0" cy="430.0" r="26.16" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.19"/>
+  <circle cx="470.0" cy="430.0" r="26.64" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.40"/>
+  <circle cx="470.0" cy="430.0" r="27.13" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.63"/>
+  <circle cx="470.0" cy="430.0" r="27.62" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.84"/>
+  <circle cx="470.0" cy="430.0" r="28.11" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.97"/>
+  <circle cx="470.0" cy="430.0" r="28.60" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.99"/>
+  <circle cx="470.0" cy="430.0" r="29.09" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.90"/>
+  <circle cx="470.0" cy="430.0" r="29.58" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.70"/>
+  <circle cx="470.0" cy="430.0" r="30.07" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.44"/>
+  <circle cx="470.0" cy="430.0" r="30.56" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.20"/>
+  <circle cx="470.0" cy="430.0" r="32.02" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.12"/>
+  <circle cx="470.0" cy="430.0" r="32.51" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.35"/>
+  <circle cx="470.0" cy="430.0" r="33.00" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.64"/>
+  <circle cx="470.0" cy="430.0" r="33.49" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.88"/>
+  <circle cx="470.0" cy="430.0" r="33.98" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:1.00"/>
+  <circle cx="470.0" cy="430.0" r="34.47" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.95"/>
+  <circle cx="470.0" cy="430.0" r="34.96" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.74"/>
+  <circle cx="470.0" cy="430.0" r="35.44" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.44"/>
+  <circle cx="470.0" cy="430.0" r="35.93" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.16"/>
+  <circle cx="470.0" cy="430.0" r="36.91" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.05"/>
+  <circle cx="470.0" cy="430.0" r="37.40" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.27"/>
+  <circle cx="470.0" cy="430.0" r="37.89" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.59"/>
+  <circle cx="470.0" cy="430.0" r="38.38" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.87"/>
+  <circle cx="470.0" cy="430.0" r="38.87" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:1.00"/>
+  <circle cx="470.0" cy="430.0" r="39.36" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.90"/>
+  <circle cx="470.0" cy="430.0" r="39.84" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.62"/>
+  <circle cx="470.0" cy="430.0" r="40.33" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.28"/>
+  <circle cx="470.0" cy="430.0" r="40.82" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.04"/>
+  <circle cx="470.0" cy="430.0" r="41.80" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.24"/>
+  <circle cx="470.0" cy="430.0" r="42.29" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.60"/>
+  <circle cx="470.0" cy="430.0" r="42.78" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.90"/>
+  <circle cx="470.0" cy="430.0" r="43.27" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:1.00"/>
+  <circle cx="470.0" cy="430.0" r="43.76" class="optics-3-michelson-layout-sink" style="stroke-width:0.51;opacity:0.82"/>
+  <text x="524.0" y="435.0" class="optics-3-michelson-layout-tmuted" style="font-size:13px" text-anchor="start">화면의 동심원 무늬</text>
+</svg>
