@@ -2,7 +2,7 @@
    '자유 전자를 다른 원소가 대 줌(n_e 고정)'을 켜면 x = r′/(1 + r′), r′ = n_Q(m_e)e^(−I/k_BT)/n_e 로 바뀌는 것을 순수 수소와 비교한다. */
 Sims.register('mj-saha-ionization-map', {
   title: '사하 식의 이온화도 지도 — 온도와 밀도',
-  caption: '지도의 색은 순수 수소의 이온화도 x(x²/(1 − x) = n_Q(m_e)e^(−I/k_BT)/n, I = 13.61 eV)이고, 선은 x = 0.01, 0.5, 0.99 등고선이다. 지도 위의 점을 끌거나 눌러 옮기면 그 점의 값과, 오른쪽에 그 밀도에서의 x(T) 단면이 나온다. '
+  caption: '지도의 색은 순수 수소의 이온화도 x(x²/(1 − x) = n_Q(m_e)e^(−I/k_BT)/n, I = 13.61 eV)이고, 선은 x = 0.01, 0.5, 0.99 등고선이다. 지도 위의 점을 끌거나 눌러 옮기면 그 점의 값과, 옆(좁은 화면에서는 아래)에 그 밀도에서의 x(T) 단면이 나온다. '
     + '"n_e 고정"을 켜면 자유 전자를 다른 원소(금속 원소 등)가 대 준다고 보고 x = r′/(1 + r′), r′ = n_Q(m_e)e^(−I/k_BT)/n_e로 칠한다. 이때 x는 수소 밀도와 무관하고 n_e에만 달린다(점선: 순수 수소의 x = 0.5). '
     + '수소의 들뜬 상태와 압력 이온화는 무시했고, 회색 영역(n > n_Q(m_e))에서는 전자가 축퇴해 고전 근사인 사하 식이 맞지 않는다. 우주 재결합 무렵의 점을 넣으려고 밀도 축을 10⁸ m⁻³까지 넓혔다.',
   init: function (api) {
@@ -95,7 +95,7 @@ Sims.register('mj-saha-ionization-map', {
       });
       // 축
       ctx.strokeStyle = T.figInk; ctx.lineWidth = 1; ctx.strokeRect(m.x, m.y, m.w, m.h);
-      [3000, 5000, 10000, 20000, 50000].forEach(function (t) { var X = MX(Math.log10(t)); ctx.beginPath(); ctx.moveTo(X, m.y + m.h); ctx.lineTo(X, m.y + m.h + 4); ctx.stroke(); txt(T, String(t), X, m.y + m.h + 16, T.figMuted, 'center', 11); });
+      [3000, 5000, 10000, 20000, 50000].forEach(function (t) { var X = MX(Math.log10(t)); ctx.beginPath(); ctx.moveTo(X, m.y + m.h); ctx.lineTo(X, m.y + m.h + 4); ctx.stroke(); txt(T, String(t), t === 50000 ? X + 4 : X, m.y + m.h + 16, T.figMuted, t === 50000 ? 'right' : 'center', 11); });
       for (var e = 8; e <= 30; e += 4) { var Y = MY(e); ctx.beginPath(); ctx.moveTo(m.x - 4, Y); ctx.lineTo(m.x, Y); ctx.stroke(); txt(T, '10' + sup(e), m.x - 6, Y + 4, T.figMuted, 'right', 11); }
       txt(T, '온도 T (K, 로그)', m.x + m.w / 2, m.y + m.h + 32, T.figInk, 'center', 12);
       ctx.save(); ctx.translate(m.x - 44, m.y + m.h / 2); ctx.rotate(-Math.PI / 2); txt(T, '수소 원자핵 밀도 n (m⁻³)', 0, 0, T.figInk, 'center', 12); ctx.restore();
@@ -113,7 +113,7 @@ Sims.register('mj-saha-ionization-map', {
       ctx.strokeStyle = T.figInk; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(c.x, c.y); ctx.lineTo(c.x, c.y + c.h); ctx.lineTo(c.x + c.w, c.y + c.h); ctx.stroke();
       var CX = function (lT) { return c.x + (lT - LT0) / (LT1 - LT0) * c.w; }, CY = function (v) { return c.y + c.h - v * c.h; };
       [0, 0.5, 1].forEach(function (v) { txt(T, String(v), c.x - 5, CY(v) + 4, T.figMuted, 'right', 11); });
-      [3000, 10000, 50000].forEach(function (t) { txt(T, String(t), CX(Math.log10(t)), c.y + c.h + 14, T.figMuted, 'center', 11); });
+      [3000, 10000, 50000].forEach(function (t) { txt(T, String(t), t === 50000 ? CX(Math.log10(t)) + 4 : CX(Math.log10(t)), c.y + c.h + 14, T.figMuted, t === 50000 ? 'right' : 'center', 11); });
       txt(T, '온도 T (K, 로그)', c.x + c.w / 2, c.y + c.h + 30, T.figInk, 'center', 12);
       txt(T, '이 밀도에서의 x(T)', c.x, c.y - 10, T.figInk, 'left', 12);
       function curve(fn, col, dash) { ctx.strokeStyle = col; ctx.lineWidth = 2.2; ctx.setLineDash(dash || []); ctx.beginPath(); for (var k = 0; k <= 160; k++) { var lT = LT0 + k / 160 * (LT1 - LT0), v = fn(Math.pow(10, lT)); if (k) ctx.lineTo(CX(lT), CY(v)); else ctx.moveTo(CX(lT), CY(v)); } ctx.stroke(); ctx.setLineDash([]); }
