@@ -5,7 +5,7 @@ Sims.register('mj-angular-momentum-cones', {
   title: '각운동량의 벡터 모형 — 원뿔 위의 벡터와 사다리 Ĵ₊·Ĵ₋',
   caption: 'j 를 고르고 ‘올림 Ĵ₊’·‘내림 Ĵ₋’ 단추를 눌러 보자. 벡터의 길이는 √(j(j+1))ħ 로 늘 같고, z 성분만 mħ 로 한 칸씩 바뀌며 이웃 원뿔로 옮겨 간다. 옮겨 갈 때 곱해지는 사다리 계수 ħ√(j(j+1) − m(m±1)) 을 읽기 값에 보이고, 꼭대기(m = j)에서 Ĵ₊, 바닥(m = −j)에서 Ĵ₋ 를 누르면 0 이 되어 사다리가 끝난다. 원뿔 둘레의 방향(방위각)은 정해지지 않으므로 벡터가 원뿔 위를 천천히 도는 것으로, ‘요동 벡터’ 보기에서는 여러 방위각의 벡터를 한꺼번에 옅게 그렸다. m = ±j 에서도 원뿔 반각이 0 이 아니어서 벡터가 z 축에 나란할 수 없고, 불확정성 곱 σ_Jx σ_Jy = ½[j(j+1) − m²]ħ² 가 하한 ½|m|ħ² 와 같아지는 것은 m = ±j 뿐이다. 벡터 모형은 측정 결과를 그림으로 나타낸 비유이며, 화면 크기는 j 마다 벡터 길이가 같게 맞추었다.',
   init: function (api) {
-    var st = { j: 1.5, m: 0.5, view: 'cone', phi: 0, anim: null, last: null };
+    var st = { j: 2, m: 1, view: 'cone', phi: 0, anim: null, last: null }, syncing = false;
     function fr(x) {
       var s = x < 0 ? '−' : '', a = Math.abs(x);
       return s + (Math.abs(a - Math.round(a)) < 1e-9 ? String(Math.round(a)) : Math.round(2 * a) + '/2');
@@ -98,6 +98,7 @@ Sims.register('mj-angular-momentum-cones', {
       if (c2 < 1e-9) { st.last = { up: up, zero: true }; show(); S.redraw(); return; }
       st.last = { up: up, zero: false, c2: c2 };
       var m1 = m + (up ? 1 : -1);
+      syncing = true; mSlider.set(m1); syncing = false;   // m 슬라이더 표시를 맞춘다(onInput 은 건너뜀)
       if (api.reduced) { st.m = m1; show(); S.redraw(); return; }
       st.anim = { m0: m, m1: m1, t: 0 };
       st.m = m1; show();
@@ -124,7 +125,7 @@ Sims.register('mj-angular-momentum-cones', {
         show(); S.redraw();
       } });
     mSlider = api.slider({ id: 'mj-amc-m', label: 'm', min: -st.j, max: st.j, step: 1, value: st.m, format: fr,
-      onInput: function (v) { st.m = v; st.anim = null; st.last = null; show(); S.redraw(); } });
+      onInput: function (v) { if (syncing) return; st.m = v; st.anim = null; st.last = null; show(); S.redraw(); } });
     show();
     S.redraw();
   },

@@ -273,14 +273,14 @@ $$
 
 **풀이**
 (1) $b = \tfrac23\pi(0.34\times10^{-9})^3 = 8.23\times10^{-29}\ \mathrm{m^3}$, 몰당 $N_\mathrm{A}b = 49.6\ \mathrm{cm^3/mol}$.
-(2) $a = 2\pi\cdot4\varepsilon\sigma^6\int_\sigma^\infty r^{-4}dr$ 이고 적분이 $1/3\sigma^3$ 이므로 $a = \tfrac{8\pi}{3}\varepsilon\sigma^3$.
+(2) $a = 2\pi\cdot4\varepsilon\sigma^6\int_\sigma^\infty r^{-4}dr$ 이고 적분이 $1/(3\sigma^3)$ 이므로 $a = \tfrac{8\pi}{3}\varepsilon\sigma^3$.
 (3) $k_\mathrm{B}T_\mathrm{B} = a/b = 4\varepsilon$, 곧 $T_\mathrm{B} = 4\times120 = 480\ \mathrm{K}$. 레너드-존스 퍼텐셜 그대로는 $3.42\times120 = 410\ \mathrm{K}$ 이다.
 
 **점검** 단단한 공 모형은 보일 온도를 17 % 높게 잡는다. 끌림 꼬리 $-4\varepsilon(\sigma/r)^6$ 을 $r = \sigma$ 까지 그대로 쓰면 그곳에서 $-4\varepsilon$ 이 되어, 실제 우물(가장 깊은 곳이 $-\varepsilon$)보다 훨씬 깊다. 끌림 $a$ 를 과대평가하니 $T_\mathrm{B}$ 가 높게 나온다. 게다가 $T_\mathrm{B}$ 에서 $4\varepsilon/k_\mathrm{B}T = 1$ 이라 $\lvert u\rvert \ll k_\mathrm{B}T$ 라는 가정도 아슬아슬하다. 레너드-존스의 수치값 410 K 는 실측과 거의 같다. 두 매개변수로 기체 하나의 $B(T)$ 를 통째로 설명한다는 것이 이 퍼텐셜이 널리 쓰이는 까닭이다.
 
 #### 예제 2 — 레너드-존스 $B_2$ 의 수치 적분
 
-예제 1 의 매개변수로 아르곤의 $B_2$ 를 150 K 와 273.15 K 에서 수치 적분하여 몰당 값으로 나타내고, 150 K, 10 bar 에서 압축 인자 $Z = 1 + B_2p/k_\mathrm{B}T$ 를 구하시오.
+예제 1 의 매개변수로 아르곤의 $B_2$ 를 150 K 와 273.15 K 에서 수치 적분하여 몰당 값으로 나타내고, 150 K, 10 bar 에서 압축 인자 $p/nk_\mathrm{B}T \approx 1 + B_2p/k_\mathrm{B}T$ 를 구하시오(분배 함수와 헷갈리지 않도록 압축 인자에 $Z$ 를 쓰지 않는다).
 
 **풀이** $T^* = 1.25$, $2.276$ 에서 위의 적분을 계산한다.
 
@@ -293,7 +293,7 @@ def B2star(Ts):                       # B2 / b0, Ts = k_B T / ε
 print(B2star(150/120), B2star(273.15/120))   # -1.704, -0.434
 ```
 
-$b_0 = 49.6\ \mathrm{cm^3/mol}$ 를 곱하면 $B(150\ \mathrm{K}) = -84.5\ \mathrm{cm^3/mol}$, $B(273\ \mathrm{K}) = -21.5\ \mathrm{cm^3/mol}$ 이다. 150 K, 10 bar 에서 $B_2p/k_\mathrm{B}T = (-84.5\times10^{-6})(10^6)/(8.314\times150) = -0.068$ 이므로 $Z = 0.932$.
+$b_0 = 49.6\ \mathrm{cm^3/mol}$ 를 곱하면 $B(150\ \mathrm{K}) = -84.5\ \mathrm{cm^3/mol}$, $B(273\ \mathrm{K}) = -21.5\ \mathrm{cm^3/mol}$ 이다. 150 K, 10 bar 에서 $B_2p/k_\mathrm{B}T = (-84.5\times10^{-6})(10^6)/(8.314\times150) = -0.068$ 이므로 압축 인자는 0.932 이다.
 
 **점검** 273 K 값은 물리화학 1 의 측정값(약 $-22\ \mathrm{cm^3/mol}$)과 잘 맞는다. 150 K 는 아르곤의 임계 온도(150.7 K) 근처라 10 bar 에서도 7 % 가 이상 기체에서 벗어난다. 끌림이 기체를 '덜 미는' 것이다. 압력이 더 높으면 셋째 비리얼 계수가 필요하다.
 
@@ -366,7 +366,7 @@ p_c &= \frac{a}{27b^2} = \frac{2}{9\pi}\frac{\varepsilon}{\sigma^3}\\
 \end{aligned}
 $$
 
-$V_c = 3N_\mathrm{A}b = 149\ \mathrm{cm^3/mol}$, $Z_c = p_cv_c/k_\mathrm{B}T_c = 3/8 = 0.375$ 이다. 실측 $Z_c = (4.86\times10^6)(75\times10^{-6})/(8.314\times150.7) = 0.29$.
+$V_c = 3N_\mathrm{A}b = 149\ \mathrm{cm^3/mol}$ 이고, 임계 압축 인자(물리화학 1 의 기호를 따른다)는 $Z_c = p_cv_c/k_\mathrm{B}T_c = 3/8 = 0.375$ 이다. 실측 $Z_c = (4.86\times10^6)(75\times10^{-6})/(8.314\times150.7) = 0.29$.
 
 **점검** 매개변수를 하나도 맞추지 않았는데 $T_c$ 가 6 % 안에서 맞는다. 반면 $V_c$ 는 2 배, $p_c$ 는 40 % 가까이 어긋난다. 실제 액체는 배제 부피 근사가 말하는 것보다 훨씬 촘촘히 쌓일 수 있고, 임계점 근처에서는 밀도 요동이 커서 '평균 밀도'라는 그림 자체가 틀리기 때문이다. $Z_c$ 가 물질과 무관한 하나의 수(3/8)로 나오는 것은 대응 상태의 원리가 평균장 수준에서도 성립한다는 뜻이다.
 
