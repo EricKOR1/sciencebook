@@ -100,11 +100,11 @@
       });
       function startBuild() {
         if (api.reduced) {                      // 움직임 줄이기: 누를 때마다 한 줄씩
-          if (st.anim < 0) st.anim = 0; else st.anim++;
+          if (st.anim < 0) st.anim = 1; else st.anim++;
           if (st.anim > st.animMax) st.anim = -1;
           draw(); return;
         }
-        st.anim = 0; st.animT = 0; draw(); loop.play();
+        st.anim = 1; st.animT = 0; draw(); loop.play();
       }
 
       function arrow(x1, y1, x2, y2, col, wd) {
@@ -124,7 +124,7 @@
         var pR = narrow ? { x: 0, y: 0, s: side } : { x: 0, y: 0, s: side }, pK = narrow ? { x: 0, y: side, s: side } : { x: w / 2, y: 0, s: side };
         if (!narrow) { pR.x = (w / 2 - side) / 2; pK.x = w / 2 + (w / 2 - side) / 2; } else { pR.x = pK.x = (w - side) / 2; }
         // ── 실공간 판
-        var sR = (side / 2 - 14) / 6.2, cRx = pR.x + side / 2, cRy = pR.y + side / 2 + 6;
+        var sR = (side / 2 - 14) / 4.6, cRx = pR.x + side / 2, cRy = pR.y + side / 2 + 6;
         function XR(p) { return [cRx + sR * p[0], cRy - sR * p[1]]; }
         ctx.save(); ctx.beginPath(); ctx.rect(pR.x + 2, pR.y + 22, side - 4, side - 26); ctx.clip();
         ctx.fillStyle = T.figPanel; ctx.fillRect(pR.x + 2, pR.y + 22, side - 4, side - 26);
@@ -212,7 +212,7 @@
           ctx.beginPath(); ctx.arc(q[0], q[1], 2.2 + 2.4 * S2, 0, TAU); ctx.fill();
           ctx.globalAlpha = 1;
           if (litKey[p.h + ',' + p.k]) { ctx.strokeStyle = T.figAmber; ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(q[0], q[1], 9, 0, TAU); ctx.stroke(); }
-          if (!st.diff && spacing > 34 && Math.abs(p.h) <= 2 && Math.abs(p.k) <= 2 && (p.h || p.k)) label(p.h + ',' + p.k, q[0] + 5, q[1] - 5, T.figMuted, '10.5px ' + T.fontMono);
+          if (!st.diff && spacing > 34 && Math.abs(p.h) <= 2 && Math.abs(p.k) <= 2 && (p.h || p.k)) label(p.h + ',' + p.k, q[0] + 5, q[1] - 5, T.figMuted, "11px " + T.fontMono);
         });
         var O = XK([0, 0]), e1 = XK(b1), e2 = XK(b2);
         if (!st.diff) { arrow(O[0], O[1], e1[0], e1[1], T.figBlue, 2.2); arrow(O[0], O[1], e2[0], e2[1], T.figBlue, 2.2);

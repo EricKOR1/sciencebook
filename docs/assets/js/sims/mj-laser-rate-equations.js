@@ -74,7 +74,8 @@
 
   // 연속 펌핑. scheme 4: x = N2/N_th, 3: x = (N2−N1)/N_th. 시간 단위 τ2. u = ln y (y = Φ/N_th).
   // Φ 표시 단위: φ = κy (4준위) 또는 2κy/(ν+1) (3준위) → 정상값이 r − 1.
-  function runCW(scheme, r, kap, nu, T, NB) {
+  function runCW(scheme, r, kap, nu, T, NB, T0) {
+    T0 = T0 || 0;     // 그림 칸은 [T0, T] 만 담는다(적분은 0 부터)
     var x0, f, jac, wth, w, phiScale;
     if (scheme === 4) {
       x0 = 0; phiScale = kap;
@@ -89,11 +90,13 @@
     var peaks = [], prev = -Infinity, rising = false, pss = Math.max(r - 1, 0);
     var res = ros23(f, jac, [x0, Math.log(1e-12)], T, 2e-8, 2e-10, 0.02, function (t, s) {
       var p = phiScale * Math.exp(s[1]);
-      var b = Math.min(NB - 1, Math.floor(t / T * NB));
+      var b = t < T0 ? -1 : Math.min(NB - 1, Math.floor((t - T0) / (T - T0) * NB));
+      if (b >= 0) {
       if (!(bins.xmin[b] <= s[0])) bins.xmin[b] = s[0];
       if (!(bins.xmax[b] >= s[0])) bins.xmax[b] = s[0];
       if (!(bins.pmin[b] <= p)) bins.pmin[b] = p;
       if (!(bins.pmax[b] >= p)) bins.pmax[b] = p;
+      }
       if (p < prev && rising && prev > 1.02 * pss && pss > 0) peaks.push(t);
       rising = p > prev; prev = p;
     }, 4e6);
@@ -134,7 +137,7 @@
     _core: core,
     title: '레이저 비율 방정식 탐색기 — 문턱, 이득 고정, 완화 진동, Q 스위칭',
     caption: '펌프를 t = 0 에 켜면 반전 ΔN(파랑)이 먼저 쌓이고, 문턱(점선)을 넘은 뒤 늦게 불어난 광자 밀도 Φ(빨강)가 반전을 깎아 내리며 뾰족한 봉우리들(완화 진동)을 거쳐 정상 상태에 닿는다. 펌프 비 r 을 1 아래로 내리면 Φ 가 자라지 않고, 1 위에서는 r 을 바꾸어도 반전은 문턱에 묶이며(이득 고정) 늘어난 펌프가 출력이 된다(아래 그래프). ' +
-      '‘3준위’를 고르면 바닥 준위의 절반 이상을 비워야 해서 같은 매질에서 문턱 펌프가 약 N/2N_th 배로 커지고, ‘Q 스위칭’은 문턱의 r 배까지 쌓은 반전을 공진기를 연 순간 한꺼번에 쏟는 거대 펄스를 보인다(시간 눈금 ns). ' +
+      '‘3준위’를 고르면 바닥 준위의 절반 이상을 비워야 해서 같은 매질에서 문턱 펌프가 약 N/2N_th 배로 커지고(완화 진동이 훨씬 빨라서 위 그래프는 첫 봉우리 둘레를 확대해 보인다),‘Q 스위칭’은 문턱의 r 배까지 쌓은 반전을 공진기를 연 순간 한꺼번에 쏟는 거대 펄스를 보인다(시간 눈금 ns). ' +
       '모형: ④의 4준위 비율 방정식(이득 매질이 공진기를 채움, L = 10 cm, n = 1.82, 뒤 거울 R₁ = 1, 내부 손실 α = 0.20 m⁻¹, 펌프 808 nm → 레이저 1064 nm), 자발 방출 씨앗 β = 10⁻⁸. 3준위는 같은 단면적·수명에서 아래 레이저 준위가 바닥 준위라고 본 비교(N/2N_th = 100), Q 스위칭은 펄스 동안 펌프와 자연 붕괴를 무시했다.',
     init: function (api) {
       var st = { mode: 4, r: 3, R2: R2_A, lt2: Math.log10(230e-6), log: true, reveal: 1 };
@@ -189,8 +192,11 @@
           R.full = full;
           var pk = full.peaks;
           var Twin = pk.length ? Math.min(10, Math.max(0.3, pk[0] * 2.5)) : 3;
-          R.Twin = Twin;
-          R.win = runCW(st.mode, st.r, kap, nu, Twin, 1400);
+          // 3준위: 완화 진동이 MHz 로 빨라 0 부터 그리면 뭉개진다 → 첫 봉우리 둘레를 확대해 그린다
+          var T0 = 0;
+          if (st.mode === 3 && pk.length >= 2) { var D = 12 * (pk[1] - pk[0]); T0 = Math.max(0, pk[0] - D / 3); Twin = Math.min(10, pk[0] + D); }
+          R.Twin = Twin; R.T0 = T0;
+          R.win = runCW(st.mode, st.r, kap, nu, Twin, 1400, T0);
           if (pk.length >= 3) R.fMeas = 1 / ((pk[pk.length - 1] - pk[pk.length - 2]) * t2);
           R.fTh = st.r > 1 && st.mode === 4 ? Math.sqrt((st.r - 1) / (t2 * cav.tp)) / (2 * Math.PI) : NaN;
         }
@@ -210,7 +216,7 @@
         ctx.font = '11px ' + T.fontMono; ctx.lineWidth = 1;
         rTp.set((R.cav.tp * 1e9).toFixed(2) + ' ns  (κ = τ₂/τ_p = ' + Math.round(R.kap).toLocaleString('en-US') + ')');
         if (R.mode === 0) { drawQ(T, top, bot); return; }
-        var win = R.win, NB = win.bins.xmin.length, Tw = R.Twin, t2 = R.t2;
+        var win = R.win, NB = win.bins.xmin.length, Tw = R.Twin - (R.T0 || 0), t2 = R.t2;
         var xlo = R.mode === 3 ? -3 : 0, xhi = 1.6, i;
         for (i = 0; i < NB; i++) if (win.bins.xmax[i] > xhi) xhi = win.bins.xmax[i];
         xhi = Math.min(xhi * 1.08, R.mode === 3 ? 12 : 8);
@@ -224,9 +230,9 @@
         // 틀
         ctx.strokeStyle = T.figInk; ctx.strokeRect(top.x, top.y, top.w, top.h);
         // 시간 눈금(μs)
-        var Tus = Tw * t2 * 1e6, step = niceStep(Tus / 5);
+        var Tus = Tw * t2 * 1e6, T0us = (R.T0 || 0) * t2 * 1e6, step = niceStep(Tus / 5);
         ctx.textAlign = 'center'; ctx.fillStyle = T.figMuted;
-        for (var tv = 0; tv <= Tus + 1e-9; tv += step) { var xx = top.x + tv / Tus * top.w; ctx.fillText(fmtNum(tv), xx, top.y + top.h + 14); ctx.strokeStyle = T.rule; ctx.beginPath(); ctx.moveTo(xx, top.y); ctx.lineTo(xx, top.y + top.h); ctx.stroke(); }
+        for (var tv = Math.ceil(T0us / step - 1e-9) * step; tv <= T0us + Tus + 1e-9; tv += step) { var xx = top.x + (tv - T0us) / Tus * top.w; ctx.fillText(fmtNum(tv), xx, top.y + top.h + 14); ctx.strokeStyle = T.rule; ctx.beginPath(); ctx.moveTo(xx, top.y); ctx.lineTo(xx, top.y + top.h); ctx.stroke(); }
         ctx.fillStyle = T.figInk; ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'right';
         ctx.fillText('펌프를 켠 뒤의 시간 (μs)', top.x + top.w, top.y + top.h + 30);
         // 왼쪽 축: ΔN/ΔN_th
