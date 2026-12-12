@@ -1,0 +1,441 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" role="img" aria-labelledby="t-solid-1-diffraction-methods d-solid-1-diffraction-methods">
+  <title id="t-solid-1-diffraction-methods">그림 고체물리학 1-12 세 가지 회절 실험 배치와 에발트 작도</title>
+  <desc id="d-solid-1-diffraction-methods">위: 실험 배치의 개략도(모식도). (가) 라우에법: 백색(연속) X선이 고정된 단결정을 지나 평판 검출기에 대칭적인 점무늬를 남긴다. (나) 회전 결정법: 단색 X선, 결정을 수직축 둘레로 돌리고 원통형 검출기에 층선(가로줄) 위의 점들이 찍힌다. (다) 분말법: 단색 X선이 분말 시료에 들어가 꼭지각 4θ 인 원뿔들(2θ = 30°, 45°, 65°)로 나가고, 원뿔을 가로지르는 검출기 띠에 데바이–셰러 고리가 생긴다. 아래: 대응하는 에발트 작도. (가) 반지름이 다른 두 원 사이에 든 역격자점(주황)이 모두 회절한다. (나) 원 하나와 회전하는 역격자. (다) 각 역격자점이 원점 둘레의 동심원(구껍질)으로 번져 에발트 원과 만나는 점에서 회절한다.</desc>
+  <style>
+    .solid-1-diffraction-methods-sink{fill:none;stroke:var(--fig-ink)}
+    .solid-1-diffraction-methods-fink{fill:var(--fig-ink);stroke:none}
+    .solid-1-diffraction-methods-tink{fill:var(--fig-ink)}
+    .solid-1-diffraction-methods-smuted{fill:none;stroke:var(--fig-muted)}
+    .solid-1-diffraction-methods-fmuted{fill:var(--fig-muted);stroke:none}
+    .solid-1-diffraction-methods-tmuted{fill:var(--fig-muted)}
+    .solid-1-diffraction-methods-sline{fill:none;stroke:var(--fig-line)}
+    .solid-1-diffraction-methods-fline{fill:var(--fig-line);stroke:none}
+    .solid-1-diffraction-methods-tline{fill:var(--fig-line)}
+    .solid-1-diffraction-methods-sblue{fill:none;stroke:var(--fig-blue)}
+    .solid-1-diffraction-methods-fblue{fill:var(--fig-blue);stroke:none}
+    .solid-1-diffraction-methods-tblue{fill:var(--fig-blue)}
+    .solid-1-diffraction-methods-sred{fill:none;stroke:var(--fig-red)}
+    .solid-1-diffraction-methods-fred{fill:var(--fig-red);stroke:none}
+    .solid-1-diffraction-methods-tred{fill:var(--fig-red)}
+    .solid-1-diffraction-methods-sgreen{fill:none;stroke:var(--fig-green)}
+    .solid-1-diffraction-methods-fgreen{fill:var(--fig-green);stroke:none}
+    .solid-1-diffraction-methods-tgreen{fill:var(--fig-green)}
+    .solid-1-diffraction-methods-samber{fill:none;stroke:var(--fig-amber)}
+    .solid-1-diffraction-methods-famber{fill:var(--fig-amber);stroke:none}
+    .solid-1-diffraction-methods-tamber{fill:var(--fig-amber)}
+    .solid-1-diffraction-methods-sviolet{fill:none;stroke:var(--fig-violet)}
+    .solid-1-diffraction-methods-fviolet{fill:var(--fig-violet);stroke:none}
+    .solid-1-diffraction-methods-tviolet{fill:var(--fig-violet)}
+    .solid-1-diffraction-methods-steal{fill:none;stroke:var(--fig-teal)}
+    .solid-1-diffraction-methods-fteal{fill:var(--fig-teal);stroke:none}
+    .solid-1-diffraction-methods-tteal{fill:var(--fig-teal)}
+    .solid-1-diffraction-methods-saccent{fill:none;stroke:var(--fig-accent)}
+    .solid-1-diffraction-methods-faccent{fill:var(--fig-accent);stroke:none}
+    .solid-1-diffraction-methods-taccent{fill:var(--fig-accent)}
+    .solid-1-diffraction-methods-spaper{fill:none;stroke:var(--fig-paper)}
+    .solid-1-diffraction-methods-fpaper{fill:var(--fig-paper);stroke:none}
+    .solid-1-diffraction-methods-tpaper{fill:var(--fig-paper)}
+    .solid-1-diffraction-methods-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .solid-1-diffraction-methods-fsred{fill:var(--fig-soft-red);stroke:none}
+    .solid-1-diffraction-methods-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .solid-1-diffraction-methods-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .solid-1-diffraction-methods-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .solid-1-diffraction-methods-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .solid-1-diffraction-methods-fpaper{fill:var(--fig-paper)}
+    .solid-1-diffraction-methods-fpanel{fill:var(--fig-panel)}
+    .solid-1-diffraction-methods-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .solid-1-diffraction-methods-it{font-style:italic}
+    .solid-1-diffraction-methods-b{font-weight:600}
+  </style>
+  <rect x="4.0" y="40.0" width="232.0" height="250.0" rx="6" class="solid-1-diffraction-methods-fpanel" style="stroke:var(--fig-line);stroke-width:1"/>
+  <text x="120.0" y="28.0" class="solid-1-diffraction-methods-tink solid-1-diffraction-methods-b" style="font-size:15px" text-anchor="middle">(가) 라우에법</text>
+  <rect x="4.0" y="312.0" width="232.0" height="236.0" rx="6" class="solid-1-diffraction-methods-fpanel" style="stroke:var(--fig-line);stroke-width:1"/>
+  <rect x="244.0" y="40.0" width="232.0" height="250.0" rx="6" class="solid-1-diffraction-methods-fpanel" style="stroke:var(--fig-line);stroke-width:1"/>
+  <text x="360.0" y="28.0" class="solid-1-diffraction-methods-tink solid-1-diffraction-methods-b" style="font-size:15px" text-anchor="middle">(나) 회전 결정법</text>
+  <rect x="244.0" y="312.0" width="232.0" height="236.0" rx="6" class="solid-1-diffraction-methods-fpanel" style="stroke:var(--fig-line);stroke-width:1"/>
+  <rect x="484.0" y="40.0" width="232.0" height="250.0" rx="6" class="solid-1-diffraction-methods-fpanel" style="stroke:var(--fig-line);stroke-width:1"/>
+  <text x="600.0" y="28.0" class="solid-1-diffraction-methods-tink solid-1-diffraction-methods-b" style="font-size:15px" text-anchor="middle">(다) 분말법</text>
+  <rect x="484.0" y="312.0" width="232.0" height="236.0" rx="6" class="solid-1-diffraction-methods-fpanel" style="stroke:var(--fig-line);stroke-width:1"/>
+  <text x="360.0" y="304.0" class="solid-1-diffraction-methods-tmuted" style="font-size:13px" text-anchor="middle">에발트 작도 (입사 방향 →, 파랑: 에발트 원)</text>
+  <line x1="14.0" y1="161.0" x2="72.0" y2="161.0" class="solid-1-diffraction-methods-sred" style="stroke-width:1.6"/>
+  <line x1="14.0" y1="165.0" x2="72.0" y2="165.0" class="solid-1-diffraction-methods-sgreen" style="stroke-width:1.6"/>
+  <line x1="14.0" y1="169.0" x2="72.0" y2="169.0" class="solid-1-diffraction-methods-sblue" style="stroke-width:1.6"/>
+  <line x1="70.0" y1="165.0" x2="74.0" y2="165.0" class="solid-1-diffraction-methods-sink" style="stroke-width:1.6"/>
+  <polygon points="82.0,165.0 73.0,170.0 73.0,160.0" class="solid-1-diffraction-methods-fink"/>
+  <text x="16.0" y="151.0" class="solid-1-diffraction-methods-tink" style="font-size:13px" text-anchor="start">백색 X선</text>
+  <rect x="84.0" y="154.0" width="22.0" height="22.0" rx="0" class="solid-1-diffraction-methods-fsteal" style="stroke:var(--fig-teal);stroke-width:1.4"/>
+  <text x="95.0" y="197.0" class="solid-1-diffraction-methods-tink" style="font-size:13px" text-anchor="middle">단결정</text>
+  <text x="95.0" y="213.0" class="solid-1-diffraction-methods-tmuted" style="font-size:13px" text-anchor="middle">(고정)</text>
+  <polygon points="185.0,70.0 219.0,92.0 219.0,266.0 185.0,244.0" class="solid-1-diffraction-methods-fpaper" style="stroke-width:1.4;stroke-linejoin:round;stroke:var(--fig-ink)"/>
+  <text x="202.0" y="62.0" class="solid-1-diffraction-methods-tink" style="font-size:13px" text-anchor="middle">평판 검출기</text>
+  <circle cx="202.0" cy="168.0" r="4.0" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="210.3" cy="155.1" r="3.0" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="193.7" cy="144.1" r="3.0" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="193.7" cy="180.9" r="3.0" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="210.3" cy="191.9" r="3.0" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="223.6" cy="182.4" r="3.0" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="202.0" cy="120.0" r="3.0" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="180.4" cy="153.6" r="3.0" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="202.0" cy="216.0" r="3.0" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="223.7" cy="163.0" r="3.0" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="193.2" cy="113.9" r="3.0" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="180.3" cy="173.0" r="3.0" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="210.8" cy="222.1" r="3.0" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="224.3" cy="133.4" r="3.0" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="179.7" cy="103.7" r="3.0" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="179.7" cy="202.6" r="3.0" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="224.3" cy="232.3" r="3.0" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <line x1="106.0" y1="165.0" x2="223.6" y2="168.0" class="solid-1-diffraction-methods-smuted" style="stroke-width:0.8"/>
+  <line x1="106.0" y1="165.0" x2="202.0" y2="120.0" class="solid-1-diffraction-methods-smuted" style="stroke-width:0.8"/>
+  <line x1="106.0" y1="165.0" x2="193.7" y2="186.4" class="solid-1-diffraction-methods-smuted" style="stroke-width:0.8"/>
+  <line x1="106.0" y1="165.0" x2="202.0" y2="168.0" class="solid-1-diffraction-methods-sink" style="stroke-width:1.0;stroke-dasharray:3 3"/>
+  <line x1="250.0" y1="165.0" x2="338.0" y2="165.0" class="solid-1-diffraction-methods-sviolet" style="stroke-width:3.0"/>
+  <polygon points="348.0,165.0 337.0,170.0 337.0,160.0" class="solid-1-diffraction-methods-fviolet"/>
+  <text x="250.0" y="187.0" class="solid-1-diffraction-methods-tink" style="font-size:13px" text-anchor="start">단색</text>
+  <text x="250.0" y="203.0" class="solid-1-diffraction-methods-tink" style="font-size:13px" text-anchor="start">X선</text>
+  <line x1="360.0" y1="60.0" x2="360.0" y2="275.0" class="solid-1-diffraction-methods-smuted" style="stroke-width:1.0;stroke-dasharray:4 3"/>
+  <rect x="351.0" y="156.0" width="18.0" height="18.0" rx="0" class="solid-1-diffraction-methods-fsteal" style="stroke:var(--fig-teal);stroke-width:1.4"/>
+  <polyline points="345.0,87.5 346.0,89.8 347.4,91.9 349.8,94.3 351.8,95.7 354.1,96.9 356.5,97.6 359.8,98.0 362.4,97.8 365.6,97.0 367.9,95.9 370.0,94.5 371.8,92.8 373.4,90.8 374.6,88.5 375.4,86.2 376.0,82.8 375.9,80.3 375.4,77.8 374.6,75.5 372.9,72.5 371.3,70.6 368.6,68.5 366.4,67.3 364.0,66.5 361.5,66.1 358.2,66.1 355.7,66.6 352.6,67.8 349.8,69.7 347.9,71.5 346.4,73.5 345.3,75.7" class="solid-1-diffraction-methods-sred" style="stroke-width:1.6;stroke-linejoin:round"/>
+  <line x1="345.6" y1="75.0" x2="347.3" y2="71.0" class="solid-1-diffraction-methods-sred" style="stroke-width:1.6"/>
+  <polygon points="345.0,76.5 344.7,68.8 350.7,71.4" class="solid-1-diffraction-methods-fred"/>
+  <text x="382.0" y="76.0" class="solid-1-diffraction-methods-tred" style="font-size:13px" text-anchor="start">회전</text>
+  <polyline points="280.0,79.0 280.4,81.3 281.7,83.7 283.9,85.9 285.3,87.0 288.7,89.2 292.9,91.2 297.8,93.1 303.4,94.8 309.7,96.4 316.4,97.8 331.3,99.9 347.5,101.1 360.0,101.4 372.5,101.1 388.7,99.9 403.6,97.8 410.3,96.4 416.6,94.8 422.2,93.1 427.1,91.2 431.3,89.2 434.7,87.0 436.1,85.9 438.3,83.7 439.6,81.3 440.0,79.0" class="solid-1-diffraction-methods-sink" style="stroke-width:1.2;stroke-linejoin:round"/>
+  <polyline points="280.0,251.0 280.4,253.3 281.7,255.7 282.7,256.8 285.3,259.0 288.7,261.2 292.9,263.2 297.8,265.1 303.4,266.8 309.7,268.4 316.4,269.8 331.3,271.9 343.4,272.9 360.0,273.4 376.6,272.9 388.7,271.9 403.6,269.8 410.3,268.4 416.6,266.8 422.2,265.1 427.1,263.2 431.3,261.2 434.7,259.0 437.3,256.8 438.3,255.7 439.6,253.3 440.0,251.0" class="solid-1-diffraction-methods-sink" style="stroke-width:1.2;stroke-linejoin:round"/>
+  <line x1="280.0" y1="79.0" x2="280.0" y2="251.0" class="solid-1-diffraction-methods-sink" style="stroke-width:1.2"/>
+  <line x1="440.0" y1="79.0" x2="440.0" y2="251.0" class="solid-1-diffraction-methods-sink" style="stroke-width:1.2"/>
+  <polyline points="281.2,224.9 282.4,226.4 285.8,229.4 290.7,232.2 297.0,234.8 304.4,237.1 308.6,238.2 322.4,240.8 332.6,242.0 348.9,243.2 360.0,243.4 371.1,243.2 387.4,242.0 397.6,240.8 411.4,238.2 415.6,237.1 423.0,234.8 429.3,232.2 434.2,229.4 437.6,226.4 438.8,224.9" class="solid-1-diffraction-methods-smuted" style="stroke-width:0.8;stroke-linejoin:round;stroke-dasharray:2 3"/>
+  <circle cx="286.9" cy="230.1" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="309.0" cy="238.3" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="341.7" cy="242.8" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="378.3" cy="242.8" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="411.0" cy="238.3" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="433.1" cy="230.1" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <polyline points="281.2,196.9 282.4,198.4 285.8,201.4 290.7,204.2 297.0,206.8 304.4,209.1 308.6,210.2 322.4,212.8 332.6,214.0 348.9,215.2 360.0,215.4 371.1,215.2 387.4,214.0 397.6,212.8 411.4,210.2 415.6,209.1 423.0,206.8 429.3,204.2 434.2,201.4 437.6,198.4 438.8,196.9" class="solid-1-diffraction-methods-smuted" style="stroke-width:0.8;stroke-linejoin:round;stroke-dasharray:2 3"/>
+  <circle cx="286.9" cy="202.1" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="309.0" cy="210.3" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="341.7" cy="214.8" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="378.3" cy="214.8" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="411.0" cy="210.3" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="433.1" cy="202.1" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <polyline points="281.2,168.9 282.4,170.4 285.8,173.4 290.7,176.2 297.0,178.8 304.4,181.1 308.6,182.2 322.4,184.8 332.6,186.0 348.9,187.2 360.0,187.4 371.1,187.2 387.4,186.0 397.6,184.8 411.4,182.2 415.6,181.1 423.0,178.8 429.3,176.2 434.2,173.4 437.6,170.4 438.8,168.9" class="solid-1-diffraction-methods-smuted" style="stroke-width:0.8;stroke-linejoin:round;stroke-dasharray:2 3"/>
+  <circle cx="286.9" cy="174.1" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="304.4" cy="181.1" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="330.0" cy="185.8" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="360.0" cy="187.4" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="390.0" cy="185.8" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="415.6" cy="181.1" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="433.1" cy="174.1" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <polyline points="281.2,140.9 282.4,142.4 285.8,145.4 290.7,148.2 297.0,150.8 304.4,153.1 308.6,154.2 322.4,156.8 332.6,158.0 348.9,159.2 360.0,159.4 371.1,159.2 387.4,158.0 397.6,156.8 411.4,154.2 415.6,153.1 423.0,150.8 429.3,148.2 434.2,145.4 437.6,142.4 438.8,140.9" class="solid-1-diffraction-methods-smuted" style="stroke-width:0.8;stroke-linejoin:round;stroke-dasharray:2 3"/>
+  <circle cx="286.9" cy="146.1" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="309.0" cy="154.3" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="341.7" cy="158.8" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="378.3" cy="158.8" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="411.0" cy="154.3" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="433.1" cy="146.1" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <polyline points="281.2,112.9 282.4,114.4 285.8,117.4 290.7,120.2 297.0,122.8 304.4,125.1 308.6,126.2 322.4,128.8 332.6,130.0 348.9,131.2 360.0,131.4 371.1,131.2 387.4,130.0 397.6,128.8 411.4,126.2 415.6,125.1 423.0,122.8 429.3,120.2 434.2,117.4 437.6,114.4 438.8,112.9" class="solid-1-diffraction-methods-smuted" style="stroke-width:0.8;stroke-linejoin:round;stroke-dasharray:2 3"/>
+  <circle cx="286.9" cy="118.1" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="309.0" cy="126.3" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="341.7" cy="130.8" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="378.3" cy="130.8" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="411.0" cy="126.3" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="433.1" cy="118.1" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <text x="360.0" y="284.0" class="solid-1-diffraction-methods-tink" style="font-size:13px" text-anchor="middle">원통형 검출기의 층선</text>
+  <line x1="488.0" y1="165.0" x2="524.0" y2="165.0" class="solid-1-diffraction-methods-sviolet" style="stroke-width:3.0"/>
+  <polygon points="534.0,165.0 523.0,170.0 523.0,160.0" class="solid-1-diffraction-methods-fviolet"/>
+  <text x="490.0" y="151.0" class="solid-1-diffraction-methods-tink" style="font-size:13px" text-anchor="start">단색 X선</text>
+  <circle cx="547.0" cy="165.0" r="1.6" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="538.3" cy="169.1" r="1.6" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="542.4" cy="159.0" r="1.6" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="545.0" cy="169.8" r="1.6" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="537.1" cy="164.0" r="1.6" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="546.2" cy="161.8" r="1.6" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="540.7" cy="170.8" r="1.6" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="539.7" cy="159.7" r="1.6" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="546.7" cy="167.1" r="1.6" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="537.4" cy="167.3" r="1.6" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="544.1" cy="159.6" r="1.6" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="543.5" cy="170.7" r="1.6" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="537.7" cy="162.0" r="1.6" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="546.9" cy="163.7" r="1.6" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="542.0" cy="165.0" r="8.0" class="solid-1-diffraction-methods-fpaper" style="stroke:var(--fig-ink);stroke-width:1.0"/>
+  <text x="532.0" y="191.0" class="solid-1-diffraction-methods-tink solid-1-diffraction-methods-halo" style="font-size:13px" text-anchor="end">분말</text>
+  <line x1="542.0" y1="165.0" x2="626.9" y2="116.0" class="solid-1-diffraction-methods-sred" style="stroke-width:1.6"/>
+  <line x1="542.0" y1="165.0" x2="626.9" y2="214.0" class="solid-1-diffraction-methods-sred" style="stroke-width:1.6"/>
+  <ellipse cx="626.9" cy="165.0" rx="8.8" ry="49.0" class="solid-1-diffraction-methods-sred" style="stroke-width:1.2;stroke-dasharray:3 3"/>
+  <line x1="542.0" y1="165.0" x2="611.3" y2="95.7" class="solid-1-diffraction-methods-sgreen" style="stroke-width:1.6"/>
+  <line x1="542.0" y1="165.0" x2="611.3" y2="234.3" class="solid-1-diffraction-methods-sgreen" style="stroke-width:1.6"/>
+  <ellipse cx="611.3" cy="165.0" rx="12.5" ry="69.3" class="solid-1-diffraction-methods-sgreen" style="stroke-width:1.2;stroke-dasharray:3 3"/>
+  <line x1="542.0" y1="165.0" x2="583.4" y2="76.2" class="solid-1-diffraction-methods-sblue" style="stroke-width:1.6"/>
+  <line x1="542.0" y1="165.0" x2="583.4" y2="253.8" class="solid-1-diffraction-methods-sblue" style="stroke-width:1.6"/>
+  <ellipse cx="583.4" cy="165.0" rx="16.0" ry="88.8" class="solid-1-diffraction-methods-sblue" style="stroke-width:1.2;stroke-dasharray:3 3"/>
+  <line x1="542.0" y1="165.0" x2="670.0" y2="165.0" class="solid-1-diffraction-methods-sink" style="stroke-width:1.0;stroke-dasharray:3 3"/>
+  <polyline points="570.5,271.3 576.0,269.6 581.4,267.7 586.7,265.5 591.9,263.0 597.0,260.3 601.9,257.3 606.7,254.0 611.2,250.5 615.6,246.7 619.8,242.8 623.7,238.6 627.5,234.2 631.0,229.7 634.3,224.9 637.3,220.0 640.0,214.9 642.5,209.7 644.7,204.4 646.6,199.0 648.3,193.5 649.6,187.9 650.6,182.2 651.4,176.5 651.8,170.8 652.0,165.0 651.8,159.2 651.4,153.5 650.6,147.8 649.6,142.1 648.3,136.5 646.6,131.0 644.7,125.6 642.5,120.3 640.0,115.1 637.3,110.0 634.3,105.1 631.0,100.3 627.5,95.8 623.7,91.4 619.8,87.2 615.6,83.3 611.2,79.5 606.7,76.0 601.9,72.7 597.0,69.7 591.9,67.0 586.7,64.5 581.4,62.3 576.0,60.4 570.5,58.7" class="solid-1-diffraction-methods-sink" style="stroke-width:1.0;stroke-linejoin:round"/>
+  <line x1="648.0" y1="165.0" x2="656.0" y2="165.0" class="solid-1-diffraction-methods-sink" style="stroke-width:1.0"/>
+  <line x1="633.8" y1="112.0" x2="640.7" y2="108.0" class="solid-1-diffraction-methods-sink" style="stroke-width:1.0"/>
+  <line x1="595.0" y1="73.2" x2="599.0" y2="66.3" class="solid-1-diffraction-methods-sink" style="stroke-width:1.0"/>
+  <text x="602.3" y="281.0" class="solid-1-diffraction-methods-tink solid-1-diffraction-methods-halo" style="font-size:13px" text-anchor="start">2θ 축</text>
+  <polyline points="580.0,165.0 579.9,163.0 579.8,161.0 579.5,159.1 579.2,157.1 578.7,155.2 578.1,153.3 577.5,151.4 576.7,149.5 575.9,147.7 574.9,146.0" class="solid-1-diffraction-methods-sred" style="stroke-width:1.3;stroke-linejoin:round"/>
+  <text x="588.0" y="157.0" class="solid-1-diffraction-methods-tred solid-1-diffraction-methods-it solid-1-diffraction-methods-halo" style="font-size:13px" text-anchor="start">2θ</text>
+  <polyline points="564.5,178.0 565.2,176.8 565.8,175.6 566.3,174.3 566.7,173.0 567.1,171.7 567.4,170.4 567.7,169.1 567.9,167.7 568.0,166.4 568.0,165.0 568.0,163.6 567.9,162.3 567.7,160.9 567.4,159.6 567.1,158.3 566.7,157.0 566.3,155.7 565.8,154.4 565.2,153.2 564.5,152.0" class="solid-1-diffraction-methods-sink" style="stroke-width:1.0;stroke-linejoin:round"/>
+  <text x="572.0" y="233.0" class="solid-1-diffraction-methods-tink solid-1-diffraction-methods-halo" style="font-size:13px" text-anchor="start">꼭지각 4θ</text>
+  <text x="600.0" y="284.0" class="solid-1-diffraction-methods-tink" style="font-size:13px" text-anchor="middle">2θ = 30°, 45°, 65° 의 원뿔</text>
+  <polygon points="178.0,412.0 177.9,408.6 177.2,403.4 176.1,398.4 174.4,393.5 173.0,390.3 170.5,385.8 167.5,381.6 164.1,377.7 160.4,374.2 157.6,372.0 153.3,369.2 148.7,366.9 143.9,365.0 138.9,363.7 133.8,362.9 128.6,362.6 123.4,362.9 118.3,363.7 113.3,365.0 110.1,366.2 105.4,368.4 101.0,371.0 98.2,373.1 94.3,376.5 90.8,380.2 87.6,384.4 85.0,388.8 82.8,393.5 81.1,398.4 80.3,401.7 79.5,406.8 79.2,412.0 79.5,417.2 80.0,420.6 81.1,425.6 82.8,430.5 85.0,435.2 87.6,439.6 90.8,443.8 94.3,447.5 98.2,450.9 102.4,453.9 106.9,456.4 110.1,457.8 113.3,459.0 118.3,460.3 123.4,461.1 128.6,461.4 133.8,461.1 138.9,460.3 142.2,459.5 147.1,457.8 151.8,455.6 156.2,453.0 160.4,449.8 164.1,446.3 167.5,442.4 170.5,438.2 172.2,435.2 174.4,430.5 176.1,425.6 177.2,420.6 177.9,415.4 178.0,412.0" class="solid-1-diffraction-methods-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <polygon points="178.0,412.0 177.5,403.3 176.2,394.6 174.8,389.0 171.9,380.7 168.2,372.8 163.7,365.3 158.4,358.3 152.5,351.9 148.1,348.0 141.1,342.7 133.6,338.2 125.7,334.5 117.4,331.6 111.8,330.2 103.1,328.9 94.4,328.4 85.7,328.9 77.0,330.2 68.6,332.5 63.1,334.5 55.2,338.2 47.7,342.7 40.7,348.0 36.3,351.9 30.4,358.3 25.1,365.3 22.0,370.2 18.0,378.0 14.9,386.2 12.6,394.6 11.3,403.3 10.8,412.0 11.3,420.7 12.6,429.4 14.9,437.8 16.9,443.3 20.6,451.2 25.1,458.7 28.5,463.5 34.3,470.1 40.7,476.0 47.7,481.3 55.2,485.8 60.4,488.4 68.6,491.5 77.0,493.8 85.7,495.1 94.4,495.6 103.1,495.1 111.8,493.8 120.2,491.5 125.7,489.5 133.6,485.8 141.1,481.3 148.1,476.0 152.5,472.1 158.4,465.7 162.0,461.1 166.8,453.8 170.8,446.0 173.9,437.8 176.2,429.4 177.5,420.7 178.0,412.0" class="solid-1-diffraction-methods-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <circle cx="7.0" cy="488.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="7.0" cy="469.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="7.0" cy="450.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="7.0" cy="431.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="7.0" cy="412.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="7.0" cy="393.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="7.0" cy="374.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="7.0" cy="355.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="7.0" cy="336.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="26.0" cy="488.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="26.0" cy="469.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="26.0" cy="450.0" r="3.4" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="26.0" cy="431.0" r="3.4" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="26.0" cy="412.0" r="3.4" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="26.0" cy="393.0" r="3.4" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="26.0" cy="374.0" r="3.4" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="26.0" cy="355.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="26.0" cy="336.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="45.0" cy="488.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="45.0" cy="469.0" r="3.4" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="45.0" cy="450.0" r="3.4" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="45.0" cy="431.0" r="3.4" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="45.0" cy="412.0" r="3.4" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="45.0" cy="393.0" r="3.4" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="45.0" cy="374.0" r="3.4" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="45.0" cy="355.0" r="3.4" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="45.0" cy="336.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="64.0" cy="488.0" r="3.4" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="64.0" cy="469.0" r="3.4" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="64.0" cy="450.0" r="3.4" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="64.0" cy="431.0" r="3.4" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="64.0" cy="412.0" r="3.4" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="64.0" cy="393.0" r="3.4" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="64.0" cy="374.0" r="3.4" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="64.0" cy="355.0" r="3.4" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="64.0" cy="336.0" r="3.4" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="83.0" cy="488.0" r="3.4" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="83.0" cy="469.0" r="3.4" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="83.0" cy="450.0" r="3.4" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="83.0" cy="431.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="83.0" cy="412.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="83.0" cy="393.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="83.0" cy="374.0" r="3.4" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="83.0" cy="355.0" r="3.4" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="83.0" cy="336.0" r="3.4" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="102.0" cy="488.0" r="3.4" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="102.0" cy="469.0" r="3.4" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="102.0" cy="450.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="102.0" cy="431.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="102.0" cy="412.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="102.0" cy="393.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="102.0" cy="374.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="102.0" cy="355.0" r="3.4" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="102.0" cy="336.0" r="3.4" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="121.0" cy="488.0" r="3.4" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="121.0" cy="469.0" r="3.4" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="121.0" cy="450.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="121.0" cy="431.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="121.0" cy="412.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="121.0" cy="393.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="121.0" cy="374.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="121.0" cy="355.0" r="3.4" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="121.0" cy="336.0" r="3.4" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="140.0" cy="488.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="140.0" cy="469.0" r="3.4" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="140.0" cy="450.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="140.0" cy="431.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="140.0" cy="412.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="140.0" cy="393.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="140.0" cy="374.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="140.0" cy="355.0" r="3.4" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="140.0" cy="336.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="159.0" cy="488.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="159.0" cy="469.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="159.0" cy="450.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="159.0" cy="431.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="159.0" cy="412.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="159.0" cy="393.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="159.0" cy="374.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="159.0" cy="355.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="159.0" cy="336.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="178.0" cy="488.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="178.0" cy="469.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="178.0" cy="450.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="178.0" cy="431.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="178.0" cy="412.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="178.0" cy="393.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="178.0" cy="374.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="178.0" cy="355.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="178.0" cy="336.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="197.0" cy="488.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="197.0" cy="469.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="197.0" cy="450.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="197.0" cy="431.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="197.0" cy="412.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="197.0" cy="393.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="197.0" cy="374.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="197.0" cy="355.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="197.0" cy="336.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="216.0" cy="488.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="216.0" cy="469.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="216.0" cy="450.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="216.0" cy="431.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="216.0" cy="412.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="216.0" cy="393.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="216.0" cy="374.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="216.0" cy="355.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="216.0" cy="336.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="235.0" cy="488.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="235.0" cy="469.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="235.0" cy="450.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="235.0" cy="431.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="235.0" cy="412.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="235.0" cy="393.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="235.0" cy="374.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="235.0" cy="355.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="235.0" cy="336.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <text x="120.0" y="520.0" class="solid-1-diffraction-methods-tink" style="font-size:13px" text-anchor="middle">두 원 사이의 점이 모두 회절</text>
+  <circle cx="178.0" cy="412.0" r="3.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <text x="184.0" y="428.0" class="solid-1-diffraction-methods-tink solid-1-diffraction-methods-b solid-1-diffraction-methods-halo" style="font-size:13px" text-anchor="start">O</text>
+  <polygon points="418.0,412.0 417.6,404.9 416.5,397.8 415.4,393.1 413.0,386.4 410.0,379.9 406.3,373.8 402.0,368.0 397.1,362.8 393.6,359.6 387.8,355.3 381.7,351.6 375.2,348.6 368.5,346.2 361.5,344.6 354.4,343.8 349.6,343.6 344.8,343.8 337.7,344.6 330.7,346.2 324.0,348.6 319.6,350.5 313.4,354.0 307.5,358.1 302.1,362.8 297.2,368.0 292.9,373.8 289.2,379.9 286.2,386.4 284.5,390.9 282.7,397.8 281.6,404.9 281.2,412.0 281.4,416.8 282.2,423.9 283.8,430.9 286.2,437.6 289.2,444.1 292.9,450.2 297.2,456.0 302.1,461.2 305.6,464.4 311.4,468.7 317.5,472.4 324.0,475.4 330.7,477.8 337.7,479.4 344.8,480.2 349.6,480.4 354.4,480.2 361.5,479.4 368.5,477.8 375.2,475.4 381.7,472.4 387.8,468.7 393.6,464.4 397.1,461.2 402.0,456.0 406.3,450.2 410.0,444.1 413.0,437.6 414.7,433.1 416.5,426.2 417.6,419.1 418.0,412.0" class="solid-1-diffraction-methods-sblue" style="stroke-width:1.6;stroke-linejoin:round"/>
+  <circle cx="242.8" cy="494.8" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="261.3" cy="490.2" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="256.7" cy="471.8" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="252.1" cy="453.4" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="247.5" cy="434.9" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="242.9" cy="416.5" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="279.7" cy="485.6" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="275.1" cy="467.2" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="270.5" cy="448.8" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="265.9" cy="430.3" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="261.3" cy="411.9" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="256.7" cy="393.5" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="252.1" cy="375.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="247.5" cy="356.6" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="298.1" cy="481.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="293.5" cy="462.6" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="289.0" cy="444.2" r="3.4" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="284.4" cy="425.7" r="3.4" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="279.8" cy="407.3" r="3.4" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="275.2" cy="388.9" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="270.6" cy="370.4" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="266.0" cy="352.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="321.2" cy="494.9" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="316.6" cy="476.5" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="312.0" cy="458.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="307.4" cy="439.6" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="302.8" cy="421.1" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="298.2" cy="402.7" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="293.6" cy="384.3" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="289.0" cy="365.8" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="284.4" cy="347.4" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="339.6" cy="490.3" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="335.0" cy="471.9" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="330.4" cy="453.4" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="325.8" cy="435.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="321.2" cy="416.5" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="316.6" cy="398.1" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="312.0" cy="379.7" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="307.4" cy="361.2" r="3.4" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="302.8" cy="342.8" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="358.0" cy="485.7" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="353.5" cy="467.3" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="348.9" cy="448.8" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="344.3" cy="430.4" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="339.7" cy="412.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="335.1" cy="393.5" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="330.5" cy="375.1" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="325.9" cy="356.6" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="321.3" cy="338.2" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="376.5" cy="481.1" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="371.9" cy="462.7" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="367.3" cy="444.2" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="362.7" cy="425.8" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="358.1" cy="407.4" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="353.5" cy="388.9" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="348.9" cy="370.5" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="344.3" cy="352.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="339.7" cy="333.6" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="399.5" cy="494.9" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="394.9" cy="476.5" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="390.3" cy="458.1" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="385.7" cy="439.6" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="381.1" cy="421.2" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="376.5" cy="402.8" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="371.9" cy="384.3" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="367.3" cy="365.9" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="362.7" cy="347.5" r="3.4" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="358.1" cy="329.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="418.0" cy="490.3" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="413.4" cy="471.9" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="408.8" cy="453.5" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="404.2" cy="435.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="399.6" cy="416.6" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="395.0" cy="398.2" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="390.4" cy="379.7" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="385.8" cy="361.3" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="381.2" cy="342.9" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="436.4" cy="485.7" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="431.8" cy="467.3" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="427.2" cy="448.9" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="422.6" cy="430.4" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="418.0" cy="412.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="413.4" cy="393.6" r="3.4" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="408.8" cy="375.1" r="3.4" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="404.2" cy="356.7" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="399.6" cy="338.3" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="454.8" cy="481.1" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="450.2" cy="462.7" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="445.6" cy="444.3" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="441.0" cy="425.8" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="436.4" cy="407.4" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="431.8" cy="389.0" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="427.2" cy="370.5" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="422.6" cy="352.1" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="418.0" cy="333.7" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="473.3" cy="476.5" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="468.7" cy="458.1" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="464.1" cy="439.7" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="459.5" cy="421.2" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="454.9" cy="402.8" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="450.3" cy="384.4" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="445.7" cy="365.9" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="441.1" cy="347.5" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="436.5" cy="329.1" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="473.3" cy="398.2" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="468.7" cy="379.8" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="464.1" cy="361.3" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="459.5" cy="342.9" r="2.2" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <polyline points="413.0,355.2 410.0,355.6 407.0,356.1 404.0,356.7 401.1,357.6 398.2,358.5 395.4,359.7 392.7,360.9 390.0,362.4 387.4,363.9 384.9,365.6 382.4,367.5 380.1,369.4 377.9,371.5 375.8,373.7 373.8,376.0 372.0,378.4 370.2,380.9" class="solid-1-diffraction-methods-sred" style="stroke-width:1.6;stroke-linejoin:round"/>
+  <line x1="372.0" y1="378.4" x2="371.9" y2="378.5" class="solid-1-diffraction-methods-sred" style="stroke-width:1.6"/>
+  <polygon points="368.6,383.5 369.7,375.8 375.2,379.4" class="solid-1-diffraction-methods-fred"/>
+  <text x="360.0" y="520.0" class="solid-1-diffraction-methods-tink" style="font-size:13px" text-anchor="middle">역격자가 돌며 점이 원을 지난다</text>
+  <circle cx="418.0" cy="412.0" r="3.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <text x="424.0" y="428.0" class="solid-1-diffraction-methods-tink solid-1-diffraction-methods-b solid-1-diffraction-methods-halo" style="font-size:13px" text-anchor="start">O</text>
+  <polygon points="658.0,412.0 657.6,404.9 656.5,397.8 655.4,393.1 653.0,386.4 651.1,382.0 647.6,375.8 643.5,369.9 638.8,364.5 633.6,359.6 627.8,355.3 621.7,351.6 615.2,348.6 608.5,346.2 601.5,344.6 594.4,343.8 589.6,343.6 584.8,343.8 577.7,344.6 570.7,346.2 564.0,348.6 557.5,351.6 551.4,355.3 547.5,358.1 542.1,362.8 537.2,368.0 532.9,373.8 529.2,379.9 526.2,386.4 524.5,390.9 522.7,397.8 521.6,404.9 521.2,412.0 521.4,416.8 522.2,423.9 523.8,430.9 526.2,437.6 529.2,444.1 532.9,450.2 537.2,456.0 540.4,459.5 545.6,464.4 551.4,468.7 557.5,472.4 564.0,475.4 570.7,477.8 577.7,479.4 584.8,480.2 589.6,480.4 594.4,480.2 601.5,479.4 608.5,477.8 615.2,475.4 621.7,472.4 627.8,468.7 633.6,464.4 638.8,459.5 643.5,454.1 647.6,448.2 651.1,442.0 653.0,437.6 655.4,430.9 656.5,426.2 657.6,419.1 658.0,412.0" class="solid-1-diffraction-methods-sblue" style="stroke-width:1.6;stroke-linejoin:round"/>
+  <polygon points="677.0,412.0 676.6,408.0 675.4,404.3 673.9,401.7 671.4,398.6 668.3,396.1 665.7,394.6 662.0,393.4 658.0,393.0 654.0,393.4 650.3,394.6 647.7,396.1 644.6,398.6 642.1,401.7 640.3,405.2 639.2,409.0 639.0,412.0 639.4,416.0 640.6,419.7 642.6,423.2 644.6,425.4 647.7,427.9 650.3,429.4 654.0,430.6 658.0,431.0 662.0,430.6 665.7,429.4 668.3,427.9 671.4,425.4 673.4,423.2 675.4,419.7 676.6,416.0 677.0,412.0" class="solid-1-diffraction-methods-smuted" style="stroke-width:0.9;stroke-linejoin:round;stroke-dasharray:3 3"/>
+  <circle cx="655.4" cy="393.2" r="3.6" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="655.4" cy="430.8" r="3.6" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <polygon points="684.9,412.0 684.5,407.8 683.1,402.4 680.5,397.4 677.0,393.0 673.8,390.3 668.9,387.5 663.6,385.7 658.0,385.1 652.4,385.7 647.1,387.5 642.2,390.3 639.0,393.0 635.5,397.4 632.9,402.4 631.5,407.8 631.1,412.0 631.7,417.6 633.5,422.9 636.3,427.8 639.0,431.0 643.4,434.5 647.1,436.5 652.4,438.3 658.0,438.9 663.6,438.3 668.9,436.5 673.8,433.7 677.0,431.0 680.5,426.6 683.1,421.6 684.5,416.2 684.9,412.0" class="solid-1-diffraction-methods-smuted" style="stroke-width:0.9;stroke-linejoin:round;stroke-dasharray:3 3"/>
+  <circle cx="652.7" cy="385.7" r="3.6" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="652.7" cy="438.3" r="3.6" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <polygon points="696.0,412.0 695.8,408.0 695.2,404.1 694.1,400.3 692.7,396.5 689.9,391.3 687.5,388.1 684.9,385.1 681.9,382.5 678.7,380.1 673.5,377.3 669.7,375.9 665.9,374.8 662.0,374.2 658.0,374.0 654.0,374.2 650.1,374.8 646.3,375.9 642.5,377.3 637.3,380.1 634.1,382.5 631.1,385.1 628.5,388.1 626.1,391.3 623.3,396.5 621.9,400.3 620.8,404.1 620.2,408.0 620.0,412.0 620.2,416.0 620.8,419.9 622.5,425.6 624.1,429.3 626.1,432.7 628.5,435.9 631.1,438.9 635.7,442.7 639.0,444.9 642.5,446.7 646.3,448.1 650.1,449.2 654.0,449.8 658.0,450.0 662.0,449.8 665.9,449.2 671.6,447.5 675.3,445.9 678.7,443.9 681.9,441.5 684.9,438.9 688.7,434.3 690.9,431.0 692.7,427.5 694.1,423.7 695.2,419.9 695.8,416.0 696.0,412.0" class="solid-1-diffraction-methods-smuted" style="stroke-width:0.9;stroke-linejoin:round;stroke-dasharray:3 3"/>
+  <circle cx="647.4" cy="375.5" r="3.6" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="647.4" cy="448.5" r="3.6" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <polygon points="700.5,412.0 700.0,405.4 699.0,401.0 697.7,396.8 695.9,392.7 693.6,388.9 691.0,385.3 688.0,382.0 684.7,379.0 681.1,376.4 675.3,373.2 671.1,371.6 666.8,370.4 662.4,369.7 658.0,369.5 653.6,369.7 649.2,370.4 644.9,371.6 640.7,373.2 636.8,375.2 633.0,377.6 628.0,382.0 625.0,385.3 622.4,388.9 620.1,392.7 618.3,396.8 617.0,401.0 616.0,405.4 615.5,412.0 616.0,418.6 617.0,423.0 618.3,427.2 620.1,431.3 622.4,435.1 625.0,438.7 628.0,442.0 631.3,445.0 634.9,447.6 640.7,450.8 644.9,452.4 649.2,453.6 653.6,454.3 658.0,454.5 664.6,454.0 669.0,453.0 673.2,451.7 677.3,449.9 681.1,447.6 684.7,445.0 688.0,442.0 692.4,437.0 694.8,433.2 696.8,429.3 698.4,425.1 699.6,420.8 700.3,416.4 700.5,412.0" class="solid-1-diffraction-methods-smuted" style="stroke-width:0.9;stroke-linejoin:round;stroke-dasharray:3 3"/>
+  <circle cx="644.8" cy="371.6" r="3.6" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="644.8" cy="452.4" r="3.6" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <polygon points="711.7,412.0 711.4,406.4 710.6,400.8 708.2,392.7 705.9,387.6 703.1,382.7 699.8,378.2 696.0,374.0 691.8,370.2 687.3,366.9 682.4,364.1 677.3,361.8 669.2,359.4 663.6,358.6 658.0,358.3 652.4,358.6 646.8,359.4 641.4,360.9 636.1,362.9 628.7,366.9 624.2,370.2 620.0,374.0 616.2,378.2 612.9,382.7 610.1,387.6 607.8,392.7 605.4,400.8 604.6,406.4 604.3,412.0 604.6,417.6 605.4,423.2 607.8,431.3 610.1,436.4 612.9,441.3 616.2,445.8 620.0,450.0 624.2,453.8 628.7,457.1 633.6,459.9 638.7,462.2 646.8,464.6 652.4,465.4 658.0,465.7 663.6,465.4 669.2,464.6 674.6,463.1 679.9,461.1 687.3,457.1 691.8,453.8 696.0,450.0 699.8,445.8 703.1,441.3 705.9,436.4 708.2,431.3 710.6,423.2 711.4,417.6 711.7,412.0" class="solid-1-diffraction-methods-smuted" style="stroke-width:0.9;stroke-linejoin:round;stroke-dasharray:3 3"/>
+  <circle cx="636.9" cy="362.6" r="3.6" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="636.9" cy="461.4" r="3.6" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <polygon points="715.0,412.0 714.7,406.0 713.8,400.1 712.2,394.4 710.1,388.8 708.8,386.1 705.8,381.0 702.3,376.1 698.3,371.7 693.9,367.7 689.0,364.2 683.9,361.2 678.4,358.8 672.8,356.9 669.9,356.2 664.0,355.3 658.0,355.0 652.0,355.3 646.1,356.2 643.2,356.9 637.6,358.8 632.1,361.2 627.0,364.2 622.1,367.7 617.7,371.7 613.7,376.1 610.2,381.0 607.2,386.1 605.9,388.8 603.8,394.4 602.2,400.1 601.3,406.0 601.0,412.0 601.3,418.0 602.2,423.9 603.8,429.6 605.9,435.2 608.6,440.5 610.2,443.0 613.7,447.9 617.7,452.3 622.1,456.3 627.0,459.8 632.1,462.8 634.8,464.1 640.4,466.2 646.1,467.8 652.0,468.7 658.0,469.0 664.0,468.7 669.9,467.8 672.8,467.1 678.4,465.2 683.9,462.8 689.0,459.8 693.9,456.3 698.3,452.3 702.3,447.9 705.8,443.0 708.8,437.9 710.1,435.2 712.2,429.6 713.8,423.9 714.7,418.0 715.0,412.0" class="solid-1-diffraction-methods-smuted" style="stroke-width:0.9;stroke-linejoin:round;stroke-dasharray:3 3"/>
+  <circle cx="634.2" cy="360.2" r="3.6" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="634.2" cy="463.8" r="3.6" class="solid-1-diffraction-methods-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <text x="600.0" y="520.0" class="solid-1-diffraction-methods-tink" style="font-size:13px" text-anchor="middle">구껍질(동심원)과 원이 만나는 점</text>
+  <circle cx="658.0" cy="412.0" r="3.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <text x="664.0" y="428.0" class="solid-1-diffraction-methods-tink solid-1-diffraction-methods-b solid-1-diffraction-methods-halo" style="font-size:13px" text-anchor="start">O</text>
+</svg>

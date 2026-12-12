@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" role="img" aria-labelledby="t-solid-1-ewald d-solid-1-ewald">
+  <title id="t-solid-1-ewald">그림 고체물리학 1-9 에발트 작도(2차원 단면)</title>
+  <desc id="d-solid-1-ewald">정사각 역격자(점 간격 1) 위에 입사 파수 벡터 k(빨강, 길이 3.3, 수평에서 위로 6.8°)를 끝이 원점 O 에 오게 놓고, 시작점 C 를 중심으로 반지름 3.3 인 에발트 원(파랑)을 그린다. 이 방향에서는 역격자점 P = (−1, 2) 가 원 위에 정확히 놓이므로(|CP| = 3.300), 산란 파수 k′ = CP(초록) 방향으로 회절이 나가고 산란 벡터 Δk = OP = G(검정)이다. G 에 수직인 격자면(회색 점선)과 k 사이 각이 θ, k 와 k′ 사이 각이 2θ 이다. 회색 파선은 O 를 중심으로 한 반지름 6.6 의 한계 원.</desc>
+  <style>
+    .solid-1-ewald-sink{fill:none;stroke:var(--fig-ink)}
+    .solid-1-ewald-fink{fill:var(--fig-ink);stroke:none}
+    .solid-1-ewald-tink{fill:var(--fig-ink)}
+    .solid-1-ewald-smuted{fill:none;stroke:var(--fig-muted)}
+    .solid-1-ewald-fmuted{fill:var(--fig-muted);stroke:none}
+    .solid-1-ewald-tmuted{fill:var(--fig-muted)}
+    .solid-1-ewald-sline{fill:none;stroke:var(--fig-line)}
+    .solid-1-ewald-fline{fill:var(--fig-line);stroke:none}
+    .solid-1-ewald-tline{fill:var(--fig-line)}
+    .solid-1-ewald-sblue{fill:none;stroke:var(--fig-blue)}
+    .solid-1-ewald-fblue{fill:var(--fig-blue);stroke:none}
+    .solid-1-ewald-tblue{fill:var(--fig-blue)}
+    .solid-1-ewald-sred{fill:none;stroke:var(--fig-red)}
+    .solid-1-ewald-fred{fill:var(--fig-red);stroke:none}
+    .solid-1-ewald-tred{fill:var(--fig-red)}
+    .solid-1-ewald-sgreen{fill:none;stroke:var(--fig-green)}
+    .solid-1-ewald-fgreen{fill:var(--fig-green);stroke:none}
+    .solid-1-ewald-tgreen{fill:var(--fig-green)}
+    .solid-1-ewald-samber{fill:none;stroke:var(--fig-amber)}
+    .solid-1-ewald-famber{fill:var(--fig-amber);stroke:none}
+    .solid-1-ewald-tamber{fill:var(--fig-amber)}
+    .solid-1-ewald-sviolet{fill:none;stroke:var(--fig-violet)}
+    .solid-1-ewald-fviolet{fill:var(--fig-violet);stroke:none}
+    .solid-1-ewald-tviolet{fill:var(--fig-violet)}
+    .solid-1-ewald-steal{fill:none;stroke:var(--fig-teal)}
+    .solid-1-ewald-fteal{fill:var(--fig-teal);stroke:none}
+    .solid-1-ewald-tteal{fill:var(--fig-teal)}
+    .solid-1-ewald-saccent{fill:none;stroke:var(--fig-accent)}
+    .solid-1-ewald-faccent{fill:var(--fig-accent);stroke:none}
+    .solid-1-ewald-taccent{fill:var(--fig-accent)}
+    .solid-1-ewald-spaper{fill:none;stroke:var(--fig-paper)}
+    .solid-1-ewald-fpaper{fill:var(--fig-paper);stroke:none}
+    .solid-1-ewald-tpaper{fill:var(--fig-paper)}
+    .solid-1-ewald-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .solid-1-ewald-fsred{fill:var(--fig-soft-red);stroke:none}
+    .solid-1-ewald-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .solid-1-ewald-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .solid-1-ewald-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .solid-1-ewald-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .solid-1-ewald-fpaper{fill:var(--fig-paper)}
+    .solid-1-ewald-fpanel{fill:var(--fig-panel)}
+    .solid-1-ewald-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .solid-1-ewald-it{font-style:italic}
+    .solid-1-ewald-b{font-weight:600}
+  </style>
+  <polyline points="194.8,16.3 183.7,29.6 175.0,41.0 166.8,52.9 159.1,65.0 150.6,80.1 144.1,92.9 138.2,106.1 132.9,119.4 128.2,133.0 124.0,146.8 120.5,160.8 117.5,174.9 115.2,189.1 113.5,203.4 112.3,220.6 112.0,235.0 112.3,249.4 113.3,263.8 114.8,278.1 117.0,292.3 120.5,309.2 124.0,323.2 128.2,337.0 132.9,350.6 138.2,363.9 144.1,377.1 152.0,392.5 159.1,405.0 166.8,417.1 176.7,431.3 185.5,442.7 194.8,453.7" class="solid-1-ewald-smuted" style="stroke-width:1.3;stroke-linejoin:round;stroke-dasharray:7 5"/>
+  <polygon points="443.2,254.5 442.9,245.9 442.3,237.3 441.1,228.7 439.6,220.2 438.3,214.6 436.0,206.3 433.2,198.1 430.0,190.1 427.7,184.8 423.8,177.1 419.6,169.6 415.0,162.3 411.6,157.6 406.4,150.7 400.8,144.1 394.8,137.9 388.6,131.9 382.0,126.3 375.1,121.0 368.0,116.2 360.7,111.6 355.6,108.9 347.9,105.0 340.0,101.6 334.6,99.5 326.4,96.7 318.1,94.4 309.6,92.6 301.1,91.1 292.5,90.2 283.9,89.6 278.2,89.5 272.4,89.6 263.8,90.2 255.2,91.1 246.7,92.6 238.2,94.4 229.9,96.7 221.7,99.5 216.4,101.6 208.4,105.0 203.3,107.5 195.7,111.6 188.3,116.2 181.2,121.0 174.3,126.3 167.8,131.9 161.5,137.9 157.5,142.0 151.8,148.5 146.4,155.2 141.4,162.3 136.7,169.6 132.5,177.1 128.6,184.8 126.3,190.1 123.1,198.1 120.4,206.3 118.1,214.6 116.2,223.1 114.8,231.6 114.1,237.3 113.4,245.9 113.2,254.5 113.4,263.2 114.1,271.8 115.2,280.3 116.8,288.8 118.8,297.2 121.2,305.5 123.1,311.0 126.3,319.0 129.9,326.9 133.8,334.5 138.2,342.0 141.4,346.8 144.7,351.5 149.9,358.4 155.5,364.9 161.5,371.2 167.8,377.2 174.3,382.8 181.2,388.0 188.3,392.9 195.7,397.4 203.3,401.6 211.0,405.3 216.4,407.5 224.4,410.5 232.7,413.1 241.0,415.3 246.7,416.5 255.2,417.9 263.8,418.9 272.4,419.4 278.2,419.5 283.9,419.4 292.5,418.9 301.1,417.9 309.6,416.5 318.1,414.6 323.6,413.1 331.9,410.5 340.0,407.5 347.9,404.1 355.6,400.2 363.1,396.0 370.4,391.3 375.1,388.0 382.0,382.8 388.6,377.2 394.8,371.2 400.8,364.9 404.6,360.6 409.9,353.8 415.0,346.8 419.6,339.5 423.8,332.0 426.5,326.9 430.0,319.0 432.2,313.7 435.1,305.5 437.5,297.2 439.6,288.8 441.1,280.3 442.3,271.8 442.9,263.2 443.2,254.5" class="solid-1-ewald-sblue" style="stroke-width:2.0;stroke-linejoin:round"/>
+  <line x1="90.3" y1="348.5" x2="501.8" y2="142.7" class="solid-1-ewald-smuted" style="stroke-width:1.3;stroke-dasharray:5 4"/>
+  <circle cx="42.0" cy="435.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="42.0" cy="385.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="42.0" cy="335.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="42.0" cy="285.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="42.0" cy="235.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="42.0" cy="185.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="42.0" cy="135.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="42.0" cy="85.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="42.0" cy="35.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="92.0" cy="435.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="92.0" cy="385.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="92.0" cy="335.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="92.0" cy="285.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="92.0" cy="235.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="92.0" cy="185.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="92.0" cy="135.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="92.0" cy="85.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="92.0" cy="35.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="142.0" cy="435.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="142.0" cy="385.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="142.0" cy="335.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="142.0" cy="285.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="142.0" cy="235.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="142.0" cy="185.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="142.0" cy="135.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="142.0" cy="85.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="142.0" cy="35.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="192.0" cy="435.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="192.0" cy="385.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="192.0" cy="335.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="192.0" cy="285.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="192.0" cy="235.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="192.0" cy="185.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="192.0" cy="135.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="192.0" cy="85.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="192.0" cy="35.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="242.0" cy="435.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="242.0" cy="385.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="242.0" cy="335.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="242.0" cy="285.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="242.0" cy="235.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="242.0" cy="185.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="242.0" cy="135.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="242.0" cy="85.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="242.0" cy="35.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="292.0" cy="435.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="292.0" cy="385.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="292.0" cy="335.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="292.0" cy="285.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="292.0" cy="235.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="292.0" cy="185.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="292.0" cy="135.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="292.0" cy="85.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="292.0" cy="35.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="342.0" cy="435.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="342.0" cy="385.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="342.0" cy="335.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="342.0" cy="285.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="342.0" cy="235.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="342.0" cy="185.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="342.0" cy="135.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="342.0" cy="85.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="342.0" cy="35.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="392.0" cy="435.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="392.0" cy="385.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="392.0" cy="335.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="392.0" cy="285.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="392.0" cy="235.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="392.0" cy="185.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="392.0" cy="135.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="392.0" cy="85.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="392.0" cy="35.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="442.0" cy="435.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="442.0" cy="385.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="442.0" cy="335.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="442.0" cy="285.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="442.0" cy="185.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="442.0" cy="135.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="442.0" cy="85.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="442.0" cy="35.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="492.0" cy="435.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="492.0" cy="385.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="492.0" cy="335.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="492.0" cy="285.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="492.0" cy="235.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="492.0" cy="185.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="492.0" cy="135.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="492.0" cy="85.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="492.0" cy="35.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="542.0" cy="435.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="542.0" cy="385.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="542.0" cy="335.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="542.0" cy="285.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="542.0" cy="235.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="542.0" cy="185.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="542.0" cy="135.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="542.0" cy="85.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="542.0" cy="35.0" r="3.2" class="solid-1-ewald-fmuted" style="stroke:none"/>
+  <circle cx="442.0" cy="235.0" r="5.5" class="solid-1-ewald-fink" style="stroke:none"/>
+  <line x1="278.2" y1="254.5" x2="430.1" y2="236.4" class="solid-1-ewald-sred" style="stroke-width:2.6"/>
+  <polygon points="442.0,235.0 429.7,242.0 428.4,231.1" class="solid-1-ewald-fred"/>
+  <line x1="278.2" y1="254.5" x2="383.7" y2="143.7" class="solid-1-ewald-sgreen" style="stroke-width:2.6"/>
+  <polygon points="392.0,135.0 387.0,148.2 379.1,140.6" class="solid-1-ewald-fgreen"/>
+  <line x1="442.0" y1="235.0" x2="397.4" y2="145.7" class="solid-1-ewald-sink" style="stroke-width:3.4"/>
+  <polygon points="392.0,135.0 403.2,143.9 392.4,149.3" class="solid-1-ewald-fink"/>
+  <polygon points="392.0,124.0 389.1,131.0 381.5,131.6 387.3,136.5 385.5,143.9 392.0,139.9 398.5,143.9 396.7,136.5 402.5,131.6 394.9,131.0" class="solid-1-ewald-famber" style="stroke-width:1.0;stroke-linejoin:round;stroke:var(--fig-ink)"/>
+  <circle cx="278.2" cy="254.5" r="4.0" class="solid-1-ewald-fblue" style="stroke:none"/>
+  <polyline points="340.2,247.1 339.8,244.5 339.4,241.8 338.7,239.2 338.0,236.6 337.2,234.0 336.3,231.5 335.2,229.0 334.1,226.6" class="solid-1-ewald-sink" style="stroke-width:1.3;stroke-linejoin:round"/>
+  <polyline points="379.9,242.4 379.2,237.0 378.1,231.7 376.7,226.4 375.1,221.2 373.2,216.1 371.0,211.1 368.6,206.2 365.9,201.5 362.9,196.9 359.7,192.5 356.3,188.2 352.7,184.2 348.8,180.3" class="solid-1-ewald-sink" style="stroke-width:1.3;stroke-linejoin:round"/>
+  <text x="349.0" y="238.3" class="solid-1-ewald-tink solid-1-ewald-it solid-1-ewald-halo" style="font-size:15px" text-anchor="middle">θ</text>
+  <text x="377.1" y="196.2" class="solid-1-ewald-tink solid-1-ewald-it solid-1-ewald-halo" style="font-size:15px" text-anchor="middle">2θ</text>
+  <text x="452.0" y="255.0" class="solid-1-ewald-tink solid-1-ewald-b solid-1-ewald-halo" style="font-size:15px" text-anchor="start">O</text>
+  <text x="274.2" y="276.5" class="solid-1-ewald-tblue solid-1-ewald-b solid-1-ewald-halo" style="font-size:15px" text-anchor="middle">C</text>
+  <text x="378.0" y="123.0" class="solid-1-ewald-tink solid-1-ewald-b solid-1-ewald-halo" style="font-size:15px" text-anchor="end">P</text>
+  <text x="368.3" y="265.8" class="solid-1-ewald-tred solid-1-ewald-halo" style="font-size:16px" text-anchor="middle"><tspan style="font-weight:700">k</tspan></text>
+  <text x="323.1" y="190.8" class="solid-1-ewald-tgreen solid-1-ewald-halo" style="font-size:16px" text-anchor="end"><tspan style="font-weight:700">k′</tspan></text>
+  <text x="433.0" y="195.0" class="solid-1-ewald-tink solid-1-ewald-halo" style="font-size:15px" text-anchor="start"><tspan style="font-weight:700">G</tspan> = Δ<tspan style="font-weight:700">k</tspan></text>
+  <text x="578.0" y="40.0" class="solid-1-ewald-tink solid-1-ewald-b" style="font-size:14px" text-anchor="start">읽는 법</text>
+  <text x="578.0" y="66.0" class="solid-1-ewald-tred" style="font-size:13px" text-anchor="start">빨강: 입사 <tspan style="font-weight:700">k</tspan> (끝이 O)</text>
+  <text x="578.0" y="87.0" class="solid-1-ewald-tblue" style="font-size:13px" text-anchor="start">파랑: 에발트 원</text>
+  <text x="578.0" y="108.0" class="solid-1-ewald-tink" style="font-size:13px" text-anchor="start">   (중심 C, 반지름 <tspan style="font-style:italic">k</tspan>)</text>
+  <text x="578.0" y="129.0" class="solid-1-ewald-tgreen" style="font-size:13px" text-anchor="start">초록: 산란 <tspan style="font-weight:700">k′</tspan> = CP</text>
+  <text x="578.0" y="150.0" class="solid-1-ewald-tink" style="font-size:13px" text-anchor="start">검정: <tspan style="font-weight:700">G</tspan> = OP</text>
+  <text x="578.0" y="171.0" class="solid-1-ewald-tamber" style="font-size:13px" text-anchor="start">★: 원 위의 역격자점</text>
+  <text x="578.0" y="192.0" class="solid-1-ewald-tmuted" style="font-size:13px" text-anchor="start">회색 점선: 격자면</text>
+  <text x="578.0" y="213.0" class="solid-1-ewald-tmuted" style="font-size:13px" text-anchor="start">회색 파선: 한계 원</text>
+  <text x="578.0" y="234.0" class="solid-1-ewald-tink" style="font-size:13px" text-anchor="start">   (반지름 2<tspan style="font-style:italic">k</tspan>)</text>
+  <text x="578.0" y="270.0" class="solid-1-ewald-tmuted" style="font-size:13px" text-anchor="start">점 간격 1</text>
+  <text x="578.0" y="291.0" class="solid-1-ewald-tmuted" style="font-size:13px" text-anchor="start">|k| = 3.3, 수평에서 6.8°</text>
+</svg>

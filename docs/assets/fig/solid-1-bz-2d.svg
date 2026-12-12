@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="t-solid-1-bz-2d d-solid-1-bz-2d">
+  <title id="t-solid-1-bz-2d">그림 고체물리학 1-7 2차원 브릴루앙 영역: 정사각 격자와 육각 격자</title>
+  <desc id="d-solid-1-bz-2d">(가) 모서리 a 인 정사각 격자의 역격자(점 간격 2π/a, 7 × 7 개). 원점 Γ 에서 가장 가까운 점 4개, 둘째(대각선) 4개, 셋째(2b₁ 꼴) 4개로 그은 수직 이등분선(회색)이 영역을 나눈다. 첫째 영역(노랑)은 한 변 2π/a 의 정사각형, 둘째 영역(주황)은 삼각형 4조각, 셋째 영역(연두)은 8조각이며 세 영역의 넓이는 모두 (2π/a)² 로 같다. 대칭점 Γ(0, 0), X(π/a, 0), M(π/a, π/a). (나) 그래핀(a = 2.46 Å)의 역격자는 30° 돌아간 육각 격자(점 간격 4π/√3a)이고, 첫째 영역은 정육각형이다. M 은 변의 중점, K 는 꼭짓점.</desc>
+  <style>
+    .solid-1-bz-2d-sink{fill:none;stroke:var(--fig-ink)}
+    .solid-1-bz-2d-fink{fill:var(--fig-ink);stroke:none}
+    .solid-1-bz-2d-tink{fill:var(--fig-ink)}
+    .solid-1-bz-2d-smuted{fill:none;stroke:var(--fig-muted)}
+    .solid-1-bz-2d-fmuted{fill:var(--fig-muted);stroke:none}
+    .solid-1-bz-2d-tmuted{fill:var(--fig-muted)}
+    .solid-1-bz-2d-sline{fill:none;stroke:var(--fig-line)}
+    .solid-1-bz-2d-fline{fill:var(--fig-line);stroke:none}
+    .solid-1-bz-2d-tline{fill:var(--fig-line)}
+    .solid-1-bz-2d-sblue{fill:none;stroke:var(--fig-blue)}
+    .solid-1-bz-2d-fblue{fill:var(--fig-blue);stroke:none}
+    .solid-1-bz-2d-tblue{fill:var(--fig-blue)}
+    .solid-1-bz-2d-sred{fill:none;stroke:var(--fig-red)}
+    .solid-1-bz-2d-fred{fill:var(--fig-red);stroke:none}
+    .solid-1-bz-2d-tred{fill:var(--fig-red)}
+    .solid-1-bz-2d-sgreen{fill:none;stroke:var(--fig-green)}
+    .solid-1-bz-2d-fgreen{fill:var(--fig-green);stroke:none}
+    .solid-1-bz-2d-tgreen{fill:var(--fig-green)}
+    .solid-1-bz-2d-samber{fill:none;stroke:var(--fig-amber)}
+    .solid-1-bz-2d-famber{fill:var(--fig-amber);stroke:none}
+    .solid-1-bz-2d-tamber{fill:var(--fig-amber)}
+    .solid-1-bz-2d-sviolet{fill:none;stroke:var(--fig-violet)}
+    .solid-1-bz-2d-fviolet{fill:var(--fig-violet);stroke:none}
+    .solid-1-bz-2d-tviolet{fill:var(--fig-violet)}
+    .solid-1-bz-2d-steal{fill:none;stroke:var(--fig-teal)}
+    .solid-1-bz-2d-fteal{fill:var(--fig-teal);stroke:none}
+    .solid-1-bz-2d-tteal{fill:var(--fig-teal)}
+    .solid-1-bz-2d-saccent{fill:none;stroke:var(--fig-accent)}
+    .solid-1-bz-2d-faccent{fill:var(--fig-accent);stroke:none}
+    .solid-1-bz-2d-taccent{fill:var(--fig-accent)}
+    .solid-1-bz-2d-spaper{fill:none;stroke:var(--fig-paper)}
+    .solid-1-bz-2d-fpaper{fill:var(--fig-paper);stroke:none}
+    .solid-1-bz-2d-tpaper{fill:var(--fig-paper)}
+    .solid-1-bz-2d-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .solid-1-bz-2d-fsred{fill:var(--fig-soft-red);stroke:none}
+    .solid-1-bz-2d-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .solid-1-bz-2d-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .solid-1-bz-2d-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .solid-1-bz-2d-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .solid-1-bz-2d-fpaper{fill:var(--fig-paper)}
+    .solid-1-bz-2d-fpanel{fill:var(--fig-panel)}
+    .solid-1-bz-2d-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .solid-1-bz-2d-it{font-style:italic}
+    .solid-1-bz-2d-b{font-weight:600}
+  </style>
+  <text x="185.0" y="26.0" class="solid-1-bz-2d-tink solid-1-bz-2d-b" style="font-size:15px" text-anchor="middle">(가) 정사각 격자의 역격자</text>
+  <polygon points="210.5,189.5 159.5,189.5 159.5,240.5 210.5,240.5" class="solid-1-bz-2d-famber" style="opacity:0.6"/>
+  <polygon points="210.5,189.5 210.5,240.5 236.0,215.0" class="solid-1-bz-2d-fsred"/>
+  <polygon points="236.0,189.5 210.5,189.5 236.0,215.0" class="solid-1-bz-2d-fsgreen"/>
+  <polygon points="236.0,215.0 210.5,240.5 236.0,240.5" class="solid-1-bz-2d-fsgreen"/>
+  <polygon points="185.0,164.0 159.5,189.5 210.5,189.5" class="solid-1-bz-2d-fsred"/>
+  <polygon points="210.5,164.0 185.0,164.0 210.5,189.5" class="solid-1-bz-2d-fsgreen"/>
+  <polygon points="210.5,240.5 159.5,240.5 159.5,240.5 185.0,266.0 185.0,266.0" class="solid-1-bz-2d-fsred"/>
+  <polygon points="210.5,240.5 185.0,266.0 210.5,266.0" class="solid-1-bz-2d-fsgreen"/>
+  <polygon points="159.5,164.0 159.5,189.5 185.0,164.0" class="solid-1-bz-2d-fsgreen"/>
+  <polygon points="134.0,215.0 159.5,240.5 159.5,240.5 159.5,189.5" class="solid-1-bz-2d-fsred"/>
+  <polygon points="134.0,189.5 134.0,189.5 134.0,215.0 134.0,215.0 159.5,189.5 159.5,189.5" class="solid-1-bz-2d-fsgreen"/>
+  <polygon points="159.5,266.0 185.0,266.0 159.5,240.5" class="solid-1-bz-2d-fsgreen"/>
+  <polygon points="134.0,215.0 134.0,240.5 134.0,240.5 159.5,240.5 134.0,215.0" class="solid-1-bz-2d-fsgreen"/>
+  <line x1="134.0" y1="51.8" x2="134.0" y2="378.2" class="solid-1-bz-2d-smuted" style="stroke-width:0.9"/>
+  <line x1="21.8" y1="102.8" x2="297.2" y2="378.2" class="solid-1-bz-2d-smuted" style="stroke-width:0.9"/>
+  <line x1="159.5" y1="51.8" x2="159.5" y2="378.2" class="solid-1-bz-2d-smuted" style="stroke-width:0.9"/>
+  <line x1="297.2" y1="51.8" x2="21.8" y2="327.2" class="solid-1-bz-2d-smuted" style="stroke-width:0.9"/>
+  <line x1="21.8" y1="266.0" x2="348.2" y2="266.0" class="solid-1-bz-2d-smuted" style="stroke-width:0.9"/>
+  <line x1="21.8" y1="240.5" x2="348.2" y2="240.5" class="solid-1-bz-2d-smuted" style="stroke-width:0.9"/>
+  <line x1="348.2" y1="189.5" x2="21.8" y2="189.5" class="solid-1-bz-2d-smuted" style="stroke-width:0.9"/>
+  <line x1="348.2" y1="164.0" x2="21.8" y2="164.0" class="solid-1-bz-2d-smuted" style="stroke-width:0.9"/>
+  <line x1="72.8" y1="378.2" x2="348.2" y2="102.8" class="solid-1-bz-2d-smuted" style="stroke-width:0.9"/>
+  <line x1="210.5" y1="378.2" x2="210.5" y2="51.8" class="solid-1-bz-2d-smuted" style="stroke-width:0.9"/>
+  <line x1="348.2" y1="327.2" x2="72.8" y2="51.8" class="solid-1-bz-2d-smuted" style="stroke-width:0.9"/>
+  <line x1="236.0" y1="378.2" x2="236.0" y2="51.8" class="solid-1-bz-2d-smuted" style="stroke-width:0.9"/>
+  <circle cx="32.0" cy="368.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="32.0" cy="317.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="32.0" cy="266.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="32.0" cy="215.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="32.0" cy="164.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="32.0" cy="113.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="32.0" cy="62.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="83.0" cy="368.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="83.0" cy="317.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="83.0" cy="266.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="83.0" cy="215.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="83.0" cy="164.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="83.0" cy="113.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="83.0" cy="62.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="134.0" cy="368.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="134.0" cy="317.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="134.0" cy="266.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="134.0" cy="215.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="134.0" cy="164.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="134.0" cy="113.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="134.0" cy="62.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="185.0" cy="368.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="185.0" cy="317.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="185.0" cy="266.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="185.0" cy="215.0" r="4.5" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="185.0" cy="164.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="185.0" cy="113.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="185.0" cy="62.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="236.0" cy="368.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="236.0" cy="317.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="236.0" cy="266.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="236.0" cy="215.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="236.0" cy="164.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="236.0" cy="113.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="236.0" cy="62.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="287.0" cy="368.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="287.0" cy="317.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="287.0" cy="266.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="287.0" cy="215.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="287.0" cy="164.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="287.0" cy="113.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="287.0" cy="62.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="338.0" cy="368.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="338.0" cy="317.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="338.0" cy="266.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="338.0" cy="215.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="338.0" cy="164.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="338.0" cy="113.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="338.0" cy="62.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="185.0" cy="215.0" r="3.5" class="solid-1-bz-2d-fred" style="stroke:none"/>
+  <text x="175.0" y="207.0" class="solid-1-bz-2d-tink solid-1-bz-2d-b solid-1-bz-2d-halo" style="font-size:14px" text-anchor="middle">Γ</text>
+  <circle cx="210.5" cy="215.0" r="3.5" class="solid-1-bz-2d-fred" style="stroke:none"/>
+  <text x="219.5" y="209.0" class="solid-1-bz-2d-tink solid-1-bz-2d-b solid-1-bz-2d-halo" style="font-size:14px" text-anchor="middle">X</text>
+  <circle cx="210.5" cy="189.5" r="3.5" class="solid-1-bz-2d-fred" style="stroke:none"/>
+  <text x="219.5" y="183.5" class="solid-1-bz-2d-tink solid-1-bz-2d-b solid-1-bz-2d-halo" style="font-size:14px" text-anchor="middle">M</text>
+  <rect x="30.0" y="382.0" width="16.0" height="12.0" rx="0" class="solid-1-bz-2d-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <text x="52.0" y="393.0" class="solid-1-bz-2d-tink" style="font-size:13px" text-anchor="start">첫째 영역</text>
+  <rect x="135.0" y="382.0" width="16.0" height="12.0" rx="0" class="solid-1-bz-2d-fsred" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <text x="157.0" y="393.0" class="solid-1-bz-2d-tink" style="font-size:13px" text-anchor="start">둘째 영역</text>
+  <rect x="240.0" y="382.0" width="16.0" height="12.0" rx="0" class="solid-1-bz-2d-fsgreen" style="stroke:var(--fig-ink);stroke-width:0.8"/>
+  <text x="262.0" y="393.0" class="solid-1-bz-2d-tink" style="font-size:13px" text-anchor="start">셋째 영역</text>
+  <text x="185.0" y="410.0" class="solid-1-bz-2d-tmuted" style="font-size:13px" text-anchor="middle">점 간격 2π/a</text>
+  <text x="540.0" y="26.0" class="solid-1-bz-2d-tink solid-1-bz-2d-b" style="font-size:15px" text-anchor="middle">(나) 그래핀의 역격자</text>
+  <line x1="546.4" y1="310.1" x2="625.6" y2="173.0" class="solid-1-bz-2d-smuted" style="stroke-width:0.9;stroke-dasharray:3 3"/>
+  <line x1="619.2" y1="161.9" x2="460.8" y2="161.9" class="solid-1-bz-2d-smuted" style="stroke-width:0.9;stroke-dasharray:3 3"/>
+  <line x1="625.6" y1="257.0" x2="546.4" y2="119.9" class="solid-1-bz-2d-smuted" style="stroke-width:0.9;stroke-dasharray:3 3"/>
+  <line x1="533.6" y1="119.9" x2="454.4" y2="257.0" class="solid-1-bz-2d-smuted" style="stroke-width:0.9;stroke-dasharray:3 3"/>
+  <line x1="460.8" y1="268.1" x2="619.2" y2="268.1" class="solid-1-bz-2d-smuted" style="stroke-width:0.9;stroke-dasharray:3 3"/>
+  <line x1="454.4" y1="173.0" x2="533.6" y2="310.1" class="solid-1-bz-2d-smuted" style="stroke-width:0.9;stroke-dasharray:3 3"/>
+  <polygon points="570.6,268.1 601.3,215.0 570.6,161.9 509.4,161.9 478.7,215.0 509.4,268.1" class="solid-1-bz-2d-famber" style="opacity:0.6"/>
+  <polygon points="570.6,268.1 601.3,215.0 570.6,161.9 509.4,161.9 478.7,215.0 509.4,268.1" class="solid-1-bz-2d-sink" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <circle cx="448.1" cy="374.3" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="448.1" cy="268.1" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="448.1" cy="161.9" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="448.1" cy="55.7" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="540.0" cy="321.2" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="540.0" cy="215.0" r="4.5" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="540.0" cy="108.8" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="631.9" cy="374.3" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="631.9" cy="268.1" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="631.9" cy="161.9" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="631.9" cy="55.7" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <line x1="540.0" y1="215.0" x2="624.2" y2="263.6" class="solid-1-bz-2d-sred" style="stroke-width:2.0"/>
+  <polygon points="631.9,268.1 621.1,266.8 625.4,259.4" class="solid-1-bz-2d-fred"/>
+  <text x="641.9" y="284.1" class="solid-1-bz-2d-tred solid-1-bz-2d-halo" style="font-size:14px" text-anchor="start"><tspan style="font-weight:700">b₁</tspan></text>
+  <line x1="540.0" y1="215.0" x2="540.0" y2="117.8" class="solid-1-bz-2d-sred" style="stroke-width:2.0"/>
+  <polygon points="540.0,108.8 544.3,118.8 535.7,118.8" class="solid-1-bz-2d-fred"/>
+  <text x="550.0" y="112.8" class="solid-1-bz-2d-tred solid-1-bz-2d-halo" style="font-size:14px" text-anchor="start"><tspan style="font-weight:700">b₂</tspan></text>
+  <circle cx="540.0" cy="215.0" r="4.0" class="solid-1-bz-2d-fred" style="stroke:none"/>
+  <text x="528.0" y="207.0" class="solid-1-bz-2d-tink solid-1-bz-2d-b solid-1-bz-2d-halo" style="font-size:14px" text-anchor="middle">Γ</text>
+  <circle cx="540.0" cy="161.9" r="4.0" class="solid-1-bz-2d-fred" style="stroke:none"/>
+  <text x="528.0" y="157.9" class="solid-1-bz-2d-tink solid-1-bz-2d-b solid-1-bz-2d-halo" style="font-size:14px" text-anchor="middle">M</text>
+  <circle cx="601.3" cy="215.0" r="4.0" class="solid-1-bz-2d-fred" style="stroke:none"/>
+  <text x="613.3" y="209.0" class="solid-1-bz-2d-tink solid-1-bz-2d-b solid-1-bz-2d-halo" style="font-size:14px" text-anchor="middle">K</text>
+  <text x="540.0" y="393.0" class="solid-1-bz-2d-tink" style="font-size:13px" text-anchor="middle">역격자 점 간격 |<tspan style="font-weight:700">b</tspan>| = 4π/√3<tspan style="font-style:italic">a</tspan></text>
+  <line x1="610.0" y1="405.0" x2="646.0" y2="405.0" class="solid-1-bz-2d-sink" style="stroke-width:1.6"/>
+  <text x="606.0" y="410.0" class="solid-1-bz-2d-tmuted" style="font-size:12px" text-anchor="end">1 Å⁻¹</text>
+</svg>

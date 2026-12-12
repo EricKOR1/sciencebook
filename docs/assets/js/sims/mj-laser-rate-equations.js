@@ -251,7 +251,7 @@
         if (R.mode === 3) { ctx.fillStyle = T.figMuted; ctx.textAlign = 'left'; ctx.fillText('처음 반전 −N/N_th = −' + Math.round(R.nu) + ' (창 아래)', top.x + 4, top.y + top.h - 6); }
         // 읽기
         var fin = R.full;
-        rA.set(fin.xEnd.toFixed(3) + (R.r > 1 ? '  (Φ 정상값 ' + fin.phiEnd.toFixed(3) + ')' : '  (Φ ≈ 0)'));
+        rA.set(fin.xEnd.toFixed(3).replace('-', '−') + (R.r > 1 ? '  (Φ 정상값 ' + fin.phiEnd.toFixed(3) + ')' : '  (Φ ≈ 0)'));
         rB.set(R.r <= 1 ? '— (문턱 아래)' : (R.mode === 4 ? '이론 ' + fmtF(R.fTh) + ' · ' : '') + '끝 무렵 봉우리 간격 ' + (R.fMeas ? fmtF(R.fMeas) : '—'));
         var pth = R.mode === 3 ? (R.nu + 1) / 2 : 1;
         rC.set(pth.toFixed(pth > 10 ? 0 : 2) + (R.mode === 3 ? '  (3준위)' : ''));
