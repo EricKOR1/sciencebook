@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t-optics-3-stokes-relations d-optics-3-stokes-relations">
+  <title id="t-optics-3-stokes-relations">그림 광학 3-3 시간 역전으로 얻는 스토크스 관계</title>
+  <desc id="d-optics-3-stokes-relations">(가) 매질 1 에서 진폭 E 의 빛이 경계로 와서 rE 가 반사되고 tE 가 투과한다. (나) 두 빛을 거꾸로 보내면 rE 는 r²E(매질 1)와 rtE(매질 2)로, tE 는 tt′E(매질 1)와 r′tE(매질 2)로 나뉜다. 매질 1 로 나가는 빛의 합은 E, 매질 2 로 나가는 빛의 합은 0 이어야 한다.</desc>
+  <style>
+    .optics-3-stokes-relations-sink{fill:none;stroke:var(--fig-ink)}
+    .optics-3-stokes-relations-fink{fill:var(--fig-ink);stroke:none}
+    .optics-3-stokes-relations-tink{fill:var(--fig-ink)}
+    .optics-3-stokes-relations-smuted{fill:none;stroke:var(--fig-muted)}
+    .optics-3-stokes-relations-fmuted{fill:var(--fig-muted);stroke:none}
+    .optics-3-stokes-relations-tmuted{fill:var(--fig-muted)}
+    .optics-3-stokes-relations-sline{fill:none;stroke:var(--fig-line)}
+    .optics-3-stokes-relations-fline{fill:var(--fig-line);stroke:none}
+    .optics-3-stokes-relations-tline{fill:var(--fig-line)}
+    .optics-3-stokes-relations-sblue{fill:none;stroke:var(--fig-blue)}
+    .optics-3-stokes-relations-fblue{fill:var(--fig-blue);stroke:none}
+    .optics-3-stokes-relations-tblue{fill:var(--fig-blue)}
+    .optics-3-stokes-relations-sred{fill:none;stroke:var(--fig-red)}
+    .optics-3-stokes-relations-fred{fill:var(--fig-red);stroke:none}
+    .optics-3-stokes-relations-tred{fill:var(--fig-red)}
+    .optics-3-stokes-relations-sgreen{fill:none;stroke:var(--fig-green)}
+    .optics-3-stokes-relations-fgreen{fill:var(--fig-green);stroke:none}
+    .optics-3-stokes-relations-tgreen{fill:var(--fig-green)}
+    .optics-3-stokes-relations-samber{fill:none;stroke:var(--fig-amber)}
+    .optics-3-stokes-relations-famber{fill:var(--fig-amber);stroke:none}
+    .optics-3-stokes-relations-tamber{fill:var(--fig-amber)}
+    .optics-3-stokes-relations-sviolet{fill:none;stroke:var(--fig-violet)}
+    .optics-3-stokes-relations-fviolet{fill:var(--fig-violet);stroke:none}
+    .optics-3-stokes-relations-tviolet{fill:var(--fig-violet)}
+    .optics-3-stokes-relations-steal{fill:none;stroke:var(--fig-teal)}
+    .optics-3-stokes-relations-fteal{fill:var(--fig-teal);stroke:none}
+    .optics-3-stokes-relations-tteal{fill:var(--fig-teal)}
+    .optics-3-stokes-relations-saccent{fill:none;stroke:var(--fig-accent)}
+    .optics-3-stokes-relations-faccent{fill:var(--fig-accent);stroke:none}
+    .optics-3-stokes-relations-taccent{fill:var(--fig-accent)}
+    .optics-3-stokes-relations-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .optics-3-stokes-relations-fsred{fill:var(--fig-soft-red);stroke:none}
+    .optics-3-stokes-relations-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .optics-3-stokes-relations-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .optics-3-stokes-relations-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .optics-3-stokes-relations-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .optics-3-stokes-relations-fpaper{fill:var(--fig-paper)}
+    .optics-3-stokes-relations-fpanel{fill:var(--fig-panel)}
+    .optics-3-stokes-relations-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .optics-3-stokes-relations-it{font-style:italic}
+    .optics-3-stokes-relations-b{font-weight:600}
+  </style>
+  <rect x="10.0" y="175.0" width="340.0" height="120.0" rx="0" class="optics-3-stokes-relations-fsblue" style="stroke:none"/>
+  <line x1="10.0" y1="175.0" x2="350.0" y2="175.0" class="optics-3-stokes-relations-sink" style="stroke-width:1.6"/>
+  <text x="18.0" y="52.0" class="optics-3-stokes-relations-tmuted" style="font-size:14px" text-anchor="start">매질 1</text>
+  <text x="18.0" y="287.0" class="optics-3-stokes-relations-tmuted" style="font-size:14px" text-anchor="start">매질 2</text>
+  <line x1="180.0" y1="55.0" x2="180.0" y2="285.0" class="optics-3-stokes-relations-sline" style="stroke-width:0.9;stroke-dasharray:3 4"/>
+  <text x="14.0" y="24.0" class="optics-3-stokes-relations-tink optics-3-stokes-relations-b" style="font-size:15px" text-anchor="start">(가) 원래 과정</text>
+  <line x1="90.8" y1="94.7" x2="171.0" y2="166.7" class="optics-3-stokes-relations-sink" style="stroke-width:2.2"/>
+  <polygon points="177.0,172.0 167.5,169.1 173.1,162.9" class="optics-3-stokes-relations-fink"/>
+  <line x1="180.0" y1="175.0" x2="263.2" y2="100.1" class="optics-3-stokes-relations-sblue" style="stroke-width:1.8"/>
+  <polygon points="269.2,94.7 265.3,103.8 259.7,97.6" class="optics-3-stokes-relations-fblue"/>
+  <line x1="180.0" y1="175.0" x2="229.5" y2="261.9" class="optics-3-stokes-relations-sred" style="stroke-width:1.8"/>
+  <polygon points="233.5,268.8 225.4,263.1 232.7,258.9" class="optics-3-stokes-relations-fred"/>
+  <text x="116.5" y="126.8" class="optics-3-stokes-relations-tink" style="font-size:16px" text-anchor="end"><tspan class="optics-3-stokes-relations-it">E</tspan></text>
+  <text x="243.5" y="126.8" class="optics-3-stokes-relations-tblue" style="font-size:16px" text-anchor="start"><tspan class="optics-3-stokes-relations-it">rE</tspan></text>
+  <text x="222.1" y="235.3" class="optics-3-stokes-relations-tred" style="font-size:16px" text-anchor="start"><tspan class="optics-3-stokes-relations-it">tE</tspan></text>
+  <rect x="370.0" y="175.0" width="340.0" height="120.0" rx="0" class="optics-3-stokes-relations-fsblue" style="stroke:none"/>
+  <line x1="370.0" y1="175.0" x2="710.0" y2="175.0" class="optics-3-stokes-relations-sink" style="stroke-width:1.6"/>
+  <text x="378.0" y="52.0" class="optics-3-stokes-relations-tmuted" style="font-size:14px" text-anchor="start">매질 1</text>
+  <text x="378.0" y="287.0" class="optics-3-stokes-relations-tmuted" style="font-size:14px" text-anchor="start">매질 2</text>
+  <line x1="540.0" y1="55.0" x2="540.0" y2="285.0" class="optics-3-stokes-relations-sline" style="stroke-width:0.9;stroke-dasharray:3 4"/>
+  <text x="374.0" y="24.0" class="optics-3-stokes-relations-tink optics-3-stokes-relations-b" style="font-size:15px" text-anchor="start">(나) 시간 역전</text>
+  <line x1="629.2" y1="94.7" x2="548.0" y2="166.7" class="optics-3-stokes-relations-sblue" style="stroke-width:2.0"/>
+  <polygon points="542.0,172.0 545.9,162.9 551.5,169.2" class="optics-3-stokes-relations-fblue"/>
+  <line x1="593.5" y1="268.8" x2="545.9" y2="185.0" class="optics-3-stokes-relations-sred" style="stroke-width:2.0"/>
+  <polygon points="542.0,178.0 550.1,183.8 542.8,187.9" class="optics-3-stokes-relations-fred"/>
+  <text x="608.0" y="122.8" class="optics-3-stokes-relations-tblue" style="font-size:16px" text-anchor="start"><tspan class="optics-3-stokes-relations-it">rE</tspan></text>
+  <text x="584.8" y="240.0" class="optics-3-stokes-relations-tred" style="font-size:16px" text-anchor="start"><tspan class="optics-3-stokes-relations-it">tE</tspan></text>
+  <line x1="536.7" y1="178.7" x2="453.4" y2="103.8" class="optics-3-stokes-relations-sblue" style="stroke-width:1.6"/>
+  <polygon points="447.5,98.4 457.0,101.3 451.4,107.6" class="optics-3-stokes-relations-fblue"/>
+  <line x1="543.3" y1="171.3" x2="460.1" y2="96.3" class="optics-3-stokes-relations-sred" style="stroke-width:1.6"/>
+  <polygon points="454.2,91.0 463.7,93.9 458.0,100.1" class="optics-3-stokes-relations-fred"/>
+  <line x1="535.7" y1="172.5" x2="486.1" y2="259.4" class="optics-3-stokes-relations-sblue" style="stroke-width:1.6"/>
+  <polygon points="482.2,266.3 483.0,256.4 490.3,260.6" class="optics-3-stokes-relations-fblue"/>
+  <line x1="544.3" y1="177.5" x2="494.8" y2="264.3" class="optics-3-stokes-relations-sred" style="stroke-width:1.6"/>
+  <polygon points="490.8,271.3 491.6,261.4 498.9,265.6" class="optics-3-stokes-relations-fred"/>
+  <text x="446.8" y="72.7" class="optics-3-stokes-relations-tblue" style="font-size:16px" text-anchor="middle"><tspan class="optics-3-stokes-relations-it">r</tspan><tspan dy="-6" style="font-size:12px">2</tspan><tspan dy="6">​</tspan><tspan class="optics-3-stokes-relations-it">E</tspan></text>
+  <text x="492.8" y="88.7" class="optics-3-stokes-relations-tred" style="font-size:16px" text-anchor="start"><tspan class="optics-3-stokes-relations-it">tt</tspan>′<tspan class="optics-3-stokes-relations-it">E</tspan></text>
+  <text x="472.5" y="270.8" class="optics-3-stokes-relations-tblue" style="font-size:16px" text-anchor="end"><tspan class="optics-3-stokes-relations-it">rtE</tspan></text>
+  <text x="508.5" y="288.8" class="optics-3-stokes-relations-tred" style="font-size:16px" text-anchor="start"><tspan class="optics-3-stokes-relations-it">r</tspan>′<tspan class="optics-3-stokes-relations-it">tE</tspan></text>
+  <rect x="372.0" y="316.0" width="336.0" height="74.0" rx="6" class="optics-3-stokes-relations-fpanel" style="stroke:var(--fig-line);stroke-width:1"/>
+  <text x="386.0" y="344.0" class="optics-3-stokes-relations-tink" style="font-size:16px" text-anchor="start">매질 1 로:  <tspan class="optics-3-stokes-relations-it">r</tspan><tspan dy="-6" style="font-size:12px">2</tspan><tspan dy="6">​</tspan><tspan class="optics-3-stokes-relations-it">E</tspan> + <tspan class="optics-3-stokes-relations-it">tt</tspan>′<tspan class="optics-3-stokes-relations-it">E</tspan> = <tspan class="optics-3-stokes-relations-it">E</tspan></text>
+  <text x="386.0" y="374.0" class="optics-3-stokes-relations-tink" style="font-size:16px" text-anchor="start">매질 2 로:  <tspan class="optics-3-stokes-relations-it">rtE</tspan> + <tspan class="optics-3-stokes-relations-it">r</tspan>′<tspan class="optics-3-stokes-relations-it">tE</tspan> = 0</text>
+  <text x="14.0" y="344.0" class="optics-3-stokes-relations-taccent optics-3-stokes-relations-b" style="font-size:17px" text-anchor="start">→  <tspan class="optics-3-stokes-relations-it">r</tspan>′ = −<tspan class="optics-3-stokes-relations-it">r</tspan>,   <tspan class="optics-3-stokes-relations-it">tt</tspan>′ = 1 − <tspan class="optics-3-stokes-relations-it">r</tspan><tspan dy="-7" style="font-size:12px">2</tspan><tspan dy="7">​</tspan></text>
+  <text x="14.0" y="374.0" class="optics-3-stokes-relations-tmuted" style="font-size:14px" text-anchor="start">(흡수 없는 경계, 거꾸로 돌린 빛은 원래 빛 <tspan class="optics-3-stokes-relations-it">E</tspan> 하나로 돌아가야 한다)</text>
+</svg>

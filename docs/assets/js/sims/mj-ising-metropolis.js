@@ -86,7 +86,7 @@
       api.button('장 뒤집기', function () { preset(1.6, -0.15, 'up'); }, { parent: g2 });
 
       // ── 그리기
-      var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.62 : 0.56; }, label: '이징 격자와 자기화·에너지의 시간 기록' });
+      var cv = api.canvas({ aspect: function (w) { return w < 560 ? 2.0 : 0.56; }, label: '이징 격자와 자기화·에너지의 시간 기록' });
       var ctx = cv.ctx, off = document.createElement('canvas'), octx = off.getContext('2d'), img = null, rgbCache = {};
       function rgb(col) {
         if (rgbCache[col]) return rgbCache[col];

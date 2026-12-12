@@ -25,7 +25,7 @@
     }
     var mins = out.filter(function (r) { return d2(r.m, tau) > 0; });
     var best = null; mins.forEach(function (r) { if (!best || fBW(r.m, tau, eta) < fBW(best.m, tau, eta)) best = r; });
-    out.forEach(function (r) { r.kind = d2(r.m, tau) <= 0 ? 'unstable' : (r === best ? 'stable' : 'meta'); });
+    out.forEach(function (r) { r.kind = d2(r.m, tau) <= 0 ? 'unstable' : (fBW(r.m, tau, eta) - fBW(best.m, tau, eta) < 1e-9 ? 'stable' : 'meta'); });
     return out;
   }
   function relax(m, tau, eta, n) { for (var k = 0; k < n; k++) m += 0.25 * (g(m, tau, eta) - m); return m; }
