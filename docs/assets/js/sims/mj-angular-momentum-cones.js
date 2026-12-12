@@ -46,8 +46,8 @@ Sims.register('mj-angular-momentum-cones', {
         for (var m = st.j; m > -st.j - 0.5; m -= 1) {
           var rho = Math.sqrt(st.j * (st.j + 1) - m * m) * s, zc = m * s, on = Math.abs(m - cur) < 1e-9 && !st.anim;
           var col = on ? T.figBlue : T.figMuted;
-          g.circle(P(0, 0, zc), rho, [0, 1, 0], col, { width: on ? 2.2 : 1, alpha: on ? 1 : 0.5, fill: on ? T.figSoftBlue : null, alpha2: 0.2 });
-          if (on) g.circle(P(0, 0, zc), rho, [0, 1, 0], col, { width: 0.1, fill: T.figSoftBlue, alpha: 0.35, lineAlpha: 0 });
+          if (on) g.circle(P(0, 0, zc), rho, [0, 1, 0], col, { width: 2.2, fill: T.figSoftBlue, alpha: 0.35 });
+          else g.circle(P(0, 0, zc), rho, [0, 1, 0], col, { width: 1, lineAlpha: 0.55 });
           for (var k = 0; k < 8; k++) {
             var a = k * Math.PI / 4;
             g.line([0, 0, 0], P(rho * Math.cos(a), rho * Math.sin(a), zc), col, { width: on ? 1.2 : 0.8, alpha: on ? 0.7 : 0.3 });
@@ -117,7 +117,12 @@ Sims.register('mj-angular-momentum-cones', {
     });
     var mSlider;
     api.slider({ id: 'mj-amc-j', label: 'j', min: 0.5, max: 4, step: 0.5, value: st.j, format: fr,
-      onInput: function (v) { st.j = v; st.anim = null; st.last = null; if (mSlider) { mSlider.input.min = -v; mSlider.input.max = v; } st.m = Math.max(-v, Math.min(v, Math.round((st.m + v) ) - v)); if (mSlider) mSlider.input.value = st.m; show(); S.redraw(); } });
+      onInput: function (v) {
+        st.j = v; st.anim = null; st.last = null;
+        var nm = Math.max(-v, Math.min(v, Math.round(st.m + v) - v));
+        if (mSlider) { mSlider.input.min = -v; mSlider.input.max = v; mSlider.set(nm); } else st.m = nm;
+        show(); S.redraw();
+      } });
     mSlider = api.slider({ id: 'mj-amc-m', label: 'm', min: -st.j, max: st.j, step: 1, value: st.m, format: fr,
       onInput: function (v) { st.m = v; st.anim = null; st.last = null; show(); S.redraw(); } });
     show();
