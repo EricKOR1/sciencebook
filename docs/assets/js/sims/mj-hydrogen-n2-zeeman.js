@@ -1,13 +1,13 @@
-/* 양자역학 9 수소 n = 2 의 제이만 효과: |l, m_l, m_s⟩ 기저 8개로 미세 구조 + μ_B B(L_z + 2S_z)/ħ 행렬을 만들어 대각화하고,
-   자기장을 키우면 좋은 양자수 이름표가 |j, m_j⟩ 에서 |m_l, m_s⟩ 로 넘어가는 모습을 본다 */
+/* 양자역학 9 수소 n = 2 의 제이만 효과: |l, mₗ, mₛ⟩ 기저 8개로 미세 구조 + μ_B B(L_z + 2S_z)/ħ 행렬을 만들어 대각화하고,
+   자기장을 키우면 좋은 양자수 이름표가 |j, mⱼ⟩ 에서 |mₗ, mₛ⟩ 로 넘어가는 모습을 본다 */
 (function () {
   var GAMMA_UEV = 11.33;           // γ = E₂²/2mc² (μeV)
   var K = 5.11;                    // β/γ = 5.11 · (B/1 T), β = μ_B B
   var R13 = Math.sqrt(1 / 3), R23 = Math.sqrt(2 / 3);
-  // 기저 |l, m_l, m_s⟩
+  // 기저 |l, mₗ, mₛ⟩
   var basis = [[0, 0, 0.5], [0, 0, -0.5], [1, 1, 0.5], [1, 1, -0.5], [1, 0, 0.5], [1, 0, -0.5], [1, -1, 0.5], [1, -1, -0.5]];
   function bi(l, ml, ms) { for (var i = 0; i < 8; i++) if (basis[i][0] === l && basis[i][1] === ml && basis[i][2] === ms) return i; }
-  // |l, j, m_j⟩ 를 |m_l, m_s⟩ 로 (콘던–쇼틀리 위상)
+  // |l, j, mⱼ⟩ 를 |mₗ, mₛ⟩ 로 (콘던–쇼틀리 위상)
   var jst = [
     { l: 0, j: 0.5, mj: 0.5, c: [[bi(0, 0, 0.5), 1]] },
     { l: 0, j: 0.5, mj: -0.5, c: [[bi(0, 0, -0.5), 1]] },
@@ -19,7 +19,7 @@
     { l: 1, j: 0.5, mj: -0.5, c: [[bi(1, 0, -0.5), R13], [bi(1, -1, 0.5), -R23]] },
   ];
   function jvec(s) { var v = [0, 0, 0, 0, 0, 0, 0, 0]; s.c.forEach(function (p) { v[p[0]] = p[1]; }); return v; }
-  // 8×8 행렬 (γ 단위): 미세 구조(2s₁/₂·2p₁/₂ −5γ, 2p₃/₂ −γ) + b(m_l + 2m_s)
+  // 8×8 행렬 (γ 단위): 미세 구조(2s₁/₂·2p₁/₂ −5γ, 2p₃/₂ −γ) + b(mₗ + 2mₛ)
   function matrix(b) {
     var M = [], i, j;
     for (i = 0; i < 8; i++) M.push([0, 0, 0, 0, 0, 0, 0, 0]);
@@ -47,16 +47,16 @@
     out.sort(function (x, y) { return x.e - y.e; });
     return out;
   }
-  // 여덟 상태(B = 0 이름으로 구별). 같은 (l, m_j) 덩어리 안에서만 섞이므로 덩어리별로 대각화하고, 덩어리 안에서는 높은 쪽이 j = 3/2.
+  // 여덟 상태(B = 0 이름으로 구별). 같은 (l, mⱼ) 덩어리 안에서만 섞이므로 덩어리별로 대각화하고, 덩어리 안에서는 높은 쪽이 j = 3/2.
   var states = [
-    { key: 'p+3/2', l: 1, j: 1.5, mj: 1.5, name: '2p₃/₂, m_j = +3/2', strong: [1, 0.5], sf: [2, -1] },
-    { key: 'p3+1/2', l: 1, j: 1.5, mj: 0.5, name: '2p₃/₂, m_j = +1/2', strong: [0, 0.5], sf: [1, -7 / 3] },
-    { key: 'p3-1/2', l: 1, j: 1.5, mj: -0.5, name: '2p₃/₂, m_j = −1/2', strong: [-1, 0.5], sf: [0, -11 / 3] },
-    { key: 'p-3/2', l: 1, j: 1.5, mj: -1.5, name: '2p₃/₂, m_j = −3/2', strong: [-1, -0.5], sf: [-2, -1] },
-    { key: 's+1/2', l: 0, j: 0.5, mj: 0.5, name: '2s₁/₂, m_j = +1/2', strong: [0, 0.5], sf: [1, -5] },
-    { key: 'p1+1/2', l: 1, j: 0.5, mj: 0.5, name: '2p₁/₂, m_j = +1/2', strong: [1, -0.5], sf: [0, -11 / 3] },
-    { key: 'p1-1/2', l: 1, j: 0.5, mj: -0.5, name: '2p₁/₂, m_j = −1/2', strong: [0, -0.5], sf: [-1, -7 / 3] },
-    { key: 's-1/2', l: 0, j: 0.5, mj: -0.5, name: '2s₁/₂, m_j = −1/2', strong: [0, -0.5], sf: [-1, -5] },
+    { key: 'p+3/2', l: 1, j: 1.5, mj: 1.5, name: '2p₃/₂, mⱼ = +3/2', strong: [1, 0.5], sf: [2, -1] },
+    { key: 'p3+1/2', l: 1, j: 1.5, mj: 0.5, name: '2p₃/₂, mⱼ = +1/2', strong: [0, 0.5], sf: [1, -7 / 3] },
+    { key: 'p3-1/2', l: 1, j: 1.5, mj: -0.5, name: '2p₃/₂, mⱼ = −1/2', strong: [-1, 0.5], sf: [0, -11 / 3] },
+    { key: 'p-3/2', l: 1, j: 1.5, mj: -1.5, name: '2p₃/₂, mⱼ = −3/2', strong: [-1, -0.5], sf: [-2, -1] },
+    { key: 's+1/2', l: 0, j: 0.5, mj: 0.5, name: '2s₁/₂, mⱼ = +1/2', strong: [0, 0.5], sf: [1, -5] },
+    { key: 'p1+1/2', l: 1, j: 0.5, mj: 0.5, name: '2p₁/₂, mⱼ = +1/2', strong: [1, -0.5], sf: [0, -11 / 3] },
+    { key: 'p1-1/2', l: 1, j: 0.5, mj: -0.5, name: '2p₁/₂, mⱼ = −1/2', strong: [0, -0.5], sf: [-1, -7 / 3] },
+    { key: 's-1/2', l: 0, j: 0.5, mj: -0.5, name: '2s₁/₂, mⱼ = −1/2', strong: [0, -0.5], sf: [-1, -5] },
   ];
   function gJ(l, j) { return 1 + (j * (j + 1) - l * (l + 1) + 0.75) / (2 * j * (j + 1)); }
   function solveAll(b) {
@@ -78,22 +78,22 @@
 
   var def = {
     title: '수소 n = 2 의 제이만 효과 — 약한 장에서 파셴–바크까지, 8×8 행렬 대각화',
-    caption: '자기장 B 를 키우면 위 그래프의 세로선이 움직이고, 아래 막대가 고른 준위의 고유 벡터를 두 기저로 나눠 보여 준다. 약한 장에서는 |j, m_j⟩ 막대 하나가 꽉 차고(좋은 상태), 미세 구조 간격과 제이만 크기가 같아지는 1 T 근처에서 둘로 나뉘며, 센 장에서는 |m_l, m_s⟩ 막대 하나가 꽉 찬다 — 좋은 양자수 이름표가 끊김 없이 넘어간다. 같은 m_j 의 두 2p 준위는 서로 피해 가고, m_j 가 다른 준위는 엇갈린다. 행렬은 |l, m_l, m_s⟩ 기저 8개에서 미세 구조(2s₁/₂·2p₁/₂ 는 −5γ, 2p₃/₂ 는 −γ, 클렙슈–고르단 계수로 옮김)와 μ_B B(L_z + 2S_z)/ħ 를 더한 것이고, 같은 (l, m_j) 덩어리(가장 큰 것이 2×2)로 나누어 대각화한다. γ = 1.13×10⁻⁵ eV, β = μ_B B = 5.11γ·(B/1 T). 램 이동과 초미세 구조는 넣지 않았다.',
+    caption: '자기장 B 를 키우면 위 그래프의 세로선이 움직이고, 아래 막대가 고른 준위의 고유 벡터를 두 기저로 나눠 보여 준다. 약한 장에서는 |j, mⱼ⟩ 막대 하나가 꽉 차고(좋은 상태), 미세 구조 간격과 제이만 크기가 같아지는 1 T 근처에서 둘로 나뉘며, 센 장에서는 |mₗ, mₛ⟩ 막대 하나가 꽉 찬다 — 좋은 양자수 이름표가 끊김 없이 넘어간다. 같은 mⱼ 의 두 2p 준위는 서로 피해 가고, mⱼ 가 다른 준위는 엇갈린다. 행렬은 |l, mₗ, mₛ⟩ 기저 8개에서 미세 구조(2s₁/₂·2p₁/₂ 는 −5γ, 2p₃/₂ 는 −γ, 클렙슈–고르단 계수로 옮김)와 μ_B B(L_z + 2S_z)/ħ 를 더한 것이고, 같은 (l, mⱼ) 덩어리(가장 큰 것이 2×2)로 나누어 대각화한다. γ = 1.13×10⁻⁵ eV, β = μ_B B = 5.11γ·(B/1 T). \'약한 장 근사 겹치기\'는 랑데 g 인자로 쓴 E_fs + g_J μ_B B mⱼ, \'강한 장 근사 겹치기\'는 μ_B B(mₗ + 2mₛ) + 미세 구조 1차를 점선으로 그린다. 램 이동과 초미세 구조는 넣지 않았다.',
     init: function (api) {
       var st = { s: 0.2, log: false, sel: 1, weak: false, strong: false };
       function Bof(s) { return st.log ? Math.pow(10, -2 + s * Math.log10(500)) : 5 * s; }
       function sOf(B) { return st.log ? (Math.log10(Math.max(B, 0.01)) + 2) / Math.log10(500) : B / 5; }
-      var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.5 : 0.72; }, label: '자기장에 따른 n = 2 준위와 고른 준위의 고유 벡터 성분' });
+      var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.5 : 0.64; }, label: '자기장에 따른 n = 2 준위와 고른 준위의 고유 벡터 성분' });
       var ctx = cv.ctx;
-      var rB = api.readout('β/γ'), rE = api.readout('고른 준위 E − E₂'), rJ = api.readout('|j, m_j⟩ 순도'), rM = api.readout('|m_l, m_s⟩ 순도');
+      var rB = api.readout('β/γ'), rE = api.readout('고른 준위 E − E₂'), rJ = api.readout('|j, mⱼ⟩ 순도'), rM = api.readout('|mₗ, mₛ⟩ 순도');
       var sB = api.slider({ id: 'mj-hydrogen-n2-zeeman-b', label: '자기장 B', min: 0, max: 1, step: 0.002, value: st.s,
         format: function (v) { var B = Bof(v); return (B < 0.1 ? B.toFixed(3) : B.toFixed(2)) + ' T'; }, onInput: function (v) { st.s = v; draw(); } });
       var sS = api.slider({ id: 'mj-hydrogen-n2-zeeman-sel', label: '고른 준위(B = 0 이름)', min: 0, max: 7, step: 1, value: st.sel,
         format: function (v) { return states[v].name; }, onInput: function (v) { st.sel = v; draw(); } });
       var g = api.group();
       var bLog = api.button('B 로그 눈금', function () { var B = Bof(st.s); st.log = !st.log; bLog.setAttribute('aria-pressed', st.log ? 'true' : 'false'); sB.set(sOf(B)); }, { toggle: true, parent: g });
-      var bW = api.button('약한 장 근사 g_J μ_B B m_j', function () { st.weak = !st.weak; bW.setAttribute('aria-pressed', st.weak ? 'true' : 'false'); draw(); }, { toggle: true, parent: g });
-      var bS = api.button('강한 장 근사 μ_B B(m_l + 2m_s) + 미세 구조', function () { st.strong = !st.strong; bS.setAttribute('aria-pressed', st.strong ? 'true' : 'false'); draw(); }, { toggle: true, parent: g });
+      var bW = api.button('약한 장 근사 겹치기', function () { st.weak = !st.weak; bW.setAttribute('aria-pressed', st.weak ? 'true' : 'false'); draw(); }, { toggle: true, parent: g });
+      var bS = api.button('강한 장 근사 겹치기', function () { st.strong = !st.strong; bS.setAttribute('aria-pressed', st.strong ? 'true' : 'false'); draw(); }, { toggle: true, parent: g });
       var g2 = api.group();
       api.button('0.1 T (예제 11)', function () { sB.set(sOf(0.1)); }, { parent: g2 });
       api.button('1 T (예제 12)', function () { sB.set(sOf(1)); }, { parent: g2 });
@@ -150,15 +150,15 @@
         ctx.fillText('β = 4γ', XB(Bfs) + 3, P.y + 12);
         // 색 설명
         var ly = P.y + P.h - 8, lx = P.x + 6;
-        [['m_j +3/2', T.figRed], ['+1/2', T.figAmber], ['−1/2', T.figTeal], ['−3/2', T.figBlue]].forEach(function (q, k) { ctx.fillStyle = q[1]; ctx.fillText(q[0], lx + (k ? 22 + k * 36 : 0), ly); });
+        [['mⱼ +3/2', T.figRed], ['+1/2', T.figAmber], ['−1/2', T.figTeal], ['−3/2', T.figBlue]].forEach(function (q, k) { ctx.fillStyle = q[1]; ctx.fillText(q[0], lx + (k ? 22 + k * 36 : 0), ly); });
         ctx.fillStyle = T.figMuted; ctx.fillText('파선 2s', lx + 170, ly);
-        if (st.weak || st.strong) { ctx.textAlign = 'right'; ctx.fillText((st.weak ? '보라 점선: 약한 장 ' : '') + (st.strong ? '검은 점선: 강한 장' : ''), P.x + P.w - 4, P.y + 12); }
+        if (st.weak || st.strong) { ctx.textAlign = 'right'; ctx.fillText((st.weak ? '보라 점선: 약한 장 근사  ' : '') + (st.strong ? '검은 점선: 강한 장 근사' : ''), P.x + P.w - 4, narrow ? ly - 14 : ly); }
         // 아래 막대
         var Q = { x: P.x, y: P.y + P.h + 44, w: P.w, h: h - (P.y + P.h + 44) - 8 };
         var half = Q.w / 2 - 10;
         ctx.font = '600 12px ' + T.fontBody; ctx.fillStyle = T.figInk; ctx.textAlign = 'left';
         ctx.fillText('고른 준위: ' + S.name, Q.x, Q.y);
-        [[jc, '|j, m_j⟩ 성분 (약한 장의 이름표)', 0, T.figViolet], [mc, '|m_l, m_s⟩ 성분 (센 장의 이름표)', half + 20, T.figTeal]].forEach(function (grp) {
+        [[jc, '|j, mⱼ⟩ 성분 (약한 장의 이름표)', 0, T.figViolet], [mc, '|mₗ, mₛ⟩ 성분 (센 장의 이름표)', half + 20, T.figTeal]].forEach(function (grp) {
           var x0 = Q.x + grp[2], y0 = Q.y + 18, bh = Math.min(20, (Q.h - 30) / 2 - 6);
           ctx.font = '11px ' + T.fontBody; ctx.fillStyle = T.figMuted; ctx.textAlign = 'left'; ctx.fillText(grp[1], x0, y0);
           grp[0].forEach(function (q, k) {

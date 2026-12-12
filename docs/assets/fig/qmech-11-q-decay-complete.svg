@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" role="img" aria-labelledby="t-qmech-11-q-decay-complete d-qmech-11-q-decay-complete">
+  <title id="t-qmech-11-q-decay-complete">그림 양자역학 11-11 문제 13 풀이: 수소 n = 1~3 붕괴 도식의 완성판</title>
+  <desc id="d-qmech-11-q-decay-complete">세로축은 에너지(실제 비율). 2p→1s 6.27×10⁸ s⁻¹, 3p→1s 1.67×10⁸ s⁻¹, 3p→2s 2.25×10⁷ s⁻¹, 3s→2p 6.3×10⁶ s⁻¹, 3d→2p 6.5×10⁷ s⁻¹. 수명은 2p 1.60 ns, 3p 5.27 ns, 3s 158 ns, 3d 15.5 ns, 2s 약 0.12 s(두 광자). 발머 α 를 이루는 세 전이는 같은 색(주황)으로 묶었다. 화살표 굵기는 비율의 로그에 비례한다.</desc>
+  <style>
+    .q11dc-sink{fill:none;stroke:var(--fig-ink)}
+    .q11dc-fink{fill:var(--fig-ink);stroke:none}
+    .q11dc-tink{fill:var(--fig-ink)}
+    .q11dc-smuted{fill:none;stroke:var(--fig-muted)}
+    .q11dc-fmuted{fill:var(--fig-muted);stroke:none}
+    .q11dc-tmuted{fill:var(--fig-muted)}
+    .q11dc-sline{fill:none;stroke:var(--fig-line)}
+    .q11dc-fline{fill:var(--fig-line);stroke:none}
+    .q11dc-tline{fill:var(--fig-line)}
+    .q11dc-sblue{fill:none;stroke:var(--fig-blue)}
+    .q11dc-fblue{fill:var(--fig-blue);stroke:none}
+    .q11dc-tblue{fill:var(--fig-blue)}
+    .q11dc-sred{fill:none;stroke:var(--fig-red)}
+    .q11dc-fred{fill:var(--fig-red);stroke:none}
+    .q11dc-tred{fill:var(--fig-red)}
+    .q11dc-sgreen{fill:none;stroke:var(--fig-green)}
+    .q11dc-fgreen{fill:var(--fig-green);stroke:none}
+    .q11dc-tgreen{fill:var(--fig-green)}
+    .q11dc-samber{fill:none;stroke:var(--fig-amber)}
+    .q11dc-famber{fill:var(--fig-amber);stroke:none}
+    .q11dc-tamber{fill:var(--fig-amber)}
+    .q11dc-sviolet{fill:none;stroke:var(--fig-violet)}
+    .q11dc-fviolet{fill:var(--fig-violet);stroke:none}
+    .q11dc-tviolet{fill:var(--fig-violet)}
+    .q11dc-steal{fill:none;stroke:var(--fig-teal)}
+    .q11dc-fteal{fill:var(--fig-teal);stroke:none}
+    .q11dc-tteal{fill:var(--fig-teal)}
+    .q11dc-saccent{fill:none;stroke:var(--fig-accent)}
+    .q11dc-faccent{fill:var(--fig-accent);stroke:none}
+    .q11dc-taccent{fill:var(--fig-accent)}
+    .q11dc-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .q11dc-fsred{fill:var(--fig-soft-red);stroke:none}
+    .q11dc-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .q11dc-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .q11dc-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .q11dc-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .q11dc-fpaper{fill:var(--fig-paper)}
+    .q11dc-fpanel{fill:var(--fig-panel)}
+    .q11dc-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .q11dc-it{font-style:italic}
+    .q11dc-b{font-weight:600}
+  </style>
+  <line x1="110.0" y1="420.6" x2="200.0" y2="420.6" class="q11dc-sink" style="stroke-width:2.8"/>
+  <text x="112.0" y="438.6" class="q11dc-tink q11dc-b q11dc-halo" style="font-size:14px" text-anchor="start">1s</text>
+  <line x1="110.0" y1="134.9" x2="200.0" y2="134.9" class="q11dc-sink" style="stroke-width:2.8"/>
+  <text x="112.0" y="152.9" class="q11dc-tink q11dc-b q11dc-halo" style="font-size:14px" text-anchor="start">2s</text>
+  <line x1="290.0" y1="134.9" x2="380.0" y2="134.9" class="q11dc-sink" style="stroke-width:2.8"/>
+  <text x="378.0" y="152.9" class="q11dc-tink q11dc-b q11dc-halo" style="font-size:14px" text-anchor="end">2p</text>
+  <line x1="110.0" y1="82.0" x2="200.0" y2="82.0" class="q11dc-sink" style="stroke-width:2.8"/>
+  <text x="112.0" y="100.0" class="q11dc-tink q11dc-b q11dc-halo" style="font-size:14px" text-anchor="start">3s</text>
+  <line x1="290.0" y1="82.0" x2="380.0" y2="82.0" class="q11dc-sink" style="stroke-width:2.8"/>
+  <text x="378.0" y="100.0" class="q11dc-tink q11dc-b q11dc-halo" style="font-size:14px" text-anchor="end">3p</text>
+  <line x1="470.0" y1="82.0" x2="560.0" y2="82.0" class="q11dc-sink" style="stroke-width:2.8"/>
+  <text x="558.0" y="100.0" class="q11dc-tink q11dc-b q11dc-halo" style="font-size:14px" text-anchor="end">3d</text>
+  <text x="155.0" y="34.0" class="q11dc-tmuted" style="font-size:15px" text-anchor="middle">s (<tspan style="font-style:italic">l</tspan> = 0)</text>
+  <text x="335.0" y="34.0" class="q11dc-tmuted" style="font-size:15px" text-anchor="middle">p (<tspan style="font-style:italic">l</tspan> = 1)</text>
+  <text x="515.0" y="34.0" class="q11dc-tmuted" style="font-size:15px" text-anchor="middle">d (<tspan style="font-style:italic">l</tspan> = 2)</text>
+  <line x1="62.0" y1="52.0" x2="62.0" y2="430.6" class="q11dc-sink" style="stroke-width:1.2"/>
+  <line x1="57.0" y1="420.6" x2="62.0" y2="420.6" class="q11dc-sink" style="stroke-width:1"/>
+  <text x="54.0" y="425.6" class="q11dc-tink" style="font-size:13px" text-anchor="end">−13.6</text>
+  <line x1="57.0" y1="134.9" x2="62.0" y2="134.9" class="q11dc-sink" style="stroke-width:1"/>
+  <text x="54.0" y="139.9" class="q11dc-tink" style="font-size:13px" text-anchor="end">−3.40</text>
+  <line x1="57.0" y1="82.0" x2="62.0" y2="82.0" class="q11dc-sink" style="stroke-width:1"/>
+  <text x="54.0" y="87.0" class="q11dc-tink" style="font-size:13px" text-anchor="end">−1.51</text>
+  <text x="54.0" y="42.0" class="q11dc-tink" style="font-size:13px" text-anchor="middle">E (eV)</text>
+  <line x1="305.0" y1="136.9" x2="186.0" y2="409.5" class="q11dc-sblue" style="stroke-width:3.5269942949137887"/>
+  <polygon points="182.0,418.6 181.4,406.3 191.4,410.8" class="q11dc-fblue"/>
+  <line x1="348.0" y1="84.0" x2="202.1" y2="409.5" class="q11dc-steal" style="stroke-width:2.894988118262342"/>
+  <polygon points="198.0,418.6 197.5,406.3 207.5,410.8" class="q11dc-fteal"/>
+  <line x1="320.0" y1="84.0" x2="199.4" y2="129.4" class="q11dc-samber" style="stroke-width:1.9374007699224989"/>
+  <polygon points="190.0,132.9 198.4,123.9 202.2,134.2" class="q11dc-famber"/>
+  <line x1="150.0" y1="84.0" x2="302.4" y2="130.0" class="q11dc-samber" style="stroke-width:1.3292746043989403"/>
+  <polygon points="312.0,132.9 299.9,135.0 303.1,124.5" class="q11dc-famber"/>
+  <line x1="490.0" y1="84.0" x2="365.4" y2="129.5" class="q11dc-samber" style="stroke-width:2.4442046923071414"/>
+  <polygon points="356.0,132.9 364.4,124.0 368.2,134.3" class="q11dc-famber"/>
+  <line x1="124.0" y1="137.9" x2="124.0" y2="409.6" class="q11dc-sred" style="stroke-width:1.6;stroke-dasharray:3 4"/>
+  <polygon points="124.0,417.6 119.5,408.6 128.5,408.6" class="q11dc-fred"/>
+  <text x="132.0" y="277.8" class="q11dc-tred q11dc-halo" style="font-size:13px" text-anchor="start">두 광자</text>
+  <text x="386.0" y="139.9" class="q11dc-tink q11dc-halo" style="font-size:13px" text-anchor="start"><tspan style="font-style:italic">τ</tspan> = 1.60 ns</text>
+  <text x="386.0" y="87.0" class="q11dc-tink q11dc-halo" style="font-size:13px" text-anchor="start"><tspan style="font-style:italic">τ</tspan> = 5.27 ns</text>
+  <text x="208.0" y="153.9" class="q11dc-tink q11dc-halo" style="font-size:13px" text-anchor="start"><tspan style="font-style:italic">τ</tspan> ≈ 0.12 s</text>
+  <text x="206.0" y="87.0" class="q11dc-tink q11dc-halo" style="font-size:13px" text-anchor="start"><tspan style="font-style:italic">τ</tspan> = 158 ns</text>
+  <text x="566.0" y="87.0" class="q11dc-tink q11dc-halo" style="font-size:13px" text-anchor="start"><tspan style="font-style:italic">τ</tspan> = 15.5 ns</text>
+  <rect x="340.0" y="194.0" width="368.0" height="222.0" rx="6" class="q11dc-fpaper" style="stroke:var(--fig-line);stroke-width:1"/>
+  <line x1="352.0" y1="213.0" x2="386.0" y2="213.0" class="q11dc-sblue" style="stroke-width:3.5269942949137887"/>
+  <text x="394.0" y="218.0" class="q11dc-tink" style="font-size:13px" text-anchor="start">2p → 1s</text>
+  <text x="512.0" y="218.0" class="q11dc-tblue" style="font-size:13px" text-anchor="start">6.27×10⁸ s⁻¹ (121.6 nm)</text>
+  <line x1="352.0" y1="243.0" x2="386.0" y2="243.0" class="q11dc-steal" style="stroke-width:2.894988118262342"/>
+  <text x="394.0" y="248.0" class="q11dc-tink" style="font-size:13px" text-anchor="start">3p → 1s</text>
+  <text x="512.0" y="248.0" class="q11dc-tteal" style="font-size:13px" text-anchor="start">1.67×10⁸ s⁻¹ (102.6 nm)</text>
+  <line x1="352.0" y1="273.0" x2="386.0" y2="273.0" class="q11dc-samber" style="stroke-width:1.9374007699224989"/>
+  <text x="394.0" y="278.0" class="q11dc-tink" style="font-size:13px" text-anchor="start">3p → 2s</text>
+  <text x="512.0" y="278.0" class="q11dc-tamber" style="font-size:13px" text-anchor="start">2.25×10⁷ s⁻¹ (656 nm)</text>
+  <line x1="352.0" y1="303.0" x2="386.0" y2="303.0" class="q11dc-samber" style="stroke-width:1.3292746043989403"/>
+  <text x="394.0" y="308.0" class="q11dc-tink" style="font-size:13px" text-anchor="start">3s → 2p</text>
+  <text x="512.0" y="308.0" class="q11dc-tamber" style="font-size:13px" text-anchor="start">6.3×10⁶ s⁻¹ (656 nm)</text>
+  <line x1="352.0" y1="333.0" x2="386.0" y2="333.0" class="q11dc-samber" style="stroke-width:2.4442046923071414"/>
+  <text x="394.0" y="338.0" class="q11dc-tink" style="font-size:13px" text-anchor="start">3d → 2p</text>
+  <text x="512.0" y="338.0" class="q11dc-tamber" style="font-size:13px" text-anchor="start">6.5×10⁷ s⁻¹ (656 nm)</text>
+  <line x1="352.0" y1="363.0" x2="386.0" y2="363.0" class="q11dc-sred" style="stroke-width:1.4;stroke-dasharray:3 4"/>
+  <text x="394.0" y="368.0" class="q11dc-tink" style="font-size:13px" text-anchor="start">2s → 1s</text>
+  <text x="512.0" y="368.0" class="q11dc-tred" style="font-size:13px" text-anchor="start">두 광자, 약 8 s⁻¹</text>
+  <text x="352.0" y="398.0" class="q11dc-tamber" style="font-size:13px" text-anchor="start">주황: 발머 α (656 nm) 를 이루는 세 전이</text>
+  <text x="706.0" y="462.0" class="q11dc-tmuted" style="font-size:13px" text-anchor="end">화살표 굵기 ∝ log(비율)</text>
+</svg>

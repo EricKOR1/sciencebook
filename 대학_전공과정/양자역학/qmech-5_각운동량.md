@@ -13,7 +13,7 @@
 
 **학습 목표**
 
-1. $\hat{\mathbf L}=\hat{\mathbf r}\times\hat{\mathbf p}$ 의 교환 관계 $[\hat L_i,\hat L_j]=i\hbar\,\epsilon_{ijk}\hat L_k$ 와 벡터 연산자의 교환 관계를 유도하고, 퍼텐셜의 대칭에서 어떤 성분이 보존되는지 판정할 수 있다.
+1. $\hat{\mathbf L}=\hat{\mathbf r}\times\hat{\mathbf p}$ 의 교환 관계 $[\hat L_i,\hat L_j]=i\hbar\,\varepsilon_{ijk}\hat L_k$ 와 벡터 연산자의 교환 관계를 유도하고, 퍼텐셜의 대칭에서 어떤 성분이 보존되는지 판정할 수 있다.
 2. 교환 관계만을 가정한 일반 각운동량에서 사다리 연산자를 만들어 $j=0,\tfrac12,1,\dots$, $m=-j,\dots,j$ 와 사다리 계수 $\hbar\sqrt{j(j+1)-m(m\pm1)}$ 을 유도할 수 있다.
 3. 사다리 연산자로 $\langle J_x\rangle$, $\langle J_x^2\rangle$, 불확정성 곱을 적분 없이 계산하고 벡터 모형의 원뿔과 고전 극한을 정량적으로 설명할 수 있다.
 4. 구면 좌표의 $\hat L_z$, $\hat L_\pm$, $\hat L^2$ 를 유도하고 $\hat L_+Y_l^l=0$ 에서 구면 조화 함수를 만들며, 반정수 $l$ 이 허용되지 않는 까닭과 $Y_l^m$ 의 홀짝성을 보일 수 있다.
@@ -75,7 +75,7 @@ flowchart LR
 | 양자역학 4 「조화 진동자와 연산자 방법」 | $[\hat N,\hat a^\dagger]=\hat a^\dagger$, 노름 $\ge0$ 에서 준위의 바닥이 나온다, 행렬 원소의 적분 없는 계산 | $[\hat J_z,\hat J_\pm]=\pm\hbar\hat J_\pm$ 로 같은 사다리, 이번에는 위아래 모두 막힌다 |
 | 수학 도구 8 「편미분방정식과 특수 함수」 '르장드르 다항식과 구면 조화 함수' | 로드리게스 공식, 연관 르장드르 함수, $\lvert m\rvert\le l$, 실수 조합과 오비탈, 콘던–쇼틀리 위상 | 사다리 연산자로 구면 조화 함수를 '만들고' 위상 규약의 뜻을 이해한다 |
 | 고전역학 7 「강체의 운동」 | 관성 텐서와 주 관성 모멘트, 대칭 팽이의 자유 회전, 맛보기 '강체의 양자 회전자' | 대칭 팽이의 양자 준위 $E_{JK}$ 를 유도하고 분자에 적용 |
-| 수학 도구 9 「변분법과 텐서」 '회전 행렬', '레비-치비타 기호' | 직교 회전 행렬, $\epsilon_{ijk}$ 와 벡터 항등식 | 회전 행렬의 생성원이 각운동량 행렬과 같은 대수를 따름 |
+| 수학 도구 9 「변분법과 텐서」 '회전 행렬', '레비-치비타 기호' | 직교 회전 행렬, $\varepsilon_{ijk}$ 와 벡터 항등식 | 회전 행렬의 생성원이 각운동량 행렬과 같은 대수를 따름 |
 
 이 단원에서 궤도 각운동량은 $\hat{\mathbf L}$, 교환 관계만으로 정의한 일반 각운동량은 $\hat{\mathbf J}$ 로 쓴다. 양자수는 $l,m_l$ 과 $j,m_j$ 인데, 혼동이 없을 때는 $m$ 으로 줄인다. 분광학의 회전 양자수 $J$ 는 분자 전체의 각운동량 양자수이며, 물리화학 8처럼 회전 상수는 파수 단위의 $\tilde B=\hbar/4\pi cI$ 로 쓴다(물리화학 10은 같은 양을 $B$ 로 썼다).
 
@@ -108,22 +108,22 @@ flowchart LR
 
 ### 디딤돌 1. 레비-치비타 기호 — 벡터곱과 교환 관계를 한 줄로
 
-수학 도구 9 '레비-치비타 기호'에서 $\epsilon_{ijk}$ 를 익혔다. $(i,j,k)$ 가 $(1,2,3)$ 의 짝수 순열이면 $+1$, 홀수 순열이면 $-1$, 같은 첨자가 있으면 0이다. 반복되는 첨자는 1~3에 대해 더한다(합 규약).
+수학 도구 9 '레비-치비타 기호'에서 $\varepsilon_{ijk}$ 를 익혔다. $(i,j,k)$ 가 $(1,2,3)$ 의 짝수 순열이면 $+1$, 홀수 순열이면 $-1$, 같은 첨자가 있으면 0이다. 반복되는 첨자는 1~3에 대해 더한다(합 규약).
 
 $$
 \begin{aligned}
-(\mathbf A\times\mathbf B)_i&=\epsilon_{ijk}A_jB_k\\
-\epsilon_{ijk}\epsilon_{ilm}&=\delta_{jl}\delta_{km}-\delta_{jm}\delta_{kl}
+(\mathbf A\times\mathbf B)_i&=\varepsilon_{ijk}A_jB_k\\
+\varepsilon_{ijk}\varepsilon_{ilm}&=\delta_{jl}\delta_{km}-\delta_{jm}\delta_{kl}
 \end{aligned}
 $$
 
-이 단원에서는 $\hat L_i=\epsilon_{ijk}\hat x_j\hat p_k$ 로 쓴다. $\hat x_j$ 와 $\hat p_k$ 는 $j\ne k$ 이면 교환하고, $\epsilon_{ijk}$ 는 $j=k$ 이면 0이므로 곱의 순서를 걱정할 필요가 없다. 그래서 $\hat{\mathbf L}$ 은 에르미트 연산자이다.
+이 단원에서는 $\hat L_i=\varepsilon_{ijk}\hat x_j\hat p_k$ 로 쓴다. $\hat x_j$ 와 $\hat p_k$ 는 $j\ne k$ 이면 교환하고, $\varepsilon_{ijk}$ 는 $j=k$ 이면 0이므로 곱의 순서를 걱정할 필요가 없다. 그래서 $\hat{\mathbf L}$ 은 에르미트 연산자이다.
 
-#### 디딤 예제 1 — $\epsilon$ 두 개의 축약
+#### 디딤 예제 1 — $\varepsilon$ 두 개의 축약
 
-$\epsilon_{ijk}\epsilon_{ijm}$ 과 $\epsilon_{ijk}\epsilon_{ijk}$ 를 구하시오.
+$\varepsilon_{ijk}\varepsilon_{ijm}$ 과 $\varepsilon_{ijk}\varepsilon_{ijk}$ 를 구하시오.
 
-**풀이** 위 항등식에서 $l=j$ 로 놓으면 $\epsilon_{ijk}\epsilon_{ijm}=\delta_{jj}\delta_{km}-\delta_{jm}\delta_{kj}=3\delta_{km}-\delta_{km}=2\delta_{km}$. 다시 $m=k$ 로 놓아 더하면 $2\delta_{kk}=6$. 0이 아닌 $\epsilon_{ijk}$ 가 정확히 6개($3!$)이고 각각의 제곱이 1이라는 뜻이다.
+**풀이** 위 항등식에서 $l=j$ 로 놓으면 $\varepsilon_{ijk}\varepsilon_{ijm}=\delta_{jj}\delta_{km}-\delta_{jm}\delta_{kj}=3\delta_{km}-\delta_{km}=2\delta_{km}$. 다시 $m=k$ 로 놓아 더하면 $2\delta_{kk}=6$. 0이 아닌 $\varepsilon_{ijk}$ 가 정확히 6개($3!$)이고 각각의 제곱이 1이라는 뜻이다.
 
 ### 디딤돌 2. 교환자의 곱 규칙 — 각운동량 계산의 연장
 
@@ -181,9 +181,9 @@ $$
 
 #### 디딤 예제 4 — 세 생성원의 교환자
 
-$(A_k)_{ij}=-\epsilon_{kij}$ 로 정의하면 $A_z$ 가 위의 행렬과 같음을 확인하고, $[A_x,A_y]=A_z$ 를 성분으로 보이시오.
+$(A_k)_{ij}=-\varepsilon_{kij}$ 로 정의하면 $A_z$ 가 위의 행렬과 같음을 확인하고, $[A_x,A_y]=A_z$ 를 성분으로 보이시오.
 
-**풀이** $(A_z)_{12}=-\epsilon_{312}=-1$, $(A_z)_{21}=-\epsilon_{321}=+1$. 맞다. $[A_x,A_y]_{ij}=\epsilon_{1il}\epsilon_{2lj}-\epsilon_{2il}\epsilon_{1lj}$ 이다. $(i,j)=(1,2)$ 성분을 보자. 첫 항은 $\epsilon_{11l}=0$ 이라 0이고, 둘째 항은 $l=3$ 에서 $-\epsilon_{213}\epsilon_{132}=-(-1)(-1)=-1$. 따라서 $[A_x,A_y]_{12}=-1=(A_z)_{12}$. $(2,1)$ 성분도 같은 방법으로 $+1$ 이다. 회전 행렬의 생성원은 $[A_x,A_y]=A_z$ 를 따른다. $\hat J_k=i\hbar A_k$ 로 바꾸면 이것이 바로 $[\hat J_x,\hat J_y]=i\hbar\hat J_z$ 이다(⑤).
+**풀이** $(A_z)_{12}=-\varepsilon_{312}=-1$, $(A_z)_{21}=-\varepsilon_{321}=+1$. 맞다. $[A_x,A_y]_{ij}=\varepsilon_{1il}\varepsilon_{2lj}-\varepsilon_{2il}\varepsilon_{1lj}$ 이다. $(i,j)=(1,2)$ 성분을 보자. 첫 항은 $\varepsilon_{11l}=0$ 이라 0이고, 둘째 항은 $l=3$ 에서 $-\varepsilon_{213}\varepsilon_{132}=-(-1)(-1)=-1$. 따라서 $[A_x,A_y]_{12}=-1=(A_z)_{12}$. $(2,1)$ 성분도 같은 방법으로 $+1$ 이다. 회전 행렬의 생성원은 $[A_x,A_y]=A_z$ 를 따른다. $\hat J_k=i\hbar A_k$ 로 바꾸면 이것이 바로 $[\hat J_x,\hat J_y]=i\hbar\hat J_z$ 이다(⑤).
 
 ---
 
@@ -197,34 +197,34 @@ $(A_k)_{ij}=-\epsilon_{kij}$ 로 정의하면 $A_z$ 가 위의 행렬과 같음�
 
 $$
 \begin{aligned}
-\hat L_i&=\epsilon_{ijk}\hat x_j\hat p_k\\
+\hat L_i&=\varepsilon_{ijk}\hat x_j\hat p_k\\
 \hat L_z&=\hat x\hat p_y-\hat y\hat p_x=-i\hbar\left(x\frac{\partial}{\partial y}-y\frac{\partial}{\partial x}\right)
 \end{aligned}
 $$
 
-디딤돌 1에서 보았듯 곱 안의 두 연산자는 늘 교환하므로 $\hat L_i^\dagger=\epsilon_{ijk}\hat p_k\hat x_j=\hat L_i$, 각 성분은 에르미트이다. 먼저 위치·운동량과의 교환자를 구한다. $[\hat p_k,\hat x_l]=-i\hbar\delta_{kl}$ 이므로
+디딤돌 1에서 보았듯 곱 안의 두 연산자는 늘 교환하므로 $\hat L_i^\dagger=\varepsilon_{ijk}\hat p_k\hat x_j=\hat L_i$, 각 성분은 에르미트이다. 먼저 위치·운동량과의 교환자를 구한다. $[\hat p_k,\hat x_l]=-i\hbar\delta_{kl}$ 이므로
 
 $$
-[\hat L_i,\hat x_l]=\epsilon_{ijk}\hat x_j[\hat p_k,\hat x_l]=-i\hbar\,\epsilon_{ijl}\hat x_j=i\hbar\,\epsilon_{ilj}\hat x_j
+[\hat L_i,\hat x_l]=\varepsilon_{ijk}\hat x_j[\hat p_k,\hat x_l]=-i\hbar\,\varepsilon_{ijl}\hat x_j=i\hbar\,\varepsilon_{ilj}\hat x_j
 $$
 
-같은 계산으로 $[\hat L_i,\hat p_l]=i\hbar\,\epsilon_{ilj}\hat p_j$ 이다. 예를 들어 $[\hat L_z,\hat x]=i\hbar\hat y$, $[\hat L_z,\hat y]=-i\hbar\hat x$, $[\hat L_z,\hat z]=0$ 이다.
+같은 계산으로 $[\hat L_i,\hat p_l]=i\hbar\,\varepsilon_{ilj}\hat p_j$ 이다. 예를 들어 $[\hat L_z,\hat x]=i\hbar\hat y$, $[\hat L_z,\hat y]=-i\hbar\hat x$, $[\hat L_z,\hat z]=0$ 이다.
 
 #### 성분끼리의 교환 관계
 
-이제 $[\hat L_i,\hat L_l]$ 을 구한다. $\hat L_l=\epsilon_{lab}\hat x_a\hat p_b$ 이고 디딤돌 2의 곱 규칙을 쓰면
+이제 $[\hat L_i,\hat L_l]$ 을 구한다. $\hat L_l=\varepsilon_{lab}\hat x_a\hat p_b$ 이고 디딤돌 2의 곱 규칙을 쓰면
 
 $$
 \begin{aligned}
 [\hat L_i,\hat x_a\hat p_b]&=[\hat L_i,\hat x_a]\hat p_b+\hat x_a[\hat L_i,\hat p_b]\\
-&=i\hbar\left(\epsilon_{iac}\hat x_c\hat p_b+\epsilon_{ibc}\hat x_a\hat p_c\right)
+&=i\hbar\left(\varepsilon_{iac}\hat x_c\hat p_b+\varepsilon_{ibc}\hat x_a\hat p_c\right)
 \end{aligned}
 $$
 
-여기에 $\epsilon_{lab}$ 을 곱해 더하고 디딤돌 1의 축약 공식을 쓴다. 첫 항은 $\epsilon_{lab}\epsilon_{iac}=\delta_{bc}\delta_{li}-\delta_{bi}\delta_{lc}$ 이므로 $\delta_{il}\hat{\mathbf r}\cdot\hat{\mathbf p}-\hat x_l\hat p_i$, 둘째 항은 $\epsilon_{lab}\epsilon_{ibc}=\delta_{lc}\delta_{ai}-\delta_{li}\delta_{ac}$ 이므로 $\hat x_i\hat p_l-\delta_{il}\hat{\mathbf r}\cdot\hat{\mathbf p}$ 가 된다. $\hat{\mathbf r}\cdot\hat{\mathbf p}$ 항은 지워지고 $\hat x_i\hat p_l-\hat x_l\hat p_i=\epsilon_{ilk}\hat L_k$ 만 남는다.
+여기에 $\varepsilon_{lab}$ 을 곱해 더하고 디딤돌 1의 축약 공식을 쓴다. 첫 항은 $\varepsilon_{lab}\varepsilon_{iac}=\delta_{bc}\delta_{li}-\delta_{bi}\delta_{lc}$ 이므로 $\delta_{il}\hat{\mathbf r}\cdot\hat{\mathbf p}-\hat x_l\hat p_i$, 둘째 항은 $\varepsilon_{lab}\varepsilon_{ibc}=\delta_{lc}\delta_{ai}-\delta_{li}\delta_{ac}$ 이므로 $\hat x_i\hat p_l-\delta_{il}\hat{\mathbf r}\cdot\hat{\mathbf p}$ 가 된다. $\hat{\mathbf r}\cdot\hat{\mathbf p}$ 항은 지워지고 $\hat x_i\hat p_l-\hat x_l\hat p_i=\varepsilon_{ilk}\hat L_k$ 만 남는다.
 
 $$
-\boxed{\;[\hat L_i,\hat L_j]=i\hbar\,\epsilon_{ijk}\hat L_k\;}
+\boxed{\;[\hat L_i,\hat L_j]=i\hbar\,\varepsilon_{ijk}\hat L_k\;}
 $$
 
 곧 $[\hat L_x,\hat L_y]=i\hbar\hat L_z$ 와 그 순환($x\to y\to z\to x$)이다. 물리화학 8 '각운동량의 양자역학'에서 한 성분을 직접 전개해 얻은 결과를 세 성분 모두에 대해 한 번에 얻었다.
@@ -234,16 +234,16 @@ $$
 위의 세 결과 $[\hat L_i,\hat x_j]$, $[\hat L_i,\hat p_j]$, $[\hat L_i,\hat L_j]$ 는 모두 같은 꼴이다. 이 꼴을 따르는 세 연산자 묶음 $\hat{\mathbf V}$ 를 **벡터 연산자(vector operator)** 라 한다.
 
 $$
-[\hat L_i,\hat V_j]=i\hbar\,\epsilon_{ijk}\hat V_k
+[\hat L_i,\hat V_j]=i\hbar\,\varepsilon_{ijk}\hat V_k
 $$
 
 두 벡터 연산자의 스칼라곱 $\hat{\mathbf V}\cdot\hat{\mathbf W}=\hat V_j\hat W_j$ 는 각운동량과 교환한다.
 
 $$
-[\hat L_i,\hat V_j\hat W_j]=i\hbar\,\epsilon_{ijk}\left(\hat V_k\hat W_j+\hat V_j\hat W_k\right)=0
+[\hat L_i,\hat V_j\hat W_j]=i\hbar\,\varepsilon_{ijk}\left(\hat V_k\hat W_j+\hat V_j\hat W_k\right)=0
 $$
 
-괄호 안은 $j\leftrightarrow k$ 에 대해 대칭이고 $\epsilon_{ijk}$ 는 반대칭이므로 합이 0이다. 그래서 $\hat r^2$, $\hat p^2$, $\hat{\mathbf r}\cdot\hat{\mathbf p}$, 그리고 $\hat L^2=\hat L_x^2+\hat L_y^2+\hat L_z^2$ 이 모두 $\hat L_i$ 와 교환한다. 이런 연산자를 **스칼라 연산자**라 한다. ⑤에서 이 분류가 "회전시키면 벡터처럼 바뀌는가, 그대로인가"라는 기하학적 뜻을 가짐을 본다.
+괄호 안은 $j\leftrightarrow k$ 에 대해 대칭이고 $\varepsilon_{ijk}$ 는 반대칭이므로 합이 0이다. 그래서 $\hat r^2$, $\hat p^2$, $\hat{\mathbf r}\cdot\hat{\mathbf p}$, 그리고 $\hat L^2=\hat L_x^2+\hat L_y^2+\hat L_z^2$ 이 모두 $\hat L_i$ 와 교환한다. 이런 연산자를 **스칼라 연산자**라 한다. ⑤에서 이 분류가 "회전시키면 벡터처럼 바뀌는가, 그대로인가"라는 기하학적 뜻을 가짐을 본다.
 
 | 연산자 | 종류 | $\hat L_z$ 와의 교환자 |
 |---|---|---|
@@ -256,7 +256,7 @@ $$
 
 #### 각운동량의 보존과 양자 토크
 
-양자역학 3의 하이젠베르크 묘사에서 $d\hat A/dt=(i/\hbar)[\hat H,\hat A]$ 이다. $\hat H=\hat p^2/2m+V(\hat{\mathbf r})$ 이면 $\hat p^2$ 은 스칼라이므로 퍼텐셜 항만 남는다. $[\hat p_b,V]=-i\hbar\,\partial_bV$ 를 쓰면 $[\hat L_i,V]=\epsilon_{iab}\hat x_a[\hat p_b,V]=-i\hbar(\hat{\mathbf r}\times\nabla V)_i$ 이므로
+양자역학 3의 하이젠베르크 묘사에서 $d\hat A/dt=(i/\hbar)[\hat H,\hat A]$ 이다. $\hat H=\hat p^2/2m+V(\hat{\mathbf r})$ 이면 $\hat p^2$ 은 스칼라이므로 퍼텐셜 항만 남는다. $[\hat p_b,V]=-i\hbar\,\partial_bV$ 를 쓰면 $[\hat L_i,V]=\varepsilon_{iab}\hat x_a[\hat p_b,V]=-i\hbar(\hat{\mathbf r}\times\nabla V)_i$ 이므로
 
 $$
 \frac{d\hat{\mathbf L}}{dt}=-\frac{i}{\hbar}[\hat{\mathbf L},V]=\hat{\mathbf r}\times(-\nabla V)\equiv\hat{\mathbf r}\times\hat{\mathbf F}
@@ -289,13 +289,13 @@ $$
 
 1. $[\hat L_y,\hat z]$ 를 구하시오.
 2. (O/X) $\hat L^2$ 은 $\hat L_x$ 와 $\hat L_z$ 모두와 교환하므로, $\hat L_x$ 와 $\hat L_z$ 의 공통 고유 상태를 언제나 만들 수 있다.
-3. 빈칸: $[\hat L_i,\hat V_j]=i\hbar\epsilon_{ijk}\hat V_k$ 를 만족하는 연산자 묶음을 (    ) 연산자라 한다.
+3. 빈칸: $[\hat L_i,\hat V_j]=i\hbar\varepsilon_{ijk}\hat V_k$ 를 만족하는 연산자 묶음을 (    ) 연산자라 한다.
 4. 균일한 자기장 $B\hat{\mathbf z}$ 속 원자에서 보존되는 궤도 각운동량 성분은?
 
 <details>
 <summary>정답</summary>
 
-1. $i\hbar\hat x$ — $[\hat L_i,\hat x_l]=i\hbar\epsilon_{ilj}\hat x_j$ 에서 $i=y$, $l=z$: $\epsilon_{yzx}=1$.
+1. $i\hbar\hat x$ — $[\hat L_i,\hat x_l]=i\hbar\varepsilon_{ilj}\hat x_j$ 에서 $i=y$, $l=z$: $\varepsilon_{yzx}=1$.
 2. X — $[\hat L_x,\hat L_z]=-i\hbar\hat L_y\ne0$ 이므로 둘의 공통 고유 상태는 일반적으로 없다($l=0$ 같은 특별한 경우만 예외). $\hat L^2$ 과 한 성분만 함께 정할 수 있다.
 3. 벡터
 4. $\hat L_z$ — 계가 $z$ 축 둘레로만 대칭이다.
@@ -309,7 +309,7 @@ $$
 ①의 교환 관계를 유도할 때 쓴 것은 $\hat{\mathbf r}\times\hat{\mathbf p}$ 의 꼴이었다. 이제 거꾸로, **세 에르미트 연산자가 교환 관계를 만족한다는 사실만** 가정하고 그런 연산자를 각운동량 $\hat{\mathbf J}$ 라 부른다.
 
 $$
-[\hat J_i,\hat J_j]=i\hbar\,\epsilon_{ijk}\hat J_k,\qquad \hat J_i^\dagger=\hat J_i
+[\hat J_i,\hat J_j]=i\hbar\,\varepsilon_{ijk}\hat J_k,\qquad \hat J_i^\dagger=\hat J_i
 $$
 
 $\hat J$ 는 위치나 미분을 몰라도 된다. 궤도 각운동량 $\hat{\mathbf L}$, 「스핀과 각운동량의 덧셈」의 스핀 $\hat{\mathbf S}$, 둘의 합, 원자핵 전체의 각운동량이 모두 이 정의에 든다. 그래서 여기서 얻는 결과는 이 모든 것에 한꺼번에 성립한다. ①의 스칼라곱 논증은 교환 관계만 썼으므로 $[\hat J^2,\hat J_i]=0$ 도 그대로 성립한다. 양자역학 3 '양립하는 관측량'에 따라 $\hat J^2$ 과 한 성분(관례로 $\hat J_z$)의 공통 고유 상태를 고른다.
@@ -357,7 +357,7 @@ $\hat J_+$ 는 $m$ 을 1 올리고 $\hat J_-$ 는 1 내린다. $[\hat J^2,\hat J
 
 | | 조화 진동자 (양자역학 4) | 각운동량 (이 단원) |
 |---|---|---|
-| 기본 교환자 | $[\hat a,\hat a^\dagger]=1$ | $[\hat J_i,\hat J_j]=i\hbar\epsilon_{ijk}\hat J_k$ |
+| 기본 교환자 | $[\hat a,\hat a^\dagger]=1$ | $[\hat J_i,\hat J_j]=i\hbar\varepsilon_{ijk}\hat J_k$ |
 | 사다리 | $\hat a^\dagger$ 올림, $\hat a$ 내림 | $\hat J_+$ 올림, $\hat J_-$ 내림 |
 | 사다리의 눈금 | $[\hat N,\hat a^\dagger]=\hat a^\dagger$ (1칸 = $\hbar\omega$) | $[\hat J_z,\hat J_\pm]=\pm\hbar\hat J_\pm$ (1칸 = $\hbar$) |
 | 노름 조건 | $\langle\hat a^\dagger\hat a\rangle\ge0$ → 바닥만 있다 | $\langle\hat J_x^2+\hat J_y^2\rangle\ge0$ → 위아래 모두 막힌다 |
@@ -604,7 +604,7 @@ $$
 
 | 조건 | 결과 |
 |---|---|
-| 교환 관계 $[\hat J_i,\hat J_j]=i\hbar\epsilon_{ijk}\hat J_k$ 만 | $j=0,\tfrac12,1,\tfrac32,\dots$ |
+| 교환 관계 $[\hat J_i,\hat J_j]=i\hbar\varepsilon_{ijk}\hat J_k$ 만 | $j=0,\tfrac12,1,\tfrac32,\dots$ |
 | 여기에 $\hat{\mathbf J}=\hat{\mathbf r}\times\hat{\mathbf p}$, 파동 함수가 공간의 한 값 함수 | $l=0,1,2,\dots$ 만 |
 | 공간 좌표에 의존하지 않는 내부 자유도 | 반정수가 실현될 수 있다 → 스핀 (「스핀과 각운동량의 덧셈」) |
 
@@ -791,7 +791,7 @@ $j=\tfrac12$ 이면 같은 방법으로 $2\times2$ 행렬이 나온다. 계수�
 
 #### 직교 기저와 구면 기저
 
-$j=1$ 은 보통의 3차원 벡터와 같은 것이다. 디딤 예제 4의 회전 생성원 $A_k$ 에 $i\hbar$ 를 곱한 행렬 $(\hat L_k)_{ab}=-i\hbar\,\epsilon_{kab}$ 은 직교 기저 $(\hat{\mathbf x},\hat{\mathbf y},\hat{\mathbf z})$ 에서 쓴 $j=1$ 각운동량이고, $e^{-i\phi\hat L_z/\hbar}$ 를 계산하면 정확히 회전 행렬 $R_z(\phi)$ 가 된다. 두 기저는
+$j=1$ 은 보통의 3차원 벡터와 같은 것이다. 디딤 예제 4의 회전 생성원 $A_k$ 에 $i\hbar$ 를 곱한 행렬 $(\hat L_k)_{ab}=-i\hbar\,\varepsilon_{kab}$ 은 직교 기저 $(\hat{\mathbf x},\hat{\mathbf y},\hat{\mathbf z})$ 에서 쓴 $j=1$ 각운동량이고, $e^{-i\phi\hat L_z/\hbar}$ 를 계산하면 정확히 회전 행렬 $R_z(\phi)$ 가 된다. 두 기저는
 
 $$
 \lvert1,\pm1\rangle\leftrightarrow\mp\frac{\hat{\mathbf x}\pm i\hat{\mathbf y}}{\sqrt2},\qquad \lvert1,0\rangle\leftrightarrow\hat{\mathbf z}
@@ -1034,7 +1034,7 @@ $[\hat a_i,\hat a_j^\dagger]=\delta_{ij}$ 만으로 이 셋이 각운동량 교�
 
 | 주제 | 학부 (이 단원) | 대학원·연구 |
 |---|---|---|
-| 교환 관계 | $[\hat J_i,\hat J_j]=i\hbar\epsilon_{ijk}\hat J_k$, 회전의 2차 전개로 본 기원 | 리 대수와 그 표현론, SU(2)·SO(3) |
+| 교환 관계 | $[\hat J_i,\hat J_j]=i\hbar\varepsilon_{ijk}\hat J_k$, 회전의 2차 전개로 본 기원 | 리 대수와 그 표현론, SU(2)·SO(3) |
 | 회전 | 한 축 둘레 회전, $d^1(\beta)$ | 오일러 각의 $D^j(\alpha,\beta,\gamma)$, 직교성과 덧셈 정리 |
 | 행렬 원소 | 사다리 계수로 직접 계산 | 위그너–에카르트 정리, 텐서 연산자 |
 | 분자 회전 | 강체 회전자, 원심력 뒤틀림, 대칭 팽이 | 비대칭 팽이, 회전–진동 상호작용, 초미세 구조 |
@@ -1140,7 +1140,7 @@ $[\hat a_i,\hat a_j^\dagger]=\delta_{ij}$ 만으로 이 셋이 각운동량 교�
 **정답** (1) $i\hbar(\hat y^2-\hat x^2)$ (2) $i\hbar\hat p_z$ (3) 0
 
 (1) $[\hat L_z,\hat x]\hat y+\hat x[\hat L_z,\hat y]=i\hbar\hat y^2-i\hbar\hat x^2$. $xy$ 는 $z$ 축 둘레 회전에서 $x^2-y^2$ 과 섞인다($\mathrm d_{xy}$ 와 $\mathrm d_{x^2-y^2}$ 이 같은 $\lvert m\rvert=2$ 의 실수 조합인 까닭).
-(2) $[\hat L_i,\hat p_l]=i\hbar\epsilon_{ilj}\hat p_j$ 에서 $\epsilon_{xyz}=1$.
+(2) $[\hat L_i,\hat p_l]=i\hbar\varepsilon_{ilj}\hat p_j$ 에서 $\varepsilon_{xyz}=1$.
 (3) $\hat r^2$ 은 스칼라 연산자이다.
 
 </details>
@@ -1365,7 +1365,7 @@ $\beta=\pi$ 에서 $\cos\beta=-1$, $\sin\beta=0$ 이므로 $d^1(\pi)$ 는 반대
 
 ### 핵심 요약
 
-- 궤도 각운동량 $\hat L_i=\epsilon_{ijk}\hat x_j\hat p_k$ 는 $[\hat L_i,\hat L_j]=i\hbar\epsilon_{ijk}\hat L_k$ 를 따르고, $\hat{\mathbf r}$, $\hat{\mathbf p}$, $\hat{\mathbf L}$ 은 벡터 연산자, $\hat r^2$, $\hat p^2$, $\hat L^2$ 은 스칼라 연산자이다.
+- 궤도 각운동량 $\hat L_i=\varepsilon_{ijk}\hat x_j\hat p_k$ 는 $[\hat L_i,\hat L_j]=i\hbar\varepsilon_{ijk}\hat L_k$ 를 따르고, $\hat{\mathbf r}$, $\hat{\mathbf p}$, $\hat{\mathbf L}$ 은 벡터 연산자, $\hat r^2$, $\hat p^2$, $\hat L^2$ 은 스칼라 연산자이다.
 - $d\hat{\mathbf L}/dt=\hat{\mathbf r}\times\hat{\mathbf F}$: 퍼텐셜의 회전 대칭이 보존되는 성분을 정한다.
 - 교환 관계만으로 정의한 $\hat{\mathbf J}$ 에서 사다리 $\hat J_\pm=\hat J_x\pm i\hat J_y$ 는 $m$ 을 한 칸씩 바꾸고, 위아래가 막힌 사다리에서 $j=0,\tfrac12,1,\dots$, $m=-j,\dots,j$ 가 나온다.
 - 사다리 계수 $\hbar\sqrt{j(j+1)-m(m\pm1)}$ 이 모든 행렬 원소를 정한다. $\langle J_x^2\rangle=\tfrac12[j(j+1)-m^2]\hbar^2$, 최소 불확정 상태는 $m=\pm j$, 원뿔 반각 $\tan\theta=1/\sqrt j$.
@@ -1377,7 +1377,7 @@ $\beta=\pi$ 에서 $\cos\beta=-1$, $\sin\beta=0$ 이므로 $d^1(\pi)$ 는 반대
 
 | 주요 식 | 쓰임 |
 |---|---|
-| $[\hat J_i,\hat J_j]=i\hbar\epsilon_{ijk}\hat J_k$ | 각운동량의 정의 |
+| $[\hat J_i,\hat J_j]=i\hbar\varepsilon_{ijk}\hat J_k$ | 각운동량의 정의 |
 | $[\hat J_z,\hat J_\pm]=\pm\hbar\hat J_\pm$, $\hat J_\mp\hat J_\pm=\hat J^2-\hat J_z^2\mp\hbar\hat J_z$ | 사다리 대수 |
 | $\hat J_\pm\lvert j,m\rangle=\hbar\sqrt{j(j+1)-m(m\pm1)}\lvert j,m\pm1\rangle$ | 행렬 원소 |
 | $\sigma_{J_x}\sigma_{J_y}\ge\tfrac{\hbar}{2}\lvert\langle J_z\rangle\rvert$ | 각운동량의 불확정성 |
@@ -1390,10 +1390,10 @@ $\beta=\pi$ 에서 $\cos\beta=-1$, $\sin\beta=0$ 이므로 $d^1(\pi)$ 는 반대
 
 | 용어 | 뜻 |
 |---|---|
-| 각운동량(angular momentum) 연산자 | $[\hat J_i,\hat J_j]=i\hbar\epsilon_{ijk}\hat J_k$ 를 만족하는 세 에르미트 연산자, 회전의 생성원 |
+| 각운동량(angular momentum) 연산자 | $[\hat J_i,\hat J_j]=i\hbar\varepsilon_{ijk}\hat J_k$ 를 만족하는 세 에르미트 연산자, 회전의 생성원 |
 | 궤도 각운동량 | $\hat{\mathbf L}=\hat{\mathbf r}\times\hat{\mathbf p}$, 공간 운동에서 오는 각운동량. $l$ 은 정수만 |
-| 레비-치비타 기호 | 순열의 부호 $\epsilon_{ijk}$, 벡터곱과 교환 관계를 한 줄로 쓰게 한다 |
-| 벡터 연산자 | $[\hat J_i,\hat V_j]=i\hbar\epsilon_{ijk}\hat V_k$ 를 만족해 회전에서 벡터처럼 바뀌는 연산자 |
+| 레비-치비타 기호 | 순열의 부호 $\varepsilon_{ijk}$, 벡터곱과 교환 관계를 한 줄로 쓰게 한다 |
+| 벡터 연산자 | $[\hat J_i,\hat V_j]=i\hbar\varepsilon_{ijk}\hat V_k$ 를 만족해 회전에서 벡터처럼 바뀌는 연산자 |
 | 스칼라 연산자 | 각운동량과 교환해 회전에 불변인 연산자 |
 | 사다리 연산자(ladder operator) | $\hat J_\pm=\hat J_x\pm i\hat J_y$, $m$ 을 한 칸 올리거나 내린다 |
 | 사다리 계수 | $\hbar\sqrt{j(j+1)-m(m\pm1)}$ |

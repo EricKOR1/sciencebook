@@ -167,10 +167,10 @@
       function bmin() { return Math.max(0.01, Math.ceil(9 * st.c * st.c / 16 * 1000) / 1000); }
       var sS = api.slider({ id: 'mj-perturbation-vs-exact-s', label: '턱 높이 V₀/E₁', min: 0, max: 15, step: 0.1, value: st.u,
         format: function (v) { return v.toFixed(st.sys === 'well' ? 1 : 3); },
-        onInput: function (v) { if (st.sys === 'well') st.u = v; else { st.beta = Math.max(v, bmin()); } draw(); } });
+        onInput: function (v) { if (st.sys === 'well') st.u = v; else { st.beta = Math.max(v, bmin()); if (v < st.beta) { sS.input.value = st.beta; sS.input.parentNode.querySelector('output').textContent = st.beta.toFixed(3); } } draw(); } });
       var sC = api.slider({ id: 'mj-perturbation-vs-exact-c', label: '3차 계수 c (진동자)', min: -0.3, max: 0.3, step: 0.01, value: 0,
         format: function (v) { return (v < 0 ? '−' : '') + Math.abs(v).toFixed(2); },
-        onInput: function (v) { st.c = v; if (st.beta < bmin()) { st.beta = bmin(); sS.input.value = st.beta; } draw(); } });
+        onInput: function (v) { st.c = v; if (st.sys === 'osc' && st.beta < bmin()) { st.beta = bmin(); sS.input.value = st.beta; sS.input.parentNode.querySelector('output').textContent = st.beta.toFixed(3); } draw(); } });
       var sK = api.slider({ id: 'mj-perturbation-vs-exact-k', label: '준위', min: 0, max: 5, step: 1, value: 0,
         format: function (v) { return 'n = ' + (st.sys === 'well' ? v + 1 : v); }, onInput: function (v) { st.k = v; draw(); } });
       var g1 = api.group();
@@ -249,7 +249,7 @@
         ctx.save(); ctx.beginPath(); ctx.rect(L.x, L.y, L.w, L.h); ctx.clip();
         sets.forEach(function (S) {
           ctx.strokeStyle = colorOf[S[0]]; ctx.setLineDash(S[1]); ctx.lineWidth = S[2]; ctx.beginPath();
-          samples.forEach(function (p, j) { var yv = Y(sol.exact) - amp * S[3](p[1]) * (st.sys === 'well' ? 0.7 : 1.2); if (j) ctx.lineTo(X(p[0]), yv); else ctx.moveTo(X(p[0]), yv); });
+          samples.forEach(function (p, j) { var yv = Y(sol.exact + amp * S[3](p[1]) * (st.sys === "well" ? 0.7 : 1.2)); if (j) ctx.lineTo(X(p[0]), yv); else ctx.moveTo(X(p[0]), yv); });
           ctx.stroke();
         });
         ctx.restore(); ctx.setLineDash([]);

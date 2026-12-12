@@ -4,7 +4,7 @@
    u(r) = r j_l(βr/a) 를 0 ≤ r ≤ a 에서 정규화(∫u² dr = 1, r 은 a 단위). 전자(m_e)라면 E = 0.0381 eV·nm² × β²/a². */
 Sims.register('mj-spherical-well', {
   title: '무한 구형 우물 — 구면 베셀 함수의 영점이 준위를 정한다',
-  caption: 'l 과 N 을 바꿔 보자. 위 그래프는 j_l(x) 와 그 영점(점)이고, 칠한 구간 0 ≤ x ≤ ka 의 끝이 N 번째 영점 β_Nl 에 걸려야 벽 r = a 에서 파동 함수가 0 이 된다. 가운데는 그때의 u(r) = r j_l(β r/a)(파랑)와 |u|²(회색)로 마디가 N − 1 개이고, 회색 점선 r^(l+1) 처럼 l 이 클수록 원점 근처가 눌려 있다(원심 장벽). 오른쪽 사다리는 E/E_1s ≤ 12 인 준위를 l 별로 그리고, 낮은 준위부터 스핀까지 센 누적 수 2(2l+1) 를 더해 적었다. 반지름 a 는 모든 준위를 1/a² 로 함께 옮길 뿐 순서는 바꾸지 않는다(읽기 값은 질량 m_e 인 입자로 계산한 예).',
+  caption: 'l 과 N 을 바꿔 보자. 위 그래프는 j_l(x) 와 그 영점(점)이고, 칠한 구간 0 ≤ x ≤ ka 의 끝이 N 번째 영점 β_Nl 에 걸려야 벽 r = a 에서 파동 함수가 0 이 된다. 가운데는 그때의 u(r) = r j_l(β r/a)(파랑)와 |u|²(회색)로 마디가 N − 1 개이고, 회색 점선 r^(l+1) 처럼 l 이 클수록 원점 근처가 눌려 있다(원심 장벽). 오른쪽 사다리는 E/E_1s ≤ 12 인 준위를 l 별로 그리고, 각 준위 위에 낮은 준위부터 스핀까지 센 누적 상태 수(2(2l+1) 씩 더한 값)를 적었다. 반지름 a 는 모든 준위를 1/a² 로 함께 옮길 뿐 순서는 바꾸지 않는다(읽기 값은 질량 m_e 인 입자로 계산한 예).',
   init: function (api) {
     var LN = 'spdfghi';
     var st = { l: 0, N: 1, a: 1.0 };
@@ -92,25 +92,24 @@ Sims.register('mj-spherical-well', {
       hl(T.figInk, X2(1), G2.y, X2(1), G2.y + G2.h, 3);
       ctx.fillStyle = T.figInk; ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'left';
       ctx.fillText('u(r) = r j' + sub(st.l) + '(βr/a)', G2.x + 6, G2.y + 15);
-      ctx.fillStyle = T.figMuted; ctx.fillText('점선: r^' + (st.l + 1) + ' (원점 근처)', G2.x + 6, G2.y + 31);
+      ctx.fillStyle = T.figMuted; ctx.fillText('점선: r^' + (st.l + 1) + ' (원점 근처)', G2.x + 6, G2.y + G2.h - 8);
       ctx.textAlign = 'right'; ctx.fillStyle = T.figInk; ctx.fillText('벽 r = a', X2(1) - 6, G2.y + G2.h - 8);
       ticksX(T, G2, 1, 4, X2, 'r / a');
       // 오른쪽: 사다리
-      var cw = G3.w / 7.6, Y3 = function (v) { return G3.y + G3.h - 6 - v / 12.3 * (G3.h - 12); };
+      var cw = G3.w / 7, Y3 = function (v) { return G3.y + G3.h - 6 - v / 12.3 * (G3.h - 12); };
       frame(T, G3);
       ctx.font = '11px ' + T.fontMono; ctx.textAlign = 'center'; ctx.fillStyle = T.figInk;
       for (var l = 0; l <= 6; l++) ctx.fillText(LN[l], G3.x + cw * (l + 0.5), G3.y + G3.h + 13);
       ctx.textAlign = 'left'; ctx.fillText('E/E_1s', G3.x + 2, G3.y - 8);
-      ctx.textAlign = 'right'; ctx.fillStyle = T.figMuted; ctx.fillText('누적', G3.x + G3.w - 2, G3.y - 8);
+      ctx.textAlign = 'right'; ctx.fillStyle = T.figMuted; ctx.fillText('수: 누적 상태 수', G3.x + G3.w - 2, G3.y - 8);
       [0, 3, 6, 9, 12].forEach(function (v) { ctx.textAlign = 'right'; ctx.fillStyle = T.figMuted; ctx.fillText(v, G3.x - 3, Y3(v) + 4); });
       var sel = null;
       levels.forEach(function (q) {
         var on = q.l === st.l && q.N === st.N; if (on) sel = q;
         var x0 = G3.x + cw * (q.l + 0.12), x1 = G3.x + cw * (q.l + 0.88), y = Y3(q.r);
         hl(on ? T.figRed : T.figBlue, x0, y, x1, y, on ? 3.4 : 2.4);
-        ctx.setLineDash([1, 3]); hl(T.rule, x1, y, G3.x + cw * 7.05, y, 1); ctx.setLineDash([]);
-        ctx.fillStyle = on ? T.figRed : T.figInk; ctx.font = (on ? '600 ' : '') + '11px ' + T.fontMono; ctx.textAlign = 'right';
-        ctx.fillText(q.cum, G3.x + G3.w - 3, y + 4);
+        ctx.fillStyle = on ? T.figRed : T.figInk; ctx.font = (on ? '600 ' : '') + '10px ' + T.fontMono; ctx.textAlign = 'center';
+        ctx.fillText(q.cum, (x0 + x1) / 2, y - 4);
       });
       var ratio = (beta / B1) * (beta / B1);
       if (!sel) { ctx.fillStyle = T.figRed; ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'center'; ctx.fillText('선택한 준위는 위로 벗어남', G3.x + G3.w / 2, G3.y + 14); }

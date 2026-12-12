@@ -194,7 +194,8 @@ Sims.register('mj-two-state-negative-temperature', {
         ctx.fillStyle = T.figInk; ctx.strokeStyle = T.figPaper; ctx.lineWidth = 2;
         ctx.beginPath(); ctx.arc(X(uu), py, 6, 0, 7); ctx.fill(); ctx.stroke();
         var off = (isFinite(cy) && cy >= d.yr[0] && cy <= d.yr[1]) ? '' : (cy > 0 ? ' ↑ 범위 밖' : ' ↓ 범위 밖');
-        if (off) { ctx.fillStyle = T.figInk; ctx.font = '11px ' + T.fontBody; ctx.textAlign = uu > 0 ? 'right' : 'left'; ctx.fillText(off, X(uu) + (uu > 0 ? -8 : 8), py + (cy > 0 ? 12 : -4)); }
+        if (k === 2 && b === 0) off = '±∞';   // U = 0: 「범위 밖」 대신 ±∞ 를 왼쪽에 적어 「음의 온도」 글자와 겹치지 않게
+        if (off) { ctx.fillStyle = T.figInk; ctx.font = '11px ' + T.fontBody; ctx.textAlign = uu >= 0 ? 'right' : 'left'; ctx.fillText(off, X(uu) + (uu >= 0 ? -8 : 8), py + (cy > 0 ? 12 : -4)); }
       });
       ctx.fillStyle = T.figRed; ctx.font = '600 12px ' + T.fontBody; ctx.textAlign = 'center';
       ctx.fillText('음의 온도', X(0.5), defs[2].y0 + 14);

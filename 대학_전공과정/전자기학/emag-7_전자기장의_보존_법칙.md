@@ -77,7 +77,7 @@ flowchart LR
 
 **Q2.** 감은 수 밀도 $n$, 반지름 $R$, 길이 $l$인 긴 솔레노이드에 전류 $I$가 흐른다. 내부 자기장의 에너지 밀도 $B^2/2\mu_0$를 부피에 대해 적분한 값이 $\frac{1}{2}LI^2$($L = \mu_0n^2\pi R^2l$)과 같음을 보이시오.
 
-**Q3.** 레비-치비타 기호로 $(\mathbf{A}\times\mathbf{B})_i = \epsilon_{ijk}A_jB_k$이다. 항등식 $\epsilon_{ijk}\epsilon_{imn} = \delta_{jm}\delta_{kn} - \delta_{jn}\delta_{km}$을 써서 $\mathbf{A}\times(\mathbf{B}\times\mathbf{C}) = \mathbf{B}(\mathbf{A}\cdot\mathbf{C}) - \mathbf{C}(\mathbf{A}\cdot\mathbf{B})$를 보이시오.
+**Q3.** 레비-치비타 기호로 $(\mathbf{A}\times\mathbf{B})_i = \varepsilon_{ijk}A_jB_k$이다. 항등식 $\varepsilon_{ijk}\varepsilon_{imn} = \delta_{jm}\delta_{kn} - \delta_{jn}\delta_{km}$을 써서 $\mathbf{A}\times(\mathbf{B}\times\mathbf{C}) = \mathbf{B}(\mathbf{A}\cdot\mathbf{C}) - \mathbf{C}(\mathbf{A}\cdot\mathbf{B})$를 보이시오.
 
 **Q4.** 세기 $I$인 빛이 완전히 흡수되는 면에 수직으로 비칠 때와 완전히 반사되는 면에 수직으로 비칠 때의 복사압을 쓰고, 두 값이 다른 까닭을 운동량 변화로 설명하시오.
 
@@ -88,7 +88,7 @@ flowchart LR
 
 **Q2.** $B = \mu_0nI$이므로 $\dfrac{B^2}{2\mu_0}\times\pi R^2l = \dfrac{\mu_0n^2I^2}{2}\pi R^2l = \dfrac{1}{2}(\mu_0n^2\pi R^2l)I^2 = \dfrac{1}{2}LI^2$.
 
-**Q3.** $[\mathbf{A}\times(\mathbf{B}\times\mathbf{C})]_i = \epsilon_{ijk}A_j\epsilon_{kmn}B_mC_n = \epsilon_{kij}\epsilon_{kmn}A_jB_mC_n = (\delta_{im}\delta_{jn} - \delta_{in}\delta_{jm})A_jB_mC_n = B_i(A_jC_j) - C_i(A_jB_j)$. ($\epsilon_{ijk} = \epsilon_{kij}$는 순환 대칭.)
+**Q3.** $[\mathbf{A}\times(\mathbf{B}\times\mathbf{C})]_i = \varepsilon_{ijk}A_j\varepsilon_{kmn}B_mC_n = \varepsilon_{kij}\varepsilon_{kmn}A_jB_mC_n = (\delta_{im}\delta_{jn} - \delta_{in}\delta_{jm})A_jB_mC_n = B_i(A_jC_j) - C_i(A_jB_j)$. ($\varepsilon_{ijk} = \varepsilon_{kij}$는 순환 대칭.)
 
 **Q4.** 흡수면 $I/c$, 반사면 $2I/c$. 빛이 나르는 운동량 흐름은 $I/c$(단위 넓이·단위 시간당)이다. 흡수면은 그 운동량을 받아 멈추게 하고, 반사면은 운동량을 뒤집어 돌려보내므로 운동량 변화가 2배이다. STEP 3 ⑧에서 이 결과를 변형력 텐서로 유도한다.
 
@@ -103,12 +103,12 @@ flowchart LR
 수학 도구 9 '지표 표기와 합 규약'에서 익힌 규칙을 되짚자. 같은 지표가 한 항에 두 번 나오면 1부터 3까지 더한다($A_iB_i = \mathbf{A}\cdot\mathbf{B}$). $\partial_i \equiv \partial/\partial x_i$로 쓰면
 
 $$
-(\nabla\times\mathbf{A})_i = \epsilon_{ijk}\partial_jA_k,
+(\nabla\times\mathbf{A})_i = \varepsilon_{ijk}\partial_jA_k,
 \qquad
 \nabla\cdot\mathbf{A} = \partial_iA_i
 $$
 
-이고, 레비-치비타 기호의 축약 $\epsilon_{kij}\epsilon_{kmn} = \delta_{im}\delta_{jn} - \delta_{in}\delta_{jm}$ 하나로 거의 모든 벡터 항등식이 몇 줄 안에 증명된다. 이 단원에서 쓰는 항등식은 다음 셋이다.
+이고, 레비-치비타 기호의 축약 $\varepsilon_{kij}\varepsilon_{kmn} = \delta_{im}\delta_{jn} - \delta_{in}\delta_{jm}$ 하나로 거의 모든 벡터 항등식이 몇 줄 안에 증명된다. 이 단원에서 쓰는 항등식은 다음 셋이다.
 
 | 항등식 | 쓰이는 곳 |
 |---|---|
@@ -125,7 +125,7 @@ $\mathbf{E}\times(\nabla\times\mathbf{E}) = \frac{1}{2}\nabla(E^2) - (\mathbf{E}
 $$
 \begin{aligned}
 [\mathbf{E}\times(\nabla\times\mathbf{E})]_i
-&= \epsilon_{ijk}E_j\,\epsilon_{kmn}\partial_mE_n \\
+&= \varepsilon_{ijk}E_j\,\varepsilon_{kmn}\partial_mE_n \\
 &= (\delta_{im}\delta_{jn} - \delta_{in}\delta_{jm})E_j\partial_mE_n \\
 &= E_j\partial_iE_j - E_j\partial_jE_i
 \end{aligned}

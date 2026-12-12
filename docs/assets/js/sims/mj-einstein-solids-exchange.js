@@ -31,7 +31,7 @@ Sims.register('mj-einstein-solids-exchange', {
       var N = st.NA + st.NB, i;
       n = new Int32Array(N);
       if (st.start === 'A') { for (i = 0; i < st.q; i++) n[i % st.NA]++; qA = st.q; }
-      else { for (i = 0; i < st.q; i++) n[i % N]++; qA = 0; for (i = 0; i < st.NA; i++) qA += n[i]; }
+      else { for (i = 0; i < st.q; i++) n[Math.floor(i * N / st.q)]++; qA = 0; for (i = 0; i < st.NA; i++) qA += n[i]; }
       st.steps = 0; carry = 0;
       hist = new Float64Array(st.q + 1); histN = 0;
       traj = [[0, qA]];
@@ -39,7 +39,7 @@ Sims.register('mj-einstein-solids-exchange', {
     }
     function clearHist() { hist = new Float64Array(st.q + 1); histN = 0; }
     function advance(k) {
-      var N = st.NA + st.NB, NA = st.NA;
+      var N = st.NA + st.NB, NA = st.NA, every = Math.max(1, Math.floor(k / 300)), s0 = st.steps;
       for (var s = 0; s < k; s++) {
         var i = (rnd() * N) | 0;
         if (n[i] > 0) {
@@ -49,6 +49,7 @@ Sims.register('mj-einstein-solids-exchange', {
           if (j < NA) qA++;
         }
         hist[qA] += 1; histN++;
+        if (k > 300 && s % every === every - 1 && s < k - 1) traj.push([s0 + s + 1, qA]);   // 「한꺼번에 진행」도 궤적을 이어 그린다
       }
       st.steps += k;
       var last = traj[traj.length - 1];
@@ -63,6 +64,9 @@ Sims.register('mj-einstein-solids-exchange', {
     var rS = api.readout('이론 σ, σ/q ');
     var rT = api.readout('k_BT_A/ε, k_BT_B/ε ');
     var rN = api.readout('걸음 수 ');
+    /* 이론 평균·σ 는 탐구 활동 A 결과표의 칸 값이므로 처음에는 숨기고 「이론값 보기」로 연다 */
+    var theoSp = [api.readouts.children[1], api.readouts.children[2]];
+    theoSp.forEach(function (e) { e.style.display = 'none'; });
 
     var g = api.group();
     var bPlay = api.button('일시 정지', function () {
@@ -70,6 +74,11 @@ Sims.register('mj-einstein-solids-exchange', {
     }, { primary: true, parent: g });
     api.button('한꺼번에 진행', function () { advance(Math.max(20000, 50 * (st.NA + st.NB))); draw(); }, { parent: g });
     api.button('히스토그램 지우기', function () { clearHist(); draw(); }, { parent: g });
+    var bTh = api.button('이론값 보기', function () {
+      var on = bTh.getAttribute('aria-pressed') !== 'true';
+      bTh.setAttribute('aria-pressed', on ? 'true' : 'false'); bTh.textContent = on ? '이론값 숨기기' : '이론값 보기';
+      theoSp.forEach(function (e) { e.style.display = on ? '' : 'none'; });
+    }, { toggle: true, pressed: false, parent: g });
     var g2 = api.group();
     var bA = api.button('처음: 모두 A에', function () { st.start = 'A'; restart(); }, { toggle: true, pressed: true, parent: g2 });
     var bE = api.button('처음: 고르게 나누기', function () { st.start = 'E'; restart(); }, { toggle: true, pressed: false, parent: g2 });
@@ -91,8 +100,11 @@ Sims.register('mj-einstein-solids-exchange', {
       format: function (v) { var s = Math.pow(10, v); return s >= 1e6 ? (s / 1e6).toFixed(1) + '백만' : s >= 1e4 ? Math.round(s / 1e4) + '만' : String(Math.round(s)); },
       onInput: function (v) { st.speed = v; } });
 
-    function setAll(a, b, q) { st.NA = a; st.NB = b; st.q = q;
-      sNA.set(Math.log10(a)); sNB.set(Math.log10(b)); sQ.set(Math.log10(q)); restart(); }
+    function setAll(a, b, q) {   // 슬라이더 눈금(0.001)에 맞춰지면 900 → 899 처럼 어긋나므로 값을 다시 정확히 넣는다
+      sNA.set(Math.log10(a)); sNB.set(Math.log10(b)); sQ.set(Math.log10(q));
+      st.NA = a; st.NB = b; st.q = q;
+      [['na', a], ['nb', b], ['q', q]].forEach(function (z) { var o = api.controls.querySelector('output[for="' + P + '-' + z[0] + '"]'); if (o) o.textContent = String(z[1]); });
+      restart(); }
     function restart() {
       bA.setAttribute('aria-pressed', st.start === 'A' ? 'true' : 'false'); bE.setAttribute('aria-pressed', st.start === 'E' ? 'true' : 'false');
       reset(); draw();
@@ -141,6 +153,7 @@ Sims.register('mj-einstein-solids-exchange', {
         var x = x0 + (inA ? col : best.ca + 0.6 + col) * c, y = y0 + row * c;
         var a = n[i] === 0 ? 0 : 0.18 + 0.82 * Math.min(1, n[i] / (2.5 * avg));
         ctx.fillStyle = T.figPanel; ctx.fillRect(x + 0.5, y + 0.5, c - 1, c - 1);
+        if (c >= 4) { ctx.strokeStyle = T.rule; ctx.lineWidth = 1; ctx.strokeRect(x + 1, y + 1, c - 2, c - 2); }
         if (a > 0) { ctx.globalAlpha = a; ctx.fillStyle = inA ? T.figBlue : T.figAmber; ctx.fillRect(x + 0.5, y + 0.5, c - 1, c - 1); ctx.globalAlpha = 1; }
         if (showNum && n[i] > 0) { ctx.fillStyle = a > 0.55 ? T.figPaper : T.figInk; ctx.font = Math.min(13, c * 0.6) + 'px ' + T.fontMono; ctx.fillText(String(n[i]), x + c / 2, y + c / 2 + 4); }
       }

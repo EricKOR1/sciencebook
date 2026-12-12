@@ -9,7 +9,7 @@ Sims.register('mj-langmuir-lattice-gas', {
     var KB = 1.380649e-23, EV = 1.602176634e-19, HBAR = 1.054571817e-34, U = 1.66053907e-27, M_XE = 131.3 * U;
     var L = 20, M = L * L;
     var s = new Uint8Array(M);
-    var st = { T: 180, eps: -0.30, lp: 3.5, Jon: false, J: -0.02, run: !api.reduced };
+    var st = { T: 180, eps: -0.30, lp: 3.5, Jon: false, J: -0.01, run: !api.reduced };
     var hist = [], samples = [], pts = [], burn = 0, scan = null;
     var gas = [];
     for (var g = 0; g < 40; g++) gas.push({ x: Math.random(), y: Math.random(), vx: Math.random() - 0.5, vy: Math.random() - 0.5 });

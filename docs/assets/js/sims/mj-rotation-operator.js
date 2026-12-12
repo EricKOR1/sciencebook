@@ -172,7 +172,7 @@ Sims.register('mj-rotation-operator', {
       var T = api.tokens(), W = cv.w, H = cv.h;
       ctx.clearRect(0, 0, W, H);
       var narrow = W < 560, bw = narrow ? W : W * 0.62;
-      var L = 40, Rr = bw - 10, Tp = 30, B = narrow ? H * 0.52 : H - 30;
+      var L = 40, Rr = bw - 10, Tp = 44, B = narrow ? H * 0.52 : H - 30;
       ctx.font = '600 13px ' + T.fontBody; ctx.fillStyle = T.figInk; ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic';
       ctx.fillText('돌린 상태의 성분 확률 |⟨' + (st.j === 0.5 ? '½' : st.j) + ', m′|Û|ψ₀⟩|²', L - 30, 18);
       ctx.strokeStyle = T.figLine; ctx.lineWidth = 1;

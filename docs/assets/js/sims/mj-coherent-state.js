@@ -161,12 +161,12 @@ Sims.register('mj-coherent-state', {
         ctx.fillStyle = T.figBlue; ctx.beginPath(); ctx.arc(qx(S.x), qy(S.p), 2.2, 0, 7); ctx.fill();
         txt('위상 공간', Pq.x + 6, Pq.y + 15, T.figInk, 12, 'left', true);
         txt(scaleA ? '가로 ⟨x⟩/A, 세로 ⟨p⟩/(mωA)' : '가로 ⟨ξ⟩, 세로 ⟨p⟩x₀/ħ', Pq.x + 6, Pq.y + Pq.h - 6, T.figMuted, 11);
-        txt('원판 반지름: ' + (scaleA ? 'σ_x/A = ' + sci(1 / (2 * A)) : '1/√2'), narrow ? Pq.x + 6 : Pq.x + Pq.w - 6, narrow ? Pq.y + 30 : Pq.y + 15, T.figBlue, 11, narrow ? 'left' : 'right');
+        txt('원판 반지름: ' + (scaleA ? 'σ_x/A = ' + sci(1 / (2 * A)) : '1/√2'), narrow ? Pq.x + Pq.w / 2 : Pq.x + Pq.w - 6, narrow ? Pq.y + Pq.h + 16 : Pq.y + 15, T.figBlue, 11, narrow ? 'center' : 'right');
       } else {
         // ⟨ξ⟩(t), 고전 궤도, σ_ξ(t) — 한 주기
         var S0 = stats(0), Ymax = 0, k, tt, NT = 200, qs = [];
         for (k = 0; k <= NT; k++) { tt = 2 * Math.PI * k / NT; var sk = stats(tt); qs.push(sk); Ymax = Math.max(Ymax, Math.abs(sk.x), sk.sx); }
-        Ymax = Math.max(1.2, Ymax * 1.15);
+        Ymax = Math.max(1.2, Ymax) * 1.4;   // 위쪽 이름표 자리를 비운다
         var gx = function (v) { return Pq.x + v / (2 * Math.PI) * Pq.w; }, gy = function (v) { return Pq.y + Pq.h / 2 - v / Ymax * (Pq.h / 2 - 8); };
         ctx.strokeStyle = T.rule; ctx.beginPath(); ctx.moveTo(Pq.x, gy(0)); ctx.lineTo(Pq.x + Pq.w, gy(0)); ctx.stroke();
         ctx.strokeStyle = T.figAmber; ctx.lineWidth = 2; ctx.beginPath();

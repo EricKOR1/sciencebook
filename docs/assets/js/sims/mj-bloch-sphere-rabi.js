@@ -41,6 +41,7 @@ Sims.register('mj-bloch-sphere-rabi', {
     }
     function window_() { var tw = 2.5 / P.fR; if (P.mode === 'pulse') tw = Math.max(tw, 1.6 * tp()); return tw; }
     function reset() {
+      st.playing = !api.reduced; if (pb) pb.setAttribute('aria-pressed', 'false');
       st.S = [0, 0, 1]; st.t = 0; st.trailL = [[0, 0, 1]]; st.trailR = [[0, 0, 1]]; st.hist = [[0, 0]];
       show(); S3.redraw(); draw2d();
     }
@@ -53,7 +54,7 @@ Sims.register('mj-bloch-sphere-rabi', {
     var rT = api.readout('시간 '), rP = api.readout('P↓ (수치) '), rPt = api.readout('P↓ (라비 공식) '), rD = api.readout('Δ/2π '), rW = api.readout('W/2π '), rTh = api.readout('θ_eff '), rB = api.readout('양성자라면 ');
     function show() {
       var o = Om(), d = De(), W = Math.hypot(o, d);
-      rT.set(st.t.toFixed(3) + ' μs' + (P.mode === 'pulse' ? (st.t >= tp() ? ' (펄스 끝남)' : ' (펄스 중)') : ''));
+      rT.set(st.t.toFixed(3) + ' μs' + (P.mode === 'pulse' ? (st.t >= tp() - 1e-9 ? ' (펄스 끝남)' : ' (펄스 중)') : ''));
       rP.set(((1 - st.S[2]) / 2).toFixed(3));
       rPt.set(rabiP(st.t).toFixed(3));
       rD.set(fmt(P.fD, 2) + ' MHz');
@@ -159,10 +160,11 @@ Sims.register('mj-bloch-sphere-rabi', {
     var acc = 0;
     S3.onFrame(function (dt) {
       if (st.playing) {
-        var target = st.t + dt * st.speed;
+        var target = Math.min(st.t + dt * st.speed, window_());
         var n = Math.max(1, Math.ceil((target - st.t) / 0.004));
         for (var i = 0; i < n; i++) { advance(st.t + (target - st.t) / (n - i)); sample(); }
         show();
+        if (st.t >= window_() - 1e-9) { st.playing = false; pb.setAttribute('aria-pressed', 'true'); }   // 그래프 한 창이 차면 멈춘다
       }
       draw2d();
     });
@@ -193,6 +195,7 @@ Sims.register('mj-bloch-sphere-rabi', {
       return api.button(m[1], function () { st.speed = m[0]; spb.forEach(function (b, j) { b.setAttribute('aria-pressed', j === i ? 'true' : 'false'); }); }, { toggle: true, pressed: i === 1, parent: gP });
     });
     reset();
-    if (api.reduced)   // 움직임 줄이기: 한 창 길이를 미리 계산해 정지 화면으로 { for (var k2 = 1; k2 <= 400; k2++) { advance(k2 * window_() / 400); sample(); } show(); S3.redraw(); draw2d(); pb.setAttribute('aria-pressed', 'true'); }
+    // 움직임 줄이기: 한 창 길이를 미리 계산해 정지 화면으로
+    if (api.reduced) { for (var k2 = 1; k2 <= 400; k2++) { advance(k2 * window_() / 400); sample(); } show(); S3.redraw(); draw2d(); pb.setAttribute('aria-pressed', 'true'); }
   },
 });

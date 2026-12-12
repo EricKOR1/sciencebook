@@ -29,8 +29,13 @@ Sims.register('mj-dirac-comb-bands', {
       var N = 6000, out = [], cur = null, prevE = Ew[0], prevA = Math.abs(fE(Ew[0])) <= 1;
       function edge(e1, e2) { var a1 = Math.abs(fE(e1)) <= 1; for (var k = 0; k < 50; k++) { var m = (e1 + e2) / 2; if ((Math.abs(fE(m)) <= 1) === a1) e1 = m; else e2 = m; } return (e1 + e2) / 2; }
       if (prevA) cur = { lo: Ew[0], open: true };
-      for (var i = 1; i <= N; i++) {
-        var E = Ew[0] + (Ew[1] - Ew[0]) * i / N, A = Math.abs(fE(E)) <= 1;
+      // 띠틈의 한쪽 끝은 늘 ka = nπ 이다. 그 바로 띠틈 쪽(β > 0 위, β < 0 아래)에 표본을 넣어 β 가 아주 작아도 띠틈을 놓치지 않는다.
+      var Es = [];
+      for (var i = 1; i <= N; i++) Es.push(Ew[0] + (Ew[1] - Ew[0]) * i / N);
+      if (st.beta !== 0) for (var n = 1; n <= 4; n++) { var zn = n * Math.PI * (1 + (st.beta > 0 ? 1e-7 : -1e-7)), En = zn * zn * E0(); if (En > Ew[0] && En < Ew[1]) Es.push(En); }
+      Es.sort(function (p, q) { return p - q; });
+      for (i = 0; i < Es.length; i++) {
+        var E = Es[i], A = Math.abs(fE(E)) <= 1;
         if (A !== prevA) {
           var ed = edge(prevE, E);
           if (A) cur = { lo: ed }; else if (cur) { cur.hi = ed; out.push(cur); cur = null; }

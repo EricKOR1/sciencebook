@@ -130,7 +130,7 @@ Sims.register('mj-radial-shooting', {
       var G1, G2, G3;
       if (narrow) {
         var hh = (h - 110) / 3.1;
-        G1 = { x: 46, y: 10, w: w - 58, h: hh }; G2 = { x: 46, y: G1.y + hh + 34, w: w - 58, h: hh * 1.1 }; G3 = { x: 46, y: G2.y + hh * 1.1 + 34, w: w - 58, h: hh };
+        G1 = { x: 46, y: 10, w: w - 58, h: hh }; G2 = { x: 46, y: G1.y + hh + 34, w: w - 58, h: hh * 1.1 }; G3 = { x: 46, y: G2.y + hh * 1.1 + 52, w: w - 58, h: hh - 18 };
       } else {
         var lw = w * 0.62;
         G1 = { x: 56, y: 10, w: lw - 70, h: (h - 86) / 2 }; G2 = { x: 56, y: G1.y + G1.h + 36, w: lw - 70, h: (h - 86) / 2 };

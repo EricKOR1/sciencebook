@@ -141,7 +141,7 @@ Sims.register('mj-two-level-oscillation', {
         ctx.font = '12px ' + T.fontMono; ctx.fillText(pr[k].toFixed(2), cxs[k], cy - Rmax - 8);
       }
       ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'center';
-      ctx.fillText('원의 넓이 = 발견될 확률', R.x + R.w / 2, R.y + (narrow ? 12 : 20));
+      ctx.fillText('원의 넓이 = 발견될 확률', R.x + R.w / 2, R.y + (narrow ? -6 : 20));
       rE.set((2 * O).toFixed(2) + (nu ? '  (Δm²c⁴ = ' + (2.5 * O).toFixed(2) + ' × 10⁻³ eV²)' : nh ? '  (' + (9.87 * O).toFixed(2) + ' × 10⁻⁵ eV)' : ''));
       rS.set(s22.toFixed(3));
       rP.set(p2.toFixed(3));

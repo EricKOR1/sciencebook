@@ -89,9 +89,9 @@ Sims.register('mj-saha-ionization-map', {
       if (!st.fixed) { [[0.01, '0.01'], [0.5, '0.5'], [0.99, '0.99']].forEach(function (q) { contour(0, q[0], true, white); }); }
       else { [0.01, 0.5, 0.99].forEach(function (xv) { vline(xv, white); }); contour(0, 0.5, true, white, [5, 4]); }
       // 등고선 이름표(n = 10¹² 줄 근처)
-      [[0.01, 'x = 0.01'], [0.5, '0.5'], [0.99, '0.99']].forEach(function (q) {
-        var lT = st.fixed ? null : solveT(q[0], 1e12); if (st.fixed) { var r = q[0] / (1 - q[0]) * Math.pow(10, st.lNe); lT = solveR(r); }
-        if (lT != null) halo(T, q[1], MX(lT) + 4, MY(st.fixed ? 9 : 12), white);
+      [[0.01, 'x = 0.01', 26], [0.5, 'x = 0.5', 19], [0.99, 'x = 0.99', 12]].forEach(function (q) {
+        var lT = st.fixed ? null : solveT(q[0], Math.pow(10, q[2])); if (st.fixed) { var r = q[0] / (1 - q[0]) * Math.pow(10, st.lNe); lT = solveR(r); }
+        if (lT != null) halo(T, q[1], Math.min(MX(lT) + 4, lay.m.x + lay.m.w - 60), MY(q[2]), white);
       });
       // 축
       ctx.strokeStyle = T.figInk; ctx.lineWidth = 1; ctx.strokeRect(m.x, m.y, m.w, m.h);
@@ -102,7 +102,7 @@ Sims.register('mj-saha-ionization-map', {
       // 표시점
       [['광구', 5800, 23], ['A형', 10000, 20], ['재결합', 3000, Math.log10(3e8)]].forEach(function (q) {
         var X = MX(Math.log10(q[1])), Y = MY(q[2]); ctx.strokeStyle = white; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.arc(X, Y, 4, 0, 7); ctx.stroke();
-        halo(T, q[0], X + 6, Y - 5, white);
+        halo(T, q[0], X + 6, Math.max(lay.m.y + 30, Math.min(Y - 5, lay.m.y + lay.m.h - 8)), white);
       });
       // 고른 점
       var Tn = Math.pow(10, st.lT), n = Math.pow(10, st.lN), x = xAt(Tn, n);

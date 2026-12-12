@@ -5,7 +5,7 @@ Sims.register('mj-brillouin-explorer', {
   init: function (api) {
     var MUB_K = 0.67171;   // μ_B/k_B (K/T)
     var Js = [0.5, 1, 1.5, 2, 2.5, 3, 3.5];
-    var st = { J: 3.5, g: 2, B: 5, lT: Math.log10(2), henry: false };
+    var st = { J: 3.5, g: 2, B: 2, lT: Math.log10(3), henry: false };
     var cv = api.canvas({ aspect: function (w) { return w < 640 ? 1.75 : 0.62; }, label: '준위 사다리와 점유, 브릴루앙 곡선, 엔트로피·열용량 곡선' });
     var ctx = cv.ctx;
     var rX = api.readout('x = g_Jμ_B JB/k_BT');
@@ -23,7 +23,9 @@ Sims.register('mj-brillouin-explorer', {
     api.button('단열 소자: B 와 T 를 함께 ½ 로', function () {
       var T = Math.pow(10, st.lT);
       if (T / 2 < 0.5) return;
-      sB.set(st.B / 2); sT.set(Math.log10(T / 2));
+      var B2 = st.B / 2, lT2 = Math.log10(T / 2);
+      sB.set(B2); sT.set(lT2);
+      st.B = B2; st.lT = lT2; draw();   // 슬라이더 눈금에 맞춰 반올림되지 않게 B/T 를 정확히 유지
     }, { parent: gA });
     function fr(J) { return J % 1 ? (2 * J) + '/2' : String(J); }
     function sync() { jb.forEach(function (b, i) { b.setAttribute('aria-pressed', Js[i] === st.J ? 'true' : 'false'); }); }

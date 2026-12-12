@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" aria-labelledby="t-qmech-8-white-dwarf-energy d-qmech-8-white-dwarf-energy">
   <title id="t-qmech-8-white-dwarf-energy">그림 양자역학 8-6 백색 왜성의 에너지와 반지름</title>
-  <desc id="d-qmech-8-white-dwarf-energy">태양 질량의 백색 왜성을 밀도가 고른 공으로 보았을 때 반지름 R 에 따른 에너지. 전자의 축퇴 에너지 A/R²(양수, 점선)는 R 이 작아질수록 빠르게 커지고, 중력 에너지 −C/R(음수, 점선)은 더 느리게 깊어진다. 둘의 합 E(R)(실선)는 R = 2A/C 에서 가장 낮다. 세로축은 임의 단위이다.</desc>
+  <desc id="d-qmech-8-white-dwarf-energy">태양 질량의 백색 왜성을 밀도가 고른 공으로 보았을 때 반지름 R 에 따른 에너지. 전자의 축퇴 에너지 A/R²(양수, 점선)는 R 이 작아질수록 빠르게 커지고, 중력 에너지 −C/R(음수, 점선)은 더 느리게 깊어진다. 둘의 합 E(R)(실선)는 R = 2A/C 에서 가장 낮다. 두 축 모두 눈금 값을 적지 않았다(임의 단위).</desc>
   <style>
     .q8wd-sink{fill:none;stroke:var(--fig-ink)}
     .q8wd-fink{fill:var(--fig-ink);stroke:none}
@@ -60,11 +60,8 @@
   <line x1="80.0" y1="320.0" x2="80.0" y2="325.0" class="q8wd-sink" style="stroke-width:1"/>
   <text x="80.0" y="339.0" class="q8wd-tink" style="font-size:15px" text-anchor="middle">0</text>
   <line x1="280.0" y1="320.0" x2="280.0" y2="325.0" class="q8wd-sink" style="stroke-width:1"/>
-  <text x="280.0" y="339.0" class="q8wd-tink" style="font-size:15px" text-anchor="middle">1</text>
   <line x1="480.0" y1="320.0" x2="480.0" y2="325.0" class="q8wd-sink" style="stroke-width:1"/>
-  <text x="480.0" y="339.0" class="q8wd-tink" style="font-size:15px" text-anchor="middle">2</text>
   <line x1="680.0" y1="320.0" x2="680.0" y2="325.0" class="q8wd-sink" style="stroke-width:1"/>
-  <text x="680.0" y="339.0" class="q8wd-tink" style="font-size:15px" text-anchor="middle">3</text>
   <line x1="75.0" y1="320.0" x2="80.0" y2="320.0" class="q8wd-sink" style="stroke-width:1"/>
   <line x1="75.0" y1="271.7" x2="80.0" y2="271.7" class="q8wd-sink" style="stroke-width:1"/>
   <line x1="75.0" y1="223.3" x2="80.0" y2="223.3" class="q8wd-sink" style="stroke-width:1"/>
@@ -82,7 +79,7 @@
   <text x="260.0" y="148.4" class="q8wd-tred q8wd-halo" style="font-size:15px" text-anchor="start"><tspan style="font-style:italic">A</tspan>/<tspan style="font-style:italic">R</tspan><tspan dy="-6" style="font-size:11px">2</tspan><tspan dy="6">​</tspan> (전자의 축퇴 에너지)</text>
   <text x="340.0" y="195.3" class="q8wd-tblue q8wd-halo" style="font-size:15px" text-anchor="start"><tspan style="font-style:italic">E</tspan>(<tspan style="font-style:italic">R</tspan>) = <tspan style="font-style:italic">A</tspan>/<tspan style="font-style:italic">R</tspan><tspan dy="-6" style="font-size:11px">2</tspan><tspan dy="6">​</tspan> − <tspan style="font-style:italic">C</tspan>/<tspan style="font-style:italic">R</tspan></text>
   <text x="350.0" y="259.6" class="q8wd-tviolet q8wd-halo" style="font-size:15px" text-anchor="start">−<tspan style="font-style:italic">C</tspan>/<tspan style="font-style:italic">R</tspan> (중력 에너지)</text>
-  <text x="380.0" y="362.0" class="q8wd-tink" style="font-size:15px" text-anchor="middle"><tspan style="font-style:italic">R</tspan> (10<tspan dy="-6" style="font-size:11px">7</tspan><tspan dy="6">​</tspan> m)</text>
+  <text x="380.0" y="362.0" class="q8wd-tink" style="font-size:15px" text-anchor="middle">반지름 <tspan style="font-style:italic">R</tspan></text>
   <text x="40.0" y="175.0" class="q8wd-tink" style="font-size:15px" text-anchor="middle" transform="rotate(-90 40.0 175.0)">에너지 (임의 단위)</text>
   <text x="72.0" y="180.0" class="q8wd-tink" style="font-size:15px" text-anchor="end">0</text>
 </svg>

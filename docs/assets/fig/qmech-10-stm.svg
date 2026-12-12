@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" aria-labelledby="t-qmech-10-stm d-qmech-10-stm">
+  <title id="t-qmech-10-stm">그림 양자역학 10-10 STM 의 터널 장벽과 전류의 거리 의존</title>
+  <desc id="d-qmech-10-stm">왼쪽: 바늘 끝에 튀어나온 원자 하나와 시료 표면 사이의 틈 d = 0.5 nm(모식도). 전류는 대부분 가장 가까운 끝 원자를 지나고(굵은 화살표), 한 층 뒤의 원자에서는 훨씬 적다(가는 화살표). 오른쪽: 일함수 W = 4.5 eV 에서 I/I(0.5 nm) = e^(−21.7(d − 0.5 nm)) 를 로그 눈금으로 그린 직선. 틈이 0.1 nm 줄면 전류가 8.8배가 된다.</desc>
+  <style>
+    .q10st-sink{fill:none;stroke:var(--fig-ink)}
+    .q10st-fink{fill:var(--fig-ink);stroke:none}
+    .q10st-tink{fill:var(--fig-ink)}
+    .q10st-smuted{fill:none;stroke:var(--fig-muted)}
+    .q10st-fmuted{fill:var(--fig-muted);stroke:none}
+    .q10st-tmuted{fill:var(--fig-muted)}
+    .q10st-sline{fill:none;stroke:var(--fig-line)}
+    .q10st-fline{fill:var(--fig-line);stroke:none}
+    .q10st-tline{fill:var(--fig-line)}
+    .q10st-sblue{fill:none;stroke:var(--fig-blue)}
+    .q10st-fblue{fill:var(--fig-blue);stroke:none}
+    .q10st-tblue{fill:var(--fig-blue)}
+    .q10st-sred{fill:none;stroke:var(--fig-red)}
+    .q10st-fred{fill:var(--fig-red);stroke:none}
+    .q10st-tred{fill:var(--fig-red)}
+    .q10st-sgreen{fill:none;stroke:var(--fig-green)}
+    .q10st-fgreen{fill:var(--fig-green);stroke:none}
+    .q10st-tgreen{fill:var(--fig-green)}
+    .q10st-samber{fill:none;stroke:var(--fig-amber)}
+    .q10st-famber{fill:var(--fig-amber);stroke:none}
+    .q10st-tamber{fill:var(--fig-amber)}
+    .q10st-sviolet{fill:none;stroke:var(--fig-violet)}
+    .q10st-fviolet{fill:var(--fig-violet);stroke:none}
+    .q10st-tviolet{fill:var(--fig-violet)}
+    .q10st-steal{fill:none;stroke:var(--fig-teal)}
+    .q10st-fteal{fill:var(--fig-teal);stroke:none}
+    .q10st-tteal{fill:var(--fig-teal)}
+    .q10st-saccent{fill:none;stroke:var(--fig-accent)}
+    .q10st-faccent{fill:var(--fig-accent);stroke:none}
+    .q10st-taccent{fill:var(--fig-accent)}
+    .q10st-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .q10st-fsred{fill:var(--fig-soft-red);stroke:none}
+    .q10st-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .q10st-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .q10st-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .q10st-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .q10st-fpaper{fill:var(--fig-paper)}
+    .q10st-fpanel{fill:var(--fig-panel)}
+    .q10st-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .q10st-it{font-style:italic}
+    .q10st-b{font-weight:600}
+  </style>
+  <polygon points="75.0,24.0 265.0,24.0 230.0,58.0 110.0,58.0" class="q10st-fsblue" style="stroke-width:0;stroke-linejoin:round"/>
+  <circle cx="170.0" cy="150.0" r="15.0" class="q10st-fsblue" style="stroke:var(--fig-blue);stroke-width:1.5"/>
+  <circle cx="155.0" cy="124.0" r="15.0" class="q10st-fsblue" style="stroke:var(--fig-blue);stroke-width:1.5"/>
+  <circle cx="185.0" cy="124.0" r="15.0" class="q10st-fsblue" style="stroke:var(--fig-blue);stroke-width:1.5"/>
+  <circle cx="140.0" cy="98.0" r="15.0" class="q10st-fsblue" style="stroke:var(--fig-blue);stroke-width:1.5"/>
+  <circle cx="170.0" cy="98.0" r="15.0" class="q10st-fsblue" style="stroke:var(--fig-blue);stroke-width:1.5"/>
+  <circle cx="200.0" cy="98.0" r="15.0" class="q10st-fsblue" style="stroke:var(--fig-blue);stroke-width:1.5"/>
+  <circle cx="125.0" cy="72.0" r="15.0" class="q10st-fsblue" style="stroke:var(--fig-blue);stroke-width:1.5"/>
+  <circle cx="155.0" cy="72.0" r="15.0" class="q10st-fsblue" style="stroke:var(--fig-blue);stroke-width:1.5"/>
+  <circle cx="185.0" cy="72.0" r="15.0" class="q10st-fsblue" style="stroke:var(--fig-blue);stroke-width:1.5"/>
+  <circle cx="215.0" cy="72.0" r="15.0" class="q10st-fsblue" style="stroke:var(--fig-blue);stroke-width:1.5"/>
+  <text x="270.0" y="40.0" class="q10st-tblue" style="font-size:15px" text-anchor="start">바늘</text>
+  <circle cx="50.0" cy="230.0" r="15.0" class="q10st-fsamber" style="stroke:var(--fig-amber);stroke-width:1.5"/>
+  <circle cx="80.0" cy="230.0" r="15.0" class="q10st-fsamber" style="stroke:var(--fig-amber);stroke-width:1.5"/>
+  <circle cx="110.0" cy="230.0" r="15.0" class="q10st-fsamber" style="stroke:var(--fig-amber);stroke-width:1.5"/>
+  <circle cx="140.0" cy="230.0" r="15.0" class="q10st-fsamber" style="stroke:var(--fig-amber);stroke-width:1.5"/>
+  <circle cx="170.0" cy="230.0" r="15.0" class="q10st-fsamber" style="stroke:var(--fig-amber);stroke-width:1.5"/>
+  <circle cx="200.0" cy="230.0" r="15.0" class="q10st-fsamber" style="stroke:var(--fig-amber);stroke-width:1.5"/>
+  <circle cx="230.0" cy="230.0" r="15.0" class="q10st-fsamber" style="stroke:var(--fig-amber);stroke-width:1.5"/>
+  <circle cx="260.0" cy="230.0" r="15.0" class="q10st-fsamber" style="stroke:var(--fig-amber);stroke-width:1.5"/>
+  <circle cx="290.0" cy="230.0" r="15.0" class="q10st-fsamber" style="stroke:var(--fig-amber);stroke-width:1.5"/>
+  <circle cx="65.0" cy="256.0" r="15.0" class="q10st-fsamber" style="stroke:var(--fig-amber);stroke-width:1.5"/>
+  <circle cx="95.0" cy="256.0" r="15.0" class="q10st-fsamber" style="stroke:var(--fig-amber);stroke-width:1.5"/>
+  <circle cx="125.0" cy="256.0" r="15.0" class="q10st-fsamber" style="stroke:var(--fig-amber);stroke-width:1.5"/>
+  <circle cx="155.0" cy="256.0" r="15.0" class="q10st-fsamber" style="stroke:var(--fig-amber);stroke-width:1.5"/>
+  <circle cx="185.0" cy="256.0" r="15.0" class="q10st-fsamber" style="stroke:var(--fig-amber);stroke-width:1.5"/>
+  <circle cx="215.0" cy="256.0" r="15.0" class="q10st-fsamber" style="stroke:var(--fig-amber);stroke-width:1.5"/>
+  <circle cx="245.0" cy="256.0" r="15.0" class="q10st-fsamber" style="stroke:var(--fig-amber);stroke-width:1.5"/>
+  <circle cx="275.0" cy="256.0" r="15.0" class="q10st-fsamber" style="stroke:var(--fig-amber);stroke-width:1.5"/>
+  <text x="310.0" y="274.0" class="q10st-tamber" style="font-size:15px" text-anchor="start">시료</text>
+  <line x1="170.0" y1="167.0" x2="170.0" y2="202.0" class="q10st-sred" style="stroke-width:4.2"/>
+  <polygon points="170.0,213.0 164.0,201.0 176.0,201.0" class="q10st-fred"/>
+  <line x1="149.0" y1="137.0" x2="121.2" y2="206.4" class="q10st-sred" style="stroke-width:1.2"/>
+  <polygon points="119.0,212.0 118.8,204.4 124.4,206.6" class="q10st-fred"/>
+  <text x="182.0" y="195.0" class="q10st-tred q10st-halo" style="font-size:14px" text-anchor="start">대부분의 전류</text>
+  <text x="119.0" y="185.0" class="q10st-tred q10st-halo" style="font-size:13px" text-anchor="end">적은 전류</text>
+  <line x1="46.0" y1="165.0" x2="152.0" y2="165.0" class="q10st-smuted" style="stroke-width:1.0;stroke-dasharray:3 3"/>
+  <line x1="46.0" y1="215.0" x2="45.0" y2="215.0" class="q10st-smuted" style="stroke-width:1.0;stroke-dasharray:3 3"/>
+  <line x1="52.0" y1="190.0" x2="52.0" y2="209.0" class="q10st-sink" style="stroke-width:1.3"/>
+  <polygon points="52.0,215.0 48.8,208.0 55.2,208.0" class="q10st-fink"/>
+  <line x1="52.0" y1="190.0" x2="52.0" y2="171.0" class="q10st-sink" style="stroke-width:1.3"/>
+  <polygon points="52.0,165.0 55.2,172.0 48.8,172.0" class="q10st-fink"/>
+  <text x="44.0" y="195.0" class="q10st-tink" style="font-size:14px" text-anchor="end"><tspan style="font-style:italic">d</tspan> = 0.5 nm</text>
+  <text x="30.0" y="362.0" class="q10st-tmuted" style="font-size:13px" text-anchor="start">모식도 (원자 크기·틈 비율은 대략)</text>
+  <line x1="430.0" y1="24.0" x2="430.0" y2="314.0" class="q10st-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="482.0" y1="24.0" x2="482.0" y2="314.0" class="q10st-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="534.0" y1="24.0" x2="534.0" y2="314.0" class="q10st-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="586.0" y1="24.0" x2="586.0" y2="314.0" class="q10st-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="638.0" y1="24.0" x2="638.0" y2="314.0" class="q10st-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="690.0" y1="24.0" x2="690.0" y2="314.0" class="q10st-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="430.0" y1="314.0" x2="690.0" y2="314.0" class="q10st-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="430.0" y1="256.0" x2="690.0" y2="256.0" class="q10st-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="430.0" y1="198.0" x2="690.0" y2="198.0" class="q10st-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="430.0" y1="140.0" x2="690.0" y2="140.0" class="q10st-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="430.0" y1="82.0" x2="690.0" y2="82.0" class="q10st-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="430.0" y1="24.0" x2="690.0" y2="24.0" class="q10st-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="430.0" y1="314.0" x2="690.0" y2="314.0" class="q10st-sink" style="stroke-width:1.3"/>
+  <line x1="430.0" y1="24.0" x2="430.0" y2="314.0" class="q10st-sink" style="stroke-width:1.3"/>
+  <line x1="430.0" y1="314.0" x2="430.0" y2="319.0" class="q10st-sink" style="stroke-width:1"/>
+  <text x="430.0" y="333.0" class="q10st-tink" style="font-size:13px" text-anchor="middle">0.3</text>
+  <line x1="482.0" y1="314.0" x2="482.0" y2="319.0" class="q10st-sink" style="stroke-width:1"/>
+  <text x="482.0" y="333.0" class="q10st-tink" style="font-size:13px" text-anchor="middle">0.4</text>
+  <line x1="534.0" y1="314.0" x2="534.0" y2="319.0" class="q10st-sink" style="stroke-width:1"/>
+  <text x="534.0" y="333.0" class="q10st-tink" style="font-size:13px" text-anchor="middle">0.5</text>
+  <line x1="586.0" y1="314.0" x2="586.0" y2="319.0" class="q10st-sink" style="stroke-width:1"/>
+  <text x="586.0" y="333.0" class="q10st-tink" style="font-size:13px" text-anchor="middle">0.6</text>
+  <line x1="638.0" y1="314.0" x2="638.0" y2="319.0" class="q10st-sink" style="stroke-width:1"/>
+  <text x="638.0" y="333.0" class="q10st-tink" style="font-size:13px" text-anchor="middle">0.7</text>
+  <line x1="690.0" y1="314.0" x2="690.0" y2="319.0" class="q10st-sink" style="stroke-width:1"/>
+  <text x="690.0" y="333.0" class="q10st-tink" style="font-size:13px" text-anchor="middle">0.8</text>
+  <line x1="425.0" y1="314.0" x2="430.0" y2="314.0" class="q10st-sink" style="stroke-width:1"/>
+  <text x="422.0" y="318.5" class="q10st-tink" style="font-size:13px" text-anchor="end">10⁻³</text>
+  <line x1="425.0" y1="256.0" x2="430.0" y2="256.0" class="q10st-sink" style="stroke-width:1"/>
+  <text x="422.0" y="260.5" class="q10st-tink" style="font-size:13px" text-anchor="end">10⁻²</text>
+  <line x1="425.0" y1="198.0" x2="430.0" y2="198.0" class="q10st-sink" style="stroke-width:1"/>
+  <text x="422.0" y="202.5" class="q10st-tink" style="font-size:13px" text-anchor="end">10⁻¹</text>
+  <line x1="425.0" y1="140.0" x2="430.0" y2="140.0" class="q10st-sink" style="stroke-width:1"/>
+  <text x="422.0" y="144.5" class="q10st-tink" style="font-size:13px" text-anchor="end">1</text>
+  <line x1="425.0" y1="82.0" x2="430.0" y2="82.0" class="q10st-sink" style="stroke-width:1"/>
+  <text x="422.0" y="86.5" class="q10st-tink" style="font-size:13px" text-anchor="end">10</text>
+  <line x1="425.0" y1="24.0" x2="430.0" y2="24.0" class="q10st-sink" style="stroke-width:1"/>
+  <text x="422.0" y="28.5" class="q10st-tink" style="font-size:13px" text-anchor="end">10²</text>
+  <polyline points="430.0,30.6 431.3,31.9 432.6,33.3 433.9,34.7 435.2,36.1 436.5,37.4 437.8,38.8 439.1,40.2 440.5,41.6 441.8,42.9 443.1,44.3 444.4,45.7 445.7,47.1 447.0,48.4 448.3,49.8 449.6,51.2 450.9,52.6 452.2,53.9 453.5,55.3 454.8,56.7 456.1,58.1 457.4,59.4 458.7,60.8 460.1,62.2 461.4,63.6 462.7,64.9 464.0,66.3 465.3,67.7 466.6,69.1 467.9,70.4 469.2,71.8 470.5,73.2 471.8,74.6 473.1,75.9 474.4,77.3 475.7,78.7 477.0,80.1 478.3,81.4 479.6,82.8 481.0,84.2 482.3,85.6 483.6,86.9 484.9,88.3 486.2,89.7 487.5,91.1 488.8,92.4 490.1,93.8 491.4,95.2 492.7,96.6 494.0,97.9 495.3,99.3 496.6,100.7 497.9,102.1 499.2,103.4 500.6,104.8 501.9,106.2 503.2,107.6 504.5,108.9 505.8,110.3 507.1,111.7 508.4,113.1 509.7,114.4 511.0,115.8 512.3,117.2 513.6,118.6 514.9,119.9 516.2,121.3 517.5,122.7 518.8,124.1 520.2,125.4 521.5,126.8 522.8,128.2 524.1,129.6 525.4,130.9 526.7,132.3 528.0,133.7 529.3,135.1 530.6,136.4 531.9,137.8 533.2,139.2 534.5,140.5 535.8,141.9 537.1,143.3 538.4,144.7 539.7,146.0 541.1,147.4 542.4,148.8 543.7,150.2 545.0,151.5 546.3,152.9 547.6,154.3 548.9,155.7 550.2,157.0 551.5,158.4 552.8,159.8 554.1,161.2 555.4,162.5 556.7,163.9 558.0,165.3 559.3,166.7 560.7,168.0 562.0,169.4 563.3,170.8 564.6,172.2 565.9,173.5 567.2,174.9 568.5,176.3 569.8,177.7 571.1,179.0 572.4,180.4 573.7,181.8 575.0,183.2 576.3,184.5 577.6,185.9 578.9,187.3 580.3,188.7 581.6,190.0 582.9,191.4 584.2,192.8 585.5,194.2 586.8,195.5 588.1,196.9 589.4,198.3 590.7,199.7 592.0,201.0 593.3,202.4 594.6,203.8 595.9,205.2 597.2,206.5 598.5,207.9 599.8,209.3 601.2,210.7 602.5,212.0 603.8,213.4 605.1,214.8 606.4,216.2 607.7,217.5 609.0,218.9 610.3,220.3 611.6,221.7 612.9,223.0 614.2,224.4 615.5,225.8 616.8,227.2 618.1,228.5 619.4,229.9 620.8,231.3 622.1,232.7 623.4,234.0 624.7,235.4 626.0,236.8 627.3,238.2 628.6,239.5 629.9,240.9 631.2,242.3 632.5,243.7 633.8,245.0 635.1,246.4 636.4,247.8 637.7,249.2 639.0,250.5 640.4,251.9 641.7,253.3 643.0,254.7 644.3,256.0 645.6,257.4 646.9,258.8 648.2,260.2 649.5,261.5 650.8,262.9 652.1,264.3 653.4,265.7 654.7,267.0 656.0,268.4 657.3,269.8 658.6,271.2 659.9,272.5 661.3,273.9 662.6,275.3 663.9,276.7 665.2,278.0 666.5,279.4 667.8,280.8 669.1,282.2 670.4,283.5 671.7,284.9 673.0,286.3 674.3,287.7 675.6,289.0 676.9,290.4 678.2,291.8 679.5,293.2 680.9,294.5 682.2,295.9 683.5,297.3 684.8,298.7 686.1,300.0 687.4,301.4 688.7,302.8 690.0,304.2" class="q10st-sblue" style="stroke-width:2.6;stroke-linejoin:round"/>
+  <circle cx="534.0" cy="140.0" r="4.5" class="q10st-fblue" style="stroke:var(--fig-paper);stroke-width:1.2"/>
+  <circle cx="586.0" cy="194.7" r="4.5" class="q10st-fblue" style="stroke:var(--fig-paper);stroke-width:1.2"/>
+  <line x1="586.0" y1="194.7" x2="586.0" y2="140.0" class="q10st-smuted" style="stroke-width:1.0;stroke-dasharray:3 3"/>
+  <line x1="586.0" y1="140.0" x2="547.0" y2="140.0" class="q10st-sink" style="stroke-width:1.5"/>
+  <polygon points="540.0,140.0 548.0,136.5 548.0,143.5" class="q10st-fink"/>
+  <text x="562.0" y="132.0" class="q10st-tink q10st-halo" style="font-size:13px" text-anchor="middle">−0.1 nm</text>
+  <line x1="596.4" y1="194.7" x2="596.4" y2="152.0" class="q10st-sred" style="stroke-width:1.8"/>
+  <polygon points="596.4,144.0 600.4,153.0 592.4,153.0" class="q10st-fred"/>
+  <text x="601.6" y="172.4" class="q10st-tred q10st-halo" style="font-size:15px" text-anchor="start">× 8.8</text>
+  <text x="690.0" y="352.0" class="q10st-tink" style="font-size:15px" text-anchor="end"><tspan style="font-style:italic">d</tspan> (nm)</text>
+  <text x="380.0" y="14.0" class="q10st-tink" style="font-size:14px" text-anchor="start"><tspan style="font-style:italic">I</tspan> / <tspan style="font-style:italic">I</tspan>(0.5 nm)</text>
+  <text x="544.4" y="47.2" class="q10st-tblue q10st-halo" style="font-size:14px" text-anchor="start"><tspan style="font-style:italic">W</tspan> = 4.5 eV</text>
+</svg>
