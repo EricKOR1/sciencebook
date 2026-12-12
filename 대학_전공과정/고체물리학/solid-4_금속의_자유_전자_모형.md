@@ -356,3 +356,191 @@ $$
 
 </details>
 
+### ④ 유전 함수와 금속의 광학 — 플라스마 끝과 표피 깊이
+
+#### 전도도에서 유전 함수로
+
+전자기학 「전자기파」에서 금속은 '전도도 $\sigma$ 를 가진 매질'로, 플라스마는 '유전율이 음수가 되는 매질'로 따로 다루었다. 두 그림은 같은 것이다. 앙페르–맥스웰 법칙에 $\mathbf{J} = \sigma(\omega)\mathbf{E}$ 를 넣고 $\partial/\partial t \to -i\omega$ 로 쓰면
+
+$$
+\begin{aligned}
+\nabla\times\mathbf{B} &= \mu_0\sigma\mathbf{E} - i\omega\mu_0\varepsilon_0\mathbf{E}\\
+&= -i\omega\mu_0\varepsilon_0\Big[1 + \frac{i\sigma(\omega)}{\varepsilon_0\omega}\Big]\mathbf{E}
+\end{aligned}
+$$
+
+이다. 대괄호를 **유전 함수**(dielectric function) $\varepsilon_\mathrm{r}(\omega)$ 로 부르면, 전도 전류를 편극 전류로 다시 읽은 셈이다. 드루데 전도도를 넣고 $\sigma_0/\varepsilon_0 = \omega_p^2\tau$ 를 쓰면
+
+$$
+\boxed{\;\varepsilon_\mathrm{r}(\omega) = 1 - \frac{\omega_p^2}{\omega^2 + i\omega/\tau}\;},
+\qquad \omega_p^2 = \frac{ne^2}{\varepsilon_0m_e}
+$$
+
+이다(한 전자의 에너지 $\varepsilon$ 와 헷갈리지 않게 유전 함수에는 언제나 첨자 r 을 붙인다). $\tau \to \infty$ 이면 전자기학 「전자기파」 ⑨의 $1 - \omega_p^2/\omega^2$ 로, $\omega \to 0$ 이면 같은 단원 ⑦의 좋은 도체 $\varepsilon_\mathrm{r} \approx i\sigma_0/\varepsilon_0\omega$ 로 돌아간다. 실제 금속에서는 이온 심과 채워진 d 껍질도 편극되므로 앞의 1 을 상수 $\varepsilon_\infty$ ($> 1$)로 바꾸어 쓴다.
+
+#### 세 진동수 영역
+
+금속에서는 $\omega_p\tau$ 가 수백이므로 $1/\tau \ll \omega_p$ 이다. 진동수 축이 세 토막으로 나뉜다.
+
+| 영역 | $\varepsilon_\mathrm{r}$ | 빛의 운명 |
+|---|---|---|
+| $\omega \ll 1/\tau$ (라디오·마이크로파) | $\approx i\sigma_0/\varepsilon_0\omega$, 크고 허수 | 표피 깊이 $\delta = \sqrt{2/\mu_0\sigma_0\omega}$ 안에서 감쇠, 하겐–루벤스 반사 |
+| $1/\tau \ll \omega < \omega_p$ (적외선·가시광선) | $\approx 1 - \omega_p^2/\omega^2 < 0$, 거의 실수 | 거의 전부 반사, 침투 길이 $\approx c/\sqrt{\omega_p^2 - \omega^2}$ |
+| $\omega > \omega_p$ (자외선) | $> 0$ | 투명, 굴절률 $\sqrt{1 - \omega_p^2/\omega^2} < 1$ |
+
+가운데 영역에서 반사되지 못한 몫은 작은 허수부 $\mathrm{Im}\,\varepsilon_\mathrm{r} \approx \omega_p^2/\omega^3\tau$ 에서 나온다. 수직 입사 반사율 $R = \lvert(\tilde n - 1)/(\tilde n + 1)\rvert^2$ 를 $\omega \ll \omega_p$ 에서 전개하면
+
+$$
+1 - R \approx \frac{2}{\omega_p\tau}
+$$
+
+로 진동수에 무관하다(알루미늄 약 1 %, 칼륨 약 0.7 %). $\omega_p$ 를 넘는 순간 반사율이 1 에서 몇 % 로 뚝 떨어지는데, 이것을 **플라스마 반사 끝**(plasma edge)이라 한다. 금속이 반짝이는 까닭과 금속 박막이 자외선에서 갑자기 투명해지는 까닭이 한 식에 들어 있다.
+
+<!-- 그림 요청: 드루데 금속의 광학 함수 두 칸 그래프(가로축 공유, ħω 0~20 eV, 선형). 매개변수 ħω_p = 15.8 eV, ω_p τ = 190 (알루미늄 자유 전자값). 위 칸: ε_r 의 실수부(실선, 세로축 −20~2 로 잘라 그림, 15.8 eV 에서 0 을 지남)와 허수부(점선, 같은 축). 아래 칸: 수직 입사 반사율 R(ω)(0~1), 0~15 eV 에서 0.99 근처로 평평하다가 15.8 eV 에서 급히 떨어져 20 eV 에서 약 0.06. 15.8 eV 에 세로 점선 'ω_p', 그 아래 '반사 끝'. 가시광선 띠(1.65~3.1 eV)를 무지개색으로 옅게 칠한다. 같은 아래 칸에 칼륨(ħω_p = 4.40 eV, ω_p τ = 280)의 R(ω)를 회색 실선으로 겹친다. -->
+
+#### 알칼리 금속은 자외선에 투명하다
+
+자유 전자값 $\lambda_p = 2\pi c/\omega_p$ 와 실측한 투과 시작 파장을 비교한다.
+
+| 금속 | $n\ (10^{28}\ \mathrm{m^{-3}})$ | $\hbar\omega_p$ (eV) | $\lambda_p$ (자유 전자, nm) | 투과가 시작되는 파장(실측, nm) |
+|---|---|---|---|---|
+| Li | 4.70 | 8.05 | 154 | 약 200 |
+| Na | 2.65 | 6.05 | 205 | 약 210 |
+| K | 1.40 | 4.40 | 282 | 약 310 |
+
+나트륨과 칼륨은 10 % 안팎으로 맞는다. 단 하나의 매개변수 $n$ 으로 자외선 투명 파장을 맞힌 것은 자유 전자 모형의 큰 성공이다. 리튬의 어긋남은 리튬 전자가 자유 전자보다 '무겁게' 움직이기 때문으로(⑦의 유효 질량), 「에너지띠」에서 다룬다.
+
+#### 예제 4 — 알루미늄 거울과 칼륨 창
+
+(1) 알루미늄($n = 18.1\times10^{28}\ \mathrm{m^{-3}}$)의 $\hbar\omega_p$ 와 $\lambda_p$ 를 구하시오. (2) 수소의 라이먼 알파선(121.6 nm, 10.2 eV)을 알루미늄과 칼륨이 반사하는지 판단하시오. (3) 가시광선(2.0 eV)에서 알루미늄의 드루데 반사율을 $\omega_p\tau = 190$ 으로 어림하시오.
+
+**풀이**
+(1) $\omega_p = \sqrt{(18.1\times10^{28})(1.602\times10^{-19})^2/[(8.854\times10^{-12})(9.109\times10^{-31})]} = 2.40\times10^{16}\ \mathrm{s^{-1}}$, $\hbar\omega_p = 15.8\ \mathrm{eV}$, $\lambda_p = 2\pi c/\omega_p = 78\ \mathrm{nm}$.
+(2) 10.2 eV 는 알루미늄의 $\hbar\omega_p$ 보다 작으므로 반사된다($\varepsilon_\mathrm{r} = 1 - (15.8/10.2)^2 = -1.40$, 드루데 반사율 약 0.99). 칼륨은 $\hbar\omega_p = 4.40\ \mathrm{eV}$ 보다 크므로 투과한다($\varepsilon_\mathrm{r} = 0.81$, $R \approx 0.003$).
+(3) $1 - R \approx 2/(\omega_p\tau) = 0.010$, $R \approx 0.99$.
+
+**점검** 실제 알루미늄의 가시광선 반사율은 약 0.9 로 드루데 값보다 조금 낮다. 1.5 eV 근처에 띠 사이 전이에 의한 흡수가 있기 때문이다(「에너지띠」). 그래도 알루미늄은 100 nm 남짓까지 반사율이 높아 자외선 망원경의 거울 코팅으로 쓴다. 전자 에너지 손실 분광으로 잰 알루미늄의 플라스몬 에너지는 약 15 eV 로 자유 전자값과 잘 맞는다.
+
+#### 표피 깊이 — 두 가지 영역
+
+장의 진폭이 $1/e$ 로 줄어드는 거리는 $\delta = c/(\omega\,\mathrm{Im}\,\tilde n)$ 이다. 마이크로파 영역에서는 전자기학 「전자기파」 ⑦의 $\delta = \sqrt{2/\mu_0\sigma_0\omega}$ 이고, 가운데 영역($1/\tau \ll \omega \ll \omega_p$)에서는 $\tilde n \approx i\omega_p/\omega$ 이므로
+
+$$
+\delta \approx \frac{c}{\omega_p}
+$$
+
+로 진동수와 충돌에 무관한 상수이다. 앞의 것은 충돌이 장을 흡수하며 생긴 감쇠이고, 뒤의 것은 전자가 관성으로 장을 되밀어 내는 '반사형' 감쇠이다. 저온의 순수한 금속에서는 자유 거리 $\ell$ 이 $\delta$ 보다 길어져 전자가 표피층을 지나가 버린다. 그때는 국소적인 옴 법칙 $\mathbf{J}(\mathbf{r}) = \sigma\mathbf{E}(\mathbf{r})$ 가 깨지는데, 이것을 **이상 표피 효과**라 한다.
+
+#### 예제 5 — 금의 표피 깊이: 1 GHz 와 2 eV
+
+금($n = 5.90\times10^{28}\ \mathrm{m^{-3}}$, 0 ℃ 비저항 약 $2.04\times10^{-8}\ \Omega\cdot\mathrm{m}$)에 대해 (1) $\tau$ 와 1 GHz 에서의 $\omega\tau$, 표피 깊이를 구하시오. (2) 2.0 eV 빛에서 $\omega\tau$ 와 자유 전자 모형의 침투 길이를 구하시오.
+
+**풀이**
+(1) $\tau = m_e/(n\rho_0e^2) = 2.9\times10^{-14}\ \mathrm{s}$, $\omega\tau = 2\pi(10^9)(2.95\times10^{-14}) = 1.9\times10^{-4} \ll 1$ 이므로 고전 표피 효과: $\delta = \sqrt{2\rho_0/\mu_0\omega} = \sqrt{2(2.04\times10^{-8})/[(4\pi\times10^{-7})(2\pi\times10^9)]} = 2.3\ \mu\mathrm{m}$.
+(2) $\omega = 2.0\ \mathrm{eV}/\hbar = 3.04\times10^{15}\ \mathrm{s^{-1}}$, $\omega\tau = 90 \gg 1$. $\omega_p = 1.37\times10^{16}\ \mathrm{s^{-1}}$ 이므로 $\delta \approx c/\omega_p = 22\ \mathrm{nm}$ (정확한 드루데 값 22.4 nm).
+
+**점검** 마이크로파 회로를 1 μm 남짓한 금으로 도금하면 충분한 까닭(표피 깊이 몇 개)과, 두께 수십 nm 의 금박을 빛에 비추면 초록빛이 비쳐 보이는 까닭이 같은 계산에서 나온다. 실제 금은 d 전자 때문에 $\varepsilon_\infty$ 가 1 보다 커서 가시광선의 $\mathrm{Re}\,\varepsilon_\mathrm{r}$ 가 자유 전자값(−19)의 절반 정도이다.
+
+#### 플라스몬 — 전자 기체의 집단 진동
+
+$\varepsilon_\mathrm{r}(\omega) = 0$ 이면 바깥 장 없이도 $\mathbf{D} = 0$ 인 채로 $\mathbf{E} \neq 0$ 일 수 있다. 이것이 세로 방향의 자유 진동이다. 손으로 확인하면 쉽다. 전자 기체 전체를 이온 배경에 대해 $u$ 만큼 밀면 두 면에 면전하 $\mp neu$ 가 생기고 그 사이에 전기장 $neu/\varepsilon_0$ 가 선다. 전자 하나의 운동 방정식 $m_e\ddot u = -e(neu/\varepsilon_0)$ 는 진동수 $\omega_p$ 의 단진동이다. 이 진동을 양자화한 것이 **플라스몬**(plasmon)으로, 에너지는 $\hbar\omega_p$ (알루미늄 약 15 eV)여서 상온에서는 들뜨지 않고 빠른 전자가 지나갈 때만 만들어진다. 금속 표면을 따라 진동하는 표면 플라스몬은 $\omega_p/\sqrt2$, 작은 금속 구는 $\omega_p/\sqrt3$ 근처에서 공명한다. 금 나노 입자 용액이 붉은 것은 이 공명이 d 전자의 영향으로 초록빛(약 520 nm) 근처로 내려와 그 빛을 흡수하기 때문이다.
+
+<!-- 시뮬레이션 요청: 금속의 광학 응답 탐색기. 조절: ħω_p(3~20 eV), ω_p τ(10~1000, 로그), ε_∞(1~10), 물질 단추 Na(ħω_p 6.05 eV, ω_p τ≈ 300, ε_∞ 1), Al(15.8 eV, 190, 1), Ag(9.0 eV, 약 400, 약 4), Au(9.0 eV, 약 400, 약 9). 위 그래프: ε_r(ω) = ε_∞ − ω_p²/(ω² + iω/τ) 의 실수부·허수부(가로축 ħω 0.1~25 eV, 로그/선형 전환). 가운데: 수직 입사 반사율 R(ω), Re ε_r = 0 이 되는 진동수(가려진 플라스마 진동수 ω_p/√ε_∞)에 세로선과 반사 끝 표시, 가시광선 띠 색칠, R(ω) 를 가시광선 범위에서 평균한 색 견본(드루데만으로는 금색이 나오지 않음을 주의 문구로). 아래: 표피 깊이 δ(ω) = c/(ω Im ñ) 를 로그 축(1 nm~1 mm)으로, ω ≪ 1/τ 의 √(2/μ₀σ₀ω) 점근선과 c/ω_p 수평선을 점선으로. -->
+
+#### ✔ 바로 확인
+
+1. (O/X) 드루데 모형에서 $1/\tau \ll \omega < \omega_p$ 인 빛은 금속에 거의 흡수되지 않고 반사된다.
+2. 전자 밀도가 칼륨의 8 배인 금속의 자유 전자 $\lambda_p$ 는 칼륨의 몇 배인가?
+3. 빈칸: 금속의 가시광선 침투 길이는 대략 $c/(\quad)$ 로, 진동수에 거의 무관하다.
+
+<details>
+<summary>정답</summary>
+
+1. O — 흡수되는 몫은 약 $2/\omega_p\tau$ 로 1 % 안팎이다.
+2. $1/\sqrt8 \approx 0.35$ 배 — $\lambda_p \propto n^{-1/2}$.
+3. $\omega_p$
+
+</details>
+
+### ⑤ 열전도와 비데만–프란츠 법칙 — 운 좋은 상쇄
+
+#### 경험 법칙
+
+1853년 비데만(Gustav Wiedemann)과 프란츠(Rudolph Franz)는 금속의 열전도도 $\kappa$ 와 전기 전도도 $\sigma$ 의 비가 금속마다 거의 같음을 발견했다. 뒤에 로렌츠(Ludvig Lorenz)는 그 비가 절대 온도에 비례함을 보였다. 이것이 **비데만–프란츠 법칙**이다.
+
+$$
+\frac{\kappa}{\sigma T} = L \approx \text{일정}
+$$
+
+$L$ 을 **로런츠 수**(Lorenz number)라 한다. 금속에서 열의 대부분을 전도 전자가 나른다면, 두 수송 계수에 공통인 $\tau$ 와 $n$ 이 비에서 지워질 것이라는 예상이 든다.
+
+#### 드루데의 계산
+
+열·통계물리학 「운동론과 비평형 현상」 ③에서 기체의 열전도도를 $\kappa = \tfrac13 c_v\langle v^2\rangle\tau$ ($c_v$ 는 단위 부피당 열용량, $\langle v^2\rangle\tau = \bar v\lambda$ 꼴)로 얻었다. 드루데는 전자 기체를 고전 이상 기체로 보고 $c_v = \tfrac32nk_\mathrm{B}$, $\langle v^2\rangle = 3k_\mathrm{B}T/m_e$ 를 넣었다.
+
+$$
+\begin{aligned}
+\kappa_\text{드루데} &= \frac13\cdot\frac32nk_\mathrm{B}\cdot\frac{3k_\mathrm{B}T}{m_e}\cdot\tau = \frac32\,\frac{nk_\mathrm{B}^2T\tau}{m_e}\\
+\frac{\kappa}{\sigma T} &= \frac32\Big(\frac{k_\mathrm{B}}{e}\Big)^2 = 1.11\times10^{-8}\ \mathrm{W\cdot\Omega/K^2}
+\end{aligned}
+$$
+
+$\tau$ 와 $n$ 이 정말 지워졌고, 결과는 실측(약 $2.2\sim2.4\times10^{-8}$)의 절반쯤이다. 드루데 자신은 계산 과정의 인수 2 실수로 $2.2\times10^{-8}$ 을 얻어 실측과 거의 일치한다고 보고했다. 이 '일치'가 전자 기체 모형을 널리 받아들이게 만들었다.
+
+#### 조머펠트의 계산
+
+양자 통계를 따르면 열을 받는 전자는 페르미 면 근처의 일부뿐이고(열·통계물리학 「양자 통계와 페르미 기체」 ⑦), 그 전자들은 페르미 속력 $v_\mathrm{F}$ 로 난다.
+
+$$
+c_v = \frac{\pi^2}{2}nk_\mathrm{B}\frac{T}{T_\mathrm{F}}, \qquad \langle v^2\rangle = v_\mathrm{F}^2 = \frac{2\varepsilon_\mathrm{F}}{m_e}
+$$
+
+을 같은 식에 넣으면 $\varepsilon_\mathrm{F} = k_\mathrm{B}T_\mathrm{F}$ 가 지워져
+
+$$
+\kappa = \frac{\pi^2}{3}\frac{nk_\mathrm{B}^2T\tau}{m_e},
+\qquad
+\boxed{\;L = \frac{\kappa}{\sigma T} = \frac{\pi^2}{3}\Big(\frac{k_\mathrm{B}}{e}\Big)^2 = 2.44\times10^{-8}\ \mathrm{W\cdot\Omega/K^2}\;}
+$$
+
+이다. 이번에는 상수 인수까지 맞는다.
+
+#### 무엇이 상쇄되었나
+
+두 계산의 재료를 칼륨($T_\mathrm{F} = 2.46\times10^4\ \mathrm{K}$, 300 K)에서 비교해 보자.
+
+| 재료 | 드루데(고전) | 조머펠트(양자) | 비(양자/고전) |
+|---|---|---|---|
+| 열용량 $c_v$ | $\tfrac32nk_\mathrm{B}$ | $\tfrac{\pi^2}{2}nk_\mathrm{B}(T/T_\mathrm{F})$ | $\tfrac{\pi^2}{3}\tfrac{T}{T_\mathrm{F}} \approx 0.040$ |
+| 속력의 제곱 $\langle v^2\rangle$ | $3k_\mathrm{B}T/m_e$ | $2k_\mathrm{B}T_\mathrm{F}/m_e$ | $\tfrac23\tfrac{T_\mathrm{F}}{T} \approx 55$ |
+| 곱 | | | $\tfrac{2\pi^2}{9} = 2.19$ |
+
+열용량은 수십~100 배 너무 컸고 속력의 제곱은 그만큼 너무 작았다. 두 오차가 $T/T_\mathrm{F}$ 의 거듭제곱으로 정확히 상쇄되어 온도에 무관한 수 인수만 남은 것이다. 이것이 드루데의 **운 좋은 상쇄**이다.
+
+상쇄가 일어나지 않는 양에서는 드루데 모형이 크게 틀린다. 열전기 능률(제베크 계수) $Q$ 는 열용량만 들어가 $Q = -c_v/3ne$ 꼴이므로 드루데 값은 $-k_\mathrm{B}/2e = -43\ \mu\mathrm{V/K}$, 조머펠트 값은 $-(\pi^2/6)(k_\mathrm{B}/e)(k_\mathrm{B}T/\varepsilon_\mathrm{F})$ (칼륨 300 K 에서 $-1.7\ \mu\mathrm{V/K}$)이다. 실측은 대개 수 $\mu\mathrm{V/K}$ (구리·금 약 $+2$, 알루미늄 약 $-1.7$)로 드루데 값의 수십 분의 1 이다. 구리·금의 부호가 양수인 것은 자유 전자 모형으로도 설명되지 않는다.
+
+#### 예제 6 — 금과 알루미늄의 로런츠 수
+
+300 K 에서 금은 $\kappa \approx 317\ \mathrm{W/(m\cdot K)}$, $\rho \approx 2.26\times10^{-8}\ \Omega\cdot\mathrm{m}$, 알루미늄은 $\kappa \approx 237\ \mathrm{W/(m\cdot K)}$, $\rho \approx 2.73\times10^{-8}\ \Omega\cdot\mathrm{m}$ 이다. 로런츠 수를 구하고 조머펠트 값과 비교하시오.
+
+**풀이** $L = \kappa\rho/T$:
+금 $L = (317)(2.26\times10^{-8})/300 = 2.39\times10^{-8}\ \mathrm{W\cdot\Omega/K^2}$ (조머펠트 값의 98 %)
+알루미늄 $L = (237)(2.73\times10^{-8})/300 = 2.16\times10^{-8}\ \mathrm{W\cdot\Omega/K^2}$ (88 %)
+
+**점검** 단위 $\mathrm{W/(m\cdot K)}\cdot\Omega\cdot\mathrm{m}/\mathrm{K} = \mathrm{W\cdot\Omega/K^2}$. 상온에서 10 % 안에서 맞는다. 법칙은 전기 전류와 열 전류를 흩뜨리는 충돌이 **같은 $\tau$** 를 가질 때, 곧 충돌이 탄성적이어서 전자 에너지를 거의 바꾸지 않을 때 성립한다. 디바이 온도보다 훨씬 낮은 중간 온도에서는 포논이 전자 에너지를 조금씩 바꾸는 작은 각 충돌이 열 전류를 더 쉽게 흩뜨려 $L$ 이 작아지고, 불순물 산란만 남는 아주 낮은 온도에서 다시 $2.44\times10^{-8}$ 으로 돌아온다.
+
+#### ✔ 바로 확인
+
+1. (O/X) 드루데 모형이 열용량을 과대평가하고도 로런츠 수를 거의 맞힌 것은 속력의 제곱을 그만큼 과소평가했기 때문이다.
+2. 로런츠 수 $L = 2.44\times10^{-8}\ \mathrm{W\cdot\Omega/K^2}$ 인 금속의 300 K 비저항이 $5.0\times10^{-8}\ \Omega\cdot\mathrm{m}$ 일 때 전자가 나르는 열전도도는?
+3. 빈칸: 드루데 모형이 크게 틀리는 열전기 능률에는 (    )만 들어가 상쇄가 일어나지 않는다.
+
+<details>
+<summary>정답</summary>
+
+1. O — 두 오차의 곱이 $2\pi^2/9$ 로 온도와 무관하다.
+2. $\kappa = LT/\rho = (2.44\times10^{-8})(300)/(5.0\times10^{-8}) = 146\ \mathrm{W/(m\cdot K)}$
+3. 열용량
+
+</details>
+

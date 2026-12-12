@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t-optics-5-transfer-functions d-optics-5-transfer-functions">
+  <title id="t-optics-5-transfer-functions">그림 광학 5-6 결맞는 결상과 결맞지 않는 결상의 전달 함수</title>
+  <desc id="d-optics-5-transfer-functions">가로축은 공간 진동수를 NA/λ 로 나눈 값. 파랑: 결맞는 결상의 진폭 전달 함수(원형 동공, 1 에서 끊기는 계단). 빨강 실선: 결맞지 않는 결상의 MTF (2/π)[arccos ν − ν√(1 − ν²)], ν = f/(2NA/λ), 2 에서 0. 빨강 점선·쇄선: 초점이 어긋난 동공 P·exp(i2πW₂₀ρ²) (W₂₀ = 0.5λ, 1.0λ)의 자기상관을 직접 수치로 계산한 OTF 실수부. 0.5λ 는 회절 한계 곡선 아래에서 0 이상으로 머물고, 1.0λ 는 약 0.39 에서 0 을 지나 0.55 근처에서 최소 약 −0.07 의 음의 대비(밝고 어두움이 뒤바뀜) 영역이 생긴다. 오른쪽: OTF 는 중심이 2ν 떨어진 두 동공(반지름 1)의 겹친 넓이(빗금)를 원 넓이로 나눈 것이다.</desc>
+  <style>
+    .o5tf-sink{fill:none;stroke:var(--fig-ink)}
+    .o5tf-fink{fill:var(--fig-ink);stroke:none}
+    .o5tf-tink{fill:var(--fig-ink)}
+    .o5tf-smuted{fill:none;stroke:var(--fig-muted)}
+    .o5tf-fmuted{fill:var(--fig-muted);stroke:none}
+    .o5tf-tmuted{fill:var(--fig-muted)}
+    .o5tf-sline{fill:none;stroke:var(--fig-line)}
+    .o5tf-fline{fill:var(--fig-line);stroke:none}
+    .o5tf-tline{fill:var(--fig-line)}
+    .o5tf-sblue{fill:none;stroke:var(--fig-blue)}
+    .o5tf-fblue{fill:var(--fig-blue);stroke:none}
+    .o5tf-tblue{fill:var(--fig-blue)}
+    .o5tf-sred{fill:none;stroke:var(--fig-red)}
+    .o5tf-fred{fill:var(--fig-red);stroke:none}
+    .o5tf-tred{fill:var(--fig-red)}
+    .o5tf-sgreen{fill:none;stroke:var(--fig-green)}
+    .o5tf-fgreen{fill:var(--fig-green);stroke:none}
+    .o5tf-tgreen{fill:var(--fig-green)}
+    .o5tf-samber{fill:none;stroke:var(--fig-amber)}
+    .o5tf-famber{fill:var(--fig-amber);stroke:none}
+    .o5tf-tamber{fill:var(--fig-amber)}
+    .o5tf-sviolet{fill:none;stroke:var(--fig-violet)}
+    .o5tf-fviolet{fill:var(--fig-violet);stroke:none}
+    .o5tf-tviolet{fill:var(--fig-violet)}
+    .o5tf-steal{fill:none;stroke:var(--fig-teal)}
+    .o5tf-fteal{fill:var(--fig-teal);stroke:none}
+    .o5tf-tteal{fill:var(--fig-teal)}
+    .o5tf-saccent{fill:none;stroke:var(--fig-accent)}
+    .o5tf-faccent{fill:var(--fig-accent);stroke:none}
+    .o5tf-taccent{fill:var(--fig-accent)}
+    .o5tf-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .o5tf-fsred{fill:var(--fig-soft-red);stroke:none}
+    .o5tf-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .o5tf-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .o5tf-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .o5tf-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .o5tf-fpaper{fill:var(--fig-paper)}
+    .o5tf-fpanel{fill:var(--fig-panel)}
+    .o5tf-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .o5tf-it{font-style:italic}
+    .o5tf-b{font-weight:600}
+  </style>
+  <line x1="70.0" y1="40.0" x2="70.0" y2="340.0" class="o5tf-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="167.7" y1="40.0" x2="167.7" y2="340.0" class="o5tf-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="265.5" y1="40.0" x2="265.5" y2="340.0" class="o5tf-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="363.2" y1="40.0" x2="363.2" y2="340.0" class="o5tf-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="460.9" y1="40.0" x2="460.9" y2="340.0" class="o5tf-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="70.0" y1="340.0" x2="500.0" y2="340.0" class="o5tf-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="70.0" y1="293.8" x2="500.0" y2="293.8" class="o5tf-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="70.0" y1="247.7" x2="500.0" y2="247.7" class="o5tf-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="70.0" y1="201.5" x2="500.0" y2="201.5" class="o5tf-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="70.0" y1="155.4" x2="500.0" y2="155.4" class="o5tf-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="70.0" y1="109.2" x2="500.0" y2="109.2" class="o5tf-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="70.0" y1="63.1" x2="500.0" y2="63.1" class="o5tf-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="70.0" y1="340.0" x2="500.0" y2="340.0" class="o5tf-sink" style="stroke-width:1.3"/>
+  <line x1="70.0" y1="40.0" x2="70.0" y2="340.0" class="o5tf-sink" style="stroke-width:1.3"/>
+  <line x1="70.0" y1="340.0" x2="70.0" y2="345.0" class="o5tf-sink" style="stroke-width:1"/>
+  <text x="70.0" y="359.0" class="o5tf-tink" style="font-size:13px" text-anchor="middle">0</text>
+  <line x1="167.7" y1="340.0" x2="167.7" y2="345.0" class="o5tf-sink" style="stroke-width:1"/>
+  <text x="167.7" y="359.0" class="o5tf-tink" style="font-size:13px" text-anchor="middle">0.5</text>
+  <line x1="265.5" y1="340.0" x2="265.5" y2="345.0" class="o5tf-sink" style="stroke-width:1"/>
+  <text x="265.5" y="359.0" class="o5tf-tink" style="font-size:13px" text-anchor="middle">1</text>
+  <line x1="363.2" y1="340.0" x2="363.2" y2="345.0" class="o5tf-sink" style="stroke-width:1"/>
+  <text x="363.2" y="359.0" class="o5tf-tink" style="font-size:13px" text-anchor="middle">1.5</text>
+  <line x1="460.9" y1="340.0" x2="460.9" y2="345.0" class="o5tf-sink" style="stroke-width:1"/>
+  <text x="460.9" y="359.0" class="o5tf-tink" style="font-size:13px" text-anchor="middle">2</text>
+  <line x1="65.0" y1="340.0" x2="70.0" y2="340.0" class="o5tf-sink" style="stroke-width:1"/>
+  <text x="62.0" y="344.5" class="o5tf-tink" style="font-size:13px" text-anchor="end">−0.2</text>
+  <line x1="65.0" y1="293.8" x2="70.0" y2="293.8" class="o5tf-sink" style="stroke-width:1"/>
+  <text x="62.0" y="298.3" class="o5tf-tink" style="font-size:13px" text-anchor="end">0</text>
+  <line x1="65.0" y1="247.7" x2="70.0" y2="247.7" class="o5tf-sink" style="stroke-width:1"/>
+  <text x="62.0" y="252.2" class="o5tf-tink" style="font-size:13px" text-anchor="end">0.2</text>
+  <line x1="65.0" y1="201.5" x2="70.0" y2="201.5" class="o5tf-sink" style="stroke-width:1"/>
+  <text x="62.0" y="206.0" class="o5tf-tink" style="font-size:13px" text-anchor="end">0.4</text>
+  <line x1="65.0" y1="155.4" x2="70.0" y2="155.4" class="o5tf-sink" style="stroke-width:1"/>
+  <text x="62.0" y="159.9" class="o5tf-tink" style="font-size:13px" text-anchor="end">0.6</text>
+  <line x1="65.0" y1="109.2" x2="70.0" y2="109.2" class="o5tf-sink" style="stroke-width:1"/>
+  <text x="62.0" y="113.7" class="o5tf-tink" style="font-size:13px" text-anchor="end">0.8</text>
+  <line x1="65.0" y1="63.1" x2="70.0" y2="63.1" class="o5tf-sink" style="stroke-width:1"/>
+  <text x="62.0" y="67.6" class="o5tf-tink" style="font-size:13px" text-anchor="end">1</text>
+  <line x1="70.0" y1="293.8" x2="500.0" y2="293.8" class="o5tf-sink" style="stroke-width:1"/>
+  <text x="285.0" y="382.0" class="o5tf-tink" style="font-size:14px" text-anchor="middle">공간 진동수 <tspan class="o5tf-it">f</tspan> / (NA/<tspan class="o5tf-it">λ</tspan>)</text>
+  <text x="18.0" y="30.0" class="o5tf-tink" style="font-size:14px" text-anchor="start">전달 함수</text>
+  <polyline points="70.0,63.1 265.5,63.1 265.5,293.8 500.0,293.8" class="o5tf-sblue" style="stroke-width:2.4;stroke-linejoin:round"/>
+  <polyline points="70.0,63.1 152.1,124.3 183.4,147.1 211.7,167.2 239.1,186.1 264.5,203.0 288.9,218.6 312.4,232.8 335.8,246.2 357.3,257.6 377.8,267.6 397.4,276.1 416.0,283.2 424.8,286.2 433.5,288.8 441.4,290.8 449.2,292.4 456.0,293.5 460.9,293.8" class="o5tf-sred" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <polyline points="70.0,63.1 73.9,66.5 79.8,73.0 85.6,81.1 91.5,90.4 101.3,107.8 124.7,152.7 134.5,170.6 146.2,190.4 152.1,199.5 158.0,207.9 163.8,215.7 169.7,222.9 175.5,229.5 181.4,235.5 187.3,240.9 193.1,245.8 199.0,250.2 206.8,255.3 212.7,258.6 218.5,261.5 224.4,264.1 232.2,267.0 238.1,268.8 245.9,270.8 259.6,273.5 273.3,275.2 288.9,276.3 306.5,276.8 351.5,277.2 365.1,277.8 378.8,278.9 390.5,280.4 402.3,282.3 414.0,284.7 445.3,291.7 455.0,293.3 460.9,293.8" class="o5tf-sred" style="stroke-width:1.8;stroke-linejoin:round;stroke-dasharray:7 4"/>
+  <polyline points="70.0,63.1 72.0,65.0 73.9,67.8 75.9,71.4 79.8,80.7 83.7,92.6 87.6,106.4 91.5,121.6 107.1,187.4 113.0,210.7 116.9,225.1 120.8,238.4 126.7,256.0 130.6,266.2 134.5,275.1 138.4,282.8 142.3,289.4 146.2,294.8 150.1,299.3 154.0,302.8 158.0,305.6 161.9,307.6 167.7,309.6 173.6,310.5 181.4,310.5 187.3,309.9 193.1,308.9 216.6,304.1 226.4,302.4 238.1,300.7 247.9,299.6 261.5,298.7 275.2,298.2 326.0,298.3 345.6,297.7 355.4,297.0 365.1,296.0 400.3,290.7 414.0,289.4 421.8,289.3 429.6,289.8 437.5,290.7 455.0,293.4 460.9,293.8" class="o5tf-sred" style="stroke-width:1.8;stroke-linejoin:round;stroke-dasharray:10 4 2 4"/>
+  <text x="191.2" y="55.1" class="o5tf-tblue o5tf-halo" style="font-size:13px" text-anchor="middle">결맞는 결상(진폭 전달 함수)</text>
+  <text x="269.4" y="196.9" class="o5tf-tred o5tf-halo" style="font-size:13px" text-anchor="start">결맞지 않는 결상</text>
+  <text x="269.4" y="213.9" class="o5tf-tred o5tf-halo" style="font-size:13px" text-anchor="start">MTF(수차 없음)</text>
+  <text x="212.7" y="240.5" class="o5tf-tred o5tf-halo" style="font-size:13px" text-anchor="start"><tspan class="o5tf-it">W</tspan><tspan dy="4" style="font-size:9px">20</tspan><tspan dy="-4">​</tspan> = 0.5<tspan class="o5tf-it">λ</tspan></text>
+  <text x="191.2" y="325.5" class="o5tf-tred o5tf-halo" style="font-size:13px" text-anchor="start"><tspan class="o5tf-it">W</tspan><tspan dy="4" style="font-size:9px">20</tspan><tspan dy="-4">​</tspan> = 1.0<tspan class="o5tf-it">λ</tspan></text>
+  <polygon points="146.2,293.8 146.2,298.5 245.9,298.5 245.9,293.8" class="o5tf-fsred"/>
+  <text x="324.1" y="325.5" class="o5tf-tmuted o5tf-halo" style="font-size:13px" text-anchor="start">음의 대비</text>
+  <text x="265.5" y="310.8" class="o5tf-tblue" style="font-size:13px" text-anchor="middle">1</text>
+  <circle cx="592.5" cy="170.0" r="50.0" class="o5tf-fsblue" style="stroke:var(--fig-blue);stroke-width:1.4"/>
+  <circle cx="627.5" cy="170.0" r="50.0" class="o5tf-fsblue" style="fill-opacity:0.6;stroke:var(--fig-blue);stroke-width:1.4"/>
+  <line x1="618.3" y1="212.7" x2="635.4" y2="195.6" class="o5tf-sink" style="stroke-width:1"/>
+  <line x1="608.2" y1="215.8" x2="640.4" y2="183.6" class="o5tf-sink" style="stroke-width:1"/>
+  <line x1="603.7" y1="213.3" x2="641.9" y2="175.1" class="o5tf-sink" style="stroke-width:1"/>
+  <line x1="599.2" y1="210.8" x2="642.4" y2="167.6" class="o5tf-sink" style="stroke-width:1"/>
+  <line x1="595.2" y1="207.8" x2="641.4" y2="161.6" class="o5tf-sink" style="stroke-width:1"/>
+  <line x1="591.7" y1="204.3" x2="639.9" y2="156.1" class="o5tf-sink" style="stroke-width:1"/>
+  <line x1="588.6" y1="200.4" x2="638.4" y2="150.6" class="o5tf-sink" style="stroke-width:1"/>
+  <line x1="585.6" y1="196.4" x2="635.9" y2="146.1" class="o5tf-sink" style="stroke-width:1"/>
+  <line x1="583.1" y1="191.9" x2="633.4" y2="141.6" class="o5tf-sink" style="stroke-width:1"/>
+  <line x1="581.1" y1="186.9" x2="630.4" y2="137.6" class="o5tf-sink" style="stroke-width:1"/>
+  <line x1="579.1" y1="181.9" x2="626.8" y2="134.2" class="o5tf-sink" style="stroke-width:1"/>
+  <line x1="578.1" y1="175.9" x2="623.3" y2="130.7" class="o5tf-sink" style="stroke-width:1"/>
+  <line x1="577.6" y1="169.4" x2="618.8" y2="128.2" class="o5tf-sink" style="stroke-width:1"/>
+  <line x1="578.6" y1="161.4" x2="614.3" y2="125.7" class="o5tf-sink" style="stroke-width:1"/>
+  <line x1="581.1" y1="151.9" x2="609.2" y2="123.8" class="o5tf-sink" style="stroke-width:1"/>
+  <circle cx="592.5" cy="170.0" r="2.5" class="o5tf-fink" style="stroke:none"/>
+  <circle cx="627.5" cy="170.0" r="2.5" class="o5tf-fink" style="stroke:none"/>
+  <line x1="592.5" y1="232.0" x2="627.5" y2="232.0" class="o5tf-sink" style="stroke-width:1"/>
+  <line x1="592.5" y1="227.0" x2="592.5" y2="237.0" class="o5tf-sink" style="stroke-width:1"/>
+  <line x1="627.5" y1="227.0" x2="627.5" y2="237.0" class="o5tf-sink" style="stroke-width:1"/>
+  <text x="610.0" y="252.0" class="o5tf-tink" style="font-size:13px" text-anchor="middle">중심 간격 2<tspan class="o5tf-it">ν</tspan></text>
+  <text x="610.0" y="104.0" class="o5tf-tink o5tf-b" style="font-size:13px" text-anchor="middle">동공의 자기상관</text>
+  <text x="610.0" y="272.0" class="o5tf-tink" style="font-size:13px" text-anchor="middle">OTF = 겹친 넓이 / <tspan class="o5tf-it">π</tspan></text>
+</svg>

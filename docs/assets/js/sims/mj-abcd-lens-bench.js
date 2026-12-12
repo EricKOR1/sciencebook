@@ -219,8 +219,9 @@ Sims.register('mj-abcd-lens-bench', {
         rL.set('축과 만나는 곳 ' + fmt(zc - zN, 2) + ' mm (근축 ' + fmt(zPar - zN, 2) + ' mm), 세로 구면 수차 ' + fmt(zPar - zc, 3) + ' mm');
       } else rL.set(st.real ? '—' : '꺼짐 (‘실제 광선’ 단추)');
       ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'left'; ctx.fillStyle = T.figMuted;
-      ctx.fillText(st.real ? '색: 스넬 법칙 광선(높이별)  회색 점선: 근축(행렬) 광선' : '근축(행렬) 광선', 16, 16);
-      ctx.textAlign = 'right'; ctx.fillText('렌즈를 끌어 옮길 수 있다', w - 16, 16);
+      var narrow = w < 560;
+      ctx.fillText(st.real ? (narrow ? '색: 스넬 법칙 · 회색 점선: 근축' : '색: 스넬 법칙 광선(높이별)  회색 점선: 근축(행렬) 광선') : '근축(행렬) 광선', 16, 16);
+      if (!narrow) { ctx.textAlign = 'right'; ctx.fillText('렌즈를 끌어 옮길 수 있다', w - 16, 16); }
       ctx.textAlign = 'left'; ctx.fillText('z: ' + zmin.toFixed(0) + ' … ' + zmax.toFixed(0) + ' mm  (세로 확대)', 16, h - 10);
       view = { X: X, zmin: zmin, zmax: zmax, w: w };
     }
