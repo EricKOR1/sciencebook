@@ -1,0 +1,214 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 590" role="img" aria-labelledby="t-optics-1-telescope-microscope d-optics-1-telescope-microscope">
+  <title id="t-optics-1-telescope-microscope">그림 광학 1-10 케플러 망원경과 무한 보정 현미경</title>
+  <desc id="d-optics-1-telescope-microscope">(위) 케플러 망원경: 대물 렌즈와 접안 렌즈가 f_o + f_e 떨어져 공통 초점면에 거꾸로 선 중간 상을 만든다. 축에 나란한 다발(지름 D)과 각 θ 로 들어온 다발이 각각 평행 다발로 나가며, 비스듬한 다발의 각은 θ′ = θ f_o/f_e 로 커진다. 두 다발이 겹치는 곳(접안 렌즈 뒤 f_e(1 + f_e/f_o))이 나가는 동공이고 그곳에 눈을 둔다. (아래) 무한 보정 현미경: 대물 렌즈 앞초점의 물체에서 반각 θ 안의 빛(NA = n sin θ)이 평행광이 되어 '무한 공간'을 지나고, 튜브 렌즈가 중간 상을 만들며 접안 렌즈로 본다. 근축 식으로 계산한 모식도(세로를 늘림).</desc>
+  <style>
+    .o1tm-sink{fill:none;stroke:var(--fig-ink)}
+    .o1tm-fink{fill:var(--fig-ink);stroke:none}
+    .o1tm-tink{fill:var(--fig-ink)}
+    .o1tm-smuted{fill:none;stroke:var(--fig-muted)}
+    .o1tm-fmuted{fill:var(--fig-muted);stroke:none}
+    .o1tm-tmuted{fill:var(--fig-muted)}
+    .o1tm-sline{fill:none;stroke:var(--fig-line)}
+    .o1tm-fline{fill:var(--fig-line);stroke:none}
+    .o1tm-tline{fill:var(--fig-line)}
+    .o1tm-sblue{fill:none;stroke:var(--fig-blue)}
+    .o1tm-fblue{fill:var(--fig-blue);stroke:none}
+    .o1tm-tblue{fill:var(--fig-blue)}
+    .o1tm-sred{fill:none;stroke:var(--fig-red)}
+    .o1tm-fred{fill:var(--fig-red);stroke:none}
+    .o1tm-tred{fill:var(--fig-red)}
+    .o1tm-sgreen{fill:none;stroke:var(--fig-green)}
+    .o1tm-fgreen{fill:var(--fig-green);stroke:none}
+    .o1tm-tgreen{fill:var(--fig-green)}
+    .o1tm-samber{fill:none;stroke:var(--fig-amber)}
+    .o1tm-famber{fill:var(--fig-amber);stroke:none}
+    .o1tm-tamber{fill:var(--fig-amber)}
+    .o1tm-sviolet{fill:none;stroke:var(--fig-violet)}
+    .o1tm-fviolet{fill:var(--fig-violet);stroke:none}
+    .o1tm-tviolet{fill:var(--fig-violet)}
+    .o1tm-steal{fill:none;stroke:var(--fig-teal)}
+    .o1tm-fteal{fill:var(--fig-teal);stroke:none}
+    .o1tm-tteal{fill:var(--fig-teal)}
+    .o1tm-saccent{fill:none;stroke:var(--fig-accent)}
+    .o1tm-faccent{fill:var(--fig-accent);stroke:none}
+    .o1tm-taccent{fill:var(--fig-accent)}
+    .o1tm-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .o1tm-fsred{fill:var(--fig-soft-red);stroke:none}
+    .o1tm-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .o1tm-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .o1tm-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .o1tm-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .o1tm-fpaper{fill:var(--fig-paper)}
+    .o1tm-fpanel{fill:var(--fig-panel)}
+    .o1tm-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .o1tm-it{font-style:italic}
+    .o1tm-b{font-weight:600}
+  </style>
+  <text x="12.0" y="24.0" class="o1tm-tink o1tm-b" style="font-size:15px" text-anchor="start">(위) 케플러 망원경</text>
+  <line x1="14.0" y1="150.0" x2="698.5" y2="150.0" class="o1tm-smuted" style="stroke-width:1.0;stroke-dasharray:6 4"/>
+  <line x1="127.4" y1="94.8" x2="127.4" y2="205.2" class="o1tm-sblue" style="stroke-width:2.2"/>
+  <polyline points="120.4,101.8 127.4,94.8 134.4,101.8" class="o1tm-sblue" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <polyline points="120.4,198.2 127.4,205.2 134.4,198.2" class="o1tm-sblue" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <text x="127.4" y="86.8" class="o1tm-tblue" style="font-size:14px" text-anchor="middle">대물 렌즈 <tspan class="o1tm-it">f</tspan><tspan dy="4" style="font-size:10px">o</tspan><tspan dy="-4">​</tspan></text>
+  <line x1="532.4" y1="94.8" x2="532.4" y2="205.2" class="o1tm-sblue" style="stroke-width:2.2"/>
+  <polyline points="525.4,101.8 532.4,94.8 539.4,101.8" class="o1tm-sblue" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <polyline points="525.4,198.2 532.4,205.2 539.4,198.2" class="o1tm-sblue" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <text x="532.4" y="86.8" class="o1tm-tblue" style="font-size:14px" text-anchor="middle">접안 렌즈 <tspan class="o1tm-it">f</tspan><tspan dy="4" style="font-size:10px">e</tspan><tspan dy="-4">​</tspan></text>
+  <polyline points="14.0,104.0 127.4,104.0 532.4,161.5 682.2,161.5" class="o1tm-sred" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <line x1="62.7" y1="104.0" x2="65.2" y2="104.0" class="o1tm-sred" style="stroke-width:1.5"/>
+  <polygon points="72.2,104.0 64.2,107.6 64.2,100.4" class="o1tm-fred"/>
+  <line x1="322.0" y1="131.6" x2="324.5" y2="132.0" class="o1tm-sred" style="stroke-width:1.5"/>
+  <polygon points="331.4,133.0 323.0,135.4 324.0,128.3" class="o1tm-fred"/>
+  <line x1="599.3" y1="161.5" x2="601.8" y2="161.5" class="o1tm-sred" style="stroke-width:1.5"/>
+  <polygon points="608.8,161.5 600.8,165.1 600.8,157.9" class="o1tm-fred"/>
+  <polyline points="14.0,196.0 127.4,196.0 532.4,138.5 682.2,138.5" class="o1tm-sred" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <line x1="62.7" y1="196.0" x2="65.2" y2="196.0" class="o1tm-sred" style="stroke-width:1.5"/>
+  <polygon points="72.2,196.0 64.2,199.6 64.2,192.4" class="o1tm-fred"/>
+  <line x1="322.0" y1="168.4" x2="324.5" y2="168.0" class="o1tm-sred" style="stroke-width:1.5"/>
+  <polygon points="331.4,167.0 324.0,171.7 323.0,164.6" class="o1tm-fred"/>
+  <line x1="599.3" y1="138.5" x2="601.8" y2="138.5" class="o1tm-sred" style="stroke-width:1.5"/>
+  <polygon points="608.8,138.5 600.8,142.1 600.8,134.9" class="o1tm-fred"/>
+  <polyline points="14.0,95.1 127.4,104.0 532.4,193.1 682.2,146.3" class="o1tm-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <line x1="62.7" y1="98.9" x2="65.2" y2="99.1" class="o1tm-sblue" style="stroke-width:1.5"/>
+  <polygon points="72.2,99.7 63.9,102.7 64.5,95.5" class="o1tm-fblue"/>
+  <line x1="322.1" y1="146.8" x2="324.5" y2="147.4" class="o1tm-sblue" style="stroke-width:1.5"/>
+  <polygon points="331.4,148.9 322.8,150.7 324.3,143.6" class="o1tm-fblue"/>
+  <line x1="599.7" y1="172.1" x2="602.1" y2="171.4" class="o1tm-sblue" style="stroke-width:1.5"/>
+  <polygon points="608.8,169.3 602.2,175.1 600.0,168.2" class="o1tm-fblue"/>
+  <polyline points="14.0,141.1 127.4,150.0 532.4,181.6 682.2,134.8" class="o1tm-sblue" style="stroke-width:2.0;stroke-linejoin:round"/>
+  <line x1="62.7" y1="144.9" x2="65.2" y2="145.1" class="o1tm-sblue" style="stroke-width:2.0"/>
+  <polygon points="72.2,145.7 63.9,148.7 64.5,141.5" class="o1tm-fblue"/>
+  <line x1="321.9" y1="165.2" x2="324.4" y2="165.4" class="o1tm-sblue" style="stroke-width:2.0"/>
+  <polygon points="331.4,165.9 323.1,168.9 323.7,161.7" class="o1tm-fblue"/>
+  <line x1="599.7" y1="160.6" x2="602.1" y2="159.9" class="o1tm-sblue" style="stroke-width:2.0"/>
+  <polygon points="608.8,157.8 602.2,163.6 600.0,156.7" class="o1tm-fblue"/>
+  <polyline points="14.0,187.1 127.4,196.0 532.4,170.1 682.2,123.3" class="o1tm-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <line x1="62.7" y1="190.9" x2="65.2" y2="191.1" class="o1tm-sblue" style="stroke-width:1.5"/>
+  <polygon points="72.2,191.7 63.9,194.7 64.5,187.5" class="o1tm-fblue"/>
+  <line x1="321.9" y1="183.6" x2="324.4" y2="183.4" class="o1tm-sblue" style="stroke-width:1.5"/>
+  <polygon points="331.4,183.0 323.6,187.1 323.2,179.9" class="o1tm-fblue"/>
+  <line x1="599.7" y1="149.1" x2="602.1" y2="148.4" class="o1tm-sblue" style="stroke-width:1.5"/>
+  <polygon points="608.8,146.3 602.2,152.1 600.0,145.2" class="o1tm-fblue"/>
+  <line x1="451.4" y1="150.0" x2="451.4" y2="166.3" class="o1tm-sgreen" style="stroke-width:2.2"/>
+  <polygon points="451.4,175.3 446.6,165.3 456.2,165.3" class="o1tm-fgreen"/>
+  <text x="457.4" y="189.3" class="o1tm-tgreen" style="font-size:14px" text-anchor="start">중간 상</text>
+  <line x1="451.4" y1="94.8" x2="451.4" y2="205.2" class="o1tm-smuted" style="stroke-width:1;stroke-dasharray:2 3"/>
+  <line x1="633.7" y1="138.5" x2="633.7" y2="161.5" class="o1tm-sviolet" style="stroke-width:3.4"/>
+  <text x="637.7" y="207.5" class="o1tm-tviolet" style="font-size:14px" text-anchor="middle">나가는 동공</text>
+  <text x="637.7" y="225.5" class="o1tm-tviolet" style="font-size:14px" text-anchor="middle">지름 <tspan class="o1tm-it">D</tspan>/|<tspan class="o1tm-it">M</tspan>|</text>
+  <path d="M655.6500000000001,136.0 Q681.6500000000001,150.0 655.6500000000001,164.0" class="o1tm-sink" style="stroke-width:1.6"/>
+  <text x="681.7" y="155.0" class="o1tm-tink" style="font-size:14px" text-anchor="start">눈</text>
+  <polyline points="86.4,143.7 86.4,144.1 86.4,144.5 86.4,144.8 86.4,145.2 86.4,145.6 86.3,146.0 86.3,146.4 86.3,146.8" class="o1tm-sblue" style="stroke-width:1.2;stroke-linejoin:round"/>
+  <text x="100.4" y="150.8" class="o1tm-tblue o1tm-halo" style="font-size:14px" text-anchor="middle"><tspan class="o1tm-it">θ</tspan></text>
+  <line x1="46.4" y1="143.7" x2="95.0" y2="143.7" class="o1tm-sblue" style="stroke-width:0.8;stroke-dasharray:2 2"/>
+  <line x1="27.0" y1="150.0" x2="27.0" y2="190.0" class="o1tm-sred" style="stroke-width:1.1"/>
+  <polygon points="27.0,196.0 24.0,189.0 30.0,189.0" class="o1tm-fred"/>
+  <line x1="27.0" y1="150.0" x2="27.0" y2="110.0" class="o1tm-sred" style="stroke-width:1.1"/>
+  <polygon points="27.0,104.0 30.0,111.0 24.0,111.0" class="o1tm-fred"/>
+  <line x1="23.0" y1="104.0" x2="31.0" y2="104.0" class="o1tm-sred" style="stroke-width:1.1"/>
+  <line x1="23.0" y1="196.0" x2="31.0" y2="196.0" class="o1tm-sred" style="stroke-width:1.1"/>
+  <text x="17.0" y="155.0" class="o1tm-tred o1tm-halo" style="font-size:14px" text-anchor="end"><tspan class="o1tm-it">D</tspan></text>
+  <line x1="289.4" y1="227.2" x2="445.4" y2="227.2" class="o1tm-sink" style="stroke-width:1.1"/>
+  <polygon points="451.4,227.2 444.4,230.2 444.4,224.2" class="o1tm-fink"/>
+  <line x1="289.4" y1="227.2" x2="133.4" y2="227.2" class="o1tm-sink" style="stroke-width:1.1"/>
+  <polygon points="127.4,227.2 134.4,224.2 134.4,230.2" class="o1tm-fink"/>
+  <line x1="127.4" y1="223.2" x2="127.4" y2="231.2" class="o1tm-sink" style="stroke-width:1.1"/>
+  <line x1="451.4" y1="223.2" x2="451.4" y2="231.2" class="o1tm-sink" style="stroke-width:1.1"/>
+  <text x="289.4" y="221.2" class="o1tm-tink o1tm-halo" style="font-size:14px" text-anchor="middle"><tspan class="o1tm-it">f</tspan><tspan dy="4" style="font-size:10px">o</tspan><tspan dy="-4">​</tspan></text>
+  <line x1="491.9" y1="227.2" x2="526.4" y2="227.2" class="o1tm-sink" style="stroke-width:1.1"/>
+  <polygon points="532.4,227.2 525.4,230.2 525.4,224.2" class="o1tm-fink"/>
+  <line x1="491.9" y1="227.2" x2="457.4" y2="227.2" class="o1tm-sink" style="stroke-width:1.1"/>
+  <polygon points="451.4,227.2 458.4,224.2 458.4,230.2" class="o1tm-fink"/>
+  <line x1="451.4" y1="223.2" x2="451.4" y2="231.2" class="o1tm-sink" style="stroke-width:1.1"/>
+  <line x1="532.4" y1="223.2" x2="532.4" y2="231.2" class="o1tm-sink" style="stroke-width:1.1"/>
+  <text x="491.9" y="221.2" class="o1tm-tink o1tm-halo" style="font-size:14px" text-anchor="middle"><tspan class="o1tm-it">f</tspan><tspan dy="4" style="font-size:10px">e</tspan><tspan dy="-4">​</tspan></text>
+  <line x1="583.0" y1="257.2" x2="627.7" y2="257.2" class="o1tm-sviolet" style="stroke-width:1.1"/>
+  <polygon points="633.7,257.2 626.7,260.2 626.7,254.2" class="o1tm-fviolet"/>
+  <line x1="583.0" y1="257.2" x2="538.4" y2="257.2" class="o1tm-sviolet" style="stroke-width:1.1"/>
+  <polygon points="532.4,257.2 539.4,254.2 539.4,260.2" class="o1tm-fviolet"/>
+  <line x1="532.4" y1="253.2" x2="532.4" y2="261.2" class="o1tm-sviolet" style="stroke-width:1.1"/>
+  <line x1="633.7" y1="253.2" x2="633.7" y2="261.2" class="o1tm-sviolet" style="stroke-width:1.1"/>
+  <text x="526.4" y="251.2" class="o1tm-tviolet o1tm-halo" style="font-size:14px" text-anchor="end"><tspan class="o1tm-it">f</tspan><tspan dy="4" style="font-size:10px">e</tspan><tspan dy="-4">​</tspan>(1 + <tspan class="o1tm-it">f</tspan><tspan dy="4" style="font-size:10px">e</tspan><tspan dy="-4">​</tspan>/<tspan class="o1tm-it">f</tspan><tspan dy="4" style="font-size:10px">o</tspan><tspan dy="-4">​</tspan>)</text>
+  <text x="653.1" y="104.8" class="o1tm-tblue o1tm-halo" style="font-size:14px" text-anchor="start"><tspan class="o1tm-it">θ</tspan>′ = <tspan class="o1tm-it">θ f</tspan><tspan dy="4" style="font-size:10px">o</tspan><tspan dy="-4">​</tspan>/<tspan class="o1tm-it">f</tspan><tspan dy="4" style="font-size:10px">e</tspan><tspan dy="-4">​</tspan></text>
+  <line x1="6.0" y1="286.0" x2="714.0" y2="286.0" class="o1tm-sline" style="stroke-width:1;stroke-dasharray:3 4"/>
+  <text x="12.0" y="312.0" class="o1tm-tink o1tm-b" style="font-size:15px" text-anchor="start">(아래) 무한 보정 현미경</text>
+  <line x1="14.0" y1="440.0" x2="654.8" y2="440.0" class="o1tm-smuted" style="stroke-width:1.0;stroke-dasharray:6 4"/>
+  <line x1="57.2" y1="392.0" x2="57.2" y2="488.0" class="o1tm-sblue" style="stroke-width:2.2"/>
+  <polyline points="50.2,399.0 57.2,392.0 64.2,399.0" class="o1tm-sblue" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <polyline points="50.2,481.0 57.2,488.0 64.2,481.0" class="o1tm-sblue" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <text x="57.2" y="384.0" class="o1tm-tblue" style="font-size:14px" text-anchor="middle">대물 렌즈</text>
+  <line x1="239.8" y1="392.0" x2="239.8" y2="488.0" class="o1tm-sblue" style="stroke-width:2.2"/>
+  <polyline points="232.8,399.0 239.8,392.0 246.8,399.0" class="o1tm-sblue" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <polyline points="232.8,481.0 239.8,488.0 246.8,481.0" class="o1tm-sblue" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <text x="239.8" y="384.0" class="o1tm-tblue" style="font-size:14px" text-anchor="middle">튜브 렌즈 <tspan class="o1tm-it">f</tspan><tspan dy="4" style="font-size:10px">t</tspan><tspan dy="-4">​</tspan></text>
+  <line x1="555.2" y1="392.0" x2="555.2" y2="488.0" class="o1tm-sblue" style="stroke-width:2.2"/>
+  <polyline points="548.2,399.0 555.2,392.0 562.2,399.0" class="o1tm-sblue" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <polyline points="548.2,481.0 555.2,488.0 562.2,481.0" class="o1tm-sblue" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <text x="555.2" y="384.0" class="o1tm-tblue" style="font-size:14px" text-anchor="middle">접안 렌즈</text>
+  <rect x="136.8" y="395.0" width="19.9" height="90.0" rx="0" class="o1tm-fsamber" style="stroke:var(--fig-amber);stroke-width:1"/>
+  <text x="146.8" y="503.0" class="o1tm-tamber" style="font-size:13px" text-anchor="middle">필터 자리</text>
+  <text x="148.5" y="387.0" class="o1tm-tmuted" style="font-size:14px" text-anchor="middle">'무한 공간'</text>
+  <line x1="27.3" y1="440.0" x2="27.3" y2="444.2" class="o1tm-sgreen" style="stroke-width:None"/>
+  <polygon points="27.3,435.2 32.1,445.2 22.5,445.2" class="o1tm-fgreen"/>
+  <text x="23.3" y="460.0" class="o1tm-tgreen" style="font-size:13px" text-anchor="middle">물체</text>
+  <polyline points="27.3,440.0 57.2,417.3 239.8,417.3 555.2,446.0 664.9,446.0" class="o1tm-sred" style="stroke-width:1.6;stroke-linejoin:round"/>
+  <line x1="35.8" y1="433.5" x2="37.8" y2="432.0" class="o1tm-sred" style="stroke-width:1.6"/>
+  <polygon points="43.4,427.8 39.2,435.5 34.9,429.7" class="o1tm-fred"/>
+  <line x1="140.5" y1="417.3" x2="143.0" y2="417.3" class="o1tm-sred" style="stroke-width:1.6"/>
+  <polygon points="150.0,417.3 142.0,420.9 142.0,413.7" class="o1tm-fred"/>
+  <line x1="389.5" y1="431.0" x2="392.0" y2="431.2" class="o1tm-sred" style="stroke-width:1.6"/>
+  <polygon points="399.0,431.8 390.7,434.7 391.3,427.5" class="o1tm-fred"/>
+  <line x1="602.0" y1="446.0" x2="604.5" y2="446.0" class="o1tm-sred" style="stroke-width:1.6"/>
+  <polygon points="611.5,446.0 603.5,449.6 603.5,442.4" class="o1tm-fred"/>
+  <polyline points="27.3,440.0 57.2,462.7 239.8,462.7 555.2,434.0 664.9,434.0" class="o1tm-sred" style="stroke-width:1.6;stroke-linejoin:round"/>
+  <line x1="35.8" y1="446.5" x2="37.8" y2="448.0" class="o1tm-sred" style="stroke-width:1.6"/>
+  <polygon points="43.4,452.2 34.9,450.3 39.2,444.5" class="o1tm-fred"/>
+  <line x1="140.5" y1="462.7" x2="143.0" y2="462.7" class="o1tm-sred" style="stroke-width:1.6"/>
+  <polygon points="150.0,462.7 142.0,466.3 142.0,459.1" class="o1tm-fred"/>
+  <line x1="389.5" y1="449.0" x2="392.0" y2="448.8" class="o1tm-sred" style="stroke-width:1.6"/>
+  <polygon points="399.0,448.2 391.3,452.5 390.7,445.3" class="o1tm-fred"/>
+  <line x1="602.0" y1="434.0" x2="604.5" y2="434.0" class="o1tm-sred" style="stroke-width:1.6"/>
+  <polygon points="611.5,434.0 603.5,437.6 603.5,430.4" class="o1tm-fred"/>
+  <polyline points="27.3,435.2 57.2,417.3 239.8,446.7 555.2,488.9 664.9,422.8" class="o1tm-sblue" style="stroke-width:1.3;stroke-linejoin:round"/>
+  <line x1="35.4" y1="430.4" x2="37.5" y2="429.1" class="o1tm-sblue" style="stroke-width:1.3"/>
+  <polygon points="43.5,425.5 38.5,432.7 34.8,426.5" class="o1tm-fblue"/>
+  <line x1="140.6" y1="430.7" x2="143.0" y2="431.1" class="o1tm-sblue" style="stroke-width:1.3"/>
+  <polygon points="149.9,432.2 141.5,434.5 142.6,427.4" class="o1tm-fblue"/>
+  <line x1="389.5" y1="466.7" x2="392.0" y2="467.0" class="o1tm-sblue" style="stroke-width:1.3"/>
+  <polygon points="398.9,468.0 390.5,470.5 391.5,463.3" class="o1tm-fblue"/>
+  <line x1="603.2" y1="460.0" x2="605.3" y2="458.7" class="o1tm-sblue" style="stroke-width:1.3"/>
+  <polygon points="611.3,455.1 606.3,462.3 602.6,456.1" class="o1tm-fblue"/>
+  <polyline points="27.3,435.2 57.2,462.7 239.8,492.0 555.2,476.8 664.9,410.7" class="o1tm-sblue" style="stroke-width:1.3;stroke-linejoin:round"/>
+  <line x1="36.3" y1="443.5" x2="38.2" y2="445.2" class="o1tm-sblue" style="stroke-width:1.3"/>
+  <polygon points="43.3,450.0 35.0,447.2 39.9,441.9" class="o1tm-fblue"/>
+  <line x1="140.6" y1="476.1" x2="143.0" y2="476.5" class="o1tm-sblue" style="stroke-width:1.3"/>
+  <polygon points="149.9,477.6 141.5,479.9 142.6,472.8" class="o1tm-fblue"/>
+  <line x1="389.5" y1="484.8" x2="392.0" y2="484.7" class="o1tm-sblue" style="stroke-width:1.3"/>
+  <polygon points="399.0,484.3 391.1,488.3 390.8,481.1" class="o1tm-fblue"/>
+  <line x1="603.2" y1="447.9" x2="605.3" y2="446.6" class="o1tm-sblue" style="stroke-width:1.3"/>
+  <polygon points="611.3,443.0 606.3,450.2 602.6,444.0" class="o1tm-fblue"/>
+  <polyline points="27.3,435.2 57.2,440.0 239.8,469.3 555.2,482.8 664.9,416.7" class="o1tm-sblue" style="stroke-width:1.6;stroke-linejoin:round"/>
+  <line x1="34.3" y1="436.3" x2="36.8" y2="436.7" class="o1tm-sblue" style="stroke-width:1.6"/>
+  <polygon points="43.7,437.8 35.2,440.1 36.4,433.0" class="o1tm-fblue"/>
+  <line x1="140.6" y1="453.4" x2="143.0" y2="453.8" class="o1tm-sblue" style="stroke-width:1.6"/>
+  <polygon points="149.9,454.9 141.5,457.2 142.6,450.1" class="o1tm-fblue"/>
+  <line x1="389.5" y1="475.7" x2="392.0" y2="475.9" class="o1tm-sblue" style="stroke-width:1.6"/>
+  <polygon points="399.0,476.2 390.8,479.4 391.1,472.2" class="o1tm-fblue"/>
+  <line x1="603.2" y1="453.9" x2="605.3" y2="452.6" class="o1tm-sblue" style="stroke-width:1.6"/>
+  <polygon points="611.3,449.0 606.3,456.2 602.6,450.1" class="o1tm-fblue"/>
+  <line x1="488.8" y1="440.0" x2="488.8" y2="471.0" class="o1tm-sgreen" style="stroke-width:None"/>
+  <polygon points="488.8,480.0 484.0,470.0 493.6,470.0" class="o1tm-fgreen"/>
+  <text x="492.8" y="498.0" class="o1tm-tgreen" style="font-size:13px" text-anchor="middle">중간 상</text>
+  <path d="M638.4065777777778,426.0 Q664.4065777777778,440.0 638.4065777777778,454.0" class="o1tm-sink" style="stroke-width:1.6"/>
+  <text x="664.4" y="445.0" class="o1tm-tink" style="font-size:14px" text-anchor="start">눈</text>
+  <polyline points="71.3,440.0 71.2,437.6 71.0,435.2 70.7,432.9 70.3,430.6 69.7,428.2 69.0,426.0 68.2,423.7 67.2,421.5 66.2,419.4 65.0,417.3 63.7,415.3 62.3,413.4" class="o1tm-sred" style="stroke-width:1.2;stroke-linejoin:round"/>
+  <text x="77.3" y="422.0" class="o1tm-tred o1tm-halo" style="font-size:15px" text-anchor="start"><tspan class="o1tm-it">θ</tspan></text>
+  <text x="21.3" y="522.0" class="o1tm-tred" style="font-size:14px" text-anchor="start">NA = <tspan class="o1tm-it">n</tspan> sin <tspan class="o1tm-it">θ</tspan></text>
+  <line x1="364.3" y1="518.0" x2="482.8" y2="518.0" class="o1tm-sink" style="stroke-width:1.1"/>
+  <polygon points="488.8,518.0 481.8,521.0 481.8,515.0" class="o1tm-fink"/>
+  <line x1="364.3" y1="518.0" x2="245.8" y2="518.0" class="o1tm-sink" style="stroke-width:1.1"/>
+  <polygon points="239.8,518.0 246.8,515.0 246.8,521.0" class="o1tm-fink"/>
+  <line x1="239.8" y1="514.0" x2="239.8" y2="522.0" class="o1tm-sink" style="stroke-width:1.1"/>
+  <line x1="488.8" y1="514.0" x2="488.8" y2="522.0" class="o1tm-sink" style="stroke-width:1.1"/>
+  <text x="364.3" y="512.0" class="o1tm-tink o1tm-halo" style="font-size:14px" text-anchor="middle"><tspan class="o1tm-it">f</tspan><tspan dy="4" style="font-size:10px">t</tspan><tspan dy="-4">​</tspan></text>
+</svg>

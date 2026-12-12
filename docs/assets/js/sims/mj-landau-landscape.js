@@ -75,6 +75,7 @@
       var cv = api.canvas({ aspect: function (w) { return w < 560 ? 2.0 : 0.42; }, label: '자기 일관 방정식의 그래프, 자유 에너지 지형, m–h 궤적' });
       var ctx = cv.ctx;
       function txt(T, s, x, y, col, al, size) { ctx.fillStyle = col; ctx.textAlign = al || 'left'; ctx.font = (size || 12) + 'px ' + T.fontBody; ctx.fillText(s, x, y); }
+      function txtBg(T, s, x, y, col) { ctx.font = '11px ' + T.fontBody; var w = ctx.measureText(s).width; ctx.globalAlpha = 0.85; ctx.fillStyle = T.figPaper; ctx.fillRect(x - 2, y - 11, w + 4, 15); ctx.globalAlpha = 1; txt(T, s, x, y, col, 'left', 11); }
       function frame(T, R, xr, yr, xl, yl, title, xt, yt) {
         var X = function (x) { return R.x + (x - xr[0]) / (xr[1] - xr[0]) * R.w; }, Y = function (y) { return R.y + R.h - (y - yr[0]) / (yr[1] - yr[0]) * R.h; };
         ctx.strokeStyle = T.figLine; ctx.lineWidth = 1; ctx.setLineDash([2, 3]);
@@ -118,7 +119,7 @@
       function draw(R) {
         var T = api.tokens(), w = cv.w, h = cv.h, wide = w >= 560, P;
         ctx.clearRect(0, 0, w, h);
-        if (wide) { var pw = (w - 150) / 3; P = [0, 1, 2].map(function (i) { return { x: 44 + i * (pw + 50), y: 22, w: pw, h: h - 64 }; }); }
+        if (wide) { var pw = (w - 160) / 3; P = [0, 1, 2].map(function (i) { return { x: 44 + i * (pw + 50), y: 22, w: pw, h: h - 64 }; }); }
         else { var ph = (h - 3 * 66) / 3; P = [0, 1, 2].map(function (i) { return { x: 48, y: 22 + i * (ph + 66), w: w - 62, h: ph }; }); }
         var tau = st.tau, eta = st.eta;
         // (가) 자기 일관 방정식
@@ -126,7 +127,7 @@
         curve(A, MS, function (m) { return m; }, T.figInk, 1.5, null, [-1.1, 1.1]);
         curve(A, MS, function (m) { return g(m, tau, eta); }, T.figBlue, 2.2, null, [-1.1, 1.1]);
         R.forEach(function (r) { marker(T, A, r.m, r.m, r.kind); });
-        txt(T, 'y = tanh[(m + h/zJ)/(k_BT/zJ)]', P[0].x + 4, P[0].y + 14, T.figBlue, 'left', 11);
+        txtBg(T, 'y = tanh[(m + h/zJ)/(k_BT/zJ)]', P[0].x + 4, P[0].y + 14, T.figBlue);
         // (나) 자유 에너지
         var fs = MS.map(function (m) { return fBW(m, tau, eta); }), lo = Math.min.apply(null, fs);
         var hi = Math.max(fBW(0.95, tau, eta), fBW(-0.95, tau, eta), lo + 0.05); hi = Math.min(hi, lo + 0.45);
@@ -136,19 +137,19 @@
         curve(B, MS, function (m) { return fBW(m, tau, eta); }, T.figInk, 2.2, null, yr);
         var by = fBW(st.m, tau, eta), r0 = 7;
         ctx.fillStyle = T.figRed; ctx.beginPath(); ctx.arc(B.X(st.m), B.Y(by) - r0, r0, 0, 7); ctx.fill();
-        txt(T, '실선: 평균장  파선: 4차 란다우', P[1].x + 4, P[1].y + 14, T.figMuted, 'left', 11);
+        txtBg(T, '실선: 평균장  파선: 4차 란다우', P[1].x + 4, P[1].y + 14, T.figMuted);
         // (다) m–h 궤적
         var Cc = frame(T, P[2], [-0.3, 0.3], [-1.05, 1.05], 'h/zJ', 'm', 'm–h 궤적', [-0.3, 0, 0.3], [-1, 0, 1]);
         ctx.strokeStyle = T.figViolet; ctx.lineWidth = 2; ctx.beginPath();
         trace.forEach(function (p, i) { var x = Cc.X(p[0]), y = Cc.Y(p[1]); if (i) ctx.lineTo(x, y); else ctx.moveTo(x, y); });
         ctx.stroke();
         ctx.fillStyle = T.figRed; ctx.beginPath(); ctx.arc(Cc.X(eta), Cc.Y(st.m), 5, 0, 7); ctx.fill();
-        txt(T, 'k_BT/zJ = ' + tau.toFixed(2), P[2].x + 4, P[2].y + 14, T.figMuted, 'left', 11);
+        txtBg(T, 'k_BT/zJ = ' + tau.toFixed(2), P[2].x + 4, P[2].y + 14, T.figMuted);
       }
       var loop = api.loop(function (dt) {
         if (!(dt > 0)) return;
         if (sweep) { advance(Math.min(dt, 0.05) * 0.1); sH.input.value = st.eta; hOut.textContent = st.eta.toFixed(3).replace('-', '−'); }
-        st.m = relax(st.m, st.tau, st.eta, 6);
+        st.m = relax(st.m, st.tau, st.eta, 20);
         if (sweep) record();
         show();
       });

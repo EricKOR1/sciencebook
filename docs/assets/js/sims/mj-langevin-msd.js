@@ -3,8 +3,8 @@
 Sims.register('mj-langevin-msd', {
   title: '랑주뱅 입자 — 탄도 운동에서 확산으로',
   caption: '평면 위 입자 2000개가 마찰 −γv 와 무작위 힘(세기 2γk_BT)을 받으며 움직인다. 모두 원점에서 평형 속도 분포로 출발하고, 오일러–마루야마 갱신 v ← v − (γ/m)v dt + √(2γk_BT dt)/m · (정규 난수), x ← x + v dt 로 적분한다(탐구 활동 A 와 같다). '
-    + '왼쪽은 그중 16개의 자취(화면이 저절로 넓어진다), 오른쪽 위는 모든 입자로 평균한 한 방향 평균 제곱 변위 ⟨x²⟩(x·y 두 성분의 평균, 점)와 이론 곡선 (2k_BT/γ)[t − τ_p(1 − e^(−t/τ_p))](실선), 두 점근선(파선), 아래는 속도 자체 상관 함수 C(t) = ⟨v(0)v(t)⟩ 와 (k_BT/m)e^(−t/τ_p)이다. '
-    + '온도를 올리면 두 점근선이 모두 위로, γ 를 키우면 넘어가는 시각 τ_p = m/γ 가 왼쪽으로 옮겨 간다. 시간 간격 dt 를 τ_p 에 견줄 만큼 키우면 등분배 ⟨v²⟩ = k_BT/m 이 어긋난다. 단위는 m₀ = γ₀ = k_BT₀ = 1 로 잡은 환산 단위이고(τ₀ = m₀/γ₀), 유체의 기억 효과는 무시했다.',
+    + '왼쪽은 그중 16개의 자취(화면이 저절로 넓어진다), 오른쪽 위는 모든 입자로 평균한 한 방향 평균 제곱 변위 ⟨x²⟩(x·y 두 성분의 평균, 점)와 이론 곡선 (2k_BT/γ)[t − τ_p(1 − e^(−t/τ_p))](실선), 두 점근선(파선), 아래는 속도 자체 상관 함수 C(t) = ⟨v(0)v(t)⟩(시간 원점을 6τ_p 마다 새로 잡아 평균, 점)와 (k_BT/m)e^(−t/τ_p)이다. '
+    + '온도를 올리면 두 점근선이 모두 위로, γ 를 키우면 넘어가는 시각 τ_p = m/γ 가 왼쪽으로 옮겨 간다. 시간 간격 dt 를 τ_p 에 견줄 만큼 키우면 등분배 ⟨v²⟩ = k_BT/m 이 어긋난다. 단위는 m₀ = γ₀ = k_BT₀ = 1 로 잡은 환산 단위이고(τ₀ = m₀/γ₀, ℓ₀ = √(k_BT₀/m₀)·τ₀), 유체의 기억 효과는 무시했다. 입자 수가 유한하므로 잰 값은 몇 % 출렁인다.',
   init: function (api) {
     var NP = 2000, NS = 16;
     var X = new Float64Array(NP), Y = new Float64Array(NP), VX = new Float64Array(NP), VY = new Float64Array(NP);
@@ -27,10 +27,18 @@ Sims.register('mj-langevin-msd', {
       var sv = Math.sqrt(st.kT / st.m);
       for (var i = 0; i < NP; i++) { X[i] = 0; Y[i] = 0; VX[i] = sv * gauss(); VY[i] = sv * gauss(); V0X[i] = VX[i]; V0Y[i] = VY[i]; }
       var T = tp();
-      run = { t: 0, n: 0, dt: st.h * T, tend: 200 * T, msd: [], C: [{ t: 0, c: (vdot()) }], nextLog: st.h * T, nextC: 0.05 * T,
+      var dt0 = st.h * T, Ls = Math.ceil(6 * T / dt0 - 1e-9), ss = Math.max(1, Math.round(0.05 * T / dt0)), nb = Math.floor(Ls / ss);
+      run = { t: 0, n: 0, dt: dt0, tend: 200 * T, msd: [], L: Ls, s: ss, Csum: new Float64Array(nb), Ccnt: new Float64Array(nb), nextLog: dt0,
         v2sum: 0, v2n: 0, trails: [], lastT: [], done: false };
       for (var k = 0; k < NS; k++) { run.trails.push([[0, 0]]); run.lastT.push(0); }
+      sampleC(0);
     }
+    function sampleC(n) {   // 시간 원점을 6τ_p 마다 새로 잡아 여러 원점으로 평균한다
+      var j = n % run.L;
+      if (j === 0) { for (var i = 0; i < NP; i++) { V0X[i] = VX[i]; V0Y[i] = VY[i]; } }
+      if (j % run.s === 0 && j / run.s < run.Csum.length) { run.Csum[j / run.s] += vdot(); run.Ccnt[j / run.s]++; }
+    }
+    function Cpts() { var o = []; for (var b = 0; b < run.Csum.length; b++) if (run.Ccnt[b]) o.push({ t: b * run.s * run.dt, c: run.Csum[b] / run.Ccnt[b] }); return o; }
     function vdot() { var s = 0; for (var i = 0; i < NP; i++) s += VX[i] * V0X[i] + VY[i] * V0Y[i]; return s / (2 * NP); }
     function step() {
       var dt = run.dt, a = st.g / st.m * dt, b = Math.sqrt(2 * st.g * st.kT * dt) / st.m, v2 = 0;
@@ -47,7 +55,7 @@ Sims.register('mj-langevin-msd', {
         run.msd.push({ t: t, m: s / (2 * NP) });
         while (run.nextLog <= t) run.nextLog *= Math.pow(10, 1 / 12);
       }
-      if (t <= 6 * tp() + 1e-12 && t >= run.nextC * 0.9999) { run.C.push({ t: t, c: vdot() }); while (run.nextC <= t) run.nextC += 0.05 * tp(); }
+      sampleC(run.n);
       for (var k = 0; k < NS; k++) {
         if (run.n < 40 || t - run.lastT[k] >= t / 150) { run.trails[k].push([X[k], Y[k]]); run.lastT[k] = t; }
       }
@@ -59,8 +67,8 @@ Sims.register('mj-langevin-msd', {
     function measured() {
       var out = {}, T = tp();
       // ∫C dt (사다리꼴, 0 ~ 6τ_p 또는 지금까지)
-      var I = 0, C = run.C; for (var k = 1; k < C.length; k++) I += 0.5 * (C[k].c + C[k - 1].c) * (C[k].t - C[k - 1].t);
-      out.I = C.length > 1 ? I : null; out.Icomplete = run.t >= 6 * T;
+      var I = 0, C = Cpts(); for (var k = 1; k < C.length; k++) I += 0.5 * (C[k].c + C[k - 1].c) * (C[k].t - C[k - 1].t);
+      out.I = C.length > 1 ? I : null; out.Icomplete = run.n >= run.L;
       // 긴 시간 기울기: t ≥ 50τ_p 의 첫 점과 마지막 점
       var a = null, b = run.msd[run.msd.length - 1];
       for (k = 0; k < run.msd.length; k++) if (run.msd[k].t >= 50 * T) { a = run.msd[k]; break; }
@@ -168,7 +176,7 @@ Sims.register('mj-langevin-msd', {
       ctx.strokeStyle = T.figBlue; ctx.lineWidth = 2; ctx.beginPath();
       for (var i = 0; i <= 120; i++) { var uu = xmax * i / 120, v = kTm * Math.exp(-uu); if (i) ctx.lineTo(PX(uu), PY(v)); else ctx.moveTo(PX(uu), PY(v)); } ctx.stroke();
       ctx.fillStyle = T.figInk;
-      for (var k = 0; k < run.C.length; k++) { var q = run.C[k]; if (q.t / Tp <= xmax) { ctx.beginPath(); ctx.arc(PX(q.t / Tp), PY(q.c), 2.2, 0, 7); ctx.fill(); } }
+      var CP = Cpts(); for (var k = 0; k < CP.length; k++) { var q = CP[k]; if (q.t / Tp <= xmax) { ctx.beginPath(); ctx.arc(PX(q.t / Tp), PY(q.c), 2.2, 0, 7); ctx.fill(); } }
       txt(T, '(k_BT/m)e^(−t/τ_p)', PX(1.4), PY(0.55 * kTm), T.figBlue, 'left', 12);
     }
 

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t-optics-3-stokes-relations d-optics-3-stokes-relations">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="t-optics-3-stokes-relations d-optics-3-stokes-relations">
   <title id="t-optics-3-stokes-relations">그림 광학 3-3 시간 역전으로 얻는 스토크스 관계</title>
   <desc id="d-optics-3-stokes-relations">(가) 매질 1 에서 진폭 E 의 빛이 경계로 와서 rE 가 반사되고 tE 가 투과한다. (나) 두 빛을 거꾸로 보내면 rE 는 r²E(매질 1)와 rtE(매질 2)로, tE 는 tt′E(매질 1)와 r′tE(매질 2)로 나뉜다. 매질 1 로 나가는 빛의 합은 E, 매질 2 로 나가는 빛의 합은 0 이어야 한다.</desc>
   <style>
@@ -87,5 +87,5 @@
   <text x="386.0" y="344.0" class="optics-3-stokes-relations-tink" style="font-size:16px" text-anchor="start">매질 1 로:  <tspan class="optics-3-stokes-relations-it">r</tspan><tspan dy="-6" style="font-size:12px">2</tspan><tspan dy="6">​</tspan><tspan class="optics-3-stokes-relations-it">E</tspan> + <tspan class="optics-3-stokes-relations-it">tt</tspan>′<tspan class="optics-3-stokes-relations-it">E</tspan> = <tspan class="optics-3-stokes-relations-it">E</tspan></text>
   <text x="386.0" y="374.0" class="optics-3-stokes-relations-tink" style="font-size:16px" text-anchor="start">매질 2 로:  <tspan class="optics-3-stokes-relations-it">rtE</tspan> + <tspan class="optics-3-stokes-relations-it">r</tspan>′<tspan class="optics-3-stokes-relations-it">tE</tspan> = 0</text>
   <text x="14.0" y="344.0" class="optics-3-stokes-relations-taccent optics-3-stokes-relations-b" style="font-size:17px" text-anchor="start">→  <tspan class="optics-3-stokes-relations-it">r</tspan>′ = −<tspan class="optics-3-stokes-relations-it">r</tspan>,   <tspan class="optics-3-stokes-relations-it">tt</tspan>′ = 1 − <tspan class="optics-3-stokes-relations-it">r</tspan><tspan dy="-7" style="font-size:12px">2</tspan><tspan dy="7">​</tspan></text>
-  <text x="14.0" y="374.0" class="optics-3-stokes-relations-tmuted" style="font-size:14px" text-anchor="start">(흡수 없는 경계, 거꾸로 돌린 빛은 원래 빛 <tspan class="optics-3-stokes-relations-it">E</tspan> 하나로 돌아가야 한다)</text>
+  <text x="14.0" y="408.0" class="optics-3-stokes-relations-tmuted" style="font-size:14px" text-anchor="start">흡수 없는 경계에서 거꾸로 돌린 두 빛은 원래 빛 <tspan class="optics-3-stokes-relations-it">E</tspan> 하나로 되돌아가야 한다(맥스웰 방정식의 시간 역전 대칭).</text>
 </svg>

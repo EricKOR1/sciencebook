@@ -83,7 +83,7 @@
       function preset(T, h, mode) { st.T = T; st.h = h; sT.set(T); sH.set(h); setAcc(); newLattice(mode); if (!st.run) for (var k = 0; k < 300; k++) step(); show(); }
       api.button('낮은 온도', function () { preset(1.5, 0, 'up'); }, { parent: g2 });
       api.button('높은 온도', function () { preset(3.5, 0, 'rand'); }, { parent: g2 });
-      api.button('장 뒤집기', function () { preset(1.6, -0.15, 'up'); }, { parent: g2 });
+      api.button('장 뒤집기', function () { preset(1.8, -0.2, 'up'); }, { parent: g2 });
 
       // ── 그리기
       var cv = api.canvas({ aspect: function (w) { return w < 560 ? 2.0 : 0.56; }, label: '이징 격자와 자기화·에너지의 시간 기록' });
@@ -111,8 +111,8 @@
         var T = api.tokens(), w = cv.w, h = cv.h, wide = w >= 560;
         ctx.clearRect(0, 0, w, h);
         var side, x0, y0, G;
-        if (wide) { side = Math.min(h - 16, w * 0.46); x0 = 8; y0 = (h - side) / 2; G = { x: side + 70, y: 10, w: w - side - 84, h: h - 20 }; }
-        else { side = w - 16; x0 = 8; y0 = 8; G = { x: 52, y: side + 26, w: w - 66, h: h - side - 34 }; }
+        if (wide) { side = Math.min(h - 16, w * 0.46); x0 = 8; y0 = (h - side) / 2; G = { x: side + 70, y: 22, w: w - side - 84, h: h - 30 }; }
+        else { side = w - 16; x0 = 8; y0 = 8; G = { x: 52, y: side + 36, w: w - 66, h: h - side - 44 }; }
         drawLattice(T, x0, y0, side);
         drawGraphs(T, G);
       }
@@ -137,10 +137,10 @@
         ctx.strokeStyle = col; ctx.lineWidth = 1.4; ctx.beginPath();
         hist.forEach(function (q, k) { var x = R.x + k / 1000 * R.w, y = Y(q[key]); if (k) ctx.lineTo(x, y); else ctx.moveTo(x, y); });
         ctx.stroke();
-        txt(T, label, R.x + 4, R.y + 12, col, 'left', 12);
+        txt(T, label, R.x + 4, R.y - 5, col, 'left', 12);
       }
       function drawGraphs(T, G) {
-        var gap = 30, gh = (G.h - 2 * gap - 40) / 2;
+        var gap = 36, gh = (G.h - 2 * gap - 40) / 2;
         series(T, { x: G.x, y: G.y, w: G.w, h: gh }, 'm', -1, 1, T.figBlue, '자기화 m(t)', [-1, 0, 1]);
         series(T, { x: G.x, y: G.y + gh + gap, w: G.w, h: gh }, 'e', -2.2, 0.2, T.figRed, '에너지 E(t)/N', [-2, -1, 0]);
         txt(T, '최근 1000 MC 걸음 →', G.x + G.w, G.y + 2 * gh + gap + 16, T.figMuted, 'right', 11);
