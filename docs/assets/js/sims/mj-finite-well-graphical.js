@@ -54,7 +54,7 @@ Sims.register('mj-finite-well-graphical', {
     api.button('예제 5 조건', function () { preset(0.25, 10, 0.067); }, { parent: gP });
     var bD = api.button('델타 극한', function () {
       var alpha = st.V0 * st.a;
-      st.delta = { alpha: alpha, a0: st.a, a1: st.a / 40, t: 0 };
+      st.delta = { alpha: alpha, a0: st.a, a1: st.a / 2000, t: 0 };
       if (api.reduced) { st.delta.t = 1; stepDelta(0); draw(); } else loop.play();
     }, { primary: true, parent: gP });
 
@@ -200,7 +200,7 @@ Sims.register('mj-finite-well-graphical', {
       rB.set(S.slice(0, 5).map(function (s) { var b = s.E + st.V0; return useMeV ? (b * 1000).toFixed(1) : b.toFixed(3); }).join(', ') + (useMeV ? ' meV' : ' eV') + (N > 5 ? ' …' : ''));
       var Ed = -Math.pow(st.V0 * st.a, 2) / (4 * C());
       rD.set('바닥 ' + fmtE(g.E) + ' eV  ↔  −m(V₀a)²/2ħ² = ' + fmtE(Ed) + ' eV');
-      if (st.delta) rS.set('델타 극한 진행: a = ' + st.a.toFixed(4) + ' nm, V₀ = ' + st.V0.toFixed(1) + ' eV (V₀a = ' + st.delta.alpha.toFixed(3) + ' eV·nm 고정)');
+      if (st.delta) rS.set('델타 극한 진행: a = ' + (st.a < 0.01 ? st.a.toExponential(2) : st.a.toFixed(4)) + ' nm, V₀ = ' + st.V0.toFixed(0) + ' eV (V₀a = ' + st.delta.alpha.toFixed(3) + ' eV·nm 고정)');
       else rS.set(fresh ? '맨 위 상태가 E = 0 바로 아래 — z₀ 가 π/2 의 정수배를 막 넘었다' : (N === 1 ? '상태 하나 — 1차원에서는 아무리 얕아도 하나는 있다' : '짝·홀이 번갈아 나온다'));
     }
     api.onResize(draw);
