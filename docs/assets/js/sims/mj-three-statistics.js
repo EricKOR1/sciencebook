@@ -156,7 +156,7 @@ Sims.register('mj-three-statistics', {
       ctx.strokeStyle = col[k]; ctx.lineWidth = 2.2; ctx.beginPath(); var on = false;
       mus.forEach(function (m, j) { var xx = X3(lt0 + (lt1 - lt0) * j / 40); if (!isFinite(m)) { on = false; return; } if (on) ctx.lineTo(xx, Y3(m)); else { ctx.moveTo(xx, Y3(m)); on = true; } });
       ctx.stroke();
-      if (k === 'FD') { var tf = epsF(Nfix); var xf = X3(Math.log10(tf)); ctx.strokeStyle = Tk.figMuted; ctx.setLineDash([3, 3]); ctx.beginPath(); ctx.moveTo(xf, P3.y); ctx.lineTo(xf, P3.y + P3.h); ctx.stroke(); ctx.setLineDash([]); ctx.fillStyle = Tk.figMuted; ctx.font = '11px ' + Tk.fontBody; ctx.textAlign = 'left'; ctx.fillText('T = T_F', xf + 3, P3.y + P3.h - 6); }
+      if (k === 'FD') { var tf = epsF(Nfix); var xf = X3(Math.log10(tf)); ctx.strokeStyle = Tk.figMuted; ctx.setLineDash([3, 3]); ctx.beginPath(); ctx.moveTo(xf, P3.y); ctx.lineTo(xf, P3.y + P3.h); ctx.stroke(); ctx.setLineDash([]); ctx.fillStyle = Tk.figMuted; ctx.font = '11px ' + Tk.fontBody; ctx.textAlign = 'right'; ctx.fillText('T = T_F', xf - 3, P3.y + P3.h - 6); }
       ctx.fillStyle = Tk.figInk; ctx.beginPath(); ctx.arc(X3(st.lt), Y3(mu), 4.5, 0, 7); ctx.fill();
       ctx.restore();
       ctx.fillStyle = Tk.figInk; ctx.font = '600 12px ' + Tk.fontBody; ctx.textAlign = 'left'; ctx.fillText('같은 N 에서 μ(T)/ε₀', P3.x, P3.y - 8);

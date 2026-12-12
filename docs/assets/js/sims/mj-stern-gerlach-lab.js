@@ -259,7 +259,7 @@ Sims.register('mj-stern-gerlach-lab', {
     var rN = api.readout('보낸 원자 '), rA = api.readout('막힌 통로에서 버린 원자 '), rS = api.readout('고른 분석기 '), rQ = api.readout('들어오는 상태와의 각 Θ ');
     function showRead(th) {
       rN.set(String(st.cnt.sent));
-      var ab = []; for (var i = 0; i < st.K - 1; i++) if (A[i].mode !== 'r') ab.push('분석기 ' + (i + 1) + ': ' + st.cnt.abs[i] + ' (이론 ' + (th.abs[i] * Math.max(1, st.cnt.sent)).toFixed(0) + ')');
+      var ab = []; for (var i = 0; i < st.K - 1; i++) if (A[i].mode !== 'r') ab.push('분석기 ' + (i + 1) + ': ' + st.cnt.abs[i] + (st.cnt.sent ? ' (이론 ' + (th.abs[i] * st.cnt.sent).toFixed(0) + ')' : ' (이론 비율 ' + th.abs[i].toFixed(3) + ')'));
       rA.set(ab.length ? ab.join(', ') : '없음');
       var a = A[st.sel];
       rS.set((st.sel + 1) + ' (θ ' + a.th + '°, φ ' + a.ph + '°)' + (st.sel === st.K - 1 ? ', 마지막: 두 출구 모두 계수기' : ''));

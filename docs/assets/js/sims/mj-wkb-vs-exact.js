@@ -230,12 +230,13 @@ Sims.register('mj-wkb-vs-exact', {
       var sub = ['₁', '₂', '₃', '₄'];
       tps.forEach(function (t, k) { ctx.fillText('x' + (sub[k] || ''), sx(t) + 9, P1.y + P1.h - 6); });
       ctx.textAlign = 'left'; ctx.font = '600 12px ' + Tk.fontBody; ctx.fillStyle = Tk.figInk;
-      ctx.fillText(q.n + ', n = ' + st.n, P1.x, P1.y - 9);
+      var ttl = q.n + ', n = ' + st.n, ttlW = ctx.measureText(ttl).width;
       ctx.font = '11px ' + Tk.fontBody;
-      var lx = P1.x + P1.w - (narrow ? 170 : 330), ly = P1.y - 9;
-      var items = [[Tk.figInk, '정확'], [Tk.figRed, 'WKB']]; if (st.uni) items.push([Tk.figGreen, '균일(에어리)']); items.push([Tk.figMuted, 'V(x)']);
-      if (narrow) { lx = P1.x + 130; }
-      items.forEach(function (it, k) { var xk = lx + k * (narrow ? 52 : 72); ctx.fillStyle = it[0]; ctx.fillRect(xk, ly - 4, 14, 3); ctx.fillStyle = Tk.figInk; ctx.fillText(it[1], xk + 18, ly); });
+      var ly = P1.y - 9, gap = narrow ? 10 : 16;
+      var items = [[Tk.figInk, '정확'], [Tk.figRed, 'WKB']]; if (st.uni) items.push([Tk.figGreen, narrow ? '균일' : '균일(에어리)']); items.push([Tk.figMuted, 'V(x)']);
+      var tot = -gap; items.forEach(function (it) { tot += 18 + ctx.measureText(it[1]).width + gap; }); var lx = P1.x + P1.w - tot;
+      ctx.save(); ctx.font = '600 12px ' + Tk.fontBody; ctx.fillStyle = Tk.figInk; ctx.fillText(lx < P1.x + ttlW + 8 ? 'n = ' + st.n : ttl, P1.x, P1.y - 9); ctx.restore();
+      var xk = lx; items.forEach(function (it) { ctx.fillStyle = it[0]; ctx.fillRect(xk, ly - 4, 14, 3); ctx.fillStyle = Tk.figInk; ctx.fillText(it[1], xk + 18, ly); xk += 18 + ctx.measureText(it[1]).width + gap; });
       // ── 아래: 준위 막대
       var Em = 0; for (i = 0; i <= NMAX; i++) Em = Math.max(Em, D.Eex[i], D.Ew[i].E);
       Em *= 1.08;
@@ -265,7 +266,7 @@ Sims.register('mj-wkb-vs-exact', {
       rErr.set((er0 >= 0 ? '+' : '−') + Math.abs(er0).toFixed(Math.abs(er0) < 0.01 ? 4 : 3) + ' %');
       rC.set(q.key === 'dw' ? (D.Ew[st.n].mode === 'well' ? '각 우물 ∫p dx = (k + ½)πħ — 갈라짐 없는 두 겹' : '장벽 위: ∫p dx = (m + ½)πħ, m = ' + D.Ew[st.n].k) : '∫p dx = ' + q.cond);
     }
-    function fmtErr(v, narrow) { var a = Math.abs(v); var s = a < 0.005 ? '0' : a < 0.1 ? a.toFixed(narrow ? 2 : 3) : a < 10 ? a.toFixed(narrow ? 1 : 2) : a.toFixed(0); return (v < 0 && s !== '0' ? '−' : '') + s; }
+    function fmtErr(v, narrow) { var a = Math.abs(v); var s = a < 0.005 ? '0' : a < 0.1 ? a.toFixed(narrow ? 2 : 3).slice(1) : a < 1 ? a.toFixed(2).slice(1) : a < 10 ? a.toFixed(1) : a.toFixed(0); return (v < 0 && s !== '0' ? '−' : '') + s; }
     function niceStep(s) { var p = Math.pow(10, Math.floor(Math.log10(s))), m = s / p; return (m < 1.5 ? 1 : m < 3.5 ? 2 : m < 7.5 ? 5 : 10) * p; }
 
     api.onResize(draw);

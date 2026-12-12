@@ -57,11 +57,11 @@ Sims.register('mj-bose-condensation', {
       if (nar) { var ph = (h - 120) / 3; P1 = { x: 52, y: 20, w: w - 64, h: ph }; P2 = { x: 52, y: P1.y + ph + 46, w: w - 64, h: ph * 0.95 }; P3 = { x: 16, y: P2.y + ph + 40, w: w - 28, h: ph * 0.9 }; }
       else { var lw = w * 0.36; P1 = { x: 56, y: 22, w: lw - 66, h: h - 50 }; P2 = { x: lw + 40, y: 22, w: w - lw - 52, h: h * 0.42 }; P3 = { x: lw + 10, y: h * 0.42 + 66, w: w - lw - 22, h: h * 0.58 - 92 }; }
       // ── 준위 사다리 (대칭 로그 세로축, 단위 ε₁)
-      frame(Tk, P1, '준위와 상태당 채움수 (세로: 에너지/ε₁)');
+      frame(Tk, P1, '준위와 상태당 채움수 (세로 ε/ε₁)');
       var Ymax = Math.log10(1 + 5), Ymin = -Math.log10(1 + 1e5);
-      var EY = function (E) { var v = E >= 0 ? Math.log10(1 + E) : -Math.log10(1 - E); return P1.y + 8 + (Ymax - v) / (Ymax - Ymin) * (P1.h - 16); };
+      var yz = P1.y + 8 + (P1.h - 16) * 0.42, EY = function (E) { if (E >= 0) return yz - Math.min(E, 4.6) / 4.6 * (yz - P1.y - 8); return yz + Math.log10(1 - E) / 5 * (P1.y + P1.h - 8 - yz); };
       ctx.font = '11px ' + Tk.fontMono; ctx.fillStyle = Tk.figMuted; ctx.textAlign = 'right'; ctx.strokeStyle = Tk.rule; ctx.lineWidth = 1;
-      [4, 1, 0, -1, -10, -100, -1000, -1e4, -1e5].forEach(function (E) { var y = EY(E); ctx.beginPath(); ctx.moveTo(P1.x, y); ctx.lineTo(P1.x + P1.w, y); ctx.stroke(); ctx.fillText(E <= -1000 ? '−1e' + Math.round(Math.log10(-E)) : String(E).replace('-', '−'), P1.x - 4, y + 4); });
+      [4, 3, 2, 1, 0, -1, -10, -100, -1000, -1e4, -1e5].forEach(function (E) { var y = EY(E); ctx.beginPath(); ctx.moveTo(P1.x, y); ctx.lineTo(P1.x + P1.w, y); ctx.stroke(); ctx.fillText(E <= -1000 ? '−1e' + Math.round(Math.log10(-E)) : String(E).replace('-', '−'), P1.x - 4, y + 4); });
       var bx0 = P1.x + 34, bwm = P1.w - 44, lmax = Math.log10(N) + 0.3, lmin = -2;
       var BW = function (n) { return n <= 0.01 ? 0 : (Math.log10(n) - lmin) / (lmax - lmin) * bwm; };
       LEV().forEach(function (L) {
@@ -73,7 +73,7 @@ Sims.register('mj-bose-condensation', {
         if (L[0] !== 0) { ctx.strokeStyle = Tk.figBlue; ctx.lineWidth = 1; ctx.strokeRect(bx0, y - 5, BW(n), 10); }
         ctx.fillStyle = Tk.figInk; ctx.font = '11px ' + Tk.fontBody; ctx.textAlign = 'left';
         var lab = (n >= 1e4 ? n.toExponential(1) : n >= 10 ? n.toFixed(0) : n.toFixed(2)) + (L[0] === 0 ? ' = N₀' : ' (×' + L[1] + ')');
-        ctx.fillText(lab, Math.min(bx0 + BW(n) + 4, P1.x + P1.w - 70), y - 7);
+        var lx = bx0 + BW(n) + 4, over = lx > P1.x + P1.w - 74; ctx.fillText(lab, over ? bx0 + 2 : lx, over ? y - 8 : y + 4);
       });
       var muE = -S.a * t / e1; // μ/ε₁
       var ym = EY(Math.max(muE, -1e5));
