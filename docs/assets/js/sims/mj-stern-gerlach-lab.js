@@ -130,12 +130,13 @@ Sims.register('mj-stern-gerlach-lab', {
             if (blocked) {
               var v = vOf(i, s.blk, b);
               rect(s.blk + 3, v, 6, 20, T.figInk, null);
-              text(s.blk + (G.hor ? 3 : 0), v + b * (G.hor ? 12 : 16), '버림 ' + c.abs[i], b, T, { size: 12, color: T.figMuted });
+              text(s.blk + (G.hor ? 3 : 0), v + b * (G.hor ? 12 : 16), (G.hor && K > 2 ? '' : '버림 ') + c.abs[i], b, T, { size: 12, color: T.figMuted });
             }
           });
           if (m === 'r') {
             rect((s.Bn - s.R2 + s.Bn) / 2 - 2, 0, s.R2 + 8, 2 * G.d + 16, null, T.figMuted, 1.2, [4, 3]);
-            text((s.Bn - s.R2 + s.Bn) / 2 - 2, (G.d + 10) * (G.hor ? 1 : -1), '되돌림', G.hor ? 1 : -1, T, { size: 12, color: T.figMuted });
+            if (G.hor) text(s.Bn - 2, -(G.d + 9), '되돌림', -1, T, { size: 12, color: T.figMuted, align: 'right' });
+            else text((s.Bn - s.R2 + s.Bn) / 2 - 2, -(G.d + 10), '되돌림', -1, T, { size: 12, color: T.figMuted });
             if (st.rec) {
               var vr = vOf(i, s.blk, 1);
               rect(s.blk + 2, vr, 12, 12, T.figSoftAmber, T.figAmber, 1.4);
@@ -160,7 +161,7 @@ Sims.register('mj-stern-gerlach-lab', {
         if (G.hor) { text((s.b0 + s.bE) / 2, -G.BX / 2 - 18, ttl, -1, T, { size: 12, bold: true, color: sel ? T.figAccent : T.figInk }); text((s.b0 + s.bE) / 2, -G.BX / 2 - 4, ang, -1, T, { size: 12 }); }
         else { text((s.b0 + s.bE) / 2 - 8, G.BX / 2 + 8, ttl, 1, T, { size: 12, bold: true, color: sel ? T.figAccent : T.figInk }); text((s.b0 + s.bE) / 2 + 9, G.BX / 2 + 8, ang, 1, T, { size: 12 }); }
         // + / − 표시
-        var lu = s.bE + Math.min(s.R1 + 6, 20);
+        var lu = s.bE + (G.hor ? 7 : Math.min(s.R1 + 6, 20));
         text(lu, vOf(i, lu, -1) - 4, '+', -1, T, { size: 13, bold: true, color: T.figMuted });
         text(lu, vOf(i, lu, 1) + 4, '−', 1, T, { size: 13, bold: true, color: T.figMuted });
       }
@@ -254,9 +255,11 @@ Sims.register('mj-stern-gerlach-lab', {
     }
 
     // ── 읽기 값
-    var rN = api.readout('보낸 원자 '), rS = api.readout('고른 분석기 '), rQ = api.readout('들어오는 상태와의 각 Θ ');
+    var rN = api.readout('보낸 원자 '), rA = api.readout('막힌 통로에서 버린 원자 '), rS = api.readout('고른 분석기 '), rQ = api.readout('들어오는 상태와의 각 Θ ');
     function showRead(th) {
       rN.set(String(st.cnt.sent));
+      var ab = []; for (var i = 0; i < st.K - 1; i++) if (A[i].mode !== 'r') ab.push('분석기 ' + (i + 1) + ': ' + st.cnt.abs[i] + ' (이론 ' + (th.abs[i] * Math.max(1, st.cnt.sent)).toFixed(0) + ')');
+      rA.set(ab.length ? ab.join(', ') : '없음');
       var a = A[st.sel];
       rS.set((st.sel + 1) + ' (θ ' + a.th + '°, φ ' + a.ph + '°)' + (st.sel === st.K - 1 ? ', 마지막: 두 출구 모두 계수기' : ''));
       var rin = th.rIn[st.sel], L = Math.hypot(rin[0], rin[1], rin[2]);

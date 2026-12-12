@@ -39,7 +39,7 @@ Sims.register('mj-finite-well-graphical', {
     var rZ = api.readout('z₀'), rN = api.readout('속박 상태 수 N'), rE = api.readout('준위 E (eV)'), rB = api.readout('바닥 기준 E + V₀'), rD = api.readout('델타 극한 비교'), rS = api.readout('상태');
 
     function fmtE(e) { return (Math.abs(e) < 0.1 ? e.toFixed(4) : e.toFixed(3)).replace('-', '−'); }
-    function exitDelta() { if (st.delta) { st.delta = null; loop.pause(); } }
+    function exitDelta() { if (st.delta) { st.delta = null; loop.pause(); st.V0 = sV.value; st.a = sA.value; } }   // 델타 극한을 벗어나면 슬라이더 값으로 돌아간다
     var sV = api.slider({ id: 'mj-finite-well-graphical-v0', label: '깊이 V₀', min: 0.01, max: 2, step: 0.01, value: st.V0,
       format: function (v) { return v.toFixed(2) + ' eV'; }, onInput: function (v) { exitDelta(); st.V0 = v; draw(); } });
     var sA = api.slider({ id: 'mj-finite-well-graphical-a', label: '너비 a', min: 0.1, max: 10, step: 0.05, value: st.a,
@@ -53,6 +53,7 @@ Sims.register('mj-finite-well-graphical', {
     api.button('문제 2 조건', function () { preset(2.0, 0.8, 1); }, { parent: gP });
     api.button('예제 5 조건', function () { preset(0.25, 10, 0.067); }, { parent: gP });
     var bD = api.button('델타 극한', function () {
+      exitDelta(); st.V0 = sV.value; st.a = sA.value;   // 늘 슬라이더 값에서 출발(거듭 눌러도 a 가 한없이 작아지지 않게)
       var alpha = st.V0 * st.a;
       st.delta = { alpha: alpha, a0: st.a, a1: st.a / 2000, t: 0 };
       if (api.reduced) { st.delta.t = 1; stepDelta(0); draw(); } else loop.play();

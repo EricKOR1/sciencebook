@@ -1,7 +1,7 @@
 /* 열·통계물리학 1: 르장드르 변환 탐색기 — U(S)의 접선 절편이 F(T)이고, F(T) = min_S [U(S) − TS] */
 Sims.register('mj-legendre-transform', {
   title: '르장드르 변환 탐색기 — U(S)의 접선에서 F(T)로',
-  caption: '온도 T 를 움직이면 왼쪽 U(S) 곡선에 기울기가 T 인 접선(빨강)이 닿고, 그 세로축(S = 0) 절편이 F = U − TS 이다. 보라 점선은 직선을 뺀 함수 U(S) − TS 이며, 그 가장 낮은 점의 높이가 절편과 같고 위치가 접점과 같다(F = min[U − TS]). 오른쪽에는 지나온 T 마다 점 (T, F)가 찍혀 위로 볼록한 F(T) 곡선이 되고, 그 기울기가 −S 이다. 「가운데가 오목한 U(S)」를 고르면 한 직선이 두 점에 함께 닿는 온도에서 접점이 건너뛰고 F(T)의 기울기가 꺾인다(1차 상전이의 예고). 단위: 예제 5의 단원자 이상 기체에서 Nk_B = 1, c = 1, V/N = 1 로 둔 U = exp(2S/3). 오목한 곡선은 여기에 봉우리 0.3·exp[−(S − 0.5)²/(2·0.4²)] 를 더한 설명용 모형이다.',
+  caption: '온도 T 를 움직이면 왼쪽 U(S) 곡선에 기울기가 T 인 접선(빨강)이 닿고, 그 세로축(S = 0) 절편이 F = U − TS 이다. 보라 점선은 직선을 뺀 함수 U(S) − TS 이며, 그 가장 낮은 점의 높이가 절편과 같고 위치가 접점과 같다(F = min[U − TS]). 오른쪽(좁은 화면에서는 아래)에는 지나온 T 마다 점 (T, F)가 찍혀 위로 볼록한 F(T) 곡선이 되고, 그 기울기가 −S 이다. 「T 를 끝까지 훑기」는 T 를 0.2 에서 3 까지 저절로 움직이며, 훑는 동안 다시 누르면 멈추고 한 번 더 누르면 이어서 훑는다. 「가운데가 오목한 U(S)」를 고르면 한 직선이 두 점에 함께 닿는 온도에서 접점이 건너뛰고 F(T)의 기울기가 꺾인다(1차 상전이의 예고). 단위: 예제 5의 단원자 이상 기체에서 Nk_B = 1, c = 1, V/N = 1 로 둔 U = exp(2S/3). 오목한 곡선은 여기에 봉우리 0.3·exp[−(S − 0.5)²/(2·0.4²)] 를 더한 설명용 모형이다.',
   init: function (api) {
     var BUMP = { A: 0.3, s0: 0.5, w: 0.4 };
     var st = { T: 1.0, bumpy: false, trace: {}, sweeping: false };
@@ -18,6 +18,7 @@ Sims.register('mj-legendre-transform', {
     var bA = api.button('아래로 볼록한 U(S)', function () { setMode(false); }, { toggle: true, pressed: true, parent: g });
     var bB = api.button('가운데가 오목한 U(S)', function () { setMode(true); }, { toggle: true, pressed: false, parent: g });
     var bSweep = api.button('T 를 끝까지 훑기', function () { sweep(); }, { primary: true });
+    sT.input.addEventListener('input', function () { if (st.sweeping) stopSweep('이어서 훑기'); });
     api.button('찍은 점 지우기', function () { st.trace = {}; mark(); draw(); });
 
     function U(S) { var u = Math.exp(2 * S / 3); if (st.bumpy) { var d = S - BUMP.s0; u += BUMP.A * Math.exp(-d * d / (2 * BUMP.w * BUMP.w)); } return u; }
@@ -49,19 +50,22 @@ Sims.register('mj-legendre-transform', {
     }
     function setMode(b) {
       st.bumpy = b; bA.setAttribute('aria-pressed', b ? 'false' : 'true'); bB.setAttribute('aria-pressed', b ? 'true' : 'false');
-      st.trace = {}; findTransition(); mark(); draw();
+      st.trace = {}; if (!st.sweeping) bSweep.textContent = 'T 를 끝까지 훑기'; findTransition(); mark(); draw();
     }
     function mark() { st.trace[st.T.toFixed(2)] = true; }
     var loop = api.loop(function (dt) {
       if (!st.sweeping) return;
       var v = Math.min(3, st.T + dt * 0.6);
-      sT.set(v); if (v >= 3) { st.sweeping = false; loop.pause(); }
+      sT.set(v); if (v >= 3) stopSweep('T 를 끝까지 훑기');
     });
     loop.pause();
+    function stopSweep(lbl) { st.sweeping = false; loop.pause(); bSweep.textContent = lbl; }
+    /* 누를 때마다: 처음부터 훑기 → 멈춤 → 멈춘 자리에서 이어 훑기 */
     function sweep() {
-      st.trace = {};
-      if (api.reduced) { for (var v = 0.2; v <= 3.0001; v += 0.01) st.trace[v.toFixed(2)] = true; sT.set(3); return; }
-      sT.set(0.2); st.sweeping = true; loop.play();
+      if (st.sweeping) { stopSweep('이어서 훑기'); return; }
+      if (api.reduced) { st.trace = {}; for (var v = 0.2; v <= 3.0001; v += 0.01) st.trace[v.toFixed(2)] = true; sT.set(3); return; }
+      if (bSweep.textContent !== '이어서 훑기' || st.T >= 3) { st.trace = {}; sT.set(0.2); }
+      st.sweeping = true; bSweep.textContent = '멈춤'; loop.play();
     }
 
     function panels() {
@@ -74,7 +78,7 @@ Sims.register('mj-legendre-transform', {
     }
     function axes(T, m, xt, yt, xl, yl) {
       var r = m.r;
-      ctx.lineWidth = 1; ctx.strokeStyle = T.rule; ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody;
+      ctx.lineWidth = 1; ctx.strokeStyle = T.rule; ctx.fillStyle = T.figMuted; ctx.font = '12px ' + T.fontBody;
       ctx.textAlign = 'center';
       xt.forEach(function (x) { ctx.beginPath(); ctx.moveTo(m.X(x), r.y); ctx.lineTo(m.X(x), r.y + r.h); ctx.stroke(); ctx.fillText(String(x).replace('-', '−'), m.X(x), r.y + r.h + 14); });
       ctx.textAlign = 'right';
@@ -92,7 +96,7 @@ Sims.register('mj-legendre-transform', {
     }
     function dot(x, y, r, col) { ctx.fillStyle = col; ctx.beginPath(); ctx.arc(x, y, r, 0, 2 * Math.PI); ctx.fill(); }
     function label(s, x, y, col, align, italic) {
-      ctx.font = (italic ? 'italic ' : '') + '12px ' + api.tokens().fontBody; ctx.textAlign = align || 'left';
+      ctx.font = (italic ? 'italic ' : '') + '13px ' + api.tokens().fontBody; ctx.textAlign = align || 'left';
       ctx.lineWidth = 3; ctx.strokeStyle = api.tokens().figPaper; ctx.strokeText(s, x, y); ctx.fillStyle = col; ctx.fillText(s, x, y);
     }
 
@@ -139,8 +143,10 @@ Sims.register('mj-legendre-transform', {
       }
       ctx.restore();
       label('F(T)', R.X(2.2) + 8, R.Y(Fof(2.2).F) - 8, T.figViolet, 'left', true);
-      label('기울기 −S', R.X(Math.min(Tm + dT, 2.95)), R.Y(best.F + slope * Math.min(dT, 2.95 - Tm)) + (slope < 0 ? 16 : -8), T.figAmber, 'right', false);
-      if (trans) label('꺾임 T ≈ ' + trans.T.toFixed(2), R.X(trans.T) + 5, P[1].y + 14, T.figGreen, 'left', false);
+      var ySl = R.Y(best.F + slope * Math.min(dT, 2.95 - Tm)) + (slope < 0 ? 17 : -8);
+      if (ySl < P[1].y + 16) ySl += 26;   // 위 테두리 밖으로 나가지 않게
+      label('기울기 −S', R.X(Math.min(Tm + dT, 2.95)), ySl, T.figAmber, 'right', false);
+      if (trans) label('꺾임 T ≈ ' + trans.T.toFixed(2), R.X(trans.T) + 5, P[1].y + P[1].h - 8, T.figGreen, 'left', false);
       function m(v, k) { return v.toFixed(k).replace('-', '−'); }
       rT.set(m(Tm, 2)); rS.set(m(best.S, 3)); rF.set(m(best.F, 3)); rd.set(m(-best.S, 3));
     }

@@ -39,6 +39,7 @@ Sims.register('mj-quantum-revival', {
       carpet = new Float32Array(NT * NX);
       var R = new Float64Array(NX), I = new Float64Array(NX);
       for (var j = 0; j < NT; j++) { field(j / (NT - 1), R, I); for (var i = 0; i < NX; i++) carpet[j * NX + i] = R[i] * R[i] + I[i] * I[i]; }
+      for (var i0 = 0; i0 < NX; i0++) dmax = Math.max(dmax, carpet[i0]);   // 벽에 걸려 잘린 묶음은 처음 봉우리가 1/(√π σ) 보다 높다
       img = null;
     }
     function rgb(c) {
