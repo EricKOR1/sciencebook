@@ -169,7 +169,8 @@ $\dot x=f(x,y)$, $\dot y=h(x,y)$ 꼴의 연립 1계 방정식(수학 도구 4 '�
 
 $$
 \begin{aligned}
-&\text{흡수: } N_1B_{12}\rho,\quad \text{유도 방출: } N_2B_{21}\rho,\quad \text{자발 방출: } N_2A_{21}\\
+&\text{흡수: } N_1B_{12}\rho,\quad \text{유도 방출: } N_2B_{21}\rho\\
+&\text{자발 방출: } N_2A_{21}\\
 &g_1B_{12}=g_2B_{21},\qquad \frac{A_{21}}{B_{21}}=\frac{\hbar\omega^3n^3}{\pi^2c^3}
 \end{aligned}
 $$
@@ -383,10 +384,11 @@ $$
 > [!IMPORTANT]
 > **문턱 조건**
 > $$
-> R_1R_2\,e^{2(\gamma_\mathrm{th}-\alpha)L}=1
-> \;\Rightarrow\;
-> \gamma_\mathrm{th}=\alpha+\frac{1}{2L}\ln\frac{1}{R_1R_2},
+> \begin{aligned}
+> &R_1R_2\,e^{2(\gamma_\mathrm{th}-\alpha)L}=1\\
+> &\gamma_\mathrm{th}=\alpha+\frac{1}{2L}\ln\frac{1}{R_1R_2},
 > \qquad \Delta N_\mathrm{th}=\frac{\gamma_\mathrm{th}}{\sigma}
+> \end{aligned}
 > $$
 > 이득 매질이 공진기의 일부(길이 $l$)만 채우면 $2\gamma L$ 을 $2\gamma l$ 로 바꾼다. 진폭에 대해서는 왕복 위상이 $2\pi$ 의 정수배라는 조건이 더 붙는다(⑤의 세로 방식).
 
@@ -505,7 +507,10 @@ $$
 펌프를 갑자기 켜면 반전이 먼저 문턱을 넘어 쌓이고, 늦게 불어난 광자가 반전을 문턱 아래로 깎아 내린 뒤 광자가 줄어드는 일이 되풀이된다. 디딤돌 4 처럼 정상 상태 ② 둘레에서 선형화하면 출렁임의 각진동수와 감쇠율은
 
 $$
-\omega_R\approx\sqrt{\frac{r-1}{\tau_2\tau_p}},\qquad \Gamma_R=\frac{r}{2\tau_2},\qquad r=\frac{R_p}{R_{p,\mathrm{th}}}
+\begin{aligned}
+&\omega_R\approx\sqrt{\frac{r-1}{\tau_2\tau_p}},\qquad \Gamma_R=\frac{r}{2\tau_2}\\
+&r=\frac{R_p}{R_{p,\mathrm{th}}}
+\end{aligned}
 $$
 
 이다(유도는 문제 17). Nd:YAG ($\tau_2=230\ \mu\mathrm s$, $\tau_p=10\ \mathrm{ns}$, $r=2$)에서는 $\omega_R/2\pi\approx105\ \mathrm{kHz}$ 로, 출력이 수 μs 간격의 뾰족한 봉우리를 내며 수십~수백 μs 에 걸쳐 가라앉는다. $\tau_2\gg\tau_p$ 인 고체 레이저에서 두드러지고, 위 준위 수명이 ns 인 반도체 레이저에서는 GHz 로 빨라져 직접 변조의 속도 한계가 된다.
@@ -753,7 +758,10 @@ $$
 일반물리학 11 '전반사와 분산'에서 본 것처럼 광섬유는 굴절률 $n_1$ 인 **코어**를 조금 낮은 $n_2$ 의 **클래딩**이 감싼 구조이다. 코어–클래딩 면에 임계각보다 비스듬히 닿는 빛은 전반사로 갇힌다. 축과 이루는 각이 $\theta$ 인 코어 속 광선이 갇히려면 $n_1\cos\theta\ge n_2$ 이어야 하고, 끝면의 굴절(공기 $n_0=1$)까지 넣으면 받아들이는 최대 입사각은
 
 $$
-\sin\theta_\text{max}=\mathrm{NA}=\sqrt{n_1^2-n_2^2}\approx n_1\sqrt{2\Delta},\qquad \Delta=\frac{n_1-n_2}{n_1}
+\begin{aligned}
+\sin\theta_\text{max}&=\mathrm{NA}=\sqrt{n_1^2-n_2^2}\approx n_1\sqrt{2\Delta}\\
+\Delta&=\frac{n_1-n_2}{n_1}
+\end{aligned}
 $$
 
 이다. 통신용 광섬유는 $\Delta$ 가 1 % 이하라 NA 가 0.1~0.2 이다.
@@ -882,8 +890,10 @@ $$
 > [!IMPORTANT]
 > **2차 조화파의 세기와 위상 맞춤**
 > $$
-> I_{2\omega}\propto\big(\chi^{(2)}\big)^2I_\omega^2\,L^2\,\frac{\sin^2(\Delta kL/2)}{(\Delta kL/2)^2},
-> \qquad L_c=\frac{\pi}{\Delta k}=\frac{\lambda_0}{4\big[n(2\omega)-n(\omega)\big]}
+> \begin{aligned}
+> I_{2\omega}&\propto\big(\chi^{(2)}\big)^2I_\omega^2\,L^2\,\frac{\sin^2(\Delta kL/2)}{(\Delta kL/2)^2}\\
+> L_c&=\frac{\pi}{\Delta k}=\frac{\lambda_0}{4\big[n(2\omega)-n(\omega)\big]}
+> \end{aligned}
 > $$
 > $\Delta k=0$ (**위상 맞춤**)이면 조화파가 $L^2$ 으로 자라고, 아니면 길이 $L_c$ 마다 커졌다 줄었다 한다. $L_c$ 는 이 소절의 '위상 맞춤 결맞음 길이'로, 광학 3 의 시간 결맞음 길이 $l_c$ 와 다른 양이다.
 
@@ -917,7 +927,10 @@ $$
 반전 대칭 매질에서도 3차 항은 남는다. 진동수 $\omega$ 의 빛 자신에 대한 3차 응답은 굴절률을 세기에 비례해 바꾼다(광학적 커 효과).
 
 $$
-n=n_0+n_\mathrm{NL}I,\qquad n_\mathrm{NL}\approx2.6\times10^{-20}\ \mathrm{m^2/W}\ (\text{용융 실리카, 약})
+\begin{aligned}
+n&=n_0+n_\mathrm{NL}I\\
+n_\mathrm{NL}&\approx2.6\times10^{-20}\ \mathrm{m^2/W}\ (\text{용융 실리카, 약})
+\end{aligned}
 $$
 
 $1\ \mathrm{GW/cm^2}$ 에서도 $\Delta n=2.6\times10^{-7}$ 로 작지만, 레이저 빔에서 두 가지 큰 결과를 낳는다.
@@ -981,8 +994,10 @@ $1\ \mathrm{GW/cm^2}$ 에서도 $\Delta n=2.6\times10^{-7}$ 로 작지만, 레�
 광학 3 맛보기 '세기 간섭계'의 핸버리 브라운–트위스 실험을 광자로 다시 보자. 빛을 빔 가르개로 둘로 나누어 두 검출기의 세기 곱을 평균한 **2차 상관 함수**는
 
 $$
-g^{(2)}(\tau)=\frac{\langle I(t)I(t+\tau)\rangle}{\langle I\rangle^2},\qquad
-g^{(2)}(0)=\frac{\langle n(n-1)\rangle}{\langle n\rangle^2}=1+\frac{(\Delta n)^2-\bar n}{\bar n^2}
+\begin{aligned}
+g^{(2)}(\tau)&=\frac{\langle I(t)I(t+\tau)\rangle}{\langle I\rangle^2}\\
+g^{(2)}(0)&=\frac{\langle n(n-1)\rangle}{\langle n\rangle^2}=1+\frac{(\Delta n)^2-\bar n}{\bar n^2}
+\end{aligned}
 $$
 
 이다. 둘째 식은 광자를 셀 때의 꼴로, $n(n-1)$ 은 '광자 둘이 동시에 있을' 짝의 수이다. 표의 분산을 넣으면
