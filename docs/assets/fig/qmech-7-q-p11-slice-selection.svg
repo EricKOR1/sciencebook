@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t-qmech-7-q-p11-slice-selection d-qmech-7-q-p11-slice-selection">
+  <title id="t-qmech-7-q-p11-slice-selection">그림 양자역학 7-12 문제 11의 단면 선택</title>
+  <desc id="d-qmech-7-q-p11-slice-selection">왼쪽: 옆에서 본 몸통과 z 축(머리 → 발). 오른쪽: 기울기 코일이 만든 B_z(z) = B₀ + Gz 는 z 에 따라 곧게 커지고, 공명 진동수 ω₀ = γB_z(z) 도 자리마다 다르다. 펄스(진동수 ω)가 덮는 진동수 띠(폭 2Ω)는 이 직선을 거쳐 몸통의 얇은 판 하나에 대응한다. 모식도.</desc>
+  <style>
+    .q7p11-sink{fill:none;stroke:var(--fig-ink)}
+    .q7p11-fink{fill:var(--fig-ink);stroke:none}
+    .q7p11-tink{fill:var(--fig-ink)}
+    .q7p11-smuted{fill:none;stroke:var(--fig-muted)}
+    .q7p11-fmuted{fill:var(--fig-muted);stroke:none}
+    .q7p11-tmuted{fill:var(--fig-muted)}
+    .q7p11-sline{fill:none;stroke:var(--fig-line)}
+    .q7p11-fline{fill:var(--fig-line);stroke:none}
+    .q7p11-tline{fill:var(--fig-line)}
+    .q7p11-sblue{fill:none;stroke:var(--fig-blue)}
+    .q7p11-fblue{fill:var(--fig-blue);stroke:none}
+    .q7p11-tblue{fill:var(--fig-blue)}
+    .q7p11-sred{fill:none;stroke:var(--fig-red)}
+    .q7p11-fred{fill:var(--fig-red);stroke:none}
+    .q7p11-tred{fill:var(--fig-red)}
+    .q7p11-sgreen{fill:none;stroke:var(--fig-green)}
+    .q7p11-fgreen{fill:var(--fig-green);stroke:none}
+    .q7p11-tgreen{fill:var(--fig-green)}
+    .q7p11-samber{fill:none;stroke:var(--fig-amber)}
+    .q7p11-famber{fill:var(--fig-amber);stroke:none}
+    .q7p11-tamber{fill:var(--fig-amber)}
+    .q7p11-sviolet{fill:none;stroke:var(--fig-violet)}
+    .q7p11-fviolet{fill:var(--fig-violet);stroke:none}
+    .q7p11-tviolet{fill:var(--fig-violet)}
+    .q7p11-steal{fill:none;stroke:var(--fig-teal)}
+    .q7p11-fteal{fill:var(--fig-teal);stroke:none}
+    .q7p11-tteal{fill:var(--fig-teal)}
+    .q7p11-saccent{fill:none;stroke:var(--fig-accent)}
+    .q7p11-faccent{fill:var(--fig-accent);stroke:none}
+    .q7p11-taccent{fill:var(--fig-accent)}
+    .q7p11-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .q7p11-fsred{fill:var(--fig-soft-red);stroke:none}
+    .q7p11-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .q7p11-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .q7p11-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .q7p11-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .q7p11-fpaper{fill:var(--fig-paper)}
+    .q7p11-fpanel{fill:var(--fig-panel)}
+    .q7p11-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .q7p11-it{font-style:italic}
+    .q7p11-b{font-weight:600}
+  </style>
+  <circle cx="120.0" cy="92.0" r="22.0" class="q7p11-fsamber" style="stroke:var(--fig-amber);stroke-width:1.6"/>
+  <path d="M90,122 Q120,112 150,122 L154,250 Q150,262 140,262 L138,355 L102,355 L100,262 Q90,262 86,250 Z" class="q7p11-fsamber" style="stroke:var(--fig-amber);stroke-width:1.6"/>
+  <line x1="42.0" y1="50.0" x2="42.0" y2="372.0" class="q7p11-sink" style="stroke-width:1.5"/>
+  <polygon points="42.0,380.0 38.0,371.0 46.0,371.0" class="q7p11-fink"/>
+  <text x="34.0" y="378.0" class="q7p11-tink" style="font-size:15px" text-anchor="end"><tspan style="font-style:italic">z</tspan></text>
+  <text x="48.0" y="46.0" class="q7p11-tmuted" style="font-size:13px" text-anchor="start">머리</text>
+  <text x="48.0" y="390.0" class="q7p11-tmuted" style="font-size:13px" text-anchor="start">발</text>
+  <line x1="300.0" y1="50.0" x2="300.0" y2="372.0" class="q7p11-sink" style="stroke-width:1.4"/>
+  <polygon points="300.0,380.0 296.0,371.0 304.0,371.0" class="q7p11-fink"/>
+  <line x1="300.0" y1="370.0" x2="672.0" y2="370.0" class="q7p11-sink" style="stroke-width:1.4"/>
+  <polygon points="680.0,370.0 671.0,374.0 671.0,366.0" class="q7p11-fink"/>
+  <text x="676.0" y="392.0" class="q7p11-tink" style="font-size:15px" text-anchor="end"><tspan style="font-style:italic">B</tspan><tspan dy="4" style="font-size:11px"><tspan style="font-style:italic">z</tspan></tspan><tspan dy="-4">​</tspan></text>
+  <text x="292.0" y="378.0" class="q7p11-tink" style="font-size:15px" text-anchor="end"><tspan style="font-style:italic">z</tspan></text>
+  <rect x="454.9" y="60.0" width="30.9" height="310.0" rx="0" class="q7p11-fsviolet" style="stroke:none"/>
+  <line x1="470.3" y1="60.0" x2="470.3" y2="370.0" class="q7p11-sviolet" style="stroke-width:1.4;stroke-dasharray:5 3"/>
+  <text x="472.3" y="390.0" class="q7p11-tviolet" style="font-size:14px" text-anchor="middle"><tspan style="font-style:italic">ω</tspan>/<tspan style="font-style:italic">γ</tspan></text>
+  <line x1="470.3" y1="348.0" x2="480.8" y2="348.0" class="q7p11-sviolet" style="stroke-width:1.3"/>
+  <polygon points="485.8,348.0 479.8,351.0 479.8,345.0" class="q7p11-fviolet"/>
+  <line x1="470.3" y1="348.0" x2="459.9" y2="348.0" class="q7p11-sviolet" style="stroke-width:1.3"/>
+  <polygon points="454.9,348.0 460.9,345.0 460.9,351.0" class="q7p11-fviolet"/>
+  <text x="491.8" y="352.0" class="q7p11-tviolet" style="font-size:14px" text-anchor="start">2Ω/<tspan style="font-style:italic">γ</tspan> (진동수 폭 2Ω)</text>
+  <text x="491.8" y="110.0" class="q7p11-tviolet" style="font-size:14px" text-anchor="start">펄스가 덮는 진동수 띠</text>
+  <line x1="330.3" y1="60.0" x2="620.0" y2="360.0" class="q7p11-sblue" style="stroke-width:2.6"/>
+  <text x="542.3" y="265.0" class="q7p11-tblue" style="font-size:15px" text-anchor="start"><tspan style="font-style:italic">B</tspan><tspan dy="4" style="font-size:11px"><tspan style="font-style:italic">z</tspan></tspan><tspan dy="-4">​</tspan>(<tspan style="font-style:italic">z</tspan>) = <tspan style="font-style:italic">B</tspan><tspan dy="4" style="font-size:11px">0</tspan><tspan dy="-4">​</tspan> + <tspan style="font-style:italic">Gz</tspan></text>
+  <line x1="80.0" y1="189.0" x2="454.9" y2="189.0" class="q7p11-sviolet" style="stroke-width:1.1;stroke-dasharray:4 3"/>
+  <line x1="80.0" y1="221.0" x2="485.8" y2="221.0" class="q7p11-sviolet" style="stroke-width:1.1;stroke-dasharray:4 3"/>
+  <rect x="84.0" y="189.0" width="72.0" height="32.0" rx="0" class="q7p11-fsviolet" style="stroke:var(--fig-violet);stroke-width:1.4"/>
+  <text x="164.0" y="183.0" class="q7p11-tviolet" style="font-size:14px" text-anchor="start">들뜨는 판</text>
+</svg>

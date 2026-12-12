@@ -1,13 +1,13 @@
 /* 열·통계물리학 3 바른틀 앙상블: 2준위계 탐색기 — Z₁ 의 두 항, 점유 확률, U, 쇼트키 열용량, 에너지 요동 */
 Sims.register('mj-two-level-schottky', {
   title: '2준위계 탐색기: 분배 함수, 쇼트키 열용량, 에너지 요동',
-  caption: '간격 Δ/k_B, 축퇴도 g₀·g₁ 과 열원의 온도 T 를 바꿔 보자. 왼쪽 위는 분배 함수 Z₁ = g₀ + g₁e^(−Δ/k_BT) 의 두 항, 왼쪽 아래는 볼츠만 확률에 따라 매번 새로 뽑은 입자 100 개의 배치이다. 오른쪽은 들뜬 준위 점유 P₁, U/NΔ, C_V/Nk_B, S/Nk_B 를 로그 온도 축에 그린 곡선이고 세로선이 지금 온도이다. 쇼트키 봉우리는 g₁/g₀ 가 클수록 낮은 온도에서 높게 서고, 그 근처에서 N 개 계의 에너지 출렁임(뽑은 표본의 표준 편차)이 √(k_BT²C_V) 와 같아지며 가장 크다. 입자는 서로 독립이고 구별되며(결정 자리), 열원은 양의 온도이다(음의 온도는 다루지 않는다).',
+  caption: '간격 Δ/k_B, 축퇴도 g₀·g₁ 과 열원의 온도 T 를 바꿔 보자. 왼쪽 위는 분배 함수 Z₁ = g₀ + g₁e^(−Δ/k_BT) 의 두 항, 왼쪽 아래는 볼츠만 확률에 따라 매번 새로 뽑은 입자 100 개의 배치이다. 오른쪽은 들뜬 준위 점유 P₁(바닥 에너지를 0 으로 두면 U/NΔ 와 같다), C_V/Nk_B, S/Nk_B 를 로그 온도 축에 그린 곡선이고 세로선이 지금 온도이다. 쇼트키 봉우리는 g₁/g₀ 가 클수록 낮은 온도에서 높게 서고, 그 근처에서 N 개 계의 에너지 출렁임(뽑은 표본의 표준 편차)이 √(k_BT²C_V) 와 같아지며 가장 크다. 입자는 서로 독립이고 구별되며(결정 자리), 열원은 양의 온도이다(음의 온도는 다루지 않는다).',
   init: function (api) {
     var st = { lD: Math.log10(100), g0: 1, g1: 3, lT: Math.log10(35), N: 100 };
     var cv = api.canvas({ aspect: function (w) { return w < 640 ? 1.45 : 0.52; }, label: '2준위계의 분배 함수 항, 입자 배치, 열역학량 곡선' });
     var ctx = cv.ctx;
     var rZ = api.readout('Z₁ = g₀ + g₁e^(−Δ/k_BT)');
-    var rP = api.readout('P₁ · U/NΔ · C_V/Nk_B · S/Nk_B');
+    var rP = api.readout('P₁ = U/NΔ · C_V/Nk_B · S/Nk_B');
     var rF = api.readout('N 개 계의 에너지 표준 편차 (단위 Δ): 표본 / √(k_BT²C_V)');
     var rK = api.readout('봉우리');
     api.slider({ id: 'mj-two-level-schottky-d', label: '간격 Δ/k_B', min: Math.log10(0.5), max: Math.log10(500), step: 0.001, value: st.lD,
@@ -54,7 +54,6 @@ Sims.register('mj-two-level-schottky', {
         ctx.fillStyle = it[3]; ctx.fillRect(P1.x, y, it[0] * sc, bh); ctx.strokeStyle = it[2]; ctx.lineWidth = 1.4; ctx.strokeRect(P1.x, y, Math.max(it[0] * sc, 1), bh);
         ctx.fillStyle = Tk.figInk; ctx.font = '12px ' + Tk.fontBody; ctx.fillText(it[1], P1.x + 4, y + bh + 13);
       });
-      ctx.strokeStyle = Tk.figMuted; ctx.setLineDash([3, 3]); ctx.beginPath(); ctx.moveTo(P1.x + st.g0 * sc, P1.y); ctx.lineTo(P1.x + st.g0 * sc, P1.y + P1.h); ctx.stroke(); ctx.setLineDash([]);
       // 입자 배치
       var yU = P2.y + 26, yL = P2.y + P2.h - 10;
       ctx.font = '600 12px ' + Tk.fontBody; ctx.fillStyle = Tk.figInk; ctx.fillText('입자 100 개 (볼츠만 확률로 매번 새로 뽑음)', P2.x, P2.y - 6);
@@ -82,7 +81,7 @@ Sims.register('mj-two-level-schottky', {
       ctx.strokeStyle = Tk.figLine; ctx.strokeRect(P3.x, P3.y, P3.w, P3.h);
       ctx.fillStyle = Tk.figInk; ctx.font = '12px ' + Tk.fontBody; ctx.textAlign = 'center';
       ctx.fillText('k_BT/Δ (로그 눈금)', P3.x + P3.w / 2, P3.y + P3.h + 30);
-      var ser = [['P₁', 'P1', Tk.figViolet, [6, 4]], ['U/NΔ', 'U', Tk.figGreen, [2, 3]], ['C_V/Nk_B', 'C', Tk.figRed, []], ['S/Nk_B', 'S', Tk.figBlue, []]];
+      var ser = [['P₁ = U/NΔ', 'P1', Tk.figViolet, [6, 4]], ['C_V/Nk_B', 'C', Tk.figRed, []], ['S/Nk_B', 'S', Tk.figBlue, []]];
       ctx.save(); ctx.beginPath(); ctx.rect(P3.x, P3.y, P3.w, P3.h); ctx.clip();
       ser.forEach(function (s) {
         ctx.strokeStyle = s[2]; ctx.lineWidth = s[1] === 'C' ? 2.6 : 2; ctx.setLineDash(s[3]); ctx.beginPath();
@@ -103,7 +102,7 @@ Sims.register('mj-two-level-schottky', {
       if (lt0 < lo || lt0 > hi) { ctx.fillStyle = Tk.figMuted; ctx.textAlign = 'left'; ctx.fillText(lt0 < lo ? '← 지금 온도는 그래프 왼쪽 밖' : '지금 온도는 그래프 오른쪽 밖 →', P3.x + 90, P3.y + P3.h - 8); }
       // 읽은 값
       rZ.set(st.g0 + ' + ' + st.g1 + '·e^(−' + (q.x < 100 ? q.x.toFixed(3) : '…') + ') = ' + Z.toFixed(4));
-      rP.set(q.P1.toFixed(3) + ' · ' + q.U.toFixed(3) + ' · ' + q.C.toFixed(3) + ' · ' + q.S.toFixed(3));
+      rP.set(q.P1.toFixed(3) + ' · ' + q.C.toFixed(3) + ' · ' + q.S.toFixed(3));
       var m = 0, m2 = 0; samples.forEach(function (k) { m += k; m2 += k * k; }); var n = samples.length; m /= n; var sd = Math.sqrt(Math.max(m2 / n - m * m, 0));
       var th_ = Math.sqrt(st.N * q.C) * t;
       rF.set('N = ' + st.N + ': ' + sd.toFixed(2) + ' / ' + th_.toFixed(2) + ' (표본 ' + n + ' 개)');

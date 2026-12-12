@@ -6,7 +6,7 @@ Sims.register('mj-brillouin-explorer', {
     var MUB_K = 0.67171;   // μ_B/k_B (K/T)
     var Js = [0.5, 1, 1.5, 2, 2.5, 3, 3.5];
     var st = { J: 3.5, g: 2, B: 5, lT: Math.log10(2), henry: false };
-    var cv = api.canvas({ aspect: function (w) { return w < 640 ? 1.6 : 0.62; }, label: '준위 사다리와 점유, 브릴루앙 곡선, 엔트로피·열용량 곡선' });
+    var cv = api.canvas({ aspect: function (w) { return w < 640 ? 1.75 : 0.62; }, label: '준위 사다리와 점유, 브릴루앙 곡선, 엔트로피·열용량 곡선' });
     var ctx = cv.ctx;
     var rX = api.readout('x = g_Jμ_B JB/k_BT');
     var rM = api.readout('M/M_sat (브릴루앙) / 퀴리 법칙');
@@ -45,7 +45,7 @@ Sims.register('mj-brillouin-explorer', {
       ctx.clearRect(0, 0, w, h);
       var T = Math.pow(10, st.lT), J = st.J, y = st.g * MUB_K * st.B / T, x = J * y, s = stat(J, y);
       var P1, P2, P3;
-      if (narrow) { P1 = { x: 40, y: 22, w: w - 56, h: h * 0.24 }; P2 = { x: 44, y: h * 0.24 + 56, w: w - 60, h: h * 0.33 }; P3 = { x: 44, y: h * 0.57 + 70, w: w - 60, h: h * 0.43 - 112 }; }
+      if (narrow) { P1 = { x: 40, y: 22, w: w - 56, h: h * 0.24 }; P2 = { x: 44, y: h * 0.24 + 56, w: w - 60, h: h * 0.33 }; P3 = { x: 44, y: h * 0.57 + 104, w: w - 60, h: h * 0.43 - 146 }; }
       else { P1 = { x: 40, y: 22, w: w * 0.38 - 50, h: h * 0.52 }; P2 = { x: w * 0.38 + 44, y: 22, w: w * 0.62 - 58, h: h * 0.52 }; P3 = { x: 44, y: h * 0.52 + 70, w: w - 58, h: h * 0.48 - 110 }; }
       // 준위 사다리 + 점유 막대
       ctx.font = '600 12px ' + Tk.fontBody; ctx.fillStyle = Tk.figInk; ctx.textAlign = 'left';

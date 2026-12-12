@@ -210,7 +210,7 @@ Sims.register('mj-einstein-solids-exchange', {
       ctx.fillStyle = T.figBlue; stext('■ 지나간 q_A의 빈도', r.x + 4, r.y + 38, 'left', 11);
       // 읽기 값
       var tA = qA > 0 ? 1 / Math.log(1 + st.NA / qA) : 0, qB = st.q - qA, tB = qB > 0 ? 1 / Math.log(1 + st.NB / qB) : 0;
-      rQ.set(String(qA) + ' (q_B = ' + qB + ')');
+      rQ.set(String(qA) + ' (B 쪽 ' + qB + ')');
       rM.set(theo.mean.toFixed(1) + ' (가장 그럴듯한 값 ' + theo.best + ')');
       rS.set(theo.sd.toFixed(2) + ', ' + (theo.sd / st.q).toFixed(4));
       rT.set(tA.toFixed(2) + ', ' + tB.toFixed(2));

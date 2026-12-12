@@ -1,7 +1,7 @@
 /* 양자역학 3 2준위계: 반차이 δ와 결합 A를 바꾸며 회피 교차 위의 위치, 오가는 확률 P₂(t) = sin²2θ sin²(ΔE t/2ħ), 측정에 의한 무너짐과 다시 시작하는 진동을 본다 */
 Sims.register('mj-two-level-oscillation', {
   title: '2준위계의 오감과 회피 교차 — 측정하면 다시 처음부터',
-  caption: '반차이 δ와 결합 A를 움직이면 왼쪽 위 회피 교차 그래프의 점이 움직이고, 왼쪽 아래 P₂(t) 곡선의 진폭(sin²2θ = A²/(δ² + A²), 점선)과 빠르기(ΔE = 2√(δ² + A²))가 바뀐다. 오른쪽 원의 넓이가 각 쪽에서 발견될 확률이다. \'측정\'을 누르면 확률에 따라 한쪽으로 무너지고, 그 상태에서 진동이 다시 시작된다. \'중성미자\' 사전 설정에서는 시간 축을 L/E(km/GeV, Δm²c⁴ = 2.5 × 10⁻³ eV² 일 때)로 바꿔 읽는다. 해밀토니안은 Ē를 뺀 행렬 [[−δ, −A], [−A, δ]](기저 |1⟩, |2⟩, 에너지 임의 단위, ħ = 1)이고 시간 전개는 정확한 2×2 유니터리 행렬로 계산한다. 도중에 δ나 A를 바꾸면 그 순간의 상태에서 새 해밀토니안으로 이어서 굴러간다.',
+  caption: '반차이 δ와 결합 A를 움직이면 왼쪽 위 회피 교차 그래프의 점이 움직이고, 왼쪽 아래 P₂(t) 곡선의 진폭(sin²2θ = A²/(δ² + A²), 점선)과 빠르기(ΔE = 2√(δ² + A²))가 바뀐다. 오른쪽 원의 넓이가 각 쪽에서 발견될 확률이다. \'측정\'을 누르면 확률에 따라 한쪽으로 무너지고, 그 상태에서 진동이 다시 시작된다. 두 암모니아 사전 설정에서는 A = 1 을 4.94 × 10⁻⁵ eV(예제 16)로 놓아 시간 축을 ps 로, \'중성미자\' 사전 설정에서는 L/E(km/GeV, Δm²c⁴ = 2.5 × 10⁻³ eV² 일 때)로 바꿔 읽는다. 해밀토니안은 Ē를 뺀 행렬 [[−δ, −A], [−A, δ]](기저 |1⟩, |2⟩, 에너지 임의 단위, ħ = 1)이고 시간 전개는 정확한 2×2 유니터리 행렬로 계산한다. 도중에 δ나 A를 바꾸면 그 순간의 상태에서 새 해밀토니안으로 이어서 굴러간다.',
   init: function (api) {
     var st = { d: 0, A: 1, speed: 1, mode: 'nh3', c: [[1, 0], [0, 0]], t: 0, hist: [], playing: !api.reduced };
     var WIN = 12;
@@ -51,7 +51,7 @@ Sims.register('mj-two-level-oscillation', {
     var g2 = api.group();
     var presets = [
       ['암모니아 (δ = 0)', 'nh3', 0, 1],
-      ['전기장 속 암모니아 (δ = A)', 'nh3e', 1, 1],
+      ['전기장 속 암모니아 (예제 16 (3))', 'nh3e', 1, 1],
       ['중성미자', 'nu', 0, 1],
     ];
     var pb = presets.map(function (p) {
@@ -114,12 +114,13 @@ Sims.register('mj-two-level-oscillation', {
       ctx.font = '11px ' + T.fontMono; ctx.fillStyle = T.figMuted; ctx.textAlign = 'right';
       ['0', '0.5', '1'].forEach(function (s, i) { ctx.fillText(s, A2.x - 4, PY(i / 2) + 4); });
       ctx.textAlign = 'center';
-      var stp = nu ? 500 : 2, first = Math.ceil((nu ? t0 * LEk : t0) / stp) * stp;
-      for (var v = first; v <= (nu ? t1 * LEk : t1) + 1e-9; v += stp) { var tt = nu ? v / LEk : v; ctx.fillText(String(Math.round(v)), TX(tt), A2.y + A2.h + 13); }
+      var nh = st.mode === 'nh3' || st.mode === 'nh3e', PSk = 6.582e-16 / 4.935e-5 * 1e12; // ħ/A (ps), A = 1 ↔ 4.935 × 10⁻⁵ eV
+      var K = nu ? LEk : nh ? PSk : 1, stp = nu ? 500 : nh ? 20 : 2, first = Math.ceil(t0 * K / stp) * stp;
+      for (var v = first; v <= t1 * K + 1e-9; v += stp) { ctx.fillText(String(Math.round(v)), TX(v / K), A2.y + A2.h + 13); }
       ctx.font = '600 12px ' + T.fontBody; ctx.fillStyle = T.figInk; ctx.textAlign = 'left';
       ctx.fillText('P₂(t) (빨강), P₁(t) (청록), 점선: sin²2θ', A2.x, A2.y - 8);
       ctx.textAlign = 'right'; ctx.font = '11px ' + T.fontBody;
-      ctx.fillText(nu ? 'L/E (km/GeV)' : '시간 t (ħ/에너지 단위)', A2.x + A2.w, A2.y + A2.h + 26);
+      ctx.fillText(nu ? 'L/E (km/GeV)' : nh ? '시간 t (ps)' : '시간 t (ħ/에너지 단위)', A2.x + A2.w, A2.y + A2.h + 26);
       // ── 두 쪽 그림
       var R = narrow ? { x: 0, y: A2.y + A2.h + 40, w: w, h: h - (A2.y + A2.h + 40) } : { x: Lw, y: 10, w: w - Lw, h: h - 20 };
       var nm = names(), p2 = P2(), pr = [1 - p2, p2];
@@ -141,7 +142,7 @@ Sims.register('mj-two-level-oscillation', {
       }
       ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'center';
       ctx.fillText('원의 넓이 = 발견될 확률', R.x + R.w / 2, R.y + (narrow ? 12 : 20));
-      rE.set((2 * O).toFixed(2) + (nu ? '  (Δm²c⁴ = ' + (2.5 * O).toFixed(2) + ' × 10⁻³ eV²)' : ''));
+      rE.set((2 * O).toFixed(2) + (nu ? '  (Δm²c⁴ = ' + (2.5 * O).toFixed(2) + ' × 10⁻³ eV²)' : nh ? '  (' + (9.87 * O).toFixed(2) + ' × 10⁻⁵ eV)' : ''));
       rS.set(s22.toFixed(3));
       rP.set(p2.toFixed(3));
     }
