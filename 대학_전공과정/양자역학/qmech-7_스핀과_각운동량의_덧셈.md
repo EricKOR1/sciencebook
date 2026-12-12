@@ -15,7 +15,7 @@
 **학습 목표**
 
 1. 슈테른–게를라흐 장치에서 원자가 받는 힘을 $\hat H=-\hat{\boldsymbol\mu}\cdot\mathbf B$ 에서 유도하고, 빔의 갈라짐을 계산하며, 두 갈래가 2차원 상태 공간과 $s=\tfrac12$ 를 뜻하는 까닭을 설명할 수 있다.
-2. 사다리 연산자에서 파울리 행렬을 만들고 $\sigma_i\sigma_j=\delta_{ij}+i\epsilon_{ijk}\sigma_k$ 를 써서 스핀 연산자의 곱·교환자·지수 함수를 계산할 수 있다.
+2. 사다리 연산자에서 파울리 행렬을 만들고 $\sigma_i\sigma_j=\delta_{ij}+i\varepsilon_{ijk}\sigma_k$ 를 써서 스핀 연산자의 곱·교환자·지수 함수를 계산할 수 있다.
 3. 임의 방향 $\hat{\mathbf n}$ 의 고유 스피너를 구하고, 모든 스피너가 블로흐 구 위의 한 방향을 가리킨다는 것과 측정 확률 $\cos^2(\Theta/2)$ 를 써서 연속 슈테른–게를라흐 장치의 결과를 예측할 수 있다.
 4. 균일한 자기장 속 스핀의 시간 변화를 풀어 라모어 세차를 얻고, 세차의 방향을 $\gamma$ 의 부호와 함께 밝힐 수 있다.
 5. 회전 틀로 바꾸어 자기 공명 문제를 정확히 풀고 라비 공식 $P(t)=\dfrac{\Omega^2}{\Omega^2+\Delta^2}\sin^2\!\dfrac{\sqrt{\Omega^2+\Delta^2}\,t}{2}$ 를 유도해 펄스 길이·선택적 들뜨기·MRI 단면 선택을 정량적으로 다룰 수 있다.
@@ -294,10 +294,10 @@ $$
 | 제곱 | $\sigma_x^2=\sigma_y^2=\sigma_z^2=\hat 1$ | 고유값은 $\pm1$, 어느 성분을 재도 $\pm\hbar/2$ |
 | 곱 | $\sigma_x\sigma_y=i\sigma_z$ (순환) | $\sigma_x\sigma_y\sigma_z=i\,\hat 1$ |
 | 반교환 | $\sigma_i\sigma_j+\sigma_j\sigma_i=2\delta_{ij}\hat 1$ | 서로 다른 두 행렬은 반교환한다 |
-| 교환자 | $[\sigma_i,\sigma_j]=2i\epsilon_{ijk}\sigma_k$ | $[\hat S_x,\hat S_y]=i\hbar\hat S_z$ 와 같다 |
+| 교환자 | $[\sigma_i,\sigma_j]=2i\varepsilon_{ijk}\sigma_k$ | $[\hat S_x,\hat S_y]=i\hbar\hat S_z$ 와 같다 |
 | 대각합 | $\mathrm{tr}\,\sigma_i=0$, $\mathrm{tr}(\sigma_i\sigma_j)=2\delta_{ij}$ | 성분을 뽑아내는 도구 |
 
-곱과 반교환을 하나로 묶으면 $\sigma_i\sigma_j=\delta_{ij}\hat 1+i\epsilon_{ijk}\sigma_k$ 이다. 여기에 실수 벡터 $\mathbf a$, $\mathbf b$ 의 성분을 곱해 더하면 매우 쓸모 있는 항등식이 나온다.
+곱과 반교환을 하나로 묶으면 $\sigma_i\sigma_j=\delta_{ij}\hat 1+i\varepsilon_{ijk}\sigma_k$ 이다. 여기에 실수 벡터 $\mathbf a$, $\mathbf b$ 의 성분을 곱해 더하면 매우 쓸모 있는 항등식이 나온다.
 
 $$
 \begin{aligned}
@@ -525,7 +525,7 @@ $$
 
 #### 하이젠베르크 묘사로 본 같은 결과
 
-양자역학 3의 하이젠베르크 운동 방정식 $d\hat S_i/dt=[\hat S_i,\hat H]/i\hbar$ 에 $\hat H=-\gamma\mathbf B\cdot\hat{\mathbf S}$ 와 $[\hat S_i,\hat S_j]=i\hbar\epsilon_{ijk}\hat S_k$ 를 넣으면 $\mathbf B$ 가 시간에 따라 변해도 성립하는 식을 얻는다.
+양자역학 3의 하이젠베르크 운동 방정식 $d\hat S_i/dt=[\hat S_i,\hat H]/i\hbar$ 에 $\hat H=-\gamma\mathbf B\cdot\hat{\mathbf S}$ 와 $[\hat S_i,\hat S_j]=i\hbar\varepsilon_{ijk}\hat S_k$ 를 넣으면 $\mathbf B$ 가 시간에 따라 변해도 성립하는 식을 얻는다.
 
 $$
 \frac{d\hat{\mathbf S}}{dt}=\gamma\,\hat{\mathbf S}\times\mathbf B
@@ -1367,7 +1367,7 @@ $P_\text{max}\ge\tfrac12$ 은 $\lvert\Delta\rvert\le\Omega$ 이다. 자리 $z$ �
 ### 핵심 요약
 
 - 슈테른–게를라흐 장치는 $\hat H=-\hat{\boldsymbol\mu}\cdot\mathbf B$ 의 기울기로 $\hat\mu_z$ 에 비례하는 힘을 주어 스핀과 위치를 짝짓는다. 두 갈래는 $s=\tfrac12$, 곧 스핀의 상태 공간이 2차원이라는 뜻이다. $\hat{\boldsymbol\mu}=\gamma\hat{\mathbf S}$ 이고 전자는 $\gamma_e=-g_ee/2m_e<0$ 이다.
-- 스핀 연산자는 $\hat{\mathbf S}=\tfrac\hbar2\boldsymbol\sigma$ 이고 파울리 행렬은 $\sigma_i\sigma_j=\delta_{ij}+i\epsilon_{ijk}\sigma_k$ 를 따른다. 모든 2×2 에르미트 행렬은 $a_0+\mathbf a\cdot\boldsymbol\sigma$ 로, 고유값은 $a_0\pm\lvert\mathbf a\rvert$ 이다.
+- 스핀 연산자는 $\hat{\mathbf S}=\tfrac\hbar2\boldsymbol\sigma$ 이고 파울리 행렬은 $\sigma_i\sigma_j=\delta_{ij}+i\varepsilon_{ijk}\sigma_k$ 를 따른다. 모든 2×2 에르미트 행렬은 $a_0+\mathbf a\cdot\boldsymbol\sigma$ 로, 고유값은 $a_0\pm\lvert\mathbf a\rvert$ 이다.
 - 모든 스피너는 블로흐 구 위의 한 방향 $\hat{\mathbf n}$ 으로 '위'인 상태 $(\cos\tfrac\theta2,\ e^{i\phi}\sin\tfrac\theta2)$ 이고, 각 $\Theta$ 만큼 다른 방향으로 재면 위가 나올 확률은 $\cos^2(\Theta/2)$ 이다. 스피너는 $2\pi$ 회전에 부호가 바뀐다.
 - 연속 장치에서 측정은 상태를 투영하고, 기록 없이 다시 합친 통로는 간섭해 처음 상태를 되살린다. 측정 가설의 세 요소(고유값, 보른 규칙, 투영)가 모두 드러난다.
 - 균일한 장 속의 스핀은 $\omega_0=\gamma B_0$ 로 세차한다(각속도 벡터 $-\gamma\mathbf B$, 양성자는 위에서 보아 시계 방향). 기댓값은 고전 식 $d\langle\hat{\mathbf S}\rangle/dt=\gamma\langle\hat{\mathbf S}\rangle\times\mathbf B$ 를 정확히 따른다.

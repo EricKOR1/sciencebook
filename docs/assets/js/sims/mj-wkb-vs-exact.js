@@ -5,10 +5,10 @@ Sims.register('mj-wkb-vs-exact', {
   init: function (api) {
     var PI = Math.PI, NMAX = 15;
     var POT = [
-      { key: 'ho', n: '조화 진동자', V: function (x) { return 0.5 * x * x; }, dom: [-8.5, 8.5], wall: false, cond: '(n + ½)π' },
-      { key: 'lin', n: '바닥이 막힌 선형', V: function (x) { return x; }, dom: [0, 21], wall: true, cond: '(n + ¾)π (벽 하나)' },
-      { key: 'quart', n: '사차 x⁴', V: function (x) { var y = x * x; return y * y; }, dom: [-4.3, 4.3], wall: false, cond: '(n + ½)π' },
-      { key: 'morse', n: '모스', V: function (x) { var t = 1 - Math.exp(-0.5 * x); return 40 * t * t; }, dom: [-3, 24], wall: false, cond: '(n + ½)π' },
+      { key: 'ho', n: '조화 진동자', V: function (x) { return 0.5 * x * x; }, dom: [-8.5, 8.5], wall: false, cond: '(n + ½)πħ' },
+      { key: 'lin', n: '바닥이 막힌 선형', V: function (x) { return x; }, dom: [0, 21], wall: true, cond: '(n + ¾)πħ (벽 하나)' },
+      { key: 'quart', n: '사차 x⁴', V: function (x) { var y = x * x; return y * y; }, dom: [-4.3, 4.3], wall: false, cond: '(n + ½)πħ' },
+      { key: 'morse', n: '모스', V: function (x) { var t = 1 - Math.exp(-0.5 * x); return 40 * t * t; }, dom: [-3, 24], wall: false, cond: '(n + ½)πħ' },
       { key: 'dw', n: '이중 우물', V: function (x) { var t = 1 - x * x / 4; return 5 * t * t; }, dom: [-5.6, 5.6], wall: false, cond: '' },
     ];
     var DWB = 5;
@@ -226,9 +226,9 @@ Sims.register('mj-wkb-vs-exact', {
       if (st.uni) curve(cur.U, Tk.figGreen, 2.2, null, 1);
       curve(cur.W, Tk.figRed, 2.0, [7, 5], 1);
       ctx.restore();
-      ctx.font = '11px ' + Tk.fontBody; ctx.fillStyle = Tk.figAmber; ctx.textAlign = 'center';
+      ctx.font = '600 12px ' + Tk.fontBody; ctx.fillStyle = Tk.figAmber; ctx.textAlign = 'center';
       var sub = ['₁', '₂', '₃', '₄'];
-      tps.forEach(function (t, k) { ctx.fillText('x' + (sub[k] || ''), sx(t), P1.y + 12); });
+      tps.forEach(function (t, k) { ctx.fillText('x' + (sub[k] || ''), sx(t) + 9, P1.y + P1.h - 6); });
       ctx.textAlign = 'left'; ctx.font = '600 12px ' + Tk.fontBody; ctx.fillStyle = Tk.figInk;
       ctx.fillText(q.n + ', n = ' + st.n, P1.x, P1.y - 9);
       ctx.font = '11px ' + Tk.fontBody;
@@ -263,7 +263,7 @@ Sims.register('mj-wkb-vs-exact', {
       rN.set('n = ' + st.n + (D.Ew[st.n].mode === 'well' ? ' (장벽 아래: 우물 하나의 k = ' + D.Ew[st.n].k + ')' : ''));
       rE.set(cur.Ex.toFixed(5) + ' · ' + cur.E.toFixed(5));
       rErr.set((er0 >= 0 ? '+' : '−') + Math.abs(er0).toFixed(Math.abs(er0) < 0.01 ? 4 : 3) + ' %');
-      rC.set(q.key === 'dw' ? (D.Ew[st.n].mode === 'well' ? '각 우물 ∫p dx = (k + ½)πħ — 갈라짐 없는 두 겹' : '장벽 위: ∫p dx = (m + ½)πħ, m = ' + D.Ew[st.n].k) : '∫p dx = ' + q.cond + 'ħ');
+      rC.set(q.key === 'dw' ? (D.Ew[st.n].mode === 'well' ? '각 우물 ∫p dx = (k + ½)πħ — 갈라짐 없는 두 겹' : '장벽 위: ∫p dx = (m + ½)πħ, m = ' + D.Ew[st.n].k) : '∫p dx = ' + q.cond);
     }
     function fmtErr(v, narrow) { var a = Math.abs(v); var s = a < 0.005 ? '0' : a < 0.1 ? a.toFixed(narrow ? 2 : 3) : a < 10 ? a.toFixed(narrow ? 1 : 2) : a.toFixed(0); return (v < 0 && s !== '0' ? '−' : '') + s; }
     function niceStep(s) { var p = Math.pow(10, Math.floor(Math.log10(s))), m = s / p; return (m < 1.5 ? 1 : m < 3.5 ? 2 : m < 7.5 ? 5 : 10) * p; }

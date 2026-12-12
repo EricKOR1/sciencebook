@@ -97,7 +97,7 @@ Sims.register('mj-radial-shooting', {
 
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.75 : 0.62; }, label: '유효 퍼텐셜, 적분한 u(r), 찾은 고유값 사다리' });
     var ctx = cv.ctx;
-    var rE = api.readout('E'), rS = api.readout('먼 곳의 u'), rN = api.readout('마디 수');
+    var rE = api.readout('E'), rS = api.readout('먼 곳의 u'), rN = api.readout('마디 수(전환점 안)');
 
     var pg = api.group(), pbtn = {};
     ['coul', 'inf', 'fin', 'osc'].forEach(function (k) {

@@ -97,8 +97,8 @@ Sims.register('mj-chsh-experiment', {
       else { GD = { x: 8, y: 8, w: w * 0.46, h: h * 0.42 }; GT = { x: 8, y: GD.y + GD.h + 10, w: w * 0.46, h: h - GD.h - 26 }; GG = { x: w * 0.46 + 58, y: 22, w: w * 0.54 - 72, h: h - 62 }; }
       // 눈금판 2×2
       var cols = { a: T.figRed, ap: T.figAmber, b: T.figBlue, bp: T.figViolet };
-      var r = Math.min(GD.w / 4 - 18, GD.h / 2 - 26);
-      var cxs = [GD.x + GD.w * 0.27, GD.x + GD.w * 0.73], cys = [GD.y + 16 + r + 8, GD.y + GD.h / 2 + 16 + r + 4];
+      var r = Math.min(GD.w / 4 - 30, GD.h / 2 - 26);
+      var cxs = [GD.x + GD.w * 0.25, GD.x + GD.w * 0.75], cys = [GD.y + 16 + r + 8, GD.y + GD.h / 2 + 16 + r + 4];
       txt('앨리스', GD.x + 2, cys[0] - r - 6, T.figMuted, 'left', 12, true);
       txt('밥', GD.x + 2, cys[1] - r - 6, T.figMuted, 'left', 12, true);
       dialDraw(T, cxs[0], cys[0], r, st.ang.a, 'a', cols.a); dialDraw(T, cxs[1], cys[0], r, st.ang.ap, 'a′', cols.ap);
