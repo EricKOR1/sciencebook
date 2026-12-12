@@ -137,7 +137,7 @@ Sims.register('mj-finite-well-graphical', {
       text('√(z₀²/z² − 1)', P.x + P.w - 4, P.y + 46, T.figInk, 'right', F12);
 
       // ── 오른쪽(또는 아래) 창: 우물과 준위
-      var Q = narrow ? { x: 46, y: H * 0.42 + 50, w: W - 62, h: H * 0.58 - 74 } : { x: W * 0.46 + 46, y: 14, w: W * 0.54 - 60, h: H - 50 };
+      var Q = narrow ? { x: 46, y: H * 0.42 + 50, w: W - 62, h: H * 0.58 - 84 } : { x: W * 0.46 + 46, y: 14, w: W * 0.54 - 60, h: H - 50 };
       var g = S[0], h = st.a / 2;
       var Xr = h + Math.max(0.6 * st.a, g ? Math.min(3.2 / g.kap, 40 * st.a) : st.a);
       var Elow = -Math.min(st.V0, g ? 3.5 * Math.abs(g.E) : st.V0) * 1.06, Etop = 0.16 * Math.abs(Elow);

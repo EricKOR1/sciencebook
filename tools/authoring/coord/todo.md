@@ -10,3 +10,10 @@
 
 - (2026-12-12) 전자기학 공개 완료. emag-7·10 의 레비-치비타는 \\varepsilon 로 통일함. qmech-5 는 그림 검수 담당에게 맡김, qmech-7 은 그림이 끝난 뒤 검수 담당에게 맡길 것.
 - (2026-12-12) qmech-4 항목 세 가지 처리 완료(문제 17 → ω₂ = 9ω₁·0.60).
+
+## 2026-12-12 15:15 UTC — 토큰 절약 방식으로 전환(사용자 요청: 효율↑ 토큰↓ 품질 유지)
+- 동시 실행은 12개 안팎으로(한도에 걸려 중간에 끊기는 담당을 줄인다). 끝나가는 것(VR·V)부터, 새 집필은 자리가 날 때.
+- 새 담당 프롬프트에는 `coord/efficiency.md` 를 읽게 하고 보고는 25줄 이내. 프롬프트의 내용 뼈대는 줄이고 겹침 조정·기호·시뮬 이름만.
+- 끝남: qmech-1·3·4·8, tstat-2·3. 그림까지: qmech-7(VR 진행). emag 공개분 배포 확인됨(a424fd5 success).
+- 한도로 멈춘 채 대기(자리 나면 SendMessage 로 재개): W optics-1 acf8c8ecf84008ac9, optics-2 aaff32b8f76c0e1ad, optics-3 ab76c655bb3066553, optics-4 acb16c32fe014c914, R tstat-8 aaa6d904901812269, W optics-5 ac82b81141957639b, W optics-6 a7cedccee67857f78.
+- qmech-7: "제이만" 확인됨, `\epsilon_{ijk}` 5곳은 VR qmech-7 에 맡김.
