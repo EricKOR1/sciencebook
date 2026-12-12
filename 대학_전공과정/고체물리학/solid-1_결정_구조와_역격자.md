@@ -114,9 +114,11 @@ $$
 $\mathbf{b}_1$ 은 $\mathbf{a}_2$, $\mathbf{a}_3$ 에 모두 수직이어야 하므로 $\mathbf{a}_2\times\mathbf{a}_3$ 방향이고, $\mathbf{a}_1\cdot\mathbf{b}_1 = 2\pi$ 가 크기를 정한다.
 
 $$
-\mathbf{b}_1 = 2\pi\frac{\mathbf{a}_2\times\mathbf{a}_3}{\mathbf{a}_1\cdot(\mathbf{a}_2\times\mathbf{a}_3)}, \quad
-\mathbf{b}_2 = 2\pi\frac{\mathbf{a}_3\times\mathbf{a}_1}{V_c}, \quad
+\begin{aligned}
+\mathbf{b}_1 &= 2\pi\frac{\mathbf{a}_2\times\mathbf{a}_3}{\mathbf{a}_1\cdot(\mathbf{a}_2\times\mathbf{a}_3)},\\
+\mathbf{b}_2 &= 2\pi\frac{\mathbf{a}_3\times\mathbf{a}_1}{V_c}, \quad
 \mathbf{b}_3 = 2\pi\frac{\mathbf{a}_1\times\mathbf{a}_2}{V_c}
+\end{aligned}
 $$
 
 여기서 $V_c = \mathbf{a}_1\cdot(\mathbf{a}_2\times\mathbf{a}_3)$ 는 세 벡터가 만드는 평행육면체의 부피이다(수학 도구 「선형대수」의 행렬식). 행렬로 쓰면 더 간단하다. $\mathbf{a}_i$ 를 열로 하는 행렬을 $A$, $\mathbf{b}_j$ 를 열로 하는 행렬을 $B$ 라 하면 조건은 $B^\mathsf{T}A = 2\pi I$ 이므로
@@ -140,8 +142,10 @@ $$
 인 $\mathbf{K}$ 만 허용된다. 계수는 단위 세포(부피 $V_c$) 위의 적분으로 얻는다.
 
 $$
-n(\mathbf{r}) = \sum_{\mathbf{K}} n_\mathbf{K}\,e^{i\mathbf{K}\cdot\mathbf{r}}, \qquad
-n_\mathbf{K} = \frac{1}{V_c}\int_\text{세포} n(\mathbf{r})\,e^{-i\mathbf{K}\cdot\mathbf{r}}\,dV
+\begin{aligned}
+n(\mathbf{r}) &= \sum_{\mathbf{K}} n_\mathbf{K}\,e^{i\mathbf{K}\cdot\mathbf{r}},\\
+n_\mathbf{K} &= \frac{1}{V_c}\int_\text{세포} n(\mathbf{r})\,e^{-i\mathbf{K}\cdot\mathbf{r}}\,dV
+\end{aligned}
 $$
 
 이 단원의 공간 푸리에 변환은 물리학 영역의 약속 $\tilde f(\mathbf{k}) = \int f(\mathbf{r})e^{-i\mathbf{k}\cdot\mathbf{r}}\,dV$ 를 따른다. 직교성 $\frac{1}{V_c}\int_\text{세포} e^{i(\mathbf{K} - \mathbf{K}')\cdot\mathbf{r}}dV = \delta_{\mathbf{K}\mathbf{K}'}$ 가 계수 공식의 근거이다. $n$ 이 실수이면 $n_{-\mathbf{K}} = n_\mathbf{K}^*$ 이다.
@@ -211,8 +215,10 @@ $$
 
 $$
 \begin{aligned}
-\text{bcc:}\quad &\mathbf{a}_1 = \tfrac{a}{2}(-1, 1, 1),\ \mathbf{a}_2 = \tfrac{a}{2}(1, -1, 1),\ \mathbf{a}_3 = \tfrac{a}{2}(1, 1, -1)\\
-\text{fcc:}\quad &\mathbf{a}_1 = \tfrac{a}{2}(0, 1, 1),\ \mathbf{a}_2 = \tfrac{a}{2}(1, 0, 1),\ \mathbf{a}_3 = \tfrac{a}{2}(1, 1, 0)
+\text{bcc:}\quad &\mathbf{a}_1 = \tfrac{a}{2}(-1, 1, 1),\ \mathbf{a}_2 = \tfrac{a}{2}(1, -1, 1),\\
+&\mathbf{a}_3 = \tfrac{a}{2}(1, 1, -1)\\
+\text{fcc:}\quad &\mathbf{a}_1 = \tfrac{a}{2}(0, 1, 1),\ \mathbf{a}_2 = \tfrac{a}{2}(1, 0, 1),\\
+&\mathbf{a}_3 = \tfrac{a}{2}(1, 1, 0)
 \end{aligned}
 $$
 
@@ -445,7 +451,10 @@ $$
 을 만족하는 파수 벡터 $\mathbf{G}$ 의 집합을 **역격자**(reciprocal lattice)라 한다. 디딤돌 2 에서 본 대로, 이것은 '격자 주기를 가진 평면파'의 파수 전체이다. 역격자를 직접 구성하자. 디딤돌 1 의 쌍대 기저
 
 $$
-\mathbf{b}_1 = 2\pi\frac{\mathbf{a}_2\times\mathbf{a}_3}{V_c},\quad \mathbf{b}_2 = 2\pi\frac{\mathbf{a}_3\times\mathbf{a}_1}{V_c},\quad \mathbf{b}_3 = 2\pi\frac{\mathbf{a}_1\times\mathbf{a}_2}{V_c}, \qquad \mathbf{a}_i\cdot\mathbf{b}_j = 2\pi\delta_{ij}
+\begin{aligned}
+&\mathbf{b}_1 = 2\pi\frac{\mathbf{a}_2\times\mathbf{a}_3}{V_c},\quad \mathbf{b}_2 = 2\pi\frac{\mathbf{a}_3\times\mathbf{a}_1}{V_c},\\
+&\mathbf{b}_3 = 2\pi\frac{\mathbf{a}_1\times\mathbf{a}_2}{V_c}, \qquad \mathbf{a}_i\cdot\mathbf{b}_j = 2\pi\delta_{ij}
+\end{aligned}
 $$
 
 으로 임의의 파수를 $\mathbf{G} = g_1\mathbf{b}_1 + g_2\mathbf{b}_2 + g_3\mathbf{b}_3$ 로 쓰면 $\mathbf{G}\cdot\mathbf{R} = 2\pi(g_1n_1 + g_2n_2 + g_3n_3)$ 이다. 이것이 모든 정수 $n_i$ 에 대해 $2\pi$ 의 정수배이려면 $g_1, g_2, g_3$ 가 모두 정수여야 한다($n_1 = 1, n_2 = n_3 = 0$ 을 넣어 보면 $g_1$ 이 정수). 따라서
@@ -482,7 +491,10 @@ $$
 **증명** 원점에 가장 가까운 면은 세 점 $\mathbf{a}_1/h$, $\mathbf{a}_2/k$, $\mathbf{a}_3/l$ 을 지난다. 면 위의 두 벡터 $\mathbf{a}_1/h - \mathbf{a}_2/k$ 와 $\mathbf{a}_1/h - \mathbf{a}_3/l$ 에 $\mathbf{G}_{hkl}$ 을 내적하면 $2\pi - 2\pi = 0$ 이므로 $\mathbf{G}_{hkl}$ 은 면에 수직이다. 원점에서 이 면까지의 거리(= 면 간격)는 면 위의 점 $\mathbf{a}_1/h$ 를 단위 법선 $\hat{\mathbf{n}} = \mathbf{G}_{hkl}/\lvert\mathbf{G}_{hkl}\rvert$ 에 사영한 것이다.
 
 $$
-d_{hkl} = \hat{\mathbf{n}}\cdot\frac{\mathbf{a}_1}{h} = \frac{\mathbf{G}_{hkl}\cdot\mathbf{a}_1}{h\,\lvert\mathbf{G}_{hkl}\rvert} = \frac{2\pi}{\lvert\mathbf{G}_{hkl}\rvert} \qquad \blacksquare
+\begin{aligned}
+d_{hkl} &= \hat{\mathbf{n}}\cdot\frac{\mathbf{a}_1}{h} = \frac{\mathbf{G}_{hkl}\cdot\mathbf{a}_1}{h\,\lvert\mathbf{G}_{hkl}\rvert}\\
+&= \frac{2\pi}{\lvert\mathbf{G}_{hkl}\rvert} \qquad \blacksquare
+\end{aligned}
 $$
 
 거꾸로, 역격자 벡터 $\mathbf{G}$ 하나가 주어지면 $\mathbf{G}\cdot\mathbf{r} = 2\pi m$ 인 면들은 모든 격자점을 지나는 면 묶음이다. 곧 **역격자의 점과 격자면 묶음은 일대일로 대응한다.** $\mathbf{G}$ 의 방향이 면의 법선, $\mathbf{G}$ 의 크기가 면 간격의 역수이다. $\mathbf{G}$ 가 가장 짧은 벡터의 $n$ 배이면 '간격 $d/n$ 인 가상의 면', 곧 $n$차 반사에 해당한다. 이 대응으로 모든 결정계의 면 간격 식이 한 번에 나온다: $1/d^2 = \lvert h\mathbf{b}_1 + k\mathbf{b}_2 + l\mathbf{b}_3\rvert^2/4\pi^2$ (문제 14 에서 육방 결정의 식을 이렇게 얻는다).
@@ -492,7 +504,10 @@ $$
 결정 속 전자 밀도 $n(\mathbf{r})$ 은 격자 주기를 가지므로 디딤돌 2 에 따라
 
 $$
-n(\mathbf{r}) = \sum_\mathbf{G} n_\mathbf{G}\,e^{i\mathbf{G}\cdot\mathbf{r}}, \qquad n_\mathbf{G} = \frac{1}{V_c}\int_\text{세포}n(\mathbf{r})\,e^{-i\mathbf{G}\cdot\mathbf{r}}\,dV
+\begin{aligned}
+n(\mathbf{r}) &= \sum_\mathbf{G} n_\mathbf{G}\,e^{i\mathbf{G}\cdot\mathbf{r}},\\
+n_\mathbf{G} &= \frac{1}{V_c}\int_\text{세포}n(\mathbf{r})\,e^{-i\mathbf{G}\cdot\mathbf{r}}\,dV
+\end{aligned}
 $$
 
 이다. 합은 역격자점 위에서만 돈다. 각 항 $n_\mathbf{G}e^{i\mathbf{G}\cdot\mathbf{r}} + \text{c.c.}$ 는 파면이 격자면 $(hkl)$ 과 나란하고 파장이 $2\pi/\lvert\mathbf{G}\rvert = d_{hkl}/n$ 인 '밀도 줄무늬'이다. 결정은 이런 줄무늬들의 겹침이고, 역격자는 **어떤 줄무늬가 있을 수 있는가**의 목록, $n_\mathbf{G}$ 는 **그 줄무늬가 얼마나 진한가**이다. 역격자가 '수학적 편의'가 아니라 실재하는 공간인 까닭은, ⑦에서 보듯 회절 실험이 바로 이 $n_\mathbf{G}$ 를 하나씩 재기 때문이다. 전자의 퍼텐셜 에너지 $V(\mathbf{r})$, 포논이 만드는 변위 등 결정의 모든 주기 함수가 같은 $\mathbf{G}$ 위에서 전개된다.
@@ -710,13 +725,19 @@ $$
 이다. 변수를 $\boldsymbol{\rho} = \mathbf{r} - \mathbf{R} - \mathbf{r}_j$ 로 바꾸면 위상 인자가 셋으로 나뉜다.
 
 $$
-F = \Bigl[\sum_\mathbf{R}e^{-i\Delta\mathbf{k}\cdot\mathbf{R}}\Bigr]\Bigl[\sum_j e^{-i\Delta\mathbf{k}\cdot\mathbf{r}_j}f_j(\Delta\mathbf{k})\Bigr], \qquad f_j(\Delta\mathbf{k}) = \int n_j(\boldsymbol{\rho})\,e^{-i\Delta\mathbf{k}\cdot\boldsymbol{\rho}}\,dV
+\begin{aligned}
+F &= \Bigl[\sum_\mathbf{R}e^{-i\Delta\mathbf{k}\cdot\mathbf{R}}\Bigr]\Bigl[\sum_j e^{-i\Delta\mathbf{k}\cdot\mathbf{r}_j}f_j(\Delta\mathbf{k})\Bigr],\\
+f_j(\Delta\mathbf{k}) &= \int n_j(\boldsymbol{\rho})\,e^{-i\Delta\mathbf{k}\cdot\boldsymbol{\rho}}\,dV
+\end{aligned}
 $$
 
 첫째 괄호는 격자만의 합으로, $\Delta\mathbf{k} = \mathbf{G}$ 이면 세포 수 $N$ 이고 아니면 거의 0 이다(라우에 조건 다시). 둘째 괄호가 **구조 인자**(structure factor)이다.
 
 $$
-\boxed{\ S_\mathbf{G} = \sum_{j\,\in\,\text{기저}} f_j\,e^{-i\mathbf{G}\cdot\mathbf{r}_j}\ }, \qquad F = N S_\mathbf{G}, \qquad I \propto \lvert S_\mathbf{G}\rvert^2
+\begin{aligned}
+&\boxed{\ S_\mathbf{G} = \sum_{j\,\in\,\text{기저}} f_j\,e^{-i\mathbf{G}\cdot\mathbf{r}_j}\ }\\
+&F = N S_\mathbf{G}, \qquad I \propto \lvert S_\mathbf{G}\rvert^2
+\end{aligned}
 $$
 
 $f_j$ 는 원자 $j$ 하나의 산란 능력인 **원자 형상 인자**(atomic form factor)이며 ⑨에서 다룬다. ⑦의 결과와 비교하면 $S_\mathbf{G} = V_c\,n_\mathbf{G}$ 이다. 구조 인자는 전자 밀도의 푸리에 성분을 세포 부피로 곱한 것이다.
@@ -739,7 +760,8 @@ $$
 $$
 \begin{aligned}
 L_\text{bcc} &= 1 + e^{-i\pi(h + k + l)} = \begin{cases}2 & h + k + l \text{ 짝수}\\ 0 & \text{홀수}\end{cases}\\
-L_\text{fcc} &= 1 + e^{-i\pi(h + k)} + e^{-i\pi(k + l)} + e^{-i\pi(h + l)} = \begin{cases}4 & \text{모두 짝수 또는 모두 홀수}\\ 0 & \text{섞임}\end{cases}
+L_\text{fcc} &= 1 + e^{-i\pi(h + k)} + e^{-i\pi(k + l)} + e^{-i\pi(h + l)}\\
+&= \begin{cases}4 & \text{모두 짝수 또는 모두 홀수}\\ 0 & \text{섞임}\end{cases}
 \end{aligned}
 $$
 
@@ -1008,7 +1030,10 @@ $$
 유리나 액체에는 격자가 없으므로 날카로운 회절점 대신 넓은 고리가 생긴다. 원자 $N$ 개의 위치를 $\mathbf{r}_j$ 라 하면 세기는 구조 인자의 일반형
 
 $$
-S(\mathbf{q}) = \frac{1}{N}\Bigl\langle\Bigl\lvert\sum_j e^{-i\mathbf{q}\cdot\mathbf{r}_j}\Bigr\rvert^2\Bigr\rangle = 1 + n\int\bigl[g(r) - 1\bigr]e^{-i\mathbf{q}\cdot\mathbf{r}}\,dV
+\begin{aligned}
+S(\mathbf{q}) &= \frac{1}{N}\Bigl\langle\Bigl\lvert\sum_j e^{-i\mathbf{q}\cdot\mathbf{r}_j}\Bigr\rvert^2\Bigr\rangle\\
+&= 1 + n\int\bigl[g(r) - 1\bigr]e^{-i\mathbf{q}\cdot\mathbf{r}}\,dV
+\end{aligned}
 $$
 
 에 비례한다(앞쪽 산란의 날카로운 항은 뺐다). $g(r)$ 은 한 원자에서 거리 $r$ 만큼 떨어진 곳에 다른 원자가 있을 상대 확률인 **짝 분포 함수**이다. 결정에서는 $g(r)$ 이 이웃 거리마다 날카로운 봉우리의 열이라 $S$ 가 역격자점의 델타 함수가 되고, 액체에서는 첫 이웃 껍질만 뚜렷해 $S(q)$ 에 넓은 봉우리 몇 개가 생긴다. 측정한 $S(q)$ 를 거꾸로 푸리에 변환하면 $g(r)$ 을 얻는다. 액정은 그 중간이다. 네마틱 상은 분자 방향만 정렬해 위치 질서가 없고, 스멕틱 상은 층을 이루어 층 방향 한쪽으로만 브래그 봉우리($q = 2\pi/d$)가 생긴다. 회절 무늬가 '어느 방향으로 얼마나 질서가 있는가'를 그대로 보여 준다.
@@ -1286,7 +1311,7 @@ $h^2 + k^2 + l^2 \le (2a/\lambda)^2 = 10.27$ 이고 짝수여야 하므로 2, 4,
 <details>
 <summary>정답 및 해설</summary>
 
-**정답** A 는 저마늄, B 는 갈륨 비소. 센 봉우리는 (111), (220), (311), (400), (331), (422), B 의 약한 봉우리는 (200), (222), (420). $a_\mathrm{A} = 5.658\ \text{Å}$, $a_\mathrm{B} = 5.653\ \text{Å}$
+**정답** A 는 저마늄, B 는 갈륨 비소. 센 봉우리는 (111), (220), (311), (400), (331), (422), B 의 약한 봉우리는 (200), (222), (420). $a_\mathrm{A} = 5.658\ \text{Å}$, $a_\mathrm{B} = 5.654\ \text{Å}$
 
 첫 봉우리를 (111) 로 두면 $a = \lambda\sqrt3/2\sin\theta$ 로 A 5.658 Å, B 5.654 Å 이고, 나머지 봉우리의 $\sin^2\theta$ 비가 3 : 8 : 11 : 16 : 19 : 24 로 맞는다. B 에만 있는 약한 봉우리는 $h^2 + k^2 + l^2 = 4, 12, 20$ 으로 $h + k + l = 4m + 2$ 인 반사이다. 다이아몬드에서는 0 이고 섬아연석에서는 $4\lvert f_\mathrm{Ga} - f_\mathrm{As}\rvert$ 로 작게 남는다(문제 7). 격자 상수만으로는 두 물질을 구별할 수 없고, 약한 봉우리가 반전 대칭이 없는 두 원자 기저의 지문이다.
 
@@ -1376,3 +1401,52 @@ $n = 4/a^3 = 8.47\times10^{22}\ \mathrm{cm^{-3}}$, $k_\mathrm{F} = (12\pi^2)^{1/
 
 ---
 
+## 📝 한눈에 정리
+
+### 핵심 요약
+
+- 결정 구조 = 브라베 격자 $\mathbf{R} = \sum n_i\mathbf{a}_i$ + 기저 $\{\mathbf{r}_j\}$. 기본 세포 부피 $V_c = \lvert\mathbf{a}_1\cdot\mathbf{a}_2\times\mathbf{a}_3\rvert$ 는 기본 벡터를 어떻게 골라도 같고, 위그너–자이츠 세포는 격자의 모든 대칭을 가진 기본 세포이다.
+- 결정학적 제한 정리(대각합 $2\cos\phi$ 가 정수)로 1·2·3·4·6회 축만 가능하고, 대칭을 더하며 중복을 지우면 2차원 5개, 3차원 14개의 브라베 격자가 남는다.
+- CsCl 은 단순 입방 + 기저 2개, hcp 는 단순 육방 + 기저 2개, 다이아몬드·섬아연석·NaCl 은 fcc + 기저 2개이다.
+- 역격자 $\mathbf{G} = h\mathbf{b}_1 + k\mathbf{b}_2 + l\mathbf{b}_3$ ($\mathbf{a}_i\cdot\mathbf{b}_j = 2\pi\delta_{ij}$)는 격자 주기 함수의 푸리에 성분이 놓이는 파수이고, $\mathbf{G}_{hkl}$ 은 $(hkl)$ 면에 수직이며 $\lvert\mathbf{G}_{hkl}\rvert = 2\pi/d_{hkl}$ 이다. bcc 와 fcc 는 서로의 역격자이다.
+- 첫째 브릴루앙 영역은 역격자의 위그너–자이츠 세포이고, 경계면은 $2\mathbf{k}\cdot\mathbf{G} = G^2$ 을 만족한다(fcc → 깎은 팔면체, bcc → 마름모 십이면체).
+- 산란 진폭은 밀도의 푸리에 성분이므로 회절 조건은 라우에 조건 $\Delta\mathbf{k} = \mathbf{k}' - \mathbf{k} = \mathbf{G}$ 이고, 탄성 산란과 합치면 브래그 법칙 $2d\sin\theta = n\lambda$, 그림으로는 에발트 구가 된다. $d \ge \lambda/2$ 인 면만 회절한다.
+- 회절 세기는 $\lvert S_\mathbf{G}\rvert^2$, $S_\mathbf{G} = \sum_j f_je^{-i\mathbf{G}\cdot\mathbf{r}_j}$ (결정학의 $F_{hkl}$ 은 그 켤레). 중심 격자의 소멸(역격자에 없는 점)과 기저의 소멸(다이아몬드의 (200) 등)을 구별한다.
+- 원자 형상 인자 $f(q) = 4\pi\int nr^2\frac{\sin qr}{qr}dr$ 은 $q = 0$ 에서 전자 수이고 $\sin\theta/\lambda$ 가 커지면 줄어든다. 중성자는 각 의존 없는 산란 길이, 전자는 매우 강한 산란을 가진다.
+- X선(keV, 결합 전하까지), 중성자(meV, 가벼운 원자·자기 구조·포논), 전자(100 keV, 평평한 에발트 구·얇은 시료)는 같은 파장 영역에서 서로 다른 정보를 준다. 분말 무늬의 위치·세기·너비가 격자, 원자 배치, 결정 크기를 알려 준다.
+
+| 주요 식 | 뜻 |
+|---|---|
+| $\mathbf{b}_1 = 2\pi\dfrac{\mathbf{a}_2\times\mathbf{a}_3}{\mathbf{a}_1\cdot\mathbf{a}_2\times\mathbf{a}_3}$ (순환) | 역격자 기본 벡터 |
+| $e^{i\mathbf{G}\cdot\mathbf{R}} = 1$, 역격자 세포 부피 $(2\pi)^3/V_c$ | 역격자의 정의와 크기 |
+| $\lvert\mathbf{G}_{hkl}\rvert = 2\pi/d_{hkl}$, 입방 $d_{hkl} = a/\sqrt{h^2 + k^2 + l^2}$ | 역격자와 격자면 |
+| $n(\mathbf{r}) = \sum_\mathbf{G}n_\mathbf{G}e^{i\mathbf{G}\cdot\mathbf{r}}$ | 결정 = 밀도 줄무늬의 합 |
+| $\Delta\mathbf{k} = \mathbf{G}$, $2\mathbf{k}\cdot\mathbf{G} = G^2$, $2d\sin\theta = n\lambda$ | 회절 조건(라우에·브릴루앙 경계·브래그) |
+| $S_\mathbf{G} = \sum_j f_je^{-i\mathbf{G}\cdot\mathbf{r}_j}$, $I \propto \lvert S_\mathbf{G}\rvert^2$ | 구조 인자 |
+| $f(q) = 4\pi\int_0^\infty n(r)r^2\dfrac{\sin qr}{qr}dr$, $q = 4\pi\sin\theta/\lambda$ | 원자 형상 인자 |
+| $\lambda = h\big/\sqrt{2m_eE(1 + E/2m_ec^2)}$ | 상대론 보정을 넣은 전자 파장 |
+
+### 핵심 용어
+
+| 용어 | 뜻 |
+|---|---|
+| 브라베 격자 (Bravais lattice) | $\mathbf{R} = \sum n_i\mathbf{a}_i$ 로 쓰이는, 어느 점에서 보아도 같은 점의 배열 |
+| 기저 (basis) | 각 격자점에 얹는 원자 묶음 |
+| 기본 단위 세포 (primitive cell) | 격자점을 하나만 담는 가장 작은 단위 세포 |
+| 위그너–자이츠 세포 (Wigner–Seitz cell) | 한 격자점에 다른 격자점보다 가까운 점들의 영역 |
+| 결정학적 제한 정리 | 주기 격자는 1·2·3·4·6회 회전축만 가질 수 있다는 정리 |
+| 밀러 지수 (Miller indices) | 격자면 묶음을 나타내는 서로소 정수 $(hkl)$ |
+| 역격자 (reciprocal lattice) | $e^{i\mathbf{G}\cdot\mathbf{R}} = 1$ 인 파수 $\mathbf{G}$ 의 격자 |
+| 브릴루앙 영역 (Brillouin zone) | 역격자의 위그너–자이츠 세포(첫째)와 그 바깥 껍질들 |
+| 라우에 조건 (Laue condition) | 회절 조건 $\Delta\mathbf{k} = \mathbf{G}$ |
+| 에발트 구 (Ewald sphere) | 반지름 $2\pi/\lambda$ 의 구 위에 놓인 역격자점이 회절함을 보이는 작도 |
+| 구조 인자 (structure factor) | 기저 원자 산란의 위상 합 $S_\mathbf{G}$, 회절점의 밝기를 정함 |
+| 소멸 규칙 (extinction rule) | 구조 인자가 0 이 되어 사라지는 반사의 규칙 |
+| 원자 형상 인자 (atomic form factor) | 원자 하나의 전자 밀도의 푸리에 변환 $f(q)$ |
+| 산란 길이 (scattering length) | 중성자의 핵 산란 능력, 각 의존이 없다 |
+| 운동학적 근사 | 파동이 결정 속에서 한 번만 산란된다고 보는 근사 |
+| 준결정 (quasicrystal) | 주기는 없지만 날카로운 회절점을 주는 질서 있는 고체 |
+
+### 다음 단원으로
+
+이 단원에서 결정의 기하와 그것을 비추는 파동의 조건을 정리했다. 다음 단원 「결정 결합과 탄성」에서는 이 원자들을 무엇이 붙잡아 두는지 묻는다. 비활성 기체 결정의 레너드-존스 퍼텐셜, 이온 결정의 마델룽 상수(여기서 쓴 NaCl·CsCl 구조 위의 격자 합)로 응집 에너지와 평형 격자 상수를 계산하고, 격자를 조금 비틀 때의 탄성 상수와 탄성파로 나아간다. 그 뒤 「격자 진동과 포논」에서는 원자들이 흔들리는 파동의 파수를 이 단원의 첫째 브릴루앙 영역 안에 담고, 「에너지띠」에서는 브릴루앙 영역의 경계 $2\mathbf{k}\cdot\mathbf{G} = G^2$ 에서 전자파가 브래그 반사되어 띠틈이 열리는 것을 본다.

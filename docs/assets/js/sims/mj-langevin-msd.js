@@ -111,7 +111,7 @@ Sims.register('mj-langevin-msd', {
       var T = api.tokens(), w = cv.w, h = cv.h, wide = w >= 560;
       ctx.clearRect(0, 0, w, h);
       var A, B, C;
-      if (wide) { var s = Math.min(w * 0.38, h - 34); A = { x: 8, y: 22, w: s, h: s }; B = { x: s + 70, y: 22, w: w - s - 84, h: h * 0.56 - 44 }; C = { x: s + 70, y: h * 0.56 + 18, w: w - s - 84, h: h * 0.44 - 52 }; }
+      if (wide) { var s = Math.min(w * 0.38, h - 34); A = { x: 8, y: 22, w: s, h: s }; B = { x: s + 70, y: 22, w: w - s - 84, h: h * 0.56 - 44 }; C = { x: s + 70, y: h * 0.56 + 40, w: w - s - 84, h: h * 0.44 - 74 }; }
       else { var s2 = w - 16; A = { x: 8, y: 22, w: s2, h: Math.min(s2, h * 0.38) }; B = { x: 54, y: A.y + A.h + 34, w: w - 66, h: h * 0.32 - 40 }; C = { x: 54, y: B.y + B.h + 54, w: w - 66, h: h - (B.y + B.h + 54) - 40 }; }
       drawTracks(T, A); drawMSD(T, B); drawC(T, C);
     }
@@ -160,7 +160,7 @@ Sims.register('mj-langevin-msd', {
       for (var k = 0; k < run.msd.length; k++) { ctx.beginPath(); ctx.arc(PX(run.msd[k].t), PY(run.msd[k].m), 2.6, 0, 7); ctx.fill(); }
       ctx.restore();
       txt(T, 'τ_p', PX(Tp) + 3, B.y + 12, T.figMuted, 'left', 12);
-      txt(T, '∝ t² (탄도)', B.x + 6, PY(1e-4) , T.figRed, 'left', 12);
+      txt(T, '∝ t² (탄도)', B.x + B.w - 4, B.y + B.h - 24, T.figRed, 'right', 12);
       txt(T, '∝ t (확산)', B.x + B.w - 4, B.y + B.h - 8, T.figGreen, 'right', 12);
     }
     function drawC(T, C) {

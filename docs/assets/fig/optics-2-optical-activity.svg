@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="t-optics-2-optical-activity d-optics-2-optical-activity">
+  <title id="t-optics-2-optical-activity">그림 광학 2-12 광학 활성 — 두 원편광의 위상 차이</title>
+  <desc id="d-optics-2-optical-activity">모든 칸은 광원을 바라보는 시점(x 오른쪽, y 위). ① 입구: 수평 선편광은 시계 방향으로 도는 오른쪽 원편광과 반시계 방향으로 도는 왼쪽 원편광(같은 길이)의 합으로, 한 순간 두 화살표가 x 축에 대칭이다. ② 매질 속(n_L &gt; n_R): 오른쪽 원편광이 더 빨라 위상이 덜 쌓이므로 두 화살표가 만나는 방향이 깊이 0, d/2, d 에서 x 축으로부터 시계 방향으로 0, |β|/2, |β| 만큼 옮겨 간다. ③ 출구: 합은 x 축에서 시계 방향으로 |β| 기운 선편광(β &lt; 0, 우선성 +). 두 원편광의 장을 계산해 그렸다(|β| 는 보기 좋게 36° 로).</desc>
+  <style>
+    .o2oa-sink{fill:none;stroke:var(--fig-ink)}
+    .o2oa-fink{fill:var(--fig-ink);stroke:none}
+    .o2oa-tink{fill:var(--fig-ink)}
+    .o2oa-smuted{fill:none;stroke:var(--fig-muted)}
+    .o2oa-fmuted{fill:var(--fig-muted);stroke:none}
+    .o2oa-tmuted{fill:var(--fig-muted)}
+    .o2oa-sline{fill:none;stroke:var(--fig-line)}
+    .o2oa-fline{fill:var(--fig-line);stroke:none}
+    .o2oa-tline{fill:var(--fig-line)}
+    .o2oa-sblue{fill:none;stroke:var(--fig-blue)}
+    .o2oa-fblue{fill:var(--fig-blue);stroke:none}
+    .o2oa-tblue{fill:var(--fig-blue)}
+    .o2oa-sred{fill:none;stroke:var(--fig-red)}
+    .o2oa-fred{fill:var(--fig-red);stroke:none}
+    .o2oa-tred{fill:var(--fig-red)}
+    .o2oa-sgreen{fill:none;stroke:var(--fig-green)}
+    .o2oa-fgreen{fill:var(--fig-green);stroke:none}
+    .o2oa-tgreen{fill:var(--fig-green)}
+    .o2oa-samber{fill:none;stroke:var(--fig-amber)}
+    .o2oa-famber{fill:var(--fig-amber);stroke:none}
+    .o2oa-tamber{fill:var(--fig-amber)}
+    .o2oa-sviolet{fill:none;stroke:var(--fig-violet)}
+    .o2oa-fviolet{fill:var(--fig-violet);stroke:none}
+    .o2oa-tviolet{fill:var(--fig-violet)}
+    .o2oa-steal{fill:none;stroke:var(--fig-teal)}
+    .o2oa-fteal{fill:var(--fig-teal);stroke:none}
+    .o2oa-tteal{fill:var(--fig-teal)}
+    .o2oa-saccent{fill:none;stroke:var(--fig-accent)}
+    .o2oa-faccent{fill:var(--fig-accent);stroke:none}
+    .o2oa-taccent{fill:var(--fig-accent)}
+    .o2oa-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .o2oa-fsred{fill:var(--fig-soft-red);stroke:none}
+    .o2oa-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .o2oa-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .o2oa-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .o2oa-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .o2oa-fpaper{fill:var(--fig-paper)}
+    .o2oa-fpanel{fill:var(--fig-panel)}
+    .o2oa-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .o2oa-it{font-style:italic}
+    .o2oa-b{font-weight:600}
+  </style>
+  <text x="95.0" y="40.0" class="o2oa-tink o2oa-b" style="font-size:15px" text-anchor="middle">① 입구</text>
+  <circle cx="95.0" cy="190.0" r="60.0" class="o2oa-fpaper" style="stroke:var(--fig-line);stroke-width:1.0;stroke-dasharray:3 3"/>
+  <line x1="27.0" y1="190.0" x2="161.0" y2="190.0" class="o2oa-smuted" style="stroke-width:1.0"/>
+  <polygon points="167.0,190.0 160.0,193.0 160.0,187.0" class="o2oa-fmuted"/>
+  <line x1="95.0" y1="258.0" x2="95.0" y2="124.0" class="o2oa-smuted" style="stroke-width:1.0"/>
+  <polygon points="95.0,118.0 98.0,125.0 92.0,125.0" class="o2oa-fmuted"/>
+  <text x="169.0" y="195.0" class="o2oa-tmuted" style="font-size:12px" text-anchor="start"><tspan class="o2oa-it">x</tspan></text>
+  <text x="99.0" y="116.0" class="o2oa-tmuted" style="font-size:12px" text-anchor="start"><tspan class="o2oa-it">y</tspan></text>
+  <line x1="29.0" y1="190.0" x2="161.0" y2="190.0" class="o2oa-sviolet" style="stroke-width:1.2;stroke-dasharray:6 3"/>
+  <line x1="95.0" y1="190.0" x2="127.0" y2="231.0" class="o2oa-sblue" style="stroke-width:2.2"/>
+  <polygon points="131.9,237.3 123.2,232.7 129.6,227.7" class="o2oa-fblue"/>
+  <line x1="95.0" y1="190.0" x2="127.0" y2="149.0" class="o2oa-sred" style="stroke-width:2.2"/>
+  <polygon points="131.9,142.7 129.6,152.3 123.2,147.3" class="o2oa-fred"/>
+  <polyline points="137.5,244.4 134.5,246.6 131.3,248.7 128.1,250.5 124.8,252.2 121.3,253.8 117.8,255.1 114.3,256.3 110.7,257.2" class="o2oa-sblue" style="stroke-width:1.4;stroke-linejoin:round"/>
+  <line x1="114.3" y1="256.3" x2="112.8" y2="256.6" class="o2oa-sblue" style="stroke-width:1.4"/>
+  <polygon points="107.0,258.0 113.1,253.1 114.5,259.6" class="o2oa-fblue"/>
+  <polyline points="137.5,135.6 134.5,133.4 131.3,131.3 128.1,129.5 124.8,127.8 121.3,126.2 117.8,124.9 114.3,123.7 110.7,122.8" class="o2oa-sred" style="stroke-width:1.4;stroke-linejoin:round"/>
+  <line x1="114.3" y1="123.7" x2="112.8" y2="123.4" class="o2oa-sred" style="stroke-width:1.4"/>
+  <polygon points="107.0,122.0 114.5,120.4 113.1,126.9" class="o2oa-fred"/>
+  <line x1="95.0" y1="190.0" x2="159.9" y2="190.0" class="o2oa-sviolet" style="stroke-width:2.6"/>
+  <polygon points="168.9,190.0 158.9,194.5 158.9,185.5" class="o2oa-fviolet"/>
+  <text x="95.0" y="290.0" class="o2oa-tviolet" style="font-size:13px" text-anchor="middle">수평 선편광</text>
+  <text x="95.0" y="307.0" class="o2oa-tink" style="font-size:13px" text-anchor="middle">= 오른쪽 + 왼쪽</text>
+  <line x1="185.0" y1="50.0" x2="185.0" y2="320.0" class="o2oa-sline" style="stroke-width:1"/>
+  <text x="365.0" y="40.0" class="o2oa-tink o2oa-b" style="font-size:15px" text-anchor="middle">② 매질 속 (<tspan class="o2oa-it">n</tspan><tspan dy="4" style="font-size:11px">L</tspan><tspan dy="-4">​</tspan> &gt; <tspan class="o2oa-it">n</tspan><tspan dy="4" style="font-size:11px">R</tspan><tspan dy="-4">​</tspan>)</text>
+  <text x="365.0" y="60.0" class="o2oa-tmuted" style="font-size:13px" text-anchor="middle">오른쪽이 더 빨라 위상이 덜 쌓인다</text>
+  <circle cx="250.0" cy="190.0" r="42.0" class="o2oa-fpaper" style="stroke:var(--fig-line);stroke-width:1.0;stroke-dasharray:3 3"/>
+  <line x1="200.0" y1="190.0" x2="298.0" y2="190.0" class="o2oa-smuted" style="stroke-width:1.0"/>
+  <polygon points="304.0,190.0 297.0,193.0 297.0,187.0" class="o2oa-fmuted"/>
+  <line x1="250.0" y1="240.0" x2="250.0" y2="142.0" class="o2oa-smuted" style="stroke-width:1.0"/>
+  <polygon points="250.0,136.0 253.0,143.0 247.0,143.0" class="o2oa-fmuted"/>
+  <line x1="202.0" y1="190.0" x2="298.0" y2="190.0" class="o2oa-sviolet" style="stroke-width:1.2;stroke-dasharray:6 3"/>
+  <line x1="250.0" y1="190.0" x2="270.9" y2="216.8" class="o2oa-sblue" style="stroke-width:2.2"/>
+  <polygon points="275.9,223.1 267.2,218.5 273.5,213.5" class="o2oa-fblue"/>
+  <line x1="250.0" y1="190.0" x2="270.9" y2="163.2" class="o2oa-sred" style="stroke-width:2.2"/>
+  <polygon points="275.9,156.9 273.5,166.5 267.2,161.5" class="o2oa-fred"/>
+  <polyline points="281.4,230.2 279.2,231.8 276.9,233.4 274.5,234.7 272.0,236.0 269.5,237.1 266.9,238.1 264.2,239.0 261.6,239.7" class="o2oa-sblue" style="stroke-width:1.4;stroke-linejoin:round"/>
+  <line x1="264.2" y1="239.0" x2="264.7" y2="238.9" class="o2oa-sblue" style="stroke-width:1.4"/>
+  <polygon points="258.9,240.2 264.9,235.4 266.4,241.9" class="o2oa-fblue"/>
+  <polyline points="281.4,149.8 279.2,148.2 276.9,146.6 274.5,145.3 272.0,144.0 269.5,142.9 266.9,141.9 264.2,141.0 261.6,140.3" class="o2oa-sred" style="stroke-width:1.4;stroke-linejoin:round"/>
+  <line x1="264.2" y1="141.0" x2="264.7" y2="141.1" class="o2oa-sred" style="stroke-width:1.4"/>
+  <polygon points="258.9,139.8 266.4,138.1 264.9,144.6" class="o2oa-fred"/>
+  <text x="250.0" y="264.0" class="o2oa-tink" style="font-size:13px" text-anchor="middle">깊이 0</text>
+  <text x="250.0" y="282.0" class="o2oa-tviolet" style="font-size:13px" text-anchor="middle">0</text>
+  <circle cx="365.0" cy="190.0" r="42.0" class="o2oa-fpaper" style="stroke:var(--fig-line);stroke-width:1.0;stroke-dasharray:3 3"/>
+  <line x1="315.0" y1="190.0" x2="413.0" y2="190.0" class="o2oa-smuted" style="stroke-width:1.0"/>
+  <polygon points="419.0,190.0 412.0,193.0 412.0,187.0" class="o2oa-fmuted"/>
+  <line x1="365.0" y1="240.0" x2="365.0" y2="142.0" class="o2oa-smuted" style="stroke-width:1.0"/>
+  <polygon points="365.0,136.0 368.0,143.0 362.0,143.0" class="o2oa-fmuted"/>
+  <line x1="319.3" y1="175.2" x2="410.7" y2="204.8" class="o2oa-sviolet" style="stroke-width:1.2;stroke-dasharray:6 3"/>
+  <line x1="365.0" y1="190.0" x2="376.6" y2="221.9" class="o2oa-sblue" style="stroke-width:2.2"/>
+  <polygon points="379.4,229.5 372.5,222.4 380.0,219.6" class="o2oa-fblue"/>
+  <line x1="365.0" y1="190.0" x2="393.2" y2="171.0" class="o2oa-sred" style="stroke-width:2.2"/>
+  <polygon points="399.8,166.5 394.6,174.9 390.1,168.2" class="o2oa-fred"/>
+  <polyline points="382.4,237.9 379.8,238.8 377.1,239.5 374.4,240.1 371.7,240.6 369.0,240.8 366.2,241.0 363.4,241.0 360.7,240.8" class="o2oa-sblue" style="stroke-width:1.4;stroke-linejoin:round"/>
+  <line x1="363.4" y1="241.0" x2="363.9" y2="241.0" class="o2oa-sblue" style="stroke-width:1.4"/>
+  <polygon points="357.9,240.5 365.2,237.8 364.6,244.4" class="o2oa-fblue"/>
+  <polyline points="407.3,161.5 405.7,159.2 403.9,157.1 402.1,155.0 400.1,153.0 398.1,151.2 395.9,149.4 393.7,147.8 391.4,146.3" class="o2oa-sred" style="stroke-width:1.4;stroke-linejoin:round"/>
+  <line x1="393.7" y1="147.8" x2="394.1" y2="148.1" class="o2oa-sred" style="stroke-width:1.4"/>
+  <polygon points="388.9,145.0 396.6,145.8 393.2,151.4" class="o2oa-fred"/>
+  <text x="365.0" y="264.0" class="o2oa-tink" style="font-size:13px" text-anchor="middle"><tspan class="o2oa-it">d</tspan>/2</text>
+  <polyline points="393.5,199.3 393.9,198.1 394.2,197.0 394.4,195.9 394.6,194.7 394.8,193.5 394.9,192.4 395.0,191.2 395.0,190.0" class="o2oa-sviolet" style="stroke-width:1.2;stroke-linejoin:round"/>
+  <text x="365.0" y="282.0" class="o2oa-tviolet" style="font-size:13px" text-anchor="middle">|<tspan class="o2oa-it">β</tspan>|/2</text>
+  <circle cx="480.0" cy="190.0" r="42.0" class="o2oa-fpaper" style="stroke:var(--fig-line);stroke-width:1.0;stroke-dasharray:3 3"/>
+  <line x1="430.0" y1="190.0" x2="528.0" y2="190.0" class="o2oa-smuted" style="stroke-width:1.0"/>
+  <polygon points="534.0,190.0 527.0,193.0 527.0,187.0" class="o2oa-fmuted"/>
+  <line x1="480.0" y1="240.0" x2="480.0" y2="142.0" class="o2oa-smuted" style="stroke-width:1.0"/>
+  <polygon points="480.0,136.0 483.0,143.0 477.0,143.0" class="o2oa-fmuted"/>
+  <line x1="441.2" y1="161.8" x2="518.8" y2="218.2" class="o2oa-sviolet" style="stroke-width:1.2;stroke-dasharray:6 3"/>
+  <line x1="480.0" y1="190.0" x2="481.2" y2="224.0" class="o2oa-sblue" style="stroke-width:2.2"/>
+  <polygon points="481.5,232.0 477.2,223.1 485.1,222.8" class="o2oa-fblue"/>
+  <line x1="480.0" y1="190.0" x2="512.7" y2="180.6" class="o2oa-sred" style="stroke-width:2.2"/>
+  <polygon points="520.4,178.4 512.8,184.7 510.6,177.1" class="o2oa-fred"/>
+  <polyline points="481.8,241.0 479.0,241.0 476.2,240.9 473.5,240.6 470.8,240.2 468.0,239.6 465.4,238.9 462.7,238.0 460.2,237.0" class="o2oa-sblue" style="stroke-width:1.4;stroke-linejoin:round"/>
+  <line x1="462.7" y1="238.0" x2="463.2" y2="238.2" class="o2oa-sblue" style="stroke-width:1.4"/>
+  <polygon points="457.6,235.8 465.4,235.5 462.8,241.6" class="o2oa-fblue"/>
+  <polyline points="529.0,175.9 528.2,173.3 527.2,170.7 526.1,168.2 524.8,165.7 523.5,163.3 521.9,161.0 520.3,158.8 518.6,156.6" class="o2oa-sred" style="stroke-width:1.4;stroke-linejoin:round"/>
+  <line x1="520.3" y1="158.8" x2="520.6" y2="159.1" class="o2oa-sred" style="stroke-width:1.4"/>
+  <polygon points="516.7,154.6 523.8,157.7 518.8,162.0" class="o2oa-fred"/>
+  <text x="480.0" y="264.0" class="o2oa-tink" style="font-size:13px" text-anchor="middle"><tspan class="o2oa-it">d</tspan></text>
+  <polyline points="504.3,207.6 505.2,206.3 506.0,205.0 506.7,203.6 507.4,202.2 508.0,200.8 508.5,199.3 509.0,197.8 509.3,196.2 509.6,194.7 509.8,193.1 510.0,191.6 510.0,190.0" class="o2oa-sviolet" style="stroke-width:1.2;stroke-linejoin:round"/>
+  <text x="480.0" y="282.0" class="o2oa-tviolet" style="font-size:13px" text-anchor="middle">|<tspan class="o2oa-it">β</tspan>|</text>
+  <text x="365.0" y="307.0" class="o2oa-tviolet" style="font-size:13px" text-anchor="middle">보라 점선: 두 화살표가 만나는 방향</text>
+  <line x1="545.0" y1="50.0" x2="545.0" y2="320.0" class="o2oa-sline" style="stroke-width:1"/>
+  <text x="630.0" y="40.0" class="o2oa-tink o2oa-b" style="font-size:15px" text-anchor="middle">③ 출구</text>
+  <line x1="562.0" y1="190.0" x2="696.0" y2="190.0" class="o2oa-smuted" style="stroke-width:1.0"/>
+  <polygon points="702.0,190.0 695.0,193.0 695.0,187.0" class="o2oa-fmuted"/>
+  <line x1="630.0" y1="258.0" x2="630.0" y2="124.0" class="o2oa-smuted" style="stroke-width:1.0"/>
+  <polygon points="630.0,118.0 633.0,125.0 627.0,125.0" class="o2oa-fmuted"/>
+  <text x="704.0" y="195.0" class="o2oa-tmuted" style="font-size:12px" text-anchor="start"><tspan class="o2oa-it">x</tspan></text>
+  <text x="634.0" y="116.0" class="o2oa-tmuted" style="font-size:12px" text-anchor="start"><tspan class="o2oa-it">y</tspan></text>
+  <line x1="630.0" y1="190.0" x2="672.1" y2="220.6" class="o2oa-sviolet" style="stroke-width:2.6"/>
+  <polygon points="676.9,224.1 669.4,222.6 673.1,217.4" class="o2oa-fviolet"/>
+  <line x1="630.0" y1="190.0" x2="587.9" y2="159.4" class="o2oa-sviolet" style="stroke-width:2.6"/>
+  <polygon points="583.1,155.9 590.6,157.4 586.9,162.6" class="o2oa-fviolet"/>
+  <polyline points="662.4,213.5 663.5,211.8 664.6,210.0 665.6,208.2 666.5,206.3 667.3,204.3 668.0,202.4 668.6,200.4 669.1,198.3 669.5,196.3 669.8,194.2 669.9,192.1 670.0,190.0" class="o2oa-sink" style="stroke-width:1.2;stroke-linejoin:round"/>
+  <text x="676.0" y="212.0" class="o2oa-tink o2oa-halo" style="font-size:13px" text-anchor="start">|<tspan class="o2oa-it">β</tspan>|</text>
+  <text x="630.0" y="290.0" class="o2oa-tviolet" style="font-size:13px" text-anchor="middle">시계 방향으로 |<tspan class="o2oa-it">β</tspan>| 기운 선편광</text>
+  <text x="630.0" y="307.0" class="o2oa-tink" style="font-size:13px" text-anchor="middle"><tspan class="o2oa-it">β</tspan> &amp;lt; 0 · 우선성(+)</text>
+  <text x="360.0" y="345.0" class="o2oa-tmuted" style="font-size:13px" text-anchor="middle">모든 칸: 광원을 바라보는 시점 (<tspan class="o2oa-it">x</tspan> 오른쪽, <tspan class="o2oa-it">y</tspan> 위) · 파랑 = 오른쪽 원편광(시계), 빨강 = 왼쪽 원편광(반시계)</text>
+</svg>

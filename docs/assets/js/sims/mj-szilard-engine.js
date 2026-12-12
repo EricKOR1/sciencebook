@@ -76,8 +76,8 @@ Sims.register('mj-szilard-engine', {
     function finish() {
       if (cyc.measured) {
         stats.n++; stats.W += cyc.W[2] / kT(); stats.E += (cyc.W[2] / kT() + cyc.W[4]);
-        hist.push({ w: stats.W / stats.n, e: st.skipErase ? null : stats.E / stats.n });
-        if (hist.length > 400) hist.shift();
+        hist.push({ n: stats.n, w: stats.W / stats.n, e: st.skipErase ? null : stats.E / stats.n });
+        if (hist.length > 400) hist = hist.filter(function (p, i) { return i % 2 === 1; });
       }
       cyc.done = true; cyc.stage = 6;
     }
@@ -118,7 +118,7 @@ Sims.register('mj-szilard-engine', {
     }
 
     // ── 그리기
-    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.55 : 0.6; }, label: '열원 위의 한 분자 상자, 단계별 장부, 평균 일의 그래프' });
+    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.8 : 0.6; }, label: '열원 위의 한 분자 상자, 단계별 장부, 평균 일의 그래프' });
     var ctx = cv.ctx;
     function txt(T, s, x, y, col, al, size, bold) { ctx.fillStyle = col || T.figInk; ctx.textAlign = al || 'left'; ctx.font = (bold ? '600 ' : '') + (size || 12) + 'px ' + T.fontBody; ctx.fillText(s, x, y); }
     function f3(v) { return (v < 0 ? '−' : '') + Math.abs(v).toFixed(3); }
@@ -136,11 +136,11 @@ Sims.register('mj-szilard-engine', {
       ctx.clearRect(0, 0, w, h);
       var A, L, G;
       if (wide) { A = { x: 10, y: 34, w: w * 0.4, h: h * 0.52 }; L = { x: w * 0.44 + 6, y: 8, w: w * 0.56 - 14, h: h * 0.5 }; G = { x: 46, y: h * 0.66 + 4, w: w - 60, h: h * 0.34 - 34 }; }
-      else { A = { x: 10, y: 34, w: w - 20, h: h * 0.26 }; L = { x: 8, y: A.y + A.h + 40, w: w - 16, h: h * 0.34 }; G = { x: 46, y: L.y + L.h + 26, w: w - 60, h: h - (L.y + L.h + 26) - 30 }; }
+      else { A = { x: 10, y: 34, w: w - 20, h: h * 0.32 }; L = { x: 8, y: A.y + A.h + 8, w: w - 16, h: h * 0.3 }; G = { x: 46, y: L.y + L.h + 40, w: w - 60, h: h - (L.y + L.h + 40) - 26 }; }
       drawBox(T, A); drawLedger(T, L); drawGraph(T, G);
     }
     function drawBox(T, A) {
-      var bh = A.h - 26, bw = Math.min(A.w, bh / LY), x0 = A.x + (A.w - bw) / 2, y0 = A.y + 4, sx = bw / LX, sy = (bh) / LY;
+      var bh = A.h - 74, bw = Math.min(A.w, bh / LY), x0 = A.x + (A.w - bw) / 2, y0 = A.y + 4, sx = bw / LX, sy = (bh) / LY;
       // 기억 테이프
       var cw = Math.min(26, bw / NSLOT - 3);
       txt(T, '기억 칸', x0, A.y - 18, T.figAmber, 'left', 12, true);
@@ -160,24 +160,23 @@ Sims.register('mj-szilard-engine', {
         if (cyc.stage === 3) txt(T, cyc.side === 'L' ? '→' : '←', px + (cyc.side === 'L' ? 4 : -4), y0 + 14, T.figInk, cyc.side === 'L' ? 'left' : 'right', 14);
       }
       // 분자와 자취
-      trail.push([mol.x, mol.y]); if (trail.length > 24) trail.shift();
+      if (!cyc.exp && !auto) { trail.push([mol.x, mol.y]); if (trail.length > 24) trail.shift(); } else trail = [];
       ctx.strokeStyle = T.figBlue; ctx.globalAlpha = 0.35; ctx.lineWidth = 1; ctx.beginPath();
       trail.forEach(function (p, j) { var X = x0 + p[0] * sx, Y = y0 + bh - p[1] * sy; if (j) ctx.lineTo(X, Y); else ctx.moveTo(X, Y); }); ctx.stroke(); ctx.globalAlpha = 1;
       ctx.fillStyle = T.figBlue; ctx.beginPath(); ctx.arc(x0 + mol.x * sx, y0 + bh - mol.y * sy, 5, 0, 7); ctx.fill();
       // 이번 순환의 일(추를 들어 올린 높이)
       var Wk = cyc.W[2] / kT();
-      txt(T, '이번 순환 W = ' + f3(Wk) + ' k_BT', x0 + bw, A.y - 18, T.figGreen, 'right', 12, true);
+      txt(T, '이번 순환 W = ' + f3(Wk) + ' k_BT', x0, y0 + bh + 44, T.figGreen, 'left', 12, true);
       var msg = '';
       if (tape.length >= NSLOT && (cyc.done || cyc.stage <= 1)) msg = '기억 칸이 가득 찼다 — 지우지 않으면 더 돌릴 수 없다';
       else if (cyc.free && cyc.stage >= 4) msg = '측정 없이 놓아 줌: 자유 팽창, 일 0';
       else if (cyc.stage === 3) msg = '팽창 중 — 칸막이에 부딪힌 에너지를 더하는 중';
-      if (msg) txt(T, msg, A.x, y0 + bh + 44, T.figRed, 'left', 12);
+      if (msg) txt(T, msg, A.x, y0 + bh + 62, T.figRed, 'left', 12);
     }
     function drawLedger(T, L) {
-      var cols = [0, 0.42, 0.62, 0.82], heads = ['단계', 'W 꺼냄', 'Q 받음', '기억 ΔH_S'], rows = ['① 칸막이 넣기', '② 측정', '③ 팽창', '④ 칸막이 빼기', '⑤ 지우기', '합'];
+      var cols = [0, 0.42, 0.62, 0.82], heads = ['단계 (k_BT, 비트)', 'W 꺼냄', 'Q 받음', '기억 ΔH_S'], rows = ['① 칸막이 넣기', '② 측정', '③ 팽창', '④ 칸막이 빼기', '⑤ 지우기', '합'];
       var rh = (L.h - 22) / 7, k = kT();
       heads.forEach(function (hd, j) { txt(T, hd, L.x + cols[j] * L.w + (j ? 44 : 0), L.y + 14, T.figInk, j ? 'right' : 'left', 12, true); });
-      txt(T, '(k_BT, 비트)', L.x + L.w, L.y + 14 + rh * 0.9, T.figMuted, 'right', 11);
       var cur = cyc.done ? 6 : cyc.stage, sumW = 0, sumQ = 0, sumH = 0;
       for (var r = 0; r < 6; r++) {
         var y = L.y + 22 + rh * (r + 1);
@@ -201,7 +200,7 @@ Sims.register('mj-szilard-engine', {
       if (r === 0) return cyc.stage >= 1; if (r === 1) return cyc.stage >= 2 && cyc.measured; if (r === 2) return cyc.stage >= 3; if (r === 3) return cyc.stage >= 5; return false;
     }
     function drawGraph(T, G) {
-      var hn = Math.LN2 * HS(st.q), ymin = -0.4, ymax = Math.max(1, 1.7 * hn + 0.3), n = Math.max(20, hist.length);
+      var hn = Math.LN2 * HS(st.q), ymin = -0.4, ymax = Math.max(1, 1.7 * hn + 0.3), n = Math.max(20, stats.n);
       function PX(i) { return G.x + i / n * G.w; }
       function PY(v) { return G.y + G.h - (v - ymin) / (ymax - ymin) * G.h; }
       ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.2; ctx.beginPath(); ctx.moveTo(G.x, G.y); ctx.lineTo(G.x, G.y + G.h); ctx.lineTo(G.x + G.w, G.y + G.h); ctx.stroke();
@@ -210,10 +209,10 @@ Sims.register('mj-szilard-engine', {
       ctx.strokeStyle = T.figBlue; ctx.setLineDash([6, 4]); ctx.beginPath(); ctx.moveTo(G.x, PY(hn)); ctx.lineTo(G.x + G.w, PY(hn)); ctx.stroke(); ctx.setLineDash([]);
       txt(T, hn.toFixed(2), G.x - 4, PY(hn) + 4, T.figBlue, 'right', 11);
       txt(T, '평균 (k_BT): ⟨W⟩ 초록 · 지우기 더한 알짜 빨강 · 이론 파랑', G.x, G.y - 8, T.figInk, 'left', 11);
-      txt(T, '순환 수 ' + n, G.x + G.w, G.y + G.h + 14, T.figMuted, 'right', 11);
+      txt(T, '순환 수 (0 ~ ' + n + ')', G.x + G.w, G.y + G.h + 14, T.figMuted, 'right', 11);
       ['w', 'e'].forEach(function (key) {
         ctx.strokeStyle = key === 'w' ? T.figGreen : T.figRed; ctx.lineWidth = 2; ctx.beginPath(); var first = true;
-        hist.forEach(function (p, i) { if (p[key] === null) return; var X = PX(i + 1), Y = PY(Math.max(ymin, Math.min(ymax, p[key]))); if (first) { ctx.moveTo(X, Y); first = false; } else ctx.lineTo(X, Y); });
+        hist.forEach(function (p) { if (p[key] === null) return; var X = PX(p.n), Y = PY(Math.max(ymin, Math.min(ymax, p[key]))); if (first) { ctx.moveTo(X, Y); first = false; } else ctx.lineTo(X, Y); });
         ctx.stroke();
       });
     }
