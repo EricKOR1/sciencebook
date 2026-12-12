@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" role="img" aria-labelledby="t-optics-6-slab-waveguide d-optics-6-slab-waveguide">
+  <title id="t-optics-6-slab-waveguide">그림 광학 6-6 평판 유전체 도파로의 지그재그 광선과 도파 방식</title>
+  <desc id="d-optics-6-slab-waveguide">위: 두께 d 인 코어(굴절률 n₁)를 클래딩(n₂ &lt; n₁)이 위아래로 감싼 단면. 광선은 축과 각 θ 를 이루며 지그재그로 나아가고, 짧은 선은 광선에 수직인 파면이다. 전반사할 때마다 반사 위상 φ_r 이 더해진다. 아래: 가로 방향 장 분포 E(x) — m = 0(마디 없음), m = 1(마디 1개), m = 2(마디 2개). 코어 밖(점선 바깥)에서는 에바네센트 꼬리로 지수적으로 줄어든다. 대칭 평판 TE 방식을 u² + w² = 4.2² 에서 풀어 그렸다. 광선의 각은 보기 좋게 키운 모식이다.</desc>
+  <style>
+    .o6sw-sink{fill:none;stroke:var(--fig-ink)}
+    .o6sw-fink{fill:var(--fig-ink);stroke:none}
+    .o6sw-tink{fill:var(--fig-ink)}
+    .o6sw-smuted{fill:none;stroke:var(--fig-muted)}
+    .o6sw-fmuted{fill:var(--fig-muted);stroke:none}
+    .o6sw-tmuted{fill:var(--fig-muted)}
+    .o6sw-sline{fill:none;stroke:var(--fig-line)}
+    .o6sw-fline{fill:var(--fig-line);stroke:none}
+    .o6sw-tline{fill:var(--fig-line)}
+    .o6sw-sblue{fill:none;stroke:var(--fig-blue)}
+    .o6sw-fblue{fill:var(--fig-blue);stroke:none}
+    .o6sw-tblue{fill:var(--fig-blue)}
+    .o6sw-sred{fill:none;stroke:var(--fig-red)}
+    .o6sw-fred{fill:var(--fig-red);stroke:none}
+    .o6sw-tred{fill:var(--fig-red)}
+    .o6sw-sgreen{fill:none;stroke:var(--fig-green)}
+    .o6sw-fgreen{fill:var(--fig-green);stroke:none}
+    .o6sw-tgreen{fill:var(--fig-green)}
+    .o6sw-samber{fill:none;stroke:var(--fig-amber)}
+    .o6sw-famber{fill:var(--fig-amber);stroke:none}
+    .o6sw-tamber{fill:var(--fig-amber)}
+    .o6sw-sviolet{fill:none;stroke:var(--fig-violet)}
+    .o6sw-fviolet{fill:var(--fig-violet);stroke:none}
+    .o6sw-tviolet{fill:var(--fig-violet)}
+    .o6sw-steal{fill:none;stroke:var(--fig-teal)}
+    .o6sw-fteal{fill:var(--fig-teal);stroke:none}
+    .o6sw-tteal{fill:var(--fig-teal)}
+    .o6sw-saccent{fill:none;stroke:var(--fig-accent)}
+    .o6sw-faccent{fill:var(--fig-accent);stroke:none}
+    .o6sw-taccent{fill:var(--fig-accent)}
+    .o6sw-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .o6sw-fsred{fill:var(--fig-soft-red);stroke:none}
+    .o6sw-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .o6sw-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .o6sw-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .o6sw-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .o6sw-fpaper{fill:var(--fig-paper)}
+    .o6sw-fpanel{fill:var(--fig-panel)}
+    .o6sw-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .o6sw-it{font-style:italic}
+    .o6sw-b{font-weight:600}
+  </style>
+  <rect x="40.0" y="50.0" width="650.0" height="46.0" rx="0" class="o6sw-fsblue" style="stroke:none"/>
+  <rect x="40.0" y="166.0" width="650.0" height="46.0" rx="0" class="o6sw-fsblue" style="stroke:none"/>
+  <rect x="40.0" y="96.0" width="650.0" height="70.0" rx="0" class="o6sw-fpanel" style="stroke:none"/>
+  <line x1="40.0" y1="96.0" x2="690.0" y2="96.0" class="o6sw-sblue" style="stroke-width:1.6"/>
+  <line x1="40.0" y1="166.0" x2="690.0" y2="166.0" class="o6sw-sblue" style="stroke-width:1.6"/>
+  <text x="686.0" y="72.0" class="o6sw-tink" style="font-size:15px" text-anchor="end">클래딩 n₂</text>
+  <text x="686.0" y="196.0" class="o6sw-tink" style="font-size:15px" text-anchor="end">클래딩 n₂</text>
+  <text x="686.0" y="136.0" class="o6sw-tink o6sw-b" style="font-size:15px" text-anchor="end">코어 n₁</text>
+  <polyline points="70.0,131.0 156.6,96.0 329.9,166.0 503.1,96.0 600.0,135.1" class="o6sw-sred" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <line x1="503.1" y1="96.0" x2="590.7" y2="131.4" class="o6sw-sred" style="stroke-width:2.2"/>
+  <polygon points="600.0,135.1 587.9,135.6 591.7,126.4" class="o6sw-fred"/>
+  <line x1="104.4" y1="128.9" x2="96.2" y2="108.6" class="o6sw-sred" style="stroke-width:1.2"/>
+  <line x1="130.4" y1="118.4" x2="122.2" y2="98.1" class="o6sw-sred" style="stroke-width:1.2"/>
+  <line x1="213.1" y1="130.7" x2="221.4" y2="110.3" class="o6sw-sred" style="stroke-width:1.2"/>
+  <line x1="265.1" y1="151.7" x2="273.4" y2="131.3" class="o6sw-sred" style="stroke-width:1.2"/>
+  <line x1="394.6" y1="151.7" x2="386.4" y2="131.3" class="o6sw-sred" style="stroke-width:1.2"/>
+  <line x1="446.6" y1="130.7" x2="438.4" y2="110.3" class="o6sw-sred" style="stroke-width:1.2"/>
+  <line x1="532.9" y1="119.9" x2="541.2" y2="99.5" class="o6sw-sred" style="stroke-width:1.2"/>
+  <line x1="562.0" y1="131.6" x2="570.2" y2="111.2" class="o6sw-sred" style="stroke-width:1.2"/>
+  <circle cx="156.6" cy="96.0" r="3.5" class="o6sw-fred" style="stroke:none"/>
+  <text x="156.6" y="87.0" class="o6sw-tred o6sw-it" style="font-size:15px" text-anchor="middle">φ<tspan dy="4" style="font-size:10px">r</tspan><tspan dy="-4">​</tspan></text>
+  <circle cx="329.9" cy="166.0" r="3.5" class="o6sw-fred" style="stroke:none"/>
+  <text x="329.9" y="188.0" class="o6sw-tred o6sw-it" style="font-size:15px" text-anchor="middle">φ<tspan dy="4" style="font-size:10px">r</tspan><tspan dy="-4">​</tspan></text>
+  <line x1="156.6" y1="96.0" x2="246.6" y2="96.0" class="o6sw-smuted" style="stroke-width:1;stroke-dasharray:4 3"/>
+  <polyline points="208.6,96.0 208.6,98.5 208.4,101.0 208.1,103.5 207.7,105.9 207.1,108.4 206.5,110.8 205.7,113.1 204.8,115.5" class="o6sw-sink" style="stroke-width:1.2;stroke-linejoin:round"/>
+  <text x="216.6" y="118.0" class="o6sw-tink o6sw-it" style="font-size:15px" text-anchor="start">θ</text>
+  <line x1="50.0" y1="131.0" x2="50.0" y2="160.0" class="o6sw-sink" style="stroke-width:1.2"/>
+  <polygon points="50.0,166.0 46.8,159.0 53.2,159.0" class="o6sw-fink"/>
+  <line x1="50.0" y1="131.0" x2="50.0" y2="102.0" class="o6sw-sink" style="stroke-width:1.2"/>
+  <polygon points="50.0,96.0 53.2,103.0 46.8,103.0" class="o6sw-fink"/>
+  <text x="56.0" y="136.0" class="o6sw-tink o6sw-it" style="font-size:15px" text-anchor="start">d</text>
+  <line x1="42.0" y1="232.0" x2="85.0" y2="232.0" class="o6sw-sink" style="stroke-width:1.3"/>
+  <polygon points="92.0,232.0 84.0,236.0 84.0,228.0" class="o6sw-fink"/>
+  <text x="96.0" y="237.0" class="o6sw-tink o6sw-it" style="font-size:15px" text-anchor="start">z</text>
+  <line x1="42.0" y1="232.0" x2="42.0" y2="221.0" class="o6sw-sink" style="stroke-width:1.3"/>
+  <polygon points="42.0,214.0 46.0,222.0 38.0,222.0" class="o6sw-fink"/>
+  <text x="48.0" y="222.0" class="o6sw-tink o6sw-it" style="font-size:15px" text-anchor="start">x</text>
+  <rect x="80.0" y="316.0" width="140.0" height="92.0" rx="0" class="o6sw-fpanel" style="stroke:none"/>
+  <line x1="70.0" y1="316.0" x2="230.0" y2="316.0" class="o6sw-sblue" style="stroke-width:1.1;stroke-dasharray:5 4"/>
+  <line x1="70.0" y1="408.0" x2="230.0" y2="408.0" class="o6sw-sblue" style="stroke-width:1.1;stroke-dasharray:5 4"/>
+  <line x1="150.0" y1="253.9" x2="150.0" y2="470.1" class="o6sw-smuted" style="stroke-width:1"/>
+  <polyline points="150.1,467.8 150.5,448.9 151.6,436.5 152.4,431.5 153.5,427.3 154.8,423.6 156.6,420.0 159.8,415.4 164.1,411.2 167.2,408.9 180.2,400.6 188.0,395.1 195.5,389.1 201.4,383.6 206.0,378.1 209.4,372.6 210.6,369.8 211.4,367.1 212.0,362.0 211.4,356.9 210.6,354.2 209.4,351.4 206.0,345.9 201.4,340.4 195.5,334.9 188.0,328.9 180.2,323.4 167.2,315.1 164.1,312.8 159.8,308.6 156.6,304.0 154.8,300.4 153.5,296.7 152.4,292.5 151.6,287.5 150.5,275.1 150.1,256.2" class="o6sw-saccent" style="stroke-width:2.4;stroke-linejoin:round"/>
+  <text x="150.0" y="492.1" class="o6sw-tink o6sw-b" style="font-size:15px" text-anchor="middle">m = 0</text>
+  <text x="150.0" y="510.1" class="o6sw-tmuted" style="font-size:14px" text-anchor="middle">마디 없음</text>
+  <rect x="290.0" y="316.0" width="140.0" height="92.0" rx="0" class="o6sw-fpanel" style="stroke:none"/>
+  <line x1="280.0" y1="316.0" x2="440.0" y2="316.0" class="o6sw-sblue" style="stroke-width:1.1;stroke-dasharray:5 4"/>
+  <line x1="280.0" y1="408.0" x2="440.0" y2="408.0" class="o6sw-sblue" style="stroke-width:1.1;stroke-dasharray:5 4"/>
+  <line x1="360.0" y1="253.9" x2="360.0" y2="470.1" class="o6sw-smuted" style="stroke-width:1"/>
+  <polyline points="359.5,467.8 358.5,452.2 357.8,446.2 356.6,440.7 355.3,436.1 353.6,431.9 351.6,428.2 349.0,424.6 346.6,421.8 343.6,419.0 339.9,416.3 336.2,414.0 328.8,410.3 312.9,403.9 308.2,401.6 304.4,399.3 301.4,397.0 299.7,395.1 298.3,392.8 298.0,391.0 298.1,389.6 298.9,387.8 299.8,386.4 301.6,384.5 306.2,381.3 313.4,377.6 322.4,374.0 333.0,370.3 381.3,355.6 391.1,352.3 400.0,349.1 408.6,345.4 414.6,342.2 418.9,339.0 420.5,337.2 421.4,335.8 421.9,334.4 422.0,333.0 421.5,330.7 419.6,328.0 416.3,325.2 412.6,322.9 408.1,320.6 391.2,313.7 383.8,310.0 380.1,307.7 376.4,305.0 373.4,302.2 370.6,299.0 368.1,295.3 366.2,291.6 364.6,287.5 363.3,282.9 362.2,277.8 361.5,271.8 360.5,256.2" class="o6sw-saccent" style="stroke-width:2.4;stroke-linejoin:round"/>
+  <text x="360.0" y="492.1" class="o6sw-tink o6sw-b" style="font-size:15px" text-anchor="middle">m = 1</text>
+  <text x="360.0" y="510.1" class="o6sw-tmuted" style="font-size:14px" text-anchor="middle">마디 1개</text>
+  <rect x="500.0" y="316.0" width="140.0" height="92.0" rx="0" class="o6sw-fpanel" style="stroke:none"/>
+  <line x1="490.0" y1="316.0" x2="650.0" y2="316.0" class="o6sw-sblue" style="stroke-width:1.1;stroke-dasharray:5 4"/>
+  <line x1="490.0" y1="408.0" x2="650.0" y2="408.0" class="o6sw-sblue" style="stroke-width:1.1;stroke-dasharray:5 4"/>
+  <line x1="570.0" y1="253.9" x2="570.0" y2="470.1" class="o6sw-smuted" style="stroke-width:1"/>
+  <polyline points="566.3,467.8 564.0,456.8 562.4,451.7 560.7,447.1 558.8,443.0 556.5,438.8 554.1,435.1 551.2,431.5 547.8,427.8 544.4,424.6 540.4,421.3 535.7,418.1 527.0,413.1 513.9,407.1 510.1,404.8 508.7,403.4 508.0,402.0 508.0,401.1 508.6,399.7 509.4,398.8 511.3,397.4 515.9,395.1 522.3,392.8 530.2,390.5 547.8,386.4 596.3,376.3 607.9,373.5 616.1,371.2 622.9,368.9 627.9,366.6 631.0,364.3 631.8,362.9 632.0,362.0 631.8,361.1 631.0,359.7 627.9,357.4 622.9,355.1 616.1,352.8 607.9,350.5 596.3,347.7 547.8,337.6 530.2,333.5 522.3,331.2 515.9,328.9 511.3,326.6 509.4,325.2 508.6,324.3 508.0,322.9 508.0,322.0 508.7,320.6 510.1,319.2 513.9,316.9 527.0,310.9 535.7,305.9 540.4,302.7 544.4,299.4 547.8,296.2 551.2,292.5 554.1,288.9 556.5,285.2 558.8,281.0 560.7,276.9 562.4,272.3 564.0,267.2 566.3,256.2" class="o6sw-saccent" style="stroke-width:2.4;stroke-linejoin:round"/>
+  <text x="570.0" y="492.1" class="o6sw-tink o6sw-b" style="font-size:15px" text-anchor="middle">m = 2</text>
+  <text x="570.0" y="510.1" class="o6sw-tmuted" style="font-size:14px" text-anchor="middle">마디 2개</text>
+  <text x="78.0" y="321.0" class="o6sw-tblue" style="font-size:14px" text-anchor="end">코어 경계</text>
+  <text x="78.0" y="270.0" class="o6sw-tmuted" style="font-size:14px" text-anchor="end">에바네센트</text>
+  <text x="78.0" y="287.0" class="o6sw-tmuted" style="font-size:14px" text-anchor="end">꼬리</text>
+  <text x="220.0" y="262.5" class="o6sw-taccent o6sw-it" style="font-size:14px" text-anchor="start">E(x)</text>
+  <text x="156.0" y="255.9" class="o6sw-tink o6sw-it" style="font-size:14px" text-anchor="start">x</text>
+</svg>

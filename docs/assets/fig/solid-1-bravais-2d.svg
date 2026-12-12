@@ -1,0 +1,274 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" role="img" aria-labelledby="t-solid-1-bravais-2d d-solid-1-bravais-2d">
+  <title id="t-solid-1-bravais-2d">그림 고체물리학 1-3 2차원 브라베 격자 다섯 가지와 대칭</title>
+  <desc id="d-solid-1-bravais-2d">각 칸에 격자점(검은 점), 관용 세포(굵은 선), 기본 벡터(빨간 화살표), 회전 대칭(보라 기호: 타원 2회, 삼각형 3회, 정사각형 4회, 육각형 6회 축), 거울선(파란 점선)을 그렸다. ① 사각: a₁ = 1.0, a₂ = 1.3, 사잇각 75°. ② 직사각 1.0 × 1.5. ③ 중심 직사각 1.0 × 1.5(중심에도 격자점, 기본 벡터는 꼭짓점에서 중심으로 가는 길이가 같은 두 벡터). ④ 정사각 1.0 × 1.0. ⑤ 육각: 길이 1.0, 사잇각 120°. ⑥ 중심 정사각 격자는 45° 돌린, 한 변이 1/√2 인 정사각 격자(빨강)와 같다.</desc>
+  <style>
+    .solid-1-bravais-2d-sink{fill:none;stroke:var(--fig-ink)}
+    .solid-1-bravais-2d-fink{fill:var(--fig-ink);stroke:none}
+    .solid-1-bravais-2d-tink{fill:var(--fig-ink)}
+    .solid-1-bravais-2d-smuted{fill:none;stroke:var(--fig-muted)}
+    .solid-1-bravais-2d-fmuted{fill:var(--fig-muted);stroke:none}
+    .solid-1-bravais-2d-tmuted{fill:var(--fig-muted)}
+    .solid-1-bravais-2d-sline{fill:none;stroke:var(--fig-line)}
+    .solid-1-bravais-2d-fline{fill:var(--fig-line);stroke:none}
+    .solid-1-bravais-2d-tline{fill:var(--fig-line)}
+    .solid-1-bravais-2d-sblue{fill:none;stroke:var(--fig-blue)}
+    .solid-1-bravais-2d-fblue{fill:var(--fig-blue);stroke:none}
+    .solid-1-bravais-2d-tblue{fill:var(--fig-blue)}
+    .solid-1-bravais-2d-sred{fill:none;stroke:var(--fig-red)}
+    .solid-1-bravais-2d-fred{fill:var(--fig-red);stroke:none}
+    .solid-1-bravais-2d-tred{fill:var(--fig-red)}
+    .solid-1-bravais-2d-sgreen{fill:none;stroke:var(--fig-green)}
+    .solid-1-bravais-2d-fgreen{fill:var(--fig-green);stroke:none}
+    .solid-1-bravais-2d-tgreen{fill:var(--fig-green)}
+    .solid-1-bravais-2d-samber{fill:none;stroke:var(--fig-amber)}
+    .solid-1-bravais-2d-famber{fill:var(--fig-amber);stroke:none}
+    .solid-1-bravais-2d-tamber{fill:var(--fig-amber)}
+    .solid-1-bravais-2d-sviolet{fill:none;stroke:var(--fig-violet)}
+    .solid-1-bravais-2d-fviolet{fill:var(--fig-violet);stroke:none}
+    .solid-1-bravais-2d-tviolet{fill:var(--fig-violet)}
+    .solid-1-bravais-2d-steal{fill:none;stroke:var(--fig-teal)}
+    .solid-1-bravais-2d-fteal{fill:var(--fig-teal);stroke:none}
+    .solid-1-bravais-2d-tteal{fill:var(--fig-teal)}
+    .solid-1-bravais-2d-saccent{fill:none;stroke:var(--fig-accent)}
+    .solid-1-bravais-2d-faccent{fill:var(--fig-accent);stroke:none}
+    .solid-1-bravais-2d-taccent{fill:var(--fig-accent)}
+    .solid-1-bravais-2d-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .solid-1-bravais-2d-fsred{fill:var(--fig-soft-red);stroke:none}
+    .solid-1-bravais-2d-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .solid-1-bravais-2d-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .solid-1-bravais-2d-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .solid-1-bravais-2d-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .solid-1-bravais-2d-fpaper{fill:var(--fig-paper)}
+    .solid-1-bravais-2d-fpanel{fill:var(--fig-panel)}
+    .solid-1-bravais-2d-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .solid-1-bravais-2d-it{font-style:italic}
+    .solid-1-bravais-2d-b{font-weight:600}
+  </style>
+  <rect x="4.0" y="4.0" width="232.0" height="247.0" rx="6" class="solid-1-bravais-2d-fpanel" style="stroke:var(--fig-line);stroke-width:1"/>
+  <text x="120.0" y="26.0" class="solid-1-bravais-2d-tink solid-1-bravais-2d-b" style="font-size:14px" text-anchor="middle">① 사각</text>
+  <polygon points="83.9,148.2 126.9,148.2 141.4,94.2 98.4,94.2" class="solid-1-bravais-2d-fsamber" style="stroke-width:2.4;stroke-linejoin:round;stroke:var(--fig-ink)"/>
+  <circle cx="26.5" cy="202.2" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="40.9" cy="148.2" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="55.4" cy="94.2" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="69.5" cy="202.2" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="83.9" cy="148.2" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="98.4" cy="94.2" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="112.5" cy="202.2" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="126.9" cy="148.2" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="141.4" cy="94.2" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="155.5" cy="202.2" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="170.0" cy="148.2" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="184.4" cy="94.2" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="198.5" cy="202.2" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="213.0" cy="148.2" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <ellipse cx="83.9" cy="148.2" rx="6" ry="3.4" class="solid-1-bravais-2d-fviolet" style="stroke:none"/>
+  <ellipse cx="105.4" cy="148.2" rx="6" ry="3.4" class="solid-1-bravais-2d-fviolet" style="stroke:none"/>
+  <ellipse cx="91.2" cy="121.2" rx="6" ry="3.4" class="solid-1-bravais-2d-fviolet" style="stroke:none"/>
+  <ellipse cx="112.7" cy="121.2" rx="6" ry="3.4" class="solid-1-bravais-2d-fviolet" style="stroke:none"/>
+  <line x1="83.9" y1="148.2" x2="117.9" y2="148.2" class="solid-1-bravais-2d-sred" style="stroke-width:2.2"/>
+  <polygon points="126.9,148.2 116.9,152.5 116.9,143.9" class="solid-1-bravais-2d-fred"/>
+  <line x1="83.9" y1="148.2" x2="96.1" y2="102.9" class="solid-1-bravais-2d-sred" style="stroke-width:2.2"/>
+  <polygon points="98.4,94.2 100.0,105.0 91.7,102.8" class="solid-1-bravais-2d-fred"/>
+  <text x="120.9" y="165.2" class="solid-1-bravais-2d-tred solid-1-bravais-2d-halo" style="font-size:14px" text-anchor="end"><tspan style="font-weight:700">a₁</tspan></text>
+  <text x="106.4" y="92.2" class="solid-1-bravais-2d-tred solid-1-bravais-2d-halo" style="font-size:14px" text-anchor="start"><tspan style="font-weight:700">a₂</tspan></text>
+  <text x="120.0" y="241.0" class="solid-1-bravais-2d-tink" style="font-size:13px" text-anchor="middle">|<tspan style="font-weight:700">a₁</tspan>| ≠ |<tspan style="font-weight:700">a₂</tspan>|, 임의의 각</text>
+  <rect x="244.0" y="4.0" width="232.0" height="247.0" rx="6" class="solid-1-bravais-2d-fpanel" style="stroke:var(--fig-line);stroke-width:1"/>
+  <text x="360.0" y="26.0" class="solid-1-bravais-2d-tink solid-1-bravais-2d-b" style="font-size:14px" text-anchor="middle">② 직사각</text>
+  <line x1="321.5" y1="227.0" x2="321.5" y2="42.0" class="solid-1-bravais-2d-sblue" style="stroke-width:0.9;stroke-dasharray:4 3;opacity:0.8"/>
+  <line x1="340.7" y1="227.0" x2="340.7" y2="42.0" class="solid-1-bravais-2d-sblue" style="stroke-width:0.9;stroke-dasharray:4 3;opacity:0.8"/>
+  <line x1="360.0" y1="227.0" x2="360.0" y2="42.0" class="solid-1-bravais-2d-sblue" style="stroke-width:0.9;stroke-dasharray:4 3;opacity:0.8"/>
+  <line x1="277.1" y1="163.4" x2="442.9" y2="163.4" class="solid-1-bravais-2d-sblue" style="stroke-width:0.9;stroke-dasharray:4 3;opacity:0.8"/>
+  <line x1="277.1" y1="134.5" x2="442.9" y2="134.5" class="solid-1-bravais-2d-sblue" style="stroke-width:0.9;stroke-dasharray:4 3;opacity:0.8"/>
+  <line x1="277.1" y1="105.6" x2="442.9" y2="105.6" class="solid-1-bravais-2d-sblue" style="stroke-width:0.9;stroke-dasharray:4 3;opacity:0.8"/>
+  <polygon points="321.5,163.4 360.0,163.4 360.0,105.6 321.5,105.6" class="solid-1-bravais-2d-fsamber" style="stroke-width:2.4;stroke-linejoin:round;stroke:var(--fig-ink)"/>
+  <circle cx="282.9" cy="221.2" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="282.9" cy="163.4" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="282.9" cy="105.6" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="282.9" cy="47.8" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="321.5" cy="221.2" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="321.5" cy="163.4" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="321.5" cy="105.6" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="321.5" cy="47.8" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="360.0" cy="221.2" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="360.0" cy="163.4" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="360.0" cy="105.6" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="360.0" cy="47.8" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="398.5" cy="221.2" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="398.5" cy="163.4" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="398.5" cy="105.6" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="398.5" cy="47.8" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="437.1" cy="221.2" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="437.1" cy="163.4" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="437.1" cy="105.6" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="437.1" cy="47.8" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <ellipse cx="340.7" cy="163.4" rx="6" ry="3.4" class="solid-1-bravais-2d-fviolet" style="stroke:none"/>
+  <ellipse cx="321.5" cy="134.5" rx="6" ry="3.4" class="solid-1-bravais-2d-fviolet" style="stroke:none"/>
+  <ellipse cx="340.7" cy="134.5" rx="6" ry="3.4" class="solid-1-bravais-2d-fviolet" style="stroke:none"/>
+  <ellipse cx="360.0" cy="134.5" rx="6" ry="3.4" class="solid-1-bravais-2d-fviolet" style="stroke:none"/>
+  <line x1="321.5" y1="163.4" x2="351.0" y2="163.4" class="solid-1-bravais-2d-sred" style="stroke-width:2.2"/>
+  <polygon points="360.0,163.4 350.0,167.7 350.0,159.1" class="solid-1-bravais-2d-fred"/>
+  <line x1="321.5" y1="163.4" x2="321.5" y2="114.6" class="solid-1-bravais-2d-sred" style="stroke-width:2.2"/>
+  <polygon points="321.5,105.6 325.8,115.6 317.2,115.6" class="solid-1-bravais-2d-fred"/>
+  <text x="354.0" y="180.4" class="solid-1-bravais-2d-tred solid-1-bravais-2d-halo" style="font-size:14px" text-anchor="end"><tspan style="font-weight:700">a₁</tspan></text>
+  <text x="329.5" y="103.6" class="solid-1-bravais-2d-tred solid-1-bravais-2d-halo" style="font-size:14px" text-anchor="start"><tspan style="font-weight:700">a₂</tspan></text>
+  <text x="360.0" y="241.0" class="solid-1-bravais-2d-tink" style="font-size:13px" text-anchor="middle">직각, 길이 다름</text>
+  <rect x="484.0" y="4.0" width="232.0" height="247.0" rx="6" class="solid-1-bravais-2d-fpanel" style="stroke:var(--fig-line);stroke-width:1"/>
+  <text x="600.0" y="26.0" class="solid-1-bravais-2d-tink solid-1-bravais-2d-b" style="font-size:14px" text-anchor="middle">③ 중심 직사각</text>
+  <line x1="561.5" y1="227.0" x2="561.5" y2="42.0" class="solid-1-bravais-2d-sblue" style="stroke-width:0.9;stroke-dasharray:4 3;opacity:0.8"/>
+  <line x1="580.7" y1="227.0" x2="580.7" y2="42.0" class="solid-1-bravais-2d-sblue" style="stroke-width:0.9;stroke-dasharray:4 3;opacity:0.8"/>
+  <line x1="600.0" y1="227.0" x2="600.0" y2="42.0" class="solid-1-bravais-2d-sblue" style="stroke-width:0.9;stroke-dasharray:4 3;opacity:0.8"/>
+  <line x1="517.1" y1="163.4" x2="682.9" y2="163.4" class="solid-1-bravais-2d-sblue" style="stroke-width:0.9;stroke-dasharray:4 3;opacity:0.8"/>
+  <line x1="517.1" y1="134.5" x2="682.9" y2="134.5" class="solid-1-bravais-2d-sblue" style="stroke-width:0.9;stroke-dasharray:4 3;opacity:0.8"/>
+  <line x1="517.1" y1="105.6" x2="682.9" y2="105.6" class="solid-1-bravais-2d-sblue" style="stroke-width:0.9;stroke-dasharray:4 3;opacity:0.8"/>
+  <polygon points="561.5,163.4 600.0,163.4 600.0,105.6 561.5,105.6" class="solid-1-bravais-2d-fsamber" style="stroke-width:2.4;stroke-linejoin:round;stroke:var(--fig-ink)"/>
+  <circle cx="522.9" cy="221.2" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="561.5" cy="221.2" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="542.2" cy="192.3" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="522.9" cy="163.4" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="600.0" cy="221.2" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="580.7" cy="192.3" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="561.5" cy="163.4" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="542.2" cy="134.5" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="522.9" cy="105.6" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="638.5" cy="221.2" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="619.3" cy="192.3" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="600.0" cy="163.4" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="580.7" cy="134.5" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="561.5" cy="105.6" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="542.2" cy="76.7" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="522.9" cy="47.8" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="677.1" cy="221.2" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="657.8" cy="192.3" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="638.5" cy="163.4" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="619.3" cy="134.5" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="600.0" cy="105.6" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="580.7" cy="76.7" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="561.5" cy="47.8" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="677.1" cy="163.4" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="657.8" cy="134.5" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="638.5" cy="105.6" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="619.3" cy="76.7" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="600.0" cy="47.8" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="677.1" cy="105.6" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="657.8" cy="76.7" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="638.5" cy="47.8" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="677.1" cy="47.8" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <ellipse cx="580.7" cy="163.4" rx="6" ry="3.4" class="solid-1-bravais-2d-fviolet" style="stroke:none"/>
+  <ellipse cx="561.5" cy="134.5" rx="6" ry="3.4" class="solid-1-bravais-2d-fviolet" style="stroke:none"/>
+  <ellipse cx="571.1" cy="149.0" rx="6" ry="3.4" class="solid-1-bravais-2d-fviolet" style="stroke:none"/>
+  <ellipse cx="600.0" cy="134.5" rx="6" ry="3.4" class="solid-1-bravais-2d-fviolet" style="stroke:none"/>
+  <line x1="561.5" y1="163.4" x2="575.7" y2="142.0" class="solid-1-bravais-2d-sred" style="stroke-width:2.2"/>
+  <polygon points="580.7,134.5 578.8,145.2 571.6,140.4" class="solid-1-bravais-2d-fred"/>
+  <line x1="561.5" y1="163.4" x2="547.2" y2="142.0" class="solid-1-bravais-2d-sred" style="stroke-width:2.2"/>
+  <polygon points="542.2,134.5 551.3,140.4 544.2,145.2" class="solid-1-bravais-2d-fred"/>
+  <text x="586.7" y="136.5" class="solid-1-bravais-2d-tred solid-1-bravais-2d-halo" style="font-size:14px" text-anchor="start"><tspan style="font-weight:700">a₁</tspan></text>
+  <text x="538.2" y="136.5" class="solid-1-bravais-2d-tred solid-1-bravais-2d-halo" style="font-size:14px" text-anchor="end"><tspan style="font-weight:700">a₂</tspan></text>
+  <text x="600.0" y="241.0" class="solid-1-bravais-2d-tink" style="font-size:13px" text-anchor="middle">직사각형의 중심에도 점</text>
+  <rect x="4.0" y="259.0" width="232.0" height="247.0" rx="6" class="solid-1-bravais-2d-fpanel" style="stroke:var(--fig-line);stroke-width:1"/>
+  <text x="120.0" y="281.0" class="solid-1-bravais-2d-tink solid-1-bravais-2d-b" style="font-size:14px" text-anchor="middle">④ 정사각</text>
+  <line x1="76.0" y1="462.1" x2="76.0" y2="316.9" class="solid-1-bravais-2d-sblue" style="stroke-width:0.9;stroke-dasharray:4 3;opacity:0.8"/>
+  <line x1="25.4" y1="411.5" x2="214.6" y2="411.5" class="solid-1-bravais-2d-sblue" style="stroke-width:0.9;stroke-dasharray:4 3;opacity:0.8"/>
+  <line x1="98.0" y1="462.1" x2="98.0" y2="316.9" class="solid-1-bravais-2d-sblue" style="stroke-width:0.9;stroke-dasharray:4 3;opacity:0.8"/>
+  <line x1="25.4" y1="389.5" x2="214.6" y2="389.5" class="solid-1-bravais-2d-sblue" style="stroke-width:0.9;stroke-dasharray:4 3;opacity:0.8"/>
+  <line x1="120.0" y1="462.1" x2="120.0" y2="316.9" class="solid-1-bravais-2d-sblue" style="stroke-width:0.9;stroke-dasharray:4 3;opacity:0.8"/>
+  <line x1="25.4" y1="367.5" x2="214.6" y2="367.5" class="solid-1-bravais-2d-sblue" style="stroke-width:0.9;stroke-dasharray:4 3;opacity:0.8"/>
+  <line x1="25.4" y1="462.1" x2="170.6" y2="316.9" class="solid-1-bravais-2d-sblue" style="stroke-width:0.9;stroke-dasharray:4 3;opacity:0.8"/>
+  <line x1="25.4" y1="316.9" x2="170.6" y2="462.1" class="solid-1-bravais-2d-sblue" style="stroke-width:0.9;stroke-dasharray:4 3;opacity:0.8"/>
+  <polygon points="76.0,411.5 120.0,411.5 120.0,367.5 76.0,367.5" class="solid-1-bravais-2d-fsamber" style="stroke-width:2.4;stroke-linejoin:round;stroke:var(--fig-ink)"/>
+  <circle cx="32.0" cy="455.5" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="32.0" cy="411.5" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="32.0" cy="367.5" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="32.0" cy="323.5" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="76.0" cy="455.5" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="76.0" cy="411.5" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="76.0" cy="367.5" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="76.0" cy="323.5" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="120.0" cy="455.5" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="120.0" cy="411.5" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="120.0" cy="367.5" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="120.0" cy="323.5" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="164.0" cy="455.5" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="164.0" cy="411.5" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="164.0" cy="367.5" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="164.0" cy="323.5" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="208.0" cy="455.5" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="208.0" cy="411.5" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="208.0" cy="367.5" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="208.0" cy="323.5" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <polygon points="102.6,384.9 93.4,384.9 93.4,394.1 102.6,394.1" class="solid-1-bravais-2d-fviolet"/>
+  <polygon points="124.6,362.9 115.4,362.9 115.4,372.1 124.6,372.1" class="solid-1-bravais-2d-fviolet"/>
+  <ellipse cx="98.0" cy="411.5" rx="6" ry="3.4" class="solid-1-bravais-2d-fviolet" style="stroke:none"/>
+  <ellipse cx="76.0" cy="389.5" rx="6" ry="3.4" class="solid-1-bravais-2d-fviolet" style="stroke:none"/>
+  <line x1="76.0" y1="411.5" x2="111.0" y2="411.5" class="solid-1-bravais-2d-sred" style="stroke-width:2.2"/>
+  <polygon points="120.0,411.5 110.0,415.8 110.0,407.2" class="solid-1-bravais-2d-fred"/>
+  <line x1="76.0" y1="411.5" x2="76.0" y2="376.5" class="solid-1-bravais-2d-sred" style="stroke-width:2.2"/>
+  <polygon points="76.0,367.5 80.3,377.5 71.7,377.5" class="solid-1-bravais-2d-fred"/>
+  <text x="114.0" y="428.5" class="solid-1-bravais-2d-tred solid-1-bravais-2d-halo" style="font-size:14px" text-anchor="end"><tspan style="font-weight:700">a₁</tspan></text>
+  <text x="84.0" y="365.5" class="solid-1-bravais-2d-tred solid-1-bravais-2d-halo" style="font-size:14px" text-anchor="start"><tspan style="font-weight:700">a₂</tspan></text>
+  <text x="120.0" y="496.0" class="solid-1-bravais-2d-tink" style="font-size:13px" text-anchor="middle">|<tspan style="font-weight:700">a₁</tspan>| = |<tspan style="font-weight:700">a₂</tspan>|, 90°</text>
+  <rect x="244.0" y="259.0" width="232.0" height="247.0" rx="6" class="solid-1-bravais-2d-fpanel" style="stroke:var(--fig-line);stroke-width:1"/>
+  <text x="360.0" y="281.0" class="solid-1-bravais-2d-tink solid-1-bravais-2d-b" style="font-size:14px" text-anchor="middle">⑤ 육각</text>
+  <line x1="296.2" y1="408.6" x2="423.8" y2="408.6" class="solid-1-bravais-2d-sblue" style="stroke-width:0.9;stroke-dasharray:4 3;opacity:0.8"/>
+  <line x1="334.2" y1="453.3" x2="391.9" y2="353.3" class="solid-1-bravais-2d-sblue" style="stroke-width:0.9;stroke-dasharray:4 3;opacity:0.8"/>
+  <line x1="385.8" y1="453.3" x2="328.1" y2="353.3" class="solid-1-bravais-2d-sblue" style="stroke-width:0.9;stroke-dasharray:4 3;opacity:0.8"/>
+  <line x1="304.7" y1="440.5" x2="415.3" y2="376.7" class="solid-1-bravais-2d-sblue" style="stroke-width:0.9;stroke-dasharray:4 3;opacity:0.8"/>
+  <line x1="360.0" y1="453.3" x2="360.0" y2="344.8" class="solid-1-bravais-2d-sblue" style="stroke-width:0.9;stroke-dasharray:4 3;opacity:0.8"/>
+  <line x1="415.3" y1="440.5" x2="304.7" y2="376.7" class="solid-1-bravais-2d-sblue" style="stroke-width:0.9;stroke-dasharray:4 3;opacity:0.8"/>
+  <polygon points="316.0,408.6 360.0,408.6 338.0,370.4 294.0,370.4" class="solid-1-bravais-2d-fsamber" style="stroke-width:2.4;stroke-linejoin:round;stroke:var(--fig-ink)"/>
+  <circle cx="272.0" cy="446.7" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="316.0" cy="446.7" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="294.0" cy="408.6" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="272.0" cy="370.4" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="360.0" cy="446.7" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="338.0" cy="408.6" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="316.0" cy="370.4" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="294.0" cy="332.3" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="404.0" cy="446.7" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="382.0" cy="408.6" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="360.0" cy="370.4" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="338.0" cy="332.3" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="448.0" cy="446.7" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="426.0" cy="408.6" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="404.0" cy="370.4" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="382.0" cy="332.3" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="448.0" cy="370.4" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="426.0" cy="332.3" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <polygon points="366.5,408.6 363.2,402.9 356.8,402.9 353.5,408.6 356.8,414.2 363.2,414.2" class="solid-1-bravais-2d-fviolet"/>
+  <polygon points="382.0,389.9 376.8,398.9 387.2,398.9" class="solid-1-bravais-2d-fviolet"/>
+  <ellipse cx="382.0" cy="408.6" rx="6" ry="3.4" class="solid-1-bravais-2d-fviolet" style="stroke:none"/>
+  <line x1="316.0" y1="408.6" x2="351.0" y2="408.6" class="solid-1-bravais-2d-sred" style="stroke-width:2.2"/>
+  <polygon points="360.0,408.6 350.0,412.9 350.0,404.3" class="solid-1-bravais-2d-fred"/>
+  <line x1="316.0" y1="408.6" x2="298.5" y2="378.2" class="solid-1-bravais-2d-sred" style="stroke-width:2.2"/>
+  <polygon points="294.0,370.4 302.7,377.0 295.3,381.3" class="solid-1-bravais-2d-fred"/>
+  <text x="354.0" y="425.6" class="solid-1-bravais-2d-tred solid-1-bravais-2d-halo" style="font-size:14px" text-anchor="end"><tspan style="font-weight:700">a₁</tspan></text>
+  <text x="286.0" y="368.4" class="solid-1-bravais-2d-tred solid-1-bravais-2d-halo" style="font-size:14px" text-anchor="end"><tspan style="font-weight:700">a₂</tspan></text>
+  <text x="360.0" y="496.0" class="solid-1-bravais-2d-tink" style="font-size:13px" text-anchor="middle">|<tspan style="font-weight:700">a₁</tspan>| = |<tspan style="font-weight:700">a₂</tspan>|, 120°</text>
+  <text x="360.0" y="540.0" class="solid-1-bravais-2d-tink" style="font-size:13px" text-anchor="middle">보라 기호: 타원 2회 · 삼각형 3회 · 정사각형 4회 · 육각형 6회 회전축      파란 점선: 거울선</text>
+  <rect x="484.0" y="259.0" width="232.0" height="247.0" rx="6" class="solid-1-bravais-2d-fpanel" style="stroke:var(--fig-line);stroke-width:1"/>
+  <text x="600.0" y="281.0" class="solid-1-bravais-2d-tink solid-1-bravais-2d-b" style="font-size:14px" text-anchor="middle">⑥ ‘중심 정사각’은 없다</text>
+  <polygon points="571.0,465.0 629.0,465.0 629.0,407.0 571.0,407.0" class="solid-1-bravais-2d-fsamber" style="stroke-width:2.2;stroke-linejoin:round;stroke:var(--fig-ink)"/>
+  <polygon points="600.0,436.0 629.0,407.0 600.0,378.0 571.0,407.0" class="solid-1-bravais-2d-fsred" style="stroke-width:2.4;stroke-linejoin:round;stroke:var(--fig-red)"/>
+  <circle cx="513.0" cy="465.0" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="571.0" cy="465.0" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="542.0" cy="436.0" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="513.0" cy="407.0" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="629.0" cy="465.0" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="600.0" cy="436.0" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="571.0" cy="407.0" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="542.0" cy="378.0" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="513.0" cy="349.0" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="687.0" cy="465.0" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="658.0" cy="436.0" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="629.0" cy="407.0" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="600.0" cy="378.0" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="571.0" cy="349.0" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="542.0" cy="320.0" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="687.0" cy="407.0" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="658.0" cy="378.0" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="629.0" cy="349.0" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="600.0" cy="320.0" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="687.0" cy="349.0" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <circle cx="658.0" cy="320.0" r="3.6" class="solid-1-bravais-2d-fink" style="stroke:none"/>
+  <text x="600.0" y="483.0" class="solid-1-bravais-2d-tink" style="font-size:13px" text-anchor="middle">굵은 검정: 중심 있는 정사각형</text>
+  <text x="600.0" y="501.0" class="solid-1-bravais-2d-tred" style="font-size:13px" text-anchor="middle">빨강: 45° 돌린 한 변 1/√2 정사각형</text>
+</svg>

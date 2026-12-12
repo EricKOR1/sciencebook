@@ -2,7 +2,7 @@
    그 포락선 1 ± |γ(τ)| 과 스펙트럼 S 를 나란히 보며 비너–킨친 정리(스펙트럼 ↔ γ(τ))와 결맞음 길이를 확인한다 */
 Sims.register('mj-michelson-coherence', {
   title: '마이컬슨 간섭계와 시간 결맞음 — 스펙트럼과 가시도 곡선',
-  caption: '광원을 고르고 거울을 움직여(또는 "거울 훑기") 경로차 Δ 에 따른 검출 세기를 기록해 보자. 점선 포락선 1 ± |γ(τ)| (τ = Δ/c)는 오른쪽 스펙트럼 S 의 푸리에 변환의 크기이다(비너–킨친 정리). ' +
+  caption: '광원을 고르고 거울을 움직여(또는 "거울 훑기") 경로차 Δ 에 따른 검출 세기를 기록해 보자. 점선 포락선 1 ± |γ(τ)| (τ = Δ/c)는 스펙트럼 S 의 푸리에 변환의 크기이다(비너–킨친 정리). ' +
     '띠를 넓히면 포락선이 좁아지고, 나트륨 두 선은 가시도가 주기적으로 줄었다 살아나는 맥놀이를 만든다(세기가 다르면 0 까지 내려가지 않는다). ' +
     '두 팔의 세기가 같고 분산·흡수가 없으며, 가우스·로런츠 띠는 진동수에 대해 그 모양이라고 가정했다. 백색광은 400~700 nm 에서 진동수에 대해 고른 스펙트럼으로 두었다. 전체 범위에서는 무늬가 화면 화소보다 촘촘해 띠(최댓값~최솟값)로 그려진다.',
   init: function (api) {
@@ -100,7 +100,7 @@ Sims.register('mj-michelson-coherence', {
       if (narrow) {
         A1 = { x: 8, y: 8, w: w - 16, h: h * 0.27 };
         A2 = { x: 44, y: h * 0.27 + 30, w: w - 56, h: h * 0.2 };
-        A3 = { x: 44, y: h * 0.57 + 20, w: w - 56, h: h * 0.35 };
+        A3 = { x: 44, y: h * 0.57 + 20, w: w - 56, h: h * 0.35 - 10 };   // 아래 축 이름이 잘리지 않게
       } else {
         A1 = { x: 8, y: 8, w: w * 0.5 - 16, h: h * 0.42 };
         A2 = { x: w * 0.5 + 40, y: 22, w: w * 0.5 - 52, h: h * 0.42 - 50 };
@@ -197,8 +197,10 @@ Sims.register('mj-michelson-coherence', {
       ctx.textAlign = 'center';
       for (var t = Math.ceil(x0 / stp) * stp; t <= x1 + 1e-12; t += stp) {
         ctx.strokeStyle = T.figLine; ctx.setLineDash([2, 4]); ctx.beginPath(); ctx.moveTo(X(t), A.y); ctx.lineTo(X(t), A.y + A.h); ctx.stroke(); ctx.setLineDash([]);
-        ctx.fillText((t * 1e6).toFixed(0).replace('-', '−'), X(t), A.y + A.h + 14);
+        ctx.textAlign = X(t) > A.x + A.w - 14 ? 'right' : 'center';
+        ctx.fillText((t * 1e6).toFixed(0).replace('-', '−'), X(t) + (ctx.textAlign === 'right' ? 4 : 0), A.y + A.h + 14);
       }
+      ctx.textAlign = 'center';
       ctx.fillText('경로차 Δ (μm)', A.x + A.w / 2, A.y + A.h + 28);
       // 기록된 세기
       ctx.strokeStyle = T.figBlue; ctx.fillStyle = T.figBlue;

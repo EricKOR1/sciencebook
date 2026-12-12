@@ -110,11 +110,13 @@ Sims.register('mj-achromat-explorer', {
       var slope = 0.6 * H2 / boxW;   // 상자 안 광선 기울기(그림용)
       ctx.save(); ctx.beginPath(); ctx.rect(boxX, y0, boxW, H2); ctx.clip();
       ctx.strokeStyle = T.figMuted; ctx.setLineDash([6, 4]); ctx.beginPath(); ctx.moveTo(boxX, axY); ctx.lineTo(boxX + boxW, axY); ctx.stroke(); ctx.setLineDash([]);
-      [['F', T.figBlue], ['e', T.figGreen], ['C', T.figRed]].forEach(function (a) {
+      // C 는 굵게 먼저, F 는 점선으로 맨 위에: 색지움 상태에서 두 선이 겹쳐도 둘 다 보인다
+      [['C', T.figRed, 4, [], 6], ['e', T.figGreen, 1.8, [], 4], ['F', T.figBlue, 1.8, [6, 4], 3.2]].forEach(function (a) {
         var xz = Xb(zs[a[0]]);
-        ctx.strokeStyle = a[1]; ctx.lineWidth = 1.8;
+        ctx.strokeStyle = a[1]; ctx.lineWidth = a[2]; ctx.setLineDash(a[3]);
         [1, -1].forEach(function (s) { ctx.beginPath(); ctx.moveTo(boxX, axY - s * (xz - boxX) * slope); ctx.lineTo(boxX + boxW, axY + s * (boxX + boxW - xz) * slope); ctx.stroke(); });
-        ctx.fillStyle = a[1]; ctx.beginPath(); ctx.arc(xz, axY, 4, 0, 7); ctx.fill();
+        ctx.setLineDash([]);
+        ctx.fillStyle = a[1]; ctx.beginPath(); ctx.arc(xz, axY, a[4], 0, 7); ctx.fill();
       });
       ctx.restore();
       // 상자 눈금
@@ -123,7 +125,7 @@ Sims.register('mj-achromat-explorer', {
       for (var z = Math.ceil(L0 / tk) * tk; z <= L1; z += tk) { var xx = Xb(z); ctx.beginPath(); ctx.moveTo(xx, y0 + H2); ctx.lineTo(xx, y0 + H2 + 4); ctx.stroke(); ctx.fillText(tick(z, tk), xx, y0 + H2 + 16); }
       ctx.textAlign = 'right'; ctx.fillText('렌즈에서 거리 (mm)', boxX + boxW, y0 + H2 + 28);
       ctx.textAlign = 'right'; ctx.font = '12px ' + T.fontBody;
-      [['F', T.figBlue, '파랑 F 486 nm'], ['e', T.figGreen, '초록 e 546 nm'], ['C', T.figRed, '빨강 C 656 nm']].forEach(function (a, k) { ctx.fillStyle = a[1]; ctx.fillText(a[2], boxX - 8, y0 + 14 + 15 * k); });
+      [['F', T.figBlue, '파랑 F 486 nm (점선)', 'F 점선'], ['e', T.figGreen, '초록 e 546 nm', 'e'], ['C', T.figRed, '빨강 C 656 nm (굵은 선)', 'C 굵게']].forEach(function (a, k) { ctx.fillStyle = a[1]; ctx.fillText(narrow ? a[3] : a[2], boxX - 8, y0 + 14 + 15 * k); });
       // 읽은 값
       rG.set(st.cr + ' (' + n(st.cr, LD).toFixed(4) + ', ' + d.V1.toFixed(2) + ') · ' + st.fl + ' (' + n(st.fl, LD).toFixed(4) + ', ' + d.V2.toFixed(2) + ')');
       rP.set(fmt(d.P1, 2) + ' · ' + fmt(d.P2, 2) + ' D / ' + fmt(1000 / d.P1, 1) + ' · ' + (Math.abs(d.P2) < 1e-9 ? '∞' : fmt(1000 / d.P2, 1)) + ' mm');

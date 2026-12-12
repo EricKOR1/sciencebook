@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" role="img" aria-labelledby="t-optics-6-level-schemes d-optics-6-level-schemes">
+  <title id="t-optics-6-level-schemes">그림 광학 6-3 3준위(루비)와 4준위(Nd:YAG) 레이저의 준위</title>
+  <desc id="d-optics-6-level-schemes">(가) 루비: 바닥 준위 1, 준안정한 위 레이저 준위 2(τ₂ ≈ 3 ms, 1.79 eV), 넓은 펌프 띠 3(약 550 nm·400 nm 흡수). 펌프 1→3, 빠른 비복사 붕괴 3→2, 레이저 2→1(694.3 nm). (나) Nd:YAG: 바닥 0, 아래 레이저 준위 1(약 0.26 eV), 위 레이저 준위 2(τ₂ ≈ 230 μs), 펌프 띠 3. 펌프 0→3(808 nm), 빠른 붕괴 3→2, 레이저 2→1(1064 nm), 빠른 붕괴 1→0. 점의 수는 문턱 근처에서의 밀도를 모식적으로 나타낸다. 두 도식의 에너지 눈금은 같다.</desc>
+  <style>
+    .o6lv-sink{fill:none;stroke:var(--fig-ink)}
+    .o6lv-fink{fill:var(--fig-ink);stroke:none}
+    .o6lv-tink{fill:var(--fig-ink)}
+    .o6lv-smuted{fill:none;stroke:var(--fig-muted)}
+    .o6lv-fmuted{fill:var(--fig-muted);stroke:none}
+    .o6lv-tmuted{fill:var(--fig-muted)}
+    .o6lv-sline{fill:none;stroke:var(--fig-line)}
+    .o6lv-fline{fill:var(--fig-line);stroke:none}
+    .o6lv-tline{fill:var(--fig-line)}
+    .o6lv-sblue{fill:none;stroke:var(--fig-blue)}
+    .o6lv-fblue{fill:var(--fig-blue);stroke:none}
+    .o6lv-tblue{fill:var(--fig-blue)}
+    .o6lv-sred{fill:none;stroke:var(--fig-red)}
+    .o6lv-fred{fill:var(--fig-red);stroke:none}
+    .o6lv-tred{fill:var(--fig-red)}
+    .o6lv-sgreen{fill:none;stroke:var(--fig-green)}
+    .o6lv-fgreen{fill:var(--fig-green);stroke:none}
+    .o6lv-tgreen{fill:var(--fig-green)}
+    .o6lv-samber{fill:none;stroke:var(--fig-amber)}
+    .o6lv-famber{fill:var(--fig-amber);stroke:none}
+    .o6lv-tamber{fill:var(--fig-amber)}
+    .o6lv-sviolet{fill:none;stroke:var(--fig-violet)}
+    .o6lv-fviolet{fill:var(--fig-violet);stroke:none}
+    .o6lv-tviolet{fill:var(--fig-violet)}
+    .o6lv-steal{fill:none;stroke:var(--fig-teal)}
+    .o6lv-fteal{fill:var(--fig-teal);stroke:none}
+    .o6lv-tteal{fill:var(--fig-teal)}
+    .o6lv-saccent{fill:none;stroke:var(--fig-accent)}
+    .o6lv-faccent{fill:var(--fig-accent);stroke:none}
+    .o6lv-taccent{fill:var(--fig-accent)}
+    .o6lv-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .o6lv-fsred{fill:var(--fig-soft-red);stroke:none}
+    .o6lv-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .o6lv-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .o6lv-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .o6lv-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .o6lv-fpaper{fill:var(--fig-paper)}
+    .o6lv-fpanel{fill:var(--fig-panel)}
+    .o6lv-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .o6lv-it{font-style:italic}
+    .o6lv-b{font-weight:600}
+  </style>
+  <line x1="58.0" y1="400.0" x2="58.0" y2="32.8" class="o6lv-sink" style="stroke-width:1.3"/>
+  <line x1="58.0" y1="54.4" x2="58.0" y2="34.4" class="o6lv-sink" style="stroke-width:1.3"/>
+  <polygon points="58.0,27.4 62.0,35.4 54.0,35.4" class="o6lv-fink"/>
+  <line x1="52.0" y1="400.0" x2="58.0" y2="400.0" class="o6lv-sink" style="stroke-width:1"/>
+  <text x="48.0" y="405.0" class="o6lv-tink" style="font-size:14px" text-anchor="end">0</text>
+  <line x1="52.0" y1="292.0" x2="58.0" y2="292.0" class="o6lv-sink" style="stroke-width:1"/>
+  <text x="48.0" y="297.0" class="o6lv-tink" style="font-size:14px" text-anchor="end">1</text>
+  <line x1="52.0" y1="184.0" x2="58.0" y2="184.0" class="o6lv-sink" style="stroke-width:1"/>
+  <text x="48.0" y="189.0" class="o6lv-tink" style="font-size:14px" text-anchor="end">2</text>
+  <line x1="52.0" y1="76.0" x2="58.0" y2="76.0" class="o6lv-sink" style="stroke-width:1"/>
+  <text x="48.0" y="81.0" class="o6lv-tink" style="font-size:14px" text-anchor="end">3</text>
+  <text x="30.0" y="21.4" class="o6lv-tink" style="font-size:14px" text-anchor="start">에너지 (eV)</text>
+  <rect x="120.0" y="140.8" width="210.0" height="32.4" rx="0" class="o6lv-fsgreen" style="stroke:var(--fig-green);stroke-width:1"/>
+  <rect x="120.0" y="49.0" width="210.0" height="32.4" rx="0" class="o6lv-fsviolet" style="stroke:var(--fig-violet);stroke-width:1"/>
+  <text x="114.0" y="113.4" class="o6lv-tink" style="font-size:15px" text-anchor="end">3</text>
+  <text x="326.0" y="41.0" class="o6lv-tmuted" style="font-size:14px" text-anchor="end">펌프 띠 3</text>
+  <line x1="120.0" y1="207.1" x2="330.0" y2="207.1" class="o6lv-sink" style="stroke-width:2.4"/>
+  <text x="114.0" y="212.1" class="o6lv-tink" style="font-size:15px" text-anchor="end">2</text>
+  <line x1="120.0" y1="400.0" x2="330.0" y2="400.0" class="o6lv-sink" style="stroke-width:2.4"/>
+  <text x="114.0" y="405.0" class="o6lv-tink" style="font-size:15px" text-anchor="end">1</text>
+  <line x1="140.0" y1="400.0" x2="140.0" y2="168.0" class="o6lv-sgreen" style="stroke-width:4"/>
+  <polygon points="140.0,157.0 146.0,169.0 134.0,169.0" class="o6lv-fgreen"/>
+  <line x1="164.0" y1="400.0" x2="164.0" y2="76.2" class="o6lv-sviolet" style="stroke-width:4"/>
+  <polygon points="164.0,65.2 170.0,77.2 158.0,77.2" class="o6lv-fviolet"/>
+  <text x="130.0" y="297.4" class="o6lv-tink" style="font-size:14px" text-anchor="end">펌프</text>
+  <text x="130.0" y="315.4" class="o6lv-tink" style="font-size:14px" text-anchor="end">W<tspan dy="4" style="font-size:10px">p</tspan><tspan dy="-4">​</tspan></text>
+  <text x="146.0" y="179.0" class="o6lv-tgreen o6lv-halo" style="font-size:14px" text-anchor="start">550 nm</text>
+  <text x="170.0" y="91.2" class="o6lv-tviolet o6lv-halo" style="font-size:14px" text-anchor="start">400 nm</text>
+  <polyline points="250.0,173.2 253.5,174.7 253.4,176.2 249.8,177.8 246.4,179.3 246.7,180.8 250.3,182.3 253.6,183.8 253.2,185.4 249.5,186.9 246.3,188.4 246.9,189.9 250.7,191.4 253.8,193.0 253.0,194.5 249.2,196.0 246.2,197.5 247.1,199.0 251.0,200.6 253.9,202.1" class="o6lv-smuted" style="stroke-width:1.6;stroke-linejoin:round"/>
+  <line x1="253.9" y1="202.1" x2="255.5" y2="200.8" class="o6lv-smuted" style="stroke-width:1.6"/>
+  <polygon points="250.0,205.1 253.8,197.0 258.8,203.3" class="o6lv-fmuted"/>
+  <text x="338.0" y="187.4" class="o6lv-tmuted" style="font-size:14px" text-anchor="start">빠른 비복사</text>
+  <text x="338.0" y="205.4" class="o6lv-tmuted" style="font-size:14px" text-anchor="start">붕괴(ps~ns)</text>
+  <line x1="336.0" y1="191.4" x2="258.0" y2="189.4" class="o6lv-smuted" style="stroke-width:0.8"/>
+  <line x1="210.0" y1="207.1" x2="210.0" y2="389.0" class="o6lv-sred" style="stroke-width:3.2"/>
+  <polygon points="210.0,400.0 204.0,388.0 216.0,388.0" class="o6lv-fred"/>
+  <text x="218.0" y="297.4" class="o6lv-tred" style="font-size:14px" text-anchor="start">레이저</text>
+  <text x="218.0" y="315.4" class="o6lv-tred" style="font-size:14px" text-anchor="start">694.3 nm</text>
+  <text x="334.0" y="227.1" class="o6lv-tink" style="font-size:14px" text-anchor="end">준안정</text>
+  <text x="334.0" y="245.1" class="o6lv-tink" style="font-size:14px" text-anchor="end">τ<tspan dy="4" style="font-size:10px">2</tspan><tspan dy="-4">​</tspan> ≈ 3 ms</text>
+  <circle cx="254.0" cy="201.1" r="3.2" class="o6lv-fblue" style="stroke:none"/>
+  <circle cx="263.0" cy="201.1" r="3.2" class="o6lv-fblue" style="stroke:none"/>
+  <circle cx="272.0" cy="201.1" r="3.2" class="o6lv-fblue" style="stroke:none"/>
+  <circle cx="281.0" cy="201.1" r="3.2" class="o6lv-fblue" style="stroke:none"/>
+  <circle cx="290.0" cy="201.1" r="3.2" class="o6lv-fblue" style="stroke:none"/>
+  <circle cx="299.0" cy="201.1" r="3.2" class="o6lv-fblue" style="stroke:none"/>
+  <circle cx="308.0" cy="201.1" r="3.2" class="o6lv-fblue" style="stroke:none"/>
+  <circle cx="317.0" cy="201.1" r="3.2" class="o6lv-fblue" style="stroke:none"/>
+  <circle cx="254.0" cy="394.0" r="3.2" class="o6lv-fblue" style="stroke:none"/>
+  <circle cx="263.0" cy="394.0" r="3.2" class="o6lv-fblue" style="stroke:none"/>
+  <circle cx="272.0" cy="394.0" r="3.2" class="o6lv-fblue" style="stroke:none"/>
+  <circle cx="281.0" cy="394.0" r="3.2" class="o6lv-fblue" style="stroke:none"/>
+  <circle cx="290.0" cy="394.0" r="3.2" class="o6lv-fblue" style="stroke:none"/>
+  <circle cx="299.0" cy="394.0" r="3.2" class="o6lv-fblue" style="stroke:none"/>
+  <circle cx="308.0" cy="394.0" r="3.2" class="o6lv-fblue" style="stroke:none"/>
+  <text x="225.0" y="455.0" class="o6lv-tink o6lv-b" style="font-size:15px" text-anchor="middle">(가) 3준위 — 루비</text>
+  <rect x="450.0" y="230.0" width="240.0" height="6.5" rx="0" class="o6lv-fsamber" style="stroke:var(--fig-amber);stroke-width:1"/>
+  <text x="444.0" y="232.3" class="o6lv-tink" style="font-size:15px" text-anchor="end">3</text>
+  <line x1="450.0" y1="246.1" x2="690.0" y2="246.1" class="o6lv-sink" style="stroke-width:2.4"/>
+  <text x="444.0" y="251.1" class="o6lv-tink" style="font-size:15px" text-anchor="end">2</text>
+  <line x1="450.0" y1="371.9" x2="690.0" y2="371.9" class="o6lv-sink" style="stroke-width:2.4"/>
+  <text x="444.0" y="376.9" class="o6lv-tink" style="font-size:15px" text-anchor="end">1</text>
+  <line x1="450.0" y1="400.0" x2="690.0" y2="400.0" class="o6lv-sink" style="stroke-width:2.4"/>
+  <text x="444.0" y="405.0" class="o6lv-tink" style="font-size:15px" text-anchor="end">0</text>
+  <line x1="472.0" y1="400.0" x2="472.0" y2="245.3" class="o6lv-samber" style="stroke-width:4"/>
+  <polygon points="472.0,234.3 478.0,246.3 466.0,246.3" class="o6lv-famber"/>
+  <text x="476.0" y="204.3" class="o6lv-tamber o6lv-halo" style="font-size:14px" text-anchor="start">펌프 808 nm</text>
+  <line x1="478.0" y1="210.3" x2="474.0" y2="228.3" class="o6lv-samber" style="stroke-width:1"/>
+  <polyline points="640.0,236.4 642.7,237.5 642.3,238.6 639.2,239.7 637.0,240.8 638.4,241.9" class="o6lv-smuted" style="stroke-width:1.6;stroke-linejoin:round"/>
+  <line x1="638.4" y1="241.9" x2="635.8" y2="238.4" class="o6lv-smuted" style="stroke-width:1.6"/>
+  <polygon points="640.0,244.1 632.0,240.0 638.5,235.3" class="o6lv-fmuted"/>
+  <text x="690.0" y="204.3" class="o6lv-tmuted" style="font-size:14px" text-anchor="end">빠른 붕괴</text>
+  <line x1="540.0" y1="246.1" x2="540.0" y2="360.9" class="o6lv-sred" style="stroke-width:3.2"/>
+  <polygon points="540.0,371.9 534.0,359.9 546.0,359.9" class="o6lv-fred"/>
+  <text x="548.0" y="308.2" class="o6lv-tred" style="font-size:14px" text-anchor="start">레이저</text>
+  <text x="548.0" y="326.2" class="o6lv-tred" style="font-size:14px" text-anchor="start">1064 nm</text>
+  <polyline points="650.0,371.9 652.6,372.9 652.6,373.9 650.0,374.9 647.4,375.9 647.4,376.9 650.1,377.9 652.6,378.9 652.6,379.9 649.9,380.9 647.4,382.0 647.5,383.0 650.1,384.0 652.7,385.0 652.5,386.0 649.9,387.0 647.3,388.0 647.5,389.0 650.2,390.0 652.7,391.0 652.5,392.0 649.8,393.0 647.3,394.0 647.5,395.0 650.2,396.0" class="o6lv-smuted" style="stroke-width:1.6;stroke-linejoin:round"/>
+  <line x1="650.2" y1="396.0" x2="650.8" y2="391.0" class="o6lv-smuted" style="stroke-width:1.6"/>
+  <polygon points="650.0,398.0 646.9,389.6 654.9,390.5" class="o6lv-fmuted"/>
+  <text x="640.0" y="391.0" class="o6lv-tmuted" style="font-size:14px" text-anchor="end">빠른 붕괴</text>
+  <text x="690.0" y="266.1" class="o6lv-tink" style="font-size:14px" text-anchor="end">τ<tspan dy="4" style="font-size:10px">2</tspan><tspan dy="-4">​</tspan> ≈ 230 μs</text>
+  <text x="690.0" y="363.9" class="o6lv-tink" style="font-size:14px" text-anchor="end">약 0.26 eV</text>
+  <circle cx="600.0" cy="240.1" r="3.2" class="o6lv-fblue" style="stroke:none"/>
+  <circle cx="609.0" cy="240.1" r="3.2" class="o6lv-fblue" style="stroke:none"/>
+  <circle cx="618.0" cy="240.1" r="3.2" class="o6lv-fblue" style="stroke:none"/>
+  <circle cx="492.0" cy="394.0" r="3.2" class="o6lv-fblue" style="stroke:none"/>
+  <circle cx="501.0" cy="394.0" r="3.2" class="o6lv-fblue" style="stroke:none"/>
+  <circle cx="510.0" cy="394.0" r="3.2" class="o6lv-fblue" style="stroke:none"/>
+  <circle cx="519.0" cy="394.0" r="3.2" class="o6lv-fblue" style="stroke:none"/>
+  <circle cx="528.0" cy="394.0" r="3.2" class="o6lv-fblue" style="stroke:none"/>
+  <circle cx="537.0" cy="394.0" r="3.2" class="o6lv-fblue" style="stroke:none"/>
+  <circle cx="546.0" cy="394.0" r="3.2" class="o6lv-fblue" style="stroke:none"/>
+  <circle cx="555.0" cy="394.0" r="3.2" class="o6lv-fblue" style="stroke:none"/>
+  <circle cx="564.0" cy="394.0" r="3.2" class="o6lv-fblue" style="stroke:none"/>
+  <text x="570.0" y="455.0" class="o6lv-tink o6lv-b" style="font-size:15px" text-anchor="middle">(나) 4준위 — Nd:YAG</text>
+  <text x="690.0" y="30.0" class="o6lv-tblue" style="font-size:14px" text-anchor="end">점: 준위의 밀도(모식)</text>
+</svg>

@@ -59,8 +59,8 @@
   }
   // 원형 구멍(반지름 1 로 규격화, 프레넬 수 N) 뒤 반지름 r(ρ0 단위)의 복소 진폭 U/U0 (e^{ikz} 와 e^{ikr²/2z} 생략)
   //   U = −2πiN ∫0^1 exp(iπN s²) J0(2πN r s) s ds   (심프슨)
-  function holeU(r, N) {
-    var n = Math.min(40000, Math.max(400, Math.ceil(N * 40 + r * N * 20))); if (n % 2) n++;
+  function holeU(r, N, fast) {
+    var n = Math.min(40000, Math.max(400, Math.ceil((N * 40 + r * N * 20) / (fast ? 3 : 1)))); if (n % 2) n++;
     var h = 1 / n, re = 0, im = 0;
     for (var i = 0; i <= n; i++) {
       var s = i * h, wt = (i === 0 || i === n) ? 1 : (i % 2 ? 4 : 2), p = Math.PI * N * s * s, j = J0(2 * Math.PI * N * r * s) * s * wt;
@@ -97,10 +97,17 @@
       var sZ = api.slider({ id: 'mj-fresnel-to-fraunhofer-z', label: '관측 거리 z (로그 눈금)', min: -2, max: Math.log10(50), value: Math.log10(st.z), format: function (v) { var z = Math.pow(10, v); return z < 1 ? (z * 100).toFixed(z < 0.1 ? 1 : 0) + ' cm' : z.toFixed(z < 10 ? 2 : 1) + ' m'; }, onInput: function (v) { st.z = Math.pow(10, v); schedule(); } });
       api.slider({ id: 'mj-fresnel-to-fraunhofer-x', label: '관측점 x (슬릿)', min: -1, max: 1, step: 0.005, value: 0, format: function (v) { return v === 0 ? '중심' : (v * 100).toFixed(0) + ' %'; }, onInput: function (v) { st.xo = v; schedule(); } });
 
-      var pend = false, cache = null;
-      function schedule() { if (pend) return; pend = true; requestAnimationFrame(function () { pend = false; compute(); draw(); }); }
+      var pend = false, cache = null, tmr = null;
+      // 원형은 N_F 가 크면 한 번 계산에 0.1~0.2 초 — 끄는 동안은 거친 계산, 멈추면 다시 고운 계산
+      function schedule() {
+        if (pend) return; pend = true;
+        requestAnimationFrame(function () {
+          pend = false; compute(true); draw();
+          clearTimeout(tmr); if (cache.coarse) tmr = setTimeout(function () { compute(false); draw(); }, 200);
+        });
+      }
 
-      function compute() {
+      function compute(fast) {
         var lam = st.lam * 1e-6, z = st.z * 1e3, a = st.a, lz = lam * z;   // mm 단위
         var c = { kind: st.kind, a: a, lz: lz };
         if (st.kind === 'slit') {
@@ -115,10 +122,14 @@
         } else {
           var N = a * a / lz; c.NF = N;
           c.X = Math.max(1.6 * a, 3.5 * 0.61 * lz / a);
-          var nr = N > 100 ? 110 : 170; c.xs = []; c.I = []; c.IF = [];
+          c.coarse = !!fast && N > 30;
+          var nr = c.coarse ? 60 : N > 100 ? 110 : 170; c.xs = []; c.I = []; c.IF = [];
           for (var j = 0; j <= nr; j++) {
-            var r = c.X * j / nr, U = holeU(r / a, N), re = U[0], im = U[1];
-            if (st.kind === 'disk') { re = 1 - re; im = -im; }
+            var r = c.X * j / nr, U = holeU(r / a, N, c.coarse), re = U[0], im = U[1];
+            if (st.kind === 'disk') {   // U_원판 = U_없음 − U_구멍. holeU 에서 뺀 위상 e^{iπN(r/ρ0)²} 를 되살려야 한다
+              var ph = Math.PI * N * (r / a) * (r / a), cp = Math.cos(ph), sp = Math.sin(ph), re2 = re * cp - im * sp;
+              im = -(re * sp + im * cp); re = 1 - re2;
+            }
             c.xs.push(r); c.I.push(re * re + im * im);
             var u = 2 * Math.PI * N * r / a, A = u < 1e-9 ? 1 : 2 * J1(u) / u;
             c.IF.push(st.kind === 'hole' ? Math.pow(Math.PI * N, 2) * A * A : NaN);

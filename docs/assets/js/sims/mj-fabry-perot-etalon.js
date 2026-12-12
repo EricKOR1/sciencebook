@@ -4,10 +4,10 @@ Sims.register('mj-fabry-perot-etalon', {
   title: '패브리–페로 에탈론 — 피네스, 자유 스펙트럼 영역, 두 선의 분해',
   caption: '반사율 R 을 키우면 봉우리와 고리가 가늘어지고(피네스 𝓕 = π√R/(1 − R)), 간격 d 를 키우면 자유 스펙트럼 영역 c/2d 가 좁아져 분해능 𝓡 = m𝓕 은 커지지만 두 선의 봉우리가 이웃 차수와 뒤섞인다. ' +
     '위 그래프는 간격을 조금씩 바꾸며 훑을 때 기록되는 투과 신호(두 선 각각: 가는 선, 합: 굵은 선)이고, 가로축은 그 훑기를 진동수로 환산한 것이다. 두 선의 간격(이웃 차수까지 고려한 가장 가까운 거리)이 봉우리 반치 전폭보다 크면 "분해됨"으로 판정한다. ' +
-    '고리 그림은 넓은 광원으로 비춘 공기 에탈론을 초점 거리 f 인 렌즈로 본 것이다(빨강: 파장이 짧은 선 a, 하늘색: 긴 선 b). 거울 반사율·흡수는 두 거울이 같고, 거울 사이는 공기(n = 1)라고 가정했다.',
+    '고리 그림은 넓은 광원으로 비춘 공기 에탈론을 초점 거리 f 인 렌즈로 본 것이다(빨강: 파장이 짧은 선 a, 하늘색: 긴 선 b). 거울 반사율·흡수는 두 거울이 같고, 거울 사이는 공기(n = 1)라고 가정했다. 고리 그림의 각 범위는 d 에 맞춰 저절로 바뀌므로(아래 가장자리 θ 값을 읽는다), "고리 각 범위 고정"을 누른 뒤 d 를 키우면 고리가 촘촘해지는 것을 직접 볼 수 있다.',
   init: function (api) {
     var c = 2.998e8;
-    var st = { R: 0.90, d: 3.0, A: 0, lam: 643.8, dl: 19.4, ratio: 1.0, th: 0.0, zoom: false };
+    var st = { R: 0.90, d: 3.0, A: 0, lam: 643.8, dl: 19.4, ratio: 1.0, th: 0.0, zoom: false, fixTh: 0 };
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.55 : 0.6; }, label: '넓은 광원이 만든 고리 무늬와 에탈론 주사 신호 그래프' });
     var ctx = cv.ctx;
     var rF = api.readout('피네스 계수 F, 피네스 𝓕');
@@ -23,6 +23,7 @@ Sims.register('mj-fabry-perot-etalon', {
     api.button('예제 8 조건', function () { preset(0.95, 5.0, 0.010, 632.8, 0, 1); }, { parent: gp });
     api.button('예제 9 조건(두 성분)', function () { preset(0.90, 3.0, 0, 643.8, 19.4, 1); }, { parent: gp });
     var bZoom = api.button('두 선 근처 확대', function () { st.zoom = !st.zoom; bZoom.setAttribute('aria-pressed', st.zoom ? 'true' : 'false'); draw(); }, { toggle: true, parent: gp });
+    var bFix = api.button('고리 각 범위 고정', function () { st.fixTh = st.fixTh ? 0 : Math.sqrt(2 * 5.5 / params().m); bFix.setAttribute('aria-pressed', st.fixTh ? 'true' : 'false'); draw(); }, { toggle: true, parent: gp });
 
     var sR = api.slider({ id: 'mj-fabry-perot-etalon-r', label: '거울 반사율 R', min: 0.04, max: 0.99, step: 0.01, value: st.R, format: function (v) { return v.toFixed(2); }, onInput: function (v) { st.R = v; draw(); } });
     var sD = api.slider({ id: 'mj-fabry-perot-etalon-d', label: '간격 d', min: -1, max: Math.log10(20), step: 0.001, value: Math.log10(st.d), format: function (v) { var d = Math.pow(10, v); return (d < 1 ? d.toFixed(3) : d.toFixed(2)) + ' mm'; }, onInput: function (v) { st.d = Math.pow(10, v); draw(); } });
@@ -93,7 +94,7 @@ Sims.register('mj-fabry-perot-etalon', {
       var dpr = Math.min(window.devicePixelRatio || 1, 2);
       var N = Math.floor(S * dpr);
       if (!img || imgS !== N) { img = ctx.createImageData(N, N); imgS = N; }
-      var thMax = Math.sqrt(2 * 5.5 / P.m);        // 가장자리까지 고리 약 5~6개
+      var thMax = st.fixTh ? Math.min(st.fixTh, Math.sqrt(2 * 16 / P.m)) : Math.sqrt(2 * 5.5 / P.m);   // 가장자리까지 고리 약 5~6개(고정하면 그 각 범위 유지, 고리 16개 이하 — 더 촘촘하면 화소에 맺히지 않는다)
       var nb = Math.ceil(N * 0.75) * 4, lutA = new Float32Array(nb + 1), lutB = new Float32Array(nb + 1);
       var dd = st.d * 1e-3, rmax = Math.SQRT2 * N / 2;
       for (var i = 0; i <= nb; i++) {
@@ -124,7 +125,7 @@ Sims.register('mj-fabry-perot-etalon', {
       ctx.setLineDash([]);
       ctx.font = '12px ' + T.fontBody; ctx.fillStyle = '#e8eef7'; ctx.textAlign = 'left';
       ctx.fillText('고리 무늬(초점면)', G.x + 6, G.y + 16);
-      ctx.fillText('가장자리 θ = ' + (thMax * 180 / Math.PI).toFixed(2) + '°', G.x + 6, G.y + S - 8);
+      ctx.fillText('가장자리 θ = ' + (thMax * 180 / Math.PI).toFixed(2) + '°' + (st.fixTh ? (thMax < st.fixTh ? ' (너무 촘촘해 범위 줄임)' : ' (고정)') : ''), G.x + 6, G.y + S - 8);
       if (rth >= S * 0.7) { ctx.fillStyle = '#ffd34d'; ctx.fillText('θ 원은 그림 밖', G.x + 6, G.y + 32); }
     }
 

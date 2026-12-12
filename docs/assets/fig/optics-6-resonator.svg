@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-labelledby="t-optics-6-resonator d-optics-6-resonator">
+  <title id="t-optics-6-resonator">그림 광학 6-2 레이저 공진기의 구성과 왕복 배율</title>
+  <desc id="d-optics-6-resonator">두 오목 거울 M₁(R₁ = 99.9 %)과 출력 거울 M₂(R₂ = 99 %) 사이를 이득 계수 γ, 손실 계수 α 인 이득 매질(길이 L)이 채운다. 펌프가 매질에 에너지를 넣는다. 오른쪽으로 가는 빛(위)과 왼쪽으로 가는 빛(아래)은 매질을 지나며 자라고(띠의 굵기, 과장), M₂ 를 지나는 몫 T₂ = 1 − R₂ 가 출력이 된다. 한 번 왕복하면 세기가 R₁R₂e^{2(γ−α)L} 배가 된다. 모식도.</desc>
+  <style>
+    .o6rs-sink{fill:none;stroke:var(--fig-ink)}
+    .o6rs-fink{fill:var(--fig-ink);stroke:none}
+    .o6rs-tink{fill:var(--fig-ink)}
+    .o6rs-smuted{fill:none;stroke:var(--fig-muted)}
+    .o6rs-fmuted{fill:var(--fig-muted);stroke:none}
+    .o6rs-tmuted{fill:var(--fig-muted)}
+    .o6rs-sline{fill:none;stroke:var(--fig-line)}
+    .o6rs-fline{fill:var(--fig-line);stroke:none}
+    .o6rs-tline{fill:var(--fig-line)}
+    .o6rs-sblue{fill:none;stroke:var(--fig-blue)}
+    .o6rs-fblue{fill:var(--fig-blue);stroke:none}
+    .o6rs-tblue{fill:var(--fig-blue)}
+    .o6rs-sred{fill:none;stroke:var(--fig-red)}
+    .o6rs-fred{fill:var(--fig-red);stroke:none}
+    .o6rs-tred{fill:var(--fig-red)}
+    .o6rs-sgreen{fill:none;stroke:var(--fig-green)}
+    .o6rs-fgreen{fill:var(--fig-green);stroke:none}
+    .o6rs-tgreen{fill:var(--fig-green)}
+    .o6rs-samber{fill:none;stroke:var(--fig-amber)}
+    .o6rs-famber{fill:var(--fig-amber);stroke:none}
+    .o6rs-tamber{fill:var(--fig-amber)}
+    .o6rs-sviolet{fill:none;stroke:var(--fig-violet)}
+    .o6rs-fviolet{fill:var(--fig-violet);stroke:none}
+    .o6rs-tviolet{fill:var(--fig-violet)}
+    .o6rs-steal{fill:none;stroke:var(--fig-teal)}
+    .o6rs-fteal{fill:var(--fig-teal);stroke:none}
+    .o6rs-tteal{fill:var(--fig-teal)}
+    .o6rs-saccent{fill:none;stroke:var(--fig-accent)}
+    .o6rs-faccent{fill:var(--fig-accent);stroke:none}
+    .o6rs-taccent{fill:var(--fig-accent)}
+    .o6rs-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .o6rs-fsred{fill:var(--fig-soft-red);stroke:none}
+    .o6rs-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .o6rs-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .o6rs-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .o6rs-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .o6rs-fpaper{fill:var(--fig-paper)}
+    .o6rs-fpanel{fill:var(--fig-panel)}
+    .o6rs-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .o6rs-it{font-style:italic}
+    .o6rs-b{font-weight:600}
+  </style>
+  <rect x="140.0" y="125.0" width="420.0" height="80.0" rx="4" class="o6rs-fsamber" style="stroke:var(--fig-amber);stroke-width:1.4"/>
+  <text x="350.0" y="228.0" class="o6rs-tink" style="font-size:15px" text-anchor="middle">이득 매질 (이득 계수 γ, 손실 계수 α)</text>
+  <polyline points="119.6,95.0 115.4,112.5 112.4,130.0 110.6,147.5 110.0,165.0 110.6,182.5 112.4,200.0 115.4,217.5 119.6,235.0" class="o6rs-sink" style="stroke-width:4;stroke-linejoin:round"/>
+  <line x1="117.6" y1="95.0" x2="108.6" y2="102.0" class="o6rs-sink" style="stroke-width:1"/>
+  <line x1="113.4" y1="112.5" x2="104.4" y2="119.5" class="o6rs-sink" style="stroke-width:1"/>
+  <line x1="110.4" y1="130.0" x2="101.4" y2="137.0" class="o6rs-sink" style="stroke-width:1"/>
+  <line x1="108.6" y1="147.5" x2="99.6" y2="154.5" class="o6rs-sink" style="stroke-width:1"/>
+  <line x1="108.0" y1="165.0" x2="99.0" y2="172.0" class="o6rs-sink" style="stroke-width:1"/>
+  <line x1="108.6" y1="182.5" x2="99.6" y2="189.5" class="o6rs-sink" style="stroke-width:1"/>
+  <line x1="110.4" y1="200.0" x2="101.4" y2="207.0" class="o6rs-sink" style="stroke-width:1"/>
+  <line x1="113.4" y1="217.5" x2="104.4" y2="224.5" class="o6rs-sink" style="stroke-width:1"/>
+  <line x1="117.6" y1="235.0" x2="108.6" y2="242.0" class="o6rs-sink" style="stroke-width:1"/>
+  <polyline points="580.4,95.0 584.6,112.5 587.6,130.0 589.4,147.5 590.0,165.0 589.4,182.5 587.6,200.0 584.6,217.5 580.4,235.0" class="o6rs-sink" style="stroke-width:4;stroke-linejoin:round"/>
+  <line x1="582.4" y1="95.0" x2="591.4" y2="102.0" class="o6rs-sink" style="stroke-width:1"/>
+  <line x1="586.6" y1="112.5" x2="595.6" y2="119.5" class="o6rs-sink" style="stroke-width:1"/>
+  <line x1="589.6" y1="130.0" x2="598.6" y2="137.0" class="o6rs-sink" style="stroke-width:1"/>
+  <line x1="591.4" y1="147.5" x2="600.4" y2="154.5" class="o6rs-sink" style="stroke-width:1"/>
+  <line x1="592.0" y1="165.0" x2="601.0" y2="172.0" class="o6rs-sink" style="stroke-width:1"/>
+  <line x1="591.4" y1="182.5" x2="600.4" y2="189.5" class="o6rs-sink" style="stroke-width:1"/>
+  <line x1="589.6" y1="200.0" x2="598.6" y2="207.0" class="o6rs-sink" style="stroke-width:1"/>
+  <line x1="586.6" y1="217.5" x2="595.6" y2="224.5" class="o6rs-sink" style="stroke-width:1"/>
+  <line x1="582.4" y1="235.0" x2="591.4" y2="242.0" class="o6rs-sink" style="stroke-width:1"/>
+  <polygon points="116.0,146.5 344.3,145.2 540.0,143.5 540.0,154.5 344.3,152.8 116.0,151.5" class="o6rs-fsred" style="stroke-width:0.8;stroke-linejoin:round;stroke:var(--fig-red)"/>
+  <line x1="538.0" y1="149.0" x2="571.0" y2="149.0" class="o6rs-sred" style="stroke-width:2.2"/>
+  <polygon points="580.0,149.0 570.0,155.0 570.0,143.0" class="o6rs-fred"/>
+  <polygon points="160.0,175.5 355.7,177.2 584.0,178.5 584.0,183.5 355.7,184.8 160.0,186.5" class="o6rs-fsred" style="stroke-width:0.8;stroke-linejoin:round;stroke:var(--fig-red)"/>
+  <line x1="162.0" y1="181.0" x2="129.0" y2="181.0" class="o6rs-sred" style="stroke-width:2.2"/>
+  <polygon points="120.0,181.0 130.0,175.0 130.0,187.0" class="o6rs-fred"/>
+  <rect x="598.0" y="162.0" width="72.0" height="6.0" rx="0" class="o6rs-fsred" style="stroke:var(--fig-red);stroke-width:0.8"/>
+  <line x1="660.0" y1="165.0" x2="691.0" y2="165.0" class="o6rs-sred" style="stroke-width:2.2"/>
+  <polygon points="700.0,165.0 690.0,171.0 690.0,159.0" class="o6rs-fred"/>
+  <text x="705.0" y="151.0" class="o6rs-tred" style="font-size:15px" text-anchor="end">출력</text>
+  <text x="705.0" y="191.0" class="o6rs-tred" style="font-size:15px" text-anchor="end">T<tspan dy="4" style="font-size:10px">2</tspan><tspan dy="-4">​</tspan> = 1 − R<tspan dy="4" style="font-size:10px">2</tspan><tspan dy="-4">​</tspan></text>
+  <line x1="220.0" y1="70.0" x2="220.0" y2="109.0" class="o6rs-sgreen" style="stroke-width:2.2"/>
+  <polygon points="220.0,118.0 214.5,108.0 225.5,108.0" class="o6rs-fgreen"/>
+  <line x1="300.0" y1="70.0" x2="300.0" y2="109.0" class="o6rs-sgreen" style="stroke-width:2.2"/>
+  <polygon points="300.0,118.0 294.5,108.0 305.5,108.0" class="o6rs-fgreen"/>
+  <line x1="380.0" y1="70.0" x2="380.0" y2="109.0" class="o6rs-sgreen" style="stroke-width:2.2"/>
+  <polygon points="380.0,118.0 374.5,108.0 385.5,108.0" class="o6rs-fgreen"/>
+  <line x1="460.0" y1="70.0" x2="460.0" y2="109.0" class="o6rs-sgreen" style="stroke-width:2.2"/>
+  <polygon points="460.0,118.0 454.5,108.0 465.5,108.0" class="o6rs-fgreen"/>
+  <text x="350.0" y="60.0" class="o6rs-tgreen o6rs-b" style="font-size:15px" text-anchor="middle">펌프</text>
+  <text x="92.0" y="70.0" class="o6rs-tink o6rs-b" style="font-size:15px" text-anchor="middle">M<tspan dy="4" style="font-size:10px">1</tspan><tspan dy="-4">​</tspan></text>
+  <text x="92.0" y="90.0" class="o6rs-tink" style="font-size:15px" text-anchor="middle">R<tspan dy="4" style="font-size:10px">1</tspan><tspan dy="-4">​</tspan> = 99.9 %</text>
+  <text x="612.0" y="70.0" class="o6rs-tink o6rs-b" style="font-size:15px" text-anchor="middle">M<tspan dy="4" style="font-size:10px">2</tspan><tspan dy="-4">​</tspan> (출력 거울)</text>
+  <text x="612.0" y="90.0" class="o6rs-tink" style="font-size:15px" text-anchor="middle">R<tspan dy="4" style="font-size:10px">2</tspan><tspan dy="-4">​</tspan> = 99 %</text>
+  <line x1="350.0" y1="258.0" x2="584.0" y2="258.0" class="o6rs-sink" style="stroke-width:1.2"/>
+  <polygon points="590.0,258.0 583.0,261.2 583.0,254.8" class="o6rs-fink"/>
+  <line x1="350.0" y1="258.0" x2="116.0" y2="258.0" class="o6rs-sink" style="stroke-width:1.2"/>
+  <polygon points="110.0,258.0 117.0,254.8 117.0,261.2" class="o6rs-fink"/>
+  <line x1="110.0" y1="240.0" x2="110.0" y2="266.0" class="o6rs-smuted" style="stroke-width:1"/>
+  <line x1="590.0" y1="240.0" x2="590.0" y2="266.0" class="o6rs-smuted" style="stroke-width:1"/>
+  <text x="350.0" y="252.0" class="o6rs-tink o6rs-it" style="font-size:15px" text-anchor="middle">L</text>
+  <text x="350.0" y="300.0" class="o6rs-tink" style="font-size:16px" text-anchor="middle">한 번 왕복한 세기의 배율:  R<tspan dy="5" style="font-size:11px">1</tspan><tspan dy="-5">​</tspan> R<tspan dy="5" style="font-size:11px">2</tspan><tspan dy="-5">​</tspan> e<tspan dy="-6" style="font-size:11px">2(γ − α)L</tspan><tspan dy="6">​</tspan></text>
+  <text x="350.0" y="322.0" class="o6rs-tmuted" style="font-size:14px" text-anchor="middle">(빛띠의 굵기는 세기의 크기, 자람은 과장)</text>
+</svg>

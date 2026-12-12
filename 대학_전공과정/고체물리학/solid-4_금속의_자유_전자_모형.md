@@ -188,7 +188,11 @@ $$
 고른 정전기장 $\mathbf{E}$ 에서 정상 상태($d\mathbf{p}/dt = 0$)는 $\mathbf{p} = -e\tau\mathbf{E}$ 이다. 평균 속도(**떠밀림 속도**, drift velocity) $\mathbf{v}_d = -e\tau\mathbf{E}/m_e$ 로 전자 $n$ 개가 움직이면 전류 밀도는
 
 $$
-\mathbf{J} = -ne\mathbf{v}_d = \frac{ne^2\tau}{m_e}\mathbf{E}, \qquad \sigma_0 = \frac{ne^2\tau}{m_e}, \qquad \rho_0 = \frac{1}{\sigma_0}
+\mathbf{J} = -ne\mathbf{v}_d = \frac{ne^2\tau}{m_e}\mathbf{E}
+$$
+
+$$
+\sigma_0 = \frac{ne^2\tau}{m_e}, \qquad \rho_0 = \frac{1}{\sigma_0}
 $$
 
 이다. 열·통계물리학 「운동론과 비평형 현상」 ⑧이 볼츠만 방정식에서 얻은 $\sigma_\mathrm{e} = ne^2\tau/m$ 과 같다(그 단원은 충돌 단면적과 구별하려고 $\sigma_\mathrm{e}$ 로 썼다. 이 단원에서 $\sigma$ 는 언제나 전기 전도도이다). 전자의 **이동도** $\mu_e = \lvert v_d\rvert/E = e\tau/m_e$ 로 쓰면 $\sigma_0 = ne\mu_e$ 이다. 이 식은 실험으로 $\sigma_0$ 와 $n$ 을 알 때 $\tau$ 를 **거꾸로 읽어 내는** 식으로 쓴다. 드루데 모형은 $\tau$ 를 예측하지 못한다.
@@ -237,7 +241,9 @@ $$
 
 $$
 \boxed{\;\sigma(\omega) = \frac{\sigma_0}{1 - i\omega\tau}\;}
-\qquad
+$$
+
+$$
 \begin{aligned}
 \mathrm{Re}\,\sigma &= \frac{\sigma_0}{1 + \omega^2\tau^2}\\
 \mathrm{Im}\,\sigma &= \frac{\sigma_0\,\omega\tau}{1 + \omega^2\tau^2}
@@ -305,7 +311,11 @@ $$
 \sigma_0E_x &= J_x + \omega_c\tau\,J_y\\
 \sigma_0E_y &= -\omega_c\tau\,J_x + J_y
 \end{aligned}
-\qquad\Longrightarrow\qquad
+$$
+
+이므로 비저항 텐서는
+
+$$
 \rho_{ij} = \frac{1}{\sigma_0}\begin{pmatrix} 1 & \omega_c\tau \\ -\omega_c\tau & 1 \end{pmatrix}
 $$
 
@@ -319,7 +329,9 @@ $$
 
 $$
 \boxed{\;R_\mathrm{H} \equiv \frac{E_y}{J_xB} = -\frac{1}{ne}\;}
-\qquad
+$$
+
+$$
 \boxed{\;\rho_{xx}(B) = \frac{1}{\sigma_0} = \rho_{xx}(0)\;}
 $$
 
@@ -372,8 +384,11 @@ $$
 이다. 대괄호를 **유전 함수**(dielectric function) $\varepsilon_\mathrm{r}(\omega)$ 로 부르면, 전도 전류를 편극 전류로 다시 읽은 셈이다. 드루데 전도도를 넣고 $\sigma_0/\varepsilon_0 = \omega_p^2\tau$ 를 쓰면
 
 $$
-\boxed{\;\varepsilon_\mathrm{r}(\omega) = 1 - \frac{\omega_p^2}{\omega^2 + i\omega/\tau}\;},
-\qquad \omega_p^2 = \frac{ne^2}{\varepsilon_0m_e}
+\boxed{\;\varepsilon_\mathrm{r}(\omega) = 1 - \frac{\omega_p^2}{\omega^2 + i\omega/\tau}\;}
+$$
+
+$$
+\omega_p^2 = \frac{ne^2}{\varepsilon_0m_e}
 $$
 
 이다(한 전자의 에너지 $\varepsilon$ 와 헷갈리지 않게 유전 함수에는 언제나 첨자 r 을 붙인다). $\tau \to \infty$ 이면 전자기학 「전자기파」 ⑨의 $1 - \omega_p^2/\omega^2$ 로, $\omega \to 0$ 이면 같은 단원 ⑦의 좋은 도체 $\varepsilon_\mathrm{r} \approx i\sigma_0/\varepsilon_0\omega$ 로 돌아간다. 실제 금속에서는 이온 심과 채워진 d 껍질도 편극되므로 앞의 1 을 상수 $\varepsilon_\infty$ ($> 1$)로 바꾸어 쓴다.
@@ -498,8 +513,10 @@ $$
 을 같은 식에 넣으면 $\varepsilon_\mathrm{F} = k_\mathrm{B}T_\mathrm{F}$ 가 지워져
 
 $$
-\kappa = \frac{\pi^2}{3}\frac{nk_\mathrm{B}^2T\tau}{m_e},
-\qquad
+\kappa = \frac{\pi^2}{3}\frac{nk_\mathrm{B}^2T\tau}{m_e}
+$$
+
+$$
 \boxed{\;L = \frac{\kappa}{\sigma T} = \frac{\pi^2}{3}\Big(\frac{k_\mathrm{B}}{e}\Big)^2 = 2.44\times10^{-8}\ \mathrm{W\cdot\Omega/K^2}\;}
 $$
 
@@ -566,8 +583,10 @@ $$
 
 $$
 \begin{aligned}
-k_\mathrm{F} &= \frac{3.63}{r_s/a_0}\ \text{Å}^{-1}, &\quad \varepsilon_\mathrm{F} &= \frac{50.1\ \mathrm{eV}}{(r_s/a_0)^2}\\
-v_\mathrm{F} &= \frac{4.20\times10^6\ \mathrm{m/s}}{r_s/a_0}, &\quad T_\mathrm{F} &= \frac{5.82\times10^5\ \mathrm{K}}{(r_s/a_0)^2}
+k_\mathrm{F} &= \frac{3.63}{r_s/a_0}\ \text{Å}^{-1}\\
+\varepsilon_\mathrm{F} &= \frac{50.1\ \mathrm{eV}}{(r_s/a_0)^2}\\
+v_\mathrm{F} &= \frac{4.20\times10^6\ \mathrm{m/s}}{r_s/a_0}\\
+T_\mathrm{F} &= \frac{5.82\times10^5\ \mathrm{K}}{(r_s/a_0)^2}
 \end{aligned}
 $$
 
@@ -620,8 +639,11 @@ $v_\mathrm{F} = \hbar k_\mathrm{F}/m_e = 2.03\times10^6\ \mathrm{m/s}$, $T_\math
 열·통계물리학 「양자 통계와 페르미 기체」 ⑦에서 조머펠트 전개로 얻은 결과는
 
 $$
-C_\text{전자} = \frac{\pi^2}{3}k_\mathrm{B}^2\,g(\varepsilon_\mathrm{F})\,T = \gamma T,
-\qquad \gamma_\text{자유} = \frac{\pi^2}{2}\frac{Zk_\mathrm{B}N_\mathrm{A}}{T_\mathrm{F}}\ \ (\text{몰당})
+C_\text{전자} = \frac{\pi^2}{3}k_\mathrm{B}^2\,g(\varepsilon_\mathrm{F})\,T = \gamma T
+$$
+
+$$
+\gamma_\text{자유} = \frac{\pi^2}{2}\frac{Zk_\mathrm{B}N_\mathrm{A}}{T_\mathrm{F}}\ \ (\text{몰당})
 $$
 
 이다. 그 단원은 나트륨의 $\gamma$ 를 계산하고 수 K 아래에서는 전자 몫이 격자 몫($\propto T^3$, 열·통계물리학 「보스 기체와 복사」의 디바이 모형)을 앞지른다고 보였다. 여기서는 그 결과를 **실측과 비교하는 도구**로 쓴다. 저온 열용량을
@@ -806,8 +828,11 @@ $$
 금속을 뜨겁게 하면 페르미–디랙 분포의 꼬리에서 진공 준위를 넘는 전자가 생겨 표면($z$ 방향 바깥)으로 빠져나온다. 금속 안 전자의 운동 에너지를 우물 바닥에서 재면, 빠져나오려면 $p_z^2/2m_e > \varepsilon_\mathrm{F} + W$ 이어야 한다. 단위 시간·단위 넓이당 표면에 닿는 전자 수는 (상태 밀도) × (점유 확률) × $v_z$ 를 그 조건 위에서 적분한 것이다. 운동량 공간의 상태 밀도는 스핀 포함 $2/h^3$ 이므로
 
 $$
-J = \frac{2e}{h^3}\int_{p_z > p_0}\!d^3p\;\frac{p_z}{m_e}\,\bar n_\mathrm{FD}(\varepsilon),
-\qquad \frac{p_0^2}{2m_e} = \varepsilon_\mathrm{F} + W
+J = \frac{2e}{h^3}\int_{p_z > p_0}\!d^3p\;\frac{p_z}{m_e}\,\bar n_\mathrm{FD}(\varepsilon)
+$$
+
+$$
+\frac{p_0^2}{2m_e} = \varepsilon_\mathrm{F} + W
 $$
 
 이다(화학 퍼텐셜은 $\varepsilon_\mathrm{F}$ 로 둔다). 여기서 $\varepsilon - \varepsilon_\mathrm{F} \ge W \gg k_\mathrm{B}T$ (몇 eV 대 0.2 eV)이므로 페르미–디랙 분포를 볼츠만 꼬리 $e^{-(\varepsilon - \varepsilon_\mathrm{F})/k_\mathrm{B}T}$ 로 바꿀 수 있다. 그러면 적분이 세 방향으로 갈라진다.
@@ -822,8 +847,10 @@ $$
 둘째 적분은 $d(p_z^2/2m_e) = (p_z/m_e)\,dp_z$ 로 바꾸면 바로 된다. 곱하면
 
 $$
-\boxed{\;J = A_0T^2e^{-W/k_\mathrm{B}T}\;},
-\qquad
+\boxed{\;J = A_0T^2e^{-W/k_\mathrm{B}T}\;}
+$$
+
+$$
 A_0 = \frac{4\pi m_eek_\mathrm{B}^2}{h^3} = 1.20\times10^6\ \mathrm{A/(m^2\cdot K^2)}
 $$
 
@@ -863,6 +890,8 @@ $$
 (1) $\lambda_\text{문턱} = hc/W = 1240\ \mathrm{eV\cdot nm}/2.3\ \mathrm{eV} = 540\ \mathrm{nm}$ (초록빛).
 (2) $h\nu = 1240/200 = 6.20\ \mathrm{eV}$, $K_\text{최대} = 6.20 - 2.3 = 3.9\ \mathrm{eV}$.
 (3) 전압계는 두 페르미 준위의 차를 잰다. 수집판의 페르미 준위가 $eV_r$ 만큼 높고, 수집판 앞 진공 준위는 그보다 $W_\mathrm{Au}$ 위에 있다. 음극을 떠난 전자(에너지 $\varepsilon_\mathrm{F,K} + h\nu$ 까지)가 수집판 앞 진공 준위 $\varepsilon_\mathrm{F,K} + eV_r + W_\mathrm{Au}$ 를 넘어야 하므로 $h\nu = eV_r + W_\mathrm{Au}$ 에서 끊긴다. $V_r = 6.20 - 5.1 = 1.1\ \mathrm{V}$.
+
+<!-- 그림 요청: 예제 12 풀이의 에너지 준위 도식(가로로 왼쪽 칼륨 음극, 가운데 진공 틈, 오른쪽 금 수집판). 바깥 전압 V_r = 1.1 V 로 수집판의 페르미 준위가 음극보다 1.1 eV 높게 그려진 상태. 음극: 페르미 준위 위 2.3 eV 에 진공 준위. 수집판: 자기 페르미 준위 위 5.1 eV 에 진공 준위(음극 페르미 준위 기준 6.2 eV). 틈 사이의 진공 준위는 두 값을 잇는 비스듬한 직선. 음극 페르미 준위에서 위로 6.20 eV 광자 화살표, 방출 전자의 최대 에너지(음극 페르미 준위 기준 6.20 eV)가 수집판 앞 진공 준위와 같은 높이에 닿는 모습. 접촉 전위차 2.8 eV 를 두 진공 준위의 차로 표시. -->
 
 **점검** 순진하게 $K_\text{최대}/e = 3.9\ \mathrm{V}$ 를 기대하면 틀린다. 차이 2.8 V 가 접촉 전위차 $(W_\mathrm{Au} - W_\mathrm{K})/e$ 이다. 정지 전압은 **수집판**의 일함수로 정해지고 음극의 일함수에는 무관하다. 그래서 정지 전압을 진동수에 대해 그린 직선의 기울기 $h/e$ 는 정확하지만 절편으로 음극의 일함수를 읽으려면 수집판 쪽 보정이 필요하다.
 
@@ -1063,7 +1092,7 @@ def R(E, Ep, wpt, einf=1.0):
 | 합금선 | | | | |
 
 **생각해 보기**
-1. 구리의 비는 약 0.15 안팎, 합금선은 0.9 이상이 나온다. 매티슨 규칙으로 두 결과를 설명하시오.
+1. 상용 구리선의 비는 약 0.12~0.15, 합금선은 0.9 이상이 나온다. 매티슨 규칙으로 두 결과를 설명하시오.
 2. 77 K 는 구리의 디바이 온도(약 340 K)의 4 분의 1 쯤이다. 고온 근사 $\rho_\text{포논} \propto T$ 로 예상한 비 $77/295 = 0.26$ 보다 실측이 작은 까닭은 무엇인가?
 
 > [!WARNING]
@@ -1071,3 +1100,297 @@ def R(E, Ep, wpt, einf=1.0):
 
 ---
 
+## ✅ 개념 확인 문제
+
+### 기본
+
+**1.** 리튬의 0 ℃ 비저항은 약 $8.55\times10^{-8}\ \Omega\cdot\mathrm{m}$, 전도 전자 밀도는 $4.70\times10^{28}\ \mathrm{m^{-3}}$, 페르미 속력은 $1.29\times10^6\ \mathrm{m/s}$ 이다. 드루데 모형으로 이완 시간 $\tau$, 전자의 이동도 $\mu_e$, 평균 자유 거리 $\ell$ 을 구하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** $\tau = 8.8\times10^{-15}\ \mathrm{s}$, $\mu_e = 1.6\times10^{-3}\ \mathrm{m^2/(V\cdot s)}$, $\ell = 11\ \mathrm{nm}$
+
+$\tau = m_e/(n\rho_0e^2) = 9.109\times10^{-31}/[(4.70\times10^{28})(8.55\times10^{-8})(1.602\times10^{-19})^2] = 8.8\times10^{-15}\ \mathrm{s}$. $\mu_e = e\tau/m_e = 1.55\times10^{-3}\ \mathrm{m^2/(V\cdot s)}$ (실리콘 전자의 약 10 분의 1 — 금속은 운반자가 많아서 전도도가 크다). $\ell = v_\mathrm{F}\tau = 11\ \mathrm{nm}$.
+
+</details>
+
+**2.** 리튬의 자유 전자 플라스마 에너지 $\hbar\omega_p$ 와 $\lambda_p$ 를 구하시오. 실측 투과 시작 파장이 약 200 nm 라면, $\omega_p \propto 1/\sqrt{m}$ 으로 보고 전자의 '광학적 유효 질량'을 어림하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** $\hbar\omega_p = 8.05\ \mathrm{eV}$, $\lambda_p = 154\ \mathrm{nm}$, $m^*/m_e \approx 1.7$
+
+$\omega_p = \sqrt{ne^2/\varepsilon_0m_e} = 1.22\times10^{16}\ \mathrm{s^{-1}}$. $\lambda_p \propto \sqrt{m}$ 이므로 $m^*/m_e = (200/154)^2 \approx 1.7$. ⑦의 열적 유효 질량(약 2.2)과 같은 방향의 어긋남으로, 리튬의 띠가 자유 전자에서 벗어나 있음을 보여 준다.
+
+</details>
+
+**3.** 300 K 에서 백금의 열전도도는 약 $71.6\ \mathrm{W/(m\cdot K)}$, 비저항은 약 $10.6\times10^{-8}\ \Omega\cdot\mathrm{m}$ 이다. 로런츠 수를 구하고 조머펠트 값과 비교하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** $L = 2.53\times10^{-8}\ \mathrm{W\cdot\Omega/K^2}$, 조머펠트 값의 약 104 %
+
+$L = \kappa\rho/T = (71.6)(10.6\times10^{-8})/300$. 전이 금속에서도 상온의 비데만–프란츠 법칙은 잘 맞는다. 조금 큰 몫은 포논이 나르는 열(격자 열전도)이 더해진 것으로 볼 수 있다.
+
+</details>
+
+**4.** 세슘의 전도 전자 밀도는 $0.91\times10^{28}\ \mathrm{m^{-3}}$ 이다. $r_s/a_0$, $k_\mathrm{F}$, $\varepsilon_\mathrm{F}$, $v_\mathrm{F}$, $T_\mathrm{F}$ 를 구하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** $r_s/a_0 = 5.61$, $k_\mathrm{F} = 0.65\ \text{Å}^{-1}$, $\varepsilon_\mathrm{F} = 1.59\ \mathrm{eV}$, $v_\mathrm{F} = 7.5\times10^5\ \mathrm{m/s}$, $T_\mathrm{F} = 1.85\times10^4\ \mathrm{K}$
+
+$r_s = (3/4\pi n)^{1/3} = 2.97\ \text{Å}$. $r_s$ 공식으로 점검하면 $k_\mathrm{F} = 3.63/5.61 = 0.65\ \text{Å}^{-1}$, $\varepsilon_\mathrm{F} = 50.1/5.61^2 = 1.59\ \mathrm{eV}$. 가장 묽은 알칼리 금속이라 페르미 에너지가 가장 작고, 일함수(약 2.1 eV)도 가장 작다.
+
+</details>
+
+**5.** 2000 K 에서 일함수 4.5 eV 인 깨끗한 텅스텐과, 표면에 토륨을 입혀 일함수를 2.6 eV 로 낮춘 텅스텐의 열전자 전류 밀도의 비를 구하시오(앞 인수는 같다고 본다).
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** 약 $6\times10^4$ 배
+
+$k_\mathrm{B}T = 0.172\ \mathrm{eV}$, 비 $= \exp[(4.5 - 2.6)/0.172] = e^{11.0} = 6.1\times10^4$. 일함수를 2 eV 낮추면 같은 온도에서 전류가 수만 배가 되므로, 같은 전류를 훨씬 낮은 온도에서 얻어 필라멘트 수명이 길어진다.
+
+</details>
+
+### 응용
+
+**6.** 두께 $50\ \mu\mathrm{m}$ 의 금박에 전류 2.0 A 를 흘리고 1.5 T 의 자기장을 수직으로 걸었더니 홀 전압이 $4.3\ \mu\mathrm{V}$ 로 측정되었고 극성은 전자 운반자의 것이었다(모의 자료). (1) $R_\mathrm{H}$ 를 구하시오. (2) 홀 계수로 읽은 운반자 밀도는 원자 수 밀도($5.90\times10^{28}\ \mathrm{m^{-3}}$)의 몇 배인가? (3) 자유 전자 모형의 예측 홀 전압과 비교하시오.
+
+<!-- 그림 요청: 문제 6 의 측정 배치. 얇은 금박(두께 50 μm 표기)에 전류 I = 2.0 A(+x), 자기장 B = 1.5 T(+z), 옆면 두 단자 사이의 전압계(V_H = 4.3 μV 표기). 전하가 쌓이는 쪽이나 홀 전기장의 방향은 그리지 않는다. -->
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $R_\mathrm{H} = -7.2\times10^{-11}\ \mathrm{m^3/C}$ (2) $n_\text{홀} = 8.7\times10^{28}\ \mathrm{m^{-3}}$, 약 1.5 배 (3) 자유 전자 예측 $6.3\ \mu\mathrm{V}$
+
+(1) $\lvert R_\mathrm{H}\rvert = V_\mathrm{H}t/IB = (4.3\times10^{-6})(5.0\times10^{-5})/(2.0\times1.5) = 7.2\times10^{-11}$, 극성이 전자형이므로 음수.
+(2) $n_\text{홀} = 1/(e\lvert R_\mathrm{H}\rvert) = 8.7\times10^{28}$, 원자당 1.48 개.
+(3) $V_\mathrm{H} = IB/(nte) = 6.3\ \mu\mathrm{V}$ ($n = 5.90\times10^{28}$).
+금은 원자가 1 인데 홀 계수로는 1.5 개처럼 보인다. 귀금속의 페르미 면이 구에서 벗어난 효과(⑪)이다. 단, 금속의 홀 전압은 μV 수준이라 열전기 전압과 접촉 저항의 영향을 없애려면 전류와 자기장 방향을 바꿔 가며 평균한다.
+
+</details>
+
+**7.** 0 ℃의 금($\tau \approx 2.9\times10^{-14}\ \mathrm{s}$, $v_\mathrm{F} = 1.39\times10^6\ \mathrm{m/s}$)에서 평균 자유 거리를 구하고 가장 가까운 원자 사이 거리(2.88 Å)와 비교하시오. 같은 금으로 두께 20 nm 의 배선을 만들면 비저항이 어떻게 될지 정성적으로 예측하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** $\ell = 41\ \mathrm{nm}$, 원자 간격의 약 140 배. 20 nm 배선은 비저항이 커진다.
+
+$\ell = v_\mathrm{F}\tau = (1.39\times10^6)(2.95\times10^{-14}) = 41\ \mathrm{nm}$. 배선 두께가 $\ell$ 보다 얇으면 전자가 표면과 결정립 경계에 부딪히는 몫이 매티슨 규칙의 새 항으로 더해져 비저항이 커진다(크기 효과). 반도체 칩의 수십 nm 배선에서 실제로 문제가 된다.
+
+</details>
+
+**8.** 순수한 구리 시료 A 의 비저항은 295 K 에서 $1.70\ \mu\Omega\cdot\mathrm{cm}$, 4.2 K 에서 $0.0017\ \mu\Omega\cdot\mathrm{cm}$ 이다. 불순물을 조금 넣은 시료 B 는 4.2 K 에서 $0.50\ \mu\Omega\cdot\mathrm{cm}$ 이다. 매티슨 규칙으로 (1) 시료 A 의 RRR, (2) 시료 B 의 295 K 비저항과 RRR, (3) 295 K 의 시료 B 에서 불순물 충돌과 포논 충돌의 빈도 비를 구하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) 1000 (2) $2.20\ \mu\Omega\cdot\mathrm{cm}$, RRR 4.4 (3) 불순물 : 포논 $= 1 : 3.4$
+
+(1) $1.70/0.0017 = 1000$. (2) 포논 몫 $\rho_\text{포논}(295) = 1.70 - 0.0017 = 1.698$ 은 시료와 무관하므로 $\rho_B(295) = 0.50 + 1.698 = 2.20$, RRR $= 2.20/0.50 = 4.4$. (3) 충돌 빈도는 비저항 몫에 비례하므로 $0.50 : 1.698 = 1 : 3.4$.
+
+</details>
+
+**9.** 알루미늄의 실측 $\gamma \approx 1.35\ \mathrm{mJ/(mol\cdot K^2)}$, 디바이 온도 약 428 K 이다. 전자 열용량과 격자 열용량이 같아지는 온도를 구하고 칼륨(예제 8, 0.90 K)과 비교하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** 약 7.4 K
+
+$\beta = 12\pi^4R/5\Theta_\mathrm{D}^3 = 2.48\times10^{-5}\ \mathrm{J/(mol\cdot K^4)}$, $T^* = \sqrt{\gamma/\beta} = \sqrt{1.35\times10^{-3}/2.48\times10^{-5}} = 7.4\ \mathrm{K}$. 단단한 알루미늄은 격자 열용량이 작아 칼륨보다 8 배 높은 온도에서 이미 전자 몫이 이긴다. $T^* \propto \Theta_\mathrm{D}^{3/2}\gamma^{1/2}$ 이다.
+
+</details>
+
+### 융합·서술형
+
+**10.** 드루데 모형이 비데만–프란츠 법칙을 거의 맞히고도 열전기 능률은 수십 배 틀린 까닭을 열용량과 속력 제곱의 두 재료로 설명하시오. 조머펠트 모형에서는 두 양이 어떻게 달라지는지 $T/T_\mathrm{F}$ 로 나타내시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** 열전도도 $\kappa = \tfrac13c_v\langle v^2\rangle\tau$ 에는 열용량과 속력 제곱이 곱으로 들어가는데, 드루데는 고전값을 써서 $c_v$ 를 양자값의 약 $T_\mathrm{F}/T$ 배(수십~100 배) 크게, $\langle v^2\rangle$ 를 약 $T/T_\mathrm{F}$ 배 작게 잡았다. 조머펠트 값으로 바꾸면 $c_v$ 는 $\tfrac{\pi^2}{3}(T/T_\mathrm{F})$ 배, $\langle v^2\rangle$ 은 $\tfrac23(T_\mathrm{F}/T)$ 배가 되어 곱은 $2\pi^2/9 \approx 2.2$ 로 온도와 무관한 수 인수만 바뀐다. 그래서 $L$ 이 인수 2 안에서 맞았다. 열전기 능률 $Q = -c_v/3ne$ 에는 열용량만 들어가므로 상쇄할 짝이 없어 $T_\mathrm{F}/T$ 배 그대로 틀린다($-43$ 대 약 $-1.7\ \mu\mathrm{V/K}$).
+
+**채점 포인트** ① $\kappa$ 에 $c_v$ 와 $\langle v^2\rangle$ 이 곱으로 들어감 ② 두 오차의 크기와 방향($T_\mathrm{F}/T$ 와 그 역수) ③ 열전기 능률에는 열용량만 있어 상쇄가 없음
+
+</details>
+
+**11.** 칼륨 박막은 300 nm 보다 짧은 자외선을 통과시키고, 알루미늄 거울은 120 nm 의 자외선도 반사하며, 금은 노랗게 보인다. 세 현상을 유전 함수 $\varepsilon_\mathrm{r}(\omega)$ 의 언어로 설명하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** 드루데 유전 함수는 $\omega < \omega_p$ 에서 음수여서 빛을 거의 다 반사하고 $\omega > \omega_p$ 에서 양수가 되어 투명해진다. 칼륨은 전자가 묽어 $\hbar\omega_p = 4.4\ \mathrm{eV}$ ($\lambda_p \approx 280\ \mathrm{nm}$)이므로 그보다 짧은 파장에 투명하다. 알루미늄은 원자당 전자 3 개로 밀도가 13 배 커서 $\hbar\omega_p = 15.8\ \mathrm{eV}$ ($\lambda_p = 78\ \mathrm{nm}$)이고, 120 nm(10.2 eV)는 아직 $\varepsilon_\mathrm{r} < 0$ 인 영역이라 반사된다. 금의 자유 전자 $\hbar\omega_p$ 는 약 9 eV 로 가시광선을 모두 반사해야 하지만, 약 2.4 eV 위에서 채워진 d 띠의 전자가 전도띠로 올라가는 띠 사이 흡수가 $\mathrm{Im}\,\varepsilon_\mathrm{r}$ 를 키워 파랑·초록의 반사율을 낮춘다. 남은 빨강·노랑이 반사되어 노랗게 보인다.
+
+**채점 포인트** ① $\varepsilon_\mathrm{r}$ 의 부호와 반사·투과의 관계 ② $\omega_p \propto \sqrt n$ 으로 칼륨과 알루미늄 비교(수치) ③ 금의 색은 드루데 항이 아니라 띠 사이 전이 때문임
+
+</details>
+
+### 실력 다지기
+
+**12.** 구리의 저온 열용량을 측정한 결과(모의 자료)가 다음과 같다. $C/T$ 대 $T^2$ 그래프로 $\gamma$ 와 $\beta$ 를 구하고, 디바이 온도와 열적 유효 질량을 구하시오. 구리의 자유 전자 $\gamma$ 는 $0.502\ \mathrm{mJ/(mol\cdot K^2)}$ 이다.
+
+| $T$ (K) | 1.0 | 2.0 | 3.0 | 4.0 |
+|---|---|---|---|---|
+| $C/T$ (mJ/(mol·K²)) | 0.743 | 0.888 | 1.128 | 1.466 |
+
+<!-- 그림 요청: 문제 12 의 자료 그래프. 가로축 T² (0~18 K²), 세로축 C/T (0~1.6 mJ/(mol·K²)), 표의 네 점(T² = 1, 4, 9, 16)만 찍는다. 맞춤 직선, 절편·기울기 값은 그리지 않는다. -->
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** $\gamma \approx 0.695\ \mathrm{mJ/(mol\cdot K^2)}$, $\beta \approx 0.0482\ \mathrm{mJ/(mol\cdot K^4)}$, $\Theta_\mathrm{D} \approx 343\ \mathrm{K}$, $m^*_\text{열}/m_e \approx 1.38$
+
+$x = T^2 = 1, 4, 9, 16$ 에 대해 직선 맞춤을 하면 기울기 $(1.466 - 0.743)/15 = 0.0482$, 절편 $0.743 - 0.0482 = 0.695$. $\Theta_\mathrm{D} = (12\pi^4R/5\beta)^{1/3} = [12(97.41)(8.314)/(5\times4.82\times10^{-5})]^{1/3} = 343\ \mathrm{K}$. $m^*/m_e = 0.695/0.502 = 1.38$.
+
+</details>
+
+**13.** (1) 드루데 전도도의 실수부를 적분해 합 규칙 $\int_0^\infty\mathrm{Re}\,\sigma(\omega)\,d\omega = \pi ne^2/2m_e$ 를 보이고, 이것을 $\omega_p$ 로 쓰시오. (2) 어떤 금속의 적외선 측정에서 드루데 봉우리 넓이가 $1.6\times10^{22}\ \mathrm{S/(m\cdot s)}$ 로 나왔다면 $n/m^*$ 에서 $m^* = m_e$ 일 때의 $n$ 을 구하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $\pi\varepsilon_0\omega_p^2/2$ (2) $n \approx 3.6\times10^{28}\ \mathrm{m^{-3}}$
+
+(1) $\int_0^\infty\dfrac{\sigma_0\,d\omega}{1 + \omega^2\tau^2} = \dfrac{\sigma_0}{\tau}\cdot\dfrac{\pi}{2} = \dfrac{\pi ne^2}{2m_e}$ ($\sigma_0 = ne^2\tau/m_e$, $\int_0^\infty dx/(1 + x^2) = \pi/2$). $\omega_p^2 = ne^2/\varepsilon_0m_e$ 이므로 $\pi\varepsilon_0\omega_p^2/2$ 이다. $\tau$ 가 지워져 순도·온도와 무관하다.
+(2) $n = 2m_e(\text{넓이})/\pi e^2 = 2(9.109\times10^{-31})(1.6\times10^{22})/[\pi(1.602\times10^{-19})^2] = 3.6\times10^{28}\ \mathrm{m^{-3}}$.
+
+</details>
+
+**14.** 세슘 광음극($W \approx 2.1\ \mathrm{eV}$)과 은 수집판($W \approx 4.3\ \mathrm{eV}$)으로 된 광전관에 250 nm 빛을 비춘다. (1) 방출 전자의 최대 운동 에너지, (2) 접촉 전위차, (3) 전압계로 잰 정지 전압(수집판을 음극보다 낮게 두는 전압)을 구하시오. (4) 수집판을 일함수 5.1 eV 인 금으로 바꾸면 (3) 은 어떻게 되는가?
+
+<!-- 그림 요청: 문제 14 의 광전관 개략도. 왼쪽에 세슘 광음극(W ≈ 2.1 eV 표기), 오른쪽에 은 수집판(W ≈ 4.3 eV 표기), 두 전극을 잇는 바깥 회로에 가변 전원과 전압계·전류계. 음극에 250 nm 빛이 비친다. 에너지 준위나 진공 준위의 어긋남은 그리지 않는다. -->
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) 2.86 eV (2) 2.2 V (3) 0.66 V (4) 정지 전압이 없다 — 0.14 V 의 가속 전압을 걸어야 전류가 흐르기 시작한다.
+
+(1) $h\nu = 1240/250 = 4.96\ \mathrm{eV}$, $4.96 - 2.1 = 2.86\ \mathrm{eV}$. (2) $(4.3 - 2.1)/e = 2.2\ \mathrm{V}$, 음극 쪽 표면이 높은 전위. (3) 예제 12 처럼 $eV_r = h\nu - W_\text{수집판} = 4.96 - 4.3 = 0.66\ \mathrm{V}$. (4) $4.96 - 5.1 = -0.14\ \mathrm{V}$. 최대 운동 에너지가 2.86 eV 인 전자도 수집판 앞의 높은 진공 준위를 넘지 못하므로, 바깥 전원으로 0.14 V 이상 끌어 주어야 한다.
+
+</details>
+
+**15.** 블로흐–그뤼나이젠 식의 무차원 함수 $F(t) = t^5\int_0^{1/t}\frac{x^5\,dx}{(e^x - 1)(1 - e^{-x})}$ ($t = T/\Theta_R$)에 대해 (1) $t \gg 1$ 에서 $F \approx t/4$ 임을 보이시오. (2) $t \ll 1$ 에서 $F \approx 124.4\,t^5$ 이다. 이 두 근사로 $F(0.05)/F(2)$ 를 어림하고, 수치값 $F(2) = 0.493$, $F(0.05) = 3.89\times10^{-5}$ 과 비교하시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) 풀이 참조 (2) 근사 비 $7.8\times10^{-5}$, 수치 비 $7.9\times10^{-5}$
+
+(1) $x \ll 1$ 에서 $(e^x - 1)(1 - e^{-x}) \approx x\cdot x = x^2$ 이므로 피적분 함수는 $x^3$, 적분은 $(1/t)^4/4$, $F \approx t^5/4t^4 = t/4$.
+(2) $F(2) \approx 0.5$, $F(0.05) \approx 124.4\times(0.05)^5 = 3.89\times10^{-5}$, 비 $7.8\times10^{-5}$. 수치값의 비는 $3.89\times10^{-5}/0.493 = 7.9\times10^{-5}$ 로, 두 극한 근사가 각 영역에서 잘 맞는다. 온도를 40 배 낮추면 포논 몫이 1 만분의 1 이하로 줄어든다.
+
+</details>
+
+### 도전
+
+**16.** 전자(밀도 $n_e$, 이동도 $\mu_e$)와 양전하 운반자(밀도 $n_h$, 이동도 $\mu_h$)가 함께 있는 금속을 생각한다. 두 운반자는 각각 드루데 방정식을 따르고 전류는 더해진다. (1) 각 운반자의 전도도 텐서를 쓰고 더한 뒤 역행렬로 비저항 텐서를 구하는 방법을 설명하시오. (2) 약한 장과 센 장의 홀 계수가 각각
+$R_\mathrm{H}(0) = \dfrac{n_h\mu_h^2 - n_e\mu_e^2}{e(n_h\mu_h + n_e\mu_e)^2}$, $R_\mathrm{H}(\infty) = \dfrac{1}{(n_h - n_e)e}$
+임을 확인하시오. (3) 이 계에 자기 저항이 생기는 까닭을 설명하고, 알루미늄의 센 장 홀 계수가 약 $+1/(n_ae)$ 라는 사실의 뜻을 쓰시오.
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) 전자: $\sigma^{(e)} = \dfrac{n_ee\mu_e}{1 + b_e^2}\begin{pmatrix} 1 & -b_e \\ b_e & 1 \end{pmatrix}$, 양전하: $\sigma^{(h)} = \dfrac{n_he\mu_h}{1 + b_h^2}\begin{pmatrix} 1 & b_h \\ -b_h & 1 \end{pmatrix}$ ($b = \mu B$). 더한 텐서를 디딤돌 2 의 공식으로 뒤집고 $R_\mathrm{H} = \rho_{yx}/B$.
+(2) $B \to 0$ 에서 비대각 성분을 $B$ 의 1 차까지 전개하면 $R_\mathrm{H}(0)$, $B \to \infty$ 에서 $\sigma_{xy} \to (n_h - n_e)e/B$ 가 $\sigma_{xx} \propto 1/B^2$ 보다 우세해져 $R_\mathrm{H} \to 1/(n_h - n_e)e$.
+(3) $\rho_{xx}(B) - \rho_{xx}(0) = \dfrac{B^2n_en_h\mu_e\mu_h(\mu_e + \mu_h)^2}{e(n_e\mu_e + n_h\mu_h)\big[(n_e\mu_e + n_h\mu_h)^2 + B^2\mu_e^2\mu_h^2(n_h - n_e)^2\big]} > 0$.
+한 홀 전기장이 속도가 다른 두 무리의 로런츠 힘을 함께 지울 수 없어 각 무리가 비스듬히 흘러 세로 저항이 커진다. $n_h \neq n_e$ 이면 센 장에서 포화하고, $n_h = n_e$ (보상된 금속)이면 $B^2$ 로 끝없이 커진다. 알루미늄의 센 장 값 $+1/(n_ae)$ 는 $n_h - n_e = n_a$, 곧 원자당 '양공 1 개'만큼 양전하 운반자가 많다는 뜻으로 자유 전자 모형(원자당 전자 3 개, $-1/3n_ae$)과 부호·크기가 다르다. 띠 구조가 필요하다(「에너지띠」).
+
+**채점 포인트** ① 두 텐서를 더한 뒤 뒤집음(비저항을 더하지 않음) ② 두 극한의 홀 계수 ③ 자기 저항의 원인과 보상·비보상의 차이 ④ 알루미늄 자료의 해석
+
+</details>
+
+**17.** 칼륨의 적외선(0.5~2 eV) 반사율을 정밀하게 쟀더니 흡수율 $1 - R$ 이 진동수에 거의 무관한 0.0080 이었다(모의 자료). (1) 드루데 모형에서 $1/\tau \ll \omega \ll \omega_p$ 일 때 $1 - R \approx 2/\omega_p\tau$ 임을 보이시오. (2) 이 자료로 광학 이완 시간을 구하고 직류 값(0 ℃, $4.2\times10^{-14}\ \mathrm{s}$)과 비교하시오. (3) 실험을 상온 대신 4 K 에서 하면 흡수율이 직류 저항처럼 수천 배 줄어들 것이라 예상한 학생이 있다. 무엇을 놓쳤는가?
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) 풀이 참조 (2) $\tau \approx 3.7\times10^{-14}\ \mathrm{s}$, 직류 값과 약 10 % 안에서 맞음 (3) 이상 표피 효과와 그 밖의 흡수
+
+(1) $\varepsilon_\mathrm{r} \approx -a^2 + ib$ ($a = \omega_p/\omega \gg 1$, $b = \omega_p^2/\omega^3\tau \ll a^2$)이면 $\tilde n \approx ia + b/2a$. $1 - R = 4\,\mathrm{Re}\,\tilde n/[(1 + \mathrm{Re}\,\tilde n)^2 + (\mathrm{Im}\,\tilde n)^2] \approx 4(b/2a)/a^2 = 2b/a^3 = 2/\omega_p\tau$.
+(2) $\omega_p\tau = 2/0.0080 = 250$, $\omega_p = 6.67\times10^{15}\ \mathrm{s^{-1}}$ 이므로 $\tau = 3.7\times10^{-14}\ \mathrm{s}$.
+(3) 4 K 의 순수 칼륨은 자유 거리가 수 μm 이상이 되어 침투 길이 $c/\omega_p \approx 45\ \mathrm{nm}$ 보다 훨씬 길다. 그러면 국소 옴 법칙이 깨지고(이상 표피 효과) 표면 산란·띠 사이 흡수 같은 다른 몫이 흡수를 정해, 흡수율은 직류 저항만큼 줄지 않는다.
+
+**채점 포인트** ① 복소 굴절률의 전개와 $2/\omega_p\tau$ ② 수치로 $\tau$ 를 얻고 직류 값과 비교 ③ $\ell \gg \delta$ 일 때 드루데 국소 응답이 깨짐을 지적
+
+</details>
+
+**18. [실험 설계·오류 찾기]** 일함수 4.50 eV 인 텅스텐 필라멘트의 열전자 전류 밀도를 2000, 2200, 2400, 2600 K 에서 재었다(모의 자료: 0.00133, 0.0173, 0.149, 0.930 A/cm²). (1) 한 학생이 $\ln J$ 를 $1/T$ 에 대해 그린 직선의 기울기로 일함수를 구해 약 4.89 eV 를 얻었다. 무엇이 잘못되었는지 설명하고, 바른 그래프와 그 결과를 쓰시오. (2) 바른 그래프의 절편에서 얻은 앞 인수를 $A_0$ 와 비교하시오. (3) 학생의 오차가 대략 $2k_\mathrm{B}\bar T$ 임을 보이시오.
+
+<!-- 그림 요청: 문제 18 의 자료 그래프. 가로축 10⁴/T (3.8~5.0 K⁻¹), 세로축 ln(J/(A/cm²)) (−7~0), 네 자료점(2000, 2200, 2400, 2600 K)만 찍고 맞춤 직선이나 기울기 값은 그리지 않는다. -->
+
+<details>
+<summary>정답 및 해설</summary>
+
+**정답** (1) $\ln(J/T^2)$ 를 $1/T$ 에 대해 그려야 하며, 기울기에서 $W = 4.50\ \mathrm{eV}$ (2) 약 $72\ \mathrm{A/(cm^2\cdot K^2)}$, $A_0$ 의 약 0.6 배 (3) 풀이 참조
+
+(1) $\ln J = \ln A + 2\ln T - W/k_\mathrm{B}T$ 이다. $\ln J$ 를 $1/T$ 에 대해 그리면 $2\ln T$ 항도 기울기에 섞인다. $\ln(J/T^2)$ 로 그리면 정확히 기울기 $-W/k_\mathrm{B}$ 인 직선이 되어 $W = 4.50\ \mathrm{eV}$.
+(2) 절편 $\ln A$ 에서 $A \approx 72\ \mathrm{A/(cm^2\cdot K^2)}$, $A_0 = 120\ \mathrm{A/(cm^2\cdot K^2)}$ 의 0.6 배. 표면 반사와 일함수의 온도 의존이 앞 인수를 줄인다.
+(3) $d(2\ln T)/d(1/T) = -2T$ 이므로 겉보기 기울기는 $-(W + 2k_\mathrm{B}\bar T)/k_\mathrm{B}$. $2k_\mathrm{B}(2300\ \mathrm{K}) = 0.40\ \mathrm{eV}$ 로 학생의 값 4.89 eV 와 참값의 차이와 맞는다.
+
+**채점 포인트** ① $T^2$ 인수를 빠뜨린 오류 지적 ② 바른 그래프로 $W$ 와 $A$ 계산 ③ 오차가 $2k_\mathrm{B}\bar T$ 임을 미분으로 보임
+
+</details>
+
+---
+
+## 📝 한눈에 정리
+
+### 핵심 요약
+
+- **드루데 모형**: 독립·자유 전자가 확률 $dt/\tau$ 로 충돌해 기억을 잃는다. 평균 운동은 $d\mathbf{p}/dt = -\mathbf{p}/\tau + \mathbf{f}$, 직류 전도도 $\sigma_0 = ne^2\tau/m_e$.
+- **교류 전도도** $\sigma(\omega) = \sigma_0/(1 - i\omega\tau)$ (시간 약속 $e^{-i\omega t}$). $\omega\tau \gg 1$ 이면 관성만 남아 흡수가 사라진다. 실수부의 넓이는 $\pi ne^2/2m_e$.
+- **홀 효과**: $R_\mathrm{H} = -1/ne$, 세로 비저항은 $B$ 에 무관(자기 저항 0). 실제 금속의 양의 홀 계수와 자기 저항은 모형의 한계이다.
+- **유전 함수** $\varepsilon_\mathrm{r} = 1 - \omega_p^2/(\omega^2 + i\omega/\tau)$: $\omega < \omega_p$ 에서 반사(흡수 약 $2/\omega_p\tau$), $\omega > \omega_p$ 에서 투명. 가시광선 침투 길이 $\approx c/\omega_p$, 플라스몬 에너지 $\hbar\omega_p$.
+- **비데만–프란츠**: 드루데는 열용량(약 100 배 과대)과 속력 제곱(약 100 배 과소)의 상쇄로 $L$ 을 거의 맞혔고, 조머펠트는 $L = (\pi^2/3)(k_\mathrm{B}/e)^2 = 2.44\times10^{-8}\ \mathrm{W\cdot\Omega/K^2}$ 를 얻었다.
+- **조머펠트 모형**: 페르미 구, $k_\mathrm{F}r_s = 1.92$, $\varepsilon_\mathrm{F} = 50.1\ \mathrm{eV}/(r_s/a_0)^2$, $T_\mathrm{F} \sim 10^4\sim10^5\ \mathrm{K}$, $v_\mathrm{F} \sim 10^6\ \mathrm{m/s}$.
+- **전자 열용량** $\gamma T$, $\gamma_\text{실측}/\gamma_\text{자유} = m^*_\text{열}/m_e$ 는 단순 금속에서 1~2, 무거운 페르미온에서 수백 이상.
+- **수송은 페르미 면의 일**: 페르미 구가 $eE\tau/\hbar$ 만큼 밀리고, $\ell = v_\mathrm{F}\tau$ 는 상온에서 원자 간격의 수십~백여 배, 저온 순수 금속에서 수만 배.
+- **매티슨 규칙** $\rho = \rho_0 + \rho_\text{포논}(T)$, 포논 몫은 고온 $\propto T$, 저온 $\propto T^5$. 순도는 RRR 로 나타낸다.
+- **일함수**와 **열전자 방출** $J = A_0T^2e^{-W/k_\mathrm{B}T}$, 접촉한 금속은 페르미 준위가 같아지고 진공 준위가 $(W_2 - W_1)$ 만큼 어긋난다.
+
+| 주요 식 | 쓰임 |
+|---|---|
+| $\sigma(\omega) = \dfrac{ne^2\tau/m_e}{1 - i\omega\tau}$ | 직류·교류 전도 |
+| $R_\mathrm{H} = -1/ne$, $\omega_c\tau = eB\tau/m_e$ | 홀 효과, 센 장의 기준 |
+| $\varepsilon_\mathrm{r} = 1 - \dfrac{\omega_p^2}{\omega^2 + i\omega/\tau}$, $\omega_p^2 = \dfrac{ne^2}{\varepsilon_0m_e}$ | 금속의 광학, 플라스마 끝 |
+| $L = \dfrac{\kappa}{\sigma T} = \dfrac{\pi^2}{3}\Big(\dfrac{k_\mathrm{B}}{e}\Big)^2$ | 비데만–프란츠 법칙 |
+| $k_\mathrm{F} = (3\pi^2n)^{1/3}$, $\varepsilon_\mathrm{F} = \hbar^2k_\mathrm{F}^2/2m_e$ | 페르미 구 |
+| $C/T = \gamma + \beta T^2$ | 열적 유효 질량, 디바이 온도 |
+| $\sigma = e^2\tau v_\mathrm{F}^2g(\varepsilon_\mathrm{F})/3V$, $\ell = v_\mathrm{F}\tau$ | 페르미 면의 수송 |
+| $J = A_0T^2e^{-W/k_\mathrm{B}T}$, $A_0 = 4\pi m_eek_\mathrm{B}^2/h^3$ | 열전자 방출 |
+
+### 핵심 용어
+
+| 용어 | 뜻 |
+|---|---|
+| 드루데 모형 | 전도 전자를 충돌하는 고전 기체로 보는 금속 모형 |
+| 이완 시간(완화 시간) $\tau$ | 충돌 사이의 평균 시간, 운동 방정식의 마찰 항을 정한다 |
+| 떠밀림 속도 | 전기장 속 전자 무리의 평균 속도, $-e\mathbf{E}\tau/m_e$ |
+| 홀 계수 | $E_y/(J_xB)$, 자유 전자 모형에서 $-1/ne$ |
+| 자기 저항 | 자기장 때문에 세로 비저항이 변하는 현상 |
+| 플라스마 진동수 | $\omega_p = \sqrt{ne^2/\varepsilon_0m_e}$, 금속이 투명해지기 시작하는 진동수 |
+| 플라스몬 | 전자 기체의 세로 집단 진동을 양자화한 것 |
+| 표피 깊이 | 금속 속에서 전자기장의 진폭이 $1/e$ 로 줄어드는 거리 |
+| 비데만–프란츠 법칙 | 금속의 $\kappa/\sigma T$ 가 일정한 로런츠 수라는 법칙 |
+| 페르미 구·페르미 면 | 절대 영도에서 전자가 채운 $\mathbf{k}$ 공간의 공과 그 표면 |
+| $r_s$ | 전자 하나가 차지하는 부피와 같은 구의 반지름 |
+| 열적 유효 질량 | 실측 전자 열용량 계수를 자유 전자값으로 나눈 질량 비 |
+| 무거운 페르미온 | 전자 열용량 계수가 보통 금속의 수백 배 이상인 계 |
+| 매티슨 규칙 | 서로 독립인 산란의 비저항 몫이 더해진다는 규칙 |
+| 잔류 저항비(RRR) | $\rho(300\ \mathrm{K})/\rho(4.2\ \mathrm{K})$, 금속의 순도 지표 |
+| 일함수 | 페르미 준위의 전자를 진공으로 꺼내는 최소 에너지 $W$ |
+| 리처드슨–더시먼 식 | 열전자 방출 전류 $J = A_0T^2e^{-W/k_\mathrm{B}T}$ |
+| 접촉 전위차 | 접촉한 두 금속의 표면 사이에 생기는 $(W_2 - W_1)/e$ 의 전위차 |
+
+### 다음 단원으로
+
+자유 전자 모형은 이온을 지우고도 금속의 전도, 광택, 열전도, 열용량의 크기를 놀랍도록 잘 설명했다. 그러나 양의 홀 계수, 자기 저항, 절연체의 존재, 그리고 '전자가 왜 이온에 부딪히지 않는가'라는 질문에는 답하지 못했다. 다음 단원 「에너지띠」에서는 지웠던 주기 퍼텐셜을 되살린다. 블로흐 정리로 완전한 격자 속의 전자가 흩어지지 않음을 보이고, 브릴루앙 영역 경계에서 열리는 띠틈으로 금속·절연체·반도체를 가르며, 띠의 꼭대기 근처 전자가 양공처럼 행동해 홀 계수의 부호를 뒤집는 까닭을 유효 질량으로 설명한다.
