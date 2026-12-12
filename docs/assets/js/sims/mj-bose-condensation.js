@@ -32,7 +32,7 @@ Sims.register('mj-bose-condensation', {
     }
     // 보스 함수 g_s(e^(−a)), a ≥ 0
     function gser(s, z) { var sum = 0, zk = 1; for (var k = 1; k < 400; k++) { zk *= z; var t = zk / Math.pow(k, s); sum += t; if (t < 1e-15) break; } return sum; }
-    function g32(a) { if (a > 0.5) return gser(1.5, Math.exp(-a)); return -3.5449077018 * Math.sqrt(a) + Z32 + 1.4603545088 * a - 0.2078862250 * a * a / 2 + 0.0254852019 * a * a * a / 6 - 0.0050556 * a * a * a * a / 24; }
+    function g32(a) { if (a > 0.5) return gser(1.5, Math.exp(-a)); return -3.5449077018 * Math.sqrt(a) + Z32 + 1.4603545088 * a - 0.2078862250 * a * a / 2 + 0.0254852019 * a * a * a / 6 + 0.0085169 * a * a * a * a / 24; }
     function g3(a) { if (a > 1) return gser(3, Math.exp(-a)); if (a === 0) return Z3; return Z3 - 1.6449340668 * a + a * a / 2 * (1.5 - Math.log(a)) + a * a * a / 12 - a * a * a * a / 288; }
     function gs(a) { return st.trap ? g3(a) : g32(a); }
     var p = function () { return st.trap ? 3 : 1.5; }, Zs = function () { return st.trap ? Z3 : Z32; };
@@ -61,7 +61,7 @@ Sims.register('mj-bose-condensation', {
       var Ymax = Math.log10(1 + 5), Ymin = -Math.log10(1 + 1e5);
       var yz = P1.y + 8 + (P1.h - 16) * 0.42, EY = function (E) { if (E >= 0) return yz - Math.min(E, 4.6) / 4.6 * (yz - P1.y - 8); return yz + Math.log10(1 - E) / 5 * (P1.y + P1.h - 8 - yz); };
       ctx.font = '11px ' + Tk.fontMono; ctx.fillStyle = Tk.figMuted; ctx.textAlign = 'right'; ctx.strokeStyle = Tk.rule; ctx.lineWidth = 1;
-      [4, 3, 2, 1, 0, -1, -10, -100, -1000, -1e4, -1e5].forEach(function (E) { var y = EY(E); ctx.beginPath(); ctx.moveTo(P1.x, y); ctx.lineTo(P1.x + P1.w, y); ctx.stroke(); ctx.fillText(E <= -1000 ? '−1e' + Math.round(Math.log10(-E)) : String(E).replace('-', '−'), P1.x - 4, y + 4); });
+      [4, 3, 2, 1, 0, -10, -100, -1000, -1e4, -1e5].forEach(function (E) { var y = EY(E); ctx.beginPath(); ctx.moveTo(P1.x, y); ctx.lineTo(P1.x + P1.w, y); ctx.stroke(); ctx.fillText(E <= -1000 ? '−1e' + Math.round(Math.log10(-E)) : String(E).replace('-', '−'), P1.x - 4, y + 4); });
       var bx0 = P1.x + 34, bwm = P1.w - 44, lmax = Math.log10(N) + 0.3, lmin = -2;
       var BW = function (n) { return n <= 0.01 ? 0 : (Math.log10(n) - lmin) / (lmax - lmin) * bwm; };
       LEV().forEach(function (L) {
@@ -73,14 +73,15 @@ Sims.register('mj-bose-condensation', {
         if (L[0] !== 0) { ctx.strokeStyle = Tk.figBlue; ctx.lineWidth = 1; ctx.strokeRect(bx0, y - 5, BW(n), 10); }
         ctx.fillStyle = Tk.figInk; ctx.font = '11px ' + Tk.fontBody; ctx.textAlign = 'left';
         var lab = (n >= 1e4 ? n.toExponential(1) : n >= 10 ? n.toFixed(0) : n.toFixed(2)) + (L[0] === 0 ? ' = N₀' : ' (×' + L[1] + ')');
-        var lx = bx0 + BW(n) + 4, over = lx > P1.x + P1.w - 74; ctx.fillText(lab, over ? bx0 + 2 : lx, over ? y - 8 : y + 4);
+        var lx = bx0 + BW(n) + 4, over = lx > P1.x + P1.w - 74; ctx.fillText(lab, over ? bx0 + 2 : lx, over ? y + 17 : y + 4);
       });
       var muE = -S.a * t / e1; // μ/ε₁
       var ym = EY(Math.max(muE, -1e5));
       ctx.strokeStyle = Tk.figRed; ctx.lineWidth = 2; ctx.setLineDash([6, 4]); ctx.beginPath(); ctx.moveTo(P1.x, ym); ctx.lineTo(P1.x + P1.w, ym); ctx.stroke(); ctx.setLineDash([]);
       ctx.fillStyle = Tk.figRed; ctx.font = '12px ' + Tk.fontBody; ctx.textAlign = 'right';
-      ctx.fillText('μ = ' + (Math.abs(muE) < 0.01 ? muE.toExponential(1) : muE.toPrecision(3)) + ' ε₁' + (muE < -1e5 ? ' (화면 아래)' : ''), P1.x + P1.w - 4, ym + 15);
+      ctx.fillText('μ = ' + (Math.abs(muE) < 0.01 ? muE.toExponential(1) : muE.toPrecision(3)) + ' ε₁' + (muE < -1e5 ? ' (화면 아래)' : ''), P1.x + P1.w - 4, ym + (muE > -1 ? 31 : 15));
       ctx.fillStyle = Tk.figMuted; ctx.textAlign = 'left'; ctx.font = '11px ' + Tk.fontBody;
+      ctx.fillText('세로: 0 위 선형, 0 아래 로그 눈금', P1.x + 4, P1.y + P1.h - 20);
       ctx.fillText('막대 길이: 채움수(로그). ε₁ = ' + (e1 < 0.01 ? e1.toExponential(2) : e1.toFixed(3)) + ' k_BT_c', P1.x + 4, P1.y + P1.h - 6);
       // ── 곡선
       frame(Tk, P2, 'N₀/N (보라)과 μ/k_BT_c (빨강) 대 T/T_c');
@@ -100,15 +101,15 @@ Sims.register('mj-bose-condensation', {
       // ── 넓이와 막대
       frame(Tk, P3, 'g(ε)n̄(ε): 넓이 = N_ex/N, 막대 = N₀/N');
       var sp = st.trap ? 0.42 : 0.62, A = { x: P3.x + 34, y: P3.y + 8, w: P3.w * sp - 40, h: P3.h - 36 };
-      var EX = function (e) { return A.x + e / 5 * A.w; };
+      var Em = 5 * Math.max(1, Math.ceil(t - 1e-9)), EX = function (e) { return A.x + e / Em * A.w; };
       var dens = function (e) { var x = e / t; var nb = 1 / Math.expm1(S.a + x); return (st.trap ? e * e / (2 * Z3) : Math.sqrt(e) / (0.886226925 * Z32)) * nb; };
-      var ymax = 0; for (i = 1; i <= 100; i++) ymax = Math.max(ymax, dens(5 * i / 100)); ymax = Math.max(ymax * 1.1, 0.4);
+      var ymax = 0; for (i = 1; i <= 100; i++) ymax = Math.max(ymax, dens(Em * i / 100)); ymax = Math.max(ymax * 1.1, 0.4);
       var EYd = function (v) { return A.y + A.h - Math.min(v / ymax, 1) * A.h; };
-      var pts = [[EX(0), EYd(0)]]; for (i = 1; i <= 120; i++) { var e = 5 * i / 120; pts.push([EX(e), EYd(dens(e))]); } pts.push([EX(5), EYd(0)]);
+      var pts = [[EX(0), EYd(0)]]; for (i = 1; i <= 120; i++) { var e = Em * i / 120; pts.push([EX(e), EYd(dens(e))]); } pts.push([EX(Em), EYd(0)]);
       ctx.fillStyle = Tk.figSoftTeal; ctx.beginPath(); pts.forEach(function (q, k) { if (k) ctx.lineTo(q[0], q[1]); else ctx.moveTo(q[0], q[1]); }); ctx.closePath(); ctx.fill();
       line(pts.slice(1, -1), Tk.figTeal, 2);
       ctx.strokeStyle = Tk.figLine; ctx.lineWidth = 1; ctx.strokeRect(A.x, A.y, A.w, A.h);
-      ctx.fillStyle = Tk.figMuted; ctx.font = '11px ' + Tk.fontMono; ctx.textAlign = 'center'; [0, 1, 2, 3, 4, 5].forEach(function (v) { ctx.fillText(String(v), EX(v), A.y + A.h + 13); });
+      ctx.fillStyle = Tk.figMuted; ctx.font = '11px ' + Tk.fontMono; ctx.textAlign = 'center'; [0, 1, 2, 3, 4, 5].forEach(function (v) { ctx.fillText(String(v * Em / 5), EX(v * Em / 5), A.y + A.h + 13); });
       ctx.fillStyle = Tk.figInk; ctx.font = '11px ' + Tk.fontBody; ctx.fillText('ε/k_BT_c', A.x + A.w / 2, A.y + A.h + 27);
       // 쌓은 막대
       var bxx = A.x + A.w + 26, bww = 26, BY = function (v) { return A.y + A.h - v * A.h; };

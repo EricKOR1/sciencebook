@@ -35,7 +35,7 @@ Sims.register('mj-debye-einstein-heat-capacity', {
       if (i < 0) { draw(); return; }
       var th = MATS[i][1], t = st.T / st.thD;
       st.thD = th; sD.input.value = lg(th);
-      sD.set(lg(th));
+      sD.set(lg(th)); st.thD = th;
       if (i === 5) { st.lock = false; lockB.setAttribute('aria-pressed', 'false'); sE.set(lg(157)); st.T = 40; }
       else { st.lock = true; lockB.setAttribute('aria-pressed', 'true'); sE.set(lg(0.775 * th)); st.T = Math.min(t, 1.5) * th; }
       sT.set(st.T / st.thD);
@@ -64,7 +64,7 @@ Sims.register('mj-debye-einstein-heat-capacity', {
       var Tk = api.tokens(), w = cv.w, h = cv.h, nar = w < 640;
       ctx.clearRect(0, 0, w, h);
       var P1, P2, P3, P4;
-      if (nar) { var ph = (h - 150) / 4; P1 = { x: 46, y: 20, w: w - 58, h: ph }; P2 = { x: 46, y: P1.y + ph + 42, w: w - 58, h: ph }; P3 = { x: 46, y: P2.y + ph + 42, w: w - 58, h: ph * 0.95 }; P4 = { x: 46, y: P3.y + ph + 40, w: w - 58, h: ph * 0.85 }; }
+      if (nar) { var ph = (h - 150) / 4; P1 = { x: 46, y: 20, w: w - 58, h: ph }; P2 = { x: 46, y: P1.y + ph + 50, w: w - 58, h: ph }; P3 = { x: 46, y: P2.y + ph + 42, w: w - 58, h: ph * 0.95 }; P4 = { x: 46, y: P3.y + ph + 40, w: w - 58, h: ph * 0.85 }; }
       else { var lw = w * 0.6; P1 = { x: 50, y: 22, w: lw - 64, h: h * 0.44 }; P2 = { x: 50, y: h * 0.44 + 80, w: lw - 64, h: h * 0.56 - 110 }; P3 = { x: lw + 20, y: 22, w: w - lw - 32, h: h * 0.44 }; P4 = { x: lw + 20, y: h * 0.44 + 80, w: w - lw - 32, h: h * 0.56 - 110 }; }
       topBox = P1;
       var th = st.thD, tE = st.thE, T = st.T, Tmax = 1.5 * th;
@@ -132,9 +132,10 @@ Sims.register('mj-debye-einstein-heat-capacity', {
         ctx.strokeStyle = Tk.figLine; ctx.lineWidth = 1; ctx.strokeRect(P4.x + 6, y + 17, bw, bh);
         ctx.fillStyle = b[2]; ctx.fillRect(P4.x + 6, y + 17, Math.min(val / 1.2, 1) * bw, bh);
       });
-      ctx.fillStyle = Tk.figMuted; ctx.font = '11px ' + Tk.fontBody; ctx.textAlign = 'right'; ctx.fillText('막대 끝 = 1.2', P4.x + P4.w - 4, P4.y + P4.h - 4);
+      ctx.fillStyle = Tk.figMuted; ctx.font = '11px ' + Tk.fontBody; ctx.textAlign = 'right'; ctx.fillText('막대 끝 = 1.2', P4.x + P4.w, P4.y - 6);
       var cd0 = R3 * debye(T, th), ce0 = R3 * einst(T, tE), c30 = 1944 * Math.pow(T / th, 3);
-      rC.set(cd0.toFixed(cd0 < 1 ? 3 : 2) + ' · ' + ce0.toFixed(ce0 < 1 ? 3 : 2) + ' · ' + (c30 < 1000 ? c30.toFixed(c30 < 1 ? 3 : 1) : '>1000') + ' J/(mol·K)');
+      var fm = function (c) { return c === 0 ? '0' : c < 1e-3 ? c.toExponential(1) : c.toFixed(c < 1 ? 3 : 2); };
+      rC.set(fm(cd0) + ' · ' + fm(ce0) + ' · ' + (c30 < 1000 ? (c30 < 1 ? fm(c30) : c30.toFixed(1)) : '>1000') + ' J/(mol·K)');
       rF.set((cd0 / R3).toFixed(3) + ' (T/θ_D = ' + (T / th).toFixed(3) + ')');
     }
     api.onResize(draw);
