@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 310" role="img" aria-labelledby="t-tstat-8-johnson-noise d-tstat-8-johnson-noise">
+  <title id="t-tstat-8-johnson-noise">그림 열·통계물리학 8-9 존슨 잡음의 등가 회로와 스펙트럼</title>
+  <desc id="d-tstat-8-johnson-noise">(가) 온도 T의 저항기(점선 상자)를 잡음 없는 저항 R과 무작위 전압원 V_n(t)의 직렬로 보고 축전기 C에 이은 회로. 등분배로 축전기 전압의 요동은 ⟨V_C²⟩ = k_BT/C이다. (나) 한쪽 스펙트럼 밀도는 진동수에 무관한 4k_BTR(hf ≪ k_BT 범위)이고, 폭 Δf의 띠에 든 몫이 넓이 4k_BTRΔf이다.</desc>
+  <style>
+    .tstat-8-johnson-noise-sink{fill:none;stroke:var(--fig-ink)}
+    .tstat-8-johnson-noise-fink{fill:var(--fig-ink);stroke:none}
+    .tstat-8-johnson-noise-tink{fill:var(--fig-ink)}
+    .tstat-8-johnson-noise-smuted{fill:none;stroke:var(--fig-muted)}
+    .tstat-8-johnson-noise-fmuted{fill:var(--fig-muted);stroke:none}
+    .tstat-8-johnson-noise-tmuted{fill:var(--fig-muted)}
+    .tstat-8-johnson-noise-sline{fill:none;stroke:var(--fig-line)}
+    .tstat-8-johnson-noise-fline{fill:var(--fig-line);stroke:none}
+    .tstat-8-johnson-noise-tline{fill:var(--fig-line)}
+    .tstat-8-johnson-noise-sblue{fill:none;stroke:var(--fig-blue)}
+    .tstat-8-johnson-noise-fblue{fill:var(--fig-blue);stroke:none}
+    .tstat-8-johnson-noise-tblue{fill:var(--fig-blue)}
+    .tstat-8-johnson-noise-sred{fill:none;stroke:var(--fig-red)}
+    .tstat-8-johnson-noise-fred{fill:var(--fig-red);stroke:none}
+    .tstat-8-johnson-noise-tred{fill:var(--fig-red)}
+    .tstat-8-johnson-noise-sgreen{fill:none;stroke:var(--fig-green)}
+    .tstat-8-johnson-noise-fgreen{fill:var(--fig-green);stroke:none}
+    .tstat-8-johnson-noise-tgreen{fill:var(--fig-green)}
+    .tstat-8-johnson-noise-samber{fill:none;stroke:var(--fig-amber)}
+    .tstat-8-johnson-noise-famber{fill:var(--fig-amber);stroke:none}
+    .tstat-8-johnson-noise-tamber{fill:var(--fig-amber)}
+    .tstat-8-johnson-noise-sviolet{fill:none;stroke:var(--fig-violet)}
+    .tstat-8-johnson-noise-fviolet{fill:var(--fig-violet);stroke:none}
+    .tstat-8-johnson-noise-tviolet{fill:var(--fig-violet)}
+    .tstat-8-johnson-noise-steal{fill:none;stroke:var(--fig-teal)}
+    .tstat-8-johnson-noise-fteal{fill:var(--fig-teal);stroke:none}
+    .tstat-8-johnson-noise-tteal{fill:var(--fig-teal)}
+    .tstat-8-johnson-noise-saccent{fill:none;stroke:var(--fig-accent)}
+    .tstat-8-johnson-noise-faccent{fill:var(--fig-accent);stroke:none}
+    .tstat-8-johnson-noise-taccent{fill:var(--fig-accent)}
+    .tstat-8-johnson-noise-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .tstat-8-johnson-noise-fsred{fill:var(--fig-soft-red);stroke:none}
+    .tstat-8-johnson-noise-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .tstat-8-johnson-noise-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .tstat-8-johnson-noise-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .tstat-8-johnson-noise-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .tstat-8-johnson-noise-fpaper{fill:var(--fig-paper)}
+    .tstat-8-johnson-noise-fpanel{fill:var(--fig-panel)}
+    .tstat-8-johnson-noise-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .tstat-8-johnson-noise-it{font-style:italic}
+    .tstat-8-johnson-noise-b{font-weight:600}
+  </style>
+  <rect x="34.0" y="58.0" width="220.0" height="196.0" rx="6" class="tstat-8-johnson-noise-fpanel" style="stroke:var(--fig-muted);stroke-width:1.4;stroke-dasharray:6 4"/>
+  <text x="144.0" y="80.0" class="tstat-8-johnson-noise-tmuted" style="font-size:14px" text-anchor="middle"><tspan style="font-style:normal">온도 </tspan><tspan style="font-style:italic">T</tspan><tspan style="font-style:normal">의 저항기</tspan></text>
+  <line x1="70.0" y1="100.0" x2="104.0" y2="100.0" class="tstat-8-johnson-noise-sink" style="stroke-width:1.8"/>
+  <line x1="200.0" y1="100.0" x2="340.0" y2="100.0" class="tstat-8-johnson-noise-sink" style="stroke-width:1.8"/>
+  <polyline points="104.0,100.0 108.0,100.0 115.3,109.0 122.7,91.0 130.0,109.0 137.3,91.0 144.7,109.0 152.0,91.0 159.3,109.0 166.7,91.0 174.0,109.0 181.3,91.0 188.7,109.0 196.0,100.0 200.0,100.0" class="tstat-8-johnson-noise-sink" style="stroke-width:1.8;stroke-linejoin:round"/>
+  <text x="152.0" y="130.0" class="tstat-8-johnson-noise-tink" style="font-size:14px" text-anchor="middle"><tspan style="font-style:italic">R</tspan><tspan style="font-style:normal"> (잡음 없음)</tspan></text>
+  <line x1="70.0" y1="100.0" x2="70.0" y2="146.0" class="tstat-8-johnson-noise-sink" style="stroke-width:1.8"/>
+  <line x1="70.0" y1="184.0" x2="70.0" y2="230.0" class="tstat-8-johnson-noise-sink" style="stroke-width:1.8"/>
+  <line x1="70.0" y1="230.0" x2="340.0" y2="230.0" class="tstat-8-johnson-noise-sink" style="stroke-width:1.8"/>
+  <circle cx="70.0" cy="165.0" r="19.0" class="tstat-8-johnson-noise-fpaper" style="stroke:var(--fig-ink);stroke-width:1.8"/>
+  <path d="M59,165 q5.5,-9 11,0 t11,0" class="tstat-8-johnson-noise-sink" style="stroke-width:1.6"/>
+  <text x="96.0" y="170.0" class="tstat-8-johnson-noise-tink" style="font-size:15px" text-anchor="start"><tspan style="font-style:italic">V</tspan><tspan dy="4" style="font-size:10px;font-style:normal">n</tspan><tspan dy="-4">​</tspan><tspan style="font-style:normal">(</tspan><tspan style="font-style:italic">t</tspan><tspan style="font-style:normal">)</tspan></text>
+  <line x1="340.0" y1="100.0" x2="340.0" y2="158.0" class="tstat-8-johnson-noise-sink" style="stroke-width:1.8"/>
+  <line x1="340.0" y1="172.0" x2="340.0" y2="230.0" class="tstat-8-johnson-noise-sink" style="stroke-width:1.8"/>
+  <line x1="316.0" y1="158.0" x2="364.0" y2="158.0" class="tstat-8-johnson-noise-sink" style="stroke-width:2.6"/>
+  <line x1="316.0" y1="172.0" x2="364.0" y2="172.0" class="tstat-8-johnson-noise-sink" style="stroke-width:2.6"/>
+  <text x="310.0" y="170.0" class="tstat-8-johnson-noise-tink" style="font-size:15px" text-anchor="end"><tspan style="font-style:italic">C</tspan></text>
+  <text x="372.0" y="160.0" class="tstat-8-johnson-noise-tblue" style="font-size:15px" text-anchor="start"><tspan style="font-style:normal">⟨</tspan><tspan style="font-style:italic">V</tspan><tspan dy="4" style="font-size:10px;font-style:normal">C</tspan><tspan dy="-4">​</tspan><tspan dy="-6" style="font-size:10px;font-style:normal">2</tspan><tspan dy="6">​</tspan><tspan style="font-style:normal">⟩</tspan></text>
+  <text x="372.0" y="182.0" class="tstat-8-johnson-noise-tblue" style="font-size:15px" text-anchor="start"><tspan style="font-style:normal">= </tspan><tspan style="font-style:italic">k</tspan><tspan dy="4" style="font-size:10px;font-style:normal">B</tspan><tspan dy="-4">​</tspan><tspan style="font-style:italic">T</tspan><tspan style="font-style:normal">/</tspan><tspan style="font-style:italic">C</tspan></text>
+  <text x="14.0" y="24.0" class="tstat-8-johnson-noise-tink tstat-8-johnson-noise-b" style="font-size:15px" text-anchor="start"><tspan style="font-style:normal">(가) 등가 회로</tspan></text>
+  <line x1="520.0" y1="230.0" x2="690.0" y2="230.0" class="tstat-8-johnson-noise-sink" style="stroke-width:1.3"/>
+  <line x1="520.0" y1="60.0" x2="520.0" y2="230.0" class="tstat-8-johnson-noise-sink" style="stroke-width:1.3"/>
+  <line x1="520.0" y1="230.0" x2="520.0" y2="235.0" class="tstat-8-johnson-noise-sink" style="stroke-width:1"/>
+  <text x="520.0" y="249.0" class="tstat-8-johnson-noise-tink" style="font-size:13px" text-anchor="middle">0</text>
+  <line x1="690.0" y1="230.0" x2="690.0" y2="235.0" class="tstat-8-johnson-noise-sink" style="stroke-width:1"/>
+  <line x1="515.0" y1="230.0" x2="520.0" y2="230.0" class="tstat-8-johnson-noise-sink" style="stroke-width:1"/>
+  <text x="512.0" y="234.5" class="tstat-8-johnson-noise-tink" style="font-size:13px" text-anchor="end">0</text>
+  <text x="690.0" y="249.0" class="tstat-8-johnson-noise-tink" style="font-size:14px" text-anchor="middle"><tspan style="font-style:italic">f</tspan><tspan dy="4" style="font-size:10px;font-style:normal">max</tspan><tspan dy="-4">​</tspan></text>
+  <polygon points="596.5,230.0 596.5,116.7 625.4,116.7 625.4,230.0" class="tstat-8-johnson-noise-fsred"/>
+  <line x1="520.0" y1="116.7" x2="690.0" y2="116.7" class="tstat-8-johnson-noise-sred" style="stroke-width:2.6"/>
+  <text x="512.0" y="121.7" class="tstat-8-johnson-noise-tred" style="font-size:14px" text-anchor="end"><tspan style="font-style:normal">4</tspan><tspan style="font-style:italic">k</tspan><tspan dy="4" style="font-size:10px;font-style:normal">B</tspan><tspan dy="-4">​</tspan><tspan style="font-style:italic">TR</tspan></text>
+  <line x1="611.0" y1="134.7" x2="619.4" y2="134.7" class="tstat-8-johnson-noise-sink" style="stroke-width:1.1"/>
+  <polygon points="625.4,134.7 618.4,137.9 618.4,131.5" class="tstat-8-johnson-noise-fink"/>
+  <line x1="611.0" y1="134.7" x2="602.5" y2="134.7" class="tstat-8-johnson-noise-sink" style="stroke-width:1.1"/>
+  <polygon points="596.5,134.7 603.5,131.5 603.5,137.9" class="tstat-8-johnson-noise-fink"/>
+  <text x="611.0" y="152.7" class="tstat-8-johnson-noise-tink tstat-8-johnson-noise-halo" style="font-size:14px" text-anchor="middle"><tspan style="font-style:normal">Δ</tspan><tspan style="font-style:italic">f</tspan></text>
+  <text x="605.0" y="104.7" class="tstat-8-johnson-noise-tink" style="font-size:14px" text-anchor="middle"><tspan style="font-style:normal">넓이 = 4</tspan><tspan style="font-style:italic">k</tspan><tspan dy="4" style="font-size:10px;font-style:normal">B</tspan><tspan dy="-4">​</tspan><tspan style="font-style:italic">TR</tspan><tspan style="font-style:normal">Δ</tspan><tspan style="font-style:italic">f</tspan></text>
+  <text x="605.0" y="272.0" class="tstat-8-johnson-noise-tink" style="font-size:14px" text-anchor="middle"><tspan style="font-style:normal">진동수 </tspan><tspan style="font-style:italic">f</tspan><tspan style="font-style:normal"> (</tspan><tspan style="font-style:italic">hf</tspan><tspan style="font-style:normal"> ≪ </tspan><tspan style="font-style:italic">k</tspan><tspan dy="4" style="font-size:10px;font-style:normal">B</tspan><tspan dy="-4">​</tspan><tspan style="font-style:italic">T</tspan><tspan style="font-style:normal">)</tspan></text>
+  <text x="460.0" y="165.0" class="tstat-8-johnson-noise-tmuted" style="font-size:13px" text-anchor="middle" transform="rotate(-90 460.0 165.0)"><tspan style="font-style:normal">(V</tspan><tspan dy="-5" style="font-size:9px;font-style:normal">2</tspan><tspan dy="5">​</tspan><tspan style="font-style:normal">/Hz)</tspan></text>
+  <text x="424.0" y="24.0" class="tstat-8-johnson-noise-tink tstat-8-johnson-noise-b" style="font-size:15px" text-anchor="start"><tspan style="font-style:normal">(나) 한쪽 스펙트럼 밀도</tspan></text>
+</svg>

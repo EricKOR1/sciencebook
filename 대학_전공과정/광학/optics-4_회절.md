@@ -124,8 +124,8 @@ $N \to \infty$ 로 잘게 쪼개고 전체 위상 차 $\Phi = N\delta$ 를 고�
 
 $$
 \begin{aligned}
-r &= \sqrt{z^2 + (x-\xi)^2 + (y-\eta)^2} \\
-&\approx z + \frac{(x-\xi)^2 + (y-\eta)^2}{2z} - \frac{[(x-\xi)^2+(y-\eta)^2]^2}{8z^3}
+r &= \sqrt{z^2 + \rho'^2}, \qquad \rho'^2 = (x-\xi)^2 + (y-\eta)^2 \\
+&\approx z + \frac{\rho'^2}{2z} - \frac{\rho'^4}{8z^3}
 \end{aligned}
 $$
 
@@ -144,7 +144,10 @@ $$
 이다($\sin$ 대신 $\cos$ 를 써도 $\phi$ 를 $\pi/2$ 만큼 옮긴 것일 뿐 같다). 원형 구멍의 적분에서 쓸 공식은 하나 더 있다. 급수 $J_m(x) = \sum_n \frac{(-1)^n}{n!(n+m)!}(x/2)^{2n+m}$ 를 항별로 미분하면
 
 $$
-\frac{d}{dx}\big[xJ_1(x)\big] = xJ_0(x) \quad\Longrightarrow\quad \int_0^{X}xJ_0(x)\,dx = XJ_1(X)
+\begin{aligned}
+\frac{d}{dx}\big[xJ_1(x)\big] &= xJ_0(x) \\
+\int_0^{X}xJ_0(x)\,dx &= XJ_1(X)
+\end{aligned}
 $$
 
 이다. 작은 $x$ 에서는 $J_1(x) \approx x/2$ 이므로 $2J_1(x)/x \to 1$ 이다.
@@ -156,7 +159,10 @@ $$
 프레넬 영역의 슬릿·가장자리 문제는 다음 두 적분으로 정리된다.
 
 $$
-C(w) = \int_0^{w}\cos\!\left(\frac{\pi t^2}{2}\right)dt, \qquad S(w) = \int_0^{w}\sin\!\left(\frac{\pi t^2}{2}\right)dt
+\begin{aligned}
+C(w) &= \int_0^{w}\cos\!\left(\frac{\pi t^2}{2}\right)dt \\
+S(w) &= \int_0^{w}\sin\!\left(\frac{\pi t^2}{2}\right)dt
+\end{aligned}
 $$
 
 둘 다 홀함수이고, $w \to \infty$ 에서 $C, S \to \tfrac12$ 이다(가우스 적분을 복소수로 넓힌 $\int_0^\infty e^{i\pi t^2/2}dt = \tfrac{1+i}{2}$, 수학 도구 10 ⑩ '안장점 근사'의 정류 위상과 같은 계산). 평면 위에 점 $(C(w), S(w))$ 를 찍으면 두 점 $(\pm\tfrac12, \pm\tfrac12)$ 로 감겨 들어가는 나선이 된다. 이것이 ⑩의 **코르뉘 나선**(Cornu spiral)이다. 곡선의 길이 요소가 $\sqrt{C'^2 + S'^2}\,dw = dw$ 이므로, **나선을 따라 잰 길이가 곧 $w$** 이다.
@@ -263,7 +269,10 @@ $$
 구멍이 $z = 0$ 평면에 있고 수직 입사 평면파의 진폭이 구멍 위에서 $U(\xi, \eta, 0)$ 이라 하자. 관측 면이 충분히 멀어 경사 인자를 1, 분모의 $s$ 를 $z$ 로 두고, 위상 속의 $s$ 는 STEP 2 디딤돌 2 처럼 2차까지 남기면
 
 $$
-U(x, y, z) = \frac{e^{ikz}}{i\lambda z}\iint U(\xi, \eta, 0)\,\exp\!\left\{\frac{ik}{2z}\left[(x-\xi)^2 + (y-\eta)^2\right]\right\}d\xi\,d\eta
+\begin{aligned}
+U(x, y, z) = \frac{e^{ikz}}{i\lambda z}\iint &U(\xi, \eta, 0) \\
+&\times e^{\,ik[(x-\xi)^2 + (y-\eta)^2]/2z}\,d\xi\,d\eta
+\end{aligned}
 $$
 
 이다(**프레넬 회절 적분**). 버린 4차 항이 위상에서 1 rad 보다 훨씬 작아야 하므로, 조건은
@@ -413,13 +422,19 @@ $$
 지름 $D$(반지름 $\rho_0 = D/2$)인 원형 구멍을 수직 입사 평면파가 비춘다. 구멍 면을 극좌표 $(\rho, \phi)$, 관측 방향을 극각 $\theta$ 로 쓰면 원대칭이므로 관측 방향을 $x$ 축 쪽에 두어도 된다. 그러면 위상은 $k\xi\sin\theta = k\rho\sin\theta\cos\phi$ 이고
 
 $$
-U(\theta) \propto \int_0^{\rho_0}\!\!\int_0^{2\pi}e^{-ik\rho\sin\theta\cos\phi}\,d\phi\,\rho\,d\rho = 2\pi\int_0^{\rho_0}J_0(k\rho\sin\theta)\,\rho\,d\rho
+\begin{aligned}
+U(\theta) &\propto \int_0^{\rho_0}\!\!\int_0^{2\pi}e^{-ik\rho\sin\theta\cos\phi}\,d\phi\,\rho\,d\rho \\
+&= 2\pi\int_0^{\rho_0}J_0(k\rho\sin\theta)\,\rho\,d\rho
+\end{aligned}
 $$
 
 이다(STEP 2 디딤돌 3 의 적분 표현. $J_0$ 는 짝함수이므로 지수의 부호는 상관없다). $t = k\rho\sin\theta$ 로 바꾸고 $\int_0^X tJ_0(t)\,dt = XJ_1(X)$ 를 쓰면
 
 $$
-U(\theta) \propto \frac{2\pi}{(k\sin\theta)^2}\,u\,J_1(u) = \pi\rho_0^2\,\frac{2J_1(u)}{u}, \qquad u = k\rho_0\sin\theta = \frac{\pi D}{\lambda}\sin\theta
+\begin{aligned}
+U(\theta) &\propto \frac{2\pi}{(k\sin\theta)^2}\,u\,J_1(u) = \pi\rho_0^2\,\frac{2J_1(u)}{u} \\
+u &= k\rho_0\sin\theta = \frac{\pi D}{\lambda}\sin\theta
+\end{aligned}
 $$
 
 이다. 세기는
@@ -451,7 +466,11 @@ $$
 (2) 초점면의 세기는 ②의 식에서 $I = \lvert\mathcal{U}\rvert^2/(\lambda f)^2$ 이고, 중심에서 $\mathcal{U} = U_0\cdot(\pi D^2/4)$ 이다. 구멍 위의 세기는 $I_\text{in} = \lvert U_0\rvert^2 = P/(\pi D^2/4)$ 이므로
 
 $$
-I_0 = \frac{P\,(\pi D^2/4)}{\lambda^2f^2} = \frac{(1.0\times10^{-3})\,\pi(5.0\times10^{-3})^2/4}{(632.8\times10^{-9})^2(0.100)^2} = 4.9\times10^6\ \mathrm{W/m^2}
+\begin{aligned}
+I_0 &= \frac{P\,(\pi D^2/4)}{\lambda^2f^2} \\
+&= \frac{(1.0\times10^{-3})\,\pi(5.0\times10^{-3})^2/4}{(632.8\times10^{-9})^2(0.100)^2} \\
+&= 4.9\times10^6\ \mathrm{W/m^2}
+\end{aligned}
 $$
 
 곧 약 $490\ \mathrm{W/cm^2}$ 이다.
@@ -978,7 +997,10 @@ He–Ne 빛(632.8 nm)을 머리카락 한 올에 비추니 $2.50\ \mathrm{m}$ �
 결정의 원자 간격(0.1~0.5 nm)은 가시광 파장보다 천 배 작아 가시광으로는 1차 회절조차 생기지 않는다($\lambda/d > 1$). 파장이 비슷한 X선을 쓰면 결정은 **3차원 회절 격자**가 된다. 입사 파수 벡터를 $\mathbf{k}_0$, 산란된 파수 벡터를 $\mathbf{k}$ ($\lvert\mathbf{k}\rvert = \lvert\mathbf{k}_0\rvert = 2\pi/\lambda$, 탄성 산란)라 하자. 격자점 $\mathbf{R} = n_1\mathbf{a}_1 + n_2\mathbf{a}_2 + n_3\mathbf{a}_3$ 의 원자가 원점의 원자보다 갖는 위상 차는 $(\mathbf{k} - \mathbf{k}_0)\cdot\mathbf{R}$ 이다(⑦의 경로차를 벡터로 쓴 것). 모든 격자점에서 오는 파동이 보강되려면 모든 $n_i$ 에 대해 이것이 $2\pi$ 의 정수배여야 하므로
 
 $$
-\mathbf{a}_1\cdot\Delta\mathbf{k} = 2\pi h, \qquad \mathbf{a}_2\cdot\Delta\mathbf{k} = 2\pi k', \qquad \mathbf{a}_3\cdot\Delta\mathbf{k} = 2\pi l
+\begin{gathered}
+\mathbf{a}_1\cdot\Delta\mathbf{k} = 2\pi h, \qquad \mathbf{a}_2\cdot\Delta\mathbf{k} = 2\pi k' \\
+\mathbf{a}_3\cdot\Delta\mathbf{k} = 2\pi l
+\end{gathered}
 $$
 
 이다($\Delta\mathbf{k} = \mathbf{k} - \mathbf{k}_0$, $h, k', l$ 정수. 파수 $k$ 와 구별하려고 둘째 지수에 프라임을 붙였다). 이것이 **라우에 조건**(Laue conditions)이다. 첫 식을 각으로 쓰면, 원자 사슬 $\mathbf{a}_1$ 과 입사·산란 광선이 이루는 각을 $\alpha_0$, $\alpha$ 라 할 때

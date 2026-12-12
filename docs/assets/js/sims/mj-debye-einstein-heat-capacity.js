@@ -18,12 +18,12 @@ Sims.register('mj-debye-einstein-heat-capacity', {
     var custom = api.button('사용자 정의', function () { pick(-1); }, { toggle: true, pressed: false, parent: gM });
     function lg(v) { return Math.log10(v); }
     var sD = api.slider({ id: 'mj-debye-einstein-heat-capacity-thd', label: '디바이 온도 θ_D', min: lg(50), max: lg(2500), step: 0.001, value: lg(st.thD),
-      format: function (v) { return Math.round(Math.pow(10, v)) + ' K'; },
+      format: function (v) { var x = Math.pow(10, v); if (st.mat >= 0 && Math.abs(x / MATS[st.mat][1] - 1) < 0.002) x = MATS[st.mat][1]; return Math.round(x) + ' K'; },
       onInput: function (v) { var old = st.thD; st.thD = Math.pow(10, v); if (st.lock) { st.thE = 0.775 * st.thD; sE.input.value = lg(st.thE); sE.set(lg(st.thE)); } st.T = Math.min(st.T * st.thD / old, 1.5 * st.thD); sT.set(st.T / st.thD); } });
     var gL = api.group();
     var lockB = api.button('θ_E = 0.775 θ_D 로 맞추기', function () { st.lock = !st.lock; lockB.setAttribute('aria-pressed', st.lock ? 'true' : 'false'); if (st.lock) { st.thE = 0.775 * st.thD; sE.set(lg(st.thE)); } draw(); }, { toggle: true, pressed: true, parent: gL });
     var sE = api.slider({ id: 'mj-debye-einstein-heat-capacity-the', label: '아인슈타인 온도 θ_E', min: lg(30), max: lg(2500), step: 0.001, value: lg(st.thE),
-      format: function (v) { return Math.round(Math.pow(10, v)) + ' K'; },
+      format: function (v) { var x = Math.pow(10, v); if (st.lock && Math.abs(x / (0.775 * st.thD) - 1) < 0.002) x = 0.775 * st.thD; return Math.round(x) + ' K'; },
       onInput: function (v) { var e = Math.pow(10, v); if (st.lock && Math.abs(e - 0.775 * st.thD) > 1) { st.lock = false; lockB.setAttribute('aria-pressed', 'false'); } st.thE = e; draw(); } });
     var sT = api.slider({ id: 'mj-debye-einstein-heat-capacity-t', label: '온도 T', min: 0.003, max: 1.5, step: 0.001, value: st.T / st.thD,
       format: function (v) { var t = v * st.thD; return (t < 10 ? t.toFixed(2) : t.toFixed(1)) + ' K'; },
@@ -36,8 +36,8 @@ Sims.register('mj-debye-einstein-heat-capacity', {
       var th = MATS[i][1], t = st.T / st.thD;
       st.thD = th; sD.input.value = lg(th);
       sD.set(lg(th)); st.thD = th;
-      if (i === 5) { st.lock = false; lockB.setAttribute('aria-pressed', 'false'); sE.set(lg(157)); st.T = 40; }
-      else { st.lock = true; lockB.setAttribute('aria-pressed', 'true'); sE.set(lg(0.775 * th)); st.T = Math.min(t, 1.5) * th; }
+      if (i === 5) { st.lock = false; lockB.setAttribute('aria-pressed', 'false'); sE.set(lg(157)); st.thE = 157; st.T = 40; }
+      else { st.lock = true; lockB.setAttribute('aria-pressed', 'true'); sE.set(lg(0.775 * th)); st.thE = 0.775 * th; st.T = Math.min(t, 1.5) * th; }
       sT.set(st.T / st.thD);
     }
     // C/3R
