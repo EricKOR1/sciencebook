@@ -1,7 +1,7 @@
 /* 열·통계물리학 6 보스 기체와 복사: 보스–아인슈타인 응축 탐색기 — 바닥 상태 N₀ 를 따로 떼어 보기(균일 상자 / 조화 덫) */
 Sims.register('mj-bose-condensation', {
   title: '보스–아인슈타인 응축 탐색기: 바닥 상태가 따로 차오른다',
-  caption: '균일 상자와 조화 덫을 골라 온도 T/T_c 를 내려 보자. 왼쪽 준위 사다리는 바닥 상태와 들뜬 준위 몇 개의 상태 하나당 채움수(막대, 로그 눈금)와 화학 퍼텐셜 μ(빨간 선)를 보인다. 세로축은 첫 들뜬 준위 간격 ε₁ 을 단위로 한 대칭 로그 눈금이어서, 온도를 내리면 μ 가 아래에서 올라와 T_c 아래에서 바닥 준위 바로 밑(μ ≈ −k_BT/N₀)에 붙는다. 오른쪽 위는 N₀/N 과 μ/k_BT_c 곡선 위의 현재 점, 오른쪽 아래는 g(ε)n̄(ε) 곡선 아래 넓이(들뜬 입자 N_ex/N)와 따로 세운 N₀ 막대이며, 점선은 들뜬 상태가 담을 수 있는 상한 N(T/T_c)^p (균일 p = 3/2, 덫 p = 3)이다. 덫에서는 비행 시간 뒤 구름의 단면(가우스 + 가운데 봉우리, 개략)도 함께 보인다. 상호작용이 없는 스핀 0 보손(루비듐-87 질량)이고, 상자는 주기 경계 조건, 들뜬 상태는 연속 상태 밀도로 세며 N₀ 는 유한한 N 에서 N = N₀ + N_ex 를 풀어 구한다.',
+  caption: '균일 상자와 조화 덫을 골라 온도 T/T_c 를 내려 보자. 왼쪽 준위 사다리는 바닥 상태와 들뜬 준위 몇 개의 상태 하나당 채움수(막대, 로그 눈금)와 화학 퍼텐셜 μ(빨간 선)를 보인다. 세로축은 첫 들뜬 준위 간격 ε₁ 을 단위로 하며 0 위는 선형, 0 아래는 로그 눈금이어서, 온도를 내리면 μ 가 아래에서 올라와 T_c 아래에서 바닥 준위 바로 밑(μ ≈ −k_BT/N₀)에 붙는다. 오른쪽 위는 N₀/N 과 μ/k_BT_c 곡선 위의 현재 점, 오른쪽 아래는 g(ε)n̄(ε) 곡선 아래 넓이(들뜬 입자 N_ex/N)와 따로 세운 N₀ 막대이며, 점선은 들뜬 상태가 담을 수 있는 상한 N(T/T_c)^p (균일 p = 3/2, 덫 p = 3)이다. 덫에서는 비행 시간 뒤 구름의 단면(가우스 + 가운데 봉우리, 개략)도 함께 보인다. 상호작용이 없는 스핀 0 보손(루비듐-87 질량)이고, 상자는 주기 경계 조건, 들뜬 상태는 연속 상태 밀도로 세며 N₀ 는 유한한 N 에서 N = N₀ + N_ex 를 풀어 구한다.',
   init: function (api) {
     var Z32 = 2.612375348685488, Z3 = 1.2020569031595942;
     var hbar = 1.054571817e-34, kB = 1.380649e-23, m = 86.909 * 1.66053907e-27;
@@ -89,14 +89,14 @@ Sims.register('mj-bose-condensation', {
       [-1, -0.5, 0, 0.5, 1].forEach(function (v) { var y = Yf(v); ctx.beginPath(); ctx.moveTo(P2.x, y); ctx.lineTo(P2.x + P2.w, y); ctx.stroke(); ctx.fillText(String(v).replace('-', '−'), P2.x - 4, y + 4); });
       ctx.textAlign = 'center'; [0, 1, 2, 3].forEach(function (v) { ctx.fillText(String(v), X(v), P2.y + P2.h + 13); });
       var cN = [], cM = [], cT = [];
-      for (var i = 1; i <= 150; i++) { var tt = 0.02 * i, s2 = solve(tt, N); cN.push([X(tt), Yf(s2.N0 / N)]); cM.push([X(tt), Yf(Math.max(s2.mu, -1))]); cT.push([X(tt), Yf(tt < 1 ? 1 - Math.pow(tt, p()) : 0)]); }
+      for (var i = 1; i <= 150; i++) { var tt = 0.02 * i, s2 = solve(tt, N); cN.push([X(tt), Yf(s2.N0 / N)]); if (s2.mu >= -1) cM.push([X(tt), Yf(s2.mu)]); cT.push([X(tt), Yf(tt < 1 ? 1 - Math.pow(tt, p()) : 0)]); }
       line(cT, Tk.figMuted, 1.2, [2, 3]); line(cN, Tk.figViolet, 2.4); line(cM, Tk.figRed, 2.2);
       line([[X(1), P2.y], [X(1), P2.y + P2.h]], Tk.figInk, 1, [3, 3]);
       line([[X(t), P2.y], [X(t), P2.y + P2.h]], Tk.figInk, 1.5);
       ctx.fillStyle = Tk.figViolet; ctx.beginPath(); ctx.arc(X(t), Yf(S.N0 / N), 5, 0, 7); ctx.fill();
-      ctx.fillStyle = Tk.figRed; ctx.beginPath(); ctx.arc(X(t), Yf(Math.max(S.mu, -1)), 5, 0, 7); ctx.fill();
+      if (S.mu >= -1) { ctx.fillStyle = Tk.figRed; ctx.beginPath(); ctx.arc(X(t), Yf(S.mu), 5, 0, 7); ctx.fill(); }
       ctx.fillStyle = Tk.figMuted; ctx.font = '11px ' + Tk.fontBody; ctx.textAlign = 'right';
-      ctx.fillText('가는 점선: 1 − (T/T_c)^' + (st.trap ? '3' : '3/2') + ' (N → ∞)', P2.x + P2.w - 4, P2.y + 14);
+      ctx.fillText('가는 점선: 1 − (T/T_c)' + (st.trap ? '³' : '³ᐟ²') + ' (N → ∞)', P2.x + P2.w - 4, P2.y + 14);
       // ── 넓이와 막대
       frame(Tk, P3, 'g(ε)n̄(ε): 넓이 = N_ex/N, 막대 = N₀/N');
       var sp = st.trap ? 0.42 : 0.62, A = { x: P3.x + 34, y: P3.y + 8, w: P3.w * sp - 40, h: P3.h - 36 };
