@@ -111,7 +111,7 @@
         rdS.set(STR[st.key].name + (hasB ? ' (A 초록 + B 보라)' : ' (원자 한 종류)'));
         rdN.set(P.length + '개');
         rdR.set(hasB ? st.r.toFixed(2) : '이 구조에는 B 가 없다');
-        var x0 = 44, x1 = w - 14, y0 = narrow ? 70 : 54, tblH = narrow ? 66 : 56, y1 = h - tblH - 36;
+        var x0 = 44, x1 = w - 14, y0 = narrow ? 70 : 54, tblH = narrow ? 50 : 66, y1 = h - tblH - 36;
         function X(t) { return x0 + (t - 10) / 140 * (x1 - x0); }
         function Y(v) { return y1 - v / 100 * (y1 - y0); }
         ctx.strokeStyle = T.figLine; ctx.lineWidth = 0.6; ctx.setLineDash([2, 4]);
@@ -136,7 +136,7 @@
           ctx.restore();
         });
         // 표
-        var ty = h - tblH + 4, n = Math.min(P.length, narrow ? 6 : 10), cw = (x1 - x0 - 70) / Math.max(n, 1);
+        var ty = h - tblH + 2, n = Math.min(P.length, narrow ? 6 : 10), cw = (x1 - x0 - 70) / Math.max(n, 1);
         ctx.font = '600 12px ' + T.fontBody; ctx.textAlign = 'left'; ctx.fillStyle = T.figInk;
         ctx.fillText('h²+k²+l²', 4, ty + 14); ctx.fillText('sin²θ 비', 4, ty + 34);
         if (!narrow) ctx.fillText('2θ (°)', 4, ty + 54);
