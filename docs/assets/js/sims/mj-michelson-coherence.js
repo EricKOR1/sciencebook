@@ -113,11 +113,11 @@ Sims.register('mj-michelson-coherence', {
       rD.set((st.D * 1e6).toFixed(2) + ' μm (' + (st.D * 5e5).toFixed(2) + ' μm)');
       rV.set(g.env.toFixed(3));
       rI.set(g.I.toFixed(3));
-      rL.set(isFinite(S.lc) ? (S.lc * 1e6 < 1000 ? (S.lc * 1e6).toFixed(1) + ' μm' : (S.lc * 1e3).toFixed(2) + ' mm') : (st.src === 'na' ? '각 선의 폭은 무시(맥놀이 주기 ' + (589.0e-9 * 589.6e-9 / 0.6e-9 * 1e3).toFixed(3) + ' mm)' : '선폭 0 으로 가정(무한대)'));
+      rL.set(isFinite(S.lc) ? (S.lc * 1e6 < 1000 ? (S.lc * 1e6).toFixed(1) + ' μm' : (S.lc * 1e3).toFixed(2) + ' mm') : (st.src === 'na' ? '각 선의 폭은 무시(맥놀이 주기: 경로차 ' + (589.0e-9 * 589.6e-9 / 0.6e-9 * 1e3).toFixed(3) + ' mm)' : '선폭 0 으로 가정(무한대)'));
     }
 
     function drawSetup(T, A, g) {
-      var s = Math.min(A.w * 0.62, A.h * 1.35), x0 = A.x + 4, y0 = A.y + 4;
+      var s = Math.min(A.w * 0.56, A.h * 1.5), x0 = A.x + 4, y0 = A.y + 4;
       var bx = x0 + s * 0.42, by = y0 + A.h * 0.45;
       ctx.lineWidth = 1.5;
       // 광원
@@ -126,7 +126,7 @@ Sims.register('mj-michelson-coherence', {
       // 가르개
       ctx.strokeStyle = T.figInk; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(bx - 12, by + 12); ctx.lineTo(bx + 12, by - 12); ctx.stroke();
       // 고정 거울 M1 (오른쪽)
-      var xM1 = bx + s * 0.45;
+      var xM1 = x0 + s * 0.86;
       ctx.lineWidth = 1.2; ctx.strokeStyle = T.figRed; ctx.beginPath(); ctx.moveTo(bx, by); ctx.lineTo(xM1, by); ctx.stroke();
       ctx.strokeStyle = T.figInk; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(xM1, by - 14); ctx.lineTo(xM1, by + 14); ctx.stroke();
       // 움직이는 거울 M2 (위) — 위치를 경로차에 맞춰 과장해 옮긴다
@@ -140,7 +140,7 @@ Sims.register('mj-michelson-coherence', {
       ctx.fillText('광원', x0, by + 22);
       ctx.fillText('검출기', bx + 10, by + A.h * 0.36 + 2);
       // 출력 무늬(동심원): I(r) = 1 + Re γ(Δ cos θ)
-      var R = Math.min(A.h * 0.45, A.w - s - 8, 80), cx = A.x + A.w - R - 4, cy = A.y + A.h * 0.5;
+      var R = Math.max(20, Math.min(A.h * 0.42, (A.w - s) / 2 - 6, 80)), cx = A.x + A.w - R - 4, cy = A.y + A.h * 0.45;
       var S = src(), th = 0.06;
       for (var i = 40; i >= 1; i--) {
         var rr = R * i / 40, ang = th * i / 40;
@@ -180,7 +180,8 @@ Sims.register('mj-michelson-coherence', {
       }
       ctx.fillStyle = T.figMuted; ctx.textAlign = 'center'; ctx.lineWidth = 1;
       var n = 4;
-      for (var k = 0; k <= n; k++) { var lv = l0 + (l1 - l0) * k / n; ctx.fillText(lv.toFixed(l1 - l0 < 5 ? 1 : 0), X(lv), A.y + A.h + 14); }
+      for (var k = 0; k <= n; k++) { var lv = l0 + (l1 - l0) * k / n; ctx.textAlign = k === n ? 'right' : k === 0 ? 'left' : 'center'; ctx.fillText(lv.toFixed(l1 - l0 < 5 ? 1 : 0), X(lv), A.y + A.h + 14); }
+      ctx.textAlign = 'center';
       ctx.fillText('파장 (nm)', A.x + A.w / 2, A.y + A.h + 28);
     }
 

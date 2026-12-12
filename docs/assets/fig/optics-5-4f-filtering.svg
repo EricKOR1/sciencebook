@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" role="img" aria-labelledby="t-optics-5-4f-filtering d-optics-5-4f-filtering">
   <title id="t-optics-5-4f-filtering">그림 광학 5-4 4f 계의 공간 필터링 — 아베–포터 실험</title>
-  <desc id="d-optics-5-4f-filtering">위: 평행한 레이저 빛 → 물체(가로·세로 철망) → 렌즈 L₁ → 푸리에 면(가리개 자리) → 렌즈 L₂ → 상 면. 간격은 모두 f 이고 전체 길이는 4f 이다. 상은 뒤집혀 맺힌다(글자 R 표식). 아래: 철망을 FFT 로 계산한 푸리에 면 스펙트럼(로그 회색조)과 가리개(색 테두리), 그리고 상의 세기. ① 가리개 없음: 바둑판처럼 늘어선 점들, 철망 그대로. ② 가로 슬릿(f_y = 0 줄만 통과): 세로 철사만 남는다. ③ 세로 슬릿: 가로 철사만 남는다. ④ 가운데 점(0차)만 가림: 넓은 밝은 부분이 어두워지고 철사의 가장자리가 밝은 선으로 보인다.</desc>
+  <desc id="d-optics-5-4f-filtering">위: 평행한 레이저 빛 → 물체(가로·세로 철망) → 렌즈 L₁ → 푸리에 면(가리개 자리) → 렌즈 L₂ → 상 면. 간격은 모두 f 이고 전체 길이는 4f 이다. 상은 뒤집혀 맺힌다(글자 R 표식). 아래: 철망을 FFT 로 계산한 푸리에 면 스펙트럼(로그 회색조)과 가리개(색 테두리), 그리고 상의 세기. ① 가리개 없음: 바둑판처럼 늘어선 점들, 철망 그대로. ② 가로 슬릿(f_y = 0 줄만 통과): 세로 철사만 남는다. ③ 세로 슬릿: 가로 철사만 남는다. ④ 가운데 점(0차)만 가림: 밝던 구멍 부분이 어두워지고 철사 자리가 밝아져 밝고 어두움이 뒤바뀐다(실제 철망은 가장자리에서 특히 밝다).</desc>
   <style>
     .o5ff-sink{fill:none;stroke:var(--fig-ink)}
     .o5ff-fink{fill:var(--fig-ink);stroke:none}
@@ -45,78 +45,78 @@
     .o5ff-b{font-weight:600}
   </style>
   <line x1="20.0" y1="92.0" x2="700.0" y2="92.0" class="o5ff-smuted" style="stroke-width:1.0;stroke-dasharray:6 4"/>
-  <polyline points="25.0,122.0 210.0,122.0 350.0,92.0 490.0,62.0 630.0,62.0" class="o5ff-sred" style="stroke-width:1.4;stroke-linejoin:round"/>
-  <line x1="110.5" y1="122.0" x2="113.0" y2="122.0" class="o5ff-sred" style="stroke-width:1.4"/>
-  <polygon points="119.0,122.0 112.0,125.2 112.0,118.8" class="o5ff-fred"/>
-  <line x1="273.2" y1="108.5" x2="275.6" y2="107.9" class="o5ff-sred" style="stroke-width:1.4"/>
-  <polygon points="281.5,106.7 275.3,111.2 274.0,105.1" class="o5ff-fred"/>
-  <line x1="413.2" y1="78.5" x2="415.6" y2="77.9" class="o5ff-sred" style="stroke-width:1.4"/>
-  <polygon points="421.5,76.7 415.3,81.2 414.0,75.1" class="o5ff-fred"/>
-  <line x1="553.0" y1="62.0" x2="555.5" y2="62.0" class="o5ff-sred" style="stroke-width:1.4"/>
-  <polygon points="561.5,62.0 554.5,65.2 554.5,58.9" class="o5ff-fred"/>
-  <polyline points="25.0,62.0 210.0,62.0 350.0,92.0 490.0,122.0 630.0,122.0" class="o5ff-sred" style="stroke-width:1.4;stroke-linejoin:round"/>
-  <line x1="110.5" y1="62.0" x2="113.0" y2="62.0" class="o5ff-sred" style="stroke-width:1.4"/>
-  <polygon points="119.0,62.0 112.0,65.2 112.0,58.9" class="o5ff-fred"/>
-  <line x1="273.2" y1="75.5" x2="275.6" y2="76.1" class="o5ff-sred" style="stroke-width:1.4"/>
-  <polygon points="281.5,77.3 274.0,78.9 275.3,72.8" class="o5ff-fred"/>
-  <line x1="413.2" y1="105.5" x2="415.6" y2="106.1" class="o5ff-sred" style="stroke-width:1.4"/>
-  <polygon points="421.5,107.3 414.0,108.9 415.3,102.8" class="o5ff-fred"/>
-  <line x1="553.0" y1="122.0" x2="555.5" y2="122.0" class="o5ff-sred" style="stroke-width:1.4"/>
-  <polygon points="561.5,122.0 554.5,125.2 554.5,118.8" class="o5ff-fred"/>
-  <text x="22.0" y="54.0" class="o5ff-tred" style="font-size:13px" text-anchor="start">레이저</text>
-  <text x="22.0" y="68.0" class="o5ff-tred" style="font-size:13px" text-anchor="start">평행광</text>
-  <rect x="67.0" y="50.0" width="6.0" height="84.0" rx="0" class="o5ff-fpanel" style="stroke:var(--fig-ink);stroke-width:1"/>
-  <line x1="63.0" y1="128.0" x2="77.0" y2="128.0" class="o5ff-sink" style="stroke-width:1.5"/>
-  <line x1="63.0" y1="116.0" x2="77.0" y2="116.0" class="o5ff-sink" style="stroke-width:1.5"/>
-  <line x1="63.0" y1="104.0" x2="77.0" y2="104.0" class="o5ff-sink" style="stroke-width:1.5"/>
-  <line x1="63.0" y1="92.0" x2="77.0" y2="92.0" class="o5ff-sink" style="stroke-width:1.5"/>
-  <line x1="63.0" y1="80.0" x2="77.0" y2="80.0" class="o5ff-sink" style="stroke-width:1.5"/>
-  <line x1="63.0" y1="68.0" x2="77.0" y2="68.0" class="o5ff-sink" style="stroke-width:1.5"/>
-  <line x1="63.0" y1="56.0" x2="77.0" y2="56.0" class="o5ff-sink" style="stroke-width:1.5"/>
-  <text x="70.0" y="42.0" class="o5ff-tink" style="font-size:13px" text-anchor="middle">물체(철망)</text>
-  <text x="80.0" y="74.0" class="o5ff-taccent o5ff-b" style="font-size:14px" text-anchor="start">R</text>
-  <line x1="210.0" y1="42.0" x2="210.0" y2="142.0" class="o5ff-sblue" style="stroke-width:2.2"/>
-  <polyline points="203.0,49.0 210.0,42.0 217.0,49.0" class="o5ff-sblue" style="stroke-width:2.2;stroke-linejoin:round"/>
-  <polyline points="203.0,135.0 210.0,142.0 217.0,135.0" class="o5ff-sblue" style="stroke-width:2.2;stroke-linejoin:round"/>
-  <text x="210.0" y="34.0" class="o5ff-tblue" style="font-size:14px" text-anchor="middle">L₁</text>
-  <rect x="346.0" y="48.0" width="8.0" height="88.0" rx="0" class="o5ff-fsamber" style="stroke:var(--fig-amber);stroke-width:1.2;stroke-dasharray:3 2"/>
-  <text x="350.0" y="40.0" class="o5ff-tamber" style="font-size:13px" text-anchor="middle">푸리에 면(가리개)</text>
-  <line x1="490.0" y1="42.0" x2="490.0" y2="142.0" class="o5ff-sblue" style="stroke-width:2.2"/>
-  <polyline points="483.0,49.0 490.0,42.0 497.0,49.0" class="o5ff-sblue" style="stroke-width:2.2;stroke-linejoin:round"/>
-  <polyline points="483.0,135.0 490.0,142.0 497.0,135.0" class="o5ff-sblue" style="stroke-width:2.2;stroke-linejoin:round"/>
-  <text x="490.0" y="34.0" class="o5ff-tblue" style="font-size:14px" text-anchor="middle">L₂</text>
-  <line x1="630.0" y1="48.0" x2="630.0" y2="136.0" class="o5ff-sink" style="stroke-width:1.6"/>
-  <text x="630.0" y="40.0" class="o5ff-tink" style="font-size:13px" text-anchor="middle">상 면</text>
-  <text x="620.0" y="110.0" class="o5ff-taccent o5ff-b" style="font-size:14px" text-anchor="middle" transform="rotate(180 620.0 105.0)">R</text>
-  <line x1="140.0" y1="154.0" x2="204.0" y2="154.0" class="o5ff-sink" style="stroke-width:1.1"/>
-  <polygon points="210.0,154.0 203.0,157.0 203.0,151.0" class="o5ff-fink"/>
-  <line x1="140.0" y1="154.0" x2="76.0" y2="154.0" class="o5ff-sink" style="stroke-width:1.1"/>
-  <polygon points="70.0,154.0 77.0,151.0 77.0,157.0" class="o5ff-fink"/>
-  <line x1="70.0" y1="150.0" x2="70.0" y2="158.0" class="o5ff-sink" style="stroke-width:1.1"/>
-  <line x1="210.0" y1="150.0" x2="210.0" y2="158.0" class="o5ff-sink" style="stroke-width:1.1"/>
-  <text x="140.0" y="148.0" class="o5ff-tink o5ff-halo" style="font-size:13px" text-anchor="middle"><tspan class="o5ff-it">f</tspan></text>
-  <line x1="280.0" y1="154.0" x2="344.0" y2="154.0" class="o5ff-sink" style="stroke-width:1.1"/>
-  <polygon points="350.0,154.0 343.0,157.0 343.0,151.0" class="o5ff-fink"/>
-  <line x1="280.0" y1="154.0" x2="216.0" y2="154.0" class="o5ff-sink" style="stroke-width:1.1"/>
-  <polygon points="210.0,154.0 217.0,151.0 217.0,157.0" class="o5ff-fink"/>
-  <line x1="210.0" y1="150.0" x2="210.0" y2="158.0" class="o5ff-sink" style="stroke-width:1.1"/>
-  <line x1="350.0" y1="150.0" x2="350.0" y2="158.0" class="o5ff-sink" style="stroke-width:1.1"/>
-  <text x="280.0" y="148.0" class="o5ff-tink o5ff-halo" style="font-size:13px" text-anchor="middle"><tspan class="o5ff-it">f</tspan></text>
-  <line x1="420.0" y1="154.0" x2="484.0" y2="154.0" class="o5ff-sink" style="stroke-width:1.1"/>
-  <polygon points="490.0,154.0 483.0,157.0 483.0,151.0" class="o5ff-fink"/>
-  <line x1="420.0" y1="154.0" x2="356.0" y2="154.0" class="o5ff-sink" style="stroke-width:1.1"/>
-  <polygon points="350.0,154.0 357.0,151.0 357.0,157.0" class="o5ff-fink"/>
-  <line x1="350.0" y1="150.0" x2="350.0" y2="158.0" class="o5ff-sink" style="stroke-width:1.1"/>
-  <line x1="490.0" y1="150.0" x2="490.0" y2="158.0" class="o5ff-sink" style="stroke-width:1.1"/>
-  <text x="420.0" y="148.0" class="o5ff-tink o5ff-halo" style="font-size:13px" text-anchor="middle"><tspan class="o5ff-it">f</tspan></text>
-  <line x1="560.0" y1="154.0" x2="624.0" y2="154.0" class="o5ff-sink" style="stroke-width:1.1"/>
-  <polygon points="630.0,154.0 623.0,157.0 623.0,151.0" class="o5ff-fink"/>
-  <line x1="560.0" y1="154.0" x2="496.0" y2="154.0" class="o5ff-sink" style="stroke-width:1.1"/>
-  <polygon points="490.0,154.0 497.0,151.0 497.0,157.0" class="o5ff-fink"/>
-  <line x1="490.0" y1="150.0" x2="490.0" y2="158.0" class="o5ff-sink" style="stroke-width:1.1"/>
-  <line x1="630.0" y1="150.0" x2="630.0" y2="158.0" class="o5ff-sink" style="stroke-width:1.1"/>
-  <text x="560.0" y="148.0" class="o5ff-tink o5ff-halo" style="font-size:13px" text-anchor="middle"><tspan class="o5ff-it">f</tspan></text>
-  <text x="350.0" y="182.0" class="o5ff-tmuted" style="font-size:13px" text-anchor="middle">전체 4<tspan class="o5ff-it">f</tspan></text>
+  <polyline points="25.0,122.0 245.0,122.0 380.0,92.0 515.0,62.0 650.0,62.0" class="o5ff-sred" style="stroke-width:1.4;stroke-linejoin:round"/>
+  <line x1="128.0" y1="122.0" x2="130.5" y2="122.0" class="o5ff-sred" style="stroke-width:1.4"/>
+  <polygon points="136.5,122.0 129.5,125.2 129.5,118.8" class="o5ff-fred"/>
+  <line x1="305.7" y1="108.5" x2="308.1" y2="108.0" class="o5ff-sred" style="stroke-width:1.4"/>
+  <polygon points="314.0,106.7 307.8,111.3 306.4,105.1" class="o5ff-fred"/>
+  <line x1="440.7" y1="78.5" x2="443.1" y2="78.0" class="o5ff-sred" style="stroke-width:1.4"/>
+  <polygon points="449.0,76.7 442.8,81.3 441.4,75.1" class="o5ff-fred"/>
+  <line x1="575.5" y1="62.0" x2="578.0" y2="62.0" class="o5ff-sred" style="stroke-width:1.4"/>
+  <polygon points="584.0,62.0 577.0,65.2 577.0,58.9" class="o5ff-fred"/>
+  <polyline points="25.0,62.0 245.0,62.0 380.0,92.0 515.0,122.0 650.0,122.0" class="o5ff-sred" style="stroke-width:1.4;stroke-linejoin:round"/>
+  <line x1="128.0" y1="62.0" x2="130.5" y2="62.0" class="o5ff-sred" style="stroke-width:1.4"/>
+  <polygon points="136.5,62.0 129.5,65.2 129.5,58.9" class="o5ff-fred"/>
+  <line x1="305.7" y1="75.5" x2="308.1" y2="76.0" class="o5ff-sred" style="stroke-width:1.4"/>
+  <polygon points="314.0,77.3 306.4,78.9 307.8,72.7" class="o5ff-fred"/>
+  <line x1="440.7" y1="105.5" x2="443.1" y2="106.0" class="o5ff-sred" style="stroke-width:1.4"/>
+  <polygon points="449.0,107.3 441.4,108.9 442.8,102.7" class="o5ff-fred"/>
+  <line x1="575.5" y1="122.0" x2="578.0" y2="122.0" class="o5ff-sred" style="stroke-width:1.4"/>
+  <polygon points="584.0,122.0 577.0,125.2 577.0,118.8" class="o5ff-fred"/>
+  <text x="22.0" y="30.0" class="o5ff-tred" style="font-size:13px" text-anchor="start">레이저</text>
+  <text x="22.0" y="46.0" class="o5ff-tred" style="font-size:13px" text-anchor="start">평행광</text>
+  <rect x="107.0" y="50.0" width="6.0" height="84.0" rx="0" class="o5ff-fpanel" style="stroke:var(--fig-ink);stroke-width:1"/>
+  <line x1="103.0" y1="128.0" x2="117.0" y2="128.0" class="o5ff-sink" style="stroke-width:1.5"/>
+  <line x1="103.0" y1="116.0" x2="117.0" y2="116.0" class="o5ff-sink" style="stroke-width:1.5"/>
+  <line x1="103.0" y1="104.0" x2="117.0" y2="104.0" class="o5ff-sink" style="stroke-width:1.5"/>
+  <line x1="103.0" y1="92.0" x2="117.0" y2="92.0" class="o5ff-sink" style="stroke-width:1.5"/>
+  <line x1="103.0" y1="80.0" x2="117.0" y2="80.0" class="o5ff-sink" style="stroke-width:1.5"/>
+  <line x1="103.0" y1="68.0" x2="117.0" y2="68.0" class="o5ff-sink" style="stroke-width:1.5"/>
+  <line x1="103.0" y1="56.0" x2="117.0" y2="56.0" class="o5ff-sink" style="stroke-width:1.5"/>
+  <text x="110.0" y="42.0" class="o5ff-tink" style="font-size:13px" text-anchor="middle">물체(철망)</text>
+  <text x="120.0" y="74.0" class="o5ff-taccent o5ff-b" style="font-size:14px" text-anchor="start">R</text>
+  <line x1="245.0" y1="42.0" x2="245.0" y2="142.0" class="o5ff-sblue" style="stroke-width:2.2"/>
+  <polyline points="238.0,49.0 245.0,42.0 252.0,49.0" class="o5ff-sblue" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <polyline points="238.0,135.0 245.0,142.0 252.0,135.0" class="o5ff-sblue" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <text x="245.0" y="34.0" class="o5ff-tblue" style="font-size:14px" text-anchor="middle">L₁</text>
+  <rect x="376.0" y="48.0" width="8.0" height="88.0" rx="0" class="o5ff-fsamber" style="stroke:var(--fig-amber);stroke-width:1.2;stroke-dasharray:3 2"/>
+  <text x="380.0" y="40.0" class="o5ff-tamber" style="font-size:13px" text-anchor="middle">푸리에 면(가리개)</text>
+  <line x1="515.0" y1="42.0" x2="515.0" y2="142.0" class="o5ff-sblue" style="stroke-width:2.2"/>
+  <polyline points="508.0,49.0 515.0,42.0 522.0,49.0" class="o5ff-sblue" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <polyline points="508.0,135.0 515.0,142.0 522.0,135.0" class="o5ff-sblue" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <text x="515.0" y="34.0" class="o5ff-tblue" style="font-size:14px" text-anchor="middle">L₂</text>
+  <line x1="650.0" y1="48.0" x2="650.0" y2="136.0" class="o5ff-sink" style="stroke-width:1.6"/>
+  <text x="650.0" y="40.0" class="o5ff-tink" style="font-size:13px" text-anchor="middle">상 면</text>
+  <text x="640.0" y="110.0" class="o5ff-taccent o5ff-b" style="font-size:14px" text-anchor="middle" transform="rotate(180 640.0 105.0)">R</text>
+  <line x1="177.5" y1="154.0" x2="239.0" y2="154.0" class="o5ff-sink" style="stroke-width:1.1"/>
+  <polygon points="245.0,154.0 238.0,157.0 238.0,151.0" class="o5ff-fink"/>
+  <line x1="177.5" y1="154.0" x2="116.0" y2="154.0" class="o5ff-sink" style="stroke-width:1.1"/>
+  <polygon points="110.0,154.0 117.0,151.0 117.0,157.0" class="o5ff-fink"/>
+  <line x1="110.0" y1="150.0" x2="110.0" y2="158.0" class="o5ff-sink" style="stroke-width:1.1"/>
+  <line x1="245.0" y1="150.0" x2="245.0" y2="158.0" class="o5ff-sink" style="stroke-width:1.1"/>
+  <text x="177.5" y="148.0" class="o5ff-tink o5ff-halo" style="font-size:13px" text-anchor="middle"><tspan class="o5ff-it">f</tspan></text>
+  <line x1="312.5" y1="154.0" x2="374.0" y2="154.0" class="o5ff-sink" style="stroke-width:1.1"/>
+  <polygon points="380.0,154.0 373.0,157.0 373.0,151.0" class="o5ff-fink"/>
+  <line x1="312.5" y1="154.0" x2="251.0" y2="154.0" class="o5ff-sink" style="stroke-width:1.1"/>
+  <polygon points="245.0,154.0 252.0,151.0 252.0,157.0" class="o5ff-fink"/>
+  <line x1="245.0" y1="150.0" x2="245.0" y2="158.0" class="o5ff-sink" style="stroke-width:1.1"/>
+  <line x1="380.0" y1="150.0" x2="380.0" y2="158.0" class="o5ff-sink" style="stroke-width:1.1"/>
+  <text x="312.5" y="148.0" class="o5ff-tink o5ff-halo" style="font-size:13px" text-anchor="middle"><tspan class="o5ff-it">f</tspan></text>
+  <line x1="447.5" y1="154.0" x2="509.0" y2="154.0" class="o5ff-sink" style="stroke-width:1.1"/>
+  <polygon points="515.0,154.0 508.0,157.0 508.0,151.0" class="o5ff-fink"/>
+  <line x1="447.5" y1="154.0" x2="386.0" y2="154.0" class="o5ff-sink" style="stroke-width:1.1"/>
+  <polygon points="380.0,154.0 387.0,151.0 387.0,157.0" class="o5ff-fink"/>
+  <line x1="380.0" y1="150.0" x2="380.0" y2="158.0" class="o5ff-sink" style="stroke-width:1.1"/>
+  <line x1="515.0" y1="150.0" x2="515.0" y2="158.0" class="o5ff-sink" style="stroke-width:1.1"/>
+  <text x="447.5" y="148.0" class="o5ff-tink o5ff-halo" style="font-size:13px" text-anchor="middle"><tspan class="o5ff-it">f</tspan></text>
+  <line x1="582.5" y1="154.0" x2="644.0" y2="154.0" class="o5ff-sink" style="stroke-width:1.1"/>
+  <polygon points="650.0,154.0 643.0,157.0 643.0,151.0" class="o5ff-fink"/>
+  <line x1="582.5" y1="154.0" x2="521.0" y2="154.0" class="o5ff-sink" style="stroke-width:1.1"/>
+  <polygon points="515.0,154.0 522.0,151.0 522.0,157.0" class="o5ff-fink"/>
+  <line x1="515.0" y1="150.0" x2="515.0" y2="158.0" class="o5ff-sink" style="stroke-width:1.1"/>
+  <line x1="650.0" y1="150.0" x2="650.0" y2="158.0" class="o5ff-sink" style="stroke-width:1.1"/>
+  <text x="582.5" y="148.0" class="o5ff-tink o5ff-halo" style="font-size:13px" text-anchor="middle"><tspan class="o5ff-it">f</tspan></text>
+  <text x="380.0" y="182.0" class="o5ff-tmuted" style="font-size:13px" text-anchor="middle">전체 4<tspan class="o5ff-it">f</tspan></text>
   <text x="270.0" y="222.0" class="o5ff-tink o5ff-b" style="font-size:14px" text-anchor="middle">푸리에 면 스펙트럼과 가리개</text>
   <text x="420.0" y="222.0" class="o5ff-tink o5ff-b" style="font-size:14px" text-anchor="middle">상의 세기</text>
   <rect x="210.0" y="236.0" width="120.0" height="108.0" style="fill:#000;stroke:none"/>
@@ -197,7 +197,7 @@
   <rect x="360.0" y="596.0" width="120.0" height="108.0" class="o5ff-sline" style="stroke-width:1"/>
   <text x="16.0" y="646.0" class="o5ff-tink o5ff-b" style="font-size:15px" text-anchor="start">④ 0차만 가림</text>
   <text x="500.0" y="636.0" class="o5ff-tink" style="font-size:14px" text-anchor="start">0차를 지우면</text>
-  <text x="500.0" y="656.0" class="o5ff-tink" style="font-size:14px" text-anchor="start">밝은 바탕이 어두워지고</text>
-  <text x="500.0" y="676.0" class="o5ff-tink" style="font-size:14px" text-anchor="start">철사 가장자리가 밝다(대비 반전)</text>
+  <text x="500.0" y="656.0" class="o5ff-tink" style="font-size:14px" text-anchor="start">밝던 구멍이 어둡고</text>
+  <text x="500.0" y="676.0" class="o5ff-tink" style="font-size:14px" text-anchor="start">철사가 밝다(대비 반전)</text>
   <circle cx="270.0" cy="650.0" r="4.5" class="o5ff-famber" style="stroke:var(--fig-amber);stroke-width:1.2"/>
 </svg>

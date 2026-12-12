@@ -112,7 +112,7 @@ Sims.register('mj-abcd-lens-bench', {
         var L = st.lenses[i], R = radii(L);
         for (var s = 0; s < 2; s++) {
           var hh = hit(p, d, L.z, R[s]);
-          if (!hh || Math.abs(hh.q[1]) > st.h + 1e-9) return { pts: pts, blocked: true };
+          if (!hh || Math.abs(hh.q[1]) > st.h * 1.08 + 1e-9) return { pts: pts, blocked: true };
           var nd = refr(d, hh.N, s === 0 ? 1 / NG : NG);
           if (!nd) return { pts: pts, blocked: true };
           p = hh.q; d = nd;

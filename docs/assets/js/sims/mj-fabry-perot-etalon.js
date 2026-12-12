@@ -32,7 +32,7 @@ Sims.register('mj-fabry-perot-etalon', {
     var sQ = api.slider({ id: 'mj-fabry-perot-etalon-q', label: '세기 비 I_b/I_a', min: 0.1, max: 1, step: 0.05, value: st.ratio, format: function (v) { return v.toFixed(2); }, onInput: function (v) { st.ratio = v; draw(); } });
     var sTh = api.slider({ id: 'mj-fabry-perot-etalon-th', label: '관찰 각 θ', min: 0, max: 3, step: 0.01, value: st.th, format: function (v) { return v.toFixed(2) + '°'; }, onInput: function (v) { st.th = v; draw(); } });
 
-    function preset(R, d, A, lam, dl, q) { sR.set(R); sD.set(Math.log10(d)); sA.set(A); sL.set(lam); sDl.set(dl); sQ.set(q); }
+    function preset(R, d, A, lam, dl, q) { sR.set(R); sD.set(Math.log10(d)); sA.set(A); sL.set(lam); sDl.set(dl); sQ.set(q); st.d = d; draw(); }   // 슬라이더 칸 때문에 d 가 어긋나지 않게
 
     // ── 물리 (원고 ⑦의 식) ──
     function Tm() { return Math.max(0, 1 - st.R - st.A); }
@@ -96,7 +96,6 @@ Sims.register('mj-fabry-perot-etalon', {
       var thMax = Math.sqrt(2 * 5.5 / P.m);        // 가장자리까지 고리 약 5~6개
       var nb = Math.ceil(N * 0.75) * 4, lutA = new Float32Array(nb + 1), lutB = new Float32Array(nb + 1);
       var dd = st.d * 1e-3, rmax = Math.SQRT2 * N / 2;
-      var tmax = 1 / Math.pow(1 - st.R, 0) ;
       for (var i = 0; i <= nb; i++) {
         var th = (i / nb) * rmax / (N / 2) * thMax, ct = Math.cos(th);
         lutA[i] = airy(4 * Math.PI * dd * ct / P.la);
@@ -188,7 +187,7 @@ Sims.register('mj-fabry-perot-etalon', {
       ctx.fillStyle = T.figInk; ctx.fillText('굵은 선: 합', lx, ly);
     }
     function niceStep(v) { var e = Math.pow(10, Math.floor(Math.log10(v))), m = v / e; return (m < 1.5 ? 1 : m < 3.5 ? 2 : m < 7.5 ? 5 : 10) * e; }
-    function fmtNum(v) { var a = Math.abs(v); return a >= 100 ? v.toFixed(0) : a >= 10 ? v.toFixed(0) : a >= 1 ? v.toFixed(1) : v.toFixed(2); }
+    function fmtNum(v) { var a = Math.abs(v); if (a < 1e-9) return '0'; return a >= 100 ? v.toFixed(0) : a >= 10 ? v.toFixed(0) : a >= 1 ? v.toFixed(1) : v.toFixed(2); }
 
     api.onResize(draw);
     draw();

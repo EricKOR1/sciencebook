@@ -43,7 +43,7 @@ Sims.register('mj-achromat-explorer', {
       function Ps(lam) { return P * (n(st.cr, lam) - 1) / (nd1 - 1); }          // 같은 P 의 크라운 단렌즈
       return { V1: V1, V2: V2, P: P, P1: P1, P2: P2, fl: function (lam) { return 1000 / Pl(lam); }, fs: function (lam) { return 1000 / Ps(lam); } };
     }
-    function fmt(v, k) { return v.toFixed(k).replace('-', '−'); }
+    function fmt(v, k) { var t = v.toFixed(k); if (/^-0\.?0*$/.test(t)) t = t.slice(1); return t.replace('-', '−'); }
     function draw() {
       var T = api.tokens(), w = cv.w, h = cv.h, narrow = w < 560;
       ctx.clearRect(0, 0, w, h);
@@ -122,8 +122,8 @@ Sims.register('mj-achromat-explorer', {
       ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontMono; ctx.textAlign = 'center'; ctx.strokeStyle = T.figInk;
       for (var z = Math.ceil(L0 / tk) * tk; z <= L1; z += tk) { var xx = Xb(z); ctx.beginPath(); ctx.moveTo(xx, y0 + H2); ctx.lineTo(xx, y0 + H2 + 4); ctx.stroke(); ctx.fillText(tick(z, tk), xx, y0 + H2 + 16); }
       ctx.textAlign = 'right'; ctx.fillText('렌즈에서 거리 (mm)', boxX + boxW, y0 + H2 + 28);
-      ctx.textAlign = 'left'; ctx.font = '12px ' + T.fontBody;
-      [['F', T.figBlue, '파랑 F 486'], ['e', T.figGreen, '초록 e 546'], ['C', T.figRed, '빨강 C 656']].forEach(function (a, k) { ctx.fillStyle = a[1]; ctx.fillText(a[2], 16, y0 + 16 + 16 * k); });
+      ctx.textAlign = 'right'; ctx.font = '12px ' + T.fontBody;
+      [['F', T.figBlue, '파랑 F 486 nm'], ['e', T.figGreen, '초록 e 546 nm'], ['C', T.figRed, '빨강 C 656 nm']].forEach(function (a, k) { ctx.fillStyle = a[1]; ctx.fillText(a[2], boxX - 8, y0 + 14 + 15 * k); });
       // 읽은 값
       rG.set(st.cr + ' (' + n(st.cr, LD).toFixed(4) + ', ' + d.V1.toFixed(2) + ') · ' + st.fl + ' (' + n(st.fl, LD).toFixed(4) + ', ' + d.V2.toFixed(2) + ')');
       rP.set(fmt(d.P1, 2) + ' · ' + fmt(d.P2, 2) + ' D / ' + fmt(1000 / d.P1, 1) + ' · ' + (Math.abs(d.P2) < 1e-9 ? '∞' : fmt(1000 / d.P2, 1)) + ' mm');
