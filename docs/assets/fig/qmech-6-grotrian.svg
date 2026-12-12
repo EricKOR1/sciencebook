@@ -73,7 +73,7 @@
   <line x1="50.0" y1="117.8" x2="712.0" y2="117.8" class="q6gr-sline" style="stroke-width:1;stroke-dasharray:2 4"/>
   <line x1="50.0" y1="92.5" x2="712.0" y2="92.5" class="q6gr-sline" style="stroke-width:1;stroke-dasharray:2 4"/>
   <line x1="50.0" y1="60.0" x2="712.0" y2="60.0" class="q6gr-smuted" style="stroke-width:1"/>
-  <text x="712.0" y="54.0" class="q6gr-tmuted" style="font-size:12px" text-anchor="end">0 (이온화)</text>
+  <text x="50.0" y="54.0" class="q6gr-tmuted" style="font-size:12px" text-anchor="start">0 (이온화)</text>
   <line x1="170.0" y1="579.9" x2="250.0" y2="579.9" class="q6gr-sink" style="stroke-width:3"/>
   <line x1="170.0" y1="190.0" x2="250.0" y2="190.0" class="q6gr-sink" style="stroke-width:3"/>
   <line x1="330.0" y1="190.0" x2="410.0" y2="190.0" class="q6gr-sink" style="stroke-width:3"/>
@@ -89,29 +89,31 @@
   <text x="414.0" y="195.0" class="q6gr-tink q6gr-b q6gr-halo" style="font-size:14px" text-anchor="start">2p</text>
   <text x="166.0" y="122.8" class="q6gr-tink q6gr-b q6gr-halo" style="font-size:12px" text-anchor="end">3s</text>
   <text x="326.0" y="122.8" class="q6gr-tink q6gr-b q6gr-halo" style="font-size:12px" text-anchor="end">3p</text>
-  <text x="466.0" y="122.8" class="q6gr-tink q6gr-b q6gr-halo" style="font-size:12px" text-anchor="end">3d</text>
-  <text x="166.0" y="97.5" class="q6gr-tink q6gr-b q6gr-halo" style="font-size:12px" text-anchor="end">4s</text>
-  <text x="326.0" y="97.5" class="q6gr-tink q6gr-b q6gr-halo" style="font-size:12px" text-anchor="end">4p</text>
-  <text x="466.0" y="97.5" class="q6gr-tink q6gr-b q6gr-halo" style="font-size:12px" text-anchor="end">4d</text>
-  <text x="596.0" y="97.5" class="q6gr-tink q6gr-b q6gr-halo" style="font-size:12px" text-anchor="end">4f</text>
+  <text x="554.0" y="122.8" class="q6gr-tink q6gr-b q6gr-halo" style="font-size:12px" text-anchor="start">3d</text>
+  <text x="210.0" y="87.5" class="q6gr-tink q6gr-b q6gr-halo" style="font-size:12px" text-anchor="middle">4s</text>
+  <text x="370.0" y="87.5" class="q6gr-tink q6gr-b q6gr-halo" style="font-size:12px" text-anchor="middle">4p</text>
+  <text x="510.0" y="87.5" class="q6gr-tink q6gr-b q6gr-halo" style="font-size:12px" text-anchor="middle">4d</text>
+  <text x="640.0" y="87.5" class="q6gr-tink q6gr-b q6gr-halo" style="font-size:12px" text-anchor="middle">4f</text>
   <text x="712.0" y="571.9" class="q6gr-tmuted" style="font-size:12px" text-anchor="end">−13.6 eV</text>
   <text x="712.0" y="182.0" class="q6gr-tmuted" style="font-size:12px" text-anchor="end">−3.40 eV</text>
-  <line x1="340.0" y1="192.0" x2="220.4" y2="570.3" class="q6gr-sblue" style="stroke-width:2.0"/>
-  <polygon points="218.0,577.9 216.7,568.1 224.7,570.6" class="q6gr-fblue"/>
-  <text x="309.0" y="415.0" class="q6gr-tblue q6gr-b q6gr-halo" style="font-size:13px" text-anchor="start">121.6 nm</text>
-  <line x1="358.0" y1="119.8" x2="236.1" y2="570.2" class="q6gr-sblue" style="stroke-width:2.0"/>
-  <polygon points="234.0,577.9 232.3,568.1 240.4,570.3" class="q6gr-fblue"/>
-  <text x="306.0" y="428.8" class="q6gr-tblue q6gr-b q6gr-halo" style="font-size:13px" text-anchor="start">102.6 nm</text>
+  <line x1="350.0" y1="192.0" x2="246.1" y2="570.2" class="q6gr-sblue" style="stroke-width:2.0"/>
+  <polygon points="244.0,577.9 242.3,568.1 250.4,570.4" class="q6gr-fblue"/>
+  <line x1="332.0" y1="119.8" x2="219.9" y2="570.2" class="q6gr-sblue" style="stroke-width:2.0"/>
+  <polygon points="218.0,577.9 216.1,568.2 224.2,570.2" class="q6gr-fblue"/>
+  <text x="300.9" y="400.0" class="q6gr-tblue q6gr-b q6gr-halo" style="font-size:13px" text-anchor="start">121.6 nm</text>
+  <text x="300.9" y="417.0" class="q6gr-tblue q6gr-halo" style="font-size:12px" text-anchor="start">(2p → 1s)</text>
+  <text x="254.4" y="360.0" class="q6gr-tblue q6gr-b q6gr-halo" style="font-size:13px" text-anchor="end">102.6 nm</text>
+  <text x="254.4" y="377.0" class="q6gr-tblue q6gr-halo" style="font-size:12px" text-anchor="end">(3p → 1s)</text>
   <line x1="240.0" y1="119.8" x2="327.5" y2="183.3" class="q6gr-sblue" style="stroke-width:2.0"/>
   <polygon points="334.0,188.0 324.2,186.1 329.2,179.3" class="q6gr-fblue"/>
-  <line x1="334.0" y1="119.8" x2="246.5" y2="183.3" class="q6gr-sblue" style="stroke-width:2.0"/>
-  <polygon points="240.0,188.0 244.8,179.3 249.8,186.1" class="q6gr-fblue"/>
+  <line x1="350.0" y1="119.8" x2="252.7" y2="183.6" class="q6gr-sblue" style="stroke-width:2.0"/>
+  <polygon points="246.0,188.0 251.2,179.5 255.8,186.6" class="q6gr-fblue"/>
   <line x1="490.0" y1="119.8" x2="396.6" y2="183.5" class="q6gr-sblue" style="stroke-width:2.0"/>
   <polygon points="390.0,188.0 395.1,179.4 399.8,186.4" class="q6gr-fblue"/>
   <line x1="474.0" y1="94.5" x2="410.7" y2="181.5" class="q6gr-sblue" style="stroke-width:2.0"/>
   <polygon points="406.0,188.0 407.9,178.2 414.7,183.2" class="q6gr-fblue"/>
-  <text x="300.0" y="153.7" class="q6gr-tblue q6gr-b q6gr-halo" style="font-size:13px" text-anchor="middle">656 nm (세 전이)</text>
-  <text x="452.0" y="136.5" class="q6gr-tblue q6gr-b q6gr-halo" style="font-size:13px" text-anchor="start">486 nm</text>
+  <text x="290.0" y="218.7" class="q6gr-tblue q6gr-b q6gr-halo" style="font-size:13px" text-anchor="middle"><tspan style="font-style:italic">n</tspan> = 3 → 2 (세 전이): 656 nm</text>
+  <text x="424.0" y="170.9" class="q6gr-tblue q6gr-b q6gr-halo" style="font-size:13px" text-anchor="start">486 nm (4d → 2p)</text>
   <line x1="188.0" y1="193.0" x2="188.0" y2="568.9" class="q6gr-sred" style="stroke-width:2.0;stroke-dasharray:6 4"/>
   <polygon points="188.0,576.9 183.8,567.9 192.2,567.9" class="q6gr-fred"/>
   <line x1="180.0" y1="377.0" x2="196.0" y2="393.0" class="q6gr-sred" style="stroke-width:2.4"/>
@@ -119,18 +121,18 @@
   <text x="174.0" y="355.0" class="q6gr-tred q6gr-b q6gr-halo" style="font-size:13px" text-anchor="end">Δ<tspan style="font-style:italic">l</tspan> = 0 금지</text>
   <text x="174.0" y="405.0" class="q6gr-tred q6gr-halo" style="font-size:13px" text-anchor="end">두 광자 붕괴</text>
   <text x="174.0" y="423.0" class="q6gr-tred q6gr-halo" style="font-size:13px" text-anchor="end">(수명 약 0.12 s)</text>
-  <line x1="232.0" y1="120.8" x2="232.0" y2="180.0" class="q6gr-smuted" style="stroke-width:1.6;stroke-dasharray:4 3"/>
-  <polygon points="232.0,187.0 228.2,179.0 235.8,179.0" class="q6gr-fmuted"/>
-  <line x1="227.0" y1="148.9" x2="237.0" y2="158.9" class="q6gr-smuted" style="stroke-width:2.4"/>
-  <line x1="227.0" y1="158.9" x2="237.0" y2="148.9" class="q6gr-smuted" style="stroke-width:2.4"/>
+  <line x1="214.0" y1="120.8" x2="214.0" y2="180.0" class="q6gr-smuted" style="stroke-width:1.6;stroke-dasharray:4 3"/>
+  <polygon points="214.0,187.0 210.2,179.0 217.8,179.0" class="q6gr-fmuted"/>
+  <line x1="209.0" y1="148.9" x2="219.0" y2="158.9" class="q6gr-smuted" style="stroke-width:2.4"/>
+  <line x1="209.0" y1="158.9" x2="219.0" y2="148.9" class="q6gr-smuted" style="stroke-width:2.4"/>
   <line x1="380.0" y1="120.8" x2="380.0" y2="180.0" class="q6gr-smuted" style="stroke-width:1.6;stroke-dasharray:4 3"/>
   <polygon points="380.0,187.0 376.2,179.0 383.8,179.0" class="q6gr-fmuted"/>
   <line x1="375.0" y1="148.9" x2="385.0" y2="158.9" class="q6gr-smuted" style="stroke-width:2.4"/>
   <line x1="375.0" y1="158.9" x2="385.0" y2="148.9" class="q6gr-smuted" style="stroke-width:2.4"/>
   <line x1="540.0" y1="120.8" x2="256.8" y2="185.4" class="q6gr-smuted" style="stroke-width:1.6;stroke-dasharray:4 3"/>
   <polygon points="250.0,187.0 257.0,181.5 258.6,188.9" class="q6gr-fmuted"/>
-  <line x1="450.0" y1="133.9" x2="460.0" y2="143.9" class="q6gr-smuted" style="stroke-width:2.4"/>
-  <line x1="450.0" y1="143.9" x2="460.0" y2="133.9" class="q6gr-smuted" style="stroke-width:2.4"/>
+  <line x1="500.2" y1="121.4" x2="510.2" y2="131.4" class="q6gr-smuted" style="stroke-width:2.4"/>
+  <line x1="500.2" y1="131.4" x2="510.2" y2="121.4" class="q6gr-smuted" style="stroke-width:2.4"/>
   <rect x="443.0" y="308.0" width="250.0" height="104.0" rx="6" class="q6gr-fpanel" style="stroke:var(--fig-line);stroke-width:1"/>
   <line x1="455.0" y1="330.0" x2="487.0" y2="330.0" class="q6gr-sblue" style="stroke-width:2"/>
   <polygon points="495.0,330.0 486.0,334.2 486.0,325.8" class="q6gr-fblue"/>

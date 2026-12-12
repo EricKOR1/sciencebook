@@ -78,13 +78,13 @@ flowchart LR
 | 전자기학 「전자기파」 '에너지·운동량 수송과 세기' | $u=\varepsilon_0E^2$, 세기 $I=\tfrac12c\varepsilon_0E_0^2$ | 빛의 세기를 전이율로 바꾸는 다리 |
 | 전자기학 「퍼텐셜과 복사」 '전기 쌍극자 복사', '복사 반작용' | $\langle P\rangle=\mu_0p_0^2\omega^4/12\pi c$, 고전 진동자의 수명 | 자발 방출률 $\times\hbar\omega_0$ 와 고전 일률의 대응, 진동자 세기 |
 
-기호를 맞춰 두자. 물리화학 10 의 두 준위 1·2 는 이 단원의 $\lvert a\rangle$(아래)·$\lvert b\rangle$(위)이고, 그 단원의 전이 쌍극자 모멘트 $\mu_{fi}$ 는 이 단원의 $\boldsymbol{\wp}$ 이다. 전기 쌍극자 모멘트 연산자를 $\hat{\mathbf p}$ 로 쓰면 운동량과 겹치므로, 이 단원에서는 쌍극자 연산자를 $q\hat{\mathbf r}$ 로 풀어 쓰고 그 행렬 원소만 $\boldsymbol{\wp}$ 로 쓴다. 빛의 전기장은 $\mathbf E$, 그 진폭은 $E_0$ 이다(에너지 $E_a$, $E_b$ 와는 첨자로 구별된다).
+기호를 맞춰 두자. 물리화학 10 의 두 준위 1·2 는 이 단원의 $\lvert a\rangle$(아래)·$\lvert b\rangle$(위)이고, 그 단원의 전이 쌍극자 모멘트 $\mu_{fi}$ 는 이 단원의 $\boldsymbol{\wp}$ 이다. 전기 쌍극자 모멘트 연산자를 $\hat{\mathbf p}$ 로 쓰면 운동량과 겹치므로, 이 단원에서는 쌍극자 연산자를 $q\hat{\mathbf r}$ 로 풀어 쓰고 그 행렬 원소만 $\boldsymbol{\wp}$ 로 쓴다. 빛의 전기장은 에너지 $E_a$, $E_b$ 와 헷갈리지 않게 「시간 무관 섭동 이론」처럼 $\boldsymbol{\mathcal E}$, 그 진폭은 $\mathcal E_0$ 으로 쓴다(전자기학의 $\mathbf E$, $E_0$ 과 같은 양).
 
 ### 준비 운동 (사전 진단)
 
 **Q1.** $\hat H$ 가 시간에 무관할 때 $\Psi(0)=c_a\psi_a+c_b\psi_b$ 이면 $\Psi(t)$ 는? 이때 $\lvert c_b\rvert^2$ 은 시간에 따라 변하는가?
 
-**Q2.** 평면파 빛의 전기장 진폭이 $E_0=1.0\times10^3\ \mathrm{V/m}$ 일 때 세기 $I$ 와 시간 평균 에너지 밀도 $\langle u\rangle$ 를 구하시오.
+**Q2.** 평면파 빛의 전기장 진폭이 $\mathcal E_0=1.0\times10^3\ \mathrm{V/m}$ 일 때 세기 $I$ 와 시간 평균 에너지 밀도 $\langle u\rangle$ 를 구하시오.
 
 **Q3.** $\int_{-\infty}^{\infty}\dfrac{\sin^2x}{x^2}dx=\pi$ 를 쓰면 $\displaystyle\int_{-\infty}^{\infty}\frac{\sin^2(xt/2)}{x^2}dx$ 는 얼마인가?
 
@@ -95,7 +95,7 @@ flowchart LR
 
 **Q1.** $\Psi(t)=c_a\psi_ae^{-iE_at/\hbar}+c_b\psi_be^{-iE_bt/\hbar}$. 계수의 크기는 변하지 않는다. 위상만 돌 뿐 '전이'는 없다. 전이에는 시간에 따라 변하는 섭동이 필요하다.
 
-**Q2.** $I=\tfrac12c\varepsilon_0E_0^2=\tfrac12(2.998\times10^8)(8.854\times10^{-12})(10^6)=1.33\times10^3\ \mathrm{W/m^2}$, $\langle u\rangle=I/c=4.43\times10^{-6}\ \mathrm{J/m^3}$.
+**Q2.** $I=\tfrac12c\varepsilon_0\mathcal E_0^2=\tfrac12(2.998\times10^8)(8.854\times10^{-12})(10^6)=1.33\times10^3\ \mathrm{W/m^2}$, $\langle u\rangle=I/c=4.43\times10^{-6}\ \mathrm{J/m^3}$.
 
 **Q3.** $y=xt/2$ 로 바꾸면 $dx=2dy/t$, $x^2=4y^2/t^2$ 이므로 $\dfrac{t}{2}\displaystyle\int\frac{\sin^2y}{y^2}dy=\frac{\pi t}{2}$. 시간에 비례한다. ⑤·⑨에서 전이율이 일정해지는 까닭이다.
 
@@ -254,10 +254,10 @@ $\dfrac{d}{dt}\lvert c_b\rvert^2=\dfrac{2}{\hbar}\,\mathrm{Im}\big(c_b^*H'_{ba}e
 
 #### 진동하는 전기장과 쌍극자 행렬 원소
 
-원자가 선편광된 단색광 $\mathbf E=E_0\hat{\boldsymbol\varepsilon}\cos\omega t$ 를 받는다($\hat{\boldsymbol\varepsilon}$ 은 편광 방향의 단위 벡터). 빛의 파장이 원자보다 훨씬 길다는 **전기 쌍극자 근사**(⑤에서 따진다)에서 섭동은 전하 $q$ 의 쌍극자 에너지이다.
+원자가 선편광된 단색광 $\boldsymbol{\mathcal E}=\mathcal E_0\hat{\boldsymbol\varepsilon}\cos\omega t$ 를 받는다($\hat{\boldsymbol\varepsilon}$ 은 편광 방향의 단위 벡터). 빛의 파장이 원자보다 훨씬 길다는 **전기 쌍극자 근사**(⑤에서 따진다)에서 섭동은 전하 $q$ 의 쌍극자 에너지이다.
 
 $$
-\hat H'(t)=-q\,\hat{\mathbf r}\cdot\mathbf E=-q\,E_0\,\hat{\boldsymbol\varepsilon}\cdot\hat{\mathbf r}\,\cos\omega t
+\hat H'(t)=-q\,\hat{\mathbf r}\cdot\boldsymbol{\mathcal E}=-q\,\mathcal E_0\,\hat{\boldsymbol\varepsilon}\cdot\hat{\mathbf r}\,\cos\omega t
 $$
 
 두 상태를 잇는 쌍극자 행렬 원소를
@@ -266,7 +266,7 @@ $$
 \boldsymbol{\wp}\equiv q\,\langle b\vert\hat{\mathbf r}\vert a\rangle
 $$
 
-로 정의하고 이 단원 끝까지 이 기호를 쓴다(전자이면 $q=-e$). 그러면 $H'_{ba}=V_{ba}\cos\omega t$, $V_{ba}=-\boldsymbol{\wp}\cdot\hat{\boldsymbol\varepsilon}\,E_0$ 이다.
+로 정의하고 이 단원 끝까지 이 기호를 쓴다(전자이면 $q=-e$). 그러면 $H'_{ba}=V_{ba}\cos\omega t$, $V_{ba}=-\boldsymbol{\wp}\cdot\hat{\boldsymbol\varepsilon}\,\mathcal E_0$ 이다.
 
 #### 회전파 근사
 
@@ -300,21 +300,21 @@ $$
 둘째 식을 미분하고 첫째 식으로 $\dot c_a$ 를 지우면, $\lvert V_{ba}\rvert^2=\hbar^2\Omega^2$ 으로 쓸 때
 
 $$
-\ddot c_b+i\Delta\,\dot c_b+\frac{\Omega^2}{4}c_b=0,\qquad \Omega\equiv\frac{\lvert\boldsymbol{\wp}\cdot\hat{\boldsymbol\varepsilon}\rvert E_0}{\hbar}
+\ddot c_b+i\Delta\,\dot c_b+\frac{\Omega^2}{4}c_b=0,\qquad \Omega\equiv\frac{\lvert\boldsymbol{\wp}\cdot\hat{\boldsymbol\varepsilon}\rvert \mathcal E_0}{\hbar}
 $$
 
-이다. $\Omega$ 가 **라비 진동수**(Rabi frequency)이다. 상수 계수 2계 방정식이므로(수학 도구 4) $c_b\propto e^{\lambda t}$ 를 넣으면 $\lambda=\tfrac{i}{2}(-\Delta\pm\Omega_R)$ 이고
+이다. $\Omega$ 가 **라비 진동수**(Rabi frequency)이다. 상수 계수 2계 방정식이므로(수학 도구 4) $c_b\propto e^{\lambda t}$ 를 넣으면 $\lambda=\tfrac{i}{2}(-\Delta\pm W)$ 이고
 
 $$
-\Omega_R\equiv\sqrt{\Omega^2+\Delta^2}
+W\equiv\sqrt{\Omega^2+\Delta^2}
 $$
 
-를 **일반화된 라비 진동수**라 한다. 처음 조건 $c_a(0)=1$, $c_b(0)=0$ 에서 $c_b(0)=0$ 은 두 해를 빼서 사인으로 만들고, $\dot c_b(0)=-iV_{ba}/2\hbar$ 가 계수를 정한다.
+를 **일반화된 라비 진동수**라 한다(「스핀과 각운동량의 덧셈」 '자기 공명과 라비 진동'의 $W$ 와 같은 양, 같은 기호). 처음 조건 $c_a(0)=1$, $c_b(0)=0$ 에서 $c_b(0)=0$ 은 두 해를 빼서 사인으로 만들고, $\dot c_b(0)=-iV_{ba}/2\hbar$ 가 계수를 정한다.
 
 $$
 \begin{aligned}
-c_b(t)&=-\,\frac{iV_{ba}}{\hbar\Omega_R}\,e^{-i\Delta t/2}\sin\frac{\Omega_Rt}{2}\\
-c_a(t)&=e^{i\Delta t/2}\Big[\cos\frac{\Omega_Rt}{2}-\frac{i\Delta}{\Omega_R}\sin\frac{\Omega_Rt}{2}\Big]
+c_b(t)&=-\,\frac{iV_{ba}}{\hbar W}\,e^{-i\Delta t/2}\sin\frac{Wt}{2}\\
+c_a(t)&=e^{i\Delta t/2}\Big[\cos\frac{Wt}{2}-\frac{i\Delta}{W}\sin\frac{Wt}{2}\Big]
 \end{aligned}
 $$
 
@@ -323,11 +323,11 @@ $$
 > [!IMPORTANT]
 > **라비 공식(회전파 근사의 엄밀해)**
 > $$
-> P_{a\to b}(t)=\frac{\Omega^2}{\Omega^2+\Delta^2}\,\sin^2\!\frac{\Omega_Rt}{2},
-> \qquad \Omega_R=\sqrt{\Omega^2+\Delta^2}
+> P_{a\to b}(t)=\frac{\Omega^2}{\Omega^2+\Delta^2}\,\sin^2\!\frac{Wt}{2},
+> \qquad W=\sqrt{\Omega^2+\Delta^2}
 > $$
 
-이다. 공명($\Delta=0$)에서는 확률이 0 과 1 사이를 진동수 $\Omega$ 로 완전히 오간다. $\Omega t=\pi$ 인 펄스(**$\pi$ 펄스**)는 원자를 위 준위로 확실히 옮기고, $\Omega t=\pi/2$ 인 펄스는 같은 비율의 중첩을 만든다. 어긋나면 진동은 빨라지지만($\Omega_R>\Omega$) 진폭이 $\Omega^2/(\Omega^2+\Delta^2)$ 로 줄어 끝까지 옮겨 가지 못한다. 진폭이 절반이 되는 어긋남이 $\lvert\Delta\rvert=\Omega$ 이므로 **센 빛은 넓은 진동수 범위에서 원자를 움직인다**(세기 넓어짐, power broadening).
+이다. 공명($\Delta=0$)에서는 확률이 0 과 1 사이를 진동수 $\Omega$ 로 완전히 오간다. $\Omega t=\pi$ 인 펄스(**$\pi$ 펄스**)는 원자를 위 준위로 확실히 옮기고, $\Omega t=\pi/2$ 인 펄스는 같은 비율의 중첩을 만든다. 어긋나면 진동은 빨라지지만($W>\Omega$) 진폭이 $\Omega^2/(\Omega^2+\Delta^2)$ 로 줄어 끝까지 옮겨 가지 못한다. 진폭이 절반이 되는 어긋남이 $\lvert\Delta\rvert=\Omega$ 이므로 **센 빛은 넓은 진동수 범위에서 원자를 움직인다**(세기 넓어짐, power broadening).
 
 <!-- 그림 요청: 라비 진동 곡선. 가로축 Ωt (0 ~ 4π, 눈금 π 마다), 세로축 P_{a→b}(0 ~ 1). 세 곡선: Δ = 0 (실선, sin²(Ωt/2), Ωt = π 에서 1), Δ = Ω (파선, ½ sin²(√2 Ωt/2), 최댓값 0.5, 첫 봉우리 Ωt = π/√2 ≈ 2.22), Δ = 2Ω (점선, 0.2 sin²(√5 Ωt/2), 최댓값 0.2, 첫 봉우리 Ωt = π/√5 ≈ 1.40). Ωt = π 와 π/2 에 세로 보조선과 "π 펄스", "π/2 펄스" 이름표. 오른쪽 작은 칸에 진폭 Ω²/(Ω² + Δ²) 을 Δ/Ω (−4 ~ 4) 에 대해 그린 로런츠 모양 곡선(반치 전폭 2Ω). -->
 
@@ -339,36 +339,36 @@ $$
 |---|---|
 | 아래·위 준위 $\lvert a\rangle$, $\lvert b\rangle$ | 에너지가 낮은·높은 스핀 상태(양성자는 $\lvert\uparrow\rangle$, $\lvert\downarrow\rangle$) |
 | 전이 진동수 $\omega_0=(E_b-E_a)/\hbar$ | 라모어 진동수의 크기 $\lvert\omega_0\rvert=\lvert\gamma\rvert B_0$ |
-| 결합 $-q\hat{\mathbf r}\cdot\mathbf E(t)$, 행렬 원소 $\boldsymbol{\wp}$ | 결합 $-\gamma\hat{\mathbf S}\cdot\mathbf B_1(t)$, 행렬 원소 $\gamma\hbar B_1/2$ |
+| 결합 $-q\hat{\mathbf r}\cdot\boldsymbol{\mathcal E}(t)$, 행렬 원소 $\boldsymbol{\wp}$ | 결합 $-\gamma\hat{\mathbf S}\cdot\mathbf B_1(t)$, 행렬 원소 $\gamma\hbar B_1/2$ |
 | 선편광 $\cos\omega t$ 의 한쪽 회전 성분만 남김(RWA) | 회전 자기장(선진동 자기장이면 같은 근사) |
-| $\Omega=\lvert\boldsymbol{\wp}\cdot\hat{\boldsymbol\varepsilon}\rvert E_0/\hbar$ | $\Omega=\lvert\gamma\rvert B_1$ ($B_1$: 회전 자기장의 세기) |
+| $\Omega=\lvert\boldsymbol{\wp}\cdot\hat{\boldsymbol\varepsilon}\rvert \mathcal E_0/\hbar$ | $\Omega=\lvert\gamma\rvert B_1$ ($B_1$: 회전 자기장의 세기) |
 | 어긋남 $\Delta=\omega-\omega_0$ | 같다(회전 틀에 남는 세차) |
 | 상태 $(c_a,c_b)$ 의 블로흐 벡터 | 스핀 기댓값 $\langle\hat{\mathbf S}\rangle$ 의 방향 |
 | $\pi$ 펄스: 흡수로 위 준위에 | $\pi$ 펄스: 스핀 뒤집기 |
 
-두 경우 모두 $\Omega$ 는 '회전하는 성분이 만드는 비대각 행렬 원소의 크기의 2 배'를 $\hbar$ 로 나눈 것이다. 선편광 전기장 $E_0\cos\omega t$ 는 세기 $E_0/2$ 인 두 회전 성분의 합이고, 그 한쪽의 행렬 원소 $\lvert\boldsymbol{\wp}\cdot\hat{\boldsymbol\varepsilon}\rvert E_0/2$ 의 2 배가 $\hbar\Omega$ 이다. 그래서 원자 시계의 마이크로파 펄스, 이온 덫 큐비트의 레이저 펄스, MRI 의 라디오파 펄스가 모두 같은 '펄스 각' $\Omega t$ 의 말로 설계된다.
+두 경우 모두 $\Omega$ 는 '회전하는 성분이 만드는 비대각 행렬 원소의 크기의 2 배'를 $\hbar$ 로 나눈 것이다. 선편광 전기장 $\mathcal E_0\cos\omega t$ 는 세기 $\mathcal E_0/2$ 인 두 회전 성분의 합이고, 그 한쪽의 행렬 원소 $\lvert\boldsymbol{\wp}\cdot\hat{\boldsymbol\varepsilon}\rvert \mathcal E_0/2$ 의 2 배가 $\hbar\Omega$ 이다. 그래서 원자 시계의 마이크로파 펄스, 이온 덫 큐비트의 레이저 펄스, MRI 의 라디오파 펄스가 모두 같은 '펄스 각' $\Omega t$ 의 말로 설계된다.
 
 #### 예제 2 — 루비듐 원자의 라비 진동수와 $\pi$ 펄스
 
 루비듐 원자의 780 nm 공명 전이를 2준위계로 보고, 쌍극자 행렬 원소가 편광과 나란하며 $\lvert\boldsymbol{\wp}\rvert=2.99\,ea_0$ 라 하자(측정된 수명 약 26 ns 를 ⑥의 $A$ 식에 넣어 거꾸로 구한 2준위 모형의 값. 실제 원자의 초미세 준위 구조는 무시한다). 세기 $I=10\ \mathrm{mW/cm^2}$ 의 공명 레이저에서 (1) 전기장 진폭 (2) 라비 진동수 $\Omega/2\pi$ (3) $\pi$ 펄스의 길이를 구하시오. (4) 위 준위의 수명이 약 26 ns 일 때 라비 진동을 몇 번이나 볼 수 있겠는가?
 
 **풀이**
-(1) $I=100\ \mathrm{W/m^2}$, $E_0=\sqrt{2I/c\varepsilon_0}=\sqrt{2\times100/(2.998\times10^8\times8.854\times10^{-12})}=274\ \mathrm{V/m}$.
+(1) $I=100\ \mathrm{W/m^2}$, $\mathcal E_0=\sqrt{2I/c\varepsilon_0}=\sqrt{2\times100/(2.998\times10^8\times8.854\times10^{-12})}=274\ \mathrm{V/m}$.
 (2) $\lvert\boldsymbol{\wp}\rvert=2.99\times1.602\times10^{-19}\times5.292\times10^{-11}=2.54\times10^{-29}\ \mathrm{C\cdot m}$,
-$\Omega=\lvert\boldsymbol{\wp}\rvert E_0/\hbar=2.54\times10^{-29}\times274/1.055\times10^{-34}=6.60\times10^7\ \mathrm{s^{-1}}$, $\Omega/2\pi=10.5\ \mathrm{MHz}$.
+$\Omega=\lvert\boldsymbol{\wp}\rvert \mathcal E_0/\hbar=2.54\times10^{-29}\times274/1.055\times10^{-34}=6.60\times10^7\ \mathrm{s^{-1}}$, $\Omega/2\pi=10.5\ \mathrm{MHz}$.
 (3) $t_\pi=\pi/\Omega=47.6\ \mathrm{ns}$.
 (4) $\pi$ 펄스가 수명보다 길다. 한 번 뒤집히는 동안 들뜬 원자의 상당수가 이미 자발 방출로 돌아오므로 진동은 한두 번 만에 흐려진다. 세기를 100 배(1 W/cm²)로 올리면 $\Omega\propto\sqrt I$ 로 10 배가 되어 $t_\pi=4.8\ \mathrm{ns}$, 수명 동안 대여섯 번 오가는 진동을 볼 수 있다.
 
-**점검** 차원: $[\wp E_0/\hbar]=\mathrm{C\cdot m\cdot V/m/(J\cdot s)}=\mathrm{s^{-1}}$. $\Omega\propto\sqrt I$ 이므로 확률이 아니라 **진폭**이 세기의 제곱근에 비례한다는 점이 섭동 이론(전이 확률 $\propto I$)과 다르다.
+**점검** 차원: $[\wp \mathcal E_0/\hbar]=\mathrm{C\cdot m\cdot V/m/(J\cdot s)}=\mathrm{s^{-1}}$. $\Omega\propto\sqrt I$ 이므로 확률이 아니라 **진폭**이 세기의 제곱근에 비례한다는 점이 섭동 이론(전이 확률 $\propto I$)과 다르다.
 
 #### 예제 3 — 어긋난 구동
 
-라비 진동수 $\Omega/2\pi=5.0\ \mathrm{MHz}$ 의 빛을 $\Delta/2\pi=12\ \mathrm{MHz}$ 어긋나게 쪼였다. (1) $\Omega_R/2\pi$ (2) 위 준위 확률의 최댓값 (3) 처음 최댓값에 이르는 시각을 구하시오.
+라비 진동수 $\Omega/2\pi=5.0\ \mathrm{MHz}$ 의 빛을 $\Delta/2\pi=12\ \mathrm{MHz}$ 어긋나게 쪼였다. (1) $W/2\pi$ (2) 위 준위 확률의 최댓값 (3) 처음 최댓값에 이르는 시각을 구하시오.
 
 **풀이**
-(1) $\Omega_R/2\pi=\sqrt{5^2+12^2}=13\ \mathrm{MHz}$.
-(2) $\Omega^2/\Omega_R^2=25/169=0.148$.
-(3) $\Omega_Rt/2=\pi/2$ 에서 $t=\pi/\Omega_R=1/(2\times13\ \mathrm{MHz})=38.5\ \mathrm{ns}$.
+(1) $W/2\pi=\sqrt{5^2+12^2}=13\ \mathrm{MHz}$.
+(2) $\Omega^2/W^2=25/169=0.148$.
+(3) $Wt/2=\pi/2$ 에서 $t=\pi/W=1/(2\times13\ \mathrm{MHz})=38.5\ \mathrm{ns}$.
 
 **의미** 어긋남이 라비 진동수의 2.4 배이면 원자는 15 % 까지만 올라갔다가 돌아온다. 공명에서 $\pi$ 펄스였던 길이($t_\pi=100\ \mathrm{ns}$)를 그대로 쓰면 $P=0.148\sin^2(1.30\pi)=0.10$ 이다. 펄스 길이와 진동수의 정밀한 맞춤이 큐비트 조작의 기본인 까닭이다.
 
@@ -382,7 +382,7 @@ $\Omega=\lvert\boldsymbol{\wp}\rvert E_0/\hbar=2.54\times10^{-29}\times274/1.055
 <details>
 <summary>정답</summary>
 
-1. X — $\Omega\propto E_0\propto\sqrt I$ 이므로 2 배.
+1. X — $\Omega\propto \mathcal E_0\propto\sqrt I$ 이므로 2 배.
 2. 0.5
 3. $\omega_0+\omega\approx2\omega_0$
 4. $\Omega t=\pi/2$ 에서 $t=1/(4\times2.0\ \mathrm{MHz})=125\ \mathrm{ns}$.
@@ -432,24 +432,24 @@ $$
 
 #### 예제 4 — 덫 속 이온을 두드리는 전기장 펄스
 
-진동수 $\omega=2\pi\times1.0\ \mathrm{MHz}$ 의 조화 덫에 바닥 상태로 갇힌 $^{40}\mathrm{Ca}^+$ 이온($m=40\ \mathrm{u}$, 전하 $e$)에 가우스 모양의 떠도는 전기장 펄스 $E(t)=E_0e^{-t^2/\tau^2}$ ($E_0=0.010\ \mathrm{V/m}$, 덫 축 방향)가 지나간다. (1) 1차 섭동 이론으로 $P_{0\to1}$ 의 식을 구하시오. (2) $\tau=0.10$, $0.50$, $2.0\ \mathrm{\mu s}$ 일 때 값을 구하고, $P_{0\to1}$ 이 가장 큰 $\tau$ 를 구하시오. (3) $P_{0\to2}$ 는 1차에서 얼마인가?
+진동수 $\omega=2\pi\times1.0\ \mathrm{MHz}$ 의 조화 덫에 바닥 상태로 갇힌 $^{40}\mathrm{Ca}^+$ 이온($m=40\ \mathrm{u}$, 전하 $e$)에 가우스 모양의 떠도는 전기장 펄스 $\mathcal E(t)=\mathcal E_0e^{-t^2/\tau^2}$ ($\mathcal E_0=0.010\ \mathrm{V/m}$, 덫 축 방향)가 지나간다. (1) 1차 섭동 이론으로 $P_{0\to1}$ 의 식을 구하시오. (2) $\tau=0.10$, $0.50$, $2.0\ \mathrm{\mu s}$ 일 때 값을 구하고, $P_{0\to1}$ 이 가장 큰 $\tau$ 를 구하시오. (3) $P_{0\to2}$ 는 1차에서 얼마인가?
 
 **풀이**
-(1) $\hat H'=-eE(t)\hat x$ 이고 양자역학 4 에서 $\langle1\vert\hat x\vert0\rangle=x_0/\sqrt2=\sqrt{\hbar/2m\omega}$ 이다. 가우스 적분 $\int e^{-t^2/\tau^2}e^{i\omega t}dt=\sqrt\pi\,\tau\,e^{-\omega^2\tau^2/4}$ 를 쓰면
+(1) $\hat H'=-e\mathcal E(t)\hat x$ 이고 양자역학 4 에서 $\langle1\vert\hat x\vert0\rangle=x_0/\sqrt2=\sqrt{\hbar/2m\omega}$ 이다. 가우스 적분 $\int e^{-t^2/\tau^2}e^{i\omega t}dt=\sqrt\pi\,\tau\,e^{-\omega^2\tau^2/4}$ 를 쓰면
 
 $$
 \begin{aligned}
-c_1&=\frac{i}{\hbar}\,eE_0\sqrt{\frac{\hbar}{2m\omega}}\,\sqrt\pi\,\tau\,e^{-\omega^2\tau^2/4}\\
-P_{0\to1}&=\frac{\pi e^2E_0^2\tau^2}{2m\hbar\omega}\,e^{-\omega^2\tau^2/2}
+c_1&=\frac{i}{\hbar}\,e\mathcal E_0\sqrt{\frac{\hbar}{2m\omega}}\,\sqrt\pi\,\tau\,e^{-\omega^2\tau^2/4}\\
+P_{0\to1}&=\frac{\pi e^2\mathcal E_0^2\tau^2}{2m\hbar\omega}\,e^{-\omega^2\tau^2/2}
 \end{aligned}
 $$
 
 (2) $m=6.64\times10^{-26}\ \mathrm{kg}$, $\omega=6.28\times10^6\ \mathrm{s^{-1}}$ 를 넣으면 $\tau=0.10\ \mathrm{\mu s}$ ($\omega\tau=0.63$): $7.5\times10^{-4}$, $\tau=0.50\ \mathrm{\mu s}$ ($\omega\tau=3.1$): $1.6\times10^{-4}$, $\tau=2.0\ \mathrm{\mu s}$ ($\omega\tau=12.6$): $2\times10^{-35}$. $\tau^2e^{-\omega^2\tau^2/2}$ 을 미분해 0 으로 두면 $\omega\tau=\sqrt2$, 곧 $\tau=0.23\ \mathrm{\mu s}$ 에서 최대 $1.7\times10^{-3}$ 이다.
 (3) $\langle2\vert\hat x\vert0\rangle=0$ 이므로 1차에서 0 이다(선택 규칙 $\Delta n=\pm1$). 2차에서야 $\lvert c_1\rvert^4$ 정도의 크기로 나타난다.
 
-**점검과 의미** 모든 확률이 $10^{-3}$ 이하이므로 1차 근사가 정당하다. 진동 주기(1 μs)보다 훨씬 느린 펄스는 이온을 거의 들뜨게 하지 못한다(단열 극한, 지수적으로 작다). 아주 짧은 펄스($\omega\tau\ll1$)에서는 $P_{0\to1}\to(eE_0\sqrt\pi\tau)^2/2m\hbar\omega=p^2/2m\hbar\omega$ 인데, $p=\int eE\,dt$ 는 이온이 받은 충격량이다. 양자역학 4 '결맞는 상태'에서 충격량 $p$ 를 받은 바닥 상태는 $\lvert\alpha\rvert^2=p^2/2m\hbar\omega$ 인 결맞는 상태가 되고, 그 $n=1$ 확률은 $\lvert\alpha\rvert^2e^{-\lvert\alpha\rvert^2}\approx\lvert\alpha\rvert^2$ 이다. 두 방법이 맞아떨어진다.
+**점검과 의미** 모든 확률이 $10^{-3}$ 이하이므로 1차 근사가 정당하다. 진동 주기(1 μs)보다 훨씬 느린 펄스는 이온을 거의 들뜨게 하지 못한다(단열 극한, 지수적으로 작다). 아주 짧은 펄스($\omega\tau\ll1$)에서는 $P_{0\to1}\to(e\mathcal E_0\sqrt\pi\tau)^2/2m\hbar\omega=p^2/2m\hbar\omega$ 인데, $p=\int e\mathcal E\,dt$ 는 이온이 받은 충격량이다. 양자역학 4 '결맞는 상태'에서 충격량 $p$ 를 받은 바닥 상태는 $\lvert\alpha\rvert^2=p^2/2m\hbar\omega$ 인 결맞는 상태가 되고, 그 $n=1$ 확률은 $\lvert\alpha\rvert^2e^{-\lvert\alpha\rvert^2}\approx\lvert\alpha\rvert^2$ 이다. 두 방법이 맞아떨어진다.
 
-<!-- 그림 요청: 예제 4 의 결과. 가로축 ωτ (0 ~ 5), 세로축 P_{0→1}/P_max (0 ~ 1). 곡선 (ωτ)² e^{−(ωτ)²/2} / (2/e) (봉우리 ωτ = √2 ≈ 1.41 에서 1). 왼쪽 영역(ωτ ≲ 0.5)에 "갑작스러운 극한: P ∝ 충격량²", 오른쪽 영역(ωτ ≳ 3)에 "단열 극한: 지수적으로 작다" 이름표. 위쪽 작은 그림으로 ωτ = 0.3, 1.4, 4 인 세 가우스 펄스 E(t) 모양을 진동 주기 2π/ω 와 같은 시간 축에 겹쳐 그린다. -->
+<!-- 그림 요청: 예제 4 의 결과. 가로축 ωτ (0 ~ 5), 세로축 P_{0→1}/P_max (0 ~ 1). 곡선 (ωτ)² e^{−(ωτ)²/2} / (2/e) (봉우리 ωτ = √2 ≈ 1.41 에서 1). 왼쪽 영역(ωτ ≲ 0.5)에 "갑작스러운 극한: P ∝ 충격량²", 오른쪽 영역(ωτ ≳ 3)에 "단열 극한: 지수적으로 작다" 이름표. 위쪽 작은 그림으로 ωτ = 0.3, 1.4, 4 인 세 가우스 펄스 𝓔(t) 모양을 진동 주기 2π/ω 와 같은 시간 축에 겹쳐 그린다. -->
 
 #### ✔ 바로 확인
 
@@ -490,7 +490,7 @@ $$
 이다. 디딤돌 1 의 함수 $F_t(\omega_0-\omega)$ 에 $\Omega^2=\lvert V_{ba}\rvert^2/\hbar^2$ 를 곱한 꼴이다. 읽을 거리는 셋이다.
 
 1. **공명**: 확률은 $\omega=\omega_0$ 에서 가장 크고, 높이 $\Omega^2t^2/4$ 는 시간의 제곱으로 자란다.
-2. **선 폭과 에너지–시간 관계**: 봉우리의 첫 0 은 $\lvert\omega-\omega_0\rvert=2\pi/t$ 이다. 빛을 $t$ 동안 쪼이면 진동수를 $\delta\omega\sim2\pi/t$, 곧 에너지를 $\delta E\cdot t\sim h$ 정도로만 가려낼 수 있다. 양자역학 3 '에너지–시간 불확정성'의 한 모습이다. 이것은 원자의 성질이 아니라 **측정 시간**의 성질이다(빠른 원자가 빔을 지나는 시간이 선을 넓히는 '통과 시간 넓어짐').
+2. **선 폭과 에너지–시간 관계**: 봉우리의 첫 0 은 $\lvert\omega-\omega_0\rvert=2\pi/t$ 이다. 빛을 $t$ 동안 쪼이면 진동수를 $\delta\omega\sim2\pi/t$, 곧 에너지를 $\delta E\cdot t\sim h$ 정도로만 가려낼 수 있다. 양자역학 3 '에너지–시간 불확정성'의 한 모습이다(그 소절의 만델스탐–탐 관계에서처럼 여기의 $t$ 도 연산자가 아니라 주어진 시간 간격이다). 이것은 원자의 성질이 아니라 **측정 시간**의 성질이다(빠른 원자가 빔을 지나는 시간이 선을 넓히는 '통과 시간 넓어짐').
 3. **에너지 보존이 아니다**: 어긋난 빛($\omega\ne\omega_0$)에도 확률이 0 이 아니다. 짧은 시간에는 에너지가 맞지 않는 전이도 잠시 일어난다. 시간이 길어지면 봉우리 밖의 확률은 $1/(\omega_0-\omega)^2$ 로 묶인 채 출렁이고, 봉우리 안의 확률만 자라 결국 에너지 보존을 회복한다.
 
 #### 엄밀해와 겹쳐 보기
@@ -511,7 +511,7 @@ $$
 
 결론은 간단하다. **섭동 이론은 $P\ll1$ 인 동안만 맞고, 공명에서는 $\Omega t\lesssim1$ 까지만 쓸 수 있다.** 섭동 이론은 '아래 준위가 비어 가는 것'(되돌아오는 흐름)을 모르기 때문이다. 그런데도 1차 결과가 쓸모 있는 것은, 실제 빛은 단색이 아니고 원자는 오래 결맞음을 유지하지 못해서 진폭이 쌓이기 전에 위상이 흐트러지기 때문이다. 그때는 ⑤처럼 확률이 아닌 **전이율**이 의미를 가진다.
 
-<!-- 시뮬레이션 요청: "언제 섭동 이론이 깨지는가" 비교 도구(2D 그래프). 조작: 라비 진동수 Ω (0.01 ~ 3, 단위 임의의 진동수 Γ₀), 어긋남 Δ (−10 ~ 10), 시간 창 t_max (1 ~ 50). 왼쪽 그래프: 가로축 시간 t, 세로축 P_{a→b}(t). 엄밀해 Ω²/(Ω² + Δ²) sin²(√(Ω² + Δ²) t/2) (실선)와 1차 섭동 결과 Ω² sin²(Δt/2)/Δ² (Δ = 0 이면 Ω²t²/4, 점선)를 겹쳐 그리고, 두 곡선의 상대 차이가 10 % 를 넘는 첫 시각에 세로선과 "섭동 이론 깨짐" 표시. 오른쪽 그래프: 고정한 시각 t 에서 가로축 Δ 에 대한 P (엄밀해 실선, 섭동 sinc² 점선) — Ω 를 키우면 봉우리가 넓어지고(세기 넓어짐) 높이가 1 에서 멈추는 반면 섭동 곡선은 계속 높아진다. 숫자 판: Ωt, Ω/|Δ|, 두 결과의 비. 이미 있는 mj-time-freq-uncertainty(펄스 모양과 스펙트럼 폭)와 달리 양자 전이 확률의 근사와 엄밀해 비교에 초점을 둔다. -->
+<!-- 시뮬레이션 요청: "언제 섭동 이론이 깨지는가" 비교 도구(2D 그래프). 조작: 라비 진동수 Ω (0.01 ~ 3, 임의의 진동수 단위), 어긋남 Δ (−10 ~ 10), 시간 창 t_max (1 ~ 50). 왼쪽 그래프: 가로축 시간 t, 세로축 P_{a→b}(t). 엄밀해 Ω²/(Ω² + Δ²) sin²(√(Ω² + Δ²) t/2) (실선)와 1차 섭동 결과 Ω² sin²(Δt/2)/Δ² (Δ = 0 이면 Ω²t²/4, 점선)를 겹쳐 그리고, 두 곡선의 상대 차이가 10 % 를 넘는 첫 시각에 세로선과 "섭동 이론 깨짐" 표시. 오른쪽 그래프: 고정한 시각 t 에서 가로축 Δ 에 대한 P (엄밀해 실선, 섭동 sinc² 점선) — Ω 를 키우면 봉우리가 넓어지고(세기 넓어짐) 높이가 1 에서 멈추는 반면 섭동 곡선은 계속 높아진다. 숫자 판: Ωt, Ω/|Δ|, 두 결과의 비. 이미 있는 mj-time-freq-uncertainty(펄스 모양과 스펙트럼 폭), 양자역학 3 의 2준위 진동과 회피 교차(mj-two-level-oscillation), 양자역학 7 이 요청한 블로흐 구 위의 세차·라비 진동과 달리, 라비 진동 자체가 아니라 **1차 섭동 근사가 깨지는 지점**(두 곡선이 갈라지는 Ωt ≈ 1, P ≈ 0.25)에 초점을 둔다. 블로흐 구는 그리지 않는다. -->
 
 #### 예제 5 — 섭동 이론은 몇 나노초까지 믿을 수 있나
 
@@ -519,7 +519,7 @@ $$
 
 **풀이**
 (1) $\Omega t=1.06$ 에서 $t=1.06/(2\pi\times10.5\times10^6)=16\ \mathrm{ns}$. 엄밀해의 확률은 $\sin^2(0.53)=0.26$ 이다. 위 준위 확률이 약 1/4 을 넘으면 1차 근사의 오차가 10 % 를 넘는다.
-(2) 섭동: $\Omega^2/\Delta^2=0.0100$. 엄밀해: $1/101=0.0099$. 1 % 차이이다. 진동 주기도 $2\pi/\lvert\Delta\rvert$ 와 $2\pi/\Omega_R$ 로 0.5 % 다를 뿐이다.
+(2) 섭동: $\Omega^2/\Delta^2=0.0100$. 엄밀해: $1/101=0.0099$. 1 % 차이이다. 진동 주기도 $2\pi/\lvert\Delta\rvert$ 와 $2\pi/W$ 로 0.5 % 다를 뿐이다.
 
 **의미** 어긋난 약한 빛에 대해서는 섭동 이론이 아무리 오래 쪼여도 맞다. 공명에 맞춘 센 빛에서만 위험하다.
 
@@ -550,11 +550,11 @@ $$
 
 #### 전기 쌍극자 근사의 근거
 
-진행하는 빛의 장은 $\mathbf E=E_0\hat{\boldsymbol\varepsilon}\cos(\mathbf k\cdot\mathbf r-\omega t)$ 이다. 원자 크기 $a\approx0.1\ \mathrm{nm}$ 위에서 위상 $\mathbf k\cdot\mathbf r$ 의 변화는 $2\pi a/\lambda$ 인데, 가시광선($\lambda\approx500\ \mathrm{nm}$)에서 약 $10^{-3}$ 이다. 그래서 원자핵 위치를 원점으로 잡고 $\cos(\mathbf k\cdot\mathbf r-\omega t)\approx\cos\omega t$ 로 둔다. 원자 전체가 **균일하게 진동하는 전기장**을 받는다는 이 근사가 **전기 쌍극자 근사**이고, 섭동은 ②의 $\hat H'=-q\hat{\mathbf r}\cdot\mathbf E$ 이다. 빛의 자기장이 주는 힘은 전기력의 $v/c\sim\alpha\approx1/137$ 배라서 따로 버린다. 버린 $\mathbf k\cdot\mathbf r$ 의 1차 항이 자기 쌍극자·전기 사중극자 전이를 만들며, 그 세기는 쌍극자 전이의 $(ka)^2\sim10^{-6}$ 배 정도이다(⑧).
+진행하는 빛의 장은 $\boldsymbol{\mathcal E}=\mathcal E_0\hat{\boldsymbol\varepsilon}\cos(\mathbf k\cdot\mathbf r-\omega t)$ 이다. 원자 크기 $a\approx0.1\ \mathrm{nm}$ 위에서 위상 $\mathbf k\cdot\mathbf r$ 의 변화는 $2\pi a/\lambda$ 인데, 가시광선($\lambda\approx500\ \mathrm{nm}$)에서 약 $10^{-3}$ 이다. 그래서 원자핵 위치를 원점으로 잡고 $\cos(\mathbf k\cdot\mathbf r-\omega t)\approx\cos\omega t$ 로 둔다. 원자 전체가 **균일하게 진동하는 전기장**을 받는다는 이 근사가 **전기 쌍극자 근사**이고, 섭동은 ②의 $\hat H'=-q\hat{\mathbf r}\cdot\boldsymbol{\mathcal E}$ 이다. 빛의 자기장이 주는 힘은 전기력의 $v/c\sim\alpha\approx1/137$ 배라서 따로 버린다. 버린 $\mathbf k\cdot\mathbf r$ 의 1차 항이 자기 쌍극자·전기 사중극자 전이를 만들며, 그 세기는 쌍극자 전이의 $(ka)^2\sim10^{-6}$ 배 정도이다(⑧).
 
 #### 비결맞는 빛 — 진폭이 아니라 확률을 더한다
 
-햇빛이나 램프 빛은 넓은 진동수 범위에 걸쳐 있고, 진동수 성분들의 위상이 서로 무작위이다. 각 성분이 만드는 진폭을 더한 뒤 제곱하면 서로 다른 성분 사이의 간섭 항이 생기지만, 위상이 무작위이므로 평균하면 0 이 된다. 결국 **성분마다의 확률을 더하면** 된다. 진동수 폭 $d\omega$ 에 든 빛의 시간 평균 에너지 밀도는 $\rho(\omega)d\omega$ 이고, 단색광에서 $\langle u\rangle=\tfrac12\varepsilon_0E_0^2$ (전자기학 8 '에너지·운동량 수송과 세기')이므로 $E_0^2\to(2/\varepsilon_0)\rho(\omega)d\omega$ 로 바꾸어 ④의 결과를 더한다.
+햇빛이나 램프 빛은 넓은 진동수 범위에 걸쳐 있고, 진동수 성분들의 위상이 서로 무작위이다. 각 성분이 만드는 진폭을 더한 뒤 제곱하면 서로 다른 성분 사이의 간섭 항이 생기지만, 위상이 무작위이므로 평균하면 0 이 된다. 결국 **성분마다의 확률을 더하면** 된다. 진동수 폭 $d\omega$ 에 든 빛의 시간 평균 에너지 밀도는 $\rho(\omega)d\omega$ 이고, 단색광에서 $\langle u\rangle=\tfrac12\varepsilon_0\mathcal E_0^2$ (전자기학 8 '에너지·운동량 수송과 세기')이므로 $\mathcal E_0^2\to(2/\varepsilon_0)\rho(\omega)d\omega$ 로 바꾸어 ④의 결과를 더한다.
 
 $$
 \begin{aligned}
@@ -654,7 +654,7 @@ $$
 > $$
 > 위 준위 아래에 여러 상태 $a$ 가 있으면 $A$ 는 각 아래 상태로 가는 비율의 합이다.
 
-진동수의 세제곱이 붙는다. 같은 크기의 쌍극자라면 자외선 전이는 마이크로파 전이보다 $10^{18}$ 배쯤 빨리 붕괴한다(물리화학 10 예제 1). 이 비율을 모두 합친 것이 '들뜬 상태가 평균 얼마나 사는가'를 정한다(⑦).
+진동수의 세제곱이 붙는다. 같은 크기의 쌍극자라면 가시광선 전이(500 nm)는 라디오파 전이(500 MHz)보다 약 $10^{18}$ 배 빨리 붕괴한다(물리화학 10 예제 1). 이 비율을 모두 합친 것이 '들뜬 상태가 평균 얼마나 사는가'를 정한다(⑦).
 
 #### 유도 대 자발 — 방식 하나당 광자 수
 
@@ -678,7 +678,7 @@ $$
 
 이다. **진폭 $2\lvert\boldsymbol{\wp}\rvert$ 로 진동하는 고전 쌍극자의 일률과 같다.** 실제로 $c_a\psi_a+c_b\psi_b$ 꼴의 중첩 상태에서 쌍극자 기댓값은 $\langle q\hat{\mathbf r}\rangle=2\,\mathrm{Re}\big(c_a^*c_b\,\boldsymbol{\wp}\,e^{-i\omega_0t}\big)$ 로 진동수 $\omega_0$ 의 진동을 하고(진폭 $2\lvert c_ac_b\rvert\lvert\boldsymbol{\wp}\rvert$), 이 진동하는 전하 분포가 고전적으로 복사한다는 그림은 크기를 잘 맞힌다. 그러나 순수한 $\lvert b\rangle$ 에서는 $c_a=0$ 이라 쌍극자가 진동하지 않으므로, 고전 그림은 붕괴를 **시작**시키지 못한다. 시작을 거는 것이 진공 요동이다.
 
-전자기학 9 '복사 반작용'의 고전 진동자 감쇠율 $\Gamma_\mathrm{cl}=e^2\omega_0^2/6\pi\varepsilon_0m_ec^3$ 과 비교하는 방법도 있다. 흡수 $a\to b$ 의 **진동자 세기**(oscillator strength) $f_{ab}=\dfrac{2m_e\omega_0}{3\hbar}\sum_b\lvert\langle b\vert\hat{\mathbf r}\vert a\rangle\rvert^2$ 를 정의하면 $A=3(g_a/g_b)f_{ab}\Gamma_\mathrm{cl}$ 로 쓸 수 있다(문제 11). '양자 원자는 고전 진동자 몇 개 분의 세기로 빛과 결합하는가'를 나타내는 수로, 수소 1s → 2p 는 $f=0.416$ 이다.
+전자기학 9 '복사 반작용'의 고전 진동자 감쇠율 $\Gamma_\mathrm{cl}=e^2\omega_0^2/6\pi\varepsilon_0m_ec^3$ (그 단원의 $\Gamma_\text{rad}$ 와 같은 양)과 비교하는 방법도 있다. 흡수 $a\to b$ 의 **진동자 세기**(oscillator strength) $f_{ab}=\dfrac{2m_e\omega_0}{3\hbar}\sum_b\lvert\langle b\vert\hat{\mathbf r}\vert a\rangle\rvert^2$ 를 정의하면 $A=3(g_a/g_b)f_{ab}\Gamma_\mathrm{cl}$ 로 쓸 수 있다(문제 11). '양자 원자는 고전 진동자 몇 개 분의 세기로 빛과 결합하는가'를 나타내는 수로, 수소 1s → 2p 는 $f=0.416$ 이다.
 
 #### 예제 8 — 실온의 열복사가 리드베리 원자를 흔든다
 
@@ -776,7 +776,7 @@ $$
 
 아래 준위도 수명이 유한하면(예: 3s → 2p 선) 두 준위의 폭이 더해져 $\Gamma=\Gamma_a+\Gamma_b$ 이다. ④의 $\mathrm{sinc}^2$ 폭은 **측정 시간**이, 로런츠 폭은 **상태의 수명**이 정한다는 점을 구별하자. 들뜬 원자 무리의 지수 붕괴 곡선과 그 원자들이 낸 빛의 스펙트럼은 서로의 푸리에 짝이다.
 
-<!-- 시뮬레이션 요청: "수명 ↔ 선폭" 들뜬 원자 무리 실험실(2D). 조작: 수명 τ (0.5 ~ 50 ns, 로그 슬라이더), 원자 수 N (10 ~ 2000), "펄스로 들뜨게 하기" 단추, 아래 준위 수명 켜기/끄기(켜면 Γ = 1/τ_b + 1/τ_a). 왼쪽: 원자를 점으로 그린 상자에서 각 원자가 확률 Δt/τ 로 무작위 순간에 깜박이며 광자(작은 물결선)를 무작위 방향으로 내고 회색으로 바뀐다. 가운데: 남은 들뜬 원자 수의 시간 그래프(계단, 로그 눈금 전환 가능)와 이론 곡선 N e^{−t/τ}. 오른쪽: 내보낸 광자의 진동수 히스토그램이 쌓이며 로런츠 함수(반치 전폭 1/2πτ, MHz 로 표시)에 다가가는 모습. 각 광자 진동수는 로런츠 분포에서 뽑는다. 수명을 줄이면 붕괴가 빨라지고 히스토그램이 넓어짐을 동시에 보인다. 이미 있는 sinc² 비교 도구(④)와 달리 무작위 붕괴와 선 모양에 초점을 둔다. -->
+<!-- 시뮬레이션 요청: "수명 ↔ 선폭" 들뜬 원자 무리 실험실(2D). 조작: 수명 τ (0.5 ~ 50 ns, 로그 슬라이더), 원자 수 N (10 ~ 2000), "펄스로 들뜨게 하기" 단추, 아래 준위 수명 켜기/끄기(켜면 Γ = 1/τ_b + 1/τ_a). 왼쪽: 원자를 점으로 그린 상자에서 각 원자가 확률 Δt/τ 로 무작위 순간에 깜박이며 광자(작은 물결선)를 무작위 방향으로 내고 회색으로 바뀐다. 가운데: 남은 들뜬 원자 수의 시간 그래프(계단, 로그 눈금 전환 가능)와 이론 곡선 N e^{−t/τ}. 오른쪽: 내보낸 광자의 진동수 히스토그램이 쌓이며 로런츠 함수(반치 전폭 1/2πτ, MHz 로 표시)에 다가가는 모습. 각 광자 진동수는 로런츠 분포에서 뽑는다. 수명을 줄이면 붕괴가 빨라지고 히스토그램이 넓어짐을 동시에 보인다. ④의 섭동–엄밀해 비교 도구나 양자역학 7 의 라비 진동 시뮬레이션과 달리 구동하는 빛 없이 무작위 자발 붕괴와 선 모양의 푸리에 짝 관계에 초점을 둔다. -->
 
 #### ✔ 바로 확인
 
@@ -807,7 +807,7 @@ $$
 | $\Delta S=0$, $\Delta m_s=0$ | $\hat{\mathbf r}$ 은 스핀에 작용하지 않고, 스핀 상태는 서로 직교 |
 | $\Delta n$ 제한 없음 | 지름 적분은 대개 0 이 아니고 세기만 정한다 |
 
-스핀 규칙 때문에 헬륨의 삼중항(오르토) 상태는 단일항 바닥 상태로 쌍극자 전이를 할 수 없고, 분자의 삼중항에서 나오는 인광은 스핀–궤도 결합이 상태를 조금 섞어 줄 때만 느리게 일어난다(물리화학 10 '형광·인광').
+스핀 규칙 때문에 헬륨의 삼중항(오르토) 상태는 단일항 바닥 상태로 쌍극자 전이를 할 수 없고, 분자의 삼중항에서 나오는 인광은 스핀–궤도 결합이 상태를 조금 섞어 줄 때만 느리게 일어난다(물리화학 10 '들뜬 상태의 운명 — 형광과 인광').
 
 #### '금지'는 0 이 아니라 '훨씬 느림'이다
 
@@ -1152,14 +1152,14 @@ $$
 
 </details>
 
-**2.** 라비 진동수와 어긋남이 모두 $2\pi\times2.0\ \mathrm{MHz}$ 이다. $\Omega_R/2\pi$, 위 준위 확률의 최댓값, 처음 최댓값에 이르는 시각을 구하시오.
+**2.** 라비 진동수와 어긋남이 모두 $2\pi\times2.0\ \mathrm{MHz}$ 이다. $W/2\pi$, 위 준위 확률의 최댓값, 처음 최댓값에 이르는 시각을 구하시오.
 
 <details>
 <summary>정답 및 해설</summary>
 
 **정답** $2.83\ \mathrm{MHz}$, 0.50, 177 ns
 
-$\Omega_R=\sqrt2\,\Omega$. 최댓값 $\Omega^2/\Omega_R^2=1/2$. $t=\pi/\Omega_R=1/(2\times2.83\ \mathrm{MHz})=177\ \mathrm{ns}$.
+$W=\sqrt2\,\Omega$. 최댓값 $\Omega^2/W^2=1/2$. $t=\pi/W=1/(2\times2.83\ \mathrm{MHz})=177\ \mathrm{ns}$.
 
 </details>
 
@@ -1198,14 +1198,14 @@ $A\propto\omega_0^3\lvert\boldsymbol{\wp}\rvert^2=(1/8)(4)=1/2$. $B\propto\lvert
 
 ### 응용
 
-**6.** 예제 4 의 가우스 펄스에서 (1) $P_{0\to1}$ 이 최대인 $\omega\tau$ 를 유도하고, (2) $\omega\tau=2$ 일 때 값이 최댓값의 몇 배인지 구하시오. (3) 펄스 대신 같은 $E_0$ 의 계단 모양 전기장을 갑자기 켜고 그대로 두면, 오랜 시간 뒤 $P_{0\to1}$ 의 시간 평균은 얼마인가? (양자역학 4 '균일한 전기장 속의 진동자' 참고)
+**6.** 예제 4 의 가우스 펄스에서 (1) $P_{0\to1}$ 이 최대인 $\omega\tau$ 를 유도하고, (2) $\omega\tau=2$ 일 때 값이 최댓값의 몇 배인지 구하시오. (3) 펄스 대신 같은 $\mathcal E_0$ 의 계단 모양 전기장을 갑자기 켜고 그대로 두면, 오랜 시간 뒤 $P_{0\to1}$ 의 시간 평균은 얼마인가? (양자역학 4 '균일한 전기장 속의 진동자' 참고)
 
 <details>
 <summary>정답 및 해설</summary>
 
-**정답** (1) $\omega\tau=\sqrt2$ (2) 0.74 배 (3) $\overline{P}=\dfrac{e^2E_0^2}{m\hbar\omega^3}$ 정도(1차)
+**정답** (1) $\omega\tau=\sqrt2$ (2) 0.74 배 (3) $\overline{P}=\dfrac{e^2\mathcal E_0^2}{m\hbar\omega^3}$ 정도(1차)
 
-(1) $x^2e^{-x^2/2}$ 를 미분: $2x-x^3=0$. (2) $\dfrac{4e^{-2}}{2e^{-1}}=2e^{-1}=0.74$. (3) 1차 섭동: $c_1=-\dfrac{V_{10}}{\hbar\omega}(e^{i\omega t}-1)$, $V_{10}=-eE_0x_0/\sqrt2$. $\lvert c_1\rvert^2=\dfrac{4V_{10}^2}{\hbar^2\omega^2}\sin^2\dfrac{\omega t}{2}$ 의 평균은 $\dfrac{2V_{10}^2}{\hbar^2\omega^2}=\dfrac{e^2E_0^2x_0^2}{\hbar^2\omega^2}=\dfrac{e^2E_0^2}{m\hbar\omega^3}$. 이것은 '옮겨진 바닥 상태'의 기준에서 본 결맞는 상태가 원래 바닥 상태 기준으로 출렁이는 것이다(양자역학 4).
+(1) $x^2e^{-x^2/2}$ 를 미분: $2x-x^3=0$. (2) $\dfrac{4e^{-2}}{2e^{-1}}=2e^{-1}=0.74$. (3) 1차 섭동: $c_1=-\dfrac{V_{10}}{\hbar\omega}(e^{i\omega t}-1)$, $V_{10}=-e\mathcal E_0x_0/\sqrt2$. $\lvert c_1\rvert^2=\dfrac{4V_{10}^2}{\hbar^2\omega^2}\sin^2\dfrac{\omega t}{2}$ 의 평균은 $\dfrac{2V_{10}^2}{\hbar^2\omega^2}=\dfrac{e^2\mathcal E_0^2x_0^2}{\hbar^2\omega^2}=\dfrac{e^2\mathcal E_0^2}{m\hbar\omega^3}$. 이것은 '옮겨진 바닥 상태'의 기준에서 본 결맞는 상태가 원래 바닥 상태 기준으로 출렁이는 것이다(양자역학 4).
 
 </details>
 
@@ -1249,7 +1249,7 @@ $g=\mathcal Vm_e\sqrt{2m_eE}/2\pi^2\hbar^3=2.1\times10^{40}\ \mathrm{J^{-1}}=3.4
 <details>
 <summary>정답 및 해설</summary>
 
-**모범 답안** (1) $\mathbf E=0$ 이면 $\hat H'=0$ 이고 $\dot c_n=0$ 이므로 $\lvert b\rangle$ 은 영원히 남는다. (2) 순수한 $\lvert b\rangle$ 의 쌍극자 기댓값은 반전성 때문에 0 이어서 고전적으로 복사할 원천도 없다. 중첩 상태가 되면 진폭 $2\lvert c_ac_b\rvert\lvert\boldsymbol{\wp}\rvert$ 로 진동하고 그 고전 복사는 크기가 맞지만, 처음의 중첩을 만들 무언가가 필요하다. (3) 빛을 양자화하면 방출 행렬 원소에 $\sqrt{n+1}$ 이 들어가 $n=0$ 에서도 비율 $A$ 가 남는다. 이것이 진공 요동의 효과이고, 아인슈타인의 열평형 논증은 바로 이 '+1' 이 있어야 플랑크 분포와 맞는다는 것을 보였다.
+**모범 답안** (1) $\boldsymbol{\mathcal E}=0$ 이면 $\hat H'=0$ 이고 $\dot c_n=0$ 이므로 $\lvert b\rangle$ 은 영원히 남는다. (2) 순수한 $\lvert b\rangle$ 의 쌍극자 기댓값은 반전성 때문에 0 이어서 고전적으로 복사할 원천도 없다. 중첩 상태가 되면 진폭 $2\lvert c_ac_b\rvert\lvert\boldsymbol{\wp}\rvert$ 로 진동하고 그 고전 복사는 크기가 맞지만, 처음의 중첩을 만들 무언가가 필요하다. (3) 빛을 양자화하면 방출 행렬 원소에 $\sqrt{n+1}$ 이 들어가 $n=0$ 에서도 비율 $A$ 가 남는다. 이것이 진공 요동의 효과이고, 아인슈타인의 열평형 논증은 바로 이 '+1' 이 있어야 플랑크 분포와 맞는다는 것을 보였다.
 
 **채점 포인트** ① 장이 없으면 계수가 변하지 않음 ② 정상 상태의 쌍극자 기댓값 0 과 중첩의 진동 ③ $\sqrt{n+1}$ 과 진공 요동 ④ 아인슈타인 논증과의 연결
 
@@ -1294,16 +1294,16 @@ $\hbar\omega_0=1.89\ \mathrm{eV}$ ($\omega_0=2.87\times10^{15}\ \mathrm{s^{-1}}$
 
 </details>
 
-**14.** 어떤 원자의 라비 진동을 측정했더니(모의 자료) 위 준위 확률이 0 과 0.64 사이를 주기 50 ns 로 오갔다. (1) $\Omega_R$, $\Omega$, $\lvert\Delta\rvert$ 를 각각 $2\pi\times$MHz 로 구하시오. (2) 이 자료만으로 $\Delta$ 의 부호를 알 수 있는가? 알아내려면 어떻게 하면 되는가?
+**14.** 어떤 원자의 라비 진동을 측정했더니(모의 자료) 위 준위 확률이 0 과 0.64 사이를 주기 50 ns 로 오갔다. (1) $W$, $\Omega$, $\lvert\Delta\rvert$ 를 각각 $2\pi\times$MHz 로 구하시오. (2) 이 자료만으로 $\Delta$ 의 부호를 알 수 있는가? 알아내려면 어떻게 하면 되는가?
 
 <!-- 그림 요청: 문제 14 의 모의 자료. 가로축 시간 0 ~ 150 ns, 세로축 위 준위 확률 0 ~ 1. 0.64 sin²(πt/50 ns) 를 따르는 점 30 개(작은 흩어짐 ±0.03)와 매끈한 맞춤 곡선. 봉우리(25, 75, 125 ns) 위치에 눈금. 정답 값(Ω, Δ)은 그리지 않는다. -->
 
 <details>
 <summary>정답 및 해설</summary>
 
-**정답** (1) $\Omega_R/2\pi=20\ \mathrm{MHz}$, $\Omega/2\pi=16\ \mathrm{MHz}$, $\lvert\Delta\rvert/2\pi=12\ \mathrm{MHz}$ (2) 알 수 없다
+**정답** (1) $W/2\pi=20\ \mathrm{MHz}$, $\Omega/2\pi=16\ \mathrm{MHz}$, $\lvert\Delta\rvert/2\pi=12\ \mathrm{MHz}$ (2) 알 수 없다
 
-(1) 확률의 주기는 $2\pi/\Omega_R=50\ \mathrm{ns}$ ($\sin^2$ 의 주기). $\Omega^2/\Omega_R^2=0.64$ 에서 $\Omega=0.8\Omega_R$, $\lvert\Delta\rvert=0.6\Omega_R$. (2) 라비 공식은 $\Delta^2$ 만 포함한다. 레이저 진동수를 조금 올려 보아 진폭이 커지면(공명에 다가가면) $\Delta<0$ 이었다.
+(1) 확률의 주기는 $2\pi/W=50\ \mathrm{ns}$ ($\sin^2$ 의 주기). $\Omega^2/W^2=0.64$ 에서 $\Omega=0.8W$, $\lvert\Delta\rvert=0.6W$. (2) 라비 공식은 $\Delta^2$ 만 포함한다. 레이저 진동수를 조금 올려 보아 진폭이 커지면(공명에 다가가면) $\Delta<0$ 이었다.
 
 </details>
 
@@ -1372,7 +1372,7 @@ $\hbar\omega_0=1.89\ \mathrm{eV}$ ($\omega_0=2.87\times10^{15}\ \mathrm{s^{-1}}$
 ### 핵심 요약
 
 - 시간에 따라 변하는 섭동이 있으면 $\Psi=\sum c_n\psi_ne^{-iE_nt/\hbar}$ 의 계수가 $i\hbar\dot c_m=\sum_nH'_{mn}e^{i\omega_{mn}t}c_n$ 을 따른다(근사 없음). 전이를 만드는 것은 비대각 행렬 원소이다.
-- 사인꼴 구동의 2준위계는 회전파 근사에서 정확히 풀려 라비 공식 $P=\dfrac{\Omega^2}{\Omega^2+\Delta^2}\sin^2\dfrac{\Omega_Rt}{2}$ 가 된다. 스핀 자기 공명(양자역학 7)과 수학이 같다.
+- 사인꼴 구동의 2준위계는 회전파 근사에서 정확히 풀려 라비 공식 $P=\dfrac{\Omega^2}{\Omega^2+\Delta^2}\sin^2\dfrac{Wt}{2}$ 가 된다. 스핀 자기 공명(양자역학 7)과 수학이 같다.
 - 1차 섭동 이론의 전이 진폭은 섭동의 전이 진동수 성분 $-(i/\hbar)\tilde H'_{ba}(\omega_0)$ 이다. 느린 섭동은 단열 극한, 빠른 섭동은 갑작스러운 극한을 준다.
 - 사인꼴 섭동의 확률은 $\Omega^2\sin^2[(\omega_0-\omega)t/2]/(\omega_0-\omega)^2$: 공명 폭 $\sim2\pi/t$ (에너지–시간), $P\ll1$ (공명에서 $\Omega t\lesssim1$) 일 때만 맞는다.
 - 비결맞는 빛에서는 확률을 더해 전이율이 일정해진다: $R=B\rho(\omega_0)$, $B=\pi\lvert\boldsymbol{\wp}\rvert^2/3\varepsilon_0\hbar^2$ (방향·편광 평균 1/3, $\rho(\omega)$ 기준). 흡수와 유도 방출의 계수는 같다.
@@ -1385,7 +1385,7 @@ $\hbar\omega_0=1.89\ \mathrm{eV}$ ($\omega_0=2.87\times10^{15}\ \mathrm{s^{-1}}$
 | 주요 식 | 쓰임 |
 |---|---|
 | $c_b^{(1)}=-\dfrac{i}{\hbar}\displaystyle\int_0^tH'_{ba}e^{i\omega_0t'}dt'$ | 1차 전이 진폭 |
-| $\Omega=\lvert\boldsymbol{\wp}\cdot\hat{\boldsymbol\varepsilon}\rvert E_0/\hbar$, $\Omega_R=\sqrt{\Omega^2+\Delta^2}$ | 라비 진동 |
+| $\Omega=\lvert\boldsymbol{\wp}\cdot\hat{\boldsymbol\varepsilon}\rvert \mathcal E_0/\hbar$, $W=\sqrt{\Omega^2+\Delta^2}$ | 라비 진동 |
 | $P\approx\Omega^2\dfrac{\sin^2[(\omega_0-\omega)t/2]}{(\omega_0-\omega)^2}$ | 약한 사인꼴 섭동 |
 | $B_{ab}=B_{ba}=\dfrac{\pi\lvert\boldsymbol{\wp}\rvert^2}{3\varepsilon_0\hbar^2}$ ($\rho(\omega)$ 기준; $\rho(\nu)$ 기준은 $1/2\pi$ 배) | 흡수·유도 방출 |
 | $A=\dfrac{\omega_0^3\lvert\boldsymbol{\wp}\rvert^2}{3\pi\varepsilon_0\hbar c^3}$, $\tau=1/\sum A_i$ | 자발 방출, 수명 |
@@ -1399,11 +1399,11 @@ $\hbar\omega_0=1.89\ \mathrm{eV}$ ($\omega_0=2.87\times10^{15}\ \mathrm{s^{-1}}$
 |---|---|
 | 시간 의존 섭동 이론 | 시간에 따라 변하는 작은 섭동에 의한 계수의 변화를 차수별로 구하는 방법 |
 | 라비 진동(Rabi oscillation) | 진동하는 장 속 2준위계가 두 상태 사이를 주기적으로 오가는 것 |
-| 라비 진동수 $\Omega$ | 공명에서 그 진동의 각진동수, $\lvert\boldsymbol{\wp}\cdot\hat{\boldsymbol\varepsilon}\rvert E_0/\hbar$ |
+| 라비 진동수 $\Omega$ | 공명에서 그 진동의 각진동수, $\lvert\boldsymbol{\wp}\cdot\hat{\boldsymbol\varepsilon}\rvert \mathcal E_0/\hbar$ |
 | 어긋남(detuning) $\Delta$ | 구동 진동수와 전이 진동수의 차 $\omega-\omega_0$ |
 | 회전파 근사 | $\omega_0+\omega$ 로 빨리 도는 항을 버리는 근사 |
 | $\pi$ 펄스 | 펄스 넓이 $\int\Omega dt=\pi$ 인 펄스, 아래 상태를 위 상태로 완전히 옮긴다 |
-| 전기 쌍극자 근사 | 원자 위에서 빛의 전기장이 균일하다고 보고 $-q\mathbf r\cdot\mathbf E$ 만 남기는 근사 |
+| 전기 쌍극자 근사 | 원자 위에서 빛의 전기장이 균일하다고 보고 $-q\mathbf r\cdot\boldsymbol{\mathcal E}$ 만 남기는 근사 |
 | 쌍극자 행렬 원소 $\boldsymbol{\wp}$ | $q\langle b\vert\hat{\mathbf r}\vert a\rangle$, 전이 쌍극자 모멘트 |
 | 유도 방출 | 빛이 위 상태 원자를 아래로 내리며 같은 방식의 광자를 더하는 과정 |
 | 자발 방출 | 빛이 없어도 일어나는 방출, 진공 요동의 효과 |
