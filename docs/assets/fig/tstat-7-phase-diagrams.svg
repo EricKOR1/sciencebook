@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" role="img" aria-labelledby="t-tstat-7-phase-diagrams d-tstat-7-phase-diagrams">
+  <title id="t-tstat-7-phase-diagrams">그림 열·통계물리학 7-5 단순 유체와 이징 자석의 상 도표</title>
+  <desc id="d-tstat-7-phase-diagrams">왼쪽: 단순 유체의 p–T 상 도표. 증기 압력 곡선(액체–기체 공존)은 임계점에서 끝나고 그 위는 초임계 영역이다. 오른쪽: 이징 자석의 h–T 상 도표. h = 0, 0 &lt; T &lt; T_c 의 굵은 선분이 1차 전이선이며 임계점 (T_c, 0)에서 끝난다. 증기 압력 곡선은 h = 0 선분에, 액체·기체는 m &gt; 0·m &lt; 0 상에 대응한다(모식도).</desc>
+  <style>
+    .t7pd-sink{fill:none;stroke:var(--fig-ink)}
+    .t7pd-fink{fill:var(--fig-ink);stroke:none}
+    .t7pd-tink{fill:var(--fig-ink)}
+    .t7pd-smuted{fill:none;stroke:var(--fig-muted)}
+    .t7pd-fmuted{fill:var(--fig-muted);stroke:none}
+    .t7pd-tmuted{fill:var(--fig-muted)}
+    .t7pd-sline{fill:none;stroke:var(--fig-line)}
+    .t7pd-fline{fill:var(--fig-line);stroke:none}
+    .t7pd-tline{fill:var(--fig-line)}
+    .t7pd-sblue{fill:none;stroke:var(--fig-blue)}
+    .t7pd-fblue{fill:var(--fig-blue);stroke:none}
+    .t7pd-tblue{fill:var(--fig-blue)}
+    .t7pd-sred{fill:none;stroke:var(--fig-red)}
+    .t7pd-fred{fill:var(--fig-red);stroke:none}
+    .t7pd-tred{fill:var(--fig-red)}
+    .t7pd-sgreen{fill:none;stroke:var(--fig-green)}
+    .t7pd-fgreen{fill:var(--fig-green);stroke:none}
+    .t7pd-tgreen{fill:var(--fig-green)}
+    .t7pd-samber{fill:none;stroke:var(--fig-amber)}
+    .t7pd-famber{fill:var(--fig-amber);stroke:none}
+    .t7pd-tamber{fill:var(--fig-amber)}
+    .t7pd-sviolet{fill:none;stroke:var(--fig-violet)}
+    .t7pd-fviolet{fill:var(--fig-violet);stroke:none}
+    .t7pd-tviolet{fill:var(--fig-violet)}
+    .t7pd-steal{fill:none;stroke:var(--fig-teal)}
+    .t7pd-fteal{fill:var(--fig-teal);stroke:none}
+    .t7pd-tteal{fill:var(--fig-teal)}
+    .t7pd-saccent{fill:none;stroke:var(--fig-accent)}
+    .t7pd-faccent{fill:var(--fig-accent);stroke:none}
+    .t7pd-taccent{fill:var(--fig-accent)}
+    .t7pd-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .t7pd-fsred{fill:var(--fig-soft-red);stroke:none}
+    .t7pd-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .t7pd-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .t7pd-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .t7pd-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .t7pd-fpaper{fill:var(--fig-paper)}
+    .t7pd-fpanel{fill:var(--fig-panel)}
+    .t7pd-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .t7pd-it{font-style:italic}
+    .t7pd-b{font-weight:600}
+  </style>
+  <line x1="50.0" y1="320.0" x2="320.0" y2="320.0" class="t7pd-sink" style="stroke-width:1.3"/>
+  <line x1="50.0" y1="40.0" x2="50.0" y2="320.0" class="t7pd-sink" style="stroke-width:1.3"/>
+  <polyline points="136.4,297.6 137.7,296.4 139.0,295.1 140.3,293.8 141.6,292.5 142.9,291.2 144.3,289.8 145.6,288.5 146.9,287.1 148.2,285.6 149.5,284.2 150.8,282.7 152.1,281.2 153.4,279.7 154.7,278.2 156.0,276.6 157.3,275.1 158.7,273.5 160.0,271.9 161.3,270.3 162.6,268.7 163.9,267.0 165.2,265.4 166.5,263.7 167.8,262.0 169.1,260.3 170.4,258.6 171.7,256.9 173.1,255.2 174.4,253.5 175.7,251.7 177.0,250.0 178.3,248.2 179.6,246.4 180.9,244.7 182.2,242.9 183.5,241.1 184.8,239.3 186.1,237.5 187.5,235.7 188.8,233.9 190.1,232.1 191.4,230.3 192.7,228.5 194.0,226.7 195.3,224.9 196.6,223.1 197.9,221.3 199.2,219.4 200.5,217.6 201.9,215.8 203.2,214.0 204.5,212.1 205.8,210.3 207.1,208.5 208.4,206.7 209.7,204.8 211.0,203.0 212.3,201.2 213.6,199.4 214.9,197.6 216.3,195.8 217.6,193.9 218.9,192.1 220.2,190.3 221.5,188.5 222.8,186.7 224.1,184.9 225.4,183.1 226.7,181.3 228.0,179.5 229.3,177.8 230.7,176.0 232.0,174.2 233.3,172.4 234.6,170.7 235.9,168.9 237.2,167.1 238.5,165.4 239.8,163.6 241.1,161.9 242.4,160.1 243.7,158.4 245.1,156.6 246.4,154.9 247.7,153.2 249.0,151.5 250.3,149.8 251.6,148.0 252.9,146.3 254.2,144.6 255.5,143.0 256.8,141.3 258.1,139.6 259.5,137.9 260.8,136.2 262.1,134.6 263.4,132.9 264.7,131.2 266.0,129.6" class="t7pd-sblue" style="stroke-width:2.6;stroke-linejoin:round"/>
+  <polyline points="75.9,320.0 76.9,320.0 78.0,320.0 79.0,320.0 80.0,320.0 81.0,320.0 82.1,320.0 83.1,320.0 84.1,320.0 85.1,320.0 86.2,320.0 87.2,320.0 88.2,320.0 89.2,320.0 90.3,320.0 91.3,320.0 92.3,319.9 93.3,319.9 94.4,319.9 95.4,319.9 96.4,319.8 97.4,319.8 98.5,319.7 99.5,319.7 100.5,319.6 101.5,319.5 102.6,319.4 103.6,319.3 104.6,319.2 105.6,319.0 106.7,318.9 107.7,318.7 108.7,318.5 109.7,318.2 110.8,318.0 111.8,317.7 112.8,317.4 113.8,317.0 114.9,316.6 115.9,316.2 116.9,315.7 117.9,315.2 119.0,314.7 120.0,314.1 121.0,313.5 122.0,312.8 123.1,312.1 124.1,311.3 125.1,310.5 126.1,309.6 127.2,308.7 128.2,307.7 129.2,306.6 130.2,305.5 131.3,304.4 132.3,303.1 133.3,301.9 134.3,300.5 135.4,299.1 136.4,297.6" class="t7pd-sink" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <polyline points="136.4,297.6 137.0,291.2 137.6,284.7 138.3,278.3 138.9,271.9 139.5,265.4 140.1,259.0 140.7,252.6 141.4,246.1 142.0,239.7 142.6,233.3 143.2,226.8 143.8,220.4 144.5,214.0 145.1,207.5 145.7,201.1 146.3,194.7 146.9,188.2 147.6,181.8 148.2,175.4 148.8,168.9 149.4,162.5 150.0,156.1 150.7,149.6 151.3,143.2 151.9,136.8 152.5,130.3 153.1,123.9 153.8,117.5 154.4,111.0 155.0,104.6 155.6,98.2 156.2,91.7 156.9,85.3 157.5,78.9 158.1,72.5 158.7,66.0 159.4,59.6 160.0,53.2 160.6,46.7" class="t7pd-sink" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <circle cx="136.4" cy="297.6" r="4.5" class="t7pd-fink" style="stroke:var(--fig-paper);stroke-width:1.2"/>
+  <circle cx="266.0" cy="129.6" r="6.0" class="t7pd-fred" style="stroke:var(--fig-paper);stroke-width:1.5"/>
+  <text x="144.4" y="315.6" class="t7pd-tink" style="font-size:14px" text-anchor="start"><tspan style="font-style:normal">삼중점</tspan></text>
+  <text x="260.0" y="117.6" class="t7pd-tred t7pd-halo" style="font-size:14px" text-anchor="end"><tspan style="font-style:normal">임계점 (</tspan><tspan style="font-style:italic">T</tspan><tspan dy="4" style="font-size:10px;font-style:normal">c</tspan><tspan dy="-4">​</tspan><tspan style="font-style:normal">, </tspan><tspan style="font-style:italic">p</tspan><tspan dy="4" style="font-size:10px;font-style:normal">c</tspan><tspan dy="-4">​</tspan><tspan style="font-style:normal">)</tspan></text>
+  <text x="294.1" y="69.1" class="t7pd-tmuted" style="font-size:15px" text-anchor="middle"><tspan style="font-style:normal">초임계</tspan></text>
+  <line x1="266.0" y1="129.6" x2="320.0" y2="129.6" class="t7pd-smuted" style="stroke-width:0.8;stroke-dasharray:3 3"/>
+  <line x1="266.0" y1="129.6" x2="266.0" y2="40.0" class="t7pd-smuted" style="stroke-width:0.8;stroke-dasharray:3 3"/>
+  <text x="97.5" y="158.7" class="t7pd-tink t7pd-b" style="font-size:15px" text-anchor="middle"><tspan style="font-style:normal">고체</tspan></text>
+  <text x="201.2" y="145.3" class="t7pd-tink t7pd-b" style="font-size:15px" text-anchor="middle"><tspan style="font-style:normal">액체</tspan></text>
+  <text x="233.6" y="270.7" class="t7pd-tink t7pd-b" style="font-size:15px" text-anchor="middle"><tspan style="font-style:normal">기체</tspan></text>
+  <text x="218.5" y="225.9" class="t7pd-tblue t7pd-halo" style="font-size:14px" text-anchor="end"><tspan style="font-style:normal">증기 압력 곡선</tspan></text>
+  <text x="185.0" y="342.0" class="t7pd-tink" style="font-size:15px" text-anchor="middle"><tspan style="font-style:normal">온도 </tspan><tspan style="font-style:italic">T</tspan></text>
+  <text x="36.0" y="180.0" class="t7pd-tink" style="font-size:15px" text-anchor="middle" transform="rotate(-90 36.0 180.0)"><tspan style="font-style:normal">압력 </tspan><tspan style="font-style:italic">p</tspan></text>
+  <text x="50.0" y="22.0" class="t7pd-tink t7pd-b" style="font-size:15px" text-anchor="start"><tspan style="font-style:normal">단순 유체</tspan></text>
+  <line x1="420.0" y1="40.0" x2="420.0" y2="320.0" class="t7pd-sink" style="stroke-width:1.3"/>
+  <line x1="420.0" y1="180.0" x2="690.0" y2="180.0" class="t7pd-sink" style="stroke-width:1.0"/>
+  <line x1="420.0" y1="180.0" x2="636.0" y2="180.0" class="t7pd-sblue" style="stroke-width:5"/>
+  <circle cx="636.0" cy="180.0" r="6.0" class="t7pd-fred" style="stroke:var(--fig-paper);stroke-width:1.5"/>
+  <text x="636.0" y="166.0" class="t7pd-tred t7pd-halo" style="font-size:14px" text-anchor="middle"><tspan style="font-style:normal">임계점 (</tspan><tspan style="font-style:italic">T</tspan><tspan dy="4" style="font-size:10px;font-style:normal">c</tspan><tspan dy="-4">​</tspan><tspan style="font-style:normal">, 0)</tspan></text>
+  <text x="528.0" y="204.0" class="t7pd-tblue t7pd-halo" style="font-size:14px" text-anchor="middle"><tspan style="font-style:normal">1차 전이선:</tspan></text>
+  <text x="528.0" y="222.0" class="t7pd-tblue t7pd-halo" style="font-size:14px" text-anchor="middle"><tspan style="font-style:italic">m</tspan><tspan style="font-style:normal"> 이 +</tspan><tspan style="font-style:italic">m</tspan><tspan dy="4" style="font-size:10px;font-style:normal">0</tspan><tspan dy="-4">​</tspan><tspan style="font-style:normal"> ↔ −</tspan><tspan style="font-style:italic">m</tspan><tspan dy="4" style="font-size:10px;font-style:normal">0</tspan><tspan dy="-4">​</tspan><tspan style="font-style:normal"> 로 뜀</tspan></text>
+  <text x="517.2" y="103.0" class="t7pd-tink t7pd-b" style="font-size:15px" text-anchor="middle"><tspan style="font-style:italic">m</tspan><tspan style="font-style:normal"> &gt; 0 상</tspan></text>
+  <text x="517.2" y="266.8" class="t7pd-tink t7pd-b" style="font-size:15px" text-anchor="middle"><tspan style="font-style:italic">m</tspan><tspan style="font-style:normal"> &lt; 0 상</tspan></text>
+  <text x="664.1" y="103.0" class="t7pd-tmuted" style="font-size:13px" text-anchor="middle"><tspan style="font-style:italic">T</tspan><tspan style="font-style:normal"> &gt; </tspan><tspan style="font-style:italic">T</tspan><tspan dy="4" style="font-size:9px;font-style:normal">c</tspan><tspan dy="-4">​</tspan><tspan style="font-style:normal">:</tspan></text>
+  <text x="664.1" y="120.0" class="t7pd-tmuted" style="font-size:13px" text-anchor="middle"><tspan style="font-style:normal">매끄러움</tspan></text>
+  <text x="555.0" y="342.0" class="t7pd-tink" style="font-size:15px" text-anchor="middle"><tspan style="font-style:normal">온도 </tspan><tspan style="font-style:italic">T</tspan></text>
+  <text x="406.0" y="180.0" class="t7pd-tink" style="font-size:15px" text-anchor="middle" transform="rotate(-90 406.0 180.0)"><tspan style="font-style:normal">외부 장 </tspan><tspan style="font-style:italic">h</tspan></text>
+  <text x="420.0" y="22.0" class="t7pd-tink t7pd-b" style="font-size:15px" text-anchor="start"><tspan style="font-style:normal">이징 자석</tspan></text>
+  <line x1="372.6" y1="360.0" x2="482.0" y2="360.0" class="t7pd-sviolet" style="stroke-width:1.4"/>
+  <polygon points="488.0,360.0 481.0,363.2 481.0,356.8" class="t7pd-fviolet"/>
+  <line x1="372.6" y1="360.0" x2="263.1" y2="360.0" class="t7pd-sviolet" style="stroke-width:1.4"/>
+  <polygon points="257.1,360.0 264.1,356.8 264.1,363.2" class="t7pd-fviolet"/>
+  <text x="360.0" y="352.0" class="t7pd-tviolet" style="font-size:14px" text-anchor="middle"><tspan style="font-style:normal">증기 압력 곡선 ↔ </tspan><tspan style="font-style:italic">h</tspan><tspan style="font-style:normal"> = 0 선분</tspan></text>
+  <line x1="372.6" y1="400.0" x2="482.0" y2="400.0" class="t7pd-sviolet" style="stroke-width:1.4"/>
+  <polygon points="488.0,400.0 481.0,403.2 481.0,396.8" class="t7pd-fviolet"/>
+  <line x1="372.6" y1="400.0" x2="263.1" y2="400.0" class="t7pd-sviolet" style="stroke-width:1.4"/>
+  <polygon points="257.1,400.0 264.1,396.8 264.1,403.2" class="t7pd-fviolet"/>
+  <text x="360.0" y="392.0" class="t7pd-tviolet" style="font-size:14px" text-anchor="middle"><tspan style="font-style:normal">액체 / 기체 ↔ </tspan><tspan style="font-style:italic">m</tspan><tspan style="font-style:normal"> &gt; 0 / </tspan><tspan style="font-style:italic">m</tspan><tspan style="font-style:normal"> &lt; 0</tspan></text>
+</svg>
