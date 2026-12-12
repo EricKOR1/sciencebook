@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 330" class="fig-small" role="img" aria-labelledby="t-optics-4-blaze-facet d-optics-4-blaze-facet">
+  <title id="t-optics-4-blaze-facet">그림 광학 4-8 블레이즈 격자의 톱니면과 리트로 배치</title>
+  <desc id="d-optics-4-blaze-facet">반사면을 격자면에서 θ_B 만큼 기울인 톱니(간격 d). 리트로 배치에서는 입사광이 톱니 면에 수직으로 들어와 같은 길로 되돌아가므로, 톱니 면의 거울 반사 방향(포락선의 중심)이 원하는 차수 m 과 겹친다: 2d sinθ_B = mλ_B. 격자면의 거울 반사 방향인 0차(점선)는 포락선의 가장자리로 밀려난다. 모식도.</desc>
+  <style>
+    .o4bz-sink{fill:none;stroke:var(--fig-ink)}
+    .o4bz-fink{fill:var(--fig-ink);stroke:none}
+    .o4bz-tink{fill:var(--fig-ink)}
+    .o4bz-smuted{fill:none;stroke:var(--fig-muted)}
+    .o4bz-fmuted{fill:var(--fig-muted);stroke:none}
+    .o4bz-tmuted{fill:var(--fig-muted)}
+    .o4bz-sline{fill:none;stroke:var(--fig-line)}
+    .o4bz-fline{fill:var(--fig-line);stroke:none}
+    .o4bz-tline{fill:var(--fig-line)}
+    .o4bz-sblue{fill:none;stroke:var(--fig-blue)}
+    .o4bz-fblue{fill:var(--fig-blue);stroke:none}
+    .o4bz-tblue{fill:var(--fig-blue)}
+    .o4bz-sred{fill:none;stroke:var(--fig-red)}
+    .o4bz-fred{fill:var(--fig-red);stroke:none}
+    .o4bz-tred{fill:var(--fig-red)}
+    .o4bz-sgreen{fill:none;stroke:var(--fig-green)}
+    .o4bz-fgreen{fill:var(--fig-green);stroke:none}
+    .o4bz-tgreen{fill:var(--fig-green)}
+    .o4bz-samber{fill:none;stroke:var(--fig-amber)}
+    .o4bz-famber{fill:var(--fig-amber);stroke:none}
+    .o4bz-tamber{fill:var(--fig-amber)}
+    .o4bz-sviolet{fill:none;stroke:var(--fig-violet)}
+    .o4bz-fviolet{fill:var(--fig-violet);stroke:none}
+    .o4bz-tviolet{fill:var(--fig-violet)}
+    .o4bz-steal{fill:none;stroke:var(--fig-teal)}
+    .o4bz-fteal{fill:var(--fig-teal);stroke:none}
+    .o4bz-tteal{fill:var(--fig-teal)}
+    .o4bz-saccent{fill:none;stroke:var(--fig-accent)}
+    .o4bz-faccent{fill:var(--fig-accent);stroke:none}
+    .o4bz-taccent{fill:var(--fig-accent)}
+    .o4bz-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .o4bz-fsred{fill:var(--fig-soft-red);stroke:none}
+    .o4bz-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .o4bz-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .o4bz-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .o4bz-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .o4bz-fpaper{fill:var(--fig-paper)}
+    .o4bz-fpanel{fill:var(--fig-panel)}
+    .o4bz-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .o4bz-it{font-style:italic}
+    .o4bz-b{font-weight:600}
+  </style>
+  <polygon points="40.0,250.0 128.0,214.4 128.0,250.0 216.0,214.4 216.0,250.0 304.0,214.4 304.0,250.0 392.0,214.4 392.0,250.0 480.0,214.4 480.0,250.0 480.0,276.0 40.0,276.0" class="o4bz-fsblue" style="stroke-width:1.6;stroke-linejoin:round;stroke:var(--fig-ink)"/>
+  <line x1="30.0" y1="250.0" x2="490.0" y2="250.0" class="o4bz-smuted" style="stroke-width:1;stroke-dasharray:5 4"/>
+  <text x="488.0" y="268.0" class="o4bz-tmuted" style="font-size:13px" text-anchor="end">격자면</text>
+  <line x1="264.4" y1="230.4" x2="264.4" y2="40.4" class="o4bz-smuted" style="stroke-width:1.2;stroke-dasharray:6 4"/>
+  <text x="268.4" y="38.4" class="o4bz-tmuted" style="font-size:13px" text-anchor="start">격자 법선</text>
+  <polyline points="264.4,168.4 261.4,168.5 258.5,168.7 255.5,169.1 252.6,169.6 249.7,170.2 246.8,171.0 244.0,171.9 241.2,173.0" class="o4bz-sink" style="stroke-width:1.2;stroke-linejoin:round"/>
+  <text x="252.4" y="160.4" class="o4bz-tink o4bz-halo" style="font-size:14px" text-anchor="middle"><tspan class="o4bz-it">θ</tspan><tspan dy="4" style="font-size:10px">B</tspan><tspan dy="-4">​</tspan></text>
+  <line x1="189.5" y1="45.0" x2="264.4" y2="230.4" class="o4bz-sred" style="stroke-width:2"/>
+  <line x1="212.0" y1="100.6" x2="215.0" y2="108.1" class="o4bz-sred" style="stroke-width:1.8"/>
+  <polygon points="217.9,115.5 210.7,108.7 218.5,105.6" class="o4bz-fred"/>
+  <line x1="270.9" y1="227.8" x2="196.0" y2="42.4" class="o4bz-sblue" style="stroke-width:1.6"/>
+  <line x1="237.2" y1="144.4" x2="236.4" y2="142.5" class="o4bz-sblue" style="stroke-width:1.8"/>
+  <polygon points="233.4,135.1 240.7,141.9 232.9,145.0" class="o4bz-fblue"/>
+  <text x="183.5" y="47.0" class="o4bz-tred o4bz-halo" style="font-size:13px" text-anchor="end">입사</text>
+  <text x="205.5" y="63.0" class="o4bz-tblue o4bz-halo" style="font-size:13px" text-anchor="start"><tspan class="o4bz-it">m</tspan> 차 회절(되돌아감)</text>
+  <line x1="264.4" y1="230.4" x2="328.1" y2="72.8" class="o4bz-smuted" style="stroke-width:1.5;stroke-dasharray:5 4"/>
+  <line x1="320.6" y1="91.4" x2="325.1" y2="80.2" class="o4bz-smuted" style="stroke-width:1.5"/>
+  <polygon points="328.1,72.8 328.6,82.7 320.8,79.6" class="o4bz-fmuted"/>
+  <text x="332.1" y="66.8" class="o4bz-tmuted o4bz-halo" style="font-size:13px" text-anchor="middle">0차(격자면 거울 반사)</text>
+  <line x1="348.0" y1="296.0" x2="386.0" y2="296.0" class="o4bz-sink" style="stroke-width:1.1"/>
+  <polygon points="392.0,296.0 385.0,299.0 385.0,293.0" class="o4bz-fink"/>
+  <line x1="348.0" y1="296.0" x2="310.0" y2="296.0" class="o4bz-sink" style="stroke-width:1.1"/>
+  <polygon points="304.0,296.0 311.0,293.0 311.0,299.0" class="o4bz-fink"/>
+  <line x1="304.0" y1="292.0" x2="304.0" y2="300.0" class="o4bz-sink" style="stroke-width:1.1"/>
+  <line x1="392.0" y1="292.0" x2="392.0" y2="300.0" class="o4bz-sink" style="stroke-width:1.1"/>
+  <text x="348.0" y="314.0" class="o4bz-tink o4bz-halo" style="font-size:15px" text-anchor="middle"><tspan class="o4bz-it">d</tspan></text>
+  <line x1="304.0" y1="250.0" x2="304.0" y2="300.0" class="o4bz-sink" style="stroke-width:0.8;stroke-dasharray:2 2"/>
+  <line x1="392.0" y1="250.0" x2="392.0" y2="300.0" class="o4bz-sink" style="stroke-width:0.8;stroke-dasharray:2 2"/>
+  <polyline points="438.0,250.0 437.9,247.8 437.8,245.6 437.5,243.4 437.2,241.2 436.7,239.1 436.1,236.9 435.4,234.8 434.7,232.8" class="o4bz-sink" style="stroke-width:1.1;stroke-linejoin:round"/>
+  <text x="446.0" y="244.0" class="o4bz-tink o4bz-halo" style="font-size:13px" text-anchor="start"><tspan class="o4bz-it">θ</tspan><tspan dy="4" style="font-size:9px">B</tspan><tspan dy="-4">​</tspan></text>
+  <text x="14.0" y="22.0" class="o4bz-tink o4bz-b" style="font-size:15px" text-anchor="start">2<tspan class="o4bz-it">d</tspan> sin<tspan class="o4bz-it">θ</tspan><tspan dy="4" style="font-size:11px">B</tspan><tspan dy="-4">​</tspan> = <tspan class="o4bz-it">mλ</tspan><tspan dy="4" style="font-size:11px">B</tspan><tspan dy="-4">​</tspan></text>
+</svg>

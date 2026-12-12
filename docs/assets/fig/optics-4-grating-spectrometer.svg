@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" role="img" aria-labelledby="t-optics-4-grating-spectrometer d-optics-4-grating-spectrometer">
+  <title id="t-optics-4-grating-spectrometer">그림 광학 4-7 격자 분광기(체르니–터너형)의 배치와 경로차</title>
+  <desc id="d-optics-4-grating-spectrometer">왼쪽: 입구 슬릿에서 퍼진 빛을 오목 거울 M₁ 이 평행광으로 만들어 평면 반사 격자에 보내고, 격자가 파장마다 다른 각으로 회절시킨 평행광을 오목 거울 M₂ 가 검출기 배열 위에 모은다. 입사각 θ_i 와 회절각 θ_m 은 격자 법선에서 재고, 입사 쪽과 같은 회전 방향을 +로 잡는다(반사 격자 관례, d(sinθ_i + sinθ_m) = mλ). 이 그림은 1800 줄/mm, 589 nm, m = 1 로 계산한 배치(θ_i ≈ 59°, θ_m ≈ 12°)이고, λ + Δλ 의 광선(빨강)은 각 차이를 과장해 그렸다. 오른쪽: 투과 격자에서 이웃한 두 줄을 지나는 광선의 경로차 d sinθ_i (들어올 때)와 d sinθ_m (나갈 때). 모식도.</desc>
+  <style>
+    .o4gs-sink{fill:none;stroke:var(--fig-ink)}
+    .o4gs-fink{fill:var(--fig-ink);stroke:none}
+    .o4gs-tink{fill:var(--fig-ink)}
+    .o4gs-smuted{fill:none;stroke:var(--fig-muted)}
+    .o4gs-fmuted{fill:var(--fig-muted);stroke:none}
+    .o4gs-tmuted{fill:var(--fig-muted)}
+    .o4gs-sline{fill:none;stroke:var(--fig-line)}
+    .o4gs-fline{fill:var(--fig-line);stroke:none}
+    .o4gs-tline{fill:var(--fig-line)}
+    .o4gs-sblue{fill:none;stroke:var(--fig-blue)}
+    .o4gs-fblue{fill:var(--fig-blue);stroke:none}
+    .o4gs-tblue{fill:var(--fig-blue)}
+    .o4gs-sred{fill:none;stroke:var(--fig-red)}
+    .o4gs-fred{fill:var(--fig-red);stroke:none}
+    .o4gs-tred{fill:var(--fig-red)}
+    .o4gs-sgreen{fill:none;stroke:var(--fig-green)}
+    .o4gs-fgreen{fill:var(--fig-green);stroke:none}
+    .o4gs-tgreen{fill:var(--fig-green)}
+    .o4gs-samber{fill:none;stroke:var(--fig-amber)}
+    .o4gs-famber{fill:var(--fig-amber);stroke:none}
+    .o4gs-tamber{fill:var(--fig-amber)}
+    .o4gs-sviolet{fill:none;stroke:var(--fig-violet)}
+    .o4gs-fviolet{fill:var(--fig-violet);stroke:none}
+    .o4gs-tviolet{fill:var(--fig-violet)}
+    .o4gs-steal{fill:none;stroke:var(--fig-teal)}
+    .o4gs-fteal{fill:var(--fig-teal);stroke:none}
+    .o4gs-tteal{fill:var(--fig-teal)}
+    .o4gs-saccent{fill:none;stroke:var(--fig-accent)}
+    .o4gs-faccent{fill:var(--fig-accent);stroke:none}
+    .o4gs-taccent{fill:var(--fig-accent)}
+    .o4gs-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .o4gs-fsred{fill:var(--fig-soft-red);stroke:none}
+    .o4gs-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .o4gs-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .o4gs-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .o4gs-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .o4gs-fpaper{fill:var(--fig-paper)}
+    .o4gs-fpanel{fill:var(--fig-panel)}
+    .o4gs-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .o4gs-it{font-style:italic}
+    .o4gs-b{font-weight:600}
+  </style>
+  <text x="14.0" y="24.0" class="o4gs-tink o4gs-b" style="font-size:15px" text-anchor="start">분광기 배치(모식도)</text>
+  <line x1="140.1" y1="172.6" x2="79.9" y2="257.4" class="o4gs-sink" style="stroke-width:4"/>
+  <line x1="82.5" y1="253.7" x2="76.0" y2="249.1" class="o4gs-sink" style="stroke-width:1"/>
+  <line x1="88.0" y1="246.0" x2="81.5" y2="241.4" class="o4gs-sink" style="stroke-width:1"/>
+  <line x1="93.5" y1="238.2" x2="87.0" y2="233.6" class="o4gs-sink" style="stroke-width:1"/>
+  <line x1="99.0" y1="230.5" x2="92.5" y2="225.9" class="o4gs-sink" style="stroke-width:1"/>
+  <line x1="104.5" y1="222.7" x2="98.0" y2="218.1" class="o4gs-sink" style="stroke-width:1"/>
+  <line x1="110.0" y1="215.0" x2="103.5" y2="210.4" class="o4gs-sink" style="stroke-width:1"/>
+  <line x1="115.5" y1="207.3" x2="109.0" y2="202.6" class="o4gs-sink" style="stroke-width:1"/>
+  <line x1="121.0" y1="199.5" x2="114.5" y2="194.9" class="o4gs-sink" style="stroke-width:1"/>
+  <line x1="126.5" y1="191.8" x2="120.0" y2="187.1" class="o4gs-sink" style="stroke-width:1"/>
+  <line x1="132.0" y1="184.0" x2="125.5" y2="179.4" class="o4gs-sink" style="stroke-width:1"/>
+  <line x1="137.5" y1="176.3" x2="131.0" y2="171.6" class="o4gs-sink" style="stroke-width:1"/>
+  <text x="73.9" y="277.4" class="o4gs-tink" style="font-size:14px" text-anchor="start">평면 반사 격자</text>
+  <line x1="110.0" y1="215.0" x2="297.5" y2="348.2" class="o4gs-smuted" style="stroke-width:1.2;stroke-dasharray:6 4"/>
+  <text x="301.5" y="362.2" class="o4gs-tmuted" style="font-size:13px" text-anchor="start">격자 법선</text>
+  <polyline points="381.3,144.6 381.3,140.6 381.2,136.7 381.1,132.7 380.8,128.8 380.5,124.9 380.1,121.1 379.6,117.2 378.9,113.4 378.2,109.6 377.4,105.9 376.5,102.1 375.5,98.4 374.5,94.8 373.3,91.1 372.0,87.5 370.6,83.9 369.2,80.3 367.6,76.8 366.0,73.2 364.2,69.8 362.4,66.3 360.5,62.8 358.5,59.4 356.4,56.0" class="o4gs-sink" style="stroke-width:2.6;stroke-linejoin:round"/>
+  <line x1="381.3" y1="144.6" x2="386.9" y2="138.9" class="o4gs-sink" style="stroke-width:0.9"/>
+  <line x1="381.1" y1="132.7" x2="386.7" y2="127.0" class="o4gs-sink" style="stroke-width:0.9"/>
+  <line x1="380.1" y1="121.1" x2="385.7" y2="115.3" class="o4gs-sink" style="stroke-width:0.9"/>
+  <line x1="378.2" y1="109.6" x2="383.9" y2="103.9" class="o4gs-sink" style="stroke-width:0.9"/>
+  <line x1="375.5" y1="98.4" x2="381.2" y2="92.7" class="o4gs-sink" style="stroke-width:0.9"/>
+  <line x1="372.0" y1="87.5" x2="377.7" y2="81.7" class="o4gs-sink" style="stroke-width:0.9"/>
+  <line x1="367.6" y1="76.8" x2="373.3" y2="71.0" class="o4gs-sink" style="stroke-width:0.9"/>
+  <line x1="362.4" y1="66.3" x2="368.1" y2="60.5" class="o4gs-sink" style="stroke-width:0.9"/>
+  <line x1="356.4" y1="56.0" x2="362.0" y2="50.3" class="o4gs-sink" style="stroke-width:0.9"/>
+  <polyline points="356.4,374.0 358.5,370.6 360.5,367.2 362.4,363.7 364.2,360.2 366.0,356.8 367.6,353.2 369.2,349.7 370.6,346.1 372.0,342.5 373.3,338.9 374.5,335.2 375.5,331.6 376.5,327.9 377.4,324.1 378.2,320.4 378.9,316.6 379.6,312.8 380.1,308.9 380.5,305.1 380.8,301.2 381.1,297.3 381.2,293.3 381.3,289.4 381.3,285.4" class="o4gs-sink" style="stroke-width:2.6;stroke-linejoin:round"/>
+  <line x1="356.4" y1="374.0" x2="364.2" y2="372.0" class="o4gs-sink" style="stroke-width:0.9"/>
+  <line x1="362.4" y1="363.7" x2="370.2" y2="361.8" class="o4gs-sink" style="stroke-width:0.9"/>
+  <line x1="367.6" y1="353.2" x2="375.5" y2="351.3" class="o4gs-sink" style="stroke-width:0.9"/>
+  <line x1="372.0" y1="342.5" x2="379.8" y2="340.6" class="o4gs-sink" style="stroke-width:0.9"/>
+  <line x1="375.5" y1="331.6" x2="383.4" y2="329.6" class="o4gs-sink" style="stroke-width:0.9"/>
+  <line x1="378.2" y1="320.4" x2="386.1" y2="318.4" class="o4gs-sink" style="stroke-width:0.9"/>
+  <line x1="380.1" y1="308.9" x2="387.9" y2="307.0" class="o4gs-sink" style="stroke-width:0.9"/>
+  <line x1="381.1" y1="297.3" x2="388.9" y2="295.3" class="o4gs-sink" style="stroke-width:0.9"/>
+  <line x1="381.3" y1="285.4" x2="389.1" y2="283.4" class="o4gs-sink" style="stroke-width:0.9"/>
+  <text x="389.5" y="64.4" class="o4gs-tink" style="font-size:14px" text-anchor="start">M₁ (시준)</text>
+  <text x="389.5" y="377.6" class="o4gs-tink" style="font-size:14px" text-anchor="start">M₂ (집속)</text>
+  <rect x="286.0" y="36.0" width="10.0" height="8.0" rx="0" class="o4gs-fink" style="stroke:none"/>
+  <rect x="304.0" y="36.0" width="10.0" height="8.0" rx="0" class="o4gs-fink" style="stroke:none"/>
+  <text x="280.0" y="45.0" class="o4gs-tink" style="font-size:14px" text-anchor="end">입구 슬릿</text>
+  <line x1="300.0" y1="40.0" x2="381.0" y2="117.7" class="o4gs-samber" style="stroke-width:1.1"/>
+  <line x1="381.0" y1="117.7" x2="115.4" y2="234.3" class="o4gs-samber" style="stroke-width:1.1"/>
+  <line x1="300.0" y1="40.0" x2="370.1" y2="79.2" class="o4gs-samber" style="stroke-width:1.1"/>
+  <line x1="370.1" y1="79.2" x2="104.6" y2="195.7" class="o4gs-samber" style="stroke-width:1.1"/>
+  <line x1="282.6" y1="139.2" x2="268.7" y2="145.3" class="o4gs-samber" style="stroke-width:1.6"/>
+  <polygon points="261.4,148.6 267.9,141.1 271.3,148.8" class="o4gs-famber"/>
+  <line x1="300.0" y1="40.0" x2="375.5" y2="98.4" class="o4gs-samber" style="stroke-width:1.6"/>
+  <line x1="375.5" y1="98.4" x2="110.0" y2="215.0" class="o4gs-samber" style="stroke-width:1.8"/>
+  <rect x="255.9" y="394.7" width="6.0" height="12.0" rx="0" class="o4gs-fsteal" style="stroke:var(--fig-teal);stroke-width:0.8"/>
+  <rect x="262.8" y="393.3" width="6.0" height="12.0" rx="0" class="o4gs-fsteal" style="stroke:var(--fig-teal);stroke-width:0.8"/>
+  <rect x="269.6" y="391.8" width="6.0" height="12.0" rx="0" class="o4gs-fsteal" style="stroke:var(--fig-teal);stroke-width:0.8"/>
+  <rect x="276.5" y="390.4" width="6.0" height="12.0" rx="0" class="o4gs-fsteal" style="stroke:var(--fig-teal);stroke-width:0.8"/>
+  <rect x="283.3" y="388.9" width="6.0" height="12.0" rx="0" class="o4gs-fsteal" style="stroke:var(--fig-teal);stroke-width:0.8"/>
+  <rect x="290.2" y="387.5" width="6.0" height="12.0" rx="0" class="o4gs-fsteal" style="stroke:var(--fig-teal);stroke-width:0.8"/>
+  <rect x="297.0" y="386.0" width="6.0" height="12.0" rx="0" class="o4gs-fsteal" style="stroke:var(--fig-teal);stroke-width:0.8"/>
+  <rect x="303.8" y="384.5" width="6.0" height="12.0" rx="0" class="o4gs-fsteal" style="stroke:var(--fig-teal);stroke-width:0.8"/>
+  <rect x="310.7" y="383.1" width="6.0" height="12.0" rx="0" class="o4gs-fsteal" style="stroke:var(--fig-teal);stroke-width:0.8"/>
+  <rect x="317.5" y="381.6" width="6.0" height="12.0" rx="0" class="o4gs-fsteal" style="stroke:var(--fig-teal);stroke-width:0.8"/>
+  <rect x="324.4" y="380.2" width="6.0" height="12.0" rx="0" class="o4gs-fsteal" style="stroke:var(--fig-teal);stroke-width:0.8"/>
+  <rect x="331.2" y="378.7" width="6.0" height="12.0" rx="0" class="o4gs-fsteal" style="stroke:var(--fig-teal);stroke-width:0.8"/>
+  <rect x="338.1" y="377.3" width="6.0" height="12.0" rx="0" class="o4gs-fsteal" style="stroke:var(--fig-teal);stroke-width:0.8"/>
+  <text x="356.0" y="412.0" class="o4gs-tink" style="font-size:14px" text-anchor="start">검출기 배열</text>
+  <line x1="110.0" y1="215.0" x2="375.5" y2="331.6" class="o4gs-samber" style="stroke-width:1.8"/>
+  <line x1="219.9" y1="263.2" x2="221.7" y2="264.0" class="o4gs-samber" style="stroke-width:1.6"/>
+  <polygon points="229.0,267.3 219.1,267.5 222.5,259.8" class="o4gs-famber"/>
+  <line x1="375.5" y1="331.6" x2="317.6" y2="388.3" class="o4gs-samber" style="stroke-width:1.6"/>
+  <circle cx="317.6" cy="388.3" r="3.4" class="o4gs-famber" style="stroke:none"/>
+  <line x1="110.0" y1="215.0" x2="382.7" y2="315.3" class="o4gs-sred" style="stroke-width:1.8"/>
+  <line x1="222.6" y1="256.4" x2="224.5" y2="257.1" class="o4gs-sred" style="stroke-width:1.6"/>
+  <polygon points="232.0,259.9 222.1,260.7 225.0,252.8" class="o4gs-fred"/>
+  <line x1="382.7" y1="315.3" x2="282.4" y2="395.7" class="o4gs-sred" style="stroke-width:1.6"/>
+  <circle cx="282.4" cy="395.7" r="3.4" class="o4gs-fred" style="stroke:none"/>
+  <text x="266.0" y="356.0" class="o4gs-tamber o4gs-halo" style="font-size:15px" text-anchor="end"><tspan class="o4gs-it">λ</tspan></text>
+  <text x="270.0" y="374.0" class="o4gs-tred o4gs-halo" style="font-size:14px" text-anchor="end"><tspan class="o4gs-it">λ</tspan> + Δ<tspan class="o4gs-it">λ</tspan></text>
+  <polyline points="167.1,255.5 169.2,252.4 171.1,249.1 172.9,245.7 174.5,242.3 175.8,238.7 177.0,235.1 178.0,231.5 178.8,227.8 179.4,224.0 179.8,220.2 180.0,216.4 180.0,212.6 179.7,208.8 179.3,205.1 178.7,201.3 177.8,197.6 176.8,194.0 175.5,190.4" class="o4gs-sblue" style="stroke-width:1.3;stroke-linejoin:round"/>
+  <line x1="176.8" y1="194.0" x2="176.2" y2="192.5" class="o4gs-sblue" style="stroke-width:1.3"/>
+  <polygon points="174.1,186.9 179.6,192.3 173.5,194.6" class="o4gs-fblue"/>
+  <text x="193.8" y="213.9" class="o4gs-tblue o4gs-halo" style="font-size:15px" text-anchor="middle"><tspan class="o4gs-it">θ</tspan><tspan dy="4" style="font-size:11px">i</tspan><tspan dy="-4">​</tspan></text>
+  <polyline points="201.3,279.8 202.9,277.5 204.5,275.1 206.0,272.7 207.4,270.2 208.8,267.7 210.1,265.2 211.4,262.6" class="o4gs-sviolet" style="stroke-width:1.3;stroke-linejoin:round"/>
+  <line x1="210.1" y1="265.2" x2="210.0" y2="265.4" class="o4gs-sviolet" style="stroke-width:1.3"/>
+  <polygon points="212.6,260.0 212.6,267.8 206.6,265.0" class="o4gs-fviolet"/>
+  <text x="223.6" y="285.1" class="o4gs-tviolet o4gs-halo" style="font-size:15px" text-anchor="middle"><tspan class="o4gs-it">θ</tspan><tspan dy="4" style="font-size:11px">m</tspan><tspan dy="-4">​</tspan></text>
+  <text x="14.0" y="410.0" class="o4gs-tmuted" style="font-size:13px" text-anchor="start">+ 방향: 법선에서 입사 쪽으로 도는 방향(같은 쪽이면 둘 다 +)</text>
+  <rect x="466.0" y="40.0" width="246.0" height="350.0" rx="6" class="o4gs-fpanel" style="stroke:var(--fig-line);stroke-width:1"/>
+  <text x="476.0" y="62.0" class="o4gs-tink o4gs-b" style="font-size:14px" text-anchor="start">경로차(투과 격자)</text>
+  <line x1="594.0" y1="80.0" x2="594.0" y2="380.0" class="o4gs-sink" style="stroke-width:2.2"/>
+  <rect x="591.0" y="280.0" width="6.0" height="10.0" rx="0" class="o4gs-fpaper" style="stroke:var(--fig-ink);stroke-width:1"/>
+  <rect x="591.0" y="200.0" width="6.0" height="10.0" rx="0" class="o4gs-fpaper" style="stroke:var(--fig-ink);stroke-width:1"/>
+  <line x1="482.0" y1="285.0" x2="702.0" y2="285.0" class="o4gs-smuted" style="stroke-width:1;stroke-dasharray:5 4"/>
+  <text x="702.0" y="301.0" class="o4gs-tmuted" style="font-size:13px" text-anchor="end">법선</text>
+  <line x1="608.0" y1="245.0" x2="608.0" y2="279.0" class="o4gs-sink" style="stroke-width:1.1"/>
+  <polygon points="608.0,285.0 605.0,278.0 611.0,278.0" class="o4gs-fink"/>
+  <line x1="608.0" y1="245.0" x2="608.0" y2="211.0" class="o4gs-sink" style="stroke-width:1.1"/>
+  <polygon points="608.0,205.0 611.0,212.0 605.0,212.0" class="o4gs-fink"/>
+  <line x1="604.0" y1="205.0" x2="612.0" y2="205.0" class="o4gs-sink" style="stroke-width:1.1"/>
+  <line x1="604.0" y1="285.0" x2="612.0" y2="285.0" class="o4gs-sink" style="stroke-width:1.1"/>
+  <text x="614.0" y="250.0" class="o4gs-tink o4gs-halo" style="font-size:15px" text-anchor="start"><tspan class="o4gs-it">d</tspan></text>
+  <line x1="488.0" y1="341.3" x2="594.0" y2="285.0" class="o4gs-sblue" style="stroke-width:1.6"/>
+  <line x1="594.0" y1="285.0" x2="668.3" y2="218.1" class="o4gs-sviolet" style="stroke-width:1.6"/>
+  <line x1="488.0" y1="261.3" x2="594.0" y2="205.0" class="o4gs-sblue" style="stroke-width:1.6"/>
+  <line x1="594.0" y1="205.0" x2="668.3" y2="138.1" class="o4gs-sviolet" style="stroke-width:1.6"/>
+  <line x1="523.4" y1="322.6" x2="525.1" y2="321.6" class="o4gs-sblue" style="stroke-width:1.5"/>
+  <polygon points="532.2,317.9 526.2,325.8 522.3,318.4" class="o4gs-fblue"/>
+  <line x1="646.0" y1="238.2" x2="647.5" y2="236.8" class="o4gs-sviolet" style="stroke-width:1.5"/>
+  <polygon points="653.5,231.5 649.6,240.6 644.0,234.4" class="o4gs-fviolet"/>
+  <line x1="594.0" y1="285.0" x2="560.8" y2="222.6" class="o4gs-smuted" style="stroke-width:1;stroke-dasharray:3 3"/>
+  <line x1="560.8" y1="222.6" x2="594.0" y2="205.0" class="o4gs-sred" style="stroke-width:3"/>
+  <text x="552.8" y="216.6" class="o4gs-tred o4gs-halo" style="font-size:14px" text-anchor="end"><tspan class="o4gs-it">d</tspan> sin<tspan class="o4gs-it">θ</tspan><tspan dy="4" style="font-size:10px">i</tspan><tspan dy="-4">​</tspan></text>
+  <line x1="594.0" y1="205.0" x2="633.8" y2="249.2" class="o4gs-smuted" style="stroke-width:1;stroke-dasharray:3 3"/>
+  <line x1="594.0" y1="285.0" x2="633.8" y2="249.2" class="o4gs-sred" style="stroke-width:3"/>
+  <text x="641.8" y="265.2" class="o4gs-tred o4gs-halo" style="font-size:14px" text-anchor="start"><tspan class="o4gs-it">d</tspan> sin<tspan class="o4gs-it">θ</tspan><tspan dy="4" style="font-size:10px">m</tspan><tspan dy="-4">​</tspan></text>
+  <polyline points="548.0,285.0 548.1,287.5 548.3,290.0 548.6,292.5 549.1,294.9 549.7,297.3 550.4,299.7 551.3,302.1 552.3,304.4 553.4,306.6" class="o4gs-sblue" style="stroke-width:1.2;stroke-linejoin:round"/>
+  <text x="532.0" y="307.0" class="o4gs-tblue o4gs-halo" style="font-size:14px" text-anchor="middle"><tspan class="o4gs-it">θ</tspan><tspan dy="4" style="font-size:10px">i</tspan><tspan dy="-4">​</tspan></text>
+  <polyline points="634.0,205.0 633.9,202.9 633.8,200.8 633.5,198.7 633.1,196.7 632.6,194.6 632.0,192.6 631.3,190.7 630.5,188.7 629.6,186.8 628.6,185.0 627.5,183.2 626.4,181.5 625.1,179.8 623.7,178.2" class="o4gs-sviolet" style="stroke-width:1.2;stroke-linejoin:round"/>
+  <line x1="594.0" y1="205.0" x2="654.0" y2="205.0" class="o4gs-smuted" style="stroke-width:1;stroke-dasharray:5 4"/>
+  <text x="648.0" y="193.0" class="o4gs-tviolet o4gs-halo" style="font-size:14px" text-anchor="middle"><tspan class="o4gs-it">θ</tspan><tspan dy="4" style="font-size:10px">m</tspan><tspan dy="-4">​</tspan></text>
+</svg>
