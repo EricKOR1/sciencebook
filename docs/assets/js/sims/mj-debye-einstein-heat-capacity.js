@@ -1,7 +1,7 @@
 /* 열·통계물리학 6 보스 기체와 복사: 고체 열용량 모형 비교기 — 디바이·아인슈타인 C_V(T), 로그–로그, 열을 나르는 모드 */
 Sims.register('mj-debye-einstein-heat-capacity', {
   title: '고체 열용량 모형 비교기: 디바이와 아인슈타인',
-  caption: '물질 단추나 θ_D 슬라이더로 디바이 온도를 고르고 온도 T 를 바꿔 보자(위 그래프를 끌어도 된다). 왼쪽 위는 몰 열용량 C_V,m(T)(디바이 실선, 아인슈타인 점선, 3R 수평선), 왼쪽 아래는 같은 곡선의 로그–로그 그림으로 디바이 곡선은 저온에서 기울기 3 인 T³ 법칙 직선(가는 점선)에 붙지만 아인슈타인 곡선은 지수적으로 꺾여 내려간다. 오른쪽 위는 디바이 상태 밀도 g(ω) = 9Nω²/ω_D³ 위에 지금 온도에서 각 모드가 열용량에 내는 몫 g(ω)·x²eˣ/(eˣ − 1)² (x = ħω/k_BT)를 칠한 것으로, 저온에서는 낮은 진동수 모드만 열을 나른다. 오른쪽 아래 막대는 ħω &lt; k_BT 인 모드의 비율(3N 에 대한)과 ω_D·ω_E 모드 하나의 평균 포논 수이다. θ_D 는 저온 열용량에서 얻은 대표값이고, 격자 진동만 다루며 금속의 전자 열용량은 넣지 않았다. 예제 8 의 점은 모의 자료이다.',
+  caption: '물질 단추나 θ_D 슬라이더로 디바이 온도를 고르고 온도 T 를 바꿔 보자(위 그래프를 끌어도 된다). 왼쪽 위는 몰 열용량 C_V,m(T)(디바이 실선, 아인슈타인 점선, 3R 수평선), 왼쪽 아래는 같은 곡선의 로그–로그 그림으로 디바이 곡선은 저온에서 기울기 3 인 T³ 법칙 직선(가는 점선)에 붙지만 아인슈타인 곡선은 지수적으로 꺾여 내려간다. 오른쪽 위는 디바이 상태 밀도 g(ω) = 9Nω²/ω_D³ 위에 지금 온도에서 각 모드가 열용량에 내는 몫 g(ω)·x²eˣ/(eˣ − 1)² (x = ħω/k_BT)를 칠한 것으로, 저온에서는 낮은 진동수 모드만 열을 나른다. 오른쪽 아래 막대는 ħω < k_BT 인 모드의 비율(3N 에 대한)과 ω_D·ω_E 모드 하나의 평균 포논 수이다. θ_D 는 저온 열용량에서 얻은 대표값이고, 격자 진동만 다루며 금속의 전자 열용량은 넣지 않았다. 예제 8 의 점은 모의 자료이다.',
   init: function (api) {
     var R = 8.314462618, R3 = 3 * R;
     var MATS = [['납', 105], ['구리', 343], ['알루미늄', 428], ['규소', 645], ['다이아몬드', 2230], ['예제 8 결정', 196]];
@@ -65,7 +65,7 @@ Sims.register('mj-debye-einstein-heat-capacity', {
       ctx.clearRect(0, 0, w, h);
       var P1, P2, P3, P4;
       if (nar) { var ph = (h - 150) / 4; P1 = { x: 46, y: 20, w: w - 58, h: ph }; P2 = { x: 46, y: P1.y + ph + 42, w: w - 58, h: ph }; P3 = { x: 46, y: P2.y + ph + 42, w: w - 58, h: ph * 0.95 }; P4 = { x: 46, y: P3.y + ph + 40, w: w - 58, h: ph * 0.85 }; }
-      else { var lw = w * 0.6; P1 = { x: 50, y: 22, w: lw - 64, h: h * 0.44 }; P2 = { x: 50, y: h * 0.44 + 64, w: lw - 64, h: h * 0.56 - 96 }; P3 = { x: lw + 20, y: 22, w: w - lw - 32, h: h * 0.44 }; P4 = { x: lw + 20, y: h * 0.44 + 64, w: w - lw - 32, h: h * 0.56 - 96 }; }
+      else { var lw = w * 0.6; P1 = { x: 50, y: 22, w: lw - 64, h: h * 0.44 }; P2 = { x: 50, y: h * 0.44 + 80, w: lw - 64, h: h * 0.56 - 110 }; P3 = { x: lw + 20, y: 22, w: w - lw - 32, h: h * 0.44 }; P4 = { x: lw + 20, y: h * 0.44 + 80, w: w - lw - 32, h: h * 0.56 - 110 }; }
       topBox = P1;
       var th = st.thD, tE = st.thE, T = st.T, Tmax = 1.5 * th;
       // 위: 선형
@@ -105,7 +105,7 @@ Sims.register('mj-debye-einstein-heat-capacity', {
       if (st.mat === 5) DATA8.forEach(function (d) { ctx.strokeStyle = Tk.figInk; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.arc(LX(d[0]), LY(d[1]), 4, 0, 7); ctx.stroke(); });
       line([[LX(T), P2.y], [LX(T), P2.y + P2.h]], Tk.figInk, 1.5);
       ctx.restore();
-      ctx.fillStyle = Tk.figMuted; ctx.font = '12px ' + Tk.fontBody; ctx.textAlign = 'left'; ctx.fillText('점선: T³ 법칙 1944(T/θ_D)³ (기울기 3)', P2.x + 6, P2.y + 16);
+      ctx.fillStyle = Tk.figMuted; ctx.font = '12px ' + Tk.fontBody; ctx.textAlign = 'right'; ctx.fillText('점선: T³ 법칙 1944(T/θ_D)³ (기울기 3)', P2.x + P2.w - 6, P2.y + P2.h - 8);
       // 오른쪽 위: 상태 밀도
       frame(Tk, P3, '디바이 g(ω)와 열을 나르는 모드(칠한 부분)');
       var GX = function (u) { return P3.x + u / 1.1 * P3.w; }, GY = function (g) { return P3.y + P3.h - g / 10 * P3.h; };
@@ -117,7 +117,7 @@ Sims.register('mj-debye-einstein-heat-capacity', {
       var gp = []; for (i = 0; i <= 60; i++) { u = i / 60; gp.push([GX(u), GY(9 * u * u)]); } gp.push([GX(1), GY(0)]);
       line(gp, Tk.figBlue, 2.4);
       var uT = T / th; if (uT <= 1.1) { line([[GX(uT), P3.y], [GX(uT), P3.y + P3.h]], Tk.figInk, 1.2, [4, 3]); ctx.fillStyle = Tk.figInk; ctx.textAlign = uT > 0.6 ? 'right' : 'left'; ctx.fillText('ħω = k_BT', GX(uT) + (uT > 0.6 ? -4 : 4), P3.y + 14); }
-      var uE = tE / th; if (uE <= 1.1) { line([[GX(uE), GY(0)], [GX(uE), GY(9.6)]], Tk.figRed, 2, [6, 4]); ctx.fillStyle = Tk.figRed; ctx.textAlign = 'center'; ctx.fillText('ω_E', GX(uE), GY(9.6) - 4); }
+      var uE = tE / th; if (uE <= 1.1) { line([[GX(uE), GY(0)], [GX(uE), GY(8)]], Tk.figRed, 2, [6, 4]); ctx.fillStyle = Tk.figRed; ctx.textAlign = 'right'; ctx.fillText('ω_E', GX(uE) - 4, GY(8) + 4); }
       ctx.fillStyle = Tk.figMuted; ctx.font = '11px ' + Tk.fontMono; ctx.textAlign = 'center';
       [0, 0.5, 1].forEach(function (u) { ctx.fillText(String(u), GX(u), P3.y + P3.h + 13); });
       ctx.font = '12px ' + Tk.fontBody; ctx.fillStyle = Tk.figInk; ctx.fillText('ω/ω_D', P3.x + P3.w / 2, P3.y + P3.h + 28);
