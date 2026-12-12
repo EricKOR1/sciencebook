@@ -115,11 +115,11 @@ Sims.register('mj-radial-shooting', {
       var eps = P.eps(st.D), rEnd = rEndFor(eps), s = integrate(eps, rEnd), u = s.u, i;
       var G1, G2, G3;
       if (narrow) {
-        var hh = (h - 70) / 3.2;
+        var hh = (h - 110) / 3.1;
         G1 = { x: 46, y: 10, w: w - 58, h: hh }; G2 = { x: 46, y: G1.y + hh + 34, w: w - 58, h: hh * 1.1 }; G3 = { x: 46, y: G2.y + hh * 1.1 + 34, w: w - 58, h: hh };
       } else {
         var lw = w * 0.62;
-        G1 = { x: 56, y: 10, w: lw - 70, h: (h - 70) / 2 }; G2 = { x: 56, y: G1.y + G1.h + 36, w: lw - 70, h: (h - 70) / 2 };
+        G1 = { x: 56, y: 10, w: lw - 70, h: (h - 86) / 2 }; G2 = { x: 56, y: G1.y + G1.h + 36, w: lw - 70, h: (h - 86) / 2 };
         G3 = { x: lw + 40, y: 24, w: w - lw - 54, h: h - 60 };
       }
       ctx.font = '11px ' + T.fontMono;
@@ -156,8 +156,9 @@ Sims.register('mj-radial-shooting', {
       line(T.rule, G2.x, Y2(0), G2.x + G2.w, Y2(0), 1);
       ctx.save(); ctx.beginPath(); ctx.rect(G2.x, G2.y, G2.w, G2.h); ctx.clip();
       ctx.fillStyle = T.figLine; ctx.globalAlpha = 0.35; ctx.beginPath(); ctx.moveTo(X(0), Y2(0));
-      for (i = 0; i <= N; i += 2) { var q = u[i] / mx; ctx.lineTo(X(i * s.h), Y2(Math.min(1.7, q * q))); }
-      ctx.lineTo(X(rEnd), Y2(0)); ctx.closePath(); ctx.fill(); ctx.globalAlpha = 1;
+      var iq = 0;
+      for (i = 0; i <= N; i += 2) { var q = u[i] / mx; if (q * q > 1.6) break; iq = i; ctx.lineTo(X(i * s.h), Y2(q * q)); }
+      ctx.lineTo(X(iq * s.h), Y2(0)); ctx.closePath(); ctx.fill(); ctx.globalAlpha = 1;
       ctx.strokeStyle = T.figBlue; ctx.lineWidth = 2.4; ctx.beginPath();
       var exitI = -1;
       for (i = 0; i <= N; i += 2) { var v2 = u[i] / mx; if (exitI < 0 && Math.abs(v2) > 1.7) exitI = i; var y2 = Y2(Math.max(-1.75, Math.min(1.75, v2))); if (i === 0) ctx.moveTo(X(0), y2); else ctx.lineTo(X(i * s.h), y2); }
@@ -174,7 +175,7 @@ Sims.register('mj-radial-shooting', {
       }
       ctx.fillStyle = T.figInk; ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'left';
       ctx.fillText('u(r) (파랑), |u|² (회색)', G2.x + 6, G2.y + G2.h - 8 - (exitI > 0 && u[exitI] < 0 ? 16 : 0));
-      ctx.textAlign = 'center'; ctx.fillText(st.pot === 'coul' ? 'r / a₀' : st.pot === 'osc' ? 'r / x₀' : 'r / a', G2.x + G2.w / 2, G2.y + G2.h + 28);
+      ctx.textAlign = 'center'; ctx.fillText(st.pot === 'coul' ? 'r / a₀' : st.pot === 'osc' ? 'r / x₀' : 'r / a', G2.x + G2.w / 2, G2.y + G2.h + 27);
       // --- 사다리 ---
       ladder(T, G3);
       rE.set(fmt(st.D) + ' ' + P.unit);

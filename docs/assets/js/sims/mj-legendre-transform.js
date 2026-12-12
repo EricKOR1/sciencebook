@@ -138,10 +138,11 @@ Sims.register('mj-legendre-transform', {
         ctx.beginPath(); ctx.moveTo(R.X(trans.T), P[1].y); ctx.lineTo(R.X(trans.T), P[1].y + P[1].h); ctx.stroke(); ctx.setLineDash([]);
       }
       ctx.restore();
-      label('F(T)', R.X(2.95), R.Y(Fof(2.95).F) - 10, T.figViolet, 'right', true);
+      label('F(T)', R.X(2.2) + 8, R.Y(Fof(2.2).F) - 8, T.figViolet, 'left', true);
       label('기울기 −S', R.X(Math.min(Tm + dT, 2.95)), R.Y(best.F + slope * Math.min(dT, 2.95 - Tm)) + (slope < 0 ? 16 : -8), T.figAmber, 'right', false);
       if (trans) label('꺾임 T ≈ ' + trans.T.toFixed(2), R.X(trans.T) + 5, P[1].y + 14, T.figGreen, 'left', false);
-      rT.set(Tm.toFixed(2)); rS.set(best.S.toFixed(3)); rF.set(best.F.toFixed(3)); rd.set((-best.S).toFixed(3));
+      function m(v, k) { return v.toFixed(k).replace('-', '−'); }
+      rT.set(m(Tm, 2)); rS.set(m(best.S, 3)); rF.set(m(best.F, 3)); rd.set(m(-best.S, 3));
     }
     api.onResize(draw);
     mark(); draw();

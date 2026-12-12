@@ -104,9 +104,9 @@ Sims.register('mj-rotation-operator', {
       c.forEach(function (x, i) { var p = x[0] * x[0] + x[1] * x[1]; sum += p; lz += p * (st.j - i); });
       var o = overlap();
       rB.set(st.beta.toFixed(0) + '° (' + (st.beta / 180).toFixed(2) + 'π)');
-      rLz.set(lz.toFixed(3) + ' ħ');
+      rLz.set((Math.abs(lz) < 5e-4 ? '0.000' : lz.toFixed(3).replace('-', '−')) + ' ħ');
       rSum.set(sum.toFixed(4));
-      rOv.set((Math.abs(o[0]) < 5e-4 ? '0.000' : o[0].toFixed(3)) + (o[1] >= 0 ? ' + ' : ' − ') + Math.abs(o[1]).toFixed(3) + 'i');
+      rOv.set((Math.abs(o[0]) < 5e-4 ? '0.000' : o[0].toFixed(3).replace('-', '−')) + (o[1] >= 0 ? ' + ' : ' − ') + Math.abs(o[1]).toFixed(3) + 'i');
     }
     function hsl(h, s, l) {
       var a = s * Math.min(l, 1 - l), f = function (n) { var k = (n + h / 30) % 12; return l - a * Math.max(-1, Math.min(k - 3, 9 - k, 1)); };
