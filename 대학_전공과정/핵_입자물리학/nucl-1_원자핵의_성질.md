@@ -481,7 +481,7 @@ $$
 
 1. 약 2.3 fm — 부피 $1/0.16 = 6.25\ \mathrm{fm^3}$, $(6.25\times3/4\pi)^{1/3} = 1.14\ \mathrm{fm}$ 이 반지름.
 2. O — 핵 안에서 파동 함수가 거의 일정하다고 보면 그렇다.
-3. 약 7.0 MeV — $R = 1.2\times41^{1/3} = 4.13\ \mathrm{fm}$, $\Delta E_C = 1.2\times1.440\times20/4.13$.
+3. 약 8.4 MeV — $R = 1.2\times41^{1/3} = 4.14\ \mathrm{fm}$, $\Delta E_C = 1.2\times1.440\times20/4.14$.
 
 </details>
 
