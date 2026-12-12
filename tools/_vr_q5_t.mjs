@@ -1,5 +1,7 @@
+import fs from 'node:fs';
 import puppeteer from 'puppeteer';
-const b = await puppeteer.launch({args:['--no-sandbox']});
+const require_path=()=>{for (const p of ['/opt/pw-browsers/chromium','/opt/pw-browsers/chromium-1194/chrome-linux/chrome']) if (fs.existsSync(p)) return p;};
+const b = await puppeteer.launch({executablePath: require_path(), args:['--no-sandbox']});
 const p = await b.newPage(); await p.setViewport({width:1280,height:900});
 await p.goto('file:///home/user/sciencebook/docs/qmech-5.html',{waitUntil:'load'});
 await new Promise(r=>setTimeout(r,1500));
