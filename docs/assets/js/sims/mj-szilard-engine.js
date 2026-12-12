@@ -5,7 +5,7 @@ Sims.register('mj-szilard-engine', {
   caption: '열원(아래 붉은 띠) 위 상자에 분자가 하나 있다. 분자는 다른 벽에서는 탄성 충돌하고, 바닥(열원)에 닿을 때마다 온도 T 의 맥스웰 분포에서 속도를 새로 받는다. '
     + '단추를 차례로 눌러 한 순환을 돌려 보자: 칸막이를 왼쪽에서 q 인 자리에 넣고, 분자가 어느 쪽인지 기억 칸에 적은 뒤, 분자가 없는 쪽으로 칸막이를 천천히 밀려나게 한다. 이때의 일은 움직이는 칸막이에 분자가 부딪힐 때마다 넘겨준 에너지를 더한 값이고, 열은 바닥에서 분자가 얻은 에너지의 합이다. '
     + '기억 지우기의 열은 란다우어 원리의 최솟값 k_BT ln2·H_S(q)(아주 천천히 지울 때)로 셈했다. "자동 순환"으로 여러 번 돌리면 꺼낸 일의 평균은 k_BT ln2·H_S(q) 로, 지우기까지 넣은 알짜 평균은 0 으로 모인다(실제 칸막이는 유한한 빠르기로 움직여 꺼낸 일이 조금 모자라므로 0 보다 약간 아래). 순환이 적을 때 알짜가 0 위로 출렁이는 것은 분자가 어느 쪽에 있었는지의 우연 때문이다. '
-    + '"측정 없이 팽창"은 추를 어느 쪽에 걸지 모르는 채 칸막이를 그냥 놓아 주는 경우(자유 팽창, 일 0)이고, "지우기 빼먹기"를 켜면 기억 칸 8개가 차서 더 돌릴 수 없다. 일과 열은 k_BT 단위로 적었다.',
+    + '"측정 없이 팽창"은 추를 어느 쪽에 걸지 모르는 채 칸막이를 그냥 놓아 주는 경우(자유 팽창, 일 0)이고, "지우기 빼먹기"를 켜면 기억 칸 8개가 차서 더 돌릴 수 없다(이 단추를 다시 누르거나 온도·q 를 바꾸면 기억 칸과 장부가 비워진다). 일과 열은 k_BT 단위로 적었다.',
   init: function (api) {
     var LX = 1, LY = 0.62, NSLOT = 8;
     var st = { T: 300, q: 0.5, skipErase: false };
@@ -99,7 +99,7 @@ Sims.register('mj-szilard-engine', {
     var g2 = api.group();
     var bFree = api.button('측정 없이 팽창', function () { if (cyc.stage === 1) { startExpand(true); show(); } }, { parent: g2 });
     var bAuto = api.button('자동 순환', function (b) { auto = !auto; b.setAttribute('aria-pressed', auto); b.textContent = auto ? '자동 순환 멈춤' : '자동 순환'; if (auto) { if (cyc.measured && !cyc.done) tape.pop(); newCycle(); if (api.reduced) { for (var k = 0; k < 200 && oneCycleFast(); k++); auto = false; b.textContent = '자동 순환'; b.setAttribute('aria-pressed', 'false'); } else loop.play(); } show(); }, { parent: g2, toggle: true });
-    var bSkip = api.button('지우기 빼먹기', function (b) { st.skipErase = !st.skipErase; b.setAttribute('aria-pressed', st.skipErase); resetStats(); show(); }, { parent: g2, toggle: true });
+    var bSkip = api.button('지우기 빼먹기', function (b) { st.skipErase = !st.skipErase; b.setAttribute('aria-pressed', st.skipErase); cyc.exp = null; newCycle(); tape = []; resetStats(); show(); }, { parent: g2, toggle: true });
     var bPause = api.button('멈춤', function (b) { paused = !paused; b.textContent = paused ? '재개' : '멈춤'; if (paused) loop.pause(); else loop.play(); }, { parent: g2 });
     function doStage(i) {
       if (cyc.done) { newCycle(); }
