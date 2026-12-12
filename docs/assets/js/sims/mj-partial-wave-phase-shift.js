@@ -243,12 +243,19 @@ Sims.register('mj-partial-wave-phase-shift', {
       }
       kaTicks(T, G);
       txt('δ_l (rad)', G.x, G.y - 8, T.figInk, 'left', 12);
+      var labY = [];   // 오른쪽 끝 l 이름표가 서로 겹치지 않게 12 px 이상 띄운다
+      for (var l1 = 0; l1 <= LMAXSHOW; l1++) if (st.show[l1]) labY.push({ l: l1, y: Math.min(G.y + G.h - 4, Math.max(G.y + 12, Y(D[l1][NG - 1]) - 4)) });
+      labY.sort(function (p, q) { return p.y - q.y; });
+      for (var j1 = 1; j1 < labY.length; j1++) labY[j1].y = Math.max(labY[j1].y, labY[j1 - 1].y + 12);
+      var over = labY.length ? labY[labY.length - 1].y - (G.y + G.h - 4) : 0;
+      if (over > 0) labY.forEach(function (p) { p.y -= over; });
+      var labAt = {}; labY.forEach(function (p) { labAt[p.l] = p.y; });
       for (var l2 = 0; l2 <= LMAXSHOW; l2++) {
         if (!st.show[l2]) continue;
         ctx.strokeStyle = T[COLS[l2]]; ctx.lineWidth = l2 === st.l ? 2.6 : 1.7; ctx.beginPath();
         for (var i = 0; i < NG; i++) { var x = X(grid[i]), y = Y(D[l2][i]); if (i) ctx.lineTo(x, y); else ctx.moveTo(x, y); }
         ctx.stroke();
-        var e = D[l2][NG - 1]; txt('l=' + l2, G.x + G.w - 4, Math.min(G.y + G.h - 4, Math.max(G.y + 12, Y(e) - 4)), T[COLS[l2]], 'right', 11, true);
+        txt('l=' + l2, G.x + G.w - 4, labAt[l2], T[COLS[l2]], 'right', 11, true);
       }
       ctx.strokeStyle = T.figInk; ctx.lineWidth = 1; ctx.setLineDash([3, 3]); line(X(k), G.y, X(k), G.y + G.h); ctx.setLineDash([]);
       if (st.show[st.l]) { var dv = deltaAt(st.l, k); ctx.fillStyle = T[COLS[st.l]]; ctx.beginPath(); ctx.arc(X(k), Y(dv), 4.5, 0, 7); ctx.fill(); }

@@ -104,3 +104,9 @@
 ### 광학 — optics-1 이 실제로 쓴 약속(뒤 단원은 이대로)
 - 빛은 왼쪽 → 오른쪽. 물체 거리 $s$ 는 면 왼쪽이 +, 상 거리 $s'$ 은 면 오른쪽이 +, 곡률 반지름 $R$ 은 곡률 중심이 오른쪽이면 +. 광선 각 $\theta$ 는 위로 올라가면 +. 가로 배율 $m=-s'/s$. 얇은 렌즈 $1/s+1/s'=1/f$, 구면 굴절면 $n_1/s+n_2/s'=(n_2-n_1)/R$. 거울은 $s'$ 을 거울 앞이 +: $1/s+1/s'=-2/R$, $f=-R/2$(오목 거울 $R<0$).
 - ABCD: 광선 벡터 $(y,\theta)^\mathsf{T}$, 실제 각(환산 각 아님 — 굴절 행렬 $D=n_1/n_2$), 먼저 만나는 소자를 오른쪽에 곱한다. 전파 $\begin{pmatrix}1&d\\0&1\end{pmatrix}$, 얇은 렌즈 $\begin{pmatrix}1&0\\-1/f&1\end{pmatrix}$. 거울은 펼친 그림에서 초점 거리 $f$ 인 얇은 렌즈(오목 $f>0$). $C=-1/f$, 결상 조건 $B=0$, 주기 계 안정 $\lvert A+D\rvert\le2$. optics-1 도전 18 이 $(A+D)/2=2g_1g_2-1$, $g=1-L/\rho$(거울 곡률 반지름을 $\rho$ 로 씀)를 유도해 optics-5 로 넘겼다.
+
+### 광학 — optics-2 가 실제로 쓴 편광 약속(뒤 단원은 이대로)
+- 복소 표현 $e^{i(kz-\omega t)}$, 광원을 바라보는 관측자(x 오른쪽, y 위). 시계 방향 = **오른쪽 원편광** $(1,-i)/\sqrt2$ (나선성 −1, 한 순간 모양은 오른나사, IEEE 의 LHCP), 왼쪽 원편광 $(1,i)/\sqrt2$ (나선성 +1). qmech-3 의 $\lvert R\rangle$·$\lvert L\rangle$ 과의 대응은 optics-2 ③ 표에 있다.
+- 상태의 위상차 $\delta$ ($E_y$ 가 $E_x$ 보다 늦는 양), 소자의 위상 지연 $\Gamma=2\pi(n_s-n_f)d/\lambda_0$. 스토크스 $S_3=I_R-I_L$. 좌표 회전 $R(\theta)=\begin{pmatrix}c&s\\-s&c\end{pmatrix}$, 방위 $\theta$ 인 소자는 $R(-\theta)T_0R(\theta)$. 광학 활성 $\beta=\pi d(n_R-n_L)/\lambda_0$. 베르데 상수 $\mathcal V_B$ (가시도 $\mathcal V$ 와 구별).
+### 광학 — optics-3 이 실제로 쓴 약속
+- 세기 $I=\langle\lvert E\rvert^2\rangle$(비례 상수 생략), 결맞음 정도 $\gamma_{12}(\tau)=\langle E_1^*(t)E_2(t+\tau)\rangle/\sqrt{I_1I_2}$, 가시도 $\mathcal V$, 위상차 $\delta$, 광경로차 $\Delta$, 피네스 $\mathcal F$·피네스 계수 $F$, 분해능 $\mathcal R$, 막·에탈론 두께 $d$, 결맞음 시간 $\tau_c\approx1/\Delta\nu$.

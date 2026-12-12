@@ -6,7 +6,7 @@
    S = E(a,b) − E(a,b′) + E(a′,b) + E(a′,b′), 통계 오차 σ_S = √Σ(1 − E_i²)/N_i (예제 8 과 같은 식). */
 Sims.register('mj-chsh-experiment', {
   title: 'CHSH 실험 — 네 상관을 모아 S 를 재기',
-  caption: '네 측정 방향 a, a′(앨리스)와 b, b′(밥)을 정하고 \'짝 1000쌍 쏘기\'를 여러 번 눌러 보자. 짝마다 네 조합 중 하나가 무작위로 골라지고, 표에 결과별 횟수와 상관 E 가, 그래프에 누적 S 와 통계 오차(±1σ 막대)가 쌓인다. 숨은 변수 모형으로 바꾸면 어떤 각을 골라도 |S| 가 2 를 넘는지, 양자 모형에서 각을 바꿔 가며 |S| 를 얼마나 키울 수 있는지, 가시도 𝒱 를 낮추면 어떻게 되는지 확인해 보자. 설정을 바꾸면 모은 자료는 지워진다. 검출 효율 100 %, 배경 잡음은 가시도 𝒱 하나로 나타낸 이상화한 실험이다.',
+  caption: '네 측정 방향 a, a′(앨리스)와 b, b′(밥)을 정하고 \'짝 1000쌍 쏘기\'를 여러 번 눌러 보자. 짝마다 네 조합 중 하나가 무작위로 골라지고, 표에 결과별 횟수와 상관 E 가, 그래프에 누적 S 와 통계 오차(±1σ 막대)가 쌓인다. 숨은 변수 모형(sign 모형 — 국소 숨은 변수 이론의 한 가지 본보기일 뿐이고, 어떤 국소 모형이든 |S| ≤ 2 이다)으로 바꾸면 어떤 각을 골라도 |S| 가 2 를 넘는지, 양자 모형에서 각을 바꿔 가며 |S| 를 얼마나 키울 수 있는지, 가시도 𝒱 를 낮추면 어떻게 되는지 확인해 보자. 설정을 바꾸면 모은 자료는 지워진다. 검출 효율 100 %, 배경 잡음은 가시도 𝒱 하나로 나타낸 이상화한 실험이다.',
   init: function (api) {
     var st = { ang: { a: 0, ap: 60, b: 30, bp: 150 }, state: 'singlet', model: 'qm', V: 1.0 };
     var COMB = [['a', 'b'], ['a', 'bp'], ['ap', 'b'], ['ap', 'bp']];
@@ -81,7 +81,7 @@ Sims.register('mj-chsh-experiment', {
       for (var t = 0; t <= 180; t += 30) {
         var q = t * D2R; line(cx + (r - 5) * Math.cos(q), cy - (r - 5) * Math.sin(q), cx + r * Math.cos(q), cy - r * Math.sin(q));
       }
-      txt('0°', cx + r + 3, cy + 4, T.figMuted, 'left', 11); txt('180°', cx - r - 3, cy + 4, T.figMuted, 'right', 11);
+      txt('0°', cx + r, cy + 15, T.figMuted, 'center', 11); txt('180°', cx - r, cy + 15, T.figMuted, 'center', 11);   // 눈금판 끝 아래에 두어 이웃 눈금판의 글자와 겹치지 않게
       var a = ang * D2R, ex = cx + (r - 4) * Math.cos(a), ey = cy - (r - 4) * Math.sin(a);
       ctx.strokeStyle = col; ctx.fillStyle = col; ctx.lineWidth = 2.6; line(cx, cy, ex, ey);
       var hx = Math.cos(a), hy = -Math.sin(a);
