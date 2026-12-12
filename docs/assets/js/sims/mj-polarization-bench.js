@@ -215,7 +215,6 @@ Sims.register('mj-polarization-bench', {
     var gP = api.group();
     api.button('예제 5', function () { preset('H', [['hwp', 22.5], ['qwp', 0]]); }, { parent: gP });
     api.button('예제 6', function () { preset('H', [['qwp', 30]]); }, { parent: gP });
-    api.button('문제 2 조건', function () { preset('U', [['pol', 0], ['hwp', 22.5], ['pol', 90]]); }, { parent: gP });
     api.button('문제 16 소자', function () { preset('H', [['qwp', 0], ['rot', 45]]); }, { parent: gP });
     api.button('모두 비우기', function () { preset(st.inp, []); }, { parent: gP });
     update();

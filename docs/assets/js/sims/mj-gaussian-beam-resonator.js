@@ -4,7 +4,7 @@ Sims.register('mj-gaussian-beam-resonator', {
   caption: '공진기 모드에서는 두 거울의 곡률 반지름 ρ₁, ρ₂ 와 길이 L 을 바꾸며 공진기 방식의 빔 테두리 ±w(z)(세로는 크게 늘림)와 오른쪽 g₁–g₂ 안정 도표 위의 점을 보자. 거울 위 파면의 곡률이 거울과 맞고, 대칭 공진기에서는 허리가 가운데에 있으며, 공초점(ρ = L)에서 거울 위 빔이 가장 작다. 안정 영역을 벗어나면 빔 크기가 정해지지 않으므로 대신 광선 하나를 왕복시켜(왕복마다 색이 바뀐다) 축에서 점점 멀어지는 모습을 보인다. 렌즈 모드에서는 허리 w₀ 인 빔이 거리 d 뒤의 렌즈를 지나 새 허리를 만드는 모습과 렌즈 앞뒤의 q = z − iz_R 을 본다. 계산은 이 단원의 식 그대로이며(q 의 ABCD 법칙, g = 1 − L/ρ, 오목 거울의 ρ 를 양으로), 거울과 렌즈는 얇고 수차가 없으며 거울 구경 안에서 빔이 잘리지 않는다고 가정했다.',
   init: function (api) {
     var st = { mode: 'res', r1: 2.0, r2: 2.0, p1: false, p2: false, L: 1.0, lam: 632.8e-9, w0: 1.0e-3, d: 0.5, f: 0.100 };
-    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.25 : 0.5; }, label: '공진기 안의 빔 테두리와 안정 도표, 또는 렌즈로 빔을 모으는 모습' });
+    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.45 : 0.5; }, label: '공진기 안의 빔 테두리와 안정 도표, 또는 렌즈로 빔을 모으는 모습' });
     var ctx = cv.ctx;
     var R1 = api.readout(''), R2 = api.readout(''), R3 = api.readout(''), R4 = api.readout('');
 
@@ -54,7 +54,7 @@ Sims.register('mj-gaussian-beam-resonator', {
       draw();
     }
 
-    function fmtLen(m) { var a = Math.abs(m), t = a >= 1 ? m.toFixed(3) + ' m' : a >= 1e-3 ? (m * 1e3).toFixed(3) + ' mm' : (m * 1e6).toFixed(1) + ' μm'; return t.replace('-', '−'); }
+    function fmtLen(m) { var a = Math.abs(m), t = a >= 1 ? m.toFixed(3) + ' m' : a >= 1e-3 ? (m * 1e3).toFixed(a >= 0.1 ? 1 : 3) + ' mm' : (m * 1e6).toFixed(1) + ' μm'; return t.replace('-', '−'); }
     function resonator() {
       var L = st.L, g1 = st.p1 ? 1 : 1 - L / st.r1, g2 = st.p2 ? 1 : 1 - L / st.r2, G = g1 * g2;
       var conf = Math.abs(g1) < 1e-9 && Math.abs(g2) < 1e-9;      // 공초점: 두 경계가 만나는 점이지만 방식이 있다
@@ -84,8 +84,9 @@ Sims.register('mj-gaussian-beam-resonator', {
 
     function mirrorPath(x, yc, H, rhoPx, sgn, plane) {
       ctx.beginPath();
+      var Hm = plane ? H : Math.min(H, rhoPx * 0.97);     // 곡률이 아주 크면 반지름 안쪽까지만 그린다
       for (var i = 0; i <= 30; i++) {
-        var y = -H + 2 * H * i / 30, sag = plane ? 0 : rhoPx - Math.sqrt(rhoPx * rhoPx - Math.min(y * y, rhoPx * rhoPx));
+        var y = -Hm + 2 * Hm * i / 30, sag = plane ? 0 : rhoPx - Math.sqrt(rhoPx * rhoPx - y * y);
         var xx = x - sgn * sag;
         if (i === 0) ctx.moveTo(xx, yc + y); else ctx.lineTo(xx, yc + y);
       }
@@ -94,7 +95,7 @@ Sims.register('mj-gaussian-beam-resonator', {
     function drawRes(T, w, h, narrow) {
       var o = resonator();
       var A = narrow ? { x: 34, y: 20, w: w - 52, h: h * 0.48 } : { x: 34, y: 24, w: w * 0.62 - 40, h: h - 60 };
-      var B = narrow ? { x: 46, y: h * 0.48 + 70, s: Math.min(w - 80, h * 0.40) } : { x: w * 0.62 + 40, y: 30, s: Math.min(w * 0.38 - 60, h - 80) };
+      var B = narrow ? { x: 46, y: h * 0.48 + 70, s: Math.min(w - 80, h * 0.52 - 110) } : { x: w * 0.62 + 40, y: 30, s: Math.min(w * 0.38 - 60, h - 80) };
       var yc = A.y + A.h / 2, x1 = A.x + 10, x2 = A.x + A.w - 10, sx = (x2 - x1) / st.L, H = A.h / 2 - 14;
       ctx.strokeStyle = T.figMuted; ctx.setLineDash([6, 4]); ctx.lineWidth = 1;
       ctx.beginPath(); ctx.moveTo(A.x, yc); ctx.lineTo(A.x + A.w, yc); ctx.stroke(); ctx.setLineDash([]);

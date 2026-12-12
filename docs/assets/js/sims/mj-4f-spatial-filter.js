@@ -164,7 +164,8 @@ Sims.register('mj-4f-spatial-filter', {
       // 스펙트럼(가운데가 0 진동수)
       var sh = new Float64Array(N * N);
       for (var y = 0; y < N; y++) for (var x = 0; x < N; x++) sh[((y + N / 2) % N) * N + (x + N / 2) % N] = S.spec[y * N + x];
-      blit(sh, function (v) { return Math.pow(Math.max(0, 1 + Math.log(Math.max(v / S.smax, 1e-9)) / Math.LN10 / 5), 0.6); }, P[1].x, P[1].y, s, false);
+      var dec = st.obj === 'phase' ? 8 : 5;     // 약한 위상 물체는 회절된 빛이 아주 약해 더 넓은 로그 범위로 보인다
+      blit(sh, function (v) { return Math.pow(Math.max(0, 1 + Math.log(Math.max(v / S.smax, 1e-12)) / Math.LN10 / dec), 0.6); }, P[1].x, P[1].y, s, false);
       // 상(뒤집힘), 자동 밝기
       var scale = S.max > 1e-9 ? 1 / S.max : 1;
       blit(S.img, function (v) { return v * scale; }, P[2].x, P[2].y, s, true);

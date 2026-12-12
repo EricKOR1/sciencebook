@@ -55,7 +55,7 @@ Sims.register('mj-waveplate-retarder', {
         var t = st.th * D2R;
         g.arrow(P3(-b * Math.cos(t), -b * Math.sin(t), -1.6), P3(b * Math.cos(t), b * Math.sin(t), -1.6), T.figTeal, { width: 2, head: 8 });
         g.text(P3(1.25 * b * Math.cos(t), 1.25 * b * Math.sin(t), -1.6), '빠른 축', { color: T.figTeal, size: 12 });
-        g.text(P3(0, b + 0.3, 0), st.mode === 'd' ? '석영판' : 'KDP (포켈스 셀)', { color: T.figTeal, size: 12 });
+        g.text(P3(0, b + 0.3, 1.6), st.mode === 'd' ? '석영판' : 'KDP (포켈스 셀)', { color: T.figTeal, size: 12 });
         var items = [[-3.0, 0]].concat(FR.map(function (f, i) { return [-1.6 + 3.2 * f, f]; }));
         items.push([3.1, 1]);
         items.forEach(function (it, i) {

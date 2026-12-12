@@ -106,7 +106,7 @@
     var f = function (t, s, d) { var z = Math.exp(s[1]); d[0] = -s[0] * z; d[1] = (s[0] - 1); };
     // 먼저 끝 시각을 찾는다(펄스가 지나가 z 가 봉우리의 1e-4 아래로)
     var Tend = 0;
-    dopri(f, 0, [ri, Math.log(1e-9)], 4000, 1e-9, 1e-11, 0.5, function (t, s) {
+    dopri(f, 0, [ri, Math.log(1e-9)], 4000, 1e-9, 1e-11, 0.1, function (t, s) {
       var z = Math.exp(s[1]); pts.push([t, s[0], z]);
       if (z > zmax) { zmax = z; tpk = t; }
       if (!Tend && zmax > 1e-6 && t > tpk && z < 1e-4 * zmax) Tend = t;
@@ -149,7 +149,7 @@
         format: function (v) { return (+v).toFixed(2); }, onInput: function (v) { st.r = +v; schedule(); } });
       var sM = api.slider({ id: 'mj-laser-rate-equations-r2', label: '출력 거울 반사율 R₂', min: 0.8, max: 0.999, step: 0.001, value: st.R2,
         format: function (v) { return (+v).toFixed(3); }, onInput: function (v) { st.R2 = +v; schedule(); } });
-      var sT = api.slider({ id: 'mj-laser-rate-equations-tau', label: '위 준위 수명 τ₂ (로그 눈금)', min: -6, max: Math.log10(3e-3), step: 0.01, value: st.lt2,
+      var sT = api.slider({ id: 'mj-laser-rate-equations-tau', label: '위 준위 수명 τ₂ (로그 눈금)', min: -6, max: Math.log10(3e-3), step: 0.001, value: st.lt2,
         format: function (v) { return fmtTime(Math.pow(10, +v)); }, onInput: function (v) { st.lt2 = +v; schedule(); } });
       var g2 = api.group();
       [0.5, 1.5, 2, 4].forEach(function (r) {
@@ -165,7 +165,7 @@
         if (api.reduced) { st.reveal = st.reveal >= 1 ? 0.2 : Math.min(1, st.reveal + 0.2); draw(); return; }
         st.reveal = 0; loop.play();
       }, { primary: true });
-      var rTp = api.readout('광자 수명 τ_p'), rA = api.readout('반전 (끝) ΔN/ΔN_th'), rB = api.readout('완화 진동 f_R'), rC = api.readout('문턱 펌프 (4준위 = 1)'), rD = api.readout('기울기 효율');
+      var rTp = api.readout('광자 수명 τ_p'), rA = api.readout('반전 ΔN/ΔN_th (끝)'), rB = api.readout('완화 진동 f_R · Q 펄스 반치 전폭'), rC = api.readout('문턱 펌프 (4준위 = 1) · Q 추출 비율'), rD = api.readout('기울기 효율');
       var loop = api.loop(function (dt) {
         if (!(dt > 0)) return;
         st.reveal = Math.min(1, st.reveal + dt / 3.5); draw();
@@ -278,7 +278,7 @@
         var lx = Math.min(xmax * 0.55, 1 + (xmax - 1) * 0.5);
         ctx.fillText('4준위', BX(R.mode === 4 ? 1.2 : 0) + 4, BY(Math.min(ymax * 0.9, eta * (lx - 1))) - 4);
         ctx.fillStyle = T.figViolet;
-        if (p3 < xmax) ctx.fillText('3준위 (문턱 ' + Math.round(p3) + ')', BX(p3) + 4, bot.y + bot.h - 6);
+        if (p3 < xmax) { var lx3 = p3 + (xmax - p3) * 0.75; ctx.textAlign = 'left'; ctx.fillText('3준위 (문턱 ' + Math.round(p3) + ')', BX(lx3) + 6, BY(eta * (lx3 - p3)) + 14); }
         else { ctx.textAlign = 'right'; ctx.fillText('3준위 문턱 ≈ ' + Math.round(p3) + ' → 오른쪽 밖', bot.x + bot.w, bot.y + bot.h - 6); }
         // 현재 점
         var pNow = R.r * pth, qNow = Math.max(0, eta * (pNow - pth));
@@ -305,7 +305,7 @@
         if (!q) {
           ctx.textAlign = 'center'; ctx.fillStyle = T.figMuted;
           ctx.fillText('N_i/N_th ≤ 1: 열어도 이득이 손실보다 작아 펄스가 생기지 않는다', top.x + top.w / 2, top.y + top.h / 2);
-          rA.set('—'); rC.set('추출 0'); drawQcurve(T, bot, null); return;
+          rA.set('처음 ' + R.r.toFixed(2) + ' (변하지 않음)'); rC.set('추출 0 %'); drawQcurve(T, bot, null); return;
         }
         var Tw = q.Tend * 1.15, ri = R.r;
         var X = function (s) { return top.x + s / Tw * top.w; };
@@ -328,7 +328,8 @@
         });
         ctx.restore(); ctx.lineWidth = 1;
         rA.set('처음 ' + ri.toFixed(2) + ' → 끝 ' + q.xf.toFixed(3));
-        rC.set('추출 비율 ' + (q.extract * 100).toFixed(1) + ' %, 반치 전폭 ' + (q.fwhm * tp * 1e9).toFixed(1) + ' ns');
+        rC.set('추출 비율 ' + (q.extract * 100).toFixed(1) + ' %');
+        rB.set('펄스 반치 전폭 ' + (q.fwhm * tp * 1e9).toFixed(1) + ' ns');
         drawQcurve(T, bot, ri);
       }
       function drawQcurve(T, bot, ri) {
