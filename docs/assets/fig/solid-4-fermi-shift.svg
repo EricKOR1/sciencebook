@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 380" class="fig-small" role="img" aria-labelledby="t-solid-4-fermi-shift d-solid-4-fermi-shift">
+  <title id="t-solid-4-fermi-shift">그림 고체물리학 4-6 전기장 속에서 밀린 페르미 구(k_x–k_y 단면)</title>
+  <desc id="d-solid-4-fermi-shift">회색 점선 원은 평형의 페르미 원(반지름 k_F), 파란 원은 전기장 E(+x) 때문에 δk = −eEτ/ħ 만큼 −x 쪽으로 밀린 정상 상태의 원이다. 밀린 양은 보이도록 k_F 의 0.15 배로 크게 과장했다(실제로는 10⁻⁹ 배 정도). 왼쪽 초승달(진한 파랑)은 새로 찬 상태, 오른쪽 빗금 초승달은 비워진 상태이며, 두 원이 겹치는 안쪽은 달라지지 않는다.</desc>
+  <style>
+    .solid-4-fermi-shift-sink{fill:none;stroke:var(--fig-ink)}
+    .solid-4-fermi-shift-fink{fill:var(--fig-ink);stroke:none}
+    .solid-4-fermi-shift-tink{fill:var(--fig-ink)}
+    .solid-4-fermi-shift-smuted{fill:none;stroke:var(--fig-muted)}
+    .solid-4-fermi-shift-fmuted{fill:var(--fig-muted);stroke:none}
+    .solid-4-fermi-shift-tmuted{fill:var(--fig-muted)}
+    .solid-4-fermi-shift-sline{fill:none;stroke:var(--fig-line)}
+    .solid-4-fermi-shift-fline{fill:var(--fig-line);stroke:none}
+    .solid-4-fermi-shift-tline{fill:var(--fig-line)}
+    .solid-4-fermi-shift-sblue{fill:none;stroke:var(--fig-blue)}
+    .solid-4-fermi-shift-fblue{fill:var(--fig-blue);stroke:none}
+    .solid-4-fermi-shift-tblue{fill:var(--fig-blue)}
+    .solid-4-fermi-shift-sred{fill:none;stroke:var(--fig-red)}
+    .solid-4-fermi-shift-fred{fill:var(--fig-red);stroke:none}
+    .solid-4-fermi-shift-tred{fill:var(--fig-red)}
+    .solid-4-fermi-shift-sgreen{fill:none;stroke:var(--fig-green)}
+    .solid-4-fermi-shift-fgreen{fill:var(--fig-green);stroke:none}
+    .solid-4-fermi-shift-tgreen{fill:var(--fig-green)}
+    .solid-4-fermi-shift-samber{fill:none;stroke:var(--fig-amber)}
+    .solid-4-fermi-shift-famber{fill:var(--fig-amber);stroke:none}
+    .solid-4-fermi-shift-tamber{fill:var(--fig-amber)}
+    .solid-4-fermi-shift-sviolet{fill:none;stroke:var(--fig-violet)}
+    .solid-4-fermi-shift-fviolet{fill:var(--fig-violet);stroke:none}
+    .solid-4-fermi-shift-tviolet{fill:var(--fig-violet)}
+    .solid-4-fermi-shift-steal{fill:none;stroke:var(--fig-teal)}
+    .solid-4-fermi-shift-fteal{fill:var(--fig-teal);stroke:none}
+    .solid-4-fermi-shift-tteal{fill:var(--fig-teal)}
+    .solid-4-fermi-shift-saccent{fill:none;stroke:var(--fig-accent)}
+    .solid-4-fermi-shift-faccent{fill:var(--fig-accent);stroke:none}
+    .solid-4-fermi-shift-taccent{fill:var(--fig-accent)}
+    .solid-4-fermi-shift-spaper{fill:none;stroke:var(--fig-paper)}
+    .solid-4-fermi-shift-fpaper{fill:var(--fig-paper);stroke:none}
+    .solid-4-fermi-shift-tpaper{fill:var(--fig-paper)}
+    .solid-4-fermi-shift-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .solid-4-fermi-shift-fsred{fill:var(--fig-soft-red);stroke:none}
+    .solid-4-fermi-shift-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .solid-4-fermi-shift-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .solid-4-fermi-shift-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .solid-4-fermi-shift-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .solid-4-fermi-shift-fpaper{fill:var(--fig-paper)}
+    .solid-4-fermi-shift-fpanel{fill:var(--fig-panel)}
+    .solid-4-fermi-shift-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .solid-4-fermi-shift-it{font-style:italic}
+    .solid-4-fermi-shift-b{font-weight:600}
+  </style>
+  <polygon points="240.6,75.4 237.2,75.1 233.7,75.0 230.3,75.0 226.8,75.1 223.4,75.2 219.9,75.5 216.5,75.9 213.0,76.3 209.6,76.9 206.2,77.5 202.8,78.3 199.5,79.1 196.2,80.0 192.9,81.0 189.6,82.1 186.3,83.3 183.1,84.6 180.0,86.0 176.8,87.5 173.7,89.0 170.7,90.7 167.7,92.4 164.7,94.2 161.8,96.0 159.0,98.0 156.2,100.0 153.5,102.2 150.8,104.4 148.2,106.6 145.6,108.9 143.1,111.4 140.7,113.8 138.4,116.4 136.1,119.0 133.9,121.6 131.7,124.3 129.7,127.1 127.7,130.0 125.8,132.9 124.0,135.8 122.3,138.8 120.6,141.8 119.0,144.9 117.6,148.0 116.2,151.2 114.9,154.4 113.6,157.6 112.5,160.9 111.5,164.2 110.5,167.5 109.7,170.9 108.9,174.3 108.3,177.6 107.7,181.1 107.2,184.5 106.8,187.9 106.5,191.4 106.4,194.8 106.3,198.3 106.3,201.7 106.4,205.2 106.5,208.6 106.8,212.1 107.2,215.5 107.7,218.9 108.3,222.4 108.9,225.7 109.7,229.1 110.5,232.5 111.5,235.8 112.5,239.1 113.6,242.4 114.9,245.6 116.2,248.8 117.6,252.0 119.0,255.1 120.6,258.2 122.3,261.2 124.0,264.2 125.8,267.1 127.7,270.0 129.7,272.9 131.7,275.7 133.9,278.4 136.1,281.0 138.4,283.6 140.7,286.2 143.1,288.6 145.6,291.1 148.2,293.4 150.8,295.6 153.5,297.8 156.2,300.0 159.0,302.0 161.8,304.0 164.7,305.8 167.7,307.6 170.7,309.3 173.7,311.0 176.8,312.5 180.0,314.0 183.1,315.4 186.3,316.7 189.6,317.9 192.9,319.0 196.2,320.0 199.5,320.9 202.8,321.7 206.2,322.5 209.6,323.1 213.0,323.7 216.5,324.1 219.9,324.5 223.4,324.8 226.8,324.9 230.3,325.0 233.7,325.0 237.2,324.9 240.6,324.6 240.6,324.6 237.5,324.4 234.4,324.0 231.3,323.6 228.2,323.1 225.1,322.5 222.0,321.8 218.9,321.1 215.9,320.3 212.9,319.4 209.9,318.4 207.0,317.4 204.0,316.2 201.1,315.0 198.2,313.8 195.4,312.4 192.6,311.0 189.8,309.6 187.1,308.0 184.4,306.4 181.7,304.7 179.1,303.0 176.5,301.1 174.0,299.3 171.6,297.3 169.1,295.3 166.8,293.3 164.4,291.1 162.2,289.0 160.0,286.7 157.8,284.4 155.7,282.1 153.7,279.7 151.7,277.2 149.8,274.8 148.0,272.2 146.2,269.6 144.5,267.0 142.8,264.3 141.2,261.6 139.7,258.8 138.3,256.1 136.9,253.2 135.6,250.4 134.4,247.5 133.2,244.6 132.1,241.6 131.1,238.6 130.2,235.6 129.3,232.6 128.5,229.6 127.8,226.5 127.2,223.4 126.7,220.3 126.2,217.2 125.8,214.1 125.5,211.0 125.2,207.9 125.1,204.7 125.0,201.6 125.0,198.4 125.1,195.3 125.2,192.1 125.5,189.0 125.8,185.9 126.2,182.8 126.7,179.7 127.2,176.6 127.8,173.5 128.5,170.4 129.3,167.4 130.2,164.4 131.1,161.4 132.1,158.4 133.2,155.4 134.4,152.5 135.6,149.6 136.9,146.8 138.3,143.9 139.7,141.2 141.2,138.4 142.8,135.7 144.5,133.0 146.2,130.4 148.0,127.8 149.8,125.2 151.7,122.8 153.7,120.3 155.7,117.9 157.8,115.6 160.0,113.3 162.2,111.0 164.4,108.9 166.8,106.7 169.1,104.7 171.6,102.7 174.0,100.7 176.5,98.9 179.1,97.0 181.7,95.3 184.4,93.6 187.1,92.0 189.8,90.4 192.6,89.0 195.4,87.6 198.2,86.2 201.1,85.0 204.0,83.8 207.0,82.6 209.9,81.6 212.9,80.6 215.9,79.7 218.9,78.9 222.0,78.2 225.1,77.5 228.2,76.9 231.3,76.4 234.4,76.0 237.5,75.6 240.6,75.4" class="solid-4-fermi-shift-fblue" style="opacity:0.75"/>
+  <polygon points="240.6,324.6 244.1,324.9 247.5,325.0 251.0,325.0 254.4,324.9 257.9,324.8 261.3,324.5 264.8,324.1 268.2,323.7 271.6,323.1 275.0,322.5 278.4,321.7 281.8,320.9 285.1,320.0 288.4,319.0 291.7,317.9 294.9,316.7 298.1,315.4 301.3,314.0 304.4,312.5 307.5,311.0 310.6,309.3 313.6,307.6 316.5,305.8 319.4,304.0 322.3,302.0 325.1,300.0 327.8,297.8 330.5,295.6 333.1,293.4 335.6,291.1 338.1,288.6 340.5,286.2 342.9,283.6 345.2,281.0 347.4,278.4 349.5,275.7 351.6,272.9 353.5,270.0 355.4,267.1 357.3,264.2 359.0,261.2 360.6,258.2 362.2,255.1 363.7,252.0 365.1,248.8 366.4,245.6 367.6,242.4 368.7,239.1 369.8,235.8 370.7,232.5 371.6,229.1 372.3,225.7 373.0,222.4 373.6,218.9 374.0,215.5 374.4,212.1 374.7,208.6 374.9,205.2 375.0,201.7 375.0,198.3 374.9,194.8 374.7,191.4 374.4,187.9 374.0,184.5 373.6,181.1 373.0,177.6 372.3,174.3 371.6,170.9 370.7,167.5 369.8,164.2 368.7,160.9 367.6,157.6 366.4,154.4 365.1,151.2 363.7,148.0 362.2,144.9 360.6,141.8 359.0,138.8 357.3,135.8 355.4,132.9 353.5,130.0 351.6,127.1 349.5,124.3 347.4,121.6 345.2,119.0 342.9,116.4 340.5,113.8 338.1,111.4 335.6,108.9 333.1,106.6 330.5,104.4 327.8,102.2 325.1,100.0 322.3,98.0 319.4,96.0 316.5,94.2 313.6,92.4 310.6,90.7 307.5,89.0 304.4,87.5 301.3,86.0 298.1,84.6 294.9,83.3 291.7,82.1 288.4,81.0 285.1,80.0 281.8,79.1 278.4,78.3 275.0,77.5 271.6,76.9 268.2,76.3 264.8,75.9 261.3,75.5 257.9,75.2 254.4,75.1 251.0,75.0 247.5,75.0 244.1,75.1 240.6,75.4 240.6,75.4 243.8,75.6 246.9,76.0 250.0,76.4 253.1,76.9 256.2,77.5 259.2,78.2 262.3,78.9 265.3,79.7 268.3,80.6 271.3,81.6 274.3,82.6 277.2,83.8 280.1,85.0 283.0,86.2 285.9,87.6 288.7,89.0 291.4,90.4 294.2,92.0 296.9,93.6 299.5,95.3 302.1,97.0 304.7,98.9 307.2,100.7 309.7,102.7 312.1,104.7 314.5,106.7 316.8,108.9 319.1,111.0 321.3,113.3 323.4,115.6 325.5,117.9 327.6,120.3 329.5,122.8 331.4,125.2 333.3,127.8 335.1,130.4 336.8,133.0 338.4,135.7 340.0,138.4 341.5,141.2 343.0,143.9 344.3,146.8 345.7,149.6 346.9,152.5 348.0,155.4 349.1,158.4 350.1,161.4 351.1,164.4 351.9,167.4 352.7,170.4 353.4,173.5 354.0,176.6 354.6,179.7 355.1,182.8 355.5,185.9 355.8,189.0 356.0,192.1 356.2,195.3 356.2,198.4 356.2,201.6 356.2,204.7 356.0,207.9 355.8,211.0 355.5,214.1 355.1,217.2 354.6,220.3 354.0,223.4 353.4,226.5 352.7,229.6 351.9,232.6 351.1,235.6 350.1,238.6 349.1,241.6 348.0,244.6 346.9,247.5 345.7,250.4 344.3,253.2 343.0,256.1 341.5,258.8 340.0,261.6 338.4,264.3 336.8,267.0 335.1,269.6 333.3,272.2 331.4,274.8 329.5,277.2 327.6,279.7 325.5,282.1 323.4,284.4 321.3,286.7 319.1,289.0 316.8,291.1 314.5,293.3 312.1,295.3 309.7,297.3 307.2,299.3 304.7,301.1 302.1,303.0 299.5,304.7 296.9,306.4 294.2,308.0 291.4,309.6 288.7,311.0 285.9,312.4 283.0,313.8 280.1,315.0 277.2,316.2 274.3,317.4 271.3,318.4 268.3,319.4 265.3,320.3 262.3,321.1 259.2,321.8 256.2,322.5 253.1,323.1 250.0,323.6 246.9,324.0 243.8,324.4 240.6,324.6" class="solid-4-fermi-shift-fpaper"/>
+  <polyline points="318.6,304.4 354.5,268.5" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <polyline points="302.8,313.2 363.3,252.7" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <polyline points="291.1,317.9 367.8,241.2" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <polyline points="281.1,320.9 293.6,308.4" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <polyline points="339.9,262.1 370.8,231.2" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <polyline points="272.3,322.7 279.4,315.6" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <polyline points="346.6,248.4 372.8,222.2" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <polyline points="264.0,324.0 268.6,319.4" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <polyline points="350.7,237.3 374.1,213.9" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <polyline points="256.5,324.5 259.0,322.0" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <polyline points="353.2,227.8 374.5,206.5" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <polyline points="249.4,324.6 250.2,323.8" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <polyline points="354.9,219.1 374.9,199.1" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <polyline points="355.7,211.3 374.5,192.5" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <polyline points="356.6,203.4 374.1,185.9" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <polyline points="356.6,196.4 373.3,179.7" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <polyline points="356.2,189.8 372.0,174.0" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <polyline points="355.3,183.7 370.8,168.2" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <polyline points="354.5,177.5 369.1,162.9" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <polyline points="353.2,171.8 367.4,157.6" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <polyline points="352.0,166.0 365.3,152.7" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <polyline points="350.3,160.7 363.3,147.7" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <polyline points="348.2,155.8 360.7,143.3" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <polyline points="346.6,150.4 358.7,138.3" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <polyline points="344.1,145.9 355.7,134.3" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <polyline points="342.0,141.0 353.2,129.8" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <polyline points="339.5,136.5 350.3,125.7" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <polyline points="336.6,132.4 347.0,122.0" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <polyline points="334.1,127.9 344.1,117.9" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <polyline points="330.7,124.3 340.7,114.3" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <polyline points="327.8,120.2 337.0,111.0" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <polyline points="324.5,116.5 333.6,107.4" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <polyline points="321.1,112.9 329.9,104.1" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <polyline points="317.8,109.2 326.1,100.9" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <polyline points="314.0,106.0 322.0,98.0" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <polyline points="310.3,102.7 317.8,95.2" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <polyline points="306.5,99.5 313.2,92.8" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <polyline points="302.3,96.7 309.0,90.0" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <polyline points="298.2,93.8 304.4,87.6" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <polyline points="293.6,91.4 299.4,85.6" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <polyline points="289.0,89.0 294.4,83.6" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <polyline points="284.4,86.6 289.4,81.6" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <polyline points="279.4,84.6 284.0,80.0" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <polyline points="274.4,82.6 278.6,78.4" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <polyline points="269.4,80.6 272.7,77.3" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <polyline points="264.0,79.0 266.5,76.5" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <polyline points="258.1,77.9 260.2,75.8" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <polyline points="252.3,76.7 253.5,75.5" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <polyline points="246.5,75.5 246.9,75.1" class="solid-4-fermi-shift-smuted" style="stroke-width:0.9;stroke-linejoin:round"/>
+  <circle cx="250.0" cy="200.0" r="125" class="solid-4-fermi-shift-smuted" style="stroke-width:1.6;stroke-dasharray:6 5"/>
+  <circle cx="231.2" cy="200.0" r="125" class="solid-4-fermi-shift-sblue" style="stroke-width:2.2"/>
+  <line x1="85.0" y1="200.0" x2="408.0" y2="200.0" class="solid-4-fermi-shift-sink" style="stroke-width:1.1"/>
+  <polygon points="415.0,200.0 407.0,203.5 407.0,196.5" class="solid-4-fermi-shift-fink"/>
+  <line x1="250.0" y1="347.0" x2="250.0" y2="52.0" class="solid-4-fermi-shift-sink" style="stroke-width:1.1"/>
+  <polygon points="250.0,45.0 253.5,53.0 246.5,53.0" class="solid-4-fermi-shift-fink"/>
+  <text x="419.0" y="205.0" class="solid-4-fermi-shift-tink" style="font-size:15px" text-anchor="start">k<tspan dy="4" style="font-size:10px">x</tspan><tspan dy="-4">​</tspan></text>
+  <text x="258.0" y="49.0" class="solid-4-fermi-shift-tink" style="font-size:15px" text-anchor="start">k<tspan dy="4" style="font-size:10px">y</tspan><tspan dy="-4">​</tspan></text>
+  <line x1="250.0" y1="222.0" x2="237.2" y2="222.0" class="solid-4-fermi-shift-sred" style="stroke-width:2.2"/>
+  <polygon points="231.2,222.0 238.2,218.6 238.2,225.4" class="solid-4-fermi-shift-fred"/>
+  <text x="244.0" y="244.0" class="solid-4-fermi-shift-tred solid-4-fermi-shift-halo" style="font-size:15px" text-anchor="middle">δk = −eEτ/ħ</text>
+  <text x="280.0" y="160.0" class="solid-4-fermi-shift-tink solid-4-fermi-shift-halo" style="font-size:15px" text-anchor="middle">변화 없음</text>
+  <line x1="395.0" y1="34.0" x2="452.0" y2="34.0" class="solid-4-fermi-shift-sink" style="stroke-width:2.0"/>
+  <polygon points="460.0,34.0 451.0,38.2 451.0,29.8" class="solid-4-fermi-shift-fink"/>
+  <text x="390.0" y="39.0" class="solid-4-fermi-shift-tink" style="font-size:16px" text-anchor="end"><tspan style="font-weight:700">E</tspan></text>
+  <line x1="112.2" y1="140.0" x2="70.0" y2="80.0" class="solid-4-fermi-shift-sblue" style="stroke-width:1.0"/>
+  <text x="18.0" y="74.0" class="solid-4-fermi-shift-tblue" style="font-size:15px" text-anchor="start">새로 찬 상태</text>
+  <line x1="369.0" y1="250.0" x2="400.0" y2="330.0" class="solid-4-fermi-shift-smuted" style="stroke-width:1.0"/>
+  <text x="470.0" y="350.0" class="solid-4-fermi-shift-tink" style="font-size:15px" text-anchor="end">비워진 상태</text>
+  <text x="18.0" y="366.0" class="solid-4-fermi-shift-tmuted" style="font-size:14px" text-anchor="start">δk 는 k_F 의 0.15 배로 과장</text>
+</svg>

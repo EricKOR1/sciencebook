@@ -38,7 +38,7 @@
     while (I[(r + 1) % M] >= half && r - im < M) r++;
     var fl = (half - I[(l - 1 + M) % M]) / (I[(l + M) % M] - I[(l - 1 + M) % M]);
     var fr = (I[r % M] - half) / (I[r % M] - I[(r + 1) % M]);
-    var width = (r - l + fl + fr) * 2 / M;   // T_R 단위
+    var width = (r - l + 1 - fl + fr) * 2 / M;   // T_R 단위: 왼쪽 교차 (l−1)+fl, 오른쪽 교차 r+fr
     return { peak: mx, mean: mean, fwhm: width, tpk: 2 * im / M };
   }
   var core = { amps: amps, phases: phases, intensity: intensity, stats: stats };

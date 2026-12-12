@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 310" role="img" aria-labelledby="t-solid-4-drude-sigma d-solid-4-drude-sigma">
+  <title id="t-solid-4-drude-sigma">그림 고체물리학 4-2 드루데 교류 전도도 σ(ω) 의 실수부와 허수부</title>
+  <desc id="d-solid-4-drude-sigma">왼쪽: σ(ω)/σ₀ = 1/(1 − iωτ) 의 실수부(실선)와 허수부(점선)를 ωτ 의 로그 눈금에 그렸다. ωτ = 1 에서 둘 다 0.5 이고, ωτ ≫ 1 에서 실수부는 (ωτ)⁻², 허수부는 (ωτ)⁻¹ 로 줄어든다. 오른쪽: 전자 밀도는 같고 이완 시간만 τ₁/2, τ₁, 2τ₁ 로 다른 세 금속의 Re σ(ω). τ 가 길수록 봉우리가 높고 좁아지지만 곡선 아래 넓이는 πne²/2m_e 로 같다.</desc>
+  <style>
+    .solid-4-drude-sigma-sink{fill:none;stroke:var(--fig-ink)}
+    .solid-4-drude-sigma-fink{fill:var(--fig-ink);stroke:none}
+    .solid-4-drude-sigma-tink{fill:var(--fig-ink)}
+    .solid-4-drude-sigma-smuted{fill:none;stroke:var(--fig-muted)}
+    .solid-4-drude-sigma-fmuted{fill:var(--fig-muted);stroke:none}
+    .solid-4-drude-sigma-tmuted{fill:var(--fig-muted)}
+    .solid-4-drude-sigma-sline{fill:none;stroke:var(--fig-line)}
+    .solid-4-drude-sigma-fline{fill:var(--fig-line);stroke:none}
+    .solid-4-drude-sigma-tline{fill:var(--fig-line)}
+    .solid-4-drude-sigma-sblue{fill:none;stroke:var(--fig-blue)}
+    .solid-4-drude-sigma-fblue{fill:var(--fig-blue);stroke:none}
+    .solid-4-drude-sigma-tblue{fill:var(--fig-blue)}
+    .solid-4-drude-sigma-sred{fill:none;stroke:var(--fig-red)}
+    .solid-4-drude-sigma-fred{fill:var(--fig-red);stroke:none}
+    .solid-4-drude-sigma-tred{fill:var(--fig-red)}
+    .solid-4-drude-sigma-sgreen{fill:none;stroke:var(--fig-green)}
+    .solid-4-drude-sigma-fgreen{fill:var(--fig-green);stroke:none}
+    .solid-4-drude-sigma-tgreen{fill:var(--fig-green)}
+    .solid-4-drude-sigma-samber{fill:none;stroke:var(--fig-amber)}
+    .solid-4-drude-sigma-famber{fill:var(--fig-amber);stroke:none}
+    .solid-4-drude-sigma-tamber{fill:var(--fig-amber)}
+    .solid-4-drude-sigma-sviolet{fill:none;stroke:var(--fig-violet)}
+    .solid-4-drude-sigma-fviolet{fill:var(--fig-violet);stroke:none}
+    .solid-4-drude-sigma-tviolet{fill:var(--fig-violet)}
+    .solid-4-drude-sigma-steal{fill:none;stroke:var(--fig-teal)}
+    .solid-4-drude-sigma-fteal{fill:var(--fig-teal);stroke:none}
+    .solid-4-drude-sigma-tteal{fill:var(--fig-teal)}
+    .solid-4-drude-sigma-saccent{fill:none;stroke:var(--fig-accent)}
+    .solid-4-drude-sigma-faccent{fill:var(--fig-accent);stroke:none}
+    .solid-4-drude-sigma-taccent{fill:var(--fig-accent)}
+    .solid-4-drude-sigma-spaper{fill:none;stroke:var(--fig-paper)}
+    .solid-4-drude-sigma-fpaper{fill:var(--fig-paper);stroke:none}
+    .solid-4-drude-sigma-tpaper{fill:var(--fig-paper)}
+    .solid-4-drude-sigma-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .solid-4-drude-sigma-fsred{fill:var(--fig-soft-red);stroke:none}
+    .solid-4-drude-sigma-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .solid-4-drude-sigma-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .solid-4-drude-sigma-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .solid-4-drude-sigma-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .solid-4-drude-sigma-fpaper{fill:var(--fig-paper)}
+    .solid-4-drude-sigma-fpanel{fill:var(--fig-panel)}
+    .solid-4-drude-sigma-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .solid-4-drude-sigma-it{font-style:italic}
+    .solid-4-drude-sigma-b{font-weight:600}
+  </style>
+  <line x1="70.0" y1="30.0" x2="70.0" y2="240.0" class="solid-4-drude-sigma-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="135.0" y1="30.0" x2="135.0" y2="240.0" class="solid-4-drude-sigma-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="200.0" y1="30.0" x2="200.0" y2="240.0" class="solid-4-drude-sigma-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="265.0" y1="30.0" x2="265.0" y2="240.0" class="solid-4-drude-sigma-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="330.0" y1="30.0" x2="330.0" y2="240.0" class="solid-4-drude-sigma-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="70.0" y1="240.0" x2="330.0" y2="240.0" class="solid-4-drude-sigma-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="70.0" y1="140.0" x2="330.0" y2="140.0" class="solid-4-drude-sigma-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="70.0" y1="40.0" x2="330.0" y2="40.0" class="solid-4-drude-sigma-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="70.0" y1="240.0" x2="330.0" y2="240.0" class="solid-4-drude-sigma-sink" style="stroke-width:1.3"/>
+  <line x1="70.0" y1="30.0" x2="70.0" y2="240.0" class="solid-4-drude-sigma-sink" style="stroke-width:1.3"/>
+  <line x1="70.0" y1="240.0" x2="70.0" y2="245.0" class="solid-4-drude-sigma-sink" style="stroke-width:1"/>
+  <text x="70.0" y="259.0" class="solid-4-drude-sigma-tink" style="font-size:14px" text-anchor="middle">0.01</text>
+  <line x1="135.0" y1="240.0" x2="135.0" y2="245.0" class="solid-4-drude-sigma-sink" style="stroke-width:1"/>
+  <text x="135.0" y="259.0" class="solid-4-drude-sigma-tink" style="font-size:14px" text-anchor="middle">0.1</text>
+  <line x1="200.0" y1="240.0" x2="200.0" y2="245.0" class="solid-4-drude-sigma-sink" style="stroke-width:1"/>
+  <text x="200.0" y="259.0" class="solid-4-drude-sigma-tink" style="font-size:14px" text-anchor="middle">1</text>
+  <line x1="265.0" y1="240.0" x2="265.0" y2="245.0" class="solid-4-drude-sigma-sink" style="stroke-width:1"/>
+  <text x="265.0" y="259.0" class="solid-4-drude-sigma-tink" style="font-size:14px" text-anchor="middle">10</text>
+  <line x1="330.0" y1="240.0" x2="330.0" y2="245.0" class="solid-4-drude-sigma-sink" style="stroke-width:1"/>
+  <text x="330.0" y="259.0" class="solid-4-drude-sigma-tink" style="font-size:14px" text-anchor="middle">100</text>
+  <line x1="65.0" y1="240.0" x2="70.0" y2="240.0" class="solid-4-drude-sigma-sink" style="stroke-width:1"/>
+  <text x="62.0" y="244.5" class="solid-4-drude-sigma-tink" style="font-size:14px" text-anchor="end">0</text>
+  <line x1="65.0" y1="140.0" x2="70.0" y2="140.0" class="solid-4-drude-sigma-sink" style="stroke-width:1"/>
+  <text x="62.0" y="144.5" class="solid-4-drude-sigma-tink" style="font-size:14px" text-anchor="end">0.5</text>
+  <line x1="65.0" y1="40.0" x2="70.0" y2="40.0" class="solid-4-drude-sigma-sink" style="stroke-width:1"/>
+  <text x="62.0" y="44.5" class="solid-4-drude-sigma-tink" style="font-size:14px" text-anchor="end">1</text>
+  <polyline points="70.0,40.0 98.7,40.2 115.6,40.5 128.6,41.3 138.4,42.5 146.9,44.5 150.8,45.9 154.1,47.4 157.3,49.3 160.6,51.5 163.8,54.3 166.4,57.0 171.0,62.7 175.6,70.1 180.1,79.3 184.7,90.5 188.6,101.7 192.5,114.1 204.9,157.1 209.4,172.3 214.0,185.9 218.6,197.7 223.1,207.5 228.3,216.3 231.0,219.9 233.6,223.0 236.2,225.7 239.4,228.5 244.6,231.9 251.2,234.8 258.3,236.8 266.1,238.2 275.3,239.0 287.6,239.6 330.0,240.0" class="solid-4-drude-sigma-sblue" style="stroke-width:2.3;stroke-linejoin:round"/>
+  <polyline points="70.0,238.0 82.4,236.9 92.8,235.5 101.9,233.8 110.4,231.6 118.2,229.0 125.4,225.8 131.9,222.2 137.8,218.2 143.0,213.9 148.2,208.9 153.4,203.0 158.6,196.2 162.5,190.4 167.1,183.2 182.7,156.2 186.0,151.2 188.6,147.6 191.9,144.0 194.5,141.9 197.1,140.5 199.7,140.0 202.3,140.3 205.5,141.9 208.1,144.0 211.4,147.6 214.0,151.2 217.3,156.2 232.9,183.2 237.5,190.4 241.4,196.2 246.6,203.0 251.8,208.9 257.0,213.9 262.2,218.2 268.1,222.2 274.6,225.8 281.8,229.0 289.6,231.6 298.1,233.8 307.2,235.5 317.6,236.9 330.0,238.0" class="solid-4-drude-sigma-sred" style="stroke-width:2.0;stroke-linejoin:round;stroke-dasharray:7 5"/>
+  <circle cx="200.0" cy="140.0" r="4.5" class="solid-4-drude-sigma-fink" style="stroke:none"/>
+  <line x1="200.0" y1="140.0" x2="200.0" y2="240.0" class="solid-4-drude-sigma-smuted" style="stroke-width:1;stroke-dasharray:3 3"/>
+  <text x="73.2" y="60.0" class="solid-4-drude-sigma-tblue" style="font-size:15px" text-anchor="start">Re σ/σ<tspan dy="4" style="font-size:10px">0</tspan><tspan dy="-4">​</tspan></text>
+  <text x="248.8" y="116.0" class="solid-4-drude-sigma-tred" style="font-size:15px" text-anchor="start">Im σ/σ<tspan dy="4" style="font-size:10px">0</tspan><tspan dy="-4">​</tspan></text>
+  <text x="208.0" y="160.0" class="solid-4-drude-sigma-tink" style="font-size:14px" text-anchor="start">(1, 0.5)</text>
+  <text x="200.0" y="280.0" class="solid-4-drude-sigma-tink" style="font-size:15px" text-anchor="middle">ωτ (로그 눈금)</text>
+  <line x1="440.0" y1="30.0" x2="440.0" y2="240.0" class="solid-4-drude-sigma-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="505.0" y1="30.0" x2="505.0" y2="240.0" class="solid-4-drude-sigma-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="570.0" y1="30.0" x2="570.0" y2="240.0" class="solid-4-drude-sigma-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="635.0" y1="30.0" x2="635.0" y2="240.0" class="solid-4-drude-sigma-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="700.0" y1="30.0" x2="700.0" y2="240.0" class="solid-4-drude-sigma-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="440.0" y1="240.0" x2="700.0" y2="240.0" class="solid-4-drude-sigma-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="440.0" y1="190.0" x2="700.0" y2="190.0" class="solid-4-drude-sigma-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="440.0" y1="140.0" x2="700.0" y2="140.0" class="solid-4-drude-sigma-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="440.0" y1="90.0" x2="700.0" y2="90.0" class="solid-4-drude-sigma-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="440.0" y1="40.0" x2="700.0" y2="40.0" class="solid-4-drude-sigma-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="440.0" y1="240.0" x2="700.0" y2="240.0" class="solid-4-drude-sigma-sink" style="stroke-width:1.3"/>
+  <line x1="440.0" y1="30.0" x2="440.0" y2="240.0" class="solid-4-drude-sigma-sink" style="stroke-width:1.3"/>
+  <line x1="440.0" y1="240.0" x2="440.0" y2="245.0" class="solid-4-drude-sigma-sink" style="stroke-width:1"/>
+  <text x="440.0" y="259.0" class="solid-4-drude-sigma-tink" style="font-size:14px" text-anchor="middle">0</text>
+  <line x1="505.0" y1="240.0" x2="505.0" y2="245.0" class="solid-4-drude-sigma-sink" style="stroke-width:1"/>
+  <text x="505.0" y="259.0" class="solid-4-drude-sigma-tink" style="font-size:14px" text-anchor="middle">1</text>
+  <line x1="570.0" y1="240.0" x2="570.0" y2="245.0" class="solid-4-drude-sigma-sink" style="stroke-width:1"/>
+  <text x="570.0" y="259.0" class="solid-4-drude-sigma-tink" style="font-size:14px" text-anchor="middle">2</text>
+  <line x1="635.0" y1="240.0" x2="635.0" y2="245.0" class="solid-4-drude-sigma-sink" style="stroke-width:1"/>
+  <text x="635.0" y="259.0" class="solid-4-drude-sigma-tink" style="font-size:14px" text-anchor="middle">3</text>
+  <line x1="700.0" y1="240.0" x2="700.0" y2="245.0" class="solid-4-drude-sigma-sink" style="stroke-width:1"/>
+  <text x="700.0" y="259.0" class="solid-4-drude-sigma-tink" style="font-size:14px" text-anchor="middle">4</text>
+  <line x1="435.0" y1="240.0" x2="440.0" y2="240.0" class="solid-4-drude-sigma-sink" style="stroke-width:1"/>
+  <text x="432.0" y="244.5" class="solid-4-drude-sigma-tink" style="font-size:14px" text-anchor="end">0</text>
+  <line x1="435.0" y1="190.0" x2="440.0" y2="190.0" class="solid-4-drude-sigma-sink" style="stroke-width:1"/>
+  <text x="432.0" y="194.5" class="solid-4-drude-sigma-tink" style="font-size:14px" text-anchor="end">0.5</text>
+  <line x1="435.0" y1="140.0" x2="440.0" y2="140.0" class="solid-4-drude-sigma-sink" style="stroke-width:1"/>
+  <text x="432.0" y="144.5" class="solid-4-drude-sigma-tink" style="font-size:14px" text-anchor="end">1</text>
+  <line x1="435.0" y1="90.0" x2="440.0" y2="90.0" class="solid-4-drude-sigma-sink" style="stroke-width:1"/>
+  <text x="432.0" y="94.5" class="solid-4-drude-sigma-tink" style="font-size:14px" text-anchor="end">1.5</text>
+  <line x1="435.0" y1="40.0" x2="440.0" y2="40.0" class="solid-4-drude-sigma-sink" style="stroke-width:1"/>
+  <text x="432.0" y="44.5" class="solid-4-drude-sigma-tink" style="font-size:14px" text-anchor="end">2</text>
+  <polyline points="440.0,190.0 448.5,190.2 457.6,190.9 467.4,192.1 477.1,193.8 494.7,197.5 533.8,207.1 553.4,211.6 574.9,215.9 597.0,219.7 619.8,222.8 644.6,225.6 671.3,228.0 700.0,230.0" class="solid-4-drude-sigma-sgreen" style="stroke-width:1.9;stroke-linejoin:round;stroke-dasharray:7 4"/>
+  <polyline points="440.0,140.0 444.6,140.5 449.1,141.9 453.7,144.2 458.9,147.8 463.5,151.5 468.0,155.7 486.3,173.6 494.7,181.5 503.9,189.1 513.0,195.8 521.5,201.1 529.9,205.7 539.0,209.9 548.2,213.5 561.2,217.7 574.9,221.2 590.5,224.3 607.5,226.9 626.4,229.2 647.9,231.1 672.0,232.7 700.0,234.1" class="solid-4-drude-sigma-sblue" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <polyline points="440.0,40.0 440.7,40.1 442.0,40.7 443.3,42.0 444.6,43.9 446.5,47.7 449.1,54.6 453.7,70.1 464.1,111.0 469.3,129.8 475.2,147.9 481.1,162.9 484.3,170.0 488.2,177.5 491.5,183.0 495.4,188.8 499.3,193.8 503.9,198.9 508.4,203.2 513.0,206.9 518.8,211.0 524.7,214.3 531.2,217.5 537.7,220.1 545.6,222.7 554.0,225.0 563.2,227.0 572.9,228.7 584.0,230.3 595.7,231.7 623.1,233.9 657.0,235.6 700.0,236.9" class="solid-4-drude-sigma-sred" style="stroke-width:1.9;stroke-linejoin:round"/>
+  <text x="475.8" y="45.0" class="solid-4-drude-sigma-tred" style="font-size:15px" text-anchor="start">τ = 2τ₁</text>
+  <text x="521.2" y="162.0" class="solid-4-drude-sigma-tblue" style="font-size:15px" text-anchor="start">τ = τ₁</text>
+  <text x="583.0" y="204.0" class="solid-4-drude-sigma-tgreen" style="font-size:15px" text-anchor="start">τ = τ₁/2</text>
+  <text x="570.0" y="85.0" class="solid-4-drude-sigma-tink" style="font-size:15px" text-anchor="start">세 곡선 아래 넓이는 같다</text>
+  <text x="570.0" y="107.0" class="solid-4-drude-sigma-tink" style="font-size:15px" text-anchor="start">(합 규칙)</text>
+  <text x="570.0" y="280.0" class="solid-4-drude-sigma-tink" style="font-size:15px" text-anchor="middle">ωτ₁</text>
+  <text x="392.0" y="135.0" class="solid-4-drude-sigma-tink" style="font-size:15px" text-anchor="middle" transform="rotate(-90 392.0 135.0)">Re σ ÷ (τ₁ 일 때의 σ₀)</text>
+  <text x="24.0" y="135.0" class="solid-4-drude-sigma-tink" style="font-size:15px" text-anchor="middle" transform="rotate(-90 24.0 135.0)">σ(ω) ÷ σ₀</text>
+</svg>

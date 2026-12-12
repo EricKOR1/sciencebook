@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t-solid-4-photocell-levels d-solid-4-photocell-levels">
+  <title id="t-solid-4-photocell-levels">그림 고체물리학 4-9 예제 12: 정지 전압을 건 칼륨 광음극과 금 수집판의 에너지 준위</title>
+  <desc id="d-solid-4-photocell-levels">바깥 전압 V_r = 1.1 V 를 걸어 수집판(금)의 페르미 준위가 음극(칼륨)보다 1.1 eV 높다. 음극의 진공 준위는 자기 페르미 준위 위 2.3 eV, 수집판의 진공 준위는 자기 페르미 준위 위 5.1 eV(음극 페르미 준위 기준 6.2 eV)이고, 틈의 진공 준위는 두 값을 잇는 직선이다. 6.20 eV 광자를 흡수한 음극 페르미 준위의 전자가 가장 높이 올라가 수집판 앞 진공 준위에 겨우 닿는다. 두 진공 준위의 차 3.9 eV 는 바깥 전압 1.1 eV 와 접촉 전위차 2.8 eV 의 합이다.</desc>
+  <style>
+    .solid-4-photocell-levels-sink{fill:none;stroke:var(--fig-ink)}
+    .solid-4-photocell-levels-fink{fill:var(--fig-ink);stroke:none}
+    .solid-4-photocell-levels-tink{fill:var(--fig-ink)}
+    .solid-4-photocell-levels-smuted{fill:none;stroke:var(--fig-muted)}
+    .solid-4-photocell-levels-fmuted{fill:var(--fig-muted);stroke:none}
+    .solid-4-photocell-levels-tmuted{fill:var(--fig-muted)}
+    .solid-4-photocell-levels-sline{fill:none;stroke:var(--fig-line)}
+    .solid-4-photocell-levels-fline{fill:var(--fig-line);stroke:none}
+    .solid-4-photocell-levels-tline{fill:var(--fig-line)}
+    .solid-4-photocell-levels-sblue{fill:none;stroke:var(--fig-blue)}
+    .solid-4-photocell-levels-fblue{fill:var(--fig-blue);stroke:none}
+    .solid-4-photocell-levels-tblue{fill:var(--fig-blue)}
+    .solid-4-photocell-levels-sred{fill:none;stroke:var(--fig-red)}
+    .solid-4-photocell-levels-fred{fill:var(--fig-red);stroke:none}
+    .solid-4-photocell-levels-tred{fill:var(--fig-red)}
+    .solid-4-photocell-levels-sgreen{fill:none;stroke:var(--fig-green)}
+    .solid-4-photocell-levels-fgreen{fill:var(--fig-green);stroke:none}
+    .solid-4-photocell-levels-tgreen{fill:var(--fig-green)}
+    .solid-4-photocell-levels-samber{fill:none;stroke:var(--fig-amber)}
+    .solid-4-photocell-levels-famber{fill:var(--fig-amber);stroke:none}
+    .solid-4-photocell-levels-tamber{fill:var(--fig-amber)}
+    .solid-4-photocell-levels-sviolet{fill:none;stroke:var(--fig-violet)}
+    .solid-4-photocell-levels-fviolet{fill:var(--fig-violet);stroke:none}
+    .solid-4-photocell-levels-tviolet{fill:var(--fig-violet)}
+    .solid-4-photocell-levels-steal{fill:none;stroke:var(--fig-teal)}
+    .solid-4-photocell-levels-fteal{fill:var(--fig-teal);stroke:none}
+    .solid-4-photocell-levels-tteal{fill:var(--fig-teal)}
+    .solid-4-photocell-levels-saccent{fill:none;stroke:var(--fig-accent)}
+    .solid-4-photocell-levels-faccent{fill:var(--fig-accent);stroke:none}
+    .solid-4-photocell-levels-taccent{fill:var(--fig-accent)}
+    .solid-4-photocell-levels-spaper{fill:none;stroke:var(--fig-paper)}
+    .solid-4-photocell-levels-fpaper{fill:var(--fig-paper);stroke:none}
+    .solid-4-photocell-levels-tpaper{fill:var(--fig-paper)}
+    .solid-4-photocell-levels-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .solid-4-photocell-levels-fsred{fill:var(--fig-soft-red);stroke:none}
+    .solid-4-photocell-levels-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .solid-4-photocell-levels-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .solid-4-photocell-levels-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .solid-4-photocell-levels-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .solid-4-photocell-levels-fpaper{fill:var(--fig-paper)}
+    .solid-4-photocell-levels-fpanel{fill:var(--fig-panel)}
+    .solid-4-photocell-levels-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .solid-4-photocell-levels-it{font-style:italic}
+    .solid-4-photocell-levels-b{font-weight:600}
+  </style>
+  <rect x="40.0" y="330.0" width="170.0" height="50.0" rx="0" class="solid-4-photocell-levels-fsblue" style="stroke:none"/>
+  <line x1="40.0" y1="330.0" x2="210.0" y2="330.0" class="solid-4-photocell-levels-sblue" style="stroke-width:1.8"/>
+  <line x1="210.0" y1="380.0" x2="210.0" y2="224.2" class="solid-4-photocell-levels-sink" style="stroke-width:1.6"/>
+  <line x1="40.0" y1="224.2" x2="210.0" y2="224.2" class="solid-4-photocell-levels-sink" style="stroke-width:1.2;stroke-dasharray:6 4"/>
+  <text x="125.0" y="368.0" class="solid-4-photocell-levels-tink" style="font-size:15px" text-anchor="middle">칼륨 음극</text>
+  <rect x="450.0" y="279.4" width="160.0" height="50.0" rx="0" class="solid-4-photocell-levels-fsamber" style="stroke:none"/>
+  <line x1="450.0" y1="279.4" x2="610.0" y2="279.4" class="solid-4-photocell-levels-samber" style="stroke-width:1.8"/>
+  <line x1="450.0" y1="329.4" x2="450.0" y2="44.8" class="solid-4-photocell-levels-sink" style="stroke-width:1.6"/>
+  <line x1="450.0" y1="44.8" x2="610.0" y2="44.8" class="solid-4-photocell-levels-sink" style="stroke-width:1.2;stroke-dasharray:6 4"/>
+  <text x="530.0" y="317.4" class="solid-4-photocell-levels-tink" style="font-size:15px" text-anchor="middle">금 수집판</text>
+  <line x1="210.0" y1="224.2" x2="450.0" y2="44.8" class="solid-4-photocell-levels-sink" style="stroke-width:1.6"/>
+  <text x="310.0" y="164.5" class="solid-4-photocell-levels-tmuted" style="font-size:15px" text-anchor="middle">진공 틈</text>
+  <line x1="70.0" y1="277.1" x2="70.0" y2="230.2" class="solid-4-photocell-levels-sred" style="stroke-width:1.4"/>
+  <polygon points="70.0,224.2 73.2,231.2 66.8,231.2" class="solid-4-photocell-levels-fred"/>
+  <line x1="70.0" y1="277.1" x2="70.0" y2="324.0" class="solid-4-photocell-levels-sred" style="stroke-width:1.4"/>
+  <polygon points="70.0,330.0 66.8,323.0 73.2,323.0" class="solid-4-photocell-levels-fred"/>
+  <text x="78.0" y="282.1" class="solid-4-photocell-levels-tred solid-4-photocell-levels-halo" style="font-size:15px" text-anchor="start">W<tspan dy="4" style="font-size:10px">K</tspan><tspan dy="-4">​</tspan> = 2.3 eV</text>
+  <line x1="580.0" y1="162.1" x2="580.0" y2="50.8" class="solid-4-photocell-levels-sred" style="stroke-width:1.4"/>
+  <polygon points="580.0,44.8 583.2,51.8 576.8,51.8" class="solid-4-photocell-levels-fred"/>
+  <line x1="580.0" y1="162.1" x2="580.0" y2="273.4" class="solid-4-photocell-levels-sred" style="stroke-width:1.4"/>
+  <polygon points="580.0,279.4 576.8,272.4 583.2,272.4" class="solid-4-photocell-levels-fred"/>
+  <text x="572.0" y="167.1" class="solid-4-photocell-levels-tred solid-4-photocell-levels-halo" style="font-size:15px" text-anchor="end">W<tspan dy="4" style="font-size:10px">Au</tspan><tspan dy="-4">​</tspan> = 5.1 eV</text>
+  <line x1="210.0" y1="330.0" x2="490.0" y2="330.0" class="solid-4-photocell-levels-sblue" style="stroke-width:1.0;stroke-dasharray:3 4"/>
+  <line x1="480.0" y1="304.7" x2="480.0" y2="284.4" class="solid-4-photocell-levels-sblue" style="stroke-width:1.4"/>
+  <polygon points="480.0,279.4 482.8,285.4 477.2,285.4" class="solid-4-photocell-levels-fblue"/>
+  <line x1="480.0" y1="304.7" x2="480.0" y2="325.0" class="solid-4-photocell-levels-sblue" style="stroke-width:1.4"/>
+  <polygon points="480.0,330.0 477.2,324.0 482.8,324.0" class="solid-4-photocell-levels-fblue"/>
+  <text x="470.0" y="309.7" class="solid-4-photocell-levels-tblue solid-4-photocell-levels-halo" style="font-size:15px" text-anchor="end">eV<tspan dy="4" style="font-size:10px">r</tspan><tspan dy="-4">​</tspan> = 1.1 eV</text>
+  <polyline points="150.0,330.0 154.0,325.2 155.3,322.9 156.0,320.5 155.8,318.1 154.9,315.7 153.3,313.4 147.0,306.2 145.3,303.9 144.3,301.5 144.0,299.1 144.5,296.7 145.8,294.4 147.6,292.0 153.8,284.8 155.2,282.5 155.9,280.1 155.9,277.7 155.0,275.3 153.5,273.0 147.3,265.8 145.5,263.5 144.4,261.1 144.0,258.7 144.4,256.3 145.5,253.9 147.3,251.6 153.5,244.4 155.0,242.1 155.9,239.7 155.9,237.3 155.2,234.9 153.8,232.6 147.6,225.4 145.8,223.1 144.5,220.7 144.0,218.3 144.3,215.9 145.3,213.5 147.0,211.2 153.3,204.0 154.9,201.7 155.8,199.3 156.0,196.9 155.3,194.5 154.0,192.2 146.0,182.6 144.7,180.3 144.0,177.9 144.2,175.5 145.1,173.1 146.7,170.8 153.0,163.6 154.7,161.3 155.7,158.9 156.0,156.5 155.5,154.1 154.2,151.8 152.4,149.4 146.2,142.2 144.8,139.9 144.1,137.5 144.1,135.1 145.0,132.7 146.5,130.4 152.7,123.2 154.5,120.9 155.6,118.5 156.0,116.1 155.6,113.7 154.5,111.3 152.7,109.0 146.5,101.8 145.0,99.5 144.1,97.1 144.1,94.7 144.8,92.3 146.2,90.0 152.4,82.8 154.2,80.5 155.5,78.1 156.0,75.7 155.7,73.3 154.7,70.9 153.0,68.6 146.7,61.4 145.1,59.1 144.2,56.7 144.0,54.3" class="solid-4-photocell-levels-sviolet" style="stroke-width:1.6;stroke-linejoin:round"/>
+  <line x1="144.2" y1="56.7" x2="146.9" y2="51.1" class="solid-4-photocell-levels-sviolet" style="stroke-width:1.6"/>
+  <polygon points="150.0,44.8 149.7,53.6 143.3,50.4" class="solid-4-photocell-levels-fviolet"/>
+  <text x="138.0" y="227.4" class="solid-4-photocell-levels-tviolet solid-4-photocell-levels-halo" style="font-size:15px" text-anchor="end">hν = 6.20 eV</text>
+  <line x1="150.0" y1="44.8" x2="450.0" y2="44.8" class="solid-4-photocell-levels-sgreen" style="stroke-width:1.6;stroke-dasharray:6 4"/>
+  <circle cx="150.0" cy="44.8" r="5.0" class="solid-4-photocell-levels-fgreen" style="stroke:none"/>
+  <text x="210.0" y="34.8" class="solid-4-photocell-levels-tgreen" style="font-size:15px" text-anchor="start">방출 전자의 최대 에너지</text>
+  <line x1="610.0" y1="224.2" x2="648.0" y2="224.2" class="solid-4-photocell-levels-smuted" style="stroke-width:0.9;stroke-dasharray:2 3"/>
+  <line x1="622.0" y1="224.2" x2="630.0" y2="224.2" class="solid-4-photocell-levels-sblue" style="stroke-width:1.3"/>
+  <line x1="622.0" y1="173.6" x2="630.0" y2="173.6" class="solid-4-photocell-levels-sblue" style="stroke-width:1.3"/>
+  <line x1="630.0" y1="224.2" x2="630.0" y2="173.6" class="solid-4-photocell-levels-sblue" style="stroke-width:1.3"/>
+  <text x="636.0" y="203.9" class="solid-4-photocell-levels-tblue" style="font-size:14px" text-anchor="start">1.1</text>
+  <line x1="622.0" y1="173.6" x2="630.0" y2="173.6" class="solid-4-photocell-levels-sred" style="stroke-width:1.3"/>
+  <line x1="622.0" y1="44.8" x2="630.0" y2="44.8" class="solid-4-photocell-levels-sred" style="stroke-width:1.3"/>
+  <line x1="630.0" y1="173.6" x2="630.0" y2="44.8" class="solid-4-photocell-levels-sred" style="stroke-width:1.3"/>
+  <text x="636.0" y="114.2" class="solid-4-photocell-levels-tred" style="font-size:14px" text-anchor="start">2.8</text>
+  <line x1="658.0" y1="224.2" x2="666.0" y2="224.2" class="solid-4-photocell-levels-sink" style="stroke-width:1.3"/>
+  <line x1="658.0" y1="44.8" x2="666.0" y2="44.8" class="solid-4-photocell-levels-sink" style="stroke-width:1.3"/>
+  <line x1="666.0" y1="224.2" x2="666.0" y2="44.8" class="solid-4-photocell-levels-sink" style="stroke-width:1.3"/>
+  <text x="672.0" y="139.5" class="solid-4-photocell-levels-tink" style="font-size:14px" text-anchor="start">3.9</text>
+  <text x="712.0" y="20.8" class="solid-4-photocell-levels-tink" style="font-size:14px" text-anchor="end">진공 준위의 차 3.9 eV</text>
+  <text x="712.0" y="248.2" class="solid-4-photocell-levels-tink" style="font-size:14px" text-anchor="end">= 바깥 전압 1.1 + 접촉 전위차 2.8</text>
+</svg>

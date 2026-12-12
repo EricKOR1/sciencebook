@@ -10,7 +10,8 @@
 <link rel="stylesheet" href="assets/katex/katex.min.css">
 <link rel="stylesheet" href="assets/book.css">
 <script src="assets/js/book.js" defer></script>
-
+<script src="assets/js/sims/mj-reciprocal-ewald.js" defer></script>
+<script src="assets/js/sims/mj-structure-factor-powder.js" defer></script>
 </head>
 <body class="" data-lesson="solid-1" data-title="결정 구조와 역격자" data-where="고체물리학">
 <header class="topbar">
@@ -2747,86 +2748,86 @@ M834 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
     .solid-1-bz-2d-b{font-weight:600}
   </style>
   <text x="185.0" y="26.0" class="solid-1-bz-2d-tink solid-1-bz-2d-b" style="font-size:15px" text-anchor="middle">(가) 정사각 격자의 역격자</text>
-  <polygon points="207.0,193.0 163.0,193.0 163.0,237.0 207.0,237.0" class="solid-1-bz-2d-famber" style="opacity:0.6"/>
-  <polygon points="207.0,193.0 207.0,237.0 229.0,215.0" class="solid-1-bz-2d-fsred"/>
-  <polygon points="229.0,193.0 207.0,193.0 229.0,215.0" class="solid-1-bz-2d-fsgreen"/>
-  <polygon points="229.0,215.0 207.0,237.0 229.0,237.0" class="solid-1-bz-2d-fsgreen"/>
-  <polygon points="185.0,171.0 163.0,193.0 207.0,193.0" class="solid-1-bz-2d-fsred"/>
-  <polygon points="207.0,171.0 185.0,171.0 207.0,193.0" class="solid-1-bz-2d-fsgreen"/>
-  <polygon points="207.0,237.0 163.0,237.0 163.0,237.0 185.0,259.0 185.0,259.0" class="solid-1-bz-2d-fsred"/>
-  <polygon points="207.0,237.0 185.0,259.0 207.0,259.0" class="solid-1-bz-2d-fsgreen"/>
-  <polygon points="163.0,171.0 163.0,193.0 185.0,171.0" class="solid-1-bz-2d-fsgreen"/>
-  <polygon points="141.0,215.0 163.0,237.0 163.0,237.0 163.0,193.0" class="solid-1-bz-2d-fsred"/>
-  <polygon points="141.0,193.0 141.0,193.0 141.0,215.0 141.0,215.0 163.0,193.0 163.0,193.0" class="solid-1-bz-2d-fsgreen"/>
-  <polygon points="163.0,259.0 185.0,259.0 163.0,237.0" class="solid-1-bz-2d-fsgreen"/>
-  <polygon points="141.0,215.0 141.0,237.0 141.0,237.0 163.0,237.0 141.0,215.0" class="solid-1-bz-2d-fsgreen"/>
-  <line x1="141.0" y1="74.2" x2="141.0" y2="355.8" class="solid-1-bz-2d-smuted" style="stroke-width:0.9"/>
-  <line x1="44.2" y1="118.2" x2="281.8" y2="355.8" class="solid-1-bz-2d-smuted" style="stroke-width:0.9"/>
-  <line x1="163.0" y1="74.2" x2="163.0" y2="355.8" class="solid-1-bz-2d-smuted" style="stroke-width:0.9"/>
-  <line x1="281.8" y1="74.2" x2="44.2" y2="311.8" class="solid-1-bz-2d-smuted" style="stroke-width:0.9"/>
-  <line x1="44.2" y1="259.0" x2="325.8" y2="259.0" class="solid-1-bz-2d-smuted" style="stroke-width:0.9"/>
-  <line x1="44.2" y1="237.0" x2="325.8" y2="237.0" class="solid-1-bz-2d-smuted" style="stroke-width:0.9"/>
-  <line x1="325.8" y1="193.0" x2="44.2" y2="193.0" class="solid-1-bz-2d-smuted" style="stroke-width:0.9"/>
-  <line x1="325.8" y1="171.0" x2="44.2" y2="171.0" class="solid-1-bz-2d-smuted" style="stroke-width:0.9"/>
-  <line x1="88.2" y1="355.8" x2="325.8" y2="118.2" class="solid-1-bz-2d-smuted" style="stroke-width:0.9"/>
-  <line x1="207.0" y1="355.8" x2="207.0" y2="74.2" class="solid-1-bz-2d-smuted" style="stroke-width:0.9"/>
-  <line x1="325.8" y1="311.8" x2="88.2" y2="74.2" class="solid-1-bz-2d-smuted" style="stroke-width:0.9"/>
-  <line x1="229.0" y1="355.8" x2="229.0" y2="74.2" class="solid-1-bz-2d-smuted" style="stroke-width:0.9"/>
-  <circle cx="53.0" cy="347.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
-  <circle cx="53.0" cy="303.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
-  <circle cx="53.0" cy="259.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
-  <circle cx="53.0" cy="215.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
-  <circle cx="53.0" cy="171.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
-  <circle cx="53.0" cy="127.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
-  <circle cx="53.0" cy="83.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
-  <circle cx="97.0" cy="347.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
-  <circle cx="97.0" cy="303.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
-  <circle cx="97.0" cy="259.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
-  <circle cx="97.0" cy="215.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
-  <circle cx="97.0" cy="171.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
-  <circle cx="97.0" cy="127.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
-  <circle cx="97.0" cy="83.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
-  <circle cx="141.0" cy="347.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
-  <circle cx="141.0" cy="303.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
-  <circle cx="141.0" cy="259.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
-  <circle cx="141.0" cy="215.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
-  <circle cx="141.0" cy="171.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
-  <circle cx="141.0" cy="127.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
-  <circle cx="141.0" cy="83.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
-  <circle cx="185.0" cy="347.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
-  <circle cx="185.0" cy="303.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
-  <circle cx="185.0" cy="259.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <polygon points="210.5,189.5 159.5,189.5 159.5,240.5 210.5,240.5" class="solid-1-bz-2d-famber" style="opacity:0.6"/>
+  <polygon points="210.5,189.5 210.5,240.5 236.0,215.0" class="solid-1-bz-2d-fsred"/>
+  <polygon points="236.0,189.5 210.5,189.5 236.0,215.0" class="solid-1-bz-2d-fsgreen"/>
+  <polygon points="236.0,215.0 210.5,240.5 236.0,240.5" class="solid-1-bz-2d-fsgreen"/>
+  <polygon points="185.0,164.0 159.5,189.5 210.5,189.5" class="solid-1-bz-2d-fsred"/>
+  <polygon points="210.5,164.0 185.0,164.0 210.5,189.5" class="solid-1-bz-2d-fsgreen"/>
+  <polygon points="210.5,240.5 159.5,240.5 159.5,240.5 185.0,266.0 185.0,266.0" class="solid-1-bz-2d-fsred"/>
+  <polygon points="210.5,240.5 185.0,266.0 210.5,266.0" class="solid-1-bz-2d-fsgreen"/>
+  <polygon points="159.5,164.0 159.5,189.5 185.0,164.0" class="solid-1-bz-2d-fsgreen"/>
+  <polygon points="134.0,215.0 159.5,240.5 159.5,240.5 159.5,189.5" class="solid-1-bz-2d-fsred"/>
+  <polygon points="134.0,189.5 134.0,189.5 134.0,215.0 134.0,215.0 159.5,189.5 159.5,189.5" class="solid-1-bz-2d-fsgreen"/>
+  <polygon points="159.5,266.0 185.0,266.0 159.5,240.5" class="solid-1-bz-2d-fsgreen"/>
+  <polygon points="134.0,215.0 134.0,240.5 134.0,240.5 159.5,240.5 134.0,215.0" class="solid-1-bz-2d-fsgreen"/>
+  <line x1="134.0" y1="51.8" x2="134.0" y2="378.2" class="solid-1-bz-2d-smuted" style="stroke-width:0.9"/>
+  <line x1="21.8" y1="102.8" x2="297.2" y2="378.2" class="solid-1-bz-2d-smuted" style="stroke-width:0.9"/>
+  <line x1="159.5" y1="51.8" x2="159.5" y2="378.2" class="solid-1-bz-2d-smuted" style="stroke-width:0.9"/>
+  <line x1="297.2" y1="51.8" x2="21.8" y2="327.2" class="solid-1-bz-2d-smuted" style="stroke-width:0.9"/>
+  <line x1="21.8" y1="266.0" x2="348.2" y2="266.0" class="solid-1-bz-2d-smuted" style="stroke-width:0.9"/>
+  <line x1="21.8" y1="240.5" x2="348.2" y2="240.5" class="solid-1-bz-2d-smuted" style="stroke-width:0.9"/>
+  <line x1="348.2" y1="189.5" x2="21.8" y2="189.5" class="solid-1-bz-2d-smuted" style="stroke-width:0.9"/>
+  <line x1="348.2" y1="164.0" x2="21.8" y2="164.0" class="solid-1-bz-2d-smuted" style="stroke-width:0.9"/>
+  <line x1="72.8" y1="378.2" x2="348.2" y2="102.8" class="solid-1-bz-2d-smuted" style="stroke-width:0.9"/>
+  <line x1="210.5" y1="378.2" x2="210.5" y2="51.8" class="solid-1-bz-2d-smuted" style="stroke-width:0.9"/>
+  <line x1="348.2" y1="327.2" x2="72.8" y2="51.8" class="solid-1-bz-2d-smuted" style="stroke-width:0.9"/>
+  <line x1="236.0" y1="378.2" x2="236.0" y2="51.8" class="solid-1-bz-2d-smuted" style="stroke-width:0.9"/>
+  <circle cx="32.0" cy="368.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="32.0" cy="317.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="32.0" cy="266.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="32.0" cy="215.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="32.0" cy="164.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="32.0" cy="113.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="32.0" cy="62.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="83.0" cy="368.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="83.0" cy="317.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="83.0" cy="266.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="83.0" cy="215.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="83.0" cy="164.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="83.0" cy="113.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="83.0" cy="62.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="134.0" cy="368.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="134.0" cy="317.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="134.0" cy="266.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="134.0" cy="215.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="134.0" cy="164.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="134.0" cy="113.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="134.0" cy="62.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="185.0" cy="368.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="185.0" cy="317.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="185.0" cy="266.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
   <circle cx="185.0" cy="215.0" r="4.5" class="solid-1-bz-2d-fink" style="stroke:none"/>
-  <circle cx="185.0" cy="171.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
-  <circle cx="185.0" cy="127.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
-  <circle cx="185.0" cy="83.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
-  <circle cx="229.0" cy="347.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
-  <circle cx="229.0" cy="303.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
-  <circle cx="229.0" cy="259.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
-  <circle cx="229.0" cy="215.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
-  <circle cx="229.0" cy="171.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
-  <circle cx="229.0" cy="127.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
-  <circle cx="229.0" cy="83.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
-  <circle cx="273.0" cy="347.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
-  <circle cx="273.0" cy="303.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
-  <circle cx="273.0" cy="259.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
-  <circle cx="273.0" cy="215.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
-  <circle cx="273.0" cy="171.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
-  <circle cx="273.0" cy="127.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
-  <circle cx="273.0" cy="83.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
-  <circle cx="317.0" cy="347.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
-  <circle cx="317.0" cy="303.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
-  <circle cx="317.0" cy="259.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
-  <circle cx="317.0" cy="215.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
-  <circle cx="317.0" cy="171.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
-  <circle cx="317.0" cy="127.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
-  <circle cx="317.0" cy="83.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="185.0" cy="164.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="185.0" cy="113.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="185.0" cy="62.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="236.0" cy="368.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="236.0" cy="317.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="236.0" cy="266.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="236.0" cy="215.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="236.0" cy="164.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="236.0" cy="113.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="236.0" cy="62.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="287.0" cy="368.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="287.0" cy="317.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="287.0" cy="266.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="287.0" cy="215.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="287.0" cy="164.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="287.0" cy="113.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="287.0" cy="62.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="338.0" cy="368.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="338.0" cy="317.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="338.0" cy="266.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="338.0" cy="215.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="338.0" cy="164.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="338.0" cy="113.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
+  <circle cx="338.0" cy="62.0" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
   <circle cx="185.0" cy="215.0" r="3.5" class="solid-1-bz-2d-fred" style="stroke:none"/>
   <text x="175.0" y="207.0" class="solid-1-bz-2d-tink solid-1-bz-2d-b solid-1-bz-2d-halo" style="font-size:14px" text-anchor="middle">Γ</text>
-  <circle cx="207.0" cy="215.0" r="3.5" class="solid-1-bz-2d-fred" style="stroke:none"/>
-  <text x="216.0" y="209.0" class="solid-1-bz-2d-tink solid-1-bz-2d-b solid-1-bz-2d-halo" style="font-size:14px" text-anchor="middle">X</text>
-  <circle cx="207.0" cy="193.0" r="3.5" class="solid-1-bz-2d-fred" style="stroke:none"/>
-  <text x="216.0" y="187.0" class="solid-1-bz-2d-tink solid-1-bz-2d-b solid-1-bz-2d-halo" style="font-size:14px" text-anchor="middle">M</text>
+  <circle cx="210.5" cy="215.0" r="3.5" class="solid-1-bz-2d-fred" style="stroke:none"/>
+  <text x="219.5" y="209.0" class="solid-1-bz-2d-tink solid-1-bz-2d-b solid-1-bz-2d-halo" style="font-size:14px" text-anchor="middle">X</text>
+  <circle cx="210.5" cy="189.5" r="3.5" class="solid-1-bz-2d-fred" style="stroke:none"/>
+  <text x="219.5" y="183.5" class="solid-1-bz-2d-tink solid-1-bz-2d-b solid-1-bz-2d-halo" style="font-size:14px" text-anchor="middle">M</text>
   <rect x="30.0" y="382.0" width="16.0" height="12.0" rx="0" class="solid-1-bz-2d-famber" style="stroke:var(--fig-ink);stroke-width:0.8"/>
   <text x="52.0" y="393.0" class="solid-1-bz-2d-tink" style="font-size:13px" text-anchor="start">첫째 영역</text>
   <rect x="135.0" y="382.0" width="16.0" height="12.0" rx="0" class="solid-1-bz-2d-fsred" style="stroke:var(--fig-ink);stroke-width:0.8"/>
@@ -2841,7 +2842,8 @@ M834 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
   <line x1="533.6" y1="119.9" x2="454.4" y2="257.0" class="solid-1-bz-2d-smuted" style="stroke-width:0.9;stroke-dasharray:3 3"/>
   <line x1="460.8" y1="268.1" x2="619.2" y2="268.1" class="solid-1-bz-2d-smuted" style="stroke-width:0.9;stroke-dasharray:3 3"/>
   <line x1="454.4" y1="173.0" x2="533.6" y2="310.1" class="solid-1-bz-2d-smuted" style="stroke-width:0.9;stroke-dasharray:3 3"/>
-  <polygon points="570.6,268.1 601.3,215.0 570.6,161.9 509.4,161.9 478.7,215.0 509.4,268.1" class="solid-1-bz-2d-famber" style="stroke-width:2.2;stroke-linejoin:round;stroke:var(--fig-ink)"/>
+  <polygon points="570.6,268.1 601.3,215.0 570.6,161.9 509.4,161.9 478.7,215.0 509.4,268.1" class="solid-1-bz-2d-famber" style="opacity:0.6"/>
+  <polygon points="570.6,268.1 601.3,215.0 570.6,161.9 509.4,161.9 478.7,215.0 509.4,268.1" class="solid-1-bz-2d-sink" style="stroke-width:2.2;stroke-linejoin:round"/>
   <circle cx="448.1" cy="374.3" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
   <circle cx="448.1" cy="268.1" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
   <circle cx="448.1" cy="161.9" r="3.4" class="solid-1-bz-2d-fink" style="stroke:none"/>
@@ -3074,7 +3076,7 @@ M834 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
 </svg>
 </div><figcaption><b>그림 고체물리학 1-8 면심 입방과 체심 입방 격자의 첫째 브릴루앙 영역</b> 축 kx, ky, kz 의 단위는 2π/a. (가) 면심 입방 격자의 영역은 깎은 팔면체로, 정육각형 면 8개(법선 ⟨111⟩)와 정사각형 면 6개(법선 ⟨100⟩)를 가진다. 대칭점 Γ(0,0,0), X(1,0,0), L(½,½,½), K(¾,¾,0), W(1,½,0), U(1,¼,¼). 빨간 점선은 Γ–X, Γ–L, Γ–K. (나) 체심 입방 격자의 영역은 마름모 십이면체이고 대칭점은 Γ, H(1,0,0), N(½,½,0), P(½,½,½). 점선은 뒤쪽 모서리.</figcaption></figure>
 
-
+<figure class="sim" id="sim-mj-reciprocal-ewald" data-sim="mj-reciprocal-ewald"><noscript>이 애니메이션은 자바스크립트가 필요하다.</noscript></figure>
 
 <h4 id="예제-8-구리의-브릴루앙-영역">예제 8 — 구리의 브릴루앙 영역</h4>
 <p>구리(fcc, <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">a</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.9468em;"></span><span class="mord">3.615</span><span class="mspace"> </span><span class="mord text"><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.9468em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord">A</span></span><span style="top:-3.2523em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.375em;"><span class="mord">˚</span></span></span></span></span></span></span></span></span></span></span>)에 대해 (1) <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord">Γ</span></span></span></span> 에서 X, L, K, W 까지의 거리를 구하고, (2) 첫째 영역의 부피를 두 가지 방법으로 구하시오. (3) 결정이 원자 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.10903em;">N</span></span></span></span> 개로 되어 있고 주기 경계 조건을 쓸 때 첫째 영역 안에 허용되는 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathbf">k</span></span></span></span> 가 몇 개인지 쓰시오.</p>
@@ -3344,7 +3346,7 @@ M834 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
   <text x="378.0" y="123.0" class="solid-1-ewald-tink solid-1-ewald-b solid-1-ewald-halo" style="font-size:15px" text-anchor="end">P</text>
   <text x="368.3" y="265.8" class="solid-1-ewald-tred solid-1-ewald-halo" style="font-size:16px" text-anchor="middle"><tspan style="font-weight:700">k</tspan></text>
   <text x="323.1" y="190.8" class="solid-1-ewald-tgreen solid-1-ewald-halo" style="font-size:16px" text-anchor="end"><tspan style="font-weight:700">k′</tspan></text>
-  <text x="427.0" y="189.0" class="solid-1-ewald-tink solid-1-ewald-halo" style="font-size:15px" text-anchor="start"><tspan style="font-weight:700">G</tspan> = Δ<tspan style="font-weight:700">k</tspan></text>
+  <text x="433.0" y="195.0" class="solid-1-ewald-tink solid-1-ewald-halo" style="font-size:15px" text-anchor="start"><tspan style="font-weight:700">G</tspan> = Δ<tspan style="font-weight:700">k</tspan></text>
   <text x="578.0" y="40.0" class="solid-1-ewald-tink solid-1-ewald-b" style="font-size:14px" text-anchor="start">읽는 법</text>
   <text x="578.0" y="66.0" class="solid-1-ewald-tred" style="font-size:13px" text-anchor="start">빨강: 입사 <tspan style="font-weight:700">k</tspan> (끝이 O)</text>
   <text x="578.0" y="87.0" class="solid-1-ewald-tblue" style="font-size:13px" text-anchor="start">파랑: 에발트 원</text>
@@ -3574,7 +3576,7 @@ M1001 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
 </svg>
 </div><figcaption><b>그림 고체물리학 1-10 다이아몬드 구조 인자의 위상자 합</b> 기저 두 원자의 산란을 복소 평면의 화살표(위상자, 길이 f)로 그렸다. 첫째 원자(파랑)는 실수축 방향, 둘째 원자(초록)는 각 −π(h + k + l)/2 방향이다. (111) 은 −3π/2(= +π/2, 위쪽), (200) 은 −π, (220) 은 −2π 이다. 두 화살표를 꼬리–머리로 이은 합(빨강)의 크기는 √2 f, 0, 2f 이고, fcc 격자 인자 4 를 곱하면 |S| = 4√2 f, 0, 8f 이다.</figcaption></figure>
 
-
+<figure class="sim" id="sim-mj-structure-factor-powder" data-sim="mj-structure-factor-powder"><noscript>이 애니메이션은 자바스크립트가 필요하다.</noscript></figure>
 
 <h4 id="예제-11-실리콘의-반사-세기">예제 11 — 실리콘의 반사 세기</h4>
 <p>실리콘(다이아몬드 구조)의 (111), (200), (220), (311), (222), (400) 반사의 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.0641em;vertical-align:-0.25em;"></span><span class="mopen">∣</span><span class="mord mathnormal" style="margin-right:0.05764em;">S</span><span class="mclose"><span class="mclose">∣</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mord">/</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span> 을 구하시오. 형상 인자의 각 의존과 다른 보정은 무시한다.</p>
@@ -3789,7 +3791,7 @@ M1001 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
   <polyline points="470.0,50.0 473.3,50.5 475.5,51.4 477.7,52.8 481.0,55.6 485.4,60.5 492.0,69.9 505.2,91.2 511.8,101.4 518.4,110.4 525.0,118.3 531.6,124.9 538.2,130.3 544.8,134.8 552.5,138.9 562.4,142.9 572.3,145.9 584.4,148.4 598.7,150.4 615.2,151.9 635.0,153.0 659.2,153.8 690.0,154.3" class="solid-1-form-factors-sred" style="stroke-width:2.2;stroke-linejoin:round"/>
   <circle cx="580.0" cy="147.6" r="3.5" class="solid-1-form-factors-fred" style="stroke:none"/>
   <text x="586.0" y="139.6" class="solid-1-form-factors-tred solid-1-form-factors-halo" style="font-size:13px" text-anchor="start">≈ 0.07</text>
-  <text x="447.0" y="107.0" class="solid-1-form-factors-tink solid-1-form-factors-it" style="font-size:14px" text-anchor="middle">f</text>
+  <text x="447.0" y="78.0" class="solid-1-form-factors-tink solid-1-form-factors-it" style="font-size:14px" text-anchor="middle">f</text>
   <text x="580.0" y="192.0" class="solid-1-form-factors-tink" style="font-size:13px" text-anchor="middle">sin<tspan style="font-style:italic">θ</tspan>/<tspan style="font-style:italic">λ</tspan> (Å⁻¹)</text>
   <text x="580.0" y="224.0" class="solid-1-form-factors-tink solid-1-form-factors-b" style="font-size:14px" text-anchor="middle">(다) 중성자 산란 길이</text>
   <line x1="470.0" y1="320.0" x2="690.0" y2="320.0" class="solid-1-form-factors-sink" style="stroke-width:1.3"/>
@@ -4022,92 +4024,93 @@ M1001 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
   <line x1="106.0" y1="165.0" x2="202.0" y2="168.0" class="solid-1-diffraction-methods-sink" style="stroke-width:1.0;stroke-dasharray:3 3"/>
   <line x1="250.0" y1="165.0" x2="338.0" y2="165.0" class="solid-1-diffraction-methods-sviolet" style="stroke-width:3.0"/>
   <polygon points="348.0,165.0 337.0,170.0 337.0,160.0" class="solid-1-diffraction-methods-fviolet"/>
-  <text x="252.0" y="151.0" class="solid-1-diffraction-methods-tink" style="font-size:13px" text-anchor="start">단색 X선</text>
+  <text x="250.0" y="187.0" class="solid-1-diffraction-methods-tink" style="font-size:13px" text-anchor="start">단색</text>
+  <text x="250.0" y="203.0" class="solid-1-diffraction-methods-tink" style="font-size:13px" text-anchor="start">X선</text>
   <line x1="360.0" y1="60.0" x2="360.0" y2="275.0" class="solid-1-diffraction-methods-smuted" style="stroke-width:1.0;stroke-dasharray:4 3"/>
   <rect x="351.0" y="156.0" width="18.0" height="18.0" rx="0" class="solid-1-diffraction-methods-fsteal" style="stroke:var(--fig-teal);stroke-width:1.4"/>
   <polyline points="345.0,87.5 346.0,89.8 347.4,91.9 349.8,94.3 351.8,95.7 354.1,96.9 356.5,97.6 359.8,98.0 362.4,97.8 365.6,97.0 367.9,95.9 370.0,94.5 371.8,92.8 373.4,90.8 374.6,88.5 375.4,86.2 376.0,82.8 375.9,80.3 375.4,77.8 374.6,75.5 372.9,72.5 371.3,70.6 368.6,68.5 366.4,67.3 364.0,66.5 361.5,66.1 358.2,66.1 355.7,66.6 352.6,67.8 349.8,69.7 347.9,71.5 346.4,73.5 345.3,75.7" class="solid-1-diffraction-methods-sred" style="stroke-width:1.6;stroke-linejoin:round"/>
   <line x1="345.6" y1="75.0" x2="347.3" y2="71.0" class="solid-1-diffraction-methods-sred" style="stroke-width:1.6"/>
   <polygon points="345.0,76.5 344.7,68.8 350.7,71.4" class="solid-1-diffraction-methods-fred"/>
   <text x="382.0" y="76.0" class="solid-1-diffraction-methods-tred" style="font-size:13px" text-anchor="start">회전</text>
-  <polyline points="272.0,70.0 272.5,72.6 273.9,75.1 276.3,77.6 279.6,80.0 283.8,82.3 288.8,84.5 297.8,87.4 304.6,89.1 312.1,90.7 328.5,93.0 346.2,94.3 360.0,94.6 373.8,94.3 391.5,93.0 407.9,90.7 415.4,89.1 422.2,87.4 431.2,84.5 436.2,82.3 440.4,80.0 443.7,77.6 446.1,75.1 447.5,72.6 448.0,70.0" class="solid-1-diffraction-methods-sink" style="stroke-width:1.2;stroke-linejoin:round"/>
-  <polyline points="272.0,260.0 272.5,262.6 273.1,263.9 275.0,266.4 277.8,268.8 281.6,271.2 286.2,273.4 291.6,275.5 297.8,277.4 304.6,279.1 312.1,280.7 324.2,282.5 341.7,284.1 360.0,284.6 378.3,284.1 395.8,282.5 407.9,280.7 415.4,279.1 422.2,277.4 428.4,275.5 433.8,273.4 438.4,271.2 442.2,268.8 445.0,266.4 446.9,263.9 447.5,262.6 448.0,260.0" class="solid-1-diffraction-methods-sink" style="stroke-width:1.2;stroke-linejoin:round"/>
-  <line x1="272.0" y1="70.0" x2="272.0" y2="260.0" class="solid-1-diffraction-methods-sink" style="stroke-width:1.2"/>
-  <line x1="448.0" y1="70.0" x2="448.0" y2="260.0" class="solid-1-diffraction-methods-sink" style="stroke-width:1.2"/>
-  <polyline points="273.3,225.3 274.6,227.0 276.3,228.6 280.9,231.8 283.8,233.3 287.0,234.8 294.6,237.5 303.4,239.9 313.4,241.9 329.9,244.2 347.8,245.4 360.0,245.6 372.2,245.4 390.1,244.2 406.6,241.9 416.6,239.9 425.4,237.5 433.0,234.8 436.2,233.3 439.1,231.8 443.7,228.6 445.4,227.0 446.7,225.3" class="solid-1-diffraction-methods-smuted" style="stroke-width:0.8;stroke-linejoin:round;stroke-dasharray:2 3"/>
-  <circle cx="279.6" cy="231.0" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
-  <circle cx="303.9" cy="240.0" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
-  <circle cx="339.9" cy="245.0" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
-  <circle cx="380.1" cy="245.0" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
-  <circle cx="416.1" cy="240.0" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
-  <circle cx="440.4" cy="231.0" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
-  <polyline points="273.3,197.3 274.6,199.0 276.3,200.6 280.9,203.8 283.8,205.3 287.0,206.8 294.6,209.5 303.4,211.9 313.4,213.9 329.9,216.2 347.8,217.4 360.0,217.6 372.2,217.4 390.1,216.2 406.6,213.9 416.6,211.9 425.4,209.5 433.0,206.8 436.2,205.3 439.1,203.8 443.7,200.6 445.4,199.0 446.7,197.3" class="solid-1-diffraction-methods-smuted" style="stroke-width:0.8;stroke-linejoin:round;stroke-dasharray:2 3"/>
-  <circle cx="279.6" cy="203.0" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
-  <circle cx="303.9" cy="212.0" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
-  <circle cx="339.9" cy="217.0" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
-  <circle cx="380.1" cy="217.0" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
-  <circle cx="416.1" cy="212.0" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
-  <circle cx="440.4" cy="203.0" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
-  <polyline points="273.3,169.3 274.6,171.0 276.3,172.6 280.9,175.8 283.8,177.3 287.0,178.8 294.6,181.5 303.4,183.9 313.4,185.9 329.9,188.2 347.8,189.4 360.0,189.6 372.2,189.4 390.1,188.2 406.6,185.9 416.6,183.9 425.4,181.5 433.0,178.8 436.2,177.3 439.1,175.8 443.7,172.6 445.4,171.0 446.7,169.3" class="solid-1-diffraction-methods-smuted" style="stroke-width:0.8;stroke-linejoin:round;stroke-dasharray:2 3"/>
-  <circle cx="279.6" cy="175.0" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
-  <circle cx="298.9" cy="182.7" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
-  <circle cx="327.0" cy="187.8" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
-  <circle cx="360.0" cy="189.6" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
-  <circle cx="393.0" cy="187.8" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
-  <circle cx="421.1" cy="182.7" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
-  <circle cx="440.4" cy="175.0" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
-  <polyline points="273.3,141.3 274.6,143.0 276.3,144.6 280.9,147.8 283.8,149.3 287.0,150.8 294.6,153.5 303.4,155.9 313.4,157.9 329.9,160.2 347.8,161.4 360.0,161.6 372.2,161.4 390.1,160.2 406.6,157.9 416.6,155.9 425.4,153.5 433.0,150.8 436.2,149.3 439.1,147.8 443.7,144.6 445.4,143.0 446.7,141.3" class="solid-1-diffraction-methods-smuted" style="stroke-width:0.8;stroke-linejoin:round;stroke-dasharray:2 3"/>
-  <circle cx="279.6" cy="147.0" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
-  <circle cx="303.9" cy="156.0" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
-  <circle cx="339.9" cy="161.0" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
-  <circle cx="380.1" cy="161.0" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
-  <circle cx="416.1" cy="156.0" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
-  <circle cx="440.4" cy="147.0" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
-  <polyline points="273.3,113.3 274.6,115.0 276.3,116.6 280.9,119.8 283.8,121.3 290.7,124.2 298.9,126.7 303.4,127.9 313.4,129.9 329.9,132.2 347.8,133.4 360.0,133.6 372.2,133.4 390.1,132.2 406.6,129.9 416.6,127.9 421.1,126.7 429.3,124.2 436.2,121.3 439.1,119.8 443.7,116.6 445.4,115.0 446.7,113.3" class="solid-1-diffraction-methods-smuted" style="stroke-width:0.8;stroke-linejoin:round;stroke-dasharray:2 3"/>
-  <circle cx="279.6" cy="119.0" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
-  <circle cx="303.9" cy="128.0" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
-  <circle cx="339.9" cy="133.0" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
-  <circle cx="380.1" cy="133.0" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
-  <circle cx="416.1" cy="128.0" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
-  <circle cx="440.4" cy="119.0" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <polyline points="280.0,79.0 280.4,81.3 281.7,83.7 283.9,85.9 285.3,87.0 288.7,89.2 292.9,91.2 297.8,93.1 303.4,94.8 309.7,96.4 316.4,97.8 331.3,99.9 347.5,101.1 360.0,101.4 372.5,101.1 388.7,99.9 403.6,97.8 410.3,96.4 416.6,94.8 422.2,93.1 427.1,91.2 431.3,89.2 434.7,87.0 436.1,85.9 438.3,83.7 439.6,81.3 440.0,79.0" class="solid-1-diffraction-methods-sink" style="stroke-width:1.2;stroke-linejoin:round"/>
+  <polyline points="280.0,251.0 280.4,253.3 281.7,255.7 282.7,256.8 285.3,259.0 288.7,261.2 292.9,263.2 297.8,265.1 303.4,266.8 309.7,268.4 316.4,269.8 331.3,271.9 343.4,272.9 360.0,273.4 376.6,272.9 388.7,271.9 403.6,269.8 410.3,268.4 416.6,266.8 422.2,265.1 427.1,263.2 431.3,261.2 434.7,259.0 437.3,256.8 438.3,255.7 439.6,253.3 440.0,251.0" class="solid-1-diffraction-methods-sink" style="stroke-width:1.2;stroke-linejoin:round"/>
+  <line x1="280.0" y1="79.0" x2="280.0" y2="251.0" class="solid-1-diffraction-methods-sink" style="stroke-width:1.2"/>
+  <line x1="440.0" y1="79.0" x2="440.0" y2="251.0" class="solid-1-diffraction-methods-sink" style="stroke-width:1.2"/>
+  <polyline points="281.2,224.9 282.4,226.4 285.8,229.4 290.7,232.2 297.0,234.8 304.4,237.1 308.6,238.2 322.4,240.8 332.6,242.0 348.9,243.2 360.0,243.4 371.1,243.2 387.4,242.0 397.6,240.8 411.4,238.2 415.6,237.1 423.0,234.8 429.3,232.2 434.2,229.4 437.6,226.4 438.8,224.9" class="solid-1-diffraction-methods-smuted" style="stroke-width:0.8;stroke-linejoin:round;stroke-dasharray:2 3"/>
+  <circle cx="286.9" cy="230.1" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="309.0" cy="238.3" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="341.7" cy="242.8" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="378.3" cy="242.8" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="411.0" cy="238.3" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="433.1" cy="230.1" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <polyline points="281.2,196.9 282.4,198.4 285.8,201.4 290.7,204.2 297.0,206.8 304.4,209.1 308.6,210.2 322.4,212.8 332.6,214.0 348.9,215.2 360.0,215.4 371.1,215.2 387.4,214.0 397.6,212.8 411.4,210.2 415.6,209.1 423.0,206.8 429.3,204.2 434.2,201.4 437.6,198.4 438.8,196.9" class="solid-1-diffraction-methods-smuted" style="stroke-width:0.8;stroke-linejoin:round;stroke-dasharray:2 3"/>
+  <circle cx="286.9" cy="202.1" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="309.0" cy="210.3" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="341.7" cy="214.8" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="378.3" cy="214.8" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="411.0" cy="210.3" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="433.1" cy="202.1" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <polyline points="281.2,168.9 282.4,170.4 285.8,173.4 290.7,176.2 297.0,178.8 304.4,181.1 308.6,182.2 322.4,184.8 332.6,186.0 348.9,187.2 360.0,187.4 371.1,187.2 387.4,186.0 397.6,184.8 411.4,182.2 415.6,181.1 423.0,178.8 429.3,176.2 434.2,173.4 437.6,170.4 438.8,168.9" class="solid-1-diffraction-methods-smuted" style="stroke-width:0.8;stroke-linejoin:round;stroke-dasharray:2 3"/>
+  <circle cx="286.9" cy="174.1" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="304.4" cy="181.1" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="330.0" cy="185.8" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="360.0" cy="187.4" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="390.0" cy="185.8" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="415.6" cy="181.1" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="433.1" cy="174.1" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <polyline points="281.2,140.9 282.4,142.4 285.8,145.4 290.7,148.2 297.0,150.8 304.4,153.1 308.6,154.2 322.4,156.8 332.6,158.0 348.9,159.2 360.0,159.4 371.1,159.2 387.4,158.0 397.6,156.8 411.4,154.2 415.6,153.1 423.0,150.8 429.3,148.2 434.2,145.4 437.6,142.4 438.8,140.9" class="solid-1-diffraction-methods-smuted" style="stroke-width:0.8;stroke-linejoin:round;stroke-dasharray:2 3"/>
+  <circle cx="286.9" cy="146.1" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="309.0" cy="154.3" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="341.7" cy="158.8" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="378.3" cy="158.8" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="411.0" cy="154.3" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="433.1" cy="146.1" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <polyline points="281.2,112.9 282.4,114.4 285.8,117.4 290.7,120.2 297.0,122.8 304.4,125.1 308.6,126.2 322.4,128.8 332.6,130.0 348.9,131.2 360.0,131.4 371.1,131.2 387.4,130.0 397.6,128.8 411.4,126.2 415.6,125.1 423.0,122.8 429.3,120.2 434.2,117.4 437.6,114.4 438.8,112.9" class="solid-1-diffraction-methods-smuted" style="stroke-width:0.8;stroke-linejoin:round;stroke-dasharray:2 3"/>
+  <circle cx="286.9" cy="118.1" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="309.0" cy="126.3" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="341.7" cy="130.8" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="378.3" cy="130.8" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="411.0" cy="126.3" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
+  <circle cx="433.1" cy="118.1" r="2.6" class="solid-1-diffraction-methods-fink" style="stroke:none"/>
   <text x="360.0" y="284.0" class="solid-1-diffraction-methods-tink" style="font-size:13px" text-anchor="middle">원통형 검출기의 층선</text>
-  <line x1="488.0" y1="165.0" x2="532.0" y2="165.0" class="solid-1-diffraction-methods-sviolet" style="stroke-width:3.0"/>
-  <polygon points="542.0,165.0 531.0,170.0 531.0,160.0" class="solid-1-diffraction-methods-fviolet"/>
+  <line x1="488.0" y1="165.0" x2="524.0" y2="165.0" class="solid-1-diffraction-methods-sviolet" style="stroke-width:3.0"/>
+  <polygon points="534.0,165.0 523.0,170.0 523.0,160.0" class="solid-1-diffraction-methods-fviolet"/>
   <text x="490.0" y="151.0" class="solid-1-diffraction-methods-tink" style="font-size:13px" text-anchor="start">단색 X선</text>
-  <circle cx="555.0" cy="165.0" r="1.6" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
-  <circle cx="546.3" cy="169.1" r="1.6" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
-  <circle cx="550.4" cy="159.0" r="1.6" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
-  <circle cx="553.0" cy="169.8" r="1.6" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
-  <circle cx="545.1" cy="164.0" r="1.6" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
-  <circle cx="554.2" cy="161.8" r="1.6" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
-  <circle cx="548.7" cy="170.8" r="1.6" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
-  <circle cx="547.7" cy="159.7" r="1.6" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
-  <circle cx="554.7" cy="167.1" r="1.6" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
-  <circle cx="545.4" cy="167.3" r="1.6" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
-  <circle cx="552.1" cy="159.6" r="1.6" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
-  <circle cx="551.5" cy="170.7" r="1.6" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
-  <circle cx="545.7" cy="162.0" r="1.6" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
-  <circle cx="554.9" cy="163.7" r="1.6" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
-  <circle cx="550.0" cy="165.0" r="8.0" class="solid-1-diffraction-methods-fpaper" style="stroke:var(--fig-ink);stroke-width:1.0"/>
-  <text x="550.0" y="191.0" class="solid-1-diffraction-methods-tink" style="font-size:13px" text-anchor="middle">분말</text>
-  <line x1="550.0" y1="165.0" x2="653.9" y2="105.0" class="solid-1-diffraction-methods-sred" style="stroke-width:1.6"/>
-  <line x1="550.0" y1="165.0" x2="653.9" y2="225.0" class="solid-1-diffraction-methods-sred" style="stroke-width:1.6"/>
-  <ellipse cx="653.9" cy="165.0" rx="10.8" ry="60.0" class="solid-1-diffraction-methods-sred" style="stroke-width:1.2;stroke-dasharray:3 3"/>
-  <line x1="550.0" y1="165.0" x2="634.9" y2="80.1" class="solid-1-diffraction-methods-sgreen" style="stroke-width:1.6"/>
-  <line x1="550.0" y1="165.0" x2="634.9" y2="249.9" class="solid-1-diffraction-methods-sgreen" style="stroke-width:1.6"/>
-  <ellipse cx="634.9" cy="165.0" rx="15.3" ry="84.9" class="solid-1-diffraction-methods-sgreen" style="stroke-width:1.2;stroke-dasharray:3 3"/>
-  <line x1="550.0" y1="165.0" x2="600.7" y2="56.2" class="solid-1-diffraction-methods-sblue" style="stroke-width:1.6"/>
-  <line x1="550.0" y1="165.0" x2="600.7" y2="273.8" class="solid-1-diffraction-methods-sblue" style="stroke-width:1.6"/>
-  <ellipse cx="600.7" cy="165.0" rx="19.6" ry="108.8" class="solid-1-diffraction-methods-sblue" style="stroke-width:1.2;stroke-dasharray:3 3"/>
-  <line x1="550.0" y1="165.0" x2="700.0" y2="165.0" class="solid-1-diffraction-methods-sink" style="stroke-width:1.0;stroke-dasharray:3 3"/>
-  <polyline points="584.2,292.5 590.8,290.5 597.3,288.2 603.7,285.6 609.9,282.6 616.0,279.3 621.9,275.7 627.6,271.8 633.1,267.6 638.3,263.1 643.3,258.3 648.1,253.3 652.6,248.1 656.8,242.6 660.7,236.9 664.3,231.0 667.6,224.9 670.6,218.7 673.2,212.3 675.5,205.8 677.5,199.2 679.1,192.4 680.4,185.6 681.3,178.8 681.8,171.9 682.0,165.0 681.8,158.1 681.3,151.2 680.4,144.4 679.1,137.6 677.5,130.8 675.5,124.2 673.2,117.7 670.6,111.3 667.6,105.1 664.3,99.0 660.7,93.1 656.8,87.4 652.6,81.9 648.1,76.7 643.3,71.7 638.3,66.9 633.1,62.4 627.6,58.2 621.9,54.3 616.0,50.7 609.9,47.4 603.7,44.4 597.3,41.8 590.8,39.5 584.2,37.5" class="solid-1-diffraction-methods-sink" style="stroke-width:1.0;stroke-linejoin:round"/>
-  <line x1="678.0" y1="165.0" x2="686.0" y2="165.0" class="solid-1-diffraction-methods-sink" style="stroke-width:1.0"/>
-  <line x1="660.9" y1="101.0" x2="667.8" y2="97.0" class="solid-1-diffraction-methods-sink" style="stroke-width:1.0"/>
-  <line x1="614.0" y1="54.1" x2="618.0" y2="47.2" class="solid-1-diffraction-methods-sink" style="stroke-width:1.0"/>
-  <text x="572.0" y="27.1" class="solid-1-diffraction-methods-tink" style="font-size:13px" text-anchor="middle">2θ 축</text>
-  <polyline points="588.0,165.0 587.9,163.0 587.8,161.0 587.5,159.1 587.2,157.1 586.7,155.2 586.1,153.3 585.5,151.4 584.7,149.5 583.9,147.7 582.9,146.0" class="solid-1-diffraction-methods-sred" style="stroke-width:1.3;stroke-linejoin:round"/>
-  <text x="596.0" y="157.0" class="solid-1-diffraction-methods-tred solid-1-diffraction-methods-it solid-1-diffraction-methods-halo" style="font-size:13px" text-anchor="start">2θ</text>
-  <polyline points="572.5,178.0 573.2,176.8 573.8,175.6 574.3,174.3 574.7,173.0 575.1,171.7 575.4,170.4 575.7,169.1 575.9,167.7 576.0,166.4 576.0,165.0 576.0,163.6 575.9,162.3 575.7,160.9 575.4,159.6 575.1,158.3 574.7,157.0 574.3,155.7 573.8,154.4 573.2,153.2 572.5,152.0" class="solid-1-diffraction-methods-sink" style="stroke-width:1.0;stroke-linejoin:round"/>
-  <text x="564.0" y="217.0" class="solid-1-diffraction-methods-tink solid-1-diffraction-methods-halo" style="font-size:13px" text-anchor="start">꼭지각 4θ</text>
+  <circle cx="547.0" cy="165.0" r="1.6" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="538.3" cy="169.1" r="1.6" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="542.4" cy="159.0" r="1.6" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="545.0" cy="169.8" r="1.6" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="537.1" cy="164.0" r="1.6" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="546.2" cy="161.8" r="1.6" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="540.7" cy="170.8" r="1.6" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="539.7" cy="159.7" r="1.6" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="546.7" cy="167.1" r="1.6" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="537.4" cy="167.3" r="1.6" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="544.1" cy="159.6" r="1.6" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="543.5" cy="170.7" r="1.6" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="537.7" cy="162.0" r="1.6" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="546.9" cy="163.7" r="1.6" class="solid-1-diffraction-methods-fmuted" style="stroke:none"/>
+  <circle cx="542.0" cy="165.0" r="8.0" class="solid-1-diffraction-methods-fpaper" style="stroke:var(--fig-ink);stroke-width:1.0"/>
+  <text x="532.0" y="191.0" class="solid-1-diffraction-methods-tink solid-1-diffraction-methods-halo" style="font-size:13px" text-anchor="end">분말</text>
+  <line x1="542.0" y1="165.0" x2="626.9" y2="116.0" class="solid-1-diffraction-methods-sred" style="stroke-width:1.6"/>
+  <line x1="542.0" y1="165.0" x2="626.9" y2="214.0" class="solid-1-diffraction-methods-sred" style="stroke-width:1.6"/>
+  <ellipse cx="626.9" cy="165.0" rx="8.8" ry="49.0" class="solid-1-diffraction-methods-sred" style="stroke-width:1.2;stroke-dasharray:3 3"/>
+  <line x1="542.0" y1="165.0" x2="611.3" y2="95.7" class="solid-1-diffraction-methods-sgreen" style="stroke-width:1.6"/>
+  <line x1="542.0" y1="165.0" x2="611.3" y2="234.3" class="solid-1-diffraction-methods-sgreen" style="stroke-width:1.6"/>
+  <ellipse cx="611.3" cy="165.0" rx="12.5" ry="69.3" class="solid-1-diffraction-methods-sgreen" style="stroke-width:1.2;stroke-dasharray:3 3"/>
+  <line x1="542.0" y1="165.0" x2="583.4" y2="76.2" class="solid-1-diffraction-methods-sblue" style="stroke-width:1.6"/>
+  <line x1="542.0" y1="165.0" x2="583.4" y2="253.8" class="solid-1-diffraction-methods-sblue" style="stroke-width:1.6"/>
+  <ellipse cx="583.4" cy="165.0" rx="16.0" ry="88.8" class="solid-1-diffraction-methods-sblue" style="stroke-width:1.2;stroke-dasharray:3 3"/>
+  <line x1="542.0" y1="165.0" x2="670.0" y2="165.0" class="solid-1-diffraction-methods-sink" style="stroke-width:1.0;stroke-dasharray:3 3"/>
+  <polyline points="570.5,271.3 576.0,269.6 581.4,267.7 586.7,265.5 591.9,263.0 597.0,260.3 601.9,257.3 606.7,254.0 611.2,250.5 615.6,246.7 619.8,242.8 623.7,238.6 627.5,234.2 631.0,229.7 634.3,224.9 637.3,220.0 640.0,214.9 642.5,209.7 644.7,204.4 646.6,199.0 648.3,193.5 649.6,187.9 650.6,182.2 651.4,176.5 651.8,170.8 652.0,165.0 651.8,159.2 651.4,153.5 650.6,147.8 649.6,142.1 648.3,136.5 646.6,131.0 644.7,125.6 642.5,120.3 640.0,115.1 637.3,110.0 634.3,105.1 631.0,100.3 627.5,95.8 623.7,91.4 619.8,87.2 615.6,83.3 611.2,79.5 606.7,76.0 601.9,72.7 597.0,69.7 591.9,67.0 586.7,64.5 581.4,62.3 576.0,60.4 570.5,58.7" class="solid-1-diffraction-methods-sink" style="stroke-width:1.0;stroke-linejoin:round"/>
+  <line x1="648.0" y1="165.0" x2="656.0" y2="165.0" class="solid-1-diffraction-methods-sink" style="stroke-width:1.0"/>
+  <line x1="633.8" y1="112.0" x2="640.7" y2="108.0" class="solid-1-diffraction-methods-sink" style="stroke-width:1.0"/>
+  <line x1="595.0" y1="73.2" x2="599.0" y2="66.3" class="solid-1-diffraction-methods-sink" style="stroke-width:1.0"/>
+  <text x="602.3" y="281.0" class="solid-1-diffraction-methods-tink solid-1-diffraction-methods-halo" style="font-size:13px" text-anchor="start">2θ 축</text>
+  <polyline points="580.0,165.0 579.9,163.0 579.8,161.0 579.5,159.1 579.2,157.1 578.7,155.2 578.1,153.3 577.5,151.4 576.7,149.5 575.9,147.7 574.9,146.0" class="solid-1-diffraction-methods-sred" style="stroke-width:1.3;stroke-linejoin:round"/>
+  <text x="588.0" y="157.0" class="solid-1-diffraction-methods-tred solid-1-diffraction-methods-it solid-1-diffraction-methods-halo" style="font-size:13px" text-anchor="start">2θ</text>
+  <polyline points="564.5,178.0 565.2,176.8 565.8,175.6 566.3,174.3 566.7,173.0 567.1,171.7 567.4,170.4 567.7,169.1 567.9,167.7 568.0,166.4 568.0,165.0 568.0,163.6 567.9,162.3 567.7,160.9 567.4,159.6 567.1,158.3 566.7,157.0 566.3,155.7 565.8,154.4 565.2,153.2 564.5,152.0" class="solid-1-diffraction-methods-sink" style="stroke-width:1.0;stroke-linejoin:round"/>
+  <text x="572.0" y="233.0" class="solid-1-diffraction-methods-tink solid-1-diffraction-methods-halo" style="font-size:13px" text-anchor="start">꼭지각 4θ</text>
   <text x="600.0" y="284.0" class="solid-1-diffraction-methods-tink" style="font-size:13px" text-anchor="middle">2θ = 30°, 45°, 65° 의 원뿔</text>
   <polygon points="178.0,412.0 177.9,408.6 177.2,403.4 176.1,398.4 174.4,393.5 173.0,390.3 170.5,385.8 167.5,381.6 164.1,377.7 160.4,374.2 157.6,372.0 153.3,369.2 148.7,366.9 143.9,365.0 138.9,363.7 133.8,362.9 128.6,362.6 123.4,362.9 118.3,363.7 113.3,365.0 110.1,366.2 105.4,368.4 101.0,371.0 98.2,373.1 94.3,376.5 90.8,380.2 87.6,384.4 85.0,388.8 82.8,393.5 81.1,398.4 80.3,401.7 79.5,406.8 79.2,412.0 79.5,417.2 80.0,420.6 81.1,425.6 82.8,430.5 85.0,435.2 87.6,439.6 90.8,443.8 94.3,447.5 98.2,450.9 102.4,453.9 106.9,456.4 110.1,457.8 113.3,459.0 118.3,460.3 123.4,461.1 128.6,461.4 133.8,461.1 138.9,460.3 142.2,459.5 147.1,457.8 151.8,455.6 156.2,453.0 160.4,449.8 164.1,446.3 167.5,442.4 170.5,438.2 172.2,435.2 174.4,430.5 176.1,425.6 177.2,420.6 177.9,415.4 178.0,412.0" class="solid-1-diffraction-methods-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
   <polygon points="178.0,412.0 177.5,403.3 176.2,394.6 174.8,389.0 171.9,380.7 168.2,372.8 163.7,365.3 158.4,358.3 152.5,351.9 148.1,348.0 141.1,342.7 133.6,338.2 125.7,334.5 117.4,331.6 111.8,330.2 103.1,328.9 94.4,328.4 85.7,328.9 77.0,330.2 68.6,332.5 63.1,334.5 55.2,338.2 47.7,342.7 40.7,348.0 36.3,351.9 30.4,358.3 25.1,365.3 22.0,370.2 18.0,378.0 14.9,386.2 12.6,394.6 11.3,403.3 10.8,412.0 11.3,420.7 12.6,429.4 14.9,437.8 16.9,443.3 20.6,451.2 25.1,458.7 28.5,463.5 34.3,470.1 40.7,476.0 47.7,481.3 55.2,485.8 60.4,488.4 68.6,491.5 77.0,493.8 85.7,495.1 94.4,495.6 103.1,495.1 111.8,493.8 120.2,491.5 125.7,489.5 133.6,485.8 141.1,481.3 148.1,476.0 152.5,472.1 158.4,465.7 162.0,461.1 166.8,453.8 170.8,446.0 173.9,437.8 176.2,429.4 177.5,420.7 178.0,412.0" class="solid-1-diffraction-methods-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
@@ -5491,7 +5494,7 @@ M834 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
   <text x="24.0" y="95.0" class="solid-1-q-powder-ge-gaas-tink" style="font-size:13px" text-anchor="middle" transform="rotate(-90 24.0 95.0)">세기</text>
   <text x="24.0" y="265.0" class="solid-1-q-powder-ge-gaas-tink" style="font-size:13px" text-anchor="middle" transform="rotate(-90 24.0 265.0)">세기</text>
   <text x="24.0" y="445.0" class="solid-1-q-powder-ge-gaas-tink" style="font-size:13px" text-anchor="middle" transform="rotate(-90 24.0 445.0)">세기</text>
-  <text x="676.0" y="525.0" class="solid-1-q-powder-ge-gaas-tmuted" style="font-size:13px" text-anchor="end">모의 자료</text>
+  <text x="680.0" y="22.0" class="solid-1-q-powder-ge-gaas-tmuted" style="font-size:13px" text-anchor="end">모의 자료</text>
 </svg>
 </div><figcaption><b>그림 고체물리학 1-15 문제 13의 두 분말 회절 무늬(모의 자료)</b> 모의 자료(Cu Kα₁). 시료 A 와 B 의 봉우리 위치는 문제의 표와 같고, 높이는 표시용으로 정한 값이다. 맨 아래는 B 의 세로축을 0~3 으로 키운 확대 그림으로, 높이 1.5 인 아주 약한 봉우리 세 개가 보인다. 이 약한 봉우리의 높이는 보이도록 키운 값이며, 실제 시료에서 이런 봉우리는 이보다 훨씬 약하다(가장 센 봉우리의 0.1~0.2 % 수준).</figcaption></figure>
 

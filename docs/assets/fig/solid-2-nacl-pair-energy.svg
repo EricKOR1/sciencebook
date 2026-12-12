@@ -105,11 +105,12 @@
   <polyline points="80.0,60.7 84.8,86.6 89.6,109.7 94.4,130.3 100.4,153.0 106.5,172.7 112.5,189.8 118.5,204.7 125.7,220.0 132.9,232.9 140.1,243.7 143.7,248.5 148.5,254.2 152.1,258.1 157.0,262.8 165.4,269.7 170.2,273.0 175.0,275.9 179.8,278.5 185.8,281.2 190.6,283.1 196.6,285.1 205.1,287.2 214.7,289.0 224.3,290.2 233.9,290.8 244.7,291.0 256.8,290.7 268.8,290.0 283.2,288.8 302.4,286.6 326.5,283.4 446.7,265.4 518.9,255.5 557.4,250.7 597.0,246.1 637.9,241.7 680.0,237.5" class="solid-2-nacl-pair-energy-sink" style="stroke-width:2.6;stroke-linejoin:round"/>
   <polyline points="200.0,287.4 210.8,288.9 221.6,290.1 232.3,290.7 243.1,291.0 253.9,290.8 264.7,290.2 277.2,288.9 288.0,287.4" class="solid-2-nacl-pair-energy-sred" style="stroke-width:1.4;stroke-linejoin:round"/>
   <circle cx="244.0" cy="291.0" r="5.0" class="solid-2-nacl-pair-energy-fink" style="stroke:var(--fig-paper);stroke-width:1.2"/>
-  <text x="254.0" y="313.0" class="solid-2-nacl-pair-energy-tink solid-2-nacl-pair-energy-halo" style="font-size:13px" text-anchor="start">최소 E(R₀): 격자 에너지</text>
+  <text x="88.0" y="323.3" class="solid-2-nacl-pair-energy-tink solid-2-nacl-pair-energy-halo" style="font-size:13px" text-anchor="start">최소 E(R₀) → 격자 에너지</text>
+  <line x1="180.0" y1="316.6" x2="239.0" y2="295.0" class="solid-2-nacl-pair-energy-sink" style="stroke-width:0.8"/>
   <line x1="244.0" y1="291.0" x2="244.0" y2="140.2" class="solid-2-nacl-pair-energy-smuted" style="stroke-width:1;stroke-dasharray:3 3"/>
-  <text x="244.0" y="132.2" class="solid-2-nacl-pair-energy-tink solid-2-nacl-pair-energy-halo" style="font-size:13px" text-anchor="middle">R₀ = 2.82 Å</text>
-  <text x="292.0" y="281.4" class="solid-2-nacl-pair-energy-tred solid-2-nacl-pair-energy-halo" style="font-size:13px" text-anchor="start">곡률 ∝ (n − 1)</text>
+  <text x="250.0" y="165.4" class="solid-2-nacl-pair-energy-tink solid-2-nacl-pair-energy-halo" style="font-size:13px" text-anchor="start">R₀ = 2.82 Å</text>
+  <text x="276.0" y="323.3" class="solid-2-nacl-pair-energy-tred solid-2-nacl-pair-energy-halo" style="font-size:13px" text-anchor="start">곡률 ∝ (n − 1)</text>
   <text x="340.0" y="58.9" class="solid-2-nacl-pair-energy-tamber solid-2-nacl-pair-energy-halo" style="font-size:14px" text-anchor="start">반발 C/Rⁿ</text>
-  <text x="460.0" y="279.8" class="solid-2-nacl-pair-energy-tblue solid-2-nacl-pair-energy-halo" style="font-size:14px" text-anchor="start">쿨롱 −αk/R</text>
+  <text x="460.0" y="285.6" class="solid-2-nacl-pair-energy-tblue solid-2-nacl-pair-energy-halo" style="font-size:14px" text-anchor="start">쿨롱 −αk/R</text>
   <text x="480.0" y="225.5" class="solid-2-nacl-pair-energy-tink solid-2-nacl-pair-energy-halo" style="font-size:14px" text-anchor="start">합 E(R)</text>
 </svg>

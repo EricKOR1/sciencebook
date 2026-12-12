@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="t-solid-4-hall-geometry d-solid-4-hall-geometry">
+  <title id="t-solid-4-hall-geometry">그림 고체물리학 4-3 홀 효과의 측정 배치와 쌓인 전하</title>
+  <desc id="d-solid-4-hall-geometry">얇은 금속 막대(길이 x, 너비 y, 두께 t 는 z 방향)에 전류 I 를 +x 방향으로 흘리고 자기장 B 를 +z 방향으로 건다. 전자는 −x 방향으로 움직이므로 로런츠 힘 −e v×B 가 −y 방향(앞면 쪽)을 향한다. 그래서 앞면(−y)에 음전하, 뒷면(+y)에 양전하가 쌓이고, 이 전하가 만든 홀 전기장 E_y 는 −y 방향이다(E_y = −BJ_x/ne &lt; 0, R_H &lt; 0). 두 옆면 사이의 전압계가 홀 전압 V_H 를, 막대 양 끝 단자가 세로 전압 V_x 를 잰다.</desc>
+  <style>
+    .solid-4-hall-geometry-sink{fill:none;stroke:var(--fig-ink)}
+    .solid-4-hall-geometry-fink{fill:var(--fig-ink);stroke:none}
+    .solid-4-hall-geometry-tink{fill:var(--fig-ink)}
+    .solid-4-hall-geometry-smuted{fill:none;stroke:var(--fig-muted)}
+    .solid-4-hall-geometry-fmuted{fill:var(--fig-muted);stroke:none}
+    .solid-4-hall-geometry-tmuted{fill:var(--fig-muted)}
+    .solid-4-hall-geometry-sline{fill:none;stroke:var(--fig-line)}
+    .solid-4-hall-geometry-fline{fill:var(--fig-line);stroke:none}
+    .solid-4-hall-geometry-tline{fill:var(--fig-line)}
+    .solid-4-hall-geometry-sblue{fill:none;stroke:var(--fig-blue)}
+    .solid-4-hall-geometry-fblue{fill:var(--fig-blue);stroke:none}
+    .solid-4-hall-geometry-tblue{fill:var(--fig-blue)}
+    .solid-4-hall-geometry-sred{fill:none;stroke:var(--fig-red)}
+    .solid-4-hall-geometry-fred{fill:var(--fig-red);stroke:none}
+    .solid-4-hall-geometry-tred{fill:var(--fig-red)}
+    .solid-4-hall-geometry-sgreen{fill:none;stroke:var(--fig-green)}
+    .solid-4-hall-geometry-fgreen{fill:var(--fig-green);stroke:none}
+    .solid-4-hall-geometry-tgreen{fill:var(--fig-green)}
+    .solid-4-hall-geometry-samber{fill:none;stroke:var(--fig-amber)}
+    .solid-4-hall-geometry-famber{fill:var(--fig-amber);stroke:none}
+    .solid-4-hall-geometry-tamber{fill:var(--fig-amber)}
+    .solid-4-hall-geometry-sviolet{fill:none;stroke:var(--fig-violet)}
+    .solid-4-hall-geometry-fviolet{fill:var(--fig-violet);stroke:none}
+    .solid-4-hall-geometry-tviolet{fill:var(--fig-violet)}
+    .solid-4-hall-geometry-steal{fill:none;stroke:var(--fig-teal)}
+    .solid-4-hall-geometry-fteal{fill:var(--fig-teal);stroke:none}
+    .solid-4-hall-geometry-tteal{fill:var(--fig-teal)}
+    .solid-4-hall-geometry-saccent{fill:none;stroke:var(--fig-accent)}
+    .solid-4-hall-geometry-faccent{fill:var(--fig-accent);stroke:none}
+    .solid-4-hall-geometry-taccent{fill:var(--fig-accent)}
+    .solid-4-hall-geometry-spaper{fill:none;stroke:var(--fig-paper)}
+    .solid-4-hall-geometry-fpaper{fill:var(--fig-paper);stroke:none}
+    .solid-4-hall-geometry-tpaper{fill:var(--fig-paper)}
+    .solid-4-hall-geometry-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .solid-4-hall-geometry-fsred{fill:var(--fig-soft-red);stroke:none}
+    .solid-4-hall-geometry-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .solid-4-hall-geometry-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .solid-4-hall-geometry-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .solid-4-hall-geometry-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .solid-4-hall-geometry-fpaper{fill:var(--fig-paper)}
+    .solid-4-hall-geometry-fpanel{fill:var(--fig-panel)}
+    .solid-4-hall-geometry-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .solid-4-hall-geometry-it{font-style:italic}
+    .solid-4-hall-geometry-b{font-weight:600}
+  </style>
+  <polygon points="70.0,221.4 486.0,221.4 549.1,182.0 133.1,182.0" class="solid-4-hall-geometry-fsamber"/>
+  <polygon points="70.0,250.0 486.0,250.0 486.0,221.4 70.0,221.4" class="solid-4-hall-geometry-fsamber"/>
+  <polygon points="486.0,250.0 549.1,210.6 549.1,182.0 486.0,221.4" class="solid-4-hall-geometry-fsamber" style="opacity:0.7"/>
+  <polygon points="70.0,221.4 486.0,221.4 549.1,182.0 133.1,182.0" class="solid-4-hall-geometry-sink" style="stroke-width:1.3;stroke-linejoin:round"/>
+  <polygon points="70.0,250.0 486.0,250.0 486.0,221.4 70.0,221.4" class="solid-4-hall-geometry-sink" style="stroke-width:1.3;stroke-linejoin:round"/>
+  <polygon points="486.0,250.0 549.1,210.6 549.1,182.0 486.0,221.4" class="solid-4-hall-geometry-sink" style="stroke-width:1.3;stroke-linejoin:round"/>
+  <line x1="56.0" y1="235.7" x2="56.0" y2="226.4" class="solid-4-hall-geometry-sink" style="stroke-width:1.1"/>
+  <polygon points="56.0,221.4 58.8,227.4 53.2,227.4" class="solid-4-hall-geometry-fink"/>
+  <line x1="56.0" y1="235.7" x2="56.0" y2="245.0" class="solid-4-hall-geometry-sink" style="stroke-width:1.1"/>
+  <polygon points="56.0,250.0 53.2,244.0 58.8,244.0" class="solid-4-hall-geometry-fink"/>
+  <text x="48.0" y="240.7" class="solid-4-hall-geometry-tink solid-4-hall-geometry-it" style="font-size:16px" text-anchor="end">t</text>
+  <line x1="101.2" y1="278.6" x2="207.6" y2="278.6" class="solid-4-hall-geometry-sred" style="stroke-width:2.4"/>
+  <polygon points="215.6,278.6 206.6,282.8 206.6,274.4" class="solid-4-hall-geometry-fred"/>
+  <text x="223.6" y="283.6" class="solid-4-hall-geometry-tred solid-4-hall-geometry-it" style="font-size:17px" text-anchor="start">I</text>
+  <line x1="154.6" y1="203.0" x2="154.6" y2="137.2" class="solid-4-hall-geometry-sviolet" style="stroke-width:1.5"/>
+  <polygon points="154.6,130.2 158.2,138.2 151.0,138.2" class="solid-4-hall-geometry-fviolet"/>
+  <line x1="183.7" y1="184.8" x2="183.7" y2="119.0" class="solid-4-hall-geometry-sviolet" style="stroke-width:1.5"/>
+  <polygon points="183.7,112.0 187.3,120.0 180.1,120.0" class="solid-4-hall-geometry-fviolet"/>
+  <line x1="243.0" y1="203.0" x2="243.0" y2="137.2" class="solid-4-hall-geometry-sviolet" style="stroke-width:1.5"/>
+  <polygon points="243.0,130.2 246.6,138.2 239.4,138.2" class="solid-4-hall-geometry-fviolet"/>
+  <line x1="272.1" y1="184.8" x2="272.1" y2="119.0" class="solid-4-hall-geometry-sviolet" style="stroke-width:1.5"/>
+  <polygon points="272.1,112.0 275.7,120.0 268.5,120.0" class="solid-4-hall-geometry-fviolet"/>
+  <line x1="331.4" y1="203.0" x2="331.4" y2="137.2" class="solid-4-hall-geometry-sviolet" style="stroke-width:1.5"/>
+  <polygon points="331.4,130.2 335.0,138.2 327.8,138.2" class="solid-4-hall-geometry-fviolet"/>
+  <line x1="360.5" y1="184.8" x2="360.5" y2="119.0" class="solid-4-hall-geometry-sviolet" style="stroke-width:1.5"/>
+  <polygon points="360.5,112.0 364.1,120.0 356.9,120.0" class="solid-4-hall-geometry-fviolet"/>
+  <line x1="419.8" y1="203.0" x2="419.8" y2="137.2" class="solid-4-hall-geometry-sviolet" style="stroke-width:1.5"/>
+  <polygon points="419.8,130.2 423.4,138.2 416.2,138.2" class="solid-4-hall-geometry-fviolet"/>
+  <line x1="448.9" y1="184.8" x2="448.9" y2="119.0" class="solid-4-hall-geometry-sviolet" style="stroke-width:1.5"/>
+  <polygon points="448.9,112.0 452.5,120.0 445.3,120.0" class="solid-4-hall-geometry-fviolet"/>
+  <text x="458.9" y="118.0" class="solid-4-hall-geometry-tviolet" style="font-size:16px" text-anchor="start"><tspan style="font-weight:700">B</tspan></text>
+  <text x="158.9" y="190.3" class="solid-4-hall-geometry-tred solid-4-hall-geometry-b" style="font-size:16px" text-anchor="middle">+</text>
+  <text x="203.1" y="190.3" class="solid-4-hall-geometry-tred solid-4-hall-geometry-b" style="font-size:16px" text-anchor="middle">+</text>
+  <text x="247.3" y="190.3" class="solid-4-hall-geometry-tred solid-4-hall-geometry-b" style="font-size:16px" text-anchor="middle">+</text>
+  <text x="291.5" y="190.3" class="solid-4-hall-geometry-tred solid-4-hall-geometry-b" style="font-size:16px" text-anchor="middle">+</text>
+  <text x="335.7" y="190.3" class="solid-4-hall-geometry-tred solid-4-hall-geometry-b" style="font-size:16px" text-anchor="middle">+</text>
+  <text x="379.9" y="190.3" class="solid-4-hall-geometry-tred solid-4-hall-geometry-b" style="font-size:16px" text-anchor="middle">+</text>
+  <text x="424.1" y="190.3" class="solid-4-hall-geometry-tred solid-4-hall-geometry-b" style="font-size:16px" text-anchor="middle">+</text>
+  <text x="468.3" y="190.3" class="solid-4-hall-geometry-tred solid-4-hall-geometry-b" style="font-size:16px" text-anchor="middle">+</text>
+  <text x="512.5" y="190.3" class="solid-4-hall-geometry-tred solid-4-hall-geometry-b" style="font-size:16px" text-anchor="middle">+</text>
+  <text x="101.2" y="240.7" class="solid-4-hall-geometry-tblue solid-4-hall-geometry-b" style="font-size:16px" text-anchor="middle">−</text>
+  <text x="145.4" y="240.7" class="solid-4-hall-geometry-tblue solid-4-hall-geometry-b" style="font-size:16px" text-anchor="middle">−</text>
+  <text x="189.6" y="240.7" class="solid-4-hall-geometry-tblue solid-4-hall-geometry-b" style="font-size:16px" text-anchor="middle">−</text>
+  <text x="233.8" y="240.7" class="solid-4-hall-geometry-tblue solid-4-hall-geometry-b" style="font-size:16px" text-anchor="middle">−</text>
+  <text x="278.0" y="240.7" class="solid-4-hall-geometry-tblue solid-4-hall-geometry-b" style="font-size:16px" text-anchor="middle">−</text>
+  <text x="322.2" y="240.7" class="solid-4-hall-geometry-tblue solid-4-hall-geometry-b" style="font-size:16px" text-anchor="middle">−</text>
+  <text x="366.4" y="240.7" class="solid-4-hall-geometry-tblue solid-4-hall-geometry-b" style="font-size:16px" text-anchor="middle">−</text>
+  <text x="410.6" y="240.7" class="solid-4-hall-geometry-tblue solid-4-hall-geometry-b" style="font-size:16px" text-anchor="middle">−</text>
+  <text x="454.8" y="240.7" class="solid-4-hall-geometry-tblue solid-4-hall-geometry-b" style="font-size:16px" text-anchor="middle">−</text>
+  <line x1="373.1" y1="200.9" x2="312.5" y2="200.9" class="solid-4-hall-geometry-sblue" style="stroke-width:1.8"/>
+  <polygon points="305.5,200.9 313.5,197.3 313.5,204.5" class="solid-4-hall-geometry-fblue"/>
+  <text x="301.5" y="192.9" class="solid-4-hall-geometry-tblue" style="font-size:15px" text-anchor="end"><tspan style="font-weight:700">v</tspan></text>
+  <line x1="373.1" y1="200.9" x2="353.6" y2="213.1" class="solid-4-hall-geometry-sgreen" style="stroke-width:2.0"/>
+  <polygon points="347.7,216.9 352.4,209.4 356.5,215.8" class="solid-4-hall-geometry-fgreen"/>
+  <text x="355.7" y="230.9" class="solid-4-hall-geometry-tgreen" style="font-size:15px" text-anchor="start">−e<tspan style="font-weight:700">v</tspan>×<tspan style="font-weight:700">B</tspan></text>
+  <circle cx="373.1" cy="200.9" r="5.5" class="solid-4-hall-geometry-fblue" style="stroke:none"/>
+  <text x="382.1" y="194.9" class="solid-4-hall-geometry-tblue" style="font-size:14px" text-anchor="start">e⁻</text>
+  <line x1="246.9" y1="188.8" x2="210.1" y2="211.9" class="solid-4-hall-geometry-samber" style="stroke-width:2.4"/>
+  <polygon points="203.3,216.1 208.7,207.8 213.1,214.9" class="solid-4-hall-geometry-famber"/>
+  <text x="195.3" y="218.1" class="solid-4-hall-geometry-tamber solid-4-hall-geometry-halo" style="font-size:16px" text-anchor="end">E<tspan dy="5" style="font-size:11px">y</tspan><tspan dy="-5">​</tspan></text>
+  <circle cx="278.0" cy="235.7" r="3.0" class="solid-4-hall-geometry-fink" style="stroke:none"/>
+  <circle cx="341.1" cy="182.0" r="3.0" class="solid-4-hall-geometry-fink" style="stroke:none"/>
+  <polyline points="278.0,235.7 278.0,316.0 294.0,316.0" class="solid-4-hall-geometry-sink" style="stroke-width:1.1;stroke-linejoin:round"/>
+  <polyline points="341.1,182.0 341.1,166.0 491.1,166.0 491.1,330.0 324.0,330.0" class="solid-4-hall-geometry-sink" style="stroke-width:1.1;stroke-linejoin:round"/>
+  <circle cx="308.0" cy="324.0" r="15.0" class="solid-4-hall-geometry-fpaper" style="stroke:var(--fig-ink);stroke-width:1.4"/>
+  <text x="308.0" y="329.0" class="solid-4-hall-geometry-tink solid-4-hall-geometry-b" style="font-size:15px" text-anchor="middle">V</text>
+  <text x="284.0" y="332.0" class="solid-4-hall-geometry-tink" style="font-size:15px" text-anchor="end">V<tspan dy="4" style="font-size:10px">H</tspan><tspan dy="-4">​</tspan></text>
+  <circle cx="114.5" cy="201.7" r="3.0" class="solid-4-hall-geometry-fink" style="stroke:none"/>
+  <circle cx="504.5" cy="201.7" r="3.0" class="solid-4-hall-geometry-fink" style="stroke:none"/>
+  <polyline points="114.5,201.7 114.5,40.0 504.5,40.0 504.5,201.7" class="solid-4-hall-geometry-smuted" style="stroke-width:1.1;stroke-linejoin:round;stroke-dasharray:4 3"/>
+  <circle cx="309.5" cy="40.0" r="14.0" class="solid-4-hall-geometry-fpaper" style="stroke:var(--fig-muted);stroke-width:1.3"/>
+  <text x="309.5" y="45.0" class="solid-4-hall-geometry-tmuted solid-4-hall-geometry-b" style="font-size:14px" text-anchor="middle">V</text>
+  <text x="331.5" y="45.0" class="solid-4-hall-geometry-tmuted" style="font-size:15px" text-anchor="start">V<tspan dy="4" style="font-size:10px">x</tspan><tspan dy="-4">​</tspan></text>
+  <line x1="600.0" y1="330.0" x2="644.0" y2="330.0" class="solid-4-hall-geometry-sink" style="stroke-width:1.3"/>
+  <polygon points="650.0,330.0 643.0,333.2 643.0,326.8" class="solid-4-hall-geometry-fink"/>
+  <text x="656.0" y="335.0" class="solid-4-hall-geometry-tink solid-4-hall-geometry-it" style="font-size:15px" text-anchor="start">x</text>
+  <line x1="600.0" y1="330.0" x2="637.3" y2="306.7" class="solid-4-hall-geometry-sink" style="stroke-width:1.3"/>
+  <polygon points="642.4,303.5 638.2,309.9 634.8,304.5" class="solid-4-hall-geometry-fink"/>
+  <text x="646.0" y="298.0" class="solid-4-hall-geometry-tink solid-4-hall-geometry-it" style="font-size:15px" text-anchor="start">y</text>
+  <line x1="600.0" y1="330.0" x2="600.0" y2="290.0" class="solid-4-hall-geometry-sink" style="stroke-width:1.3"/>
+  <polygon points="600.0,284.0 603.2,291.0 596.8,291.0" class="solid-4-hall-geometry-fink"/>
+  <text x="596.0" y="278.0" class="solid-4-hall-geometry-tink solid-4-hall-geometry-it" style="font-size:15px" text-anchor="end">z</text>
+  <text x="560.0" y="70.0" class="solid-4-hall-geometry-tred" style="font-size:14px" text-anchor="start">뒷면(+y): 양전하</text>
+  <text x="560.0" y="90.0" class="solid-4-hall-geometry-tblue" style="font-size:14px" text-anchor="start">앞면(−y): 음전하</text>
+</svg>

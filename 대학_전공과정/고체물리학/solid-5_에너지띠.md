@@ -36,11 +36,7 @@
 
 ## 🗺️ 단원 들어가기
 
-앞 단원 「금속의 자유 전자 모형」은 이온을 지우고 전자 기체만 남겨 금속의 많은 성질을 맞혔다. 그러나 세 가지 질문이 남았다. 첫째, 상온의 구리에서 전자는 원자 수십 개를, 액체 헬륨 온도의 순수한 구리에서는 원자 수만 개를 지나도록 부딪히지 않는다. 이온이 빽빽하게 늘어선 결정 속에서 어떻게 그럴 수 있는가? 둘째, 베릴륨과 센 자기장 속의 알루미늄은 홀 계수가 **양수**이다. 전류를 나르는 것이 음전하 전자뿐인데 어떻게 양의 운반자처럼 보이는가? 셋째, 다이아몬드와 구리는 둘 다 원자가 전자를 내놓은 결정인데, 하나는 $10^{20}$ 배 넘게 전기를 못 통한다. 자유 전자 모형은 절연체의 존재 자체를 설명하지 못한다.
-
-세 질문의 답은 하나이다. 결정 속 전자는 **주기 퍼텐셜** 속을 움직이고, 그 고유 상태는 흩어지지 않는 블로흐 파동이며, 에너지는 허용된 **띠**와 금지된 **띠틈**으로 나뉜다. 띠가 어떻게 채워지는지가 금속과 절연체를 가르고, 띠의 휘어진 모양이 전자에게 음수일 수도 있는 **유효 질량**을 준다. 꽉 찬 띠에서 전자 하나가 빠진 자리는 양의 전하와 양의 질량을 가진 **양공**처럼 움직인다.
-
-이 단원은 띠를 두 극한에서 만든다. 퍼텐셜이 약하면 자유 전자의 포물선이 영역 경계에서 갈라지고(거의 자유로운 전자), 원자 오비탈이 단단히 묶여 있으면 고립 준위가 이웃과의 터널링으로 넓어진다(꽉 묶음). 실제 고체는 그 사이 어딘가에 있지만, 두 극한이 주는 그림은 놀랄 만큼 쓸모가 많다. 이어서 띠 속 전자가 전기장·자기장에서 어떻게 움직이는지(준고전 동역학) 보고, 그 운동을 이용해 띠 구조와 페르미 면을 **실험으로 재는** 방법으로 마무리한다.
+앞 단원 「금속의 자유 전자 모형」은 이온을 지우고 전자 기체만 남겨 금속의 많은 성질을 맞혔다. 그러나 세 가지 질문이 남았다. 첫째, 상온의 구리에서 전자는 원자 수십 개를, 액체 헬륨 온도의 순수한 구리에서는 원자 수만 개를 지나도록 부딪히지 않는다. 이온이 빽빽하게 늘어선 결정 속에서 어떻게 그럴 수 있는가? 둘째, 베릴륨과 센 자기장 속의 알루미늄은 홀 계수가 **양수**이다. 전류를 나르는 것이 음전하 전자뿐인데 어떻게 양의 운반자처럼 보이는가? 셋째, 다이아몬드와 구리는 둘 다 원자가 전자를 내놓은 결정인데, 하나는 $10^{20}$ 배 넘게 전기를 못 통한다. 자유 전자 모형은 절연체의 존재 자체를 설명하지 못한다. 세 질문의 답은 하나이다. 결정 속 전자는 **주기 퍼텐셜** 속을 움직이고, 그 고유 상태는 흩어지지 않는 블로흐 파동이며, 에너지는 허용된 **띠**와 금지된 **띠틈**으로 나뉜다. 띠가 어떻게 채워지는지가 금속과 절연체를 가르고, 띠의 휘어진 모양이 전자에게 음수일 수도 있는 **유효 질량**을 준다. 꽉 찬 띠에서 전자 하나가 빠진 자리는 양의 전하와 양의 질량을 가진 **양공**처럼 움직인다. 이 단원은 띠를 두 극한에서 만든다. 퍼텐셜이 약하면 자유 전자의 포물선이 영역 경계에서 갈라지고(거의 자유로운 전자), 원자 오비탈이 단단히 묶여 있으면 고립 준위가 이웃과의 터널링으로 넓어진다(꽉 묶음). 실제 고체는 그 사이 어딘가에 있지만, 두 극한이 주는 그림은 놀랄 만큼 쓸모가 많다. 이어서 띠 속 전자가 전기장·자기장에서 어떻게 움직이는지(준고전 동역학) 보고, 그 운동을 이용해 띠 구조와 페르미 면을 **실험으로 재는** 방법으로 마무리한다.
 
 ```mermaid
 flowchart LR
@@ -110,7 +106,10 @@ flowchart LR
 수학 도구 「푸리에 해석」의 푸리에 급수와 「결정 구조와 역격자」 디딤돌 2를 그대로 쓴다. 격자 주기를 가진 함수는 역격자 벡터 $\mathbf{G}$ 의 평면파로만 전개된다.
 
 $$
-U(\mathbf{r}) = \sum_\mathbf{G} U_\mathbf{G}\,e^{i\mathbf{G}\cdot\mathbf{r}}, \qquad U_\mathbf{G} = \frac{1}{V_c}\int_\text{세포} U(\mathbf{r})\,e^{-i\mathbf{G}\cdot\mathbf{r}}\,dV
+\begin{aligned}
+U(\mathbf{r}) &= \sum_\mathbf{G} U_\mathbf{G}\,e^{i\mathbf{G}\cdot\mathbf{r}},\\
+U_\mathbf{G} &= \frac{1}{V_c}\int_\text{세포} U(\mathbf{r})\,e^{-i\mathbf{G}\cdot\mathbf{r}}\,dV
+\end{aligned}
 $$
 
 $U$ 가 실수이면 $U_{-\mathbf{G}} = U_\mathbf{G}^*$ 이고, 결정에 반전 대칭이 있으면 $U_\mathbf{G}$ 는 실수이다. 평균값 $U_0$ 은 에너지의 기준을 옮길 뿐이므로 보통 0으로 놓는다.
@@ -157,9 +156,7 @@ $a = 2.00\ \mathrm{eV}$, $b = 2.10\ \mathrm{eV}$, $\lvert c\rvert = 0.30\ \mathr
 
 ### 디딤돌 4. 등에너지선과 기울기, 넓이의 미분
 
-$\mathbf{k}$ 공간에서 $\varepsilon(\mathbf{k}) = $ 일정인 곡선(3차원에서는 곡면)을 **등에너지선**이라 한다. 수학 도구 「다변수 미분」에서 본 대로 기울기 $\nabla_\mathbf{k}\varepsilon$ 는 등에너지선에 **수직**이고 에너지가 커지는 쪽을 향한다. ⑨에서 이것이 전자의 속도 방향이 된다.
-
-2차원에서 등에너지선 $\varepsilon$ 이 둘러싼 넓이를 $A(\varepsilon)$ 라 하자. 에너지를 $d\varepsilon$ 만큼 올리면 곡선은 각 점에서 수직으로 $d\varepsilon/\lvert\nabla_\mathbf{k}\varepsilon\rvert$ 만큼 밀려나므로
+$\mathbf{k}$ 공간에서 $\varepsilon(\mathbf{k}) = $ 일정인 곡선(3차원에서는 곡면)을 **등에너지선**이라 한다. 수학 도구 「다변수 미분」에서 본 대로 기울기 $\nabla_\mathbf{k}\varepsilon$ 는 등에너지선에 **수직**이고 에너지가 커지는 쪽을 향한다. ⑨에서 이것이 전자의 속도 방향이 된다. 2차원에서 등에너지선 $\varepsilon$ 이 둘러싼 넓이를 $A(\varepsilon)$ 라 하자. 에너지를 $d\varepsilon$ 만큼 올리면 곡선은 각 점에서 수직으로 $d\varepsilon/\lvert\nabla_\mathbf{k}\varepsilon\rvert$ 만큼 밀려나므로
 
 $$
 \frac{dA}{d\varepsilon} = \oint \frac{dk}{\lvert\nabla_\mathbf{k}\varepsilon\rvert}
@@ -186,7 +183,10 @@ $\varepsilon = \hbar^2k^2/2m_e$ 에서 $dA/d\varepsilon$ 을 두 방법으로 �
 > [!IMPORTANT]
 > **블로흐 정리** 주기 퍼텐셜 속 한 전자의 에너지 고유 상태는 띠 번호 $n$ 과 파수 벡터 $\mathbf{k}$ 로 이름 붙일 수 있고
 > $$
-> \psi_{n\mathbf{k}}(\mathbf{r}) = e^{i\mathbf{k}\cdot\mathbf{r}}\,u_{n\mathbf{k}}(\mathbf{r}),\qquad u_{n\mathbf{k}}(\mathbf{r} + \mathbf{R}) = u_{n\mathbf{k}}(\mathbf{r})
+> \begin{aligned}
+> \psi_{n\mathbf{k}}(\mathbf{r}) &= e^{i\mathbf{k}\cdot\mathbf{r}}\,u_{n\mathbf{k}}(\mathbf{r}),\\
+> u_{n\mathbf{k}}(\mathbf{r} + \mathbf{R}) &= u_{n\mathbf{k}}(\mathbf{r})
+> \end{aligned}
 > $$
 > 이다. 같은 말로 $\psi_{n\mathbf{k}}(\mathbf{r} + \mathbf{R}) = e^{i\mathbf{k}\cdot\mathbf{R}}\psi_{n\mathbf{k}}(\mathbf{r})$.
 
@@ -226,10 +226,10 @@ $$
 이다. 허용되는 $\mathbf{k}$ 한 점이 차지하는 부피는 $(2\pi)^3/V$ ($V$ 는 결정의 부피)이고, 첫째 영역의 부피는 $(2\pi)^3/V_c$ 이므로 영역 안에는 정확히 $V/V_c = N$ 개의 $\mathbf{k}$ 가 있다. 스핀 두 방향을 넣으면
 
 $$
-\text{띠 하나에 들어가는 전자 수} = 2N \quad (\text{기본 단위 세포당 2개})
+\text{띠 하나의 전자 자리} = 2N
 $$
 
-이다. 이 '세포당 2개'가 ⑦의 띠 채움 규칙의 바탕이다.
+(기본 단위 세포당 2개)이다. 이 '세포당 2개'가 ⑦의 띠 채움 규칙의 바탕이다.
 
 #### 예제 1 — 나트륨의 $\mathbf{k}$ 점과 페르미 구
 
@@ -294,21 +294,18 @@ $$
 $$
 \begin{aligned}
 &\sum_\mathbf{G}\varepsilon^0_{\mathbf{k} - \mathbf{G}}C_{\mathbf{k} - \mathbf{G}}e^{i(\mathbf{k} - \mathbf{G})\cdot\mathbf{r}}\\
-&\quad + \sum_{\mathbf{G}, \mathbf{G}'}U_{\mathbf{G}'}C_{\mathbf{k} - \mathbf{G}}e^{i(\mathbf{k} - \mathbf{G} + \mathbf{G}')\cdot\mathbf{r}} = \varepsilon\sum_\mathbf{G}C_{\mathbf{k} - \mathbf{G}}e^{i(\mathbf{k} - \mathbf{G})\cdot\mathbf{r}}
+&\quad + \sum_{\mathbf{G}, \mathbf{G}'}U_{\mathbf{G}'}C_{\mathbf{k} - \mathbf{G}}e^{i(\mathbf{k} - \mathbf{G} + \mathbf{G}')\cdot\mathbf{r}}\\
+&= \varepsilon\sum_\mathbf{G}C_{\mathbf{k} - \mathbf{G}}e^{i(\mathbf{k} - \mathbf{G})\cdot\mathbf{r}}
 \end{aligned}
 $$
 
-이다.
-
-**2단계 — 같은 평면파끼리 모은다.** 서로 다른 평면파는 일차 독립이므로 $e^{i(\mathbf{k} - \mathbf{G})\cdot\mathbf{r}}$ 의 계수가 양변에서 같아야 한다. 둘째 항에서 이 평면파는 $\mathbf{G}'' \equiv \mathbf{G} + \mathbf{G}'$ 인 항(이름을 바꿔 $C_{\mathbf{k} - \mathbf{G}''}$ 와 $U_{\mathbf{G}'' - \mathbf{G}}$)에서 나온다. 따라서
+이다. **2단계 — 같은 평면파끼리 모은다.** 서로 다른 평면파는 일차 독립이므로 $e^{i(\mathbf{k} - \mathbf{G})\cdot\mathbf{r}}$ 의 계수가 양변에서 같아야 한다. 둘째 항에서 이 평면파는 $\mathbf{G}'' \equiv \mathbf{G} + \mathbf{G}'$ 인 항(이름을 바꿔 $C_{\mathbf{k} - \mathbf{G}''}$ 와 $U_{\mathbf{G}'' - \mathbf{G}}$)에서 나온다. 따라서
 
 $$
 \boxed{\;\big(\varepsilon^0_{\mathbf{k} - \mathbf{G}} - \varepsilon\big)C_{\mathbf{k} - \mathbf{G}} + \sum_{\mathbf{G}'}U_{\mathbf{G}' - \mathbf{G}}\,C_{\mathbf{k} - \mathbf{G}'} = 0\;}
 $$
 
-이것을 **중심 방정식**(central equation)이라 한다. 모든 $\mathbf{G}$ 에 대해 하나씩 있는 연립 일차 방정식이며, 행렬로 쓰면 대각선에 자유 전자 에너지 $\varepsilon^0_{\mathbf{k} - \mathbf{G}}$, 비대각선에 퍼텐셜의 푸리에 성분이 놓인 에르미트 행렬의 고유값 문제이다.
-
-**3단계 — 무엇을 알려 주나.** 퍼텐셜은 $\mathbf{k}$ 를 역격자 벡터만큼 다른 평면파끼리만 섞는다. 그래서 $\mathbf{k}$ 마다 따로 풀 수 있고(이것이 블로흐 정리의 내용이다), 고유값이 여러 개 나와 띠 번호 $n$ 이 붙는다. $U_\mathbf{G}$ 가 작으면 대부분의 $\mathbf{k}$ 에서 섞임은 2차 효과(디딤돌 2의 $\lvert c\rvert^2/(a - b)$)에 그치고, **대각 원소 두 개가 같아지는 곳**에서만 1차 효과가 된다. 다음 소절에서 그곳을 푼다.
+이것을 **중심 방정식**(central equation)이라 한다. 모든 $\mathbf{G}$ 에 대해 하나씩 있는 연립 일차 방정식이며, 행렬로 쓰면 대각선에 자유 전자 에너지 $\varepsilon^0_{\mathbf{k} - \mathbf{G}}$, 비대각선에 퍼텐셜의 푸리에 성분이 놓인 에르미트 행렬의 고유값 문제이다. **3단계 — 무엇을 알려 주나.** 퍼텐셜은 $\mathbf{k}$ 를 역격자 벡터만큼 다른 평면파끼리만 섞는다. 그래서 $\mathbf{k}$ 마다 따로 풀 수 있고(이것이 블로흐 정리의 내용이다), 고유값이 여러 개 나와 띠 번호 $n$ 이 붙는다. $U_\mathbf{G}$ 가 작으면 대부분의 $\mathbf{k}$ 에서 섞임은 2차 효과(디딤돌 2의 $\lvert c\rvert^2/(a - b)$)에 그치고, **대각 원소 두 개가 같아지는 곳**에서만 1차 효과가 된다. 다음 소절에서 그곳을 푼다.
 
 > [!TIP]
 > 💡 **행렬의 크기** 실제 계산에서는 $\lvert\mathbf{k} - \mathbf{G}\rvert$ 가 작은 평면파 수십~수백 개로 행렬을 잘라 대각화한다(탐구 활동 A). 이온 심 근처에서 진동이 심한 실제 퍼텐셜은 평면파가 너무 많이 필요하므로, 연구에서는 이온 심의 효과를 부드러운 **유사 퍼텐셜**(pseudopotential)로 바꿔 쓴다. 단순 금속의 유사 퍼텐셜 성분이 1 eV 안팎으로 작다는 것이 거의 자유로운 전자 모형이 잘 맞는 근거이다.
@@ -350,9 +347,7 @@ $$
 \varepsilon_\pm(\mathbf{k}) = \frac{\varepsilon^0_\mathbf{k} + \varepsilon^0_{\mathbf{k} - \mathbf{G}}}{2} \pm \sqrt{\left(\frac{\varepsilon^0_\mathbf{k} - \varepsilon^0_{\mathbf{k} - \mathbf{G}}}{2}\right)^2 + \lvert U_\mathbf{G}\rvert^2}
 $$
 
-이다. 이것은 양자역학 「시간 무관 섭동 이론」 ⑤의 축퇴 섭동론 그 자체이다. 축퇴한 두 평면파 $\lvert\mathbf{k}\rangle$, $\lvert\mathbf{k} - \mathbf{G}\rangle$ 의 부분 공간에서 섭동 $U$ 의 행렬을 대각화하였다.
-
-**영역 경계 위에서**($\varepsilon^0_\mathbf{k} = \varepsilon^0_{\mathbf{k} - \mathbf{G}}$) 두 에너지는 $\varepsilon^0_\mathbf{k} \pm \lvert U_\mathbf{G}\rvert$ 이므로
+이다. 이것은 양자역학 「시간 무관 섭동 이론」 ⑤의 축퇴 섭동론 그 자체이다. 축퇴한 두 평면파 $\lvert\mathbf{k}\rangle$, $\lvert\mathbf{k} - \mathbf{G}\rangle$ 의 부분 공간에서 섭동 $U$ 의 행렬을 대각화하였다. **영역 경계 위에서**($\varepsilon^0_\mathbf{k} = \varepsilon^0_{\mathbf{k} - \mathbf{G}}$) 두 에너지는 $\varepsilon^0_\mathbf{k} \pm \lvert U_\mathbf{G}\rvert$ 이므로
 
 $$
 \boxed{\;E_g = 2\lvert U_\mathbf{G}\rvert\;}
@@ -424,7 +419,10 @@ $$
 $\lvert\psi_c\rvert^2 \propto \cos^2(\pi x/a)$ 는 이온 자리 $x = 0, \pm a, \dots$ 에 전하를 모으고, $\lvert\psi_s\rvert^2 \propto \sin^2(\pi x/a)$ 는 이온 사이 $x = \pm a/2, \dots$ 에 모은다. 퍼텐셜 $U(x) = 2U_G\cos(2\pi x/a)$ 의 기댓값을 구하면 ($\cos^2\theta\cos2\theta$ 의 한 주기 평균은 $\tfrac14$)
 
 $$
-\langle\psi_c\vert U\vert\psi_c\rangle = \frac{2}{a}\int_0^a 2U_G\cos^2\frac{\pi x}{a}\cos\frac{2\pi x}{a}\,dx = +U_G,\qquad \langle\psi_s\vert U\vert\psi_s\rangle = -U_G
+\begin{aligned}
+\langle\psi_c\vert U\vert\psi_c\rangle &= \frac{2}{a}\int_0^a 2U_G\cos^2\frac{\pi x}{a}\cos\frac{2\pi x}{a}\,dx\\
+&= +U_G,\qquad \langle\psi_s\vert U\vert\psi_s\rangle = -U_G
+\end{aligned}
 $$
 
 이다. 두 정상파의 운동 에너지는 똑같이 $E_1$ 이므로 에너지 차는 오직 **퍼텐셜 에너지의 차** $2\lvert U_G\rvert$ 이다. 이온이 전자를 끌어당기면($U_G < 0$, 디딤 예제 1) 이온 위에 전하를 모은 $\psi_c$ 가 $E_1 - \lvert U_G\rvert$ 로 아래 띠의 꼭대기가 되고, 이온 사이에 모은 $\psi_s$ 가 $E_1 + \lvert U_G\rvert$ 로 위 띠의 바닥이 된다. 진행파 $e^{\pm i\pi x/a}$ 는 전하를 고르게 퍼뜨려 퍼텐셜의 굴곡을 '평균'으로만 느끼지만, 경계에서는 그런 진행파가 정상 상태가 될 수 없고 둘 중 하나의 정상파여야 한다. 그 사이의 에너지에는 상태가 없다 — 이것이 띠틈이다.
@@ -521,8 +519,6 @@ $$
 | 꼭대기의 유효 질량 | $-\hbar^2/2ta^2$ | 음의 질량 |
 
 $t$ 는 이웃 오비탈의 겹침에 비례하므로 원자 사이 거리가 늘면 지수적으로 줄어든다. 원자가 멀면 띠가 좁아져 원자 준위로 돌아가고, 가까우면 띠가 넓어져 다른 오비탈에서 나온 띠와 겹치기 시작한다. 퍼진 $s$·$p$ 오비탈의 띠는 수~십수 eV 로 넓고, 이온 심 가까이 웅크린 $3d$ 오비탈의 띠는 수 eV, $4f$ 는 그보다 훨씬 좁다. 좁은 띠는 무거운 유효 질량을 뜻한다. 사슬 방향을 향한 $p$ 오비탈($p_\sigma$)은 이웃과 마주 보는 로브의 부호가 반대여서 $t < 0$ 이 되고, 띠가 뒤집혀 $k = \pi/a$ 가 바닥이 된다.
-
-<!-- 그림 요청: 원자 준위에서 띠로. 가로축 1/d (원자 사이 거리 d 의 역수, 오른쪽으로 갈수록 원자가 가까움), 세로축 에너지. 왼쪽 끝(원자가 멂)에 고립 준위 두 개: 아래 ε_s, 위 ε_p (각각 수평 짧은 선, "N 겹" 이름표). 오른쪽으로 가며 각 준위가 부채꼴로 넓어지는 띠(음영): s 띠는 너비 4t_s, p 띠는 더 빠르게 넓어져 어떤 거리 d* 에서 두 띠가 겹침. 실제 결정의 평형 거리 d₀ 를 세로 점선으로, d₀ 에서 띠 너비를 화살표로 표시. 아래에 작은 그림 두 개: k = 0 (모든 s 오비탈 같은 부호, ++++) 과 k = π/a (+−+−) 의 위상 배치. -->
 
 #### 휘켈 사슬과 같은 식이다
 
@@ -803,7 +799,10 @@ $$
 가속도는 $\dfrac{dv_i}{dt} = \dfrac{1}{\hbar}\sum_j\dfrac{\partial^2\varepsilon}{\partial k_i\partial k_j}\dfrac{dk_j}{dt}$ 이므로 $\hbar\,d\mathbf{k}/dt = \mathbf{F}$ 를 넣어
 
 $$
-\frac{dv_i}{dt} = \sum_j\big(M^{*-1}\big)_{ij}F_j,\qquad \big(M^{*-1}\big)_{ij} = \frac{1}{\hbar^2}\frac{\partial^2\varepsilon}{\partial k_i\,\partial k_j}
+\begin{aligned}
+\frac{dv_i}{dt} &= \sum_j\big(M^{*-1}\big)_{ij}F_j,\\
+\big(M^{*-1}\big)_{ij} &= \frac{1}{\hbar^2}\frac{\partial^2\varepsilon}{\partial k_i\,\partial k_j}
+\end{aligned}
 $$
 
 이다. $M^{*-1}$ 을 **역유효 질량 텐서**라 한다. 자유 전자에서는 $\delta_{ij}/m_e$ 로 돌아간다. 띠의 곡률이 방향마다 다르면 가속도가 힘과 다른 방향을 향할 수 있고, 곡률이 음수인 방향에서는 힘의 반대로 가속된다. 규소 전도띠의 골짜기는 회전 타원체여서 주축 방향 질량 $m_l$ 과 수직 방향 질량 $m_t$ 이 다르다(⑫).
@@ -843,7 +842,10 @@ $$
 띠의 모든 상태가 찼을 때 전류 밀도는 (스핀 2, 부피 $V$)
 
 $$
-\mathbf{j} = -\frac{2e}{V}\sum_{\mathbf{k}\in\text{영역}}\mathbf{v}(\mathbf{k}) = -2e\int_\text{영역}\frac{d^3k}{(2\pi)^3}\,\frac{1}{\hbar}\nabla_\mathbf{k}\varepsilon(\mathbf{k}) = 0
+\begin{aligned}
+\mathbf{j} &= -\frac{2e}{V}\sum_{\mathbf{k}\in\text{영역}}\mathbf{v}(\mathbf{k})\\
+&= -2e\int_\text{영역}\frac{d^3k}{(2\pi)^3}\,\frac{1}{\hbar}\nabla_\mathbf{k}\varepsilon(\mathbf{k}) = 0
+\end{aligned}
 $$
 
 이다. $\varepsilon(\mathbf{k})$ 는 역격자 주기 함수이므로 그 기울기를 한 주기(영역) 전체에서 적분하면 0이다(1차원이면 $\int_{-\pi/a}^{\pi/a}d\varepsilon = \varepsilon(\pi/a) - \varepsilon(-\pi/a) = 0$). 전기장을 걸어도 모든 $\mathbf{k}$ 가 함께 밀리며 영역 밖으로 나간 상태가 반대편으로 다시 들어오므로 '꽉 찬' 모습이 변하지 않는다. 절연체가 전류를 못 나르는 까닭이다.
@@ -975,9 +977,7 @@ $$
 
 #### $\mathbf{k}$ 공간의 궤도
 
-전기장 없이 자기장 $\mathbf{B} = B\hat{\mathbf{z}}$ 만 있으면 $\hbar\,d\mathbf{k}/dt = -e\mathbf{v}\times\mathbf{B}$ 이다. $d\mathbf{k}/dt$ 는 $\mathbf{B}$ 에도, $\mathbf{v} \propto \nabla_\mathbf{k}\varepsilon$ 에도 수직이므로 두 가지가 보존된다. $k_z$ 가 일정하고, $d\varepsilon/dt = \nabla_\mathbf{k}\varepsilon\cdot d\mathbf{k}/dt = 0$ 이므로 에너지가 일정하다. 따라서 전자는 **등에너지면과 $\mathbf{B}$ 에 수직한 평면이 만나는 곡선** 위를 돈다. 전자 궤도(안쪽이 낮은 에너지)와 양공 궤도(안쪽이 높은 에너지)는 도는 방향이 반대이다. 구리처럼 페르미 면이 이어진 금속에서는 주기 영역을 따라 끝없이 이어지는 **열린 궤도**도 생기며, 이것이 센 자기장에서 사라지지 않는 큰 자기 저항을 만든다.
-
-실공간 궤도는 운동 방정식의 $\mathbf{B}$ 에 수직한 성분 $\hbar\,d\mathbf{k}_\perp/dt = -e\,(d\mathbf{r}_\perp/dt)\times\mathbf{B}$ 를 적분하면 얻는다. $\hat{\mathbf{z}}$ 와 벡터곱을 하면
+전기장 없이 자기장 $\mathbf{B} = B\hat{\mathbf{z}}$ 만 있으면 $\hbar\,d\mathbf{k}/dt = -e\mathbf{v}\times\mathbf{B}$ 이다. $d\mathbf{k}/dt$ 는 $\mathbf{B}$ 에도, $\mathbf{v} \propto \nabla_\mathbf{k}\varepsilon$ 에도 수직이므로 두 가지가 보존된다. $k_z$ 가 일정하고, $d\varepsilon/dt = \nabla_\mathbf{k}\varepsilon\cdot d\mathbf{k}/dt = 0$ 이므로 에너지가 일정하다. 따라서 전자는 **등에너지면과 $\mathbf{B}$ 에 수직한 평면이 만나는 곡선** 위를 돈다. 전자 궤도(안쪽이 낮은 에너지)와 양공 궤도(안쪽이 높은 에너지)는 도는 방향이 반대이다. 구리처럼 페르미 면이 이어진 금속에서는 주기 영역을 따라 끝없이 이어지는 **열린 궤도**도 생기며, 이것이 센 자기장에서 사라지지 않는 큰 자기 저항을 만든다. 실공간 궤도는 운동 방정식의 $\mathbf{B}$ 에 수직한 성분 $\hbar\,d\mathbf{k}_\perp/dt = -e\,(d\mathbf{r}_\perp/dt)\times\mathbf{B}$ 를 적분하면 얻는다. $\hat{\mathbf{z}}$ 와 벡터곱을 하면
 
 $$
 \mathbf{r}_\perp(t) - \mathbf{r}_\perp(0) = -\frac{\hbar}{eB}\,\hat{\mathbf{z}}\times\big[\mathbf{k}(t) - \mathbf{k}(0)\big]
@@ -1028,7 +1028,8 @@ $$
 
 $$
 \begin{aligned}
-B_1 &= \frac{2\pi(24\times10^9)(0.19)(9.109\times10^{-31})}{1.602\times10^{-19}} = 0.163\ \mathrm{T},\\
+B_1 &= \frac{2\pi(24\times10^9)(0.19)(9.109\times10^{-31})}{1.602\times10^{-19}}\\
+&= 0.163\ \mathrm{T},\\
 B_2 &= 0.163\times\frac{0.418}{0.19} = 0.358\ \mathrm{T}
 \end{aligned}
 $$
@@ -1054,19 +1055,19 @@ $$
 
 #### 드하스–판알펜 진동
 
-순수한 금속을 수 K 로 식히고 센 자기장을 걸면, 자기화가 자기장의 역수 $1/B$ 에 대해 **주기적으로** 진동한다. 이것을 **드하스–판알펜 효과**(de Haas–van Alphen effect)라 한다. 원인은 궤도 운동의 양자화이다. 보어–조머펠트 양자화를 ⑫의 궤도에 적용하면, $\mathbf{k}$ 공간 궤도가 둘러쌀 수 있는 넓이는 띄엄띄엄한 값으로 제한된다(온사거의 결과).
+순수한 금속을 수 K 로 식히고 센 자기장을 걸면, 자기화가 자기장의 역수 $1/B$ 에 대해 **주기적으로** 진동한다. 이것을 **드하스–판알펜 효과**(de Haas–van Alphen effect)라 한다. 원인은 궤도 운동의 양자화이다. 보어–조머펠트 양자화를 ⑫의 궤도에 적용하면, $\mathbf{k}$ 공간 궤도가 둘러쌀 수 있는 넓이는 띄엄띄엄한 값으로 제한된다(온사거의 결과. $n = 0, 1, 2, \dots$, $\gamma$ 는 0과 1 사이의 상수).
 
 $$
-A_n = \left(n + \gamma\right)\frac{2\pi eB}{\hbar}\qquad(n = 0, 1, 2, \dots,\ \gamma\ \text{는 0과 1 사이의 상수})
+A_n = \left(n + \gamma\right)\frac{2\pi eB}{\hbar}
 $$
 
 자유 전자에서 이것은 자기장 속 전자의 양자화된 준위(란다우 준위, 「정자기학」 끝에서 이름만 소개)와 같은 내용이다. 허용된 상태들은 $\mathbf{B}$ 방향의 관(tube) 위에 놓이고, $B$ 가 커지면 관이 굵어진다. 관 하나가 페르미 면 밖으로 빠져나갈 때마다 자유 에너지가 출렁이는데, 이웃한 두 관이 같은 페르미 면 단면 $A_\mathrm{F}$ 를 지나는 조건 $A_\mathrm{F} = (n + \gamma)2\pi eB_n/\hbar = (n + 1 + \gamma)2\pi eB_{n+1}/\hbar$ 에서
 
 $$
-\boxed{\;\Delta\!\left(\frac{1}{B}\right) = \frac{2\pi e}{\hbar A_\text{ext}}\;},\qquad F \equiv \frac{\hbar A_\text{ext}}{2\pi e}\ (\text{진동수, 단위 T})
+\boxed{\;\Delta\!\left(\frac{1}{B}\right) = \frac{2\pi e}{\hbar A_\text{ext}} = \frac{1}{F}\;}
 $$
 
-를 얻는다. 페르미 면의 단면은 $k_z$ 마다 다르지만, 여러 단면에서 오는 진동은 위상이 달라 서로 지워지고 단면적이 $k_z$ 에 대해 **극값**(최대·최소)인 곳만 살아남는다. 그래서 측정되는 것은 자기장에 수직한 **극값 단면적** $A_\text{ext}$ 이다. 자기장 방향을 돌려 가며 $A_\text{ext}$ 를 재면 페르미 면의 모양을 3차원으로 재구성할 수 있다. 진폭이 온도에 따라 줄어드는 정도에서는 사이클로트론 질량 $m_c$ 도 얻는다. 진동이 보이려면 $\hbar\omega_c \gtrsim k_\mathrm{B}T$ (준위가 열로 흐려지지 않음)와 $\omega_c\tau \gtrsim 1$ (궤도를 한 바퀴 돎)이 필요하다. 저항에서 보이는 같은 진동을 **슈브니코프–드하스 효과**라 한다.
+를 얻는다. $F \equiv \hbar A_\text{ext}/2\pi e$ 를 진동의 **진동수**(단위 T)라 한다. 페르미 면의 단면은 $k_z$ 마다 다르지만, 여러 단면에서 오는 진동은 위상이 달라 서로 지워지고 단면적이 $k_z$ 에 대해 **극값**(최대·최소)인 곳만 살아남는다. 그래서 측정되는 것은 자기장에 수직한 **극값 단면적** $A_\text{ext}$ 이다. 자기장 방향을 돌려 가며 $A_\text{ext}$ 를 재면 페르미 면의 모양을 3차원으로 재구성할 수 있다. 진폭이 온도에 따라 줄어드는 정도에서는 사이클로트론 질량 $m_c$ 도 얻는다. 진동이 보이려면 $\hbar\omega_c \gtrsim k_\mathrm{B}T$ (준위가 열로 흐려지지 않음)와 $\omega_c\tau \gtrsim 1$ (궤도를 한 바퀴 돎)이 필요하다. 저항에서 보이는 같은 진동을 **슈브니코프–드하스 효과**라 한다.
 
 <!-- 그림 요청: 드하스–판알펜 효과의 원리. (왼쪽) k 공간에서 B(위쪽, k_z 방향)에 나란한 란다우 관 여러 개(동심 원기둥)와 페르미 구(반투명). 페르미 구의 적도(극값 단면, 최대)와 한 관이 막 페르미 면을 빠져나가는 자리를 강조. 구리라면 배(belly) 궤도와 목(neck) 궤도 두 극값 단면을 따로 표시. (오른쪽) 자기화 M 을 1/B 에 대해 그린 톱니 모양 진동, 주기 Δ(1/B) = 2πe/ħA_ext 를 화살표로. -->
 
@@ -1137,8 +1138,6 @@ $$
 | 전자 구조 계산 | 밀도 범함수 이론과 유사 퍼텐셜·평면파 계산, 준입자 보정 |
 | 위상 물질 | 베리 위상과 체른 수, 위상 절연체·바일 반금속(「초전도와 응집 물질의 새 주제」 맛보기의 다음 단계) |
 | 강한 상관 전자계 | 허버드 모형, 모트 전이, 무거운 페르미온, 고온 초전도 |
-| 반도체 나노 구조 | 초격자와 작은 띠, 양자 폭포 레이저, 테라헤르츠 블로흐 발진 |
-| 원자·광 물리 | 광격자의 띠 구조, 블로흐 진동을 이용한 정밀 측정, 양자 시뮬레이션 |
 
 ### 맛보기 ① 베리 곡률과 이상 속도
 
@@ -1176,7 +1175,6 @@ $$
 |---|---|---|
 | 반도체 소자 연구원 | 띠 구조·유효 질량을 고려한 채널 소재·변형 설계 | 물리학과, 전자공학과, 재료공학과 |
 | 계산 재료 과학자 | 밀도 범함수 계산으로 새 물질의 띠 구조·페르미 면 예측 | 물리학과, 화학과, 재료공학과 |
-| 방사광·분광 연구원 | 광전자 분광·양자 진동 측정 장비 운영과 해석 | 물리학과 |
 | 양자 기술 연구원 | 광격자 원자 시계·원자 간섭계·양자 시뮬레이터 | 물리학과 |
 
 ---
@@ -1204,8 +1202,7 @@ $$
 | −10 | | | | |
 
 **생각해 보기**
-1. 두 파동 근사의 틈 $2\lvert U\rvert$ 는 $\lvert U\rvert$ 가 $E_1$ 의 몇 배쯤일 때부터 어긋나는가? 어긋나는 까닭을 버린 평면파로 설명해 보자.
-2. 퍼텐셜이 아주 센 극한에서 띠가 좁아지는 모습을 '이웃 우물 사이의 터널링'으로 설명해 보자.
+1. 두 파동 근사의 틈 $2\lvert U\rvert$ 는 $\lvert U\rvert$ 가 $E_1$ 의 몇 배쯤일 때부터 어긋나는가? 버린 평면파로 설명하고, 퍼텐셜이 아주 센 극한에서 띠가 좁아지는 모습을 '이웃 우물 사이의 터널링'으로 설명해 보자.
 
 ### 활동 B. (계산 실습) 정사각 격자의 상태 밀도와 사이클로트론 질량
 
@@ -1223,8 +1220,7 @@ $$
 | $m_c/(\hbar^2/2ta^2)$ | | | | | | |
 
 **생각해 보기**
-1. 띠 바닥과 꼭대기 근처에서 $m_c$ 는 ⑥의 유효 질량과 맞는가?
-2. $\varepsilon \to 0$ 에서 $m_c$ 가 어떻게 되는가? 판 호브 특이점과 관련지어 설명해 보자.
+1. 띠 바닥과 꼭대기 근처에서 $m_c$ 는 ⑥의 유효 질량과 맞는가? $\varepsilon \to 0$ 에서 $m_c$ 가 어떻게 되는지 판 호브 특이점과 관련지어 설명해 보자.
 
 ---
 
