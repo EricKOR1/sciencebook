@@ -97,7 +97,7 @@ Sims.register('mj-two-level-schottky', {
       ctx.restore();
       // 범례
       ctx.font = '12px ' + Tk.fontBody; ctx.textAlign = 'left';
-      ser.forEach(function (s, i) { var lx = P3.x + 8, ly = P3.y + 16 + i * 17; ctx.strokeStyle = s[2]; ctx.lineWidth = 2.2; ctx.setLineDash(s[3]); ctx.beginPath(); ctx.moveTo(lx, ly - 4); ctx.lineTo(lx + 22, ly - 4); ctx.stroke(); ctx.setLineDash([]); ctx.fillStyle = s[2]; ctx.fillText(s[0], lx + 28, ly); });
+      ser.forEach(function (s, i) { var lx = P3.x + P3.w - 118, ly = P3.y + P3.h - 44 + i * 17; ctx.strokeStyle = s[2]; ctx.lineWidth = 2.2; ctx.setLineDash(s[3]); ctx.beginPath(); ctx.moveTo(lx, ly - 4); ctx.lineTo(lx + 22, ly - 4); ctx.stroke(); ctx.setLineDash([]); ctx.fillStyle = s[2]; ctx.fillText(s[0], lx + 28, ly); });
       ctx.fillStyle = Tk.figBlue; ctx.textAlign = 'right'; ctx.fillText('ln(g₀ + g₁)', P3.x + P3.w - 4, Y(S1) - 5);
       if (lt0 < lo || lt0 > hi) { ctx.fillStyle = Tk.figMuted; ctx.textAlign = 'left'; ctx.fillText(lt0 < lo ? '← 지금 온도는 그래프 왼쪽 밖' : '지금 온도는 그래프 오른쪽 밖 →', P3.x + 90, P3.y + P3.h - 8); }
       // 읽은 값
