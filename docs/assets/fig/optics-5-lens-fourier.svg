@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" role="img" aria-labelledby="t-optics-5-lens-fourier d-optics-5-lens-fourier">
+  <title id="t-optics-5-lens-fourier">그림 광학 5-3 렌즈의 앞 초점면과 뒤 초점면은 푸리에 변환 쌍이다</title>
+  <desc id="d-optics-5-lens-fourier">앞 초점면에 놓인 주기 Λ 의 격자에서 나온 세 평면파 묶음(0차: 축 방향, +1차: 위로 θ₁, −1차: 아래로)이 초점 거리 f 인 볼록 렌즈를 지나 뒤 초점면의 세 점 x = 0, ±λf/Λ 에 모인다. 같은 방향의 평면파는 물체의 어디에서 나왔든 같은 점에 모이므로 뒤 초점면의 높이 x 는 공간 진동수 f_x = x/λf 를 뜻한다. 아래 칸: 물체를 렌즈에 붙이면(d = 0) 같은 세 점에 모이지만 그 면의 파면이 곡률 반지름 f 의 구면(점선)으로 휘어 있어 정확한 푸리에 변환이 아니다. 각은 보기 쉽게 과장했다.</desc>
+  <style>
+    .o5lf-sink{fill:none;stroke:var(--fig-ink)}
+    .o5lf-fink{fill:var(--fig-ink);stroke:none}
+    .o5lf-tink{fill:var(--fig-ink)}
+    .o5lf-smuted{fill:none;stroke:var(--fig-muted)}
+    .o5lf-fmuted{fill:var(--fig-muted);stroke:none}
+    .o5lf-tmuted{fill:var(--fig-muted)}
+    .o5lf-sline{fill:none;stroke:var(--fig-line)}
+    .o5lf-fline{fill:var(--fig-line);stroke:none}
+    .o5lf-tline{fill:var(--fig-line)}
+    .o5lf-sblue{fill:none;stroke:var(--fig-blue)}
+    .o5lf-fblue{fill:var(--fig-blue);stroke:none}
+    .o5lf-tblue{fill:var(--fig-blue)}
+    .o5lf-sred{fill:none;stroke:var(--fig-red)}
+    .o5lf-fred{fill:var(--fig-red);stroke:none}
+    .o5lf-tred{fill:var(--fig-red)}
+    .o5lf-sgreen{fill:none;stroke:var(--fig-green)}
+    .o5lf-fgreen{fill:var(--fig-green);stroke:none}
+    .o5lf-tgreen{fill:var(--fig-green)}
+    .o5lf-samber{fill:none;stroke:var(--fig-amber)}
+    .o5lf-famber{fill:var(--fig-amber);stroke:none}
+    .o5lf-tamber{fill:var(--fig-amber)}
+    .o5lf-sviolet{fill:none;stroke:var(--fig-violet)}
+    .o5lf-fviolet{fill:var(--fig-violet);stroke:none}
+    .o5lf-tviolet{fill:var(--fig-violet)}
+    .o5lf-steal{fill:none;stroke:var(--fig-teal)}
+    .o5lf-fteal{fill:var(--fig-teal);stroke:none}
+    .o5lf-tteal{fill:var(--fig-teal)}
+    .o5lf-saccent{fill:none;stroke:var(--fig-accent)}
+    .o5lf-faccent{fill:var(--fig-accent);stroke:none}
+    .o5lf-taccent{fill:var(--fig-accent)}
+    .o5lf-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .o5lf-fsred{fill:var(--fig-soft-red);stroke:none}
+    .o5lf-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .o5lf-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .o5lf-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .o5lf-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .o5lf-fpaper{fill:var(--fig-paper)}
+    .o5lf-fpanel{fill:var(--fig-panel)}
+    .o5lf-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .o5lf-it{font-style:italic}
+    .o5lf-b{font-weight:600}
+  </style>
+  <line x1="20.0" y1="175.0" x2="700.0" y2="175.0" class="o5lf-smuted" style="stroke-width:1.0;stroke-dasharray:6 4"/>
+  <polyline points="60.0,215.0 260.0,215.0 460.0,175.0" class="o5lf-smuted" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <line x1="143.0" y1="215.0" x2="145.5" y2="215.0" class="o5lf-smuted" style="stroke-width:1.5"/>
+  <polygon points="151.5,215.0 144.5,218.2 144.5,211.8" class="o5lf-fmuted"/>
+  <line x1="343.1" y1="198.4" x2="345.6" y2="197.9" class="o5lf-smuted" style="stroke-width:1.5"/>
+  <polygon points="351.5,196.7 345.2,201.2 344.0,195.0" class="o5lf-fmuted"/>
+  <polyline points="60.0,175.0 260.0,175.0 460.0,175.0" class="o5lf-smuted" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <line x1="143.0" y1="175.0" x2="145.5" y2="175.0" class="o5lf-smuted" style="stroke-width:1.5"/>
+  <polygon points="151.5,175.0 144.5,178.2 144.5,171.8" class="o5lf-fmuted"/>
+  <line x1="343.0" y1="175.0" x2="345.5" y2="175.0" class="o5lf-smuted" style="stroke-width:1.5"/>
+  <polygon points="351.5,175.0 344.5,178.2 344.5,171.8" class="o5lf-fmuted"/>
+  <polyline points="60.0,135.0 260.0,135.0 460.0,175.0" class="o5lf-smuted" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <line x1="143.0" y1="135.0" x2="145.5" y2="135.0" class="o5lf-smuted" style="stroke-width:1.5"/>
+  <polygon points="151.5,135.0 144.5,138.2 144.5,131.8" class="o5lf-fmuted"/>
+  <line x1="343.1" y1="151.6" x2="345.6" y2="152.1" class="o5lf-smuted" style="stroke-width:1.5"/>
+  <polygon points="351.5,153.3 344.0,155.0 345.2,148.8" class="o5lf-fmuted"/>
+  <polyline points="60.0,215.0 260.0,155.0 460.0,115.0" class="o5lf-sred" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <line x1="143.3" y1="190.0" x2="145.7" y2="189.3" class="o5lf-sred" style="stroke-width:1.5"/>
+  <polygon points="151.4,187.6 145.6,192.6 143.8,186.6" class="o5lf-fred"/>
+  <line x1="343.1" y1="138.4" x2="345.6" y2="137.9" class="o5lf-sred" style="stroke-width:1.5"/>
+  <polygon points="351.5,136.7 345.2,141.2 344.0,135.0" class="o5lf-fred"/>
+  <polyline points="60.0,175.0 260.0,115.0 460.0,115.0" class="o5lf-sred" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <line x1="143.3" y1="150.0" x2="145.7" y2="149.3" class="o5lf-sred" style="stroke-width:1.5"/>
+  <polygon points="151.4,147.6 145.6,152.6 143.8,146.6" class="o5lf-fred"/>
+  <line x1="343.0" y1="115.0" x2="345.5" y2="115.0" class="o5lf-sred" style="stroke-width:1.5"/>
+  <polygon points="351.5,115.0 344.5,118.2 344.5,111.8" class="o5lf-fred"/>
+  <polyline points="60.0,135.0 260.0,75.0 460.0,115.0" class="o5lf-sred" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <line x1="143.3" y1="110.0" x2="145.7" y2="109.3" class="o5lf-sred" style="stroke-width:1.5"/>
+  <polygon points="151.4,107.6 145.6,112.6 143.8,106.6" class="o5lf-fred"/>
+  <line x1="343.1" y1="91.6" x2="345.6" y2="92.1" class="o5lf-sred" style="stroke-width:1.5"/>
+  <polygon points="351.5,93.3 344.0,95.0 345.2,88.8" class="o5lf-fred"/>
+  <polyline points="60.0,215.0 260.0,275.0 460.0,235.0" class="o5lf-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <line x1="143.3" y1="240.0" x2="145.7" y2="240.7" class="o5lf-sblue" style="stroke-width:1.5"/>
+  <polygon points="151.4,242.4 143.8,243.4 145.6,237.4" class="o5lf-fblue"/>
+  <line x1="343.1" y1="258.4" x2="345.6" y2="257.9" class="o5lf-sblue" style="stroke-width:1.5"/>
+  <polygon points="351.5,256.7 345.2,261.2 344.0,255.0" class="o5lf-fblue"/>
+  <polyline points="60.0,175.0 260.0,235.0 460.0,235.0" class="o5lf-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <line x1="143.3" y1="200.0" x2="145.7" y2="200.7" class="o5lf-sblue" style="stroke-width:1.5"/>
+  <polygon points="151.4,202.4 143.8,203.4 145.6,197.4" class="o5lf-fblue"/>
+  <line x1="343.0" y1="235.0" x2="345.5" y2="235.0" class="o5lf-sblue" style="stroke-width:1.5"/>
+  <polygon points="351.5,235.0 344.5,238.2 344.5,231.8" class="o5lf-fblue"/>
+  <polyline points="60.0,135.0 260.0,195.0 460.0,235.0" class="o5lf-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <line x1="143.3" y1="160.0" x2="145.7" y2="160.7" class="o5lf-sblue" style="stroke-width:1.5"/>
+  <polygon points="151.4,162.4 143.8,163.4 145.6,157.4" class="o5lf-fblue"/>
+  <line x1="343.1" y1="211.6" x2="345.6" y2="212.1" class="o5lf-sblue" style="stroke-width:1.5"/>
+  <polygon points="351.5,213.3 344.0,215.0 345.2,208.8" class="o5lf-fblue"/>
+  <line x1="60.0" y1="245.0" x2="60.0" y2="239.0" class="o5lf-sink" style="stroke-width:3"/>
+  <line x1="60.0" y1="233.0" x2="60.0" y2="227.0" class="o5lf-sink" style="stroke-width:3"/>
+  <line x1="60.0" y1="221.0" x2="60.0" y2="215.0" class="o5lf-sink" style="stroke-width:3"/>
+  <line x1="60.0" y1="209.0" x2="60.0" y2="203.0" class="o5lf-sink" style="stroke-width:3"/>
+  <line x1="60.0" y1="197.0" x2="60.0" y2="191.0" class="o5lf-sink" style="stroke-width:3"/>
+  <line x1="60.0" y1="185.0" x2="60.0" y2="179.0" class="o5lf-sink" style="stroke-width:3"/>
+  <line x1="60.0" y1="173.0" x2="60.0" y2="167.0" class="o5lf-sink" style="stroke-width:3"/>
+  <line x1="60.0" y1="161.0" x2="60.0" y2="155.0" class="o5lf-sink" style="stroke-width:3"/>
+  <line x1="60.0" y1="149.0" x2="60.0" y2="143.0" class="o5lf-sink" style="stroke-width:3"/>
+  <line x1="60.0" y1="137.0" x2="60.0" y2="131.0" class="o5lf-sink" style="stroke-width:3"/>
+  <line x1="60.0" y1="125.0" x2="60.0" y2="119.0" class="o5lf-sink" style="stroke-width:3"/>
+  <line x1="60.0" y1="113.0" x2="60.0" y2="107.0" class="o5lf-sink" style="stroke-width:3"/>
+  <text x="60.0" y="89.0" class="o5lf-tink" style="font-size:14px" text-anchor="middle">격자(주기 Λ)</text>
+  <text x="60.0" y="283.0" class="o5lf-tmuted" style="font-size:14px" text-anchor="middle">앞 초점면</text>
+  <line x1="260.0" y1="50.0" x2="260.0" y2="300.0" class="o5lf-sblue" style="stroke-width:2.2"/>
+  <polyline points="253.0,57.0 260.0,50.0 267.0,57.0" class="o5lf-sblue" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <polyline points="253.0,293.0 260.0,300.0 267.0,293.0" class="o5lf-sblue" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <text x="260.0" y="42.0" class="o5lf-tblue" style="font-size:14px" text-anchor="middle">렌즈 <tspan class="o5lf-it">f</tspan></text>
+  <line x1="460.0" y1="55.0" x2="460.0" y2="295.0" class="o5lf-sink" style="stroke-width:1.2;stroke-dasharray:5 4"/>
+  <text x="468.0" y="71.0" class="o5lf-tink o5lf-b" style="font-size:14px" text-anchor="start">뒤 초점면 = 푸리에 면</text>
+  <text x="468.0" y="91.0" class="o5lf-tink" style="font-size:14px" text-anchor="start"><tspan class="o5lf-it">x</tspan> = <tspan class="o5lf-it">λf f</tspan><tspan dy="4" style="font-size:10px"><tspan class="o5lf-it">x</tspan></tspan><tspan dy="-4">​</tspan></text>
+  <circle cx="460.0" cy="115.0" r="4.5" class="o5lf-fred" style="stroke:none"/>
+  <text x="470.0" y="120.0" class="o5lf-tred o5lf-halo" style="font-size:14px" text-anchor="start"><tspan class="o5lf-it">x</tspan> = +<tspan class="o5lf-it">λf</tspan>/Λ</text>
+  <circle cx="460.0" cy="175.0" r="4.5" class="o5lf-fink" style="stroke:none"/>
+  <text x="470.0" y="180.0" class="o5lf-tink o5lf-halo" style="font-size:14px" text-anchor="start"><tspan class="o5lf-it">x</tspan> = 0</text>
+  <circle cx="460.0" cy="235.0" r="4.5" class="o5lf-fblue" style="stroke:none"/>
+  <text x="470.0" y="240.0" class="o5lf-tblue o5lf-halo" style="font-size:14px" text-anchor="start"><tspan class="o5lf-it">x</tspan> = −<tspan class="o5lf-it">λf</tspan>/Λ</text>
+  <text x="130.0" y="117.0" class="o5lf-tred o5lf-halo" style="font-size:14px" text-anchor="start">+1차</text>
+  <text x="130.0" y="241.0" class="o5lf-tblue o5lf-halo" style="font-size:14px" text-anchor="start">−1차</text>
+  <text x="150.0" y="193.0" class="o5lf-tmuted o5lf-halo" style="font-size:14px" text-anchor="start">0차</text>
+  <polyline points="94.0,175.0 94.0,173.8 93.9,172.5 93.8,171.3 93.6,170.1 93.4,168.8 93.2,167.6 92.9,166.4 92.6,165.2" class="o5lf-sred" style="stroke-width:1.2;stroke-linejoin:round"/>
+  <text x="105.5" y="173.3" class="o5lf-tred o5lf-halo" style="font-size:14px" text-anchor="middle">θ₁</text>
+  <line x1="160.0" y1="315.0" x2="254.0" y2="315.0" class="o5lf-sink" style="stroke-width:1.1"/>
+  <polygon points="260.0,315.0 253.0,318.0 253.0,312.0" class="o5lf-fink"/>
+  <line x1="160.0" y1="315.0" x2="66.0" y2="315.0" class="o5lf-sink" style="stroke-width:1.1"/>
+  <polygon points="60.0,315.0 67.0,312.0 67.0,318.0" class="o5lf-fink"/>
+  <line x1="60.0" y1="311.0" x2="60.0" y2="319.0" class="o5lf-sink" style="stroke-width:1.1"/>
+  <line x1="260.0" y1="311.0" x2="260.0" y2="319.0" class="o5lf-sink" style="stroke-width:1.1"/>
+  <text x="160.0" y="309.0" class="o5lf-tink o5lf-halo" style="font-size:14px" text-anchor="middle"><tspan class="o5lf-it">f</tspan></text>
+  <line x1="360.0" y1="315.0" x2="454.0" y2="315.0" class="o5lf-sink" style="stroke-width:1.1"/>
+  <polygon points="460.0,315.0 453.0,318.0 453.0,312.0" class="o5lf-fink"/>
+  <line x1="360.0" y1="315.0" x2="266.0" y2="315.0" class="o5lf-sink" style="stroke-width:1.1"/>
+  <polygon points="260.0,315.0 267.0,312.0 267.0,318.0" class="o5lf-fink"/>
+  <line x1="260.0" y1="311.0" x2="260.0" y2="319.0" class="o5lf-sink" style="stroke-width:1.1"/>
+  <line x1="460.0" y1="311.0" x2="460.0" y2="319.0" class="o5lf-sink" style="stroke-width:1.1"/>
+  <text x="360.0" y="309.0" class="o5lf-tink o5lf-halo" style="font-size:14px" text-anchor="middle"><tspan class="o5lf-it">f</tspan></text>
+  <line x1="16.0" y1="342.0" x2="704.0" y2="342.0" class="o5lf-sline" style="stroke-width:1;stroke-dasharray:4 4"/>
+  <text x="16.0" y="366.0" class="o5lf-tink o5lf-b" style="font-size:14px" text-anchor="start">물체를 렌즈에 붙이면(<tspan class="o5lf-it">d</tspan> = 0)</text>
+  <line x1="200.0" y1="445.0" x2="700.0" y2="445.0" class="o5lf-smuted" style="stroke-width:1.0;stroke-dasharray:6 4"/>
+  <polyline points="260.0,467.0 460.0,445.0" class="o5lf-smuted" style="stroke-width:1.3;stroke-linejoin:round"/>
+  <line x1="354.0" y1="456.7" x2="356.5" y2="456.4" class="o5lf-smuted" style="stroke-width:1.3"/>
+  <polygon points="361.5,455.8 355.8,459.2 355.2,453.8" class="o5lf-fmuted"/>
+  <polyline points="260.0,445.0 460.0,445.0" class="o5lf-smuted" style="stroke-width:1.3;stroke-linejoin:round"/>
+  <line x1="354.0" y1="445.0" x2="356.5" y2="445.0" class="o5lf-smuted" style="stroke-width:1.3"/>
+  <polygon points="361.5,445.0 355.5,447.7 355.5,442.3" class="o5lf-fmuted"/>
+  <polyline points="260.0,423.0 460.0,445.0" class="o5lf-smuted" style="stroke-width:1.3;stroke-linejoin:round"/>
+  <line x1="354.0" y1="433.3" x2="356.5" y2="433.6" class="o5lf-smuted" style="stroke-width:1.3"/>
+  <polygon points="361.5,434.2 355.2,436.2 355.8,430.8" class="o5lf-fmuted"/>
+  <polyline points="260.0,467.0 460.0,412.0" class="o5lf-sred" style="stroke-width:1.3;stroke-linejoin:round"/>
+  <line x1="354.2" y1="441.1" x2="356.6" y2="440.4" class="o5lf-sred" style="stroke-width:1.3"/>
+  <polygon points="361.4,439.1 356.4,443.3 354.9,438.1" class="o5lf-fred"/>
+  <polyline points="260.0,445.0 460.0,412.0" class="o5lf-sred" style="stroke-width:1.3;stroke-linejoin:round"/>
+  <line x1="354.1" y1="429.5" x2="356.5" y2="429.1" class="o5lf-sred" style="stroke-width:1.3"/>
+  <polygon points="361.5,428.3 356.0,431.9 355.1,426.6" class="o5lf-fred"/>
+  <polyline points="260.0,423.0 460.0,412.0" class="o5lf-sred" style="stroke-width:1.3;stroke-linejoin:round"/>
+  <line x1="354.0" y1="417.8" x2="356.5" y2="417.7" class="o5lf-sred" style="stroke-width:1.3"/>
+  <polygon points="361.5,417.4 355.7,420.4 355.4,415.1" class="o5lf-fred"/>
+  <polyline points="260.0,467.0 460.0,478.0" class="o5lf-sblue" style="stroke-width:1.3;stroke-linejoin:round"/>
+  <line x1="354.0" y1="472.2" x2="356.5" y2="472.3" class="o5lf-sblue" style="stroke-width:1.3"/>
+  <polygon points="361.5,472.6 355.4,474.9 355.7,469.6" class="o5lf-fblue"/>
+  <polyline points="260.0,445.0 460.0,478.0" class="o5lf-sblue" style="stroke-width:1.3;stroke-linejoin:round"/>
+  <line x1="354.1" y1="460.5" x2="356.5" y2="460.9" class="o5lf-sblue" style="stroke-width:1.3"/>
+  <polygon points="361.5,461.7 355.1,463.4 356.0,458.1" class="o5lf-fblue"/>
+  <polyline points="260.0,423.0 460.0,478.0" class="o5lf-sblue" style="stroke-width:1.3;stroke-linejoin:round"/>
+  <line x1="354.2" y1="448.9" x2="356.6" y2="449.6" class="o5lf-sblue" style="stroke-width:1.3"/>
+  <polygon points="361.4,450.9 354.9,451.9 356.4,446.7" class="o5lf-fblue"/>
+  <line x1="260.0" y1="406.5" x2="260.0" y2="483.5" class="o5lf-sblue" style="stroke-width:2.2"/>
+  <polyline points="253.0,413.5 260.0,406.5 267.0,413.5" class="o5lf-sblue" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <polyline points="253.0,476.5 260.0,483.5 267.0,476.5" class="o5lf-sblue" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <line x1="255.0" y1="415.0" x2="255.0" y2="475.0" class="o5lf-sink" style="stroke-width:3;stroke-dasharray:4 3"/>
+  <text x="248.0" y="499.0" class="o5lf-tink" style="font-size:13px" text-anchor="end">물체 + 렌즈</text>
+  <line x1="460.0" y1="390.0" x2="460.0" y2="500.0" class="o5lf-sink" style="stroke-width:1.2;stroke-dasharray:5 4"/>
+  <polyline points="451.1,477.5 452.0,475.9 452.8,474.3 453.6,472.6 454.3,471.0 455.0,469.3 455.7,467.7 456.3,466.0 456.9,464.4 457.4,462.7 457.9,461.0 458.3,459.3 458.7,457.7 459.0,456.0 459.3,454.3 459.5,452.6 459.7,450.9 459.9,449.2 459.9,447.5 460.0,445.8 460.0,444.2 459.9,442.5 459.9,440.8 459.7,439.1 459.5,437.4 459.3,435.7 459.0,434.0 458.7,432.3 458.3,430.7 457.9,429.0 457.4,427.3 456.9,425.6 456.3,424.0 455.7,422.3 455.0,420.7 454.3,419.0 453.6,417.4 452.8,415.7 452.0,414.1 451.1,412.5" class="o5lf-saccent" style="stroke-width:2;stroke-linejoin:round;stroke-dasharray:6 4"/>
+  <text x="472.0" y="449.0" class="o5lf-taccent" style="font-size:14px" text-anchor="start">파면이 곡률 반지름 <tspan class="o5lf-it">f</tspan> 로 휨</text>
+  <text x="472.0" y="469.0" class="o5lf-tmuted" style="font-size:13px" text-anchor="start">(세기는 같고 2차 위상이 남음)</text>
+</svg>

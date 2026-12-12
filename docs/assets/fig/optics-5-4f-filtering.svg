@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" role="img" aria-labelledby="t-optics-5-4f-filtering d-optics-5-4f-filtering">
+  <title id="t-optics-5-4f-filtering">그림 광학 5-4 4f 계의 공간 필터링 — 아베–포터 실험</title>
+  <desc id="d-optics-5-4f-filtering">위: 평행한 레이저 빛 → 물체(가로·세로 철망) → 렌즈 L₁ → 푸리에 면(가리개 자리) → 렌즈 L₂ → 상 면. 간격은 모두 f 이고 전체 길이는 4f 이다. 상은 뒤집혀 맺힌다(글자 R 표식). 아래: 철망을 FFT 로 계산한 푸리에 면 스펙트럼(로그 회색조)과 가리개(색 테두리), 그리고 상의 세기. ① 가리개 없음: 바둑판처럼 늘어선 점들, 철망 그대로. ② 가로 슬릿(f_y = 0 줄만 통과): 세로 철사만 남는다. ③ 세로 슬릿: 가로 철사만 남는다. ④ 가운데 점(0차)만 가림: 넓은 밝은 부분이 어두워지고 철사의 가장자리가 밝은 선으로 보인다.</desc>
+  <style>
+    .o5ff-sink{fill:none;stroke:var(--fig-ink)}
+    .o5ff-fink{fill:var(--fig-ink);stroke:none}
+    .o5ff-tink{fill:var(--fig-ink)}
+    .o5ff-smuted{fill:none;stroke:var(--fig-muted)}
+    .o5ff-fmuted{fill:var(--fig-muted);stroke:none}
+    .o5ff-tmuted{fill:var(--fig-muted)}
+    .o5ff-sline{fill:none;stroke:var(--fig-line)}
+    .o5ff-fline{fill:var(--fig-line);stroke:none}
+    .o5ff-tline{fill:var(--fig-line)}
+    .o5ff-sblue{fill:none;stroke:var(--fig-blue)}
+    .o5ff-fblue{fill:var(--fig-blue);stroke:none}
+    .o5ff-tblue{fill:var(--fig-blue)}
+    .o5ff-sred{fill:none;stroke:var(--fig-red)}
+    .o5ff-fred{fill:var(--fig-red);stroke:none}
+    .o5ff-tred{fill:var(--fig-red)}
+    .o5ff-sgreen{fill:none;stroke:var(--fig-green)}
+    .o5ff-fgreen{fill:var(--fig-green);stroke:none}
+    .o5ff-tgreen{fill:var(--fig-green)}
+    .o5ff-samber{fill:none;stroke:var(--fig-amber)}
+    .o5ff-famber{fill:var(--fig-amber);stroke:none}
+    .o5ff-tamber{fill:var(--fig-amber)}
+    .o5ff-sviolet{fill:none;stroke:var(--fig-violet)}
+    .o5ff-fviolet{fill:var(--fig-violet);stroke:none}
+    .o5ff-tviolet{fill:var(--fig-violet)}
+    .o5ff-steal{fill:none;stroke:var(--fig-teal)}
+    .o5ff-fteal{fill:var(--fig-teal);stroke:none}
+    .o5ff-tteal{fill:var(--fig-teal)}
+    .o5ff-saccent{fill:none;stroke:var(--fig-accent)}
+    .o5ff-faccent{fill:var(--fig-accent);stroke:none}
+    .o5ff-taccent{fill:var(--fig-accent)}
+    .o5ff-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .o5ff-fsred{fill:var(--fig-soft-red);stroke:none}
+    .o5ff-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .o5ff-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .o5ff-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .o5ff-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .o5ff-fpaper{fill:var(--fig-paper)}
+    .o5ff-fpanel{fill:var(--fig-panel)}
+    .o5ff-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .o5ff-it{font-style:italic}
+    .o5ff-b{font-weight:600}
+  </style>
+  <line x1="20.0" y1="92.0" x2="700.0" y2="92.0" class="o5ff-smuted" style="stroke-width:1.0;stroke-dasharray:6 4"/>
+  <polyline points="25.0,122.0 210.0,122.0 350.0,92.0 490.0,62.0 630.0,62.0" class="o5ff-sred" style="stroke-width:1.4;stroke-linejoin:round"/>
+  <line x1="110.5" y1="122.0" x2="113.0" y2="122.0" class="o5ff-sred" style="stroke-width:1.4"/>
+  <polygon points="119.0,122.0 112.0,125.2 112.0,118.8" class="o5ff-fred"/>
+  <line x1="273.2" y1="108.5" x2="275.6" y2="107.9" class="o5ff-sred" style="stroke-width:1.4"/>
+  <polygon points="281.5,106.7 275.3,111.2 274.0,105.1" class="o5ff-fred"/>
+  <line x1="413.2" y1="78.5" x2="415.6" y2="77.9" class="o5ff-sred" style="stroke-width:1.4"/>
+  <polygon points="421.5,76.7 415.3,81.2 414.0,75.1" class="o5ff-fred"/>
+  <line x1="553.0" y1="62.0" x2="555.5" y2="62.0" class="o5ff-sred" style="stroke-width:1.4"/>
+  <polygon points="561.5,62.0 554.5,65.2 554.5,58.9" class="o5ff-fred"/>
+  <polyline points="25.0,62.0 210.0,62.0 350.0,92.0 490.0,122.0 630.0,122.0" class="o5ff-sred" style="stroke-width:1.4;stroke-linejoin:round"/>
+  <line x1="110.5" y1="62.0" x2="113.0" y2="62.0" class="o5ff-sred" style="stroke-width:1.4"/>
+  <polygon points="119.0,62.0 112.0,65.2 112.0,58.9" class="o5ff-fred"/>
+  <line x1="273.2" y1="75.5" x2="275.6" y2="76.1" class="o5ff-sred" style="stroke-width:1.4"/>
+  <polygon points="281.5,77.3 274.0,78.9 275.3,72.8" class="o5ff-fred"/>
+  <line x1="413.2" y1="105.5" x2="415.6" y2="106.1" class="o5ff-sred" style="stroke-width:1.4"/>
+  <polygon points="421.5,107.3 414.0,108.9 415.3,102.8" class="o5ff-fred"/>
+  <line x1="553.0" y1="122.0" x2="555.5" y2="122.0" class="o5ff-sred" style="stroke-width:1.4"/>
+  <polygon points="561.5,122.0 554.5,125.2 554.5,118.8" class="o5ff-fred"/>
+  <text x="22.0" y="54.0" class="o5ff-tred" style="font-size:13px" text-anchor="start">레이저</text>
+  <text x="22.0" y="68.0" class="o5ff-tred" style="font-size:13px" text-anchor="start">평행광</text>
+  <rect x="67.0" y="50.0" width="6.0" height="84.0" rx="0" class="o5ff-fpanel" style="stroke:var(--fig-ink);stroke-width:1"/>
+  <line x1="63.0" y1="128.0" x2="77.0" y2="128.0" class="o5ff-sink" style="stroke-width:1.5"/>
+  <line x1="63.0" y1="116.0" x2="77.0" y2="116.0" class="o5ff-sink" style="stroke-width:1.5"/>
+  <line x1="63.0" y1="104.0" x2="77.0" y2="104.0" class="o5ff-sink" style="stroke-width:1.5"/>
+  <line x1="63.0" y1="92.0" x2="77.0" y2="92.0" class="o5ff-sink" style="stroke-width:1.5"/>
+  <line x1="63.0" y1="80.0" x2="77.0" y2="80.0" class="o5ff-sink" style="stroke-width:1.5"/>
+  <line x1="63.0" y1="68.0" x2="77.0" y2="68.0" class="o5ff-sink" style="stroke-width:1.5"/>
+  <line x1="63.0" y1="56.0" x2="77.0" y2="56.0" class="o5ff-sink" style="stroke-width:1.5"/>
+  <text x="70.0" y="42.0" class="o5ff-tink" style="font-size:13px" text-anchor="middle">물체(철망)</text>
+  <text x="80.0" y="74.0" class="o5ff-taccent o5ff-b" style="font-size:14px" text-anchor="start">R</text>
+  <line x1="210.0" y1="42.0" x2="210.0" y2="142.0" class="o5ff-sblue" style="stroke-width:2.2"/>
+  <polyline points="203.0,49.0 210.0,42.0 217.0,49.0" class="o5ff-sblue" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <polyline points="203.0,135.0 210.0,142.0 217.0,135.0" class="o5ff-sblue" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <text x="210.0" y="34.0" class="o5ff-tblue" style="font-size:14px" text-anchor="middle">L₁</text>
+  <rect x="346.0" y="48.0" width="8.0" height="88.0" rx="0" class="o5ff-fsamber" style="stroke:var(--fig-amber);stroke-width:1.2;stroke-dasharray:3 2"/>
+  <text x="350.0" y="40.0" class="o5ff-tamber" style="font-size:13px" text-anchor="middle">푸리에 면(가리개)</text>
+  <line x1="490.0" y1="42.0" x2="490.0" y2="142.0" class="o5ff-sblue" style="stroke-width:2.2"/>
+  <polyline points="483.0,49.0 490.0,42.0 497.0,49.0" class="o5ff-sblue" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <polyline points="483.0,135.0 490.0,142.0 497.0,135.0" class="o5ff-sblue" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <text x="490.0" y="34.0" class="o5ff-tblue" style="font-size:14px" text-anchor="middle">L₂</text>
+  <line x1="630.0" y1="48.0" x2="630.0" y2="136.0" class="o5ff-sink" style="stroke-width:1.6"/>
+  <text x="630.0" y="40.0" class="o5ff-tink" style="font-size:13px" text-anchor="middle">상 면</text>
+  <text x="620.0" y="110.0" class="o5ff-taccent o5ff-b" style="font-size:14px" text-anchor="middle" transform="rotate(180 620.0 105.0)">R</text>
+  <line x1="140.0" y1="154.0" x2="204.0" y2="154.0" class="o5ff-sink" style="stroke-width:1.1"/>
+  <polygon points="210.0,154.0 203.0,157.0 203.0,151.0" class="o5ff-fink"/>
+  <line x1="140.0" y1="154.0" x2="76.0" y2="154.0" class="o5ff-sink" style="stroke-width:1.1"/>
+  <polygon points="70.0,154.0 77.0,151.0 77.0,157.0" class="o5ff-fink"/>
+  <line x1="70.0" y1="150.0" x2="70.0" y2="158.0" class="o5ff-sink" style="stroke-width:1.1"/>
+  <line x1="210.0" y1="150.0" x2="210.0" y2="158.0" class="o5ff-sink" style="stroke-width:1.1"/>
+  <text x="140.0" y="148.0" class="o5ff-tink o5ff-halo" style="font-size:13px" text-anchor="middle"><tspan class="o5ff-it">f</tspan></text>
+  <line x1="280.0" y1="154.0" x2="344.0" y2="154.0" class="o5ff-sink" style="stroke-width:1.1"/>
+  <polygon points="350.0,154.0 343.0,157.0 343.0,151.0" class="o5ff-fink"/>
+  <line x1="280.0" y1="154.0" x2="216.0" y2="154.0" class="o5ff-sink" style="stroke-width:1.1"/>
+  <polygon points="210.0,154.0 217.0,151.0 217.0,157.0" class="o5ff-fink"/>
+  <line x1="210.0" y1="150.0" x2="210.0" y2="158.0" class="o5ff-sink" style="stroke-width:1.1"/>
+  <line x1="350.0" y1="150.0" x2="350.0" y2="158.0" class="o5ff-sink" style="stroke-width:1.1"/>
+  <text x="280.0" y="148.0" class="o5ff-tink o5ff-halo" style="font-size:13px" text-anchor="middle"><tspan class="o5ff-it">f</tspan></text>
+  <line x1="420.0" y1="154.0" x2="484.0" y2="154.0" class="o5ff-sink" style="stroke-width:1.1"/>
+  <polygon points="490.0,154.0 483.0,157.0 483.0,151.0" class="o5ff-fink"/>
+  <line x1="420.0" y1="154.0" x2="356.0" y2="154.0" class="o5ff-sink" style="stroke-width:1.1"/>
+  <polygon points="350.0,154.0 357.0,151.0 357.0,157.0" class="o5ff-fink"/>
+  <line x1="350.0" y1="150.0" x2="350.0" y2="158.0" class="o5ff-sink" style="stroke-width:1.1"/>
+  <line x1="490.0" y1="150.0" x2="490.0" y2="158.0" class="o5ff-sink" style="stroke-width:1.1"/>
+  <text x="420.0" y="148.0" class="o5ff-tink o5ff-halo" style="font-size:13px" text-anchor="middle"><tspan class="o5ff-it">f</tspan></text>
+  <line x1="560.0" y1="154.0" x2="624.0" y2="154.0" class="o5ff-sink" style="stroke-width:1.1"/>
+  <polygon points="630.0,154.0 623.0,157.0 623.0,151.0" class="o5ff-fink"/>
+  <line x1="560.0" y1="154.0" x2="496.0" y2="154.0" class="o5ff-sink" style="stroke-width:1.1"/>
+  <polygon points="490.0,154.0 497.0,151.0 497.0,157.0" class="o5ff-fink"/>
+  <line x1="490.0" y1="150.0" x2="490.0" y2="158.0" class="o5ff-sink" style="stroke-width:1.1"/>
+  <line x1="630.0" y1="150.0" x2="630.0" y2="158.0" class="o5ff-sink" style="stroke-width:1.1"/>
+  <text x="560.0" y="148.0" class="o5ff-tink o5ff-halo" style="font-size:13px" text-anchor="middle"><tspan class="o5ff-it">f</tspan></text>
+  <text x="350.0" y="182.0" class="o5ff-tmuted" style="font-size:13px" text-anchor="middle">전체 4<tspan class="o5ff-it">f</tspan></text>
+  <text x="270.0" y="222.0" class="o5ff-tink o5ff-b" style="font-size:14px" text-anchor="middle">푸리에 면 스펙트럼과 가리개</text>
+  <text x="420.0" y="222.0" class="o5ff-tink o5ff-b" style="font-size:14px" text-anchor="middle">상의 세기</text>
+  <rect x="210.0" y="236.0" width="120.0" height="108.0" style="fill:#000;stroke:none"/>
+  <g transform="translate(210.00 236.00) scale(1.8462 1.6615)" style="shape-rendering:crispEdges">
+  <path d="M0 0h1v1h-1zM64 0h1v1h-1zM0 64h1v1h-1zM64 64h1v1h-1z" style="fill:#fff;fill-opacity:0.125"/>
+  <path d="M8 0h1v1h-1zM16 0h1v1h-1zM24 0h1v1h-1zM40 0h1v1h-1zM48 0h1v1h-1zM56 0h1v1h-1zM0 8h1v1h-1zM8 8h1v1h-1zM56 8h1v1h-1zM64 8h1v1h-1zM0 16h1v1h-1zM64 16h1v1h-1zM0 24h1v1h-1zM64 24h1v1h-1zM0 40h1v1h-1zM64 40h1v1h-1zM0 48h1v1h-1zM64 48h1v1h-1zM0 56h1v1h-1zM8 56h1v1h-1zM56 56h1v1h-1zM64 56h1v1h-1zM8 64h1v1h-1zM16 64h1v1h-1zM24 64h1v1h-1zM40 64h1v1h-1zM48 64h1v1h-1zM56 64h1v1h-1z" style="fill:#fff;fill-opacity:0.250"/>
+  <path d="M16 8h1v1h-1zM24 8h1v1h-1zM40 8h1v1h-1zM48 8h1v1h-1zM8 16h1v1h-1zM16 16h1v1h-1zM48 16h1v1h-1zM56 16h1v1h-1zM8 24h1v1h-1zM56 24h1v1h-1zM8 40h1v1h-1zM56 40h1v1h-1zM8 48h1v1h-1zM16 48h1v1h-1zM48 48h1v1h-1zM56 48h1v1h-1zM16 56h1v1h-1zM24 56h1v1h-1zM40 56h1v1h-1zM48 56h1v1h-1z" style="fill:#fff;fill-opacity:0.375"/>
+  <path d="M32 0h1v1h-1zM24 16h1v1h-1zM40 16h1v1h-1zM16 24h1v1h-1zM24 24h1v1h-1zM40 24h1v1h-1zM48 24h1v1h-1zM0 32h1v1h-1zM64 32h1v1h-1zM16 40h1v1h-1zM24 40h1v1h-1zM40 40h1v1h-1zM48 40h1v1h-1zM24 48h1v1h-1zM40 48h1v1h-1zM32 64h1v1h-1z" style="fill:#fff;fill-opacity:0.500"/>
+  <path d="M32 8h1v1h-1zM8 32h1v1h-1zM56 32h1v1h-1zM32 56h1v1h-1z" style="fill:#fff;fill-opacity:0.625"/>
+  <path d="M32 16h1v1h-1zM32 24h1v1h-1zM16 32h1v1h-1zM24 32h1v1h-1zM40 32h1v1h-1zM48 32h1v1h-1zM32 40h1v1h-1zM32 48h1v1h-1z" style="fill:#fff;fill-opacity:0.750"/>
+  <path d="M32 32h1v1h-1z" style="fill:#fff;fill-opacity:1.000"/>
+  </g>
+  <rect x="210.0" y="236.0" width="120.0" height="108.0" class="o5ff-sline" style="stroke-width:1"/>
+  <rect x="360.0" y="236.0" width="120.0" height="108.0" style="fill:#000;stroke:none"/>
+  <g transform="translate(360.00 236.00) scale(1.8750 1.6875)" style="shape-rendering:crispEdges">
+  <path d="M0 0h13v1h-13zM16 0h13v1h-13zM32 0h13v1h-13zM48 0h13v1h-13zM0 1h13v1h-13zM16 1h13v1h-13zM32 1h13v1h-13zM48 1h13v1h-13zM0 2h13v1h-13zM16 2h13v1h-13zM32 2h13v1h-13zM48 2h13v1h-13zM0 3h13v1h-13zM16 3h13v1h-13zM32 3h13v1h-13zM48 3h13v1h-13zM0 4h13v1h-13zM16 4h13v1h-13zM32 4h13v1h-13zM48 4h13v1h-13zM0 5h13v1h-13zM16 5h13v1h-13zM32 5h13v1h-13zM48 5h13v1h-13zM0 6h13v1h-13zM16 6h13v1h-13zM32 6h13v1h-13zM48 6h13v1h-13zM0 7h13v1h-13zM16 7h13v1h-13zM32 7h13v1h-13zM48 7h13v1h-13zM0 8h13v1h-13zM16 8h13v1h-13zM32 8h13v1h-13zM48 8h13v1h-13zM0 9h13v1h-13zM16 9h13v1h-13zM32 9h13v1h-13zM48 9h13v1h-13zM0 10h13v1h-13zM16 10h13v1h-13zM32 10h13v1h-13zM48 10h13v1h-13zM0 11h13v1h-13zM16 11h13v1h-13zM32 11h13v1h-13zM48 11h13v1h-13zM0 12h13v1h-13zM16 12h13v1h-13zM32 12h13v1h-13zM48 12h13v1h-13zM0 16h13v1h-13zM16 16h13v1h-13zM32 16h13v1h-13zM48 16h13v1h-13zM0 17h13v1h-13zM16 17h13v1h-13zM32 17h13v1h-13zM48 17h13v1h-13zM0 18h13v1h-13zM16 18h13v1h-13zM32 18h13v1h-13zM48 18h13v1h-13zM0 19h13v1h-13zM16 19h13v1h-13zM32 19h13v1h-13zM48 19h13v1h-13zM0 20h13v1h-13zM16 20h13v1h-13zM32 20h13v1h-13zM48 20h13v1h-13zM0 21h13v1h-13zM16 21h13v1h-13zM32 21h13v1h-13zM48 21h13v1h-13zM0 22h13v1h-13zM16 22h13v1h-13zM32 22h13v1h-13zM48 22h13v1h-13zM0 23h13v1h-13zM16 23h13v1h-13zM32 23h13v1h-13zM48 23h13v1h-13zM0 24h13v1h-13zM16 24h13v1h-13zM32 24h13v1h-13zM48 24h13v1h-13zM0 25h13v1h-13zM16 25h13v1h-13zM32 25h13v1h-13zM48 25h13v1h-13zM0 26h13v1h-13zM16 26h13v1h-13zM32 26h13v1h-13zM48 26h13v1h-13zM0 27h13v1h-13zM16 27h13v1h-13zM32 27h13v1h-13zM48 27h13v1h-13zM0 28h13v1h-13zM16 28h13v1h-13zM32 28h13v1h-13zM48 28h13v1h-13zM0 32h13v1h-13zM16 32h13v1h-13zM32 32h13v1h-13zM48 32h13v1h-13zM0 33h13v1h-13zM16 33h13v1h-13zM32 33h13v1h-13zM48 33h13v1h-13zM0 34h13v1h-13zM16 34h13v1h-13zM32 34h13v1h-13zM48 34h13v1h-13zM0 35h13v1h-13zM16 35h13v1h-13zM32 35h13v1h-13zM48 35h13v1h-13zM0 36h13v1h-13zM16 36h13v1h-13zM32 36h13v1h-13zM48 36h13v1h-13zM0 37h13v1h-13zM16 37h13v1h-13zM32 37h13v1h-13zM48 37h13v1h-13zM0 38h13v1h-13zM16 38h13v1h-13zM32 38h13v1h-13zM48 38h13v1h-13zM0 39h13v1h-13zM16 39h13v1h-13zM32 39h13v1h-13zM48 39h13v1h-13zM0 40h13v1h-13zM16 40h13v1h-13zM32 40h13v1h-13zM48 40h13v1h-13zM0 41h13v1h-13zM16 41h13v1h-13zM32 41h13v1h-13zM48 41h13v1h-13zM0 42h13v1h-13zM16 42h13v1h-13zM32 42h13v1h-13zM48 42h13v1h-13zM0 43h13v1h-13zM16 43h13v1h-13zM32 43h13v1h-13zM48 43h13v1h-13zM0 44h13v1h-13zM16 44h13v1h-13zM32 44h13v1h-13zM48 44h13v1h-13zM0 48h13v1h-13zM16 48h13v1h-13zM32 48h13v1h-13zM48 48h13v1h-13zM0 49h13v1h-13zM16 49h13v1h-13zM32 49h13v1h-13zM48 49h13v1h-13zM0 50h13v1h-13zM16 50h13v1h-13zM32 50h13v1h-13zM48 50h13v1h-13zM0 51h13v1h-13zM16 51h13v1h-13zM32 51h13v1h-13zM48 51h13v1h-13zM0 52h13v1h-13zM16 52h13v1h-13zM32 52h13v1h-13zM48 52h13v1h-13zM0 53h13v1h-13zM16 53h13v1h-13zM32 53h13v1h-13zM48 53h13v1h-13zM0 54h13v1h-13zM16 54h13v1h-13zM32 54h13v1h-13zM48 54h13v1h-13zM0 55h13v1h-13zM16 55h13v1h-13zM32 55h13v1h-13zM48 55h13v1h-13zM0 56h13v1h-13zM16 56h13v1h-13zM32 56h13v1h-13zM48 56h13v1h-13zM0 57h13v1h-13zM16 57h13v1h-13zM32 57h13v1h-13zM48 57h13v1h-13zM0 58h13v1h-13zM16 58h13v1h-13zM32 58h13v1h-13zM48 58h13v1h-13zM0 59h13v1h-13zM16 59h13v1h-13zM32 59h13v1h-13zM48 59h13v1h-13zM0 60h13v1h-13zM16 60h13v1h-13zM32 60h13v1h-13zM48 60h13v1h-13z" style="fill:#fff;fill-opacity:1.000"/>
+  </g>
+  <rect x="360.0" y="236.0" width="120.0" height="108.0" class="o5ff-sline" style="stroke-width:1"/>
+  <text x="16.0" y="286.0" class="o5ff-tink o5ff-b" style="font-size:15px" text-anchor="start">① 가리개 없음</text>
+  <text x="500.0" y="276.0" class="o5ff-tink" style="font-size:14px" text-anchor="start">모든 점이 지나</text>
+  <text x="500.0" y="296.0" class="o5ff-tink" style="font-size:14px" text-anchor="start">철망 그대로</text>
+  <rect x="210.0" y="356.0" width="120.0" height="108.0" style="fill:#000;stroke:none"/>
+  <g transform="translate(210.00 356.00) scale(1.8462 1.6615)" style="shape-rendering:crispEdges">
+  <path d="M0 0h1v1h-1zM64 0h1v1h-1zM0 64h1v1h-1zM64 64h1v1h-1z" style="fill:#fff;fill-opacity:0.125"/>
+  <path d="M8 0h1v1h-1zM16 0h1v1h-1zM24 0h1v1h-1zM40 0h1v1h-1zM48 0h1v1h-1zM56 0h1v1h-1zM0 8h1v1h-1zM8 8h1v1h-1zM56 8h1v1h-1zM64 8h1v1h-1zM0 16h1v1h-1zM64 16h1v1h-1zM0 24h1v1h-1zM64 24h1v1h-1zM0 40h1v1h-1zM64 40h1v1h-1zM0 48h1v1h-1zM64 48h1v1h-1zM0 56h1v1h-1zM8 56h1v1h-1zM56 56h1v1h-1zM64 56h1v1h-1zM8 64h1v1h-1zM16 64h1v1h-1zM24 64h1v1h-1zM40 64h1v1h-1zM48 64h1v1h-1zM56 64h1v1h-1z" style="fill:#fff;fill-opacity:0.250"/>
+  <path d="M16 8h1v1h-1zM24 8h1v1h-1zM40 8h1v1h-1zM48 8h1v1h-1zM8 16h1v1h-1zM16 16h1v1h-1zM48 16h1v1h-1zM56 16h1v1h-1zM8 24h1v1h-1zM56 24h1v1h-1zM8 40h1v1h-1zM56 40h1v1h-1zM8 48h1v1h-1zM16 48h1v1h-1zM48 48h1v1h-1zM56 48h1v1h-1zM16 56h1v1h-1zM24 56h1v1h-1zM40 56h1v1h-1zM48 56h1v1h-1z" style="fill:#fff;fill-opacity:0.375"/>
+  <path d="M32 0h1v1h-1zM24 16h1v1h-1zM40 16h1v1h-1zM16 24h1v1h-1zM24 24h1v1h-1zM40 24h1v1h-1zM48 24h1v1h-1zM0 32h1v1h-1zM64 32h1v1h-1zM16 40h1v1h-1zM24 40h1v1h-1zM40 40h1v1h-1zM48 40h1v1h-1zM24 48h1v1h-1zM40 48h1v1h-1zM32 64h1v1h-1z" style="fill:#fff;fill-opacity:0.500"/>
+  <path d="M32 8h1v1h-1zM8 32h1v1h-1zM56 32h1v1h-1zM32 56h1v1h-1z" style="fill:#fff;fill-opacity:0.625"/>
+  <path d="M32 16h1v1h-1zM32 24h1v1h-1zM16 32h1v1h-1zM24 32h1v1h-1zM40 32h1v1h-1zM48 32h1v1h-1zM32 40h1v1h-1zM32 48h1v1h-1z" style="fill:#fff;fill-opacity:0.750"/>
+  <path d="M32 32h1v1h-1z" style="fill:#fff;fill-opacity:1.000"/>
+  </g>
+  <rect x="210.0" y="356.0" width="120.0" height="108.0" class="o5ff-sline" style="stroke-width:1"/>
+  <rect x="360.0" y="356.0" width="120.0" height="108.0" style="fill:#000;stroke:none"/>
+  <g transform="translate(360.00 356.00) scale(1.8750 1.6875)" style="shape-rendering:crispEdges">
+  <path d="M0 0h13v1h-13zM16 0h13v1h-13zM32 0h13v1h-13zM48 0h13v1h-13zM0 1h13v1h-13zM16 1h13v1h-13zM32 1h13v1h-13zM48 1h13v1h-13zM0 2h13v1h-13zM16 2h13v1h-13zM32 2h13v1h-13zM48 2h13v1h-13zM0 3h13v1h-13zM16 3h13v1h-13zM32 3h13v1h-13zM48 3h13v1h-13zM0 4h13v1h-13zM16 4h13v1h-13zM32 4h13v1h-13zM48 4h13v1h-13zM0 5h13v1h-13zM16 5h13v1h-13zM32 5h13v1h-13zM48 5h13v1h-13zM0 6h13v1h-13zM16 6h13v1h-13zM32 6h13v1h-13zM48 6h13v1h-13zM0 7h13v1h-13zM16 7h13v1h-13zM32 7h13v1h-13zM48 7h13v1h-13zM0 8h13v1h-13zM16 8h13v1h-13zM32 8h13v1h-13zM48 8h13v1h-13zM0 9h13v1h-13zM16 9h13v1h-13zM32 9h13v1h-13zM48 9h13v1h-13zM0 10h13v1h-13zM16 10h13v1h-13zM32 10h13v1h-13zM48 10h13v1h-13zM0 11h13v1h-13zM16 11h13v1h-13zM32 11h13v1h-13zM48 11h13v1h-13zM0 12h13v1h-13zM16 12h13v1h-13zM32 12h13v1h-13zM48 12h13v1h-13zM0 13h13v1h-13zM16 13h13v1h-13zM32 13h13v1h-13zM48 13h13v1h-13zM0 14h13v1h-13zM16 14h13v1h-13zM32 14h13v1h-13zM48 14h13v1h-13zM0 15h13v1h-13zM16 15h13v1h-13zM32 15h13v1h-13zM48 15h13v1h-13zM0 16h13v1h-13zM16 16h13v1h-13zM32 16h13v1h-13zM48 16h13v1h-13zM0 17h13v1h-13zM16 17h13v1h-13zM32 17h13v1h-13zM48 17h13v1h-13zM0 18h13v1h-13zM16 18h13v1h-13zM32 18h13v1h-13zM48 18h13v1h-13zM0 19h13v1h-13zM16 19h13v1h-13zM32 19h13v1h-13zM48 19h13v1h-13zM0 20h13v1h-13zM16 20h13v1h-13zM32 20h13v1h-13zM48 20h13v1h-13zM0 21h13v1h-13zM16 21h13v1h-13zM32 21h13v1h-13zM48 21h13v1h-13zM0 22h13v1h-13zM16 22h13v1h-13zM32 22h13v1h-13zM48 22h13v1h-13zM0 23h13v1h-13zM16 23h13v1h-13zM32 23h13v1h-13zM48 23h13v1h-13zM0 24h13v1h-13zM16 24h13v1h-13zM32 24h13v1h-13zM48 24h13v1h-13zM0 25h13v1h-13zM16 25h13v1h-13zM32 25h13v1h-13zM48 25h13v1h-13zM0 26h13v1h-13zM16 26h13v1h-13zM32 26h13v1h-13zM48 26h13v1h-13zM0 27h13v1h-13zM16 27h13v1h-13zM32 27h13v1h-13zM48 27h13v1h-13zM0 28h13v1h-13zM16 28h13v1h-13zM32 28h13v1h-13zM48 28h13v1h-13zM0 29h13v1h-13zM16 29h13v1h-13zM32 29h13v1h-13zM48 29h13v1h-13zM0 30h13v1h-13zM16 30h13v1h-13zM32 30h13v1h-13zM48 30h13v1h-13zM0 31h13v1h-13zM16 31h13v1h-13zM32 31h13v1h-13zM48 31h13v1h-13zM0 32h13v1h-13zM16 32h13v1h-13zM32 32h13v1h-13zM48 32h13v1h-13zM0 33h13v1h-13zM16 33h13v1h-13zM32 33h13v1h-13zM48 33h13v1h-13zM0 34h13v1h-13zM16 34h13v1h-13zM32 34h13v1h-13zM48 34h13v1h-13zM0 35h13v1h-13zM16 35h13v1h-13zM32 35h13v1h-13zM48 35h13v1h-13zM0 36h13v1h-13zM16 36h13v1h-13zM32 36h13v1h-13zM48 36h13v1h-13zM0 37h13v1h-13zM16 37h13v1h-13zM32 37h13v1h-13zM48 37h13v1h-13zM0 38h13v1h-13zM16 38h13v1h-13zM32 38h13v1h-13zM48 38h13v1h-13zM0 39h13v1h-13zM16 39h13v1h-13zM32 39h13v1h-13zM48 39h13v1h-13zM0 40h13v1h-13zM16 40h13v1h-13zM32 40h13v1h-13zM48 40h13v1h-13zM0 41h13v1h-13zM16 41h13v1h-13zM32 41h13v1h-13zM48 41h13v1h-13zM0 42h13v1h-13zM16 42h13v1h-13zM32 42h13v1h-13zM48 42h13v1h-13zM0 43h13v1h-13zM16 43h13v1h-13zM32 43h13v1h-13zM48 43h13v1h-13zM0 44h13v1h-13zM16 44h13v1h-13zM32 44h13v1h-13zM48 44h13v1h-13zM0 45h13v1h-13zM16 45h13v1h-13zM32 45h13v1h-13zM48 45h13v1h-13zM0 46h13v1h-13zM16 46h13v1h-13zM32 46h13v1h-13zM48 46h13v1h-13zM0 47h13v1h-13zM16 47h13v1h-13zM32 47h13v1h-13zM48 47h13v1h-13zM0 48h13v1h-13zM16 48h13v1h-13zM32 48h13v1h-13zM48 48h13v1h-13zM0 49h13v1h-13zM16 49h13v1h-13zM32 49h13v1h-13zM48 49h13v1h-13zM0 50h13v1h-13zM16 50h13v1h-13zM32 50h13v1h-13zM48 50h13v1h-13zM0 51h13v1h-13zM16 51h13v1h-13zM32 51h13v1h-13zM48 51h13v1h-13zM0 52h13v1h-13zM16 52h13v1h-13zM32 52h13v1h-13zM48 52h13v1h-13zM0 53h13v1h-13zM16 53h13v1h-13zM32 53h13v1h-13zM48 53h13v1h-13zM0 54h13v1h-13zM16 54h13v1h-13zM32 54h13v1h-13zM48 54h13v1h-13zM0 55h13v1h-13zM16 55h13v1h-13zM32 55h13v1h-13zM48 55h13v1h-13zM0 56h13v1h-13zM16 56h13v1h-13zM32 56h13v1h-13zM48 56h13v1h-13zM0 57h13v1h-13zM16 57h13v1h-13zM32 57h13v1h-13zM48 57h13v1h-13zM0 58h13v1h-13zM16 58h13v1h-13zM32 58h13v1h-13zM48 58h13v1h-13zM0 59h13v1h-13zM16 59h13v1h-13zM32 59h13v1h-13zM48 59h13v1h-13zM0 60h13v1h-13zM16 60h13v1h-13zM32 60h13v1h-13zM48 60h13v1h-13zM0 61h13v1h-13zM16 61h13v1h-13zM32 61h13v1h-13zM48 61h13v1h-13zM0 62h13v1h-13zM16 62h13v1h-13zM32 62h13v1h-13zM48 62h13v1h-13zM0 63h13v1h-13zM16 63h13v1h-13zM32 63h13v1h-13zM48 63h13v1h-13z" style="fill:#fff;fill-opacity:1.000"/>
+  </g>
+  <rect x="360.0" y="356.0" width="120.0" height="108.0" class="o5ff-sline" style="stroke-width:1"/>
+  <text x="16.0" y="406.0" class="o5ff-tink o5ff-b" style="font-size:15px" text-anchor="start">② 가로 슬릿</text>
+  <text x="500.0" y="396.0" class="o5ff-tink" style="font-size:14px" text-anchor="start"><tspan class="o5ff-it">f</tspan><tspan dy="4" style="font-size:10px"><tspan class="o5ff-it">y</tspan></tspan><tspan dy="-4">​</tspan> = 0 줄만 통과</text>
+  <text x="500.0" y="416.0" class="o5ff-tink" style="font-size:14px" text-anchor="start">→ 세로 철사만</text>
+  <rect x="210.0" y="405.8" width="120.0" height="8.3" rx="0" class="o5ff-fsamber"  style="fill-opacity:0.25;stroke:var(--fig-amber);stroke-width:1.6"/>
+  <rect x="210.0" y="476.0" width="120.0" height="108.0" style="fill:#000;stroke:none"/>
+  <g transform="translate(210.00 476.00) scale(1.8462 1.6615)" style="shape-rendering:crispEdges">
+  <path d="M0 0h1v1h-1zM64 0h1v1h-1zM0 64h1v1h-1zM64 64h1v1h-1z" style="fill:#fff;fill-opacity:0.125"/>
+  <path d="M8 0h1v1h-1zM16 0h1v1h-1zM24 0h1v1h-1zM40 0h1v1h-1zM48 0h1v1h-1zM56 0h1v1h-1zM0 8h1v1h-1zM8 8h1v1h-1zM56 8h1v1h-1zM64 8h1v1h-1zM0 16h1v1h-1zM64 16h1v1h-1zM0 24h1v1h-1zM64 24h1v1h-1zM0 40h1v1h-1zM64 40h1v1h-1zM0 48h1v1h-1zM64 48h1v1h-1zM0 56h1v1h-1zM8 56h1v1h-1zM56 56h1v1h-1zM64 56h1v1h-1zM8 64h1v1h-1zM16 64h1v1h-1zM24 64h1v1h-1zM40 64h1v1h-1zM48 64h1v1h-1zM56 64h1v1h-1z" style="fill:#fff;fill-opacity:0.250"/>
+  <path d="M16 8h1v1h-1zM24 8h1v1h-1zM40 8h1v1h-1zM48 8h1v1h-1zM8 16h1v1h-1zM16 16h1v1h-1zM48 16h1v1h-1zM56 16h1v1h-1zM8 24h1v1h-1zM56 24h1v1h-1zM8 40h1v1h-1zM56 40h1v1h-1zM8 48h1v1h-1zM16 48h1v1h-1zM48 48h1v1h-1zM56 48h1v1h-1zM16 56h1v1h-1zM24 56h1v1h-1zM40 56h1v1h-1zM48 56h1v1h-1z" style="fill:#fff;fill-opacity:0.375"/>
+  <path d="M32 0h1v1h-1zM24 16h1v1h-1zM40 16h1v1h-1zM16 24h1v1h-1zM24 24h1v1h-1zM40 24h1v1h-1zM48 24h1v1h-1zM0 32h1v1h-1zM64 32h1v1h-1zM16 40h1v1h-1zM24 40h1v1h-1zM40 40h1v1h-1zM48 40h1v1h-1zM24 48h1v1h-1zM40 48h1v1h-1zM32 64h1v1h-1z" style="fill:#fff;fill-opacity:0.500"/>
+  <path d="M32 8h1v1h-1zM8 32h1v1h-1zM56 32h1v1h-1zM32 56h1v1h-1z" style="fill:#fff;fill-opacity:0.625"/>
+  <path d="M32 16h1v1h-1zM32 24h1v1h-1zM16 32h1v1h-1zM24 32h1v1h-1zM40 32h1v1h-1zM48 32h1v1h-1zM32 40h1v1h-1zM32 48h1v1h-1z" style="fill:#fff;fill-opacity:0.750"/>
+  <path d="M32 32h1v1h-1z" style="fill:#fff;fill-opacity:1.000"/>
+  </g>
+  <rect x="210.0" y="476.0" width="120.0" height="108.0" class="o5ff-sline" style="stroke-width:1"/>
+  <rect x="360.0" y="476.0" width="120.0" height="108.0" style="fill:#000;stroke:none"/>
+  <g transform="translate(360.00 476.00) scale(1.8750 1.6875)" style="shape-rendering:crispEdges">
+  <path d="M0 0h64v1h-64zM0 1h64v1h-64zM0 2h64v1h-64zM0 3h64v1h-64zM0 4h64v1h-64zM0 5h64v1h-64zM0 6h64v1h-64zM0 7h64v1h-64zM0 8h64v1h-64zM0 9h64v1h-64zM0 10h64v1h-64zM0 11h64v1h-64zM0 12h64v1h-64zM0 16h64v1h-64zM0 17h64v1h-64zM0 18h64v1h-64zM0 19h64v1h-64zM0 20h64v1h-64zM0 21h64v1h-64zM0 22h64v1h-64zM0 23h64v1h-64zM0 24h64v1h-64zM0 25h64v1h-64zM0 26h64v1h-64zM0 27h64v1h-64zM0 28h64v1h-64zM0 32h64v1h-64zM0 33h64v1h-64zM0 34h64v1h-64zM0 35h64v1h-64zM0 36h64v1h-64zM0 37h64v1h-64zM0 38h64v1h-64zM0 39h64v1h-64zM0 40h64v1h-64zM0 41h64v1h-64zM0 42h64v1h-64zM0 43h64v1h-64zM0 44h64v1h-64zM0 48h64v1h-64zM0 49h64v1h-64zM0 50h64v1h-64zM0 51h64v1h-64zM0 52h64v1h-64zM0 53h64v1h-64zM0 54h64v1h-64zM0 55h64v1h-64zM0 56h64v1h-64zM0 57h64v1h-64zM0 58h64v1h-64zM0 59h64v1h-64zM0 60h64v1h-64z" style="fill:#fff;fill-opacity:1.000"/>
+  </g>
+  <rect x="360.0" y="476.0" width="120.0" height="108.0" class="o5ff-sline" style="stroke-width:1"/>
+  <text x="16.0" y="526.0" class="o5ff-tink o5ff-b" style="font-size:15px" text-anchor="start">③ 세로 슬릿</text>
+  <text x="500.0" y="516.0" class="o5ff-tink" style="font-size:14px" text-anchor="start"><tspan class="o5ff-it">f</tspan><tspan dy="4" style="font-size:10px"><tspan class="o5ff-it">x</tspan></tspan><tspan dy="-4">​</tspan> = 0 줄만 통과</text>
+  <text x="500.0" y="536.0" class="o5ff-tink" style="font-size:14px" text-anchor="start">→ 가로 철사만</text>
+  <rect x="265.4" y="476.0" width="9.2" height="108.0" rx="0" class="o5ff-fsamber" style="fill-opacity:0.25;stroke:var(--fig-amber);stroke-width:1.6"/>
+  <rect x="210.0" y="596.0" width="120.0" height="108.0" style="fill:#000;stroke:none"/>
+  <g transform="translate(210.00 596.00) scale(1.8462 1.6615)" style="shape-rendering:crispEdges">
+  <path d="M0 0h1v1h-1zM64 0h1v1h-1zM0 64h1v1h-1zM64 64h1v1h-1z" style="fill:#fff;fill-opacity:0.125"/>
+  <path d="M8 0h1v1h-1zM16 0h1v1h-1zM24 0h1v1h-1zM40 0h1v1h-1zM48 0h1v1h-1zM56 0h1v1h-1zM0 8h1v1h-1zM8 8h1v1h-1zM56 8h1v1h-1zM64 8h1v1h-1zM0 16h1v1h-1zM64 16h1v1h-1zM0 24h1v1h-1zM64 24h1v1h-1zM0 40h1v1h-1zM64 40h1v1h-1zM0 48h1v1h-1zM64 48h1v1h-1zM0 56h1v1h-1zM8 56h1v1h-1zM56 56h1v1h-1zM64 56h1v1h-1zM8 64h1v1h-1zM16 64h1v1h-1zM24 64h1v1h-1zM40 64h1v1h-1zM48 64h1v1h-1zM56 64h1v1h-1z" style="fill:#fff;fill-opacity:0.250"/>
+  <path d="M16 8h1v1h-1zM24 8h1v1h-1zM40 8h1v1h-1zM48 8h1v1h-1zM8 16h1v1h-1zM16 16h1v1h-1zM48 16h1v1h-1zM56 16h1v1h-1zM8 24h1v1h-1zM56 24h1v1h-1zM8 40h1v1h-1zM56 40h1v1h-1zM8 48h1v1h-1zM16 48h1v1h-1zM48 48h1v1h-1zM56 48h1v1h-1zM16 56h1v1h-1zM24 56h1v1h-1zM40 56h1v1h-1zM48 56h1v1h-1z" style="fill:#fff;fill-opacity:0.375"/>
+  <path d="M32 0h1v1h-1zM24 16h1v1h-1zM40 16h1v1h-1zM16 24h1v1h-1zM24 24h1v1h-1zM40 24h1v1h-1zM48 24h1v1h-1zM0 32h1v1h-1zM64 32h1v1h-1zM16 40h1v1h-1zM24 40h1v1h-1zM40 40h1v1h-1zM48 40h1v1h-1zM24 48h1v1h-1zM40 48h1v1h-1zM32 64h1v1h-1z" style="fill:#fff;fill-opacity:0.500"/>
+  <path d="M32 8h1v1h-1zM8 32h1v1h-1zM56 32h1v1h-1zM32 56h1v1h-1z" style="fill:#fff;fill-opacity:0.625"/>
+  <path d="M32 16h1v1h-1zM32 24h1v1h-1zM16 32h1v1h-1zM24 32h1v1h-1zM40 32h1v1h-1zM48 32h1v1h-1zM32 40h1v1h-1zM32 48h1v1h-1z" style="fill:#fff;fill-opacity:0.750"/>
+  <path d="M32 32h1v1h-1z" style="fill:#fff;fill-opacity:1.000"/>
+  </g>
+  <rect x="210.0" y="596.0" width="120.0" height="108.0" class="o5ff-sline" style="stroke-width:1"/>
+  <rect x="360.0" y="596.0" width="120.0" height="108.0" style="fill:#000;stroke:none"/>
+  <g transform="translate(360.00 596.00) scale(1.8750 1.6875)" style="shape-rendering:crispEdges">
+  <path d="M0 0h13v1h-13zM16 0h13v1h-13zM32 0h13v1h-13zM48 0h13v1h-13zM0 1h13v1h-13zM16 1h13v1h-13zM32 1h13v1h-13zM48 1h13v1h-13zM0 2h13v1h-13zM16 2h13v1h-13zM32 2h13v1h-13zM48 2h13v1h-13zM0 3h13v1h-13zM16 3h13v1h-13zM32 3h13v1h-13zM48 3h13v1h-13zM0 4h13v1h-13zM16 4h13v1h-13zM32 4h13v1h-13zM48 4h13v1h-13zM0 5h13v1h-13zM16 5h13v1h-13zM32 5h13v1h-13zM48 5h13v1h-13zM0 6h13v1h-13zM16 6h13v1h-13zM32 6h13v1h-13zM48 6h13v1h-13zM0 7h13v1h-13zM16 7h13v1h-13zM32 7h13v1h-13zM48 7h13v1h-13zM0 8h13v1h-13zM16 8h13v1h-13zM32 8h13v1h-13zM48 8h13v1h-13zM0 9h13v1h-13zM16 9h13v1h-13zM32 9h13v1h-13zM48 9h13v1h-13zM0 10h13v1h-13zM16 10h13v1h-13zM32 10h13v1h-13zM48 10h13v1h-13zM0 11h13v1h-13zM16 11h13v1h-13zM32 11h13v1h-13zM48 11h13v1h-13zM0 12h13v1h-13zM16 12h13v1h-13zM32 12h13v1h-13zM48 12h13v1h-13zM0 16h13v1h-13zM16 16h13v1h-13zM32 16h13v1h-13zM48 16h13v1h-13zM0 17h13v1h-13zM16 17h13v1h-13zM32 17h13v1h-13zM48 17h13v1h-13zM0 18h13v1h-13zM16 18h13v1h-13zM32 18h13v1h-13zM48 18h13v1h-13zM0 19h13v1h-13zM16 19h13v1h-13zM32 19h13v1h-13zM48 19h13v1h-13zM0 20h13v1h-13zM16 20h13v1h-13zM32 20h13v1h-13zM48 20h13v1h-13zM0 21h13v1h-13zM16 21h13v1h-13zM32 21h13v1h-13zM48 21h13v1h-13zM0 22h13v1h-13zM16 22h13v1h-13zM32 22h13v1h-13zM48 22h13v1h-13zM0 23h13v1h-13zM16 23h13v1h-13zM32 23h13v1h-13zM48 23h13v1h-13zM0 24h13v1h-13zM16 24h13v1h-13zM32 24h13v1h-13zM48 24h13v1h-13zM0 25h13v1h-13zM16 25h13v1h-13zM32 25h13v1h-13zM48 25h13v1h-13zM0 26h13v1h-13zM16 26h13v1h-13zM32 26h13v1h-13zM48 26h13v1h-13zM0 27h13v1h-13zM16 27h13v1h-13zM32 27h13v1h-13zM48 27h13v1h-13zM0 28h13v1h-13zM16 28h13v1h-13zM32 28h13v1h-13zM48 28h13v1h-13zM0 32h13v1h-13zM16 32h13v1h-13zM32 32h13v1h-13zM48 32h13v1h-13zM0 33h13v1h-13zM16 33h13v1h-13zM32 33h13v1h-13zM48 33h13v1h-13zM0 34h13v1h-13zM16 34h13v1h-13zM32 34h13v1h-13zM48 34h13v1h-13zM0 35h13v1h-13zM16 35h13v1h-13zM32 35h13v1h-13zM48 35h13v1h-13zM0 36h13v1h-13zM16 36h13v1h-13zM32 36h13v1h-13zM48 36h13v1h-13zM0 37h13v1h-13zM16 37h13v1h-13zM32 37h13v1h-13zM48 37h13v1h-13zM0 38h13v1h-13zM16 38h13v1h-13zM32 38h13v1h-13zM48 38h13v1h-13zM0 39h13v1h-13zM16 39h13v1h-13zM32 39h13v1h-13zM48 39h13v1h-13zM0 40h13v1h-13zM16 40h13v1h-13zM32 40h13v1h-13zM48 40h13v1h-13zM0 41h13v1h-13zM16 41h13v1h-13zM32 41h13v1h-13zM48 41h13v1h-13zM0 42h13v1h-13zM16 42h13v1h-13zM32 42h13v1h-13zM48 42h13v1h-13zM0 43h13v1h-13zM16 43h13v1h-13zM32 43h13v1h-13zM48 43h13v1h-13zM0 44h13v1h-13zM16 44h13v1h-13zM32 44h13v1h-13zM48 44h13v1h-13zM0 48h13v1h-13zM16 48h13v1h-13zM32 48h13v1h-13zM48 48h13v1h-13zM0 49h13v1h-13zM16 49h13v1h-13zM32 49h13v1h-13zM48 49h13v1h-13zM0 50h13v1h-13zM16 50h13v1h-13zM32 50h13v1h-13zM48 50h13v1h-13zM0 51h13v1h-13zM16 51h13v1h-13zM32 51h13v1h-13zM48 51h13v1h-13zM0 52h13v1h-13zM16 52h13v1h-13zM32 52h13v1h-13zM48 52h13v1h-13zM0 53h13v1h-13zM16 53h13v1h-13zM32 53h13v1h-13zM48 53h13v1h-13zM0 54h13v1h-13zM16 54h13v1h-13zM32 54h13v1h-13zM48 54h13v1h-13zM0 55h13v1h-13zM16 55h13v1h-13zM32 55h13v1h-13zM48 55h13v1h-13zM0 56h13v1h-13zM16 56h13v1h-13zM32 56h13v1h-13zM48 56h13v1h-13zM0 57h13v1h-13zM16 57h13v1h-13zM32 57h13v1h-13zM48 57h13v1h-13zM0 58h13v1h-13zM16 58h13v1h-13zM32 58h13v1h-13zM48 58h13v1h-13zM0 59h13v1h-13zM16 59h13v1h-13zM32 59h13v1h-13zM48 59h13v1h-13zM0 60h13v1h-13zM16 60h13v1h-13zM32 60h13v1h-13zM48 60h13v1h-13z" style="fill:#fff;fill-opacity:0.300"/>
+  <path d="M13 0h3v1h-3zM29 0h3v1h-3zM45 0h3v1h-3zM61 0h3v1h-3zM13 1h3v1h-3zM29 1h3v1h-3zM45 1h3v1h-3zM61 1h3v1h-3zM13 2h3v1h-3zM29 2h3v1h-3zM45 2h3v1h-3zM61 2h3v1h-3zM13 3h3v1h-3zM29 3h3v1h-3zM45 3h3v1h-3zM61 3h3v1h-3zM13 4h3v1h-3zM29 4h3v1h-3zM45 4h3v1h-3zM61 4h3v1h-3zM13 5h3v1h-3zM29 5h3v1h-3zM45 5h3v1h-3zM61 5h3v1h-3zM13 6h3v1h-3zM29 6h3v1h-3zM45 6h3v1h-3zM61 6h3v1h-3zM13 7h3v1h-3zM29 7h3v1h-3zM45 7h3v1h-3zM61 7h3v1h-3zM13 8h3v1h-3zM29 8h3v1h-3zM45 8h3v1h-3zM61 8h3v1h-3zM13 9h3v1h-3zM29 9h3v1h-3zM45 9h3v1h-3zM61 9h3v1h-3zM13 10h3v1h-3zM29 10h3v1h-3zM45 10h3v1h-3zM61 10h3v1h-3zM13 11h3v1h-3zM29 11h3v1h-3zM45 11h3v1h-3zM61 11h3v1h-3zM13 12h3v1h-3zM29 12h3v1h-3zM45 12h3v1h-3zM61 12h3v1h-3zM0 13h64v1h-64zM0 14h64v1h-64zM0 15h64v1h-64zM13 16h3v1h-3zM29 16h3v1h-3zM45 16h3v1h-3zM61 16h3v1h-3zM13 17h3v1h-3zM29 17h3v1h-3zM45 17h3v1h-3zM61 17h3v1h-3zM13 18h3v1h-3zM29 18h3v1h-3zM45 18h3v1h-3zM61 18h3v1h-3zM13 19h3v1h-3zM29 19h3v1h-3zM45 19h3v1h-3zM61 19h3v1h-3zM13 20h3v1h-3zM29 20h3v1h-3zM45 20h3v1h-3zM61 20h3v1h-3zM13 21h3v1h-3zM29 21h3v1h-3zM45 21h3v1h-3zM61 21h3v1h-3zM13 22h3v1h-3zM29 22h3v1h-3zM45 22h3v1h-3zM61 22h3v1h-3zM13 23h3v1h-3zM29 23h3v1h-3zM45 23h3v1h-3zM61 23h3v1h-3zM13 24h3v1h-3zM29 24h3v1h-3zM45 24h3v1h-3zM61 24h3v1h-3zM13 25h3v1h-3zM29 25h3v1h-3zM45 25h3v1h-3zM61 25h3v1h-3zM13 26h3v1h-3zM29 26h3v1h-3zM45 26h3v1h-3zM61 26h3v1h-3zM13 27h3v1h-3zM29 27h3v1h-3zM45 27h3v1h-3zM61 27h3v1h-3zM13 28h3v1h-3zM29 28h3v1h-3zM45 28h3v1h-3zM61 28h3v1h-3zM0 29h64v1h-64zM0 30h64v1h-64zM0 31h64v1h-64zM13 32h3v1h-3zM29 32h3v1h-3zM45 32h3v1h-3zM61 32h3v1h-3zM13 33h3v1h-3zM29 33h3v1h-3zM45 33h3v1h-3zM61 33h3v1h-3zM13 34h3v1h-3zM29 34h3v1h-3zM45 34h3v1h-3zM61 34h3v1h-3zM13 35h3v1h-3zM29 35h3v1h-3zM45 35h3v1h-3zM61 35h3v1h-3zM13 36h3v1h-3zM29 36h3v1h-3zM45 36h3v1h-3zM61 36h3v1h-3zM13 37h3v1h-3zM29 37h3v1h-3zM45 37h3v1h-3zM61 37h3v1h-3zM13 38h3v1h-3zM29 38h3v1h-3zM45 38h3v1h-3zM61 38h3v1h-3zM13 39h3v1h-3zM29 39h3v1h-3zM45 39h3v1h-3zM61 39h3v1h-3zM13 40h3v1h-3zM29 40h3v1h-3zM45 40h3v1h-3zM61 40h3v1h-3zM13 41h3v1h-3zM29 41h3v1h-3zM45 41h3v1h-3zM61 41h3v1h-3zM13 42h3v1h-3zM29 42h3v1h-3zM45 42h3v1h-3zM61 42h3v1h-3zM13 43h3v1h-3zM29 43h3v1h-3zM45 43h3v1h-3zM61 43h3v1h-3zM13 44h3v1h-3zM29 44h3v1h-3zM45 44h3v1h-3zM61 44h3v1h-3zM0 45h64v1h-64zM0 46h64v1h-64zM0 47h64v1h-64zM13 48h3v1h-3zM29 48h3v1h-3zM45 48h3v1h-3zM61 48h3v1h-3zM13 49h3v1h-3zM29 49h3v1h-3zM45 49h3v1h-3zM61 49h3v1h-3zM13 50h3v1h-3zM29 50h3v1h-3zM45 50h3v1h-3zM61 50h3v1h-3zM13 51h3v1h-3zM29 51h3v1h-3zM45 51h3v1h-3zM61 51h3v1h-3zM13 52h3v1h-3zM29 52h3v1h-3zM45 52h3v1h-3zM61 52h3v1h-3zM13 53h3v1h-3zM29 53h3v1h-3zM45 53h3v1h-3zM61 53h3v1h-3zM13 54h3v1h-3zM29 54h3v1h-3zM45 54h3v1h-3zM61 54h3v1h-3zM13 55h3v1h-3zM29 55h3v1h-3zM45 55h3v1h-3zM61 55h3v1h-3zM13 56h3v1h-3zM29 56h3v1h-3zM45 56h3v1h-3zM61 56h3v1h-3zM13 57h3v1h-3zM29 57h3v1h-3zM45 57h3v1h-3zM61 57h3v1h-3zM13 58h3v1h-3zM29 58h3v1h-3zM45 58h3v1h-3zM61 58h3v1h-3zM13 59h3v1h-3zM29 59h3v1h-3zM45 59h3v1h-3zM61 59h3v1h-3zM13 60h3v1h-3zM29 60h3v1h-3zM45 60h3v1h-3zM61 60h3v1h-3zM0 61h64v1h-64zM0 62h64v1h-64zM0 63h64v1h-64z" style="fill:#fff;fill-opacity:1.000"/>
+  </g>
+  <rect x="360.0" y="596.0" width="120.0" height="108.0" class="o5ff-sline" style="stroke-width:1"/>
+  <text x="16.0" y="646.0" class="o5ff-tink o5ff-b" style="font-size:15px" text-anchor="start">④ 0차만 가림</text>
+  <text x="500.0" y="636.0" class="o5ff-tink" style="font-size:14px" text-anchor="start">0차를 지우면</text>
+  <text x="500.0" y="656.0" class="o5ff-tink" style="font-size:14px" text-anchor="start">밝은 바탕이 어두워지고</text>
+  <text x="500.0" y="676.0" class="o5ff-tink" style="font-size:14px" text-anchor="start">철사 가장자리가 밝다(대비 반전)</text>
+  <circle cx="270.0" cy="650.0" r="4.5" class="o5ff-famber" style="stroke:var(--fig-amber);stroke-width:1.2"/>
+</svg>

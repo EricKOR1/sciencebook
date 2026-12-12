@@ -110,3 +110,10 @@
 - 상태의 위상차 $\delta$ ($E_y$ 가 $E_x$ 보다 늦는 양), 소자의 위상 지연 $\Gamma=2\pi(n_s-n_f)d/\lambda_0$. 스토크스 $S_3=I_R-I_L$. 좌표 회전 $R(\theta)=\begin{pmatrix}c&s\\-s&c\end{pmatrix}$, 방위 $\theta$ 인 소자는 $R(-\theta)T_0R(\theta)$. 광학 활성 $\beta=\pi d(n_R-n_L)/\lambda_0$. 베르데 상수 $\mathcal V_B$ (가시도 $\mathcal V$ 와 구별).
 ### 광학 — optics-3 이 실제로 쓴 약속
 - 세기 $I=\langle\lvert E\rvert^2\rangle$(비례 상수 생략), 결맞음 정도 $\gamma_{12}(\tau)=\langle E_1^*(t)E_2(t+\tau)\rangle/\sqrt{I_1I_2}$, 가시도 $\mathcal V$, 위상차 $\delta$, 광경로차 $\Delta$, 피네스 $\mathcal F$·피네스 계수 $F$, 분해능 $\mathcal R$, 막·에탈론 두께 $d$, 결맞음 시간 $\tau_c\approx1/\Delta\nu$.
+
+### 고체물리학 — solid-1 이 실제로 쓴 약속
+- 산란: 입사 파수 **k**, 산란 파수 **k′**, Δ**k** = **k′** − **k** = **G**(라우에 조건). optics-4 의 **k**₀·**k** 와 다르다고 본문에서 밝혔다.
+- 구조 인자 S_G = Σ_j f_j e^{−i G·r_j}(지수 부호 −). umath-6 의 결정학 F_hkl(+ 부호)은 그 켤레. 공간 푸리에 변환은 e^{−i k·r}, 산란 진폭 ∫ n e^{−iΔk·r} dV, S_G = V_c n_G.
+- 육방 격자의 실공간 기본 벡터 사잇각 120°.
+- 넘긴 것: 띠틈 → solid-5, 결합·마델룽 상수 → solid-2, 디바이–발러 인자 → solid-3. Cu₃Au 규칙도는 tstat-7 과 이었다.
+- 시뮬레이션 요청: (가) 2D 격자 ↔ 역격자 ↔ 브릴루앙 영역 ↔ 에발트 원 (나) 구조 인자와 분말 무늬.
