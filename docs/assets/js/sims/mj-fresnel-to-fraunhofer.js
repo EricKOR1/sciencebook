@@ -232,7 +232,7 @@
           ctx.strokeStyle = T.figRed; ctx.fillStyle = T.figRed; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(A1[0], A1[1]); ctx.lineTo(A2[0], A2[1]); ctx.stroke();
           var ang = Math.atan2(A2[1] - A1[1], A2[0] - A1[0]); ctx.beginPath(); ctx.moveTo(A2[0], A2[1]); ctx.lineTo(A2[0] - 9 * Math.cos(ang - 0.4), A2[1] - 9 * Math.sin(ang - 0.4)); ctx.lineTo(A2[0] - 9 * Math.cos(ang + 0.4), A2[1] - 9 * Math.sin(ang + 0.4)); ctx.fill();
           ctx.fillStyle = T.figInk; ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'left';
-          ctx.fillText('코르뉘 나선: 자(굵게) Δw = √(2N_F), 현(빨강)', cL + 4, cT + 14);
+          ctx.fillText('코르뉘 나선: 자(굵게) Δw = √(2N_F), 현(빨강)', cL, cT - 6);
           ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody;
           ctx.fillText('Z₊', P([0.5, 0.5])[0] + 6, P([0.5, 0.5])[1] - 4); ctx.fillText('Z₋', P([-0.5, -0.5])[0] - 22, P([-0.5, -0.5])[1] + 14);
         } else {

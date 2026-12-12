@@ -96,7 +96,7 @@
           ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'right'; ctx.fillStyle = dip < 0.98 ? T.figGreen : T.figMuted;
           ctx.fillText(dip < 0.98 ? '골: 봉우리의 ' + (dip * 100).toFixed(0) + ' % — 분해됨' : '골 없음 — 한 봉우리로 보임', R, gT - 6);
           ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontMono; ctx.textAlign = 'center';
-          [-1, -0.5, 0, 0.5, 1].forEach(function (f) { var t = tc + f * span; ctx.fillText((t / D2R).toFixed(span / D2R < 0.01 ? 4 : span / D2R < 0.1 ? 3 : 2) + '°', SX(t), gB + 14); });
+          (narrow ? [-0.6, 0, 0.6] : [-1, -0.5, 0, 0.5, 1]).forEach(function (f) { var t = tc + f * span; ctx.fillText((t / D2R).toFixed(span / D2R < 0.01 ? 4 : span / D2R < 0.1 ? 3 : 2) + '°', SX(t), gB + 14); });
           ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left'; ctx.fillStyle = T.figBlue;
           ctx.fillText(st.l1 + ' nm', L + 6, gT + 12); ctx.fillStyle = T.figRed; ctx.fillText(st.l2 + ' nm', L + 6, gT + 26);
           ctx.fillStyle = T.figMuted; ctx.fillText('세로: 상대 세기(포락선 ' + (envc * 100).toFixed(0) + ' % 포함)', L + 6, gT + 40);
@@ -123,7 +123,7 @@
         for (var mm = 1; mm <= 12; mm++) { if (mm === st.m) continue; var l2 = st.m * lam / mm; if (l2 >= 200 && l2 <= 1100) ov.push(mm + '차 ' + l2.toFixed(0)); }
         ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left'; ctx.fillStyle = T.figMuted;
         ctx.fillText('같은 각에 겹치는 다른 차수(200~1100 nm): ' + (ov.length ? ov.slice(0, narrow ? 3 : 5).join(', ') + ' nm' : '없음'), 6, h - 10);
-        ctx.fillText('차수 m (막대 아래)', R - 110, bB + 26);
+        ctx.textAlign = 'right'; ctx.fillText('차수 m', x0 - 4, bB + 13);
       }
       api.onResize(draw);
       draw();

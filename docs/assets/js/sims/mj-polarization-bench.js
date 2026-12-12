@@ -89,7 +89,7 @@ Sims.register('mj-polarization-bench', {
     }
 
     // ── 2D 광학대
-    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.45 : 0.4; }, label: '광학대 위 각 소자 뒤의 편광 타원, 존스 벡터, 스토크스 매개변수' });
+    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.95 : 0.5; }, label: '광학대 위 각 소자 뒤의 편광 타원, 존스 벡터, 스토크스 매개변수' });
     var ctx = cv.ctx;
     function drawBench() {
       var T = api.tokens(), w = cv.w, h = cv.h;
@@ -103,7 +103,7 @@ Sims.register('mj-polarization-bench', {
         ctx.strokeStyle = T.figLine; ctx.lineWidth = 1; ctx.strokeRect(x0 + 3, y0 + 3, cw - 6, chh - 6);
         ctx.fillStyle = T.figInk; ctx.font = '600 12px ' + T.fontBody; ctx.textAlign = 'left';
         ctx.fillText(sg.name, x0 + 8, y0 + 18, cw - 14);
-        var r = Math.min(cw * 0.3, chh * 0.22), cx = x0 + cw / 2, cy = y0 + 30 + r;
+        var r = Math.max(14, Math.min(cw * 0.28, (chh - 128) / 2)), cx = x0 + cw / 2, cy = y0 + 30 + r;
         ctx.strokeStyle = T.figLine; ctx.beginPath(); ctx.moveTo(cx - r - 6, cy); ctx.lineTo(cx + r + 6, cy); ctx.moveTo(cx, cy - r - 6); ctx.lineTo(cx, cy + r + 6); ctx.stroke();
         if (sg.slot && sg.slot.t !== 'rot') {   // 소자의 축(빠른 축·투과축)
           var a = sg.slot.th * D2R;

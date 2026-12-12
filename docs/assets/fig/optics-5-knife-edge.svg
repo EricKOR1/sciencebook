@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-labelledby="t-optics-5-knife-edge d-optics-5-knife-edge">
+  <title id="t-optics-5-knife-edge">그림 광학 5-12 칼날법으로 빔 반지름 재기</title>
+  <desc id="d-optics-5-knife-edge">왼쪽: 광학대 위에 He–Ne 레이저, 초점 거리 200 mm 렌즈, 마이크로미터 이동대에 단 면도날(빔을 가로질러 움직인다), 광검출기를 차례로 둔다. 오른쪽: 칼날 위치 x 에 대한 투과 비 P/P_전체 = ½ erfc[√2(x − x₀)/w] 곡선(예시 w = 100 μm, x₀ = 0). 투과가 0.84 와 0.16 인 두 위치의 간격이 빔 반지름 w 와 같다.</desc>
+  <style>
+    .o5ke-sink{fill:none;stroke:var(--fig-ink)}
+    .o5ke-fink{fill:var(--fig-ink);stroke:none}
+    .o5ke-tink{fill:var(--fig-ink)}
+    .o5ke-smuted{fill:none;stroke:var(--fig-muted)}
+    .o5ke-fmuted{fill:var(--fig-muted);stroke:none}
+    .o5ke-tmuted{fill:var(--fig-muted)}
+    .o5ke-sline{fill:none;stroke:var(--fig-line)}
+    .o5ke-fline{fill:var(--fig-line);stroke:none}
+    .o5ke-tline{fill:var(--fig-line)}
+    .o5ke-sblue{fill:none;stroke:var(--fig-blue)}
+    .o5ke-fblue{fill:var(--fig-blue);stroke:none}
+    .o5ke-tblue{fill:var(--fig-blue)}
+    .o5ke-sred{fill:none;stroke:var(--fig-red)}
+    .o5ke-fred{fill:var(--fig-red);stroke:none}
+    .o5ke-tred{fill:var(--fig-red)}
+    .o5ke-sgreen{fill:none;stroke:var(--fig-green)}
+    .o5ke-fgreen{fill:var(--fig-green);stroke:none}
+    .o5ke-tgreen{fill:var(--fig-green)}
+    .o5ke-samber{fill:none;stroke:var(--fig-amber)}
+    .o5ke-famber{fill:var(--fig-amber);stroke:none}
+    .o5ke-tamber{fill:var(--fig-amber)}
+    .o5ke-sviolet{fill:none;stroke:var(--fig-violet)}
+    .o5ke-fviolet{fill:var(--fig-violet);stroke:none}
+    .o5ke-tviolet{fill:var(--fig-violet)}
+    .o5ke-steal{fill:none;stroke:var(--fig-teal)}
+    .o5ke-fteal{fill:var(--fig-teal);stroke:none}
+    .o5ke-tteal{fill:var(--fig-teal)}
+    .o5ke-saccent{fill:none;stroke:var(--fig-accent)}
+    .o5ke-faccent{fill:var(--fig-accent);stroke:none}
+    .o5ke-taccent{fill:var(--fig-accent)}
+    .o5ke-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .o5ke-fsred{fill:var(--fig-soft-red);stroke:none}
+    .o5ke-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .o5ke-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .o5ke-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .o5ke-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .o5ke-fpaper{fill:var(--fig-paper)}
+    .o5ke-fpanel{fill:var(--fig-panel)}
+    .o5ke-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .o5ke-it{font-style:italic}
+    .o5ke-b{font-weight:600}
+  </style>
+  <rect x="16.0" y="136.0" width="70.0" height="28.0" rx="0" class="o5ke-fsred" style="stroke:var(--fig-red);stroke-width:1.2"/>
+  <text x="51.0" y="155.0" class="o5ke-tred" style="font-size:13px" text-anchor="middle">He–Ne</text>
+  <line x1="86.0" y1="150.0" x2="340.0" y2="150.0" class="o5ke-sred" style="stroke-width:1.6"/>
+  <line x1="140.0" y1="116.0" x2="140.0" y2="184.0" class="o5ke-sblue" style="stroke-width:2.2"/>
+  <polyline points="133.0,123.0 140.0,116.0 147.0,123.0" class="o5ke-sblue" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <polyline points="133.0,177.0 140.0,184.0 147.0,177.0" class="o5ke-sblue" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <text x="140.0" y="208.0" class="o5ke-tblue" style="font-size:13px" text-anchor="middle">렌즈</text>
+  <text x="140.0" y="226.0" class="o5ke-tblue" style="font-size:13px" text-anchor="middle"><tspan class="o5ke-it">f</tspan> = 200 mm</text>
+  <polygon points="236,110 252,110 252,152 240,152" class="o5ke-fmuted" style="stroke:var(--fig-ink);stroke-width:1"/>
+  <rect x="222.0" y="190.0" width="50.0" height="14.0" rx="0" class="o5ke-fpanel" style="stroke:var(--fig-ink);stroke-width:1"/>
+  <line x1="246.0" y1="152.0" x2="246.0" y2="190.0" class="o5ke-sink" style="stroke-width:1.2"/>
+  <line x1="246.0" y1="214.0" x2="272.0" y2="214.0" class="o5ke-sink" style="stroke-width:1.3"/>
+  <polygon points="278.0,214.0 271.0,217.2 271.0,210.8" class="o5ke-fink"/>
+  <line x1="246.0" y1="214.0" x2="220.0" y2="214.0" class="o5ke-sink" style="stroke-width:1.3"/>
+  <polygon points="214.0,214.0 221.0,210.8 221.0,217.2" class="o5ke-fink"/>
+  <text x="246.0" y="234.0" class="o5ke-tink" style="font-size:13px" text-anchor="middle">면도날 이동(<tspan class="o5ke-it">x</tspan>)</text>
+  <rect x="340.0" y="132.0" width="20.0" height="36.0" rx="0" class="o5ke-fsviolet" style="stroke:var(--fig-violet);stroke-width:1.2"/>
+  <text x="350.0" y="124.0" class="o5ke-tviolet" style="font-size:13px" text-anchor="middle">광검출기</text>
+  <line x1="16.0" y1="250.0" x2="360.0" y2="250.0" class="o5ke-sink" style="stroke-width:3"/>
+  <text x="16.0" y="40.0" class="o5ke-tink o5ke-b" style="font-size:14px" text-anchor="start">측정 장치</text>
+  <line x1="457.0" y1="40.0" x2="457.0" y2="240.0" class="o5ke-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="511.0" y1="40.0" x2="511.0" y2="240.0" class="o5ke-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="565.0" y1="40.0" x2="565.0" y2="240.0" class="o5ke-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="619.0" y1="40.0" x2="619.0" y2="240.0" class="o5ke-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="673.0" y1="40.0" x2="673.0" y2="240.0" class="o5ke-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="430.0" y1="240.0" x2="700.0" y2="240.0" class="o5ke-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="430.0" y1="209.5" x2="700.0" y2="209.5" class="o5ke-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="430.0" y1="144.8" x2="700.0" y2="144.8" class="o5ke-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="430.0" y1="80.0" x2="700.0" y2="80.0" class="o5ke-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="430.0" y1="49.5" x2="700.0" y2="49.5" class="o5ke-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="430.0" y1="240.0" x2="700.0" y2="240.0" class="o5ke-sink" style="stroke-width:1.3"/>
+  <line x1="430.0" y1="40.0" x2="430.0" y2="240.0" class="o5ke-sink" style="stroke-width:1.3"/>
+  <line x1="457.0" y1="240.0" x2="457.0" y2="245.0" class="o5ke-sink" style="stroke-width:1"/>
+  <text x="457.0" y="259.0" class="o5ke-tink" style="font-size:13px" text-anchor="middle">−200</text>
+  <line x1="511.0" y1="240.0" x2="511.0" y2="245.0" class="o5ke-sink" style="stroke-width:1"/>
+  <text x="511.0" y="259.0" class="o5ke-tink" style="font-size:13px" text-anchor="middle">−100</text>
+  <line x1="565.0" y1="240.0" x2="565.0" y2="245.0" class="o5ke-sink" style="stroke-width:1"/>
+  <text x="565.0" y="259.0" class="o5ke-tink" style="font-size:13px" text-anchor="middle">0</text>
+  <line x1="619.0" y1="240.0" x2="619.0" y2="245.0" class="o5ke-sink" style="stroke-width:1"/>
+  <text x="619.0" y="259.0" class="o5ke-tink" style="font-size:13px" text-anchor="middle">100</text>
+  <line x1="673.0" y1="240.0" x2="673.0" y2="245.0" class="o5ke-sink" style="stroke-width:1"/>
+  <text x="673.0" y="259.0" class="o5ke-tink" style="font-size:13px" text-anchor="middle">200</text>
+  <line x1="425.0" y1="240.0" x2="430.0" y2="240.0" class="o5ke-sink" style="stroke-width:1"/>
+  <text x="422.0" y="244.5" class="o5ke-tink" style="font-size:13px" text-anchor="end">0</text>
+  <line x1="425.0" y1="209.5" x2="430.0" y2="209.5" class="o5ke-sink" style="stroke-width:1"/>
+  <text x="422.0" y="214.0" class="o5ke-tink" style="font-size:13px" text-anchor="end">0.16</text>
+  <line x1="425.0" y1="144.8" x2="430.0" y2="144.8" class="o5ke-sink" style="stroke-width:1"/>
+  <text x="422.0" y="149.3" class="o5ke-tink" style="font-size:13px" text-anchor="end">0.5</text>
+  <line x1="425.0" y1="80.0" x2="430.0" y2="80.0" class="o5ke-sink" style="stroke-width:1"/>
+  <text x="422.0" y="84.5" class="o5ke-tink" style="font-size:13px" text-anchor="end">0.84</text>
+  <line x1="425.0" y1="49.5" x2="430.0" y2="49.5" class="o5ke-sink" style="stroke-width:1"/>
+  <text x="422.0" y="54.0" class="o5ke-tink" style="font-size:13px" text-anchor="end">1</text>
+  <polyline points="430.0,49.5 477.4,49.6 487.5,49.9 495.6,50.5 503.1,51.6 509.2,53.2 514.6,55.4 520.0,58.6 523.4,61.3 526.1,63.8 531.5,70.0 536.9,77.9 542.3,87.7 547.7,99.3 553.2,112.5 558.6,126.8 574.1,170.0 578.9,182.2 582.9,191.8 588.3,203.1 593.1,211.6 598.5,219.5 603.9,225.8 609.3,230.4 612.0,232.2 615.4,234.1 618.8,235.6 622.2,236.7 630.3,238.5 638.4,239.4 649.2,239.8 700.0,240.0" class="o5ke-sred" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <line x1="430.0" y1="80.0" x2="700.0" y2="80.0" class="o5ke-sblue" style="stroke-width:1;stroke-dasharray:5 4"/>
+  <line x1="430.0" y1="209.5" x2="700.0" y2="209.5" class="o5ke-sblue" style="stroke-width:1;stroke-dasharray:5 4"/>
+  <circle cx="538.1" cy="80.0" r="3.5" class="o5ke-fblue" style="stroke:none"/>
+  <circle cx="591.9" cy="209.5" r="3.5" class="o5ke-fblue" style="stroke:none"/>
+  <line x1="538.1" y1="80.0" x2="538.1" y2="222.0" class="o5ke-sblue" style="stroke-width:0.9;stroke-dasharray:2 3"/>
+  <line x1="591.9" y1="209.5" x2="591.9" y2="222.0" class="o5ke-sblue" style="stroke-width:0.9;stroke-dasharray:2 3"/>
+  <line x1="565.0" y1="228.0" x2="585.9" y2="228.0" class="o5ke-sblue" style="stroke-width:1.1"/>
+  <polygon points="591.9,228.0 584.9,231.0 584.9,225.0" class="o5ke-fblue"/>
+  <line x1="565.0" y1="228.0" x2="544.1" y2="228.0" class="o5ke-sblue" style="stroke-width:1.1"/>
+  <polygon points="538.1,228.0 545.1,225.0 545.1,231.0" class="o5ke-fblue"/>
+  <line x1="538.1" y1="224.0" x2="538.1" y2="232.0" class="o5ke-sblue" style="stroke-width:1.1"/>
+  <line x1="591.9" y1="224.0" x2="591.9" y2="232.0" class="o5ke-sblue" style="stroke-width:1.1"/>
+  <text x="565.0" y="222.0" class="o5ke-tblue o5ke-halo" style="font-size:13px" text-anchor="middle">≈ <tspan class="o5ke-it">w</tspan></text>
+  <text x="565.0" y="284.0" class="o5ke-tink" style="font-size:13px" text-anchor="middle">칼날 위치 <tspan class="o5ke-it">x</tspan> (μm)</text>
+  <text x="420.0" y="30.0" class="o5ke-tink" style="font-size:13px" text-anchor="start">투과 비 <tspan class="o5ke-it">P</tspan>/<tspan class="o5ke-it">P</tspan><tspan dy="4" style="font-size:9px">전체</tspan><tspan dy="-4">​</tspan></text>
+  <text x="597.4" y="116.2" class="o5ke-tred o5ke-halo" style="font-size:13px" text-anchor="start">½ erfc</text>
+</svg>
