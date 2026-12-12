@@ -12,9 +12,9 @@ Sims.register('mj-adiabatic-demagnetization', {
       return y + Math.log1p(Math.exp(-2 * y)) - y * Math.tanh(y);
     }
     function fmtT(T) {
-      if (T >= 1) return T.toFixed(2) + ' K';
-      if (T >= 1e-3) return (T * 1e3).toPrecision(3) + ' mK';
-      if (T >= 1e-6) return (T * 1e6).toPrecision(3) + ' μK';
+      if (T >= 0.9995) return T.toFixed(2) + ' K';
+      if (T >= 0.9995e-3) return (T * 1e3).toPrecision(3) + ' mK';
+      if (T >= 0.9995e-6) return (T * 1e6).toPrecision(3) + ' μK';
       return (T * 1e9).toPrecision(3) + ' nK';
     }
     function fmtTick(e) {   // 로그 축 눈금 10^e K
@@ -104,7 +104,7 @@ Sims.register('mj-adiabatic-demagnetization', {
       xt.forEach(function (v, i) {
         var Tk = st.lin ? v : Math.pow(10, v), x = X(Tk);
         ctx.beginPath(); ctx.moveTo(x, r.y); ctx.lineTo(x, r.y + r.h); ctx.stroke();
-        if ((!narrow && xt.length <= 8) || st.lin || (hi - v) % 2 === 0) ctx.fillText(st.lin ? (v === 0 ? '0' : fmtT(v)) : fmtTick(v), x, r.y + r.h + 14);
+        if (st.lin ? (!narrow || i % 2 === 0) : ((!narrow && xt.length <= 8) || (hi - v) % 2 === 0)) ctx.fillText(st.lin ? (v === 0 ? '0' : fmtT(v)) : fmtTick(v), x, r.y + r.h + 14);
       });
       ctx.textAlign = 'right';
       [0, 0.2, 0.4, 0.6].forEach(function (s) { ctx.beginPath(); ctx.moveTo(r.x, Y(s)); ctx.lineTo(r.x + r.w, Y(s)); ctx.stroke(); ctx.fillText(s.toFixed(1), r.x - 5, Y(s) + 4); });
@@ -140,7 +140,7 @@ Sims.register('mj-adiabatic-demagnetization', {
       ctx.font = '12px ' + T.fontBody; ctx.fillStyle = T.figMuted; ctx.textAlign = 'right';
       ctx.fillText('ln 2', r.x + r.w - 6, Y(Math.LN2) - 5);
       rT.set(fmtT(st.T)); rB.set(st.B.toFixed(2) + ' T'); rS.set(Sr(st.T, st.B).toFixed(3));
-      rQ.set(st.Q == null ? '–' : st.Q.toFixed(2) + ' J/mol'); rF.set(st.Tf == null ? '–' : fmtT(st.Tf) + ' (' + st.n + '번째)');
+      rQ.set(st.Q == null ? '–' : st.Q < 1e-3 ? '≈ 0 J/mol' : (st.Q < 0.1 ? st.Q.toPrecision(2) : st.Q.toFixed(2)) + ' J/mol'); rF.set(st.Tf == null ? '–' : fmtT(st.Tf) + ' (' + st.n + '번째)');
     }
     function niceTicks(tmax) {
       var steps = [0.05, 0.1, 0.2, 0.5, 1], s = 1;

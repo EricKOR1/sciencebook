@@ -5,7 +5,7 @@ Sims.register('mj-brillouin-explorer', {
   init: function (api) {
     var MUB_K = 0.67171;   // μ_B/k_B (K/T)
     var Js = [0.5, 1, 1.5, 2, 2.5, 3, 3.5];
-    var st = { J: 3.5, g: 2, B: 2, lT: Math.log10(3), henry: false };
+    var st = { J: 3.5, g: 2, B: 1, lT: Math.log10(2), henry: false };
     var cv = api.canvas({ aspect: function (w) { return w < 640 ? 1.75 : 0.62; }, label: '준위 사다리와 점유, 브릴루앙 곡선, 엔트로피·열용량 곡선' });
     var ctx = cv.ctx;
     var rX = api.readout('x = g_Jμ_B JB/k_BT');

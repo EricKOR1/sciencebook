@@ -4,7 +4,7 @@ Sims.register('mj-langmuir-lattice-gas', {
   title: '저장고와 맞닿은 흡착 자리 — 랭뮤어 곡선과 입자 수 요동',
   caption: '압력 p를 바꾸면 기체(제논, m = 131.3 u, Z_int = 1)의 화학 퍼텐셜 μ = k_BT ln(p/k_BTn_Q)가 바뀌고, 400개 자리는 깁스 인자에 따라 붙었다 떨어지기를 되풀이한다(메트로폴리스 규칙: 자리 하나를 뒤집을 때 E − μN의 변화 Δ에 대해 확률 min(1, e^(−βΔ))로 받아들임). '
     + '"압력 훑기"를 누르면 여러 압력에서 잰 평균 점유율(점)이 랭뮤어 곡선 위에 찍히고, 아래 그래프에서 붙은 입자 수 N의 요동이 이론 표준 편차 √(Mf(1 − f))와 맞는지 볼 수 있다. '
-    + '이웃 끌림 J를 켜면 곡선이 랭뮤어보다 가팔라지고 요동이 커진다(협동성). 붙은 원자의 진동은 무시했고(Z_ads = 1), 결합 에너지 ε의 범위는 반 점유 압력 p₀가 10⁻³~10⁵ Pa 안에 들도록 온도에 따라 좁혀진다. 위쪽 기체 입자의 수는 압력을 나타내는 모식이다.',
+    + '이웃 끌림 J를 켜면 곡선이 랭뮤어보다 가팔라지고 요동이 커진다(협동성). 끌림이 세면(|J|/k_BT가 약 1.76을 넘으면, 2차원 정사각 격자 기체의 임계값) 표면이 한꺼번에 차고 비어, 압력을 올리며 훑을 때와 내리며 훑을 때 경로가 달라진다 — 열·통계물리학 7 「상호작용하는 계와 상전이」에서 다룬다. 붙은 원자의 진동은 무시했고(Z_ads = 1), 결합 에너지 ε의 범위는 반 점유 압력 p₀가 10⁻³~10⁵ Pa 안에 들도록 온도에 따라 좁혀진다. 위쪽 기체 입자의 수는 압력을 나타내는 모식이다.',
   init: function (api) {
     var KB = 1.380649e-23, EV = 1.602176634e-19, HBAR = 1.054571817e-34, U = 1.66053907e-27, M_XE = 131.3 * U;
     var L = 20, M = L * L;
@@ -48,13 +48,13 @@ Sims.register('mj-langmuir-lattice-gas', {
     var rMu = api.readout('μ = '), rX = api.readout('x = β(μ − ε) = '), rP0 = api.readout('p₀(T) = ');
     var rF = api.readout('f 시늉 / 랭뮤어 = '), rV = api.readout('⟨ΔN²⟩ 시늉 / Mf(1−f) = ');
     var sT = api.slider({ id: 'mj-langmuir-lattice-gas-T', label: '온도 T', min: 100, max: 300, step: 5, value: st.T,
-      format: function (v) { return v + ' K'; }, onInput: function (v) { st.T = v; limitEps(); resetCurve(); show(); } });
+      format: function (v) { return v + ' K'; }, onInput: function (v) { st.T = v; limitEps(); if (sJ) sJ.set(st.J); resetCurve(); show(); } });
     var sE = api.slider({ id: 'mj-langmuir-lattice-gas-eps', label: '결합 에너지 ε', min: -0.5, max: -0.1, step: 0.005, value: st.eps,
       format: function (v) { return v.toFixed(3).replace('-', '−') + ' eV'; }, onInput: function (v) { st.eps = v; resetCurve(); show(); } });
     var sP = api.slider({ id: 'mj-langmuir-lattice-gas-p', label: '기체 압력 p (로그)', min: -4, max: 6, step: 0.05, value: st.lp,
       format: function (v) { return fmtP(Math.pow(10, v)); }, onInput: function (v) { if (!scan) commitPoint(); st.lp = v; settle(); show(); } });
     var sJ = api.slider({ id: 'mj-langmuir-lattice-gas-J', label: '이웃 끌림 J (켰을 때)', min: -0.05, max: 0, step: 0.002, value: st.J,
-      format: function (v) { return v.toFixed(3).replace('-', '−') + ' eV'; }, onInput: function (v) { st.J = v; if (st.Jon) resetCurve(); show(); } });
+      format: function (v) { return v.toFixed(3).replace('-', '−') + ' eV (|J|/k_BT = ' + (Math.abs(v) / kT()).toFixed(2) + ')'; }, onInput: function (v) { st.J = v; if (st.Jon) resetCurve(); show(); } });
     var grp = api.group();
     var bJ = api.button('이웃 끌림 J 켜기', function (b) { st.Jon = !st.Jon; b.setAttribute('aria-pressed', st.Jon); resetCurve(); show(); }, { toggle: true, parent: grp });
     api.button('압력 훑기', function () { startScan(); }, { primary: true, parent: grp });

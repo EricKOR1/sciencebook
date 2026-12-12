@@ -1,14 +1,14 @@
 /* 양자역학 11 ④: 1차 시간 의존 섭동 결과 Ω²sin²(Δt/2)/Δ² 와 라비 엄밀해 (Ω²/W²)sin²(Wt/2) 를 겹쳐, 섭동 근사가 깨지는 지점(공명에서 Ωt ≈ 1, P ≈ 0.25)을 찾는다 */
 Sims.register('mj-perturbation-vs-rabi', {
   title: '언제 섭동 이론이 깨지는가 — 1차 섭동 결과와 라비 엄밀해 비교',
-  caption: '라비 진동수 Ω, 어긋남 Δ, 시간 창 t_max 를 바꾸어 보자. 왼쪽은 위 준위 확률 P(t): 실선은 회전파 근사의 엄밀해(라비 공식), 점선은 1차 섭동 결과이다. 두 결과가 지금까지 오른 최댓값이 10 % 넘게 달라지는 첫 시각에 빨간 세로선("섭동 이론 깨짐")을 긋는다. 공명 근처에서는 Ω 와 t 를 어떻게 바꾸어도 그 선이 늘 같은 Ωt, 같은 P 에 서고, |Δ| 가 Ω 의 3 배쯤을 넘으면 선이 사라진다(약한 어긋난 빛에서는 진동수만 조금 다를 뿐 크기가 맞는다). 오른쪽은 시각 t_max 에서 P 를 Δ 에 대해 그린 것으로, Ω 를 키우면 엄밀해의 봉우리는 넓어지기만 하고(세기 넓어짐) 1 을 넘지 않지만 섭동 봉우리 Ω²t²/4 는 끝없이 높아진다. 단위는 임의의 진동수 단위(시간은 그 역수)이고, 아래 준위의 비워짐 말고 다른 감쇠는 넣지 않았다.',
+  caption: '라비 진동수 Ω, 어긋남 Δ, 시간 창 t_max 를 바꾸어 보자. 왼쪽은 위 준위 확률 P(t): 실선은 회전파 근사의 엄밀해(라비 공식), 점선은 1차 섭동 결과이다. 두 결과가 지금까지 오른 최댓값의 비(읽기 값 ‘최댓값 비’)가 1.1 을 넘는 첫 시각에 빨간 세로선("섭동 이론 깨짐")을 긋는다. 공명 근처에서는 Ω 와 t 를 어떻게 바꾸어도 그 선이 늘 같은 Ωt, 같은 P 에 서고, |Δ| 가 Ω 의 3 배쯤을 넘으면 선이 사라진다(약한 어긋난 빛에서는 진동수만 조금 다를 뿐 크기가 맞는다). 오른쪽은 시각 t_max 에서 P 를 Δ 에 대해 그린 것으로, Ω 를 키우면 엄밀해의 봉우리는 넓어지기만 하고(세기 넓어짐) 1 을 넘지 않지만 섭동 봉우리 Ω²t²/4 는 끝없이 높아진다. 단위는 임의의 진동수 단위(시간은 그 역수)이고, 아래 준위의 비워짐 말고 다른 감쇠는 넣지 않았다.',
   init: function (api) {
     var st = { Om: 1.0, De: 4.0, tm: 10 };
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.35 : 0.5; }, label: '섭동 결과와 라비 엄밀해의 시간 그래프와 어긋남 그래프' });
     var ctx = cv.ctx;
     var rOt = api.readout('Ω·t_max ');
     var rOD = api.readout('Ω/|Δ| ');
-    var rRa = api.readout('섭동/엄밀 (t_max) ');
+    var rRa = api.readout('최댓값 비 (섭동/엄밀) ');
     var rBr = api.readout('깨지는 곳 ');
     api.slider({ id: 'mj-perturbation-vs-rabi-om', label: '라비 진동수 Ω', min: 0.01, max: 3, step: 0.01, value: st.Om,
       format: function (v) { return v.toFixed(2); }, onInput: function (v) { st.Om = v; draw(); } });
@@ -23,13 +23,18 @@ Sims.register('mj-perturbation-vs-rabi', {
     function fmt(v, d) { var s = v.toFixed(d); return s.charAt(0) === '-' ? '−' + s.slice(1) : s; }
     // 깨짐 판정: 두 결과의 '지금까지의 최댓값' 비가 1.1 을 넘는 첫 시각(공명에서는 x²/4 = 1.1 sin²(x/2), Ωt = 1.06)
     function breakdown() {
-      var n = 3000, ma = 0, mb = 0;
+      var n = 20000, ma = 0, mb = 0;
       for (var i = 1; i <= n; i++) {
         var t = st.tm * i / n, a = Pe(t, st.Om, st.De), b = Pp(t, st.Om, st.De);
         if (a > ma) ma = a; if (b > mb) mb = b;
         if (mb > 1.1 * ma && ma > 0) return { t: t, P: a };
       }
       return null;
+    }
+    function tag(T, text, x, y, align, col) {          // 배경을 깐 이름표(곡선과 겹쳐도 읽히게)
+      ctx.textAlign = align; var m = ctx.measureText(text).width, x0 = align === 'right' ? x - m : align === 'center' ? x - m / 2 : x;
+      ctx.fillStyle = T.figPaper; ctx.globalAlpha = 0.88; ctx.fillRect(x0 - 3, y - 12, m + 6, 16); ctx.globalAlpha = 1;
+      ctx.fillStyle = col; ctx.fillText(text, x, y);
     }
     function frame(T, r, xs, ys, xl, yl) {
       ctx.strokeStyle = T.figLine; ctx.lineWidth = 0.6; ctx.setLineDash([2, 4]);
@@ -93,16 +98,15 @@ Sims.register('mj-perturbation-vs-rabi', {
       curve(A, function (t) { return Pe(t, st.Om, st.De); }, 0, st.tm, T.figBlue, null, 2.2);
       curve(A, function (t) { return Pp(t, st.Om, st.De); }, 0, st.tm, T.figAmber, [7, 4], 2.2);
       if (br) {
-        ctx.fillStyle = T.figRed; ctx.font = '600 12px ' + T.fontBody;
+        ctx.font = '600 12px ' + T.fontBody;
         var bx = A.X(br.t), left = bx > A.x + A.w * 0.6;
-        ctx.textAlign = left ? 'right' : 'left';
-        ctx.fillText('섭동 이론 깨짐', bx + (left ? -5 : 5), A.y + 14);
+        tag(T, '섭동 이론 깨짐', bx + (left ? -5 : 5), A.y + 14, left ? 'right' : 'left', T.figRed);
       }
       var over = false;
       for (var k = 1; k <= 400; k++) { if (Pp(st.tm * k / 400, st.Om, st.De) > 1.2) { over = true; break; } }
       if (over) {
-        ctx.fillStyle = T.figAmber; ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'right';
-        ctx.fillText('↑ 섭동 결과는 1 을 넘어 오른다', A.x + A.w, A.y + 32);
+        ctx.font = '12px ' + T.fontBody;
+        tag(T, '↑ 섭동 결과는 1 을 넘어 오른다', A.x + A.w - 4, A.y + 34, 'right', T.figAmber);
       }
       // 범례
       ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'left';
@@ -119,16 +123,16 @@ Sims.register('mj-perturbation-vs-rabi', {
       ctx.strokeStyle = T.figViolet; ctx.lineWidth = 1.2; ctx.setLineDash([3, 3]);
       ctx.beginPath(); ctx.moveTo(B.X(st.De), B.y); ctx.lineTo(B.X(st.De), B.y + B.h); ctx.stroke(); ctx.setLineDash([]);
       var pk = st.Om * st.Om * st.tm * st.tm / 4;
-      ctx.fillStyle = T.figAmber; ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'left';
-      if (pk > 1.2) ctx.fillText('↑ 섭동 봉우리 Ω²t²/4 = ' + (pk < 100 ? pk.toFixed(1) : pk.toExponential(1)), B.x + 6, B.y + 12);
-      ctx.fillStyle = T.figViolet; var rightSide = B.X(st.De) < B.x + B.w - 60;
-      ctx.textAlign = rightSide ? 'left' : 'right';
-      ctx.fillText('지금 Δ', B.X(st.De) + (rightSide ? 4 : -4), B.y + 30);
+      ctx.font = '12px ' + T.fontBody;
+      if (pk > 1.2) tag(T, '↑ 섭동 봉우리 Ω²t²/4 = ' + (pk < 100 ? pk.toFixed(1) : pk.toExponential(1)), B.x + 6, B.y + 12, 'left', T.figAmber);
+      var rightSide = B.X(st.De) < B.x + B.w - 60;
+      tag(T, '지금 Δ', B.X(st.De) + (rightSide ? 4 : -4), B.y + 34, rightSide ? 'left' : 'right', T.figViolet);
       // 읽기 값
-      var ex = Pe(st.tm, st.Om, st.De), pp = Pp(st.tm, st.Om, st.De);
+      var ma = 0, mb = 0;
+      for (var q = 1; q <= 4000; q++) { var tq = st.tm * q / 4000; ma = Math.max(ma, Pe(tq, st.Om, st.De)); mb = Math.max(mb, Pp(tq, st.Om, st.De)); }
       rOt.set((st.Om * st.tm).toFixed(2));
       rOD.set(Math.abs(st.De) < 1e-9 ? '∞ (공명)' : (st.Om / Math.abs(st.De)).toFixed(3));
-      rRa.set(ex < 1e-12 ? '–' : (pp / ex).toFixed(3));
+      rRa.set(ma < 1e-12 ? '–' : (mb / ma < 1000 ? (mb / ma).toFixed(3) : (mb / ma).toExponential(1)));
       rBr.set(br ? 'Ωt = ' + (st.Om * br.t).toFixed(2) + ', P = ' + br.P.toFixed(2) : '창 안에서 안 깨짐');
     }
     api.onResize(draw);

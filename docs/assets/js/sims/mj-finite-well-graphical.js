@@ -38,7 +38,7 @@ Sims.register('mj-finite-well-graphical', {
     var ctx = cv.ctx;
     var rZ = api.readout('z₀'), rN = api.readout('속박 상태 수 N'), rE = api.readout('준위 E (eV)'), rB = api.readout('바닥 기준 E + V₀'), rD = api.readout('델타 극한 비교'), rS = api.readout('상태');
 
-    function fmtE(e) { return (Math.abs(e) < 0.1 ? e.toFixed(4) : e.toFixed(3)).replace('-', '−'); }
+    function fmtE(e) { var ae = Math.abs(e); return (ae > 0 && ae < 1e-3 ? e.toExponential(2) : ae < 0.1 ? e.toFixed(4) : e.toFixed(3)).replace('-', '−'); }
     function exitDelta() { if (st.delta) { st.delta = null; loop.pause(); st.V0 = sV.value; st.a = sA.value; } }   // 델타 극한을 벗어나면 슬라이더 값으로 돌아간다
     var sV = api.slider({ id: 'mj-finite-well-graphical-v0', label: '깊이 V₀', min: 0.01, max: 2, step: 0.01, value: st.V0,
       format: function (v) { return v.toFixed(2) + ' eV'; }, onInput: function (v) { exitDelta(); st.V0 = v; draw(); } });
@@ -184,7 +184,8 @@ Sims.register('mj-finite-well-graphical', {
       text('회색 점선: 같은 너비의 무한 우물', Q.x + Q.w - 2, Q.y + 12, T.figMuted, 'right', F11);
       // 막 태어난 상태 경고
       var top = S[S.length - 1];
-      var fresh = top && (Z - (S.length - 1) * H2) < 0.12 && !st.delta;
+      // 둘째 이후의 맨 위 상태가 E = 0 바로 아래(꼬리 1/κ 가 우물 너비보다 길다)일 때만. 바닥 상태 하나뿐인 얕은 우물은 '태어남'이 아니다.
+      var fresh = S.length >= 2 && Math.sqrt(Math.max(Z * Z - top.z * top.z, 0)) < 0.5 && !st.delta;
       if (fresh || st.born > 0) {
         var msg = '새 상태가 E = 0 에서 막 태어났다 — 꼬리가 길다';
         ctx.font = 'bold 12px ' + T.fontBody; var tw = ctx.measureText(msg).width;

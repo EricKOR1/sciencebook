@@ -96,7 +96,7 @@ Sims.register('mj-bloch-sphere-rabi', {
           if (W > 1e-9) {
             var e = [o / W, 0, -d / W];
             g.arrow(sc([0, 0, 0]), sc(e.map(function (v) { return v * 1.3; })), T.figAmber, { width: 3, head: 10 });
-            g.text(sc(e.map(function (v) { return v * 1.48; })), 'B_eff', { color: T.figAmber, size: 13, bold: true });
+            g.text(sc(e.map(function (v) { return v * 1.48; })), 'B_eff', { color: T.figAmber, size: 13, bold: true, dy: 16 });
           }
         }
         var tr = rot ? st.trailR : st.trailL;
