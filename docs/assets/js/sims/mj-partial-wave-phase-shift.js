@@ -238,7 +238,7 @@ Sims.register('mj-partial-wave-phase-shift', {
       var step = (hi - lo) > 8 ? Math.PI : Math.PI / 2;
       for (var v = Math.ceil(lo / step) * step; v <= hi; v += step) {
         ctx.strokeStyle = T.figLine; ctx.lineWidth = Math.abs(v) < 1e-9 ? 1.2 : 0.6; ctx.setLineDash(Math.abs(v) < 1e-9 ? [] : [2, 4]); line(G.x, Y(v), G.x + G.w, Y(v)); ctx.setLineDash([]);
-        var n2 = Math.round(v / (Math.PI / 2)), lab = n2 === 0 ? '0' : (n2 % 2 === 0 ? (n2 / 2 === 1 ? 'π' : n2 / 2 === -1 ? '−π' : String(n2 / 2).replace('-', '−') + 'π') : String(n2).replace('-', '−') + 'π/2');
+        var n2 = Math.round(v / (Math.PI / 2)), lab = n2 === 0 ? '0' : (n2 % 2 === 0 ? (n2 / 2 === 1 ? 'π' : n2 / 2 === -1 ? '−π' : String(n2 / 2).replace('-', '−') + 'π') : (n2 === 1 ? '' : n2 === -1 ? '−' : String(n2).replace('-', '−')) + 'π/2');
         txt(lab, G.x - 4, Y(v) + 4, T.figMuted, 'right', 11);
       }
       kaTicks(T, G);

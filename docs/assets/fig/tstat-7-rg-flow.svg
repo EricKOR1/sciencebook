@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t-tstat-7-rg-flow d-tstat-7-rg-flow">
+  <title id="t-tstat-7-rg-flow">그림 열·통계물리학 7-13 재규격화 흐름 — 1차원과 2차원 이징 모형</title>
+  <desc id="d-tstat-7-rg-flow">가로축은 tanh K (K = 0 이 왼쪽 끝, K = ∞ 가 오른쪽 끝). 위: 1차원 데시메이션 tanh K′ = tanh²K 의 흐름. 모든 점이 왼쪽의 안정 고정점 K* = 0 으로 흐르고 오른쪽 끝 K* = ∞ 는 불안정하다(호는 한 걸음씩 되풀이한 실제 값). 아래: 2차원 이징 모형의 흐름(미그달–카다노프 근사로 계산한 걸음). K = 0 과 ∞ 가 모두 안정하고, 가운데 불안정한 임계 고정점 K_c 에서 양쪽으로 멀어진다.</desc>
+  <style>
+    .t7rg-sink{fill:none;stroke:var(--fig-ink)}
+    .t7rg-fink{fill:var(--fig-ink);stroke:none}
+    .t7rg-tink{fill:var(--fig-ink)}
+    .t7rg-smuted{fill:none;stroke:var(--fig-muted)}
+    .t7rg-fmuted{fill:var(--fig-muted);stroke:none}
+    .t7rg-tmuted{fill:var(--fig-muted)}
+    .t7rg-sline{fill:none;stroke:var(--fig-line)}
+    .t7rg-fline{fill:var(--fig-line);stroke:none}
+    .t7rg-tline{fill:var(--fig-line)}
+    .t7rg-sblue{fill:none;stroke:var(--fig-blue)}
+    .t7rg-fblue{fill:var(--fig-blue);stroke:none}
+    .t7rg-tblue{fill:var(--fig-blue)}
+    .t7rg-sred{fill:none;stroke:var(--fig-red)}
+    .t7rg-fred{fill:var(--fig-red);stroke:none}
+    .t7rg-tred{fill:var(--fig-red)}
+    .t7rg-sgreen{fill:none;stroke:var(--fig-green)}
+    .t7rg-fgreen{fill:var(--fig-green);stroke:none}
+    .t7rg-tgreen{fill:var(--fig-green)}
+    .t7rg-samber{fill:none;stroke:var(--fig-amber)}
+    .t7rg-famber{fill:var(--fig-amber);stroke:none}
+    .t7rg-tamber{fill:var(--fig-amber)}
+    .t7rg-sviolet{fill:none;stroke:var(--fig-violet)}
+    .t7rg-fviolet{fill:var(--fig-violet);stroke:none}
+    .t7rg-tviolet{fill:var(--fig-violet)}
+    .t7rg-steal{fill:none;stroke:var(--fig-teal)}
+    .t7rg-fteal{fill:var(--fig-teal);stroke:none}
+    .t7rg-tteal{fill:var(--fig-teal)}
+    .t7rg-saccent{fill:none;stroke:var(--fig-accent)}
+    .t7rg-faccent{fill:var(--fig-accent);stroke:none}
+    .t7rg-taccent{fill:var(--fig-accent)}
+    .t7rg-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .t7rg-fsred{fill:var(--fig-soft-red);stroke:none}
+    .t7rg-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .t7rg-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .t7rg-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .t7rg-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .t7rg-fpaper{fill:var(--fig-paper)}
+    .t7rg-fpanel{fill:var(--fig-panel)}
+    .t7rg-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .t7rg-it{font-style:italic}
+    .t7rg-b{font-weight:600}
+  </style>
+  <line x1="80.0" y1="130.0" x2="640.0" y2="130.0" class="t7rg-sink" style="stroke-width:2"/>
+  <line x1="80.0" y1="126.0" x2="80.0" y2="134.0" class="t7rg-sink" style="stroke-width:1"/>
+  <line x1="220.0" y1="126.0" x2="220.0" y2="134.0" class="t7rg-sink" style="stroke-width:1"/>
+  <line x1="360.0" y1="126.0" x2="360.0" y2="134.0" class="t7rg-sink" style="stroke-width:1"/>
+  <line x1="500.0" y1="126.0" x2="500.0" y2="134.0" class="t7rg-sink" style="stroke-width:1"/>
+  <line x1="640.0" y1="126.0" x2="640.0" y2="134.0" class="t7rg-sink" style="stroke-width:1"/>
+  <text x="60.0" y="66.0" class="t7rg-tink t7rg-b" style="font-size:15px" text-anchor="start"><tspan style="font-style:normal">1차원 이징</tspan></text>
+  <path d="M612.0,127.0 Q598.7,111.1 585.4,127.0" class="t7rg-sblue" style="stroke-width:1.6"/>
+  <polygon points="585.4,127.0 587.8,118.6 593.2,123.1" class="t7rg-fblue"/>
+  <path d="M585.4,127.0 Q560.8,109.5 536.1,127.0" class="t7rg-sblue" style="stroke-width:1.6"/>
+  <polygon points="536.1,127.0 540.6,119.5 544.7,125.2" class="t7rg-fblue"/>
+  <path d="M536.1,127.0 Q493.8,107.0 451.5,127.0" class="t7rg-sblue" style="stroke-width:1.6"/>
+  <polygon points="451.5,127.0 457.2,120.4 460.2,126.7" class="t7rg-fblue"/>
+  <path d="M451.5,127.0 Q389.0,104.1 326.5,127.0" class="t7rg-sblue" style="stroke-width:1.6"/>
+  <polygon points="326.5,127.0 332.8,121.0 335.2,127.5" class="t7rg-fblue"/>
+  <path d="M326.5,127.0 Q257.5,103.1 188.5,127.0" class="t7rg-sblue" style="stroke-width:1.6"/>
+  <polygon points="188.5,127.0 194.9,121.1 197.2,127.7" class="t7rg-fblue"/>
+  <path d="M188.5,127.0 Q144.7,106.8 101.0,127.0" class="t7rg-sblue" style="stroke-width:1.6"/>
+  <polygon points="101.0,127.0 106.8,120.5 109.7,126.8" class="t7rg-fblue"/>
+  <circle cx="80.0" cy="130.0" r="7.0" class="t7rg-fink" style="stroke:var(--fig-ink);stroke-width:1.5"/>
+  <circle cx="640.0" cy="130.0" r="7.0" class="t7rg-fpaper" style="stroke:var(--fig-ink);stroke-width:2"/>
+  <text x="80.0" y="156.0" class="t7rg-tink" style="font-size:14px" text-anchor="middle"><tspan style="font-style:normal">안정 고정점</tspan></text>
+  <text x="80.0" y="173.0" class="t7rg-tink" style="font-size:14px" text-anchor="middle"><tspan style="font-style:italic">K</tspan><tspan style="font-style:italic"> = 0 (</tspan><tspan style="font-style:normal">T</tspan><tspan style="font-style:italic"> = ∞)</tspan></text>
+  <text x="80.0" y="191.0" class="t7rg-tmuted" style="font-size:14px" text-anchor="middle"><tspan style="font-style:normal">무질서</tspan></text>
+  <text x="640.0" y="156.0" class="t7rg-tink" style="font-size:14px" text-anchor="middle"><tspan style="font-style:normal">불안정 고정점</tspan></text>
+  <text x="640.0" y="173.0" class="t7rg-tink" style="font-size:14px" text-anchor="middle"><tspan style="font-style:italic">K</tspan><tspan style="font-style:italic"> = ∞ (</tspan><tspan style="font-style:normal">T</tspan><tspan style="font-style:italic"> = 0)</tspan></text>
+  <text x="640.0" y="191.0" class="t7rg-tmuted" style="font-size:14px" text-anchor="middle"><tspan style="font-style:normal">질서</tspan></text>
+  <text x="360.0" y="160.0" class="t7rg-tblue" style="font-size:14px" text-anchor="middle"><tspan style="font-style:normal">모든 흐름이 왼쪽으로</tspan></text>
+  <line x1="80.0" y1="320.0" x2="640.0" y2="320.0" class="t7rg-sink" style="stroke-width:2"/>
+  <line x1="80.0" y1="316.0" x2="80.0" y2="324.0" class="t7rg-sink" style="stroke-width:1"/>
+  <line x1="220.0" y1="316.0" x2="220.0" y2="324.0" class="t7rg-sink" style="stroke-width:1"/>
+  <line x1="360.0" y1="316.0" x2="360.0" y2="324.0" class="t7rg-sink" style="stroke-width:1"/>
+  <line x1="500.0" y1="316.0" x2="500.0" y2="324.0" class="t7rg-sink" style="stroke-width:1"/>
+  <line x1="640.0" y1="316.0" x2="640.0" y2="324.0" class="t7rg-sink" style="stroke-width:1"/>
+  <text x="60.0" y="256.0" class="t7rg-tink t7rg-b" style="font-size:15px" text-anchor="start"><tspan style="font-style:normal">2차원 이징</tspan></text>
+  <path d="M262.3,317.0 Q268.2,306.2 274.1,317.0" class="t7rg-sred" style="stroke-width:1.6"/>
+  <polygon points="274.1,317.0 267.2,311.6 273.4,308.3" class="t7rg-fred"/>
+  <path d="M274.1,317.0 Q284.3,305.5 294.5,317.0" class="t7rg-sred" style="stroke-width:1.6"/>
+  <polygon points="294.5,317.0 286.6,313.4 291.8,308.7" class="t7rg-fred"/>
+  <path d="M294.5,317.0 Q312.3,304.5 330.0,317.0" class="t7rg-sred" style="stroke-width:1.6"/>
+  <polygon points="330.0,317.0 321.4,315.2 325.5,309.5" class="t7rg-fred"/>
+  <path d="M330.0,317.0 Q360.2,302.7 390.3,317.0" class="t7rg-sred" style="stroke-width:1.6"/>
+  <polygon points="390.3,317.0 381.6,316.7 384.6,310.4" class="t7rg-fred"/>
+  <path d="M390.3,317.0 Q436.5,300.4 482.6,317.0" class="t7rg-sred" style="stroke-width:1.6"/>
+  <polygon points="482.6,317.0 473.9,317.6 476.3,311.0" class="t7rg-fred"/>
+  <path d="M482.6,317.0 Q532.9,299.8 583.2,317.0" class="t7rg-sred" style="stroke-width:1.6"/>
+  <polygon points="583.2,317.0 574.5,317.7 576.8,311.1" class="t7rg-fred"/>
+  <path d="M231.5,317.0 Q227.0,306.3 222.4,317.0" class="t7rg-sblue" style="stroke-width:1.6"/>
+  <polygon points="222.4,317.0 222.3,308.3 228.8,311.0" class="t7rg-fblue"/>
+  <path d="M222.4,317.0 Q215.1,306.0 207.8,317.0" class="t7rg-sblue" style="stroke-width:1.6"/>
+  <polygon points="207.8,317.0 209.3,308.4 215.1,312.3" class="t7rg-fblue"/>
+  <path d="M207.8,317.0 Q196.6,305.4 185.4,317.0" class="t7rg-sblue" style="stroke-width:1.6"/>
+  <polygon points="185.4,317.0 188.4,308.8 193.5,313.7" class="t7rg-fblue"/>
+  <path d="M185.4,317.0 Q169.7,304.8 154.0,317.0" class="t7rg-sblue" style="stroke-width:1.6"/>
+  <polygon points="154.0,317.0 158.1,309.3 162.4,314.8" class="t7rg-fblue"/>
+  <path d="M154.0,317.0 Q135.9,304.4 117.8,317.0" class="t7rg-sblue" style="stroke-width:1.6"/>
+  <polygon points="117.8,317.0 122.3,309.6 126.3,315.3" class="t7rg-fblue"/>
+  <path d="M117.8,317.0 Q103.9,305.0 90.1,317.0" class="t7rg-sblue" style="stroke-width:1.6"/>
+  <polygon points="90.1,317.0 93.9,309.1 98.4,314.4" class="t7rg-fblue"/>
+  <circle cx="80.0" cy="320.0" r="7.0" class="t7rg-fink" style="stroke:var(--fig-ink);stroke-width:1.5"/>
+  <circle cx="640.0" cy="320.0" r="7.0" class="t7rg-fink" style="stroke:var(--fig-ink);stroke-width:1.5"/>
+  <circle cx="245.5" cy="320.0" r="7.0" class="t7rg-fpaper" style="stroke:var(--fig-ink);stroke-width:2"/>
+  <text x="80.0" y="346.0" class="t7rg-tink" style="font-size:14px" text-anchor="middle"><tspan style="font-style:normal">안정 (</tspan><tspan style="font-style:italic">K</tspan><tspan style="font-style:normal"> = 0)</tspan></text>
+  <text x="80.0" y="364.0" class="t7rg-tmuted" style="font-size:14px" text-anchor="middle"><tspan style="font-style:normal">무질서</tspan></text>
+  <text x="245.5" y="346.0" class="t7rg-tink" style="font-size:14px" text-anchor="middle"><tspan style="font-style:normal">불안정 </tspan><tspan style="font-style:italic">K</tspan><tspan dy="4" style="font-size:10px;font-style:normal">c</tspan><tspan dy="-4">​</tspan></text>
+  <text x="245.5" y="364.0" class="t7rg-tmuted" style="font-size:14px" text-anchor="middle"><tspan style="font-style:normal">임계점</tspan></text>
+  <text x="640.0" y="346.0" class="t7rg-tink" style="font-size:14px" text-anchor="middle"><tspan style="font-style:normal">안정 (</tspan><tspan style="font-style:italic">K</tspan><tspan style="font-style:normal"> = ∞)</tspan></text>
+  <text x="640.0" y="364.0" class="t7rg-tmuted" style="font-size:14px" text-anchor="middle"><tspan style="font-style:normal">질서</tspan></text>
+  <text x="670.0" y="135.0" class="t7rg-tink" style="font-size:14px" text-anchor="start"><tspan style="font-style:normal">tanh </tspan><tspan style="font-style:italic">K</tspan></text>
+  <text x="670.0" y="325.0" class="t7rg-tink" style="font-size:14px" text-anchor="start"><tspan style="font-style:normal">tanh </tspan><tspan style="font-style:italic">K</tspan></text>
+</svg>
