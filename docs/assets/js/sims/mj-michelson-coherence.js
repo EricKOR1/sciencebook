@@ -100,7 +100,7 @@ Sims.register('mj-michelson-coherence', {
       if (narrow) {
         A1 = { x: 8, y: 8, w: w - 16, h: h * 0.27 };
         A2 = { x: 44, y: h * 0.27 + 30, w: w - 56, h: h * 0.2 };
-        A3 = { x: 44, y: h * 0.53 + 30, w: w - 56, h: h * 0.38 };
+        A3 = { x: 44, y: h * 0.57 + 20, w: w - 56, h: h * 0.35 };
       } else {
         A1 = { x: 8, y: 8, w: w * 0.5 - 16, h: h * 0.42 };
         A2 = { x: w * 0.5 + 40, y: 22, w: w * 0.5 - 52, h: h * 0.42 - 50 };
@@ -193,7 +193,7 @@ Sims.register('mj-michelson-coherence', {
       ctx.fillStyle = T.figMuted; ctx.textAlign = 'right';
       [0, 1, 2].forEach(function (v) { ctx.fillText(String(v), A.x - 5, Y(v) + 4); });
       ctx.save(); ctx.translate(A.x - 30, A.y + A.h / 2); ctx.rotate(-Math.PI / 2); ctx.textAlign = 'center'; ctx.fillText('I/(2I₁)', 0, 0); ctx.restore();
-      var stp = st.zoom ? 5e-6 : 100e-6;
+      var stp = st.zoom ? 5e-6 : (A.w < 420 ? 200e-6 : 100e-6);
       ctx.textAlign = 'center';
       for (var t = Math.ceil(x0 / stp) * stp; t <= x1 + 1e-12; t += stp) {
         ctx.strokeStyle = T.figLine; ctx.setLineDash([2, 4]); ctx.beginPath(); ctx.moveTo(X(t), A.y); ctx.lineTo(X(t), A.y + A.h); ctx.stroke(); ctx.setLineDash([]);
