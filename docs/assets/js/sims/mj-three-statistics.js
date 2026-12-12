@@ -8,7 +8,7 @@ Sims.register('mj-three-statistics', {
   init: function (api) {
     var st = { lt: Math.log10(0.3), mu: 1.0, d: 3, sel: 'FD', fix: false, N0: 0 };
     var MUMAX_BE = -0.005;
-    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.35 : 0.62; }, label: '세 분포의 평균 채움수와 에너지 분포' });
+    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.75 : 0.62; }, label: '세 분포의 평균 채움수와 에너지 분포' });
     var ctx = cv.ctx;
     var rN = api.readout('N (넓이, 임의 단위)');
     var rU = api.readout('U/N (ε₀)');
@@ -79,8 +79,8 @@ Sims.register('mj-three-statistics', {
       ctx.clearRect(0, 0, w, h);
       var t = T(), mu = st.mu, k = st.sel;
       var col = { FD: Tk.figBlue, BE: Tk.figRed, MB: Tk.figGreen }, soft = { FD: Tk.figSoftBlue, BE: Tk.figSoftRed, MB: Tk.figSoftGreen };
-      var P1 = { x: 44, y: 24, w: w - 60, h: narrow ? h * 0.3 : h * 0.36 };
-      var P2 = { x: 44, y: P1.y + P1.h + 46, w: narrow ? w - 60 : (w - 60) * 0.66, h: narrow ? h * 0.27 : h - P1.h - 116 };
+      var P1 = { x: 44, y: 24, w: w - 60, h: narrow ? h * 0.22 : h * 0.36 };
+      var P2 = { x: 44, y: P1.y + P1.h + 46, w: narrow ? w - 60 : (w - 60) * 0.66, h: narrow ? h * 0.22 : h - P1.h - 116 };
       var P3 = narrow ? { x: 44, y: P2.y + P2.h + 46, w: w - 60, h: h - (P2.y + P2.h + 46) - 36 } : { x: P2.x + P2.w + 56, y: P2.y, w: w - (P2.x + P2.w + 56) - 16, h: P2.h };
       var X1 = function (e) { return P1.x + e / 5 * P1.w; }, Y1 = function (v) { return P1.y + P1.h - v / 2 * P1.h; };
       function frame(P, xt, yt, X, Y, xl, yl) {

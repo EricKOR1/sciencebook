@@ -306,7 +306,7 @@ $$
 이고, 그 평균 운동 에너지는
 
 $$
-\langle E\rangle_\text{분출} = \frac{\int_0^\infty\tfrac12mv^2\,v^3e^{-mv^2/2k_\mathrm{B}T}dv}{\int_0^\infty v^3e^{-mv^2/2k_\mathrm{B}T}dv} = 2k_\mathrm{B}T
+\begin{aligned}\langle E\rangle_\text{분출} &= \frac{\int_0^\infty\tfrac12mv^2\,v^3e^{-mv^2/2k_\mathrm{B}T}dv}{\int_0^\infty v^3e^{-mv^2/2k_\mathrm{B}T}dv}\\ &= 2k_\mathrm{B}T\end{aligned}
 $$
 
 이다($x = mv^2/2k_\mathrm{B}T$ 로 바꾸면 $\int x^2e^{-x}dx/\int xe^{-x}dx = 2!/1! = 2$). 안쪽 분자의 병진 에너지 평균 $\tfrac32k_\mathrm{B}T$ 보다 크다. 단열된 용기에서 기체가 분출하면 남은 기체는 **식는다**(문제 14). 분자선 장치에서 나오는 빔의 평균 속력도 $\tfrac{3\pi}{8}\bar v = 1.18\bar v$ 로 안쪽보다 빠르다.
@@ -548,7 +548,7 @@ $$
 물속의 작은 입자에 바깥 힘 $F$ (중력, 전기력)가 작용하면, 입자는 마찰 계수 $\gamma$ 의 끌림을 받아 곧 종단 속도 $v_\mathrm{d} = F/\gamma$ 로 **떠밀려** 간다(일반물리학의 종단 속도, $\gamma$ 는 랑주뱅 마찰 계수로 쓴다). 확산의 선속에 이 떠밀림의 선속 $v_\mathrm{d}c$ 를 더하고 연속 방정식에 넣으면
 
 $$
-J = -D\frac{\partial c}{\partial x} + \frac{F}{\gamma}c, \qquad \frac{\partial c}{\partial t} = \frac{\partial}{\partial x}\Bigl[D\frac{\partial c}{\partial x} + \frac{1}{\gamma}\frac{dU}{dx}c\Bigr]
+\begin{aligned} J &= -D\frac{\partial c}{\partial x} + \frac{F}{\gamma}c,\\ \frac{\partial c}{\partial t} &= \frac{\partial}{\partial x}\Bigl[D\frac{\partial c}{\partial x} + \frac{1}{\gamma}\frac{dU}{dx}c\Bigr]\end{aligned}
 $$
 
 이다($F = -dU/dx$). 이것이 **떠밀림–확산 방정식**, 또는 **스몰루코프스키 방정식**이다(더 일반적인 포커–플랑크 방정식의, 관성을 무시한 꼴). 퍼텐셜 $U$ 는 입자를 골짜기로 모으고, 확산은 퍼뜨린다.
@@ -779,7 +779,7 @@ $$
 이다. 이것이 **볼츠만 방정식**(1872)이다. 충돌 항은 '충돌로 속도 $\mathbf{v}$ 에 들어오는 수 − 나가는 수'이고, 두 분자 충돌만 세면
 
 $$
-\Bigl(\frac{\partial f}{\partial t}\Bigr)_\text{충돌} = \int\!d^3v_1\!\int\!d\Omega\,\lvert\mathbf{v}-\mathbf{v}_1\rvert\frac{d\sigma}{d\Omega}\bigl[f'f_1' - ff_1\bigr]
+\begin{aligned}\Bigl(\frac{\partial f}{\partial t}\Bigr)_\text{충돌} &= \int\!d^3v_1\!\int\!d\Omega\\ &\quad\times\lvert\mathbf{v}-\mathbf{v}_1\rvert\frac{d\sigma}{d\Omega}\bigl[f'f_1' - ff_1\bigr]\end{aligned}
 $$
 
 꼴이다($f_1 = f(\mathbf{v}_1)$, 프라임은 충돌 뒤 속도의 값). 여기에 결정적인 가정이 숨어 있다. 곧 부딪히려는 두 분자의 속도는 **서로 독립**이어서 그 쌍의 분포가 $ff_1$ 로 갈라진다는 것이다(**분자 혼돈 가정**, Stoßzahlansatz). ⑨ 에서 시간의 방향이 이 가정에서 들어온다는 것을 본다.
@@ -856,7 +856,7 @@ $$
 **H 정리**: $f$ 가 볼츠만 방정식을 따르면 $dH_\mathrm{B}/dt\le0$ 이고, 등호는 $f$ 가 맥스웰 분포일 때만 성립한다. 증명의 뼈대는 이렇다. $dH_\mathrm{B}/dt = \int(1+\ln f)(\partial f/\partial t)_\text{충돌}d^3v$ 에 충돌 적분을 넣고, 적분 변수를 두 분자끼리($\mathbf{v}\leftrightarrow\mathbf{v}_1$), 충돌 전후끼리 바꾸어도 값이 같다는 대칭을 쓰면
 
 $$
-\frac{dH_\mathrm{B}}{dt} = -\frac14\int\!\!\cdots\!\int\lvert\mathbf{v}-\mathbf{v}_1\rvert\frac{d\sigma}{d\Omega}\,(f'f_1'-ff_1)\ln\frac{f'f_1'}{ff_1}
+\begin{aligned}\frac{dH_\mathrm{B}}{dt} = -\frac14\int\!\!\cdots\!\int&\lvert\mathbf{v}-\mathbf{v}_1\rvert\frac{d\sigma}{d\Omega}\\ &\times(f'f_1'-ff_1)\ln\frac{f'f_1'}{ff_1}\end{aligned}
 $$
 
 이 된다. $(x-y)\ln(x/y)\ge0$ 이므로 적분은 0 이상이고 $H_\mathrm{B}$ 는 줄어든다. 평형의 $f$ 를 넣어 계산하면 $-k_\mathrm{B}VH_\mathrm{B}$ 는 (상수를 빼고) 이상 기체의 엔트로피(자쿠어–테트로데 식의 속도 부분)와 같다. 곧 **H 정리는 묽은 기체에서 제2법칙을 역학에서 끌어낸 것**처럼 보인다.
@@ -926,7 +926,7 @@ $$
 거꾸로, 아는 것이 '평균 에너지가 $U$ 이다'뿐일 때 미시 상태의 확률을 어떻게 정해야 할까? 제인스(Jaynes)는 1957년 **아는 조건을 만족하는 분포 가운데 정보 엔트로피가 가장 큰 것**, 곧 그 밖에는 아무것도 가정하지 않는 분포를 고르자고 했다. 수학 도구 7 ④ 의 라그랑주 승수로 $\sum p_i = 1$, $\sum p_iE_i = U$ 를 조건으로 $-\sum p_i\ln p_i$ 를 최대화하면
 
 $$
-\frac{\partial}{\partial p_j}\Bigl[-\sum_ip_i\ln p_i - \alpha\sum_ip_i - \beta\sum_ip_iE_i\Bigr] = 0 \;\Rightarrow\; p_j = \frac{e^{-\beta E_j}}{Z}
+\begin{aligned}&\frac{\partial}{\partial p_j}\Bigl[-\sum_ip_i\ln p_i - \alpha\sum_ip_i - \beta\sum_ip_iE_i\Bigr] = 0\\ &\Rightarrow\; p_j = \frac{e^{-\beta E_j}}{Z}\end{aligned}
 $$
 
 로 바른틀 분포가 나오고, 승수 $\beta$ 는 $U$ 를 맞추는 값, 곧 $1/k_\mathrm{B}T$ 이다. 평균 입자 수도 조건으로 넣으면 깁스 인자(「큰 바른틀 앙상블과 화학 퍼텐셜」)가 나온다. 열원의 겹침수를 세던 길과 다른 길로 같은 앙상블에 이른 것이다.
