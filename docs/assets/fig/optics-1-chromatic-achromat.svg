@@ -103,7 +103,7 @@
   <polygon points="540.3,71.0 547.3,68.0 547.3,74.0" class="o1ca-fink"/>
   <line x1="540.3" y1="67.0" x2="540.3" y2="75.0" class="o1ca-sink" style="stroke-width:1.1"/>
   <line x1="636.6" y1="67.0" x2="636.6" y2="75.0" class="o1ca-sink" style="stroke-width:1.1"/>
-  <text x="588.4" y="65.0" class="o1ca-tink o1ca-halo" style="font-size:13px" text-anchor="middle">세로 색수차 약 1.55 mm</text>
+  <text x="588.4" y="65.0" class="o1ca-tink o1ca-halo" style="font-size:13px" text-anchor="middle">세로 색수차 ≈ <tspan class="o1ca-it">f</tspan>/<tspan class="o1ca-it">V</tspan><tspan dy="4" style="font-size:9px">d</tspan><tspan dy="-4">​</tspan> = 1.56 mm</text>
   <text x="540.3" y="185.0" class="o1ca-tblue o1ca-halo" style="font-size:13px" text-anchor="middle">F 선</text>
   <text x="636.6" y="185.0" class="o1ca-tred o1ca-halo" style="font-size:13px" text-anchor="middle">C 선</text>
   <line x1="14.0" y1="400.0" x2="489.2" y2="400.0" class="o1ca-smuted" style="stroke-width:1.0;stroke-dasharray:6 4"/>
@@ -172,10 +172,10 @@
   <line x1="580.2" y1="335.0" x2="580.2" y2="343.0" class="o1ca-sgreen" style="stroke-width:1.1"/>
   <line x1="653.6" y1="335.0" x2="653.6" y2="343.0" class="o1ca-sgreen" style="stroke-width:1.1"/>
   <text x="476.0" y="507.0" class="o1ca-tgreen" style="font-size:13px" text-anchor="start">2차 스펙트럼: 약 0.06 mm (과장해 확대)</text>
-  <line x1="180.0" y1="284.0" x2="200.0" y2="284.0" class="o1ca-sblue" style="stroke-width:2.4"/>
-  <text x="204.0" y="289.0" class="o1ca-tblue" style="font-size:13px" text-anchor="start">F 선 486 nm</text>
-  <line x1="290.0" y1="284.0" x2="310.0" y2="284.0" class="o1ca-sgreen" style="stroke-width:2.4"/>
-  <text x="314.0" y="289.0" class="o1ca-tgreen" style="font-size:13px" text-anchor="start">e 선 546 nm</text>
-  <line x1="400.0" y1="284.0" x2="420.0" y2="284.0" class="o1ca-sred" style="stroke-width:2.4"/>
-  <text x="424.0" y="289.0" class="o1ca-tred" style="font-size:13px" text-anchor="start">C 선 656 nm</text>
+  <line x1="250.0" y1="21.0" x2="270.0" y2="21.0" class="o1ca-sblue" style="stroke-width:2.4"/>
+  <text x="274.0" y="26.0" class="o1ca-tblue" style="font-size:13px" text-anchor="start">F 선 486 nm</text>
+  <line x1="375.0" y1="21.0" x2="395.0" y2="21.0" class="o1ca-sgreen" style="stroke-width:2.4"/>
+  <text x="399.0" y="26.0" class="o1ca-tgreen" style="font-size:13px" text-anchor="start">e 선 546 nm</text>
+  <line x1="500.0" y1="21.0" x2="520.0" y2="21.0" class="o1ca-sred" style="stroke-width:2.4"/>
+  <text x="524.0" y="26.0" class="o1ca-tred" style="font-size:13px" text-anchor="start">C 선 656 nm</text>
 </svg>

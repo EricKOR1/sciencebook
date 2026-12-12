@@ -4,7 +4,7 @@ Sims.register('mj-szilard-engine', {
   title: '실라르드 엔진 — 일·열·정보의 장부',
   caption: '열원(아래 붉은 띠) 위 상자에 분자가 하나 있다. 분자는 다른 벽에서는 탄성 충돌하고, 바닥(열원)에 닿을 때마다 온도 T 의 맥스웰 분포에서 속도를 새로 받는다. '
     + '단추를 차례로 눌러 한 순환을 돌려 보자: 칸막이를 왼쪽에서 q 인 자리에 넣고, 분자가 어느 쪽인지 기억 칸에 적은 뒤, 분자가 없는 쪽으로 칸막이를 천천히 밀려나게 한다. 이때의 일은 움직이는 칸막이에 분자가 부딪힐 때마다 넘겨준 에너지를 더한 값이고, 열은 바닥에서 분자가 얻은 에너지의 합이다. '
-    + '기억 지우기의 열은 란다우어 원리의 최솟값 k_BT ln2·H_S(q)(아주 천천히 지울 때)로 셈했다. "자동 순환"으로 여러 번 돌리면 꺼낸 일의 평균은 k_BT ln2·H_S(q) 로, 지우기까지 넣은 알짜는 0 이하로 모인다(칸막이를 유한한 빠르기로 움직이므로 조금 모자란다). '
+    + '기억 지우기의 열은 란다우어 원리의 최솟값 k_BT ln2·H_S(q)(아주 천천히 지울 때)로 셈했다. "자동 순환"으로 여러 번 돌리면 꺼낸 일의 평균은 k_BT ln2·H_S(q) 로, 지우기까지 넣은 알짜 평균은 0 으로 모인다(실제 칸막이는 유한한 빠르기로 움직여 꺼낸 일이 조금 모자라므로 0 보다 약간 아래). 순환이 적을 때 알짜가 0 위로 출렁이는 것은 분자가 어느 쪽에 있었는지의 우연 때문이다. '
     + '"측정 없이 팽창"은 추를 어느 쪽에 걸지 모르는 채 칸막이를 그냥 놓아 주는 경우(자유 팽창, 일 0)이고, "지우기 빼먹기"를 켜면 기억 칸 8개가 차서 더 돌릴 수 없다. 일과 열은 k_BT 단위로 적었다.',
   init: function (api) {
     var LX = 1, LY = 0.62, NSLOT = 8;
@@ -70,7 +70,7 @@ Sims.register('mj-szilard-engine', {
     }
     function erase() {
       var c = kT() * Math.LN2 * HS(st.q);              // 란다우어 최솟값(일 c 를 넣고 열 c 를 열원으로 내보냄), k_BT 단위
-      tape.pop(); cyc.W[4] = -c / kT(); cyc.Q[4] = -c / kT(); cyc.H[4] = -cyc.H[1];
+      tape.pop(); cyc.W[4] = -c / kT(); cyc.Q[4] = -c / kT(); cyc.erased = true;
       finish();
     }
     function finish() {
@@ -82,13 +82,12 @@ Sims.register('mj-szilard-engine', {
       cyc.done = true; cyc.stage = 6;
     }
     function oneCycleFast() {   // 자동 순환: 한 순환을 한꺼번에 계산
-      if (cyc.done || cyc.stage === 0) newCycleKeep();
+      newCycle();
       if (tape.length >= NSLOT) { auto = false; bAuto.textContent = '자동 순환'; bAuto.setAttribute('aria-pressed', 'false'); return false; }
       for (var i = 0; i < 300; i++) stepMol(dtStep());     // 넣기 전에 분자가 잠시 돌아다닌다
       insert(); measure(); startExpand(false); runExpand(1e9); removePart(); if (!cyc.done) erase();
       return true;
     }
-    function newCycleKeep() { newCycle(); }
 
     // ── 조작부
     var rE = api.readout('k_BT ln2 = '), rN = api.readout('순환 '), rW = api.readout('평균 일 ⟨W⟩ = '), rT = api.readout('이론 k_BT ln2·H_S(q) = '), rNet = api.readout('⟨W⟩ − 지우기 = ');
@@ -99,7 +98,7 @@ Sims.register('mj-szilard-engine', {
     var B = names.map(function (n, i) { return api.button(n, function () { doStage(i); }, { parent: g1, primary: true }); });
     var g2 = api.group();
     var bFree = api.button('측정 없이 팽창', function () { if (cyc.stage === 1) { startExpand(true); show(); } }, { parent: g2 });
-    var bAuto = api.button('자동 순환', function (b) { auto = !auto; b.setAttribute('aria-pressed', auto); b.textContent = auto ? '자동 순환 멈춤' : '자동 순환'; if (auto) { if (cyc.exp) { runExpand(1e9); } if (api.reduced) { for (var k = 0; k < 200 && oneCycleFast(); k++); auto = false; b.textContent = '자동 순환'; b.setAttribute('aria-pressed', 'false'); } else loop.play(); } show(); }, { parent: g2, toggle: true });
+    var bAuto = api.button('자동 순환', function (b) { auto = !auto; b.setAttribute('aria-pressed', auto); b.textContent = auto ? '자동 순환 멈춤' : '자동 순환'; if (auto) { if (cyc.measured && !cyc.done) tape.pop(); newCycle(); if (api.reduced) { for (var k = 0; k < 200 && oneCycleFast(); k++); auto = false; b.textContent = '자동 순환'; b.setAttribute('aria-pressed', 'false'); } else loop.play(); } show(); }, { parent: g2, toggle: true });
     var bSkip = api.button('지우기 빼먹기', function (b) { st.skipErase = !st.skipErase; b.setAttribute('aria-pressed', st.skipErase); resetStats(); show(); }, { parent: g2, toggle: true });
     var bPause = api.button('멈춤', function (b) { paused = !paused; b.textContent = paused ? '재개' : '멈춤'; if (paused) loop.pause(); else loop.play(); }, { parent: g2 });
     function doStage(i) {
@@ -175,7 +174,7 @@ Sims.register('mj-szilard-engine', {
       if (msg) txt(T, msg, A.x, y0 + bh + 44, T.figRed, 'left', 12);
     }
     function drawLedger(T, L) {
-      var cols = [0, 0.42, 0.62, 0.82], heads = ['단계', 'W 꺼냄', 'Q 받음', '기억 H_S'], rows = ['① 칸막이 넣기', '② 측정', '③ 팽창', '④ 칸막이 빼기', '⑤ 지우기', '합'];
+      var cols = [0, 0.42, 0.62, 0.82], heads = ['단계', 'W 꺼냄', 'Q 받음', '기억 ΔH_S'], rows = ['① 칸막이 넣기', '② 측정', '③ 팽창', '④ 칸막이 빼기', '⑤ 지우기', '합'];
       var rh = (L.h - 22) / 7, k = kT();
       heads.forEach(function (hd, j) { txt(T, hd, L.x + cols[j] * L.w + (j ? 44 : 0), L.y + 14, T.figInk, j ? 'right' : 'left', 12, true); });
       txt(T, '(k_BT, 비트)', L.x + L.w, L.y + 14 + rh * 0.9, T.figMuted, 'right', 11);
@@ -186,8 +185,7 @@ Sims.register('mj-szilard-engine', {
         var reached = r < 5 ? reachedStage(r) : (cur >= 5);
         txt(T, rows[r], L.x, y, reached ? T.figInk : T.figMuted, 'left', 12, r === 5);
         if (!reached) continue;
-        var W = r < 5 ? cyc.W[r] / (r === 2 ? k : 1) : sumW, Q = r < 5 ? cyc.Q[r] / (r === 2 ? k : 1) : sumQ, H = r < 5 ? cyc.H[r] - (r ? cyc.H[r - 1] : 0) : sumH;
-        if (r === 2 || r === 3) H = 0;
+        var W = r < 5 ? cyc.W[r] / (r === 2 ? k : 1) : sumW, Q = r < 5 ? cyc.Q[r] / (r === 2 ? k : 1) : sumQ, H = r === 1 ? cyc.H[1] : (r === 4 ? -cyc.H[1] : 0);
         if (r < 5) { sumW += W; sumQ += Q; sumH += H; }
         if (r === 5) { W = sumW; Q = sumQ; H = sumH; }
         txt(T, f3(W), L.x + cols[1] * L.w + 44, y, T.figGreen, 'right', 12);
@@ -199,7 +197,7 @@ Sims.register('mj-szilard-engine', {
       txt(T, '③ 이론: ' + th, L.x, yb, T.figMuted, 'left', 11);
     }
     function reachedStage(r) {
-      if (cyc.done) return r !== 4 || (cyc.measured && !st.skipErase);
+      if (cyc.done) return r === 1 ? cyc.measured : (r === 4 ? !!cyc.erased : true);
       if (r === 0) return cyc.stage >= 1; if (r === 1) return cyc.stage >= 2 && cyc.measured; if (r === 2) return cyc.stage >= 3; if (r === 3) return cyc.stage >= 5; return false;
     }
     function drawGraph(T, G) {
@@ -211,7 +209,7 @@ Sims.register('mj-szilard-engine', {
       txt(T, '0', G.x - 4, PY(0) + 4, T.figInk, 'right', 11);
       ctx.strokeStyle = T.figBlue; ctx.setLineDash([6, 4]); ctx.beginPath(); ctx.moveTo(G.x, PY(hn)); ctx.lineTo(G.x + G.w, PY(hn)); ctx.stroke(); ctx.setLineDash([]);
       txt(T, hn.toFixed(2), G.x - 4, PY(hn) + 4, T.figBlue, 'right', 11);
-      txt(T, '순환마다 쌓은 평균 (k_BT): 꺼낸 일 ⟨W⟩(초록), 지우기를 더한 알짜(빨강), 이론 ln2·H_S(q)(파란 파선)', G.x, G.y - 8, T.figInk, 'left', 11);
+      txt(T, '평균 (k_BT): ⟨W⟩ 초록 · 지우기 더한 알짜 빨강 · 이론 파랑', G.x, G.y - 8, T.figInk, 'left', 11);
       txt(T, '순환 수 ' + n, G.x + G.w, G.y + G.h + 14, T.figMuted, 'right', 11);
       ['w', 'e'].forEach(function (key) {
         ctx.strokeStyle = key === 'w' ? T.figGreen : T.figRed; ctx.lineWidth = 2; ctx.beginPath(); var first = true;
