@@ -266,8 +266,11 @@ $$
 이고, 평균 채움수 $\bar n_k = k_\mathrm{B}T\,\partial\ln\mathcal{Z}_k/\partial\mu$는
 
 $$
-\boxed{\;\bar n_\mathrm{FD}(\varepsilon) = \frac{1}{e^{\beta(\varepsilon - \mu)} + 1},\qquad
-\bar n_\mathrm{BE}(\varepsilon) = \frac{1}{e^{\beta(\varepsilon - \mu)} - 1}\;}
+\boxed{\;
+\begin{aligned}
+\bar n_\mathrm{FD}(\varepsilon) &= \frac{1}{e^{\beta(\varepsilon - \mu)} + 1},\\
+\bar n_\mathrm{BE}(\varepsilon) &= \frac{1}{e^{\beta(\varepsilon - \mu)} - 1}
+\end{aligned}\;}
 $$
 
 이다. 앞의 것을 **페르미–디랙 분포(Fermi–Dirac distribution)**, 뒤의 것을 **보스–아인슈타인 분포(Bose–Einstein distribution)** 라 한다. 페르미(Fermi)와 디랙(Dirac), 보스(Bose)와 아인슈타인(Einstein)의 이름이 붙었다. 이 식은 '어떤 준위에 입자가 있을 확률'이 아니라 **에너지 $\varepsilon$인 준위 하나에 들어 있는 입자 수의 평균**이다. 페르미온은 $\bar n \le 1$이므로 확률로 읽어도 되지만, 보손의 $\bar n$은 1보다 클 수 있다.
@@ -334,10 +337,11 @@ $$
 $e^{\beta\mu} \ll 1$, 곧 $\mu$가 바닥 준위보다 $k_\mathrm{B}T$의 여러 배 아래에 있으면 모든 준위에서 $\beta(\varepsilon - \mu) \gg 1$이고 두 분포는 $\bar n \approx e^{-\beta(\varepsilon - \mu)}$로 같아진다. 이때 입자 수를 세 보자. 상자 속 자유 입자의 병진 상태에 대해 $\sum_ke^{-\beta\varepsilon_k} = g_sVn_Q$ (스핀 겹침 $g_s = 2s + 1$, 열·통계물리학 3 '이상 기체의 분배 함수')이므로
 
 $$
-\langle N\rangle = e^{\beta\mu}\,g_sVn_Q
-\quad\Longrightarrow\quad
-e^{\beta\mu} = \frac{n}{g_sn_Q},\qquad
+\begin{aligned}
+\langle N\rangle &= e^{\beta\mu}\,g_sVn_Q,\\
+e^{\beta\mu} &= \frac{n}{g_sn_Q},\qquad
 \mu = k_\mathrm{B}T\ln\frac{n}{g_sn_Q}
+\end{aligned}
 $$
 
 이다. 열·통계물리학 3의 $\mu = k_\mathrm{B}T\ln(n/n_QZ_\text{내부})$와 같은 식이다(스핀 겹침이 $Z_\text{내부}$ 몫이다). 그러므로 고전 극한의 조건 $e^{\beta\mu} \ll 1$은
@@ -415,15 +419,18 @@ $$
 한 변 $L$인 $d$차원 상자에 주기 경계 조건을 쓰면 허락된 파수는 $\mathbf{k} = (2\pi/L)(n_1, \ldots, n_d)$로, 파수 공간에서 점 하나가 부피 $(2\pi/L)^d$를 차지한다(양자역학 8 '파수 공간에서 상태 세기'). 크기가 $k$보다 작은 상태의 수는 반지름 $k$인 $d$차원 공의 부피를 칸 부피로 나누고 스핀을 곱한 것이다.
 
 $$
-\mathcal{N}(k) = g_s\frac{L^d\,c_dk^d}{(2\pi)^d},\qquad c_1 = 2,\ \ c_2 = \pi,\ \ c_3 = \tfrac43\pi
+\begin{aligned}
+\mathcal{N}(k) &= g_s\frac{L^d\,c_dk^d}{(2\pi)^d},\\
+c_1 = 2,\ \ c_2 &= \pi,\ \ c_3 = \tfrac43\pi
+\end{aligned}
 $$
 
 $c_d$는 단위 공의 부피(1차원은 길이 2인 선분)이다. 비상대론적 입자 $\varepsilon = \hbar^2k^2/2m$이면 $k \propto \varepsilon^{1/2}$이므로 $\mathcal{N} \propto \varepsilon^{d/2}$, 미분하면 $g(\varepsilon) = d\mathcal{N}/d\varepsilon \propto \varepsilon^{d/2 - 1}$이다. 계산하면
 
 $$
 \begin{aligned}
-g_{1\mathrm{D}}(\varepsilon) &= \frac{g_sL}{2\pi\hbar}\sqrt{\frac{2m}{\varepsilon}},\qquad
-g_{2\mathrm{D}}(\varepsilon) = \frac{g_sAm}{2\pi\hbar^2},\\
+g_{1\mathrm{D}}(\varepsilon) &= \frac{g_sL}{2\pi\hbar}\sqrt{\frac{2m}{\varepsilon}},\\
+g_{2\mathrm{D}}(\varepsilon) &= \frac{g_sAm}{2\pi\hbar^2},\\
 g_{3\mathrm{D}}(\varepsilon) &= \frac{g_sV}{4\pi^2}\left(\frac{2m}{\hbar^2}\right)^{3/2}\sqrt\varepsilon
 \end{aligned}
 $$
@@ -457,9 +464,11 @@ $$
 이다(경계 항은 0이고, $\ln$의 미분에서 $\bar n$이 나온다). $\Phi_G = -pV$이므로
 
 $$
-pV = \frac{U}{a+1}:\qquad
-\text{비상대론 3차원 }(a = \tfrac12)\ \ pV = \tfrac23U,\qquad
-\text{극상대론 }(a = 2)\ \ pV = \tfrac13U
+\begin{aligned}
+pV &= \frac{U}{a+1},\\
+\text{비상대론 3차원 }(a = \tfrac12):&\ \ pV = \tfrac23U,\\
+\text{극상대론 }(a = 2):&\ \ pV = \tfrac13U
+\end{aligned}
 $$
 
 이다. 이 관계는 온도, 통계(FD·BE·볼츠만)와 무관하고 오직 에너지–운동량 관계와 차원에서 나온다. 고전 기체에서는 $U = \tfrac32Nk_\mathrm{B}T$이므로 $pV = Nk_\mathrm{B}T$가 되고, 광자 기체에서는 열·통계물리학 1의 복사압 $p = u/3$이 된다.
@@ -469,7 +478,7 @@ $$
 GaAs/AlGaAs 이종 접합 경계면에 갇힌 전자는 면 안에서만 자유롭게 움직이는 2차원 전자 기체를 이룬다. 유효 질량 $m^* = 0.067m_e$, 면 밀도 $n_{2\mathrm{D}} = 3.0\times10^{15}\ \mathrm{m^{-2}}$일 때 (1) 단위 넓이당 상태 밀도(스핀 포함)를 $\mathrm{eV^{-1}cm^{-2}}$로, (2) $T = 0$의 페르미 에너지와 페르미 온도를, (3) 페르미 파장 $2\pi/k_\mathrm{F}$를 구하시오.
 
 **풀이**
-(1) $g/A = m^*/\pi\hbar^2 = \dfrac{0.067\times9.109\times10^{-31}}{\pi(1.055\times10^{-34})^2} = 1.75\times10^{36}\ \mathrm{J^{-1}m^{-2}} = 2.80\times10^{13}\ \mathrm{eV^{-1}cm^{-2}}$
+(1) $g/A = m^*/\pi\hbar^2$이고 $m^* = 6.10\times10^{-32}\ \mathrm{kg}$를 넣으면 $1.75\times10^{36}\ \mathrm{J^{-1}m^{-2}}$, 곧 $2.80\times10^{13}\ \mathrm{eV^{-1}cm^{-2}}$
 (2) 상태 밀도가 상수이므로 $n_{2\mathrm{D}} = (g/A)\,\varepsilon_\mathrm{F}$: $\varepsilon_\mathrm{F} = 3.0\times10^{15}/1.75\times10^{36} = 1.72\times10^{-21}\ \mathrm{J} = 10.7\ \mathrm{meV}$, $T_\mathrm{F} = \varepsilon_\mathrm{F}/k_\mathrm{B} = 125\ \mathrm{K}$
 (3) $n_{2\mathrm{D}} = 2\cdot\pi k_\mathrm{F}^2/(2\pi)^2$에서 $k_\mathrm{F} = \sqrt{2\pi n_{2\mathrm{D}}} = 1.37\times10^8\ \mathrm{m^{-1}}$, $2\pi/k_\mathrm{F} = 46\ \mathrm{nm}$
 
@@ -505,10 +514,10 @@ $$
 
 $$
 \begin{aligned}
-\varepsilon_\mathrm{F} &= \frac{\hbar^2}{2m}\left(\frac{6\pi^2n}{g_s}\right)^{2/3},\qquad
-U_0 = \frac35N\varepsilon_\mathrm{F},\\
-g(\varepsilon_\mathrm{F}) &= \frac{3N}{2\varepsilon_\mathrm{F}},\qquad
-p_0 = \frac{2}{3}\frac{U_0}{V} = \frac25n\varepsilon_\mathrm{F}
+\varepsilon_\mathrm{F} &= \frac{\hbar^2}{2m}\left(\frac{6\pi^2n}{g_s}\right)^{2/3},\\
+U_0 &= \frac35N\varepsilon_\mathrm{F},\qquad
+g(\varepsilon_\mathrm{F}) = \frac{3N}{2\varepsilon_\mathrm{F}},\\
+p_0 &= \frac{2}{3}\frac{U_0}{V} = \frac25n\varepsilon_\mathrm{F}
 \end{aligned}
 $$
 
@@ -584,8 +593,13 @@ $$
 **3단계 — 봉우리의 모멘트를 넣는다.** 디딤돌 3에서 넓이 1, 홀수 모멘트 0, 둘째 모멘트 $\pi^2/3$, 넷째 모멘트 $7\pi^4/15$이므로
 
 $$
-\boxed{\;\int_0^\infty\phi(\varepsilon)\,\bar n_\mathrm{FD}\,d\varepsilon
-= \int_0^\mu\phi\,d\varepsilon + \frac{\pi^2}{6}(k_\mathrm{B}T)^2\phi'(\mu) + \frac{7\pi^4}{360}(k_\mathrm{B}T)^4\phi'''(\mu) + \cdots\;}
+\boxed{\;
+\begin{aligned}
+&\int_0^\infty\phi(\varepsilon)\,\bar n_\mathrm{FD}\,d\varepsilon
+= \int_0^\mu\phi\,d\varepsilon\\
+&\quad + \frac{\pi^2}{6}(k_\mathrm{B}T)^2\phi'(\mu)
++ \frac{7\pi^4}{360}(k_\mathrm{B}T)^4\phi'''(\mu) + \cdots
+\end{aligned}\;}
 $$
 
 이다. 첫 항은 계단 값, 둘째 항이 열적 보정의 주인공이다. 홀수 모멘트가 없으므로 보정은 $T^2$, $T^4$, …으로만 나온다. 둘째 항의 뜻은 그림으로 읽을 수 있다. $\mu$ 아래 폭 $k_\mathrm{B}T$에서 빠진 입자가 $\mu$ 위로 옮겨 가는데, $\phi$가 기울어 있으면($\phi' \ne 0$) 위쪽에 자리가 더 많아 같은 확률로 채워도 개수가 달라진다. 그 차이가 $\phi'\times(\text{폭})^2$에 비례한다.
@@ -648,8 +662,8 @@ $\phi = \varepsilon g$로 전개하고 $\mu$의 이동을 넣는다.
 $$
 \begin{aligned}
 U &= \int_0^\mu\varepsilon g\,d\varepsilon + \frac{\pi^2}{6}(k_\mathrm{B}T)^2\big[g + \varepsilon g'\big]_{\varepsilon_\mathrm{F}}\\
-&\approx U_0 + (\mu - \varepsilon_\mathrm{F})\,\varepsilon_\mathrm{F}\,g(\varepsilon_\mathrm{F})
-+ \frac{\pi^2}{6}(k_\mathrm{B}T)^2\big[g + \varepsilon_\mathrm{F}g'\big]\\
+&\approx U_0 + (\mu - \varepsilon_\mathrm{F})\,\varepsilon_\mathrm{F}\,g(\varepsilon_\mathrm{F})\\
+&\quad + \frac{\pi^2}{6}(k_\mathrm{B}T)^2\big[g + \varepsilon_\mathrm{F}g'\big]\\
 &= U_0 + \frac{\pi^2}{6}(k_\mathrm{B}T)^2\,g(\varepsilon_\mathrm{F})
 \end{aligned}
 $$
@@ -657,9 +671,10 @@ $$
 셋째 줄에서 $\mu$의 이동이 만든 항과 $\varepsilon_\mathrm{F}g'$ 항이 정확히 지워진다. 그래서 결과는 상태 밀도의 꼴에 상관없이 **페르미 에너지에서의 상태 밀도 $g(\varepsilon_\mathrm{F})$ 하나**로만 정해진다. $T$로 미분하면
 
 $$
-\boxed{\;C_V = \frac{\pi^2}{3}k_\mathrm{B}^2\,g(\varepsilon_\mathrm{F})\,T \equiv \gamma T\;}
-\qquad
-\text{3차원 자유 기체: } C_V = \frac{\pi^2}{2}Nk_\mathrm{B}\frac{T}{T_\mathrm{F}}
+\begin{aligned}
+&\boxed{\;C_V = \frac{\pi^2}{3}k_\mathrm{B}^2\,g(\varepsilon_\mathrm{F})\,T \equiv \gamma T\;}\\
+&\text{3차원 자유 기체: } C_V = \frac{\pi^2}{2}Nk_\mathrm{B}\frac{T}{T_\mathrm{F}}
+\end{aligned}
 $$
 
 이다. 비례 계수 $\gamma$를 **조머펠트 계수(Sommerfeld coefficient)** 또는 전자 열용량 계수라 한다(비열비 $\gamma$와는 다른 양이다. 이 단원에서 $\gamma$는 이 뜻으로만 쓴다). 엔트로피도 $S = \int_0^T(C_V/T')\,dT' = \gamma T$로 온도에 비례하며, $T \to 0$에서 0이 되어 열역학 제3법칙을 지킨다. 압력은 $pV = \tfrac23U$에서 $p = p_0[1 + \tfrac{5\pi^2}{12}(T/T_\mathrm{F})^2]$이다.
@@ -675,7 +690,7 @@ $$
 나트륨($T_\mathrm{F} = 3.76\times10^4\ \mathrm K$, 원자당 전도 전자 1개)에 대해 (1) 자유 전자 모형의 조머펠트 계수 $\gamma$를 $\mathrm{mJ/(mol\cdot K^2)}$로, (2) 300 K의 전자 열용량과 그것이 격자의 뒬롱–프티 값 $3R$의 몇 %인지, (3) 300 K에서 $\mu$가 $\varepsilon_\mathrm{F}$보다 얼마나 낮은지 구하시오.
 
 **풀이**
-(1) 1몰이면 $Nk_\mathrm{B} = R$: $\gamma = \dfrac{\pi^2R}{2T_\mathrm{F}} = \dfrac{9.870\times8.314}{2\times3.763\times10^4} = 1.09\times10^{-3}\ \mathrm{J/(mol\cdot K^2)} = 1.09\ \mathrm{mJ/(mol\cdot K^2)}$
+(1) 1몰이면 $Nk_\mathrm{B} = R$: $\gamma = \dfrac{\pi^2R}{2T_\mathrm{F}} = \dfrac{9.870\times8.314}{2\times3.763\times10^4}$, 곧 $\gamma = 1.09\ \mathrm{mJ/(mol\cdot K^2)}$
 (2) $C = \gamma T = 0.327\ \mathrm{J/(mol\cdot K)}$, $3R = 24.9$이므로 1.3 %
 (3) $\varepsilon_\mathrm{F} - \mu = \dfrac{\pi^2}{12}\left(\dfrac{300}{3.76\times10^4}\right)^2\times3.24\ \mathrm{eV} = 1.7\times10^{-4}\ \mathrm{eV}$
 
@@ -737,19 +752,20 @@ $$
 
 $$
 \begin{aligned}
-N_\pm &= \int\frac{g(\varepsilon)}{2}\,\bar n_\mathrm{FD}(\varepsilon \mp \mu_\mathrm{B}B)\,d\varepsilon
-= \int\frac{g(\varepsilon' \pm \mu_\mathrm{B}B)}{2}\,\bar n_\mathrm{FD}(\varepsilon')\,d\varepsilon',\\
-N_+ - N_- &\approx \mu_\mathrm{B}B\int g'(\varepsilon')\,\bar n_\mathrm{FD}(\varepsilon')\,d\varepsilon'
-\approx \mu_\mathrm{B}B\,g(\varepsilon_\mathrm{F})
+N_\pm &= \int\frac{g(\varepsilon)}{2}\,\bar n_\mathrm{FD}(\varepsilon \mp \mu_\mathrm{B}B)\,d\varepsilon\\
+&= \int\frac{g(\varepsilon' \pm \mu_\mathrm{B}B)}{2}\,\bar n_\mathrm{FD}(\varepsilon')\,d\varepsilon',\\
+N_+ - N_- &\approx \mu_\mathrm{B}B\int g'(\varepsilon')\,\bar n_\mathrm{FD}(\varepsilon')\,d\varepsilon'\\
+&\approx \mu_\mathrm{B}B\,g(\varepsilon_\mathrm{F})
 \end{aligned}
 $$
 
 이다. 마지막 단계는 $T \ll T_\mathrm{F}$에서 $\int g'\bar n\,d\varepsilon \approx \int_0^{\varepsilon_\mathrm{F}}g'\,d\varepsilon = g(\varepsilon_\mathrm{F})$이다($g(0) = 0$). 쉬운 그림으로 말하면, 두 스핀 띠가 $\pm\mu_\mathrm{B}B$만큼 어긋나고 그 사이 폭 $2\mu_\mathrm{B}B$의 껍질에 든 전자 $g(\varepsilon_\mathrm{F})\cdot2\mu_\mathrm{B}B/2$개가 낮은 쪽 띠로 넘어간다. 전체 자기 모멘트 $\mathcal{M} = \mu_\mathrm{B}(N_+ - N_-)$, 단위 부피당 자기화 $M = \mathcal{M}/V$, 감수율 $\chi = \mu_0M/B$로 쓰면
 
 $$
-\boxed{\;\chi_\mathrm{P} = \mu_0\mu_\mathrm{B}^2\frac{g(\varepsilon_\mathrm{F})}{V} = \frac{3n\mu_0\mu_\mathrm{B}^2}{2\varepsilon_\mathrm{F}}\;}
-\qquad
-\frac{\chi_\mathrm{P}}{\chi_\text{퀴리}} = \frac{3}{2}\frac{T}{T_\mathrm{F}}
+\begin{aligned}
+&\boxed{\;\chi_\mathrm{P} = \mu_0\mu_\mathrm{B}^2\frac{g(\varepsilon_\mathrm{F})}{V} = \frac{3n\mu_0\mu_\mathrm{B}^2}{2\varepsilon_\mathrm{F}}\;}\\
+&\frac{\chi_\mathrm{P}}{\chi_\text{퀴리}} = \frac{3}{2}\frac{T}{T_\mathrm{F}}
+\end{aligned}
 $$
 
 이다. 퀴리 법칙의 $k_\mathrm{B}T$ 자리에 $\tfrac23\varepsilon_\mathrm{F}$가 들어선 꼴이다. 전자 열용량과 같은 이야기이다. 모든 전자가 아니라 페르미 면 근처 $g(\varepsilon_\mathrm{F})\times(\text{에너지 눈금})$개만 반응하므로, 열용량과 파울리 감수율은 **같은 $g(\varepsilon_\mathrm{F})$** 에 비례한다. 둘을 함께 재면 상호작용의 효과를 가려낼 수 있다(STEP 5).
@@ -761,7 +777,7 @@ $$
 나트륨($n = 2.65\times10^{28}\ \mathrm{m^{-3}}$, $\varepsilon_\mathrm{F} = 3.24\ \mathrm{eV}$)에 대해 (1) $\chi_\mathrm{P}$, (2) 같은 수의 독립 모멘트가 300 K에서 보일 퀴리 감수율과의 비, (3) $B = 10\ \mathrm T$에서 자기화 $M$과 스핀 편극 $(N_+ - N_-)/N$을 구하시오.
 
 **풀이**
-(1) $\chi_\mathrm{P} = \dfrac{3(2.65\times10^{28})(1.257\times10^{-6})(9.274\times10^{-24})^2}{2(3.24\times1.602\times10^{-19})} = 8.3\times10^{-6}$
+(1) 분자 $3n\mu_0\mu_\mathrm{B}^2 = 3(2.65\times10^{28})(1.257\times10^{-6})(9.274\times10^{-24})^2 = 8.60\times10^{-24}$, 분모 $2\varepsilon_\mathrm{F} = 1.038\times10^{-18}\ \mathrm J$이므로 $\chi_\mathrm{P} = 8.3\times10^{-6}$
 (2) $\chi_\text{퀴리} = n\mu_0\mu_\mathrm{B}^2/k_\mathrm{B}T = 6.9\times10^{-4}$, 비 $0.012 = \tfrac32(300/3.76\times10^4)$
 (3) $M = \chi_\mathrm{P}B/\mu_0 = 66\ \mathrm{A/m}$, 편극 $\dfrac{\mu_\mathrm{B}Bg(\varepsilon_\mathrm{F})}{N} = \dfrac{3\mu_\mathrm{B}B}{2\varepsilon_\mathrm{F}} = 2.7\times10^{-4}$
 
@@ -793,16 +809,20 @@ $$
 $T = 0$에서 전자는 운동량 공간의 페르미 구를 채운다. 상태 수는 운동량 공간의 부피로만 정해지므로 $n = p_\mathrm{F}^3/3\pi^2\hbar^3$은 상대론에서도 그대로이다(여기서 $p_\mathrm{F}$는 페르미 운동량이다). 바뀌는 것은 에너지 $\varepsilon = \sqrt{(pc)^2 + (m_ec^2)^2} - m_ec^2$이다. 상대론 효과가 커지는 기준은 $p_\mathrm{F} = m_ec$, 곧
 
 $$
-n_\text{상대론} = \frac{1}{3\pi^2}\left(\frac{m_ec}{\hbar}\right)^3 = 5.9\times10^{35}\ \mathrm{m^{-3}},\qquad
-\rho = \mu_em_\mathrm{u}n_\text{상대론} = 1.9\times10^9\ \mathrm{kg/m^3}\ \ (\mu_e = 2)
+\begin{aligned}
+n_\text{상대론} &= \frac{1}{3\pi^2}\left(\frac{m_ec}{\hbar}\right)^3 = 5.9\times10^{35}\ \mathrm{m^{-3}},\\
+\rho &= \mu_em_\mathrm{u}n_\text{상대론} = 1.9\times10^9\ \mathrm{kg/m^3}\ \ (\mu_e = 2)
+\end{aligned}
 $$
 
 이다. 이보다 훨씬 밀도가 높으면 극상대론적 $\varepsilon \approx pc$이고, ④의 $g \propto \varepsilon^2$에서
 
 $$
-\varepsilon_\mathrm{F} = \hbar c(3\pi^2n)^{1/3},\qquad
-U_0 = \frac34N\varepsilon_\mathrm{F},\qquad
-p_0 = \frac{U_0}{3V} = \frac{\hbar c}{4}(3\pi^2)^{1/3}\,n^{4/3}
+\begin{aligned}
+\varepsilon_\mathrm{F} &= \hbar c(3\pi^2n)^{1/3},\qquad
+U_0 = \frac34N\varepsilon_\mathrm{F},\\
+p_0 &= \frac{U_0}{3V} = \frac{\hbar c}{4}(3\pi^2)^{1/3}\,n^{4/3}
+\end{aligned}
 $$
 
 이다. 압력이 비상대론의 $n^{5/3}$보다 **느리게** $n^{4/3}$으로 커진다. 입자의 속력이 $c$에서 더 커지지 못하니, 눌러서 운동량을 키워도 압력이 예전만큼 빨리 늘지 않는 것이다.
@@ -817,7 +837,10 @@ $$
 에너지로 보아도 같다. 극상대론 전자의 에너지와 중력 에너지가 둘 다 $1/R$에 비례하므로(고른 밀도의 공으로 어림)
 
 $$
-E(R) = \frac{1}{R}\left[\frac34\hbar c\left(\frac{9\pi}{4}\right)^{1/3}N^{4/3} - \frac35GM^2\right],\qquad N = \frac{M}{\mu_em_\mathrm{u}}
+\begin{aligned}
+E(R) &= \frac{1}{R}\left[\frac34\hbar c\left(\frac{9\pi}{4}\right)^{1/3}N^{4/3} - \frac35GM^2\right],\\
+N &= \frac{M}{\mu_em_\mathrm{u}}
+\end{aligned}
 $$
 
 이다. 대괄호가 양수이면(가벼운 별) 별은 팽창해 밀도가 낮아지고, 전자가 비상대론 영역으로 돌아가 $1/R^2$ 항이 되살아나며 평형을 찾는다. 대괄호가 음수이면(무거운 별) $R$을 줄일수록 에너지가 끝없이 내려가므로 **무너진다.** 경계의 질량이 **찬드라세카르 한계(Chandrasekhar limit)** 이다. 찬드라세카르(Chandrasekhar)가 1930년대 초에 계산했다.
@@ -827,8 +850,10 @@ $$
 고른 밀도는 거친 가정이다. 압력이 $p = Kn^{1 + 1/\nu}$ 꼴(폴리트로프)이면 정역학 평형과 질량 연속 방정식이 무차원 **렌–엠든(Lane–Emden) 방정식** 하나로 묶이고, 극상대론은 $\nu = 3$, 비상대론은 $\nu = \tfrac32$이다. $\nu = 3$의 해를 수치로 구하면(탐구 활동 B) 질량이 하나로 정해지고
 
 $$
-\boxed{\;M_\mathrm{Ch} = \frac{\sqrt{3\pi}}{2}\,\omega_3\left(\frac{\hbar c}{G}\right)^{3/2}\frac{1}{(\mu_em_\mathrm{u})^2} \approx \frac{5.83}{\mu_e^2}\,M_\odot\;}
-\qquad(\omega_3 = 2.018)
+\begin{aligned}
+M_\mathrm{Ch} &= \frac{\sqrt{3\pi}}{2}\,\omega_3\left(\frac{\hbar c}{G}\right)^{3/2}\frac{1}{(\mu_em_\mathrm{u})^2}\\
+&\approx \boxed{\;\frac{5.83}{\mu_e^2}\,M_\odot\;}\qquad(\omega_3 = 2.018)
+\end{aligned}
 $$
 
 이다. $\mu_e = 2$이면 $M_\mathrm{Ch} \approx 1.46\,M_\odot$ ($M_\odot$는 태양 질량 $1.989\times10^{30}\ \mathrm{kg}$)이다. 전자–이온의 쿨롱 상호작용과 일반 상대론의 보정을 넣으면 조금 작아지므로 흔히 **약 $1.4\,M_\odot$** 라 인용한다. 이 질량이 플랑크 상수, 광속, 중력 상수, 핵자 질량만으로 정해진다는 점이 놀랍다. $(\hbar c/G)^{3/2}/m_\mathrm{u}^2 \approx 1.9\,M_\odot$가 '별의 질량 눈금'이다.
@@ -844,7 +869,7 @@ $$
 시리우스 B는 질량 약 $1.0\,M_\odot$, 반지름 약 $5.8\times10^6\ \mathrm m$이다. $\mu_e = 2$로 (1) 평균 밀도와 전자 수 밀도, (2) $p_\mathrm{F}/m_ec$를 구하고, (3) 비상대론 렌–엠든 결과($8.9\times10^6\ \mathrm m$)와 정확한 상태 방정식 결과($5.7\times10^6\ \mathrm m$) 가운데 어느 것이 관측과 맞는지 판정하시오.
 
 **풀이**
-(1) $\bar\rho = \dfrac{1.989\times10^{30}}{\tfrac43\pi(5.8\times10^6)^3} = 2.4\times10^9\ \mathrm{kg/m^3}$, $n_e = \bar\rho/2m_\mathrm{u} = 7.3\times10^{35}\ \mathrm{m^{-3}}$
+(1) $\bar\rho = M/\tfrac43\pi R^3 = 2.4\times10^9\ \mathrm{kg/m^3}$, $n_e = \bar\rho/2m_\mathrm{u} = 7.3\times10^{35}\ \mathrm{m^{-3}}$
 (2) $p_\mathrm{F} = \hbar(3\pi^2n_e)^{1/3}$이므로 $p_\mathrm{F}/m_ec = 1.08$ (중심은 이보다 더 크다)
 (3) 평균에서도 $p_\mathrm{F} \approx m_ec$로 상대론 영역이다. 비상대론 결과는 반지름을 50 % 넘게 크게 주고, 상대론을 넣은 결과는 관측과 몇 % 안에서 맞는다.
 

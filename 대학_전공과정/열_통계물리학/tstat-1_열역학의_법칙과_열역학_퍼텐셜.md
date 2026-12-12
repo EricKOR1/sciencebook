@@ -1301,7 +1301,7 @@ $d\mu=-s\,dT+v\,dp$이므로 $v=(\partial\mu/\partial p)_T=k_\mathrm{B}T/p$, 곧
 
 </details>
 
-**7.** 내부 상호작용을 무시할 수 있는 자유 스핀 염이 있다. (1) 3.0 K, 2.0 T에서 단열로 0.50 T까지 소자하면 나중 온도는? (2) 내부 자기장이 0.05 T인 염을 1.0 K, 2.0 T에서 0 T까지 단열 소자하면 나중 온도는?
+**7.** 내부 상호작용을 무시할 수 있는 자유 스핀 염이 있다. (1) 3.0 K, 2.0 T에서 단열로 0.50 T까지 소자하면 나중 온도는? (2) 내부 자기장이 0.05 T인 염을 1.0 K, 2.0 T에서 0 T까지 단열 소자하면 나중 온도는? 아래 그림은 (2)의 처음 상태를 S–T 도표에 나타낸 것이다.
 
 <!-- fig:tstat-1-q-demag-start -->
 
@@ -1314,7 +1314,7 @@ $d\mu=-s\,dT+v\,dp$이므로 $v=(\partial\mu/\partial p)_T=k_\mathrm{B}T/p$, 곧
 
 </details>
 
-**8.** 광자 기체를 작동 물질로 하는 카르노 순환을 생각하자. 온도 $T_\mathrm{h}$의 등온 팽창에서 부피가 $\Delta V_\mathrm{h}$, $T_\mathrm{c}$의 등온 압축에서 $\Delta V_\mathrm{c}$(크기) 바뀐다. $Q_\mathrm{h}$, $Q_\mathrm{c}$를 구하고 효율이 $1-T_\mathrm{c}/T_\mathrm{h}$임을 보이시오.
+**8.** 광자 기체를 작동 물질로 하는 카르노 순환을 생각하자. 온도 $T_\mathrm{h}$의 등온 팽창에서 부피가 $\Delta V_\mathrm{h}$, $T_\mathrm{c}$의 등온 압축에서 $\Delta V_\mathrm{c}$(크기) 바뀐다. $Q_\mathrm{h}$, $Q_\mathrm{c}$를 구하고 효율이 $1-T_\mathrm{c}/T_\mathrm{h}$임을 보이시오. 아래 그림은 이 순환의 p–V 도표이다.
 
 <!-- fig:tstat-1-q-photon-carnot -->
 
@@ -1395,7 +1395,7 @@ $s_A=(\partial S/\partial A)_T=-d\gamma_s/dT=\gamma_0/T_c$. $u_s=\gamma_s-T\,d\g
 
 <!-- fig:tstat-1-q-rubber-data -->
 
-300 K에서 (1) $(\partial f/\partial T)_L$ (2) 장력의 에너지 탄성 부분과 엔트로피 탄성 부분 (3) $(\partial S/\partial L)_T$를 구하시오.
+위 그림은 표의 자료를 찍은 것이다. 300 K에서 (1) $(\partial f/\partial T)_L$ (2) 장력의 에너지 탄성 부분과 엔트로피 탄성 부분 (3) $(\partial S/\partial L)_T$를 구하시오.
 
 <details>
 <summary>정답 및 해설</summary>
@@ -1417,7 +1417,7 @@ $s_A=(\partial S/\partial A)_T=-d\gamma_s/dT=\gamma_0/T_c$. $u_s=\gamma_s-T\,d\g
 
 (1) $B/T$ 일정: $0.20\times2/4=0.10\ \mathrm{T}$, $1.0\times2/4=0.50\ \mathrm{T}$.
 (2) 등온에서 $Q=T\Delta S=T\cdot\dfrac{\mathcal{C}}{2}\dfrac{B_\text{큼}^2-B_\text{작음}^2}{T^2}$. 2.0 K: $\dfrac{3.75}{2}\cdot\dfrac{0.25-0.01}{2.0}=0.225\ \mathrm{J}$ (소자하며 흡수). 4.0 K: $\dfrac{3.75}{2}\cdot\dfrac{1.0-0.04}{4.0}=0.450\ \mathrm{J}$ (자기화하며 방출).
-(3) $W=Q_\mathrm{h}-Q_\mathrm{c}=0.225\ \mathrm{J}$, 성능 계수 $Q_\mathrm{c}/W=1.0=T_\mathrm{c}/(T_\mathrm{h}-T_\mathrm{c})$로 카르노 값과 같다.
+(3) $W=Q_\mathrm{h}-Q_\mathrm{c}=0.225\ \mathrm{J}$, 성능 계수 $Q_\mathrm{c}/W=1.0=T_\mathrm{c}/(T_\mathrm{h}-T_\mathrm{c})$로 카르노 값과 같다. 아래 그림은 이 순환을 S–T 도표에 그린 것이다.
 
 <!-- fig:tstat-1-q-curie-carnot-st -->
 

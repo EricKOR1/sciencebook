@@ -146,7 +146,11 @@ $\omega_0=2\pi\times500\ \mathrm{MHz}$ (NMR), 어긋남 $\omega-\omega_0=2\pi\ti
 단위 벡터 $\hat{\mathbf n}$ 이 모든 방향을 고르게 가리킬 때, 고정된 벡터 $\mathbf a$ 와의 스칼라곱 제곱의 평균은
 
 $$
-\big\langle(\mathbf a\cdot\hat{\mathbf n})^2\big\rangle=\lvert\mathbf a\rvert^2\langle\cos^2\theta\rangle=\lvert\mathbf a\rvert^2\,\frac{1}{4\pi}\int_0^{2\pi}\!\!\int_0^\pi\cos^2\theta\sin\theta\,d\theta\,d\phi=\frac{\lvert\mathbf a\rvert^2}{3}
+\begin{aligned}
+\big\langle(\mathbf a\cdot\hat{\mathbf n})^2\big\rangle&=\lvert\mathbf a\rvert^2\langle\cos^2\theta\rangle\\
+&=\lvert\mathbf a\rvert^2\,\frac{1}{4\pi}\int_0^{2\pi}\!\!\int_0^\pi\cos^2\theta\sin\theta\,d\theta\,d\phi\\
+&=\frac{\lvert\mathbf a\rvert^2}{3}
+\end{aligned}
 $$
 
 이다. 더 빠른 길도 있다. $\langle n_x^2\rangle=\langle n_y^2\rangle=\langle n_z^2\rangle$ 이고 셋의 합이 1 이므로 각각 1/3 이다. 복소 벡터이면 $\lvert\mathbf a\cdot\hat{\mathbf n}\rvert^2$ 의 평균이 $\lvert\mathbf a\rvert^2/3$ 이다($\lvert\mathbf a\rvert^2=\mathbf a^*\cdot\mathbf a$).
@@ -257,7 +261,10 @@ $\dfrac{d}{dt}\lvert c_b\rvert^2=\dfrac{2}{\hbar}\,\mathrm{Im}\big(c_b^*H'_{ba}e
 원자가 선편광된 단색광 $\boldsymbol{\mathcal E}=\mathcal E_0\hat{\boldsymbol\varepsilon}\cos\omega t$ 를 받는다($\hat{\boldsymbol\varepsilon}$ 은 편광 방향의 단위 벡터). 빛의 파장이 원자보다 훨씬 길다는 **전기 쌍극자 근사**(⑤에서 따진다)에서 섭동은 전하 $q$ 의 쌍극자 에너지이다.
 
 $$
-\hat H'(t)=-q\,\hat{\mathbf r}\cdot\boldsymbol{\mathcal E}=-q\,\mathcal E_0\,\hat{\boldsymbol\varepsilon}\cdot\hat{\mathbf r}\,\cos\omega t
+\begin{aligned}
+\hat H'(t)&=-q\,\hat{\mathbf r}\cdot\boldsymbol{\mathcal E}\\
+&=-q\,\mathcal E_0\,\hat{\boldsymbol\varepsilon}\cdot\hat{\mathbf r}\,\cos\omega t
+\end{aligned}
 $$
 
 두 상태를 잇는 쌍극자 행렬 원소를
@@ -300,7 +307,10 @@ $$
 둘째 식을 미분하고 첫째 식으로 $\dot c_a$ 를 지우면, $\lvert V_{ba}\rvert^2=\hbar^2\Omega^2$ 으로 쓸 때
 
 $$
-\ddot c_b+i\Delta\,\dot c_b+\frac{\Omega^2}{4}c_b=0,\qquad \Omega\equiv\frac{\lvert\boldsymbol{\wp}\cdot\hat{\boldsymbol\varepsilon}\rvert \mathcal E_0}{\hbar}
+\begin{aligned}
+&\ddot c_b+i\Delta\,\dot c_b+\frac{\Omega^2}{4}c_b=0,\\
+&\Omega\equiv\frac{\lvert\boldsymbol{\wp}\cdot\hat{\boldsymbol\varepsilon}\rvert \mathcal E_0}{\hbar}
+\end{aligned}
 $$
 
 이다. $\Omega$ 가 **라비 진동수**(Rabi frequency)이다. 상수 계수 2계 방정식이므로(수학 도구 4) $c_b\propto e^{\lambda t}$ 를 넣으면 $\lambda=\tfrac{i}{2}(-\Delta\pm W)$ 이고
@@ -396,7 +406,10 @@ $\Omega=\lvert\boldsymbol{\wp}\rvert \mathcal E_0/\hbar=2.54\times10^{-29}\times
 라비 공식처럼 정확히 풀리는 경우는 드물다. 준위가 여럿이거나 섭동이 사인꼴이 아니면 섭동이 약하다는 점을 써서 차례로 근사한다. 처음에 원자가 $\lvert a\rangle$ 에 있다고 하자($c_a(0)=1$, 나머지 0). 섭동이 약하면 짧은 동안 계수는 처음 값에서 거의 변하지 않으므로, 기본 방정식의 오른쪽에 **0차 값** $c_a=1$, $c_{n\ne a}=0$ 을 넣는다. 그러면 오른쪽이 아는 함수가 되어 바로 적분된다.
 
 $$
-\boxed{\;c_b^{(1)}(t)=-\frac{i}{\hbar}\int_0^tH'_{ba}(t')\,e^{i\omega_0t'}\,dt'\;},\qquad \omega_0=\frac{E_b-E_a}{\hbar}
+\begin{aligned}
+&\boxed{\;c_b^{(1)}(t)=-\frac{i}{\hbar}\int_0^tH'_{ba}(t')\,e^{i\omega_0t'}\,dt'\;}\\
+&\omega_0=\frac{E_b-E_a}{\hbar}
+\end{aligned}
 $$
 
 (여기서 $b$ 는 $a$ 아닌 어느 상태든 된다.) 이 결과를 다시 오른쪽에 넣으면 2차 보정이 나오고, 그것은 중간 상태 $n$ 을 거치는 $a\to n\to b$ 의 합이 된다(양자역학 3 의 다이슨 급수). 이 단원에서는 1차까지 쓰고, 2차가 중요해지는 경우(1차가 0 인 2s 의 두 광자 붕괴)만 ⑧에서 말로 다룬다.
@@ -498,7 +511,10 @@ $$
 같은 문제의 엄밀해(라비 공식)를 $\Omega\ll\lvert\Delta\rvert$ 또는 $\Omega t\ll1$ 로 전개하면
 
 $$
-\frac{\Omega^2}{\Omega^2+\Delta^2}\sin^2\frac{\sqrt{\Omega^2+\Delta^2}\,t}{2}\;\longrightarrow\;\Omega^2\,\frac{\sin^2(\Delta t/2)}{\Delta^2}
+\begin{aligned}
+&\frac{\Omega^2}{\Omega^2+\Delta^2}\sin^2\frac{\sqrt{\Omega^2+\Delta^2}\,t}{2}\\
+&\quad\longrightarrow\;\Omega^2\,\frac{\sin^2(\Delta t/2)}{\Delta^2}
+\end{aligned}
 $$
 
 로 섭동 결과가 된다($\Delta^2=(\omega_0-\omega)^2$). 거꾸로 어디서 어긋나는지도 보인다.
@@ -558,7 +574,8 @@ $$
 
 $$
 \begin{aligned}
-P_{a\to b}(t)&=\frac{2\lvert\boldsymbol{\wp}\cdot\hat{\boldsymbol\varepsilon}\rvert^2}{\varepsilon_0\hbar^2}\int\rho(\omega)\,\frac{\sin^2[(\omega_0-\omega)t/2]}{(\omega_0-\omega)^2}\,d\omega\\
+P_{a\to b}(t)&=\frac{2\lvert\boldsymbol{\wp}\cdot\hat{\boldsymbol\varepsilon}\rvert^2}{\varepsilon_0\hbar^2}\\
+&\quad\times\int\rho(\omega)\,\frac{\sin^2[(\omega_0-\omega)t/2]}{(\omega_0-\omega)^2}\,d\omega\\
 &\approx\frac{2\lvert\boldsymbol{\wp}\cdot\hat{\boldsymbol\varepsilon}\rvert^2}{\varepsilon_0\hbar^2}\,\rho(\omega_0)\cdot\frac{\pi t}{2}
 \end{aligned}
 $$
@@ -566,7 +583,10 @@ $$
 둘째 줄은 $\rho(\omega)$ 가 봉우리 폭($\sim2\pi/t$)보다 훨씬 넓은 범위에서 거의 일정하다고 보고 디딤돌 1 의 넓이 $\pi t/2$ 를 쓴 것이다. 확률이 **시간에 비례**한다. 봉우리의 높이는 $t^2$ 으로 자라지만 폭이 $1/t$ 로 좁아져 넓이가 $t$ 로만 늘기 때문이다. 단위 시간당 확률, 곧 **전이율**이 일정해진다.
 
 $$
-R_{a\to b}=\frac{dP_{a\to b}}{dt}=\frac{\pi}{\varepsilon_0\hbar^2}\,\lvert\boldsymbol{\wp}\cdot\hat{\boldsymbol\varepsilon}\rvert^2\,\rho(\omega_0)
+\begin{aligned}
+R_{a\to b}&=\frac{dP_{a\to b}}{dt}\\
+&=\frac{\pi}{\varepsilon_0\hbar^2}\,\lvert\boldsymbol{\wp}\cdot\hat{\boldsymbol\varepsilon}\rvert^2\,\rho(\omega_0)
+\end{aligned}
 $$
 
 마지막으로 빛이 모든 방향에서 오고 편광도 무작위이면(열복사, 기체 속 무작위 방향의 원자) 디딤돌 3 의 평균 $\lvert\boldsymbol{\wp}\cdot\hat{\boldsymbol\varepsilon}\rvert^2\to\lvert\boldsymbol{\wp}\rvert^2/3$ 을 쓴다.
@@ -673,7 +693,10 @@ $$
 전자기학 9 '전기 쌍극자 복사'에서 진폭 $p_0$ 로 진동하는 쌍극자의 평균 일률은 $\langle P\rangle=\mu_0p_0^2\omega^4/12\pi c$ 였다. 자발 방출로 원자가 내는 일률 $\hbar\omega_0A$ 와 비교하면($\mu_0=1/\varepsilon_0c^2$)
 
 $$
-\hbar\omega_0A=\frac{\omega_0^4\lvert\boldsymbol{\wp}\rvert^2}{3\pi\varepsilon_0c^3}=\frac{\mu_0\,(2\lvert\boldsymbol{\wp}\rvert)^2\,\omega_0^4}{12\pi c}
+\begin{aligned}
+\hbar\omega_0A&=\frac{\omega_0^4\lvert\boldsymbol{\wp}\rvert^2}{3\pi\varepsilon_0c^3}\\
+&=\frac{\mu_0\,(2\lvert\boldsymbol{\wp}\rvert)^2\,\omega_0^4}{12\pi c}
+\end{aligned}
 $$
 
 이다. **진폭 $2\lvert\boldsymbol{\wp}\rvert$ 로 진동하는 고전 쌍극자의 일률과 같다.** 실제로 $c_a\psi_a+c_b\psi_b$ 꼴의 중첩 상태에서 쌍극자 기댓값은 $\langle q\hat{\mathbf r}\rangle=2\,\mathrm{Re}\big(c_a^*c_b\,\boldsymbol{\wp}\,e^{-i\omega_0t}\big)$ 로 진동수 $\omega_0$ 의 진동을 하고(진폭 $2\lvert c_ac_b\rvert\lvert\boldsymbol{\wp}\rvert$), 이 진동하는 전하 분포가 고전적으로 복사한다는 그림은 크기를 잘 맞힌다. 그러나 순수한 $\lvert b\rangle$ 에서는 $c_a=0$ 이라 쌍극자가 진동하지 않으므로, 고전 그림은 붕괴를 **시작**시키지 못한다. 시작을 거는 것이 진공 요동이다.

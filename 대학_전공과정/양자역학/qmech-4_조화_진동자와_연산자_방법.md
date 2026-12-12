@@ -586,7 +586,7 @@ $\langle x\rangle=\dfrac{x_0}{\sqrt2}\cdot2\,\mathrm{Re}\langle\hat{a}\rangle=\d
 $\langle x^2\rangle=\dfrac{x_0^2}{2}\big(2\,\mathrm{Re}\langle\hat{a}^2\rangle+2\langle N\rangle+1\big)=\dfrac{x_0^2}{2}(0+1+1)=x_0^2$ ($\hat{a}^2$ 은 두 칸을 바꾸므로 0).
 $\sigma_x^2=x_0^2\left(1-\tfrac12\cos^2\omega t\right)$: 양 끝($\cos=\pm1$)에서 $\sigma_x=x_0/\sqrt2=11.2\ \mathrm{nm}$, 가운데를 지날 때 $\sigma_x=x_0=15.9\ \mathrm{nm}$.
 
-**의미** 정상 상태 둘을 섞으면 확률 분포가 진동수 $\omega$ 로 왕복한다(「파동 함수와 슈뢰딩거 방정식」의 출렁이는 확률). 그러나 폭이 시간에 따라 바뀌고 진폭이 $x_0$ 보다 작아 '고전 입자'라 부르기는 어렵다. 폭을 바꾸지 않으면서 큰 진폭으로 왕복하는 상태를 찾는 것이 ⑥의 과제이다.
+**의미** 정상 상태 둘을 섞으면 확률 분포가 진동수 $\omega$ 로 왕복한다(「파동 함수와 슈뢰딩거 방정식」의 출렁이는 확률, 「1차원 퍼텐셜 문제」 문제 14에서 $\xi\psi_n$ 점화식으로 구한 것과 같은 꼴). 그러나 폭이 시간에 따라 바뀌고 진폭이 $x_0$ 보다 작아 '고전 입자'라 부르기는 어렵다. 폭을 바꾸지 않으면서 큰 진폭으로 왕복하는 상태를 찾는 것이 ⑥의 과제이다.
 
 <!-- fig:qmech-4-superposition-01 -->
 
@@ -852,7 +852,7 @@ $$
 
 #### 유도 쌍극자와 편극률
 
-바닥 상태의 평균 위치는 $d$ 이므로 유도 쌍극자 모멘트는 $p_\text{유도}=qd=(q^2/m\omega^2)\mathcal{E}$ 이다. 비례 계수가 **편극률** $\alpha_\text{pol}=q^2/m\omega^2$ 이다(결맞는 상태의 $\alpha$ 와 다른 양). 에너지 이동은 $-\tfrac12\alpha_\text{pol}\mathcal{E}^2$ 로, 쌍극자 에너지 $-p\mathcal{E}$ 의 절반이다. 나머지 절반은 늘어난 '용수철'에 저장되었다. 전자를 진동자에 묶어 원자를 흉내 내는 로런츠 모형에서 $\hbar\omega=10\ \mathrm{eV}$ 로 두면 $\alpha_\text{pol}/4\pi\varepsilon_0=e^2/(4\pi\varepsilon_0m_e\omega^2)\approx1.1\ \text{Å}^3$ 이다. 수소 원자의 실제 값 $0.667\ \text{Å}^3$ 과 같은 크기이다. 이 에너지 이동이 섭동 이론의 2차 보정과 정확히 같다는 것은 「시간 무관 섭동 이론」의 슈타르크 효과에서 확인한다.
+바닥 상태의 평균 위치는 $d$ 이므로 유도 쌍극자 모멘트는 $p_\text{유도}=qd=(q^2/m\omega^2)\mathcal{E}$ 이다. 비례 계수가 **편극률** $\alpha_\text{pol}=q^2/m\omega^2$ 이다(결맞는 상태의 $\alpha$ 와 다른 양). 에너지 이동은 $-\tfrac12\alpha_\text{pol}\mathcal{E}^2$ 로, 쌍극자 에너지 $-p\mathcal{E}$ 의 절반이다. 나머지 절반은 늘어난 '용수철'에 저장되었다. 전자를 진동자에 묶어 원자를 흉내 내는 로런츠 모형에서 $\hbar\omega=10\ \mathrm{eV}$ 로 두면 $\alpha_\text{pol}/4\pi\varepsilon_0=e^2/(4\pi\varepsilon_0m_e\omega^2)\approx1.1\ \text{Å}^3$ 이다. 수소 원자의 실제 값 $0.667\ \text{Å}^3$ 과 같은 크기이다. 이 에너지 이동이 섭동 이론의 2차 보정과 정확히 같다는 것은 「시간 무관 섭동 이론」 ③의 진동자 연습에서 확인한다.
 
 <!-- fig:qmech-4-field-shift -->
 
@@ -1369,17 +1369,17 @@ $\hat{a}^\dagger\lvert\beta\rangle=\sum c_n\sqrt{n+1}\lvert n+1\rangle$ 에는 $
 
 </details>
 
-**17. [갑자기 바꾼 덫의 세기]** 진동수 $\omega_1$ 인 덫의 바닥 상태에 있던 입자가, $t=0$ 에 덫의 진동수가 $\omega_2=4\omega_1$ 로 갑자기 바뀌었다. (1) 새 바닥 상태에 남을 확률을 구하시오(겹침 적분). (2) 새 해밀토니안의 평균 에너지를 $\hbar\omega_1$ 단위로 구하시오. (3) 하이젠베르크 묘사로 $\sigma_x(t)$, $\sigma_p(t)$ 를 구하고, $\sigma_x$ 가 가장 작은 순간 $\sigma_x\sigma_p$ 를 구하시오. 아래 그림은 처음 상태와 바뀌기 전후 덫의 퍼텐셜을 나타낸 것이다.
+**17. [갑자기 바꾼 덫의 세기]** 진동수 $\omega_1$ 인 덫의 바닥 상태에 있던 입자가, $t=0$ 에 덫의 진동수가 $\omega_2=9\omega_1$ 로 갑자기 바뀌었다. (1) 새 바닥 상태에 남을 확률을 구하시오(겹침 적분). (2) 새 해밀토니안의 평균 에너지를 $\hbar\omega_1$ 단위로 구하시오. (3) 하이젠베르크 묘사로 $\sigma_x(t)$, $\sigma_p(t)$ 를 구하고, $\sigma_x$ 가 가장 작은 순간 $\sigma_x\sigma_p$ 를 구하시오. 아래 그림은 처음 상태와 바뀌기 전후 덫의 퍼텐셜을 나타낸 것이다.
 
 <!-- fig:qmech-4-q-trap-quench -->
 
 <details>
 <summary>정답 및 해설</summary>
 
-**정답** (1) 0.80 (2) $4.25\hbar\omega_1$ (3) $\sigma_x\sigma_p=\hbar/2$ (압착 상태)
+**정답** (1) 0.60 (2) $20.5\hbar\omega_1$ (3) $\sigma_x\sigma_p=\hbar/2$ (압착 상태)
 
-(1) 두 가우스의 겹침 $\int\psi_0^{(1)}\psi_0^{(2)}dx=\sqrt{2\sqrt{\omega_1\omega_2}/(\omega_1+\omega_2)}=\sqrt{4/5}$, 확률 $0.80$.
-(2) 처음 상태에서 $\langle p^2\rangle/2m=\tfrac14\hbar\omega_1$, $\langle x^2\rangle=\hbar/2m\omega_1$ 이므로 $\langle H_2\rangle=\tfrac14\hbar\omega_1+\tfrac12m\omega_2^2\cdot\dfrac{\hbar}{2m\omega_1}=\dfrac{\hbar}{4}\left(\omega_1+\dfrac{\omega_2^2}{\omega_1}\right)=4.25\hbar\omega_1$. 새 바닥 에너지 $2\hbar\omega_1$ 보다 크다.
+(1) 두 가우스의 겹침 $\int\psi_0^{(1)}\psi_0^{(2)}dx=\sqrt{2\sqrt{\omega_1\omega_2}/(\omega_1+\omega_2)}=\sqrt{6/10}$, 확률 $0.60$.
+(2) 처음 상태에서 $\langle p^2\rangle/2m=\tfrac14\hbar\omega_1$, $\langle x^2\rangle=\hbar/2m\omega_1$ 이므로 $\langle H_2\rangle=\tfrac14\hbar\omega_1+\tfrac12m\omega_2^2\cdot\dfrac{\hbar}{2m\omega_1}=\dfrac{\hbar}{4}\left(\omega_1+\dfrac{\omega_2^2}{\omega_1}\right)=20.5\hbar\omega_1$. 새 바닥 에너지 $4.5\hbar\omega_1$ 보다 크다.
 (3) ⑤의 식을 $\omega_2$ 로 쓰고 처음 상태에서 $\langle x\rangle=\langle p\rangle=0$, $\langle\hat x\hat p+\hat p\hat x\rangle=0$ 이므로
 
 $$
@@ -1389,7 +1389,7 @@ $$
 \end{aligned}
 $$
 
-$\omega_2t=\pi/2$ 에서 $\sigma_x$ 는 처음의 $1/4$, $\sigma_p$ 는 4배로 곱은 $\hbar/2$ 이다($\omega_2t=0$ 에서도 $\hbar/2$). 그 사이 순간에는 $x$–$p$ 상관 때문에 $\sigma_x\sigma_p>\hbar/2$ 이지만, 상관 항을 넣은 로버트슨–슈뢰딩거 부등식(「양자역학의 형식 체계」)은 늘 등호이다. 폭이 진동수 $2\omega_2$ 로 숨 쉬는 최소 불확정성 타원, 곧 압착 상태이다(STEP 5).
+$\omega_2t=\pi/2$ 에서 $\sigma_x$ 는 처음의 $1/9$, $\sigma_p$ 는 9배로 곱은 $\hbar/2$ 이다($\omega_2t=0$ 에서도 $\hbar/2$). 그 사이 순간에는 $x$–$p$ 상관 때문에 $\sigma_x\sigma_p>\hbar/2$ 이지만, 상관 항을 넣은 로버트슨–슈뢰딩거 부등식(「양자역학의 형식 체계」)은 늘 등호이다. 폭이 진동수 $2\omega_2$ 로 숨 쉬는 최소 불확정성 타원, 곧 압착 상태이다(STEP 5).
 
 **채점 포인트** ① 가우스 겹침 적분 ② 처음 상태의 $\langle x^2\rangle$, $\langle p^2\rangle$ 로 $\langle H_2\rangle$ ③ 하이젠베르크 해로 분산 계산 ④ 곱이 $\hbar/2$ 임을 확인하고 해석
 

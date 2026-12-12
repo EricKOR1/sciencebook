@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" role="img" aria-labelledby="t-qmech-9-fine-structure d-qmech-9-fine-structure">
+  <title id="t-qmech-9-fine-structure">그림 양자역학 9-5 수소 n = 1, 2 준위의 미세 구조와 램 이동</title>
+  <desc id="d-qmech-9-fine-structure">모식도(축척 무시). 왼쪽 보어 준위: n = 2(2s, 2p)와 n = 1 이 한 줄씩. 가운데 미세 구조: n = 2 가 2P₃/₂(보어 값보다 1.13×10⁻⁵ eV 아래)와 같은 높이의 2S₁/₂·2P₁/₂(5.66×10⁻⁵ eV 아래)로 갈라지고 그 간격이 10.9 GHz, 1S₁/₂ 은 1.81×10⁻⁴ eV 내려간다. 오른쪽 램 이동: 2S₁/₂ 가 2P₁/₂ 보다 1.06 GHz 위로 올라간다(과장해 그림). n = 2 칸과 n = 1 칸은 세로 축척이 다르다.</desc>
+  <style>
+    .q9fs-sink{fill:none;stroke:var(--fig-ink)}
+    .q9fs-fink{fill:var(--fig-ink);stroke:none}
+    .q9fs-tink{fill:var(--fig-ink)}
+    .q9fs-smuted{fill:none;stroke:var(--fig-muted)}
+    .q9fs-fmuted{fill:var(--fig-muted);stroke:none}
+    .q9fs-tmuted{fill:var(--fig-muted)}
+    .q9fs-sline{fill:none;stroke:var(--fig-line)}
+    .q9fs-fline{fill:var(--fig-line);stroke:none}
+    .q9fs-tline{fill:var(--fig-line)}
+    .q9fs-sblue{fill:none;stroke:var(--fig-blue)}
+    .q9fs-fblue{fill:var(--fig-blue);stroke:none}
+    .q9fs-tblue{fill:var(--fig-blue)}
+    .q9fs-sred{fill:none;stroke:var(--fig-red)}
+    .q9fs-fred{fill:var(--fig-red);stroke:none}
+    .q9fs-tred{fill:var(--fig-red)}
+    .q9fs-sgreen{fill:none;stroke:var(--fig-green)}
+    .q9fs-fgreen{fill:var(--fig-green);stroke:none}
+    .q9fs-tgreen{fill:var(--fig-green)}
+    .q9fs-samber{fill:none;stroke:var(--fig-amber)}
+    .q9fs-famber{fill:var(--fig-amber);stroke:none}
+    .q9fs-tamber{fill:var(--fig-amber)}
+    .q9fs-sviolet{fill:none;stroke:var(--fig-violet)}
+    .q9fs-fviolet{fill:var(--fig-violet);stroke:none}
+    .q9fs-tviolet{fill:var(--fig-violet)}
+    .q9fs-steal{fill:none;stroke:var(--fig-teal)}
+    .q9fs-fteal{fill:var(--fig-teal);stroke:none}
+    .q9fs-tteal{fill:var(--fig-teal)}
+    .q9fs-saccent{fill:none;stroke:var(--fig-accent)}
+    .q9fs-faccent{fill:var(--fig-accent);stroke:none}
+    .q9fs-taccent{fill:var(--fig-accent)}
+    .q9fs-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .q9fs-fsred{fill:var(--fig-soft-red);stroke:none}
+    .q9fs-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .q9fs-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .q9fs-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .q9fs-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .q9fs-fpaper{fill:var(--fig-paper)}
+    .q9fs-fpanel{fill:var(--fig-panel)}
+    .q9fs-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .q9fs-it{font-style:italic}
+    .q9fs-b{font-weight:600}
+  </style>
+  <text x="110.0" y="30.0" class="q9fs-tink q9fs-b" style="font-size:17px" text-anchor="middle">보어</text>
+  <text x="370.0" y="30.0" class="q9fs-tink q9fs-b" style="font-size:17px" text-anchor="middle">미세 구조</text>
+  <text x="615.0" y="30.0" class="q9fs-tink q9fs-b" style="font-size:17px" text-anchor="middle">램 이동</text>
+  <line x1="40.0" y1="90.0" x2="180.0" y2="90.0" class="q9fs-sink" style="stroke-width:2.6"/>
+  <text x="110.0" y="80.0" class="q9fs-tink" style="font-size:15px" text-anchor="middle"><tspan style="font-style:italic">n</tspan> = 2 (2s, 2p)</text>
+  <line x1="40.0" y1="300.0" x2="180.0" y2="300.0" class="q9fs-sink" style="stroke-width:2.6"/>
+  <text x="110.0" y="290.0" class="q9fs-tink" style="font-size:15px" text-anchor="middle"><tspan style="font-style:italic">n</tspan> = 1 (1s)</text>
+  <line x1="280.0" y1="90.0" x2="460.0" y2="90.0" class="q9fs-smuted" style="stroke-width:1;stroke-dasharray:3 4"/>
+  <line x1="320.0" y1="108.0" x2="400.0" y2="108.0" class="q9fs-sred" style="stroke-width:2.6"/>
+  <text x="314.0" y="113.0" class="q9fs-tred q9fs-halo" style="font-size:15px" text-anchor="end">2P<tspan dy="4" style="font-size:11px">3/2</tspan><tspan dy="-4">​</tspan></text>
+  <line x1="290.0" y1="180.0" x2="340.0" y2="180.0" class="q9fs-sblue" style="stroke-width:2.6"/>
+  <line x1="350.0" y1="180.0" x2="400.0" y2="180.0" class="q9fs-steal" style="stroke-width:2.6"/>
+  <text x="315.0" y="200.0" class="q9fs-tblue" style="font-size:15px" text-anchor="middle">2S<tspan dy="4" style="font-size:11px">1/2</tspan><tspan dy="-4">​</tspan></text>
+  <text x="375.0" y="200.0" class="q9fs-tteal" style="font-size:15px" text-anchor="middle">2P<tspan dy="4" style="font-size:11px">1/2</tspan><tspan dy="-4">​</tspan></text>
+  <line x1="420.0" y1="144.0" x2="420.0" y2="174.0" class="q9fs-sink" style="stroke-width:1.2"/>
+  <polygon points="420.0,180.0 416.8,173.0 423.2,173.0" class="q9fs-fink"/>
+  <line x1="420.0" y1="144.0" x2="420.0" y2="114.0" class="q9fs-sink" style="stroke-width:1.2"/>
+  <polygon points="420.0,108.0 423.2,115.0 416.8,115.0" class="q9fs-fink"/>
+  <text x="428.0" y="149.0" class="q9fs-tink" style="font-size:15px" text-anchor="start">10.9 GHz</text>
+  <text x="322.0" y="130.0" class="q9fs-tred" style="font-size:13px" text-anchor="start">−1.13×10<tspan dy="-5" style="font-size:9px">−5</tspan><tspan dy="5">​</tspan> eV</text>
+  <text x="290.0" y="222.0" class="q9fs-tblue" style="font-size:13px" text-anchor="start">−5.66×10<tspan dy="-5" style="font-size:9px">−5</tspan><tspan dy="5">​</tspan> eV</text>
+  <line x1="280.0" y1="300.0" x2="460.0" y2="300.0" class="q9fs-smuted" style="stroke-width:1;stroke-dasharray:3 4"/>
+  <line x1="300.0" y1="360.0" x2="400.0" y2="360.0" class="q9fs-sblue" style="stroke-width:2.6"/>
+  <text x="300.0" y="352.0" class="q9fs-tblue" style="font-size:15px" text-anchor="start">1S<tspan dy="4" style="font-size:11px">1/2</tspan><tspan dy="-4">​</tspan></text>
+  <line x1="350.0" y1="303.0" x2="350.0" y2="350.0" class="q9fs-smuted" style="stroke-width:1.2"/>
+  <polygon points="350.0,356.0 346.8,349.0 353.2,349.0" class="q9fs-fmuted"/>
+  <text x="360.0" y="335.0" class="q9fs-tblue" style="font-size:13px" text-anchor="start">−1.81×10<tspan dy="-5" style="font-size:9px">−4</tspan><tspan dy="5">​</tspan> eV</text>
+  <line x1="560.0" y1="108.0" x2="660.0" y2="108.0" class="q9fs-sred" style="stroke-width:2.6"/>
+  <text x="560.0" y="100.0" class="q9fs-tred" style="font-size:15px" text-anchor="start">2P<tspan dy="4" style="font-size:11px">3/2</tspan><tspan dy="-4">​</tspan></text>
+  <line x1="560.0" y1="158.0" x2="610.0" y2="158.0" class="q9fs-sblue" style="stroke-width:2.6"/>
+  <text x="585.0" y="150.0" class="q9fs-tblue" style="font-size:15px" text-anchor="middle">2S<tspan dy="4" style="font-size:11px">1/2</tspan><tspan dy="-4">​</tspan></text>
+  <line x1="610.0" y1="180.0" x2="660.0" y2="180.0" class="q9fs-steal" style="stroke-width:2.6"/>
+  <text x="635.0" y="200.0" class="q9fs-tteal" style="font-size:15px" text-anchor="middle">2P<tspan dy="4" style="font-size:11px">1/2</tspan><tspan dy="-4">​</tspan></text>
+  <line x1="560.0" y1="180.0" x2="610.0" y2="180.0" class="q9fs-smuted" style="stroke-width:1;stroke-dasharray:2 3"/>
+  <line x1="574.0" y1="169.0" x2="574.0" y2="175.0" class="q9fs-sink" style="stroke-width:1.1"/>
+  <polygon points="574.0,180.0 571.0,174.0 577.0,174.0" class="q9fs-fink"/>
+  <line x1="574.0" y1="169.0" x2="574.0" y2="163.0" class="q9fs-sink" style="stroke-width:1.1"/>
+  <polygon points="574.0,158.0 577.0,164.0 571.0,164.0" class="q9fs-fink"/>
+  <text x="570.0" y="220.0" class="q9fs-tink" style="font-size:13px" text-anchor="start">1.06 GHz (과장)</text>
+  <line x1="560.0" y1="360.0" x2="660.0" y2="360.0" class="q9fs-sblue" style="stroke-width:2.6"/>
+  <text x="560.0" y="352.0" class="q9fs-tblue" style="font-size:15px" text-anchor="start">1S<tspan dy="4" style="font-size:11px">1/2</tspan><tspan dy="-4">​</tspan></text>
+  <text x="560.0" y="382.0" class="q9fs-tmuted" style="font-size:12px" text-anchor="start">(1S 의 램 이동은 생략)</text>
+  <line x1="180.0" y1="90.0" x2="270.0" y2="108.0" class="q9fs-smuted" style="stroke-width:1;stroke-dasharray:3 3"/>
+  <line x1="180.0" y1="90.0" x2="290.0" y2="180.0" class="q9fs-smuted" style="stroke-width:1;stroke-dasharray:3 3"/>
+  <line x1="400.0" y1="108.0" x2="560.0" y2="108.0" class="q9fs-smuted" style="stroke-width:1;stroke-dasharray:3 3"/>
+  <line x1="400.0" y1="180.0" x2="560.0" y2="158.0" class="q9fs-smuted" style="stroke-width:1;stroke-dasharray:3 3"/>
+  <line x1="460.0" y1="180.0" x2="560.0" y2="180.0" class="q9fs-smuted" style="stroke-width:1;stroke-dasharray:3 3"/>
+  <line x1="180.0" y1="300.0" x2="300.0" y2="360.0" class="q9fs-smuted" style="stroke-width:1;stroke-dasharray:3 3"/>
+  <line x1="400.0" y1="360.0" x2="560.0" y2="360.0" class="q9fs-smuted" style="stroke-width:1;stroke-dasharray:3 3"/>
+  <line x1="14.0" y1="238.0" x2="30.0" y2="226.0" class="q9fs-sink" style="stroke-width:1.2"/>
+  <line x1="14.0" y1="246.0" x2="30.0" y2="234.0" class="q9fs-sink" style="stroke-width:1.2"/>
+  <line x1="22.0" y1="60.0" x2="22.0" y2="230.0" class="q9fs-sink" style="stroke-width:1.2"/>
+  <line x1="22.0" y1="244.0" x2="22.0" y2="400.0" class="q9fs-sink" style="stroke-width:1.2"/>
+  <line x1="22.0" y1="70.0" x2="22.0" y2="55.0" class="q9fs-sink" style="stroke-width:1.2"/>
+  <polygon points="22.0,48.0 25.6,56.0 18.4,56.0" class="q9fs-fink"/>
+  <text x="34.0" y="52.0" class="q9fs-tmuted" style="font-size:13px" text-anchor="start">에너지</text>
+  <text x="360.0" y="428.0" class="q9fs-tmuted" style="font-size:13px" text-anchor="middle">모식도 — n = 2 칸과 n = 1 칸의 세로 축척이 다르고, 램 이동은 과장했다</text>
+</svg>
