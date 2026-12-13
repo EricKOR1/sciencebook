@@ -211,7 +211,7 @@ $$
 이고, 페르미 운동량 $p_\mathrm{F}c = \hbar ck_\mathrm{F} = 250\ \mathrm{MeV}$, 페르미 에너지는
 
 $$
-\varepsilon_\mathrm{F} = \frac{(\hbar ck_\mathrm{F})^2}{2mc^2} = \frac{(250.5)^2}{2\times938.9}\ \mathrm{MeV} = 33\ \mathrm{MeV}
+\begin{aligned}\varepsilon_\mathrm{F} &= \frac{(\hbar ck_\mathrm{F})^2}{2mc^2}\\ &= \frac{(250.5)^2}{2\times938.9}\ \mathrm{MeV} = 33\ \mathrm{MeV}\end{aligned}
 $$
 
 이다. 이 값은 $A$ 와 무관하다. 가벼운 핵이든 무거운 핵이든 핵자는 같은 페르미 바다를 이룬다.
@@ -223,7 +223,7 @@ $$
 페르미 바다의 꼭대기에 있는 핵자를 떼어 내는 데 드는 에너지가 분리 에너지 $S_n$ 이고, 안정한 핵에서 약 8 MeV 이다(핵자당 결합 에너지와 비슷하다). 꼭대기가 우물 바닥에서 $\varepsilon_\mathrm{F}$ 위, 바깥(에너지 0)에서 $S_n$ 아래에 있으므로
 
 $$
-V_0 \approx \varepsilon_\mathrm{F} + S_n \approx 33 + 8 = 41\ \mathrm{MeV}\quad(\text{안쪽 밀도로는 약 }46\ \mathrm{MeV})
+\begin{aligned}V_0 &\approx \varepsilon_\mathrm{F} + S_n \approx 33 + 8 = 41\ \mathrm{MeV}\\ &(\text{안쪽 밀도로는 약 }46\ \mathrm{MeV})\end{aligned}
 $$
 
 이다. 이 깊이 40~50 MeV 는 핵자–핵 산란을 분석한 광학 퍼텐셜의 깊이, 그리고 ④에서 껍질 모형에 쓰는 우즈–색슨 퍼텐셜의 깊이와 잘 맞는다. 단순한 기체 모형이 퍼텐셜의 깊이를 제대로 짚는다.
@@ -305,7 +305,7 @@ $$
 이다. 질량 공식의 꼴 $(N-Z)^2/A$ 가 정확히 나왔다. 결합 에너지는 그만큼 줄어드므로 계수의 **운동 부분**은
 
 $$
-a_A^\text{운동} = \frac{\varepsilon_\mathrm{F}}{3} \approx 11\ \mathrm{MeV}\ (r_0 = 1.2\ \mathrm{fm}),\quad \approx 13\ \mathrm{MeV}\ (\text{안쪽 밀도})
+\begin{aligned}a_A^\text{운동} = \frac{\varepsilon_\mathrm{F}}{3} &\approx 11\ \mathrm{MeV}\ (r_0 = 1.2\ \mathrm{fm})\\ &\approx 13\ \mathrm{MeV}\ (\text{안쪽 밀도})\end{aligned}
 $$
 
 이다. 질량 공식의 $a_A = 23.7\ \mathrm{MeV}$ 의 **약 절반**이다.
