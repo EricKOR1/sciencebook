@@ -39,7 +39,7 @@ Sims.register('mj-cubic-slowness-surface', {
     function vel(lam) { return lam > 0 ? Math.sqrt(lam / st.rho) : NaN; }   // GPa, g/cm³ → km/s
     function stable() { return st.C11 - st.C12 > 0 && st.C11 + 2 * st.C12 > 0 && st.C44 > 0; }
 
-    var cv = api.canvas({ aspect: function (wd) { return wd < 560 ? 1.75 : 0.52; }, label: '결정면 안의 느림 곡선 세 개와 고른 방향의 속도·편광' });
+    var cv = api.canvas({ aspect: function (wd) { return wd < 560 ? 1.82 : 0.52; }, label: '결정면 안의 느림 곡선 세 개와 고른 방향의 속도·편광' });
     var ctx = cv.ctx, geo = {};
     function nice(x) { var p = Math.pow(10, Math.floor(Math.log10(x))), f = x / p; return (f <= 1 ? 1 : f <= 2 ? 2 : f <= 5 ? 5 : 10) * p; }
     function draw() {
@@ -105,7 +105,7 @@ Sims.register('mj-cubic-slowness-surface', {
         }
       });
       // 정보 판
-      var px = narrow ? 12 : cx + R + 48, py = narrow ? size + 16 : 22, lh = 17;
+      var px = narrow ? 12 : cx + R + 48, py = narrow ? size + 34 : 22, lh = 17;
       ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic';
       ctx.fillStyle = T.figInk; ctx.font = '600 13px ' + T.fontBody;
       ctx.fillText(st.name + ' · 방향 θ = ' + (Math.abs(st.th - Math.round(st.th)) < 1e-9 ? st.th.toFixed(0) : st.th.toFixed(2)) + '° (' + B.l1 + ' 에서)', px, py);

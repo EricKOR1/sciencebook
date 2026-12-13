@@ -47,8 +47,8 @@
       var mb = MATS.map(function (m, i) { return api.button(m.name + ' (Θ_D ' + m.th + ' K)', function () { pick(i); }, { toggle: true, pressed: i === st.m, parent: gM }); });
       var lock = { th: null, D: null };
       var sTh = api.slider({ id: 'mj-lattice-thermal-conductivity-th', label: '디바이 온도 Θ_D', min: lg(100), max: lg(2500), step: 0.001, value: lg(st.th),
-        format: function (v) { return Math.round(lock.th != null ? lock.th : Math.pow(10, v)) + ' K'; },
-        onInput: function (v) { if (lock.th == null) { st.th = Math.pow(10, v); st.m = -1; syncM(); } recompute(); } });
+        format: function (v) { var x = lock.th != null ? lock.th : Math.pow(10, v); if (st.m >= 0 && Math.abs(x / MATS[st.m].th - 1) < 0.003) x = MATS[st.m].th; return Math.round(x) + ' K'; },
+        onInput: function (v) { if (lock.th == null) { var x = Math.pow(10, v); if (!(st.m >= 0 && Math.abs(x / MATS[st.m].th - 1) < 0.003)) { st.th = x; st.m = -1; syncM(); } } recompute(); } });
       var sD = api.slider({ id: 'mj-lattice-thermal-conductivity-d', label: '결정 굵기 D', min: -6, max: -2, step: 0.01, value: lg(st.D),
         format: function (v) { var d = lock.D != null ? lock.D : Math.pow(10, v); return d >= 1e-3 ? (d * 1e3).toPrecision(3) + ' mm' : (d * 1e6).toPrecision(3) + ' μm'; },
         onInput: function (v) { if (lock.D == null) st.D = Math.pow(10, v); recompute(); } });

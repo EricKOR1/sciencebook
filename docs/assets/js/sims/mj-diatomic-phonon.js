@@ -57,7 +57,7 @@
       var gV = api.group();
       var bTr = api.button('세로 변위로 바꿔 보기', function () { st.trans = !st.trans; if (!st.trans) st.over = false; sync(); draw(); }, { toggle: true, pressed: false, parent: gV });
       var bOv = api.button('q ∓ 2π/a 겹쳐 보기', function () { st.over = !st.over; if (st.over) st.trans = true; sync(); draw(); }, { toggle: true, pressed: false, parent: gV });
-      var playBtn = api.button('멈춤', function () { if (loop.playing) { loop.pause(); playBtn.textContent = '재생'; } else { loop.play(); playBtn.textContent = '멈춤'; } }, { parent: gV });
+      var playBtn = api.button('멈춤', function () { if (loop.playing) { loop.pause(); playBtn.textContent = '재생'; if (st.mode === 'gap') { st.t = 0; draw(); } } else { loop.play(); playBtn.textContent = '멈춤'; } }, { parent: gV });
       var gP = api.group();
       function preset(r) { st.r = r; sR.set(r); st.r = r; dosCache = null; update(); }
       api.button('M₁/M₂ = 1', function () { preset(1); }, { parent: gP });
@@ -65,7 +65,7 @@
       api.button('Cl/Na 질량 비 (예제 5)', function () { preset(35.45 / 22.99); }, { parent: gP });
       var rW = api.readout('진동수 ω'), rVg = api.readout('군속도 dω/dq'), rA = api.readout('진폭 비 W/U'), rGap = api.readout('틈의 아래·위 끝');
 
-      function setMode(m) { st.mode = m; sync(); update(); }
+      function setMode(m) { if (m === 'gap' && st.mode !== 'gap') { st.trans = true; if (!loop.playing) st.t = 0; } st.mode = m; sync(); update(); }
       function sync() {
         bAc.setAttribute('aria-pressed', st.mode === 'wave' && st.br === 0 ? 'true' : 'false');
         bOp.setAttribute('aria-pressed', st.mode === 'wave' && st.br === 1 ? 'true' : 'false');
@@ -105,8 +105,8 @@
         rGap.set(g[0].toFixed(3) + ' · ' + g[1].toFixed(3) + ' √(K₀/M₂)' + (st.r === 1 ? ' (틈 없음)' : ''));
         if (st.mode === 'gap') {
           rW.set(c.w.toFixed(3) + ' √(K₀/M₂) (틈 안)');
-          rVg.set(c.ev ? '진행파 없음 — 세포마다 진폭 × ' + c.ev.lam.toFixed(3) : '틈이 닫혀 있다');
-          rA.set(c.ev ? (c.ev.W / c.ev.U).toFixed(3) + ' (실수)' : '—');
+          rVg.set(c.ev ? '진행파 없음 — 세포마다 진폭 × ' + c.ev.lam.toFixed(3).replace('-', '−') : '틈이 닫혀 있다');
+          rA.set(c.ev ? (c.ev.W / c.ev.U).toFixed(3).replace('-', '−') + ' (실수)' : '—');
         } else {
           rW.set(c.w.toFixed(3) + ' √(K₀/M₂)');
           rVg.set(vgroup().toFixed(3) + ' a√(K₀/M₂)');
