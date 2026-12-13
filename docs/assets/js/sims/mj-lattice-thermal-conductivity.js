@@ -114,8 +114,8 @@
           path([[A.X(1), A.Y(k0)], [A.X(1000), A.Y(k0 * 1e9)]], T.figMuted, 1.1, [3, 4]);
           path([[A.X(tH / 30), A.Y(kH * 30)], [A.X(1000), A.Y(kH * tH / 1000)]], T.figMuted, 1.1, [3, 4]);
           ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left';
-          ctx.fillText('기울기 3', A.X(1.3), A.Y(k0 * 1.3 * 1.3 * 1.3) - 6);
-          ctx.textAlign = 'right'; ctx.fillText('기울기 −1', A.X(1000) - 4, A.Y(kH * tH / 1000) - 8);
+          ctx.fillText('기울기 3', A.X(2.2), A.Y(k0 * 2.2 * 2.2 * 2.2) + 16);   // 곡선과 겹치지 않게 안내선 아래쪽
+          ctx.textAlign = 'center'; ctx.fillText('기울기 −1', A.X(tH / 5), A.Y(kH * 5) + 16);
         }
         path(curve.map(function (c) { return [A.X(c[0]), A.Y(c[1])]; }), T.figBlue, 2.6);
         var kT = kappa(st.T, p, 400);
