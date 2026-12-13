@@ -107,7 +107,7 @@ Sims.register('mj-metal-optics', {
       curve(O.map(function (o) { return o.e[1]; }), Y1, T.figBlue, 1.6, [6, 4]);
       ctx.textAlign = 'right'; ctx.fillStyle = T.figMuted;
       [-30, -20, -10, 0, 10].forEach(function (v) { ctx.fillText(String(v).replace('-', '−'), P1.x - 4, Y1(v) + 4); });
-      ctx.textAlign = 'left'; ctx.fillStyle = T.figBlue; ctx.fillText('ε_r: 실선 실수부, 점선 허수부 (−30~12 로 자름)', P1.x + 6, P1.y + 14);
+      ctx.textAlign = 'left'; ctx.fillStyle = T.figBlue; ctx.fillText('ε_r: 실선 실수부, 점선 허수부 (−30~12 로 자름)', P1.x + 6, Y1(-12));
       // ② R
       function Y2(v) { return P2.y + P2.h - v * P2.h; }
       curve(O.map(function (o) { return o.R; }), Y2, T.figBlue, 2.4, []);
