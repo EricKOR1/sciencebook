@@ -116,7 +116,7 @@
         function X(t) { return x0 + (t - 5) / 145 * (x1 - x0); }
         function Y(v) { return y1 - v / 100 * (y1 - y0); }
         ctx.strokeStyle = T.figLine; ctx.lineWidth = 0.6; ctx.setLineDash([2, 4]);
-        for (var t = 20; t <= 150; t += 10) { ctx.beginPath(); ctx.moveTo(X(t), y0); ctx.lineTo(X(t), y1); ctx.stroke(); }
+        for (var t = 10; t <= 150; t += 10) { ctx.beginPath(); ctx.moveTo(X(t), y0); ctx.lineTo(X(t), y1); ctx.stroke(); }
         [25, 50, 75, 100].forEach(function (v) { ctx.beginPath(); ctx.moveTo(x0, Y(v)); ctx.lineTo(x1, Y(v)); ctx.stroke(); });
         ctx.setLineDash([]);
         ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.3; ctx.beginPath(); ctx.moveTo(x0, y0 - 6); ctx.lineTo(x0, y1); ctx.lineTo(x1, y1); ctx.stroke();
