@@ -173,7 +173,7 @@
         var showZones = st.anim < 0;
         var Gz = calc.points(b1, b2, 4.2 * bmax);
         if (showZones) {
-          var cols = [null, T.figAmber, T.figSoftRed, T.figSoftGreen], step = 3, lim2 = Math.pow(2.2 * bmax, 2);
+          var cols = [null, T.figAmber, T.figSoftRed, T.figSoftGreen], step = 2, lim2 = Math.pow(2.2 * bmax, 2);
           for (var py = pK.y + 22; py < pK.y + side - 4; py += step) {
             var run = 0, runZ = 0, runX = 0;
             for (var px = pK.x + 2; px <= pK.x + side - 2; px += step) {
@@ -212,7 +212,7 @@
           ctx.beginPath(); ctx.arc(q[0], q[1], 2.2 + 2.4 * S2, 0, TAU); ctx.fill();
           ctx.globalAlpha = 1;
           if (litKey[p.h + ',' + p.k]) { ctx.strokeStyle = T.figAmber; ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(q[0], q[1], 9, 0, TAU); ctx.stroke(); }
-          if (!st.diff && spacing > 34 && Math.abs(p.h) <= 2 && Math.abs(p.k) <= 2 && (p.h || p.k)) label(p.h + ',' + p.k, q[0] + 5, q[1] - 5, T.figMuted, "11px " + T.fontMono);
+          if (!st.diff && spacing > 34 && Math.abs(p.h) <= 2 && Math.abs(p.k) <= 2 && (p.h || p.k) && !(Math.abs(p.h) + Math.abs(p.k) === 1 && p.h >= 0 && p.k >= 0)) label(p.h + ',' + p.k, q[0] + 5, q[1] - 5, T.figMuted, "11px " + T.fontMono);
         });
         var O = XK([0, 0]), e1 = XK(b1), e2 = XK(b2);
         if (!st.diff) { arrow(O[0], O[1], e1[0], e1[1], T.figBlue, 2.2); arrow(O[0], O[1], e2[0], e2[1], T.figBlue, 2.2);
