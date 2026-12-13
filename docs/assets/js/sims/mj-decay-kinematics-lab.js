@@ -145,8 +145,8 @@
       }
       var cache = {};
       function reset() {
-        st.vec = []; st.nE = 0; st.hE.fill(0); st.hA.fill(0); resetM();
         var k = kin(); cache = k; cache.amin = minOpen();
+        st.vec = []; st.nE = 0; st.hE.fill(0); st.hA.fill(0); resetM();
         rP.set(fmtE(k.ps) + '/c (딸 하나의 E* = ' + fmtE(k.E1s) + ')');
         rB.set(k.gb.toPrecision(3));
         rL.set(st.P === 0 ? '0 (정지)' : fmtLen(k.gb * k.c.ctau));

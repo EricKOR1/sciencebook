@@ -64,11 +64,11 @@ Sims.register('mj-reactor-kinetics', {
     var ctx = cv.ctx;
     var rK = api.readout('k_eff '), rRho = api.readout('반응도 ρ_k '), rP = api.readout('주기 '), rN = api.readout('출력 n ');
     var g1 = api.group(), mb = [];
-    MOD.forEach(function (M, i) { mb.push(api.button(M.n, function () { st.m = i; syncB(); draw(); }, { toggle: true, pressed: i === st.m, parent: g1 })); });
-    api.slider({ id: 'mj-reactor-kinetics-e', label: '농축도', min: 0.72, max: 5, step: 0.01, value: st.e, format: function (v) { return v.toFixed(2) + ' %'; }, onInput: function (v) { st.e = v; draw(); } });
-    api.slider({ id: 'mj-reactor-kinetics-R', label: '노심 반지름 R', min: 20, max: 500, step: 1, value: st.R, format: function (v) { return v.toFixed(0) + ' cm'; }, onInput: function (v) { st.R = v; draw(); } });
+    MOD.forEach(function (M, i) { mb.push(api.button(M.n, function () { st.m = i; syncB(); poke(); }, { toggle: true, pressed: i === st.m, parent: g1 })); });
+    api.slider({ id: 'mj-reactor-kinetics-e', label: '농축도', min: 0.72, max: 5, step: 0.01, value: st.e, format: function (v) { return v.toFixed(2) + ' %'; }, onInput: function (v) { st.e = v; poke(); } });
+    api.slider({ id: 'mj-reactor-kinetics-R', label: '노심 반지름 R', min: 20, max: 500, step: 1, value: st.R, format: function (v) { return v.toFixed(0) + ' cm'; }, onInput: function (v) { st.R = v; poke(); } });
     var sRod = api.slider({ id: 'mj-reactor-kinetics-rod', label: '조절 제어봉 삽입 깊이', min: 0, max: 1, step: 0.005, value: st.rod,
-      format: function (v) { return (v * 100).toFixed(1) + ' %'; }, onInput: function (v) { st.rod = v; st.rhoOv = null; draw(); } });
+      format: function (v) { return (v * 100).toFixed(1) + ' %'; }, onInput: function (v) { st.rod = v; st.rhoOv = null; poke(); } });
     var g2 = api.group();
     api.button('임계로 맞춤·처음부터', function () { critical(); sRod.set(0.5); reset(); play(); }, { parent: g2, primary: true });
     api.button('예제 10 조건(ρ_k = 0.0010)', function () { critical(); st.rhoOv = 0.0010; reset(); play(); }, { parent: g2 });
@@ -77,6 +77,7 @@ Sims.register('mj-reactor-kinetics', {
     api.button('도플러 되먹임', function (b) { st.dop = !st.dop; b.setAttribute('aria-pressed', st.dop ? 'true' : 'false'); draw(); }, { parent: g3, toggle: true });
     api.button('제논(정지 뒤)', function (b) { st.xe = !st.xe; st.xt = 0; b.setAttribute('aria-pressed', st.xe ? 'true' : 'false'); play(); }, { parent: g3, toggle: true });
     api.button('빠르게 ×10', function (b) { st.fast = !st.fast; b.setAttribute('aria-pressed', st.fast ? 'true' : 'false'); }, { parent: g3, toggle: true });
+    function poke() { if (st.stopped) reset(); play(); }
     function syncB() { mb.forEach(function (b, i) { b.setAttribute('aria-pressed', i === st.m ? 'true' : 'false'); }); }
 
     // 제논(정지 뒤): 평형에서 φ = 10¹⁴ cm⁻²s⁻¹ 로 운전하다 정지
@@ -123,7 +124,7 @@ Sims.register('mj-reactor-kinetics', {
         var x = l + i * bw + bw * 0.18, w = bw * 0.64, last = i === 5;
         ctx.fillStyle = last ? (it[1] >= 1 ? T.figRed : T.figBlue) : T.figTeal; ctx.globalAlpha = last ? 0.9 : 0.75;
         ctx.fillRect(x, Y(it[1]), w, Y(0) - Y(it[1])); ctx.globalAlpha = 1;
-        ctx.fillStyle = T.figInk; ctx.font = '11px ' + T.fontMono; ctx.textAlign = 'center';
+        ctx.fillStyle = T.figInk; ctx.font = '10px ' + T.fontMono; ctx.textAlign = 'center';
         ctx.fillText(it[1].toFixed(2), x + w / 2, Y(it[1]) - 4);
         ctx.font = (last ? '600 ' : '') + '12px ' + T.fontBody; ctx.fillText(it[0], x + w / 2, b + 15);
       });

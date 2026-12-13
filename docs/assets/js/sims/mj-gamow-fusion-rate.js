@@ -1,7 +1,7 @@
 /* 핵·입자물리학 4 ⑩~⑪: 가모프 봉우리, 반응률의 온도 지수, D–T 로슨 도표 */
 Sims.register('mj-gamow-fusion-rate', {
   title: '가모프 봉우리와 융합 반응률 — 온도 지수와 로슨 도표',
-  caption: '반응을 고르고 온도를 바꾸어 보자. 위 그래프는 맥스웰 꼬리 exp(−E/k_BT)(파랑 점선), 터널링 확률 exp(−√(E_G/E))(초록 쇄선)와 그 곱인 가모프 봉우리(빨강, 최댓값이 보이도록 키운 배율을 적음)이며, E₀ = (b k_BT/2)^{2/3}, Δ = (4/√3)√(E₀k_BT), b = √E_G 를 숫자로 보인다. 가운데는 ⟨σv⟩ ∝ T^{−2/3}e^{−τ}(S 인자 일정)의 로그–로그 곡선과 현재 온도에서의 기울기 ν = (τ − 2)/3 이다. D–T 를 고르면 아래에 로슨 도표가 나타난다: 점화 곡선은 보슈–헤일 맞춤식 ⟨σv⟩ 과 E_α = 3.5 MeV, C_B = 5.35×10⁻³⁷ W·m³·keV^{−1/2} 로 계산하고, 밀도 n 과 가둠 시간 τ_E 로 찍은 점이 곡선 위에 있으면 점화이다. α + ⁸Be 는 비공명 가모프 그림만 보이며, 실제 삼중 알파는 호일 공명을 거친다(공명 경로의 ν = E_r/k_BT − 3, E_r = 379 keV 를 함께 적는다). E_G 는 원자 질량으로 구한 환산 질량을 쓴다.',
+  caption: '반응을 고르고 온도를 바꾸어 보자. 위 그래프는 맥스웰 꼬리 exp(−E/k_BT)(파랑 점선), 터널링 확률 exp(−√(E_G/E))(초록 쇄선)와 그 곱인 가모프 봉우리(빨강, 최댓값이 보이도록 키운 배율을 적음)이며, E₀ = (b k_BT/2)^(2/3), Δ = (4/√3)√(E₀k_BT), b = √E_G 를 숫자로 보인다. 가운데는 ⟨σv⟩ ∝ T^(−2/3) e^(−τ)(S 인자 일정)의 로그–로그 곡선과 현재 온도에서의 기울기 ν = (τ − 2)/3 이다. D–T 를 고르면 아래에 로슨 도표가 나타난다: 점화 곡선은 보슈–헤일 맞춤식 ⟨σv⟩ 과 E_α = 3.5 MeV, C_B = 5.35×10⁻³⁷ W·m³·keV^(−1/2) 로 계산하고, 밀도 n 과 가둠 시간 τ_E 로 찍은 점이 곡선 위에 있으면 점화이다. α + ⁸Be 는 비공명 가모프 그림만 보이며, 실제 삼중 알파는 호일 공명을 거친다(공명 경로의 ν = E_r/k_BT − 3, E_r = 379 keV 를 함께 적는다). E_G 는 원자 질량으로 구한 환산 질량을 쓴다.',
   init: function (api) {
     var U = 931494.1, AL = 1.440 / 197.327;
     var M = { H: 1.007825, D: 2.014102, T: 3.016049, He3: 3.016029, He4: 4.002603, C12: 12.0, N14: 14.003074, Be8: 8.005305 };
@@ -75,7 +75,9 @@ Sims.register('mj-gamow-fusion-rate', {
       ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.3; ctx.beginPath(); ctx.moveTo(xa, yE); ctx.lineTo(xb, yE); ctx.stroke();
       arrowHead(xa, yE, -1, T.figInk); arrowHead(xb, yE, 1, T.figInk);
       ctx.font = '12px ' + T.fontBody; ctx.fillStyle = T.figInk; ctx.textAlign = 'left';
-      ctx.fillText('E₀ = ' + fmtE(g.E0), P.X(g.E0) + 4, P.t + 12);
+      var e0t = 'E₀ = ' + fmtE(g.E0), e0w = ctx.measureText(e0t).width, e0x = Math.min(P.X(g.E0) + 4, P.r - e0w - 2), e0y = P.t + 76;
+      ctx.fillStyle = T.figPaper; ctx.fillRect(e0x - 2, e0y - 12, e0w + 4, 16); ctx.fillStyle = T.figInk;
+      ctx.fillText(e0t, e0x, e0y);
       ctx.fillText('Δ', xb + 4, yE + 4);
       ctx.textAlign = 'right';
       ctx.fillStyle = T.figRed; ctx.fillText('곱 × ' + sci(sc) + ' (가모프 봉우리)', P.r - 4, P.t + 12);
@@ -96,9 +98,8 @@ Sims.register('mj-gamow-fusion-rate', {
       ctx.moveTo(Q.X(lc - dl), Q.Y(ycur - g.nu * dl)); ctx.lineTo(Q.X(lc + dl), Q.Y(ycur + g.nu * dl)); ctx.stroke(); ctx.setLineDash([]);
       ctx.restore();
       if (ycur >= ylo) { dot(Q.X(lc), Q.Y(ycur), T.figAmber, T.figInk); }
-      ctx.fillStyle = T.figInk; ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'left';
-      ctx.fillText('기울기 ν = (τ − 2)/3 = ' + g.nu.toFixed(1), Q.l + 6, Q.t + 14);
-      ctx.fillStyle = T.figMuted; ctx.fillText('T (K), 세로 눈금 10 배 간격 ' + (ymax + 1 - ylo > 16 ? '(5칸마다 표시)' : ''), Q.l + 6, Q.t + 29);
+      ctx.fillStyle = T.figInk; ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'right';
+      ctx.fillText('기울기 ν = (τ − 2)/3 = ' + g.nu.toFixed(1), Q.r - 6, Q.b - 10);
       // ── 오른쪽(아래): 로슨 도표
       if (isDT) {
         var Lw = panel(C, 'D–T 로슨 도표: nτ_E (m⁻³·s)', 0, 2, 18, 22, true, true, 'keV');
@@ -113,15 +114,15 @@ Sims.register('mj-gamow-fusion-rate', {
         var nt = st.n * st.tau, ign = ntIgn(kT), ok = kT >= 1 && kT <= 100;
         ctx.font = '600 12px ' + T.fontBody; ctx.textAlign = 'center';
         ctx.fillStyle = T.figGreen; ctx.fillText('점화', Lw.X(1.4), Lw.Y(21.5));
-        ctx.fillStyle = T.figMuted; ctx.fillText('점화 못 함', Lw.X(1.4), Lw.Y(18.5));
+        ctx.fillStyle = T.figMuted; ctx.fillText('점화 못 함', Lw.X(1.4), Lw.Y(19.0));
         ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left';
-        ctx.fillStyle = T.figRed; ctx.fillText('— 제동 복사 포함', Lw.l + 4, Lw.t + 12);
-        ctx.fillStyle = T.figMuted; ctx.fillText('- - 복사 무시', Lw.l + 4, Lw.t + 26);
+        ctx.fillStyle = T.figRed; ctx.fillText('— 제동 복사 포함', Lw.l + 4, Lw.b - 36);
+        ctx.fillStyle = T.figMuted; ctx.fillText('- - 복사 무시', Lw.l + 4, Lw.b - 22);
         if (ok) {
           var ly = Math.min(Math.max(Math.log10(nt), 18), 22);
           dot(Lw.X(Math.log10(kT)), Lw.Y(ly), nt >= ign ? T.figGreen : T.figAmber, T.figInk);
         }
-        rIg.set(!ok ? 'k_BT 가 1~100 keV 밖' : (nt >= ign ? '점화 (nτ_E = ' + sci(nt) + ' ≥ ' + sci(ign) + ')' : (isFinite(ign) ? '점화 못 함 (필요 ' + sci(ign) + ')' : '복사 손실이 가열보다 큼(약 4.3 keV 아래)')));
+        rIg.set(!ok ? 'k_BT 가 1~100 keV 밖' : (nt >= ign ? '점화 (nτ_E = ' + sci(nt) + ' ≥ ' + sci(ign) + ')' : (isFinite(ign) ? '점화 못 함 (필요 ' + sci(ign) + ' m⁻³·s)' : '복사 손실이 가열보다 큼(약 4.3 keV 아래)')));
         ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'right';
         ctx.fillText('삼중곱 nTτ_E = ' + sci(nt * kT) + ' keV·s/m³', Lw.r - 4, Lw.b - 6);
       } else {
