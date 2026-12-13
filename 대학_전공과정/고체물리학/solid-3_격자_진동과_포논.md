@@ -884,7 +884,7 @@ $\mathbf{G} = 0$ 인 충돌을 **정상 과정**(normal process, N 과정), $\ma
 U 과정이 일어나려면 $\lvert\mathbf{q}_1 + \mathbf{q}_2\rvert$ 가 영역 경계에 닿을 만큼, 곧 각 포논의 파수가 대략 영역 크기의 절반 이상이어야 한다. 그런 포논의 에너지는 $\sim k_\mathrm{B}\Theta_\mathrm{D}/2$ 쯤이다. 저온에서 그런 포논의 수는 볼츠만 인자 $e^{-\Theta_\mathrm{D}/2T}$ 만큼 적으므로 U 과정의 평균 자유 거리는
 
 $$
-\ell_\mathrm{U}\propto e^{\Theta_\mathrm{D}/bT}\qquad(b\approx2,\ T\ll\Theta_\mathrm{D})
+\ell_\mathrm{U}\propto e^{\Theta_\mathrm{D}/bT}\qquad(b\approx2\sim3,\ T\ll\Theta_\mathrm{D})
 $$
 
 로 온도가 내려가면 **지수적으로** 길어진다. 고온($T\gtrsim\Theta_\mathrm{D}$)에서는 모든 모드의 포논 수가 $k_\mathrm{B}T/\hbar\omega\propto T$ 이므로 충돌 상대가 $T$ 에 비례해 늘고 $\ell\propto1/T$ 이다.
@@ -895,8 +895,8 @@ $\kappa = \tfrac13Cv\ell$ 에서 $C$ 와 $\ell$ 의 온도 의존을 맞붙이�
 
 | 온도 구간 | $C$ | $\ell$ | $\kappa$ |
 |---|---|---|---|
-| 저온 ($T\ll\Theta_\mathrm{D}/20$) | $\propto T^3$ | $\approx D$ (경계 산란) | $\propto T^3$, 시료가 굵을수록 큼 |
-| 봉우리 ($T\sim\Theta_\mathrm{D}/20\sim\Theta_\mathrm{D}/10$) | 증가 | U 과정이 $e^{\Theta_\mathrm{D}/bT}$ 로 켜지기 시작 | 극대 |
+| 저온 ($T\ll\Theta_\mathrm{D}/30$) | $\propto T^3$ | $\approx D$ (경계 산란) | $\propto T^3$, 시료가 굵을수록 큼 |
+| 봉우리 ($T\sim\Theta_\mathrm{D}/30\sim\Theta_\mathrm{D}/20$; 실리콘 약 20~30 K) | 증가 | U 과정이 $e^{\Theta_\mathrm{D}/bT}$ 로 켜지기 시작 | 극대 |
 | 고온 ($T\gtrsim\Theta_\mathrm{D}$) | $\approx$ 상수 ($3Nk_\mathrm{B}$) | $\propto1/T$ (U 과정) | $\propto1/T$ |
 
 봉우리 근처에서는 동위 원소·점 결함 산란이 중요하다. 열을 나르는 포논의 대표 진동수가 $\hbar\omega\approx3k_\mathrm{B}T$ 쯤이므로 온도가 오를수록 $\omega^4$ 레일리 산란이 세지고, 봉우리의 높이를 깎는다. 동위 원소가 섞인 정도는 $g = \sum_if_i(1 - M_i/\bar M)^2$ ($f_i$ 는 동위 원소의 비율)로 재는데, 천연 탄소($^{13}\mathrm{C}$ 약 1.1 %)에서 $g\approx7\times10^{-5}$ 로 아주 작은데도 효과가 크다. 동위 원소를 99.9 % $^{12}\mathrm{C}$ 로 정제한 다이아몬드의 상온 열전도도는 약 $3300\ \mathrm{W/(m\cdot K)}$ 로 천연 다이아몬드(약 $2000\sim2200$)보다 50 % 쯤 크고, 봉우리 근처(약 80~100 K)에서는 몇 배 차이가 난다. 실리콘·게르마늄에서도 동위 원소 정제로 열전도도가 커진다.

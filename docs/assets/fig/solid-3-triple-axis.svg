@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t-solid-3-triple-axis d-solid-3-triple-axis">
   <title id="t-solid-3-triple-axis">그림 고체물리학 3-8 삼축 분광기와 비탄성 산란의 산란 삼각형</title>
-  <desc id="d-solid-3-triple-axis">(가) 위에서 본 장치 개략(모식도). 단색기 결정이 원자로의 중성자 가운데 한 에너지(파수 k)를 골라 시료로 보내고, 시료에서 각 2θ 로 산란된 중성자(k′) 가운데 분석기 결정이 한 에너지만 검출기로 보낸다. 세 결정은 각자의 축(첫째·둘째·셋째)으로 돈다. (나) 역격자 공간(2차원 정사각 격자로 단순화)의 산란 삼각형. k 와 k′ 은 같은 점에서 출발하고, Δk = k′ − k 의 끝은 역격자점 G 근처에 있다. 포논을 하나 만들 때 k − k′ = q + G′ 이므로, G′ = −G 를 고르면 Δk = G − q 이고 G 에서 Δk 끝까지의 짧은 벡터가 −q 이다. 옅은 사각형은 G 둘레의 첫째 브릴루앙 영역이다.</desc>
+  <desc id="d-solid-3-triple-axis">(가) 위에서 본 장치 개략(모식도). 단색기 결정이 원자로의 중성자 가운데 한 에너지(파수 k)를 골라 시료로 보내고, 시료에서 각 2θ 로 산란된 중성자(k′) 가운데 분석기 결정이 한 에너지만 검출기로 보낸다. 세 결정은 각자의 축(첫째·둘째·셋째)으로 돈다. (나) 역격자 공간(2차원 정사각 격자로 단순화)의 산란 삼각형. k 와 k′ 은 같은 점에서 출발하고, Δk = k′ − k 의 끝은 역격자점 −G 근처에 있다. 포논을 하나 만들 때 k − k′ = q + G 이므로 Δk = −G − q 이고, −G 에서 Δk 끝까지의 짧은 벡터가 −q 이다. 옅은 사각형은 −G 둘레의 첫째 브릴루앙 영역이다.</desc>
   <style>
     .solid-3-triple-axis-sink{fill:none;stroke:var(--fig-ink)}
     .solid-3-triple-axis-fink{fill:var(--fig-ink);stroke:none}
@@ -121,10 +121,10 @@
   <circle cx="440.0" cy="300.0" r="5.0" class="solid-3-triple-axis-fink" style="stroke:none"/>
   <circle cx="564.0" cy="300.0" r="5.0" class="solid-3-triple-axis-fink" style="stroke:none"/>
   <text x="432.0" y="318.0" class="solid-3-triple-axis-tink" style="font-size:14px" text-anchor="end">O</text>
-  <text x="568.0" y="320.0" class="solid-3-triple-axis-tink" style="font-size:14px" text-anchor="middle"><tspan style="font-weight:700">G</tspan></text>
+  <text x="568.0" y="320.0" class="solid-3-triple-axis-tink" style="font-size:14px" text-anchor="middle">−<tspan style="font-weight:700">G</tspan></text>
   <text x="465.1" y="232.4" class="solid-3-triple-axis-tblue" style="font-size:15px" text-anchor="end"><tspan style="font-weight:700">k</tspan></text>
   <text x="550.7" y="207.9" class="solid-3-triple-axis-tred" style="font-size:15px" text-anchor="start"><tspan style="font-weight:700">k′</tspan></text>
   <text x="487.6" y="335.5" class="solid-3-triple-axis-tink solid-3-triple-axis-halo" style="font-size:14px" text-anchor="middle">Δ<tspan style="font-weight:700">k</tspan> = <tspan style="font-weight:700">k′</tspan> − <tspan style="font-weight:700">k</tspan></text>
   <text x="585.2" y="276.9" class="solid-3-triple-axis-tgreen solid-3-triple-axis-halo" style="font-size:14px" text-anchor="start">−<tspan style="font-weight:700">q</tspan></text>
-  <text x="560.0" y="385.0" class="solid-3-triple-axis-tink" style="font-size:13px" text-anchor="middle">포논 방출: Δ<tspan style="font-weight:700">k</tspan> = <tspan style="font-weight:700">G</tspan> − <tspan style="font-weight:700">q</tspan></text>
+  <text x="560.0" y="385.0" class="solid-3-triple-axis-tink" style="font-size:13px" text-anchor="middle">포논 방출: <tspan style="font-weight:700">k</tspan> − <tspan style="font-weight:700">k′</tspan> = <tspan style="font-weight:700">q</tspan> + <tspan style="font-weight:700">G</tspan>, 곧 Δ<tspan style="font-weight:700">k</tspan> = −<tspan style="font-weight:700">G</tspan> − <tspan style="font-weight:700">q</tspan></text>
 </svg>

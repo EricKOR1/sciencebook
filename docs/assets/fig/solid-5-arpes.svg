@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" aria-labelledby="t-solid-5-arpes d-solid-5-arpes">
+  <title id="t-solid-5-arpes">그림 고체물리학 5-14 각분해 광전자 분광의 배치와 에너지 관계</title>
+  <desc id="d-solid-5-arpes">(왼쪽) 깨끗한 결정 표면(수평)에 에너지 hν 인 빛을 비추면 전자가 표면 법선과 각 θ 를 이루며 튀어나오고, 반구형 전자 분석기가 운동 에너지 E_kin 과 θ 를 잰다. 진공 속 전자의 파수 k 는 표면에 나란한 성분 k_∥ = k sin θ(보존됨)와 수직 성분 k_⊥ 로 나뉜다. (오른쪽) 에너지 준위 도식(모식도): 페르미 준위 ε_F 아래 결합 에너지 E_B 인 찬 상태의 전자가 광자 hν 를 흡수해, 진공 준위(ε_F 위 φ) 위로 E_kin 을 가지고 나온다. |E_B| = hν − φ − E_kin.</desc>
+  <style>
+    .solid-5-arpes-sink{fill:none;stroke:var(--fig-ink)}
+    .solid-5-arpes-fink{fill:var(--fig-ink);stroke:none}
+    .solid-5-arpes-tink{fill:var(--fig-ink)}
+    .solid-5-arpes-smuted{fill:none;stroke:var(--fig-muted)}
+    .solid-5-arpes-fmuted{fill:var(--fig-muted);stroke:none}
+    .solid-5-arpes-tmuted{fill:var(--fig-muted)}
+    .solid-5-arpes-sline{fill:none;stroke:var(--fig-line)}
+    .solid-5-arpes-fline{fill:var(--fig-line);stroke:none}
+    .solid-5-arpes-tline{fill:var(--fig-line)}
+    .solid-5-arpes-sblue{fill:none;stroke:var(--fig-blue)}
+    .solid-5-arpes-fblue{fill:var(--fig-blue);stroke:none}
+    .solid-5-arpes-tblue{fill:var(--fig-blue)}
+    .solid-5-arpes-sred{fill:none;stroke:var(--fig-red)}
+    .solid-5-arpes-fred{fill:var(--fig-red);stroke:none}
+    .solid-5-arpes-tred{fill:var(--fig-red)}
+    .solid-5-arpes-sgreen{fill:none;stroke:var(--fig-green)}
+    .solid-5-arpes-fgreen{fill:var(--fig-green);stroke:none}
+    .solid-5-arpes-tgreen{fill:var(--fig-green)}
+    .solid-5-arpes-samber{fill:none;stroke:var(--fig-amber)}
+    .solid-5-arpes-famber{fill:var(--fig-amber);stroke:none}
+    .solid-5-arpes-tamber{fill:var(--fig-amber)}
+    .solid-5-arpes-sviolet{fill:none;stroke:var(--fig-violet)}
+    .solid-5-arpes-fviolet{fill:var(--fig-violet);stroke:none}
+    .solid-5-arpes-tviolet{fill:var(--fig-violet)}
+    .solid-5-arpes-steal{fill:none;stroke:var(--fig-teal)}
+    .solid-5-arpes-fteal{fill:var(--fig-teal);stroke:none}
+    .solid-5-arpes-tteal{fill:var(--fig-teal)}
+    .solid-5-arpes-saccent{fill:none;stroke:var(--fig-accent)}
+    .solid-5-arpes-faccent{fill:var(--fig-accent);stroke:none}
+    .solid-5-arpes-taccent{fill:var(--fig-accent)}
+    .solid-5-arpes-spaper{fill:none;stroke:var(--fig-paper)}
+    .solid-5-arpes-fpaper{fill:var(--fig-paper);stroke:none}
+    .solid-5-arpes-tpaper{fill:var(--fig-paper)}
+    .solid-5-arpes-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .solid-5-arpes-fsred{fill:var(--fig-soft-red);stroke:none}
+    .solid-5-arpes-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .solid-5-arpes-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .solid-5-arpes-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .solid-5-arpes-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .solid-5-arpes-fpaper{fill:var(--fig-paper)}
+    .solid-5-arpes-fpanel{fill:var(--fig-panel)}
+    .solid-5-arpes-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .solid-5-arpes-it{font-style:italic}
+    .solid-5-arpes-b{font-weight:600}
+  </style>
+  <rect x="30.0" y="300.0" width="300.0" height="46.0" rx="0" class="solid-5-arpes-fsteal" style="stroke:var(--fig-ink);stroke-width:1.4"/>
+  <line x1="36.0" y1="344.0" x2="46.0" y2="306.0" class="solid-5-arpes-steal" style="stroke-width:0.8"/>
+  <line x1="50.0" y1="344.0" x2="60.0" y2="306.0" class="solid-5-arpes-steal" style="stroke-width:0.8"/>
+  <line x1="64.0" y1="344.0" x2="74.0" y2="306.0" class="solid-5-arpes-steal" style="stroke-width:0.8"/>
+  <line x1="78.0" y1="344.0" x2="88.0" y2="306.0" class="solid-5-arpes-steal" style="stroke-width:0.8"/>
+  <line x1="92.0" y1="344.0" x2="102.0" y2="306.0" class="solid-5-arpes-steal" style="stroke-width:0.8"/>
+  <line x1="106.0" y1="344.0" x2="116.0" y2="306.0" class="solid-5-arpes-steal" style="stroke-width:0.8"/>
+  <line x1="120.0" y1="344.0" x2="130.0" y2="306.0" class="solid-5-arpes-steal" style="stroke-width:0.8"/>
+  <line x1="134.0" y1="344.0" x2="144.0" y2="306.0" class="solid-5-arpes-steal" style="stroke-width:0.8"/>
+  <line x1="148.0" y1="344.0" x2="158.0" y2="306.0" class="solid-5-arpes-steal" style="stroke-width:0.8"/>
+  <line x1="162.0" y1="344.0" x2="172.0" y2="306.0" class="solid-5-arpes-steal" style="stroke-width:0.8"/>
+  <line x1="176.0" y1="344.0" x2="186.0" y2="306.0" class="solid-5-arpes-steal" style="stroke-width:0.8"/>
+  <line x1="190.0" y1="344.0" x2="200.0" y2="306.0" class="solid-5-arpes-steal" style="stroke-width:0.8"/>
+  <line x1="204.0" y1="344.0" x2="214.0" y2="306.0" class="solid-5-arpes-steal" style="stroke-width:0.8"/>
+  <line x1="218.0" y1="344.0" x2="228.0" y2="306.0" class="solid-5-arpes-steal" style="stroke-width:0.8"/>
+  <line x1="232.0" y1="344.0" x2="242.0" y2="306.0" class="solid-5-arpes-steal" style="stroke-width:0.8"/>
+  <line x1="246.0" y1="344.0" x2="256.0" y2="306.0" class="solid-5-arpes-steal" style="stroke-width:0.8"/>
+  <line x1="260.0" y1="344.0" x2="270.0" y2="306.0" class="solid-5-arpes-steal" style="stroke-width:0.8"/>
+  <line x1="274.0" y1="344.0" x2="284.0" y2="306.0" class="solid-5-arpes-steal" style="stroke-width:0.8"/>
+  <line x1="288.0" y1="344.0" x2="298.0" y2="306.0" class="solid-5-arpes-steal" style="stroke-width:0.8"/>
+  <line x1="302.0" y1="344.0" x2="312.0" y2="306.0" class="solid-5-arpes-steal" style="stroke-width:0.8"/>
+  <line x1="316.0" y1="344.0" x2="326.0" y2="306.0" class="solid-5-arpes-steal" style="stroke-width:0.8"/>
+  <text x="324.0" y="330.0" class="solid-5-arpes-tink solid-5-arpes-halo" style="font-size:13px" text-anchor="end">시료</text>
+  <line x1="180.0" y1="300.0" x2="180.0" y2="110.0" class="solid-5-arpes-smuted" style="stroke-width:1.2;stroke-dasharray:5 4"/>
+  <text x="184.0" y="108.0" class="solid-5-arpes-tmuted" style="font-size:12px" text-anchor="start">법선</text>
+  <polyline points="57.1,214.0 61.4,212.8 63.2,212.7 64.6,213.1 65.7,214.1 66.3,215.7 66.7,217.7 67.1,224.5 67.5,226.4 68.3,227.8 69.4,228.6 71.0,228.8 72.9,228.6 79.4,226.7 81.4,226.3 83.1,226.4 84.4,227.0 85.3,228.2 85.8,229.9 86.6,238.8 87.1,240.5 88.0,241.7 89.3,242.3 91.0,242.4 93.0,242.0 99.5,240.1 101.4,239.8 103.0,240.1 104.1,240.9 104.9,242.3 105.3,244.1 105.8,251.0 106.1,253.0 106.7,254.5 107.8,255.5 109.2,255.9 111.0,255.9 119.6,253.5 121.4,253.4 122.8,253.9 123.8,254.9 124.5,256.4 124.8,258.4 125.2,265.2 125.7,267.1 126.4,268.5 127.6,269.3 129.2,269.5 131.0,269.3 137.6,267.4 139.6,267.0 141.3,267.1 142.6,267.7 143.5,268.9 144.0,270.6 144.7,279.5 145.3,281.2 146.2,282.4 147.5,283.0 149.1,283.1 151.1,282.7 157.7,280.8 159.6,280.6 161.1,280.8 162.3,281.6 163.1,283.0 163.5,284.9 163.9,291.7 164.3,293.7 164.9,295.2 165.9,296.2 167.4,296.7 169.2,296.6 173.4,295.4" class="solid-5-arpes-sviolet" style="stroke-width:1.8;stroke-linejoin:round"/>
+  <line x1="169.2" y1="296.6" x2="170.6" y2="296.9" class="solid-5-arpes-sviolet" style="stroke-width:1.8"/>
+  <polygon points="178.4,298.9 168.7,300.6 170.6,292.8" class="solid-5-arpes-fviolet"/>
+  <text x="53.1" y="208.0" class="solid-5-arpes-tviolet solid-5-arpes-halo" style="font-size:14px" text-anchor="middle">hν</text>
+  <line x1="180.0" y1="300.0" x2="255.5" y2="169.2" class="solid-5-arpes-sblue" style="stroke-width:2.2"/>
+  <polygon points="260.0,161.4 258.9,172.3 251.1,167.8" class="solid-5-arpes-fblue"/>
+  <text x="254.0" y="179.4" class="solid-5-arpes-tblue solid-5-arpes-halo" style="font-size:14px" text-anchor="end">e⁻</text>
+  <polyline points="206.0,255.0 203.6,253.7 201.2,252.5 198.6,251.5 196.1,250.5 193.5,249.8 190.8,249.1 188.1,248.6 185.4,248.3 182.7,248.1 180.0,248.0" class="solid-5-arpes-sink" style="stroke-width:1.2;stroke-linejoin:round"/>
+  <text x="204.2" y="238.0" class="solid-5-arpes-tink solid-5-arpes-it" style="font-size:15px" text-anchor="middle">θ</text>
+  <polygon points="251.0,117.0 248.9,121.4 248.2,123.6 247.2,128.4 247.0,133.2 247.6,138.0 248.2,140.3 249.9,144.9 252.3,149.0 253.8,151.0 257.1,154.4 259.0,156.0 263.1,158.6 265.2,159.6 269.8,161.1 274.6,161.9 277.0,162.0 281.8,161.6 286.5,160.4 288.8,159.6 293.0,157.3 296.9,154.4 300.2,151.0 303.0,147.0 251.0,117.0" class="solid-5-arpes-fpanel" style="stroke-width:1.6;stroke-linejoin:round;stroke:var(--fig-ink)"/>
+  <text x="281.0" y="94.0" class="solid-5-arpes-tink solid-5-arpes-halo" style="font-size:13px" text-anchor="middle">전자 분석기</text>
+  <line x1="50.0" y1="150.0" x2="86.5" y2="86.8" class="solid-5-arpes-sblue" style="stroke-width:1.8"/>
+  <polygon points="90.0,80.7 89.1,89.4 82.9,85.8" class="solid-5-arpes-fblue"/>
+  <line x1="50.0" y1="150.0" x2="83.0" y2="150.0" class="solid-5-arpes-sred" style="stroke-width:1.8"/>
+  <polygon points="90.0,150.0 82.0,153.6 82.0,146.4" class="solid-5-arpes-fred"/>
+  <line x1="90.0" y1="150.0" x2="90.0" y2="87.7" class="solid-5-arpes-sgreen" style="stroke-width:1.6"/>
+  <polygon points="90.0,80.7 93.6,88.7 86.4,88.7" class="solid-5-arpes-fgreen"/>
+  <text x="70.0" y="168.0" class="solid-5-arpes-tred" style="font-size:14px" text-anchor="middle"><tspan style="font-style:italic">k</tspan>_∥</text>
+  <text x="96.0" y="119.4" class="solid-5-arpes-tgreen" style="font-size:14px" text-anchor="start"><tspan style="font-style:italic">k</tspan>_⊥</text>
+  <text x="54.0" y="107.4" class="solid-5-arpes-tblue" style="font-size:14px" text-anchor="end"><tspan style="font-style:italic">k</tspan></text>
+  <text x="70.0" y="190.0" class="solid-5-arpes-tmuted" style="font-size:12px" text-anchor="middle">진공 속 전자의 파수</text>
+  <rect x="480.0" y="291.0" width="110.0" height="39.0" rx="0" class="solid-5-arpes-fblue" style="stroke:none"/>
+  <rect x="480.0" y="291.0" width="110.0" height="39.0" rx="0" class="solid-5-arpes-fpaper" style="stroke:var(--fig-ink);stroke-width:1.0"/>
+  <rect x="480" y="291.0" width="110" height="39.0" class="solid-5-arpes-fblue" style="opacity:0.75"/>
+  <line x1="470.0" y1="291.0" x2="680.0" y2="291.0" class="solid-5-arpes-sink" style="stroke-width:1.6"/>
+  <text x="466.0" y="296.0" class="solid-5-arpes-tink" style="font-size:14px" text-anchor="end">ε_F</text>
+  <line x1="470.0" y1="232.5" x2="680.0" y2="232.5" class="solid-5-arpes-sink" style="stroke-width:1.4;stroke-dasharray:6 4"/>
+  <text x="466.0" y="237.5" class="solid-5-arpes-tink" style="font-size:13px" text-anchor="end">진공 준위</text>
+  <text x="535.0" y="314.4" class="solid-5-arpes-tpaper" style="font-size:13px" text-anchor="middle">찬 띠</text>
+  <circle cx="555.0" cy="311.8" r="5.0" class="solid-5-arpes-fpaper" style="stroke:var(--fig-ink);stroke-width:1.4"/>
+  <line x1="555.0" y1="305.8" x2="555.0" y2="155.8" class="solid-5-arpes-sviolet" style="stroke-width:2.2"/>
+  <polygon points="555.0,146.8 559.5,156.8 550.5,156.8" class="solid-5-arpes-fviolet"/>
+  <text x="550.0" y="211.7" class="solid-5-arpes-tviolet solid-5-arpes-halo" style="font-size:15px" text-anchor="end">hν</text>
+  <circle cx="555.0" cy="142.8" r="5.0" class="solid-5-arpes-fblue" style="stroke:none"/>
+  <line x1="605.0" y1="301.4" x2="605.0" y2="305.8" class="solid-5-arpes-sink" style="stroke-width:1.3"/>
+  <polygon points="605.0,311.8 601.8,304.8 608.2,304.8" class="solid-5-arpes-fink"/>
+  <line x1="605.0" y1="301.4" x2="605.0" y2="297.0" class="solid-5-arpes-sink" style="stroke-width:1.3"/>
+  <polygon points="605.0,291.0 608.2,298.0 601.8,298.0" class="solid-5-arpes-fink"/>
+  <text x="612.0" y="306.4" class="solid-5-arpes-tink" style="font-size:14px" text-anchor="start">|E_B|</text>
+  <line x1="640.0" y1="261.8" x2="640.0" y2="238.5" class="solid-5-arpes-sink" style="stroke-width:1.3"/>
+  <polygon points="640.0,232.5 643.2,239.5 636.8,239.5" class="solid-5-arpes-fink"/>
+  <line x1="640.0" y1="261.8" x2="640.0" y2="285.0" class="solid-5-arpes-sink" style="stroke-width:1.3"/>
+  <polygon points="640.0,291.0 636.8,284.0 643.2,284.0" class="solid-5-arpes-fink"/>
+  <text x="646.0" y="266.8" class="solid-5-arpes-tink solid-5-arpes-it" style="font-size:15px" text-anchor="start">φ</text>
+  <line x1="605.0" y1="187.6" x2="605.0" y2="148.8" class="solid-5-arpes-sblue" style="stroke-width:1.5"/>
+  <polygon points="605.0,142.8 608.2,149.8 601.8,149.8" class="solid-5-arpes-fblue"/>
+  <line x1="605.0" y1="187.6" x2="605.0" y2="226.5" class="solid-5-arpes-sblue" style="stroke-width:1.5"/>
+  <polygon points="605.0,232.5 601.8,225.5 608.2,225.5" class="solid-5-arpes-fblue"/>
+  <text x="612.0" y="192.7" class="solid-5-arpes-tblue" style="font-size:14px" text-anchor="start">E_kin</text>
+  <line x1="540.0" y1="142.8" x2="680.0" y2="142.8" class="solid-5-arpes-sblue" style="stroke-width:1;stroke-dasharray:3 3"/>
+  <text x="580.0" y="360.0" class="solid-5-arpes-tink solid-5-arpes-b" style="font-size:14px" text-anchor="middle">|E_B| = hν − φ − E_kin</text>
+  <text x="580.0" y="376.0" class="solid-5-arpes-tmuted" style="font-size:12px" text-anchor="middle">(간격은 모식적)</text>
+</svg>

@@ -4,7 +4,7 @@ Sims.register('mj-metal-optics', {
   title: '금속의 광학 응답 — 유전 함수, 반사율의 플라스마 끝, 표피 깊이',
   caption: 'ħω_p 를 바꾸면 반사 끝이 옮겨 가고, ω_pτ 를 줄이면 끝이 무뎌지며 그 아래 반사율이 1 − R ≈ 2/(ω_pτ) 만큼 떨어진다. ε_∞ 를 키우면 Re ε_r = 0 이 되는 가려진 플라스마 진동수 ω_p/√ε_∞ 로 끝이 내려온다. ' +
     '아래 그래프의 표피 깊이는 낮은 진동수(ω ≪ 1/τ)에서 √(2/μ₀σ₀ω) 를 따르다가 1/τ ≪ ω < ω_p 에서 c/ω_p 근처로 평평해진다. 탐침 ħω 에서 ε_r, 복소 굴절률 ñ, R, δ 를 읽는다. ' +
-    '모형은 ε_r = ε_∞ − ω_p²/(ω² + iω/τ) 하나뿐이고 띠 사이 흡수가 없으므로, 색 견본(흰빛을 비출 때 반사된 빛의 색)에서 금의 노란색은 나오지 않는다(금의 색은 약 2.4 eV 위의 띠 사이 흡수 때문이다). 물질 단추의 값은 어림값이다.',
+    '모형은 ε_r = ε_∞ − ω_p²/(ω² + iω/τ) 하나뿐이고 띠 사이 흡수가 없으므로, 색 견본(흰빛을 비출 때 반사된 빛의 색)에서 금의 노란색은 나오지 않는다(금의 색은 약 2.4 eV 위의 띠 사이 흡수 때문이다). Ag·Au 단추는 d 전자의 편극을 상수 ε_∞ 하나로 뭉뚱그린 단순 드루데 + ε_∞ 모형의 어림값이다(Ag 는 실제 반사 끝 약 3.8 eV 에 맞추었다).',
   init: function (api) {
     var HC = 197.327;           // ħc (eV·nm)
     var st = { Ep: 12.0, wpt: 100, einf: 1.0, probe: 2.0, logx: true };
@@ -23,7 +23,7 @@ Sims.register('mj-metal-optics', {
     api.button('Na', function () { preset(6.05, 300, 1); }, { parent: gp });
     api.button('K', function () { preset(4.40, 280, 1); }, { parent: gp });
     api.button('Al', function () { preset(15.8, 190, 1); }, { parent: gp });
-    api.button('Ag', function () { preset(9.0, 400, 4); }, { parent: gp });
+    api.button('Ag', function () { preset(9.0, 550, 5.6); }, { parent: gp });
     api.button('Au', function () { preset(9.0, 400, 9); }, { parent: gp });
     var bX = api.button('가로축: 로그', function () { st.logx = !st.logx; bX.textContent = st.logx ? '가로축: 로그' : '가로축: 선형'; draw(); }, { parent: gp });
 
