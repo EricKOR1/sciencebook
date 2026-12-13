@@ -97,7 +97,7 @@
         lock = true;
         s1.set(Math.log10(st.T[0])); s2.set(Math.log10(st.T[1])); s3.set(isFinite(st.T[2]) ? Math.log10(st.T[2]) : LMAX + 0.5); sb.set(st.b);
         lock = false;
-        s1.input.nextSibling; refreshLabels();
+        refreshLabels();
         resetGen(); runMC(); draw();
       }
       function refreshLabels() {   // 슬라이더 옆 값 표시 다시 쓰기(정확한 값)
@@ -188,7 +188,7 @@
         for (var tt = 0; tt <= sp + 1e-9; tt += tst) { var x = X(tt); ctx.beginPath(); ctx.moveTo(x, B); ctx.lineTo(x, B + 4); ctx.strokeStyle = T.figInk; ctx.stroke(); ctx.fillStyle = T.figMuted; ctx.fillText(fmtNum(tt), x, B + 16); }
         ctx.fillStyle = T.figInk; ctx.fillText('시간 t (' + st.unit + ')', (L + R) / 2, B + 32);
         ctx.save(); ctx.translate(13, (Tp + B) / 2); ctx.rotate(-Math.PI / 2);
-        ctx.fillText(st.act ? '활동도 𝒜 (처음 어미 = 1)' : '원자 수 N (처음 어미 = 1/λ₁ 단위가 아닌, N·λ₁)', 0, 0); ctx.restore();
+        ctx.fillText(st.act ? '활동도 𝒜 (처음 어미 = 1)' : '원자 수 N (처음 어미 = 1)', 0, 0); ctx.restore();
         ctx.strokeStyle = T.figInk; ctx.beginPath(); ctx.moveTo(L, Tp); ctx.lineTo(L, B); ctx.lineTo(R, B); ctx.stroke();
         // 몬테카를로
         if (mcRes) {
