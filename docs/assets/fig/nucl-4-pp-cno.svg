@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" role="img" aria-labelledby="t-nucl-4-pp-cno d-nucl-4-pp-cno">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 760" role="img" aria-labelledby="t-nucl-4-pp-cno d-nucl-4-pp-cno">
   <title id="t-nucl-4-pp-cno">그림 핵·입자물리학 4-9 수소 연소의 두 경로 — pp 사슬과 CNO 순환</title>
-  <desc id="d-nucl-4-pp-cno">왼쪽 pp 사슬: p + p → d + e⁺ + ν_e, d + p → ³He + γ 뒤에 세 갈래로 나뉜다. pp I(약 85 %) ³He + ³He → ⁴He + 2p, pp II(약 15 %) ³He + ⁴He → ⁷Be + γ, ⁷Be + e⁻ → ⁷Li + ν_e, ⁷Li + p → 2 ⁴He, pp III(약 0.02 %) ⁷Be + p → ⁸B + γ, ⁸B → ⁸Be* + e⁺ + ν_e, ⁸Be* → 2 ⁴He. 중성미자가 나오는 단계의 ν 를 굵게 적었다. 오른쪽 CNO 순환: ¹²C → ¹³N → ¹³C → ¹⁴N → ¹⁵O → ¹⁵N → ¹²C 가 시계 방향으로 돈다. 양성자 포획(+p, γ) 세 번, β⁺ 붕괴 두 번, 마지막 ¹⁵N + p 에서 ⁴He 가 나온다. 가장 느린 ¹⁴N(p, γ)¹⁵O 를 붉게 표시했다. 순반응은 4p → ⁴He + 2e⁺ + 2ν, 26.73 MeV.</desc>
+  <desc id="d-nucl-4-pp-cno">위 pp 사슬: p + p → d + e⁺ + ν_e, d + p → ³He + γ 뒤에 갈래가 나뉜다. pp I(약 85 %)은 ³He + ³He → ⁴He + 2p, pp II(약 15 %)는 ³He + ⁴He → ⁷Be + γ, ⁷Be + e⁻ → ⁷Li + ν_e, ⁷Li + p → 2 ⁴He, pp III(약 0.02 %)은 ⁷Be 에서 갈라져 ⁷Be + p → ⁸B + γ, ⁸B → ⁸Be* + e⁺ + ν_e, ⁸Be* → 2 ⁴He 이다. 중성미자가 나오는 단계의 ν 를 굵게 적었다. 아래 CNO 순환: ¹²C → ¹³N → ¹³C → ¹⁴N → ¹⁵O → ¹⁵N → ¹²C 가 시계 방향으로 돈다. 양성자 포획(+p, γ) 세 번, β⁺ 붕괴 두 번, 마지막 ¹⁵N + p 에서 ⁴He 가 나온다. 가장 느린 ¹⁴N(p, γ)¹⁵O 를 굵고 붉게 표시했다. 순반응은 4p → ⁴He + 2e⁺ + 2ν, 26.73 MeV.</desc>
   <style>
     .nucl-4-pp-cno-sink{fill:none;stroke:var(--fig-ink)}
     .nucl-4-pp-cno-fink{fill:var(--fig-ink);stroke:none}
@@ -47,100 +47,89 @@
     .nucl-4-pp-cno-it{font-style:italic}
     .nucl-4-pp-cno-b{font-weight:600}
   </style>
-  <text x="170.0" y="26.0" class="nucl-4-pp-cno-tink nucl-4-pp-cno-b" style="font-size:17px" text-anchor="middle">pp 사슬</text>
-  <rect x="72.0" y="43.0" width="196.0" height="30.0" rx="6" class="nucl-4-pp-cno-fsblue" style="stroke:var(--fig-ink);stroke-width:1.1"/>
-  <text x="170.0" y="64.0" class="nucl-4-pp-cno-tink" style="font-size:14px" text-anchor="middle">p + p → d + e⁺ + <tspan style="font-weight:700">ν</tspan><tspan dy="4" style="font-size:10px">e</tspan><tspan dy="-4">​</tspan></text>
-  <rect x="72.0" y="101.0" width="196.0" height="30.0" rx="6" class="nucl-4-pp-cno-fsblue" style="stroke:var(--fig-ink);stroke-width:1.1"/>
-  <text x="170.0" y="122.0" class="nucl-4-pp-cno-tink" style="font-size:14px" text-anchor="middle">d + p → ³He + γ</text>
-  <line x1="170.0" y1="75.0" x2="170.0" y2="91.0" class="nucl-4-pp-cno-sink" style="stroke-width:1.6"/>
-  <polygon points="170.0,99.0 165.8,90.0 174.2,90.0" class="nucl-4-pp-cno-fink"/>
-  <line x1="170.0" y1="133.0" x2="170.0" y2="150.0" class="nucl-4-pp-cno-sink" style="stroke-width:1.6"/>
-  <line x1="60.0" y1="150.0" x2="280.0" y2="150.0" class="nucl-4-pp-cno-sink" style="stroke-width:1.6"/>
-  <line x1="60.0" y1="150.0" x2="60.0" y2="164.0" class="nucl-4-pp-cno-sink" style="stroke-width:1.6"/>
-  <polygon points="60.0,172.0 55.8,163.0 64.2,163.0" class="nucl-4-pp-cno-fink"/>
-  <line x1="170.0" y1="150.0" x2="170.0" y2="164.0" class="nucl-4-pp-cno-sink" style="stroke-width:1.6"/>
-  <polygon points="170.0,172.0 165.8,163.0 174.2,163.0" class="nucl-4-pp-cno-fink"/>
-  <line x1="280.0" y1="150.0" x2="280.0" y2="164.0" class="nucl-4-pp-cno-sink" style="stroke-width:1.6"/>
-  <polygon points="280.0,172.0 275.8,163.0 284.2,163.0" class="nucl-4-pp-cno-fink"/>
-  <text x="60.0" y="192.0" class="nucl-4-pp-cno-tblue nucl-4-pp-cno-b" style="font-size:14px" text-anchor="middle">pp I (약 85 %)</text>
-  <text x="170.0" y="192.0" class="nucl-4-pp-cno-tgreen nucl-4-pp-cno-b" style="font-size:14px" text-anchor="middle">pp II (약 15 %)</text>
-  <text x="280.0" y="192.0" class="nucl-4-pp-cno-tred nucl-4-pp-cno-b" style="font-size:14px" text-anchor="middle">pp III (약 0.02 %)</text>
-  <rect x="6.0" y="209.0" width="108.0" height="30.0" rx="6" class="nucl-4-pp-cno-fsblue" style="stroke:var(--fig-ink);stroke-width:1.1"/>
-  <text x="60.0" y="230.0" class="nucl-4-pp-cno-tink" style="font-size:14px" text-anchor="middle">³He + ³He</text>
-  <line x1="60.0" y1="241.0" x2="60.0" y2="254.0" class="nucl-4-pp-cno-sink" style="stroke-width:1.4"/>
-  <polygon points="60.0,262.0 55.8,253.0 64.2,253.0" class="nucl-4-pp-cno-fink"/>
-  <rect x="6.0" y="263.0" width="108.0" height="30.0" rx="6" class="nucl-4-pp-cno-fsblue" style="stroke:var(--fig-ink);stroke-width:1.1"/>
-  <text x="60.0" y="284.0" class="nucl-4-pp-cno-tink" style="font-size:14px" text-anchor="middle">⁴He + 2p</text>
-  <rect x="116.0" y="209.0" width="108.0" height="30.0" rx="6" class="nucl-4-pp-cno-fsgreen" style="stroke:var(--fig-ink);stroke-width:1.1"/>
-  <text x="170.0" y="230.0" class="nucl-4-pp-cno-tink" style="font-size:14px" text-anchor="middle">³He + ⁴He</text>
-  <line x1="170.0" y1="241.0" x2="170.0" y2="254.0" class="nucl-4-pp-cno-sink" style="stroke-width:1.4"/>
-  <polygon points="170.0,262.0 165.8,253.0 174.2,253.0" class="nucl-4-pp-cno-fink"/>
-  <rect x="116.0" y="263.0" width="108.0" height="30.0" rx="6" class="nucl-4-pp-cno-fsgreen" style="stroke:var(--fig-ink);stroke-width:1.1"/>
-  <text x="170.0" y="284.0" class="nucl-4-pp-cno-tink" style="font-size:14px" text-anchor="middle">⁷Be + γ</text>
-  <line x1="170.0" y1="295.0" x2="170.0" y2="308.0" class="nucl-4-pp-cno-sink" style="stroke-width:1.4"/>
-  <polygon points="170.0,316.0 165.8,307.0 174.2,307.0" class="nucl-4-pp-cno-fink"/>
-  <rect x="95.0" y="317.0" width="150.0" height="30.0" rx="6" class="nucl-4-pp-cno-fsgreen" style="stroke:var(--fig-ink);stroke-width:1.1"/>
-  <text x="170.0" y="338.0" class="nucl-4-pp-cno-tink" style="font-size:13px" text-anchor="middle">⁷Be + e⁻ → ⁷Li + <tspan style="font-weight:700">ν</tspan><tspan dy="4" style="font-size:9px">e</tspan><tspan dy="-4">​</tspan></text>
-  <line x1="170.0" y1="349.0" x2="170.0" y2="362.0" class="nucl-4-pp-cno-sink" style="stroke-width:1.4"/>
-  <polygon points="170.0,370.0 165.8,361.0 174.2,361.0" class="nucl-4-pp-cno-fink"/>
-  <rect x="106.0" y="371.0" width="128.0" height="30.0" rx="6" class="nucl-4-pp-cno-fsgreen" style="stroke:var(--fig-ink);stroke-width:1.1"/>
-  <text x="170.0" y="392.0" class="nucl-4-pp-cno-tink" style="font-size:13px" text-anchor="middle">⁷Li + p → 2 ⁴He</text>
-  <line x1="224.0" y1="280.0" x2="280.0" y2="280.0" class="nucl-4-pp-cno-sink" style="stroke-width:1.4;stroke-dasharray:4 3"/>
-  <rect x="222.0" y="209.0" width="116.0" height="30.0" rx="6" class="nucl-4-pp-cno-fsred" style="stroke:var(--fig-ink);stroke-width:1.1"/>
-  <text x="280.0" y="230.0" class="nucl-4-pp-cno-tink" style="font-size:12px" text-anchor="middle">(³He + ⁴He → ⁷Be)</text>
-  <line x1="280.0" y1="241.0" x2="280.0" y2="308.0" class="nucl-4-pp-cno-sink" style="stroke-width:1.4"/>
-  <polygon points="280.0,316.0 275.8,307.0 284.2,307.0" class="nucl-4-pp-cno-fink"/>
-  <rect x="215.0" y="317.0" width="130.0" height="30.0" rx="6" class="nucl-4-pp-cno-fsred" style="stroke:var(--fig-ink);stroke-width:1.1"/>
-  <text x="280.0" y="338.0" class="nucl-4-pp-cno-tink" style="font-size:13px" text-anchor="middle">⁷Be + p → ⁸B + γ</text>
-  <line x1="280.0" y1="349.0" x2="280.0" y2="362.0" class="nucl-4-pp-cno-sink" style="stroke-width:1.4"/>
-  <polygon points="280.0,370.0 275.8,361.0 284.2,361.0" class="nucl-4-pp-cno-fink"/>
-  <rect x="210.0" y="371.0" width="140.0" height="30.0" rx="6" class="nucl-4-pp-cno-fsred" style="stroke:var(--fig-ink);stroke-width:1.1"/>
-  <text x="280.0" y="392.0" class="nucl-4-pp-cno-tink" style="font-size:13px" text-anchor="middle">⁸B → ⁸Be<tspan style="font-style:italic"> + e⁺ + </tspan><tspan style="font-style:italic">ν</tspan>*<tspan dy="4" style="font-size:9px">e</tspan><tspan dy="-4">​</tspan></text>
-  <line x1="280.0" y1="403.0" x2="280.0" y2="416.0" class="nucl-4-pp-cno-sink" style="stroke-width:1.4"/>
-  <polygon points="280.0,424.0 275.8,415.0 284.2,415.0" class="nucl-4-pp-cno-fink"/>
-  <rect x="222.0" y="425.0" width="116.0" height="30.0" rx="6" class="nucl-4-pp-cno-fsred" style="stroke:var(--fig-ink);stroke-width:1.1"/>
-  <text x="280.0" y="446.0" class="nucl-4-pp-cno-tink" style="font-size:13px" text-anchor="middle">⁸Be* → 2 ⁴He</text>
-  <text x="20.0" y="482.0" class="nucl-4-pp-cno-tmuted" style="font-size:13px" text-anchor="start">각 갈래가 ⁴He 하나를 만든다(pp I 은 첫 두 단계를 두 번).</text>
-  <line x1="360.0" y1="40.0" x2="360.0" y2="470.0" class="nucl-4-pp-cno-sline" style="stroke-width:1;stroke-dasharray:3 4"/>
-  <text x="548.0" y="26.0" class="nucl-4-pp-cno-tink nucl-4-pp-cno-b" style="font-size:17px" text-anchor="middle">CNO 순환(시계 방향)</text>
-  <polyline points="586.8,125.1 590.8,126.2 594.7,127.5 598.7,128.8 602.5,130.3 606.4,131.8 610.1,133.5 613.9,135.2 617.6,137.1 621.2,139.1 624.8,141.1 628.3,143.3 631.8,145.6 635.2,147.9 638.5,150.4 641.8,152.9 644.9,155.5 648.1,158.3 651.1,161.1" class="nucl-4-pp-cno-sink" style="stroke-width:1.6;stroke-linejoin:round"/>
-  <line x1="648.1" y1="158.3" x2="648.3" y2="158.4" class="nucl-4-pp-cno-sink" style="stroke-width:1.6"/>
-  <polygon points="654.1,163.9 644.6,160.8 650.4,154.7" class="nucl-4-pp-cno-fink"/>
-  <text x="638.0" y="119.1" class="nucl-4-pp-cno-tink nucl-4-pp-cno-halo" style="font-size:14px" text-anchor="start">+p, γ</text>
-  <polyline points="692.9,231.2 693.9,235.2 694.8,239.2 695.6,243.3 696.3,247.4 696.8,251.4 697.3,255.6 697.6,259.7 697.9,263.8 698.0,267.9 698.0,272.1 697.9,276.2 697.6,280.3 697.3,284.4 696.8,288.6 696.3,292.6 695.6,296.7 694.8,300.8 693.9,304.8" class="nucl-4-pp-cno-sink" style="stroke-width:1.6;stroke-linejoin:round"/>
-  <line x1="694.8" y1="300.8" x2="694.7" y2="301.0" class="nucl-4-pp-cno-sink" style="stroke-width:1.6"/>
-  <polygon points="692.9,308.8 690.9,299.1 699.1,301.0" class="nucl-4-pp-cno-fink"/>
-  <text x="728.0" y="275.0" class="nucl-4-pp-cno-tink nucl-4-pp-cno-halo" style="font-size:14px" text-anchor="start">β⁺, <tspan style="font-weight:700">ν</tspan></text>
-  <polyline points="654.1,376.1 651.1,378.9 648.1,381.7 644.9,384.5 641.8,387.1 638.5,389.6 635.2,392.1 631.8,394.4 628.3,396.7 624.8,398.9 621.2,400.9 617.6,402.9 613.9,404.8 610.1,406.5 606.4,408.2 602.5,409.7 598.7,411.2 594.7,412.5 590.8,413.8" class="nucl-4-pp-cno-sink" style="stroke-width:1.6;stroke-linejoin:round"/>
-  <line x1="594.7" y1="412.5" x2="594.5" y2="412.6" class="nucl-4-pp-cno-sink" style="stroke-width:1.6"/>
-  <polygon points="586.8,414.9 594.3,408.3 596.6,416.3" class="nucl-4-pp-cno-fink"/>
-  <text x="638.0" y="430.9" class="nucl-4-pp-cno-tink nucl-4-pp-cno-halo" style="font-size:14px" text-anchor="start">+p, γ</text>
-  <polyline points="509.2,414.9 505.2,413.8 501.3,412.5 497.3,411.2 493.5,409.7 489.6,408.2 485.9,406.5 482.1,404.8 478.4,402.9 474.8,400.9 471.2,398.9 467.7,396.7 464.2,394.4 460.8,392.1 457.5,389.6 454.2,387.1 451.1,384.5 447.9,381.7 444.9,378.9" class="nucl-4-pp-cno-sred" style="stroke-width:3.2;stroke-linejoin:round"/>
-  <line x1="447.9" y1="381.7" x2="448.5" y2="382.3" class="nucl-4-pp-cno-sred" style="stroke-width:3.2"/>
-  <polygon points="441.9,376.1 452.6,379.3 445.8,386.6" class="nucl-4-pp-cno-fred"/>
-  <text x="458.0" y="430.9" class="nucl-4-pp-cno-tred nucl-4-pp-cno-b nucl-4-pp-cno-halo" style="font-size:14px" text-anchor="end">+p, γ</text>
-  <polyline points="403.1,308.8 402.1,304.8 401.2,300.8 400.4,296.7 399.7,292.6 399.2,288.6 398.7,284.4 398.4,280.3 398.1,276.2 398.0,272.1 398.0,267.9 398.1,263.8 398.4,259.7 398.7,255.6 399.2,251.4 399.7,247.4 400.4,243.3 401.2,239.2 402.1,235.2" class="nucl-4-pp-cno-sink" style="stroke-width:1.6;stroke-linejoin:round"/>
-  <line x1="401.2" y1="239.2" x2="401.3" y2="239.0" class="nucl-4-pp-cno-sink" style="stroke-width:1.6"/>
-  <polygon points="403.1,231.2 405.1,240.9 396.9,239.0" class="nucl-4-pp-cno-fink"/>
-  <text x="368.0" y="275.0" class="nucl-4-pp-cno-tink nucl-4-pp-cno-halo" style="font-size:14px" text-anchor="end">β⁺, <tspan style="font-weight:700">ν</tspan></text>
-  <polyline points="441.9,163.9 444.9,161.1 447.9,158.3 451.1,155.5 454.2,152.9 457.5,150.4 460.8,147.9 464.2,145.6 467.7,143.3 471.2,141.1 474.8,139.1 478.4,137.1 482.1,135.2 485.9,133.5 489.6,131.8 493.5,130.3 497.3,128.8 501.3,127.5 505.2,126.2" class="nucl-4-pp-cno-sink" style="stroke-width:1.6;stroke-linejoin:round"/>
-  <line x1="501.3" y1="127.5" x2="501.5" y2="127.4" class="nucl-4-pp-cno-sink" style="stroke-width:1.6"/>
-  <polygon points="509.2,125.1 501.7,131.7 499.4,123.7" class="nucl-4-pp-cno-fink"/>
-  <text x="458.0" y="119.1" class="nucl-4-pp-cno-tink nucl-4-pp-cno-halo" style="font-size:14px" text-anchor="end">+p → ⁴He 방출</text>
-  <circle cx="548.0" cy="120.0" r="25.0" class="nucl-4-pp-cno-fsamber" style="stroke:var(--fig-ink);stroke-width:1.4"/>
-  <text x="548.0" y="126.0" class="nucl-4-pp-cno-tink nucl-4-pp-cno-b" style="font-size:16px" text-anchor="middle">¹²C</text>
-  <circle cx="677.9" cy="195.0" r="25.0" class="nucl-4-pp-cno-fsamber" style="stroke:var(--fig-ink);stroke-width:1.4"/>
-  <text x="677.9" y="201.0" class="nucl-4-pp-cno-tink nucl-4-pp-cno-b" style="font-size:16px" text-anchor="middle">¹³N</text>
-  <circle cx="677.9" cy="345.0" r="25.0" class="nucl-4-pp-cno-fsamber" style="stroke:var(--fig-ink);stroke-width:1.4"/>
-  <text x="677.9" y="351.0" class="nucl-4-pp-cno-tink nucl-4-pp-cno-b" style="font-size:16px" text-anchor="middle">¹³C</text>
-  <circle cx="548.0" cy="420.0" r="25.0" class="nucl-4-pp-cno-fsamber" style="stroke:var(--fig-ink);stroke-width:1.4"/>
-  <text x="548.0" y="426.0" class="nucl-4-pp-cno-tink nucl-4-pp-cno-b" style="font-size:16px" text-anchor="middle">¹⁴N</text>
-  <circle cx="418.1" cy="345.0" r="25.0" class="nucl-4-pp-cno-fsamber" style="stroke:var(--fig-ink);stroke-width:1.4"/>
-  <text x="418.1" y="351.0" class="nucl-4-pp-cno-tink nucl-4-pp-cno-b" style="font-size:16px" text-anchor="middle">¹⁵O</text>
-  <circle cx="418.1" cy="195.0" r="25.0" class="nucl-4-pp-cno-fsamber" style="stroke:var(--fig-ink);stroke-width:1.4"/>
-  <text x="418.1" y="201.0" class="nucl-4-pp-cno-tink nucl-4-pp-cno-b" style="font-size:16px" text-anchor="middle">¹⁵N</text>
-  <text x="438.0" y="451.9" class="nucl-4-pp-cno-tred nucl-4-pp-cno-b nucl-4-pp-cno-halo" style="font-size:14px" text-anchor="end">가장 느린 단계(병목)</text>
-  <text x="548.0" y="266.0" class="nucl-4-pp-cno-tink" style="font-size:15px" text-anchor="middle">4p → ⁴He + 2e⁺ + 2<tspan style="font-weight:700">ν</tspan></text>
-  <text x="548.0" y="290.0" class="nucl-4-pp-cno-tink nucl-4-pp-cno-b" style="font-size:15px" text-anchor="middle">26.73 MeV</text>
-  <text x="548.0" y="310.0" class="nucl-4-pp-cno-tmuted" style="font-size:13px" text-anchor="middle">C·N·O 는 촉매</text>
+  <text x="30.0" y="30.0" class="nucl-4-pp-cno-tink nucl-4-pp-cno-b" style="font-size:17px" text-anchor="start">pp 사슬</text>
+  <rect x="245.0" y="32.0" width="230.0" height="32.0" rx="6" class="nucl-4-pp-cno-fsblue" style="stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="360.0" y="54.0" class="nucl-4-pp-cno-tink" style="font-size:15px" text-anchor="middle">p + p → d + e⁺ + <tspan style="font-weight:700">ν</tspan><tspan dy="4" style="font-size:10px">e</tspan><tspan dy="-4">​</tspan></text>
+  <line x1="360.0" y1="66.0" x2="360.0" y2="80.0" class="nucl-4-pp-cno-sink" style="stroke-width:1.6"/>
+  <polygon points="360.0,88.0 355.8,79.0 364.2,79.0" class="nucl-4-pp-cno-fink"/>
+  <rect x="245.0" y="88.0" width="230.0" height="32.0" rx="6" class="nucl-4-pp-cno-fsblue" style="stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="360.0" y="110.0" class="nucl-4-pp-cno-tink" style="font-size:15px" text-anchor="middle">d + p → ³He + γ</text>
+  <line x1="360.0" y1="122.0" x2="360.0" y2="140.0" class="nucl-4-pp-cno-sink" style="stroke-width:1.6"/>
+  <line x1="125.0" y1="140.0" x2="360.0" y2="140.0" class="nucl-4-pp-cno-sink" style="stroke-width:1.6"/>
+  <line x1="125.0" y1="140.0" x2="125.0" y2="170.0" class="nucl-4-pp-cno-sink" style="stroke-width:1.6"/>
+  <polygon points="125.0,178.0 120.8,169.0 129.2,169.0" class="nucl-4-pp-cno-fink"/>
+  <line x1="360.0" y1="140.0" x2="360.0" y2="170.0" class="nucl-4-pp-cno-sink" style="stroke-width:1.6"/>
+  <polygon points="360.0,178.0 355.8,169.0 364.2,169.0" class="nucl-4-pp-cno-fink"/>
+  <text x="125.0" y="166.0" class="nucl-4-pp-cno-tblue nucl-4-pp-cno-b nucl-4-pp-cno-halo" style="font-size:15px" text-anchor="middle">pp I (약 85 %)</text>
+  <text x="368.0" y="166.0" class="nucl-4-pp-cno-tgreen nucl-4-pp-cno-b nucl-4-pp-cno-halo" style="font-size:15px" text-anchor="start">pp II (약 15 %)</text>
+  <rect x="20.0" y="178.0" width="210.0" height="32.0" rx="6" class="nucl-4-pp-cno-fsblue" style="stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="125.0" y="200.0" class="nucl-4-pp-cno-tink" style="font-size:15px" text-anchor="middle">³He + ³He → ⁴He + 2p</text>
+  <rect x="255.0" y="178.0" width="210.0" height="32.0" rx="6" class="nucl-4-pp-cno-fsgreen" style="stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="360.0" y="200.0" class="nucl-4-pp-cno-tink" style="font-size:15px" text-anchor="middle">³He + ⁴He → ⁷Be + γ</text>
+  <line x1="360.0" y1="212.0" x2="360.0" y2="232.0" class="nucl-4-pp-cno-sink" style="stroke-width:1.6"/>
+  <polygon points="360.0,240.0 355.8,231.0 364.2,231.0" class="nucl-4-pp-cno-fink"/>
+  <rect x="255.0" y="240.0" width="210.0" height="32.0" rx="6" class="nucl-4-pp-cno-fsgreen" style="stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="360.0" y="262.0" class="nucl-4-pp-cno-tink" style="font-size:15px" text-anchor="middle">⁷Be + e⁻ → ⁷Li + <tspan style="font-weight:700">ν</tspan><tspan dy="4" style="font-size:10px">e</tspan><tspan dy="-4">​</tspan></text>
+  <line x1="360.0" y1="274.0" x2="360.0" y2="294.0" class="nucl-4-pp-cno-sink" style="stroke-width:1.6"/>
+  <polygon points="360.0,302.0 355.8,293.0 364.2,293.0" class="nucl-4-pp-cno-fink"/>
+  <rect x="255.0" y="302.0" width="210.0" height="32.0" rx="6" class="nucl-4-pp-cno-fsgreen" style="stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="360.0" y="324.0" class="nucl-4-pp-cno-tink" style="font-size:15px" text-anchor="middle">⁷Li + p → 2 ⁴He</text>
+  <line x1="465.0" y1="196.0" x2="595.0" y2="196.0" class="nucl-4-pp-cno-sink" style="stroke-width:1.6"/>
+  <line x1="595.0" y1="196.0" x2="595.0" y2="232.0" class="nucl-4-pp-cno-sink" style="stroke-width:1.6"/>
+  <polygon points="595.0,240.0 590.8,231.0 599.2,231.0" class="nucl-4-pp-cno-fink"/>
+  <text x="595.0" y="186.0" class="nucl-4-pp-cno-tred nucl-4-pp-cno-b nucl-4-pp-cno-halo" style="font-size:15px" text-anchor="middle">pp III (약 0.02 %)</text>
+  <rect x="490.0" y="240.0" width="210.0" height="32.0" rx="6" class="nucl-4-pp-cno-fsred" style="stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="595.0" y="262.0" class="nucl-4-pp-cno-tink" style="font-size:15px" text-anchor="middle">⁷Be + p → ⁸B + γ</text>
+  <line x1="595.0" y1="274.0" x2="595.0" y2="294.0" class="nucl-4-pp-cno-sink" style="stroke-width:1.6"/>
+  <polygon points="595.0,302.0 590.8,293.0 599.2,293.0" class="nucl-4-pp-cno-fink"/>
+  <rect x="490.0" y="302.0" width="210.0" height="32.0" rx="6" class="nucl-4-pp-cno-fsred" style="stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="595.0" y="324.0" class="nucl-4-pp-cno-tink" style="font-size:15px" text-anchor="middle">⁸B → ⁸Be<tspan style="font-style:italic"> + e⁺ + </tspan><tspan style="font-style:italic">ν</tspan>*<tspan dy="4" style="font-size:10px">e</tspan><tspan dy="-4">​</tspan></text>
+  <line x1="595.0" y1="336.0" x2="595.0" y2="356.0" class="nucl-4-pp-cno-sink" style="stroke-width:1.6"/>
+  <polygon points="595.0,364.0 590.8,355.0 599.2,355.0" class="nucl-4-pp-cno-fink"/>
+  <rect x="490.0" y="364.0" width="210.0" height="32.0" rx="6" class="nucl-4-pp-cno-fsred" style="stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="595.0" y="386.0" class="nucl-4-pp-cno-tink" style="font-size:15px" text-anchor="middle">⁸Be* → 2 ⁴He</text>
+  <text x="30.0" y="390.0" class="nucl-4-pp-cno-tmuted" style="font-size:14px" text-anchor="start">각 갈래가 ⁴He 하나를 만든다</text>
+  <text x="30.0" y="410.0" class="nucl-4-pp-cno-tmuted" style="font-size:14px" text-anchor="start">(pp I 은 첫 두 단계를 두 번 거친다).</text>
+  <line x1="20.0" y1="432.0" x2="700.0" y2="432.0" class="nucl-4-pp-cno-sline" style="stroke-width:1;stroke-dasharray:3 4"/>
+  <text x="30.0" y="462.0" class="nucl-4-pp-cno-tink nucl-4-pp-cno-b" style="font-size:17px" text-anchor="start">CNO 순환(시계 방향)</text>
+  <polyline points="394.5,477.2 397.2,478.0 399.8,478.9 402.5,479.9 405.1,481.0 407.7,482.1 410.3,483.2 412.8,484.5 415.3,485.8 417.8,487.1 420.2,488.5 422.6,490.0 425.0,491.5 427.3,493.1 429.6,494.7 431.9,496.4 434.1,498.2 436.3,500.0" class="nucl-4-pp-cno-sink" style="stroke-width:1.6;stroke-linejoin:round"/>
+  <line x1="434.1" y1="498.2" x2="434.4" y2="498.5" class="nucl-4-pp-cno-sink" style="stroke-width:1.6"/>
+  <polygon points="440.5,503.7 430.9,501.0 436.4,494.6" class="nucl-4-pp-cno-fink"/>
+  <text x="431.0" y="472.0" class="nucl-4-pp-cno-tink nucl-4-pp-cno-halo" style="font-size:15px" text-anchor="start">+p, γ</text>
+  <polyline points="475.0,563.5 475.6,566.2 476.1,569.0 476.6,571.8 477.0,574.5 477.3,577.3 477.6,580.1 477.8,583.0 477.9,585.8 478.0,588.6 478.0,591.4 477.9,594.2 477.8,597.0 477.6,599.9 477.3,602.7 477.0,605.5 476.6,608.2 476.1,611.0" class="nucl-4-pp-cno-sink" style="stroke-width:1.6;stroke-linejoin:round"/>
+  <line x1="476.6" y1="608.2" x2="476.5" y2="608.7" class="nucl-4-pp-cno-sink" style="stroke-width:1.6"/>
+  <polygon points="475.0,616.5 472.6,606.9 480.8,608.5" class="nucl-4-pp-cno-fink"/>
+  <text x="502.0" y="595.0" class="nucl-4-pp-cno-tink nucl-4-pp-cno-halo" style="font-size:15px" text-anchor="start">β⁺, <tspan style="font-weight:700">ν</tspan></text>
+  <polyline points="440.5,676.3 438.4,678.2 436.3,680.0 434.1,681.8 431.9,683.6 429.6,685.3 427.3,686.9 425.0,688.5 422.6,690.0 420.2,691.5 417.8,692.9 415.3,694.2 412.8,695.5 410.3,696.8 407.7,697.9 405.1,699.0 402.5,700.1 399.8,701.1" class="nucl-4-pp-cno-sink" style="stroke-width:1.6;stroke-linejoin:round"/>
+  <line x1="402.5" y1="700.1" x2="402.1" y2="700.2" class="nucl-4-pp-cno-sink" style="stroke-width:1.6"/>
+  <polygon points="394.5,702.8 401.6,695.9 404.4,703.9" class="nucl-4-pp-cno-fink"/>
+  <text x="431.0" y="718.0" class="nucl-4-pp-cno-tink nucl-4-pp-cno-halo" style="font-size:15px" text-anchor="start">+p, γ</text>
+  <polyline points="325.5,702.8 322.8,702.0 320.2,701.1 317.5,700.1 314.9,699.0 312.3,697.9 309.7,696.8 307.2,695.5 304.7,694.2 302.2,692.9 299.8,691.5 297.4,690.0 295.0,688.5 292.7,686.9 290.4,685.3 288.1,683.6 285.9,681.8 283.7,680.0" class="nucl-4-pp-cno-sred" style="stroke-width:4;stroke-linejoin:round"/>
+  <line x1="285.9" y1="681.8" x2="288.6" y2="684.2" class="nucl-4-pp-cno-sred" style="stroke-width:4"/>
+  <polygon points="279.5,676.3 293.6,679.9 285.1,689.7" class="nucl-4-pp-cno-fred"/>
+  <text x="289.0" y="718.0" class="nucl-4-pp-cno-tred nucl-4-pp-cno-b nucl-4-pp-cno-halo" style="font-size:15px" text-anchor="end">+p, γ</text>
+  <polyline points="245.0,616.5 244.4,613.8 243.9,611.0 243.4,608.2 243.0,605.5 242.7,602.7 242.4,599.9 242.2,597.0 242.1,594.2 242.0,591.4 242.0,588.6 242.1,585.8 242.2,583.0 242.4,580.1 242.7,577.3 243.0,574.5 243.4,571.8 243.9,569.0" class="nucl-4-pp-cno-sink" style="stroke-width:1.6;stroke-linejoin:round"/>
+  <line x1="243.4" y1="571.8" x2="243.5" y2="571.3" class="nucl-4-pp-cno-sink" style="stroke-width:1.6"/>
+  <polygon points="245.0,563.5 247.4,573.1 239.2,571.5" class="nucl-4-pp-cno-fink"/>
+  <text x="218.0" y="595.0" class="nucl-4-pp-cno-tink nucl-4-pp-cno-halo" style="font-size:15px" text-anchor="end">β⁺, <tspan style="font-weight:700">ν</tspan></text>
+  <polyline points="279.5,503.7 281.6,501.8 283.7,500.0 285.9,498.2 288.1,496.4 290.4,494.7 292.7,493.1 295.0,491.5 297.4,490.0 299.8,488.5 302.2,487.1 304.7,485.8 307.2,484.5 309.7,483.2 312.3,482.1 314.9,481.0 317.5,479.9 320.2,478.9" class="nucl-4-pp-cno-sink" style="stroke-width:1.6;stroke-linejoin:round"/>
+  <line x1="317.5" y1="479.9" x2="317.9" y2="479.8" class="nucl-4-pp-cno-sink" style="stroke-width:1.6"/>
+  <polygon points="325.5,477.2 318.4,484.1 315.6,476.1" class="nucl-4-pp-cno-fink"/>
+  <text x="289.0" y="472.0" class="nucl-4-pp-cno-tink nucl-4-pp-cno-halo" style="font-size:15px" text-anchor="end">+p → ⁴He 방출</text>
+  <circle cx="360.0" cy="472.0" r="26.0" class="nucl-4-pp-cno-fsamber" style="stroke:var(--fig-ink);stroke-width:1.4"/>
+  <text x="360.0" y="478.0" class="nucl-4-pp-cno-tink nucl-4-pp-cno-b" style="font-size:17px" text-anchor="middle">¹²C</text>
+  <circle cx="462.2" cy="531.0" r="26.0" class="nucl-4-pp-cno-fsamber" style="stroke:var(--fig-ink);stroke-width:1.4"/>
+  <text x="462.2" y="537.0" class="nucl-4-pp-cno-tink nucl-4-pp-cno-b" style="font-size:17px" text-anchor="middle">¹³N</text>
+  <circle cx="462.2" cy="649.0" r="26.0" class="nucl-4-pp-cno-fsamber" style="stroke:var(--fig-ink);stroke-width:1.4"/>
+  <text x="462.2" y="655.0" class="nucl-4-pp-cno-tink nucl-4-pp-cno-b" style="font-size:17px" text-anchor="middle">¹³C</text>
+  <circle cx="360.0" cy="708.0" r="26.0" class="nucl-4-pp-cno-fsamber" style="stroke:var(--fig-ink);stroke-width:1.4"/>
+  <text x="360.0" y="714.0" class="nucl-4-pp-cno-tink nucl-4-pp-cno-b" style="font-size:17px" text-anchor="middle">¹⁴N</text>
+  <circle cx="257.8" cy="649.0" r="26.0" class="nucl-4-pp-cno-fsamber" style="stroke:var(--fig-ink);stroke-width:1.4"/>
+  <text x="257.8" y="655.0" class="nucl-4-pp-cno-tink nucl-4-pp-cno-b" style="font-size:17px" text-anchor="middle">¹⁵O</text>
+  <circle cx="257.8" cy="531.0" r="26.0" class="nucl-4-pp-cno-fsamber" style="stroke:var(--fig-ink);stroke-width:1.4"/>
+  <text x="257.8" y="537.0" class="nucl-4-pp-cno-tink nucl-4-pp-cno-b" style="font-size:17px" text-anchor="middle">¹⁵N</text>
+  <text x="219.0" y="718.0" class="nucl-4-pp-cno-tred nucl-4-pp-cno-b nucl-4-pp-cno-halo" style="font-size:15px" text-anchor="end">가장 느린 단계(병목)</text>
+  <text x="360.0" y="584.0" class="nucl-4-pp-cno-tink" style="font-size:15px" text-anchor="middle">4p → ⁴He + 2e⁺ + 2<tspan style="font-weight:700">ν</tspan></text>
+  <text x="360.0" y="608.0" class="nucl-4-pp-cno-tink nucl-4-pp-cno-b" style="font-size:15px" text-anchor="middle">26.73 MeV</text>
+  <text x="360.0" y="628.0" class="nucl-4-pp-cno-tmuted" style="font-size:14px" text-anchor="middle">C·N·O 는 촉매</text>
 </svg>
