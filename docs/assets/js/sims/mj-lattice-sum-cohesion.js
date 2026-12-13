@@ -122,7 +122,7 @@ Sims.register('mj-lattice-sum-cohesion', {
     // ── 2D 그래프
     var cv = api.canvas({ aspect: function (wd) { return wd < 560 ? 1.35 : 0.42; }, label: '격자 합의 부분합 그래프와 원자당 에너지 곡선, 또는 마델룽 합의 부분합 그래프' });
     var ctx = cv.ctx;
-    function frame(T, b, xr, yr, xt, yt, xl, yl, title) {
+    function frame(T, b, xr, yr, xt, yt, xl, title) {
       var X = function (v) { return b.x + (v - xr[0]) / (xr[1] - xr[0]) * b.w; };
       var Y = function (v) { return b.y + b.h - (v - yr[0]) / (yr[1] - yr[0]) * b.h; };
       ctx.strokeStyle = T.figLine; ctx.lineWidth = 0.7; ctx.setLineDash([2, 4]);

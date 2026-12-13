@@ -214,11 +214,12 @@
         var sy = function (w) { return B - w / d.top * (B - Tp); }, gmax = 6;
         ctx.fillStyle = T.figInk; ctx.font = '600 12px ' + T.fontBody; ctx.textAlign = 'left'; ctx.fillText('상태 밀도 g(ω)', L, r.y + 12);
         ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.2; ctx.beginPath(); ctx.moveTo(L, Tp); ctx.lineTo(L, B); ctx.lineTo(R, B); ctx.stroke();
-        ctx.fillStyle = T.figSoftViolet; ctx.strokeStyle = T.figViolet; ctx.lineWidth = 1;
+        ctx.fillStyle = T.figViolet; ctx.globalAlpha = 0.55; ctx.lineWidth = 1;
         for (var k = 0; k < d.NB; k++) {
           var w0 = d.top * k / d.NB, w1 = d.top * (k + 1) / d.NB, len = Math.min(d.h[k] / gmax, 1) * (R - L);
           if (len > 0) ctx.fillRect(L, sy(w1), len, sy(w0) - sy(w1));
         }
+        ctx.globalAlpha = 1;
         var c = cur();
         ctx.strokeStyle = T.figRed; ctx.lineWidth = 1.6; ctx.beginPath(); ctx.moveTo(L, sy(c.w)); ctx.lineTo(R, sy(c.w)); ctx.stroke();
         ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'center'; ctx.fillText('상대값(긴 막대는 자름)', (L + R) / 2, B + 14);

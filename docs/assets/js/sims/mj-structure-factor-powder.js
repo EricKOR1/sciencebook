@@ -36,6 +36,7 @@
     var out = [];
     Object.keys(groups).forEach(function (N) {
       var g = groups[N], th = Math.asin(lam * Math.sqrt(g.N) / (2 * a));
+      if (th * 360 / Math.PI < 10) return;      // 그래프 범위(2θ ≥ 10°) 밖
       var LP = lp ? (1 + Math.pow(Math.cos(2 * th), 2)) / (Math.pow(Math.sin(th), 2) * Math.cos(th)) : 1;
       out.push({ N: g.N, tt: 2 * th * 180 / Math.PI, I: g.sum * LP, s2: g.sum, fam: Object.keys(g.fam).sort(function (x, y) { return y.localeCompare(x); }), mult: g.fam });
     });

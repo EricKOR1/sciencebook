@@ -31,7 +31,7 @@ Sims.register('mj-drude-hall', {
 
     api.slider({ id: 'mj-drude-hall-e', label: '전기장 E (+x)', min: 0, max: 1, step: 0.05, value: st.E, format: function (v) { return v.toFixed(2); }, onInput: function (v) { st.E = v; draw(); } });
     api.slider({ id: 'mj-drude-hall-b', label: '자기장 B (+ 는 지면에서 나옴)', min: -2, max: 2, step: 0.05, value: st.B, format: function (v) { return (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(2); }, onInput: function (v) { st.B = v; draw(); } });
-    api.slider({ id: 'mj-drude-hall-tau', label: '이완 시간 τ/τ₀ (로그)', min: Math.log10(0.3), max: Math.log10(3), step: 0.01, value: 0, format: function (v) { return Math.pow(10, v).toFixed(2); }, onInput: function (v) { st.tau = Math.pow(10, v); draw(); } });
+    api.slider({ id: 'mj-drude-hall-tau', label: '이완 시간 τ/τ₀ (로그)', min: -0.52, max: 0.48, step: 0.01, value: 0, format: function (v) { return Math.pow(10, v).toFixed(2); }, onInput: function (v) { st.tau = Math.pow(10, v); draw(); } });
 
     // ── 물리: 평균 운동(드루데 방정식) + 옆면 전하(J_y 가 쌓는다) ──
     function stepMean(dt) {
@@ -50,7 +50,7 @@ Sims.register('mj-drude-hall', {
         if (p.x > LX) p.x -= LX; if (p.x < 0) p.x += LX;
         if (p.y > WY / 2) { p.y = WY - p.y; p.vy = -Math.abs(p.vy); }
         if (p.y < -WY / 2) { p.y = -WY - p.y; p.vy = Math.abs(p.vy); }
-        if (rnd() < dt / st.tau) { var a = rnd() * 2 * Math.PI; p.vx = VTH * Math.cos(a); p.vy = VTH * Math.sin(a); p.fl = 0.25; }
+        if (rnd() < dt / st.tau) { var a = rnd() * 2 * Math.PI; p.vx = VTH * Math.cos(a); p.vy = VTH * Math.sin(a); p.fl = 0.12; }
         if (p.fl > 0) p.fl -= dt;
       }
     }
@@ -125,7 +125,7 @@ Sims.register('mj-drude-hall', {
       // 운반자
       for (var m = 0; m < parts.length; m++) {
         var p = parts[m];
-        if (p.fl > 0) { ctx.fillStyle = T.figAmber; ctx.beginPath(); ctx.arc(X(p.x), Y(p.y), 7, 0, 2 * Math.PI); ctx.fill(); }
+        if (p.fl > 0) { ctx.fillStyle = T.figAmber; ctx.beginPath(); ctx.arc(X(p.x), Y(p.y), 5, 0, 2 * Math.PI); ctx.fill(); }
         ctx.fillStyle = st.q < 0 ? T.figBlue : T.figRed;
         ctx.beginPath(); ctx.arc(X(p.x), Y(p.y), 3.2, 0, 2 * Math.PI); ctx.fill();
       }
@@ -162,7 +162,7 @@ Sims.register('mj-drude-hall', {
       ctx.fillText(name, A.x + 4, A.y + 14);
       ctx.fillStyle = T.figMuted; ctx.textAlign = 'right';
       ctx.fillText(num(ym, 1), A.x - 3, A.y + 10); ctx.fillText('0', A.x - 3, Y(0) + 4); ctx.fillText(num(-ym, 1), A.x - 3, A.y + A.h);
-      ctx.textAlign = 'center'; ctx.fillText('시간(최근 20τ₀) · 점선: 정상 상태 이론', A.x + A.w / 2, A.y + A.h + 15);
+      ctx.textAlign = 'center'; ctx.fillText('시간 → · 점선: 이론값', A.x + A.w / 2, A.y + A.h + 15);
     }
 
     function drawK(T, R) {
