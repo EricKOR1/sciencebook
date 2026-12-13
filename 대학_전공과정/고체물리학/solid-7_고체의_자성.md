@@ -377,7 +377,10 @@ $$
 이온의 모멘트가 서로 독립이면 자기화는 브릴루앙 함수로 주어진다. 유도는 열·통계물리학 3 ⑤에 있으므로 결과만 쓴다.
 
 $$
-M = ng_J\mu_\mathrm{B}J\,B_J(x), \quad x = \frac{g_J\mu_\mathrm{B}JB}{k_\mathrm{B}T}; \qquad \chi = \frac{C}{T},\quad C = \frac{\mu_0ng_J^2\mu_\mathrm{B}^2J(J+1)}{3k_\mathrm{B}}
+\begin{aligned}
+M &= ng_J\mu_\mathrm{B}J\,B_J(x), \quad x = \frac{g_J\mu_\mathrm{B}JB}{k_\mathrm{B}T} \\
+\chi &= \frac{C}{T}, \quad C = \frac{\mu_0ng_J^2\mu_\mathrm{B}^2J(J+1)}{3k_\mathrm{B}}
+\end{aligned}
 $$
 
 3d 이온에서는 ②에 따라 $J \to S$, $g_J \to g \approx 2$ 로 바꾼다. 이 단원에서 새로 할 일은 두 가지이다. 첫째, 이 식을 ⑦에서 **분자장 속에** 넣는다. 둘째, 실제 고체에서 측정한 $\chi(T)$ 를 '퀴리 몫 + 온도 무관 몫'으로 나누어 읽는다. 상자성 소금을 단열 소자 냉각의 냉매로 쓰는 것은 열·통계물리학 1·3 에서 보았다.
@@ -425,7 +428,10 @@ $\chi_\mathrm{P} + \chi_\text{란다우} = \tfrac23\chi_\mathrm{P} = 1.04\times1
 자기 쌍극자 상호작용으로는 강자성을 설명할 수 없었다(전자기학 5 예제 6). 해답은 스핀에 의존하지 않는 쿨롱 반발과 파울리 원리가 함께 만드는 효과에 있다. 두 원자에 하나씩 있는 전자(오비탈 $\phi_a$, $\phi_b$)를 생각하자. 전체 파동 함수는 반대칭이어야 하므로 스핀 단일항은 대칭 공간 함수, 삼중항은 반대칭 공간 함수와 짝을 이룬다.
 
 $$
-\Psi_\text{단일} = \frac{\phi_a(1)\phi_b(2) + \phi_b(1)\phi_a(2)}{\sqrt2}\chi_{S=0}, \qquad \Psi_\text{삼중} = \frac{\phi_a(1)\phi_b(2) - \phi_b(1)\phi_a(2)}{\sqrt2}\chi_{S=1}
+\begin{aligned}
+\Psi_\text{단일} &= \tfrac{1}{\sqrt2}\big[\phi_a(1)\phi_b(2) + \phi_b(1)\phi_a(2)\big]\chi_{S=0} \\
+\Psi_\text{삼중} &= \tfrac{1}{\sqrt2}\big[\phi_a(1)\phi_b(2) - \phi_b(1)\phi_a(2)\big]\chi_{S=1}
+\end{aligned}
 $$
 
 (오비탈의 겹침을 무시하는 근사). 쿨롱 반발 $V$ 의 기댓값은 양자역학 「동일 입자」 ⑤의 헬륨 계산과 똑같이 $E_\pm = E_0 + K_\text{직접} \pm K_\text{교환}$ 으로 갈린다($+$ 단일항, $-$ 삼중항). 교환 적분
@@ -441,7 +447,10 @@ $$
 두 준위를 스핀 연산자로 쓰면 $\hat{\mathbf S}_1\cdot\hat{\mathbf S}_2$ 가 삼중항에서 $+\tfrac14$, 단일항에서 $-\tfrac34$ 이므로(준비 운동 Q3)
 
 $$
-\hat H = \text{상수} - 2J_\mathrm{ex}\,\hat{\mathbf S}_1\cdot\hat{\mathbf S}_2, \qquad E_\text{단일} - E_\text{삼중} = 2J_\mathrm{ex}
+\begin{aligned}
+\hat H &= \text{상수} - 2J_\mathrm{ex}\,\hat{\mathbf S}_1\cdot\hat{\mathbf S}_2 \\
+E_\text{단일} - E_\text{삼중} &= 2J_\mathrm{ex}
+\end{aligned}
 $$
 
 로 두 준위를 정확히 재현한다. 위 근사에서는 $J_\mathrm{ex} = K_\text{교환}$ 이다. 해밀토니안에 스핀이 전혀 없는데도 에너지가 스핀의 상대 방향에 따라 달라지는 것, 이것이 **교환 상호작용**(exchange interaction)이다. 결정 전체로 일반화하면 **하이젠베르크 모형**(Heisenberg model)
@@ -634,7 +643,10 @@ $J_\mathrm{ex} < 0$ 이면 이웃 스핀이 반대로 서려 한다. 격자를 �
 각 부분 격자가 느끼는 분자장을 다른 부분 격자(계수 $\lambda_{AB} > 0$)와 같은 부분 격자(계수 $\lambda_{AA}$)에서 받는다고 하자. 반강자성 결합이므로 부호를 빼서 쓴다.
 
 $$
-\mathbf B_A = \mathbf B - \lambda_{AB}\mathbf M_B - \lambda_{AA}\mathbf M_A, \qquad \mathbf B_B = \mathbf B - \lambda_{AB}\mathbf M_A - \lambda_{AA}\mathbf M_B
+\begin{aligned}
+\mathbf B_A &= \mathbf B - \lambda_{AB}\mathbf M_B - \lambda_{AA}\mathbf M_A \\
+\mathbf B_B &= \mathbf B - \lambda_{AB}\mathbf M_A - \lambda_{AA}\mathbf M_B
+\end{aligned}
 $$
 
 각 부분 격자에는 이온이 절반씩 있으므로 퀴리 상수가 $C/2$ 이다. **높은 온도**에서 $M_{A,B} = (C/2\mu_0T)B_{A,B}$ 를 더하면 $M = M_A + M_B = (C/2\mu_0T)[2B - (\lambda_{AB} + \lambda_{AA})M]$, 곧
@@ -749,7 +761,10 @@ $$
 이다. 교환은 넓은 벽을(기울기를 작게), 이방성은 좁은 벽을(쉬운 축에서 벗어난 영역을 작게) 원한다. 수학 도구 9 의 오일러–라그랑주 방정식을 쓰면, 피적분 함수에 $x$ 가 드러나지 않으므로 첫째 적분 $A\theta'^2 - K_u\sin^2\theta = $ 상수가 있고, 벽에서 멀리 $\theta' \to 0$, $\sin\theta \to 0$ 이므로 상수는 0 이다.
 
 $$
-\frac{d\theta}{dx} = \sqrt{\frac{K_u}{A}}\sin\theta \quad\Rightarrow\quad \theta(x) = 2\arctan e^{x/\delta_0}, \qquad \delta_0 = \sqrt{\frac{A}{K_u}}
+\begin{aligned}
+&\frac{d\theta}{dx} = \sqrt{\frac{K_u}{A}}\sin\theta \\
+&\Rightarrow\ \theta(x) = 2\arctan e^{x/\delta_0}, \quad \delta_0 = \sqrt{\frac{A}{K_u}}
+\end{aligned}
 $$
 
 교환 몫과 이방성 몫이 모든 곳에서 같으므로 $\sigma_w = \int2K_u\sin^2\theta\,dx = \int_0^\pi2\sqrt{AK_u}\sin\theta\,d\theta$, 곧
@@ -920,7 +935,8 @@ $J_\mathrm{ex}/k_\mathrm{B} = 10\ \mathrm{K}$, $S = \tfrac12$, $a = 4.0\ \text{�
 
 $$
 \begin{aligned}
-n_\text{마그논} &= \int\frac{d^3k}{(2\pi)^3}\frac{1}{e^{Dk^2/k_\mathrm{B}T} - 1} = \frac{1}{4\pi^2}\left(\frac{k_\mathrm{B}T}{D}\right)^{3/2}\int_0^\infty\frac{x^{1/2}\,dx}{e^x - 1} \\
+n_\text{마그논} &= \int\frac{d^3k}{(2\pi)^3}\frac{1}{e^{Dk^2/k_\mathrm{B}T} - 1} \\
+&= \frac{1}{4\pi^2}\left(\frac{k_\mathrm{B}T}{D}\right)^{3/2}\int_0^\infty\frac{x^{1/2}\,dx}{e^x - 1} \\
 &= \zeta(\tfrac32)\left(\frac{k_\mathrm{B}T}{4\pi D}\right)^{3/2}
 \end{aligned}
 $$
@@ -928,7 +944,7 @@ $$
 이다($x = Dk^2/k_\mathrm{B}T$, 디딤돌 3 의 $\Gamma(3/2)\zeta(3/2)$, $\sqrt\pi/8\pi^2 = (4\pi)^{-3/2}$). 마그논 하나가 모멘트 $g\mu_\mathrm{B}$ 를 줄이므로 자기화는
 
 $$
-\boxed{\;\frac{M(0) - M(T)}{M(0)} = \frac{n_\text{마그논}}{nS} = \frac{\zeta(3/2)}{nS}\left(\frac{k_\mathrm{B}T}{4\pi D}\right)^{3/2} \propto T^{3/2}\;}
+\boxed{\begin{aligned} \frac{M(0) - M(T)}{M(0)} &= \frac{n_\text{마그논}}{nS} \\ &= \frac{\zeta(3/2)}{nS}\left(\frac{k_\mathrm{B}T}{4\pi D}\right)^{3/2} \propto T^{3/2} \end{aligned}}
 $$
 
 이다($n$: 스핀의 수 밀도). 이것이 **블로흐 $T^{3/2}$ 법칙**이다. 평균장의 지수 함수적 평평함(⑦)과 달리 저온에서도 자기화가 눈에 띄게 줄어드는데, 에너지가 거의 들지 않는 긴 파장 마그논이 있기 때문이다. 같은 방법으로 에너지 $U = \int\frac{d^3k}{(2\pi)^3}\frac{Dk^2}{e^{Dk^2/k_\mathrm{B}T} - 1}$ 를 계산해 미분하면 마그논 열용량
@@ -1096,7 +1112,6 @@ $$
 | 고급 고체물리(다체 이론) | 홀스타인–프리마코프 변환과 마그논 상호작용, 허버드 모형과 초교환, 란다우 반자성의 유도 |
 | 양자 자성 | 스핀 사슬의 베테 풀이, 홀데인 틈, 좌절 자석과 양자 스핀 액체 |
 | 스핀트로닉스·자기 공학 | 스핀 전달 토크, 스핀 홀 효과, 란다우–리프시츠–길버트 방정식, 스커미온 |
-| 자기 공명 | 펄스 NMR·ESR, 뮤온 스핀 회전, 다차원 분광 |
 
 ### 맛보기 ① 양자 스핀 사슬과 홀데인 틈
 
@@ -1113,7 +1128,6 @@ $$
 | 교환 | 두 전자 문제, 하이젠베르크 모형 | 허버드 모형에서 $J = -4t^2/U$ 유도, 이방적 교환, DM 상호작용 |
 | 질서 | 분자장, $\beta = 1/2$ | 재규격화군, 정확한 임계 지수, 양자 상전이 |
 | 들뜸 | 선형 스핀파, $T^{3/2}$ | 마그논 상호작용, 양자 요동, 분수 들뜸(스피논) |
-| 자구 | 블로흐 벽의 에너지 어림 | 미세 자기학 수치 모사, 자벽 동역학 |
 
 ---
 

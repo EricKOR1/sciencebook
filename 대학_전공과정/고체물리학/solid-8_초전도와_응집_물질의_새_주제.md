@@ -369,7 +369,7 @@ $$
 (2) 디딤돌 1 에서 $B(x) = B_0\cosh(x/\lambda_L)/\cosh(d/2\lambda_L)$. 가운데: $B_0/\cosh(1.25) = 0.53B_0$. 평균:
 
 $$
-\bar B = \frac{1}{d}\int_{-d/2}^{d/2}B\,dx = B_0\frac{2\lambda_L}{d}\tanh\frac{d}{2\lambda_L} = 0.68B_0
+\begin{aligned} \bar B &= \frac{1}{d}\int_{-d/2}^{d/2}B\,dx\\ &= B_0\frac{2\lambda_L}{d}\tanh\frac{d}{2\lambda_L} = 0.68B_0 \end{aligned}
 $$
 
 **점검** (1) 자유 전자 어림은 실측과 같은 크기이지만 조금 작다. 실제로는 유효 질량과, ⑦에서 볼 '쌍의 크기가 $\lambda_L$ 보다 큰' 비국소 효과 때문에 침투 깊이가 길어진다(알루미늄의 유효 침투 깊이는 약 50 nm). (2) 막이 $\lambda_L$ 의 2.5 배밖에 안 되면 장이 거의 절반 남는다. 박막 초전도 소자에서는 '완전 반자성'이 성립하지 않는다. $d \gg \lambda_L$ 이면 $\bar B \to (2\lambda_L/d)B_0 \to 0$ 이다.
@@ -511,13 +511,13 @@ $$
 이다($E$ 는 페르미 준위에서 잰 쌍의 에너지). 우변은 $\mathbf{k}$ 와 무관한 상수 $-VC$ 이므로 $g_\mathbf{k} = -VC/(E - 2\epsilon_\mathbf{k})$. 양변을 $\mathbf{k}$ 에 대해 더하면 $C$ 가 지워져
 
 $$
-1 = V\sum_\mathbf{k}\frac{1}{2\epsilon_\mathbf{k} - E} \approx N(0)V\int_0^{\hbar\omega_\mathrm{D}}\frac{d\epsilon}{2\epsilon - E}
+\begin{aligned} 1 &= V\sum_\mathbf{k}\frac{1}{2\epsilon_\mathbf{k} - E}\\ &\approx N(0)V\int_0^{\hbar\omega_\mathrm{D}}\frac{d\epsilon}{2\epsilon - E} \end{aligned}
 $$
 
 이다. $N(0)$ 은 한 스핀 방향의 페르미 준위 상태 밀도(단위 부피·단위 에너지당)로, 좁은 껍질 안에서 상수로 두었다. 적분하면 $1 = \tfrac12N(0)V\ln[(2\hbar\omega_\mathrm{D} - E)/(-E)]$, 곧
 
 $$
-E = -\frac{2\hbar\omega_\mathrm{D}}{e^{2/N(0)V} - 1} \approx -2\hbar\omega_\mathrm{D}\,e^{-2/N(0)V}\qquad(N(0)V \ll 1)
+\begin{aligned} E &= -\frac{2\hbar\omega_\mathrm{D}}{e^{2/N(0)V} - 1}\\ &\approx -2\hbar\omega_\mathrm{D}\,e^{-2/N(0)V}\quad(N(0)V \ll 1) \end{aligned}
 $$
 
 이다. $E < 0$ 이므로 **인력이 아무리 약해도 묶인 상태가 있다.** 3차원 진공에서 두 입자가 묶이려면 퍼텐셜이 어느 세기 이상이어야 했던 것(양자역학 「3차원 문제와 수소 원자」의 유한 구형 우물)과 다르다. 페르미 바다가 아래쪽 상태를 막아 문제가 사실상 상태 밀도가 일정한 2차원 문제처럼 되었기 때문이다.
@@ -663,7 +663,7 @@ $$
 두꺼운 초전도 고리(두께 $\gg \lambda_L$)를 생각하자. 고리 속 깊은 곳을 지나는 닫힌 경로 $C$ 위에서는 $\mathbf{J}_s = 0$ 이므로 $\hbar\nabla\theta = -2e\mathbf{A}$ 이다. 한 바퀴 적분하면
 
 $$
-\oint_C\mathbf{A}\cdot d\mathbf{l} = -\frac{\hbar}{2e}\oint_C\nabla\theta\cdot d\mathbf{l} = -\frac{\hbar}{2e}\,2\pi N
+\begin{aligned} \oint_C\mathbf{A}\cdot d\mathbf{l} &= -\frac{\hbar}{2e}\oint_C\nabla\theta\cdot d\mathbf{l}\\ &= -\frac{\hbar}{2e}\,2\pi N \end{aligned}
 $$
 
 이고, 좌변은 스토크스 정리로 고리를 지나는 선속 $\Phi$ 이다. 그러므로
@@ -684,7 +684,7 @@ $$
 
 **점검** 선속 양자는 지구 자기장이 마이크로미터 크기의 고리를 지나는 선속과 같은 크기이다. 그러니 실험에는 지구 자기장을 가리는 차폐가 필수였다. 한편 1 cm 고리에서는 $\Phi_0$ 가 지구 자기장 선속의 $10^{-7}$ 정도로 작아, ⑩의 SQUID 가 이 작은 단위로 장을 '센다'.
 
-<!-- 그림 요청: 선속 양자화 실험 자료의 개략도. 가로축 냉각할 때 걸어 준 장 B (μT, 0 ~ 100), 세로축 갇힌 선속 Φ/Φ₀ (0 ~ 4). 계단 모양 실선: 지름 약 13 μm 원통을 가정해 Φ₀ 마다 한 칸씩 오르는 계단(B ≈ 15, 46, 77 μT 근처에서 한 칸씩, 가로 폭 약 31 μT). 비교용으로 'Φ = BA' 직선(점선)과 '만약 단위가 h/e 라면' 계단(점선, 폭이 두 배). '개략도' 표시. -->
+<!-- 그림 요청: 선속 양자화 실험 자료의 개략도. 가로축 냉각할 때 걸어 준 장 B (μT, 0 ~ 60), 세로축 갇힌 선속 Φ/Φ₀ (0 ~ 4). 계단 모양 실선: 지름 13 μm 원통(BA = Φ₀ 가 되는 장 15.6 μT)을 가정해 가장 가까운 정수로 오르는 계단(B ≈ 8, 23, 39, 55 μT 에서 한 칸씩, 가로 폭 15.6 μT). 비교용으로 'Φ = BA' 직선(점선)과 '만약 단위가 h/e 라면' 계단(점선, 2Φ₀ 씩 오르고 B ≈ 16, 47 μT 에서 한 칸씩, 폭이 두 배). '개략도' 표시. -->
 
 #### ✔ 바로 확인
 
@@ -712,7 +712,7 @@ $$
 이다($\mu_{1,2}$ 는 양쪽에서 쌍의 에너지). 크기와 위상으로 나누어 허수부와 실수부를 맞추면, 위상차 $\varphi = \theta_2 - \theta_1$ 에 대해
 
 $$
-\dot n_1 = \frac{2K}{\hbar}\sqrt{n_1n_2}\,\sin\varphi,\qquad \dot\varphi = \frac{\mu_1 - \mu_2}{\hbar}
+\begin{aligned} \dot n_1 &= \frac{2K}{\hbar}\sqrt{n_1n_2}\,\sin\varphi,\\ \dot\varphi &= \frac{\mu_1 - \mu_2}{\hbar} \end{aligned}
 $$
 
 를 얻는다. 첫 식은 쌍이 한쪽에서 다른 쪽으로 넘어가는 전류이다(실제 회로에서는 전원이 밀도를 일정하게 유지한다). 전압 $V$ 가 걸리면 쌍 하나의 에너지 차는 $\lvert\mu_1 - \mu_2\rvert = 2eV$ 이다. 결과를 정리하면 **조지프슨 관계**이다(1962, **조지프슨**).
@@ -747,7 +747,7 @@ $$
 너비 $w$ 인 접합의 면에 나란하게 장 $B$ 를 걸면, 장은 절연막(두께 $t$)과 양쪽 초전도체로 $\lambda_L$ 씩 스며든 두께 $d = t + 2\lambda_L$ 을 지난다. 접합을 따라 $x$ 만큼 가면 그 사이를 지나는 선속 $Bdx$ 때문에 위상차가 $\varphi(x) = \varphi_0 + 2\pi Bdx/\Phi_0$ 로 고르게 돈다. 전체 전류는 $I = (I_c/w)\int_0^w\sin\varphi(x)\,dx$ 이고, $\varphi_0$ 를 바꾸며 최대를 찾으면 디딤돌 3 의 연속체 합 그대로
 
 $$
-I_\text{max}(\Phi) = I_c\left\lvert\frac{\sin(\pi\Phi/\Phi_0)}{\pi\Phi/\Phi_0}\right\rvert,\qquad \Phi = Bwd
+\begin{aligned} I_\text{max}(\Phi) &= I_c\left\lvert\frac{\sin(\pi\Phi/\Phi_0)}{\pi\Phi/\Phi_0}\right\rvert,\\ \Phi &= Bwd \end{aligned}
 $$
 
 이다. 광학 「회절」의 단일 슬릿 무늬와 똑같은 함수로, 접합을 지나는 선속이 $\Phi_0$ 의 정수배일 때마다 임계 전류가 0 이 된다. 1963 년 이 무늬의 관측이 조지프슨 효과의 확인이 되었다. 무늬의 0 점 간격에서 $d$, 곧 $\lambda_L$ 을 잴 수 있다(문제 14).
@@ -757,7 +757,7 @@ $$
 실제 접합은 정전 용량 $C$ 와 보통 전자의 저항 $R$ 이 나란히 붙은 회로로 볼 수 있다. 바이어스 전류 $I$ 가 세 갈래로 나뉘는 식 $I = C\dot V + V/R + I_c\sin\varphi$ 에 $V = (\hbar/2e)\dot\varphi$ 를 넣으면
 
 $$
-C\Big(\frac{\hbar}{2e}\Big)^2\ddot\varphi + \frac{1}{R}\Big(\frac{\hbar}{2e}\Big)^2\dot\varphi = -\frac{\partial U}{\partial\varphi},\qquad U(\varphi) = -E_J\cos\varphi - \frac{\hbar I}{2e}\varphi
+\begin{aligned} &C\Big(\frac{\hbar}{2e}\Big)^2\ddot\varphi + \frac{1}{R}\Big(\frac{\hbar}{2e}\Big)^2\dot\varphi = -\frac{\partial U}{\partial\varphi},\\ &U(\varphi) = -E_J\cos\varphi - \frac{\hbar I}{2e}\varphi \end{aligned}
 $$
 
 이다. 질량 $C(\hbar/2e)^2$ 인 공이 마찰을 받으며 **기울어진 빨래판** 퍼텐셜 위를 구르는 것과 같다. $I < I_c$ 이면 공은 골에 머물고($\dot\varphi = 0$, 전압 0), $I > I_c$ 이면 골이 사라져 공이 굴러 내려가며 평균 전압 $\langle V\rangle = (\hbar/2e)\langle\dot\varphi\rangle$ 이 생긴다. 골 바닥에서의 작은 진동이 **플라스마 진동**이고(문제 18), 이 진동을 양자화한 것이 초전도 큐비트의 출발점이다.
@@ -862,7 +862,7 @@ $$
 전자기학 「물질 속의 전기장」에서 입방 대칭 자리의 분자가 느끼는 **국소장**은 $\mathbf{E}_\text{loc} = \mathbf{E} + \mathbf{P}/3\varepsilon_0$ 이고, 여기서 **클라우지우스–모소티 관계**를 얻었다. $x = n\alpha/3\varepsilon_0$ ($n$ 은 분극 가능한 단위의 수 밀도, $\alpha$ 는 분극률)라 쓰면
 
 $$
-\frac{\varepsilon_r - 1}{\varepsilon_r + 2} = x\quad\Longrightarrow\quad \varepsilon_r = \frac{1 + 2x}{1 - x}
+\frac{\varepsilon_r - 1}{\varepsilon_r + 2} = x\ \Longrightarrow\ \varepsilon_r = \frac{1 + 2x}{1 - x}
 $$
 
 이다. $x \to 1$ 이면 $\varepsilon_r$ 이 발산한다. 쌍극자들이 만든 국소장이 다시 쌍극자를 키우는 **되먹임**이 스스로를 유지할 만큼 세져, 외부 장 없이도 분극이 생긴다는 뜻이다(**분극 파국**, polarization catastrophe). 이것이 강자성의 평균장 이론(「고체의 자성」)에서 교환장이 자기화를 스스로 유지하는 것과 같은 구조이다. $x = 1 - s$ 로 두고 $s$ 가 온도에 비례해 $s \propto (T - T_0)$ 라 하면
@@ -941,7 +941,7 @@ $$
 이다. $H$ 에 $y$ 가 없으므로 $\psi = e^{ik_yy}\phi(x)$ 로 두면 $p_y \to \hbar k_y$ 이고
 
 $$
-H\phi = \left[\frac{p_x^2}{2m^*} + \frac12m^*\omega_c^2(x - x_0)^2\right]\phi,\qquad x_0 = -\frac{\hbar k_y}{eB}
+\begin{aligned} H\phi &= \left[\frac{p_x^2}{2m^*} + \frac12m^*\omega_c^2(x - x_0)^2\right]\phi,\\ x_0 &= -\frac{\hbar k_y}{eB} \end{aligned}
 $$
 
 가 된다($\omega_c = eB/m^*$). 중심이 $x_0$ 로 옮겨진 조화 진동자(양자역학 「조화 진동자와 연산자 방법」)이므로
@@ -953,17 +953,17 @@ $$
 이다. 연속이던 2차원 상태가 간격 $\hbar\omega_c$ 의 **란다우 준위**(Landau level)로 모인다. 에너지는 $k_y$ 와 무관하므로 축퇴되어 있다. 크기 $L_x\times L_y$ 인 시료에서 $k_y = 2\pi j/L_y$ 이고 중심 $x_0$ 가 $0 \le x_0 \le L_x$ 에 있어야 하므로 상태 수는 $L_xL_y\,eB/h$, 곧
 
 $$
-\text{준위 하나의 축퇴(단위 넓이당, 한 스핀)} = \frac{eB}{h} = \frac{B}{\Phi_0'},\qquad \Phi_0' = \frac{h}{e}
+\frac{\text{준위 하나의 상태 수}}{\text{넓이}} = \frac{eB}{h} = \frac{B}{h/e}
 $$
 
-이다. 선속 양자 $h/e$ 하나마다 상태가 하나씩 있다(초전도의 $h/2e$ 와 운반자 전하가 다르다). 전자가 꽉 찬 준위의 수를 **채움 인자**(filling factor) $\nu = n_\mathrm{2D}h/eB$ 라 한다.
+이다(한 스핀 방향). 선속 양자 $h/e$ 하나마다 상태가 하나씩 있다(초전도의 $h/2e$ 와 운반자 전하가 다르다). 전자가 꽉 찬 준위의 수를 **채움 인자**(filling factor) $\nu = n_\mathrm{2D}h/eB$ 라 한다.
 
 #### 정수 양자 홀 효과
 
 1980 년 **폰 클리칭**(von Klitzing)은 실리콘 MOSFET 의 2차원 전자를 강한 자기장과 저온에 두고 홀 저항이 고전적인 직선 $B/n_\mathrm{2D}e$ 대신 평평한 **계단**을 이루며, 그 값이
 
 $$
-R_{xy} = \frac{h}{\nu e^2} = \frac{R_\mathrm{K}}{\nu},\qquad R_\mathrm{K} = \frac{h}{e^2} = 25\,812.807\ \Omega
+\begin{aligned} R_{xy} &= \frac{h}{\nu e^2} = \frac{R_\mathrm{K}}{\nu},\\ R_\mathrm{K} &= \frac{h}{e^2} = 25\,812.807\ \Omega \end{aligned}
 $$
 
 ($\nu$ 는 정수)로 시료의 모양·재료와 무관하게 $10^{-9}$ 이상의 정밀도로 같다는 것을 발견했다(**정수 양자 홀 효과**). 계단 위에서는 세로 저항 $R_{xx}$ 도 0 이 된다.
@@ -1015,7 +1015,7 @@ $\mathrm{GaAs}$ 2차원 전자 기체($m^* = 0.067m_e$, $n_\mathrm{2D} = 3.0\tim
 「에너지띠」에서 그래핀의 두 띠를 2×2 행렬 $\begin{pmatrix}\varepsilon_0 & -tf\\ -tf^* & \varepsilon_0\end{pmatrix}$ 로 얻고, 꼭짓점 K 에서 $f = 0$ 이 되어 두 띠가 만난다는 것을 보았다. K 로부터의 파수 $\mathbf{q}$ 로 $f(\mathbf{K} + \mathbf{q})$ 를 1차까지 전개하면 크기가 $(3a_\text{CC}/2)\lvert\mathbf{q}\rvert$ 이고, 축과 위상 인자를 알맞게 고르면 $-tf \approx (3ta_\text{CC}/2)(q_x - iq_y)$ 가 된다. $\varepsilon_0 = 0$ 으로 두면
 
 $$
-H_\mathbf{K} = \hbar v_\mathrm{F}\begin{pmatrix}0 & q_x - iq_y\\ q_x + iq_y & 0\end{pmatrix} = \hbar v_\mathrm{F}\,(\sigma_xq_x + \sigma_yq_y)
+\begin{aligned} H_\mathbf{K} &= \hbar v_\mathrm{F}\begin{pmatrix}0 & q_x - iq_y\\ q_x + iq_y & 0\end{pmatrix}\\ &= \hbar v_\mathrm{F}\,(\sigma_xq_x + \sigma_yq_y) \end{aligned}
 $$
 
 이다($v_\mathrm{F} = 3ta_\text{CC}/2\hbar \approx 1\times10^6\ \mathrm{m/s}$, $\sigma_{x,y}$ 는 파울리 행렬). 고유값은 $E = \pm\hbar v_\mathrm{F}\lvert\mathbf{q}\rvert$ 로 **디랙 원뿔**이다. 질량 없는 디랙 입자(중성미자를 닮은)의 방정식과 같은 꼴이며, 여기서 파울리 행렬은 진짜 스핀이 아니라 **부분 격자 A, B** 를 나타내는 '유사 스핀'이다. 고유 상태의 유사 스핀은 $\mathbf{q}$ 방향을 가리키므로, $\mathbf{q}$ 가 원을 한 바퀴 돌면 상태가 위상 $\pi$ 를 얻는다(**베리 위상** $\pi$). 그래서 뒤로 되튀는 산란이 억눌려 이동도가 크다.
@@ -1172,7 +1172,7 @@ $$
 **배경** BCS 이론의 유한 온도 틈 방정식은 (⑦의 결과를 쓰는 데 필요한 것만)
 
 $$
-\frac{1}{N(0)V} = \int_0^{\hbar\omega_\mathrm{D}}\frac{\tanh(E/2k_\mathrm{B}T)}{E}\,d\epsilon,\qquad E = \sqrt{\epsilon^2 + \Delta^2}
+\begin{aligned} \frac{1}{N(0)V} &= \int_0^{\hbar\omega_\mathrm{D}}\frac{\tanh(E/2k_\mathrm{B}T)}{E}\,d\epsilon,\\ E &= \sqrt{\epsilon^2 + \Delta^2} \end{aligned}
 $$
 
 이다. $T = 0$ 이면 $\tanh = 1$, $T = T_c$ 이면 $\Delta = 0$ 이다.
