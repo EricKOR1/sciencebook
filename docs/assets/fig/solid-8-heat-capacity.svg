@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" role="img" aria-labelledby="t-solid-8-heat-capacity d-solid-8-heat-capacity">
   <title id="t-solid-8-heat-capacity">그림 고체물리학 8-3 알루미늄의 전자 열용량(개략도)</title>
-  <desc id="d-solid-8-heat-capacity">(가) 정상 상태의 C_en = γT(점선, T &lt; T_c 쪽까지 연장)와 초전도 상태의 C_es. T_c 에서 γT_c 의 1.43 배만큼 뛰어 2.43γT_c 가 되고, 낮은 온도에서 지수 함수로 0 에 다가간다. (나) 같은 곡선을 ln(C_es/γT_c) 대 T_c/T 로 그리면 거의 직선이고 기울기는 약 −1.5 이다. 곡선은 BCS 약한 결합 이론으로 계산한 것으로, 알루미늄의 실측과 같은 모양의 개략도이다.</desc>
+  <desc id="d-solid-8-heat-capacity">(가) 정상 상태의 C_en = γT(점선, T &lt; T_c 쪽까지 연장)와 초전도 상태의 C_es. T_c 에서 γT_c 의 1.43 배만큼 뛰어 2.43γT_c 가 되고, 낮은 온도에서 지수 함수로 0 에 다가간다. (나) 같은 곡선을 ln(C_es/γT_c) 대 T_c/T 로 그리면 거의 직선이고, T_c/T = 2~4 의 기울기는 약 −1.4 이다(BCS 의 Δ(0) = 1.76k_BT_c 와 같은 크기). 곡선은 BCS 약한 결합 이론으로 계산한 것으로, 알루미늄의 실측과 같은 모양의 개략도이다.</desc>
   <style>
     .solid-8-heat-capacity-sink{fill:none;stroke:var(--fig-ink)}
     .solid-8-heat-capacity-fink{fill:var(--fig-ink);stroke:none}
@@ -122,7 +122,8 @@
   <line x1="497.0" y1="97.4" x2="627.0" y2="97.4" class="solid-8-heat-capacity-smuted" style="stroke-width:1;stroke-dasharray:3 3"/>
   <line x1="627.0" y1="97.4" x2="627.0" y2="191.5" class="solid-8-heat-capacity-smuted" style="stroke-width:1;stroke-dasharray:3 3"/>
   <text x="633.0" y="144.5" class="solid-8-heat-capacity-tink" style="font-size:13px" text-anchor="start">기울기</text>
-  <text x="633.0" y="161.5" class="solid-8-heat-capacity-tink" style="font-size:13px" text-anchor="start">약 −1.5</text>
-  <text x="536.0" y="253.6" class="solid-8-heat-capacity-tmuted" style="font-size:13px" text-anchor="middle">C<tspan dy="4" style="font-size:9px">es</tspan><tspan dy="-4">​</tspan> ∝ exp(−Δ/k<tspan dy="4" style="font-size:9px">B</tspan><tspan dy="-4">​</tspan>T), Δ ≈ 1.5k<tspan dy="4" style="font-size:9px">B</tspan><tspan dy="-4">​</tspan>T<tspan dy="4" style="font-size:9px">c</tspan><tspan dy="-4">​</tspan></text>
+  <text x="633.0" y="161.5" class="solid-8-heat-capacity-tink" style="font-size:13px" text-anchor="start">약 −1.4</text>
+  <text x="529.5" y="227.3" class="solid-8-heat-capacity-tmuted" style="font-size:13px" text-anchor="middle">C<tspan dy="4" style="font-size:9px">es</tspan><tspan dy="-4">​</tspan> ∝ exp(−Δ/k<tspan dy="4" style="font-size:9px">B</tspan><tspan dy="-4">​</tspan>T) 꼴</text>
+  <text x="529.5" y="245.3" class="solid-8-heat-capacity-tmuted" style="font-size:13px" text-anchor="middle">(BCS: Δ(0) = 1.76k<tspan dy="4" style="font-size:9px">B</tspan><tspan dy="-4">​</tspan>T<tspan dy="4" style="font-size:9px">c</tspan><tspan dy="-4">​</tspan>)</text>
   <text x="360.0" y="330.0" class="solid-8-heat-capacity-tmuted" style="font-size:13px" text-anchor="middle">BCS 약한 결합 이론으로 계산한 개략도(알루미늄의 실측과 같은 모양)</text>
 </svg>
