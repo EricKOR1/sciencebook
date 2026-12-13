@@ -1,0 +1,567 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 535" role="img" aria-labelledby="t-nucl-1-nuclide-chart d-nucl-1-nuclide-chart">
+  <title id="t-nucl-1-nuclide-chart">그림 핵·입자물리학 1-1 핵종 도표(개략)</title>
+  <desc id="d-nucl-1-nuclide-chart">가로축 중성자 수 N, 세로축 양성자 수 Z. 검은 칸은 안정 핵종 251개(정확한 목록), 색칠한 칸은 방사성 핵종이다(파랑 β⁻, 빨강 β⁺·전자 포획, 노랑 알파 붕괴). 방사성 핵종의 범위와 붕괴 방식의 경계, 물방울선은 반경험적 질량 공식으로 어림한 개략이며, 중성자 물방울선은 Z ≤ 10 에서만 실험으로 확인되었다. 안정선은 가벼운 핵에서 N = Z 를 따르다가 무거워질수록 중성자 쪽으로 휘어 ²⁰⁸Pb 에서 N/Z ≈ 1.54 가 된다.</desc>
+  <style>
+    .nucl-1-nuclide-chart-sink{fill:none;stroke:var(--fig-ink)}
+    .nucl-1-nuclide-chart-fink{fill:var(--fig-ink);stroke:none}
+    .nucl-1-nuclide-chart-tink{fill:var(--fig-ink)}
+    .nucl-1-nuclide-chart-smuted{fill:none;stroke:var(--fig-muted)}
+    .nucl-1-nuclide-chart-fmuted{fill:var(--fig-muted);stroke:none}
+    .nucl-1-nuclide-chart-tmuted{fill:var(--fig-muted)}
+    .nucl-1-nuclide-chart-sline{fill:none;stroke:var(--fig-line)}
+    .nucl-1-nuclide-chart-fline{fill:var(--fig-line);stroke:none}
+    .nucl-1-nuclide-chart-tline{fill:var(--fig-line)}
+    .nucl-1-nuclide-chart-sblue{fill:none;stroke:var(--fig-blue)}
+    .nucl-1-nuclide-chart-fblue{fill:var(--fig-blue);stroke:none}
+    .nucl-1-nuclide-chart-tblue{fill:var(--fig-blue)}
+    .nucl-1-nuclide-chart-sred{fill:none;stroke:var(--fig-red)}
+    .nucl-1-nuclide-chart-fred{fill:var(--fig-red);stroke:none}
+    .nucl-1-nuclide-chart-tred{fill:var(--fig-red)}
+    .nucl-1-nuclide-chart-sgreen{fill:none;stroke:var(--fig-green)}
+    .nucl-1-nuclide-chart-fgreen{fill:var(--fig-green);stroke:none}
+    .nucl-1-nuclide-chart-tgreen{fill:var(--fig-green)}
+    .nucl-1-nuclide-chart-samber{fill:none;stroke:var(--fig-amber)}
+    .nucl-1-nuclide-chart-famber{fill:var(--fig-amber);stroke:none}
+    .nucl-1-nuclide-chart-tamber{fill:var(--fig-amber)}
+    .nucl-1-nuclide-chart-sviolet{fill:none;stroke:var(--fig-violet)}
+    .nucl-1-nuclide-chart-fviolet{fill:var(--fig-violet);stroke:none}
+    .nucl-1-nuclide-chart-tviolet{fill:var(--fig-violet)}
+    .nucl-1-nuclide-chart-steal{fill:none;stroke:var(--fig-teal)}
+    .nucl-1-nuclide-chart-fteal{fill:var(--fig-teal);stroke:none}
+    .nucl-1-nuclide-chart-tteal{fill:var(--fig-teal)}
+    .nucl-1-nuclide-chart-saccent{fill:none;stroke:var(--fig-accent)}
+    .nucl-1-nuclide-chart-faccent{fill:var(--fig-accent);stroke:none}
+    .nucl-1-nuclide-chart-taccent{fill:var(--fig-accent)}
+    .nucl-1-nuclide-chart-spaper{fill:none;stroke:var(--fig-paper)}
+    .nucl-1-nuclide-chart-fpaper{fill:var(--fig-paper);stroke:none}
+    .nucl-1-nuclide-chart-tpaper{fill:var(--fig-paper)}
+    .nucl-1-nuclide-chart-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .nucl-1-nuclide-chart-fsred{fill:var(--fig-soft-red);stroke:none}
+    .nucl-1-nuclide-chart-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .nucl-1-nuclide-chart-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .nucl-1-nuclide-chart-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .nucl-1-nuclide-chart-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .nucl-1-nuclide-chart-fpaper{fill:var(--fig-paper)}
+    .nucl-1-nuclide-chart-fpanel{fill:var(--fig-panel)}
+    .nucl-1-nuclide-chart-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .nucl-1-nuclide-chart-it{font-style:italic}
+    .nucl-1-nuclide-chart-b{font-weight:600}
+  </style>
+  <rect x="69.58" y="397.42" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="73.37" y="393.62" width="15.16" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="80.94" y="389.83" width="15.16" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="73.37" y="386.04" width="7.58" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="84.73" y="386.04" width="18.94" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="77.16" y="382.25" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="88.52" y="382.25" width="30.31" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="80.94" y="378.46" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="92.31" y="378.46" width="34.10" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="84.73" y="374.66" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="96.10" y="374.66" width="30.31" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="84.73" y="370.87" width="7.58" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="103.68" y="370.87" width="22.73" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="88.52" y="367.08" width="11.37" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="103.68" y="367.08" width="45.47" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="92.31" y="363.29" width="7.58" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="111.25" y="363.29" width="45.47" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="96.10" y="359.50" width="11.37" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="111.25" y="359.50" width="11.37" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="99.89" y="355.70" width="7.58" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="118.83" y="355.70" width="11.37" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="99.89" y="351.91" width="15.16" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="118.83" y="351.91" width="18.94" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="103.68" y="348.12" width="11.37" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="126.41" y="348.12" width="15.16" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="107.47" y="344.33" width="15.16" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="126.41" y="344.33" width="22.73" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="111.25" y="340.53" width="11.37" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="133.99" y="340.53" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="141.57" y="340.53" width="15.16" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="115.04" y="336.74" width="15.16" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="133.99" y="336.74" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="141.57" y="336.74" width="18.94" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="118.83" y="332.95" width="11.37" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="133.99" y="332.95" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="141.57" y="332.95" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="149.14" y="332.95" width="18.94" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="122.62" y="329.16" width="15.16" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="141.57" y="329.16" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="149.14" y="329.16" width="26.52" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="126.41" y="325.37" width="11.37" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="141.57" y="325.37" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="156.72" y="325.37" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="164.30" y="325.37" width="15.16" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="130.20" y="321.57" width="22.73" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="156.72" y="321.57" width="30.31" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="133.99" y="317.78" width="18.94" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="171.88" y="317.78" width="22.73" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="137.78" y="313.99" width="30.31" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="171.88" y="313.99" width="26.52" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="141.57" y="310.20" width="18.94" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="164.30" y="310.20" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="179.45" y="310.20" width="26.52" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="145.35" y="306.41" width="30.31" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="179.45" y="306.41" width="34.10" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="149.14" y="302.61" width="18.94" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="171.88" y="302.61" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="187.03" y="302.61" width="34.10" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="152.93" y="298.82" width="30.31" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="187.03" y="298.82" width="37.89" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="156.72" y="295.03" width="18.94" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="179.45" y="295.03" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="194.61" y="295.03" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="202.19" y="295.03" width="30.31" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="160.51" y="291.24" width="30.31" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="194.61" y="291.24" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="202.19" y="291.24" width="37.89" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="164.30" y="287.45" width="26.52" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="194.61" y="287.45" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="209.76" y="287.45" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="217.34" y="287.45" width="30.31" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="168.09" y="283.65" width="37.89" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="209.76" y="283.65" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="217.34" y="283.65" width="34.10" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="171.88" y="279.86" width="34.10" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="209.76" y="279.86" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="224.92" y="279.86" width="34.10" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="179.45" y="276.07" width="37.89" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="217.34" y="276.07" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="224.92" y="276.07" width="41.68" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="183.24" y="272.28" width="30.31" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="217.34" y="272.28" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="232.50" y="272.28" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="240.07" y="272.28" width="34.10" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="187.03" y="268.49" width="41.68" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="232.50" y="268.49" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="240.07" y="268.49" width="41.68" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="190.82" y="264.69" width="37.89" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="232.50" y="264.69" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="247.65" y="264.69" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="255.23" y="264.69" width="30.31" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="194.61" y="260.90" width="45.47" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="240.07" y="260.90" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="247.65" y="260.90" width="45.47" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="198.40" y="257.11" width="37.89" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="240.07" y="257.11" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="255.23" y="257.11" width="45.47" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="205.98" y="253.32" width="45.47" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="255.23" y="253.32" width="53.04" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="209.76" y="249.52" width="41.68" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="262.81" y="249.52" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="270.39" y="249.52" width="45.47" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="213.55" y="245.73" width="45.47" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="262.81" y="245.73" width="60.62" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="217.34" y="241.94" width="34.10" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="255.23" y="241.94" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="277.96" y="241.94" width="53.04" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="224.92" y="238.15" width="49.25" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="274.17" y="238.15" width="64.41" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="228.71" y="234.36" width="30.31" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="262.81" y="234.36" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="285.54" y="234.36" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="293.12" y="234.36" width="49.25" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="232.50" y="230.56" width="49.25" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="285.54" y="230.56" width="64.41" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="240.07" y="226.77" width="34.10" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="277.96" y="226.77" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="293.12" y="226.77" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="300.70" y="226.77" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="308.27" y="226.77" width="49.25" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="243.86" y="222.98" width="45.47" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="293.12" y="222.98" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="300.70" y="222.98" width="64.41" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="247.65" y="219.19" width="34.10" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="285.54" y="219.19" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="293.12" y="219.19" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="308.27" y="219.19" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="315.85" y="219.19" width="56.83" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="255.23" y="215.40" width="49.25" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="308.27" y="215.40" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="312.06" y="215.40" width="68.20" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="259.02" y="211.60" width="37.89" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="300.70" y="211.60" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="331.01" y="211.60" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="338.58" y="211.60" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="346.16" y="211.60" width="41.68" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="262.81" y="207.81" width="60.62" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="323.43" y="207.81" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="331.01" y="207.81" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="338.58" y="207.81" width="56.83" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="270.39" y="204.02" width="49.25" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="323.43" y="204.02" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="346.16" y="204.02" width="56.83" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="274.17" y="200.23" width="60.62" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="334.80" y="200.23" width="7.58" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="346.16" y="200.23" width="64.41" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="277.96" y="196.44" width="56.83" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="338.58" y="196.44" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="361.32" y="196.44" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="368.89" y="196.44" width="49.25" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="285.54" y="192.64" width="60.62" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="346.16" y="192.64" width="11.37" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="361.32" y="192.64" width="64.41" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="289.33" y="188.85" width="60.62" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="353.74" y="188.85" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="376.47" y="188.85" width="56.83" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="296.91" y="185.06" width="64.41" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="361.32" y="185.06" width="11.37" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="376.47" y="185.06" width="64.41" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="300.70" y="181.27" width="56.83" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="361.32" y="181.27" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="368.89" y="181.27" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="376.47" y="181.27" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="384.05" y="181.27" width="64.41" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="308.27" y="177.48" width="64.41" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="376.47" y="177.48" width="79.57" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="312.06" y="173.68" width="60.62" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="380.26" y="173.68" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="391.63" y="173.68" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="399.20" y="173.68" width="64.41" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="319.64" y="169.89" width="64.41" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="384.05" y="169.89" width="87.14" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="323.43" y="166.10" width="49.25" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="376.47" y="166.10" width="15.16" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="399.20" y="166.10" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="406.78" y="166.10" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="414.36" y="166.10" width="64.41" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="331.01" y="162.31" width="68.20" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="399.20" y="162.31" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="406.78" y="162.31" width="79.57" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="334.80" y="158.51" width="68.20" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="421.94" y="158.51" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="429.52" y="158.51" width="64.41" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="342.37" y="154.72" width="68.20" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="410.57" y="154.72" width="7.58" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="421.94" y="154.72" width="79.57" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="346.16" y="150.93" width="56.83" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="406.78" y="150.93" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="414.36" y="150.93" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="437.09" y="150.93" width="71.99" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="353.74" y="147.14" width="71.99" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="425.73" y="147.14" width="7.58" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="437.09" y="147.14" width="79.57" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="357.53" y="143.35" width="60.62" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="421.94" y="143.35" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="429.52" y="143.35" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="444.67" y="143.35" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="452.25" y="143.35" width="71.99" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="365.11" y="139.55" width="71.99" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="437.09" y="139.55" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="444.67" y="139.55" width="87.14" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="372.68" y="135.76" width="60.62" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="437.09" y="135.76" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="459.83" y="135.76" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="467.40" y="135.76" width="71.99" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="376.47" y="131.97" width="75.78" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="452.25" y="131.97" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="459.83" y="131.97" width="87.14" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="384.05" y="128.18" width="71.99" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="474.98" y="128.18" width="79.57" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="387.84" y="124.39" width="7.58" height="3.79" class="nucl-1-nuclide-chart-famber" style="opacity:0.45"/>
+  <rect x="395.42" y="124.39" width="71.99" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="467.40" y="124.39" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="474.98" y="124.39" width="90.93" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="395.42" y="120.59" width="11.37" height="3.79" class="nucl-1-nuclide-chart-famber" style="opacity:0.45"/>
+  <rect x="406.78" y="120.59" width="64.41" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="482.56" y="120.59" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="490.14" y="120.59" width="83.35" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="402.99" y="116.80" width="15.16" height="3.79" class="nucl-1-nuclide-chart-famber" style="opacity:0.45"/>
+  <rect x="418.15" y="116.80" width="60.62" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="482.56" y="116.80" width="98.51" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="406.78" y="113.01" width="22.73" height="3.79" class="nucl-1-nuclide-chart-famber" style="opacity:0.45"/>
+  <rect x="429.52" y="113.01" width="41.68" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="474.98" y="113.01" width="7.58" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="497.71" y="113.01" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="505.29" y="113.01" width="83.35" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="414.36" y="109.22" width="22.73" height="3.79" class="nucl-1-nuclide-chart-famber" style="opacity:0.45"/>
+  <rect x="437.09" y="109.22" width="56.83" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="497.71" y="109.22" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="505.29" y="109.22" width="90.93" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="421.94" y="105.43" width="26.52" height="3.79" class="nucl-1-nuclide-chart-famber" style="opacity:0.45"/>
+  <rect x="448.46" y="105.43" width="45.47" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="497.71" y="105.43" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="512.87" y="105.43" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="520.45" y="105.43" width="83.35" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="429.52" y="101.63" width="30.31" height="3.79" class="nucl-1-nuclide-chart-famber" style="opacity:0.45"/>
+  <rect x="459.83" y="101.63" width="49.25" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="512.87" y="101.63" width="98.51" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="433.30" y="97.84" width="37.89" height="3.79" class="nucl-1-nuclide-chart-famber" style="opacity:0.45"/>
+  <rect x="471.19" y="97.84" width="30.31" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="505.29" y="97.84" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="528.02" y="97.84" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="535.60" y="97.84" width="83.35" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="440.88" y="94.05" width="41.68" height="3.79" class="nucl-1-nuclide-chart-famber" style="opacity:0.45"/>
+  <rect x="482.56" y="94.05" width="37.89" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="520.45" y="94.05" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="528.02" y="94.05" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="535.60" y="94.05" width="94.72" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="448.46" y="90.26" width="41.68" height="3.79" class="nucl-1-nuclide-chart-famber" style="opacity:0.45"/>
+  <rect x="490.14" y="90.26" width="34.10" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="528.02" y="90.26" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="543.18" y="90.26" width="94.72" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="452.25" y="86.47" width="49.25" height="3.79" class="nucl-1-nuclide-chart-famber" style="opacity:0.45"/>
+  <rect x="501.50" y="86.47" width="34.10" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="535.60" y="86.47" width="109.88" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="459.83" y="82.67" width="75.78" height="3.79" class="nucl-1-nuclide-chart-famber" style="opacity:0.45"/>
+  <rect x="535.60" y="82.67" width="7.58" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="543.18" y="82.67" width="109.88" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="467.40" y="78.88" width="79.57" height="3.79" class="nucl-1-nuclide-chart-famber" style="opacity:0.45"/>
+  <rect x="546.97" y="78.88" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fred" style="opacity:0.32"/>
+  <rect x="550.76" y="78.88" width="109.88" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="474.98" y="75.09" width="83.35" height="3.79" class="nucl-1-nuclide-chart-famber" style="opacity:0.45"/>
+  <rect x="558.34" y="75.09" width="109.88" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="482.56" y="71.30" width="87.14" height="3.79" class="nucl-1-nuclide-chart-famber" style="opacity:0.45"/>
+  <rect x="569.70" y="71.30" width="102.30" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="486.35" y="67.50" width="94.72" height="3.79" class="nucl-1-nuclide-chart-famber" style="opacity:0.45"/>
+  <rect x="581.07" y="67.50" width="90.93" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="493.93" y="63.71" width="98.51" height="3.79" class="nucl-1-nuclide-chart-famber" style="opacity:0.45"/>
+  <rect x="592.43" y="63.71" width="79.57" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="501.50" y="59.92" width="102.30" height="3.79" class="nucl-1-nuclide-chart-famber" style="opacity:0.45"/>
+  <rect x="603.80" y="59.92" width="68.20" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="509.08" y="56.13" width="102.30" height="3.79" class="nucl-1-nuclide-chart-famber" style="opacity:0.45"/>
+  <rect x="611.38" y="56.13" width="60.62" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="516.66" y="52.34" width="106.09" height="3.79" class="nucl-1-nuclide-chart-famber" style="opacity:0.45"/>
+  <rect x="622.75" y="52.34" width="49.25" height="3.79" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32"/>
+  <rect x="524.24" y="48.54" width="109.88" height="3.79" class="nucl-1-nuclide-chart-famber" style="opacity:0.45"/>
+  <rect x="531.81" y="44.75" width="109.88" height="3.79" class="nucl-1-nuclide-chart-famber" style="opacity:0.45"/>
+  <rect x="535.60" y="40.96" width="113.66" height="3.79" class="nucl-1-nuclide-chart-famber" style="opacity:0.45"/>
+  <rect x="543.18" y="37.17" width="113.66" height="3.79" class="nucl-1-nuclide-chart-famber" style="opacity:0.45"/>
+  <rect x="550.76" y="33.38" width="113.66" height="3.79" class="nucl-1-nuclide-chart-famber" style="opacity:0.45"/>
+  <rect x="558.34" y="29.58" width="113.66" height="3.79" class="nucl-1-nuclide-chart-famber" style="opacity:0.45"/>
+  <rect x="565.91" y="25.79" width="106.09" height="3.79" class="nucl-1-nuclide-chart-famber" style="opacity:0.45"/>
+  <rect x="573.49" y="22.00" width="98.51" height="3.79" class="nucl-1-nuclide-chart-famber" style="opacity:0.45"/>
+  <rect x="251.44" y="249.52" width="11.37" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="266.60" y="249.52" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="349.95" y="188.85" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="357.53" y="188.85" width="18.94" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="130.20" y="336.74" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="137.78" y="336.74" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="228.71" y="264.69" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="236.29" y="264.69" width="11.37" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="251.44" y="264.69" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="478.77" y="116.80" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="137.78" y="325.37" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="145.35" y="325.37" width="11.37" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="160.51" y="325.37" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="115.04" y="351.91" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="175.66" y="295.03" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="183.24" y="295.03" width="11.37" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="198.40" y="295.03" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="524.24" y="90.26" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="531.81" y="90.26" width="11.37" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="92.31" y="370.87" width="11.37" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="65.79" y="393.62" width="7.58" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="115.04" y="348.12" width="11.37" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="456.04" y="131.97" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="205.98" y="279.86" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="213.55" y="279.86" width="11.37" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="274.17" y="226.77" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="281.75" y="226.77" width="11.37" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="296.91" y="226.77" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="304.48" y="226.77" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="251.44" y="241.94" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="259.02" y="241.94" width="18.94" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="357.53" y="181.27" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="365.11" y="181.27" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="372.68" y="181.27" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="380.26" y="181.27" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="402.99" y="158.51" width="18.94" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="425.73" y="158.51" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="501.50" y="97.84" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="509.08" y="97.84" width="18.94" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="531.81" y="97.84" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="372.68" y="173.68" width="7.58" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="384.05" y="173.68" width="7.58" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="395.42" y="173.68" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="137.78" y="329.16" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="145.35" y="329.16" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="236.29" y="257.11" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="243.86" y="257.11" width="11.37" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="334.80" y="196.44" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="342.37" y="196.44" width="18.94" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="365.11" y="196.44" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="213.55" y="272.28" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="221.13" y="272.28" width="11.37" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="236.29" y="272.28" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="296.91" y="211.60" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="304.48" y="211.60" width="26.52" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="334.80" y="211.60" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="342.37" y="211.60" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="190.82" y="287.45" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="198.40" y="287.45" width="11.37" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="213.55" y="287.45" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="456.04" y="128.18" width="18.94" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="471.19" y="113.01" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="482.56" y="113.01" width="15.16" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="501.50" y="113.01" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="168.09" y="313.99" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="433.30" y="135.76" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="440.88" y="135.76" width="18.94" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="463.61" y="135.76" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="122.62" y="344.33" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="281.75" y="219.19" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="289.33" y="219.19" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="296.91" y="219.19" width="11.37" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="312.06" y="219.19" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="259.02" y="234.36" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="266.60" y="234.36" width="18.94" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="289.33" y="234.36" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="440.88" y="139.55" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="80.94" y="382.25" width="7.58" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="122.62" y="340.53" width="11.37" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="137.78" y="340.53" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="319.64" y="204.02" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="327.22" y="204.02" width="18.94" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="107.47" y="355.70" width="11.37" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="84.73" y="378.46" width="7.58" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="152.93" y="321.57" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="493.93" y="105.43" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="501.50" y="105.43" width="11.37" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="516.66" y="105.43" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="168.09" y="302.61" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="175.66" y="302.61" width="11.37" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="418.15" y="143.35" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="425.73" y="143.35" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="433.30" y="143.35" width="11.37" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="448.46" y="143.35" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="471.19" y="120.59" width="11.37" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="486.35" y="120.59" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="152.93" y="317.78" width="18.94" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="183.24" y="298.82" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="88.52" y="374.66" width="7.58" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="228.71" y="268.49" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="236.29" y="268.49" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="73.37" y="389.83" width="7.58" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="205.98" y="283.65" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="213.55" y="283.65" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="402.99" y="150.93" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="410.57" y="150.93" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="418.15" y="150.93" width="18.94" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="372.68" y="166.10" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="391.63" y="166.10" width="7.58" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="402.99" y="166.10" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="410.57" y="166.10" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="130.20" y="332.95" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="137.78" y="332.95" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="145.35" y="332.95" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="160.51" y="310.20" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="168.09" y="310.20" width="11.37" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="243.86" y="260.90" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="99.89" y="363.29" width="11.37" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="190.82" y="291.24" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="198.40" y="291.24" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="221.13" y="276.07" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="80.94" y="386.04" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="327.22" y="207.81" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="334.80" y="207.81" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="304.48" y="215.40" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="259.02" y="245.73" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="342.37" y="200.23" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="418.15" y="154.72" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="372.68" y="185.06" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="289.33" y="222.98" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="296.91" y="222.98" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="433.30" y="147.14" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="99.89" y="367.08" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="372.68" y="177.48" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="402.99" y="162.31" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="509.08" y="101.63" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="251.44" y="253.32" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="357.53" y="192.64" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="62.00" y="397.42" width="7.58" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="524.24" y="94.05" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="531.81" y="94.05" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="281.75" y="230.56" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="493.93" y="109.22" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="501.50" y="109.22" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="107.47" y="359.50" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="471.19" y="124.39" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <rect x="175.66" y="306.41" width="3.79" height="3.79" class="nucl-1-nuclide-chart-fink"/>
+  <line x1="62.0" y1="405.0" x2="672.0" y2="405.0" class="nucl-1-nuclide-chart-sink" style="stroke-width:1.3"/>
+  <line x1="62.0" y1="22.0" x2="62.0" y2="405.0" class="nucl-1-nuclide-chart-sink" style="stroke-width:1.3"/>
+  <line x1="63.9" y1="405.0" x2="63.9" y2="410.0" class="nucl-1-nuclide-chart-sink" style="stroke-width:1"/>
+  <text x="63.9" y="424.0" class="nucl-1-nuclide-chart-tink" style="font-size:13px" text-anchor="middle">0</text>
+  <line x1="139.7" y1="405.0" x2="139.7" y2="410.0" class="nucl-1-nuclide-chart-sink" style="stroke-width:1"/>
+  <text x="139.7" y="424.0" class="nucl-1-nuclide-chart-tink" style="font-size:13px" text-anchor="middle">20</text>
+  <line x1="215.4" y1="405.0" x2="215.4" y2="410.0" class="nucl-1-nuclide-chart-sink" style="stroke-width:1"/>
+  <text x="215.4" y="424.0" class="nucl-1-nuclide-chart-tink" style="font-size:13px" text-anchor="middle">40</text>
+  <line x1="291.2" y1="405.0" x2="291.2" y2="410.0" class="nucl-1-nuclide-chart-sink" style="stroke-width:1"/>
+  <text x="291.2" y="424.0" class="nucl-1-nuclide-chart-tink" style="font-size:13px" text-anchor="middle">60</text>
+  <line x1="367.0" y1="405.0" x2="367.0" y2="410.0" class="nucl-1-nuclide-chart-sink" style="stroke-width:1"/>
+  <text x="367.0" y="424.0" class="nucl-1-nuclide-chart-tink" style="font-size:13px" text-anchor="middle">80</text>
+  <line x1="442.8" y1="405.0" x2="442.8" y2="410.0" class="nucl-1-nuclide-chart-sink" style="stroke-width:1"/>
+  <text x="442.8" y="424.0" class="nucl-1-nuclide-chart-tink" style="font-size:13px" text-anchor="middle">100</text>
+  <line x1="518.6" y1="405.0" x2="518.6" y2="410.0" class="nucl-1-nuclide-chart-sink" style="stroke-width:1"/>
+  <text x="518.6" y="424.0" class="nucl-1-nuclide-chart-tink" style="font-size:13px" text-anchor="middle">120</text>
+  <line x1="594.3" y1="405.0" x2="594.3" y2="410.0" class="nucl-1-nuclide-chart-sink" style="stroke-width:1"/>
+  <text x="594.3" y="424.0" class="nucl-1-nuclide-chart-tink" style="font-size:13px" text-anchor="middle">140</text>
+  <line x1="670.1" y1="405.0" x2="670.1" y2="410.0" class="nucl-1-nuclide-chart-sink" style="stroke-width:1"/>
+  <text x="670.1" y="424.0" class="nucl-1-nuclide-chart-tink" style="font-size:13px" text-anchor="middle">160</text>
+  <line x1="57.0" y1="403.1" x2="62.0" y2="403.1" class="nucl-1-nuclide-chart-sink" style="stroke-width:1"/>
+  <text x="54.0" y="407.6" class="nucl-1-nuclide-chart-tink" style="font-size:13px" text-anchor="end">0</text>
+  <line x1="57.0" y1="327.3" x2="62.0" y2="327.3" class="nucl-1-nuclide-chart-sink" style="stroke-width:1"/>
+  <text x="54.0" y="331.8" class="nucl-1-nuclide-chart-tink" style="font-size:13px" text-anchor="end">20</text>
+  <line x1="57.0" y1="251.4" x2="62.0" y2="251.4" class="nucl-1-nuclide-chart-sink" style="stroke-width:1"/>
+  <text x="54.0" y="255.9" class="nucl-1-nuclide-chart-tink" style="font-size:13px" text-anchor="end">40</text>
+  <line x1="57.0" y1="175.6" x2="62.0" y2="175.6" class="nucl-1-nuclide-chart-sink" style="stroke-width:1"/>
+  <text x="54.0" y="180.1" class="nucl-1-nuclide-chart-tink" style="font-size:13px" text-anchor="end">60</text>
+  <line x1="57.0" y1="99.7" x2="62.0" y2="99.7" class="nucl-1-nuclide-chart-sink" style="stroke-width:1"/>
+  <text x="54.0" y="104.2" class="nucl-1-nuclide-chart-tink" style="font-size:13px" text-anchor="end">80</text>
+  <line x1="57.0" y1="23.9" x2="62.0" y2="23.9" class="nucl-1-nuclide-chart-sink" style="stroke-width:1"/>
+  <text x="54.0" y="28.4" class="nucl-1-nuclide-chart-tink" style="font-size:13px" text-anchor="end">100</text>
+  <text x="367.0" y="445.0" class="nucl-1-nuclide-chart-tink" style="font-size:15px" text-anchor="middle">중성자 수 N</text>
+  <text x="22.0" y="213.5" class="nucl-1-nuclide-chart-tink" style="font-size:15px" text-anchor="middle" transform="rotate(-90 22 213.5)">양성자 수 Z</text>
+  <line x1="71.5" y1="22.0" x2="71.5" y2="405.0" class="nucl-1-nuclide-chart-smuted" style="stroke-width:0.7;stroke-dasharray:1 3"/>
+  <line x1="62.0" y1="395.5" x2="672.0" y2="395.5" class="nucl-1-nuclide-chart-smuted" style="stroke-width:0.7;stroke-dasharray:1 3"/>
+  <line x1="94.2" y1="22.0" x2="94.2" y2="405.0" class="nucl-1-nuclide-chart-smuted" style="stroke-width:0.7;stroke-dasharray:1 3"/>
+  <line x1="62.0" y1="372.8" x2="672.0" y2="372.8" class="nucl-1-nuclide-chart-smuted" style="stroke-width:0.7;stroke-dasharray:1 3"/>
+  <line x1="139.7" y1="22.0" x2="139.7" y2="405.0" class="nucl-1-nuclide-chart-smuted" style="stroke-width:0.7;stroke-dasharray:1 3"/>
+  <line x1="62.0" y1="327.3" x2="672.0" y2="327.3" class="nucl-1-nuclide-chart-smuted" style="stroke-width:0.7;stroke-dasharray:1 3"/>
+  <line x1="170.0" y1="22.0" x2="170.0" y2="405.0" class="nucl-1-nuclide-chart-smuted" style="stroke-width:0.7;stroke-dasharray:1 3"/>
+  <line x1="62.0" y1="296.9" x2="672.0" y2="296.9" class="nucl-1-nuclide-chart-smuted" style="stroke-width:0.7;stroke-dasharray:1 3"/>
+  <line x1="253.3" y1="22.0" x2="253.3" y2="405.0" class="nucl-1-nuclide-chart-smuted" style="stroke-width:0.7;stroke-dasharray:1 3"/>
+  <line x1="62.0" y1="213.5" x2="672.0" y2="213.5" class="nucl-1-nuclide-chart-smuted" style="stroke-width:0.7;stroke-dasharray:1 3"/>
+  <line x1="374.6" y1="22.0" x2="374.6" y2="405.0" class="nucl-1-nuclide-chart-smuted" style="stroke-width:0.7;stroke-dasharray:1 3"/>
+  <line x1="62.0" y1="92.2" x2="672.0" y2="92.2" class="nucl-1-nuclide-chart-smuted" style="stroke-width:0.7;stroke-dasharray:1 3"/>
+  <line x1="541.3" y1="22.0" x2="541.3" y2="405.0" class="nucl-1-nuclide-chart-smuted" style="stroke-width:0.7;stroke-dasharray:1 3"/>
+  <text x="94.2" y="16.0" class="nucl-1-nuclide-chart-tmuted" style="font-size:12px" text-anchor="middle">8</text>
+  <text x="139.7" y="16.0" class="nucl-1-nuclide-chart-tmuted" style="font-size:12px" text-anchor="middle">20</text>
+  <text x="170.0" y="16.0" class="nucl-1-nuclide-chart-tmuted" style="font-size:12px" text-anchor="middle">28</text>
+  <text x="253.3" y="16.0" class="nucl-1-nuclide-chart-tmuted" style="font-size:12px" text-anchor="middle">50</text>
+  <text x="374.6" y="16.0" class="nucl-1-nuclide-chart-tmuted" style="font-size:12px" text-anchor="middle">82</text>
+  <text x="541.3" y="16.0" class="nucl-1-nuclide-chart-tmuted" style="font-size:12px" text-anchor="middle">126</text>
+  <text x="676.0" y="376.8" class="nucl-1-nuclide-chart-tmuted" style="font-size:12px" text-anchor="start">8</text>
+  <text x="676.0" y="331.3" class="nucl-1-nuclide-chart-tmuted" style="font-size:12px" text-anchor="start">20</text>
+  <text x="676.0" y="300.9" class="nucl-1-nuclide-chart-tmuted" style="font-size:12px" text-anchor="start">28</text>
+  <text x="676.0" y="217.5" class="nucl-1-nuclide-chart-tmuted" style="font-size:12px" text-anchor="start">50</text>
+  <text x="676.0" y="96.2" class="nucl-1-nuclide-chart-tmuted" style="font-size:12px" text-anchor="start">82</text>
+  <text x="676.0" y="26.0" class="nucl-1-nuclide-chart-tmuted" style="font-size:12px" text-anchor="start">마법수</text>
+  <line x1="63.9" y1="403.1" x2="442.8" y2="23.9" class="nucl-1-nuclide-chart-sink" style="stroke-width:1.2;stroke-dasharray:6 4"/>
+  <text x="276.1" y="137.7" class="nucl-1-nuclide-chart-tink nucl-1-nuclide-chart-halo" style="font-size:14px" text-anchor="end">N = Z</text>
+  <polyline points="72.1,391.7 80.3,380.4 89.0,369.0 104.9,350.0 115.1,338.6 125.8,327.3 137.0,315.9 148.7,304.5 160.8,293.1 173.5,281.8 200.1,259.0 228.5,236.3 258.7,213.5 290.5,190.7 324.0,168.0 359.1,145.2 402.1,118.7 440.8,95.9 481.0,73.2 522.8,50.4 573.7,23.9" class="nucl-1-nuclide-chart-sred" style="stroke-width:1.6;stroke-linejoin:round"/>
+  <polyline points="134.4,365.2 182.1,342.4 231.3,319.7 290.2,293.1 359.2,262.8 429.4,232.5 500.9,202.1 582.6,168.0 665.5,133.9" class="nucl-1-nuclide-chart-sblue" style="stroke-width:1.6;stroke-linejoin:round;stroke-dasharray:5 4"/>
+  <polyline points="73.4,401.2 73.4,397.4 88.5,397.4 88.5,393.6 96.1,393.6 96.1,389.8 103.7,389.8 103.7,386.0 118.8,386.0 118.8,382.2 126.4,382.2 126.4,378.5 126.4,378.5 126.4,374.7 126.4,374.7 126.4,370.9 149.1,370.9 149.1,367.1 156.7,367.1 156.7,363.3" class="nucl-1-nuclide-chart-sblue" style="stroke-width:1.8;stroke-linejoin:round"/>
+  <text x="116.9" y="236.3" class="nucl-1-nuclide-chart-tred nucl-1-nuclide-chart-halo" style="font-size:13px" text-anchor="start">양성자 물방울선(어림)</text>
+  <line x1="177.6" y1="245.7" x2="196.7" y2="256.1" class="nucl-1-nuclide-chart-sred" style="stroke-width:1.2"/>
+  <polygon points="202.0,259.0 194.4,258.3 197.3,253.0" class="nucl-1-nuclide-chart-fred"/>
+  <text x="276.0" y="315.3" class="nucl-1-nuclide-chart-tblue nucl-1-nuclide-chart-halo" style="font-size:13px" text-anchor="start">중성자 물방울선</text>
+  <text x="276.0" y="331.3" class="nucl-1-nuclide-chart-tblue nucl-1-nuclide-chart-halo" style="font-size:13px" text-anchor="start">(예측, 공식 어림)</text>
+  <circle cx="541.3" cy="92.2" r="5.0" class="nucl-1-nuclide-chart-fpaper" style="stroke:var(--fig-accent);stroke-width:1.8"/>
+  <text x="260.9" y="50.4" class="nucl-1-nuclide-chart-tink nucl-1-nuclide-chart-halo" style="font-size:14px" text-anchor="start"><tspan dy="-6" style="font-size:10px">208</tspan><tspan dy="6">​</tspan>Pb: N/Z = 126/82 ≈ 1.54</text>
+  <line x1="431.4" y1="56.1" x2="536.3" y2="90.2" class="nucl-1-nuclide-chart-saccent" style="stroke-width:1.1"/>
+  <line x1="194.8" y1="373.3" x2="164.7" y2="337.8" class="nucl-1-nuclide-chart-saccent" style="stroke-width:1.3"/>
+  <polygon points="160.8,333.3 167.6,336.7 163.1,340.5" class="nucl-1-nuclide-chart-faccent"/>
+  <text x="180.8" y="389.3" class="nucl-1-nuclide-chart-taccent nucl-1-nuclide-chart-halo" style="font-size:13px" text-anchor="start">여기서부터 N = Z 아래로 벗어남</text>
+  <rect x="70.0" y="456.0" width="14.0" height="14.0" rx="0" class="nucl-1-nuclide-chart-fink" style="stroke:var(--fig-line);stroke-width:0.8"/>
+  <text x="90.0" y="468.0" class="nucl-1-nuclide-chart-tink" style="font-size:14px" text-anchor="start">안정</text>
+  <rect x="136.0" y="456.0" width="14.0" height="14.0" rx="0" class="nucl-1-nuclide-chart-fblue" style="opacity:0.32;stroke:var(--fig-line);stroke-width:0.8"/>
+  <text x="156.0" y="468.0" class="nucl-1-nuclide-chart-tink" style="font-size:14px" text-anchor="start">β⁻ 붕괴</text>
+  <rect x="241.0" y="456.0" width="14.0" height="14.0" rx="0" class="nucl-1-nuclide-chart-fred" style="opacity:0.32;stroke:var(--fig-line);stroke-width:0.8"/>
+  <text x="261.0" y="468.0" class="nucl-1-nuclide-chart-tink" style="font-size:14px" text-anchor="start">β⁺·전자 포획</text>
+  <rect x="385.0" y="456.0" width="14.0" height="14.0" rx="0" class="nucl-1-nuclide-chart-famber" style="opacity:0.45;stroke:var(--fig-line);stroke-width:0.8"/>
+  <text x="405.0" y="468.0" class="nucl-1-nuclide-chart-tink" style="font-size:14px" text-anchor="start">알파 붕괴</text>
+  <line x1="490.0" y1="463.0" x2="516.0" y2="463.0" class="nucl-1-nuclide-chart-sink" style="stroke-width:1.2;stroke-dasharray:6 4"/>
+  <text x="522.0" y="468.0" class="nucl-1-nuclide-chart-tink" style="font-size:14px" text-anchor="start">N = Z</text>
+  <text x="70.0" y="493.0" class="nucl-1-nuclide-chart-tmuted" style="font-size:13px" text-anchor="start">안정 핵종 칸은 정확한 목록이고, 방사성 핵종의 범위·붕괴 방식 경계·물방울선은 공식으로 어림한 개략이다.</text>
+  <text x="70.0" y="511.0" class="nucl-1-nuclide-chart-tmuted" style="font-size:13px" text-anchor="start">중성자 물방울선은 네온(Z = 10)까지만 실험으로 확인(실선 계단), 그 너머는 예측(점선).</text>
+</svg>

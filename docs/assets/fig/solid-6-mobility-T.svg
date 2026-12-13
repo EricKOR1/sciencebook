@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" role="img" aria-labelledby="t-solid-6-mobility-T d-solid-6-mobility-T">
+  <title id="t-solid-6-mobility-T">그림 고체물리학 6-6 규소 전자 이동도의 온도 의존(모형)</title>
+  <desc id="d-solid-6-mobility-T">로그–로그 눈금. 점선은 격자 산란 μ_L = 1400 (T/300)^(−3/2) 과 불순물 산란 μ_I = 3000 (T/300)^(3/2)(10¹⁷/N_I)(N_I 세 값), 굵은 선은 매티슨 합 1/μ = 1/μ_L + 1/μ_I 이다. 도핑이 진할수록 최대(점)가 낮아지고 높은 온도로 옮겨 간다. 실측 격자 지수는 약 −2.4 로 더 가파르다.</desc>
+  <style>
+    .s6mu-sink{fill:none;stroke:var(--fig-ink)}
+    .s6mu-fink{fill:var(--fig-ink);stroke:none}
+    .s6mu-tink{fill:var(--fig-ink)}
+    .s6mu-smuted{fill:none;stroke:var(--fig-muted)}
+    .s6mu-fmuted{fill:var(--fig-muted);stroke:none}
+    .s6mu-tmuted{fill:var(--fig-muted)}
+    .s6mu-sline{fill:none;stroke:var(--fig-line)}
+    .s6mu-fline{fill:var(--fig-line);stroke:none}
+    .s6mu-tline{fill:var(--fig-line)}
+    .s6mu-sblue{fill:none;stroke:var(--fig-blue)}
+    .s6mu-fblue{fill:var(--fig-blue);stroke:none}
+    .s6mu-tblue{fill:var(--fig-blue)}
+    .s6mu-sred{fill:none;stroke:var(--fig-red)}
+    .s6mu-fred{fill:var(--fig-red);stroke:none}
+    .s6mu-tred{fill:var(--fig-red)}
+    .s6mu-sgreen{fill:none;stroke:var(--fig-green)}
+    .s6mu-fgreen{fill:var(--fig-green);stroke:none}
+    .s6mu-tgreen{fill:var(--fig-green)}
+    .s6mu-samber{fill:none;stroke:var(--fig-amber)}
+    .s6mu-famber{fill:var(--fig-amber);stroke:none}
+    .s6mu-tamber{fill:var(--fig-amber)}
+    .s6mu-sviolet{fill:none;stroke:var(--fig-violet)}
+    .s6mu-fviolet{fill:var(--fig-violet);stroke:none}
+    .s6mu-tviolet{fill:var(--fig-violet)}
+    .s6mu-steal{fill:none;stroke:var(--fig-teal)}
+    .s6mu-fteal{fill:var(--fig-teal);stroke:none}
+    .s6mu-tteal{fill:var(--fig-teal)}
+    .s6mu-saccent{fill:none;stroke:var(--fig-accent)}
+    .s6mu-faccent{fill:var(--fig-accent);stroke:none}
+    .s6mu-taccent{fill:var(--fig-accent)}
+    .s6mu-spaper{fill:none;stroke:var(--fig-paper)}
+    .s6mu-fpaper{fill:var(--fig-paper);stroke:none}
+    .s6mu-tpaper{fill:var(--fig-paper)}
+    .s6mu-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .s6mu-fsred{fill:var(--fig-soft-red);stroke:none}
+    .s6mu-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .s6mu-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .s6mu-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .s6mu-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .s6mu-fpaper{fill:var(--fig-paper)}
+    .s6mu-fpanel{fill:var(--fig-panel)}
+    .s6mu-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .s6mu-it{font-style:italic}
+    .s6mu-b{font-weight:600}
+  </style>
+  <line x1="90.0" y1="30.0" x2="90.0" y2="390.0" class="s6mu-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="190.6" y1="30.0" x2="190.6" y2="390.0" class="s6mu-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="327.1" y1="30.0" x2="327.1" y2="390.0" class="s6mu-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="463.6" y1="30.0" x2="463.6" y2="390.0" class="s6mu-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="543.5" y1="30.0" x2="543.5" y2="390.0" class="s6mu-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="680.0" y1="30.0" x2="680.0" y2="390.0" class="s6mu-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="90.0" y1="390.0" x2="680.0" y2="390.0" class="s6mu-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="90.0" y1="270.0" x2="680.0" y2="270.0" class="s6mu-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="90.0" y1="150.0" x2="680.0" y2="150.0" class="s6mu-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="90.0" y1="30.0" x2="680.0" y2="30.0" class="s6mu-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="90.0" y1="390.0" x2="680.0" y2="390.0" class="s6mu-sink" style="stroke-width:1.3"/>
+  <line x1="90.0" y1="30.0" x2="90.0" y2="390.0" class="s6mu-sink" style="stroke-width:1.3"/>
+  <line x1="90.0" y1="390.0" x2="90.0" y2="395.0" class="s6mu-sink" style="stroke-width:1"/>
+  <text x="90.0" y="409.0" class="s6mu-tink" style="font-size:13px" text-anchor="middle">30</text>
+  <line x1="190.6" y1="390.0" x2="190.6" y2="395.0" class="s6mu-sink" style="stroke-width:1"/>
+  <text x="190.6" y="409.0" class="s6mu-tink" style="font-size:13px" text-anchor="middle">50</text>
+  <line x1="327.1" y1="390.0" x2="327.1" y2="395.0" class="s6mu-sink" style="stroke-width:1"/>
+  <text x="327.1" y="409.0" class="s6mu-tink" style="font-size:13px" text-anchor="middle">100</text>
+  <line x1="463.6" y1="390.0" x2="463.6" y2="395.0" class="s6mu-sink" style="stroke-width:1"/>
+  <text x="463.6" y="409.0" class="s6mu-tink" style="font-size:13px" text-anchor="middle">200</text>
+  <line x1="543.5" y1="390.0" x2="543.5" y2="395.0" class="s6mu-sink" style="stroke-width:1"/>
+  <text x="543.5" y="409.0" class="s6mu-tink" style="font-size:13px" text-anchor="middle">300</text>
+  <line x1="680.0" y1="390.0" x2="680.0" y2="395.0" class="s6mu-sink" style="stroke-width:1"/>
+  <text x="680.0" y="409.0" class="s6mu-tink" style="font-size:13px" text-anchor="middle">600</text>
+  <line x1="85.0" y1="390.0" x2="90.0" y2="390.0" class="s6mu-sink" style="stroke-width:1"/>
+  <text x="82.0" y="394.5" class="s6mu-tink" style="font-size:13px" text-anchor="end">10²</text>
+  <line x1="85.0" y1="270.0" x2="90.0" y2="270.0" class="s6mu-sink" style="stroke-width:1"/>
+  <text x="82.0" y="274.5" class="s6mu-tink" style="font-size:13px" text-anchor="end">10³</text>
+  <line x1="85.0" y1="150.0" x2="90.0" y2="150.0" class="s6mu-sink" style="stroke-width:1"/>
+  <text x="82.0" y="154.5" class="s6mu-tink" style="font-size:13px" text-anchor="end">10⁴</text>
+  <line x1="85.0" y1="30.0" x2="90.0" y2="30.0" class="s6mu-sink" style="stroke-width:1"/>
+  <text x="82.0" y="34.5" class="s6mu-tink" style="font-size:13px" text-anchor="end">10⁵</text>
+  <text x="385.0" y="430.0" class="s6mu-tink" style="font-size:15px" text-anchor="middle">온도 T (K)</text>
+  <text x="26.0" y="210.0" class="s6mu-tink" style="font-size:15px" text-anchor="middle" transform="rotate(-90 26.0 210.0)">전자 이동도 μ (cm²/(V·s))</text>
+  <polyline points="90.0,72.5 680.0,306.7" class="s6mu-sink" style="stroke-width:1.4;stroke-linejoin:round;stroke-dasharray:6 4"/>
+  <polyline points="90.0,32.7 91.5,32.2 93.0,31.6 94.4,31.0 95.9,30.4" class="s6mu-sgreen" style="stroke-width:1.2;stroke-linejoin:round;stroke-dasharray:3 3"/>
+  <polyline points="90.0,92.4 104.8,94.8 121.1,98.1 138.8,102.3 156.5,107.0 175.8,112.7 196.5,119.3 218.6,126.8 243.8,135.8 297.0,155.7 369.5,183.7 680.0,306.7" class="s6mu-sgreen" style="stroke-width:2.8;stroke-linejoin:round"/>
+  <polyline points="90.0,272.7 680.0,38.6" class="s6mu-sblue" style="stroke-width:1.2;stroke-linejoin:round;stroke-dasharray:3 3"/>
+  <polyline points="90.0,273.9 141.8,254.6 183.2,240.2 200.9,234.4 218.6,229.1 234.9,224.5 251.2,220.4 266.0,217.1 280.8,214.3 294.1,212.2 307.4,210.6 320.7,209.4 334.0,208.8 347.3,208.8 360.6,209.2 373.9,210.2 387.2,211.7 400.5,213.7 413.8,216.1 428.6,219.3 443.4,222.9 459.7,227.3 475.9,232.0 493.7,237.6 512.9,244.1 555.8,259.3 609.0,279.4 680.0,307.0" class="s6mu-sblue" style="stroke-width:2.8;stroke-linejoin:round"/>
+  <circle cx="342.3" cy="208.7" r="4.5" class="s6mu-fblue" style="stroke:var(--fig-paper);stroke-width:1.2"/>
+  <polyline points="97.4,389.8 680.0,158.6" class="s6mu-sred" style="stroke-width:1.2;stroke-linejoin:round;stroke-dasharray:3 3"/>
+  <polyline points="97.4,389.9 183.2,356.2 242.3,333.4 289.6,315.8 328.1,302.3 362.1,291.4 378.3,286.6 393.1,282.7 407.9,279.1 421.2,276.2 434.5,273.8 446.4,272.0 459.7,270.4 473.0,269.4 486.3,268.8 498.1,268.8 509.9,269.1 523.3,270.1 536.6,271.5 549.9,273.4 563.2,275.8 578.0,278.9 592.8,282.4 607.5,286.3 623.8,291.1 641.6,296.6 680.0,309.6" class="s6mu-sred" style="stroke-width:2.8;stroke-linejoin:round"/>
+  <circle cx="493.5" cy="268.7" r="4.5" class="s6mu-fred" style="stroke:var(--fig-paper);stroke-width:1.2"/>
+  <text x="125.9" y="99.6" class="s6mu-tgreen s6mu-halo" style="font-size:14px" text-anchor="start">N<tspan dy="4" style="font-size:10px">I</tspan><tspan dy="-4">​</tspan> = 10¹⁴ cm⁻³</text>
+  <text x="359.7" y="320.4" class="s6mu-tblue s6mu-halo" style="font-size:14px" text-anchor="middle">N<tspan dy="4" style="font-size:10px">I</tspan><tspan dy="-4">​</tspan> = 10¹⁶</text>
+  <text x="507.6" y="371.5" class="s6mu-tred s6mu-halo" style="font-size:14px" text-anchor="middle">N<tspan dy="4" style="font-size:10px">I</tspan><tspan dy="-4">​</tspan> = 10¹⁷</text>
+  <text x="562.3" y="229.9" class="s6mu-tink s6mu-halo" style="font-size:14px" text-anchor="start">μ<tspan dy="4" style="font-size:10px">L</tspan><tspan dy="-4">​</tspan> ∝ T<tspan dy="-6" style="font-size:10px">−3/2</tspan><tspan dy="6">​</tspan></text>
+  <text x="156.3" y="268.4" class="s6mu-tblue s6mu-halo" style="font-size:14px" text-anchor="start">μ<tspan dy="4" style="font-size:10px">I</tspan><tspan dy="-4">​</tspan> ∝ T<tspan dy="-6" style="font-size:10px">3/2</tspan><tspan dy="6">​</tspan>/N<tspan dy="4" style="font-size:10px">I</tspan><tspan dy="-4">​</tspan></text>
+  <polyline points="507.6,168.6 644.1,168.6 644.1,222.8" class="s6mu-sink" style="stroke-width:1.2;stroke-linejoin:round"/>
+  <text x="649.1" y="200.7" class="s6mu-tink s6mu-halo" style="font-size:14px" text-anchor="start">−3/2</text>
+  <text x="575.8" y="184.6" class="s6mu-tink" style="font-size:12px" text-anchor="middle">×2</text>
+  <polyline points="146.7,342.2 283.2,342.2 283.2,288.1" class="s6mu-sblue" style="stroke-width:1.2;stroke-linejoin:round"/>
+  <text x="288.2" y="320.2" class="s6mu-tblue s6mu-halo" style="font-size:14px" text-anchor="start">+3/2</text>
+  <text x="214.9" y="336.2" class="s6mu-tblue" style="font-size:12px" text-anchor="middle">×2</text>
+  <text x="670.0" y="52.0" class="s6mu-tmuted" style="font-size:13px" text-anchor="end">모형 곡선 — 실측 격자 지수는 약 −2.4</text>
+  <text x="670.0" y="70.0" class="s6mu-tmuted" style="font-size:13px" text-anchor="end">점: 이동도 최대(μ_L = μ_I)</text>
+</svg>

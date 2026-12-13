@@ -1,0 +1,433 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t-solid-7-mno-neutron d-solid-7-mno-neutron">
+  <title id="t-solid-7-mno-neutron">그림 고체물리학 7-8 MnO 의 반강자성 구조와 분말 중성자 회절</title>
+  <desc id="d-solid-7-mno-neutron">왼쪽: MnO 의 Mn²⁺ 만 그린 면심 입방 격자 2×2×2 개. 가는 선은 화학 단위 세포(a = 4.445 Å) 하나, 굵은 선은 모서리 2a 의 자기 단위 세포이다. 같은 (111) 면의 Mn 모멘트는 모두 같은 방향(면 안의 [11−2] 방향)이고 이웃 (111) 면끼리 반대이다(파랑·빨강). 화살표는 자기 모멘트 방향이다. 오른쪽: 파장 1.50 Å 중성자의 분말 회절 무늬(세기는 정성적). 80 K (T_N 아래, 실선)에만 반정수 지수의 자기 봉우리가 2θ ≈ 16.8° (½ ½ ½) 와 32.5° (3/2 ½ ½) 에 있고, 화학 봉우리 (111) 34.0°, (200) 39.4° 는 293 K (점선)에도 있다. 293 K 의 낮은 각 완만한 배경은 상자성 산란이다.</desc>
+  <style>
+    .solid-7-mno-neutron-sink{fill:none;stroke:var(--fig-ink)}
+    .solid-7-mno-neutron-fink{fill:var(--fig-ink);stroke:none}
+    .solid-7-mno-neutron-tink{fill:var(--fig-ink)}
+    .solid-7-mno-neutron-smuted{fill:none;stroke:var(--fig-muted)}
+    .solid-7-mno-neutron-fmuted{fill:var(--fig-muted);stroke:none}
+    .solid-7-mno-neutron-tmuted{fill:var(--fig-muted)}
+    .solid-7-mno-neutron-sline{fill:none;stroke:var(--fig-line)}
+    .solid-7-mno-neutron-fline{fill:var(--fig-line);stroke:none}
+    .solid-7-mno-neutron-tline{fill:var(--fig-line)}
+    .solid-7-mno-neutron-sblue{fill:none;stroke:var(--fig-blue)}
+    .solid-7-mno-neutron-fblue{fill:var(--fig-blue);stroke:none}
+    .solid-7-mno-neutron-tblue{fill:var(--fig-blue)}
+    .solid-7-mno-neutron-sred{fill:none;stroke:var(--fig-red)}
+    .solid-7-mno-neutron-fred{fill:var(--fig-red);stroke:none}
+    .solid-7-mno-neutron-tred{fill:var(--fig-red)}
+    .solid-7-mno-neutron-sgreen{fill:none;stroke:var(--fig-green)}
+    .solid-7-mno-neutron-fgreen{fill:var(--fig-green);stroke:none}
+    .solid-7-mno-neutron-tgreen{fill:var(--fig-green)}
+    .solid-7-mno-neutron-samber{fill:none;stroke:var(--fig-amber)}
+    .solid-7-mno-neutron-famber{fill:var(--fig-amber);stroke:none}
+    .solid-7-mno-neutron-tamber{fill:var(--fig-amber)}
+    .solid-7-mno-neutron-sviolet{fill:none;stroke:var(--fig-violet)}
+    .solid-7-mno-neutron-fviolet{fill:var(--fig-violet);stroke:none}
+    .solid-7-mno-neutron-tviolet{fill:var(--fig-violet)}
+    .solid-7-mno-neutron-steal{fill:none;stroke:var(--fig-teal)}
+    .solid-7-mno-neutron-fteal{fill:var(--fig-teal);stroke:none}
+    .solid-7-mno-neutron-tteal{fill:var(--fig-teal)}
+    .solid-7-mno-neutron-saccent{fill:none;stroke:var(--fig-accent)}
+    .solid-7-mno-neutron-faccent{fill:var(--fig-accent);stroke:none}
+    .solid-7-mno-neutron-taccent{fill:var(--fig-accent)}
+    .solid-7-mno-neutron-spaper{fill:none;stroke:var(--fig-paper)}
+    .solid-7-mno-neutron-fpaper{fill:var(--fig-paper);stroke:none}
+    .solid-7-mno-neutron-tpaper{fill:var(--fig-paper)}
+    .solid-7-mno-neutron-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .solid-7-mno-neutron-fsred{fill:var(--fig-soft-red);stroke:none}
+    .solid-7-mno-neutron-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .solid-7-mno-neutron-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .solid-7-mno-neutron-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .solid-7-mno-neutron-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .solid-7-mno-neutron-fpaper{fill:var(--fig-paper)}
+    .solid-7-mno-neutron-fpanel{fill:var(--fig-panel)}
+    .solid-7-mno-neutron-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .solid-7-mno-neutron-it{font-style:italic}
+    .solid-7-mno-neutron-b{font-weight:600}
+  </style>
+  <line x1="165.0" y1="270.0" x2="165.0" y2="151.4" class="solid-7-mno-neutron-smuted" style="stroke-width:2.2;stroke-dasharray:3 3"/>
+  <line x1="165.0" y1="270.0" x2="280.0" y2="283.6" class="solid-7-mno-neutron-smuted" style="stroke-width:2.2;stroke-dasharray:3 3"/>
+  <line x1="165.0" y1="270.0" x2="118.5" y2="303.6" class="solid-7-mno-neutron-smuted" style="stroke-width:2.2;stroke-dasharray:3 3"/>
+  <line x1="165.0" y1="151.4" x2="280.0" y2="165.0" class="solid-7-mno-neutron-sink" style="stroke-width:2.2"/>
+  <line x1="165.0" y1="151.4" x2="118.5" y2="185.0" class="solid-7-mno-neutron-sink" style="stroke-width:2.2"/>
+  <line x1="280.0" y1="283.6" x2="280.0" y2="165.0" class="solid-7-mno-neutron-sink" style="stroke-width:2.2"/>
+  <line x1="280.0" y1="283.6" x2="233.5" y2="317.2" class="solid-7-mno-neutron-sink" style="stroke-width:2.2"/>
+  <line x1="280.0" y1="165.0" x2="233.5" y2="198.6" class="solid-7-mno-neutron-sink" style="stroke-width:2.2"/>
+  <line x1="118.5" y1="303.6" x2="118.5" y2="185.0" class="solid-7-mno-neutron-sink" style="stroke-width:2.2"/>
+  <line x1="118.5" y1="303.6" x2="233.5" y2="317.2" class="solid-7-mno-neutron-sink" style="stroke-width:2.2"/>
+  <line x1="118.5" y1="185.0" x2="233.5" y2="198.6" class="solid-7-mno-neutron-sink" style="stroke-width:2.2"/>
+  <line x1="233.5" y1="317.2" x2="233.5" y2="198.6" class="solid-7-mno-neutron-sink" style="stroke-width:2.2"/>
+  <line x1="165.0" y1="270.0" x2="165.0" y2="210.7" class="solid-7-mno-neutron-smuted" style="stroke-width:1.0;stroke-dasharray:3 3"/>
+  <line x1="165.0" y1="270.0" x2="222.5" y2="276.8" class="solid-7-mno-neutron-smuted" style="stroke-width:1.0;stroke-dasharray:3 3"/>
+  <line x1="165.0" y1="270.0" x2="141.8" y2="286.8" class="solid-7-mno-neutron-smuted" style="stroke-width:1.0;stroke-dasharray:3 3"/>
+  <line x1="165.0" y1="210.7" x2="222.5" y2="217.5" class="solid-7-mno-neutron-smuted" style="stroke-width:1.0"/>
+  <line x1="165.0" y1="210.7" x2="141.8" y2="227.5" class="solid-7-mno-neutron-smuted" style="stroke-width:1.0"/>
+  <line x1="222.5" y1="276.8" x2="222.5" y2="217.5" class="solid-7-mno-neutron-smuted" style="stroke-width:1.0"/>
+  <line x1="222.5" y1="276.8" x2="199.3" y2="293.6" class="solid-7-mno-neutron-smuted" style="stroke-width:1.0"/>
+  <line x1="222.5" y1="217.5" x2="199.3" y2="234.3" class="solid-7-mno-neutron-smuted" style="stroke-width:1.0"/>
+  <line x1="141.8" y1="286.8" x2="141.8" y2="227.5" class="solid-7-mno-neutron-smuted" style="stroke-width:1.0"/>
+  <line x1="141.8" y1="286.8" x2="199.3" y2="293.6" class="solid-7-mno-neutron-smuted" style="stroke-width:1.0"/>
+  <line x1="141.8" y1="227.5" x2="199.3" y2="234.3" class="solid-7-mno-neutron-smuted" style="stroke-width:1.0"/>
+  <line x1="199.3" y1="293.6" x2="199.3" y2="234.3" class="solid-7-mno-neutron-smuted" style="stroke-width:1.0"/>
+  <g style="opacity:0.45">
+  <circle cx="165.0" cy="270.0" r="4.2" class="solid-7-mno-neutron-fsblue" style="stroke:var(--fig-blue);stroke-width:1.1"/>
+  <line x1="162.6" y1="260.1" x2="166.1" y2="274.5" class="solid-7-mno-neutron-sblue" style="stroke-width:1.8"/>
+  <polygon points="167.4,279.9 162.7,274.3 169.0,272.8" class="solid-7-mno-neutron-fblue"/>
+  </g>
+  <g style="opacity:0.50">
+  <circle cx="165.0" cy="210.7" r="4.3" class="solid-7-mno-neutron-fsred" style="stroke:var(--fig-red);stroke-width:1.1"/>
+  <line x1="167.4" y1="220.6" x2="163.9" y2="206.2" class="solid-7-mno-neutron-sred" style="stroke-width:1.8"/>
+  <polygon points="162.6,200.8 167.3,206.4 161.0,207.9" class="solid-7-mno-neutron-fred"/>
+  </g>
+  <g style="opacity:0.51">
+  <circle cx="193.7" cy="243.7" r="4.3" class="solid-7-mno-neutron-fsred" style="stroke:var(--fig-red);stroke-width:1.1"/>
+  <line x1="196.1" y1="253.6" x2="192.7" y2="239.2" class="solid-7-mno-neutron-sred" style="stroke-width:1.8"/>
+  <polygon points="191.4,233.9 196.0,239.5 189.8,241.0" class="solid-7-mno-neutron-fred"/>
+  </g>
+  <g style="opacity:0.51">
+  <circle cx="222.5" cy="276.8" r="4.4" class="solid-7-mno-neutron-fsred" style="stroke:var(--fig-red);stroke-width:1.1"/>
+  <line x1="224.9" y1="286.7" x2="221.4" y2="272.3" class="solid-7-mno-neutron-sred" style="stroke-width:1.8"/>
+  <polygon points="220.1,266.9 224.7,272.5 218.5,274.0" class="solid-7-mno-neutron-fred"/>
+  </g>
+  <g style="opacity:0.55">
+  <circle cx="165.0" cy="151.4" r="4.4" class="solid-7-mno-neutron-fsblue" style="stroke:var(--fig-blue);stroke-width:1.1"/>
+  <line x1="162.6" y1="141.6" x2="166.1" y2="155.9" class="solid-7-mno-neutron-sblue" style="stroke-width:1.8"/>
+  <polygon points="167.4,161.3 162.7,155.7 169.0,154.2" class="solid-7-mno-neutron-fblue"/>
+  </g>
+  <g style="opacity:0.56">
+  <circle cx="153.4" cy="248.8" r="4.4" class="solid-7-mno-neutron-fsred" style="stroke:var(--fig-red);stroke-width:1.1"/>
+  <line x1="155.8" y1="258.6" x2="152.3" y2="244.2" class="solid-7-mno-neutron-sred" style="stroke-width:1.8"/>
+  <polygon points="151.0,238.9 155.6,244.5 149.4,246.0" class="solid-7-mno-neutron-fred"/>
+  </g>
+  <g style="opacity:0.56">
+  <circle cx="193.7" cy="184.5" r="4.5" class="solid-7-mno-neutron-fsblue" style="stroke:var(--fig-blue);stroke-width:1.1"/>
+  <line x1="191.4" y1="174.6" x2="194.8" y2="189.0" class="solid-7-mno-neutron-sblue" style="stroke-width:1.8"/>
+  <polygon points="196.1,194.3 191.5,188.8 197.7,187.3" class="solid-7-mno-neutron-fblue"/>
+  </g>
+  <g style="opacity:0.56">
+  <circle cx="182.1" cy="281.8" r="4.5" class="solid-7-mno-neutron-fsred" style="stroke:var(--fig-red);stroke-width:1.1"/>
+  <line x1="184.5" y1="291.7" x2="181.0" y2="277.3" class="solid-7-mno-neutron-sred" style="stroke-width:1.8"/>
+  <polygon points="179.8,271.9 184.4,277.5 178.2,279.0" class="solid-7-mno-neutron-fred"/>
+  </g>
+  <g style="opacity:0.57">
+  <circle cx="222.5" cy="217.5" r="4.5" class="solid-7-mno-neutron-fsblue" style="stroke:var(--fig-blue);stroke-width:1.1"/>
+  <line x1="220.1" y1="207.6" x2="223.6" y2="222.0" class="solid-7-mno-neutron-sblue" style="stroke-width:1.8"/>
+  <polygon points="224.9,227.4 220.2,221.8 226.5,220.3" class="solid-7-mno-neutron-fblue"/>
+  </g>
+  <g style="opacity:0.57">
+  <circle cx="251.2" cy="250.5" r="4.5" class="solid-7-mno-neutron-fsblue" style="stroke:var(--fig-blue);stroke-width:1.1"/>
+  <line x1="248.9" y1="240.7" x2="252.3" y2="255.1" class="solid-7-mno-neutron-sblue" style="stroke-width:1.8"/>
+  <polygon points="253.6,260.4 249.0,254.8 255.2,253.3" class="solid-7-mno-neutron-fblue"/>
+  </g>
+  <g style="opacity:0.58">
+  <circle cx="280.0" cy="283.6" r="4.5" class="solid-7-mno-neutron-fsblue" style="stroke:var(--fig-blue);stroke-width:1.1"/>
+  <line x1="277.6" y1="273.7" x2="281.1" y2="288.1" class="solid-7-mno-neutron-sblue" style="stroke-width:1.8"/>
+  <polygon points="282.3,293.4 277.7,287.9 283.9,286.4" class="solid-7-mno-neutron-fblue"/>
+  </g>
+  <g style="opacity:0.61">
+  <circle cx="153.4" cy="189.5" r="4.6" class="solid-7-mno-neutron-fsblue" style="stroke:var(--fig-blue);stroke-width:1.1"/>
+  <line x1="151.0" y1="179.6" x2="154.5" y2="194.0" class="solid-7-mno-neutron-sblue" style="stroke-width:1.8"/>
+  <polygon points="155.8,199.3 151.1,193.8 157.4,192.3" class="solid-7-mno-neutron-fblue"/>
+  </g>
+  <g style="opacity:0.61">
+  <circle cx="141.8" cy="286.8" r="4.6" class="solid-7-mno-neutron-fsred" style="stroke:var(--fig-red);stroke-width:1.1"/>
+  <line x1="144.2" y1="296.7" x2="140.7" y2="282.3" class="solid-7-mno-neutron-sred" style="stroke-width:1.8"/>
+  <polygon points="139.4,276.9 144.0,282.5 137.8,284.0" class="solid-7-mno-neutron-fred"/>
+  </g>
+  <g style="opacity:0.61">
+  <circle cx="182.1" cy="222.5" r="4.6" class="solid-7-mno-neutron-fsblue" style="stroke:var(--fig-blue);stroke-width:1.1"/>
+  <line x1="179.8" y1="212.6" x2="183.2" y2="227.0" class="solid-7-mno-neutron-sblue" style="stroke-width:1.8"/>
+  <polygon points="184.5,232.4 179.9,226.8 186.1,225.3" class="solid-7-mno-neutron-fblue"/>
+  </g>
+  <g style="opacity:0.62">
+  <circle cx="222.5" cy="158.2" r="4.6" class="solid-7-mno-neutron-fsred" style="stroke:var(--fig-red);stroke-width:1.1"/>
+  <line x1="224.9" y1="168.1" x2="221.4" y2="153.7" class="solid-7-mno-neutron-sred" style="stroke-width:1.8"/>
+  <polygon points="220.1,148.3 224.7,153.9 218.5,155.4" class="solid-7-mno-neutron-fred"/>
+  </g>
+  <g style="opacity:0.62">
+  <circle cx="210.9" cy="255.5" r="4.6" class="solid-7-mno-neutron-fsblue" style="stroke:var(--fig-blue);stroke-width:1.1"/>
+  <line x1="208.5" y1="245.7" x2="212.0" y2="260.1" class="solid-7-mno-neutron-sblue" style="stroke-width:1.8"/>
+  <polygon points="213.3,265.4 208.6,259.8 214.8,258.3" class="solid-7-mno-neutron-fblue"/>
+  </g>
+  <g style="opacity:0.62">
+  <circle cx="251.2" cy="191.2" r="4.6" class="solid-7-mno-neutron-fsred" style="stroke:var(--fig-red);stroke-width:1.1"/>
+  <line x1="253.6" y1="201.1" x2="250.1" y2="186.7" class="solid-7-mno-neutron-sred" style="stroke-width:1.8"/>
+  <polygon points="248.9,181.4 253.5,187.0 247.3,188.5" class="solid-7-mno-neutron-fred"/>
+  </g>
+  <g style="opacity:0.63">
+  <circle cx="239.6" cy="288.6" r="4.6" class="solid-7-mno-neutron-fsblue" style="stroke:var(--fig-blue);stroke-width:1.1"/>
+  <line x1="237.2" y1="278.7" x2="240.7" y2="293.1" class="solid-7-mno-neutron-sblue" style="stroke-width:1.8"/>
+  <polygon points="242.0,298.5 237.4,292.9 243.6,291.4" class="solid-7-mno-neutron-fblue"/>
+  </g>
+  <g style="opacity:0.63">
+  <circle cx="280.0" cy="224.3" r="4.6" class="solid-7-mno-neutron-fsred" style="stroke:var(--fig-red);stroke-width:1.1"/>
+  <line x1="282.3" y1="234.2" x2="278.9" y2="219.8" class="solid-7-mno-neutron-sred" style="stroke-width:1.8"/>
+  <polygon points="277.6,214.4 282.2,220.0 276.0,221.5" class="solid-7-mno-neutron-fred"/>
+  </g>
+  <g style="opacity:0.66">
+  <circle cx="141.8" cy="227.5" r="4.7" class="solid-7-mno-neutron-fsblue" style="stroke:var(--fig-blue);stroke-width:1.1"/>
+  <line x1="139.4" y1="217.6" x2="142.9" y2="232.0" class="solid-7-mno-neutron-sblue" style="stroke-width:1.8"/>
+  <polygon points="144.2,237.4 139.5,231.8 145.7,230.3" class="solid-7-mno-neutron-fblue"/>
+  </g>
+  <g style="opacity:0.67">
+  <circle cx="182.1" cy="163.2" r="4.7" class="solid-7-mno-neutron-fsred" style="stroke:var(--fig-red);stroke-width:1.1"/>
+  <line x1="184.5" y1="173.1" x2="181.0" y2="158.7" class="solid-7-mno-neutron-sred" style="stroke-width:1.8"/>
+  <polygon points="179.8,153.3 184.4,158.9 178.2,160.4" class="solid-7-mno-neutron-fred"/>
+  </g>
+  <g style="opacity:0.67">
+  <circle cx="170.5" cy="260.6" r="4.7" class="solid-7-mno-neutron-fsblue" style="stroke:var(--fig-blue);stroke-width:1.1"/>
+  <line x1="168.1" y1="250.7" x2="171.6" y2="265.1" class="solid-7-mno-neutron-sblue" style="stroke-width:1.8"/>
+  <polygon points="172.9,270.4 168.3,264.9 174.5,263.4" class="solid-7-mno-neutron-fblue"/>
+  </g>
+  <g style="opacity:0.67">
+  <circle cx="210.9" cy="196.3" r="4.7" class="solid-7-mno-neutron-fsred" style="stroke:var(--fig-red);stroke-width:1.1"/>
+  <line x1="213.3" y1="206.1" x2="209.8" y2="191.7" class="solid-7-mno-neutron-sred" style="stroke-width:1.8"/>
+  <polygon points="208.5,186.4 213.1,192.0 206.9,193.5" class="solid-7-mno-neutron-fred"/>
+  </g>
+  <g style="opacity:0.67">
+  <circle cx="199.3" cy="293.6" r="4.7" class="solid-7-mno-neutron-fsblue" style="stroke:var(--fig-blue);stroke-width:1.1"/>
+  <line x1="196.9" y1="283.7" x2="200.3" y2="298.1" class="solid-7-mno-neutron-sblue" style="stroke-width:1.8"/>
+  <polygon points="201.6,303.5 197.0,297.9 203.2,296.4" class="solid-7-mno-neutron-fblue"/>
+  </g>
+  <g style="opacity:0.68">
+  <circle cx="239.6" cy="229.3" r="4.7" class="solid-7-mno-neutron-fsred" style="stroke:var(--fig-red);stroke-width:1.1"/>
+  <line x1="242.0" y1="239.2" x2="238.5" y2="224.8" class="solid-7-mno-neutron-sred" style="stroke-width:1.8"/>
+  <polygon points="237.2,219.4 241.9,225.0 235.6,226.5" class="solid-7-mno-neutron-fred"/>
+  </g>
+  <g style="opacity:0.68">
+  <circle cx="280.0" cy="165.0" r="4.8" class="solid-7-mno-neutron-fsblue" style="stroke:var(--fig-blue);stroke-width:1.1"/>
+  <line x1="277.6" y1="155.1" x2="281.1" y2="169.5" class="solid-7-mno-neutron-sblue" style="stroke-width:1.8"/>
+  <polygon points="282.3,174.9 277.7,169.3 283.9,167.8" class="solid-7-mno-neutron-fblue"/>
+  </g>
+  <g style="opacity:0.68">
+  <circle cx="268.4" cy="262.3" r="4.8" class="solid-7-mno-neutron-fsred" style="stroke:var(--fig-red);stroke-width:1.1"/>
+  <line x1="270.7" y1="272.2" x2="267.3" y2="257.8" class="solid-7-mno-neutron-sred" style="stroke-width:1.8"/>
+  <polygon points="266.0,252.5 270.6,258.0 264.4,259.5" class="solid-7-mno-neutron-fred"/>
+  </g>
+  <g style="opacity:0.71">
+  <circle cx="141.8" cy="168.2" r="4.8" class="solid-7-mno-neutron-fsred" style="stroke:var(--fig-red);stroke-width:1.1"/>
+  <line x1="144.2" y1="178.1" x2="140.7" y2="163.7" class="solid-7-mno-neutron-sred" style="stroke-width:1.8"/>
+  <polygon points="139.4,158.4 144.0,163.9 137.8,165.4" class="solid-7-mno-neutron-fred"/>
+  </g>
+  <g style="opacity:0.71">
+  <circle cx="130.2" cy="265.6" r="4.8" class="solid-7-mno-neutron-fsblue" style="stroke:var(--fig-blue);stroke-width:1.1"/>
+  <line x1="127.8" y1="255.7" x2="131.3" y2="270.1" class="solid-7-mno-neutron-sblue" style="stroke-width:1.8"/>
+  <polygon points="132.5,275.4 127.9,269.9 134.1,268.4" class="solid-7-mno-neutron-fblue"/>
+  </g>
+  <g style="opacity:0.72">
+  <circle cx="170.5" cy="201.3" r="4.8" class="solid-7-mno-neutron-fsred" style="stroke:var(--fig-red);stroke-width:1.1"/>
+  <line x1="172.9" y1="211.1" x2="169.4" y2="196.7" class="solid-7-mno-neutron-sred" style="stroke-width:1.8"/>
+  <polygon points="168.1,191.4 172.8,197.0 166.6,198.5" class="solid-7-mno-neutron-fred"/>
+  </g>
+  <g style="opacity:0.72">
+  <circle cx="158.9" cy="298.6" r="4.8" class="solid-7-mno-neutron-fsblue" style="stroke:var(--fig-blue);stroke-width:1.1"/>
+  <line x1="156.5" y1="288.7" x2="160.0" y2="303.1" class="solid-7-mno-neutron-sblue" style="stroke-width:1.8"/>
+  <polygon points="161.3,308.5 156.6,302.9 162.9,301.4" class="solid-7-mno-neutron-fblue"/>
+  </g>
+  <g style="opacity:0.73">
+  <circle cx="199.3" cy="234.3" r="4.9" class="solid-7-mno-neutron-fsred" style="stroke:var(--fig-red);stroke-width:1.1"/>
+  <line x1="201.6" y1="244.2" x2="198.2" y2="229.8" class="solid-7-mno-neutron-sred" style="stroke-width:1.8"/>
+  <polygon points="196.9,224.4 201.5,230.0 195.3,231.5" class="solid-7-mno-neutron-fred"/>
+  </g>
+  <g style="opacity:0.73">
+  <circle cx="239.6" cy="170.0" r="4.9" class="solid-7-mno-neutron-fsblue" style="stroke:var(--fig-blue);stroke-width:1.1"/>
+  <line x1="237.2" y1="160.1" x2="240.7" y2="174.5" class="solid-7-mno-neutron-sblue" style="stroke-width:1.8"/>
+  <polygon points="242.0,179.9 237.4,174.3 243.6,172.8" class="solid-7-mno-neutron-fblue"/>
+  </g>
+  <g style="opacity:0.73">
+  <circle cx="228.0" cy="267.3" r="4.9" class="solid-7-mno-neutron-fsred" style="stroke:var(--fig-red);stroke-width:1.1"/>
+  <line x1="230.4" y1="277.2" x2="226.9" y2="262.8" class="solid-7-mno-neutron-sred" style="stroke-width:1.8"/>
+  <polygon points="225.6,257.5 230.3,263.0 224.0,264.5" class="solid-7-mno-neutron-fred"/>
+  </g>
+  <g style="opacity:0.74">
+  <circle cx="268.4" cy="203.0" r="4.9" class="solid-7-mno-neutron-fsblue" style="stroke:var(--fig-blue);stroke-width:1.1"/>
+  <line x1="266.0" y1="193.2" x2="269.4" y2="207.6" class="solid-7-mno-neutron-sblue" style="stroke-width:1.8"/>
+  <polygon points="270.7,212.9 266.1,207.3 272.3,205.8" class="solid-7-mno-neutron-fblue"/>
+  </g>
+  <g style="opacity:0.74">
+  <circle cx="256.7" cy="300.4" r="4.9" class="solid-7-mno-neutron-fsred" style="stroke:var(--fig-red);stroke-width:1.1"/>
+  <line x1="259.1" y1="310.3" x2="255.7" y2="295.9" class="solid-7-mno-neutron-sred" style="stroke-width:1.8"/>
+  <polygon points="254.4,290.5 259.0,296.1 252.8,297.6" class="solid-7-mno-neutron-fred"/>
+  </g>
+  <g style="opacity:0.77">
+  <circle cx="130.2" cy="206.3" r="4.9" class="solid-7-mno-neutron-fsred" style="stroke:var(--fig-red);stroke-width:1.1"/>
+  <line x1="132.5" y1="216.1" x2="129.1" y2="201.8" class="solid-7-mno-neutron-sred" style="stroke-width:1.8"/>
+  <polygon points="127.8,196.4 132.4,202.0 126.2,203.5" class="solid-7-mno-neutron-fred"/>
+  </g>
+  <g style="opacity:0.77">
+  <circle cx="118.5" cy="303.6" r="4.9" class="solid-7-mno-neutron-fsblue" style="stroke:var(--fig-blue);stroke-width:1.1"/>
+  <line x1="116.2" y1="293.7" x2="119.6" y2="308.1" class="solid-7-mno-neutron-sblue" style="stroke-width:1.8"/>
+  <polygon points="120.9,313.5 116.3,307.9 122.5,306.4" class="solid-7-mno-neutron-fblue"/>
+  </g>
+  <g style="opacity:0.77">
+  <circle cx="158.9" cy="239.3" r="5.0" class="solid-7-mno-neutron-fsred" style="stroke:var(--fig-red);stroke-width:1.1"/>
+  <line x1="161.3" y1="249.2" x2="157.8" y2="234.8" class="solid-7-mno-neutron-sred" style="stroke-width:1.8"/>
+  <polygon points="156.5,229.4 161.2,235.0 154.9,236.5" class="solid-7-mno-neutron-fred"/>
+  </g>
+  <g style="opacity:0.78">
+  <circle cx="199.3" cy="175.0" r="5.0" class="solid-7-mno-neutron-fsblue" style="stroke:var(--fig-blue);stroke-width:1.1"/>
+  <line x1="196.9" y1="165.1" x2="200.3" y2="179.5" class="solid-7-mno-neutron-sblue" style="stroke-width:1.8"/>
+  <polygon points="201.6,184.9 197.0,179.3 203.2,177.8" class="solid-7-mno-neutron-fblue"/>
+  </g>
+  <g style="opacity:0.78">
+  <circle cx="187.6" cy="272.4" r="5.0" class="solid-7-mno-neutron-fsred" style="stroke:var(--fig-red);stroke-width:1.1"/>
+  <line x1="190.0" y1="282.2" x2="186.6" y2="267.8" class="solid-7-mno-neutron-sred" style="stroke-width:1.8"/>
+  <polygon points="185.3,262.5 189.9,268.1 183.7,269.6" class="solid-7-mno-neutron-fred"/>
+  </g>
+  <g style="opacity:0.78">
+  <circle cx="228.0" cy="208.1" r="5.0" class="solid-7-mno-neutron-fsblue" style="stroke:var(--fig-blue);stroke-width:1.1"/>
+  <line x1="225.6" y1="198.2" x2="229.1" y2="212.6" class="solid-7-mno-neutron-sblue" style="stroke-width:1.8"/>
+  <polygon points="230.4,217.9 225.7,212.4 232.0,210.9" class="solid-7-mno-neutron-fblue"/>
+  </g>
+  <g style="opacity:0.78">
+  <circle cx="216.4" cy="305.4" r="5.0" class="solid-7-mno-neutron-fsred" style="stroke:var(--fig-red);stroke-width:1.1"/>
+  <line x1="218.8" y1="315.3" x2="215.3" y2="300.9" class="solid-7-mno-neutron-sred" style="stroke-width:1.8"/>
+  <polygon points="214.0,295.5 218.6,301.1 212.4,302.6" class="solid-7-mno-neutron-fred"/>
+  </g>
+  <g style="opacity:0.79">
+  <circle cx="256.7" cy="241.1" r="5.0" class="solid-7-mno-neutron-fsblue" style="stroke:var(--fig-blue);stroke-width:1.1"/>
+  <line x1="254.4" y1="231.2" x2="257.8" y2="245.6" class="solid-7-mno-neutron-sblue" style="stroke-width:1.8"/>
+  <polygon points="259.1,251.0 254.5,245.4 260.7,243.9" class="solid-7-mno-neutron-fblue"/>
+  </g>
+  <g style="opacity:0.82">
+  <circle cx="118.5" cy="244.3" r="5.1" class="solid-7-mno-neutron-fsred" style="stroke:var(--fig-red);stroke-width:1.1"/>
+  <line x1="120.9" y1="254.2" x2="117.5" y2="239.8" class="solid-7-mno-neutron-sred" style="stroke-width:1.8"/>
+  <polygon points="116.2,234.5 120.8,240.0 114.6,241.5" class="solid-7-mno-neutron-fred"/>
+  </g>
+  <g style="opacity:0.82">
+  <circle cx="158.9" cy="180.0" r="5.1" class="solid-7-mno-neutron-fsblue" style="stroke:var(--fig-blue);stroke-width:1.1"/>
+  <line x1="156.5" y1="170.2" x2="160.0" y2="184.5" class="solid-7-mno-neutron-sblue" style="stroke-width:1.8"/>
+  <polygon points="161.3,189.9 156.6,184.3 162.9,182.8" class="solid-7-mno-neutron-fblue"/>
+  </g>
+  <g style="opacity:0.83">
+  <circle cx="147.3" cy="277.4" r="5.1" class="solid-7-mno-neutron-fsred" style="stroke:var(--fig-red);stroke-width:1.1"/>
+  <line x1="149.7" y1="287.2" x2="146.2" y2="272.8" class="solid-7-mno-neutron-sred" style="stroke-width:1.8"/>
+  <polygon points="144.9,267.5 149.5,273.1 143.3,274.6" class="solid-7-mno-neutron-fred"/>
+  </g>
+  <g style="opacity:0.83">
+  <circle cx="187.6" cy="213.1" r="5.1" class="solid-7-mno-neutron-fsblue" style="stroke:var(--fig-blue);stroke-width:1.1"/>
+  <line x1="185.3" y1="203.2" x2="188.7" y2="217.6" class="solid-7-mno-neutron-sblue" style="stroke-width:1.8"/>
+  <polygon points="190.0,222.9 185.4,217.4 191.6,215.9" class="solid-7-mno-neutron-fblue"/>
+  </g>
+  <g style="opacity:0.83">
+  <circle cx="176.0" cy="310.4" r="5.1" class="solid-7-mno-neutron-fsred" style="stroke:var(--fig-red);stroke-width:1.1"/>
+  <line x1="178.4" y1="320.3" x2="174.9" y2="305.9" class="solid-7-mno-neutron-sred" style="stroke-width:1.8"/>
+  <polygon points="173.7,300.5 178.3,306.1 172.1,307.6" class="solid-7-mno-neutron-fred"/>
+  </g>
+  <g style="opacity:0.84">
+  <circle cx="216.4" cy="246.1" r="5.1" class="solid-7-mno-neutron-fsblue" style="stroke:var(--fig-blue);stroke-width:1.1"/>
+  <line x1="214.0" y1="236.2" x2="217.5" y2="250.6" class="solid-7-mno-neutron-sblue" style="stroke-width:1.8"/>
+  <polygon points="218.8,256.0 214.1,250.4 220.4,248.9" class="solid-7-mno-neutron-fblue"/>
+  </g>
+  <g style="opacity:0.84">
+  <circle cx="256.7" cy="181.8" r="5.1" class="solid-7-mno-neutron-fsred" style="stroke:var(--fig-red);stroke-width:1.1"/>
+  <line x1="259.1" y1="191.7" x2="255.7" y2="177.3" class="solid-7-mno-neutron-sred" style="stroke-width:1.8"/>
+  <polygon points="254.4,171.9 259.0,177.5 252.8,179.0" class="solid-7-mno-neutron-fred"/>
+  </g>
+  <g style="opacity:0.84">
+  <circle cx="245.1" cy="279.1" r="5.1" class="solid-7-mno-neutron-fsblue" style="stroke:var(--fig-blue);stroke-width:1.1"/>
+  <line x1="242.8" y1="269.3" x2="246.2" y2="283.7" class="solid-7-mno-neutron-sblue" style="stroke-width:1.8"/>
+  <polygon points="247.5,289.0 242.9,283.4 249.1,281.9" class="solid-7-mno-neutron-fblue"/>
+  </g>
+  <g style="opacity:0.87">
+  <circle cx="118.5" cy="185.0" r="5.2" class="solid-7-mno-neutron-fsblue" style="stroke:var(--fig-blue);stroke-width:1.1"/>
+  <line x1="116.2" y1="175.2" x2="119.6" y2="189.6" class="solid-7-mno-neutron-sblue" style="stroke-width:1.8"/>
+  <polygon points="120.9,194.9 116.3,189.3 122.5,187.8" class="solid-7-mno-neutron-fblue"/>
+  </g>
+  <g style="opacity:0.88">
+  <circle cx="147.3" cy="218.1" r="5.2" class="solid-7-mno-neutron-fsblue" style="stroke:var(--fig-blue);stroke-width:1.1"/>
+  <line x1="144.9" y1="208.2" x2="148.4" y2="222.6" class="solid-7-mno-neutron-sblue" style="stroke-width:1.8"/>
+  <polygon points="149.7,227.9 145.0,222.4 151.3,220.9" class="solid-7-mno-neutron-fblue"/>
+  </g>
+  <g style="opacity:0.88">
+  <circle cx="176.0" cy="251.1" r="5.2" class="solid-7-mno-neutron-fsblue" style="stroke:var(--fig-blue);stroke-width:1.1"/>
+  <line x1="173.7" y1="241.2" x2="177.1" y2="255.6" class="solid-7-mno-neutron-sblue" style="stroke-width:1.8"/>
+  <polygon points="178.4,261.0 173.8,255.4 180.0,253.9" class="solid-7-mno-neutron-fblue"/>
+  </g>
+  <g style="opacity:0.89">
+  <circle cx="216.4" cy="186.8" r="5.2" class="solid-7-mno-neutron-fsred" style="stroke:var(--fig-red);stroke-width:1.1"/>
+  <line x1="218.8" y1="196.7" x2="215.3" y2="182.3" class="solid-7-mno-neutron-sred" style="stroke-width:1.8"/>
+  <polygon points="214.0,176.9 218.6,182.5 212.4,184.0" class="solid-7-mno-neutron-fred"/>
+  </g>
+  <g style="opacity:0.89">
+  <circle cx="204.8" cy="284.2" r="5.2" class="solid-7-mno-neutron-fsblue" style="stroke:var(--fig-blue);stroke-width:1.1"/>
+  <line x1="202.4" y1="274.3" x2="205.9" y2="288.7" class="solid-7-mno-neutron-sblue" style="stroke-width:1.8"/>
+  <polygon points="207.2,294.0 202.5,288.5 208.7,287.0" class="solid-7-mno-neutron-fblue"/>
+  </g>
+  <g style="opacity:0.89">
+  <circle cx="245.1" cy="219.9" r="5.3" class="solid-7-mno-neutron-fsred" style="stroke:var(--fig-red);stroke-width:1.1"/>
+  <line x1="247.5" y1="229.7" x2="244.0" y2="215.3" class="solid-7-mno-neutron-sred" style="stroke-width:1.8"/>
+  <polygon points="242.8,210.0 247.4,215.6 241.2,217.1" class="solid-7-mno-neutron-fred"/>
+  </g>
+  <g style="opacity:0.90">
+  <circle cx="233.5" cy="317.2" r="5.3" class="solid-7-mno-neutron-fsblue" style="stroke:var(--fig-blue);stroke-width:1.1"/>
+  <line x1="231.1" y1="307.3" x2="234.6" y2="321.7" class="solid-7-mno-neutron-sblue" style="stroke-width:1.8"/>
+  <polygon points="235.9,327.1 231.3,321.5 237.5,320.0" class="solid-7-mno-neutron-fblue"/>
+  </g>
+  <g style="opacity:0.94">
+  <circle cx="176.0" cy="191.8" r="5.3" class="solid-7-mno-neutron-fsred" style="stroke:var(--fig-red);stroke-width:1.1"/>
+  <line x1="178.4" y1="201.7" x2="174.9" y2="187.3" class="solid-7-mno-neutron-sred" style="stroke-width:1.8"/>
+  <polygon points="173.7,182.0 178.3,187.5 172.1,189.0" class="solid-7-mno-neutron-fred"/>
+  </g>
+  <g style="opacity:0.94">
+  <circle cx="204.8" cy="224.9" r="5.4" class="solid-7-mno-neutron-fsred" style="stroke:var(--fig-red);stroke-width:1.1"/>
+  <line x1="207.2" y1="234.7" x2="203.7" y2="220.3" class="solid-7-mno-neutron-sred" style="stroke-width:1.8"/>
+  <polygon points="202.4,215.0 207.0,220.6 200.8,222.1" class="solid-7-mno-neutron-fred"/>
+  </g>
+  <g style="opacity:0.95">
+  <circle cx="233.5" cy="257.9" r="5.4" class="solid-7-mno-neutron-fsred" style="stroke:var(--fig-red);stroke-width:1.1"/>
+  <line x1="235.9" y1="267.8" x2="232.4" y2="253.4" class="solid-7-mno-neutron-sred" style="stroke-width:1.8"/>
+  <polygon points="231.1,248.0 235.8,253.6 229.6,255.1" class="solid-7-mno-neutron-fred"/>
+  </g>
+  <g style="opacity:1.00">
+  <circle cx="233.5" cy="198.6" r="5.5" class="solid-7-mno-neutron-fsblue" style="stroke:var(--fig-blue);stroke-width:1.1"/>
+  <line x1="231.1" y1="188.7" x2="234.6" y2="203.1" class="solid-7-mno-neutron-sblue" style="stroke-width:1.8"/>
+  <polygon points="235.9,208.5 231.3,202.9 237.5,201.4" class="solid-7-mno-neutron-fblue"/>
+  </g>
+  <text x="137.8" y="308.8" class="solid-7-mno-neutron-tmuted solid-7-mno-neutron-it" style="font-size:14px" text-anchor="middle">a</text>
+  <text x="122.5" y="325.6" class="solid-7-mno-neutron-tink solid-7-mno-neutron-it" style="font-size:14px" text-anchor="start">2a</text>
+  <text x="165.0" y="26.0" class="solid-7-mno-neutron-tink solid-7-mno-neutron-b" style="font-size:15px" text-anchor="middle">Mn²⁺ 의 모멘트 배열</text>
+  <text x="165.0" y="372.0" class="solid-7-mno-neutron-tink" style="font-size:13px" text-anchor="middle">파랑·빨강: (111) 면마다 번갈아 바뀌는 모멘트</text>
+  <text x="165.0" y="390.0" class="solid-7-mno-neutron-tmuted" style="font-size:12px" text-anchor="middle">(산소 이온은 생략)</text>
+  <line x1="400.0" y1="60.0" x2="400.0" y2="330.0" class="solid-7-mno-neutron-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="450.0" y1="60.0" x2="450.0" y2="330.0" class="solid-7-mno-neutron-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="500.0" y1="60.0" x2="500.0" y2="330.0" class="solid-7-mno-neutron-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="550.0" y1="60.0" x2="550.0" y2="330.0" class="solid-7-mno-neutron-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="600.0" y1="60.0" x2="600.0" y2="330.0" class="solid-7-mno-neutron-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="650.0" y1="60.0" x2="650.0" y2="330.0" class="solid-7-mno-neutron-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="700.0" y1="60.0" x2="700.0" y2="330.0" class="solid-7-mno-neutron-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="400.0" y1="330.0" x2="700.0" y2="330.0" class="solid-7-mno-neutron-sink" style="stroke-width:1.3"/>
+  <line x1="400.0" y1="60.0" x2="400.0" y2="330.0" class="solid-7-mno-neutron-sink" style="stroke-width:1.3"/>
+  <line x1="400.0" y1="330.0" x2="400.0" y2="335.0" class="solid-7-mno-neutron-sink" style="stroke-width:1"/>
+  <text x="400.0" y="349.0" class="solid-7-mno-neutron-tink" style="font-size:14px" text-anchor="middle">10</text>
+  <line x1="450.0" y1="330.0" x2="450.0" y2="335.0" class="solid-7-mno-neutron-sink" style="stroke-width:1"/>
+  <text x="450.0" y="349.0" class="solid-7-mno-neutron-tink" style="font-size:14px" text-anchor="middle">15</text>
+  <line x1="500.0" y1="330.0" x2="500.0" y2="335.0" class="solid-7-mno-neutron-sink" style="stroke-width:1"/>
+  <text x="500.0" y="349.0" class="solid-7-mno-neutron-tink" style="font-size:14px" text-anchor="middle">20</text>
+  <line x1="550.0" y1="330.0" x2="550.0" y2="335.0" class="solid-7-mno-neutron-sink" style="stroke-width:1"/>
+  <text x="550.0" y="349.0" class="solid-7-mno-neutron-tink" style="font-size:14px" text-anchor="middle">25</text>
+  <line x1="600.0" y1="330.0" x2="600.0" y2="335.0" class="solid-7-mno-neutron-sink" style="stroke-width:1"/>
+  <text x="600.0" y="349.0" class="solid-7-mno-neutron-tink" style="font-size:14px" text-anchor="middle">30</text>
+  <line x1="650.0" y1="330.0" x2="650.0" y2="335.0" class="solid-7-mno-neutron-sink" style="stroke-width:1"/>
+  <text x="650.0" y="349.0" class="solid-7-mno-neutron-tink" style="font-size:14px" text-anchor="middle">35</text>
+  <line x1="700.0" y1="330.0" x2="700.0" y2="335.0" class="solid-7-mno-neutron-sink" style="stroke-width:1"/>
+  <text x="700.0" y="349.0" class="solid-7-mno-neutron-tink" style="font-size:14px" text-anchor="middle">40</text>
+  <polyline points="400.0,299.5 412.2,299.7 424.4,300.2 437.2,301.1 450.6,302.4 474.2,305.2 535.3,313.7 553.3,315.9 570.5,317.6 590.3,319.3 610.9,320.5 626.4,321.2 628.0,321.1 629.2,320.7 630.0,319.9 630.8,318.3 632.0,313.2 633.0,304.4 633.8,293.2 635.4,256.8 638.2,170.6 639.0,154.6 639.4,150.0 639.8,148.0 640.0,148.1 640.2,148.8 640.6,152.2 641.4,166.3 644.4,257.6 645.8,290.4 646.6,302.7 647.4,310.9 648.2,316.0 649.2,319.5 649.8,320.6 650.6,321.4 652.6,322.0 680.0,322.5 682.4,322.5 683.8,322.1 685.0,321.1 685.8,319.7 686.6,317.0 687.4,312.7 688.8,298.9 690.0,279.7 692.8,223.9 693.6,213.8 694.0,211.1 694.4,210.0 694.8,210.7 695.2,213.1 696.0,222.6 698.8,278.1 700.0,297.8" class="solid-7-mno-neutron-smuted" style="stroke-width:1.8;stroke-linejoin:round;stroke-dasharray:5 3"/>
+  <polyline points="400.0,323.0 454.8,322.9 456.4,322.6 457.4,322.0 458.2,320.8 458.8,319.2 459.8,314.2 460.6,306.8 461.4,295.1 462.2,277.7 463.6,231.9 466.4,115.8 467.2,95.4 467.6,90.0 468.0,88.2 468.4,90.0 468.8,95.4 469.6,115.7 472.6,239.5 474.2,287.1 475.1,301.5 476.1,312.7 477.3,319.2 478.1,321.2 478.9,322.2 480.5,322.8 484.1,323.0 610.5,323.0 613.3,322.9 614.9,322.4 616.1,321.2 617.1,319.1 618.1,315.0 618.9,309.8 620.3,295.7 623.3,254.8 624.1,248.0 624.5,246.1 624.9,245.5 625.4,246.0 625.8,247.7 626.6,254.3 630.2,300.2 631.0,305.6 631.4,307.0 631.8,307.3 632.2,306.6 632.6,304.7 633.2,299.5 634.4,280.0 635.6,248.2 638.2,163.7 639.0,146.8 639.4,142.0 639.8,139.9 640.0,139.9 640.2,140.7 640.6,144.3 641.4,159.1 644.4,255.2 645.8,289.7 646.6,302.7 647.4,311.3 648.2,316.7 649.2,320.3 649.8,321.5 650.6,322.3 652.6,322.9 680.4,322.9 682.6,322.8 684.0,322.4 685.0,321.5 685.8,319.9 686.6,317.2 687.4,312.6 688.8,298.2 690.0,278.3 692.8,220.1 693.6,209.6 694.0,206.7 694.4,205.6 694.8,206.3 695.2,208.8 696.0,218.7 698.8,276.5 700.0,297.0" class="solid-7-mno-neutron-sblue" style="stroke-width:2.0;stroke-linejoin:round"/>
+  <text x="474.0" y="99.2" class="solid-7-mno-neutron-tblue solid-7-mno-neutron-halo" style="font-size:13px" text-anchor="start">자기 (½ ½ ½)</text>
+  <text x="474.0" y="116.2" class="solid-7-mno-neutron-tblue solid-7-mno-neutron-halo" style="font-size:13px" text-anchor="start">2θ ≈ 16.8°</text>
+  <text x="637.9" y="122.9" class="solid-7-mno-neutron-tink solid-7-mno-neutron-halo" style="font-size:13px" text-anchor="middle">화학 (111)</text>
+  <text x="637.9" y="138.9" class="solid-7-mno-neutron-tink solid-7-mno-neutron-halo" style="font-size:13px" text-anchor="middle">34.0°</text>
+  <text x="619.0" y="241.5" class="solid-7-mno-neutron-tblue solid-7-mno-neutron-halo" style="font-size:12px" text-anchor="end">자기</text>
+  <text x="619.0" y="256.5" class="solid-7-mno-neutron-tblue solid-7-mno-neutron-halo" style="font-size:12px" text-anchor="end">(3/2 ½ ½)</text>
+  <text x="694.4" y="204.6" class="solid-7-mno-neutron-tink solid-7-mno-neutron-halo" style="font-size:12px" text-anchor="middle">화학 (200)</text>
+  <line x1="415.0" y1="40.0" x2="440.0" y2="40.0" class="solid-7-mno-neutron-sblue" style="stroke-width:2.2"/>
+  <text x="445.0" y="45.0" class="solid-7-mno-neutron-tink" style="font-size:13px" text-anchor="start">80 K</text>
+  <line x1="500.0" y1="40.0" x2="525.0" y2="40.0" class="solid-7-mno-neutron-smuted" style="stroke-width:1.8;stroke-dasharray:5 3"/>
+  <text x="530.0" y="45.0" class="solid-7-mno-neutron-tink" style="font-size:13px" text-anchor="start">293 K</text>
+  <text x="565.0" y="45.0" class="solid-7-mno-neutron-tmuted" style="font-size:13px" text-anchor="start">(λ = 1.50 Å)</text>
+  <text x="550.0" y="368.0" class="solid-7-mno-neutron-tink" style="font-size:15px" text-anchor="middle">산란각 2θ (°)</text>
+  <text x="388.0" y="200.9" class="solid-7-mno-neutron-tink" style="font-size:14px" text-anchor="middle" transform="rotate(-90 388.0 200.9)">세기</text>
+</svg>

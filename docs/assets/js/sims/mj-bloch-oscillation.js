@@ -45,7 +45,7 @@
         var Tb = TB(st.E), nsub = Math.max(1, Math.ceil(dtTot / (Tb / 400))), dt = dtTot / nsub;
         if (isFinite(st.tau)) nsub = Math.max(nsub, Math.ceil(dtTot / (st.tau / 20))), dt = dtTot / nsub;
         for (var s = 0; s < nsub; s++) {
-          for (var i = 0; i < NE; i++) step(ens[i], st.E, dt, kReset(), i === 0 && !isFinite(st.tau) ? Infinity : st.tau, rnd);
+          for (var i = 0; i < NE; i++) step(ens[i], st.E, dt, kReset(), st.tau, rnd);
           tsim += dt;
         }
         var m = 0; for (i = 0; i < NE; i++) m += ens[i].x; m /= NE;
@@ -58,7 +58,7 @@
       var sE = api.slider({ id: 'mj-bloch-oscillation-e', label: '전기장 E', min: 0.2e6, max: 2.0e6, value: st.E,
         format: function (v) { return (v / 1e5).toFixed(1) + ' kV/cm'; }, onInput: function (v) { st.E = v; reset(); paint(); } });
       // τ: 0.02 ps ~ 20 ps (로그), 오른쪽 끝 = ∞
-      function pToTau(p) { return p >= 0.999 ? Infinity : Math.pow(10, -13.7 + p * 3) ; }
+      function pToTau(p) { return p >= 0.999 ? Infinity : Math.pow(10, -13.7 + p * 3); }
       function tauToP(t) { return isFinite(t) ? (Math.log10(t) + 13.7) / 3 : 1; }
       var sTau = api.slider({ id: 'mj-bloch-oscillation-tau', label: '산란 시간 τ', min: 0, max: 1, value: 1,
         format: function (p) { var t = pToTau(p); return isFinite(t) ? (t * 1e12).toFixed(t < 1e-12 ? 3 : 2) + ' ps' : '∞ (산란 없음)'; },
@@ -106,7 +106,7 @@
         var ex = X(ka), ey = Y(-Math.cos(ka));
         if (st.hole) {
           ctx.fillStyle = T.figBlue;
-          for (var j = 0; j < 24; j++) { var qk = ka + 2 * Math.PI * (j + 0.5) / 25; qk = ((qk + Math.PI) % (2 * Math.PI) + 2 * Math.PI) % (2 * Math.PI) - Math.PI; if (Math.abs(qk - ka) < 1e-6) continue; ctx.beginPath(); ctx.arc(X(qk), Y(-Math.cos(qk)), 4, 0, 7); ctx.fill(); }
+          for (var j = 0; j < 24; j++) { var qk = ka + 2 * Math.PI * (j + 1) / 25; qk = ((qk + Math.PI) % (2 * Math.PI) + 2 * Math.PI) % (2 * Math.PI) - Math.PI; if (Math.abs(qk - ka) < 1e-6) continue; ctx.beginPath(); ctx.arc(X(qk), Y(-Math.cos(qk)), 4, 0, 7); ctx.fill(); }
           var hm = !cpos;                         // 양공 질량 = −m_e*: 꼭대기(cos < 0)에서 양
           ctx.strokeStyle = hm ? T.figBlue : T.figRed; ctx.lineWidth = 2.5; ctx.fillStyle = T.figPaper;
           ctx.beginPath(); ctx.arc(ex, ey, 7, 0, 7); ctx.fill(); ctx.stroke();

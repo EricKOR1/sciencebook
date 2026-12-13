@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 760" role="img" aria-labelledby="t-solid-6-pn-equilibrium d-solid-6-pn-equilibrium">
+  <title id="t-solid-6-pn-equilibrium">그림 고체물리학 6-8 평형의 계단형 pn 접합 — 띠, 전하, 전기장, 전위</title>
+  <desc id="d-solid-6-pn-equilibrium">N_A : N_D = 1 : 2 인 계단형 접합(공핍 근사). 공핍층은 도핑이 연한 p 쪽으로 두 배 넓다(x_p = 2x_n). (1) 띠 그림: p 쪽 띠가 eV_bi 만큼 높고 E_F 는 평평하다. (2) 전하 밀도: −eN_A 와 +eN_D 두 직사각형의 넓이가 같다. (3) 전기장: 음의 삼각형으로 n 쪽에서 p 쪽(−x)을 향하며 접합면 x = 0 에서 크기가 최대(𝓔_max). (4) 전위: 두 포물선이 이어진 S 자, −x_p 의 0 에서 x_n 의 V_bi 로.</desc>
+  <style>
+    .s6pn-sink{fill:none;stroke:var(--fig-ink)}
+    .s6pn-fink{fill:var(--fig-ink);stroke:none}
+    .s6pn-tink{fill:var(--fig-ink)}
+    .s6pn-smuted{fill:none;stroke:var(--fig-muted)}
+    .s6pn-fmuted{fill:var(--fig-muted);stroke:none}
+    .s6pn-tmuted{fill:var(--fig-muted)}
+    .s6pn-sline{fill:none;stroke:var(--fig-line)}
+    .s6pn-fline{fill:var(--fig-line);stroke:none}
+    .s6pn-tline{fill:var(--fig-line)}
+    .s6pn-sblue{fill:none;stroke:var(--fig-blue)}
+    .s6pn-fblue{fill:var(--fig-blue);stroke:none}
+    .s6pn-tblue{fill:var(--fig-blue)}
+    .s6pn-sred{fill:none;stroke:var(--fig-red)}
+    .s6pn-fred{fill:var(--fig-red);stroke:none}
+    .s6pn-tred{fill:var(--fig-red)}
+    .s6pn-sgreen{fill:none;stroke:var(--fig-green)}
+    .s6pn-fgreen{fill:var(--fig-green);stroke:none}
+    .s6pn-tgreen{fill:var(--fig-green)}
+    .s6pn-samber{fill:none;stroke:var(--fig-amber)}
+    .s6pn-famber{fill:var(--fig-amber);stroke:none}
+    .s6pn-tamber{fill:var(--fig-amber)}
+    .s6pn-sviolet{fill:none;stroke:var(--fig-violet)}
+    .s6pn-fviolet{fill:var(--fig-violet);stroke:none}
+    .s6pn-tviolet{fill:var(--fig-violet)}
+    .s6pn-steal{fill:none;stroke:var(--fig-teal)}
+    .s6pn-fteal{fill:var(--fig-teal);stroke:none}
+    .s6pn-tteal{fill:var(--fig-teal)}
+    .s6pn-saccent{fill:none;stroke:var(--fig-accent)}
+    .s6pn-faccent{fill:var(--fig-accent);stroke:none}
+    .s6pn-taccent{fill:var(--fig-accent)}
+    .s6pn-spaper{fill:none;stroke:var(--fig-paper)}
+    .s6pn-fpaper{fill:var(--fig-paper);stroke:none}
+    .s6pn-tpaper{fill:var(--fig-paper)}
+    .s6pn-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .s6pn-fsred{fill:var(--fig-soft-red);stroke:none}
+    .s6pn-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .s6pn-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .s6pn-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .s6pn-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .s6pn-fpaper{fill:var(--fig-paper)}
+    .s6pn-fpanel{fill:var(--fig-panel)}
+    .s6pn-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .s6pn-it{font-style:italic}
+    .s6pn-b{font-weight:600}
+  </style>
+  <polyline points="100.0,50.8 275.2,50.8 290.1,51.5 304.6,53.1 320.6,55.9 337.1,60.0 353.2,65.1 369.2,71.3 385.3,78.7 401.8,87.5 416.6,96.4 437.8,110.3 450.0,117.2 458.6,121.2 466.8,124.4 475.0,127.1 483.7,129.2 495.0,131.1 506.0,131.7 680.0,132.1" class="s6pn-sblue" style="stroke-width:2.4;stroke-linejoin:round"/>
+  <polyline points="100.0,148.1 275.2,148.1 289.7,148.7 304.6,150.4 320.6,153.2 336.7,157.1 353.2,162.4 369.2,168.6 385.3,176.0 401.8,184.8 416.6,193.7 437.8,207.6 450.0,214.5 458.6,218.5 466.8,221.7 475.4,224.5 483.7,226.5 494.6,228.3 506.0,229.0 680.0,229.4" class="s6pn-sred" style="stroke-width:2.4;stroke-linejoin:round"/>
+  <polyline points="100.0,99.5 275.2,99.5 290.1,100.1 304.6,101.7 320.6,104.5 336.7,108.5 352.8,113.6 369.2,120.0 385.7,127.6 401.8,136.1 416.6,145.1 437.8,159.0 450.0,165.8 458.6,169.8 466.8,173.1 475.0,175.8 483.7,177.9 494.6,179.7 506.0,180.4 680.0,180.7" class="s6pn-smuted" style="stroke-width:1.3;stroke-linejoin:round;stroke-dasharray:5 4"/>
+  <polyline points="100.0,140.2 680.0,140.2" class="s6pn-sink" style="stroke-width:1.6;stroke-linejoin:round;stroke-dasharray:7 4"/>
+  <text x="103.9" y="43.8" class="s6pn-tblue" style="font-size:14px" text-anchor="start">E<tspan dy="4" style="font-size:10px">c</tspan><tspan dy="-4">​</tspan></text>
+  <text x="103.9" y="166.1" class="s6pn-tred" style="font-size:14px" text-anchor="start">E<tspan dy="4" style="font-size:10px">v</tspan><tspan dy="-4">​</tspan></text>
+  <text x="103.9" y="93.5" class="s6pn-tmuted" style="font-size:13px" text-anchor="start">E<tspan dy="4" style="font-size:9px">i</tspan><tspan dy="-4">​</tspan></text>
+  <text x="676.1" y="133.2" class="s6pn-tink" style="font-size:14px" text-anchor="end">E<tspan dy="4" style="font-size:10px">F</tspan><tspan dy="-4">​</tspan></text>
+  <circle cx="115.7" cy="142.1" r="4.0" class="s6pn-fpaper" style="stroke:var(--fig-red);stroke-width:1.3"/>
+  <circle cx="531.1" cy="138.1" r="3.6" class="s6pn-fblue" style="stroke:none"/>
+  <circle cx="140.8" cy="142.1" r="4.0" class="s6pn-fpaper" style="stroke:var(--fig-red);stroke-width:1.3"/>
+  <circle cx="554.6" cy="138.1" r="3.6" class="s6pn-fblue" style="stroke:none"/>
+  <circle cx="165.8" cy="142.1" r="4.0" class="s6pn-fpaper" style="stroke:var(--fig-red);stroke-width:1.3"/>
+  <circle cx="578.1" cy="138.1" r="3.6" class="s6pn-fblue" style="stroke:none"/>
+  <circle cx="190.9" cy="142.1" r="4.0" class="s6pn-fpaper" style="stroke:var(--fig-red);stroke-width:1.3"/>
+  <circle cx="601.6" cy="138.1" r="3.6" class="s6pn-fblue" style="stroke:none"/>
+  <circle cx="216.0" cy="142.1" r="4.0" class="s6pn-fpaper" style="stroke:var(--fig-red);stroke-width:1.3"/>
+  <circle cx="625.1" cy="138.1" r="3.6" class="s6pn-fblue" style="stroke:none"/>
+  <circle cx="241.1" cy="142.1" r="4.0" class="s6pn-fpaper" style="stroke:var(--fig-red);stroke-width:1.3"/>
+  <circle cx="648.6" cy="138.1" r="3.6" class="s6pn-fblue" style="stroke:none"/>
+  <line x1="460.5" y1="50.8" x2="660.4" y2="50.8" class="s6pn-smuted" style="stroke-width:0.9;stroke-dasharray:2 3"/>
+  <line x1="644.7" y1="91.4" x2="644.7" y2="125.1" class="s6pn-sink" style="stroke-width:1.3"/>
+  <polygon points="644.7,131.1 641.5,124.1 647.9,124.1" class="s6pn-fink"/>
+  <line x1="644.7" y1="91.4" x2="644.7" y2="57.8" class="s6pn-sink" style="stroke-width:1.3"/>
+  <polygon points="644.7,51.8 647.9,58.8 641.5,58.8" class="s6pn-fink"/>
+  <text x="638.7" y="96.4" class="s6pn-tink s6pn-halo" style="font-size:15px" text-anchor="end">eV<tspan dy="4" style="font-size:10px">bi</tspan><tspan dy="-4">​</tspan></text>
+  <text x="178.4" y="36.0" class="s6pn-tink" style="font-size:14px" text-anchor="middle">p 형 중성</text>
+  <text x="601.6" y="36.0" class="s6pn-tink" style="font-size:14px" text-anchor="middle">n 형 중성</text>
+  <text x="390.0" y="36.0" class="s6pn-tviolet" style="font-size:14px" text-anchor="middle">공핍층</text>
+  <line x1="468.4" y1="135.1" x2="351.0" y2="135.1" class="s6pn-sviolet" style="stroke-width:2.0"/>
+  <polygon points="343.0,135.1 352.0,130.9 352.0,139.3" class="s6pn-fviolet"/>
+  <text x="405.7" y="155.1" class="s6pn-tviolet s6pn-halo" style="font-size:13px" text-anchor="middle">𝓔 (n → p)</text>
+  <line x1="272.4" y1="44.0" x2="272.4" y2="700.0" class="s6pn-sviolet" style="stroke-width:0.9;stroke-dasharray:3 4"/>
+  <line x1="429.2" y1="44.0" x2="429.2" y2="700.0" class="s6pn-sink" style="stroke-width:0.9;stroke-dasharray:3 4"/>
+  <line x1="507.6" y1="44.0" x2="507.6" y2="700.0" class="s6pn-sviolet" style="stroke-width:0.9;stroke-dasharray:3 4"/>
+  <line x1="100.0" y1="353.1" x2="680.0" y2="353.1" class="s6pn-sink" style="stroke-width:1.0"/>
+  <polygon points="272.4,353.1 272.4,389.2 429.2,389.2 429.2,353.1" class="s6pn-fsred"/>
+  <polygon points="429.2,353.1 429.2,280.8 507.6,280.8 507.6,353.1" class="s6pn-fsblue"/>
+  <polyline points="100.0,353.1 272.4,353.1 272.8,389.2 428.8,389.2 429.6,280.8 507.2,280.8 507.6,353.1 680.0,353.1" class="s6pn-sink" style="stroke-width:2.0;stroke-linejoin:round"/>
+  <text x="350.8" y="407.2" class="s6pn-tred" style="font-size:14px" text-anchor="middle">−eN<tspan dy="4" style="font-size:10px">A</tspan><tspan dy="-4">​</tspan></text>
+  <text x="468.4" y="273.8" class="s6pn-tblue" style="font-size:14px" text-anchor="middle">+eN<tspan dy="4" style="font-size:10px">D</tspan><tspan dy="-4">​</tspan></text>
+  <text x="350.8" y="376.1" class="s6pn-tred" style="font-size:13px" text-anchor="middle">⊖ ⊖ ⊖</text>
+  <text x="468.4" y="321.9" class="s6pn-tblue" style="font-size:13px" text-anchor="middle">⊕ ⊕</text>
+  <text x="656.5" y="380.1" class="s6pn-tink" style="font-size:13px" text-anchor="end">두 넓이가 같다</text>
+  <text x="656.5" y="397.1" class="s6pn-tink" style="font-size:13px" text-anchor="end">N_A x_p = N_D x_n</text>
+  <text x="88.0" y="358.1" class="s6pn-tink" style="font-size:15px" text-anchor="end">ρ(x)</text>
+  <line x1="100.0" y1="454.8" x2="680.0" y2="454.8" class="s6pn-sink" style="stroke-width:1.0"/>
+  <polygon points="272.4,454.8 429.2,537.4 507.6,454.8" class="s6pn-fsviolet"/>
+  <polyline points="100.0,454.8 272.4,454.8 429.2,537.4 507.6,455.0 680.0,455.0" class="s6pn-sviolet" style="stroke-width:2.4;stroke-linejoin:round"/>
+  <text x="88.0" y="459.8" class="s6pn-tink" style="font-size:15px" text-anchor="end">𝓔(x)</text>
+  <line x1="429.2" y1="537.4" x2="459.2" y2="537.4" class="s6pn-smuted" style="stroke-width:0.8"/>
+  <text x="463.2" y="542.4" class="s6pn-tviolet" style="font-size:14px" text-anchor="start">−𝓔<tspan dy="4" style="font-size:10px">max</tspan><tspan dy="-4">​</tspan> (x = 0)</text>
+  <text x="123.5" y="508.6" class="s6pn-tviolet" style="font-size:13px" text-anchor="start">𝓔 &lt; 0 (−x 방향)</text>
+  <line x1="100.0" y1="687.4" x2="680.0" y2="687.4" class="s6pn-sink" style="stroke-width:1.0"/>
+  <polyline points="100.0,687.4 275.2,687.4 289.7,686.6 304.6,684.7 312.8,683.2 321.0,681.3 328.9,679.2 337.1,676.7 344.9,673.9 353.2,670.7 361.0,667.3 369.2,663.4 377.5,659.1 385.7,654.5 401.8,644.5 416.6,634.1 437.8,617.8 443.7,613.8 450.0,609.8 458.6,605.1 466.8,601.3 475.0,598.2 483.7,595.7 489.1,594.5 494.6,593.6 500.1,593.1 506.0,592.8 680.0,592.4" class="s6pn-sgreen" style="stroke-width:2.4;stroke-linejoin:round"/>
+  <text x="88.0" y="645.0" class="s6pn-tink" style="font-size:15px" text-anchor="end">φ(x)</text>
+  <text x="107.8" y="679.4" class="s6pn-tgreen" style="font-size:13px" text-anchor="start">0</text>
+  <text x="672.2" y="610.4" class="s6pn-tgreen" style="font-size:14px" text-anchor="end">V<tspan dy="4" style="font-size:10px">bi</tspan><tspan dy="-4">​</tspan></text>
+  <text x="272.4" y="722.0" class="s6pn-tink" style="font-size:14px" text-anchor="middle">−x<tspan dy="4" style="font-size:10px">p</tspan><tspan dy="-4">​</tspan></text>
+  <text x="429.2" y="722.0" class="s6pn-tink" style="font-size:14px" text-anchor="middle">0</text>
+  <text x="507.6" y="722.0" class="s6pn-tink" style="font-size:14px" text-anchor="middle">x<tspan dy="4" style="font-size:10px">n</tspan><tspan dy="-4">​</tspan></text>
+  <text x="680.0" y="722.0" class="s6pn-tink s6pn-it" style="font-size:15px" text-anchor="end">x</text>
+  <text x="360.0" y="748.0" class="s6pn-tmuted" style="font-size:13px" text-anchor="middle">N_A : N_D = 1 : 2 → x_p : x_n = 2 : 1 (공핍 근사)</text>
+</svg>
