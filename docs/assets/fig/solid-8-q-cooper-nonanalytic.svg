@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" role="img" aria-labelledby="t-solid-8-q-cooper-nonanalytic d-solid-8-q-cooper-nonanalytic">
+  <title id="t-solid-8-q-cooper-nonanalytic">그림 고체물리학 8-19 문제 16 풀이: g(x) = e^(−2/x) 와 거듭제곱의 비교</title>
+  <desc id="d-solid-8-q-cooper-nonanalytic">(가) 선형 눈금: g(x) = e^(−2/x)(빨강)는 x = 0 근처에서 x 축에 붙어 있다가 x ≈ 0.2 이후에야 떠오른다. x = 0.25 에서 g = 3.4 × 10⁻⁴, x = 0.5 에서 g = 0.018. 점선은 x², x⁴, x⁸(0.15 이하 범위). (나) 같은 함수들의 로그 눈금: x 가 작아지면 g 는 x⁸ 을 포함한 어떤 거듭제곱보다도 빨리 0 으로 간다(x⁸ 과는 x ≈ 0.12 에서 엇갈린다).</desc>
+  <style>
+    .solid-8-q-cooper-nonanalytic-sink{fill:none;stroke:var(--fig-ink)}
+    .solid-8-q-cooper-nonanalytic-fink{fill:var(--fig-ink);stroke:none}
+    .solid-8-q-cooper-nonanalytic-tink{fill:var(--fig-ink)}
+    .solid-8-q-cooper-nonanalytic-smuted{fill:none;stroke:var(--fig-muted)}
+    .solid-8-q-cooper-nonanalytic-fmuted{fill:var(--fig-muted);stroke:none}
+    .solid-8-q-cooper-nonanalytic-tmuted{fill:var(--fig-muted)}
+    .solid-8-q-cooper-nonanalytic-sline{fill:none;stroke:var(--fig-line)}
+    .solid-8-q-cooper-nonanalytic-fline{fill:var(--fig-line);stroke:none}
+    .solid-8-q-cooper-nonanalytic-tline{fill:var(--fig-line)}
+    .solid-8-q-cooper-nonanalytic-sblue{fill:none;stroke:var(--fig-blue)}
+    .solid-8-q-cooper-nonanalytic-fblue{fill:var(--fig-blue);stroke:none}
+    .solid-8-q-cooper-nonanalytic-tblue{fill:var(--fig-blue)}
+    .solid-8-q-cooper-nonanalytic-sred{fill:none;stroke:var(--fig-red)}
+    .solid-8-q-cooper-nonanalytic-fred{fill:var(--fig-red);stroke:none}
+    .solid-8-q-cooper-nonanalytic-tred{fill:var(--fig-red)}
+    .solid-8-q-cooper-nonanalytic-sgreen{fill:none;stroke:var(--fig-green)}
+    .solid-8-q-cooper-nonanalytic-fgreen{fill:var(--fig-green);stroke:none}
+    .solid-8-q-cooper-nonanalytic-tgreen{fill:var(--fig-green)}
+    .solid-8-q-cooper-nonanalytic-samber{fill:none;stroke:var(--fig-amber)}
+    .solid-8-q-cooper-nonanalytic-famber{fill:var(--fig-amber);stroke:none}
+    .solid-8-q-cooper-nonanalytic-tamber{fill:var(--fig-amber)}
+    .solid-8-q-cooper-nonanalytic-sviolet{fill:none;stroke:var(--fig-violet)}
+    .solid-8-q-cooper-nonanalytic-fviolet{fill:var(--fig-violet);stroke:none}
+    .solid-8-q-cooper-nonanalytic-tviolet{fill:var(--fig-violet)}
+    .solid-8-q-cooper-nonanalytic-steal{fill:none;stroke:var(--fig-teal)}
+    .solid-8-q-cooper-nonanalytic-fteal{fill:var(--fig-teal);stroke:none}
+    .solid-8-q-cooper-nonanalytic-tteal{fill:var(--fig-teal)}
+    .solid-8-q-cooper-nonanalytic-saccent{fill:none;stroke:var(--fig-accent)}
+    .solid-8-q-cooper-nonanalytic-faccent{fill:var(--fig-accent);stroke:none}
+    .solid-8-q-cooper-nonanalytic-taccent{fill:var(--fig-accent)}
+    .solid-8-q-cooper-nonanalytic-spaper{fill:none;stroke:var(--fig-paper)}
+    .solid-8-q-cooper-nonanalytic-fpaper{fill:var(--fig-paper);stroke:none}
+    .solid-8-q-cooper-nonanalytic-tpaper{fill:var(--fig-paper)}
+    .solid-8-q-cooper-nonanalytic-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .solid-8-q-cooper-nonanalytic-fsred{fill:var(--fig-soft-red);stroke:none}
+    .solid-8-q-cooper-nonanalytic-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .solid-8-q-cooper-nonanalytic-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .solid-8-q-cooper-nonanalytic-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .solid-8-q-cooper-nonanalytic-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .solid-8-q-cooper-nonanalytic-fpaper{fill:var(--fig-paper)}
+    .solid-8-q-cooper-nonanalytic-fpanel{fill:var(--fig-panel)}
+    .solid-8-q-cooper-nonanalytic-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .solid-8-q-cooper-nonanalytic-it{font-style:italic}
+    .solid-8-q-cooper-nonanalytic-b{font-weight:600}
+  </style>
+  <line x1="60.0" y1="40.0" x2="60.0" y2="270.0" class="solid-8-q-cooper-nonanalytic-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="132.5" y1="40.0" x2="132.5" y2="270.0" class="solid-8-q-cooper-nonanalytic-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="205.0" y1="40.0" x2="205.0" y2="270.0" class="solid-8-q-cooper-nonanalytic-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="277.5" y1="40.0" x2="277.5" y2="270.0" class="solid-8-q-cooper-nonanalytic-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="350.0" y1="40.0" x2="350.0" y2="270.0" class="solid-8-q-cooper-nonanalytic-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="60.0" y1="270.0" x2="350.0" y2="270.0" class="solid-8-q-cooper-nonanalytic-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="60.0" y1="193.3" x2="350.0" y2="193.3" class="solid-8-q-cooper-nonanalytic-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="60.0" y1="116.7" x2="350.0" y2="116.7" class="solid-8-q-cooper-nonanalytic-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="60.0" y1="40.0" x2="350.0" y2="40.0" class="solid-8-q-cooper-nonanalytic-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="60.0" y1="270.0" x2="350.0" y2="270.0" class="solid-8-q-cooper-nonanalytic-sink" style="stroke-width:1.3"/>
+  <line x1="60.0" y1="40.0" x2="60.0" y2="270.0" class="solid-8-q-cooper-nonanalytic-sink" style="stroke-width:1.3"/>
+  <line x1="60.0" y1="270.0" x2="60.0" y2="275.0" class="solid-8-q-cooper-nonanalytic-sink" style="stroke-width:1"/>
+  <text x="60.0" y="289.0" class="solid-8-q-cooper-nonanalytic-tink" style="font-size:13px" text-anchor="middle">0</text>
+  <line x1="132.5" y1="270.0" x2="132.5" y2="275.0" class="solid-8-q-cooper-nonanalytic-sink" style="stroke-width:1"/>
+  <text x="132.5" y="289.0" class="solid-8-q-cooper-nonanalytic-tink" style="font-size:13px" text-anchor="middle">0.25</text>
+  <line x1="205.0" y1="270.0" x2="205.0" y2="275.0" class="solid-8-q-cooper-nonanalytic-sink" style="stroke-width:1"/>
+  <text x="205.0" y="289.0" class="solid-8-q-cooper-nonanalytic-tink" style="font-size:13px" text-anchor="middle">0.5</text>
+  <line x1="277.5" y1="270.0" x2="277.5" y2="275.0" class="solid-8-q-cooper-nonanalytic-sink" style="stroke-width:1"/>
+  <text x="277.5" y="289.0" class="solid-8-q-cooper-nonanalytic-tink" style="font-size:13px" text-anchor="middle">0.75</text>
+  <line x1="350.0" y1="270.0" x2="350.0" y2="275.0" class="solid-8-q-cooper-nonanalytic-sink" style="stroke-width:1"/>
+  <text x="350.0" y="289.0" class="solid-8-q-cooper-nonanalytic-tink" style="font-size:13px" text-anchor="middle">1</text>
+  <line x1="55.0" y1="270.0" x2="60.0" y2="270.0" class="solid-8-q-cooper-nonanalytic-sink" style="stroke-width:1"/>
+  <text x="52.0" y="274.5" class="solid-8-q-cooper-nonanalytic-tink" style="font-size:13px" text-anchor="end">0</text>
+  <line x1="55.0" y1="193.3" x2="60.0" y2="193.3" class="solid-8-q-cooper-nonanalytic-sink" style="stroke-width:1"/>
+  <text x="52.0" y="197.8" class="solid-8-q-cooper-nonanalytic-tink" style="font-size:13px" text-anchor="end">0.05</text>
+  <line x1="55.0" y1="116.7" x2="60.0" y2="116.7" class="solid-8-q-cooper-nonanalytic-sink" style="stroke-width:1"/>
+  <text x="52.0" y="121.2" class="solid-8-q-cooper-nonanalytic-tink" style="font-size:13px" text-anchor="end">0.10</text>
+  <line x1="55.0" y1="40.0" x2="60.0" y2="40.0" class="solid-8-q-cooper-nonanalytic-sink" style="stroke-width:1"/>
+  <text x="52.0" y="44.5" class="solid-8-q-cooper-nonanalytic-tink" style="font-size:13px" text-anchor="end">0.15</text>
+  <text x="205.0" y="24.0" class="solid-8-q-cooper-nonanalytic-tink solid-8-q-cooper-nonanalytic-b" style="font-size:15px" text-anchor="middle">(가) 선형 눈금</text>
+  <polyline points="60.3,270.0 63.7,269.8 67.5,269.0 70.9,267.8 74.3,266.3 77.7,264.3 81.1,261.9 84.5,259.1 88.3,255.4 95.1,247.5 102.4,237.3 109.1,226.0 115.9,213.0 123.2,197.3 129.9,180.8 137.2,161.4 144.0,141.5 151.2,118.3 158.0,94.9 164.8,69.9 172.0,41.2" class="solid-8-q-cooper-nonanalytic-sblue" style="stroke-width:1.6;stroke-linejoin:round;stroke-dasharray:5 4"/>
+  <text x="167.4" y="55.1" class="solid-8-q-cooper-nonanalytic-tblue" style="font-size:13px" text-anchor="start">x²</text>
+  <polyline points="60.3,270.0 88.3,269.9 105.3,269.1 112.5,268.3 119.3,267.3 125.6,266.0 131.4,264.4 137.7,262.1 143.5,259.5 148.8,256.5 154.1,253.0 159.4,248.8 164.3,244.4 169.1,239.3 173.5,234.1 178.3,227.5 183.1,220.2 188.0,211.9 192.3,203.5 196.7,194.3 201.0,184.2 205.4,173.1 209.3,162.4 213.6,149.3 217.5,136.7 225.2,108.5 233.0,76.0 240.2,41.4" class="solid-8-q-cooper-nonanalytic-sgreen" style="stroke-width:1.6;stroke-linejoin:round;stroke-dasharray:5 4"/>
+  <text x="237.0" y="55.1" class="solid-8-q-cooper-nonanalytic-tgreen" style="font-size:13px" text-anchor="start">x⁴</text>
+  <polyline points="60.3,270.0 154.1,269.8 172.5,269.2 186.5,268.0 193.8,266.9 200.1,265.5 205.9,263.7 211.2,261.6 216.5,259.0 221.3,255.9 225.7,252.6 230.1,248.6 234.9,243.2 239.7,236.6 244.1,229.6 248.4,221.3 252.3,212.7 256.2,202.8 260.0,191.4 263.4,180.1 266.8,167.4 270.2,153.2 273.6,137.3 277.0,119.5 282.8,84.1 288.6,41.6" class="solid-8-q-cooper-nonanalytic-sviolet" style="stroke-width:1.6;stroke-linejoin:round;stroke-dasharray:5 4"/>
+  <text x="286.3" y="55.1" class="solid-8-q-cooper-nonanalytic-tviolet" style="font-size:13px" text-anchor="start">x⁸</text>
+  <polyline points="60.3,270.0 124.6,269.8 138.2,269.1 149.8,267.6 156.5,266.2 162.8,264.6 169.1,262.5 174.9,260.1 181.2,257.2 187.0,254.1 193.3,250.2 199.6,246.0 206.4,240.9 213.1,235.3 220.4,228.8 227.6,221.8 235.4,213.9 243.1,205.4 259.6,186.2 276.5,164.8 295.8,138.9 318.1,108.0 350.0,62.5" class="solid-8-q-cooper-nonanalytic-sred" style="stroke-width:2.6;stroke-linejoin:round"/>
+  <circle cx="132.5" cy="269.5" r="4.5" class="solid-8-q-cooper-nonanalytic-fred" style="stroke:none"/>
+  <circle cx="205.0" cy="241.9" r="4.5" class="solid-8-q-cooper-nonanalytic-fred" style="stroke:none"/>
+  <text x="132.5" y="258.0" class="solid-8-q-cooper-nonanalytic-tred solid-8-q-cooper-nonanalytic-halo" style="font-size:12px" text-anchor="middle">3.4 × 10⁻⁴</text>
+  <text x="211.0" y="232.4" class="solid-8-q-cooper-nonanalytic-tred solid-8-q-cooper-nonanalytic-halo" style="font-size:12px" text-anchor="start">0.018</text>
+  <text x="335.5" y="86.0" class="solid-8-q-cooper-nonanalytic-tred solid-8-q-cooper-nonanalytic-it" style="font-size:14px" text-anchor="end">g</text>
+  <text x="350.0" y="306.0" class="solid-8-q-cooper-nonanalytic-tink solid-8-q-cooper-nonanalytic-it" style="font-size:14px" text-anchor="end">x</text>
+  <line x1="430.0" y1="40.0" x2="430.0" y2="270.0" class="solid-8-q-cooper-nonanalytic-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="516.7" y1="40.0" x2="516.7" y2="270.0" class="solid-8-q-cooper-nonanalytic-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="603.3" y1="40.0" x2="603.3" y2="270.0" class="solid-8-q-cooper-nonanalytic-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="690.0" y1="40.0" x2="690.0" y2="270.0" class="solid-8-q-cooper-nonanalytic-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="430.0" y1="270.0" x2="690.0" y2="270.0" class="solid-8-q-cooper-nonanalytic-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="430.0" y1="193.3" x2="690.0" y2="193.3" class="solid-8-q-cooper-nonanalytic-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="430.0" y1="116.7" x2="690.0" y2="116.7" class="solid-8-q-cooper-nonanalytic-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="430.0" y1="40.0" x2="690.0" y2="40.0" class="solid-8-q-cooper-nonanalytic-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="430.0" y1="270.0" x2="690.0" y2="270.0" class="solid-8-q-cooper-nonanalytic-sink" style="stroke-width:1.3"/>
+  <line x1="430.0" y1="40.0" x2="430.0" y2="270.0" class="solid-8-q-cooper-nonanalytic-sink" style="stroke-width:1.3"/>
+  <line x1="430.0" y1="270.0" x2="430.0" y2="275.0" class="solid-8-q-cooper-nonanalytic-sink" style="stroke-width:1"/>
+  <text x="430.0" y="289.0" class="solid-8-q-cooper-nonanalytic-tink" style="font-size:13px" text-anchor="middle">0</text>
+  <line x1="516.7" y1="270.0" x2="516.7" y2="275.0" class="solid-8-q-cooper-nonanalytic-sink" style="stroke-width:1"/>
+  <text x="516.7" y="289.0" class="solid-8-q-cooper-nonanalytic-tink" style="font-size:13px" text-anchor="middle">0.2</text>
+  <line x1="603.3" y1="270.0" x2="603.3" y2="275.0" class="solid-8-q-cooper-nonanalytic-sink" style="stroke-width:1"/>
+  <text x="603.3" y="289.0" class="solid-8-q-cooper-nonanalytic-tink" style="font-size:13px" text-anchor="middle">0.4</text>
+  <line x1="690.0" y1="270.0" x2="690.0" y2="275.0" class="solid-8-q-cooper-nonanalytic-sink" style="stroke-width:1"/>
+  <text x="690.0" y="289.0" class="solid-8-q-cooper-nonanalytic-tink" style="font-size:13px" text-anchor="middle">0.6</text>
+  <line x1="425.0" y1="270.0" x2="430.0" y2="270.0" class="solid-8-q-cooper-nonanalytic-sink" style="stroke-width:1"/>
+  <text x="422.0" y="274.5" class="solid-8-q-cooper-nonanalytic-tink" style="font-size:13px" text-anchor="end">10⁻³⁰</text>
+  <line x1="425.0" y1="193.3" x2="430.0" y2="193.3" class="solid-8-q-cooper-nonanalytic-sink" style="stroke-width:1"/>
+  <text x="422.0" y="197.8" class="solid-8-q-cooper-nonanalytic-tink" style="font-size:13px" text-anchor="end">10⁻²⁰</text>
+  <line x1="425.0" y1="116.7" x2="430.0" y2="116.7" class="solid-8-q-cooper-nonanalytic-sink" style="stroke-width:1"/>
+  <text x="422.0" y="121.2" class="solid-8-q-cooper-nonanalytic-tink" style="font-size:13px" text-anchor="end">10⁻¹⁰</text>
+  <line x1="425.0" y1="40.0" x2="430.0" y2="40.0" class="solid-8-q-cooper-nonanalytic-sink" style="stroke-width:1"/>
+  <text x="422.0" y="44.5" class="solid-8-q-cooper-nonanalytic-tink" style="font-size:13px" text-anchor="end">1</text>
+  <text x="560.0" y="24.0" class="solid-8-q-cooper-nonanalytic-tink solid-8-q-cooper-nonanalytic-b" style="font-size:15px" text-anchor="middle">(나) 로그 눈금</text>
+  <polyline points="432.2,75.3 433.9,71.4 435.2,69.5 436.9,67.6 440.8,64.6 445.9,62.0 452.8,59.6 461.0,57.6 471.3,55.6 483.8,53.9 498.9,52.2 516.5,50.7 560.9,48.0 618.1,45.6 690.0,43.4" class="solid-8-q-cooper-nonanalytic-sblue" style="stroke-width:1.6;stroke-linejoin:round;stroke-dasharray:5 4"/>
+  <polyline points="432.2,110.6 433.9,102.8 435.2,99.0 436.9,95.1 438.6,92.2 440.8,89.2 443.4,86.3 445.9,84.0 449.4,81.4 452.8,79.2 461.0,75.1 471.3,71.3 483.8,67.8 498.9,64.5 516.5,61.5 537.2,58.6 560.9,55.9 587.6,53.5 618.1,51.1 652.1,48.9 690.0,46.8" class="solid-8-q-cooper-nonanalytic-sgreen" style="stroke-width:1.6;stroke-linejoin:round;stroke-dasharray:5 4"/>
+  <polyline points="432.2,181.1 433.9,165.6 435.2,157.9 436.9,150.3 438.6,144.3 440.8,138.4 443.4,132.7 445.9,128.0 449.4,122.8 452.8,118.4 456.7,114.2 461.0,110.2 465.7,106.5 471.3,102.6 477.4,99.0 483.8,95.6 491.1,92.2 498.9,89.0 507.5,85.9 516.5,82.9 537.2,77.2 560.9,71.9 587.6,66.9 618.1,62.2 652.1,57.8 690.0,53.6" class="solid-8-q-cooper-nonanalytic-sviolet" style="stroke-width:1.6;stroke-linejoin:round;stroke-dasharray:5 4"/>
+  <polyline points="442.9,263.2 445.5,226.0 447.2,207.5 449.0,192.2 450.7,179.6 452.8,166.4 455.0,155.5 457.6,144.7 460.1,135.7 463.2,127.0 466.6,118.8 470.0,112.1 473.9,105.7 478.2,99.8 483.0,94.5 488.1,89.6 493.7,85.3 500.2,81.1 507.1,77.4 514.4,74.2 523.0,71.0 532.0,68.3 541.9,65.8 553.1,63.4 565.2,61.3 578.5,59.4 593.2,57.7 609.1,56.1 645.7,53.4 690.0,51.1" class="solid-8-q-cooper-nonanalytic-sred" style="stroke-width:2.6;stroke-linejoin:round"/>
+  <text x="646.7" y="66.8" class="solid-8-q-cooper-nonanalytic-tblue" style="font-size:13px" text-anchor="start">x²</text>
+  <text x="612.0" y="87.5" class="solid-8-q-cooper-nonanalytic-tgreen" style="font-size:13px" text-anchor="start">x⁴</text>
+  <text x="560.0" y="128.2" class="solid-8-q-cooper-nonanalytic-tviolet" style="font-size:13px" text-anchor="start">x⁸</text>
+  <text x="464.7" y="247.0" class="solid-8-q-cooper-nonanalytic-tred" style="font-size:13px" text-anchor="start">g = e^(−2/x)</text>
+  <text x="690.0" y="306.0" class="solid-8-q-cooper-nonanalytic-tink solid-8-q-cooper-nonanalytic-it" style="font-size:14px" text-anchor="end">x</text>
+</svg>

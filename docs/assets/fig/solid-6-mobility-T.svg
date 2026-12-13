@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" role="img" aria-labelledby="t-solid-6-mobility-T d-solid-6-mobility-T">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 485" role="img" aria-labelledby="t-solid-6-mobility-T d-solid-6-mobility-T">
   <title id="t-solid-6-mobility-T">그림 고체물리학 6-6 규소 전자 이동도의 온도 의존(모형)</title>
   <desc id="d-solid-6-mobility-T">로그–로그 눈금. 점선은 격자 산란 μ_L = 1400 (T/300)^(−3/2) 과 불순물 산란 μ_I = 3000 (T/300)^(3/2)(10¹⁷/N_I)(N_I 세 값), 굵은 선은 매티슨 합 1/μ = 1/μ_L + 1/μ_I 이다. 도핑이 진할수록 최대(점)가 낮아지고 높은 온도로 옮겨 간다. 실측 격자 지수는 약 −2.4 로 더 가파르다.</desc>
   <style>
@@ -79,7 +79,7 @@
   <text x="82.0" y="154.5" class="s6mu-tink" style="font-size:13px" text-anchor="end">10⁴</text>
   <line x1="85.0" y1="30.0" x2="90.0" y2="30.0" class="s6mu-sink" style="stroke-width:1"/>
   <text x="82.0" y="34.5" class="s6mu-tink" style="font-size:13px" text-anchor="end">10⁵</text>
-  <text x="385.0" y="430.0" class="s6mu-tink" style="font-size:15px" text-anchor="middle">온도 T (K)</text>
+  <text x="385.0" y="428.0" class="s6mu-tink" style="font-size:15px" text-anchor="middle">온도 T (K)</text>
   <text x="26.0" y="210.0" class="s6mu-tink" style="font-size:15px" text-anchor="middle" transform="rotate(-90 26.0 210.0)">전자 이동도 μ (cm²/(V·s))</text>
   <polyline points="90.0,72.5 680.0,306.7" class="s6mu-sink" style="stroke-width:1.4;stroke-linejoin:round;stroke-dasharray:6 4"/>
   <polyline points="90.0,32.7 91.5,32.2 93.0,31.6 94.4,31.0 95.9,30.4" class="s6mu-sgreen" style="stroke-width:1.2;stroke-linejoin:round;stroke-dasharray:3 3"/>
@@ -91,16 +91,14 @@
   <polyline points="97.4,389.9 183.2,356.2 242.3,333.4 289.6,315.8 328.1,302.3 362.1,291.4 378.3,286.6 393.1,282.7 407.9,279.1 421.2,276.2 434.5,273.8 446.4,272.0 459.7,270.4 473.0,269.4 486.3,268.8 498.1,268.8 509.9,269.1 523.3,270.1 536.6,271.5 549.9,273.4 563.2,275.8 578.0,278.9 592.8,282.4 607.5,286.3 623.8,291.1 641.6,296.6 680.0,309.6" class="s6mu-sred" style="stroke-width:2.8;stroke-linejoin:round"/>
   <circle cx="493.5" cy="268.7" r="4.5" class="s6mu-fred" style="stroke:var(--fig-paper);stroke-width:1.2"/>
   <text x="125.9" y="99.6" class="s6mu-tgreen s6mu-halo" style="font-size:14px" text-anchor="start">N<tspan dy="4" style="font-size:10px">I</tspan><tspan dy="-4">​</tspan> = 10¹⁴ cm⁻³</text>
-  <text x="359.7" y="320.4" class="s6mu-tblue s6mu-halo" style="font-size:14px" text-anchor="middle">N<tspan dy="4" style="font-size:10px">I</tspan><tspan dy="-4">​</tspan> = 10¹⁶</text>
+  <text x="342.3" y="248.9" class="s6mu-tblue s6mu-halo" style="font-size:14px" text-anchor="middle">N<tspan dy="4" style="font-size:10px">I</tspan><tspan dy="-4">​</tspan> = 10¹⁶</text>
   <text x="507.6" y="371.5" class="s6mu-tred s6mu-halo" style="font-size:14px" text-anchor="middle">N<tspan dy="4" style="font-size:10px">I</tspan><tspan dy="-4">​</tspan> = 10¹⁷</text>
-  <text x="562.3" y="229.9" class="s6mu-tink s6mu-halo" style="font-size:14px" text-anchor="start">μ<tspan dy="4" style="font-size:10px">L</tspan><tspan dy="-4">​</tspan> ∝ T<tspan dy="-6" style="font-size:10px">−3/2</tspan><tspan dy="6">​</tspan></text>
-  <text x="156.3" y="268.4" class="s6mu-tblue s6mu-halo" style="font-size:14px" text-anchor="start">μ<tspan dy="4" style="font-size:10px">I</tspan><tspan dy="-4">​</tspan> ∝ T<tspan dy="-6" style="font-size:10px">3/2</tspan><tspan dy="6">​</tspan>/N<tspan dy="4" style="font-size:10px">I</tspan><tspan dy="-4">​</tspan></text>
+  <text x="385.0" y="452.0" class="s6mu-tink" style="font-size:13px" text-anchor="middle">굵은 점선: 격자 산란 μ<tspan dy="4" style="font-size:9px">L</tspan><tspan dy="-4">​</tspan> ∝ T<tspan dy="-5" style="font-size:9px">−3/2</tspan><tspan dy="5">​</tspan>   가는 점선: 불순물 산란 μ<tspan dy="4" style="font-size:9px">I</tspan><tspan dy="-4">​</tspan> ∝ T<tspan dy="-5" style="font-size:9px">3/2</tspan><tspan dy="5">​</tspan>/N<tspan dy="4" style="font-size:9px">I</tspan><tspan dy="-4">​</tspan>   점: 이동도 최대(μ<tspan dy="4" style="font-size:9px">L</tspan><tspan dy="-4">​</tspan> = μ<tspan dy="4" style="font-size:9px">I</tspan><tspan dy="-4">​</tspan>)</text>
   <polyline points="507.6,168.6 644.1,168.6 644.1,222.8" class="s6mu-sink" style="stroke-width:1.2;stroke-linejoin:round"/>
   <text x="649.1" y="200.7" class="s6mu-tink s6mu-halo" style="font-size:14px" text-anchor="start">−3/2</text>
   <text x="575.8" y="184.6" class="s6mu-tink" style="font-size:12px" text-anchor="middle">×2</text>
-  <polyline points="146.7,342.2 283.2,342.2 283.2,288.1" class="s6mu-sblue" style="stroke-width:1.2;stroke-linejoin:round"/>
-  <text x="288.2" y="320.2" class="s6mu-tblue s6mu-halo" style="font-size:14px" text-anchor="start">+3/2</text>
-  <text x="214.9" y="336.2" class="s6mu-tblue" style="font-size:12px" text-anchor="middle">×2</text>
-  <text x="670.0" y="52.0" class="s6mu-tmuted" style="font-size:13px" text-anchor="end">모형 곡선 — 실측 격자 지수는 약 −2.4</text>
-  <text x="670.0" y="70.0" class="s6mu-tmuted" style="font-size:13px" text-anchor="end">점: 이동도 최대(μ_L = μ_I)</text>
+  <polyline points="529.9,378.4 666.4,378.4 666.4,324.2" class="s6mu-sblue" style="stroke-width:1.2;stroke-linejoin:round"/>
+  <text x="671.4" y="356.3" class="s6mu-tblue s6mu-halo" style="font-size:14px" text-anchor="start">+3/2</text>
+  <text x="598.2" y="372.4" class="s6mu-tblue" style="font-size:12px" text-anchor="middle">×2</text>
+  <text x="385.0" y="472.0" class="s6mu-tmuted" style="font-size:13px" text-anchor="middle">모형 곡선 — 실측 격자 지수는 약 −2.4</text>
 </svg>

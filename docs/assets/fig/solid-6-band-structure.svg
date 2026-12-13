@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" role="img" aria-labelledby="t-solid-6-band-structure d-solid-6-band-structure">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" role="img" aria-labelledby="t-solid-6-band-structure d-solid-6-band-structure">
   <title id="t-solid-6-band-structure">그림 고체물리학 6-1 규소와 갈륨 비소의 띠 구조(모식도)</title>
   <desc id="d-solid-6-band-structure">왼쪽 규소: 원자가띠 꼭대기는 Γ, 전도띠 바닥은 Γ–X 선 위 X 쪽 85 % 지점(1.12 eV)이라 띠틈이 간접이다. 오른쪽 갈륨 비소: 전도띠 바닥이 Γ(1.42 eV)에 있어 직접 띠틈이고, 0.29 eV 위에 L 골짜기, 그 위에 X 골짜기가 있다. 원자가띠는 Γ 에서 만나는 무거운·가벼운 양공 띠와 스핀–궤도 결합으로 내려간 갈라진 띠이다. 원자가띠 꼭대기를 0 으로 둔 개략도이다.</desc>
   <style>
@@ -91,15 +91,13 @@
   <line x1="310.5" y1="225.8" x2="211.0" y2="282.1" class="s6bs-sink" style="stroke-width:1.8"/>
   <polygon points="204.0,286.0 209.8,277.9 213.9,285.2" class="s6bs-fink"/>
   <circle cx="310.5" cy="222.8" r="3.5" class="s6bs-fink" style="stroke:none"/>
-  <text x="267.1" y="256.8" class="s6bs-tink s6bs-halo" style="font-size:15px" text-anchor="start">간접 E<tspan dy="4" style="font-size:10px">g</tspan><tspan dy="-4">​</tspan> = 1.12 eV</text>
-  <text x="310.5" y="244.8" class="s6bs-tblue s6bs-halo" style="font-size:13px" text-anchor="middle">0.85 X</text>
-  <text x="135.0" y="104.0" class="s6bs-tblue s6bs-halo" style="font-size:14px" text-anchor="middle">전도띠</text>
+  <text x="239.0" y="282.8" class="s6bs-tink s6bs-halo" style="font-size:15px" text-anchor="start">간접 E<tspan dy="4" style="font-size:10px">g</tspan><tspan dy="-4">​</tspan> = 1.12 eV</text>
+  <text x="310.5" y="212.8" class="s6bs-tblue s6bs-halo" style="font-size:13px" text-anchor="middle">0.85 X</text>
   <text x="205.2" y="80.0" class="s6bs-tblue s6bs-halo" style="font-size:13px" text-anchor="start">3.4 eV</text>
-  <text x="72.6" y="335.0" class="s6bs-tred s6bs-halo" style="font-size:13px" text-anchor="start">무거운 양공</text>
-  <text x="280.6" y="357.2" class="s6bs-tred s6bs-halo" style="font-size:13px" text-anchor="middle">가벼운 양공(점선)</text>
-  <text x="135.0" y="373.8" class="s6bs-tviolet s6bs-halo" style="font-size:13px" text-anchor="middle">갈라진 띠: Γ 에서 0.044 eV 아래</text>
-  <text x="70.0" y="400.0" class="s6bs-tmuted" style="font-size:13px" text-anchor="start">← 〈111〉</text>
-  <text x="330.0" y="400.0" class="s6bs-tmuted" style="font-size:13px" text-anchor="end">〈100〉 →</text>
+  <text x="135.0" y="230.0" class="s6bs-tviolet s6bs-halo" style="font-size:13px" text-anchor="middle">갈라진 띠는 Γ 에서</text>
+  <text x="135.0" y="247.0" class="s6bs-tviolet s6bs-halo" style="font-size:13px" text-anchor="middle">0.044 eV 아래(겹쳐 보임)</text>
+  <text x="135.0" y="416.0" class="s6bs-tmuted" style="font-size:13px" text-anchor="middle">← 〈111〉</text>
+  <text x="265.0" y="416.0" class="s6bs-tmuted" style="font-size:13px" text-anchor="middle">〈100〉 →</text>
   <line x1="430.0" y1="50.0" x2="430.0" y2="380.0" class="s6bs-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
   <line x1="560.0" y1="50.0" x2="560.0" y2="380.0" class="s6bs-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
   <line x1="690.0" y1="50.0" x2="690.0" y2="380.0" class="s6bs-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
@@ -149,10 +147,22 @@
   <text x="436.0" y="223.4" class="s6bs-tblue s6bs-halo" style="font-size:13px" text-anchor="start">(+0.29 eV)</text>
   <circle cx="690.0" cy="176.0" r="3.5" class="s6bs-fblue" style="stroke:none"/>
   <text x="686.0" y="198.0" class="s6bs-tblue s6bs-halo" style="font-size:13px" text-anchor="end">X 골짜기</text>
-  <text x="432.6" y="335.0" class="s6bs-tred s6bs-halo" style="font-size:13px" text-anchor="start">무거운 양공</text>
-  <text x="640.6" y="368.0" class="s6bs-tred s6bs-halo" style="font-size:13px" text-anchor="middle">가벼운 양공(점선)</text>
-  <text x="570.4" y="328.4" class="s6bs-tviolet s6bs-halo" style="font-size:13px" text-anchor="start">갈라진 띠(Δ<tspan dy="4" style="font-size:9px">so</tspan><tspan dy="-4">​</tspan> = 0.34 eV)</text>
-  <text x="430.0" y="400.0" class="s6bs-tmuted" style="font-size:13px" text-anchor="start">← 〈111〉</text>
-  <text x="690.0" y="400.0" class="s6bs-tmuted" style="font-size:13px" text-anchor="end">〈100〉 →</text>
-  <text x="360.0" y="430.0" class="s6bs-tmuted" style="font-size:13px" text-anchor="middle">원자가띠 꼭대기를 0 으로 둔 모식도(곡선 모양은 개략)</text>
+  <line x1="488.5" y1="300.2" x2="488.5" y2="304.4" class="s6bs-sviolet" style="stroke-width:1.0"/>
+  <polygon points="488.5,310.4 485.3,303.4 491.7,303.4" class="s6bs-fviolet"/>
+  <line x1="488.5" y1="300.2" x2="488.5" y2="296.0" class="s6bs-sviolet" style="stroke-width:1.0"/>
+  <polygon points="488.5,290.0 491.7,297.0 485.3,297.0" class="s6bs-fviolet"/>
+  <line x1="482.0" y1="290.0" x2="560.0" y2="290.0" class="s6bs-sviolet" style="stroke-width:0.8;stroke-dasharray:2 2"/>
+  <line x1="482.0" y1="310.4" x2="560.0" y2="310.4" class="s6bs-sviolet" style="stroke-width:0.8;stroke-dasharray:2 2"/>
+  <text x="484.6" y="305.2" class="s6bs-tviolet s6bs-halo" style="font-size:13px" text-anchor="end">Δ<tspan dy="4" style="font-size:9px">so</tspan><tspan dy="-4">​</tspan> = 0.34 eV</text>
+  <text x="495.0" y="416.0" class="s6bs-tmuted" style="font-size:13px" text-anchor="middle">← 〈111〉</text>
+  <text x="625.0" y="416.0" class="s6bs-tmuted" style="font-size:13px" text-anchor="middle">〈100〉 →</text>
+  <line x1="70.0" y1="440.0" x2="98.0" y2="440.0" class="s6bs-sblue" style="stroke-width:2.2"/>
+  <text x="104.0" y="445.0" class="s6bs-tblue" style="font-size:13px" text-anchor="start">전도띠</text>
+  <line x1="180.0" y1="440.0" x2="208.0" y2="440.0" class="s6bs-sred" style="stroke-width:2.2"/>
+  <text x="214.0" y="445.0" class="s6bs-tred" style="font-size:13px" text-anchor="start">무거운 양공</text>
+  <line x1="320.0" y1="440.0" x2="348.0" y2="440.0" class="s6bs-sred" style="stroke-width:2.2;stroke-dasharray:6 3"/>
+  <text x="354.0" y="445.0" class="s6bs-tred" style="font-size:13px" text-anchor="start">가벼운 양공</text>
+  <line x1="460.0" y1="440.0" x2="488.0" y2="440.0" class="s6bs-sviolet" style="stroke-width:1.4"/>
+  <text x="494.0" y="445.0" class="s6bs-tviolet" style="font-size:13px" text-anchor="start">갈라진 띠</text>
+  <text x="700.0" y="445.0" class="s6bs-tmuted" style="font-size:13px" text-anchor="end">모식도(곡선 모양은 개략)</text>
 </svg>
