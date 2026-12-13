@@ -70,7 +70,7 @@ Sims.register('mj-reactor-kinetics', {
     var sRod = api.slider({ id: 'mj-reactor-kinetics-rod', label: '조절 제어봉 삽입 깊이', min: 0, max: 1, step: 0.005, value: st.rod,
       format: function (v) { return (v * 100).toFixed(1) + ' %'; }, onInput: function (v) { st.rod = v; st.rhoOv = null; draw(); } });
     var g2 = api.group();
-    api.button('임계로 맞춤·처음부터', function () { critical(); st.rod = 0.5; sRod.input.value = 0.5; st.rhoOv = null; reset(); play(); }, { parent: g2, primary: true });
+    api.button('임계로 맞춤·처음부터', function () { critical(); sRod.set(0.5); reset(); play(); }, { parent: g2, primary: true });
     api.button('예제 10 조건(ρ_k = 0.0010)', function () { critical(); st.rhoOv = 0.0010; reset(); play(); }, { parent: g2 });
     var bB = api.button('지발 중성자 끄기', function (b) { st.beta = !st.beta; b.setAttribute('aria-pressed', st.beta ? 'false' : 'true'); reset(); play(); }, { parent: g2, toggle: true });
     var g3 = api.group();
@@ -79,8 +79,8 @@ Sims.register('mj-reactor-kinetics', {
     api.button('빠르게 ×10', function (b) { st.fast = !st.fast; b.setAttribute('aria-pressed', st.fast ? 'true' : 'false'); }, { parent: g3, toggle: true });
     function syncB() { mb.forEach(function (b, i) { b.setAttribute('aria-pressed', i === st.m ? 'true' : 'false'); }); }
 
-    // 제논(정지 뒤): 평형에서 φ = 3×10¹³ cm⁻²s⁻¹ 로 운전하다 정지
-    var lI = Math.LN2 / (6.57 * 3600), lX = Math.LN2 / (9.14 * 3600), sX = 2.6e-18, phi = 3e13, gI = 0.0639, gX = 0.00237;
+    // 제논(정지 뒤): 평형에서 φ = 10¹⁴ cm⁻²s⁻¹ 로 운전하다 정지
+    var lI = Math.LN2 / (6.57 * 3600), lX = Math.LN2 / (9.14 * 3600), sX = 2.6e-18, phi = 1e14, gI = 0.0639, gX = 0.00237;
     var I0 = gI * phi / lI, X0 = (gI + gX) * phi / (lX + sX * phi);
     function xe(th) { var t = th * 3600; return (X0 * Math.exp(-lX * t) + lI * I0 / (lX - lI) * (Math.exp(-lI * t) - Math.exp(-lX * t))) / X0; }
     var xpk = 0, tpk = 0; for (var h = 0; h <= 48; h += 0.05) { var v = xe(h); if (v > xpk) { xpk = v; tpk = h; } }

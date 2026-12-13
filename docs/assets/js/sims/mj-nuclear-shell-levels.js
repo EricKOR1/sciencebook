@@ -5,7 +5,7 @@
 Sims.register('mj-nuclear-shell-levels', {
   title: '핵 껍질 준위 만들기 — 퍼텐셜 모양과 스핀–궤도 결합',
   caption: '퍼텐셜 모양 s 를 0(3차원 조화 진동자)에서 1(바닥이 평평한 우즈–색슨 꼴)로 옮기면 같은 껍질 𝒩 안의 l 축퇴가 풀려 l 이 큰 준위가 내려간다. 스핀–궤도 세기를 키우면 각 준위가 j = l ± ½ 로 갈라지고(j = l + ½ 이 아래, 갈라짐 ∝ 2l + 1), l 이 큰 j = l + ½ 준위가 아래 무리로 내려와 큰 틈(마법수)이 2, 8, 20, 40, 70, 112 에서 2, 8, 20, 28, 50, 82, 126 으로 옮겨 간다. 핵자 수를 정하면 아래부터 채우고, 홀수이면 짝 없는 마지막 핵자의 준위로 바닥 상태 I = j, π = (−1)^l 을, 짝수이면 0⁺ 를 예측한다. ' +
-    '준위 에너지는 실제 퍼텐셜을 풀지 않고 (𝒩 + 3/2)ħω 에 우즈–색슨 꼴의 l 갈라짐과 −V_ls⟨l·s⟩ 를 섞은 모형값(닐손 꼴 매개변수, ħω 단위)이며, 이웃 준위의 순서는 본문 ⑤·⑥에 맞췄다. 양성자·중성자는 50~82, 82~126 무리 안 몇 준위의 순서만 다르고 쿨롱 이동은 넣지 않았다. 큰 틈은 간격이 0.4ħω 이상인 곳으로 표시했다. 무한 구형 우물(무한 구형 우물 시뮬레이션의 1s, 1p, 1d, 2s, … 순서)은 s = 1 쪽 끝에서 스핀–궤도가 0 인 극단에 해당한다.',
+    '준위 에너지는 실제 퍼텐셜을 풀지 않고 (𝒩 + 3/2)ħω 에 우즈–색슨 꼴의 l 갈라짐과 −V_ls⟨l·s⟩ 를 섞은 모형값(닐손 꼴 매개변수, ħω 단위)이며, 이웃 준위의 순서는 본문 ⑤·⑥에 맞췄다. 양성자·중성자는 50~82, 82~126 무리 안 몇 준위의 순서만 다르고(중성자는 2d5/2 가 1g7/2 아래, 2d3/2 가 50~82 무리의 맨 위, 2f7/2 가 1h9/2 아래 — ⁹¹Zr·¹³⁷Ba·¹³³Sn 의 바닥 상태) 쿨롱 이동은 넣지 않았다. 큰 틈은 간격이 0.4ħω 이상인 곳으로 표시했다. 무한 구형 우물(무한 구형 우물 시뮬레이션의 1s, 1p, 1d, 2s, … 순서)은 s = 1 쪽 끝에서 스핀–궤도가 0 인 극단에 해당한다.',
   init: function (api) {
     /*MODEL-START*/
     var K = 0.16, LN = 'spdfghij';
@@ -64,7 +64,7 @@ Sims.register('mj-nuclear-shell-levels', {
       }
       ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'right'; ctx.fillStyle = T.figMuted;
       for (var e = 2; e <= 9; e++) { ctx.fillText(e + '', gx - 4, Y(e) + 4); hl(T.rule, gx - 2, Y(e), gx, Y(e), 1); }
-      ctx.save(); ctx.translate(11, (top + bot) / 2); ctx.rotate(-Math.PI / 2); ctx.textAlign = 'center'; ctx.fillStyle = T.figInk; ctx.font = '12px ' + T.fontBody; ctx.fillText('E (ħω 단위)', 0, 0); ctx.restore();
+      ctx.save(); ctx.translate(11, (top + bot) / 2); ctx.rotate(-Math.PI / 2); ctx.textAlign = 'center'; ctx.fillStyle = T.figInk; ctx.font = '12px ' + T.fontBody; ctx.fillText('E (ħω 단위, 모형값)', 0, 0); ctx.restore();
       lv.forEach(function (q) {
         var half = q.j2 === 2 * q.l + 1 || q.l === 0 ? 0 : 1;
         var x0 = gx + q.l * cw + 3 + half * (cw - 6) / 2, x1 = x0 + (q.l === 0 ? cw - 6 : (cw - 6) / 2 - 2), y = Y(q.E);

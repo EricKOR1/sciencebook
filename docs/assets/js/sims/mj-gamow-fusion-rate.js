@@ -32,7 +32,7 @@ Sims.register('mj-gamow-fusion-rate', {
     var sTau = api.slider({ id: 'mj-gamow-fusion-rate-tau', label: '가둠 시간 τ_E (D–T)', min: -3, max: 2, step: 0.01, value: 0,
       format: function () { return (st.tau < 0.1 ? st.tau.toPrecision(2) : st.tau.toFixed(st.tau < 10 ? 2 : 1)) + ' s'; }, onInput: function (v) { st.tau = Math.pow(10, v); draw(); } });
     var g2 = api.group();
-    function preset(T, r) { return function () { st.T = T; if (r !== undefined) st.r = r; sT.input.value = Math.log10(T); sync(); }; }
+    function preset(T, r) { return function () { if (r !== undefined) st.r = r; sT.set(Math.log10(T)); st.T = T; sync(); }; }
     api.button('태양 중심 1.57×10⁷ K', preset(1.57e7), { parent: g2 });
     api.button('k_BT = 10 keV', preset(10 / KB), { parent: g2 });
     api.button('10⁸ K', preset(1e8), { parent: g2 });
@@ -50,6 +50,7 @@ Sims.register('mj-gamow-fusion-rate', {
     function ntNoRad(T) { return 12 * T / (bhDT(T) * EA); }
     function gam(EG, kT) { var b = Math.sqrt(EG), E0 = Math.pow(b * kT / 2, 2 / 3); var tau = 3 * E0 / kT; return { b: b, E0: E0, D: 4 / Math.sqrt(3) * Math.sqrt(E0 * kT), tau: tau, nu: (tau - 2) / 3 }; }
 
+    api._test = { R: R, gam: gam, KB: KB, ntIgn: ntIgn };
     function draw() {
       var T = api.tokens(), W = cv.w, H = cv.h, narrow = W < 560;
       ctx.clearRect(0, 0, W, H);
