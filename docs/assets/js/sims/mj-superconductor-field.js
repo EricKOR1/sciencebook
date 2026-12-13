@@ -52,7 +52,9 @@
       var bPin = api.button('선속 고정: 끔', function () { st.pin = !st.pin; bPin.textContent = '선속 고정: ' + (st.pin ? '켬' : '끔'); bPin.setAttribute('aria-pressed', st.pin ? 'true' : 'false'); reset(); }, { parent: g2, toggle: true });
 
       function reset() { st.Bin = null; st.trace = []; update(); }
-      function pinStrength() { var k = kap(), Bc = PHYS.Bc(st.t); return (st.pin && k >= K0) ? 0.25 * (PHYS.c2(k) - PHYS.c1(k)) * Bc : 0; }
+      // 고정 세기: 평형 장에서 ±0.08(B_c2 − B_c1) 까지 벗어날 수 있다. 정상 상태(H ≥ B_c2)에서는 고정이 없다.
+      function pin0() { var k = kap(); return 0.08 * (PHYS.c2(k) - PHYS.c1(k)); }
+      function pinStrength() { var k = kap(), Bc = PHYS.Bc(st.t); return (st.pin && k >= K0 && H() < PHYS.c2(k) * Bc) ? pin0() * Bc : 0; }
       function update() {
         var k = kap(), Hh = H(), Beq = Hh - PHYS.mEq(Hh, k, st.t);
         if (st.t >= 1) Beq = Hh;
@@ -133,8 +135,8 @@
         else drawLattice(T, C, st.Bin, k, t);
         // ── 오른쪽: −M(H) ──
         var hmax = 1.2 * tp, mmax = Math.max(tI ? 1 : PHYS.c1(k), 0.02) * 1.15;
-        if (st.pin && !tI) mmax = Math.max(mmax, 0.3 * PHYS.c2(k));
-        var M = frame(T, Ls[2], [0, hmax], [st.pin && !tI ? -mmax : 0, mmax], 'μ₀H/B_c(0)', '−μ₀M/B_c(0)', [0, tp], [0, +(tI ? 1 : PHYS.c1(k)).toFixed(2)]);
+        if (st.pin && !tI) mmax = (PHYS.c1(k) + pin0()) * 1.1;
+        var M = frame(T, Ls[2], [0, hmax], [st.pin && !tI ? -pin0() * 1.1 : 0, mmax], 'μ₀H/B_c(0)', '−μ₀M/B_c(0)', [0, tp], [0, +(tI ? 1 : PHYS.c1(k)).toFixed(2)]);
         if (st.pin && !tI) { ctx.strokeStyle = T.figLine; ctx.beginPath(); ctx.moveTo(M.X(0), M.Y(0)); ctx.lineTo(M.X(hmax), M.Y(0)); ctx.stroke(); }
         path(M, range(0, hmax, 600), function (x) { return PHYS.mEq(x, k, t); }, T.figMuted, 1.6, [5, 4]);
         if (st.trace.length > 1) { ctx.strokeStyle = T.figAmber; ctx.lineWidth = 2.2; ctx.beginPath(); st.trace.forEach(function (p, q) { var x = M.X(p[0]), y = M.Y(Math.max(Math.min(p[1], mmax), -mmax)); if (q) ctx.lineTo(x, y); else ctx.moveTo(x, y); }); ctx.stroke(); }
@@ -157,7 +159,7 @@
         ctx.strokeStyle = T.figRed; ctx.lineWidth = 2.4; ctx.beginPath();
         for (var q = 0; q <= 300; q++) { var u = -0.8 + 1.6 * q / 300, x = u / 0.8 * dl / 2, b = PHYS.slab(x, dl); if (q) ctx.lineTo(X(u), Y(b)); else ctx.moveTo(X(u), Y(b)); }
         ctx.stroke();
-        txt('B/B₀', R.x - 30, R.y + 4, T.figInk, 'left', 11); txt('1', R.x - 4, Y(1) + 4, T.figInk, 'right', 11); txt('0', R.x - 4, Y(0) + 4, T.figInk, 'right', 11);
+        txt('B/B₀', R.x - 30, R.y + R.h / 2, T.figInk, 'left', 11); txt('1', R.x - 4, Y(1) + 4, T.figInk, 'right', 11); txt('0', R.x - 4, Y(0) + 4, T.figInk, 'right', 11);
         txt('−d/2', X(-0.8), R.y + R.h + 14, T.figInk, 'center', 11); txt('d/2', X(0.8), R.y + R.h + 14, T.figInk, 'center', 11); txt('0', X(0), R.y + R.h + 14, T.figInk, 'center', 11);
         txt('판 단면의 장 (d/λ_L(T) = ' + dl.toFixed(1) + ')', C.x + C.w / 2, C.y + 14, T.figInk, 'center', 12);
         txt('마이스너 상태: λ_L 안쪽만 장이 스며든다', C.x + C.w / 2, C.y + C.h - 6, T.figMuted, 'center', 11);
