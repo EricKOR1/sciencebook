@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 1120" class="fig-small" role="img" aria-labelledby="t-nucl-2-shell-levels d-nucl-2-shell-levels">
   <title id="t-nucl-2-shell-levels">그림 핵·입자물리학 2-6 껍질 모형의 준위 — 조화 진동자, 우즈–색슨, 스핀–궤도 결합</title>
-  <desc id="d-nucl-2-shell-levels">세로는 에너지(눈금 없는 모식)이다. 왼쪽 단은 3차원 조화 진동자의 껍질 𝒩 = 0~6 과 껍질마다의 자리 수 (𝒩 + 1)(𝒩 + 2), 누적 2, 8, 20, 40, 70, 112, 168 이다. 가운데 단은 우즈–색슨 퍼텐셜에서 같은 껍질 안의 l 이 갈라진 준위로, l 이 클수록 낮다. 오른쪽 단은 스핀–궤도 결합으로 각 준위가 j = l ± ½ 로 갈라진 것으로 j = l + ½ 이 아래이고 갈라짐은 2l + 1 에 비례한다. 오른쪽 끝에 준위 이름, 자리 수 2j + 1, 누적 수를 적었고 큰 틈마다 마법수 2, 8, 20, 28, 50, 82, 126 을 동그라미로 표시했다. 붉은 준위 1f7/2, 1g9/2, 1h11/2, 1i13/2 는 아래 껍질 무리로 내려온 침입 준위이다.</desc>
+  <desc id="d-nucl-2-shell-levels">세로는 에너지(눈금 없는 모식)이다. 왼쪽 단은 3차원 조화 진동자의 껍질 𝒩 = 0~6 과 껍질마다의 자리 수 (𝒩 + 1)(𝒩 + 2), 누적 2, 8, 20, 40, 70, 112, 168 이다. 가운데 단은 우즈–색슨 퍼텐셜에서 같은 껍질 안의 l 이 갈라진 준위로, l 이 클수록 낮다. 오른쪽 단은 스핀–궤도 결합으로 각 준위가 j = l ± ½ 로 갈라진 것으로 j = l + ½ 이 아래이고 갈라짐은 2l + 1 에 비례한다. 오른쪽 끝에 준위 이름, 자리 수 2j + 1, 누적 수를 적었고 큰 틈마다 마법수 2, 8, 20, 28, 50, 82, 126 을 동그라미로 표시했다. 붉은 준위 1f7/2, 1g9/2, 1h11/2, 1i13/2 는 아래 껍질 무리로 내려온 침입 준위이다. 무리 안에서 가까운 준위의 순서는 양성자(²⁰⁷Tl, ²⁰⁹Bi)에 맞춘 것이다. 중성자는 2d5/2 가 1g7/2 아래(⁹¹Zr 5/2⁺), 2d3/2 가 50~82 무리의 맨 위(¹³⁷Ba 3/2⁺)이고, 82 바로 위 첫 준위는 2f7/2(¹³³Sn)이다.</desc>
   <style>
     .nucl-2-shell-levels-sink{fill:none;stroke:var(--fig-ink)}
     .nucl-2-shell-levels-fink{fill:var(--fig-ink);stroke:none}
@@ -284,7 +284,8 @@
   <text x="260.0" y="372.5" class="nucl-2-shell-levels-tink nucl-2-shell-levels-b" style="font-size:14px" text-anchor="middle">82</text>
   <circle cx="260.0" cy="214.7" r="13.0" class="nucl-2-shell-levels-fsamber" style="stroke:var(--fig-amber);stroke-width:1.6"/>
   <text x="260.0" y="219.7" class="nucl-2-shell-levels-tink nucl-2-shell-levels-b" style="font-size:14px" text-anchor="middle">126</text>
-  <text x="12.0" y="1068.0" class="nucl-2-shell-levels-tmuted" style="font-size:13px" text-anchor="start">세로축은 눈금 없는 모식. 붉은색: 침입 준위.</text>
-  <text x="12.0" y="1086.0" class="nucl-2-shell-levels-tmuted" style="font-size:13px" text-anchor="start">가까운 준위(1g7/2와 2d5/2, 1h9/2와 2f7/2 등)의 순서는</text>
-  <text x="12.0" y="1104.0" class="nucl-2-shell-levels-tmuted" style="font-size:13px" text-anchor="start">양성자·중성자와 핵에 따라 바뀐다(본문).</text>
+  <text x="12.0" y="1050.0" class="nucl-2-shell-levels-tmuted" style="font-size:13px" text-anchor="start">세로축은 눈금 없는 모식. 붉은색: 침입 준위.</text>
+  <text x="12.0" y="1068.0" class="nucl-2-shell-levels-tmuted" style="font-size:13px" text-anchor="start">무리 안 가까운 준위의 순서는 양성자 기준(²⁰⁷Tl·²⁰⁹Bi).</text>
+  <text x="12.0" y="1086.0" class="nucl-2-shell-levels-tmuted" style="font-size:13px" text-anchor="start">중성자는 2d5/2 가 1g7/2 아래(⁹¹Zr 5/2⁺), 2d3/2 가</text>
+  <text x="12.0" y="1104.0" class="nucl-2-shell-levels-tmuted" style="font-size:13px" text-anchor="start">50~82 의 맨 위(¹³⁷Ba 3/2⁺), 82 바로 위는 2f7/2(¹³³Sn).</text>
 </svg>
