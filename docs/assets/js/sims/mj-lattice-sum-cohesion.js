@@ -89,11 +89,17 @@ Sims.register('mj-lattice-sum-cohesion', {
 
     // ── 3D
     var SHC = ['figRed', 'figAmber', 'figGreen', 'figTeal', 'figBlue', 'figViolet'];
+    // 화면 왼쪽 위(xs, ys)에 고정되는 이름표: 그 화면 점으로 투영되는 3D 점(깊이 0)을 역회전으로 구한다(돌려도 잘리지 않게)
+    function hud(S, xs, ys) {
+      var u = Math.min(S.w, S.h * 1.25) * 0.15 * S.zoom, X = (xs - S.w / 2) / u, Y = (S.h / 2 - ys) / u;
+      var cy = Math.cos(S.yaw), sy = Math.sin(S.yaw), cp = Math.cos(S.pitch), sp = Math.sin(S.pitch), z1 = -Y * sp;
+      return [X * cy - z1 * sy, Y * cp, X * sy + z1 * cy];
+    }
     var S = api.scene3d({
       yaw: 0.55, pitch: 0.32, dist: 14, scale: 0.15,
       aspect: function (wd) { return wd < 560 ? 0.9 : 0.42; },
       label: '기준 원자와 이웃 껍질을 색칠한 결정 조각, 또는 암염 구조의 에브옌 정육면체',
-      draw: function (g, T) {
+      draw: function (g, T, S3) {
         if (st.ionic) {
           var n3 = Math.min(st.cube, 2), i, j, k;
           for (i = -n3; i <= n3; i++) for (j = -n3; j <= n3; j++) for (k = -n3; k <= n3; k++) {
@@ -103,7 +109,7 @@ Sims.register('mj-lattice-sum-cohesion', {
           }
           var e = n3 * 1.2, cs = [[-e, -e, -e], [e, -e, -e], [e, e, -e], [-e, e, -e], [-e, -e, e], [e, -e, e], [e, e, e], [-e, e, e]];
           [[0, 1], [1, 2], [2, 3], [3, 0], [4, 5], [5, 6], [6, 7], [7, 4], [0, 4], [1, 5], [2, 6], [3, 7]].forEach(function (q) { g.line(cs[q[0]], cs[q[1]], T.figMuted, { width: 1.2 }); });
-          g.text([0, e + 0.7, 0], '에브옌 정육면체 n = ' + n3 + (st.cube > 2 ? ' (3D 는 2까지)' : '') + ' — 흐릴수록 가중치 작음', { size: 12, color: T.figInk });
+          g.text(hud(S3, 10, 12), '에브옌 정육면체 n = ' + n3 + (st.cube > 2 ? ' (3D 는 2까지)' : '') + ' — 흐릴수록 가중치 작음', { size: 12, color: T.figInk, align: 'left' });
           return;
         }
         var D = STR[st.key], RD = 2.95, sc = 1.05;
@@ -115,7 +121,7 @@ Sims.register('mj-lattice-sum-cohesion', {
           else g.sphere(p, 0.1, T.figLine, { alpha: 0.6, flat: true });
         });
         var shown = 0; D.shells.forEach(function (sh, i) { if (sh.r <= RD) shown = i + 1; });
-        g.text([0, RD * sc + 0.5, 0], D.name + ': 껍질 ' + Math.min(st.n, shown) + '개 색칠' + (st.n > shown ? ' (그림은 ' + shown + '째 껍질까지)' : ''), { size: 12, color: T.figInk });
+        g.text(hud(S3, 10, 12), D.name + ': 껍질 ' + Math.min(st.n, shown) + '개 색칠' + (st.n > shown ? ' (그림은 ' + shown + '째 껍질까지)' : ''), { size: 12, color: T.figInk, align: 'left' });
       }
     });
 
