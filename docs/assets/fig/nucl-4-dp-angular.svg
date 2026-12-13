@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="t-nucl-4-dp-angular d-nucl-4-dp-angular">
+  <title id="t-nucl-4-dp-angular">그림 핵·입자물리학 4-3 (d, p) 벗기기 반응의 각분포와 운동량 전달</title>
+  <desc id="d-nucl-4-dp-angular">왼쪽: ¹⁶O(d, p)¹⁷O 를 평면파(버틀러) 근사 dσ/dΩ ∝ |j_l(qR)|² 로 계산한 개략(중수소 실험실 에너지 20 MeV, R = 6.2 fm; 실제 각분포는 골이 메워져 덜 깊다). l = 0(들뜬 상태 1/2⁺)은 0° 에서 가장 크고 약 22° 에 골이 있으며, l = 2(바닥 상태 5/2⁺)는 0° 근처가 낮고 약 24° 에 첫 봉우리가 있다. 오른쪽: 들어오는 중수소 운동량 p_d, 나가는 양성자 운동량 p_p(각 θ), 중성자가 받는 q = p_d − p_p. 중성자가 반지름 R 의 핵 표면에 붙으려면 qR ≈ lħ.</desc>
+  <style>
+    .nucl-4-dp-angular-sink{fill:none;stroke:var(--fig-ink)}
+    .nucl-4-dp-angular-fink{fill:var(--fig-ink);stroke:none}
+    .nucl-4-dp-angular-tink{fill:var(--fig-ink)}
+    .nucl-4-dp-angular-smuted{fill:none;stroke:var(--fig-muted)}
+    .nucl-4-dp-angular-fmuted{fill:var(--fig-muted);stroke:none}
+    .nucl-4-dp-angular-tmuted{fill:var(--fig-muted)}
+    .nucl-4-dp-angular-sline{fill:none;stroke:var(--fig-line)}
+    .nucl-4-dp-angular-fline{fill:var(--fig-line);stroke:none}
+    .nucl-4-dp-angular-tline{fill:var(--fig-line)}
+    .nucl-4-dp-angular-sblue{fill:none;stroke:var(--fig-blue)}
+    .nucl-4-dp-angular-fblue{fill:var(--fig-blue);stroke:none}
+    .nucl-4-dp-angular-tblue{fill:var(--fig-blue)}
+    .nucl-4-dp-angular-sred{fill:none;stroke:var(--fig-red)}
+    .nucl-4-dp-angular-fred{fill:var(--fig-red);stroke:none}
+    .nucl-4-dp-angular-tred{fill:var(--fig-red)}
+    .nucl-4-dp-angular-sgreen{fill:none;stroke:var(--fig-green)}
+    .nucl-4-dp-angular-fgreen{fill:var(--fig-green);stroke:none}
+    .nucl-4-dp-angular-tgreen{fill:var(--fig-green)}
+    .nucl-4-dp-angular-samber{fill:none;stroke:var(--fig-amber)}
+    .nucl-4-dp-angular-famber{fill:var(--fig-amber);stroke:none}
+    .nucl-4-dp-angular-tamber{fill:var(--fig-amber)}
+    .nucl-4-dp-angular-sviolet{fill:none;stroke:var(--fig-violet)}
+    .nucl-4-dp-angular-fviolet{fill:var(--fig-violet);stroke:none}
+    .nucl-4-dp-angular-tviolet{fill:var(--fig-violet)}
+    .nucl-4-dp-angular-steal{fill:none;stroke:var(--fig-teal)}
+    .nucl-4-dp-angular-fteal{fill:var(--fig-teal);stroke:none}
+    .nucl-4-dp-angular-tteal{fill:var(--fig-teal)}
+    .nucl-4-dp-angular-saccent{fill:none;stroke:var(--fig-accent)}
+    .nucl-4-dp-angular-faccent{fill:var(--fig-accent);stroke:none}
+    .nucl-4-dp-angular-taccent{fill:var(--fig-accent)}
+    .nucl-4-dp-angular-spaper{fill:none;stroke:var(--fig-paper)}
+    .nucl-4-dp-angular-fpaper{fill:var(--fig-paper);stroke:none}
+    .nucl-4-dp-angular-tpaper{fill:var(--fig-paper)}
+    .nucl-4-dp-angular-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .nucl-4-dp-angular-fsred{fill:var(--fig-soft-red);stroke:none}
+    .nucl-4-dp-angular-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .nucl-4-dp-angular-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .nucl-4-dp-angular-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .nucl-4-dp-angular-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .nucl-4-dp-angular-fpaper{fill:var(--fig-paper)}
+    .nucl-4-dp-angular-fpanel{fill:var(--fig-panel)}
+    .nucl-4-dp-angular-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .nucl-4-dp-angular-it{font-style:italic}
+    .nucl-4-dp-angular-b{font-weight:600}
+  </style>
+  <line x1="82.0" y1="40.0" x2="82.0" y2="350.0" class="nucl-4-dp-angular-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="142.0" y1="40.0" x2="142.0" y2="350.0" class="nucl-4-dp-angular-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="202.0" y1="40.0" x2="202.0" y2="350.0" class="nucl-4-dp-angular-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="262.0" y1="40.0" x2="262.0" y2="350.0" class="nucl-4-dp-angular-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="322.0" y1="40.0" x2="322.0" y2="350.0" class="nucl-4-dp-angular-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="382.0" y1="40.0" x2="382.0" y2="350.0" class="nucl-4-dp-angular-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="442.0" y1="40.0" x2="442.0" y2="350.0" class="nucl-4-dp-angular-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="82.0" y1="336.8" x2="442.0" y2="336.8" class="nucl-4-dp-angular-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="82.0" y1="200.4" x2="442.0" y2="200.4" class="nucl-4-dp-angular-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="82.0" y1="64.0" x2="442.0" y2="64.0" class="nucl-4-dp-angular-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="82.0" y1="350.0" x2="442.0" y2="350.0" class="nucl-4-dp-angular-sink" style="stroke-width:1.3"/>
+  <line x1="82.0" y1="40.0" x2="82.0" y2="350.0" class="nucl-4-dp-angular-sink" style="stroke-width:1.3"/>
+  <line x1="82.0" y1="350.0" x2="82.0" y2="355.0" class="nucl-4-dp-angular-sink" style="stroke-width:1"/>
+  <text x="82.0" y="369.0" class="nucl-4-dp-angular-tink" style="font-size:14px" text-anchor="middle">0</text>
+  <line x1="142.0" y1="350.0" x2="142.0" y2="355.0" class="nucl-4-dp-angular-sink" style="stroke-width:1"/>
+  <text x="142.0" y="369.0" class="nucl-4-dp-angular-tink" style="font-size:14px" text-anchor="middle">10</text>
+  <line x1="202.0" y1="350.0" x2="202.0" y2="355.0" class="nucl-4-dp-angular-sink" style="stroke-width:1"/>
+  <text x="202.0" y="369.0" class="nucl-4-dp-angular-tink" style="font-size:14px" text-anchor="middle">20</text>
+  <line x1="262.0" y1="350.0" x2="262.0" y2="355.0" class="nucl-4-dp-angular-sink" style="stroke-width:1"/>
+  <text x="262.0" y="369.0" class="nucl-4-dp-angular-tink" style="font-size:14px" text-anchor="middle">30</text>
+  <line x1="322.0" y1="350.0" x2="322.0" y2="355.0" class="nucl-4-dp-angular-sink" style="stroke-width:1"/>
+  <text x="322.0" y="369.0" class="nucl-4-dp-angular-tink" style="font-size:14px" text-anchor="middle">40</text>
+  <line x1="382.0" y1="350.0" x2="382.0" y2="355.0" class="nucl-4-dp-angular-sink" style="stroke-width:1"/>
+  <text x="382.0" y="369.0" class="nucl-4-dp-angular-tink" style="font-size:14px" text-anchor="middle">50</text>
+  <line x1="442.0" y1="350.0" x2="442.0" y2="355.0" class="nucl-4-dp-angular-sink" style="stroke-width:1"/>
+  <text x="442.0" y="369.0" class="nucl-4-dp-angular-tink" style="font-size:14px" text-anchor="middle">60</text>
+  <line x1="77.0" y1="336.8" x2="82.0" y2="336.8" class="nucl-4-dp-angular-sink" style="stroke-width:1"/>
+  <text x="74.0" y="341.3" class="nucl-4-dp-angular-tink" style="font-size:14px" text-anchor="end">10<tspan dy="-6" style="font-size:10px">−2</tspan><tspan dy="6">​</tspan></text>
+  <line x1="79.0" y1="295.7" x2="82.0" y2="295.7" class="nucl-4-dp-angular-sink" style="stroke-width:0.8"/>
+  <line x1="79.0" y1="271.7" x2="82.0" y2="271.7" class="nucl-4-dp-angular-sink" style="stroke-width:0.8"/>
+  <line x1="79.0" y1="254.7" x2="82.0" y2="254.7" class="nucl-4-dp-angular-sink" style="stroke-width:0.8"/>
+  <line x1="79.0" y1="241.5" x2="82.0" y2="241.5" class="nucl-4-dp-angular-sink" style="stroke-width:0.8"/>
+  <line x1="79.0" y1="230.7" x2="82.0" y2="230.7" class="nucl-4-dp-angular-sink" style="stroke-width:0.8"/>
+  <line x1="79.0" y1="221.5" x2="82.0" y2="221.5" class="nucl-4-dp-angular-sink" style="stroke-width:0.8"/>
+  <line x1="79.0" y1="213.6" x2="82.0" y2="213.6" class="nucl-4-dp-angular-sink" style="stroke-width:0.8"/>
+  <line x1="79.0" y1="206.6" x2="82.0" y2="206.6" class="nucl-4-dp-angular-sink" style="stroke-width:0.8"/>
+  <line x1="77.0" y1="200.4" x2="82.0" y2="200.4" class="nucl-4-dp-angular-sink" style="stroke-width:1"/>
+  <text x="74.0" y="204.9" class="nucl-4-dp-angular-tink" style="font-size:14px" text-anchor="end">10<tspan dy="-6" style="font-size:10px">−1</tspan><tspan dy="6">​</tspan></text>
+  <line x1="79.0" y1="159.3" x2="82.0" y2="159.3" class="nucl-4-dp-angular-sink" style="stroke-width:0.8"/>
+  <line x1="79.0" y1="135.3" x2="82.0" y2="135.3" class="nucl-4-dp-angular-sink" style="stroke-width:0.8"/>
+  <line x1="79.0" y1="118.3" x2="82.0" y2="118.3" class="nucl-4-dp-angular-sink" style="stroke-width:0.8"/>
+  <line x1="79.0" y1="105.1" x2="82.0" y2="105.1" class="nucl-4-dp-angular-sink" style="stroke-width:0.8"/>
+  <line x1="79.0" y1="94.3" x2="82.0" y2="94.3" class="nucl-4-dp-angular-sink" style="stroke-width:0.8"/>
+  <line x1="79.0" y1="85.1" x2="82.0" y2="85.1" class="nucl-4-dp-angular-sink" style="stroke-width:0.8"/>
+  <line x1="79.0" y1="77.2" x2="82.0" y2="77.2" class="nucl-4-dp-angular-sink" style="stroke-width:0.8"/>
+  <line x1="79.0" y1="70.3" x2="82.0" y2="70.3" class="nucl-4-dp-angular-sink" style="stroke-width:0.8"/>
+  <line x1="77.0" y1="64.0" x2="82.0" y2="64.0" class="nucl-4-dp-angular-sink" style="stroke-width:1"/>
+  <text x="74.0" y="68.5" class="nucl-4-dp-angular-tink" style="font-size:14px" text-anchor="end">1</text>
+  <polyline points="82.0,63.3 87.4,63.6 92.8,64.5 98.2,65.9 103.0,67.7 108.4,70.3 113.2,73.1 118.0,76.5 122.8,80.3 127.6,84.8 132.4,89.8 137.2,95.5 141.4,101.0 145.6,107.0 149.8,113.7 154.0,121.0 158.2,129.1 164.8,143.3 171.4,159.9 177.4,177.5 182.8,195.7 188.2,216.8 193.0,238.4 196.6,256.5 204.4,298.9 206.8,310.8 208.6,318.1 209.8,321.9 211.0,324.5 212.2,325.8 212.8,326.0 213.4,325.8 214.6,324.6 215.8,322.1 217.0,318.7 220.0,307.0 229.0,265.7 234.4,244.2 238.0,231.9 241.6,221.1 245.2,211.5 248.8,203.0 253.0,194.5 257.2,187.1 262.0,179.9 266.8,174.0 271.6,169.2 277.0,164.9 282.4,161.7 287.8,159.6 290.8,158.8 294.4,158.3 298.0,158.1 301.6,158.4 305.2,159.1 308.8,160.1 312.4,161.5 316.0,163.3 319.6,165.5 323.2,168.0 330.4,174.3 337.6,182.2 344.2,190.9 349.6,199.3 354.4,207.6 359.8,218.1 364.6,228.4 370.0,241.3 375.4,255.6 389.8,297.9 394.0,309.5 396.4,315.2 398.8,320.0 401.2,323.4 403.0,325.1 404.2,325.7 405.4,326.0 406.6,325.8 407.8,325.3 410.2,323.2 413.2,318.8 418.0,309.2 433.0,274.4 437.8,264.6 442.0,256.8" class="nucl-4-dp-angular-sblue" style="stroke-width:2.4;stroke-linejoin:round"/>
+  <polyline points="82.0,274.8 90.4,274.4 99.4,272.9 108.4,270.6 118.0,267.1 125.8,263.7 134.8,259.3 163.6,243.8 174.4,238.3 185.2,233.4 195.4,229.4 205.0,226.6 214.6,224.6 223.6,223.6 232.6,223.5 239.8,224.1 246.4,225.3 253.0,227.0 259.6,229.2 266.2,232.1 272.8,235.6 279.4,239.7 285.4,244.0 290.8,248.3 296.8,253.5 302.8,259.3 308.8,265.6 319.6,278.0 340.6,303.8 349.0,313.0 353.8,317.5 358.0,320.8 362.2,323.3 366.4,325.0 370.6,325.9 375.4,325.8 380.2,324.8 385.0,323.0 389.2,320.8 394.0,317.9 413.2,304.7 422.8,298.6 432.4,293.6 442.0,289.9" class="nucl-4-dp-angular-sred" style="stroke-width:2.2;stroke-linejoin:round;stroke-dasharray:7 4"/>
+  <text x="24.0" y="195.0" class="nucl-4-dp-angular-tink" style="font-size:15px" text-anchor="middle" transform="rotate(-90 24.0 195.0)">d<tspan style="font-style:italic">σ</tspan>/d<tspan style="font-style:italic">Ω</tspan> (임의 단위, 로그)</text>
+  <text x="262.0" y="396.0" class="nucl-4-dp-angular-tink" style="font-size:15px" text-anchor="middle">질량 중심 각 <tspan style="font-style:italic">θ</tspan> (°)</text>
+  <text x="106.0" y="54.0" class="nucl-4-dp-angular-tblue nucl-4-dp-angular-b" style="font-size:15px" text-anchor="start"><tspan style="font-style:italic">l</tspan> = 0</text>
+  <text x="235.0" y="213.4" class="nucl-4-dp-angular-tred nucl-4-dp-angular-b" style="font-size:15px" text-anchor="start"><tspan style="font-style:italic">l</tspan> = 2</text>
+  <line x1="480.0" y1="250.0" x2="662.0" y2="250.0" class="nucl-4-dp-angular-sink" style="stroke-width:2.2"/>
+  <polygon points="670.0,250.0 661.0,254.2 661.0,245.8" class="nucl-4-dp-angular-fink"/>
+  <text x="575.0" y="272.0" class="nucl-4-dp-angular-tink" style="font-size:16px" text-anchor="middle">*<tspan style="font-style:italic">p</tspan>*<tspan dy="5" style="font-size:11px">d</tspan><tspan dy="-5">​</tspan></text>
+  <line x1="480.0" y1="250.0" x2="623.4" y2="186.1" class="nucl-4-dp-angular-sblue" style="stroke-width:2.2"/>
+  <polygon points="630.7,182.9 624.2,190.4 620.8,182.7" class="nucl-4-dp-angular-fblue"/>
+  <text x="543.4" y="206.4" class="nucl-4-dp-angular-tblue" style="font-size:16px" text-anchor="end">*<tspan style="font-style:italic">p</tspan>*<tspan dy="5" style="font-size:11px">p</tspan><tspan dy="-5">​</tspan></text>
+  <line x1="630.7" y1="182.9" x2="666.0" y2="243.1" class="nucl-4-dp-angular-sred" style="stroke-width:2.2"/>
+  <polygon points="670.0,250.0 661.8,244.4 669.1,240.1" class="nucl-4-dp-angular-fred"/>
+  <text x="648.7" y="218.4" class="nucl-4-dp-angular-tred" style="font-size:16px" text-anchor="start">*<tspan style="font-style:italic">q</tspan>*</text>
+  <polyline points="526.0,250.0 525.9,247.6 525.7,245.2 525.4,242.8 525.0,240.4 524.4,238.1 523.7,235.8 522.9,233.5 522.0,231.3" class="nucl-4-dp-angular-smuted" style="stroke-width:1.2;stroke-linejoin:round"/>
+  <text x="532.0" y="244.0" class="nucl-4-dp-angular-tink" style="font-size:15px" text-anchor="start"><tspan style="font-style:italic">θ</tspan></text>
+  <text x="580.0" y="66.0" class="nucl-4-dp-angular-tink nucl-4-dp-angular-b" style="font-size:15px" text-anchor="middle">운동량 전달</text>
+  <text x="580.0" y="88.0" class="nucl-4-dp-angular-tink" style="font-size:15px" text-anchor="middle">*<tspan style="font-style:italic">q</tspan><tspan style="font-style:italic"> = </tspan><tspan style="font-style:italic">p</tspan><tspan style="font-style:italic">_{d} − </tspan><tspan style="font-style:italic">p</tspan>*<tspan dy="4" style="font-size:10px">p</tspan><tspan dy="-4">​</tspan></text>
+  <circle cx="560.0" cy="345.0" r="34.0" class="nucl-4-dp-angular-fsamber" style="stroke:var(--fig-ink);stroke-width:1.4"/>
+  <line x1="560.0" y1="345.0" x2="560.0" y2="311.0" class="nucl-4-dp-angular-sink" style="stroke-width:1.2"/>
+  <text x="565.0" y="335.0" class="nucl-4-dp-angular-tink" style="font-size:14px" text-anchor="start"><tspan style="font-style:italic">R</tspan></text>
+  <line x1="500.0" y1="311.0" x2="616.0" y2="311.0" class="nucl-4-dp-angular-sred" style="stroke-width:2.2"/>
+  <polygon points="624.0,311.0 615.0,315.2 615.0,306.8" class="nucl-4-dp-angular-fred"/>
+  <text x="630.0" y="316.0" class="nucl-4-dp-angular-tred" style="font-size:15px" text-anchor="start">*<tspan style="font-style:italic">q</tspan>*</text>
+  <text x="612.0" y="357.0" class="nucl-4-dp-angular-tink" style="font-size:15px" text-anchor="start"><tspan style="font-style:italic">qR</tspan> ≈ <tspan style="font-style:italic">l</tspan>ħ</text>
+  <text x="520.0" y="375.0" class="nucl-4-dp-angular-tink" style="font-size:14px" text-anchor="end">핵</text>
+</svg>

@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" role="img" aria-labelledby="t-nucl-4-neutron-cycle d-nucl-4-neutron-cycle">
+  <title id="t-nucl-4-neutron-cycle">그림 핵·입자물리학 4-6 중성자 한 세대의 생애 — 4인자 공식</title>
+  <desc id="d-nucl-4-neutron-cycle">열중성자 N 개에서 시작해 한 바퀴 돈다. 연료에 흡수되는 몫 f, 흡수 하나당 분열 중성자 η, 빠른 분열로 늘어나는 ε, 감속 중 ²³⁸U 공명을 피하는 p, 누설을 피하는 P_NL 을 차례로 곱하면 다음 세대의 열중성자 k N 개가 된다. 가지로 빠지는 것은 감속재·구조재 흡수(1 − f), 연료의 분열 없는 포획, ²³⁸U 공명 포획(1 − p), 바깥으로 누설이다. 괄호 안의 값은 천연 우라늄–흑연 격자의 예(η 1.35, ε 1.03, p 0.90, f 0.90)이고, N = 1000 일 때 누설 전 개수를 함께 적었다.</desc>
+  <style>
+    .nucl-4-neutron-cycle-sink{fill:none;stroke:var(--fig-ink)}
+    .nucl-4-neutron-cycle-fink{fill:var(--fig-ink);stroke:none}
+    .nucl-4-neutron-cycle-tink{fill:var(--fig-ink)}
+    .nucl-4-neutron-cycle-smuted{fill:none;stroke:var(--fig-muted)}
+    .nucl-4-neutron-cycle-fmuted{fill:var(--fig-muted);stroke:none}
+    .nucl-4-neutron-cycle-tmuted{fill:var(--fig-muted)}
+    .nucl-4-neutron-cycle-sline{fill:none;stroke:var(--fig-line)}
+    .nucl-4-neutron-cycle-fline{fill:var(--fig-line);stroke:none}
+    .nucl-4-neutron-cycle-tline{fill:var(--fig-line)}
+    .nucl-4-neutron-cycle-sblue{fill:none;stroke:var(--fig-blue)}
+    .nucl-4-neutron-cycle-fblue{fill:var(--fig-blue);stroke:none}
+    .nucl-4-neutron-cycle-tblue{fill:var(--fig-blue)}
+    .nucl-4-neutron-cycle-sred{fill:none;stroke:var(--fig-red)}
+    .nucl-4-neutron-cycle-fred{fill:var(--fig-red);stroke:none}
+    .nucl-4-neutron-cycle-tred{fill:var(--fig-red)}
+    .nucl-4-neutron-cycle-sgreen{fill:none;stroke:var(--fig-green)}
+    .nucl-4-neutron-cycle-fgreen{fill:var(--fig-green);stroke:none}
+    .nucl-4-neutron-cycle-tgreen{fill:var(--fig-green)}
+    .nucl-4-neutron-cycle-samber{fill:none;stroke:var(--fig-amber)}
+    .nucl-4-neutron-cycle-famber{fill:var(--fig-amber);stroke:none}
+    .nucl-4-neutron-cycle-tamber{fill:var(--fig-amber)}
+    .nucl-4-neutron-cycle-sviolet{fill:none;stroke:var(--fig-violet)}
+    .nucl-4-neutron-cycle-fviolet{fill:var(--fig-violet);stroke:none}
+    .nucl-4-neutron-cycle-tviolet{fill:var(--fig-violet)}
+    .nucl-4-neutron-cycle-steal{fill:none;stroke:var(--fig-teal)}
+    .nucl-4-neutron-cycle-fteal{fill:var(--fig-teal);stroke:none}
+    .nucl-4-neutron-cycle-tteal{fill:var(--fig-teal)}
+    .nucl-4-neutron-cycle-saccent{fill:none;stroke:var(--fig-accent)}
+    .nucl-4-neutron-cycle-faccent{fill:var(--fig-accent);stroke:none}
+    .nucl-4-neutron-cycle-taccent{fill:var(--fig-accent)}
+    .nucl-4-neutron-cycle-spaper{fill:none;stroke:var(--fig-paper)}
+    .nucl-4-neutron-cycle-fpaper{fill:var(--fig-paper);stroke:none}
+    .nucl-4-neutron-cycle-tpaper{fill:var(--fig-paper)}
+    .nucl-4-neutron-cycle-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .nucl-4-neutron-cycle-fsred{fill:var(--fig-soft-red);stroke:none}
+    .nucl-4-neutron-cycle-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .nucl-4-neutron-cycle-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .nucl-4-neutron-cycle-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .nucl-4-neutron-cycle-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .nucl-4-neutron-cycle-fpaper{fill:var(--fig-paper)}
+    .nucl-4-neutron-cycle-fpanel{fill:var(--fig-panel)}
+    .nucl-4-neutron-cycle-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .nucl-4-neutron-cycle-it{font-style:italic}
+    .nucl-4-neutron-cycle-b{font-weight:600}
+  </style>
+  <rect x="30.0" y="40.0" width="190.0" height="62.0" rx="8" class="nucl-4-neutron-cycle-fsblue" style="stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="125.0" y="66.0" class="nucl-4-neutron-cycle-tink" style="font-size:15px" text-anchor="middle">열중성자 <tspan style="font-style:italic">N</tspan> 개</text>
+  <text x="125.0" y="88.0" class="nucl-4-neutron-cycle-tink" style="font-size:14px" text-anchor="middle">(1000)</text>
+  <rect x="265.0" y="40.0" width="190.0" height="62.0" rx="8" class="nucl-4-neutron-cycle-fsamber" style="stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="360.0" y="66.0" class="nucl-4-neutron-cycle-tink" style="font-size:15px" text-anchor="middle">연료에 흡수 <tspan style="font-style:italic">fN</tspan></text>
+  <text x="360.0" y="88.0" class="nucl-4-neutron-cycle-tink" style="font-size:14px" text-anchor="middle">(900)</text>
+  <rect x="500.0" y="40.0" width="190.0" height="62.0" rx="8" class="nucl-4-neutron-cycle-fsred" style="stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="595.0" y="66.0" class="nucl-4-neutron-cycle-tink" style="font-size:15px" text-anchor="middle">분열 중성자 <tspan style="font-style:italic">ηfN</tspan></text>
+  <text x="595.0" y="88.0" class="nucl-4-neutron-cycle-tink" style="font-size:14px" text-anchor="middle">(1215, 빠른 중성자)</text>
+  <rect x="500.0" y="205.0" width="190.0" height="62.0" rx="8" class="nucl-4-neutron-cycle-fsred" style="stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="595.0" y="231.0" class="nucl-4-neutron-cycle-tink" style="font-size:15px" text-anchor="middle">빠른 분열 뒤 <tspan style="font-style:italic">εηfN</tspan></text>
+  <text x="595.0" y="253.0" class="nucl-4-neutron-cycle-tink" style="font-size:14px" text-anchor="middle">(1251)</text>
+  <rect x="265.0" y="205.0" width="190.0" height="62.0" rx="8" class="nucl-4-neutron-cycle-fsgreen" style="stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="360.0" y="231.0" class="nucl-4-neutron-cycle-tink" style="font-size:15px" text-anchor="middle">열중성자로 감속</text>
+  <text x="360.0" y="253.0" class="nucl-4-neutron-cycle-tink" style="font-size:14px" text-anchor="middle"><tspan style="font-style:italic">pεηfN</tspan> (1126)</text>
+  <rect x="30.0" y="205.0" width="190.0" height="62.0" rx="8" class="nucl-4-neutron-cycle-fsblue" style="stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="125.0" y="231.0" class="nucl-4-neutron-cycle-tink" style="font-size:15px" text-anchor="middle">다음 세대 <tspan style="font-style:italic">kN</tspan> 개</text>
+  <text x="125.0" y="253.0" class="nucl-4-neutron-cycle-tink" style="font-size:14px" text-anchor="middle"><tspan style="font-style:italic">k</tspan> = <tspan style="font-style:italic">ηεpf</tspan> · <tspan style="font-style:italic">P</tspan><tspan dy="4" style="font-size:10px">NL</tspan><tspan dy="-4">​</tspan></text>
+  <line x1="220.0" y1="71.0" x2="255.0" y2="71.0" class="nucl-4-neutron-cycle-sink" style="stroke-width:2.0"/>
+  <polygon points="263.0,71.0 254.0,75.2 254.0,66.8" class="nucl-4-neutron-cycle-fink"/>
+  <text x="241.5" y="63.0" class="nucl-4-neutron-cycle-tink" style="font-size:15px" text-anchor="middle">×<tspan style="font-style:italic">f</tspan></text>
+  <line x1="455.0" y1="71.0" x2="490.0" y2="71.0" class="nucl-4-neutron-cycle-sink" style="stroke-width:2.0"/>
+  <polygon points="498.0,71.0 489.0,75.2 489.0,66.8" class="nucl-4-neutron-cycle-fink"/>
+  <text x="476.5" y="63.0" class="nucl-4-neutron-cycle-tink" style="font-size:15px" text-anchor="middle">×<tspan style="font-style:italic">η</tspan></text>
+  <line x1="595.0" y1="102.0" x2="595.0" y2="195.0" class="nucl-4-neutron-cycle-sink" style="stroke-width:2.0"/>
+  <polygon points="595.0,203.0 590.8,194.0 599.2,194.0" class="nucl-4-neutron-cycle-fink"/>
+  <text x="603.0" y="160.0" class="nucl-4-neutron-cycle-tink" style="font-size:15px" text-anchor="start">×<tspan style="font-style:italic">ε</tspan> (1.03)</text>
+  <line x1="500.0" y1="236.0" x2="465.0" y2="236.0" class="nucl-4-neutron-cycle-sink" style="stroke-width:2.0"/>
+  <polygon points="457.0,236.0 466.0,231.8 466.0,240.2" class="nucl-4-neutron-cycle-fink"/>
+  <text x="478.0" y="228.0" class="nucl-4-neutron-cycle-tink" style="font-size:15px" text-anchor="middle">×<tspan style="font-style:italic">p</tspan></text>
+  <line x1="265.0" y1="236.0" x2="230.0" y2="236.0" class="nucl-4-neutron-cycle-sink" style="stroke-width:2.0"/>
+  <polygon points="222.0,236.0 231.0,231.8 231.0,240.2" class="nucl-4-neutron-cycle-fink"/>
+  <text x="243.0" y="228.0" class="nucl-4-neutron-cycle-tink" style="font-size:14px" text-anchor="middle">×<tspan style="font-style:italic">P</tspan><tspan dy="4" style="font-size:10px">NL</tspan><tspan dy="-4">​</tspan></text>
+  <line x1="125.0" y1="205.0" x2="125.0" y2="112.0" class="nucl-4-neutron-cycle-sblue" style="stroke-width:2.2"/>
+  <polygon points="125.0,104.0 129.2,113.0 120.8,113.0" class="nucl-4-neutron-cycle-fblue"/>
+  <text x="118.0" y="160.0" class="nucl-4-neutron-cycle-tblue" style="font-size:14px" text-anchor="end">다음 세대로</text>
+  <text x="241.0" y="98.0" class="nucl-4-neutron-cycle-tmuted" style="font-size:13px" text-anchor="middle">(0.90)</text>
+  <text x="476.0" y="98.0" class="nucl-4-neutron-cycle-tmuted" style="font-size:13px" text-anchor="middle">(1.35)</text>
+  <text x="478.0" y="262.0" class="nucl-4-neutron-cycle-tmuted" style="font-size:13px" text-anchor="middle">(0.90)</text>
+  <line x1="242.0" y1="76.0" x2="242.0" y2="132.0" class="nucl-4-neutron-cycle-sred" style="stroke-width:1.6;stroke-dasharray:5 3"/>
+  <polygon points="242.0,140.0 237.8,131.0 246.2,131.0" class="nucl-4-neutron-cycle-fred"/>
+  <text x="242.0" y="158.0" class="nucl-4-neutron-cycle-tred" style="font-size:14px" text-anchor="middle">감속재·구조재 흡수</text>
+  <text x="242.0" y="176.0" class="nucl-4-neutron-cycle-tred" style="font-size:14px" text-anchor="middle">(1 − <tspan style="font-style:italic">f</tspan>)</text>
+  <line x1="477.0" y1="76.0" x2="425.3" y2="134.0" class="nucl-4-neutron-cycle-sred" style="stroke-width:1.6;stroke-dasharray:5 3"/>
+  <polygon points="420.0,140.0 422.8,130.5 429.1,136.1" class="nucl-4-neutron-cycle-fred"/>
+  <text x="420.0" y="158.0" class="nucl-4-neutron-cycle-tred" style="font-size:14px" text-anchor="middle">분열 없는 포획</text>
+  <text x="420.0" y="176.0" class="nucl-4-neutron-cycle-tred" style="font-size:14px" text-anchor="middle">(연료 흡수의 일부)</text>
+  <line x1="478.0" y1="241.0" x2="478.0" y2="322.0" class="nucl-4-neutron-cycle-sred" style="stroke-width:1.6;stroke-dasharray:5 3"/>
+  <polygon points="478.0,330.0 473.8,321.0 482.2,321.0" class="nucl-4-neutron-cycle-fred"/>
+  <text x="478.0" y="348.0" class="nucl-4-neutron-cycle-tred" style="font-size:14px" text-anchor="middle">²³⁸U 공명 포획</text>
+  <text x="478.0" y="366.0" class="nucl-4-neutron-cycle-tred" style="font-size:14px" text-anchor="middle">(1 − <tspan style="font-style:italic">p</tspan>)</text>
+  <line x1="243.0" y1="241.0" x2="243.0" y2="322.0" class="nucl-4-neutron-cycle-sred" style="stroke-width:1.6;stroke-dasharray:5 3"/>
+  <polygon points="243.0,330.0 238.8,321.0 247.2,321.0" class="nucl-4-neutron-cycle-fred"/>
+  <text x="243.0" y="348.0" class="nucl-4-neutron-cycle-tred" style="font-size:14px" text-anchor="middle">바깥으로 누설</text>
+  <text x="243.0" y="366.0" class="nucl-4-neutron-cycle-tred" style="font-size:14px" text-anchor="middle">(1 − <tspan style="font-style:italic">P</tspan><tspan dy="4" style="font-size:10px">NL</tspan><tspan dy="-4">​</tspan>)</text>
+  <text x="360.0" y="440.0" class="nucl-4-neutron-cycle-tink" style="font-size:14px" text-anchor="middle">무한 매질: k∞ = ηεpf = 1.35 × 1.03 × 0.90 × 0.90 ≈ 1.12 (천연 우라늄–흑연, 예제 8)</text>
+  <text x="360.0" y="418.0" class="nucl-4-neutron-cycle-tmuted" style="font-size:13px" text-anchor="middle">괄호 안 개수는 N = 1000 일 때(누설 전)</text>
+</svg>

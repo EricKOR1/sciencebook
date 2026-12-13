@@ -61,21 +61,21 @@
       smear(function () { return 1; }, ec, E * 0.985, nC * D.ms);
       feats.push({ E: ec, n: '콤프턴 끝 (' + E.toFixed(0) + ' keV 선)', k: 'ce' });
       if (kp > 0) { gauss(E - ME, nSE); gauss(E - 2 * ME, nDE); feats.push({ E: E - ME, n: '단일 탈출 봉우리', k: 'se' }); feats.push({ E: E - 2 * ME, n: '이중 탈출 봉우리', k: 'de' }); }
-      // 되튐(후방) 산란: 주변 물질에서 θ = 110°~180° 로 흩어진 광자, 클라인–니시나 가중
-      var fb = p.shield ? 0.03 : 0.006, e = E / ME;
+      // 되튐(후방) 산란: 주변 물질에서 θ = 140°~180° 로 흩어진 광자, 클라인–니시나 가중
+      var fb = Om * (p.shield ? 0.12 : 0.03), e = E / ME;
       var nb_ = N * y * fb;
       smear(function (Ep) {
         var c = 1 - (E / Ep - 1) / e;   // cosθ
-        if (c > Math.cos(110 * Math.PI / 180) || c < -1) return 0;
+        if (c > Math.cos(140 * Math.PI / 180) || c < -1) return 0;
         var r = Ep / E, dsdo = r * r * (r + 1 / r - (1 - c * c));
         var dcdE = E / (e * Ep * Ep);    // |dcosθ/dE'|
         return dsdo * dcdE;
-      }, E / (1 + 2 * e), E / (1 + e * (1 - Math.cos(110 * Math.PI / 180))), nb_ * epsInt(E / (1 + 2 * e), D) * D.pf(E / (1 + 2 * e)));
+      }, E / (1 + 2 * e), E / (1 + e * (1 - Math.cos(140 * Math.PI / 180))), nb_ * epsInt(E / (1 + 2 * e), D) * D.pf(E / (1 + 2 * e)));
       feats.push({ E: E / (1 + 2 * e), n: '되튐 산란 봉우리', k: 'bs' });
     }
     S.gam.forEach(function (g) { photon(g.E, g.y); });
     if (S.ann) photon(ME, S.ann, '소멸 봉우리 (511 keV)');
-    (S.xr || []).forEach(function (x) { gauss(x.E, N * x.y * Om * epsInt(x.E, D) * 0.9); });
+    (S.xr || []).forEach(function (x) { gauss(x.E, N * x.y * Om * epsInt(x.E, D) * 0.5); /* 창·덮개 흡수로 절반쯤 */ });
     if (S.xr) feats.push({ E: 32.1, n: 'Ba K X선', k: 'xr' });
     // 합 봉우리
     function fe(E) { return Om * epsInt(E, D) * D.pf(E); }
@@ -87,7 +87,7 @@
     // 납 차폐: 납 K X선
     if (p.shield) {
       var ntot = 0; S.gam.forEach(function (g) { ntot += g.y; }); if (S.ann) ntot += S.ann;
-      gauss(74.2, N * ntot * 0.004 * 0.8); gauss(84.9, N * ntot * 0.004 * 0.2); feats.push({ E: 75, n: '납 K X선', k: 'pb' });
+      gauss(74.2, N * ntot * Om * 0.02 * 0.8); gauss(84.9, N * ntot * Om * 0.02 * 0.2); feats.push({ E: 75, n: '납 K X선', k: 'pb' });
     }
     // 주변 바탕(⁴⁰K 1461 keV 포함). 차폐하면 1/10
     var bf = (p.shield ? 0.1 : 1) * p.time;
@@ -179,7 +179,10 @@
         ctx.strokeStyle = T.figInk; ctx.beginPath(); ctx.moveTo(g.L, g.T); ctx.lineTo(g.L, g.B); ctx.lineTo(g.R, g.B); ctx.stroke();
         // 스펙트럼: 화소 열마다 최댓값(좁은 봉우리도 보이게)
         var px = Math.max(1, Math.floor(g.R - g.L)), col = new Float64Array(px);
-        for (i = 0; i < M.nb; i++) { var c = Math.min(px - 1, Math.floor((i + 0.5) * M.bw / M.emax * px)); if (cnt[i] > col[c]) col[c] = cnt[i]; }
+        for (var c = 0; c < px; c++) {   // 이 열이 덮는 에너지 구간의 모든 칸 가운데 최댓값
+          var i0 = Math.floor(c / px * M.emax / M.bw), i1 = Math.min(M.nb - 1, Math.floor((c + 1) / px * M.emax / M.bw));
+          for (i = i0; i <= i1; i++) if (cnt[i] > col[c]) col[c] = cnt[i];
+        }
         ctx.beginPath(); ctx.moveTo(g.L, g.B);
         for (i = 0; i < px; i++) { ctx.lineTo(g.L + i, Y(col[i])); ctx.lineTo(g.L + i + 1, Y(col[i])); }
         ctx.lineTo(g.R, g.B); ctx.closePath();
