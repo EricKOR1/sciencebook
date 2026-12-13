@@ -192,11 +192,13 @@
           rK.set(jp + ': 해당 없음');
         }
         var hl = null, mk = null, I = r.i2, Y = r.Y3 / 3;
-        if (r.C === 0 && out.kind !== 'antibaryon') {
+        var hasC = st.list.some(function (q) { return q[0] === 'c'; });   // c c̄ 는 맵시 합이 0 이어도 u, d, s 다중항 밖
+        if (hasC) { mk = null; }
+        else if (out.kind !== 'antibaryon') {
           if (out.kind === 'meson') mk = st.jp % 2 ? 'v' : 'ps';
           else mk = (out.JP.length === 1 || st.jp % 2) ? 'dec' : 'oct';
           hl = [I, Y];
-        } else if (r.C === 0 && out.kind === 'antibaryon') { mk = 'anti'; }
+        } else { mk = 'anti'; }
         drawMult(W, H, mk, hl);
       }
       function wrap(s, x, y, w, col) {

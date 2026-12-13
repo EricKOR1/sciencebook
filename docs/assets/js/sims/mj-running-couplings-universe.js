@@ -2,10 +2,10 @@
 Sims.register('mj-running-couplings-universe', {
   title: '달리는 결합과 초기 우주 — 에너지 눈금 하나로 시간을 거슬러 오르기',
   caption: '에너지 눈금 k_BT 를 움직이면 같은 눈금이 우주의 온도가 되고, 복사 지배기의 식 t ≈ (2.42/√g*)(1 MeV/k_BT)² 초로 그때의 시각이 나온다. 위 칸은 M_Z 에서 1/α₁ = 59.0, 1/α₂ = 29.6, 1/α₃ = 8.47 로 출발하는 표준 모형 1고리 직선(⑮)이고, ' +
-    '가운데 칸은 연표와 그 온도에서 열평형으로 남아 있는 입자이다(진한 칸: k_BT > mc², 옅은 칸: mc²/3 &lt; k_BT &lt; mc² 로 줄어드는 중). g* 는 남아 있는 입자를 계단 근사로 센 값이며, 쿼크·글루온은 150 MeV 위에서만, 파이온은 그 아래에서만 센다. ' +
-    'e⁺e⁻ 소멸 뒤에는 중성미자가 광자보다 차가워 g* 가 약 3.36 으로 내려간다. k_BT &lt; 1 eV 는 물질이 지배하므로 이 식으로 시각을 구하지 않는다. ' +
-    '아래 칸(k_BT 가 0.01~3 MeV 일 때 켜짐)은 n/p 비이다. 동결 온도 T_f = 0.75 MeV × (g*/10.75)^{1/6} (g* = 5.5 + 1.75 N_ν) 까지는 평형 e^{−1.293 MeV/k_BT} 를 따르고, 그 뒤에는 중성자 붕괴 e^{−t/τ_n} 로만 줄다가 핵합성 시각에 모두 ⁴He 로 묶인다(Y_p = 2X_n). ' +
-    '핵합성 시각은 예제 18 의 180 s(η = 6.1×10⁻¹⁰, N_ν = 3)를 기준으로 병목 온도 ∝ 1/ln(1/η) 와 팽창률 ∝ √g* 에 맞춰 옮긴 어림이다. 모든 값은 자릿수 어림이다.'.replace(/&lt;/g, '<'),
+    '가운데 칸은 연표와 그 온도에서 열평형으로 남아 있는 입자이다(진한 칸: k_BT > mc², 옅은 칸: mc²/3 < k_BT < mc² 로 줄어드는 중). g* 는 남아 있는 입자를 계단 근사로 센 값이며, 쿼크·글루온은 150 MeV 위에서만, 파이온은 그 아래에서만 센다. ' +
+    'e⁺e⁻ 소멸 뒤에는 중성미자가 광자보다 차가워 g* 가 약 3.36 으로 내려간다. k_BT < 1 eV 는 물질이 지배하므로 이 식으로 시각을 구하지 않는다. ' +
+    '아래 칸(k_BT 가 0.01~3 MeV 일 때 켜짐)은 n/p 비이다. 동결 온도 T_f = 0.75 MeV × (g*/10.75)^(1/6) (g* = 5.5 + 1.75 N_ν) 까지는 평형 exp(−1.293 MeV/k_BT) 를 따르고, 그 뒤에는 중성자 붕괴 exp(−t/τ_n) 로만 줄다가 핵합성 시각에 모두 ⁴He 로 묶인다(Y_p = 2X_n). ' +
+    '핵합성 시각은 예제 18 의 180 s(η = 6.1×10⁻¹⁰, N_ν = 3)를 기준으로 병목 온도 ∝ 1/ln(1/η) 와 팽창률 ∝ √g* 에 맞춰 옮긴 어림이다. 모든 값은 자릿수 어림이다.',
   init: function (api) {
     var MZ = 91.19, ST = [59.0, 29.6, 8.47], BI = [41 / 10, -19 / 6, -7];
     var st = { lT: -3, eta: 6.1, nnu: 3, tau: 878 };
@@ -75,7 +75,7 @@ Sims.register('mj-running-couplings-universe', {
     function sci(x, d) {
       if (x === 0) return '0';
       var e = Math.floor(Math.log10(x) + 1e-9), m = x / Math.pow(10, e);
-      if (e >= -2 && e <= 3) return x.toPrecision(d || 3).replace(/\.?0+$/, function (z) { return z.indexOf('.') >= 0 && z.length > 1 && /^\.0+$|^0+$/.test(z) ? '' : z; });
+      if (e >= -2 && e <= 3) return String(+x.toPrecision(d || 3));
       return m.toFixed(d ? d - 1 : 2) + '×10' + sup(e);
     }
     function fmtE(g) {
@@ -97,7 +97,7 @@ Sims.register('mj-running-couplings-universe', {
       ctx.clearRect(0, 0, w, h);
       var T = Math.pow(10, st.lT);
       var A = { x: 40, y: 22, w: w - 56, h: h * (narrow ? 0.22 : 0.24) };
-      var M = { x: 16, y: A.y + A.h + 40, w: w - 32, h: h * (narrow ? 0.34 : 0.3) };
+      var M = { x: 16, y: A.y + A.h + 40, w: w - 32, h: h * (narrow ? 0.37 : 0.31) };
       var B = { x: 48, y: M.y + M.h + 30, w: w - 64, h: h - (M.y + M.h + 30) - 34 };
       drawCoup(Tk, A, T, narrow);
       drawTime(Tk, M, T, narrow);
@@ -126,17 +126,16 @@ Sims.register('mj-running-couplings-universe', {
       ctx.font = '11px ' + Tk.fontMono; ctx.fillStyle = Tk.figMuted; ctx.textAlign = 'center';
       for (k = 2; k <= 18; k += (narrow ? 4 : 2)) ctx.fillText('10' + sup(k), X(k), A.y + A.h + 13);
       ctx.textAlign = 'right'; [0, 35, 70].forEach(function (v) { ctx.fillText(String(v), A.x - 4, Y(v) + 4); });
-      txt('세 게이지 결합 1/αᵢ (표준 모형 1고리)', A.x, A.y - 7, Tk.figInk, '600 12px ' + Tk.fontBody);
-      txt('Q (GeV)', A.x + A.w, A.y + A.h + 26, Tk.figInk, '11px ' + Tk.fontBody, 'right');
+      txt('세 게이지 결합 1/αᵢ (표준 모형 1고리, 가로: Q GeV)', A.x, A.y - 7, Tk.figInk, '600 12px ' + Tk.fontBody);
       var lT = Math.log10(T);
       if (lT >= Math.log10(MZ) - 1e-9) {
         var x = X(Math.min(lT, 19));
         ctx.strokeStyle = Tk.figInk; ctx.lineWidth = 1.6; ctx.beginPath(); ctx.moveTo(x, A.y); ctx.lineTo(x, A.y + A.h); ctx.stroke();
         var t = (lT - Math.log10(MZ)) * Math.LN10;
         var vals = ST.map(function (s, i) { return (s - BI[i] / (2 * Math.PI) * t).toFixed(1); });
-        txt(vals.join(' / '), x + (x > A.x + A.w * 0.6 ? -6 : 6), A.y + 14, Tk.figInk, '11px ' + Tk.fontMono, x > A.x + A.w * 0.6 ? 'right' : 'left');
+        txt(vals.join(' / '), x + (x > A.x + A.w * 0.6 ? -6 : 6), A.y + A.h - 8, Tk.figInk, '11px ' + Tk.fontMono, x > A.x + A.w * 0.6 ? 'right' : 'left');
       } else {
-        txt('k_BT < M_Z: 이 직선은 M_Z 위에서만 그린다', A.x + A.w - 6, A.y + 14, Tk.figMuted, '11px ' + Tk.fontBody, 'right');
+        txt(narrow ? 'k_BT < M_Z: M_Z 위에서만 그림' : 'k_BT < M_Z: 이 직선은 M_Z 위에서만 그린다', A.x + A.w - 6, A.y + A.h - 8, Tk.figMuted, '11px ' + Tk.fontBody, 'right');
       }
     }
 
@@ -149,24 +148,24 @@ Sims.register('mj-running-couplings-universe', {
       var lo = -13, hi = 19;
       var X = function (l) { return M.x + (hi - l) / (hi - lo) * M.w; }; // 왼쪽 뜨거움(이름) → 오른쪽 차가움(나중)
       var ya = M.y + 20;
-      txt('연표 (왼쪽 = 이르고 뜨거움, 오른쪽 = 나중)  g* = ' + gstar(T).toFixed(2), M.x, M.y - 8, Tk.figInk, '600 12px ' + Tk.fontBody);
+      txt((narrow ? '연표 (k_BT, GeV)  g* = ' : '연표 (눈금: k_BT, GeV — 왼쪽 = 이르고 뜨거움, 오른쪽 = 나중)  g* = ') + gstar(T).toFixed(2), M.x, M.y - 8, Tk.figInk, '600 12px ' + Tk.fontBody);
       ctx.strokeStyle = Tk.figInk; ctx.lineWidth = 1.2; ctx.beginPath(); ctx.moveTo(M.x, ya); ctx.lineTo(M.x + M.w, ya); ctx.stroke();
       ctx.font = '11px ' + Tk.fontMono; ctx.fillStyle = Tk.figMuted; ctx.textAlign = 'center';
       var step = narrow ? 8 : 4;
       for (var k = -12; k <= 19; k += 1) { var x = X(k); ctx.beginPath(); ctx.moveTo(x, ya - (k % step === 0 ? 5 : 2)); ctx.lineTo(x, ya); ctx.strokeStyle = Tk.figInk; ctx.stroke(); if (k % step === 0) ctx.fillText('10' + sup(k), x, ya - 8); }
-      txt('GeV', M.x + M.w, ya - 8, Tk.figMuted, '11px ' + Tk.fontBody, 'right');
       // 급팽창(가설)
       ctx.setLineDash([4, 3]); ctx.strokeStyle = Tk.figViolet; ctx.lineWidth = 1.2;
       ctx.strokeRect(X(18), ya + 4, X(14) - X(18), 12); ctx.setLineDash([]);
-      txt('급팽창? (가설)', X(16), ya + 30, Tk.figViolet, '11px ' + Tk.fontBody, 'center');
+      txt('급팽창? (가설)', X(14) + 4, ya + 15, Tk.figViolet, '11px ' + Tk.fontBody, 'left');
       // 사건
-      var rowsY = [ya + 46, ya + 74, ya + 46, ya + 74, ya + 102, ya + 130, ya + 46, ya + 74];
+      var dr = narrow ? 24 : 26, R = function (r) { return ya + 46 + (r - 1) * dr; };
+      var rowsY = [R(1), R(3), R(1), R(2), R(3), R(4), R(1), R(2)];
       EV.forEach(function (e, i) {
         var x = X(e[0]), y = rowsY[i];
         ctx.strokeStyle = Tk.figLine; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(x, ya); ctx.lineTo(x, y - 22); ctx.stroke();
         ctx.fillStyle = Tk.figAmber; ctx.beginPath(); ctx.arc(x, ya, 3.5, 0, 7); ctx.fill();
         var al = x < M.x + 50 ? 'left' : (x > M.x + M.w - 50 ? 'right' : 'center');
-        txt(e[1], x, y - 10, Tk.figInk, '600 11px ' + Tk.fontBody, al);
+        txt(narrow && i === 1 ? '전기·약' : e[1], x, y - 10, Tk.figInk, '600 11px ' + Tk.fontBody, al);
         txt(e[2], x, y + 3, Tk.figMuted, '11px ' + Tk.fontBody, al);
       });
       var xn = X(Math.log10(T));
@@ -221,8 +220,8 @@ Sims.register('mj-running-couplings-universe', {
         txt(q[1], X(q[0]) + 4, B.y + 14 + j * 15, Tk.figAmber, '11px ' + Tk.fontBody);
       });
       ctx.setLineDash([]);
-      txt('n/p = ' + npn.toFixed(3) + ' → Y_p = 2Xₙ = ' + b.Y.toFixed(3) + ' (⁴He 로 묶임)', X(b.tn) - 6, Y(npn) - 10, Tk.figBlue, '600 11px ' + Tk.fontBody, 'right');
-      txt('점선: 평형 e^(−1.293 MeV/k_BT)', B.x + 6, B.y + B.h - 8, Tk.figMuted, '11px ' + Tk.fontBody);
+      txt(narrow ? 'Y_p = ' + b.Y.toFixed(3) : 'n/p = ' + npn.toFixed(3) + ' → Y_p = 2Xₙ = ' + b.Y.toFixed(3) + ' (⁴He 로 묶임)', X(b.tn) - 6, Y(npn) - 10, Tk.figBlue, '600 11px ' + Tk.fontBody, 'right');
+      if (!narrow) txt('점선: 평형 exp(−1.293 MeV/k_BT)', B.x + 6, B.y + B.h - 8, Tk.figMuted, '11px ' + Tk.fontBody);
       if (on) {
         var tn = tOf(T), xm = X(Math.min(Math.max(tn, 0.1), 2e4));
         ctx.strokeStyle = Tk.figRed; ctx.lineWidth = 1.8; ctx.beginPath(); ctx.moveTo(xm, B.y); ctx.lineTo(xm, B.y + B.h); ctx.stroke();

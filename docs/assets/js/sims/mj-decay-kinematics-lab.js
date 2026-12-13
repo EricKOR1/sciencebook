@@ -82,7 +82,7 @@
     init: function (api) {
       var T = api.tokens();
       var gauss = gaussFactory();
-      var st = { ci: 0, P: 2.0, res: 0, bgf: 0, mode: 'lab', vec: [], nE: 0,
+      var st = { ci: 0, P: Math.pow(10, 0.3), res: 0, bgf: 0, mode: 'lab', vec: [], nE: 0,
         hE: new Float64Array(40), hA: new Float64Array(40), hM: new Float64Array(50), mSum: 0, mSq: 0, mN: 0,
         beam: 0, targ: 0, Eb: 100 };
       var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.55 : 0.78; }, label: '운동량 그림과 세 히스토그램' });
@@ -93,7 +93,7 @@
         bC.push(api.button(c.name, function () { st.ci = i; bC.forEach(function (b, j) { b.setAttribute('aria-pressed', j === i ? 'true' : 'false'); }); reset(); }, { toggle: true, pressed: i === 0, parent: gp }));
       });
       // 운동량 슬라이더: v ∈ [−2.5, log10 200], 맨 왼쪽은 정지(0)
-      var sP = api.slider({ id: 'mj-decay-kinematics-lab-p', label: '모입자 운동량 P', min: -2.5, max: 2.301, step: 0.001, value: 0.30103,
+      var sP = api.slider({ id: 'mj-decay-kinematics-lab-p', label: '모입자 운동량 P', min: -2.5, max: 2.301, step: 0.001, value: 0.3,
         format: function (v) { return v <= -2.49 ? '0 (정지)' : fmtE(Math.pow(10, v)) + '/c'; },
         onInput: function (v) { st.P = v <= -2.49 ? 0 : Math.pow(10, v); reset(); } });
       var sR = api.slider({ id: 'mj-decay-kinematics-lab-res', label: '운동량 분해능 σ_p/p', min: 0, max: 5, step: 0.1, value: 0,
@@ -290,7 +290,7 @@
         ctx.fillText('비교 기준 질량 문턱: W 쌍 160.7 GeV, 힉스 125.2 GeV', x0, ya + 80);
         [[160.7, 'WW'], [125.2, 'H']].forEach(function (q) {
           ctx.strokeStyle = T.figGreen; ctx.setLineDash([3, 3]); ctx.beginPath(); ctx.moveTo(X(q[0]), 100); ctx.lineTo(X(q[0]), ya); ctx.stroke(); ctx.setLineDash([]);
-          ctx.fillStyle = T.figGreen; ctx.textAlign = q[1] === 'H' ? 'right' : 'left'; ctx.fillText(q[1], X(q[0]) + (q[1] === 'H' ? -3 : 3), ya - 8);
+          ctx.fillStyle = T.figGreen; ctx.textAlign = q[1] === 'H' ? 'right' : 'left'; ctx.fillText(q[1], X(q[0]) + (q[1] === 'H' ? -3 : 3), ya - (q[1] === 'H' ? 24 : 8));   // 두 선이 3 px 남짓 떨어지는 휴대폰 너비에서도 이름표가 겹치지 않게 높이를 엇갈림
         });
       }
       api.onResize(draw);

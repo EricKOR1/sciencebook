@@ -61,12 +61,12 @@ Sims.register('mj-neutrino-oscillation-lab', {
     var b3 = api.button('세 맛 (PMNS)', function () { setMode(3); }, { toggle: true, pressed: false, parent: gMode });
     var gF = api.group(); gF.style.display = 'none';
     var bfe = api.button('처음 νₑ', function () { st.f0 = 0; syncF(); restart(); }, { toggle: true, pressed: true, parent: gF });
-    var bfm = api.button('처음 ν_μ', function () { st.f0 = 1; syncF(); restart(); }, { toggle: true, pressed: false, parent: gF });
+    var bfm = api.button('처음 νμ', function () { st.f0 = 1; syncF(); restart(); }, { toggle: true, pressed: false, parent: gF });
     var bPlay = api.button('재생', function () { st.playing = !st.playing; bPlay.textContent = st.playing ? '멈추기' : '재생'; if (st.playing) { if (st.pos >= 1) st.pos = 0; loop.play(); } else loop.pause(); }, { parent: gF });
 
     var g2 = api.group();
     var sTh = api.slider({ id: 'mj-neutrino-oscillation-lab-th', label: '섞임각 θ', min: 0, max: 45, step: 0.1, value: st.th, parent: g2,
-      format: function (v) { return v.toFixed(1) + '°  (sin²2θ = ' + s22().toFixed(3) + ')'; }, onInput: function (v) { if (lock) return; st.th = v; st.preset = ''; syncP(); draw(); } });
+      format: function (v) { return v.toFixed(1) + '°  (sin²2θ = ' + Math.pow(Math.sin(2 * v * Math.PI / 180), 2).toFixed(3) + ')'; }, onInput: function (v) { if (lock) return; st.th = v; st.preset = ''; syncP(); draw(); } });
     var sDm = api.slider({ id: 'mj-neutrino-oscillation-lab-dm', label: 'Δm²', min: -5, max: -2, step: 'any', value: st.ldm, parent: g2,
       format: function (v) { return sci(Math.pow(10, v)) + ' eV²'; }, onInput: function (v) { if (lock) return; st.ldm = v; st.preset = ''; syncP(); draw(); } });
     var gD = api.group(); gD.style.display = 'none';
@@ -170,10 +170,10 @@ Sims.register('mj-neutrino-oscillation-lab', {
       ctx.textAlign = 'right'; ['0', '0.5', '1'].forEach(function (s, j) { ctx.fillText(s, A.x - 4, Y(j / 2) + 4); });
       ctx.font = '11px ' + T.fontBody; ctx.fillStyle = T.figInk;
       ctx.fillText('L/E (km/GeV)', A.x + A.w, A.y + A.h + 28);
-      title(A, T, '살아남을 확률 P(L/E) — 빨간 점: 지금의 L/E');
+      title(A, T, narrow ? '생존 확률 P(L/E), 빨간 점: 지금' : '살아남을 확률 P(L/E) — 빨간 점: 지금의 L/E');
       ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left';
       ctx.fillStyle = T.figViolet; ctx.fillText('평균 1 − sin²2θ/2', A.x + 6, Y(1 - s22() / 2) + 14);
-      if (Math.log10(LEmax) > x0 && Math.log10(LEmax) < x1) { ctx.fillStyle = T.figAmber; ctx.textAlign = 'center'; ctx.fillText('첫 극대', X(Math.log10(LEmax)), A.y + 14); }
+      if (Math.log10(LEmax) > x0 && Math.log10(LEmax) < x1) { ctx.fillStyle = T.figAmber; ctx.textAlign = 'center'; ctx.fillText('첫 극대', X(Math.log10(LEmax)), A.y + A.h - 6); }
 
       // ── 아래 칸: 스펙트럼
       var reactor = E() < 0.02, Emin, Emax, logx, N0;
@@ -203,7 +203,7 @@ Sims.register('mj-neutrino-oscillation-lab', {
       ticks.forEach(function (t) { ctx.fillText(reactor ? String(Math.round(t * 1000)) : String(+t.toPrecision(2)), XE(t), B.y + B.h + 14); });
       ctx.font = '11px ' + T.fontBody; ctx.fillStyle = T.figInk; ctx.textAlign = 'right';
       ctx.fillText(reactor ? 'E (MeV)' : 'E (GeV, 로그 눈금)', B.x + B.w, B.y + B.h + 28);
-      title(B, T, '검출기 스펙트럼(모식) — 점선: 진동 없음, 색칠: 진동 있음 (L = ' + fmtL(L()) + ')');
+      title(B, T, narrow ? '검출 스펙트럼(모식), 점선: 진동 없음' : '검출기 스펙트럼(모식) — 점선: 진동 없음, 색칠: 진동 있음 (L = ' + fmtL(L()) + ')');
       ctx.textAlign = 'right'; ctx.font = '11px ' + T.fontBody; ctx.fillStyle = T.figMuted;
       ctx.fillText(reactor ? '원자로 반중성미자' : '가속기·대기 빔(모식)', B.x + B.w - 6, B.y + 14);
       rLE.set(fmtLE(LE) + ' km/GeV');
@@ -231,12 +231,12 @@ Sims.register('mj-neutrino-oscillation-lab', {
       var xp = A.x + st.pos * A.w;
       ctx.strokeStyle = T.figInk; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(xp, A.y - 4); ctx.lineTo(xp, A.y + A.h + 4); ctx.stroke();
       ctx.font = '11px ' + T.fontMono; ctx.fillStyle = T.figMuted; ctx.textAlign = 'center';
-      [0, 0.25, 0.5, 0.75, 1].forEach(function (q) { ctx.fillText(fmtL(Lk * q).replace(' km', ''), A.x + q * A.w, A.y + A.h + 14); });
+      (narrow ? [0, 0.5, 1] : [0, 0.25, 0.5, 0.75, 1]).forEach(function (q) { ctx.textAlign = q === 1 ? 'right' : (q === 0 ? 'left' : 'center'); ctx.fillText(fmtL(Lk * q).replace(' km', ''), A.x + q * A.w, A.y + A.h + 14); });
       ctx.textAlign = 'right'; ['0', '0.5', '1'].forEach(function (s, j) { ctx.fillText(s, A.x - 4, Y(j / 2) + 4); });
       ctx.font = '11px ' + T.fontBody; ctx.fillStyle = T.figInk; ctx.fillText('거리 (km)', A.x + A.w, A.y + A.h + 28);
-      title(A, T, '맛 조성의 거리 변화 (E = ' + fmtE(Eg) + ', 처음 ' + (st.f0 === 0 ? 'νₑ' : 'ν_μ') + ')');
+      title(A, T, '맛 조성의 거리 변화 (E = ' + fmtE(Eg) + ', 처음 ' + (st.f0 === 0 ? 'νₑ' : 'νμ') + ')');
       // 아래 칸: 지금 위치의 막대
-      var pnow = P3(Math.max(Lk * st.pos, 1e-9), Eg), names = ['νₑ', 'ν_μ', 'ν_τ'];
+      var pnow = P3(Math.max(Lk * st.pos, 1e-9), Eg), names = ['νₑ', 'νμ', 'ντ'];
       var bx = B.x, by = B.y + B.h * 0.25, bh = Math.min(46, B.h * 0.4), xx = bx;
       for (f = 0; f < 3; f++) { ctx.fillStyle = COL[f]; ctx.fillRect(xx, by, pnow[f] * B.w, bh); xx += pnow[f] * B.w; }
       ctx.strokeStyle = T.figInk; ctx.lineWidth = 1; ctx.strokeRect(bx, by, B.w, bh);
