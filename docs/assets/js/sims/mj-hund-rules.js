@@ -66,6 +66,7 @@
         }
         rG.set(c.g === null ? '— (J = 0)' : gfrac(c.g));
         var pred = (P.cf && P.l === 2);
+        if (P.practice && check() !== 'green') { rG.set('—'); rP.set('—'); rPs.set('—'); rPm.set(ion[1] === null ? '— (본문 표에 없음)' : ion[1].toFixed(1)); return; }
         rP.set(c.p.toFixed(2) + (pred ? ' (결정장이 끔)' : ''));
         rPs.set(c.ps.toFixed(2) + (pred ? ' ← 결정장 속 예측' : ''));
         rPm.set(ion[1] === null ? '— (본문 표에 없음)' : ion[1].toFixed(1));

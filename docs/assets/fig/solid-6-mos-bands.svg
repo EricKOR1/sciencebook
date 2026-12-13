@@ -1,0 +1,223 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 700" role="img" aria-labelledby="t-solid-6-mos-bands d-solid-6-mos-bands">
+  <title id="t-solid-6-mos-bands">그림 고체물리학 6-13 p형 MOS 축전기의 축적·공핍·강한 반전과 MOSFET 의 출력 특성</title>
+  <desc id="d-solid-6-mos-bands">위: 금속 게이트 | 산화막 | p형 규소의 띠 그림 세 칸(일함수 차와 산화막 전하가 없는 이상적인 MOS 로 V_FB 를 기준). 게이트의 E_F,m 은 V_G − V_FB 가 양수이면 규소의 E_F 보다 e(V_G − V_FB)만큼 낮고, 축적에서는 높다. 축적(V_G &lt; V_FB): 띠가 표면에서 위로 휘어 양공이 몰린다. 공핍(V_FB &lt; V_G &lt; V_T): 띠가 아래로 휘고 폭 W 의 공핍층에 이온화된 받개(⊖)만 남는다. 강한 반전(V_G &gt; V_T): 띠 휨 eψ_s = 2eφ_F 로 표면의 E_F − E_i 가 몸체의 E_i − E_F(= eφ_F)와 같아지고, 표면에 얇은 전자층이 생기며 공핍층 폭은 W_max 에 머문다. 아래: 점진적 채널 근사로 계산한 MOSFET 출력 특성. 세로축은 I_D 를 μ_nC_ox W_ch/L 로 나눈 값(V²)이고, 점선 포물선 V_D = V_G − V_T 의 왼쪽이 선형 구간, 오른쪽이 포화 구간이다.</desc>
+  <style>
+    .s6mo-sink{fill:none;stroke:var(--fig-ink)}
+    .s6mo-fink{fill:var(--fig-ink);stroke:none}
+    .s6mo-tink{fill:var(--fig-ink)}
+    .s6mo-smuted{fill:none;stroke:var(--fig-muted)}
+    .s6mo-fmuted{fill:var(--fig-muted);stroke:none}
+    .s6mo-tmuted{fill:var(--fig-muted)}
+    .s6mo-sline{fill:none;stroke:var(--fig-line)}
+    .s6mo-fline{fill:var(--fig-line);stroke:none}
+    .s6mo-tline{fill:var(--fig-line)}
+    .s6mo-sblue{fill:none;stroke:var(--fig-blue)}
+    .s6mo-fblue{fill:var(--fig-blue);stroke:none}
+    .s6mo-tblue{fill:var(--fig-blue)}
+    .s6mo-sred{fill:none;stroke:var(--fig-red)}
+    .s6mo-fred{fill:var(--fig-red);stroke:none}
+    .s6mo-tred{fill:var(--fig-red)}
+    .s6mo-sgreen{fill:none;stroke:var(--fig-green)}
+    .s6mo-fgreen{fill:var(--fig-green);stroke:none}
+    .s6mo-tgreen{fill:var(--fig-green)}
+    .s6mo-samber{fill:none;stroke:var(--fig-amber)}
+    .s6mo-famber{fill:var(--fig-amber);stroke:none}
+    .s6mo-tamber{fill:var(--fig-amber)}
+    .s6mo-sviolet{fill:none;stroke:var(--fig-violet)}
+    .s6mo-fviolet{fill:var(--fig-violet);stroke:none}
+    .s6mo-tviolet{fill:var(--fig-violet)}
+    .s6mo-steal{fill:none;stroke:var(--fig-teal)}
+    .s6mo-fteal{fill:var(--fig-teal);stroke:none}
+    .s6mo-tteal{fill:var(--fig-teal)}
+    .s6mo-saccent{fill:none;stroke:var(--fig-accent)}
+    .s6mo-faccent{fill:var(--fig-accent);stroke:none}
+    .s6mo-taccent{fill:var(--fig-accent)}
+    .s6mo-spaper{fill:none;stroke:var(--fig-paper)}
+    .s6mo-fpaper{fill:var(--fig-paper);stroke:none}
+    .s6mo-tpaper{fill:var(--fig-paper)}
+    .s6mo-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .s6mo-fsred{fill:var(--fig-soft-red);stroke:none}
+    .s6mo-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .s6mo-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .s6mo-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .s6mo-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .s6mo-fpaper{fill:var(--fig-paper)}
+    .s6mo-fpanel{fill:var(--fig-panel)}
+    .s6mo-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .s6mo-it{font-style:italic}
+    .s6mo-b{font-weight:600}
+  </style>
+  <polygon points="50.8,277.5 50.8,70.0 79.4,100.1 79.4,314.2" class="s6mo-fsamber"/>
+  <polyline points="50.8,70.0 79.4,100.1" class="s6mo-samber" style="stroke-width:1.6;stroke-linejoin:round"/>
+  <polyline points="50.8,277.5 79.4,314.2" class="s6mo-samber" style="stroke-width:1.6;stroke-linejoin:round"/>
+  <line x1="50.8" y1="400.0" x2="50.8" y2="70.0" class="s6mo-sink" style="stroke-width:1.0"/>
+  <line x1="79.4" y1="400.0" x2="79.4" y2="70.0" class="s6mo-sink" style="stroke-width:1.0"/>
+  <rect x="20.0" y="201.0" width="30.8" height="199.0" rx="0" class="s6mo-fsviolet" style="stroke:none"/>
+  <line x1="20.0" y1="201.0" x2="50.8" y2="201.0" class="s6mo-sviolet" style="stroke-width:2.4"/>
+  <polyline points="79.4,166.1 82.1,167.7 85.3,169.2 92.3,171.6 100.9,173.1 112.2,174.1 124.5,174.6 142.2,174.8 240.0,174.9" class="s6mo-sblue" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <polyline points="79.4,248.2 82.1,249.8 85.3,251.4 92.3,253.7 100.9,255.3 112.2,256.3 124.5,256.7 142.2,256.9 240.0,257.0" class="s6mo-sred" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <polyline points="79.4,207.1 82.1,208.8 85.3,210.3 92.3,212.6 100.9,214.2 112.2,215.2 124.5,215.6 142.2,215.9 240.0,215.9" class="s6mo-smuted" style="stroke-width:1.2;stroke-linejoin:round;stroke-dasharray:4 3"/>
+  <line x1="79.4" y1="246.5" x2="240.0" y2="246.5" class="s6mo-sink" style="stroke-width:1.6;stroke-dasharray:7 4"/>
+  <text x="35.4" y="195.0" class="s6mo-tviolet s6mo-halo" style="font-size:13px" text-anchor="middle">E<tspan dy="4" style="font-size:9px">F,m</tspan><tspan dy="-4">​</tspan></text>
+  <text x="240.0" y="168.9" class="s6mo-tblue" style="font-size:13px" text-anchor="end">E<tspan dy="4" style="font-size:9px">c</tspan><tspan dy="-4">​</tspan></text>
+  <text x="240.0" y="274.0" class="s6mo-tred" style="font-size:13px" text-anchor="end">E<tspan dy="4" style="font-size:9px">v</tspan><tspan dy="-4">​</tspan></text>
+  <text x="240.0" y="210.9" class="s6mo-tmuted" style="font-size:13px" text-anchor="end">E<tspan dy="4" style="font-size:9px">i</tspan><tspan dy="-4">​</tspan></text>
+  <text x="240.0" y="263.5" class="s6mo-tink" style="font-size:13px" text-anchor="end">E<tspan dy="4" style="font-size:9px">F</tspan><tspan dy="-4">​</tspan></text>
+  <text x="130.0" y="30.0" class="s6mo-tink s6mo-b" style="font-size:15px" text-anchor="middle">축적</text>
+  <text x="130.0" y="52.0" class="s6mo-tink" style="font-size:13px" text-anchor="middle">V<tspan dy="4" style="font-size:9px">G</tspan><tspan dy="-4">​</tspan> &lt; V<tspan dy="4" style="font-size:9px">FB</tspan><tspan dy="-4">​</tspan></text>
+  <text x="35.4" y="418.0" class="s6mo-tmuted" style="font-size:12px" text-anchor="middle">금속</text>
+  <text x="65.1" y="418.0" class="s6mo-tmuted" style="font-size:12px" text-anchor="middle">SiO₂</text>
+  <text x="158.6" y="418.0" class="s6mo-tmuted" style="font-size:12px" text-anchor="middle">p-Si</text>
+  <circle cx="84.9" cy="256.2" r="3.3" class="s6mo-fpaper" style="stroke:var(--fig-red);stroke-width:1.3"/>
+  <circle cx="91.5" cy="258.9" r="3.3" class="s6mo-fpaper" style="stroke:var(--fig-red);stroke-width:1.3"/>
+  <circle cx="98.1" cy="260.8" r="3.3" class="s6mo-fpaper" style="stroke:var(--fig-red);stroke-width:1.3"/>
+  <circle cx="104.7" cy="262.1" r="3.3" class="s6mo-fpaper" style="stroke:var(--fig-red);stroke-width:1.3"/>
+  <text x="156.4" y="297.3" class="s6mo-tred s6mo-halo" style="font-size:12px" text-anchor="middle">양공이 표면에 몰림</text>
+  <line x1="50.8" y1="246.5" x2="79.4" y2="246.5" class="s6mo-smuted" style="stroke-width:0.8;stroke-dasharray:2 2"/>
+  <polygon points="286.8,385.3 286.8,171.2 315.4,138.2 315.4,352.3" class="s6mo-fsamber"/>
+  <polyline points="286.8,171.2 315.4,138.2" class="s6mo-samber" style="stroke-width:1.6;stroke-linejoin:round"/>
+  <polyline points="286.8,385.3 315.4,352.3" class="s6mo-samber" style="stroke-width:1.6;stroke-linejoin:round"/>
+  <line x1="286.8" y1="400.0" x2="286.8" y2="70.0" class="s6mo-sink" style="stroke-width:1.0"/>
+  <line x1="315.4" y1="400.0" x2="315.4" y2="70.0" class="s6mo-sink" style="stroke-width:1.0"/>
+  <rect x="256.0" y="308.8" width="30.8" height="91.2" rx="0" class="s6mo-fsviolet" style="stroke:none"/>
+  <line x1="256.0" y1="308.8" x2="286.8" y2="308.8" class="s6mo-sviolet" style="stroke-width:2.4"/>
+  <polyline points="315.4,204.2 322.9,198.7 329.9,194.1 337.4,189.7 344.4,186.1 351.9,182.8 358.9,180.3 365.9,178.2 373.4,176.5 382.0,175.3 390.1,174.9 476.0,174.9" class="s6mo-sblue" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <polyline points="315.4,286.3 322.4,281.2 329.9,276.2 337.4,271.8 344.4,268.2 351.4,265.2 358.9,262.4 365.9,260.3 373.4,258.7 382.0,257.5 390.1,257.0 476.0,257.0" class="s6mo-sred" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <polyline points="315.4,245.3 322.4,240.1 329.9,235.2 337.4,230.8 344.4,227.2 351.4,224.1 358.9,221.3 365.9,219.3 373.4,217.6 382.0,216.4 390.1,215.9 476.0,215.9" class="s6mo-smuted" style="stroke-width:1.2;stroke-linejoin:round;stroke-dasharray:4 3"/>
+  <line x1="315.4" y1="246.5" x2="476.0" y2="246.5" class="s6mo-sink" style="stroke-width:1.6;stroke-dasharray:7 4"/>
+  <text x="271.4" y="302.8" class="s6mo-tviolet s6mo-halo" style="font-size:13px" text-anchor="middle">E<tspan dy="4" style="font-size:9px">F,m</tspan><tspan dy="-4">​</tspan></text>
+  <text x="476.0" y="168.9" class="s6mo-tblue" style="font-size:13px" text-anchor="end">E<tspan dy="4" style="font-size:9px">c</tspan><tspan dy="-4">​</tspan></text>
+  <text x="476.0" y="274.0" class="s6mo-tred" style="font-size:13px" text-anchor="end">E<tspan dy="4" style="font-size:9px">v</tspan><tspan dy="-4">​</tspan></text>
+  <text x="476.0" y="210.9" class="s6mo-tmuted" style="font-size:13px" text-anchor="end">E<tspan dy="4" style="font-size:9px">i</tspan><tspan dy="-4">​</tspan></text>
+  <text x="476.0" y="263.5" class="s6mo-tink" style="font-size:13px" text-anchor="end">E<tspan dy="4" style="font-size:9px">F</tspan><tspan dy="-4">​</tspan></text>
+  <text x="366.0" y="30.0" class="s6mo-tink s6mo-b" style="font-size:15px" text-anchor="middle">공핍</text>
+  <text x="366.0" y="52.0" class="s6mo-tink" style="font-size:13px" text-anchor="middle">V<tspan dy="4" style="font-size:9px">FB</tspan><tspan dy="-4">​</tspan> &lt; V<tspan dy="4" style="font-size:9px">G</tspan><tspan dy="-4">​</tspan> &lt; V<tspan dy="4" style="font-size:9px">T</tspan><tspan dy="-4">​</tspan></text>
+  <text x="271.4" y="418.0" class="s6mo-tmuted" style="font-size:12px" text-anchor="middle">금속</text>
+  <text x="301.1" y="418.0" class="s6mo-tmuted" style="font-size:12px" text-anchor="middle">SiO₂</text>
+  <text x="394.6" y="418.0" class="s6mo-tmuted" style="font-size:12px" text-anchor="middle">p-Si</text>
+  <text x="324.2" y="337.7" class="s6mo-tred" style="font-size:13px" text-anchor="middle">⊖</text>
+  <text x="324.2" y="365.5" class="s6mo-tred" style="font-size:13px" text-anchor="middle">⊖</text>
+  <text x="355.7" y="337.7" class="s6mo-tred" style="font-size:13px" text-anchor="middle">⊖</text>
+  <text x="355.7" y="365.5" class="s6mo-tred" style="font-size:13px" text-anchor="middle">⊖</text>
+  <text x="387.2" y="337.7" class="s6mo-tred" style="font-size:13px" text-anchor="middle">⊖</text>
+  <text x="387.2" y="365.5" class="s6mo-tred" style="font-size:13px" text-anchor="middle">⊖</text>
+  <line x1="353.5" y1="385.3" x2="385.6" y2="385.3" class="s6mo-sink" style="stroke-width:1.0"/>
+  <polygon points="391.6,385.3 384.6,388.5 384.6,382.1" class="s6mo-fink"/>
+  <line x1="353.5" y1="385.3" x2="321.4" y2="385.3" class="s6mo-sink" style="stroke-width:1.0"/>
+  <polygon points="315.4,385.3 322.4,382.1 322.4,388.5" class="s6mo-fink"/>
+  <text x="353.5" y="380.3" class="s6mo-tink s6mo-halo" style="font-size:13px" text-anchor="middle">W</text>
+  <line x1="315.4" y1="174.9" x2="392.4" y2="174.9" class="s6mo-smuted" style="stroke-width:0.8;stroke-dasharray:2 2"/>
+  <line x1="328.6" y1="189.5" x2="328.6" y2="198.2" class="s6mo-sblue" style="stroke-width:1.0"/>
+  <polygon points="328.6,204.2 325.4,197.2 331.8,197.2" class="s6mo-fblue"/>
+  <line x1="328.6" y1="189.5" x2="328.6" y2="180.9" class="s6mo-sblue" style="stroke-width:1.0"/>
+  <polygon points="328.6,174.9 331.8,181.9 325.4,181.9" class="s6mo-fblue"/>
+  <text x="333.0" y="198.9" class="s6mo-tblue s6mo-halo" style="font-size:12px" text-anchor="start">eψ<tspan dy="4" style="font-size:8px">s</tspan><tspan dy="-4">​</tspan></text>
+  <line x1="286.8" y1="246.5" x2="315.4" y2="246.5" class="s6mo-smuted" style="stroke-width:0.8;stroke-dasharray:2 2"/>
+  <polygon points="522.8,400.0 522.8,243.4 551.4,170.0 551.4,384.2" class="s6mo-fsamber"/>
+  <polyline points="522.8,243.4 551.4,170.0" class="s6mo-samber" style="stroke-width:1.6;stroke-linejoin:round"/>
+  <polyline points="522.8,400.0 551.4,384.2" class="s6mo-samber" style="stroke-width:1.6;stroke-linejoin:round"/>
+  <line x1="522.8" y1="400.0" x2="522.8" y2="70.0" class="s6mo-sink" style="stroke-width:1.0"/>
+  <line x1="551.4" y1="400.0" x2="551.4" y2="70.0" class="s6mo-sink" style="stroke-width:1.0"/>
+  <rect x="492.0" y="381.0" width="30.8" height="19.0" rx="0" class="s6mo-fsviolet" style="stroke:none"/>
+  <line x1="492.0" y1="381.0" x2="522.8" y2="381.0" class="s6mo-sviolet" style="stroke-width:2.4"/>
+  <polyline points="551.4,236.0 560.5,226.3 569.7,217.4 578.3,209.8 587.4,202.6 596.5,196.1 605.6,190.6 614.8,185.9 623.9,182.0 630.9,179.6 638.4,177.5 645.9,176.1 653.5,175.2 661.0,174.9 712.0,174.9" class="s6mo-sblue" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <polyline points="551.4,318.2 560.5,308.4 569.7,299.5 578.8,291.5 587.9,284.3 597.1,277.9 605.6,272.7 614.8,268.0 623.9,264.1 631.4,261.5 638.4,259.7 645.9,258.2 653.5,257.3 661.0,257.0 712.0,257.0" class="s6mo-sred" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <polyline points="551.4,277.1 560.5,267.4 569.7,258.5 578.8,250.4 587.9,243.2 597.1,236.9 605.6,231.6 614.8,226.9 623.9,223.0 630.9,220.6 638.4,218.6 645.9,217.1 653.5,216.3 661.0,215.9 712.0,215.9" class="s6mo-smuted" style="stroke-width:1.2;stroke-linejoin:round;stroke-dasharray:4 3"/>
+  <line x1="551.4" y1="246.5" x2="712.0" y2="246.5" class="s6mo-sink" style="stroke-width:1.6;stroke-dasharray:7 4"/>
+  <text x="507.4" y="375.0" class="s6mo-tviolet s6mo-halo" style="font-size:13px" text-anchor="middle">E<tspan dy="4" style="font-size:9px">F,m</tspan><tspan dy="-4">​</tspan></text>
+  <text x="712.0" y="168.9" class="s6mo-tblue" style="font-size:13px" text-anchor="end">E<tspan dy="4" style="font-size:9px">c</tspan><tspan dy="-4">​</tspan></text>
+  <text x="712.0" y="274.0" class="s6mo-tred" style="font-size:13px" text-anchor="end">E<tspan dy="4" style="font-size:9px">v</tspan><tspan dy="-4">​</tspan></text>
+  <text x="712.0" y="210.9" class="s6mo-tmuted" style="font-size:13px" text-anchor="end">E<tspan dy="4" style="font-size:9px">i</tspan><tspan dy="-4">​</tspan></text>
+  <text x="712.0" y="263.5" class="s6mo-tink" style="font-size:13px" text-anchor="end">E<tspan dy="4" style="font-size:9px">F</tspan><tspan dy="-4">​</tspan></text>
+  <text x="602.0" y="30.0" class="s6mo-tink s6mo-b" style="font-size:15px" text-anchor="middle">강한 반전</text>
+  <text x="602.0" y="52.0" class="s6mo-tink" style="font-size:13px" text-anchor="middle">V<tspan dy="4" style="font-size:9px">G</tspan><tspan dy="-4">​</tspan> &gt; V<tspan dy="4" style="font-size:9px">T</tspan><tspan dy="-4">​</tspan></text>
+  <text x="507.4" y="418.0" class="s6mo-tmuted" style="font-size:12px" text-anchor="middle">금속</text>
+  <text x="537.1" y="418.0" class="s6mo-tmuted" style="font-size:12px" text-anchor="middle">SiO₂</text>
+  <text x="630.6" y="418.0" class="s6mo-tmuted" style="font-size:12px" text-anchor="middle">p-Si</text>
+  <text x="560.2" y="337.7" class="s6mo-tred" style="font-size:13px" text-anchor="middle">⊖</text>
+  <text x="560.2" y="365.5" class="s6mo-tred" style="font-size:13px" text-anchor="middle">⊖</text>
+  <text x="608.6" y="337.7" class="s6mo-tred" style="font-size:13px" text-anchor="middle">⊖</text>
+  <text x="608.6" y="365.5" class="s6mo-tred" style="font-size:13px" text-anchor="middle">⊖</text>
+  <text x="657.0" y="337.7" class="s6mo-tred" style="font-size:13px" text-anchor="middle">⊖</text>
+  <text x="657.0" y="365.5" class="s6mo-tred" style="font-size:13px" text-anchor="middle">⊖</text>
+  <line x1="606.4" y1="385.3" x2="655.4" y2="385.3" class="s6mo-sink" style="stroke-width:1.0"/>
+  <polygon points="661.4,385.3 654.4,388.5 654.4,382.1" class="s6mo-fink"/>
+  <line x1="606.4" y1="385.3" x2="557.4" y2="385.3" class="s6mo-sink" style="stroke-width:1.0"/>
+  <polygon points="551.4,385.3 558.4,382.1 558.4,388.5" class="s6mo-fink"/>
+  <text x="606.4" y="380.3" class="s6mo-tink s6mo-halo" style="font-size:13px" text-anchor="middle">W<tspan dy="4" style="font-size:9px">max</tspan><tspan dy="-4">​</tspan></text>
+  <circle cx="555.8" cy="230.0" r="3.0" class="s6mo-fblue" style="stroke:none"/>
+  <circle cx="560.6" cy="226.5" r="3.0" class="s6mo-fblue" style="stroke:none"/>
+  <circle cx="565.5" cy="223.1" r="3.0" class="s6mo-fblue" style="stroke:none"/>
+  <circle cx="570.3" cy="219.7" r="3.0" class="s6mo-fblue" style="stroke:none"/>
+  <line x1="690.0" y1="231.2" x2="690.0" y2="240.5" class="s6mo-sink" style="stroke-width:1.0"/>
+  <polygon points="690.0,246.5 686.8,239.5 693.2,239.5" class="s6mo-fink"/>
+  <line x1="690.0" y1="231.2" x2="690.0" y2="221.9" class="s6mo-sink" style="stroke-width:1.0"/>
+  <polygon points="690.0,215.9 693.2,222.9 686.8,222.9" class="s6mo-fink"/>
+  <text x="686.0" y="236.2" class="s6mo-tink s6mo-halo" style="font-size:12px" text-anchor="end">eφ<tspan dy="4" style="font-size:8px">F</tspan><tspan dy="-4">​</tspan></text>
+  <line x1="558.0" y1="261.8" x2="558.0" y2="271.1" class="s6mo-sink" style="stroke-width:1.0"/>
+  <polygon points="558.0,277.1 554.8,270.1 561.2,270.1" class="s6mo-fink"/>
+  <line x1="558.0" y1="261.8" x2="558.0" y2="252.5" class="s6mo-sink" style="stroke-width:1.0"/>
+  <polygon points="558.0,246.5 561.2,253.5 554.8,253.5" class="s6mo-fink"/>
+  <text x="562.0" y="265.8" class="s6mo-tink s6mo-halo" style="font-size:12px" text-anchor="start">eφ<tspan dy="4" style="font-size:8px">F</tspan><tspan dy="-4">​</tspan></text>
+  <line x1="551.4" y1="174.9" x2="628.4" y2="174.9" class="s6mo-smuted" style="stroke-width:0.8;stroke-dasharray:2 2"/>
+  <line x1="564.6" y1="205.4" x2="564.6" y2="230.0" class="s6mo-sblue" style="stroke-width:1.0"/>
+  <polygon points="564.6,236.0 561.4,229.0 567.8,229.0" class="s6mo-fblue"/>
+  <line x1="564.6" y1="205.4" x2="564.6" y2="180.9" class="s6mo-sblue" style="stroke-width:1.0"/>
+  <polygon points="564.6,174.9 567.8,181.9 561.4,181.9" class="s6mo-fblue"/>
+  <text x="569.0" y="208.9" class="s6mo-tblue s6mo-halo" style="font-size:12px" text-anchor="start">eψ<tspan dy="4" style="font-size:8px">s</tspan><tspan dy="-4">​</tspan> = 2eφ<tspan dy="4" style="font-size:8px">F</tspan><tspan dy="-4">​</tspan></text>
+  <line x1="522.8" y1="246.5" x2="551.4" y2="246.5" class="s6mo-smuted" style="stroke-width:0.8;stroke-dasharray:2 2"/>
+  <text x="360.0" y="420.0" class="s6mo-tmuted" style="font-size:12px" text-anchor="middle">반전 칸의 표면 점: 반전층 전자 · 금속 칸의 E_F,m 은 규소 E_F 보다 e(V_G − V_FB) 낮음(축적에서는 높음)</text>
+  <line x1="110.0" y1="460.0" x2="110.0" y2="650.0" class="s6mo-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="196.7" y1="460.0" x2="196.7" y2="650.0" class="s6mo-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="283.3" y1="460.0" x2="283.3" y2="650.0" class="s6mo-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="370.0" y1="460.0" x2="370.0" y2="650.0" class="s6mo-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="456.7" y1="460.0" x2="456.7" y2="650.0" class="s6mo-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="543.3" y1="460.0" x2="543.3" y2="650.0" class="s6mo-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="630.0" y1="460.0" x2="630.0" y2="650.0" class="s6mo-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="110.0" y1="650.0" x2="630.0" y2="650.0" class="s6mo-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="110.0" y1="606.8" x2="630.0" y2="606.8" class="s6mo-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="110.0" y1="563.6" x2="630.0" y2="563.6" class="s6mo-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="110.0" y1="520.5" x2="630.0" y2="520.5" class="s6mo-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="110.0" y1="477.3" x2="630.0" y2="477.3" class="s6mo-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="110.0" y1="650.0" x2="630.0" y2="650.0" class="s6mo-sink" style="stroke-width:1.3"/>
+  <line x1="110.0" y1="460.0" x2="110.0" y2="650.0" class="s6mo-sink" style="stroke-width:1.3"/>
+  <line x1="110.0" y1="650.0" x2="110.0" y2="655.0" class="s6mo-sink" style="stroke-width:1"/>
+  <text x="110.0" y="669.0" class="s6mo-tink" style="font-size:13px" text-anchor="middle">0</text>
+  <line x1="196.7" y1="650.0" x2="196.7" y2="655.0" class="s6mo-sink" style="stroke-width:1"/>
+  <text x="196.7" y="669.0" class="s6mo-tink" style="font-size:13px" text-anchor="middle">0.5</text>
+  <line x1="283.3" y1="650.0" x2="283.3" y2="655.0" class="s6mo-sink" style="stroke-width:1"/>
+  <text x="283.3" y="669.0" class="s6mo-tink" style="font-size:13px" text-anchor="middle">1.0</text>
+  <line x1="370.0" y1="650.0" x2="370.0" y2="655.0" class="s6mo-sink" style="stroke-width:1"/>
+  <text x="370.0" y="669.0" class="s6mo-tink" style="font-size:13px" text-anchor="middle">1.5</text>
+  <line x1="456.7" y1="650.0" x2="456.7" y2="655.0" class="s6mo-sink" style="stroke-width:1"/>
+  <text x="456.7" y="669.0" class="s6mo-tink" style="font-size:13px" text-anchor="middle">2.0</text>
+  <line x1="543.3" y1="650.0" x2="543.3" y2="655.0" class="s6mo-sink" style="stroke-width:1"/>
+  <text x="543.3" y="669.0" class="s6mo-tink" style="font-size:13px" text-anchor="middle">2.5</text>
+  <line x1="630.0" y1="650.0" x2="630.0" y2="655.0" class="s6mo-sink" style="stroke-width:1"/>
+  <text x="630.0" y="669.0" class="s6mo-tink" style="font-size:13px" text-anchor="middle">3.0</text>
+  <line x1="105.0" y1="650.0" x2="110.0" y2="650.0" class="s6mo-sink" style="stroke-width:1"/>
+  <text x="102.0" y="654.5" class="s6mo-tink" style="font-size:13px" text-anchor="end">0</text>
+  <line x1="105.0" y1="606.8" x2="110.0" y2="606.8" class="s6mo-sink" style="stroke-width:1"/>
+  <text x="102.0" y="611.3" class="s6mo-tink" style="font-size:13px" text-anchor="end">0.5</text>
+  <line x1="105.0" y1="563.6" x2="110.0" y2="563.6" class="s6mo-sink" style="stroke-width:1"/>
+  <text x="102.0" y="568.1" class="s6mo-tink" style="font-size:13px" text-anchor="end">1.0</text>
+  <line x1="105.0" y1="520.5" x2="110.0" y2="520.5" class="s6mo-sink" style="stroke-width:1"/>
+  <text x="102.0" y="525.0" class="s6mo-tink" style="font-size:13px" text-anchor="end">1.5</text>
+  <line x1="105.0" y1="477.3" x2="110.0" y2="477.3" class="s6mo-sink" style="stroke-width:1"/>
+  <text x="102.0" y="481.8" class="s6mo-tink" style="font-size:13px" text-anchor="end">2.0</text>
+  <text x="370.0" y="688.0" class="s6mo-tink" style="font-size:14px" text-anchor="middle">드레인 전압 V_D (V)</text>
+  <text x="40.0" y="555.0" class="s6mo-tink" style="font-size:13px" text-anchor="middle" transform="rotate(-90 40.0 555.0)">I_D/(μC_ox W/L) (V²)</text>
+  <polyline points="110.0,650.0 129.1,645.8 139.5,643.9 149.9,642.4 168.9,640.3 179.3,639.6 189.7,639.3 630.0,639.2" class="s6mo-steal" style="stroke-width:2.4;stroke-linejoin:round"/>
+  <text x="636.0" y="644.2" class="s6mo-tteal" style="font-size:13px" text-anchor="start">0.5 V</text>
+  <polyline points="110.0,650.0 127.3,641.8 144.7,634.5 162.0,628.0 181.1,621.8 200.1,616.8 217.5,613.1 236.5,610.0 253.9,608.1 267.7,607.2 281.6,606.8 630.0,606.8" class="s6mo-sgreen" style="stroke-width:2.4;stroke-linejoin:round"/>
+  <text x="636.0" y="611.8" class="s6mo-tgreen" style="font-size:13px" text-anchor="start">1.0 V</text>
+  <polyline points="110.0,650.0 122.1,641.1 134.3,632.7 146.4,624.7 158.5,617.1 170.7,609.9 182.8,603.2 194.9,596.9 207.1,591.0 219.2,585.5 231.3,580.5 243.5,575.9 255.6,571.7 267.7,567.9 279.9,564.5 292.0,561.6 304.1,559.1 319.7,556.5 333.6,554.7 347.5,553.6 363.1,552.9 630.0,552.8" class="s6mo-sblue" style="stroke-width:2.4;stroke-linejoin:round"/>
+  <text x="636.0" y="557.8" class="s6mo-tblue" style="font-size:13px" text-anchor="start">1.5 V</text>
+  <polyline points="110.0,650.0 123.9,636.5 137.7,623.5 151.6,611.0 167.2,597.7 181.1,586.4 194.9,575.7 208.8,565.6 224.4,554.8 238.3,545.8 252.1,537.4 266.0,529.5 281.6,521.3 295.5,514.6 311.1,507.7 326.7,501.6 340.5,496.7 350.9,493.3 363.1,489.9 375.2,486.8 387.3,484.2 397.7,482.3 409.9,480.4 422.0,479.0 434.1,478.0 444.5,477.5 454.9,477.3 630.0,477.3" class="s6mo-sviolet" style="stroke-width:2.4;stroke-linejoin:round"/>
+  <text x="636.0" y="482.3" class="s6mo-tviolet" style="font-size:13px" text-anchor="start">2.0 V</text>
+  <text x="636.0" y="462.0" class="s6mo-tink" style="font-size:13px" text-anchor="start">V<tspan dy="4" style="font-size:9px">G</tspan><tspan dy="-4">​</tspan> − V<tspan dy="4" style="font-size:9px">T</tspan><tspan dy="-4">​</tspan></text>
+  <polyline points="110.0,650.0 121.0,649.8 132.1,649.3 143.1,648.4 154.1,647.2 165.2,645.6 176.2,643.7 187.2,641.4 198.2,638.8 209.3,635.8 220.3,632.5 231.3,628.8 246.0,623.4 257.1,618.9 268.1,614.1 279.1,608.9 290.2,603.3 301.2,597.5 312.2,591.2 334.3,577.7 345.3,570.4 360.0,560.2 382.1,543.6 404.1,525.6 426.2,506.3 448.3,485.5 470.3,463.4" class="s6mo-sink" style="stroke-width:1.3;stroke-linejoin:round;stroke-dasharray:5 4"/>
+  <text x="378.7" y="511.8" class="s6mo-tink s6mo-halo" style="font-size:13px" text-anchor="end">핀치 오프 V<tspan dy="4" style="font-size:9px">D</tspan><tspan dy="-4">​</tspan> = V<tspan dy="4" style="font-size:9px">G</tspan><tspan dy="-4">​</tspan> − V<tspan dy="4" style="font-size:9px">T</tspan><tspan dy="-4">​</tspan></text>
+  <text x="170.7" y="635.0" class="s6mo-tink s6mo-halo" style="font-size:13px" text-anchor="middle">선형</text>
+  <text x="543.3" y="550.7" class="s6mo-tink s6mo-halo" style="font-size:13px" text-anchor="middle">포화(제곱 법칙)</text>
+</svg>

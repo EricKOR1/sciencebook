@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" class="fig-small" role="img" aria-labelledby="t-solid-6-q-hall-setup d-solid-6-q-hall-setup">
+  <title id="t-solid-6-q-hall-setup">그림 고체물리학 6-18 문제 19의 홀 측정 배치</title>
+  <desc id="d-solid-6-q-hall-setup">직사각형 시료 막대(길이 방향 x, 너비 방향 y, 두께 방향 z)에 +x 방향 전류 I 를 흘리고 +z 방향 자기장 B 를 건다. 너비 방향 양쪽 면의 단자에서 홀 전압 V_H 를 잰다. 시료는 가열 장치 안에 있고 온도계로 온도를 잰다.</desc>
+  <style>
+    .s6qa-sink{fill:none;stroke:var(--fig-ink)}
+    .s6qa-fink{fill:var(--fig-ink);stroke:none}
+    .s6qa-tink{fill:var(--fig-ink)}
+    .s6qa-smuted{fill:none;stroke:var(--fig-muted)}
+    .s6qa-fmuted{fill:var(--fig-muted);stroke:none}
+    .s6qa-tmuted{fill:var(--fig-muted)}
+    .s6qa-sline{fill:none;stroke:var(--fig-line)}
+    .s6qa-fline{fill:var(--fig-line);stroke:none}
+    .s6qa-tline{fill:var(--fig-line)}
+    .s6qa-sblue{fill:none;stroke:var(--fig-blue)}
+    .s6qa-fblue{fill:var(--fig-blue);stroke:none}
+    .s6qa-tblue{fill:var(--fig-blue)}
+    .s6qa-sred{fill:none;stroke:var(--fig-red)}
+    .s6qa-fred{fill:var(--fig-red);stroke:none}
+    .s6qa-tred{fill:var(--fig-red)}
+    .s6qa-sgreen{fill:none;stroke:var(--fig-green)}
+    .s6qa-fgreen{fill:var(--fig-green);stroke:none}
+    .s6qa-tgreen{fill:var(--fig-green)}
+    .s6qa-samber{fill:none;stroke:var(--fig-amber)}
+    .s6qa-famber{fill:var(--fig-amber);stroke:none}
+    .s6qa-tamber{fill:var(--fig-amber)}
+    .s6qa-sviolet{fill:none;stroke:var(--fig-violet)}
+    .s6qa-fviolet{fill:var(--fig-violet);stroke:none}
+    .s6qa-tviolet{fill:var(--fig-violet)}
+    .s6qa-steal{fill:none;stroke:var(--fig-teal)}
+    .s6qa-fteal{fill:var(--fig-teal);stroke:none}
+    .s6qa-tteal{fill:var(--fig-teal)}
+    .s6qa-saccent{fill:none;stroke:var(--fig-accent)}
+    .s6qa-faccent{fill:var(--fig-accent);stroke:none}
+    .s6qa-taccent{fill:var(--fig-accent)}
+    .s6qa-spaper{fill:none;stroke:var(--fig-paper)}
+    .s6qa-fpaper{fill:var(--fig-paper);stroke:none}
+    .s6qa-tpaper{fill:var(--fig-paper)}
+    .s6qa-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .s6qa-fsred{fill:var(--fig-soft-red);stroke:none}
+    .s6qa-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .s6qa-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .s6qa-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .s6qa-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .s6qa-fpaper{fill:var(--fig-paper)}
+    .s6qa-fpanel{fill:var(--fig-panel)}
+    .s6qa-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .s6qa-it{font-style:italic}
+    .s6qa-b{font-weight:600}
+  </style>
+  <rect x="40.0" y="60.0" width="400.0" height="215.0" rx="14" class="s6qa-fsamber" style="stroke:var(--fig-amber);stroke-width:1.2;stroke-dasharray:6 4"/>
+  <text x="52.0" y="82.0" class="s6qa-tamber s6qa-b" style="font-size:13px" text-anchor="start">가열 장치</text>
+  <line x1="164.6" y1="166.6" x2="323.5" y2="201.0" class="s6qa-smuted" style="stroke-width:1.0;stroke-dasharray:4 4"/>
+  <line x1="136.5" y1="188.2" x2="164.6" y2="166.6" class="s6qa-smuted" style="stroke-width:1.0;stroke-dasharray:4 4"/>
+  <line x1="164.6" y1="166.6" x2="164.6" y2="147.4" class="s6qa-smuted" style="stroke-width:1.0;stroke-dasharray:4 4"/>
+  <polygon points="136.5,169.0 295.4,203.4 323.5,181.8 164.6,147.4" class="s6qa-fsblue" style="opacity:0.75"/>
+  <polygon points="136.5,188.2 295.4,222.6 295.4,203.4 136.5,169.0" class="s6qa-fsblue" style="opacity:0.75"/>
+  <polygon points="295.4,222.6 323.5,201.0 323.5,181.8 295.4,203.4" class="s6qa-fsblue" style="opacity:0.75"/>
+  <line x1="136.5" y1="188.2" x2="295.4" y2="222.6" class="s6qa-sink" style="stroke-width:1.3"/>
+  <line x1="295.4" y1="222.6" x2="323.5" y2="201.0" class="s6qa-sink" style="stroke-width:1.3"/>
+  <line x1="136.5" y1="169.0" x2="295.4" y2="203.4" class="s6qa-sink" style="stroke-width:1.3"/>
+  <line x1="295.4" y1="203.4" x2="323.5" y2="181.8" class="s6qa-sink" style="stroke-width:1.3"/>
+  <line x1="164.6" y1="147.4" x2="323.5" y2="181.8" class="s6qa-sink" style="stroke-width:1.3"/>
+  <line x1="136.5" y1="169.0" x2="164.6" y2="147.4" class="s6qa-sink" style="stroke-width:1.3"/>
+  <line x1="295.4" y1="222.6" x2="295.4" y2="203.4" class="s6qa-sink" style="stroke-width:1.3"/>
+  <line x1="136.5" y1="188.2" x2="136.5" y2="169.0" class="s6qa-sink" style="stroke-width:1.3"/>
+  <line x1="323.5" y1="201.0" x2="323.5" y2="181.8" class="s6qa-sink" style="stroke-width:1.3"/>
+  <line x1="102.9" y1="157.5" x2="140.1" y2="165.6" class="s6qa-sred" style="stroke-width:2.2"/>
+  <polygon points="147.9,167.2 138.2,169.4 140.0,161.2" class="s6qa-fred"/>
+  <line x1="312.1" y1="202.8" x2="346.7" y2="210.2" class="s6qa-sred" style="stroke-width:2.2"/>
+  <polygon points="354.5,211.9 344.8,214.1 346.6,205.9" class="s6qa-fred"/>
+  <text x="98.9" y="149.5" class="s6qa-tred s6qa-it" style="font-size:15px" text-anchor="end">I</text>
+  <line x1="187.6" y1="163.5" x2="187.6" y2="111.2" class="s6qa-sviolet" style="stroke-width:2.0"/>
+  <polygon points="187.6,103.2 191.8,112.2 183.4,112.2" class="s6qa-fviolet"/>
+  <line x1="272.4" y1="181.8" x2="272.4" y2="129.5" class="s6qa-sviolet" style="stroke-width:2.0"/>
+  <polygon points="272.4,121.5 276.6,130.5 268.2,130.5" class="s6qa-fviolet"/>
+  <text x="278.4" y="118.8" class="s6qa-tviolet s6qa-b" style="font-size:15px" text-anchor="start">B</text>
+  <line x1="215.9" y1="195.8" x2="196.2" y2="210.9" class="s6qa-sink" style="stroke-width:1.4"/>
+  <circle cx="196.2" cy="210.9" r="3.2" class="s6qa-fink" style="stroke:none"/>
+  <line x1="244.1" y1="174.2" x2="263.8" y2="159.1" class="s6qa-sink" style="stroke-width:1.4"/>
+  <circle cx="263.8" cy="159.1" r="3.2" class="s6qa-fink" style="stroke:none"/>
+  <text x="204.2" y="226.9" class="s6qa-tink s6qa-halo" style="font-size:14px" text-anchor="start">V<tspan dy="4" style="font-size:10px">H</tspan><tspan dy="-4">​</tspan></text>
+  <text x="271.8" y="155.1" class="s6qa-tink s6qa-halo" style="font-size:14px" text-anchor="start">V<tspan dy="4" style="font-size:10px">H</tspan><tspan dy="-4">​</tspan></text>
+  <rect x="395.0" y="100.0" width="10.0" height="70.0" rx="5" class="s6qa-fpaper" style="stroke:var(--fig-ink);stroke-width:1.2"/>
+  <circle cx="400.0" cy="176.0" r="9.0" class="s6qa-fred" style="stroke:var(--fig-ink);stroke-width:1.2"/>
+  <rect x="398.0" y="130.0" width="4.0" height="46.0" rx="0" class="s6qa-fred" style="stroke:none"/>
+  <text x="388.0" y="110.0" class="s6qa-tink" style="font-size:12px" text-anchor="end">온도계</text>
+  <line x1="70.7" y1="233.2" x2="106.2" y2="240.9" class="s6qa-smuted" style="stroke-width:1.2"/>
+  <polygon points="113.1,242.4 104.5,244.1 106.0,237.2" class="s6qa-fmuted"/>
+  <text x="124.8" y="249.9" class="s6qa-tmuted s6qa-it" style="font-size:14px" text-anchor="middle">x</text>
+  <line x1="70.7" y1="233.2" x2="87.7" y2="220.2" class="s6qa-smuted" style="stroke-width:1.2"/>
+  <polygon points="93.2,215.9 89.0,223.6 84.7,218.0" class="s6qa-fmuted"/>
+  <text x="102.8" y="213.7" class="s6qa-tmuted s6qa-it" style="font-size:14px" text-anchor="middle">y</text>
+  <line x1="70.7" y1="233.2" x2="70.7" y2="196.3" class="s6qa-smuted" style="stroke-width:1.2"/>
+  <polygon points="70.7,189.3 74.2,197.3 67.2,197.3" class="s6qa-fmuted"/>
+  <text x="70.7" y="182.3" class="s6qa-tmuted s6qa-it" style="font-size:14px" text-anchor="middle">z</text>
+</svg>
