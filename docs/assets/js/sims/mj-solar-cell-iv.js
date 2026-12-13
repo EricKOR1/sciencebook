@@ -55,9 +55,10 @@
       var g2 = api.group();
       var bM = api.button('J_s: Si 수준', function () { st.model = st.model === 'si' ? 'rad' : 'si'; bM.textContent = st.model === 'si' ? 'J_s: Si 수준' : 'J_s: 복사 한계(세부 평형)'; bM.setAttribute('aria-pressed', st.model === 'rad' ? 'true' : 'false'); st.JLfix = null; draw(); }, { parent: g2, toggle: true });
       api.button('예제 12 조건', function () {
-        st.Eg = 1.12; st.suns = 1; st.T = 300; st.eta = 1; st.Rs = 0; st.model = 'si'; st.JLfix = 0.040;
+        st.model = 'si';
         bM.textContent = 'J_s: Si 수준'; bM.setAttribute('aria-pressed', 'false');
-        S.eg.set(1.12); S.su.set(0); S.t.set(300); S.et.set(1); S.rs.set(0); draw();
+        S.eg.set(1.12); S.su.set(0); S.t.set(300); S.et.set(1); S.rs.set(0);   // 막대를 옮기면 J_L 고정이 풀리므로 고정은 맨 끝에
+        st.Eg = 1.12; st.suns = 1; st.T = 300; st.eta = 1; st.Rs = 0; st.JLfix = 0.040; draw();
       }, { parent: g2 });
       function mk(o, key, conv) {
         var el = api.slider({ id: o.id, label: o.label, min: o.min, max: o.max, step: o.step, value: o.value, format: o.format, onInput: function (v) { st[key] = conv ? conv(v) : v; st.JLfix = null; draw(); } });

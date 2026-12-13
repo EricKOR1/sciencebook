@@ -240,7 +240,7 @@
         rK.set(kind(st.T[0], st.T[1]));
         rT.set(Math.abs(l[1] - l[0]) < 1e-12 ? 'τ = ' + fmtT(1 / l[0]) + ' ' + st.unit : fmtT(tmax(l[0], l[1])) + ' ' + st.unit);
         var Ne = prop([1 / l[0], 0, 0], sp, l, st.b);
-        rR.set((l[1] * Ne[1] / (l[0] * Ne[0])).toFixed(3) + (st.T[0] > st.T[1] ? '  (극한 bλ₂/(λ₂−λ₁) = ' + (st.b * l[1] / (l[1] - l[0])).toFixed(3) + ')' : ''));
+        var rr = l[1] * Ne[1] / (l[0] * Ne[0]); rR.set((rr < 1000 ? rr.toFixed(3) : '1000 넘음 (어미가 거의 사라짐)') + (st.T[0] > st.T[1] ? '  (극한 bλ₂/(λ₂−λ₁) = ' + (st.b * l[1] / (l[1] - l[0])).toFixed(3) + ')' : ''));
         if (!st.gen) rM.set('발생기 모드에서');
         else if (!st.milks.length) rM.set('아직 짜지 않음');
       }
