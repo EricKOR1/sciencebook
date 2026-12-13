@@ -101,13 +101,13 @@ Sims.register('mj-lattice-sum-cohesion', {
       label: '기준 원자와 이웃 껍질을 색칠한 결정 조각, 또는 암염 구조의 에브옌 정육면체',
       draw: function (g, T, S3) {
         if (st.ionic) {
-          var n3 = Math.min(st.cube, 2), i, j, k;
+          var n3 = Math.min(st.cube, 2), i, j, k, d = 1.5 / n3, rf = d / 1.2;   // 정육면체 반변을 1.5 로 고정해 화면 안에 들게
           for (i = -n3; i <= n3; i++) for (j = -n3; j <= n3; j++) for (k = -n3; k <= n3; k++) {
             var w = (Math.abs(i) === n3 ? 0.5 : 1) * (Math.abs(j) === n3 ? 0.5 : 1) * (Math.abs(k) === n3 ? 0.5 : 1);
             var na = (i + j + k) % 2 === 0, ref = !i && !j && !k;
-            g.sphere([i * 1.2, k * 1.2, j * 1.2], ref ? 0.36 : na ? 0.24 : 0.32, na ? T.figViolet : T.figGreen, { alpha: ref ? 1 : 0.25 + 0.75 * w, outline: ref ? T.figInk : undefined });
+            g.sphere([i * d, k * d, j * d], (ref ? 0.36 : na ? 0.24 : 0.32) * rf, na ? T.figViolet : T.figGreen, { alpha: ref ? 1 : 0.25 + 0.75 * w, outline: ref ? T.figInk : undefined });
           }
-          var e = n3 * 1.2, cs = [[-e, -e, -e], [e, -e, -e], [e, e, -e], [-e, e, -e], [-e, -e, e], [e, -e, e], [e, e, e], [-e, e, e]];
+          var e = n3 * d, cs = [[-e, -e, -e], [e, -e, -e], [e, e, -e], [-e, e, -e], [-e, -e, e], [e, -e, e], [e, e, e], [-e, e, e]];
           [[0, 1], [1, 2], [2, 3], [3, 0], [4, 5], [5, 6], [6, 7], [7, 4], [0, 4], [1, 5], [2, 6], [3, 7]].forEach(function (q) { g.line(cs[q[0]], cs[q[1]], T.figMuted, { width: 1.2 }); });
           g.text(hud(S3, 10, 12), '에브옌 정육면체 n = ' + n3 + (st.cube > 2 ? ' (3D 는 2까지)' : '') + ' — 흐릴수록 가중치 작음', { size: 12, color: T.figInk, align: 'left' });
           return;
