@@ -129,7 +129,7 @@ Sims.register('mj-reactor-kinetics', {
         ctx.font = (last ? '600 ' : '') + '12px ' + T.fontBody; ctx.fillText(it[0], x + w / 2, b + 15);
       });
       ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left';
-      var sh = st.shim, msg = rhoStatic() < 0 ? '보상 흡수체를 다 빼도 미임계' : '보상 흡수체 ' + (sh * 1e5).toFixed(0) + ' pcm';
+      var sh = st.shim, msg = rhoStatic() < 0 ? '보상 흡수체를 다 빼도 미임계' : '보상 흡수체 약 ' + (Math.round(sh * 1e3) * 100) + ' pcm (Δk/k ' + sh.toFixed(2) + ')';
       ctx.fillText(msg, A.x + 6, b + 30);
       // ── 출력 n(t)
       var lt = B.x + 50, rt = B.x + B.w - 10, tt = B.y + 26, bt = B.y + B.h - 30;
