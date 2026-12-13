@@ -47,7 +47,7 @@
     .solid-7-orbital-quenching-it{font-style:italic}
     .solid-7-orbital-quenching-b{font-weight:600}
   </style>
-  <text x="175.0" y="28.0" class="solid-7-orbital-quenching-tink solid-7-orbital-quenching-b" style="font-size:15px" text-anchor="middle">(가) 자유 이온: m_l = +2 (복소 함수)</text>
+  <text x="175.0" y="28.0" class="solid-7-orbital-quenching-tink solid-7-orbital-quenching-b" style="font-size:15px" text-anchor="middle">(가) 자유 이온: m<tspan dy="4" style="font-size:10px">l</tspan><tspan dy="-4">​</tspan> = +2 (복소 함수)</text>
   <circle cx="175" cy="185" r="122.1" class="solid-7-orbital-quenching-fviolet" style="opacity:0.018"/>
   <circle cx="175" cy="185" r="115.5" class="solid-7-orbital-quenching-fviolet" style="opacity:0.029"/>
   <circle cx="175" cy="185" r="108.9" class="solid-7-orbital-quenching-fviolet" style="opacity:0.044"/>
@@ -88,7 +88,7 @@
   <text x="275.0" y="93.0" class="solid-7-orbital-quenching-tink" style="font-size:13px" text-anchor="start">전자의 흐름</text>
   <text x="275.0" y="109.0" class="solid-7-orbital-quenching-tmuted" style="font-size:13px" text-anchor="start">(+z 에서 봄)</text>
   <text x="175.0" y="316.0" class="solid-7-orbital-quenching-tink" style="font-size:15px" text-anchor="middle">L<tspan dy="4" style="font-size:10px">z</tspan><tspan dy="-4">​</tspan> = 2,  μ<tspan dy="4" style="font-size:10px">z</tspan><tspan dy="-4">​</tspan> = −2μ<tspan dy="4" style="font-size:10px">B</tspan><tspan dy="-4">​</tspan>  → 모멘트 있음</text>
-  <text x="535.0" y="28.0" class="solid-7-orbital-quenching-tink solid-7-orbital-quenching-b" style="font-size:15px" text-anchor="middle">(나) 팔면체 결정장: d_xy (실수 함수)</text>
+  <text x="535.0" y="28.0" class="solid-7-orbital-quenching-tink solid-7-orbital-quenching-b" style="font-size:15px" text-anchor="middle">(나) 팔면체 결정장: d<tspan dy="4" style="font-size:10px">xy</tspan><tspan dy="-4">​</tspan> (실수 함수)</text>
   <polygon points="580.1,179.9 590.0,178.0 595.8,176.5 600.2,175.0 603.7,173.5 609.4,170.6 611.7,169.1 615.5,166.1 618.6,163.1 621.0,160.0 622.9,156.9 624.4,153.9 625.5,150.8 626.6,146.2 627.1,141.7 627.1,137.2 626.5,132.9 625.6,128.6 624.2,124.5 621.8,119.3 619.6,115.5 617.1,112.0 614.3,108.7 610.2,104.7 605.7,101.2 602.0,98.9 596.8,96.4 592.8,94.9 588.6,93.7 584.2,93.1 579.8,92.8 575.3,93.1 570.7,94.0 567.7,95.0 563.1,97.1 560.0,99.0 556.9,101.4 553.9,104.5 550.9,108.3 549.4,110.6 546.5,116.3 545.0,119.8 543.5,124.2 542.0,130.0 540.1,139.9 538.9,150.9 538.3,161.5 538.4,170.5 539.3,175.9 540.0,177.7 540.9,179.0 542.2,180.0 543.9,180.7 548.9,181.5 558.5,181.7 569.1,181.1" class="solid-7-orbital-quenching-fsblue" style="stroke-width:1.4;stroke-linejoin:round;stroke:var(--fig-blue)"/>
   <text x="564.9" y="162.1" class="solid-7-orbital-quenching-tblue solid-7-orbital-quenching-b" style="font-size:20px" text-anchor="middle">+</text>
   <polygon points="529.9,139.9 528.0,130.0 526.5,124.2 525.0,119.8 523.5,116.3 520.6,110.6 519.1,108.3 516.1,104.5 513.1,101.4 510.0,99.0 506.9,97.1 503.9,95.6 500.8,94.5 496.2,93.4 491.7,92.9 487.2,92.9 482.9,93.5 478.6,94.4 474.5,95.8 469.3,98.2 465.5,100.4 462.0,102.9 458.7,105.7 454.7,109.8 451.2,114.3 448.9,118.0 446.4,123.2 444.9,127.2 443.7,131.4 443.1,135.8 442.8,140.2 443.1,144.7 444.0,149.3 445.0,152.3 447.1,156.9 449.0,160.0 451.4,163.1 454.5,166.1 458.3,169.1 460.6,170.6 466.3,173.5 469.8,175.0 474.2,176.5 480.0,178.0 489.9,179.9 500.9,181.1 511.5,181.7 520.5,181.6 525.9,180.7 527.7,180.0 529.0,179.1 530.0,177.8 530.7,176.1 531.5,171.1 531.7,161.5 531.1,150.9" class="solid-7-orbital-quenching-fsred" style="stroke-width:1.4;stroke-linejoin:round;stroke:var(--fig-red)"/>
@@ -107,6 +107,6 @@
   <circle cx="435.0" cy="185.0" r="9.0" class="solid-7-orbital-quenching-fmuted" style="stroke:var(--fig-ink);stroke-width:1"/>
   <circle cx="535.0" cy="85.0" r="9.0" class="solid-7-orbital-quenching-fmuted" style="stroke:var(--fig-ink);stroke-width:1"/>
   <circle cx="535.0" cy="285.0" r="9.0" class="solid-7-orbital-quenching-fmuted" style="stroke:var(--fig-ink);stroke-width:1"/>
-  <text x="635.0" y="215.0" class="solid-7-orbital-quenching-tmuted" style="font-size:13px" text-anchor="middle">리간드</text>
+  <text x="635.0" y="217.0" class="solid-7-orbital-quenching-tmuted solid-7-orbital-quenching-halo" style="font-size:13px" text-anchor="middle">리간드</text>
   <text x="535.0" y="316.0" class="solid-7-orbital-quenching-tink" style="font-size:15px" text-anchor="middle">도는 흐름 없음  → ⟨L<tspan dy="4" style="font-size:10px">z</tspan><tspan dy="-4">​</tspan>⟩ = 0</text>
 </svg>

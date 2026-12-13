@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 600" role="img" aria-labelledby="t-solid-6-direct-indirect-absorption d-solid-6-direct-indirect-absorption">
+  <title id="t-solid-6-direct-indirect-absorption">그림 고체물리학 6-2 직접·간접 띠틈의 광흡수</title>
+  <desc id="d-solid-6-direct-indirect-absorption">위: 직접 띠틈에서는 광자가 k 를 바꾸지 않는 수직 전이로 바로 전자를 올린다. 간접 띠틈에서는 광자(수직)와 포논(수평, ħq = ħk_min)이 함께 해야 한다. 아래: 흡수 계수 모형 곡선(로그 눈금). 직접 띠틈은 E_g 에서 (ħω − E_g)^1/2 로 가파르게, 간접 띠틈은 포논 흡수·방출의 두 문턱 E_g ∓ ħΩ(ħΩ = 58 meV)에서 제곱으로 천천히 오른다.</desc>
+  <style>
+    .s6ab-sink{fill:none;stroke:var(--fig-ink)}
+    .s6ab-fink{fill:var(--fig-ink);stroke:none}
+    .s6ab-tink{fill:var(--fig-ink)}
+    .s6ab-smuted{fill:none;stroke:var(--fig-muted)}
+    .s6ab-fmuted{fill:var(--fig-muted);stroke:none}
+    .s6ab-tmuted{fill:var(--fig-muted)}
+    .s6ab-sline{fill:none;stroke:var(--fig-line)}
+    .s6ab-fline{fill:var(--fig-line);stroke:none}
+    .s6ab-tline{fill:var(--fig-line)}
+    .s6ab-sblue{fill:none;stroke:var(--fig-blue)}
+    .s6ab-fblue{fill:var(--fig-blue);stroke:none}
+    .s6ab-tblue{fill:var(--fig-blue)}
+    .s6ab-sred{fill:none;stroke:var(--fig-red)}
+    .s6ab-fred{fill:var(--fig-red);stroke:none}
+    .s6ab-tred{fill:var(--fig-red)}
+    .s6ab-sgreen{fill:none;stroke:var(--fig-green)}
+    .s6ab-fgreen{fill:var(--fig-green);stroke:none}
+    .s6ab-tgreen{fill:var(--fig-green)}
+    .s6ab-samber{fill:none;stroke:var(--fig-amber)}
+    .s6ab-famber{fill:var(--fig-amber);stroke:none}
+    .s6ab-tamber{fill:var(--fig-amber)}
+    .s6ab-sviolet{fill:none;stroke:var(--fig-violet)}
+    .s6ab-fviolet{fill:var(--fig-violet);stroke:none}
+    .s6ab-tviolet{fill:var(--fig-violet)}
+    .s6ab-steal{fill:none;stroke:var(--fig-teal)}
+    .s6ab-fteal{fill:var(--fig-teal);stroke:none}
+    .s6ab-tteal{fill:var(--fig-teal)}
+    .s6ab-saccent{fill:none;stroke:var(--fig-accent)}
+    .s6ab-faccent{fill:var(--fig-accent);stroke:none}
+    .s6ab-taccent{fill:var(--fig-accent)}
+    .s6ab-spaper{fill:none;stroke:var(--fig-paper)}
+    .s6ab-fpaper{fill:var(--fig-paper);stroke:none}
+    .s6ab-tpaper{fill:var(--fig-paper)}
+    .s6ab-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .s6ab-fsred{fill:var(--fig-soft-red);stroke:none}
+    .s6ab-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .s6ab-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .s6ab-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .s6ab-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .s6ab-fpaper{fill:var(--fig-paper)}
+    .s6ab-fpanel{fill:var(--fig-panel)}
+    .s6ab-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .s6ab-it{font-style:italic}
+    .s6ab-b{font-weight:600}
+  </style>
+  <text x="190.0" y="30.0" class="s6ab-tink s6ab-b" style="font-size:15px" text-anchor="middle">직접 띠틈</text>
+  <line x1="70.0" y1="215.0" x2="320.0" y2="215.0" class="s6ab-sink" style="stroke-width:1.0"/>
+  <text x="322.0" y="219.0" class="s6ab-tink s6ab-it" style="font-size:14px" text-anchor="start">k</text>
+  <line x1="190.0" y1="45.0" x2="190.0" y2="222.0" class="s6ab-smuted" style="stroke-width:0.8;stroke-dasharray:3 3"/>
+  <text x="190.0" y="236.0" class="s6ab-tink" style="font-size:13px" text-anchor="middle">0</text>
+  <polyline points="69.0,10.1 78.1,21.7 84.1,28.9 93.2,38.9 99.2,45.1 108.3,53.6 114.4,58.8 123.5,65.8 129.5,70.0 138.6,75.6 144.6,78.8 153.7,82.8 159.8,85.0 168.8,87.6 174.9,88.8 180.9,89.6 190.0,90.0 199.1,89.6 205.1,88.8 211.2,87.6 220.2,85.0 226.3,82.8 235.4,78.8 241.4,75.6 250.5,70.0 256.6,65.8 265.6,58.8 274.7,50.9 280.8,45.1 286.8,38.9 295.9,28.9 301.9,21.7 311.0,10.1" class="s6ab-sblue" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <polyline points="69.0,289.9 78.1,278.3 84.1,271.1 90.2,264.4 99.2,254.9 105.3,249.1 114.4,241.2 123.5,234.2 129.5,230.0 138.6,224.4 144.6,221.2 153.7,217.2 159.8,215.0 165.8,213.2 174.9,211.2 180.9,210.4 190.0,210.0 199.1,210.4 205.1,211.2 214.2,213.2 220.2,215.0 226.3,217.2 235.4,221.2 244.5,226.2 250.5,230.0 256.6,234.2 265.6,241.2 274.7,249.1 280.8,254.9 289.8,264.4 295.9,271.1 305.0,282.1 311.0,289.9" class="s6ab-sred" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <line x1="190.0" y1="208.0" x2="190.0" y2="101.0" class="s6ab-samber" style="stroke-width:2.2"/>
+  <polygon points="190.0,93.0 194.2,102.0 185.8,102.0" class="s6ab-famber"/>
+  <text x="198.0" y="155.0" class="s6ab-tamber s6ab-halo" style="font-size:14px" text-anchor="start">광자 ħω</text>
+  <text x="80.0" y="60.0" class="s6ab-tblue" style="font-size:13px" text-anchor="start">전도띠</text>
+  <text x="80.0" y="252.0" class="s6ab-tred" style="font-size:13px" text-anchor="start">원자가띠</text>
+  <text x="530.0" y="30.0" class="s6ab-tink s6ab-b" style="font-size:15px" text-anchor="middle">간접 띠틈</text>
+  <line x1="410.0" y1="215.0" x2="660.0" y2="215.0" class="s6ab-sink" style="stroke-width:1.0"/>
+  <text x="662.0" y="219.0" class="s6ab-tink s6ab-it" style="font-size:14px" text-anchor="start">k</text>
+  <line x1="530.0" y1="45.0" x2="530.0" y2="222.0" class="s6ab-smuted" style="stroke-width:0.8;stroke-dasharray:3 3"/>
+  <text x="530.0" y="236.0" class="s6ab-tink" style="font-size:13px" text-anchor="middle">0</text>
+  <polyline points="508.8,26.0 517.9,36.7 527.0,46.5 536.1,55.2 545.1,63.0 551.2,67.6 560.2,73.8 569.3,78.9 578.4,83.1 587.5,86.3 596.6,88.5 605.6,89.7 614.7,90.0 623.8,89.2 632.9,87.5 641.9,84.8 651.0,81.2" class="s6ab-sblue" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <polyline points="409.0,289.9 415.0,282.1 424.1,271.1 433.2,261.1 439.2,254.9 448.3,246.4 454.4,241.2 463.4,234.2 469.5,230.0 478.6,224.4 484.6,221.2 493.7,217.2 499.8,215.0 505.8,213.2 514.9,211.2 520.9,210.4 530.0,210.0 539.1,210.4 545.1,211.2 554.2,213.2 560.2,215.0 569.3,218.4 575.4,221.2 584.5,226.2 590.5,230.0 596.6,234.2 605.6,241.2 614.7,249.1 620.8,254.9 629.8,264.4 635.9,271.1 645.0,282.1 651.0,289.9" class="s6ab-sred" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <line x1="530.0" y1="90.0" x2="612.5" y2="90.0" class="s6ab-smuted" style="stroke-width:1.0;stroke-dasharray:3 3"/>
+  <line x1="530.0" y1="208.0" x2="530.0" y2="101.0" class="s6ab-samber" style="stroke-width:2.2"/>
+  <polygon points="530.0,93.0 534.2,102.0 525.8,102.0" class="s6ab-famber"/>
+  <line x1="533.0" y1="90.0" x2="600.5" y2="90.0" class="s6ab-sgreen" style="stroke-width:2.2"/>
+  <polygon points="608.5,90.0 599.5,94.2 599.5,85.8" class="s6ab-fgreen"/>
+  <text x="522.0" y="155.0" class="s6ab-tamber s6ab-halo" style="font-size:14px" text-anchor="end">광자 ħω</text>
+  <text x="571.2" y="80.0" class="s6ab-tgreen s6ab-halo" style="font-size:14px" text-anchor="middle">포논 ħΩ, ħq = ħk<tspan dy="4" style="font-size:10px">min</tspan><tspan dy="-4">​</tspan></text>
+  <line x1="612.5" y1="210.0" x2="612.5" y2="222.0" class="s6ab-sink" style="stroke-width:1"/>
+  <text x="612.5" y="236.0" class="s6ab-tink" style="font-size:13px" text-anchor="middle">k<tspan dy="4" style="font-size:9px">min</tspan><tspan dy="-4">​</tspan></text>
+  <text x="520.0" y="204.0" class="s6ab-tamber" style="font-size:13px" text-anchor="end">①</text>
+  <text x="620.5" y="106.0" class="s6ab-tgreen" style="font-size:13px" text-anchor="start">②</text>
+  <text x="420.0" y="36.0" class="s6ab-tblue" style="font-size:13px" text-anchor="start">전도띠</text>
+  <text x="420.0" y="252.0" class="s6ab-tred" style="font-size:13px" text-anchor="start">원자가띠</text>
+  <line x1="90.0" y1="290.0" x2="90.0" y2="530.0" class="s6ab-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="188.3" y1="290.0" x2="188.3" y2="530.0" class="s6ab-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="286.7" y1="290.0" x2="286.7" y2="530.0" class="s6ab-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="385.0" y1="290.0" x2="385.0" y2="530.0" class="s6ab-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="483.3" y1="290.0" x2="483.3" y2="530.0" class="s6ab-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="581.7" y1="290.0" x2="581.7" y2="530.0" class="s6ab-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="680.0" y1="290.0" x2="680.0" y2="530.0" class="s6ab-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="90.0" y1="530.0" x2="680.0" y2="530.0" class="s6ab-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="90.0" y1="470.0" x2="680.0" y2="470.0" class="s6ab-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="90.0" y1="410.0" x2="680.0" y2="410.0" class="s6ab-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="90.0" y1="350.0" x2="680.0" y2="350.0" class="s6ab-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="90.0" y1="290.0" x2="680.0" y2="290.0" class="s6ab-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="90.0" y1="530.0" x2="680.0" y2="530.0" class="s6ab-sink" style="stroke-width:1.3"/>
+  <line x1="90.0" y1="290.0" x2="90.0" y2="530.0" class="s6ab-sink" style="stroke-width:1.3"/>
+  <line x1="90.0" y1="530.0" x2="90.0" y2="535.0" class="s6ab-sink" style="stroke-width:1"/>
+  <text x="90.0" y="549.0" class="s6ab-tink" style="font-size:13px" text-anchor="middle">−0.10</text>
+  <line x1="188.3" y1="530.0" x2="188.3" y2="535.0" class="s6ab-sink" style="stroke-width:1"/>
+  <text x="188.3" y="549.0" class="s6ab-tink" style="font-size:13px" text-anchor="middle">−0.05</text>
+  <line x1="286.7" y1="530.0" x2="286.7" y2="535.0" class="s6ab-sink" style="stroke-width:1"/>
+  <text x="286.7" y="549.0" class="s6ab-tink" style="font-size:13px" text-anchor="middle">0</text>
+  <line x1="385.0" y1="530.0" x2="385.0" y2="535.0" class="s6ab-sink" style="stroke-width:1"/>
+  <text x="385.0" y="549.0" class="s6ab-tink" style="font-size:13px" text-anchor="middle">0.05</text>
+  <line x1="483.3" y1="530.0" x2="483.3" y2="535.0" class="s6ab-sink" style="stroke-width:1"/>
+  <text x="483.3" y="549.0" class="s6ab-tink" style="font-size:13px" text-anchor="middle">0.10</text>
+  <line x1="581.7" y1="530.0" x2="581.7" y2="535.0" class="s6ab-sink" style="stroke-width:1"/>
+  <text x="581.7" y="549.0" class="s6ab-tink" style="font-size:13px" text-anchor="middle">0.15</text>
+  <line x1="680.0" y1="530.0" x2="680.0" y2="535.0" class="s6ab-sink" style="stroke-width:1"/>
+  <text x="680.0" y="549.0" class="s6ab-tink" style="font-size:13px" text-anchor="middle">0.20</text>
+  <line x1="85.0" y1="530.0" x2="90.0" y2="530.0" class="s6ab-sink" style="stroke-width:1"/>
+  <text x="82.0" y="534.5" class="s6ab-tink" style="font-size:13px" text-anchor="end">10¹</text>
+  <line x1="85.0" y1="470.0" x2="90.0" y2="470.0" class="s6ab-sink" style="stroke-width:1"/>
+  <text x="82.0" y="474.5" class="s6ab-tink" style="font-size:13px" text-anchor="end">10²</text>
+  <line x1="85.0" y1="410.0" x2="90.0" y2="410.0" class="s6ab-sink" style="stroke-width:1"/>
+  <text x="82.0" y="414.5" class="s6ab-tink" style="font-size:13px" text-anchor="end">10³</text>
+  <line x1="85.0" y1="350.0" x2="90.0" y2="350.0" class="s6ab-sink" style="stroke-width:1"/>
+  <text x="82.0" y="354.5" class="s6ab-tink" style="font-size:13px" text-anchor="end">10⁴</text>
+  <line x1="85.0" y1="290.0" x2="90.0" y2="290.0" class="s6ab-sink" style="stroke-width:1"/>
+  <text x="82.0" y="294.5" class="s6ab-tink" style="font-size:13px" text-anchor="end">10⁵</text>
+  <text x="385.0" y="572.0" class="s6ab-tink" style="font-size:15px" text-anchor="middle">광자 에너지 ħω − E<tspan dy="4" style="font-size:10px">g</tspan><tspan dy="-4">​</tspan> (eV)</text>
+  <text x="30.0" y="410.0" class="s6ab-tink" style="font-size:15px" text-anchor="middle" transform="rotate(-90 30.0 410.0)">흡수 계수 α (cm⁻¹)</text>
+  <polyline points="287.2,428.1 288.1,413.7 289.1,407.1 290.1,402.7 291.6,398.1 293.6,393.7 296.0,389.7 299.0,386.1 302.4,382.9 306.3,380.0 311.2,377.1 316.7,374.5 322.6,372.2 329.4,369.9 337.3,367.7 345.7,365.7 356.0,363.6 367.3,361.6 393.9,357.9 425.3,354.6 462.7,351.4 506.4,348.6 557.1,345.9 614.6,343.3 680.0,341.0" class="s6ab-sblue" style="stroke-width:2.4;stroke-linejoin:round"/>
+  <polyline points="192.3,530.0 195.7,521.6 199.6,513.4 204.1,505.5 209.0,497.9 214.4,490.7 219.8,484.4 226.2,477.8 233.1,471.5 240.4,465.5 248.3,459.7 256.7,454.3 266.0,448.8 275.9,443.6 286.2,438.6 297.5,433.7 309.3,429.0 322.1,424.3 335.8,419.7 350.6,415.2 365.8,410.9 384.5,406.1 417.9,398.1 480.4,381.9 512.8,374.1 551.2,365.8 591.5,358.0 634.3,350.7 680.0,343.8" class="s6ab-sred" style="stroke-width:2.4;stroke-linejoin:round"/>
+  <line x1="172.6" y1="530.0" x2="172.6" y2="314.0" class="s6ab-sred" style="stroke-width:1.0;stroke-dasharray:4 3"/>
+  <text x="172.6" y="306.0" class="s6ab-tred s6ab-halo" style="font-size:14px" text-anchor="middle">E<tspan dy="4" style="font-size:10px">g</tspan><tspan dy="-4">​</tspan> − ħΩ</text>
+  <line x1="400.7" y1="530.0" x2="400.7" y2="314.0" class="s6ab-sred" style="stroke-width:1.0;stroke-dasharray:4 3"/>
+  <text x="400.7" y="306.0" class="s6ab-tred s6ab-halo" style="font-size:14px" text-anchor="middle">E<tspan dy="4" style="font-size:10px">g</tspan><tspan dy="-4">​</tspan> + ħΩ</text>
+  <line x1="286.7" y1="530.0" x2="286.7" y2="410.0" class="s6ab-sblue" style="stroke-width:1.0;stroke-dasharray:4 3"/>
+  <text x="290.7" y="512.0" class="s6ab-tblue s6ab-halo" style="font-size:14px" text-anchor="start">E<tspan dy="4" style="font-size:10px">g</tspan><tspan dy="-4">​</tspan></text>
+  <text x="463.7" y="331.0" class="s6ab-tblue s6ab-halo" style="font-size:14px" text-anchor="end">직접(GaAs 꼴) ∝ (ħω − E<tspan dy="4" style="font-size:10px">g</tspan><tspan dy="-4">​</tspan>)<tspan dy="-6" style="font-size:10px">1/2</tspan><tspan dy="6">​</tspan></text>
+  <text x="660.3" y="437.0" class="s6ab-tred s6ab-halo" style="font-size:14px" text-anchor="end">간접 (Si 꼴)</text>
+  <text x="660.3" y="455.0" class="s6ab-tred s6ab-halo" style="font-size:13px" text-anchor="end">포논 방출·흡수 두 마디</text>
+  <text x="93.9" y="305.0" class="s6ab-tmuted" style="font-size:13px" text-anchor="start">모형 곡선(ħΩ = 58 meV)</text>
+</svg>
