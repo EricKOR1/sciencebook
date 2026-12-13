@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="t-nucl-6-mass-ordering d-nucl-6-mass-ordering">
+  <title id="t-nucl-6-mass-ordering">그림 핵·입자물리학 6-15 중성미자 질량 순서 — 정상 순서와 뒤집힌 순서</title>
+  <desc id="d-nucl-6-mass-ordering">세로는 질량 제곱 m² 의 순서이며 간격은 눈금이 아니다. 왼쪽 정상 순서는 ν₁ 바로 위에 ν₂ (간격 Δm²₂₁ = 7.5×10⁻⁵ eV², 태양), 훨씬 위에 ν₃ (간격 |Δm²₃₁| = 2.5×10⁻³ eV², 대기)가 있다. 오른쪽 뒤집힌 순서는 ν₁·ν₂ 가 위에 가까이 있고 ν₃ 이 맨 아래에 있다. 막대는 각 질량 상태의 맛 조성 |U_αi|² 를 ν_e(빨강), ν_μ(초록), ν_τ(파랑) 구간으로 나눈 근삿값이다.</desc>
+  <style>
+    .nucl-6-mass-ordering-sink{fill:none;stroke:var(--fig-ink)}
+    .nucl-6-mass-ordering-fink{fill:var(--fig-ink);stroke:none}
+    .nucl-6-mass-ordering-tink{fill:var(--fig-ink)}
+    .nucl-6-mass-ordering-smuted{fill:none;stroke:var(--fig-muted)}
+    .nucl-6-mass-ordering-fmuted{fill:var(--fig-muted);stroke:none}
+    .nucl-6-mass-ordering-tmuted{fill:var(--fig-muted)}
+    .nucl-6-mass-ordering-sline{fill:none;stroke:var(--fig-line)}
+    .nucl-6-mass-ordering-fline{fill:var(--fig-line);stroke:none}
+    .nucl-6-mass-ordering-tline{fill:var(--fig-line)}
+    .nucl-6-mass-ordering-sblue{fill:none;stroke:var(--fig-blue)}
+    .nucl-6-mass-ordering-fblue{fill:var(--fig-blue);stroke:none}
+    .nucl-6-mass-ordering-tblue{fill:var(--fig-blue)}
+    .nucl-6-mass-ordering-sred{fill:none;stroke:var(--fig-red)}
+    .nucl-6-mass-ordering-fred{fill:var(--fig-red);stroke:none}
+    .nucl-6-mass-ordering-tred{fill:var(--fig-red)}
+    .nucl-6-mass-ordering-sgreen{fill:none;stroke:var(--fig-green)}
+    .nucl-6-mass-ordering-fgreen{fill:var(--fig-green);stroke:none}
+    .nucl-6-mass-ordering-tgreen{fill:var(--fig-green)}
+    .nucl-6-mass-ordering-samber{fill:none;stroke:var(--fig-amber)}
+    .nucl-6-mass-ordering-famber{fill:var(--fig-amber);stroke:none}
+    .nucl-6-mass-ordering-tamber{fill:var(--fig-amber)}
+    .nucl-6-mass-ordering-sviolet{fill:none;stroke:var(--fig-violet)}
+    .nucl-6-mass-ordering-fviolet{fill:var(--fig-violet);stroke:none}
+    .nucl-6-mass-ordering-tviolet{fill:var(--fig-violet)}
+    .nucl-6-mass-ordering-steal{fill:none;stroke:var(--fig-teal)}
+    .nucl-6-mass-ordering-fteal{fill:var(--fig-teal);stroke:none}
+    .nucl-6-mass-ordering-tteal{fill:var(--fig-teal)}
+    .nucl-6-mass-ordering-saccent{fill:none;stroke:var(--fig-accent)}
+    .nucl-6-mass-ordering-faccent{fill:var(--fig-accent);stroke:none}
+    .nucl-6-mass-ordering-taccent{fill:var(--fig-accent)}
+    .nucl-6-mass-ordering-spaper{fill:none;stroke:var(--fig-paper)}
+    .nucl-6-mass-ordering-fpaper{fill:var(--fig-paper);stroke:none}
+    .nucl-6-mass-ordering-tpaper{fill:var(--fig-paper)}
+    .nucl-6-mass-ordering-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .nucl-6-mass-ordering-fsred{fill:var(--fig-soft-red);stroke:none}
+    .nucl-6-mass-ordering-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .nucl-6-mass-ordering-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .nucl-6-mass-ordering-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .nucl-6-mass-ordering-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .nucl-6-mass-ordering-fpaper{fill:var(--fig-paper)}
+    .nucl-6-mass-ordering-fpanel{fill:var(--fig-panel)}
+    .nucl-6-mass-ordering-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .nucl-6-mass-ordering-it{font-style:italic}
+    .nucl-6-mass-ordering-b{font-weight:600}
+  </style>
+  <text x="175.0" y="30.0" class="nucl-6-mass-ordering-tink nucl-6-mass-ordering-b" style="font-size:16px" text-anchor="middle">정상 순서</text>
+  <line x1="40.0" y1="350.0" x2="40.0" y2="68.0" class="nucl-6-mass-ordering-smuted" style="stroke-width:1.4"/>
+  <polygon points="40.0,60.0 44.2,69.0 35.8,69.0" class="nucl-6-mass-ordering-fmuted"/>
+  <text x="40.0" y="372.0" class="nucl-6-mass-ordering-tmuted" style="font-size:14px" text-anchor="middle">m<tspan dy="-6" style="font-size:10px">2</tspan><tspan dy="6">​</tspan></text>
+  <text x="535.0" y="30.0" class="nucl-6-mass-ordering-tink nucl-6-mass-ordering-b" style="font-size:16px" text-anchor="middle">뒤집힌 순서</text>
+  <line x1="400.0" y1="350.0" x2="400.0" y2="68.0" class="nucl-6-mass-ordering-smuted" style="stroke-width:1.4"/>
+  <polygon points="400.0,60.0 404.2,69.0 395.8,69.0" class="nucl-6-mass-ordering-fmuted"/>
+  <text x="400.0" y="372.0" class="nucl-6-mass-ordering-tmuted" style="font-size:14px" text-anchor="middle">m<tspan dy="-6" style="font-size:10px">2</tspan><tspan dy="6">​</tspan></text>
+  <rect x="90.0" y="321.0" width="115.6" height="18.0" rx="0" class="nucl-6-mass-ordering-fred" style="stroke:none"/>
+  <rect x="205.6" y="321.0" width="25.5" height="18.0" rx="0" class="nucl-6-mass-ordering-fgreen" style="stroke:none"/>
+  <rect x="231.1" y="321.0" width="28.9" height="18.0" rx="0" class="nucl-6-mass-ordering-fblue" style="stroke:none"/>
+  <rect x="90.0" y="321.0" width="170" height="18" class="nucl-6-mass-ordering-sink" style="stroke-width:1"/>
+  <text x="80.0" y="335.0" class="nucl-6-mass-ordering-tink nucl-6-mass-ordering-b" style="font-size:16px" text-anchor="end">ν<tspan dy="5" style="font-size:11px">1</tspan><tspan dy="-5">​</tspan></text>
+  <rect x="90.0" y="293.0" width="51.0" height="18.0" rx="0" class="nucl-6-mass-ordering-fred" style="stroke:none"/>
+  <rect x="141.0" y="293.0" width="61.2" height="18.0" rx="0" class="nucl-6-mass-ordering-fgreen" style="stroke:none"/>
+  <rect x="202.2" y="293.0" width="57.8" height="18.0" rx="0" class="nucl-6-mass-ordering-fblue" style="stroke:none"/>
+  <rect x="90.0" y="293.0" width="170" height="18" class="nucl-6-mass-ordering-sink" style="stroke-width:1"/>
+  <text x="80.0" y="307.0" class="nucl-6-mass-ordering-tink nucl-6-mass-ordering-b" style="font-size:16px" text-anchor="end">ν<tspan dy="5" style="font-size:11px">2</tspan><tspan dy="-5">​</tspan></text>
+  <rect x="90.0" y="81.0" width="3.7" height="18.0" rx="0" class="nucl-6-mass-ordering-fred" style="stroke:none"/>
+  <rect x="93.7" y="81.0" width="83.3" height="18.0" rx="0" class="nucl-6-mass-ordering-fgreen" style="stroke:none"/>
+  <rect x="177.0" y="81.0" width="83.3" height="18.0" rx="0" class="nucl-6-mass-ordering-fblue" style="stroke:none"/>
+  <rect x="90.0" y="81.0" width="170" height="18" class="nucl-6-mass-ordering-sink" style="stroke-width:1"/>
+  <text x="80.0" y="95.0" class="nucl-6-mass-ordering-tink nucl-6-mass-ordering-b" style="font-size:16px" text-anchor="end">ν<tspan dy="5" style="font-size:11px">3</tspan><tspan dy="-5">​</tspan></text>
+  <line x1="275.0" y1="302.0" x2="275.0" y2="330.0" class="nucl-6-mass-ordering-samber" style="stroke-width:1.4"/>
+  <line x1="270.0" y1="302.0" x2="280.0" y2="302.0" class="nucl-6-mass-ordering-samber" style="stroke-width:1.4"/>
+  <line x1="270.0" y1="330.0" x2="280.0" y2="330.0" class="nucl-6-mass-ordering-samber" style="stroke-width:1.4"/>
+  <text x="285.0" y="314.0" class="nucl-6-mass-ordering-tamber nucl-6-mass-ordering-b" style="font-size:14px" text-anchor="start">Δm<tspan dy="-6" style="font-size:10px">2</tspan><tspan dy="6">​</tspan><tspan dy="4" style="font-size:10px">21</tspan><tspan dy="-4">​</tspan></text>
+  <text x="285.0" y="332.0" class="nucl-6-mass-ordering-tamber" style="font-size:13px" text-anchor="start">태양</text>
+  <line x1="275.0" y1="90.0" x2="275.0" y2="316.0" class="nucl-6-mass-ordering-sviolet" style="stroke-width:1.4"/>
+  <line x1="270.0" y1="90.0" x2="280.0" y2="90.0" class="nucl-6-mass-ordering-sviolet" style="stroke-width:1.4"/>
+  <line x1="270.0" y1="316.0" x2="280.0" y2="316.0" class="nucl-6-mass-ordering-sviolet" style="stroke-width:1.4"/>
+  <text x="285.0" y="201.0" class="nucl-6-mass-ordering-tviolet nucl-6-mass-ordering-b" style="font-size:14px" text-anchor="start">|Δm<tspan dy="-6" style="font-size:10px">2</tspan><tspan dy="6">​</tspan><tspan dy="4" style="font-size:10px">31</tspan><tspan dy="-4">​</tspan>|</text>
+  <text x="285.0" y="219.0" class="nucl-6-mass-ordering-tviolet" style="font-size:13px" text-anchor="start">대기</text>
+  <rect x="450.0" y="109.0" width="115.6" height="18.0" rx="0" class="nucl-6-mass-ordering-fred" style="stroke:none"/>
+  <rect x="565.6" y="109.0" width="25.5" height="18.0" rx="0" class="nucl-6-mass-ordering-fgreen" style="stroke:none"/>
+  <rect x="591.1" y="109.0" width="28.9" height="18.0" rx="0" class="nucl-6-mass-ordering-fblue" style="stroke:none"/>
+  <rect x="450.0" y="109.0" width="170" height="18" class="nucl-6-mass-ordering-sink" style="stroke-width:1"/>
+  <text x="440.0" y="123.0" class="nucl-6-mass-ordering-tink nucl-6-mass-ordering-b" style="font-size:16px" text-anchor="end">ν<tspan dy="5" style="font-size:11px">1</tspan><tspan dy="-5">​</tspan></text>
+  <rect x="450.0" y="81.0" width="51.0" height="18.0" rx="0" class="nucl-6-mass-ordering-fred" style="stroke:none"/>
+  <rect x="501.0" y="81.0" width="61.2" height="18.0" rx="0" class="nucl-6-mass-ordering-fgreen" style="stroke:none"/>
+  <rect x="562.2" y="81.0" width="57.8" height="18.0" rx="0" class="nucl-6-mass-ordering-fblue" style="stroke:none"/>
+  <rect x="450.0" y="81.0" width="170" height="18" class="nucl-6-mass-ordering-sink" style="stroke-width:1"/>
+  <text x="440.0" y="95.0" class="nucl-6-mass-ordering-tink nucl-6-mass-ordering-b" style="font-size:16px" text-anchor="end">ν<tspan dy="5" style="font-size:11px">2</tspan><tspan dy="-5">​</tspan></text>
+  <rect x="450.0" y="321.0" width="3.7" height="18.0" rx="0" class="nucl-6-mass-ordering-fred" style="stroke:none"/>
+  <rect x="453.7" y="321.0" width="83.3" height="18.0" rx="0" class="nucl-6-mass-ordering-fgreen" style="stroke:none"/>
+  <rect x="537.0" y="321.0" width="83.3" height="18.0" rx="0" class="nucl-6-mass-ordering-fblue" style="stroke:none"/>
+  <rect x="450.0" y="321.0" width="170" height="18" class="nucl-6-mass-ordering-sink" style="stroke-width:1"/>
+  <text x="440.0" y="335.0" class="nucl-6-mass-ordering-tink nucl-6-mass-ordering-b" style="font-size:16px" text-anchor="end">ν<tspan dy="5" style="font-size:11px">3</tspan><tspan dy="-5">​</tspan></text>
+  <line x1="635.0" y1="90.0" x2="635.0" y2="118.0" class="nucl-6-mass-ordering-samber" style="stroke-width:1.4"/>
+  <line x1="630.0" y1="90.0" x2="640.0" y2="90.0" class="nucl-6-mass-ordering-samber" style="stroke-width:1.4"/>
+  <line x1="630.0" y1="118.0" x2="640.0" y2="118.0" class="nucl-6-mass-ordering-samber" style="stroke-width:1.4"/>
+  <text x="645.0" y="102.0" class="nucl-6-mass-ordering-tamber nucl-6-mass-ordering-b" style="font-size:14px" text-anchor="start">Δm<tspan dy="-6" style="font-size:10px">2</tspan><tspan dy="6">​</tspan><tspan dy="4" style="font-size:10px">21</tspan><tspan dy="-4">​</tspan></text>
+  <text x="645.0" y="120.0" class="nucl-6-mass-ordering-tamber" style="font-size:13px" text-anchor="start">태양</text>
+  <line x1="635.0" y1="104.0" x2="635.0" y2="330.0" class="nucl-6-mass-ordering-sviolet" style="stroke-width:1.4"/>
+  <line x1="630.0" y1="104.0" x2="640.0" y2="104.0" class="nucl-6-mass-ordering-sviolet" style="stroke-width:1.4"/>
+  <line x1="630.0" y1="330.0" x2="640.0" y2="330.0" class="nucl-6-mass-ordering-sviolet" style="stroke-width:1.4"/>
+  <text x="645.0" y="215.0" class="nucl-6-mass-ordering-tviolet nucl-6-mass-ordering-b" style="font-size:14px" text-anchor="start">|Δm<tspan dy="-6" style="font-size:10px">2</tspan><tspan dy="6">​</tspan><tspan dy="4" style="font-size:10px">31</tspan><tspan dy="-4">​</tspan>|</text>
+  <text x="645.0" y="233.0" class="nucl-6-mass-ordering-tviolet" style="font-size:13px" text-anchor="start">대기</text>
+  <text x="360.0" y="400.0" class="nucl-6-mass-ordering-tmuted" style="font-size:13px" text-anchor="middle">Δm²₂₁ = 7.5×10⁻⁵ eV²,  |Δm²₃₁| = 2.5×10⁻³ eV²  (간격은 눈금 아님)</text>
+  <rect x="250.0" y="362.0" width="16.0" height="14.0" rx="0" class="nucl-6-mass-ordering-fred" style="stroke:none"/>
+  <text x="272.0" y="375.0" class="nucl-6-mass-ordering-tink" style="font-size:14px" text-anchor="start">ν<tspan dy="4" style="font-size:10px">e</tspan><tspan dy="-4">​</tspan></text>
+  <rect x="330.0" y="362.0" width="16.0" height="14.0" rx="0" class="nucl-6-mass-ordering-fgreen" style="stroke:none"/>
+  <text x="352.0" y="375.0" class="nucl-6-mass-ordering-tink" style="font-size:14px" text-anchor="start">ν<tspan dy="4" style="font-size:10px">μ</tspan><tspan dy="-4">​</tspan></text>
+  <rect x="410.0" y="362.0" width="16.0" height="14.0" rx="0" class="nucl-6-mass-ordering-fblue" style="stroke:none"/>
+  <text x="432.0" y="375.0" class="nucl-6-mass-ordering-tink" style="font-size:14px" text-anchor="start">ν<tspan dy="4" style="font-size:10px">τ</tspan><tspan dy="-4">​</tspan></text>
+</svg>

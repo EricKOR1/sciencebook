@@ -93,7 +93,7 @@
         bC.push(api.button(c.name, function () { st.ci = i; bC.forEach(function (b, j) { b.setAttribute('aria-pressed', j === i ? 'true' : 'false'); }); reset(); }, { toggle: true, pressed: i === 0, parent: gp }));
       });
       // 운동량 슬라이더: v ∈ [−2.5, log10 200], 맨 왼쪽은 정지(0)
-      var sP = api.slider({ id: 'mj-decay-kinematics-lab-p', label: '모입자 운동량 P', min: -2.5, max: Math.log10(200), step: 0.01, value: Math.log10(2),
+      var sP = api.slider({ id: 'mj-decay-kinematics-lab-p', label: '모입자 운동량 P', min: -2.5, max: 2.301, step: 0.001, value: 0.30103,
         format: function (v) { return v <= -2.49 ? '0 (정지)' : fmtE(Math.pow(10, v)) + '/c'; },
         onInput: function (v) { st.P = v <= -2.49 ? 0 : Math.pow(10, v); reset(); } });
       var sR = api.slider({ id: 'mj-decay-kinematics-lab-res', label: '운동량 분해능 σ_p/p', min: 0, max: 5, step: 0.1, value: 0,
@@ -176,7 +176,7 @@
       function upM() {
         if (st.mN < 2) return;
         var mu = st.mSum / st.mN, sd = Math.sqrt(Math.max(st.mSq / st.mN - mu * mu, 0));
-        rM.set(fmtE(mu) + ' ± ' + fmtE(sd) + ' (신호 ' + st.mN + '개)');
+        rM.set(fmtE(mu) + ' ± ' + (sd < 1e-7 ? '0' : fmtE(sd)) + ' (신호 ' + st.mN + '개)');
       }
       var acc = 0;
       var loop = api.loop(function (dt) {
@@ -198,8 +198,8 @@
           ctx.beginPath(); ctx.moveTo(x + m * w, y); ctx.lineTo(x + m * w, y + h); ctx.stroke(); ctx.setLineDash([]);
         });
         ctx.fillStyle = T.figInk; ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'center'; ctx.textBaseline = 'top';
-        ticks.forEach(function (t) { ctx.fillText(t[1], x + t[0] * w, y + h + 3); });
-        ctx.fillText(xlab, x + w / 2, y + h + 18);
+        ticks.forEach(function (t) { ctx.textAlign = t[0] < 0.08 ? 'left' : t[0] > 0.92 ? 'right' : 'center'; ctx.fillText(t[1], x + t[0] * w, y + h + 3); });
+        ctx.textAlign = 'center'; ctx.fillText(xlab, x + w / 2, y + h + 18);
       }
       function draw() {
         T = api.tokens();
@@ -249,7 +249,7 @@
         var w0 = mWin();
         var boxes = narrow
           ? [[30, hy, W - 50, (Hh - hy) / 3 - 42], [30, hy + (Hh - hy) / 3, W - 50, (Hh - hy) / 3 - 42], [30, hy + 2 * (Hh - hy) / 3, W - 50, (Hh - hy) / 3 - 42]]
-          : [[20, hy, (W - 80) / 3, Hh - hy - 40], [40 + (W - 80) / 3, hy, (W - 80) / 3, Hh - hy - 40], [60 + 2 * (W - 80) / 3, hy, (W - 80) / 3, Hh - hy - 40]];
+          : [[16, hy, (W - 96) / 3, Hh - hy - 40], [48 + (W - 96) / 3, hy, (W - 96) / 3, Hh - hy - 40], [80 + 2 * (W - 96) / 3, hy, (W - 96) / 3, Hh - hy - 40]];
         hist(boxes[0][0], boxes[0][1], boxes[0][2], boxes[0][3], st.hE, '(1) ' + c.d1 + ' 의 실험실 에너지', ticksE, T.figBlue, [k.Emin / span, k.Emax / span]);
         hist(boxes[1][0], boxes[1][1], boxes[1][2], boxes[1][3], st.hA, '(2) 두 딸의 사이각', [[0, '0°'], [0.5, '90°'], [1, '180°']], T.figTeal, [cache.amin / Math.PI]);
         hist(boxes[2][0], boxes[2][1], boxes[2][2], boxes[2][3], st.hM, '(3) 불변 질량 (모입자 질량 ±15 %)', [[0, fmtE(w0[0])], [0.5, fmtE(c.M)], [1, fmtE(w0[1])]], T.figViolet, [0.5]);
@@ -282,15 +282,15 @@
         for (var k = -3; k <= 7; k++) {
           if ((k % 2) && W < 560) continue;
           ctx.beginPath(); ctx.moveTo(X(Math.pow(10, k)), ya); ctx.lineTo(X(Math.pow(10, k)), ya + 5); ctx.stroke();
-          ctx.fillText(k === 0 ? '1' : '10^' + k, X(Math.pow(10, k)), ya + 16);
+          ctx.fillText(k === 0 ? '1' : '10' + String(k).split('').map(function (ch) { return '⁻⁰¹²³⁴⁵⁶⁷⁸⁹'['-0123456789'.indexOf(ch)]; }).join(''), X(Math.pow(10, k)), ya + 16);
         }
         ctx.fillText('√s (GeV, 로그 눈금)', (x0 + x1) / 2, ya + 34);
         ctx.textAlign = 'left'; ctx.fillStyle = T.figMuted;
         ctx.fillText('충돌형 대 고정 표적의 √s 비: ' + (co / fx).toPrecision(3) + ' 배', x0, ya + 60);
         ctx.fillText('비교 기준 질량 문턱: W 쌍 160.7 GeV, 힉스 125.2 GeV', x0, ya + 80);
         [[160.7, 'WW'], [125.2, 'H']].forEach(function (q) {
-          ctx.strokeStyle = T.figGreen; ctx.setLineDash([3, 3]); ctx.beginPath(); ctx.moveTo(X(q[0]), 50); ctx.lineTo(X(q[0]), ya); ctx.stroke(); ctx.setLineDash([]);
-          ctx.fillStyle = T.figGreen; ctx.textAlign = q[1] === 'H' ? 'right' : 'left'; ctx.fillText(q[1], X(q[0]) + (q[1] === 'H' ? -3 : 3), 52);
+          ctx.strokeStyle = T.figGreen; ctx.setLineDash([3, 3]); ctx.beginPath(); ctx.moveTo(X(q[0]), 100); ctx.lineTo(X(q[0]), ya); ctx.stroke(); ctx.setLineDash([]);
+          ctx.fillStyle = T.figGreen; ctx.textAlign = q[1] === 'H' ? 'right' : 'left'; ctx.fillText(q[1], X(q[0]) + (q[1] === 'H' ? -3 : 3), ya - 8);
         });
       }
       api.onResize(draw);

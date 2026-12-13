@@ -1,4 +1,4 @@
-/* 핵·입자물리학 5 ⑥·⑦·⑩·⑪: 쿼크로 강입자 짓기 — 쿼크·반쿼크를 골라 넣으면 양자수(Q, B, S, 맵시, I₃, Y)와 가능한 J^P,
+/* 핵·입자물리학 5 ⑥·⑦·⑩·⑪: 쿼크로 강입자 짓기 — 쿼크·반쿼크를 골라 넣으면 양자수(Q, B, S, 맵시, I₃, Y)와 가능한 Jᴾ,
    가장 가벼운 실제 입자(원고의 질량)를 보이고 (I₃, Y) 다중항 도표에 점을 찍는다. 색 단일항이 될 수 없는 조합은 '관측되지 않음'.
    둘째 화면 '반응 점검기'는 보존 법칙 점검표와 상호작용 판정을 보인다 */
 (function () {
@@ -114,8 +114,8 @@
   Sims.register('mj-quark-hadron-builder', {
     title: '쿼크로 강입자 짓기 — 양자수, 다중항, 색 단일항, 반응 점검기',
     caption: '쿼크·반쿼크 단추를 눌러 최대 셋까지 넣으면 전하 Q, 바리온 수 B, 기묘도 S, 맵시 C, I₃, 초전하 Y = B + S + C 와 겔만–니시지마 관계 Q = I₃ + Y/2 를 바로 셈하고, '
-      + '가능한 J^P(메손은 L = 0 의 0⁻·1⁻, 바리온은 1/2⁺·3/2⁺ — 같은 맛 셋이면 3/2⁺ 만)와 그에 해당하는 가장 가벼운 실제 입자를 원고의 질량으로 보인다(원고에 없는 맵시 입자는 이름만). '
-      + 'u, d, s 로 만든 입자는 아래 (I₃, Y) 다중항 도표에서 자리가 빛난다. 색 단일항이 될 수 없는 조합(qq, qqq̄ 등)은 ‘관측되지 않음’과 그 까닭을 보인다. '
+      + '가능한 Jᴾ(메손은 L = 0 의 0⁻·1⁻, 바리온은 1/2⁺·3/2⁺ — 같은 맛 셋이면 3/2⁺ 만)와 그에 해당하는 가장 가벼운 실제 입자를 원고의 질량으로 보인다(원고에 없는 맵시 입자는 이름만). '
+      + 'u, d, s 로 만든 입자는 (I₃, Y) 다중항 도표(넓은 화면은 오른쪽, 휴대폰은 아래)에서 자리가 빛난다. 색 단일항이 될 수 없는 조합(qq, qqq̄ 등)은 ‘관측되지 않음’과 그 까닭을 보인다. '
       + '‘반응 점검기’는 몇 가지 반응의 보존량 점검표와 상호작용 판정(약한: 중성미자 또는 |ΔS| = 1, 전자기: 광자, 강한: 강입자만)을 보여 준다. 운동학 외의 선택 규칙(각운동량, C, 아이소스핀)은 따지지 않는다.',
     init: function (api) {
       var T = api.tokens();
@@ -127,7 +127,7 @@
       ['ubar', 'dbar', 'sbar', 'cbar'].forEach(function (q) { api.button(SYM[q], function () { addQ(q); }, { parent: g1 }); });
       api.button('하나 빼기', function () { st.list.pop(); draw(); }, { parent: g1b });
       api.button('비우기', function () { st.list = []; draw(); }, { parent: g1b });
-      var bJ = api.button('J^P 바꾸기', function () { st.jp = 1 - st.jp; draw(); }, { parent: g1b });
+      var bJ = api.button('Jᴾ 바꾸기', function () { st.jp = 1 - st.jp; draw(); }, { parent: g1b });
       var g2 = api.group();
       var bMode = api.button('반응 점검기', function (b) { st.mode = st.mode === 'build' ? 'rx' : 'build'; b.setAttribute('aria-pressed', st.mode === 'rx' ? 'true' : 'false'); vis(); draw(); }, { toggle: true, parent: g2 });
       var g3 = api.group(), bR = [];
@@ -178,8 +178,8 @@
         }
         var kindName = { meson: '메손 (q q̄)', baryon: '바리온 (qqq)', antibaryon: '반바리온 (q̄q̄q̄)' }[out.kind];
         var jp = out.JP[Math.min(st.jp, out.JP.length - 1)];
-        txt(kindName + ' — 가능한 J^P: ' + out.JP.join(', '), ix, iy, { bold: true });
-        txt('보는 중: ' + jp + ' (‘J^P 바꾸기’)', ix, iy + 22, { color: T.figMuted });
+        txt(kindName + ' — 가능한 Jᴾ: ' + out.JP.join(', '), ix, iy, { bold: true });
+        txt('보는 중: ' + jp + ' (‘Jᴾ 바꾸기’)', ix, iy + 22, { color: T.figMuted });
         var real = out.real ? out.real[out.JP.length === 1 ? 1 : st.jp % 2] : null;
         if (out.same) wrap('같은 맛 셋: 색이 반대칭이면 스핀·맛·공간(L = 0)은 대칭이어야 해 스핀 3/2 만 된다.', ix, iy + 44, iw, T.figAmber);
         var ry = iy + (out.same ? 88 : 48);
@@ -188,7 +188,7 @@
           txt(real[1] ? '질량 ' + real[1] + ' MeV' : '질량은 이 단원 원고에 없음', ix, ry + 22, { color: T.figInk });
           rK.set(real[0] + ' (' + jp + ')');
         } else {
-          txt('이 J^P 로는 해당 입자가 없다', ix, ry, { color: T.figMuted });
+          txt('이 Jᴾ 로는 해당 입자가 없다', ix, ry, { color: T.figMuted });
           rK.set(jp + ': 해당 없음');
         }
         var hl = null, mk = null, I = r.i2, Y = r.Y3 / 3;
@@ -229,7 +229,7 @@
           ctx.beginPath(); ctx.arc(px, py, on ? 11 : 6, 0, 2 * Math.PI);
           ctx.fillStyle = on ? T.figRed : T.figBlue; ctx.fill();
           if (on) { ctx.strokeStyle = T.figRed; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(px, py, 17, 0, 2 * Math.PI); ctx.stroke(); }
-          txt(p[2], px, py - 20, { align: 'center', size: 12, color: on ? T.figRed : T.figInk, bold: on });
+          txt(p[2], px, py - (on ? 28 : 20), { align: 'center', size: 12, color: on ? T.figRed : T.figInk, bold: on });
         });
       }
       function drawRx(W, H) {
