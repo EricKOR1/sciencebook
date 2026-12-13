@@ -36,7 +36,7 @@
 
   Sims.register('mj-spin-wave-chain', {
     title: '스핀파 사슬 — 세차하는 스핀과 분산, 마그논이 줄이는 자기화',
-    caption: '스핀 24 개의 사슬(주기 경계)에서 각 스핀이 이웃의 교환장 둘레를 세차한다. 파수 ka 를 바꾸면 이웃 사이의 세차 위상차가 ka 가 되고, 분산 그래프의 점(ħω/(4|J_ex|S))이 강자성 1 − cos ka 또는 반강자성 |sin ka| 곡선을 따라 움직인다. 반강자성으로 바꾸면 짝수 자리(A)는 +z, 홀수 자리(B)는 −z 둘레를 돌고 두 부분 격자의 진폭이 문제 18 의 비 v/u = −cos ka/(1 + |sin ka|) 로 달라진다. 화면의 스핀은 작은 진폭의 해석해(φ_p = pka − ωt, +z 에서 보아 시계 방향)이고, \'한 스핀만 기울이기\'는 같은 운동 방정식 ħ dS_p/dt = 2J_ex S_p × (S_p−1 + S_p+1) 를 4차 룽게–쿠타법으로 풀어 기울어짐이 사슬을 따라 퍼지는 모습을 보인다. 화살표는 스핀 방향이다(전자의 자기 모멘트는 반대). 온도 막대는 같은 J_ex 의 3차원 단순 입방 강자성체(S = 1/2)로 셈한 블로흐 법칙 ΔM/M(0) = (ζ(3/2)/S)(k_BT/8πJ_exS)³ᐟ² 과 마그논 수를 보여 주며, 낮은 온도(T/T_C ≲ 0.5)에서만 맞는 근사이다. 1차원 사슬 자체는 머민–바그너 정리 때문에 유한 온도에서 질서가 없다.',
+    caption: '스핀 24 개의 사슬(주기 경계)에서 각 스핀이 이웃의 교환장 둘레를 세차한다. 파수 ka 를 바꾸면 이웃 사이의 세차 위상차가 ka 가 되고, 분산 그래프의 점(ħω/(4|J_ex|S))이 강자성 1 − cos ka 또는 반강자성 |sin ka| 곡선을 따라 움직인다. 반강자성으로 바꾸면 짝수 자리(A)는 +z, 홀수 자리(B)는 −z 둘레를 돌고 두 부분 격자의 진폭이 문제 18 의 비 v/u = −cos ka/(1 + |sin ka|) 로 달라진다. 화면의 스핀은 작은 진폭의 해석해(φ_p = pka − ωt, +z 에서 보아 시계 방향)이고, \'한 스핀만 기울이기\'는 같은 운동 방정식 ħ dS_p/dt = 2J_ex S_p × (S_p−1 + S_p+1) 를 4차 룽게–쿠타법으로 풀어 기울어짐이 사슬을 따라 퍼지는 모습을 보인다. 화살표는 스핀 방향이다(전자의 자기 모멘트는 반대). 온도 슬라이더와 M(T)/M(0) 그래프는 같은 J_ex 의 3차원 단순 입방 강자성체(S = 1/2)로 셈한 블로흐 법칙 ΔM/M(0) = (ζ(3/2)/S)(k_BT/8πJ_exS)³ᐟ² 과 마그논 수를 보여 주며, 낮은 온도(T/T_C ≲ 0.5)에서만 맞는 근사이다. 1차원 사슬 자체는 머민–바그너 정리 때문에 유한 온도에서 질서가 없다.',
     init: function (api) {
       var P = { ka: 0.5, al: 22 * D2R, afm: false, speed: 1, T: 0.2, packet: false };
       var st = { t: 0, s: null, playing: !api.reduced };
@@ -54,7 +54,7 @@
       function sc(p) { return [p[0], p[2] - 0.45, -p[1]]; }
       var S3 = api.scene3d({
         yaw: 0.42, pitch: 0.3, dist: 16, scale: 0.19,
-        aspect: function (w) { return w < 560 ? 0.8 : 0.45; },
+        aspect: function (w) { return w < 560 ? 0.5 : 0.45; },   // 좁은 화면에서 높이를 줄여(단위 길이 ∝ min(w, 1.25h)) 사슬 양 끝이 잘리지 않게
         label: '스핀 24 개의 사슬에서 각 스핀이 원뿔 위를 세차하는 모습',
         draw: function (g, T) {
           var s = spins();
@@ -100,13 +100,13 @@
         }
       }
       function drawM(T, x0_, y0, w, h) {
-        axes(T, x0_, y0, w, h, [[0, '0'], [0.5, '0.25'], [1, '0.5']], [[0, '0.8'], [0.5, '0.9'], [1, '1']], 'T / T_C (평균장)', 'M(T) / M(0)');
+        axes(T, x0_, y0, w, h, [[0, '0'], [0.5, '0.25'], [1, '0.5']], [[0, '0.7'], [0.5, '0.85'], [1, '1']], 'T / T_C (평균장)', 'M(T) / M(0)');   // T/T_C = 0.5 에서 0.78 까지 내려가므로 0.7 부터
         if (P.afm) { ctx.fillStyle = T.figMuted; ctx.font = '13px ' + T.fontBody; ctx.textAlign = 'center'; ctx.fillText('강자성에서만 그린다', x0_ + w / 2, y0 + h / 2); return; }
-        var X = function (t) { return x0_ + t / 0.5 * w; }, Y = function (m) { return y0 + h - (m - 0.8) / 0.2 * h; };
+        var X = function (t) { return x0_ + t / 0.5 * w; }, Y = function (m) { return y0 + h - (m - 0.7) / 0.3 * h; };
         ctx.strokeStyle = T.figBlue; ctx.lineWidth = 2.2; curve(function (t) { return 1 - bloch(t); }, X, Y, 100, 0, 0.5);
         var m = 1 - bloch(P.T);
         ctx.fillStyle = T.figAmber; ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.2; ctx.beginPath(); ctx.arc(X(P.T), Y(m), 6, 0, TAU); ctx.fill(); ctx.stroke();
-        ctx.fillStyle = T.figInk; ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'left'; ctx.fillText('블로흐 법칙: 1 − M/M(0) ∝ T³ᐟ²', x0_ + 8, Y(0.83));
+        ctx.fillStyle = T.figInk; ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'left'; ctx.fillText('블로흐 법칙: 1 − M/M(0) ∝ T³ᐟ²', x0_ + 8, Y(0.76));
       }
       function draw2d() {
         var T = api.tokens(), w = cv.w, h = cv.h;

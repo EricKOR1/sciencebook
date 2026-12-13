@@ -132,13 +132,13 @@
         }
         ctx.save(); ctx.translate(12, (gy0 + gy1) / 2); ctx.rotate(-Math.PI / 2); ctx.textAlign = 'center'; ctx.fillStyle = T.figInk; ctx.fillText('p (μ_B)', 0, 0); ctx.restore();
         var N = nmax(), gw = (gx1 - gx0) / N, bwid = Math.max(2, gw * 0.24);
-        var cfOn = P.cf && P.l === 2;
+        var cfOn = P.cf && P.l === 2, hideCur = P.practice && check() !== 'green';   // 연습 모드: 맞게 채우기 전에는 지금 이온의 계산값 막대를 가린다
         for (var k = 1; k <= N; k++) {
           var cc = calc(P.l, k), ion = ION[P.l + 1][k], gxm = gx0 + (k - 0.5) * gw;
           if (k === P.n) { ctx.fillStyle = T.figSoftAmber; ctx.fillRect(gx0 + (k - 1) * gw + 1, gy0, gw - 2, gy1 - gy0); }
           var vals = [[cc.p, T.figViolet, cfOn ? 0.3 : 1], [cc.ps, T.figTeal, 1], [ion[1], T.figMuted, 1]];
           vals.forEach(function (v, j) {
-            if (v[0] === null) return;
+            if (v[0] === null || (hideCur && k === P.n && j < 2)) return;
             ctx.globalAlpha = v[2]; ctx.fillStyle = v[1];
             var hh = v[0] / pmax * (gy1 - gy0);
             ctx.fillRect(gxm + (j - 1.5) * bwid, gy1 - hh, bwid - 1, hh);
