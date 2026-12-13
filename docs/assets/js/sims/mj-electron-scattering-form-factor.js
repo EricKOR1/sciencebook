@@ -123,10 +123,11 @@ Sims.register('mj-electron-scattering-form-factor', {
       for (i = 0; i <= 400; i++) { r = RM * i / 400; v = r <= tab.r[NR] ? interp(r) : 0; if (i) ctx.lineTo(X(r), Y(v)); else ctx.moveTo(X(r), Y(v)); }
       ctx.stroke();
       ctx.strokeStyle = T.figRed; ctx.setLineDash([4, 3]); ctx.lineWidth = 1.3; ctx.beginPath(); ctx.moveTo(X(tab.rms), p.y); ctx.lineTo(X(tab.rms), p.y + p.h); ctx.stroke(); ctx.setLineDash([]);
-      ctx.fillStyle = T.figRed; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left'; ctx.fillText('r_rms', X(tab.rms) + 3, p.y + 12);
+      ctx.fillStyle = T.figRed; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left'; ctx.fillText('r_rms', X(tab.rms) + 3, p.y + p.h - 6);
       frame(T, p, 'r (fm)', 'ρ_c (fm⁻³)'); xticks(T, p, 0, 10, 2, X);
       ctx.fillStyle = T.figInk; ctx.textAlign = 'right'; ctx.font = '12px ' + T.fontBody;
       ctx.fillText((st.model === 'uniform' ? '고른 구' : '페르미 분포') + ', Z = ' + st.Z, p.x + p.w - 4, p.y + 14);
+      if (st.model === 'fermi') ctx.fillText('c = ' + st.c.toFixed(2) + ', a = ' + st.a.toFixed(2) + ' fm', p.x + p.w - 4, p.y + 29); else ctx.fillText('R = ' + st.R.toFixed(2) + ' fm', p.x + p.w - 4, p.y + 29);
       // ② |F|²
       p = panel(1);
       var lo = -7, hi = 0, QM = 3;

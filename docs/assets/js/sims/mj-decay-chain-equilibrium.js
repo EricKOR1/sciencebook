@@ -66,7 +66,7 @@
       [['sec', '영년'], ['tra', '일시'], ['non', '평형 없음'], ['mo', '⁹⁹Mo → ⁹⁹ᵐTc'], ['ra', '²²⁶Ra → ²²²Rn'], ['bi', '²¹⁰Bi → ²¹⁰Po']].forEach(function (q, i) {
         bP.push(api.button(q[1], function () { setPreset(q[0]); bP.forEach(function (b, j) { b.setAttribute('aria-pressed', j === i ? 'true' : 'false'); }); }, { toggle: true, pressed: q[0] === 'tra', parent: gp }));
       });
-      function fmtT(v) { return v >= 1e4 ? v.toExponential(2).replace('e+', '×10^') : v >= 100 ? v.toFixed(0) : v >= 10 ? v.toFixed(1) : v.toFixed(2); }
+      function fmtT(v) { return v >= 1e4 ? v.toExponential(2).replace('e+', '×10^') : v >= 1000 ? v.toFixed(0) : String(+v.toPrecision(4)); }
       var LMAX = 6;   // 슬라이더: 10^-1 ~ 10^6, 손녀는 끝이 '안정'
       var s1 = api.slider({ id: 'mj-decay-chain-equilibrium-t1', label: '어미 반감기 T₁', min: -1, max: LMAX, step: 0.01, value: 1, format: function () { return fmtT(st.T[0]) + ' ' + st.unit; }, onInput: function (v) { if (!lock) { st.T[0] = Math.pow(10, v); custom(); } } });
       var s2 = api.slider({ id: 'mj-decay-chain-equilibrium-t2', label: '딸 반감기 T₂', min: -1, max: LMAX, step: 0.01, value: 0, format: function () { return fmtT(st.T[1]) + ' ' + st.unit; }, onInput: function (v) { if (!lock) { st.T[1] = Math.pow(10, v); custom(); } } });

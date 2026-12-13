@@ -94,12 +94,12 @@ Sims.register('mj-nuclide-chart-semf', {
       if (w < 560) {
         var h1 = h * 0.43, h2 = h * 0.27;
         L.ch = { x: 40, y: 22, w: w - 52, h: h1 - 60 };
-        L.br = { x: 40, y: h1 + 18, w: w - 52, h: h2 - 56 };
+        L.br = { x: 40, y: h1 + 18, w: w - 52, h: h2 - 70 };
         L.pb = { x: 40, y: h1 + h2 + 26, w: w - 52, h: h - h1 - h2 - 64 };
       } else {
-        L.ch = { x: 42, y: 22, w: w * 0.44 - 50, h: h - 62 };
-        L.br = { x: w * 0.47 + 26, y: 22, w: w * 0.235 - 30, h: h - 82 };
-        L.pb = { x: w * 0.735 + 30, y: 22, w: w * 0.265 - 40, h: h - 62 };
+        L.ch = { x: 42, y: 22, w: w * 0.40 - 50, h: h - 62 };
+        L.br = { x: w * 0.43 + 24, y: 22, w: w * 0.25 - 26, h: h - 96 };
+        L.pb = { x: w * 0.70 + 38, y: 22, w: w * 0.30 - 46, h: h - 62 };
       }
     }
     function cx(n) { return L.ch.x + (n + 0.5) / (NMAX + 1) * L.ch.w; }
@@ -185,15 +185,15 @@ Sims.register('mj-nuclide-chart-semf', {
         ctx.fillRect(x, Math.min(y0, y1), ww, Math.max(1, Math.abs(y1 - y0))); ctx.globalAlpha = 1;
         ctx.fillStyle = T.figInk; ctx.textAlign = 'center'; ctx.font = '11px ' + T.fontBody;
         ctx.fillText(num(it[1], 2), x + ww / 2, it[1] >= 0 ? y1 - 4 : y1 + 12);
-        ctx.fillText(it[0], x + ww / 2, b.y + b.h + 14);
+        ctx.fillText(it[0], x + ww / 2, b.y + b.h + (b.w / n < 44 && i % 2 ? 26 : 14));
       });
       if (meas !== undefined) {
         var x = b.x + 5 * bw + bw * 0.08, ym = Y(meas);
         ctx.strokeStyle = T.figInk; ctx.lineWidth = 2; ctx.setLineDash([4, 2]); ctx.beginPath(); ctx.moveTo(x, ym); ctx.lineTo(x + bw * 0.84, ym); ctx.stroke(); ctx.setLineDash([]);
       }
       ctx.textAlign = 'center'; ctx.font = '12px ' + T.fontBody; ctx.fillStyle = T.figInk;
-      ctx.fillText('핵자당 몫 (MeV) — ' + name(A, Z), b.x + b.w / 2, b.y + b.h + 32);
-      if (meas !== undefined) { ctx.font = '11px ' + T.fontBody; ctx.fillStyle = T.figMuted; ctx.fillText('점선: 실측 B/A', b.x + b.w / 2, b.y + b.h + 47); }
+      ctx.fillText('핵자당 몫 (MeV) — ' + name(A, Z), b.x + b.w / 2, b.y + b.h + 44);
+      if (meas !== undefined) { ctx.font = '11px ' + T.fontBody; ctx.fillStyle = T.figMuted; ctx.fillText('점선: 실측 B/A', b.x + b.w / 2, b.y + b.h + 59); }
     }
 
     function drawParab(T, A, Z) {
@@ -244,10 +244,11 @@ Sims.register('mj-nuclide-chart-semf', {
         ctx.strokeStyle = z === Z ? T.figRed : T.figInk; ctx.lineWidth = z === Z ? 2.2 : 1.3; ctx.stroke();
       });
       ctx.fillStyle = T.figInk; ctx.textAlign = 'center'; ctx.font = '11px ' + T.fontBody;
-      for (var z = zlo; z <= zhi; z++) ctx.fillText(String(z), X(z), p.y + p.h + 13);
+      var zs = p.w / (zhi - zlo + 1) < 22 ? 2 : 1;
+      for (var z = zlo; z <= zhi; z++) if ((z - zlo) % zs === 0) ctx.fillText(String(z), X(z), p.y + p.h + 13);
       ctx.font = '12px ' + T.fontBody;
       ctx.fillText('A = ' + A + ' 의 동중 원소: Z', p.x + p.w / 2, p.y + p.h + 28);
-      ctx.save(); ctx.translate(p.x - 26, p.y + p.h / 2); ctx.rotate(-Math.PI / 2); ctx.fillText('질량 에너지 (최소 기준, MeV)', 0, 0); ctx.restore();
+      ctx.save(); ctx.translate(p.x - 30, p.y + p.h / 2); ctx.rotate(-Math.PI / 2); ctx.fillText('질량 에너지 (최소 기준, MeV)', 0, 0); ctx.restore();
       ctx.textAlign = 'left'; ctx.font = '11px ' + T.fontBody;
       ctx.fillStyle = T.figBlue; ctx.fillText('→ β⁻', p.x + 6, p.y + 13);
       ctx.fillStyle = T.figRed; ctx.fillText('← β⁺·EC', p.x + 6, p.y + 27);

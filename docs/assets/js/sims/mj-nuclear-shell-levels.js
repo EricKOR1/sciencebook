@@ -4,7 +4,7 @@
    (그림 nucl-2-shell-levels 와 같은 수; 생성·검산 스크립트 shellmodel.py). 슈뢰딩거 방정식을 풀지 않는다. */
 Sims.register('mj-nuclear-shell-levels', {
   title: '핵 껍질 준위 만들기 — 퍼텐셜 모양과 스핀–궤도 결합',
-  caption: '퍼텐셜 모양 s 를 0(3차원 조화 진동자)에서 1(바닥이 평평한 우즈–색슨 꼴)로 옮기면 같은 껍질 𝒩 안의 l 축퇴가 풀려 l 이 큰 준위가 내려간다. 스핀–궤도 세기를 키우면 각 준위가 j = l ± ½ 로 갈라지고(j = l + ½ 이 아래, 갈라짐 ∝ 2l + 1), l 이 큰 j = l + ½ 준위가 아래 무리로 내려와 큰 틈(마법수)이 2, 8, 20, 40, 70, 112 에서 2, 8, 20, 28, 50, 82, 126 으로 옮겨 간다. 핵자 수를 정하면 아래부터 채우고, 홀수이면 짝 없는 마지막 핵자의 준위로 바닥 상태 I^π = j^(−1)^l 를, 짝수이면 0⁺ 를 예측한다. ' +
+  caption: '퍼텐셜 모양 s 를 0(3차원 조화 진동자)에서 1(바닥이 평평한 우즈–색슨 꼴)로 옮기면 같은 껍질 𝒩 안의 l 축퇴가 풀려 l 이 큰 준위가 내려간다. 스핀–궤도 세기를 키우면 각 준위가 j = l ± ½ 로 갈라지고(j = l + ½ 이 아래, 갈라짐 ∝ 2l + 1), l 이 큰 j = l + ½ 준위가 아래 무리로 내려와 큰 틈(마법수)이 2, 8, 20, 40, 70, 112 에서 2, 8, 20, 28, 50, 82, 126 으로 옮겨 간다. 핵자 수를 정하면 아래부터 채우고, 홀수이면 짝 없는 마지막 핵자의 준위로 바닥 상태 I = j, π = (−1)^l 을, 짝수이면 0⁺ 를 예측한다. ' +
     '준위 에너지는 실제 퍼텐셜을 풀지 않고 (𝒩 + 3/2)ħω 에 우즈–색슨 꼴의 l 갈라짐과 −V_ls⟨l·s⟩ 를 섞은 모형값(닐손 꼴 매개변수, ħω 단위)이며, 이웃 준위의 순서는 본문 ⑤·⑥에 맞췄다. 양성자·중성자는 50~82, 82~126 무리 안 몇 준위의 순서만 다르고 쿨롱 이동은 넣지 않았다. 큰 틈은 간격이 0.4ħω 이상인 곳으로 표시했다. 무한 구형 우물(무한 구형 우물 시뮬레이션의 1s, 1p, 1d, 2s, … 순서)은 s = 1 쪽 끝에서 스핀–궤도가 0 인 극단에 해당한다.',
   init: function (api) {
     /*MODEL-START*/
@@ -50,7 +50,7 @@ Sims.register('mj-nuclear-shell-levels', {
       ctx.clearRect(0, 0, w, h);
       var lv = levels(st.kind, st.s, st.v), gp = gaps(lv, 0.4), pr = predict(lv, st.A);
       var col = st.kind === 'p' ? T.figRed : T.figBlue, soft = st.kind === 'p' ? T.figSoftRed : T.figSoftBlue;
-      var top = 30, bot = h - 30;
+      var top = 44, bot = h - (narrow ? 46 : 30);
       var Y = function (E) { return bot - (E - EMIN) / (EMAX - EMIN) * (bot - top); };
       // 채움
       var left = st.A;
@@ -60,7 +60,7 @@ Sims.register('mj-nuclear-shell-levels', {
       ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'center'; ctx.fillStyle = T.figInk;
       for (var l = 0; l < 7; l++) {
         ctx.fillStyle = l % 2 ? T.figPanel : T.paper; ctx.fillRect(gx + l * cw, top - 6, cw, bot - top + 12);
-        ctx.fillStyle = T.figInk; ctx.font = 'italic 13px ' + T.fontBody; ctx.fillText(LN[l], gx + (l + 0.5) * cw, top - 12);
+        ctx.fillStyle = T.figInk; ctx.font = 'italic 13px ' + T.fontBody; ctx.fillText(LN[l], gx + (l + 0.5) * cw, top - 14);
       }
       ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'right'; ctx.fillStyle = T.figMuted;
       for (var e = 2; e <= 9; e++) { ctx.fillText(e + '', gx - 4, Y(e) + 4); hl(T.rule, gx - 2, Y(e), gx, Y(e), 1); }
@@ -99,9 +99,9 @@ Sims.register('mj-nuclear-shell-levels', {
         ctx.fillStyle = T.figInk; ctx.font = '600 11px ' + T.fontBody; ctx.textAlign = 'center'; ctx.fillText(lv[i].cum + '', cx, yc + 4);
       });
       ctx.textAlign = 'left'; ctx.fillStyle = col; ctx.font = '600 12px ' + T.fontBody;
-      ctx.fillText((st.kind === 'p' ? '양성자' : '중성자') + ' ' + st.A + '개', gx, h - 8);
-      ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'right';
-      ctx.fillText('왼쪽 반: j = l + ½, 오른쪽 반: j = l − ½', lx - 8, h - 8);
+      ctx.fillText((st.kind === 'p' ? '양성자' : '중성자') + ' ' + st.A + '개', gx, h - (narrow ? 26 : 8));
+      ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody; ctx.textAlign = narrow ? 'left' : 'right';
+      ctx.fillText('기둥의 왼쪽 반: j = l + ½, 오른쪽 반: j = l − ½', narrow ? gx : lx - 8, h - 8);
       rIP.set(pr.ip.replace('-', '⁻').replace('+', '⁺'));
       rQ.set(pr.q ? pr.q.n + LN[pr.q.l] + pr.q.j2 + '/2 (' + pr.q.occ + '/' + pr.q.cap + ' 참)' : '없음(모두 짝)');
       rM.set(gp.map(function (i) { return lv[i].cum; }).join(', '));
