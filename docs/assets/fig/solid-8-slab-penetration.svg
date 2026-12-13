@@ -42,6 +42,7 @@
     .solid-8-slab-penetration-fsviolet{fill:var(--fig-soft-violet);stroke:none}
     .solid-8-slab-penetration-fsteal{fill:var(--fig-soft-teal);stroke:none}
     .solid-8-slab-penetration-fpaper{fill:var(--fig-paper)}
+    .solid-8-slab-penetration-fnone{fill:none}
     .solid-8-slab-penetration-fpanel{fill:var(--fig-panel)}
     .solid-8-slab-penetration-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
     .solid-8-slab-penetration-it{font-style:italic}
@@ -85,22 +86,22 @@
   <polygon points="167.7,270.0 552.3,270.0 552.3,40.0 167.7,40.0" class="solid-8-slab-penetration-fsteal" style="opacity:0.45"/>
   <text x="360.0" y="34.0" class="solid-8-slab-penetration-tteal" style="font-size:13px" text-anchor="middle">초전도 판</text>
   <text x="614.0" y="275.0" class="solid-8-slab-penetration-tink solid-8-slab-penetration-it" style="font-size:14px" text-anchor="start">x/(d/2)</text>
-  <text x="102.0" y="32.0" class="solid-8-slab-penetration-tink solid-8-slab-penetration-it" style="font-size:14px" text-anchor="start">B/B₀</text>
+  <text x="100.0" y="32.0" class="solid-8-slab-penetration-tink solid-8-slab-penetration-it" style="font-size:14px" text-anchor="end">B/B₀</text>
   <line x1="167.7" y1="51.0" x2="110.0" y2="51.0" class="solid-8-slab-penetration-sink" style="stroke-width:2.2"/>
   <line x1="552.3" y1="51.0" x2="610.0" y2="51.0" class="solid-8-slab-penetration-sink" style="stroke-width:2.2"/>
   <text x="581.2" y="43.0" class="solid-8-slab-penetration-tink" style="font-size:13px" text-anchor="middle">B₀(밖)</text>
   <text x="138.8" y="43.0" class="solid-8-slab-penetration-tink" style="font-size:13px" text-anchor="middle">B₀(밖)</text>
   <polyline points="167.7,51.0 178.8,60.2 189.8,68.7 201.3,76.9 212.9,84.4 224.4,91.3 236.0,97.5 248.0,103.3 260.0,108.4 272.0,112.9 284.5,117.0 297.0,120.4 309.5,123.1 322.0,125.3 334.5,126.8 347.0,127.7 360.0,128.0 373.0,127.7 385.5,126.8 398.0,125.3 410.5,123.1 423.0,120.4 435.5,117.0 448.0,112.9 460.0,108.4 472.0,103.3 484.0,97.5 495.6,91.3 507.1,84.4 518.7,76.9 530.2,68.7 541.2,60.2 552.3,51.0" class="solid-8-slab-penetration-sblue" style="stroke-width:2.4;stroke-linejoin:round"/>
-  <text x="360.0" y="112.3" class="solid-8-slab-penetration-tblue solid-8-slab-penetration-halo" style="font-size:14px" text-anchor="middle">d = 2λ_L (가운데 0.65)</text>
+  <text x="360.0" y="112.3" class="solid-8-slab-penetration-tblue solid-8-slab-penetration-halo" style="font-size:14px" text-anchor="middle">d = 2λ<tspan dy="4" style="font-size:10px">L</tspan><tspan dy="-4">​</tspan> (가운데 0.65)</text>
   <polyline points="167.7,51.0 176.3,73.9 185.5,95.5 194.6,114.6 204.2,132.3 214.3,148.6 219.6,156.3 224.9,163.5 230.2,170.1 235.5,176.3 241.2,182.6 247.0,188.3 252.8,193.6 259.0,198.8 265.3,203.6 272.0,208.3 278.3,212.1 285.0,215.9 291.7,219.3 298.9,222.4 306.2,225.2 313.4,227.5 321.1,229.6 328.8,231.3 336.4,232.6 344.1,233.5 351.8,234.1 360.0,234.3 368.2,234.1 375.9,233.5 383.6,232.6 391.2,231.3 398.9,229.6 406.6,227.5 413.8,225.2 421.1,222.4 428.3,219.3 435.0,215.9 441.7,212.1 448.0,208.3 454.7,203.6 461.0,198.8 467.2,193.6 473.0,188.3 478.7,182.6 484.5,176.3 489.8,170.1 495.1,163.5 500.4,156.3 505.7,148.6 515.8,132.3 525.4,114.6 534.5,95.5 543.7,73.9 552.3,51.0" class="solid-8-slab-penetration-sgreen" style="stroke-width:2.4;stroke-linejoin:round"/>
-  <text x="360.0" y="215.2" class="solid-8-slab-penetration-tgreen solid-8-slab-penetration-halo" style="font-size:14px" text-anchor="middle">d = 5λ_L (가운데 0.16)</text>
+  <text x="360.0" y="215.2" class="solid-8-slab-penetration-tgreen solid-8-slab-penetration-halo" style="font-size:14px" text-anchor="middle">d = 5λ<tspan dy="4" style="font-size:10px">L</tspan><tspan dy="-4">​</tspan> (가운데 0.16)</text>
   <polyline points="167.7,51.0 172.0,95.1 176.3,130.3 181.2,161.2 186.0,185.3 188.4,195.2 191.2,205.7 194.1,214.6 197.5,223.5 200.9,231.0 204.2,237.2 208.1,243.2 211.9,248.0 215.8,252.0 219.6,255.3 223.9,258.2 228.3,260.6 233.1,262.7 238.8,264.6 244.6,266.0 251.3,267.2 265.8,268.7 285.0,269.5 311.9,269.9 360.0,270.0 408.1,269.9 435.0,269.5 454.2,268.7 468.7,267.2 475.4,266.0 481.2,264.6 486.9,262.7 491.7,260.6 496.1,258.2 500.4,255.3 504.2,252.0 508.1,248.0 511.9,243.2 515.8,237.2 519.1,231.0 522.5,223.5 525.9,214.6 528.8,205.7 531.6,195.2 534.0,185.3 538.8,161.2 543.7,130.3 548.0,95.1 552.3,51.0" class="solid-8-slab-penetration-sred" style="stroke-width:2.4;stroke-linejoin:round"/>
-  <text x="360.0" y="254.7" class="solid-8-slab-penetration-tred solid-8-slab-penetration-halo" style="font-size:14px" text-anchor="middle">d = 20λ_L (가운데 ≈ 0)</text>
+  <text x="360.0" y="254.7" class="solid-8-slab-penetration-tred solid-8-slab-penetration-halo" style="font-size:14px" text-anchor="middle">d = 20λ<tspan dy="4" style="font-size:10px">L</tspan><tspan dy="-4">​</tspan> (가운데 ≈ 0)</text>
   <line x1="542.7" y1="204.3" x2="539.1" y2="204.3" class="solid-8-slab-penetration-sred" style="stroke-width:1.1"/>
   <polygon points="533.1,204.3 540.1,201.1 540.1,207.5" class="solid-8-slab-penetration-fred"/>
   <line x1="542.7" y1="204.3" x2="546.3" y2="204.3" class="solid-8-slab-penetration-sred" style="stroke-width:1.1"/>
   <polygon points="552.3,204.3 545.3,207.5 545.3,201.1" class="solid-8-slab-penetration-fred"/>
-  <text x="529.1" y="198.3" class="solid-8-slab-penetration-tred solid-8-slab-penetration-it" style="font-size:13px" text-anchor="end">λ_L</text>
+  <text x="529.1" y="222.3" class="solid-8-slab-penetration-tred solid-8-slab-penetration-halo" style="font-size:13px" text-anchor="end">λ<tspan dy="4" style="font-size:9px">L</tspan><tspan dy="-4">​</tspan>(d = 20λ<tspan dy="4" style="font-size:9px">L</tspan><tspan dy="-4">​</tspan> 일 때)</text>
   <rect x="167.7" y="318.0" width="384.6" height="46.0" rx="0" class="solid-8-slab-penetration-fsteal" style="stroke:var(--fig-teal);stroke-width:1"/>
   <line x1="133.1" y1="360.0" x2="133.1" y2="329.0" class="solid-8-slab-penetration-sblue" style="stroke-width:1.8"/>
   <polygon points="133.1,322.0 137.1,330.0 129.1,330.0" class="solid-8-slab-penetration-fblue"/>
@@ -118,6 +119,6 @@
   <line x1="176.6" y1="355.6" x2="185.7" y2="346.4" class="solid-8-slab-penetration-sred" style="stroke-width:1.4"/>
   <circle cx="538.8" cy="351.0" r="6.5" class="solid-8-slab-penetration-fpaper" style="stroke:var(--fig-red);stroke-width:1.4"/>
   <circle cx="538.8" cy="351.0" r="2.2" class="solid-8-slab-penetration-fred" style="stroke:none"/>
-  <text x="360.0" y="346.0" class="solid-8-slab-penetration-tink" style="font-size:13px" text-anchor="middle">가리는 전류 J_s ∝ sinh(x/λ_L): 왼쪽 면 ⊗, 오른쪽 면 ⊙</text>
+  <text x="360.0" y="346.0" class="solid-8-slab-penetration-tink" style="font-size:13px" text-anchor="middle">가리는 전류 J<tspan dy="4" style="font-size:9px">s</tspan><tspan dy="-4">​</tspan> ∝ sinh(x/λ<tspan dy="4" style="font-size:9px">L</tspan><tspan dy="-4">​</tspan>): 왼쪽 면 ⊗, 오른쪽 면 ⊙</text>
   <text x="360.0" y="380.0" class="solid-8-slab-penetration-tmuted" style="font-size:13px" text-anchor="middle">단면(장 B₀ 은 판 면에 나란히 위쪽)</text>
 </svg>

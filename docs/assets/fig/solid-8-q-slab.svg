@@ -42,6 +42,7 @@
     .solid-8-q-slab-fsviolet{fill:var(--fig-soft-violet);stroke:none}
     .solid-8-q-slab-fsteal{fill:var(--fig-soft-teal);stroke:none}
     .solid-8-q-slab-fpaper{fill:var(--fig-paper)}
+    .solid-8-q-slab-fnone{fill:none}
     .solid-8-q-slab-fpanel{fill:var(--fig-panel)}
     .solid-8-q-slab-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
     .solid-8-q-slab-it{font-style:italic}
@@ -56,12 +57,12 @@
   <polygon points="188.0,58.0 181.0,61.2 181.0,54.8" class="solid-8-q-slab-famber"/>
   <line x1="179.0" y1="58.0" x2="176.0" y2="58.0" class="solid-8-q-slab-samber" style="stroke-width:1.1"/>
   <polygon points="170.0,58.0 177.0,54.8 177.0,61.2" class="solid-8-q-slab-famber"/>
-  <text x="192.0" y="62.0" class="solid-8-q-slab-tamber solid-8-q-slab-it" style="font-size:13px" text-anchor="start">λ_L</text>
+  <text x="192.0" y="62.0" class="solid-8-q-slab-tamber solid-8-q-slab-it" style="font-size:13px" text-anchor="start">λ<tspan dy="4" style="font-size:9px">L</tspan><tspan dy="-4">​</tspan></text>
   <line x1="281.0" y1="58.0" x2="284.0" y2="58.0" class="solid-8-q-slab-samber" style="stroke-width:1.1"/>
   <polygon points="290.0,58.0 283.0,61.2 283.0,54.8" class="solid-8-q-slab-famber"/>
   <line x1="281.0" y1="58.0" x2="278.0" y2="58.0" class="solid-8-q-slab-samber" style="stroke-width:1.1"/>
   <polygon points="272.0,58.0 279.0,54.8 279.0,61.2" class="solid-8-q-slab-famber"/>
-  <text x="268.0" y="62.0" class="solid-8-q-slab-tamber solid-8-q-slab-it" style="font-size:13px" text-anchor="end">λ_L</text>
+  <text x="268.0" y="62.0" class="solid-8-q-slab-tamber solid-8-q-slab-it" style="font-size:13px" text-anchor="end">λ<tspan dy="4" style="font-size:9px">L</tspan><tspan dy="-4">​</tspan></text>
   <line x1="40.0" y1="210.0" x2="40.0" y2="78.0" class="solid-8-q-slab-sblue" style="stroke-width:1.8"/>
   <polygon points="40.0,70.0 44.2,79.0 35.8,79.0" class="solid-8-q-slab-fblue"/>
   <line x1="80.0" y1="210.0" x2="80.0" y2="78.0" class="solid-8-q-slab-sblue" style="stroke-width:1.8"/>

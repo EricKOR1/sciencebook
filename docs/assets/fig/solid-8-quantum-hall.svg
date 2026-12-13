@@ -42,6 +42,7 @@
     .solid-8-quantum-hall-fsviolet{fill:var(--fig-soft-violet);stroke:none}
     .solid-8-quantum-hall-fsteal{fill:var(--fig-soft-teal);stroke:none}
     .solid-8-quantum-hall-fpaper{fill:var(--fig-paper)}
+    .solid-8-quantum-hall-fnone{fill:none}
     .solid-8-quantum-hall-fpanel{fill:var(--fig-panel)}
     .solid-8-quantum-hall-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
     .solid-8-quantum-hall-it{font-style:italic}
@@ -57,9 +58,9 @@
   <line x1="260.0" y1="44.0" x2="260.0" y2="34.0" class="solid-8-quantum-hall-sink" style="stroke-width:1"/>
   <line x1="120.0" y1="34.0" x2="170.0" y2="34.0" class="solid-8-quantum-hall-sink" style="stroke-width:1"/>
   <line x1="210.0" y1="34.0" x2="260.0" y2="34.0" class="solid-8-quantum-hall-sink" style="stroke-width:1"/>
-  <text x="190.0" y="39.0" class="solid-8-quantum-hall-tink solid-8-quantum-hall-it" style="font-size:13px" text-anchor="middle">V_xx</text>
+  <text x="190.0" y="39.0" class="solid-8-quantum-hall-tink solid-8-quantum-hall-it" style="font-size:13px" text-anchor="middle">V<tspan dy="4" style="font-size:9px">xx</tspan><tspan dy="-4">​</tspan></text>
   <line x1="190.0" y1="206.0" x2="190.0" y2="216.0" class="solid-8-quantum-hall-sink" style="stroke-width:1"/>
-  <text x="190.0" y="232.0" class="solid-8-quantum-hall-tink" style="font-size:13px" text-anchor="middle">V_H (위·아래 단자 사이)</text>
+  <text x="190.0" y="232.0" class="solid-8-quantum-hall-tink" style="font-size:13px" text-anchor="middle">V<tspan dy="4" style="font-size:9px">H</tspan><tspan dy="-4">​</tspan> (위·아래 단자 사이)</text>
   <line x1="6.0" y1="125.0" x2="28.0" y2="125.0" class="solid-8-quantum-hall-sred" style="stroke-width:2.0"/>
   <polygon points="36.0,125.0 27.0,129.2 27.0,120.8" class="solid-8-quantum-hall-fred"/>
   <text x="10.0" y="117.0" class="solid-8-quantum-hall-tred solid-8-quantum-hall-it" style="font-size:14px" text-anchor="start">I</text>
@@ -104,13 +105,13 @@
   <line x1="550.0" y1="220.0" x2="550.0" y2="54.4" class="solid-8-quantum-hall-sred" style="stroke-width:2.0;stroke-dasharray:6 3"/>
   <text x="550.0" y="50.4" class="solid-8-quantum-hall-tred" style="font-size:13px" text-anchor="middle">페르미 준위</text>
   <text x="690.0" y="240.0" class="solid-8-quantum-hall-tink" style="font-size:13px" text-anchor="end">에너지 →</text>
-  <text x="414.0" y="240.0" class="solid-8-quantum-hall-tmuted" style="font-size:12px" text-anchor="start">ħω_c 간격</text>
+  <text x="414.0" y="240.0" class="solid-8-quantum-hall-tmuted" style="font-size:12px" text-anchor="start">ħω<tspan dy="4" style="font-size:8px">c</tspan><tspan dy="-4">​</tspan> 간격</text>
   <text x="515.0" y="138.7" class="solid-8-quantum-hall-tink solid-8-quantum-hall-halo" style="font-size:12px" text-anchor="middle">퍼진</text>
   <text x="623.5" y="146.1" class="solid-8-quantum-hall-tink solid-8-quantum-hall-halo" style="font-size:12px" text-anchor="start">국소화</text>
   <line x1="621.5" y1="157.9" x2="606.5" y2="193.2" class="solid-8-quantum-hall-sink" style="stroke-width:1.0"/>
   <polygon points="604.6,197.8 604.2,191.1 609.7,193.5" class="solid-8-quantum-hall-fink"/>
   <text x="404.0" y="60.0" class="solid-8-quantum-hall-tink" style="font-size:12px" text-anchor="end">상태 밀도</text>
-  <text x="360.0" y="280.0" class="solid-8-quantum-hall-tink solid-8-quantum-hall-b" style="font-size:15px" text-anchor="middle">(나) R_xy 계단과 R_xx (n_2D = 3.0 × 10¹⁵ m⁻² 개략도)</text>
+  <text x="360.0" y="280.0" class="solid-8-quantum-hall-tink solid-8-quantum-hall-b" style="font-size:15px" text-anchor="middle">(나) R<tspan dy="4" style="font-size:10px">xy</tspan><tspan dy="-4">​</tspan> 계단과 R<tspan dy="4" style="font-size:10px">xx</tspan><tspan dy="-4">​</tspan> (n<tspan dy="4" style="font-size:10px">2D</tspan><tspan dy="-4">​</tspan> = 3.0 × 10¹⁵ m⁻² 개략도)</text>
   <line x1="90.0" y1="300.0" x2="90.0" y2="510.0" class="solid-8-quantum-hall-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
   <line x1="180.0" y1="300.0" x2="180.0" y2="510.0" class="solid-8-quantum-hall-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
   <line x1="270.0" y1="300.0" x2="270.0" y2="510.0" class="solid-8-quantum-hall-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
@@ -158,12 +159,12 @@
   <text x="82.0" y="334.5" class="solid-8-quantum-hall-tink" style="font-size:13px" text-anchor="end">24</text>
   <line x1="85.0" y1="300.0" x2="90.0" y2="300.0" class="solid-8-quantum-hall-sink" style="stroke-width:1"/>
   <text x="82.0" y="304.5" class="solid-8-quantum-hall-tink" style="font-size:13px" text-anchor="end">28</text>
-  <text x="82.0" y="292.0" class="solid-8-quantum-hall-tink" style="font-size:13px" text-anchor="start">R_xy (kΩ)</text>
+  <text x="82.0" y="292.0" class="solid-8-quantum-hall-tink" style="font-size:13px" text-anchor="start">R<tspan dy="4" style="font-size:9px">xy</tspan><tspan dy="-4">​</tspan> (kΩ)</text>
   <polyline points="92.2,509.2 136.7,493.7 155.5,487.4 164.3,484.7 175.6,480.2 179.8,479.0 188.7,477.1 192.7,475.9 197.9,473.6 209.0,467.3 215.1,464.8 219.9,463.4 232.1,460.9 238.2,459.2 244.1,457.1 257.2,451.7 264.4,449.3 270.8,447.7 286.6,444.3 295.2,441.8 300.4,439.7 305.6,437.2 321.8,427.9 327.9,424.7 334.1,421.9 340.4,419.7 349.2,417.4 359.4,415.8 369.5,414.7 394.4,412.6 406.6,411.1 417.9,408.6 423.1,407.1 427.9,405.2 433.8,402.5 439.8,399.2 445.7,395.2 451.6,390.6 462.0,381.3 486.7,356.8 493.7,350.6 500.5,345.2 507.7,340.3 514.9,336.0 522.2,332.4 530.1,329.3 538.6,326.6 547.5,324.4 557.4,322.5 568.5,321.0 580.7,319.8 594.7,318.8 630.0,317.5" class="solid-8-quantum-hall-sred" style="stroke-width:2.4;stroke-linejoin:round"/>
   <polyline points="92.2,509.2 630.0,322.8" class="solid-8-quantum-hall-smuted" style="stroke-width:1.4;stroke-linejoin:round;stroke-dasharray:6 4"/>
   <line x1="90.0" y1="600.0" x2="630.0" y2="600.0" class="solid-8-quantum-hall-sink" style="stroke-width:1.0"/>
   <polyline points="117.2,528.0 135.1,528.0 137.4,532.8 141.2,538.0 144.2,543.7 145.5,545.5 146.4,546.0 147.3,546.0 149.8,543.8 150.7,543.4 151.6,543.6 152.3,544.3 153.8,547.1 157.5,557.5 158.6,559.4 159.7,560.3 160.7,560.1 162.0,558.7 165.9,549.9 167.2,547.7 168.5,546.8 169.5,547.2 170.8,548.9 172.0,551.8 176.9,567.2 179.0,573.0 181.2,576.8 182.3,577.9 183.3,578.5 184.6,578.5 185.8,577.7 187.1,576.3 188.4,574.3 190.7,569.1 195.5,556.1 197.7,551.8 198.8,550.4 199.7,549.7 200.6,549.4 201.6,549.7 203.4,551.4 205.2,554.5 212.7,572.2 214.7,576.2 216.7,579.6 218.8,582.5 221.0,584.6 223.1,586.0 225.3,586.6 228.0,586.5 230.9,585.3 233.9,583.3 240.0,577.9 242.7,575.9 245.6,574.6 248.2,574.2 250.9,574.8 253.8,576.2 264.4,584.5 269.4,587.5 272.1,588.6 274.8,589.2 277.3,589.5 280.0,589.3 283.9,588.4 288.1,586.5 291.8,584.3 300.2,578.5 304.2,576.4 308.1,575.0 312.1,574.7 315.7,575.4 319.6,576.9 323.6,579.0 333.6,585.4 339.0,588.4 345.1,591.3 351.2,593.5 358.9,595.4 367.1,596.6 376.3,597.3 385.4,597.2 391.5,596.7 397.3,595.9 402.8,594.9 408.2,593.5 413.8,591.7 419.5,589.4 438.0,580.8 445.1,577.9 449.1,576.7 453.0,575.8 456.8,575.4 460.7,575.3 467.2,576.0 474.4,577.8 481.0,580.0 499.6,586.9 511.7,590.6 522.6,593.1 534.4,595.2 551.1,597.0 571.0,598.3 596.1,599.1 630.0,599.6" class="solid-8-quantum-hall-sblue" style="stroke-width:1.8;stroke-linejoin:round"/>
-  <text x="82.0" y="536.0" class="solid-8-quantum-hall-tblue solid-8-quantum-hall-it" style="font-size:13px" text-anchor="end">R_xx</text>
+  <text x="82.0" y="536.0" class="solid-8-quantum-hall-tblue solid-8-quantum-hall-it" style="font-size:13px" text-anchor="end">R<tspan dy="4" style="font-size:9px">xx</tspan><tspan dy="-4">​</tspan></text>
   <text x="82.0" y="552.0" class="solid-8-quantum-hall-tblue" style="font-size:11px" text-anchor="end">(임의)</text>
   <line x1="90.0" y1="600.0" x2="90.0" y2="604.0" class="solid-8-quantum-hall-sink" style="stroke-width:1"/>
   <line x1="180.0" y1="600.0" x2="180.0" y2="604.0" class="solid-8-quantum-hall-sink" style="stroke-width:1"/>
@@ -178,5 +179,5 @@
   <text x="272.1" y="439.5" class="solid-8-quantum-hall-tink solid-8-quantum-hall-halo" style="font-size:13px" text-anchor="end">ν = 3</text>
   <text x="365.2" y="407.2" class="solid-8-quantum-hall-tink solid-8-quantum-hall-halo" style="font-size:13px" text-anchor="end">ν = 2</text>
   <text x="626.0" y="332.4" class="solid-8-quantum-hall-tink solid-8-quantum-hall-halo" style="font-size:13px" text-anchor="end">ν = 1 →</text>
-  <text x="477.0" y="311.2" class="solid-8-quantum-hall-tmuted solid-8-quantum-hall-halo" style="font-size:13px" text-anchor="end">고전 직선 B/n_2D e</text>
+  <text x="477.0" y="311.2" class="solid-8-quantum-hall-tmuted solid-8-quantum-hall-halo" style="font-size:13px" text-anchor="end">고전 직선 B/n<tspan dy="4" style="font-size:9px">2D</tspan><tspan dy="-4">​</tspan> e</text>
 </svg>

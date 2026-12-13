@@ -983,7 +983,7 @@ $$
 \mathbf{r}_\perp(t) - \mathbf{r}_\perp(0) = -\frac{\hbar}{eB}\,\hat{\mathbf{z}}\times\big[\mathbf{k}(t) - \mathbf{k}(0)\big]
 $$
 
-이다. 실공간 궤도의 $\mathbf{B}$ 에 수직한 투영은 $\mathbf{k}$ 공간 궤도를 90° 돌리고 $\hbar/eB$ 배 한 모양이다. 1 T 에서 $\hbar/eB = 6.6\times10^{-16}\ \mathrm{m^2}$ 이므로, $10^{10}\ \mathrm{m^{-1}}$ 크기의 $\mathbf{k}$ 궤도는 약 $7\ \mathrm{\mu m}$ 의 실공간 궤도가 된다.
+이다. 실공간 궤도의 $\mathbf{B}$ 에 수직한 투영은 $\mathbf{k}$ 공간 궤도를 ($\mathbf{B}$ 쪽에서 보아) 시계 방향으로 90° 돌리고 $\hbar/eB$ 배 한 모양이다. 1 T 에서 $\hbar/eB = 6.6\times10^{-16}\ \mathrm{m^2}$ 이므로, $10^{10}\ \mathrm{m^{-1}}$ 크기의 $\mathbf{k}$ 궤도는 약 $7\ \mathrm{\mu m}$ 의 실공간 궤도가 된다.
 
 <!-- fig:solid-5-magnetic-orbits -->
 

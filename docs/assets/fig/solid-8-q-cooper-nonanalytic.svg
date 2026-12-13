@@ -42,6 +42,7 @@
     .solid-8-q-cooper-nonanalytic-fsviolet{fill:var(--fig-soft-violet);stroke:none}
     .solid-8-q-cooper-nonanalytic-fsteal{fill:var(--fig-soft-teal);stroke:none}
     .solid-8-q-cooper-nonanalytic-fpaper{fill:var(--fig-paper)}
+    .solid-8-q-cooper-nonanalytic-fnone{fill:none}
     .solid-8-q-cooper-nonanalytic-fpanel{fill:var(--fig-panel)}
     .solid-8-q-cooper-nonanalytic-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
     .solid-8-q-cooper-nonanalytic-it{font-style:italic}
@@ -124,6 +125,6 @@
   <text x="646.7" y="66.8" class="solid-8-q-cooper-nonanalytic-tblue" style="font-size:13px" text-anchor="start">x²</text>
   <text x="612.0" y="87.5" class="solid-8-q-cooper-nonanalytic-tgreen" style="font-size:13px" text-anchor="start">x⁴</text>
   <text x="560.0" y="128.2" class="solid-8-q-cooper-nonanalytic-tviolet" style="font-size:13px" text-anchor="start">x⁸</text>
-  <text x="464.7" y="247.0" class="solid-8-q-cooper-nonanalytic-tred" style="font-size:13px" text-anchor="start">g = e^(−2/x)</text>
+  <text x="464.7" y="247.0" class="solid-8-q-cooper-nonanalytic-tred" style="font-size:13px" text-anchor="start">g = e<tspan dy="-5" style="font-size:9px">−2/x</tspan><tspan dy="5">​</tspan></text>
   <text x="690.0" y="306.0" class="solid-8-q-cooper-nonanalytic-tink solid-8-q-cooper-nonanalytic-it" style="font-size:14px" text-anchor="end">x</text>
 </svg>

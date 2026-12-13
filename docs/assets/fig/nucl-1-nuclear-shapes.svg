@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 450" role="img" aria-labelledby="t-nucl-1-nuclear-shapes d-nucl-1-nuclear-shapes">
+  <title id="t-nucl-1-nuclear-shapes">그림 핵·입자물리학 1-9 핵의 모양과 전기 사중극 모멘트</title>
+  <desc id="d-nucl-1-nuclear-shapes">부피가 같은 세 모양: 구형(Q = 0), z 축으로 길쭉한 회전 타원체(Q &gt; 0, 대칭축 반지름 c 가 적도 반지름 a 보다 큼), 납작한 회전 타원체(Q &lt; 0). 아래는 텐서 힘이 길쭉한 모양을 만드는 까닭: 두 핵자의 스핀이 잇는 선을 따라 나란할 때 더 끌려서 중양성자는 스핀 방향으로 조금 길쭉해진다.</desc>
+  <style>
+    .nucl-1-nuclear-shapes-sink{fill:none;stroke:var(--fig-ink)}
+    .nucl-1-nuclear-shapes-fink{fill:var(--fig-ink);stroke:none}
+    .nucl-1-nuclear-shapes-tink{fill:var(--fig-ink)}
+    .nucl-1-nuclear-shapes-smuted{fill:none;stroke:var(--fig-muted)}
+    .nucl-1-nuclear-shapes-fmuted{fill:var(--fig-muted);stroke:none}
+    .nucl-1-nuclear-shapes-tmuted{fill:var(--fig-muted)}
+    .nucl-1-nuclear-shapes-sline{fill:none;stroke:var(--fig-line)}
+    .nucl-1-nuclear-shapes-fline{fill:var(--fig-line);stroke:none}
+    .nucl-1-nuclear-shapes-tline{fill:var(--fig-line)}
+    .nucl-1-nuclear-shapes-sblue{fill:none;stroke:var(--fig-blue)}
+    .nucl-1-nuclear-shapes-fblue{fill:var(--fig-blue);stroke:none}
+    .nucl-1-nuclear-shapes-tblue{fill:var(--fig-blue)}
+    .nucl-1-nuclear-shapes-sred{fill:none;stroke:var(--fig-red)}
+    .nucl-1-nuclear-shapes-fred{fill:var(--fig-red);stroke:none}
+    .nucl-1-nuclear-shapes-tred{fill:var(--fig-red)}
+    .nucl-1-nuclear-shapes-sgreen{fill:none;stroke:var(--fig-green)}
+    .nucl-1-nuclear-shapes-fgreen{fill:var(--fig-green);stroke:none}
+    .nucl-1-nuclear-shapes-tgreen{fill:var(--fig-green)}
+    .nucl-1-nuclear-shapes-samber{fill:none;stroke:var(--fig-amber)}
+    .nucl-1-nuclear-shapes-famber{fill:var(--fig-amber);stroke:none}
+    .nucl-1-nuclear-shapes-tamber{fill:var(--fig-amber)}
+    .nucl-1-nuclear-shapes-sviolet{fill:none;stroke:var(--fig-violet)}
+    .nucl-1-nuclear-shapes-fviolet{fill:var(--fig-violet);stroke:none}
+    .nucl-1-nuclear-shapes-tviolet{fill:var(--fig-violet)}
+    .nucl-1-nuclear-shapes-steal{fill:none;stroke:var(--fig-teal)}
+    .nucl-1-nuclear-shapes-fteal{fill:var(--fig-teal);stroke:none}
+    .nucl-1-nuclear-shapes-tteal{fill:var(--fig-teal)}
+    .nucl-1-nuclear-shapes-saccent{fill:none;stroke:var(--fig-accent)}
+    .nucl-1-nuclear-shapes-faccent{fill:var(--fig-accent);stroke:none}
+    .nucl-1-nuclear-shapes-taccent{fill:var(--fig-accent)}
+    .nucl-1-nuclear-shapes-spaper{fill:none;stroke:var(--fig-paper)}
+    .nucl-1-nuclear-shapes-fpaper{fill:var(--fig-paper);stroke:none}
+    .nucl-1-nuclear-shapes-tpaper{fill:var(--fig-paper)}
+    .nucl-1-nuclear-shapes-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .nucl-1-nuclear-shapes-fsred{fill:var(--fig-soft-red);stroke:none}
+    .nucl-1-nuclear-shapes-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .nucl-1-nuclear-shapes-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .nucl-1-nuclear-shapes-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .nucl-1-nuclear-shapes-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .nucl-1-nuclear-shapes-fpaper{fill:var(--fig-paper)}
+    .nucl-1-nuclear-shapes-fpanel{fill:var(--fig-panel)}
+    .nucl-1-nuclear-shapes-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .nucl-1-nuclear-shapes-it{font-style:italic}
+    .nucl-1-nuclear-shapes-b{font-weight:600}
+  </style>
+  <ellipse cx="130" cy="150" rx="62.0" ry="62.0" class="nucl-1-nuclear-shapes-fsblue" style="stroke:var(--fig-blue);stroke-width:2"/>
+  <ellipse cx="130" cy="150" rx="62.0" ry="13.6" class="nucl-1-nuclear-shapes-sblue" style="stroke-width:1;stroke-dasharray:4 3"/>
+  <line x1="130.0" y1="250.0" x2="130.0" y2="53.0" class="nucl-1-nuclear-shapes-sink" style="stroke-width:1.4"/>
+  <polygon points="130.0,45.0 134.2,54.0 125.8,54.0" class="nucl-1-nuclear-shapes-fink"/>
+  <text x="138.0" y="58.0" class="nucl-1-nuclear-shapes-tink" style="font-size:15px" text-anchor="start">z</text>
+  <text x="130.0" y="278.0" class="nucl-1-nuclear-shapes-tink nucl-1-nuclear-shapes-b" style="font-size:16px" text-anchor="middle">Q = 0</text>
+  <text x="130.0" y="300.0" class="nucl-1-nuclear-shapes-tink" style="font-size:13px" text-anchor="middle">구형</text>
+  <text x="130.0" y="318.0" class="nucl-1-nuclear-shapes-tmuted" style="font-size:13px" text-anchor="middle">예: <tspan dy="-5" style="font-size:9px">208</tspan><tspan dy="5">​</tspan>Pb</text>
+  <ellipse cx="360" cy="150" rx="54.8" ry="79.4" class="nucl-1-nuclear-shapes-fsblue" style="stroke:var(--fig-blue);stroke-width:2"/>
+  <ellipse cx="360" cy="150" rx="54.8" ry="12.1" class="nucl-1-nuclear-shapes-sblue" style="stroke-width:1;stroke-dasharray:4 3"/>
+  <line x1="360.0" y1="250.0" x2="360.0" y2="53.0" class="nucl-1-nuclear-shapes-sink" style="stroke-width:1.4"/>
+  <polygon points="360.0,45.0 364.2,54.0 355.8,54.0" class="nucl-1-nuclear-shapes-fink"/>
+  <text x="368.0" y="58.0" class="nucl-1-nuclear-shapes-tink" style="font-size:15px" text-anchor="start">z</text>
+  <text x="360.0" y="278.0" class="nucl-1-nuclear-shapes-tink nucl-1-nuclear-shapes-b" style="font-size:16px" text-anchor="middle">Q &gt; 0</text>
+  <text x="360.0" y="300.0" class="nucl-1-nuclear-shapes-tink" style="font-size:13px" text-anchor="middle">길쭉함(럭비공)</text>
+  <text x="360.0" y="318.0" class="nucl-1-nuclear-shapes-tmuted" style="font-size:13px" text-anchor="middle">변형된 희토류 핵(고유 Q<tspan dy="4" style="font-size:9px">0</tspan><tspan dy="-4">​</tspan> 수 b),</text>
+  <text x="360.0" y="336.0" class="nucl-1-nuclear-shapes-tmuted" style="font-size:13px" text-anchor="middle">중양성자는 아주 조금(Q = +0.286 e·fm<tspan dy="-5" style="font-size:9px">2</tspan><tspan dy="5">​</tspan>)</text>
+  <line x1="360.0" y1="150.0" x2="360.0" y2="70.6" class="nucl-1-nuclear-shapes-sred" style="stroke-width:1.6"/>
+  <text x="354.0" y="110.3" class="nucl-1-nuclear-shapes-tred" style="font-size:15px" text-anchor="end">c</text>
+  <line x1="360.0" y1="150.0" x2="414.8" y2="150.0" class="nucl-1-nuclear-shapes-sred" style="stroke-width:1.6"/>
+  <text x="387.4" y="144.0" class="nucl-1-nuclear-shapes-tred" style="font-size:15px" text-anchor="middle">a</text>
+  <ellipse cx="590" cy="150" rx="70.2" ry="48.4" class="nucl-1-nuclear-shapes-fsblue" style="stroke:var(--fig-blue);stroke-width:2"/>
+  <ellipse cx="590" cy="150" rx="70.2" ry="15.4" class="nucl-1-nuclear-shapes-sblue" style="stroke-width:1;stroke-dasharray:4 3"/>
+  <line x1="590.0" y1="250.0" x2="590.0" y2="53.0" class="nucl-1-nuclear-shapes-sink" style="stroke-width:1.4"/>
+  <polygon points="590.0,45.0 594.2,54.0 585.8,54.0" class="nucl-1-nuclear-shapes-fink"/>
+  <text x="598.0" y="58.0" class="nucl-1-nuclear-shapes-tink" style="font-size:15px" text-anchor="start">z</text>
+  <text x="590.0" y="278.0" class="nucl-1-nuclear-shapes-tink nucl-1-nuclear-shapes-b" style="font-size:16px" text-anchor="middle">Q &lt; 0</text>
+  <text x="590.0" y="300.0" class="nucl-1-nuclear-shapes-tink" style="font-size:13px" text-anchor="middle">납작함(귤)</text>
+  <text x="590.0" y="318.0" class="nucl-1-nuclear-shapes-tmuted" style="font-size:13px" text-anchor="middle">예: <tspan dy="-5" style="font-size:9px">17</tspan><tspan dy="5">​</tspan>O (Q ≈ −0.026 b)</text>
+  <line x1="20.0" y1="366.0" x2="700.0" y2="366.0" class="nucl-1-nuclear-shapes-sline" style="stroke-width:1"/>
+  <text x="24.0" y="388.0" class="nucl-1-nuclear-shapes-tink nucl-1-nuclear-shapes-b" style="font-size:14px" text-anchor="start">텐서 힘(중양성자, 두 스핀 나란함):</text>
+  <line x1="290.0" y1="436.0" x2="290.0" y2="394.0" class="nucl-1-nuclear-shapes-smuted" style="stroke-width:1;stroke-dasharray:3 3"/>
+  <circle cx="290.0" cy="436.0" r="10.0" class="nucl-1-nuclear-shapes-fsred" style="stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="290.0" y1="443.0" x2="290.0" y2="432.0" class="nucl-1-nuclear-shapes-sink" style="stroke-width:1.6"/>
+  <polygon points="290.0,427.0 293.0,433.0 287.0,433.0" class="nucl-1-nuclear-shapes-fink"/>
+  <circle cx="290.0" cy="394.0" r="10.0" class="nucl-1-nuclear-shapes-fsblue" style="stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="290.0" y1="401.0" x2="290.0" y2="390.0" class="nucl-1-nuclear-shapes-sink" style="stroke-width:1.6"/>
+  <polygon points="290.0,385.0 293.0,391.0 287.0,391.0" class="nucl-1-nuclear-shapes-fink"/>
+  <text x="330.0" y="412.0" class="nucl-1-nuclear-shapes-tink" style="font-size:13px" text-anchor="start">∥ 스핀: 더 끌림</text>
+  <text x="330.0" y="430.0" class="nucl-1-nuclear-shapes-tmuted" style="font-size:13px" text-anchor="start">S<tspan dy="4" style="font-size:9px">12</tspan><tspan dy="-4">​</tspan> = +2</text>
+  <line x1="488.0" y1="415.0" x2="532.0" y2="415.0" class="nucl-1-nuclear-shapes-smuted" style="stroke-width:1;stroke-dasharray:3 3"/>
+  <circle cx="488.0" cy="415.0" r="10.0" class="nucl-1-nuclear-shapes-fsred" style="stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="488.0" y1="422.0" x2="488.0" y2="411.0" class="nucl-1-nuclear-shapes-sink" style="stroke-width:1.6"/>
+  <polygon points="488.0,406.0 491.0,412.0 485.0,412.0" class="nucl-1-nuclear-shapes-fink"/>
+  <circle cx="532.0" cy="415.0" r="10.0" class="nucl-1-nuclear-shapes-fsblue" style="stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="532.0" y1="422.0" x2="532.0" y2="411.0" class="nucl-1-nuclear-shapes-sink" style="stroke-width:1.6"/>
+  <polygon points="532.0,406.0 535.0,412.0 529.0,412.0" class="nucl-1-nuclear-shapes-fink"/>
+  <text x="550.0" y="412.0" class="nucl-1-nuclear-shapes-tink" style="font-size:13px" text-anchor="start">⊥ 스핀: 덜 끌림</text>
+  <text x="550.0" y="430.0" class="nucl-1-nuclear-shapes-tmuted" style="font-size:13px" text-anchor="start">S<tspan dy="4" style="font-size:9px">12</tspan><tspan dy="-4">​</tspan> = −1</text>
+  <text x="24.0" y="412.0" class="nucl-1-nuclear-shapes-tink" style="font-size:13px" text-anchor="start">→ 스핀 방향으로 길쭉한 분포,</text>
+  <text x="24.0" y="430.0" class="nucl-1-nuclear-shapes-tink" style="font-size:13px" text-anchor="start">    S 와 D 상태가 섞여 Q &gt; 0</text>
+</svg>

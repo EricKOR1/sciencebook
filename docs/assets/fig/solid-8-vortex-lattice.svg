@@ -42,6 +42,7 @@
     .solid-8-vortex-lattice-fsviolet{fill:var(--fig-soft-violet);stroke:none}
     .solid-8-vortex-lattice-fsteal{fill:var(--fig-soft-teal);stroke:none}
     .solid-8-vortex-lattice-fpaper{fill:var(--fig-paper)}
+    .solid-8-vortex-lattice-fnone{fill:none}
     .solid-8-vortex-lattice-fpanel{fill:var(--fig-panel)}
     .solid-8-vortex-lattice-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
     .solid-8-vortex-lattice-it{font-style:italic}
@@ -74,17 +75,17 @@
   <line x1="57.0" y1="67.8" x2="62.0" y2="67.8" class="solid-8-vortex-lattice-sink" style="stroke-width:1"/>
   <text x="54.0" y="72.3" class="solid-8-vortex-lattice-tink" style="font-size:13px" text-anchor="end">1</text>
   <text x="212.0" y="30.0" class="solid-8-vortex-lattice-tink solid-8-vortex-lattice-b" style="font-size:15px" text-anchor="middle">(가) 소용돌이 하나의 단면</text>
-  <text x="362.0" y="328.0" class="solid-8-vortex-lattice-tink solid-8-vortex-lattice-it" style="font-size:14px" text-anchor="end">r/λ_L</text>
+  <text x="362.0" y="328.0" class="solid-8-vortex-lattice-tink solid-8-vortex-lattice-it" style="font-size:14px" text-anchor="end">r/λ<tspan dy="4" style="font-size:10px">L</tspan><tspan dy="-4">​</tspan></text>
   <text x="54.0" y="44.0" class="solid-8-vortex-lattice-tink" style="font-size:13px" text-anchor="start">상대값</text>
   <polyline points="62.0,290.0 62.4,289.4 63.1,285.1 64.2,271.1 69.9,154.2 71.4,130.1 72.9,111.7 75.1,93.1 77.4,82.0 78.5,78.4 80.0,75.0 81.9,72.2 83.8,70.5 86.4,69.1 89.4,68.4 93.5,68.0 99.9,67.8 362.0,67.8" class="solid-8-vortex-lattice-sblue" style="stroke-width:2.4;stroke-linejoin:round"/>
   <polyline points="62.0,67.8 62.8,68.2 63.9,70.5 65.8,77.8 74.4,126.4 77.0,139.2 80.0,152.2 83.0,163.6 86.0,173.6 89.0,182.5 92.4,191.3 96.5,200.8 101.0,209.7 105.9,218.0 111.1,225.8 116.8,232.9 122.8,239.5 129.1,245.5 136.2,251.2 143.8,256.3 151.6,260.8 160.2,265.0 169.2,268.7 179.0,272.0 189.5,274.9 200.8,277.5 212.8,279.7 225.5,281.6 239.8,283.4 255.1,284.8 272.4,286.0 311.8,287.8 362.0,289.0" class="solid-8-vortex-lattice-sred" style="stroke-width:2.4;stroke-linejoin:round"/>
   <polyline points="62.0,290.0 63.9,184.3 65.8,110.7 66.5,92.5 67.6,75.6 68.4,70.0 68.8,68.6 69.1,67.8 69.5,67.8 69.9,68.3 70.6,70.7 72.1,79.2 78.5,128.5 83.0,157.4 85.2,169.2 87.9,181.2 90.5,191.5 93.1,200.5 96.5,210.3 100.2,219.4 104.4,227.8 108.5,234.9 113.0,241.3 118.2,247.6 123.5,252.8 129.5,257.8 135.9,262.2 143.0,266.3 150.9,269.9 159.1,273.0 168.1,275.8 178.2,278.3 189.5,280.5 201.5,282.4 214.6,283.9 228.9,285.3 245.0,286.4 262.6,287.3 305.4,288.6 362.0,289.4" class="solid-8-vortex-lattice-sgreen" style="stroke-width:2.2;stroke-linejoin:round;stroke-dasharray:6 3"/>
   <text x="118.2" y="74.4" class="solid-8-vortex-lattice-tblue solid-8-vortex-lattice-halo" style="font-size:14px" text-anchor="start">|ψ|²/|ψ₀|²</text>
   <text x="125.8" y="196.7" class="solid-8-vortex-lattice-tred solid-8-vortex-lattice-halo" style="font-size:14px" text-anchor="start">B(r)/B(0)</text>
-  <text x="93.5" y="134.4" class="solid-8-vortex-lattice-tgreen solid-8-vortex-lattice-halo" style="font-size:14px" text-anchor="start">J_s(r) (최댓값 1)</text>
+  <text x="93.5" y="134.4" class="solid-8-vortex-lattice-tgreen solid-8-vortex-lattice-halo" style="font-size:14px" text-anchor="start">J<tspan dy="4" style="font-size:10px">s</tspan><tspan dy="-4">​</tspan>(r) (최댓값 1)</text>
   <line x1="69.5" y1="290.0" x2="69.5" y2="50.0" class="solid-8-vortex-lattice-smuted" style="stroke-width:1;stroke-dasharray:2 3"/>
   <text x="71.5" y="284.0" class="solid-8-vortex-lattice-tink solid-8-vortex-lattice-it" style="font-size:14px" text-anchor="start">ξ</text>
-  <text x="140.0" y="284.0" class="solid-8-vortex-lattice-tink solid-8-vortex-lattice-it" style="font-size:14px" text-anchor="start">λ_L</text>
+  <text x="140.0" y="284.0" class="solid-8-vortex-lattice-tink solid-8-vortex-lattice-it" style="font-size:14px" text-anchor="start">λ<tspan dy="4" style="font-size:10px">L</tspan><tspan dy="-4">​</tspan></text>
   <text x="560.0" y="30.0" class="solid-8-vortex-lattice-tink solid-8-vortex-lattice-b" style="font-size:15px" text-anchor="middle">(나) 위에서 본 소용돌이 격자</text>
   <circle cx="452.0" cy="92.0" r="27.0" class="solid-8-vortex-lattice-fsred" style="stroke:none"/>
   <circle cx="518.0" cy="92.0" r="27.0" class="solid-8-vortex-lattice-fsred" style="stroke:none"/>
@@ -188,10 +189,10 @@
   <polygon points="452.0,62.0 459.0,58.8 459.0,65.2" class="solid-8-vortex-lattice-fink"/>
   <line x1="452.0" y1="86.0" x2="452.0" y2="56.0" class="solid-8-vortex-lattice-smuted" style="stroke-width:0.8"/>
   <line x1="518.0" y1="86.0" x2="518.0" y2="56.0" class="solid-8-vortex-lattice-smuted" style="stroke-width:0.8"/>
-  <text x="485.0" y="56.0" class="solid-8-vortex-lattice-tink solid-8-vortex-lattice-it" style="font-size:14px" text-anchor="middle">a_v</text>
+  <text x="485.0" y="56.0" class="solid-8-vortex-lattice-tink solid-8-vortex-lattice-it" style="font-size:14px" text-anchor="middle">a<tspan dy="4" style="font-size:10px">v</tspan><tspan dy="-4">​</tspan></text>
   <circle cx="690.0" cy="64.0" r="8.0" class="solid-8-vortex-lattice-fpaper" style="stroke:var(--fig-blue);stroke-width:1.4"/>
   <circle cx="690.0" cy="64.0" r="2.2" class="solid-8-vortex-lattice-fblue" style="stroke:none"/>
   <text x="676.0" y="68.0" class="solid-8-vortex-lattice-tblue solid-8-vortex-lattice-it" style="font-size:14px" text-anchor="end">B</text>
   <text x="560.0" y="330.0" class="solid-8-vortex-lattice-tmuted" style="font-size:13px" text-anchor="middle">검은 점: 심(지름 2ξ)  빨간 고리: 초전류(시계 반대 방향)</text>
-  <text x="560.0" y="350.0" class="solid-8-vortex-lattice-tmuted" style="font-size:13px" text-anchor="middle">옅은 붉은 원: 장이 퍼진 범위(~λ_L) — 개략도</text>
+  <text x="560.0" y="350.0" class="solid-8-vortex-lattice-tmuted" style="font-size:13px" text-anchor="middle">옅은 붉은 원: 장이 퍼진 범위(~λ<tspan dy="4" style="font-size:9px">L</tspan><tspan dy="-4">​</tspan>) — 개략도</text>
 </svg>

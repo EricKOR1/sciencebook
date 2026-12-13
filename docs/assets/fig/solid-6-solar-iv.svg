@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" role="img" aria-labelledby="t-solid-6-solar-iv d-solid-6-solar-iv">
+  <title id="t-solid-6-solar-iv">그림 고체물리학 6-11 태양 전지의 전류–전압 곡선과 띠틈에 따른 효율 한계</title>
+  <desc id="d-solid-6-solar-iv">왼쪽: 예제 12 의 전지(J_s = 1×10⁻¹² A/cm², J_L = 40 mA/cm², 300 K). 빛을 받으면 어두울 때의 곡선이 J_L 만큼 내려가 넷째 사분면에서 전력을 낸다. 단락 전류 J_sc = 40, 개방 전압 V_oc = 0.631 V, 최대 전력점 (0.551 V, 38.2 mA/cm²). 옅은 직사각형(V_mJ_m)과 점선 직사각형(V_ocJ_sc)의 넓이 비가 채움 인자 0.83 이다. 오른쪽: 세부 평형 효율 한계를 띠틈에 대해 계산한 곡선(6000 K 흑체를 100 mW/cm² 로 맞춘 근사, 300 K 전지). 최대는 약 31 %(1.3 eV 근처)이고, 실제 지표 태양 스펙트럼(AM1.5)으로 셈하면 약 33 %(1.34 eV)이다.</desc>
+  <style>
+    .s6sc-sink{fill:none;stroke:var(--fig-ink)}
+    .s6sc-fink{fill:var(--fig-ink);stroke:none}
+    .s6sc-tink{fill:var(--fig-ink)}
+    .s6sc-smuted{fill:none;stroke:var(--fig-muted)}
+    .s6sc-fmuted{fill:var(--fig-muted);stroke:none}
+    .s6sc-tmuted{fill:var(--fig-muted)}
+    .s6sc-sline{fill:none;stroke:var(--fig-line)}
+    .s6sc-fline{fill:var(--fig-line);stroke:none}
+    .s6sc-tline{fill:var(--fig-line)}
+    .s6sc-sblue{fill:none;stroke:var(--fig-blue)}
+    .s6sc-fblue{fill:var(--fig-blue);stroke:none}
+    .s6sc-tblue{fill:var(--fig-blue)}
+    .s6sc-sred{fill:none;stroke:var(--fig-red)}
+    .s6sc-fred{fill:var(--fig-red);stroke:none}
+    .s6sc-tred{fill:var(--fig-red)}
+    .s6sc-sgreen{fill:none;stroke:var(--fig-green)}
+    .s6sc-fgreen{fill:var(--fig-green);stroke:none}
+    .s6sc-tgreen{fill:var(--fig-green)}
+    .s6sc-samber{fill:none;stroke:var(--fig-amber)}
+    .s6sc-famber{fill:var(--fig-amber);stroke:none}
+    .s6sc-tamber{fill:var(--fig-amber)}
+    .s6sc-sviolet{fill:none;stroke:var(--fig-violet)}
+    .s6sc-fviolet{fill:var(--fig-violet);stroke:none}
+    .s6sc-tviolet{fill:var(--fig-violet)}
+    .s6sc-steal{fill:none;stroke:var(--fig-teal)}
+    .s6sc-fteal{fill:var(--fig-teal);stroke:none}
+    .s6sc-tteal{fill:var(--fig-teal)}
+    .s6sc-saccent{fill:none;stroke:var(--fig-accent)}
+    .s6sc-faccent{fill:var(--fig-accent);stroke:none}
+    .s6sc-taccent{fill:var(--fig-accent)}
+    .s6sc-spaper{fill:none;stroke:var(--fig-paper)}
+    .s6sc-fpaper{fill:var(--fig-paper);stroke:none}
+    .s6sc-tpaper{fill:var(--fig-paper)}
+    .s6sc-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .s6sc-fsred{fill:var(--fig-soft-red);stroke:none}
+    .s6sc-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .s6sc-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .s6sc-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .s6sc-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .s6sc-fpaper{fill:var(--fig-paper)}
+    .s6sc-fpanel{fill:var(--fig-panel)}
+    .s6sc-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .s6sc-it{font-style:italic}
+    .s6sc-b{font-weight:600}
+  </style>
+  <line x1="70.0" y1="40.0" x2="70.0" y2="380.0" class="s6sc-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="106.2" y1="40.0" x2="106.2" y2="380.0" class="s6sc-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="142.5" y1="40.0" x2="142.5" y2="380.0" class="s6sc-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="178.8" y1="40.0" x2="178.8" y2="380.0" class="s6sc-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="215.0" y1="40.0" x2="215.0" y2="380.0" class="s6sc-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="251.2" y1="40.0" x2="251.2" y2="380.0" class="s6sc-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="287.5" y1="40.0" x2="287.5" y2="380.0" class="s6sc-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="323.8" y1="40.0" x2="323.8" y2="380.0" class="s6sc-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="360.0" y1="40.0" x2="360.0" y2="380.0" class="s6sc-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="70.0" y1="349.1" x2="360.0" y2="349.1" class="s6sc-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="70.0" y1="287.3" x2="360.0" y2="287.3" class="s6sc-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="70.0" y1="225.5" x2="360.0" y2="225.5" class="s6sc-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="70.0" y1="163.6" x2="360.0" y2="163.6" class="s6sc-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="70.0" y1="101.8" x2="360.0" y2="101.8" class="s6sc-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="70.0" y1="40.0" x2="360.0" y2="40.0" class="s6sc-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="70.0" y1="380.0" x2="360.0" y2="380.0" class="s6sc-sink" style="stroke-width:1.3"/>
+  <line x1="70.0" y1="40.0" x2="70.0" y2="380.0" class="s6sc-sink" style="stroke-width:1.3"/>
+  <line x1="70.0" y1="380.0" x2="70.0" y2="385.0" class="s6sc-sink" style="stroke-width:1"/>
+  <text x="70.0" y="399.0" class="s6sc-tink" style="font-size:13px" text-anchor="middle"></text>
+  <line x1="106.2" y1="380.0" x2="106.2" y2="385.0" class="s6sc-sink" style="stroke-width:1"/>
+  <text x="106.2" y="399.0" class="s6sc-tink" style="font-size:13px" text-anchor="middle">0</text>
+  <line x1="142.5" y1="380.0" x2="142.5" y2="385.0" class="s6sc-sink" style="stroke-width:1"/>
+  <text x="142.5" y="399.0" class="s6sc-tink" style="font-size:13px" text-anchor="middle"></text>
+  <line x1="178.8" y1="380.0" x2="178.8" y2="385.0" class="s6sc-sink" style="stroke-width:1"/>
+  <text x="178.8" y="399.0" class="s6sc-tink" style="font-size:13px" text-anchor="middle">0.2</text>
+  <line x1="215.0" y1="380.0" x2="215.0" y2="385.0" class="s6sc-sink" style="stroke-width:1"/>
+  <text x="215.0" y="399.0" class="s6sc-tink" style="font-size:13px" text-anchor="middle"></text>
+  <line x1="251.2" y1="380.0" x2="251.2" y2="385.0" class="s6sc-sink" style="stroke-width:1"/>
+  <text x="251.2" y="399.0" class="s6sc-tink" style="font-size:13px" text-anchor="middle">0.4</text>
+  <line x1="287.5" y1="380.0" x2="287.5" y2="385.0" class="s6sc-sink" style="stroke-width:1"/>
+  <text x="287.5" y="399.0" class="s6sc-tink" style="font-size:13px" text-anchor="middle"></text>
+  <line x1="323.8" y1="380.0" x2="323.8" y2="385.0" class="s6sc-sink" style="stroke-width:1"/>
+  <text x="323.8" y="399.0" class="s6sc-tink" style="font-size:13px" text-anchor="middle">0.6</text>
+  <line x1="360.0" y1="380.0" x2="360.0" y2="385.0" class="s6sc-sink" style="stroke-width:1"/>
+  <text x="360.0" y="399.0" class="s6sc-tink" style="font-size:13px" text-anchor="middle"></text>
+  <line x1="65.0" y1="349.1" x2="70.0" y2="349.1" class="s6sc-sink" style="stroke-width:1"/>
+  <text x="62.0" y="353.6" class="s6sc-tink" style="font-size:13px" text-anchor="end">−40</text>
+  <line x1="65.0" y1="287.3" x2="70.0" y2="287.3" class="s6sc-sink" style="stroke-width:1"/>
+  <text x="62.0" y="291.8" class="s6sc-tink" style="font-size:13px" text-anchor="end">−30</text>
+  <line x1="65.0" y1="225.5" x2="70.0" y2="225.5" class="s6sc-sink" style="stroke-width:1"/>
+  <text x="62.0" y="230.0" class="s6sc-tink" style="font-size:13px" text-anchor="end">−20</text>
+  <line x1="65.0" y1="163.6" x2="70.0" y2="163.6" class="s6sc-sink" style="stroke-width:1"/>
+  <text x="62.0" y="168.1" class="s6sc-tink" style="font-size:13px" text-anchor="end">−10</text>
+  <line x1="65.0" y1="101.8" x2="70.0" y2="101.8" class="s6sc-sink" style="stroke-width:1"/>
+  <text x="62.0" y="106.3" class="s6sc-tink" style="font-size:13px" text-anchor="end">0</text>
+  <line x1="65.0" y1="40.0" x2="70.0" y2="40.0" class="s6sc-sink" style="stroke-width:1"/>
+  <text x="62.0" y="44.5" class="s6sc-tink" style="font-size:13px" text-anchor="end">10</text>
+  <line x1="70.0" y1="101.8" x2="360.0" y2="101.8" class="s6sc-sink" style="stroke-width:1.0"/>
+  <line x1="106.2" y1="380.0" x2="106.2" y2="40.0" class="s6sc-sink" style="stroke-width:1.0"/>
+  <text x="215.0" y="412.0" class="s6sc-tink" style="font-size:14px" text-anchor="middle">전압 V (V)</text>
+  <text x="22.0" y="210.0" class="s6sc-tink" style="font-size:14px" text-anchor="middle" transform="rotate(-90 22.0 210.0)">전류 밀도 J (mA/cm²)</text>
+  <polygon points="106.2,101.8 305.9,101.8 305.9,338.0 106.2,338.0" class="s6sc-fsamber"/>
+  <polygon points="106.2,101.8 335.0,101.8 335.0,349.1 106.2,349.1" class="s6sc-sink" style="stroke-width:1.2;stroke-linejoin:round;stroke-dasharray:5 4"/>
+  <polyline points="70.0,101.8 261.4,101.7 279.9,101.1 286.1,100.5 291.1,99.5 294.4,98.6 297.3,97.4 299.8,96.0 302.4,94.2 304.5,92.2 306.7,89.7 310.3,84.0 312.2,80.2 314.0,75.6 316.9,66.2 319.4,55.1 321.9,40.5" class="s6sc-smuted" style="stroke-width:2.0;stroke-linejoin:round;stroke-dasharray:7 4"/>
+  <polyline points="70.0,349.1 246.2,349.1 275.2,348.7 286.1,347.8 290.4,347.0 294.0,346.0 297.3,344.7 300.2,343.1 302.7,341.2 305.3,338.7 308.9,333.9 311.8,328.3 314.3,321.9 316.9,313.4 319.0,304.1 321.2,292.4 323.4,277.5 325.2,262.3 327.0,243.7 328.8,221.3 331.7,174.9 334.3,120.7 336.8,49.7" class="s6sc-sblue" style="stroke-width:2.6;stroke-linejoin:round"/>
+  <circle cx="106.2" cy="349.1" r="4.5" class="s6sc-fblue" style="stroke:var(--fig-paper);stroke-width:1.2"/>
+  <text x="100.2" y="367.1" class="s6sc-tink s6sc-halo" style="font-size:14px" text-anchor="end">J<tspan dy="4" style="font-size:10px">sc</tspan><tspan dy="-4">​</tspan></text>
+  <circle cx="335.0" cy="101.8" r="4.5" class="s6sc-fblue" style="stroke:var(--fig-paper);stroke-width:1.2"/>
+  <text x="341.0" y="93.8" class="s6sc-tink s6sc-halo" style="font-size:14px" text-anchor="start">V<tspan dy="4" style="font-size:10px">oc</tspan><tspan dy="-4">​</tspan></text>
+  <circle cx="305.9" cy="338.0" r="4.5" class="s6sc-fblue" style="stroke:var(--fig-paper);stroke-width:1.2"/>
+  <text x="311.9" y="358.0" class="s6sc-tink s6sc-halo" style="font-size:14px" text-anchor="start">(V<tspan dy="4" style="font-size:10px">m</tspan><tspan dy="-4">​</tspan>, J<tspan dy="4" style="font-size:10px">m</tspan><tspan dy="-4">​</tspan>)</text>
+  <text x="207.8" y="206.9" class="s6sc-tink s6sc-halo" style="font-size:13px" text-anchor="middle">FF = V<tspan dy="4" style="font-size:9px">m</tspan><tspan dy="-4">​</tspan>J<tspan dy="4" style="font-size:9px">m</tspan><tspan dy="-4">​</tspan>/V<tspan dy="4" style="font-size:9px">oc</tspan><tspan dy="-4">​</tspan>J<tspan dy="4" style="font-size:9px">sc</tspan><tspan dy="-4">​</tspan> = 0.83</text>
+  <text x="280.2" y="70.9" class="s6sc-tmuted s6sc-halo" style="font-size:13px" text-anchor="end">어두울 때</text>
+  <text x="164.2" y="318.2" class="s6sc-tblue s6sc-halo" style="font-size:13px" text-anchor="middle">빛을 받을 때</text>
+  <line x1="450.0" y1="40.0" x2="450.0" y2="380.0" class="s6sc-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="510.0" y1="40.0" x2="510.0" y2="380.0" class="s6sc-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="570.0" y1="40.0" x2="570.0" y2="380.0" class="s6sc-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="630.0" y1="40.0" x2="630.0" y2="380.0" class="s6sc-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="690.0" y1="40.0" x2="690.0" y2="380.0" class="s6sc-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="450.0" y1="380.0" x2="690.0" y2="380.0" class="s6sc-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="450.0" y1="282.9" x2="690.0" y2="282.9" class="s6sc-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="450.0" y1="185.7" x2="690.0" y2="185.7" class="s6sc-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="450.0" y1="88.6" x2="690.0" y2="88.6" class="s6sc-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="450.0" y1="380.0" x2="690.0" y2="380.0" class="s6sc-sink" style="stroke-width:1.3"/>
+  <line x1="450.0" y1="40.0" x2="450.0" y2="380.0" class="s6sc-sink" style="stroke-width:1.3"/>
+  <line x1="450.0" y1="380.0" x2="450.0" y2="385.0" class="s6sc-sink" style="stroke-width:1"/>
+  <text x="450.0" y="399.0" class="s6sc-tink" style="font-size:13px" text-anchor="middle">0.5</text>
+  <line x1="510.0" y1="380.0" x2="510.0" y2="385.0" class="s6sc-sink" style="stroke-width:1"/>
+  <text x="510.0" y="399.0" class="s6sc-tink" style="font-size:13px" text-anchor="middle">1.0</text>
+  <line x1="570.0" y1="380.0" x2="570.0" y2="385.0" class="s6sc-sink" style="stroke-width:1"/>
+  <text x="570.0" y="399.0" class="s6sc-tink" style="font-size:13px" text-anchor="middle">1.5</text>
+  <line x1="630.0" y1="380.0" x2="630.0" y2="385.0" class="s6sc-sink" style="stroke-width:1"/>
+  <text x="630.0" y="399.0" class="s6sc-tink" style="font-size:13px" text-anchor="middle">2.0</text>
+  <line x1="690.0" y1="380.0" x2="690.0" y2="385.0" class="s6sc-sink" style="stroke-width:1"/>
+  <text x="690.0" y="399.0" class="s6sc-tink" style="font-size:13px" text-anchor="middle">2.5</text>
+  <line x1="445.0" y1="380.0" x2="450.0" y2="380.0" class="s6sc-sink" style="stroke-width:1"/>
+  <text x="442.0" y="384.5" class="s6sc-tink" style="font-size:13px" text-anchor="end">0</text>
+  <line x1="445.0" y1="282.9" x2="450.0" y2="282.9" class="s6sc-sink" style="stroke-width:1"/>
+  <text x="442.0" y="287.4" class="s6sc-tink" style="font-size:13px" text-anchor="end">10</text>
+  <line x1="445.0" y1="185.7" x2="450.0" y2="185.7" class="s6sc-sink" style="stroke-width:1"/>
+  <text x="442.0" y="190.2" class="s6sc-tink" style="font-size:13px" text-anchor="end">20</text>
+  <line x1="445.0" y1="88.6" x2="450.0" y2="88.6" class="s6sc-sink" style="stroke-width:1"/>
+  <text x="442.0" y="93.1" class="s6sc-tink" style="font-size:13px" text-anchor="end">30</text>
+  <text x="570.0" y="412.0" class="s6sc-tink" style="font-size:14px" text-anchor="middle">띠틈 E_g (eV)</text>
+  <text x="412.0" y="210.0" class="s6sc-tink" style="font-size:14px" text-anchor="middle" transform="rotate(-90 412.0 210.0)">효율 한계 (%)</text>
+  <polyline points="450.0,247.4 456.0,227.3 462.0,208.4 468.0,190.6 474.0,174.1 480.0,159.0 484.8,147.9 489.6,137.8 495.6,126.4 500.4,118.3 506.4,109.4 512.4,101.9 518.4,95.8 524.4,90.9 530.4,87.3 536.4,84.8 542.4,83.3 548.4,83.0 554.4,83.5 560.4,84.9 566.4,87.2 572.4,90.2 579.6,94.6 586.8,100.0 595.2,107.1 601.2,112.7 608.4,119.9 624.0,137.0 639.6,155.3 674.4,197.4 690.0,215.6" class="s6sc-sgreen" style="stroke-width:2.6;stroke-linejoin:round"/>
+  <circle cx="548.4" cy="83.0" r="4.5" class="s6sc-fgreen" style="stroke:var(--fig-paper);stroke-width:1.2"/>
+  <text x="548.4" y="73.0" class="s6sc-tgreen s6sc-halo" style="font-size:13px" text-anchor="middle">최대 약 31 % (1.32 eV)</text>
+  <circle cx="524.4" cy="90.9" r="3.5" class="s6sc-fink" style="stroke:none"/>
+  <text x="524.4" y="108.9" class="s6sc-tink s6sc-halo" style="font-size:13px" text-anchor="middle">Si</text>
+  <circle cx="560.4" cy="84.9" r="3.5" class="s6sc-fink" style="stroke:none"/>
+  <text x="560.4" y="102.9" class="s6sc-tink s6sc-halo" style="font-size:13px" text-anchor="middle">GaAs</text>
+  <circle cx="469.2" cy="187.2" r="3.5" class="s6sc-fink" style="stroke:none"/>
+  <text x="473.2" y="205.2" class="s6sc-tink s6sc-halo" style="font-size:13px" text-anchor="start">Ge</text>
+  <text x="570.0" y="440.0" class="s6sc-tmuted" style="font-size:13px" text-anchor="middle">6000 K 흑체 근사(세부 평형 한계)</text>
+  <text x="570.0" y="458.0" class="s6sc-tmuted" style="font-size:13px" text-anchor="middle">AM1.5 스펙트럼이면 최대 약 33 % (1.34 eV)</text>
+</svg>

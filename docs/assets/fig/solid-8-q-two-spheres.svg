@@ -42,6 +42,7 @@
     .solid-8-q-two-spheres-fsviolet{fill:var(--fig-soft-violet);stroke:none}
     .solid-8-q-two-spheres-fsteal{fill:var(--fig-soft-teal);stroke:none}
     .solid-8-q-two-spheres-fpaper{fill:var(--fig-paper)}
+    .solid-8-q-two-spheres-fnone{fill:none}
     .solid-8-q-two-spheres-fpanel{fill:var(--fig-panel)}
     .solid-8-q-two-spheres-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
     .solid-8-q-two-spheres-it{font-style:italic}
@@ -99,7 +100,7 @@
   <line x1="307.0" y1="92.0" x2="307.0" y2="188.0" class="solid-8-q-two-spheres-sblue" style="stroke-width:1.5"/>
   <line x1="335.0" y1="92.0" x2="335.0" y2="188.0" class="solid-8-q-two-spheres-sblue" style="stroke-width:1.5"/>
   <line x1="363.0" y1="92.0" x2="363.0" y2="188.0" class="solid-8-q-two-spheres-sblue" style="stroke-width:1.5"/>
-  <text x="230.0" y="28.0" class="solid-8-q-two-spheres-tink" style="font-size:14px" text-anchor="middle">T &gt; T_c,  B = 20 mT (위쪽)</text>
+  <text x="230.0" y="28.0" class="solid-8-q-two-spheres-tink" style="font-size:14px" text-anchor="middle">T &gt; T<tspan dy="4" style="font-size:10px">c</tspan><tspan dy="-4">​</tspan>,  B = 20 mT (위쪽)</text>
   <text x="230.0" y="290.0" class="solid-8-q-two-spheres-taccent solid-8-q-two-spheres-b" style="font-size:15px" text-anchor="middle">① 장을 건 채 냉각  →  ② 장을 끔</text>
   <text x="230.0" y="314.0" class="solid-8-q-two-spheres-tmuted" style="font-size:12px" text-anchor="middle">결과는 그리지 않았다</text>
 </svg>

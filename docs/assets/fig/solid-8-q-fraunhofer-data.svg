@@ -42,6 +42,7 @@
     .solid-8-q-fraunhofer-data-fsviolet{fill:var(--fig-soft-violet);stroke:none}
     .solid-8-q-fraunhofer-data-fsteal{fill:var(--fig-soft-teal);stroke:none}
     .solid-8-q-fraunhofer-data-fpaper{fill:var(--fig-paper)}
+    .solid-8-q-fraunhofer-data-fnone{fill:none}
     .solid-8-q-fraunhofer-data-fpanel{fill:var(--fig-panel)}
     .solid-8-q-fraunhofer-data-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
     .solid-8-q-fraunhofer-data-it{font-style:italic}
@@ -136,5 +137,5 @@
   <circle cx="655.5" cy="261.9" r="4.2" class="solid-8-q-fraunhofer-data-fpaper" style="stroke:var(--fig-red);stroke-width:1.6"/>
   <circle cx="670.0" cy="247.8" r="4.2" class="solid-8-q-fraunhofer-data-fpaper" style="stroke:var(--fig-red);stroke-width:1.6"/>
   <text x="670.0" y="308.0" class="solid-8-q-fraunhofer-data-tink" style="font-size:14px" text-anchor="end">B (mT)</text>
-  <text x="84.0" y="20.0" class="solid-8-q-fraunhofer-data-tink solid-8-q-fraunhofer-data-it" style="font-size:14px" text-anchor="start">I_c/I_c(0)</text>
+  <text x="84.0" y="20.0" class="solid-8-q-fraunhofer-data-tink solid-8-q-fraunhofer-data-it" style="font-size:14px" text-anchor="start">I<tspan dy="4" style="font-size:10px">c</tspan><tspan dy="-4">​</tspan>/I<tspan dy="4" style="font-size:10px">c</tspan><tspan dy="-4">​</tspan>(0)</text>
 </svg>

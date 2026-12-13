@@ -42,6 +42,7 @@
     .solid-8-phonon-attraction-fsviolet{fill:var(--fig-soft-violet);stroke:none}
     .solid-8-phonon-attraction-fsteal{fill:var(--fig-soft-teal);stroke:none}
     .solid-8-phonon-attraction-fpaper{fill:var(--fig-paper)}
+    .solid-8-phonon-attraction-fnone{fill:none}
     .solid-8-phonon-attraction-fpanel{fill:var(--fig-panel)}
     .solid-8-phonon-attraction-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
     .solid-8-phonon-attraction-it{font-style:italic}
@@ -131,23 +132,23 @@
   <circle cx="600.0" cy="185.0" r="8.0" class="solid-8-phonon-attraction-fred" style="stroke:none"/>
   <line x1="612.0" y1="185.0" x2="662.0" y2="185.0" class="solid-8-phonon-attraction-sred" style="stroke-width:2.2"/>
   <polygon points="670.0,185.0 661.0,189.2 661.0,180.8" class="solid-8-phonon-attraction-fred"/>
-  <text x="640.0" y="175.0" class="solid-8-phonon-attraction-tred solid-8-phonon-attraction-it" style="font-size:14px" text-anchor="middle">v_F</text>
-  <text x="600.0" y="211.0" class="solid-8-phonon-attraction-tred solid-8-phonon-attraction-halo" style="font-size:14px" text-anchor="middle">전자 1</text>
+  <text x="640.0" y="175.0" class="solid-8-phonon-attraction-tred solid-8-phonon-attraction-it" style="font-size:14px" text-anchor="middle">v<tspan dy="4" style="font-size:10px">F</tspan><tspan dy="-4">​</tspan></text>
+  <text x="600.0" y="241.0" class="solid-8-phonon-attraction-tred solid-8-phonon-attraction-halo" style="font-size:14px" text-anchor="middle">전자 1</text>
   <circle cx="150.0" cy="185.0" r="8.0" class="solid-8-phonon-attraction-fblue" style="stroke:none"/>
   <line x1="162.0" y1="185.0" x2="194.0" y2="185.0" class="solid-8-phonon-attraction-sblue" style="stroke-width:2.2"/>
   <polygon points="202.0,185.0 193.0,189.2 193.0,180.8" class="solid-8-phonon-attraction-fblue"/>
-  <text x="150.0" y="211.0" class="solid-8-phonon-attraction-tblue solid-8-phonon-attraction-halo" style="font-size:14px" text-anchor="middle">전자 2</text>
-  <text x="180.0" y="173.0" class="solid-8-phonon-attraction-tblue solid-8-phonon-attraction-halo" style="font-size:13px" text-anchor="middle">끌림</text>
-  <line x1="375.0" y1="300.0" x2="594.0" y2="300.0" class="solid-8-phonon-attraction-sink" style="stroke-width:1.2"/>
-  <polygon points="600.0,300.0 593.0,303.2 593.0,296.8" class="solid-8-phonon-attraction-fink"/>
-  <line x1="375.0" y1="300.0" x2="156.0" y2="300.0" class="solid-8-phonon-attraction-sink" style="stroke-width:1.2"/>
-  <polygon points="150.0,300.0 157.0,296.8 157.0,303.2" class="solid-8-phonon-attraction-fink"/>
-  <text x="375.0" y="318.0" class="solid-8-phonon-attraction-tink" style="font-size:14px" text-anchor="middle">약 100 nm</text>
+  <text x="150.0" y="241.0" class="solid-8-phonon-attraction-tblue solid-8-phonon-attraction-halo" style="font-size:14px" text-anchor="middle">전자 2</text>
+  <text x="208.0" y="190.0" class="solid-8-phonon-attraction-tblue solid-8-phonon-attraction-halo" style="font-size:13px" text-anchor="start">끌림</text>
+  <line x1="375.0" y1="284.0" x2="594.0" y2="284.0" class="solid-8-phonon-attraction-sink" style="stroke-width:1.2"/>
+  <polygon points="600.0,284.0 593.0,287.2 593.0,280.8" class="solid-8-phonon-attraction-fink"/>
+  <line x1="375.0" y1="284.0" x2="156.0" y2="284.0" class="solid-8-phonon-attraction-sink" style="stroke-width:1.2"/>
+  <polygon points="150.0,284.0 157.0,280.8 157.0,287.2" class="solid-8-phonon-attraction-fink"/>
+  <text x="330.0" y="304.0" class="solid-8-phonon-attraction-tink" style="font-size:14px" text-anchor="middle">약 100 nm</text>
   <text x="330.0" y="80.0" class="solid-8-phonon-attraction-tred" style="font-size:14px" text-anchor="middle">양전하 자국(이온이 안쪽으로 모인 곳)</text>
-  <text x="360.0" y="28.0" class="solid-8-phonon-attraction-tink" style="font-size:14px" text-anchor="middle">이온 반응 시간 ~ 2π/ω_D ≈ 10⁻¹³ s, 그동안 전자 1 이 간 거리 ~ v_F × 10⁻¹³ s ≈ 100 nm</text>
+  <text x="360.0" y="28.0" class="solid-8-phonon-attraction-tink" style="font-size:14px" text-anchor="middle">이온 반응 시간 ~ 2π/ω<tspan dy="4" style="font-size:10px">D</tspan><tspan dy="-4">​</tspan> ≈ 10⁻¹³ s, 그동안 전자 1 이 간 거리 ~ v<tspan dy="4" style="font-size:10px">F</tspan><tspan dy="-4">​</tspan> × 10⁻¹³ s ≈ 100 nm</text>
   <text x="360.0" y="50.0" class="solid-8-phonon-attraction-tmuted" style="font-size:13px" text-anchor="middle">→ 두 전자는 멀리 떨어진 채(차폐된 쿨롱 척력을 피해) 인력만 느낀다</text>
   <rect x="470.0" y="290.0" width="240.0" height="84.0" rx="6" class="solid-8-phonon-attraction-fpaper" style="stroke:var(--fig-line);stroke-width:1"/>
-  <text x="476.0" y="306.0" class="solid-8-phonon-attraction-tink solid-8-phonon-attraction-b" style="font-size:13px" text-anchor="start">포논 교환</text>
+  <text x="590.0" y="305.0" class="solid-8-phonon-attraction-tink solid-8-phonon-attraction-b" style="font-size:13px" text-anchor="middle">포논 교환</text>
   <line x1="540.0" y1="368.0" x2="540.0" y2="312.0" class="solid-8-phonon-attraction-sink" style="stroke-width:1.6"/>
   <line x1="640.0" y1="368.0" x2="640.0" y2="312.0" class="solid-8-phonon-attraction-sink" style="stroke-width:1.6"/>
   <line x1="540.0" y1="352.0" x2="540.0" y2="348.0" class="solid-8-phonon-attraction-sink" style="stroke-width:1.6"/>
@@ -158,6 +159,6 @@
   <text x="590.0" y="334.0" class="solid-8-phonon-attraction-tgreen" style="font-size:12px" text-anchor="middle">포논</text>
   <text x="536.0" y="368.0" class="solid-8-phonon-attraction-tink" style="font-size:13px" text-anchor="end">k↑</text>
   <text x="644.0" y="368.0" class="solid-8-phonon-attraction-tink" style="font-size:13px" text-anchor="start">−k↓</text>
-  <text x="536.0" y="318.0" class="solid-8-phonon-attraction-tink" style="font-size:13px" text-anchor="end">k′↑</text>
-  <text x="644.0" y="318.0" class="solid-8-phonon-attraction-tink" style="font-size:13px" text-anchor="start">−k′↓</text>
+  <text x="536.0" y="324.0" class="solid-8-phonon-attraction-tink" style="font-size:13px" text-anchor="end">k′↑</text>
+  <text x="644.0" y="324.0" class="solid-8-phonon-attraction-tink" style="font-size:13px" text-anchor="start">−k′↓</text>
 </svg>

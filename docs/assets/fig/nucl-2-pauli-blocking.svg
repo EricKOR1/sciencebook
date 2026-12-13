@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 410" role="img" aria-labelledby="t-nucl-2-pauli-blocking d-nucl-2-pauli-blocking">
+  <title id="t-nucl-2-pauli-blocking">그림 핵·입자물리학 2-4 파수 공간에서 배타 원리가 충돌을 막는 모습</title>
+  <desc id="d-nucl-2-pauli-blocking">반지름 k_F 인 원은 페르미 구의 단면이다. 왼쪽: 페르미 면 가까이 있는 두 핵자 k₁, k₂ 가 부딪치면 운동량과 에너지 보존으로 갈 수 있는 k₁′, k₂′ 가 원 안의 이미 찬 상태에 떨어져 충돌이 금지된다. 오른쪽: 페르미 면보다 높은 에너지의 핵자가 부딪쳐 k₁′, k₂′ 가 모두 원 밖으로 나가는 경우만 허용되며, 그 위상 공간은 (ε − ε_F)² 에 비례한다. 평행사변형 점선은 k₁ + k₂ = k₁′ + k₂′ 이다.</desc>
+  <style>
+    .nucl-2-pauli-blocking-sink{fill:none;stroke:var(--fig-ink)}
+    .nucl-2-pauli-blocking-fink{fill:var(--fig-ink);stroke:none}
+    .nucl-2-pauli-blocking-tink{fill:var(--fig-ink)}
+    .nucl-2-pauli-blocking-smuted{fill:none;stroke:var(--fig-muted)}
+    .nucl-2-pauli-blocking-fmuted{fill:var(--fig-muted);stroke:none}
+    .nucl-2-pauli-blocking-tmuted{fill:var(--fig-muted)}
+    .nucl-2-pauli-blocking-sline{fill:none;stroke:var(--fig-line)}
+    .nucl-2-pauli-blocking-fline{fill:var(--fig-line);stroke:none}
+    .nucl-2-pauli-blocking-tline{fill:var(--fig-line)}
+    .nucl-2-pauli-blocking-sblue{fill:none;stroke:var(--fig-blue)}
+    .nucl-2-pauli-blocking-fblue{fill:var(--fig-blue);stroke:none}
+    .nucl-2-pauli-blocking-tblue{fill:var(--fig-blue)}
+    .nucl-2-pauli-blocking-sred{fill:none;stroke:var(--fig-red)}
+    .nucl-2-pauli-blocking-fred{fill:var(--fig-red);stroke:none}
+    .nucl-2-pauli-blocking-tred{fill:var(--fig-red)}
+    .nucl-2-pauli-blocking-sgreen{fill:none;stroke:var(--fig-green)}
+    .nucl-2-pauli-blocking-fgreen{fill:var(--fig-green);stroke:none}
+    .nucl-2-pauli-blocking-tgreen{fill:var(--fig-green)}
+    .nucl-2-pauli-blocking-samber{fill:none;stroke:var(--fig-amber)}
+    .nucl-2-pauli-blocking-famber{fill:var(--fig-amber);stroke:none}
+    .nucl-2-pauli-blocking-tamber{fill:var(--fig-amber)}
+    .nucl-2-pauli-blocking-sviolet{fill:none;stroke:var(--fig-violet)}
+    .nucl-2-pauli-blocking-fviolet{fill:var(--fig-violet);stroke:none}
+    .nucl-2-pauli-blocking-tviolet{fill:var(--fig-violet)}
+    .nucl-2-pauli-blocking-steal{fill:none;stroke:var(--fig-teal)}
+    .nucl-2-pauli-blocking-fteal{fill:var(--fig-teal);stroke:none}
+    .nucl-2-pauli-blocking-tteal{fill:var(--fig-teal)}
+    .nucl-2-pauli-blocking-saccent{fill:none;stroke:var(--fig-accent)}
+    .nucl-2-pauli-blocking-faccent{fill:var(--fig-accent);stroke:none}
+    .nucl-2-pauli-blocking-taccent{fill:var(--fig-accent)}
+    .nucl-2-pauli-blocking-spaper{fill:none;stroke:var(--fig-paper)}
+    .nucl-2-pauli-blocking-fpaper{fill:var(--fig-paper);stroke:none}
+    .nucl-2-pauli-blocking-tpaper{fill:var(--fig-paper)}
+    .nucl-2-pauli-blocking-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .nucl-2-pauli-blocking-fsred{fill:var(--fig-soft-red);stroke:none}
+    .nucl-2-pauli-blocking-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .nucl-2-pauli-blocking-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .nucl-2-pauli-blocking-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .nucl-2-pauli-blocking-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .nucl-2-pauli-blocking-fpaper{fill:var(--fig-paper)}
+    .nucl-2-pauli-blocking-fpanel{fill:var(--fig-panel)}
+    .nucl-2-pauli-blocking-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .nucl-2-pauli-blocking-it{font-style:italic}
+    .nucl-2-pauli-blocking-b{font-weight:600}
+  </style>
+  <circle cx="190.0" cy="215.0" r="115.0" class="nucl-2-pauli-blocking-fsblue" style="stroke:var(--fig-blue);stroke-width:1.8"/>
+  <text x="272.8" y="319.8" class="nucl-2-pauli-blocking-tblue" style="font-size:15px" text-anchor="start"><tspan style="font-style:italic">k</tspan><tspan dy="4" style="font-size:11px">F</tspan><tspan dy="-4">​</tspan></text>
+  <text x="190.0" y="30.0" class="nucl-2-pauli-blocking-tred nucl-2-pauli-blocking-b" style="font-size:16px" text-anchor="middle">금지 — 갈 곳이 이미 차 있다</text>
+  <circle cx="190.0" cy="215.0" r="2.5" class="nucl-2-pauli-blocking-fink" style="stroke:none"/>
+  <text x="184.0" y="231.0" class="nucl-2-pauli-blocking-tink" style="font-size:14px" text-anchor="end">0</text>
+  <line x1="279.1" y1="172.0" x2="188.2" y2="186.5" class="nucl-2-pauli-blocking-smuted" style="stroke-width:1;stroke-dasharray:4 3"/>
+  <line x1="99.2" y1="229.5" x2="188.2" y2="186.5" class="nucl-2-pauli-blocking-smuted" style="stroke-width:1;stroke-dasharray:4 3"/>
+  <line x1="99.8" y1="170.0" x2="188.2" y2="186.5" class="nucl-2-pauli-blocking-smuted" style="stroke-width:1;stroke-dasharray:4 3"/>
+  <line x1="278.4" y1="231.5" x2="188.2" y2="186.5" class="nucl-2-pauli-blocking-smuted" style="stroke-width:1;stroke-dasharray:4 3"/>
+  <circle cx="188.2" cy="186.5" r="2.5" class="nucl-2-pauli-blocking-fmuted" style="stroke:none"/>
+  <line x1="190.0" y1="215.0" x2="271.9" y2="175.5" class="nucl-2-pauli-blocking-sink" style="stroke-width:1.8"/>
+  <polygon points="279.1,172.0 272.7,179.5 269.2,172.3" class="nucl-2-pauli-blocking-fink"/>
+  <line x1="190.0" y1="215.0" x2="107.1" y2="228.3" class="nucl-2-pauli-blocking-sink" style="stroke-width:1.8"/>
+  <polygon points="99.2,229.5 107.4,224.1 108.7,232.0" class="nucl-2-pauli-blocking-fink"/>
+  <line x1="190.0" y1="215.0" x2="107.0" y2="173.5" class="nucl-2-pauli-blocking-sred" style="stroke-width:1.8;stroke-dasharray:5 3"/>
+  <polygon points="99.8,170.0 109.7,170.4 106.1,177.6" class="nucl-2-pauli-blocking-fred"/>
+  <line x1="92.8" y1="163.0" x2="106.8" y2="177.0" class="nucl-2-pauli-blocking-sred" style="stroke-width:2.4"/>
+  <line x1="92.8" y1="177.0" x2="106.8" y2="163.0" class="nucl-2-pauli-blocking-sred" style="stroke-width:2.4"/>
+  <line x1="190.0" y1="215.0" x2="270.5" y2="230.1" class="nucl-2-pauli-blocking-sred" style="stroke-width:1.8;stroke-dasharray:5 3"/>
+  <polygon points="278.4,231.5 268.8,233.8 270.3,225.9" class="nucl-2-pauli-blocking-fred"/>
+  <line x1="271.4" y1="224.5" x2="285.4" y2="238.5" class="nucl-2-pauli-blocking-sred" style="stroke-width:2.4"/>
+  <line x1="271.4" y1="238.5" x2="285.4" y2="224.5" class="nucl-2-pauli-blocking-sred" style="stroke-width:2.4"/>
+  <text x="287.1" y="176.0" class="nucl-2-pauli-blocking-tink nucl-2-pauli-blocking-halo" style="font-size:15px" text-anchor="start"><tspan style="font-weight:700">k</tspan><tspan dy="4" style="font-size:11px">1</tspan><tspan dy="-4">​</tspan></text>
+  <text x="89.2" y="233.5" class="nucl-2-pauli-blocking-tink nucl-2-pauli-blocking-halo" style="font-size:15px" text-anchor="end"><tspan style="font-weight:700">k</tspan><tspan dy="4" style="font-size:11px">2</tspan><tspan dy="-4">​</tspan></text>
+  <text x="111.8" y="184.0" class="nucl-2-pauli-blocking-tred nucl-2-pauli-blocking-halo" style="font-size:15px" text-anchor="start"><tspan style="font-weight:700">k</tspan><tspan dy="4" style="font-size:11px">1</tspan><tspan dy="-4">​</tspan>′</text>
+  <text x="266.4" y="249.5" class="nucl-2-pauli-blocking-tred nucl-2-pauli-blocking-halo" style="font-size:15px" text-anchor="end"><tspan style="font-weight:700">k</tspan><tspan dy="4" style="font-size:11px">2</tspan><tspan dy="-4">​</tspan>′</text>
+  <circle cx="530.0" cy="215.0" r="115.0" class="nucl-2-pauli-blocking-fsblue" style="stroke:var(--fig-blue);stroke-width:1.8"/>
+  <text x="612.8" y="319.8" class="nucl-2-pauli-blocking-tblue" style="font-size:15px" text-anchor="start"><tspan style="font-style:italic">k</tspan><tspan dy="4" style="font-size:11px">F</tspan><tspan dy="-4">​</tspan></text>
+  <text x="530.0" y="30.0" class="nucl-2-pauli-blocking-tgreen nucl-2-pauli-blocking-b" style="font-size:16px" text-anchor="middle">허용 — 원 밖의 빈 상태로</text>
+  <circle cx="530.0" cy="215.0" r="2.5" class="nucl-2-pauli-blocking-fink" style="stroke:none"/>
+  <text x="524.0" y="231.0" class="nucl-2-pauli-blocking-tink" style="font-size:14px" text-anchor="end">0</text>
+  <line x1="668.3" y1="164.5" x2="627.8" y2="63.0" class="nucl-2-pauli-blocking-smuted" style="stroke-width:1;stroke-dasharray:4 3"/>
+  <line x1="489.6" y1="113.5" x2="627.8" y2="63.0" class="nucl-2-pauli-blocking-smuted" style="stroke-width:1;stroke-dasharray:4 3"/>
+  <line x1="656.9" y1="189.6" x2="627.8" y2="63.0" class="nucl-2-pauli-blocking-smuted" style="stroke-width:1;stroke-dasharray:4 3"/>
+  <line x1="500.9" y1="88.5" x2="627.8" y2="63.0" class="nucl-2-pauli-blocking-smuted" style="stroke-width:1;stroke-dasharray:4 3"/>
+  <circle cx="627.8" cy="63.0" r="2.5" class="nucl-2-pauli-blocking-fmuted" style="stroke:none"/>
+  <text x="633.8" y="57.0" class="nucl-2-pauli-blocking-tmuted" style="font-size:14px" text-anchor="start"><tspan style="font-weight:700">k</tspan><tspan dy="4" style="font-size:10px">1</tspan><tspan dy="-4">​</tspan> + <tspan style="font-weight:700">k</tspan><tspan dy="4" style="font-size:10px">2</tspan><tspan dy="-4">​</tspan></text>
+  <line x1="530.0" y1="215.0" x2="660.8" y2="167.3" class="nucl-2-pauli-blocking-sink" style="stroke-width:1.8"/>
+  <polygon points="668.3,164.5 661.2,171.4 658.4,163.9" class="nucl-2-pauli-blocking-fink"/>
+  <line x1="530.0" y1="215.0" x2="492.5" y2="120.9" class="nucl-2-pauli-blocking-sink" style="stroke-width:1.8"/>
+  <polygon points="489.6,113.5 496.6,120.4 489.2,123.4" class="nucl-2-pauli-blocking-fink"/>
+  <line x1="530.0" y1="215.0" x2="649.0" y2="191.1" class="nucl-2-pauli-blocking-sgreen" style="stroke-width:1.8;stroke-dasharray:5 3"/>
+  <polygon points="656.9,189.6 648.8,195.3 647.3,187.4" class="nucl-2-pauli-blocking-fgreen"/>
+  <line x1="530.0" y1="215.0" x2="502.7" y2="96.3" class="nucl-2-pauli-blocking-sgreen" style="stroke-width:1.8;stroke-dasharray:5 3"/>
+  <polygon points="500.9,88.5 506.9,96.3 499.1,98.1" class="nucl-2-pauli-blocking-fgreen"/>
+  <text x="676.3" y="168.5" class="nucl-2-pauli-blocking-tink nucl-2-pauli-blocking-halo" style="font-size:15px" text-anchor="start"><tspan style="font-weight:700">k</tspan><tspan dy="4" style="font-size:11px">1</tspan><tspan dy="-4">​</tspan></text>
+  <text x="479.6" y="131.5" class="nucl-2-pauli-blocking-tink nucl-2-pauli-blocking-halo" style="font-size:15px" text-anchor="end"><tspan style="font-weight:700">k</tspan><tspan dy="4" style="font-size:11px">2</tspan><tspan dy="-4">​</tspan></text>
+  <text x="666.9" y="193.6" class="nucl-2-pauli-blocking-tgreen nucl-2-pauli-blocking-halo" style="font-size:15px" text-anchor="start"><tspan style="font-weight:700">k</tspan><tspan dy="4" style="font-size:11px">1</tspan><tspan dy="-4">​</tspan>′</text>
+  <text x="492.9" y="80.5" class="nucl-2-pauli-blocking-tgreen nucl-2-pauli-blocking-halo" style="font-size:15px" text-anchor="end"><tspan style="font-weight:700">k</tspan><tspan dy="4" style="font-size:11px">2</tspan><tspan dy="-4">​</tspan>′</text>
+  <text x="530.0" y="386.0" class="nucl-2-pauli-blocking-tgreen" style="font-size:15px" text-anchor="middle">위상 공간 ∝ (ε − ε<tspan dy="4" style="font-size:11px">F</tspan><tspan dy="-4">​</tspan>)²</text>
+  <text x="190.0" y="386.0" class="nucl-2-pauli-blocking-tred" style="font-size:15px" text-anchor="middle">페르미 면 근처 핵자: 충돌 금지</text>
+</svg>

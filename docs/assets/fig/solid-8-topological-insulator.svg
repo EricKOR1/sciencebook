@@ -42,6 +42,7 @@
     .solid-8-topological-insulator-fsviolet{fill:var(--fig-soft-violet);stroke:none}
     .solid-8-topological-insulator-fsteal{fill:var(--fig-soft-teal);stroke:none}
     .solid-8-topological-insulator-fpaper{fill:var(--fig-paper)}
+    .solid-8-topological-insulator-fnone{fill:none}
     .solid-8-topological-insulator-fpanel{fill:var(--fig-panel)}
     .solid-8-topological-insulator-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
     .solid-8-topological-insulator-it{font-style:italic}
@@ -121,8 +122,8 @@
   <text x="500.0" y="371.0" class="solid-8-topological-insulator-tmuted" style="font-size:12px" text-anchor="middle">(E &gt; 0)</text>
   <line x1="550.0" y1="365.0" x2="650.0" y2="365.0" class="solid-8-topological-insulator-smuted" style="stroke-width:0.8"/>
   <line x1="600.0" y1="319.0" x2="600.0" y2="411.0" class="solid-8-topological-insulator-smuted" style="stroke-width:0.8"/>
-  <text x="652.0" y="369.0" class="solid-8-topological-insulator-tink solid-8-topological-insulator-it" style="font-size:12px" text-anchor="start">k_x</text>
-  <text x="604.0" y="319.0" class="solid-8-topological-insulator-tink solid-8-topological-insulator-it" style="font-size:12px" text-anchor="start">k_y</text>
+  <text x="652.0" y="369.0" class="solid-8-topological-insulator-tink solid-8-topological-insulator-it" style="font-size:12px" text-anchor="start">k<tspan dy="4" style="font-size:8px">x</tspan><tspan dy="-4">​</tspan></text>
+  <text x="604.0" y="319.0" class="solid-8-topological-insulator-tink solid-8-topological-insulator-it" style="font-size:12px" text-anchor="start">k<tspan dy="4" style="font-size:8px">y</tspan><tspan dy="-4">​</tspan></text>
   <circle cx="600.0" cy="365.0" r="34.0" class="solid-8-topological-insulator-fpaper" style="stroke:var(--fig-violet);stroke-width:1.4"/>
   <line x1="634.0" y1="372.0" x2="634.0" y2="363.0" class="solid-8-topological-insulator-sviolet" style="stroke-width:1.6"/>
   <polygon points="634.0,358.0 637.0,364.0 631.0,364.0" class="solid-8-topological-insulator-fviolet"/>
