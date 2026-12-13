@@ -69,7 +69,7 @@
       S.t = mk({ id: 'mj-solar-cell-iv-t', label: '전지 온도 T (K)', min: 250, max: 400, step: 1, value: 300, format: function (v) { return v.toFixed(0); } }, 'T');
       S.et = mk({ id: 'mj-solar-cell-iv-eta', label: '이상 인자 η', min: 1, max: 2, step: 0.01, value: 1, format: function (v) { return v.toFixed(2); } }, 'eta');
       S.rs = mk({ id: 'mj-solar-cell-iv-rs', label: '직렬 저항 R_s (Ω·cm²)', min: 0, max: 2, step: 0.05, value: 0, format: function (v) { return v.toFixed(2); } }, 'Rs');
-      var rA = api.readout('J_sc (mA/cm²) / V_oc (V)'), rB = api.readout('최대 전력점 V_m (V), J_m (mA/cm²)'), rC = api.readout('채움 인자 FF / 효율 η'), rD = api.readout('J_L 과 J_s');
+      var rA = api.readout('J_sc (mA/cm²) / V_oc (V)'), rB = api.readout('최대 전력점 V_m (V), J_m (mA/cm²)'), rC = api.readout('채움 인자 FF / 효율'), rD = api.readout('J_L 과 J_s');
 
       function axes(T, R, xr, yr, xt, yt, xl, yl) {
         function X(v) { return R.x + (v - xr[0]) / (xr[1] - xr[0]) * R.w; } function Y(v) { return R.y + R.h - (v - yr[0]) / (yr[1] - yr[0]) * R.h; }
