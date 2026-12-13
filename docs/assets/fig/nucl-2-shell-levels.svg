@@ -1,0 +1,290 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 1120" class="fig-small" role="img" aria-labelledby="t-nucl-2-shell-levels d-nucl-2-shell-levels">
+  <title id="t-nucl-2-shell-levels">그림 핵·입자물리학 2-6 껍질 모형의 준위 — 조화 진동자, 우즈–색슨, 스핀–궤도 결합</title>
+  <desc id="d-nucl-2-shell-levels">세로는 에너지(눈금 없는 모식)이다. 왼쪽 단은 3차원 조화 진동자의 껍질 𝒩 = 0~6 과 껍질마다의 자리 수 (𝒩 + 1)(𝒩 + 2), 누적 2, 8, 20, 40, 70, 112, 168 이다. 가운데 단은 우즈–색슨 퍼텐셜에서 같은 껍질 안의 l 이 갈라진 준위로, l 이 클수록 낮다. 오른쪽 단은 스핀–궤도 결합으로 각 준위가 j = l ± ½ 로 갈라진 것으로 j = l + ½ 이 아래이고 갈라짐은 2l + 1 에 비례한다. 오른쪽 끝에 준위 이름, 자리 수 2j + 1, 누적 수를 적었고 큰 틈마다 마법수 2, 8, 20, 28, 50, 82, 126 을 동그라미로 표시했다. 붉은 준위 1f7/2, 1g9/2, 1h11/2, 1i13/2 는 아래 껍질 무리로 내려온 침입 준위이다.</desc>
+  <style>
+    .nucl-2-shell-levels-sink{fill:none;stroke:var(--fig-ink)}
+    .nucl-2-shell-levels-fink{fill:var(--fig-ink);stroke:none}
+    .nucl-2-shell-levels-tink{fill:var(--fig-ink)}
+    .nucl-2-shell-levels-smuted{fill:none;stroke:var(--fig-muted)}
+    .nucl-2-shell-levels-fmuted{fill:var(--fig-muted);stroke:none}
+    .nucl-2-shell-levels-tmuted{fill:var(--fig-muted)}
+    .nucl-2-shell-levels-sline{fill:none;stroke:var(--fig-line)}
+    .nucl-2-shell-levels-fline{fill:var(--fig-line);stroke:none}
+    .nucl-2-shell-levels-tline{fill:var(--fig-line)}
+    .nucl-2-shell-levels-sblue{fill:none;stroke:var(--fig-blue)}
+    .nucl-2-shell-levels-fblue{fill:var(--fig-blue);stroke:none}
+    .nucl-2-shell-levels-tblue{fill:var(--fig-blue)}
+    .nucl-2-shell-levels-sred{fill:none;stroke:var(--fig-red)}
+    .nucl-2-shell-levels-fred{fill:var(--fig-red);stroke:none}
+    .nucl-2-shell-levels-tred{fill:var(--fig-red)}
+    .nucl-2-shell-levels-sgreen{fill:none;stroke:var(--fig-green)}
+    .nucl-2-shell-levels-fgreen{fill:var(--fig-green);stroke:none}
+    .nucl-2-shell-levels-tgreen{fill:var(--fig-green)}
+    .nucl-2-shell-levels-samber{fill:none;stroke:var(--fig-amber)}
+    .nucl-2-shell-levels-famber{fill:var(--fig-amber);stroke:none}
+    .nucl-2-shell-levels-tamber{fill:var(--fig-amber)}
+    .nucl-2-shell-levels-sviolet{fill:none;stroke:var(--fig-violet)}
+    .nucl-2-shell-levels-fviolet{fill:var(--fig-violet);stroke:none}
+    .nucl-2-shell-levels-tviolet{fill:var(--fig-violet)}
+    .nucl-2-shell-levels-steal{fill:none;stroke:var(--fig-teal)}
+    .nucl-2-shell-levels-fteal{fill:var(--fig-teal);stroke:none}
+    .nucl-2-shell-levels-tteal{fill:var(--fig-teal)}
+    .nucl-2-shell-levels-saccent{fill:none;stroke:var(--fig-accent)}
+    .nucl-2-shell-levels-faccent{fill:var(--fig-accent);stroke:none}
+    .nucl-2-shell-levels-taccent{fill:var(--fig-accent)}
+    .nucl-2-shell-levels-spaper{fill:none;stroke:var(--fig-paper)}
+    .nucl-2-shell-levels-fpaper{fill:var(--fig-paper);stroke:none}
+    .nucl-2-shell-levels-tpaper{fill:var(--fig-paper)}
+    .nucl-2-shell-levels-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .nucl-2-shell-levels-fsred{fill:var(--fig-soft-red);stroke:none}
+    .nucl-2-shell-levels-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .nucl-2-shell-levels-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .nucl-2-shell-levels-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .nucl-2-shell-levels-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .nucl-2-shell-levels-fpaper{fill:var(--fig-paper)}
+    .nucl-2-shell-levels-fpanel{fill:var(--fig-panel)}
+    .nucl-2-shell-levels-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .nucl-2-shell-levels-it{font-style:italic}
+    .nucl-2-shell-levels-b{font-weight:600}
+  </style>
+  <text x="52.0" y="30.0" class="nucl-2-shell-levels-tink nucl-2-shell-levels-b" style="font-size:14px" text-anchor="middle">조화 진동자</text>
+  <text x="162.0" y="30.0" class="nucl-2-shell-levels-tink nucl-2-shell-levels-b" style="font-size:14px" text-anchor="middle">우즈–색슨</text>
+  <text x="262.0" y="30.0" class="nucl-2-shell-levels-tink nucl-2-shell-levels-b" style="font-size:14px" text-anchor="middle">+ 스핀–궤도</text>
+  <text x="300.0" y="58.0" class="nucl-2-shell-levels-tmuted" style="font-size:13px" text-anchor="start">준위</text>
+  <text x="404.0" y="58.0" class="nucl-2-shell-levels-tmuted" style="font-size:13px" text-anchor="end">2<tspan style="font-style:italic">j</tspan> + 1</text>
+  <text x="452.0" y="58.0" class="nucl-2-shell-levels-tmuted" style="font-size:13px" text-anchor="end">누적</text>
+  <line x1="8.0" y1="66.0" x2="472.0" y2="66.0" class="nucl-2-shell-levels-sline" style="stroke-width:1"/>
+  <line x1="12.0" y1="971.1" x2="92.0" y2="971.1" class="nucl-2-shell-levels-sink" style="stroke-width:2.2"/>
+  <text x="14.0" y="965.1" class="nucl-2-shell-levels-tink" style="font-size:13px" text-anchor="start">𝒩 = 0</text>
+  <text x="90.0" y="965.1" class="nucl-2-shell-levels-tmuted" style="font-size:13px" text-anchor="end">2</text>
+  <text x="14.0" y="987.1" class="nucl-2-shell-levels-tblue nucl-2-shell-levels-b" style="font-size:13px" text-anchor="start">누적 2</text>
+  <line x1="12.0" y1="853.1" x2="92.0" y2="853.1" class="nucl-2-shell-levels-sink" style="stroke-width:2.2"/>
+  <text x="14.0" y="847.1" class="nucl-2-shell-levels-tink" style="font-size:13px" text-anchor="start">𝒩 = 1</text>
+  <text x="90.0" y="847.1" class="nucl-2-shell-levels-tmuted" style="font-size:13px" text-anchor="end">6</text>
+  <text x="14.0" y="869.1" class="nucl-2-shell-levels-tblue nucl-2-shell-levels-b" style="font-size:13px" text-anchor="start">누적 8</text>
+  <line x1="12.0" y1="735.1" x2="92.0" y2="735.1" class="nucl-2-shell-levels-sink" style="stroke-width:2.2"/>
+  <text x="14.0" y="729.1" class="nucl-2-shell-levels-tink" style="font-size:13px" text-anchor="start">𝒩 = 2</text>
+  <text x="90.0" y="729.1" class="nucl-2-shell-levels-tmuted" style="font-size:13px" text-anchor="end">12</text>
+  <text x="14.0" y="751.1" class="nucl-2-shell-levels-tblue nucl-2-shell-levels-b" style="font-size:13px" text-anchor="start">누적 20</text>
+  <line x1="12.0" y1="617.1" x2="92.0" y2="617.1" class="nucl-2-shell-levels-sink" style="stroke-width:2.2"/>
+  <text x="14.0" y="611.1" class="nucl-2-shell-levels-tink" style="font-size:13px" text-anchor="start">𝒩 = 3</text>
+  <text x="90.0" y="611.1" class="nucl-2-shell-levels-tmuted" style="font-size:13px" text-anchor="end">20</text>
+  <text x="14.0" y="633.1" class="nucl-2-shell-levels-tmuted" style="font-size:13px" text-anchor="start">누적 40</text>
+  <line x1="12.0" y1="499.1" x2="92.0" y2="499.1" class="nucl-2-shell-levels-sink" style="stroke-width:2.2"/>
+  <text x="14.0" y="493.1" class="nucl-2-shell-levels-tink" style="font-size:13px" text-anchor="start">𝒩 = 4</text>
+  <text x="90.0" y="493.1" class="nucl-2-shell-levels-tmuted" style="font-size:13px" text-anchor="end">30</text>
+  <text x="14.0" y="515.1" class="nucl-2-shell-levels-tmuted" style="font-size:13px" text-anchor="start">누적 70</text>
+  <line x1="12.0" y1="381.1" x2="92.0" y2="381.1" class="nucl-2-shell-levels-sink" style="stroke-width:2.2"/>
+  <text x="14.0" y="375.1" class="nucl-2-shell-levels-tink" style="font-size:13px" text-anchor="start">𝒩 = 5</text>
+  <text x="90.0" y="375.1" class="nucl-2-shell-levels-tmuted" style="font-size:13px" text-anchor="end">42</text>
+  <text x="14.0" y="397.1" class="nucl-2-shell-levels-tmuted" style="font-size:13px" text-anchor="start">누적 112</text>
+  <line x1="12.0" y1="263.1" x2="92.0" y2="263.1" class="nucl-2-shell-levels-sink" style="stroke-width:2.2"/>
+  <text x="14.0" y="257.1" class="nucl-2-shell-levels-tink" style="font-size:13px" text-anchor="start">𝒩 = 6</text>
+  <text x="90.0" y="257.1" class="nucl-2-shell-levels-tmuted" style="font-size:13px" text-anchor="end">56</text>
+  <text x="14.0" y="279.1" class="nucl-2-shell-levels-tmuted" style="font-size:13px" text-anchor="start">누적 168</text>
+  <line x1="92.0" y1="971.1" x2="132.0" y2="971.1" class="nucl-2-shell-levels-smuted" style="stroke-width:0.8"/>
+  <line x1="132.0" y1="971.1" x2="192.0" y2="971.1" class="nucl-2-shell-levels-sink" style="stroke-width:2.0"/>
+  <text x="134.0" y="967.1" class="nucl-2-shell-levels-tink" style="font-size:13px" text-anchor="start">1<tspan style="font-style:italic">s</tspan></text>
+  <line x1="92.0" y1="853.1" x2="132.0" y2="853.1" class="nucl-2-shell-levels-smuted" style="stroke-width:0.8"/>
+  <line x1="132.0" y1="853.1" x2="192.0" y2="853.1" class="nucl-2-shell-levels-sink" style="stroke-width:2.0"/>
+  <text x="134.0" y="849.1" class="nucl-2-shell-levels-tink" style="font-size:13px" text-anchor="start">1<tspan style="font-style:italic">p</tspan></text>
+  <line x1="92.0" y1="735.1" x2="132.0" y2="746.9" class="nucl-2-shell-levels-smuted" style="stroke-width:0.8"/>
+  <line x1="132.0" y1="746.9" x2="192.0" y2="746.9" class="nucl-2-shell-levels-sink" style="stroke-width:2.0"/>
+  <text x="134.0" y="760.9" class="nucl-2-shell-levels-tink" style="font-size:13px" text-anchor="start">1<tspan style="font-style:italic">d</tspan></text>
+  <line x1="92.0" y1="735.1" x2="132.0" y2="732.7" class="nucl-2-shell-levels-smuted" style="stroke-width:0.8"/>
+  <line x1="132.0" y1="732.7" x2="192.0" y2="732.7" class="nucl-2-shell-levels-sink" style="stroke-width:2.0"/>
+  <text x="134.0" y="728.7" class="nucl-2-shell-levels-tink" style="font-size:13px" text-anchor="start">2<tspan style="font-style:italic">s</tspan></text>
+  <line x1="92.0" y1="617.1" x2="132.0" y2="633.6" class="nucl-2-shell-levels-smuted" style="stroke-width:0.8"/>
+  <line x1="132.0" y1="633.6" x2="192.0" y2="633.6" class="nucl-2-shell-levels-sred" style="stroke-width:2.0"/>
+  <text x="134.0" y="629.6" class="nucl-2-shell-levels-tred" style="font-size:13px" text-anchor="start">1<tspan style="font-style:italic">f</tspan></text>
+  <line x1="92.0" y1="617.1" x2="132.0" y2="597.0" class="nucl-2-shell-levels-smuted" style="stroke-width:0.8"/>
+  <line x1="132.0" y1="597.0" x2="192.0" y2="597.0" class="nucl-2-shell-levels-sink" style="stroke-width:2.0"/>
+  <text x="134.0" y="593.0" class="nucl-2-shell-levels-tink" style="font-size:13px" text-anchor="start">2<tspan style="font-style:italic">p</tspan></text>
+  <line x1="92.0" y1="499.1" x2="132.0" y2="510.9" class="nucl-2-shell-levels-smuted" style="stroke-width:0.8"/>
+  <line x1="132.0" y1="510.9" x2="192.0" y2="510.9" class="nucl-2-shell-levels-sred" style="stroke-width:2.0"/>
+  <text x="134.0" y="506.9" class="nucl-2-shell-levels-tred" style="font-size:13px" text-anchor="start">1<tspan style="font-style:italic">g</tspan></text>
+  <line x1="92.0" y1="499.1" x2="132.0" y2="440.1" class="nucl-2-shell-levels-smuted" style="stroke-width:0.8"/>
+  <line x1="132.0" y1="440.1" x2="192.0" y2="440.1" class="nucl-2-shell-levels-sink" style="stroke-width:2.0"/>
+  <text x="134.0" y="436.1" class="nucl-2-shell-levels-tink" style="font-size:13px" text-anchor="start">2<tspan style="font-style:italic">d</tspan></text>
+  <line x1="92.0" y1="499.1" x2="132.0" y2="404.7" class="nucl-2-shell-levels-smuted" style="stroke-width:0.8"/>
+  <line x1="132.0" y1="404.7" x2="192.0" y2="404.7" class="nucl-2-shell-levels-sink" style="stroke-width:2.0"/>
+  <text x="134.0" y="418.7" class="nucl-2-shell-levels-tink" style="font-size:13px" text-anchor="start">3<tspan style="font-style:italic">s</tspan></text>
+  <line x1="92.0" y1="381.1" x2="132.0" y2="387.0" class="nucl-2-shell-levels-smuted" style="stroke-width:0.8"/>
+  <line x1="132.0" y1="387.0" x2="192.0" y2="387.0" class="nucl-2-shell-levels-sred" style="stroke-width:2.0"/>
+  <text x="134.0" y="383.0" class="nucl-2-shell-levels-tred" style="font-size:13px" text-anchor="start">1<tspan style="font-style:italic">h</tspan></text>
+  <line x1="92.0" y1="381.1" x2="132.0" y2="293.8" class="nucl-2-shell-levels-smuted" style="stroke-width:0.8"/>
+  <line x1="132.0" y1="293.8" x2="192.0" y2="293.8" class="nucl-2-shell-levels-sink" style="stroke-width:2.0"/>
+  <text x="134.0" y="289.8" class="nucl-2-shell-levels-tink" style="font-size:13px" text-anchor="start">2<tspan style="font-style:italic">f</tspan></text>
+  <line x1="92.0" y1="381.1" x2="132.0" y2="263.1" class="nucl-2-shell-levels-smuted" style="stroke-width:0.8"/>
+  <line x1="132.0" y1="263.1" x2="192.0" y2="263.1" class="nucl-2-shell-levels-sink" style="stroke-width:2.0"/>
+  <text x="134.0" y="259.1" class="nucl-2-shell-levels-tink" style="font-size:13px" text-anchor="start">3<tspan style="font-style:italic">p</tspan></text>
+  <line x1="92.0" y1="263.1" x2="132.0" y2="241.9" class="nucl-2-shell-levels-smuted" style="stroke-width:0.8"/>
+  <line x1="132.0" y1="241.9" x2="192.0" y2="241.9" class="nucl-2-shell-levels-sred" style="stroke-width:2.0"/>
+  <text x="134.0" y="237.9" class="nucl-2-shell-levels-tred" style="font-size:13px" text-anchor="start">1<tspan style="font-style:italic">i</tspan></text>
+  <line x1="92.0" y1="263.1" x2="132.0" y2="147.5" class="nucl-2-shell-levels-smuted" style="stroke-width:0.8"/>
+  <line x1="132.0" y1="147.5" x2="192.0" y2="147.5" class="nucl-2-shell-levels-sink" style="stroke-width:2.0"/>
+  <text x="134.0" y="143.5" class="nucl-2-shell-levels-tink" style="font-size:13px" text-anchor="start">2<tspan style="font-style:italic">g</tspan></text>
+  <line x1="92.0" y1="263.1" x2="132.0" y2="119.1" class="nucl-2-shell-levels-smuted" style="stroke-width:0.8"/>
+  <line x1="132.0" y1="119.1" x2="192.0" y2="119.1" class="nucl-2-shell-levels-sink" style="stroke-width:2.0"/>
+  <text x="134.0" y="133.1" class="nucl-2-shell-levels-tink" style="font-size:13px" text-anchor="start">3<tspan style="font-style:italic">d</tspan></text>
+  <line x1="92.0" y1="263.1" x2="132.0" y2="103.8" class="nucl-2-shell-levels-smuted" style="stroke-width:0.8"/>
+  <line x1="132.0" y1="103.8" x2="192.0" y2="103.8" class="nucl-2-shell-levels-sink" style="stroke-width:2.0"/>
+  <text x="134.0" y="99.8" class="nucl-2-shell-levels-tink" style="font-size:13px" text-anchor="start">4<tspan style="font-style:italic">s</tspan></text>
+  <line x1="192.0" y1="971.1" x2="236.0" y2="971.1" class="nucl-2-shell-levels-smuted" style="stroke-width:0.9"/>
+  <line x1="236.0" y1="971.1" x2="284.0" y2="971.1" class="nucl-2-shell-levels-sink" style="stroke-width:2.0"/>
+  <line x1="286.0" y1="971.1" x2="296.0" y2="966.1" class="nucl-2-shell-levels-smuted" style="stroke-width:0.7"/>
+  <text x="300.0" y="971.1" class="nucl-2-shell-levels-tink" style="font-size:14px" text-anchor="start">1<tspan style="font-style:italic">s</tspan><tspan dy="4" style="font-size:10px">1/2</tspan><tspan dy="-4">​</tspan></text>
+  <text x="404.0" y="971.1" class="nucl-2-shell-levels-tmuted" style="font-size:14px" text-anchor="end">2</text>
+  <text x="452.0" y="971.1" class="nucl-2-shell-levels-tink nucl-2-shell-levels-b" style="font-size:14px" text-anchor="end">2</text>
+  <line x1="192.0" y1="853.1" x2="236.0" y2="862.5" class="nucl-2-shell-levels-smuted" style="stroke-width:0.9"/>
+  <line x1="236.0" y1="862.5" x2="284.0" y2="862.5" class="nucl-2-shell-levels-sink" style="stroke-width:2.0"/>
+  <line x1="286.0" y1="862.5" x2="296.0" y2="857.5" class="nucl-2-shell-levels-smuted" style="stroke-width:0.7"/>
+  <text x="300.0" y="862.5" class="nucl-2-shell-levels-tink" style="font-size:14px" text-anchor="start">1<tspan style="font-style:italic">p</tspan><tspan dy="4" style="font-size:10px">3/2</tspan><tspan dy="-4">​</tspan></text>
+  <text x="404.0" y="862.5" class="nucl-2-shell-levels-tmuted" style="font-size:14px" text-anchor="end">4</text>
+  <text x="452.0" y="862.5" class="nucl-2-shell-levels-tink" style="font-size:14px" text-anchor="end">6</text>
+  <line x1="192.0" y1="853.1" x2="236.0" y2="834.2" class="nucl-2-shell-levels-smuted" style="stroke-width:0.9"/>
+  <line x1="236.0" y1="834.2" x2="284.0" y2="834.2" class="nucl-2-shell-levels-sink" style="stroke-width:2.0"/>
+  <line x1="286.0" y1="834.2" x2="296.0" y2="829.2" class="nucl-2-shell-levels-smuted" style="stroke-width:0.7"/>
+  <text x="300.0" y="834.2" class="nucl-2-shell-levels-tink" style="font-size:14px" text-anchor="start">1<tspan style="font-style:italic">p</tspan><tspan dy="4" style="font-size:10px">1/2</tspan><tspan dy="-4">​</tspan></text>
+  <text x="404.0" y="834.2" class="nucl-2-shell-levels-tmuted" style="font-size:14px" text-anchor="end">2</text>
+  <text x="452.0" y="834.2" class="nucl-2-shell-levels-tink nucl-2-shell-levels-b" style="font-size:14px" text-anchor="end">8</text>
+  <line x1="192.0" y1="746.9" x2="236.0" y2="765.8" class="nucl-2-shell-levels-smuted" style="stroke-width:0.9"/>
+  <line x1="236.0" y1="765.8" x2="284.0" y2="765.8" class="nucl-2-shell-levels-sink" style="stroke-width:2.0"/>
+  <line x1="286.0" y1="765.8" x2="296.0" y2="760.8" class="nucl-2-shell-levels-smuted" style="stroke-width:0.7"/>
+  <text x="300.0" y="765.8" class="nucl-2-shell-levels-tink" style="font-size:14px" text-anchor="start">1<tspan style="font-style:italic">d</tspan><tspan dy="4" style="font-size:10px">5/2</tspan><tspan dy="-4">​</tspan></text>
+  <text x="404.0" y="765.8" class="nucl-2-shell-levels-tmuted" style="font-size:14px" text-anchor="end">6</text>
+  <text x="452.0" y="765.8" class="nucl-2-shell-levels-tink" style="font-size:14px" text-anchor="end">14</text>
+  <line x1="192.0" y1="732.7" x2="236.0" y2="732.7" class="nucl-2-shell-levels-smuted" style="stroke-width:0.9"/>
+  <line x1="236.0" y1="732.7" x2="284.0" y2="732.7" class="nucl-2-shell-levels-sink" style="stroke-width:2.0"/>
+  <line x1="286.0" y1="732.7" x2="296.0" y2="728.9" class="nucl-2-shell-levels-smuted" style="stroke-width:0.7"/>
+  <text x="300.0" y="733.9" class="nucl-2-shell-levels-tink" style="font-size:14px" text-anchor="start">2<tspan style="font-style:italic">s</tspan><tspan dy="4" style="font-size:10px">1/2</tspan><tspan dy="-4">​</tspan></text>
+  <text x="404.0" y="733.9" class="nucl-2-shell-levels-tmuted" style="font-size:14px" text-anchor="end">2</text>
+  <text x="452.0" y="733.9" class="nucl-2-shell-levels-tink" style="font-size:14px" text-anchor="end">16</text>
+  <line x1="192.0" y1="746.9" x2="236.0" y2="718.6" class="nucl-2-shell-levels-smuted" style="stroke-width:0.9"/>
+  <line x1="236.0" y1="718.6" x2="284.0" y2="718.6" class="nucl-2-shell-levels-sink" style="stroke-width:2.0"/>
+  <line x1="286.0" y1="718.6" x2="296.0" y2="712.4" class="nucl-2-shell-levels-smuted" style="stroke-width:0.7"/>
+  <text x="300.0" y="717.4" class="nucl-2-shell-levels-tink" style="font-size:14px" text-anchor="start">1<tspan style="font-style:italic">d</tspan><tspan dy="4" style="font-size:10px">3/2</tspan><tspan dy="-4">​</tspan></text>
+  <text x="404.0" y="717.4" class="nucl-2-shell-levels-tmuted" style="font-size:14px" text-anchor="end">4</text>
+  <text x="452.0" y="717.4" class="nucl-2-shell-levels-tink nucl-2-shell-levels-b" style="font-size:14px" text-anchor="end">20</text>
+  <line x1="192.0" y1="633.6" x2="236.0" y2="661.9" class="nucl-2-shell-levels-sred" style="stroke-width:1.3"/>
+  <line x1="236.0" y1="661.9" x2="284.0" y2="661.9" class="nucl-2-shell-levels-sred" style="stroke-width:2.0"/>
+  <line x1="286.0" y1="661.9" x2="296.0" y2="656.9" class="nucl-2-shell-levels-smuted" style="stroke-width:0.7"/>
+  <text x="300.0" y="661.9" class="nucl-2-shell-levels-tred" style="font-size:14px" text-anchor="start">1<tspan style="font-style:italic">f</tspan><tspan dy="4" style="font-size:10px">7/2</tspan><tspan dy="-4">​</tspan></text>
+  <text x="404.0" y="661.9" class="nucl-2-shell-levels-tmuted" style="font-size:14px" text-anchor="end">8</text>
+  <text x="452.0" y="661.9" class="nucl-2-shell-levels-tink nucl-2-shell-levels-b" style="font-size:14px" text-anchor="end">28</text>
+  <line x1="192.0" y1="597.0" x2="236.0" y2="606.5" class="nucl-2-shell-levels-smuted" style="stroke-width:0.9"/>
+  <line x1="236.0" y1="606.5" x2="284.0" y2="606.5" class="nucl-2-shell-levels-sink" style="stroke-width:2.0"/>
+  <line x1="286.0" y1="606.5" x2="296.0" y2="604.9" class="nucl-2-shell-levels-smuted" style="stroke-width:0.7"/>
+  <text x="300.0" y="609.9" class="nucl-2-shell-levels-tink" style="font-size:14px" text-anchor="start">2<tspan style="font-style:italic">p</tspan><tspan dy="4" style="font-size:10px">3/2</tspan><tspan dy="-4">​</tspan></text>
+  <text x="404.0" y="609.9" class="nucl-2-shell-levels-tmuted" style="font-size:14px" text-anchor="end">4</text>
+  <text x="452.0" y="609.9" class="nucl-2-shell-levels-tink" style="font-size:14px" text-anchor="end">32</text>
+  <line x1="192.0" y1="633.6" x2="236.0" y2="595.9" class="nucl-2-shell-levels-smuted" style="stroke-width:0.9"/>
+  <line x1="236.0" y1="595.9" x2="284.0" y2="595.9" class="nucl-2-shell-levels-sink" style="stroke-width:2.0"/>
+  <line x1="286.0" y1="595.9" x2="296.0" y2="588.5" class="nucl-2-shell-levels-smuted" style="stroke-width:0.7"/>
+  <text x="300.0" y="593.5" class="nucl-2-shell-levels-tink" style="font-size:14px" text-anchor="start">1<tspan style="font-style:italic">f</tspan><tspan dy="4" style="font-size:10px">5/2</tspan><tspan dy="-4">​</tspan></text>
+  <text x="404.0" y="593.5" class="nucl-2-shell-levels-tmuted" style="font-size:14px" text-anchor="end">6</text>
+  <text x="452.0" y="593.5" class="nucl-2-shell-levels-tink" style="font-size:14px" text-anchor="end">38</text>
+  <line x1="192.0" y1="597.0" x2="236.0" y2="578.2" class="nucl-2-shell-levels-smuted" style="stroke-width:0.9"/>
+  <line x1="236.0" y1="578.2" x2="284.0" y2="578.2" class="nucl-2-shell-levels-sink" style="stroke-width:2.0"/>
+  <line x1="286.0" y1="578.2" x2="296.0" y2="572.1" class="nucl-2-shell-levels-smuted" style="stroke-width:0.7"/>
+  <text x="300.0" y="577.1" class="nucl-2-shell-levels-tink" style="font-size:14px" text-anchor="start">2<tspan style="font-style:italic">p</tspan><tspan dy="4" style="font-size:10px">1/2</tspan><tspan dy="-4">​</tspan></text>
+  <text x="404.0" y="577.1" class="nucl-2-shell-levels-tmuted" style="font-size:14px" text-anchor="end">2</text>
+  <text x="452.0" y="577.1" class="nucl-2-shell-levels-tink" style="font-size:14px" text-anchor="end">40</text>
+  <line x1="192.0" y1="510.9" x2="236.0" y2="548.7" class="nucl-2-shell-levels-sred" style="stroke-width:1.3"/>
+  <line x1="236.0" y1="548.7" x2="284.0" y2="548.7" class="nucl-2-shell-levels-sred" style="stroke-width:2.0"/>
+  <line x1="286.0" y1="548.7" x2="296.0" y2="543.7" class="nucl-2-shell-levels-smuted" style="stroke-width:0.7"/>
+  <text x="300.0" y="548.7" class="nucl-2-shell-levels-tred" style="font-size:14px" text-anchor="start">1<tspan style="font-style:italic">g</tspan><tspan dy="4" style="font-size:10px">9/2</tspan><tspan dy="-4">​</tspan></text>
+  <text x="404.0" y="548.7" class="nucl-2-shell-levels-tmuted" style="font-size:14px" text-anchor="end">10</text>
+  <text x="452.0" y="548.7" class="nucl-2-shell-levels-tink nucl-2-shell-levels-b" style="font-size:14px" text-anchor="end">50</text>
+  <line x1="192.0" y1="510.9" x2="236.0" y2="463.7" class="nucl-2-shell-levels-smuted" style="stroke-width:0.9"/>
+  <line x1="236.0" y1="463.7" x2="284.0" y2="463.7" class="nucl-2-shell-levels-sink" style="stroke-width:2.0"/>
+  <line x1="286.0" y1="463.7" x2="296.0" y2="464.5" class="nucl-2-shell-levels-smuted" style="stroke-width:0.7"/>
+  <text x="300.0" y="469.5" class="nucl-2-shell-levels-tink" style="font-size:14px" text-anchor="start">1<tspan style="font-style:italic">g</tspan><tspan dy="4" style="font-size:10px">7/2</tspan><tspan dy="-4">​</tspan></text>
+  <text x="404.0" y="469.5" class="nucl-2-shell-levels-tmuted" style="font-size:14px" text-anchor="end">8</text>
+  <text x="452.0" y="469.5" class="nucl-2-shell-levels-tink" style="font-size:14px" text-anchor="end">58</text>
+  <line x1="192.0" y1="440.1" x2="236.0" y2="459.0" class="nucl-2-shell-levels-smuted" style="stroke-width:0.9"/>
+  <line x1="236.0" y1="459.0" x2="284.0" y2="459.0" class="nucl-2-shell-levels-sink" style="stroke-width:2.0"/>
+  <line x1="286.0" y1="459.0" x2="296.0" y2="448.2" class="nucl-2-shell-levels-smuted" style="stroke-width:0.7"/>
+  <text x="300.0" y="453.2" class="nucl-2-shell-levels-tink" style="font-size:14px" text-anchor="start">2<tspan style="font-style:italic">d</tspan><tspan dy="4" style="font-size:10px">5/2</tspan><tspan dy="-4">​</tspan></text>
+  <text x="404.0" y="453.2" class="nucl-2-shell-levels-tmuted" style="font-size:14px" text-anchor="end">6</text>
+  <text x="452.0" y="453.2" class="nucl-2-shell-levels-tink" style="font-size:14px" text-anchor="end">64</text>
+  <line x1="192.0" y1="387.0" x2="236.0" y2="434.2" class="nucl-2-shell-levels-sred" style="stroke-width:1.3"/>
+  <line x1="236.0" y1="434.2" x2="284.0" y2="434.2" class="nucl-2-shell-levels-sred" style="stroke-width:2.0"/>
+  <line x1="286.0" y1="434.2" x2="296.0" y2="429.2" class="nucl-2-shell-levels-smuted" style="stroke-width:0.7"/>
+  <text x="300.0" y="434.2" class="nucl-2-shell-levels-tred" style="font-size:14px" text-anchor="start">1<tspan style="font-style:italic">h</tspan><tspan dy="4" style="font-size:10px">11/2</tspan><tspan dy="-4">​</tspan></text>
+  <text x="404.0" y="434.2" class="nucl-2-shell-levels-tmuted" style="font-size:14px" text-anchor="end">12</text>
+  <text x="452.0" y="434.2" class="nucl-2-shell-levels-tink" style="font-size:14px" text-anchor="end">76</text>
+  <line x1="192.0" y1="440.1" x2="236.0" y2="411.8" class="nucl-2-shell-levels-smuted" style="stroke-width:0.9"/>
+  <line x1="236.0" y1="411.8" x2="284.0" y2="411.8" class="nucl-2-shell-levels-sink" style="stroke-width:2.0"/>
+  <line x1="286.0" y1="411.8" x2="296.0" y2="411.4" class="nucl-2-shell-levels-smuted" style="stroke-width:0.7"/>
+  <text x="300.0" y="416.4" class="nucl-2-shell-levels-tink" style="font-size:14px" text-anchor="start">2<tspan style="font-style:italic">d</tspan><tspan dy="4" style="font-size:10px">3/2</tspan><tspan dy="-4">​</tspan></text>
+  <text x="404.0" y="416.4" class="nucl-2-shell-levels-tmuted" style="font-size:14px" text-anchor="end">4</text>
+  <text x="452.0" y="416.4" class="nucl-2-shell-levels-tink" style="font-size:14px" text-anchor="end">80</text>
+  <line x1="192.0" y1="404.7" x2="236.0" y2="404.7" class="nucl-2-shell-levels-smuted" style="stroke-width:0.9"/>
+  <line x1="236.0" y1="404.7" x2="284.0" y2="404.7" class="nucl-2-shell-levels-sink" style="stroke-width:2.0"/>
+  <line x1="286.0" y1="404.7" x2="296.0" y2="395.1" class="nucl-2-shell-levels-smuted" style="stroke-width:0.7"/>
+  <text x="300.0" y="400.1" class="nucl-2-shell-levels-tink" style="font-size:14px" text-anchor="start">3<tspan style="font-style:italic">s</tspan><tspan dy="4" style="font-size:10px">1/2</tspan><tspan dy="-4">​</tspan></text>
+  <text x="404.0" y="400.1" class="nucl-2-shell-levels-tmuted" style="font-size:14px" text-anchor="end">2</text>
+  <text x="452.0" y="400.1" class="nucl-2-shell-levels-tink nucl-2-shell-levels-b" style="font-size:14px" text-anchor="end">82</text>
+  <line x1="192.0" y1="387.0" x2="236.0" y2="330.4" class="nucl-2-shell-levels-smuted" style="stroke-width:0.9"/>
+  <line x1="236.0" y1="330.4" x2="284.0" y2="330.4" class="nucl-2-shell-levels-sink" style="stroke-width:2.0"/>
+  <line x1="286.0" y1="330.4" x2="296.0" y2="329.4" class="nucl-2-shell-levels-smuted" style="stroke-width:0.7"/>
+  <text x="300.0" y="334.4" class="nucl-2-shell-levels-tink" style="font-size:14px" text-anchor="start">1<tspan style="font-style:italic">h</tspan><tspan dy="4" style="font-size:10px">9/2</tspan><tspan dy="-4">​</tspan></text>
+  <text x="404.0" y="334.4" class="nucl-2-shell-levels-tmuted" style="font-size:14px" text-anchor="end">10</text>
+  <text x="452.0" y="334.4" class="nucl-2-shell-levels-tink" style="font-size:14px" text-anchor="end">92</text>
+  <line x1="192.0" y1="293.8" x2="236.0" y2="322.1" class="nucl-2-shell-levels-smuted" style="stroke-width:0.9"/>
+  <line x1="236.0" y1="322.1" x2="284.0" y2="322.1" class="nucl-2-shell-levels-sink" style="stroke-width:2.0"/>
+  <line x1="286.0" y1="322.1" x2="296.0" y2="313.1" class="nucl-2-shell-levels-smuted" style="stroke-width:0.7"/>
+  <text x="300.0" y="318.1" class="nucl-2-shell-levels-tink" style="font-size:14px" text-anchor="start">2<tspan style="font-style:italic">f</tspan><tspan dy="4" style="font-size:10px">7/2</tspan><tspan dy="-4">​</tspan></text>
+  <text x="404.0" y="318.1" class="nucl-2-shell-levels-tmuted" style="font-size:14px" text-anchor="end">8</text>
+  <text x="452.0" y="318.1" class="nucl-2-shell-levels-tink" style="font-size:14px" text-anchor="end">100</text>
+  <line x1="192.0" y1="241.9" x2="236.0" y2="298.5" class="nucl-2-shell-levels-sred" style="stroke-width:1.3"/>
+  <line x1="236.0" y1="298.5" x2="284.0" y2="298.5" class="nucl-2-shell-levels-sred" style="stroke-width:2.0"/>
+  <line x1="286.0" y1="298.5" x2="296.0" y2="293.5" class="nucl-2-shell-levels-smuted" style="stroke-width:0.7"/>
+  <text x="300.0" y="298.5" class="nucl-2-shell-levels-tred" style="font-size:14px" text-anchor="start">1<tspan style="font-style:italic">i</tspan><tspan dy="4" style="font-size:10px">13/2</tspan><tspan dy="-4">​</tspan></text>
+  <text x="404.0" y="298.5" class="nucl-2-shell-levels-tmuted" style="font-size:14px" text-anchor="end">14</text>
+  <text x="452.0" y="298.5" class="nucl-2-shell-levels-tink" style="font-size:14px" text-anchor="end">114</text>
+  <line x1="192.0" y1="263.1" x2="236.0" y2="272.5" class="nucl-2-shell-levels-smuted" style="stroke-width:0.9"/>
+  <line x1="236.0" y1="272.5" x2="284.0" y2="272.5" class="nucl-2-shell-levels-sink" style="stroke-width:2.0"/>
+  <line x1="286.0" y1="272.5" x2="296.0" y2="269.1" class="nucl-2-shell-levels-smuted" style="stroke-width:0.7"/>
+  <text x="300.0" y="274.1" class="nucl-2-shell-levels-tink" style="font-size:14px" text-anchor="start">3<tspan style="font-style:italic">p</tspan><tspan dy="4" style="font-size:10px">3/2</tspan><tspan dy="-4">​</tspan></text>
+  <text x="404.0" y="274.1" class="nucl-2-shell-levels-tmuted" style="font-size:14px" text-anchor="end">4</text>
+  <text x="452.0" y="274.1" class="nucl-2-shell-levels-tink" style="font-size:14px" text-anchor="end">118</text>
+  <line x1="192.0" y1="293.8" x2="236.0" y2="256.0" class="nucl-2-shell-levels-smuted" style="stroke-width:0.9"/>
+  <line x1="236.0" y1="256.0" x2="284.0" y2="256.0" class="nucl-2-shell-levels-sink" style="stroke-width:2.0"/>
+  <line x1="286.0" y1="256.0" x2="296.0" y2="252.6" class="nucl-2-shell-levels-smuted" style="stroke-width:0.7"/>
+  <text x="300.0" y="257.6" class="nucl-2-shell-levels-tink" style="font-size:14px" text-anchor="start">2<tspan style="font-style:italic">f</tspan><tspan dy="4" style="font-size:10px">5/2</tspan><tspan dy="-4">​</tspan></text>
+  <text x="404.0" y="257.6" class="nucl-2-shell-levels-tmuted" style="font-size:14px" text-anchor="end">6</text>
+  <text x="452.0" y="257.6" class="nucl-2-shell-levels-tink" style="font-size:14px" text-anchor="end">124</text>
+  <line x1="192.0" y1="263.1" x2="236.0" y2="244.2" class="nucl-2-shell-levels-smuted" style="stroke-width:0.9"/>
+  <line x1="236.0" y1="244.2" x2="284.0" y2="244.2" class="nucl-2-shell-levels-sink" style="stroke-width:2.0"/>
+  <line x1="286.0" y1="244.2" x2="296.0" y2="236.2" class="nucl-2-shell-levels-smuted" style="stroke-width:0.7"/>
+  <text x="300.0" y="241.2" class="nucl-2-shell-levels-tink" style="font-size:14px" text-anchor="start">3<tspan style="font-style:italic">p</tspan><tspan dy="4" style="font-size:10px">1/2</tspan><tspan dy="-4">​</tspan></text>
+  <text x="404.0" y="241.2" class="nucl-2-shell-levels-tmuted" style="font-size:14px" text-anchor="end">2</text>
+  <text x="452.0" y="241.2" class="nucl-2-shell-levels-tink nucl-2-shell-levels-b" style="font-size:14px" text-anchor="end">126</text>
+  <line x1="192.0" y1="147.5" x2="236.0" y2="185.2" class="nucl-2-shell-levels-smuted" style="stroke-width:0.9"/>
+  <line x1="236.0" y1="185.2" x2="284.0" y2="185.2" class="nucl-2-shell-levels-sink" style="stroke-width:2.0"/>
+  <line x1="286.0" y1="185.2" x2="296.0" y2="180.2" class="nucl-2-shell-levels-smuted" style="stroke-width:0.7"/>
+  <text x="300.0" y="185.2" class="nucl-2-shell-levels-tink" style="font-size:14px" text-anchor="start">2<tspan style="font-style:italic">g</tspan><tspan dy="4" style="font-size:10px">9/2</tspan><tspan dy="-4">​</tspan></text>
+  <text x="404.0" y="185.2" class="nucl-2-shell-levels-tmuted" style="font-size:14px" text-anchor="end">10</text>
+  <text x="452.0" y="185.2" class="nucl-2-shell-levels-tink" style="font-size:14px" text-anchor="end">136</text>
+  <line x1="192.0" y1="241.9" x2="236.0" y2="211.9" class="nucl-2-shell-levels-smuted" style="stroke-width:0.6;stroke-dasharray:2 3"/>
+  <text x="252.0" y="139.2" class="nucl-2-shell-levels-tmuted" style="font-size:12px" text-anchor="start">⋮ (𝒩 = 6 의 나머지)</text>
+  <circle cx="260.0" cy="916.8" r="13.0" class="nucl-2-shell-levels-fsamber" style="stroke:var(--fig-amber);stroke-width:1.6"/>
+  <text x="260.0" y="921.8" class="nucl-2-shell-levels-tink nucl-2-shell-levels-b" style="font-size:14px" text-anchor="middle">2</text>
+  <circle cx="260.0" cy="800.0" r="13.0" class="nucl-2-shell-levels-fsamber" style="stroke:var(--fig-amber);stroke-width:1.6"/>
+  <text x="260.0" y="805.0" class="nucl-2-shell-levels-tink nucl-2-shell-levels-b" style="font-size:14px" text-anchor="middle">8</text>
+  <circle cx="260.0" cy="690.3" r="13.0" class="nucl-2-shell-levels-fsamber" style="stroke:var(--fig-amber);stroke-width:1.6"/>
+  <text x="260.0" y="695.3" class="nucl-2-shell-levels-tink nucl-2-shell-levels-b" style="font-size:14px" text-anchor="middle">20</text>
+  <circle cx="260.0" cy="634.2" r="13.0" class="nucl-2-shell-levels-fsamber" style="stroke:var(--fig-amber);stroke-width:1.6"/>
+  <text x="260.0" y="639.2" class="nucl-2-shell-levels-tink nucl-2-shell-levels-b" style="font-size:14px" text-anchor="middle">28</text>
+  <circle cx="260.0" cy="506.2" r="13.0" class="nucl-2-shell-levels-fsamber" style="stroke:var(--fig-amber);stroke-width:1.6"/>
+  <text x="260.0" y="511.2" class="nucl-2-shell-levels-tink nucl-2-shell-levels-b" style="font-size:14px" text-anchor="middle">50</text>
+  <circle cx="260.0" cy="367.5" r="13.0" class="nucl-2-shell-levels-fsamber" style="stroke:var(--fig-amber);stroke-width:1.6"/>
+  <text x="260.0" y="372.5" class="nucl-2-shell-levels-tink nucl-2-shell-levels-b" style="font-size:14px" text-anchor="middle">82</text>
+  <circle cx="260.0" cy="214.7" r="13.0" class="nucl-2-shell-levels-fsamber" style="stroke:var(--fig-amber);stroke-width:1.6"/>
+  <text x="260.0" y="219.7" class="nucl-2-shell-levels-tink nucl-2-shell-levels-b" style="font-size:14px" text-anchor="middle">126</text>
+  <text x="12.0" y="1068.0" class="nucl-2-shell-levels-tmuted" style="font-size:13px" text-anchor="start">세로축은 눈금 없는 모식. 붉은색: 침입 준위.</text>
+  <text x="12.0" y="1086.0" class="nucl-2-shell-levels-tmuted" style="font-size:13px" text-anchor="start">가까운 준위(1g7/2와 2d5/2, 1h9/2와 2f7/2 등)의 순서는</text>
+  <text x="12.0" y="1104.0" class="nucl-2-shell-levels-tmuted" style="font-size:13px" text-anchor="start">양성자·중성자와 핵에 따라 바뀐다(본문).</text>
+</svg>

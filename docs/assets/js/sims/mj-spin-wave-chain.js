@@ -4,7 +4,7 @@
   function wFM(ka) { return 1 - Math.cos(ka); }            // ħω / (4|J_ex|S)
   function wAF(ka) { return Math.abs(Math.sin(ka)); }
   function cross(a, b) { return [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]]; }
-  // 고전 운동 방정식 ħ dS_p/dt = 2J_ex S_p × (S_{p−1} + S_{p+1}) 를 단위 벡터 s 와 시간 단위 ħ/(4|J_ex|S) 로 쓰면
+  // 고전 운동 방정식 ħ dS_p/dt = 2J_ex S_p × (S_p−1 + S_p+1) 를 단위 벡터 s 와 시간 단위 ħ/(4|J_ex|S) 로 쓰면
   // ds_p/dt′ = (sgn J_ex / 2) s_p × (s_{p−1} + s_{p+1}). 주기 경계.
   function deriv(s, sg) {
     var d = [];
@@ -36,7 +36,7 @@
 
   Sims.register('mj-spin-wave-chain', {
     title: '스핀파 사슬 — 세차하는 스핀과 분산, 마그논이 줄이는 자기화',
-    caption: '스핀 24 개의 사슬(주기 경계)에서 각 스핀이 이웃의 교환장 둘레를 세차한다. 파수 ka 를 바꾸면 이웃 사이의 세차 위상차가 ka 가 되고, 분산 그래프의 점(ħω/(4|J_ex|S))이 강자성 1 − cos ka 또는 반강자성 |sin ka| 곡선을 따라 움직인다. 반강자성으로 바꾸면 짝수 자리(A)는 +z, 홀수 자리(B)는 −z 둘레를 돌고 두 부분 격자의 진폭이 문제 18 의 비 v/u = −cos ka/(1 + |sin ka|) 로 달라진다. 화면의 스핀은 작은 진폭의 해석해(φ_p = pka − ωt, +z 에서 보아 시계 방향)이고, \'한 스핀만 기울이기\'는 같은 운동 방정식 ħ dS_p/dt = 2J_ex S_p × (S_{p−1} + S_{p+1}) 를 4차 룽게–쿠타법으로 풀어 기울어짐이 사슬을 따라 퍼지는 모습을 보인다. 화살표는 스핀 방향이다(전자의 자기 모멘트는 반대). 온도 막대는 같은 J_ex 의 3차원 단순 입방 강자성체(S = 1/2)로 셈한 블로흐 법칙 ΔM/M(0) = (ζ(3/2)/S)(k_BT/8πJ_exS)^{3/2} 과 마그논 수를 보여 주며, 낮은 온도(T/T_C ≲ 0.5)에서만 맞는 근사이다. 1차원 사슬 자체는 머민–바그너 정리 때문에 유한 온도에서 질서가 없다.',
+    caption: '스핀 24 개의 사슬(주기 경계)에서 각 스핀이 이웃의 교환장 둘레를 세차한다. 파수 ka 를 바꾸면 이웃 사이의 세차 위상차가 ka 가 되고, 분산 그래프의 점(ħω/(4|J_ex|S))이 강자성 1 − cos ka 또는 반강자성 |sin ka| 곡선을 따라 움직인다. 반강자성으로 바꾸면 짝수 자리(A)는 +z, 홀수 자리(B)는 −z 둘레를 돌고 두 부분 격자의 진폭이 문제 18 의 비 v/u = −cos ka/(1 + |sin ka|) 로 달라진다. 화면의 스핀은 작은 진폭의 해석해(φ_p = pka − ωt, +z 에서 보아 시계 방향)이고, \'한 스핀만 기울이기\'는 같은 운동 방정식 ħ dS_p/dt = 2J_ex S_p × (S_p−1 + S_p+1) 를 4차 룽게–쿠타법으로 풀어 기울어짐이 사슬을 따라 퍼지는 모습을 보인다. 화살표는 스핀 방향이다(전자의 자기 모멘트는 반대). 온도 막대는 같은 J_ex 의 3차원 단순 입방 강자성체(S = 1/2)로 셈한 블로흐 법칙 ΔM/M(0) = (ζ(3/2)/S)(k_BT/8πJ_exS)³ᐟ² 과 마그논 수를 보여 주며, 낮은 온도(T/T_C ≲ 0.5)에서만 맞는 근사이다. 1차원 사슬 자체는 머민–바그너 정리 때문에 유한 온도에서 질서가 없다.',
     init: function (api) {
       var P = { ka: 0.5, al: 22 * D2R, afm: false, speed: 1, T: 0.2, packet: false };
       var st = { t: 0, s: null, playing: !api.reduced };
@@ -51,9 +51,9 @@
       function spins() { return P.packet ? st.s : planeWave(P.afm, P.ka, P.al, st.t); }
       // 3D: 물리 (x 사슬, y, z 세차축) → 장면 (x, z, y)
       var dx = 0.26, x0 = -(N - 1) * dx / 2, Ls = 0.95;
-      function sc(p) { return [p[0], p[2], -p[1]]; }
+      function sc(p) { return [p[0], p[2] - 0.45, -p[1]]; }
       var S3 = api.scene3d({
-        yaw: 0.42, pitch: 0.42, dist: 14, scale: 0.23,
+        yaw: 0.42, pitch: 0.3, dist: 16, scale: 0.19,
         aspect: function (w) { return w < 560 ? 0.8 : 0.45; },
         label: '스핀 24 개의 사슬에서 각 스핀이 원뿔 위를 세차하는 모습',
         draw: function (g, T) {
@@ -92,7 +92,7 @@
         ctx.lineWidth = P.afm ? 1.4 : 2.4; ctx.strokeStyle = T.figBlue; ctx.globalAlpha = P.afm ? 0.45 : 1; curve(wFM, X, Y, 120, 0, Math.PI);
         ctx.lineWidth = P.afm ? 2.4 : 1.4; ctx.strokeStyle = T.figRed; ctx.globalAlpha = P.afm ? 1 : 0.45; curve(wAF, X, Y, 120, 0, Math.PI); ctx.globalAlpha = 1;
         ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'right'; ctx.fillStyle = T.figBlue; ctx.fillText('강자성', x0_ + w - 4, Y(1.85));
-        ctx.fillStyle = T.figRed; ctx.textAlign = 'center'; ctx.fillText('반강자성', X(Math.PI / 2), Y(1.0) - 8);
+        ctx.fillStyle = T.figRed; ctx.textAlign = 'center'; ctx.fillText('반강자성', X(0.82 * Math.PI), Y(0.72));
         if (!P.packet) {
           var wv = P.afm ? wAF(P.ka) : wFM(P.ka);
           ctx.fillStyle = T.figAmber; ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.2;
