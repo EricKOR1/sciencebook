@@ -49,3 +49,10 @@
 ## cbio-5 가 실제로 쓴 약속
 - 유리 단위체 농도 $c$, 임계 농도 $C_c = k_\mathrm{off}/k_\mathrm{on}$, 위 첨자 B = 가시 끝(+)·P = 뾰족 끝(−), 단위체당 길이 δ = 2.7 nm. 듀티 비 $f$, 걸음 $d$, $\tau_\mathrm{on}$, $v \approx d/\tau_\mathrm{on}$. 겉질 장력 $T_\mathrm{c}$. 시험관 25 °C($k_\mathrm{B}T$ = 4.1 pN·nm), 세포 37 °C(4.3 pN·nm).
 - 용어: 가시 끝/뾰족 끝, 판상 위족, 사상 위족, 세포 겉질, 조절 경사슬, 진행성, 힘 행정. 경계: 길이–장력·힘–속도는 동물생리학 5, 초점 부착은 cbio-9, 화학 주성 신호망은 cbio-7.
+
+## cbio-7 이 실제로 쓴 약속
+- 인명 표기는 생화학 9 를 따라 **골드베터–코슐런드**(코시랜드 아님).
+- 반응 계수 $R_\mathrm{v} = S_{90}/S_{10}$, 유효 힐 계수 $n_\mathrm{H} = \ln 81/\ln R_\mathrm{v}$. 여분 수용체: $R_\mathrm{T}$, $K_\mathrm{E}$, $\mathrm{EC_{50}} = K_\mathrm{E}K_\mathrm{d}/(R_\mathrm{T}+K_\mathrm{E})$. 확산 길이 $\lambda = \sqrt{D/k}$.
+- 쌍안정 모형 $dx/dt = s + k_\mathrm{f}x^2/(K^2+x^2) - \delta x$(비활성화 속도 상수 δ). 골드베터–코슐런드: 켜짐 분율 $x$, $J_{1,2} = K_{1,2}/W_\mathrm{T}$, $r = V_1/V_2$.
+- 용어: 인산화 효소·인산 가수 분해 효소, GEF·GAP, 인지질 가수 분해 효소 C, PI3K·GSK3 는 생화학 9 표기, ERK 는 'MAP 인산화 효소(MAPK)'. '상위'는 이중 돌연변이에서 표현형을 덮는 쪽.
+- 면역 신호(TCR·TLR)와 발생에서의 쓰임(Wnt·노치·헤지호그의 패턴 형성)은 해당 과목 몫으로 남김.
