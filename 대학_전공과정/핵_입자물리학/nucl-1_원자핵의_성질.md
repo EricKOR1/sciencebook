@@ -941,11 +941,11 @@ $a = 2.0\ \mathrm{fm}$ 로 두고 (1) 위 식을 수치로 풀어 $V_0$ 를 구�
 (2) $u = \sin Kr$ ($r < a$), $u = \sin(Ka)\,e^{-\kappa(r-a)}$ ($r > a$).
 $$
 \begin{aligned}
-P_\text{안} &\propto \int_0^a\sin^2Kr\,dr = \frac{a}{2} - \frac{\sin2Ka}{4K} = 0.914\ \mathrm{fm}\\
-P_\text{밖} &\propto \sin^2Ka\int_a^\infty e^{-2\kappa(r-a)}dr = \frac{\sin^2Ka}{2\kappa} = 1.638\ \mathrm{fm}
+P_\text{안} &\propto \int_0^a\sin^2Kr\,dr = \frac{a}{2} - \frac{\sin2Ka}{4K} = 1.131\ \mathrm{fm}\\
+P_\text{밖} &\propto \sin^2Ka\int_a^\infty e^{-2\kappa(r-a)}dr = \frac{\sin^2Ka}{2\kappa} = 2.027\ \mathrm{fm}
 \end{aligned}
 $$
-$P_\text{밖} = 1.638/(0.914 + 1.638) = 0.64$.
+$P_\text{밖} = 2.027/(1.131 + 2.027) = 0.64$. ($\sin2Ka = -0.484$, $K = 0.910\ \mathrm{fm^{-1}}$)
 (3) 둘째 $l = 0$ 상태는 $Ka$ 가 $3\pi/2$ 를 넘어야 생긴다. $V_0 \approx (3\pi/2)^2\hbar^2/2\mu a^2 = 230\ \mathrm{MeV}$ — 실제 깊이의 6배쯤이다.
 
 **의미** 결합 에너지가 우물 깊이의 6 % 에 불과하고, $Ka = 1.82$ 가 문턱 $\pi/2 = 1.571$ 을 조금 넘을 뿐이다. 그래서 파동 함수가 우물 밖으로 $1/\kappa = 4.3\ \mathrm{fm}$ 나 새어 나가, 두 핵자는 시간의 약 2/3 를 **핵력의 범위 바깥**에서 보낸다. 들뜬 속박 상태가 없는 까닭도 같다. 중양성자는 '겨우 묶인', 크고 성긴 핵이다.
@@ -973,10 +973,10 @@ $$
 곧 약 4 % 의 D 상태이다. 이 어림은 핵자 사이를 오가는 중간자의 전류 같은 보정을 무시했으므로 '약 4 %' 정도로만 믿는다. 같은 D 상태 섞임이 0 이 아닌 사중극 모멘트(길쭉한 모양)를 설명한다. 순수한 중심력($V(r)$ 만)은 $l$ 을 바꾸지 못하므로 S 와 D 를 섞을 수 없다. 섞임은 스핀과 방향 $\hat{\mathbf{r}}$ 을 함께 담은 **텐서 힘**
 
 $$
-V_T(r)\left[\frac{3(\boldsymbol{\sigma}_1\cdot\hat{\mathbf{r}})(\boldsymbol{\sigma}_2\cdot\hat{\mathbf{r}})}{1} - \boldsymbol{\sigma}_1\cdot\boldsymbol{\sigma}_2\right]
+V_T(r)\left[3(\boldsymbol{\sigma}_1\cdot\hat{\mathbf{r}})(\boldsymbol{\sigma}_2\cdot\hat{\mathbf{r}}) - \boldsymbol{\sigma}_1\cdot\boldsymbol{\sigma}_2\right]
 $$
 
-이 있어야만 생긴다. 두 자석 막대의 쌍극자 상호작용이 방향에 따라 달라지는 것과 같은 꼴이다.
+이 있어야만 생긴다($\boldsymbol{\sigma}_{1,2}$ 는 두 핵자의 파울리 행렬). 두 자석 막대의 쌍극자 상호작용이 방향에 따라 달라지는 것과 같은 꼴이다.
 
 #### ✔ 바로 확인
 
