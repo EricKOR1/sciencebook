@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="t-solid-7-rkky d-solid-7-rkky">
+  <title id="t-solid-7-rkky">그림 고체물리학 7-4 RKKY 교환의 거리 의존</title>
+  <desc id="d-solid-7-rkky">위: F(x) = (sin x − x cos x)/x⁴, x = 2k_F r. 세로 범위를 −0.01 ~ 0.05 로 잘라 그렸다(x = 0.5 에서 F ≈ 0.65). 아래: 같은 함수에 x³ 을 곱한 x³F(x) = (sin x − x cos x)/x — 먼 거리에서 −cos x 처럼 진폭이 1 인 진동이 된다. 첫 부호 바뀜은 tan x = x 의 근 x ≈ 4.49 이다. 옅은 파랑 구간은 F &gt; 0 (강자성 결합), 옅은 빨강 구간은 F &lt; 0 (반강자성 결합).</desc>
+  <style>
+    .solid-7-rkky-sink{fill:none;stroke:var(--fig-ink)}
+    .solid-7-rkky-fink{fill:var(--fig-ink);stroke:none}
+    .solid-7-rkky-tink{fill:var(--fig-ink)}
+    .solid-7-rkky-smuted{fill:none;stroke:var(--fig-muted)}
+    .solid-7-rkky-fmuted{fill:var(--fig-muted);stroke:none}
+    .solid-7-rkky-tmuted{fill:var(--fig-muted)}
+    .solid-7-rkky-sline{fill:none;stroke:var(--fig-line)}
+    .solid-7-rkky-fline{fill:var(--fig-line);stroke:none}
+    .solid-7-rkky-tline{fill:var(--fig-line)}
+    .solid-7-rkky-sblue{fill:none;stroke:var(--fig-blue)}
+    .solid-7-rkky-fblue{fill:var(--fig-blue);stroke:none}
+    .solid-7-rkky-tblue{fill:var(--fig-blue)}
+    .solid-7-rkky-sred{fill:none;stroke:var(--fig-red)}
+    .solid-7-rkky-fred{fill:var(--fig-red);stroke:none}
+    .solid-7-rkky-tred{fill:var(--fig-red)}
+    .solid-7-rkky-sgreen{fill:none;stroke:var(--fig-green)}
+    .solid-7-rkky-fgreen{fill:var(--fig-green);stroke:none}
+    .solid-7-rkky-tgreen{fill:var(--fig-green)}
+    .solid-7-rkky-samber{fill:none;stroke:var(--fig-amber)}
+    .solid-7-rkky-famber{fill:var(--fig-amber);stroke:none}
+    .solid-7-rkky-tamber{fill:var(--fig-amber)}
+    .solid-7-rkky-sviolet{fill:none;stroke:var(--fig-violet)}
+    .solid-7-rkky-fviolet{fill:var(--fig-violet);stroke:none}
+    .solid-7-rkky-tviolet{fill:var(--fig-violet)}
+    .solid-7-rkky-steal{fill:none;stroke:var(--fig-teal)}
+    .solid-7-rkky-fteal{fill:var(--fig-teal);stroke:none}
+    .solid-7-rkky-tteal{fill:var(--fig-teal)}
+    .solid-7-rkky-saccent{fill:none;stroke:var(--fig-accent)}
+    .solid-7-rkky-faccent{fill:var(--fig-accent);stroke:none}
+    .solid-7-rkky-taccent{fill:var(--fig-accent)}
+    .solid-7-rkky-spaper{fill:none;stroke:var(--fig-paper)}
+    .solid-7-rkky-fpaper{fill:var(--fig-paper);stroke:none}
+    .solid-7-rkky-tpaper{fill:var(--fig-paper)}
+    .solid-7-rkky-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .solid-7-rkky-fsred{fill:var(--fig-soft-red);stroke:none}
+    .solid-7-rkky-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .solid-7-rkky-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .solid-7-rkky-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .solid-7-rkky-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .solid-7-rkky-fpaper{fill:var(--fig-paper)}
+    .solid-7-rkky-fpanel{fill:var(--fig-panel)}
+    .solid-7-rkky-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .solid-7-rkky-it{font-style:italic}
+    .solid-7-rkky-b{font-weight:600}
+  </style>
+  <rect x="104.8" y="40.0" width="117.8" height="150.0" rx="0" class="solid-7-rkky-fsblue" style="stroke:none"/>
+  <rect x="104.8" y="230.0" width="117.8" height="130.0" rx="0" class="solid-7-rkky-fsblue" style="stroke:none"/>
+  <rect x="222.6" y="40.0" width="95.3" height="150.0" rx="0" class="solid-7-rkky-fsred" style="stroke:none"/>
+  <rect x="222.6" y="230.0" width="95.3" height="130.0" rx="0" class="solid-7-rkky-fsred" style="stroke:none"/>
+  <rect x="317.9" y="40.0" width="93.8" height="150.0" rx="0" class="solid-7-rkky-fsblue" style="stroke:none"/>
+  <rect x="317.9" y="230.0" width="93.8" height="130.0" rx="0" class="solid-7-rkky-fsblue" style="stroke:none"/>
+  <rect x="411.7" y="40.0" width="93.3" height="150.0" rx="0" class="solid-7-rkky-fsred" style="stroke:none"/>
+  <rect x="411.7" y="230.0" width="93.3" height="130.0" rx="0" class="solid-7-rkky-fsred" style="stroke:none"/>
+  <rect x="505.0" y="40.0" width="93.1" height="150.0" rx="0" class="solid-7-rkky-fsblue" style="stroke:none"/>
+  <rect x="505.0" y="230.0" width="93.1" height="130.0" rx="0" class="solid-7-rkky-fsblue" style="stroke:none"/>
+  <rect x="598.0" y="40.0" width="82.0" height="150.0" rx="0" class="solid-7-rkky-fsred" style="stroke:none"/>
+  <rect x="598.0" y="230.0" width="82.0" height="130.0" rx="0" class="solid-7-rkky-fsred" style="stroke:none"/>
+  <line x1="90.0" y1="40.0" x2="90.0" y2="190.0" class="solid-7-rkky-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="237.5" y1="40.0" x2="237.5" y2="190.0" class="solid-7-rkky-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="385.0" y1="40.0" x2="385.0" y2="190.0" class="solid-7-rkky-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="532.5" y1="40.0" x2="532.5" y2="190.0" class="solid-7-rkky-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="680.0" y1="40.0" x2="680.0" y2="190.0" class="solid-7-rkky-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="90.0" y1="190.0" x2="680.0" y2="190.0" class="solid-7-rkky-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="90.0" y1="165.0" x2="680.0" y2="165.0" class="solid-7-rkky-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="90.0" y1="140.0" x2="680.0" y2="140.0" class="solid-7-rkky-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="90.0" y1="115.0" x2="680.0" y2="115.0" class="solid-7-rkky-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="90.0" y1="90.0" x2="680.0" y2="90.0" class="solid-7-rkky-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="90.0" y1="65.0" x2="680.0" y2="65.0" class="solid-7-rkky-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="90.0" y1="40.0" x2="680.0" y2="40.0" class="solid-7-rkky-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="90.0" y1="190.0" x2="680.0" y2="190.0" class="solid-7-rkky-sink" style="stroke-width:1.3"/>
+  <line x1="90.0" y1="40.0" x2="90.0" y2="190.0" class="solid-7-rkky-sink" style="stroke-width:1.3"/>
+  <line x1="90.0" y1="190.0" x2="90.0" y2="195.0" class="solid-7-rkky-sink" style="stroke-width:1"/>
+  <line x1="237.5" y1="190.0" x2="237.5" y2="195.0" class="solid-7-rkky-sink" style="stroke-width:1"/>
+  <line x1="385.0" y1="190.0" x2="385.0" y2="195.0" class="solid-7-rkky-sink" style="stroke-width:1"/>
+  <line x1="532.5" y1="190.0" x2="532.5" y2="195.0" class="solid-7-rkky-sink" style="stroke-width:1"/>
+  <line x1="680.0" y1="190.0" x2="680.0" y2="195.0" class="solid-7-rkky-sink" style="stroke-width:1"/>
+  <line x1="85.0" y1="190.0" x2="90.0" y2="190.0" class="solid-7-rkky-sink" style="stroke-width:1"/>
+  <text x="82.0" y="194.5" class="solid-7-rkky-tink" style="font-size:13px" text-anchor="end">−0.01</text>
+  <line x1="85.0" y1="165.0" x2="90.0" y2="165.0" class="solid-7-rkky-sink" style="stroke-width:1"/>
+  <text x="82.0" y="169.5" class="solid-7-rkky-tink" style="font-size:13px" text-anchor="end">0</text>
+  <line x1="85.0" y1="140.0" x2="90.0" y2="140.0" class="solid-7-rkky-sink" style="stroke-width:1"/>
+  <text x="82.0" y="144.5" class="solid-7-rkky-tink" style="font-size:13px" text-anchor="end">0.01</text>
+  <line x1="85.0" y1="115.0" x2="90.0" y2="115.0" class="solid-7-rkky-sink" style="stroke-width:1"/>
+  <text x="82.0" y="119.5" class="solid-7-rkky-tink" style="font-size:13px" text-anchor="end">0.02</text>
+  <line x1="85.0" y1="90.0" x2="90.0" y2="90.0" class="solid-7-rkky-sink" style="stroke-width:1"/>
+  <text x="82.0" y="94.5" class="solid-7-rkky-tink" style="font-size:13px" text-anchor="end">0.03</text>
+  <line x1="85.0" y1="65.0" x2="90.0" y2="65.0" class="solid-7-rkky-sink" style="stroke-width:1"/>
+  <text x="82.0" y="69.5" class="solid-7-rkky-tink" style="font-size:13px" text-anchor="end">0.04</text>
+  <line x1="85.0" y1="40.0" x2="90.0" y2="40.0" class="solid-7-rkky-sink" style="stroke-width:1"/>
+  <text x="82.0" y="44.5" class="solid-7-rkky-tink" style="font-size:13px" text-anchor="end">0.05</text>
+  <line x1="90.0" y1="230.0" x2="90.0" y2="360.0" class="solid-7-rkky-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="237.5" y1="230.0" x2="237.5" y2="360.0" class="solid-7-rkky-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="385.0" y1="230.0" x2="385.0" y2="360.0" class="solid-7-rkky-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="532.5" y1="230.0" x2="532.5" y2="360.0" class="solid-7-rkky-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="680.0" y1="230.0" x2="680.0" y2="360.0" class="solid-7-rkky-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="90.0" y1="360.0" x2="680.0" y2="360.0" class="solid-7-rkky-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="90.0" y1="327.5" x2="680.0" y2="327.5" class="solid-7-rkky-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="90.0" y1="295.0" x2="680.0" y2="295.0" class="solid-7-rkky-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="90.0" y1="262.5" x2="680.0" y2="262.5" class="solid-7-rkky-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="90.0" y1="230.0" x2="680.0" y2="230.0" class="solid-7-rkky-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="90.0" y1="360.0" x2="680.0" y2="360.0" class="solid-7-rkky-sink" style="stroke-width:1.3"/>
+  <line x1="90.0" y1="230.0" x2="90.0" y2="360.0" class="solid-7-rkky-sink" style="stroke-width:1.3"/>
+  <line x1="90.0" y1="360.0" x2="90.0" y2="365.0" class="solid-7-rkky-sink" style="stroke-width:1"/>
+  <text x="90.0" y="379.0" class="solid-7-rkky-tink" style="font-size:14px" text-anchor="middle">0</text>
+  <line x1="237.5" y1="360.0" x2="237.5" y2="365.0" class="solid-7-rkky-sink" style="stroke-width:1"/>
+  <text x="237.5" y="379.0" class="solid-7-rkky-tink" style="font-size:14px" text-anchor="middle">5</text>
+  <line x1="385.0" y1="360.0" x2="385.0" y2="365.0" class="solid-7-rkky-sink" style="stroke-width:1"/>
+  <text x="385.0" y="379.0" class="solid-7-rkky-tink" style="font-size:14px" text-anchor="middle">10</text>
+  <line x1="532.5" y1="360.0" x2="532.5" y2="365.0" class="solid-7-rkky-sink" style="stroke-width:1"/>
+  <text x="532.5" y="379.0" class="solid-7-rkky-tink" style="font-size:14px" text-anchor="middle">15</text>
+  <line x1="680.0" y1="360.0" x2="680.0" y2="365.0" class="solid-7-rkky-sink" style="stroke-width:1"/>
+  <text x="680.0" y="379.0" class="solid-7-rkky-tink" style="font-size:14px" text-anchor="middle">20</text>
+  <line x1="85.0" y1="360.0" x2="90.0" y2="360.0" class="solid-7-rkky-sink" style="stroke-width:1"/>
+  <text x="82.0" y="364.5" class="solid-7-rkky-tink" style="font-size:14px" text-anchor="end">−1</text>
+  <line x1="85.0" y1="327.5" x2="90.0" y2="327.5" class="solid-7-rkky-sink" style="stroke-width:1"/>
+  <text x="82.0" y="332.0" class="solid-7-rkky-tink" style="font-size:14px" text-anchor="end">−0.5</text>
+  <line x1="85.0" y1="295.0" x2="90.0" y2="295.0" class="solid-7-rkky-sink" style="stroke-width:1"/>
+  <text x="82.0" y="299.5" class="solid-7-rkky-tink" style="font-size:14px" text-anchor="end">0</text>
+  <line x1="85.0" y1="262.5" x2="90.0" y2="262.5" class="solid-7-rkky-sink" style="stroke-width:1"/>
+  <text x="82.0" y="267.0" class="solid-7-rkky-tink" style="font-size:14px" text-anchor="end">0.5</text>
+  <line x1="85.0" y1="230.0" x2="90.0" y2="230.0" class="solid-7-rkky-sink" style="stroke-width:1"/>
+  <text x="82.0" y="234.5" class="solid-7-rkky-tink" style="font-size:14px" text-anchor="end">1</text>
+  <line x1="90.0" y1="165.0" x2="680.0" y2="165.0" class="solid-7-rkky-sink" style="stroke-width:0.9"/>
+  <line x1="90.0" y1="295.0" x2="680.0" y2="295.0" class="solid-7-rkky-sink" style="stroke-width:0.9"/>
+  <polyline points="171.9,40.8 175.3,56.1 179.0,70.8 182.8,84.9 186.7,97.5 190.7,109.4 194.7,119.9 198.9,129.7 203.2,138.3 207.6,146.1 212.0,152.9 216.8,159.0 221.6,164.1 226.6,168.3 231.7,171.7 237.3,174.4 243.0,176.3 248.0,177.2 253.4,177.6 259.2,177.5 265.3,176.9 277.0,174.7 304.4,167.8 318.2,164.9 325.9,163.7 333.6,162.8 349.1,161.8 358.9,161.7 369.6,162.1 418.4,165.4 431.8,166.0 445.0,166.3 466.9,166.2 514.8,164.7 539.6,164.3 563.0,164.4 628.0,165.4 680.0,165.1" class="solid-7-rkky-sblue" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <polyline points="104.8,289.7 108.0,287.2 111.3,284.3 118.4,276.8 125.1,268.5 140.0,248.8 146.9,240.6 153.1,234.4 158.6,230.1" class="solid-7-rkky-sviolet" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <polyline points="182.8,230.1 187.6,234.2 192.6,239.8 197.6,246.8 203.0,255.5 207.6,264.0 212.7,274.2 235.0,321.0 240.6,331.6 245.7,340.3 250.9,347.7 255.9,353.5 260.7,357.5 263.2,359.0 265.5,360.0" class="solid-7-rkky-sviolet" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <polyline points="275.5,360.0 278.0,358.8 280.6,357.2 283.3,355.0 286.0,352.3 291.4,345.7 297.1,336.8 302.1,327.9 307.5,317.3 324.8,280.1 330.9,267.5 336.7,256.6 342.0,247.8 347.0,240.9 352.0,235.6 354.5,233.5 356.8,232.0 359.3,230.8 361.6,230.0" class="solid-7-rkky-sviolet" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <polyline points="368.1,230.0 370.8,230.9 373.5,232.3 376.2,234.3 378.9,236.7 381.5,239.6 384.4,243.2 390.4,252.1 395.3,261.0 400.9,271.9 418.7,310.4 424.9,323.1 430.8,334.2 436.4,343.2 441.4,349.9 446.4,355.0 448.9,356.9 451.2,358.3 453.7,359.4 456.0,360.0" class="solid-7-rkky-sviolet" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <polyline points="460.8,360.0 463.4,359.2 466.1,358.0 468.8,356.2 471.7,353.7 474.6,350.7 477.4,347.2 483.4,338.3 488.6,329.2 494.1,318.3 512.2,279.3 518.5,266.3 524.4,255.2 530.0,246.3 535.0,239.7 540.0,234.7 542.5,232.9 544.8,231.5 547.3,230.5 549.6,230.0" class="solid-7-rkky-sviolet" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <polyline points="553.4,230.0 556.1,230.6 559.0,231.9 561.7,233.7 564.5,236.1 567.4,239.0 570.3,242.5 576.2,251.3 581.4,260.4 587.2,271.7 605.2,310.6 611.5,323.7 617.5,334.8 623.0,343.7 628.2,350.5 633.2,355.4 635.7,357.2 638.0,358.5 640.5,359.5 642.8,360.0" class="solid-7-rkky-sviolet" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <polyline points="646.2,360.0 650.1,358.9 653.9,356.8 657.9,353.5 662.0,349.1 666.2,343.4 670.4,336.7 675.0,328.4 680.0,318.6" class="solid-7-rkky-sviolet" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <text x="179.7" y="54.0" class="solid-7-rkky-tblue solid-7-rkky-halo" style="font-size:13px" text-anchor="start">↑ 잘림 (x = 0.5 에서 약 0.65)</text>
+  <text x="676.0" y="58.0" class="solid-7-rkky-tblue" style="font-size:14px" text-anchor="end">F(x) = (sin x − x cos x)/x<tspan dy="-6" style="font-size:10px">4</tspan><tspan dy="6">​</tspan></text>
+  <text x="676.0" y="248.0" class="solid-7-rkky-tviolet" style="font-size:14px" text-anchor="end">x<tspan dy="-6" style="font-size:10px">3</tspan><tspan dy="6">​</tspan>F(x)</text>
+  <line x1="222.6" y1="40.0" x2="222.6" y2="190.0" class="solid-7-rkky-sink" style="stroke-width:1.2;stroke-dasharray:5 3"/>
+  <line x1="222.6" y1="230.0" x2="222.6" y2="360.0" class="solid-7-rkky-sink" style="stroke-width:1.2;stroke-dasharray:5 3"/>
+  <text x="227.6" y="77.5" class="solid-7-rkky-tink solid-7-rkky-halo" style="font-size:14px" text-anchor="start">x ≈ 4.49</text>
+  <text x="157.8" y="335.3" class="solid-7-rkky-tblue solid-7-rkky-halo" style="font-size:13px" text-anchor="middle">강자성 (F &gt; 0)</text>
+  <text x="269.9" y="335.3" class="solid-7-rkky-tred solid-7-rkky-halo" style="font-size:13px" text-anchor="middle">반강자성 (F &lt; 0)</text>
+  <text x="385.0" y="404.0" class="solid-7-rkky-tink" style="font-size:15px" text-anchor="middle">거리  x = 2k<tspan dy="4" style="font-size:10px">F</tspan><tspan dy="-4">​</tspan>r</text>
+  <text x="22.0" y="115.0" class="solid-7-rkky-tink solid-7-rkky-it" style="font-size:15px" text-anchor="middle" transform="rotate(-90 22.0 115.0)">F(x)</text>
+  <text x="22.0" y="295.0" class="solid-7-rkky-tink solid-7-rkky-it" style="font-size:15px" text-anchor="middle" transform="rotate(-90 22.0 295.0)">x³F(x)</text>
+</svg>

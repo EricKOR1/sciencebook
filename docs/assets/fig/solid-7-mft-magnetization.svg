@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" role="img" aria-labelledby="t-solid-7-mft-magnetization d-solid-7-mft-magnetization">
+  <title id="t-solid-7-mft-magnetization">그림 고체물리학 7-6 평균장 자발 자기화 곡선과 실측 경향</title>
+  <desc id="d-solid-7-mft-magnetization">실선은 m = B_S(3S T_C m/((S+1)T)) 를 수치로 푼 평균장 곡선(S = 1/2 파랑, S = 1 초록, S = 7/2 주황)으로, 본문 표의 값을 지난다. 회색 동그라미는 실측 경향을 흉내 낸 모의 자료(T/T_C = 0.2, 0.4, 0.6, 0.8, 0.9, 0.95 에서 0.99, 0.96, 0.89, 0.75, 0.61, 0.48)이다. 삽입 그림: 저온 끝(T/T_C ≤ 0.5, M/M(0) = 0.9 ~ 1)을 늘려 보면 평균장(S = 1/2)은 거의 평평하고, 저온 두 모의 자료 점에 맞춘 1 − m ∝ (T/T_C)^{3/2} 곡선(점선)은 처음부터 줄어든다.</desc>
+  <style>
+    .solid-7-mft-magnetization-sink{fill:none;stroke:var(--fig-ink)}
+    .solid-7-mft-magnetization-fink{fill:var(--fig-ink);stroke:none}
+    .solid-7-mft-magnetization-tink{fill:var(--fig-ink)}
+    .solid-7-mft-magnetization-smuted{fill:none;stroke:var(--fig-muted)}
+    .solid-7-mft-magnetization-fmuted{fill:var(--fig-muted);stroke:none}
+    .solid-7-mft-magnetization-tmuted{fill:var(--fig-muted)}
+    .solid-7-mft-magnetization-sline{fill:none;stroke:var(--fig-line)}
+    .solid-7-mft-magnetization-fline{fill:var(--fig-line);stroke:none}
+    .solid-7-mft-magnetization-tline{fill:var(--fig-line)}
+    .solid-7-mft-magnetization-sblue{fill:none;stroke:var(--fig-blue)}
+    .solid-7-mft-magnetization-fblue{fill:var(--fig-blue);stroke:none}
+    .solid-7-mft-magnetization-tblue{fill:var(--fig-blue)}
+    .solid-7-mft-magnetization-sred{fill:none;stroke:var(--fig-red)}
+    .solid-7-mft-magnetization-fred{fill:var(--fig-red);stroke:none}
+    .solid-7-mft-magnetization-tred{fill:var(--fig-red)}
+    .solid-7-mft-magnetization-sgreen{fill:none;stroke:var(--fig-green)}
+    .solid-7-mft-magnetization-fgreen{fill:var(--fig-green);stroke:none}
+    .solid-7-mft-magnetization-tgreen{fill:var(--fig-green)}
+    .solid-7-mft-magnetization-samber{fill:none;stroke:var(--fig-amber)}
+    .solid-7-mft-magnetization-famber{fill:var(--fig-amber);stroke:none}
+    .solid-7-mft-magnetization-tamber{fill:var(--fig-amber)}
+    .solid-7-mft-magnetization-sviolet{fill:none;stroke:var(--fig-violet)}
+    .solid-7-mft-magnetization-fviolet{fill:var(--fig-violet);stroke:none}
+    .solid-7-mft-magnetization-tviolet{fill:var(--fig-violet)}
+    .solid-7-mft-magnetization-steal{fill:none;stroke:var(--fig-teal)}
+    .solid-7-mft-magnetization-fteal{fill:var(--fig-teal);stroke:none}
+    .solid-7-mft-magnetization-tteal{fill:var(--fig-teal)}
+    .solid-7-mft-magnetization-saccent{fill:none;stroke:var(--fig-accent)}
+    .solid-7-mft-magnetization-faccent{fill:var(--fig-accent);stroke:none}
+    .solid-7-mft-magnetization-taccent{fill:var(--fig-accent)}
+    .solid-7-mft-magnetization-spaper{fill:none;stroke:var(--fig-paper)}
+    .solid-7-mft-magnetization-fpaper{fill:var(--fig-paper);stroke:none}
+    .solid-7-mft-magnetization-tpaper{fill:var(--fig-paper)}
+    .solid-7-mft-magnetization-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .solid-7-mft-magnetization-fsred{fill:var(--fig-soft-red);stroke:none}
+    .solid-7-mft-magnetization-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .solid-7-mft-magnetization-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .solid-7-mft-magnetization-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .solid-7-mft-magnetization-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .solid-7-mft-magnetization-fpaper{fill:var(--fig-paper)}
+    .solid-7-mft-magnetization-fpanel{fill:var(--fig-panel)}
+    .solid-7-mft-magnetization-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .solid-7-mft-magnetization-it{font-style:italic}
+    .solid-7-mft-magnetization-b{font-weight:600}
+  </style>
+  <line x1="80.0" y1="25.0" x2="80.0" y2="385.0" class="solid-7-mft-magnetization-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="194.3" y1="25.0" x2="194.3" y2="385.0" class="solid-7-mft-magnetization-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="308.6" y1="25.0" x2="308.6" y2="385.0" class="solid-7-mft-magnetization-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="422.9" y1="25.0" x2="422.9" y2="385.0" class="solid-7-mft-magnetization-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="537.1" y1="25.0" x2="537.1" y2="385.0" class="solid-7-mft-magnetization-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="651.4" y1="25.0" x2="651.4" y2="385.0" class="solid-7-mft-magnetization-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="80.0" y1="385.0" x2="680.0" y2="385.0" class="solid-7-mft-magnetization-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="80.0" y1="316.4" x2="680.0" y2="316.4" class="solid-7-mft-magnetization-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="80.0" y1="247.9" x2="680.0" y2="247.9" class="solid-7-mft-magnetization-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="80.0" y1="179.3" x2="680.0" y2="179.3" class="solid-7-mft-magnetization-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="80.0" y1="110.7" x2="680.0" y2="110.7" class="solid-7-mft-magnetization-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="80.0" y1="42.1" x2="680.0" y2="42.1" class="solid-7-mft-magnetization-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="80.0" y1="385.0" x2="680.0" y2="385.0" class="solid-7-mft-magnetization-sink" style="stroke-width:1.3"/>
+  <line x1="80.0" y1="25.0" x2="80.0" y2="385.0" class="solid-7-mft-magnetization-sink" style="stroke-width:1.3"/>
+  <line x1="80.0" y1="385.0" x2="80.0" y2="390.0" class="solid-7-mft-magnetization-sink" style="stroke-width:1"/>
+  <text x="80.0" y="404.0" class="solid-7-mft-magnetization-tink" style="font-size:14px" text-anchor="middle">0</text>
+  <line x1="194.3" y1="385.0" x2="194.3" y2="390.0" class="solid-7-mft-magnetization-sink" style="stroke-width:1"/>
+  <text x="194.3" y="404.0" class="solid-7-mft-magnetization-tink" style="font-size:14px" text-anchor="middle">0.2</text>
+  <line x1="308.6" y1="385.0" x2="308.6" y2="390.0" class="solid-7-mft-magnetization-sink" style="stroke-width:1"/>
+  <text x="308.6" y="404.0" class="solid-7-mft-magnetization-tink" style="font-size:14px" text-anchor="middle">0.4</text>
+  <line x1="422.9" y1="385.0" x2="422.9" y2="390.0" class="solid-7-mft-magnetization-sink" style="stroke-width:1"/>
+  <text x="422.9" y="404.0" class="solid-7-mft-magnetization-tink" style="font-size:14px" text-anchor="middle">0.6</text>
+  <line x1="537.1" y1="385.0" x2="537.1" y2="390.0" class="solid-7-mft-magnetization-sink" style="stroke-width:1"/>
+  <text x="537.1" y="404.0" class="solid-7-mft-magnetization-tink" style="font-size:14px" text-anchor="middle">0.8</text>
+  <line x1="651.4" y1="385.0" x2="651.4" y2="390.0" class="solid-7-mft-magnetization-sink" style="stroke-width:1"/>
+  <text x="651.4" y="404.0" class="solid-7-mft-magnetization-tink" style="font-size:14px" text-anchor="middle">1</text>
+  <line x1="75.0" y1="385.0" x2="80.0" y2="385.0" class="solid-7-mft-magnetization-sink" style="stroke-width:1"/>
+  <text x="72.0" y="389.5" class="solid-7-mft-magnetization-tink" style="font-size:14px" text-anchor="end">0</text>
+  <line x1="75.0" y1="316.4" x2="80.0" y2="316.4" class="solid-7-mft-magnetization-sink" style="stroke-width:1"/>
+  <text x="72.0" y="320.9" class="solid-7-mft-magnetization-tink" style="font-size:14px" text-anchor="end">0.2</text>
+  <line x1="75.0" y1="247.9" x2="80.0" y2="247.9" class="solid-7-mft-magnetization-sink" style="stroke-width:1"/>
+  <text x="72.0" y="252.4" class="solid-7-mft-magnetization-tink" style="font-size:14px" text-anchor="end">0.4</text>
+  <line x1="75.0" y1="179.3" x2="80.0" y2="179.3" class="solid-7-mft-magnetization-sink" style="stroke-width:1"/>
+  <text x="72.0" y="183.8" class="solid-7-mft-magnetization-tink" style="font-size:14px" text-anchor="end">0.6</text>
+  <line x1="75.0" y1="110.7" x2="80.0" y2="110.7" class="solid-7-mft-magnetization-sink" style="stroke-width:1"/>
+  <text x="72.0" y="115.2" class="solid-7-mft-magnetization-tink" style="font-size:14px" text-anchor="end">0.8</text>
+  <line x1="75.0" y1="42.1" x2="80.0" y2="42.1" class="solid-7-mft-magnetization-sink" style="stroke-width:1"/>
+  <text x="72.0" y="46.6" class="solid-7-mft-magnetization-tink" style="font-size:14px" text-anchor="end">1</text>
+  <polyline points="80.0,42.1 201.3,42.2 226.7,42.4 247.8,42.9 268.9,43.8 290.0,45.3 311.2,47.4 328.1,49.6 349.2,53.2 370.3,57.8 391.5,63.4 408.4,68.7 429.5,76.5 446.4,83.7 463.3,91.8 480.2,101.0 497.1,111.4 514.0,123.0 522.4,129.4 530.9,136.1 543.6,147.1 556.3,159.3 568.9,172.7 581.6,187.8 590.1,198.9 594.3,204.9 601.2,215.2 607.5,225.5 613.5,236.2 619.0,246.7 624.1,257.7 628.7,268.6 633.0,279.9 636.8,290.9 640.2,302.5 643.1,313.7 645.7,325.7 647.7,337.1 649.4,349.8 650.6,361.9 651.1,371.6 651.4,385.0 680.0,385.0" class="solid-7-mft-magnetization-sblue" style="stroke-width:2.4;stroke-linejoin:round"/>
+  <polyline points="80.0,42.1 184.4,42.2 205.5,42.5 226.7,43.2 247.8,44.3 268.9,46.0 290.0,48.5 311.2,51.7 336.5,56.6 357.6,61.7 378.8,67.7 399.9,74.7 421.0,82.8 437.9,90.1 459.1,100.4 476.0,109.7 492.9,119.9 509.8,131.3 526.7,144.0 539.4,154.6 552.0,166.1 564.7,178.7 577.4,192.8 590.1,208.5 597.4,218.7 604.3,229.0 610.7,239.2 616.7,249.9 622.1,260.5 627.3,271.7 631.9,282.7 635.9,293.6 639.4,304.2 642.5,315.5 645.1,326.3 647.4,338.1 649.1,349.5 650.3,359.9 651.1,372.3 651.4,385.0 680.0,385.0" class="solid-7-mft-magnetization-sgreen" style="stroke-width:2.4;stroke-linejoin:round"/>
+  <polyline points="80.0,42.1 125.2,42.2 146.4,42.5 167.5,43.4 184.4,44.8 205.5,47.3 230.9,51.3 252.0,55.4 277.4,61.0 306.9,68.6 332.3,75.9 357.6,84.1 383.0,93.1 408.4,103.2 433.7,114.4 454.8,124.7 476.0,136.2 492.9,146.2 509.8,157.1 526.7,169.1 543.6,182.4 556.3,193.3 568.9,205.3 581.6,218.6 594.3,233.4 601.2,242.3 607.5,251.1 613.5,260.2 619.0,269.2 624.1,278.6 629.0,288.3 633.3,297.9 637.1,307.3 640.2,316.2 643.1,325.6 645.7,335.6 647.7,345.1 649.4,355.7 650.6,365.8 651.1,373.8 651.4,385.0 680.0,385.0" class="solid-7-mft-magnetization-samber" style="stroke-width:2.4;stroke-linejoin:round"/>
+  <circle cx="194.3" cy="45.6" r="5.5" class="solid-7-mft-magnetization-fpaper" style="stroke:var(--fig-muted);stroke-width:2"/>
+  <circle cx="308.6" cy="55.9" r="5.5" class="solid-7-mft-magnetization-fpaper" style="stroke:var(--fig-muted);stroke-width:2"/>
+  <circle cx="422.9" cy="79.9" r="5.5" class="solid-7-mft-magnetization-fpaper" style="stroke:var(--fig-muted);stroke-width:2"/>
+  <circle cx="537.1" cy="127.9" r="5.5" class="solid-7-mft-magnetization-fpaper" style="stroke:var(--fig-muted);stroke-width:2"/>
+  <circle cx="594.3" cy="175.9" r="5.5" class="solid-7-mft-magnetization-fpaper" style="stroke:var(--fig-muted);stroke-width:2"/>
+  <circle cx="622.9" cy="220.4" r="5.5" class="solid-7-mft-magnetization-fpaper" style="stroke:var(--fig-muted);stroke-width:2"/>
+  <line x1="470.0" y1="60.0" x2="500.0" y2="60.0" class="solid-7-mft-magnetization-sblue" style="stroke-width:2.6"/>
+  <text x="508.0" y="65.0" class="solid-7-mft-magnetization-tink" style="font-size:14px" text-anchor="start">S = 1/2 (평균장)</text>
+  <line x1="470.0" y1="82.0" x2="500.0" y2="82.0" class="solid-7-mft-magnetization-sgreen" style="stroke-width:2.6"/>
+  <text x="508.0" y="87.0" class="solid-7-mft-magnetization-tink" style="font-size:14px" text-anchor="start">S = 1 (평균장)</text>
+  <line x1="470.0" y1="104.0" x2="500.0" y2="104.0" class="solid-7-mft-magnetization-samber" style="stroke-width:2.6"/>
+  <text x="508.0" y="109.0" class="solid-7-mft-magnetization-tink" style="font-size:14px" text-anchor="start">S = 7/2 (평균장)</text>
+  <circle cx="485.0" cy="126.0" r="5.5" class="solid-7-mft-magnetization-fpaper" style="stroke:var(--fig-muted);stroke-width:2"/>
+  <text x="508.0" y="131.0" class="solid-7-mft-magnetization-tink" style="font-size:14px" text-anchor="start">실측 경향 (모의 자료)</text>
+  <text x="380.0" y="432.0" class="solid-7-mft-magnetization-tink" style="font-size:15px" text-anchor="middle">T / T_C</text>
+  <text x="24.0" y="206.7" class="solid-7-mft-magnetization-tink" style="font-size:15px" text-anchor="middle" transform="rotate(-90 24.0 206.7)">M(T) / M(0)</text>
+  <rect x="110.0" y="193.0" width="302.0" height="186.0" rx="0" class="solid-7-mft-magnetization-fpaper" style="stroke:var(--fig-line);stroke-width:1"/>
+  <line x1="165.0" y1="215.0" x2="165.0" y2="335.0" class="solid-7-mft-magnetization-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="280.0" y1="215.0" x2="280.0" y2="335.0" class="solid-7-mft-magnetization-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="395.0" y1="215.0" x2="395.0" y2="335.0" class="solid-7-mft-magnetization-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="165.0" y1="335.0" x2="395.0" y2="335.0" class="solid-7-mft-magnetization-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="165.0" y1="275.0" x2="395.0" y2="275.0" class="solid-7-mft-magnetization-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="165.0" y1="215.0" x2="395.0" y2="215.0" class="solid-7-mft-magnetization-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="165.0" y1="335.0" x2="395.0" y2="335.0" class="solid-7-mft-magnetization-sink" style="stroke-width:1.3"/>
+  <line x1="165.0" y1="215.0" x2="165.0" y2="335.0" class="solid-7-mft-magnetization-sink" style="stroke-width:1.3"/>
+  <line x1="165.0" y1="335.0" x2="165.0" y2="340.0" class="solid-7-mft-magnetization-sink" style="stroke-width:1"/>
+  <text x="165.0" y="354.0" class="solid-7-mft-magnetization-tink" style="font-size:13px" text-anchor="middle">0</text>
+  <line x1="280.0" y1="335.0" x2="280.0" y2="340.0" class="solid-7-mft-magnetization-sink" style="stroke-width:1"/>
+  <text x="280.0" y="354.0" class="solid-7-mft-magnetization-tink" style="font-size:13px" text-anchor="middle">0.25</text>
+  <line x1="395.0" y1="335.0" x2="395.0" y2="340.0" class="solid-7-mft-magnetization-sink" style="stroke-width:1"/>
+  <text x="395.0" y="354.0" class="solid-7-mft-magnetization-tink" style="font-size:13px" text-anchor="middle">0.5</text>
+  <line x1="160.0" y1="335.0" x2="165.0" y2="335.0" class="solid-7-mft-magnetization-sink" style="stroke-width:1"/>
+  <text x="157.0" y="339.5" class="solid-7-mft-magnetization-tink" style="font-size:13px" text-anchor="end">0.9</text>
+  <line x1="160.0" y1="275.0" x2="165.0" y2="275.0" class="solid-7-mft-magnetization-sink" style="stroke-width:1"/>
+  <text x="157.0" y="279.5" class="solid-7-mft-magnetization-tink" style="font-size:13px" text-anchor="end">0.95</text>
+  <line x1="160.0" y1="215.0" x2="165.0" y2="215.0" class="solid-7-mft-magnetization-sink" style="stroke-width:1"/>
+  <text x="157.0" y="219.5" class="solid-7-mft-magnetization-tink" style="font-size:13px" text-anchor="end">1</text>
+  <polyline points="165.0,215.0 246.6,215.0 272.5,215.5 283.7,216.0 294.8,217.0 305.9,218.6 315.2,220.4 326.3,223.3 337.5,227.2 348.6,232.1 357.9,237.0 367.2,242.8 376.4,249.6 385.7,257.3 395.0,266.0" class="solid-7-mft-magnetization-sblue" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <polyline points="165.0,215.0 174.3,215.5 185.9,216.8 197.5,218.5 211.5,220.9 225.4,223.7 239.3,226.9 267.2,234.2 297.4,243.4 329.9,254.4 362.5,266.6 395.0,279.9" class="solid-7-mft-magnetization-sink" style="stroke-width:1.8;stroke-linejoin:round;stroke-dasharray:5 3"/>
+  <circle cx="257.0" cy="227.0" r="4.5" class="solid-7-mft-magnetization-fpaper" style="stroke:var(--fig-muted);stroke-width:1.8"/>
+  <circle cx="349.0" cy="263.0" r="4.5" class="solid-7-mft-magnetization-fpaper" style="stroke:var(--fig-muted);stroke-width:1.8"/>
+  <text x="171.0" y="208.0" class="solid-7-mft-magnetization-tink solid-7-mft-magnetization-b" style="font-size:13px" text-anchor="start">저온 끝 확대</text>
+  <text x="393.0" y="227.6" class="solid-7-mft-magnetization-tblue solid-7-mft-magnetization-halo" style="font-size:13px" text-anchor="end">평균장</text>
+  <text x="381.2" y="317.0" class="solid-7-mft-magnetization-tink" style="font-size:13px" text-anchor="end">∝ T<tspan dy="-5" style="font-size:9px">3/2</tspan><tspan dy="5">​</tspan></text>
+  <text x="280.0" y="369.0" class="solid-7-mft-magnetization-tink" style="font-size:13px" text-anchor="middle">T / T_C</text>
+</svg>

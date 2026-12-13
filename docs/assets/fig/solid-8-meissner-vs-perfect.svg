@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" role="img" aria-labelledby="t-solid-8-meissner-vs-perfect d-solid-8-meissner-vs-perfect">
+  <title id="t-solid-8-meissner-vs-perfect">그림 고체물리학 8-1 장 속에서 식힌 완전 도체와 초전도체</title>
+  <desc id="d-solid-8-meissner-vs-perfect">위 행은 저항만 0 인 가상의 완전 도체, 아래 행은 초전도체이다. (가) T &gt; T_c 에서 위로 향한 외부 장 B₀ 이 두 구를 똑같이 꿰뚫는다. (나) 장을 건 채 T &lt; T_c 로 식히면 완전 도체 속 장은 그대로 얼어붙지만, 초전도체는 표면 전류(빨간 고리)로 장을 밀어내어 장선이 구를 돌아 나간다. (다) 외부 장을 끄면 완전 도체에는 장이 갇히고 표면 전류가 바깥에 쌍극자 장을 만들며, 초전도체는 안팎 모두 장이 없다. 장선은 축 대칭 흐름 함수로 계산했다.</desc>
+  <style>
+    .solid-8-meissner-vs-perfect-sink{fill:none;stroke:var(--fig-ink)}
+    .solid-8-meissner-vs-perfect-fink{fill:var(--fig-ink);stroke:none}
+    .solid-8-meissner-vs-perfect-tink{fill:var(--fig-ink)}
+    .solid-8-meissner-vs-perfect-smuted{fill:none;stroke:var(--fig-muted)}
+    .solid-8-meissner-vs-perfect-fmuted{fill:var(--fig-muted);stroke:none}
+    .solid-8-meissner-vs-perfect-tmuted{fill:var(--fig-muted)}
+    .solid-8-meissner-vs-perfect-sline{fill:none;stroke:var(--fig-line)}
+    .solid-8-meissner-vs-perfect-fline{fill:var(--fig-line);stroke:none}
+    .solid-8-meissner-vs-perfect-tline{fill:var(--fig-line)}
+    .solid-8-meissner-vs-perfect-sblue{fill:none;stroke:var(--fig-blue)}
+    .solid-8-meissner-vs-perfect-fblue{fill:var(--fig-blue);stroke:none}
+    .solid-8-meissner-vs-perfect-tblue{fill:var(--fig-blue)}
+    .solid-8-meissner-vs-perfect-sred{fill:none;stroke:var(--fig-red)}
+    .solid-8-meissner-vs-perfect-fred{fill:var(--fig-red);stroke:none}
+    .solid-8-meissner-vs-perfect-tred{fill:var(--fig-red)}
+    .solid-8-meissner-vs-perfect-sgreen{fill:none;stroke:var(--fig-green)}
+    .solid-8-meissner-vs-perfect-fgreen{fill:var(--fig-green);stroke:none}
+    .solid-8-meissner-vs-perfect-tgreen{fill:var(--fig-green)}
+    .solid-8-meissner-vs-perfect-samber{fill:none;stroke:var(--fig-amber)}
+    .solid-8-meissner-vs-perfect-famber{fill:var(--fig-amber);stroke:none}
+    .solid-8-meissner-vs-perfect-tamber{fill:var(--fig-amber)}
+    .solid-8-meissner-vs-perfect-sviolet{fill:none;stroke:var(--fig-violet)}
+    .solid-8-meissner-vs-perfect-fviolet{fill:var(--fig-violet);stroke:none}
+    .solid-8-meissner-vs-perfect-tviolet{fill:var(--fig-violet)}
+    .solid-8-meissner-vs-perfect-steal{fill:none;stroke:var(--fig-teal)}
+    .solid-8-meissner-vs-perfect-fteal{fill:var(--fig-teal);stroke:none}
+    .solid-8-meissner-vs-perfect-tteal{fill:var(--fig-teal)}
+    .solid-8-meissner-vs-perfect-saccent{fill:none;stroke:var(--fig-accent)}
+    .solid-8-meissner-vs-perfect-faccent{fill:var(--fig-accent);stroke:none}
+    .solid-8-meissner-vs-perfect-taccent{fill:var(--fig-accent)}
+    .solid-8-meissner-vs-perfect-spaper{fill:none;stroke:var(--fig-paper)}
+    .solid-8-meissner-vs-perfect-fpaper{fill:var(--fig-paper);stroke:none}
+    .solid-8-meissner-vs-perfect-tpaper{fill:var(--fig-paper)}
+    .solid-8-meissner-vs-perfect-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .solid-8-meissner-vs-perfect-fsred{fill:var(--fig-soft-red);stroke:none}
+    .solid-8-meissner-vs-perfect-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .solid-8-meissner-vs-perfect-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .solid-8-meissner-vs-perfect-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .solid-8-meissner-vs-perfect-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .solid-8-meissner-vs-perfect-fpaper{fill:var(--fig-paper)}
+    .solid-8-meissner-vs-perfect-fpanel{fill:var(--fig-panel)}
+    .solid-8-meissner-vs-perfect-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .solid-8-meissner-vs-perfect-it{font-style:italic}
+    .solid-8-meissner-vs-perfect-b{font-weight:600}
+  </style>
+  <text x="114.0" y="30.0" class="solid-8-meissner-vs-perfect-tink solid-8-meissner-vs-perfect-b" style="font-size:15px" text-anchor="middle">(가) T &gt; T_c, 장 B₀ 을 걺</text>
+  <text x="360.0" y="30.0" class="solid-8-meissner-vs-perfect-tink solid-8-meissner-vs-perfect-b" style="font-size:15px" text-anchor="middle">(나) 장 속에서 T &lt; T_c 로 냉각</text>
+  <text x="606.0" y="30.0" class="solid-8-meissner-vs-perfect-tink solid-8-meissner-vs-perfect-b" style="font-size:15px" text-anchor="middle">(다) 외부 장을 끔</text>
+  <text x="14.0" y="50.0" class="solid-8-meissner-vs-perfect-taccent solid-8-meissner-vs-perfect-b" style="font-size:15px" text-anchor="start">완전 도체</text>
+  <polyline points="38.4,241.8 38.4,58.2" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <polyline points="63.6,241.8 63.6,58.2" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <polyline points="88.8,241.8 88.8,58.2" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <polyline points="114.0,241.8 114.0,58.2" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <polyline points="139.2,241.8 139.2,58.2" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <polyline points="164.4,241.8 164.4,58.2" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <polyline points="189.6,241.8 189.6,58.2" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <circle cx="114.0" cy="150.0" r="36.0" class="solid-8-meissner-vs-perfect-fpanel" style="stroke:var(--fig-ink);stroke-width:1.6"/>
+  <line x1="38.4" y1="105.4" x2="38.4" y2="101.6" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5"/>
+  <polygon points="38.4,94.6 42.4,102.6 34.4,102.6" class="solid-8-meissner-vs-perfect-fblue"/>
+  <line x1="189.6" y1="105.4" x2="189.6" y2="101.6" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5"/>
+  <polygon points="189.6,94.6 193.6,102.6 185.6,102.6" class="solid-8-meissner-vs-perfect-fblue"/>
+  <text x="114.0" y="263.8" class="solid-8-meissner-vs-perfect-tink" style="font-size:15px" text-anchor="middle">내부 B = B₀</text>
+  <polyline points="284.4,241.8 284.4,58.2" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <polyline points="309.6,241.8 309.6,58.2" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <polyline points="334.8,241.8 334.8,58.2" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <polyline points="360.0,241.8 360.0,58.2" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <polyline points="385.2,241.8 385.2,58.2" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <polyline points="410.4,241.8 410.4,58.2" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <polyline points="435.6,241.8 435.6,58.2" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <circle cx="360.0" cy="150.0" r="36.0" class="solid-8-meissner-vs-perfect-fsteal" style="stroke:var(--fig-ink);stroke-width:1.6"/>
+  <line x1="284.4" y1="105.4" x2="284.4" y2="101.6" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5"/>
+  <polygon points="284.4,94.6 288.4,102.6 280.4,102.6" class="solid-8-meissner-vs-perfect-fblue"/>
+  <line x1="435.6" y1="105.4" x2="435.6" y2="101.6" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5"/>
+  <polygon points="435.6,94.6 439.6,102.6 431.6,102.6" class="solid-8-meissner-vs-perfect-fblue"/>
+  <text x="360.0" y="263.8" class="solid-8-meissner-vs-perfect-tink" style="font-size:15px" text-anchor="middle">내부 B = B₀</text>
+  <polyline points="577.2,171.6 577.2,128.4" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <polyline points="577.2,128.4 571.9,128.5 566.7,129.6 561.9,131.5 557.9,134.0 554.4,137.4 551.9,141.2 550.3,145.6 549.8,149.9 550.2,154.2 551.8,158.6 554.2,162.4 557.7,165.8 561.9,168.5 566.7,170.4 571.9,171.5 577.2,171.6" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <polyline points="589.8,182.1 589.8,117.9" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <polyline points="589.8,117.9 585.2,112.9 580.9,108.8 576.1,104.8 570.9,101.0 565.2,97.3 560.4,94.6 554.1,91.5 548.8,89.2 542.0,86.8 536.3,85.1 530.5,83.7 524.5,82.7 517.0,81.9 511.0,81.6 504.9,81.7 498.9,82.1" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <polyline points="498.9,217.9 504.9,218.3 511.0,218.4 517.0,218.1 524.5,217.3 530.5,216.3 536.3,214.9 542.0,213.2 548.8,210.8 554.1,208.5 560.4,205.4 565.2,202.7 570.9,199.0 576.1,195.2 580.9,191.2 585.2,187.1 589.8,182.1" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <polyline points="606.0,241.8 606.0,237.1 606.0,232.4 606.0,227.7 606.0,223.0 606.0,218.3 606.0,213.6 606.0,208.8 606.0,204.1 606.0,199.4 606.0,194.7 606.0,190.0 606.0,185.3 606.0,180.6 606.0,175.9 606.0,171.2 606.0,166.5 606.0,161.8 606.0,157.1 606.0,152.4 606.0,147.6 606.0,142.9 606.0,138.2 606.0,133.5 606.0,128.8 606.0,124.1 606.0,119.4 606.0,114.7 606.0,110.0 606.0,105.3 606.0,100.6 606.0,95.9 606.0,91.2 606.0,86.4 606.0,81.7 606.0,77.0 606.0,72.3 606.0,67.6 606.0,62.9 606.0,58.2" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <polyline points="622.2,182.1 622.2,117.9" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <polyline points="622.2,117.9 626.8,112.9 631.1,108.8 635.9,104.8 641.1,101.0 646.8,97.3 651.6,94.6 657.9,91.5 663.2,89.2 670.0,86.8 675.7,85.1 681.5,83.7 687.5,82.7 695.0,81.9 701.0,81.6 707.1,81.7 713.1,82.1" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <polyline points="713.1,217.9 707.1,218.3 701.0,218.4 695.0,218.1 687.5,217.3 681.5,216.3 675.7,214.9 670.0,213.2 663.2,210.8 657.9,208.5 651.6,205.4 646.8,202.7 641.1,199.0 635.9,195.2 631.1,191.2 626.8,187.1 622.2,182.1" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <polyline points="634.8,171.6 634.8,128.4" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <polyline points="634.8,128.4 640.1,128.5 645.3,129.6 650.1,131.5 654.1,134.0 657.6,137.4 660.1,141.2 661.7,145.6 662.2,149.9 661.8,154.2 660.2,158.6 657.8,162.4 654.3,165.8 650.1,168.5 645.3,170.4 640.1,171.5 634.8,171.6" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <circle cx="606.0" cy="150.0" r="36.0" class="solid-8-meissner-vs-perfect-fsteal" style="stroke:var(--fig-ink);stroke-width:1.6"/>
+  <line x1="606.0" y1="160.0" x2="606.0" y2="145.0" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.6"/>
+  <polygon points="606.0,138.0 610.0,146.0 602.0,146.0" class="solid-8-meissner-vs-perfect-fblue"/>
+  <line x1="549.8" y1="141.0" x2="549.8" y2="152.0" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5"/>
+  <polygon points="549.8,159.0 545.8,151.0 553.8,151.0" class="solid-8-meissner-vs-perfect-fblue"/>
+  <line x1="662.2" y1="141.0" x2="662.2" y2="152.0" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5"/>
+  <polygon points="662.2,159.0 658.2,151.0 666.2,151.0" class="solid-8-meissner-vs-perfect-fblue"/>
+  <polyline points="643.4,150.0 643.0,151.7 642.4,152.6 640.5,154.2 637.8,155.7 632.2,157.7 627.6,158.8 619.8,160.0 614.1,160.5 605.3,160.8 593.6,160.2 585.6,159.1 580.9,158.0 575.0,156.1 572.1,154.6 570.9,153.8 569.3,152.1 568.6,150.4 568.8,148.7 570.0,147.0 570.9,146.2 573.5,144.7 578.7,142.6 583.2,141.4 590.8,140.1 596.4,139.6 605.3,139.2 614.1,139.5 619.8,140.0 627.6,141.2 632.2,142.3 636.1,143.6 640.5,145.8 641.6,146.6 643.0,148.3 643.4,150.0" class="solid-8-meissner-vs-perfect-sred" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <line x1="592.0" y1="160.8" x2="611.0" y2="160.8" class="solid-8-meissner-vs-perfect-sred" style="stroke-width:2.2"/>
+  <polygon points="620.0,160.8 610.0,165.8 610.0,155.8" class="solid-8-meissner-vs-perfect-fred"/>
+  <text x="654.0" y="204.0" class="solid-8-meissner-vs-perfect-tred" style="font-size:13px" text-anchor="start">표면 전류</text>
+  <text x="606.0" y="263.8" class="solid-8-meissner-vs-perfect-tink" style="font-size:15px" text-anchor="middle">내부 B = 갇힌 장(≈ B₀)</text>
+  <text x="14.0" y="295.0" class="solid-8-meissner-vs-perfect-taccent solid-8-meissner-vs-perfect-b" style="font-size:15px" text-anchor="start">초전도체</text>
+  <polyline points="38.4,486.8 38.4,303.2" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <polyline points="63.6,486.8 63.6,303.2" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <polyline points="88.8,486.8 88.8,303.2" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <polyline points="114.0,486.8 114.0,303.2" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <polyline points="139.2,486.8 139.2,303.2" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <polyline points="164.4,486.8 164.4,303.2" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <polyline points="189.6,486.8 189.6,303.2" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <circle cx="114.0" cy="395.0" r="36.0" class="solid-8-meissner-vs-perfect-fpanel" style="stroke:var(--fig-ink);stroke-width:1.6"/>
+  <line x1="38.4" y1="350.4" x2="38.4" y2="346.6" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5"/>
+  <polygon points="38.4,339.6 42.4,347.6 34.4,347.6" class="solid-8-meissner-vs-perfect-fblue"/>
+  <line x1="189.6" y1="350.4" x2="189.6" y2="346.6" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5"/>
+  <polygon points="189.6,339.6 193.6,347.6 185.6,347.6" class="solid-8-meissner-vs-perfect-fblue"/>
+  <text x="114.0" y="508.8" class="solid-8-meissner-vs-perfect-tink" style="font-size:15px" text-anchor="middle">내부 B = B₀</text>
+  <polyline points="283.3,486.8 282.6,459.7 280.9,415.5 280.6,395.2 280.9,375.0 282.6,330.3 283.3,303.2" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <polyline points="308.6,486.8 308.0,469.8 307.1,455.0 306.0,441.2 302.9,411.8 302.3,403.1 302.1,395.2 302.3,386.9 302.9,378.2 306.0,348.8 307.1,335.0 308.0,320.2 308.6,303.2" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <polyline points="334.1,486.8 333.1,462.4 332.3,453.7 331.3,446.3 330.1,440.3 328.6,434.8 322.3,417.3 320.2,410.4 318.7,402.6 318.2,395.2 318.7,387.4 320.2,379.6 322.3,372.7 328.6,355.2 330.1,349.7 331.3,343.7 332.3,336.3 333.1,327.6 334.1,303.2" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <polyline points="360.0,359.0 360.0,356.1 360.0,353.1 360.0,350.2 360.0,347.3 360.0,344.3 360.0,341.4 360.0,338.4 360.0,335.5 360.0,332.6 360.0,329.6 360.0,326.7 360.0,323.8 360.0,320.8 360.0,317.9 360.0,314.9 360.0,312.0 360.0,309.1 360.0,306.1 360.0,303.2" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <polyline points="360.0,486.8 360.0,483.9 360.0,480.9 360.0,478.0 360.0,475.1 360.0,472.1 360.0,469.2 360.0,466.2 360.0,463.3 360.0,460.4 360.0,457.4 360.0,454.5 360.0,451.6 360.0,448.6 360.0,445.7 360.0,442.7 360.0,439.8 360.0,436.9 360.0,433.9 360.0,431.0" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <polyline points="385.9,486.8 386.9,462.4 387.7,453.7 388.7,446.3 389.9,440.3 391.4,434.8 397.7,417.3 399.8,410.4 401.3,402.6 401.8,395.2 401.3,387.4 399.8,379.6 397.7,372.7 391.4,355.2 389.9,349.7 388.7,343.7 387.7,336.3 386.9,327.6 385.9,303.2" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <polyline points="411.4,486.8 412.0,469.8 412.9,455.0 414.0,441.2 417.1,411.8 417.7,403.1 417.9,395.2 417.7,386.9 417.1,378.2 414.0,348.8 412.9,335.0 412.0,320.2 411.4,303.2" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <polyline points="436.7,486.8 437.4,459.7 439.1,415.5 439.4,395.2 439.1,375.0 437.4,330.3 436.7,303.2" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5;stroke-linejoin:round"/>
+  <circle cx="360.0" cy="395.0" r="36.0" class="solid-8-meissner-vs-perfect-fsteal" style="stroke:var(--fig-ink);stroke-width:1.6"/>
+  <line x1="282.3" y1="350.4" x2="282.3" y2="346.6" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5"/>
+  <polygon points="282.3,339.6 286.3,347.6 278.3,347.6" class="solid-8-meissner-vs-perfect-fblue"/>
+  <line x1="437.7" y1="350.4" x2="437.7" y2="346.6" class="solid-8-meissner-vs-perfect-sblue" style="stroke-width:1.5"/>
+  <polygon points="437.7,339.6 441.7,347.6 433.7,347.6" class="solid-8-meissner-vs-perfect-fblue"/>
+  <polyline points="397.4,395.0 397.0,396.7 395.6,398.4 393.3,400.0 388.3,402.1 381.6,403.8 376.5,404.7 371.0,405.3 362.2,405.8 353.3,405.6 347.6,405.2 342.1,404.5 334.9,403.0 330.8,401.8 326.1,399.6 324.0,398.0 322.8,396.3 322.6,395.4 322.8,393.7 324.0,392.0 324.9,391.2 327.5,389.7 332.7,387.6 337.2,386.4 344.8,385.1 353.3,384.4 359.3,384.2 365.2,384.3 373.8,385.0 381.6,386.2 386.2,387.3 391.8,389.3 394.5,390.8 396.4,392.4 397.0,393.3 397.4,395.0" class="solid-8-meissner-vs-perfect-sred" style="stroke-width:2.2;stroke-linejoin:round"/>
+  <line x1="374.0" y1="405.8" x2="355.0" y2="405.8" class="solid-8-meissner-vs-perfect-sred" style="stroke-width:2.2"/>
+  <polygon points="346.0,405.8 356.0,400.8 356.0,410.8" class="solid-8-meissner-vs-perfect-fred"/>
+  <text x="408.0" y="449.0" class="solid-8-meissner-vs-perfect-tred" style="font-size:13px" text-anchor="start">표면 전류</text>
+  <text x="360.0" y="508.8" class="solid-8-meissner-vs-perfect-tink" style="font-size:15px" text-anchor="middle">내부 B = 0</text>
+  <circle cx="606.0" cy="395.0" r="36.0" class="solid-8-meissner-vs-perfect-fsteal" style="stroke:var(--fig-ink);stroke-width:1.6"/>
+  <text x="606.0" y="508.8" class="solid-8-meissner-vs-perfect-tink" style="font-size:15px" text-anchor="middle">내부 B = 0</text>
+  <line x1="227.0" y1="150.0" x2="236.0" y2="150.0" class="solid-8-meissner-vs-perfect-smuted" style="stroke-width:1.6"/>
+  <polygon points="243.0,150.0 235.0,154.0 235.0,146.0" class="solid-8-meissner-vs-perfect-fmuted"/>
+  <line x1="227.0" y1="395.0" x2="236.0" y2="395.0" class="solid-8-meissner-vs-perfect-smuted" style="stroke-width:1.6"/>
+  <polygon points="243.0,395.0 235.0,399.0 235.0,391.0" class="solid-8-meissner-vs-perfect-fmuted"/>
+  <line x1="474.0" y1="150.0" x2="483.0" y2="150.0" class="solid-8-meissner-vs-perfect-smuted" style="stroke-width:1.6"/>
+  <polygon points="490.0,150.0 482.0,154.0 482.0,146.0" class="solid-8-meissner-vs-perfect-fmuted"/>
+  <line x1="474.0" y1="395.0" x2="483.0" y2="395.0" class="solid-8-meissner-vs-perfect-smuted" style="stroke-width:1.6"/>
+  <polygon points="490.0,395.0 482.0,399.0 482.0,391.0" class="solid-8-meissner-vs-perfect-fmuted"/>
+  <text x="360.0" y="548.0" class="solid-8-meissner-vs-perfect-tmuted" style="font-size:13px" text-anchor="middle">파란 선: 장선(위쪽 방향)  빨간 고리: 표면 전류(앞쪽 호의 화살표가 흐름 방향)</text>
+</svg>
