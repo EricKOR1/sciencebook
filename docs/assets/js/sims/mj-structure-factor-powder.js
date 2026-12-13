@@ -36,7 +36,7 @@
     var out = [];
     Object.keys(groups).forEach(function (N) {
       var g = groups[N], th = Math.asin(lam * Math.sqrt(g.N) / (2 * a));
-      if (th * 360 / Math.PI < 10) return;      // 그래프 범위(2θ ≥ 10°) 밖
+      if (th * 360 / Math.PI < 5) return;       // 그래프 범위(2θ ≥ 5°) 밖
       var LP = lp ? (1 + Math.pow(Math.cos(2 * th), 2)) / (Math.pow(Math.sin(th), 2) * Math.cos(th)) : 1;
       out.push({ N: g.N, tt: 2 * th * 180 / Math.PI, I: g.sum * LP, s2: g.sum, fam: Object.keys(g.fam).sort(function (x, y) { return y.localeCompare(x); }), mult: g.fam });
     });
@@ -51,7 +51,7 @@
 
   Sims.register('mj-structure-factor-powder', {
     title: '구조 인자와 분말 회절 무늬',
-    caption: '구조 단추로 관용 입방 세포(위의 작은 입체 그림, 끌어서 돌린다)를 고르고 격자 상수 a, 파장, 두 원자의 형상 인자 비 f_B/f_A(초록 A 자리 1, 보라 B 자리)를 바꾸어 보자. 아래 그래프는 2θ = 10°~150° 에 나타나는 반사를 막대로 그린 것으로, 높이는 같은 h² + k² + l² 에 속하는 모든 (hkl) 의 |S|² 를 더한 값(다중도 포함)에 로런츠–편광 인자 (1 + cos²2θ)/(sin²θ cosθ) 를 곱해(켜고 끌 수 있다) 가장 센 것을 100 으로 맞춘 것이다. f_B/f_A 를 1 로 옮기면 염화 나트륨은 격자 상수 a/2 인 단순 입방처럼(KCl), 염화 세슘은 체심 입방처럼 보이고, 섬아연석은 다이아몬드가 되어 h + k + l = 4m + 2 인 반사가 사라진다. 형상 인자의 각 의존, 열진동(디바이–발러 인자), 흡수는 무시했다. 맨 아래 표는 sin²θ 를 첫 봉우리 값으로 나눈 비와 h² + k² + l² 이다.',
+    caption: '구조 단추로 관용 입방 세포(위의 작은 입체 그림, 끌어서 돌린다)를 고르고 격자 상수 a, 파장, 두 원자의 형상 인자 비 f_B/f_A(초록 A 자리 1, 보라 B 자리)를 바꾸어 보자. 아래 그래프는 2θ = 5°~150° 에 나타나는 반사를 막대로 그린 것으로, 높이는 같은 h² + k² + l² 에 속하는 모든 (hkl) 의 |S|² 를 더한 값(다중도 포함)에 로런츠–편광 인자 (1 + cos²2θ)/(sin²θ cosθ) 를 곱해(켜고 끌 수 있다) 가장 센 것을 100 으로 맞춘 것이다. f_B/f_A 를 1 로 옮기면 염화 나트륨은 격자 상수 a/2 인 단순 입방처럼(KCl), 염화 세슘은 체심 입방처럼 보이고, 섬아연석은 다이아몬드가 되어 h + k + l = 4m + 2 인 반사가 사라진다. 형상 인자의 각 의존, 열진동(디바이–발러 인자), 흡수는 무시했다. 맨 아래 표는 sin²θ 를 첫 봉우리 값으로 나눈 비와 h² + k² + l² 이다.',
     init: function (api) {
       var st = { key: 'fcc', a: 3.615, lam: 1.5406, r: 1, lp: true };
       var S3 = api.scene3d({ aspect: function (w) { return w < 560 ? 0.62 : 0.3; }, yaw: 0.55, pitch: 0.32, dist: 9, scale: 0.27, label: '관용 입방 세포의 원자 배치',
@@ -113,7 +113,7 @@
         rdN.set(P.length + '개');
         rdR.set(hasB ? st.r.toFixed(2) : '이 구조에는 B 가 없다');
         var x0 = 44, x1 = w - 14, y0 = narrow ? 70 : 54, tblH = narrow ? 50 : 66, y1 = h - tblH - 36;
-        function X(t) { return x0 + (t - 10) / 140 * (x1 - x0); }
+        function X(t) { return x0 + (t - 5) / 145 * (x1 - x0); }
         function Y(v) { return y1 - v / 100 * (y1 - y0); }
         ctx.strokeStyle = T.figLine; ctx.lineWidth = 0.6; ctx.setLineDash([2, 4]);
         for (var t = 20; t <= 150; t += 10) { ctx.beginPath(); ctx.moveTo(X(t), y0); ctx.lineTo(X(t), y1); ctx.stroke(); }
