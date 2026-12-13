@@ -54,7 +54,7 @@
       '준위 깊이 Δ_d: Si 45, Ge 12, GaAs 6 meV, Δ_a: Si 45, Ge 10, GaAs 26 meV(탄소). E_F 가 띠 가장자리에 3k_BT 보다 가까워지면 비축퇴 근사가 깨진다는 경고가 뜬다.',
     init: function (api) {
       var st = { m: 'Si', lND: 16, lNA: 11, lT: Math.log10(150), wide: false };
-      var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.45 : 0.56; }, label: 'log n·log p 대 1000/T 그래프와 현재 온도의 띠 그림' });
+      var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.62 : 0.56; }, label: 'log n·log p 대 1000/T 그래프와 현재 온도의 띠 그림' });
       var ctx = cv.ctx;
       var gm = api.group(), mb = {};
       ['Si', 'Ge', 'GaAs'].forEach(function (k) {
@@ -74,7 +74,7 @@
         ctx.font = '12px ' + T.fontBody;
         var ND = Math.pow(10, st.lND), NA = st.lNA <= 11.001 ? 0 : Math.pow(10, st.lNA), Tk = Math.pow(10, st.lT);
         var G, B;
-        if (narrow) { G = { x: 46, y: 22, w: w - 58, h: h * 0.56 }; B = { x: 46, y: G.y + G.h + 44, w: w - 70, h: h - G.h - 80 }; }
+        if (narrow) { G = { x: 46, y: 22, w: w - 58, h: h * 0.56 }; B = { x: 46, y: G.y + G.h + 62, w: w - 70, h: h - G.y - G.h - 62 - 34 }; }
         else { G = { x: 52, y: 26, w: w * 0.6 - 60, h: h - 66 }; B = { x: w * 0.6 + 40, y: 26, w: w * 0.4 - 100, h: h - 66 }; }
         var xmax = st.wide ? 100 : 40, ymin = 2, ymax = 20;
         function X(v) { return G.x + v / xmax * G.w; } function Y(v) { return G.y + G.h - (v - ymin) / (ymax - ymin) * G.h; }
@@ -128,7 +128,7 @@
           [[R.log10n, T.figBlue], [R.log10p, T.figRed]].forEach(function (q) { if (q[0] > ymin && q[0] < ymax) { ctx.fillStyle = q[1]; ctx.beginPath(); ctx.arc(X(xc), Y(q[0]), 4.5, 0, 7); ctx.fill(); } });
           ctx.fillStyle = T.figInk; ctx.textAlign = xc > xmax * 0.75 ? 'right' : 'left'; ctx.fillText('T = ' + Tk.toFixed(Tk < 100 ? 1 : 0) + ' K', X(xc) + (xc > xmax * 0.75 ? -4 : 4), G.y + 14);
         } else { ctx.fillStyle = T.figMuted; ctx.textAlign = 'right'; ctx.fillText('현재 T 는 가로축 밖(→ 저온까지 보기)', G.x + G.w - 4, G.y + 14); }
-        ctx.textAlign = 'left'; ctx.fillStyle = T.figBlue; ctx.fillText('n', G.x + G.w - 40, G.y + G.h - 30); ctx.fillStyle = T.figRed; ctx.fillText('p', G.x + G.w - 28, G.y + G.h - 30); ctx.fillStyle = T.figMuted; ctx.fillText('n_i', G.x + G.w - 16, G.y + G.h - 30);
+        ctx.textAlign = 'left'; ctx.fillStyle = T.figBlue; ctx.fillText('n', G.x + G.w - 50, G.y + G.h - 30); ctx.fillStyle = T.figRed; ctx.fillText('p', G.x + G.w - 38, G.y + G.h - 30); ctx.fillStyle = T.figMuted; ctx.fillText('n_i', G.x + G.w - 26, G.y + G.h - 30);
         // 띠 그림
         drawBand(T, B, R, ND, NA);
         // 숫자판

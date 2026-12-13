@@ -184,7 +184,8 @@ Sims.register('mj-nuclide-chart-semf', {
         ctx.fillStyle = it[2]; ctx.globalAlpha = i === 5 ? 0.9 : 0.75;
         ctx.fillRect(x, Math.min(y0, y1), ww, Math.max(1, Math.abs(y1 - y0))); ctx.globalAlpha = 1;
         ctx.fillStyle = T.figInk; ctx.textAlign = 'center'; ctx.font = '11px ' + T.fontBody;
-        ctx.fillText(num(it[1], 2), x + ww / 2, it[1] >= 0 ? y1 - 4 : y1 + 12);
+        var dz = (b.w / n < 44 && i % 2) ? 11 : 0;
+        ctx.fillText(num(it[1], 2), x + ww / 2, it[1] >= 0 ? y1 - 4 - dz : y1 + 12 + dz);
         ctx.fillText(it[0], x + ww / 2, b.y + b.h + (b.w / n < 44 && i % 2 ? 26 : 14));
       });
       if (meas !== undefined) {

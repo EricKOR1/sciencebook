@@ -235,7 +235,7 @@
         var A = axes(T, g1, [-3, 3], [0, 2.2], '', 'I_max/I_c', [-3, -2, -1, 0, 1, 2, 3], [0, 1, 2]);
         curve(A, range(-3, 3, 600), function (x) { return 2 * Math.abs(Math.cos(Math.PI * x)); }, T.figMuted, 1.2, [5, 4]);
         curve(A, range(-3, 3, 600), function (x) { return PHYS.squidImax(tab, x); }, T.figRed, 2.2);
-        ctx.strokeStyle = T.figAmber; ctx.setLineDash([3, 3]); ctx.beginPath(); ctx.moveTo(A.X(-3), A.Y(st.ib)); ctx.lineTo(A.X(3), A.Y(Math.min(st.ib, 2.2))); ctx.stroke(); ctx.setLineDash([]);
+        if (st.ib <= 2.2) { ctx.strokeStyle = T.figAmber; ctx.setLineDash([3, 3]); ctx.beginPath(); ctx.moveTo(A.X(-3), A.Y(st.ib)); ctx.lineTo(A.X(3), A.Y(st.ib)); ctx.stroke(); ctx.setLineDash([]); }
         if (st.ib <= 2.2) txt('바이어스', A.X(3) - 2, A.Y(st.ib) - 4, T.figAmber, 'right', 11);
         dot(A.X(f), A.Y(im), T.figViolet, 5);
         var vf = function (x) { return PHYS.squidV(st.ib, PHYS.squidImax(tab, x)); };
@@ -244,7 +244,7 @@
         curve(B, range(-3, 3, 600), vf, T.figAmber, 2.2);
         dot(B.X(f), B.Y(vf(f)), T.figViolet, 5);
         var mn = 1e9, mx = 0; for (var q = 0; q < tab.length; q++) { mn = Math.min(mn, tab[q]); mx = Math.max(mx, tab[q]); }
-        r1.set('② 직류 SQUID'); r2.set('I_max/I_c = ' + im.toFixed(3) + '  (변조 깊이 ' + ((mx - mn) / mx * 100).toFixed(0) + ' %)'); r3.set('V/(I_cR) = ' + vf(f).toFixed(3));
+        r1.set('② 직류 SQUID'); r2.set('I_max/I_c = ' + im.toFixed(3) + '  (변조 깊이 ' + (st.betaL === 0 ? (1 - st.alpha) * 100 : (mx - mn) / mx * 100).toFixed(0) + ' %)'); r3.set('V/(I_cR) = ' + vf(f).toFixed(3));
       }
       // ③ 위상 진자
       function drawC(T, Ly) {

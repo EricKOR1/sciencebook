@@ -147,7 +147,7 @@
         rS.set(state); rK.set(k.toFixed(k < 1 ? 2 : 1) + (tI ? ' → 1종' : ' → 2종'));
         rL.set(isFinite(lt) ? lt.toFixed(2) : '∞(T ≥ T_c)');
         if (state === '마이스너') rB.set('가운데 B/B₀ = ' + PHYS.slab(0, st.d / lt).toFixed(3) + ', 평균 ' + PHYS.slabMean(st.d / lt).toFixed(3));
-        else rB.set(state === '정상' ? '평균 B/μ₀H = 1' : '평균 B/μ₀H = ' + (Hh > 0 ? (st.Bin / Hh).toFixed(3) : '—'));
+        else rB.set(state === '정상' ? '평균 B/μ₀H = 1' : (Hh > 0 ? '평균 B/μ₀H = ' + (st.Bin / Hh).toFixed(3) : '남은 평균 B = ' + st.Bin.toFixed(3) + ' B_c(0)'));
         if (state.indexOf('소용돌이') >= 0 || state.indexOf('혼합') >= 0) { var a = PHYS.av(st.Bin, k, t); rV.set('a_v/λ_L(T) = ' + a.toFixed(2) + ', a_v/ξ(T) = ' + (a * k).toFixed(1)); } else rV.set('—');
       }
       function drawSlab(T, C, dl) {
