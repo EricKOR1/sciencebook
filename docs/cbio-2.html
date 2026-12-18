@@ -10,7 +10,8 @@
 <link rel="stylesheet" href="assets/katex/katex.min.css">
 <link rel="stylesheet" href="assets/book.css">
 <script src="assets/js/book.js" defer></script>
-
+<script src="assets/js/sims/mj-single-channel-record.js" defer></script>
+<script src="assets/js/sims/mj-pump-leak-cell.js" defer></script>
 </head>
 <body class="" data-lesson="cbio-2" data-title="생체막과 막 수송" data-where="세포생물학">
 <header class="topbar">
@@ -2747,7 +2748,7 @@ M1001 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
 </svg>
 </div><figcaption><b>그림 세포생물학 2-10 단일 통로 기록과 그 분석(예제 9 의 통로, 모의 자료)</b> 위: +40 mV 에서 기록한 100 ms 의 전류. 0 pA(닫힘)와 +2.0 pA(열림) 사이를 오가는 사각 파형에 작은 잡음이 섞였다. 아래 왼쪽: 모든 표본점의 진폭 히스토그램 — 0 과 2.0 pA 에 가우스 봉우리가 있고 넓이 비가 약 0.76 : 0.24 이다. 아래 오른쪽: 열린 시간 히스토그램과 지수 맞춤 곡선 f(t) ∝ e^(−t/2.0 ms). 두 상태 모형(α = 158 s⁻¹, β = 500 s⁻¹)으로 계산한 모의 자료이다.</figcaption></figure>
 
-
+<figure class="sim" id="sim-mj-single-channel-record" data-sim="mj-single-channel-record"><noscript>이 애니메이션은 자바스크립트가 필요하다.</noscript></figure>
 
 <h4 id="예제-10-전세포-전류에서-통로-수와-밀도-구하기-계산">예제 10 — 전세포 전류에서 통로 수와 밀도 구하기 (계산)</h4>
 <p>같은 세포를 전세포 방식으로 기록하니 막 용량이 12.6 pF 이고, +40 mV 에서 이 통로를 통한 전류가 2.0 nA 였다(같은 조건에서 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6595em;"></span><span class="mord mathnormal">i</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2.0</span></span></span></span> pA, <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">P</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathrm mtight">o</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0.25</span></span></span></span>). (1) 세포의 통로 수 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.10903em;">N</span></span></span></span> 은? (2) 막 넓이와 통로 밀도(개/µm²)는? (비전기 용량 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.0641em;vertical-align:-0.25em;"></span><span class="mord">1</span><span class="mspace"> </span><span class="mord"><span class="mord mathnormal">μ</span><span class="mord mathrm">F/c</span><span class="mord"><span class="mord mathrm">m</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathrm mtight">2</span></span></span></span></span></span></span></span></span></span></span></span>) (3) 약물 D 를 넣었더니 전세포 전류가 절반이 되었다. 단일 통로 기록에서 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6595em;"></span><span class="mord mathnormal">i</span></span></span></span> 는 그대로이고 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.13889em;">P</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.1389em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathrm mtight">o</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> 가 절반이 되었다면 D 는 어떤 방식으로 작용하는가?</p>
@@ -3551,7 +3552,7 @@ M834 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
 <td>그렇게 관찰된다</td>
 </tr>
 </tbody></table></div>
-
+<figure class="sim" id="sim-mj-pump-leak-cell" data-sim="mj-pump-leak-cell"><noscript>이 애니메이션은 자바스크립트가 필요하다.</noscript></figure>
 
 <h4 id="부피-회복-세포는-부피를-39-재고-39-되돌린다">부피 회복 — 세포는 부피를 &#39;재고&#39; 되돌린다</h4>
 <p>저장액에서 부푼 세포 대부분은 몇 분 안에 부피를 원래 쪽으로 되돌리고(<strong>부피 감소 회복</strong>, RVD), 고장액에서 쪼그라든 세포는 다시 부푼다(<strong>부피 증가 회복</strong>, RVI). 원리는 같다. 세포 안 삼투 물질의 <strong>양</strong>을 바꾸면 물이 따라온다.</p>
@@ -5124,10 +5125,10 @@ M834 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
   <line x1="579.4" y1="130.0" x2="579.4" y2="138.0" style="fill:none;stroke:var(--fig-red);stroke-width:1;stroke-dasharray:2 2"/>
   <text x="541.0" y="152.0" class="cbio-2-q-sglt-oocyte-bl" style="font-size:13px">E₁</text>
   <text x="583.4" y="152.0" class="cbio-2-q-sglt-oocyte-r" style="font-size:13px">E₁ + 29.6 mV</text>
-  <line x1="580.0" y1="235.0" x2="598.0" y2="235.0" style="fill:none;stroke:var(--fig-blue);stroke-width:2.4"/>
-  <text x="602.5" y="240.0" class="cbio-2-q-sglt-oocyte-bl" style="font-size:13px">바깥 포도당 1 mM</text>
-  <line x1="580.0" y1="263.0" x2="598.0" y2="263.0" style="fill:none;stroke:var(--fig-red);stroke-width:2.4"/>
-  <text x="602.5" y="268.0" class="cbio-2-q-sglt-oocyte-r" style="font-size:13px">바깥 포도당 10 mM</text>
+  <line x1="547.0" y1="235.0" x2="565.0" y2="235.0" style="fill:none;stroke:var(--fig-blue);stroke-width:2.4"/>
+  <text x="569.5" y="240.0" class="cbio-2-q-sglt-oocyte-bl" style="font-size:13px">바깥 포도당 1 mM</text>
+  <line x1="547.0" y1="263.0" x2="565.0" y2="263.0" style="fill:none;stroke:var(--fig-red);stroke-width:2.4"/>
+  <text x="569.5" y="268.0" class="cbio-2-q-sglt-oocyte-r" style="font-size:13px">바깥 포도당 10 mM</text>
   <text x="400.0" y="320.0" class="cbio-2-q-sglt-oocyte-s" style="font-size:12px">모양만 나타냄(눈금 값 없음)</text>
 </svg>
 </div><figcaption><b>그림 세포생물학 2-21 문제 18의 실험과 자료 형태</b> 왼쪽: 두 전극 전압 고정 중인 개구리 난모세포(지름 약 1 mm). 막에 발현시킨 수송체가 Na⁺ 와 포도당을 함께 세포 안으로 옮긴다(짝지은 Na⁺ 의 수는 n). 오른쪽: 바깥 포도당 1 mM 과 10 mM 에서 얻은 플로리진 민감 전류–전압 곡선(모양만, 절대값 없음). 전류가 0 인 전압이 각각 E₁ 과 E₁ + 29.6 mV 이다.</figcaption></figure>

@@ -13,8 +13,8 @@ Sims.register('mj-single-channel-record', {
     var ctx = cv.ctx;
     var rI = api.readout('i = γV'), rP = api.readout('Pₒ 측정 / 이론'), rO = api.readout('평균 열림 측정 / 이론'), rC = api.readout('평균 닫힘 측정 / 이론'), rR = api.readout('α, β (이 전압)');
     function fr(v) { var k = Math.pow(10, v); return (k < 100 ? k.toFixed(1) : k.toFixed(0)) + ' s⁻¹'; }
-    var sA = api.slider({ id: P + '-a', label: '열림 속도 α', min: 1, max: 3.3, step: 0.01, value: st.la, format: fr, onInput: function (v) { st.la = v; regen(); } });
-    var sB = api.slider({ id: P + '-b', label: '닫힘 속도 β', min: 1, max: 3.3, step: 0.01, value: st.lb, format: fr, onInput: function (v) { st.lb = v; regen(); } });
+    var sA = api.slider({ id: P + '-a', label: '열림 속도 α', min: 1, max: 3.3, step: 0.001, value: st.la, format: fr, onInput: function (v) { st.la = v; regen(); } });
+    var sB = api.slider({ id: P + '-b', label: '닫힘 속도 β', min: 1, max: 3.3, step: 0.001, value: st.lb, format: fr, onInput: function (v) { st.lb = v; regen(); } });
     var sN = api.slider({ id: P + '-n', label: '통로 수 N', min: 1, max: 5, step: 1, value: 1, format: function (v) { return v + '개'; }, onInput: function (v) { st.N = v; regen(); } });
     var sG = api.slider({ id: P + '-g', label: '단일 통로 전도도 γ', min: 5, max: 150, step: 1, value: st.g, format: function (v) { return v + ' pS'; }, onInput: function (v) { st.g = v; regen(); } });
     var sV = api.slider({ id: P + '-v', label: '유지 전위', min: -100, max: 100, step: 5, value: st.V, format: function (v) { return (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v) + ' mV'; }, onInput: function (v) { st.V = v; regen(); } });
@@ -28,7 +28,7 @@ Sims.register('mj-single-channel-record', {
       sA.input.value = Math.log10(158); sB.input.value = Math.log10(500); sN.input.value = 1; sG.input.value = 50; sV.input.value = 40;
       st.la = Math.log10(158); st.lb = Math.log10(500); st.N = 1; st.g = 50; st.V = 40;
       [sA, sB, sN, sG, sV].forEach(function (s) { s.input.dispatchEvent(new Event('input')); });
-      regen();
+      st.la = Math.log10(158); st.lb = Math.log10(500); regen();   // 단추는 정확한 값을 넣는다
     }, { parent: gb });
     var bF = api.button('기록 흘려 보기', function (b) { st.flow = !st.flow; b.setAttribute('aria-pressed', st.flow ? 'true' : 'false'); if (st.flow) loop.play(); else loop.pause(); }, { toggle: true, pressed: !api.reduced, parent: gb });
     if (api.reduced) st.flow = false;
@@ -112,7 +112,7 @@ Sims.register('mj-single-channel-record', {
 
     var T0;
     function frame(r, xr, yr, o) {
-      var T = T0, L = r.x + 46, R = r.x + r.w - 8, Tp = r.y + 22, B = r.y + r.h - 34;
+      var T = T0, L = r.x + 46, R = r.x + r.w - (o.rpad || 8), Tp = r.y + 22, B = r.y + r.h - 34;
       var sx = o.xlog ? function (x) { return L + (Math.log10(x) - Math.log10(xr[0])) / (Math.log10(xr[1]) - Math.log10(xr[0])) * (R - L); } : function (x) { return L + (x - xr[0]) / (xr[1] - xr[0]) * (R - L); };
       var sy = function (v) { return B - (v - yr[0]) / (yr[1] - yr[0]) * (B - Tp); };
       ctx.fillStyle = T.figPanel; ctx.fillRect(L, Tp, R - L, B - Tp);
@@ -165,7 +165,7 @@ Sims.register('mj-single-channel-record', {
       var ymin = Math.min(0, N * i1) - 3 * st.sd - 0.3, ymax = Math.max(0, N * i1) + 3 * st.sd + 0.3;
       // 1) 기록
       var nw = Math.round(WIN / DT), k0 = Math.floor(st.off / DT) % (NS - nw);
-      var f = frame(top, [0, WIN * 1000], [ymin, ymax], { title: '전류 기록(' + (st.off).toFixed(1) + ' s 부터 100 ms)', xlab: '시간 (ms)', ylab: 'i (pA)', xt: ticks(0, 100), yt: ticks(ymin, ymax) });
+      var f = frame(top, [0, WIN * 1000], [ymin, ymax], { title: '전류 기록(' + (st.off).toFixed(1) + ' s 부터 100 ms)', xlab: '시간 (ms)', ylab: 'i (pA)', xt: ticks(0, 100), yt: ticks(ymin, ymax), rpad: 70 });
       clip(f);
       ctx.strokeStyle = T.figLine; ctx.setLineDash([4, 4]);
       for (var m = 0; m <= N; m++) { ctx.beginPath(); ctx.moveTo(f.L, f.sy(m * i1)); ctx.lineTo(f.R, f.sy(m * i1)); ctx.stroke(); }
@@ -175,7 +175,8 @@ Sims.register('mj-single-channel-record', {
       ctx.strokeStyle = T.figBlue; ctx.lineWidth = 1; ctx.stroke();
       ctx.restore();
       ctx.font = '11px ' + T.fontBody; ctx.fillStyle = T.figMuted; ctx.textAlign = 'left';
-      for (var m2 = 0; m2 <= N; m2++) ctx.fillText(m2 === 0 ? '모두 닫힘' : m2 + '개 열림', f.R - 62, f.sy(m2 * i1) - 3);
+      var lastY = 1e9;
+      for (var m2 = 0; m2 <= N; m2++) { var yl = f.sy(m2 * i1) + 4; if (Math.abs(yl - lastY) < 12) continue; lastY = yl; ctx.fillText(m2 === 0 ? '모두 닫힘' : m2 + '개 열림', f.R + 5, yl); }
       // 2) 진폭 히스토그램
       var nb = 60, bw = (ymax - ymin) / nb, H = new Array(nb).fill(0);
       for (var j = 0; j < NS; j++) { var kk = Math.floor((r.y[j] - ymin) / bw); if (kk >= 0 && kk < nb) H[kk]++; }

@@ -21,7 +21,7 @@ Sims.register('mj-cdk1-relaxation-oscillator', {
     function fmt(v, d) { return v.toFixed(d); }
     var sKs = api.slider({ id: 'mj-cdk1-relaxation-oscillator-ks', label: '합성 속도 k_s', min: 0.5, max: 5, step: 0.05, value: par.ks, format: function (v) { return fmt(v, 2) + ' nM/min'; }, onInput: function (v) { par.ks = v; info(); } });
     var sKh = api.slider({ id: 'mj-cdk1-relaxation-oscillator-kh', label: 'APC/C 분해 k_높음', min: 0.05, max: 1, step: 0.01, value: par.kh, format: function (v) { return fmt(v, 2) + ' min⁻¹'; }, onInput: function (v) { par.kh = v; info(); } });
-    var sTau = api.slider({ id: 'mj-cdk1-relaxation-oscillator-tau', label: 'APC/C 지연 τ_P = 1/k_p', min: 1, max: 20, step: 0.1, value: par.tau, format: function (v) { return fmt(v, 1) + ' min (k_p = ' + fmt(1 / v, 2) + ')'; }, onInput: function (v) { par.tau = v; info(); } });
+    var sTau = api.slider({ id: 'mj-cdk1-relaxation-oscillator-tau', label: 'APC/C 지연 τ_P = 1/k_p', min: 1, max: 20, step: 'any', value: par.tau, format: function (v) { return fmt(v, 1) + ' min (k_p = ' + fmt(1 / v, 2) + ')'; }, onInput: function (v) { par.tau = v; info(); } });
     var sKa = api.slider({ id: 'mj-cdk1-relaxation-oscillator-ka', label: '양성 되먹임 kₐ', min: 0, max: 2, step: 0.01, value: par.ka, format: function (v) { return fmt(v, 2) + ' min⁻¹'; }, onInput: function (v) { par.ka = v; info(); } });
     var g = api.group();
     var bNd = api.button('비분해성 사이클린 첨가', function () { par.nd = !par.nd; bNd.setAttribute('aria-pressed', String(par.nd)); info(); }, { toggle: true, pressed: false, parent: g });
@@ -160,9 +160,10 @@ Sims.register('mj-cdk1-relaxation-oscillator', {
       ctx.restore();
       ctx.font = font; ctx.textAlign = 'left';
       var lx = R.x + 8, ly = R.y + 14;
-      [[T.figBlue, 'C 총 사이클린'], [T.figRed, 'A 활성 Cdk1'], [T.figGreen, 'P APC/C 활성 ×100']].forEach(function (q, i) {
-        ctx.fillStyle = q[0]; ctx.fillRect(lx + i * (narrow ? (R.w / 3) : 118), ly - 9, 14, 4);
-        ctx.fillText(q[1], lx + i * (narrow ? (R.w / 3) : 118) + 18, ly - 3);
+      [[T.figBlue, 'C'], [T.figRed, 'A'], [T.figGreen, 'P × 100 (APC/C)']].forEach(function (q) {
+        ctx.fillStyle = q[0]; ctx.fillRect(lx, ly - 7, 14, 4);
+        ctx.fillText(q[1], lx + 18, ly - 1);
+        lx += 18 + ctx.measureText(q[1]).width + 14;
       });
       // 읽기
       var s = status();

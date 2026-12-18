@@ -3,7 +3,7 @@ Sims.register('mj-search-capture-checkpoint', {
   title: '탐색–포획과 검문 지점 — 마지막 키네토코어를 기다리는 시간',
   caption: '키네토코어 N 개(염색체 N/2 개)가 서로 독립으로 평균 τ 의 지수 대기 시간 뒤 포획된다. 포획이 잘못된 극으로 될 확률을 주면, Aurora B 교정이 켜졌을 때 잘못된 부착은 평균 1 min 뒤 풀려 다시 붙지 않은 키네토코어(빨간 별)가 된다(교정이 꺼지면 그대로 남는다). ' +
     '붙지 않은 키네토코어 하나가 MCC 를 1 단위/min 로 만들고 MCC 는 속도 상수 k 로 해체된다(예제 13). MCC 는 핵막 붕괴 순간 키네토코어 N 개가 모두 붙지 않았을 때의 정상 상태 값에서 시작하고, 문턱 아래로 내려가면 후기가 시작된다. 검문 지점을 끄면 핵막 붕괴 6 min 뒤 시계대로 후기가 시작된다고 가정했다. ' +
-    '잘못된 부착(같은 극)은 붙은 것으로 보아 MCC 를 만들지 않는다고 단순화했다. 아래 오른쪽 막대그래프는 여러 세포에서 ‘마지막 키네토코어가 붙은 시각’의 분포이고, 점선은 잘못된 부착이 없을 때의 이론 평균 τH_N 이다.',
+    '잘못된 부착(같은 극)은 붙은 것으로 보아 MCC 를 만들지 않는다고 단순화했다. MCC 가 많이 쌓인 채로 마지막 키네토코어가 붙으면 문턱까지 내려가는 데 예제 13 의 4.6 min 보다 오래 걸린다. 아래 오른쪽 막대그래프는 여러 세포에서 ‘마지막 키네토코어가 붙은 시각’의 분포이고, 점선은 잘못된 부착이 없을 때의 이론 평균 τH_N 이다.',
   init: function (api) {
     var G = 1, TCORR = 1, TCLOCK = 6, SPEED = 2;
     var par = { N: 92, tau: 2, pw: 0, k: 0.2, th: 2, aur: true, sac: true };
@@ -134,7 +134,7 @@ Sims.register('mj-search-capture-checkpoint', {
         });
         ctx.globalAlpha = 1;
       }
-      var n = trial.N / 2, sc = Math.max(0.55, Math.min(1.4, 5 / Math.sqrt(n)));
+      var n = trial.N / 2, sc = Math.max(0.5, Math.min(1.4, 5 / Math.sqrt(n))) * (C.w < 540 ? 0.75 : 1);
       var bx = rx * 0.36, by = ry * 0.8;
       for (var c = 0; c < n; c++) {
         var px = cx + layout[c][0] * bx, py = cy + layout[c][1] * by;
@@ -144,8 +144,8 @@ Sims.register('mj-search-capture-checkpoint', {
           var target = stt === 1 ? own : (stt === 2 ? wrong : null);
           if (ana && target) { kx += (target[0] - kx) * prog * 0.8; ky += (target[1] - ky) * prog * 0.8; }
           if (target) {
-            ctx.strokeStyle = stt === 1 ? T.figTeal : T.figAmber; ctx.lineWidth = stt === 1 ? 0.9 : 1.6;
-            ctx.beginPath(); ctx.moveTo(target[0], target[1]); ctx.lineTo(kx, ky); ctx.stroke();
+            ctx.strokeStyle = stt === 1 ? T.figTeal : T.figAmber; ctx.lineWidth = stt === 1 ? 0.8 : 1.4; ctx.globalAlpha = stt === 1 ? 0.55 : 0.85;
+            ctx.beginPath(); ctx.moveTo(target[0], target[1]); ctx.lineTo(kx, ky); ctx.stroke(); ctx.globalAlpha = 1;
           }
           ctx.fillStyle = (ana && stt !== 1) ? T.figRed : T.figBlue;
           ctx.fillRect(kx - 2.2 * sc, ky - 7 * sc, 4.4 * sc, 14 * sc);
@@ -155,8 +155,9 @@ Sims.register('mj-search-capture-checkpoint', {
       [PL, PR].forEach(function (p) { ctx.fillStyle = T.figViolet; ctx.beginPath(); ctx.arc(p[0], p[1], 6, 0, 7); ctx.fill(); });
       ctx.font = '12px ' + T.fontBody; ctx.fillStyle = T.figInk; ctx.textAlign = 'left';
       ctx.fillText(ana ? '후기 — 빨강: 잘못 나뉘는 염색 분체' : '전중기 — ★ 붙지 않은 키네토코어', C.x + 6, C.y + 14);
-      ctx.textAlign = 'right'; ctx.fillStyle = T.figMuted;
-      ctx.fillText('청록: 바른 부착 · 주황: 잘못된 부착', C.x + C.w - 6, C.y + 14);
+      ctx.fillStyle = T.figMuted;
+      if (C.w < 540) { ctx.textAlign = 'left'; ctx.fillText('청록: 바른 부착 · 주황: 잘못된 부착', C.x + 6, C.y + C.h - 4); }
+      else { ctx.textAlign = 'right'; ctx.fillText('청록: 바른 부착 · 주황: 잘못된 부착', C.x + C.w - 6, C.y + 14); }
     }
     function star(x, y, r, col) {
       ctx.fillStyle = col; ctx.beginPath();
