@@ -241,7 +241,7 @@ Sims.register('mj-signal-switch-explorer', {
       if (st.n > 1) poly(P2, [[-0.15, 0], [0, 0]], T.figInk, 2.4);
       segs.forEach(function (sg) { poly(P2, sg.pts, T.figInk, sg.stable ? 2.4 : 1.6, sg.stable ? null : [5, 4]); });
       if (trace.length > 1) poly(P2, trace.map(function (p) { return [p.s, p.x]; }), T.figViolet, 2, null);
-      [sd.on, sd.off].forEach(function (p) { if (p) dot(P2, p.s, p.x, T.figOrange || T.figRed, true, 4); });
+      [sd.on, sd.off].forEach(function (p) { if (p) dot(P2, p.s, p.x, T.figAmber, true, 4); });
       dot(P2, st.s, Math.min(st.x, X), T.figViolet, true, 6);
       // ③ 시간 경과
       var t1 = st.t, t0 = t1 - 120;
