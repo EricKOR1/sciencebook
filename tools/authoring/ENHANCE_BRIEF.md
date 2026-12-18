@@ -84,7 +84,7 @@ STEP 3의 **번호 붙은 소절(### ①, ### ② …)마다 하나씩**, 그 �
 - 기존 글은 **고치지 않는다**(끼워 넣기만 한다). 예제·문제 번호를 다시 매기지 않는다. 명백한 오류를 발견하면 고치지 말고 보고에 적는다.
 - `tools/build.mjs`, `docs/assets/js/book.js`, `docs/assets/book.css`, `tools/screenshot.mjs`, `tools/book.json`, 다른 담당의 파일은 수정하지 않는다. 전체 빌드와 git 커밋·푸시를 하지 않는다.
 - 확인용·생성용 파일은 scratchpad 안의 **네 전용 폴더**(작업 지시에 적힌 이름)에만 둔다:
-  `/tmp/claude-0/-home-user-sciencebook/96b7e817-0e5e-5324-8416-180ac4e267af/scratchpad/<전용 폴더>/` (없으면 mkdir -p). 저장소 안에 확인용 파일을 만들지 않는다.
+  `/tmp/claude-0/s/781983695218/scratchpad/<전용 폴더>/` (없으면 mkdir -p). 저장소 안에 확인용 파일을 만들지 않는다.
 
 ## 끝내기 전 확인 (반드시)
 ```

@@ -101,7 +101,7 @@ node screenshot.mjs ../docs/<id>.html <전용 폴더>/p-이름-m.png "#photo-이
 ## 지킬 것
 - 라이선스: PD, CC0, CC BY, CC BY-SA 만. 확인되지 않으면 쓰지 않는다.
 - `tools/` 아래 공통 파일, `docs/assets/book.css`, `book.js`, 다른 단원의 파일은 고치지 않는다. 전체 빌드와 git 커밋·푸시를 하지 않는다.
-- 작업 파일은 scratchpad 안의 **네 전용 폴더**에만 둔다: `/tmp/claude-0/-home-user-sciencebook/96b7e817-0e5e-5324-8416-180ac4e267af/scratchpad/<전용 폴더>/` (spec 과 raw·work 파일을 남겨 둔다. 검토자가 본다.)
+- 작업 파일은 scratchpad 안의 **네 전용 폴더**에만 둔다: `/tmp/claude-0/s/781983695218/scratchpad/<전용 폴더>/` (spec 과 raw·work 파일을 남겨 둔다. 검토자가 본다.)
 
 ## 최종 보고 (단원마다 10줄 이내)
 - 넣은 그림: 이름 — 무엇(출처: OpenStax/위키미디어, 라이선스) — 넣은 자리

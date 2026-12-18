@@ -16,5 +16,5 @@
 
 ## 지킬 것
 - 담당 파일 하나만 만든다. 다른 파일(다른 단원, tools/, docs/assets/)은 고치지 않는다. 전체 빌드와 git 커밋·푸시를 하지 않는다.
-- 확인용 파일은 scratchpad 안의 **네 전용 폴더**에만 둔다: `/tmp/claude-0/-home-user-sciencebook/96b7e817-0e5e-5324-8416-180ac4e267af/scratchpad/<전용 폴더>/` (없으면 mkdir -p).
+- 확인용 파일은 scratchpad 안의 **네 전용 폴더**에만 둔다: `/tmp/claude-0/s/781983695218/scratchpad/<전용 폴더>/` (없으면 mkdir -p).
 - 끝내기 전에 MAJOR_GUIDE 4절의 점검을 모두 한다. 최종 보고는 MAJOR_GUIDE 5절 형식(15줄 이내).

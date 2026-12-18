@@ -22,7 +22,7 @@
   전체 빌드(인자 없는 build.mjs)와 git 커밋·푸시를 하지 않는다.
 - 확인: `cd tools && node build.mjs <담당 id들>` 후 `screenshot.mjs` 로 밝은 화면 1280, 어두운 화면 390 을 찍어 png 를 직접 본다. 버튼·슬라이더를 조작한 뒤 상태도 확인한다.
 - 확인용 파일은 scratchpad 안의 **네 전용 폴더**(작업 지시에 적힌 이름)에만 둔다. 저장소 안이나 다른 곳에 확인용 파일을 만들지 않는다.
-  scratchpad: `/tmp/claude-0/-home-user-sciencebook/96b7e817-0e5e-5324-8416-180ac4e267af/scratchpad/` (전용 폴더가 없으면 mkdir -p)
+  scratchpad: `/tmp/claude-0/s/781983695218/scratchpad/` (전용 폴더가 없으면 mkdir -p)
 - 휴대폰에서 캔버스 위를 쓸면 쪽이 넘어가도록 기본 설정되어 있다. 캔버스에서 끌어서 조작하는 시뮬레이션을 만들 때만 그 캔버스에
   `canvas.style.touchAction = 'none'`(자유롭게 끌기) 또는 `'pan-y'`(좌우로만 끌기)를 건다.
 

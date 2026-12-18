@@ -73,7 +73,7 @@ node screenshot.mjs ../docs/m1-05.html <scratchpad>/<담당이름>-a.png "figure
 node screenshot.mjs ../docs/m1-05.html <scratchpad>/<담당이름>-b.png "figure.sim[data-sim=이름]" dark 390
 node screenshot.mjs ../docs/m1-05.html <scratchpad>/<담당이름>-c.png "#fig-m1-05-force-balance" dark 1280
 ```
-- scratchpad: `/tmp/claude-0/-home-user-sciencebook/96b7e817-0e5e-5324-8416-180ac4e267af/scratchpad` (없으면 mkdir -p). 저장소 안에 확인용 파일을 만들지 않는다.
+- scratchpad: `/tmp/claude-0/s/781983695218/scratchpad` (없으면 mkdir -p). 저장소 안에 확인용 파일을 만들지 않는다.
 - 출력의 `오류: 없음`, `가로 넘침: 없음`, 시뮬레이션 `작동`을 확인하고, png를 Read 도구로 직접 본다(밝은·어두운 화면, 휴대폰 폭). 겹침·잘림·안 보이는 색을 고친다.
 - 버튼을 누른 뒤 상태도 확인하려면 `tools/screenshot.mjs`를 scratchpad로 복사해 클릭·드래그를 추가한 스크립트를 쓴다.
 - 휴대폰 폭에서 정적 그림이 그림 칸 안에서 가로로 밀리는 것은 공통 동작(정상)이다.
