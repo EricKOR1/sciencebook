@@ -99,7 +99,7 @@ Sims.register('mj-actin-two-ends', {
       ctx.clearRect(0, 0, w, h);
       var narrow = w < 560;
       var A, B, C;   // 패널
-      if (narrow) { A = { x: 46, y: 22, w: w - 60, h: h * 0.30 }; B = { x: 46, y: h * 0.30 + 66, w: w - 60, h: h * 0.27 }; C = { x: 10, y: h * 0.62 + 60, w: w - 20, h: h * 0.38 - 70 }; }
+      if (narrow) { A = { x: 46, y: 22, w: w - 60, h: h * 0.30 }; B = { x: 46, y: h * 0.30 + 78, w: w - 60, h: h * 0.25 }; C = { x: 10, y: h * 0.55 + 140, w: w - 20, h: h * 0.45 - 146 }; }
       else { A = { x: 52, y: 24, w: w * 0.55 - 70, h: h * 0.56 - 40 }; B = { x: w * 0.55 + 46, y: 24, w: w * 0.45 - 60, h: h * 0.56 - 40 }; C = { x: 12, y: h * 0.56 + 50, w: w - 24, h: h * 0.44 - 60 }; }
       ctx.font = '12px ' + T.fontBody; ctx.textBaseline = 'alphabetic';
       // ── A: c(t), F(t)

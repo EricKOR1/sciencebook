@@ -62,7 +62,7 @@ Sims.register('mj-mt-dynamic-instability', {
     s.N = api.slider({ id: 'mj-mt-dynamic-instability-n', label: '미세 소관 수', min: 1, max: 200, step: 1, value: P.N, format: function (v) { return String(v); }, onInput: function (v) { P.N = v; makeMts(); resetHist(); draw(); } });
     s.R = api.slider({ id: 'mj-mt-dynamic-instability-r', label: '세포 반지름(벽)', min: 10, max: 60, step: 1, value: P.R, format: function (v) { return v + ' µm'; }, onInput: function (v) { P.R = v; if (P.wall) { mts.forEach(function (m) { if (m.L > P.R) m.L = P.R; }); resetHist(); } draw(); } });
     var g1 = api.group();
-    var playBtn = api.button('재생', function () { if (loop.playing) { loop.pause(); playBtn.textContent = '재생'; } else { loop.play(); playBtn.textContent = '멈춤'; } }, { primary: true, parent: g1 });
+    var playBtn = api.button('재생', function () { if (loop.wanted) { loop.pause(); playBtn.textContent = '재생'; } else { loop.play(); playBtn.textContent = '멈춤'; } }, { primary: true, parent: g1 });
     var wallBtn = api.button('세포 벽', function (b) { P.wall = !P.wall; b.setAttribute('aria-pressed', P.wall ? 'true' : 'false'); if (P.wall) mts.forEach(function (m) { if (m.L > P.R) m.L = P.R; }); resetHist(); draw(); }, { toggle: true, parent: g1 });
     api.button('100분 건너뛰기', function () { advance(100); draw(); }, { parent: g1 });
     var g2 = api.group();

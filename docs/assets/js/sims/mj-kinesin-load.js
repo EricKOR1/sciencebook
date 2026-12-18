@@ -37,18 +37,14 @@ Sims.register('mj-kinesin-load', {
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.6 : 0.62; }, label: '미세 소관 위를 걷는 키네신, 위치–시간 기록, 힘–속도 곡선과 걸음당 일' });
     var ctx = cv.ctx;
     var rK = api.readout('k₁'), rV = api.readout('평균 속도(모형)'), rR = api.readout('뒷걸음 : 앞걸음'), rW = api.readout('걸음당 일 F·d');
-    api.slider({ id: 'mj-kinesin-load-atp', label: '[ATP]', min: 0, max: SAT, step: 0.05, value: P.la, format: function (v) { if (v >= SAT - 1e-9) return '포화'; var c = Math.pow(10, v); return c >= 1000 ? (c / 1000).toFixed(1) + ' mM' : c.toPrecision(2).replace(/\.0$/, '') + ' µM'; }, onInput: function (v) { P.la = v; changed(); } });
+    var atpSlider = api.slider({ id: 'mj-kinesin-load-atp', label: '[ATP]', min: 0, max: SAT, step: 0.05, value: P.la, format: function (v) { if (v >= SAT - 1e-9) return '포화'; var c = Math.pow(10, v); return c >= 1000 ? (c / 1000).toFixed(1) + ' mM' : c.toPrecision(2).replace(/\.0$/, '') + ' µM'; }, onInput: function (v) { P.la = v; changed(); } });
     var sF = api.slider({ id: 'mj-kinesin-load-f', label: '부하 F', min: 0, max: 8, step: 0.1, value: P.F, format: function (v) { return v.toFixed(1) + ' pN'; }, onInput: function (v) { P.F = v; changed(); } });
     var sD = api.slider({ id: 'mj-kinesin-load-delta', label: 'δ', min: 1, max: 5, step: 0.1, value: P.dl, format: function (v) { return v.toFixed(1) + ' nm'; }, onInput: function (v) { P.dl = v; changed(); } });
     var sR = api.slider({ id: 'mj-kinesin-load-back', label: '무부하 뒷걸음 비 r₀', min: NONE, max: -1, step: 0.1, value: P.lr, format: function (v) { return v <= NONE + 1e-9 ? '없음' : '1 : ' + Math.round(Math.pow(10, -v)).toLocaleString('en-US'); }, onInput: function (v) { P.lr = v; changed(); } });
-    var sA;
     var g = api.group();
-    var playBtn = api.button('재생', function () { if (loop.playing) { loop.pause(); playBtn.textContent = '재생'; } else { loop.play(); playBtn.textContent = '멈춤'; } }, { primary: true, parent: g });
+    var playBtn = api.button('재생', function () { if (loop.wanted) { loop.pause(); playBtn.textContent = '재생'; } else { loop.play(); playBtn.textContent = '멈춤'; } }, { primary: true, parent: g });
     api.button('힘–속도 측정', function () { measure(); draw(); }, { parent: g });
     api.button('예제 13 조건', function () { atpSlider.set(SAT); sF.set(4); sD.set(3); sR.set(NONE); }, { parent: g });
-    var atpSlider = api.input ? null : null;
-    // 슬라이더 객체를 다시 얻기(위에서 만든 첫 슬라이더)
-    atpSlider = { set: function (v) { var el = document.getElementById('mj-kinesin-load-atp'); el.value = v; el.dispatchEvent(new Event('input')); } };
 
     var pts = [];   // 측정점 [F, v]
     function measure() {

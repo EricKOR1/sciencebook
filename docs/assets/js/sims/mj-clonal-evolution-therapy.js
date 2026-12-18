@@ -4,7 +4,7 @@ Sims.register('mj-clonal-evolution-therapy', {
   caption: '종양은 세포 1 개에서 시작해 곰페르츠 공동 상한 아래에서 자란다: 유전형 i 의 세포 수는 dN_i/dt = [r(1 + s_i)·ln(K/N_총)/ln(K/N₀) − d_i]·N_i (r = 0.05/일, K = 10¹², N₀ = 1). ' +
     '분열할 때마다 확률 u 로 세 가지 변이 — 운전자 변이(선택 계수 +s, 최대 3개), 약 1 내성, 약 2 내성 — 가 각각 생겨 새 아클론을 연다. 세포 1만 개보다 작은 클론은 출생·사망을 무작위로(푸아송), 큰 클론은 식대로 계산한다. ' +
     '총 세포 수가 ‘치료 시작 크기’에 이르면 치료를 시작해 듣는 약이 있는 클론은 하루 0.15 씩 죽고(d = 0.15/일), 모든 약에 내성인 클론은 죽지 않는다(d = 0). 내성 변이는 성장에 손해가 없다고 가정한 단순 모형이다. ' +
-    '위 그림(뮐러 플롯)의 높이는 log₁₀(총 세포 수), 색 띠의 두께는 각 아클론의 비율이고, 아래 그림은 아클론별 세포 수(로그)이다. 치료 시작 크기를 바꾸거나 약을 두 개로 하고 ‘20번 반복’을 눌러 재발 비율을 비교해 보자. 원리 이해용 모형이며 실제 치료 판단의 근거가 아니다.',
+    '위 그림(뮐러 플롯)의 높이는 log₁₀(총 세포 수), 색 띠의 두께는 각 아클론의 비율이고, 아래 그림은 아클론별 세포 수(로그)이다. 값을 바꾼 뒤 ‘새 종양으로 다시 시작’을 누르고, 치료 시작 크기와 약의 수에 따라 ‘20번 반복’의 재발 비율이 어떻게 달라지는지 비교해 보자. 원리 이해용 모형이며 실제 치료 판단의 근거가 아니다.',
   init: function (api) {
     var R = 0.05, LK = Math.log(1e12), KMAX = 3, DKILL = 0.15, DT = 0.5, TMAX = 6000;
     var P = { lu: -7, s: 0.1, lstart: 9, drugs: 1 };
@@ -171,7 +171,7 @@ Sims.register('mj-clonal-evolution-therapy', {
       for (var tt = 0; tt <= tmax; tt += (tmax > 3000 ? 1000 : 500)) { txt(String(tt), X(tt), top2 + h2 + 15, T.figMuted, 'center', false, 11); }
       txt('시간 (일)', x1, top2 + h2 + 30, T.figMuted, 'right', false, 11);
       // 범례
-      var lg = [[T.figBlue, '민감'], [T.figAmber, '약1 내성'], [T.figViolet, '약2 내성'], [T.figRed, '둘 다 내성']];
+      var lg = [[T.figSoftBlue, '민감'], [T.figAmber, '약1 내성'], [T.figViolet, '약2 내성'], [T.figRed, '둘 다 내성']];
       var lx = narrow ? x0 + 4 : x0 + 8, ly = top2 + h2 + 30;
       if (S.drugs === 1) lg = lg.slice(0, 2);
       lg.forEach(function (q, j) { ctx.fillStyle = q[0]; ctx.fillRect(lx + j * (narrow ? 66 : 84), ly - 9, 10, 10); txt(q[1], lx + j * (narrow ? 66 : 84) + 14, ly, T.figInk, 'left', false, 11); });
