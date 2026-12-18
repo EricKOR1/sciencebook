@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" role="img" aria-labelledby="t-cbio-7-pi3k-mtor d-cbio-7-pi3k-mtor">
+  <title id="t-cbio-7-pi3k-mtor">그림 세포생물학 7-9 PI3K–Akt–mTOR 연결망</title>
+  <desc id="d-cbio-7-pi3k-mtor">인슐린·성장 인자 → RTK → IRS-1 → PI3K 가 막의 PIP₂ 를 PIP₃ 로 바꾸고(PTEN 은 되돌림), PIP₃ 가 PDK1 과 Akt(PH 영역)를 막으로 모은다. Akt ⊣ TSC1/2 ⊣ Rheb-GTP → mTORC1(리소좀 표면). Rag 는 아미노산 입력을 받아 mTORC1 을 리소좀으로 데려온다. AMPK 는 TSC2 를 켜고 mTORC1 을 억제한다. mTORC1 은 S6K 를 켜고 4E-BP·ULK1(자가 포식)을 억제한다. 빨간 점선: S6K ⊣ IRS-1 음성 되먹임. 라파마이신–FKBP12 는 mTORC1 을 막는다. → 활성화, ⊣ 억제.</desc>
+  <style>.cbio-7-pi3k-mtor-t{font-size:15px;fill:var(--fig-ink)} .cbio-7-pi3k-mtor-b{font-size:15px;fill:var(--fig-ink);font-weight:700} .cbio-7-pi3k-mtor-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .cbio-7-pi3k-mtor-s{font-size:14px;fill:var(--fig-muted)} .cbio-7-pi3k-mtor-n{font-size:14px;fill:var(--fig-muted)} .cbio-7-pi3k-mtor-pp{font-size:11px;fill:var(--fig-panel);font-weight:700} .cbio-7-pi3k-mtor-i{font-size:15px;fill:var(--fig-ink);font-style:italic}</style>
+  <rect x="10.0" y="59.0" width="550.0" height="10.0" rx="0" style="fill:var(--fig-soft-amber);stroke:none;stroke-width:0"/>
+  <line x1="10.0" y1="59.0" x2="560.0" y2="59.0" style="stroke:var(--fig-amber);stroke-width:1.6;stroke-linecap:round;fill:none"/>
+  <line x1="10.0" y1="69.0" x2="560.0" y2="69.0" style="stroke:var(--fig-amber);stroke-width:1.6;stroke-linecap:round;fill:none"/>
+  <text x="110.0" y="22.0" class="cbio-7-pi3k-mtor-b" text-anchor="middle" style="fill:var(--fig-red)">인슐린 / 성장 인자</text>
+  <line x1="110.0" y1="30.0" x2="110.0" y2="31.7" style="stroke:var(--fig-red);stroke-width:2;stroke-linecap:round;fill:none"/>
+  <path d="M 110.0 38.0 L 105.8 30.1 L 114.2 30.1 Z" style="stroke:var(--fig-red);stroke-width:1;stroke-linejoin:round;stroke-linecap:round;fill:var(--fig-red)"/>
+  <rect x="82.0" y="44.0" width="56.0" height="40.0" rx="6" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.4"/>
+  <text x="110.0" y="69.4" class="cbio-7-pi3k-mtor-b" text-anchor="middle">RTK</text>
+  <rect x="70.0" y="121.0" width="80.0" height="30.0" rx="6" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.4"/>
+  <text x="110.0" y="141.4" class="cbio-7-pi3k-mtor-t" text-anchor="middle">IRS-1</text>
+  <rect x="70.0" y="191.0" width="80.0" height="30.0" rx="6" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.4"/>
+  <text x="110.0" y="211.4" class="cbio-7-pi3k-mtor-b" text-anchor="middle">PI3K</text>
+  <rect x="200.0" y="82.0" width="124.0" height="28.0" rx="6" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.4"/>
+  <text x="262.0" y="101.4" class="cbio-7-pi3k-mtor-t" text-anchor="middle">PIP₂ → PIP₃</text>
+  <rect x="227.0" y="161.0" width="70.0" height="30.0" rx="6" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.4"/>
+  <text x="262.0" y="181.4" class="cbio-7-pi3k-mtor-b" text-anchor="middle">PTEN</text>
+  <rect x="363.0" y="82.0" width="66.0" height="28.0" rx="6" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.4"/>
+  <text x="396.0" y="101.4" class="cbio-7-pi3k-mtor-t" text-anchor="middle">PDK1</text>
+  <rect x="454.0" y="82.0" width="92.0" height="28.0" rx="6" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.4"/>
+  <text x="500.0" y="101.4" class="cbio-7-pi3k-mtor-b" text-anchor="middle">Akt (PH)</text>
+  <rect x="457.0" y="181.0" width="86.0" height="30.0" rx="6" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.4"/>
+  <text x="500.0" y="201.4" class="cbio-7-pi3k-mtor-b" text-anchor="middle">TSC1/2</text>
+  <rect x="266.0" y="221.0" width="148.0" height="30.0" rx="6" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.4"/>
+  <text x="340.0" y="241.4" class="cbio-7-pi3k-mtor-t" text-anchor="middle">AMPK (ATP 부족)</text>
+  <path d="M 670 226 H 692 Q 712 226 712 246 V 450 Q 712 470 692 470 H 670 Q 650 470 650 450 V 246 Q 650 226 670 226 Z" style="stroke:var(--fig-amber);stroke-width:10;stroke-linejoin:round;stroke-linecap:round;fill:var(--fig-soft-violet)"/>
+  <path d="M 670 226 H 692 Q 712 226 712 246 V 450 Q 712 470 692 470 H 670 Q 650 470 650 450 V 246 Q 650 226 670 226 Z" style="stroke:var(--fig-soft-amber);stroke-width:6.4;stroke-linejoin:round;stroke-linecap:round;fill:none"/>
+  <text x="681.0" y="352.0" class="cbio-7-pi3k-mtor-b" text-anchor="middle" transform="rotate(90 681.0 352.0)">리소좀</text>
+  <rect x="544.0" y="248.0" width="92.0" height="28.0" rx="6" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <text x="590.0" y="267.4" class="cbio-7-pi3k-mtor-t" text-anchor="middle">Rheb-GTP</text>
+  <rect x="544.0" y="324.0" width="92.0" height="32.0" rx="6" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <text x="590.0" y="345.4" class="cbio-7-pi3k-mtor-b" text-anchor="middle">mTORC1</text>
+  <rect x="560.0" y="406.0" width="60.0" height="28.0" rx="6" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <text x="590.0" y="425.4" class="cbio-7-pi3k-mtor-t" text-anchor="middle">Rag</text>
+  <text x="590.0" y="516.0" class="cbio-7-pi3k-mtor-b" text-anchor="middle" style="fill:var(--fig-green)">아미노산</text>
+  <line x1="590.0" y1="500.0" x2="590.0" y2="442.3" style="stroke:var(--fig-green);stroke-width:2;stroke-linecap:round;fill:none"/>
+  <path d="M 590.0 436.0 L 594.2 443.9 L 585.8 443.9 Z" style="stroke:var(--fig-green);stroke-width:1;stroke-linejoin:round;stroke-linecap:round;fill:var(--fig-green)"/>
+  <rect x="347.0" y="315.0" width="166.0" height="30.0" rx="6" style="fill:var(--fig-paper);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <text x="430.0" y="335.4" class="cbio-7-pi3k-mtor-t" text-anchor="middle">라파마이신–FKBP12</text>
+  <rect x="265.0" y="386.0" width="70.0" height="28.0" rx="6" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.4"/>
+  <text x="300.0" y="405.4" class="cbio-7-pi3k-mtor-b" text-anchor="middle">S6K</text>
+  <rect x="265.0" y="438.0" width="70.0" height="28.0" rx="6" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.4"/>
+  <text x="300.0" y="457.4" class="cbio-7-pi3k-mtor-t" text-anchor="middle">4E-BP</text>
+  <rect x="225.0" y="490.0" width="150.0" height="28.0" rx="6" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.4"/>
+  <text x="300.0" y="509.4" class="cbio-7-pi3k-mtor-t" text-anchor="middle">ULK1 (자가 포식)</text>
+  <line x1="110.0" y1="87.0" x2="110.0" y2="111.7" style="stroke:var(--fig-ink);stroke-width:2;stroke-linecap:round;fill:none"/>
+  <path d="M 110.0 118.0 L 105.8 110.1 L 114.2 110.1 Z" style="stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round;fill:var(--fig-ink)"/>
+  <line x1="110.0" y1="154.0" x2="110.0" y2="181.7" style="stroke:var(--fig-ink);stroke-width:2;stroke-linecap:round;fill:none"/>
+  <path d="M 110.0 188.0 L 105.8 180.1 L 114.2 180.1 Z" style="stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round;fill:var(--fig-ink)"/>
+  <line x1="134.9" y1="188.0" x2="233.4" y2="116.7" style="stroke:var(--fig-ink);stroke-width:2;stroke-linecap:round;fill:none"/>
+  <path d="M 238.5 113.0 L 234.5 121.1 L 229.6 114.2 Z" style="stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round;fill:var(--fig-ink)"/>
+  <line x1="262.0" y1="158.0" x2="262.0" y2="115.0" style="stroke:var(--fig-red);stroke-width:2;stroke-linecap:round;fill:none"/>
+  <line x1="269.6" y1="115.0" x2="254.3" y2="115.0" style="stroke:var(--fig-red);stroke-width:3;stroke-linecap:round;fill:none"/>
+  <line x1="327.0" y1="96.0" x2="353.7" y2="96.0" style="stroke:var(--fig-ink);stroke-width:2;stroke-linecap:round;fill:none"/>
+  <path d="M 360.0 96.0 L 352.1 100.2 L 352.1 91.8 Z" style="stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round;fill:var(--fig-ink)"/>
+  <line x1="432.0" y1="96.0" x2="444.7" y2="96.0" style="stroke:var(--fig-ink);stroke-width:2;stroke-linecap:round;fill:none"/>
+  <path d="M 451.0 96.0 L 443.1 100.2 L 443.1 91.8 Z" style="stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round;fill:var(--fig-ink)"/>
+  <line x1="500.0" y1="113.0" x2="500.0" y2="176.0" style="stroke:var(--fig-red);stroke-width:2;stroke-linecap:round;fill:none"/>
+  <line x1="492.4" y1="176.0" x2="507.6" y2="176.0" style="stroke:var(--fig-red);stroke-width:3;stroke-linecap:round;fill:none"/>
+  <line x1="524.5" y1="214.0" x2="564.1" y2="243.0" style="stroke:var(--fig-red);stroke-width:2;stroke-linecap:round;fill:none"/>
+  <line x1="559.6" y1="249.2" x2="568.6" y2="236.8" style="stroke:var(--fig-red);stroke-width:3;stroke-linecap:round;fill:none"/>
+  <line x1="590.0" y1="279.0" x2="590.0" y2="314.7" style="stroke:var(--fig-ink);stroke-width:2;stroke-linecap:round;fill:none"/>
+  <path d="M 590.0 321.0 L 585.8 313.1 L 594.2 313.1 Z" style="stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round;fill:var(--fig-ink)"/>
+  <line x1="590.0" y1="403.0" x2="590.0" y2="365.3" style="stroke:var(--fig-green);stroke-width:2;stroke-linecap:round;fill:none"/>
+  <path d="M 590.0 359.0 L 594.2 366.9 L 585.8 366.9 Z" style="stroke:var(--fig-green);stroke-width:1;stroke-linejoin:round;stroke-linecap:round;fill:var(--fig-green)"/>
+  <line x1="412.0" y1="218.0" x2="447.9" y2="209.0" style="stroke:var(--fig-teal);stroke-width:2;stroke-linecap:round;fill:none"/>
+  <path d="M 454.0 207.5 L 447.3 213.5 L 445.3 205.3 Z" style="stroke:var(--fig-teal);stroke-width:1;stroke-linejoin:round;stroke-linecap:round;fill:var(--fig-teal)"/>
+  <line x1="383.0" y1="254.0" x2="550.0" y2="324.0" style="stroke:var(--fig-teal);stroke-width:2;stroke-linecap:round;fill:none"/>
+  <line x1="547.0" y1="331.1" x2="553.0" y2="316.9" style="stroke:var(--fig-teal);stroke-width:3;stroke-linecap:round;fill:none"/>
+  <line x1="513.0" y1="330.0" x2="539.0" y2="336.0" style="stroke:var(--fig-violet);stroke-width:2;stroke-linecap:round;fill:none"/>
+  <line x1="537.3" y1="343.5" x2="540.7" y2="328.5" style="stroke:var(--fig-violet);stroke-width:3;stroke-linecap:round;fill:none"/>
+  <line x1="550.0" y1="356.0" x2="344.2" y2="392.2" style="stroke:var(--fig-ink);stroke-width:2;stroke-linecap:round;fill:none"/>
+  <path d="M 338.0 393.3 L 345.1 387.8 L 346.6 396.1 Z" style="stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round;fill:var(--fig-ink)"/>
+  <line x1="550.0" y1="356.0" x2="340.0" y2="436.6" style="stroke:var(--fig-red);stroke-width:2;stroke-linecap:round;fill:none"/>
+  <line x1="337.3" y1="429.5" x2="342.7" y2="443.8" style="stroke:var(--fig-red);stroke-width:3;stroke-linecap:round;fill:none"/>
+  <line x1="550.0" y1="356.0" x2="332.1" y2="485.0" style="stroke:var(--fig-red);stroke-width:2;stroke-linecap:round;fill:none"/>
+  <line x1="328.2" y1="478.4" x2="336.0" y2="491.6" style="stroke:var(--fig-red);stroke-width:3;stroke-linecap:round;fill:none"/>
+  <path d="M 265.0 400.0 L 40.0 400.0 L 40.0 136.0 L 68.0 136.0" style="stroke:var(--fig-red);stroke-width:2;stroke-linejoin:round;stroke-linecap:round;fill:none;stroke-dasharray:6 4"/>
+  <line x1="68.0" y1="143.7" x2="68.0" y2="128.3" style="stroke:var(--fig-red);stroke-width:3;stroke-linecap:round;fill:none"/>
+  <text x="48.0" y="300.0" class="cbio-7-pi3k-mtor-s" text-anchor="start" style="fill:var(--fig-red)">음성 되먹임</text>
+  <text x="48.0" y="318.0" class="cbio-7-pi3k-mtor-s" text-anchor="start" style="fill:var(--fig-red)">(IRS-1 세린 인산화)</text>
+  <text x="700.0" y="548.0" class="cbio-7-pi3k-mtor-s" text-anchor="end">→ 활성화   ⊣ 억제</text>
+</svg>

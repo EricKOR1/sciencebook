@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" role="img" aria-labelledby="t-cbio-7-nuclear-receptor d-cbio-7-nuclear-receptor">
+  <title id="t-cbio-7-nuclear-receptor">그림 세포생물학 7-13 핵 수용체의 구조와 2형 수용체의 양방향 스위치</title>
+  <desc id="d-cbio-7-nuclear-receptor">위: 구조 막대 — N 말단 AF-1(리간드 비의존 활성화 부위), DNA 결합 영역(DBD, 아연 손가락 두 개), 경첩, 리간드 결합 영역(LBD, 마지막 나선 12 를 따로 칠함), C 말단. 아래: 2형 수용체 RXR–TR 이형 이량체가 직접 반복 AGGTCA nnnn AGGTCA(같은 방향 화살표 두 개)에 붙은 모습. 리간드가 없으면 나선 12 가 열린 자리에 있고 보조 억제자와 HDAC 가 붙어 히스톤이 탈아세틸화되고 전사가 눌린다. 리간드(갑상샘 호르몬)가 오면 나선 12 가 닫히고 보조 활성자와 HAT 가 붙어 히스톤이 아세틸화된다. 맨 아래: 1형 GR 동형 이량체는 반쪽 자리가 마주 보는 역반복(→ nnn ←)에 붙는다. 모식도.</desc>
+  <style>.cbio-7-nuclear-receptor-t{font-size:15px;fill:var(--fig-ink)} .cbio-7-nuclear-receptor-b{font-size:15px;fill:var(--fig-ink);font-weight:700} .cbio-7-nuclear-receptor-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .cbio-7-nuclear-receptor-s{font-size:14px;fill:var(--fig-muted)} .cbio-7-nuclear-receptor-n{font-size:14px;fill:var(--fig-muted)} .cbio-7-nuclear-receptor-pp{font-size:11px;fill:var(--fig-panel);font-weight:700} .cbio-7-nuclear-receptor-i{font-size:15px;fill:var(--fig-ink);font-style:italic}</style>
+  <rect x="40.0" y="44.0" width="160.0" height="32.0" rx="4" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.4"/>
+  <text x="120.0" y="66.0" class="cbio-7-nuclear-receptor-b" text-anchor="middle">AF-1</text>
+  <rect x="200.0" y="44.0" width="120.0" height="32.0" rx="4" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <text x="260.0" y="66.0" class="cbio-7-nuclear-receptor-b" text-anchor="middle">DBD</text>
+  <rect x="320.0" y="44.0" width="80.0" height="32.0" rx="4" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1.4"/>
+  <text x="360.0" y="66.0" class="cbio-7-nuclear-receptor-b" text-anchor="middle">경첩</text>
+  <rect x="400.0" y="44.0" width="240.0" height="32.0" rx="4" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <text x="520.0" y="66.0" class="cbio-7-nuclear-receptor-b" text-anchor="middle">LBD</text>
+  <rect x="640.0" y="44.0" width="40.0" height="32.0" rx="4" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1.4"/>
+  <text x="30.0" y="66.0" class="cbio-7-nuclear-receptor-b" text-anchor="end">N</text>
+  <text x="690.0" y="66.0" class="cbio-7-nuclear-receptor-b" text-anchor="start">C</text>
+  <text x="660.0" y="96.0" class="cbio-7-nuclear-receptor-s" text-anchor="middle" style="fill:var(--fig-red)">나선 12</text>
+  <path d="M 232 44 q -12 -26 0 -34 q 12 8 0 34" style="stroke:var(--fig-green);stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round;fill:none"/>
+  <path d="M 288 44 q -12 -26 0 -34 q 12 8 0 34" style="stroke:var(--fig-green);stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round;fill:none"/>
+  <text x="260.0" y="96.0" class="cbio-7-nuclear-receptor-s" text-anchor="middle" style="fill:var(--fig-green)">아연 손가락 두 개</text>
+  <text x="120.0" y="96.0" class="cbio-7-nuclear-receptor-s" text-anchor="middle" style="fill:var(--fig-blue)">리간드 비의존 활성화</text>
+  <text x="520.0" y="96.0" class="cbio-7-nuclear-receptor-s" text-anchor="middle" style="fill:var(--fig-violet)">리간드 결합 + 보조 인자 홈</text>
+  <line x1="10.0" y1="124.0" x2="710.0" y2="124.0" style="stroke:var(--fig-line);stroke-width:1;stroke-linecap:round;fill:none;stroke-dasharray:4 4"/>
+  <text x="185.0" y="148.0" class="cbio-7-nuclear-receptor-h" text-anchor="middle">리간드 없음</text>
+  <line x1="30.0" y1="357.0" x2="340.0" y2="357.0" style="stroke:var(--fig-ink);stroke-width:1.6;stroke-linecap:round;fill:none"/>
+  <line x1="30.0" y1="363.0" x2="340.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1.6;stroke-linecap:round;fill:none"/>
+  <line x1="36.0" y1="357.0" x2="36.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="46.0" y1="357.0" x2="46.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="56.0" y1="357.0" x2="56.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="66.0" y1="357.0" x2="66.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="76.0" y1="357.0" x2="76.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="86.0" y1="357.0" x2="86.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="96.0" y1="357.0" x2="96.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="106.0" y1="357.0" x2="106.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="116.0" y1="357.0" x2="116.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="126.0" y1="357.0" x2="126.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="136.0" y1="357.0" x2="136.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="146.0" y1="357.0" x2="146.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="156.0" y1="357.0" x2="156.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="166.0" y1="357.0" x2="166.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="176.0" y1="357.0" x2="176.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="186.0" y1="357.0" x2="186.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="196.0" y1="357.0" x2="196.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="206.0" y1="357.0" x2="206.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="216.0" y1="357.0" x2="216.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="226.0" y1="357.0" x2="226.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="236.0" y1="357.0" x2="236.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="246.0" y1="357.0" x2="246.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="256.0" y1="357.0" x2="256.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="266.0" y1="357.0" x2="266.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="276.0" y1="357.0" x2="276.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="286.0" y1="357.0" x2="286.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="296.0" y1="357.0" x2="296.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="306.0" y1="357.0" x2="306.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="316.0" y1="357.0" x2="316.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="326.0" y1="357.0" x2="326.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="336.0" y1="357.0" x2="336.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="70.0" y1="382.0" x2="124.4" y2="382.0" style="stroke:var(--fig-ink);stroke-width:2;stroke-linecap:round;fill:none"/>
+  <path d="M 130.0 382.0 L 122.9 385.8 L 122.9 378.2 Z" style="stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round;fill:var(--fig-ink)"/>
+  <text x="100.0" y="406.0" class="cbio-7-nuclear-receptor-s" text-anchor="middle">AGGTCA</text>
+  <line x1="210.0" y1="382.0" x2="264.4" y2="382.0" style="stroke:var(--fig-ink);stroke-width:2;stroke-linecap:round;fill:none"/>
+  <path d="M 270.0 382.0 L 262.9 385.8 L 262.9 378.2 Z" style="stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round;fill:var(--fig-ink)"/>
+  <text x="240.0" y="406.0" class="cbio-7-nuclear-receptor-s" text-anchor="middle">AGGTCA</text>
+  <text x="170.0" y="406.0" class="cbio-7-nuclear-receptor-s" text-anchor="middle">nnnn</text>
+  <ellipse cx="110.0" cy="334.0" rx="42.0" ry="20.0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.4"/>
+  <text x="110.0" y="339.0" class="cbio-7-nuclear-receptor-s" text-anchor="middle" style="fill:var(--fig-ink)">RXR</text>
+  <ellipse cx="226.0" cy="334.0" rx="42.0" ry="20.0" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <text x="226.0" y="339.0" class="cbio-7-nuclear-receptor-s" text-anchor="middle" style="fill:var(--fig-ink)">TR</text>
+  <rect x="272.0" y="298.0" width="8.0" height="26.0" rx="2" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1"/>
+  <line x1="264.0" y1="326.0" x2="274.0" y2="320.0" style="stroke:var(--fig-red);stroke-width:1.4;stroke-linecap:round;fill:none"/>
+  <rect x="130.0" y="196.0" width="140.0" height="30.0" rx="8" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.4"/>
+  <text x="200.0" y="216.0" class="cbio-7-nuclear-receptor-s" text-anchor="middle" style="fill:var(--fig-ink)">보조 억제자 + HDAC</text>
+  <line x1="200.0" y1="226.0" x2="200.0" y2="314.0" style="stroke:var(--fig-red);stroke-width:1.6;stroke-linecap:round;fill:none"/>
+  <circle cx="50.0" cy="270.0" r="16.0" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.3"/>
+  <circle cx="310.0" cy="270.0" r="16.0" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.3"/>
+  <text x="185.0" y="178.0" class="cbio-7-nuclear-receptor-s" text-anchor="middle" style="fill:var(--fig-red)">히스톤 탈아세틸화 → 전사 눌림</text>
+  <text x="545.0" y="148.0" class="cbio-7-nuclear-receptor-h" text-anchor="middle">리간드 있음</text>
+  <line x1="390.0" y1="357.0" x2="700.0" y2="357.0" style="stroke:var(--fig-ink);stroke-width:1.6;stroke-linecap:round;fill:none"/>
+  <line x1="390.0" y1="363.0" x2="700.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1.6;stroke-linecap:round;fill:none"/>
+  <line x1="396.0" y1="357.0" x2="396.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="406.0" y1="357.0" x2="406.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="416.0" y1="357.0" x2="416.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="426.0" y1="357.0" x2="426.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="436.0" y1="357.0" x2="436.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="446.0" y1="357.0" x2="446.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="456.0" y1="357.0" x2="456.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="466.0" y1="357.0" x2="466.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="476.0" y1="357.0" x2="476.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="486.0" y1="357.0" x2="486.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="496.0" y1="357.0" x2="496.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="506.0" y1="357.0" x2="506.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="516.0" y1="357.0" x2="516.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="526.0" y1="357.0" x2="526.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="536.0" y1="357.0" x2="536.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="546.0" y1="357.0" x2="546.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="556.0" y1="357.0" x2="556.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="566.0" y1="357.0" x2="566.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="576.0" y1="357.0" x2="576.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="586.0" y1="357.0" x2="586.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="596.0" y1="357.0" x2="596.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="606.0" y1="357.0" x2="606.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="616.0" y1="357.0" x2="616.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="626.0" y1="357.0" x2="626.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="636.0" y1="357.0" x2="636.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="646.0" y1="357.0" x2="646.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="656.0" y1="357.0" x2="656.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="666.0" y1="357.0" x2="666.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="676.0" y1="357.0" x2="676.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="686.0" y1="357.0" x2="686.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="696.0" y1="357.0" x2="696.0" y2="363.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <line x1="430.0" y1="382.0" x2="484.4" y2="382.0" style="stroke:var(--fig-ink);stroke-width:2;stroke-linecap:round;fill:none"/>
+  <path d="M 490.0 382.0 L 482.9 385.8 L 482.9 378.2 Z" style="stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round;fill:var(--fig-ink)"/>
+  <text x="460.0" y="406.0" class="cbio-7-nuclear-receptor-s" text-anchor="middle">AGGTCA</text>
+  <line x1="570.0" y1="382.0" x2="624.4" y2="382.0" style="stroke:var(--fig-ink);stroke-width:2;stroke-linecap:round;fill:none"/>
+  <path d="M 630.0 382.0 L 622.9 385.8 L 622.9 378.2 Z" style="stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round;fill:var(--fig-ink)"/>
+  <text x="600.0" y="406.0" class="cbio-7-nuclear-receptor-s" text-anchor="middle">AGGTCA</text>
+  <text x="530.0" y="406.0" class="cbio-7-nuclear-receptor-s" text-anchor="middle">nnnn</text>
+  <ellipse cx="470.0" cy="334.0" rx="42.0" ry="20.0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.4"/>
+  <text x="470.0" y="339.0" class="cbio-7-nuclear-receptor-s" text-anchor="middle" style="fill:var(--fig-ink)">RXR</text>
+  <ellipse cx="586.0" cy="334.0" rx="42.0" ry="20.0" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <text x="586.0" y="339.0" class="cbio-7-nuclear-receptor-s" text-anchor="middle" style="fill:var(--fig-ink)">TR</text>
+  <rect x="622.0" y="320.0" width="8.0" height="26.0" rx="2" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1"/>
+  <path d="M 604 330 l 7 -7 l 7 7 l -7 7 Z" style="stroke:var(--fig-amber);stroke-width:1;stroke-linejoin:round;stroke-linecap:round;fill:var(--fig-amber)"/>
+  <text x="670.0" y="308.0" class="cbio-7-nuclear-receptor-s" text-anchor="start" style="fill:var(--fig-amber)">호르몬</text>
+  <line x1="668.0" y1="304.0" x2="616.0" y2="326.0" style="stroke:var(--fig-amber);stroke-width:1;stroke-linecap:round;fill:none"/>
+  <rect x="520.0" y="196.0" width="120.0" height="30.0" rx="8" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <text x="580.0" y="216.0" class="cbio-7-nuclear-receptor-s" text-anchor="middle" style="fill:var(--fig-ink)">보조 활성자 + HAT</text>
+  <line x1="586.0" y1="226.0" x2="586.0" y2="314.0" style="stroke:var(--fig-green);stroke-width:1.6;stroke-linecap:round;fill:none"/>
+  <circle cx="410.0" cy="270.0" r="16.0" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.3"/>
+  <text x="410.0" y="246.0" class="cbio-7-nuclear-receptor-s" text-anchor="middle" style="fill:var(--fig-green);font-weight:700">Ac</text>
+  <circle cx="670.0" cy="270.0" r="16.0" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.3"/>
+  <text x="670.0" y="246.0" class="cbio-7-nuclear-receptor-s" text-anchor="middle" style="fill:var(--fig-green);font-weight:700">Ac</text>
+  <text x="545.0" y="178.0" class="cbio-7-nuclear-receptor-s" text-anchor="middle" style="fill:var(--fig-green)">히스톤 아세틸화 → 전사 켜짐</text>
+  <line x1="360.0" y1="136.0" x2="360.0" y2="420.0" style="stroke:var(--fig-line);stroke-width:1;stroke-linecap:round;fill:none;stroke-dasharray:4 4"/>
+  <line x1="10.0" y1="430.0" x2="710.0" y2="430.0" style="stroke:var(--fig-line);stroke-width:1;stroke-linecap:round;fill:none;stroke-dasharray:4 4"/>
+  <text x="30.0" y="470.0" class="cbio-7-nuclear-receptor-t" text-anchor="start">비교: 1형 GR 동형 이량체 — 역반복</text>
+  <line x1="400.0" y1="464.0" x2="450.4" y2="464.0" style="stroke:var(--fig-ink);stroke-width:2;stroke-linecap:round;fill:none"/>
+  <path d="M 456.0 464.0 L 448.9 467.8 L 448.9 460.2 Z" style="stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round;fill:var(--fig-ink)"/>
+  <text x="492.0" y="470.0" class="cbio-7-nuclear-receptor-s" text-anchor="middle">nnn</text>
+  <line x1="586.0" y1="464.0" x2="535.6" y2="464.0" style="stroke:var(--fig-ink);stroke-width:2;stroke-linecap:round;fill:none"/>
+  <path d="M 530.0 464.0 L 537.1 460.2 L 537.1 467.8 Z" style="stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round;stroke-linecap:round;fill:var(--fig-ink)"/>
+  <text x="428.0" y="490.0" class="cbio-7-nuclear-receptor-s" text-anchor="middle">AGAACA</text>
+  <text x="558.0" y="490.0" class="cbio-7-nuclear-receptor-s" text-anchor="middle">TGTTCT</text>
+</svg>
