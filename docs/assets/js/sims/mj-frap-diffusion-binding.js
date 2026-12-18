@@ -20,18 +20,18 @@
 
   function mulberry(a) { return function () { a |= 0; a = a + 0x6D2B79F5 | 0; var t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
 
-  var NP = 6000, NPOST = 300, NPRE = 24, DEPTH = 0.70, TAU_FREE = 0.05;
+  var NPOST = 300, NPRE = 24, DEPTH = 0.70, TAU_FREE = 0.05;
 
   // p: { D, w, fim, bind, koff, acq, seed }
   function makeRun(p) {
     var rnd = mulberry(p.seed * 7919 + 17), spare = null;
     function gauss() { if (spare !== null) { var s = spare; spare = null; return s; } var u = 0, v = 0; while (u === 0) u = rnd(); v = rnd(); var r = Math.sqrt(-2 * Math.log(u)); spare = r * Math.sin(2 * Math.PI * v); return r * Math.cos(2 * Math.PI * v); }
-    var L = 5 * p.w, w2 = p.w * p.w, cx = L / 2, cy = L / 2;
+    var NP = p.np || 10000, L = 4 * p.w, w2 = p.w * p.w, cx = L / 2, cy = L / 2;
     var tdiff = 0.224 * w2 / p.D, texp = p.bind ? Math.max(LN2 / p.koff, tdiff) : tdiff;
     var T = 10 * texp, dt = T / NPOST;
     var X = new Float32Array(NP), Y = new Float32Array(NP), bl = new Uint8Array(NP), im = new Uint8Array(NP);
     for (var i = 0; i < NP; i++) { X[i] = rnd() * L; Y[i] = rnd() * L; im[i] = rnd() < p.fim ? 1 : 0; }
-    var run = { p: p, L: L, T: T, dt: dt, X: X, Y: Y, bl: bl, im: im, step: 0, ts: [], Fs: [], pre: 0, done: false };
+    var run = { p: p, NP: NP, L: L, T: T, dt: dt, X: X, Y: Y, bl: bl, im: im, step: 0, ts: [], Fs: [], pre: 0, done: false };
     var sdStep = Math.sqrt(2 * p.D * dt), pOff = 1 - Math.exp(-p.koff * dt);
     function inside() { var n = 0; for (var i = 0; i < NP; i++) { var dx = X[i] - cx, dy = Y[i] - cy; if (!bl[i] && dx * dx + dy * dy < w2) n++; } return n; }
     function move(i, sd) {
@@ -182,9 +182,9 @@
         ctx.fillStyle = T.figPanel; ctx.fillRect(q.x, q.y, q.w, q.h); ctx.strokeStyle = T.figLine; ctx.lineWidth = 1; ctx.strokeRect(q.x, q.y, q.w, q.h);
         var ds = q.w > 260 ? 1.8 : 1.4;
         ctx.globalAlpha = 0.45; ctx.fillStyle = T.figMuted;
-        for (var i = 0; i < NP; i++) if (run.bl[i]) ctx.fillRect(q.x + run.X[i] * sc - ds / 2, q.y + run.Y[i] * sc - ds / 2, ds, ds);
+        for (var i = 0; i < run.NP; i++) if (run.bl[i]) ctx.fillRect(q.x + run.X[i] * sc - ds / 2, q.y + run.Y[i] * sc - ds / 2, ds, ds);
         ctx.globalAlpha = 0.8; ctx.fillStyle = T.figGreen;
-        for (i = 0; i < NP; i++) if (!run.bl[i]) ctx.fillRect(q.x + run.X[i] * sc - ds / 2, q.y + run.Y[i] * sc - ds / 2, ds, ds);
+        for (i = 0; i < run.NP; i++) if (!run.bl[i]) ctx.fillRect(q.x + run.X[i] * sc - ds / 2, q.y + run.Y[i] * sc - ds / 2, ds, ds);
         ctx.globalAlpha = 1;
         ctx.strokeStyle = T.figRed; ctx.lineWidth = 1.6; ctx.setLineDash([5, 4]);
         ctx.beginPath(); ctx.arc(q.x + q.w / 2, q.y + q.h / 2, run.p.w * sc, 0, 7); ctx.stroke(); ctx.setLineDash([]);

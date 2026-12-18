@@ -92,7 +92,7 @@ Sims.register('mj-momp-bcl2-switch', {
       [on, off].forEach(function (q, k) {
         if (!q || q.s < smin || q.s > smax) return;
         ctx.fillStyle = k ? T.figGreen : T.figRed; ctx.beginPath(); ctx.arc(X(q.s), Y(q.x), 4.5, 0, 7); ctx.fill();
-        txt(k ? '꺼짐 문턱' : '켜짐 문턱', X(q.s) + (k ? -6 : 6), Y(q.x) + (k ? 16 : -8), k ? T.figGreen : T.figRed, k ? 'right' : 'left', true, 11);
+        txt(k ? '꺼짐 문턱' : '켜짐 문턱', X(q.s) + (k ? -6 : 6), Y(q.x) + (k ? -8 : -8), k ? T.figGreen : T.figRed, k ? 'right' : 'left', true, 11);
       });
       // 자취와 현재 점
       ctx.strokeStyle = T.figAmber; ctx.lineWidth = 1.6; ctx.beginPath();

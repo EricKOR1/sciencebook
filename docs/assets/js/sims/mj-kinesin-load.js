@@ -34,7 +34,7 @@ Sims.register('mj-kinesin-load', {
     // 화면 속도: 평균 순환이 화면에서 약 0.45초가 되도록 늦춘다
     function slow() { return cycleTime() / 0.45; }
 
-    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.6 : 0.62; }, label: '미세 소관 위를 걷는 키네신, 위치–시간 기록, 힘–속도 곡선과 걸음당 일' });
+    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.6 : 0.78; }, label: '미세 소관 위를 걷는 키네신, 위치–시간 기록, 힘–속도 곡선과 걸음당 일' });
     var ctx = cv.ctx;
     var rK = api.readout('k₁'), rV = api.readout('평균 속도(모형)'), rR = api.readout('뒷걸음 : 앞걸음'), rW = api.readout('걸음당 일 F·d');
     var atpSlider = api.slider({ id: 'mj-kinesin-load-atp', label: '[ATP]', min: 0, max: SAT, step: 0.05, value: P.la, format: function (v) { if (v >= SAT - 1e-9) return '포화'; var c = Math.pow(10, v); return c >= 1000 ? (c / 1000).toFixed(1) + ' mM' : c.toPrecision(2).replace(/\.0$/, '') + ' µM'; }, onInput: function (v) { P.la = v; changed(); } });
@@ -75,20 +75,20 @@ Sims.register('mj-kinesin-load', {
     function draw() {
       var T = api.tokens(), w = cv.w, h = cv.h, narrow = w < 560;
       ctx.clearRect(0, 0, w, h);
-      var top = { x: 0, y: 0, w: w, h: narrow ? h * 0.25 : h * 0.36 };
+      var top = { x: 0, y: 0, w: w, h: narrow ? h * 0.25 : h * 0.3 };
       var A, B, C;
       if (narrow) {
         A = { x: 48, y: top.h + 24, w: w - 58, h: h * 0.2 };
         B = { x: 48, y: A.y + A.h + 50, w: w - 58, h: h * 0.24 };
         C = { x: 10, y: B.y + B.h + 46, w: w - 20, h: h - (B.y + B.h + 46) - 6 };
       } else {
-        var by = top.h + 24, bh = h - by - 34;
-        A = { x: 48, y: by, w: w * 0.36, h: bh };
-        B = { x: A.x + A.w + 58, y: by, w: w * 0.36, h: bh };
-        C = { x: B.x + B.w + 16, y: by, w: w - (B.x + B.w + 16) - 6, h: bh };
+        var by = top.h + 24, bh = h - by - 34 - 110;
+        A = { x: 48, y: by, w: w * 0.42, h: bh };
+        B = { x: A.x + A.w + 70, y: by, w: w - (A.x + A.w + 70) - 10, h: bh };
+        C = { x: 10, y: by + bh + 58, w: w - 20, h: 70, wide: true };
       }
       // ── 미세 소관과 키네신 ──
-      var pxnm = narrow ? 3.2 : 4.2, cx = w / 2, my = top.h - 30;
+      var pxnm = narrow ? 3.2 : 5.5, cx = w / 2, my = top.h - 30;
       var view = S.x;            // 줄기가 가운데 오도록 화면을 따라감
       ctx.fillStyle = T.figPaper; ctx.fillRect(0, 0, w, top.h);
       var startNm = Math.floor((view - cx / pxnm) / 8) * 8 - 8;
@@ -116,7 +116,7 @@ Sims.register('mj-kinesin-load', {
         ctx.font = '600 12px ' + T.fontBody; ctx.textAlign = 'right'; ctx.fillText('F = ' + P.F.toFixed(1) + ' pN', jx - 26 - aw, jy - 42);
       }
       ctx.font = '11px ' + T.fontBody; ctx.fillStyle = T.figMuted; ctx.textAlign = 'left';
-      ctx.fillText('한 칸 = 8 nm(이량체), 화면 속도 = 실제의 1/' + Math.round(slow()), 6, 14);
+      ctx.fillText('한 칸 = 8 nm(이량체), 화면 속도 = 실제의 1/' + Math.round(1 / slow()), 6, 14);
       ctx.fillText('앞걸음 ' + S.nf + ' · 뒷걸음 ' + S.nb, 6, 30);
       // ── 위치–시간 ──
       var span = Math.max(30 * cycleTime(), 0.05), t1 = Math.max(S.tm, span), t0 = t1 - span;
@@ -162,18 +162,19 @@ Sims.register('mj-kinesin-load', {
       var Wk = P.F * d;
       ctx.fillStyle = T.figInk; ctx.font = '600 12px ' + T.fontBody; ctx.textAlign = 'left';
       ctx.fillText('걸음당 일과 ATP 에너지', C.x, C.y - 6);
-      var bh2 = Math.min(26, C.h / 5), scale = (C.w - 10) / 90;
+      var lines = ['효율 F·d / 83 = ' + Math.round(Wk / EATP * 100) + ' %', '열역학 상한 83/8 ≈ 10 pN',
+        isFinite(Fs) ? '멈춤 힘(빨간 점) ≈ ' + Fs.toFixed(1) + ' pN' : '뒷걸음 없음: 멈추지 않음'];
+      var bw = C.wide ? C.w * 0.62 : C.w - 10, bh2 = C.wide ? 18 : Math.min(26, C.h / 5), scale = bw / 90;
       [[EATP, T.figAmber, 'ATP 1개 ≈ ' + EATP + ' pN·nm'], [Wk, T.figBlue, 'F·d = ' + Wk.toFixed(0) + ' pN·nm']].forEach(function (q, i) {
-        var Y = C.y + 10 + i * (bh2 + 26);
-        ctx.fillStyle = T.figPanel; ctx.fillRect(C.x, Y, C.w - 10, bh2); ctx.strokeStyle = T.figLine; ctx.strokeRect(C.x, Y, C.w - 10, bh2);
+        var Y = C.y + 6 + i * (bh2 + (C.wide ? 10 : 26));
+        ctx.fillStyle = T.figPanel; ctx.fillRect(C.x, Y, bw, bh2); ctx.strokeStyle = T.figLine; ctx.lineWidth = 1; ctx.strokeRect(C.x, Y, bw, bh2);
         ctx.fillStyle = q[1]; ctx.fillRect(C.x, Y, Math.min(q[0], 90) * scale, bh2);
-        ctx.fillStyle = T.figInk; ctx.font = '11px ' + T.fontBody; ctx.fillText(q[2], C.x, Y + bh2 + 13);
+        ctx.fillStyle = T.figInk; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left';
+        if (C.wide) ctx.fillText(q[2], C.x + bw + 10, Y + bh2 - 4); else ctx.fillText(q[2], C.x, Y + bh2 + 13);
       });
-      ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody;
-      var yy = C.y + 10 + 2 * (bh2 + 26) + 8;
-      ctx.fillText('효율 F·d / 83 = ' + Math.round(Wk / EATP * 100) + ' %', C.x, yy);
-      ctx.fillText('열역학 상한 83/8 ≈ 10 pN', C.x, yy + 16);
-      ctx.fillText(isFinite(Fs) ? '멈춤 힘(빨간 점) ≈ ' + Fs.toFixed(1) + ' pN' : '뒷걸음 없음: 멈추지 않음', C.x, yy + 32);
+      ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left';
+      if (C.wide) { ctx.fillText(lines.join('   ·   '), C.x, C.y + 6 + 2 * (bh2 + 10) + 10); }
+      else { var yy = C.y + 10 + 2 * (bh2 + 26) + 8; lines.forEach(function (t, i) { ctx.fillText(t, C.x, yy + 16 * i); }); }
       // 읽기 값
       rK.set(k1().toFixed(1) + ' s⁻¹');
       rV.set(vBack(P.F).toFixed(0) + ' nm/s (뒷걸음 없이 ' + vModel(P.F).toFixed(0) + ')');
