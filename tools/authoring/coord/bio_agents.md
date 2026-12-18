@@ -10,3 +10,8 @@
 - V 진행: cbio-4 afdba59b23db104b9 · cbio-1 ac28c95d1fc6a1079 · cbio-3 a5be5c91de351e9ca · cbio-5 adc4fa799c226e7e9 · cbio-7 a78528477f230a559 · cbio-8 ad22aa602fca3b626
 - 분자생물학 W 시작: mbio-1, mbio-2 (mbio-3~8 은 자리가 나는 대로). 경계 메모는 bio_common.md 에 있음.
 - 용어 결정: 마이오신, 디네인, 검문 지점, 코슐런드, 포민, 사이토크롬. 일반생명과학 4·7·11·12 의 '미오신'도 '마이오신'으로 고침(공개 때 전체 빌드에 반영).
+## 2026-12-18 새 작업 환경에서 다시 시작 (옛 담당은 재개 불가 — 새로 띄움)
+- 조정 파일은 이제 저장소 안 `tools/authoring/coord/` 가 원본(save.sh 포함). 전용 폴더는 `/tmp/claude-0/s/781983695218/scratchpad/<폴더>/`. 새 환경에서는 `cd tools && npm ci`, `pip install matplotlib numpy scipy sympy` 먼저.
+- V cbio-1 a8bc58b45468674f2 · V cbio-2 aba59aae3209655f7 · V cbio-3 a77f5e95138531f64 · V cbio-4 ab42e9e9da28934ee · V cbio-5 ae343f9027b1fd142 · V cbio-6 a8553d97c7bdf74dc · V cbio-7 af3ec4da4ac3ee3d5 · V cbio-8 af8e394f650bcb955
+- R cbio-9 a6e667a27e5c707c9 · R cbio-10 ab38e9d0b690e25d1 · W mbio-1 a057e12b9c8277bc8 · W mbio-2 a335b9ebf22581b0e
+- 다음: V 끝 → VR, R 9·10 끝 → V 9·10, 모두 끝나면 세포생물학 공개(268 → 278). mbio-3~8 W 는 자리가 나는 대로.
