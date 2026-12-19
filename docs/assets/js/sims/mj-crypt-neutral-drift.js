@@ -4,7 +4,13 @@
 (function () {
   function makeCrypts(M, N, p0, rnd) {
     var cells = new Uint8Array(M * N), cnt = new Int32Array(M);
-    for (var c = 0; c < M; c++) if (rnd() < p0) { cells[c * N + ((rnd() * N) | 0)] = 1; cnt[c] = 1; }
+    // 정확히 round(p0·M) 개의 움을 골라 한 세포씩 표지한다(처음 표지 세포 총비율이 정확히 p0/N 이 되게)
+    var idx = []; for (var c = 0; c < M; c++) idx.push(c);
+    var K = Math.round(p0 * M);
+    for (var k = 0; k < K; k++) {
+      var j = k + ((rnd() * (M - k)) | 0), tmp = idx[k]; idx[k] = idx[j]; idx[j] = tmp;
+      c = idx[k]; cells[c * N + ((rnd() * N) | 0)] = 1; cnt[c] = 1;
+    }
     return { M: M, N: N, cells: cells, cnt: cnt, t: 0 };
   }
   function event(m, c, s, rnd) {   // 움 c 에서 사건 하나
@@ -17,6 +23,7 @@
   }
   function advance(m, nEv, s, rnd) {   // 모든 움에 평균 nEv 개의 사건(정수 부분 + 확률)
     for (var c = 0; c < m.M; c++) {
+      if (m.cnt[c] === 0 || m.cnt[c] === m.N) continue;   // 고정된 움은 더 바뀌지 않는다
       var n = Math.floor(nEv) + (rnd() < nEv % 1 ? 1 : 0);
       for (var e = 0; e < n; e++) event(m, c, s, rnd);
     }
@@ -32,11 +39,11 @@
 
   Sims.register('mj-crypt-neutral-drift', {
     title: '움 줄기세포의 중립 부동',
-    caption: '움 400 개를 함께 모의한다. 움마다 줄기세포 N 개가 고리로 놓이고, 무작위로 한 세포가 밀려나면 양옆 이웃 하나가 분열해 자리를 채운다. 왼쪽은 그 가운데 20 개 움의 고리(파랑 = 표지 세포, 굵은 테 = 완전 표지)이다. '
+    caption: '움 1만 개를 함께 모의한다(움 수가 적으면 우연한 요동이 커서 수렴값이 흐려진다). 움마다 줄기세포 N 개가 고리로 놓이고, 무작위로 한 세포가 밀려나면 양옆 이웃 하나가 분열해 자리를 채운다. 왼쪽은 그 가운데 20 개 움의 고리(파랑 = 표지 세포, 굵은 테 = 완전 표지)이다. '
       + 's = 0 에서 표지 세포의 총비율(초록)이 평평하게 유지되는 동안 표지된 움(파랑)은 줄고 완전 표지 움(빨강)은 늘어 점선 p₀/N 에 다가가는지 보고, s 를 키워 완전 표지 움이 p₀/N 보다 크게 수렴하는 것과 비교해 보자. '
       + '고리에서는 클론이 양 끝에서만 자라므로 고정까지 걸리는 시간이 대략 N² 에 비례해 길어진다. 교체 속도 λ 는 시간 눈금만 바꾸며, 움의 분열·융합과 니치 안 위치 차이는 넣지 않았다.',
     init: function (api) {
-      var M = 400, p = { N: 5, p0: 0.2, lam: 0.1, s: 0 }, st = { run: !api.reduced };
+      var M = 10000, p = { N: 5, p0: 0.2, lam: 0.1, s: 0 }, st = { run: !api.reduced };
       var m, hist, axisD, sampleD, nextS;
       function rnd() { return Math.random(); }
       function reset() {

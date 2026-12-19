@@ -3,7 +3,7 @@ Sims.register('mj-momp-bcl2-switch', {
   title: 'MOMP 스위치 — Bcl-2 가 많으면 문턱이 어디로 갈까?',
   caption: '활성 Bax/Bak 의 양 x 가 dx/dt = s + k_f·xⁿ/(Kⁿ + xⁿ) − δx 를 따른다고 둔 모형이다(k_f = 1, K = 1). s 는 BH3-단독 단백질의 입력, 둘째 항은 Bax 가 Bax 를 끌어들이는 협동적 올리고머화, δ = δ₀(1 + B) 는 Bcl-2 상대량 B 가 클수록 커지는 비활성화(붙잡기)이다(δ₀ = 0.3). ' +
     '왼쪽은 x 의 정상 상태(실선 안정, 점선 불안정)와 평균 세포 하나가 지나온 자취이고, x 가 1 을 넘으면 외막이 열린(MOMP) 것으로 본다. ‘천천히 올렸다 내리기’로 s 를 0 → 0.1 → 0 으로 움직이면 문턱에서 전부 아니면 전무로 뛰고, 꺼짐 문턱이 0 아래이면 s 를 0 으로 내려도 돌아오지 않는다. ' +
-    '오른쪽은 Bcl-2 양을 로그 정규 분포(변동 계수 0.3)로 흩뜨린 세포 200 개이다. 한 세포는 살거나 죽거나 둘 중 하나지만(죽은 세포는 되살아나지 않는다고 둠) 집단의 사멸 비율은 s 에 따라 완만하게 오른다(분할 사멸). B 를 바꾸거나 협동성 n 을 1 로 내려 보자 — n = 1 이면 쌍안정이 사라진다. 이때 x = 0 근처에서도 끌어들임(기울기 k_f/K = 1)이 비활성화(δ ≤ 0.6)보다 세서 꺼진 상태가 유지되지 못하므로, 이 범위의 B 에서는 신호(s = 0)가 없어도 모든 세포가 켜지는 상태 하나만 남는다 — 협동성이 '꺼진 상태를 지키는 문턱'을 만든다.',
+    '오른쪽은 Bcl-2 양을 로그 정규 분포(변동 계수 0.3)로 흩뜨린 세포 200 개이다. 한 세포는 살거나 죽거나 둘 중 하나지만(죽은 세포는 되살아나지 않는다고 둠) 집단의 사멸 비율은 s 에 따라 완만하게 오른다(분할 사멸). B 를 바꾸거나 협동성 n 을 1 로 내려 보자 — n = 1 이면 쌍안정이 사라진다. 이때 x = 0 근처에서도 끌어들임(기울기 k_f/K = 1)이 비활성화(δ ≤ 0.6)보다 세서 꺼진 상태가 유지되지 못하므로, 이 범위의 B 에서는 신호(s = 0)가 없어도 모든 세포가 켜지는 상태 하나만 남는다 — 협동성이 ‘꺼진 상태를 지키는 문턱’을 만든다.',
   init: function (api) {
     var KF = 1, KK = 1, D0 = 0.3, NC = 200, XC = 1;
     var st = { s: 0, B: 1 / 3, n: 2, sweep: 0, sweepT: 0 };
@@ -90,7 +90,7 @@ Sims.register('mj-momp-bcl2-switch', {
       var F = folds(d, n), on = null, off = null;
       F.forEach(function (q) { if (q.kind === 'max' && on === null) on = q; if (q.kind === 'min' && off === null) off = q; });
       [on, off].forEach(function (q, k) {
-        if (!q || q.s < smin || q.s > smax) return;
+        if (!q || (k && !on) || q.s < smin || q.s > smax) return;
         ctx.fillStyle = k ? T.figGreen : T.figRed; ctx.beginPath(); ctx.arc(X(q.s), Y(q.x), 4.5, 0, 7); ctx.fill();
         txt(k ? '꺼짐 문턱' : '켜짐 문턱', X(q.s) + (k ? -6 : 6), Y(q.x) + (k ? -8 : -8), k ? T.figGreen : T.figRed, k ? 'right' : 'left', true, 11);
       });

@@ -10,7 +10,7 @@ Sims.register('mj-receptor-recycling', {
     var BASE = { s: 60, ke: 0.17, kr: 0.10, kd: 0.002 };
     var st = { s: 60, ke: 0.17, kr: 0.10, f: 0.002 / 0.102 };
     var TH = 1440, THETA = 0.5;
-    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.2 : 0.5; }, label: '표면·엔도솜 수용체 수의 시간 곡선과 세 구획 사이의 흐름' });
+    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.4 : 0.5; }, label: '표면·엔도솜 수용체 수의 시간 곡선과 세 구획 사이의 흐름' });
     var ctx = cv.ctx;
     function kd() { return st.f >= 0.999 ? 1e3 : st.kr * st.f / (1 - st.f); }
     var sKe = api.slider({ id: 'mj-receptor-recycling-ke', label: '내재화 k_e', min: 0, max: 0.5, step: 0.005, value: st.ke,
@@ -62,7 +62,7 @@ Sims.register('mj-receptor-recycling', {
     function nice(m) { var p = Math.pow(10, Math.floor(Math.log10(m))), r = m / p; return (r <= 1 ? 1 : r <= 2 ? 2 : r <= 5 ? 5 : 10) * p; }
     function layout() {
       var w = cv.w, h = cv.h;
-      return w < 560 ? { d: { x: 0, y: 0, w: w, h: h * 0.36 }, g: { x: 0, y: h * 0.38, w: w, h: h * 0.62 } }
+      return w < 560 ? { d: { x: 0, y: 0, w: w, h: h * 0.46 }, g: { x: 0, y: h * 0.48, w: w, h: h * 0.52 } }
         : { d: { x: 0, y: 0, w: w * 0.36, h: h }, g: { x: w * 0.38, y: 0, w: w * 0.62, h: h } };
     }
     function draw() {
@@ -98,10 +98,10 @@ Sims.register('mj-receptor-recycling', {
     }
     function diagram(T, r) {
       var cx = r.x + r.w / 2, KD = kd(), end = traj[TH];
-      var bw = Math.min(r.w * 0.42, 130), bh = Math.min(r.h * 0.2, 44);
-      var P = [{ x: cx - r.w * 0.24, y: r.y + r.h * 0.2, n: '표면', v: end[0], c: T.figBlue, f: T.figSoftBlue },
-               { x: cx + r.w * 0.22, y: r.y + r.h * 0.58, n: '엔도솜', v: end[1], c: T.figTeal, f: T.figSoftTeal },
-               { x: cx - r.w * 0.24, y: r.y + r.h * 0.86, n: '리소좀(분해)', v: null, c: T.figRed, f: T.figSoftRed }];
+      var bw = Math.min(r.w * 0.3, 130), bh = Math.min(r.h * 0.2, 44);
+      var P = [{ x: r.x + r.w * 0.2, y: r.y + r.h * 0.22, n: '표면', v: end[0], c: T.figBlue, f: T.figSoftBlue },
+               { x: r.x + r.w * 0.76, y: r.y + r.h * 0.54, n: '엔도솜', v: end[1], c: T.figTeal, f: T.figSoftTeal },
+               { x: r.x + r.w * 0.2, y: r.y + r.h * 0.86, n: '리소좀(분해)', v: null, c: T.figRed, f: T.figSoftRed }];
       if (r.w > 500) { P[0].x = r.x + r.w * 0.2; P[1].x = r.x + r.w * 0.55; P[1].y = r.y + r.h * 0.5; P[2].x = r.x + r.w * 0.85; P[2].y = r.y + r.h * 0.5; }
       var fl = [st.ke * end[0], st.kr * end[1], (KD > 100 ? 0 : KD) * end[1]], mx = Math.max(1, fl[0], fl[1], fl[2], st.s);
       function arrow(a, b, val, lab, off) {
@@ -110,7 +110,7 @@ Sims.register('mj-receptor-recycling', {
         ctx.strokeStyle = T.figInk; ctx.lineWidth = w; ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2 - ux * 8, y2 - uy * 8); ctx.stroke();
         ctx.fillStyle = T.figInk; ctx.beginPath(); ctx.moveTo(x2, y2); ctx.lineTo(x2 - ux * 12 - uy * 6, y2 - uy * 12 + ux * 6); ctx.lineTo(x2 - ux * 12 + uy * 6, y2 - uy * 12 - ux * 6); ctx.fill();
         ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'center';
-        var qx = off ? px : -uy * 12, qy = off ? py : ux * 12;   // 글자를 화살표 옆으로 비킨다
+        var qx = off ? px : uy * 12, qy = off ? py : -ux * 12;   // 글자를 화살표 옆으로 비킨다
         ctx.fillText(lab + ' ' + fmt(val), (x1 + x2) / 2 + qx * 3.4, (y1 + y2) / 2 + qy * 3.4 + 4);
       }
       arrow(P[0], P[1], fl[0], 'k_eR_s', -12);
