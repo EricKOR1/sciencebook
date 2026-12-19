@@ -17,7 +17,7 @@
 
   Sims.register('mj-nmd-ejc-rule', {
     title: 'NMD 판정기 — 조기 종결 코돈 아래쪽에 EJC 가 남는가',
-    caption: 'mRNA 막대 위의 엑손 경계(세로 손잡이), 시작 코돈(초록 삼각형), 조기 종결 코돈 PTC(빨간 별)를 끌어 옮기거나 슬라이더로 바꾼 뒤 ‘번역’을 누르면, 리보솜이 시작 코돈에서 PTC 까지 가며 지나간 자리의 EJC(접합 위쪽 24 nt 의 육각형)를 치운다. PTC 에서 멈춘 리보솜 아래쪽에 EJC 가 남으면 UPF1 이 모여 NMD 로, 남지 않으면 잘린 단백질을 만드는 mRNA 로 판정한다. 판정은 ‘PTC 와 마지막 접합의 거리 > 문턱’과 같으며, 이를 위해 멈춘 리보솜이 PTC 아래쪽 (문턱 − 24) nt 안의 EJC 까지 치운다고 놓았다(모식). 3′ UTR 이 아주 긴 mRNA 처럼 EJC 없이 일어나는 NMD 는 다루지 않는다.',
+    caption: 'mRNA 막대 위의 엑손 경계(세로 손잡이), 시작 코돈(초록 삼각형), 조기 종결 코돈 PTC(빨간 별)를 끌어 옮기거나 슬라이더로 바꾼 뒤 ‘번역’을 누르면, 리보솜이 시작 코돈에서 PTC 까지 가며 지나간 자리의 EJC(접합 위쪽 24 nt 의 육각형)를 치운다. PTC 에서 멈춘 리보솜 아래쪽에 EJC 가 남으면 UPF1 이 모여 NMD 로, 남지 않으면 잘린 단백질을 만드는 mRNA 로 판정한다. 판정은 ‘PTC 와 마지막 접합의 거리 > 문턱’과 같으며, 이를 위해 멈춘 리보솜이 PTC 아래쪽 (문턱 − 24) nt 안의 EJC 까지 치운다고 놓았다(모식). ‘예제 13 의 mRNA’ 단추는 예제 13 의 엑손 길이(200·150·120·900 nt)와 PTC 300 을 넣는다. 3′ UTR 이 아주 긴 mRNA 처럼 EJC 없이 일어나는 NMD 는 다루지 않는다.',
     init: function (api) {
       var ID = 'mj-nmd-ejc-rule';
       var st = { ex: [180, 140, 160, 130, 110, 700], start: 60, ptc: 300, thr: 50, prog: 1, run: false };
@@ -28,9 +28,10 @@
       var rRes = api.readout('판정 ');
       var g = api.group();
       var bGo = api.button('번역', function () { st.prog = 0; st.run = true; if (api.reduced) { st.prog = 1; st.run = false; draw(); } else loop.play(); }, { primary: true, parent: g });
+      api.button('예제 13 의 mRNA', function () { st.ex = [200, 150, 120, 900]; sN.set(4); sS.set(60); sP.set(300); st.prog = 1; st.run = false; loop.pause(); draw(); }, { parent: g });
       var sN = api.slider({ id: ID + '-n', label: '엑손 수', min: 2, max: 8, step: 1, value: st.ex.length, format: function (v) { return v + ' 개'; }, onInput: function (v) { setN(v); } });
       var sP = api.slider({ id: ID + '-ptc', label: 'PTC 위치(5′ 끝에서)', min: 0, max: 1500, step: 5, value: st.ptc, format: function (v) { return v + ' nt'; }, onInput: function (v) { st.ptc = clampPtc(v); st.prog = 1; draw(); } });
-      api.slider({ id: ID + '-st', label: '시작 코돈 위치', min: 10, max: 200, step: 5, value: st.start, format: function (v) { return v + ' nt'; }, onInput: function (v) { st.start = v; st.ptc = clampPtc(st.ptc); st.prog = 1; draw(); } });
+      var sS = api.slider({ id: ID + '-st', label: '시작 코돈 위치', min: 10, max: 200, step: 5, value: st.start, format: function (v) { return v + ' nt'; }, onInput: function (v) { st.start = v; st.ptc = clampPtc(st.ptc); st.prog = 1; draw(); } });
       api.slider({ id: ID + '-thr', label: 'NMD 문턱', min: 40, max: 60, step: 1, value: st.thr, format: function (v) { return v + ' nt'; }, onInput: function (v) { st.thr = v; st.prog = 1; draw(); } });
 
       function total() { return st.ex.reduce(function (a, b) { return a + b; }, 0); }

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" role="img" aria-labelledby="t-mbio-6-splicing-gel d-mbio-6-splicing-gel">
   <title id="t-mbio-6-splicing-gel">그림 분자생물학 6-4 시험관 스플라이싱의 시간 경과 겔(모식)</title>
-  <desc id="d-mbio-6-splicing-gel">³²P 표지 처음 전사체(500 nt: 엑손 1 150, 인트론 220, 엑손 2 130)를 HeLa 핵 추출물과 ATP 와 함께 둔 뒤 0, 5, 15, 30, 60, 120 분과 ATP 를 뺀 120 분 반응을 변성 폴리아크릴아마이드 겔로 가른 모식 결과. 위에서부터 올가미–엑손 2(350 nt), 올가미 인트론(220 nt), 처음 전사체(500 nt), mRNA(280 nt), 엑손 1(150 nt) 띠이다. 두 올가미 띠는 크기에 비해 느려 처음 전사체보다 위에 있고, 둘 사이의 순서는 겔 농도에 따라 바뀔 수 있다. 처음 전사체는 시간에 따라 옅어지고, 엑손 1 과 올가미–엑손 2 는 15~30 분에 가장 진했다가 옅어지며, mRNA 와 올가미 인트론은 점점 진해진다. ATP 가 없으면 처음 전사체만 남는다. 띠의 진하기는 연속 1차 반응(k₁ = 0.04, k₂ = 0.08 /min)으로 정한 모식 값이다.</desc>
+  <desc id="d-mbio-6-splicing-gel">³²P 표지 처음 전사체(엑손 1–인트론–엑손 2)를 HeLa 핵 추출물과 ATP 와 함께 둔 뒤 0, 5, 15, 30, 60, 120 분과 ATP 를 뺀 120 분 반응을 변성 폴리아크릴아마이드 겔로 가른 모식 결과. 위에서부터 올가미–엑손 2, 올가미 인트론, 처음 전사체, mRNA, 엑손 1 띠이다(선형 RNA 는 길이 순). 두 올가미 띠는 크기에 비해 느려 처음 전사체보다 위에 있고, 둘 사이의 순서는 겔 농도에 따라 바뀔 수 있다. 처음 전사체는 시간에 따라 옅어지고, 엑손 1 과 올가미–엑손 2 는 15~30 분에 가장 진했다가 옅어지며, mRNA 와 올가미 인트론은 점점 진해진다. ATP 가 없으면 처음 전사체만 남는다. 띠의 진하기는 연속 1차 반응(k₁ = 0.04, k₂ = 0.08 /min)으로 정한 모식 값이다.</desc>
   <text x="300.0" y="24.0" text-anchor="middle" style="font-size:15px;fill:var(--fig-ink);font-weight:700">변성 폴리아크릴아마이드 겔, 모식</text>
   <rect x="110.0" y="70.0" width="380.0" height="300.0" rx="0" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.4"/>
   <rect x="119.8" y="76.0" width="34.7" height="6.0" rx="0" style="fill:var(--fig-line);stroke:none;stroke-width:1.4"/>
@@ -47,12 +47,6 @@
   <rect x="228.3" y="321.0" width="34.7" height="8.0" rx="2" style="fill:var(--fig-ink);stroke:none;stroke-width:1.4;opacity:0.239"/>
   <rect x="282.6" y="321.0" width="34.7" height="8.0" rx="2" style="fill:var(--fig-ink);stroke:none;stroke-width:1.4;opacity:0.219"/>
   <rect x="336.9" y="321.0" width="34.7" height="8.0" rx="2" style="fill:var(--fig-ink);stroke:none;stroke-width:1.4;opacity:0.131"/>
-  <line x1="104.0" y1="175.0" x2="110.0" y2="175.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2;stroke-linecap:round"/>
-  <text x="100.0" y="180.0" text-anchor="end" style="font-size:13px;fill:var(--fig-muted)">500 nt</text>
-  <line x1="104.0" y1="247.2" x2="110.0" y2="247.2" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2;stroke-linecap:round"/>
-  <text x="100.0" y="252.2" text-anchor="end" style="font-size:13px;fill:var(--fig-muted)">280 nt</text>
-  <line x1="104.0" y1="325.0" x2="110.0" y2="325.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2;stroke-linecap:round"/>
-  <text x="100.0" y="330.0" text-anchor="end" style="font-size:13px;fill:var(--fig-muted)">150 nt</text>
   <line x1="40.0" y1="90.0" x2="40.0" y2="343.6" style="fill:none;stroke:var(--fig-muted);stroke-width:1.4;stroke-linecap:round"/>
   <polygon points="40.0,350.0 36.7,342.7 43.3,342.7" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1;stroke-linejoin:round"/>
   <text x="26.0" y="220.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)" transform="rotate(-90 26 220.0)">이동 방향</text>

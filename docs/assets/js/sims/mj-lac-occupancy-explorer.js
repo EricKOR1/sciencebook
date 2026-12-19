@@ -28,7 +28,7 @@ Sims.register('mj-lac-occupancy-explorer', {
     });
     var gL = api.group();
     var bL = api.button('보조 작동 부위 O₃ 와 고리', function () { st.loop = !st.loop; sync(); changed(); }, { toggle: true, pressed: st.loop, parent: gL });
-    var sJ = api.slider({ parent: gL, id: 'mj-lac-occupancy-explorer-j', label: '고리의 유효 농도 J (로그)', min: 1, max: 3, step: 0.01, value: st.lj,
+    var sJ = api.slider({ parent: gL, id: 'mj-lac-occupancy-explorer-j', label: '고리의 유효 농도 J (로그)', min: 1, max: 3, step: 0.001, value: st.lj,
       format: function (v) { return Math.pow(10, v).toFixed(0) + ' nM'; }, onInput: function (v) { st.lj = v; changed(); } });
     var gI = api.group();
     var sN = api.slider({ parent: gI, id: 'mj-lac-occupancy-explorer-n', label: '힐 계수 n', min: 1, max: 4, step: 0.1, value: st.n,

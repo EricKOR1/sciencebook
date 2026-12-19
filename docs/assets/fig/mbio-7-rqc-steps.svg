@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" role="img" aria-labelledby="t-mbio-7-rqc-steps d-mbio-7-rqc-steps">
+  <title id="t-mbio-7-rqc-steps">그림 분자생물학 7-17 리보솜 연관 품질 관리(RQC)와 세균의 트랜스 번역</title>
+  <desc id="d-mbio-7-rqc-steps">위 네 칸(진핵생물): ① 폴리 A 구간에서 멈춘 앞 리보솜(회색)에 뒤 리보솜(파랑)이 부딪혀 맞닿으면 ZNF598 이 40S 접점을 유비퀴틴화한다. ② Pelota–Hbs1 과 ABCE1 이 앞 리보솜을 40S 와 60S 로 나누고 mRNA 는 잘린다. ③ 60S 에 남은 펩티딜-tRNA 의 신생 사슬에 리스테린이 유비퀴틴 사슬을 달고, NEMF 가 mRNA 없이 C 말단에 Ala·Thr(CAT 꼬리)을 덧붙인다. ④ VCP 가 사슬을 뽑아 26S 프로테아솜으로 보낸다. 아래(세균): 정지 코돈 없는 mRNA 끝에 멈춘 리보솜의 빈 A 자리에 Ala 를 실은 tmRNA 가 들어가 짧은 암호 부위를 내주면, 리보솜이 그 위로 옮겨 꼬리표 펩타이드를 덧붙이고 tmRNA 의 정지 코돈에서 끝낸다. 모식도이다.</desc>
+  <line x1="182.0" y1="40.0" x2="182.0" y2="300.0" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-linecap:round;stroke-dasharray:4 4"/>
+  <line x1="360.0" y1="40.0" x2="360.0" y2="300.0" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-linecap:round;stroke-dasharray:4 4"/>
+  <line x1="538.0" y1="40.0" x2="538.0" y2="300.0" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-linecap:round;stroke-dasharray:4 4"/>
+  <line x1="10.0" y1="318.0" x2="710.0" y2="318.0" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-linecap:round;stroke-dasharray:4 4"/>
+  <text x="94.0" y="30.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:700">① 충돌 감지</text>
+  <text x="94.0" y="48.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-muted)">ZNF598 이 40S 유비퀴틴화</text>
+  <text x="272.0" y="30.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:700">② 분리</text>
+  <text x="272.0" y="48.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-muted)">Pelota–Hbs1 · ABCE1</text>
+  <text x="450.0" y="30.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:700">③ 사슬 처리</text>
+  <text x="450.0" y="48.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-muted)">리스테린 · NEMF</text>
+  <text x="628.0" y="30.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:700">④ 추출과 분해</text>
+  <text x="628.0" y="48.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-muted)">VCP → 프로테아솜</text>
+  <line x1="12.0" y1="220.0" x2="178.0" y2="220.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6;stroke-linecap:round"/>
+  <rect x="110.0" y="216.0" width="66.0" height="8.0" rx="0" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
+  <text x="143.0" y="242.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-amber);font-weight:700">AAAAA</text>
+  <ellipse cx="128.0" cy="190.0" rx="28.0" ry="18.0" style="fill:var(--fig-paper);stroke:var(--fig-muted);stroke-width:1.4"/>
+  <ellipse cx="128.0" cy="211.0" rx="24.0" ry="9.0" style="fill:var(--fig-paper);stroke:var(--fig-muted);stroke-width:1.4"/>
+  <ellipse cx="74.0" cy="190.0" rx="28.0" ry="18.0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.4"/>
+  <ellipse cx="74.0" cy="211.0" rx="24.0" ry="9.0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.4"/>
+  <text x="128.0" y="168.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-muted)">앞(멈춤)</text>
+  <text x="64.0" y="168.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-blue)">뒤</text>
+  <ellipse cx="101.0" cy="222.0" rx="12.0" ry="8.0" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.4"/>
+  <circle cx="102.0" cy="234.0" r="4.0" style="fill:var(--fig-amber);stroke:var(--fig-ink);stroke-width:0.9"/>
+  <circle cx="110.0" cy="241.0" r="4.0" style="fill:var(--fig-amber);stroke:var(--fig-ink);stroke-width:0.9"/>
+  <circle cx="118.0" cy="248.0" r="4.0" style="fill:var(--fig-amber);stroke:var(--fig-ink);stroke-width:0.9"/>
+  <circle cx="126.0" cy="255.0" r="4.0" style="fill:var(--fig-amber);stroke:var(--fig-ink);stroke-width:0.9"/>
+  <text x="70.0" y="272.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-red);font-weight:700">ZNF598</text>
+  <text x="70.0" y="290.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-amber)">+ 유비퀴틴</text>
+  <line x1="190.0" y1="220.0" x2="258.0" y2="220.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6;stroke-linecap:round"/>
+  <line x1="286.0" y1="220.0" x2="356.0" y2="220.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6;stroke-linecap:round"/>
+  <line x1="262.4" y1="228.4" x2="276.8" y2="236.4" style="fill:none;stroke:var(--fig-red);stroke-width:2;stroke-linecap:round"/>
+  <line x1="262.4" y1="239.6" x2="276.8" y2="231.6" style="fill:none;stroke:var(--fig-red);stroke-width:2;stroke-linecap:round"/>
+  <circle cx="280.0" cy="238.0" r="3.4" style="fill:var(--fig-panel);stroke:var(--fig-red);stroke-width:1.8"/>
+  <circle cx="280.0" cy="230.0" r="3.4" style="fill:var(--fig-panel);stroke:var(--fig-red);stroke-width:1.8"/>
+  <ellipse cx="272.0" cy="108.0" rx="28.0" ry="18.0" style="fill:var(--fig-paper);stroke:var(--fig-muted);stroke-width:1.4"/>
+  <text x="272.0" y="112.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-muted);font-weight:700">60S</text>
+  <ellipse cx="272.0" cy="198.0" rx="24.0" ry="9.0" style="fill:var(--fig-paper);stroke:var(--fig-muted);stroke-width:1.4"/>
+  <text x="272.0" y="202.0" text-anchor="middle" style="font-size:11px;fill:var(--fig-muted);font-weight:700">40S</text>
+  <line x1="272.0" y1="184.0" x2="272.0" y2="137.6" style="fill:none;stroke:var(--fig-muted);stroke-width:1.4;stroke-linecap:round"/>
+  <polygon points="272.0,132.0 274.9,138.4 269.1,138.4" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1;stroke-linejoin:round"/>
+  <ellipse cx="226.0" cy="156.0" rx="26.0" ry="13.0" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <text x="226.0" y="138.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-green);font-weight:700">Pelota–Hbs1</text>
+  <ellipse cx="320.0" cy="156.0" rx="22.0" ry="13.0" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <text x="320.0" y="138.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-violet);font-weight:700">ABCE1</text>
+  <text x="272.0" y="264.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-red)">mRNA 는 잘려 분해</text>
+  <ellipse cx="450.0" cy="160.0" rx="52.0" ry="34.0" style="fill:var(--fig-paper);stroke:var(--fig-muted);stroke-width:1.4"/>
+  <text x="420.0" y="184.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-muted);font-weight:700">60S</text>
+  <rect x="446.0" y="150.0" width="8.0" height="30.0" rx="0" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
+  <text x="460.0" y="180.0" text-anchor="start" style="font-size:11px;fill:var(--fig-green)">tRNA</text>
+  <line x1="450.0" y1="150.0" x2="450.0" y2="116.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2;stroke-linecap:round"/>
+  <circle cx="450.0" cy="108.0" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.6"/>
+  <circle cx="450.0" cy="98.0" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.6"/>
+  <circle cx="450.0" cy="88.0" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.6"/>
+  <circle cx="450.0" cy="78.0" r="4.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.6"/>
+  <circle cx="458.0" cy="90.0" r="4.0" style="fill:var(--fig-amber);stroke:var(--fig-ink);stroke-width:0.9"/>
+  <circle cx="466.0" cy="84.0" r="4.0" style="fill:var(--fig-amber);stroke:var(--fig-ink);stroke-width:0.9"/>
+  <circle cx="474.0" cy="78.0" r="4.0" style="fill:var(--fig-amber);stroke:var(--fig-ink);stroke-width:0.9"/>
+  <circle cx="482.0" cy="72.0" r="4.0" style="fill:var(--fig-amber);stroke:var(--fig-ink);stroke-width:0.9"/>
+  <ellipse cx="416.0" cy="94.0" rx="24.0" ry="12.0" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.4"/>
+  <text x="416.0" y="74.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-amber);font-weight:700">리스테린</text>
+  <circle cx="472.0" cy="194.0" r="6.0" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1"/>
+  <text x="472.0" y="198.0" text-anchor="middle" style="font-size:9px;fill:var(--fig-ink);font-weight:700">A</text>
+  <circle cx="485.0" cy="198.0" r="6.0" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1"/>
+  <text x="485.0" y="202.0" text-anchor="middle" style="font-size:9px;fill:var(--fig-ink);font-weight:700">T</text>
+  <circle cx="498.0" cy="202.0" r="6.0" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1"/>
+  <text x="498.0" y="206.0" text-anchor="middle" style="font-size:9px;fill:var(--fig-ink);font-weight:700">A</text>
+  <circle cx="511.0" cy="206.0" r="6.0" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1"/>
+  <text x="511.0" y="210.0" text-anchor="middle" style="font-size:9px;fill:var(--fig-ink);font-weight:700">A</text>
+  <ellipse cx="424.0" cy="222.0" rx="22.0" ry="11.0" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.4"/>
+  <text x="424.0" y="226.0" text-anchor="middle" style="font-size:11px;fill:var(--fig-red);font-weight:700">NEMF</text>
+  <text x="496.0" y="246.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-red);font-weight:700">CAT 꼬리</text>
+  <polygon points="650.0,100.0 639.0,110.4 617.0,110.4 606.0,100.0 617.0,89.6 639.0,89.6" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.6;stroke-linejoin:round"/>
+  <text x="664.0" y="104.0" text-anchor="start" style="font-size:12px;fill:var(--fig-teal);font-weight:700">VCP</text>
+  <line x1="628.0" y1="60.0" x2="628.0" y2="140.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2;stroke-linecap:round"/>
+  <circle cx="634.0" cy="70.0" r="4.0" style="fill:var(--fig-amber);stroke:var(--fig-ink);stroke-width:0.9"/>
+  <circle cx="642.0" cy="65.0" r="4.0" style="fill:var(--fig-amber);stroke:var(--fig-ink);stroke-width:0.9"/>
+  <circle cx="650.0" cy="60.0" r="4.0" style="fill:var(--fig-amber);stroke:var(--fig-ink);stroke-width:0.9"/>
+  <line x1="628.0" y1="142.0" x2="628.0" y2="162.4" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6;stroke-linecap:round"/>
+  <polygon points="628.0,168.0 625.1,161.6 630.9,161.6" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round"/>
+  <rect x="588.0" y="172.0" width="80.0" height="34.0" rx="10" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <line x1="608.0" y1="172.0" x2="608.0" y2="206.0" style="fill:none;stroke:var(--fig-violet);stroke-width:1;stroke-linecap:round"/>
+  <line x1="628.0" y1="172.0" x2="628.0" y2="206.0" style="fill:none;stroke:var(--fig-violet);stroke-width:1;stroke-linecap:round"/>
+  <line x1="648.0" y1="172.0" x2="648.0" y2="206.0" style="fill:none;stroke:var(--fig-violet);stroke-width:1;stroke-linecap:round"/>
+  <text x="628.0" y="230.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-violet);font-weight:700">26S 프로테아솜</text>
+  <text x="20.0" y="344.0" text-anchor="start" style="font-size:14px;fill:var(--fig-ink);font-weight:700">세균: tmRNA 의 트랜스 번역</text>
+  <line x1="20.0" y1="450.0" x2="160.0" y2="450.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6;stroke-linecap:round"/>
+  <text x="166.0" y="455.0" text-anchor="start" style="font-size:12px;fill:var(--fig-muted)">3′ (정지 코돈 없음)</text>
+  <ellipse cx="130.0" cy="420.0" rx="28.0" ry="18.0" style="fill:var(--fig-soft-blue);stroke:var(--fig-ink);stroke-width:1.4"/>
+  <ellipse cx="130.0" cy="441.0" rx="24.0" ry="9.0" style="fill:var(--fig-soft-amber);stroke:var(--fig-ink);stroke-width:1.4"/>
+  <text x="116.0" y="472.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-ink);font-weight:700">P</text>
+  <text x="144.0" y="472.0" text-anchor="start" style="font-size:12px;fill:var(--fig-red)">A(빈 자리)</text>
+  <line x1="282.0" y1="420.0" x2="306.4" y2="420.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6;stroke-linecap:round"/>
+  <polygon points="312.0,420.0 305.6,422.9 305.6,417.1" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round"/>
+  <rect x="330.0" y="388.0" width="30.0" height="34.0" rx="6" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.4"/>
+  <circle cx="345.0" cy="378.0" r="9.0" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="345.0" y="382.0" text-anchor="middle" style="font-size:10px;fill:var(--fig-ink);font-weight:700">Ala</text>
+  <path d="M360,406 C410,380 450,440 390,444" style="fill:none;stroke:var(--fig-teal);stroke-width:2;stroke-linecap:round;stroke-linejoin:round"/>
+  <text x="345.0" y="470.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-teal);font-weight:700">tmRNA</text>
+  <text x="390.0" y="470.0" text-anchor="start" style="font-size:12px;fill:var(--fig-muted)">tRNA 닮은 부분 + 짧은 ORF</text>
+  <line x1="530.0" y1="420.0" x2="554.4" y2="420.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6;stroke-linecap:round"/>
+  <polygon points="560.0,420.0 553.6,422.9 553.6,417.1" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round"/>
+  <circle cx="580.0" cy="390.0" r="5.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.6"/>
+  <circle cx="592.0" cy="390.0" r="5.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.6"/>
+  <circle cx="604.0" cy="390.0" r="5.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.6"/>
+  <circle cx="616.0" cy="390.0" r="5.0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.6"/>
+  <circle cx="628.0" cy="390.0" r="5.0" style="fill:var(--fig-teal);stroke:var(--fig-teal);stroke-width:0.6"/>
+  <circle cx="640.0" cy="390.0" r="5.0" style="fill:var(--fig-teal);stroke:var(--fig-teal);stroke-width:0.6"/>
+  <circle cx="652.0" cy="390.0" r="5.0" style="fill:var(--fig-teal);stroke:var(--fig-teal);stroke-width:0.6"/>
+  <circle cx="664.0" cy="390.0" r="5.0" style="fill:var(--fig-teal);stroke:var(--fig-teal);stroke-width:0.6"/>
+  <circle cx="676.0" cy="390.0" r="5.0" style="fill:var(--fig-teal);stroke:var(--fig-teal);stroke-width:0.6"/>
+  <text x="650.0" y="416.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-teal);font-weight:700">꼬리표 펩타이드</text>
+  <text x="640.0" y="436.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-muted)">→ 단백질 분해 효소</text>
+  <text x="640.0" y="460.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-muted)">tmRNA 정지 코돈에서 종결</text>
+</svg>

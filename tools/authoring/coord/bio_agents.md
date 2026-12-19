@@ -62,3 +62,5 @@
 - W 진행: genet-7 ada9d1aec9d4668d2 · genet-8 ad0c97e1a773ebca9
 - V 끝: mbio-6. VR 진행: mbio-6 ab0d8feab30364fd3
 - V 끝: mbio-5. VR 진행: mbio-5 a657228ce60d06225
+- V 끝: mbio-4. W 끝: genet-1, 2, 3. VR 진행: mbio-4 a91595c2285ed9c22. R 진행: genet-1 af5661e90ea91cdb6 · genet-3 af5bc111d8398205d
+- R 진행: genet-2 ad8c159de1cc323a8
