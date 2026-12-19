@@ -26,7 +26,7 @@
   function makeRun(p) {
     var rnd = mulberry(p.seed * 7919 + 17), spare = null;
     function gauss() { if (spare !== null) { var s = spare; spare = null; return s; } var u = 0, v = 0; while (u === 0) u = rnd(); v = rnd(); var r = Math.sqrt(-2 * Math.log(u)); spare = r * Math.sin(2 * Math.PI * v); return r * Math.cos(2 * Math.PI * v); }
-    var NP = p.np || 10000, L = 4 * p.w, w2 = p.w * p.w, cx = L / 2, cy = L / 2;
+    var NP = p.np || 14000, L = 6 * p.w, w2 = p.w * p.w, cx = L / 2, cy = L / 2;
     var tdiff = 0.224 * w2 / p.D, texp = p.bind ? Math.max(LN2 / p.koff, tdiff) : tdiff;
     var T = 10 * texp, dt = T / NPOST;
     var X = new Float32Array(NP), Y = new Float32Array(NP), bl = new Uint8Array(NP), im = new Uint8Array(NP);
@@ -71,17 +71,19 @@
       var Fi = run.pre / NPRE, ts = [], F = [];
       for (var k = NPRE; k < run.ts.length; k++) { ts.push(run.ts[k]); F.push(run.Fs[k] / Fi); }
       run.norm = { t: run.ts.slice(), F: run.Fs.map(function (v) { return v / Fi; }) };
-      var F0 = F[0], best = null;
+      var best = null;
       for (var model = 0; model < 2; model++) {
         for (var g = 0; g <= 160; g++) {
           var tau = T / 400 * Math.pow(10, g / 160 * Math.log10(2000));
-          var sgg = 0, sgy = 0;
-          for (k = 1; k < F.length; k++) { var gv = model ? soump(ts[k] / tau) : 1 - Math.exp(-ts[k] / tau); sgg += gv * gv; sgy += gv * (F[k] - F0); }
-          var A = sgy / sgg, res = 0;
-          for (k = 1; k < F.length; k++) { gv = model ? soump(ts[k] / tau) : 1 - Math.exp(-ts[k] / tau); var r = F[k] - F0 - A * gv; res += r * r; }
-          if (!best || res < best.res) best = { res: res, model: model, tau: tau, A: A };
+          var n = 0, sg = 0, sy = 0, sgg = 0, sgy = 0, gs = [];
+          for (k = 0; k < F.length; k++) { var gv = model ? soump(ts[k] / tau) : 1 - Math.exp(-ts[k] / tau); gs.push(gv); n++; sg += gv; sy += F[k]; sgg += gv * gv; sgy += gv * F[k]; }
+          var det = n * sgg - sg * sg; if (!(det > 0)) continue;
+          var A = (n * sgy - sg * sy) / det, B = (sy - A * sg) / n, res = 0;
+          for (k = 0; k < F.length; k++) { var r = F[k] - B - A * gs[k]; res += r * r; }
+          if (!best || res < best.res) best = { res: res, model: model, tau: tau, A: A, F0: B };
         }
       }
+      var F0 = best.F0;
       var th = best.model ? best.tau * SOUMP_HALF : best.tau * LN2;
       run.fit = { F0: F0, Finf: F0 + best.A, th: th, model: best.model, tau: best.tau, A: best.A };
       run.fit.D = (SOUMP_HALF / 4) * w2 / th;
