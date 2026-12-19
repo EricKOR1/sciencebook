@@ -71,3 +71,4 @@
 - R 끝: genet-2. V 진행: genet-2 a3ddbacc36bc2cd14
 - R 끝: genet-4. V 진행: genet-4 abe1ea579b013b32a
 - R 끝: genet-7. V 진행: genet-7 ac8ef4179c95e6bdd. V 끝: mbio-8. VR 진행: mbio-8 a40dfb09a52153326. VR 끝: mbio-4 (분자생물학 VR 끝: 1·2·4·5·6, 남은 것 3·7·8)
+- V 끝: mbio-3. VR 진행: mbio-3 a8db2901b9bc58c40

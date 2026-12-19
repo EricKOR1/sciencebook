@@ -54,11 +54,10 @@ Sims.register('mj-ribosome-traffic', {
     var st = { la: -1, k: 5, s0: 150, len: 10, lks: Math.log10(0.5), ell: 10, run: !api.reduced, warp: 15 };
     function par() { return { alpha: Math.pow(10, st.la), k: st.k, s0: st.s0, len: st.len, ks: Math.pow(10, st.lks), ell: st.ell }; }
     var sim = new Sim(par());
-    function resetLive() { sim = new Sim(par()); }
-    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.6 : 0.72; }, label: '300 코돈 mRNA 위를 움직이는 리보솜, 위치별 평균 밀도, 개시 속도에 따른 흐름과 리보솜 수' });
+        var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.6 : 0.72; }, label: '300 코돈 mRNA 위를 움직이는 리보솜, 위치별 평균 밀도, 개시 속도에 따른 흐름과 리보솜 수' });
     var ctx = cv.ctx;
     function fmtA(v) { var a = Math.pow(10, v); return (a < 0.1 ? a.toFixed(3) : a < 1 ? a.toFixed(2) : a.toFixed(1)) + ' /s'; }
-    var sAl = api.slider({ id: 'mj-ribosome-traffic-alpha', label: '개시 속도 α', min: -2, max: Math.log10(2), step: 0.01, value: st.la, format: fmtA, onInput: function (v) { st.la = v; sim.p.alpha = Math.pow(10, v); resetStats(); draw(); } });
+    var sAl = api.slider({ id: 'mj-ribosome-traffic-alpha', label: '개시 속도 α', min: -2, max: Math.log10(2), step: 0.01, value: st.la, format: fmtA, onInput: function (v) { st.la = v; sim.p.alpha = Math.pow(10, v); sim.runFor(300, false); resetStats(); draw(); } });
     var sK = api.slider({ id: 'mj-ribosome-traffic-k', label: '보통 코돈 신장 속도 v', min: 2, max: 20, step: 0.5, value: st.k, format: function (v) { return v + ' 코돈/s'; }, onInput: function (v) { st.k = v; changed(); } });
     var sS = api.slider({ id: 'mj-ribosome-traffic-s0', label: '느린 구간 시작', min: 0, max: 290, step: 5, value: st.s0, format: function (v) { return v + ' 번 코돈'; }, onInput: function (v) { st.s0 = v; changed(); } });
     var sN = api.slider({ id: 'mj-ribosome-traffic-len', label: '느린 구간 길이', min: 0, max: 30, step: 1, value: st.len, format: function (v) { return v + ' 코돈'; }, onInput: function (v) { st.len = v; changed(); } });
@@ -75,7 +74,7 @@ Sims.register('mj-ribosome-traffic', {
     var rJ = api.readout('흐름 J  '), rN = api.readout('평균 리보솜 수  '), rR = api.readout('밀도 N/L  '), rM = api.readout('v/(1+√ℓ)²  ');
     function resetStats() { sim.done = 0; sim.occ = 0; sim.tStat = 0; sim.dens = new Float64Array(L + 1); }
     var chT = 0;
-    function changed() { var keep = sim.pos.slice(); sim = new Sim(par()); sim.pos = keep.filter(function (q, i) { return i === 0 || keep[i - 1] - q >= st.ell; }); sweep.start(); draw(); }
+    function changed() { var keep = sim.pos.slice(); sim = new Sim(par()); sim.pos = keep.filter(function (q, i) { return i === 0 || keep[i - 1] - q >= st.ell; }); sim.runFor(300, false); sweep.start(); draw(); }
     // ── α 에 대한 곡선(따로 돌리는 모의실험, 조금씩 나누어 계산)
     var AL = [], NA = 11;
     for (var i = 0; i < NA; i++) AL.push(Math.pow(10, -2 + (Math.log10(2) + 2) * i / (NA - 1)));
@@ -107,7 +106,8 @@ Sims.register('mj-ribosome-traffic', {
       sim.runFor(T, true);
       draw();
     });
-    if (!st.run) { loop.pause(); sim.runFor(600, false); sim.runFor(2000, true); }
+    sim.runFor(400, false);
+    if (!st.run) { loop.pause(); sim.runFor(2000, true); }
     var T0;
     function txt(s, x, y, col, al, bold, size) { ctx.font = (bold ? '600 ' : '') + (size || 12) + 'px ' + T0.fontBody; ctx.textAlign = al || 'left'; ctx.fillStyle = col; ctx.fillText(s, x, y); }
     function logX(v, x0, x1) { return x0 + (x1 - x0) * (Math.log10(v) + 2) / (Math.log10(2) + 2); }
@@ -148,18 +148,12 @@ Sims.register('mj-ribosome-traffic', {
       var boxes = narrow ? [[x0, gy0, gw, gh], [x0, gy0 + gh + 46, gw, gh]] : [[x0, gy0, gw, gh], [x0 + gw + 50, gy0, gw, gh]];
       var Jmax = p.k / Math.pow(1 + Math.sqrt(p.ell), 2);
       var res = sweep.res.filter(Boolean);
-      var jTop = 0.3, nTop = 30;
-      res.forEach(function (r) { jTop = Math.max(jTop, r.J * 1.15); nTop = Math.max(nTop, r.N * 1.15); });
-      jTop = Math.max(jTop, Jmax * 1.15); jTop = Math.min(jTop, 2.2);
-      var nice = function (v) { var e = Math.pow(10, Math.floor(Math.log10(v))), m = v / e; return (m <= 1 ? 1 : m <= 2 ? 2 : m <= 5 ? 5 : 10) * e; };
-      jTop = nice(jTop); nTop = nice(nTop);
-      [[0, 'J', '흐름 J (단백질/s)', jTop], [1, 'N', '평균 리보솜 수 (= TE)', nTop]].forEach(function (G) {
-        var bx = boxes[G[0]][0], by = boxes[G[0]][1], bw = boxes[G[0]][2], bh = boxes[G[0]][3], top = G[3];
-        var gx = function (a) { return logX(a, bx, bx + bw); }, gyf = function (v) { return by + bh - bh * Math.min(1.02, v / top); };
+      [[0, 'J', '흐름 J (단백질/s, 로그)', [0.005, 2], [0.01, 0.1, 1]], [1, 'N', '평균 리보솜 수 (= TE, 로그)', [0.3, 300], [1, 10, 100]]].forEach(function (G) {
+        var bx = boxes[G[0]][0], by = boxes[G[0]][1], bw = boxes[G[0]][2], bh = boxes[G[0]][3], lo = Math.log10(G[3][0]), hi = Math.log10(G[3][1]);
+        var gx = function (a) { return logX(a, bx, bx + bw); }, gyf = function (v) { return by + bh - bh * (Math.log10(Math.max(v, 1e-4)) - lo) / (hi - lo); };
         ctx.strokeStyle = T.figLine; ctx.lineWidth = 1; ctx.strokeRect(bx, by, bw, bh);
         txt(G[2], bx + 4, by - 6, T.figInk, 'left', true, 12);
-        txt(String(top), bx - 4, by + 10, T.figMuted, 'right', false, 10.5);
-        txt('0', bx - 4, by + bh, T.figMuted, 'right', false, 10.5);
+        G[4].forEach(function (v) { txt(String(v), bx - 4, gyf(v) + 4, T.figMuted, 'right', false, 10.5); ctx.strokeStyle = T.figLine; ctx.globalAlpha = 0.5; ctx.beginPath(); ctx.moveTo(bx, gyf(v)); ctx.lineTo(bx + bw, gyf(v)); ctx.stroke(); ctx.globalAlpha = 1; });
         [0.01, 0.1, 1].forEach(function (a) { txt(String(a), gx(a), by + bh + 13, T.figMuted, 'center', false, 10.5); });
         txt('α (/s)', bx + bw - 2, by + bh + 26, T.figMuted, 'right', false, 11);
         ctx.save(); ctx.beginPath(); ctx.rect(bx, by, bw, bh); ctx.clip();
