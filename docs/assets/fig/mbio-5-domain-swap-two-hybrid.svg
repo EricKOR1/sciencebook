@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" role="img" aria-labelledby="t-mbio-5-domain-swap-two-hybrid d-mbio-5-domain-swap-two-hybrid">
+  <title id="t-mbio-5-domain-swap-two-hybrid">그림 분자생물학 5-5 영역 바꾸기 실험과 효모 두 잡종법</title>
+  <desc id="d-mbio-5-domain-swap-two-hybrid">위 줄: (가) Gal4 전체(DNA 결합 영역 파랑 + 활성화 영역 빨강)가 UAS_G 에 앉아 리포터가 켜진다. (나) Gal4 DBD 만은 앉지만 꺼져 있다. (다) LexA DBD(보라)에 Gal4 AD 를 붙이면 LexA 작동 부위에 앉아 켜진다. (라) Gal4 AD 만은 DNA 에 앉지 못해 꺼져 있다. 아래 줄: 미끼 DBD–X 와 먹이 AD–Y 가 X–Y 결합으로 모이면 켜지고, 상호작용하지 않는 AD–Z 와는 꺼져 있으며, 미끼가 먹이 없이 스스로 리포터를 켜는 자가 활성은 위양성이므로 대조 실험으로 걸러야 한다.</desc>
+  <style>.mbio-5-domain-swap-two-hybrid-t{font-size:14px;fill:var(--fig-ink)} .mbio-5-domain-swap-two-hybrid-b{font-size:14px;fill:var(--fig-ink);font-weight:600} .mbio-5-domain-swap-two-hybrid-h{font-size:15px;fill:var(--fig-ink);font-weight:700} .mbio-5-domain-swap-two-hybrid-s{font-size:13px;fill:var(--fig-muted)} .mbio-5-domain-swap-two-hybrid-r{font-size:14px;fill:var(--fig-red);font-weight:600} .mbio-5-domain-swap-two-hybrid-g{font-size:14px;fill:var(--fig-green);font-weight:600} .mbio-5-domain-swap-two-hybrid-bl{font-size:14px;fill:var(--fig-blue);font-weight:600} .mbio-5-domain-swap-two-hybrid-am{font-size:14px;fill:var(--fig-amber);font-weight:600} .mbio-5-domain-swap-two-hybrid-vi{font-size:14px;fill:var(--fig-violet);font-weight:600} .mbio-5-domain-swap-two-hybrid-te{font-size:14px;fill:var(--fig-teal);font-weight:600} .mbio-5-domain-swap-two-hybrid-m{font-size:14px;fill:var(--fig-muted)}</style>
+  <rect x="10.0" y="40.0" width="170.0" height="190.0" rx="8" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.2"/>
+  <text x="20.0" y="62.0" class="mbio-5-domain-swap-two-hybrid-h" text-anchor="start">(가) Gal4 전체</text>
+  <line x1="18.0" y1="190.0" x2="172.0" y2="190.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2.4;stroke-linecap:round"/>
+  <rect x="28.0" y="184.0" width="40.0" height="12.0" rx="2" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.4"/>
+  <text x="48.0" y="216.0" class="mbio-5-domain-swap-two-hybrid-s" text-anchor="middle">UAS_G</text>
+  <rect x="90.0" y="183.0" width="74.0" height="14.0" rx="2" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
+  <text x="127.0" y="216.0" class="mbio-5-domain-swap-two-hybrid-s" text-anchor="middle">리포터</text>
+  <path d="M 28.0 183.0 Q 28.0 151.0 48.0 151.0 Q 68.0 151.0 68.0 183.0 Z" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round"/>
+  <text x="48.0" y="175.0" class="mbio-5-domain-swap-two-hybrid-bl" text-anchor="middle" style="font-size:13px;">DBD</text>
+  <line x1="48.0" y1="151.0" x2="48.0" y2="132.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6;stroke-linecap:round"/>
+  <ellipse cx="48.0" cy="120.0" rx="17.0" ry="12.0" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.8"/>
+  <text x="48.0" y="125.0" class="mbio-5-domain-swap-two-hybrid-r" text-anchor="middle" style="font-size:13px;">AD</text>
+  <path d="M 90.0 183.0 L 90.0 160.0 L 124.0 160.0" style="fill:none;stroke:var(--fig-green);stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round"/>
+  <polygon points="132.0,160.0 122.0,165.0 122.0,155.0" style="fill:var(--fig-green);stroke:none;stroke-width:1;stroke-linejoin:round"/>
+  <text x="120.0" y="150.0" class="mbio-5-domain-swap-two-hybrid-g" text-anchor="middle">켜짐</text>
+  <rect x="187.0" y="40.0" width="170.0" height="190.0" rx="8" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.2"/>
+  <text x="197.0" y="62.0" class="mbio-5-domain-swap-two-hybrid-h" text-anchor="start">(나) Gal4 DBD 만</text>
+  <line x1="195.0" y1="190.0" x2="349.0" y2="190.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2.4;stroke-linecap:round"/>
+  <rect x="205.0" y="184.0" width="40.0" height="12.0" rx="2" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.4"/>
+  <text x="225.0" y="216.0" class="mbio-5-domain-swap-two-hybrid-s" text-anchor="middle">UAS_G</text>
+  <rect x="267.0" y="183.0" width="74.0" height="14.0" rx="2" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
+  <text x="304.0" y="216.0" class="mbio-5-domain-swap-two-hybrid-s" text-anchor="middle">리포터</text>
+  <path d="M 205.0 183.0 Q 205.0 151.0 225.0 151.0 Q 245.0 151.0 245.0 183.0 Z" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round"/>
+  <text x="225.0" y="175.0" class="mbio-5-domain-swap-two-hybrid-bl" text-anchor="middle" style="font-size:13px;">DBD</text>
+  <text x="297.0" y="168.0" class="mbio-5-domain-swap-two-hybrid-m" text-anchor="middle">꺼짐</text>
+  <rect x="364.0" y="40.0" width="170.0" height="190.0" rx="8" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.2"/>
+  <text x="374.0" y="62.0" class="mbio-5-domain-swap-two-hybrid-h" text-anchor="start">(다) LexA DBD+Gal4 AD</text>
+  <line x1="372.0" y1="190.0" x2="526.0" y2="190.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2.4;stroke-linecap:round"/>
+  <rect x="382.0" y="184.0" width="40.0" height="12.0" rx="2" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <text x="402.0" y="216.0" class="mbio-5-domain-swap-two-hybrid-s" text-anchor="middle">LexA 작동 부위</text>
+  <rect x="444.0" y="183.0" width="74.0" height="14.0" rx="2" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
+  <text x="481.0" y="216.0" class="mbio-5-domain-swap-two-hybrid-s" text-anchor="middle">리포터</text>
+  <path d="M 382.0 183.0 Q 382.0 151.0 402.0 151.0 Q 422.0 151.0 422.0 183.0 Z" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round"/>
+  <text x="402.0" y="175.0" class="mbio-5-domain-swap-two-hybrid-vi" text-anchor="middle" style="font-size:13px;">DBD</text>
+  <line x1="402.0" y1="151.0" x2="402.0" y2="132.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6;stroke-linecap:round"/>
+  <ellipse cx="402.0" cy="120.0" rx="17.0" ry="12.0" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.8"/>
+  <text x="402.0" y="125.0" class="mbio-5-domain-swap-two-hybrid-r" text-anchor="middle" style="font-size:13px;">AD</text>
+  <path d="M 444.0 183.0 L 444.0 160.0 L 478.0 160.0" style="fill:none;stroke:var(--fig-green);stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round"/>
+  <polygon points="486.0,160.0 476.0,165.0 476.0,155.0" style="fill:var(--fig-green);stroke:none;stroke-width:1;stroke-linejoin:round"/>
+  <text x="474.0" y="150.0" class="mbio-5-domain-swap-two-hybrid-g" text-anchor="middle">켜짐</text>
+  <rect x="541.0" y="40.0" width="170.0" height="190.0" rx="8" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.2"/>
+  <text x="551.0" y="62.0" class="mbio-5-domain-swap-two-hybrid-h" text-anchor="start">(라) Gal4 AD 만</text>
+  <line x1="549.0" y1="190.0" x2="703.0" y2="190.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2.4;stroke-linecap:round"/>
+  <rect x="559.0" y="184.0" width="40.0" height="12.0" rx="2" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.4"/>
+  <text x="579.0" y="216.0" class="mbio-5-domain-swap-two-hybrid-s" text-anchor="middle">UAS_G</text>
+  <rect x="621.0" y="183.0" width="74.0" height="14.0" rx="2" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
+  <text x="658.0" y="216.0" class="mbio-5-domain-swap-two-hybrid-s" text-anchor="middle">리포터</text>
+  <ellipse cx="599.0" cy="95.0" rx="17.0" ry="12.0" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.8"/>
+  <text x="599.0" y="100.0" class="mbio-5-domain-swap-two-hybrid-r" text-anchor="middle" style="font-size:13px;">AD</text>
+  <text x="651.0" y="168.0" class="mbio-5-domain-swap-two-hybrid-m" text-anchor="middle">꺼짐</text>
+  <text x="360.0" y="262.0" class="mbio-5-domain-swap-two-hybrid-h" text-anchor="middle">효모 두 잡종법 — 미끼(DBD–X)와 먹이(AD–Y)</text>
+  <rect x="10.0" y="278.0" width="226.0" height="230.0" rx="8" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.2"/>
+  <text x="20.0" y="300.0" class="mbio-5-domain-swap-two-hybrid-h" text-anchor="start">X–Y 결합 → 켜짐</text>
+  <line x1="18.0" y1="464.0" x2="228.0" y2="464.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2.4;stroke-linecap:round"/>
+  <rect x="32.0" y="458.0" width="40.0" height="12.0" rx="2" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.4"/>
+  <text x="52.0" y="490.0" class="mbio-5-domain-swap-two-hybrid-s" text-anchor="middle">UAS_G</text>
+  <rect x="94.0" y="457.0" width="126.0" height="14.0" rx="2" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
+  <text x="157.0" y="490.0" class="mbio-5-domain-swap-two-hybrid-s" text-anchor="middle">리포터</text>
+  <path d="M 32.0 457.0 Q 32.0 425.0 52.0 425.0 Q 72.0 425.0 72.0 457.0 Z" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round"/>
+  <text x="52.0" y="449.0" class="mbio-5-domain-swap-two-hybrid-bl" text-anchor="middle" style="font-size:13px;">DBD</text>
+  <circle cx="52.0" cy="402.0" r="17.0" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.8"/>
+  <text x="52.0" y="407.0" class="mbio-5-domain-swap-two-hybrid-te" text-anchor="middle">X</text>
+  <line x1="52.0" y1="425.0" x2="52.0" y2="419.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6;stroke-linecap:round"/>
+  <rect x="70.0" y="388.0" width="30.0" height="28.0" rx="6" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.8"/>
+  <text x="85.0" y="407.0" class="mbio-5-domain-swap-two-hybrid-am" text-anchor="middle">Y</text>
+  <ellipse cx="85.0" cy="360.0" rx="17.0" ry="12.0" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.8"/>
+  <text x="85.0" y="365.0" class="mbio-5-domain-swap-two-hybrid-r" text-anchor="middle" style="font-size:13px;">AD</text>
+  <line x1="85.0" y1="388.0" x2="85.0" y2="372.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6;stroke-linecap:round"/>
+  <path d="M 94.0 457.0 L 94.0 434.0 L 128.0 434.0" style="fill:none;stroke:var(--fig-green);stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round"/>
+  <polygon points="136.0,434.0 126.0,439.0 126.0,429.0" style="fill:var(--fig-green);stroke:none;stroke-width:1;stroke-linejoin:round"/>
+  <text x="124.0" y="424.0" class="mbio-5-domain-swap-two-hybrid-g" text-anchor="middle">켜짐</text>
+  <rect x="246.0" y="278.0" width="226.0" height="230.0" rx="8" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.2"/>
+  <text x="256.0" y="300.0" class="mbio-5-domain-swap-two-hybrid-h" text-anchor="start">AD–Z: 상호작용 없음</text>
+  <line x1="254.0" y1="464.0" x2="464.0" y2="464.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2.4;stroke-linecap:round"/>
+  <rect x="268.0" y="458.0" width="40.0" height="12.0" rx="2" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.4"/>
+  <text x="288.0" y="490.0" class="mbio-5-domain-swap-two-hybrid-s" text-anchor="middle">UAS_G</text>
+  <rect x="330.0" y="457.0" width="126.0" height="14.0" rx="2" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
+  <text x="393.0" y="490.0" class="mbio-5-domain-swap-two-hybrid-s" text-anchor="middle">리포터</text>
+  <path d="M 268.0 457.0 Q 268.0 425.0 288.0 425.0 Q 308.0 425.0 308.0 457.0 Z" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round"/>
+  <text x="288.0" y="449.0" class="mbio-5-domain-swap-two-hybrid-bl" text-anchor="middle" style="font-size:13px;">DBD</text>
+  <circle cx="288.0" cy="402.0" r="17.0" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.8"/>
+  <text x="288.0" y="407.0" class="mbio-5-domain-swap-two-hybrid-te" text-anchor="middle">X</text>
+  <line x1="288.0" y1="425.0" x2="288.0" y2="419.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6;stroke-linecap:round"/>
+  <rect x="368.0" y="314.0" width="30.0" height="28.0" rx="6" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.8"/>
+  <text x="383.0" y="333.0" class="mbio-5-domain-swap-two-hybrid-vi" text-anchor="middle">Z</text>
+  <ellipse cx="383.0" cy="362.0" rx="17.0" ry="12.0" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.8"/>
+  <text x="383.0" y="367.0" class="mbio-5-domain-swap-two-hybrid-r" text-anchor="middle" style="font-size:13px;">AD</text>
+  <line x1="383.0" y1="342.0" x2="383.0" y2="350.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6;stroke-linecap:round"/>
+  <text x="360.0" y="442.0" class="mbio-5-domain-swap-two-hybrid-m" text-anchor="middle">꺼짐</text>
+  <rect x="482.0" y="278.0" width="226.0" height="230.0" rx="8" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.2"/>
+  <text x="492.0" y="300.0" class="mbio-5-domain-swap-two-hybrid-h" text-anchor="start">자가 활성(위양성 경고)</text>
+  <line x1="490.0" y1="464.0" x2="700.0" y2="464.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2.4;stroke-linecap:round"/>
+  <rect x="504.0" y="458.0" width="40.0" height="12.0" rx="2" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.4"/>
+  <text x="524.0" y="490.0" class="mbio-5-domain-swap-two-hybrid-s" text-anchor="middle">UAS_G</text>
+  <rect x="566.0" y="457.0" width="126.0" height="14.0" rx="2" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
+  <text x="629.0" y="490.0" class="mbio-5-domain-swap-two-hybrid-s" text-anchor="middle">리포터</text>
+  <path d="M 504.0 457.0 Q 504.0 425.0 524.0 425.0 Q 544.0 425.0 544.0 457.0 Z" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round"/>
+  <text x="524.0" y="449.0" class="mbio-5-domain-swap-two-hybrid-bl" text-anchor="middle" style="font-size:13px;">DBD</text>
+  <circle cx="524.0" cy="402.0" r="17.0" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.8"/>
+  <text x="524.0" y="407.0" class="mbio-5-domain-swap-two-hybrid-te" text-anchor="middle">X</text>
+  <line x1="524.0" y1="425.0" x2="524.0" y2="419.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6;stroke-linecap:round"/>
+  <path d="M 566.0 457.0 L 566.0 434.0 L 600.0 434.0" style="fill:none;stroke:var(--fig-green);stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round"/>
+  <polygon points="608.0,434.0 598.0,439.0 598.0,429.0" style="fill:var(--fig-green);stroke:none;stroke-width:1;stroke-linejoin:round"/>
+  <text x="596.0" y="424.0" class="mbio-5-domain-swap-two-hybrid-g" text-anchor="middle">켜짐</text>
+  <text x="595.0" y="338.0" class="mbio-5-domain-swap-two-hybrid-r" text-anchor="middle">먹이 없이 미끼만으로 켜짐</text>
+  <text x="595.0" y="358.0" class="mbio-5-domain-swap-two-hybrid-s" text-anchor="middle">→ 빈 AD 대조로 걸러야 한다</text>
+</svg>

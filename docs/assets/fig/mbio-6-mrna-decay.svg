@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 600" role="img" aria-labelledby="t-mbio-6-mrna-decay d-mbio-6-mrna-decay">
+  <title id="t-mbio-6-mrna-decay">그림 분자생물학 6-10 세포질 mRNA 의 분해 경로</title>
+  <desc id="d-mbio-6-mrna-decay">출발: 5′ m⁷G 캡–5′ UTR–암호 구간–3′ UTR–폴리 A 꼬리(PABPC 결합)의 mRNA. ① PAN2–PAN3 와 CCR4–NOT 가 꼬리를 약 200 개에서 약 10 개로 줄인다(대개 속도를 정하는 단계). 이어 두 갈래: (가) Lsm1–7–Pat1 이 짧은 꼬리에 붙고 DCP1–DCP2 가 캡을 떼면 XRN1 이 5′ 끝부터 5′→3′ 으로 분해한다. (나) Ski 복합체와 엑소솜이 3′ 끝부터 3′→5′ 으로 분해하고, 남은 캡 조각을 DcpS 가 정리한다. 아래 상자: 3′ UTR 의 AU 풍부 요소(ARE)에 TTP 가 붙으면 CCR4–NOT 를 불러 탈아데닐화가 빨라지고, HuR 이 같은 자리에 경쟁적으로 붙으면 mRNA 가 안정해진다. 모식도.</desc>
+  <text x="20.0" y="24.0" text-anchor="start" style="font-size:14px;fill:var(--fig-muted)">출발: 성숙 mRNA</text>
+  <circle cx="56.0" cy="64.0" r="13.0" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.4"/>
+  <text x="56.0" y="68.0" text-anchor="middle" style="font-size:11.5px;fill:var(--fig-ink)">m⁷G</text>
+  <rect x="70.0" y="59.0" width="50.0" height="10.0" rx="0" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.2"/>
+  <rect x="120.0" y="54.0" width="200.0" height="20.0" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.4"/>
+  <text x="220.0" y="69.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">암호 구간</text>
+  <rect x="320.0" y="59.0" width="110.0" height="10.0" rx="0" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="95.0" y="90.0" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-muted)">5′ UTR</text>
+  <text x="375.0" y="90.0" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-muted)">3′ UTR</text>
+  <text x="434.0" y="69.0" text-anchor="start" style="font-size:13.5px;fill:var(--fig-red)">AAAAAAAAAAAAAA…</text>
+  <circle cx="452.0" cy="42.0" r="11.0" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.3"/>
+  <circle cx="482.0" cy="42.0" r="11.0" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.3"/>
+  <circle cx="512.0" cy="42.0" r="11.0" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.3"/>
+  <circle cx="542.0" cy="42.0" r="11.0" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.3"/>
+  <text x="620.0" y="46.0" text-anchor="start" style="font-size:13px;fill:var(--fig-teal)">PABPC</text>
+  <text x="36.0" y="69.0" text-anchor="end" style="font-size:13.5px;fill:var(--fig-ink);font-weight:700">5′</text>
+  <text x="704.0" y="69.0" text-anchor="end" style="font-size:13.5px;fill:var(--fig-ink);font-weight:700">3′</text>
+  <line x1="260.0" y1="96.0" x2="260.0" y2="133.6" style="fill:none;stroke:var(--fig-ink);stroke-width:1.8;stroke-linecap:round"/>
+  <polygon points="260.0,140.0 256.7,132.7 263.3,132.7" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round"/>
+  <text x="274.0" y="114.0" text-anchor="start" style="font-size:14px;fill:var(--fig-ink);font-weight:700">① 탈아데닐화: PAN2–PAN3, CCR4–NOT</text>
+  <text x="274.0" y="133.0" text-anchor="start" style="font-size:13px;fill:var(--fig-muted)">꼬리 약 200 → 약 10 A (대개 속도를 정하는 단계)</text>
+  <circle cx="56.0" cy="172.0" r="13.0" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.4"/>
+  <text x="56.0" y="176.0" text-anchor="middle" style="font-size:11.5px;fill:var(--fig-ink)">m⁷G</text>
+  <rect x="70.0" y="167.0" width="50.0" height="10.0" rx="0" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.2"/>
+  <rect x="120.0" y="162.0" width="200.0" height="20.0" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.4"/>
+  <text x="220.0" y="177.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">암호 구간</text>
+  <rect x="320.0" y="167.0" width="110.0" height="10.0" rx="0" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="95.0" y="198.0" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-muted)">5′ UTR</text>
+  <text x="375.0" y="198.0" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-muted)">3′ UTR</text>
+  <text x="434.0" y="177.0" text-anchor="start" style="font-size:13.5px;fill:var(--fig-red)">AA</text>
+  <text x="36.0" y="177.0" text-anchor="end" style="font-size:13.5px;fill:var(--fig-ink);font-weight:700">5′</text>
+  <text x="470.0" y="177.0" text-anchor="start" style="font-size:13.5px;fill:var(--fig-ink);font-weight:700">3′</text>
+  <circle cx="510.0" cy="172.0" r="14.0" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <text x="510.0" y="176.0" text-anchor="middle" style="font-size:11px;fill:var(--fig-ink)">Lsm</text>
+  <text x="530.0" y="177.0" text-anchor="start" style="font-size:13px;fill:var(--fig-violet)">Lsm1–7–Pat1</text>
+  <line x1="200.0" y1="206.0" x2="135.6" y2="242.8" style="fill:none;stroke:var(--fig-ink);stroke-width:1.8;stroke-linecap:round"/>
+  <polygon points="130.0,246.0 134.7,239.5 138.0,245.2" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round"/>
+  <line x1="420.0" y1="206.0" x2="494.3" y2="243.1" style="fill:none;stroke:var(--fig-ink);stroke-width:1.8;stroke-linecap:round"/>
+  <polygon points="500.0,246.0 492.0,245.7 494.9,239.8" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round"/>
+  <text x="20.0" y="270.0" text-anchor="start" style="font-size:14.5px;fill:var(--fig-ink);font-weight:700">(가) 5′→3′ 경로</text>
+  <circle cx="48.0" cy="292.0" r="13.0" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.4"/>
+  <text x="48.0" y="296.0" text-anchor="middle" style="font-size:11.5px;fill:var(--fig-ink)">m⁷G</text>
+  <line x1="58.0" y1="284.0" x2="79.8" y2="272.3" style="fill:none;stroke:var(--fig-amber);stroke-width:1.2;stroke-linecap:round"/>
+  <polygon points="84.0,270.0 80.3,274.8 78.0,270.4" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1;stroke-linejoin:round"/>
+  <rect x="88.0" y="256.0" width="92.0" height="20.0" rx="5" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.2"/>
+  <text x="134.0" y="271.0" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-ink)">DCP1–DCP2</text>
+  <rect x="80.0" y="315.0" width="170.0" height="10.0" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.2"/>
+  <rect x="250.0" y="315.0" width="60.0" height="10.0" rx="0" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="314.0" y="325.0" text-anchor="start" style="font-size:13px;fill:var(--fig-red)">AA</text>
+  <path d="M66.0,320.0 L76.6,327.5 A13,13 0 1,1 76.6,312.5 Z" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round"/>
+  <text x="66.0" y="352.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-violet);font-weight:700">XRN1</text>
+  <line x1="96.0" y1="348.0" x2="164.4" y2="348.0" style="fill:none;stroke:var(--fig-violet);stroke-width:1.4;stroke-linecap:round"/>
+  <polygon points="170.0,348.0 163.6,350.9 163.6,345.1" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1;stroke-linejoin:round"/>
+  <text x="176.0" y="353.0" text-anchor="start" style="font-size:13px;fill:var(--fig-violet)">5′→3′</text>
+  <text x="48.0" y="382.0" text-anchor="start" style="font-size:13px;fill:var(--fig-muted)">캡을 뗀 5′ 끝(인산 하나)부터 먹는다</text>
+  <text x="380.0" y="270.0" text-anchor="start" style="font-size:14.5px;fill:var(--fig-ink);font-weight:700">(나) 3′→5′ 경로</text>
+  <circle cx="392.0" cy="320.0" r="13.0" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.4"/>
+  <text x="392.0" y="324.0" text-anchor="middle" style="font-size:11.5px;fill:var(--fig-ink)">m⁷G</text>
+  <rect x="405.0" y="315.0" width="40.0" height="10.0" rx="0" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.2"/>
+  <rect x="445.0" y="315.0" width="140.0" height="10.0" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.2"/>
+  <rect x="593.0" y="302.0" width="56.0" height="36.0" rx="10" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <text x="621.0" y="318.0" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-ink)">엑소솜</text>
+  <text x="621.0" y="333.0" text-anchor="middle" style="font-size:11.5px;fill:var(--fig-muted)">+Ski</text>
+  <line x1="580.0" y1="350.0" x2="505.6" y2="350.0" style="fill:none;stroke:var(--fig-green);stroke-width:1.4;stroke-linecap:round"/>
+  <polygon points="500.0,350.0 506.4,347.1 506.4,352.9" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1;stroke-linejoin:round"/>
+  <text x="462.0" y="355.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-green)">3′→5′</text>
+  <text x="470.0" y="382.0" text-anchor="start" style="font-size:13px;fill:var(--fig-muted)">남은 m⁷GpppN 조각 → DcpS 가 정리</text>
+  <rect x="20.0" y="410.0" width="680.0" height="178.0" rx="10" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.2"/>
+  <text x="36.0" y="434.0" text-anchor="start" style="font-size:14.5px;fill:var(--fig-ink);font-weight:700">3′ UTR 의 ARE(AUUUA 반복): 수명을 정하는 신호</text>
+  <rect x="40.0" y="495.0" width="90.0" height="10.0" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.1"/>
+  <rect x="130.0" y="495.0" width="200.0" height="10.0" rx="0" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.1"/>
+  <rect x="160.0" y="494.0" width="34.0" height="12.0" rx="0" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1"/>
+  <rect x="206.0" y="494.0" width="34.0" height="12.0" rx="0" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1"/>
+  <rect x="252.0" y="494.0" width="34.0" height="12.0" rx="0" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1"/>
+  <text x="222.0" y="526.0" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-amber)">AUUUA</text>
+  <ellipse cx="200.0" cy="474.0" rx="30.0" ry="15.0" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.4"/>
+  <text x="200.0" y="479.0" text-anchor="middle" style="font-size:13.5px;fill:var(--fig-ink);font-weight:700">TTP</text>
+  <ellipse cx="290.0" cy="456.0" rx="44.0" ry="15.0" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <text x="290.0" y="461.0" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-ink)">CCR4–NOT</text>
+  <line x1="230.0" y1="470.0" x2="243.6" y2="463.9" style="fill:none;stroke:var(--fig-violet);stroke-width:1.2;stroke-linecap:round"/>
+  <polygon points="248.0,462.0 244.0,466.5 242.0,462.0" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1;stroke-linejoin:round"/>
+  <text x="44.0" y="560.0" text-anchor="start" style="font-size:13px;fill:var(--fig-red)">→ CCR4–NOT 를 불러 빠른 탈아데닐화(짧은 수명)</text>
+  <rect x="380.0" y="495.0" width="90.0" height="10.0" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.1"/>
+  <rect x="470.0" y="495.0" width="200.0" height="10.0" rx="0" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.1"/>
+  <rect x="500.0" y="494.0" width="34.0" height="12.0" rx="0" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1"/>
+  <rect x="546.0" y="494.0" width="34.0" height="12.0" rx="0" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1"/>
+  <rect x="592.0" y="494.0" width="34.0" height="12.0" rx="0" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1"/>
+  <text x="562.0" y="526.0" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-amber)">AUUUA</text>
+  <ellipse cx="540.0" cy="474.0" rx="30.0" ry="15.0" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <text x="540.0" y="479.0" text-anchor="middle" style="font-size:13.5px;fill:var(--fig-ink);font-weight:700">HuR</text>
+  <text x="384.0" y="560.0" text-anchor="start" style="font-size:13px;fill:var(--fig-green)">→ 같은 자리를 차지해 안정화(긴 수명)</text>
+  <text x="360.0" y="476.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">경쟁</text>
+</svg>

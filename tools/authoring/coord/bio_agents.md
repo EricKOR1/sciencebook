@@ -56,3 +56,5 @@
 - V 진행: mbio-3 aa40eb7246601864d
 - R 끝: mbio-7. W 진행: genet-5 a8725e57d343c1216 · genet-6 ab4511345d50bdc2c
 - V 진행: mbio-7 a2d1c7b37850ef8d3
+- R 끝: mbio-8 (분자생물학 R 8개 모두 끝)
+- V 진행: mbio-8 ac220d80ad02a89c2

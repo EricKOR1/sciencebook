@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 730" role="img" aria-labelledby="t-mbio-4-catabolite-repression d-mbio-4-catabolite-repression">
+  <title id="t-mbio-4-catabolite-repression">그림 분자생물학 4-9 이화물 억제의 두 갈래와 이중 생장</title>
+  <desc id="d-mbio-4-catabolite-repression">위 두 칸: 세포막과 인산 전달계(PEP → EI → HPr → EIIA^Glc → EIIBC, 포도당 → 포도당-6-인산). 포도당 많음: EIIA^Glc 가 대부분 탈인산 상태로 LacY 를 막고(유도 물질 배제), 아데닐산 고리화 효소는 꺼져 cAMP 가 적으며, lac 프로모터의 CAP 자리는 비고 억제자는 O₁ 에 앉아 있다. 포도당 없음: EIIA^Glc~P 가 아데닐산 고리화 효소를 활성화해 cAMP 가 많아지고, CAP–cAMP 가 −61.5 에 붙어 DNA 를 굽히며 RNA 중합 효소의 αCTD 에 닿는다. 젖당이 LacY 로 들어와 알로락토스가 되어 억제자가 떨어진다. 아래: 이중 생장 곡선(포도당 구간 기울기가 크고, 약 1 h 의 지연기 뒤 젖당 구간 기울기는 조금 작다)과 β-갈락토시데이스 활성(지연기에 급히 오름). 모식도·모식 그래프.</desc>
+  <rect x="16.0" y="16.0" width="344.0" height="404.0" rx="10" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.2"/>
+  <text x="188.0" y="40.0" text-anchor="middle" style="font-size:15px;fill:var(--fig-red);font-weight:700">포도당 많음</text>
+  <rect x="22.0" y="83.0" width="332.0" height="18.0" rx="0" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1;opacity:0.6"/>
+  <text x="30.0" y="76.0" text-anchor="start" style="font-size:11px;fill:var(--fig-muted)">세포 밖</text>
+  <text x="30.0" y="118.0" text-anchor="start" style="font-size:11px;fill:var(--fig-muted)">세포 안</text>
+  <rect x="50.0" y="74.0" width="44.0" height="36.0" rx="6" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.6"/>
+  <rect x="160.0" y="74.0" width="32.0" height="36.0" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.6"/>
+  <rect x="284.0" y="74.0" width="44.0" height="36.0" rx="6" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.6"/>
+  <text x="72.0" y="96.0" text-anchor="middle" style="font-size:11px;fill:var(--fig-teal);font-weight:700">LacY</text>
+  <text x="176.0" y="96.0" text-anchor="middle" style="font-size:11px;fill:var(--fig-muted);font-weight:700">AC</text>
+  <text x="176.0" y="68.0" text-anchor="middle" style="font-size:10px;fill:var(--fig-muted)">아데닐산 고리화 효소</text>
+  <text x="306.0" y="96.0" text-anchor="middle" style="font-size:11px;fill:var(--fig-teal);font-weight:700">EIIBC</text>
+  <text x="306.0" y="58.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-ink);font-weight:700">포도당</text>
+  <line x1="306.0" y1="64.0" x2="306.0" y2="67.8" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4;stroke-linecap:round"/>
+  <polygon points="306.0,72.0 303.2,66.7 308.8,66.7" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round"/>
+  <line x1="332.0" y1="102.0" x2="341.0" y2="137.9" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4;stroke-linecap:round"/>
+  <polygon points="342.0,142.0 338.0,137.5 343.4,136.2" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round"/>
+  <text x="336.0" y="158.0" text-anchor="middle" style="font-size:11px;fill:var(--fig-ink)">포도당-6-P</text>
+  <text x="46.0" y="174.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-ink);font-weight:700">PEP</text>
+  <line x1="64.0" y1="170.0" x2="79.8" y2="170.0" style="fill:none;stroke:var(--fig-muted);stroke-width:1.2;stroke-linecap:round"/>
+  <polygon points="84.0,170.0 78.7,172.8 78.7,167.2" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1;stroke-linejoin:round"/>
+  <text x="102.0" y="174.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-ink);font-weight:700">EI</text>
+  <line x1="120.0" y1="170.0" x2="135.8" y2="170.0" style="fill:none;stroke:var(--fig-muted);stroke-width:1.2;stroke-linecap:round"/>
+  <polygon points="140.0,170.0 134.7,172.8 134.7,167.2" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1;stroke-linejoin:round"/>
+  <text x="158.0" y="174.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-ink);font-weight:700">HPr</text>
+  <line x1="176.0" y1="170.0" x2="191.8" y2="170.0" style="fill:none;stroke:var(--fig-muted);stroke-width:1.2;stroke-linecap:round"/>
+  <polygon points="196.0,170.0 190.7,172.8 190.7,167.2" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1;stroke-linejoin:round"/>
+  <ellipse cx="228.0" cy="170.0" rx="30" ry="15" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.6"/>
+  <text x="222.0" y="174.0" text-anchor="middle" style="font-size:11px;fill:var(--fig-violet);font-weight:700">EIIA</text>
+  <text x="244.0" y="170.0" text-anchor="middle" style="font-size:8.5px;fill:var(--fig-violet);font-weight:700">Glc</text>
+  <text x="136.0" y="152.0" text-anchor="middle" style="font-size:11px;fill:var(--fig-muted)">~P 전달</text>
+  <line x1="258.0" y1="164.0" x2="295.4" y2="115.3" style="fill:none;stroke:var(--fig-muted);stroke-width:1.2;stroke-linecap:round"/>
+  <polygon points="298.0,112.0 297.0,117.9 292.5,114.5" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1;stroke-linejoin:round"/>
+  <text x="228.0" y="200.0" text-anchor="middle" style="font-size:11px;fill:var(--fig-violet)">대부분 탈인산</text>
+  <line x1="206.0" y1="158.0" x2="84.0" y2="114.0" style="fill:none;stroke:var(--fig-red);stroke-width:2.2;stroke-linecap:round"/>
+  <line x1="86.7" y1="106.4" x2="81.3" y2="121.6" style="fill:none;stroke:var(--fig-red);stroke-width:2.4;stroke-linecap:round"/>
+  <text x="108.0" y="124.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-red);font-weight:700">유도 물질 배제</text>
+  <text x="176.0" y="138.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-muted)">cAMP 적음</text>
+  <text x="72.0" y="58.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-muted)">젖당</text>
+  <line x1="67.0" y1="65.0" x2="77.0" y2="75.0" style="fill:none;stroke:var(--fig-red);stroke-width:2;stroke-linecap:round"/>
+  <line x1="67.0" y1="75.0" x2="77.0" y2="65.0" style="fill:none;stroke:var(--fig-red);stroke-width:2;stroke-linecap:round"/>
+  <line x1="26.0" y1="330.0" x2="350.0" y2="330.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2.4;stroke-linecap:round"/>
+  <rect x="94.0" y="324.0" width="30.0" height="12.0" rx="0" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
+  <text x="109.0" y="356.0" text-anchor="middle" style="font-size:11px;fill:var(--fig-green)">CAP 자리</text>
+  <rect x="146.0" y="324.0" width="46.0" height="12.0" rx="0" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.2"/>
+  <text x="169.0" y="356.0" text-anchor="middle" style="font-size:11px;fill:var(--fig-red)">프로모터</text>
+  <rect x="200.0" y="324.0" width="22.0" height="12.0" rx="0" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.2"/>
+  <text x="211.0" y="372.0" text-anchor="middle" style="font-size:11px;fill:var(--fig-amber);font-weight:700">O₁</text>
+  <polygon points="230.0,322.0 339.0,322.0 348.0,330.0 339.0,338.0 230.0,338.0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.4;stroke-linejoin:round"/>
+  <text x="289.0" y="334.0" text-anchor="middle" style="font-size:11px;fill:var(--fig-ink);font-style:italic">lacZYA</text>
+  <circle cx="205.5" cy="308.5" r="5.72" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.2"/>
+  <circle cx="216.5" cy="308.5" r="5.72" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.2"/>
+  <circle cx="205.5" cy="319.5" r="5.72" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.2"/>
+  <circle cx="216.5" cy="319.5" r="5.72" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.2"/>
+  <text x="211.0" y="296.0" text-anchor="middle" style="font-size:11px;fill:var(--fig-violet)">억제자</text>
+  <text x="188.0" y="398.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-red);font-weight:700">전사 거의 없음</text>
+  <rect x="360.0" y="16.0" width="344.0" height="404.0" rx="10" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.2"/>
+  <text x="532.0" y="40.0" text-anchor="middle" style="font-size:15px;fill:var(--fig-green);font-weight:700">포도당 없음 (젖당 있음)</text>
+  <rect x="366.0" y="83.0" width="332.0" height="18.0" rx="0" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1;opacity:0.6"/>
+  <text x="374.0" y="76.0" text-anchor="start" style="font-size:11px;fill:var(--fig-muted)">세포 밖</text>
+  <text x="374.0" y="118.0" text-anchor="start" style="font-size:11px;fill:var(--fig-muted)">세포 안</text>
+  <rect x="394.0" y="74.0" width="44.0" height="36.0" rx="6" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.6"/>
+  <rect x="504.0" y="74.0" width="32.0" height="36.0" rx="6" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.6"/>
+  <rect x="628.0" y="74.0" width="44.0" height="36.0" rx="6" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.6"/>
+  <text x="416.0" y="96.0" text-anchor="middle" style="font-size:11px;fill:var(--fig-teal);font-weight:700">LacY</text>
+  <text x="520.0" y="96.0" text-anchor="middle" style="font-size:11px;fill:var(--fig-teal);font-weight:700">AC</text>
+  <text x="520.0" y="68.0" text-anchor="middle" style="font-size:10px;fill:var(--fig-muted)">아데닐산 고리화 효소</text>
+  <text x="650.0" y="96.0" text-anchor="middle" style="font-size:11px;fill:var(--fig-teal);font-weight:700">EIIBC</text>
+  <text x="650.0" y="58.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-ink);font-weight:700">포도당</text>
+  <line x1="650.0" y1="64.0" x2="650.0" y2="67.8" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4;stroke-linecap:round"/>
+  <polygon points="650.0,72.0 647.2,66.7 652.8,66.7" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round"/>
+  <line x1="676.0" y1="102.0" x2="685.0" y2="137.9" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4;stroke-linecap:round"/>
+  <polygon points="686.0,142.0 682.0,137.5 687.4,136.2" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round"/>
+  <text x="680.0" y="158.0" text-anchor="middle" style="font-size:11px;fill:var(--fig-ink)">포도당-6-P</text>
+  <text x="390.0" y="174.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-ink);font-weight:700">PEP</text>
+  <line x1="408.0" y1="170.0" x2="423.8" y2="170.0" style="fill:none;stroke:var(--fig-muted);stroke-width:1.2;stroke-linecap:round"/>
+  <polygon points="428.0,170.0 422.7,172.8 422.7,167.2" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1;stroke-linejoin:round"/>
+  <text x="446.0" y="174.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-ink);font-weight:700">EI</text>
+  <line x1="464.0" y1="170.0" x2="479.8" y2="170.0" style="fill:none;stroke:var(--fig-muted);stroke-width:1.2;stroke-linecap:round"/>
+  <polygon points="484.0,170.0 478.7,172.8 478.7,167.2" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1;stroke-linejoin:round"/>
+  <text x="502.0" y="174.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-ink);font-weight:700">HPr</text>
+  <line x1="520.0" y1="170.0" x2="535.8" y2="170.0" style="fill:none;stroke:var(--fig-muted);stroke-width:1.2;stroke-linecap:round"/>
+  <polygon points="540.0,170.0 534.7,172.8 534.7,167.2" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1;stroke-linejoin:round"/>
+  <ellipse cx="572.0" cy="170.0" rx="30" ry="15" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.6"/>
+  <text x="566.0" y="174.0" text-anchor="middle" style="font-size:11px;fill:var(--fig-violet);font-weight:700">EIIA</text>
+  <text x="588.0" y="170.0" text-anchor="middle" style="font-size:8.5px;fill:var(--fig-violet);font-weight:700">Glc</text>
+  <text x="480.0" y="152.0" text-anchor="middle" style="font-size:11px;fill:var(--fig-muted)">~P 전달</text>
+  <line x1="602.0" y1="164.0" x2="639.4" y2="115.3" style="fill:none;stroke:var(--fig-muted);stroke-width:1.2;stroke-linecap:round"/>
+  <polygon points="642.0,112.0 641.0,117.9 636.5,114.5" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1;stroke-linejoin:round"/>
+  <circle cx="604.0" cy="156.0" r="7" style="fill:var(--fig-panel);stroke:var(--fig-violet);stroke-width:1.6"/>
+  <text x="604.0" y="160.2" text-anchor="middle" style="font-size:11.5px;fill:var(--fig-violet);font-weight:700">P</text>
+  <line x1="560.0" y1="154.0" x2="527.7" y2="118.2" style="fill:none;stroke:var(--fig-green);stroke-width:2;stroke-linecap:round"/>
+  <polygon points="524.0,114.0 531.5,116.7 525.9,121.8" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1;stroke-linejoin:round"/>
+  <text x="530.0" y="154.0" text-anchor="middle" style="font-size:11px;fill:var(--fig-green)">활성</text>
+  <circle cx="490.0" cy="136.0" r="3.4" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.8"/>
+  <circle cx="502.0" cy="142.0" r="3.4" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.8"/>
+  <circle cx="514.0" cy="136.0" r="3.4" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.8"/>
+  <circle cx="526.0" cy="142.0" r="3.4" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.8"/>
+  <circle cx="538.0" cy="136.0" r="3.4" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.8"/>
+  <circle cx="550.0" cy="142.0" r="3.4" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.8"/>
+  <text x="468.0" y="144.0" text-anchor="end" style="font-size:11px;fill:var(--fig-green);font-weight:700">cAMP</text>
+  <text x="416.0" y="58.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-ink);font-weight:700">젖당</text>
+  <line x1="416.0" y1="64.0" x2="416.0" y2="117.8" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4;stroke-linecap:round"/>
+  <polygon points="416.0,122.0 413.2,116.7 418.8,116.7" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round"/>
+  <text x="416.0" y="138.0" text-anchor="middle" style="font-size:11px;fill:var(--fig-ink)">알로락토스</text>
+  <polyline points="370.0,330.0 430.0,330.0 452.0,312.0 472.0,330.0 694.0,330.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2.4;stroke-linejoin:round"/>
+  <rect x="438.0" y="324.0" width="30.0" height="12.0" rx="0" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
+  <text x="453.0" y="356.0" text-anchor="middle" style="font-size:11px;fill:var(--fig-green)">CAP 자리</text>
+  <rect x="490.0" y="324.0" width="46.0" height="12.0" rx="0" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.2"/>
+  <text x="513.0" y="356.0" text-anchor="middle" style="font-size:11px;fill:var(--fig-red)">프로모터</text>
+  <rect x="544.0" y="324.0" width="22.0" height="12.0" rx="0" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.2"/>
+  <text x="555.0" y="372.0" text-anchor="middle" style="font-size:11px;fill:var(--fig-amber);font-weight:700">O₁</text>
+  <polygon points="574.0,322.0 683.0,322.0 692.0,330.0 683.0,338.0 574.0,338.0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.4;stroke-linejoin:round"/>
+  <text x="633.0" y="334.0" text-anchor="middle" style="font-size:11px;fill:var(--fig-ink);font-style:italic">lacZYA</text>
+  <ellipse cx="452.0" cy="300.0" rx="18" ry="11" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.6"/>
+  <text x="452.0" y="303.6" text-anchor="middle" style="font-size:10px;fill:var(--fig-green);font-weight:700">CAP</text>
+  <circle cx="444.0" cy="284.0" r="3.4" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.8"/>
+  <circle cx="460.0" cy="284.0" r="3.4" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.8"/>
+  <ellipse cx="516.0" cy="306.0" rx="30" ry="18" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6"/>
+  <text x="516.0" y="310.0" text-anchor="middle" style="font-size:11px;fill:var(--fig-blue);font-weight:700">RNAP</text>
+  <circle cx="476.0" cy="298.0" r="6" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.2"/>
+  <text x="484.0" y="278.0" text-anchor="start" style="font-size:10px;fill:var(--fig-teal)">αCTD</text>
+  <circle cx="594.5" cy="264.5" r="5.72" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.2"/>
+  <circle cx="605.5" cy="264.5" r="5.72" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.2"/>
+  <circle cx="594.5" cy="275.5" r="5.72" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.2"/>
+  <circle cx="605.5" cy="275.5" r="5.72" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.2"/>
+  <circle cx="614.0" cy="260.0" r="3.5" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.6"/>
+  <text x="622.0" y="272.0" text-anchor="start" style="font-size:11px;fill:var(--fig-violet)">떨어진 억제자</text>
+  <line x1="546.0" y1="290.0" x2="654.4" y2="290.0" style="fill:none;stroke:var(--fig-red);stroke-width:2.2;stroke-linecap:round"/>
+  <polygon points="660.0,290.0 652.9,293.8 652.9,286.2" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1;stroke-linejoin:round"/>
+  <text x="532.0" y="398.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-green);font-weight:700">전사 켜짐</text>
+  <line x1="110.0" y1="580.0" x2="690.0" y2="580.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4;stroke-linecap:round"/>
+  <line x1="110.0" y1="450.0" x2="110.0" y2="580.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4;stroke-linecap:round"/>
+  <line x1="105.0" y1="580.0" x2="110.0" y2="580.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2;stroke-linecap:round"/>
+  <text x="101.0" y="585.0" text-anchor="end" style="font-size:12px;fill:var(--fig-ink)">-2</text>
+  <line x1="105.0" y1="536.7" x2="110.0" y2="536.7" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2;stroke-linecap:round"/>
+  <text x="101.0" y="541.7" text-anchor="end" style="font-size:12px;fill:var(--fig-ink)">-1</text>
+  <line x1="105.0" y1="493.3" x2="110.0" y2="493.3" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2;stroke-linecap:round"/>
+  <text x="101.0" y="498.3" text-anchor="end" style="font-size:12px;fill:var(--fig-ink)">0</text>
+  <line x1="105.0" y1="450.0" x2="110.0" y2="450.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2;stroke-linecap:round"/>
+  <text x="101.0" y="455.0" text-anchor="end" style="font-size:12px;fill:var(--fig-ink)">1</text>
+  <text x="400.0" y="622.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)"></text>
+  <text x="62.0" y="515.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)" transform="rotate(-90 62.0 515.0)">log OD₆₀₀</text>
+  <polyline points="110.0,567.0 111.5,566.6 112.9,566.3 114.4,565.9 115.8,565.6 117.3,565.3 118.7,564.9 120.2,564.6 121.6,564.2 123.1,563.9 124.5,563.6 126.0,563.2 127.4,562.9 128.9,562.5 130.4,562.2 131.8,561.9 133.3,561.5 134.7,561.2 136.2,560.8 137.6,560.5 139.1,560.2 140.5,559.8 142.0,559.5 143.4,559.1 144.9,558.8 146.3,558.5 147.8,558.1 149.2,557.8 150.7,557.4 152.2,557.1 153.6,556.8 155.1,556.4 156.5,556.1 158.0,555.7 159.4,555.4 160.9,555.1 162.3,554.7 163.8,554.4 165.2,554.1 166.7,553.7 168.1,553.4 169.6,553.0 171.1,552.7 172.5,552.4 174.0,552.0 175.4,551.7 176.9,551.3 178.3,551.0 179.8,550.7 181.2,550.3 182.7,550.0 184.1,549.6 185.6,549.3 187.0,549.0 188.5,548.6 189.9,548.3 191.4,547.9 192.9,547.6 194.3,547.3 195.8,546.9 197.2,546.6 198.7,546.2 200.1,545.9 201.6,545.6 203.0,545.2 204.5,544.9 205.9,544.5 207.4,544.2 208.8,543.9 210.3,543.5 211.8,543.2 213.2,542.8 214.7,542.5 216.1,542.2 217.6,541.8 219.0,541.5 220.5,541.1 221.9,540.8 223.4,540.5 224.8,540.1 226.3,539.8 227.7,539.4 229.2,539.1 230.7,538.8 232.1,538.4 233.6,538.1 235.0,537.7 236.5,537.4 237.9,537.1 239.4,536.7 240.8,536.4 242.3,536.1 243.7,535.7 245.2,535.4 246.6,535.0 248.1,534.7 249.5,534.4 251.0,534.0 252.5,533.7 253.9,533.3 255.4,533.0 256.8,532.7 258.3,532.3 259.7,532.0 261.2,531.6 262.6,531.3 264.1,531.0 265.5,530.6 267.0,530.3 268.4,529.9 269.9,529.6 271.4,529.3 272.8,528.9 274.3,528.6 275.7,528.2 277.2,527.9 278.6,527.6 280.1,527.2 281.5,526.9 283.0,526.5 284.4,526.2 285.9,525.9 287.3,525.5 288.8,525.2 290.3,524.8 291.7,524.5 293.2,524.2 294.6,523.8 296.1,523.5 297.5,523.1 299.0,522.8 300.4,522.5 301.9,522.1 303.3,521.8 304.8,521.4 306.2,521.1 307.7,520.8 309.1,520.4 310.6,520.1 312.1,519.8 313.5,519.4 315.0,519.1 316.4,518.7 317.9,518.4 319.3,518.1 320.8,517.7 322.2,517.4 323.7,517.0 325.1,516.7 326.6,516.4 328.0,516.0 329.5,515.7 331.0,515.3 332.4,515.0 333.9,514.7 335.3,514.3 336.8,514.0 338.2,513.6 339.7,513.3 341.1,513.0 342.6,512.8 344.0,512.8 345.5,512.8 346.9,512.8 348.4,512.8 349.8,512.8 351.3,512.8 352.8,512.8 354.2,512.8 355.7,512.8 357.1,512.8 358.6,512.8 360.0,512.8 361.5,512.8 362.9,512.8 364.4,512.8 365.8,512.8 367.3,512.8 368.7,512.8 370.2,512.8 371.7,512.8 373.1,512.8 374.6,512.8 376.0,512.8 377.5,512.8 378.9,512.8 380.4,512.8 381.8,512.8 383.3,512.8 384.7,512.8 386.2,512.8 387.6,512.8 389.1,512.8 390.6,512.8 392.0,512.8 393.5,512.8 394.9,512.8 396.4,512.8 397.8,512.8 399.3,512.8 400.7,512.8 402.2,512.8 403.6,512.8 405.1,512.8 406.5,512.8 408.0,512.8 409.4,512.8 410.9,512.8 412.4,512.8 413.8,512.8 415.3,512.6 416.7,512.4 418.2,512.2 419.6,512.0 421.1,511.7 422.5,511.5 424.0,511.3 425.4,511.1 426.9,510.8 428.3,510.6 429.8,510.4 431.3,510.1 432.7,509.9 434.2,509.7 435.6,509.5 437.1,509.2 438.5,509.0 440.0,508.8 441.4,508.6 442.9,508.3 444.3,508.1 445.8,507.9 447.2,507.7 448.7,507.4 450.2,507.2 451.6,507.0 453.1,506.8 454.5,506.5 456.0,506.3 457.4,506.1 458.9,505.8 460.3,505.6 461.8,505.4 463.2,505.2 464.7,504.9 466.1,504.7 467.6,504.5 469.0,504.3 470.5,504.0 472.0,503.8 473.4,503.6 474.9,503.4 476.3,503.1 477.8,502.9 479.2,502.7 480.7,502.4 482.1,502.2 483.6,502.0 485.0,501.8 486.5,501.5 487.9,501.3 489.4,501.1 490.9,500.9 492.3,500.6 493.8,500.4 495.2,500.2 496.7,500.0 498.1,499.7 499.6,499.5 501.0,499.3 502.5,499.1 503.9,498.8 505.4,498.6 506.8,498.4 508.3,498.1 509.7,497.9 511.2,497.7 512.7,497.5 514.1,497.2 515.6,497.0 517.0,496.8 518.5,496.6 519.9,496.3 521.4,496.1 522.8,495.9 524.3,495.7 525.7,495.4 527.2,495.2 528.6,495.0 530.1,494.8 531.6,494.5 533.0,494.3 534.5,494.1 535.9,493.8 537.4,493.6 538.8,493.4 540.3,493.2 541.7,492.9 543.2,492.7 544.6,492.5 546.1,492.3 547.5,492.0 549.0,491.8 550.5,491.6 551.9,491.4 553.4,491.1 554.8,490.9 556.3,490.7 557.7,490.4 559.2,490.2 560.6,490.0 562.1,489.8 563.5,489.5 565.0,489.3 566.4,489.1 567.9,488.9 569.3,488.6 570.8,488.4 572.3,488.2 573.7,488.0 575.2,487.7 576.6,487.5 578.1,487.3 579.5,487.1 581.0,486.8 582.4,486.6 583.9,486.4 585.3,486.1 586.8,485.9 588.2,485.7 589.7,485.5 591.2,485.2 592.6,485.0 594.1,484.8 595.5,484.6 597.0,484.3 598.4,484.1 599.9,483.9 601.3,483.7 602.8,483.4 604.2,483.2 605.7,483.0 607.1,482.8 608.6,482.5 610.1,482.3 611.5,482.1 613.0,481.8 614.4,481.6 615.9,481.4 617.3,481.2 618.8,480.9 620.2,480.7 621.7,480.5 623.1,480.3 624.6,480.0 626.0,479.8 627.5,479.6 628.9,479.4 630.4,479.1 631.9,478.9 633.3,478.7 634.8,478.5 636.2,478.2 637.7,478.0 639.1,477.8 640.6,477.5 642.0,477.3 643.5,477.1 644.9,476.9 646.4,476.6 647.8,476.4 649.3,476.2 650.8,476.0 652.2,475.7 653.7,475.5 655.1,475.3 656.6,475.1 658.0,474.8 659.5,474.6 660.9,474.4 662.4,474.1 663.8,473.9 665.3,473.7 666.7,473.5 668.2,473.2 669.6,473.0 671.1,472.8 672.6,472.6 674.0,472.3 675.5,472.1 676.9,471.9 678.4,471.7 679.8,471.4 681.3,471.2 682.7,471.0 684.2,470.8 685.6,470.5 687.1,470.3 688.5,470.1 690.0,469.8" style="fill:none;stroke:var(--fig-blue);stroke-width:2.6;stroke-linejoin:round"/>
+  <text x="218.8" y="532.3" text-anchor="middle" style="font-size:13px;fill:var(--fig-blue);font-weight:700">포도당</text>
+  <text x="566.8" y="491.2" text-anchor="middle" style="font-size:13px;fill:var(--fig-blue);font-weight:700">젖당</text>
+  <text x="378.2" y="499.8" text-anchor="middle" style="font-size:12px;fill:var(--fig-muted)">지연기</text>
+  <line x1="342.0" y1="450.0" x2="342.0" y2="710.0" style="fill:none;stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:4 4;stroke-linecap:round"/>
+  <line x1="414.5" y1="450.0" x2="414.5" y2="710.0" style="fill:none;stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:4 4;stroke-linecap:round"/>
+  <line x1="110.0" y1="690.0" x2="690.0" y2="690.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4;stroke-linecap:round"/>
+  <line x1="110.0" y1="600.0" x2="110.0" y2="690.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4;stroke-linecap:round"/>
+  <polyline points="110.0,687.5 111.5,687.5 112.9,687.5 114.4,687.5 115.8,687.5 117.3,687.5 118.7,687.5 120.2,687.5 121.6,687.5 123.1,687.5 124.5,687.5 126.0,687.5 127.4,687.5 128.9,687.5 130.4,687.5 131.8,687.5 133.3,687.5 134.7,687.5 136.2,687.5 137.6,687.5 139.1,687.5 140.5,687.5 142.0,687.5 143.4,687.5 144.9,687.5 146.3,687.5 147.8,687.5 149.2,687.5 150.7,687.5 152.2,687.5 153.6,687.5 155.1,687.5 156.5,687.5 158.0,687.5 159.4,687.5 160.9,687.5 162.3,687.5 163.8,687.5 165.2,687.5 166.7,687.5 168.1,687.5 169.6,687.5 171.1,687.5 172.5,687.5 174.0,687.5 175.4,687.5 176.9,687.5 178.3,687.5 179.8,687.5 181.2,687.5 182.7,687.5 184.1,687.5 185.6,687.5 187.0,687.5 188.5,687.5 189.9,687.5 191.4,687.5 192.9,687.5 194.3,687.5 195.8,687.5 197.2,687.5 198.7,687.5 200.1,687.5 201.6,687.5 203.0,687.5 204.5,687.5 205.9,687.5 207.4,687.5 208.8,687.5 210.3,687.5 211.8,687.5 213.2,687.5 214.7,687.5 216.1,687.5 217.6,687.5 219.0,687.5 220.5,687.5 221.9,687.5 223.4,687.5 224.8,687.5 226.3,687.5 227.7,687.5 229.2,687.5 230.7,687.5 232.1,687.5 233.6,687.5 235.0,687.5 236.5,687.5 237.9,687.5 239.4,687.5 240.8,687.5 242.3,687.5 243.7,687.5 245.2,687.5 246.6,687.5 248.1,687.5 249.5,687.5 251.0,687.5 252.5,687.5 253.9,687.5 255.4,687.5 256.8,687.5 258.3,687.5 259.7,687.5 261.2,687.5 262.6,687.5 264.1,687.5 265.5,687.5 267.0,687.5 268.4,687.5 269.9,687.5 271.4,687.5 272.8,687.5 274.3,687.5 275.7,687.5 277.2,687.5 278.6,687.5 280.1,687.5 281.5,687.5 283.0,687.5 284.4,687.5 285.9,687.5 287.3,687.5 288.8,687.5 290.3,687.5 291.7,687.5 293.2,687.5 294.6,687.5 296.1,687.5 297.5,687.5 299.0,687.5 300.4,687.5 301.9,687.5 303.3,687.5 304.8,687.5 306.2,687.5 307.7,687.5 309.1,687.5 310.6,687.5 312.1,687.5 313.5,687.5 315.0,687.5 316.4,687.5 317.9,687.5 319.3,687.5 320.8,687.5 322.2,687.5 323.7,687.5 325.1,687.5 326.6,687.5 328.0,687.5 329.5,687.5 331.0,687.5 332.4,687.5 333.9,687.5 335.3,687.5 336.8,687.5 338.2,687.5 339.7,687.5 341.1,687.5 342.6,685.7 344.0,681.4 345.5,677.3 346.9,673.5 348.4,669.8 349.8,666.4 351.3,663.1 352.8,660.1 354.2,657.2 355.7,654.4 357.1,651.8 358.6,649.4 360.0,647.1 361.5,644.9 362.9,642.9 364.4,640.9 365.8,639.1 367.3,637.4 368.7,635.7 370.2,634.2 371.7,632.7 373.1,631.3 374.6,630.0 376.0,628.8 377.5,627.7 378.9,626.6 380.4,625.5 381.8,624.6 383.3,623.6 384.7,622.8 386.2,621.9 387.6,621.2 389.1,620.4 390.6,619.7 392.0,619.1 393.5,618.5 394.9,617.9 396.4,617.3 397.8,616.8 399.3,616.3 400.7,615.9 402.2,615.4 403.6,615.0 405.1,614.6 406.5,614.3 408.0,613.9 409.4,613.6 410.9,613.3 412.4,613.0 413.8,612.7 415.3,612.4 416.7,612.2 418.2,612.0 419.6,611.7 421.1,611.5 422.5,611.3 424.0,611.1 425.4,611.0 426.9,610.8 428.3,610.6 429.8,610.5 431.3,610.4 432.7,610.2 434.2,610.1 435.6,610.0 437.1,609.9 438.5,609.8 440.0,609.7 441.4,609.6 442.9,609.5 444.3,609.4 445.8,609.3 447.2,609.3 448.7,609.2 450.2,609.1 451.6,609.1 453.1,609.0 454.5,608.9 456.0,608.9 457.4,608.8 458.9,608.8 460.3,608.8 461.8,608.7 463.2,608.7 464.7,608.6 466.1,608.6 467.6,608.6 469.0,608.5 470.5,608.5 472.0,608.5 473.4,608.4 474.9,608.4 476.3,608.4 477.8,608.4 479.2,608.4 480.7,608.3 482.1,608.3 483.6,608.3 485.0,608.3 486.5,608.3 487.9,608.3 489.4,608.2 490.9,608.2 492.3,608.2 493.8,608.2 495.2,608.2 496.7,608.2 498.1,608.2 499.6,608.2 501.0,608.2 502.5,608.1 503.9,608.1 505.4,608.1 506.8,608.1 508.3,608.1 509.7,608.1 511.2,608.1 512.7,608.1 514.1,608.1 515.6,608.1 517.0,608.1 518.5,608.1 519.9,608.1 521.4,608.1 522.8,608.1 524.3,608.1 525.7,608.1 527.2,608.1 528.6,608.1 530.1,608.0 531.6,608.0 533.0,608.0 534.5,608.0 535.9,608.0 537.4,608.0 538.8,608.0 540.3,608.0 541.7,608.0 543.2,608.0 544.6,608.0 546.1,608.0 547.5,608.0 549.0,608.0 550.5,608.0 551.9,608.0 553.4,608.0 554.8,608.0 556.3,608.0 557.7,608.0 559.2,608.0 560.6,608.0 562.1,608.0 563.5,608.0 565.0,608.0 566.4,608.0 567.9,608.0 569.3,608.0 570.8,608.0 572.3,608.0 573.7,608.0 575.2,608.0 576.6,608.0 578.1,608.0 579.5,608.0 581.0,608.0 582.4,608.0 583.9,608.0 585.3,608.0 586.8,608.0 588.2,608.0 589.7,608.0 591.2,608.0 592.6,608.0 594.1,608.0 595.5,608.0 597.0,608.0 598.4,608.0 599.9,608.0 601.3,608.0 602.8,608.0 604.2,608.0 605.7,608.0 607.1,608.0 608.6,608.0 610.1,608.0 611.5,608.0 613.0,608.0 614.4,608.0 615.9,608.0 617.3,608.0 618.8,608.0 620.2,608.0 621.7,608.0 623.1,608.0 624.6,608.0 626.0,608.0 627.5,608.0 628.9,608.0 630.4,608.0 631.9,608.0 633.3,608.0 634.8,608.0 636.2,608.0 637.7,608.0 639.1,608.0 640.6,608.0 642.0,608.0 643.5,608.0 644.9,608.0 646.4,608.0 647.8,608.0 649.3,608.0 650.8,608.0 652.2,608.0 653.7,608.0 655.1,608.0 656.6,608.0 658.0,608.0 659.5,608.0 660.9,608.0 662.4,608.0 663.8,608.0 665.3,608.0 666.7,608.0 668.2,608.0 669.6,608.0 671.1,608.0 672.6,608.0 674.0,608.0 675.5,608.0 676.9,608.0 678.4,608.0 679.8,608.0 681.3,608.0 682.7,608.0 684.2,608.0 685.6,608.0 687.1,608.0 688.5,608.0 690.0,608.0" style="fill:none;stroke:var(--fig-green);stroke-width:2.6;stroke-linejoin:round"/>
+  <text x="60.0" y="641.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-ink)">β-갈락토</text>
+  <text x="60.0" y="657.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-ink)">시데이스</text>
+  <line x1="110.0" y1="690.0" x2="110.0" y2="695.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2;stroke-linecap:round"/>
+  <text x="110.0" y="709.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-ink)">0</text>
+  <line x1="255.0" y1="690.0" x2="255.0" y2="695.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2;stroke-linecap:round"/>
+  <text x="255.0" y="709.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-ink)">2</text>
+  <line x1="400.0" y1="690.0" x2="400.0" y2="695.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2;stroke-linecap:round"/>
+  <text x="400.0" y="709.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-ink)">4</text>
+  <line x1="545.0" y1="690.0" x2="545.0" y2="695.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2;stroke-linecap:round"/>
+  <text x="545.0" y="709.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-ink)">6</text>
+  <line x1="690.0" y1="690.0" x2="690.0" y2="695.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2;stroke-linecap:round"/>
+  <text x="690.0" y="709.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-ink)">8</text>
+  <text x="400.0" y="726.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">시간 (h)</text>
+</svg>
