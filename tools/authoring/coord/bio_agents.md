@@ -25,3 +25,4 @@
 - W 진행: mbio-3 ad649b3cd981ffa9f · mbio-4 a9d667ee105be3ebd · mbio-5 aa559430717c5c861 · mbio-6 a2c2cf28b95f69b5c
 - 고친 그림의 생성 스크립트는 vr-cbio-N 폴더에 있음(v- 폴더 것을 다시 돌리면 덮어씀).
 - 남은 사소한 것: cbio-10 클론 진화 시뮬 기본값이 문제 13 조건과 같음(그대로 둠).
+- W 진행 추가: mbio-7 ace38814225b04609 · mbio-8 a33f64afb53e42986
