@@ -110,8 +110,8 @@ Sims.register('mj-receptor-recycling', {
         ctx.strokeStyle = T.figInk; ctx.lineWidth = w; ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2 - ux * 8, y2 - uy * 8); ctx.stroke();
         ctx.fillStyle = T.figInk; ctx.beginPath(); ctx.moveTo(x2, y2); ctx.lineTo(x2 - ux * 12 - uy * 6, y2 - uy * 12 + ux * 6); ctx.lineTo(x2 - ux * 12 + uy * 6, y2 - uy * 12 - ux * 6); ctx.fill();
         ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'center';
-        var lo = off ? 3.4 : 0, qx = off ? px : -uy * 12, qy = off ? py : ux * 12; if (!off) lo = 3.4;
-        ctx.fillText(lab + ' ' + fmt(val), (x1 + x2) / 2 + qx * lo, (y1 + y2) / 2 + qy * lo + 4);
+        var qx = off ? px : -uy * 12, qy = off ? py : ux * 12;   // 글자를 화살표 옆으로 비킨다
+        ctx.fillText(lab + ' ' + fmt(val), (x1 + x2) / 2 + qx * 3.4, (y1 + y2) / 2 + qy * 3.4 + 4);
       }
       arrow(P[0], P[1], fl[0], 'k_eR_s', -12);
       arrow(P[1], P[0], fl[1], 'k_rR_i', -12);

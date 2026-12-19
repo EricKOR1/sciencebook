@@ -293,7 +293,7 @@ $$
 J = \frac{v_\mathrm{g}/f_\mathrm{cat} - v_\mathrm{s}/f_\mathrm{res}}{1/f_\mathrm{cat} + 1/f_\mathrm{res}} = \frac{v_\mathrm{g}f_\mathrm{res} - v_\mathrm{s}f_\mathrm{cat}}{f_\mathrm{cat} + f_\mathrm{res}}
 $$
 
-이다. 자라는 상태에 있는 시간의 비율은 $f_\mathrm{res}/(f_\mathrm{cat}+f_\mathrm{res})$이다.
+이다. 길이 0이라는 경계에 닿지 않는 동안 자라는 상태에 있는 시간의 비율은 $f_\mathrm{res}/(f_\mathrm{cat}+f_\mathrm{res})$이다. ($J<0$이라 길이 0에서 다시 자라기를 되풀이하는 정상 상태에서는 단계 2의 $v_\mathrm{g}p_\mathrm{g} = v_\mathrm{s}p_\mathrm{s}$에 따라 $v_\mathrm{s}/(v_\mathrm{g}+v_\mathrm{s})$가 된다.)
 
 - $J > 0$, 즉 $v_\mathrm{g}f_\mathrm{res} > v_\mathrm{s}f_\mathrm{cat}$: **무한 성장 영역**. 평균적으로 계속 길어져 결국 세포 가장자리에 닿는다.
 - $J < 0$: **유한 길이 영역**. 길어졌다가도 결국 0으로 돌아오므로 길이가 정상 상태 분포를 이룬다. 간기 세포 안쪽의 미세 소관은 대개 이쪽이다.
