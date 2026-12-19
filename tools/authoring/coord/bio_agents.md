@@ -54,3 +54,5 @@
 - 다음: mbio R → V → VR, 모두 끝나면 분자생물학 공개(278 → 286). genet-5~8 W 는 자리가 나는 대로(genet-6 은 돌연변이원·에임스 검사를 생화학 12 ⑤ 되짚기로만).
 - R 끝: mbio-3
 - V 진행: mbio-3 aa40eb7246601864d
+- R 끝: mbio-7. W 진행: genet-5 a8725e57d343c1216 · genet-6 ab4511345d50bdc2c
+- V 진행: mbio-7 a2d1c7b37850ef8d3
