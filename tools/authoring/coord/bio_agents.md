@@ -75,3 +75,4 @@
 - W 끝: genet-8. R 진행: genet-8 a3f52dea31ba55089
 - W 끝: genet-6 (유전학 W 끝: 1·2·3·4·6·7·8). R 진행: genet-6 a40fa2f7216a4e53a
 - 동물생리학 시작(경계 메모: bio_common '동물생리학(aphys-1~10)'). W 진행: aphys-1 acca810ed21461298 · aphys-2 acd8c27fe2a48c096
+- V 끝: mbio-7 (분자생물학 V 8개 모두 끝). VR 진행: mbio-7 aabc588471736a0fc
