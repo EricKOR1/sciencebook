@@ -188,11 +188,9 @@ Sims.register('mj-feedback-adapt-oscillate', {
         var vis2 = r.pts.slice(0, k);
         var mxN = 0, mx1 = 0; r.pts.forEach(function (q) { mxN = Math.max(mxN, q.xN); mx1 = Math.max(mx1, q.x1); });
         mxN *= 1.08; mx1 *= 1.08;
-        var P3 = panel(T, B[0], [0, r.Tend], [0, mxN], ticks(0, r.Tend, 5), ticks(0, mxN, 4), '시간 (무차원)', 'x_N', '① 마지막 단계 x' + sub(st.N) + ' 의 시간 경과');
+        var P3 = panel(T, B[0], [0, r.Tend], [0, mxN], ticks(0, r.Tend, 5), ticks(0, mxN, 4), '시간 (무차원)', 'x' + sub(st.N), '① x' + sub(st.N) + ' 의 시간 경과 (점선: x* = ' + r.xs.toFixed(2) + ')');
         poly(P3, [[0, r.xs], [r.Tend, r.xs]], T.figMuted, 1.2, [4, 4]);
         poly(P3, vis2.map(function (q) { return [q.t, q.xN]; }), r.eig > 0 ? T.figRed : T.figBlue, 2.2);
-        ctx.font = '11px ' + T.fontBody; ctx.fillStyle = T.figMuted; ctx.textAlign = 'right'; ctx.textBaseline = 'top';
-        ctx.fillText('점선: x* = ' + r.xs.toFixed(2), P3.clip[0] + P3.clip[2] - 6, P3.clip[1] + 6);
         var P4 = panel(T, B[1], [0, mx1], [0, mxN], ticks(0, mx1, 3), ticks(0, mxN, 4), 'x₁', 'x' + sub(st.N), '② 위상 평면 x₁–x' + sub(st.N));
         poly(P4, vis2.map(function (q) { return [q.x1, q.xN]; }), r.eig > 0 ? T.figRed : T.figBlue, 1.8);
         dot(P4, r.xs, r.xs, T.figInk, 5);
