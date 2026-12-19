@@ -15,3 +15,7 @@
 - V cbio-1 a8bc58b45468674f2 · V cbio-2 aba59aae3209655f7 · V cbio-3 a77f5e95138531f64 · V cbio-4 ab42e9e9da28934ee · V cbio-5 ae343f9027b1fd142 · V cbio-6 a8553d97c7bdf74dc · V cbio-7 af3ec4da4ac3ee3d5 · V cbio-8 af8e394f650bcb955
 - R cbio-9 a6e667a27e5c707c9 · R cbio-10 ab38e9d0b690e25d1 · W mbio-1 a057e12b9c8277bc8 · W mbio-2 a335b9ebf22581b0e
 - 다음: V 끝 → VR, R 9·10 끝 → V 9·10, 모두 끝나면 세포생물학 공개(268 → 278). mbio-3~8 W 는 자리가 나는 대로.
+## 2026-12-19 주간 한도 뒤 재개 (SendMessage 로 12개 모두 재개함)
+- V cbio-1 a8bc58b45468674f2 · V cbio-2 aba59aae3209655f7 · V cbio-3 a77f5e95138531f64 · V cbio-4 ab42e9e9da28934ee · V cbio-6 a8553d97c7bdf74dc · V cbio-7 af3ec4da4ac3ee3d5 · V cbio-9 a8b39045989f2a691 · V cbio-10 aa07f34004cd2cf21
+- VR cbio-8 a160fb2f33d980345 · VR cbio-5 a9dbb78580b6a4e88 · R mbio-1 a6ff6df7fb53afd2d · R mbio-2 a5513431b5c8a91c3
+- V 끝난 것: cbio-5, cbio-8. W 끝난 것: mbio-1, mbio-2. mbio-3~8 W 는 아직 시작 전.
