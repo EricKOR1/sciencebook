@@ -33,3 +33,5 @@
 - W 끝: mbio-4. V 끝: mbio-1, mbio-2. VR 진행: mbio-1 af26052a1886e20c1 · mbio-2 a522698c566bc0f07. 세포생물학 VR 10개 모두 끝 → 공개 절차 중.
 - W 끝: mbio-6. R 진행: mbio-4 aeedc5a7016a6e70d
 - R 진행: mbio-6 aa90e343dd34343be
+- W 끝: mbio-5
+- R 진행: mbio-5 aeb0a583ad7eaffcc
