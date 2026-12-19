@@ -61,3 +61,4 @@
 - W genet-5: 준비 단계에서 안전 장치에 걸려 원고 없이 끝남 → **보류**(재시도 안 함, 사용자 결정 대기). bio_common "genet-5 — 보류".
 - W 진행: genet-7 ada9d1aec9d4668d2 · genet-8 ad0c97e1a773ebca9
 - V 끝: mbio-6. VR 진행: mbio-6 ab0d8feab30364fd3
+- V 끝: mbio-5. VR 진행: mbio-5 a657228ce60d06225

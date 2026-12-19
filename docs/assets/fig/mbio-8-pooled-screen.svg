@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" role="img" aria-labelledby="t-mbio-8-pooled-screen d-mbio-8-pooled-screen">
+  <title id="t-mbio-8-pooled-screen">그림 분자생물학 8-10 대규모 CRISPR 선별의 작업 흐름(모식도)</title>
+  <desc id="d-mbio-8-pooled-screen">① 가이드 8만 종 라이브러리를 바이러스 벡터로 포장한다. ② 낮은 감염 다중도(0.3)로 세포 집단에 넣어 세포 하나에 가이드 하나가 들어가게 한다. ③ 세포를 둘로 나눠 한쪽은 그대로, 한쪽은 약물로 처리한다. ④ 배양하는 동안 세포 수가 덮임 아래로 떨어지지 않게 유지한다. ⑤ 유전체 DNA 에서 가이드 구간을 PCR 로 늘려 서열 결정한다. ⑥ 가이드별 읽기 수의 처리/대조 log₂ 비를 점으로 찍으면, 같은 유전자의 가이드 네 개가 함께 아래로 몰린 무리가 보인다(모식 자료).</desc>
+  <rect x="10.0" y="10.0" width="220.0" height="200.0" rx="8" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1.2"/>
+  <text x="22.0" y="34.0" text-anchor="start" style="font-size:15px;fill:var(--fig-ink);font-weight:700">① 가이드 라이브러리</text>
+  <rect x="250.0" y="10.0" width="220.0" height="200.0" rx="8" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1.2"/>
+  <text x="262.0" y="34.0" text-anchor="start" style="font-size:15px;fill:var(--fig-ink);font-weight:700">② 낮은 감염 다중도</text>
+  <rect x="490.0" y="10.0" width="220.0" height="200.0" rx="8" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1.2"/>
+  <text x="502.0" y="34.0" text-anchor="start" style="font-size:15px;fill:var(--fig-ink);font-weight:700">③ 둘로 나누기</text>
+  <rect x="10.0" y="260.0" width="220.0" height="200.0" rx="8" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1.2"/>
+  <text x="22.0" y="284.0" text-anchor="start" style="font-size:15px;fill:var(--fig-ink);font-weight:700">④ 배양</text>
+  <rect x="250.0" y="260.0" width="220.0" height="200.0" rx="8" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1.2"/>
+  <text x="262.0" y="284.0" text-anchor="start" style="font-size:15px;fill:var(--fig-ink);font-weight:700">⑤ 가이드 서열 읽기</text>
+  <rect x="490.0" y="260.0" width="220.0" height="200.0" rx="8" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1.2"/>
+  <text x="502.0" y="284.0" text-anchor="start" style="font-size:15px;fill:var(--fig-ink);font-weight:700">⑥ 처리/대조 비</text>
+  <line x1="232.0" y1="110.0" x2="240.6" y2="110.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2;stroke-linecap:round"/>
+  <polygon points="247.0,110.0 239.7,113.3 239.7,106.7" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round"/>
+  <line x1="472.0" y1="110.0" x2="480.6" y2="110.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2;stroke-linecap:round"/>
+  <polygon points="487.0,110.0 479.7,113.3 479.7,106.7" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round"/>
+  <line x1="232.0" y1="360.0" x2="240.6" y2="360.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2;stroke-linecap:round"/>
+  <polygon points="247.0,360.0 239.7,363.3 239.7,356.7" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round"/>
+  <line x1="472.0" y1="360.0" x2="480.6" y2="360.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2;stroke-linecap:round"/>
+  <polygon points="487.0,360.0 479.7,363.3 479.7,356.7" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round"/>
+  <path d="M600,212 C600,236 120,230 120,256" style="fill:none;stroke:var(--fig-ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round"/>
+  <polygon points="120.0,258.0 116.7,250.7 123.3,250.7" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round"/>
+  <polygon points="76.0,84.0 66.0,101.3 46.0,101.3 36.0,84.0 46.0,66.7 66.0,66.7" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.2;stroke-linejoin:round"/>
+  <line x1="48.0" y1="84.0" x2="64.0" y2="84.0" style="fill:none;stroke:var(--fig-red);stroke-width:3;stroke-linecap:round"/>
+  <polygon points="138.0,84.0 128.0,101.3 108.0,101.3 98.0,84.0 108.0,66.7 128.0,66.7" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.2;stroke-linejoin:round"/>
+  <line x1="110.0" y1="84.0" x2="126.0" y2="84.0" style="fill:none;stroke:var(--fig-blue);stroke-width:3;stroke-linecap:round"/>
+  <polygon points="200.0,84.0 190.0,101.3 170.0,101.3 160.0,84.0 170.0,66.7 190.0,66.7" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.2;stroke-linejoin:round"/>
+  <line x1="172.0" y1="84.0" x2="188.0" y2="84.0" style="fill:none;stroke:var(--fig-green);stroke-width:3;stroke-linecap:round"/>
+  <polygon points="76.0,140.0 66.0,157.3 46.0,157.3 36.0,140.0 46.0,122.7 66.0,122.7" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.2;stroke-linejoin:round"/>
+  <line x1="48.0" y1="140.0" x2="64.0" y2="140.0" style="fill:none;stroke:var(--fig-amber);stroke-width:3;stroke-linecap:round"/>
+  <polygon points="138.0,140.0 128.0,157.3 108.0,157.3 98.0,140.0 108.0,122.7 128.0,122.7" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.2;stroke-linejoin:round"/>
+  <line x1="110.0" y1="140.0" x2="126.0" y2="140.0" style="fill:none;stroke:var(--fig-violet);stroke-width:3;stroke-linecap:round"/>
+  <polygon points="200.0,140.0 190.0,157.3 170.0,157.3 160.0,140.0 170.0,122.7 190.0,122.7" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.2;stroke-linejoin:round"/>
+  <line x1="172.0" y1="140.0" x2="188.0" y2="140.0" style="fill:none;stroke:var(--fig-teal);stroke-width:3;stroke-linecap:round"/>
+  <text x="120.0" y="192.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">가이드 8만 종 → 바이러스 벡터</text>
+  <circle cx="290.0" cy="80.0" r="15.0" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
+  <line x1="284.0" y1="80.0" x2="296.0" y2="80.0" style="fill:none;stroke:var(--fig-red);stroke-width:3;stroke-linecap:round"/>
+  <circle cx="340.0" cy="72.0" r="15.0" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
+  <circle cx="392.0" cy="82.0" r="15.0" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
+  <line x1="386.0" y1="82.0" x2="398.0" y2="82.0" style="fill:none;stroke:var(--fig-green);stroke-width:3;stroke-linecap:round"/>
+  <circle cx="440.0" cy="76.0" r="15.0" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
+  <circle cx="306.0" cy="130.0" r="15.0" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
+  <circle cx="358.0" cy="128.0" r="15.0" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
+  <line x1="352.0" y1="128.0" x2="364.0" y2="128.0" style="fill:none;stroke:var(--fig-amber);stroke-width:3;stroke-linecap:round"/>
+  <circle cx="410.0" cy="134.0" r="15.0" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
+  <circle cx="446.0" cy="126.0" r="15.0" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
+  <circle cx="330.0" cy="170.0" r="15.0" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
+  <line x1="324.0" y1="170.0" x2="336.0" y2="170.0" style="fill:none;stroke:var(--fig-teal);stroke-width:3;stroke-linecap:round"/>
+  <circle cx="390.0" cy="174.0" r="15.0" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
+  <text x="360.0" y="204.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">MOI 0.3: 감염된 세포에 가이드 하나</text>
+  <ellipse cx="550.0" cy="120.0" rx="40.0" ry="30.0" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
+  <circle cx="532.0" cy="110.0" r="6.0" style="fill:var(--fig-green);stroke:none;stroke-width:1.4;opacity:0.600"/>
+  <circle cx="562.0" cy="110.0" r="6.0" style="fill:var(--fig-green);stroke:none;stroke-width:1.4;opacity:0.600"/>
+  <circle cx="532.0" cy="130.0" r="6.0" style="fill:var(--fig-green);stroke:none;stroke-width:1.4;opacity:0.600"/>
+  <circle cx="562.0" cy="130.0" r="6.0" style="fill:var(--fig-green);stroke:none;stroke-width:1.4;opacity:0.600"/>
+  <text x="550.0" y="174.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted);font-weight:600">대조: 그대로</text>
+  <ellipse cx="650.0" cy="120.0" rx="40.0" ry="30.0" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
+  <circle cx="632.0" cy="110.0" r="6.0" style="fill:var(--fig-green);stroke:none;stroke-width:1.4;opacity:0.600"/>
+  <circle cx="662.0" cy="110.0" r="6.0" style="fill:var(--fig-green);stroke:none;stroke-width:1.4;opacity:0.600"/>
+  <circle cx="632.0" cy="130.0" r="6.0" style="fill:var(--fig-green);stroke:none;stroke-width:1.4;opacity:0.600"/>
+  <circle cx="662.0" cy="130.0" r="6.0" style="fill:var(--fig-green);stroke:none;stroke-width:1.4;opacity:0.600"/>
+  <text x="650.0" y="174.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-red);font-weight:600">약물 처리</text>
+  <text x="600.0" y="70.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">같은 세포 집단</text>
+  <line x1="40.0" y1="410.0" x2="210.0" y2="410.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2;stroke-linecap:round"/>
+  <line x1="40.0" y1="410.0" x2="40.0" y2="310.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2;stroke-linecap:round"/>
+  <line x1="40.0" y1="380.0" x2="210.0" y2="380.0" style="fill:none;stroke:var(--fig-red);stroke-width:1.4;stroke-linecap:round;stroke-dasharray:5 4"/>
+  <text x="210.0" y="400.0" text-anchor="end" style="font-size:13px;fill:var(--fig-red)">덮임에 필요한 수</text>
+  <path d="M40,372 L78,322 L78,372 L120,322 L120,372 L162,322 L162,372 L204,322 L204,372" style="fill:none;stroke:var(--fig-green);stroke-width:2;stroke-linecap:round;stroke-linejoin:round"/>
+  <text x="125.0" y="430.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">나눌 때도 덮임 이상 유지</text>
+  <line x1="274.0" y1="330.0" x2="446.0" y2="330.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2.4;stroke-linecap:round"/>
+  <rect x="346.0" y="325.0" width="32.0" height="10.0" rx="0" style="fill:var(--fig-red);stroke:none;stroke-width:1.4"/>
+  <line x1="320.0" y1="318.0" x2="339.2" y2="318.0" style="fill:none;stroke:var(--fig-muted);stroke-width:1.4;stroke-linecap:round"/>
+  <polygon points="344.0,318.0 338.5,320.4 338.5,315.6" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1;stroke-linejoin:round"/>
+  <line x1="404.0" y1="318.0" x2="384.8" y2="318.0" style="fill:none;stroke:var(--fig-muted);stroke-width:1.4;stroke-linecap:round"/>
+  <polygon points="380.0,318.0 385.5,315.6 385.5,320.4" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1;stroke-linejoin:round"/>
+  <line x1="274.0" y1="364.0" x2="446.0" y2="364.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2.4;stroke-linecap:round"/>
+  <rect x="346.0" y="359.0" width="32.0" height="10.0" rx="0" style="fill:var(--fig-green);stroke:none;stroke-width:1.4"/>
+  <line x1="320.0" y1="352.0" x2="339.2" y2="352.0" style="fill:none;stroke:var(--fig-muted);stroke-width:1.4;stroke-linecap:round"/>
+  <polygon points="344.0,352.0 338.5,354.4 338.5,349.6" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1;stroke-linejoin:round"/>
+  <line x1="404.0" y1="352.0" x2="384.8" y2="352.0" style="fill:none;stroke:var(--fig-muted);stroke-width:1.4;stroke-linecap:round"/>
+  <polygon points="380.0,352.0 385.5,349.6 385.5,354.4" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1;stroke-linejoin:round"/>
+  <line x1="274.0" y1="398.0" x2="446.0" y2="398.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2.4;stroke-linecap:round"/>
+  <rect x="346.0" y="393.0" width="32.0" height="10.0" rx="0" style="fill:var(--fig-amber);stroke:none;stroke-width:1.4"/>
+  <line x1="320.0" y1="386.0" x2="339.2" y2="386.0" style="fill:none;stroke:var(--fig-muted);stroke-width:1.4;stroke-linecap:round"/>
+  <polygon points="344.0,386.0 338.5,388.4 338.5,383.6" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1;stroke-linejoin:round"/>
+  <line x1="404.0" y1="386.0" x2="384.8" y2="386.0" style="fill:none;stroke:var(--fig-muted);stroke-width:1.4;stroke-linecap:round"/>
+  <polygon points="380.0,386.0 385.5,383.6 385.5,388.4" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1;stroke-linejoin:round"/>
+  <text x="360.0" y="442.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">가이드 구간만 PCR → 서열 결정</text>
+  <line x1="532.0" y1="300.0" x2="532.0" y2="432.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1;stroke-linecap:round"/>
+  <line x1="528.0" y1="300.0" x2="532.0" y2="300.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round"/>
+  <text x="525.0" y="305.0" text-anchor="end" style="font-size:13px;fill:var(--fig-ink)">+1</text>
+  <line x1="528.0" y1="333.0" x2="532.0" y2="333.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round"/>
+  <text x="525.0" y="338.0" text-anchor="end" style="font-size:13px;fill:var(--fig-ink)">0</text>
+  <line x1="528.0" y1="366.0" x2="532.0" y2="366.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round"/>
+  <text x="525.0" y="371.0" text-anchor="end" style="font-size:13px;fill:var(--fig-ink)">−1</text>
+  <line x1="528.0" y1="399.0" x2="532.0" y2="399.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round"/>
+  <text x="525.0" y="404.0" text-anchor="end" style="font-size:13px;fill:var(--fig-ink)">−2</text>
+  <line x1="528.0" y1="432.0" x2="532.0" y2="432.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round"/>
+  <text x="525.0" y="437.0" text-anchor="end" style="font-size:13px;fill:var(--fig-ink)">−3</text>
+  <line x1="532.0" y1="333.0" x2="700.0" y2="333.0" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-linecap:round;stroke-dasharray:3 3"/>
+  <circle cx="538.0" cy="340.5" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="540.7" cy="335.0" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="543.4" cy="313.8" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="546.0" cy="325.4" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="548.7" cy="352.0" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="551.4" cy="333.1" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="554.1" cy="340.2" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="556.7" cy="331.3" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="559.4" cy="351.6" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="562.1" cy="330.2" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="564.8" cy="330.3" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="567.5" cy="314.8" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="570.1" cy="329.3" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="572.8" cy="327.1" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="575.5" cy="402.3" r="3.6" style="fill:var(--fig-red);stroke:none;stroke-width:1.4"/>
+  <circle cx="578.2" cy="392.4" r="3.6" style="fill:var(--fig-red);stroke:none;stroke-width:1.4"/>
+  <circle cx="580.8" cy="408.9" r="3.6" style="fill:var(--fig-red);stroke:none;stroke-width:1.4"/>
+  <circle cx="583.5" cy="397.4" r="3.6" style="fill:var(--fig-red);stroke:none;stroke-width:1.4"/>
+  <circle cx="586.2" cy="350.2" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="588.9" cy="307.0" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="591.6" cy="355.1" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="594.2" cy="320.3" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="596.9" cy="336.8" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="599.6" cy="343.2" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="602.3" cy="340.6" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="604.9" cy="340.8" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="607.6" cy="328.6" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="610.3" cy="334.3" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="613.0" cy="315.9" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="615.7" cy="354.1" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="618.3" cy="333.0" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="621.0" cy="343.3" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="623.7" cy="324.0" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="626.4" cy="357.5" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="629.1" cy="337.0" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="631.7" cy="330.6" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="634.4" cy="350.1" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="637.1" cy="321.6" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="639.8" cy="330.9" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="642.4" cy="321.4" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="645.1" cy="321.9" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="647.8" cy="344.3" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="650.5" cy="342.2" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="653.2" cy="335.3" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="655.8" cy="324.4" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="658.5" cy="323.2" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="661.2" cy="341.2" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="663.9" cy="340.0" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="666.5" cy="342.2" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="669.2" cy="339.7" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="671.9" cy="335.7" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="674.6" cy="334.5" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="677.3" cy="309.2" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="679.9" cy="338.8" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="682.6" cy="336.3" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="685.3" cy="327.7" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="688.0" cy="344.0" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="690.6" cy="337.3" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="693.3" cy="332.8" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <circle cx="696.0" cy="324.1" r="2.4" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4;opacity:0.700"/>
+  <ellipse cx="579.5" cy="400.2" rx="16.0" ry="18.0" style="fill:var(--fig-none);stroke:var(--fig-red);stroke-width:1.3"/>
+  <text x="586.0" y="403.0" text-anchor="start" style="font-size:13px;fill:var(--fig-red)">같은 유전자 가이드 4개</text>
+  <text x="504.0" y="368.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)" transform="rotate(-90 504 368)">log₂ 비</text>
+  <text x="616.0" y="452.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">가이드(하나하나)</text>
+</svg>
