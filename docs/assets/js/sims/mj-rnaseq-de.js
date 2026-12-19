@@ -157,8 +157,9 @@
           q[0].forEach(function (v) { var xx = x0 + Math.min(v, kmax) / (kmax + 1) * (x1 - x0); ctx.beginPath(); ctx.moveTo(xx, y1 + q[2] - 6); ctx.lineTo(xx - 4, y1 + q[2] + 1); ctx.lineTo(xx + 4, y1 + q[2] + 1); ctx.fill(); });
         });
         for (var t = 0; t <= 4; t++) { var kv = Math.round(kmax * t / 4); txt(String(kv), x0 + kv / (kmax + 1) * (x1 - x0), y1 + 30, 'center', T.figMuted, false, 11); }
-        txt('(가) 한 유전자의 읽기 수 분포 — 조건 A(파랑)·B(빨강)', x0, y0 - 6, 'left', T.figInk, true, 12);
-        txt('▲ 이번에 뽑힌 반복 ' + p.n + '개씩', x1, y0 + 14, 'right', T.figMuted, false, 11);
+        var wide = x1 - x0 > 380;
+        txt(wide ? '(가) 한 유전자의 읽기 수 분포 — 조건 A(파랑)·B(빨강)' : '(가) 읽기 수 분포 — A(파랑)·B(빨강)', x0, y0 - 6, 'left', T.figInk, true, 12);
+        txt('▲ 이번에 뽑힌 반복 ' + p.n + '개씩', x1 - 4, y0 + 14, 'right', T.figMuted, false, 11);
       }
       function panelVolcano(T, x0, y0, x1, y1) {
         var s = res.s, X = res.X, Y = res.Y, tr = res.tr, i;
@@ -184,8 +185,8 @@
         var st5 = ymax > 20 ? 10 : (ymax > 10 ? 4 : 2);
         for (v = 0; v <= ymax; v += st5) txt(String(v), x0 - 5, PY(v) + 4, 'right', T.figMuted, false, 11);
         txt('log₂ 변화 배수', (x0 + x1) / 2, y1 + 30, 'center', T.figInk, false, 11);
-        ctx.save(); ctx.translate(x0 - 26, (y0 + y1) / 2); ctx.rotate(-Math.PI / 2); txt('−log₁₀ p', 0, 0, 'center', T.figInk, false, 11); ctx.restore();
-        txt('(나) 화산 그림 — 빨강: 참으로 변한 1000개', x0, y0 - 6, 'left', T.figInk, true, 12);
+        ctx.save(); ctx.translate(x0 - 30, (y0 + y1) / 2); ctx.rotate(-Math.PI / 2); txt('−log₁₀ p', 0, 0, 'center', T.figInk, false, 11); ctx.restore();
+        txt(x1 - x0 > 380 ? '(나) 화산 그림 — 빨강: 참으로 변한 1000개' : '(나) 화산 그림 — 빨강: 참 변화', x0, y0 - 6, 'left', T.figInk, true, 12);
       }
       function panelPower(T, x0, y0, x1, y1) {
         var p = res.p, s = res.s, cut = s.R ? s.yBH : s.yB;
@@ -199,14 +200,21 @@
         ctx.stroke();
         var ns = [2, 3, 5, 10], cols = [T.figMuted, T.figMuted, T.figMuted, T.figMuted];
         if (ns.indexOf(p.n) < 0) ns.push(p.n);
-        ns.forEach(function (n) {
+        var labs = [];
+        ns.sort(function (a, b) { return a - b; }).forEach(function (n) {
           var cur = n === p.n;
           ctx.strokeStyle = cur ? T.figTeal : T.figMuted; ctx.lineWidth = cur ? 2.6 : 1.2; ctx.globalAlpha = cur ? 1 : 0.7; ctx.beginPath();
           for (var j = 0; j <= 60; j++) { var m = Math.pow(10, l0 + (l1 - l0) * j / 60), v = powerApprox(m, p.fc, n, p.phi, cut); if (j) ctx.lineTo(PX(m), PY(v)); else ctx.moveTo(PX(m), PY(v)); }
           ctx.stroke(); ctx.globalAlpha = 1;
-          var ve = powerApprox(3000, p.fc, n, p.phi, cut);
-          txt('n=' + n, x1 - 3, Math.max(y0 + 11, Math.min(y1 - 3, PY(ve) - 4)), 'right', cur ? T.figTeal : T.figMuted, cur, 11);
+          labs.push({ n: n, cur: cur, y: PY(powerApprox(10, p.fc, n, p.phi, cut)) });
         });
+        // 이름표는 왼쪽 끝(μ = 10)에 두고, 겹치지 않게 위아래로 민다(n 이 클수록 위)
+        labs.sort(function (a, b) { return a.y - b.y; });
+        var yy = y0 + 12;
+        labs.forEach(function (l) { l.ty = Math.max(yy, Math.min(l.y - 3, y1 - 4)); yy = l.ty + 12; });
+        for (var q = labs.length - 1; q > 0; q--) if (labs[q].ty > y1 - 4 - 12 * (labs.length - 1 - q)) labs[q].ty = y1 - 4 - 12 * (labs.length - 1 - q);
+        for (q = labs.length - 2; q >= 0; q--) if (labs[q].ty > labs[q + 1].ty - 12) labs[q].ty = labs[q + 1].ty - 12;
+        labs.forEach(function (l) { txt('n=' + l.n, x0 + 4, l.ty, 'left', l.cur ? T.figTeal : T.figMuted, l.cur, 11); });
         // 깊이가 무한대일 때의 한계(현재 n)
         var se = Math.sqrt(2 * p.phi / p.n), zc = zFromNlp(cut), lim = p.phi > 0 ? (Phi(Math.log(p.fc) / se - zc) + Phi(-Math.log(p.fc) / se - zc)) : 1;
         ctx.strokeStyle = T.figTeal; ctx.setLineDash([3, 4]); ctx.lineWidth = 1.2; ctx.beginPath(); ctx.moveTo(x0, PY(lim)); ctx.lineTo(x1, PY(lim)); ctx.stroke(); ctx.setLineDash([]);
@@ -216,7 +224,7 @@
         [0, 0.5, 1].forEach(function (v) { txt(String(v), x0 - 5, PY(v) + 4, 'right', T.figMuted, false, 11); });
         txt('평균 읽기 수 μ (로그 눈금)', (x0 + x1) / 2, y1 + 30, 'center', T.figInk, false, 11);
         ctx.save(); ctx.translate(x0 - 26, (y0 + y1) / 2); ctx.rotate(-Math.PI / 2); txt('검출력', 0, 0, 'center', T.figInk, false, 11); ctx.restore();
-        txt('(다) 깊이에 따른 검출력 — 점: 이번 모의값, 점선: μ→∞ 한계', x0, y0 - 6, 'left', T.figInk, true, 12);
+        txt(x1 - x0 > 420 ? '(다) 깊이에 따른 검출력 — 점: 이번 모의값, 점선: μ→∞ 한계' : '(다) 검출력 — 점: 모의값, 점선: μ→∞', x0, y0 - 6, 'left', T.figInk, true, 12);
       }
       function draw() {
         var T = api.tokens(), W = cv.w, H = cv.h;
@@ -225,13 +233,13 @@
         if (W < 560) {
           var ph = (H - 40) / 3;
           panelDist(T, 40, 24, W - 10, 24 + ph - 52);
-          panelVolcano(T, 44, 24 + ph + 6, W - 10, 24 + 2 * ph - 42);
+          panelVolcano(T, 48, 24 + ph + 6, W - 10, 24 + 2 * ph - 42);
           panelPower(T, 44, 24 + 2 * ph + 10, W - 10, H - 42);
         } else {
           var mid = Math.round(W * 0.5);
           panelDist(T, 36, 26, mid - 24, H * 0.5 - 40);
           panelPower(T, 50, H * 0.5 + 18, mid - 24, H - 40);
-          panelVolcano(T, mid + 40, 26, W - 12, H - 40);
+          panelVolcano(T, mid + 50, 26, W - 12, H - 40);
         }
         var p = res.p, s = res.s;
         rCV.set(Math.sqrt(1 / p.mu + p.phi).toFixed(3) + ' (하한 √φ = ' + Math.sqrt(p.phi).toFixed(3) + ')');
