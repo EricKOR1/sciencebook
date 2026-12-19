@@ -52,6 +52,8 @@
         for (var i = 0; i < st.cells; i++) { var c = {}; core.init(c, st, T, R); cells.push(c); }
         burn = 1.5 / T.g + 3 / (st.kon + st.koff); nextS = burn;
         trace.push([0, cells[0].on, cells[0].m]);
+        var cost = st.cells * burn * (st.kon + st.koff + st.ktx + 2 * T.g * T.mean);
+        if (cost < 3e6) advanceTo(burn);
       }
       function stepTo(t1) {
         var g = th().g;
@@ -74,7 +76,7 @@
       var ctx = cv.ctx;
       var rMe = api.readout('평균 ⟨m⟩ 모의/이론  '), rVa = api.readout('분산 모의  '), rF = api.readout('파노 인자 F 모의/이론  '), rB = api.readout('전사 폭발 크기 b = k_tx/k_off  '), rK = api.readout('폭발 빈도 k_on  '), rN = api.readout('표본(세포 × 시각)  ');
       function lg(id, label, lo, hi, key, unit) {
-        return api.slider({ id: 'mj-telegraph-bursts-' + id, label: label, min: Math.log10(lo), max: Math.log10(hi), step: 0.001, value: Math.log10(st[key]),
+        return api.slider({ id: 'mj-telegraph-bursts-' + id, label: label, min: Math.log10(lo), max: Math.log10(hi), value: Math.log10(st[key]),
           format: function (v) { var x = Math.pow(10, v); return (x < 0.1 ? x.toFixed(4) : x < 10 ? x.toFixed(3) : x.toFixed(1)) + unit; },
           onInput: function (v) { st[key] = Math.pow(10, v); reset(); draw(); } });
       }
@@ -137,7 +139,7 @@
         [0, Math.round(mmax / 2), mmax].forEach(function (v) { ctx.fillText(String(v), x0 - 4, Y(v) + 4); });
         ctx.textAlign = 'center';
         for (var tt = Math.ceil((tB - WIN) / 100) * 100; tt <= tB; tt += 100) ctx.fillText(String(tt), X(tt), y1 + 14);
-        ctx.fillText('시간(min)', (x0 + x1) / 2, y1 + 28);
+        ctx.textAlign = 'right'; ctx.fillText('시간(min)', x1, y1 + 28);
         // 아래: 분포
         var hx0 = 46, hx1 = w - 12, hy0 = y1 + 56, hy1 = h - 34;
         ctx.fillStyle = T.figInk; ctx.font = '600 13px ' + T.fontBody; ctx.textAlign = 'left';
