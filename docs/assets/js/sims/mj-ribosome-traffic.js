@@ -54,14 +54,14 @@ Sims.register('mj-ribosome-traffic', {
     var st = { la: -1, k: 5, s0: 150, len: 10, lks: Math.log10(0.5), ell: 10, run: !api.reduced, warp: 15 };
     function par() { return { alpha: Math.pow(10, st.la), k: st.k, s0: st.s0, len: st.len, ks: Math.pow(10, st.lks), ell: st.ell }; }
     var sim = new Sim(par());
-        var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.6 : 0.72; }, label: '300 코돈 mRNA 위를 움직이는 리보솜, 위치별 평균 밀도, 개시 속도에 따른 흐름과 리보솜 수' });
+        var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.7 : 0.72; }, label: '300 코돈 mRNA 위를 움직이는 리보솜, 위치별 평균 밀도, 개시 속도에 따른 흐름과 리보솜 수' });
     var ctx = cv.ctx;
     function fmtA(v) { var a = Math.pow(10, v); return (a < 0.1 ? a.toFixed(3) : a < 1 ? a.toFixed(2) : a.toFixed(1)) + ' /s'; }
     var sAl = api.slider({ id: 'mj-ribosome-traffic-alpha', label: '개시 속도 α', min: -2, max: Math.log10(2), step: 0.01, value: st.la, format: fmtA, onInput: function (v) { st.la = v; sim.p.alpha = Math.pow(10, v); sim.runFor(300, false); resetStats(); draw(); } });
     var sK = api.slider({ id: 'mj-ribosome-traffic-k', label: '보통 코돈 신장 속도 v', min: 2, max: 20, step: 0.5, value: st.k, format: function (v) { return v + ' 코돈/s'; }, onInput: function (v) { st.k = v; changed(); } });
     var sS = api.slider({ id: 'mj-ribosome-traffic-s0', label: '느린 구간 시작', min: 0, max: 290, step: 5, value: st.s0, format: function (v) { return v + ' 번 코돈'; }, onInput: function (v) { st.s0 = v; changed(); } });
     var sN = api.slider({ id: 'mj-ribosome-traffic-len', label: '느린 구간 길이', min: 0, max: 30, step: 1, value: st.len, format: function (v) { return v + ' 코돈'; }, onInput: function (v) { st.len = v; changed(); } });
-    var sKs = api.slider({ id: 'mj-ribosome-traffic-ks', label: '느린 구간 속도', min: -1, max: Math.log10(5), step: 0.01, value: st.lks, format: function (v) { var x = Math.pow(10, v); return (x < 1 ? x.toFixed(2) : x.toFixed(1)) + ' /s'; }, onInput: function (v) { st.lks = v; changed(); } });
+    var sKs = api.slider({ id: 'mj-ribosome-traffic-ks', label: '느린 구간 속도', min: -1, max: Math.log10(5), value: st.lks, format: function (v) { var x = Math.pow(10, v); return (x < 1 ? x.toFixed(2) : x.toFixed(1)) + ' /s'; }, onInput: function (v) { st.lks = v; changed(); } });
     var sE = api.slider({ id: 'mj-ribosome-traffic-ell', label: '리보솜이 덮는 길이 ℓ', min: 1, max: 12, step: 1, value: st.ell, format: function (v) { return v + ' 코돈'; }, onInput: function (v) { st.ell = v; changed(); } });
     var g = api.group();
     var playB = api.button(st.run ? '멈춤' : '재생', function () { st.run = !st.run; playB.textContent = st.run ? '멈춤' : '재생'; if (st.run) loop.play(); else loop.pause(); }, { parent: g });
@@ -144,7 +144,7 @@ Sims.register('mj-ribosome-traffic', {
       txt(ymax.toFixed(2), x0 - 4, dy0 + 10, T.figMuted, 'right', false, 10.5);
       txt('0', x0 - 4, dy0 + dh, T.figMuted, 'right', false, 10.5);
       // ── α 곡선 두 개
-      var gy0 = dy0 + dh + 30, gh = narrow ? (h - gy0 - 60) / 2 : h - gy0 - 34, gw = narrow ? x1 - x0 : (x1 - x0 - 50) / 2;
+      var gy0 = dy0 + dh + 30, gh = narrow ? (h - gy0 - 92) / 2 : h - gy0 - 34, gw = narrow ? x1 - x0 : (x1 - x0 - 50) / 2;
       var boxes = narrow ? [[x0, gy0, gw, gh], [x0, gy0 + gh + 46, gw, gh]] : [[x0, gy0, gw, gh], [x0 + gw + 50, gy0, gw, gh]];
       var Jmax = p.k / Math.pow(1 + Math.sqrt(p.ell), 2);
       var res = sweep.res.filter(Boolean);
