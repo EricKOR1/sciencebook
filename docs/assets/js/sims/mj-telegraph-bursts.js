@@ -44,7 +44,7 @@
       '위: 세포 1 의 유전자 상태(초록 띠가 ON)와 mRNA 수. 아래: 모든 세포에서 30 분마다 센 mRNA 수의 분포(막대)와 같은 평균의 푸아송 분포(점). 읽기 값의 이론값은 본문 식 ⟨m⟩ = (k_tx/γ)·k_on/(k_on + k_off), F = 1 + k_tx k_off/[(k_on + k_off)(k_on + k_off + γ)] 이고, 전사 폭발 크기 b = k_tx/k_off(한 번 켜질 때 만드는 mRNA 수, 분자생물학 4 의 번역 폭발과 다름)와 폭발 빈도 k_on 도 보인다. ' +
       '[빈도 ½ · 크기 ×2] 단추는 평균이 그대로 되도록 k_tx 를 다시 맞춘다. 표본이 적을 때(세포 수가 작거나 시간이 짧을 때)는 모의값이 이론값에서 흔들린다. 세포 크기·세포 주기에 따른 차이는 넣지 않았다.',
     init: function (api) {
-      var st = { kon: 0.0347, koff: 1, ktx: 4, half: 60, cells: 200 };
+      var st = { kon: 0.02, koff: 0.5, ktx: 3, half: 60, cells: 200 };   // 첫 화면이 예제 15·문제 13 의 답(b, k_on)이 되지 않게 고른 값
       var R = core.rng(7), cells = [], tg = 0, burn = 0, trace = [], counts = [], nS = 0, sum = 0, sum2 = 0, nextS = 0, SAMP = 30, WIN = 600, SPEED = 30;
       function th() { return core.theory(st); }
       function reset() {
@@ -152,7 +152,7 @@
         var bins = [];
         for (var b = 0; b * bw <= xmax; b++) { var c = 0; for (var q = b * bw; q < (b + 1) * bw; q++) c += counts[q] || 0; bins.push(nS ? c / nS / bw : 0); }
         var pois = [], lam = ref;
-        for (var q2 = 0; q2 <= xmax; q2++) { var lp = -lam + q2 * Math.log(Math.max(lam, 1e-9)); for (var j = 2; j <= q2; j++) lp -= Math.log(j); pois.push(Math.exp(lp)); }
+        for (var q2 = 0, lf = 0; q2 <= xmax; q2++) { if (q2 > 1) lf += Math.log(q2); pois.push(Math.exp(-lam + q2 * Math.log(Math.max(lam, 1e-9)) - lf)); }
         bins.forEach(function (v) { pmax = Math.max(pmax, v); }); pois.forEach(function (v) { pmax = Math.max(pmax, v); });
         pmax *= 1.1;
         function HX(m) { return hx0 + m / (xmax + 1) * (hx1 - hx0); } function HY(p) { return hy1 - p / pmax * (hy1 - hy0 - 4); }

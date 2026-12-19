@@ -65,3 +65,4 @@
 - V 끝: mbio-4. W 끝: genet-1, 2, 3. VR 진행: mbio-4 a91595c2285ed9c22. R 진행: genet-1 af5661e90ea91cdb6 · genet-3 af5bc111d8398205d
 - R 진행: genet-2 ad8c159de1cc323a8
 - VR 끝: mbio-6 (분자생물학 VR 끝: 1·2·6)
+- W 끝: genet-4. R 진행: genet-4 a4845ff197ec6e732
