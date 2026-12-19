@@ -46,12 +46,12 @@
 
   Sims.register('mj-flow-compensation', {
     title: '유세포 분석 번짐 보정 — 보정 값과 게이트에 따라 이중 양성 비율이 어떻게 바뀌는가',
-    caption: '세포 5000 개(실제로는 −/− 60 %, FITC 단일 양성 25 %, PE 단일 양성 5 %, 이중 양성 10 %)를 한 번에 측정한 결과이다. 각 검출기 값은 ‘실제 세기 + 번짐 비율 × 다른 형광의 세기’에 광자 잡음을 더해 만든다. 왼쪽은 보정 전, 가운데는 보정 값 c 로 연립 방정식을 푼 뒤의 FITC–PE 점 도표이고, 점선이 4분면 문턱이며 모서리 숫자가 각 4분면의 비율이다. 점의 색은 그 사건의 실제 정체(회색 −/−, 초록 FITC+, 주황 PE+, 보라 이중 양성, 빨강 이중 세포)를 알려 준다. 보정이 모자라면 밝은 FITC+ 무리가 위로 기울어 문턱을 넘고(가짜 이중 양성), 지나치면 아래로 기울어 진짜 이중 양성의 일부가 PE 음성으로 떨어진다. 오른쪽 FSC-A–FSC-H 도표의 사각형이 단일 세포 게이트로, 켜면 이중 세포(면적만 큰 점)를 뺀다. 축은 0 근처를 선형으로, 큰 값을 로그로 보이는 변환(asinh)을 써서 보정 후 음수가 된 값도 보인다. 기본값은 예제 14 의 번짐(15 %, 2 %)과 문턱(1000)이다.',
+    caption: '세포 5000 개(실제로는 −/− 60 %, FITC 단일 양성 25 %, PE 단일 양성 5 %, 이중 양성 10 %)를 한 번에 측정한 결과이다. 각 검출기 값은 ‘실제 세기 + 번짐 비율 × 다른 형광의 세기’에 광자 잡음을 더해 만든다. 왼쪽은 보정 전, 가운데는 보정 값 c 로 연립 방정식을 푼 뒤의 FITC–PE 점 도표이고, 점선이 4분면 문턱이며 모서리 숫자가 각 4분면의 비율이다. 점의 색은 그 사건의 실제 정체(회색 −/−, 초록 FITC+, 주황 PE+, 보라 이중 양성, 빨강 이중 세포)를 알려 준다. 보정이 모자라면 밝은 FITC+ 무리가 위로 기울어 문턱을 넘고(가짜 이중 양성), 지나치면 아래로 기울어 0 보다 작은 쪽으로 처지며, PE 가 어두운 진짜 이중 양성은 PE 음성으로 잘못 떨어질 수 있다(양성 평균을 낮추고 퍼짐을 키워 보자). 오른쪽 FSC-A–FSC-H 도표의 사각형이 단일 세포 게이트로, 켜면 이중 세포(면적만 큰 점)를 뺀다. 축은 0 근처를 선형으로, 큰 값을 로그로 보이는 변환(asinh)을 써서 보정 후 음수가 된 값도 보인다. 기본값은 예제 14 의 번짐(15 %, 2 %)과 문턱(1000)이다.',
     init: function (api) {
       var P = 'mj-flow-compensation';
       var st = { s1: 0.15, s2: 0.02, c1: 0, c2: 0, thr: 1000, dbl: 0.04, pos: 3.9, neg: 2.0, sd: 0.25, gate: false, seed: 1 };
       var ev = null;
-      var cv = api.canvas({ aspect: function (w) { return w < 640 ? 2.35 : 0.42; }, label: '보정 전과 보정 후의 FITC–PE 점 도표, 전방 산란 면적과 높이 도표' });
+      var cv = api.canvas({ aspect: function (w) { return w < 640 ? 2.6 : 0.42; }, label: '보정 전과 보정 후의 FITC–PE 점 도표, 전방 산란 면적과 높이 도표' });
       var ctx = cv.ctx;
       var rTrue = api.readout('실제 이중 양성 ');
       var rRaw = api.readout('보정 전 ++ ');
@@ -92,7 +92,7 @@
         if (w < 640) {
           var s = Math.min(w - 64, h * 0.38);
           var x0 = (w - s) / 2 + 22;
-          return { a: { x: x0, y: 26, w: s, h: s }, b: { x: x0, y: s + 86, w: s, h: s }, c: { x: x0, y: 2 * s + 146, w: s, h: Math.max(60, h - 2 * s - 190) } };
+          return { a: { x: x0, y: 26, w: s, h: s }, b: { x: x0, y: s + 104, w: s, h: s }, c: { x: x0, y: 2 * s + 182, w: s, h: Math.max(60, h - 2 * s - 226) } };
         }
         var s2 = Math.min(h - 70, (w - 220) / 2.6);
         return { a: { x: 60, y: 26, w: s2, h: s2 }, b: { x: 60 + s2 + 70, y: 26, w: s2, h: s2 }, c: { x: 60 + 2 * s2 + 150, y: 26, w: w - (60 + 2 * s2 + 150) - 12, h: s2 } };
@@ -108,7 +108,7 @@
       }
       function fluoAxes(T, r) {
         var mx = function (x) { return r.x + (tr(x) - TLO) / (THI - TLO) * r.w; }, my = function (y) { return r.y + r.h - (tr(y) - TLO) / (THI - TLO) * r.h; };
-        [[0, '0'], [1e2, '10²'], [1e3, '10³'], [1e4, '10⁴'], [1e5, '10⁵']].forEach(function (tk) {
+        [[0, '0'], [1e3, '10³'], [1e4, '10⁴'], [1e5, '10⁵']].forEach(function (tk) {
           txt(T, tk[1], mx(tk[0]), r.y + r.h + 4, 'center', 'top', T.figMuted, 11);
           txt(T, tk[1], r.x - 5, my(tk[0]), 'right', 'middle', T.figMuted, 11);
         });

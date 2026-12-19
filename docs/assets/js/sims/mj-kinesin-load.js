@@ -116,7 +116,7 @@ Sims.register('mj-kinesin-load', {
         ctx.font = '600 12px ' + T.fontBody; ctx.textAlign = 'right'; ctx.fillText('F = ' + P.F.toFixed(1) + ' pN', jx - 26 - aw, jy - 42);
       }
       ctx.font = '11px ' + T.fontBody; ctx.fillStyle = T.figMuted; ctx.textAlign = 'left';
-      ctx.fillText('한 칸 = 8 nm(이량체), 화면 속도 = 실제의 1/' + Math.round(1 / slow()), 6, 14);
+      var sf = slow(); ctx.fillText('한 칸 = 8 nm(이량체), 화면 속도 = 실제의 ' + (sf < 1 ? '1/' + Math.round(1 / sf) : sf.toFixed(1) + '배'), 6, 14);
       ctx.fillText('앞걸음 ' + S.nf + ' · 뒷걸음 ' + S.nb, 6, 30);
       // ── 위치–시간 ──
       var span = Math.max(30 * cycleTime(), 0.05), t1 = Math.max(S.tm, span), t0 = t1 - span;
@@ -162,7 +162,7 @@ Sims.register('mj-kinesin-load', {
       var Wk = P.F * d;
       ctx.fillStyle = T.figInk; ctx.font = '600 12px ' + T.fontBody; ctx.textAlign = 'left';
       ctx.fillText('걸음당 일과 ATP 에너지', C.x, C.y - 6);
-      var lines = ['효율 F·d / 83 = ' + Math.round(Wk / EATP * 100) + ' %', '열역학 상한 83/8 ≈ 10 pN',
+      var lines = [vBack(P.F) > 0 ? '효율 F·d / 83 = ' + Math.round(Wk / EATP * 100) + ' %' : '효율: 뒤로 밀림(앞으로 일하지 못함)', '열역학 상한 83/8 ≈ 10 pN',
         isFinite(Fs) ? '멈춤 힘(빨간 점) ≈ ' + Fs.toFixed(1) + ' pN' : '뒷걸음 없음: 멈추지 않음'];
       var bw = C.wide ? C.w * 0.62 : C.w - 10, bh2 = C.wide ? 18 : Math.min(26, C.h / 5), scale = bw / 90;
       [[EATP, T.figAmber, 'ATP 1개 ≈ ' + EATP + ' pN·nm'], [Wk, T.figBlue, 'F·d = ' + Wk.toFixed(0) + ' pN·nm']].forEach(function (q, i) {
@@ -177,7 +177,7 @@ Sims.register('mj-kinesin-load', {
       else { var yy = C.y + 10 + 2 * (bh2 + 26) + 8; lines.forEach(function (t, i) { ctx.fillText(t, C.x, yy + 16 * i); }); }
       // 읽기 값
       rK.set(k1().toFixed(1) + ' s⁻¹');
-      rV.set(vBack(P.F).toFixed(0) + ' nm/s (뒷걸음 없이 ' + vModel(P.F).toFixed(0) + ')');
+      var vb = vBack(P.F); rV.set((Math.abs(vb) < 0.5 ? '0' : vb.toFixed(0)) + ' nm/s (뒷걸음 없이 ' + vModel(P.F).toFixed(0) + ')');
       var rr = ratio(P.F); rR.set(rr > 0 ? (rr >= 0.01 ? rr.toFixed(rr < 1 ? 3 : 2) : rr.toExponential(1)) : '0');
       rW.set(Wk.toFixed(0) + ' pN·nm (' + (Wk / kT).toFixed(1) + ' k_BT)');
     }

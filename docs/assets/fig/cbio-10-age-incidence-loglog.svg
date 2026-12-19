@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" role="img" aria-labelledby="t-cbio-10-age-incidence-loglog d-cbio-10-age-incidence-loglog">
   <title id="t-cbio-10-age-incidence-loglog">그림 세포생물학 10-7 다단계 모형이 예측하는 연령–발생률의 로그–로그 직선</title>
-  <desc id="d-cbio-10-age-incidence-loglog">가로축은 나이(40~80세), 세로축은 10만 명당 발생률이며 두 축 모두 로그 눈금이다. 실선은 율속 단계가 k 개인 다단계 모형 I ∝ t^(k−1) 에서 k = 6 일 때(기울기 5)의 모형 직선이고, 수평 점선은 단일 돌연변이 하나로 암이 생긴다면 예상되는 기울기 0 의 경우이다. 실제 자료가 아니라 식으로 그린 모식이다.</desc>
+  <desc id="d-cbio-10-age-incidence-loglog">가로축은 나이(40~80세), 세로축은 10만 명당 발생률이며 두 축 모두 로그 눈금이다. 실선은 율속 단계가 k 개인 다단계 모형 I ∝ t 의 (k−1) 제곱에서 k = 6 일 때(기울기 5)의 모형 직선이고, 수평 점선은 단일 돌연변이 하나로 암이 생긴다면 예상되는 기울기 0 의 경우이다. 실제 자료가 아니라 식으로 그린 모식이다.</desc>
   <line x1="100.0" y1="350.0" x2="520.0" y2="350.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4;stroke-linecap:round"/>
   <line x1="100.0" y1="40.0" x2="100.0" y2="350.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4;stroke-linecap:round"/>
   <text x="310.0" y="392.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink)">나이 t (세, 로그 눈금)</text>
@@ -55,7 +55,7 @@
   <text x="378.8" y="127.2" text-anchor="end" style="font-size:14px;fill:var(--fig-blue);font-weight:700">k = 6 (기울기 5)</text>
   <text x="504.7" y="236.7" text-anchor="end" style="font-size:13px;fill:var(--fig-muted)">단일 돌연변이 예상: 기울기 0</text>
   <rect x="545.0" y="90.0" width="165.0" height="132.0" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.2"/>
-  <text x="627.0" y="116.0" text-anchor="middle" style="font-size:15px;fill:var(--fig-ink);font-weight:700">I ∝ t^(k−1)</text>
+  <text x="627.0" y="116.0" text-anchor="middle" style="font-size:15px;fill:var(--fig-ink);font-weight:700">I ∝ t<tspan dy="-6" style="font-size:11px">k−1</tspan></text>
   <text x="627.0" y="144.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink)">log I = 상수</text>
   <text x="627.0" y="164.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink)">+ (k − 1) log t</text>
   <text x="627.0" y="196.0" text-anchor="middle" style="font-size:15px;fill:var(--fig-blue);font-weight:700">기울기 = k − 1</text>

@@ -3,7 +3,7 @@ Sims.register('mj-search-capture-checkpoint', {
   title: '탐색–포획과 검문 지점 — 마지막 키네토코어를 기다리는 시간',
   caption: '키네토코어 N 개(염색체 N/2 개)가 서로 독립으로 평균 τ 의 지수 대기 시간 뒤 포획된다. 포획이 잘못된 극으로 될 확률을 주면, Aurora B 교정이 켜졌을 때 잘못된 부착은 평균 1 min 뒤 풀려 다시 붙지 않은 키네토코어(빨간 별)가 된다(교정이 꺼지면 그대로 남는다). ' +
     '붙지 않은 키네토코어 하나가 MCC 를 1 단위/min 로 만들고 MCC 는 속도 상수 k 로 해체된다(예제 13). MCC 는 핵막 붕괴 순간 키네토코어 N 개가 모두 붙지 않았을 때의 정상 상태 값에서 시작하고, 문턱 아래로 내려가면 후기가 시작된다. 검문 지점을 끄면 핵막 붕괴 6 min 뒤 시계대로 후기가 시작된다고 가정했다. ' +
-    '잘못된 부착(같은 극)은 붙은 것으로 보아 MCC 를 만들지 않는다고 단순화했다. MCC 가 많이 쌓인 채로 마지막 키네토코어가 붙으면 문턱까지 내려가는 데 예제 13 의 4.6 min 보다 오래 걸린다. 아래 오른쪽 막대그래프는 여러 세포에서 ‘마지막 키네토코어가 붙은 시각’의 분포이고, 점선은 잘못된 부착이 없을 때의 이론 평균 τH_N 이다.',
+    '잘못된 부착(같은 극)은 붙은 것으로 보아 MCC 를 만들지 않는다고 단순화했다. 예제 13 은 붙지 않은 키네토코어 1개의 정상 상태(5 단위)에서 출발하지만, 여기서는 마지막 키네토코어가 붙는 순간에도 앞서 여러 키네토코어가 만든 MCC 가 수십~백 단위 남아 있어 마지막 포획 뒤 후기까지 평균 약 20 min 이 걸린다(MCC 는 5 단위 아래로 먼저 내려갈 수 없으므로 예제 13 의 4.6 min 이 하한이다). 아래 오른쪽 막대그래프는 여러 세포에서 ‘마지막 키네토코어가 붙은 시각’의 분포이고, 점선은 잘못된 부착이 없을 때의 이론 평균 τH_N 이다.',
   init: function (api) {
     var G = 1, TCORR = 1, TCLOCK = 6, SPEED = 2;
     var par = { N: 92, tau: 2, pw: 0, k: 0.2, th: 2, aur: true, sac: true };
@@ -125,6 +125,7 @@ Sims.register('mj-search-capture-checkpoint', {
       var ana = tNow >= trial.tA, prog = ana ? Math.min(1, (tNow - trial.tA) / 3) : 0;
       // 탐색하는 미세 소관(장식): 자라고 줄어든다
       if (!ana) {
+        ctx.save(); ctx.beginPath(); ctx.ellipse(cx, cy, rx, ry, 0, 0, 7); ctx.clip();   // 탐색 미세 소관이 세포 밖(아래 그래프)으로 나가지 않게
         ctx.strokeStyle = T.figGreen; ctx.lineWidth = 1; ctx.globalAlpha = 0.45;
         [[PL, 1], [PR, -1]].forEach(function (q, j) {
           for (var i = 0; i < 9; i++) {
@@ -132,7 +133,7 @@ Sims.register('mj-search-capture-checkpoint', {
             ctx.beginPath(); ctx.moveTo(q[0][0], q[0][1]); ctx.lineTo(q[0][0] + q[1] * L * Math.cos(ang), q[0][1] + L * Math.sin(ang)); ctx.stroke();
           }
         });
-        ctx.globalAlpha = 1;
+        ctx.globalAlpha = 1; ctx.restore();
       }
       var n = trial.N / 2, sc = Math.max(0.5, Math.min(1.4, 5 / Math.sqrt(n))) * (C.w < 540 ? 0.75 : 1);
       var bx = rx * 0.36, by = ry * 0.8;

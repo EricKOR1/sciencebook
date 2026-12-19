@@ -91,7 +91,8 @@ Sims.register('mj-myosin-ensemble', {
     function runProc(M, tEnd) {
       var guard = 0;
       while (S.t < tEnd && guard++ < 10000) {
-        if (M.st === 'off') { if (tEnd - S.t > 0) { S.t0 += tEnd - S.t; S.tt += tEnd - S.t; S.t = tEnd; } break; }
+        if (M.st === 'off') { if (S.fast) break;   // 빠른 통계: 놓친 뒤 남은 시간을 헛되이 흘리지 않고 곧 다시 붙인다
+          if (tEnd - S.t > 0) { S.t0 += tEnd - S.t; S.tt += tEnd - S.t; S.t = tEnd; } break; }
         if (M.next > tEnd) { S.tt += tEnd - S.t; S.t = tEnd; break; }
         S.tt += M.next - S.t; S.t = M.next;
         if (M.st === 'both') {
@@ -118,7 +119,7 @@ Sims.register('mj-myosin-ensemble', {
     function fastStats() {
       var tEnd = S.t + 2000 / P.k;
       if (P.mode === 'ens') runEns(S.E, tEnd, null);
-      else { while (S.t < tEnd) { runProc(S.M, tEnd); if (S.M.st === 'off') { S.M = newProc(); S.M.runs = S.runs || 0; S.M.runStart = S.x; schedProc(S.M); } } }
+      else { S.fast = true; while (S.t < tEnd) { runProc(S.M, tEnd); if (S.M.st === 'off') { var rn = S.M.runs, rs = S.M.runSum; S.M = newProc(); S.M.runs = rn; S.M.runSum = rs; S.M.runStart = S.x; schedProc(S.M); } } S.fast = false; }
       S.hist = [[S.t, S.x, P.mode === 'ens' ? S.E.n : 2]];
       draw();
     }
@@ -158,7 +159,7 @@ Sims.register('mj-myosin-ensemble', {
         ctx.fillStyle = T.figAmber;
         for (var X = top.x - sp + off; X < top.x + top.w; X += sp) if (X > top.x) ctx.fillRect(X, fy - 6, 2, 12);
         ctx.fillStyle = T.figInk; ctx.font = '600 12px ' + T.fontBody; ctx.textAlign = 'left';
-        ctx.fillText('가시 끝(+) 쪽', top.x + 4, top.y + 14); ctx.textAlign = 'right'; ctx.fillText('필라멘트가 미끄러지는 방향 → (뾰족 끝(−)이 앞)', top.x + top.w - 4, top.y + 14);
+        ctx.fillText('가시 끝(+) 쪽', top.x + 4, top.y + 14); ctx.textAlign = 'right'; ctx.fillText(narrow ? '미끄럼 → (−끝이 앞)' : '필라멘트가 미끄러지는 방향 → (뾰족 끝(−)이 앞)', top.x + top.w - 4, top.y + 14);
         // 머리
         var n = P.N, step = (top.w - 20) / n;
         for (var i = 0; i < n; i++) {

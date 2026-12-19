@@ -192,6 +192,7 @@
         ctx.globalAlpha = 1;
         ctx.strokeStyle = T.figRed; ctx.lineWidth = 1.6; ctx.setLineDash([5, 4]);
         ctx.beginPath(); ctx.arc(q.x + q.w / 2, q.y + q.h / 2, run.p.w * sc, 0, 7); ctx.stroke(); ctx.setLineDash([]);
+        ctx.fillStyle = T.figPaper; ctx.globalAlpha = 0.85; ctx.fillRect(q.x + 3, q.y + 3, 128, 34); ctx.globalAlpha = 1;
         ctx.fillStyle = T.figInk; ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'left'; ctx.textBaseline = 'top';
         ctx.fillText('한 변 ' + run.L.toFixed(1) + ' µm', q.x + 6, q.y + 6);
         ctx.fillStyle = T.figRed; ctx.fillText('표백 원 w = ' + run.p.w.toFixed(1) + ' µm', q.x + 6, q.y + 22);
@@ -220,9 +221,9 @@
           ctx.fillText('F∞ = ' + f.Finf.toFixed(2), r.x + r.w - 4, my(f.Finf) - 3);
           ctx.textAlign = 'left'; ctx.fillStyle = T.figRed; ctx.fillText('t½', mx(f.th) + 4, my(0) - 4);
         }
-        ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'left'; ctx.textBaseline = 'top';
-        ctx.fillStyle = T.figGreen; ctx.fillText('측정(원 안의 형광)', r.x + 8, r.y + r.h - 34);
-        ctx.fillStyle = T.figInk; ctx.fillText('점선: 맞춘 곡선', r.x + 8, r.y + r.h - 18);
+        ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'right'; ctx.textBaseline = 'top';
+        ctx.fillStyle = T.figGreen; ctx.fillText('측정(원 안의 형광)', r.x + r.w - 6, r.y + r.h - 34);
+        ctx.fillStyle = T.figInk; ctx.fillText('점선: 맞춘 곡선', r.x + r.w - 6, r.y + r.h - 18);
         // t½–w² 비교
         var c = Lw.cmp;
         axes(T, c, 'w² (µm²)', 't½ (s)');
@@ -240,7 +241,7 @@
           ctx.lineTo(cx_(9), cy_(sxy / sxx * 9)); ctx.stroke(); ctx.setLineDash([]); ctx.restore();
           comp.forEach(function (o) { ctx.fillStyle = T.figBlue; ctx.beginPath(); ctx.arc(cx_(o.w * o.w), cy_(o.th), 4.5, 0, 7); ctx.fill(); });
           ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left'; ctx.textBaseline = 'top';
-          ctx.fillText('점선: 원점을 지나는 맞춤 직선', c.x + 6, c.y + 2);
+          ctx.fillText('점선: t½ ∝ w² 맞춤', c.x + 6, c.y + 2);
         }
         // 읽기 값
         rT.set(run.step > NPRE ? fmt(Math.max(0, run.ts[run.ts.length - 1])) + ' s' : '표백 전');

@@ -4,11 +4,11 @@
 Sims.register('mj-receptor-recycling', {
   title: '수용체의 내포–재순환–분해 — 표면 수용체 수는 어떻게 정해지나',
   caption: '내재화 k_e, 재순환 k_r, 엔도솜에서 리소좀으로 가는 분율 f_deg(= k_d/(k_r + k_d)), 합성 속도 s 를 바꾸며 표면·엔도솜 수용체 수가 24 시간 동안 어떻게 새 정류 상태로 옮겨 가는지 보자. ' +
-    '곡선은 늘 처음 값(s 100 min⁻¹, k_e 0.17, k_r 0.10, k_d 0.002 min⁻¹)의 정류 상태에서 출발한다. f_deg 가 조금만 커져도(PCSK9) 수용체가 여러 번 재사용되는 동안 샘이 쌓여 표면 수용체가 크게 준다. ' +
+    '곡선은 늘 처음 값(s 60 개/min, k_e 0.17, k_r 0.10, k_d 0.002 min⁻¹)의 정류 상태에서 출발한다. f_deg 가 조금만 커져도(PCSK9) 수용체가 여러 번 재사용되는 동안 샘이 쌓여 표면 수용체가 크게 준다. ' +
     'LDL 흡수 속도는 k_e × R_s × 점유율로 셈하며 점유율은 0.5 로 두었다. 표면에서 바로 분해되는 길은 없다고 가정했으므로, 분해나 내재화가 0 이면 정류 상태가 없고 수용체가 계속 쌓인다.',
   init: function (api) {
-    var BASE = { s: 100, ke: 0.17, kr: 0.10, kd: 0.002 };
-    var st = { s: 100, ke: 0.17, kr: 0.10, f: 0.002 / 0.102 };
+    var BASE = { s: 60, ke: 0.17, kr: 0.10, kd: 0.002 };
+    var st = { s: 60, ke: 0.17, kr: 0.10, f: 0.002 / 0.102 };
     var TH = 1440, THETA = 0.5;
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.2 : 0.5; }, label: '표면·엔도솜 수용체 수의 시간 곡선과 세 구획 사이의 흐름' });
     var ctx = cv.ctx;
@@ -29,8 +29,8 @@ Sims.register('mj-receptor-recycling', {
       st.s = o.s; st.ke = o.ke; st.kr = o.kr; st.f = o.f;   // 슬라이더 눈금 반올림을 거치지 않은 정확한 값
       run();
     }
-    api.button('처음 값', function () { setAll({ s: 100, ke: 0.17, kr: 0.10, f: 0.002 / 0.102 }); }, { parent: g });
-    api.button('PCSK9 많음 (k_d 0.02)', function () { setAll({ s: 100, ke: 0.17, kr: 0.10, f: 0.02 / 0.12 }); }, { parent: g });
+    api.button('처음 값', function () { setAll({ s: 60, ke: 0.17, kr: 0.10, f: 0.002 / 0.102 }); }, { parent: g });
+    api.button('PCSK9 많음 (k_d 0.02)', function () { setAll({ s: st.s, ke: st.ke, kr: st.kr, f: st.kr > 0 ? 0.02 / (st.kr + 0.02) : 0 }); }, { parent: g });
     api.button('J.D. 돌연변이 (k_e → 0)', function () { setAll({ s: st.s, ke: 0, kr: st.kr, f: st.f }); }, { parent: g });
     api.button('PCSK9 차단 (f_deg → 0)', function () { setAll({ s: st.s, ke: st.ke, kr: st.kr, f: 0 }); }, { parent: g });
 
@@ -110,7 +110,8 @@ Sims.register('mj-receptor-recycling', {
         ctx.strokeStyle = T.figInk; ctx.lineWidth = w; ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2 - ux * 8, y2 - uy * 8); ctx.stroke();
         ctx.fillStyle = T.figInk; ctx.beginPath(); ctx.moveTo(x2, y2); ctx.lineTo(x2 - ux * 12 - uy * 6, y2 - uy * 12 + ux * 6); ctx.lineTo(x2 - ux * 12 + uy * 6, y2 - uy * 12 - ux * 6); ctx.fill();
         ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'center';
-        ctx.fillText(lab + ' ' + fmt(val), (x1 + x2) / 2 + px * 2.2, (y1 + y2) / 2 + py * 2.2 + 4);
+        var lo = off ? 3.4 : 0, qx = off ? px : -uy * 12, qy = off ? py : ux * 12; if (!off) lo = 3.4;
+        ctx.fillText(lab + ' ' + fmt(val), (x1 + x2) / 2 + qx * lo, (y1 + y2) / 2 + qy * lo + 4);
       }
       arrow(P[0], P[1], fl[0], 'k_eR_s', -12);
       arrow(P[1], P[0], fl[1], 'k_rR_i', -12);

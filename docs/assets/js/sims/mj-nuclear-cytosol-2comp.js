@@ -129,7 +129,7 @@ Sims.register('mj-nuclear-cytosol-2comp', {
       var Y = function (v) { return gB - v / ymax * (gB - gT); };
       ctx.strokeStyle = T.figLine; ctx.lineWidth = 1; ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody;
       ctx.textAlign = 'right';
-      for (var k = 0; k <= 4; k++) { var v = ymax * k / 4; ctx.beginPath(); ctx.moveTo(gL, Y(v)); ctx.lineTo(gR, Y(v)); ctx.stroke(); ctx.fillText(v.toFixed(ymax >= 10 ? 0 : 1), gL - 5, Y(v)); }
+      for (var k = 0; k <= 4; k++) { var v = ymax * k / 4; ctx.beginPath(); ctx.moveTo(gL, Y(v)); ctx.lineTo(gR, Y(v)); ctx.stroke(); ctx.fillText(Math.abs(v - Math.round(v)) < 1e-9 ? String(Math.round(v)) : v.toFixed(v < 1 ? 2 : 1), gL - 5, Y(v)); }
       ctx.textAlign = 'center';
       var tstep = 100;
       for (var tt = Math.ceil(t0 / tstep) * tstep; tt <= t1; tt += tstep) { ctx.beginPath(); ctx.moveTo(X(tt), gT); ctx.lineTo(X(tt), gB); ctx.stroke(); ctx.fillText(tt.toFixed(0), X(tt), gB + 12); }

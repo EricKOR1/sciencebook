@@ -144,7 +144,7 @@ Sims.register('mj-mt-dynamic-instability', {
         if (P.wall) { ctx.font = '11px ' + T.fontBody; ctx.fillStyle = T.figMuted; ctx.textAlign = 'right'; ctx.fillText('선: 벽이 없을 때의 이론', hs.x + hs.w - 6, hs.y + 14); }
       } else {
         ctx.font = '600 13px ' + T.fontBody; ctx.fillStyle = T.figRed; ctx.textAlign = 'center';
-        ctx.fillText('J ≥ 0: 무한 성장 — 정상 상태 분포 없음', hs.x + hs.w / 2, hs.y + 20);
+        ctx.fillText(P.wall ? 'J ≥ 0: 무한 성장 영역 — 벽에 쌓임' : 'J ≥ 0: 무한 성장 — 정상 상태 분포 없음', hs.x + hs.w / 2, hs.y + 20);
       }
       ctx.font = '11px ' + T.fontMono; ctx.fillStyle = T.figMuted; ctx.textAlign = 'center';
       for (var xt = 0; xt <= rg + 1e-9; xt += (rg > 40 ? 10 : 5)) ctx.fillText(String(xt), hs.x + xt / rg * hs.w, hs.y + hs.h + 13);
