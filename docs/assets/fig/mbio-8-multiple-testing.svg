@@ -764,17 +764,17 @@
   <line x1="96.0" y1="72.1" x2="690.0" y2="72.1" style="fill:none;stroke:var(--fig-amber);stroke-width:2.2;stroke-linecap:round"/>
   <line x1="96.0" y1="237.7" x2="690.0" y2="237.7" style="fill:none;stroke:var(--fig-violet);stroke-width:2.2;stroke-linecap:round;stroke-dasharray:7 4"/>
   <line x1="96.0" y1="237.7" x2="690.0" y2="72.1" style="fill:none;stroke:var(--fig-blue);stroke-width:2.4;stroke-linecap:round"/>
-  <rect x="404.0" y="236.0" width="280.0" height="88.0" rx="4" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1"/>
-  <line x1="416.0" y1="254.0" x2="448.0" y2="254.0" style="fill:none;stroke:var(--fig-amber);stroke-width:2.2;stroke-linecap:round"/>
-  <text x="456.0" y="259.0" text-anchor="start" style="font-size:14px;fill:var(--fig-ink)">보정 없음 p = 0.05</text>
-  <line x1="416.0" y1="276.0" x2="448.0" y2="276.0" style="fill:none;stroke:var(--fig-violet);stroke-width:2.2;stroke-linecap:round;stroke-dasharray:7 4"/>
-  <text x="456.0" y="281.0" text-anchor="start" style="font-size:14px;fill:var(--fig-ink)">본페로니 p = 0.05/m = 2.5×10⁻⁶</text>
-  <line x1="416.0" y1="298.0" x2="448.0" y2="298.0" style="fill:none;stroke:var(--fig-blue);stroke-width:2.4;stroke-linecap:round"/>
-  <text x="456.0" y="303.0" text-anchor="start" style="font-size:14px;fill:var(--fig-ink)">BH p = 0.05·i/m (m = 20000)</text>
-  <circle cx="426.0" cy="316.0" r="2.4" style="fill:var(--fig-red);stroke:none;stroke-width:1.4"/>
-  <text x="434.0" y="321.0" text-anchor="start" style="font-size:13px;fill:var(--fig-red)">참으로 달라진 300개</text>
-  <circle cx="572.0" cy="316.0" r="2.2" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4"/>
-  <text x="580.0" y="321.0" text-anchor="start" style="font-size:13px;fill:var(--fig-muted)">차이 없음</text>
+  <rect x="414.0" y="236.0" width="274.0" height="88.0" rx="4" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1"/>
+  <line x1="426.0" y1="254.0" x2="458.0" y2="254.0" style="fill:none;stroke:var(--fig-amber);stroke-width:2.2;stroke-linecap:round"/>
+  <text x="466.0" y="259.0" text-anchor="start" style="font-size:14px;fill:var(--fig-ink)">보정 없음 p = 0.05</text>
+  <line x1="426.0" y1="276.0" x2="458.0" y2="276.0" style="fill:none;stroke:var(--fig-violet);stroke-width:2.2;stroke-linecap:round;stroke-dasharray:7 4"/>
+  <text x="466.0" y="281.0" text-anchor="start" style="font-size:14px;fill:var(--fig-ink)">본페로니 p = 0.05/m = 2.5×10⁻⁶</text>
+  <line x1="426.0" y1="298.0" x2="458.0" y2="298.0" style="fill:none;stroke:var(--fig-blue);stroke-width:2.4;stroke-linecap:round"/>
+  <text x="466.0" y="303.0" text-anchor="start" style="font-size:13px;fill:var(--fig-ink)">BH(벤자미니–호흐베르크) 0.05·i/m</text>
+  <circle cx="436.0" cy="316.0" r="2.4" style="fill:var(--fig-red);stroke:none;stroke-width:1.4"/>
+  <text x="444.0" y="321.0" text-anchor="start" style="font-size:13px;fill:var(--fig-red)">참으로 달라진 300개</text>
+  <circle cx="582.0" cy="316.0" r="2.2" style="fill:var(--fig-muted);stroke:none;stroke-width:1.4"/>
+  <text x="590.0" y="321.0" text-anchor="start" style="font-size:13px;fill:var(--fig-muted)">차이 없음</text>
   <text x="88.0" y="400.0" text-anchor="start" style="font-size:14px;fill:var(--fig-ink);font-weight:600">유의 선언(순위 1 부터):</text>
   <text x="88.0" y="431.0" text-anchor="start" style="font-size:14px;fill:var(--fig-amber);font-weight:600">보정 없음</text>
   <line x1="166.0" y1="426.0" x2="517.6" y2="426.0" style="fill:none;stroke:var(--fig-amber);stroke-width:2.4;stroke-linecap:round"/>

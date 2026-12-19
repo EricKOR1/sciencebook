@@ -77,9 +77,9 @@
       api.button('다시(새 난수)', function () { st.seed++; if (st.sto) compute(); }, { parent: g1 });
       api.button('예제 14 값', function () { st.u0 = 0.01; st.v = 0.001; st.nh = 5; st.n0 = 1; st.tdef = 0; setSliders(); compute(); }, { primary: true, parent: g1 });
       function f3(x) { return x >= 0.01 ? x.toFixed(3) : x.toFixed(4); }
-      var sU = api.slider({ id: P + '-u0', label: '초기 전이율 u₀', min: 0.001, max: 0.05, step: 0.001, value: st.u0, format: function () { return f3(st.u0); }, onInput: function (v) { st.u0 = v; compute(); } });
-      var sV = api.slider({ id: P + '-v', label: '제거율 v', min: -4, max: -2, step: 0.01, value: Math.log10(st.v), format: function () { return f3(st.v); }, onInput: function (v) { st.v = Math.round(Math.pow(10, v) * 1e5) / 1e5; compute(); } });
-      var sH = api.slider({ id: P + '-nh', label: '방어 세기 n_h', min: Math.log10(0.5), max: Math.log10(50), step: 0.01, value: Math.log10(st.nh), format: function () { return st.nh < 10 ? st.nh.toFixed(1) : st.nh.toFixed(0); }, onInput: function (v) { var x = Math.pow(10, v); st.nh = x < 10 ? Math.round(x * 10) / 10 : Math.round(x); compute(); } });
+      var sU = api.slider({ id: P + '-u0', label: '초기 전이율 u₀', min: 0.001, max: 0.05, step: 0.001, value: st.u0, format: function (v) { return f3(v); }, onInput: function (v) { st.u0 = v; compute(); } });
+      var sV = api.slider({ id: P + '-v', label: '제거율 v', min: -4, max: -2, step: 0.01, value: Math.log10(st.v), format: function (v) { return f3(Math.round(Math.pow(10, v) * 1e5) / 1e5); }, onInput: function (v) { st.v = Math.round(Math.pow(10, v) * 1e5) / 1e5; compute(); } });
+      var sH = api.slider({ id: P + '-nh', label: '방어 세기 n_h', min: Math.log10(0.5), max: Math.log10(50), step: 0.01, value: Math.log10(st.nh), format: function (v) { var x = Math.pow(10, v); return x < 10 ? x.toFixed(1) : x.toFixed(0); }, onInput: function (v) { var x = Math.pow(10, v); st.nh = x < 10 ? Math.round(x * 10) / 10 : Math.round(x); compute(); } });
       var sN = api.slider({ id: P + '-n0', label: '초기 사본 수', min: 1, max: 10, step: 1, value: st.n0, format: function (v) { return v + ' 개'; }, onInput: function (v) { st.n0 = v; compute(); } });
       var sT = api.slider({ id: P + '-tdef', label: '방어 켜기 세대', min: 0, max: 10000, step: 100, value: 0, format: function (v) { return v > 0 ? v + ' 세대부터 n_h/5' : '끔'; }, onInput: function (v) { st.tdef = v; compute(); } });
       function setSliders() {
@@ -157,7 +157,7 @@
         ctx.strokeStyle = T.figBlue; ctx.lineWidth = 2.4; ctx.beginPath();
         R.curve.forEach(function (c, i) { var px = X(c[0]), py = Y(Math.max(c[1], logy ? 1 : 0)); if (i === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py); });
         ctx.stroke();
-        txt(T, '파랑: 식의 해' + (R.sto ? ' / 주황: 100 마리 평균' : ''), A.x + 8, A.y + A.h - 14, 'left', T.figMuted, 11);
+        txt(T, '파랑: 식의 해' + (R.sto ? ' / 주황: 100 마리 평균' : ''), A.x + A.w, A.y - 16, 'right', T.figMuted, 11);
         // 분포
         if (R.sto) {
           var a = R.sto.final, mx = 0; a.forEach(function (x) { if (x > mx) mx = x; });

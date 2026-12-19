@@ -132,8 +132,8 @@ Sims.register('mj-expression-noise-lab', {
       }
       stepPlot(1, mT + 4, mB, mMax, T.figRed); txt('mRNA', L + 6, mT + 14, T.figRed, 'left', true, 11);
       stepPlot(2, pT, pB, pMax, T.figBlue); txt('단백질', L + 6, pT + 12, T.figBlue, 'left', true, 11);
-      for (var t = 0; t <= 150; t += 30) txt(String(t), L + t / 150 * (R - L), pB + 13, T.figMuted, 'center', false, 11);
-      txt('시간 (min)', R, pB + 13, T.figInk, 'right', false, 11);
+      for (var t = 0; t < 150; t += 30) txt(String(t), L + t / 150 * (R - L), pB + 13, T.figMuted, 'center', false, 11);
+      txt('150 min', R, pB + 13, T.figInk, 'right', false, 11);
       // 히스토그램
       var r1 = stk ? { x: 0, y: tsH + 8, w: w, h: (h - tsH - 8) / 2 } : { x: 0, y: tsH + 8, w: w * 0.5, h: h - tsH - 8 };
       var r2 = stk ? { x: 0, y: tsH + 8 + r1.h, w: w, h: r1.h } : { x: w * 0.5, y: tsH + 8, w: w * 0.5, h: h - tsH - 8 };

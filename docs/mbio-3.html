@@ -10,7 +10,8 @@
 <link rel="stylesheet" href="assets/katex/katex.min.css">
 <link rel="stylesheet" href="assets/book.css">
 <script src="assets/js/book.js" defer></script>
-
+<script src="assets/js/sims/mj-fluctuation-test.js" defer></script>
+<script src="assets/js/sims/mj-transposon-copy-number.js" defer></script>
 </head>
 <body class="" data-lesson="mbio-3" data-title="DNA 손상·수선·재조합과 이동성 유전 인자" data-where="분자생물학">
 <header class="topbar">
@@ -792,7 +793,7 @@ c100.7 8.3 195.3 44 280 108 55.3 42 101.7 93 139 153l9 14c2.7-4 5.7-8.7 9-14
 <h4 id="다른-증거와-남은-물음">다른 증거와 남은 물음</h4>
 <p>레더버그(Joshua Lederberg) 부부의 <strong>복제 평판법</strong>(1952)은 같은 결론을 통계 없이 보였다. 선택하지 않은 평판의 집락 배치를 벨벳으로 여러 선택 평판에 그대로 찍으면, 저항성 집락이 <strong>모든 복사본의 같은 자리</strong>에 나타난다. 그 자리의 원래 집락을 선택 없이 키워도 저항성이었다. 선택은 이미 있던 변이를 고를 뿐이다.</p>
 <p>다만 &quot;돌연변이는 언제나 무작위이고 선택과 무관하다&quot;까지 말하는 것은 지나치다. 굶주림 같은 스트레스는 SOS 반응(⑥)과 오류가 잦은 중합 효소를 켜 <strong>돌연변이율 자체를 올릴</strong> 수 있다(스트레스 유도 돌연변이). 그래도 어느 유전자에 돌연변이가 생길지가 &#39;필요한 쪽&#39;으로 향한다는 증거는 없다. 바뀌는 것은 속도이지 방향이 아니다.</p>
-<!-- 시뮬레이션 요청: 요동 검정 모의실험. 조작 변수 — 돌연변이율 μ(10⁻¹⁰~10⁻⁷, 로그 슬라이더), 최종 세포 수 N_t(10⁶~10¹⁰), 배양 수(10~100), '유도 가설/돌연변이 가설' 전환. 돌연변이 가설에서는 세포 하나에서 2배씩 늘리며 분열마다 확률 μ 로 돌연변이를 만들고 그 자손을 끝까지 따라가 배양별 저항성 수를 센다(유도 가설은 마지막에 각 세포를 작은 확률로 저항성으로 바꿈). 보여 줄 것 — 배양별 집락 수 막대그래프(로그 가로축 선택 가능), 평균·분산·분산/평균, P₀ 과 m = −ln P₀, 추정 μ 와 참값 비교, '평균/N_t' 추정이 얼마나 빗나가는지. -->
+<figure class="sim" id="sim-mj-fluctuation-test" data-sim="mj-fluctuation-test"><noscript>이 애니메이션은 자바스크립트가 필요하다.</noscript></figure>
 
 <h4 id="바로-확인-2" class="quick-h"><span class="qc-badge">바로 확인</span><span class="qc-note">방금 읽은 내용, 바로 점검하기</span></h4>
 <ol>
@@ -3024,7 +3025,7 @@ c100.7 8.3 195.3 44 280 108 55.3 42 101.7 93 139 153l9 14c2.7-4 5.7-8.7 9-14
 (2) <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6887em;"></span><span class="mord"><span class="mord mathnormal">n</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6887em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mbin mtight">∗</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">5</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">0.01/0.001</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">1</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">45</span></span></span></span>.
 (3) <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6887em;"></span><span class="mord"><span class="mord mathnormal">n</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6887em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mbin mtight">∗</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">1</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">9</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">9</span></span></span></span>.</p>
 <p><strong>의미</strong> 초기 배가 시간이 77 세대라면 수백 세대 안에 사본이 수십 배로 는다. P 인자가 수십 년(초파리 수백 세대) 만에 퍼진 것과 같은 크기이다. 사본 1 개에서 시작해 수치로 풀면 사본 수가 평형의 절반에 이르는 데 약 1100 세대가 걸리는데, 사본이 늘수록 전이율이 떨어져 단순 지수 증가보다 훨씬 느려지기 때문이다.</p>
-<!-- 시뮬레이션 요청: 전이 인자 사본 수 모형. 조작 변수 — 초기 전이율 u₀(0.001~0.05), 제거율 v(0.0001~0.01), 방어 세기 n_h(0.5~50), 초기 사본 수(1~10), '방어 켜기' 세대(그 세대 이후 n_h 를 1/5 로 줄임). dn/dt = n[u₀/(1+n/n_h) − v] 를 수치로 풀어 사본 수–세대 곡선(로그 세로축 선택 가능)과 평형선 n* = n_h(u₀/v − 1)을 그린다. 확률 버전 체크 상자: 개체 100 마리 집단에서 사본마다 확률적으로 전이·제거하며 개체별 사본 수 분포 막대그래프를 함께 보여 준다. -->
+<figure class="sim" id="sim-mj-transposon-copy-number" data-sim="mj-transposon-copy-number"><noscript>이 애니메이션은 자바스크립트가 필요하다.</noscript></figure>
 
 <h4 id="바로-확인-14" class="quick-h"><span class="qc-badge">바로 확인</span><span class="qc-note">방금 읽은 내용, 바로 점검하기</span></h4>
 <ol>

@@ -113,9 +113,9 @@
         var B = bins(), nmax = 1;
         B.forEach(function (b) { if (b.n > nmax) nmax = b.n; });
         var ystep = nmax <= 10 ? 2 : nmax <= 25 ? 5 : nmax <= 50 ? 10 : 20;
-        var ytop = Math.ceil(nmax / ystep) * ystep;
+        var ytop = Math.ceil(nmax * 1.12 / ystep) * ystep;
         var Y = function (v) { return y1 - v / ytop * (y1 - y0); };
-        txt(T, (st.induced ? '유도 가설' : '돌연변이 가설') + ' — 배양 ' + st.C + ' 개, N_t = 2^' + st.G + ', μ = ' + fmtE(st.mu), x0, 16, 'left', T.figInk, 13, true);
+        txt(T, (st.induced ? '유도 가설' : '돌연변이 가설') + ' — 배양 ' + st.C + ' 개' + (narrow ? '' : ', N_t = 2^' + st.G + ', μ = ' + fmtE(st.mu)), narrow ? 8 : x0, 16, 'left', T.figInk, 13, true);
         txt(T, '배양 수', x0 - 6, y0 - 16, 'left', T.figMuted, 12);
         ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.2;
         ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x0, y1); ctx.lineTo(x1, y1); ctx.stroke();
