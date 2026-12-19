@@ -88,7 +88,7 @@
         if (wide) { R = { x: 6, y: 6, w: w * 0.42, h: h - 12 }; Gr = { x: w * 0.42 + 56, y: 28, w: w * 0.58 - 74, h: h - 70 }; }
         else { R = { x: 6, y: 6, w: w - 12, h: h * 0.42 }; Gr = { x: 48, y: h * 0.42 + 34, w: w - 64, h: h * 0.58 - 76 }; }
         // 고리 20 개(5 × 4)
-        var cw = R.w / 5, ch = R.h / 4, rr = Math.min(cw, ch) * 0.36, dot = Math.max(2.5, Math.min(rr * Math.sin(Math.PI / p.N) * 0.9, rr * 0.45));
+        var cw = R.w / 5, ch = R.h / 4, mm = Math.min(cw, ch), dot = Math.max(2.5, Math.min(mm * 0.09, mm * 0.42 * Math.sin(Math.PI / p.N))), rr = mm / 2 - dot - 6;
         for (var c = 0; c < 20; c++) {
           var cx = R.x + (c % 5 + 0.5) * cw, cy = R.y + (Math.floor(c / 5) + 0.5) * ch, full = m.cnt[c] === p.N;
           ctx.strokeStyle = full ? T.figBlue : T.figLine; ctx.lineWidth = full ? 3 : 1;
