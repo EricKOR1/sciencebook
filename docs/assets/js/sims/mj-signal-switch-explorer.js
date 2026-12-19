@@ -136,7 +136,7 @@ Sims.register('mj-signal-switch-explorer', {
       st.mode = m;
       bPf.setAttribute('aria-pressed', m === 'pf' ? 'true' : 'false');
       bGk.setAttribute('aria-pressed', m === 'gk' ? 'true' : 'false');
-      gP.hidden = m !== 'pf'; gG.hidden = m !== 'gk';
+      gP.style.display = m === 'pf' ? '' : 'none'; gG.style.display = m === 'gk' ? '' : 'none';
       pfRo.forEach(function (r) { r.span.hidden = m !== 'pf'; });
       gkRo.forEach(function (r) { r.span.hidden = m !== 'gk'; });
       if (m === 'gk') stopSweep();

@@ -10,7 +10,8 @@
 <link rel="stylesheet" href="assets/katex/katex.min.css">
 <link rel="stylesheet" href="assets/book.css">
 <script src="assets/js/book.js" defer></script>
-
+<script src="assets/js/sims/mj-signal-switch-explorer.js" defer></script>
+<script src="assets/js/sims/mj-feedback-adapt-oscillate.js" defer></script>
 </head>
 <body class="" data-lesson="cbio-7" data-title="세포 신호 전달" data-where="세포생물학">
 <header class="topbar">
@@ -2589,7 +2590,7 @@ M834 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
 </svg>
 </div><figcaption><b>그림 세포생물학 7-15 쌍안정 모형의 분기 도표와 이력</b> 가로축 자극 s(−0.15~0.15), 세로축 정류 상태 x(0~3). s = 0.4x − x²/(1 + x²)를 x 에 대해 그린 S자 곡선(k_f = 1, K = 1, δ = 0.4). 안정 가지(아래 x &lt; 0.22, 위 x &gt; 1.21)는 실선, 불안정 가지는 점선. 안장–마디 점 (0.042, 0.22)와 (−0.110, 1.21). s = 0 에서 고정점은 0, 0.5, 2.0. s 를 올리면 0.042 에서 위 가지로 뛰어오르고, 다시 s 를 0 으로 줄여도 위 가지에 머문다(꺼지는 문턱이 s &lt; 0 에 있어 생리적 범위 밖). </figcaption></figure>
 
-
+<figure class="sim" id="sim-mj-signal-switch-explorer" data-sim="mj-signal-switch-explorer"><noscript>이 애니메이션은 자바스크립트가 필요하다.</noscript></figure>
 
 <h4 id="어떻게-알아냈나-난모세포-성숙의-39-전부-아니면-전무-39">어떻게 알아냈나 — 난모세포 성숙의 &#39;전부 아니면 전무&#39;</h4>
 <p>단원 들어가기의 장면이다. 물음: 프로게스테론에 대한 개구리 난모세포의 성숙(MAPK 와 Cdk1 활성화)은 점진적인가, 스위치인가? 설계: 여러 농도의 프로게스테론을 준 난모세포 집단에서, 세포를 <strong>하나씩</strong> 따로 갈아 MAPK 의 인산화 분율을 재었다. 결과: 집단 평균은 농도에 따라 매끈하게 올랐지만, 개별 세포는 거의 0 % 이거나 거의 100 % 였다. 중간 농도에서는 두 무리로 갈린 <strong>쌍봉 분포</strong>가 나타났다. 또 한 번 성숙한 세포는 호르몬을 없애도 되돌아가지 않았다. 해석: MAPK 가 Mos(MAPKKK)의 합성과 안정화를 돕는 양성 되먹임이 쌍안정 스위치를 만든다. 단백질 합성 저해제로 Mos 의 새 합성(되먹임 고리)을 끊자 개별 세포의 반응도 점진적으로 바뀌고 기억이 사라졌다. 한계: 평균 측정만 했다면 스위치를 놓쳤을 것이다. <strong>단일 세포 측정</strong>이 쌍안정성을 보는 열쇠라는 교훈이 남았다. 같은 구조(Cdk1 의 양성·이중 부정 되먹임)가 세포 주기의 진입을 결정한다(세포생물학 「세포 주기와 세포 분열」).</p>
@@ -2728,7 +2729,7 @@ M834 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
 </tr>
 </tbody></table></div>
 <p>빠른 양성 되먹임에 느린 음성 되먹임을 겹친 <strong>이완 진동자</strong>는 진폭이 일정하고 주파수를 넓게 바꿀 수 있어 생체 시계에 흔하다. 세포 주기의 Cdk1 진동자가 그 예이다.</p>
-
+<figure class="sim" id="sim-mj-feedback-adapt-oscillate" data-sim="mj-feedback-adapt-oscillate"><noscript>이 애니메이션은 자바스크립트가 필요하다.</noscript></figure>
 
 <h4 id="교차-대화와-절연">교차 대화와 절연</h4>
 <p>경로들은 서로 이어져 있다. ERK 는 위쪽의 Sos 를 인산화해 자기 신호를 줄이고(음성 되먹임), S6K 는 IRS-1 을 끄며(⑥), PKA 는 세포에 따라 Raf 를 억제하거나 Rap 을 거쳐 ERK 를 켠다. 이렇게 경로가 서로 영향을 주는 것이 <strong>교차 대화</strong>(crosstalk)이다. 교차 대화는 여러 신호를 <strong>통합</strong>하는 수단(mTORC1 의 AND 문)이지만, 원치 않는 섞임이 되기도 한다.</p>

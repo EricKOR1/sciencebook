@@ -109,7 +109,7 @@ Sims.register('mj-feedback-adapt-oscillate', {
       st.mode = m;
       bAd.setAttribute('aria-pressed', m === 'ad' ? 'true' : 'false');
       bGw.setAttribute('aria-pressed', m === 'gw' ? 'true' : 'false');
-      gA.hidden = m !== 'ad'; gG.hidden = m !== 'gw';
+      gA.style.display = m === 'ad' ? '' : 'none'; gG.style.display = m === 'gw' ? '' : 'none';
       adRo.forEach(function (r) { r.span.hidden = m !== 'ad'; });
       gwRo.forEach(function (r) { r.span.hidden = m !== 'gw'; });
       recompute();

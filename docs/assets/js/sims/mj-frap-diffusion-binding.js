@@ -26,7 +26,7 @@
   function makeRun(p) {
     var rnd = mulberry(p.seed * 7919 + 17), spare = null;
     function gauss() { if (spare !== null) { var s = spare; spare = null; return s; } var u = 0, v = 0; while (u === 0) u = rnd(); v = rnd(); var r = Math.sqrt(-2 * Math.log(u)); spare = r * Math.sin(2 * Math.PI * v); return r * Math.cos(2 * Math.PI * v); }
-    var NP = p.np || 30000, L = 6 * p.w, w2 = p.w * p.w, cx = L / 2, cy = L / 2;
+    var NP = p.np || 40000, L = 6 * p.w, w2 = p.w * p.w, cx = L / 2, cy = L / 2;
     var tdiff = 0.224 * w2 / p.D, texp = p.bind ? Math.max(LN2 / p.koff, tdiff) : tdiff;
     var T = 10 * texp, dt = T / NPOST;
     var X = new Float32Array(NP), Y = new Float32Array(NP), bl = new Uint8Array(NP), im = new Uint8Array(NP);
@@ -138,22 +138,24 @@
       });
       function params() { return { D: st.D, w: st.w, fim: st.fim, bind: st.bind, koff: st.koff, acq: st.acq, seed: st.seed }; }
       function key() { return [st.D, st.fim, st.bind, st.koff, st.acq].join('|'); }
-      var tmr = null;
       function start() {
         st.seed++;
         if (key() !== compKey) comp = [];
         run = makeRun(params());
         if (api.reduced) { run.advance(1e6); draw(); return; }
-        clearTimeout(tmr);
         draw(); loop.play();
       }
+      var busy = false;
       function compare() {
-        var keep = st.w; comp = []; compKey = key();
-        [1, 2, 3].forEach(function (w, j) {
-          var p = params(); p.w = w; p.seed = 1000 + j + st.seed;
-          var r = makeRun(p); r.advance(1e6); comp.push({ w: w, th: r.fit.th });
-        });
-        st.w = keep; draw();
+        if (busy) return;
+        busy = true; comp = []; compKey = key(); draw();
+        var ws = [1, 2, 3], j = 0, base = st.seed;
+        (function next() {
+          if (j >= ws.length || compKey !== key()) { busy = false; draw(); return; }
+          var p = params(); p.w = ws[j]; p.seed = 1000 + j + base;
+          var r = makeRun(p); r.advance(1e6); comp.push({ w: ws[j], th: r.fit.th }); j++;
+          draw(); setTimeout(next, 30);
+        })();
       }
       function layout() {
         var w = cv.w, h = cv.h;
@@ -227,7 +229,7 @@
         var thmax = 0; comp.forEach(function (o) { thmax = Math.max(thmax, o.th); });
         if (!comp.length) {
           ctx.fillStyle = T.figMuted; ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-          ctx.fillText('‘w = 1·2·3 µm 비교’', c.x + c.w / 2, c.y + c.h / 2 - 9); ctx.fillText('를 눌러 보자', c.x + c.w / 2, c.y + c.h / 2 + 9);
+          if (busy) { ctx.fillText('계산 중…', c.x + c.w / 2, c.y + c.h / 2); } else { ctx.fillText('‘w = 1·2·3 µm 비교’', c.x + c.w / 2, c.y + c.h / 2 - 9); ctx.fillText('를 눌러 보자', c.x + c.w / 2, c.y + c.h / 2 + 9); }
         } else {
           var ym = thmax * 1.3, cx_ = function (v) { return c.x + v / 10 * c.w; }, cy_ = function (v) { return c.y + c.h - v / ym * c.h; };
           [0, 4, 9].forEach(function (v) { tick(T, cx_(v), c.y + c.h + 4, String(v), 'center', 'top'); });
