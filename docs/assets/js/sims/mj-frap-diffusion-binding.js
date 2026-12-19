@@ -97,7 +97,7 @@
 
   Sims.register('mj-frap-diffusion-binding', {
     title: 'FRAP 모의실험 — 표백한 원이 다시 차는 빠르기로 확산과 결합을 가리기',
-    caption: '초록 점은 형광 분자, 회색 점은 표백된 분자이다. t = 0 에 반지름 w 인 원 안의 분자를 70 % 표백하고, 원 안의 형광을 표백 전 값으로 나눠 회복 곡선(초록)을 그린다. 끝나면 곡선에 맞춘 선(점선)에서 F∞ 와 t½ 을 읽고 이동 분율과 D = 0.224w²/t½ 을 계산한다. ‘w = 1·2·3 µm 비교’를 누르면 같은 조건에서 반지름만 바꿔 t½–w² 그래프에 점을 찍는다. 확산 지배라면 점이 원점을 지나는 직선(t½ ∝ w²)에, 결합 지배라면 수평선(t½ ≈ ln2/k_off)에 놓인다. 단순화: 2차원 자유 확산, 순간·균일 원판 표백, 관찰 영역 밖은 표백되지 않은 분자의 무한 저장소(가장자리를 넘은 분자는 새 분자로 바뀜). 결합 모형에서는 모든 이동 가능 분자가 결합해 있다가 k_off 로 떨어져 평균 0.5 s 동안 D 로 확산한 거리만큼 옮겨 곧바로 다시 붙는다(자유 상태의 시간은 시계에 넣지 않음). 관찰 중 표백은 한 장 찍을 때마다 모든 형광 분자에 같은 확률로 일어난다. 이 값을 키우면 곡선이 끝에서 다시 내려가 이동 분율이 작게(심하면 0 으로) 나온다.',
+    caption: '초록 점은 형광 분자, 회색 점은 표백된 분자이다. t = 0 에 반지름 w 인 원 안의 분자를 70 % 표백하고, 원 안의 형광을 표백 전 값으로 나눠 회복 곡선(초록)을 그린다. 끝나면 곡선에 맞춘 선(점선)에서 F∞ 와 t½ 을 읽고 이동 분율과 D = 0.224w²/t½ 을 계산한다. ‘w = 1·2·3 µm 비교’를 누르면 같은 조건에서 반지름만 바꿔 t½–w² 그래프에 점을 찍는다. 확산 지배라면 점이 원점을 지나는 직선(t½ ∝ w²)에, 결합 지배라면 수평선(t½ ≈ ln2/k_off)에 놓인다. 단순화: 2차원 자유 확산, 순간·균일 원판 표백, 관찰 영역 밖은 표백되지 않은 분자의 무한 저장소(가장자리를 넘은 분자는 새 분자로 바뀜). 결합 모형에서는 모든 이동 가능 분자가 결합해 있다가 k_off 로 떨어져 평균 0.5 s 동안 D 로 확산한 거리만큼 옮겨 곧바로 다시 붙는다(자유 상태의 시간은 시계에 넣지 않음). 관찰 중 표백은 한 장 찍을 때마다 모든 형광 분자에 같은 확률로 일어난다. 분자 수가 유한해 같은 조건에서도 실행마다 t½ 이 10–20 % 달라진다. 관찰 중 표백 값을 키우면 곡선이 끝에서 다시 내려가 이동 분율이 작게(심하면 0 으로) 나온다.',
     init: function (api) {
       var P = 'mj-frap-diffusion-binding';
       var st = { D: 0.56, w: 1.5, fim: 0.2, bind: false, koff: 0.77, acq: 0, seed: 1 };
@@ -152,7 +152,7 @@
         var ws = [1, 2, 3], j = 0, base = st.seed;
         (function next() {
           if (j >= ws.length || compKey !== key()) { busy = false; draw(); return; }
-          var p = params(); p.w = ws[j]; p.seed = 1000 + j + base; p.np = 20000;
+          var p = params(); p.w = ws[j]; p.seed = 1000 + j + base;
           var r = makeRun(p); r.advance(1e6); comp.push({ w: ws[j], th: r.fit.th }); j++;
           draw(); setTimeout(next, 30);
         })();
@@ -236,10 +236,11 @@
           var ys = niceStep(ym / 3); for (var yv = 0; yv <= ym; yv += ys) tick(T, c.x - 5, cy_(yv), fmt(yv), 'right', 'middle');
           ctx.save(); ctx.beginPath(); ctx.rect(c.x, c.y, c.w, c.h); ctx.clip();
           ctx.strokeStyle = T.figMuted; ctx.lineWidth = 1.2; ctx.setLineDash([4, 4]); ctx.beginPath();
-          ctx.moveTo(cx_(0), cy_(0)); ctx.lineTo(cx_(9), cy_(comp[0].th * 9)); ctx.stroke(); ctx.setLineDash([]); ctx.restore();
+          ctx.moveTo(cx_(0), cy_(0)); var sxy = 0, sxx = 0; comp.forEach(function (o) { sxy += o.w * o.w * o.th; sxx += Math.pow(o.w, 4); });
+          ctx.lineTo(cx_(9), cy_(sxy / sxx * 9)); ctx.stroke(); ctx.setLineDash([]); ctx.restore();
           comp.forEach(function (o) { ctx.fillStyle = T.figBlue; ctx.beginPath(); ctx.arc(cx_(o.w * o.w), cy_(o.th), 4.5, 0, 7); ctx.fill(); });
           ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left'; ctx.textBaseline = 'top';
-          ctx.fillText('점선: w² 에 비례하면', c.x + 6, c.y + 2);
+          ctx.fillText('점선: 원점을 지나는 맞춤 직선', c.x + 6, c.y + 2);
         }
         // 읽기 값
         rT.set(run.step > NPRE ? fmt(Math.max(0, run.ts[run.ts.length - 1])) + ' s' : '표백 전');
