@@ -80,11 +80,12 @@
     caption: '격자 칸을 차지한 세포(진한 파랑 A, 연한 주황 B)가 이웃 칸을 하나씩 빼앗고 내주며 움직인다. 바꾸기는 에너지 변화 ΔH 에 대해 확률 min(1, e^(−ΔH/T))로 받아들이고, '
       + '접촉 에너지는 J = C − w(세포–세포), C/2(세포–배지)로 두어 본문 ②의 계면 장력 γ_A = w_AA/2, γ_AB = (w_AA + w_BB)/2 − w_AB 와 같게 했다. '
       + '네 단추로 섞임·완전 감싸기·부분 감싸기·분리를 차례로 보고, 부착 일 슬라이더를 움직여 위의 판정(본문의 표)이 바뀌는 경계를 찾아보자. 운동성 T 를 0 가까이 내리면 세포가 이웃을 바꾸지 못해 분류가 멈춘다(갇힘). '
-      + '겉질 장력 C 는 판정에는 들어가지 않고 세포 모양과 분류 속도를 바꾼다. 세포 넓이는 λ(a − A₀)² 로 묶었고, 2차원 격자 모형이라 경계에 요동이 남는다. 분리를 또렷하게 보이려고 w_AB 만 0 아래(−0.4)까지 내릴 수 있게 했다. 배치가 자리 잡기까지 1만~2만 MCS 가 걸리고, 분리에서는 두 덩어리가 점처럼 맞닿은 채 남기도 한다.',
+      + '겉질 장력 C 는 판정에는 들어가지 않고 세포 모양과 분류 속도를 바꾼다. 세포 넓이는 λ(a − A₀)² 로 묶었고, 2차원 격자 모형이라 경계에 요동이 남는다. w_AB = 0 은 갈라섬과 부분 감싸기의 경계(γ_AB = γ_A + γ_B)라 두 덩어리가 붙은 채 남기 쉬우므로, 분리를 또렷하게 보이려고 w_AB 만 0 아래(−0.4)까지 내릴 수 있게 했다. '
+      + '배치가 자리 잡기까지 1만~3만 MCS(보통 속도로 10~20초)가 걸리니 읽기 값의 MCS 수를 보며 기다리거나 \'2000 MCS\' 단추로 빨리 감자. 섞임에서는 A–B 경계가 오히려 처음보다 늘어나고, 분리에서는 두 덩어리가 점처럼 맞닿은 채 남기도 한다.',
     init: function (api) {
       var G = 64, NC = 60, A0 = 30, LAM = 1;
       var p = { wAA: 1.6, wBB: 0.6, wAB: 0.8, C: 4, T: 2 };
-      var st = { run: !api.reduced, rate: 800 };
+      var st = { run: !api.reduced, rate: 2000 };
       var m, J, hist = [], ab0 = 1;
       function rnd() { return Math.random(); }
       function reset() { m = makeModel(G, NC, A0, rnd); J = Jtable(p); hist = []; var q = measure(m); ab0 = Math.max(1, q.ab); hist.push([0, q.ab]); }
@@ -156,8 +157,9 @@
         // A–B 경계 길이 그래프
         ctx.strokeStyle = T.figInk; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(Gr.x, Gr.y); ctx.lineTo(Gr.x, Gr.y + Gr.h); ctx.lineTo(Gr.x + Gr.w, Gr.y + Gr.h); ctx.stroke();
         var tmax = Math.max(20000, hist.length ? hist[hist.length - 1][0] : 0);
-        var Y = function (v) { return Gr.y + Gr.h - Math.min(1.2, v / ab0) / 1.2 * Gr.h; };
-        [0, 0.5, 1].forEach(function (v) {
+        var ymx = 1.2; hist.forEach(function (q) { ymx = Math.max(ymx, q[1] / ab0 * 1.05); });
+        var Y = function (v) { return Gr.y + Gr.h - (v / ab0) / ymx * Gr.h; };
+        [0, 0.5, 1, 1.5, 2, 2.5].filter(function (v) { return v <= ymx; }).forEach(function (v) {
           ctx.strokeStyle = T.figLine; ctx.setLineDash([2, 3]); ctx.beginPath(); ctx.moveTo(Gr.x, Y(v * ab0)); ctx.lineTo(Gr.x + Gr.w, Y(v * ab0)); ctx.stroke(); ctx.setLineDash([]);
           txt(T, String(v), Gr.x - 6, Y(v * ab0) + 4, T.figMuted, 'right', 11);
         });

@@ -19,3 +19,9 @@
 - V cbio-1 a8bc58b45468674f2 · V cbio-2 aba59aae3209655f7 · V cbio-3 a77f5e95138531f64 · V cbio-4 ab42e9e9da28934ee · V cbio-6 a8553d97c7bdf74dc · V cbio-7 af3ec4da4ac3ee3d5 · V cbio-9 a8b39045989f2a691 · V cbio-10 aa07f34004cd2cf21
 - VR cbio-8 a160fb2f33d980345 · VR cbio-5 a9dbb78580b6a4e88 · R mbio-1 a6ff6df7fb53afd2d · R mbio-2 a5513431b5c8a91c3
 - V 끝난 것: cbio-5, cbio-8. W 끝난 것: mbio-1, mbio-2. mbio-3~8 W 는 아직 시작 전.
+## 2026-12-19 (2) 진행
+- VR 끝: cbio-2, 4, 5, 6, 8, 10. VR 진행: cbio-9 adf5b8c48b6e68557 · cbio-7 a6547fd51d19d36d7 · cbio-1 a07acecece442e70d · cbio-3 a5bd27cd561db865b (cbio-3 은 예제 10 (3) N35 당화 자리 모순을 고치라고 함)
+- V 진행: mbio-1 aa1889d6b195cfcfd · mbio-2 a947325ace00c204e
+- W 진행: mbio-3 ad649b3cd981ffa9f · mbio-4 a9d667ee105be3ebd · mbio-5 aa559430717c5c861 · mbio-6 a2c2cf28b95f69b5c
+- 고친 그림의 생성 스크립트는 vr-cbio-N 폴더에 있음(v- 폴더 것을 다시 돌리면 덮어씀).
+- 남은 사소한 것: cbio-10 클론 진화 시뮬 기본값이 문제 13 조건과 같음(그대로 둠).

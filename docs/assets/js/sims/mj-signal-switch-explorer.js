@@ -179,8 +179,13 @@ Sims.register('mj-signal-switch-explorer', {
       ctx.fillStyle = filled ? col : api.tokens().figPanel; ctx.fill();
       ctx.strokeStyle = col; ctx.lineWidth = 2; ctx.stroke();
     }
-    function legend(T, x, y, items) {
+    function legend(T, x, y, items, bg) {
       ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
+      if (bg) {
+        var wMax = 0; items.forEach(function (it) { wMax = Math.max(wMax, ctx.measureText(it[1]).width); });
+        ctx.save(); ctx.globalAlpha = 0.88; ctx.fillStyle = T.figPanel;
+        ctx.fillRect(x - 4, y - 9, wMax + 29, items.length * 15 + 3); ctx.restore();
+      }
       items.forEach(function (it, k) {
         ctx.strokeStyle = it[0]; ctx.lineWidth = 2.5; ctx.setLineDash(it[2] || []);
         ctx.beginPath(); ctx.moveTo(x, y + k * 15); ctx.lineTo(x + 16, y + k * 15); ctx.stroke(); ctx.setLineDash([]);
@@ -262,8 +267,8 @@ Sims.register('mj-signal-switch-explorer', {
       var v1 = [], v2 = [];
       for (var i = 0; i <= 300; i++) { var xx = i / 300; v1.push([xx, r * (1 - xx) / (J + 1 - xx)]); v2.push([xx, xx / (J + xx)]); }
       poly(P1, v2, T.figBlue, 2.4); poly(P1, v1, T.figRed, 2.6);
+      legend(T, P1.clip[0] + P1.clip[2] * 0.42, P1.clip[1] + P1.clip[3] - 27, [[T.figRed, 'v₁ = r(1−x)/(J+1−x)'], [T.figBlue, 'v₂ = x/(J+x)']], true);
       dot(P1, x, x / (J + x), T.figInk, true, 5);
-      legend(T, P1.clip[0] + P1.clip[2] * 0.42, P1.clip[1] + 12, [[T.figRed, 'v₁ = r(1−x)/(J+1−x)'], [T.figBlue, 'v₂ = x/(J+x)']]);
       // 오른쪽: r–x 곡선
       var lt = function (v) { return Math.log10(v); };
       var P2 = panel(T, B[1], [lt(0.05), lt(20)], [0, 1], [lt(0.1), 0, 1], [0, 0.1, 0.5, 0.9, 1], 'r = V₁/V₂ (로그)', '켜짐 분율 x', '② 자극에 대한 반응',
@@ -275,7 +280,7 @@ Sims.register('mj-signal-switch-explorer', {
       poly(P2, ref, T.figMuted, 1.8, [6, 4]); poly(P2, cur, T.figRed, 2.8);
       dot(P2, lt(r1), 0.1, T.figRed, false, 4); dot(P2, lt(r9), 0.9, T.figRed, false, 4);
       dot(P2, st.lr, x, T.figInk, true, 6);
-      legend(T, P2.clip[0] + 8, P2.clip[1] + 14, [[T.figRed, 'J = ' + fmtJ(J) + ' (n_H ' + nh.toPrecision(3) + ')'], [T.figMuted, 'J = 100 (n_H 1.0)', [6, 4]]]);
+      legend(T, P2.clip[0] + P2.clip[2] * 0.56, P2.clip[1] + P2.clip[3] - 27, [[T.figRed, 'J = ' + fmtJ(J) + ' (n_H ' + nh.toPrecision(3) + ')'], [T.figMuted, 'J = 100 (n_H 1.0)', [6, 4]]]);
     }
 
     api.onResize(draw);
