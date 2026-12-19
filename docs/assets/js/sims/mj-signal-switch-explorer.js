@@ -212,7 +212,7 @@ Sims.register('mj-signal-switch-explorer', {
       rFp.set(fps.length + '개 (안정 ' + ns + ', 불안정 ' + nu + ')');
       rX.set(st.x.toFixed(3));
       rS.set((sd.on ? mn(sd.on.s.toFixed(3)) : '없음') + ' / ' + (sd.off ? mn(sd.off.s.toFixed(3)) : '없음'));
-      rH.set(sd.on && sd.off ? (sd.off.s > 0 ? '있음(되돌릴 수 있음)' : '있음(s ≥ 0 에서 되돌릴 수 없음)') : '없음(단안정)');
+      rH.set(sd.on && sd.off ? (sd.off.s > 0 ? '있음(되돌릴 수 있음)' : '있음(s ≥ 0 에서 되돌릴 수 없음)') : sd.off && sd.off.s < 0 ? '없음(s ≥ 0 에서 단안정)' : '없음(단안정)');
       // ① 속도 균형
       var ymax = Math.max(st.d * X, Math.max(st.s, 0) + st.kf) * 1.05, ymin = Math.min(0, st.s) - 0.02 * ymax;
       var P1 = panel(T, B[0], [0, X], [ymin, ymax], ticks(0, X, 4), ticks(0, ymax, 4), '활성 X 의 양 x', '속도', '① 속도 균형');
