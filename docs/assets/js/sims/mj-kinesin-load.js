@@ -34,7 +34,7 @@ Sims.register('mj-kinesin-load', {
     // 화면 속도: 평균 순환이 화면에서 약 0.45초가 되도록 늦춘다
     function slow() { return cycleTime() / 0.45; }
 
-    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.9 : 0.78; }, label: '미세 소관 위를 걷는 키네신, 위치–시간 기록, 힘–속도 곡선과 걸음당 일' });
+    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 2.1 : 0.78; }, label: '미세 소관 위를 걷는 키네신, 위치–시간 기록, 힘–속도 곡선과 걸음당 일' });
     var ctx = cv.ctx;
     var rK = api.readout('k₁'), rV = api.readout('평균 속도(모형)'), rR = api.readout('뒷걸음 : 앞걸음'), rW = api.readout('걸음당 일 F·d');
     var atpSlider = api.slider({ id: 'mj-kinesin-load-atp', label: '[ATP]', min: 0, max: SAT, step: 0.05, value: P.la, format: function (v) { if (v >= SAT - 1e-9) return '포화'; var c = Math.pow(10, v); return c >= 1000 ? (c / 1000).toFixed(1) + ' mM' : c.toPrecision(2).replace(/\.0$/, '') + ' µM'; }, onInput: function (v) { P.la = v; changed(); } });
@@ -75,11 +75,11 @@ Sims.register('mj-kinesin-load', {
     function draw() {
       var T = api.tokens(), w = cv.w, h = cv.h, narrow = w < 560;
       ctx.clearRect(0, 0, w, h);
-      var top = { x: 0, y: 0, w: w, h: narrow ? h * 0.25 : h * 0.3 };
+      var top = { x: 0, y: 0, w: w, h: narrow ? h * 0.22 : h * 0.3 };
       var A, B, C;
       if (narrow) {
-        A = { x: 48, y: top.h + 24, w: w - 58, h: h * 0.2 };
-        B = { x: 48, y: A.y + A.h + 50, w: w - 58, h: h * 0.24 };
+        A = { x: 48, y: top.h + 24, w: w - 58, h: h * 0.16 };
+        B = { x: 48, y: A.y + A.h + 50, w: w - 58, h: h * 0.2 };
         C = { x: 10, y: B.y + B.h + 46, w: w - 20, h: h - (B.y + B.h + 46) - 6 };
       } else {
         var by = top.h + 24, bh = h - by - 34 - 110;

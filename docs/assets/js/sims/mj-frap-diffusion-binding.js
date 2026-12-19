@@ -20,13 +20,13 @@
 
   function mulberry(a) { return function () { a |= 0; a = a + 0x6D2B79F5 | 0; var t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
 
-  var NPOST = 300, NPRE = 24, DEPTH = 0.70, TAU_FREE = 0.05;
+  var NPOST = 300, NPRE = 24, DEPTH = 0.70, TAU_FREE = 0.5;
 
   // p: { D, w, fim, bind, koff, acq, seed }
   function makeRun(p) {
     var rnd = mulberry(p.seed * 7919 + 17), spare = null;
     function gauss() { if (spare !== null) { var s = spare; spare = null; return s; } var u = 0, v = 0; while (u === 0) u = rnd(); v = rnd(); var r = Math.sqrt(-2 * Math.log(u)); spare = r * Math.sin(2 * Math.PI * v); return r * Math.cos(2 * Math.PI * v); }
-    var NP = p.np || 14000, L = 6 * p.w, w2 = p.w * p.w, cx = L / 2, cy = L / 2;
+    var NP = p.np || 30000, L = 6 * p.w, w2 = p.w * p.w, cx = L / 2, cy = L / 2;
     var tdiff = 0.224 * w2 / p.D, texp = p.bind ? Math.max(LN2 / p.koff, tdiff) : tdiff;
     var T = 10 * texp, dt = T / NPOST;
     var X = new Float32Array(NP), Y = new Float32Array(NP), bl = new Uint8Array(NP), im = new Uint8Array(NP);
@@ -97,7 +97,7 @@
 
   Sims.register('mj-frap-diffusion-binding', {
     title: 'FRAP 모의실험 — 표백한 원이 다시 차는 빠르기로 확산과 결합을 가리기',
-    caption: '초록 점은 형광 분자, 회색 점은 표백된 분자이다. t = 0 에 반지름 w 인 원 안의 분자를 70 % 표백하고, 원 안의 형광을 표백 전 값으로 나눠 회복 곡선(초록)을 그린다. 끝나면 곡선에 맞춘 선(점선)에서 F∞ 와 t½ 을 읽고 이동 분율과 D = 0.224w²/t½ 을 계산한다. ‘w = 1·2·3 µm 비교’를 누르면 같은 조건에서 반지름만 바꿔 t½–w² 그래프에 점을 찍는다. 확산 지배라면 점이 원점을 지나는 직선(t½ ∝ w²)에, 결합 지배라면 수평선(t½ ≈ ln2/k_off)에 놓인다. 단순화: 2차원 자유 확산, 순간·균일 원판 표백, 관찰 영역 밖은 표백되지 않은 분자의 무한 저장소(가장자리를 넘은 분자는 새 분자로 바뀜). 결합 모형에서는 모든 이동 가능 분자가 결합해 있다가 k_off 로 떨어져 평균 0.05 s 동안 D 로 확산한 뒤 곧바로 다시 붙는다(자유 상태의 시간은 시계에 넣지 않음). 관찰 중 표백은 한 장 찍을 때마다 모든 형광 분자에 같은 확률로 일어난다.',
+    caption: '초록 점은 형광 분자, 회색 점은 표백된 분자이다. t = 0 에 반지름 w 인 원 안의 분자를 70 % 표백하고, 원 안의 형광을 표백 전 값으로 나눠 회복 곡선(초록)을 그린다. 끝나면 곡선에 맞춘 선(점선)에서 F∞ 와 t½ 을 읽고 이동 분율과 D = 0.224w²/t½ 을 계산한다. ‘w = 1·2·3 µm 비교’를 누르면 같은 조건에서 반지름만 바꿔 t½–w² 그래프에 점을 찍는다. 확산 지배라면 점이 원점을 지나는 직선(t½ ∝ w²)에, 결합 지배라면 수평선(t½ ≈ ln2/k_off)에 놓인다. 단순화: 2차원 자유 확산, 순간·균일 원판 표백, 관찰 영역 밖은 표백되지 않은 분자의 무한 저장소(가장자리를 넘은 분자는 새 분자로 바뀜). 결합 모형에서는 모든 이동 가능 분자가 결합해 있다가 k_off 로 떨어져 평균 0.5 s 동안 D 로 확산한 거리만큼 옮겨 곧바로 다시 붙는다(자유 상태의 시간은 시계에 넣지 않음). 관찰 중 표백은 한 장 찍을 때마다 모든 형광 분자에 같은 확률로 일어난다.',
     init: function (api) {
       var P = 'mj-frap-diffusion-binding';
       var st = { D: 0.56, w: 1.5, fim: 0.2, bind: false, koff: 0.77, acq: 0, seed: 1 };
