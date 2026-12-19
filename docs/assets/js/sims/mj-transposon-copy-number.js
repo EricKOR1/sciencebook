@@ -92,7 +92,7 @@
       function horizon() {
         var th = tHalf(st), T;
         if (th) T = th * 3; else T = st.u0 > st.v ? 3 * Math.log(2) / (st.u0 - st.v) * 10 : 3000;
-        if (st.tdef > 0) T = Math.max(T, st.tdef * 1.6);
+        if (st.tdef > 0) T = Math.max(T, st.tdef * 2);
         T = Math.min(30000, Math.max(500, T));
         var mag = Math.pow(10, Math.floor(Math.log10(T)));
         return Math.ceil(T / mag * 2) / 2 * mag;
@@ -111,7 +111,7 @@
         var narrow = w < 560, showH = !!R.sto;
         var A, Hb;
         if (!showH) A = { x: 56, y: 30, w: w - 72, h: h - 80 };
-        else if (narrow) { A = { x: 56, y: 30, w: w - 72, h: h * 0.52 - 50 }; Hb = { x: 56, y: h * 0.52 + 34, w: w - 72, h: h * 0.48 - 80 }; }
+        else if (narrow) { A = { x: 56, y: 30, w: w - 72, h: h * 0.52 - 50 }; Hb = { x: 56, y: h * 0.52 + 56, w: w - 72, h: h * 0.48 - 100 }; }
         else { A = { x: 56, y: 30, w: w * 0.62 - 72, h: h - 80 }; Hb = { x: w * 0.62 + 40, y: 30, w: w * 0.38 - 56, h: h - 80 }; }
         var ns = nstar(st, st.nh), ns2 = st.tdef > 0 ? nstar(st, st.nh / 5) : null;
         var ymax = 1;
@@ -135,18 +135,18 @@
           for (var v = 0; v <= ymax; v += ys) txt(T, String(Math.round(v)), A.x - 6, Y(v), 'right', T.figMuted, 11);
         }
         // 평형선
-        function hline(val, col, label, tFrom, tTo) {
+        function hline(val, col, label, tFrom, tTo, left) {
           if (!(val > 0)) return;
           ctx.strokeStyle = col; ctx.lineWidth = 1.4; ctx.setLineDash([6, 4]);
           ctx.beginPath(); ctx.moveTo(X(tFrom), Y(val)); ctx.lineTo(X(tTo), Y(val)); ctx.stroke(); ctx.setLineDash([]);
-          txt(T, label, X(tTo) - 4, Y(val) - 10, 'right', col, 12, true);
+          txt(T, label, left ? X(tFrom) + 6 : X(tTo) - 4, Y(val) + 12, left ? 'left' : 'right', col, 12, true);
         }
         if (ns2 !== null) {
-          hline(ns, T.figMuted, 'n* = ' + ns.toFixed(1), 0, st.tdef);
+          hline(ns, T.figMuted, 'n* = ' + ns.toFixed(1), 0, st.tdef, true);
           hline(ns2, T.figGreen, '방어 뒤 n* = ' + ns2.toFixed(1), st.tdef, R.T);
           ctx.strokeStyle = T.figGreen; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(X(st.tdef), A.y); ctx.lineTo(X(st.tdef), A.y + A.h); ctx.stroke();
-          txt(T, '방어 켬', X(st.tdef) + 4, A.y + 8, 'left', T.figGreen, 11, true);
-        } else hline(ns, T.figMuted, 'n* = ' + ns.toFixed(1), 0, R.T);
+          txt(T, '방어 켬', X(st.tdef) + 4, A.y + A.h - 10, 'left', T.figGreen, 11, true);
+        } else hline(ns, T.figMuted, 'n* = ' + ns.toFixed(1), 0, R.T, true);
         // 확률 버전 평균
         if (R.sto) {
           ctx.strokeStyle = T.figAmber; ctx.lineWidth = 1.4; ctx.beginPath();

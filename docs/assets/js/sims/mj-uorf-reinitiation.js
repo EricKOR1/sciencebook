@@ -8,7 +8,7 @@ Sims.register('mj-uorf-reinitiation', {
   init: function (api) {
     var L0 = 20;
     var st = { ltc: 0, a: 100, b: 200, r4: 0, run: !api.reduced };
-    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.45 : 0.62; }, label: 'mRNA 위를 훑는 40S 의 애니메이션, 평균 재획득 거리 λ 에 따른 주 ORF 분율 G 곡선, 평상시 대비 전체 번역과 주 ORF 번역 막대' });
+    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.65 : 0.62; }, label: 'mRNA 위를 훑는 40S 의 애니메이션, 평균 재획득 거리 λ 에 따른 주 ORF 분율 G 곡선, 평상시 대비 전체 번역과 주 ORF 번역 막대' });
     var ctx = cv.ctx;
     function lam(ltc) { return L0 / Math.pow(10, ltc === undefined ? st.ltc : ltc); }
     function G(l, a, b, r4) {
@@ -17,7 +17,7 @@ Sims.register('mj-uorf-reinitiation', {
       return pa * pb + (1 - pa) * r4 * pb;
     }
     function f2(v) { return v >= 100 ? v.toFixed(0) : v >= 10 ? v.toFixed(1) : v >= 0.1 ? v.toFixed(2) : v.toFixed(3); }
-    api.slider({ id: 'mj-uorf-reinitiation-tc', label: '삼중 복합체 [TC] (상대값)', min: Math.log10(0.02), max: 0, step: 0.005, value: st.ltc,
+    api.slider({ id: 'mj-uorf-reinitiation-tc', label: '삼중 복합체 [TC] (상대값)', min: Math.log10(0.02), max: 0, value: st.ltc,
       format: function (v) { var c = Math.pow(10, v); return c.toFixed(c < 0.1 ? 3 : 2) + '  (λ = ' + lam(v).toFixed(0) + ' nt)'; },
       onInput: function (v) { st.ltc = v; reset(); draw(); } });
     var sA = api.slider({ id: 'mj-uorf-reinitiation-a', label: 'uORF1 끝–uORF4 거리 a', min: 20, max: 400, step: 10, value: st.a, format: function (v) { return v + ' nt'; }, onInput: function (v) { st.a = v; reset(); draw(); } });
@@ -109,7 +109,7 @@ Sims.register('mj-uorf-reinitiation', {
       });
       if (!st.run && !dots.length) txt('‘재생’을 누르면 uORF1 을 끝낸 40S 가 훑기 시작한다', (x0 + x1) / 2, 18, T.figMuted, 'center', false, 12);
       // ── 아래: G(λ) 곡선과 막대
-      var py0 = th + 18, ph = narrow ? h * 0.38 : h - th - 54;
+      var py0 = th + 18, ph = narrow ? h * 0.3 : h - th - 54;
       var gx0 = 56, gx1 = narrow ? w - 16 : w * 0.64, gy0 = py0, gy1 = py0 + ph;
       var lmin = 10, lmax = 2000;
       var LX = function (v) { return gx0 + (gx1 - gx0) * (Math.log10(v) - 1) / (Math.log10(lmax) - 1); };
@@ -128,11 +128,11 @@ Sims.register('mj-uorf-reinitiation', {
       // 현재 점, 평상시 점
       ctx.fillStyle = T.figMuted; ctx.beginPath(); ctx.arc(LX(L0), GY(G0), 4, 0, 7); ctx.fill();
       ctx.fillStyle = T.figRed; ctx.beginPath(); ctx.arc(LX(l), GY(Gc), 6, 0, 7); ctx.fill();
-      txt('평상시', LX(L0) + 6, GY(G0) - 8, T.figMuted, 'left', false, 11);
-      txt('현재', LX(l) + 8, GY(Gc) - 8, T.figRed, 'left', true, 12);
+      if (Math.abs(LX(l) - LX(L0)) < 40 && Math.abs(GY(Gc) - GY(G0)) < 16) txt('현재 = 평상시', LX(l) + 9, GY(Gc) - 9, T.figRed, 'left', true, 12);
+      else { txt('평상시', LX(L0) + 6, GY(G0) + 16, T.figMuted, 'left', false, 11); txt('현재', LX(l) + 8, GY(Gc) - 8, T.figRed, 'left', true, 12); }
       // 막대(평상시 = 1, 로그)
       var bx0, bx1, by0, by1;
-      if (narrow) { bx0 = 70; bx1 = w - 20; by0 = gy1 + 48; by1 = h - 28; } else { bx0 = w * 0.72; bx1 = w - 16; by0 = gy0; by1 = gy1; }
+      if (narrow) { bx0 = 70; bx1 = w - 20; by0 = gy1 + 64; by1 = h - 28; } else { bx0 = w * 0.72; bx1 = w - 16; by0 = gy0; by1 = gy1; }
       var lo = -2, hi = 2;
       var BY = function (v) { v = Math.max(Math.pow(10, lo), Math.min(Math.pow(10, hi), v)); return by1 - (by1 - by0) * (Math.log10(v) - lo) / (hi - lo); };
       ctx.strokeStyle = T.figLine; ctx.strokeRect(bx0, by0, bx1 - bx0, by1 - by0);
@@ -146,7 +146,7 @@ Sims.register('mj-uorf-reinitiation', {
         txt(s[2], x + bw * 0.7, by1 + 15, T.figInk, 'center', true, 12);
         txt('×' + f2(s[0]), x + bw * 0.7, Math.min(y, BY(1)) - 5, s[1], 'center', true, 12);
       });
-      txt('평상시 = 1', bx1 - 3, BY(1) - 5, T.figInk, 'right', false, 11);
+      txt('평상시 = 1 (점선), 로그 눈금', bx0, by0 - 7, T.figInk, 'left', false, 11);
       // 읽기 값
       var pu4 = 1 - Math.exp(-a / l);
       rL.set(l.toFixed(0) + ' nt');

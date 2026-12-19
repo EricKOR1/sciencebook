@@ -48,7 +48,7 @@
       var rV = api.readout('분산/평균 ');
       var rP = api.readout('P₀ ');
       var rm = api.readout('m = −ln P₀ ');
-      var rMu = api.readout('μ̂ = m/N_t ');
+      var rMu = api.readout('추정 μ = m/N_t ');
       var rMean = api.readout('평균/N_t ');
       var g1 = api.group(), g2 = api.group();
       var bMut = api.button('돌연변이 가설', function () { st.induced = false; sync(); start(); }, { toggle: true, parent: g1 });
