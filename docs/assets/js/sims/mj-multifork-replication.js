@@ -56,7 +56,7 @@
       var P = 'mj-multifork-replication';
       var st = { tau: 35, C: 40, D: 20, xb: 0.4, pause: 0, age: 0, hist: false, async: false, seed: 3 };
       var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.55 : 0.56; }, label: '자라는 세포, 원점에서 종점까지 편 염색체의 분기점, 위치별 복사 수 그래프 또는 런아웃 히스토그램' });
-      var ctx = cv.ctx;
+      var ctx = cv.ctx, hCache = null;
       var rAge = api.readout('세포 나이 ');
       var rRatio = api.readout('원점/종점 비 2^(C/τ) ');
       var rInit = api.readout('개시 시각(세포 나이) ');
@@ -162,7 +162,9 @@
         txt(T, '집단의 위치별 복사 수', g.x + g.w / 2, g.y - 14, 'center', T.figMuted, 12);
       }
       function drawHist(T, g, p) {
-        var h = runout(p, st.async, st.seed), keys = Object.keys(h).map(Number);
+        var key = [p.tau, p.C, p.D, p.pause, st.async, st.seed].join(',');   // 나이만 바뀌는 재생 중에는 다시 계산하지 않는다
+        if (!hCache || hCache.key !== key) hCache = { key: key, h: runout(p, st.async, st.seed) };
+        var h = hCache.h, keys = Object.keys(h).map(Number);
         var kmax = Math.max(4, Math.max.apply(null, keys) + 1);
         axes(T, g, '세포당 염색체 수(런아웃 뒤)', '세포 비율');
         var X = function (k) { return g.x + (k - 0.5) / kmax * g.w; }, Y = function (v) { return g.y + g.h - v * g.h; };

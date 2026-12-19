@@ -39,3 +39,7 @@
 - V 진행: mbio-4 a3bb8850b95c4aadb
 - R 끝: mbio-6
 - V 진행: mbio-6 acaba2ec9e20c65ba
+- W 끝: mbio-3(마무리), mbio-7
+- VR 끝: mbio-1
+- R 끝: mbio-5. R 진행: mbio-3 ab084d3dfebace224 · mbio-7 ab2937b7f32470065
+- V 진행: mbio-5 aa5105256f587ac44
