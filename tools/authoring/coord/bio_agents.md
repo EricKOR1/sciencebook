@@ -43,3 +43,5 @@
 - VR 끝: mbio-1
 - R 끝: mbio-5. R 진행: mbio-3 ab084d3dfebace224 · mbio-7 ab2937b7f32470065
 - V 진행: mbio-5 aa5105256f587ac44
+- W 끝: mbio-8 (분자생물학 W 8개 모두 끝)
+- R 진행: mbio-8 ab5dafb86f352d5fa
