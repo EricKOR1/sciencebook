@@ -85,7 +85,7 @@
 
       function layout() {
         var w = cv.w, h = cv.h;
-        if (w < 560) return { cell: { x: 10, y: 8, w: w - 20, h: h * 0.2 }, tree: { x: 34, y: h * 0.24, w: w - 70, h: h * 0.33 }, gr: { x: 52, y: h * 0.62, w: w - 72, h: h * 0.3 } };
+        if (w < 560) return { cell: { x: 10, y: 8, w: w - 20, h: h * 0.2 }, tree: { x: 34, y: h * 0.24 + 24, w: w - 70, h: h * 0.33 - 24 }, gr: { x: 52, y: h * 0.62, w: w - 72, h: h * 0.3 } };
         var lw = w * 0.52;
         return { cell: { x: 10, y: 8, w: lw - 20, h: h * 0.3 }, tree: { x: 40, y: h * 0.38, w: lw - 80, h: h * 0.52 }, gr: { x: lw + 56, y: 26, w: w - lw - 76, h: h - 90 } };
       }
