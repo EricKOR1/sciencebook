@@ -3,14 +3,14 @@
   <desc id="d-mbio-6-small-rna-pathways">왼쪽 miRNA: 핵에서 Pol Ⅱ 가 만든 머리핀 처음 전사체(pri-miRNA, 5′ 캡과 3′ 폴리 A)를 드로샤–DGCR8 이 줄기 바닥에서 잘라 약 60~70 nt 의 pre-miRNA(3′ 끝 2 nt 돌출)를 만든다. 엑스포틴-5(Ran-GTP)가 핵공으로 내보내면 세포질의 다이서가 고리를 잘라 약 22 bp 이중 가닥을 만들고, Ago 에 실린 뒤 안내 가닥(빨강)만 남고 동행 가닥은 버려진다. 안내 가닥은 표적 3′ UTR 과 씨앗(2~8 번)으로만 짝지어 탈아데닐화·번역 억제를 일으킨다. 오른쪽 siRNA: 세포질의 긴 이중 가닥 RNA 를 다이서가 연속으로 잘라 21 nt 이중 가닥을 만들고, Ago2 에 안내 가닥이 실린다. 안내 가닥과 거의 완전히 짝지은 표적은 안내 가닥 10·11 번 맞은편에서 잘린다. 가로 두 줄은 핵막이다. 모식도.</desc>
   <text x="180.0" y="26.0" text-anchor="middle" style="font-size:16px;fill:var(--fig-red);font-weight:700">miRNA</text>
   <text x="540.0" y="26.0" text-anchor="middle" style="font-size:16px;fill:var(--fig-blue);font-weight:700">siRNA</text>
-  <line x1="360.0" y1="40.0" x2="360.0" y2="690.0" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-linecap:round;stroke-dasharray:4 4"/>
+  <line x1="360.0" y1="40.0" x2="360.0" y2="660.0" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-linecap:round;stroke-dasharray:4 4"/>
   <line x1="10.0" y1="232.0" x2="160.0" y2="232.0" style="fill:none;stroke:var(--fig-muted);stroke-width:2;stroke-linecap:round"/>
   <line x1="10.0" y1="240.0" x2="160.0" y2="240.0" style="fill:none;stroke:var(--fig-muted);stroke-width:2;stroke-linecap:round"/>
   <line x1="200.0" y1="232.0" x2="710.0" y2="232.0" style="fill:none;stroke:var(--fig-muted);stroke-width:2;stroke-linecap:round"/>
   <line x1="200.0" y1="240.0" x2="710.0" y2="240.0" style="fill:none;stroke:var(--fig-muted);stroke-width:2;stroke-linecap:round"/>
   <text x="14.0" y="220.0" text-anchor="start" style="font-size:14px;fill:var(--fig-muted);font-weight:700">핵</text>
   <text x="14.0" y="262.0" text-anchor="start" style="font-size:14px;fill:var(--fig-muted);font-weight:700">세포질</text>
-  <text x="180.0" y="252.0" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-muted)">핵공</text>
+  <text x="206.0" y="254.0" text-anchor="start" style="font-size:12.5px;fill:var(--fig-muted)">핵공</text>
   <text x="540.0" y="140.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-muted)">(핵 안 단계 없음)</text>
   <circle cx="40.0" cy="70.0" r="12.0" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.3"/>
   <text x="40.0" y="74.0" text-anchor="middle" style="font-size:10.5px;fill:var(--fig-ink)">m⁷G</text>
@@ -59,8 +59,7 @@
   <text x="180.0" y="184.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">pre-miRNA(약 60–70 nt, 3′ 끝 2 nt 돌출)</text>
   <line x1="180.0" y1="196.0" x2="180.0" y2="273.6" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6;stroke-linecap:round"/>
   <polygon points="180.0,280.0 176.7,272.7 183.3,272.7" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round"/>
-  <text x="190.0" y="214.0" text-anchor="start" style="font-size:13px;fill:var(--fig-teal)">엑스포틴-5</text>
-  <text x="190.0" y="296.0" text-anchor="start" style="font-size:12.5px;fill:var(--fig-teal)">(Ran-GTP)</text>
+  <text x="190.0" y="214.0" text-anchor="start" style="font-size:13px;fill:var(--fig-teal)">엑스포틴-5(Ran-GTP)</text>
   <text x="180.0" y="316.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">다이서가 고리를 자름 → 약 22 bp</text>
   <line x1="110.0" y1="330.0" x2="256.0" y2="330.0" style="fill:none;stroke:var(--fig-red);stroke-width:3;stroke-linecap:round"/>
   <line x1="104.0" y1="338.0" x2="250.0" y2="338.0" style="fill:none;stroke:var(--fig-muted);stroke-width:3;stroke-linecap:round"/>
@@ -93,10 +92,11 @@
   <line x1="110.0" y1="422.0" x2="250.0" y2="422.0" style="fill:none;stroke:var(--fig-red);stroke-width:3;stroke-linecap:round"/>
   <text x="180.0" y="412.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);font-weight:700">Ago</text>
   <line x1="270.0" y1="400.0" x2="330.0" y2="386.0" style="fill:none;stroke:var(--fig-muted);stroke-width:3;stroke-linecap:round;stroke-dasharray:5 4"/>
-  <text x="300.0" y="376.0" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-muted)">동행 가닥 버림</text>
-  <line x1="180.0" y1="450.0" x2="180.0" y2="469.6" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6;stroke-linecap:round"/>
-  <polygon points="180.0,476.0 176.7,468.7 183.3,468.7" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round"/>
-  <text x="180.0" y="492.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">표적 3′ UTR 과 씨앗 짝짓기</text>
+  <text x="318.0" y="424.0" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-muted)">동행 가닥</text>
+  <text x="318.0" y="440.0" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-muted)">버림</text>
+  <line x1="180.0" y1="446.0" x2="180.0" y2="457.6" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6;stroke-linecap:round"/>
+  <polygon points="180.0,464.0 176.7,456.7 183.3,456.7" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round"/>
+  <text x="180.0" y="480.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">표적 3′ UTR 과 씨앗 짝짓기</text>
   <line x1="100.0" y1="506.0" x2="268.0" y2="506.0" style="fill:none;stroke:var(--fig-red);stroke-width:3;stroke-linecap:round"/>
   <text x="94.0" y="511.0" text-anchor="end" style="font-size:12.5px;fill:var(--fig-red);font-weight:700">5′</text>
   <rect x="105.0" y="499.0" width="62.0" height="14.0" rx="0" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.2;opacity:0.800"/>
@@ -111,8 +111,8 @@
   <path d="M30,526 L164,526 Q196,540 228,532 L330,532" style="fill:none;stroke:var(--fig-blue);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round"/>
   <text x="24.0" y="531.0" text-anchor="end" style="font-size:12.5px;fill:var(--fig-blue);font-weight:700">3′</text>
   <text x="338.0" y="537.0" text-anchor="start" style="font-size:12.5px;fill:var(--fig-blue);font-weight:700">5′</text>
-  <text x="136.0" y="492.0" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-amber);font-weight:700">씨앗 2–8</text>
-  <text x="180.0" y="564.0" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-muted)">표적 mRNA(파랑)의 3′ UTR</text>
+  <text x="136.0" y="556.0" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-amber);font-weight:700">씨앗 2–8</text>
+  <text x="250.0" y="556.0" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-muted)">표적 3′ UTR(파랑)</text>
   <rect x="40.0" y="590.0" width="280.0" height="58.0" rx="8" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.2"/>
   <text x="180.0" y="612.0" text-anchor="middle" style="font-size:13.5px;fill:var(--fig-ink)">GW182 → CCR4–NOT·PAN2–PAN3</text>
   <text x="180.0" y="634.0" text-anchor="middle" style="font-size:13.5px;fill:var(--fig-ink);font-weight:700">탈아데닐화 → 탈캡, 번역 억제</text>
@@ -201,7 +201,7 @@
   <text x="545.0" y="440.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);font-weight:700">Ago2</text>
   <text x="467.0" y="455.0" text-anchor="end" style="font-size:12px;fill:var(--fig-blue);font-weight:700">5′</text>
   <line x1="640.0" y1="430.0" x2="690.0" y2="418.0" style="fill:none;stroke:var(--fig-muted);stroke-width:3;stroke-linecap:round;stroke-dasharray:5 4"/>
-  <text x="650.0" y="408.0" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-muted)">동행 가닥</text>
+  <text x="668.0" y="474.0" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-muted)">동행 가닥</text>
   <line x1="545.0" y1="478.0" x2="545.0" y2="491.6" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6;stroke-linecap:round"/>
   <polygon points="545.0,498.0 541.7,490.7 548.3,490.7" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round"/>
   <line x1="440.0" y1="520.0" x2="600.0" y2="520.0" style="fill:none;stroke:var(--fig-blue);stroke-width:3;stroke-linecap:round"/>
@@ -232,8 +232,8 @@
   <line x1="520.0" y1="532.0" x2="520.0" y2="552.0" style="fill:none;stroke:var(--fig-red);stroke-width:2.2;stroke-linecap:round"/>
   <text x="520.0" y="570.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-red)">안내 10·11 번 맞은편에서 절단</text>
   <text x="444.0" y="508.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-muted)">1</text>
-  <text x="516.0" y="508.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-muted)">10</text>
-  <text x="526.0" y="508.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-muted)">11</text>
+  <text x="517.0" y="508.0" text-anchor="end" style="font-size:12px;fill:var(--fig-muted)">10</text>
+  <text x="523.0" y="508.0" text-anchor="start" style="font-size:12px;fill:var(--fig-muted)">11</text>
   <rect x="400.0" y="590.0" width="290.0" height="58.0" rx="8" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.2"/>
   <text x="545.0" y="612.0" text-anchor="middle" style="font-size:13.5px;fill:var(--fig-ink)">거의 완전한 상보성</text>
   <text x="545.0" y="634.0" text-anchor="middle" style="font-size:13.5px;fill:var(--fig-ink);font-weight:700">Ago2 가 표적을 자른다 → 분해</text>

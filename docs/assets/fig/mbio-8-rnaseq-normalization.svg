@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" role="img" aria-labelledby="t-mbio-8-rnaseq-normalization d-mbio-8-rnaseq-normalization">
+  <title id="t-mbio-8-rnaseq-normalization">그림 분자생물학 8-6 RNA-seq 정규화의 두 단계 — 길이 보정과 깊이 보정(모식도)</title>
+  <desc id="d-mbio-8-rnaseq-normalization">위: 길이 2.0 kb 와 0.5 kb 인 두 유전자의 전사체가 같은 수만큼 있을 때 읽기는 같은 밀도로 깔리므로, 긴 유전자에서 읽기가 네 배 많다. 가운데: 같은 유전자라도 전체 읽기가 2000만 개인 시료보다 4000만 개인 시료에서 읽기 수가 두 배로 보인다. 아래: 읽기 수를 길이(kb)로 나누어 r_g 를 얻고(길이 보정), 그 시료의 r_g 합으로 나누어 10⁶ 을 곱하면 TPM 이 된다(깊이 보정).</desc>
+  <text x="20.0" y="30.0" text-anchor="start" style="font-size:15px;fill:var(--fig-ink);font-weight:700">① 길이가 다르면 — 분자 수가 같아도 읽기 수가 다르다</text>
+  <rect x="80.0" y="104.0" width="380.0" height="14.0" rx="3" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.4"/>
+  <text x="70.0" y="116.0" text-anchor="end" style="font-size:14px;fill:var(--fig-ink)">2.0 kb</text>
+  <rect x="91.2" y="94.0" width="20.0" height="5.0" rx="1.5" style="fill:var(--fig-violet);stroke:none;stroke-width:1.4"/>
+  <rect x="113.6" y="85.0" width="20.0" height="5.0" rx="1.5" style="fill:var(--fig-violet);stroke:none;stroke-width:1.4"/>
+  <rect x="135.9" y="94.0" width="20.0" height="5.0" rx="1.5" style="fill:var(--fig-violet);stroke:none;stroke-width:1.4"/>
+  <rect x="158.3" y="85.0" width="20.0" height="5.0" rx="1.5" style="fill:var(--fig-violet);stroke:none;stroke-width:1.4"/>
+  <rect x="180.7" y="94.0" width="20.0" height="5.0" rx="1.5" style="fill:var(--fig-violet);stroke:none;stroke-width:1.4"/>
+  <rect x="203.1" y="85.0" width="20.0" height="5.0" rx="1.5" style="fill:var(--fig-violet);stroke:none;stroke-width:1.4"/>
+  <rect x="225.4" y="94.0" width="20.0" height="5.0" rx="1.5" style="fill:var(--fig-violet);stroke:none;stroke-width:1.4"/>
+  <rect x="247.8" y="85.0" width="20.0" height="5.0" rx="1.5" style="fill:var(--fig-violet);stroke:none;stroke-width:1.4"/>
+  <rect x="270.2" y="94.0" width="20.0" height="5.0" rx="1.5" style="fill:var(--fig-violet);stroke:none;stroke-width:1.4"/>
+  <rect x="292.6" y="85.0" width="20.0" height="5.0" rx="1.5" style="fill:var(--fig-violet);stroke:none;stroke-width:1.4"/>
+  <rect x="314.9" y="94.0" width="20.0" height="5.0" rx="1.5" style="fill:var(--fig-violet);stroke:none;stroke-width:1.4"/>
+  <rect x="337.3" y="85.0" width="20.0" height="5.0" rx="1.5" style="fill:var(--fig-violet);stroke:none;stroke-width:1.4"/>
+  <rect x="359.7" y="94.0" width="20.0" height="5.0" rx="1.5" style="fill:var(--fig-violet);stroke:none;stroke-width:1.4"/>
+  <rect x="382.1" y="85.0" width="20.0" height="5.0" rx="1.5" style="fill:var(--fig-violet);stroke:none;stroke-width:1.4"/>
+  <rect x="404.4" y="94.0" width="20.0" height="5.0" rx="1.5" style="fill:var(--fig-violet);stroke:none;stroke-width:1.4"/>
+  <rect x="426.8" y="85.0" width="20.0" height="5.0" rx="1.5" style="fill:var(--fig-violet);stroke:none;stroke-width:1.4"/>
+  <text x="472.0" y="116.0" text-anchor="start" style="font-size:14px;fill:var(--fig-violet);font-weight:600">읽기 16개</text>
+  <rect x="80.0" y="160.0" width="95.0" height="14.0" rx="3" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.4"/>
+  <text x="70.0" y="172.0" text-anchor="end" style="font-size:14px;fill:var(--fig-ink)">0.5 kb</text>
+  <rect x="89.1" y="150.0" width="20.0" height="5.0" rx="1.5" style="fill:var(--fig-violet);stroke:none;stroke-width:1.4"/>
+  <rect x="107.4" y="141.0" width="20.0" height="5.0" rx="1.5" style="fill:var(--fig-violet);stroke:none;stroke-width:1.4"/>
+  <rect x="125.6" y="150.0" width="20.0" height="5.0" rx="1.5" style="fill:var(--fig-violet);stroke:none;stroke-width:1.4"/>
+  <rect x="143.9" y="141.0" width="20.0" height="5.0" rx="1.5" style="fill:var(--fig-violet);stroke:none;stroke-width:1.4"/>
+  <text x="187.0" y="172.0" text-anchor="start" style="font-size:14px;fill:var(--fig-violet);font-weight:600">읽기 4개</text>
+  <text x="640.0" y="98.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">전사체 분자 수</text>
+  <text x="640.0" y="116.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">두 유전자가 같다</text>
+  <path d="M640.0,124.0 Q680.0,140.0 644.5,156.0" style="fill:none;stroke:var(--fig-muted);stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round"/>
+  <polygon points="640.0,158.0 644.7,152.8 647.0,158.0" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1;stroke-linejoin:round"/>
+  <text x="470.0" y="186.0" text-anchor="start" style="font-size:14px;fill:var(--fig-red);font-weight:600">읽기 4배 = 길이 4배</text>
+  <text x="20.0" y="228.0" text-anchor="start" style="font-size:15px;fill:var(--fig-ink);font-weight:700">② 깊이가 다르면 — 같은 유전자의 읽기 수가 다르다</text>
+  <rect x="220.0" y="282.0" width="190.0" height="14.0" rx="3" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.4"/>
+  <text x="208.0" y="294.0" text-anchor="end" style="font-size:14px;fill:var(--fig-ink)">시료 1: 전체 2000만</text>
+  <rect x="234.2" y="272.0" width="18.0" height="5.0" rx="1.5" style="fill:var(--fig-violet);stroke:none;stroke-width:1.4"/>
+  <rect x="262.5" y="264.0" width="18.0" height="5.0" rx="1.5" style="fill:var(--fig-violet);stroke:none;stroke-width:1.4"/>
+  <rect x="290.8" y="272.0" width="18.0" height="5.0" rx="1.5" style="fill:var(--fig-violet);stroke:none;stroke-width:1.4"/>
+  <rect x="319.2" y="264.0" width="18.0" height="5.0" rx="1.5" style="fill:var(--fig-violet);stroke:none;stroke-width:1.4"/>
+  <rect x="347.5" y="272.0" width="18.0" height="5.0" rx="1.5" style="fill:var(--fig-violet);stroke:none;stroke-width:1.4"/>
+  <rect x="375.8" y="264.0" width="18.0" height="5.0" rx="1.5" style="fill:var(--fig-violet);stroke:none;stroke-width:1.4"/>
+  <text x="422.0" y="294.0" text-anchor="start" style="font-size:14px;fill:var(--fig-violet);font-weight:600">읽기 ×1</text>
+  <rect x="220.0" y="330.0" width="190.0" height="14.0" rx="3" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.4"/>
+  <text x="208.0" y="342.0" text-anchor="end" style="font-size:14px;fill:var(--fig-ink)">시료 2: 전체 4000만</text>
+  <rect x="227.1" y="320.0" width="18.0" height="5.0" rx="1.5" style="fill:var(--fig-violet);stroke:none;stroke-width:1.4"/>
+  <rect x="241.2" y="312.0" width="18.0" height="5.0" rx="1.5" style="fill:var(--fig-violet);stroke:none;stroke-width:1.4"/>
+  <rect x="255.4" y="320.0" width="18.0" height="5.0" rx="1.5" style="fill:var(--fig-violet);stroke:none;stroke-width:1.4"/>
+  <rect x="269.6" y="312.0" width="18.0" height="5.0" rx="1.5" style="fill:var(--fig-violet);stroke:none;stroke-width:1.4"/>
+  <rect x="283.8" y="320.0" width="18.0" height="5.0" rx="1.5" style="fill:var(--fig-violet);stroke:none;stroke-width:1.4"/>
+  <rect x="297.9" y="312.0" width="18.0" height="5.0" rx="1.5" style="fill:var(--fig-violet);stroke:none;stroke-width:1.4"/>
+  <rect x="312.1" y="320.0" width="18.0" height="5.0" rx="1.5" style="fill:var(--fig-violet);stroke:none;stroke-width:1.4"/>
+  <rect x="326.2" y="312.0" width="18.0" height="5.0" rx="1.5" style="fill:var(--fig-violet);stroke:none;stroke-width:1.4"/>
+  <rect x="340.4" y="320.0" width="18.0" height="5.0" rx="1.5" style="fill:var(--fig-violet);stroke:none;stroke-width:1.4"/>
+  <rect x="354.6" y="312.0" width="18.0" height="5.0" rx="1.5" style="fill:var(--fig-violet);stroke:none;stroke-width:1.4"/>
+  <rect x="368.8" y="320.0" width="18.0" height="5.0" rx="1.5" style="fill:var(--fig-violet);stroke:none;stroke-width:1.4"/>
+  <rect x="382.9" y="312.0" width="18.0" height="5.0" rx="1.5" style="fill:var(--fig-violet);stroke:none;stroke-width:1.4"/>
+  <text x="422.0" y="342.0" text-anchor="start" style="font-size:14px;fill:var(--fig-violet);font-weight:600">읽기 ×2</text>
+  <text x="20.0" y="392.0" text-anchor="start" style="font-size:15px;fill:var(--fig-ink);font-weight:700">③ 두 번 나누기</text>
+  <rect x="30.0" y="430.0" width="150.0" height="46.0" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.4"/>
+  <rect x="270.0" y="430.0" width="200.0" height="46.0" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.4"/>
+  <rect x="540.0" y="430.0" width="150.0" height="46.0" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.4"/>
+  <text x="105.0" y="459.0" text-anchor="middle" style="font-size:15px;fill:var(--fig-ink);font-weight:600">읽기 수</text>
+  <text x="370.0" y="459.0" text-anchor="middle" style="font-size:15px;fill:var(--fig-ink)"><tspan>r</tspan><tspan style="font-size:11.25px">g</tspan><tspan> = 읽기 수 / 길이(kb)</tspan></text>
+  <text x="615.0" y="459.0" text-anchor="middle" style="font-size:15px;fill:var(--fig-ink);font-weight:600">TPM</text>
+  <line x1="184.0" y1="453.0" x2="258.8" y2="453.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2;stroke-linecap:round"/>
+  <polygon points="266.0,453.0 257.8,456.7 257.8,449.3" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round"/>
+  <line x1="474.0" y1="453.0" x2="528.8" y2="453.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2;stroke-linecap:round"/>
+  <polygon points="536.0,453.0 527.8,456.7 527.8,449.3" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round"/>
+  <text x="225.0" y="420.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-blue);font-weight:600">÷ 길이</text>
+  <text x="225.0" y="496.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-blue);font-weight:700">길이 보정</text>
+  <text x="505.0" y="420.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-green)"><tspan>÷ Σr</tspan><tspan style="font-size:10.5px">j</tspan><tspan> × 10⁶</tspan></text>
+  <text x="505.0" y="496.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-green);font-weight:700">깊이 보정</text>
+  <text x="360.0" y="536.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-muted)">TPM 은 시료마다 합이 10⁶ 이 되어 시료끼리 견주기 좋다</text>
+</svg>
