@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="t-cbio-1-frap-curve d-cbio-1-frap-curve">
   <title id="t-cbio-1-frap-curve">그림 세포생물학 1-11 FRAP 회복 곡선과 읽는 값(모식)</title>
-  <desc id="d-cbio-1-frap-curve">표백 전 정규화 형광 1.00 이 t = 0 에서 0.30 으로 떨어진 뒤 F(t) = 0.86 − 0.56·exp(−0.77t) 로 회복해 0.86 에 머문다. Fᵢ, F₀, F∞, 반회복 시간 t½(0.9 s), 회복된 몫(F∞ − F₀)과 회복되지 않은 몫(Fᵢ − F∞)을 표시했다. 위쪽은 표백 전, 표백 직후, 회복 뒤의 세포핵 모식이다.</desc>
+  <desc id="d-cbio-1-frap-curve">표백 전 정규화 형광 1.00 이 t = 0 에서 0.30 으로 떨어진 뒤 F(t) = 0.86 − 0.56·2^(−t/0.9) 로 회복해 0.86 에 머문다. Fᵢ, F₀, F∞, 반회복 시간 t½(0.9 s), 회복된 몫(F∞ − F₀)과 회복되지 않은 몫(Fᵢ − F∞)을 표시했다. 위쪽은 표백 전, 표백 직후, 회복 뒤의 세포핵 모식이다.</desc>
   <line x1="86.0" y1="372.0" x2="700.0" y2="372.0" style="stroke:var(--fig-ink);stroke-width:1.4;fill:none"/>
   <line x1="86.0" y1="372.0" x2="86.0" y2="150.0" style="stroke:var(--fig-ink);stroke-width:1.4;fill:none"/>
   <line x1="166.1" y1="372.0" x2="166.1" y2="377.0" style="stroke:var(--fig-ink);stroke-width:1.2;fill:none"/>
