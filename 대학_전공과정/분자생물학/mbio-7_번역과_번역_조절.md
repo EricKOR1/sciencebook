@@ -1118,7 +1118,8 @@ def tasep(L=300, ell=10, alpha=0.1, k=5.0, slow=(150,160), kslow=0.5, T=4000.0, 
             elif i == 0 or pos[i - 1] - p > ell: ev.append(("hop", i, rate[p]))
         R = sum(e[2] for e in ev); dt = rng.exponential(1 / R)
         occ += len(pos) * dt; t += dt
-        e = ev[np.searchsorted(np.cumsum([x[2] for x in ev]), rng.uniform(0, R))]
+        j = np.searchsorted(np.cumsum([x[2] for x in ev]), rng.uniform(0, R))
+        e = ev[min(j, len(ev) - 1)]
         if e[0] == "init": pos.append(1)
         elif e[0] == "term": pos.pop(e[1]); done += 1
         else: pos[e[1]] += 1
@@ -1129,7 +1130,7 @@ for a in (0.05, 0.1, 0.3, 1.0):
 ```
 
 **과정**
-1. 기본값(느린 코돈 10 개가 0.5 /s)에서 개시 속도 `alpha` 를 바꾸며 흐름과 평균 리보솜 수를 기록한다(참고: 0.05 에서 약 0.04 /s·4 개, 0.1 이상에서 약 0.05 /s·15~17 개).
+1. 기본값(느린 코돈 10 개가 0.5 /s)에서 개시 속도 `alpha` 를 바꾸며 흐름과 평균 리보솜 수를 기록한다(참고: 0.05 에서 약 0.04 /s·4~7 개로 씨앗값에 따라 흔들리고, 0.1 이상에서는 약 0.05 /s·15~17 개).
 2. `kslow=5.0` 으로 병목을 없애고 같은 실험을 되풀이한다.
 3. 리보솜 수를 mRNA 길이로 나눈 밀도를 'TE' 로 보고, 흐름과 함께 그래프로 그린다.
 
