@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 390" role="img" aria-labelledby="t-mbio-7-hopfield-states d-mbio-7-hopfield-states">
+  <title id="t-mbio-7-hopfield-states">그림 분자생물학 7-9 홉필드 모형의 상태와 속도 상수</title>
+  <desc id="d-mbio-7-hopfield-states">리보솜 R 과 삼중 복합체 T 가 결합해 코돈과 짝지은 C 가 되고(k_on, 되돌아가는 k_off), GTP 가수 분해(k_h, 굵은 화살표)로 되돌릴 수 없는 C* 가 된다. C* 는 펩타이드 결합으로 가거나(k_a) 떨어져 버려진다(k_r). 위는 올바른 짝(c), 아래는 틀린 짝(w)이다. 두 짝은 k_on·k_h·k_a 가 같고, 틀린 짝은 떨어지는 두 속도 상수만 1/f₀ 배 크다(굵은 이탈 화살표). 화살표 굵기는 크기를 대략 나타낸다.</desc>
+  <text x="20.0" y="52.0" text-anchor="start" style="font-size:15px;fill:var(--fig-green);font-weight:700">올바른 짝 (c)</text>
+  <rect x="20.0" y="88.0" width="92.0" height="44.0" rx="8" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.4"/>
+  <text x="66.0" y="116.0" text-anchor="middle" style="font-size:15px;fill:var(--fig-ink);font-weight:700">R + T</text>
+  <rect x="210.0" y="88.0" width="70.0" height="44.0" rx="8" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.6"/>
+  <text x="245.0" y="116.0" text-anchor="middle" style="font-size:16px;fill:var(--fig-ink);font-weight:700">C</text>
+  <text x="245.0" y="150.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-muted)">코돈과 짝</text>
+  <rect x="420.0" y="88.0" width="70.0" height="44.0" rx="8" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.6"/>
+  <text x="455.0" y="116.0" text-anchor="middle" style="font-size:16px;fill:var(--fig-ink);font-weight:700">C*</text>
+  <rect x="590.0" y="88.0" width="118.0" height="44.0" rx="8" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.4"/>
+  <text x="649.0" y="116.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:700">펩타이드 결합</text>
+  <line x1="114.0" y1="102.0" x2="199.6" y2="102.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6;stroke-linecap:round"/>
+  <polygon points="206.0,102.0 198.7,105.3 198.7,98.7" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round"/>
+  <text x="160.0" y="94.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink)"><tspan style="font-style:italic">k</tspan><tspan style="font-size:10.08px" dy="3.9">on</tspan></text>
+  <line x1="206.0" y1="119.0" x2="122.4" y2="119.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6;stroke-linecap:round"/>
+  <polygon points="116.0,119.0 123.3,115.7 123.3,122.3" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round"/>
+  <text x="160.0" y="144.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink)"><tspan style="font-style:italic">k</tspan><tspan style="font-size:10.08px" dy="3.9">off</tspan><tspan style="font-size:10.08px" dy="-9.2">c</tspan></text>
+  <line x1="282.0" y1="110.0" x2="407.2" y2="110.0" style="fill:none;stroke:var(--fig-ink);stroke-width:4.5;stroke-linecap:round"/>
+  <polygon points="416.0,110.0 406.0,114.5 406.0,105.5" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round"/>
+  <text x="349.0" y="98.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink)"><tspan style="font-style:italic">k</tspan><tspan style="font-size:10.08px" dy="3.9">h</tspan></text>
+  <text x="349.0" y="132.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-ink)">GTP → GDP + Pᵢ</text>
+  <text x="349.0" y="148.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-red);font-weight:700">비가역</text>
+  <line x1="492.0" y1="110.0" x2="579.6" y2="110.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.8;stroke-linecap:round"/>
+  <polygon points="586.0,110.0 578.7,113.3 578.7,106.7" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round"/>
+  <text x="539.0" y="100.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink)"><tspan style="font-style:italic">k</tspan><tspan style="font-size:10.08px" dy="3.9">a</tspan></text>
+  <line x1="455.0" y1="134.0" x2="455.0" y2="165.6" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6;stroke-linecap:round"/>
+  <polygon points="455.0,172.0 451.7,164.7 458.3,164.7" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round"/>
+  <text x="463.0" y="158.0" text-anchor="start" style="font-size:14px;fill:var(--fig-ink)"><tspan style="font-style:italic">k</tspan><tspan style="font-size:10.08px" dy="3.9">r</tspan><tspan style="font-size:10.08px" dy="-9.2">c</tspan></text>
+  <text x="455.0" y="190.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">버림</text>
+  <text x="20.0" y="227.0" text-anchor="start" style="font-size:15px;fill:var(--fig-red);font-weight:700">틀린 짝 (w)</text>
+  <rect x="20.0" y="263.0" width="92.0" height="44.0" rx="8" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.4"/>
+  <text x="66.0" y="291.0" text-anchor="middle" style="font-size:15px;fill:var(--fig-ink);font-weight:700">R + T</text>
+  <rect x="210.0" y="263.0" width="70.0" height="44.0" rx="8" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.6"/>
+  <text x="245.0" y="291.0" text-anchor="middle" style="font-size:16px;fill:var(--fig-ink);font-weight:700">C</text>
+  <text x="245.0" y="325.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-muted)">코돈과 짝</text>
+  <rect x="420.0" y="263.0" width="70.0" height="44.0" rx="8" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.6"/>
+  <text x="455.0" y="291.0" text-anchor="middle" style="font-size:16px;fill:var(--fig-ink);font-weight:700">C*</text>
+  <rect x="590.0" y="263.0" width="118.0" height="44.0" rx="8" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.4"/>
+  <text x="649.0" y="291.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:700">펩타이드 결합</text>
+  <line x1="114.0" y1="277.0" x2="199.6" y2="277.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6;stroke-linecap:round"/>
+  <polygon points="206.0,277.0 198.7,280.3 198.7,273.7" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round"/>
+  <text x="160.0" y="269.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink)"><tspan style="font-style:italic">k</tspan><tspan style="font-size:10.08px" dy="3.9">on</tspan></text>
+  <line x1="206.0" y1="294.0" x2="123.2" y2="294.0" style="fill:none;stroke:var(--fig-red);stroke-width:4.2;stroke-linecap:round"/>
+  <polygon points="116.0,294.0 124.2,290.3 124.2,297.7" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1;stroke-linejoin:round"/>
+  <text x="160.0" y="319.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-red)"><tspan style="font-style:italic">k</tspan><tspan style="font-size:10.08px" dy="3.9">off</tspan><tspan style="font-size:10.08px" dy="-9.2">c</tspan><tspan dy="5.3"> / f</tspan><tspan style="font-size:10.08px" dy="3.9">0</tspan></text>
+  <line x1="282.0" y1="285.0" x2="407.2" y2="285.0" style="fill:none;stroke:var(--fig-ink);stroke-width:4.5;stroke-linecap:round"/>
+  <polygon points="416.0,285.0 406.0,289.5 406.0,280.5" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round"/>
+  <text x="349.0" y="273.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink)"><tspan style="font-style:italic">k</tspan><tspan style="font-size:10.08px" dy="3.9">h</tspan></text>
+  <text x="349.0" y="307.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-ink)">GTP → GDP + Pᵢ</text>
+  <text x="349.0" y="323.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-red);font-weight:700">비가역</text>
+  <line x1="492.0" y1="285.0" x2="579.6" y2="285.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.8;stroke-linecap:round"/>
+  <polygon points="586.0,285.0 578.7,288.3 578.7,281.7" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round"/>
+  <text x="539.0" y="275.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink)"><tspan style="font-style:italic">k</tspan><tspan style="font-size:10.08px" dy="3.9">a</tspan></text>
+  <line x1="455.0" y1="309.0" x2="455.0" y2="339.8" style="fill:none;stroke:var(--fig-red);stroke-width:4.2;stroke-linecap:round"/>
+  <polygon points="455.0,347.0 451.3,338.8 458.7,338.8" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1;stroke-linejoin:round"/>
+  <text x="463.0" y="333.0" text-anchor="start" style="font-size:14px;fill:var(--fig-red)"><tspan style="font-style:italic">k</tspan><tspan style="font-size:10.08px" dy="3.9">r</tspan><tspan style="font-size:10.08px" dy="-9.2">c</tspan><tspan dy="5.3"> / f</tspan><tspan style="font-size:10.08px" dy="3.9">0</tspan></text>
+  <text x="455.0" y="365.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">버림</text>
+  <text x="455.0" y="178.0" text-anchor="middle" style="font-size:1px;fill:var(--fig-ink)"></text>
+  <text x="360.0" y="382.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)"><tspan style="font-style:italic">k</tspan><tspan style="font-size:9.36px" dy="3.6">on</tspan><tspan dy="-3.6">, </tspan><tspan style="font-style:italic">k</tspan><tspan style="font-size:9.36px" dy="3.6">h</tspan><tspan dy="-3.6">, </tspan><tspan style="font-style:italic">k</tspan><tspan style="font-size:9.36px" dy="3.6">a</tspan><tspan dy="-3.6"> 는 두 짝이 같다. 틀린 짝은 </tspan><tspan style="font-style:italic">k</tspan><tspan style="font-size:9.36px" dy="3.6">off</tspan><tspan dy="-3.6"> 와 </tspan><tspan style="font-style:italic">k</tspan><tspan style="font-size:9.36px" dy="3.6">r</tspan><tspan dy="-3.6"> 만 1/</tspan><tspan style="font-style:italic">f</tspan><tspan style="font-size:9.36px" dy="3.6">0</tspan><tspan dy="-3.6"> 배</tspan></text>
+</svg>

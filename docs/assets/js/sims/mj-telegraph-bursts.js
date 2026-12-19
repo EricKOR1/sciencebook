@@ -92,7 +92,7 @@
         sOn.set(Math.log10(kon)); sOff.set(Math.log10(koff)); sTx.set(Math.log10(ktx));
         st.kon = kon; st.koff = koff; st.ktx = ktx; reset(); draw();
       }
-      var note = api.readout('');
+      var note = api.readout(''); note.set('');
       function swap(fk) {
         var pOld = st.kon / (st.kon + st.koff), kon = st.kon * fk, pNew = kon / (kon + st.koff), ktx = st.ktx * pOld / pNew;
         if (kon < 0.01 || kon > 2 || ktx < 0.1 || ktx > 20) { note.set('범위를 벗어나 바꾸지 않았다'); return; }
