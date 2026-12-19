@@ -58,3 +58,5 @@
 - V 진행: mbio-7 a2d1c7b37850ef8d3
 - R 끝: mbio-8 (분자생물학 R 8개 모두 끝)
 - V 진행: mbio-8 ac220d80ad02a89c2
+- W genet-5: 준비 단계에서 안전 장치에 걸려 원고 없이 끝남 → **보류**(재시도 안 함, 사용자 결정 대기). bio_common "genet-5 — 보류".
+- W 진행: genet-7 ada9d1aec9d4668d2 · genet-8 ad0c97e1a773ebca9
