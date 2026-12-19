@@ -46,3 +46,9 @@
 - W 끝: mbio-8 (분자생물학 W 8개 모두 끝)
 - R 진행: mbio-8 ab5dafb86f352d5fa
 - VR 끝: mbio-2. 세포생물학 공개(278단원) 저장함.
+## 2026-12-19 (3) 5시간 한도 뒤 재개 (SendMessage 로 10개 재개)
+- 세포생물학 공개 끝(278단원, 배포 성공 a1dc522). 분자생물학: VR 끝 1·2, R 끝 4·5·6.
+- V mbio-4 a3bb8850b95c4aadb · V mbio-5 aa5105256f587ac44 · V mbio-6 acaba2ec9e20c65ba
+- R mbio-3 ab084d3dfebace224 · R mbio-7 ab2937b7f32470065 · R mbio-8 ab5dafb86f352d5fa
+- W genet-1 abdf73322fabb6e11 · genet-2 ac6fa3d3720b4fccf · genet-3 a531d55b537d28abb · genet-4 aeefa3c84819da6f4 (경계 메모는 bio_common "유전학(genet-1~8)")
+- 다음: mbio R → V → VR, 모두 끝나면 분자생물학 공개(278 → 286). genet-5~8 W 는 자리가 나는 대로(genet-6 은 돌연변이원·에임스 검사를 생화학 12 ⑤ 되짚기로만).
