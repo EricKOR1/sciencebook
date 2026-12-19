@@ -177,7 +177,7 @@
         ctx.globalAlpha = 0.85; ctx.fillStyle = T.figRed;
         for (i = 0; i < NTRUE; i++) if (tr[i]) ctx.fillRect(PX(X[i]) - 1.5, PY(Y[i]) - 1.5, 3, 3);
         ctx.globalAlpha = 1;
-        [[s.yBH, T.figBlue, 'BH 문턱', []], [s.yB, T.figViolet, '본페로니', [6, 4]]].forEach(function (q, j) {
+        [[s.yBH, T.figBlue, s.R ? 'BH 문턱' : 'BH: 선언 없음', []], [s.yB, T.figViolet, '본페로니', [6, 4]]].forEach(function (q, j) {
           ctx.strokeStyle = q[1]; ctx.lineWidth = 2; ctx.setLineDash(q[3]); ctx.beginPath(); ctx.moveTo(x0, PY(q[0])); ctx.lineTo(x1, PY(q[0])); ctx.stroke(); ctx.setLineDash([]);
           txt(q[2], j ? x0 + 4 : x1 - 4, PY(q[0]) - 4, j ? 'left' : 'right', q[1], true, 11);
         });
