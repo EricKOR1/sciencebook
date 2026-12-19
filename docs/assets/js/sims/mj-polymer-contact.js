@@ -124,7 +124,7 @@
   Sims.register('mj-polymer-contact', {
     title: '고분자 사슬의 접촉 확률 P(s) — 네 가지 사슬 모형',
     caption: '모형 단추로 사슬의 종류를 고르고 사슬 길이·접촉 반지름·가둔 공간의 반지름을 바꿔 보자. 위는 마지막으로 만든 사슬(색은 사슬 위의 위치, 파랑 → 빨강)이고, 아래는 지금까지 만든 사슬 전부에서 센 접촉 확률 P(s) — 사슬을 따라 s 만큼 떨어진 두 단위가 접촉 반지름 안에 있는 비율 — 를 로그–로그로 그린 것이다. ' +
-      '빨간 선은 s = 10~300 에서 맞춘 직선이고, 점선은 같은 점을 지나는 기울기 −1.5·−1 의 기준선이다. 이상 사슬은 약 −1.5, 자기 회피 걸음은 그보다 가파르며(약 −2.2), 구겨진 구상체는 약 −1 이고, 가둔 사슬은 먼 거리에서 P(s) 가 평평해진다. ' +
+      '빨간 선은 s = 10~300 에서 맞춘 직선이고, 점선은 같은 점을 지나는 기울기 −1.5·−1 의 기준선이다. 이상 사슬은 약 −1.5, 자기 회피 걸음은 그보다 가파르며(약 −2.2~−2.4, 표본이 적어 흔들린다), 구겨진 구상체는 약 −1 이고, 가둔 사슬은 먼 거리에서 P(s) 가 평평해진다. ' +
       '단순화: 이상·가둔·자기 회피 사슬은 단순 입방 격자 위의 걸음이다(가둔 사슬은 공 밖으로 나가는 걸음을 다시 뽑고, 자기 회피 걸음은 피벗 알고리즘으로 만들어 이어지는 표본끼리 상관이 있다). 구겨진 구상체는 "길이 s 인 구간의 크기 ∝ s^(1/3)" 만 살린 계층적 무작위 접힘(중점 변위법)으로 만든 격자 밖 사슬이며 배제 부피는 넣지 않았다. 접촉 반지름이 구간의 크기에 견줄 만큼 크면 짧은 s 에서 기울기가 완만해진다.',
     init: function (api) {
       var NAME = 'mj-polymer-contact';
@@ -238,6 +238,10 @@
             ctx.strokeStyle = q[1]; ctx.beginPath(); ctx.moveTo(X(sa), Y(at(sa, q[0], b))); ctx.lineTo(X(sb), Y(at(sb, q[0], b))); ctx.stroke();
             var ly = Y(at(sb, q[0], b));
             labs.push([q[2], ly, q[1]]);
+            if (narrow) {                      // 좁은 화면: 오른쪽 여백이 없으므로 선 끝 근처(그래프 안)에 기울기만 적는다
+              var yT = Math.min(y1 - 6, Math.max(y0 + 12, ly)), sT = Math.pow(10, (dMin + (y1 - yT) / (y1 - y0) * (dMax - dMin) - b) / q[0]);
+              txt(q[0] === -1 ? '−1' : '−1.5', Math.min(X(sT), x1 - 4) - 4, yT - 6, 'right', q[1], true, 12);
+            }
           });
           ctx.setLineDash([]); ctx.strokeStyle = T.figRed; ctx.lineWidth = 3;
           ctx.beginPath(); ctx.moveTo(X(s0), Y(at(s0, fit.k, fit.b))); ctx.lineTo(X(s1), Y(at(s1, fit.k, fit.b))); ctx.stroke();
@@ -252,7 +256,7 @@
         } else { ctx.restore(); rK.set('세는 중…'); }
         txt('맞춤 구간', (X(s0) + X(s1)) / 2, y0 + 14, 'center', T.figAmber, true, 12);
         rM.set(MODELS.filter(function (m) { return m[0] === acc.model; })[0][1] + (acc.model === 'conf' ? '(반지름 ' + st.Rc + ')' : ''));
-        rC.set(acc.M + ' / ' + target());
+        rC.set(saw && saw.burn < 32 ? '0 / ' + target() + ' (사슬 섞는 중 ' + Math.round(100 * saw.burn / 32) + '%)' : acc.M + ' / ' + target());
       }
       api.onResize(plot);
       // ── 계산 돌리기: 화면에 보일 때 한 프레임에 약 12 ms 씩(움직임 줄이기 설정이면 setTimeout 으로 나눠 계산)

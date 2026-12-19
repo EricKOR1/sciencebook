@@ -69,7 +69,7 @@
 
   Sims.register('mj-s-phase-program', {
     title: 'S 기 복제 프로그램 — 원점 발화의 시간표가 S 기의 끝을 정한다',
-    caption: '1 Mb 구간에 후보 원점을 놓고, 발화 규칙에 따라 원점이 켜지면 두 분기점이 일정한 속도로 양쪽으로 나아가 이웃 분기점과 만나면 멈춘다. 위 띠는 시각 t 까지 복제된 곳(파랑)과 발화한 원점(보라 ▼), 움직이는 분기점(빨강)이다. 가운데 그래프는 자리마다 복제된 시각(골짜기 = 원점), 아래는 복제된 분율이다. 빨간 테두리는 가장 늦게 끝난 간격이다. ‘한꺼번에’는 모든 후보가 S 기 시작에 발화하므로 평균 간격이 같아도 무작위 배치의 가장 큰 간격이 끝을 늦추고, ‘증가’(I(t) = k·t)는 아직 복제되지 않은 큰 간격 안에서 늦게라도 새 원점이 켜져 꼬리를 줄인다. ‘섬유 분석 무늬’는 IdU(빨강) 20 분 → CldU(초록) 20 분을 지정한 시각에 주었을 때 섬유에 남는 무늬이다. 가정: 이미 복제된 후보는 발화하지 않음, 분기점 속도 일정, 분기점 정지는 100 kb 당 확률로 일어나는 영구 정지, 구간의 두 끝은 이어 붙여 가장자리 효과를 없앴다(긴 염색체의 한 부분으로 본다).',
+    caption: '1 Mb 구간에 후보 원점을 놓고, 발화 규칙에 따라 원점이 켜지면 두 분기점이 일정한 속도로 양쪽으로 나아가 이웃 분기점과 만나면 멈춘다. 위 띠는 시각 t 까지 복제된 곳(파랑)과 발화한 원점(보라 ▼), 움직이는 분기점(빨강)이다. 가운데 그래프는 자리마다 복제된 시각(골짜기 = 원점), 아래는 복제된 분율이다. 빨간 테두리는 가장 늦게 끝난 간격이다. ‘한꺼번에’는 모든 후보가 S 기 시작에 발화하므로(이 방식을 고르면 후보 밀도가 예제 10 의 1/10 kb 로 바뀌어 발화하는 원점 수가 ‘증가’와 비슷해진다) 평균 간격이 같아도 무작위 배치의 가장 큰 간격이 끝을 늦추고, ‘증가’(I(t) = k·t)는 아직 복제되지 않은 큰 간격 안에서 늦게라도 새 원점이 켜져 꼬리를 줄인다. ‘섬유 분석 무늬’는 IdU(빨강) 20 분 → CldU(초록) 20 분을 지정한 시각에 주었을 때 섬유에 남는 무늬이다. 가정: 이미 복제된 후보는 발화하지 않음, 분기점 속도 일정, 분기점 정지는 100 kb 당 확률로 일어나는 영구 정지, 구간의 두 끝은 이어 붙여 가장자리 효과를 없앴다(긴 염색체의 한 부분으로 본다).',
     init: function (api) {
       var P = 'mj-s-phase-program';
       var st = { rho: 1, even: false, mode: 'ramp', ks: Math.log10(5e-4), v: 0.5, stall: 0, seed: 1, t1: 10, fiber: false, tv: 0 };
@@ -84,13 +84,16 @@
       var g1 = api.group(), g2 = api.group();
       var modes = [['once', '한꺼번에(S 기 시작)'], ['const', '일정한 발화율'], ['ramp', '발화율 증가 I = k·t']];
       var mb = {};
-      modes.forEach(function (m) { mb[m[0]] = api.button(m[1], function () { st.mode = m[0]; syncModes(); start(); }, { toggle: true, parent: g1 }); });
+      modes.forEach(function (m) { mb[m[0]] = api.button(m[1], function () { st.mode = m[0]; setRho(m[0] === 'once' ? 1 : 0); syncModes(); start(); }, { toggle: true, parent: g1 }); });
       function syncModes() { modes.forEach(function (m) { mb[m[0]].setAttribute('aria-pressed', st.mode === m[0] ? 'true' : 'false'); }); kS.input.disabled = st.mode === 'once'; var o = kS.input.parentNode.querySelector('output'); if (o) o.textContent = kFmt(kS.value); }
       var bEven = api.button('배치: 무작위', function () { st.even = !st.even; bEven.textContent = '배치: ' + (st.even ? '고르게' : '무작위'); bEven.setAttribute('aria-pressed', st.even); start(); }, { toggle: true, parent: g2 });
       api.button('다시(새 난수)', function () { st.seed++; start(); }, { primary: true, parent: g2 });
       var bFib = api.button('섬유 분석 무늬: 꺼짐', function () { st.fiber = !st.fiber; bFib.textContent = '섬유 분석 무늬: ' + (st.fiber ? '켜짐' : '꺼짐'); bFib.setAttribute('aria-pressed', st.fiber); draw(); }, { toggle: true, parent: g2 });
-      api.slider({ id: P + '-rho', label: '후보 원점 밀도', min: 0, max: 2, step: 0.05, value: 0,
-        format: function (v) { var d = Math.pow(10, v); return '1 / ' + (d < 10 ? d.toFixed(1) : d.toFixed(0)) + ' kb'; }, onInput: function (v) { st.rho = 1 / Math.pow(10, v); start(); } });
+      function rhoFmt(v) { var d = Math.pow(10, v); return '1 / ' + (d < 10 ? d.toFixed(1) : d.toFixed(0)) + ' kb'; }
+      var rhoS = api.slider({ id: P + '-rho', label: '후보 원점 밀도', min: 0, max: 2, step: 0.05, value: 0,
+        format: rhoFmt, onInput: function (v) { st.rho = 1 / Math.pow(10, v); start(); } });
+      // 방식을 바꾸면 밀도를 그 방식의 기준값으로: 한꺼번에 = 후보가 모두 발화하므로 1/10 kb(예제 10), 나머지 = 후보 1/kb(발화는 약 1/10 kb)
+      function setRho(v) { rhoS.input.value = v; st.rho = 1 / Math.pow(10, v); var o = rhoS.input.parentNode.querySelector('output'); if (o) o.textContent = rhoFmt(v); }
       var kS = api.slider({ id: P + '-k', label: '발화율 계수', min: -5, max: -1.5, step: 0.05, value: st.ks,
         format: function (v) { return kFmt(v); }, onInput: function (v) { st.ks = v; start(); } });
       function kFmt(v) {

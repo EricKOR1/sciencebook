@@ -35,3 +35,5 @@
 - R 진행: mbio-6 aa90e343dd34343be
 - W 끝: mbio-5
 - R 진행: mbio-5 aeb0a583ad7eaffcc
+- R 끝: mbio-4
+- V 진행: mbio-4 a3bb8850b95c4aadb
