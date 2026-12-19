@@ -10,7 +10,7 @@ Sims.register('mj-nuclear-cytosol-2comp', {
     var NAME = 'mj-nuclear-cytosol-2comp';
     var SPEED = 15, WIN = 400, DT = 0.25;
     function kpOf(M) { return 1.8 * Math.exp(-M / 4.9); }
-    var st = { M: 27, kin: 0.193, kex: 0.018, G: 1, r: 0 };
+    var st = { M: 27, kin: 0.1926, kex: 0.0177, G: 1, r: 0 };   // k_in + k_p = 0.200, k_ex + k_p = 0.0250 s⁻¹ (예제 4: 비 8.0, τ 40 s)
     var S = { t: 0, N: 0, C: 1, Ctot: 1, hist: [], tb: null, fit: null };
 
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.25 : 0.46; }, label: '왼쪽: 세포 모식(핵과 사이토졸의 형광 진하기, 들어가고 나오는 흐름). 오른쪽: 핵·사이토졸 농도의 시간 변화와 맞춘 회복 곡선' });
@@ -20,10 +20,10 @@ Sims.register('mj-nuclear-cytosol-2comp', {
     api.button('핵 광표백', function () { bleach(); }, { primary: true, parent: gb });
     api.button('처음부터(핵 0 에서 시작)', function () { reset(); }, { parent: gb });
     if (api.reduced) bPlay.textContent = '재생';
-    var f2 = function (v) { return v.toFixed(3) + ' s⁻¹'; };
+    var f2 = function (v) { return v.toFixed(4) + ' s⁻¹'; };
     api.slider({ id: NAME + '-m', label: '화물 크기', min: 5, max: 80, step: 1, value: st.M, format: function (v) { return v.toFixed(0) + ' kDa (k_p = ' + fmtK(kpOf(v)) + ' s⁻¹)'; }, onInput: function (v) { st.M = v; changed(); } });
-    api.slider({ id: NAME + '-kin', label: 'NLS 세기 k_in', min: 0, max: 0.5, step: 0.001, value: st.kin, format: f2, onInput: function (v) { st.kin = v; changed(); } });
-    api.slider({ id: NAME + '-kex', label: 'NES 세기 k_ex', min: 0, max: 0.2, step: 0.001, value: st.kex, format: f2, onInput: function (v) { st.kex = v; changed(); } });
+    api.slider({ id: NAME + '-kin', label: 'NLS 세기 k_in', min: 0, max: 0.5, step: 0.0001, value: st.kin, format: f2, onInput: function (v) { st.kin = v; changed(); } });
+    api.slider({ id: NAME + '-kex', label: 'NES 세기 k_ex', min: 0, max: 0.2, step: 0.0001, value: st.kex, format: f2, onInput: function (v) { st.kex = v; changed(); } });
     api.slider({ id: NAME + '-g', label: 'Ran–GTP 기울기', min: 0, max: 1, step: 0.05, value: st.G, format: function (v) { return v === 0 ? '0 (능동 수송 꺼짐)' : v.toFixed(2) + ' 배'; }, onInput: function (v) { st.G = v; changed(); } });
     api.slider({ id: NAME + '-r', label: '부피비 V_n/V_c', min: 0, max: 0.5, step: 0.01, value: st.r, format: function (v) { return v === 0 ? '0 (사이토졸이 매우 큼)' : v.toFixed(2); }, onInput: function (v) { st.r = v; S.Ctot = S.C + v * S.N; changed(); } });
     var rRatio = api.readout('지금 [N]/[C]  '), rSS = api.readout('정상 상태 비 (이론)  '), rTau = api.readout('시간 상수 τ: 이론  '), rFit = api.readout('광표백 회복에 맞춘 τ  '), rG = api.readout('비를 유지하는 최소 ΔG (37 °C)  ');
@@ -146,7 +146,7 @@ Sims.register('mj-nuclear-cytosol-2comp', {
         ctx.strokeStyle = T.figRed; ctx.setLineDash([3, 3]); ctx.lineWidth = 1.2;
         ctx.beginPath(); ctx.moveTo(X(S.tb), gT); ctx.lineTo(X(S.tb), gB); ctx.stroke(); ctx.setLineDash([]);
         ctx.fillStyle = T.figRed; ctx.textAlign = 'left'; ctx.font = '600 11px ' + T.fontBody;
-        if (X(S.tb) > gL) ctx.fillText('광표백', Math.min(X(S.tb) + 4, gR - 40), gT + 12);
+        if (X(S.tb) > gL) ctx.fillText('광표백', Math.min(X(S.tb) + 4, gR - 40), gT + 34);   // 범례 줄(gT + 14) 아래
       }
       if (S.fit) {
         ctx.strokeStyle = T.figAmber; ctx.lineWidth = 2; ctx.setLineDash([6, 4]); ctx.beginPath();

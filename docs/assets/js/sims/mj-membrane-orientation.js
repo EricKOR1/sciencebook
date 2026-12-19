@@ -5,15 +5,15 @@ Sims.register('mj-membrane-orientation', {
     '각 구간 양옆 15잔기(이웃 구간이나 말단에서 끊음)의 Lys·Arg 수를 세어, 사이토졸 쪽이 되는 고리들(N 말단 고리, 둘째 다음 고리 …)과 내강 쪽 고리들의 합을 비교한다. 많은 쪽이 사이토졸이다(양전하 안쪽 규칙). ' +
     '같으면 순전하(Lys·Arg − Asp·Glu, N 말단 아미노기 +1, C 말단 카복실기 −1)로 가른다. 차이가 1 이하이면 두 배향이 섞일 수 있다고 표시한다. ' +
     'Asn–X–Ser/Thr(X ≠ Pro) 자리가 내강 쪽이면 당 사슬을 그리고, 막 끝에서 10잔기 이내면 속이 빈 당으로 그려 당화가 약할 수 있음을 나타낸다. ' +
-    '아래 서열 띠의 Lys(K)·Arg(R)·Asp(D)·Glu(E)를 누르면 K↔E, R↔D 로 바뀐다. 예제 10 뒤의 친수성 구간과 다른 예시는 설명을 위해 만든 가상 서열이다.',
+    '아래 서열 띠의 Lys(K)·Arg(R)·Asp(D)·Glu(E)를 누르면 K↔E, R↔D 로 바뀐다. 예제 10 서열의 50번 이후 친수성 구간과 다른 예시는 설명을 위해 만든 가상 서열이다.',
   init: function (api) {
     var NAME = 'mj-membrane-orientation';
     var KD = { I: 4.5, V: 4.2, L: 3.8, F: 2.8, C: 2.5, M: 1.9, A: 1.8, G: -0.4, T: -0.7, S: -0.8, W: -0.9, Y: -1.3, P: -1.6, H: -3.2, E: -3.5, Q: -3.5, D: -3.5, N: -3.5, K: -3.9, R: -4.5 };
     var FLANK = 15, NEAR = 10;
-    var TAIL = 'KDQGSEPTQRSDGQKTEPQSDNRGESKPTDQNSEGKRDTPS';
+    var TAIL = 'KDQGSNGTQRSDGQKTEPQSDNRGESKPTDQNSEGKRDTPS';   // 40–49번은 원고 예제 10 의 넷째 부분(45번 NGT)
     var PRE = {
-      ex10: { name: '예제 10', s: 'MSRKNPKGWQLLAVFIGLVLASLVAIFYLDEESTNGTSQ' + TAIL },
-      ex10e: { name: '예제 10 (4): K·R → E', s: 'MSEENPEGWQLLAVFIGLVLASLVAIFYLDEESTNGTSQ' + TAIL },
+      ex10: { name: '예제 10', s: 'MSRKNPKGWQLLAVFIGLVLASLVAIFYLDEESTQGTSQ' + TAIL },
+      ex10e: { name: '예제 10 (4): K·R → E', s: 'MSEENPEGWQLLAVFIGLVLASLVAIFYLDEESTQGTSQ' + TAIL },
       t3: { name: '가상: N 말단이 짧은 단백질', s: 'MSDTEWLLGAVLIAFVSLLAIYLAGRKKRHSQKPEGDNQSPTQEGKSDPRQETGSDKPNEQSGTRDEPKSQ' },
       p4: { name: '가상: 4회 관통', s: 'MSKRPNKQGLIAVFLGALVSIWLAFLVAGDESGTEDQSNVSDGTPEDSVLAFGIVSLLAMLVAYIFGKRHPKSRQAFLVGIIAVLSLWGAVFLMEDTSGQPEDNGTQSDEGSLAVIFSLGALVMAILYVFSRKKHQPRNKSEDGTQPSKRENGSQ' },
     };

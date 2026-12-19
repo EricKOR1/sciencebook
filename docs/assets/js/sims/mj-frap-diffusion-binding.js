@@ -20,14 +20,14 @@
 
   function mulberry(a) { return function () { a |= 0; a = a + 0x6D2B79F5 | 0; var t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
 
-  var NPOST = 300, NPRE = 24, DEPTH = 0.70, TAU_FREE = 0.5;
+  var NPOST = 300, NPRE = 24, DEPTH = 0.70;
 
   // p: { D, w, fim, bind, koff, acq, seed }
   function makeRun(p) {
     var rnd = mulberry(p.seed * 7919 + 17), spare = null;
     function gauss() { if (spare !== null) { var s = spare; spare = null; return s; } var u = 0, v = 0; while (u === 0) u = rnd(); v = rnd(); var r = Math.sqrt(-2 * Math.log(u)); spare = r * Math.sin(2 * Math.PI * v); return r * Math.cos(2 * Math.PI * v); }
     var NP = p.np || 40000, L = 6 * p.w, w2 = p.w * p.w, cx = L / 2, cy = L / 2;
-    var tdiff = 0.224 * w2 / p.D, texp = p.bind ? Math.max(LN2 / p.koff, tdiff) : tdiff;
+    var tdiff = 0.224 * w2 / p.D, texp = p.bind ? LN2 / p.koff : tdiff;
     var T = 10 * texp, dt = T / NPOST;
     var X = new Float32Array(NP), Y = new Float32Array(NP), bl = new Uint8Array(NP), im = new Uint8Array(NP);
     for (var i = 0; i < NP; i++) { X[i] = rnd() * L; Y[i] = rnd() * L; im[i] = rnd() < p.fim ? 1 : 0; }
@@ -50,11 +50,8 @@
           for (i = 0; i < NP; i++) {
             if (im[i]) continue;
             if (!p.bind) { move(i, sdStep); continue; }
-            if (rnd() < pOff) {                                             // 떨어져서 짧게 확산한 뒤 다시 붙는다
-              var tf = 0, nev = 1;
-              if (pOff > 0.2) { nev = 0; var lam = p.koff * dt, e = Math.exp(-lam), q = 1; do { nev++; q *= rnd(); } while (q > e); nev = Math.max(1, nev - 1); }
-              for (var m = 0; m < nev; m++) tf -= TAU_FREE * Math.log(1 - rnd());
-              move(i, Math.sqrt(2 * p.D * tf));
+            if (rnd() < pOff) {                                             // 결합 지배의 극한: 떨어진 분자는 다시 붙기 전에 세포 전체로 섞이므로, 바깥 저장소의 표백되지 않은 분자가 임의의 결합 자리에 새로 붙는 것과 같다
+              X[i] = rnd() * L; Y[i] = rnd() * L; bl[i] = 0;
             }
           }
           if (p.acq > 0 && st >= NPRE) for (i = 0; i < NP; i++) if (!bl[i] && rnd() < p.acq) bl[i] = 1;
@@ -97,7 +94,7 @@
 
   Sims.register('mj-frap-diffusion-binding', {
     title: 'FRAP 모의실험 — 표백한 원이 다시 차는 빠르기로 확산과 결합을 가리기',
-    caption: '초록 점은 형광 분자, 회색 점은 표백된 분자이다. t = 0 에 반지름 w 인 원 안의 분자를 70 % 표백하고, 원 안의 형광을 표백 전 값으로 나눠 회복 곡선(초록)을 그린다. 끝나면 곡선에 맞춘 선(점선)에서 F∞ 와 t½ 을 읽고 이동 분율과 D = 0.224w²/t½ 을 계산한다. ‘w = 1·2·3 µm 비교’를 누르면 같은 조건에서 반지름만 바꿔 t½–w² 그래프에 점을 찍는다. 확산 지배라면 점이 원점을 지나는 직선(t½ ∝ w²)에, 결합 지배라면 수평선(t½ ≈ ln2/k_off)에 놓인다. 단순화: 2차원 자유 확산, 순간·균일 원판 표백, 관찰 영역 밖은 표백되지 않은 분자의 무한 저장소(가장자리를 넘은 분자는 새 분자로 바뀜). 결합 모형에서는 모든 이동 가능 분자가 결합해 있다가 k_off 로 떨어져 평균 0.5 s 동안 D 로 확산한 거리만큼 옮겨 곧바로 다시 붙는다(자유 상태의 시간은 시계에 넣지 않음). 관찰 중 표백은 한 장 찍을 때마다 모든 형광 분자에 같은 확률로 일어난다. 분자 수가 유한해 같은 조건에서도 실행마다 t½ 이 10–20 % 달라진다. 관찰 중 표백 값을 키우면 곡선이 끝에서 다시 내려가 이동 분율이 작게(심하면 0 으로) 나온다.',
+    caption: '초록 점은 형광 분자, 회색 점은 표백된 분자이다. t = 0 에 반지름 w 인 원 안의 분자를 70 % 표백하고, 원 안의 형광을 표백 전 값으로 나눠 회복 곡선(초록)을 그린다. 끝나면 곡선에 맞춘 선(점선)에서 F∞ 와 t½ 을 읽고 이동 분율과 D = 0.224w²/t½ 을 계산한다. ‘w = 1·2·3 µm 비교’를 누르면 같은 조건에서 반지름만 바꿔 t½–w² 그래프에 점을 찍는다. 확산 지배라면 점이 원점을 지나는 직선(t½ ∝ w²)에, 결합 지배라면 수평선(t½ ≈ ln2/k_off)에 놓인다. 단순화: 2차원 자유 확산, 순간·균일 원판 표백, 관찰 영역 밖은 표백되지 않은 분자의 무한 저장소(가장자리를 넘은 분자는 새 분자로 바뀜). 결합 모형은 결합 지배의 극한이다: 모든 이동 가능 분자가 결합해 있다가 k_off 로 떨어지면, 자유 확산이 결합보다 훨씬 빨라 다시 붙기 전에 고르게 섞인다고 보아 바깥 저장소의 표백되지 않은 분자가 임의의 자리에 새로 붙는 것으로 바꾼다(자유 상태의 시간은 0 으로 봄). 그래서 이 모형에서는 D 슬라이더가 회복에 영향을 주지 않고, D 읽기 값은 ‘확산으로 잘못 해석한 값’이다. 관찰 중 표백은 한 장 찍을 때마다 모든 형광 분자에 같은 확률로 일어난다. 분자 수가 유한해 같은 조건에서도 실행마다 t½ 이 10–20 % 달라진다. 관찰 중 표백 값을 키우면 곡선이 끝에서 다시 내려가 이동 분율이 작게 나오고, 계산값이 0 보다 작아지면 ‘0(잘림)’으로 표시한다. 이때는 t½·D 도 믿을 수 없다.',
     init: function (api) {
       var P = 'mj-frap-diffusion-binding';
       var st = { D: 0.56, w: 1.5, fim: 0.2, bind: false, koff: 0.77, acq: 0, seed: 1 };
@@ -246,7 +243,7 @@
         // 읽기 값
         rT.set(run.step > NPRE ? fmt(Math.max(0, run.ts[run.ts.length - 1])) + ' s' : '표백 전');
         if (run.done) {
-          rTh.set(fmt(run.fit.th) + ' s'); rD.set(fmt(run.fit.D) + ' µm²/s'); rM.set(Math.max(0, Math.min(1, run.fit.Mf)).toFixed(2));
+          rTh.set(fmt(run.fit.th) + ' s'); rD.set(fmt(run.fit.D) + ' µm²/s'); var mf = run.fit.Mf; rM.set(mf < 0 ? '0(잘림)' : mf > 1 ? '1(잘림)' : mf.toFixed(2));
         } else { rTh.set('측정 중'); rD.set('–'); rM.set('–'); }
       }
       api.onResize(draw);

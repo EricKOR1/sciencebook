@@ -46,10 +46,10 @@
   <polygon points="508.4,284.0 508.4,302.0 494.9,293.0" style="fill:var(--fig-violet);stroke:none;stroke-width:1;stroke-linejoin:round"/>
   <polygon points="533.3,296.4 528.4,301.3 521.6,301.3 516.7,296.4 516.7,289.6 521.6,284.7 528.4,284.7 533.3,289.6" style="fill:var(--fig-red);stroke:none;stroke-width:1;stroke-linejoin:round"/>
   <line x1="520.5" y1="293.0" x2="529.5" y2="293.0" style="fill:none;stroke:var(--fig-panel);stroke-width:2.4;stroke-linecap:round"/>
-  <text x="125.0" y="162.0" class="mbio-1-loop-extrusion-vi" text-anchor="middle" style="font-size:12.5px;">CTCF</text>
-  <text x="285.0" y="162.0" class="mbio-1-loop-extrusion-vi" text-anchor="middle" style="font-size:12.5px;">CTCF</text>
-  <text x="193.0" y="118.0" class="mbio-1-loop-extrusion-am" text-anchor="middle" style="font-size:12.5px;">코헤신</text>
-  <text x="693.0" y="54.0" class="mbio-1-loop-extrusion-s" text-anchor="end" style="font-size:12px;">주황 화살표: DNA 가 끌려 들어가는 방향</text>
+  <text x="125.0" y="162.0" class="mbio-1-loop-extrusion-vi" text-anchor="middle" style="font-size:13px;">CTCF</text>
+  <text x="285.0" y="162.0" class="mbio-1-loop-extrusion-vi" text-anchor="middle" style="font-size:13px;">CTCF</text>
+  <text x="193.0" y="118.0" class="mbio-1-loop-extrusion-am" text-anchor="middle" style="font-size:13px;">코헤신</text>
+  <text x="693.0" y="54.0" class="mbio-1-loop-extrusion-s" text-anchor="end" style="font-size:13px;">주황 화살표: DNA 가 끌려 들어가는 방향</text>
   <rect x="15.0" y="354.0" width="340.0" height="160.0" rx="8" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
   <text x="27.0" y="376.0" class="mbio-1-loop-extrusion-b" text-anchor="start" style="font-size:13.5px;">WAPL 이 코헤신을 떼어 냄</text>
   <line x1="35.0" y1="480.0" x2="125.0" y2="480.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2.2;stroke-linecap:round"/>
@@ -60,12 +60,12 @@
   <path d="M 218.0 438.0 A 11 8 0 0 1 240.0 438.0" style="fill:none;stroke:var(--fig-amber);stroke-width:3.6;stroke-linejoin:round;stroke-linecap:round"/>
   <path d="M 240.0 454.0 A 11 8 0 0 1 218.0 454.0" style="fill:none;stroke:var(--fig-amber);stroke-width:3.6;stroke-linejoin:round;stroke-linecap:round"/>
   <ellipse cx="263.0" cy="438.0" rx="15.0" ry="11.0" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.6"/>
-  <text x="263.0" y="443.0" class="mbio-1-loop-extrusion-te" text-anchor="middle" style="font-size:12px;">W</text>
+  <text x="263.0" y="443.0" class="mbio-1-loop-extrusion-te" text-anchor="middle" style="font-size:13px;">W</text>
   <line x1="147.0" y1="472.0" x2="207.7" y2="451.8" style="fill:none;stroke:var(--fig-amber);stroke-width:1.6;stroke-dasharray:4 3;stroke-linecap:round"/>
   <polygon points="213.0,450.0 206.5,455.9 204.3,449.1" style="fill:var(--fig-amber);stroke:none;stroke-width:1;stroke-linejoin:round"/>
-  <text x="343.0" y="400.0" class="mbio-1-loop-extrusion-s" text-anchor="end" style="font-size:12.5px;">고리가 풀리고(점선)</text>
-  <text x="343.0" y="418.0" class="mbio-1-loop-extrusion-s" text-anchor="end" style="font-size:12.5px;">다른 곳에서 다시 시작</text>
-  <text x="343.0" y="504.0" class="mbio-1-loop-extrusion-te" text-anchor="end" style="font-size:12.5px;">W = WAPL(해체 인자)</text>
+  <text x="343.0" y="400.0" class="mbio-1-loop-extrusion-s" text-anchor="end" style="font-size:13px;">고리가 풀리고(점선)</text>
+  <text x="343.0" y="418.0" class="mbio-1-loop-extrusion-s" text-anchor="end" style="font-size:13px;">다른 곳에서 다시 시작</text>
+  <text x="343.0" y="504.0" class="mbio-1-loop-extrusion-te" text-anchor="end" style="font-size:13px;">W = WAPL(해체 인자)</text>
   <rect x="365.0" y="354.0" width="340.0" height="160.0" rx="8" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
   <text x="377.0" y="376.0" class="mbio-1-loop-extrusion-b" text-anchor="start" style="font-size:13.5px;">CTCF 방향을 뒤집으면(◀ … ▶)</text>
   <line x1="385.0" y1="480.0" x2="425.0" y2="480.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2.2;stroke-linecap:round"/>
@@ -78,6 +78,6 @@
   <polygon points="415.0,496.0 407.0,499.6 407.0,492.4" style="fill:var(--fig-amber);stroke:none;stroke-width:1;stroke-linejoin:round"/>
   <line x1="491.0" y1="496.0" x2="456.6" y2="496.0" style="fill:none;stroke:var(--fig-amber);stroke-width:1.8;stroke-linecap:round"/>
   <polygon points="451.0,496.0 459.0,492.4 459.0,499.6" style="fill:var(--fig-amber);stroke:none;stroke-width:1;stroke-linejoin:round"/>
-  <text x="693.0" y="400.0" class="mbio-1-loop-extrusion-r" text-anchor="end" style="font-size:12.5px;">멈추지 않고 지나감</text>
-  <text x="693.0" y="418.0" class="mbio-1-loop-extrusion-s" text-anchor="end" style="font-size:12.5px;">→ 고리가 다른 곳에 생김</text>
+  <text x="693.0" y="400.0" class="mbio-1-loop-extrusion-r" text-anchor="end" style="font-size:13px;">멈추지 않고 지나감</text>
+  <text x="693.0" y="418.0" class="mbio-1-loop-extrusion-s" text-anchor="end" style="font-size:13px;">→ 고리가 다른 곳에 생김</text>
 </svg>

@@ -29,3 +29,4 @@
 - VR 끝: cbio-7 (남은 VR: 1, 3, 9)
 - VR 끝: cbio-9 (남은 VR: 1, 3). W mbio-3 첫 담당은 안전 장치에 막혀 STEP 2 까지(161줄)만 씀 → 범위를 좁혀 마무리 담당을 새로 띄움(bio_common 'mbio-3 — 범위 조정').
 - W2 mbio-3(마무리) aff19cde9a32f48be
+- VR 끝: cbio-1 (남은 VR: 3)
