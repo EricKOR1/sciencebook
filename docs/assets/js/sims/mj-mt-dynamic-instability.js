@@ -41,7 +41,8 @@ Sims.register('mj-mt-dynamic-instability', {
           var bw = range() / NB;
           for (var k = 0; k < mts.length; k++) {
             var b = Math.floor(mts[k].L / bw);
-            hist[Math.min(b, NB - 1)] += 1; nSamp++; sumL += mts[k].L;
+            if (b < NB) hist[b] += 1; nSamp++;  // 범위를 넘는 길이는 막대에 넣지 않되 정규화에는 센다
+            sumL += mts[k].L;
           }
         }
         trace.push([t, mts.length ? mts[0].L : 0]);

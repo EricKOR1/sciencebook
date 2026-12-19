@@ -34,7 +34,7 @@ Sims.register('mj-kinesin-load', {
     // 화면 속도: 평균 순환이 화면에서 약 0.45초가 되도록 늦춘다
     function slow() { return cycleTime() / 0.45; }
 
-    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.6 : 0.78; }, label: '미세 소관 위를 걷는 키네신, 위치–시간 기록, 힘–속도 곡선과 걸음당 일' });
+    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.9 : 0.78; }, label: '미세 소관 위를 걷는 키네신, 위치–시간 기록, 힘–속도 곡선과 걸음당 일' });
     var ctx = cv.ctx;
     var rK = api.readout('k₁'), rV = api.readout('평균 속도(모형)'), rR = api.readout('뒷걸음 : 앞걸음'), rW = api.readout('걸음당 일 F·d');
     var atpSlider = api.slider({ id: 'mj-kinesin-load-atp', label: '[ATP]', min: 0, max: SAT, step: 0.05, value: P.la, format: function (v) { if (v >= SAT - 1e-9) return '포화'; var c = Math.pow(10, v); return c >= 1000 ? (c / 1000).toFixed(1) + ' mM' : c.toPrecision(2).replace(/\.0$/, '') + ' µM'; }, onInput: function (v) { P.la = v; changed(); } });

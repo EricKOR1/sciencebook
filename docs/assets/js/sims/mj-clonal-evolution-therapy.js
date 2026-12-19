@@ -169,7 +169,7 @@ Sims.register('mj-clonal-evolution-therapy', {
       ctx.lineWidth = 1;
       // 시간 눈금
       for (var tt = 0; tt <= tmax; tt += (tmax > 3000 ? 1000 : 500)) { txt(String(tt), X(tt), top2 + h2 + 15, T.figMuted, 'center', false, 11); }
-      txt('시간 (일)', x1, top2 + h2 + 30, T.figMuted, 'right', false, 11);
+      txt('시간 (일) →', x1, top2 - 8, T.figMuted, 'right', false, 11);
       // 범례
       var lg = [[T.figSoftBlue, '민감'], [T.figAmber, '약1 내성'], [T.figViolet, '약2 내성'], [T.figRed, '둘 다 내성']];
       var lx = narrow ? x0 + 4 : x0 + 8, ly = top2 + h2 + 30;
