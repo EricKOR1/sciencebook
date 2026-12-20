@@ -158,7 +158,7 @@
         var lo = Math.min.apply(null, vals), hi = Math.max.apply(null, vals);
         var span = Math.max(10, hi - lo); lo = Math.max(0, Math.floor((lo - span * 0.15) / 5) * 5); hi = Math.ceil((hi + span * 0.15) / 5) * 5;
         var ax0 = x0 + 14, ax1 = x0 + w - 14, X = function (v) { return ax0 + (v - lo) / (hi - lo) * (ax1 - ax0); };
-        var yA = y0 + h * 0.42, yB = y0 + h * 0.68;
+        var yA = y0 + h * 0.36, yB = y0 + h * 0.58;
         var tick = (hi - lo) <= 30 ? 5 : (hi - lo) <= 80 ? 10 : 20;
         line(ax0, yB + 16, ax1, yB + 16, T.figInk, 1.2);
         for (var v = Math.ceil(lo / tick) * tick; v <= hi; v += tick) { line(X(v), yB + 16, X(v), yB + 20, T.figInk, 1); txt(T, String(v), X(v), yB + 30, 'center', T.figMuted, 11); }

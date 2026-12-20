@@ -92,3 +92,4 @@
 - 분자생물학 배포 성공(0556342). VR 끝: genet-2. V 끝: genet-4, genet-7. W 끝: aphys-2, aphys-3
 - V 끝: genet-8. R 끝: aphys-1. 시작: VR genet-4·7, R aphys-2·3, W aphys-4·5·6·7
 - 시작: VR genet-8. aphys-1 예제 7 수치 독자화(검토자에게 재요청) 뒤 V aphys-1 시작 예정
+- aphys-1 예제 7 수치 독자화 끝(95→155/110 mmHg, G=−3). 시작: V aphys-1
