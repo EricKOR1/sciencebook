@@ -1,7 +1,7 @@
 /* 동물생리학 3 시냅스와 신경계의 통합: 양자 방출 모의실험 — 시냅스 기록, 진폭 히스토그램과 푸아송·이항 예측, 세 가지 m 추정의 비교 */
 Sims.register('mj-quantal-release', {
   title: '양자 방출 모의실험 — 세 가지 방법으로 m 재기',
-  caption: '방출 자리 n 개가 시행마다 서로 독립으로 확률 p 로 소포를 내놓는다(이항 모형). 양자 하나의 크기는 평균 q, 변동 계수 CV(q) 로 흩어지고, 기록 잡음(표준 편차 0.05 mV)이 더해진다. 위에는 최근 시행 몇 개의 EPSP 기록, 오른쪽에는 쌓인 진폭 히스토그램과 같은 n·p·q 의 이항 예측(보라 실선), 같은 평균 m = np 의 푸아송 예측(빨강 점선)이 나온다. 아래 막대는 직접법(평균/q), 실패 횟수법(ln(N/n₀), 진폭이 q/2 미만이면 실패), 변동 계수법((1 + CV(q)²)/CV², 잡음 분산을 뺌)으로 구한 m 과 참값 np 의 비교이다. n 을 줄이고 p 를 키워 보면(같은 m 이어도) 실패가 푸아송보다 적고 분산이 작아져, 푸아송을 가정한 두 방법이 m 을 부풀린다. 난수는 고정된 씨앗에서 시작하므로 같은 조작은 같은 자료를 만든다.',
+  caption: '방출 자리 n 개가 시행마다 서로 독립으로 확률 p 로 소포를 내놓는다(이항 모형). 양자 하나의 크기는 평균 q, 변동 계수 CV(q) 로 흩어지고, 기록 잡음(표준 편차 0.05 mV)이 더해진다. 최근 시행 몇 개의 EPSP 기록과 함께, 분포 그래프에는 쌓인 진폭 히스토그램과 같은 n·p·q 의 이항 예측(보라 실선), 같은 평균 m = np 의 푸아송 예측(빨강 점선)이 나온다. 아래 막대는 직접법(평균/q), 실패 횟수법(ln(N/n₀), 진폭이 q/2 미만이면 실패), 변동 계수법((1 + CV(q)²)/CV², 잡음 분산을 뺌)으로 구한 m 과 참값 np 의 비교이다. n 을 줄이고 p 를 키워 보면(같은 m 이어도) 실패가 푸아송보다 적고 분산이 작아져, 푸아송을 가정한 두 방법이 m 을 부풀린다. 난수는 고정된 씨앗에서 시작하므로 같은 조작은 같은 자료를 만든다.',
   init: function (api) {
     var NOISE = 0.05;
     var st = { n: 50, p: 0.04, q: 0.40, cvq: 0.2, amps: [], ks: [], sweeps: [], seed: 12, auto: false };
@@ -106,17 +106,18 @@ Sims.register('mj-quantal-release', {
       // ── m 추정 막대 ──
       var B = L.B, vals = E ? [['직접법', E.dir], ['실패 횟수법', E.fl], ['변동 계수법', E.cv]] : [];
       var vmax = Math.max(m * 2, 1); vals.forEach(function (v) { if (isFinite(v[1])) vmax = Math.max(vmax, v[1] * 1.1); });
-      var bx = function (v) { return B.x + Math.min(v, vmax) / vmax * B.w; };
+      var room = 72;   // 막대 오른쪽에 값 글자 자리를 늘 남긴다(좁은 화면에서도 겹치지 않게)
+      var bx = function (v) { return B.x + Math.min(v, vmax) / vmax * (B.w - room); };
       ctx.fillStyle = T.figInk; ctx.textAlign = 'left'; ctx.fillText('추정한 m 과 참값', B.x - 60, B.y - 8);
       vals.forEach(function (v, i) {
         var y = B.y + 6 + i * (B.h / 3);
         ctx.fillStyle = T.figInk; ctx.textAlign = 'right'; ctx.font = '11px ' + T.fontBody; ctx.fillText(v[0], B.x - 6, y + 12);
         ctx.fillStyle = [T.figTeal, T.figAmber, T.figBlue][i];
-        var w = isFinite(v[1]) ? bx(v[1]) - B.x : B.w;
+        var w = isFinite(v[1]) ? bx(v[1]) - B.x : B.w - room;
         ctx.fillRect(B.x, y, w, Math.min(18, B.h / 3 - 8));
         ctx.fillStyle = T.figInk; ctx.textAlign = 'left';
         var lab = isFinite(v[1]) ? v[1].toFixed(2) : '구할 수 없음';
-        var lx = B.x + w + 4; if (lx > B.x + B.w - 40) { lx = B.x + 4; ctx.fillStyle = T.figPaper; }
+        var lx = B.x + w + 4;
         ctx.fillText(lab, lx, y + 13);
       });
       ctx.strokeStyle = T.figRed; ctx.lineWidth = 2; ctx.setLineDash([4, 3]); ctx.beginPath(); ctx.moveTo(bx(m), B.y); ctx.lineTo(bx(m), B.y + B.h); ctx.stroke(); ctx.setLineDash([]);

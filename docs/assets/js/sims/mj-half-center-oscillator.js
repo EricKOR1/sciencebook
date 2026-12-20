@@ -1,10 +1,10 @@
 /* 동물생리학 3 시냅스와 신경계의 통합: 반중추 진동자 — 상호 억제와 순응으로 생기는 리듬, 주기와 τa·I 의 관계, 감각 되먹임에 의한 동조 */
 Sims.register('mj-half-center-oscillator', {
   title: '반중추 진동자 — 상호 억제 + 순응이 만드는 리듬',
-  caption: '굽힘근 반중추 F 와 폄근 반중추 E 의 발화율 모형 τ dr/dt = −r + [I − w·r(상대) − a + s]₊, τa da/dt = −a + g·r 을 풀어(τ = 10 ms, 처음 r(F) = 0.1, 오일러법 0.2 ms 간격) 위 그래프에 그린다. 아래 그래프는 지금의 I·w·g 에서 순응 시간 상수 τa 를 100~1000 ms 로 바꿀 때의 주기이다. τa 를 키우면 주기가 대략 비례해 길어지고, I 를 바꾸어도 주기는 그대로이다(모든 항이 I 에 비례). 순응 g 를 0 으로 하면 먼저 발화한 쪽만 계속 발화하고, 상호 억제 w 를 0 으로 하면 둘 다 일정하게 발화한다. 「감각 되먹임」을 켜면 F 에는 sin 파의 양의 반쪽, E 에는 음의 반쪽(세기 A)이 더해지는데, 입력 빈도가 고유 리듬에서 너무 멀지 않으면 리듬이 그 빈도에 끌려간다(동조). 주기는 계산 뒤쪽 절반에서 r(F) − r(E) 가 음에서 양으로 바뀌는 간격의 평균이다. 발화율은 단위 없는 모형 값이다.',
+  caption: '굽힘근 반중추 F 와 폄근 반중추 E 의 발화율 모형 τ dr/dt = −r + [I − w·r(상대) − a + s]₊, τa da/dt = −a + g·r 을 풀어(τ = 10 ms, 처음 r(F) = 0.1, 오일러법 0.2 ms 간격) 위 그래프에 그린다. 처음 τa 는 400 ms 이다. 아래 주기–τa 그래프는 빈 채로 시작하고, 감각 되먹임을 끈 채 τa(또는 I)를 바꿀 때마다 그때 잰 주기가 점으로 쌓인다(w·g 를 바꾸면 지워진다). τa·I·g·w 를 바꾸어 주기와 발화 양상이 어떻게 달라지는지 직접 재어 보라. 「감각 되먹임」을 켜면 F 에는 sin 파의 양의 반쪽, E 에는 음의 반쪽(세기 A)이 더해지는데, 입력 빈도가 고유 리듬에서 너무 멀지 않으면 리듬이 그 빈도에 끌려간다(동조). 주기는 계산 뒤쪽 절반에서 r(F) − r(E) 가 음에서 양으로 바뀌는 간격의 평균이다. 발화율은 단위 없는 모형 값이다.',
   init: function (api) {
     var TAU = 10, DT = 0.2;
-    var st = { I: 1, w: 2, g: 1.5, ta: 300, fb: false, f: 1.0, A: 0.2 };
+    var st = { I: 1, w: 2, g: 1.5, ta: 400, fb: false, f: 1.0, A: 0.2 };
 
     function simulate(p, T, rec) {
       var r1 = 0.1, r2 = 0, a1 = 0, a2 = 0, n = Math.round(T / DT), out = rec ? { t: [], r1: [], r2: [] } : null;
@@ -34,7 +34,7 @@ Sims.register('mj-half-center-oscillator', {
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.25 : 0.6; }, label: '두 반중추의 발화율 시간 기록과 순응 시간 상수에 따른 주기 그래프' });
     var ctx = cv.ctx;
     var rP = api.readout('주기 '), rS = api.readout('상태 '), rF = api.readout('감각 입력 ');
-    var cur = null, sweep = null, sweepKey = '';
+    var cur = null, sweep = [], sweepKey = '', measuring = false;
 
     function compute() {
       var win = Math.max(3000, st.ta * 9);
@@ -42,13 +42,11 @@ Sims.register('mj-half-center-oscillator', {
       var shown = simulate(p, win, true);
       var longRun = simulate(p, Math.max(20000, st.ta * 60), false);
       cur = { win: win, rec: shown.rec, P: longRun.P, state: longRun.state };
-      var key = [st.I, st.w, st.g].join(',');
-      if (key !== sweepKey) {
-        sweepKey = key; sweep = [];
-        for (var ta = 100; ta <= 1000; ta += 50) {
-          var r = simulate({ I: st.I, w: st.w, g: st.g, ta: ta, fb: false }, Math.max(20000, ta * 60), false);
-          sweep.push([ta, r.state === 'alt' ? r.P : NaN]);
-        }
+      var key = [st.w, st.g].join(',');
+      if (key !== sweepKey) { sweepKey = key; sweep = []; }
+      if (measuring && !st.fb && cur.state === 'alt') {   // 사용자가 바꾼 뒤에만 잰 점을 쌓는다(첫 화면은 빈 그래프)
+        sweep = sweep.filter(function (q) { return q[0] !== st.ta; });
+        sweep.push([st.ta, cur.P]); sweep.sort(function (a, b) { return a[0] - b[0]; });
       }
     }
 
@@ -115,12 +113,8 @@ Sims.register('mj-half-center-oscillator', {
       if (isFinite(cur.P)) pmax = Math.max(pmax, cur.P / 1000);
       pmax = Math.max(1, Math.ceil(pmax * 1.1 * 2) / 2);
       var B = axes(T, L.S, [0, 1000], [0, pmax], '순응 시간 상수 τa (ms)', '주기 (s)');
-      ctx.strokeStyle = T.figViolet; ctx.lineWidth = 2; ctx.beginPath();
-      var started = false;
-      sweep.forEach(function (p) { if (!isFinite(p[1])) { started = false; return; } var x = B.X(p[0]), y = B.Y(p[1] / 1000); if (started) ctx.lineTo(x, y); else { ctx.moveTo(x, y); started = true; } });
-      ctx.stroke();
       ctx.fillStyle = T.figViolet;
-      sweep.forEach(function (p) { if (isFinite(p[1])) { ctx.beginPath(); ctx.arc(B.X(p[0]), B.Y(p[1] / 1000), 2.5, 0, 7); ctx.fill(); } });
+      sweep.forEach(function (p) { if (isFinite(p[1])) { ctx.beginPath(); ctx.arc(B.X(p[0]), B.Y(p[1] / 1000), 4, 0, 7); ctx.fill(); } });
       if (st.fb) {
         var fp = 1 / st.f;
         if (fp <= pmax) {
@@ -133,7 +127,7 @@ Sims.register('mj-half-center-oscillator', {
         ctx.beginPath(); ctx.arc(B.X(st.ta), B.Y(cur.P / 1000), 6, 0, 7); ctx.fill(); ctx.stroke();
       }
       ctx.fillStyle = T.figInk; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left'; ctx.textBaseline = 'top';
-      ctx.fillText('선: 감각 입력 없이 τa 만 바꿀 때', L.S.x + 6, L.S.y + 6);
+      ctx.fillText(sweep.length ? '점: τa 를 바꾸며 잰 주기' : 'τa 를 바꾸면 잰 주기가 쌓인다', L.S.x + 6, L.S.y + 6);
       ctx.fillText('● 지금 설정', L.S.x + 6, L.S.y + 22);
       // 읽기 값
       rP.set(cur.state === 'alt' ? (cur.P / 1000).toFixed(2) + ' s (반주기 ' + (cur.P / 2000).toFixed(2) + ' s)' : '—');
@@ -145,12 +139,13 @@ Sims.register('mj-half-center-oscillator', {
       }
     }
     function update() { compute(); draw(); }
+    function userUpdate() { measuring = true; update(); }
     api.onResize(draw);
 
-    var sI = api.slider({ id: 'mj-half-center-oscillator-I', label: '하행 입력 I', min: 0.5, max: 2, step: 0.1, value: 1, format: function (v) { return v.toFixed(1); }, onInput: function (v) { st.I = v; update(); } });
+    var sI = api.slider({ id: 'mj-half-center-oscillator-I', label: '하행 입력 I', min: 0.5, max: 2, step: 0.1, value: 1, format: function (v) { return v.toFixed(1); }, onInput: function (v) { st.I = v; userUpdate(); } });
     var sW = api.slider({ id: 'mj-half-center-oscillator-w', label: '상호 억제 w', min: 0, max: 3, step: 0.1, value: 2, format: function (v) { return v.toFixed(1); }, onInput: function (v) { st.w = v; update(); } });
     var sG = api.slider({ id: 'mj-half-center-oscillator-g', label: '순응 세기 g', min: 0, max: 3, step: 0.1, value: 1.5, format: function (v) { return v.toFixed(1); }, onInput: function (v) { st.g = v; update(); } });
-    var sT = api.slider({ id: 'mj-half-center-oscillator-ta', label: '순응 시간 상수 τa', min: 100, max: 1000, step: 50, value: 300, format: function (v) { return v + ' ms'; }, onInput: function (v) { st.ta = v; update(); } });
+    var sT = api.slider({ id: 'mj-half-center-oscillator-ta', label: '순응 시간 상수 τa', min: 100, max: 1000, step: 50, value: 400, format: function (v) { return v + ' ms'; }, onInput: function (v) { st.ta = v; userUpdate(); } });
     var g1 = api.group();
     var bFb = api.button('감각 되먹임', function () { st.fb = !st.fb; bFb.setAttribute('aria-pressed', String(st.fb)); update(); }, { toggle: true, parent: g1 });
     var sF = api.slider({ id: 'mj-half-center-oscillator-f', label: '감각 입력 빈도', min: 0.4, max: 3, step: 0.05, value: 1.0, format: function (v) { return v.toFixed(2) + ' Hz'; }, onInput: function (v) { st.f = v; if (st.fb) update(); } });
@@ -160,7 +155,7 @@ Sims.register('mj-half-center-oscillator', {
       Object.keys(o).forEach(function (k) { st[k] = o[k]; });
       sI.set(st.I); sW.set(st.w); sG.set(st.g); sT.set(st.ta); sF.set(st.f); sA.set(st.A);
       bFb.setAttribute('aria-pressed', String(st.fb));
-      update();
+      userUpdate();
     }
     api.button('기본값(활동 B)', function () { preset({ I: 1, w: 2, g: 1.5, ta: 300, fb: false }); }, { parent: g2 });
     api.button('순응 끄기 g = 0', function () { preset({ g: 0, fb: false }); }, { parent: g2 });

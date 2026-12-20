@@ -113,3 +113,5 @@
 - 유전학 7개 단원 공개(293단원, 빌드·qa 통과). R 끝: aphys-10. 시작: V aphys-10
 - W 끝: aphys-9(1386줄). V 끝: aphys-2(그림 16·시뮬 mj-hh-clamp-bench, mj-cable-conduction-race). R 끝: aphys-8. 시작: R aphys-9, VR aphys-2, V aphys-8
 - 식물생리학 경계 메모 작성, 폴더 생성. 시작: W pphys-1·2·3
+- VR 끝: aphys-3(그림 6개 수정 — 신장·굽힘 반사 회로의 좌우, 자율 신경 경로 등). 반중추 시뮬 첫 화면 손질을 같은 담당에게 추가 요청
+- R 끝: aphys-6(1449줄; prev 는 ubio-12 가 맞아 LESSONS·GUIDE 행을 고침). 시작: V aphys-6
