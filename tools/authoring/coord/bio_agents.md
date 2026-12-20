@@ -100,3 +100,4 @@
 - VR 끝: genet-8. 시작: W aphys-10
 - 할 일(빈 자리 생기면): 공개된 그림 18개(genet-3-map-functions, mbio-1-contact-probability, mbio-2-multifork, mbio-2-q-fork-barrier, mbio-5-domain-swap-two-hybrid, mbio-5-nucleosome-cooperativity, mbio-8-lander-waterman, cbio-10-gompertz-growth, cbio-2-constant-field/driving-force/ghk-k-curve/glycocalyx/q-iv-points/q-ussing-chamber/single-channel-record, cbio-4-compartment-curves, cbio-6-two-state, cbio-8-q-ex11-capture-probability)의 날 첨자(_ ^) 글자를 첨자 tspan 으로 정리
 - VR 끝: genet-4. 시작: 공개 그림 18개 첨자 정리
+- VR 끝: genet-6 → 유전학 7개 단원 모두 검수 완료. 공개는 genet-5 결정 대기

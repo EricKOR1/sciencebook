@@ -38,7 +38,7 @@
   <circle cx="126.0" cy="175.1" r="4.5" style="fill:var(--fig-red)"/>
   <line x1="236.1" y1="214.4" x2="134.0" y2="214.4" style="fill:none;stroke:var(--fig-red);stroke-width:1.4;stroke-linecap:round"/>
   <polygon points="130.0,214.4 137.1,210.6 134.4,214.4 137.1,218.2" style="fill:var(--fig-red)"/>
-  <text x="240.1" y="219.4" text-anchor="start" style="font-size:15px;fill:var(--fig-red)">t_max = ln(k₂/k₁)/(k₂ − k₁)</text>
+  <text x="240.1" y="219.4" text-anchor="start" style="font-size:15px;fill:var(--fig-red)">t<tspan dy="4.2" style="font-size:10.8px">max</tspan><tspan dy="-4.2"> = ln(k₂/k₁)/(k₂ − k₁)</tspan></text>
   <line x1="580.0" y1="70.0" x2="620.0" y2="70.0" style="fill:none;stroke:var(--fig-blue);stroke-width:2.6;stroke-linecap:round"/>
   <text x="580.0" y="92.0" text-anchor="start" style="font-size:15px;fill:var(--fig-ink)">A₁ 소포체</text>
   <text x="580.0" y="110.0" text-anchor="start" style="font-size:13px;fill:var(--fig-muted)">실선</text>

@@ -1,6 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t-genet-6-recombinant-narrowing d-genet-6-recombinant-narrowing">
   <title id="t-genet-6-recombinant-narrowing">그림 유전학 6-6 재조합체로 후보 구간 좁히기(모식)</title>
-  <desc id="d-genet-6-recombinant-narrowing">표지 M1–M5 가 놓인 염색체 구간 아래에 재조합체 6개를 그렸다. 짙은 부분은 돌연변이 계통, 옅은 부분은 야생형 계통에서 온 것이고, 다른 상동 염색체는 모두 돌연변이 계통에서 왔다고 둔다. 전환점이 M2 왼쪽이거나 M2–M3 사이인 개체는 야생형, M3–M4 사이 이후인 개체는 돌연변이 표현형이므로, 돌연변이 자리는 M2 와 M4 사이에 남는다.</desc>
+  <desc id="d-genet-6-recombinant-narrowing">표지 M1–M5 가 놓인 염색체 구간 아래에 재조합체 6개를 그렸다. 빗금 친 부분은 돌연변이 계통, 빗금 없는 부분은 야생형 계통에서 온 것이고, 다른 상동 염색체는 모두 돌연변이 계통에서 왔다고 둔다. 전환점이 M2 왼쪽이거나 M2–M3 사이인 개체는 야생형, M3–M4 사이 이후인 개체는 돌연변이 표현형이므로, 돌연변이 자리는 M2 와 M4 사이에 남는다.</desc>
+  <defs><pattern id="genet-6-recombinant-narrowing-hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" style="stroke:var(--fig-violet);stroke-width:3.2"/></pattern></defs>
   <rect x="80.0" y="48.0" width="560.0" height="16.0" rx="8" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.4"/>
   <line x1="130.0" y1="42.0" x2="130.0" y2="70.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2;stroke-linecap:round"/>
   <text x="130.0" y="36.0" text-anchor="middle" style="font-size:15px;fill:var(--fig-ink);font-weight:700">M1</text>
@@ -16,7 +17,8 @@
   <line x1="245.0" y1="70.0" x2="245.0" y2="352.0" style="fill:none;stroke:var(--fig-amber);stroke-width:1.6;stroke-linecap:round;stroke-dasharray:6 5"/>
   <line x1="475.0" y1="70.0" x2="475.0" y2="352.0" style="fill:none;stroke:var(--fig-amber);stroke-width:1.6;stroke-linecap:round;stroke-dasharray:6 5"/>
   <text x="68.0" y="112.0" text-anchor="end" style="font-size:14px;fill:var(--fig-muted)">1</text>
-  <rect x="80.0" y="100.0" width="20.0" height="16.0" rx="0" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1"/>
+  <rect x="80.0" y="100.0" width="20.0" height="16.0" rx="0" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1"/>
+  <rect x="80.0" y="100.0" width="20.0" height="16.0" style="fill:url(#genet-6-recombinant-narrowing-hatch);stroke:var(--fig-violet);stroke-width:1"/>
   <rect x="100.0" y="100.0" width="540.0" height="16.0" rx="0" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1"/>
   <line x1="130.0" y1="97.0" x2="130.0" y2="119.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;opacity:0.500"/>
   <line x1="245.0" y1="97.0" x2="245.0" y2="119.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;opacity:0.500"/>
@@ -25,7 +27,8 @@
   <line x1="590.0" y1="97.0" x2="590.0" y2="119.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;opacity:0.500"/>
   <text x="652.0" y="113.0" text-anchor="start" style="font-size:14px;fill:var(--fig-green);font-weight:700">야생형</text>
   <text x="68.0" y="152.0" text-anchor="end" style="font-size:14px;fill:var(--fig-muted)">2</text>
-  <rect x="80.0" y="140.0" width="110.0" height="16.0" rx="0" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1"/>
+  <rect x="80.0" y="140.0" width="110.0" height="16.0" rx="0" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1"/>
+  <rect x="80.0" y="140.0" width="110.0" height="16.0" style="fill:url(#genet-6-recombinant-narrowing-hatch);stroke:var(--fig-violet);stroke-width:1"/>
   <rect x="190.0" y="140.0" width="450.0" height="16.0" rx="0" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1"/>
   <line x1="130.0" y1="137.0" x2="130.0" y2="159.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;opacity:0.500"/>
   <line x1="245.0" y1="137.0" x2="245.0" y2="159.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;opacity:0.500"/>
@@ -34,7 +37,8 @@
   <line x1="590.0" y1="137.0" x2="590.0" y2="159.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;opacity:0.500"/>
   <text x="652.0" y="153.0" text-anchor="start" style="font-size:14px;fill:var(--fig-green);font-weight:700">야생형</text>
   <text x="68.0" y="192.0" text-anchor="end" style="font-size:14px;fill:var(--fig-muted)">3</text>
-  <rect x="80.0" y="180.0" width="210.0" height="16.0" rx="0" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1"/>
+  <rect x="80.0" y="180.0" width="210.0" height="16.0" rx="0" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1"/>
+  <rect x="80.0" y="180.0" width="210.0" height="16.0" style="fill:url(#genet-6-recombinant-narrowing-hatch);stroke:var(--fig-violet);stroke-width:1"/>
   <rect x="290.0" y="180.0" width="350.0" height="16.0" rx="0" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1"/>
   <line x1="130.0" y1="177.0" x2="130.0" y2="199.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;opacity:0.500"/>
   <line x1="245.0" y1="177.0" x2="245.0" y2="199.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;opacity:0.500"/>
@@ -43,7 +47,8 @@
   <line x1="590.0" y1="177.0" x2="590.0" y2="199.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;opacity:0.500"/>
   <text x="652.0" y="193.0" text-anchor="start" style="font-size:14px;fill:var(--fig-green);font-weight:700">야생형</text>
   <text x="68.0" y="232.0" text-anchor="end" style="font-size:14px;fill:var(--fig-muted)">4</text>
-  <rect x="80.0" y="220.0" width="340.0" height="16.0" rx="0" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1"/>
+  <rect x="80.0" y="220.0" width="340.0" height="16.0" rx="0" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1"/>
+  <rect x="80.0" y="220.0" width="340.0" height="16.0" style="fill:url(#genet-6-recombinant-narrowing-hatch);stroke:var(--fig-violet);stroke-width:1"/>
   <rect x="420.0" y="220.0" width="220.0" height="16.0" rx="0" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1"/>
   <line x1="130.0" y1="217.0" x2="130.0" y2="239.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;opacity:0.500"/>
   <line x1="245.0" y1="217.0" x2="245.0" y2="239.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;opacity:0.500"/>
@@ -52,7 +57,8 @@
   <line x1="590.0" y1="217.0" x2="590.0" y2="239.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;opacity:0.500"/>
   <text x="652.0" y="233.0" text-anchor="start" style="font-size:14px;fill:var(--fig-red);font-weight:700">돌연변이</text>
   <text x="68.0" y="272.0" text-anchor="end" style="font-size:14px;fill:var(--fig-muted)">5</text>
-  <rect x="80.0" y="260.0" width="455.0" height="16.0" rx="0" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1"/>
+  <rect x="80.0" y="260.0" width="455.0" height="16.0" rx="0" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1"/>
+  <rect x="80.0" y="260.0" width="455.0" height="16.0" style="fill:url(#genet-6-recombinant-narrowing-hatch);stroke:var(--fig-violet);stroke-width:1"/>
   <rect x="535.0" y="260.0" width="105.0" height="16.0" rx="0" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1"/>
   <line x1="130.0" y1="257.0" x2="130.0" y2="279.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;opacity:0.500"/>
   <line x1="245.0" y1="257.0" x2="245.0" y2="279.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;opacity:0.500"/>
@@ -61,7 +67,8 @@
   <line x1="590.0" y1="257.0" x2="590.0" y2="279.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;opacity:0.500"/>
   <text x="652.0" y="273.0" text-anchor="start" style="font-size:14px;fill:var(--fig-red);font-weight:700">돌연변이</text>
   <text x="68.0" y="312.0" text-anchor="end" style="font-size:14px;fill:var(--fig-muted)">6</text>
-  <rect x="80.0" y="300.0" width="542.0" height="16.0" rx="0" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1"/>
+  <rect x="80.0" y="300.0" width="542.0" height="16.0" rx="0" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1"/>
+  <rect x="80.0" y="300.0" width="542.0" height="16.0" style="fill:url(#genet-6-recombinant-narrowing-hatch);stroke:var(--fig-violet);stroke-width:1"/>
   <rect x="622.0" y="300.0" width="18.0" height="16.0" rx="0" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1"/>
   <line x1="130.0" y1="297.0" x2="130.0" y2="319.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;opacity:0.500"/>
   <line x1="245.0" y1="297.0" x2="245.0" y2="319.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-linecap:round;opacity:0.500"/>
@@ -71,9 +78,10 @@
   <text x="652.0" y="313.0" text-anchor="start" style="font-size:14px;fill:var(--fig-red);font-weight:700">돌연변이</text>
   <text x="652.0" y="88.0" text-anchor="start" style="font-size:13px;fill:var(--fig-muted)">표현형</text>
   <text x="360.0" y="370.0" text-anchor="middle" style="font-size:15px;fill:var(--fig-amber);font-weight:700">남은 후보 구간(M2–M4)</text>
-  <rect x="80.0" y="378.0" width="18.0" height="12.0" rx="0" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1"/>
-  <text x="104.0" y="389.0" text-anchor="start" style="font-size:13px;fill:var(--fig-ink)">돌연변이 계통 유래</text>
-  <rect x="240.0" y="378.0" width="18.0" height="12.0" rx="0" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1"/>
-  <text x="264.0" y="389.0" text-anchor="start" style="font-size:13px;fill:var(--fig-ink)">야생형 계통 유래</text>
-  <text x="395.0" y="389.0" text-anchor="start" style="font-size:13px;fill:var(--fig-muted)">(짙은 부분에 돌연변이 자리가 들면 돌연변이 표현형)</text>
+  <rect x="40.0" y="378.0" width="18.0" height="12.0" rx="0" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1"/>
+  <rect x="40.0" y="378.0" width="18.0" height="12.0" style="fill:url(#genet-6-recombinant-narrowing-hatch);stroke:var(--fig-violet);stroke-width:1"/>
+  <text x="64.0" y="389.0" text-anchor="start" style="font-size:13px;fill:var(--fig-ink)">돌연변이 계통 유래(빗금)</text>
+  <rect x="230.0" y="378.0" width="18.0" height="12.0" rx="0" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1"/>
+  <text x="254.0" y="389.0" text-anchor="start" style="font-size:13px;fill:var(--fig-ink)">야생형 계통 유래</text>
+  <text x="385.0" y="389.0" text-anchor="start" style="font-size:13px;fill:var(--fig-muted)">(빗금 부분에 돌연변이 자리가 들면 돌연변이 표현형)</text>
 </svg>

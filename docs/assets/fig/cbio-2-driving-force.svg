@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" role="img" aria-labelledby="t-cbio-2-driving-force d-cbio-2-driving-force">
-  <title id="t-cbio-2-driving-force">그림 세포생물학 2-7 이온별 전기 화학적 구동력(37 °C, V_m = −60 mV)</title>
+  <title id="t-cbio-2-driving-force">그림 세포생물학 2-7 이온별 전기 화학적 구동력(37 °C, 막 전위 −60 mV)</title>
   <desc id="d-cbio-2-driving-force">세로축은 막 전위(mV)이다. 이온마다 평형 전위 E_X(짧은 가로 막대: E_K −89, E_Cl −35, E_H −12, E_Na +67, E_Ca +125 mV)에서 막 전위 V_m = −60 mV(굵은 점선)까지 화살표를 그렸고, 화살표 길이가 구동력 V_m − E_X 의 크기이다. 양이온은 V_m − E_X 가 양수(화살표가 위)이면 밖으로, 음수(아래)이면 안으로 수동적으로 흐른다. 음이온은 해석이 반대이다. 그래서 K⁺ 와 Cl⁻ 은 밖으로, H⁺·Na⁺·Ca²⁺ 는 안으로 흐르려 한다.</desc>
   <style>.cbio-2-driving-force-t{font-size:14px;fill:var(--fig-ink)} .cbio-2-driving-force-s{font-size:13px;fill:var(--fig-muted)} .cbio-2-driving-force-b{font-size:14px;fill:var(--fig-ink);font-weight:700} .cbio-2-driving-force-h{font-size:15px;fill:var(--fig-ink);font-weight:700} .cbio-2-driving-force-r{font-size:14px;fill:var(--fig-red);font-weight:600} .cbio-2-driving-force-g{font-size:14px;fill:var(--fig-green);font-weight:600} .cbio-2-driving-force-bl{font-size:14px;fill:var(--fig-blue);font-weight:600} .cbio-2-driving-force-a{font-size:14px;fill:var(--fig-amber);font-weight:600} .cbio-2-driving-force-v{font-size:14px;fill:var(--fig-violet);font-weight:600} .cbio-2-driving-force-te{font-size:14px;fill:var(--fig-teal);font-weight:600} .cbio-2-driving-force-ac{font-size:14px;fill:var(--fig-accent);font-weight:600} .cbio-2-driving-force-m{font-size:13px;fill:var(--fig-ink)}</style>
   <rect x="90.0" y="40.0" width="440.0" height="360.0" rx="0" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1"/>
@@ -47,7 +47,7 @@
   <text x="83.0" y="44.5" class="cbio-2-driving-force-s" text-anchor="end" style="font-size:13px">+140</text>
   <text x="40.0" y="220.0" class="cbio-2-driving-force-t" text-anchor="middle" transform="rotate(-90 40.0 220.0)">전위 (mV)</text>
   <line x1="90.0" y1="316.9" x2="530.0" y2="316.9" style="fill:none;stroke:var(--fig-ink);stroke-width:3;stroke-dasharray:9 5"/>
-  <text x="538.0" y="321.9" class="cbio-2-driving-force-b">V_m = −60</text>
+  <text x="538.0" y="321.9" class="cbio-2-driving-force-b">V<tspan dy="3.92" style="font-size:10.1px">m</tspan><tspan dy="-3.92"> = −60</tspan></text>
   <line x1="108.0" y1="357.1" x2="160.0" y2="357.1" style="fill:none;stroke:var(--fig-blue);stroke-width:4"/>
   <text x="134.0" y="376.1" class="cbio-2-driving-force-bl" text-anchor="middle" style="font-size:13px">K⁺  E = −89</text>
   <line x1="134.0" y1="357.1" x2="134.0" y2="325.7" style="fill:none;stroke:var(--fig-blue);stroke-width:2.6"/>
@@ -73,8 +73,8 @@
   <line x1="486.0" y1="60.8" x2="486.0" y2="308.1" style="fill:none;stroke:var(--fig-violet);stroke-width:2.6"/>
   <polygon points="486.0,316.9 492.0,305.9 480.0,305.9" style="fill:var(--fig-violet)"/>
   <text x="478.0" y="193.8" class="cbio-2-driving-force-v" text-anchor="end" style="font-size:13px">−185 안으로</text>
-  <text x="538.0" y="60.0" class="cbio-2-driving-force-b" style="font-size:13px">화살표: E_X → V_m</text>
-  <text x="538.0" y="80.0" class="cbio-2-driving-force-m">길이 = 구동력 V_m − E_X</text>
+  <text x="538.0" y="60.0" class="cbio-2-driving-force-b" style="font-size:13px">화살표: E<tspan dy="3.64" style="font-size:9.4px">X</tspan><tspan dy="-3.64"> → V</tspan><tspan dy="3.64" style="font-size:9.4px">m</tspan></text>
+  <text x="538.0" y="80.0" class="cbio-2-driving-force-m">길이 = 구동력 V<tspan dy="3.64" style="font-size:9.4px">m</tspan><tspan dy="-3.64"> − E</tspan><tspan dy="3.64" style="font-size:9.4px">X</tspan></text>
   <text x="538.0" y="110.0" class="cbio-2-driving-force-b" style="font-size:13px">양이온:</text>
   <text x="538.0" y="129.0" class="cbio-2-driving-force-m">위(+) → 밖으로</text>
   <text x="538.0" y="147.0" class="cbio-2-driving-force-m">아래(−) → 안으로</text>
