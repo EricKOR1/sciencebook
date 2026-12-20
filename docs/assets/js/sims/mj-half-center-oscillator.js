@@ -111,7 +111,7 @@ Sims.register('mj-half-center-oscillator', {
       // 주기–τa
       var pmax = 0; sweep.forEach(function (p) { if (isFinite(p[1])) pmax = Math.max(pmax, p[1] / 1000); });
       if (isFinite(cur.P)) pmax = Math.max(pmax, cur.P / 1000);
-      pmax = Math.max(1, Math.ceil(pmax * 1.1 * 2) / 2);
+      pmax = Math.max(1.5, Math.ceil(pmax * 1.1 * 2) / 2);
       var B = axes(T, L.S, [0, 1000], [0, pmax], '순응 시간 상수 τa (ms)', '주기 (s)');
       ctx.fillStyle = T.figViolet;
       sweep.forEach(function (p) { if (isFinite(p[1])) { ctx.beginPath(); ctx.arc(B.X(p[0]), B.Y(p[1] / 1000), 4, 0, 7); ctx.fill(); } });
