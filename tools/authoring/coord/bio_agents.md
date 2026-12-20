@@ -119,3 +119,4 @@
 - R 끝: aphys-9(1390줄; 역류 증폭 유도·문제 9·14 수정). 시작: V aphys-9
 - VR 끝: aphys-2(단일 통로 그림을 예제 12 와 맞춤, 케이블 시뮬 caption 보충). 시작: W pphys-4·5
 - V 끝: aphys-5(그림 16·시뮬 mj-afterload-bench, mj-motor-unit-pool). 시작: VR aphys-5
+- V 끝: aphys-4(그림 21·시뮬 mj-cochlea-traveling-wave, mj-retina-receptive-field). 시작: VR aphys-4

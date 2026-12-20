@@ -78,8 +78,8 @@ Sims.register('mj-heat-balance-bench', {
       if (w < 560) { curve(T, { x: 0, y: 0, w: w, h: h * 0.58 }); timeG(T, { x: 0, y: h * 0.6, w: w, h: h * 0.4 }); }
       else { curve(T, { x: 0, y: 0, w: w * 0.58, h: h }); timeG(T, { x: w * 0.6, y: 0, w: w * 0.4, h: h }); }
     }
-    function frame(T, r, x0, x1, y0, y1, xs, ys, xlab, ylab, yfmt) {
-      var L = r.x + 46, R = r.x + r.w - 12, Tp = r.y + 34, B = r.y + r.h - 36;
+    function frame(T, r, x0, x1, y0, y1, xs, ys, xlab, ylab, yfmt, top) {
+      var L = r.x + 46, R = r.x + r.w - 12, Tp = r.y + (top || 34), B = r.y + r.h - 36;
       var sx = function (v) { return L + (v - x0) / (x1 - x0) * (R - L); };
       var sy = function (v) { return B - (Math.max(y0, Math.min(y1, v)) - y0) / (y1 - y0) * (B - Tp); };
       ctx.lineWidth = 1; ctx.strokeStyle = T.rule; ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontMono;
@@ -113,8 +113,8 @@ Sims.register('mj-heat-balance-bench', {
       ctx.stroke(); ctx.restore();
       // 이름표
       ctx.font = '11px ' + T.fontBody; ctx.fillStyle = T.figInk; ctx.textAlign = 'center';
-      lab(a, m.Tlc, '하한 ' + fs(m.Tlc, 0) + ' °C', T.figGreen, a.B - 6);
-      lab(a, m.Tuc, '상한 ' + fs(m.Tuc, 0) + ' °C', T.figGreen, a.B - 22);
+      lab(a, m.Tlc, '하한 ' + fs(m.Tlc, 0) + ' °C', T.figGreen, a.sy(7.6));
+      lab(a, m.Tuc, '상한 ' + fs(m.Tuc, 0) + ' °C', T.figGreen, a.sy(6.4));
       // 지금 점
       var Hn = m.H(st.Ta) / m.BMR, over = Hn > 10;
       ctx.fillStyle = over ? T.figRed : T.figAmber; ctx.strokeStyle = T.paper; ctx.lineWidth = 2;
@@ -136,7 +136,7 @@ Sims.register('mj-heat-balance-bench', {
       lo = Math.floor(lo / 10) * 10; hi = Math.ceil(hi / 5) * 5;
       var ys = []; var stp = (hi - lo) > 40 ? 20 : 10; for (var v = Math.ceil(lo / stp) * stp; v <= hi; v += stp) ys.push(v);
       var xs = [0, win / 2, win];
-      var a = frame(T, r, 0, win, lo, hi, xs, ys, '시간 (h)', '체온 (°C) — 최대로 열을 낼 때', function (v) { return fs(v, 0); });
+      var a = frame(T, r, 0, win, lo, hi, xs, ys, '시간 (h)', '체온 (°C) — 최대로 열을 낼 때', function (v) { return fs(v, 0); }, 56);
       // 주변 온도
       ctx.setLineDash([5, 4]); ctx.strokeStyle = T.figMuted; ctx.lineWidth = 1.2;
       ctx.beginPath(); ctx.moveTo(a.L, a.sy(st.Ta)); ctx.lineTo(a.R, a.sy(st.Ta)); ctx.stroke(); ctx.setLineDash([]);
@@ -150,10 +150,10 @@ Sims.register('mj-heat-balance-bench', {
       }
       ctx.stroke();
       ctx.font = '600 12px ' + T.fontBody; ctx.textAlign = 'left'; ctx.fillStyle = over ? T.figRed : T.figGreen;
-      ctx.fillText(over ? '열이 모자라 체온이 떨어진다' : '체온 유지 (필요량 ≤ 최대)', a.L + 6, a.Tp + 16);
+      ctx.fillText(over ? '열이 모자라 체온이 떨어진다' : '체온 유지 (필요량 ≤ 최대)', a.L, r.y + 36);
       if (over) {
         ctx.font = '11px ' + T.fontBody; ctx.fillStyle = T.figInk;
-        ctx.fillText('τ = ' + fmtT(m.tau) + ', 수렴 ' + fs(Teq, 1) + ' °C', a.L + 6, a.Tp + 32);
+        ctx.fillText('τ = ' + fmtT(m.tau) + ', 수렴 ' + fs(Teq, 1) + ' °C', a.L, r.y + 51);
       }
     }
     api.onResize(draw);
