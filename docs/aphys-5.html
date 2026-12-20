@@ -10,7 +10,7 @@
 <link rel="stylesheet" href="assets/katex/katex.min.css">
 <link rel="stylesheet" href="assets/book.css">
 <script src="assets/js/book.js" defer></script>
-
+<script src="assets/js/sims/mj-afterload-bench.js" defer></script>
 </head>
 <body class="" data-lesson="aphys-5" data-title="근육과 운동" data-where="동물생리학">
 <header class="topbar">
@@ -1183,7 +1183,7 @@ M1001 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
 </svg>
 </div><figcaption><b>그림 동물생리학 5-5 힘–속도 곡선(힐의 식)과 일률 곡선</b> 가로축은 하중 f = F/F₀. 파란 실선은 k = 0.25 인 힐의 쌍곡선 v/vmax = k(1 − f)/(f + k), 회색 실선은 k = 0.1(더 휜 곡선)이다. 초록 파선은 일률 P = f·v(오른쪽 축, k = 0.25)로 f* = √(k² + k) − k = 0.309 에서 최대 0.095 F₀vmax 이다. f &gt; 1 의 점선은 늘어나는 근육(신장성 수축)의 힘으로, 힐의 식이 아닌 모식(약 1.6 F₀ 에서 평평)이다.</figcaption></figure>
 
-
+<figure class="sim" id="sim-mj-afterload-bench" data-sim="mj-afterload-bench"><noscript>이 애니메이션은 자바스크립트가 필요하다.</noscript></figure>
 
 <h4 id="분자로-본-힘-속도-관계">분자로 본 힘–속도 관계</h4>
 <p>왜 빨리 줄어들수록 힘이 작은가? 세포생물학 5 ⑦에서 무부하 속도는 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4831em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">v</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">d</span><span class="mord">/</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.1132em;">τ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.1132em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord text mtight"><span class="mord mtight">on</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span>, 곧 머리가 떨어지는 빠르기가 정했다. 하중이 있으면 필라멘트가 빨리 미끄러질수록 머리는 붙은 뒤 짧은 시간만 힘을 내고 끌려가며, 일부는 행정을 마친 뒤에도 떨어지지 못해 <strong>음의 힘</strong>(끌림)을 낸다. 붙어 있는 머리 수와 머리당 평균 힘이 모두 속도에 따라 줄어드는 것이다. 이 생각을 붙음·떨어짐 속도 상수의 함수로 식을 세운 것이 헉슬리의 1957년 모형이다(STEP 5). 한편 근육이 일을 할 때 그만큼 더 많은 에너지를 쓴다는 <strong>펜 효과</strong>(Fenn effect)는, 근육이 하중에 따라 ATP 소비율을 스스로 조절한다는 뜻이다. 교차 다리 순환의 속도가 필라멘트의 움직임에 묶여 있기 때문이다.</p>
@@ -3348,7 +3348,7 @@ M834 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
   <line x1="322" y1="180" x2="341" y2="180" style="fill:none;stroke:var(--fig-ink);stroke-width:2.6"/>
   <polygon points="352,180 341,174.5 341,185.5" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
   <text x="344" y="168" text-anchor="middle" class="aphys-5-q-pennate-parallel-b">F</text>
-  <text x="22" y="204" text-anchor="start" class="aphys-5-q-pennate-parallel-s">힘줄</text>
+  <text x="22" y="170" text-anchor="start" class="aphys-5-q-pennate-parallel-s">힘줄</text>
   <line x1="296.8" y1="198.8" x2="231.1" y2="222.7" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
   <line x1="291.4" y1="183.8" x2="298.6" y2="203.5" style="fill:none;stroke:var(--fig-ink);stroke-width:0.9"/>
   <line x1="225.6" y1="207.7" x2="232.8" y2="227.4" style="fill:none;stroke:var(--fig-ink);stroke-width:0.9"/>
