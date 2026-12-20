@@ -97,3 +97,4 @@
 - R 끝: aphys-3. 시작: V aphys-3
 - VR 끝: genet-7. 시작: W aphys-8·9
 - R 끝: aphys-2(불응기 표 재계산 등 중대 3). 시작: V aphys-2(표 독립 재검산 포함)
+- VR 끝: genet-8. 시작: W aphys-10
