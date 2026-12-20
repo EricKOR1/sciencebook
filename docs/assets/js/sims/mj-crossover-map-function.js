@@ -182,7 +182,8 @@
           ctx.fillStyle = T.figRed; ctx.beginPath(); ctx.arc(bx + bw * 0.35, y1 - pois[k] / ym * (y1 - y0), 3.5, 0, 7); ctx.fill();
           if (bw > 14 || k % 2 === 0) txt(String(k), bx + bw * 0.35, y1 + 14, T.figMuted, 'center', 11);
         }
-        txt('막대: 모의   ● 푸아송(평균 2d)', x1, y0 + 2, T.figMuted, 'right', 11);
+        txt('● 푸아송(평균 2d)', x1, y0 + 2, T.figRed, 'right', 11);
+        txt('막대: 모의', x1, y0 + 16, T.figBlue, 'right', 11);
       }
       function drawGraph(T, b) {
         var x0 = b[0] + 44, x1 = b[0] + b[2] - 8, y0 = b[1] + 14, y1 = b[1] + b[3] - 34;
@@ -223,8 +224,9 @@
       }
       api.onResize(draw);
       // 첫 화면: 기본 d 에서 한 번 계산해 둔다(움직임 없이)
-      for (var i = 0; i < s.N; i++) one();
-      finish(); draw(); report();
+      var show = null;
+      for (var i = 0; i < s.N; i++) { one(); if (last.pos.length >= 2 && !show) show = last; }
+      finish(); if (show) last = show; draw(); report();
     },
   });
 })();
