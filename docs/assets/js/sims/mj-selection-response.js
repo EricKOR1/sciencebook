@@ -73,14 +73,14 @@
     title: '인위 선발 모의실험 — R = h²S 는 언제 맞고, 반응은 언제 멈추는가',
     caption: '증가 대립유전자 하나의 효과가 같은(a = 1) 자리 L 개와 정규 분포 환경 편차로 표현형을 만들고, 매 세대 위(또는 아래) 몇 %를 골라 무작위로 짝지어 다음 세대를 낳는다. ' +
       '▶ 를 눌러 세대를 진행하며 (나)의 실제 평균(실선)과 매 세대 h²S 로 쌓은 예측(점선), (다)의 실현 유전율 기울기, (라)의 상가 분산 감소를 견주어 보자. 자리 수를 1~2 개로 줄이면 대립유전자가 곧 고정되어 반응이 평탄해지고, 집단을 20 마리로 줄이면 부동 때문에 반응이 들쭉날쭉해진다. ' +
-      '단순화: 처음 대립유전자 빈도는 모든 자리에서 0.5, 자리 사이 연관·상위·돌연변이·자연 선발은 없고, 암수 구별 없이 선발된 개체끼리 무작위로 짝짓는다. h² 는 대립유전자 빈도로 계산한 V_A 를 그 세대의 표현형 분산으로 나눈 값이다.',
+      '단순화: 처음 대립유전자 빈도는 모든 자리에서 0.5, 자리 사이 연관·상위·돌연변이·자연 선발은 없고, 암수 구별 없이 선발된 개체끼리 무작위로 짝짓는다. h² 는 대립유전자 빈도로 계산한 상가 분산(하디–바인베르크 가정)을 그 세대의 표현형 분산으로 나눈 값이다.',
     init: function (api) {
       var st = { L: 20, H2: 0.5, d: 0, frac: 0.10, N: 1000, both: false, seed: 1 };
       var sim = null, playing = false, acc = 0;
       var lock = false;
       function ch(k) { return function (v) { if (lock) return; st[k] = v; reset(); }; }
       var sL = api.slider({ id: NAME + '-L', label: '자리 수 L', min: 1, max: 100, step: 1, value: st.L, onInput: ch('L') });
-      var sH = api.slider({ id: NAME + '-h', label: '처음 유전율 V_G/V_P', min: 0.05, max: 1, step: 0.05, value: st.H2, format: function (v) { return v.toFixed(2); }, onInput: ch('H2') });
+      var sH = api.slider({ id: NAME + '-h', label: '처음 유전율(유전 분산 ÷ 표현형 분산)', min: 0.05, max: 1, step: 0.05, value: st.H2, format: function (v) { return v.toFixed(2); }, onInput: ch('H2') });
       var sD = api.slider({ id: NAME + '-d', label: '우성 정도 d/a', min: 0, max: 1.5, step: 0.1, value: st.d, format: function (v) { return v.toFixed(1); }, onInput: ch('d') });
       var sF = api.slider({ id: NAME + '-f', label: '선발 비율', min: 0.01, max: 0.5, step: 0.01, value: st.frac, format: function (v) { return '위 ' + Math.round(v * 100) + ' %'; }, onInput: ch('frac') });
       var sN = api.slider({ id: NAME + '-n', label: '집단 크기 N', min: 20, max: 1000, step: 10, value: st.N, onInput: ch('N') });
@@ -189,7 +189,7 @@
         function PY(v) { return y1 - Math.max(-0.05 * ym, Math.min(v, ym)) / ym * (y1 - y0); }
         ctx.strokeStyle = T.figMuted; ctx.setLineDash([5, 4]); ctx.lineWidth = 1.4; ctx.beginPath(); ctx.moveTo(PX(0), PY(0));
         var xe = Math.min(xm, ym / h0); ctx.lineTo(PX(xe), PY(xe * h0)); ctx.stroke(); ctx.setLineDash([]);
-        txt('기울기 = 처음 h²', PX(xe) - 4, PY(xe * h0) + 14, 'right', T.figMuted, false, 11);
+        txt('점선 기울기 = 처음 h²', x1 - 6, y1 - 8, 'right', T.figMuted, false, 11);
         rs.forEach(function (r, j) {
           var col = j === 0 ? T.figRed : T.figBlue;
           ctx.fillStyle = col; r.pts.forEach(function (p) { ctx.beginPath(); ctx.arc(PX(p[0]), PY(p[1]), 2.6, 0, 7); ctx.fill(); });
@@ -201,7 +201,7 @@
       }
       function panelVA(T, x0, y0, x1, y1) {
         var lines = sim.lines;
-        frame(T, x0, y0, x1, y1, '(라) 상가 분산(실선, 처음 = 1)과 증가 대립유전자 평균 빈도(점선)');
+        frame(T, x0, y0, x1, y1, x1 - x0 > 380 ? '(라) 상가 분산(실선, 처음 = 1)과 증가 대립유전자 빈도(점선)' : '(라) 상가 분산 ÷ 처음 값(실선), 빈도(점선)');
         function PX(gn) { return x0 + gn / GMAX * (x1 - x0); }
         function PY(v) { return y1 - Math.min(v, 1.25) / 1.25 * (y1 - y0); }
         lines.forEach(function (l, j) {
@@ -234,7 +234,7 @@
           panelReal(T, 44, hh + 22, mid - 16, H - 36);
           panelVA(T, mid + 34, hh + 22, W - 10, H - 36);
         }
-        if (st.both) txt('빨강: 위로 선발, 파랑: 아래로 선발', W - 10, H - 6, 'right', T.figMuted, false, 11);
+        if (st.both) txt('빨강: 위로 선발, 파랑: 아래로 선발', W < 560 ? W - 14 : W - 14, (W < 560 ? H / 4 : 0) + 38, 'right', T.figMuted, false, 11);
         var l = sim.lines[0], n = l.hist.length, r = l.hist[n - 1], prev = n > 1 ? l.hist[n - 2] : null, rz = realized(l);
         rGen.set(String(n - 1) + (n - 1 >= GMAX ? ' (끝)' : ''));
         rH.set(r.h2.toFixed(2) + ' (처음 ' + l.hist[0].h2.toFixed(2) + ')');

@@ -34,12 +34,10 @@
   <line x1="249.0" y1="103.3" x2="207.3" y2="103.3" style="fill:none;stroke:var(--fig-red);stroke-width:1;stroke-linecap:round;stroke-dasharray:2 2"/>
   <line x1="213.3" y1="113.3" x2="213.3" y2="109.1" style="fill:none;stroke:var(--fig-red);stroke-width:1.8;stroke-linecap:round"/>
   <polygon points="213.3,104.3 215.8,109.8 210.9,109.8" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1;stroke-linejoin:round"/>
-  <text x="219.3" y="138.3" text-anchor="middle" style="font-size:13px;fill:var(--fig-red)">F_IS</text>
   <line x1="301.0" y1="103.3" x2="342.7" y2="103.3" style="fill:none;stroke:var(--fig-amber);stroke-width:1;stroke-linecap:round;stroke-dasharray:2 2"/>
   <line x1="372.3" y1="63.3" x2="330.7" y2="63.3" style="fill:none;stroke:var(--fig-amber);stroke-width:1;stroke-linecap:round;stroke-dasharray:2 2"/>
   <line x1="336.7" y1="103.3" x2="336.7" y2="69.1" style="fill:none;stroke:var(--fig-amber);stroke-width:1.8;stroke-linecap:round"/>
   <polygon points="336.7,64.3 339.1,69.8 334.2,69.8" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1;stroke-linejoin:round"/>
-  <text x="342.7" y="113.3" text-anchor="middle" style="font-size:13px;fill:var(--fig-amber)">F_ST</text>
   <path d="M151.7,43.0 L151.7,35.0 L398.3,35.0 L398.3,43.0" style="fill:none;stroke:var(--fig-blue);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round"/>
   <text x="275.0" y="29.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-blue)">F_IT (전체 결핍)</text>
   <line x1="90.0" y1="420.0" x2="460.0" y2="420.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-linecap:round;opacity:0.600"/>
@@ -69,7 +67,7 @@
   <circle cx="275.0" cy="396.0" r="5.0" style="fill:var(--fig-violet);stroke:var(--fig-panel);stroke-width:1.2"/>
   <text x="283.0" y="388.0" text-anchor="start" style="font-size:13px;fill:var(--fig-violet)">Nm = 1 → 0.2</text>
   <circle cx="265.6" cy="391.2" r="5.0" style="fill:var(--fig-amber);stroke:var(--fig-panel);stroke-width:1.2"/>
-  <text x="257.6" y="383.2" text-anchor="end" style="font-size:13px;fill:var(--fig-amber)">예제 13</text>
+  <text x="257.6" y="409.2" text-anchor="end" style="font-size:13px;fill:var(--fig-amber)">예제 13</text>
   <text x="482.0" y="340.0" text-anchor="start" style="font-size:14px;fill:var(--fig-violet);font-weight:700">F_ST ≈ 1/(1 + 4Nm)</text>
   <text x="482.0" y="362.0" text-anchor="start" style="font-size:13px;fill:var(--fig-muted)">평형 섬 모형의 결과</text>
   <text x="482.0" y="382.0" text-anchor="start" style="font-size:13px;fill:var(--fig-muted)">(m 이 아니라 Nm 이 정한다)</text>

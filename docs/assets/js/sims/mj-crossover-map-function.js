@@ -40,7 +40,7 @@
 
   Sims.register('mj-crossover-map-function', {
     title: '감수 분열 교차 모의 — 교차를 세어 지도 함수 만들기',
-    caption: '구간 길이 d 와 간섭 모형을 정하고 "감수 분열 돌리기"를 누르면, 2가 염색체의 네 가닥 위에 교차가 찍히고(위 왼쪽) 사분체 부류(PD·T·NPD)와 재조합 빈도 r 이 쌓인다. 끝나면 r 이 아래 그래프에 점(±95 % 구간)으로 남으니, d 를 바꿔 가며 점을 모아 홀데인·코삼비 곡선과 견주어 보자. 간섭이 없으면 점이 홀데인 곡선에, 간섭이 강할수록 더 위(코삼비 쪽과 그 위)에 놓이고, 교차 수의 분산/평균이 1 보다 작아진다. 교차 수는 평균 2d 의 푸아송(간섭 없음) 또는 계수 모형(교차 사이 간격이 모양 매개변수 ν 인 감마 분포)으로 뽑고, 교차마다 비자매 두 가닥을 무작위로 고른다. "염색 분체 간섭"을 켜면 각 교차가 앞 교차에 참여하지 않은 두 가닥을 고르는 극단적 가정이 되어 r 이 ½ 을 넘을 수 있다. 교차 보장은 넣지 않았다.',
+    caption: '구간 길이 d 와 간섭 모형을 정하고 "감수 분열 돌리기"를 누르면, 2가 염색체의 네 가닥 위에 교차가 찍히고(위 왼쪽) 사분체 부류(PD·T·NPD)와 재조합 빈도 r 이 쌓인다. 끝나면 r 이 아래 그래프에 점(±95 % 구간)으로 남으니, d 를 바꿔 가며 점을 모아 홀데인·코삼비 곡선과 견주어 보자. 간섭이 없으면 점이 홀데인 곡선에, 간섭이 강할수록 더 위(코삼비 쪽과 그 위)에 놓이고, 교차 수의 분산/평균이 1 보다 작아진다. 교차 수는 평균 2d 의 푸아송(간섭 없음) 또는 계수 모형(교차 사이 간격이 모양 매개변수 ν 인 감마 분포)으로 뽑고, 교차마다 비자매 두 가닥을 무작위로 고른다. "염색 분체 간섭"을 켜면 각 교차가 앞 교차에 참여하지 않은 두 가닥을 고르는 극단적 가정이 되어 r 이 ½ 을 넘을 수 있다(매더의 식 r ≤ ½ 은 염색 분체 간섭이 없다는 가정에서만 성립한다. 실제 생물에서는 이 간섭이 거의 없다). 교차 보장은 넣지 않았다.',
     init: function (api) {
       var MODELS = [{ m: 0, name: '없음(ν = 1)', col: 'figBlue' }, { m: 1, name: '중간(ν = 2)', col: 'figAmber' }, { m: 4, name: '강함(ν = 5)', col: 'figRed' }];
       var s = { d: 75, mi: 0, ci: false, N: 2000, seed: 7 };
@@ -187,9 +187,14 @@
       }
       function drawGraph(T, b) {
         var x0 = b[0] + 44, x1 = b[0] + b[2] - 8, y0 = b[1] + 14, y1 = b[1] + b[3] - 34;
-        var X = function (d) { return x0 + d / 200 * (x1 - x0); }, Y = function (r) { return y1 - r / 0.6 * (y1 - y0); };
+        // 세로축 상한: 기본 0.6, 염색 분체 간섭 점이 ½ 을 크게 넘으면 0.1 단위로 늘린다(점이 그래프 밖으로 나가지 않게)
+        var ymax = 0.6;
+        points.forEach(function (p) { ymax = Math.max(ymax, Math.ceil((p.r + 1.96 * p.se) * 10 - 1e-9) / 10); });
+        if (tally.n && run) ymax = Math.max(ymax, Math.ceil(tally.rec / (4 * tally.n) * 10 - 1e-9) / 10);
+        ymax = Math.min(ymax, 1);
+        var X = function (d) { return x0 + d / 200 * (x1 - x0); }, Y = function (r) { return y1 - r / ymax * (y1 - y0); };
         ctx.lineWidth = 1;
-        for (var v = 0; v <= 0.6001; v += 0.1) {
+        for (var v = 0; v <= ymax + 1e-4; v += 0.1) {
           ctx.strokeStyle = T.figLine; ctx.globalAlpha = 0.4; ctx.beginPath(); ctx.moveTo(x0, Y(v)); ctx.lineTo(x1, Y(v)); ctx.stroke(); ctx.globalAlpha = 1;
           txt(v.toFixed(1), x0 - 6, Y(v) + 4, T.figMuted, 'right', 11);
         }
