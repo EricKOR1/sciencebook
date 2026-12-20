@@ -186,8 +186,9 @@
       function drawTrans(x0, y0, w, h) {
         var m = res.meioses[st.show], type = m.type;
         txt('한 번의 감수 분열: ' + TYPE_NAME[type] + (m.xo ? ' · 표지 구간 교차' : ''), x0, y0 + 2, T.figInk, 13, 'left', true);
-        var cx = x0 + w / 2, cy = y0 + h / 2 + 6, A = Math.min(w, h) * 0.3, o = 5;
-        var e = Math.min(1, Math.max(0, (st.t - 0.25) / 0.9)), D = e * h * 0.26;
+        // 두 극으로 갈린 뒤에도 팔이 제목(위)과 결과 글(아래 40 px) 사이에 머물게 한다
+        var top = y0 + 16, bot = y0 + h - 40, cx = x0 + w / 2, cy = (top + bot) / 2, A = Math.min(w * 0.3, (bot - top) * 0.28), o = 5;
+        var e = Math.min(1, Math.max(0, (st.t - 0.25) / 0.9)), D = e * Math.max(0, (bot - top) / 2 - A - o);
         var up = { 0: ['N1', 'N2'], 1: ['N1', 'T2'], 2: ['N1', 'T1'] }[type];
         function dy(n) { return up.indexOf(n) >= 0 ? -D : D; }
         var B = T.figBlue, Am = T.figAmber;

@@ -170,7 +170,7 @@
           if (k) ctx.lineTo(Xb(xv), yy); else ctx.moveTo(Xb(xv), yy);
         }
         ctx.stroke();
-        txt(T, '기무라 이론', B.x + B.w - 4, B.y + 12, T.figViolet, 'right', 11.5);
+        txt(T, '기무라 이론', B.x + B.w - 4, B.y + B.h - 6, T.figViolet, 'right', 11.5);   // 오른쪽 위는 4Ns = 40 의 점과 겹쳐 아래로
         pts.forEach(function (q) {
           if (q.pfix == null || q.x < X0 || q.x > X1) return;
           var isCur = q === cur, col = isCur ? T.figRed : T.figInk, xx = Xb(q.x), r = q.pfix / q.p0;

@@ -42,7 +42,7 @@
     for (i = 0; i < k; i++) ms += line.P[sel[i]];
     ms /= k;
     var thr = (line.P[sel[k - 1]] + line.P[idx[Math.min(k, N - 1)]]) / 2;
-    var rec = { mean: ph.mean, VP: ph.VP, VA: vp.VA, VD: vp.VD, fixed: vp.fixed, pbar: vp.pbar, S: ms - ph.mean, h2: vp.VA / ph.VP, thr: thr, P: Array.prototype.slice.call(line.P) };
+    var rec = { mean: ph.mean, VP: ph.VP, VA: vp.VA, VD: vp.VD, fixed: vp.fixed, pbar: vp.pbar, S: ms - ph.mean, h2: ph.VP > 0 ? vp.VA / ph.VP : 0, thr: thr, P: Array.prototype.slice.call(line.P) };
     rec.pred = rec.h2 * rec.S;
     line.hist.push(rec);
     var ng = new Uint8Array(N * L);

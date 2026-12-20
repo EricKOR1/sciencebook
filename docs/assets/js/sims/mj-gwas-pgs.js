@@ -80,8 +80,8 @@
   Sims.register(NAME, {
     title: 'GWAS 와 다유전자 점수 모의실험 — 표본 크기, 다중 검정, 집단 구조, 이식성',
     caption: 'SNP 20만 개(10개씩 연관 불평형으로 묶인 블록 2만 개)의 연관 검정 결과를 요약 통계 수준에서 모의한다. 표본 크기를 늘리며 (가) 맨해튼 도표의 탑과 (다) 찾은 자리 수가 어떻게 늘어나는지, ' +
-      '환경 평균 차이와 빈도 차이를 올려 집단 구조 교란을 켜면 (나) QQ 도표 전체가 대각선 위로 들리고 λGC 가 1 보다 커지는지, 주성분 보정을 켜면 사라지는지 보자. (라)는 찾은 SNP 로 만든 PGS 가 같은 조상 배경과 다른 조상 배경의 독립 표본에서 설명하는 분산 R², 그리고 점수 상위 10 % 의 형질 분포(옅은 색: 전체)이다. ' +
-      '단순화: 원인 변이는 블록마다 하나이고 효과는 정규 분포, 블록 사이는 독립이다. 다른 조상 배경은 표지와 원인 변이 사이 LD 가 블록마다 약해진 집단으로만 모의했다. 주성분 보정은 교란을 완전히 없앤다고 두었다. 그래프는 모의 자료이며 실제 집단을 나타내지 않는다.',
+      '환경 평균 차이와 빈도 차이를 올려 집단 구조 교란을 켜면 (나) QQ 도표 전체가 대각선 위로 들리고 λGC 가 크게 커지는지, 주성분 보정을 켜면 사라지는지 보자(교란이 없어도 원인 변이가 많으면 참 신호만으로 λGC 가 1 보다 조금 커진다 — ⑪).  (라)는 찾은 SNP 로 만든 PGS 가 같은 조상 배경과 다른 조상 배경의 독립 표본에서 설명하는 분산 R², 그리고 점수 상위 10 % 의 형질 분포(옅은 색: 전체)이다. ' +
+      '단순화: 원인 변이는 블록마다 하나이고 효과는 정규 분포, 블록 사이는 독립이다. 다른 조상 배경은 GWAS 표본과 LD 구조가 달라 표지 SNP 가 원인 변이를 덜 대신하는 표본으로만 모의했다(R² 가 낮아지는 것은 점수를 만든 표본 구성의 한계이며, 집단의 형질이나 우열과는 관계가 없다). 주성분 보정은 교란을 완전히 없앤다고 두었다. 그래프는 모의 자료이며 실제 집단을 나타내지 않는다.',
     init: function (api) {
       var G = genome(2024);
       var st = { Mc: 5000, h2: 0.3, n: 100000, w: 0.5, F: 0.01, env: 0, pc: false, thr: '5e-8', seed: 1 };
@@ -135,7 +135,8 @@
         ctx.strokeStyle = T.figRed; ctx.setLineDash([6, 4]); ctx.lineWidth = 1.4; ctx.beginPath(); ctx.moveTo(x0, PY(an.cut)); ctx.lineTo(x1, PY(an.cut)); ctx.stroke(); ctx.setLineDash([]);
         var st5 = ym > 30 ? 10 : 5;
         for (var t = 0; t <= ym; t += st5) txt(String(t), x0 - 4, PY(t) + 4, 'right', T.figMuted, false, 11);
-        for (var c = 0; c < 22; c++) if (c < 12 || c % 2 === 0) txt(String(c + 1), x0 + (cum[c] + CHR[c] / 2) / tot * (x1 - x0), y1 + 13, 'center', T.figMuted, false, 10);
+        var narrow = x1 - x0 < 420;
+        for (var c = 0; c < 22; c++) if (narrow ? c % 3 === 0 : (c < 12 || c % 2 === 0)) txt(String(c + 1), x0 + (cum[c] + CHR[c] / 2) / tot * (x1 - x0), y1 + 13, 'center', T.figMuted, false, 10);
         txt('염색체', (x0 + x1) / 2, y1 + 27, 'center', T.figInk, false, 11);
         vlabel(T, '−log₁₀ p', x0 - 26, (y0 + y1) / 2);
       }
@@ -164,7 +165,7 @@
         ctx.stroke();
         ctx.fillStyle = T.figRed; ctx.beginPath(); ctx.arc(PX(res.p.n), PY(an.tp), 5, 0, 7); ctx.fill();
         if (an.fp) { ctx.fillStyle = T.figAmber; ctx.beginPath(); ctx.arc(PX(res.p.n), PY(Math.min(top, an.fp)), 4, 0, 7); ctx.fill(); }
-        ['1천', '1만', '10만', '100만'].forEach(function (s, j) { txt(s, PX(Math.pow(10, 3 + j)), y1 + 13, 'center', T.figMuted, false, 11); });
+        ['1천', '1만', '10만', '100만'].forEach(function (s, j) { txt(s, PX(Math.pow(10, 3 + j)), y1 + 13, j === 3 ? 'right' : 'center', T.figMuted, false, 11); });
         txt('0', x0 - 4, y1 + 4, 'right', T.figMuted, false, 11); txt(String(top), x0 - 4, y0 + 10, 'right', T.figMuted, false, 11);
         txt('표본 크기 n (로그) — 선: 기대, 빨강: 참, 주황: 거짓', (x0 + x1) / 2, y1 + 27, 'center', T.figInk, false, 11);
       }
