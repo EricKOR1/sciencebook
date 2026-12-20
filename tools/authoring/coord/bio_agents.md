@@ -78,3 +78,4 @@
 - V 끝: mbio-7 (분자생물학 V 8개 모두 끝). VR 진행: mbio-7 aabc588471736a0fc
 - R 끝: genet-8. V 진행: genet-8 a7c03796f8c421ada. VR 끝: mbio-8 (분자생물학 VR 남은 것 3·7)
 - W 진행: aphys-3 a37a03e0201beb528
+- 2026-12-19 5시간 한도로 12개 중단(VR mbio-3·7, V genet-1·2·3·4·7·8, R genet-6, W aphys-1·2·3)
