@@ -39,7 +39,7 @@ Sims.register('mj-respiratory-exchange-modes', {
     }, { parent: g3, primary: true });
 
     function syncModes() { mBtns.forEach(function (b, i) { b.setAttribute('aria-pressed', MODES[i][0] === st.mode ? 'true' : 'false'); }); }
-    function fm(v, n) { var s = v.toFixed(n); return v < 0 ? s.replace('-', '−') : s; }
+    function fm(v, n) { if (Math.abs(v) < 0.5 * Math.pow(10, -n)) v = 0; var s = v.toFixed(n); return v < 0 ? s.replace('-', '−') : s; }
 
     /* 혈액 쪽 효율 ε = (Pa − Pv̄)/(PI − Pv̄) */
     function eff(mode, r, N, inf) {

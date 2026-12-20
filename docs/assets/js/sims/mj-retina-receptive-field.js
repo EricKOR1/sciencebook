@@ -159,10 +159,10 @@ Sims.register('mj-retina-receptive-field', {
           for (var j = 1; j <= 24000; j++) { var rr = j * 0.00005, v = diskC(rr); if (v > bv) { bv = v; best = rr; } }
           ctx.fillStyle = T.figAmber; ctx.strokeStyle = T.figInk; ctx.beginPath(); ctx.arc(A2.X(best), A2.Y(bv), 5, 0, 7); ctx.fill(); ctx.stroke();
           ctx.fillStyle = T.figInk; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left'; ctx.textBaseline = 'bottom';
-          ctx.fillText('최대 ' + bv.toFixed(3) + ' (r = ' + best.toFixed(3) + '°)', Math.min(A2.X(best) + 8, G.x + G.w - 140), A2.Y(bv) - 4);
+          ctx.fillText('최대(값은 크기 슬라이더로 찾는다)', Math.min(A2.X(best) + 8, G.x + G.w - 190), A2.Y(bv) - 4);
           var inf = 1 - st.ks;
           ctx.strokeStyle = T.figMuted; ctx.setLineDash([5, 4]); ctx.beginPath(); ctx.moveTo(G.x, A2.Y(inf)); ctx.lineTo(G.x + G.w, A2.Y(inf)); ctx.stroke(); ctx.setLineDash([]);
-          ctx.fillStyle = T.figMuted; ctx.textAlign = 'right'; ctx.textBaseline = 'top'; ctx.fillText('화면 전체 ' + inf.toFixed(2), G.x + G.w - 4, A2.Y(inf) + 3);
+          ctx.fillStyle = T.figMuted; ctx.textAlign = 'right'; ctx.textBaseline = 'top'; ctx.fillText('화면 전체를 비출 때', G.x + G.w - 4, A2.Y(inf) + 3);
         }
       } else {
         ctx.fillStyle = T.figMuted; ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';

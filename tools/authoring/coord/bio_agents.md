@@ -123,3 +123,4 @@
 - V 끝: aphys-10(그림 17·시뮬 mj-gut-reactor-lab, mj-heat-balance-bench). 시작: VR aphys-10
 - V 끝: aphys-7(그림 17·시뮬 mj-cardiac-vector-ecg, mj-pv-loop-guyton). 시작: VR aphys-7
 - VR 끝: aphys-5(길이–장력 그림을 본문 필라멘트 길이에 맞춤, 접힌 칸 표식 줄 나눔; 그림 16 어긋남 0). 시작: W pphys-6
+- W 끝: pphys-1(1292줄). 시작: R pphys-1
