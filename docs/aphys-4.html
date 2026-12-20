@@ -10,7 +10,8 @@
 <link rel="stylesheet" href="assets/katex/katex.min.css">
 <link rel="stylesheet" href="assets/book.css">
 <script src="assets/js/book.js" defer></script>
-
+<script src="assets/js/sims/mj-cochlea-traveling-wave.js" defer></script>
+<script src="assets/js/sims/mj-retina-receptive-field.js" defer></script>
 </head>
 <body class="" data-lesson="aphys-4" data-title="감각 생리" data-where="동물생리학">
 <header class="topbar">
@@ -1027,12 +1028,12 @@ M834 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
   <path d="M 486 225 C 486 265 486 330 486 338" style="fill:none;stroke:var(--fig-blue);stroke-width:2.2"/>
   <path d="M 380 329 C 380 369 380 330 380 338" style="fill:none;stroke:var(--fig-blue);stroke-width:2.2"/>
   <path d="M 610 300 L 610 338" style="fill:none;stroke:var(--fig-red);stroke-width:2.2"/>
-  <text x="174" y="126" text-anchor="end" class="aphys-4-glabrous-skin-s">마이스너 소체</text>
-  <text x="174" y="142" text-anchor="end" class="aphys-4-glabrous-skin-s">(진피 유두 안)</text>
-  <text x="329.3" y="146" text-anchor="start" class="aphys-4-glabrous-skin-s">메르켈 세포</text>
-  <text x="329.3" y="162" text-anchor="start" class="aphys-4-glabrous-skin-s">–원반 말단</text>
+  <text x="174" y="168" text-anchor="end" class="aphys-4-glabrous-skin-s">마이스너 소체</text>
+  <text x="174" y="184" text-anchor="end" class="aphys-4-glabrous-skin-s">(진피 유두 안)</text>
+  <text x="315.3" y="172" text-anchor="start" class="aphys-4-glabrous-skin-s">메르켈 세포</text>
+  <text x="315.3" y="188" text-anchor="start" class="aphys-4-glabrous-skin-s">–원반 말단</text>
   <text x="520" y="207" text-anchor="middle" class="aphys-4-glabrous-skin-s">루피니 말단</text>
-  <text x="426" y="313" text-anchor="start" class="aphys-4-glabrous-skin-s">파치니 소체</text>
+  <text x="334" y="313" text-anchor="end" class="aphys-4-glabrous-skin-s">파치니 소체</text>
   <text x="632" y="250" text-anchor="start" class="aphys-4-glabrous-skin-s">자유 신경</text>
   <text x="632" y="266" text-anchor="start" class="aphys-4-glabrous-skin-s">말단</text>
   <text x="250" y="360" text-anchor="middle" class="aphys-4-glabrous-skin-s" style="fill:var(--fig-blue)">Aβ 섬유 30~70 m/s (네 기계 수용기)</text>
@@ -1100,10 +1101,10 @@ M834 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
   <line x1="432" y1="600" x2="592" y2="600" style="fill:none;stroke:var(--fig-muted);stroke-width:1"/>
   <circle cx="640" cy="571" r="30" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:0.8;stroke-dasharray:3 3;fill-opacity:0.7"/>
   <circle cx="640" cy="571" r="6" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.8"/>
-  <polyline points="30,612 50,612" style="fill:none;stroke:var(--fig-amber);stroke-width:1.6"/>
-  <text x="56" y="617" text-anchor="start" class="aphys-4-glabrous-skin-s">압력</text>
-  <line x1="110" y1="604" x2="110" y2="620" style="fill:none;stroke:var(--fig-ink);stroke-width:1.5"/>
-  <text x="118" y="617" text-anchor="start" class="aphys-4-glabrous-skin-s">활동 전위</text>
+  <polyline points="24,396 44,396" style="fill:none;stroke:var(--fig-amber);stroke-width:1.6"/>
+  <text x="50" y="401" text-anchor="start" class="aphys-4-glabrous-skin-s">압력</text>
+  <line x1="34" y1="410" x2="34" y2="426" style="fill:none;stroke:var(--fig-ink);stroke-width:1.5"/>
+  <text x="50" y="423" text-anchor="start" class="aphys-4-glabrous-skin-s">활동 전위</text>
 </svg>
 </div><figcaption><b>그림 동물생리학 4-6 털 없는 피부의 수용기와 네 기계 수용기의 순응·수용야(모식도)</b> 위: 털 없는 피부 단면. 진피 유두 안의 마이스너 소체, 표피 바닥의 메르켈 세포와 원반 모양 말단, 진피의 방추 모양 루피니 말단, 깊은 곳의 양파 층판 파치니 소체, 표피로 뻗은 자유 신경 말단(통각·온도). 기계 수용기는 Aβ 섬유(30~70 m/s), 자유 말단은 Aδ(5~30 m/s)와 C(0.5~2 m/s) 섬유로 이어진다. 아래: 계단 압력에 대한 발화(빠른 순응 RA 는 누르고 뗄 때만, 느린 순응 SA 는 지속)와 수용야 크기(작은 또렷한 원, 큰 흐린 원)를 2 × 2 표로 정리했다.</figcaption></figure>
 
@@ -1475,8 +1476,8 @@ M834 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
   <line x1="90" y1="368.9" x2="476.4" y2="368.9" style="fill:none;stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:4 3"/>
   <circle cx="476.4" cy="368.9" r="5" style="fill:var(--fig-amber);stroke:var(--fig-ink);stroke-width:1"/>
   <text x="468.4" y="359.9" text-anchor="end" class="aphys-4-cochlea-map-b">4 kHz</text>
-  <text x="363.4" y="484.3" text-anchor="start" class="aphys-4-cochlea-map-s">높은 진동수 쪽에서는</text>
-  <text x="363.4" y="504.3" text-anchor="start" class="aphys-4-cochlea-map-s">로그 진동수가 위치에 거의 비례</text>
+  <text x="491" y="484.3" text-anchor="start" class="aphys-4-cochlea-map-s">높은 진동수 쪽에서는</text>
+  <text x="491" y="504.3" text-anchor="start" class="aphys-4-cochlea-map-s">로그 진동수가 위치에 거의 비례</text>
 </svg>
 </div><figcaption><b>그림 동물생리학 4-8 펼친 달팽이관의 기저막, 진행파 포락선과 그린우드 진동수 지도</b> 위: 꼭대기(달팽이관 구멍, 왼쪽)부터 바닥(난원창·정원창, 오른쪽)까지 35 mm 로 편 기저막. 너비는 바닥의 약 0.1 mm 에서 꼭대기의 약 0.5 mm 로 넓어진다(너비는 과장). 가운데: 200 Hz, 1 kHz, 8 kHz 순음의 진행파 포락선(모식). 파는 바닥에서 꼭대기 쪽으로 가며 자라다가 봉우리를 지나 급히 사라지고, 봉우리는 꼭대기에서 약 5.3, 14.0, 28.2 mm 에 있다. 1 kHz 포락선 안의 실선은 어느 순간의 기저막 변위이다. 아래: 그린우드 함수 f(x) = 165.4(10<sup>2.1x/35</sup> − 0.88) Hz(x 는 꼭대기에서 잰 mm)를 로그 세로축에 그린 곡선과 1 kHz·4 kHz 의 자리.</figcaption></figure>
 
@@ -1663,7 +1664,7 @@ M834 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
 </svg>
 </div><figcaption><b>그림 동물생리학 4-9 털세포의 기계–전기 변환 — 털 다발, 볼츠만 개폐 곡선, 주변 전위</b> (가) 키 순서로 늘어선 부동 섬모의 끝을 끝 연결이 잇는다. 끝 연결 아래쪽 끝에 변환 통로, 위쪽 끝에 마이오신 모터가 있다. 가장 긴 섬모 쪽으로 밀면 끝 연결이 당겨져 통로가 열리고 K⁺ 와 Ca²⁺ 가 들어와 탈분극하며, 반대로 밀면 통로가 닫혀 과분극한다. (나) 열린 확률의 볼츠만 곡선(X₀ = 20 nm, s = 10 nm). 휴지(X = 0)에서 약 0.12 가 열려 있다. (다) 내림프 +80 mV, 세포 안 −45 mV, 외림프 0 mV. 꼭대기 막을 가로지르는 구동력은 125 mV 이고, 들어온 K⁺ 는 아래쪽 막에서 외림프로 나간다.</figcaption></figure>
 
-
+<figure class="sim" id="sim-mj-cochlea-traveling-wave" data-sim="mj-cochlea-traveling-wave"><noscript>이 애니메이션은 자바스크립트가 필요하다.</noscript></figure>
 
 <h4 id="바로-확인-8" class="quick-h"><span class="qc-badge">바로 확인</span><span class="qc-note">방금 읽은 내용, 바로 점검하기</span></h4>
 <ol>
@@ -2495,7 +2496,7 @@ M834 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
 </svg>
 </div><figcaption><b>그림 동물생리학 4-14 측면 억제와 마흐 띠 — 밝기 경사의 입력과 DoG 수용야의 출력</b> 왼쪽 위: 실제 밝기는 왼쪽 어두운 평지, 가운데 경사, 오른쪽 밝은 평지이다(띠 그림과 곡선). 왼쪽 아래: 같은 위치에서 측면 억제 모형(오른쪽의 DoG 수용야와 밝기의 합성곱)의 출력. 경사의 밝은 쪽 끝에 위로 솟은 봉우리, 어두운 쪽 끝에 아래로 꺼진 골이 생기는데, 이것이 마흐 띠로 보인다. 오른쪽: DoG 수용야 단면(σc = 0.1°, σs = 0.3°, kc = 1, ks = 0.8) — 가운데 양의 봉우리와 양옆 얕은 음의 골.</figcaption></figure>
 
-
+<figure class="sim" id="sim-mj-retina-receptive-field" data-sim="mj-retina-receptive-field"><noscript>이 애니메이션은 자바스크립트가 필요하다.</noscript></figure>
 
 <h4 id="바로-확인-11" class="quick-h"><span class="qc-badge">바로 확인</span><span class="qc-note">방금 읽은 내용, 바로 점검하기</span></h4>
 <ol>
@@ -2708,7 +2709,7 @@ M834 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
   <text x="590" y="505" text-anchor="middle" class="aphys-4-visual-pathway-s" style="fill:var(--fig-green)">등쪽(마루엽)</text>
   <text x="590" y="523" text-anchor="middle" class="aphys-4-visual-pathway-s" style="fill:var(--fig-green)">어디·어떻게</text>
   <text x="612" y="604" text-anchor="middle" class="aphys-4-visual-pathway-s" style="fill:var(--fig-amber)">배쪽(관자엽): 무엇</text>
-  <text x="714" y="532" text-anchor="end" class="aphys-4-visual-pathway-s" style="fill:var(--fig-violet)">V1</text>
+  <text x="697" y="532" text-anchor="middle" class="aphys-4-visual-pathway-s" style="fill:var(--fig-violet)">V1</text>
 </svg>
 </div><figcaption><b>그림 동물생리학 4-16 시각 경로 — 시야의 왼쪽 절반이 오른쪽 1차 시각 겉질로 가는 길(위에서 본 모식도)</b> 뇌를 위에서 투시한 모식도(앞이 위, 그림의 왼쪽이 몸의 왼쪽). 시야의 왼쪽 절반(파랑)의 빛은 두 눈 망막의 오른쪽 절반(왼눈은 코 쪽, 오른눈은 관자 쪽)에 맺힌다. 시신경 교차에서 코 쪽 망막의 섬유만 교차하므로 파랑 신호는 모두 오른쪽 시각로 → 오른쪽 가쪽 무릎핵(6층) → 시각 방사 → 오른쪽 뒤통수엽 V1 로 간다. 곁가지는 위둔덕(눈 돌리기), 덮개앞 구역(동공 반사), 시각 교차 위 핵(생체 시계)으로 간다. 아래 작은 그림: V1 에서 마루엽으로 가는 등쪽 경로("어디·어떻게")와 관자엽으로 가는 배쪽 경로("무엇").</figcaption></figure>
 

@@ -3,79 +3,79 @@
   <desc id="d-aphys-8-water-air-media">(가) 약 20 °C 에서 공기와 물의 산소 용량 계수(55 대 1.8 µmol L⁻¹ mmHg⁻¹), 산소 확산 계수(2×10⁻⁵ 대 2×10⁻⁹ m²/s), 밀도(1.2 대 1000 kg/m³), 점성(0.018 대 1.0 mPa·s)을 물리량마다 따로 잡은 로그 눈금 막대로 비교했다. (나) 혈액 이산화 탄소 분압: 물고기 약 2~5 mmHg(0.3~0.7 kPa), 공기 호흡이 우세한 허파고기 약 20 mmHg(2.7 kPa), 포유류 약 40 mmHg(5.3 kPa). 대표값을 나타낸 모식이다.</desc>
   <style>.aphys-8-water-air-media-t{font-size:15px;fill:var(--fig-ink)} .aphys-8-water-air-media-s{font-size:14px;fill:var(--fig-muted)} .aphys-8-water-air-media-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .aphys-8-water-air-media-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .aphys-8-water-air-media-m{font-size:14px;fill:var(--fig-ink)}</style>
   <text x="250" y="26" text-anchor="middle" class="aphys-8-water-air-media-h">(가) 매질의 물리량 — 물리량마다 따로 잡은 로그 눈금</text>
-  <line x1="62" y1="320" x2="126" y2="320" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
-  <line x1="62" y1="236.7" x2="126" y2="236.7" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
-  <line x1="62" y1="153.3" x2="126" y2="153.3" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
-  <line x1="62" y1="70" x2="126" y2="70" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
-  <rect x="62" y="70" width="64" height="250" rx="0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <line x1="57" y1="320" x2="62" y2="320" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="54" y="325" text-anchor="end" class="aphys-8-water-air-media-s">0.1</text>
-  <line x1="57" y1="236.7" x2="62" y2="236.7" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="54" y="241.7" text-anchor="end" class="aphys-8-water-air-media-s">1</text>
-  <line x1="57" y1="153.3" x2="62" y2="153.3" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="54" y="158.3" text-anchor="end" class="aphys-8-water-air-media-s">10</text>
-  <line x1="57" y1="70" x2="62" y2="70" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="54" y="75" text-anchor="end" class="aphys-8-water-air-media-s">100</text>
-  <rect x="68" y="91.6" width="23" height="228.4" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.3"/>
-  <text x="79.5" y="84.6" text-anchor="middle" class="aphys-8-water-air-media-m">55</text>
-  <rect x="98" y="215.4" width="23" height="104.6" rx="0" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1.3"/>
-  <text x="109.5" y="208.4" text-anchor="middle" class="aphys-8-water-air-media-m">1.8</text>
-  <text x="94" y="342" text-anchor="middle" class="aphys-8-water-air-media-s">산소 용량 계수</text>
-  <text x="94" y="360" text-anchor="middle" class="aphys-8-water-air-media-s">µmol L⁻¹ mmHg⁻¹</text>
-  <line x1="178" y1="320" x2="242" y2="320" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
-  <line x1="178" y1="236.7" x2="242" y2="236.7" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
-  <line x1="178" y1="153.3" x2="242" y2="153.3" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
-  <line x1="178" y1="70" x2="242" y2="70" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
-  <rect x="178" y="70" width="64" height="250" rx="0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <line x1="173" y1="320" x2="178" y2="320" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="170" y="325" text-anchor="end" class="aphys-8-water-air-media-s">10⁻¹⁰</text>
-  <line x1="173" y1="236.7" x2="178" y2="236.7" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="170" y="241.7" text-anchor="end" class="aphys-8-water-air-media-s">10⁻⁸</text>
-  <line x1="173" y1="153.3" x2="178" y2="153.3" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="170" y="158.3" text-anchor="end" class="aphys-8-water-air-media-s">10⁻⁶</text>
-  <line x1="173" y1="70" x2="178" y2="70" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="170" y="75" text-anchor="end" class="aphys-8-water-air-media-s">10⁻⁴</text>
-  <rect x="184" y="99.1" width="23" height="220.9" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.3"/>
-  <text x="195.5" y="92.1" text-anchor="middle" class="aphys-8-water-air-media-m">2×10⁻⁵</text>
-  <rect x="214" y="265.8" width="23" height="54.2" rx="0" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1.3"/>
-  <text x="225.5" y="258.8" text-anchor="middle" class="aphys-8-water-air-media-m">2×10⁻⁹</text>
-  <text x="210" y="342" text-anchor="middle" class="aphys-8-water-air-media-s">산소 확산 계수</text>
-  <text x="210" y="360" text-anchor="middle" class="aphys-8-water-air-media-s">m²/s</text>
-  <line x1="294" y1="320" x2="358" y2="320" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
-  <line x1="294" y1="220" x2="358" y2="220" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
-  <line x1="294" y1="120" x2="358" y2="120" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
-  <rect x="294" y="70" width="64" height="250" rx="0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <line x1="289" y1="320" x2="294" y2="320" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="286" y="325" text-anchor="end" class="aphys-8-water-air-media-s">0.1</text>
-  <line x1="289" y1="220" x2="294" y2="220" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="286" y="225" text-anchor="end" class="aphys-8-water-air-media-s">10</text>
-  <line x1="289" y1="120" x2="294" y2="120" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="286" y="125" text-anchor="end" class="aphys-8-water-air-media-s">1000</text>
-  <rect x="300" y="266" width="23" height="54" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.3"/>
-  <text x="311.5" y="259" text-anchor="middle" class="aphys-8-water-air-media-m">1.2</text>
-  <rect x="330" y="120" width="23" height="200" rx="0" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1.3"/>
-  <text x="341.5" y="113" text-anchor="middle" class="aphys-8-water-air-media-m">1000</text>
-  <text x="326" y="342" text-anchor="middle" class="aphys-8-water-air-media-s">밀도</text>
-  <text x="326" y="360" text-anchor="middle" class="aphys-8-water-air-media-s">kg/m³</text>
-  <line x1="410" y1="320" x2="474" y2="320" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
-  <line x1="410" y1="236.7" x2="474" y2="236.7" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
-  <line x1="410" y1="153.3" x2="474" y2="153.3" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
-  <line x1="410" y1="70" x2="474" y2="70" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
-  <rect x="410" y="70" width="64" height="250" rx="0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <line x1="405" y1="320" x2="410" y2="320" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="402" y="325" text-anchor="end" class="aphys-8-water-air-media-s">0.01</text>
-  <line x1="405" y1="236.7" x2="410" y2="236.7" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="402" y="241.7" text-anchor="end" class="aphys-8-water-air-media-s">0.1</text>
-  <line x1="405" y1="153.3" x2="410" y2="153.3" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="402" y="158.3" text-anchor="end" class="aphys-8-water-air-media-s">1</text>
-  <line x1="405" y1="70" x2="410" y2="70" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="402" y="75" text-anchor="end" class="aphys-8-water-air-media-s">10</text>
-  <rect x="416" y="298.7" width="23" height="21.3" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.3"/>
-  <text x="427.5" y="291.7" text-anchor="middle" class="aphys-8-water-air-media-m">0.018</text>
-  <rect x="446" y="153.3" width="23" height="166.7" rx="0" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1.3"/>
-  <text x="457.5" y="146.3" text-anchor="middle" class="aphys-8-water-air-media-m">1.0</text>
-  <text x="442" y="342" text-anchor="middle" class="aphys-8-water-air-media-s">점성</text>
-  <text x="442" y="360" text-anchor="middle" class="aphys-8-water-air-media-s">mPa·s</text>
+  <line x1="66" y1="320" x2="136" y2="320" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="66" y1="236.7" x2="136" y2="236.7" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="66" y1="153.3" x2="136" y2="153.3" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="66" y1="70" x2="136" y2="70" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <rect x="66" y="70" width="70" height="250" rx="0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="61" y1="320" x2="66" y2="320" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="58" y="325" text-anchor="end" class="aphys-8-water-air-media-s">0.1</text>
+  <line x1="61" y1="236.7" x2="66" y2="236.7" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="58" y="241.7" text-anchor="end" class="aphys-8-water-air-media-s">1</text>
+  <line x1="61" y1="153.3" x2="66" y2="153.3" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="58" y="158.3" text-anchor="end" class="aphys-8-water-air-media-s">10</text>
+  <line x1="61" y1="70" x2="66" y2="70" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="58" y="75" text-anchor="end" class="aphys-8-water-air-media-s">100</text>
+  <rect x="74" y="91.6" width="23" height="228.4" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.3"/>
+  <text x="86" y="84.6" text-anchor="middle" class="aphys-8-water-air-media-m">55</text>
+  <rect x="105" y="215.4" width="23" height="104.6" rx="0" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1.3"/>
+  <text x="117" y="208.4" text-anchor="middle" class="aphys-8-water-air-media-m">1.8</text>
+  <text x="101" y="342" text-anchor="middle" class="aphys-8-water-air-media-s">산소 용량 계수</text>
+  <text x="101" y="360" text-anchor="middle" class="aphys-8-water-air-media-s">µmol L⁻¹ mmHg⁻¹</text>
+  <line x1="190" y1="320" x2="260" y2="320" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="190" y1="236.7" x2="260" y2="236.7" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="190" y1="153.3" x2="260" y2="153.3" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="190" y1="70" x2="260" y2="70" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <rect x="190" y="70" width="70" height="250" rx="0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="185" y1="320" x2="190" y2="320" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="182" y="325" text-anchor="end" class="aphys-8-water-air-media-s">10⁻¹⁰</text>
+  <line x1="185" y1="236.7" x2="190" y2="236.7" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="182" y="241.7" text-anchor="end" class="aphys-8-water-air-media-s">10⁻⁸</text>
+  <line x1="185" y1="153.3" x2="190" y2="153.3" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="182" y="158.3" text-anchor="end" class="aphys-8-water-air-media-s">10⁻⁶</text>
+  <line x1="185" y1="70" x2="190" y2="70" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="182" y="75" text-anchor="end" class="aphys-8-water-air-media-s">10⁻⁴</text>
+  <rect x="198" y="99.1" width="23" height="220.9" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.3"/>
+  <text x="210" y="92.1" text-anchor="middle" class="aphys-8-water-air-media-m">2×10⁻⁵</text>
+  <rect x="229" y="265.8" width="23" height="54.2" rx="0" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1.3"/>
+  <text x="241" y="258.8" text-anchor="middle" class="aphys-8-water-air-media-m">2×10⁻⁹</text>
+  <text x="225" y="342" text-anchor="middle" class="aphys-8-water-air-media-s">산소 확산 계수</text>
+  <text x="225" y="360" text-anchor="middle" class="aphys-8-water-air-media-s">m²/s</text>
+  <line x1="314" y1="320" x2="384" y2="320" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="314" y1="220" x2="384" y2="220" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="314" y1="120" x2="384" y2="120" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <rect x="314" y="70" width="70" height="250" rx="0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="309" y1="320" x2="314" y2="320" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="306" y="325" text-anchor="end" class="aphys-8-water-air-media-s">0.1</text>
+  <line x1="309" y1="220" x2="314" y2="220" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="306" y="225" text-anchor="end" class="aphys-8-water-air-media-s">10</text>
+  <line x1="309" y1="120" x2="314" y2="120" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="306" y="125" text-anchor="end" class="aphys-8-water-air-media-s">1000</text>
+  <rect x="322" y="266" width="23" height="54" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.3"/>
+  <text x="334" y="259" text-anchor="middle" class="aphys-8-water-air-media-m">1.2</text>
+  <rect x="353" y="120" width="23" height="200" rx="0" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1.3"/>
+  <text x="365" y="113" text-anchor="middle" class="aphys-8-water-air-media-m">1000</text>
+  <text x="349" y="342" text-anchor="middle" class="aphys-8-water-air-media-s">밀도</text>
+  <text x="349" y="360" text-anchor="middle" class="aphys-8-water-air-media-s">kg/m³</text>
+  <line x1="438" y1="320" x2="508" y2="320" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="438" y1="236.7" x2="508" y2="236.7" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="438" y1="153.3" x2="508" y2="153.3" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="438" y1="70" x2="508" y2="70" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <rect x="438" y="70" width="70" height="250" rx="0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="433" y1="320" x2="438" y2="320" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="430" y="325" text-anchor="end" class="aphys-8-water-air-media-s">0.01</text>
+  <line x1="433" y1="236.7" x2="438" y2="236.7" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="430" y="241.7" text-anchor="end" class="aphys-8-water-air-media-s">0.1</text>
+  <line x1="433" y1="153.3" x2="438" y2="153.3" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="430" y="158.3" text-anchor="end" class="aphys-8-water-air-media-s">1</text>
+  <line x1="433" y1="70" x2="438" y2="70" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="430" y="75" text-anchor="end" class="aphys-8-water-air-media-s">10</text>
+  <rect x="446" y="298.7" width="23" height="21.3" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.3"/>
+  <text x="458" y="291.7" text-anchor="middle" class="aphys-8-water-air-media-m">0.018</text>
+  <rect x="477" y="153.3" width="23" height="166.7" rx="0" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1.3"/>
+  <text x="489" y="146.3" text-anchor="middle" class="aphys-8-water-air-media-m">1.0</text>
+  <text x="473" y="342" text-anchor="middle" class="aphys-8-water-air-media-s">점성</text>
+  <text x="473" y="360" text-anchor="middle" class="aphys-8-water-air-media-s">mPa·s</text>
   <rect x="150" y="392" width="18" height="14" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.3"/>
   <text x="174" y="404" text-anchor="start" class="aphys-8-water-air-media-t">공기</text>
   <rect x="240" y="392" width="18" height="14" rx="0" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1.3"/>

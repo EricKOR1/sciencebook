@@ -87,16 +87,16 @@ Sims.register('mj-motor-unit-pool', {
       var w = cv.w, h = cv.h;
       if (w < 560) {
         return { ras: { x: 44, y: 18, w: w - 58, h: h * 0.24 }, frc: { x: 44, y: h * 0.24 + 40, w: w - 58, h: h * 0.15 },
-          emg: { x: 44, y: h * 0.39 + 52, w: w - 58, h: h * 0.1 }, pre: { x: 44, y: h * 0.49 + 92, w: w - 58, h: h * 0.51 - 132 } };
+          emg: { x: 44, y: h * 0.39 + 52, w: w - 58, h: h * 0.1 }, pre: { x: 58, y: h * 0.49 + 92, w: w - 72, h: h * 0.51 - 132 } };
       }
       var a = w * 0.58;
       return { ras: { x: 46, y: 18, w: a - 60, h: h * 0.38 }, frc: { x: 46, y: h * 0.38 + 34, w: a - 60, h: h * 0.24 },
-        emg: { x: 46, y: h * 0.62 + 46, w: a - 60, h: h * 0.2 }, pre: { x: a + 52, y: 18, w: w - a - 66, h: h - 64 } };
+        emg: { x: 46, y: h * 0.62 + 46, w: a - 60, h: h * 0.2 }, pre: { x: a + 60, y: 18, w: w - a - 74, h: h - 64 } };
     }
-    function box(T, R, yl) {
+    function box(T, R, yl, off) {
       ctx.strokeStyle = T.figInk; ctx.lineWidth = 1; ctx.strokeRect(R.x, R.y, R.w, R.h);
       ctx.fillStyle = T.figInk; ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-      ctx.save(); ctx.translate(R.x - 32, R.y + R.h / 2); ctx.rotate(-Math.PI / 2); ctx.fillText(yl, 0, 0); ctx.restore();
+      ctx.save(); ctx.translate(R.x - (off || 32), R.y + R.h / 2); ctx.rotate(-Math.PI / 2); ctx.fillText(yl, 0, 0); ctx.restore();
     }
     var stats = { mean: 0, cv: 0 };
     function draw() {
@@ -146,7 +146,7 @@ Sims.register('mj-motor-unit-pool', {
       var PX = function (n) { return R.x + (n - 1) / (N - 1) * R.w; }, PY = function (v) { v = Math.min(Math.max(v, ylo), yhi); return R.y + R.h - (Math.log10(v) - Math.log10(ylo)) / (Math.log10(yhi) - Math.log10(ylo)) * R.h; };
       ctx.strokeStyle = T.figLine; ctx.lineWidth = 1;
       [1, 10, 100, 1000].forEach(function (v) { ctx.beginPath(); ctx.moveTo(R.x, PY(v)); ctx.lineTo(R.x + R.w, PY(v)); ctx.stroke(); });
-      box(T, R, '증분 / 그때까지의 힘 (%)');
+      box(T, R, '증분 / 그때까지의 힘 (%)', 42);
       ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'right'; ctx.textBaseline = 'middle';
       [1, 10, 100, 1000].forEach(function (v) { ctx.fillText(String(v), R.x - 4, PY(v)); });
       ctx.textAlign = 'center'; ctx.textBaseline = 'top';

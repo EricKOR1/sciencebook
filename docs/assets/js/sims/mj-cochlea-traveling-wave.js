@@ -34,6 +34,7 @@ Sims.register('mj-cochlea-traveling-wave', {
       var X = function (v) { return R.x + (v - xr[0]) / (xr[1] - xr[0]) * R.w; };
       var Y = ylog ? function (v) { return R.y + R.h - (Math.log10(v) - Math.log10(yr[0])) / (Math.log10(yr[1]) - Math.log10(yr[0])) * R.h; }
                    : function (v) { return R.y + R.h - (v - yr[0]) / (yr[1] - yr[0]) * R.h; };
+      yt = yt || [];
       ctx.strokeStyle = T.figLine; ctx.lineWidth = 1; ctx.setLineDash([2, 4]);
       yt.forEach(function (v) { ctx.beginPath(); ctx.moveTo(R.x, Y(v)); ctx.lineTo(R.x + R.w, Y(v)); ctx.stroke(); });
       ctx.setLineDash([]); ctx.strokeStyle = T.figInk; ctx.strokeRect(R.x, R.y, R.w, R.h);
@@ -129,7 +130,7 @@ Sims.register('mj-cochlea-traveling-wave', {
       st.sel = Math.round(35 * (px - B.x) / B.w * 10) / 10; draw();
     });
 
-    var sF = api.slider({ id: 'mj-cochlea-traveling-wave-f', label: '진동수(로그 눈금)', min: Math.log10(20), max: Math.log10(20000), step: 0.005, value: st.lf,
+    var sF = api.slider({ id: 'mj-cochlea-traveling-wave-f', label: '진동수(로그 눈금)', min: Math.log10(20), max: Math.log10(20000), step: 0.001, value: st.lf,
       format: function (v) { var f = Math.pow(10, v); return f >= 1000 ? (f / 1000).toFixed(2) + ' kHz' : f.toFixed(0) + ' Hz'; }, onInput: function (v) { st.lf = v; st.sel = null; draw(); } });
     var sL = api.slider({ id: 'mj-cochlea-traveling-wave-L', label: '음압 수준', min: 0, max: 100, step: 1, value: st.L, format: function (v) { return v + ' dB SPL'; }, onInput: function (v) { st.L = v; draw(); } });
     var g = api.group();
@@ -138,7 +139,7 @@ Sims.register('mj-cochlea-traveling-wave', {
     api.button('고른 자리를 봉우리로', function () { st.sel = null; draw(); }, { parent: g });
     var g2 = api.group();
     [[200, '200 Hz'], [1000, '1 kHz'], [8000, '8 kHz']].forEach(function (p) {
-      api.button(p[1], function () { st.lf = Math.log10(p[0]); sF.set(st.lf); st.sel = null; draw(); }, { parent: g2 });
+      api.button(p[1], function () { sF.set(Math.log10(p[0])); st.lf = Math.log10(p[0]); st.sel = null; draw(); }, { parent: g2 });
     });
 
     draw();

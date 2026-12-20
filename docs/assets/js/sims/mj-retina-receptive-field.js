@@ -131,17 +131,20 @@ Sims.register('mj-retina-receptive-field', {
       if (st.mode === 'mach') {
         var xs = [], ys = [], lo = 1e9, hi = -1e9;
         for (var x = -1.5; x <= 1.5001; x += 0.02) { var r = Math.max(0, R0 + G0 * machOut(x)); xs.push(x); ys.push(r); lo = Math.min(lo, r); hi = Math.max(hi, r); }
-        var top = Math.ceil((hi + 5) / 10) * 10, bot = Math.max(0, Math.floor((lo - 5) / 10) * 10);
+        var top = Math.ceil((hi + 5) / 10) * 10 + 10, bot = Math.max(0, Math.floor((lo - 5) / 10) * 10);
         var A = axes(T, G, [-1.5, 1.5], [bot, top], '세포 배열의 위치 (°)', 'ON 세포 발화율 (회/s)', [-1.5, -1, -0.5, 0, 0.5, 1, 1.5], [bot, Math.round((bot + top) / 2), top]);
+        var lmin = 1e9, lmax = -1e9;
+        for (var q = 0; q < xs.length; q++) { lmin = Math.min(lmin, lumC(xs[q])); lmax = Math.max(lmax, lumC(xs[q])); }
         ctx.strokeStyle = T.figAmber; ctx.lineWidth = 1.6; ctx.setLineDash([5, 4]); ctx.beginPath();
-        for (var i = 0; i < xs.length; i++) { var yy = A.Y(bot + (top - bot) * (lumC(xs[i]) + 0.4) / 0.8 * 0.8 + (top - bot) * 0.1); if (i) ctx.lineTo(A.X(xs[i]), yy); else ctx.moveTo(A.X(xs[i]), yy); }
+        for (var i = 0; i < xs.length; i++) { var yy = A.Y(bot + (top - bot) * (0.04 + 0.2 * (lumC(xs[i]) - lmin) / Math.max(1e-9, lmax - lmin))); if (i) ctx.lineTo(A.X(xs[i]), yy); else ctx.moveTo(A.X(xs[i]), yy); }
         ctx.stroke(); ctx.setLineDash([]);
         ctx.strokeStyle = T.figViolet; ctx.lineWidth = 2.4; ctx.beginPath();
         for (i = 0; i < xs.length; i++) { if (i) ctx.lineTo(A.X(xs[i]), A.Y(ys[i])); else ctx.moveTo(A.X(xs[i]), A.Y(ys[i])); }
         ctx.stroke();
         ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left'; ctx.textBaseline = 'top';
         ctx.fillStyle = T.figAmber; ctx.fillText('점선: 실제 밝기(모양만)', G.x + 6, G.y + 5);
-        ctx.fillStyle = T.figViolet; ctx.fillText('실선: 발화율 — 경사 양끝의 봉우리·골이 마흐 띠', G.x + 6, G.y + 20);
+        ctx.fillStyle = T.figViolet; ctx.fillText('실선: ON 세포 발화율', G.x + 6, G.y + 19);
+        ctx.fillStyle = T.figInk; ctx.fillText('경사 양끝 봉우리·골 = 마흐 띠', G.x + 6, G.y + 33);
         return;
       }
       var A2 = axes(T, G, [0, 1.2], [-0.4, 1.0], '가운데 원판의 반지름 (°)', '가중 합 R', [0, 0.2, 0.4, 0.6, 0.8, 1, 1.2], [-0.4, 0, 0.5, 1]);
@@ -163,7 +166,7 @@ Sims.register('mj-retina-receptive-field', {
         }
       } else {
         ctx.fillStyle = T.figMuted; ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-        ctx.fillText('「원판 반지름 훑기」를 누르면 반응 곡선을 그린다', G.x + G.w / 2, G.y + G.h / 2);
+        ctx.fillText('「원판 반지름 훑기」를 누르면', G.x + G.w / 2, G.y + G.h / 2 - 8); ctx.fillText('반응 곡선을 그린다', G.x + G.w / 2, G.y + G.h / 2 + 8);
       }
       if (st.type === 'disk' || st.type === 'spot') {
         if (Math.hypot(st.sx, st.sy) < 1e-6 && st.size <= 1.2) {
@@ -196,7 +199,7 @@ Sims.register('mj-retina-receptive-field', {
       spikes.on = spikes.on.filter(function (t) { return clock - t < 1; }); spikes.off = spikes.off.filter(function (t) { return clock - t < 1; });
       if (st.sweep && !st.sweep.done) {
         st.sweep.n = Math.min(240, st.sweep.n + Math.max(1, Math.round(dt * 80)));
-        st.size = st.sweep.n * 0.005; sSize.set(st.size);
+        var sw = st.sweep; st.size = sw.n * 0.005; sSize.set(st.size); st.sweep = sw; st.size = sw.n * 0.005;
         if (st.sweep.n >= 240) st.sweep.done = true;
         update(); return;
       }
@@ -236,7 +239,7 @@ Sims.register('mj-retina-receptive-field', {
     var g2 = api.group();
     api.button('원판 반지름 훑기', function () {
       st.mode = 'field'; st.type = 'disk'; st.sx = 0; st.sy = 0; st.sweep = { n: 0, done: false }; mark();
-      if (api.reduced) { st.sweep.n = 240; st.sweep.done = true; st.size = 1.2; sSize.set(1.2); update(); }
+      if (api.reduced) { st.sweep.n = 240; st.sweep.done = true; var sw = st.sweep; sSize.set(1.2); st.sweep = sw; st.size = 1.2; update(); }
       else { update(); loop.play(); }
     }, { primary: true, parent: g2 });
     var bMach = api.button('마흐 띠(세포 배열)', function () { st.mode = st.mode === 'mach' ? 'field' : 'mach'; st.sweep = null; mark(); update(); }, { toggle: true, parent: g2 });
