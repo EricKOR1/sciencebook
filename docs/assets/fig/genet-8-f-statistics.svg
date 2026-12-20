@@ -14,22 +14,22 @@
   <text x="40.0" y="130.0" text-anchor="middle" transform="rotate(-90 40.0 130.0)" style="font-size:14px;fill:var(--fig-ink)">이형접합도</text>
   <rect x="120.8" y="113.3" width="61.7" height="116.7" rx="0" style="fill:var(--fig-soft-red);stroke:var(--fig-ink);stroke-width:1.2"/>
   <text x="151.7" y="107.3" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">0.35</text>
-  <text x="151.7" y="250.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-style:italic">H_I</text>
+  <text x="151.7" y="250.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink)"><tspan style="font-style:italic">H</tspan><tspan style="font-size:10.5px;font-style:italic" dy="3.9">I</tspan></text>
   <text x="151.7" y="268.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">개체 관찰</text>
   <rect x="244.2" y="103.3" width="61.7" height="126.7" rx="0" style="fill:var(--fig-soft-amber);stroke:var(--fig-ink);stroke-width:1.2"/>
   <text x="275.0" y="97.3" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">0.38</text>
-  <text x="275.0" y="250.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-style:italic">H_S</text>
+  <text x="275.0" y="250.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink)"><tspan style="font-style:italic">H</tspan><tspan style="font-size:10.5px;font-style:italic" dy="3.9">S</tspan></text>
   <text x="275.0" y="268.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">아집단 기대</text>
   <rect x="367.5" y="63.3" width="61.7" height="166.7" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-ink);stroke-width:1.2"/>
   <text x="398.3" y="57.3" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">0.50</text>
-  <text x="398.3" y="250.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-style:italic">H_T</text>
+  <text x="398.3" y="250.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink)"><tspan style="font-style:italic">H</tspan><tspan style="font-size:10.5px;font-style:italic" dy="3.9">T</tspan></text>
   <text x="398.3" y="268.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">전체 기대</text>
-  <text x="482.0" y="50.0" text-anchor="start" style="font-size:14px;fill:var(--fig-red)">F_IS = 1 − H_I/H_S = 0.079</text>
+  <text x="482.0" y="50.0" text-anchor="start" style="font-size:14px;fill:var(--fig-red)"><tspan>F</tspan><tspan style="font-size:10.5px" dy="3.9">IS</tspan><tspan dy="-3.9"> = 1 − H</tspan><tspan style="font-size:10.5px" dy="3.9">I</tspan><tspan dy="-3.9">/H</tspan><tspan style="font-size:10.5px" dy="3.9">S</tspan><tspan dy="-3.9"> = 0.079</tspan></text>
   <text x="482.0" y="70.0" text-anchor="start" style="font-size:13px;fill:var(--fig-muted)">아집단 안 근교</text>
-  <text x="482.0" y="104.0" text-anchor="start" style="font-size:14px;fill:var(--fig-amber)">F_ST = 1 − H_S/H_T = 0.24</text>
+  <text x="482.0" y="104.0" text-anchor="start" style="font-size:14px;fill:var(--fig-amber)"><tspan>F</tspan><tspan style="font-size:10.5px" dy="3.9">ST</tspan><tspan dy="-3.9"> = 1 − H</tspan><tspan style="font-size:10.5px" dy="3.9">S</tspan><tspan dy="-3.9">/H</tspan><tspan style="font-size:10.5px" dy="3.9">T</tspan><tspan dy="-3.9"> = 0.24</tspan></text>
   <text x="482.0" y="124.0" text-anchor="start" style="font-size:13px;fill:var(--fig-muted)">아집단 사이 차이</text>
-  <text x="482.0" y="158.0" text-anchor="start" style="font-size:14px;fill:var(--fig-blue)">F_IT = 1 − H_I/H_T = 0.30</text>
-  <text x="482.0" y="178.0" text-anchor="start" style="font-size:13px;fill:var(--fig-muted)">(1 − F_IS)(1 − F_ST) = 1 − F_IT</text>
+  <text x="482.0" y="158.0" text-anchor="start" style="font-size:14px;fill:var(--fig-blue)"><tspan>F</tspan><tspan style="font-size:10.5px" dy="3.9">IT</tspan><tspan dy="-3.9"> = 1 − H</tspan><tspan style="font-size:10.5px" dy="3.9">I</tspan><tspan dy="-3.9">/H</tspan><tspan style="font-size:10.5px" dy="3.9">T</tspan><tspan dy="-3.9"> = 0.30</tspan></text>
+  <text x="482.0" y="178.0" text-anchor="start" style="font-size:13px;fill:var(--fig-muted)"><tspan>(1 − F</tspan><tspan style="font-size:9.75px" dy="3.6">IS</tspan><tspan dy="-3.6">)(1 − F</tspan><tspan style="font-size:9.75px" dy="3.6">ST</tspan><tspan dy="-3.6">) = 1 − F</tspan><tspan style="font-size:9.75px" dy="3.6">IT</tspan></text>
   <line x1="177.7" y1="113.3" x2="219.3" y2="113.3" style="fill:none;stroke:var(--fig-red);stroke-width:1;stroke-linecap:round;stroke-dasharray:2 2"/>
   <line x1="249.0" y1="103.3" x2="207.3" y2="103.3" style="fill:none;stroke:var(--fig-red);stroke-width:1;stroke-linecap:round;stroke-dasharray:2 2"/>
   <line x1="213.3" y1="113.3" x2="213.3" y2="109.1" style="fill:none;stroke:var(--fig-red);stroke-width:1.8;stroke-linecap:round"/>
@@ -39,7 +39,7 @@
   <line x1="336.7" y1="103.3" x2="336.7" y2="69.1" style="fill:none;stroke:var(--fig-amber);stroke-width:1.8;stroke-linecap:round"/>
   <polygon points="336.7,64.3 339.1,69.8 334.2,69.8" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1;stroke-linejoin:round"/>
   <path d="M151.7,43.0 L151.7,35.0 L398.3,35.0 L398.3,43.0" style="fill:none;stroke:var(--fig-blue);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round"/>
-  <text x="275.0" y="29.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-blue)">F_IT (전체 결핍)</text>
+  <text x="275.0" y="29.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-blue)"><tspan>F</tspan><tspan style="font-size:9.75px" dy="3.6">IT</tspan><tspan dy="-3.6"> (전체 결핍)</tspan></text>
   <line x1="90.0" y1="420.0" x2="460.0" y2="420.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-linecap:round;opacity:0.600"/>
   <line x1="90.0" y1="360.0" x2="460.0" y2="360.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-linecap:round;opacity:0.600"/>
   <line x1="90.0" y1="300.0" x2="460.0" y2="300.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-linecap:round;opacity:0.600"/>
@@ -68,7 +68,7 @@
   <text x="283.0" y="388.0" text-anchor="start" style="font-size:13px;fill:var(--fig-violet)">Nm = 1 → 0.2</text>
   <circle cx="265.6" cy="391.2" r="5.0" style="fill:var(--fig-amber);stroke:var(--fig-panel);stroke-width:1.2"/>
   <text x="257.6" y="409.2" text-anchor="end" style="font-size:13px;fill:var(--fig-amber)">예제 13</text>
-  <text x="482.0" y="340.0" text-anchor="start" style="font-size:14px;fill:var(--fig-violet);font-weight:700">F_ST ≈ 1/(1 + 4Nm)</text>
+  <text x="482.0" y="340.0" text-anchor="start" style="font-size:14px;fill:var(--fig-violet);font-weight:700"><tspan>F</tspan><tspan style="font-size:10.5px" dy="3.9">ST</tspan><tspan dy="-3.9"> ≈ 1/(1 + 4Nm)</tspan></text>
   <text x="482.0" y="362.0" text-anchor="start" style="font-size:13px;fill:var(--fig-muted)">평형 섬 모형의 결과</text>
   <text x="482.0" y="382.0" text-anchor="start" style="font-size:13px;fill:var(--fig-muted)">(m 이 아니라 Nm 이 정한다)</text>
 </svg>

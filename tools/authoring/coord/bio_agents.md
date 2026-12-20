@@ -94,3 +94,4 @@
 - 시작: VR genet-8. aphys-1 예제 7 수치 독자화(검토자에게 재요청) 뒤 V aphys-1 시작 예정
 - aphys-1 예제 7 수치 독자화 끝(95→155/110 mmHg, G=−3). 시작: V aphys-1
 - V 끝: genet-6 (그림 16·시뮬 1). 시작: VR genet-6
+- R 끝: aphys-3. 시작: V aphys-3

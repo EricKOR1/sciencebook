@@ -70,15 +70,15 @@
   <rect x="515.5" y="156.1" width="9.0" height="9.0" rx="0" style="fill:var(--fig-blue);stroke:var(--fig-panel);stroke-width:1.2"/>
   <line x1="545.0" y1="55.0" x2="571.0" y2="55.0" style="fill:none;stroke:var(--fig-red);stroke-width:2.4;stroke-linecap:round"/>
   <circle cx="558.0" cy="55.0" r="4.5" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1.4"/>
-  <text x="577.0" y="60.0" text-anchor="start" style="font-size:14px;fill:var(--fig-ink)">암컷 q_f</text>
+  <text x="577.0" y="60.0" text-anchor="start" style="font-size:14px;fill:var(--fig-ink)"><tspan>암컷 q</tspan><tspan style="font-size:10.5px" dy="3.9">f</tspan></text>
   <line x1="545.0" y1="81.0" x2="571.0" y2="81.0" style="fill:none;stroke:var(--fig-blue);stroke-width:2.4;stroke-linecap:round"/>
   <rect x="554.0" y="77.0" width="8.0" height="8.0" rx="0" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1"/>
-  <text x="577.0" y="86.0" text-anchor="start" style="font-size:14px;fill:var(--fig-ink)">수컷 q_m</text>
+  <text x="577.0" y="86.0" text-anchor="start" style="font-size:14px;fill:var(--fig-ink)"><tspan>수컷 q</tspan><tspan style="font-size:10.5px" dy="3.9">m</tspan></text>
   <line x1="545.0" y1="107.0" x2="571.0" y2="107.0" style="fill:none;stroke:var(--fig-green);stroke-width:2.4;stroke-linecap:round;stroke-dasharray:6 4"/>
   <text x="577.0" y="112.0" text-anchor="start" style="font-size:14px;fill:var(--fig-ink)">평균 0.4</text>
   <text x="545.0" y="150.0" text-anchor="start" style="font-size:14px;fill:var(--fig-ink)">보존되는 평균</text>
-  <text x="545.0" y="172.0" text-anchor="start" style="font-size:14px;fill:var(--fig-ink);font-style:italic">(2q_f + q_m)/3</text>
-  <text x="545.0" y="214.0" text-anchor="start" style="font-size:14px;fill:var(--fig-ink);font-weight:700">차이 d = q_f − q_m 은</text>
+  <text x="545.0" y="172.0" text-anchor="start" style="font-size:14px;fill:var(--fig-ink)"><tspan style="font-style:italic">(2q</tspan><tspan style="font-size:10.5px;font-style:italic" dy="3.9">f</tspan><tspan style="font-style:italic" dy="-3.9"> + q</tspan><tspan style="font-size:10.5px;font-style:italic" dy="3.9">m</tspan><tspan style="font-style:italic" dy="-3.9">)/3</tspan></text>
+  <text x="545.0" y="214.0" text-anchor="start" style="font-size:14px;fill:var(--fig-ink);font-weight:700"><tspan>차이 d = q</tspan><tspan style="font-size:10.5px" dy="3.9">f</tspan><tspan dy="-3.9"> − q</tspan><tspan style="font-size:10.5px" dy="3.9">m</tspan><tspan dy="-3.9"> 은</tspan></text>
   <text x="545.0" y="236.0" text-anchor="start" style="font-size:14px;fill:var(--fig-ink);font-weight:700">세대마다 −1/2 배</text>
   <text x="545.0" y="262.0" text-anchor="start" style="font-size:13px;fill:var(--fig-muted)">0.6, −0.6, 0.3, −0.15, …</text>
 </svg>
