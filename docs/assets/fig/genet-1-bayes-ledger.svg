@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 372" role="img" aria-labelledby="t-genet-1-bayes-ledger d-genet-1-bayes-ledger">
+  <title id="t-genet-1-bayes-ledger">그림 유전학 1-12 스프레드시트로 만든 베이즈 장부의 예</title>
+  <desc id="d-genet-1-bayes-ledger">예제 13 (2)를 넣은 장부(모식). 가설 B(부부 모두 보인자)와 B̄(그렇지 않음)의 행에 사전 확률 1/45와 44/45, 형질 없는 자녀 두 명의 가능도 3/4·3/4와 1·1을 적고, 결합 확률은 셋의 곱(=B2*C2*D2), 사후 확률은 결합 확률을 그 합으로 나눈 값이다. 다음 자녀 위험은 0.0126 × 1/4 ≈ 0.0032이다.</desc>
+  <rect x="24.0" y="16.0" width="684.0" height="30.0" rx="0" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.2"/>
+  <text x="46.0" y="36.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);font-weight:700">E2</text>
+  <line x1="70.0" y1="20.0" x2="70.0" y2="42.0" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-linecap:round"/>
+  <text x="84.0" y="36.0" text-anchor="start" style="font-size:13px;fill:var(--fig-muted)">fx</text>
+  <text x="112.0" y="36.0" text-anchor="start" style="font-size:14px;fill:var(--fig-accent);font-weight:600">=B2*C2*D2</text>
+  <rect x="24.0" y="58.0" width="28.0" height="24.0" rx="0" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="38.0" y="75.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)"></text>
+  <rect x="52.0" y="58.0" width="140.0" height="24.0" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="122.0" y="75.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">A</text>
+  <rect x="192.0" y="58.0" width="92.0" height="24.0" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="238.0" y="75.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">B</text>
+  <rect x="284.0" y="58.0" width="108.0" height="24.0" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="338.0" y="75.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">C</text>
+  <rect x="392.0" y="58.0" width="108.0" height="24.0" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="446.0" y="75.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">D</text>
+  <rect x="500.0" y="58.0" width="104.0" height="24.0" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="552.0" y="75.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">E</text>
+  <rect x="604.0" y="58.0" width="104.0" height="24.0" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="656.0" y="75.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">F</text>
+  <rect x="24.0" y="82.0" width="28.0" height="44.0" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="38.0" y="109.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">1</text>
+  <rect x="52.0" y="82.0" width="140.0" height="44.0" rx="0" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1"/>
+  <rect x="192.0" y="82.0" width="92.0" height="44.0" rx="0" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1"/>
+  <rect x="284.0" y="82.0" width="108.0" height="44.0" rx="0" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1"/>
+  <rect x="392.0" y="82.0" width="108.0" height="44.0" rx="0" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1"/>
+  <rect x="500.0" y="82.0" width="104.0" height="44.0" rx="0" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1"/>
+  <rect x="604.0" y="82.0" width="104.0" height="44.0" rx="0" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1"/>
+  <rect x="24.0" y="126.0" width="28.0" height="44.0" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="38.0" y="153.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">2</text>
+  <rect x="52.0" y="126.0" width="140.0" height="44.0" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <rect x="192.0" y="126.0" width="92.0" height="44.0" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <rect x="284.0" y="126.0" width="108.0" height="44.0" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <rect x="392.0" y="126.0" width="108.0" height="44.0" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <rect x="500.0" y="126.0" width="104.0" height="44.0" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <rect x="604.0" y="126.0" width="104.0" height="44.0" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <rect x="24.0" y="170.0" width="28.0" height="44.0" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="38.0" y="197.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">3</text>
+  <rect x="52.0" y="170.0" width="140.0" height="44.0" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <rect x="192.0" y="170.0" width="92.0" height="44.0" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <rect x="284.0" y="170.0" width="108.0" height="44.0" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <rect x="392.0" y="170.0" width="108.0" height="44.0" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <rect x="500.0" y="170.0" width="104.0" height="44.0" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <rect x="604.0" y="170.0" width="104.0" height="44.0" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <rect x="24.0" y="214.0" width="28.0" height="36.0" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="38.0" y="237.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">4</text>
+  <rect x="52.0" y="214.0" width="140.0" height="36.0" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <rect x="192.0" y="214.0" width="92.0" height="36.0" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <rect x="284.0" y="214.0" width="108.0" height="36.0" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <rect x="392.0" y="214.0" width="108.0" height="36.0" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <rect x="500.0" y="214.0" width="104.0" height="36.0" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <rect x="604.0" y="214.0" width="104.0" height="36.0" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <rect x="24.0" y="250.0" width="28.0" height="36.0" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="38.0" y="273.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">5</text>
+  <rect x="52.0" y="250.0" width="140.0" height="36.0" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <rect x="192.0" y="250.0" width="92.0" height="36.0" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <rect x="284.0" y="250.0" width="108.0" height="36.0" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <rect x="392.0" y="250.0" width="108.0" height="36.0" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <rect x="500.0" y="250.0" width="104.0" height="36.0" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <rect x="604.0" y="250.0" width="104.0" height="36.0" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="122.0" y="109.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:700">가설</text>
+  <text x="238.0" y="109.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:700">사전 확률</text>
+  <text x="338.0" y="100.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:700">가능도</text>
+  <text x="338.0" y="118.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);font-weight:700">형질 없는 자녀 1</text>
+  <text x="446.0" y="100.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:700">가능도</text>
+  <text x="446.0" y="118.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);font-weight:700">형질 없는 자녀 2</text>
+  <text x="552.0" y="109.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:700">결합 확률</text>
+  <text x="656.0" y="109.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:700">사후 확률</text>
+  <text x="122.0" y="145.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:700">B</text>
+  <text x="122.0" y="163.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">부부 모두 보인자</text>
+  <text x="122.0" y="189.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:700">B̄</text>
+  <text x="122.0" y="207.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">그렇지 않음</text>
+  <text x="238.0" y="145.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink)">0.0222</text>
+  <text x="238.0" y="163.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">1/45</text>
+  <text x="238.0" y="189.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink)">0.9778</text>
+  <text x="238.0" y="207.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">44/45</text>
+  <text x="338.0" y="145.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink)">0.7500</text>
+  <text x="338.0" y="163.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">3/4</text>
+  <text x="338.0" y="197.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink)">1</text>
+  <text x="446.0" y="145.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink)">0.7500</text>
+  <text x="446.0" y="163.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">3/4</text>
+  <text x="446.0" y="197.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink)">1</text>
+  <text x="552.0" y="145.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink)">0.0125</text>
+  <text x="552.0" y="163.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">9/720</text>
+  <text x="552.0" y="189.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink)">0.9778</text>
+  <text x="552.0" y="207.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">704/720</text>
+  <text x="656.0" y="145.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink)">0.0126</text>
+  <text x="656.0" y="163.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">9/713</text>
+  <text x="656.0" y="189.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink)">0.9874</text>
+  <text x="656.0" y="207.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">704/713</text>
+  <rect x="500.0" y="126.0" width="104.0" height="44.0" rx="0" style="fill:none;stroke:var(--fig-accent);stroke-width:2.6"/>
+  <text x="122.0" y="237.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:700">합</text>
+  <text x="552.0" y="237.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink)">0.9903</text>
+  <text x="656.0" y="237.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink)">1</text>
+  <text x="122.0" y="273.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:700">다음 자녀 위험</text>
+  <text x="398.0" y="273.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-muted)">= F2 × 1/4 = 0.0126 × 1/4</text>
+  <text x="656.0" y="273.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-red);font-weight:700">0.0032</text>
+  <rect x="604.0" y="250.0" width="104.0" height="36.0" rx="0" style="fill:none;stroke:var(--fig-red);stroke-width:2"/>
+  <rect x="24.0" y="304.0" width="330.0" height="54.0" rx="8" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.2"/>
+  <text x="38.0" y="326.0" text-anchor="start" style="font-size:13px;fill:var(--fig-ink)">E2 =B2*C2*D2 (사전 × 가능도들)</text>
+  <text x="38.0" y="346.0" text-anchor="start" style="font-size:13px;fill:var(--fig-ink)">F2 =E2/E4 (결합 확률을 합으로 나눔)</text>
+  <rect x="374.0" y="304.0" width="338.0" height="54.0" rx="8" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.2"/>
+  <text x="388.0" y="326.0" text-anchor="start" style="font-size:13px;fill:var(--fig-ink)">새 자료가 오면 가능도 열을 하나 더한다</text>
+  <text x="388.0" y="346.0" text-anchor="start" style="font-size:13px;fill:var(--fig-ink)">사후 확률의 합은 언제나 1</text>
+</svg>

@@ -80,3 +80,4 @@
 - W 진행: aphys-3 a37a03e0201beb528
 - 2026-12-19 5시간 한도로 12개 중단(VR mbio-3·7, V genet-1·2·3·4·7·8, R genet-6, W aphys-1·2·3)
 ## 2026-12-20 재개 (SendMessage 로 12개 재개: VR mbio-3·7, V genet-1·2·3·4·7·8, R genet-6, W aphys-1·2·3 — ID 는 위와 같음). genet-5 는 계속 보류(사용자 답 없음).
+- VR 끝: mbio-3 (분자생물학 VR 남은 것 7)
