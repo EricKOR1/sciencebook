@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" role="img" aria-labelledby="t-aphys-4-phototransduction d-aphys-4-phototransduction">
   <title id="t-aphys-4-phototransduction">그림 동물생리학 4-11 광변환 연쇄의 증폭과 되먹임, 어둠 전류 고리(모식도)</title>
-  <desc id="d-aphys-4-phototransduction">위: 막대 세포 바깥 분절의 원반 막 위에서 빛을 받은 활성 로돕신 R* 하나가 트랜스듀신 G* 여러 개를 만들고, G* 가 켠 PDE6* 가 cGMP 를 많이 분해한다. cGMP 가 줄면 세포막의 cGMP 개폐 통로(Na⁺·Ca²⁺ 유입)가 닫힌다. 아래: 되먹임 — Ca²⁺ 감소 → GCAP → 구아닐산 고리화 효소 활성 → cGMP 합성(활성), Ca²⁺ 감소 → 리커버린이 로돕신 인산화 효소를 놓음 → R* 인산화와 어레스틴 결합으로 R* 끄기, RGS9 가 G* 끄기(막대 끝은 억제). 오른쪽: 어둠 전류는 바깥 분절로 들어와 안 분절에서 나가는 고리이고, 막 전위는 어둠에서 약 −40 mV, 밝은 빛에서 약 −70 mV 이다.</desc>
+  <desc id="d-aphys-4-phototransduction">위: 막대 세포 바깥 분절의 원반 막 위에서 빛을 받은 활성 로돕신 R* 하나가 트랜스듀신 G* 여러 개를 만들고, G* 가 켠 PDE6* 가 cGMP 를 많이 분해한다. cGMP 가 줄면 세포막의 cGMP 개폐 통로(Na⁺·Ca²⁺ 유입)가 닫힌다. 아래: 되먹임 — Ca²⁺ 감소 → GCAP → 구아닐산 고리화 효소 활성 → cGMP 합성(활성), Ca²⁺ 감소 → 리커버린이 로돕신 인산화 효소를 놓음 → R* 인산화와 어레스틴 결합 → R* 꺼짐, RGS9 → G* 꺼짐. 오른쪽: 어둠 전류는 바깥 분절로 들어와 안 분절에서 나가는 고리이고, 막 전위는 어둠에서 약 −40 mV, 밝은 빛에서 약 −70 mV 이다.</desc>
   <style>.aphys-4-phototransduction-t{font-size:15px;fill:var(--fig-ink)} .aphys-4-phototransduction-s{font-size:14px;fill:var(--fig-muted)} .aphys-4-phototransduction-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .aphys-4-phototransduction-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .aphys-4-phototransduction-m{font-size:14px;fill:var(--fig-ink)}</style>
   <text x="250" y="28" text-anchor="middle" class="aphys-4-phototransduction-h">바깥 분절 원반 막 위의 연쇄</text>
   <rect x="30" y="150" width="440" height="18" rx="9" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.2"/>
@@ -89,14 +89,14 @@
   <polygon points="290,405 294,397 286,397" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1"/>
   <rect x="240" y="485" width="100" height="30" rx="7" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.4"/>
   <text x="290" y="505" text-anchor="middle" class="aphys-4-phototransduction-m">R* 꺼짐</text>
-  <line x1="290" y1="444" x2="290" y2="484" style="fill:none;stroke:var(--fig-red);stroke-width:2"/>
-  <line x1="299" y1="484" x2="281" y2="484" style="fill:none;stroke:var(--fig-red);stroke-width:2.6"/>
+  <line x1="290" y1="444" x2="290" y2="476" style="fill:none;stroke:var(--fig-red);stroke-width:1.8"/>
+  <polygon points="290,484 294,476 286,476" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1"/>
   <rect x="385" y="409" width="90" height="32" rx="7" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.4"/>
   <text x="430" y="430" text-anchor="middle" class="aphys-4-phototransduction-m">RGS9</text>
   <rect x="380" y="485" width="100" height="30" rx="7" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.4"/>
   <text x="430" y="505" text-anchor="middle" class="aphys-4-phototransduction-m">G* 꺼짐</text>
-  <line x1="430" y1="441" x2="430" y2="484" style="fill:none;stroke:var(--fig-red);stroke-width:2"/>
-  <line x1="439" y1="484" x2="421" y2="484" style="fill:none;stroke:var(--fig-red);stroke-width:2.6"/>
+  <line x1="430" y1="441" x2="430" y2="476" style="fill:none;stroke:var(--fig-red);stroke-width:1.8"/>
+  <polygon points="430,484 434,476 426,476" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1"/>
   <text x="625" y="180" text-anchor="middle" class="aphys-4-phototransduction-h">어둠 전류 고리</text>
   <rect x="603" y="200" width="44" height="110" rx="6" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4"/>
   <line x1="607" y1="210" x2="643" y2="210" style="fill:none;stroke:var(--fig-violet);stroke-width:0.8"/>

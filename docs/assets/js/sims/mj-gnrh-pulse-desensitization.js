@@ -14,6 +14,7 @@ Sims.register('mj-gnrh-pulse-desensitization', {
     var K = 1, TAU_A = 90, A0 = 0.40, NH = 4, HBAR = 1;
     var DEF = { T: 60, w: 6, th: 5, kdes: 0.30, krec: 0.04 };
     var st = { T: DEF.T, w: DEF.w, th: DEF.th, kdes: DEF.kdes, krec: DEF.krec, cont: false };
+    var busy = false;
     var VIEW = 480;                                   // 화면에 보이는 시간 창(분)
 
     var cv = api.canvas({
@@ -57,6 +58,7 @@ Sims.register('mj-gnrh-pulse-desensitization', {
     var res = null, curve = null, contTot = 0;
 
     function run() {
+      if (busy) return;
       res = integrate(st.T, st.cont, 0.25, 5, true);
       curve = periods.map(function (T) { return [T, integrate(T, false, 0.5, 4, false).tot]; });
       contTot = integrate(0, true, 0.5, 4, false).tot;
@@ -68,7 +70,12 @@ Sims.register('mj-gnrh-pulse-desensitization', {
     }
 
     var sT = api.slider({ id: 'mj-gnrh-pulse-desensitization-period', label: '박동 주기', min: 15, max: 240, step: 5, value: st.T,
-      format: function (v) { return v + ' 분'; }, onInput: function (v) { st.T = v; if (st.w > v * 0.8) { st.w = Math.max(1, Math.round(v * 0.8)); sW.input.value = st.w; } st.cont = false; bCont.setLabel('연속 주입으로 바꾸기'); run(); } });
+      format: function (v) { return v + ' 분'; }, onInput: function (v) {
+        st.T = v;
+        if (st.w > v * 0.8) { busy = true; sW.set(Math.max(1, Math.round(v * 0.8))); busy = false; }
+        if (st.cont) { st.cont = false; contLabel(); }
+        run();
+      } });
     var sW = api.slider({ id: 'mj-gnrh-pulse-desensitization-width', label: '박동 폭', min: 1, max: 30, step: 1, value: st.w,
       format: function (v) { return v + ' 분'; }, onInput: function (v) { st.w = Math.min(v, Math.max(1, st.T * 0.8)); run(); } });
     var sH = api.slider({ id: 'mj-gnrh-pulse-desensitization-halflife', label: '호르몬 반감기', min: 1, max: 60, step: 1, value: st.th,
@@ -81,18 +88,23 @@ Sims.register('mj-gnrh-pulse-desensitization', {
     var g = api.group();
     var bCont = api.button('연속 주입으로 바꾸기', function () {
       st.cont = !st.cont;
-      bCont.setLabel(st.cont ? '박동으로 되돌리기' : '연속 주입으로 바꾸기');
+      contLabel();
       run();
     }, { parent: g, toggle: true });
+    function contLabel() {
+      bCont.textContent = st.cont ? '박동으로 되돌리기' : '연속 주입으로 바꾸기';
+      bCont.setAttribute('aria-pressed', st.cont ? 'true' : 'false');
+    }
     api.button('원숭이 실험 (1시간 박동, 6분)', function () { set({ T: 60, w: 6, th: 5, kdes: 0.30, krec: 0.04, cont: false }); }, { parent: g });
     api.button('처음 값', function () { set({ T: DEF.T, w: DEF.w, th: DEF.th, kdes: DEF.kdes, krec: DEF.krec, cont: false }); }, { parent: g });
 
     function set(o) {
-      st.T = o.T; st.w = o.w; st.th = o.th; st.kdes = o.kdes; st.krec = o.krec; st.cont = o.cont;
-      sT.input.value = o.T; sW.input.value = o.w; sH.input.value = o.th; sD.input.value = o.kdes; sR.input.value = o.krec;
-      [sT, sW, sH, sD, sR].forEach(function (s) { s.input.dispatchEvent(new Event('input')); });
-      st.T = o.T; st.w = o.w; st.th = o.th; st.kdes = o.kdes; st.krec = o.krec; st.cont = o.cont;   // 슬라이더 반올림을 거치지 않은 값
-      bCont.setLabel(o.cont ? '박동으로 되돌리기' : '연속 주입으로 바꾸기');
+      busy = true;
+      sT.set(o.T); sW.set(o.w); sH.set(o.th); sD.set(o.kdes); sR.set(o.krec);
+      st.T = o.T; st.w = o.w; st.th = o.th; st.kdes = o.kdes; st.krec = o.krec;   // 슬라이더 눈금 반올림을 거치지 않은 값
+      st.cont = o.cont;
+      contLabel();
+      busy = false;
       run();
     }
 
