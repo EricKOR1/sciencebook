@@ -12,6 +12,7 @@
 //     <!-- sim:이름 -->            docs/assets/js/sims/이름.js 인터랙티브 시뮬레이션
 //     <!-- photo:이름 -->          docs/assets/photos/이름.json 에 등록된 사진·사실적 삽화(자유 이용 자료, 출처 표시)
 import fs0 from 'node:fs';
+import { prettySubSup } from './subsup.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -304,8 +305,9 @@ async function convert(md, ctx) {
       const f = path.join(ASSETS, 'fig', `${name}.svg`);
       if (!fs.existsSync(f)) { console.warn(`  ! 그림 없음: ${name}`); return ''; }
       const raw = fs.readFileSync(f, 'utf8').replace(/<\?xml[^>]*>/, '');
-      const cap = (raw.match(/<title[^>]*>([^<]*)<\/title>/) || [])[1] || '';
-      const desc = (raw.match(/<desc[^>]*>([^<]*)<\/desc>/) || [])[1] || '';
+      // 캡션에 글자 그대로 적힌 첨자(V_m, e^(−t/τ))는 화면에서 아래·위 첨자로 보이게 한다
+      const cap = prettySubSup((raw.match(/<title[^>]*>([^<]*)<\/title>/) || [])[1] || '');
+      const desc = prettySubSup((raw.match(/<desc[^>]*>([^<]*)<\/desc>/) || [])[1] || '');
       return `<figure class="fig" id="fig-${name}"><div class="fig-art">${raw}</div>${cap ? `<figcaption><b>${cap}</b>${desc ? ` ${desc}` : ''}</figcaption>` : ''}</figure>`;
     }
     if (kind === 'photo') {

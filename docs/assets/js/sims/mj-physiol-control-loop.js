@@ -1,7 +1,7 @@
-/* 동물생리학 1 ⑧ 생리 조절계 탐색기: τ de/dt = −e + d(1−f) + G·e(t−θ) − K_I∫e(t'−θ)dt' 를 수치 적분해 이득·지연·앞먹임·적분 제어의 효과와 (G, θ) 안정 영역 지도를 보여 준다 */
+/* 동물생리학 1 ⑧ 생리 조절계 탐색기: τ de/dt = −e + d(1−f) + G·e(t−θ) − Kᵢ∫e(t'−θ)dt' 를 수치 적분해 이득·지연·앞먹임·적분 제어의 효과와 (G, θ) 안정 영역 지도를 보여 준다 */
 Sims.register('mj-physiol-control-loop', {
   title: '생리 조절계 탐색기 — 이득, 지연, 앞먹임, 적분 제어',
-  caption: '모형: τ de/dt = −e + d(1 − f) + u, u = G·e(t − θ) − K_I∫e(t′ − θ)dt′ (e = y − y_s, 교란 d 와 교정량 u 는 y 의 단위, 교란 크기 1). 왼쪽은 조절 변수의 벗어남 e(t)(설정점 = 0), 교란 d(t), 교정량(앞먹임 −f·d 포함)이고, 빨간 점선은 계단 교란의 정상 상태 오차 d(1 − f)/(1 − G) 이다. 오른쪽은 비례 제어의 안정 영역 지도로, 경계 θc = τ(π − arctan√(k² − 1))/√(k² − 1)(k = −G > 1) 위에서는 진동이 자라고, G ≥ 1 이면 정상 상태 없이 폭주한다. 이득을 키우면 오차와 시간 상수는 줄지만 견딜 수 있는 지연이 짧아지는 것, 적분 제어를 켜면 오차가 0 으로 가는 대신 느려지거나 진동하는 것을 확인해 보자. 오일러법(간격 τ/1000 이하, 최대 0.01 분)으로 적분했고, 효과기의 포화 같은 비선형은 넣지 않았다(실제 생리계에서는 진동이 한계 순환에 머문다). 펄스는 폭 10 분, 사인은 주기 30 분이다.',
+  caption: '모형: τ de/dt = −e + d(1 − f) + u, u = G·e(t − θ) − Kᵢ∫e(t′ − θ)dt′ (Kᵢ 는 본문의 적분 세기, e = y − yₛ, 교란 d 와 교정량 u 는 y 의 단위, 교란 크기 1). 왼쪽은 조절 변수의 벗어남 e(t)(설정점 = 0), 교란 d(t), 교정량(앞먹임 −f·d 포함)이고, 빨간 점선은 계단 교란의 정상 상태 오차 d(1 − f)/(1 − G) 이다. 오른쪽은 비례 제어의 안정 영역 지도로, 경계 θc = τ(π − arctan√(k² − 1))/√(k² − 1)(k = −G > 1) 위에서는 진동이 자라고, G ≥ 1 이면 정상 상태 없이 폭주한다. 이득을 키우면 오차와 시간 상수는 줄지만 견딜 수 있는 지연이 짧아지는 것, 적분 제어를 켜면 오차가 0 으로 가는 대신 느려지거나 진동하는 것을 확인해 보자. 오일러법(간격 τ/1000 이하, 최대 0.01 분)으로 적분했고, 효과기의 포화 같은 비선형은 넣지 않았다(실제 생리계에서는 진동이 한계 순환에 머문다). 펄스는 폭 10 분, 사인은 주기 30 분이다.',
   init: function (api) {
     var DEF = { G: -6, tau: 10, th: 2, f: 0, ki: 0, shape: 'step' };
     var st = { G: DEF.G, tau: DEF.tau, th: DEF.th, f: DEF.f, ki: DEF.ki, shape: DEF.shape };
@@ -23,7 +23,7 @@ Sims.register('mj-physiol-control-loop', {
     var g2 = api.group();
     var sF = api.slider({ parent: g2, id: 'mj-physiol-control-loop-f', label: '앞먹임 비율 f', min: 0, max: 1, step: 0.05, value: st.f,
       format: function (v) { return v.toFixed(2); }, onInput: function (v) { st.f = v; update(); } });
-    var sKi = api.slider({ parent: g2, id: 'mj-physiol-control-loop-ki', label: '적분 제어 세기 K_I·τ', min: 0, max: 1, step: 0.01, value: st.ki,
+    var sKi = api.slider({ parent: g2, id: 'mj-physiol-control-loop-ki', label: '적분 제어 세기 Kᵢτ', min: 0, max: 1, step: 0.01, value: st.ki,
       format: function (v) { return v.toFixed(2); }, onInput: function (v) { st.ki = v; update(); } });
     var g3 = api.group();
     var shapes = [['step', '계단 교란'], ['pulse', '펄스 교란'], ['sine', '사인 교란']];
@@ -81,10 +81,22 @@ Sims.register('mj-physiol-control-loop', {
         e[i + 1] = e[i] + de * dt;
         if (!isFinite(e[i + 1]) || Math.abs(e[i + 1]) > 1e6) { e[i + 1] = e[i + 1] > 0 ? 1e6 : -1e6; }
       }
-      // 진동이 자라는지 수치로 판정(뒤쪽 4분의 1 과 그 앞 4분의 1 의 흔들림 비교)
-      var m = out.e.length, ref = (st.shape === 'step') ? (KI > 0 ? 0 : (1 - f) / (1 - G)) : 0;
-      function amp(a, b) { var s = 0; for (var j = a; j < b; j++) s = Math.max(s, Math.abs(out.e[j] - ref)); return s; }
-      out.grow = amp(Math.floor(m * 0.75), m) > 1.05 * amp(Math.floor(m * 0.5), Math.floor(m * 0.75)) && amp(Math.floor(m * 0.75), m) > 1e-3;
+      // 적분 제어의 안정 판정: 표시 구간보다 10배 긴 계단 응답을 따로 적분해 뒤쪽 4분의 1 과 그 앞 4분의 1 의 흔들림을 비교한다
+      // (교란 모양과 무관한 계의 성질이므로 계단 교란으로 본다. 값이 1e6 을 넘으면 곧바로 '자란다')
+      out.grow = false;
+      if (KI > 0 && G < 1) {
+        var nv = Math.min(3e6, Math.round(10 * Tw / dt)), buf = new Float64Array(lag + 1), ev = 0, Iv = 0, a1 = 0, a2 = 0;
+        for (var k = 0; k < nv; k++) {
+          var edv = k - lag >= 0 ? buf[(k - lag) % (lag + 1)] : 0;
+          buf[k % (lag + 1)] = ev;
+          if (lag === 0) edv = ev;
+          var uv = G * edv - KI * Iv; Iv += edv * dt;
+          ev += (-ev + 1 + uv) / tau * dt;
+          if (!isFinite(ev) || Math.abs(ev) > 1e6) { out.grow = true; break; }
+          if (k >= nv * 0.5 && k < nv * 0.75) a1 = Math.max(a1, Math.abs(ev)); else if (k >= nv * 0.75) a2 = Math.max(a2, Math.abs(ev));
+        }
+        if (!out.grow) out.grow = a2 > 1.001 * a1 && a2 > 1e-6;
+      }
       return out;
     }
 
@@ -98,7 +110,7 @@ Sims.register('mj-physiol-control-loop', {
       rTh.set(tc ? tc.th.toFixed(2) + ' 분 (주기 ' + tc.T.toFixed(1) + ' 분)' : (G >= 1 ? '—' : '없음(|G| ≤ 1)'));
       var v;
       if (G >= 1) v = '폭주(양성 되먹임)';
-      else if (st.ki > 0) v = sim.grow ? '진동이 자란다' : '안정(오차 → 0)';
+      else if (st.ki > 0) v = sim.grow ? '진동이 자란다' : '안정(계단 교란의 오차 → 0)';
       else if (G > 0) v = '안정, 교란 증폭 ×' + (1 / (1 - G)).toFixed(2);
       else if (tc && st.th > tc.th) v = '진동이 자란다';
       else v = '안정';

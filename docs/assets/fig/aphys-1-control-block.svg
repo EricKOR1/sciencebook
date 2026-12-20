@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t-aphys-1-control-block d-aphys-1-control-block">
   <title id="t-aphys-1-control-block">그림 동물생리학 1-7 조절계의 블록 도표</title>
-  <desc id="d-aphys-1-control-block">설정점 y_s 와 되돌아온 조절 변수 y 가 비교기에서 오차 신호 e = y − y_s 를 만들고, 조절 중추(이득 G)와 효과기가 교정량 u 를 낸다. 합류점에서 교란 d 와 u 가 더해져 계(시간 상수 τ)를 거쳐 y 가 되고, y 는 감지기와 지연 θ 를 거쳐 비교기로 되돌아간다(음성 되먹임 고리). 점선은 교란을 먼저 감지해 −f·d 를 미리 교정하는 앞먹임 경로이다. 블록 아래 작은 글씨는 혈압 조절의 예이다.</desc>
+  <desc id="d-aphys-1-control-block">설정점 yₛ 와 되돌아온 조절 변수 y 가 비교기에서 오차 신호 e = y − yₛ 를 만들고, 조절 중추(이득 G)와 효과기가 교정량 u 를 낸다. 합류점에서 교란 d 와 u 가 더해져 계(시간 상수 τ)를 거쳐 y 가 되고, y 는 감지기와 지연 θ 를 거쳐 비교기로 되돌아간다(음성 되먹임 고리). 점선은 교란을 먼저 감지해 −f·d 를 미리 교정하는 앞먹임 경로이다. 블록 아래 작은 글씨는 혈압 조절의 예이다.</desc>
   <style>.aphys-1-control-block-t{font-size:15px;fill:var(--fig-ink)} .aphys-1-control-block-s{font-size:14px;fill:var(--fig-muted)} .aphys-1-control-block-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .aphys-1-control-block-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .aphys-1-control-block-m{font-size:14px;fill:var(--fig-ink)}</style>
   <text x="18" y="205" text-anchor="start" class="aphys-1-control-block-t">설정점 <tspan style="font-style:italic">y</tspan><tspan dy="4" style="font-size:10px">s</tspan></text>
   <line x1="20" y1="215" x2="85" y2="215" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>

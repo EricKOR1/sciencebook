@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t-aphys-2-equivalent-circuit d-aphys-2-equivalent-circuit">
   <title id="t-aphys-2-equivalent-circuit">그림 동물생리학 2-2 막 한 조각의 등가 회로와 충전 곡선</title>
-  <desc id="d-aphys-2-equivalent-circuit">왼쪽: 바깥과 안 사이에 막 축전기 Cm 과 세 이온 경로(가변 전도도 gNa·gK 와 전지 ENa·EK, 고정된 누출 gL 과 EL)가 병렬로 놓인다. ENa 는 양극이 안쪽, EK·EL 은 음극이 안쪽이다. 이온 전류는 바깥으로 나가는 양전하를 양(+)으로, 전극 주입 전류는 세포 안으로 넣는 양전하를 양(+)으로 잡는다. 오른쪽: 일정한 전류 계단을 넣은 공 모양 세포의 막 전위 변화 ΔV = I·Rin(1 − e^(−t/τ)). t = τ 에서 최종값의 63 % 이다.</desc>
+  <desc id="d-aphys-2-equivalent-circuit">왼쪽: 바깥과 안 사이에 막 축전기 Cm 과 세 이온 경로(가변 전도도 gNa·gK 와 전지 ENa·EK, 고정된 누출 gL 과 EL)가 병렬로 놓인다. ENa 는 양극이 안쪽, EK·EL 은 음극이 안쪽이다. 이온 전류는 바깥으로 나가는 양전하를 양(+)으로, 전극 주입 전류는 세포 안으로 넣는 양전하를 양(+)으로 잡는다. 오른쪽: 일정한 전류 계단을 넣은 공 모양 세포의 막 전위 변화 ΔV = I·Rin[1 − exp(−t/τ)]. t = τ 에서 최종값의 63 % 이다.</desc>
   <style>.aphys-2-equivalent-circuit-t{font-size:15px;fill:var(--fig-ink)} .aphys-2-equivalent-circuit-s{font-size:14px;fill:var(--fig-muted)} .aphys-2-equivalent-circuit-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .aphys-2-equivalent-circuit-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .aphys-2-equivalent-circuit-m{font-size:14px;fill:var(--fig-ink)}</style>
   <line x1="60" y1="70" x2="430" y2="70" style="fill:none;stroke:var(--fig-ink);stroke-width:2.4"/>
   <line x1="40" y1="320" x2="430" y2="320" style="fill:none;stroke:var(--fig-ink);stroke-width:2.4"/>

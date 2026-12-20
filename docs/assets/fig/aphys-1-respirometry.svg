@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" role="img" aria-labelledby="t-aphys-1-respirometry d-aphys-1-respirometry">
   <title id="t-aphys-1-respirometry">그림 동물생리학 1-12 열린 흐름 호흡 측정 장치(모식)</title>
-  <desc id="d-aphys-1-respirometry">공기 펌프 → 건조제 → 질량 유량계(들어가는 유량 Ḟi) → 온도 조절 수조 안의 동물 상자 → 물 흡수제 → CO₂ 흡수제 → 물 흡수제(CO₂ 흡수 반응에서 생긴 물 제거) → 산소 분석기(Fe) 순서로 관을 이었다. 3방향 밸브로 상자를 거치지 않은 기준 공기(Fi = 0.2095)를 번갈아 분석기로 보낸다. 동물은 질소를 쓰지도 만들지도 않으므로 들어간 N₂ 와 나온 N₂ 가 같다. 아래 기록은 기준선 0.2095 → 동물 측정 0.2080 → 기준선이다.</desc>
+  <desc id="d-aphys-1-respirometry">공기 펌프 → 건조제 → 질량 유량계(들어가는 유량 Ḟᵢ) → 온도 조절 수조 안의 동물 상자 → 물 흡수제 → CO₂ 흡수제 → 물 흡수제(CO₂ 흡수 반응에서 생긴 물 제거) → 산소 분석기(Fₑ) 순서로 관을 이었다. 3방향 밸브로 상자를 거치지 않은 기준 공기(Fᵢ = 0.2095)를 번갈아 분석기로 보낸다. 동물은 질소를 쓰지도 만들지도 않으므로 들어간 N₂ 와 나온 N₂ 가 같다. 아래 기록은 기준선 0.2095 → 동물 측정 0.2080 → 기준선이다.</desc>
   <style>.aphys-1-respirometry-t{font-size:15px;fill:var(--fig-ink)} .aphys-1-respirometry-s{font-size:14px;fill:var(--fig-muted)} .aphys-1-respirometry-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .aphys-1-respirometry-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .aphys-1-respirometry-m{font-size:14px;fill:var(--fig-ink)}</style>
   <rect x="15" y="95" width="72" height="50" rx="5" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.6"/>
   <text x="51" y="116" text-anchor="middle" class="aphys-1-respirometry-m">공기</text>
@@ -35,7 +35,7 @@
   <line x1="370" y1="232" x2="650" y2="232" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6;stroke-dasharray:6 4"/>
   <line x1="650" y1="232" x2="650" y2="276" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6;stroke-dasharray:6 4"/>
   <polygon points="650,284 654,276 646,276" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
-  <text x="510" y="224" text-anchor="middle" class="aphys-1-respirometry-s">기준 공기 (Fi = 0.2095, 상자를 거치지 않음)</text>
+  <text x="510" y="224" text-anchor="middle" class="aphys-1-respirometry-s">기준 공기 (Fᵢ = 0.2095, 상자를 거치지 않음)</text>
   <circle cx="650" cy="300" r="15" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.6"/>
   <polygon points="642,292 658,300 642,308" style="fill:var(--fig-ink);stroke:none;stroke-width:0"/>
   <text x="650" y="336" text-anchor="middle" class="aphys-1-respirometry-s">3방향 밸브</text>
