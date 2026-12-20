@@ -87,6 +87,7 @@ Sims.register('mj-cross-power', {
       ctx.fillStyle = T.figInk; ctx.fillText('열성 개수 K (n = ' + n + ')', L + pw / 2, Y(0) + 20);
       ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
       var lx = L + 6, ly = top1 + 8;
+      ctx.fillStyle = T.figPanel; ctx.globalAlpha = 0.85; ctx.fillRect(lx - 4, ly - 9, 150, 50); ctx.globalAlpha = 1;
       ctx.strokeStyle = T.figInk; ctx.strokeRect(lx, ly - 5, 12, 10); ctx.fillStyle = T.figInk; ctx.fillText('H₀: q = ' + st.q0.toFixed(3), lx + 18, ly);
       ctx.fillStyle = T.figBlue; ctx.globalAlpha = 0.55; ctx.fillRect(lx, ly + 11, 12, 10); ctx.globalAlpha = 1; ctx.fillStyle = T.figInk; ctx.fillText('실제: q = ' + st.q1.toFixed(3), lx + 18, ly + 16);
       ctx.fillStyle = T.figSoftRed; ctx.fillRect(lx, ly + 27, 12, 10); ctx.fillStyle = T.figInk; ctx.fillText('기각 영역 (χ² > ' + crit().toFixed(2) + ')', lx + 18, ly + 32);
@@ -111,6 +112,7 @@ Sims.register('mj-cross-power', {
       ctx.fillStyle = T.figTeal; ctx.strokeStyle = T.figPanel; ctx.beginPath(); ctx.arc(PX(n), PY(pe), 5, 0, 7); ctx.fill(); ctx.stroke();
       ctx.textAlign = 'left'; ctx.textBaseline = 'middle'; ctx.font = '12px ' + T.fontBody;
       var gx = L + 6, gy = top2 + 8;
+      ctx.fillStyle = T.figPanel; ctx.globalAlpha = 0.85; ctx.fillRect(gx - 4, gy - 9, 112, 34); ctx.globalAlpha = 1;
       ctx.fillStyle = T.figTeal; ctx.fillRect(gx + 3, gy - 2, 4, 4); ctx.fillStyle = T.figInk; ctx.fillText('정확한 값(이항)', gx + 18, gy);
       ctx.strokeStyle = T.figRed; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(gx, gy + 16); ctx.lineTo(gx + 12, gy + 16); ctx.stroke(); ctx.fillText('정규 근사', gx + 18, gy + 16);
       ctx.fillStyle = T.figAmber; ctx.fillText('0.8', L + pw - 22, PY(0.8) - 9);
