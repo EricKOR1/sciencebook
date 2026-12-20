@@ -23,7 +23,7 @@
     init: function (api) {
       var Pn = 'mj-cfdna-ppv';
       var st = { f: 0.10, N: 1e7, k: 2, zs: 3, pi: 1 / 400, sig: null };
-      var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.15 : 0.52; }, label: '정상과 삼염색체 임신의 21번 조각 비율 분포와 2×2 표' });
+      var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.4 : 0.52; }, label: '정상과 삼염색체 임신의 21번 조각 비율 분포와 2×2 표' });
       var ctx = cv.ctx;
       var rSig = api.readout('σ '), rZ = api.readout('기대 z '), rSe = api.readout('민감도 '), rSp = api.readout('특이도 '), rF = api.readout('최소 태아 분율 '), rPPV = api.readout('양성 예측도 ');
       var g1 = api.group(), g2 = api.group();
@@ -39,7 +39,7 @@
         refreshLabels(); draw();
       }, { parent: g1 });
       function refreshLabels() { ['-f', '-n', '-k', '-z', '-pi'].forEach(function (id) { var o = api.root.querySelector('output[for="' + Pn + id + '"]'); if (!o) return; o.textContent = id === '-n' ? fmtN(st.N) : id === '-k' ? (st.sig != null ? '(σ 직접 지정)' : st.k.toFixed(2)) : id === '-pi' ? '1/' + Math.round(1 / st.pi) : id === '-z' ? st.zs.toFixed(2) : (st.f * 100).toFixed(1) + ' %'; }); }
-      function fmtN(n) { var e = Math.floor(Math.log10(n)), m = n / Math.pow(10, e); return m.toFixed(1) + '×10^' + e; }
+      function fmtN(n) { var e = Math.floor(Math.log10(n + 1e-9)), m = n / Math.pow(10, e), sup = '⁰¹²³⁴⁵⁶⁷⁸⁹'; return m.toFixed(1) + '×10' + String(e).split('').map(function (c) { return sup[+c]; }).join(''); }
       function txt(s, x, y, col, size, align, bold) { ctx.fillStyle = col; ctx.font = (bold ? '700 ' : '') + (size || 12) + 'px ' + T.fontBody; ctx.textAlign = align || 'left'; ctx.fillText(s, x, y); }
       var T;
       function draw() {
