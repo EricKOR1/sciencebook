@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t-aphys-2-cable-ladder d-aphys-2-cable-ladder">
+  <title id="t-aphys-2-cable-ladder">그림 동물생리학 2-3 케이블 모형의 사다리 회로</title>
+  <desc id="d-aphys-2-cable-ladder">위: 바깥 용액은 저항 0 인 도선(어디나 같은 전위). 아래: 세포질을 따라 길이 dx 마다 저항 ri·dx 가 직렬로 이어지고, 각 마디에서 막 조각(저항 rm/dx 와 축전기 cm·dx 의 병렬)이 바깥으로 이어진다. 마디로 들어온 축 방향 전류 Ia(x) 와 나간 전류 Ia(x+dx) 의 차이가 막 전류 im·dx 로 빠져나간다. 아래: 반지름 a, 길이 dx 의 원기둥 토막.</desc>
+  <style>.aphys-2-cable-ladder-t{font-size:15px;fill:var(--fig-ink)} .aphys-2-cable-ladder-s{font-size:14px;fill:var(--fig-muted)} .aphys-2-cable-ladder-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .aphys-2-cable-ladder-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .aphys-2-cable-ladder-m{font-size:14px;fill:var(--fig-ink)}</style>
+  <line x1="40" y1="60" x2="680" y2="60" style="fill:none;stroke:var(--fig-ink);stroke-width:5"/>
+  <text x="360" y="44" text-anchor="middle" class="aphys-2-cable-ladder-b">바깥(저항 0 인 용액)</text>
+  <line x1="40" y1="230" x2="80" y2="230" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6;stroke-dasharray:4 4"/>
+  <line x1="640" y1="230" x2="680" y2="230" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6;stroke-dasharray:4 4"/>
+  <line x1="80" y1="230" x2="95" y2="230" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <polyline points="95,230 99.2,238 107.5,222 115.8,238 124.2,222 132.5,238 140.8,222 145,230" style="fill:none;stroke:var(--fig-violet);stroke-width:1.6"/>
+  <line x1="145" y1="230" x2="170" y2="230" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <line x1="170" y1="230" x2="235" y2="230" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <polyline points="235,230 240,238 250,222 260,238 270,222 280,238 290,222 295,230" style="fill:none;stroke:var(--fig-violet);stroke-width:1.6"/>
+  <line x1="295" y1="230" x2="360" y2="230" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <text x="265" y="260" text-anchor="middle" class="aphys-2-cable-ladder-b" style="fill:var(--fig-violet)"><tspan style="font-style:italic">r</tspan><tspan dy="4" style="font-size:10px">i</tspan><tspan dy="-4">·d</tspan><tspan style="font-style:italic">x</tspan></text>
+  <line x1="360" y1="230" x2="425" y2="230" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <polyline points="425,230 430,238 440,222 450,238 460,222 470,238 480,222 485,230" style="fill:none;stroke:var(--fig-violet);stroke-width:1.6"/>
+  <line x1="485" y1="230" x2="550" y2="230" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <text x="455" y="260" text-anchor="middle" class="aphys-2-cable-ladder-b" style="fill:var(--fig-violet)"><tspan style="font-style:italic">r</tspan><tspan dy="4" style="font-size:10px">i</tspan><tspan dy="-4">·d</tspan><tspan style="font-style:italic">x</tspan></text>
+  <line x1="550" y1="230" x2="575" y2="230" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <polyline points="575,230 579.2,238 587.5,222 595.8,238 604.2,222 612.5,238 620.8,222 625,230" style="fill:none;stroke:var(--fig-violet);stroke-width:1.6"/>
+  <line x1="625" y1="230" x2="640" y2="230" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <text x="360" y="282" text-anchor="middle" class="aphys-2-cable-ladder-s">세포질</text>
+  <circle cx="170" cy="230" r="3.5" style="fill:var(--fig-ink);stroke:none;stroke-width:0"/>
+  <line x1="170" y1="230" x2="170" y2="200" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <line x1="142" y1="200" x2="198" y2="200" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <line x1="142" y1="90" x2="198" y2="90" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <line x1="170" y1="60" x2="170" y2="90" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <line x1="142" y1="200" x2="142" y2="172" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <polyline points="142,172 150,167.5 134,158.5 150,149.5 134,140.5 150,131.5 134,122.5 142,118" style="fill:none;stroke:var(--fig-teal);stroke-width:1.6"/>
+  <line x1="142" y1="118" x2="142" y2="90" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <line x1="198" y1="200" x2="198" y2="149" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <line x1="186" y1="141" x2="210" y2="141" style="fill:none;stroke:var(--fig-teal);stroke-width:2.2"/>
+  <line x1="186" y1="149" x2="210" y2="149" style="fill:none;stroke:var(--fig-teal);stroke-width:2.2"/>
+  <line x1="198" y1="141" x2="198" y2="90" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <circle cx="360" cy="230" r="3.5" style="fill:var(--fig-ink);stroke:none;stroke-width:0"/>
+  <line x1="360" y1="230" x2="360" y2="200" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <line x1="332" y1="200" x2="388" y2="200" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <line x1="332" y1="90" x2="388" y2="90" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <line x1="360" y1="60" x2="360" y2="90" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <line x1="332" y1="200" x2="332" y2="172" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <polyline points="332,172 340,167.5 324,158.5 340,149.5 324,140.5 340,131.5 324,122.5 332,118" style="fill:none;stroke:var(--fig-teal);stroke-width:1.6"/>
+  <line x1="332" y1="118" x2="332" y2="90" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <line x1="388" y1="200" x2="388" y2="149" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <line x1="376" y1="141" x2="400" y2="141" style="fill:none;stroke:var(--fig-teal);stroke-width:2.2"/>
+  <line x1="376" y1="149" x2="400" y2="149" style="fill:none;stroke:var(--fig-teal);stroke-width:2.2"/>
+  <line x1="388" y1="141" x2="388" y2="90" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <circle cx="550" cy="230" r="3.5" style="fill:var(--fig-ink);stroke:none;stroke-width:0"/>
+  <line x1="550" y1="230" x2="550" y2="200" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <line x1="522" y1="200" x2="578" y2="200" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <line x1="522" y1="90" x2="578" y2="90" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <line x1="550" y1="60" x2="550" y2="90" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <line x1="522" y1="200" x2="522" y2="172" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <polyline points="522,172 530,167.5 514,158.5 530,149.5 514,140.5 530,131.5 514,122.5 522,118" style="fill:none;stroke:var(--fig-teal);stroke-width:1.6"/>
+  <line x1="522" y1="118" x2="522" y2="90" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <line x1="578" y1="200" x2="578" y2="149" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <line x1="566" y1="141" x2="590" y2="141" style="fill:none;stroke:var(--fig-teal);stroke-width:2.2"/>
+  <line x1="566" y1="149" x2="590" y2="149" style="fill:none;stroke:var(--fig-teal);stroke-width:2.2"/>
+  <line x1="578" y1="141" x2="578" y2="90" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <text x="320" y="150" text-anchor="end" class="aphys-2-cable-ladder-b" style="fill:var(--fig-teal)"><tspan style="font-style:italic">r</tspan><tspan dy="4" style="font-size:10px">m</tspan><tspan dy="-4">/d</tspan><tspan style="font-style:italic">x</tspan></text>
+  <text x="406" y="150" text-anchor="start" class="aphys-2-cable-ladder-b" style="fill:var(--fig-teal)"><tspan style="font-style:italic">c</tspan><tspan dy="4" style="font-size:10px">m</tspan><tspan dy="-4">·d</tspan><tspan style="font-style:italic">x</tspan></text>
+  <line x1="196" y1="216" x2="291" y2="216" style="fill:none;stroke:var(--fig-red);stroke-width:2"/>
+  <polygon points="300,216 291,211.5 291,220.5" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1"/>
+  <text x="205" y="208" text-anchor="middle" class="aphys-2-cable-ladder-b" style="fill:var(--fig-red)"><tspan style="font-style:italic">I</tspan><tspan dy="4" style="font-size:10px">a</tspan><tspan dy="-4">(</tspan><tspan style="font-style:italic">x</tspan>)</text>
+  <line x1="420" y1="216" x2="515" y2="216" style="fill:none;stroke:var(--fig-red);stroke-width:2"/>
+  <polygon points="524,216 515,211.5 515,220.5" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1"/>
+  <text x="495" y="208" text-anchor="middle" class="aphys-2-cable-ladder-b" style="fill:var(--fig-red)"><tspan style="font-style:italic">I</tspan><tspan dy="4" style="font-size:10px">a</tspan><tspan dy="-4">(</tspan><tspan style="font-style:italic">x</tspan>+d<tspan style="font-style:italic">x</tspan>)</text>
+  <line x1="360" y1="85" x2="360" y2="79" style="fill:none;stroke:var(--fig-red);stroke-width:2.2"/>
+  <polygon points="360,70 355.5,79 364.5,79" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1"/>
+  <text x="370" y="84" text-anchor="start" class="aphys-2-cable-ladder-b" style="fill:var(--fig-red)"><tspan style="font-style:italic">i</tspan><tspan dy="4" style="font-size:10px">m</tspan><tspan dy="-4">·d</tspan><tspan style="font-style:italic">x</tspan></text>
+  <path d="M 250 305 L 470 305 A 11 30 0 0 1 470 365 L 250 365 A 11 30 0 0 1 250 305 Z" style="fill:var(--fig-soft-blue);stroke:var(--fig-ink);stroke-width:1.5"/>
+  <ellipse cx="250" cy="335" rx="11" ry="30" style="fill:var(--fig-soft-blue);stroke:var(--fig-ink);stroke-width:1.5"/>
+  <line x1="250" y1="335" x2="250" y2="305" style="fill:none;stroke:var(--fig-red);stroke-width:1.8"/>
+  <text x="232" y="329" text-anchor="middle" class="aphys-2-cable-ladder-b" style="fill:var(--fig-red);font-style:italic">a</text>
+  <line x1="250" y1="377" x2="470" y2="377" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="250" y1="371" x2="250" y2="383" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="470" y1="371" x2="470" y2="383" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="360" y="340" text-anchor="middle" class="aphys-2-cable-ladder-b">길이 d<tspan style="font-style:italic">x</tspan></text>
+  <text x="500" y="327" text-anchor="start" class="aphys-2-cable-ladder-s">막 넓이 2πa·dx</text>
+  <text x="500" y="351" text-anchor="start" class="aphys-2-cable-ladder-s">단면적 πa²</text>
+</svg>

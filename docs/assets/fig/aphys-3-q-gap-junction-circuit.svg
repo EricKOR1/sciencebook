@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" class="fig-small" role="img" aria-labelledby="t-aphys-3-q-gap-junction-circuit d-aphys-3-q-gap-junction-circuit">
+  <title id="t-aphys-3-q-gap-junction-circuit">그림 동물생리학 3-17 문제 3 의 등가 회로</title>
+  <desc id="d-aphys-3-q-gap-junction-circuit">세포 A 의 마디는 막 저항 400 MΩ 을 거쳐 접지로, 세포 B 의 마디는 막 저항 100 MΩ 을 거쳐 접지로 이어지고, 두 마디를 연접 저항 Rj = 300 MΩ 이 잇는다. 각 마디에 전위계(V_A, V_B)와 전류 주입 전극이 있다.</desc>
+  <style>.aphys-3-q-gap-junction-circuit-t{font-size:14px;fill:var(--fig-ink)} .aphys-3-q-gap-junction-circuit-s{font-size:13px;fill:var(--fig-muted)} .aphys-3-q-gap-junction-circuit-b{font-size:14px;fill:var(--fig-ink);font-weight:600} .aphys-3-q-gap-junction-circuit-h{font-size:15px;fill:var(--fig-ink);font-weight:700} .aphys-3-q-gap-junction-circuit-m{font-size:13px;fill:var(--fig-ink)}</style>
+  <line x1="130" y1="100" x2="205" y2="100" style="fill:none;stroke:var(--fig-ink);stroke-width:2"/>
+  <polyline points="205,100 209.4,107 218.1,93 226.9,107 235.6,93 244.4,107 253.1,93 261.9,107 270.6,93 275,100" style="fill:none;stroke:var(--fig-ink);stroke-width:2"/>
+  <line x1="275" y1="100" x2="350" y2="100" style="fill:none;stroke:var(--fig-ink);stroke-width:2"/>
+  <text x="240" y="84" text-anchor="middle" class="aphys-3-q-gap-junction-circuit-t"><tspan style="font-style:italic">R</tspan><tspan dy="4" style="font-size:10px">j</tspan><tspan dy="-4"> = 300 MΩ</tspan></text>
+  <circle cx="130" cy="100" r="4.5" style="fill:var(--fig-ink);stroke:none;stroke-width:0"/>
+  <line x1="130" y1="100" x2="130" y2="150" style="fill:none;stroke:var(--fig-ink);stroke-width:2"/>
+  <polyline points="130,150 137,153.4 123,160.3 137,167.2 123,174.1 137,180.9 123,187.8 137,194.7 123,201.6 130,205" style="fill:none;stroke:var(--fig-ink);stroke-width:2"/>
+  <line x1="130" y1="205" x2="130" y2="250" style="fill:none;stroke:var(--fig-ink);stroke-width:2"/>
+  <text x="116" y="183" text-anchor="end" class="aphys-3-q-gap-junction-circuit-t">400 MΩ</text>
+  <text x="130" y="40" text-anchor="middle" class="aphys-3-q-gap-junction-circuit-b">세포 A</text>
+  <line x1="130" y1="100" x2="82" y2="74" style="fill:none;stroke:var(--fig-muted);stroke-width:1.4"/>
+  <circle cx="82" cy="66" r="12" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.4"/>
+  <text x="82" y="71" text-anchor="middle" class="aphys-3-q-gap-junction-circuit-s">V</text>
+  <text x="66" y="50" text-anchor="end" class="aphys-3-q-gap-junction-circuit-t"><tspan style="font-style:italic">V</tspan><tspan dy="4" style="font-size:10px">A</tspan></text>
+  <line x1="70" y1="130" x2="119.7" y2="106.9" style="fill:none;stroke:var(--fig-red);stroke-width:1.8"/>
+  <polygon points="126,104 118.2,103.8 121.1,110.1" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1"/>
+  <text x="70" y="148" text-anchor="middle" class="aphys-3-q-gap-junction-circuit-s">전류 주입</text>
+  <circle cx="350" cy="100" r="4.5" style="fill:var(--fig-ink);stroke:none;stroke-width:0"/>
+  <line x1="350" y1="100" x2="350" y2="150" style="fill:none;stroke:var(--fig-ink);stroke-width:2"/>
+  <polyline points="350,150 357,153.4 343,160.3 357,167.2 343,174.1 357,180.9 343,187.8 357,194.7 343,201.6 350,205" style="fill:none;stroke:var(--fig-ink);stroke-width:2"/>
+  <line x1="350" y1="205" x2="350" y2="250" style="fill:none;stroke:var(--fig-ink);stroke-width:2"/>
+  <text x="364" y="183" text-anchor="start" class="aphys-3-q-gap-junction-circuit-t">100 MΩ</text>
+  <text x="350" y="40" text-anchor="middle" class="aphys-3-q-gap-junction-circuit-b">세포 B</text>
+  <line x1="350" y1="100" x2="398" y2="74" style="fill:none;stroke:var(--fig-muted);stroke-width:1.4"/>
+  <circle cx="398" cy="66" r="12" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.4"/>
+  <text x="398" y="71" text-anchor="middle" class="aphys-3-q-gap-junction-circuit-s">V</text>
+  <text x="414" y="50" text-anchor="start" class="aphys-3-q-gap-junction-circuit-t"><tspan style="font-style:italic">V</tspan><tspan dy="4" style="font-size:10px">B</tspan></text>
+  <line x1="410" y1="130" x2="360.3" y2="106.9" style="fill:none;stroke:var(--fig-red);stroke-width:1.8"/>
+  <polygon points="354,104 358.9,110.1 361.8,103.8" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1"/>
+  <text x="410" y="148" text-anchor="middle" class="aphys-3-q-gap-junction-circuit-s">전류 주입</text>
+  <line x1="100" y1="250" x2="380" y2="250" style="fill:none;stroke:var(--fig-ink);stroke-width:2"/>
+  <line x1="224" y1="257" x2="256" y2="257" style="fill:none;stroke:var(--fig-ink);stroke-width:2"/>
+  <line x1="229" y1="263" x2="251" y2="263" style="fill:none;stroke:var(--fig-ink);stroke-width:2"/>
+  <line x1="234" y1="269" x2="246" y2="269" style="fill:none;stroke:var(--fig-ink);stroke-width:2"/>
+  <text x="240" y="294" text-anchor="middle" class="aphys-3-q-gap-junction-circuit-s">접지</text>
+</svg>

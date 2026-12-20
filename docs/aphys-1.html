@@ -10,7 +10,7 @@
 <link rel="stylesheet" href="assets/katex/katex.min.css">
 <link rel="stylesheet" href="assets/book.css">
 <script src="assets/js/book.js" defer></script>
-
+<script src="assets/js/sims/mj-physiol-control-loop.js" defer></script>
 </head>
 <body class="" data-lesson="aphys-1" data-title="생리학의 원리와 항상성" data-where="동물생리학">
 <header class="topbar">
@@ -1515,7 +1515,7 @@ M834 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
   <text x="180" y="24" text-anchor="middle" class="aphys-1-pupil-loop-b">(가) 빛줄기를 동공 한가운데에</text>
   <circle cx="112" cy="125" r="74" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.6"/>
   <circle cx="112" cy="125" r="44" style="fill:#1f2328;stroke:var(--fig-line);stroke-width:1.6"/>
-  <circle cx="112" cy="125" r="31" style="fill:none;stroke:var(--fig-panel);stroke-width:1.4;stroke-dasharray:4 3"/>
+  <circle cx="112" cy="125" r="31" style="fill:none;stroke:#d8dee4;stroke-width:1.4;stroke-dasharray:4 3"/>
   <circle cx="112" cy="125" r="9" style="fill:#ffd84d;stroke:var(--fig-amber);stroke-width:1.6"/>
   <text x="112" y="225" text-anchor="middle" class="aphys-1-pupil-loop-s">홍채</text>
   <text x="200" y="85" text-anchor="start" class="aphys-1-pupil-loop-s">동공이 줄어도(점선)</text>
@@ -1540,7 +1540,7 @@ M834 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
   <text x="530" y="24" text-anchor="middle" class="aphys-1-pupil-loop-b">(나) 빛줄기를 동공 가장자리에</text>
   <circle cx="462" cy="125" r="74" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.6"/>
   <circle cx="462" cy="125" r="44" style="fill:#1f2328;stroke:var(--fig-line);stroke-width:1.6"/>
-  <circle cx="462" cy="125" r="31" style="fill:none;stroke:var(--fig-panel);stroke-width:1.4;stroke-dasharray:4 3"/>
+  <circle cx="462" cy="125" r="31" style="fill:none;stroke:#d8dee4;stroke-width:1.4;stroke-dasharray:4 3"/>
   <circle cx="502" cy="125" r="9" style="fill:#ffd84d;stroke:var(--fig-amber);stroke-width:1.6"/>
   <text x="462" y="225" text-anchor="middle" class="aphys-1-pupil-loop-s">홍채</text>
   <text x="550" y="85" text-anchor="start" class="aphys-1-pupil-loop-s">동공이 조금만 줄어도</text>
@@ -1560,7 +1560,7 @@ M834 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
 </svg>
 </div><figcaption><b>그림 동물생리학 1-8 동공 빛 반사의 고리 열기 실험(모식)</b> (가) 가는 빛줄기를 동공 한가운데에 비추면 동공이 줄어도(점선) 빛줄기가 모두 들어가 망막에 닿는 빛의 양이 일정하다(열린 고리). 아래 기록은 빛 계단 자극 뒤 수백 ms 의 지연을 두고 동공 면적이 줄어드는 모습이다. (나) 빛줄기를 동공 가장자리에 걸치면 동공이 조금만 줄어도 빛이 크게 가려진다(높은 이득). 아래 기록은 일정한 주기로 계속되는 동공 면적의 진동이다(모식).</figcaption></figure>
 
-
+<figure class="sim" id="sim-mj-physiol-control-loop" data-sim="mj-physiol-control-loop"><noscript>이 애니메이션은 자바스크립트가 필요하다.</noscript></figure>
 
 <h4 id="적분-제어-오차를-0-으로-만드는-법">적분 제어 — 오차를 0 으로 만드는 법</h4>
 <p>교정량이 오차 자체가 아니라 오차의 <strong>누적</strong>에 비례하면</p>
@@ -1882,7 +1882,7 @@ M834 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
   <text x="280" y="450" text-anchor="middle" class="aphys-1-q-crab-osmoregulation-t">바깥 물의 삼투 농도 (mOsm/kg)</text>
   <text x="28" y="220" text-anchor="middle" class="aphys-1-q-crab-osmoregulation-t" transform="rotate(-90 28 220)">혈림프 삼투 농도 (mOsm/kg)</text>
   <line x1="90" y1="410" x2="470" y2="30" style="fill:none;stroke:var(--fig-muted);stroke-width:1.6;stroke-dasharray:6 5"/>
-  <text x="315.1" y="212.9" text-anchor="middle" class="aphys-1-q-crab-osmoregulation-s" transform="rotate(-45 315.1 212.9)">등삼투선(기울기 1)</text>
+  <text x="384.4" y="155.6" text-anchor="middle" class="aphys-1-q-crab-osmoregulation-s" transform="rotate(-45 384.4 155.6)">등삼투선(기울기 1)</text>
   <polyline points="132.2,198.9 195.6,186.2 258.9,173.6 343.3,152.4 427.8,70.1" style="fill:none;stroke:var(--fig-red);stroke-width:2"/>
   <line x1="132.2" y1="198.9" x2="258.9" y2="198.9" style="fill:none;stroke:var(--fig-violet);stroke-width:1.6;stroke-dasharray:4 3"/>
   <line x1="258.9" y1="198.9" x2="258.9" y2="173.6" style="fill:none;stroke:var(--fig-violet);stroke-width:1.6;stroke-dasharray:4 3"/>
