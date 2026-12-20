@@ -56,7 +56,7 @@
       + '세대가 겹치지 않는 이배체 집단, 무작위 교배, 돌연변이·이주 없음을 가정했고, 평균이 큰 이항 추출은 정규 근사로 뽑는다.',
     init: function (api) {
       var P = { N: 100, s: 0.01, auto: true, p0: 0.1, R: 1000 }, run, pts = [], running = !api.reduced;
-      var rnd = Math.random, quiet = false;
+      var rnd = Math.random, quiet = false, keepPts = false;
       function p0() { return P.auto ? 1 / (2 * P.N) : P.p0; }
       function reset(keep) {
         if (!keep) pts = [];
@@ -86,7 +86,7 @@
       var sS = api.slider({ id: 'mj-fixation-counter-s', label: '선택 계수 s', min: -0.02, max: 0.05, step: 0.0001, value: P.s, parent: gN,
         format: function (v) { return (v > 0 ? '+' : '') + (+v).toFixed(4).replace('-', '−'); }, onInput: function (v) { P.s = v; reset(true); show(); } });
       var sP = api.slider({ id: 'mj-fixation-counter-p0', label: '처음 빈도 p₀', min: 0.01, max: 0.99, step: 0.01, value: P.p0, parent: gS,
-        format: function (v) { return P.auto ? '1/2N' : (+v).toFixed(2); }, onInput: function (v) { P.p0 = v; if (!quiet) { P.auto = false; bAuto.setAttribute('aria-pressed', 'false'); } reset(false); show(); } });
+        format: function (v) { return P.auto ? '1/2N' : (+v).toFixed(2); }, onInput: function (v) { P.p0 = v; if (!quiet) { P.auto = false; bAuto.setAttribute('aria-pressed', 'false'); } reset(keepPts); show(); } });
       var sR = api.slider({ id: 'mj-fixation-counter-r', label: '반복 집단 수', min: 100, max: 2000, step: 100, value: P.R, parent: gS,
         format: function (v) { return String(v); }, onInput: function (v) { P.R = v; reset(true); show(); } });
       var gB = api.group();
@@ -98,7 +98,7 @@
         P.auto = true; bAuto.setAttribute('aria-pressed', 'true');
         sN.set(Math.log10(N)); sS.set(s);
         P.N = N; P.s = s;   // 슬라이더 반올림을 거치지 않은 정확한 값
-        quiet = true; sP.set(P.p0); quiet = false;
+        quiet = true; keepPts = true; sP.set(P.p0); quiet = false; keepPts = false;
       }
       api.button('예제 10 (1)', function () { preset(1000, 0.01); }, { parent: gE });
       api.button('예제 10 (2)', function () { preset(1000, 0.0001); }, { parent: gE });
@@ -137,9 +137,9 @@
           B = { x: 56, y: h * 0.34 + 74, w: w * 0.5 - 80, h: h * 0.66 - 120 };
           Cc = { x: w * 0.5 + 40, y: h * 0.34 + 74, w: w * 0.5 - 60, h: h * 0.66 - 120 };
         } else {
-          A = { x: 44, y: 22, w: w - 60, h: h * 0.24 };
-          B = { x: 50, y: h * 0.24 + 74, w: w - 70, h: h * 0.3 };
-          Cc = { x: 50, y: h * 0.54 + 112, w: w - 70, h: h * 0.3 };
+          A = { x: 44, y: 22, w: w - 60, h: h * 0.2 };
+          B = { x: 50, y: h * 0.2 + 70, w: w - 70, h: h * 0.27 };
+          Cc = { x: 50, y: h * 0.47 + 125, w: w - 70, h: h * 0.53 - 165 };
         }
         // (1) 궤적
         var gmax = 10; run.traj.forEach(function (tr) { gmax = Math.max(gmax, tr.length - 1); });
@@ -180,7 +180,7 @@
           ctx.beginPath(); ctx.moveTo(xx, Yb(lo)); ctx.lineTo(xx, Math.max(B.y, Yb(hi))); ctx.stroke();
           ctx.beginPath(); ctx.arc(xx, Math.max(B.y, Math.min(B.y + B.h, Yb(r))), isCur ? 5 : 3.5, 0, 2 * Math.PI); ctx.fill();
         });
-        txt(T, '▼ = 고정 0 회', B.x + 4, B.y + B.h - 14, T.figMuted, 'left', 11);
+        txt(T, '▼ = 고정 0 회', B.x + 6, B.y + 12, T.figMuted, 'left', 11);
         // (3) 고정 시간 분포
         axes(T, Cc, '고정까지 걸린 세대', '고정된 집단 수');
         var tmax = Math.max(8 * P.N, 10); run.tfix.forEach(function (t) { tmax = Math.max(tmax, t); });

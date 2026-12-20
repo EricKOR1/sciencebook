@@ -191,7 +191,7 @@ Sims.register('mj-epistasis-pathway', {
         var x = bx + bw * acc / n, ww = bw * v / n; acc += v;
         ctx.fillStyle = hide ? [T.figSoftBlue, T.figSoftAmber, T.figSoftGreen, T.figSoftViolet][q] : col(T, m.col[q]);
         ctx.strokeStyle = T.figInk; ctx.lineWidth = 0.8; ctx.fillRect(x, by, ww, 22); ctx.strokeRect(x, by, ww, 22);
-        if (ww > 26) txt(T, String(v), x + ww / 2, by + 15, { color: (!hide && (m.col[q] === BLACK || m.col[q] === 'figViolet' || m.col[q] === 'figTeal' || m.col[q] === 'figBlue' || m.col[q] === 'figGreen')) ? '#ffffff' : (!hide && m.col[q] === '#f7f7f4' ? '#1d2638' : T.figInk), size: 11 });
+        if (ww > 26) txt(T, String(v), x + ww / 2, by + 15, { color: (!hide && (m.col[q] === BLACK || m.col[q] === 'figViolet' || m.col[q] === 'figTeal' || m.col[q] === 'figBlue' || m.col[q] === 'figGreen')) ? '#ffffff' : (!hide && (m.col[q] === '#f7f7f4' || m.col[q] === YEL || m.col[q] === LBLUE) ? '#1d2638' : T.figInk), size: 11 });
       });
       // χ² 막대
       var top = by + 50, rows = CAND.concat(st.key === 'serial3' && !st.reverse ? ['serial3'] : []), rh = Math.min(30, (r.h - (top - r.y) - 34) / rows.length);

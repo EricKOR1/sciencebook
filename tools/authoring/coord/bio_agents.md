@@ -88,3 +88,7 @@
 - V 끝: genet-3. VR 진행: genet-3 a13322d4433afaf74
 - V 끝: genet-2. VR 진행: genet-2 a2319bc08e3893f6b
 - VR 끝: mbio-7 → 분자생물학 VR 8개 모두 끝. 공개 절차 시작.
+- VR 끝: genet-1, genet-3. W 끝: aphys-1. 분자생물학 공개 빌드·qa 통과(286단원, 시뮬 473, 용어 3524)
+- 분자생물학 배포 성공(0556342). VR 끝: genet-2. V 끝: genet-4, genet-7. W 끝: aphys-2, aphys-3
+- V 끝: genet-8. R 끝: aphys-1. 시작: VR genet-4·7, R aphys-2·3, W aphys-4·5·6·7
+- 시작: VR genet-8. aphys-1 예제 7 수치 독자화(검토자에게 재요청) 뒤 V aphys-1 시작 예정

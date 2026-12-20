@@ -53,7 +53,7 @@
       + '이론값은 섬이 아주 많고 m·1/N 이 작다는 근사이다. 섬 수가 적으면 F 값이 크게 출렁이므로 읽기 값은 최근 50 세대의 평균이며, 자가 수분이 있으면 유효 크기가 줄어 F_ST 가 이론선보다 조금 높게, 이주자는 근교되지 않은 채 들어오므로 m 이 크면 F_IS 가 S/(2 − S) 보다 조금 낮게 나온다.',
     init: function (api) {
       var P = { k: 10, N: 100, m: 0.01, S: 0.2 }, PM = 0.5, W = 300;
-      var I, hist, t, cut, running = !api.reduced, acc = 0, nmIdx = 0;
+      var I, hist, t, cut, running = !api.reduced, acc = 0, nmIdx = 1;
       var rnd = Math.random;
       function reset() { I = makeIslands(P.k, P.N, rnd); t = 0; hist = []; cut = null; rec(); }
       function rec() { var f = fstats(I); f.t = t; hist.push(f); if (hist.length > 3000) hist.shift(); }
@@ -87,7 +87,7 @@
         P.N = NMS[nmIdx][0]; P.m = NMS[nmIdx][1]; show();
       }, { parent: gc });
 
-      var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.55 : 0.62; }, label: '섬별 빈도 궤적, F 통계량의 시간 변화, 합친 표본의 유전자형 막대' });
+      var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.9 : 0.62; }, label: '섬별 빈도 궤적, F 통계량의 시간 변화, 합친 표본의 유전자형 막대' });
       var ctx = cv.ctx;
       function txt(T, s, x, y, col, al, size) { ctx.fillStyle = col; ctx.textAlign = al || 'left'; ctx.font = (size || 12) + 'px ' + T.fontBody; ctx.fillText(s, x, y); }
       function frame(T, R, ylab) {
@@ -107,7 +107,7 @@
         ctx.clearRect(0, 0, w, h);
         var A, B, Cc;
         if (wide) { A = { x: 46, y: 22, w: w * 0.62 - 60, h: h * 0.4 }; B = { x: 46, y: h * 0.4 + 62, w: w * 0.62 - 60, h: h * 0.6 - 104 }; Cc = { x: w * 0.62 + 30, y: 40, w: w * 0.38 - 46, h: h - 130 }; }
-        else { A = { x: 40, y: 22, w: w - 56, h: h * 0.24 }; B = { x: 40, y: h * 0.24 + 60, w: w - 56, h: h * 0.3 }; Cc = { x: 40, y: h * 0.54 + 110, w: w - 56, h: h * 0.46 - 200 }; }
+        else { A = { x: 40, y: 22, w: w - 56, h: h * 0.22 }; B = { x: 40, y: h * 0.22 + 60, w: w - 56, h: h * 0.27 }; Cc = { x: 40, y: h * 0.49 + 150, w: w - 56, h: h * 0.51 - 200 }; }
         var t0 = Math.max(0, t - W), t1 = Math.max(W, t);
         var X = function (R, tt) { return R.x + (tt - t0) / (t1 - t0) * R.w; };
         var H0 = hist.length - (t - t0) - 1;
@@ -158,7 +158,7 @@
           ctx.stroke(); ctx.setLineDash([]);
         }
         var lx = B.x; ser.forEach(function (sr) { ctx.fillStyle = sr[1]; ctx.fillRect(lx, B.y + B.h + 26, 14, 4); txt(T, sr[2], lx + 18, B.y + B.h + 32, T.figInk, 'left', 11.5); lx += 70; });
-        txt(T, '점선 = 평형 이론값', lx, B.y + B.h + 32, T.figMuted, 'left', 11.5);
+        if (wide) txt(T, '점선 = 평형 이론값', lx, B.y + B.h + 32, T.figMuted, 'left', 11.5); else txt(T, '점선 = 평형 이론값', B.x, B.y + B.h + 50, T.figMuted, 'left', 11.5);
         // 유전자형 막대
         var f = hist[hist.length - 1], pb = f.pb, ex = [pb * pb, 2 * pb * (1 - pb), (1 - pb) * (1 - pb)];
         frame(T, Cc, '합친 표본의 유전자형');

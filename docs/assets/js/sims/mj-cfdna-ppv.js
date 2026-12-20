@@ -47,7 +47,7 @@
         var R = calc(st), W = cv.w, H = cv.h;
         ctx.clearRect(0, 0, W, H); ctx.fillStyle = T.figPaper; ctx.fillRect(0, 0, W, H);
         var wide = W >= 560;
-        var gx0 = 46, gx1 = wide ? W * 0.62 : W - 14, gy0 = 26, gy1 = wide ? H - 44 : H * 0.52;
+        var gx0 = 46, gx1 = wide ? W * 0.62 : W - 14, gy0 = 32, gy1 = wide ? H - 44 : H * 0.52;
         // 가로축 범위: 정상 평균 −4σ ~ 삼염색체 평균 +4σ (최소 폭 확보)
         var lo = P - 4 * R.sig, hi = Math.max(R.mu1, P + 8 * R.sig) + 4 * R.sig;
         function X(v) { return gx0 + (v - lo) / (hi - lo) * (gx1 - gx0); }
@@ -68,7 +68,7 @@
         curve(P, T.figBlue, thr);
         curve(R.mu1, T.figRed, thr);
         ctx.strokeStyle = T.figInk; ctx.setLineDash([5, 4]); ctx.beginPath(); ctx.moveTo(X(thr), gy0); ctx.lineTo(X(thr), gy1); ctx.stroke(); ctx.setLineDash([]);
-        txt('문턱 z* = ' + st.zs.toFixed(2), X(thr) + 4, gy0 + 10, T.figInk, 12, 'left', true);
+        txt('문턱 z* = ' + st.zs.toFixed(2), X(thr) + 4, gy0 - 10, T.figInk, 12, 'left', true);
         txt('정상', X(P), Y(pk) - 4, T.figBlue, 12, 'center', true);
         txt('삼염색체', X(R.mu1), Y(pk) - 4, T.figRed, 12, 'center', true);
         // 눈금(%)
