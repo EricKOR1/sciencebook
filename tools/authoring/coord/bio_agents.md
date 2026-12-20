@@ -120,3 +120,5 @@
 - VR 끝: aphys-2(단일 통로 그림을 예제 12 와 맞춤, 케이블 시뮬 caption 보충). 시작: W pphys-4·5
 - V 끝: aphys-5(그림 16·시뮬 mj-afterload-bench, mj-motor-unit-pool). 시작: VR aphys-5
 - V 끝: aphys-4(그림 21·시뮬 mj-cochlea-traveling-wave, mj-retina-receptive-field). 시작: VR aphys-4
+- V 끝: aphys-10(그림 17·시뮬 mj-gut-reactor-lab, mj-heat-balance-bench). 시작: VR aphys-10
+- V 끝: aphys-7(그림 17·시뮬 mj-cardiac-vector-ecg, mj-pv-loop-guyton). 시작: VR aphys-7
