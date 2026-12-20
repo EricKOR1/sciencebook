@@ -1082,7 +1082,11 @@ $$
 | 60 | | | | | |
 | 90 | | | | | |
 
-<details><summary>결과 예시</summary><!-- fig:aphys-5-motor-pool-result --></details>
+<details><summary>결과 예시</summary>
+
+<!-- fig:aphys-5-motor-pool-result -->
+
+</details>
 
 **생각해 보기**
 
