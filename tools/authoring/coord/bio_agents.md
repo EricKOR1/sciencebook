@@ -85,3 +85,4 @@
 - R2 진행: genet-6 a4ba51c73b6d2c4f5
 - R2 끝: genet-6 (계산·논리 오류 없음, 표기 3곳). V 진행: genet-6 ae8bc6886fa31b183
 - V 끝: genet-1. VR 진행: genet-1 a6f5e74c5b4339b99
+- V 끝: genet-3. VR 진행: genet-3 a13322d4433afaf74

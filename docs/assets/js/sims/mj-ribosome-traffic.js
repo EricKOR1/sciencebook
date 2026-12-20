@@ -57,7 +57,7 @@ Sims.register('mj-ribosome-traffic', {
         var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.7 : 0.72; }, label: '300 코돈 mRNA 위를 움직이는 리보솜, 위치별 평균 밀도, 개시 속도에 따른 흐름과 리보솜 수' });
     var ctx = cv.ctx;
     function fmtA(v) { var a = Math.pow(10, v); return (a < 0.1 ? a.toFixed(3) : a < 1 ? a.toFixed(2) : a.toFixed(1)) + ' /s'; }
-    var sAl = api.slider({ id: 'mj-ribosome-traffic-alpha', label: '개시 속도 α', min: -2, max: Math.log10(2), step: 0.01, value: st.la, format: fmtA, onInput: function (v) { st.la = v; sim.p.alpha = Math.pow(10, v); sim.runFor(300, false); resetStats(); draw(); } });
+    var sAl = api.slider({ id: 'mj-ribosome-traffic-alpha', label: '개시 속도 α', min: -2, max: Math.log10(2), step: 0.01, value: st.la, format: fmtA, onInput: function (v) { st.la = v; sim.p.alpha = Math.pow(10, v); sim.runFor(600, false); resetStats(); draw(); } });
     var sK = api.slider({ id: 'mj-ribosome-traffic-k', label: '보통 코돈 신장 속도 v', min: 2, max: 20, step: 0.5, value: st.k, format: function (v) { return v + ' 코돈/s'; }, onInput: function (v) { st.k = v; changed(); } });
     var sS = api.slider({ id: 'mj-ribosome-traffic-s0', label: '느린 구간 시작', min: 0, max: 290, step: 5, value: st.s0, format: function (v) { return v + ' 번 코돈'; }, onInput: function (v) { st.s0 = v; changed(); } });
     var sN = api.slider({ id: 'mj-ribosome-traffic-len', label: '느린 구간 길이', min: 0, max: 30, step: 1, value: st.len, format: function (v) { return v + ' 코돈'; }, onInput: function (v) { st.len = v; changed(); } });
@@ -106,7 +106,7 @@ Sims.register('mj-ribosome-traffic', {
       sim.runFor(T, true);
       draw();
     });
-    sim.runFor(400, false);
+    sim.runFor(1500, false); sim.runFor(1500, false);   // 병목 앞 줄이 정상 상태에 이를 때까지(3000 s) 미리 돌린다
     if (!st.run) { loop.pause(); sim.runFor(2000, true); }
     var T0;
     function txt(s, x, y, col, al, bold, size) { ctx.font = (bold ? '600 ' : '') + (size || 12) + 'px ' + T0.fontBody; ctx.textAlign = al || 'left'; ctx.fillStyle = col; ctx.fillText(s, x, y); }
