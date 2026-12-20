@@ -6,13 +6,13 @@ Sims.register('mj-epistasis-pathway', {
     var BLACK = '#2b2b2b', YEL = '#e8c23a', LBLUE = '#8fb4ea';
     // 각 모형: n 개 유전자의 우성 유무(배열) → 표현형 번호
     var M = {
-      serial: { name: '직렬 효소', genes: 2, f: function (d) { return d[0] && d[1] ? 0 : 1; }, ph: ['보라', '흰'], col: ['figViolet', 'figPanel'] },
-      recepi: { name: '열성 상위', genes: 2, f: function (d) { return d[0] ? (d[1] ? 0 : 1) : 2; }, ph: ['아구티', '검정', '흰'], col: ['figAmber', BLACK, 'figPanel'] },
-      domepi: { name: '우성 상위', genes: 2, f: function (d) { return d[0] ? 0 : (d[1] ? 1 : 2); }, ph: ['흰', '노랑', '초록'], col: ['figPanel', YEL, 'figGreen'] },
-      supp: { name: '우성 억제자', genes: 2, f: function (d) { return (!d[0] && d[1]) ? 1 : 0; }, ph: ['흰', '색'], col: ['figPanel', 'figViolet'] },
+      serial: { name: '직렬 효소', genes: 2, f: function (d) { return d[0] && d[1] ? 0 : 1; }, ph: ['보라', '흰'], col: ['figViolet', '#f7f7f4'] },
+      recepi: { name: '열성 상위', genes: 2, f: function (d) { return d[0] ? (d[1] ? 0 : 1) : 2; }, ph: ['아구티', '검정', '흰'], col: ['figAmber', BLACK, '#f7f7f4'] },
+      domepi: { name: '우성 상위', genes: 2, f: function (d) { return d[0] ? 0 : (d[1] ? 1 : 2); }, ph: ['흰', '노랑', '초록'], col: ['#f7f7f4', YEL, 'figGreen'] },
+      supp: { name: '우성 억제자', genes: 2, f: function (d) { return (!d[0] && d[1]) ? 1 : 0; }, ph: ['흰', '색'], col: ['#f7f7f4', 'figViolet'] },
       dup: { name: '병렬 중복', genes: 2, f: function (d) { return (d[0] || d[1]) ? 0 : 1; }, ph: ['삼각', '달걀꼴'], col: ['figTeal', 'figSoftTeal'] },
       add: { name: '누적 효과', genes: 2, f: function (d) { return 2 - (d[0] ? 1 : 0) - (d[1] ? 1 : 0); }, ph: ['원반', '공', '긴'], col: ['figBlue', LBLUE, 'figPanel'] },
-      serial3: { name: '세 유전자 직렬', genes: 3, f: function (d) { return d[0] && d[1] && d[2] ? 0 : 1; }, ph: ['색', '흰'], col: ['figViolet', 'figPanel'] },
+      serial3: { name: '세 유전자 직렬', genes: 3, f: function (d) { return d[0] && d[1] && d[2] ? 0 : 1; }, ph: ['색', '흰'], col: ['figViolet', '#f7f7f4'] },
     };
     var ORDER = ['serial', 'recepi', 'domepi', 'supp', 'dup', 'add', 'serial3'];
     var CAND = ['serial', 'recepi', 'domepi', 'supp', 'dup', 'add'];
@@ -138,7 +138,7 @@ Sims.register('mj-epistasis-pathway', {
       } else if (k === 'domepi') {
         box(T, '전구', cx(0.1), y); box(T, '초록', cx(0.5), y, T.figSoftGreen, T.figGreen); box(T, '노랑', cx(0.88), y, T.figSoftAmber, T.figAmber);
         arr(T, cx(0.1) + 22, y, cx(0.5) - 24, y); arr(T, cx(0.5) + 24, y, cx(0.88) - 24, y, 'B');
-        tbar(T, cx(0.3), y - 30, cx(0.3), y - 4); txt(T, 'A', cx(0.3) - 10, y - 26, { bold: true, color: T.figAccent, size: 13 });
+        tbar(T, cx(0.3) - 22, y - 16, cx(0.3) - 2, y - 4); txt(T, 'A', cx(0.3) - 28, y - 14, { bold: true, color: T.figAccent, size: 13 });
       } else if (k === 'supp') {
         box(T, '전구', cx(0.15), y); box(T, '색소', cx(0.8), y, T.figSoftViolet, T.figViolet);
         arr(T, cx(0.15) + 22, y, cx(0.8) - 24, y, 'B');
@@ -159,7 +159,9 @@ Sims.register('mj-epistasis-pathway', {
       var gs = gametes(m.genes), n = gs.length;
       var top = r.y + 92, avail = Math.min(r.w - 40, r.h - (top - r.y) - 40), cs = Math.floor(avail / n), gx = r.x + (r.w - cs * n) / 2 + 12;
       ctx.font = (n > 4 ? 9 : 11) + 'px ' + T.fontBody;
-      for (var i = 0; i < n; i++) {
+      var showHead = cs >= 26;
+      if (!showHead) txt(T, '생식세포 ' + n + '종 × ' + n + '종', r.x + r.w / 2, top - 4, { size: 11, color: T.figMuted });
+      for (var i = 0; i < n && showHead; i++) {
         txt(T, gname(gs[i]), gx + i * cs + cs / 2, top - 4, { size: n > 4 ? 10 : 11, color: T.figMuted });
         txt(T, gname(gs[i]), gx - 4, top + i * cs + cs / 2 + 4, { size: n > 4 ? 10 : 11, color: T.figMuted, align: 'right' });
       }
@@ -189,7 +191,7 @@ Sims.register('mj-epistasis-pathway', {
         var x = bx + bw * acc / n, ww = bw * v / n; acc += v;
         ctx.fillStyle = hide ? [T.figSoftBlue, T.figSoftAmber, T.figSoftGreen, T.figSoftViolet][q] : col(T, m.col[q]);
         ctx.strokeStyle = T.figInk; ctx.lineWidth = 0.8; ctx.fillRect(x, by, ww, 22); ctx.strokeRect(x, by, ww, 22);
-        if (ww > 26) txt(T, String(v), x + ww / 2, by + 15, { color: (!hide && (m.col[q] === BLACK || m.col[q] === 'figViolet' || m.col[q] === 'figTeal' || m.col[q] === 'figBlue' || m.col[q] === 'figGreen')) ? '#ffffff' : T.figInk, size: 11 });
+        if (ww > 26) txt(T, String(v), x + ww / 2, by + 15, { color: (!hide && (m.col[q] === BLACK || m.col[q] === 'figViolet' || m.col[q] === 'figTeal' || m.col[q] === 'figBlue' || m.col[q] === 'figGreen')) ? '#ffffff' : (!hide && m.col[q] === '#f7f7f4' ? '#1d2638' : T.figInk), size: 11 });
       });
       // χ² 막대
       var top = by + 50, rows = CAND.concat(st.key === 'serial3' && !st.reverse ? ['serial3'] : []), rh = Math.min(30, (r.h - (top - r.y) - 34) / rows.length);
