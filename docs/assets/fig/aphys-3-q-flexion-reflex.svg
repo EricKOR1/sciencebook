@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" role="img" aria-labelledby="t-aphys-3-q-flexion-reflex d-aphys-3-q-flexion-reflex">
   <title id="t-aphys-3-q-flexion-reflex">그림 동물생리학 3-20 문제 14 의 굽힘 반사 경로(모식)</title>
-  <desc id="d-aphys-3-q-flexion-reflex">발바닥 피부 신경의 자극 전극 → 피부 구심성 섬유(0.50 m) → 척수 뒤뿔 → 사이 뉴런 여러 개(개수 ?) → 앞뿔 운동 뉴런 → 운동 섬유(0.50 m) → 굽힘근의 근전도 전극. 아래 시간 축에 자극 시점(0 ms)과 근전도 응답 시작(30 ms)을 표시했다.</desc>
+  <desc id="d-aphys-3-q-flexion-reflex">발바닥 피부 신경의 자극 전극 → 피부 구심성 섬유(0.50 m) → 척수 뒤뿔 → 척수 안 경로(물음표, 시냅스 수를 그리지 않음) → 앞뿔 운동 뉴런 → 운동 섬유(0.50 m) → 굽힘근의 근전도 전극. 아래 시간 축에 자극 시점(0 ms)과 근전도 응답 시작(30 ms)을 표시했다.</desc>
   <style>.aphys-3-q-flexion-reflex-t{font-size:15px;fill:var(--fig-ink)} .aphys-3-q-flexion-reflex-s{font-size:14px;fill:var(--fig-muted)} .aphys-3-q-flexion-reflex-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .aphys-3-q-flexion-reflex-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .aphys-3-q-flexion-reflex-m{font-size:14px;fill:var(--fig-ink)}</style>
   <ellipse cx="360" cy="120" rx="110" ry="76" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.8"/>
   <polygon points="360,102 390,84 408,54 420,58 410,90 416,120 440,154 438,176 404,166 384,142 360,140 360,140 336,142 316,166 282,176 280,154 304,120 310,90 300,58 312,54 330,84 360,102" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4"/>
@@ -16,17 +16,13 @@
   <path d="M 120 240 C 150 140 200 60 320 70" style="fill:none;stroke:var(--fig-blue);stroke-width:3"/>
   <text x="150" y="120" text-anchor="end" class="aphys-3-q-flexion-reflex-s">피부 구심성 섬유</text>
   <text x="150" y="140" text-anchor="end" class="aphys-3-q-flexion-reflex-b">0.50 m</text>
-  <line x1="320" y1="70" x2="330" y2="106" style="fill:none;stroke:var(--fig-violet);stroke-width:2"/>
-  <line x1="330" y1="106" x2="360" y2="124" style="fill:none;stroke:var(--fig-violet);stroke-width:2"/>
-  <line x1="360" y1="124" x2="390" y2="142" style="fill:none;stroke:var(--fig-violet);stroke-width:2"/>
-  <line x1="390" y1="142" x2="398" y2="166" style="fill:none;stroke:var(--fig-violet);stroke-width:2"/>
-  <circle cx="330" cy="106" r="6" style="fill:var(--fig-violet);stroke:none;stroke-width:0"/>
-  <circle cx="360" cy="124" r="6" style="fill:var(--fig-violet);stroke:none;stroke-width:0"/>
-  <circle cx="390" cy="142" r="6" style="fill:var(--fig-violet);stroke:none;stroke-width:0"/>
-  <text x="380" y="104" text-anchor="start" class="aphys-3-q-flexion-reflex-b">사이 뉴런 ?개</text>
-  <polygon points="389,174 407,174 398,156" style="fill:var(--fig-red);stroke:var(--fig-ink);stroke-width:1"/>
-  <text x="412" y="178" text-anchor="start" class="aphys-3-q-flexion-reflex-s">운동 뉴런</text>
-  <path d="M 398 174 C 418 230 560 160 590 236" style="fill:none;stroke:var(--fig-red);stroke-width:3"/>
+  <polyline points="320,70 328,96 334,116 320,138 304,156" style="fill:none;stroke:var(--fig-violet);stroke-width:2;stroke-dasharray:5 4"/>
+  <circle cx="334" cy="116" r="13" style="fill:var(--fig-panel);stroke:var(--fig-violet);stroke-width:1.6"/>
+  <text x="334" y="122" text-anchor="middle" class="aphys-3-q-flexion-reflex-h">?</text>
+  <text x="364" y="118" text-anchor="start" class="aphys-3-q-flexion-reflex-s">척수 안 경로</text>
+  <polygon points="295,164 313,164 304,146" style="fill:var(--fig-red);stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="290" y="178" text-anchor="end" class="aphys-3-q-flexion-reflex-s">운동 뉴런</text>
+  <path d="M 304 164 C 324 230 560 160 590 236" style="fill:none;stroke:var(--fig-red);stroke-width:3"/>
   <text x="560" y="150" text-anchor="start" class="aphys-3-q-flexion-reflex-s">운동 섬유</text>
   <text x="560" y="170" text-anchor="start" class="aphys-3-q-flexion-reflex-b">0.50 m</text>
   <line x1="640" y1="200" x2="640" y2="230" style="fill:none;stroke:var(--fig-ink);stroke-width:2"/>

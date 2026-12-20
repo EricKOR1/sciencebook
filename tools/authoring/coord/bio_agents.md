@@ -111,3 +111,4 @@
 - 유전학 번호 당김(6·7·8 → 5·6·7) 완료, 캡션 첨자 변환을 빌드에 넣음(tools/subsup.mjs). V 끝: aphys-3. W 끝: aphys-6(1459줄)·aphys-10(1406줄). 시작: VR aphys-3, R aphys-6, R aphys-10
 - VR 끝: aphys-1(시뮬 판정 버그 수정). R 끝: aphys-7. W 끝: aphys-8(1447줄). 시작: V aphys-7, R aphys-8
 - 유전학 7개 단원 공개(293단원, 빌드·qa 통과). R 끝: aphys-10. 시작: V aphys-10
+- W 끝: aphys-9(1386줄). V 끝: aphys-2(그림 16·시뮬 mj-hh-clamp-bench, mj-cable-conduction-race). R 끝: aphys-8. 시작: R aphys-9, VR aphys-2, V aphys-8
