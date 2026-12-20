@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 340" class="fig-small" role="img" aria-labelledby="t-aphys-2-q-hinf-paralysis d-aphys-2-q-hinf-paralysis">
+  <title id="t-aphys-2-q-hinf-paralysis">그림 동물생리학 2-14 문제 12 풀이 — 탈분극과 쓸 수 있는 Na⁺ 통로</title>
+  <desc id="d-aphys-2-q-hinf-paralysis">근육 Nav 의 불활성화 곡선 h∞ = 1/(1 + e^((V+70)/7)). 정상 근섬유(−85.5 mV)에서는 h∞ = 0.90, 지속성 Na⁺ 전도도가 더해진 변이 근섬유(−60.4 mV)에서는 0.20 으로, 탈분극하면 쓸 수 있는 Na⁺ 통로가 줄어든다.</desc>
+  <style>.aphys-2-q-hinf-paralysis-t{font-size:14px;fill:var(--fig-ink)} .aphys-2-q-hinf-paralysis-s{font-size:13px;fill:var(--fig-muted)} .aphys-2-q-hinf-paralysis-b{font-size:14px;fill:var(--fig-ink);font-weight:600} .aphys-2-q-hinf-paralysis-h{font-size:15px;fill:var(--fig-ink);font-weight:700} .aphys-2-q-hinf-paralysis-m{font-size:13px;fill:var(--fig-ink)}</style>
+  <line x1="70" y1="30" x2="70" y2="260" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="131.7" y1="30" x2="131.7" y2="260" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="193.3" y1="30" x2="193.3" y2="260" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="255" y1="30" x2="255" y2="260" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="316.7" y1="30" x2="316.7" y2="260" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="378.3" y1="30" x2="378.3" y2="260" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="440" y1="30" x2="440" y2="260" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="70" y1="260" x2="440" y2="260" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="70" y1="214" x2="440" y2="214" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="70" y1="168" x2="440" y2="168" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="70" y1="122" x2="440" y2="122" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="70" y1="76" x2="440" y2="76" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="70" y1="30" x2="440" y2="30" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <rect x="70" y="30" width="370" height="230" rx="0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="70" y1="260" x2="70" y2="265" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="70" y="280" text-anchor="middle" class="aphys-2-q-hinf-paralysis-s">−100</text>
+  <line x1="131.7" y1="260" x2="131.7" y2="265" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="131.7" y="280" text-anchor="middle" class="aphys-2-q-hinf-paralysis-s">−90</text>
+  <line x1="193.3" y1="260" x2="193.3" y2="265" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="193.3" y="280" text-anchor="middle" class="aphys-2-q-hinf-paralysis-s">−80</text>
+  <line x1="255" y1="260" x2="255" y2="265" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="255" y="280" text-anchor="middle" class="aphys-2-q-hinf-paralysis-s">−70</text>
+  <line x1="316.7" y1="260" x2="316.7" y2="265" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="316.7" y="280" text-anchor="middle" class="aphys-2-q-hinf-paralysis-s">−60</text>
+  <line x1="378.3" y1="260" x2="378.3" y2="265" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="378.3" y="280" text-anchor="middle" class="aphys-2-q-hinf-paralysis-s">−50</text>
+  <line x1="440" y1="260" x2="440" y2="265" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="440" y="280" text-anchor="middle" class="aphys-2-q-hinf-paralysis-s">−40</text>
+  <line x1="65" y1="260" x2="70" y2="260" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="62" y="265" text-anchor="end" class="aphys-2-q-hinf-paralysis-s">0</text>
+  <line x1="65" y1="214" x2="70" y2="214" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="62" y="219" text-anchor="end" class="aphys-2-q-hinf-paralysis-s">0.2</text>
+  <line x1="65" y1="168" x2="70" y2="168" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="62" y="173" text-anchor="end" class="aphys-2-q-hinf-paralysis-s">0.4</text>
+  <line x1="65" y1="122" x2="70" y2="122" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="62" y="127" text-anchor="end" class="aphys-2-q-hinf-paralysis-s">0.6</text>
+  <line x1="65" y1="76" x2="70" y2="76" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="62" y="81" text-anchor="end" class="aphys-2-q-hinf-paralysis-s">0.8</text>
+  <line x1="65" y1="30" x2="70" y2="30" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="62" y="35" text-anchor="end" class="aphys-2-q-hinf-paralysis-s">1</text>
+  <text x="255" y="300" text-anchor="middle" class="aphys-2-q-hinf-paralysis-t">막 전위 (mV)</text>
+  <text x="22" y="145" text-anchor="middle" class="aphys-2-q-hinf-paralysis-t"><tspan style="font-style:italic">h</tspan>∞</text>
+  <polyline points="70,33.1 71.2,33.2 72.5,33.3 73.7,33.4 74.9,33.5 76.2,33.6 77.4,33.7 78.6,33.8 79.9,33.9 81.1,34 82.3,34.1 83.6,34.3 84.8,34.4 86,34.5 87.3,34.6 88.5,34.8 89.7,34.9 91,35 92.2,35.2 93.4,35.3 94.7,35.5 95.9,35.6 97.1,35.8 98.4,35.9 99.6,36.1 100.8,36.3 102.1,36.5 103.3,36.6 104.5,36.8 105.8,37 107,37.2 108.2,37.4 109.5,37.6 110.7,37.8 111.9,38.1 113.2,38.3 114.4,38.5 115.6,38.8 116.9,39 118.1,39.3 119.3,39.5 120.6,39.8 121.8,40.1 123,40.3 124.3,40.6 125.5,40.9 126.7,41.2 128,41.5 129.2,41.8 130.4,42.2 131.7,42.5 132.9,42.8 134.1,43.2 135.4,43.5 136.6,43.9 137.8,44.3 139.1,44.7 140.3,45.1 141.5,45.5 142.8,45.9 144,46.3 145.2,46.8 146.5,47.2 147.7,47.7 148.9,48.2 150.2,48.6 151.4,49.1 152.6,49.6 153.9,50.2 155.1,50.7 156.3,51.2 157.6,51.8 158.8,52.4 160,52.9 161.3,53.5 162.5,54.2 163.7,54.8 165,55.4 166.2,56.1 167.4,56.7 168.7,57.4 169.9,58.1 171.1,58.8 172.4,59.6 173.6,60.3 174.8,61.1 176.1,61.8 177.3,62.6 178.5,63.4 179.8,64.3 181,65.1 182.2,66 183.5,66.8 184.7,67.7 185.9,68.6 187.2,69.6 188.4,70.5 189.6,71.5 190.9,72.5 192.1,73.4 193.3,74.5 194.6,75.5 195.8,76.5 197,77.6 198.3,78.7 199.5,79.8 200.7,80.9 202,82.1 203.2,83.2 204.4,84.4 205.7,85.6 206.9,86.8 208.1,88.1 209.4,89.3 210.6,90.6 211.8,91.9 213.1,93.2 214.3,94.5 215.5,95.8 216.8,97.2 218,98.5 219.2,99.9 220.5,101.3 221.7,102.7 222.9,104.1 224.2,105.6 225.4,107 226.6,108.5 227.9,110 229.1,111.5 230.3,113 231.6,114.5 232.8,116.1 234,117.6 235.3,119.2 236.5,120.7 237.7,122.3 239,123.9 240.2,125.5 241.4,127.1 242.7,128.7 243.9,130.3 245.1,131.9 246.4,133.5 247.6,135.2 248.8,136.8 250.1,138.4 251.3,140.1 252.5,141.7 253.8,143.4 255,145 256.2,146.6 257.5,148.3 258.7,149.9 259.9,151.6 261.2,153.2 262.4,154.8 263.6,156.5 264.9,158.1 266.1,159.7 267.3,161.3 268.6,162.9 269.8,164.5 271,166.1 272.3,167.7 273.5,169.3 274.7,170.8 276,172.4 277.2,173.9 278.4,175.5 279.7,177 280.9,178.5 282.1,180 283.4,181.5 284.6,183 285.8,184.4 287.1,185.9 288.3,187.3 289.5,188.7 290.8,190.1 292,191.5 293.2,192.8 294.5,194.2 295.7,195.5 296.9,196.8 298.2,198.1 299.4,199.4 300.6,200.7 301.9,201.9 303.1,203.2 304.3,204.4 305.6,205.6 306.8,206.8 308,207.9 309.3,209.1 310.5,210.2 311.7,211.3 313,212.4 314.2,213.5 315.4,214.5 316.7,215.5 317.9,216.6 319.1,217.5 320.4,218.5 321.6,219.5 322.8,220.4 324.1,221.4 325.3,222.3 326.5,223.2 327.8,224 329,224.9 330.2,225.7 331.5,226.6 332.7,227.4 333.9,228.2 335.2,228.9 336.4,229.7 337.6,230.4 338.9,231.2 340.1,231.9 341.3,232.6 342.6,233.3 343.8,233.9 345,234.6 346.3,235.2 347.5,235.8 348.7,236.5 350,237.1 351.2,237.6 352.4,238.2 353.7,238.8 354.9,239.3 356.1,239.8 357.4,240.4 358.6,240.9 359.8,241.4 361.1,241.8 362.3,242.3 363.5,242.8 364.8,243.2 366,243.7 367.2,244.1 368.5,244.5 369.7,244.9 370.9,245.3 372.2,245.7 373.4,246.1 374.6,246.5 375.9,246.8 377.1,247.2 378.3,247.5 379.6,247.8 380.8,248.2 382,248.5 383.3,248.8 384.5,249.1 385.7,249.4 387,249.7 388.2,249.9 389.4,250.2 390.7,250.5 391.9,250.7 393.1,251 394.4,251.2 395.6,251.5 396.8,251.7 398.1,251.9 399.3,252.2 400.5,252.4 401.8,252.6 403,252.8 404.2,253 405.5,253.2 406.7,253.4 407.9,253.5 409.2,253.7 410.4,253.9 411.6,254.1 412.9,254.2 414.1,254.4 415.3,254.5 416.6,254.7 417.8,254.8 419,255 420.3,255.1 421.5,255.2 422.7,255.4 424,255.5 425.2,255.6 426.4,255.7 427.7,255.9 428.9,256 430.1,256.1 431.4,256.2 432.6,256.3 433.8,256.4 435.1,256.5 436.3,256.6 437.5,256.7 438.8,256.8 440,256.9" style="fill:none;stroke:var(--fig-blue);stroke-width:2.6"/>
+  <circle cx="159.4" cy="52.6" r="6" style="fill:var(--fig-green);stroke:var(--fig-paper);stroke-width:1.5"/>
+  <text x="169.4" y="42.6" text-anchor="start" class="aphys-2-q-hinf-paralysis-b" style="fill:var(--fig-green)">정상 (−85.5, 0.90)</text>
+  <circle cx="314.2" cy="213.5" r="6" style="fill:var(--fig-red);stroke:var(--fig-paper);stroke-width:1.5"/>
+  <text x="324.2" y="203.5" text-anchor="start" class="aphys-2-q-hinf-paralysis-b" style="fill:var(--fig-red)">변이 (−60.4, 0.20)</text>
+  <line x1="174.8" y1="117.4" x2="290.4" y2="186.4" style="fill:none;stroke:var(--fig-ink);stroke-width:1.8"/>
+  <polygon points="298.2,191 292.7,182.5 288.1,190.3" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="211.8" y="177.2" text-anchor="end" class="aphys-2-q-hinf-paralysis-s">탈분극 →</text>
+  <text x="211.8" y="195.2" text-anchor="end" class="aphys-2-q-hinf-paralysis-s">쓸 수 있는 통로 감소</text>
+</svg>

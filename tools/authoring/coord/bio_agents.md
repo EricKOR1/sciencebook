@@ -103,3 +103,4 @@
 - VR 끝: genet-6 → 유전학 7개 단원 모두 검수 완료. 공개는 genet-5 결정 대기
 - W 끝: aphys-5(1373줄). 시작: R aphys-5
 - W 끝: aphys-4(1441줄). 시작: R aphys-4
+- V 끝: aphys-1(그림 16·시뮬 mj-physiol-control-loop). 시작: VR aphys-1

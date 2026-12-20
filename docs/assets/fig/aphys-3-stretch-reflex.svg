@@ -6,8 +6,6 @@
   <polygon points="400,112 430,94 448,64 460,68 450,100 456,130 480,164 478,186 444,176 424,152 400,150 400,150 376,152 356,176 322,186 320,164 344,130 350,100 340,68 352,64 370,94 400,112" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4"/>
   <circle cx="400" cy="130" r="3" style="fill:var(--fig-ink);stroke:none;stroke-width:0"/>
   <text x="400" y="38" text-anchor="middle" class="aphys-3-stretch-reflex-s">척수 단면(뒤쪽이 위)</text>
-  <text x="550" y="80" text-anchor="start" class="aphys-3-stretch-reflex-s">뒤뿔</text>
-  <text x="550" y="190" text-anchor="start" class="aphys-3-stretch-reflex-s">앞뿔</text>
   <rect x="90" y="380" width="470" height="46" rx="20" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.6"/>
   <rect x="90" y="432" width="470" height="42" rx="20" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.6"/>
   <text x="130" y="408" text-anchor="start" class="aphys-3-stretch-reflex-s">넙다리 네갈래근(폄근)</text>
@@ -23,7 +21,7 @@
   <polygon points="616,462 624.8,463.6 622.5,455.9" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
   <text x="690" y="530" text-anchor="end" class="aphys-3-stretch-reflex-s">망치</text>
   <ellipse cx="330" cy="398" rx="30" ry="8" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6"/>
-  <text x="330" y="384" text-anchor="middle" class="aphys-3-stretch-reflex-s">근방추</text>
+  <text x="368" y="403" text-anchor="start" class="aphys-3-stretch-reflex-s">근방추</text>
   <ellipse cx="220" cy="70" rx="20" ry="13" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6"/>
   <text x="194" y="52" text-anchor="end" class="aphys-3-stretch-reflex-s">뒤뿌리 신경절</text>
   <path d="M 304 398 C 230 330 150 200 216 83" style="fill:none;stroke:var(--fig-blue);stroke-width:4"/>
@@ -33,16 +31,19 @@
   <text x="338" y="148" text-anchor="middle" class="aphys-3-stretch-reflex-h" style="fill:var(--fig-blue)">+</text>
   <path d="M 352 100 C 380 110 390 126 401 126" style="fill:none;stroke:var(--fig-blue);stroke-width:3"/>
   <circle cx="410" cy="126" r="8" style="fill:var(--fig-ink);stroke:none;stroke-width:0"/>
-  <text x="414" y="110" text-anchor="start" class="aphys-3-stretch-reflex-s">억제성 사이 뉴런</text>
+  <text x="540" y="90" text-anchor="start" class="aphys-3-stretch-reflex-s">억제성 사이 뉴런</text>
+  <line x1="538" y1="86" x2="418" y2="122" style="fill:none;stroke:var(--fig-muted);stroke-width:1"/>
   <line x1="416" y1="133" x2="434" y2="162" style="fill:none;stroke:var(--fig-ink);stroke-width:2.4"/>
   <line x1="441.6" y1="157.3" x2="426.4" y2="166.7" style="fill:none;stroke:var(--fig-ink);stroke-width:3.0"/>
   <text x="458" y="158" text-anchor="middle" class="aphys-3-stretch-reflex-h">−</text>
   <polygon points="344,178 364,178 354,158" style="fill:var(--fig-red);stroke:var(--fig-ink);stroke-width:1"/>
   <polygon points="430,184 450,184 440,164" style="fill:var(--fig-amber);stroke:var(--fig-ink);stroke-width:1"/>
-  <text x="334" y="200" text-anchor="end" class="aphys-3-stretch-reflex-s">α 운동 뉴런</text>
-  <text x="334" y="218" text-anchor="end" class="aphys-3-stretch-reflex-s">(네갈래근)</text>
-  <text x="464" y="206" text-anchor="start" class="aphys-3-stretch-reflex-s">α 운동 뉴런</text>
-  <text x="464" y="224" text-anchor="start" class="aphys-3-stretch-reflex-s">(뒤 근육)</text>
+  <text x="270" y="192" text-anchor="end" class="aphys-3-stretch-reflex-s">α 운동 뉴런</text>
+  <text x="270" y="210" text-anchor="end" class="aphys-3-stretch-reflex-s">(네갈래근)</text>
+  <line x1="272" y1="188" x2="344" y2="170" style="fill:none;stroke:var(--fig-muted);stroke-width:1"/>
+  <text x="540" y="200" text-anchor="start" class="aphys-3-stretch-reflex-s">α 운동 뉴런</text>
+  <text x="540" y="218" text-anchor="start" class="aphys-3-stretch-reflex-s">(뒤 근육)</text>
+  <line x1="538" y1="196" x2="450" y2="176" style="fill:none;stroke:var(--fig-muted);stroke-width:1"/>
   <path d="M 354 178 C 334 260 470 300 470 386" style="fill:none;stroke:var(--fig-red);stroke-width:2.6"/>
   <path d="M 440 184 C 460 280 520 360 520 440" style="fill:none;stroke:var(--fig-amber);stroke-width:2.6"/>
   <text x="470" y="320" text-anchor="start" class="aphys-3-stretch-reflex-s">앞뿌리</text>
