@@ -104,3 +104,7 @@
 - W 끝: aphys-5(1373줄). 시작: R aphys-5
 - W 끝: aphys-4(1441줄). 시작: R aphys-4
 - V 끝: aphys-1(그림 16·시뮬 mj-physiol-control-loop). 시작: VR aphys-1
+## 2026-12-20 한도 정지(07:00 UTC 초기화) → 11:17 UTC 재개
+- 재개(SendMessage): W aphys-6·7·8·9·10, R aphys-4, V aphys-2·3, VR aphys-1. 끝: 공개 그림 18개 첨자 정리, R aphys-5. 시작: V aphys-5
+- 발견: build.mjs 가 그림의 title·desc 를 캡션으로 화면에 내는데, 날 첨자(_ ^)가 든 그림이 745개 → 빌드 때 첨자로 바꾸는 처리를 넣기로 함
+- R 끝: aphys-4. W 끝: aphys-7(1348줄). 시작: V aphys-4, R aphys-7

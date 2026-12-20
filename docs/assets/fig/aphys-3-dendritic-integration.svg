@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" role="img" aria-labelledby="t-aphys-3-dendritic-integration d-aphys-3-dendritic-integration">
   <title id="t-aphys-3-dendritic-integration">그림 동물생리학 3-8 가지 돌기에서의 통합과 감쇠(모식)</title>
-  <desc id="d-aphys-3-dendritic-integration">위: 세포체와 길이 1 mm 의 가지 돌기. 세포체에서 100 μm(가까운 시냅스)와 600 μm(먼 시냅스)에 흥분성 시냅스, 그 사이 경로 위 300 μm 에 억제성 시냅스가 있다. 아래 왼쪽: 같은 짧은 시냅스 전류를 넣었을 때 시냅스 자리(실선)와 세포체(점선)의 EPSP. 수동 케이블(λ = 820 μm, τm = 20 ms, 끝 막힘)을 수치 계산한 모식으로, 먼 시냅스는 그 자리에서는 크고 빠르지만 세포체에서는 작고 느리게 오른다. 아래 오른쪽: 정류 감쇠 V/V0 = e^(−x/λ), λ = 820 μm.</desc>
+  <desc id="d-aphys-3-dendritic-integration">위: 세포체와 길이 1 mm 의 가지 돌기. 세포체에서 100 μm(가까운 시냅스)와 600 μm(먼 시냅스)에 흥분성 시냅스, 그 사이 경로 위 300 μm 에 억제성 시냅스가 있다. 아래 왼쪽: 같은 짧은 시냅스 전류를 넣었을 때 시냅스 자리(실선)와 세포체(점선)의 EPSP. 수동 케이블(λ = 820 μm, τm = 20 ms, 끝 막힘)을 수치 계산한 모식으로, 먼 시냅스는 그 자리에서는 크고 빠르지만 세포체에서는 작고 느리게 오른다. 아래 오른쪽: 정류 감쇠 V/V₀ = exp(−x/λ), λ = 820 μm.</desc>
   <style>.aphys-3-dendritic-integration-t{font-size:15px;fill:var(--fig-ink)} .aphys-3-dendritic-integration-s{font-size:14px;fill:var(--fig-muted)} .aphys-3-dendritic-integration-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .aphys-3-dendritic-integration-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .aphys-3-dendritic-integration-m{font-size:14px;fill:var(--fig-ink)}</style>
   <ellipse cx="80" cy="85" rx="46" ry="36" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:2"/>
   <text x="80" y="90" text-anchor="middle" class="aphys-3-dendritic-integration-b">세포체</text>
@@ -51,11 +51,11 @@
   <line x1="65" y1="490" x2="70" y2="490" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
   <text x="62" y="495" text-anchor="end" class="aphys-3-dendritic-integration-s">0</text>
   <line x1="65" y1="421" x2="70" y2="421" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="62" y="426" text-anchor="end" class="aphys-3-dendritic-integration-s">0.2</text>
+  <text x="62" y="426" text-anchor="end" class="aphys-3-dendritic-integration-s">0.25</text>
   <line x1="65" y1="351.9" x2="70" y2="351.9" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
   <text x="62" y="356.9" text-anchor="end" class="aphys-3-dendritic-integration-s">0.5</text>
   <line x1="65" y1="282.9" x2="70" y2="282.9" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="62" y="287.9" text-anchor="end" class="aphys-3-dendritic-integration-s">0.8</text>
+  <text x="62" y="287.9" text-anchor="end" class="aphys-3-dendritic-integration-s">0.75</text>
   <line x1="65" y1="213.8" x2="70" y2="213.8" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
   <text x="62" y="218.8" text-anchor="end" class="aphys-3-dendritic-integration-s">1</text>
   <text x="235" y="530" text-anchor="middle" class="aphys-3-dendritic-integration-t">시간 (ms)</text>
@@ -97,11 +97,11 @@
   <line x1="475" y1="490" x2="480" y2="490" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
   <text x="472" y="495" text-anchor="end" class="aphys-3-dendritic-integration-s">0</text>
   <line x1="475" y1="421" x2="480" y2="421" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="472" y="426" text-anchor="end" class="aphys-3-dendritic-integration-s">0.2</text>
+  <text x="472" y="426" text-anchor="end" class="aphys-3-dendritic-integration-s">0.25</text>
   <line x1="475" y1="351.9" x2="480" y2="351.9" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
   <text x="472" y="356.9" text-anchor="end" class="aphys-3-dendritic-integration-s">0.5</text>
   <line x1="475" y1="282.9" x2="480" y2="282.9" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="472" y="287.9" text-anchor="end" class="aphys-3-dendritic-integration-s">0.8</text>
+  <text x="472" y="287.9" text-anchor="end" class="aphys-3-dendritic-integration-s">0.75</text>
   <line x1="475" y1="213.8" x2="480" y2="213.8" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
   <text x="472" y="218.8" text-anchor="end" class="aphys-3-dendritic-integration-s">1</text>
   <text x="590" y="530" text-anchor="middle" class="aphys-3-dendritic-integration-t">거리 x (μm)</text>
