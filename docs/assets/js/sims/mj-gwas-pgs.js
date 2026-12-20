@@ -1,4 +1,4 @@
-/* 유전학 7 양적 유전학: GWAS 와 다유전자 점수 모의실험 — 요약 통계 수준의 모형(연관 불평형 블록, 집단 구조 교란, 다중 검정, 검정력, PGS 의 R² 와 조상 배경 이식성) */
+/* 유전학 6 양적 유전학: GWAS 와 다유전자 점수 모의실험 — 요약 통계 수준의 모형(연관 불평형 블록, 집단 구조 교란, 다중 검정, 검정력, PGS 의 R² 와 조상 배경 이식성) */
 (function () {
   function mulberry(s) { return function () { s |= 0; s = s + 0x6D2B79F5 | 0; var t = Math.imul(s ^ s >>> 15, 1 | s); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
   function normal(R) { var u = R() || 1e-12, v = R(); return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v); }

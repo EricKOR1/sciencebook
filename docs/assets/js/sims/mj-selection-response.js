@@ -1,4 +1,4 @@
-/* 유전학 7 양적 유전학: 인위 선발 모의실험 — 여러 자리의 멘델 유전자 + 환경, 절단 선발, R = h²S 예측과 실제 반응, 실현 유전율, 상가 분산의 소진 */
+/* 유전학 6 양적 유전학: 인위 선발 모의실험 — 여러 자리의 멘델 유전자 + 환경, 절단 선발, R = h²S 예측과 실제 반응, 실현 유전율, 상가 분산의 소진 */
 (function () {
   function mulberry(s) { return function () { s |= 0; s = s + 0x6D2B79F5 | 0; var t = Math.imul(s ^ s >>> 15, 1 | s); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
   function normal(R) { var u = R() || 1e-12, v = R(); return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v); }

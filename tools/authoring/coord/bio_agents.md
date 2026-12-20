@@ -108,3 +108,5 @@
 - 재개(SendMessage): W aphys-6·7·8·9·10, R aphys-4, V aphys-2·3, VR aphys-1. 끝: 공개 그림 18개 첨자 정리, R aphys-5. 시작: V aphys-5
 - 발견: build.mjs 가 그림의 title·desc 를 캡션으로 화면에 내는데, 날 첨자(_ ^)가 든 그림이 745개 → 빌드 때 첨자로 바꾸는 처리를 넣기로 함
 - R 끝: aphys-4. W 끝: aphys-7(1348줄). 시작: V aphys-4, R aphys-7
+- 유전학 번호 당김(6·7·8 → 5·6·7) 완료, 캡션 첨자 변환을 빌드에 넣음(tools/subsup.mjs). V 끝: aphys-3. W 끝: aphys-6(1459줄)·aphys-10(1406줄). 시작: VR aphys-3, R aphys-6, R aphys-10
+- VR 끝: aphys-1(시뮬 판정 버그 수정). R 끝: aphys-7. W 끝: aphys-8(1447줄). 시작: V aphys-7, R aphys-8

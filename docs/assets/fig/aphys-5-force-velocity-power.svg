@@ -75,11 +75,15 @@
   <line x1="178.7" y1="96.6" x2="178.7" y2="316.9" style="fill:none;stroke:var(--fig-green);stroke-width:0.9;stroke-dasharray:3 3"/>
   <text x="188.7" y="86.6" text-anchor="start" class="aphys-5-force-velocity-power-s" style="fill:var(--fig-green)">최대 일률 (0.309, 0.095)</text>
   <circle cx="178.7" cy="231.3" r="4.5" style="fill:var(--fig-blue);stroke:var(--fig-panel);stroke-width:1.5"/>
-  <text x="187.7" y="225.3" text-anchor="start" class="aphys-5-force-velocity-power-s" style="fill:var(--fig-blue)">v* = f*</text>
-  <text x="128" y="145.2" text-anchor="start" class="aphys-5-force-velocity-power-s" style="fill:var(--fig-blue)">k = 0.25</text>
-  <text x="105" y="233.8" text-anchor="start" class="aphys-5-force-velocity-power-s" style="fill:var(--fig-muted)">k = 0.1</text>
-  <text x="572" y="350.2" text-anchor="start" class="aphys-5-force-velocity-power-s" style="fill:var(--fig-red)">신장성 수축</text>
-  <text x="572" y="368.2" text-anchor="start" class="aphys-5-force-velocity-power-s" style="fill:var(--fig-red)">(힐의 식이 아님)</text>
-  <text x="382" y="308.9" text-anchor="end" class="aphys-5-force-velocity-power-s">F₀</text>
-  <text x="236" y="372.3" text-anchor="middle" class="aphys-5-force-velocity-power-s">← 단축(v &gt; 0)  |  신장(v &lt; 0) →</text>
+  <line x1="404" y1="53.8" x2="432" y2="53.8" style="fill:none;stroke:var(--fig-blue);stroke-width:2.8"/>
+  <text x="440" y="58.8" text-anchor="start" class="aphys-5-force-velocity-power-s">힐의 식, k = 0.25</text>
+  <line x1="404" y1="77.8" x2="432" y2="77.8" style="fill:none;stroke:var(--fig-muted);stroke-width:2"/>
+  <text x="440" y="82.8" text-anchor="start" class="aphys-5-force-velocity-power-s">힐의 식, k = 0.1</text>
+  <line x1="404" y1="101.8" x2="432" y2="101.8" style="fill:none;stroke:var(--fig-green);stroke-width:2.4;stroke-dasharray:8 5"/>
+  <text x="440" y="106.8" text-anchor="start" class="aphys-5-force-velocity-power-s">일률 f·v (k = 0.25)</text>
+  <line x1="404" y1="125.8" x2="432" y2="125.8" style="fill:none;stroke:var(--fig-red);stroke-width:2.4;stroke-dasharray:2 4"/>
+  <text x="440" y="130.8" text-anchor="start" class="aphys-5-force-velocity-power-s">신장성 수축(모식)</text>
+  <text x="572" y="350.2" text-anchor="start" class="aphys-5-force-velocity-power-s" style="fill:var(--fig-red)">힐의 식이</text>
+  <text x="572" y="368.2" text-anchor="start" class="aphys-5-force-velocity-power-s" style="fill:var(--fig-red)">아님</text>
+  <text x="401" y="391.7" text-anchor="start" class="aphys-5-force-velocity-power-s" style="fill:var(--fig-red)">v &lt; 0: 늘어남</text>
 </svg>
