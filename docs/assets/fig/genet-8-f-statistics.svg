@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" role="img" aria-labelledby="t-genet-8-f-statistics d-genet-8-f-statistics">
+  <title id="t-genet-8-f-statistics">그림 유전학 8-12 세 층의 이형접합도와 섬 모형의 평형 F_ST</title>
+  <desc id="d-genet-8-f-statistics">(위) 예제 13 의 값 H_I = 0.35, H_S = 0.38, H_T = 0.50. H_I 와 H_S 의 차이는 아집단 안의 근교(F_IS), H_S 와 H_T 의 차이는 아집단 사이의 빈도 차이(F_ST), 전체 차이는 F_IT 이다. (아래) 섬 모형의 평형 F_ST = 1/(1 + 4Nm) 을 세대당 이주자 수 Nm(로그 눈금)에 대해 그린 것. Nm = 1 에서 0.2 이고, 예제 13 의 F_ST = 0.24 는 Nm ≈ 0.79 에 해당한다.</desc>
+  <line x1="90.0" y1="230.0" x2="460.0" y2="230.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4;stroke-linecap:round"/>
+  <line x1="90.0" y1="30.0" x2="90.0" y2="230.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4;stroke-linecap:round"/>
+  <line x1="85.0" y1="230.0" x2="90.0" y2="230.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2;stroke-linecap:round"/>
+  <text x="82.0" y="235.0" text-anchor="end" style="font-size:13px;fill:var(--fig-muted)">0</text>
+  <line x1="85.0" y1="163.3" x2="90.0" y2="163.3" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2;stroke-linecap:round"/>
+  <text x="82.0" y="168.3" text-anchor="end" style="font-size:13px;fill:var(--fig-muted)">0.2</text>
+  <line x1="85.0" y1="96.7" x2="90.0" y2="96.7" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2;stroke-linecap:round"/>
+  <text x="82.0" y="101.7" text-anchor="end" style="font-size:13px;fill:var(--fig-muted)">0.4</text>
+  <line x1="85.0" y1="30.0" x2="90.0" y2="30.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2;stroke-linecap:round"/>
+  <text x="82.0" y="35.0" text-anchor="end" style="font-size:13px;fill:var(--fig-muted)">0.6</text>
+  <text x="40.0" y="130.0" text-anchor="middle" transform="rotate(-90 40.0 130.0)" style="font-size:14px;fill:var(--fig-ink)">이형접합도</text>
+  <rect x="120.8" y="113.3" width="61.7" height="116.7" rx="0" style="fill:var(--fig-soft-red);stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="151.7" y="107.3" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">0.35</text>
+  <text x="151.7" y="250.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-style:italic">H_I</text>
+  <text x="151.7" y="268.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">개체 관찰</text>
+  <rect x="244.2" y="103.3" width="61.7" height="126.7" rx="0" style="fill:var(--fig-soft-amber);stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="275.0" y="97.3" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">0.38</text>
+  <text x="275.0" y="250.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-style:italic">H_S</text>
+  <text x="275.0" y="268.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">아집단 기대</text>
+  <rect x="367.5" y="63.3" width="61.7" height="166.7" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="398.3" y="57.3" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">0.50</text>
+  <text x="398.3" y="250.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-style:italic">H_T</text>
+  <text x="398.3" y="268.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">전체 기대</text>
+  <text x="482.0" y="50.0" text-anchor="start" style="font-size:14px;fill:var(--fig-red)">F_IS = 1 − H_I/H_S = 0.079</text>
+  <text x="482.0" y="70.0" text-anchor="start" style="font-size:13px;fill:var(--fig-muted)">아집단 안 근교</text>
+  <text x="482.0" y="104.0" text-anchor="start" style="font-size:14px;fill:var(--fig-amber)">F_ST = 1 − H_S/H_T = 0.24</text>
+  <text x="482.0" y="124.0" text-anchor="start" style="font-size:13px;fill:var(--fig-muted)">아집단 사이 차이</text>
+  <text x="482.0" y="158.0" text-anchor="start" style="font-size:14px;fill:var(--fig-blue)">F_IT = 1 − H_I/H_T = 0.30</text>
+  <text x="482.0" y="178.0" text-anchor="start" style="font-size:13px;fill:var(--fig-muted)">(1 − F_IS)(1 − F_ST) = 1 − F_IT</text>
+  <line x1="177.7" y1="113.3" x2="219.3" y2="113.3" style="fill:none;stroke:var(--fig-red);stroke-width:1;stroke-linecap:round;stroke-dasharray:2 2"/>
+  <line x1="249.0" y1="103.3" x2="207.3" y2="103.3" style="fill:none;stroke:var(--fig-red);stroke-width:1;stroke-linecap:round;stroke-dasharray:2 2"/>
+  <line x1="213.3" y1="113.3" x2="213.3" y2="109.1" style="fill:none;stroke:var(--fig-red);stroke-width:1.8;stroke-linecap:round"/>
+  <polygon points="213.3,104.3 215.8,109.8 210.9,109.8" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1;stroke-linejoin:round"/>
+  <text x="219.3" y="138.3" text-anchor="middle" style="font-size:13px;fill:var(--fig-red)">F_IS</text>
+  <line x1="301.0" y1="103.3" x2="342.7" y2="103.3" style="fill:none;stroke:var(--fig-amber);stroke-width:1;stroke-linecap:round;stroke-dasharray:2 2"/>
+  <line x1="372.3" y1="63.3" x2="330.7" y2="63.3" style="fill:none;stroke:var(--fig-amber);stroke-width:1;stroke-linecap:round;stroke-dasharray:2 2"/>
+  <line x1="336.7" y1="103.3" x2="336.7" y2="69.1" style="fill:none;stroke:var(--fig-amber);stroke-width:1.8;stroke-linecap:round"/>
+  <polygon points="336.7,64.3 339.1,69.8 334.2,69.8" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1;stroke-linejoin:round"/>
+  <text x="342.7" y="113.3" text-anchor="middle" style="font-size:13px;fill:var(--fig-amber)">F_ST</text>
+  <path d="M151.7,43.0 L151.7,35.0 L398.3,35.0 L398.3,43.0" style="fill:none;stroke:var(--fig-blue);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round"/>
+  <text x="275.0" y="29.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-blue)">F_IT (전체 결핍)</text>
+  <line x1="90.0" y1="420.0" x2="460.0" y2="420.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-linecap:round;opacity:0.600"/>
+  <line x1="90.0" y1="360.0" x2="460.0" y2="360.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-linecap:round;opacity:0.600"/>
+  <line x1="90.0" y1="300.0" x2="460.0" y2="300.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-linecap:round;opacity:0.600"/>
+  <line x1="90.0" y1="420.0" x2="460.0" y2="420.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4;stroke-linecap:round"/>
+  <line x1="90.0" y1="300.0" x2="90.0" y2="420.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4;stroke-linecap:round"/>
+  <line x1="90.0" y1="420.0" x2="90.0" y2="425.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2;stroke-linecap:round"/>
+  <text x="90.0" y="440.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">0.01</text>
+  <line x1="182.5" y1="420.0" x2="182.5" y2="425.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2;stroke-linecap:round"/>
+  <text x="182.5" y="440.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">0.1</text>
+  <line x1="275.0" y1="420.0" x2="275.0" y2="425.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2;stroke-linecap:round"/>
+  <text x="275.0" y="440.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">1</text>
+  <line x1="367.5" y1="420.0" x2="367.5" y2="425.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2;stroke-linecap:round"/>
+  <text x="367.5" y="440.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">10</text>
+  <line x1="460.0" y1="420.0" x2="460.0" y2="425.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2;stroke-linecap:round"/>
+  <text x="460.0" y="440.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">100</text>
+  <line x1="85.0" y1="420.0" x2="90.0" y2="420.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2;stroke-linecap:round"/>
+  <text x="82.0" y="425.0" text-anchor="end" style="font-size:13px;fill:var(--fig-muted)">0</text>
+  <line x1="85.0" y1="360.0" x2="90.0" y2="360.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2;stroke-linecap:round"/>
+  <text x="82.0" y="365.0" text-anchor="end" style="font-size:13px;fill:var(--fig-muted)">0.5</text>
+  <line x1="85.0" y1="300.0" x2="90.0" y2="300.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2;stroke-linecap:round"/>
+  <text x="82.0" y="305.0" text-anchor="end" style="font-size:13px;fill:var(--fig-muted)">1</text>
+  <text x="275.0" y="462.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink)">세대당 이주자 수 Nm (로그 눈금)</text>
+  <text x="40.0" y="360.0" text-anchor="middle" transform="rotate(-90 40.0 360.0)" style="font-size:14px;fill:var(--fig-ink)">F_ST</text>
+  <path d="M90.0,304.6 L92.3,304.9 L94.6,305.2 L96.9,305.4 L99.3,305.8 L101.6,306.1 L103.9,306.4 L106.2,306.8 L108.5,307.2 L110.8,307.6 L113.1,308.0 L115.4,308.4 L117.8,308.9 L120.1,309.4 L122.4,309.9 L124.7,310.4 L127.0,311.0 L129.3,311.5 L131.6,312.2 L133.9,312.8 L136.2,313.5 L138.6,314.2 L140.9,314.9 L143.2,315.7 L145.5,316.5 L147.8,317.3 L150.1,318.2 L152.4,319.1 L154.8,320.0 L157.1,321.0 L159.4,322.0 L161.7,323.1 L164.0,324.2 L166.3,325.3 L168.6,326.5 L170.9,327.7 L173.2,328.9 L175.6,330.2 L177.9,331.5 L180.2,332.9 L182.5,334.3 L184.8,335.7 L187.1,337.2 L189.4,338.7 L191.8,340.2 L194.1,341.7 L196.4,343.3 L198.7,344.9 L201.0,346.6 L203.3,348.2 L205.6,349.9 L207.9,351.6 L210.2,353.3 L212.6,355.0 L214.9,356.7 L217.2,358.4 L219.5,360.1 L221.8,361.9 L224.1,363.6 L226.4,365.3 L228.8,367.0 L231.1,368.7 L233.4,370.4 L235.7,372.1 L238.0,373.7 L240.3,375.3 L242.6,376.9 L244.9,378.5 L247.3,380.1 L249.6,381.6 L251.9,383.1 L254.2,384.5 L256.5,385.9 L258.8,387.3 L261.1,388.7 L263.4,390.0 L265.8,391.3 L268.1,392.5 L270.4,393.7 L272.7,394.9 L275.0,396.0 L277.3,397.1 L279.6,398.1 L281.9,399.1 L284.2,400.1 L286.6,401.1 L288.9,402.0 L291.2,402.8 L293.5,403.7 L295.8,404.4 L298.1,405.2 L300.4,405.9 L302.8,406.6 L305.1,407.3 L307.4,407.9 L309.7,408.6 L312.0,409.1 L314.3,409.7 L316.6,410.2 L318.9,410.7 L321.2,411.2 L323.6,411.7 L325.9,412.1 L328.2,412.5 L330.5,412.9 L332.8,413.3 L335.1,413.6 L337.4,414.0 L339.8,414.3 L342.1,414.6 L344.4,414.9 L346.7,415.2 L349.0,415.4 L351.3,415.7 L353.6,415.9 L355.9,416.1 L358.3,416.3 L360.6,416.5 L362.9,416.7 L365.2,416.9 L367.5,417.1 L369.8,417.2 L372.1,417.4 L374.4,417.5 L376.8,417.7 L379.1,417.8 L381.4,417.9 L383.7,418.0 L386.0,418.1 L388.3,418.2 L390.6,418.3 L392.9,418.4 L395.2,418.5 L397.6,418.6 L399.9,418.7 L402.2,418.7 L404.5,418.8 L406.8,418.9 L409.1,418.9 L411.4,419.0 L413.8,419.1 L416.1,419.1 L418.4,419.2 L420.7,419.2 L423.0,419.3 L425.3,419.3 L427.6,419.3 L429.9,419.4 L432.2,419.4 L434.6,419.4 L436.9,419.5 L439.2,419.5 L441.5,419.5 L443.8,419.6 L446.1,419.6 L448.4,419.6 L450.8,419.6 L453.1,419.6 L455.4,419.7 L457.7,419.7 L460.0,419.7" style="fill:none;stroke:var(--fig-violet);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round"/>
+  <circle cx="275.0" cy="396.0" r="5.0" style="fill:var(--fig-violet);stroke:var(--fig-panel);stroke-width:1.2"/>
+  <text x="283.0" y="388.0" text-anchor="start" style="font-size:13px;fill:var(--fig-violet)">Nm = 1 → 0.2</text>
+  <circle cx="265.6" cy="391.2" r="5.0" style="fill:var(--fig-amber);stroke:var(--fig-panel);stroke-width:1.2"/>
+  <text x="257.6" y="383.2" text-anchor="end" style="font-size:13px;fill:var(--fig-amber)">예제 13</text>
+  <text x="482.0" y="340.0" text-anchor="start" style="font-size:14px;fill:var(--fig-violet);font-weight:700">F_ST ≈ 1/(1 + 4Nm)</text>
+  <text x="482.0" y="362.0" text-anchor="start" style="font-size:13px;fill:var(--fig-muted)">평형 섬 모형의 결과</text>
+  <text x="482.0" y="382.0" text-anchor="start" style="font-size:13px;fill:var(--fig-muted)">(m 이 아니라 Nm 이 정한다)</text>
+</svg>

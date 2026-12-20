@@ -22,7 +22,7 @@ Sims.register('mj-cross-power', {
     var ctx = cv.ctx;
     var rEx = api.readout('정확한 검정력 '), rAp = api.readout('정규 근사 '), rN = api.readout('검정력 0.80 에 필요한 n(근사식) ≈ '), rSim = api.readout('모의 실험 ');
 
-    var sN = api.slider({ id: 'mj-cross-power-n', label: '자손 수 n', min: 1, max: Math.log10(2000), step: 0.002, value: Math.log10(50),
+    var sN = api.slider({ id: 'mj-cross-power-n', label: '자손 수 n', min: 1, max: Math.log10(2000), step: 0.0005, value: Math.log10(50),
       format: function (v) { return String(Math.round(Math.pow(10, v))); },
       onInput: function (v) { st.n = Math.max(10, Math.min(2000, Math.round(Math.pow(10, v)))); st.sim = null; draw(); } });
     var sQ0 = api.slider({ id: 'mj-cross-power-q0', label: '귀무가설의 열성 비율 q₀', min: 0.05, max: 0.6, step: 0.005, value: 0.25,
@@ -35,8 +35,9 @@ Sims.register('mj-cross-power', {
     function setAlpha(a) { st.alpha = a; bA.setAttribute('aria-pressed', a === 0.05); bB.setAttribute('aria-pressed', a === 0.01); st.sim = null; curve = null; draw(); }
     var g2 = api.group();
     function preset(q1) {   // 슬라이더를 거치지 않고 정확한 값을 넣는다
-      sQ0.input.value = 0.25; st.q0 = 0.25; sQ0.set(0.25);
-      st.q1 = q1; sQ1.input.value = q1; setAlpha(0.05); st.q1 = q1; curve = null; st.sim = null; draw();
+      sQ0.set(0.25); sQ1.set(q1);
+      st.q1 = q1; sQ1.input.parentNode.querySelector('output').textContent = q1.toFixed(4);   // 슬라이더 눈금으로 반올림되지 않게 정확한 값
+      setAlpha(0.05);
     }
     api.button('예제 6 (1) 조건', function () { preset(0.5); }, { parent: g2 });
     api.button('예제 6 (2) 조건', function () { preset(0.2 / 0.95); }, { parent: g2 });
@@ -114,7 +115,7 @@ Sims.register('mj-cross-power', {
       ctx.strokeStyle = T.figRed; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(gx, gy + 16); ctx.lineTo(gx + 12, gy + 16); ctx.stroke(); ctx.fillText('정규 근사', gx + 18, gy + 16);
       ctx.fillStyle = T.figAmber; ctx.fillText('0.8', L + pw - 22, PY(0.8) - 9);
       rEx.set(pe.toFixed(3)); rAp.set(pa.toFixed(3));
-      var nf = nFormula(); rN.set(isFinite(nf) ? (nf > 1e5 ? '10⁵ 넘음' : String(Math.round(nf))) : '–');
+      var nf = nFormula(); rN.set(isFinite(nf) ? (nf > 1e5 ? '10⁵ 넘음' : nf.toFixed(1)) : '–');
       rSim.set(st.sim == null ? '단추를 눌러 보세요' : '100회 중 ' + st.sim + '회 기각');
     }
     function nice(x) { var e = Math.pow(10, Math.floor(Math.log10(x))), f = x / e; return (f < 1.5 ? 1 : f < 3.5 ? 2 : f < 7.5 ? 5 : 10) * e; }

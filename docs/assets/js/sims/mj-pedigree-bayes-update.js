@@ -46,7 +46,7 @@ Sims.register('mj-pedigree-bayes-update', {
       if (st.aff) { pw = 1; sw = 1; }
       return { p: p, s: s, prior: pB, L: L, jB: jB, jN: jN, post: post, carrier: carrier, risk: post / 4, wrongRisk: pw * sw / 4 };
     }
-    function fmt(x) { return x === 1 ? '1' : x >= 0.1 ? x.toFixed(3) : x >= 0.001 ? x.toFixed(4) : x.toExponential(2); }
+    function fmt(x) { return x === 0 ? '0' : x === 1 ? '1' : x >= 0.1 ? x.toFixed(3) : x >= 0.001 ? x.toFixed(4) : x.toExponential(2); }
 
     function draw() {
       var T = api.tokens(), w = cv.w, h = cv.h, m = model(st.n);
@@ -77,11 +77,12 @@ Sims.register('mj-pedigree-bayes-update', {
         ctx.fillText(c[0], x + ww / 2, top + bh + 16);
         ctx.fillStyle = T.figRed; ctx.fillText('B ' + fmt(c[1][0]), x + ww / 2, top + bh + 32);
         ctx.fillStyle = T.figBlue; ctx.fillText('B̄ ' + fmt(c[1][1]), x + ww / 2, top + bh + 47);
-        if (i < 3) { ctx.fillStyle = T.figMuted; ctx.fillText(i === 1 ? '=' : '×', bx0 + (i + 1) * bw, top + bh / 2); }
+        if (i < 3) { ctx.fillStyle = T.figMuted; ctx.fillText(['×', '=', '→'][i], bx0 + (i + 1) * bw, top + bh / 2); }
       });
       ctx.save(); ctx.translate(A.x + 8, top + bh / 2); ctx.rotate(-Math.PI / 2); ctx.textAlign = 'center'; ctx.fillStyle = T.figMuted; ctx.fillText('확률', 0, 0); ctx.restore();
       // ② 곡선
-      var L = Bp.x + 42, R = Bp.x + Bp.w - 6, TOP = Bp.y + 24, BOT = Bp.y + Bp.h - 34;
+      var nser = st.wrong ? 3 : 2;
+      var L = Bp.x + 42, R = Bp.x + Bp.w - 6, TOP = Bp.y + 30 + 16 * nser, BOT = Bp.y + Bp.h - 34;
       var X = function (n) { return L + n / 8 * (R - L); }, Y = function (p) { return BOT - p * (BOT - TOP); };
       ctx.fillStyle = T.figInk; ctx.textAlign = 'left'; ctx.font = '13px ' + T.fontBody;
       ctx.fillText('② n 에 따른 사후 확률', Bp.x, Bp.y + 10);
@@ -99,7 +100,7 @@ Sims.register('mj-pedigree-bayes-update', {
         ctx.stroke(); ctx.setLineDash([]);
         for (k = 0; k <= 8; k++) { ctx.beginPath(); ctx.arc(X(k), Y(model(k)[sr[0]]), k === st.n ? 5 : 2.5, 0, 7); ctx.fill(); }
         ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
-        ctx.fillRect(R - 150, TOP + 2 + si * 16, 12, 3); ctx.fillStyle = T.figInk; ctx.fillText(sr[2], R - 134, TOP + 4 + si * 16);
+        ctx.fillRect(L, Bp.y + 24 + si * 16, 12, 3); ctx.fillStyle = T.figInk; ctx.fillText(sr[2], L + 18, Bp.y + 26 + si * 16);
       });
       rP.set(fmt(m.carrier)); rB.set(fmt(m.post)); rR.set(fmt(m.risk) + (m.risk > 0 && m.risk < 0.1 ? ' (1/' + Math.round(1 / m.risk) + ')' : ''));
       rW.set(st.wrong ? fmt(m.wrongRisk) + (m.wrongRisk > 0 && m.wrongRisk < 0.1 ? ' (1/' + Math.round(1 / m.wrongRisk) + ')' : '') : '단추로 켜기');
