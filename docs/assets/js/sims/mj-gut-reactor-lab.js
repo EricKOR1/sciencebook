@@ -120,7 +120,7 @@ Sims.register('mj-gut-reactor-lab', {
       return '60,110,200';
     }
     function drawReactor(T, r) {
-      var L = r.x + 16, R = r.x + r.w - 16, cy = r.y + r.h * 0.42, hh = Math.min(70, r.h * 0.28);
+      var L = r.x + 16, R = r.x + r.w - 16, hh = Math.min(70, r.h * 0.28), cy = Math.max(r.y + r.h * 0.42, r.y + 66 + hh / 2);
       ctx.fillStyle = T.figInk; ctx.font = '600 13px ' + T.fontBody; ctx.textAlign = 'left';
       var name = KINDS.filter(function (k) { return k[0] === st.kind; })[0][1];
       ctx.fillText(name + (st.kind === 'ntank' ? ' (N = ' + st.N + ')' : '') + ' — ' + (st.rx === 'first' ? '1차 반응' : '자가 촉매'), L, r.y + 20);

@@ -3,40 +3,37 @@
   <desc id="d-aphys-8-o2-stores-diving">왼쪽: 몸무게 1 kg 당 산소 저장량(mL O₂/kg, 예제 16 모형값)의 누적 막대. 사람은 폐 5.3, 혈액 14.1, 근육 2.7 로 합 22, 물범은 폐 3.0, 혈액 61.9, 근육 21.1 로 합 86 이다. 오른쪽: 잠수 서맥의 모식 심박 기록 — 잠수 전 약 60 회/분에서 잠수하자마자 약 15 회/분으로 떨어지고, 수면에 올라오면 다시 회복한다. 시간 눈금은 없는 모식이다.</desc>
   <style>.aphys-8-o2-stores-diving-t{font-size:15px;fill:var(--fig-ink)} .aphys-8-o2-stores-diving-s{font-size:14px;fill:var(--fig-muted)} .aphys-8-o2-stores-diving-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .aphys-8-o2-stores-diving-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .aphys-8-o2-stores-diving-m{font-size:14px;fill:var(--fig-ink)}</style>
   <line x1="80" y1="330" x2="310" y2="330" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
-  <line x1="80" y1="281.7" x2="310" y2="281.7" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
-  <line x1="80" y1="233.3" x2="310" y2="233.3" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
-  <line x1="80" y1="185" x2="310" y2="185" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
-  <line x1="80" y1="136.7" x2="310" y2="136.7" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
-  <line x1="80" y1="88.3" x2="310" y2="88.3" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="80" y1="272" x2="310" y2="272" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="80" y1="214" x2="310" y2="214" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="80" y1="156" x2="310" y2="156" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="80" y1="98" x2="310" y2="98" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
   <line x1="80" y1="40" x2="310" y2="40" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
   <rect x="80" y="40" width="230" height="290" rx="0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
   <line x1="75" y1="330" x2="80" y2="330" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
   <text x="72" y="335" text-anchor="end" class="aphys-8-o2-stores-diving-s">0</text>
-  <line x1="75" y1="281.7" x2="80" y2="281.7" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="72" y="286.7" text-anchor="end" class="aphys-8-o2-stores-diving-s">15</text>
-  <line x1="75" y1="233.3" x2="80" y2="233.3" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="72" y="238.3" text-anchor="end" class="aphys-8-o2-stores-diving-s">30</text>
-  <line x1="75" y1="185" x2="80" y2="185" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="72" y="190" text-anchor="end" class="aphys-8-o2-stores-diving-s">45</text>
-  <line x1="75" y1="136.7" x2="80" y2="136.7" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="72" y="141.7" text-anchor="end" class="aphys-8-o2-stores-diving-s">60</text>
-  <line x1="75" y1="88.3" x2="80" y2="88.3" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="72" y="93.3" text-anchor="end" class="aphys-8-o2-stores-diving-s">75</text>
+  <line x1="75" y1="272" x2="80" y2="272" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="72" y="277" text-anchor="end" class="aphys-8-o2-stores-diving-s">20</text>
+  <line x1="75" y1="214" x2="80" y2="214" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="72" y="219" text-anchor="end" class="aphys-8-o2-stores-diving-s">40</text>
+  <line x1="75" y1="156" x2="80" y2="156" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="72" y="161" text-anchor="end" class="aphys-8-o2-stores-diving-s">60</text>
+  <line x1="75" y1="98" x2="80" y2="98" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="72" y="103" text-anchor="end" class="aphys-8-o2-stores-diving-s">80</text>
   <line x1="75" y1="40" x2="80" y2="40" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="72" y="45" text-anchor="end" class="aphys-8-o2-stores-diving-s">90</text>
+  <text x="72" y="45" text-anchor="end" class="aphys-8-o2-stores-diving-s">100</text>
   <text x="32" y="185" text-anchor="middle" class="aphys-8-o2-stores-diving-t" transform="rotate(-90 32 185)">산소 저장량 (mL O₂/kg)</text>
-  <rect x="105.5" y="312.9" width="64" height="17.1" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.2"/>
-  <rect x="105.5" y="267.5" width="64" height="45.4" rx="0" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1.2"/>
-  <text x="137.5" y="295.2" text-anchor="middle" class="aphys-8-o2-stores-diving-b" style="fill:var(--fig-paper)">14.1</text>
-  <rect x="105.5" y="258.8" width="64" height="8.7" rx="0" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1.2"/>
-  <text x="137.5" y="250.8" text-anchor="middle" class="aphys-8-o2-stores-diving-b">합 22</text>
+  <rect x="105.5" y="314.6" width="64" height="15.4" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.2"/>
+  <rect x="105.5" y="273.7" width="64" height="40.9" rx="0" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1.2"/>
+  <text x="137.5" y="299.2" text-anchor="middle" class="aphys-8-o2-stores-diving-b" style="fill:var(--fig-paper)">14.1</text>
+  <rect x="105.5" y="265.9" width="64" height="7.8" rx="0" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1.2"/>
+  <text x="137.5" y="257.9" text-anchor="middle" class="aphys-8-o2-stores-diving-b">합 22</text>
   <text x="137.5" y="352" text-anchor="middle" class="aphys-8-o2-stores-diving-t">사람</text>
-  <rect x="220.5" y="320.3" width="64" height="9.7" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.2"/>
-  <rect x="220.5" y="120.9" width="64" height="199.5" rx="0" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1.2"/>
-  <text x="252.5" y="225.6" text-anchor="middle" class="aphys-8-o2-stores-diving-b" style="fill:var(--fig-paper)">61.9</text>
-  <rect x="220.5" y="52.9" width="64" height="68" rx="0" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1.2"/>
-  <text x="252.5" y="91.9" text-anchor="middle" class="aphys-8-o2-stores-diving-b" style="fill:var(--fig-paper)">21.1</text>
-  <text x="252.5" y="44.9" text-anchor="middle" class="aphys-8-o2-stores-diving-b">합 86</text>
+  <rect x="220.5" y="321.3" width="64" height="8.7" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.2"/>
+  <rect x="220.5" y="141.8" width="64" height="179.5" rx="0" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1.2"/>
+  <text x="252.5" y="236.5" text-anchor="middle" class="aphys-8-o2-stores-diving-b" style="fill:var(--fig-paper)">61.9</text>
+  <rect x="220.5" y="80.6" width="64" height="61.2" rx="0" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1.2"/>
+  <text x="252.5" y="116.2" text-anchor="middle" class="aphys-8-o2-stores-diving-b" style="fill:var(--fig-paper)">21.1</text>
+  <text x="252.5" y="72.6" text-anchor="middle" class="aphys-8-o2-stores-diving-b">합 86</text>
   <text x="252.5" y="352" text-anchor="middle" class="aphys-8-o2-stores-diving-t">물범</text>
   <text x="137.5" y="372" text-anchor="middle" class="aphys-8-o2-stores-diving-s">폐 5.3 · 근육 2.7</text>
   <text x="252.5" y="372" text-anchor="middle" class="aphys-8-o2-stores-diving-s">폐 3.0</text>
