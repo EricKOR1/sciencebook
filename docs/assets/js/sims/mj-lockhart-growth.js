@@ -23,7 +23,7 @@ Sims.register('mj-lockhart-growth', {
       format: function (v) { return v.toFixed(2); }, onInput: function (v) { st.phi = v; changed(); } });
     var sY = api.slider({ parent: g1, id: 'mj-lockhart-growth-y', label: '항복 문턱 Y (MPa)', min: 0, max: 0.8, step: 0.01, value: st.Y,
       format: function (v) { return v.toFixed(2); }, onInput: function (v) { st.Y = v; changed(); } });
-    var sL = api.slider({ parent: g1, id: 'mj-lockhart-growth-lr', label: '상대 수리 전도도 Lr (MPa⁻¹h⁻¹)', min: -1, max: 1, step: 0.01, value: Math.log10(st.Lr),
+    var sL = api.slider({ parent: g1, id: 'mj-lockhart-growth-lr', label: '상대 수리 전도도 Lr (MPa⁻¹h⁻¹)', min: -1, max: 1, step: 0.001, value: Math.log10(st.Lr),
       format: function (v) { var x = Math.pow(10, v); return x < 1 ? x.toFixed(2) : x.toFixed(x < 10 ? 2 : 1); }, onInput: function (v) { st.Lr = Math.pow(10, v); changed(); } });
     var g2 = api.group();
     var sPi = api.slider({ parent: g2, id: 'mj-lockhart-growth-pi', label: '삼투압 π (MPa)', min: 0.3, max: 1.5, step: 0.01, value: st.pi,
@@ -126,6 +126,7 @@ Sims.register('mj-lockhart-growth', {
       ctx.restore();
       // 이름표
       ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left';
+      ctx.fillStyle = T.paper; ctx.globalAlpha = 0.85; ctx.fillRect(a.L + 3, a.Tp + 3, Math.min(190, a.R - a.L - 6), 46); ctx.globalAlpha = 1;
       ctx.fillStyle = T.figBlue; ctx.fillText('벽: φ(Ψp − Y)', a.L + 8, a.Tp + 14);
       ctx.fillStyle = T.figGreen; ctx.fillText('물 흡수: Lr(Ψₒ + π − Ψp)', a.L + 8, a.Tp + 29);
       ctx.fillStyle = T.figRed; ctx.fillText('● 정상 생장점' + (prev ? '   ● (회색) 바로 전' : ''), a.L + 8, a.Tp + 44);

@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="t-pphys-2-leaf-gas-circuit d-pphys-2-leaf-gas-circuit">
+  <title id="t-pphys-2-leaf-gas-circuit">그림 식물생리학 2-9 잎의 기체 교환 — 두 저항의 직렬 회로</title>
+  <desc id="d-pphys-2-leaf-gas-circuit">왼쪽: 잎 단면. 젖은 세포벽에서 증발한 수증기가 잎 속 공기(wi, Ci) → 기공(저항 1/gs) → 경계층(1/gb) → 바깥 공기(wa, Ca)로 나가고(파랑), CO₂ 는 같은 길을 거꾸로 들어온다(초록). 오른쪽: 같은 경로의 직렬 회로. 수증기 흐름 E = (wi − wa)/(1/gs + 1/gb), CO₂ 흐름 A = (Ca − Ci)/(1.6/gs + 1.37/gb) — CO₂ 의 저항은 기공에서 수증기의 1.6 배, 경계층에서 1.37 배이다.</desc>
+  <style>.pphys-2-leaf-gas-circuit-t{font-size:15px;fill:var(--fig-ink)} .pphys-2-leaf-gas-circuit-s{font-size:14px;fill:var(--fig-muted)} .pphys-2-leaf-gas-circuit-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .pphys-2-leaf-gas-circuit-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .pphys-2-leaf-gas-circuit-m{font-size:14px;fill:var(--fig-ink)}</style>
+  <rect x="20" y="50" width="340" height="18" rx="0" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
+  <text x="190" y="42" text-anchor="middle" class="pphys-2-leaf-gas-circuit-s">위 표피</text>
+  <ellipse cx="50" cy="100" rx="22" ry="28" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.6"/>
+  <circle cx="42" cy="96" r="3.5" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.5"/>
+  <circle cx="50" cy="104" r="3.5" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.5"/>
+  <circle cx="58" cy="96" r="3.5" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.5"/>
+  <ellipse cx="100" cy="92" rx="22" ry="28" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.6"/>
+  <circle cx="92" cy="88" r="3.5" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.5"/>
+  <circle cx="100" cy="96" r="3.5" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.5"/>
+  <circle cx="108" cy="88" r="3.5" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.5"/>
+  <ellipse cx="150" cy="104" rx="22" ry="28" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.6"/>
+  <circle cx="142" cy="100" r="3.5" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.5"/>
+  <circle cx="150" cy="108" r="3.5" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.5"/>
+  <circle cx="158" cy="100" r="3.5" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.5"/>
+  <ellipse cx="250" cy="96" rx="22" ry="28" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.6"/>
+  <circle cx="242" cy="92" r="3.5" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.5"/>
+  <circle cx="250" cy="100" r="3.5" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.5"/>
+  <circle cx="258" cy="92" r="3.5" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.5"/>
+  <ellipse cx="300" cy="104" rx="22" ry="28" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.6"/>
+  <circle cx="292" cy="100" r="3.5" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.5"/>
+  <circle cx="300" cy="108" r="3.5" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.5"/>
+  <circle cx="308" cy="100" r="3.5" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.5"/>
+  <ellipse cx="340" cy="96" rx="22" ry="28" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.6"/>
+  <circle cx="332" cy="92" r="3.5" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.5"/>
+  <circle cx="340" cy="100" r="3.5" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.5"/>
+  <circle cx="348" cy="92" r="3.5" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.5"/>
+  <ellipse cx="60" cy="160" rx="22" ry="28" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.6"/>
+  <circle cx="52" cy="156" r="3.5" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.5"/>
+  <circle cx="60" cy="164" r="3.5" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.5"/>
+  <circle cx="68" cy="156" r="3.5" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.5"/>
+  <ellipse cx="110" cy="176" rx="22" ry="28" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.6"/>
+  <circle cx="102" cy="172" r="3.5" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.5"/>
+  <circle cx="110" cy="180" r="3.5" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.5"/>
+  <circle cx="118" cy="172" r="3.5" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.5"/>
+  <ellipse cx="270" cy="172" rx="22" ry="28" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.6"/>
+  <circle cx="262" cy="168" r="3.5" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.5"/>
+  <circle cx="270" cy="176" r="3.5" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.5"/>
+  <circle cx="278" cy="168" r="3.5" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.5"/>
+  <ellipse cx="325" cy="160" rx="22" ry="28" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.6"/>
+  <circle cx="317" cy="156" r="3.5" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.5"/>
+  <circle cx="325" cy="164" r="3.5" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.5"/>
+  <circle cx="333" cy="156" r="3.5" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.5"/>
+  <text x="205" y="150" text-anchor="middle" class="pphys-2-leaf-gas-circuit-s">잎 속 공기</text>
+  <text x="205" y="172" text-anchor="middle" class="pphys-2-leaf-gas-circuit-b"><tspan style="font-style:italic">w</tspan><tspan dy="4" style="font-size:10px">i</tspan><tspan dy="-4">, </tspan><tspan style="font-style:italic">C</tspan><tspan dy="4" style="font-size:10px">i</tspan></text>
+  <text x="60" y="222" text-anchor="start" class="pphys-2-leaf-gas-circuit-s">젖은 세포벽(증발)</text>
+  <rect x="20" y="232" width="150" height="18" rx="0" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
+  <rect x="240" y="232" width="120" height="18" rx="0" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
+  <ellipse cx="182" cy="241" rx="13" ry="12" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:2"/>
+  <ellipse cx="228" cy="241" rx="13" ry="12" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:2"/>
+  <text x="20" y="266" text-anchor="start" class="pphys-2-leaf-gas-circuit-s">아래 표피</text>
+  <text x="205" y="266" text-anchor="middle" class="pphys-2-leaf-gas-circuit-s">기공</text>
+  <rect x="20" y="276" width="340" height="46" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1;fill-opacity:0.35;stroke-dasharray:4 4"/>
+  <text x="26" y="304" text-anchor="start" class="pphys-2-leaf-gas-circuit-s">경계층</text>
+  <text x="205" y="352" text-anchor="middle" class="pphys-2-leaf-gas-circuit-s">바깥 공기</text>
+  <text x="205" y="374" text-anchor="middle" class="pphys-2-leaf-gas-circuit-b"><tspan style="font-style:italic">w</tspan><tspan dy="4" style="font-size:10px">a</tspan><tspan dy="-4">, </tspan><tspan style="font-style:italic">C</tspan><tspan dy="4" style="font-size:10px">a</tspan></text>
+  <line x1="196" y1="190" x2="196" y2="330" style="fill:none;stroke:var(--fig-blue);stroke-width:3"/>
+  <polygon points="196,340 201,330 191,330" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <line x1="214" y1="340" x2="214" y2="200" style="fill:none;stroke:var(--fig-green);stroke-width:3"/>
+  <polygon points="214,190 209,200 219,200" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
+  <text x="188" y="300" text-anchor="end" class="pphys-2-leaf-gas-circuit-b" style="fill:var(--fig-blue)">수증기</text>
+  <text x="222" y="300" text-anchor="start" class="pphys-2-leaf-gas-circuit-b" style="fill:var(--fig-green)">CO₂</text>
+  <text x="246" y="226" text-anchor="start" class="pphys-2-leaf-gas-circuit-s">1/<tspan style="font-style:italic">g</tspan><tspan dy="4" style="font-size:10px">s</tspan></text>
+  <text x="300" y="304" text-anchor="start" class="pphys-2-leaf-gas-circuit-s">1/<tspan style="font-style:italic">g</tspan><tspan dy="4" style="font-size:10px">b</tspan></text>
+  <text x="560" y="42" text-anchor="middle" class="pphys-2-leaf-gas-circuit-b">직렬 회로</text>
+  <circle cx="420" cy="120" r="5" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <circle cx="690" cy="120" r="5" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <text x="420" y="106" text-anchor="middle" class="pphys-2-leaf-gas-circuit-b"><tspan style="font-style:italic">w</tspan><tspan dy="4" style="font-size:10px">i</tspan></text>
+  <text x="690" y="106" text-anchor="middle" class="pphys-2-leaf-gas-circuit-b"><tspan style="font-style:italic">w</tspan><tspan dy="4" style="font-size:10px">a</tspan></text>
+  <line x1="425" y1="120" x2="455" y2="120" style="fill:none;stroke:var(--fig-blue);stroke-width:1.8"/>
+  <polyline points="455,120 460.8,127 466.7,113 472.5,127 478.3,113 484.2,127 490,113 495.8,127 501.7,113 507.5,127 513.3,113 519.2,127 525,120" style="fill:none;stroke:var(--fig-blue);stroke-width:1.8"/>
+  <line x1="525" y1="120" x2="585" y2="120" style="fill:none;stroke:var(--fig-blue);stroke-width:1.8"/>
+  <polyline points="585,120 590.8,127 596.7,113 602.5,127 608.3,113 614.2,127 620,113 625.8,127 631.7,113 637.5,127 643.3,113 649.2,127 655,120" style="fill:none;stroke:var(--fig-blue);stroke-width:1.8"/>
+  <line x1="655" y1="120" x2="685" y2="120" style="fill:none;stroke:var(--fig-blue);stroke-width:1.8"/>
+  <text x="490" y="150" text-anchor="middle" class="pphys-2-leaf-gas-circuit-s">1/<tspan style="font-style:italic">g</tspan><tspan dy="4" style="font-size:10px">s</tspan></text>
+  <text x="620" y="150" text-anchor="middle" class="pphys-2-leaf-gas-circuit-s">1/<tspan style="font-style:italic">g</tspan><tspan dy="4" style="font-size:10px">b</tspan></text>
+  <text x="490" y="168" text-anchor="middle" class="pphys-2-leaf-gas-circuit-s">기공</text>
+  <text x="620" y="168" text-anchor="middle" class="pphys-2-leaf-gas-circuit-s">경계층</text>
+  <line x1="520" y1="84" x2="592" y2="84" style="fill:none;stroke:var(--fig-blue);stroke-width:2.4"/>
+  <polygon points="600,84 592,80 592,88" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <text x="560" y="76" text-anchor="middle" class="pphys-2-leaf-gas-circuit-b" style="fill:var(--fig-blue)"><tspan style="font-style:italic">E</tspan> (밖으로)</text>
+  <text x="400" y="125" text-anchor="end" class="pphys-2-leaf-gas-circuit-s">수증기</text>
+  <circle cx="420" cy="290" r="5" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
+  <circle cx="690" cy="290" r="5" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
+  <text x="420" y="276" text-anchor="middle" class="pphys-2-leaf-gas-circuit-b"><tspan style="font-style:italic">C</tspan><tspan dy="4" style="font-size:10px">i</tspan></text>
+  <text x="690" y="276" text-anchor="middle" class="pphys-2-leaf-gas-circuit-b"><tspan style="font-style:italic">C</tspan><tspan dy="4" style="font-size:10px">a</tspan></text>
+  <line x1="425" y1="290" x2="455" y2="290" style="fill:none;stroke:var(--fig-green);stroke-width:1.8"/>
+  <polyline points="455,290 460.8,297 466.7,283 472.5,297 478.3,283 484.2,297 490,283 495.8,297 501.7,283 507.5,297 513.3,283 519.2,297 525,290" style="fill:none;stroke:var(--fig-green);stroke-width:1.8"/>
+  <line x1="525" y1="290" x2="585" y2="290" style="fill:none;stroke:var(--fig-green);stroke-width:1.8"/>
+  <polyline points="585,290 590.8,297 596.7,283 602.5,297 608.3,283 614.2,297 620,283 625.8,297 631.7,283 637.5,297 643.3,283 649.2,297 655,290" style="fill:none;stroke:var(--fig-green);stroke-width:1.8"/>
+  <line x1="655" y1="290" x2="685" y2="290" style="fill:none;stroke:var(--fig-green);stroke-width:1.8"/>
+  <text x="490" y="320" text-anchor="middle" class="pphys-2-leaf-gas-circuit-s">1.6/<tspan style="font-style:italic">g</tspan><tspan dy="4" style="font-size:10px">s</tspan></text>
+  <text x="620" y="320" text-anchor="middle" class="pphys-2-leaf-gas-circuit-s">1.37/<tspan style="font-style:italic">g</tspan><tspan dy="4" style="font-size:10px">b</tspan></text>
+  <text x="490" y="338" text-anchor="middle" class="pphys-2-leaf-gas-circuit-s">기공</text>
+  <text x="620" y="338" text-anchor="middle" class="pphys-2-leaf-gas-circuit-s">경계층</text>
+  <line x1="600" y1="254" x2="528" y2="254" style="fill:none;stroke:var(--fig-green);stroke-width:2.4"/>
+  <polygon points="520,254 528,258 528,250" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
+  <text x="560" y="246" text-anchor="middle" class="pphys-2-leaf-gas-circuit-b" style="fill:var(--fig-green)"><tspan style="font-style:italic">A</tspan> (안으로)</text>
+  <text x="400" y="295" text-anchor="end" class="pphys-2-leaf-gas-circuit-s">CO₂</text>
+  <text x="555" y="390" text-anchor="middle" class="pphys-2-leaf-gas-circuit-s">저항 비: 수증기 1, CO₂ 1.6배(기공)·1.37배(경계층)</text>
+</svg>

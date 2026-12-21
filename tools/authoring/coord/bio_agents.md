@@ -141,3 +141,4 @@
 - R 끝: pphys-5(1375줄; KO 위치·디딤돌 가리킴 수정, 문제 그림 4개 추가). 시작: V pphys-5
 - W 끝: pphys-6(1285줄). 시작: R pphys-6
 - R 끝: pphys-4(1263줄; 녹말 몫 이중 계산 수정 25 %/50 %, 문제 7 을 토마토로). 시작: V pphys-4
+- VR 끝: aphys-6(정소 조절 그림의 화살표·혈액–정소 장벽 위치, 난소 주기 되먹임 띠, 시뮬 이름표 수정; 시뮬 모형 교체는 독립 검증으로 타당). V 끝: aphys-9(그림 21·시뮬 mj-glomerular-equilibrium, mj-davenport-chart; 어긋남 0). R 끝: pphys-6(1284줄; ACO/ACS 안티센스, 활동 A 탐색 범위 수정). W 끝: pphys-7(1307줄). 시작: VR aphys-9, V pphys-6, R pphys-7

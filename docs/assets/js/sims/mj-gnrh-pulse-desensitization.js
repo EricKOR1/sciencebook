@@ -9,7 +9,8 @@ Sims.register('mj-gnrh-pulse-desensitization', {
   caption: '하루 총량(평균 농도)을 1 로 고정한 채 박동 주기와 폭, 호르몬 반감기, 탈감작·회복 속도를 바꾸어 보자. ' +
     '주기를 너무 짧게 하거나 「연속 주입」으로 바꾸면 활성 수용체가 바닥나 하루 누적 LH 가 뚜렷이 줄고, 중간 주기에서 가장 커진다 — 같은 평균이라도 시간 무늬가 반응을 정한다. ' +
     '탈감작은 점유를 느리게 적분하는 감지기(시간 상수 90 분)가 몰고, 그 감지기가 문턱 0.40 을 넘을 때 가파르게 세진다고 두었다(STEP 5 맛보기 ①의 \'느린 경로 + 빠른 경로\'). ' +
-    '농도는 반포화 농도를 1 로 둔 상대 단위이고, LH 분비율 = 활성 수용체 분율 × 점유로 단순화한 모형이다.',
+    '농도는 반포화 농도를 1 로 둔 상대 단위이고, LH 분비율 = 활성 수용체 분율 × 점유로 단순화한 교육용 최소 모형이다 — 매개변수는 실측값이 아니라 골라 둔 설정값이다. ' +
+    '탈감작 속도를 0 으로 내리면 최적 주기가 사라지고 연속 주입이 가장 커진다: 띠 통과를 만드는 것이 탈감작이라는 뜻이다.',
   init: function (api) {
     var K = 1, TAU_A = 90, A0 = 0.40, NH = 4, HBAR = 1;
     var DEF = { T: 60, w: 6, th: 5, kdes: 0.30, krec: 0.04 };
@@ -80,9 +81,9 @@ Sims.register('mj-gnrh-pulse-desensitization', {
       format: function (v) { return v + ' 분'; }, onInput: function (v) { st.w = Math.min(v, Math.max(1, st.T * 0.8)); run(); } });
     var sH = api.slider({ id: 'mj-gnrh-pulse-desensitization-halflife', label: '호르몬 반감기', min: 1, max: 60, step: 1, value: st.th,
       format: function (v) { return v + ' 분'; }, onInput: function (v) { st.th = v; run(); } });
-    var sD = api.slider({ id: 'mj-gnrh-pulse-desensitization-kdes', label: '탈감작 k_des', min: 0, max: 0.8, step: 0.02, value: st.kdes,
+    var sD = api.slider({ id: 'mj-gnrh-pulse-desensitization-kdes', label: '탈감작 속도', min: 0, max: 0.8, step: 0.02, value: st.kdes,
       format: function (v) { return v.toFixed(2) + ' min⁻¹'; }, onInput: function (v) { st.kdes = v; run(); } });
-    var sR = api.slider({ id: 'mj-gnrh-pulse-desensitization-krec', label: '회복 k_rec', min: 0.005, max: 0.15, step: 0.005, value: st.krec,
+    var sR = api.slider({ id: 'mj-gnrh-pulse-desensitization-krec', label: '회복 속도', min: 0.005, max: 0.15, step: 0.005, value: st.krec,
       format: function (v) { return v.toFixed(3) + ' min⁻¹'; }, onInput: function (v) { st.krec = v; run(); } });
 
     var g = api.group();
@@ -163,7 +164,8 @@ Sims.register('mj-gnrh-pulse-desensitization', {
       ctx.beginPath(); ctx.moveTo(A1.l, A1.sy(HBAR)); ctx.lineTo(A1.r, A1.sy(HBAR)); ctx.stroke(); ctx.setLineDash([]);
       ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left';
       ctx.fillStyle = T.figBlue; ctx.fillText('GnRH 농도 H(t)', A1.l + 6, A1.t + 12);
-      ctx.fillStyle = T.figRed; ctx.fillText('활성 수용체 분율 R (0~1, 오른쪽 눈금)', A1.l + 6, A1.t + 27);
+      ctx.fillStyle = T.figRed;
+      ctx.fillText(cv.w >= 560 ? '활성 수용체 분율 R (0~1, 오른쪽 눈금)' : '활성 수용체 분율 R (0~1)', A1.l + 6, A1.t + 27);
       ctx.fillStyle = T.figMuted; ctx.textAlign = 'right';
       ctx.fillText('평균 1 로 고정', A1.r - 4, A1.sy(HBAR) - 5);
       if (cv.w >= 560) {

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" role="img" aria-labelledby="t-pphys-2-ion-uptake-loading d-pphys-2-ion-uptake-loading">
+  <title id="t-pphys-2-ion-uptake-loading">그림 식물생리학 2-13 뿌리의 이온 흡수와 물관 적재 — 두 막 모형</title>
+  <desc id="d-pphys-2-ion-uptake-loading">막 1(표피 세포의 원형질막): 양성자 펌프가 ATP 로 H⁺ 를 내보내고, K⁺ 통로(AKT1)·H⁺/K⁺ 운반체(HAK5), 2H⁺/NO₃⁻ 공동 수송체(NRT), H⁺/H₂PO₄⁻ 공동 수송체(PHT1), 전략 Ⅰ 철 흡수(FRO2 가 Fe³⁺ 를 Fe²⁺ 로 환원, IRT1 이 흡수)가 이온을 들인다. 이온은 심플라스트로 피층 → 내피(카스파리선) → 중심주 세포로 간다. 막 2(중심주 세포 → 물관): 바깥 정류 K⁺ 통로(SKOR)와 붕소 유출 운반체(BOR1)가 물관으로 내보내고, HKT1 은 물관의 Na⁺ 를 다시 거두어들인다.</desc>
+  <style>.pphys-2-ion-uptake-loading-t{font-size:15px;fill:var(--fig-ink)} .pphys-2-ion-uptake-loading-s{font-size:14px;fill:var(--fig-muted)} .pphys-2-ion-uptake-loading-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .pphys-2-ion-uptake-loading-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .pphys-2-ion-uptake-loading-m{font-size:14px;fill:var(--fig-ink)}</style>
+  <rect x="10" y="60" width="80" height="420" rx="0" style="fill:var(--fig-soft-amber);stroke:none;stroke-width:0;fill-opacity:0.5"/>
+  <text x="50" y="50" text-anchor="middle" class="pphys-2-ion-uptake-loading-s">흙 용액</text>
+  <rect x="96" y="60" width="220" height="420" rx="10" style="fill:var(--fig-panel);stroke:var(--fig-green);stroke-width:3"/>
+  <text x="206" y="50" text-anchor="middle" class="pphys-2-ion-uptake-loading-s">표피 세포</text>
+  <rect x="520" y="60" width="110" height="420" rx="10" style="fill:var(--fig-panel);stroke:var(--fig-green);stroke-width:3"/>
+  <text x="575" y="50" text-anchor="middle" class="pphys-2-ion-uptake-loading-s">중심주 세포</text>
+  <rect x="636" y="60" width="74" height="420" rx="10" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:2.4"/>
+  <text x="673" y="50" text-anchor="middle" class="pphys-2-ion-uptake-loading-s">물관</text>
+  <text x="96" y="26" text-anchor="middle" class="pphys-2-ion-uptake-loading-h" style="fill:var(--fig-green)">막 1</text>
+  <text x="630" y="26" text-anchor="middle" class="pphys-2-ion-uptake-loading-h" style="fill:var(--fig-green)">막 2</text>
+  <circle cx="96" cy="92" r="17" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:2"/>
+  <text x="96" y="96" text-anchor="middle" class="pphys-2-ion-uptake-loading-s" style="font-size:11px">ATP</text>
+  <line x1="106" y1="114" x2="53" y2="114" style="fill:none;stroke:var(--fig-red);stroke-width:1.6"/>
+  <polygon points="46,114 53,117.5 53,110.5" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1"/>
+  <text x="36" y="119" text-anchor="end" class="pphys-2-ion-uptake-loading-b" style="fill:var(--fig-red)">H⁺</text>
+  <text x="136" y="97" text-anchor="start" class="pphys-2-ion-uptake-loading-s">양성자 펌프</text>
+  <rect x="79" y="137" width="34" height="8" rx="3" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1;fill-opacity:0.8"/>
+  <rect x="79" y="151" width="34" height="8" rx="3" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1;fill-opacity:0.8"/>
+  <line x1="26" y1="148" x2="119" y2="148" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <polygon points="126,148 119,144.5 119,151.5" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="20" y="141" text-anchor="start" class="pphys-2-ion-uptake-loading-s" style="font-size:12px">K⁺</text>
+  <text x="136" y="153" text-anchor="start" class="pphys-2-ion-uptake-loading-s">K⁺ 통로 AKT1</text>
+  <ellipse cx="96" cy="204" rx="11" ry="16" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:2"/>
+  <line x1="26" y1="204" x2="119" y2="204" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <polygon points="126,204 119,200.5 119,207.5" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="20" y="197" text-anchor="start" class="pphys-2-ion-uptake-loading-s" style="font-size:12px">H⁺ + K⁺</text>
+  <text x="136" y="209" text-anchor="start" class="pphys-2-ion-uptake-loading-s">H⁺/K⁺ 운반체 HAK5</text>
+  <ellipse cx="96" cy="260" rx="11" ry="16" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:2"/>
+  <line x1="26" y1="260" x2="119" y2="260" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <polygon points="126,260 119,256.5 119,263.5" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="20" y="253" text-anchor="start" class="pphys-2-ion-uptake-loading-s" style="font-size:12px">2H⁺ + NO₃⁻</text>
+  <text x="136" y="265" text-anchor="start" class="pphys-2-ion-uptake-loading-s">2H⁺/NO₃⁻ NRT</text>
+  <ellipse cx="96" cy="316" rx="11" ry="16" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:2"/>
+  <line x1="26" y1="316" x2="119" y2="316" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <polygon points="126,316 119,312.5 119,319.5" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="20" y="309" text-anchor="start" class="pphys-2-ion-uptake-loading-s" style="font-size:12px">H⁺ + H₂PO₄⁻</text>
+  <text x="136" y="321" text-anchor="start" class="pphys-2-ion-uptake-loading-s">H⁺/H₂PO₄⁻ PHT1</text>
+  <rect x="88" y="358" width="16" height="28" rx="4" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.8"/>
+  <text x="82" y="354" text-anchor="end" class="pphys-2-ion-uptake-loading-s" style="font-size:12px">Fe³⁺ → Fe²⁺</text>
+  <path d="M 84 362 q -26 10 -2 26" style="fill:none;stroke:var(--fig-red);stroke-width:1.4"/>
+  <text x="136" y="377" text-anchor="start" class="pphys-2-ion-uptake-loading-s">FRO2(환원 효소)</text>
+  <rect x="79" y="417" width="34" height="8" rx="3" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1;fill-opacity:0.8"/>
+  <rect x="79" y="431" width="34" height="8" rx="3" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1;fill-opacity:0.8"/>
+  <line x1="26" y1="428" x2="119" y2="428" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <polygon points="126,428 119,424.5 119,431.5" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="20" y="421" text-anchor="start" class="pphys-2-ion-uptake-loading-s" style="font-size:12px">Fe²⁺</text>
+  <text x="136" y="433" text-anchor="start" class="pphys-2-ion-uptake-loading-s">IRT1</text>
+  <text x="206" y="470" text-anchor="middle" class="pphys-2-ion-uptake-loading-s">막 전위 −120 ~ −200 mV</text>
+  <rect x="330" y="210" width="54" height="80" rx="8" style="fill:var(--fig-panel);stroke:var(--fig-green);stroke-width:1.6"/>
+  <rect x="392" y="210" width="54" height="80" rx="8" style="fill:var(--fig-panel);stroke:var(--fig-green);stroke-width:1.6"/>
+  <rect x="454" y="210" width="54" height="80" rx="8" style="fill:var(--fig-panel);stroke:var(--fig-green);stroke-width:1.6"/>
+  <text x="357" y="200" text-anchor="middle" class="pphys-2-ion-uptake-loading-s">피층</text>
+  <text x="481" y="200" text-anchor="middle" class="pphys-2-ion-uptake-loading-s">내피</text>
+  <rect x="474" y="206" width="14" height="7" rx="0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.5"/>
+  <rect x="474" y="287" width="14" height="7" rx="0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.5"/>
+  <text x="481" y="318" text-anchor="middle" class="pphys-2-ion-uptake-loading-s">카스파리선</text>
+  <line x1="481" y1="304" x2="481" y2="296" style="fill:none;stroke:var(--fig-muted);stroke-width:1"/>
+  <line x1="250" y1="250" x2="560" y2="250" style="fill:none;stroke:var(--fig-green);stroke-width:3"/>
+  <polygon points="570,250 560,245 560,255" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
+  <text x="410" y="344" text-anchor="middle" class="pphys-2-ion-uptake-loading-s" style="fill:var(--fig-green)">심플라스트(원형질 연락사)</text>
+  <rect x="613" y="139" width="34" height="8" rx="3" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1;fill-opacity:0.8"/>
+  <rect x="613" y="153" width="34" height="8" rx="3" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1;fill-opacity:0.8"/>
+  <line x1="590" y1="150" x2="657" y2="150" style="fill:none;stroke:var(--fig-violet);stroke-width:1.8"/>
+  <polygon points="664,150 657,146.5 657,153.5" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1"/>
+  <text x="666" y="140" text-anchor="start" class="pphys-2-ion-uptake-loading-b" style="fill:var(--fig-violet)">K⁺</text>
+  <text x="610" y="128" text-anchor="end" class="pphys-2-ion-uptake-loading-s">SKOR</text>
+  <ellipse cx="630" cy="330" rx="11" ry="16" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:2"/>
+  <line x1="590" y1="330" x2="657" y2="330" style="fill:none;stroke:var(--fig-teal);stroke-width:1.8"/>
+  <polygon points="664,330 657,326.5 657,333.5" style="fill:var(--fig-teal);stroke:var(--fig-teal);stroke-width:1"/>
+  <text x="666" y="320" text-anchor="start" class="pphys-2-ion-uptake-loading-b" style="fill:var(--fig-teal)">붕산</text>
+  <text x="610" y="308" text-anchor="end" class="pphys-2-ion-uptake-loading-s">BOR1</text>
+  <ellipse cx="630" cy="410" rx="11" ry="16" style="fill:var(--fig-soft-teal);stroke:var(--fig-red);stroke-width:2"/>
+  <line x1="664" y1="410" x2="597" y2="410" style="fill:none;stroke:var(--fig-red);stroke-width:1.8"/>
+  <polygon points="590,410 597,413.5 597,406.5" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1"/>
+  <text x="666" y="432" text-anchor="start" class="pphys-2-ion-uptake-loading-b" style="fill:var(--fig-red)">Na⁺</text>
+  <text x="610" y="440" text-anchor="end" class="pphys-2-ion-uptake-loading-s">HKT1(되거둠)</text>
+</svg>

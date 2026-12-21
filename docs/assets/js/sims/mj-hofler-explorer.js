@@ -131,7 +131,7 @@ Sims.register('mj-hofler-explorer', {
     }
     function cellPic(T, r) {
       var cx = r.x + r.w / 2, cy = r.y + r.h / 2 + 6;
-      var base = Math.min(r.w * 0.36, r.h * 0.42);
+      var base = Math.min(r.w * 0.34, r.h * 0.34);
       var amp = 4;  // 부피 변화 과장 배율(선 길이)
       var sw = 1 + amp * (Math.cbrt(Math.max(m.v, 1)) - 1);
       var wx = base * 1.15 * sw, wy = base * 0.85 * sw;
@@ -155,13 +155,14 @@ Sims.register('mj-hofler-explorer', {
       ctx.fillStyle = T.figInk; ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'center';
       ctx.fillText('세포 모식(크기 변화 과장)', cx, r.y + 15);
       ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody;
-      ctx.fillText(m.v >= 1 ? (m.pp > 0.02 ? '빨간 화살표: 팽압' : '팽압 거의 0') : '원형질체가 벽에서 떨어짐', cx, r.y + r.h - 4);
+      ctx.fillText(m.v >= 1 ? (m.pp > 0.02 ? '빨간 화살표: 팽압' : '팽압 거의 0') : '원형질체가 벽에서 떨어짐', cx, r.y + r.h - 12);
     }
     function recPlot(T, r) {
       var a = axes(T, r, 0, 50, 0, 40, [0, 10, 20, 30, 40, 50], [0, 10, 20, 30, 40], 'ε (MPa)', '잃는 물 (%) — 기록', function (v) { return String(v); }, function (v) { return String(v); });
       if (!rec.length) {
         ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'center';
-        ctx.fillText('‘기록’을 누르면 점이 쌓인다', (a.L + a.R) / 2, (a.Tp + a.B) / 2);
+        ctx.fillText('‘기록’을 누르면', (a.L + a.R) / 2, (a.Tp + a.B) / 2 - 7);
+        ctx.fillText('점이 쌓인다', (a.L + a.R) / 2, (a.Tp + a.B) / 2 + 9);
       }
       rec.forEach(function (p) {
         ctx.fillStyle = T.figViolet; ctx.strokeStyle = T.paper; ctx.lineWidth = 1.2;

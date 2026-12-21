@@ -36,16 +36,17 @@
   <line x1="118.3" y1="50" x2="118.3" y2="54.6" style="fill:none;stroke:var(--fig-blue);stroke-width:2.8"/>
   <text x="124.3" y="64" text-anchor="start" class="pphys-1-pv-curve-s">↑ RWC → 1 에서 끝없이 커짐</text>
   <circle cx="90" cy="286.2" r="5" style="fill:var(--fig-red);stroke:var(--fig-paper);stroke-width:1.3"/>
-  <text x="100" y="308.2" text-anchor="start" class="pphys-1-pv-curve-m">세로 절편 = 1/<tspan style="font-style:italic">π</tspan><tspan dy="4" style="font-size:10px">100</tspan></text>
+  <text x="100" y="330.2" text-anchor="start" class="pphys-1-pv-curve-m">세로 절편 = 1/<tspan style="font-style:italic">π</tspan><tspan dy="4" style="font-size:10px">100</tspan></text>
+  <line x1="93" y1="290.2" x2="104" y2="316.2" style="fill:none;stroke:var(--fig-muted);stroke-width:1"/>
   <circle cx="547" cy="360" r="5" style="fill:var(--fig-red);stroke:var(--fig-paper);stroke-width:1.3"/>
   <line x1="547" y1="360" x2="547" y2="365" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
   <text x="547" y="381" text-anchor="middle" class="pphys-1-pv-curve-b" style="font-style:italic;fill:var(--fig-red)">a</text>
   <text x="541.5" y="303.2" text-anchor="middle" class="pphys-1-pv-curve-m">가로 절편 = a</text>
   <text x="541.5" y="321.2" text-anchor="middle" class="pphys-1-pv-curve-s">(아포플라스트 물 분율)</text>
   <circle cx="216.5" cy="295.8" r="6" style="fill:var(--fig-amber);stroke:var(--fig-paper);stroke-width:1.5"/>
-  <line x1="266.5" y1="225.8" x2="227.1" y2="281.3" style="fill:none;stroke:var(--fig-amber);stroke-width:1.8"/>
-  <polygon points="222.5,287.8 230.4,283.6 223.8,279" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
-  <text x="268.5" y="219.8" text-anchor="start" class="pphys-1-pv-curve-b" style="fill:var(--fig-amber)">팽압 상실점</text>
+  <line x1="276.5" y1="341.8" x2="228.9" y2="306.6" style="fill:none;stroke:var(--fig-amber);stroke-width:1.8"/>
+  <polygon points="222.5,301.8 226.5,309.8 231.3,303.4" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
+  <text x="278.5" y="353.8" text-anchor="start" class="pphys-1-pv-curve-b" style="fill:var(--fig-amber)">팽압 상실점</text>
   <line x1="142.2" y1="197.1" x2="142.2" y2="290.2" style="fill:none;stroke:var(--fig-violet);stroke-width:1.4"/>
   <text x="150.2" y="199.8" text-anchor="start" class="pphys-1-pv-curve-s" style="fill:var(--fig-violet)">곡선과 연장선 사이:</text>
   <text x="150.2" y="217.8" text-anchor="start" class="pphys-1-pv-curve-s" style="fill:var(--fig-violet)">팽압 = <tspan style="font-style:italic">π</tspan> − <tspan style="font-style:italic">P</tspan><tspan dy="4" style="font-size:10px">b</tspan><tspan dy="-4"> 를 주는 구간</tspan></text>

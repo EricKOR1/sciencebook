@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" role="img" aria-labelledby="t-pphys-3-gas-exchange-system d-pphys-3-gas-exchange-system">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" role="img" aria-labelledby="t-pphys-3-gas-exchange-system d-pphys-3-gas-exchange-system">
   <title id="t-pphys-3-gas-exchange-system">그림 식물생리학 3-9 열린 계 기체 교환 장치의 개략도</title>
   <desc id="d-pphys-3-gas-exchange-system">공기 공급(CO₂ 주입기, 가습·제습 장치)에서 나온 공기가 유량계(uᵢₙ)와 기준 기체 분석기(cᵢₙ, wᵢₙ)를 지나 잎 방으로 들어간다. 잎 방은 투명 창 위에 LED 광원과 형광 측정 머리가 있고, 안에는 선풍기와 잎 온도 열전대가 있으며 잎 넓이 s 만큼이 물려 있다. 잎은 CO₂ 를 A·s 만큼 흡수하고 물을 E·s 만큼 내놓는다. 나가는 공기는 시료 기체 분석기(cₒᵤₜ, wₒᵤₜ)를 거쳐 배출된다.</desc>
   <style>.pphys-3-gas-exchange-system-t{font-size:15px;fill:var(--fig-ink)} .pphys-3-gas-exchange-system-s{font-size:14px;fill:var(--fig-muted)} .pphys-3-gas-exchange-system-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .pphys-3-gas-exchange-system-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .pphys-3-gas-exchange-system-m{font-size:14px;fill:var(--fig-ink)}</style>
@@ -15,41 +15,42 @@
   <polygon points="234,75 226,71 226,79" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
   <line x1="386" y1="75" x2="426" y2="75" style="fill:none;stroke:var(--fig-ink);stroke-width:2"/>
   <polygon points="434,75 426,71 426,79" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
-  <path d="M 536 110 L 536 150 L 200 150 L 200 280 L 248 280" style="fill:none;stroke:var(--fig-ink);stroke-width:2"/>
-  <line x1="200" y1="280" x2="240" y2="280" style="fill:none;stroke:var(--fig-ink);stroke-width:2"/>
-  <polygon points="248,280 240,276 240,284" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
-  <rect x="290" y="190" width="140" height="34" rx="6" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.6"/>
-  <text x="360" y="212" text-anchor="middle" class="pphys-3-gas-exchange-system-s">LED 광원 · 형광 측정 머리</text>
-  <line x1="320" y1="226" x2="320" y2="255" style="fill:none;stroke:var(--fig-amber);stroke-width:1.6"/>
-  <polygon points="320,262 323.5,255 316.5,255" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
-  <line x1="360" y1="226" x2="360" y2="255" style="fill:none;stroke:var(--fig-amber);stroke-width:1.6"/>
-  <polygon points="360,262 363.5,255 356.5,255" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
-  <line x1="400" y1="226" x2="400" y2="255" style="fill:none;stroke:var(--fig-amber);stroke-width:1.6"/>
-  <polygon points="400,262 403.5,255 396.5,255" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
-  <rect x="250" y="240" width="220" height="120" rx="10" style="fill:var(--fig-soft-blue);stroke:var(--fig-ink);stroke-width:2;fill-opacity:0.35"/>
-  <path d="M 220 298.0 Q 360.0 282.0 500 298.0 Q 360.0 314.0 220 298.0 Z" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.8"/>
-  <circle cx="284" cy="276" r="16" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.2"/>
-  <ellipse cx="291" cy="276" rx="8" ry="3.5" transform="rotate(0 291 276)" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:0.5"/>
-  <ellipse cx="280.5" cy="282.1" rx="8" ry="3.5" transform="rotate(120 280.5 282.1)" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:0.5"/>
-  <ellipse cx="280.5" cy="269.9" rx="8" ry="3.5" transform="rotate(240 280.5 269.9)" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:0.5"/>
-  <text x="308" y="281" text-anchor="start" class="pphys-3-gas-exchange-system-s">선풍기</text>
-  <line x1="420" y1="360" x2="420" y2="306" style="fill:none;stroke:var(--fig-red);stroke-width:1.6"/>
-  <circle cx="420" cy="306" r="3" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1.5"/>
-  <text x="360" y="386" text-anchor="middle" class="pphys-3-gas-exchange-system-b">잎 방 (투명 창)</text>
-  <text x="420" y="406" text-anchor="middle" class="pphys-3-gas-exchange-system-s" style="fill:var(--fig-red)">잎 온도 열전대</text>
-  <text x="216" y="332" text-anchor="middle" class="pphys-3-gas-exchange-system-s">잎 넓이 <tspan style="font-style:italic">s</tspan></text>
-  <line x1="390" y1="268" x2="390" y2="282" style="fill:none;stroke:var(--fig-green);stroke-width:2.2"/>
-  <polygon points="390,290 394,282 386,282" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
-  <text x="396" y="276" text-anchor="start" class="pphys-3-gas-exchange-system-s" style="fill:var(--fig-green)">CO₂ 흡수 <tspan style="font-style:italic">A</tspan>·<tspan style="font-style:italic">s</tspan></text>
-  <line x1="340" y1="310" x2="340" y2="344" style="fill:none;stroke:var(--fig-blue);stroke-width:2.2"/>
-  <polygon points="340,352 344,344 336,344" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1"/>
-  <text x="334" y="346" text-anchor="end" class="pphys-3-gas-exchange-system-s" style="fill:var(--fig-blue)">물 <tspan style="font-style:italic">E</tspan>·<tspan style="font-style:italic">s</tspan></text>
-  <line x1="472" y1="280" x2="522" y2="280" style="fill:none;stroke:var(--fig-ink);stroke-width:2"/>
-  <polygon points="530,280 522,276 522,284" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
-  <rect x="532" y="245" width="176" height="70" rx="8" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.6"/>
-  <text x="620" y="276" text-anchor="middle" class="pphys-3-gas-exchange-system-m">시료 기체 분석기</text>
-  <text x="620" y="297" text-anchor="middle" class="pphys-3-gas-exchange-system-s"><tspan style="font-style:italic">c</tspan><tspan dy="4" style="font-size:10px">out</tspan><tspan dy="-4">, </tspan><tspan style="font-style:italic">w</tspan><tspan dy="4" style="font-size:10px">out</tspan></text>
-  <line x1="620" y1="315" x2="620" y2="362" style="fill:none;stroke:var(--fig-ink);stroke-width:2"/>
-  <polygon points="620,370 624,362 616,362" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
-  <text x="620" y="390" text-anchor="middle" class="pphys-3-gas-exchange-system-m">배출</text>
+  <path d="M 536 110 L 536 140 L 196 140 L 196 270 L 200 270" style="fill:none;stroke:var(--fig-ink);stroke-width:2"/>
+  <line x1="196" y1="270" x2="230" y2="270" style="fill:none;stroke:var(--fig-ink);stroke-width:2"/>
+  <polygon points="238,270 230,266 230,274" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <rect x="260" y="180" width="200" height="34" rx="6" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.6"/>
+  <text x="360" y="202" text-anchor="middle" class="pphys-3-gas-exchange-system-s">LED 광원 · 형광 측정 머리</text>
+  <line x1="290" y1="216" x2="290" y2="235" style="fill:none;stroke:var(--fig-amber);stroke-width:1.6"/>
+  <polygon points="290,242 293.5,235 286.5,235" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
+  <line x1="330" y1="216" x2="330" y2="235" style="fill:none;stroke:var(--fig-amber);stroke-width:1.6"/>
+  <polygon points="330,242 333.5,235 326.5,235" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
+  <line x1="370" y1="216" x2="370" y2="235" style="fill:none;stroke:var(--fig-amber);stroke-width:1.6"/>
+  <polygon points="370,242 373.5,235 366.5,235" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
+  <rect x="240" y="230" width="240" height="150" rx="10" style="fill:var(--fig-soft-blue);stroke:var(--fig-ink);stroke-width:2;fill-opacity:0.35"/>
+  <path d="M 210 303.0 Q 360.0 287.0 510 303.0 Q 360.0 319.0 210 303.0 Z" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.8"/>
+  <circle cx="270" cy="352" r="15" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.2"/>
+  <ellipse cx="277" cy="352" rx="8" ry="3.5" transform="rotate(0 277 352)" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:0.5"/>
+  <ellipse cx="266.5" cy="358.1" rx="8" ry="3.5" transform="rotate(120 266.5 358.1)" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:0.5"/>
+  <ellipse cx="266.5" cy="345.9" rx="8" ry="3.5" transform="rotate(240 266.5 345.9)" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:0.5"/>
+  <text x="292" y="357" text-anchor="start" class="pphys-3-gas-exchange-system-s">선풍기</text>
+  <line x1="458" y1="380" x2="458" y2="311" style="fill:none;stroke:var(--fig-red);stroke-width:1.6"/>
+  <circle cx="458" cy="311" r="3" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1.5"/>
+  <text x="360" y="406" text-anchor="middle" class="pphys-3-gas-exchange-system-b">잎 방 (투명 창)</text>
+  <text x="458" y="428" text-anchor="middle" class="pphys-3-gas-exchange-system-s" style="fill:var(--fig-red)">잎 온도 열전대</text>
+  <text x="174" y="339" text-anchor="middle" class="pphys-3-gas-exchange-system-s">잎 넓이 <tspan style="font-style:italic">s</tspan></text>
+  <line x1="406" y1="252" x2="406" y2="287" style="fill:none;stroke:var(--fig-green);stroke-width:2.2"/>
+  <polygon points="406,295 410,287 402,287" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
+  <text x="400" y="268" text-anchor="end" class="pphys-3-gas-exchange-system-s" style="fill:var(--fig-green)">CO₂ 흡수 <tspan style="font-style:italic">A</tspan>·<tspan style="font-style:italic">s</tspan></text>
+  <line x1="360" y1="315" x2="360" y2="362" style="fill:none;stroke:var(--fig-blue);stroke-width:2.2"/>
+  <polygon points="360,370 364,362 356,362" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <text x="368" y="364" text-anchor="start" class="pphys-3-gas-exchange-system-s" style="fill:var(--fig-blue)">물 <tspan style="font-style:italic">E</tspan>·<tspan style="font-style:italic">s</tspan></text>
+  <line x1="512" y1="270" x2="522" y2="270" style="fill:none;stroke:var(--fig-ink);stroke-width:2"/>
+  <polygon points="530,270 522,266 522,274" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <line x1="480" y1="270" x2="512" y2="270" style="fill:none;stroke:var(--fig-ink);stroke-width:2"/>
+  <rect x="532" y="235" width="176" height="70" rx="8" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.6"/>
+  <text x="620" y="266" text-anchor="middle" class="pphys-3-gas-exchange-system-m">시료 기체 분석기</text>
+  <text x="620" y="287" text-anchor="middle" class="pphys-3-gas-exchange-system-s"><tspan style="font-style:italic">c</tspan><tspan dy="4" style="font-size:10px">out</tspan><tspan dy="-4">, </tspan><tspan style="font-style:italic">w</tspan><tspan dy="4" style="font-size:10px">out</tspan></text>
+  <line x1="620" y1="305" x2="620" y2="352" style="fill:none;stroke:var(--fig-ink);stroke-width:2"/>
+  <polygon points="620,360 624,352 616,352" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="620" y="380" text-anchor="middle" class="pphys-3-gas-exchange-system-m">배출</text>
 </svg>

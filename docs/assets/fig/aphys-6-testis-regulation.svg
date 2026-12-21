@@ -16,18 +16,19 @@
 <rect x="30" y="206" width="150" height="50" rx="5" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.4"/>
 <text x="105" y="228.5" text-anchor="middle" style="fill:var(--fig-ink);font-size:12.5px">라이디히 세포</text>
 <text x="105" y="242.5" text-anchor="middle" style="fill:var(--fig-muted);font-size:11px">테스토스테론 생산</text>
-<path d="M182 160 L289.93 129.7" style="stroke:var(--fig-teal);stroke-width:2.2;fill:none;stroke-linecap:round"/>
-<path d="M296 128 L285.96 136.27 L283.12 126.16Z" style="fill:var(--fig-teal);stroke:none;stroke-width:1"/>
-<text x="206" y="146" text-anchor="start" style="fill:var(--fig-teal);font-size:11.5px;font-weight:600">FSH</text>
+<path d="M182 160 L343.74 142.67" style="stroke:var(--fig-teal);stroke-width:2.2;fill:none;stroke-linecap:round"/>
+<path d="M350 142 L338.73 148.49 L337.61 138.05Z" style="fill:var(--fig-teal);stroke:none;stroke-width:1"/>
+<text x="206" y="150" text-anchor="start" style="fill:var(--fig-teal);font-size:11.5px;font-weight:600">FSH</text>
 <path d="M18 230 L18 68 L28 68" style="fill:none;stroke:var(--fig-amber);stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round"/>
 <path d="M24 68 L28 68" style="stroke:var(--fig-amber);stroke-width:1.8;fill:none;stroke-linecap:round"/>
 <path d="M28 74 L28 62" style="stroke:var(--fig-amber);stroke-width:2.4;fill:none;stroke-linecap:round"/>
 <path d="M18 150 L28 150" style="fill:none;stroke:var(--fig-amber);stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round"/>
 <path d="M24 150 L28 150" style="stroke:var(--fig-amber);stroke-width:1.8;fill:none;stroke-linecap:round"/>
 <path d="M28 156 L28 144" style="stroke:var(--fig-amber);stroke-width:2.4;fill:none;stroke-linecap:round"/>
-<path d="M300 270 L200 270 L200 164 L182 164" style="fill:none;stroke:var(--fig-green);stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round"/>
-<path d="M188 164 L182 164" style="stroke:var(--fig-green);stroke-width:1.8;fill:none;stroke-linecap:round"/>
-<path d="M182 158 L182 170" style="stroke:var(--fig-green);stroke-width:2.4;fill:none;stroke-linecap:round"/>
+<path d="M384 254 L200 276 L200 170 L182 170" style="fill:none;stroke:var(--fig-green);stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round"/>
+<path d="M188 170 L182 170" style="stroke:var(--fig-green);stroke-width:1.8;fill:none;stroke-linecap:round"/>
+<path d="M182 164 L182 176" style="stroke:var(--fig-green);stroke-width:2.4;fill:none;stroke-linecap:round"/>
+<text x="254" y="252" text-anchor="start" style="fill:var(--fig-green);font-size:10.5px">인히빈</text>
 <text x="30" y="290" text-anchor="start" style="fill:var(--fig-amber);font-size:10.8px">테스토스테론: 시상하부·전엽을 함께 억제</text>
 <text x="30" y="310" text-anchor="start" style="fill:var(--fig-green);font-size:10.8px">인히빈: 전엽의 FSH 만 선택적으로 억제</text>
 <text x="30" y="330" text-anchor="start" style="fill:var(--fig-muted);font-size:10.3px">(막대 끝 화살표 = 억제)</text>
@@ -39,38 +40,46 @@
 <circle cx="375.93" cy="220" r="12" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.4"/>
 <circle cx="556.07" cy="220" r="12" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.4"/>
 <circle cx="456.94" cy="64.4" r="12" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.4"/>
-<circle cx="534.88" cy="135.88" r="9" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.2"/>
-<circle cx="520.38" cy="142.64" r="7.5" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.2"/>
-<circle cx="509.5" cy="147.71" r="6" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
-<circle cx="485.67" cy="94.59" r="9" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.2"/>
-<circle cx="481.53" cy="110.04" r="7.5" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.2"/>
-<circle cx="478.42" cy="121.64" r="6" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
-<circle cx="422.41" cy="105.74" r="9" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.2"/>
-<circle cx="431.59" cy="118.85" r="7.5" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.2"/>
-<circle cx="438.47" cy="128.68" r="6" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
-<circle cx="390.29" cy="161.38" r="9" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.2"/>
-<circle cx="406.23" cy="162.77" r="7.5" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.2"/>
-<circle cx="418.18" cy="163.82" r="6" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
-<circle cx="433.88" cy="236.88" r="9" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.2"/>
-<circle cx="440.64" cy="222.38" r="7.5" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.2"/>
-<circle cx="445.71" cy="211.5" r="6" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
-<circle cx="504" cy="233.82" r="9" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.2"/>
-<circle cx="496" cy="219.96" r="7.5" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.2"/>
-<circle cx="490" cy="209.57" r="6" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
-<path d="M378 168 A88 88 0 0 1 554 168" style="fill:none;stroke:var(--fig-red);stroke-width:2.2;stroke-linecap:round;stroke-dasharray:8 5"/>
-<path d="M536 114 L588 84" style="stroke:var(--fig-teal);stroke-width:1;fill:none;stroke-linecap:round"/>
+<circle cx="536.69" cy="135.04" r="9" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.2"/>
+<circle cx="518.57" cy="143.49" r="7.5" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.2"/>
+<circle cx="504.06" cy="150.25" r="6" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
+<circle cx="486.19" cy="92.66" r="9" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.2"/>
+<circle cx="481.01" cy="111.98" r="7.5" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.2"/>
+<circle cx="476.87" cy="127.43" r="6" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
+<circle cx="421.26" cy="104.11" r="9" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.2"/>
+<circle cx="432.73" cy="120.49" r="7.5" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.2"/>
+<circle cx="441.91" cy="133.6" r="6" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
+<circle cx="388.3" cy="161.2" r="9" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.2"/>
+<circle cx="408.22" cy="162.94" r="7.5" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.2"/>
+<circle cx="424.16" cy="164.34" r="6" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
+<circle cx="433.04" cy="238.69" r="9" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.2"/>
+<circle cx="441.49" cy="220.57" r="7.5" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.2"/>
+<circle cx="448.25" cy="206.06" r="6" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
+<circle cx="505" cy="235.55" r="9" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.2"/>
+<circle cx="495" cy="218.23" r="7.5" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.2"/>
+<circle cx="487" cy="204.37" r="6" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
+<circle cx="516.78" cy="107.48" r="7" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.2"/>
+<circle cx="452.28" cy="90.2" r="7" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.2"/>
+<circle cx="397.58" cy="128.5" r="7" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.2"/>
+<circle cx="397.58" cy="207.5" r="7" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.2"/>
+<circle cx="468.76" cy="246.95" r="7" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.2"/>
+<circle cx="537.6" cy="201.39" r="7" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.2"/>
+<path d="M396 168 A70 70 0 0 1 536 168" style="fill:none;stroke:var(--fig-red);stroke-width:2;stroke-linecap:round;stroke-dasharray:8 5"/>
+<path d="M536 168 A70 70 0 0 1 396 168" style="fill:none;stroke:var(--fig-red);stroke-width:2;stroke-linecap:round;stroke-dasharray:8 5"/>
+<path d="M537 135 L588 84" style="stroke:var(--fig-teal);stroke-width:1;fill:none;stroke-linecap:round"/>
 <text x="594" y="80" text-anchor="start" style="fill:var(--fig-teal);font-size:10.8px;font-weight:600">세르톨리 세포</text>
 <text x="594" y="95" text-anchor="start" style="fill:var(--fig-muted);font-size:10px">(FSH 수용체 · 인히빈</text>
 <text x="594" y="109" text-anchor="start" style="fill:var(--fig-muted);font-size:10px">밀착 연접으로 장벽)</text>
 <path d="M556.07 220 L588 148" style="stroke:var(--fig-amber);stroke-width:1;fill:none;stroke-linecap:round"/>
 <text x="594" y="144" text-anchor="start" style="fill:var(--fig-amber);font-size:10.8px;font-weight:600">라이디히 세포</text>
 <text x="594" y="159" text-anchor="start" style="fill:var(--fig-muted);font-size:10px">(세정관 바깥 틈)</text>
-<path d="M516 204 L588 200" style="stroke:var(--fig-violet);stroke-width:1;fill:none;stroke-linecap:round"/>
+<path d="M495 218 L588 200" style="stroke:var(--fig-violet);stroke-width:1;fill:none;stroke-linecap:round"/>
 <text x="594" y="196" text-anchor="start" style="fill:var(--fig-violet);font-size:10.8px;font-weight:600">생식세포</text>
-<text x="594" y="211" text-anchor="start" style="fill:var(--fig-muted);font-size:10px">(바닥 → 안쪽:</text>
+<text x="594" y="211" text-anchor="start" style="fill:var(--fig-muted);font-size:10px">(기저 칸 → 관 속 칸:</text>
 <text x="594" y="225" text-anchor="start" style="fill:var(--fig-muted);font-size:10px">정원 세포 → 1차 정모세포</text>
 <text x="594" y="239" text-anchor="start" style="fill:var(--fig-muted);font-size:10px">→ 정자 세포 → 정자)</text>
-<text x="466" y="302" text-anchor="middle" style="fill:var(--fig-red);font-size:10.6px">붉은 점선 = 밀착 연접(혈액–정소 장벽)</text>
+<text x="466" y="302" text-anchor="middle" style="fill:var(--fig-red);font-size:10.6px">붉은 점선 = 세르톨리 세포 사이의 밀착 연접(혈액–정소 장벽)</text>
+<text x="466" y="318" text-anchor="middle" style="fill:var(--fig-muted);font-size:10.2px">정원 세포는 장벽 바깥(기저 칸), 그 뒤 단계는 안쪽 칸에서 자란다.</text>
 <rect x="340" y="328" width="366" height="50" rx="5" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.2"/>
 <text x="523" y="348" text-anchor="middle" style="fill:var(--fig-ink);font-size:11.3px;font-weight:600">세정관 안 테스토스테론 농도 = 혈장의 수십 배</text>
 <text x="523" y="366" text-anchor="middle" style="fill:var(--fig-muted);font-size:10.5px">정자 형성에는 이 국소 고농도가 필요하다</text>
