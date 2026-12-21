@@ -168,8 +168,8 @@ Sims.register('mj-vq-two-compartment-lung', {
         ctx.fillStyle = T.figInk; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'center';
         ctx.fillText('분압 평균 ' + pw.toFixed(0), A.sx(pw), A.B - 14);
       }
-      ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left';
-      ctx.fillText('a: 함량으로 섞은 동맥혈' + (res.Pao > 160 ? ' (' + res.Pao.toFixed(0) + ' mmHg, 축 밖)' : ''), A.L + 6, A.B - 32);
+      ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'right';
+      ctx.fillText('a: 함량으로 섞은 동맥혈' + (res.Pao > 160 ? ' (' + res.Pao.toFixed(0) + ' mmHg, 축 밖)' : ''), A.Rr - 4, A.B - 32);
     }
     function draw() {
       var T = api.tokens(); ctx.clearRect(0, 0, cv.w, cv.h);
