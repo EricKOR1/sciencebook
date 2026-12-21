@@ -4,7 +4,7 @@ Sims.register('mj-vq-two-compartment-lung', {
   caption: '폐포 환기량과 혈류(심박출량 5 L/min 고정)를 두 폐 단위에 나누고, 일부 혈류는 환기되지 않는 단락으로 보낸다. 각 단위의 폐포 기체는 그 단위의 V̇A/Q̇ 로 정해지며(⑨·⑩의 O₂·CO₂ 수지를 함께 푼 값), ' +
     '동맥혈은 두 단위와 단락의 혈액을 분압이 아니라 함량으로 섞어 얻는다. 왼쪽 O₂–CO₂ 도표의 곡선은 지금 조건의 환기–관류 선, 오른쪽은 산소 해리 곡선 위의 위치이다. ' +
     '‘100 % 산소’를 눌러 불균형에서는 동맥혈 Pa O₂ 가 크게 오르지만 단락에서는 거의 오르지 않는 것을 비교해 보자. 모형: 힐 식(P₅₀ 26.8 mmHg, n 2.7, 보어 효과 없음), O₂ 함량 1.34[Hb]S + 0.003P, ' +
-    'CO₂ 함량은 예제 13 의 직선에 홀데인 효과를 더한 48.0 + 0.30(P − 40) + 7.2(1 − S) mL/dL, 혼합 정맥혈은 P O₂ 40·P CO₂ 46 mmHg 로 고정(실제로는 동맥혈과 대사에 따라 바뀐다), 확산 평형을 가정했다. ' +
+    'CO₂ 함량은 예제 13 의 직선에 홀데인 효과를 더한 48.0 + 0.30(P − 40) + 7.2(1 − S) mL/dL, 혼합 정맥혈은 P O₂ 40·P CO₂ 46 mmHg 로 고정(실제로는 동맥혈과 대사에 따라 바뀐다. 이 가정이 크게 어긋나지 않도록 대기압은 해발 약 4500 m 인 430 mmHg 까지만 낮춘다), 확산 평형을 가정했다. ' +
     '정맥혈 혼합(단락 식)은 이상적 폐포 기체 방정식으로 구한 C c′ 로 계산한 겉보기 단락 비율이다.',
   init: function (api) {
     var QT = 5.0;
@@ -29,7 +29,7 @@ Sims.register('mj-vq-two-compartment-lung', {
     var g2 = api.group();
     var sF = api.slider({ parent: g2, id: 'mj-vq-two-compartment-lung-fio2', label: '흡입 산소 분율 FIO₂', min: 0.21, max: 1, step: 0.01, value: st.fi,
       format: function (v) { return v.toFixed(2); }, onInput: function (v) { st.fi = v; syncO2(); update(); } });
-    var sB = api.slider({ parent: g2, id: 'mj-vq-two-compartment-lung-pb', label: '대기압 (mmHg)', min: 253, max: 760, step: 1, value: st.pb,
+    var sB = api.slider({ parent: g2, id: 'mj-vq-two-compartment-lung-pb', label: '대기압 (mmHg)', min: 430, max: 760, step: 1, value: st.pb,
       format: function (v) { return v.toFixed(0) + ' (' + (v * 0.1333).toFixed(1) + ' kPa)'; }, onInput: function (v) { st.pb = v; update(); } });
     var g3 = api.group();
     var sH = api.slider({ parent: g3, id: 'mj-vq-two-compartment-lung-hb', label: '헤모글로빈 (g/dL)', min: 8, max: 20, step: 0.5, value: st.hb,
@@ -77,8 +77,7 @@ Sims.register('mj-vq-two-compartment-lung', {
       var CaC = CaCsum / QT;
       var Pao = pFromCO2(CaO), Sa = S(Pao);
       var Pac = 40 + (CaC - 48.0 - 7.2 * (1 - Sa)) / 0.30;
-      var VO2 = 10 * QT * (CaO - CvO) * -1;   // 몸이 쓰는 양 = 폐가 받는 양
-      VO2 = 10 * QT * (CaO - CvO);
+      var VO2 = 10 * QT * (CaO - CvO);   // 폐가 받는 산소 = 몸이 쓰는 양(정상 상태)
       var VCO2 = 10 * QT * (CvC - CaC);
       var F = st.fi, Rq = VO2 > 1e-6 ? VCO2 / VO2 : 0.8;
       var PIO = F * (st.pb - 47);
@@ -96,7 +95,7 @@ Sims.register('mj-vq-two-compartment-lung', {
       });
       rA.set('P O₂ ' + res.Pao.toFixed(0) + ', P CO₂ ' + res.Pac.toFixed(1) + ' mmHg, S ' + res.Sa.toFixed(3) + ', 함량 ' + res.CaO.toFixed(1) + ' mL/dL');
       rAa.set(Math.max(0, res.PAid - res.Pao).toFixed(0) + ' mmHg (이상적 P A O₂ ' + res.PAid.toFixed(0) + ')');
-      rVA.set((100 * res.adm).toFixed(0) + ' %' + (st.fi >= 0.999 ? ' — 100 % 산소에서는 단락 비율과 거의 같다' : ''));
+      rVA.set(!(res.PAid > PVO + 15) ? '— (이상적 폐포 P O₂ 가 너무 낮아 계산하지 않음)' : (100 * res.adm).toFixed(0) + ' %' + (st.fi >= 0.999 ? ' — 100 % 산소에서는 단락 비율과 거의 같다' : ''));
       draw();
     }
 
