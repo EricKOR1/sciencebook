@@ -149,7 +149,7 @@ Sims.register('mj-vq-two-compartment-lung', {
     function drawODC(T, R) {
       var A = axes(T, R, 160, 1, [0, 40, 80, 120, 160], [0, 0.25, 0.5, 0.75, 1], 'P O₂ (mmHg)', '포화도 S');
       ctx.font = '600 12px ' + T.fontBody; ctx.fillStyle = T.figInk; ctx.textAlign = 'left';
-      ctx.fillText('산소 해리 곡선 — 함량으로 섞기', R.x + 6, R.y + 16);
+      ctx.fillText('산소 해리 곡선 — 함량으로 섞기 (a: 섞은 동맥혈)', R.x + 6, R.y + 16);
       ctx.strokeStyle = T.figBlue; ctx.lineWidth = 2; ctx.beginPath();
       for (var p = 0; p <= 160; p += 1) { var X = A.sx(p), Y = A.sy(S(p)); if (p) ctx.lineTo(X, Y); else ctx.moveTo(X, Y); }
       ctx.stroke();
@@ -169,7 +169,7 @@ Sims.register('mj-vq-two-compartment-lung', {
         ctx.fillText('분압 평균 ' + pw.toFixed(0), A.sx(pw), A.B - 14);
       }
       ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'right';
-      ctx.fillText('a: 함량으로 섞은 동맥혈' + (res.Pao > 160 ? ' (' + res.Pao.toFixed(0) + ' mmHg, 축 밖)' : ''), A.Rr - 4, A.B - 32);
+      if (res.Pao > 160) ctx.fillText('a: ' + res.Pao.toFixed(0) + ' mmHg (축 밖)', A.Rr - 4, A.B - 32);
     }
     function draw() {
       var T = api.tokens(); ctx.clearRect(0, 0, cv.w, cv.h);

@@ -131,3 +131,6 @@
 - VR 끝: aphys-4(예제 15·문제 9 원뿔세포 값을 그림 곡선에 맞춰 다시 계산 — L 0.98·0.66, M 0.90·0.22; 망막 시뮬 답 숫자 감춤; cochlea-map 표시 8 kHz). 시작: W pphys-7
 - VR 끝: aphys-10(그림 3개 글자 겹침·desc 보충). 시작: W pphys-8
 - R 끝: pphys-1(1294줄, 예제 11 ε 환산 수정). 시작: V pphys-1
+- V 끝: aphys-8(그림 21·시뮬 mj-respiratory-exchange-modes, mj-vq-two-compartment-lung). 시작: VR aphys-8
+- R 끝: pphys-2(1271줄; 기체 교환 기호를 pphys-3 과 같은 대문자로 맞춤). 시작: V pphys-2
+- VR 끝: aphys-7(거북 심장 흐름·심실 AP 이름표·PV 시뮬 축, 예제 6 반올림 수정). R 끝: pphys-3(1357줄; 문제 17 교점 방향, 양자 수득률 수치 수정). 시작: V pphys-3
