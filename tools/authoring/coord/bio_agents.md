@@ -134,3 +134,4 @@
 - V 끝: aphys-8(그림 21·시뮬 mj-respiratory-exchange-modes, mj-vq-two-compartment-lung). 시작: VR aphys-8
 - R 끝: pphys-2(1271줄; 기체 교환 기호를 pphys-3 과 같은 대문자로 맞춤). 시작: V pphys-2
 - VR 끝: aphys-7(거북 심장 흐름·심실 AP 이름표·PV 시뮬 축, 예제 6 반올림 수정). R 끝: pphys-3(1357줄; 문제 17 교점 방향, 양자 수득률 수치 수정). 시작: V pphys-3
+- W 끝: pphys-5(1366줄). 시작: R pphys-5

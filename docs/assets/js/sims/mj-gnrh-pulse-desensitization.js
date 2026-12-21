@@ -166,8 +166,10 @@ Sims.register('mj-gnrh-pulse-desensitization', {
       ctx.fillStyle = T.figRed; ctx.fillText('활성 수용체 분율 R (0~1, 오른쪽 눈금)', A1.l + 6, A1.t + 27);
       ctx.fillStyle = T.figMuted; ctx.textAlign = 'right';
       ctx.fillText('평균 1 로 고정', A1.r - 4, A1.sy(HBAR) - 5);
-      ctx.fillStyle = T.figRed; ctx.font = '10.5px ' + T.fontMono;
-      [0, 0.5, 1].forEach(function (v) { ctx.fillText(v.toFixed(1), A1.r + 22, A1.b - v * (A1.b - A1.t) + 4); });
+      if (cv.w >= 560) {
+        ctx.fillStyle = T.figRed; ctx.font = '10.5px ' + T.fontMono;
+        [0, 0.5, 1].forEach(function (v) { ctx.fillText(v.toFixed(1), A1.r + 22, A1.b - v * (A1.b - A1.t) + 4); });
+      }
 
       /* (나) LH 분비율과 누적 */
       var lmax = Math.max(0.06, Math.ceil(res.lmax * 120) / 100);
