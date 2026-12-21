@@ -87,15 +87,16 @@ Sims.register('mj-pv-loop-guyton', {
     }
     function drawPV(T, r) {
       var L = r.x + 48, R = r.x + r.w - 10, Tp = r.y + 26, B = r.y + r.h - 44;
-      var S = frame(T, L, R, Tp, B, [0, 200], [0, 220], [0, 50, 100, 150, 200], [0, 50, 100, 150, 200], '좌심실 부피 (mL)', '좌심실 압력 (mmHg)');
-      var m = model(), i;
+      var m = model(), i, ym = Math.max(220, Math.ceil(1.25 * m.Pes / 50) * 50), yt = [];
+      for (i = 0; i <= ym - 20; i += 50) yt.push(i);
+      var S = frame(T, L, R, Tp, B, [0, 200], [0, ym], [0, 50, 100, 150, 200], yt, '좌심실 부피 (mL)', '좌심실 압력 (mmHg)');
       // EDPVR
       ctx.strokeStyle = T.figBlue; ctx.lineWidth = 1.4; ctx.setLineDash([6, 4]); ctx.beginPath();
       for (i = 0; i <= 100; i++) { var V = 2 * i, Y = S.sy(edpvr(V)); if (i) ctx.lineTo(S.sx(V), Y); else ctx.moveTo(S.sx(V), Y); }
       ctx.stroke(); ctx.setLineDash([]);
       // ESPVR
       ctx.strokeStyle = T.figViolet; ctx.lineWidth = 1.6; ctx.beginPath();
-      var Vm = Math.min(200, 220 / st.ees);
+      var Vm = Math.min(200, ym / st.ees);
       ctx.moveTo(S.sx(0), S.sy(0)); ctx.lineTo(S.sx(Vm), S.sy(st.ees * Vm)); ctx.stroke();
       // Ea 직선
       ctx.strokeStyle = T.figGreen; ctx.lineWidth = 1.3; ctx.setLineDash([3, 3]); ctx.beginPath();
@@ -115,14 +116,16 @@ Sims.register('mj-pv-loop-guyton', {
     }
     function drawGuyton(T, r) {
       var L = r.x + 48, R = r.x + r.w - 10, Tp = r.y + 26, B = r.y + r.h - 44;
-      var S = frame(T, L, R, Tp, B, [-4, 16], [0, 14], [-4, 0, 4, 8, 12, 16], [0, 4, 8, 12], '우심방 압력 (mmHg)', '흐름 (L/min)');
+      var gy = guyton(), ym = Math.max(14, Math.ceil((gy.CO + 1.5) / 4) * 4), yt = [];
+      for (var q = 0; q < ym; q += 4) yt.push(q);
+      var S = frame(T, L, R, Tp, B, [-4, 16], [0, ym], [-4, 0, 4, 8, 12, 16], yt, '우심방 압력 (mmHg)', '흐름 (L/min)');
       function curve(f, col, w) {
         ctx.strokeStyle = col; ctx.lineWidth = w; ctx.beginPath();
-        for (var i = 0; i <= 200; i++) { var P = -4 + 20 * i / 200, Y = S.sy(Math.min(f(P), 14)); if (i) ctx.lineTo(S.sx(P), Y); else ctx.moveTo(S.sx(P), Y); }
+        var on = false;   // 칸 위로 넘는 부분은 그리지 않는다(위 테두리에 눌린 가짜 고원 방지)
+        for (var i = 0; i <= 200; i++) { var P = -4 + 20 * i / 200, v = f(P), Y = S.sy(v); if (v > ym) { on = false; continue; } if (on) ctx.lineTo(S.sx(P), Y); else ctx.moveTo(S.sx(P), Y); on = true; }
         ctx.stroke();
       }
       curve(vr, T.figBlue, 2.2); curve(co, T.figRed, 2.2);
-      var gy = guyton();
       ctx.fillStyle = T.figInk; ctx.beginPath(); ctx.arc(S.sx(gy.P), S.sy(gy.CO), 5, 0, 7); ctx.fill();
       ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left'; ctx.fillStyle = T.figInk;
       ctx.fillText('(' + fm(gy.P, 2) + ', ' + gy.CO.toFixed(2) + ')', S.sx(gy.P) + 8, S.sy(gy.CO) + 16);

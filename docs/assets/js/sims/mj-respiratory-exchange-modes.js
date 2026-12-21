@@ -1,7 +1,7 @@
 /* 동물생리학 8 ⑤ 교환 방식 비교 실험대: 웅덩이(포유류 폐포)·교차류(조류 부기관지)·역류(아가미)·병류의 분압 곡선과 동맥혈·날숨 분압 */
 Sims.register('mj-respiratory-exchange-modes', {
   title: '교환 방식 비교 실험대 — 웅덩이, 교차류, 역류, 병류',
-  caption: '같은 매질(들어오는 분압 PI)과 같은 혈액(정맥 분압 Pv̄)으로 네 가지 배치를 비교한다. r 는 혈액과 매질의 용량 흐름 비(Q̇β혈액 / V̇β매질), N 은 혈액 기준 전달 단위 수(확산 능력 ÷ 혈액 용량 흐름)이다. ' +
+  caption: '같은 매질(들어오는 분압 PI)과 같은 혈액(정맥 분압 Pv̄)으로 네 가지 배치를 비교한다. r 는 혈액과 매질의 용량 흐름 비(혈액 흐름 × 혈액 용량 계수 ÷ 매질 흐름 × 매질 용량 계수), N 은 혈액 기준 전달 단위 수(확산 능력 ÷ 혈액 용량 흐름)이다. ' +
     '아래 그래프는 교환기를 따라간 매질(파랑)과 혈액(빨강)의 분압이고, 오른쪽 막대는 들숨·날숨·동맥혈·정맥혈 분압이다. 교차류에서는 각 모세 혈관이 그 자리 공기와 교환한 뒤 모두 섞여 동맥혈이 되므로 동맥혈이 날숨보다 높을 수 있다. ' +
     '‘완전 평형(N → ∞)’을 켜면 본문 ⑤의 식(교차류 (1 − e⁻ʳ)/r, 웅덩이 1/(1 + r), 역류 N/(1 + N) 의 극한)과 같아진다. 해리 곡선을 직선으로 둔(용량 계수 일정) 모형이며, 확산 한계·환기–관류 불균형·조수 환기의 주기는 넣지 않았다.',
   init: function (api) {
@@ -207,7 +207,10 @@ Sims.register('mj-respiratory-exchange-modes', {
       ctx.beginPath(); ctx.moveTo(L, sy(prof.Pa)); ctx.lineTo(Rr, sy(prof.Pa)); ctx.stroke(); ctx.setLineDash([]);
       ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left';
       var bl = { pool: '혈액(모세 혈관 속)', cross: '각 모세 혈관이 나갈 때의 혈액', counter: '혈액 (← 방향으로 흐름)', co: '혈액 (→ 방향)' }[st.mode];
-      ctx.fillStyle = T.figBlue; ctx.fillText(st.mode === 'pool' ? '폐포 = 날숨' : '매질', L + 6, Tp + 14);
+      var gl = st.mode === 'pool' ? '폐포 = 날숨' : '매질';
+      var lw = Math.max(ctx.measureText(gl).width, ctx.measureText(bl).width) + 8;
+      ctx.globalAlpha = 0.85; ctx.fillStyle = T.figPaper || T.paper; ctx.fillRect(L + 2, Tp + 2, lw, 31); ctx.globalAlpha = 1;
+      ctx.fillStyle = T.figBlue; ctx.fillText(gl, L + 6, Tp + 14);
       ctx.fillStyle = T.figRed; ctx.fillText(bl, L + 6, Tp + 28);
       ctx.textAlign = 'right'; ctx.fillText('동맥혈 Pa(섞인 값)', Rr - 4, sy(prof.Pa) - 4);
       ctx.fillStyle = T.figMuted; ctx.fillText('정맥혈 Pv̄', Rr - 4, sy(st.Pv) + 13);
