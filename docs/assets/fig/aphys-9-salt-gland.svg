@@ -9,43 +9,45 @@
   <circle cx="96" cy="118" r="3.5" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
   <text x="96" y="150" text-anchor="middle" class="aphys-9-salt-gland-s">눈</text>
   <ellipse cx="104" cy="92" rx="30" ry="11" transform="rotate(-12 104 92)" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.8"/>
-  <text x="150" y="70" text-anchor="start" class="aphys-9-salt-gland-b" style="fill:var(--fig-teal)">코샘(염류샘)</text>
+  <line x1="118" y1="100" x2="150" y2="214" style="fill:none;stroke:var(--fig-teal);stroke-width:1.2"/>
+  <text x="150" y="232" text-anchor="middle" class="aphys-9-salt-gland-b" style="fill:var(--fig-teal)">코샘(염류샘) — 눈 위</text>
   <path d="M 80,96 C 62,104 46,118 34,132" style="fill:none;stroke:var(--fig-teal);stroke-width:2.2"/>
-  <text x="30" y="170" text-anchor="middle" class="aphys-9-salt-gland-s" style="fill:var(--fig-teal)">콧구멍으로</text>
-  <text x="30" y="186" text-anchor="middle" class="aphys-9-salt-gland-s" style="fill:var(--fig-teal)">진한 소금물</text>
-  <text x="340" y="36" text-anchor="middle" class="aphys-9-salt-gland-b">샘의 한 소엽(확대)</text>
-  <circle cx="340" cy="150" r="78" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1.2"/>
-  <line x1="340" y1="64" x2="340" y2="236" style="fill:none;stroke:var(--fig-teal);stroke-width:5"/>
-  <text x="340" y="254" text-anchor="middle" class="aphys-9-salt-gland-s" style="fill:var(--fig-teal)">중심관 → 콧구멍</text>
-  <line x1="336" y1="98" x2="266" y2="98" style="fill:none;stroke:var(--fig-teal);stroke-width:2.2"/>
-  <line x1="344" y1="98" x2="414" y2="98" style="fill:none;stroke:var(--fig-teal);stroke-width:2.2"/>
-  <line x1="336" y1="124" x2="266" y2="124" style="fill:none;stroke:var(--fig-teal);stroke-width:2.2"/>
-  <line x1="344" y1="124" x2="414" y2="124" style="fill:none;stroke:var(--fig-teal);stroke-width:2.2"/>
-  <line x1="336" y1="150" x2="266" y2="150" style="fill:none;stroke:var(--fig-teal);stroke-width:2.2"/>
-  <line x1="344" y1="150" x2="414" y2="150" style="fill:none;stroke:var(--fig-teal);stroke-width:2.2"/>
-  <line x1="336" y1="176" x2="266" y2="176" style="fill:none;stroke:var(--fig-teal);stroke-width:2.2"/>
-  <line x1="344" y1="176" x2="414" y2="176" style="fill:none;stroke:var(--fig-teal);stroke-width:2.2"/>
-  <line x1="336" y1="202" x2="266" y2="202" style="fill:none;stroke:var(--fig-teal);stroke-width:2.2"/>
-  <line x1="344" y1="202" x2="414" y2="202" style="fill:none;stroke:var(--fig-teal);stroke-width:2.2"/>
-  <line x1="398" y1="98" x2="365" y2="98" style="fill:none;stroke:var(--fig-teal);stroke-width:1.6"/>
-  <polygon points="358,98 365,101.5 365,94.5" style="fill:var(--fig-teal);stroke:var(--fig-teal);stroke-width:1"/>
-  <line x1="282" y1="202" x2="315" y2="202" style="fill:none;stroke:var(--fig-teal);stroke-width:1.6"/>
-  <polygon points="322,202 315,198.5 315,205.5" style="fill:var(--fig-teal);stroke:var(--fig-teal);stroke-width:1"/>
-  <text x="424" y="80" text-anchor="start" class="aphys-9-salt-gland-s" style="fill:var(--fig-teal)">분비 세관</text>
-  <path d="M 272,72 C 320,110 320,190 272,228" style="fill:none;stroke:var(--fig-red);stroke-width:2.2"/>
-  <path d="M 408,72 C 360,110 360,190 408,228" style="fill:none;stroke:var(--fig-red);stroke-width:2.2"/>
-  <line x1="384" y1="216" x2="390.2" y2="220.1" style="fill:none;stroke:var(--fig-red);stroke-width:1.6"/>
-  <polygon points="396,224 392.1,217.2 388.2,223" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1"/>
-  <line x1="284" y1="76" x2="290.2" y2="80.1" style="fill:none;stroke:var(--fig-red);stroke-width:1.6"/>
-  <polygon points="296,84 292.1,77.2 288.2,83" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1"/>
-  <text x="424" y="226" text-anchor="start" class="aphys-9-salt-gland-s" style="fill:var(--fig-red)">모세 혈관</text>
-  <text x="424" y="242" text-anchor="start" class="aphys-9-salt-gland-s" style="fill:var(--fig-red)">(역류 배치)</text>
-  <text x="340" y="54" text-anchor="middle" class="aphys-9-salt-gland-s">분비액 Na⁺ 약 500~1000 mM  /  혈장 Na⁺ 약 150 mM</text>
+  <text x="8" y="172" text-anchor="start" class="aphys-9-salt-gland-s" style="fill:var(--fig-teal)">콧구멍으로</text>
+  <text x="8" y="190" text-anchor="start" class="aphys-9-salt-gland-s" style="fill:var(--fig-teal)">진한 소금물</text>
+  <text x="340" y="34" text-anchor="middle" class="aphys-9-salt-gland-b">샘의 한 소엽(확대)</text>
+  <circle cx="340" cy="160" r="78" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1.2"/>
+  <line x1="340" y1="74" x2="340" y2="246" style="fill:none;stroke:var(--fig-teal);stroke-width:5"/>
+  <text x="340" y="56" text-anchor="middle" class="aphys-9-salt-gland-s" style="fill:var(--fig-teal)">중심관 → 콧구멍</text>
+  <line x1="336" y1="108" x2="266" y2="108" style="fill:none;stroke:var(--fig-teal);stroke-width:2.2"/>
+  <line x1="344" y1="108" x2="414" y2="108" style="fill:none;stroke:var(--fig-teal);stroke-width:2.2"/>
+  <line x1="336" y1="134" x2="266" y2="134" style="fill:none;stroke:var(--fig-teal);stroke-width:2.2"/>
+  <line x1="344" y1="134" x2="414" y2="134" style="fill:none;stroke:var(--fig-teal);stroke-width:2.2"/>
+  <line x1="336" y1="160" x2="266" y2="160" style="fill:none;stroke:var(--fig-teal);stroke-width:2.2"/>
+  <line x1="344" y1="160" x2="414" y2="160" style="fill:none;stroke:var(--fig-teal);stroke-width:2.2"/>
+  <line x1="336" y1="186" x2="266" y2="186" style="fill:none;stroke:var(--fig-teal);stroke-width:2.2"/>
+  <line x1="344" y1="186" x2="414" y2="186" style="fill:none;stroke:var(--fig-teal);stroke-width:2.2"/>
+  <line x1="336" y1="212" x2="266" y2="212" style="fill:none;stroke:var(--fig-teal);stroke-width:2.2"/>
+  <line x1="344" y1="212" x2="414" y2="212" style="fill:none;stroke:var(--fig-teal);stroke-width:2.2"/>
+  <line x1="398" y1="108" x2="365" y2="108" style="fill:none;stroke:var(--fig-teal);stroke-width:1.6"/>
+  <polygon points="358,108 365,111.5 365,104.5" style="fill:var(--fig-teal);stroke:var(--fig-teal);stroke-width:1"/>
+  <line x1="282" y1="212" x2="315" y2="212" style="fill:none;stroke:var(--fig-teal);stroke-width:1.6"/>
+  <polygon points="322,212 315,208.5 315,215.5" style="fill:var(--fig-teal);stroke:var(--fig-teal);stroke-width:1"/>
+  <text x="422" y="88" text-anchor="start" class="aphys-9-salt-gland-s" style="fill:var(--fig-teal)">분비 세관</text>
+  <path d="M 272,82 C 320,120 320,200 272,238" style="fill:none;stroke:var(--fig-red);stroke-width:2.2"/>
+  <path d="M 408,82 C 360,120 360,200 408,238" style="fill:none;stroke:var(--fig-red);stroke-width:2.2"/>
+  <line x1="384" y1="226" x2="390.2" y2="230.1" style="fill:none;stroke:var(--fig-red);stroke-width:1.6"/>
+  <polygon points="396,234 392.1,227.2 388.2,233" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1"/>
+  <line x1="284" y1="86" x2="290.2" y2="90.1" style="fill:none;stroke:var(--fig-red);stroke-width:1.6"/>
+  <polygon points="296,94 292.1,87.2 288.2,93" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1"/>
+  <text x="424" y="236" text-anchor="start" class="aphys-9-salt-gland-s" style="fill:var(--fig-red)">모세 혈관</text>
+  <text x="424" y="252" text-anchor="start" class="aphys-9-salt-gland-s" style="fill:var(--fig-red)">(역류 배치)</text>
+  <text x="340" y="270" text-anchor="middle" class="aphys-9-salt-gland-s" style="fill:var(--fig-teal)">분비액 Na⁺ 약 500~1000 mM</text>
+  <text x="340" y="290" text-anchor="middle" class="aphys-9-salt-gland-s" style="fill:var(--fig-red)">혈장 Na⁺ 약 150 mM</text>
   <text x="566" y="36" text-anchor="middle" class="aphys-9-salt-gland-b">예제 2 — 바닷물 100 mL</text>
   <line x1="470" y1="300" x2="700" y2="300" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
   <rect x="488" y="200" width="48" height="100" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.8"/>
   <text x="512" y="192" text-anchor="middle" class="aphys-9-salt-gland-s" style="fill:var(--fig-blue)">100</text>
-  <text x="512" y="320" text-anchor="middle" class="aphys-9-salt-gland-s">마신</text>
+  <text x="512" y="320" text-anchor="middle" class="aphys-9-salt-gland-s">마신 물</text>
   <rect x="556" y="241.2" width="48" height="58.8" rx="0" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.8"/>
   <text x="580" y="233.2" text-anchor="middle" class="aphys-9-salt-gland-s" style="fill:var(--fig-teal)">59</text>
   <text x="580" y="320" text-anchor="middle" class="aphys-9-salt-gland-s">분비액</text>
