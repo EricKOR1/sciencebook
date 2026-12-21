@@ -1,7 +1,7 @@
-/* 생화학 10: 지방산 β 산화 수지 계산기 — 바퀴마다 사슬을 두 탄소씩 줄이며 FADH2·NADH·아세틸-CoA, 이성질화 효소·2,4-다이엔오일-CoA 환원 효소(NADPH), 퍼옥시좀 첫 산화(H2O2), 홀수 사슬의 프로피오닐-CoA 를 장부에 적는다 */
+/* 생화학 10: 지방산 β 산화 수지 계산기 — 바퀴마다 사슬을 두 탄소씩 줄이며 FADH2·NADH·아세틸-CoA, 이성질화 효소·2,4-다이엔오일-CoA 환원 효소(NADPH), 퍼옥시솜 첫 산화(H2O2), 홀수 사슬의 프로피오닐-CoA 를 장부에 적는다 */
 Sims.register('mj-beta-oxidation-ledger', {
   title: 'β 산화 ATP 장부 계산기',
-  caption: '탄소 수와 cis 이중 결합의 Δ 번호를 넣으면 β 산화를 한 바퀴씩 돌려 장부를 만든다. 홀수 자리 이중 결합은 Δ³ 에 이르렀을 때 엔오일-CoA 이성질화 효소가 고쳐 그 바퀴의 FADH₂ 가 생기지 않고(−1.5), 짝수 자리 이중 결합은 Δ⁴ 에 이르렀을 때 2,4-다이엔오일-CoA 환원 효소가 NADPH 1개를 쓴다(이 책의 관례대로 NADPH = NADH 와 같은 ATP 값, 기본 −2.5). 활성화는 ATP 2당량(−2), 아세틸-CoA 1개는 시트르산 회로에서 NADH 3 + FADH₂ 1 + GTP 1(기본 10 ATP). 홀수 사슬은 마지막에 프로피오닐-CoA 가 남아 석시닐-CoA 로 가는 데 ATP 1개를 쓰고, 석시닐-CoA → 옥살아세트산(GTP 1, FADH₂ 1, NADH 1)까지 세거나, 옥살아세트산 → PEP → 피루브산 → 아세틸-CoA → 완전 산화까지 셀 수 있다. 퍼옥시좀 단계를 켜면 C₂₂ 이상 사슬의 첫 바퀴 산화를 아실-CoA 산화 효소가 맡아 그 전자가 H₂O₂ 로 가므로 ATP 가 되지 않는다(나머지는 미토콘드리아와 같다고 가정). P/O 비는 2.5·1.5(이 책) 또는 옛 관례 3·2 로 바꿀 수 있다.',
+  caption: '탄소 수와 cis 이중 결합의 Δ 번호를 넣으면 β 산화를 한 바퀴씩 돌려 장부를 만든다. 홀수 자리 이중 결합은 Δ³ 에 이르렀을 때 엔오일-CoA 이성질화 효소가 고쳐 그 바퀴의 FADH₂ 가 생기지 않고(−1.5), 짝수 자리 이중 결합은 Δ⁴ 에 이르렀을 때 2,4-다이엔오일-CoA 환원 효소가 NADPH 1개를 쓴다(이 책의 관례대로 NADPH = NADH 와 같은 ATP 값, 기본 −2.5). 활성화는 ATP 2당량(−2), 아세틸-CoA 1개는 시트르산 회로에서 NADH 3 + FADH₂ 1 + GTP 1(기본 10 ATP). 홀수 사슬은 마지막에 프로피오닐-CoA 가 남아 석시닐-CoA 로 가는 데 ATP 1개를 쓰고, 석시닐-CoA → 옥살아세트산(GTP 1, FADH₂ 1, NADH 1)까지 세거나, 옥살아세트산 → PEP → 피루브산 → 아세틸-CoA → 완전 산화까지 셀 수 있다. 퍼옥시솜 단계를 켜면 C₂₂ 이상 사슬의 첫 바퀴 산화를 아실-CoA 산화 효소가 맡아 그 전자가 H₂O₂ 로 가므로 ATP 가 되지 않는다(나머지는 미토콘드리아와 같다고 가정). P/O 비는 2.5·1.5(이 책) 또는 옛 관례 3·2 로 바꿀 수 있다.',
   init: function (api) {
     var PRE = [
       ['팔미트산 16:0', 16, []], ['스테아르산 18:0', 18, []], ['올레산 18:1', 18, [9]], ['리놀레산 18:2', 18, [9, 12]],
@@ -27,7 +27,7 @@ Sims.register('mj-beta-oxidation-ledger', {
     inp.addEventListener('input', function () { st.d = parse(inp.value); mark(); draw(); });
     var gO = api.group();
     var bPO = api.button('P/O 2.5 · 1.5', function (b) { st.po = 1 - st.po; b.textContent = st.po ? 'P/O 3 · 2 (옛 관례)' : 'P/O 2.5 · 1.5'; b.setAttribute('aria-pressed', String(!!st.po)); draw(); }, { toggle: true, pressed: false, parent: gO });
-    var bPx = api.button('퍼옥시좀 첫 산화 (C₂₂ 이상)', function (b) { st.perox = !st.perox; b.setAttribute('aria-pressed', String(st.perox)); draw(); }, { toggle: true, pressed: false, parent: gO });
+    var bPx = api.button('퍼옥시솜 첫 산화 (C₂₂ 이상)', function (b) { st.perox = !st.perox; b.setAttribute('aria-pressed', String(st.perox)); draw(); }, { toggle: true, pressed: false, parent: gO });
     var bFull = api.button('홀수 사슬: 옥살아세트산까지', function (b) { st.full = !st.full; b.textContent = st.full ? '홀수 사슬: 완전 산화' : '홀수 사슬: 옥살아세트산까지'; b.setAttribute('aria-pressed', String(st.full)); draw(); }, { toggle: true, pressed: false, parent: gO });
 
     function parse(s) {
@@ -59,7 +59,7 @@ Sims.register('mj-beta-oxidation-ledger', {
         var i3 = pos.indexOf(3), i4 = pos.indexOf(4);
         if (i3 >= 0) { r.F = 0; r.note.push('이성질화 효소 (cis-Δ³ → trans-Δ²)'); nIso++; pos.splice(i3, 1); }
         else if (i4 >= 0) { r.P = 1; r.note.push('2,4-다이엔오일-CoA 환원 효소 (NADPH) + 이성질화 효소'); nRed++; pos.splice(i4, 1); }
-        if (st.perox && st.n >= 22 && cyc === 1 && r.F) { r.F = 0; r.px = 1; nPx++; r.note.push('퍼옥시좀 아실-CoA 산화 효소 → H₂O₂'); }
+        if (st.perox && st.n >= 22 && cyc === 1 && r.F) { r.F = 0; r.px = 1; nPx++; r.note.push('퍼옥시솜 아실-CoA 산화 효소 → H₂O₂'); }
         var last = (L === 4) || (L === 5);
         if (L === 4) { r.ac = 2; r.to = 0; r.note.push('마지막 바퀴: 아세틸-CoA 2개'); }
         if (L === 5) { r.ac = 1; r.to = 3; r.prop = 1; r.note.push('마지막 바퀴: 아세틸-CoA + 프로피오닐-CoA'); }
@@ -127,12 +127,12 @@ Sims.register('mj-beta-oxidation-ledger', {
       ctx.font = '11px ' + T.fontBody; ctx.fillStyle = T.figMuted; ctx.textAlign = 'center';
       ctx.fillText('바퀴', (L + Rr) / 2, B + 30);
       var lx = L + 6, ly = Tp + 8;
-      [[T.figBlue, '보통 바퀴'], [T.figAmber, '이중 결합 처리·퍼옥시좀'], [T.figViolet, '프로피오닐-CoA']].forEach(function (e, k) {
+      [[T.figBlue, '보통 바퀴'], [T.figAmber, '이중 결합 처리·퍼옥시솜'], [T.figViolet, '프로피오닐-CoA']].forEach(function (e, k) {
         ctx.fillStyle = e[0]; ctx.fillRect(lx, ly + k * 16, 10, 10); ctx.fillStyle = T.figInk; ctx.textAlign = 'left'; ctx.fillText(e[1], lx + 14, ly + 9 + k * 16);
       });
       var lab = 'C' + st.n + (R.d.length ? ':' + R.d.length + ' Δ' + R.d.join(',') : ':0');
       rT.set(lab + ' → ' + f(R.tot) + ' ATP' + (R.bad.length ? ' (무시: ' + R.bad.join('; ') + ')' : '') + (st.po ? ' [P/O 3·2]' : ''));
-      rC.set(f(R.tot / st.n) + ' · 홀수 자리 보정 ' + R.nIso + ' · 짝수 자리 보정(NADPH) ' + R.nRed + (R.nPx ? ' · 퍼옥시좀 H₂O₂ ' + R.nPx : ''));
+      rC.set(f(R.tot / st.n) + ' · 홀수 자리 보정 ' + R.nIso + ' · 짝수 자리 보정(NADPH) ' + R.nRed + (R.nPx ? ' · 퍼옥시솜 H₂O₂ ' + R.nPx : ''));
     }
     api.onResize(draw);
     setPreset(PRE[0]);

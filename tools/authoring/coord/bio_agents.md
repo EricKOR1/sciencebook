@@ -135,3 +135,5 @@
 - R 끝: pphys-2(1271줄; 기체 교환 기호를 pphys-3 과 같은 대문자로 맞춤). 시작: V pphys-2
 - VR 끝: aphys-7(거북 심장 흐름·심실 AP 이름표·PV 시뮬 축, 예제 6 반올림 수정). R 끝: pphys-3(1357줄; 문제 17 교점 방향, 양자 수득률 수치 수정). 시작: V pphys-3
 - W 끝: pphys-5(1366줄). 시작: R pphys-5
+- V 끝: aphys-6(그림 16·시뮬 mj-gnrh-pulse-desensitization — 탈감작 모형을 느린 감지기+문턱으로 바꿈). 시작: VR aphys-6
+- W 끝: pphys-4(1264줄). 퍼옥시좀 → 퍼옥시솜 책 전체 통일. 시작: R pphys-4, VR aphys-6
