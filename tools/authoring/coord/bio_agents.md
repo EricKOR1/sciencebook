@@ -124,3 +124,6 @@
 - V 끝: aphys-7(그림 17·시뮬 mj-cardiac-vector-ecg, mj-pv-loop-guyton). 시작: VR aphys-7
 - VR 끝: aphys-5(길이–장력 그림을 본문 필라멘트 길이에 맞춤, 접힌 칸 표식 줄 나눔; 그림 16 어긋남 0). 시작: W pphys-6
 - W 끝: pphys-1(1292줄). 시작: R pphys-1
+- W 끝: pphys-2(1270줄)·pphys-3(1353줄). 
+## 2026-12-20 한도 정지(16:10 UTC 초기화) → 12-21 07:51 UTC 재개
+- 재개(SendMessage): VR aphys-4·7·10, V aphys-6·8·9, R pphys-1, W pphys-4·5·6. 시작: R pphys-2, R pphys-3
