@@ -137,3 +137,4 @@
 - W 끝: pphys-5(1366줄). 시작: R pphys-5
 - V 끝: aphys-6(그림 16·시뮬 mj-gnrh-pulse-desensitization — 탈감작 모형을 느린 감지기+문턱으로 바꿈). 시작: VR aphys-6
 - W 끝: pphys-4(1264줄). 퍼옥시좀 → 퍼옥시솜 책 전체 통일. 시작: R pphys-4, VR aphys-6
+- VR 끝: aphys-8(그림 4개 수정 — 평형화 축 이름, O₂–CO₂ 도표 눈금, 문제 5 그림의 답 노출 제거). 남은 aphys: VR 6, V 9
