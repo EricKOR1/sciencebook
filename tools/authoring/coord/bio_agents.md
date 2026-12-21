@@ -129,3 +129,4 @@
 - 재개(SendMessage): VR aphys-4·7·10, V aphys-6·8·9, R pphys-1, W pphys-4·5·6. 시작: R pphys-2, R pphys-3
 - 사용자 지시(12-21): 7시(한국 시간으로 이해)까지만 작업, 그 뒤에는 새 단계를 시작하지 않고 저장 후 대기
 - VR 끝: aphys-4(예제 15·문제 9 원뿔세포 값을 그림 곡선에 맞춰 다시 계산 — L 0.98·0.66, M 0.90·0.22; 망막 시뮬 답 숫자 감춤; cochlea-map 표시 8 kHz). 시작: W pphys-7
+- VR 끝: aphys-10(그림 3개 글자 겹침·desc 보충). 시작: W pphys-8
