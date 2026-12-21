@@ -145,3 +145,5 @@
 - W 끝: pphys-8(1480줄). 시작: R pphys-8
 - 미생물학 경계 메모 작성, 폴더 생성. 시작: W micro-1·2·3
 - V 끝: pphys-1(그림 18·시뮬 mj-hofler-explorer, mj-lockhart-growth; 어긋남 0). 시작: VR pphys-1
+- R 끝: pphys-7(HIR 상반 법칙 논리, 문제 13 해설 수위 수정). 시작: V pphys-7
+- 2026-12-21 한도 정지(10:00 UTC 초기화)와 사용자 지시(7시까지만)로 멈춤. 멈춘 작업 12개 — 사용자가 "이어서" 하면 SendMessage 로 재개: VR aphys-9, VR pphys-1, V pphys-2·3·4·5·6·7, R pphys-8, W micro-1·2·3. 끝난 것: aphys VR 1~8·10, pphys W 1~8, R 1~7, V 1.

@@ -131,7 +131,7 @@ Sims.register('mj-farquhar-supply-demand', {
       ctx.restore();
       // 범례
       ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'left';
-      var lx = M.L + 8, ly = M.T + 14;
+      var lx = M.R - (small ? 128 : 140), ly = Y(13);
       [['루비스코 제한 Ac', cols[0]], ['RuBP 재생 제한 Aj', cols[1]], ['TPU 제한 Ap', cols[2]], ['공급선', T.figRed]].forEach(function (it, i) {
         ctx.strokeStyle = it[1]; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(lx, ly + i * 16 - 4); ctx.lineTo(lx + 18, ly + i * 16 - 4); ctx.stroke();
         ctx.fillStyle = T.figInk; ctx.fillText(it[0], lx + 24, ly + i * 16);

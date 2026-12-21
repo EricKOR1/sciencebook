@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" role="img" aria-labelledby="t-pphys-5-ga-signaling d-pphys-5-ga-signaling">
+<title id="t-pphys-5-ga-signaling">그림 식물생리학 5-14 지베렐린 신호: GID1–DELLA 분해</title>
+<desc id="d-pphys-5-ga-signaling">(가) 지베렐린이 없으면 DELLA 가 PIF 에 붙어 PIF 가 표적 유전자의 DNA 에 붙지 못해 줄기가 짧다. (나) 지베렐린이 GID1 주머니에 들어가면 N 말단 뚜껑이 닫히고, 뚜껑이 DELLA 의 N 말단(DELLA 서열)을 붙잡는다. SCF(SLY1) 가 DELLA 를 유비퀴틴화해 프로테아솜으로 보내고, 풀려난 PIF 가 신장 유전자를 켠다. (다) 돌연변이 비교: gai(DELLA 서열 결실)는 분해되지 않는 우성 왜성으로 GA 가 많고, sly1 은 분해되지 않는 열성 왜성으로 DELLA 가 쌓이며, della 기능 상실은 GA 없이도 키가 크다. 모식도.</desc>
+<rect x="0" y="0" width="720" height="430" style="fill:var(--fig-paper)"/>
+<rect x="8" y="30" width="200" height="392" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+<text x="14" y="20" text-anchor="start" style="fill:var(--fig-ink);font-size:13.5px;font-weight:600">(가) GA 없음</text>
+<rect x="214" y="30" width="290" height="392" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+<text x="220" y="20" text-anchor="start" style="fill:var(--fig-ink);font-size:13.5px;font-weight:600">(나) GA 있음</text>
+<rect x="510" y="30" width="202" height="392" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+<text x="516" y="20" text-anchor="start" style="fill:var(--fig-ink);font-size:13.5px;font-weight:600">(다) 돌연변이 비교</text>
+<rect x="18" y="332" width="180" height="8" rx="3" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1"/>
+<rect x="48" y="329" width="50" height="14" rx="2" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1"/>
+<ellipse cx="92" cy="250" rx="30" ry="18" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.4"/>
+<text x="92" y="254.5" text-anchor="middle" style="fill:var(--fig-ink);font-size:12px;font-weight:600">PIF</text>
+<ellipse cx="92" cy="210" rx="34" ry="18" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.4"/>
+<text x="92" y="214.5" text-anchor="middle" style="fill:var(--fig-ink);font-size:11.5px;font-weight:600">DELLA</text>
+<path d="M92 270 L76 322" style="stroke:var(--fig-red);stroke-width:2;fill:none;stroke-linecap:round"/>
+<path d="M69.31 319.94 L82.69 324.06" style="stroke:var(--fig-red);stroke-width:2.6;fill:none;stroke-linecap:round"/>
+<text x="116" y="300" text-anchor="start" style="fill:var(--fig-red);font-size:11px">DNA 에</text>
+<text x="116" y="314" text-anchor="start" style="fill:var(--fig-red);font-size:11px">못 붙음</text>
+<text x="108" y="360" text-anchor="middle" style="fill:var(--fig-ink);font-size:11.5px">표적 유전자</text>
+<path d="M160 120 L160 90" style="stroke:var(--fig-green);stroke-width:3;fill:none;stroke-linecap:round"/>
+<path d="M155 114 L165 114" style="stroke:var(--fig-green);stroke-width:1.6;fill:none;stroke-linecap:round"/>
+<path d="M155 100 L165 100" style="stroke:var(--fig-green);stroke-width:1.6;fill:none;stroke-linecap:round"/>
+<path d="M146 120 L174 120" style="stroke:var(--fig-amber);stroke-width:2;fill:none;stroke-linecap:round"/>
+<text x="160" y="140" text-anchor="middle" style="fill:var(--fig-muted);font-size:11.5px">줄기 짧음</text>
+<path d="M242 112 a32 26 0 1 0 64 0 l-20 0 l-6 -8 l-12 0 l-6 8 Z" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.5"/>
+<text x="274" y="136" text-anchor="middle" style="fill:var(--fig-teal);font-size:12.5px;font-weight:600">GID1</text>
+<polygon points="280,108 277,113.2 271,113.2 268,108 271,102.8 277,102.8" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
+<text x="234" y="78" text-anchor="start" style="fill:var(--fig-green);font-size:12.5px;font-weight:600">GA</text>
+<path d="M244 82 L264.4 101.51" style="stroke:var(--fig-green);stroke-width:1.2;fill:none;stroke-linecap:round"/>
+<path d="M267 104 L260.01 101.47 L264.16 97.13Z" style="fill:var(--fig-green);stroke:none;stroke-width:1"/>
+<path d="M256 104 L268 94 L288 96" style="fill:none;stroke:var(--fig-teal);stroke-width:3;stroke-linejoin:round;stroke-linecap:round"/>
+<text x="304" y="94" text-anchor="start" style="fill:var(--fig-teal);font-size:11px">뚜껑</text>
+<ellipse cx="334" cy="76" rx="40" ry="16" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.4"/>
+<text x="334" y="80.5" text-anchor="middle" style="fill:var(--fig-ink);font-size:11.5px;font-weight:600">DELLA</text>
+<path d="M292 94 L300 84" style="stroke:var(--fig-ink);stroke-width:1.6;fill:none;stroke-linecap:round"/>
+<rect x="364" y="128" width="90" height="30" rx="8" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.3"/>
+<text x="409" y="148" text-anchor="middle" style="fill:var(--fig-violet);font-size:12.5px;font-weight:600">SCF<tspan dy="-4" style="font-size:0.76em">SLY1</tspan></text>
+<path d="M374 128 L348 90" style="stroke:var(--fig-violet);stroke-width:1.3;fill:none;stroke-linecap:round"/>
+<circle cx="364" cy="60" r="4.2" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1"/>
+<circle cx="372" cy="52" r="4.2" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1"/>
+<circle cx="380" cy="44" r="4.2" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1"/>
+<text x="392" y="36" text-anchor="start" style="fill:var(--fig-amber);font-size:11px;font-weight:600">Ub</text>
+<path d="M438 76 L449.5 76" style="stroke:var(--fig-red);stroke-width:1.8;fill:none;stroke-linecap:round"/>
+<path d="M454 76 L445.5 79.75 L445.5 72.25Z" style="fill:var(--fig-red);stroke:none;stroke-width:1"/>
+<rect x="456" y="74" width="32" height="12" rx="4" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.1"/>
+<rect x="456" y="87" width="32" height="12" rx="4" style="fill:var(--fig-panel);stroke:var(--fig-red);stroke-width:1.1"/>
+<rect x="456" y="100" width="32" height="12" rx="4" style="fill:var(--fig-panel);stroke:var(--fig-red);stroke-width:1.1"/>
+<rect x="456" y="113" width="32" height="12" rx="4" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.1"/>
+<text x="472" y="142" text-anchor="middle" style="fill:var(--fig-red);font-size:12px">프로테아솜</text>
+<rect x="224" y="332" width="272" height="8" rx="3" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1"/>
+<rect x="244" y="329" width="50" height="14" rx="2" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1"/>
+<ellipse cx="269" cy="312" rx="28" ry="16" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.4"/>
+<text x="269" y="316.5" text-anchor="middle" style="fill:var(--fig-ink);font-size:11.5px;font-weight:600">PIF</text>
+<rect x="354" y="328" width="130" height="16" rx="2" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.2"/>
+<text x="419" y="362" text-anchor="middle" style="fill:var(--fig-ink);font-size:12px;font-weight:600">신장 유전자</text>
+<path d="M358 326 L358 300" style="fill:none;stroke:var(--fig-green);stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round"/>
+<path d="M358 300 L408.6 300" style="stroke:var(--fig-green);stroke-width:2.2;fill:none;stroke-linecap:round"/>
+<path d="M414 300 L403.8 304.5 L403.8 295.5Z" style="fill:var(--fig-green);stroke:none;stroke-width:1"/>
+<text x="420" y="304" text-anchor="start" style="fill:var(--fig-green);font-size:12px;font-weight:600">전사</text>
+<text x="228" y="230" text-anchor="start" style="fill:var(--fig-blue);font-size:11.5px">풀려난 PIF 가 DNA 에 붙는다</text>
+<path d="M269 238 L269 287.5" style="stroke:var(--fig-blue);stroke-width:1.6;fill:none;stroke-linecap:round"/>
+<path d="M269 292 L265.25 283.5 L272.75 283.5Z" style="fill:var(--fig-blue);stroke:none;stroke-width:1"/>
+<text x="364" y="186" text-anchor="middle" style="fill:var(--fig-muted);font-size:11.5px">뚜껑이 DELLA 의 N 말단(DELLA 서열)을</text>
+<text x="364" y="202" text-anchor="middle" style="fill:var(--fig-muted);font-size:11.5px">붙잡아 GID1·GA·DELLA 삼중 복합체</text>
+<rect x="516" y="50" width="190" height="108" rx="5" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+<text x="526" y="72" text-anchor="start" style="fill:var(--fig-red);font-size:14px;font-style:italic;font-weight:600">gai</text>
+<text x="562" y="72" text-anchor="start" style="fill:var(--fig-muted);font-size:11.5px">DELLA 서열 결실</text>
+<text x="532" y="96" text-anchor="start" style="fill:var(--fig-ink);font-size:12.5px">· 분해 안 됨</text>
+<text x="532" y="116" text-anchor="start" style="fill:var(--fig-ink);font-size:12.5px">· 우성 왜성</text>
+<text x="532" y="136" text-anchor="start" style="fill:var(--fig-ink);font-size:12.5px">· GA 많음</text>
+<path d="M676 148 L676 126" style="stroke:var(--fig-green);stroke-width:3;fill:none;stroke-linecap:round"/>
+<path d="M671 142 L681 142" style="stroke:var(--fig-green);stroke-width:1.6;fill:none;stroke-linecap:round"/>
+<path d="M671 128 L681 128" style="stroke:var(--fig-green);stroke-width:1.6;fill:none;stroke-linecap:round"/>
+<path d="M662 148 L690 148" style="stroke:var(--fig-amber);stroke-width:2;fill:none;stroke-linecap:round"/>
+<rect x="516" y="170" width="190" height="108" rx="5" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+<text x="526" y="192" text-anchor="start" style="fill:var(--fig-red);font-size:14px;font-style:italic;font-weight:600">sly1</text>
+<text x="572" y="192" text-anchor="start" style="fill:var(--fig-muted);font-size:11.5px">F-상자 결손</text>
+<text x="532" y="216" text-anchor="start" style="fill:var(--fig-ink);font-size:12.5px">· 분해 안 됨</text>
+<text x="532" y="236" text-anchor="start" style="fill:var(--fig-ink);font-size:12.5px">· 열성 왜성</text>
+<text x="532" y="256" text-anchor="start" style="fill:var(--fig-ink);font-size:12.5px">· DELLA 쌓임</text>
+<path d="M676 268 L676 246" style="stroke:var(--fig-green);stroke-width:3;fill:none;stroke-linecap:round"/>
+<path d="M671 262 L681 262" style="stroke:var(--fig-green);stroke-width:1.6;fill:none;stroke-linecap:round"/>
+<path d="M671 248 L681 248" style="stroke:var(--fig-green);stroke-width:1.6;fill:none;stroke-linecap:round"/>
+<path d="M662 268 L690 268" style="stroke:var(--fig-amber);stroke-width:2;fill:none;stroke-linecap:round"/>
+<rect x="516" y="290" width="190" height="108" rx="5" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+<text x="526" y="312" text-anchor="start" style="fill:var(--fig-green);font-size:14px;font-style:italic;font-weight:600">della</text>
+<text x="582" y="312" text-anchor="start" style="fill:var(--fig-muted);font-size:11.5px">기능 상실</text>
+<text x="532" y="336" text-anchor="start" style="fill:var(--fig-ink);font-size:12.5px">· 늘 신장</text>
+<text x="532" y="356" text-anchor="start" style="fill:var(--fig-ink);font-size:12.5px">· GA 없이도 큼</text>
+<path d="M676 388 L676 324" style="stroke:var(--fig-green);stroke-width:3;fill:none;stroke-linecap:round"/>
+<path d="M671 382 L681 382" style="stroke:var(--fig-green);stroke-width:1.6;fill:none;stroke-linecap:round"/>
+<path d="M671 368 L681 368" style="stroke:var(--fig-green);stroke-width:1.6;fill:none;stroke-linecap:round"/>
+<path d="M671 354 L681 354" style="stroke:var(--fig-green);stroke-width:1.6;fill:none;stroke-linecap:round"/>
+<path d="M671 340 L681 340" style="stroke:var(--fig-green);stroke-width:1.6;fill:none;stroke-linecap:round"/>
+<path d="M671 326 L681 326" style="stroke:var(--fig-green);stroke-width:1.6;fill:none;stroke-linecap:round"/>
+<path d="M662 388 L690 388" style="stroke:var(--fig-amber);stroke-width:2;fill:none;stroke-linecap:round"/>
+</svg>
