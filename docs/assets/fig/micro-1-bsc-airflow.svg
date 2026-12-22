@@ -2,113 +2,119 @@
   <title id="t-micro-1-bsc-airflow">그림 미생물학 1-12 2급 생물 안전 작업대의 공기 흐름</title>
   <desc id="d-micro-1-bsc-airflow">옆에서 본 단면 모식도(왼쪽이 작업자 쪽). 앞쪽 열린 틈으로 들어온 실내 공기는 작업면 앞 그릴로 곧장 빨려 들어간다(유입 공기, 작업자 보호). 위쪽 HEPA 필터를 지난 깨끗한 공기가 작업면으로 내려와 공기 커튼을 이룬다(하향 흐름, 시료 보호). 작업면 아래 통로로 모인 공기는 뒤쪽 통로를 따라 위로 올라가 송풍기로 가고, 일부는 다시 공급 필터로, 일부는 배기 HEPA 필터를 지나 밖으로 나간다(환경 보호). 작업자의 팔과 앞 유리창 위치를 표시했다.</desc>
   <style>.micro-1-bsc-airflow-t{font-size:15px;fill:var(--fig-ink)} .micro-1-bsc-airflow-s{font-size:14px;fill:var(--fig-muted)} .micro-1-bsc-airflow-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .micro-1-bsc-airflow-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .micro-1-bsc-airflow-m{font-size:14px;fill:var(--fig-ink)}</style>
-  <path d="M 250 350 L 250 400 L 560 400 L 560 70" style="fill:none;stroke:var(--fig-ink);stroke-width:2"/>
-  <line x1="320" y1="70" x2="560" y2="70" style="fill:none;stroke:var(--fig-ink);stroke-width:2"/>
-  <line x1="320" y1="70" x2="270" y2="250" style="fill:none;stroke:var(--fig-blue);stroke-width:4;stroke-opacity:0.6"/>
-  <text x="248" y="160" text-anchor="end" class="micro-1-bsc-airflow-s" style="fill:var(--fig-blue)">앞 유리창</text>
-  <line x1="280" y1="130" x2="252" y2="158" style="fill:none;stroke:var(--fig-muted);stroke-width:1"/>
-  <rect x="290" y="330" width="230" height="10" rx="0" style="fill:var(--fig-line);stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="415" y="360" text-anchor="middle" class="micro-1-bsc-airflow-s">작업면</text>
-  <rect x="258" y="330" width="30" height="10" rx="0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-dasharray:3 2"/>
-  <text x="274" y="360" text-anchor="middle" class="micro-1-bsc-airflow-s">앞 그릴</text>
-  <rect x="522" y="330" width="30" height="10" rx="0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-dasharray:3 2"/>
-  <line x1="250" y1="376" x2="510" y2="376" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <line x1="520" y1="340" x2="520" y2="140" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <line x1="510" y1="376" x2="510" y2="340" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <rect x="320" y="120" width="190" height="22" rx="0" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.4"/>
-  <line x1="320" y1="120" x2="320" y2="142" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
-  <line x1="328" y1="120" x2="328" y2="142" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
-  <line x1="336" y1="120" x2="336" y2="142" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
-  <line x1="344" y1="120" x2="344" y2="142" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
-  <line x1="352" y1="120" x2="352" y2="142" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
-  <line x1="360" y1="120" x2="360" y2="142" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
-  <line x1="368" y1="120" x2="368" y2="142" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
-  <line x1="376" y1="120" x2="376" y2="142" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
-  <line x1="384" y1="120" x2="384" y2="142" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
-  <line x1="392" y1="120" x2="392" y2="142" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
-  <line x1="400" y1="120" x2="400" y2="142" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
-  <line x1="408" y1="120" x2="408" y2="142" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
-  <line x1="416" y1="120" x2="416" y2="142" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
-  <line x1="424" y1="120" x2="424" y2="142" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
-  <line x1="432" y1="120" x2="432" y2="142" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
-  <line x1="440" y1="120" x2="440" y2="142" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
-  <line x1="448" y1="120" x2="448" y2="142" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
-  <line x1="456" y1="120" x2="456" y2="142" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
-  <line x1="464" y1="120" x2="464" y2="142" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
-  <line x1="472" y1="120" x2="472" y2="142" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
-  <line x1="480" y1="120" x2="480" y2="142" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
-  <line x1="488" y1="120" x2="488" y2="142" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
-  <line x1="496" y1="120" x2="496" y2="142" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
-  <line x1="504" y1="120" x2="504" y2="142" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
-  <line x1="320" y1="120" x2="510" y2="120" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
-  <line x1="320" y1="128" x2="510" y2="128" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
-  <line x1="320" y1="136" x2="510" y2="136" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
-  <text x="325" y="114" text-anchor="start" class="micro-1-bsc-airflow-s" style="fill:var(--fig-green)">공급 HEPA 필터</text>
-  <rect x="440" y="36" width="90" height="22" rx="0" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.4"/>
-  <line x1="440" y1="36" x2="440" y2="58" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
-  <line x1="448" y1="36" x2="448" y2="58" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
-  <line x1="456" y1="36" x2="456" y2="58" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
-  <line x1="464" y1="36" x2="464" y2="58" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
-  <line x1="472" y1="36" x2="472" y2="58" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
-  <line x1="480" y1="36" x2="480" y2="58" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
-  <line x1="488" y1="36" x2="488" y2="58" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
-  <line x1="496" y1="36" x2="496" y2="58" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
-  <line x1="504" y1="36" x2="504" y2="58" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
-  <line x1="512" y1="36" x2="512" y2="58" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
-  <line x1="520" y1="36" x2="520" y2="58" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
-  <line x1="528" y1="36" x2="528" y2="58" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
-  <line x1="440" y1="36" x2="530" y2="36" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
-  <line x1="440" y1="44" x2="530" y2="44" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
-  <line x1="440" y1="52" x2="530" y2="52" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
-  <line x1="440" y1="58" x2="440" y2="70" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4"/>
-  <line x1="530" y1="58" x2="530" y2="70" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4"/>
-  <text x="485" y="28" text-anchor="middle" class="micro-1-bsc-airflow-s" style="fill:var(--fig-green)">배기 HEPA 필터</text>
-  <circle cx="490" cy="96" r="14" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.4"/>
-  <line x1="490" y1="96" x2="500.3" y2="99.8" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4"/>
-  <line x1="490" y1="96" x2="486.2" y2="106.3" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4"/>
-  <line x1="490" y1="96" x2="479.7" y2="92.2" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4"/>
-  <line x1="490" y1="96" x2="493.8" y2="85.7" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4"/>
-  <text x="490" y="126" text-anchor="middle" class="micro-1-bsc-airflow-s">송풍기</text>
-  <path d="M 130 268 Q 268 268 272 328" style="fill:none;stroke:var(--fig-blue);stroke-width:2"/>
-  <line x1="271" y1="316" x2="271.6" y2="327" style="fill:none;stroke:var(--fig-blue);stroke-width:2"/>
-  <polygon points="272,334 275.1,326.8 268.1,327.2" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1"/>
-  <path d="M 130 290 Q 268 290 272 328" style="fill:none;stroke:var(--fig-blue);stroke-width:2"/>
-  <line x1="271" y1="316" x2="271.6" y2="327" style="fill:none;stroke:var(--fig-blue);stroke-width:2"/>
-  <polygon points="272,334 275.1,326.8 268.1,327.2" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1"/>
-  <path d="M 130 312 Q 268 312 272 328" style="fill:none;stroke:var(--fig-blue);stroke-width:2"/>
-  <line x1="271" y1="316" x2="271.6" y2="327" style="fill:none;stroke:var(--fig-blue);stroke-width:2"/>
-  <polygon points="272,334 275.1,326.8 268.1,327.2" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1"/>
-  <text x="108" y="230" text-anchor="middle" class="micro-1-bsc-airflow-b" style="fill:var(--fig-blue)">작업자 보호</text>
-  <text x="108" y="250" text-anchor="middle" class="micro-1-bsc-airflow-s" style="fill:var(--fig-blue)">(유입 공기)</text>
-  <line x1="340" y1="148" x2="340" y2="317" style="fill:none;stroke:var(--fig-green);stroke-width:1.8"/>
-  <polygon points="340,324 343.5,317 336.5,317" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
-  <line x1="374" y1="148" x2="374" y2="317" style="fill:none;stroke:var(--fig-green);stroke-width:1.8"/>
-  <polygon points="374,324 377.5,317 370.5,317" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
-  <line x1="408" y1="148" x2="408" y2="317" style="fill:none;stroke:var(--fig-green);stroke-width:1.8"/>
-  <polygon points="408,324 411.5,317 404.5,317" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
-  <line x1="442" y1="148" x2="442" y2="317" style="fill:none;stroke:var(--fig-green);stroke-width:1.8"/>
-  <polygon points="442,324 445.5,317 438.5,317" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
-  <line x1="476" y1="148" x2="476" y2="317" style="fill:none;stroke:var(--fig-green);stroke-width:1.8"/>
-  <polygon points="476,324 479.5,317 472.5,317" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
-  <text x="399" y="200" text-anchor="middle" class="micro-1-bsc-airflow-b" style="fill:var(--fig-green)">시료 보호</text>
-  <text x="399" y="220" text-anchor="middle" class="micro-1-bsc-airflow-s" style="fill:var(--fig-green)">(하향 흐름)</text>
-  <line x1="290" y1="360" x2="488" y2="360" style="fill:none;stroke:var(--fig-muted);stroke-width:2"/>
-  <polygon points="496,360 488,356 488,364" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1"/>
-  <line x1="515" y1="332" x2="515" y2="168" style="fill:none;stroke:var(--fig-muted);stroke-width:2"/>
-  <polygon points="515,160 511,168 519,168" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1"/>
-  <line x1="508" y1="104" x2="484" y2="104" style="fill:none;stroke:var(--fig-muted);stroke-width:1.6"/>
-  <polygon points="476,104 484,108 484,100" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1"/>
-  <line x1="480" y1="82" x2="480" y2="70" style="fill:none;stroke:var(--fig-muted);stroke-width:1.8"/>
-  <polygon points="480,62 476,70 484,70" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1"/>
-  <line x1="485" y1="34" x2="485" y2="16" style="fill:none;stroke:var(--fig-muted);stroke-width:2.2"/>
-  <polygon points="485,8 481,16 489,16" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1"/>
-  <line x1="450" y1="100" x2="427.1" y2="112.2" style="fill:none;stroke:var(--fig-muted);stroke-width:1.6"/>
-  <polygon points="420,116 428.9,115.8 425.2,108.7" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1"/>
-  <text x="572" y="20" text-anchor="start" class="micro-1-bsc-airflow-b">환경 보호</text>
-  <text x="572" y="40" text-anchor="start" class="micro-1-bsc-airflow-s">(배기 필터를 지나 밖으로)</text>
-  <text x="572" y="230" text-anchor="start" class="micro-1-bsc-airflow-s">뒤쪽 통로로</text>
-  <text x="572" y="248" text-anchor="start" class="micro-1-bsc-airflow-s">올라가 다시 걸러짐</text>
-  <path d="M 40 300 C 120 296 190 300 296 306" style="fill:none;stroke:var(--fig-amber);stroke-width:16;stroke-linecap:round;stroke-opacity:0.55"/>
-  <text x="90" y="336" text-anchor="middle" class="micro-1-bsc-airflow-s">작업자의 팔</text>
+  <path d="M 30 306 C 110 304 190 304 302 306" style="fill:none;stroke:var(--fig-amber);stroke-width:16;stroke-linecap:round;stroke-opacity:0.45"/>
+  <text x="70" y="336" text-anchor="middle" class="micro-1-bsc-airflow-s">작업자의 팔</text>
+  <line x1="272" y1="110" x2="562" y2="110" style="fill:none;stroke:var(--fig-ink);stroke-width:2"/>
+  <line x1="562" y1="110" x2="562" y2="420" style="fill:none;stroke:var(--fig-ink);stroke-width:2"/>
+  <line x1="232" y1="420" x2="562" y2="420" style="fill:none;stroke:var(--fig-ink);stroke-width:2"/>
+  <line x1="232" y1="334" x2="232" y2="420" style="fill:none;stroke:var(--fig-ink);stroke-width:2"/>
+  <line x1="272" y1="110" x2="254" y2="278" style="fill:none;stroke:var(--fig-blue);stroke-width:5;stroke-opacity:0.55"/>
+  <text x="246" y="170" text-anchor="end" class="micro-1-bsc-airflow-s" style="fill:var(--fig-blue)">앞 유리창</text>
+  <rect x="272" y="172" width="260" height="20" rx="0" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <line x1="272" y1="172" x2="272" y2="192" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
+  <line x1="280" y1="172" x2="280" y2="192" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
+  <line x1="288" y1="172" x2="288" y2="192" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
+  <line x1="296" y1="172" x2="296" y2="192" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
+  <line x1="304" y1="172" x2="304" y2="192" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
+  <line x1="312" y1="172" x2="312" y2="192" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
+  <line x1="320" y1="172" x2="320" y2="192" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
+  <line x1="328" y1="172" x2="328" y2="192" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
+  <line x1="336" y1="172" x2="336" y2="192" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
+  <line x1="344" y1="172" x2="344" y2="192" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
+  <line x1="352" y1="172" x2="352" y2="192" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
+  <line x1="360" y1="172" x2="360" y2="192" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
+  <line x1="368" y1="172" x2="368" y2="192" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
+  <line x1="376" y1="172" x2="376" y2="192" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
+  <line x1="384" y1="172" x2="384" y2="192" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
+  <line x1="392" y1="172" x2="392" y2="192" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
+  <line x1="400" y1="172" x2="400" y2="192" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
+  <line x1="408" y1="172" x2="408" y2="192" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
+  <line x1="416" y1="172" x2="416" y2="192" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
+  <line x1="424" y1="172" x2="424" y2="192" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
+  <line x1="432" y1="172" x2="432" y2="192" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
+  <line x1="440" y1="172" x2="440" y2="192" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
+  <line x1="448" y1="172" x2="448" y2="192" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
+  <line x1="456" y1="172" x2="456" y2="192" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
+  <line x1="464" y1="172" x2="464" y2="192" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
+  <line x1="472" y1="172" x2="472" y2="192" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
+  <line x1="480" y1="172" x2="480" y2="192" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
+  <line x1="488" y1="172" x2="488" y2="192" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
+  <line x1="496" y1="172" x2="496" y2="192" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
+  <line x1="504" y1="172" x2="504" y2="192" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
+  <line x1="512" y1="172" x2="512" y2="192" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
+  <line x1="520" y1="172" x2="520" y2="192" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
+  <line x1="528" y1="172" x2="528" y2="192" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
+  <line x1="272" y1="172" x2="532" y2="172" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
+  <line x1="272" y1="180" x2="532" y2="180" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
+  <line x1="272" y1="188" x2="532" y2="188" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
+  <text x="395" y="212" text-anchor="middle" class="micro-1-bsc-airflow-s" style="fill:var(--fig-green)">공급 HEPA 필터</text>
+  <line x1="540" y1="192" x2="540" y2="340" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4"/>
+  <line x1="232" y1="376" x2="540" y2="376" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4"/>
+  <rect x="264" y="330" width="266" height="10" rx="0" style="fill:var(--fig-line);stroke:var(--fig-ink);stroke-width:1.2"/>
+  <rect x="234" y="330" width="28" height="10" rx="0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-dasharray:3 2"/>
+  <rect x="532" y="330" width="8" height="10" rx="0" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-dasharray:3 2"/>
+  <text x="226" y="340" text-anchor="end" class="micro-1-bsc-airflow-s">앞 그릴</text>
+  <text x="395" y="371" text-anchor="middle" class="micro-1-bsc-airflow-s">작업면 아래 통로</text>
+  <circle cx="480" cy="142" r="15" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.4"/>
+  <line x1="480" y1="142" x2="491.3" y2="146.1" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4"/>
+  <line x1="480" y1="142" x2="475.9" y2="153.3" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4"/>
+  <line x1="480" y1="142" x2="468.7" y2="137.9" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4"/>
+  <line x1="480" y1="142" x2="484.1" y2="130.7" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4"/>
+  <text x="458" y="147" text-anchor="end" class="micro-1-bsc-airflow-s">송풍기</text>
+  <rect x="500" y="84" width="56" height="22" rx="0" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <line x1="500" y1="84" x2="500" y2="106" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
+  <line x1="508" y1="84" x2="508" y2="106" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
+  <line x1="516" y1="84" x2="516" y2="106" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
+  <line x1="524" y1="84" x2="524" y2="106" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
+  <line x1="532" y1="84" x2="532" y2="106" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
+  <line x1="540" y1="84" x2="540" y2="106" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
+  <line x1="548" y1="84" x2="548" y2="106" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
+  <line x1="556" y1="84" x2="556" y2="106" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
+  <line x1="500" y1="84" x2="556" y2="84" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
+  <line x1="500" y1="92" x2="556" y2="92" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
+  <line x1="500" y1="100" x2="556" y2="100" style="fill:none;stroke:var(--fig-green);stroke-width:0.6"/>
+  <line x1="500" y1="106" x2="500" y2="110" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4"/>
+  <line x1="556" y1="106" x2="556" y2="110" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4"/>
+  <text x="492" y="100" text-anchor="end" class="micro-1-bsc-airflow-s" style="fill:var(--fig-green)">배기 HEPA 필터</text>
+  <path d="M 110 262 C 200 262 246 270 247 316" style="fill:none;stroke:var(--fig-blue);stroke-width:2"/>
+  <line x1="247" y1="314" x2="247.7" y2="329" style="fill:none;stroke:var(--fig-blue);stroke-width:2"/>
+  <polygon points="248,336 251.2,328.8 244.2,329.2" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <path d="M 110 284 C 200 284 246 292 247 316" style="fill:none;stroke:var(--fig-blue);stroke-width:2"/>
+  <line x1="247" y1="314" x2="247.7" y2="329" style="fill:none;stroke:var(--fig-blue);stroke-width:2"/>
+  <polygon points="248,336 251.2,328.8 244.2,329.2" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <text x="120" y="222" text-anchor="middle" class="micro-1-bsc-airflow-b" style="fill:var(--fig-blue)">작업자 보호</text>
+  <text x="120" y="242" text-anchor="middle" class="micro-1-bsc-airflow-s" style="fill:var(--fig-blue)">(유입 공기)</text>
+  <line x1="290" y1="222" x2="290" y2="317" style="fill:none;stroke:var(--fig-green);stroke-width:1.8"/>
+  <polygon points="290,324 293.5,317 286.5,317" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
+  <line x1="330" y1="222" x2="330" y2="317" style="fill:none;stroke:var(--fig-green);stroke-width:1.8"/>
+  <polygon points="330,324 333.5,317 326.5,317" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
+  <line x1="370" y1="222" x2="370" y2="317" style="fill:none;stroke:var(--fig-green);stroke-width:1.8"/>
+  <polygon points="370,324 373.5,317 366.5,317" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
+  <line x1="410" y1="222" x2="410" y2="317" style="fill:none;stroke:var(--fig-green);stroke-width:1.8"/>
+  <polygon points="410,324 413.5,317 406.5,317" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
+  <line x1="450" y1="222" x2="450" y2="317" style="fill:none;stroke:var(--fig-green);stroke-width:1.8"/>
+  <polygon points="450,324 453.5,317 446.5,317" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
+  <line x1="490" y1="222" x2="490" y2="317" style="fill:none;stroke:var(--fig-green);stroke-width:1.8"/>
+  <polygon points="490,324 493.5,317 486.5,317" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
+  <rect x="338" y="258" width="114" height="44" rx="6" style="fill:var(--fig-paper);stroke:none;stroke-width:0"/>
+  <text x="395" y="276" text-anchor="middle" class="micro-1-bsc-airflow-b" style="fill:var(--fig-green)">시료 보호</text>
+  <text x="395" y="295" text-anchor="middle" class="micro-1-bsc-airflow-s" style="fill:var(--fig-green)">(하향 흐름)</text>
+  <line x1="272" y1="352" x2="514" y2="352" style="fill:none;stroke:var(--fig-muted);stroke-width:2"/>
+  <polygon points="522,352 514,348 514,356" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1"/>
+  <line x1="551" y1="360" x2="551" y2="138" style="fill:none;stroke:var(--fig-muted);stroke-width:2"/>
+  <polygon points="551,130 547,138 555,138" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1"/>
+  <line x1="548" y1="126" x2="507.8" y2="136.1" style="fill:none;stroke:var(--fig-muted);stroke-width:1.8"/>
+  <polygon points="500,138 508.7,139.9 506.8,132.2" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1"/>
+  <line x1="464" y1="152" x2="446.7" y2="163.6" style="fill:none;stroke:var(--fig-muted);stroke-width:1.8"/>
+  <polygon points="440,168 448.9,166.9 444.4,160.2" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1"/>
+  <line x1="498" y1="128" x2="522" y2="86.9" style="fill:none;stroke:var(--fig-muted);stroke-width:1.8"/>
+  <polygon points="526,80 518.5,84.9 525.4,88.9" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1"/>
+  <line x1="528" y1="82" x2="528" y2="48" style="fill:none;stroke:var(--fig-muted);stroke-width:2.4"/>
+  <polygon points="528,40 524,48 532,48" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1"/>
+  <text x="572" y="56" text-anchor="start" class="micro-1-bsc-airflow-b">환경 보호</text>
+  <text x="572" y="76" text-anchor="start" class="micro-1-bsc-airflow-s">(배기 필터를</text>
+  <text x="572" y="94" text-anchor="start" class="micro-1-bsc-airflow-s">지나 밖으로)</text>
+  <text x="572" y="250" text-anchor="start" class="micro-1-bsc-airflow-s">뒤쪽 통로로</text>
+  <text x="572" y="268" text-anchor="start" class="micro-1-bsc-airflow-s">올라가 송풍기로</text>
   <text x="360" y="466" text-anchor="middle" class="micro-1-bsc-airflow-s">모식도 · 팔을 빠르게 넣고 빼거나 작업대 안에서 큰 불꽃을 켜면 공기 흐름이 흐트러진다</text>
 </svg>

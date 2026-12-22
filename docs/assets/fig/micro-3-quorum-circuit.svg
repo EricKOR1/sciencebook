@@ -119,81 +119,76 @@
   <circle cx="571.2" cy="107.1" r="2.8" style="fill:var(--fig-violet);stroke:none;stroke-width:0"/>
   <circle cx="613.6" cy="169.5" r="2.8" style="fill:var(--fig-violet);stroke:none;stroke-width:0"/>
   <circle cx="553.6" cy="104.3" r="26" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4;stroke-dasharray:4 3"/>
-  <line x1="535.6" y1="124.3" x2="90" y2="208" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-dasharray:4 3"/>
-  <line x1="571.6" y1="124.3" x2="680" y2="208" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-dasharray:4 3"/>
-  <rect x="40" y="208" width="640" height="262" rx="60" style="fill:var(--fig-panel);stroke:var(--fig-amber);stroke-width:2.0"/>
-  <rect x="47" y="215" width="626" height="248" rx="54" style="fill:none;stroke:var(--fig-amber);stroke-width:1.4"/>
-  <text x="104" y="202" text-anchor="start" class="micro-3-quorum-circuit-s" style="fill:var(--fig-amber)">세포막</text>
-  <line x1="100" y1="424" x2="630" y2="424" style="fill:none;stroke:var(--fig-ink);stroke-width:2.4"/>
-  <rect x="90" y="411" width="80" height="26" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.4"/>
-  <text x="130" y="429" text-anchor="middle" class="micro-3-quorum-circuit-s" style="font-style:italic;fill:var(--fig-ink)">luxR</text>
-  <rect x="250" y="411" width="46" height="26" rx="0" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4"/>
-  <text x="273.0" y="429" text-anchor="middle" class="micro-3-quorum-circuit-s" style="font-style:italic;fill:var(--fig-ink)">I</text>
-  <rect x="296" y="411" width="36" height="26" rx="0" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.4"/>
-  <text x="314.0" y="429" text-anchor="middle" class="micro-3-quorum-circuit-s" style="font-style:italic;fill:var(--fig-ink)">C</text>
-  <rect x="332" y="411" width="36" height="26" rx="0" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.4"/>
-  <text x="350.0" y="429" text-anchor="middle" class="micro-3-quorum-circuit-s" style="font-style:italic;fill:var(--fig-ink)">D</text>
-  <rect x="368" y="411" width="46" height="26" rx="0" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.4"/>
-  <text x="391.0" y="429" text-anchor="middle" class="micro-3-quorum-circuit-s" style="font-style:italic;fill:var(--fig-ink)">A</text>
-  <rect x="414" y="411" width="46" height="26" rx="0" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.4"/>
-  <text x="437.0" y="429" text-anchor="middle" class="micro-3-quorum-circuit-s" style="font-style:italic;fill:var(--fig-ink)">B</text>
-  <rect x="460" y="411" width="36" height="26" rx="0" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.4"/>
-  <text x="478.0" y="429" text-anchor="middle" class="micro-3-quorum-circuit-s" style="font-style:italic;fill:var(--fig-ink)">E</text>
-  <rect x="496" y="411" width="36" height="26" rx="0" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.4"/>
-  <text x="514.0" y="429" text-anchor="middle" class="micro-3-quorum-circuit-s" style="font-style:italic;fill:var(--fig-ink)">G</text>
-  <text x="391.0" y="456" text-anchor="middle" class="micro-3-quorum-circuit-s" style="font-style:italic">luxICDABEG 오페론</text>
-  <line x1="160" y1="404" x2="104" y2="404" style="fill:none;stroke:var(--fig-blue);stroke-width:1.4"/>
-  <polygon points="98,404 104,407 104,401" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1"/>
-  <line x1="212" y1="404" x2="294" y2="404" style="fill:none;stroke:var(--fig-violet);stroke-width:1.4"/>
-  <polygon points="300,404 294,401 294,407" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1"/>
-  <line x1="212" y1="404" x2="212" y2="424" style="fill:none;stroke:var(--fig-violet);stroke-width:1.4"/>
-  <rect x="178" y="416" width="66" height="16" rx="3" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
-  <text x="211" y="456" text-anchor="middle" class="micro-3-quorum-circuit-s" style="fill:var(--fig-green)">lux 프로모터</text>
-  <ellipse cx="118" cy="330" rx="22" ry="14" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.4"/>
-  <text x="118" y="335" text-anchor="middle" class="micro-3-quorum-circuit-s">LuxR</text>
-  <line x1="130" y1="398" x2="122.9" y2="353.9" style="fill:none;stroke:var(--fig-blue);stroke-width:1.4"/>
-  <polygon points="122,348 120,354.4 125.9,353.5" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1"/>
-  <ellipse cx="196" cy="340" rx="16" ry="12" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.4"/>
-  <ellipse cx="224" cy="340" rx="16" ry="12" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.4"/>
-  <circle cx="196" cy="328" r="3.2" style="fill:var(--fig-violet);stroke:none;stroke-width:0"/>
-  <circle cx="224" cy="328" r="3.2" style="fill:var(--fig-violet);stroke:none;stroke-width:0"/>
-  <text x="210" y="318" text-anchor="middle" class="micro-3-quorum-circuit-s">LuxR–AHL 이량체</text>
-  <line x1="142" y1="330" x2="172.2" y2="338.4" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <polygon points="178,340 173,335.5 171.4,341.3" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
-  <line x1="210" y1="354" x2="210.9" y2="406" style="fill:none;stroke:var(--fig-green);stroke-width:2"/>
-  <polygon points="211,414 214.9,405.9 206.9,406.1" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
-  <text x="220" y="380" text-anchor="start" class="micro-3-quorum-circuit-h" style="fill:var(--fig-green)">+</text>
-  <text x="234" y="380" text-anchor="start" class="micro-3-quorum-circuit-s" style="fill:var(--fig-green)">결합 → 전사 켬</text>
-  <ellipse cx="300" cy="318" rx="24" ry="14" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4"/>
-  <text x="300" y="323" text-anchor="middle" class="micro-3-quorum-circuit-s">LuxI</text>
-  <line x1="273" y1="398" x2="290.3" y2="339.8" style="fill:none;stroke:var(--fig-violet);stroke-width:1.4"/>
-  <polygon points="292,334 287.4,338.9 293.2,340.6" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1"/>
-  <circle cx="330" cy="278" r="2.8" style="fill:var(--fig-violet);stroke:none;stroke-width:0"/>
-  <circle cx="342" cy="262" r="2.8" style="fill:var(--fig-violet);stroke:none;stroke-width:0"/>
-  <circle cx="318" cy="258" r="2.8" style="fill:var(--fig-violet);stroke:none;stroke-width:0"/>
-  <line x1="316" y1="306" x2="326.8" y2="289.1" style="fill:none;stroke:var(--fig-violet);stroke-width:1.4"/>
-  <polygon points="330,284 324.2,287.5 329.3,290.7" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1"/>
-  <text x="352" y="282" text-anchor="start" class="micro-3-quorum-circuit-s" style="fill:var(--fig-violet)">AHL 합성</text>
-  <line x1="340" y1="250" x2="340" y2="201" style="fill:none;stroke:var(--fig-violet);stroke-width:1.6"/>
-  <polygon points="340,194 336.5,201 343.5,201" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1"/>
-  <line x1="358" y1="194" x2="358" y2="243" style="fill:none;stroke:var(--fig-violet);stroke-width:1.6"/>
-  <polygon points="358,250 361.5,243 354.5,243" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1"/>
-  <text x="368" y="198" text-anchor="start" class="micro-3-quorum-circuit-s" style="fill:var(--fig-violet)">막을 양방향 확산</text>
-  <path d="M 318 262 C 280 250 246 262 228 318" style="fill:none;stroke:var(--fig-violet);stroke-width:1.6;stroke-dasharray:5 3"/>
-  <polygon points="228,318 224,306 234,308" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1"/>
-  <text x="262" y="248" text-anchor="middle" class="micro-3-quorum-circuit-h" style="fill:var(--fig-red)">+</text>
-  <text x="250" y="232" text-anchor="middle" class="micro-3-quorum-circuit-s" style="fill:var(--fig-red)">양성 되먹임</text>
-  <ellipse cx="470" cy="318" rx="30" ry="14" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.4"/>
-  <text x="470" y="323" text-anchor="middle" class="micro-3-quorum-circuit-s">LuxAB</text>
-  <line x1="414" y1="398" x2="466" y2="338.5" style="fill:none;stroke:var(--fig-amber);stroke-width:1.4"/>
-  <polygon points="470,334 463.8,336.5 468.3,340.5" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
-  <line x1="440.6" y1="295" x2="425" y2="286" style="fill:none;stroke:var(--fig-amber);stroke-width:2"/>
-  <line x1="453" y1="286.9" x2="444" y2="271.4" style="fill:none;stroke:var(--fig-amber);stroke-width:2"/>
-  <line x1="470" y1="284" x2="470" y2="266" style="fill:none;stroke:var(--fig-amber);stroke-width:2"/>
-  <line x1="487" y1="286.9" x2="496" y2="271.4" style="fill:none;stroke:var(--fig-amber);stroke-width:2"/>
-  <line x1="499.4" y1="295" x2="515" y2="286" style="fill:none;stroke:var(--fig-amber);stroke-width:2"/>
-  <text x="470" y="258" text-anchor="middle" class="micro-3-quorum-circuit-b" style="fill:var(--fig-amber)">빛</text>
-  <text x="560" y="300" text-anchor="start" class="micro-3-quorum-circuit-s">루시페레이스</text>
-  <text x="560" y="318" text-anchor="start" class="micro-3-quorum-circuit-s">(+ 기질 합성 효소</text>
-  <text x="560" y="336" text-anchor="start" class="micro-3-quorum-circuit-s">LuxC·D·E)</text>
+  <line x1="533.6" y1="122.3" x2="430" y2="210" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-dasharray:4 3"/>
+  <line x1="573.6" y1="122.3" x2="660" y2="222" style="fill:none;stroke:var(--fig-ink);stroke-width:1;stroke-dasharray:4 3"/>
+  <rect x="40" y="210" width="640" height="266" rx="60" style="fill:var(--fig-panel);stroke:var(--fig-amber);stroke-width:2.0"/>
+  <rect x="47" y="217" width="626" height="252" rx="54" style="fill:none;stroke:var(--fig-amber);stroke-width:1.4"/>
+  <text x="60" y="202" text-anchor="start" class="micro-3-quorum-circuit-s">확대한 세포 하나</text>
+  <text x="620" y="456" text-anchor="end" class="micro-3-quorum-circuit-s" style="fill:var(--fig-amber)">세포막</text>
+  <line x1="80" y1="432" x2="620" y2="432" style="fill:none;stroke:var(--fig-ink);stroke-width:2.4"/>
+  <rect x="90" y="419" width="80" height="26" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.4"/>
+  <text x="130" y="437" text-anchor="middle" class="micro-3-quorum-circuit-s" style="font-style:italic;fill:var(--fig-ink)">luxR</text>
+  <rect x="250" y="419" width="46" height="26" rx="0" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <text x="273.0" y="437" text-anchor="middle" class="micro-3-quorum-circuit-s" style="font-style:italic;fill:var(--fig-ink)">I</text>
+  <rect x="296" y="419" width="36" height="26" rx="0" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.4"/>
+  <text x="314.0" y="437" text-anchor="middle" class="micro-3-quorum-circuit-s" style="font-style:italic;fill:var(--fig-ink)">C</text>
+  <rect x="332" y="419" width="36" height="26" rx="0" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.4"/>
+  <text x="350.0" y="437" text-anchor="middle" class="micro-3-quorum-circuit-s" style="font-style:italic;fill:var(--fig-ink)">D</text>
+  <rect x="368" y="419" width="46" height="26" rx="0" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.4"/>
+  <text x="391.0" y="437" text-anchor="middle" class="micro-3-quorum-circuit-s" style="font-style:italic;fill:var(--fig-ink)">A</text>
+  <rect x="414" y="419" width="46" height="26" rx="0" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.4"/>
+  <text x="437.0" y="437" text-anchor="middle" class="micro-3-quorum-circuit-s" style="font-style:italic;fill:var(--fig-ink)">B</text>
+  <rect x="460" y="419" width="36" height="26" rx="0" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.4"/>
+  <text x="478.0" y="437" text-anchor="middle" class="micro-3-quorum-circuit-s" style="font-style:italic;fill:var(--fig-ink)">E</text>
+  <rect x="496" y="419" width="36" height="26" rx="0" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.4"/>
+  <text x="514.0" y="437" text-anchor="middle" class="micro-3-quorum-circuit-s" style="font-style:italic;fill:var(--fig-ink)">G</text>
+  <text x="391.0" y="462" text-anchor="middle" class="micro-3-quorum-circuit-s" style="font-style:italic">luxICDABEG 오페론</text>
+  <rect x="178" y="424" width="66" height="16" rx="3" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
+  <text x="211" y="462" text-anchor="middle" class="micro-3-quorum-circuit-s" style="fill:var(--fig-green)">lux 프로모터</text>
+  <ellipse cx="124" cy="368" rx="24" ry="14" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.4"/>
+  <text x="124" y="373" text-anchor="middle" class="micro-3-quorum-circuit-s">LuxR</text>
+  <line x1="126" y1="417" x2="124.4" y2="390" style="fill:none;stroke:var(--fig-blue);stroke-width:1.4"/>
+  <polygon points="124,384 121.4,390.2 127.4,389.8" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <ellipse cx="201" cy="326" rx="16" ry="12" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.4"/>
+  <circle cx="201" cy="314" r="3.2" style="fill:var(--fig-violet);stroke:none;stroke-width:0"/>
+  <ellipse cx="229" cy="326" rx="16" ry="12" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.4"/>
+  <circle cx="229" cy="314" r="3.2" style="fill:var(--fig-violet);stroke:none;stroke-width:0"/>
+  <text x="181" y="331" text-anchor="end" class="micro-3-quorum-circuit-s">LuxR–AHL</text>
+  <text x="181" y="349" text-anchor="end" class="micro-3-quorum-circuit-s">이량체</text>
+  <line x1="140" y1="356" x2="185.4" y2="338.2" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <polygon points="191,336 184.3,335.4 186.5,341" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <line x1="215" y1="340" x2="211.4" y2="414" style="fill:none;stroke:var(--fig-green);stroke-width:2"/>
+  <polygon points="211,422 215.4,414.2 207.4,413.8" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
+  <text x="223" y="396" text-anchor="start" class="micro-3-quorum-circuit-s" style="fill:var(--fig-green)">+ 결합 → 전사 켬</text>
+  <ellipse cx="312" cy="356" rx="24" ry="14" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <text x="312" y="361" text-anchor="middle" class="micro-3-quorum-circuit-s">LuxI</text>
+  <line x1="273" y1="417" x2="300.6" y2="376" style="fill:none;stroke:var(--fig-violet);stroke-width:1.4"/>
+  <polygon points="304,371 298.2,374.3 303.1,377.7" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1"/>
+  <circle cx="318" cy="274" r="2.8" style="fill:var(--fig-violet);stroke:none;stroke-width:0"/>
+  <circle cx="330" cy="262" r="2.8" style="fill:var(--fig-violet);stroke:none;stroke-width:0"/>
+  <circle cx="306" cy="260" r="2.8" style="fill:var(--fig-violet);stroke:none;stroke-width:0"/>
+  <line x1="314" y1="341" x2="317.6" y2="288" style="fill:none;stroke:var(--fig-violet);stroke-width:1.4"/>
+  <polygon points="318,282 314.6,287.8 320.6,288.2" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1"/>
+  <text x="326" y="312" text-anchor="start" class="micro-3-quorum-circuit-s" style="fill:var(--fig-violet)">AHL 합성</text>
+  <line x1="346" y1="250" x2="346" y2="203" style="fill:none;stroke:var(--fig-violet);stroke-width:1.6"/>
+  <polygon points="346,196 342.5,203 349.5,203" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1"/>
+  <line x1="362" y1="196" x2="362" y2="243" style="fill:none;stroke:var(--fig-violet);stroke-width:1.6"/>
+  <polygon points="362,250 365.5,243 358.5,243" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1"/>
+  <text x="372" y="244" text-anchor="start" class="micro-3-quorum-circuit-s" style="fill:var(--fig-violet)">AHL 은 막을 양방향 확산</text>
+  <path d="M 300 262 C 270 258 246 276 234 308" style="fill:none;stroke:var(--fig-violet);stroke-width:1.6;stroke-dasharray:5 3"/>
+  <polygon points="233,313 229,301 240,304" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1"/>
+  <text x="258" y="250" text-anchor="end" class="micro-3-quorum-circuit-b" style="fill:var(--fig-red)">양성 되먹임 +</text>
+  <ellipse cx="480" cy="356" rx="30" ry="14" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.4"/>
+  <text x="480" y="361" text-anchor="middle" class="micro-3-quorum-circuit-s">LuxAB</text>
+  <line x1="414" y1="417" x2="475.1" y2="374.4" style="fill:none;stroke:var(--fig-amber);stroke-width:1.4"/>
+  <polygon points="480,371 473.4,372 476.8,376.9" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
+  <line x1="454" y1="327" x2="440.2" y2="319" style="fill:none;stroke:var(--fig-amber);stroke-width:2"/>
+  <line x1="465" y1="320.4" x2="457" y2="306.6" style="fill:none;stroke:var(--fig-amber);stroke-width:2"/>
+  <line x1="480" y1="318" x2="480" y2="302" style="fill:none;stroke:var(--fig-amber);stroke-width:2"/>
+  <line x1="495" y1="320.4" x2="503" y2="306.6" style="fill:none;stroke:var(--fig-amber);stroke-width:2"/>
+  <line x1="506" y1="327" x2="519.8" y2="319" style="fill:none;stroke:var(--fig-amber);stroke-width:2"/>
+  <text x="480" y="290" text-anchor="middle" class="micro-3-quorum-circuit-b" style="fill:var(--fig-amber)">빛</text>
+  <text x="536" y="340" text-anchor="start" class="micro-3-quorum-circuit-s">루시페레이스</text>
+  <text x="536" y="358" text-anchor="start" class="micro-3-quorum-circuit-s">(+ 기질 합성</text>
+  <text x="536" y="376" text-anchor="start" class="micro-3-quorum-circuit-s">효소 LuxC·D·E)</text>
 </svg>
