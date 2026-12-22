@@ -1,0 +1,545 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 600" role="img" aria-labelledby="t-micro-2-pg-synthesis d-micro-2-pg-synthesis">
+  <title id="t-micro-2-pg-synthesis">그림 미생물학 2-5 펩티도글리칸 합성의 세 구획</title>
+  <desc id="d-micro-2-pg-synthesis">모식도(위가 막 바깥, 아래가 세포질). 세포질: UDP-GlcNAc 가 MurA·MurB 를 거쳐 UDP-MurNAc 가 되고, MurC → MurD → MurE → MurF 가 단계마다 ATP 를 써서 펩타이드를 붙여 UDP-MurNAc-펜타펩타이드를 만든다. 막 안쪽 잎층: MraY 가 인산-MurNAc-펜타펩타이드를 운데카프레닐 인산(긴 사슬)에 옮겨 지질 Ⅰ, MurG 가 GlcNAc 를 붙여 지질 Ⅱ 를 만든다. MurJ 가 지질 Ⅱ 를 바깥 잎층으로 뒤집는다. 막 바깥: 글리코실 전달 효소가 이당류를 자라는 글리칸 가닥에 붙이고 전이 펩타이드 효소가 이웃 가닥과 가교를 만들며 말단 D-Ala 가 떨어진다. 남은 운데카프레닐 이인산은 인산을 잃고 다시 안쪽으로 돌아간다.</desc>
+  <style>.micro-2-pg-synthesis-t{font-size:15px;fill:var(--fig-ink)} .micro-2-pg-synthesis-s{font-size:14px;fill:var(--fig-muted)} .micro-2-pg-synthesis-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .micro-2-pg-synthesis-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .micro-2-pg-synthesis-m{font-size:14px;fill:var(--fig-ink)}</style>
+  <line x1="2.8" y1="286" x2="2.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="5.2" y1="286" x2="5.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="4" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="2.8" y1="314" x2="2.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="5.2" y1="314" x2="5.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="4" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="10.8" y1="286" x2="10.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="13.2" y1="286" x2="13.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="12" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="10.8" y1="314" x2="10.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="13.2" y1="314" x2="13.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="12" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="18.8" y1="286" x2="18.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="21.2" y1="286" x2="21.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="20" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="18.8" y1="314" x2="18.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="21.2" y1="314" x2="21.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="20" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="26.8" y1="286" x2="26.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="29.2" y1="286" x2="29.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="28" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="26.8" y1="314" x2="26.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="29.2" y1="314" x2="29.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="28" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="34.8" y1="286" x2="34.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="37.2" y1="286" x2="37.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="36" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="34.8" y1="314" x2="34.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="37.2" y1="314" x2="37.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="36" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="42.8" y1="286" x2="42.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="45.2" y1="286" x2="45.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="44" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="42.8" y1="314" x2="42.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="45.2" y1="314" x2="45.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="44" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="50.8" y1="286" x2="50.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="53.2" y1="286" x2="53.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="52" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="50.8" y1="314" x2="50.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="53.2" y1="314" x2="53.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="52" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="58.8" y1="286" x2="58.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="61.2" y1="286" x2="61.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="60" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="58.8" y1="314" x2="58.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="61.2" y1="314" x2="61.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="60" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="66.8" y1="286" x2="66.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="69.2" y1="286" x2="69.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="68" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="66.8" y1="314" x2="66.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="69.2" y1="314" x2="69.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="68" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="74.8" y1="286" x2="74.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="77.2" y1="286" x2="77.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="76" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="74.8" y1="314" x2="74.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="77.2" y1="314" x2="77.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="76" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="82.8" y1="286" x2="82.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="85.2" y1="286" x2="85.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="84" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="82.8" y1="314" x2="82.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="85.2" y1="314" x2="85.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="84" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="90.8" y1="286" x2="90.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="93.2" y1="286" x2="93.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="92" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="90.8" y1="314" x2="90.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="93.2" y1="314" x2="93.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="92" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="98.8" y1="286" x2="98.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="101.2" y1="286" x2="101.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="100" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="98.8" y1="314" x2="98.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="101.2" y1="314" x2="101.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="100" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="106.8" y1="286" x2="106.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="109.2" y1="286" x2="109.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="108" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="106.8" y1="314" x2="106.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="109.2" y1="314" x2="109.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="108" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="114.8" y1="286" x2="114.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="117.2" y1="286" x2="117.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="116" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="114.8" y1="314" x2="114.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="117.2" y1="314" x2="117.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="116" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="122.8" y1="286" x2="122.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="125.2" y1="286" x2="125.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="124" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="122.8" y1="314" x2="122.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="125.2" y1="314" x2="125.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="124" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="130.8" y1="286" x2="130.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="133.2" y1="286" x2="133.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="132" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="130.8" y1="314" x2="130.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="133.2" y1="314" x2="133.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="132" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="138.8" y1="286" x2="138.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="141.2" y1="286" x2="141.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="140" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="138.8" y1="314" x2="138.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="141.2" y1="314" x2="141.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="140" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="146.8" y1="286" x2="146.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="149.2" y1="286" x2="149.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="148" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="146.8" y1="314" x2="146.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="149.2" y1="314" x2="149.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="148" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="202.8" y1="286" x2="202.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="205.2" y1="286" x2="205.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="204" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="202.8" y1="314" x2="202.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="205.2" y1="314" x2="205.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="204" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="210.8" y1="286" x2="210.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="213.2" y1="286" x2="213.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="212" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="210.8" y1="314" x2="210.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="213.2" y1="314" x2="213.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="212" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="218.8" y1="286" x2="218.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="221.2" y1="286" x2="221.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="220" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="218.8" y1="314" x2="218.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="221.2" y1="314" x2="221.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="220" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="226.8" y1="286" x2="226.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="229.2" y1="286" x2="229.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="228" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="226.8" y1="314" x2="226.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="229.2" y1="314" x2="229.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="228" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="234.8" y1="286" x2="234.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="237.2" y1="286" x2="237.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="236" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="234.8" y1="314" x2="234.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="237.2" y1="314" x2="237.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="236" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="242.8" y1="286" x2="242.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="245.2" y1="286" x2="245.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="244" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="242.8" y1="314" x2="242.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="245.2" y1="314" x2="245.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="244" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="250.8" y1="286" x2="250.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="253.2" y1="286" x2="253.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="252" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="250.8" y1="314" x2="250.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="253.2" y1="314" x2="253.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="252" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="258.8" y1="286" x2="258.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="261.2" y1="286" x2="261.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="260" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="258.8" y1="314" x2="258.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="261.2" y1="314" x2="261.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="260" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="266.8" y1="286" x2="266.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="269.2" y1="286" x2="269.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="268" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="266.8" y1="314" x2="266.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="269.2" y1="314" x2="269.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="268" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="274.8" y1="286" x2="274.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="277.2" y1="286" x2="277.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="276" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="274.8" y1="314" x2="274.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="277.2" y1="314" x2="277.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="276" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="282.8" y1="286" x2="282.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="285.2" y1="286" x2="285.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="284" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="282.8" y1="314" x2="282.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="285.2" y1="314" x2="285.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="284" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="290.8" y1="286" x2="290.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="293.2" y1="286" x2="293.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="292" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="290.8" y1="314" x2="290.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="293.2" y1="314" x2="293.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="292" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="298.8" y1="286" x2="298.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="301.2" y1="286" x2="301.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="300" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="298.8" y1="314" x2="298.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="301.2" y1="314" x2="301.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="300" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="306.8" y1="286" x2="306.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="309.2" y1="286" x2="309.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="308" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="306.8" y1="314" x2="306.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="309.2" y1="314" x2="309.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="308" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="314.8" y1="286" x2="314.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="317.2" y1="286" x2="317.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="316" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="314.8" y1="314" x2="314.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="317.2" y1="314" x2="317.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="316" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="322.8" y1="286" x2="322.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="325.2" y1="286" x2="325.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="324" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="322.8" y1="314" x2="322.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="325.2" y1="314" x2="325.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="324" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="386.8" y1="286" x2="386.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="389.2" y1="286" x2="389.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="388" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="386.8" y1="314" x2="386.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="389.2" y1="314" x2="389.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="388" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="394.8" y1="286" x2="394.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="397.2" y1="286" x2="397.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="396" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="394.8" y1="314" x2="394.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="397.2" y1="314" x2="397.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="396" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="402.8" y1="286" x2="402.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="405.2" y1="286" x2="405.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="404" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="402.8" y1="314" x2="402.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="405.2" y1="314" x2="405.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="404" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="410.8" y1="286" x2="410.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="413.2" y1="286" x2="413.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="412" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="410.8" y1="314" x2="410.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="413.2" y1="314" x2="413.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="412" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="418.8" y1="286" x2="418.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="421.2" y1="286" x2="421.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="420" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="418.8" y1="314" x2="418.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="421.2" y1="314" x2="421.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="420" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="426.8" y1="286" x2="426.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="429.2" y1="286" x2="429.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="428" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="426.8" y1="314" x2="426.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="429.2" y1="314" x2="429.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="428" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="474.8" y1="286" x2="474.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="477.2" y1="286" x2="477.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="476" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="474.8" y1="314" x2="474.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="477.2" y1="314" x2="477.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="476" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="482.8" y1="286" x2="482.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="485.2" y1="286" x2="485.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="484" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="482.8" y1="314" x2="482.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="485.2" y1="314" x2="485.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="484" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="490.8" y1="286" x2="490.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="493.2" y1="286" x2="493.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="492" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="490.8" y1="314" x2="490.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="493.2" y1="314" x2="493.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="492" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="498.8" y1="286" x2="498.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="501.2" y1="286" x2="501.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="500" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="498.8" y1="314" x2="498.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="501.2" y1="314" x2="501.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="500" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="506.8" y1="286" x2="506.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="509.2" y1="286" x2="509.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="508" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="506.8" y1="314" x2="506.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="509.2" y1="314" x2="509.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="508" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="514.8" y1="286" x2="514.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="517.2" y1="286" x2="517.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="516" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="514.8" y1="314" x2="514.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="517.2" y1="314" x2="517.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="516" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="522.8" y1="286" x2="522.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="525.2" y1="286" x2="525.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="524" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="522.8" y1="314" x2="522.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="525.2" y1="314" x2="525.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="524" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="530.8" y1="286" x2="530.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="533.2" y1="286" x2="533.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="532" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="530.8" y1="314" x2="530.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="533.2" y1="314" x2="533.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="532" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="538.8" y1="286" x2="538.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="541.2" y1="286" x2="541.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="540" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="538.8" y1="314" x2="538.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="541.2" y1="314" x2="541.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="540" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="546.8" y1="286" x2="546.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="549.2" y1="286" x2="549.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="548" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="546.8" y1="314" x2="546.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="549.2" y1="314" x2="549.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="548" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="554.8" y1="286" x2="554.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="557.2" y1="286" x2="557.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="556" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="554.8" y1="314" x2="554.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="557.2" y1="314" x2="557.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="556" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="602.8" y1="286" x2="602.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="605.2" y1="286" x2="605.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="604" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="602.8" y1="314" x2="602.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="605.2" y1="314" x2="605.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="604" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="610.8" y1="286" x2="610.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="613.2" y1="286" x2="613.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="612" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="610.8" y1="314" x2="610.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="613.2" y1="314" x2="613.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="612" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="618.8" y1="286" x2="618.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="621.2" y1="286" x2="621.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="620" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="618.8" y1="314" x2="618.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="621.2" y1="314" x2="621.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="620" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="626.8" y1="286" x2="626.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="629.2" y1="286" x2="629.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="628" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="626.8" y1="314" x2="626.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="629.2" y1="314" x2="629.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="628" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="634.8" y1="286" x2="634.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="637.2" y1="286" x2="637.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="636" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="634.8" y1="314" x2="634.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="637.2" y1="314" x2="637.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="636" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="642.8" y1="286" x2="642.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="645.2" y1="286" x2="645.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="644" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="642.8" y1="314" x2="642.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="645.2" y1="314" x2="645.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="644" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="650.8" y1="286" x2="650.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="653.2" y1="286" x2="653.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="652" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="650.8" y1="314" x2="650.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="653.2" y1="314" x2="653.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="652" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="658.8" y1="286" x2="658.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="661.2" y1="286" x2="661.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="660" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="658.8" y1="314" x2="658.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="661.2" y1="314" x2="661.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="660" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="666.8" y1="286" x2="666.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="669.2" y1="286" x2="669.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="668" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="666.8" y1="314" x2="666.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="669.2" y1="314" x2="669.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="668" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="674.8" y1="286" x2="674.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="677.2" y1="286" x2="677.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="676" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="674.8" y1="314" x2="674.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="677.2" y1="314" x2="677.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="676" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="682.8" y1="286" x2="682.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="685.2" y1="286" x2="685.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="684" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="682.8" y1="314" x2="682.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="685.2" y1="314" x2="685.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="684" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="690.8" y1="286" x2="690.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="693.2" y1="286" x2="693.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="692" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="690.8" y1="314" x2="690.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="693.2" y1="314" x2="693.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="692" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="698.8" y1="286" x2="698.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="701.2" y1="286" x2="701.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="700" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="698.8" y1="314" x2="698.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="701.2" y1="314" x2="701.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="700" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="706.8" y1="286" x2="706.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="709.2" y1="286" x2="709.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="708" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="706.8" y1="314" x2="706.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="709.2" y1="314" x2="709.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="708" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="714.8" y1="286" x2="714.8" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="717.2" y1="286" x2="717.2" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="716" cy="283" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <line x1="714.8" y1="314" x2="714.8" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <line x1="717.2" y1="314" x2="717.2" y2="301" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
+  <circle cx="716" cy="317" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <text x="14" y="40" text-anchor="start" class="micro-2-pg-synthesis-b">막 바깥(주변 세포질)</text>
+  <text x="14" y="590" text-anchor="start" class="micro-2-pg-synthesis-b">세포질</text>
+  <text x="100" y="266" text-anchor="middle" class="micro-2-pg-synthesis-s">세포막</text>
+  <text x="80" y="495" text-anchor="middle" class="micro-2-pg-synthesis-m">UDP-GlcNAc</text>
+  <text x="290" y="495" text-anchor="middle" class="micro-2-pg-synthesis-m">UDP-MurNAc</text>
+  <text x="560" y="495" text-anchor="middle" class="micro-2-pg-synthesis-m">UDP-MurNAc-</text>
+  <text x="560" y="515" text-anchor="middle" class="micro-2-pg-synthesis-m">펜타펩타이드</text>
+  <line x1="140" y1="490" x2="220" y2="490" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <polygon points="228,490 220,486 220,494" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="184" y="478" text-anchor="middle" class="micro-2-pg-synthesis-s">MurA, MurB</text>
+  <text x="184" y="512" text-anchor="middle" class="micro-2-pg-synthesis-s">PEP, NADPH</text>
+  <line x1="352" y1="490" x2="478" y2="490" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <polygon points="486,490 478,486 478,494" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="419" y="478" text-anchor="middle" class="micro-2-pg-synthesis-s">MurC→D→E→F</text>
+  <text x="419" y="512" text-anchor="middle" class="micro-2-pg-synthesis-s">단계마다 ATP</text>
+  <text x="419" y="532" text-anchor="middle" class="micro-2-pg-synthesis-s" style="font-size:12px">L-Ala, D-Glu, m-DAP, D-Ala–D-Ala</text>
+  <rect x="150" y="276" width="50" height="48" rx="8" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <text x="175" y="305" text-anchor="middle" class="micro-2-pg-synthesis-s" style="fill:var(--fig-ink)">MraY</text>
+  <path d="M 520 464 C 420 420 260 370 200 330" style="fill:none;stroke:var(--fig-ink);stroke-width:1.5"/>
+  <line x1="212" y1="338" x2="207.7" y2="333.7" style="fill:none;stroke:var(--fig-ink);stroke-width:1.5"/>
+  <polygon points="202,328 204.8,336.5 210.5,330.8" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="330" y="420" text-anchor="middle" class="micro-2-pg-synthesis-s">UMP 방출</text>
+  <polyline points="240,318 237,312 243,306.5 237,301 243,295.5 237,290 243,284.5" style="fill:none;stroke:var(--fig-violet);stroke-width:2"/>
+  <circle cx="240" cy="318" r="5" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.2"/>
+  <circle cx="248" cy="322" r="5" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.2"/>
+  <polygon points="258.7,341 250,346 241.3,341 241.3,331 250,326 258.7,331" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.3"/>
+  <text x="250" y="341" text-anchor="middle" class="micro-2-pg-synthesis-s">M</text>
+  <circle cx="250" cy="352" r="3.6" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <circle cx="250" cy="360" r="3.6" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <circle cx="250" cy="368" r="3.6" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <circle cx="250" cy="376" r="3.6" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <circle cx="250" cy="384" r="3.6" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <text x="240" y="410" text-anchor="middle" class="micro-2-pg-synthesis-b">지질 Ⅰ</text>
+  <rect x="330" y="276" width="50" height="48" rx="8" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <text x="355" y="305" text-anchor="middle" class="micro-2-pg-synthesis-s" style="fill:var(--fig-ink)">MurG</text>
+  <line x1="280" y1="348" x2="318.6" y2="332.9" style="fill:none;stroke:var(--fig-ink);stroke-width:1.5"/>
+  <polygon points="326,330 317.1,329.2 320,336.6" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="355" y="360" text-anchor="middle" class="micro-2-pg-synthesis-s">+GlcNAc</text>
+  <polyline points="400,318 397,312 403,306.5 397,301 403,295.5 397,290 403,284.5" style="fill:none;stroke:var(--fig-violet);stroke-width:2"/>
+  <circle cx="400" cy="318" r="5" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.2"/>
+  <circle cx="408" cy="322" r="5" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.2"/>
+  <polygon points="400.7,341 392,346 383.3,341 383.3,331 392,326 400.7,331" style="fill:var(--fig-panel);stroke:var(--fig-green);stroke-width:1.3"/>
+  <text x="392" y="341" text-anchor="middle" class="micro-2-pg-synthesis-s">G</text>
+  <polygon points="422.7,341 414,346 405.3,341 405.3,331 414,326 422.7,331" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.3"/>
+  <text x="414" y="341" text-anchor="middle" class="micro-2-pg-synthesis-s">M</text>
+  <circle cx="414" cy="352" r="3.6" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <circle cx="414" cy="360" r="3.6" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <circle cx="414" cy="368" r="3.6" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <circle cx="414" cy="376" r="3.6" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <circle cx="414" cy="384" r="3.6" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <text x="406" y="410" text-anchor="middle" class="micro-2-pg-synthesis-b">지질 Ⅱ</text>
+  <rect x="430" y="276" width="40" height="48" rx="8" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.4"/>
+  <text x="450" y="305" text-anchor="middle" class="micro-2-pg-synthesis-s" style="fill:var(--fig-ink)">MurJ</text>
+  <path d="M 474 344 C 480 320 490 280 498 260" style="fill:none;stroke:var(--fig-teal);stroke-width:2"/>
+  <line x1="496" y1="264" x2="497" y2="261.4" style="fill:none;stroke:var(--fig-teal);stroke-width:2"/>
+  <polygon points="500,254 493.3,259.9 500.7,262.9" style="fill:var(--fig-teal);stroke:var(--fig-teal);stroke-width:1"/>
+  <text x="474" y="364" text-anchor="middle" class="micro-2-pg-synthesis-s" style="fill:var(--fig-teal)">뒤집기</text>
+  <polyline points="530,282 527,288 533,293.5 527,299 533,304.5 527,310 533,315.5" style="fill:none;stroke:var(--fig-violet);stroke-width:2"/>
+  <circle cx="530" cy="282" r="5" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.2"/>
+  <circle cx="538" cy="278" r="5" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.2"/>
+  <polygon points="530.7,269 522,274 513.3,269 513.3,259 522,254 530.7,259" style="fill:var(--fig-panel);stroke:var(--fig-green);stroke-width:1.3"/>
+  <text x="522" y="269" text-anchor="middle" class="micro-2-pg-synthesis-s">G</text>
+  <polygon points="552.7,269 544,274 535.3,269 535.3,259 544,254 552.7,259" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.3"/>
+  <text x="544" y="269" text-anchor="middle" class="micro-2-pg-synthesis-s">M</text>
+  <circle cx="544" cy="248" r="3.6" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <circle cx="544" cy="240" r="3.6" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <circle cx="544" cy="232" r="3.6" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <circle cx="544" cy="224" r="3.6" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <circle cx="544" cy="216" r="3.6" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <polygon points="308.7,125 300,130 291.3,125 291.3,115 300,110 308.7,115" style="fill:var(--fig-panel);stroke:var(--fig-green);stroke-width:1.3"/>
+  <text x="300" y="125" text-anchor="middle" class="micro-2-pg-synthesis-s">G</text>
+  <polygon points="330.7,125 322,130 313.3,125 313.3,115 322,110 330.7,115" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.3"/>
+  <text x="322" y="125" text-anchor="middle" class="micro-2-pg-synthesis-s">M</text>
+  <line x1="332" y1="120" x2="334" y2="120" style="fill:none;stroke:var(--fig-green);stroke-width:2"/>
+  <polygon points="352.7,125 344,130 335.3,125 335.3,115 344,110 352.7,115" style="fill:var(--fig-panel);stroke:var(--fig-green);stroke-width:1.3"/>
+  <text x="344" y="125" text-anchor="middle" class="micro-2-pg-synthesis-s">G</text>
+  <polygon points="374.7,125 366,130 357.3,125 357.3,115 366,110 374.7,115" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.3"/>
+  <text x="366" y="125" text-anchor="middle" class="micro-2-pg-synthesis-s">M</text>
+  <line x1="376" y1="120" x2="378" y2="120" style="fill:none;stroke:var(--fig-green);stroke-width:2"/>
+  <polygon points="396.7,125 388,130 379.3,125 379.3,115 388,110 396.7,115" style="fill:var(--fig-panel);stroke:var(--fig-green);stroke-width:1.3"/>
+  <text x="388" y="125" text-anchor="middle" class="micro-2-pg-synthesis-s">G</text>
+  <polygon points="418.7,125 410,130 401.3,125 401.3,115 410,110 418.7,115" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.3"/>
+  <text x="410" y="125" text-anchor="middle" class="micro-2-pg-synthesis-s">M</text>
+  <line x1="420" y1="120" x2="422" y2="120" style="fill:none;stroke:var(--fig-green);stroke-width:2"/>
+  <polygon points="440.7,125 432,130 423.3,125 423.3,115 432,110 440.7,115" style="fill:var(--fig-panel);stroke:var(--fig-green);stroke-width:1.3"/>
+  <text x="432" y="125" text-anchor="middle" class="micro-2-pg-synthesis-s">G</text>
+  <polygon points="462.7,125 454,130 445.3,125 445.3,115 454,110 462.7,115" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.3"/>
+  <text x="454" y="125" text-anchor="middle" class="micro-2-pg-synthesis-s">M</text>
+  <line x1="464" y1="120" x2="466" y2="120" style="fill:none;stroke:var(--fig-green);stroke-width:2"/>
+  <polygon points="484.7,125 476,130 467.3,125 467.3,115 476,110 484.7,115" style="fill:var(--fig-panel);stroke:var(--fig-green);stroke-width:1.3"/>
+  <text x="476" y="125" text-anchor="middle" class="micro-2-pg-synthesis-s">G</text>
+  <polygon points="506.7,125 498,130 489.3,125 489.3,115 498,110 506.7,115" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.3"/>
+  <text x="498" y="125" text-anchor="middle" class="micro-2-pg-synthesis-s">M</text>
+  <line x1="278" y1="120" x2="290" y2="120" style="fill:none;stroke:var(--fig-green);stroke-width:2"/>
+  <text x="268" y="125" text-anchor="end" class="micro-2-pg-synthesis-b">⋯</text>
+  <text x="400" y="152" text-anchor="middle" class="micro-2-pg-synthesis-s">자라는 글리칸 가닥</text>
+  <ellipse cx="560" cy="160" rx="52" ry="24" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.4"/>
+  <text x="560" y="156" text-anchor="middle" class="micro-2-pg-synthesis-s" style="fill:var(--fig-ink)">글리코실</text>
+  <text x="560" y="172" text-anchor="middle" class="micro-2-pg-synthesis-s" style="fill:var(--fig-ink)">전달 효소</text>
+  <line x1="530" y1="242" x2="528.3" y2="192" style="fill:none;stroke:var(--fig-ink);stroke-width:1.5"/>
+  <polygon points="528,184 524.3,192.1 532.3,191.9" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <line x1="520" y1="146" x2="510.6" y2="132.6" style="fill:none;stroke:var(--fig-ink);stroke-width:1.5"/>
+  <polygon points="506,126 507.3,134.8 513.9,130.3" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <polygon points="308.7,65 300,70 291.3,65 291.3,55 300,50 308.7,55" style="fill:var(--fig-panel);stroke:var(--fig-green);stroke-width:1.3"/>
+  <polygon points="330.7,65 322,70 313.3,65 313.3,55 322,50 330.7,55" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.3"/>
+  <polygon points="352.7,65 344,70 335.3,65 335.3,55 344,50 352.7,55" style="fill:var(--fig-panel);stroke:var(--fig-green);stroke-width:1.3"/>
+  <polygon points="374.7,65 366,70 357.3,65 357.3,55 366,50 374.7,55" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.3"/>
+  <polygon points="396.7,65 388,70 379.3,65 379.3,55 388,50 396.7,55" style="fill:var(--fig-panel);stroke:var(--fig-green);stroke-width:1.3"/>
+  <polygon points="418.7,65 410,70 401.3,65 401.3,55 410,50 418.7,55" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.3"/>
+  <polygon points="440.7,65 432,70 423.3,65 423.3,55 432,50 440.7,55" style="fill:var(--fig-panel);stroke:var(--fig-green);stroke-width:1.3"/>
+  <polygon points="462.7,65 454,70 445.3,65 445.3,55 454,50 462.7,55" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.3"/>
+  <polygon points="484.7,65 476,70 467.3,65 467.3,55 476,50 484.7,55" style="fill:var(--fig-panel);stroke:var(--fig-green);stroke-width:1.3"/>
+  <polygon points="506.7,65 498,70 489.3,65 489.3,55 498,50 506.7,55" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.3"/>
+  <text x="240" y="65" text-anchor="end" class="micro-2-pg-synthesis-s">이웃 가닥</text>
+  <line x1="322" y1="70" x2="322" y2="110" style="fill:none;stroke:var(--fig-red);stroke-width:2.2"/>
+  <line x1="410" y1="70" x2="410" y2="110" style="fill:none;stroke:var(--fig-red);stroke-width:2.2"/>
+  <text x="424" y="94" text-anchor="start" class="micro-2-pg-synthesis-s" style="fill:var(--fig-red)">가교</text>
+  <ellipse cx="140" cy="92" rx="56" ry="24" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.4"/>
+  <text x="140" y="88" text-anchor="middle" class="micro-2-pg-synthesis-s" style="fill:var(--fig-ink)">전이 펩타이드</text>
+  <text x="140" y="104" text-anchor="middle" class="micro-2-pg-synthesis-s" style="fill:var(--fig-ink)">효소</text>
+  <line x1="196" y1="92" x2="308" y2="92" style="fill:none;stroke:var(--fig-red);stroke-width:1.4"/>
+  <polygon points="316,92 308,88 308,96" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1"/>
+  <circle cx="150" cy="150" r="4" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <text x="160" y="155" text-anchor="start" class="micro-2-pg-synthesis-s">D-Ala 떨어짐</text>
+  <path d="M 600 260 C 680 220 690 370 640 346" style="fill:none;stroke:var(--fig-violet);stroke-width:2;stroke-dasharray:6 4"/>
+  <line x1="650" y1="352" x2="639" y2="345.9" style="fill:none;stroke:var(--fig-violet);stroke-width:2"/>
+  <polygon points="632,342 637.1,349.4 640.9,342.4" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1"/>
+  <text x="640" y="214" text-anchor="middle" class="micro-2-pg-synthesis-s">C55-PP → C55-P + Pi</text>
+  <text x="640" y="384" text-anchor="middle" class="micro-2-pg-synthesis-s" style="fill:var(--fig-violet)">운반체 되돌림</text>
+  <polyline points="596,282 593,288 599,293.5 593,299 599,304.5 593,310 599,315.5" style="fill:none;stroke:var(--fig-violet);stroke-width:2"/>
+  <circle cx="596" cy="282" r="5" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.2"/>
+  <circle cx="604" cy="278" r="5" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.2"/>
+  <polyline points="626,318 623,312 629,306.5 623,301 629,295.5 623,290 629,284.5" style="fill:none;stroke:var(--fig-violet);stroke-width:2"/>
+  <circle cx="626" cy="318" r="5" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.2"/>
+  <circle cx="470" cy="572" r="4" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <text x="480" y="577" text-anchor="start" class="micro-2-pg-synthesis-s">아미노산</text>
+  <line x1="550" y1="572" x2="568" y2="572" style="fill:none;stroke:var(--fig-violet);stroke-width:2"/>
+  <text x="574" y="577" text-anchor="start" class="micro-2-pg-synthesis-s">운데카프레닐(C55)</text>
+</svg>

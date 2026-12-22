@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 660" role="img" aria-labelledby="t-micro-4-pyruvate-branches d-micro-4-pyruvate-branches">
+  <title id="t-micro-4-pyruvate-branches">그림 미생물학 4-2 피루브산을 중심에 둔 미생물 발효의 갈림길</title>
+  <desc id="d-micro-4-pyruvate-branches">가운데 위에서 포도당이 EMP(해당 과정)로 PEP 를 거쳐 피루브산 2 가 된다. 이때 GAPDH 가 NADH 를 만들고(초록 점) PGK·피루브산 키네이스가 기질 수준 인산화로 ATP 를 만든다(빨간 별). 피루브산에서 ① LDH → 젖산, ② 피루브산 탈카복실화 효소 → 아세트알데하이드 → 에탄올, ③ PFL → 아세틸-CoA + 포름산(FHL → H₂ + CO₂), 아세틸-CoA → 아세틸 인산 → 아세트산(ATP) 또는 → 에탄올(NADH 2), ④ 아세토락트산 → 아세토인 → 2,3-뷰테인다이올(NADH 1), ⑤ 피루브산:페레독신 산화환원 효소(환원된 페레독신 → H₂) → 아세틸-CoA 2 → 아세토아세틸-CoA → 뷰티릴-CoA(NADH 2) → 뷰티릴 인산 → 뷰티르산(ATP) 으로 갈라진다. ⑥ 석신산 길은 피루브산보다 한 단계 앞의 PEP 에서 카복실화로 시작해 옥살아세트산 → 말산 → 푸마르산 → 석신산(NADH 2)으로 간다. 파란 점은 NADH 소비이다.</desc>
+  <style>.micro-4-pyruvate-branches-t{font-size:15px;fill:var(--fig-ink)} .micro-4-pyruvate-branches-s{font-size:14px;fill:var(--fig-muted)} .micro-4-pyruvate-branches-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .micro-4-pyruvate-branches-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .micro-4-pyruvate-branches-m{font-size:14px;fill:var(--fig-ink)}</style>
+  <rect x="331" y="18" width="58" height="24" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.1"/>
+  <text x="360" y="35" text-anchor="middle" class="micro-4-pyruvate-branches-b">포도당</text>
+  <line x1="360" y1="42" x2="360" y2="96" style="fill:none;stroke:var(--fig-ink);stroke-width:2"/>
+  <polygon points="360,104 364,96 356,96" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="372" y="64" text-anchor="start" class="micro-4-pyruvate-branches-s">EMP (해당 과정)</text>
+  <circle cx="348" cy="62" r="5.5" style="fill:var(--fig-green);stroke:var(--fig-panel);stroke-width:1"/>
+  <text x="336" y="66" text-anchor="end" class="micro-4-pyruvate-branches-s">GAPDH</text>
+  <polygon points="348,79 349.9,83.5 354.7,83.8 351,87 352.1,91.7 348,89.2 343.9,91.7 345,87 341.3,83.8 346.1,83.5" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:0.6"/>
+  <text x="336" y="90" text-anchor="end" class="micro-4-pyruvate-branches-s">PGK</text>
+  <rect x="339.4" y="104" width="41.2" height="24" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.1"/>
+  <text x="360" y="121" text-anchor="middle" class="micro-4-pyruvate-branches-m">PEP</text>
+  <line x1="360" y1="128" x2="360" y2="176" style="fill:none;stroke:var(--fig-ink);stroke-width:2"/>
+  <polygon points="360,184 364,176 356,176" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <polygon points="348,149 349.9,153.5 354.7,153.8 351,157 352.1,161.7 348,159.2 343.9,161.7 345,157 341.3,153.8 346.1,153.5" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:0.6"/>
+  <text x="336" y="160" text-anchor="end" class="micro-4-pyruvate-branches-s">피루브산 키네이스</text>
+  <rect x="304" y="186" width="112" height="34" rx="8" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:2"/>
+  <text x="360" y="209" text-anchor="middle" class="micro-4-pyruvate-branches-h">피루브산 2</text>
+  <line x1="340" y1="116" x2="270" y2="116" style="fill:none;stroke:var(--fig-ink);stroke-width:1.5"/>
+  <polygon points="262,116 270,120 270,112" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="301" y="106" text-anchor="middle" class="micro-4-pyruvate-branches-s">⑥ +CO₂</text>
+  <rect x="156" y="104" width="100" height="24" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.1"/>
+  <text x="206" y="121" text-anchor="middle" class="micro-4-pyruvate-branches-m">옥살아세트산</text>
+  <line x1="152" y1="116" x2="126" y2="116" style="fill:none;stroke:var(--fig-ink);stroke-width:1.5"/>
+  <polygon points="118,116 126,120 126,112" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <circle cx="135" cy="106" r="5.5" style="fill:var(--fig-blue);stroke:var(--fig-panel);stroke-width:1"/>
+  <rect x="60" y="104" width="44" height="24" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.1"/>
+  <text x="82" y="121" text-anchor="middle" class="micro-4-pyruvate-branches-m">말산</text>
+  <line x1="82" y1="128" x2="82" y2="170" style="fill:none;stroke:var(--fig-ink);stroke-width:1.5"/>
+  <polygon points="82,178 86,170 78,170" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <rect x="46" y="178" width="72" height="24" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.1"/>
+  <text x="82" y="195" text-anchor="middle" class="micro-4-pyruvate-branches-m">푸마르산</text>
+  <line x1="82" y1="202" x2="82" y2="244" style="fill:none;stroke:var(--fig-ink);stroke-width:1.5"/>
+  <polygon points="82,252 86,244 78,244" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <circle cx="94" cy="227" r="5.5" style="fill:var(--fig-blue);stroke:var(--fig-panel);stroke-width:1"/>
+  <rect x="53" y="252" width="58" height="24" rx="6" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.1"/>
+  <text x="82" y="269" text-anchor="middle" class="micro-4-pyruvate-branches-b">석신산</text>
+  <text x="82" y="292" text-anchor="middle" class="micro-4-pyruvate-branches-s">PEP 카복실화 효소</text>
+  <line x1="304" y1="203" x2="258" y2="203" style="fill:none;stroke:var(--fig-ink);stroke-width:1.5"/>
+  <polygon points="250,203 258,207 258,199" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <circle cx="277" cy="193" r="5.5" style="fill:var(--fig-blue);stroke:var(--fig-panel);stroke-width:1"/>
+  <text x="277" y="222" text-anchor="middle" class="micro-4-pyruvate-branches-s">① LDH</text>
+  <rect x="192" y="191" width="44" height="24" rx="6" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.1"/>
+  <text x="214" y="208" text-anchor="middle" class="micro-4-pyruvate-branches-b">젖산</text>
+  <line x1="416" y1="203" x2="462" y2="203" style="fill:none;stroke:var(--fig-ink);stroke-width:1.5"/>
+  <polygon points="470,203 462,199 462,207" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="443" y="193" text-anchor="middle" class="micro-4-pyruvate-branches-s">② −CO₂</text>
+  <rect x="471" y="191" width="128" height="24" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.1"/>
+  <text x="535" y="208" text-anchor="middle" class="micro-4-pyruvate-branches-m">아세트알데하이드</text>
+  <line x1="600" y1="203" x2="624" y2="203" style="fill:none;stroke:var(--fig-ink);stroke-width:1.5"/>
+  <polygon points="632,203 624,199 624,207" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <circle cx="616" cy="193" r="5.5" style="fill:var(--fig-blue);stroke:var(--fig-panel);stroke-width:1"/>
+  <rect x="643" y="191" width="58" height="24" rx="6" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.1"/>
+  <text x="672" y="208" text-anchor="middle" class="micro-4-pyruvate-branches-b">에탄올</text>
+  <text x="560" y="232" text-anchor="middle" class="micro-4-pyruvate-branches-s">피루브산 탈카복실화 효소 (효모)</text>
+  <line x1="400" y1="220" x2="471.9" y2="280.8" style="fill:none;stroke:var(--fig-ink);stroke-width:1.5"/>
+  <polygon points="478,286 474.5,277.8 469.3,283.9" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="452" y="258" text-anchor="start" class="micro-4-pyruvate-branches-s">③ PFL</text>
+  <rect x="479.2" y="288" width="91.6" height="24" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.1"/>
+  <text x="525" y="305" text-anchor="middle" class="micro-4-pyruvate-branches-m">아세틸-CoA</text>
+  <text x="576" y="305" text-anchor="middle" class="micro-4-pyruvate-branches-b">+</text>
+  <rect x="601" y="288" width="58" height="24" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.1"/>
+  <text x="630" y="305" text-anchor="middle" class="micro-4-pyruvate-branches-m">포름산</text>
+  <line x1="630" y1="312" x2="630" y2="354" style="fill:none;stroke:var(--fig-ink);stroke-width:1.5"/>
+  <polygon points="630,362 634,354 626,354" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="638" y="342" text-anchor="start" class="micro-4-pyruvate-branches-s">FHL</text>
+  <rect x="595.1" y="364" width="69.8" height="24" rx="6" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.1"/>
+  <text x="630" y="381" text-anchor="middle" class="micro-4-pyruvate-branches-b">H₂ + CO₂</text>
+  <line x1="525" y1="312" x2="525" y2="352" style="fill:none;stroke:var(--fig-ink);stroke-width:1.5"/>
+  <polygon points="525,360 529,352 521,352" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <rect x="479.9" y="360" width="90.2" height="24" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.1"/>
+  <text x="525" y="377" text-anchor="middle" class="micro-4-pyruvate-branches-m">아세틸 인산</text>
+  <line x1="525" y1="384" x2="525" y2="422" style="fill:none;stroke:var(--fig-ink);stroke-width:1.5"/>
+  <polygon points="525,430 529,422 521,422" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <polygon points="538,400 539.9,404.5 544.7,404.8 541,408 542.1,412.7 538,410.1 533.9,412.7 535,408 531.3,404.8 536.1,404.5" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:0.6"/>
+  <rect x="489" y="432" width="72" height="24" rx="6" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.1"/>
+  <text x="525" y="449" text-anchor="middle" class="micro-4-pyruvate-branches-b">아세트산</text>
+  <line x1="500" y1="312" x2="443.7" y2="420.9" style="fill:none;stroke:var(--fig-ink);stroke-width:1.5"/>
+  <polygon points="440,428 447.2,422.7 440.1,419.1" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <circle cx="462" cy="372" r="5.5" style="fill:var(--fig-blue);stroke:var(--fig-panel);stroke-width:1"/>
+  <circle cx="450" cy="395" r="5.5" style="fill:var(--fig-blue);stroke:var(--fig-panel);stroke-width:1"/>
+  <rect x="393" y="432" width="58" height="24" rx="6" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.1"/>
+  <text x="422" y="449" text-anchor="middle" class="micro-4-pyruvate-branches-b">에탄올</text>
+  <line x1="322" y1="220" x2="267.4" y2="280.1" style="fill:none;stroke:var(--fig-ink);stroke-width:1.5"/>
+  <polygon points="262,286 270.3,282.8 264.4,277.4" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="304" y="262" text-anchor="end" class="micro-4-pyruvate-branches-s">④</text>
+  <rect x="186" y="288" width="100" height="24" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.1"/>
+  <text x="236" y="305" text-anchor="middle" class="micro-4-pyruvate-branches-m">아세토락트산</text>
+  <text x="296" y="330" text-anchor="start" class="micro-4-pyruvate-branches-s">−CO₂</text>
+  <line x1="236" y1="312" x2="236" y2="352" style="fill:none;stroke:var(--fig-ink);stroke-width:1.5"/>
+  <polygon points="236,360 240,352 232,352" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="246" y="340" text-anchor="start" class="micro-4-pyruvate-branches-s">−CO₂</text>
+  <rect x="200" y="360" width="72" height="24" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.1"/>
+  <text x="236" y="377" text-anchor="middle" class="micro-4-pyruvate-branches-m">아세토인</text>
+  <line x1="236" y1="384" x2="236" y2="422" style="fill:none;stroke:var(--fig-ink);stroke-width:1.5"/>
+  <polygon points="236,430 240,422 232,422" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <circle cx="248" cy="407" r="5.5" style="fill:var(--fig-blue);stroke:var(--fig-panel);stroke-width:1"/>
+  <rect x="169.2" y="432" width="133.6" height="24" rx="6" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.1"/>
+  <text x="236" y="449" text-anchor="middle" class="micro-4-pyruvate-branches-b">2,3-뷰테인다이올</text>
+  <line x1="360" y1="220" x2="360" y2="498" style="fill:none;stroke:var(--fig-ink);stroke-width:1.5"/>
+  <polygon points="360,506 364,498 356,498" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="368" y="476" text-anchor="start" class="micro-4-pyruvate-branches-s">⑤ 피루브산:페레독신</text>
+  <text x="368" y="494" text-anchor="start" class="micro-4-pyruvate-branches-s">산화환원 효소 (−CO₂, Fd → H₂)</text>
+  <rect x="303.7" y="508" width="112.6" height="24" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.1"/>
+  <text x="360" y="525" text-anchor="middle" class="micro-4-pyruvate-branches-m">아세틸-CoA ×2</text>
+  <line x1="416" y1="520" x2="444" y2="520" style="fill:none;stroke:var(--fig-ink);stroke-width:1.5"/>
+  <polygon points="452,520 444,516 444,524" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <rect x="458.2" y="508" width="133.6" height="24" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.1"/>
+  <text x="525" y="525" text-anchor="middle" class="micro-4-pyruvate-branches-m">아세토아세틸-CoA</text>
+  <line x1="598" y1="520" x2="616" y2="520" style="fill:none;stroke:var(--fig-ink);stroke-width:1.5"/>
+  <polygon points="624,520 616,516 616,524" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <circle cx="604" cy="508" r="5.5" style="fill:var(--fig-blue);stroke:var(--fig-panel);stroke-width:1"/>
+  <circle cx="618" cy="508" r="5.5" style="fill:var(--fig-blue);stroke:var(--fig-panel);stroke-width:1"/>
+  <rect x="622.2" y="508" width="91.6" height="24" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.1"/>
+  <text x="668" y="525" text-anchor="middle" class="micro-4-pyruvate-branches-m">뷰티릴-CoA</text>
+  <line x1="668" y1="532" x2="668" y2="564" style="fill:none;stroke:var(--fig-ink);stroke-width:1.5"/>
+  <polygon points="668,572 672,564 664,564" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <rect x="622.9" y="574" width="90.2" height="24" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.1"/>
+  <text x="668" y="591" text-anchor="middle" class="micro-4-pyruvate-branches-m">뷰티릴 인산</text>
+  <line x1="622" y1="586" x2="596" y2="586" style="fill:none;stroke:var(--fig-ink);stroke-width:1.5"/>
+  <polygon points="588,586 596,590 596,582" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <polygon points="605,567 606.9,571.5 611.7,571.8 608,575 609.1,579.7 605,577.1 600.9,579.7 602,575 598.3,571.8 603.1,571.5" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:0.6"/>
+  <rect x="516" y="574" width="72" height="24" rx="6" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.1"/>
+  <text x="552" y="591" text-anchor="middle" class="micro-4-pyruvate-branches-b">뷰티르산</text>
+  <rect x="14" y="500" width="250" height="146" rx="8" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1"/>
+  <circle cx="34" cy="522" r="5.5" style="fill:var(--fig-green);stroke:var(--fig-panel);stroke-width:1"/>
+  <text x="48" y="527" text-anchor="start" class="micro-4-pyruvate-branches-s">NADH 생성 (GAPDH)</text>
+  <circle cx="34" cy="548" r="5.5" style="fill:var(--fig-blue);stroke:var(--fig-panel);stroke-width:1"/>
+  <text x="48" y="553" text-anchor="start" class="micro-4-pyruvate-branches-s">NADH 소비 (점 하나 = NADH 1)</text>
+  <polygon points="34,567 35.9,571.5 40.7,571.8 37,575 38.1,579.7 34,577.1 29.9,579.7 31,575 27.3,571.8 32.1,571.5" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:0.6"/>
+  <text x="48" y="579" text-anchor="start" class="micro-4-pyruvate-branches-s">기질 수준 인산화 (ATP)</text>
+  <rect x="24" y="592" width="22" height="16" rx="4" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.2"/>
+  <text x="54" y="605" text-anchor="start" class="micro-4-pyruvate-branches-s">발효의 최종 생성물</text>
+  <text x="24" y="632" text-anchor="start" class="micro-4-pyruvate-branches-s">⑥ 은 PEP 에서 갈라진다</text>
+</svg>

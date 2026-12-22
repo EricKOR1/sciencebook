@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 410" role="img" aria-labelledby="t-micro-3-time-kill-curves d-micro-3-time-kill-curves">
   <title id="t-micro-3-time-kill-curves">그림 미생물학 3-14 시간–사멸 곡선의 네 가지 모습(모식)</title>
-  <desc id="d-micro-3-time-kill-curves">반로그 모식 그래프(가로축 0~24 h, 세로축 log₁₀ CFU/mL 1~10). 약 없음은 지수 생장 뒤 9.5 근처의 정지기, 1×MIC는 6 근처에서 거의 평평(정균), 4×MIC는 처음 몇 시간 동안 시간당 약 1 로그씩 줄다가 2.3~2.7 근처에서 거의 평평해지는 두 단계 곡선(점은 예제 14 자료), 16×MIC는 4×MIC와 거의 겹친다(시간 의존적 약). 3.0의 수평 점선이 살균 기준(3 로그 감소)이다.</desc>
+  <desc id="d-micro-3-time-kill-curves">반로그 모식 그래프(가로축 0~24 h, 세로축 log₁₀ CFU/mL 1~10). 약 없음은 지수 생장 뒤 9.5 근처의 정지기, 1×MIC는 6 근처에서 거의 평평(정균), 4×MIC는 처음 몇 시간 동안 시간당 약 1 로그씩 줄다가 약 2.5(6~8 h) 근처에서 꺾여 그 뒤로는 시간당 약 0.05 로그로만 느리게 줄어드는(24 h에 약 1.5) 두 단계 곡선(점은 예제 14 자료, 지속 세포 분율 약 5×10⁻⁴), 16×MIC는 4×MIC와 거의 겹친다(시간 의존적 약). 3.0의 수평 점선이 살균 기준(3 로그 감소)이다.</desc>
   <style>.micro-3-time-kill-curves-t{font-size:15px;fill:var(--fig-ink)} .micro-3-time-kill-curves-s{font-size:14px;fill:var(--fig-muted)} .micro-3-time-kill-curves-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .micro-3-time-kill-curves-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .micro-3-time-kill-curves-m{font-size:14px;fill:var(--fig-ink)}</style>
   <line x1="86" y1="40" x2="86" y2="330" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
   <line x1="179.3" y1="40" x2="179.3" y2="330" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
@@ -76,7 +76,7 @@
   <line x1="186.3" y1="218" x2="138.5" y2="245.1" style="fill:none;stroke:var(--fig-violet);stroke-width:1"/>
   <line x1="296" y1="247.8" x2="254.2" y2="278" style="fill:none;stroke:var(--fig-blue);stroke-width:1.3"/>
   <polygon points="249.3,281.5 256,280.4 252.4,275.5" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1"/>
-  <text x="300.7" y="252.8" text-anchor="start" class="micro-3-time-kill-curves-s" style="fill:var(--fig-blue)">평탄 부분: 지속 세포</text>
+  <text x="300.7" y="252.8" text-anchor="start" class="micro-3-time-kill-curves-s" style="fill:var(--fig-blue)">느린 구간: 지속 세포</text>
   <circle cx="471" cy="117.3" r="4" style="fill:var(--fig-panel);stroke:var(--fig-blue);stroke-width:1.8"/>
   <text x="481" y="122.3" text-anchor="start" class="micro-3-time-kill-curves-s">예제 14 자료(4×MIC)</text>
   <text x="360" y="396" text-anchor="middle" class="micro-3-time-kill-curves-s">곡선은 모식: 4×MIC 는 두 아집단(대다수 1.0 log/h, 약 5×10⁻⁴ 의 지속 세포 0.05 log/h)의 합</text>

@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 580" role="img" aria-labelledby="t-micro-4-nutrition-tree d-micro-4-nutrition-tree">
+  <title id="t-micro-4-nutrition-tree">그림 미생물학 4-1 영양 유형을 정하는 세 물음과 넷째 물음</title>
+  <desc id="d-micro-4-nutrition-tree">맨 위 "에너지원?"에서 빛이면 광영양, 화학 반응이면 화학 영양으로 갈라지고, 각 가지에서 "전자 주개?"로 무기 영양과 유기 영양, 다시 "탄소원?"으로 독립 영양(CO₂)과 종속 영양(유기물)으로 갈라져 여덟 잎이 된다. 진하게 그린 네 잎이 대표 유형이다: 광무기 독립 영양(남세균·녹색 황세균), 광유기 종속 영양(자주색 비황 세균), 화학 무기 독립 영양(질화 세균·황 산화 세균), 화학 유기 종속 영양(대장균·효모). 나머지는 드문 조합이다(무기 전자 주개와 유기 탄소를 함께 쓰는 혼합 영양 등). 아래 상자는 따로 묻는 넷째 물음 "전자 받개?"로, O₂ 이면 산소 호흡, NO₃⁻·SO₄²⁻·Fe³⁺·CO₂ 이면 무산소 호흡, 기질에서 나온 유기물이면 발효이다.</desc>
+  <style>.micro-4-nutrition-tree-t{font-size:15px;fill:var(--fig-ink)} .micro-4-nutrition-tree-s{font-size:14px;fill:var(--fig-muted)} .micro-4-nutrition-tree-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .micro-4-nutrition-tree-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .micro-4-nutrition-tree-m{font-size:14px;fill:var(--fig-ink)}</style>
+  <rect x="300" y="18" width="120" height="34" rx="8" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.6"/>
+  <text x="360" y="40" text-anchor="middle" class="micro-4-nutrition-tree-h">에너지원?</text>
+  <line x1="360" y1="52" x2="180" y2="100" style="fill:none;stroke:var(--fig-ink);stroke-width:1.5"/>
+  <text x="240" y="76" text-anchor="middle" class="micro-4-nutrition-tree-s">빛</text>
+  <rect x="110" y="100" width="140" height="48" rx="8" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.6"/>
+  <text x="180" y="120" text-anchor="middle" class="micro-4-nutrition-tree-h">광영양</text>
+  <text x="180" y="140" text-anchor="middle" class="micro-4-nutrition-tree-s">전자 주개?</text>
+  <line x1="360" y1="52" x2="540" y2="100" style="fill:none;stroke:var(--fig-ink);stroke-width:1.5"/>
+  <text x="480" y="76" text-anchor="middle" class="micro-4-nutrition-tree-s">화학 반응</text>
+  <rect x="470" y="100" width="140" height="48" rx="8" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6"/>
+  <text x="540" y="120" text-anchor="middle" class="micro-4-nutrition-tree-h">화학 영양</text>
+  <text x="540" y="140" text-anchor="middle" class="micro-4-nutrition-tree-s">전자 주개?</text>
+  <line x1="180" y1="148" x2="90" y2="196" style="fill:none;stroke:var(--fig-ink);stroke-width:1.3"/>
+  <text x="109" y="176" text-anchor="middle" class="micro-4-nutrition-tree-s">무기물</text>
+  <rect x="28" y="196" width="124" height="46" rx="7" style="fill:var(--fig-panel);stroke:var(--fig-green);stroke-width:1.4"/>
+  <text x="90" y="216" text-anchor="middle" class="micro-4-nutrition-tree-b">무기 영양</text>
+  <text x="90" y="234" text-anchor="middle" class="micro-4-nutrition-tree-s">탄소원?</text>
+  <line x1="90" y1="242" x2="45" y2="290" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="47.5" y="270" text-anchor="middle" class="micro-4-nutrition-tree-s">CO₂</text>
+  <line x1="90" y1="242" x2="135" y2="290" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="134.5" y="270" text-anchor="middle" class="micro-4-nutrition-tree-s">유기물</text>
+  <line x1="180" y1="148" x2="270" y2="196" style="fill:none;stroke:var(--fig-ink);stroke-width:1.3"/>
+  <text x="251" y="176" text-anchor="middle" class="micro-4-nutrition-tree-s">유기물</text>
+  <rect x="208" y="196" width="124" height="46" rx="7" style="fill:var(--fig-panel);stroke:var(--fig-green);stroke-width:1.4"/>
+  <text x="270" y="216" text-anchor="middle" class="micro-4-nutrition-tree-b">유기 영양</text>
+  <text x="270" y="234" text-anchor="middle" class="micro-4-nutrition-tree-s">탄소원?</text>
+  <line x1="270" y1="242" x2="225" y2="290" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="227.5" y="270" text-anchor="middle" class="micro-4-nutrition-tree-s">CO₂</text>
+  <line x1="270" y1="242" x2="315" y2="290" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="314.5" y="270" text-anchor="middle" class="micro-4-nutrition-tree-s">유기물</text>
+  <line x1="540" y1="148" x2="450" y2="196" style="fill:none;stroke:var(--fig-ink);stroke-width:1.3"/>
+  <text x="469" y="176" text-anchor="middle" class="micro-4-nutrition-tree-s">무기물</text>
+  <rect x="388" y="196" width="124" height="46" rx="7" style="fill:var(--fig-panel);stroke:var(--fig-blue);stroke-width:1.4"/>
+  <text x="450" y="216" text-anchor="middle" class="micro-4-nutrition-tree-b">무기 영양</text>
+  <text x="450" y="234" text-anchor="middle" class="micro-4-nutrition-tree-s">탄소원?</text>
+  <line x1="450" y1="242" x2="405" y2="290" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="407.5" y="270" text-anchor="middle" class="micro-4-nutrition-tree-s">CO₂</text>
+  <line x1="450" y1="242" x2="495" y2="290" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="494.5" y="270" text-anchor="middle" class="micro-4-nutrition-tree-s">유기물</text>
+  <line x1="540" y1="148" x2="630" y2="196" style="fill:none;stroke:var(--fig-ink);stroke-width:1.3"/>
+  <text x="611" y="176" text-anchor="middle" class="micro-4-nutrition-tree-s">유기물</text>
+  <rect x="568" y="196" width="124" height="46" rx="7" style="fill:var(--fig-panel);stroke:var(--fig-blue);stroke-width:1.4"/>
+  <text x="630" y="216" text-anchor="middle" class="micro-4-nutrition-tree-b">유기 영양</text>
+  <text x="630" y="234" text-anchor="middle" class="micro-4-nutrition-tree-s">탄소원?</text>
+  <line x1="630" y1="242" x2="585" y2="290" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="587.5" y="270" text-anchor="middle" class="micro-4-nutrition-tree-s">CO₂</text>
+  <line x1="630" y1="242" x2="675" y2="290" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="674.5" y="270" text-anchor="middle" class="micro-4-nutrition-tree-s">유기물</text>
+  <rect x="3" y="290" width="84" height="128" rx="7" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:2"/>
+  <text x="45" y="312" text-anchor="middle" class="micro-4-nutrition-tree-b">광무기</text>
+  <text x="45" y="330" text-anchor="middle" class="micro-4-nutrition-tree-b">독립 영양</text>
+  <line x1="15" y1="342" x2="75" y2="342" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+  <text x="45" y="362" text-anchor="middle" class="micro-4-nutrition-tree-m" style="font-size:13px">남세균</text>
+  <text x="45" y="380" text-anchor="middle" class="micro-4-nutrition-tree-m" style="font-size:13px">녹색 황세균</text>
+  <rect x="93" y="290" width="84" height="128" rx="7" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:4 3"/>
+  <text x="135" y="312" text-anchor="middle" class="micro-4-nutrition-tree-m">광무기</text>
+  <text x="135" y="330" text-anchor="middle" class="micro-4-nutrition-tree-m">종속 영양</text>
+  <line x1="105" y1="342" x2="165" y2="342" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+  <text x="135" y="362" text-anchor="middle" class="micro-4-nutrition-tree-s" style="font-size:13px">드문 조합</text>
+  <rect x="183" y="290" width="84" height="128" rx="7" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:4 3"/>
+  <text x="225" y="312" text-anchor="middle" class="micro-4-nutrition-tree-m">광유기</text>
+  <text x="225" y="330" text-anchor="middle" class="micro-4-nutrition-tree-m">독립 영양</text>
+  <line x1="195" y1="342" x2="255" y2="342" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+  <text x="225" y="362" text-anchor="middle" class="micro-4-nutrition-tree-s" style="font-size:13px">드문 조합</text>
+  <rect x="273" y="290" width="84" height="128" rx="7" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:2"/>
+  <text x="315" y="312" text-anchor="middle" class="micro-4-nutrition-tree-b">광유기</text>
+  <text x="315" y="330" text-anchor="middle" class="micro-4-nutrition-tree-b">종속 영양</text>
+  <line x1="285" y1="342" x2="345" y2="342" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+  <text x="315" y="362" text-anchor="middle" class="micro-4-nutrition-tree-m" style="font-size:13px">자주색</text>
+  <text x="315" y="380" text-anchor="middle" class="micro-4-nutrition-tree-m" style="font-size:13px">비황 세균</text>
+  <rect x="363" y="290" width="84" height="128" rx="7" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:2"/>
+  <text x="405" y="312" text-anchor="middle" class="micro-4-nutrition-tree-b">화학 무기</text>
+  <text x="405" y="330" text-anchor="middle" class="micro-4-nutrition-tree-b">독립 영양</text>
+  <line x1="375" y1="342" x2="435" y2="342" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+  <text x="405" y="362" text-anchor="middle" class="micro-4-nutrition-tree-m" style="font-size:13px">질화 세균</text>
+  <text x="405" y="380" text-anchor="middle" class="micro-4-nutrition-tree-m" style="font-size:13px">황 산화 세균</text>
+  <rect x="453" y="290" width="84" height="128" rx="7" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:4 3"/>
+  <text x="495" y="312" text-anchor="middle" class="micro-4-nutrition-tree-m">화학 무기</text>
+  <text x="495" y="330" text-anchor="middle" class="micro-4-nutrition-tree-m">종속 영양</text>
+  <line x1="465" y1="342" x2="525" y2="342" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+  <text x="495" y="362" text-anchor="middle" class="micro-4-nutrition-tree-s" style="font-size:13px">일부 황·수소</text>
+  <text x="495" y="380" text-anchor="middle" class="micro-4-nutrition-tree-s" style="font-size:13px">산화 세균</text>
+  <text x="495" y="398" text-anchor="middle" class="micro-4-nutrition-tree-s" style="font-size:13px">(혼합 영양)</text>
+  <rect x="543" y="290" width="84" height="128" rx="7" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:4 3"/>
+  <text x="585" y="312" text-anchor="middle" class="micro-4-nutrition-tree-m">화학 유기</text>
+  <text x="585" y="330" text-anchor="middle" class="micro-4-nutrition-tree-m">독립 영양</text>
+  <line x1="555" y1="342" x2="615" y2="342" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+  <text x="585" y="362" text-anchor="middle" class="micro-4-nutrition-tree-s" style="font-size:13px">드문 조합</text>
+  <rect x="633" y="290" width="84" height="128" rx="7" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:2"/>
+  <text x="675" y="312" text-anchor="middle" class="micro-4-nutrition-tree-b">화학 유기</text>
+  <text x="675" y="330" text-anchor="middle" class="micro-4-nutrition-tree-b">종속 영양</text>
+  <line x1="645" y1="342" x2="705" y2="342" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+  <text x="675" y="362" text-anchor="middle" class="micro-4-nutrition-tree-m" style="font-size:13px">대장균</text>
+  <text x="675" y="380" text-anchor="middle" class="micro-4-nutrition-tree-m" style="font-size:13px">효모</text>
+  <rect x="10" y="446" width="700" height="124" rx="10" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.2"/>
+  <rect x="24" y="458" width="150" height="34" rx="8" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.6"/>
+  <text x="99" y="480" text-anchor="middle" class="micro-4-nutrition-tree-h">전자 받개?</text>
+  <text x="99" y="512" text-anchor="middle" class="micro-4-nutrition-tree-s">넷째 물음</text>
+  <text x="99" y="530" text-anchor="middle" class="micro-4-nutrition-tree-s">(따로 묻는다)</text>
+  <line x1="176" y1="475" x2="204.4" y2="495.9" style="fill:none;stroke:var(--fig-muted);stroke-width:1.2"/>
+  <polygon points="210,500 206.4,493 202.3,498.7" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1"/>
+  <rect x="207" y="500" width="156" height="56" rx="7" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.2"/>
+  <text x="285" y="522" text-anchor="middle" class="micro-4-nutrition-tree-m" style="font-size:13px">O₂</text>
+  <text x="285" y="544" text-anchor="middle" class="micro-4-nutrition-tree-b">산소 호흡</text>
+  <line x1="176" y1="475" x2="373.1" y2="499.1" style="fill:none;stroke:var(--fig-muted);stroke-width:1.2"/>
+  <polygon points="380,500 373.5,495.7 372.6,502.6" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1"/>
+  <rect x="377" y="500" width="156" height="56" rx="7" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.2"/>
+  <text x="455" y="522" text-anchor="middle" class="micro-4-nutrition-tree-m" style="font-size:13px">NO₃⁻ · SO₄²⁻ · Fe³⁺ · CO₂</text>
+  <text x="455" y="544" text-anchor="middle" class="micro-4-nutrition-tree-b">무산소 호흡</text>
+  <line x1="176" y1="475" x2="543" y2="499.5" style="fill:none;stroke:var(--fig-muted);stroke-width:1.2"/>
+  <polygon points="550,500 543.2,496 542.8,503" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1"/>
+  <rect x="547" y="500" width="156" height="56" rx="7" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.2"/>
+  <text x="625" y="522" text-anchor="middle" class="micro-4-nutrition-tree-m" style="font-size:13px">기질에서 나온 유기물</text>
+  <text x="625" y="544" text-anchor="middle" class="micro-4-nutrition-tree-b">발효</text>
+</svg>

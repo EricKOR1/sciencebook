@@ -198,7 +198,7 @@ Sims.register('mj-chemostat-bench', {
     var g2 = api.group();
     var sM = api.slider({ parent: g2, id: 'mj-chemostat-bench-mumax', label: 'μmax (h⁻¹)', min: 0.2, max: 1.5, step: 0.01, value: st.mm,
       format: function (v) { return v.toFixed(2); }, onInput: function (v) { st.mm = v; update(); } });
-    var sK = api.slider({ parent: g2, id: 'mj-chemostat-bench-ks', label: 'Ks (mg/L, 로그 눈금)', min: -1, max: Math.log10(50), step: 0.01, value: Math.log10(st.Ks),
+    var sK = api.slider({ parent: g2, id: 'mj-chemostat-bench-ks', label: 'Ks (mg/L, 로그 눈금)', min: -1, max: Math.log10(50), step: 0.001, value: Math.log10(st.Ks),
       format: function (v) { return sfmt(Math.pow(10, v)); }, onInput: function (v) { st.Ks = Math.pow(10, v); update(); } });
     var sY = api.slider({ parent: g2, id: 'mj-chemostat-bench-y', label: '수율 Y (g/g)', min: 0.1, max: 0.6, step: 0.01, value: st.Y,
       format: function (v) { return v.toFixed(2); }, onInput: function (v) { st.Y = v; update(); } });

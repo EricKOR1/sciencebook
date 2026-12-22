@@ -2,7 +2,7 @@
    기대 생존 수 log₁₀N(t) = log₁₀N₀ − F/D 가 SAL 10⁻⁶ 을 지나는 시점, 같은 F 를 주는 저온 장시간·고온 단시간 처리의 품질 성분 잔존율을 비교한다 */
 Sims.register('mj-thermal-death-designer', {
   title: '열 사멸 설계대 — F 값, SAL, 그리고 품질',
-  caption: '위 그래프의 동그라미 손잡이를 끌거나 슬라이더로 가열 프로필(상승 시간, 유지 온도, 유지 시간, 냉각 시간)을 바꾸어 보자. 초록 선은 기준 온도 121.1 °C 로 환산한 누적 치사 시간 F = ∫10^((T − 121.1)/z)dt(z 는 기준 미생물의 값), 가운데 그래프는 용기 하나의 기대 생존 수 log₁₀N = log₁₀N₀ − F/D 이며, 빨간 점선(10⁻⁶, SAL)을 지나는 시각을 표시한다. 오른쪽 막대는 같은 F 를 주는 세 처리 — 지금 프로필, 110 °C 저온 장시간, 135 °C 고온 단시간(둘 다 순간 가열·냉각으로 가정) — 에서 품질 성분(1차 분해, 기준 온도의 D 와 z 는 슬라이더)의 잔존율이다. 품질 성분의 z 가 미생물보다 크면 고온 단시간 쪽이 품질을 더 지킨다. 가정: 용기 중심 온도가 그래프대로 바뀌고(처음·끝 50 °C), 사멸과 품질 분해가 모두 1차 반응이며 z 가 온도에 따라 바뀌지 않는다. 「이 처리 기록」을 누르면 지금 프로필과 생존 곡선이 흐린 점선으로 남아(번호 표시) 여러 처리를 겹쳐 비교할 수 있다. 생존 수가 1보다 작으면 "용기 1/N 개 가운데 하나에 남을 확률"로 읽는다.',
+  caption: '위 그래프의 동그라미 손잡이를 끌거나 슬라이더로 가열 프로필(상승 시간, 유지 온도, 유지 시간, 냉각 시간)을 바꾸어 보자. 초록 선은 기준 온도 121.1 °C 로 환산한 누적 치사 시간 F = ∫10^((T − 121.1)/z)dt(z 는 기준 미생물의 값. 읽기 칸의 F₀ 는 늘 z = 10 °C 로 계산하므로, 미생물 z 를 기본값 10 °C 로 두면 F 와 F₀ 가 정의상 같은 수로 나오고 z 를 바꾸면 갈라진다), 가운데 그래프는 용기 하나의 기대 생존 수 log₁₀N = log₁₀N₀ − F/D₁₂₁(D₁₂₁: 기준 미생물의 121.1 °C 에서의 D 값) 이며, 빨간 점선(10⁻⁶, SAL)을 지나는 시각을 표시한다. 오른쪽 막대는 같은 F 를 주는 세 처리 — 지금 프로필, 110 °C 저온 장시간, 135 °C 고온 단시간(둘 다 순간 가열·냉각으로 가정) — 에서 품질 성분(1차 분해, 121.1 °C 에서의 D₁₂₁ 과 z 는 슬라이더)의 잔존율이다. 품질 성분의 z 가 미생물보다 크면 고온 단시간 쪽이 품질을 더 지킨다. 가정: 용기 중심 온도가 그래프대로 바뀌고(처음·끝 50 °C), 사멸과 품질 분해가 모두 1차 반응이며 z 가 온도에 따라 바뀌지 않는다. 「이 처리 기록」을 누르면 지금 프로필과 생존 곡선이 흐린 점선으로 남아(번호 표시) 여러 처리를 겹쳐 비교할 수 있다. 생존 수가 1보다 작으면 "용기 1/N 개 가운데 하나에 남을 확률"로 읽는다.',
   init: function (api) {
     var TREF = 121.1, TSTART = 50, SAL = -6;
     var st = { Dref: 0.5, z: 10, n0: 3, Th: 118, tUp: 10, tHold: 15, tDown: 10, qD: 150, qz: 30 };
@@ -151,9 +151,9 @@ Sims.register('mj-thermal-death-designer', {
       });
       // 읽기
       var red = o.Ftot / st.Dref;
-      rF.set('F₀ (z = 10 °C) = ' + o.F0tot.toFixed(2) + ' min, 이 미생물의 F = ' + o.Ftot.toFixed(2) + ' min');
-      rN.set('로그 감소 F/D = ' + red.toFixed(1) + ' → 생존 log₁₀N = ' + endN.toFixed(1).replace('-', '−'));
-      rS.set(o.tSAL != null ? o.tSAL.toFixed(1) + ' min 에서 지남' : '도달 못 함 (' + (SAL - endN > 0 ? (SAL - endN).toFixed(1) : '') + ' 로그 더 필요)');
+      rF.set('F₀ (z = 10 °C) = ' + o.F0tot.toFixed(2) + ' min, 이 미생물의 F (z = ' + st.z.toFixed(1) + ' °C) = ' + o.Ftot.toFixed(2) + ' min');
+      rN.set('로그 감소 F/D₁₂₁ = ' + red.toFixed(1) + ' → 생존 log₁₀N = ' + endN.toFixed(1).replace('-', '−'));
+      rS.set(o.tSAL != null ? o.tSAL.toFixed(1) + ' min 에서 지남' : '도달 못 함 (' + (endN - SAL).toFixed(1) + ' 로그 더 필요)');
       rQ.set('지금 ' + (o.qNow * 100).toFixed(1) + ' %, 110 °C ' + (o.lo.q * 100).toFixed(1) + ' %, 135 °C ' + (o.hi.q * 100).toFixed(1) + ' %');
     }
     api.onResize(draw);
@@ -180,7 +180,7 @@ Sims.register('mj-thermal-death-designer', {
     cv.canvas.addEventListener('pointerup', end); cv.canvas.addEventListener('pointercancel', end);
 
     var g1 = api.group();
-    var sDr = api.slider({ parent: g1, id: 'mj-thermal-death-designer-dref', label: '기준 미생물 D (121.1 °C, min)', min: -1, max: 1, step: 0.01, value: Math.log10(st.Dref),
+    var sDr = api.slider({ parent: g1, id: 'mj-thermal-death-designer-dref', label: '기준 미생물 D₁₂₁ (121.1 °C, min)', min: -1, max: 1, step: 0.01, value: Math.log10(st.Dref),
       format: function (v) { var d = Math.pow(10, v); return d < 1 ? d.toFixed(2) : d.toFixed(1); }, onInput: function (v) { st.Dref = Math.pow(10, v); draw(); } });
     var sZ = api.slider({ parent: g1, id: 'mj-thermal-death-designer-z', label: '미생물 z (°C)', min: 5, max: 15, step: 0.1, value: st.z,
       format: function (v) { return v.toFixed(1); }, onInput: function (v) { st.z = v; draw(); } });
@@ -196,7 +196,7 @@ Sims.register('mj-thermal-death-designer', {
     var sDown = api.slider({ parent: g2, id: 'mj-thermal-death-designer-down', label: '냉각 시간 (min)', min: 1, max: 30, step: 1, value: st.tDown,
       format: String, onInput: function (v) { st.tDown = v; draw(); } });
     var g3 = api.group();
-    var sQD = api.slider({ parent: g3, id: 'mj-thermal-death-designer-qd', label: '품질 성분 D (121.1 °C, min)', min: 20, max: 500, step: 10, value: st.qD,
+    var sQD = api.slider({ parent: g3, id: 'mj-thermal-death-designer-qd', label: '품질 성분 D₁₂₁ (121.1 °C, min)', min: 20, max: 500, step: 10, value: st.qD,
       format: String, onInput: function (v) { st.qD = v; draw(); } });
     var sQZ = api.slider({ parent: g3, id: 'mj-thermal-death-designer-qz', label: '품질 성분 z (°C)', min: 15, max: 50, step: 1, value: st.qz,
       format: String, onInput: function (v) { st.qz = v; draw(); } });

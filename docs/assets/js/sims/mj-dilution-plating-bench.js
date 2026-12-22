@@ -235,7 +235,7 @@ Sims.register('mj-dilution-plating-bench', {
     }
 
     // ── 조작 ──
-    api.slider({ id: ID + '-n', label: '참 농도 (CFU/mL)', min: 7, max: 10, step: 0.05, value: st.logN,
+    api.slider({ id: ID + '-n', label: '참 세포 농도 (/mL)', min: 7, max: 10, step: 0.05, value: st.logN,
       format: function (v) { return sci(Math.pow(10, v)); }, onInput: function (v) { st.logN = v; fresh(); } });
     api.slider({ id: ID + '-pip', label: '단계당 피펫 오차', min: 0, max: 5, step: 0.5, value: st.pip * 100,
       format: function (v) { return v.toFixed(1) + ' %'; }, onInput: function (v) { st.pip = v / 100; fresh(); } });
