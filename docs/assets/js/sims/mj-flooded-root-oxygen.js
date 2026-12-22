@@ -86,8 +86,8 @@
         } else {
           rootPic(T, { x: 0, y: 0, w: w * 0.66, h: h * 0.27 });
           profile(T, { x: 0, y: h * 0.27, w: w * 0.66, h: h * 0.73 });
-          section(T, { x: w * 0.67, y: 0, w: w * 0.33, h: h * 0.45 });
-          atp(T, { x: w * 0.67, y: h * 0.45, w: w * 0.33, h: h * 0.55 });
+          section(T, { x: w * 0.67, y: 0, w: w * 0.33, h: h * 0.4 });
+          atp(T, { x: w * 0.67, y: h * 0.42, w: w * 0.33, h: h * 0.58 });
         }
       }
       var XMAX = 20;
@@ -115,7 +115,7 @@
         ctx.strokeStyle = T.figAmber; ctx.lineWidth = 0.6 + 3.4 * st.b;
         ctx.beginPath(); ctx.moveTo(sx(0), y - th / 2); ctx.lineTo(sx(Lr), y - th / 2); ctx.arc(sx(Lr), y, th / 2, -Math.PI / 2, Math.PI / 2); ctx.lineTo(sx(0), y + th / 2); ctx.stroke();
         ctx.fillStyle = T.figInk; ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'left';
-        ctx.fillText('뿌리(파랑 진하기 = O₂, 빨강 = 무산소, 주황 테두리 = 장벽)', f.L, r.y + 16);
+        ctx.fillText(cv.w < 560 ? '뿌리: 파랑 = O₂, 빨강 = 무산소, 주황 = 장벽' : '뿌리(파랑 진하기 = O₂, 빨강 = 무산소, 주황 테두리 = 장벽)', cv.w < 560 ? r.x + 8 : f.L, r.y + 16);
       }
       function profile(T, r) {
         var f = frame(r), L = f.L, Rr = f.R, Tp = r.y + 26, B = r.y + r.h - 34;
@@ -152,7 +152,7 @@
         if (m.anox > 0) { ctx.fillStyle = T.figRed; ctx.textAlign = 'center'; ctx.fillText('무산소', (sx(100 * m.s) + sx(st.L)) / 2, B - 8); }
       }
       function section(T, r) {
-        var cx = r.x + r.w / 2, cy = r.y + r.h / 2 + 6, R = Math.min(r.w, r.h) * 0.33;
+        var cx = r.x + r.w / 2, cy = r.y + r.h / 2 - 2, R = Math.min(r.w, r.h - 40) * 0.36;
         ctx.fillStyle = T.figSoftGreen; ctx.beginPath(); ctx.arc(cx, cy, R, 0, 2 * Math.PI); ctx.fill();
         // 통기 조직(빈 구멍): 넓이 합 = ε × 단면
         var n = 10, area = st.eps * Math.PI * R * R, rr = Math.sqrt(area / n / Math.PI);
@@ -164,14 +164,16 @@
         ctx.fillStyle = T.figInk; ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'center';
         ctx.fillText('단면 (공극률 ' + (100 * st.eps).toFixed(0) + ' %)', cx, r.y + 14);
         ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody;
-        ctx.fillText('흰 구멍 = 통기 조직, 테두리 = 장벽', cx, r.y + r.h - 4);
+        ctx.fillText('흰 구멍 = 통기 조직', cx, r.y + r.h - 18);
+        ctx.fillText('주황 테두리 = 장벽', cx, r.y + r.h - 4);
       }
       function atp(T, r) {
         var L = r.x + 40, Rr = r.x + r.w - 10, Tp = r.y + 30, B = r.y + r.h - 34;
-        var vmax = 3 * 15 * 0.03 * 3600 / 6;   // 눈금 고정: 포도당 소비(µmol g⁻¹ h⁻¹) 0 ~ 270
+        var top = Math.max(e.glcA, e.glcF) * 1.2, stp = [2, 5, 10, 20, 25, 50, 100].find(function (v) { return top / v <= 4; }) || 100, vmax = Math.ceil(top / stp) * stp;
+        var ticks = []; for (var tv = 0; tv <= vmax + 1e-9; tv += stp) ticks.push(tv);
         var sy = function (v) { return B - v / vmax * (B - Tp); };
         ctx.font = '11px ' + T.fontMono; ctx.fillStyle = T.figMuted; ctx.textAlign = 'right'; ctx.strokeStyle = T.rule; ctx.lineWidth = 1;
-        [0, 90, 180, 270].forEach(function (v) { ctx.beginPath(); ctx.moveTo(L, sy(v)); ctx.lineTo(Rr, sy(v)); ctx.stroke(); ctx.fillText(String(v), L - 5, sy(v) + 4); });
+        ticks.forEach(function (v) { ctx.beginPath(); ctx.moveTo(L, sy(v)); ctx.lineTo(Rr, sy(v)); ctx.stroke(); ctx.fillText(String(v), L - 5, sy(v) + 4); });
         ctx.fillStyle = T.figInk; ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'left';
         ctx.fillText('조직 1 g 의 포도당 소비 (µmol/h)', r.x + 6, r.y + 14);
         var it = [{ lab: '호기', v: e.glcA, col: T.figBlue, sub: 'ATP ' + e.atpA.toFixed(0) }, { lab: '무산소', v: e.glcF, col: T.figRed, sub: 'ATP ' + (st.sh * e.atpA).toFixed(0) }];

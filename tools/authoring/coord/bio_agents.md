@@ -162,3 +162,6 @@
 - W 끝: micro-3(1491줄). 시작: R micro-3
 - W micro-8: 안전 분류기에 막힘 → 다시 시도하지 않고 micro-8 취소(미생물학 7단원). LESSONS·MAJOR_GUIDE·bio_scope 에서 행 삭제, micro-7 next → immun-1, immun-1·7·8·ecol-5·evol-8 의 prev 에서 micro-8 제거. micro-1 원고의 '미생물학 8' 두 곳 수정. R 끝: micro-1(예제 12 조건 모순 수정, 문제 5·11 본문에 자료 보충). 시작: V micro-1
 - V 끝: pphys-6(그림 19·시뮬 mj-seed-germination-bench, mj-fruit-store-cascade; 어긋남 0). 시작: VR pphys-6
+- W 끝: micro-2(1446줄). 시작: R micro-2
+- R 끝: micro-3(1491줄; 키모스탯 안정성 서술 보충, 검출 한계·MBC 관례 수위, micro-8 가리킴 삭제). 시작: V micro-3
+- V 끝: pphys-7(그림 19·시뮬 mj-clock-prc-entrainment, mj-vernalization-cell-memory; 어긋남 0). 시작: VR pphys-7

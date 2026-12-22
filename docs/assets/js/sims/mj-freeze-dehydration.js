@@ -142,7 +142,7 @@
         leg(lx, ly + 15, T.figBlue, [3, 4], 1.6, '직선 근사 −1.22 MPa/°C');
         leg(lx, ly + 30, T.figAmber, [7, 4], 2, '세포액 −π (완전 팽윤)');
         ctx.fillStyle = T.figRed; ctx.textAlign = sx(st.lim) > (L + Rr) / 2 ? 'right' : 'left';
-        ctx.fillText('과냉각 한계', sx(st.lim) + (ctx.textAlign === 'right' ? -4 : 4), Tp + 14);
+        ctx.fillText('과냉각 한계', sx(st.lim) + (ctx.textAlign === 'right' ? -6 : 6), Tp + 30);
         function leg(x, y, col, dash, wd, txt) {
           ctx.strokeStyle = col; ctx.lineWidth = wd; ctx.setLineDash(dash); ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x + 22, y); ctx.stroke(); ctx.setLineDash([]);
           ctx.fillStyle = T.figInk; ctx.fillText(txt, x + 28, y + 4);
@@ -156,7 +156,7 @@
       }
       function cell(T, r) {
         var cx = r.x + r.w / 2, cy = r.y + r.h / 2 + 8;
-        var S = Math.min(r.w * 0.38, r.h * 0.36);
+        var S = Math.min(r.w * 0.3, (r.h - 56) * 0.36);
         var frozen = st.t < 0;
         var f = m.dead ? 1 : m.f;
         var lin = Math.sqrt(Math.max(f, 0.03));   // 넓이 ∝ 남는 물(모식)
@@ -181,7 +181,7 @@
         ctx.fillStyle = T.figInk; ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'center';
         ctx.fillText(m.dead ? '세포 안 결빙 — 치사' : frozen ? (st.t < m.tf ? '세포 밖 얼음이 물을 빼앗음' : '세포 밖 얼음, 탈수 없음') : '얼지 않음', cx, r.y + 16);
         ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody;
-        ctx.fillText('세포 모식(넓이 ∝ 남는 물), 육각형 = 얼음', cx, r.y + r.h - 6);
+        ctx.fillText('넓이 ∝ 남는 물, 육각형 = 얼음', cx, r.y + r.h - 6);
       }
       function blob(cx, cy, a, b, wig, fill, stroke, lw) {
         ctx.beginPath();
@@ -200,9 +200,9 @@
         ctx.font = '11px ' + T.fontMono; ctx.fillStyle = T.figMuted; ctx.textAlign = 'right'; ctx.strokeStyle = T.rule; ctx.lineWidth = 1;
         [0, 25, 50, 75, 100].forEach(function (v) { ctx.beginPath(); ctx.moveTo(L, sy(v)); ctx.lineTo(Rr, sy(v)); ctx.stroke(); ctx.fillText(String(v), L - 5, sy(v) + 4); });
         ctx.fillStyle = T.figInk; ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'left';
-        ctx.fillText('세포 속에 남는 물 (%)', r.x + 6, r.y + 14);
-        var items = [{ lab: 'π100 ' + st.p.toFixed(2), s: m, col: T.figBlue }];
-        if (m.acc) items.push({ lab: '순화 뒤 ' + (st.p + 1).toFixed(2), s: m.acc, col: T.figGreen });
+        ctx.fillText(cv.w < 560 ? '남는 물 (%) · π100 (MPa)' : '세포 속에 남는 물 (%) · π100 (MPa)', r.x + 6, r.y + 14);
+        var items = [{ lab: 'π100', val: st.p, s: m, col: T.figBlue }];
+        if (m.acc) items.push({ lab: '순화 뒤', val: st.p + 1, s: m.acc, col: T.figGreen });
         var bw = Math.min(54, (Rr - L) / 3);
         items.forEach(function (it, i) {
           var x = L + (Rr - L) * (i + 0.5) / 2 - bw / 2;
@@ -215,7 +215,7 @@
             ctx.fillStyle = T.figInk; ctx.fillText(v.toFixed(0) + ' %', x + bw / 2, sy(v) - 5);
           }
           ctx.fillStyle = T.figInk; ctx.fillText(it.lab, x + bw / 2, B + 15);
-          ctx.fillStyle = T.figMuted; ctx.fillText('MPa', x + bw / 2, B + 28);
+          ctx.fillStyle = T.figMuted; ctx.fillText(it.val.toFixed(2), x + bw / 2, B + 28);
         });
         if (!m.acc) {
           ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'center';
