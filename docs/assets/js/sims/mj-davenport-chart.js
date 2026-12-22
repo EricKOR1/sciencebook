@@ -1,7 +1,7 @@
 /* 동물생리학 9 ⑬ 데이븐포트 도표 실험대: 헨더슨–하셀바흐 등압선과 완충선 위에서 P(CO₂)·고정 산·보상을 바꾸며 점이 지나간 길을 쌓아 보여 준다 */
 Sims.register('mj-davenport-chart', {
   title: '데이븐포트 도표 실험대 — 완충선, 등압선, 보상의 길',
-  caption: '가상의 모형이다. 점은 완충선 [HCO₃⁻] = 24 − (넣은 고정 산) + (콩팥이 더한 HCO₃⁻) − β(NB)(pH − 7.40) 과 P(CO₂) 등압선 [HCO₃⁻] = 0.03·P(CO₂)·10의 (pH − 6.1) 제곱 의 교점이다(고정 산은 탄산수소와 다른 완충제가 함께 받은 H⁺ 의 총량, mmol/L). 보상은 비례 제어로 넣었다: 호흡 보상은 P(CO₂) 를 (보상 이득 × 124) mmHg/pH × (pH − 7.40) 만큼, 콩팥 보상은 HCO₃⁻ 를 (보상 이득 × 99) mmol/L/pH × (7.40 − pH) 만큼 더한다(이득 1 의 콩팥 보상은 예제 13 (2) 의 크기이다. 예제 13 (3) 과 달리 이 모형에서는 환기 보상 때 HCO₃⁻ 도 완충선을 따라 조금 내려간다). 조작할 때마다 점이 지나간 길이 쌓이니, P(CO₂) 만 바꾸면 완충선을, 산을 넣거나 콩팥 보상을 켜면 등압선을 따라 움직이는 것을 확인해 보자. 보상 이득을 키워도 pH 는 7.40 에 닿지 않는다. 시간 경과(분·일)와 실제 판단 기준은 다루지 않는다.',
+  caption: '가상의 모형이다. 점은 완충선 [HCO₃⁻] = 24 − (넣은 고정 산) + (콩팥이 더한 HCO₃⁻) − β(NB)(pH − 7.40) 과 P(CO₂) 등압선 [HCO₃⁻] = 0.03·P(CO₂)·10의 (pH − 6.1) 제곱 의 교점이다(고정 산은 탄산수소와 다른 완충제가 함께 받은 H⁺ 의 총량, mmol/L). 보상은 비례 제어로 넣었다: 호흡 보상은 P(CO₂) 를 (보상 이득 × 85) mmHg/pH × (pH − 7.40) 만큼, 콩팥 보상은 HCO₃⁻ 를 (보상 이득 × 99) mmol/L/pH × (7.40 − pH) 만큼 더한다(이득 1 의 콩팥 보상은 예제 13 (2) 의 크기이고, 이득 1 의 호흡 보상은 예제 13 (3) 의 크기이다 — 고정 산 15 mmol/L 에서 P(CO₂) 가 26 mmHg 로 내려가며 HCO₃⁻ 도 완충선을 따라 조금 내려간다). 조작할 때마다 점이 지나간 길이 쌓이니, P(CO₂) 만 바꾸면 완충선을, 산을 넣거나 콩팥 보상을 켜면 등압선을 따라 움직이는 것을 확인해 보자. 보상 이득을 키워도 pH 는 7.40 에 닿지 않는다. 시간 경과(분·일)와 실제 판단 기준은 다루지 않는다.',
   init: function (api) {
     var DEF = { p: 40, acid: 0, beta: 10, gain: 1, resp: false, renal: false };
     var st = { p: 40, acid: 0, beta: 10, gain: 1, resp: false, renal: false };
@@ -32,7 +32,7 @@ Sims.register('mj-davenport-chart', {
     function iso(p, pH) { return 0.03 * p * Math.pow(10, pH - 6.1); }
     // 주어진 조건의 평형점: pH 에 대해 단조 감소하는 함수의 근을 이분법으로
     function solve(s) {
-      var cr = s.resp ? 124 * s.gain : 0, ck = s.renal ? 99 * s.gain : 0;
+      var cr = s.resp ? 85 * s.gain : 0, ck = s.renal ? 99 * s.gain : 0;
       function P(pH) { return Math.max(5, s.p + cr * (pH - 7.40)); }
       function HC(pH) { return 24 - s.acid + ck * (7.40 - pH) - s.beta * (pH - 7.40); }
       function f(pH) { var h = HC(pH); return h <= 0 ? -1 : 6.1 + Math.log10(h / (0.03 * P(pH))) - pH; }
@@ -68,7 +68,7 @@ Sims.register('mj-davenport-chart', {
       draw();
     }
     function solveG(M, gr, gk) {
-      var cr = 124 * gr, ck = 99 * gk;
+      var cr = 85 * gr, ck = 99 * gk;
       function P(pH) { return Math.max(5, M.p + cr * (pH - 7.40)); }
       function HC(pH) { return 24 - M.acid + ck * (7.40 - pH) - M.beta * (pH - 7.40); }
       var lo = 6.6, hi = 8.0;

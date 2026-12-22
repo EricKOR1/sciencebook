@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" role="img" aria-labelledby="t-aphys-9-two-loops d-aphys-9-two-loops">
   <title id="t-aphys-9-two-loops">그림 동물생리학 9-12 두 개의 조절 고리 — 삼투 농도와 체액량</title>
-  <desc id="d-aphys-9-two-loops">위는 삼투 농도 고리이다. 교란(물 섭취·발한) → 혈장 삼투 농도 → 시상하부 삼투 수용기 → ADH·갈증 → 집합관 아쿠아포린-2 → 자유수 재흡수가 다시 혈장 삼투 농도를 되돌린다(음성 되먹임, 막대 끝). 아래는 체액량 고리로, 교란(출혈·소금 섭취) → 세포 외액량·동맥압 → 압력 수용기·치밀반·수입 세동맥 장력 → 레닌 → 앤지오텐신 Ⅱ(수출 세동맥 수축, NHE3, 알도스테론, 갈증·ADH 의 네 갈래) → Na⁺ 재흡수로 체액량을 되돌린다. ANP 는 심방이 늘어나면 나와 레닌·알도스테론·집합관 Na⁺ 재흡수를 억제한다. 감지하는 양은 각각 삼투 농도 약 1 %, 혈량·압력 약 5~10 % 의 변화이다.</desc>
+  <desc id="d-aphys-9-two-loops">위는 삼투 농도 고리이다. 교란(물 섭취·발한) → 혈장 삼투 농도 → 시상하부 삼투 수용기 → ADH·갈증 → 집합관 아쿠아포린-2 → 자유수 재흡수가 다시 혈장 삼투 농도를 되돌린다(음성 되먹임, 막대 끝). 아래는 체액량 고리로, 교란(출혈·소금 섭취) → 세포 외액량·동맥압 → 압력 수용기·치밀반·수입 세동맥 장력 ⊣ 레닌(늘어남이나 NaCl 이 줄면 레닌이 는다) → 앤지오텐신 Ⅱ(수출 세동맥 수축, NHE3, 알도스테론, 갈증·ADH 의 네 갈래) → Na⁺ 재흡수 → 세포 외액량으로 이어져, 고리 안의 억제 한 곳이 음성 되먹임을 만든다. ANP 는 심방이 늘어나면 나와 레닌·알도스테론·집합관 Na⁺ 재흡수를 억제한다. 감지하는 양은 각각 삼투 농도 약 1 %, 혈량·압력 약 5~10 % 의 변화이다.</desc>
   <style>.aphys-9-two-loops-t{font-size:15px;fill:var(--fig-ink)} .aphys-9-two-loops-s{font-size:14px;fill:var(--fig-muted)} .aphys-9-two-loops-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .aphys-9-two-loops-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .aphys-9-two-loops-m{font-size:14px;fill:var(--fig-ink)}</style>
   <text x="36" y="40" text-anchor="start" class="aphys-9-two-loops-b">삼투 농도 고리 — 물을 움직인다 (감지: 삼투 농도 약 1 % 변화)</text>
   <rect x="36" y="58" width="94" height="66" rx="7" style="fill:var(--fig-paper);stroke:var(--fig-muted);stroke-width:1.6"/>
@@ -56,8 +56,8 @@
   <polygon points="252,287 244,283 244,291" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
   <rect x="366" y="254" width="94" height="66" rx="7" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.6"/>
   <text x="413" y="292" text-anchor="middle" class="aphys-9-two-loops-s">레닌</text>
-  <line x1="348" y1="287" x2="354" y2="287" style="fill:none;stroke:var(--fig-green);stroke-width:1.8"/>
-  <polygon points="362,287 354,283 354,291" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
+  <line x1="348" y1="287" x2="362" y2="287" style="fill:none;stroke:var(--fig-green);stroke-width:1.8"/>
+  <line x1="362" y1="279" x2="362" y2="295" style="fill:none;stroke:var(--fig-green);stroke-width:2.4"/>
   <rect x="476" y="254" width="94" height="66" rx="7" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.6"/>
   <text x="523" y="292" text-anchor="middle" class="aphys-9-two-loops-s">앤지오텐신 Ⅱ</text>
   <line x1="458" y1="287" x2="464" y2="287" style="fill:none;stroke:var(--fig-green);stroke-width:1.8"/>
@@ -67,9 +67,9 @@
   <line x1="568" y1="287" x2="574" y2="287" style="fill:none;stroke:var(--fig-green);stroke-width:1.8"/>
   <polygon points="582,287 574,283 574,291" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
   <polyline points="680,287 700,287 700,478 193,478" style="fill:none;stroke:var(--fig-red);stroke-width:1.8"/>
-  <line x1="193" y1="478" x2="193" y2="326" style="fill:none;stroke:var(--fig-red);stroke-width:1.8"/>
-  <line x1="184" y1="326" x2="202" y2="326" style="fill:none;stroke:var(--fig-red);stroke-width:2.4"/>
-  <text x="448" y="498" text-anchor="middle" class="aphys-9-two-loops-s" style="fill:var(--fig-red)">음성 되먹임 — 체액량을 되돌린다</text>
+  <line x1="193" y1="478" x2="193" y2="332" style="fill:none;stroke:var(--fig-red);stroke-width:1.8"/>
+  <polygon points="193,324 189,332 197,332" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1"/>
+  <text x="448" y="498" text-anchor="middle" class="aphys-9-two-loops-s" style="fill:var(--fig-red)">음성 되먹임 — 체액량을 되돌린다(감지기 ⊣ 레닌)</text>
   <line x1="486" y1="320" x2="486" y2="447" style="fill:none;stroke:var(--fig-green);stroke-width:1.5"/>
   <rect x="508" y="338" width="180" height="26" rx="5" style="fill:var(--fig-panel);stroke:var(--fig-green);stroke-width:1.2"/>
   <text x="598" y="356" text-anchor="middle" class="aphys-9-two-loops-s">수출 세동맥 수축</text>

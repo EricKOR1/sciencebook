@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 600" role="img" aria-labelledby="t-pphys-7-clock-circuit d-pphys-7-clock-circuit">
+  <title id="t-pphys-7-clock-circuit">그림 식물생리학 7-7 애기장대 시계 회로(모식)</title>
+  <desc id="d-pphys-7-clock-circuit">위 띠는 하루 시간 축(ZT 0 새벽 → 정오 → ZT 12 해 질 녘 → 자정)이다. 아래 원에는 봉우리 시각 순서대로 CCA1/LHY(새벽), PRR9 → PRR7 → PRR5(아침 ~ 오후), TOC1(저녁), 저녁 복합체 ELF3–ELF4–LUX(밤)를 놓았다. 막대 끝 선은 억제이다: CCA1/LHY ⊣ TOC1, ⊣ 저녁 복합체(ELF4·LUX); PRR9/7/5 ⊣ CCA1/LHY; TOC1 ⊣ CCA1/LHY; 저녁 복합체 ⊣ PRR9, ⊣ PIF4. 빛은 phyB·CRY 를 거쳐 PRR9 와 CCA1 의 전사를 올리고, ZTL 은 어둠에서 TOC1 단백질을 분해로 보낸다(빛에서는 GI 와 붙어 안정). 출력은 CO(광주기, ⑩)와 PIF4(신장)이다.</desc>
+  <style>.pphys-7-clock-circuit-t{font-size:15px;fill:var(--fig-ink)} .pphys-7-clock-circuit-s{font-size:14px;fill:var(--fig-muted)} .pphys-7-clock-circuit-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .pphys-7-clock-circuit-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .pphys-7-clock-circuit-m{font-size:14px;fill:var(--fig-ink)}</style>
+  <rect x="110" y="44" width="250" height="16" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.2"/>
+  <rect x="360" y="44" width="250" height="16" rx="0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="110" y1="60" x2="110" y2="66" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="110" y="82" text-anchor="middle" class="pphys-7-clock-circuit-s">ZT 0 새벽</text>
+  <line x1="235" y1="60" x2="235" y2="66" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="235" y="82" text-anchor="middle" class="pphys-7-clock-circuit-s">정오</text>
+  <line x1="360" y1="60" x2="360" y2="66" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="360" y="82" text-anchor="middle" class="pphys-7-clock-circuit-s">ZT 12 해 질 녘</text>
+  <line x1="485" y1="60" x2="485" y2="66" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="485" y="82" text-anchor="middle" class="pphys-7-clock-circuit-s">자정</text>
+  <line x1="610" y1="60" x2="610" y2="66" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="610" y="82" text-anchor="middle" class="pphys-7-clock-circuit-s">ZT 24</text>
+  <text x="100" y="57" text-anchor="end" class="pphys-7-clock-circuit-s">하루</text>
+  <circle cx="330" cy="330" r="168" style="fill:none;stroke:var(--fig-line);stroke-width:1.2;stroke-dasharray:4 4"/>
+  <line x1="269.8" y1="173.2" x2="287.4" y2="167.9" style="fill:none;stroke:var(--fig-line);stroke-width:1.2"/>
+  <polygon points="295.1,165.7 286.3,164.1 288.5,171.8" style="fill:var(--fig-line);stroke:var(--fig-line);stroke-width:1"/>
+  <rect x="297.3" y="142.1" width="118" height="44" rx="8" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.8"/>
+  <text x="356.3" y="161.1" text-anchor="middle" class="pphys-7-clock-circuit-b">CCA1/LHY</text>
+  <text x="356.3" y="179.1" text-anchor="middle" class="pphys-7-clock-circuit-s">새벽</text>
+  <rect x="442.7" y="231.7" width="74" height="44" rx="8" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.8"/>
+  <text x="479.7" y="250.7" text-anchor="middle" class="pphys-7-clock-circuit-b">PRR9</text>
+  <text x="479.7" y="268.7" text-anchor="middle" class="pphys-7-clock-circuit-s">아침</text>
+  <rect x="458.9" y="334.3" width="74" height="44" rx="8" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.8"/>
+  <text x="495.9" y="353.3" text-anchor="middle" class="pphys-7-clock-circuit-b">PRR7</text>
+  <text x="495.9" y="371.3" text-anchor="middle" class="pphys-7-clock-circuit-s">낮</text>
+  <rect x="411.8" y="426.8" width="74" height="44" rx="8" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.8"/>
+  <text x="448.8" y="445.8" text-anchor="middle" class="pphys-7-clock-circuit-b">PRR5</text>
+  <text x="448.8" y="463.8" text-anchor="middle" class="pphys-7-clock-circuit-s">오후</text>
+  <rect x="266.1" y="474.6" width="84" height="44" rx="8" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.8"/>
+  <text x="308.1" y="493.6" text-anchor="middle" class="pphys-7-clock-circuit-b">TOC1</text>
+  <text x="308.1" y="511.6" text-anchor="middle" class="pphys-7-clock-circuit-s">저녁</text>
+  <rect x="88.4" y="286.1" width="150" height="44" rx="8" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.8"/>
+  <text x="163.4" y="305.1" text-anchor="middle" class="pphys-7-clock-circuit-b">저녁 복합체</text>
+  <text x="163.4" y="323.1" text-anchor="middle" class="pphys-7-clock-circuit-s">ELF3–ELF4–LUX(밤)</text>
+  <line x1="349.1" y1="213.6" x2="313.2" y2="460.9" style="fill:none;stroke:var(--fig-red);stroke-width:2"/>
+  <line x1="322.1" y1="462.2" x2="304.3" y2="459.6" style="fill:none;stroke:var(--fig-red);stroke-width:2.6"/>
+  <line x1="308.2" y1="200" x2="198.7" y2="281.7" style="fill:none;stroke:var(--fig-red);stroke-width:2"/>
+  <line x1="204.1" y1="289" x2="193.3" y2="274.5" style="fill:none;stroke:var(--fig-red);stroke-width:2.6"/>
+  <line x1="314.4" y1="453" x2="347.1" y2="227.4" style="fill:none;stroke:var(--fig-red);stroke-width:2"/>
+  <line x1="338.2" y1="226.1" x2="356" y2="228.7" style="fill:none;stroke:var(--fig-red);stroke-width:2.6"/>
+  <line x1="459.9" y1="338.3" x2="418.3" y2="180.1" style="fill:none;stroke:var(--fig-red);stroke-width:2"/>
+  <line x1="409.6" y1="182.4" x2="427" y2="177.8" style="fill:none;stroke:var(--fig-red);stroke-width:2.6"/>
+  <text x="456.1" y="286.2" text-anchor="middle" class="pphys-7-clock-circuit-s" style="fill:var(--fig-red)">PRR9/7/5 ⊣</text>
+  <line x1="228.5" y1="296.9" x2="434.4" y2="261.5" style="fill:none;stroke:var(--fig-red);stroke-width:2"/>
+  <line x1="432.8" y1="252.6" x2="435.9" y2="270.4" style="fill:none;stroke:var(--fig-red);stroke-width:2.6"/>
+  <line x1="497.7" y1="275.7" x2="508.3" y2="326.5" style="fill:none;stroke:var(--fig-muted);stroke-width:1.4;stroke-dasharray:4 3"/>
+  <polygon points="509.9,334.3 512.2,325.6 504.4,327.3" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1"/>
+  <line x1="513.9" y1="378.3" x2="468.6" y2="421.3" style="fill:none;stroke:var(--fig-muted);stroke-width:1.4;stroke-dasharray:4 3"/>
+  <polygon points="462.8,426.8 471.4,424.2 465.8,418.4" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1"/>
+  <text x="541.9" y="360.3" text-anchor="start" class="pphys-7-clock-circuit-s">차례로</text>
+  <text x="541.9" y="376.3" text-anchor="start" class="pphys-7-clock-circuit-s">봉우리</text>
+  <circle cx="70" cy="150" r="15" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.6"/>
+  <line x1="89" y1="150" x2="96" y2="150" style="fill:none;stroke:var(--fig-amber);stroke-width:1.6"/>
+  <line x1="83.4" y1="163.4" x2="88.4" y2="168.4" style="fill:none;stroke:var(--fig-amber);stroke-width:1.6"/>
+  <line x1="70" y1="169" x2="70" y2="176" style="fill:none;stroke:var(--fig-amber);stroke-width:1.6"/>
+  <line x1="56.6" y1="163.4" x2="51.6" y2="168.4" style="fill:none;stroke:var(--fig-amber);stroke-width:1.6"/>
+  <line x1="51" y1="150" x2="44" y2="150" style="fill:none;stroke:var(--fig-amber);stroke-width:1.6"/>
+  <line x1="56.6" y1="136.6" x2="51.6" y2="131.6" style="fill:none;stroke:var(--fig-amber);stroke-width:1.6"/>
+  <line x1="70" y1="131" x2="70" y2="124" style="fill:none;stroke:var(--fig-amber);stroke-width:1.6"/>
+  <line x1="83.4" y1="136.6" x2="88.4" y2="131.6" style="fill:none;stroke:var(--fig-amber);stroke-width:1.6"/>
+  <text x="70" y="196" text-anchor="middle" class="pphys-7-clock-circuit-b">빛</text>
+  <text x="70" y="214" text-anchor="middle" class="pphys-7-clock-circuit-s">phyB · CRY</text>
+  <line x1="98" y1="144" x2="288.3" y2="167.1" style="fill:none;stroke:var(--fig-green);stroke-width:1.8"/>
+  <polygon points="296.3,168.1 288.8,163.1 287.9,171.1" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
+  <line x1="98" y1="158" x2="431.9" y2="237.9" style="fill:none;stroke:var(--fig-green);stroke-width:1.8"/>
+  <polygon points="439.7,239.7 432.8,234 431,241.8" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
+  <text x="162" y="200" text-anchor="start" class="pphys-7-clock-circuit-s" style="fill:var(--fig-green)">전사 유도</text>
+  <rect x="416.1" y="506.6" width="100" height="40" rx="8" style="fill:var(--fig-panel);stroke:var(--fig-teal);stroke-width:1.8"/>
+  <text x="466.1" y="531.6" text-anchor="middle" class="pphys-7-clock-circuit-b">ZTL</text>
+  <line x1="414.1" y1="520.6" x2="354.1" y2="502.6" style="fill:none;stroke:var(--fig-teal);stroke-width:2"/>
+  <line x1="351.5" y1="511.2" x2="356.7" y2="493.9" style="fill:none;stroke:var(--fig-teal);stroke-width:2.6"/>
+  <text x="466.1" y="564.6" text-anchor="middle" class="pphys-7-clock-circuit-s" style="fill:var(--fig-teal)">TOC1 단백질 분해(어둠)</text>
+  <text x="466.1" y="581.6" text-anchor="middle" class="pphys-7-clock-circuit-s" style="fill:var(--fig-teal)">빛: GI 와 붙어 안정</text>
+  <rect x="542" y="450" width="116" height="40" rx="8" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.8"/>
+  <text x="600" y="475" text-anchor="middle" class="pphys-7-clock-circuit-m">PIF4(신장)</text>
+  <line x1="239.4" y1="316.1" x2="540" y2="470" style="fill:none;stroke:var(--fig-red);stroke-width:2"/>
+  <line x1="544.1" y1="462" x2="535.9" y2="478" style="fill:none;stroke:var(--fig-red);stroke-width:2.6"/>
+  <rect x="530" y="158" width="140" height="44" rx="8" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.8"/>
+  <text x="600" y="177" text-anchor="middle" class="pphys-7-clock-circuit-m">CO 전사(오후)</text>
+  <text x="600" y="195" text-anchor="middle" class="pphys-7-clock-circuit-s">GI·FKF1 경유(⑩)</text>
+  <line x1="488.8" y1="436.8" x2="526.8" y2="193.9" style="fill:none;stroke:var(--fig-green);stroke-width:1.8"/>
+  <polygon points="528,186 522.8,193.3 530.7,194.5" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
+  <text x="600" y="148" text-anchor="middle" class="pphys-7-clock-circuit-s">시계 출력</text>
+  <text x="600" y="506" text-anchor="middle" class="pphys-7-clock-circuit-s">밤에 저녁 복합체가 누름</text>
+  <line x1="40" y1="581" x2="70" y2="581" style="fill:none;stroke:var(--fig-red);stroke-width:2"/>
+  <line x1="70" y1="572" x2="70" y2="590" style="fill:none;stroke:var(--fig-red);stroke-width:2.6"/>
+  <text x="78" y="586" text-anchor="start" class="pphys-7-clock-circuit-s">억제</text>
+  <line x1="130" y1="581" x2="152" y2="581" style="fill:none;stroke:var(--fig-green);stroke-width:1.8"/>
+  <polygon points="160,581 152,577 152,585" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
+  <text x="168" y="586" text-anchor="start" class="pphys-7-clock-circuit-s">유도·출력</text>
+  <line x1="250" y1="581" x2="272" y2="581" style="fill:none;stroke:var(--fig-muted);stroke-width:1.4;stroke-dasharray:4 3"/>
+  <polygon points="280,581 272,577 272,585" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1"/>
+  <text x="288" y="586" text-anchor="start" class="pphys-7-clock-circuit-s">봉우리 순서</text>
+  <text x="700" y="586" text-anchor="end" class="pphys-7-clock-circuit-s">원 둘레 위치 = 봉우리 시각</text>
+</svg>

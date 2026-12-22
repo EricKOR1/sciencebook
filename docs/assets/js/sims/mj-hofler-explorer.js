@@ -134,6 +134,7 @@ Sims.register('mj-hofler-explorer', {
       var base = Math.min(r.w * 0.34, r.h * 0.34);
       var amp = 4;  // 부피 변화 과장 배율(선 길이)
       var sw = 1 + amp * (Math.cbrt(Math.max(m.v, 1)) - 1);
+      sw = Math.min(sw, (r.w / 2 - 6) / (base * 1.15), (r.h / 2 - 24) / (base * 0.85));   // 칸 밖으로 넘치지 않게
       var wx = base * 1.15 * sw, wy = base * 0.85 * sw;
       ctx.fillStyle = T.figSoftTeal; ctx.strokeStyle = T.figAmber; ctx.lineWidth = 6;
       roundRect(cx - wx, cy - wy, 2 * wx, 2 * wy, 8); ctx.fill(); ctx.stroke();

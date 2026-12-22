@@ -2,6 +2,7 @@
   <title id="t-pphys-6-jaz-feedback-time">그림 식물생리학 6-11 예제 11 — JAZ 되먹임이 만드는 일시적 반응</title>
   <desc id="d-pphys-6-jaz-feedback-time">가로축은 상처 뒤 시간(0 ~ 4 h), 왼쪽 세로축은 JAZ 양 J(0 ~ 5, 파랑), 오른쪽 세로축은 자유 MYC2 분율 m(0 ~ 1, 빨강)이다. J 는 5 에서 지수적으로 줄어 1 h 에 1.11 이 되고, 그 뒤 JAZ 전사가 나타나 3 으로 다가간다. m 은 0.17 에서 1 h 에 0.47 로 솟았다가 0.25 로 가라앉는다. 점선은 되먹임이 없을 때(합성 1 그대로)로, J 는 0.5 로 줄고 m 은 0.67 로 계속 오른다. 위쪽은 회로 모식이다.</desc>
   <style>.pphys-6-jaz-feedback-time-t{font-size:15px;fill:var(--fig-ink)} .pphys-6-jaz-feedback-time-s{font-size:14px;fill:var(--fig-muted)} .pphys-6-jaz-feedback-time-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .pphys-6-jaz-feedback-time-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .pphys-6-jaz-feedback-time-m{font-size:14px;fill:var(--fig-ink)}</style>
+  <style>.pphys-6-jaz-feedback-time-s,.pphys-6-jaz-feedback-time-b{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}</style>
   <rect x="60" y="18" width="90" height="28" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.4"/>
   <text x="105" y="37" text-anchor="middle" class="pphys-6-jaz-feedback-time-s" style="fill:var(--fig-ink)">JA-Ile</text>
   <rect x="190" y="18" width="90" height="28" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.4"/>
@@ -85,7 +86,7 @@
   <text x="205.5" y="353.7" text-anchor="start" class="pphys-6-jaz-feedback-time-s" style="fill:var(--fig-blue)">J 1.11</text>
   <text x="191.5" y="252.5" text-anchor="end" class="pphys-6-jaz-feedback-time-s" style="fill:var(--fig-red)">m 0.47</text>
   <text x="90" y="369.7" text-anchor="start" class="pphys-6-jaz-feedback-time-s" style="fill:var(--fig-red)">m 0.17</text>
-  <text x="544.1" y="217.3" text-anchor="end" class="pphys-6-jaz-feedback-time-s" style="fill:var(--fig-blue)">J → 3</text>
+  <text x="544.1" y="246.3" text-anchor="end" class="pphys-6-jaz-feedback-time-s" style="fill:var(--fig-blue)">J → 3</text>
   <text x="544.1" y="345.5" text-anchor="end" class="pphys-6-jaz-feedback-time-s" style="fill:var(--fig-red)">m → 0.25</text>
   <text x="544.1" y="197.6" text-anchor="end" class="pphys-6-jaz-feedback-time-s" style="fill:var(--fig-red)">되먹임 없음: m → 0.67</text>
   <text x="544.1" y="363" text-anchor="end" class="pphys-6-jaz-feedback-time-s" style="fill:var(--fig-blue)">되먹임 없음: J → 0.5</text>

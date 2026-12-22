@@ -56,8 +56,8 @@ Sims.register('mj-lockhart-growth', {
     function model() {
       var drive = st.po + st.pi - st.Y;
       var rg = drive > 0 ? st.phi * st.Lr / (st.phi + st.Lr) * drive : 0;
-      var pp = drive > 0 ? st.Y + rg / st.phi : st.po + st.pi;   // 자라지 않으면 바깥과 평형(Ψp = Ψₒ + π)
-      return { drive: drive, rg: rg, pp: pp, psw: pp - st.pi, gap: rg / st.Lr };
+      var pp = drive > 0 ? st.Y + rg / st.phi : Math.max(0, st.po + st.pi);   // 자라지 않으면 바깥과 평형(Ψp = Ψₒ + π, 음이 되면 원형질 분리로 0)
+      return { drive: drive, rg: rg, pp: pp, psw: drive > 0 ? pp - st.pi : st.po, gap: rg / st.Lr };
     }
     var m = null;
     function changed(force) {
@@ -134,8 +134,8 @@ Sims.register('mj-lockhart-growth', {
     function timeG(T, r) {
       var ymax = 1;
       runs.forEach(function (u) { ymax = Math.max(ymax, Math.exp(u.rg * u.t)); });
-      ymax = ymax <= 2 ? 2 : ymax <= 4 ? 4 : ymax <= 8 ? 8 : ymax <= 16 ? 16 : Math.ceil(ymax / 50) * 50;
-      var yt = []; var stp = ymax <= 2 ? 0.25 : ymax <= 4 ? 0.5 : ymax <= 8 ? 1 : ymax <= 16 ? 2 : ymax / 5;
+      ymax = ymax <= 2 ? 2 : ymax <= 4 ? 4 : ymax <= 8 ? 8 : 16;   // 16 배를 넘는 부분은 칸 밖으로 잘린다
+      var yt = []; var stp = ymax <= 2 ? 0.25 : ymax <= 4 ? 0.5 : ymax <= 8 ? 1 : 2;
       for (var v = 1; v <= ymax + 1e-9; v += stp) yt.push(+v.toFixed(2));
       var a = axes(T, r, 0, TMAX, 1, ymax, [0, 3, 6, 9, 12], yt, '시간 (h)', '세포 부피 (처음 = 1)', function (v) { return String(v); }, function (v) { return v % 1 ? v.toFixed(2) : String(v); });
       ctx.save(); ctx.beginPath(); ctx.rect(a.L, a.Tp, a.R - a.L, a.B - a.Tp); ctx.clip();

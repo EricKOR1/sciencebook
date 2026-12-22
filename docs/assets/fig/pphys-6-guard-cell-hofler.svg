@@ -2,6 +2,7 @@
   <title id="t-pphys-6-guard-cell-hofler">그림 식물생리학 6-4 예제 4 — 이온을 잃은 공변세포의 새 평형(회플러 도표)</title>
   <desc id="d-pphys-6-guard-cell-hofler">가로축은 공변세포 부피(3.5 ~ 5.5 pL), 세로축은 퍼텐셜(MPa)이다. 초록 직선은 벽의 팽압 Ψp = 1.46 + 4(V − 5.0)/5.0, 파란 곡선은 용질 퍼텐셜(점선: 열린 상태 삼투질 3.75 pmol, 실선: 닫힌 뒤 1.95 pmol), 보라 곡선은 둘을 더한 Ψw(점선 열린 상태, 실선 닫힌 뒤), 주황 가로 점선은 아포플라스트 −0.40 MPa 이다. 처음 평형은 5.0 pL(Ψp 1.46, Ψs −1.86), 부피를 고정하면 Ψs −0.97 이라 필요한 Ψp 는 0.57 로 벽의 팽압보다 낮다. 물이 나가 4.14 pL(Ψp 0.77, Ψs −1.17)에서 다시 Ψw = −0.40 이 된다. 오른쪽 막대는 빠진 이온 K⁺ 1.0, Cl⁻ 0.60, 말산 이온 0.20 pmol.</desc>
   <style>.pphys-6-guard-cell-hofler-t{font-size:15px;fill:var(--fig-ink)} .pphys-6-guard-cell-hofler-s{font-size:14px;fill:var(--fig-muted)} .pphys-6-guard-cell-hofler-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .pphys-6-guard-cell-hofler-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .pphys-6-guard-cell-hofler-m{font-size:14px;fill:var(--fig-ink)}</style>
+  <style>.pphys-6-guard-cell-hofler-s,.pphys-6-guard-cell-hofler-b{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}</style>
   <line x1="80" y1="40" x2="80" y2="400" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
   <line x1="185" y1="40" x2="185" y2="400" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
   <line x1="290" y1="40" x2="290" y2="400" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
@@ -86,23 +87,23 @@
   <text x="118" y="80" text-anchor="start" class="pphys-6-guard-cell-hofler-s">Ψs(실선 닫힌 뒤, 점선 처음)</text>
   <line x1="90" y1="95" x2="112" y2="95" style="fill:none;stroke:var(--fig-violet);stroke-width:2.4"/>
   <text x="118" y="100" text-anchor="start" class="pphys-6-guard-cell-hofler-s">Ψw = Ψp + Ψs</text>
-  <text x="625" y="52" text-anchor="middle" class="pphys-6-guard-cell-hofler-b">빠진 이온 (pmol)</text>
+  <text x="625" y="50" text-anchor="middle" class="pphys-6-guard-cell-hofler-b">빠진 이온 (pmol)</text>
   <line x1="570" y1="320" x2="700" y2="320" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <line x1="570" y1="70" x2="570" y2="320" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="570" y1="92" x2="570" y2="320" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
   <line x1="565" y1="320" x2="570" y2="320" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
   <text x="562" y="325" text-anchor="end" class="pphys-6-guard-cell-hofler-s">0.0</text>
-  <line x1="565" y1="195" x2="570" y2="195" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="562" y="200" text-anchor="end" class="pphys-6-guard-cell-hofler-s">0.5</text>
-  <line x1="565" y1="70" x2="570" y2="70" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="562" y="75" text-anchor="end" class="pphys-6-guard-cell-hofler-s">1.0</text>
-  <rect x="582" y="70" width="28" height="250" rx="0" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.5"/>
-  <text x="596" y="64" text-anchor="middle" class="pphys-6-guard-cell-hofler-s">1.0</text>
+  <line x1="565" y1="206" x2="570" y2="206" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="562" y="211" text-anchor="end" class="pphys-6-guard-cell-hofler-s">0.5</text>
+  <line x1="565" y1="92" x2="570" y2="92" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="562" y="97" text-anchor="end" class="pphys-6-guard-cell-hofler-s">1.0</text>
+  <rect x="582" y="92" width="28" height="228" rx="0" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.5"/>
+  <text x="596" y="86" text-anchor="middle" class="pphys-6-guard-cell-hofler-s">1.0</text>
   <text x="596" y="340" text-anchor="middle" class="pphys-6-guard-cell-hofler-s">K⁺</text>
-  <rect x="622" y="170" width="28" height="150" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.5"/>
-  <text x="636" y="164" text-anchor="middle" class="pphys-6-guard-cell-hofler-s">0.60</text>
+  <rect x="622" y="183.2" width="28" height="136.8" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.5"/>
+  <text x="636" y="177.2" text-anchor="middle" class="pphys-6-guard-cell-hofler-s">0.60</text>
   <text x="636" y="340" text-anchor="middle" class="pphys-6-guard-cell-hofler-s">Cl⁻</text>
-  <rect x="662" y="270" width="28" height="50" rx="0" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.5"/>
-  <text x="676" y="264" text-anchor="middle" class="pphys-6-guard-cell-hofler-s">0.2</text>
+  <rect x="662" y="274.4" width="28" height="45.6" rx="0" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.5"/>
+  <text x="676" y="268.4" text-anchor="middle" class="pphys-6-guard-cell-hofler-s">0.2</text>
   <text x="676" y="340" text-anchor="middle" class="pphys-6-guard-cell-hofler-s">말산</text>
   <text x="625" y="366" text-anchor="middle" class="pphys-6-guard-cell-hofler-s">양전하 1.00 = 음전하</text>
   <text x="625" y="384" text-anchor="middle" class="pphys-6-guard-cell-hofler-s">0.60 + 2 × 0.20</text>

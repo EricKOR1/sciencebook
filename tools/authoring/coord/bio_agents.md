@@ -153,3 +153,4 @@
 - R 끝: pphys-8(1479줄; 내침수 벼 보급 시점·Q10 구간·MeJA 구제 수위 수정, 가리킴 번호 확정). 시작: V pphys-8
 - V 끝: pphys-5(그림 23·시뮬 mj-canalization-grid, mj-auxin-polar-relay; 어긋남 0). 시작: VR pphys-5
 - V 끝: pphys-4(그림 17·시뮬 mj-starch-night-budget, mj-sink-competition-bench; 어긋남 0). 시작: VR pphys-4
+- VR 끝: pphys-3(C₄ A–Cᵢ 곡선 식 교체, 예제 앞 그림·caption 의 답 수치 제거, 파쿼 시뮬 Cᵢ<Γ* 구간 수정). 시작: W micro-4

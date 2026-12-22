@@ -7,7 +7,7 @@ Sims.register('mj-spac-hydraulics', {
     var RB = { soil: 0.005, root: 0.050, stem: 0.030, leaf: 0.040 };
     var PTH = -1.8, CAP = 2.0, PSI_FAIL = -8;
     var st = { ps: -0.5, vpd: 1.5, gs: 0.25, h: 10, p50: -2.5, a: 2, bexp: 2.64, auto: false };
-    var psi = 0, psiMin = 0, E = 0, S = 0, failed = false, pts = [];
+    var psi = 0, psiMin = 0, E = 0, S = 0, failed = false, pts = [], pend = false;
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.55 : 0.5; }, label: '경로를 따라 본 수분 퍼텐셜, 줄기 전도도 손실, 기록한 잎 Ψ–증산 점' });
     var ctx = cv.ctx;
     var rPsi = api.readout('잎 Ψ ');
@@ -38,7 +38,7 @@ Sims.register('mj-spac-hydraulics', {
     var bA = api.button('기공 자동 조절(문턱 −1.8 MPa)', function (b) { st.auto = !st.auto; b.setAttribute('aria-pressed', st.auto ? 'true' : 'false'); kick(); }, { parent: g3, toggle: true, pressed: false });
     var g4 = api.group();
     api.button('이 상태 기록', function () { record(); }, { parent: g4, primary: true });
-    api.button('기록 지우기', function () { pts = []; draw(); }, { parent: g4 });
+    api.button('기록 지우기', function () { pts = []; pend = false; draw(); }, { parent: g4 });
     api.button('물관 회복(새 물관)', function () { psiMin = Math.min(0, psi); failed = false; if (psi <= PSI_FAIL + 1e-9) { psi = st.ps - 0.0098 * st.h; psiMin = Math.min(0, psi); } kick(); }, { parent: g4 });
 
     function rsoil() { return st.ps < -0.2 ? RB.soil * Math.pow(st.ps / -0.2, st.bexp) : RB.soil; }
@@ -91,6 +91,7 @@ Sims.register('mj-spac-hydraulics', {
       }
       E = transp(); S = supply(psi);
       update();
+      if (pend && (failed || Math.abs(S - E) < 0.02)) record();
       if (!failed && Math.abs(S - E) < 1e-4) L.pause();
       if (failed) L.pause();
     });
@@ -100,7 +101,9 @@ Sims.register('mj-spac-hydraulics', {
     }
     function record() {
       var steadyNow = !failed && Math.abs(S - E) < 0.02;
-      if (!steadyNow) { rSt.set(failed ? '수리 실패 — 기록할 정상 상태가 없음' : '아직 변하는 중 — 멈춘 뒤 기록'); return; }
+      // 아직 변하는 중이면 기록을 걸어 두었다가 정상 상태가 되는 순간 찍는다(실패하면 취소)
+      if (!steadyNow) { pend = !failed && !api.reduced; rSt.set(failed ? '수리 실패 — 기록할 정상 상태가 없음' : '정상 상태가 되면 기록한다'); return; }
+      pend = false;
       pts.push({ x: psi, y: E, ps: st.ps });
       draw();
     }
@@ -112,7 +115,7 @@ Sims.register('mj-spac-hydraulics', {
       rG.set((E / (st.vpd / 101.3 * 1000)).toFixed(3));
       rP.set((100 * (1 - frac(psiMin))).toFixed(0) + ' %');
       rM.set(f2(emax()));
-      rSt.set(failed ? '수리 실패(전도도 거의 0)' : (Math.abs(S - E) < 0.02 ? '정상 상태' : (S < E ? '잎 Ψ 하락 중' : '잎 Ψ 회복 중')));
+      rSt.set(failed ? '수리 실패(전도도 거의 0)' : (Math.abs(S - E) < 0.02 ? '정상 상태' : (S < E ? '잎 Ψ 하락 중' : '잎 Ψ 회복 중') + (pend ? ' — 멈추면 기록' : '')));
       draw();
     }
     var COLS = ['figBlue', 'figRed', 'figGreen', 'figViolet', 'figAmber', 'figTeal'];
@@ -157,7 +160,8 @@ Sims.register('mj-spac-hydraulics', {
         var lx = r1.x + dx * (i + 0.5);
         txt(labs[i].split(' ')[0], lx, r1.y + r1.h + 14, T.figInk, 'center', 11, T);
         if (labs[i].indexOf(' ') > 0) txt(labs[i].split(' ')[1], lx, r1.y + r1.h + 27, T.figInk, 'center', 11, T);
-        if (v[i] > ymin) txt(v[i].toFixed(2).replace('-', '−'), lx, Y1(v[i]) - 6, T.figInk, 'center', 11, T);
+        var vy = Y1(v[i]) - 6; if (vy < r1.y + 12) vy = Y1(v[i]) + 15;  // 맨 위에서는 축 제목과 겹치지 않게 선 아래에
+        if (v[i] > ymin) txt(v[i].toFixed(2).replace('-', '−'), lx, vy, T.figInk, 'center', 11, T);
       }
       ctx.setLineDash([6, 4]); ctx.strokeStyle = T.figAmber; ctx.lineWidth = 1.4;
       ctx.beginPath(); ctx.moveTo(r1.x, Y1(PTH)); ctx.lineTo(r1.x + r1.w, Y1(PTH)); ctx.stroke(); ctx.setLineDash([]);

@@ -2,6 +2,7 @@
   <title id="t-pphys-6-aba-dose-response">그림 식물생리학 6-3 예제 2 의 용량–반응 — 분자 적정이 만드는 문턱</title>
   <desc id="d-pphys-6-aba-dose-response">가로축은 앱시스산 농도(0.1 ~ 30 µM, 로그 눈금), 세로축은 켜진 SnRK2 분율이다. 파란 실선은 분자 적정 모형(RT 1.0, PT 0.6, Kd 1.0, Kc 0.001, Ki 0.01 µM)으로, 1 µM 에서 0.087, 1.5 µM 에서 0.29, 2 µM 에서 0.56, 3 µM 에서 0.72, 10 µM 에서 0.84 를 지나는 가파른 S 자이다. 점선은 비교용 점유율 θ = A/(A + Kd) 의 완만한 쌍곡선, 회색 실선은 PT 를 0.75 로 올린 경우로 문턱이 1.5 µM 에서 3 µM 으로 옮겨 간다.</desc>
   <style>.pphys-6-aba-dose-response-t{font-size:15px;fill:var(--fig-ink)} .pphys-6-aba-dose-response-s{font-size:14px;fill:var(--fig-muted)} .pphys-6-aba-dose-response-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .pphys-6-aba-dose-response-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .pphys-6-aba-dose-response-m{font-size:14px;fill:var(--fig-ink)}</style>
+  <style>.pphys-6-aba-dose-response-s,.pphys-6-aba-dose-response-b{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}</style>
   <line x1="90" y1="40" x2="90" y2="350" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
   <line x1="174.7" y1="40" x2="174.7" y2="350" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
   <line x1="267.6" y1="40" x2="267.6" y2="350" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>

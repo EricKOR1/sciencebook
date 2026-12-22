@@ -2,6 +2,7 @@
   <title id="t-pphys-6-q-hydrotime-distribution">그림 식물생리학 6-16 문제 8 의 종자 문턱 분포</title>
   <desc id="d-pphys-6-q-hydrotime-distribution">가로축은 종자 하나하나의 문턱 수분 퍼텐셜 Ψb(−1.6 ~ 0 MPa)이다. 위 그림은 평균 −0.8, 표준 편차 0.2 MPa 인 정규 분포이고, 아래 그림은 앱시스산 처리로 평균을 −0.6 MPa 로 옮긴 분포(회색)이다. 세로 점선은 어느 시각 t 의 문턱선 Ψ − θH/t 로, 그 왼쪽(칠한 부분)이 그때까지 싹튼 종자이다. 문턱선의 위치는 예시이며 문제의 시각과 관계없다.</desc>
   <style>.pphys-6-q-hydrotime-distribution-t{font-size:15px;fill:var(--fig-ink)} .pphys-6-q-hydrotime-distribution-s{font-size:14px;fill:var(--fig-muted)} .pphys-6-q-hydrotime-distribution-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .pphys-6-q-hydrotime-distribution-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .pphys-6-q-hydrotime-distribution-m{font-size:14px;fill:var(--fig-ink)}</style>
+  <style>.pphys-6-q-hydrotime-distribution-s,.pphys-6-q-hydrotime-distribution-b{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}</style>
   <rect x="70" y="40" width="600" height="150" rx="0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
   <line x1="70" y1="190" x2="70" y2="195" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
   <text x="70" y="210" text-anchor="middle" class="pphys-6-q-hydrotime-distribution-s">−1.6</text>

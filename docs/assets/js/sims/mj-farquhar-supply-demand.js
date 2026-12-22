@@ -59,11 +59,13 @@ Sims.register('mj-farquhar-supply-demand', {
     function Ap(p) { return 3 * p.Tp - p.Rd; }
     function Am(c, p) {
       var a = Ac(c, p), b = Aj(c, p), d = Ap(p);
-      if (c < p.G) d = Infinity;   // Cᵢ < Γ* 에서는 TPU 제한을 쓰지 않는다
+      // Cᵢ < Γ* 에서는 (1 − Γ*/Cᵢ) 가 음수라 작은 카복실화 속도가 큰 A 를 준다 — TPU 는 쓰지 않는다
+      if (c < p.G) return Math.max(a, b);
       return Math.min(a, b, d);
     }
     function lim(c, p) {
-      var a = Ac(c, p), b = Aj(c, p), d = c < p.G ? Infinity : Ap(p);
+      var a = Ac(c, p), b = Aj(c, p), d = Ap(p);
+      if (c < p.G) return a >= b ? 0 : 1;
       return a <= b && a <= d ? 0 : (b <= d ? 1 : 2);
     }
     function operate(p, gs, Ca) {

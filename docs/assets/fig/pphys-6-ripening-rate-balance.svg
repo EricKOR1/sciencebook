@@ -2,6 +2,7 @@
   <title id="t-pphys-6-ripening-rate-balance">그림 식물생리학 6-10 예제 10 — 성숙 스위치의 속도 균형과 1-MCP</title>
   <desc id="d-pphys-6-ripening-rate-balance">왼쪽: 가로축은 열매 속 에틸렌 E(0 ~ 3), 세로축은 속도(0 ~ 1.2, 상대 단위)이다. 빨간 실선은 생산 0.02 + E²/(1 + E²), 빨간 점선은 1-MCP 처리 때의 생산 0.02 + 0.6E²/(1 + E²), 검은 직선은 제거 0.4E 이다. 교점 0.059 와 2.08 은 안정(검은 원), 0.410 은 불안정한 문턱(흰 원), 1-MCP 의 교점은 0.054 하나뿐이다. 가로축 아래 화살표는 E 가 움직이는 방향이다. 오른쪽: 바깥 에틸렌 펄스(회색 띠) 동안 E 를 0.3 또는 0.6 까지 올렸다가 멈춘 뒤의 시간 경과로, 0.3 은 0.059 로 돌아가고 0.6 은 2.08 로 올라간다.</desc>
   <style>.pphys-6-ripening-rate-balance-t{font-size:15px;fill:var(--fig-ink)} .pphys-6-ripening-rate-balance-s{font-size:14px;fill:var(--fig-muted)} .pphys-6-ripening-rate-balance-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .pphys-6-ripening-rate-balance-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .pphys-6-ripening-rate-balance-m{font-size:14px;fill:var(--fig-ink)}</style>
+  <style>.pphys-6-ripening-rate-balance-s,.pphys-6-ripening-rate-balance-b{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}</style>
   <line x1="80" y1="40" x2="80" y2="360" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
   <line x1="143.3" y1="40" x2="143.3" y2="360" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
   <line x1="206.7" y1="40" x2="206.7" y2="360" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
@@ -54,12 +55,14 @@
   <circle cx="132" cy="316.2" r="6" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.8"/>
   <circle cx="343.6" cy="138" r="6" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1.8"/>
   <circle cx="86.9" cy="354.2" r="4" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1"/>
-  <text x="95.5" y="307.3" text-anchor="start" class="pphys-6-ripening-rate-balance-s">0.059</text>
-  <text x="95.5" y="325.3" text-anchor="start" class="pphys-6-ripening-rate-balance-s" style="fill:var(--fig-red)">(1-MCP 0.054)</text>
-  <text x="141.9" y="336.3" text-anchor="start" class="pphys-6-ripening-rate-balance-s">0.410 문턱</text>
+  <line x1="87.5" y1="347.7" x2="105.3" y2="264" style="fill:none;stroke:var(--fig-muted);stroke-width:1"/>
+  <text x="105.3" y="242" text-anchor="start" class="pphys-6-ripening-rate-balance-s">0.059 안정</text>
+  <text x="105.3" y="260" text-anchor="start" class="pphys-6-ripening-rate-balance-s" style="fill:var(--fig-red)">(1-MCP: 0.054 하나)</text>
+  <line x1="135.9" y1="320.3" x2="168.7" y2="344" style="fill:none;stroke:var(--fig-muted);stroke-width:1"/>
+  <text x="171.2" y="349" text-anchor="start" class="pphys-6-ripening-rate-balance-s">0.410 문턱</text>
   <text x="351.5" y="160.1" text-anchor="start" class="pphys-6-ripening-rate-balance-s">2.08 안정</text>
-  <text x="276.3" y="98.7" text-anchor="middle" class="pphys-6-ripening-rate-balance-s" style="fill:var(--fig-red)">생산</text>
-  <text x="403" y="210.7" text-anchor="middle" class="pphys-6-ripening-rate-balance-s" style="fill:var(--fig-red)">1-MCP 처리 때 생산</text>
+  <text x="200.3" y="194.7" text-anchor="end" class="pphys-6-ripening-rate-balance-s" style="fill:var(--fig-red)">생산</text>
+  <text x="453.7" y="245.3" text-anchor="end" class="pphys-6-ripening-rate-balance-s" style="fill:var(--fig-red)">1-MCP 처리 때 생산</text>
   <text x="424.5" y="49.3" text-anchor="end" class="pphys-6-ripening-rate-balance-s">제거 0.4E</text>
   <line x1="80" y1="394" x2="460" y2="394" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
   <circle cx="87.4" cy="394" r="4.5" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1.8"/>
