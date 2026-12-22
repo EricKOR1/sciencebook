@@ -61,8 +61,8 @@
   <line x1="74" y1="77" x2="170.7" y2="77" style="fill:none;stroke:var(--fig-ink);stroke-width:1.5;stroke-dasharray:4 3"/>
   <line x1="170.7" y1="77" x2="170.7" y2="109.5" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
   <polygon points="170.7,116.5 174.2,109.5 167.2,109.5" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
-  <text x="176.7" y="101.2" text-anchor="start" class="micro-3-thermal-death-s"><tspan style="font-style:italic">D</tspan><tspan dy="4" style="font-size:10px">110</tspan><tspan dy="-4"> = 5.0 min</tspan></text>
-  <text x="176.7" y="119.2" text-anchor="start" class="micro-3-thermal-death-s">(한 자리 감소)</text>
+  <text x="178.7" y="83.9" text-anchor="start" class="micro-3-thermal-death-s"><tspan style="font-style:italic">D</tspan><tspan dy="4" style="font-size:10px">110</tspan><tspan dy="-4"> = 5.0 min</tspan></text>
+  <text x="178.7" y="101.9" text-anchor="start" class="micro-3-thermal-death-s">(한 자리 감소)</text>
   <line x1="452" y1="50" x2="452" y2="320" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
   <line x1="514.5" y1="50" x2="514.5" y2="320" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
   <line x1="577" y1="50" x2="577" y2="320" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
@@ -92,7 +92,7 @@
   <line x1="447" y1="50" x2="452" y2="50" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
   <text x="444" y="55" text-anchor="end" class="micro-3-thermal-death-s">1.0</text>
   <text x="577" y="360" text-anchor="middle" class="micro-3-thermal-death-t">온도 (°C)</text>
-  <text x="410" y="190" text-anchor="middle" class="micro-3-thermal-death-t">log₁₀ <tspan style="font-style:italic">D</tspan></text>
+  <text x="406" y="185" text-anchor="middle" class="micro-3-thermal-death-t" transform="rotate(-90 406 185)">log₁₀ D (D: min)</text>
   <text x="577" y="30" text-anchor="middle" class="micro-3-thermal-death-b">(나) 열 사멸 시간 곡선</text>
   <polyline points="473.6,50 474.5,51.1 477,54.5 479.5,57.8 482,61.1 484.5,64.4 487,67.7 489.5,71 492,74.4 494.5,77.7 497,81 499.5,84.3 502,87.6 504.5,90.9 507,94.2 509.5,97.6 512,100.9 514.5,104.2 517,107.5 519.5,110.8 522,114.1 524.5,117.4 527,120.8 529.5,124.1 532,127.4 534.5,130.7 537,134 539.5,137.3 542,140.6 544.5,144 547,147.3 549.5,150.6 552,153.9 554.5,157.2 557,160.5 559.5,163.9 562,167.2 564.5,170.5 567,173.8 569.5,177.1 572,180.4 574.5,183.7 577,187.1 579.5,190.4 582,193.7 584.5,197 587,200.3 589.5,203.6 592,206.9 594.5,210.3 597,213.6 599.5,216.9 602,220.2 604.5,223.5 607,226.8 609.5,230.2 612,233.5 614.5,236.8 617,240.1 619.5,243.4 622,246.7 624.5,250 627,253.4 629.5,256.7 632,260 634.5,263.3 637,266.6 639.5,269.9 642,273.2 644.5,276.6 647,279.9 649.5,283.2 652,286.5 654.5,289.8 657,293.1 659.5,296.5 662,299.8 664.5,303.1 667,306.4 669.5,309.7 672,313 674.5,316.3 677,319.7 677.3,320" style="fill:none;stroke:var(--fig-violet);stroke-width:2.4"/>
   <circle cx="514.5" cy="104.2" r="5" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1"/>
@@ -103,7 +103,7 @@
   <text x="586" y="183.1" text-anchor="start" class="micro-3-thermal-death-s" style="fill:var(--fig-amber)"><tspan style="font-style:italic">D</tspan><tspan dy="4" style="font-size:10px">115</tspan><tspan dy="-4"> = 1.73</tspan></text>
   <line x1="541.5" y1="140" x2="677.3" y2="140" style="fill:none;stroke:var(--fig-ink);stroke-width:1.3;stroke-dasharray:4 3"/>
   <line x1="677.3" y1="140" x2="677.3" y2="320" style="fill:none;stroke:var(--fig-ink);stroke-width:1.3;stroke-dasharray:4 3"/>
-  <text x="682.3" y="235" text-anchor="start" class="micro-3-thermal-death-s">1 자리</text>
+  <text x="672.3" y="256.6" text-anchor="end" class="micro-3-thermal-death-s">1 자리</text>
   <line x1="571.5" y1="128" x2="547.5" y2="128" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
   <polygon points="541.5,128 547.5,131 547.5,125" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
   <line x1="647.3" y1="128" x2="671.3" y2="128" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>

@@ -71,14 +71,13 @@
   <circle cx="272.7" cy="288.1" r="4" style="fill:var(--fig-panel);stroke:var(--fig-blue);stroke-width:1.8"/>
   <text x="412.7" y="76.1" text-anchor="middle" class="micro-3-time-kill-curves-b">약 없음</text>
   <text x="412.7" y="158.4" text-anchor="middle" class="micro-3-time-kill-curves-b" style="fill:var(--fig-green)">1×MIC (정균)</text>
-  <text x="401" y="286.6" text-anchor="start" class="micro-3-time-kill-curves-b" style="fill:var(--fig-blue)">4×MIC</text>
-  <text x="401" y="318.6" text-anchor="start" class="micro-3-time-kill-curves-s" style="fill:var(--fig-violet)">16×MIC (거의 겹침)</text>
-  <line x1="296" y1="318.7" x2="259.1" y2="295.9" style="fill:none;stroke:var(--fig-blue);stroke-width:1.3"/>
-  <polygon points="254,292.8 257.5,298.5 260.7,293.4" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1"/>
-  <text x="300.7" y="323.7" text-anchor="start" class="micro-3-time-kill-curves-s" style="fill:var(--fig-blue)">평탄 부분: 지속 세포</text>
-  <line x1="110" y1="362" x2="134" y2="362" style="fill:none;stroke:var(--fig-ink);stroke-width:2.4"/>
-  <text x="142" y="367" text-anchor="start" class="micro-3-time-kill-curves-s">약 없음</text>
-  <circle cx="250" cy="362" r="4" style="fill:var(--fig-panel);stroke:var(--fig-blue);stroke-width:1.8"/>
-  <text x="260" y="367" text-anchor="start" class="micro-3-time-kill-curves-s">예제 14 자료(4×MIC)</text>
+  <text x="401" y="284.6" text-anchor="start" class="micro-3-time-kill-curves-b" style="fill:var(--fig-blue)">4×MIC</text>
+  <text x="184" y="214" text-anchor="start" class="micro-3-time-kill-curves-s" style="fill:var(--fig-violet)">16×MIC (점선, 거의 겹침)</text>
+  <line x1="186.3" y1="218" x2="138.5" y2="245.1" style="fill:none;stroke:var(--fig-violet);stroke-width:1"/>
+  <line x1="296" y1="247.8" x2="254.2" y2="278" style="fill:none;stroke:var(--fig-blue);stroke-width:1.3"/>
+  <polygon points="249.3,281.5 256,280.4 252.4,275.5" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <text x="300.7" y="252.8" text-anchor="start" class="micro-3-time-kill-curves-s" style="fill:var(--fig-blue)">평탄 부분: 지속 세포</text>
+  <circle cx="471" cy="117.3" r="4" style="fill:var(--fig-panel);stroke:var(--fig-blue);stroke-width:1.8"/>
+  <text x="481" y="122.3" text-anchor="start" class="micro-3-time-kill-curves-s">예제 14 자료(4×MIC)</text>
   <text x="360" y="396" text-anchor="middle" class="micro-3-time-kill-curves-s">곡선은 모식: 4×MIC 는 두 아집단(대다수 1.0 log/h, 약 5×10⁻⁴ 의 지속 세포 0.05 log/h)의 합</text>
 </svg>
