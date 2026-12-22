@@ -5,7 +5,7 @@ Sims.register('mj-ani-16s-species-boundary', {
   title: 'ANI·16S 종 경계 탐색기 — 두 분자 시계와 ANI 간극',
   caption: '왼쪽: 두 계통이 갈라진 뒤의 시간 T 에 따라 공유 유전체의 거리 d = 2rT 와 16S 의 거리 k·d 가 쌓이고, 주크스–캔터 식 p = ¾(1 − e^(−4d/3)) 로 동일도가 떨어진다. 파란 띠는 ANI 문턱(95~96%), 주황 점선은 16S 문턱(98.7%), 붉은 띠는 두 문턱이 서로 다른 판정을 내리는 시간 구간이다. 주황 굵은 점선과 옅은 띠는 서열 오류율을 넣어 1500 자리에서 잰 16S 동일도의 평균과 ±2 표준 편차 범위이다 — 종 경계 근처에서 그 흔들림이 두 판정의 차이만큼 큰지 확인해 보자. 16S 속도 비 k 를 바꾸면 엇갈리는 구간이 어떻게 줄고 늘어나는지도 보자. 오른쪽: 가상 계통수에서 뽑은 균주 40개(쌍 780개)의 ANI 히스토그램이다. 서열 차이가 「재조합이 끊기는 거리」보다 작은 균주들은 재조합으로 한 무리에 묶여 무리 안의 차이가 작게 유지된다고 가정한 장난감 모형으로, 그 거리를 0 에서 키워 가며 간극이 생기는 모습을 보자. 가정: 분자 시계(속도 일정), 자리마다 같은 속도, 정렬 비율은 판정에만 쓰고 ANI 값에는 영향을 주지 않는다, 오류는 두 서열에 같은 비율로 무작위로 생긴다.',
   init: function (api) {
-    var st = { T: 10, r: 1.0, k: 0.30, e: 0.10, af: 0.85, th: 10 };
+    var st = { T: 10, r: 1.0, k: 0.30, e: 0.10, af: 0.85, th: 0 };
     var L16 = 1500;
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.45 : 0.56; }, label: '시간에 따른 ANI 와 16S 동일도 곡선, 그리고 가상 균주 쌍의 ANI 히스토그램' });
     var ctx = cv.ctx;
@@ -21,7 +21,7 @@ Sims.register('mj-ani-16s-species-boundary', {
     function dg(T) { return 2 * st.r * 1e-9 * T * 1e6; }       // T: 백만 년
     function ani(T) { return 100 * (1 - jcp(dg(T))); }
     function s16true(T) { return 100 * (1 - jcp(st.k * dg(T))); }
-    function p16obs(T) { var p = jcp(st.k * dg(T)), e = st.e / 100; return p + 2 * e * (1 - p) * (1 - 2 * p / 3) ; }
+    function p16obs(T) { var p = jcp(st.k * dg(T)), e = st.e / 100; return p + 2 * e * (1 - p); }
     function s16obs(T) { return 100 * (1 - p16obs(T)); }
     function s16sd(T) { var p = p16obs(T); return 100 * Math.sqrt(p * (1 - p) / L16); }
     // 문턱을 넘는 시간(이분법, 단조 감소)

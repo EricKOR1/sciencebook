@@ -32,8 +32,8 @@ Sims.register('mj-fermentation-balance-bench', {
 
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.45 : 0.56; }, label: '발효 생성물 막대, 탄소·전자 회수율, NADH 장부' });
     var ctx = cv.ctx;
-    var rR = api.readout('회수율 ');
-    var rN = api.readout('NADH ');
+    var rR = api.readout('');
+    var rN = api.readout('');
     var rA = api.readout('');
 
     function dGh(p) { return 18.1 + RT * Math.log(p / 1e5); }
@@ -113,7 +113,7 @@ Sims.register('mj-fermentation-balance-bench', {
       var rmax = 1.3, bx = P2.x + 70, bww = P2.w - 120;
       [['탄소', o.C], ['전자', o.E]].forEach(function (r, i) {
         var y = P2.y + 8 + i * (P2.h / 2), bh = Math.min(22, P2.h / 2 - 10);
-        var ok = Math.abs(r[1] - 1) <= 0.03;
+        var ok = o.task ? Math.abs(o.C - o.E) < 0.01 && o.C > 0.9 && o.C <= 1.0 : Math.abs(r[1] - 1) <= 0.005;
         ctx.fillStyle = T.figInk; ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'right';
         ctx.fillText(r[0], bx - 8, y + bh * 0.72);
         ctx.strokeStyle = T.figLine; ctx.strokeRect(bx, y, bww, bh);
@@ -166,9 +166,9 @@ Sims.register('mj-fermentation-balance-bench', {
     }
     function readouts() {
       var o = calc();
-      rR.set('탄소 ' + fmt(o.C * 100, 1) + ' %, 전자 ' + fmt(o.E * 100, 1) + ' %');
+      rR.set('회수율: 탄소 ' + fmt(o.C * 100, 1) + ' %, 전자 ' + fmt(o.E * 100, 1) + ' %');
       if (o.task) { rN.set(TASKS[st.task].name); rA.set('추정: ' + st.cand + ' ' + st.amt.toFixed(0) + ' mmol'); return; }
-      rN.set('생성 ' + fmt(o.made, 2) + ', 소비 ' + fmt(o.used, 2) + ' (기질 1 당)');
+      rN.set('NADH 생성 ' + fmt(o.made, 2) + ', 소비 ' + fmt(o.used, 2) + ' (기질 1 당)');
       rA.set('ATP ' + fmt(o.atp, 2) + ' /기질, p(H₂) ' + pfmt(st.p));
     }
     function pfmt(p) { return p >= 100 ? Math.round(p).toLocaleString('en-US') + ' Pa' : p >= 1 ? p.toFixed(1) + ' Pa' : p.toFixed(2) + ' Pa'; }
