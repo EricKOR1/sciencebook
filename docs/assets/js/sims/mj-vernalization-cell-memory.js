@@ -2,7 +2,7 @@
    따뜻해진 뒤 세포 분열로 그 상태가 물려져 줄무늬가 생기는 것을 보여 준다. 아날로그 모형과 견줄 수 있다 */
 Sims.register('mj-vernalization-cell-memory', {
   title: '춘화의 세포 기억 — 디지털 침묵과 세포 계통',
-  caption: '모형: 세포 20 줄 × 18 층의 뿌리 끝을 본다(아래 4 층이 분열 조직). 추위 동안 켜진 FLC 대립유전자 하나하나가 하루에 확률 k 로 꺼진다(세포마다, 대립유전자마다 따로). 추위 동안에는 분열하지 않는다고 단순화했다. 따뜻해지면 4 주 동안 분열 조직 세포가 하루에 0.15 의 확률로 분열하고, 딸세포가 위의 세포들을 한 칸씩 밀어 올린다. 딸세포는 어미의 상태를 물려받지만, 꺼진 대립유전자는 분열 때 확률 0.5 × (1 − 되먹임 세기)로 다시 켜진다(되먹임 1 이면 기억이 완전히 유지된다). 세포의 FLC 는 켜진 대립유전자의 비율(0, ½, 1)이다. "아날로그로 비교"를 켜면 모든 세포의 FLC 가 하루에 비율 k 로 조금씩 줄어든다. 가운데 그래프의 점은 보이는 세포 전체의 평균 FLC, 실선은 e^(−kt), 점선은 직선 1 − kt 이다. 오른쪽은 세포별 FLC 의 분포이다. 되먹임이 1 이어도 따뜻한 동안 보이는 세포의 평균이 조금 오르내리는 것은, 분열 조직 몇 층의 상태가 위로 복제되어 표본이 바뀌기 때문이다(세포 계통의 표류).',
+  caption: '모형: 세포 20 줄 × 18 층의 뿌리 끝을 본다(아래 4 층이 분열 조직). 추위 동안 켜진 FLC 대립유전자 하나하나가 하루에 확률 1 − e^(−k)(k 가 작으면 거의 k)로 꺼진다(세포마다, 대립유전자마다 따로). 그래서 켜진 대립유전자 비율의 기댓값이 정확히 e^(−kt) 이다. 추위 동안에는 분열하지 않는다고 단순화했다. 따뜻해지면 4 주 동안 분열 조직 세포가 하루에 0.15 의 확률로 분열하고, 딸세포가 위의 세포들을 한 칸씩 밀어 올린다. 딸세포는 어미의 상태를 물려받지만, 꺼진 대립유전자는 분열 때 확률 0.5 × (1 − 되먹임 세기)로 다시 켜진다(되먹임 1 이면 기억이 완전히 유지된다). 세포의 FLC 는 켜진 대립유전자의 비율(0, ½, 1)이다. "아날로그로 비교"를 켜면 모든 세포의 FLC 가 하루에 비율 k 로 조금씩 줄어든다. 가운데 그래프의 점은 보이는 세포 전체의 평균 FLC, 실선은 e^(−kt), 점선은 직선 1 − kt 이다. 오른쪽은 세포별 FLC 의 분포이다. 되먹임이 1 이어도 따뜻한 동안 보이는 세포의 평균이 조금 오르내리는 것은, 분열 조직 몇 층의 상태가 위로 복제되어 표본이 바뀌기 때문이다(세포 계통의 표류).',
   init: function (api) {
     var C = 20, R = 18, MER = 4, PDIV = 0.15, WARM = 28;
     var st = { k: 0.025, cold: 8, s: 1, al: 1, analog: false };
@@ -38,11 +38,11 @@ Sims.register('mj-vernalization-cell-memory', {
     }
     function mean() { var s = 0; cols.forEach(function (c) { c.forEach(function (x) { s += level(x); }); }); return s / (C * R); }
     function stepDay() {
-      var cold = day < st.cold * 7, q = 0.5 * (1 - st.s);
+      var cold = day < st.cold * 7, q = 0.5 * (1 - st.s), pOff = 1 - Math.exp(-st.k);
       if (cold) {
         cols.forEach(function (col) { col.forEach(function (c) {
           if (st.analog) c.v *= Math.exp(-st.k);
-          else for (var i = 0; i < c.a.length; i++) if (c.a[i] && rnd() < st.k) c.a[i] = 0;
+          else for (var i = 0; i < c.a.length; i++) if (c.a[i] && rnd() < pOff) c.a[i] = 0;
         }); });
       } else {
         cols.forEach(function (col) {

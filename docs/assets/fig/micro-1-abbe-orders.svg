@@ -42,8 +42,8 @@
   <text x="175" y="376" text-anchor="middle" class="micro-1-abbe-orders-b">0차만 들어오면 무늬 없음</text>
   <text x="175" y="400" text-anchor="middle" class="micro-1-abbe-orders-m">±1차가 들어오려면 λ/d ≤ NAobj</text>
   <text x="175" y="422" text-anchor="middle" class="micro-1-abbe-orders-m">→ dmin = λ/NAobj</text>
-  <text x="106" y="100" text-anchor="end" class="micro-1-abbe-orders-s" style="fill:var(--fig-red)">n sin θ1 = λ/d</text>
-  <text x="106" y="118" text-anchor="end" class="micro-1-abbe-orders-s" style="fill:var(--fig-red)">(점선: 원뿔 밖)</text>
+  <text x="106" y="70" text-anchor="end" class="micro-1-abbe-orders-s" style="fill:var(--fig-red)">n sin θ1 = λ/d</text>
+  <text x="106" y="88" text-anchor="end" class="micro-1-abbe-orders-s" style="fill:var(--fig-red)">(점선: 원뿔 밖)</text>
   <line x1="360" y1="50" x2="360" y2="426" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:4 4"/>
   <text x="537" y="34" text-anchor="middle" class="micro-1-abbe-orders-h">비스듬한 조명 (조리개를 엶)</text>
   <path d="M 482 210 L 571.9 80.1 A 158 158 0 0 1 571.9 339.9 Z" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.2;fill-opacity:0.7"/>
@@ -73,7 +73,7 @@
   <text x="440" y="192" text-anchor="end" class="micro-1-abbe-orders-s" style="fill:var(--fig-amber)">θc</text>
   <line x1="422.8" y1="124.5" x2="475.7" y2="201" style="fill:none;stroke:var(--fig-amber);stroke-width:2.4"/>
   <polygon points="480.3,207.5 479,198.7 472.5,203.2" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
-  <text x="415.4" y="111.5" text-anchor="middle" class="micro-1-abbe-orders-s">비스듬한 빛</text>
+  <text x="419.4" y="93.5" text-anchor="middle" class="micro-1-abbe-orders-s" style="fill:var(--fig-amber)">비스듬한 빛</text>
   <line x1="483.7" y1="212.5" x2="562.8" y2="326.8" style="fill:none;stroke:var(--fig-red);stroke-width:2.6"/>
   <polygon points="567.3,333.4 566.1,324.5 559.5,329.1" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1"/>
   <text x="573.3" y="337.4" text-anchor="start" class="micro-1-abbe-orders-b" style="fill:var(--fig-red)">0차</text>

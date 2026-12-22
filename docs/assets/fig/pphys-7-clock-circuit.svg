@@ -3,7 +3,7 @@
   <desc id="d-pphys-7-clock-circuit">위 띠는 하루 시간 축(ZT 0 새벽 → 정오 → ZT 12 해 질 녘 → 자정)이다. 그 아래에 봉우리 시각 순서대로 왼쪽부터 CCA1/LHY(새벽), PRR9 → PRR7 → PRR5(아침 ~ 오후), TOC1(저녁), 저녁 복합체 ELF3–ELF4–LUX(밤)를 놓았다. 막대 끝 선은 억제이다: CCA1/LHY ⊣ TOC1, ⊣ 저녁 복합체(ELF4·LUX); PRR9/7/5 ⊣ CCA1/LHY; TOC1 ⊣ CCA1/LHY; 저녁 복합체 ⊣ PRR9, ⊣ PIF4. 빛은 phyB·CRY 를 거쳐 PRR9 와 CCA1 의 전사를 올리고, ZTL 은 어둠에서 TOC1 단백질을 분해로 보낸다(빛에서는 GI 와 붙어 안정). 출력은 CO(광주기, ⑩)와 PIF4(신장)이다.</desc>
   <style>.pphys-7-clock-circuit-t{font-size:15px;fill:var(--fig-ink)} .pphys-7-clock-circuit-s{font-size:14px;fill:var(--fig-muted)} .pphys-7-clock-circuit-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .pphys-7-clock-circuit-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .pphys-7-clock-circuit-m{font-size:14px;fill:var(--fig-ink)}</style>
   <rect x="110" y="44" width="250" height="16" rx="0" style="fill:var(--fig-amber);stroke:var(--fig-ink);stroke-width:1.2"/>
-  <rect x="360" y="44" width="250" height="16" rx="0" style="fill:var(--fig-muted);stroke:var(--fig-ink);stroke-width:1.2"/>
+  <rect x="360" y="44" width="250" height="16" rx="0" style="fill:#4a5466;stroke:var(--fig-ink);stroke-width:1.2"/>
   <line x1="110" y1="60" x2="110" y2="66" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
   <text x="110" y="82" text-anchor="middle" class="pphys-7-clock-circuit-s">ZT 0 새벽</text>
   <line x1="235" y1="60" x2="235" y2="66" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>

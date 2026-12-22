@@ -3,18 +3,18 @@
   <desc id="d-pphys-7-q-luminescence-record">가로축은 연속광으로 옮긴 뒤의 시간(−24 ~ 110 h), 세로축은 발광(임의 단위)이다. 0 h 앞은 12 h 빛·12 h 어둠의 명암 주기, 뒤는 연속광이며 연한 회색은 22 °C 시계의 주관적 밤이다. 22 °C(파랑)의 봉우리는 25.1, 49.9, 74.6, 99.4 h, 12 °C(주황)는 26.0, 52.3, 78.6, 105.0 h 이고 진폭이 서서히 줄어든다. 오른쪽 작은 그래프는 봉우리 번호에 대한 봉우리 시각으로, 직선의 기울기가 주기 24.76 h 와 26.33 h 이다. 곡선 모양은 모식이다.</desc>
   <style>.pphys-7-q-luminescence-record-t{font-size:15px;fill:var(--fig-ink)} .pphys-7-q-luminescence-record-s{font-size:14px;fill:var(--fig-muted)} .pphys-7-q-luminescence-record-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .pphys-7-q-luminescence-record-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .pphys-7-q-luminescence-record-m{font-size:14px;fill:var(--fig-ink)}</style>
   <rect x="78" y="62" width="38.5" height="16" rx="0" style="fill:var(--fig-amber);stroke:var(--fig-ink);stroke-width:1.2"/>
-  <rect x="116.5" y="62" width="38.5" height="16" rx="0" style="fill:var(--fig-muted);stroke:var(--fig-ink);stroke-width:1.2"/>
+  <rect x="116.5" y="62" width="38.5" height="16" rx="0" style="fill:#4a5466;stroke:var(--fig-ink);stroke-width:1.2"/>
   <rect x="155" y="62" width="353" height="16" rx="0" style="fill:var(--fig-amber);stroke:var(--fig-ink);stroke-width:1.2"/>
-  <rect x="195.3" y="63" width="40.3" height="14" rx="0" style="fill:var(--fig-line);stroke:none;stroke-width:0"/>
-  <rect x="195.3" y="92" width="40.3" height="250" rx="0" style="fill:var(--fig-line);stroke:none;stroke-width:0;fill-opacity:0.45"/>
-  <rect x="275.4" y="63" width="39.8" height="14" rx="0" style="fill:var(--fig-line);stroke:none;stroke-width:0"/>
-  <rect x="275.4" y="92" width="39.8" height="250" rx="0" style="fill:var(--fig-line);stroke:none;stroke-width:0;fill-opacity:0.45"/>
-  <rect x="354.8" y="63" width="39.6" height="14" rx="0" style="fill:var(--fig-line);stroke:none;stroke-width:0"/>
-  <rect x="354.8" y="92" width="39.6" height="250" rx="0" style="fill:var(--fig-line);stroke:none;stroke-width:0;fill-opacity:0.45"/>
-  <rect x="434.2" y="63" width="39.8" height="14" rx="0" style="fill:var(--fig-line);stroke:none;stroke-width:0"/>
-  <rect x="434.2" y="92" width="39.8" height="250" rx="0" style="fill:var(--fig-line);stroke:none;stroke-width:0;fill-opacity:0.45"/>
+  <rect x="195.3" y="63" width="40.3" height="14" rx="0" style="fill:#000000;stroke:none;stroke-width:0;fill-opacity:0.3"/>
+  <rect x="195.3" y="92" width="40.3" height="250" rx="0" style="fill:#000000;stroke:none;stroke-width:0;fill-opacity:0.16"/>
+  <rect x="275.4" y="63" width="39.8" height="14" rx="0" style="fill:#000000;stroke:none;stroke-width:0;fill-opacity:0.3"/>
+  <rect x="275.4" y="92" width="39.8" height="250" rx="0" style="fill:#000000;stroke:none;stroke-width:0;fill-opacity:0.16"/>
+  <rect x="354.8" y="63" width="39.6" height="14" rx="0" style="fill:#000000;stroke:none;stroke-width:0;fill-opacity:0.3"/>
+  <rect x="354.8" y="92" width="39.6" height="250" rx="0" style="fill:#000000;stroke:none;stroke-width:0;fill-opacity:0.16"/>
+  <rect x="434.2" y="63" width="39.8" height="14" rx="0" style="fill:#000000;stroke:none;stroke-width:0;fill-opacity:0.3"/>
+  <rect x="434.2" y="92" width="39.8" height="250" rx="0" style="fill:#000000;stroke:none;stroke-width:0;fill-opacity:0.16"/>
   <text x="116.5" y="54" text-anchor="middle" class="pphys-7-q-luminescence-record-s">명암 12:12</text>
-  <text x="331.5" y="54" text-anchor="middle" class="pphys-7-q-luminescence-record-s">연속광(회색: 22 °C 의 주관적 밤)</text>
+  <text x="331.5" y="54" text-anchor="middle" class="pphys-7-q-luminescence-record-s">연속광(어두운 칸·회색 띠: 22 °C 의 주관적 밤)</text>
   <line x1="78" y1="92" x2="78" y2="342" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
   <line x1="155" y1="92" x2="155" y2="342" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
   <line x1="232" y1="92" x2="232" y2="342" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
