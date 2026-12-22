@@ -173,3 +173,4 @@
 - W 끝: micro-4(1479줄). 시작: R micro-4
 - VR 끝: pphys-8(막 이중층 그림 고침, 지그재그 단계 번호, 침수 시뮬 caption 식 등). 남은 pphys VR: 7
 - VR 끝: pphys-7(빛/어둠 색이 어두운 화면에서 뒤집히던 것 고침, flc 그림 표식 이동, 춘화 시뮬 확률식). pphys VR 8개 모두 끝 → 공개 절차
+- W 끝: micro-5(1500줄). 시작: R micro-5. (micro W 7개 모두 끝)
