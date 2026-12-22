@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" role="img" aria-labelledby="t-pphys-6-ethylene-yang-cycle d-pphys-6-ethylene-yang-cycle">
+  <title id="t-pphys-6-ethylene-yang-cycle">그림 식물생리학 6-7 에틸렌 생합성과 양 회로</title>
+  <desc id="d-pphys-6-ethylene-yang-cycle">위 줄: 메싸이오닌이 SAM 합성 효소(ATP 투입)로 SAM 이 되고, ACC 합성 효소(ACS, 굵은 빨간 화살표: 율속, 다유전자족)가 SAM 을 ACC 와 MTA 로 바꾸며, ACC 산화 효소(ACO; 산소·철(Ⅱ)·아스코브산 필요)가 ACC 를 에틸렌·CO₂·HCN 으로 바꾼다. ACS 는 단백질 안정성으로도 조절된다: ETO1 은 분해를 이끌고 MPK6 의 인산화는 안정화한다. HCN 은 β-사이아노알라닌 합성 효소가 해독한다. ACC 의 일부는 말로닐-ACC 로 빼돌려진다. 아래 고리는 양 회로로, MTA 가 MTR 과 여러 단계를 거쳐 메싸이오닌으로 돌아가 메틸싸이오기가 재활용되고 리보스 부분은 ATP 에서 온다. 억제 막대: AVG 는 ACS, 코발트 이온·무산소는 ACO 를 막는다.</desc>
+  <style>.pphys-6-ethylene-yang-cycle-t{font-size:15px;fill:var(--fig-ink)} .pphys-6-ethylene-yang-cycle-s{font-size:14px;fill:var(--fig-muted)} .pphys-6-ethylene-yang-cycle-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .pphys-6-ethylene-yang-cycle-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .pphys-6-ethylene-yang-cycle-m{font-size:14px;fill:var(--fig-ink)}</style>
+  <rect x="22" y="114" width="112" height="36" rx="7" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.5"/>
+  <text x="78" y="137" text-anchor="middle" class="pphys-6-ethylene-yang-cycle-s" style="fill:var(--fig-ink)">메싸이오닌</text>
+  <rect x="236" y="114" width="64" height="36" rx="7" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.5"/>
+  <text x="268" y="137" text-anchor="middle" class="pphys-6-ethylene-yang-cycle-s" style="fill:var(--fig-ink)">SAM</text>
+  <rect x="440" y="114" width="64" height="36" rx="7" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.5"/>
+  <text x="472" y="137" text-anchor="middle" class="pphys-6-ethylene-yang-cycle-s" style="fill:var(--fig-ink)">ACC</text>
+  <rect x="600" y="114" width="100" height="36" rx="7" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.5"/>
+  <text x="650" y="137" text-anchor="middle" class="pphys-6-ethylene-yang-cycle-b" style="fill:var(--fig-ink)">에틸렌</text>
+  <text x="650" y="172" text-anchor="middle" class="pphys-6-ethylene-yang-cycle-s">+ CO₂ + HCN</text>
+  <line x1="134" y1="132" x2="226" y2="132" style="fill:none;stroke:var(--fig-ink);stroke-width:2"/>
+  <polygon points="234,132 226,128 226,136" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="184" y="154" text-anchor="middle" class="pphys-6-ethylene-yang-cycle-s" style="font-size:12px">SAM 합성 효소</text>
+  <line x1="184" y1="86" x2="184" y2="121" style="fill:none;stroke:var(--fig-amber);stroke-width:1.6"/>
+  <polygon points="184,128 187.5,121 180.5,121" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
+  <text x="184" y="80" text-anchor="middle" class="pphys-6-ethylene-yang-cycle-s" style="fill:var(--fig-amber)">ATP</text>
+  <line x1="300" y1="132" x2="425" y2="132" style="fill:none;stroke:var(--fig-red);stroke-width:5"/>
+  <polygon points="438,132 425,125.5 425,138.5" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1"/>
+  <text x="368" y="118" text-anchor="middle" class="pphys-6-ethylene-yang-cycle-b" style="fill:var(--fig-red)">ACS</text>
+  <text x="390" y="158" text-anchor="start" class="pphys-6-ethylene-yang-cycle-s" style="fill:var(--fig-red);font-size:12px">율속 · 다유전자족</text>
+  <rect x="262" y="22" width="214" height="56" rx="6" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.2;fill-opacity:0.6"/>
+  <text x="369" y="40" text-anchor="middle" class="pphys-6-ethylene-yang-cycle-s" style="font-size:12px;fill:var(--fig-ink)">단백질 안정성 조절</text>
+  <text x="369" y="58" text-anchor="middle" class="pphys-6-ethylene-yang-cycle-s" style="font-size:12px;fill:var(--fig-ink)">ETO1 → 분해(불안정)</text>
+  <text x="369" y="74" text-anchor="middle" class="pphys-6-ethylene-yang-cycle-s" style="font-size:12px;fill:var(--fig-ink)">MPK6 인산화 → 안정화</text>
+  <line x1="369" y1="78" x2="369" y2="110" style="fill:none;stroke:var(--fig-red);stroke-width:1.2;stroke-dasharray:3 3"/>
+  <line x1="404" y1="196" x2="404" y2="139" style="fill:none;stroke:var(--fig-red);stroke-width:2"/>
+  <line x1="395" y1="139" x2="413" y2="139" style="fill:none;stroke:var(--fig-red);stroke-width:2.6"/>
+  <text x="404" y="212" text-anchor="middle" class="pphys-6-ethylene-yang-cycle-b" style="fill:var(--fig-red)">AVG</text>
+  <line x1="504" y1="132" x2="590" y2="132" style="fill:none;stroke:var(--fig-ink);stroke-width:2.4"/>
+  <polygon points="598,132 590,128 590,136" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="551" y="102" text-anchor="middle" class="pphys-6-ethylene-yang-cycle-b">ACO</text>
+  <text x="551" y="120" text-anchor="middle" class="pphys-6-ethylene-yang-cycle-s" style="font-size:11.5px">O₂ · Fe²⁺ · 아스코브산</text>
+  <line x1="551" y1="196" x2="551" y2="139" style="fill:none;stroke:var(--fig-red);stroke-width:2"/>
+  <line x1="542" y1="139" x2="560" y2="139" style="fill:none;stroke:var(--fig-red);stroke-width:2.6"/>
+  <text x="551" y="212" text-anchor="middle" class="pphys-6-ethylene-yang-cycle-s" style="fill:var(--fig-red)">Co²⁺ · 무산소</text>
+  <line x1="672" y1="180" x2="672" y2="217" style="fill:none;stroke:var(--fig-muted);stroke-width:1.4"/>
+  <polygon points="672,224 675.5,217 668.5,217" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1"/>
+  <text x="650" y="244" text-anchor="middle" class="pphys-6-ethylene-yang-cycle-s" style="font-size:12px">β-사이아노알라닌</text>
+  <text x="650" y="262" text-anchor="middle" class="pphys-6-ethylene-yang-cycle-s" style="font-size:12px">합성 효소로 해독</text>
+  <line x1="472" y1="150" x2="472" y2="262" style="fill:none;stroke:var(--fig-muted);stroke-width:1.6"/>
+  <polygon points="472,270 476,262 468,262" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1"/>
+  <rect x="420" y="272" width="104" height="30" rx="7" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.5"/>
+  <text x="472" y="292" text-anchor="middle" class="pphys-6-ethylene-yang-cycle-s" style="fill:var(--fig-ink)">말로닐-ACC</text>
+  <text x="482" y="324" text-anchor="middle" class="pphys-6-ethylene-yang-cycle-s" style="font-size:12px">접합: 빼돌림</text>
+  <line x1="336" y1="136" x2="336" y2="224" style="fill:none;stroke:var(--fig-teal);stroke-width:1.8"/>
+  <polygon points="336,232 340,224 332,224" style="fill:var(--fig-teal);stroke:var(--fig-teal);stroke-width:1"/>
+  <rect x="306" y="234" width="64" height="32" rx="7" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.5"/>
+  <text x="338" y="255" text-anchor="middle" class="pphys-6-ethylene-yang-cycle-s" style="fill:var(--fig-ink)">MTA</text>
+  <rect x="196" y="380" width="64" height="32" rx="7" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.5"/>
+  <text x="228" y="401" text-anchor="middle" class="pphys-6-ethylene-yang-cycle-s" style="fill:var(--fig-ink)">MTR</text>
+  <rect x="30" y="300" width="120" height="44" rx="7" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.5"/>
+  <text x="90" y="318" text-anchor="middle" class="pphys-6-ethylene-yang-cycle-s">여러 단계</text>
+  <text x="90" y="336" text-anchor="middle" class="pphys-6-ethylene-yang-cycle-s">(KMB 등)</text>
+  <path d="M 338 268 C 340 340, 300 392, 264 396" style="fill:none;stroke:var(--fig-teal);stroke-width:1.8"/>
+  <line x1="272" y1="395" x2="270" y2="395.2" style="fill:none;stroke:var(--fig-teal);stroke-width:1.8"/>
+  <polygon points="262,396 270.4,399.2 269.6,391.2" style="fill:var(--fig-teal);stroke:var(--fig-teal);stroke-width:1"/>
+  <path d="M 196 398 C 140 400, 100 380, 96 346" style="fill:none;stroke:var(--fig-teal);stroke-width:1.8"/>
+  <line x1="96" y1="352" x2="96" y2="354" style="fill:none;stroke:var(--fig-teal);stroke-width:1.8"/>
+  <polygon points="96,346 92,354 100,354" style="fill:var(--fig-teal);stroke:var(--fig-teal);stroke-width:1"/>
+  <path d="M 76 300 C 70 240, 72 190, 76 152" style="fill:none;stroke:var(--fig-teal);stroke-width:1.8"/>
+  <line x1="76" y1="160" x2="76" y2="159" style="fill:none;stroke:var(--fig-teal);stroke-width:1.8"/>
+  <polygon points="76,151 72,159 80,159" style="fill:var(--fig-teal);stroke:var(--fig-teal);stroke-width:1"/>
+  <line x1="228" y1="460" x2="228" y2="421" style="fill:none;stroke:var(--fig-amber);stroke-width:1.4"/>
+  <polygon points="228,414 224.5,421 231.5,421" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
+  <text x="228" y="476" text-anchor="middle" class="pphys-6-ethylene-yang-cycle-s" style="fill:var(--fig-amber)">ATP</text>
+  <text x="198" y="236" text-anchor="middle" class="pphys-6-ethylene-yang-cycle-h" style="fill:var(--fig-teal)">양 회로</text>
+  <text x="198" y="258" text-anchor="middle" class="pphys-6-ethylene-yang-cycle-s">메틸싸이오기 재활용</text>
+  <text x="198" y="276" text-anchor="middle" class="pphys-6-ethylene-yang-cycle-s">(황은 소모되지 않음)</text>
+  <text x="198" y="300" text-anchor="middle" class="pphys-6-ethylene-yang-cycle-s">리보스는 ATP 에서</text>
+  <text x="500" y="400" text-anchor="start" class="pphys-6-ethylene-yang-cycle-s">에틸렌의 탄소 두 개는</text>
+  <text x="500" y="420" text-anchor="start" class="pphys-6-ethylene-yang-cycle-s">메싸이오닌의 C3 · C4 에서 온다</text>
+  <text x="500" y="452" text-anchor="start" class="pphys-6-ethylene-yang-cycle-s">빨간 막대 끝: 억제</text>
+</svg>
