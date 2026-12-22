@@ -10,7 +10,8 @@
 <link rel="stylesheet" href="assets/katex/katex.min.css">
 <link rel="stylesheet" href="assets/book.css">
 <script src="assets/js/book.js" defer></script>
-
+<script src="assets/js/sims/mj-ani-16s-species-boundary.js" defer></script>
+<script src="assets/js/sims/mj-pangenome-sampling-bench.js" defer></script>
 </head>
 <body class="" data-lesson="micro-6" data-title="미생물의 다양성: 세균·고균·진핵 미생물" data-where="미생물학">
 <header class="topbar">
@@ -330,7 +331,7 @@
 (3) ANI 가 95% 에서 90% 로 크게 떨어져도 16S 는 98.7% 에서 97.2% 로 1.5% 포인트만 움직인다. 서열 오류·rRNA 오페론 사이의 차이·정렬 방법에 따른 흔들림이 1% 안팎이므로, 종 경계 근처에서 16S 의 &#39;눈금&#39;은 너무 성기다. 16S 는 속·과 수준을 가르는 데 알맞고, 종은 유전체로 가른다.</p>
 <aside class="callout warning"><p class="callout-title">주의</p><p>이 계산은 어림이다. ANI 는 공유 부분만 보고(먼 쌍일수록 덜 바뀐 부분만 남아 거리가 작게 나온다), 16S 의 속도는 자리마다 크게 다르며, 계통마다 속도 비도 다르다. 결과를 &quot;16S 는 대략 몇 배 느리다&quot;는 크기 감각으로만 쓴다.</p>
 </aside>
-
+<figure class="sim" id="sim-mj-ani-16s-species-boundary" data-sim="mj-ani-16s-species-boundary"><noscript>이 애니메이션은 자바스크립트가 필요하다.</noscript></figure>
 
 <h4 id="바로-확인-2" class="quick-h"><span class="qc-badge">바로 확인</span><span class="qc-note">방금 읽은 내용, 바로 점검하기</span></h4>
 <ol>
@@ -1204,7 +1205,7 @@
 (2) <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.5782em;vertical-align:-0.0391em;"></span><span class="mord mathnormal" style="margin-right:0.0037em;">α</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">&lt;</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span> 이므로 <strong>열린</strong> 범유전체다(<span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6776em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.05556em;">γ</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0.30</span></span></span></span>).
 (3) <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">P</span><span class="mopen">(</span><span class="mord">10</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">4600</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1.3898em;vertical-align:-0.4358em;"></span><span class="mop"><span class="mop op-symbol small-op" style="position:relative;top:0em;">∑</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.954em;"><span style="top:-2.4003em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight" style="margin-right:0.05724em;">j</span><span class="mrel mtight">=</span><span class="mord mtight">2</span></span></span></span><span style="top:-3.2029em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">10</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.4358em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">418</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.05724em;">j</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">−</span><span class="mord mtight">0.70</span></span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">5850</span></span></span></span>, <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.13889em;">P</span><span class="mopen">(</span><span class="mord">100</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">8600</span></span></span></span> 이다.
 (4) 유전체를 10배 더 모아도 핵심 유전자 목록은 거의 그대로인데 범유전체는 약 2760개 늘어난다. 이 종은 다양한 미세 서식지를 차지하고 큰 집단에서 수평 전달로 유전자를 활발히 주고받는 것으로 해석된다. 다만 외삽은 맞춘 범위(2~10) 밖이므로 큰 불확도를 가진다.</p>
-
+<figure class="sim" id="sim-mj-pangenome-sampling-bench" data-sim="mj-pangenome-sampling-bench"><noscript>이 애니메이션은 자바스크립트가 필요하다.</noscript></figure>
 
 <h4 id="왜-어떤-종은-열리고-어떤-종은-닫혔나">왜 어떤 종은 열리고 어떤 종은 닫혔나</h4>
 <p>닫힌 범유전체의 대표는 ⑥의 세포 내 공생체다. <em>Buchnera</em> 균주들은 유전자 목록이 거의 같다. 숙주 세포 안에 갇혀 다른 세균과 DNA 를 주고받을 기회가 없고 서식지가 한 가지이기 때문이다. 반대로 흙·물·장처럼 여러 환경을 오가며 큰 집단을 이루는 종(대장균, <em>Pseudomonas</em> 등)은 매우 열린 범유전체를 가진다. 수천 개 유전체를 비교한 대장균의 범유전체는 수만 개의 유전자 무리에 이르는 것으로 보고된다. 부속 유전자가 대부분 &#39;그 균주가 사는 곳에서 쓸모 있어서&#39; 남은 것인지(적응), 들어왔다가 아직 지워지지 않은 것인지(중립)는 활발한 논쟁거리다.</p>
@@ -1562,10 +1563,10 @@
   <circle cx="153.4" cy="111.3" r="3.5" style="fill:var(--fig-panel);stroke:var(--fig-blue);stroke-width:2"/>
   <circle cx="190.5" cy="54.1" r="3.5" style="fill:var(--fig-panel);stroke:var(--fig-red);stroke-width:2"/>
   <text x="153.4" y="101.3" text-anchor="middle" class="micro-6-stability-curves-s" style="fill:var(--fig-blue)">6.5 °C · 28.9</text>
-  <text x="196.5" y="74.1" text-anchor="start" class="micro-6-stability-curves-s" style="fill:var(--fig-red)">16 °C · 44.5</text>
+  <text x="190.5" y="46.1" text-anchor="middle" class="micro-6-stability-curves-s" style="fill:var(--fig-red)">16 °C · 44.5</text>
   <text x="105.4" y="261.3" text-anchor="start" class="micro-6-stability-curves-b" style="fill:var(--fig-blue)">중온 단백질 (Tm 60 °C)</text>
   <text x="328.5" y="54.2" text-anchor="start" class="micro-6-stability-curves-b" style="fill:var(--fig-red)">초고온 단백질 (Tm 100 °C)</text>
-  <text x="105.4" y="320" text-anchor="start" class="micro-6-stability-curves-s">각자의 생장 온도(37 °C, 80 °C)에서</text>
+  <text x="105.4" y="320" text-anchor="start" class="micro-6-stability-curves-s">각자의 생장 온도에서</text>
   <text x="105.4" y="337" text-anchor="start" class="micro-6-stability-curves-s">비슷한 안정성</text>
   <text x="658" y="52" text-anchor="middle" class="micro-6-stability-curves-s">초고온 단백질이</text>
   <text x="658" y="69" text-anchor="middle" class="micro-6-stability-curves-s">Tm 을 높이는 길</text>
@@ -2157,7 +2158,7 @@
   <polygon points="100,178 110,169 113,179" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1"/>
   <path d="M 98 186 C 190 172 190 112 108 96" style="fill:none;stroke:var(--fig-red);stroke-width:1.8"/>
   <polygon points="103,95 114,90 113,101" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1"/>
-  <text x="131" y="146" text-anchor="end" class="micro-6-yeast-mating-switch-s" style="fill:var(--fig-blue)">a 인자</text>
+  <text x="131" y="160" text-anchor="end" class="micro-6-yeast-mating-switch-s" style="fill:var(--fig-blue)">a 인자</text>
   <text x="176" y="146" text-anchor="start" class="micro-6-yeast-mating-switch-s" style="fill:var(--fig-red)">α 인자</text>
   <text x="141" y="62" text-anchor="middle" class="micro-6-yeast-mating-switch-s">페로몬 교환</text>
   <line x1="250" y1="140" x2="292" y2="140" style="fill:none;stroke:var(--fig-ink);stroke-width:1.8"/>

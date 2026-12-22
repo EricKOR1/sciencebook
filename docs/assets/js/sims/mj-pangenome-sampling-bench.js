@@ -8,7 +8,7 @@ Sims.register('mj-pangenome-sampling-bench', {
     var st = { C: 2500, M: 30000, a: 1.0, acc: 1500, N: 40, bias: 0, strict: true };
     var PMAX = 0.95, NORD = 20;
     var seed = 11;
-    function rnd() { seed = (seed * 1103515245 + 12345) % 2147483648; return seed / 2147483648; }
+    function rnd() { seed = (seed + 0x6D2B79F5) | 0; var t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 2.0 : 0.78; }, label: '범유전체 곡선, 새 유전자 수의 로그–로그 그래프, 유전자 빈도 분포, α 기록 그래프' });
     var ctx = cv.ctx;
     var rP = api.readout('범유전체(N) ');
@@ -136,7 +136,7 @@ Sims.register('mj-pangenome-sampling-bench', {
       R = L[1];
       var lx0 = 0, lx1 = Math.log10(Math.max(N, 10)), pos = [];
       S.nw.forEach(function (s, n) { if (n > 0 && s[1] > 0) pos.push(s[1]); });
-      var ly1 = Math.ceil(Math.log10(Math.max.apply(null, pos.concat([10])))), ly0 = Math.min(0, Math.floor(Math.log10(Math.min.apply(null, pos.concat([ly1 > 1 ? 10 : 1])))));
+      var ly1 = Math.ceil(Math.log10(1.6 * Math.max.apply(null, pos.concat([10])))), ly0 = Math.min(0, Math.floor(Math.log10(Math.min.apply(null, pos.concat([ly1 > 1 ? 10 : 1])))));
       if (ly1 - ly0 < 2) ly0 = ly1 - 2;
       var LX = function (n) { return R.x + (Math.log10(n) - lx0) / (lx1 - lx0) * R.w; };
       var LY = function (c) { return R.y + R.h - (Math.log10(c) - ly0) / (ly1 - ly0) * R.h; };
@@ -190,7 +190,7 @@ Sims.register('mj-pangenome-sampling-bench', {
     }
     function readouts() {
       var S = res.S, N = res.N;
-      rP.set(Math.round(S.pan[N - 1][1]).toLocaleString('en-US') + ' (범위 ' + Math.round(S.pan[N - 1][0]).toLocaleString('en-US') + '~' + Math.round(S.pan[N - 1][2]).toLocaleString('en-US') + '), N = ' + N);
+      var h = Math.max(1, Math.floor(N / 2)); rP.set(Math.round(S.pan[N - 1][1]).toLocaleString('en-US') + ' (N = ' + N + '); N = ' + h + ' 에서 ' + Math.round(S.pan[h - 1][0]).toLocaleString('en-US') + '~' + Math.round(S.pan[h - 1][2]).toLocaleString('en-US'));
       rC.set(Math.round(S.core[N - 1][1]).toLocaleString('en-US') + (st.strict ? ' (모든 균주)' : ' (95% 이상)'));
       rA.set(isFinite(res.alpha) ? res.alpha.toFixed(2) + (res.alpha <= 1 ? ' (열림)' : ' (닫힘)') + ', κ = ' + Math.round(res.kap) : '—');
       rJ.set(st.M ? j0.toFixed(1) + ', 균주당 부속 유전자 평균 ' + Math.round(res.accMean) : '부속 유전자 풀 없음');
@@ -211,7 +211,7 @@ Sims.register('mj-pangenome-sampling-bench', {
     var g3 = api.group();
     api.button('기록', function () { if (res && isFinite(res.alpha)) { rec.push({ f: st.bias, a: res.alpha, strict: st.strict }); draw(); } }, { parent: g3, primary: true });
     api.button('기록 지우기', function () { rec = []; draw(); }, { parent: g3 });
-    api.button('새 균주 뽑기', function () { seed = (seed * 7 + 13) % 2147483647 || 1; update(); }, { parent: g3 });
+    api.button('새 균주 뽑기', function () { seed = (seed + 1013904223) | 0; update(); }, { parent: g3 });
     api.button('핵심의 정의 바꾸기', function () { st.strict = !st.strict; update(); }, { parent: g3 });
     api.button('활동 A 설정', function () {
       st.C = 3000; st.M = 20000; st.a = 0.8; st.N = 30; st.bias = 0;

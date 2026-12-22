@@ -44,7 +44,7 @@ Sims.register('mj-syntrophy-h2-bench', {
       var ps = pSteady();
       if (st.p == null) st.p = ps; else st.p = Math.exp(Math.log(st.p) + (Math.log(ps) - Math.log(st.p)) * Math.min(1, dt * 3));
       var p = st.p;
-      var g1 = 0.35 * F(dG1(p)), g2 = st.cons ? 0.35 * F(dG2(p)) * p / (p + 5) : 0, b = 0.04;
+      var g1 = 0.6 * F(dG1(p)), g2 = st.cons ? 0.6 * F(dG2(p)) * p / (p + 5) : 0, b = 0.04;
       st.X1 += dt * st.X1 * (g1 * (1 - st.X1) - b);
       st.X2 += dt * st.X2 * (g2 * (1 - st.X2) - b);
       st.X1 = Math.max(st.X1, 1e-4); st.X2 = Math.max(st.X2, 1e-4);
@@ -66,8 +66,8 @@ Sims.register('mj-syntrophy-h2-bench', {
       var T = api.tokens(), w = cv.w, h = cv.h;
       ctx.clearRect(0, 0, w, h);
       var narrow = w < 560, A, B;
-      if (narrow) { A = { x: 52, y: 30, w: w - 66, h: h * 0.5 - 70 }; B = { x: 52, y: h * 0.5 + 34, w: w - 100, h: h * 0.5 - 76 }; }
-      else { A = { x: 56, y: 30, w: w * 0.52 - 70, h: h - 74 }; B = { x: w * 0.52 + 46, y: 30, w: w * 0.48 - 100, h: h - 74 }; }
+      if (narrow) { A = { x: 52, y: 30, w: w - 66, h: h * 0.5 - 70 }; B = { x: 52, y: h * 0.5 + 34, w: w - 100, h: h * 0.5 - 96 }; }
+      else { A = { x: 56, y: 30, w: w * 0.52 - 70, h: h - 92 }; B = { x: w * 0.52 + 46, y: 30, w: w * 0.48 - 100, h: h - 92 }; }
       ctx.font = '12px ' + T.fontBody; ctx.lineWidth = 1;
       // ── 창 그래프 ──
       var lx0 = Math.log10(0.01), lx1 = Math.log10(1000), y0 = 40, y1 = -60;
@@ -113,7 +113,7 @@ Sims.register('mj-syntrophy-h2-bench', {
       [[dG1(st.pv), T.figBlue], [dG2(st.pv), T.figAmber]].forEach(function (q) { ctx.fillStyle = q[1]; ctx.beginPath(); ctx.arc(X(st.pv), Y(q[0]), 4.5, 0, 7); ctx.fill(); });
       if (st.p != null && st.rec.length) {
         var pp = Math.min(Math.max(st.p, 0.01), 1000);
-        ctx.fillStyle = T.figGreen; ctx.beginPath(); ctx.moveTo(X(pp), A.y + 2); ctx.lineTo(X(pp) - 6, A.y - 8 + 2 + 18); ctx.lineTo(X(pp) + 6, A.y + 12); ctx.closePath(); ctx.fill();
+        ctx.fillStyle = T.figGreen; ctx.beginPath(); ctx.moveTo(X(pp), A.y + A.h - 2); ctx.lineTo(X(pp) - 7, A.y + A.h - 14); ctx.lineTo(X(pp) + 7, A.y + A.h - 14); ctx.closePath(); ctx.fill();
       }
       ctx.restore();
       // 범례
@@ -168,9 +168,9 @@ Sims.register('mj-syntrophy-h2-bench', {
         trace(function (r) { return BY(r.p); }, T.figGreen, null, 2.4);
       }
       ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left';
-      var ly = B.y + B.h + 46;
-      if (narrow) ly = B.y + B.h + 46;
+      var ly = B.y + B.h + 50;
       ctx.fillStyle = T.figGreen; ctx.fillText('━ p(H₂)', B.x, ly);
+      ctx.fillStyle = T.figGreen; ctx.textAlign = 'right'; ctx.fillText('▲ 지금 분압', B.x + B.w, ly); ctx.textAlign = 'left';
       ctx.fillStyle = T.figBlue; ctx.fillText('┅ 산화균 양', B.x + 60, ly);
       ctx.fillStyle = T.figAmber; ctx.fillText('┅ 소비균 양', B.x + 140, ly);
     }
