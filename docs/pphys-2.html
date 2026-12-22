@@ -10,7 +10,8 @@
 <link rel="stylesheet" href="assets/katex/katex.min.css">
 <link rel="stylesheet" href="assets/book.css">
 <script src="assets/js/book.js" defer></script>
-
+<script src="assets/js/sims/mj-spac-hydraulics.js" defer></script>
+<script src="assets/js/sims/mj-root-ion-uptake.js" defer></script>
 </head>
 <body class="" data-lesson="pphys-2" data-title="물과 무기 양분의 흡수와 수송" data-where="식물생리학">
 <header class="topbar">
@@ -1670,7 +1671,7 @@
 </svg>
 </div><figcaption><b>그림 식물생리학 2-10 토양–식물–대기 연속체의 저항 모형과 Ψ 계단</b> 왼쪽: 흙 → 뿌리 → 줄기 → 잎으로 이어지는 액체 경로를 직렬 저항으로, 줄기의 수리 용량을 축전기로 나타냈다. 잎 속 증발 지점에서 대기까지(점선)는 기공과 수증기 농도 차가 정하는 기체 쪽이다. 오른쪽: 예제 9 의 Ψ 계단. 젖은 흙(파랑)은 −0.20 → −0.22 → −0.42 → −0.64(중력 포함) → −0.80 MPa, 마른 흙에서 같은 E = 4.0 을 유지하면(빨강) −1.0 → −2.4 → −2.6 → −2.82 → −2.98 MPa 로 −1.8 MPa 의 잎 물관 위험선 아래로 떨어진다.</figcaption></figure>
 
-
+<figure class="sim" id="sim-mj-spac-hydraulics" data-sim="mj-spac-hydraulics"><noscript>이 애니메이션은 자바스크립트가 필요하다.</noscript></figure>
 
 <h4 id="바로-확인-6" class="quick-h"><span class="qc-badge">바로 확인</span><span class="qc-note">방금 읽은 내용, 바로 점검하기</span></h4>
 <ol>
@@ -2172,7 +2173,7 @@ M834 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
 </svg>
 </div><figcaption><b>그림 식물생리학 2-13 뿌리의 이온 흡수와 물관 적재 — 두 막 모형</b> 막 1(표피 세포의 원형질막): 양성자 펌프가 ATP 로 H⁺ 를 내보내고, K⁺ 통로(AKT1)·H⁺/K⁺ 운반체(HAK5), 2H⁺/NO₃⁻ 공동 수송체(NRT), H⁺/H₂PO₄⁻ 공동 수송체(PHT1), 전략 Ⅰ 철 흡수(FRO2 가 Fe³⁺ 를 Fe²⁺ 로 환원, IRT1 이 흡수)가 이온을 들인다. 이온은 심플라스트로 피층 → 내피(카스파리선) → 중심주 세포로 간다. 막 2(중심주 세포 → 물관): 바깥 정류 K⁺ 통로(SKOR)와 붕소 유출 운반체(BOR1)가 물관으로 내보내고, HKT1 은 물관의 Na⁺ 를 다시 거두어들인다.</figcaption></figure>
 
-
+<figure class="sim" id="sim-mj-root-ion-uptake" data-sim="mj-root-ion-uptake"><noscript>이 애니메이션은 자바스크립트가 필요하다.</noscript></figure>
 
 <h4 id="바로-확인-8" class="quick-h"><span class="qc-badge">바로 확인</span><span class="qc-note">방금 읽은 내용, 바로 점검하기</span></h4>
 <ol>
@@ -2534,16 +2535,16 @@ M834 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
   <text x="184" y="112" text-anchor="middle" class="pphys-2-n-s-assimilation-s" style="fill:var(--fig-red)">어둠: 인산화 + 14-3-3</text>
   <line x1="184" y1="118" x2="184" y2="135" style="fill:none;stroke:var(--fig-red);stroke-width:2"/>
   <line x1="193" y1="135" x2="175" y2="135" style="fill:none;stroke:var(--fig-red);stroke-width:2.6"/>
-  <rect x="429.8" y="277" width="80.4" height="26" rx="6" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.4"/>
-  <text x="470" y="295" text-anchor="middle" class="pphys-2-n-s-assimilation-s">환원된 Fd</text>
-  <text x="470" y="322" text-anchor="middle" class="pphys-2-n-s-assimilation-s">광계 Ⅰ → Fd (잎)</text>
-  <text x="470" y="340" text-anchor="middle" class="pphys-2-n-s-assimilation-s">오탄당 인산 경로 NADPH → Fd (뿌리)</text>
-  <line x1="440" y1="276" x2="384.5" y2="194.6" style="fill:none;stroke:var(--fig-amber);stroke-width:1.6;stroke-dasharray:5 3"/>
-  <polygon points="380,188 381.2,196.9 387.8,192.4" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
-  <line x1="500" y1="276" x2="582.8" y2="235.5" style="fill:none;stroke:var(--fig-amber);stroke-width:1.6;stroke-dasharray:5 3"/>
-  <polygon points="590,232 581.1,231.9 584.6,239.1" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
-  <line x1="512" y1="298" x2="555.6" y2="363.3" style="fill:none;stroke:var(--fig-amber);stroke-width:1.6;stroke-dasharray:5 3"/>
-  <polygon points="560,370 558.9,361.1 552.2,365.6" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
+  <rect x="409.8" y="277" width="80.4" height="26" rx="6" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.4"/>
+  <text x="450" y="295" text-anchor="middle" class="pphys-2-n-s-assimilation-s">환원된 Fd</text>
+  <text x="440" y="322" text-anchor="middle" class="pphys-2-n-s-assimilation-s">Fd 공급: 광계 Ⅰ(잎)</text>
+  <text x="440" y="340" text-anchor="middle" class="pphys-2-n-s-assimilation-s">NADPH(뿌리, 오탄당 인산 경로)</text>
+  <line x1="430" y1="276" x2="391.4" y2="195.2" style="fill:none;stroke:var(--fig-amber);stroke-width:1.6;stroke-dasharray:5 3"/>
+  <polygon points="388,188 387.8,196.9 395.1,193.5" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
+  <line x1="488" y1="278" x2="580.7" y2="235.3" style="fill:none;stroke:var(--fig-amber);stroke-width:1.6;stroke-dasharray:5 3"/>
+  <polygon points="588,232 579.1,231.7 582.4,239" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
+  <line x1="490" y1="296" x2="580" y2="376.7" style="fill:none;stroke:var(--fig-amber);stroke-width:1.6;stroke-dasharray:5 3"/>
+  <polygon points="586,382 582.7,373.7 577.4,379.6" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
   <ellipse cx="14" cy="452" rx="11" ry="16" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:2"/>
   <text x="30" y="430" text-anchor="start" class="pphys-2-n-s-assimilation-s" style="font-size:12px">SULTR(H⁺/SO₄²⁻)</text>
   <line x1="26" y1="452" x2="58" y2="452" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>

@@ -18,7 +18,7 @@ Sims.register('mj-pam-fluorescence-lab', {
       record(); S.t = 0.5; record(); pulse(); S.t = 1; record();
       S.Fm0 = pulses[0].pk; S.F00 = pulses[0].base;
     }
-    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.15 : 0.52; }, label: '시간에 따른 엽록소 형광 기록과 포화 펄스 봉우리, 들뜸 에너지의 갈래 막대' });
+    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.25 : 0.52; }, label: '시간에 따른 엽록소 형광 기록과 포화 펄스 봉우리, 들뜸 에너지의 갈래 막대' });
     var ctx = cv.ctx;
     var rD = api.readout('어둠 F₀ · Fm · Fv/Fm'), rL = api.readout('마지막 펄스 F′ · Fm′ · F₀′'), rE = api.readout('ΦPSII · qP · Fv′/Fm′'),
       rN = api.readout('NPQ · ETR'), rI = api.readout('활성 광계 Ⅱ N');
@@ -30,8 +30,8 @@ Sims.register('mj-pam-fluorescence-lab', {
     var bFast = api.button('빠르게 보기 ×10', function () { st.fast = !st.fast; bFast.setAttribute('aria-pressed', String(st.fast)); draw(); }, { toggle: true, pressed: false, parent: g1 });
     api.slider({ id: 'mj-pam-fluorescence-lab-ppfd', label: '작용광 PPFD', min: 0, max: 2000, step: 10, value: st.I, parent: g2,
       format: function (v) { return v + ' μmol m⁻² s⁻¹'; }, onInput: function (v) { st.I = v; } });
-    api.slider({ id: 'mj-pam-fluorescence-lab-jmax', label: '하류 전자 소비 능력 Jmax', min: 50, max: 250, step: 5, value: st.Jm, parent: g2,
-      format: function (v) { return v + ' μmol e⁻ m⁻² s⁻¹'; }, onInput: function (v) { st.Jm = v; } });
+    api.slider({ id: 'mj-pam-fluorescence-lab-jmax', label: '하류 소비 능력 Jmax', min: 50, max: 250, step: 5, value: st.Jm, parent: g2,
+      format: function (v) { return v + ''; }, onInput: function (v) { st.Jm = v; } });
     api.slider({ id: 'mj-pam-fluorescence-lab-temp', label: '잎 온도', min: 5, max: 35, step: 1, value: st.T, parent: g2,
       format: function (v) { return v + ' ℃'; }, onInput: function (v) { st.T = v; } });
     var sP = api.slider({ id: 'mj-pam-fluorescence-lab-psbs', label: 'PsbS 양', min: 0, max: 2, step: 0.1, value: st.psbs, parent: g3,
@@ -137,7 +137,7 @@ Sims.register('mj-pam-fluorescence-lab', {
         var x0 = B.L, bw = B.R - B.L;
         parts.forEach(function (pt) { var ww = bw * pt[1] / tot; ctx.fillStyle = pt[2]; ctx.fillRect(x0, B.T - 18, ww, 18); x0 += ww; });
         parts.forEach(function (pt, k) {
-          var cx = B.L + (k % 3) * (bw / 3), cy = B.T + 16 + Math.floor(k / 3) * 18;
+          var cx = B.L + (k % 2) * (bw / 2), cy = B.T + 14 + Math.floor(k / 2) * 17;
           ctx.fillStyle = pt[2]; ctx.fillRect(cx, cy - 9, 10, 10); ctx.fillStyle = T.figInk;
           ctx.fillText(pt[0] + ' ' + Math.round(100 * pt[1] / tot) + '%', cx + 14, cy);
         });

@@ -2,11 +2,11 @@
    잎 Ψ 의 시간 변화를 적분해, 증산 요구가 공급의 한계를 넘을 때 공동 현상이 폭주하는 것과 기공 조절이 그것을 막는 것을 보여 준다 */
 Sims.register('mj-spac-hydraulics', {
   title: '토양–식물–대기 수리 실험대 — 저항, 취약성, 기공',
-  caption: '모형: 잎 넓이당 저항(MPa per mmol m⁻² s⁻¹)은 흙 0.005·뿌리 0.050·줄기 0.030·잎 0.040(예제 9)이고, "흙 저항 증가"를 켜면 흙 저항이 0.005 × (Ψ흙/−0.2)^2.64 로 커진다(−1.0 MPa 에서 70 배). 공동 현상으로 남은 전도도 비율 1/[1 + e^(−a(Ψ − P50))] (a = 2 MPa⁻¹)을 잎 Ψ 로 계산해 경로 전체에 곱하고(활동 A 의 단순화), 한번 잃은 전도도는 "물관 회복"을 누르기 전까지 돌아오지 않는다. 증산 요구는 E = gs × VPD/101.3 kPa(경계층 무시), 줄기 저장을 수리 용량 하나로 두어 잎 Ψ 의 시간 변화를 적분했다(시간 축은 모형 시간). "기공 자동 조절"을 켜면 기공이 잎 Ψ 를 −1.8 MPa 위로 지키도록 E 를 줄인다. 기공 조절을 끈 채 VPD 나 기공 전도도를 올려 E 가 공급의 한계를 넘으면 무슨 일이 일어나는지, 흙이 마를 때 그 한계가 어떻게 바뀌는지 확인하고, "이 상태 기록"으로 정상 상태의 (잎 Ψ, E) 를 오른쪽 그래프에 쌓아 보자.',
+  caption: '모형: 잎 넓이당 저항(MPa per mmol m⁻² s⁻¹)의 처음 값은 흙 0.005·뿌리 0.050·줄기 0.030·잎 0.040(예제 9)이고, 흙 Ψ 가 −0.2 MPa 보다 낮으면 흙 저항이 0.005 × (Ψ흙/−0.2)^b 로 커진다(처음 b = 2.64 이면 −1.0 MPa 에서 70 배, b = 0 이면 일정). 공동 현상으로 남은 전도도 비율 1/[1 + e^(−a(Ψ − P50))] 을 잎 Ψ 로 계산해 경로 전체에 곱하고(활동 A 의 단순화), 한번 잃은 전도도는 "물관 회복"을 누르기 전까지 돌아오지 않는다. 증산 요구는 E = gs × VPD/101.3 kPa(경계층 무시), 줄기 저장을 수리 용량 하나로 두어 잎 Ψ 의 시간 변화를 적분했다(시간 축은 모형 시간). "기공 자동 조절"을 켜면 기공이 잎 Ψ 를 −1.8 MPa 위로 지키도록 E 를 줄인다. 기공 조절을 끈 채 VPD 나 기공 전도도를 올려 E 가 공급의 한계를 넘으면 무슨 일이 일어나는지, 흙이 마를 때 그 한계가 어떻게 바뀌는지 확인하고(흙 저항 지수를 0, 높이를 0 으로 두면 활동 A 의 모형과 같다), "이 상태 기록"으로 정상 상태의 (잎 Ψ, E) 를 오른쪽 그래프에 쌓아 보자.',
   init: function (api) {
     var RB = { soil: 0.005, root: 0.050, stem: 0.030, leaf: 0.040 };
-    var A_SLOPE = 2, PTH = -1.8, CAP = 2.0, PSI_FAIL = -8;
-    var st = { ps: -0.5, vpd: 1.5, gs: 0.25, h: 10, p50: -2.5, auto: false, dry: true };
+    var PTH = -1.8, CAP = 2.0, PSI_FAIL = -8;
+    var st = { ps: -0.5, vpd: 1.5, gs: 0.25, h: 10, p50: -2.5, a: 2, bexp: 2.64, auto: false };
     var psi = 0, psiMin = 0, E = 0, S = 0, failed = false, pts = [];
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.55 : 0.5; }, label: '경로를 따라 본 수분 퍼텐셜, 줄기 전도도 손실, 기록한 잎 Ψ–증산 점' });
     var ctx = cv.ctx;
@@ -22,20 +22,26 @@ Sims.register('mj-spac-hydraulics', {
     var g1 = api.group();
     var sPs = api.slider({ parent: g1, id: 'mj-spac-hydraulics-ps', label: '흙 Ψ (MPa)', min: -3, max: 0, step: 0.05, value: st.ps, format: f2, onInput: function (v) { st.ps = v; kick(); } });
     var sH = api.slider({ parent: g1, id: 'mj-spac-hydraulics-h', label: '나무 높이 (m)', min: 0, max: 60, step: 1, value: st.h, format: function (v) { return v.toFixed(0); }, onInput: function (v) { st.h = v; kick(); } });
-    var sP50 = api.slider({ parent: g1, id: 'mj-spac-hydraulics-p50', label: '물관 P50 (MPa)', min: -8, max: -1, step: 0.1, value: st.p50, format: f1, onInput: function (v) { st.p50 = v; kick(); } });
+    var sB = api.slider({ parent: g1, id: 'mj-spac-hydraulics-bexp', label: '흙이 마를 때 흙 저항 증가 지수(0 이면 일정)', min: 0, max: 4, step: 0.02, value: st.bexp, format: f2, onInput: function (v) { st.bexp = v; kick(); } });
+    var gR = api.group();
+    api.slider({ parent: gR, id: 'mj-spac-hydraulics-rroot', label: '뿌리 저항', min: 0.01, max: 0.2, step: 0.005, value: RB.root, format: function (v) { return v.toFixed(3); }, onInput: function (v) { RB.root = v; kick(); } });
+    api.slider({ parent: gR, id: 'mj-spac-hydraulics-rstem', label: '줄기 저항', min: 0.005, max: 0.15, step: 0.005, value: RB.stem, format: function (v) { return v.toFixed(3); }, onInput: function (v) { RB.stem = v; kick(); } });
+    api.slider({ parent: gR, id: 'mj-spac-hydraulics-rleaf', label: '잎 저항', min: 0.01, max: 0.15, step: 0.005, value: RB.leaf, format: function (v) { return v.toFixed(3); }, onInput: function (v) { RB.leaf = v; kick(); } });
+    var gX = api.group();
+    var sP50 = api.slider({ parent: gX, id: 'mj-spac-hydraulics-p50', label: '물관 P50 (MPa)', min: -8, max: -1, step: 0.1, value: st.p50, format: f1, onInput: function (v) { st.p50 = v; kick(); } });
+    api.slider({ parent: gX, id: 'mj-spac-hydraulics-a', label: '취약성 곡선 기울기 a (MPa⁻¹)', min: 0.5, max: 5, step: 0.1, value: st.a, format: f1, onInput: function (v) { st.a = v; kick(); } });
     var g2 = api.group();
     var sV = api.slider({ parent: g2, id: 'mj-spac-hydraulics-vpd', label: 'VPD (kPa)', min: 0.5, max: 4, step: 0.1, value: st.vpd, format: f1, onInput: function (v) { st.vpd = v; kick(); } });
     var sG = api.slider({ parent: g2, id: 'mj-spac-hydraulics-gs', label: '기공 전도도 gs (mol m⁻² s⁻¹)', min: 0, max: 0.5, step: 0.01, value: st.gs, format: f2, onInput: function (v) { st.gs = v; kick(); } });
     var g3 = api.group();
     var bA = api.button('기공 자동 조절(문턱 −1.8 MPa)', function (b) { st.auto = !st.auto; b.setAttribute('aria-pressed', st.auto ? 'true' : 'false'); kick(); }, { parent: g3, toggle: true, pressed: false });
-    var bD = api.button('흙이 마르면 흙 저항 증가', function (b) { st.dry = !st.dry; b.setAttribute('aria-pressed', st.dry ? 'true' : 'false'); kick(); }, { parent: g3, toggle: true, pressed: true });
     var g4 = api.group();
     api.button('이 상태 기록', function () { record(); }, { parent: g4, primary: true });
     api.button('기록 지우기', function () { pts = []; draw(); }, { parent: g4 });
     api.button('물관 회복(새 물관)', function () { psiMin = Math.min(0, psi); failed = false; if (psi <= PSI_FAIL + 1e-9) { psi = st.ps - 0.0098 * st.h; psiMin = Math.min(0, psi); } kick(); }, { parent: g4 });
 
-    function rsoil() { return st.dry && st.ps < -0.2 ? RB.soil * Math.pow(st.ps / -0.2, 2.64) : RB.soil; }
-    function frac(p) { return 1 / (1 + Math.exp(-A_SLOPE * (p - st.p50))); }
+    function rsoil() { return st.ps < -0.2 ? RB.soil * Math.pow(st.ps / -0.2, st.bexp) : RB.soil; }
+    function frac(p) { return 1 / (1 + Math.exp(-st.a * (p - st.p50))); }
     function rtot() { return rsoil() + RB.root + RB.stem + RB.leaf; }
     function Kof(p) { return frac(Math.min(p, psiMin)) / rtot(); }  // 이력: 가장 낮았던 Ψ 로 전도도
     function src() { return st.ps - 0.0098 * st.h; }
@@ -73,7 +79,7 @@ Sims.register('mj-spac-hydraulics', {
       if (!failed) { var s2 = steady(transp()); if (s2 !== null) psi = s2; }
     }
     var L = api.loop(function (dt) {
-      var steps = 20, h = dt * 2 / steps;
+      var steps = 20, h = dt * 0.6 / steps;
       for (var i = 0; i < steps; i++) {
         if (failed) break;
         E = transp();
