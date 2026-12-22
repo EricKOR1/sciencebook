@@ -6,19 +6,18 @@
   <text x="182" y="52" text-anchor="middle" class="pphys-6-ethylene-signaling-h">에틸렌 없음</text>
   <rect x="16" y="92" width="332" height="18" rx="0" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.2"/>
   <text x="340" y="84" text-anchor="end" class="pphys-6-ethylene-signaling-s" style="font-size:12px">소포체 막</text>
-  <text x="26" y="84" text-anchor="start" class="pphys-6-ethylene-signaling-s" style="font-size:12px">소포체 안</text>
   <rect x="61" y="82" width="16" height="70" rx="5" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6"/>
   <rect x="83" y="82" width="16" height="70" rx="5" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6"/>
   <circle cx="80" cy="101" r="4.5" style="fill:var(--fig-amber);stroke:var(--fig-ink);stroke-width:1"/>
-  <text x="118" y="72" text-anchor="middle" class="pphys-6-ethylene-signaling-s" style="font-size:12px">Cu</text>
-  <line x1="110" y1="69" x2="84" y2="97" style="fill:none;stroke:var(--fig-muted);stroke-width:1"/>
+  <text x="124" y="76" text-anchor="middle" class="pphys-6-ethylene-signaling-s" style="font-size:12px">Cu</text>
+  <line x1="116" y1="74" x2="84" y2="98" style="fill:none;stroke:var(--fig-muted);stroke-width:1"/>
   <text x="80" y="170" text-anchor="middle" class="pphys-6-ethylene-signaling-s">수용체</text>
   <ellipse cx="80" cy="200" rx="38" ry="18" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:2"/>
   <text x="80" y="205" text-anchor="middle" class="pphys-6-ethylene-signaling-s" style="fill:var(--fig-ink)">CTR1</text>
   <line x1="80" y1="152" x2="80" y2="182" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
   <text x="80" y="236" text-anchor="middle" class="pphys-6-ethylene-signaling-s" style="fill:var(--fig-amber)">켜짐</text>
   <rect x="190" y="82" width="20" height="40" rx="4" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.6"/>
-  <text x="178" y="76" text-anchor="end" class="pphys-6-ethylene-signaling-s" style="font-size:12px">EIN2</text>
+  <text x="216" y="80" text-anchor="start" class="pphys-6-ethylene-signaling-s" style="font-size:12px">EIN2</text>
   <line x1="200" y1="122" x2="200" y2="168" style="fill:none;stroke:var(--fig-violet);stroke-width:6"/>
   <circle cx="200" cy="176" r="9" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.6"/>
   <circle cx="218" cy="168" r="8" style="fill:var(--fig-amber);stroke:var(--fig-ink);stroke-width:1"/>
@@ -28,42 +27,39 @@
   <text x="232" y="196" text-anchor="start" class="pphys-6-ethylene-signaling-s" style="font-size:12px">C 말단 인산화</text>
   <text x="232" y="214" text-anchor="start" class="pphys-6-ethylene-signaling-s" style="font-size:12px">→ 막에 묶여 분해</text>
   <ellipse cx="182" cy="372" rx="150" ry="62" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.8"/>
-  <text x="50" y="330" text-anchor="start" class="pphys-6-ethylene-signaling-s">핵</text>
-  <ellipse cx="120" cy="370" rx="30" ry="15" style="fill:var(--fig-line);stroke:var(--fig-muted);stroke-width:1.8"/>
-  <text x="120" y="375" text-anchor="middle" class="pphys-6-ethylene-signaling-s" style="font-size:12px;fill:var(--fig-ink)">EIN3</text>
-  <rect x="210" y="396" width="90" height="9" rx="0" style="fill:var(--fig-line);stroke:var(--fig-muted);stroke-width:1"/>
-  <text x="255" y="422" text-anchor="middle" class="pphys-6-ethylene-signaling-s" style="font-size:12px">반응 유전자 꺼짐</text>
-  <ellipse cx="160" cy="344" rx="26" ry="12" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.4"/>
-  <text x="160" y="348" text-anchor="middle" class="pphys-6-ethylene-signaling-s" style="font-size:11px;fill:var(--fig-ink)">EBF1/2</text>
-  <line x1="150" y1="354" x2="130" y2="360" style="fill:none;stroke:var(--fig-red);stroke-width:2"/>
-  <line x1="132.6" y1="368.6" x2="127.4" y2="351.4" style="fill:none;stroke:var(--fig-red);stroke-width:2.6"/>
-  <circle cx="90" cy="386" r="4" style="fill:var(--fig-muted);stroke:var(--fig-ink);stroke-width:0.8"/>
-  <circle cx="81" cy="389" r="4" style="fill:var(--fig-muted);stroke:var(--fig-ink);stroke-width:0.8"/>
-  <circle cx="72" cy="392" r="4" style="fill:var(--fig-muted);stroke:var(--fig-ink);stroke-width:0.8"/>
-  <text x="72" y="412" text-anchor="middle" class="pphys-6-ethylene-signaling-s" style="font-size:11.5px">유비퀴틴 → 분해</text>
+  <text x="40" y="338" text-anchor="start" class="pphys-6-ethylene-signaling-s">핵</text>
+  <ellipse cx="130" cy="376" rx="30" ry="15" style="fill:var(--fig-line);stroke:var(--fig-muted);stroke-width:1.8"/>
+  <text x="130" y="381" text-anchor="middle" class="pphys-6-ethylene-signaling-s" style="font-size:12px;fill:var(--fig-ink)">EIN3</text>
+  <rect x="210" y="372" width="90" height="9" rx="0" style="fill:var(--fig-line);stroke:var(--fig-muted);stroke-width:1"/>
+  <text x="255" y="400" text-anchor="middle" class="pphys-6-ethylene-signaling-s" style="font-size:12px">반응 유전자 꺼짐</text>
+  <ellipse cx="206" cy="340" rx="28" ry="13" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.4"/>
+  <text x="206" y="344" text-anchor="middle" class="pphys-6-ethylene-signaling-s" style="font-size:11px;fill:var(--fig-ink)">EBF1/2</text>
+  <line x1="182" y1="348" x2="156" y2="364" style="fill:none;stroke:var(--fig-red);stroke-width:2"/>
+  <line x1="160.7" y1="371.7" x2="151.3" y2="356.3" style="fill:none;stroke:var(--fig-red);stroke-width:2.6"/>
+  <circle cx="98" cy="392" r="4" style="fill:var(--fig-muted);stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="89" cy="395" r="4" style="fill:var(--fig-muted);stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="80" cy="398" r="4" style="fill:var(--fig-muted);stroke:var(--fig-ink);stroke-width:0.8"/>
+  <text x="120" y="414" text-anchor="middle" class="pphys-6-ethylene-signaling-s" style="font-size:12px">유비퀴틴 → 분해</text>
   <rect x="366" y="30" width="344" height="432" rx="10" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1.2"/>
   <text x="538" y="52" text-anchor="middle" class="pphys-6-ethylene-signaling-h">에틸렌 있음</text>
   <rect x="372" y="92" width="332" height="18" rx="0" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.2"/>
   <text x="696" y="84" text-anchor="end" class="pphys-6-ethylene-signaling-s" style="font-size:12px">소포체 막</text>
-  <text x="382" y="84" text-anchor="start" class="pphys-6-ethylene-signaling-s" style="font-size:12px">소포체 안</text>
   <rect x="417" y="82" width="16" height="70" rx="5" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6"/>
   <rect x="439" y="82" width="16" height="70" rx="5" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6"/>
   <circle cx="436" cy="101" r="4.5" style="fill:var(--fig-amber);stroke:var(--fig-ink);stroke-width:1"/>
-  <text x="474" y="72" text-anchor="middle" class="pphys-6-ethylene-signaling-s" style="font-size:12px">Cu</text>
-  <line x1="466" y1="69" x2="440" y2="97" style="fill:none;stroke:var(--fig-muted);stroke-width:1"/>
+  <text x="480" y="76" text-anchor="middle" class="pphys-6-ethylene-signaling-s" style="font-size:12px">Cu</text>
+  <line x1="472" y1="74" x2="440" y2="98" style="fill:none;stroke:var(--fig-muted);stroke-width:1"/>
   <text x="436" y="170" text-anchor="middle" class="pphys-6-ethylene-signaling-s">수용체</text>
-  <circle cx="406" cy="70" r="4" style="fill:var(--fig-green);stroke:var(--fig-ink);stroke-width:0.8"/>
-  <circle cx="414" cy="60" r="4" style="fill:var(--fig-green);stroke:var(--fig-ink);stroke-width:0.8"/>
-  <circle cx="460" cy="66" r="4" style="fill:var(--fig-green);stroke:var(--fig-ink);stroke-width:0.8"/>
-  <text x="410" y="48" text-anchor="middle" class="pphys-6-ethylene-signaling-s"></text>
-  <text x="488" y="66" text-anchor="start" class="pphys-6-ethylene-signaling-s" style="fill:var(--fig-green);font-size:12px">에틸렌</text>
+  <circle cx="400" cy="80" r="4" style="fill:var(--fig-green);stroke:var(--fig-ink);stroke-width:0.8"/>
+  <circle cx="408" cy="70" r="4" style="fill:var(--fig-green);stroke:var(--fig-ink);stroke-width:0.8"/>
+  <text x="380" y="74" text-anchor="start" class="pphys-6-ethylene-signaling-s" style="fill:var(--fig-green);font-size:12px">에틸렌</text>
   <circle cx="436" cy="116" r="4" style="fill:var(--fig-green);stroke:var(--fig-ink);stroke-width:0.8"/>
   <ellipse cx="436" cy="200" rx="38" ry="18" style="fill:var(--fig-line);stroke:var(--fig-muted);stroke-width:2"/>
   <text x="436" y="205" text-anchor="middle" class="pphys-6-ethylene-signaling-s" style="fill:var(--fig-ink)">CTR1</text>
   <line x1="436" y1="152" x2="436" y2="182" style="fill:none;stroke:var(--fig-muted);stroke-width:1.6"/>
   <text x="436" y="236" text-anchor="middle" class="pphys-6-ethylene-signaling-s">꺼짐</text>
   <rect x="546" y="82" width="20" height="40" rx="4" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.6"/>
-  <text x="534" y="76" text-anchor="end" class="pphys-6-ethylene-signaling-s" style="font-size:12px">EIN2</text>
+  <text x="572" y="80" text-anchor="start" class="pphys-6-ethylene-signaling-s" style="font-size:12px">EIN2</text>
   <line x1="556" y1="122" x2="556" y2="134" style="fill:none;stroke:var(--fig-violet);stroke-width:6"/>
   <circle cx="572" cy="142" r="4" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4"/>
   <circle cx="584" cy="142" r="4" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4"/>
@@ -71,25 +67,25 @@
   <line x1="582" y1="139" x2="572" y2="124" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
   <circle cx="556" cy="168" r="9" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.6"/>
   <text x="570" y="172" text-anchor="start" class="pphys-6-ethylene-signaling-s" style="font-size:12px">EIN2-C</text>
-  <ellipse cx="652" cy="232" rx="46" ry="26" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4;fill-opacity:0.7"/>
-  <text x="652" y="222" text-anchor="middle" class="pphys-6-ethylene-signaling-s" style="font-size:12px;fill:var(--fig-ink)">세포질 과립</text>
-  <text x="652" y="238" text-anchor="middle" class="pphys-6-ethylene-signaling-s" style="font-size:11.5px;fill:var(--fig-ink)">EBF1/2 mRNA</text>
-  <text x="652" y="252" text-anchor="middle" class="pphys-6-ethylene-signaling-s" style="font-size:11.5px;fill:var(--fig-red)">번역 억제</text>
-  <line x1="564" y1="176" x2="611.5" y2="209.4" style="fill:none;stroke:var(--fig-violet);stroke-width:1.8"/>
-  <polygon points="618,214 613.8,206.1 609.2,212.7" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1"/>
+  <ellipse cx="648" cy="236" rx="56" ry="34" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4;fill-opacity:0.7"/>
+  <text x="648" y="224" text-anchor="middle" class="pphys-6-ethylene-signaling-s" style="font-size:12px;fill:var(--fig-ink)">세포질 과립</text>
+  <text x="648" y="240" text-anchor="middle" class="pphys-6-ethylene-signaling-s" style="font-size:12px;fill:var(--fig-ink)">EBF1/2 mRNA</text>
+  <text x="648" y="256" text-anchor="middle" class="pphys-6-ethylene-signaling-s" style="font-size:12px;fill:var(--fig-red)">번역 억제</text>
+  <line x1="564" y1="176" x2="599.8" y2="205" style="fill:none;stroke:var(--fig-violet);stroke-width:1.8"/>
+  <polygon points="606,210 602.3,201.9 597.3,208.1" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1"/>
   <line x1="556" y1="178" x2="550.4" y2="292" style="fill:none;stroke:var(--fig-violet);stroke-width:1.8"/>
   <polygon points="550,300 554.4,292.2 546.4,291.8" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1"/>
-  <text x="606" y="276" text-anchor="middle" class="pphys-6-ethylene-signaling-s" style="font-size:11.5px">3′ UTR 에 붙음</text>
+  <text x="648" y="288" text-anchor="middle" class="pphys-6-ethylene-signaling-s" style="font-size:12px">3′ UTR 에 붙음</text>
   <ellipse cx="538" cy="372" rx="150" ry="62" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.8"/>
-  <text x="406" y="330" text-anchor="start" class="pphys-6-ethylene-signaling-s">핵</text>
-  <ellipse cx="476" cy="370" rx="30" ry="15" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.8"/>
-  <text x="476" y="375" text-anchor="middle" class="pphys-6-ethylene-signaling-s" style="font-size:12px;fill:var(--fig-ink)">EIN3</text>
-  <rect x="566" y="396" width="90" height="9" rx="0" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
-  <text x="611" y="422" text-anchor="middle" class="pphys-6-ethylene-signaling-s" style="font-size:12px;fill:var(--fig-green)">ERF1 등 켜짐</text>
-  <line x1="506" y1="372" x2="568.3" y2="389.8" style="fill:none;stroke:var(--fig-green);stroke-width:2"/>
-  <polygon points="576,392 569.4,386 567.2,393.6" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
-  <text x="476" y="400" text-anchor="middle" class="pphys-6-ethylene-signaling-s" style="font-size:12px;fill:var(--fig-green)">안정</text>
-  <text x="548" y="344" text-anchor="middle" class="pphys-6-ethylene-signaling-s" style="font-size:11.5px;fill:var(--fig-violet)">EIN2-C</text>
+  <text x="396" y="338" text-anchor="start" class="pphys-6-ethylene-signaling-s">핵</text>
+  <ellipse cx="486" cy="376" rx="30" ry="15" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.8"/>
+  <text x="486" y="381" text-anchor="middle" class="pphys-6-ethylene-signaling-s" style="font-size:12px;fill:var(--fig-ink)">EIN3</text>
+  <rect x="566" y="372" width="90" height="9" rx="0" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
+  <text x="611" y="400" text-anchor="middle" class="pphys-6-ethylene-signaling-s" style="font-size:12px;fill:var(--fig-green)">ERF1 등 켜짐</text>
+  <line x1="516" y1="376" x2="556" y2="376" style="fill:none;stroke:var(--fig-green);stroke-width:2"/>
+  <polygon points="564,376 556,372 556,380" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
+  <text x="486" y="406" text-anchor="middle" class="pphys-6-ethylene-signaling-s" style="font-size:12px;fill:var(--fig-green)">안정</text>
+  <text x="538" y="338" text-anchor="middle" class="pphys-6-ethylene-signaling-s" style="font-size:12px;fill:var(--fig-violet)">EIN2-C</text>
   <text x="90" y="498" text-anchor="middle" class="pphys-6-ethylene-signaling-b">에틸렌</text>
   <text x="210" y="498" text-anchor="middle" class="pphys-6-ethylene-signaling-b">수용체</text>
   <text x="320" y="498" text-anchor="middle" class="pphys-6-ethylene-signaling-b">CTR1</text>

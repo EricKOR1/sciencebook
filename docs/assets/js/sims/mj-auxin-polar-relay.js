@@ -9,7 +9,7 @@ Sims.register('mj-auxin-polar-relay', {
   caption: '세로로 놓인 세포 10개(사이사이 세포벽)의 맨 위에 표지 옥신을 공급하고, 색으로 각 구획의 옥신을 본다. ' +
     '세포 면을 누르면 그 면의 운반체가 없음 → PIN(주황) → AUX1(파랑) → 둘 다 순서로 바뀐다. PIN 을 위쪽으로 옮기거나 없애(NPA) 보고, 세포벽 pH 를 올려 보자 — ' +
     '세포 속 축적과 아래로 나가는 흐름이 따로 움직이는 것이 화학 삼투 모형의 핵심이다. 앞머리 위치–시간 그래프의 기울기가 수송 속도이다(세포 길이 120 µm 로 환산). ' +
-    '탐구 활동 A 의 모형(IAAH 투과 1, AUX1·PIN 0.05 s⁻¹, 구획 부피는 모두 같음)에 막 전위를 운반체 흐름의 배수로만 더한 단순 모형이며, 시간·농도는 모형의 값이다.',
+    '탐구 활동 A 의 모형(IAAH 투과 1, AUX1·PIN 0.05 s⁻¹, AUX1 은 처음에 양쪽 면, 구획 부피는 모두 같음)에 막 전위를 운반체 흐름의 배수로만 더한 단순 모형이며, 시간·농도·속도는 모형의 값이다(예제 5 의 실측 속도에 맞춘 것이 아니다).',
   init: function (api) {
     var N = 10, PKA = 4.75, PH = 1, PA = 0.05, PP = 0.05, DT = 0.05, CELL_MM = 0.12, TMAX = 600;
     var st = { pHw: 5.3, pHc: 7.0, V: -100, pulse: false };
@@ -18,7 +18,7 @@ Sims.register('mj-auxin-polar-relay', {
       top = []; bot = [];
       for (var i = 0; i < N; i++) {
         top.push({ pin: mode === 'top' || mode === 'both', aux: true });
-        bot.push({ pin: mode === 'bottom' || mode === 'both', aux: false });
+        bot.push({ pin: mode === 'bottom' || mode === 'both', aux: true });   // 탐구 활동 A: AUX1 은 양쪽 면
       }
     }
     function reset() {

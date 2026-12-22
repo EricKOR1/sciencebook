@@ -59,7 +59,7 @@ Sims.register('mj-starch-night-budget', {
       rDawn.set(m.Soff > 0 ? pct.toFixed(0) + ' % (소등 때 녹말 기준)' : '녹말 없음');
       var starve = m.tEmpty !== null ? (24 - m.tEmpty) : (m.Soff <= 0 ? 24 - m.toff : 0);
       rStarve.set(starve > 0.01 ? starve.toFixed(1) + ' h (' + (m.tEmpty !== null ? m.tEmpty.toFixed(1) : m.toff.toFixed(1)) + ' h 부터)' : '없음');
-      rNight.set((m.rate * 1e6).toFixed(2) + ' / ' + st.R.toFixed(1) + ' µmol C m⁻² s⁻¹');
+      rNight.set((m.Soff > 0 ? m.rate * 1e6 : 0).toFixed(2) + ' / ' + st.R.toFixed(1) + ' µmol C m⁻² s⁻¹');
       rOut.set((m.out).toFixed(3) + ' mol C m⁻²');
       rNeed.set(m.need > 1 ? '100 % 넘음(불가능)' : (100 * m.need).toFixed(0) + ' %');
       draw();
@@ -121,7 +121,7 @@ Sims.register('mj-starch-night-budget', {
       ctx.textAlign = 'center';
       xt.forEach(function (v) { ctx.beginPath(); ctx.moveTo(sx(v), Tp); ctx.lineTo(sx(v), B); ctx.stroke(); ctx.fillText(String(v), sx(v), B + 14); });
       ctx.textAlign = 'right';
-      yt.forEach(function (v) { ctx.beginPath(); ctx.moveTo(L, sy(v)); ctx.lineTo(R, sy(v)); ctx.stroke(); ctx.fillText(v < 1 ? v.toFixed(v < 0.01 && v > 0 ? 3 : 2) : String(v), L - 5, sy(v) + 4); });
+      yt.forEach(function (v) { ctx.beginPath(); ctx.moveTo(L, sy(v)); ctx.lineTo(R, sy(v)); ctx.stroke(); ctx.fillText(v < 1 ? (v < 0.01 && v > 0 ? v.toExponential(0).replace('-', '−') : v.toFixed(2)) : String(v), L - 5, sy(v) + 4); });
       ctx.strokeStyle = T.figInk; ctx.strokeRect(L, Tp, R - L, B - Tp);
       ctx.fillStyle = T.figInk; ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'left'; ctx.fillText(ylab, L, r.y + 14);
       ctx.textAlign = 'right'; ctx.fillText(xlab, R, B + 30);

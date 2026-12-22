@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" role="img" aria-labelledby="t-pphys-8-zigzag-model d-pphys-8-zigzag-model">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" role="img" aria-labelledby="t-pphys-8-zigzag-model d-pphys-8-zigzag-model">
   <title id="t-pphys-8-zigzag-model">그림 식물생리학 8-13 지그재그 모형(모식도)</title>
   <desc id="d-pphys-8-zigzag-model">가로축은 군비 경쟁의 단계, 세로축은 방어 반응의 세기이다. 아래 점선은 효과적 저항성 문턱, 위 점선은 과민 반응 문턱이다. 1 PAMP 를 알아본 PTI 는 저항성 문턱을 조금 넘고, 2 효과기가 PTI 를 깎아 효과기 유발 감수성(ETS)이 되며, 3 NLR 이 효과기를 알아보면 ETI 가 과민 반응 문턱을 넘는다. 4 그 효과기를 잃거나 바꾼 병원체의 새 효과기가 다시 ETS 를 만들고, 5 새 NLR 이 그것을 알아보면 다시 ETI 가 된다. 높이는 상대적인 모식이다.</desc>
   <style>.pphys-8-zigzag-model-t{font-size:15px;fill:var(--fig-ink)} .pphys-8-zigzag-model-s{font-size:14px;fill:var(--fig-muted)} .pphys-8-zigzag-model-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .pphys-8-zigzag-model-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .pphys-8-zigzag-model-m{font-size:14px;fill:var(--fig-ink)}</style>
@@ -10,23 +10,28 @@
   <text x="92" y="64" text-anchor="end" class="pphys-8-zigzag-model-s">높음</text>
   <rect x="122" y="190" width="56" height="140" rx="0" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.8"/>
   <text x="150" y="352" text-anchor="middle" class="pphys-8-zigzag-model-b">1</text>
-  <text x="150" y="372" text-anchor="middle" class="pphys-8-zigzag-model-s">PAMP → PTI</text>
+  <text x="150" y="372" text-anchor="middle" class="pphys-8-zigzag-model-s">PAMP</text>
+  <text x="150" y="390" text-anchor="middle" class="pphys-8-zigzag-model-s">→ PTI</text>
   <text x="150" y="180" text-anchor="middle" class="pphys-8-zigzag-model-s" style="fill:var(--fig-green)">저항</text>
   <rect x="222" y="262.8" width="56" height="67.2" rx="0" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.8"/>
   <text x="250" y="352" text-anchor="middle" class="pphys-8-zigzag-model-b">2</text>
-  <text x="250" y="372" text-anchor="middle" class="pphys-8-zigzag-model-s">효과기 → ETS</text>
-  <text x="250" y="252.8" text-anchor="middle" class="pphys-8-zigzag-model-s" style="fill:var(--fig-red)">감수성</text>
+  <text x="250" y="372" text-anchor="middle" class="pphys-8-zigzag-model-s">효과기</text>
+  <text x="250" y="390" text-anchor="middle" class="pphys-8-zigzag-model-s">→ ETS</text>
+  <text x="250" y="284.8" text-anchor="middle" class="pphys-8-zigzag-model-s" style="fill:var(--fig-red)">감수성</text>
   <rect x="322" y="72.4" width="56" height="257.6" rx="0" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.8"/>
   <text x="350" y="352" text-anchor="middle" class="pphys-8-zigzag-model-b">3</text>
-  <text x="350" y="372" text-anchor="middle" class="pphys-8-zigzag-model-s">효과기 인식 → ETI</text>
+  <text x="350" y="372" text-anchor="middle" class="pphys-8-zigzag-model-s">효과기 인식</text>
+  <text x="350" y="390" text-anchor="middle" class="pphys-8-zigzag-model-s">→ ETI</text>
   <text x="350" y="62.4" text-anchor="middle" class="pphys-8-zigzag-model-s" style="fill:var(--fig-green)">저항 + 과민 반응</text>
   <rect x="422" y="254.4" width="56" height="75.6" rx="0" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.8"/>
   <text x="450" y="352" text-anchor="middle" class="pphys-8-zigzag-model-b">4</text>
-  <text x="450" y="372" text-anchor="middle" class="pphys-8-zigzag-model-s">새 효과기 → ETS</text>
-  <text x="450" y="244.4" text-anchor="middle" class="pphys-8-zigzag-model-s" style="fill:var(--fig-red)">감수성</text>
+  <text x="450" y="372" text-anchor="middle" class="pphys-8-zigzag-model-s">새 효과기</text>
+  <text x="450" y="390" text-anchor="middle" class="pphys-8-zigzag-model-s">→ ETS</text>
+  <text x="450" y="276.4" text-anchor="middle" class="pphys-8-zigzag-model-s" style="fill:var(--fig-red)">감수성</text>
   <rect x="522" y="78" width="56" height="252" rx="0" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.8"/>
   <text x="550" y="352" text-anchor="middle" class="pphys-8-zigzag-model-b">5</text>
-  <text x="550" y="372" text-anchor="middle" class="pphys-8-zigzag-model-s">새 NLR → ETI</text>
+  <text x="550" y="372" text-anchor="middle" class="pphys-8-zigzag-model-s">새 NLR</text>
+  <text x="550" y="390" text-anchor="middle" class="pphys-8-zigzag-model-s">→ ETI</text>
   <text x="550" y="68" text-anchor="middle" class="pphys-8-zigzag-model-s" style="fill:var(--fig-green)">저항 + 과민 반응</text>
   <polyline points="150,190 250,262.8 350,72.4 450,254.4 550,78" style="fill:none;stroke:var(--fig-ink);stroke-width:2.2"/>
   <circle cx="150" cy="190" r="4" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
@@ -40,5 +45,5 @@
   <text x="608" y="226.4" text-anchor="start" class="pphys-8-zigzag-model-s" style="fill:var(--fig-blue)">문턱</text>
   <text x="608" y="107.6" text-anchor="start" class="pphys-8-zigzag-model-s" style="fill:var(--fig-violet)">과민 반응</text>
   <text x="608" y="125.6" text-anchor="start" class="pphys-8-zigzag-model-s" style="fill:var(--fig-violet)">문턱</text>
-  <text x="350" y="402" text-anchor="middle" class="pphys-8-zigzag-model-t">단계 (진화적 군비 경쟁)</text>
+  <text x="350" y="420" text-anchor="middle" class="pphys-8-zigzag-model-t">단계 (진화적 군비 경쟁)</text>
 </svg>
