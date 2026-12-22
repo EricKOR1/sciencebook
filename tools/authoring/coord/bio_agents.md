@@ -179,3 +179,5 @@
   · VR micro-7 에게 넘길 것: 예제 7 풀이의 '미생물학 4 가 쓴 열역학 표의 값(−48·−31)' → '미생물학 4 의 예제·표가 쓴 값'(−48 은 micro-4 예제 6 본문에 있다).
 - R 끝: micro-6(1495줄; 메테인 생성 값의 기준 표기, 탐구 A 설정 수정, 그림 요청 2개 보탬). 시작: V micro-6
 - 면역학 경계·안전 범위를 bio_common 에 기록(immun prev 의 ubio-12 → ubio-11). 시작: W immun-1·2·3·4·5
+- V 끝: micro-1(그림 18·시뮬 mj-dilution-plating-bench, mj-mpn-likelihood; 어긋남 0). 시작: VR micro-1
+- V 끝: micro-3(그림 19·시뮬 mj-chemostat-bench, mj-thermal-death-designer; 어긋남 0). 시작: VR micro-3

@@ -2,11 +2,11 @@
    기대 생존 수 log₁₀N(t) = log₁₀N₀ − F/D 가 SAL 10⁻⁶ 을 지나는 시점, 같은 F 를 주는 저온 장시간·고온 단시간 처리의 품질 성분 잔존율을 비교한다 */
 Sims.register('mj-thermal-death-designer', {
   title: '열 사멸 설계대 — F 값, SAL, 그리고 품질',
-  caption: '위 그래프의 동그라미 손잡이를 끌거나 슬라이더로 가열 프로필(상승 시간, 유지 온도, 유지 시간, 냉각 시간)을 바꾸어 보자. 초록 선은 기준 온도 121.1 °C 로 환산한 누적 치사 시간 F = ∫10^((T − 121.1)/z)dt(z 는 기준 미생물의 값), 가운데 그래프는 용기 하나의 기대 생존 수 log₁₀N = log₁₀N₀ − F/D 이며, 빨간 점선(10⁻⁶, SAL)을 지나는 시각을 표시한다. 오른쪽 막대는 같은 F 를 주는 세 처리 — 지금 프로필, 110 °C 저온 장시간, 135 °C 고온 단시간(둘 다 순간 가열·냉각으로 가정) — 에서 품질 성분(1차 분해, 기준 온도의 D 와 z 는 슬라이더)의 잔존율이다. 품질 성분의 z 가 미생물보다 크면 고온 단시간 쪽이 품질을 더 지킨다. 가정: 용기 중심 온도가 그래프대로 바뀌고(처음·끝 50 °C), 사멸과 품질 분해가 모두 1차 반응이며 z 가 온도에 따라 바뀌지 않는다. 생존 수가 1보다 작으면 "용기 1/N 개 가운데 하나에 남을 확률"로 읽는다.',
+  caption: '위 그래프의 동그라미 손잡이를 끌거나 슬라이더로 가열 프로필(상승 시간, 유지 온도, 유지 시간, 냉각 시간)을 바꾸어 보자. 초록 선은 기준 온도 121.1 °C 로 환산한 누적 치사 시간 F = ∫10^((T − 121.1)/z)dt(z 는 기준 미생물의 값), 가운데 그래프는 용기 하나의 기대 생존 수 log₁₀N = log₁₀N₀ − F/D 이며, 빨간 점선(10⁻⁶, SAL)을 지나는 시각을 표시한다. 오른쪽 막대는 같은 F 를 주는 세 처리 — 지금 프로필, 110 °C 저온 장시간, 135 °C 고온 단시간(둘 다 순간 가열·냉각으로 가정) — 에서 품질 성분(1차 분해, 기준 온도의 D 와 z 는 슬라이더)의 잔존율이다. 품질 성분의 z 가 미생물보다 크면 고온 단시간 쪽이 품질을 더 지킨다. 가정: 용기 중심 온도가 그래프대로 바뀌고(처음·끝 50 °C), 사멸과 품질 분해가 모두 1차 반응이며 z 가 온도에 따라 바뀌지 않는다. 「이 처리 기록」을 누르면 지금 프로필과 생존 곡선이 흐린 점선으로 남아(번호 표시) 여러 처리를 겹쳐 비교할 수 있다. 생존 수가 1보다 작으면 "용기 1/N 개 가운데 하나에 남을 확률"로 읽는다.',
   init: function (api) {
     var TREF = 121.1, TSTART = 50, SAL = -6;
     var st = { Dref: 0.5, z: 10, n0: 3, Th: 118, tUp: 10, tHold: 15, tDown: 10, qD: 150, qz: 30 };
-    var drag = null, frozenTmax = null;
+    var drag = null, frozenTmax = null, recs = [], last = null;
 
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.75 : 0.62; }, label: '가열 온도 프로필과 누적 F, 기대 생존 수, 품질 잔존율 막대' });
     var ctx = cv.ctx;
@@ -53,10 +53,10 @@ Sims.register('mj-thermal-death-designer', {
       var w = cv.w, h = cv.h;
       if (w < 560) {
         var a = h * 0.36, b = h * 0.30;
-        return { p: { x: 46, y: 20, w: w - 98, h: a - 52 }, n: { x: 46, y: a + 14, w: w - 98, h: b - 50 }, b: { x: 46, y: a + b + 30, w: w - 70, h: h - a - b - 92 } };
+        return { p: { x: 46, y: 38, w: w - 98, h: a - 70 }, n: { x: 46, y: a + 14, w: w - 98, h: b - 50 }, b: { x: 46, y: a + b + 30, w: w - 70, h: h - a - b - 92 } };
       }
       var lw = w * 0.68;
-      return { p: { x: 50, y: 20, w: lw - 104, h: (h - 60) * 0.52 }, n: { x: 50, y: 20 + (h - 60) * 0.52 + 30, w: lw - 104, h: (h - 60) * 0.48 - 30 }, b: { x: lw + 26, y: 30, w: w - lw - 36, h: h - 110 } };
+      return { p: { x: 50, y: 38, w: lw - 104, h: (h - 60) * 0.52 - 18 }, n: { x: 50, y: 20 + (h - 60) * 0.52 + 30, w: lw - 104, h: (h - 60) * 0.48 - 30 }, b: { x: lw + 26, y: 30, w: w - lw - 36, h: h - 110 } };
     }
     function frame(T, R, xr, yr, xt, yt, fy, ylab, xlab, ycol) {
       var X = function (v) { return R.x + (v - xr[0]) / (xr[1] - xr[0]) * R.w; }, Y = function (v) { return R.y + R.h - (v - yr[0]) / (yr[1] - yr[0]) * R.h; };
@@ -75,7 +75,7 @@ Sims.register('mj-thermal-death-designer', {
     }
     var geo = null;
     function draw() {
-      var T = api.tokens(), L = layout(), o = compute();
+      var T = api.tokens(), L = layout(), o = compute(); last = o;
       ctx.clearRect(0, 0, cv.w, cv.h);
       var tmax = frozenTmax || Math.max(30, Math.ceil(total() * 1.12 / 10) * 10);
       var step = tmax <= 40 ? 5 : tmax <= 80 ? 10 : 20;
@@ -83,7 +83,7 @@ Sims.register('mj-thermal-death-designer', {
       // ── 온도 + F ──
       var P = frame(T, L.p, [0, tmax], [40, 135], xt, [40, 60, 80, 100, 120], String, '온도 (°C)', '', T.figRed);
       ctx.strokeStyle = T.figInk; ctx.setLineDash([5, 4]); ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(L.p.x, P.Y(TREF)); ctx.lineTo(L.p.x + L.p.w, P.Y(TREF)); ctx.stroke(); ctx.setLineDash([]);
-      ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left'; ctx.textBaseline = 'bottom'; ctx.fillText('121.1 °C', L.p.x + 4, P.Y(TREF) - 1);
+      ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'right'; ctx.textBaseline = 'top'; ctx.fillText('121.1 °C', L.p.x + L.p.w - 4, P.Y(TREF) + 2);
       var Ftop = nice(Math.max(o.Ftot * 1.15, 0.01));
       var FY = function (f) { return L.p.y + L.p.h - f / Ftop * L.p.h; };
       ctx.fillStyle = T.figGreen; ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
@@ -92,6 +92,10 @@ Sims.register('mj-thermal-death-designer', {
       ctx.save(); ctx.beginPath(); ctx.rect(L.p.x, L.p.y, L.p.w, L.p.h); ctx.clip();
       ctx.strokeStyle = T.figGreen; ctx.lineWidth = 2.2; ctx.beginPath();
       o.t.forEach(function (t, i) { var x = P.X(t), y = FY(o.F[i]); if (i) ctx.lineTo(x, y); else ctx.moveTo(x, y); }); ctx.stroke();
+      recs.forEach(function (r) {
+        ctx.strokeStyle = T.figMuted; ctx.lineWidth = 1.2; ctx.setLineDash([3, 3]); ctx.beginPath();
+        r.T.forEach(function (p, i) { if (i) ctx.lineTo(P.X(p[0]), P.Y(p[1])); else ctx.moveTo(P.X(p[0]), P.Y(p[1])); }); ctx.stroke(); ctx.setLineDash([]);
+      });
       ctx.strokeStyle = T.figRed; ctx.lineWidth = 2.6; ctx.beginPath();
       o.t.forEach(function (t, i) { var x = P.X(t), y = P.Y(o.T[i]); if (i) ctx.lineTo(x, y); else ctx.moveTo(x, y); }); ctx.stroke();
       ctx.restore();
@@ -100,9 +104,10 @@ Sims.register('mj-thermal-death-designer', {
       hs.forEach(function (p, i) {
         ctx.beginPath(); ctx.arc(P.X(p[0]), P.Y(p[1]), 7, 0, 7); ctx.fillStyle = drag && drag.i === i ? T.figRed : T.figPanel; ctx.fill(); ctx.strokeStyle = T.figRed; ctx.lineWidth = 2; ctx.stroke();
       });
-      ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left'; ctx.textBaseline = 'top';
-      ctx.fillStyle = T.figRed; ctx.fillText('— 온도', L.p.x + 6, L.p.y + 4);
-      ctx.fillStyle = T.figGreen; ctx.fillText('— 누적 F (z = ' + st.z.toFixed(1) + ' °C)', L.p.x + 56, L.p.y + 4);
+      ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left'; ctx.textBaseline = 'bottom';
+      ctx.fillStyle = T.figRed; ctx.fillText('— 온도', L.p.x, L.p.y - 4);
+      ctx.fillStyle = T.figGreen; ctx.fillText('— 누적 F (z = ' + st.z.toFixed(1) + ' °C)', L.p.x + 50, L.p.y - 4);
+      if (recs.length) { ctx.fillStyle = T.figMuted; ctx.textAlign = 'right'; ctx.fillText((L.p.w > 400 ? '흐린 선: 기록 ' : '기록 ') + recs.length + '개', L.p.x + L.p.w, L.p.y - 4); }
       // ── 기대 생존 수 ──
       var endN = o.logN[o.logN.length - 1];
       var lo = Math.max(-16, Math.min(-8, Math.floor(endN) - 1)), hi = 9;
@@ -113,6 +118,12 @@ Sims.register('mj-thermal-death-designer', {
       ctx.fillStyle = T.figRed; ctx.textAlign = 'right'; ctx.textBaseline = 'bottom'; ctx.fillText('SAL 10⁻⁶', L.n.x + L.n.w - 4, N.Y(SAL) - 1);
       ctx.fillStyle = T.figMuted; ctx.fillText('1개', L.n.x + L.n.w - 4, N.Y(0) - 1);
       ctx.save(); ctx.beginPath(); ctx.rect(L.n.x, L.n.y, L.n.w, L.n.h); ctx.clip();
+      recs.forEach(function (r, k) {
+        ctx.strokeStyle = T.figMuted; ctx.lineWidth = 1.2; ctx.setLineDash([3, 3]); ctx.beginPath();
+        r.N.forEach(function (p, i) { var y = N.Y(Math.max(p[1], lo - 1)); if (i) ctx.lineTo(N.X(p[0]), y); else ctx.moveTo(N.X(p[0]), y); }); ctx.stroke(); ctx.setLineDash([]);
+        var e = r.N[r.N.length - 1]; ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
+        if (e[1] > lo) ctx.fillText(String(k + 1), Math.min(N.X(e[0]) + 3, L.n.x + L.n.w - 8), N.Y(e[1]));
+      });
       ctx.strokeStyle = T.figBlue; ctx.lineWidth = 2.6; ctx.beginPath();
       o.t.forEach(function (t, i) { var x = N.X(t), y = N.Y(Math.max(o.logN[i], lo - 1)); if (i) ctx.lineTo(x, y); else ctx.moveTo(x, y); }); ctx.stroke();
       ctx.restore();
@@ -132,8 +143,8 @@ Sims.register('mj-thermal-death-designer', {
         var x = B.x + i * bw + bw * 0.18, w = bw * 0.64, hgt = b[1] * B.h;
         ctx.fillStyle = [T.figSoftRed, T.figSoftBlue, T.figSoftAmber][i]; ctx.strokeStyle = [T.figRed, T.figBlue, T.figAmber][i]; ctx.lineWidth = 1.5;
         ctx.fillRect(x, B.y + B.h - hgt, w, hgt); ctx.strokeRect(x, B.y + B.h - hgt, w, hgt);
-        ctx.fillStyle = T.figInk; ctx.textAlign = 'center'; ctx.textBaseline = 'bottom';
-        ctx.fillText((b[1] * 100).toFixed(b[1] > 0.995 ? 1 : 0) + ' %', x + w / 2, B.y + B.h - hgt - 2);
+        ctx.fillStyle = T.figInk; ctx.textAlign = 'center'; ctx.textBaseline = hgt > B.h * 0.88 ? 'top' : 'bottom';
+        ctx.fillText((b[1] * 100).toFixed(b[1] > 0.995 ? 1 : 0) + ' %', x + w / 2, hgt > B.h * 0.88 ? B.y + B.h - hgt + 3 : B.y + B.h - hgt - 2);
         ctx.textBaseline = 'top'; ctx.fillStyle = T.figInk;
         ctx.fillText(b[0], x + w / 2, B.y + B.h + 4);
         if (b[2] != null) { ctx.fillStyle = T.figMuted; ctx.fillText(b[2] < 1 ? (b[2] * 60).toFixed(0) + ' s' : b[2] < 100 ? b[2].toFixed(1) + ' min' : b[2].toFixed(0) + ' min', x + w / 2, B.y + B.h + 19); }
@@ -185,13 +196,21 @@ Sims.register('mj-thermal-death-designer', {
     var sDown = api.slider({ parent: g2, id: 'mj-thermal-death-designer-down', label: '냉각 시간 (min)', min: 1, max: 30, step: 1, value: st.tDown,
       format: String, onInput: function (v) { st.tDown = v; draw(); } });
     var g3 = api.group();
-    var sQD = api.slider({ parent: g3, id: 'mj-thermal-death-designer-qd', label: '품질 성분 D (121.1 °C, min)', min: 1, max: 3, step: 0.01, value: Math.log10(st.qD),
-      format: function (v) { return Math.round(Math.pow(10, v)) + ''; }, onInput: function (v) { st.qD = Math.pow(10, v); draw(); } });
+    var sQD = api.slider({ parent: g3, id: 'mj-thermal-death-designer-qd', label: '품질 성분 D (121.1 °C, min)', min: 20, max: 500, step: 10, value: st.qD,
+      format: String, onInput: function (v) { st.qD = v; draw(); } });
     var sQZ = api.slider({ parent: g3, id: 'mj-thermal-death-designer-qz', label: '품질 성분 z (°C)', min: 15, max: 50, step: 1, value: st.qz,
       format: String, onInput: function (v) { st.qz = v; draw(); } });
+    var g4 = api.group();
+    api.button('이 처리 기록', function () {
+      if (!last) return;
+      var th = function (a) { var r = []; for (var i = 0; i < a.length; i += 10) r.push(a[i]); r.push(a[a.length - 1]); return r; };
+      recs.push({ T: th(last.t.map(function (t, i) { return [t, last.T[i]]; })), N: th(last.t.map(function (t, i) { return [t, last.logN[i]]; })) });
+      if (recs.length > 8) recs.shift(); draw();
+    }, { parent: g4, primary: true });
+    api.button('기록 지우기', function () { recs = []; draw(); }, { parent: g4 });
     api.button('처음 값으로', function () {
-      sDr.set(Math.log10(0.5)); st.Dref = 0.5; sZ.set(10); sN0.set(3); sUp.set(10); sT.set(118); sHold.set(15); sDown.set(10); sQD.set(Math.log10(150)); st.qD = 150; sQZ.set(30); draw();
-    }, { parent: g3 });
+      sDr.set(Math.log10(0.5)); st.Dref = 0.5; sZ.set(10); sN0.set(3); sUp.set(10); sT.set(118); sHold.set(15); sDown.set(10); sQD.set(150); sQZ.set(30); draw();
+    }, { parent: g4 });
     draw();
   },
 });

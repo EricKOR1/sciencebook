@@ -4,8 +4,8 @@
   <style>.micro-7-hurdle-gamma-t{font-size:15px;fill:var(--fig-ink)} .micro-7-hurdle-gamma-s{font-size:14px;fill:var(--fig-muted)} .micro-7-hurdle-gamma-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .micro-7-hurdle-gamma-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .micro-7-hurdle-gamma-m{font-size:14px;fill:var(--fig-ink)}</style>
   <line x1="150" y1="90" x2="690" y2="90" style="fill:none;stroke:var(--fig-muted);stroke-width:1.2"/>
   <text x="20" y="76" text-anchor="start" class="micro-7-hurdle-gamma-b">낮은 허들 여러 개</text>
-  <line x1="150" y1="185" x2="690" y2="185" style="fill:none;stroke:var(--fig-muted);stroke-width:1.2"/>
-  <text x="20" y="171" text-anchor="start" class="micro-7-hurdle-gamma-b">높은 허들 하나</text>
+  <line x1="150" y1="210" x2="690" y2="210" style="fill:none;stroke:var(--fig-muted);stroke-width:1.2"/>
+  <text x="20" y="196" text-anchor="start" class="micro-7-hurdle-gamma-b">높은 허들 하나</text>
   <rect x="297" y="64" width="6" height="26" rx="0" style="fill:var(--fig-amber);stroke:var(--fig-ink);stroke-width:1"/>
   <line x1="286" y1="64" x2="314" y2="64" style="fill:none;stroke:var(--fig-ink);stroke-width:3"/>
   <text x="300" y="110" text-anchor="middle" class="micro-7-hurdle-gamma-s">온도</text>
@@ -26,95 +26,95 @@
   <polygon points="270,60 262,56 262,64" style="fill:var(--fig-teal);stroke:var(--fig-teal);stroke-width:1"/>
   <text x="615" y="68" text-anchor="start" class="micro-7-hurdle-gamma-s">지쳐 멈춤</text>
   <text x="452" y="40" text-anchor="middle" class="micro-7-hurdle-gamma-s">각 허들은 낮지만 넘을 때마다 항상성 비용이 쌓인다</text>
-  <rect x="466" y="105" width="8" height="80" rx="0" style="fill:var(--fig-red);stroke:var(--fig-ink);stroke-width:1"/>
-  <line x1="454" y1="105" x2="486" y2="105" style="fill:none;stroke:var(--fig-ink);stroke-width:3"/>
-  <text x="494" y="128" text-anchor="start" class="micro-7-hurdle-gamma-s">pH 하나를 아주 낮게</text>
-  <text x="494" y="146" text-anchor="start" class="micro-7-hurdle-gamma-s">(맛과 질감이 크게 바뀜)</text>
-  <rect x="414" y="159" width="32" height="16" rx="8" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.6"/>
-  <line x1="424" y1="175" x2="419" y2="185" style="fill:none;stroke:var(--fig-teal);stroke-width:1.6"/>
-  <line x1="436" y1="175" x2="441" y2="185" style="fill:none;stroke:var(--fig-teal);stroke-width:1.6"/>
-  <line x1="200" y1="155" x2="387" y2="155" style="fill:none;stroke:var(--fig-teal);stroke-width:1.4"/>
-  <polygon points="395,155 387,151 387,159" style="fill:var(--fig-teal);stroke:var(--fig-teal);stroke-width:1"/>
-  <line x1="70" y1="245" x2="70" y2="415" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
-  <line x1="117.1" y1="245" x2="117.1" y2="415" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
-  <line x1="164.3" y1="245" x2="164.3" y2="415" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
-  <line x1="211.4" y1="245" x2="211.4" y2="415" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
-  <line x1="70" y1="415" x2="235" y2="415" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
-  <line x1="70" y1="330" x2="235" y2="330" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
-  <line x1="70" y1="245" x2="235" y2="245" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
-  <rect x="70" y="245" width="165" height="170" rx="0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <line x1="70" y1="415" x2="70" y2="420" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="70" y="435" text-anchor="middle" class="micro-7-hurdle-gamma-s">0</text>
-  <line x1="117.1" y1="415" x2="117.1" y2="420" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="117.1" y="435" text-anchor="middle" class="micro-7-hurdle-gamma-s">10</text>
-  <line x1="164.3" y1="415" x2="164.3" y2="420" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="164.3" y="435" text-anchor="middle" class="micro-7-hurdle-gamma-s">20</text>
-  <line x1="211.4" y1="415" x2="211.4" y2="420" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="211.4" y="435" text-anchor="middle" class="micro-7-hurdle-gamma-s">30</text>
-  <line x1="65" y1="415" x2="70" y2="415" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="62" y="420" text-anchor="end" class="micro-7-hurdle-gamma-s">0</text>
-  <line x1="65" y1="330" x2="70" y2="330" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="62" y="335" text-anchor="end" class="micro-7-hurdle-gamma-s">0.5</text>
-  <line x1="65" y1="245" x2="70" y2="245" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="62" y="250" text-anchor="end" class="micro-7-hurdle-gamma-s">1</text>
-  <text x="152" y="455" text-anchor="middle" class="micro-7-hurdle-gamma-t">T (°C)</text>
-  <text x="90" y="238" text-anchor="start" class="micro-7-hurdle-gamma-b">γ(T)</text>
-  <polyline points="70,415 71.4,415 72.8,415 74.2,414.9 75.5,414.8 76.9,414.7 78.3,414.6 79.7,414.4 81.1,414.2 82.5,414 83.9,413.8 85.3,413.5 86.6,413.3 88,413 89.4,412.6 90.8,412.3 92.2,411.9 93.6,411.5 95,411.1 96.3,410.7 97.7,410.2 99.1,409.7 100.5,409.2 101.9,408.6 103.3,408.1 104.7,407.5 106.1,406.9 107.4,406.2 108.8,405.6 110.2,404.9 111.6,404.2 113,403.5 114.4,402.7 115.8,401.9 117.1,401.1 118.5,400.3 119.9,399.4 121.3,398.6 122.7,397.7 124.1,396.7 125.5,395.8 126.8,394.8 128.2,393.8 129.6,392.8 131,391.8 132.4,390.7 133.8,389.6 135.2,388.5 136.6,387.3 137.9,386.2 139.3,385 140.7,383.8 142.1,382.5 143.5,381.3 144.9,380 146.3,378.7 147.6,377.4 149,376 150.4,374.6 151.8,373.2 153.2,371.8 154.6,370.3 156,368.9 157.4,367.4 158.7,365.8 160.1,364.3 161.5,362.7 162.9,361.1 164.3,359.5 165.7,357.8 167.1,356.2 168.4,354.5 169.8,352.8 171.2,351 172.6,349.3 174,347.5 175.4,345.7 176.8,343.8 178.2,342 179.5,340.1 180.9,338.2 182.3,336.2 183.7,334.3 185.1,332.3 186.5,330.3 187.9,328.3 189.2,326.2 190.6,324.1 192,322 193.4,319.9 194.8,317.8 196.2,315.6 197.6,313.4 198.9,311.2 200.3,308.9 201.7,306.7 203.1,304.4 204.5,302 205.9,299.7 207.3,297.3 208.7,295 210,292.5 211.4,290.1 212.8,287.6 214.2,285.2 215.6,282.6 217,280.1 218.4,277.6 219.7,275 221.1,272.4 222.5,269.7 223.9,267.1 225.3,264.4 226.7,261.7 228.1,259 229.5,256.2 230.8,253.5 232.2,250.7 233.6,247.8 235,245" style="fill:none;stroke:var(--fig-blue);stroke-width:2.4"/>
-  <line x1="107.7" y1="415" x2="107.7" y2="406.1" style="fill:none;stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:3 3"/>
-  <circle cx="107.7" cy="406.1" r="5" style="fill:var(--fig-red);stroke:var(--fig-panel);stroke-width:1.4"/>
-  <text x="99.7" y="397.1" text-anchor="end" class="micro-7-hurdle-gamma-b" style="fill:var(--fig-red)">0.052</text>
-  <line x1="187.9" y1="415" x2="187.9" y2="328.3" style="fill:none;stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:3 3"/>
-  <circle cx="187.9" cy="328.3" r="5" style="fill:var(--fig-panel);stroke:var(--fig-red);stroke-width:1.6"/>
-  <text x="177.9" y="322.3" text-anchor="end" class="micro-7-hurdle-gamma-s">0.51</text>
-  <line x1="295" y1="245" x2="295" y2="415" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
-  <line x1="361" y1="245" x2="361" y2="415" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
-  <line x1="427" y1="245" x2="427" y2="415" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
-  <line x1="295" y1="415" x2="460" y2="415" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
-  <line x1="295" y1="330" x2="460" y2="330" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
-  <line x1="295" y1="245" x2="460" y2="245" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
-  <rect x="295" y="245" width="165" height="170" rx="0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <line x1="295" y1="415" x2="295" y2="420" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="295" y="435" text-anchor="middle" class="micro-7-hurdle-gamma-s">4.5</text>
-  <line x1="361" y1="415" x2="361" y2="420" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="361" y="435" text-anchor="middle" class="micro-7-hurdle-gamma-s">5.5</text>
-  <line x1="427" y1="415" x2="427" y2="420" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="427" y="435" text-anchor="middle" class="micro-7-hurdle-gamma-s">6.5</text>
-  <line x1="290" y1="415" x2="295" y2="415" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="287" y="420" text-anchor="end" class="micro-7-hurdle-gamma-s">0</text>
-  <line x1="290" y1="330" x2="295" y2="330" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="287" y="335" text-anchor="end" class="micro-7-hurdle-gamma-s">0.5</text>
-  <line x1="290" y1="245" x2="295" y2="245" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="287" y="250" text-anchor="end" class="micro-7-hurdle-gamma-s">1</text>
-  <text x="377" y="455" text-anchor="middle" class="micro-7-hurdle-gamma-t">pH</text>
-  <text x="315" y="238" text-anchor="start" class="micro-7-hurdle-gamma-b">γ(pH)</text>
-  <polyline points="295,415 296.4,413.6 297.8,412.1 299.2,410.7 300.5,409.3 301.9,407.9 303.3,406.4 304.7,405 306.1,403.6 307.5,402.1 308.9,400.7 310.3,399.3 311.6,397.9 313,396.4 314.4,395 315.8,393.6 317.2,392.1 318.6,390.7 320,389.3 321.3,387.9 322.7,386.4 324.1,385 325.5,383.6 326.9,382.1 328.3,380.7 329.7,379.3 331.1,377.9 332.4,376.4 333.8,375 335.2,373.6 336.6,372.1 338,370.7 339.4,369.3 340.8,367.9 342.1,366.4 343.5,365 344.9,363.6 346.3,362.1 347.7,360.7 349.1,359.3 350.5,357.9 351.8,356.4 353.2,355 354.6,353.6 356,352.1 357.4,350.7 358.8,349.3 360.2,347.9 361.6,346.4 362.9,345 364.3,343.6 365.7,342.1 367.1,340.7 368.5,339.3 369.9,337.9 371.3,336.4 372.6,335 374,333.6 375.4,332.1 376.8,330.7 378.2,329.3 379.6,327.9 381,326.4 382.4,325 383.7,323.6 385.1,322.1 386.5,320.7 387.9,319.3 389.3,317.9 390.7,316.4 392.1,315 393.4,313.6 394.8,312.1 396.2,310.7 397.6,309.3 399,307.9 400.4,306.4 401.8,305 403.2,303.6 404.5,302.1 405.9,300.7 407.3,299.3 408.7,297.9 410.1,296.4 411.5,295 412.9,293.6 414.2,292.1 415.6,290.7 417,289.3 418.4,287.9 419.8,286.4 421.2,285 422.6,283.6 423.9,282.1 425.3,280.7 426.7,279.3 428.1,277.9 429.5,276.4 430.9,275 432.3,273.6 433.7,272.1 435,270.7 436.4,269.3 437.8,267.9 439.2,266.4 440.6,265 442,263.6 443.4,262.1 444.7,260.7 446.1,259.3 447.5,257.9 448.9,256.4 450.3,255 451.7,253.6 453.1,252.1 454.5,250.7 455.8,249.3 457.2,247.9 458.6,246.4 460,245" style="fill:none;stroke:var(--fig-blue);stroke-width:2.4"/>
-  <line x1="361" y1="415" x2="361" y2="347" style="fill:none;stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:3 3"/>
-  <circle cx="361" cy="347" r="5" style="fill:var(--fig-red);stroke:var(--fig-panel);stroke-width:1.4"/>
-  <text x="353" y="338" text-anchor="middle" class="micro-7-hurdle-gamma-b" style="fill:var(--fig-red)">0.40</text>
-  <line x1="520" y1="245" x2="520" y2="415" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
-  <line x1="602.5" y1="245" x2="602.5" y2="415" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
-  <line x1="685" y1="245" x2="685" y2="415" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
-  <line x1="520" y1="415" x2="685" y2="415" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
-  <line x1="520" y1="330" x2="685" y2="330" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
-  <line x1="520" y1="245" x2="685" y2="245" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
-  <rect x="520" y="245" width="165" height="170" rx="0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <line x1="520" y1="415" x2="520" y2="420" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="520" y="435" text-anchor="middle" class="micro-7-hurdle-gamma-s">0.92</text>
-  <line x1="602.5" y1="415" x2="602.5" y2="420" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="602.5" y="435" text-anchor="middle" class="micro-7-hurdle-gamma-s">0.96</text>
-  <line x1="685" y1="415" x2="685" y2="420" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="685" y="435" text-anchor="middle" class="micro-7-hurdle-gamma-s">1</text>
-  <line x1="515" y1="415" x2="520" y2="415" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="512" y="420" text-anchor="end" class="micro-7-hurdle-gamma-s">0</text>
-  <line x1="515" y1="330" x2="520" y2="330" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="512" y="335" text-anchor="end" class="micro-7-hurdle-gamma-s">0.5</text>
-  <line x1="515" y1="245" x2="520" y2="245" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="512" y="250" text-anchor="end" class="micro-7-hurdle-gamma-s">1</text>
-  <text x="602" y="455" text-anchor="middle" class="micro-7-hurdle-gamma-t"><tspan style="font-style:italic">a</tspan><tspan dy="4" style="font-size:10px">w</tspan></text>
-  <text x="540" y="238" text-anchor="start" class="micro-7-hurdle-gamma-b">γ(<tspan style="font-style:italic">a</tspan><tspan dy="4" style="font-size:10px">w</tspan><tspan dy="-4">)</tspan></text>
-  <polyline points="520,415 521.4,413.6 522.8,412.1 524.2,410.7 525.5,409.3 526.9,407.9 528.3,406.4 529.7,405 531.1,403.6 532.5,402.1 533.9,400.7 535.3,399.3 536.6,397.9 538,396.4 539.4,395 540.8,393.6 542.2,392.1 543.6,390.7 545,389.3 546.3,387.9 547.7,386.4 549.1,385 550.5,383.6 551.9,382.1 553.3,380.7 554.7,379.3 556.1,377.9 557.4,376.4 558.8,375 560.2,373.6 561.6,372.1 563,370.7 564.4,369.3 565.8,367.9 567.1,366.4 568.5,365 569.9,363.6 571.3,362.1 572.7,360.7 574.1,359.3 575.5,357.9 576.8,356.4 578.2,355 579.6,353.6 581,352.1 582.4,350.7 583.8,349.3 585.2,347.9 586.6,346.4 587.9,345 589.3,343.6 590.7,342.1 592.1,340.7 593.5,339.3 594.9,337.9 596.3,336.4 597.6,335 599,333.6 600.4,332.1 601.8,330.7 603.2,329.3 604.6,327.9 606,326.4 607.4,325 608.7,323.6 610.1,322.1 611.5,320.7 612.9,319.3 614.3,317.9 615.7,316.4 617.1,315 618.4,313.6 619.8,312.1 621.2,310.7 622.6,309.3 624,307.9 625.4,306.4 626.8,305 628.2,303.6 629.5,302.1 630.9,300.7 632.3,299.3 633.7,297.9 635.1,296.4 636.5,295 637.9,293.6 639.2,292.1 640.6,290.7 642,289.3 643.4,287.9 644.8,286.4 646.2,285 647.6,283.6 648.9,282.1 650.3,280.7 651.7,279.3 653.1,277.9 654.5,276.4 655.9,275 657.3,273.6 658.7,272.1 660,270.7 661.4,269.3 662.8,267.9 664.2,266.4 665.6,265 667,263.6 668.4,262.1 669.7,260.7 671.1,259.3 672.5,257.9 673.9,256.4 675.3,255 676.7,253.6 678.1,252.1 679.5,250.7 680.8,249.3 682.2,247.9 683.6,246.4 685,245" style="fill:none;stroke:var(--fig-blue);stroke-width:2.4"/>
-  <line x1="602.5" y1="415" x2="602.5" y2="330" style="fill:none;stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:3 3"/>
-  <circle cx="602.5" cy="330" r="5" style="fill:var(--fig-red);stroke:var(--fig-panel);stroke-width:1.4"/>
-  <text x="594.5" y="321" text-anchor="middle" class="micro-7-hurdle-gamma-b" style="fill:var(--fig-red)">0.50</text>
+  <rect x="466" y="138" width="8" height="72" rx="0" style="fill:var(--fig-red);stroke:var(--fig-ink);stroke-width:1"/>
+  <line x1="454" y1="138" x2="486" y2="138" style="fill:none;stroke:var(--fig-ink);stroke-width:3"/>
+  <text x="494" y="168" text-anchor="start" class="micro-7-hurdle-gamma-s">pH 하나를 아주 낮게</text>
+  <text x="494" y="186" text-anchor="start" class="micro-7-hurdle-gamma-s">(맛과 질감이 크게 바뀜)</text>
+  <rect x="414" y="184" width="32" height="16" rx="8" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.6"/>
+  <line x1="424" y1="200" x2="419" y2="210" style="fill:none;stroke:var(--fig-teal);stroke-width:1.6"/>
+  <line x1="436" y1="200" x2="441" y2="210" style="fill:none;stroke:var(--fig-teal);stroke-width:1.6"/>
+  <line x1="200" y1="180" x2="387" y2="180" style="fill:none;stroke:var(--fig-teal);stroke-width:1.4"/>
+  <polygon points="395,180 387,176 387,184" style="fill:var(--fig-teal);stroke:var(--fig-teal);stroke-width:1"/>
+  <line x1="70" y1="265" x2="70" y2="425" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="117.1" y1="265" x2="117.1" y2="425" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="164.3" y1="265" x2="164.3" y2="425" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="211.4" y1="265" x2="211.4" y2="425" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="70" y1="425" x2="235" y2="425" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="70" y1="345" x2="235" y2="345" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="70" y1="265" x2="235" y2="265" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <rect x="70" y="265" width="165" height="160" rx="0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="70" y1="425" x2="70" y2="430" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="70" y="445" text-anchor="middle" class="micro-7-hurdle-gamma-s">0</text>
+  <line x1="117.1" y1="425" x2="117.1" y2="430" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="117.1" y="445" text-anchor="middle" class="micro-7-hurdle-gamma-s">10</text>
+  <line x1="164.3" y1="425" x2="164.3" y2="430" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="164.3" y="445" text-anchor="middle" class="micro-7-hurdle-gamma-s">20</text>
+  <line x1="211.4" y1="425" x2="211.4" y2="430" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="211.4" y="445" text-anchor="middle" class="micro-7-hurdle-gamma-s">30</text>
+  <line x1="65" y1="425" x2="70" y2="425" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="62" y="430" text-anchor="end" class="micro-7-hurdle-gamma-s">0</text>
+  <line x1="65" y1="345" x2="70" y2="345" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="62" y="350" text-anchor="end" class="micro-7-hurdle-gamma-s">0.5</text>
+  <line x1="65" y1="265" x2="70" y2="265" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="62" y="270" text-anchor="end" class="micro-7-hurdle-gamma-s">1</text>
+  <text x="152" y="465" text-anchor="middle" class="micro-7-hurdle-gamma-t">T (°C)</text>
+  <text x="90" y="256" text-anchor="start" class="micro-7-hurdle-gamma-b">γ(T)</text>
+  <polyline points="70,425 71.4,425 72.8,425 74.2,424.9 75.5,424.8 76.9,424.7 78.3,424.6 79.7,424.4 81.1,424.3 82.5,424.1 83.9,423.9 85.3,423.6 86.6,423.4 88,423.1 89.4,422.8 90.8,422.5 92.2,422.1 93.6,421.7 95,421.3 96.3,420.9 97.7,420.5 99.1,420 100.5,419.5 101.9,419 103.3,418.5 104.7,417.9 106.1,417.4 107.4,416.8 108.8,416.1 110.2,415.5 111.6,414.8 113,414.1 114.4,413.4 115.8,412.7 117.1,411.9 118.5,411.2 119.9,410.4 121.3,409.5 122.7,408.7 124.1,407.8 125.5,406.9 126.8,406 128.2,405.1 129.6,404.1 131,403.1 132.4,402.1 133.8,401.1 135.2,400 136.6,399 137.9,397.9 139.3,396.8 140.7,395.6 142.1,394.4 143.5,393.3 144.9,392.1 146.3,390.8 147.6,389.6 149,388.3 150.4,387 151.8,385.7 153.2,384.3 154.6,383 156,381.6 157.4,380.2 158.7,378.7 160.1,377.3 161.5,375.8 162.9,374.3 164.3,372.8 165.7,371.2 167.1,369.6 168.4,368 169.8,366.4 171.2,364.8 172.6,363.1 174,361.4 175.4,359.7 176.8,358 178.2,356.3 179.5,354.5 180.9,352.7 182.3,350.9 183.7,349 185.1,347.2 186.5,345.3 187.9,343.4 189.2,341.4 190.6,339.5 192,337.5 193.4,335.5 194.8,333.5 196.2,331.4 197.6,329.4 198.9,327.3 200.3,325.2 201.7,323 203.1,320.9 204.5,318.7 205.9,316.5 207.3,314.3 208.7,312 210,309.7 211.4,307.4 212.8,305.1 214.2,302.8 215.6,300.4 217,298 218.4,295.6 219.7,293.2 221.1,290.8 222.5,288.3 223.9,285.8 225.3,283.3 226.7,280.7 228.1,278.2 229.5,275.6 230.8,273 232.2,270.3 233.6,267.7 235,265" style="fill:none;stroke:var(--fig-blue);stroke-width:2.4"/>
+  <line x1="107.7" y1="425" x2="107.7" y2="416.6" style="fill:none;stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:3 3"/>
+  <circle cx="107.7" cy="416.6" r="5" style="fill:var(--fig-red);stroke:var(--fig-panel);stroke-width:1.4"/>
+  <text x="115.7" y="406.6" text-anchor="start" class="micro-7-hurdle-gamma-b" style="fill:var(--fig-red)">0.052</text>
+  <line x1="187.9" y1="425" x2="187.9" y2="343.4" style="fill:none;stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:3 3"/>
+  <circle cx="187.9" cy="343.4" r="5" style="fill:var(--fig-panel);stroke:var(--fig-red);stroke-width:1.6"/>
+  <text x="177.9" y="337.4" text-anchor="end" class="micro-7-hurdle-gamma-s">0.51</text>
+  <line x1="295" y1="265" x2="295" y2="425" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="361" y1="265" x2="361" y2="425" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="427" y1="265" x2="427" y2="425" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="295" y1="425" x2="460" y2="425" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="295" y1="345" x2="460" y2="345" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="295" y1="265" x2="460" y2="265" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <rect x="295" y="265" width="165" height="160" rx="0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="295" y1="425" x2="295" y2="430" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="295" y="445" text-anchor="middle" class="micro-7-hurdle-gamma-s">4.5</text>
+  <line x1="361" y1="425" x2="361" y2="430" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="361" y="445" text-anchor="middle" class="micro-7-hurdle-gamma-s">5.5</text>
+  <line x1="427" y1="425" x2="427" y2="430" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="427" y="445" text-anchor="middle" class="micro-7-hurdle-gamma-s">6.5</text>
+  <line x1="290" y1="425" x2="295" y2="425" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="287" y="430" text-anchor="end" class="micro-7-hurdle-gamma-s">0</text>
+  <line x1="290" y1="345" x2="295" y2="345" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="287" y="350" text-anchor="end" class="micro-7-hurdle-gamma-s">0.5</text>
+  <line x1="290" y1="265" x2="295" y2="265" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="287" y="270" text-anchor="end" class="micro-7-hurdle-gamma-s">1</text>
+  <text x="377" y="465" text-anchor="middle" class="micro-7-hurdle-gamma-t">pH</text>
+  <text x="315" y="256" text-anchor="start" class="micro-7-hurdle-gamma-b">γ(pH)</text>
+  <polyline points="295,425 296.4,423.7 297.8,422.3 299.2,421 300.5,419.6 301.9,418.3 303.3,416.9 304.7,415.6 306.1,414.2 307.5,412.9 308.9,411.6 310.3,410.2 311.6,408.9 313,407.5 314.4,406.2 315.8,404.8 317.2,403.5 318.6,402.1 320,400.8 321.3,399.5 322.7,398.1 324.1,396.8 325.5,395.4 326.9,394.1 328.3,392.7 329.7,391.4 331.1,390 332.4,388.7 333.8,387.4 335.2,386 336.6,384.7 338,383.3 339.4,382 340.8,380.6 342.1,379.3 343.5,377.9 344.9,376.6 346.3,375.3 347.7,373.9 349.1,372.6 350.5,371.2 351.8,369.9 353.2,368.5 354.6,367.2 356,365.8 357.4,364.5 358.8,363.2 360.2,361.8 361.6,360.5 362.9,359.1 364.3,357.8 365.7,356.4 367.1,355.1 368.5,353.7 369.9,352.4 371.3,351.1 372.6,349.7 374,348.4 375.4,347 376.8,345.7 378.2,344.3 379.6,343 381,341.6 382.4,340.3 383.7,338.9 385.1,337.6 386.5,336.3 387.9,334.9 389.3,333.6 390.7,332.2 392.1,330.9 393.4,329.5 394.8,328.2 396.2,326.8 397.6,325.5 399,324.2 400.4,322.8 401.8,321.5 403.2,320.1 404.5,318.8 405.9,317.4 407.3,316.1 408.7,314.7 410.1,313.4 411.5,312.1 412.9,310.7 414.2,309.4 415.6,308 417,306.7 418.4,305.3 419.8,304 421.2,302.6 422.6,301.3 423.9,300 425.3,298.6 426.7,297.3 428.1,295.9 429.5,294.6 430.9,293.2 432.3,291.9 433.7,290.5 435,289.2 436.4,287.9 437.8,286.5 439.2,285.2 440.6,283.8 442,282.5 443.4,281.1 444.7,279.8 446.1,278.4 447.5,277.1 448.9,275.8 450.3,274.4 451.7,273.1 453.1,271.7 454.5,270.4 455.8,269 457.2,267.7 458.6,266.3 460,265" style="fill:none;stroke:var(--fig-blue);stroke-width:2.4"/>
+  <line x1="361" y1="425" x2="361" y2="361" style="fill:none;stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:3 3"/>
+  <circle cx="361" cy="361" r="5" style="fill:var(--fig-red);stroke:var(--fig-panel);stroke-width:1.4"/>
+  <text x="353" y="352" text-anchor="end" class="micro-7-hurdle-gamma-b" style="fill:var(--fig-red)">0.40</text>
+  <line x1="520" y1="265" x2="520" y2="425" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="602.5" y1="265" x2="602.5" y2="425" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="685" y1="265" x2="685" y2="425" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="520" y1="425" x2="685" y2="425" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="520" y1="345" x2="685" y2="345" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="520" y1="265" x2="685" y2="265" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <rect x="520" y="265" width="165" height="160" rx="0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="520" y1="425" x2="520" y2="430" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="520" y="445" text-anchor="middle" class="micro-7-hurdle-gamma-s">0.92</text>
+  <line x1="602.5" y1="425" x2="602.5" y2="430" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="602.5" y="445" text-anchor="middle" class="micro-7-hurdle-gamma-s">0.96</text>
+  <line x1="685" y1="425" x2="685" y2="430" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="685" y="445" text-anchor="middle" class="micro-7-hurdle-gamma-s">1</text>
+  <line x1="515" y1="425" x2="520" y2="425" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="512" y="430" text-anchor="end" class="micro-7-hurdle-gamma-s">0</text>
+  <line x1="515" y1="345" x2="520" y2="345" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="512" y="350" text-anchor="end" class="micro-7-hurdle-gamma-s">0.5</text>
+  <line x1="515" y1="265" x2="520" y2="265" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="512" y="270" text-anchor="end" class="micro-7-hurdle-gamma-s">1</text>
+  <text x="602" y="465" text-anchor="middle" class="micro-7-hurdle-gamma-t"><tspan style="font-style:italic">a</tspan><tspan dy="4" style="font-size:10px">w</tspan></text>
+  <text x="540" y="256" text-anchor="start" class="micro-7-hurdle-gamma-b">γ(<tspan style="font-style:italic">a</tspan><tspan dy="4" style="font-size:10px">w</tspan><tspan dy="-4">)</tspan></text>
+  <polyline points="520,425 521.4,423.7 522.8,422.3 524.2,421 525.5,419.6 526.9,418.3 528.3,416.9 529.7,415.6 531.1,414.2 532.5,412.9 533.9,411.6 535.3,410.2 536.6,408.9 538,407.5 539.4,406.2 540.8,404.8 542.2,403.5 543.6,402.1 545,400.8 546.3,399.5 547.7,398.1 549.1,396.8 550.5,395.4 551.9,394.1 553.3,392.7 554.7,391.4 556.1,390 557.4,388.7 558.8,387.4 560.2,386 561.6,384.7 563,383.3 564.4,382 565.8,380.6 567.1,379.3 568.5,377.9 569.9,376.6 571.3,375.3 572.7,373.9 574.1,372.6 575.5,371.2 576.8,369.9 578.2,368.5 579.6,367.2 581,365.8 582.4,364.5 583.8,363.2 585.2,361.8 586.6,360.5 587.9,359.1 589.3,357.8 590.7,356.4 592.1,355.1 593.5,353.7 594.9,352.4 596.3,351.1 597.6,349.7 599,348.4 600.4,347 601.8,345.7 603.2,344.3 604.6,343 606,341.6 607.4,340.3 608.7,338.9 610.1,337.6 611.5,336.3 612.9,334.9 614.3,333.6 615.7,332.2 617.1,330.9 618.4,329.5 619.8,328.2 621.2,326.8 622.6,325.5 624,324.2 625.4,322.8 626.8,321.5 628.2,320.1 629.5,318.8 630.9,317.4 632.3,316.1 633.7,314.7 635.1,313.4 636.5,312.1 637.9,310.7 639.2,309.4 640.6,308 642,306.7 643.4,305.3 644.8,304 646.2,302.6 647.6,301.3 648.9,300 650.3,298.6 651.7,297.3 653.1,295.9 654.5,294.6 655.9,293.2 657.3,291.9 658.7,290.5 660,289.2 661.4,287.9 662.8,286.5 664.2,285.2 665.6,283.8 667,282.5 668.4,281.1 669.7,279.8 671.1,278.4 672.5,277.1 673.9,275.8 675.3,274.4 676.7,273.1 678.1,271.7 679.5,270.4 680.8,269 682.2,267.7 683.6,266.3 685,265" style="fill:none;stroke:var(--fig-blue);stroke-width:2.4"/>
+  <line x1="602.5" y1="425" x2="602.5" y2="345" style="fill:none;stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:3 3"/>
+  <circle cx="602.5" cy="345" r="5" style="fill:var(--fig-red);stroke:var(--fig-panel);stroke-width:1.4"/>
+  <text x="594.5" y="336" text-anchor="end" class="micro-7-hurdle-gamma-b" style="fill:var(--fig-red)">0.50</text>
   <text x="360" y="494" text-anchor="middle" class="micro-7-hurdle-gamma-s">채운 점: 예제 15 (2)의 조건(8 °C, pH 5.5, aw 0.96) · 빈 점: (3)의 25 °C</text>
 </svg>
