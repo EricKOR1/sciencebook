@@ -3,7 +3,7 @@ Sims.register('mj-dilution-plating-bench', {
   title: '연속 희석·평판 계수 실험대 — 추정값은 얼마나 흔들리고, 어디로 치우치나',
   caption: '참 농도와 희석 방식, 피펫 오차, 바른 부피, 덩어리 크기, 집락 반지름을 정한 뒤 ‘한 번 실험’ 또는 ‘1000번 되풀이’를 눌러 보자. 위는 희석관마다의 평판(초록 테 = 셀 수 있는 범위 30~300), 왼쪽 아래는 추정 농도의 분포(로그 축)와 참값, 오른쪽 아래는 디딤돌 3 의 식으로 계산한 오차 예산이다. ' +
     '추정값은 셀 수 있는 범위 안 평판의 집락 수 합 ÷ 실제로 바른 원액 부피의 합(최대 가능도)이며, 범위 안 평판이 없으면 30 미만 평판으로 계산한다. 피펫 오차는 희석 한 단계의 배수에, 바른 부피 오차는 3 % 로 고정해 평판마다 따로 넣었다. ' +
-    '세포는 평균 크기 m 인 덩어리(기하 분포)로 들어가 덩어리 하나가 집락 하나가 되며, 평판(안지름 85 mm)에 무작위로 놓인 집락 가운데 중심 거리가 2r 보다 가까운 것은 하나로 센다. 집락이 3000 개를 넘는 평판은 셀 수 없음으로 둔다.',
+    '세포는 평균 크기 m 인 덩어리(기하 분포)로 들어가 덩어리 하나가 집락 하나가 되며, 평판(안지름 85 mm)에 무작위로 놓인 집락 가운데 중심 거리가 r 보다 가까워 크게 겹친 것은 하나로 센다(맞닿기만 한 것은 따로 센다고 보았다). 집락이 3000 개를 넘는 평판은 셀 수 없음으로 둔다.',
   init: function (api) {
     var ID = 'mj-dilution-plating-bench';
     var PLATE_R = 42.5, VOL_ERR = 0.03, TNTC = 3000;
@@ -32,7 +32,7 @@ Sims.register('mj-dilution-plating-bench', {
       var n = pos.length / 2; if (n === 0) return 0;
       var par = new Int32Array(n); for (var i = 0; i < n; i++) par[i] = i;
       function fd(a) { while (par[a] !== a) { par[a] = par[par[a]]; a = par[a]; } return a; }
-      var cs = 2 * r, d2 = cs * cs, grid = new Map();
+      var cs = r, d2 = cs * cs, grid = new Map();
       for (i = 0; i < n; i++) {
         var gx = Math.floor((pos[2 * i] + PLATE_R) / cs), gy = Math.floor((pos[2 * i + 1] + PLATE_R) / cs);
         for (var ax = -1; ax <= 1; ax++) for (var ay = -1; ay <= 1; ay++) {
