@@ -218,9 +218,15 @@
           ctx.fillStyle = T.figMuted; ctx.fillText(it.val.toFixed(2), x + bw / 2, B + 28);
         });
         if (!m.acc) {
-          ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'center';
-          ctx.fillText('‘저온 순화 비교’ 를 켜면', L + (Rr - L) * 0.75, (Tp + B) / 2 - 6);
-          ctx.fillText('막대가 하나 더 생긴다', L + (Rr - L) * 0.75, (Tp + B) / 2 + 10);
+          ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody;
+          if (cv.w < 560) {
+            ctx.textAlign = 'right';
+            ['‘순화 비교’', '를 켜면', '막대 추가'].forEach(function (s, i) { ctx.fillText(s, r.x + r.w - 4, (Tp + B) / 2 - 14 + 15 * i); });
+          } else {
+            ctx.textAlign = 'center';
+            ctx.fillText('‘저온 순화 비교’ 를 켜면', L + (Rr - L) * 0.75, (Tp + B) / 2 - 6);
+            ctx.fillText('막대가 하나 더 생긴다', L + (Rr - L) * 0.75, (Tp + B) / 2 + 10);
+          }
         }
         ctx.strokeStyle = T.figInk; ctx.beginPath(); ctx.moveTo(L, B); ctx.lineTo(Rr, B); ctx.stroke();
       }

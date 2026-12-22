@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" role="img" aria-labelledby="t-micro-1-abbe-orders d-micro-1-abbe-orders">
+  <title id="t-micro-1-abbe-orders">그림 미생물학 1-4 아베 한계의 유도 — 두 회절 차수를 모아야 무늬가 생긴다</title>
+  <desc id="d-micro-1-abbe-orders">모식도. 두 칸 모두 왼쪽에서 평면파가 간격 d 인 격자(시료)를 비추고, 오른쪽의 부채꼴은 대물렌즈가 받아들이는 원뿔(반각 θmax, NAobj = n sin θmax)이다. 왼쪽 칸(수직 조명): 0차는 축을 따라 들어오지만 d 가 작아 ±1차(n sin θ1 = λ/d)가 원뿔 밖으로 나가면(점선) 0차만 들어와 무늬가 생기지 않는다. 오른쪽 칸(비스듬한 조명): 집광기 원뿔(반각 θc)의 가장자리에서 비스듬히 들어온 빛의 0차가 대물 원뿔의 한쪽 가장자리로, +1차가 반대쪽 가장자리로 들어간다. 그래서 dmin = λ/(NAobj + NAc) 이다. 각도는 n = 1.52, NA 1.25 로 계산했다.</desc>
+  <style>.micro-1-abbe-orders-t{font-size:15px;fill:var(--fig-ink)} .micro-1-abbe-orders-s{font-size:14px;fill:var(--fig-muted)} .micro-1-abbe-orders-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .micro-1-abbe-orders-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .micro-1-abbe-orders-m{font-size:14px;fill:var(--fig-ink)}</style>
+  <text x="175" y="34" text-anchor="middle" class="micro-1-abbe-orders-h">수직 조명 (조리개를 좁힘)</text>
+  <path d="M 120 210 L 209.9 80.1 A 158 158 0 0 1 209.9 339.9 Z" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.2;fill-opacity:0.7"/>
+  <text x="280" y="215" text-anchor="start" class="micro-1-abbe-orders-s">대물</text>
+  <text x="280" y="233" text-anchor="start" class="micro-1-abbe-orders-s">렌즈</text>
+  <path d="M 160 210 A 40 40 0 0 0 142.8 177.1" style="fill:none;stroke:var(--fig-blue);stroke-width:1.2"/>
+  <line x1="120" y1="210" x2="180" y2="210" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 3"/>
+  <text x="167" y="190" text-anchor="start" class="micro-1-abbe-orders-s" style="fill:var(--fig-blue)">θmax</text>
+  <line x1="120" y1="140" x2="120" y2="280" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4"/>
+  <line x1="116" y1="150" x2="124" y2="150" style="fill:none;stroke:var(--fig-ink);stroke-width:3"/>
+  <line x1="116" y1="162" x2="124" y2="162" style="fill:none;stroke:var(--fig-ink);stroke-width:3"/>
+  <line x1="116" y1="174" x2="124" y2="174" style="fill:none;stroke:var(--fig-ink);stroke-width:3"/>
+  <line x1="116" y1="186" x2="124" y2="186" style="fill:none;stroke:var(--fig-ink);stroke-width:3"/>
+  <line x1="116" y1="198" x2="124" y2="198" style="fill:none;stroke:var(--fig-ink);stroke-width:3"/>
+  <line x1="116" y1="210" x2="124" y2="210" style="fill:none;stroke:var(--fig-ink);stroke-width:3"/>
+  <line x1="116" y1="222" x2="124" y2="222" style="fill:none;stroke:var(--fig-ink);stroke-width:3"/>
+  <line x1="116" y1="234" x2="124" y2="234" style="fill:none;stroke:var(--fig-ink);stroke-width:3"/>
+  <line x1="116" y1="246" x2="124" y2="246" style="fill:none;stroke:var(--fig-ink);stroke-width:3"/>
+  <line x1="116" y1="258" x2="124" y2="258" style="fill:none;stroke:var(--fig-ink);stroke-width:3"/>
+  <line x1="116" y1="270" x2="124" y2="270" style="fill:none;stroke:var(--fig-ink);stroke-width:3"/>
+  <text x="120" y="128" text-anchor="middle" class="micro-1-abbe-orders-s">격자(시료)</text>
+  <text x="116" y="302" text-anchor="middle" class="micro-1-abbe-orders-s">간격 d</text>
+  <line x1="22" y1="150" x2="22" y2="270" style="fill:none;stroke:var(--fig-amber);stroke-width:1.4"/>
+  <line x1="40" y1="150" x2="40" y2="270" style="fill:none;stroke:var(--fig-amber);stroke-width:1.4"/>
+  <line x1="58" y1="150" x2="58" y2="270" style="fill:none;stroke:var(--fig-amber);stroke-width:1.4"/>
+  <line x1="76" y1="150" x2="76" y2="270" style="fill:none;stroke:var(--fig-amber);stroke-width:1.4"/>
+  <line x1="20" y1="282" x2="82" y2="282" style="fill:none;stroke:var(--fig-amber);stroke-width:1.6"/>
+  <polygon points="90,282 82,278 82,286" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
+  <text x="55" y="302" text-anchor="middle" class="micro-1-abbe-orders-s">평면파</text>
+  <line x1="124" y1="210" x2="262" y2="210" style="fill:none;stroke:var(--fig-red);stroke-width:2.6"/>
+  <polygon points="270,210 262,206 262,214" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1"/>
+  <text x="264" y="230" text-anchor="end" class="micro-1-abbe-orders-b" style="fill:var(--fig-red)">0차</text>
+  <line x1="122" y1="210" x2="163.7" y2="106.9" style="fill:none;stroke:var(--fig-red);stroke-width:1.8;stroke-dasharray:6 4"/>
+  <polygon points="166.7,99.5 160,105.4 167.4,108.4" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1"/>
+  <text x="172.7" y="95.5" text-anchor="start" class="micro-1-abbe-orders-b" style="fill:var(--fig-red)">+1차</text>
+  <line x1="122" y1="210" x2="163.7" y2="313.1" style="fill:none;stroke:var(--fig-red);stroke-width:1.8;stroke-dasharray:6 4"/>
+  <polygon points="166.7,320.5 167.4,311.6 160,314.6" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1"/>
+  <text x="172.7" y="334.5" text-anchor="start" class="micro-1-abbe-orders-b" style="fill:var(--fig-red)">−1차</text>
+  <text x="175" y="376" text-anchor="middle" class="micro-1-abbe-orders-b">0차만 들어오면 무늬 없음</text>
+  <text x="175" y="400" text-anchor="middle" class="micro-1-abbe-orders-m">±1차가 들어오려면 λ/d ≤ NAobj</text>
+  <text x="175" y="422" text-anchor="middle" class="micro-1-abbe-orders-m">→ dmin = λ/NAobj</text>
+  <text x="106" y="100" text-anchor="end" class="micro-1-abbe-orders-s" style="fill:var(--fig-red)">n sin θ1 = λ/d</text>
+  <text x="106" y="118" text-anchor="end" class="micro-1-abbe-orders-s" style="fill:var(--fig-red)">(점선: 원뿔 밖)</text>
+  <line x1="360" y1="50" x2="360" y2="426" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:4 4"/>
+  <text x="537" y="34" text-anchor="middle" class="micro-1-abbe-orders-h">비스듬한 조명 (조리개를 엶)</text>
+  <path d="M 482 210 L 571.9 80.1 A 158 158 0 0 1 571.9 339.9 Z" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.2;fill-opacity:0.7"/>
+  <text x="642" y="215" text-anchor="start" class="micro-1-abbe-orders-s">대물</text>
+  <text x="642" y="233" text-anchor="start" class="micro-1-abbe-orders-s">렌즈</text>
+  <path d="M 522 210 A 40 40 0 0 0 504.8 177.1" style="fill:none;stroke:var(--fig-blue);stroke-width:1.2"/>
+  <line x1="482" y1="210" x2="542" y2="210" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 3"/>
+  <text x="529" y="190" text-anchor="start" class="micro-1-abbe-orders-s" style="fill:var(--fig-blue)">θmax</text>
+  <line x1="482" y1="140" x2="482" y2="280" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4"/>
+  <line x1="478" y1="150" x2="486" y2="150" style="fill:none;stroke:var(--fig-ink);stroke-width:3"/>
+  <line x1="478" y1="162" x2="486" y2="162" style="fill:none;stroke:var(--fig-ink);stroke-width:3"/>
+  <line x1="478" y1="174" x2="486" y2="174" style="fill:none;stroke:var(--fig-ink);stroke-width:3"/>
+  <line x1="478" y1="186" x2="486" y2="186" style="fill:none;stroke:var(--fig-ink);stroke-width:3"/>
+  <line x1="478" y1="198" x2="486" y2="198" style="fill:none;stroke:var(--fig-ink);stroke-width:3"/>
+  <line x1="478" y1="210" x2="486" y2="210" style="fill:none;stroke:var(--fig-ink);stroke-width:3"/>
+  <line x1="478" y1="222" x2="486" y2="222" style="fill:none;stroke:var(--fig-ink);stroke-width:3"/>
+  <line x1="478" y1="234" x2="486" y2="234" style="fill:none;stroke:var(--fig-ink);stroke-width:3"/>
+  <line x1="478" y1="246" x2="486" y2="246" style="fill:none;stroke:var(--fig-ink);stroke-width:3"/>
+  <line x1="478" y1="258" x2="486" y2="258" style="fill:none;stroke:var(--fig-ink);stroke-width:3"/>
+  <line x1="478" y1="270" x2="486" y2="270" style="fill:none;stroke:var(--fig-ink);stroke-width:3"/>
+  <text x="482" y="128" text-anchor="middle" class="micro-1-abbe-orders-s">격자(시료)</text>
+  <text x="478" y="302" text-anchor="middle" class="micro-1-abbe-orders-s">간격 d</text>
+  <path d="M 482 210 L 419.4 119.5 A 110 110 0 0 0 419.4 300.5 Z" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.2;fill-opacity:0.7"/>
+  <text x="368" y="215" text-anchor="end" class="micro-1-abbe-orders-s">집광기</text>
+  <path d="M 448 210 A 34 34 0 0 1 462.7 182" style="fill:none;stroke:var(--fig-amber);stroke-width:1.2"/>
+  <line x1="432" y1="210" x2="482" y2="210" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 3"/>
+  <text x="440" y="192" text-anchor="end" class="micro-1-abbe-orders-s" style="fill:var(--fig-amber)">θc</text>
+  <line x1="422.8" y1="124.5" x2="475.7" y2="201" style="fill:none;stroke:var(--fig-amber);stroke-width:2.4"/>
+  <polygon points="480.3,207.5 479,198.7 472.5,203.2" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
+  <text x="415.4" y="111.5" text-anchor="middle" class="micro-1-abbe-orders-s">비스듬한 빛</text>
+  <line x1="483.7" y1="212.5" x2="562.8" y2="326.8" style="fill:none;stroke:var(--fig-red);stroke-width:2.6"/>
+  <polygon points="567.3,333.4 566.1,324.5 559.5,329.1" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1"/>
+  <text x="573.3" y="337.4" text-anchor="start" class="micro-1-abbe-orders-b" style="fill:var(--fig-red)">0차</text>
+  <line x1="484" y1="210" x2="562.9" y2="93.3" style="fill:none;stroke:var(--fig-red);stroke-width:2.6"/>
+  <polygon points="567.3,86.6 559.6,91 566.2,95.5" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1"/>
+  <text x="573.3" y="90.6" text-anchor="start" class="micro-1-abbe-orders-b" style="fill:var(--fig-red)">+1차</text>
+  <text x="537" y="376" text-anchor="middle" class="micro-1-abbe-orders-b">0차와 +1차가 원뿔의 양쪽 가장자리로</text>
+  <text x="537" y="400" text-anchor="middle" class="micro-1-abbe-orders-m">방향 차이 최대 NAobj + NAc</text>
+  <text x="537" y="422" text-anchor="middle" class="micro-1-abbe-orders-m">(n sin θc = NAc)</text>
+  <rect x="180" y="436" width="360" height="34" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="360" y="459" text-anchor="middle" class="micro-1-abbe-orders-h">dmin = λ / (NAobj + NAc)</text>
+</svg>

@@ -168,3 +168,5 @@
 - V 끝: pphys-8(그림 18·시뮬 mj-freeze-dehydration, mj-flooded-root-oxygen; 어긋남 0). 시작: VR pphys-8
 - W 끝: micro-7(1391줄, next immun-1, 미생물학 마무리 표). 시작: R micro-7
 - VR 끝: pphys-6(예제 2 Rv 기준 정의 보충, 그림·시뮬 글자 겹침 2건). 남은 pphys VR: 7·8
+- R 끝: micro-2(1448줄; 예제 15 DPA 결손 포자의 근거 약한 값 삭제, 26 걸음·글리칸 길이 수위 낮춤, 소절 번호 확정). 시작: V micro-2
+- W 끝: micro-6(1498줄). 시작: R micro-6. R 끝: micro-7(1390줄; 자유 에너지 차이 원인 설명 수정, 입단 그림 요청의 무산소 핵 반지름 0.92 mm, AOM 수위). 시작: V micro-7

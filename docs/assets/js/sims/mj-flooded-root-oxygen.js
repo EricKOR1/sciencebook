@@ -37,7 +37,7 @@
   Sims.register('mj-flooded-root-oxygen', {
     title: '침수 뿌리의 산소·에너지 실험대 — 통기 조직과 장벽, 그리고 발효의 장부',
     caption: '공극률 ε, 조직 호흡 q, 방사 산소 손실 장벽, 뿌리 길이를 바꾸어 보자. 뿌리 밑동의 기체 공간 산소 농도는 공기와 같고(C0 = 8.7 mol/m³, D = 2.0 × 10⁻⁵ m²/s), 정상 상태 εD C″ = q(1 − ε) + λC 를 풀었다. ' +
-      'λC 는 장벽이 약할수록 커지는 옆면 산소 손실(λ = 0.01 s⁻¹ × (1 − 장벽))이고, 장벽이 완전하면 산소가 닿는 길이는 L_max = √(2εDC0/q) 이다(회색 점선). 산소가 0 이 된 너머(빨강)는 무산소 구간이다. ' +
+      'λC 는 장벽이 약할수록 커지는 옆면 산소 손실(λ = 0.01 s⁻¹ × (1 − 장벽))이고, 장벽이 완전하면 산소가 닿는 길이는 Lmax = √(2εDC0/[q(1 − ε)]) 이다(회색 점선). 산소가 0 이 된 너머(빨강)는 무산소 구간이다. ' +
       '호흡은 산소가 있는 한 일정하다고 두었고(호흡의 산소 의존성은 넣지 않음), 무산소 구간은 호기 ATP 의 일부를 발효(포도당당 2 ATP, 호흡은 30)로 유지한다고 두어 당 소비 배수와 뿌리 당 10 mg/g 이 바닥나는 시간을 셈했다(줄기에서 오는 당 없음, 조직 밀도 1 g/cm³).',
     model: MODEL,
     init: function (api) {
@@ -68,7 +68,7 @@
       function update() {
         m = solve(st.eps, st.qt, st.b, st.L / 100);
         e = energy(st.qt, st.sh);
-        rR.set((100 * m.reach).toFixed(1) + ' cm' + (m.anox > 0 ? ' (무산소 ' + (100 * m.anox).toFixed(1) + ' cm)' : ' (끝까지)') + ' · 장벽 완전 시 L_max ' + (100 * m.sNoLeak).toFixed(1) + ' cm');
+        rR.set((100 * m.reach).toFixed(1) + ' cm' + (m.anox > 0 ? ' (무산소 ' + (100 * m.anox).toFixed(1) + ' cm)' : ' (끝까지)') + ' · 장벽 완전 시 Lmax ' + (100 * m.sNoLeak).toFixed(1) + ' cm');
         rT.set(m.tip.toFixed(2) + ' mol/m³');
         var frac = (m.reach + st.sh * m.anox) / (st.L / 100);
         rA.set((100 * frac).toFixed(0) + ' %');
@@ -145,8 +145,9 @@
         // 뿌리 끝
         ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.2; ctx.beginPath(); ctx.moveTo(sx(st.L), Tp); ctx.lineTo(sx(st.L), B); ctx.stroke();
         ctx.restore();
-        ctx.font = '11px ' + T.fontBody; ctx.fillStyle = T.figMuted; ctx.textAlign = Ln > 14 ? 'right' : 'left';
-        ctx.fillText('L_max(장벽 완전)', sx(Math.min(Ln, XMAX)) + (Ln > 14 ? -4 : 4), Tp + 14);
+        var lft = Ln > 14 || (Ln > 6 && st.L > Ln && st.L - Ln < 6);   // 뿌리 끝 선과 겹치지 않게
+        ctx.font = '11px ' + T.fontBody; ctx.fillStyle = T.figMuted; ctx.textAlign = lft ? 'right' : 'left';
+        ctx.fillText('Lmax(장벽 완전)', sx(Math.min(Ln, XMAX)) + (lft ? -4 : 4), Tp + 14);
         ctx.fillStyle = T.figInk; ctx.textAlign = st.L > 15 ? 'right' : 'left';
         ctx.fillText('뿌리 끝', sx(st.L) + (st.L > 15 ? -4 : 4), Tp + 30);
         if (m.anox > 0) { ctx.fillStyle = T.figRed; ctx.textAlign = 'center'; ctx.fillText('무산소', (sx(100 * m.s) + sx(st.L)) / 2, B - 8); }
