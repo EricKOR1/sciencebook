@@ -56,7 +56,7 @@ Sims.register('mj-chemostat-bench', {
 
     function nice(v) { var p = Math.pow(10, Math.floor(Math.log10(v))), r = v / p; return (r <= 1 ? 1 : r <= 2 ? 2 : r <= 2.5 ? 2.5 : r <= 5 ? 5 : 10) * p; }
     function fmt(v, d) { return (Math.abs(v) < 1e-12 ? '0' : v.toFixed(d)); }
-    function sfmt(v) { if (v >= 100) return v.toFixed(0); if (v >= 10) return v.toFixed(1); if (v >= 1) return v.toFixed(2); if (v >= 0.01) return v.toFixed(3); return v.toExponential(1); }
+    function sfmt(v) { if (v >= 100) return v.toFixed(0); if (v >= 10) return v.toFixed(1); if (v >= 1) return v.toFixed(2); if (v >= 0.01) return v.toFixed(3); if (v >= 1e-3) return v.toFixed(4); return '< 0.001'; }
     function layout() {
       var w = cv.w, h = cv.h;
       if (w < 560) {
@@ -128,8 +128,8 @@ Sims.register('mj-chemostat-bench', {
       ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left'; ctx.textBaseline = 'top';
       ctx.fillStyle = T.figBlue; ctx.fillText('— X', R.x + 6, R.y + 4);
       ctx.fillStyle = T.figAmber; ctx.fillText('- - S', R.x + 40, R.y + 4);
-      if (st.D > 0) { ctx.fillStyle = T.figMuted; ctx.fillText('가는 점선: 정상 상태 예측', R.x + 82, R.y + 4); }
-      if (sim.ghost) { ctx.fillStyle = T.figMuted; ctx.fillText('흐린 선: 앞 실행(' + sim.ghost.label + ')', R.x + 6, R.y + 18); }
+      if (st.D > 0 && R.w > 300) { ctx.fillStyle = T.figMuted; ctx.fillText('가는 점선: 정상 상태 예측', R.x + 82, R.y + 4); }
+      if (sim.ghost) { ctx.fillStyle = T.figMuted; ctx.textBaseline = 'bottom'; ctx.fillText('흐린 선: 앞 실행(' + sim.ghost.label + ')', R.x + R.w - 4 - ctx.measureText('흐린 선: 앞 실행(' + sim.ghost.label + ')').width, R.y + R.h - 4); ctx.textBaseline = 'top'; }
       // ── 정상 상태 패널 ──
       var A = L.a, Bp = L.b, Dmax = 1.2;
       var dX = function (D) { return A.x + D / Dmax * A.w; };

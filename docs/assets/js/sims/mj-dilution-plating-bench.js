@@ -100,7 +100,7 @@ Sims.register('mj-dilution-plating-bench', {
     }
 
     // ── 화면 ──
-    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.75 : 0.9; }, label: '희석관별 평판, 추정 농도의 분포, 오차 예산' });
+    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.8 : 0.9; }, label: '희석관별 평판, 추정 농도의 분포, 오차 예산' });
     var ctx = cv.ctx;
     var rEst = api.readout('이번 추정값 ');
     var rRep = api.readout('되풀이 ');
@@ -121,16 +121,18 @@ Sims.register('mj-dilution-plating-bench', {
       ctx.font = '12px ' + T.fontBody; ctx.textBaseline = 'alphabetic';
       var D = design(), ncol = D.tubes.length, P = st.plates;
       // 평판 영역
-      var top = 8, pH = narrow ? h * 0.36 : h * 0.43;
-      var colW = w / ncol, cell = Math.min(colW * 0.86, (pH - 22 * P - 14) / P);
-      var rad = cell / 2;
+      var top = 8, maxH = narrow ? h * 0.36 : h * 0.43;
+      var colW = w / ncol, cell = Math.min(colW * 0.86, (maxH - 36 - 20 * P) / P);
+      var rad = cell / 2, pH = 36 + P * (cell + 20);
       ctx.fillStyle = T.figInk; ctx.textAlign = 'center';
       D.tubes.forEach(function (tb, ci) {
         var cx = colW * (ci + 0.5);
         ctx.font = 'bold 13px ' + T.fontBody; ctx.fillStyle = T.figInk;
-        ctx.fillText('10' + sup(-tb[0]) + ' (' + tb[1] + '단계)', cx, top + 12);
+        ctx.fillText('10' + sup(-tb[0]), cx, top + 12);
+        ctx.font = '11px ' + T.fontBody; ctx.fillStyle = T.figMuted;
+        ctx.fillText(tb[1] + '단계', cx, top + 26);
         for (var p = 0; p < P; p++) {
-          var cy = top + 22 + rad + p * (cell + 20);
+          var cy = top + 34 + rad + p * (cell + 20);
           var pl = cur ? cur.plates[ci * P + p] : null;
           ctx.beginPath(); ctx.arc(cx, cy, rad, 0, 2 * Math.PI); ctx.fillStyle = T.figPaper; ctx.fill();
           var inr = pl && !pl.tntc && pl.count >= 30 && pl.count <= 300;
@@ -150,9 +152,9 @@ Sims.register('mj-dilution-plating-bench', {
         }
       });
       // 아래 영역
-      var y0 = pH + 16;
+      var y0 = pH + 20;
       var hx, hy, hw, hh, bx, by, bw, bh;
-      if (narrow) { hx = 44; hy = y0 + 18; hw = w - 56; hh = (h - y0) * 0.44; bx = 96; by = hy + hh + 64; bw = w - 110; bh = h - by - 12; }
+      if (narrow) { hx = 16; hy = y0 + 18; hw = w - 32; hh = (h - y0) * 0.42; bx = 96; by = hy + hh + 64; bw = w - 110; bh = h - by - 12; }
       else { hx = 50; hy = y0 + 18; hw = w * 0.56 - 60; hh = h - hy - 46; bx = w * 0.56 + 92; by = hy; bw = w - bx - 14; bh = hh; }
       drawHist(T, hx, hy, hw, hh);
       drawBudget(T, bx, by, bw, bh);

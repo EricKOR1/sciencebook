@@ -2,7 +2,7 @@
 Sims.register('mj-mpn-likelihood', {
   title: '최확수 가능도 탐색기 — 시험관 몇 개가 자랐는지로 농도를 추정하기',
   caption: '희석 단계 수, 단계마다의 시험관 수, 가장 진한 단계의 부피와 단계 사이 배수를 정하고, 단계마다 양성 시험관 수를 바꾸어 보자. 가능도 곡선 ln L(c) − ln Lmax 의 꼭대기가 최확수이고, 곡선이 −1.92 선과 만나는 두 점 사이가 근사 95 % 구간이다. ' +
-    '‘모의 실험’은 참 농도에서 시험관마다 음성 확률 exp(−cv) 로 양성·음성을 뽑는다(되풀이할수록 아래 분포에 추정값이 쌓인다). 오른쪽 아래 곡선은 한 단계 설계에서 u = cv 에 따른 상대 분산 (e^u − 1)/u² 를 최솟값(u ≈ 1.59, 음성 약 20 %)으로 나눈 것이고, 점은 지금 설계의 각 단계다. ' +
+    '‘모의 실험’은 참 농도에서 시험관마다 음성 확률 exp(−cv) 로 양성·음성을 뽑는다(되풀이할수록 아래 분포에 추정값이 쌓인다). 오른쪽 아래 곡선은 한 단계 설계에서 u = cv 에 따른 상대 분산 (eᵘ − 1)/u² 를 최솟값(u ≈ 1.59, 음성 약 20 %)으로 나눈 것이고, 점은 지금 설계의 각 단계다. ' +
     '가정: 세포는 무작위로 흩어져 있고(푸아송), 한 세포라도 들어가면 반드시 양성이며, 시험관끼리 독립이다. 음성 시험관의 비율에서 농도를 구하는 이 식은 디지털 PCR 이 음성 방울 비율에서 주형 수를 구하는 식과 같다.',
   init: function (api) {
     var ID = 'mj-mpn-likelihood';
@@ -69,7 +69,7 @@ Sims.register('mj-mpn-likelihood', {
     function draw1() { var c = Math.pow(10, st.logc), v = vols(), x = []; for (var i = 0; i < st.k; i++) { var q = Math.exp(-c * v[i]), s = 0; for (var j = 0; j < st.n; j++) if (rnd() > q) s++; x.push(s); } return x; }
 
     // ── 화면 ──
-    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 2.05 : 0.8; }, label: '시험관 줄, 로그 가능도 곡선, 모의 추정값 분포, 한 단계 설계의 상대 분산' });
+    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 2.3 : 0.8; }, label: '시험관 줄, 로그 가능도 곡선, 모의 추정값 분포, 한 단계 설계의 상대 분산' });
     var ctx = cv.ctx;
     var rC = api.readout('최확수 ');
     var rI = api.readout('95 % 가능도 구간 ');
@@ -91,9 +91,9 @@ Sims.register('mj-mpn-likelihood', {
       var R = solve(st.x);
       var A, B, C, Dd;
       if (narrow) {
-        A = { x: 8, y: 8, w: w - 16, h: h * 0.2 };
-        B = { x: 44, y: A.y + A.h + 26, w: w - 60, h: h * 0.27 };
-        C = { x: 44, y: B.y + B.h + 62, w: w - 60, h: h * 0.18 };
+        A = { x: 8, y: 8, w: w - 16, h: h * 0.16 };
+        B = { x: 44, y: A.y + A.h + 44, w: w - 60, h: h * 0.24 };
+        C = { x: 44, y: B.y + B.h + 62, w: w - 60, h: h * 0.17 };
         Dd = { x: 44, y: C.y + C.h + 62, w: w - 60, h: h - (C.y + C.h + 62) - 40 };
       } else {
         A = { x: 8, y: 8, w: w * 0.4 - 16, h: h * 0.5 };
@@ -113,7 +113,7 @@ Sims.register('mj-mpn-likelihood', {
       for (var i = 0; i < st.k; i++) {
         var y = A.y + i * rowH + (rowH - th) / 2;
         ctx.fillStyle = T.figInk; ctx.textAlign = 'right';
-        ctx.fillText(fmt(v[i]) + ' mL', A.x + 62, y + th * 0.6);
+        ctx.fillText(String(+v[i].toPrecision(3)) + ' mL', A.x + 62, y + th * 0.6);
         for (var j = 0; j < st.n; j++) {
           var x = A.x + 70 + j * (tw + 4), pos = j < st.x[i];
           ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x, y + th - tw / 2); ctx.arc(x + tw / 2, y + th - tw / 2, tw / 2, Math.PI, 0, true); ctx.lineTo(x + tw, y);
@@ -193,13 +193,13 @@ Sims.register('mj-mpn-likelihood', {
     }
 
     function relvar(T, D) {
-      var lo = -1, hi = 1.3, ymax = 6;
+      var lo = -2, hi = 1.5, ymax = 100;
       var g = function (u) { return Math.expm1(u) / (u * u); }, gmin = g(1.5936);
       function X(u) { return D.x + (Math.log10(u) - lo) / (hi - lo) * D.w; }
-      function Y(r) { return D.y + D.h - (r - 1) / (ymax - 1) * D.h; }
+      function Y(r) { return D.y + D.h - Math.log10(r) / Math.log10(ymax) * D.h; }
       ctx.strokeStyle = T.figLine; ctx.lineWidth = 1; ctx.strokeRect(D.x, D.y, D.w, D.h);
       ctx.fillStyle = T.figInk; ctx.font = 'bold 13px ' + T.fontBody; ctx.textAlign = 'left';
-      ctx.fillText('한 단계 설계의 상대 분산 ÷ 최솟값', D.x, D.y - 8);
+      ctx.fillText('한 단계 설계의 상대 분산 ÷ 최솟값 (로그 축)', D.x, D.y - 8);
       ctx.save(); ctx.beginPath(); ctx.rect(D.x, D.y, D.w, D.h); ctx.clip();
       ctx.strokeStyle = T.figViolet; ctx.lineWidth = 2; ctx.beginPath();
       for (var k = 0; k <= 200; k++) { var u = Math.pow(10, lo + (hi - lo) * k / 200), yy = Y(g(u) / gmin); if (k) ctx.lineTo(X(u), yy); else ctx.moveTo(X(u), yy); }
@@ -214,9 +214,9 @@ Sims.register('mj-mpn-likelihood', {
       });
       ctx.restore();
       ctx.font = '11px ' + T.fontBody; ctx.fillStyle = T.figMuted; ctx.textAlign = 'center';
-      [0.1, 0.3, 1, 3, 10].forEach(function (u) { ctx.fillText(String(u), X(u), D.y + D.h + 14); });
+      [0.01, 0.1, 1, 10].forEach(function (u) { ctx.fillText(String(u), X(u), D.y + D.h + 14); });
       ctx.fillText('u = cv (참 농도 × 부피, 로그 축) · 점선 1.59', D.x + D.w / 2, D.y + D.h + 30);
-      ctx.textAlign = 'right'; [1, 2, 4, 6].forEach(function (r) { ctx.fillText(String(r), D.x - 4, Y(r) + 4); });
+      ctx.textAlign = 'right'; [1, 3, 10, 30, 100].forEach(function (r) { ctx.fillText(String(r), D.x - 4, Y(r) + 4); });
     }
 
     function report() {
@@ -230,7 +230,12 @@ Sims.register('mj-mpn-likelihood', {
         rP.set(sciP(tp.p) + (tp.tail < 0.01 ? ' ⚠ 있을 법하지 않은 조합(더 드문 조합의 확률 합 ' + sciP(tp.tail) + ')' : ''));
       }
       if (!simInfo.tot) rS.set('–');
-      else rS.set(simInfo.tot + '회 · 구간이 참값을 포함 ' + (100 * simInfo.cover / simInfo.tot).toFixed(1) + ' % · 모두 양성 ' + simInfo.allPos + '회 · 모두 음성 ' + simInfo.allNeg + '회');
+      else rS.set(simInfo.tot + '회 · ' + medmean() + '구간이 참값을 포함 ' + (100 * simInfo.cover / simInfo.tot).toFixed(1) + ' % · 모두 양성 ' + simInfo.allPos + '회 · 모두 음성 ' + simInfo.allNeg + '회');
+    }
+    function medmean() {
+      if (sims.length < 2) return '';
+      var s = sims.slice().sort(function (a, b) { return a - b; }), m = 0; s.forEach(function (v) { m += v; }); m /= s.length;
+      return '중앙값 ' + fmt(s[Math.floor(s.length / 2)]) + ', 평균 ' + fmt(m) + ' /mL · ';
     }
     function record(x) {
       var R = solve(x), ct = Math.pow(10, st.logc);
