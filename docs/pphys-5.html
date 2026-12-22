@@ -10,7 +10,8 @@
 <link rel="stylesheet" href="assets/katex/katex.min.css">
 <link rel="stylesheet" href="assets/book.css">
 <script src="assets/js/book.js" defer></script>
-
+<script src="assets/js/sims/mj-canalization-grid.js" defer></script>
+<script src="assets/js/sims/mj-auxin-polar-relay.js" defer></script>
 </head>
 <body class="" data-lesson="pphys-5" data-title="식물 호르몬 Ⅰ: 옥신·사이토키닌·지베렐린" data-where="식물생리학">
 <header class="topbar">
@@ -1930,7 +1931,7 @@ M834 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
 </svg>
 </div><figcaption><b>그림 식물생리학 5-10 운하화 가설의 세 단계</b> 세포 6×8 격자에서 위쪽 공급원(잎)의 옥신이 아래쪽 수용부로 흐른다. (가) 처음에는 넓게 퍼져 흐르고 PIN 이 약하다. (나) 흐름이 많은 세포 줄에서 PIN 이 아래쪽 면에 모여 굵어지고(흐름 → PIN 증가 → 흐름의 양의 되먹임), (다) 한 줄의 좁은 통로만 남아 그 세포들이 물관 요소(나선 무늬)로 분화한다. 오른쪽: 줄기의 관다발을 끊은 상처를 돌아 재생된 물관 띠. 모식도.</figcaption></figure>
 
-
+<figure class="sim" id="sim-mj-canalization-grid" data-sim="mj-canalization-grid"><noscript>이 애니메이션은 자바스크립트가 필요하다.</noscript></figure>
 
 <h4 id="바로-확인-7" class="quick-h"><span class="qc-badge">바로 확인</span><span class="qc-note">방금 읽은 내용, 바로 점검하기</span></h4>
 <ol>
@@ -2385,10 +2386,10 @@ M834 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
 <text x="650" y="326" text-anchor="middle" style="fill:var(--fig-muted);font-size:12px">GA<tspan dy="3.2" style="font-size:0.76em">8</tspan></text>
 <text x="660" y="362" text-anchor="start" style="fill:var(--fig-muted);font-size:10.5px;font-weight:600">[GA2ox]</text>
 <text x="690" y="274" text-anchor="end" style="fill:var(--fig-muted);font-size:11px">불활성</text>
-<rect x="404" y="78" width="150" height="76" rx="6" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.2;stroke-dasharray:4 3"/>
-<text x="412" y="98" text-anchor="start" style="fill:var(--fig-amber);font-size:12px;font-weight:600">되먹임: 활성 GA₁·GA₄ 가</text>
-<text x="412" y="120" text-anchor="start" style="fill:var(--fig-red);font-size:12px">┤ GA20ox·GA3ox 전사</text>
-<text x="412" y="140" text-anchor="start" style="fill:var(--fig-green);font-size:12px">→ GA2ox 전사</text>
+<rect x="404" y="414" width="166" height="42" rx="6" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.2;stroke-dasharray:4 3"/>
+<text x="412" y="431" text-anchor="start" style="fill:var(--fig-amber);font-size:12px;font-weight:600">되먹임: 활성 GA₁·GA₄ 가</text>
+<text x="412" y="449" text-anchor="start" style="fill:var(--fig-red);font-size:11.5px">GA20ox·GA3ox ┤</text>
+<text x="504" y="449" text-anchor="start" style="fill:var(--fig-green);font-size:11.5px">GA2ox →</text>
 </svg>
 </div><figcaption><b>그림 식물생리학 5-13 지베렐린 생합성의 세 구획과 되먹임</b> 색소체에서 GGPP 가 CPS 와 KS 에 의해 ent-코팔릴 이인산을 거쳐 ent-카우렌이 되고, 색소체 바깥막의 KO 가 ent-카우렌산을, 소포체 막의 KAO 가 GA₁₂ 를 만든다. 사이토졸에서 GA20ox 와 GA3ox 가 GA₁₂ → GA₉ → GA₄, GA₁₂ → GA₅₃ → GA₂₀ → GA₁ 의 두 갈래로 활성형 GA₄·GA₁(굵은 테)을 만들고, GA2ox 가 GA₃₄·GA₈ 같은 불활성형으로 바꾼다. 완두 le 는 GA₂₀ → GA₁ 단계(GA3ox)가 약해진 것이다. 활성 GA 는 GA20ox·GA3ox 의 전사를 누르고 GA2ox 의 전사를 켠다(점선). 모식도.</figcaption></figure>
 
@@ -2510,17 +2511,17 @@ M834 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
 <rect x="364" y="128" width="90" height="30" rx="8" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.3"/>
 <text x="409" y="148" text-anchor="middle" style="fill:var(--fig-violet);font-size:12.5px;font-weight:600">SCF<tspan dy="-4" style="font-size:0.76em">SLY1</tspan></text>
 <path d="M374 128 L348 90" style="stroke:var(--fig-violet);stroke-width:1.3;fill:none;stroke-linecap:round"/>
-<circle cx="364" cy="60" r="4.2" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1"/>
-<circle cx="372" cy="52" r="4.2" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1"/>
-<circle cx="380" cy="44" r="4.2" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1"/>
-<text x="392" y="36" text-anchor="start" style="fill:var(--fig-amber);font-size:11px;font-weight:600">Ub</text>
-<path d="M438 76 L449.5 76" style="stroke:var(--fig-red);stroke-width:1.8;fill:none;stroke-linecap:round"/>
-<path d="M454 76 L445.5 79.75 L445.5 72.25Z" style="fill:var(--fig-red);stroke:none;stroke-width:1"/>
-<rect x="456" y="74" width="32" height="12" rx="4" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.1"/>
-<rect x="456" y="87" width="32" height="12" rx="4" style="fill:var(--fig-panel);stroke:var(--fig-red);stroke-width:1.1"/>
-<rect x="456" y="100" width="32" height="12" rx="4" style="fill:var(--fig-panel);stroke:var(--fig-red);stroke-width:1.1"/>
-<rect x="456" y="113" width="32" height="12" rx="4" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.1"/>
-<text x="472" y="142" text-anchor="middle" style="fill:var(--fig-red);font-size:12px">프로테아솜</text>
+<circle cx="370" cy="68" r="4.2" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1"/>
+<circle cx="378" cy="60" r="4.2" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1"/>
+<circle cx="386" cy="52" r="4.2" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1"/>
+<text x="398" y="44" text-anchor="start" style="fill:var(--fig-amber);font-size:11px;font-weight:600">Ub</text>
+<path d="M436 62 L447.5 62" style="stroke:var(--fig-red);stroke-width:1.8;fill:none;stroke-linecap:round"/>
+<path d="M452 62 L443.5 65.75 L443.5 58.25Z" style="fill:var(--fig-red);stroke:none;stroke-width:1"/>
+<rect x="456" y="44" width="32" height="12" rx="4" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.1"/>
+<rect x="456" y="57" width="32" height="12" rx="4" style="fill:var(--fig-panel);stroke:var(--fig-red);stroke-width:1.1"/>
+<rect x="456" y="70" width="32" height="12" rx="4" style="fill:var(--fig-panel);stroke:var(--fig-red);stroke-width:1.1"/>
+<rect x="456" y="83" width="32" height="12" rx="4" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.1"/>
+<text x="472" y="112" text-anchor="middle" style="fill:var(--fig-red);font-size:12px">프로테아솜</text>
 <rect x="224" y="332" width="272" height="8" rx="3" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1"/>
 <rect x="244" y="329" width="50" height="14" rx="2" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1"/>
 <ellipse cx="269" cy="312" rx="28" ry="16" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.4"/>
@@ -3338,7 +3339,7 @@ M834 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
 </tr>
 </tbody></table></div>
 <p><strong>정리와 토의</strong> NPA 조건에서 세포 축적이 늘고 흐름이 줄어드는가(③의 셋째 예측)? PIN 이 양쪽에 같으면 흐름은 확산과 무엇이 다른가? 세포벽 pH 를 올리면 흡수가 어떻게 바뀌는가? 이 모형에 빠진 것(막 전위, 세포 사이의 원형질 연락사, PIN 의 재배치)을 하나 골라 넣는다면 결과가 어떻게 바뀔지 예측해 보자.</p>
-
+<figure class="sim" id="sim-mj-auxin-polar-relay" data-sim="mj-auxin-polar-relay"><noscript>이 애니메이션은 자바스크립트가 필요하다.</noscript></figure>
 
 <h3 id="활동-b-실험-반쪽-종자로-지베렐린-생물-검정하기">활동 B. (실험) 반쪽 종자로 지베렐린 생물 검정하기</h3>
 <p><strong>목표</strong> 보리(또는 밀) 반쪽 종자의 녹말 분해로 지베렐린의 용량–반응을 확인하고, 배가 지베렐린의 공급원임을 보인다.</p>
@@ -3748,7 +3749,7 @@ M834 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
 <text x="184.15" y="249.27" text-anchor="start" style="fill:var(--fig-ink);font-size:13px;font-weight:600">약 20 분: 90 % 감소</text>
 <path d="M637.06 330 L637.06 104.18" style="stroke:var(--fig-ink);stroke-width:1.2;fill:none;stroke-linecap:round;stroke-dasharray:4 3"/>
 <circle cx="637.06" cy="104.18" r="5.5" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:2"/>
-<text x="629.06" y="126.18" text-anchor="end" style="fill:var(--fig-ink);font-size:13px;font-weight:600">약 220 분: 90 % 회복</text>
+<text x="629.06" y="90.18" text-anchor="end" style="fill:var(--fig-ink);font-size:13px;font-weight:600">약 220 분: 90 % 회복</text>
 <path d="M130.15 280.91 L684 280.91" style="stroke:var(--fig-muted);stroke-width:1;fill:none;stroke-linecap:round;stroke-dasharray:2 4"/>
 <text x="268.62" y="296.91" text-anchor="middle" style="fill:var(--fig-muted);font-size:12px">새 정류 상태 0.20</text>
 <text x="499.38" y="219.55" text-anchor="start" style="fill:var(--fig-red);font-size:12.5px">반감기 30 분으로 회복</text>

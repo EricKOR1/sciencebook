@@ -8,7 +8,7 @@ Sims.register('mj-root-ion-uptake', {
     var ION = { K: { z: 1, cin: 100, name: 'K⁺' }, N: { z: -1, cin: 5, name: 'NO₃⁻' } };
     var st = { lc: -1, vm: -120, pho: 6.0, phi: 7.3, ion: 'K', n: 0, j1: 8, k1: 0.02, j2: 20, k2: 10, starve: false };
     var pts = [];
-    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.7 : 0.46; }, label: '이중 등온선, 측정점으로 만든 헤인스 도표, 수송 방식별 최대 농축비' });
+    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 2.05 : 0.46; }, label: '이중 등온선, 측정점으로 만든 헤인스 도표, 수송 방식별 최대 농축비' });
     var ctx = cv.ctx;
     var rJ = api.readout('흡수 속도 J ');
     var rFit = api.readout('헤인스 맞춤 ');
@@ -69,10 +69,10 @@ Sims.register('mj-root-ion-uptake', {
       ctx.clearRect(0, 0, W, H);
       var A, B, D;
       if (narrow) {
-        var hh = (H - 40) / 3;
-        A = { x: 44, y: 20, w: W - 58, h: hh - 44 };
-        B = { x: 44, y: 20 + hh, w: W - 58, h: hh - 44 };
-        D = { x: 14, y: 20 + 2 * hh - 6, w: W - 28, h: hh };
+        var hh = (H - 270) / 2;
+        A = { x: 44, y: 20, w: W - 64, h: hh - 44 };
+        B = { x: 44, y: 20 + hh, w: W - 64, h: hh - 44 };
+        D = { x: 14, y: 2 * hh + 14, w: W - 28, h: 254 };
       } else {
         A = { x: 48, y: 22, w: W * 0.36 - 62, h: H - 70 };
         B = { x: W * 0.36 + 44, y: 22, w: W * 0.3 - 62, h: H - 70 };
@@ -83,7 +83,7 @@ Sims.register('mj-root-ion-uptake', {
       function XA(lc) { return A.x + (lc + 3) / 5 * A.w; }
       function YA(j) { return A.y + A.h - j / jm * A.h; }
       ctx.lineWidth = 1;
-      for (var e = -3; e <= 2; e++) { ctx.strokeStyle = T.figLine; ctx.beginPath(); ctx.moveTo(XA(e), A.y); ctx.lineTo(XA(e), A.y + A.h); ctx.stroke(); txt(['1 µM', '10 µM', '0.1', '1', '10', '100 mM'][e + 3], XA(e), A.y + A.h + 14, T.figMuted, 'center', 11, T); }
+      for (var e = -3; e <= 2; e++) { ctx.strokeStyle = T.figLine; ctx.beginPath(); ctx.moveTo(XA(e), A.y); ctx.lineTo(XA(e), A.y + A.h); ctx.stroke(); txt(['1 µM', '10 µM', '0.1', '1', '10', narrow ? '100' : '100 mM'][e + 3], XA(e), A.y + A.h + 14, T.figMuted, 'center', 11, T); }
       var step = jm > 60 ? 20 : 10;
       for (var j = 0; j <= jm; j += step) { ctx.strokeStyle = T.figLine; ctx.beginPath(); ctx.moveTo(A.x, YA(j)); ctx.lineTo(A.x + A.w, YA(j)); ctx.stroke(); txt(String(j), A.x - 5, YA(j) + 4, T.figMuted, 'right', 11, T); }
       frame(A, T);

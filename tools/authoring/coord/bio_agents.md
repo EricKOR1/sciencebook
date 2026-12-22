@@ -149,3 +149,4 @@
 - 2026-12-21 한도 정지(10:00 UTC 초기화)와 사용자 지시(7시까지만)로 멈춤. 멈춘 작업 12개 — 사용자가 "이어서" 하면 SendMessage 로 재개: VR aphys-9, VR pphys-1, V pphys-2·3·4·5·6·7, R pphys-8, W micro-1·2·3. 끝난 것: aphys VR 1~8·10, pphys W 1~8, R 1~7, V 1.
 - 2026-12-22 12:57 UTC 재개(사용자 "이어서", 서브에이전트 품질을 더 올려 달라는 지시 — 프롬프트에 '품질 우선' 줄 추가). 재개(SendMessage): V pphys-2·3·4·5. 새로 시작: VR aphys-9, VR pphys-1, V pphys-6·7, R pphys-8, W micro-1·2·3
 - V 끝: pphys-3(그림 20·시뮬 mj-pam-fluorescence-lab, mj-farquhar-supply-demand; 어긋남 0). 시작: VR pphys-3
+- V 끝: pphys-2(그림 21·시뮬 mj-spac-hydraulics, mj-root-ion-uptake; 어긋남 0). 시작: VR pphys-2

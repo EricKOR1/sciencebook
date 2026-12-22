@@ -17,8 +17,9 @@ Sims.register('mj-spac-hydraulics', {
     var rP = api.readout('줄기 PLC ');
     var rM = api.readout('E_max(잎 Ψ −1.8 지키기) ');
     var rSt = api.readout('상태 ');
-    function f1(v) { return v.toFixed(1); }
-    function f2(v) { return v.toFixed(2); }
+    function mn(t) { return t.replace('-', '−'); }
+    function f1(v) { return mn(v.toFixed(1)); }
+    function f2(v) { return mn(v.toFixed(2)); }
     var g1 = api.group();
     var sPs = api.slider({ parent: g1, id: 'mj-spac-hydraulics-ps', label: '흙 Ψ (MPa)', min: -3, max: 0, step: 0.05, value: st.ps, format: f2, onInput: function (v) { st.ps = v; kick(); } });
     var sH = api.slider({ parent: g1, id: 'mj-spac-hydraulics-h', label: '나무 높이 (m)', min: 0, max: 60, step: 1, value: st.h, format: function (v) { return v.toFixed(0); }, onInput: function (v) { st.h = v; kick(); } });
@@ -79,7 +80,7 @@ Sims.register('mj-spac-hydraulics', {
       if (!failed) { var s2 = steady(transp()); if (s2 !== null) psi = s2; }
     }
     var L = api.loop(function (dt) {
-      var steps = 20, h = dt * 0.6 / steps;
+      var steps = 20, h = dt * 0.3 / steps;
       for (var i = 0; i < steps; i++) {
         if (failed) break;
         E = transp();
@@ -108,7 +109,7 @@ Sims.register('mj-spac-hydraulics', {
       rPsi.set(f2(psi) + ' MPa');
       rE.set(f2(E) + ' mmol m⁻² s⁻¹');
       rS.set(f2(S));
-      rG.set(st.vpd > 0 ? (E / (st.vpd / 101.3 * 1000)).toFixed(3) : '—');
+      rG.set((E / (st.vpd / 101.3 * 1000)).toFixed(3));
       rP.set((100 * (1 - frac(psiMin))).toFixed(0) + ' %');
       rM.set(f2(emax()));
       rSt.set(failed ? '수리 실패(전도도 거의 0)' : (Math.abs(S - E) < 0.02 ? '정상 상태' : (S < E ? '잎 Ψ 하락 중' : '잎 Ψ 회복 중')));
