@@ -4,7 +4,7 @@
    ΔG′ = ΔG′° + RT ln Q, 표준 자유 에너지의 온도 변화는 무시(RT 만 바뀜). */
 Sims.register('mj-syntrophy-h2-bench', {
   title: '공영양 수소 분압 실험대 — 에너지 창과 수소의 자기 조절',
-  caption: '왼쪽 그래프는 산화균(실선)과 수소 소비균(점선)이 반응 한 번으로 얻는 ΔG′ 를 수소 분압에 대해 그린 것이다. 두 선이 모두 최소 에너지(가로 점선) 아래인 구간이 공영양의 창(초록)이다. 기질과 소비균, 농도, 온도, 최소 에너지를 바꾸며 창이 넓어지고 좁아지고 닫히는 것을 보자. 시작을 누르면 두 무리를 함께 기르는 모형이 돌아간다: 산화균이 내놓는 H₂ 와 소비균이 쓰는 H₂ 가 맞아떨어지는 분압이 매 순간 정해지고(수소 웅덩이는 아주 작아 금방 맞춰진다고 본다), 각 무리는 얻는 에너지가 최소 에너지보다 클수록 빨리 자란다. 소비균을 빼면 수소가 쌓여 산화균이 멈춘다. 가정: 25 °C 의 ΔG′° 를 그대로 쓰고 RT 만 온도에 따라 바꾼다. [HCO₃⁻] = 20 mM, p(CH₄) = 0.6 bar, p(CO₂) = 0.4 bar, [SO₄²⁻] = 20 mM, [HS⁻] = 1 mM. 생장 모형의 속도 상수는 모양을 보이기 위한 임의의 값이다.',
+  caption: '왼쪽 그래프는 산화균(실선)과 수소 소비균(점선)이 반응 한 번으로 얻는 ΔG′ 를 수소 분압에 대해 그린 것이다. 두 선이 모두 최소 에너지(가로 점선) 아래인 구간이 공영양의 창(초록)이다. 기질과 소비균, 농도, 온도, 최소 에너지를 바꾸며 창이 넓어지고 좁아지고 닫히는 것을 보자. 시작을 누르면 두 무리를 함께 기르는 모형이 돌아간다: 산화균이 내놓는 H₂ 와 소비균이 쓰는 H₂ 가 맞아떨어지는 분압이 매 순간 정해지고(수소 웅덩이는 아주 작아 금방 맞춰진다고 본다), 각 무리는 얻는 에너지가 최소 에너지보다 클수록 빨리 자란다. 왼쪽 그래프 아래의 초록 삼각형이 모형의 지금 분압이다. 창이 좁으면 두 무리 모두 문턱 가까이에서 겨우 버티고, 소비균을 빼면 수소가 쌓여 산화균이 멈춘다. 가정: 25 °C 의 ΔG′° 를 그대로 쓰고 RT 만 온도에 따라 바꾼다. [HCO₃⁻] = 20 mM, p(CH₄) = 0.6 bar, p(CO₂) = 0.4 bar, [SO₄²⁻] = 20 mM, [HS⁻] = 1 mM. 생장 모형의 속도 상수는 모양을 보이기 위한 임의의 값이다.',
   init: function (api) {
     var SUBS = {
       eth: { name: '에탄올', dG0: 9.6, n: 2, q: function (S, A) { return A / S; }, eq: '에탄올 + H₂O → 아세트산⁻ + H⁺ + 2H₂' },
@@ -170,7 +170,6 @@ Sims.register('mj-syntrophy-h2-bench', {
       ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left';
       var ly = B.y + B.h + 50;
       ctx.fillStyle = T.figGreen; ctx.fillText('━ p(H₂)', B.x, ly);
-      ctx.fillStyle = T.figGreen; ctx.textAlign = 'right'; ctx.fillText('▲ 지금 분압', B.x + B.w, ly); ctx.textAlign = 'left';
       ctx.fillStyle = T.figBlue; ctx.fillText('┅ 산화균 양', B.x + 60, ly);
       ctx.fillStyle = T.figAmber; ctx.fillText('┅ 소비균 양', B.x + 140, ly);
     }

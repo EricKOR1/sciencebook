@@ -146,7 +146,7 @@ Sims.register('mj-ani-16s-species-boundary', {
       ctx.fillText('··· 16S 참값', lx, ly + 30);
       ctx.fillStyle = T.figRed; ctx.fillText('붉은 띠: 두 문턱의 판정이 엇갈림', lx, ly + 45);
       ctx.fillStyle = T.figBlue; ctx.textAlign = 'right'; ctx.fillText('ANI 95~96%', R.x + R.w - 4, Y(95) + 2);
-      ctx.fillStyle = T.figAmber; ctx.textBaseline = 'bottom'; ctx.fillText('16S 98.7%', R.x + R.w - 4, Y(98.7) - 1);
+      ctx.fillStyle = T.figAmber; ctx.textBaseline = 'top'; ctx.fillText('16S 98.7%', R.x + R.w - 4, Y(98.7) + 2);
 
       // ── 히스토그램 ──
       var B = Lo.b;
@@ -173,8 +173,6 @@ Sims.register('mj-ani-16s-species-boundary', {
       ctx.save(); ctx.translate(B.x - 34, B.y + B.h / 2); ctx.rotate(-Math.PI / 2); ctx.textAlign = 'center'; ctx.fillStyle = T.figInk; ctx.font = '12px ' + F; ctx.fillText('쌍의 수(로그)', 0, 0); ctx.restore();
       ctx.fillStyle = T.figAmber; ctx.font = '11px ' + F; ctx.textAlign = 'center'; ctx.textBaseline = 'top';
       ctx.fillText('83~95%', hx(89), B.y + 4);
-      ctx.fillStyle = T.figMuted; ctx.textAlign = 'left';
-      ctx.fillText('재조합이 끊기는 거리 ' + st.th.toFixed(0) + '%', B.x + 4, B.y + 20);
     }
 
     function readouts() {

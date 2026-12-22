@@ -130,8 +130,8 @@ Sims.register('mj-pangenome-sampling-bench', {
       curve(S.pan, X, Y, T.figBlue, 2.4); curve(S.core, X, Y, T.figGreen, 2.4);
       frame(R, T, '① 범유전체와 핵심 유전자', '유전체 수 N', '유전자 수');
       ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left'; ctx.textBaseline = 'bottom';
-      ctx.fillStyle = T.figBlue; ctx.fillText('범유전체 ' + kfmt(S.pan[N - 1][1]), R.x + 6, Y(S.pan[N - 1][1]) > R.y + 30 ? R.y + 16 : R.y + 16);
-      ctx.fillStyle = T.figGreen; ctx.fillText('핵심 ' + kfmt(S.core[N - 1][1]) + (st.strict ? '' : ' (95% 기준)'), R.x + 6, R.y + 31);
+      ctx.textAlign = 'right'; ctx.fillStyle = T.figBlue; ctx.fillText('범유전체 ' + kfmt(S.pan[N - 1][1]), R.x + R.w - 6, Math.min(Y(S.pan[N - 1][1]) + 18, R.y + R.h - 30));
+      ctx.fillStyle = T.figGreen; ctx.textBaseline = 'bottom'; ctx.fillText('핵심 ' + kfmt(S.core[N - 1][1]) + (st.strict ? '' : ' (95% 기준)'), R.x + R.w - 6, Y(S.core[N - 1][2]) - 4);
       // ② 로그–로그
       R = L[1];
       var lx0 = 0, lx1 = Math.log10(Math.max(N, 10)), pos = [];
@@ -197,7 +197,8 @@ Sims.register('mj-pangenome-sampling-bench', {
     }
     var pending = 0;
     function update() { simulate(); draw(); readouts(); }
-    function later() { if (pending) return; pending = 1; requestAnimationFrame(function () { pending = 0; update(); }); }
+    function later() { if (pending) clearTimeout(pending); pending = setTimeout(function () { pending = 0; update(); }, 40); }
+    function flush() { if (pending) { clearTimeout(pending); pending = 0; update(); } }
     api.onResize(function () { if (res) draw(); });
 
     var g1 = api.group();
@@ -209,7 +210,7 @@ Sims.register('mj-pangenome-sampling-bench', {
     var sN = api.slider({ parent: g2, id: 'mj-pangenome-sampling-bench-n', label: '유전체 수 N', min: 2, max: 200, step: 1, value: st.N, format: function (v) { return v.toFixed(0); }, onInput: function (v) { st.N = v; later(); } });
     var sB = api.slider({ parent: g2, id: 'mj-pangenome-sampling-bench-bias', label: '거의 같은 균주의 비율', min: 0, max: 0.9, step: 0.05, value: st.bias, format: function (v) { return Math.round(v * 100) + '%'; }, onInput: function (v) { st.bias = v; later(); } });
     var g3 = api.group();
-    api.button('기록', function () { if (res && isFinite(res.alpha)) { rec.push({ f: st.bias, a: res.alpha, strict: st.strict }); draw(); } }, { parent: g3, primary: true });
+    api.button('기록', function () { flush(); if (res && isFinite(res.alpha)) { rec.push({ f: st.bias, a: res.alpha, strict: st.strict }); draw(); } }, { parent: g3, primary: true });
     api.button('기록 지우기', function () { rec = []; draw(); }, { parent: g3 });
     api.button('새 균주 뽑기', function () { seed = (seed + 1013904223) | 0; update(); }, { parent: g3 });
     api.button('핵심의 정의 바꾸기', function () { st.strict = !st.strict; update(); }, { parent: g3 });
