@@ -165,3 +165,4 @@
 - W 끝: micro-2(1446줄). 시작: R micro-2
 - R 끝: micro-3(1491줄; 키모스탯 안정성 서술 보충, 검출 한계·MBC 관례 수위, micro-8 가리킴 삭제). 시작: V micro-3
 - V 끝: pphys-7(그림 19·시뮬 mj-clock-prc-entrainment, mj-vernalization-cell-memory; 어긋남 0). 시작: VR pphys-7
+- V 끝: pphys-8(그림 18·시뮬 mj-freeze-dehydration, mj-flooded-root-oxygen; 어긋남 0). 시작: VR pphys-8
