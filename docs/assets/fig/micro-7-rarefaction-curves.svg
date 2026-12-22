@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 450" role="img" aria-labelledby="t-micro-7-rarefaction-curves d-micro-7-rarefaction-curves">
+  <title id="t-micro-7-rarefaction-curves">그림 미생물학 7-1 예제 1 의 두 시료의 희박화 곡선</title>
+  <desc id="d-micro-7-rarefaction-curves">예제 1 의 ASV 별 읽기 수로 기대 관찰 종 수 E[Sn]을 계산한 곡선이다. 시료 A(N = 100)는 100 읽기에서 12.0 종, 시료 B(N = 400)는 같은 100 읽기에서 10.6 종이고 400 읽기에서 19.0 종이다. 수평 점선은 두 시료의 Chao1 추정값(A 24.5, B 35)이다.</desc>
+  <style>.micro-7-rarefaction-curves-t{font-size:15px;fill:var(--fig-ink)} .micro-7-rarefaction-curves-s{font-size:14px;fill:var(--fig-muted)} .micro-7-rarefaction-curves-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .micro-7-rarefaction-curves-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .micro-7-rarefaction-curves-m{font-size:14px;fill:var(--fig-ink)}</style>
+  <line x1="80" y1="40" x2="80" y2="370" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="197.5" y1="40" x2="197.5" y2="370" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="315" y1="40" x2="315" y2="370" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="432.5" y1="40" x2="432.5" y2="370" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="550" y1="40" x2="550" y2="370" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="80" y1="370" x2="550" y2="370" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="80" y1="287.5" x2="550" y2="287.5" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="80" y1="205" x2="550" y2="205" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="80" y1="122.5" x2="550" y2="122.5" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="80" y1="40" x2="550" y2="40" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <rect x="80" y="40" width="470" height="330" rx="0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="80" y1="370" x2="80" y2="375" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="80" y="390" text-anchor="middle" class="micro-7-rarefaction-curves-s">0</text>
+  <line x1="197.5" y1="370" x2="197.5" y2="375" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="197.5" y="390" text-anchor="middle" class="micro-7-rarefaction-curves-s">100</text>
+  <line x1="315" y1="370" x2="315" y2="375" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="315" y="390" text-anchor="middle" class="micro-7-rarefaction-curves-s">200</text>
+  <line x1="432.5" y1="370" x2="432.5" y2="375" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="432.5" y="390" text-anchor="middle" class="micro-7-rarefaction-curves-s">300</text>
+  <line x1="550" y1="370" x2="550" y2="375" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="550" y="390" text-anchor="middle" class="micro-7-rarefaction-curves-s">400</text>
+  <line x1="75" y1="370" x2="80" y2="370" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="72" y="375" text-anchor="end" class="micro-7-rarefaction-curves-s">0</text>
+  <line x1="75" y1="287.5" x2="80" y2="287.5" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="72" y="292.5" text-anchor="end" class="micro-7-rarefaction-curves-s">10</text>
+  <line x1="75" y1="205" x2="80" y2="205" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="72" y="210" text-anchor="end" class="micro-7-rarefaction-curves-s">20</text>
+  <line x1="75" y1="122.5" x2="80" y2="122.5" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="72" y="127.5" text-anchor="end" class="micro-7-rarefaction-curves-s">30</text>
+  <line x1="75" y1="40" x2="80" y2="40" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="72" y="45" text-anchor="end" class="micro-7-rarefaction-curves-s">40</text>
+  <text x="315" y="412" text-anchor="middle" class="micro-7-rarefaction-curves-t">읽기 수 n</text>
+  <text x="30" y="205" text-anchor="middle" class="micro-7-rarefaction-curves-t" transform="rotate(-90 30 205)">기대 관찰 종 수</text>
+  <line x1="80" y1="167.9" x2="550" y2="167.9" style="fill:none;stroke:var(--fig-blue);stroke-width:1.6;stroke-dasharray:7 5"/>
+  <text x="558" y="172.9" text-anchor="start" class="micro-7-rarefaction-curves-s" style="fill:var(--fig-blue)">A 의 Chao1 24.5</text>
+  <line x1="80" y1="81.2" x2="550" y2="81.2" style="fill:none;stroke:var(--fig-red);stroke-width:1.6;stroke-dasharray:7 5"/>
+  <text x="558" y="86.2" text-anchor="start" class="micro-7-rarefaction-curves-s" style="fill:var(--fig-red)">B 의 Chao1 35</text>
+  <line x1="197.5" y1="40" x2="197.5" y2="370" style="fill:none;stroke:var(--fig-muted);stroke-width:1.4;stroke-dasharray:4 4"/>
+  <text x="203.5" y="58" text-anchor="start" class="micro-7-rarefaction-curves-s">공정 비교 깊이 n = 100</text>
+  <polyline points="80,370 82.3,355.5 84.7,346.6 87,340.3 89.4,335.6 91.8,331.6 94.1,328.3 96.5,325.3 98.8,322.6 101.2,320.1 103.5,317.9 105.8,315.8 108.2,313.8 110.5,311.9 112.9,310.2 115.2,308.5 117.6,306.9 120,305.4 122.3,303.9 124.7,302.5 127,301.2 129.3,299.8 131.7,298.6 134.1,297.3 136.4,296.1 138.8,294.9 141.1,293.8 143.4,292.6 145.8,291.5 148.1,290.4 150.5,289.4 152.8,288.3 155.2,287.3 157.6,286.3 159.9,285.3 162.2,284.3 164.6,283.4 166.9,282.4 169.3,281.5 171.7,280.5 174,279.6 176.3,278.7 178.7,277.8 181.1,276.9 183.4,276.1 185.8,275.2 188.1,274.3 190.4,273.5 192.8,272.7 195.1,271.8 197.5,271" style="fill:none;stroke:var(--fig-blue);stroke-width:2.6"/>
+  <polyline points="80,370 84.7,352.8 89.4,345.6 94.1,339.8 98.8,334.7 103.5,330.3 108.2,326.4 112.9,322.8 117.6,319.5 122.3,316.3 127,313.4 131.7,310.7 136.4,308.1 141.1,305.6 145.8,303.3 150.5,301 155.2,298.9 159.9,296.8 164.6,294.8 169.3,292.9 174,291 178.7,289.2 183.4,287.5 188.1,285.8 192.8,284.1 197.5,282.6 202.2,281 206.9,279.5 211.6,278 216.3,276.6 221,275.2 225.7,273.8 230.4,272.5 235.1,271.2 239.8,269.9 244.5,268.7 249.2,267.5 253.9,266.2 258.6,265.1 263.3,263.9 268,262.8 272.7,261.6 277.4,260.5 282.1,259.5 286.8,258.4 291.5,257.3 296.2,256.3 300.9,255.3 305.6,254.3 310.3,253.3 315,252.3 319.7,251.3 324.4,250.4 329.1,249.4 333.8,248.5 338.5,247.6 343.2,246.7 347.9,245.8 352.6,244.9 357.3,244 362,243.1 366.7,242.3 371.4,241.4 376.1,240.6 380.8,239.7 385.5,238.9 390.2,238.1 394.9,237.2 399.6,236.4 404.3,235.6 409,234.8 413.7,234 418.4,233.3 423.1,232.5 427.8,231.7 432.5,230.9 437.2,230.2 441.9,229.4 446.6,228.7 451.3,227.9 456,227.2 460.7,226.4 465.4,225.7 470.1,225 474.8,224.3 479.5,223.5 484.2,222.8 488.9,222.1 493.6,221.4 498.3,220.7 503,220 507.7,219.3 512.4,218.6 517.1,218 521.8,217.3 526.5,216.6 531.2,215.9 535.9,215.2 540.6,214.6 545.3,213.9 550,213.2" style="fill:none;stroke:var(--fig-red);stroke-width:2.6"/>
+  <circle cx="197.5" cy="271" r="5" style="fill:var(--fig-blue);stroke:var(--fig-panel);stroke-width:1.5"/>
+  <text x="187.5" y="261" text-anchor="end" class="micro-7-rarefaction-curves-b" style="fill:var(--fig-blue)">12.0</text>
+  <circle cx="197.5" cy="282.6" r="5" style="fill:var(--fig-red);stroke:var(--fig-panel);stroke-width:1.5"/>
+  <text x="187.5" y="302.6" text-anchor="end" class="micro-7-rarefaction-curves-b" style="fill:var(--fig-red)">10.6</text>
+  <text x="558" y="218.2" text-anchor="start" class="micro-7-rarefaction-curves-b" style="fill:var(--fig-red)">B (N = 400)</text>
+  <text x="207.5" y="259" text-anchor="start" class="micro-7-rarefaction-curves-b" style="fill:var(--fig-blue)">A (N = 100)</text>
+  <text x="558" y="237.2" text-anchor="start" class="micro-7-rarefaction-curves-s" style="fill:var(--fig-red)">19 종</text>
+  <text x="360" y="438" text-anchor="middle" class="micro-7-rarefaction-curves-s">곡선: E[Sn] = Σ[1 − C(N−Ni, n)/C(N, n)] 를 예제 1 자료로 계산</text>
+</svg>

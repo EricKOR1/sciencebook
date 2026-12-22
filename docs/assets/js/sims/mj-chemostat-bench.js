@@ -205,7 +205,7 @@ Sims.register('mj-chemostat-bench', {
     var g3 = api.group();
     var bRun = api.button('멈춤', function () {
       sim.running = !sim.running; bRun.textContent = sim.running ? '멈춤' : '계속';
-      if (sim.running && !api.reduced) loop.play();
+      if (sim.running) loop.play(); else loop.pause();
     }, { parent: g3, primary: true });
     api.button('+10 h 건너뛰기', function () { advance(10); update(); }, { parent: g3 });
     api.button('정상 상태 기록', function () {
