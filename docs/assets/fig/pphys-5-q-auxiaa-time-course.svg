@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t-pphys-5-q-auxiaa-time-course d-pphys-5-q-auxiaa-time-course">
 <title id="t-pphys-5-q-auxiaa-time-course">그림 식물생리학 5-22 문제 15 풀이: Aux/IAA 의 감소와 회복</title>
-<desc id="d-pphys-5-q-auxiaa-time-course">0 분에 옥신을 주면 Aux/IAA 는 0.20 + 0.80·e^(−t·ln2/6) 로 빠르게 줄어 약 20 분에 변화의 90 %(0.28)에 이르고, 120 분에 옥신을 씻어 내면 1.0 − 0.80·e^(−(t−120)·ln2/30) 로 느리게 돌아와 약 220 분에 90 % 회복(0.92)한다. 위의 막대는 옥신이 있는 구간이다.</desc>
+<desc id="d-pphys-5-q-auxiaa-time-course">0 분에 옥신을 주면 Aux/IAA 는 0.20 + 0.80·exp(−t·ln2/6) 로 빠르게 줄어 약 20 분에 변화의 90 %(0.28)에 이르고, 120 분에 옥신을 씻어 내면 1.0 − 0.80·exp(−(t−120)·ln2/30) 로 느리게 돌아와 약 220 분에 90 % 회복(0.92)한다. 위의 막대는 옥신이 있는 구간이다.</desc>
 <rect x="0" y="0" width="720" height="400" style="fill:var(--fig-paper)"/>
 <path d="M84 330 L684 330" style="stroke:var(--fig-line);stroke-width:0.7;fill:none;stroke-linecap:round;stroke-dasharray:3 4"/>
 <path d="M84 280.91 L684 280.91" style="stroke:var(--fig-line);stroke-width:0.7;fill:none;stroke-linecap:round;stroke-dasharray:3 4"/>

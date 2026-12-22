@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 600" role="img" aria-labelledby="t-pphys-8-secondary-metabolite-map d-pphys-8-secondary-metabolite-map">
+  <title id="t-pphys-8-secondary-metabolite-map">그림 식물생리학 8-15 2차 대사 산물의 세 갈래 생합성 개관</title>
+  <desc id="d-pphys-8-secondary-metabolite-map">효소 단계 없이 큰 흐름만 그린 지도이다. 맨 위의 광합성 → 당에서 세 갈래가 나온다. (1) 터펜: 피루브산과 G3P 에서 MEP 경로(색소체), 아세틸-CoA 에서 메발론산 경로(사이토졸)를 거쳐 C₅ 단위 IPP 가 되고, C₁₀·C₁₅·C₂₀·C₃₀·C₄₀ 터펜으로 이어진다. (2) 페놀 화합물: 에리트로스 4-인산과 PEP 에서 시킴산 경로 → 페닐알라닌 → PAL → 계피산 → 리그닌, 플라보노이드, 탄닌·쿠마린. (3) 질소 함유 화합물: 아미노산 → 알칼로이드, 시안 생성 배당체, 글루코시놀레이트. 맨 아래는 각 갈래의 대표 생태적 기능이다.</desc>
+  <style>.pphys-8-secondary-metabolite-map-t{font-size:15px;fill:var(--fig-ink)} .pphys-8-secondary-metabolite-map-s{font-size:14px;fill:var(--fig-muted)} .pphys-8-secondary-metabolite-map-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .pphys-8-secondary-metabolite-map-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .pphys-8-secondary-metabolite-map-m{font-size:14px;fill:var(--fig-ink)}</style>
+  <rect x="230" y="14" width="260" height="40" rx="8" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.5"/>
+  <text x="360" y="39" text-anchor="middle" class="pphys-8-secondary-metabolite-map-b">광합성 → 당(포도당)</text>
+  <line x1="302" y1="54" x2="135.9" y2="86.5" style="fill:none;stroke:var(--fig-ink);stroke-width:1.8"/>
+  <polygon points="128,88 136.6,90.4 135.1,82.5" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <line x1="362" y1="54" x2="366.6" y2="80.1" style="fill:none;stroke:var(--fig-ink);stroke-width:1.8"/>
+  <polygon points="368,88 370.5,79.4 362.7,80.8" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <line x1="420" y1="54" x2="592.1" y2="86.5" style="fill:none;stroke:var(--fig-ink);stroke-width:1.8"/>
+  <polygon points="600,88 592.9,82.6 591.4,90.4" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <rect x="16" y="92" width="108" height="40" rx="8" style="fill:var(--fig-panel);stroke:var(--fig-teal);stroke-width:1.5"/>
+  <text x="70" y="117" text-anchor="middle" class="pphys-8-secondary-metabolite-map-m">피루브산·G3P</text>
+  <rect x="132" y="92" width="108" height="40" rx="8" style="fill:var(--fig-panel);stroke:var(--fig-teal);stroke-width:1.5"/>
+  <text x="186" y="117" text-anchor="middle" class="pphys-8-secondary-metabolite-map-m">아세틸-CoA</text>
+  <line x1="70" y1="132" x2="70" y2="150" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <polygon points="70,158 74,150 66,150" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <line x1="186" y1="132" x2="186" y2="150" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <polygon points="186,158 190,150 182,150" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <rect x="16" y="160" width="108" height="52" rx="8" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.5"/>
+  <text x="70" y="181.5" text-anchor="middle" class="pphys-8-secondary-metabolite-map-m">MEP 경로</text>
+  <text x="70" y="200.5" text-anchor="middle" class="pphys-8-secondary-metabolite-map-s">(색소체)</text>
+  <rect x="132" y="160" width="108" height="52" rx="8" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.5"/>
+  <text x="186" y="181.5" text-anchor="middle" class="pphys-8-secondary-metabolite-map-m">메발론산 경로</text>
+  <text x="186" y="200.5" text-anchor="middle" class="pphys-8-secondary-metabolite-map-s">(사이토졸)</text>
+  <line x1="70" y1="212" x2="107.3" y2="235.7" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <polygon points="114,240 109.4,232.3 105.1,239.1" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <line x1="186" y1="212" x2="148.7" y2="235.7" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <polygon points="142,240 150.9,239.1 146.6,232.3" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <rect x="63" y="241" width="130" height="34" rx="8" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.5"/>
+  <text x="128" y="263" text-anchor="middle" class="pphys-8-secondary-metabolite-map-b">IPP (C<tspan dy="4" style="font-size:10px">5</tspan><tspan dy="-4">)</tspan></text>
+  <rect x="44" y="292" width="168" height="28" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-teal);stroke-width:1.3"/>
+  <text x="128" y="311" text-anchor="middle" class="pphys-8-secondary-metabolite-map-m">C<tspan dy="4" style="font-size:10px">10</tspan><tspan dy="-4">  모노터펜</tspan></text>
+  <rect x="44" y="328" width="168" height="28" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-teal);stroke-width:1.3"/>
+  <text x="128" y="347" text-anchor="middle" class="pphys-8-secondary-metabolite-map-m">C<tspan dy="4" style="font-size:10px">15</tspan><tspan dy="-4">  세스퀴터펜</tspan></text>
+  <line x1="128" y1="320" x2="128" y2="328" style="fill:none;stroke:var(--fig-teal);stroke-width:1.5"/>
+  <rect x="44" y="364" width="168" height="28" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-teal);stroke-width:1.3"/>
+  <text x="128" y="383" text-anchor="middle" class="pphys-8-secondary-metabolite-map-m">C<tspan dy="4" style="font-size:10px">20</tspan><tspan dy="-4">  다이터펜</tspan></text>
+  <line x1="128" y1="356" x2="128" y2="364" style="fill:none;stroke:var(--fig-teal);stroke-width:1.5"/>
+  <rect x="44" y="400" width="168" height="28" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-teal);stroke-width:1.3"/>
+  <text x="128" y="419" text-anchor="middle" class="pphys-8-secondary-metabolite-map-m">C<tspan dy="4" style="font-size:10px">30</tspan><tspan dy="-4">  트라이터펜</tspan></text>
+  <line x1="128" y1="392" x2="128" y2="400" style="fill:none;stroke:var(--fig-teal);stroke-width:1.5"/>
+  <rect x="44" y="436" width="168" height="28" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-teal);stroke-width:1.3"/>
+  <text x="128" y="455" text-anchor="middle" class="pphys-8-secondary-metabolite-map-m">C<tspan dy="4" style="font-size:10px">40</tspan><tspan dy="-4">  테트라터펜</tspan></text>
+  <line x1="128" y1="428" x2="128" y2="436" style="fill:none;stroke:var(--fig-teal);stroke-width:1.5"/>
+  <line x1="128" y1="275" x2="128" y2="292" style="fill:none;stroke:var(--fig-teal);stroke-width:1.5"/>
+  <text x="128" y="494" text-anchor="middle" class="pphys-8-secondary-metabolite-map-s">(카로티노이드는 C₄₀)</text>
+  <rect x="270" y="92" width="196" height="40" rx="8" style="fill:var(--fig-panel);stroke:var(--fig-violet);stroke-width:1.5"/>
+  <text x="368" y="117" text-anchor="middle" class="pphys-8-secondary-metabolite-map-m">에리트로스 4-인산 + PEP</text>
+  <line x1="368" y1="132" x2="368" y2="146" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <polygon points="368,154 372,146 364,146" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <rect x="293" y="154" width="150" height="32" rx="8" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.5"/>
+  <text x="368" y="175" text-anchor="middle" class="pphys-8-secondary-metabolite-map-m">시킴산 경로</text>
+  <line x1="368" y1="186" x2="368" y2="202" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <polygon points="368,210 372,202 364,202" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <rect x="293" y="210" width="150" height="32" rx="8" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.5"/>
+  <text x="368" y="231" text-anchor="middle" class="pphys-8-secondary-metabolite-map-m">페닐알라닌</text>
+  <line x1="368" y1="242" x2="368" y2="278" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <polygon points="368,286 372,278 364,278" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <rect x="293" y="286" width="150" height="32" rx="8" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.5"/>
+  <text x="368" y="307" text-anchor="middle" class="pphys-8-secondary-metabolite-map-m">계피산</text>
+  <text x="378" y="268" text-anchor="start" class="pphys-8-secondary-metabolite-map-b" style="fill:var(--fig-violet)">PAL</text>
+  <line x1="344.6" y1="318" x2="296.2" y2="357" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <polygon points="290,362 298.7,360.1 293.7,353.9" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <rect x="253" y="363" width="74" height="34" rx="8" style="fill:var(--fig-panel);stroke:var(--fig-violet);stroke-width:1.5"/>
+  <text x="290" y="385" text-anchor="middle" class="pphys-8-secondary-metabolite-map-s">리그닌</text>
+  <line x1="368" y1="318" x2="368" y2="354" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <polygon points="368,362 372,354 364,354" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <rect x="323" y="363" width="90" height="34" rx="8" style="fill:var(--fig-panel);stroke:var(--fig-violet);stroke-width:1.5"/>
+  <text x="368" y="385" text-anchor="middle" class="pphys-8-secondary-metabolite-map-s">플라보노이드</text>
+  <line x1="391.4" y1="318" x2="439.8" y2="357" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <polygon points="446,362 442.3,353.9 437.3,360.1" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <rect x="401" y="363" width="90" height="34" rx="8" style="fill:var(--fig-panel);stroke:var(--fig-violet);stroke-width:1.5"/>
+  <text x="446" y="385" text-anchor="middle" class="pphys-8-secondary-metabolite-map-s">탄닌·쿠마린</text>
+  <rect x="535" y="92" width="130" height="40" rx="8" style="fill:var(--fig-panel);stroke:var(--fig-blue);stroke-width:1.5"/>
+  <text x="600" y="117" text-anchor="middle" class="pphys-8-secondary-metabolite-map-m">아미노산</text>
+  <path d="M 530 132 V 170 H 550" style="fill:none;stroke:var(--fig-blue);stroke-width:1.6"/>
+  <line x1="548" y1="170" x2="548" y2="170" style="fill:none;stroke:var(--fig-blue);stroke-width:1.6"/>
+  <polygon points="554,170 548,167 548,173" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <rect x="554" y="153" width="152" height="34" rx="8" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.5"/>
+  <text x="630" y="175" text-anchor="middle" class="pphys-8-secondary-metabolite-map-m">알칼로이드</text>
+  <path d="M 530 132 V 226 H 550" style="fill:none;stroke:var(--fig-blue);stroke-width:1.6"/>
+  <line x1="548" y1="226" x2="548" y2="226" style="fill:none;stroke:var(--fig-blue);stroke-width:1.6"/>
+  <polygon points="554,226 548,223 548,229" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <rect x="554" y="209" width="152" height="34" rx="8" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.5"/>
+  <text x="630" y="231" text-anchor="middle" class="pphys-8-secondary-metabolite-map-m">시안 생성 배당체</text>
+  <path d="M 530 132 V 282 H 550" style="fill:none;stroke:var(--fig-blue);stroke-width:1.6"/>
+  <line x1="548" y1="282" x2="548" y2="282" style="fill:none;stroke:var(--fig-blue);stroke-width:1.6"/>
+  <polygon points="554,282 548,279 548,285" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <rect x="554" y="265" width="152" height="34" rx="8" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.5"/>
+  <text x="630" y="287" text-anchor="middle" class="pphys-8-secondary-metabolite-map-m">글루코시놀레이트</text>
+  <text x="630" y="322" text-anchor="middle" class="pphys-8-secondary-metabolite-map-s">상처 때 활성화되는</text>
+  <text x="630" y="340" text-anchor="middle" class="pphys-8-secondary-metabolite-map-s">두 성분 방어도 있다</text>
+  <line x1="14" y1="512" x2="706" y2="512" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+  <text x="14" y="530" text-anchor="start" class="pphys-8-secondary-metabolite-map-s">대표 생태적 기능</text>
+  <ellipse cx="68" cy="550" rx="10" ry="5" style="fill:var(--fig-soft-amber);stroke:var(--fig-ink);stroke-width:1.2"/>
+  <circle cx="79" cy="550" r="3.5" style="fill:var(--fig-soft-amber);stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="63" y1="554" x2="60" y2="559" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <line x1="63" y1="546" x2="60" y2="541" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <line x1="68" y1="554" x2="65" y2="559" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <line x1="68" y1="546" x2="65" y2="541" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <line x1="73" y1="554" x2="70" y2="559" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <line x1="73" y1="546" x2="70" y2="541" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <line x1="56" y1="560" x2="82" y2="540" style="fill:none;stroke:var(--fig-red);stroke-width:2"/>
+  <text x="90" y="546" text-anchor="start" class="pphys-8-secondary-metabolite-map-s">휘발성 기피</text>
+  <circle cx="68" cy="578" r="9" style="fill:none;stroke:var(--fig-green);stroke-width:1.5"/>
+  <circle cx="68" cy="578" r="4" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
+  <text x="90" y="583" text-anchor="start" class="pphys-8-secondary-metabolite-map-s">천적 유인</text>
+  <circle cx="298" cy="550" r="6" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.5"/>
+  <line x1="306" y1="550" x2="310" y2="550" style="fill:none;stroke:var(--fig-amber);stroke-width:1.4"/>
+  <line x1="303.7" y1="555.7" x2="306.5" y2="558.5" style="fill:none;stroke:var(--fig-amber);stroke-width:1.4"/>
+  <line x1="298" y1="558" x2="298" y2="562" style="fill:none;stroke:var(--fig-amber);stroke-width:1.4"/>
+  <line x1="292.3" y1="555.7" x2="289.5" y2="558.5" style="fill:none;stroke:var(--fig-amber);stroke-width:1.4"/>
+  <line x1="290" y1="550" x2="286" y2="550" style="fill:none;stroke:var(--fig-amber);stroke-width:1.4"/>
+  <line x1="292.3" y1="544.3" x2="289.5" y2="541.5" style="fill:none;stroke:var(--fig-amber);stroke-width:1.4"/>
+  <line x1="298" y1="542" x2="298" y2="538" style="fill:none;stroke:var(--fig-amber);stroke-width:1.4"/>
+  <line x1="303.7" y1="544.3" x2="306.5" y2="541.5" style="fill:none;stroke:var(--fig-amber);stroke-width:1.4"/>
+  <text x="320" y="555" text-anchor="start" class="pphys-8-secondary-metabolite-map-s">자외선 차단</text>
+  <text x="320" y="583" text-anchor="start" class="pphys-8-secondary-metabolite-map-s">리그닌·탄닌: 소화 저해</text>
+  <ellipse cx="540" cy="550" rx="10" ry="5" style="fill:var(--fig-soft-amber);stroke:var(--fig-ink);stroke-width:1.2"/>
+  <circle cx="551" cy="550" r="3.5" style="fill:var(--fig-soft-amber);stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="535" y1="554" x2="532" y2="559" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <line x1="535" y1="546" x2="532" y2="541" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <line x1="540" y1="554" x2="537" y2="559" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <line x1="540" y1="546" x2="537" y2="541" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <line x1="545" y1="554" x2="542" y2="559" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <line x1="545" y1="546" x2="542" y2="541" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <line x1="528" y1="560" x2="554" y2="540" style="fill:none;stroke:var(--fig-red);stroke-width:2"/>
+  <text x="562" y="555" text-anchor="start" class="pphys-8-secondary-metabolite-map-s">신경계·효소 표적 억지</text>
+  <text x="562" y="583" text-anchor="start" class="pphys-8-secondary-metabolite-map-s">(곤충 기피)</text>
+</svg>

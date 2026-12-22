@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" role="img" aria-labelledby="t-pphys-8-ros-chloroplast d-pphys-8-ros-chloroplast">
+  <title id="t-pphys-8-ros-chloroplast">그림 식물생리학 8-11 엽록체의 활성 산소 생성과 소거(모식도)</title>
+  <desc id="d-pphys-8-ros-chloroplast">위: 틸라코이드 막의 광계 Ⅱ 에서 일중항 산소(¹O₂)가 생기고 카로티노이드·토코페롤이 이를 끈다. 광계 Ⅰ 의 전자가 O₂ 로 넘어가 초과산화 음이온(O₂•⁻)이 되고, SOD 가 이를 H₂O₂ 로, APX 가 아스코르브산을 써서 H₂O 로 바꾼다. 아스코르브산–글루타티온 회로: APX 가 만든 모노디하이드로아스코르브산(MDHA)은 MDHAR 이 NAD(P)H 로 되살리고, 저절로 불균등화해 생긴 디하이드로아스코르브산(DHA)은 DHAR 이 글루타티온(GSH)으로 되살린다. 산화 글루타티온(GSSG)은 GR 이 NADPH 로 되살린다. 왼쪽 아래 퍼옥시솜에서는 글리콜산 산화 효소가 만든 H₂O₂ 를 카탈레이스가 H₂O 와 ½O₂ 로 분해한다. 오른쪽 아래: H₂O₂ 와 Fe²⁺ 의 펜톤 반응이 만드는 하이드록실 라디칼은 없애는 효소가 없다.</desc>
+  <style>.pphys-8-ros-chloroplast-t{font-size:15px;fill:var(--fig-ink)} .pphys-8-ros-chloroplast-s{font-size:14px;fill:var(--fig-muted)} .pphys-8-ros-chloroplast-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .pphys-8-ros-chloroplast-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .pphys-8-ros-chloroplast-m{font-size:14px;fill:var(--fig-ink)}</style>
+  <path d="M 42 12 H 678 A 30 30 0 0 1 708 42 V 362 A 30 30 0 0 1 678 392 H 42 A 30 30 0 0 1 12 362 V 42 A 30 30 0 0 1 42 12 Z" style="fill:var(--fig-paper);stroke:var(--fig-green);stroke-width:2.4"/>
+  <text x="696" y="40" text-anchor="end" class="pphys-8-ros-chloroplast-b" style="fill:var(--fig-green)">엽록체(스트로마)</text>
+  <rect x="40" y="50" width="290" height="26" rx="13" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.5"/>
+  <text x="185" y="40" text-anchor="middle" class="pphys-8-ros-chloroplast-s">틸라코이드 막</text>
+  <ellipse cx="90" cy="63" rx="30" ry="22" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.8"/>
+  <text x="90" y="68" text-anchor="middle" class="pphys-8-ros-chloroplast-b">PS Ⅱ</text>
+  <path d="M 92 88 L 84 104 L 94 104 L 86 122" style="fill:none;stroke:var(--fig-amber);stroke-width:2.4"/>
+  <rect x="63" y="126" width="54" height="28" rx="8" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.4"/>
+  <text x="90" y="145" text-anchor="middle" class="pphys-8-ros-chloroplast-m">¹O₂</text>
+  <text x="90" y="176" text-anchor="middle" class="pphys-8-ros-chloroplast-s">카로티노이드·토코페롤이 끈다</text>
+  <ellipse cx="240" cy="63" rx="30" ry="22" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.8"/>
+  <text x="240" y="68" text-anchor="middle" class="pphys-8-ros-chloroplast-b">PS Ⅰ</text>
+  <line x1="240" y1="86" x2="240" y2="116" style="fill:none;stroke:var(--fig-ink);stroke-width:1.8"/>
+  <polygon points="240,124 244,116 236,116" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="248" y="108" text-anchor="start" class="pphys-8-ros-chloroplast-s">e⁻ + O₂</text>
+  <text x="310" y="108" text-anchor="start" class="pphys-8-ros-chloroplast-s">(메일러 반응)</text>
+  <rect x="209" y="126" width="62" height="28" rx="8" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.4"/>
+  <text x="240" y="145" text-anchor="middle" class="pphys-8-ros-chloroplast-m">O₂•⁻</text>
+  <line x1="240" y1="155" x2="240" y2="189" style="fill:none;stroke:var(--fig-ink);stroke-width:1.8"/>
+  <polygon points="240,197 244,189 236,189" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="232" y="182" text-anchor="end" class="pphys-8-ros-chloroplast-b">SOD</text>
+  <rect x="209" y="198" width="62" height="28" rx="8" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.4"/>
+  <text x="240" y="217" text-anchor="middle" class="pphys-8-ros-chloroplast-m">H₂O₂</text>
+  <rect x="213" y="316" width="54" height="28" rx="8" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.4"/>
+  <text x="240" y="335" text-anchor="middle" class="pphys-8-ros-chloroplast-m">H₂O</text>
+  <line x1="240" y1="227" x2="240" y2="307" style="fill:none;stroke:var(--fig-red);stroke-width:2.4"/>
+  <polygon points="240,315 244,307 236,307" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1"/>
+  <rect x="310" y="316" width="200" height="28" rx="8" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.4"/>
+  <text x="410" y="335" text-anchor="middle" class="pphys-8-ros-chloroplast-m">아스코르브산 (AsA)</text>
+  <rect x="319" y="198" width="62" height="28" rx="8" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.4"/>
+  <text x="350" y="217" text-anchor="middle" class="pphys-8-ros-chloroplast-m">MDHA</text>
+  <rect x="443" y="198" width="54" height="28" rx="8" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.4"/>
+  <text x="470" y="217" text-anchor="middle" class="pphys-8-ros-chloroplast-m">DHA</text>
+  <line x1="384" y1="212" x2="432" y2="212" style="fill:none;stroke:var(--fig-muted);stroke-width:1.6"/>
+  <polygon points="440,212 432,208 432,216" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1"/>
+  <text x="410" y="190" text-anchor="middle" class="pphys-8-ros-chloroplast-s">저절로</text>
+  <line x1="328" y1="315" x2="328" y2="235" style="fill:none;stroke:var(--fig-red);stroke-width:2.4"/>
+  <polygon points="328,227 324,235 332,235" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1"/>
+  <text x="284" y="276" text-anchor="middle" class="pphys-8-ros-chloroplast-b" style="fill:var(--fig-red)">APX</text>
+  <line x1="362" y1="227" x2="362" y2="307" style="fill:none;stroke:var(--fig-blue);stroke-width:2.4"/>
+  <polygon points="362,315 366,307 358,307" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <text x="368" y="259" text-anchor="start" class="pphys-8-ros-chloroplast-b" style="fill:var(--fig-blue)">MDHAR</text>
+  <text x="368" y="279" text-anchor="start" class="pphys-8-ros-chloroplast-s">NAD(P)H</text>
+  <text x="368" y="297" text-anchor="start" class="pphys-8-ros-chloroplast-s">→ NAD(P)⁺</text>
+  <line x1="482" y1="227" x2="482" y2="307" style="fill:none;stroke:var(--fig-teal);stroke-width:2.4"/>
+  <polygon points="482,315 486,307 478,307" style="fill:var(--fig-teal);stroke:var(--fig-teal);stroke-width:1"/>
+  <rect x="549" y="198" width="62" height="28" rx="8" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.4"/>
+  <text x="580" y="217" text-anchor="middle" class="pphys-8-ros-chloroplast-m">GSSG</text>
+  <rect x="543.5" y="316" width="73" height="28" rx="8" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.4"/>
+  <text x="580" y="335" text-anchor="middle" class="pphys-8-ros-chloroplast-m">2 GSH</text>
+  <line x1="564" y1="315" x2="564" y2="235" style="fill:none;stroke:var(--fig-teal);stroke-width:2.4"/>
+  <polygon points="564,227 560,235 568,235" style="fill:var(--fig-teal);stroke:var(--fig-teal);stroke-width:1"/>
+  <text x="523" y="276" text-anchor="middle" class="pphys-8-ros-chloroplast-b" style="fill:var(--fig-teal)">DHAR</text>
+  <line x1="596" y1="227" x2="596" y2="307" style="fill:none;stroke:var(--fig-violet);stroke-width:2.4"/>
+  <polygon points="596,315 600,307 592,307" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1"/>
+  <rect x="631.5" y="198" width="73" height="28" rx="8" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.4"/>
+  <text x="668" y="217" text-anchor="middle" class="pphys-8-ros-chloroplast-m">NADP⁺</text>
+  <rect x="631.5" y="316" width="73" height="28" rx="8" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.4"/>
+  <text x="668" y="335" text-anchor="middle" class="pphys-8-ros-chloroplast-m">NADPH</text>
+  <line x1="668" y1="315" x2="668" y2="235" style="fill:none;stroke:var(--fig-violet);stroke-width:2.4"/>
+  <polygon points="668,227 664,235 672,235" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1"/>
+  <text x="632" y="276" text-anchor="middle" class="pphys-8-ros-chloroplast-b" style="fill:var(--fig-violet)">GR</text>
+  <text x="668" y="364" text-anchor="middle" class="pphys-8-ros-chloroplast-s">광합성</text>
+  <text x="668" y="380" text-anchor="middle" class="pphys-8-ros-chloroplast-s">(마지막 환원력)</text>
+  <text x="470" y="372" text-anchor="middle" class="pphys-8-ros-chloroplast-b">아스코르브산–글루타티온 회로</text>
+  <rect x="14" y="410" width="380" height="140" rx="12" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.5"/>
+  <text x="28" y="434" text-anchor="start" class="pphys-8-ros-chloroplast-b">퍼옥시솜</text>
+  <rect x="39" y="462" width="62" height="28" rx="8" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.4"/>
+  <text x="70" y="481" text-anchor="middle" class="pphys-8-ros-chloroplast-m">글리콜산</text>
+  <line x1="110" y1="476" x2="148" y2="476" style="fill:none;stroke:var(--fig-ink);stroke-width:1.8"/>
+  <polygon points="156,476 148,472 148,480" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <rect x="163" y="462" width="62" height="28" rx="8" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.4"/>
+  <text x="194" y="481" text-anchor="middle" class="pphys-8-ros-chloroplast-m">H₂O₂</text>
+  <line x1="226" y1="476" x2="264" y2="476" style="fill:none;stroke:var(--fig-ink);stroke-width:1.8"/>
+  <polygon points="272,476 264,472 264,480" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <rect x="278" y="462" width="104" height="28" rx="8" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.4"/>
+  <text x="330" y="481" text-anchor="middle" class="pphys-8-ros-chloroplast-m">H₂O + ½O₂</text>
+  <text x="134" y="506" text-anchor="middle" class="pphys-8-ros-chloroplast-s">글리콜산</text>
+  <text x="134" y="524" text-anchor="middle" class="pphys-8-ros-chloroplast-s">산화 효소</text>
+  <text x="250" y="506" text-anchor="middle" class="pphys-8-ros-chloroplast-s">카탈레이스</text>
+  <rect x="410" y="410" width="296" height="140" rx="12" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.5"/>
+  <text x="424" y="434" text-anchor="start" class="pphys-8-ros-chloroplast-b">펜톤 반응</text>
+  <text x="558" y="474" text-anchor="middle" class="pphys-8-ros-chloroplast-b">H₂O₂ + Fe²⁺ → •OH</text>
+  <text x="558" y="502" text-anchor="middle" class="pphys-8-ros-chloroplast-m" style="fill:var(--fig-red)">•OH 를 없애는 효소가 없다</text>
+  <text x="558" y="524" text-anchor="middle" class="pphys-8-ros-chloroplast-s">— 앞 단계(H₂O₂, 금속)를 막는다</text>
+</svg>

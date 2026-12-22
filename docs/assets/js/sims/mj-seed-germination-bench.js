@@ -88,7 +88,7 @@ Sims.register('mj-seed-germination-bench', {
 
     // ── 상호 억제 상평면(정성 그림) ──
     var NH = 3, KK = 1.5;
-    function sA() { return 2.4 + (st.aba ? 1.2 : 0) - 0.06 * st.days; }
+    function sA() { return 2.4 + (st.aba ? 1.2 : 0) - 0.03 * st.days; }
     function sGg() { return 2.4 + (st.ga ? 1.0 : 0); }
     function toggleFps(sa, sg) {
       var h = function (a) { return a - sa / (1 + Math.pow(sg / (1 + Math.pow(a / KK, NH)) / KK, NH)); };
