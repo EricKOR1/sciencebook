@@ -223,10 +223,10 @@ Sims.register('mj-fruit-store-cascade', {
       hist.forEach(function (p, k) { var X = a.sx(p.t), Y = a.sy(Math.min(ymax, p.C)); if (k) ctx.lineTo(X, Y); else ctx.moveTo(X, Y); });
       ctx.stroke(); ctx.setLineDash([]);
       ctx.restore();
-      ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'right';
-      ctx.fillStyle = T.figGreen; ctx.fillText('초록: 덜 성숙한 열매', a.R - 6, a.Tp + 14);
-      ctx.fillStyle = T.figRed; ctx.fillText('빨강: 더 성숙한 열매', a.R - 6, a.Tp + 28);
-      ctx.fillStyle = T.figAmber; ctx.fillText('점선: 공기 C', a.R - 6, a.Tp + 42);
+      ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'right'; ctx.lineJoin = 'round'; ctx.lineWidth = 4; ctx.strokeStyle = T.paper;
+      [['초록: 덜 성숙한 열매', T.figGreen, 14], ['빨강: 더 성숙한 열매', T.figRed, 28], ['점선: 공기 C', T.figAmber, 42]].forEach(function (q) {
+        ctx.strokeText(q[0], a.R - 6, a.Tp + q[2]); ctx.fillStyle = q[1]; ctx.fillText(q[0], a.R - 6, a.Tp + q[2]);
+      });
     }
     api.onResize(draw);
     if (api.onTheme) api.onTheme(draw);
