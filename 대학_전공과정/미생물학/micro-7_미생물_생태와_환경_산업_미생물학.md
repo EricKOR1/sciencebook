@@ -1,6 +1,6 @@
 # 미생물학 7. 미생물 생태와 환경·산업 미생물학 — 전자의 흐름으로 읽는 보이지 않는 경제
 <!-- prev: micro-6, ubio-13, micro-4, micro-3, pphys-2 -->
-<!-- next: micro-8 -->
+<!-- next: immun-1 -->
 
 > [!NOTE]
 > **이 단원의 범위**
