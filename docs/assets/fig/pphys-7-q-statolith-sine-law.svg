@@ -34,7 +34,7 @@
   <text x="142" y="396" text-anchor="end" class="pphys-7-q-statolith-sine-law-b" style="font-style:italic">g</text>
   <line x1="150" y1="322" x2="116.7" y2="361.6" style="fill:none;stroke:var(--fig-red);stroke-width:2.2"/>
   <polygon points="111.6,367.8 119.8,364.2 113.7,359.1" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1"/>
-  <text x="59.6" y="359.8" text-anchor="end" class="pphys-7-q-statolith-sine-law-b" style="fill:var(--fig-red);font-style:italic">g sin θ</text>
+  <text x="103.6" y="373.8" text-anchor="end" class="pphys-7-q-statolith-sine-law-b" style="fill:var(--fig-red);font-style:italic">g sin θ</text>
   <line x1="188.4" y1="354.2" x2="150" y2="400" style="fill:none;stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:3 3"/>
   <line x1="111.6" y1="367.8" x2="150" y2="400" style="fill:none;stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:3 3"/>
   <polyline points="150,356 151.6,356 153.1,355.9 154.7,355.7 156.2,355.4 157.7,355.1 159.3,354.7 160.7,354.3 162.2,353.7 163.7,353.1 165.1,352.5 166.5,351.8 167.8,351 169.1,350.1 170.4,349.2 171.6,348.2 172.8,347.2 173.9,346.2 175,345 176,343.9" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
@@ -82,9 +82,9 @@
   <circle cx="465" cy="186.2" r="5.5" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1.8"/>
   <text x="475" y="204.2" text-anchor="start" class="pphys-7-q-statolith-sine-law-m">(30°, 0.50)</text>
   <circle cx="555" cy="62.4" r="5.5" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1.8"/>
-  <text x="565" y="54.4" text-anchor="middle" class="pphys-7-q-statolith-sine-law-m">(90°, 1.00)</text>
+  <text x="555" y="86.4" text-anchor="middle" class="pphys-7-q-statolith-sine-law-m">(90°, 1.00)</text>
   <circle cx="622.5" cy="134.9" r="5.5" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1.8"/>
-  <text x="632.5" y="152.9" text-anchor="start" class="pphys-7-q-statolith-sine-law-m">(135°, 0.71)</text>
+  <text x="612.5" y="152.9" text-anchor="end" class="pphys-7-q-statolith-sine-law-m">(135°, 0.71)</text>
   <text x="465" y="87.1" text-anchor="middle" class="pphys-7-q-statolith-sine-law-m" style="fill:var(--fig-blue);font-style:italic">sin θ</text>
   <text x="555" y="392" text-anchor="middle" class="pphys-7-q-statolith-sine-law-m">침강 길이 <tspan style="font-style:italic">l</tspan><tspan dy="4" style="font-size:10px">s</tspan><tspan dy="-4"> = </tspan><tspan style="font-style:italic">k</tspan><tspan dy="4" style="font-size:10px">B</tspan><tspan dy="-4" style="font-style:italic">T</tspan> / (Δρ <tspan style="font-style:italic">V g</tspan>) ≈ 0.2 µm</text>
 </svg>
