@@ -5,11 +5,11 @@ Sims.register('mj-fruit-store-cascade', {
   caption: '‘시작’을 누른 뒤 ‘익은 열매 하나 넣기’나 ‘에틸렌 펄스’를 눌러 보자. 먼저 넘어간 열매가 내는 에틸렌이 저장고 공기 C 에 쌓이고, 공기는 다른 열매로 다시 들어가(구획 공유) 그 열매들의 문턱을 넘기면 연쇄적으로 익는다. ' +
     '환기 λ 를 키우거나 열매 수를 줄이면 연쇄가 멈추는지, 1-MCP 를 익기 전·후에 처리했을 때 결과가 어떻게 다른지, 시간이 지나 수용체가 새로 만들어지면(회복) 다시 익기 시작하는지 확인해 보자. ' +
     '오른쪽 위 속도 균형 도시는 가장 덜 성숙한 열매의 생산 곡선(공기에서 들어오는 δC 포함)과 제거 직선 δE 로, 교점이 셋이면 쌍안정, 하나면 한 상태뿐이다. ' +
-    '모형(상대 단위, K = 1): 열매마다 발달 정도가 달라 V 에 0.85 ~ 1.15 배를 곱했다. 열매 하나의 부피는 공기의 φ = 0.02 배, 1-MCP 는 V 를 0.6 배로 낮추고 그 효과가 시간 상수 15 로 사라진다고 두었다. ' +
+    '모형(상대 단위, K = 1): 열매마다 발달 정도가 달라 V 에 0.9 ~ 1.1 배를 곱했다. 열매 하나의 부피는 공기의 φ = 0.01 배, 1-MCP 는 V 를 0.6 배로 낮추고 그 효과가 시간 상수 15 로 사라진다고 두었다. ' +
     '온도는 효소 반응인 생산(s, V)과 성숙 진행에만 Q10 = 2 로 곱했고, 확산 손실 δ 와 환기 λ 는 물리 과정이라 그대로 두었다. 열매 색은 하류의 성숙 진행(세포벽 분해·색소 합성)을 나타내며 되돌아가지 않는다.',
   init: function (api) {
-    var NMAX = 12, PHI = 0.02, TAU_R = 15, TMAX = 100;
-    var DEF = { V: 0.9, s: 0.02, d: 0.4, lam: 0.3, n: 6, ps: 0.8, pl: 2, T: 20 };
+    var NMAX = 12, PHI = 0.01, TAU_R = 15, TMAX = 100;
+    var DEF = { V: 1.0, s: 0.02, d: 0.4, lam: 0.2, n: 6, ps: 0.8, pl: 2, T: 20 };
     var st = { V: DEF.V, s: DEF.s, d: DEF.d, lam: DEF.lam, n: DEF.n, ps: DEF.ps, pl: DEF.pl, T: DEF.T };
     var E = [], R = [], C = 0, t = 0, tm = null, pulseEnd = -1, hist = [];
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.75 : 0.66; }, label: '저장고의 열매와 공기, 속도 균형 도시, 에틸렌 시간 경과' });
@@ -20,7 +20,7 @@ Sims.register('mj-fruit-store-cascade', {
     var rF = api.readout('가장 덜 성숙한 열매의 교점 ');
 
     var g1 = api.group();
-    var sV = api.slider({ parent: g1, id: 'mj-fruit-store-cascade-v', label: '발달 단계 V (덜 익음 → 성숙 허가)', min: 0.5, max: 2.5, step: 0.05, value: st.V, format: function (v) { return v.toFixed(2); }, onInput: function (v) { st.V = v; redraw(); } });
+    var sV = api.slider({ parent: g1, id: 'mj-fruit-store-cascade-v', label: '발달 단계 V', min: 0.5, max: 2.5, step: 0.05, value: st.V, format: function (v) { return v.toFixed(2); }, onInput: function (v) { st.V = v; redraw(); } });
     var sS = api.slider({ parent: g1, id: 'mj-fruit-store-cascade-s', label: '체계 1 기본 생산 s', min: 0, max: 0.06, step: 0.005, value: st.s, format: function (v) { return v.toFixed(3); }, onInput: function (v) { st.s = v; redraw(); } });
     var sD = api.slider({ parent: g1, id: 'mj-fruit-store-cascade-d', label: '확산 손실 δ (열매 크기 · 껍질)', min: 0.2, max: 0.6, step: 0.01, value: st.d, format: function (v) { return v.toFixed(2); }, onInput: function (v) { st.d = v; redraw(); } });
     var g2 = api.group();
@@ -44,7 +44,7 @@ Sims.register('mj-fruit-store-cascade', {
     function mark(lab) { marks.push([t, lab]); }
     function setPlay(p) { bPlay.textContent = p ? '멈춤' : '시작'; }
     function fs(v, n) { var s = v.toFixed(n); if (+s === 0) s = (0).toFixed(n); return v < 0 && +s !== 0 ? s.replace('-', '−') : s; }
-    function fac(i, n) { return n > 1 ? 0.85 + 0.3 * i / (n - 1) : 1; }
+    function fac(i, n) { return n > 1 ? 0.9 + 0.2 * i / (n - 1) : 1; }
     function q10() { return Math.pow(2, (st.T - 20) / 10); }
     function mcp(tt) { return tm === null || tt < tm ? 0 : Math.exp(-(tt - tm) / TAU_R); }
     function Vi(i, tt) { return st.V * fac(i, st.n) * q10() * (1 - 0.4 * mcp(tt)); }
@@ -205,10 +205,10 @@ Sims.register('mj-fruit-store-cascade', {
       }
       ctx.save(); ctx.beginPath(); ctx.rect(a.L, a.Tp, a.R - a.L, a.B - a.Tp); ctx.clip();
       // 펄스·1-MCP 표시
-      marks.forEach(function (m) {
+      marks.forEach(function (m, mi) {
         ctx.strokeStyle = T.figMuted; ctx.setLineDash([2, 3]); ctx.lineWidth = 1;
         ctx.beginPath(); ctx.moveTo(a.sx(m[0]), a.Tp); ctx.lineTo(a.sx(m[0]), a.B); ctx.stroke(); ctx.setLineDash([]);
-        ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left'; ctx.fillText(m[1], a.sx(m[0]) + 3, a.Tp + 12);
+        ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left'; ctx.fillText(m[1], a.sx(m[0]) + 3, a.Tp + 12 + 13 * (mi % 4));
       });
       var n = hist[hist.length - 1].E.length;
       for (var i = 0; i < n; i++) {

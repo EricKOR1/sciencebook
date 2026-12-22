@@ -33,6 +33,7 @@ Sims.register('mj-seed-germination-bench', {
       format: function (v) { return v.toFixed(0); }, onInput: function (v) { st.days = v; changed(); } });
     var sT = api.slider({ parent: g3, id: 'mj-seed-germination-bench-t', label: '시간 t (h)', min: 0, max: TMAX, step: 1, value: 0,
       format: function (v) { return v.toFixed(0); }, onInput: function (v) { jumpTo(v); } });
+    var tOut = sT.input.parentNode.querySelector('output');
     var g4 = api.group();
     var bAba = api.button('앱시스산 처리', function (b) { st.aba = !st.aba; b.setAttribute('aria-pressed', st.aba ? 'true' : 'false'); changed(); }, { parent: g4, toggle: true });
     var bGa = api.button('지베렐린 처리', function (b) { st.ga = !st.ga; b.setAttribute('aria-pressed', st.ga ? 'true' : 'false'); changed(); }, { parent: g4, toggle: true });
@@ -73,14 +74,14 @@ Sims.register('mj-seed-germination-bench', {
       var n = Math.max(1, Math.round(st.t));
       for (var k = 0; k <= n; k++) { var tt = st.t * k / n; hist.push([tt, G(tt)]); }
     }
-    function jumpTo(t) { st.t = Math.max(0, Math.min(TMAX, t)); if (Math.abs(sT.value - st.t) > 0.5) sT.input.value = st.t; rebuildHist(); update(); }
+    function jumpTo(t) { st.t = Math.max(0, Math.min(TMAX, t)); sT.input.value = st.t; tOut.textContent = Math.round(st.t); rebuildHist(); update(); }
     function changed() { rebuildHist(); update(); }
 
     var L = api.loop(function (dt) {
       if (!(dt > 0)) return;
       st.t = Math.min(TMAX, st.t + dt * 20);   // 1 초에 20 h
       hist.push([st.t, G(st.t)]);
-      sT.input.value = Math.round(st.t);
+      sT.input.value = Math.round(st.t); tOut.textContent = Math.round(st.t);
       if (st.t >= TMAX) { L.pause(); setPlay(false); }
       update();
     });
@@ -190,14 +191,15 @@ Sims.register('mj-seed-germination-bench', {
       ctx.stroke();
       // 바깥 Ψ
       ctx.strokeStyle = T.figAmber; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(a.sx(st.psi), a.B); ctx.lineTo(a.sx(st.psi), a.B - 12); ctx.stroke();
-      ctx.fillStyle = T.figAmber; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'center'; ctx.fillText('바깥 Ψ', a.sx(st.psi), a.B - 16);
+      ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'center'; ctx.lineJoin = 'round'; ctx.lineWidth = 4; ctx.strokeStyle = T.paper; ctx.strokeText('바깥 Ψ', a.sx(st.psi), a.B - 16); ctx.fillStyle = T.figAmber; ctx.fillText('바깥 Ψ', a.sx(st.psi), a.B - 16);
       // 문턱선
       if (thr > x0) {
         var tx = a.sx(Math.min(thr, x1));
         ctx.setLineDash([6, 4]); ctx.strokeStyle = T.figRed; ctx.lineWidth = 2;
         ctx.beginPath(); ctx.moveTo(tx, a.Tp); ctx.lineTo(tx, a.B); ctx.stroke(); ctx.setLineDash([]);
         ctx.fillStyle = T.figRed; ctx.textAlign = tx > (a.L + a.R) / 2 ? 'right' : 'left'; ctx.font = '11px ' + T.fontBody;
-        ctx.fillText('문턱선 Ψ − θH/t →', tx + (ctx.textAlign === 'left' ? 4 : -4), a.Tp + 12);
+        var lx = tx + (ctx.textAlign === 'left' ? 4 : -4); ctx.lineJoin = 'round'; ctx.lineWidth = 4; ctx.strokeStyle = T.paper; ctx.strokeText('문턱선 Ψ − θH/t →', lx, a.Tp + 12);
+        ctx.fillText('문턱선 Ψ − θH/t →', lx, a.Tp + 12);
       } else {
         ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left';
         ctx.fillText(st.t > 0 ? '문턱선은 아직 왼쪽 밖' : '문턱선은 시간이 지나야 나타난다', a.L + 6, a.Tp + 12);
