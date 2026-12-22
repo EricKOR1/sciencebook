@@ -186,3 +186,5 @@
 - VR 끝: micro-3(시간–사멸 그림 설명·본문 문장 맞춤, 열 사멸 시뮬 읽기 칸 버그·D₁₂₁ 표기). 시작: W immun-7
 - V 끝: micro-7(그림 17·시뮬 mj-rarefaction-bench, mj-activated-sludge-srt; 어긋남 0). 시작: VR micro-7
 - W 끝: immun-4(1491줄). 시작: R immun-4
+- VR 끝: micro-7(질소 사다리의 아나목스 화살표, 위노그라드스키 층 이름, 예제 7 가리킴 고침). W 끝: immun-2(1451줄). 시작: R immun-2, W immun-8
+- W 끝: immun-5(1319줄). 집필 중 응답 하나가 안전 분류기에 막혔다고 보고 — 막힌 범위를 확인하는 중이라 R 은 보류

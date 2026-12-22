@@ -2,9 +2,9 @@
    기울기 없는 무리로 ⟨r²⟩ 를 재어 D = v²τ/[3(1 − α)] 와, 기울기 있는 무리로 ⟨x⟩ 를 재어 표류 속도(근사 vβ/3)와 비교한다. 「적응 있음」은 최근 τm 초 동안의 ln C 변화에만 반응한다. */
 Sims.register('mj-run-tumble-chemotaxis', {
   title: '달리기–구르기 주화성 — 확산과 표류',
-  caption: '세균 하나하나가 3차원에서 속력 v 로 달리다가 비율 λ 로 구르고, 구르기 뒤에는 이전 방향과 이루는 각의 코사인이 α 인 새 방향(방위각은 무작위)으로 다시 달린다. 왼쪽은 오른쪽으로 진해지는 유인 물질(배경 음영) 위의 궤적을 위에서 본 것(x–y 투영, 100 마리)이다. 오른쪽 위 그래프는 기울기 없는 별도의 500 마리로 잰 평균 제곱 변위와 이론선 6Dt(D = v²τ/[3(1 − α)]), 가운데 그래프는 기울기 속 1000 마리의 평균 x 와 이론 기울기이다. 「대칭」은 λ = λ0(1 − β cosθ)(θ 는 기울기와 진행 방향 사이 각), 「올라갈 때만」은 cosθ > 0 일 때만 줄이고, 두 방식은 방향만 보고 반응하므로 기울기 모양과 배경 농도에 상관없다. 이 두 방식의 이론값은 정상 분포 p(θ) ∝ 1/λ(θ) 로 계산한 정확한 값이고, 대칭 방식에서 근사 vβ/3 와 거의 같다. 「적응 있음」은 기억 m 이 ln C 를 시간 상수 τm 으로 따라가고 λ = λ0[1 − G(ln C − m)] 로 반응한다(G 는 배경 1 배·지수 기울기에서 정상 상태 감도가 β 가 되도록 맞춤). 지수 기울기에서는 배경 농도와 상관없이 같은 상대 기울기를 느끼지만, 선형 기울기에서는 배경이 높을수록 상대 기울기가 줄어 표류가 느려진다. 「기록」을 누르면 지금의 α 와 잰 D·표류 속도가 아래 그래프에 점으로 남는다 — α 를 바꾸어 가며 기록해 보자. 단순화: 구르기에 걸리는 시간은 0 으로 두었고, 길이 척도 ℓ = 500 µm, 계산 시간 간격 0.02 s, 화면은 실제의 5 배 빠르기이다.',
+  caption: '세균 하나하나가 3차원에서 속력 v 로 달리다가 비율 λ 로 구르고, 구르기 뒤에는 이전 방향과 이루는 각의 코사인이 α 인 새 방향(방위각은 무작위)으로 다시 달린다. 왼쪽은 오른쪽으로 진해지는 유인 물질(배경 음영) 위의 궤적을 위에서 본 것(x–y 투영, 100 마리)이다. 오른쪽 위 그래프는 기울기 없는 별도의 800 마리로 잰 평균 제곱 변위와 이론선 6Dt(D = v²τ/[3(1 − α)]), 가운데 그래프는 기울기 속 3000 마리의 평균 x 와 이론 기울기이다. 확산 계수는 ⟨r²⟩ 의 뒤쪽 절반 기울기 ÷ 6, 표류 속도는 원점을 지나는 직선 맞춤으로 잰다(방향만 보는 두 방식은 출발 방향을 처음부터 정상 분포에서 뽑는다). 「대칭」은 λ = λ0(1 − β cosθ)(θ 는 기울기와 진행 방향 사이 각), 「올라갈 때만」은 cosθ > 0 일 때만 줄이고, 두 방식은 방향만 보고 반응하므로 기울기 모양과 배경 농도에 상관없다. 이 두 방식의 이론값은 정상 분포 p(θ) ∝ 1/λ(θ) 로 계산한 정확한 값이고, 대칭 방식에서 근사 vβ/3 와 거의 같다. 「적응 있음」은 기억 m 이 ln C 를 시간 상수 τm 으로 따라가고 λ = λ0[1 − G(ln C − m)] 로 반응한다(G 는 배경 1 배·지수 기울기에서 정상 상태 감도가 β 가 되도록 맞춤). 지수 기울기에서는 배경 농도와 상관없이 같은 상대 기울기를 느끼지만, 선형 기울기에서는 배경이 높을수록 상대 기울기가 줄어 표류가 느려진다. 「기록」을 누르면 지금의 α 와 잰 D·표류 속도가 아래 그래프에 점으로 남는다 — α 를 바꾸어 가며 기록해 보자. 단순화: 구르기에 걸리는 시간은 0 으로 두었고, 길이 척도 ℓ = 500 µm, 계산 시간 간격 0.02 s, 화면은 실제의 5 배 빠르기이다.',
   init: function (api) {
-    var NG = 1000, NF = 500, NSHOW = 100, DT = 0.02, TMAX = 60, SPEED = 5, ELL = 500, TRAIL = 120;
+    var NG = 3000, NF = 800, NSHOW = 100, DT = 0.02, TMAX = 60, SPEED = 5, ELL = 500, TRAIL = 120;
     var st = { v: 25, tau: 1.0, alpha: 0.6, beta: 0.2, mode: 'sym', shape: 'exp', bg: 1, taum: 2 };
     var G, F, t, rec = [], hist, trails, rng;
 
@@ -25,9 +25,15 @@ Sims.register('mj-run-tumble-chemotaxis', {
       if (st.shape === 'exp') return Math.log(st.bg) + x / ELL;
       return Math.log(Math.max(0.01, st.bg + x / ELL));
     }
+    function dirLam(c) { return st.mode === 'sym' ? 1 - st.beta * c : 1 - st.beta * Math.max(0, c); }
     function make(n, withMem) {
       var o = { n: n, x: new Float64Array(3 * n), u: new Float64Array(3 * n), m: withMem ? new Float64Array(n) : null };
-      for (var i = 0; i < n; i++) { randDir(o.u, i); if (withMem) o.m[i] = lnC(0); }
+      for (var i = 0; i < n; i++) {
+        randDir(o.u, i);
+        // 방향만 보는 방식은 처음부터 정상 분포 p(θ) ∝ 1/λ(θ) 에서 뽑아 출발 직후의 치우침을 없앤다(거절 표집)
+        if (withMem && st.mode !== 'adapt') { while (rng() * (1 / (1 - st.beta)) > 1 / dirLam(o.u[3 * i])) randDir(o.u, i); }
+        if (withMem) o.m[i] = lnC(0);
+      }
       return o;
     }
     function reset() {
@@ -84,12 +90,13 @@ Sims.register('mj-run-tumble-chemotaxis', {
       if (st.mode === 'adapt') return NaN;
       var n = 400, num = 0, den = 0;
       for (var j = 0; j < n; j++) {
-        var c = -1 + (j + 0.5) * 2 / n, lam = st.mode === 'sym' ? 1 - st.beta * c : 1 - st.beta * Math.max(0, c);
+        var c = -1 + (j + 0.5) * 2 / n, lam = dirLam(c);
         num += c / lam; den += 1 / lam;
       }
       return st.v * num / den;
     }
-    function meas() { return { D: slope(hist.t, hist.msd) / 6, vd: slope(hist.t, hist.mx) }; }
+    function slope0(xs, ys) { var a = 0, b = 0; for (var i = 0; i < xs.length; i++) { a += xs[i] * ys[i]; b += xs[i] * xs[i]; } return xs.length > 5 ? a / b : NaN; }
+    function meas() { return { D: slope(hist.t, hist.msd) / 6, vd: slope0(hist.t, hist.mx) }; }
 
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 2.05 : 0.66; }, label: '유인 물질 기울기 위의 세균 궤적, 평균 제곱 변위, 평균 위치, 기록 그래프' });
     var ctx = cv.ctx;
@@ -176,7 +183,7 @@ Sims.register('mj-run-tumble-chemotaxis', {
       var A = frame(T, L.g1, [0, TMAX], [0, m1], [0, 20, 40, 60], ticks(m1), '', '⟨r²⟩ (µm²)');
       line(A, [0, TMAX], [0, 6 * Dt * TMAX], T.figMuted, 1.6, [6, 4]);
       line(A, hist.t, hist.msd, T.figBlue, 2.2);
-      legend(L.g1, [['— 기울기 없음(500 마리)', T.figBlue], ['- - 6Dt, D = v²τ/[3(1 − α)] = ' + Dt.toFixed(0) + ' µm²/s', T.figMuted]]);
+      legend(L.g1, [['— 기울기 없음(800 마리)', T.figBlue], ['- - 6Dt, D = v²τ/[3(1 − α)] = ' + Dt.toFixed(0) + ' µm²/s', T.figMuted]]);
       // ── ② ⟨x⟩ ──
       var vth = st.mode === 'adapt' ? st.v * st.beta / 3 : vdExact();
       var yM = Math.max(vth * TMAX * 1.6, 20), yMin = -yM * 0.25;
@@ -186,7 +193,7 @@ Sims.register('mj-run-tumble-chemotaxis', {
       line(B, [0, TMAX], [0, vth * TMAX], T.figMuted, 1.6, [6, 4]);
       var my = hist.mx.map(function (v) { return Math.max(yMin, Math.min(yM, v)); });
       line(B, hist.t, my, T.figRed, 2.2);
-      legend(L.g2, [['— 기울기 속(1000 마리)', T.figRed], ['- - ' + (st.mode === 'adapt' ? '참고 vβ/3 = ' : '이론 v⟨cosθ⟩ = ') + vth.toFixed(2) + ' µm/s' + (st.mode === 'sym' ? ' (근사 vβ/3 = ' + (st.v * st.beta / 3).toFixed(2) + ')' : ''), T.figMuted]]);
+      legend(L.g2, [['— 기울기 속(3000 마리)', T.figRed], ['- - ' + (st.mode === 'adapt' ? '참고 vβ/3 = ' : '이론 v⟨cosθ⟩ = ') + vth.toFixed(2) + ' µm/s' + (st.mode === 'sym' ? ' (근사 vβ/3 = ' + (st.v * st.beta / 3).toFixed(2) + ')' : ''), T.figMuted]]);
       // ── ③ 기록 ──
       var dmax = 0; rec.forEach(function (p) { dmax = Math.max(dmax, p.D); });
       dmax = Math.max(dmax, st.v * st.v * st.tau / (3 * 0.2)) * 1.08;
