@@ -30,7 +30,7 @@ Sims.register('mj-fermentation-balance-bench', {
     var CAND = ['H₂', 'CO₂', '에탄올', '포름산'];
     var st = { sub: 'glc', w: [40, 25, 20, 0, 5], h: 0.2, p: 1e4, mode: 'free', task: 'A', cand: 'H₂', amt: 0 };
 
-    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.45 : 0.56; }, label: '발효 생성물 막대, 탄소·전자 회수율, NADH 장부' });
+    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.6 : 0.56; }, label: '발효 생성물 막대, 탄소·전자 회수율, NADH 장부' });
     var ctx = cv.ctx;
     var rR = api.readout('');
     var rN = api.readout('');
@@ -70,9 +70,9 @@ Sims.register('mj-fermentation-balance-bench', {
       var narrow = w < 560;
       var P1, P2, P3;
       if (narrow) {
-        P1 = { x: 12, y: 24, w: w - 24, h: h * 0.40 - 30 };
-        P2 = { x: 12, y: h * 0.40 + 14, w: w - 24, h: h * 0.22 };
-        P3 = { x: 12, y: h * 0.64 + 22, w: w - 24, h: h * 0.36 - 30 };
+        P1 = { x: 12, y: 24, w: w - 24, h: h * 0.42 - 40 };
+        P2 = { x: 12, y: h * 0.42 + 34, w: w - 24, h: h * 0.18 };
+        P3 = { x: 12, y: h * 0.66 + 20, w: w - 24, h: h * 0.34 - 30 };
       } else {
         P1 = { x: 14, y: 26, w: w * 0.46 - 20, h: h - 44 };
         P2 = { x: w * 0.47 + 6, y: 26, w: w * 0.53 - 20, h: (h - 44) * 0.42 };
