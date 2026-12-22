@@ -154,3 +154,4 @@
 - V 끝: pphys-5(그림 23·시뮬 mj-canalization-grid, mj-auxin-polar-relay; 어긋남 0). 시작: VR pphys-5
 - V 끝: pphys-4(그림 17·시뮬 mj-starch-night-budget, mj-sink-competition-bench; 어긋남 0). 시작: VR pphys-4
 - VR 끝: pphys-3(C₄ A–Cᵢ 곡선 식 교체, 예제 앞 그림·caption 의 답 수치 제거, 파쿼 시뮬 Cᵢ<Γ* 구간 수정). 시작: W micro-4
+- VR 끝: pphys-1(메니스커스 이름표, 회플러 시뮬 화면 넘침, 록하트 시뮬 음의 팽압 수정). 시작: W micro-7
