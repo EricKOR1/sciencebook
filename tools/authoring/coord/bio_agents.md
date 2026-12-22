@@ -181,3 +181,4 @@
 - 면역학 경계·안전 범위를 bio_common 에 기록(immun prev 의 ubio-12 → ubio-11). 시작: W immun-1·2·3·4·5
 - V 끝: micro-1(그림 18·시뮬 mj-dilution-plating-bench, mj-mpn-likelihood; 어긋남 0). 시작: VR micro-1
 - V 끝: micro-3(그림 19·시뮬 mj-chemostat-bench, mj-thermal-death-designer; 어긋남 0). 시작: VR micro-3
+- R 끝: micro-5(1500줄; 연계표 소절 오류, 인명 표기, 모형 가정 명시, 문제 17 을 비병원성 모델로 한정). 시작: V micro-5 (micro R 7개 모두 끝)
