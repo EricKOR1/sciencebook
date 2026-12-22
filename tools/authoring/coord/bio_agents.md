@@ -160,3 +160,5 @@
 - W 끝: micro-1(1480줄). 시작: R micro-1
 - VR 끝: pphys-5(극성 수송 시뮬의 AUX1 배치를 활동 A 와 맞춤, ga-signaling 이름표, 표기 '아이오딘'). 시작: W micro-8
 - W 끝: micro-3(1491줄). 시작: R micro-3
+- W micro-8: 안전 분류기에 막힘 → 다시 시도하지 않고 micro-8 취소(미생물학 7단원). LESSONS·MAJOR_GUIDE·bio_scope 에서 행 삭제, micro-7 next → immun-1, immun-1·7·8·ecol-5·evol-8 의 prev 에서 micro-8 제거. micro-1 원고의 '미생물학 8' 두 곳 수정. R 끝: micro-1(예제 12 조건 모순 수정, 문제 5·11 본문에 자료 보충). 시작: V micro-1
+- V 끝: pphys-6(그림 19·시뮬 mj-seed-germination-bench, mj-fruit-store-cascade; 어긋남 0). 시작: VR pphys-6
