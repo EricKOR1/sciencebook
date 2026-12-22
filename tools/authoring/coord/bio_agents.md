@@ -185,3 +185,4 @@
 - VR 끝: micro-1(계통수 안내 그림이 예제 5 답을 미리 보이던 것 고침, 그람 칸 결과 색, 시뮬 슬라이더 이름). 시작: W immun-6
 - VR 끝: micro-3(시간–사멸 그림 설명·본문 문장 맞춤, 열 사멸 시뮬 읽기 칸 버그·D₁₂₁ 표기). 시작: W immun-7
 - V 끝: micro-7(그림 17·시뮬 mj-rarefaction-bench, mj-activated-sludge-srt; 어긋남 0). 시작: VR micro-7
+- W 끝: immun-4(1491줄). 시작: R immun-4

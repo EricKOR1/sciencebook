@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" role="img" aria-labelledby="t-micro-7-nitrogen-redox-ladder d-micro-7-nitrogen-redox-ladder">
   <title id="t-micro-7-nitrogen-redox-ladder">그림 미생물학 7-6 질소 순환의 산화수 사다리(모식도)</title>
-  <desc id="d-micro-7-nitrogen-redox-ladder">세로축은 질소의 산화수(−3 ~ +5)이다. 파랑은 질산화(암모니아 산화 NH₄⁺ → NH₂OH → NO₂⁻, 아질산 산화 NO₂⁻ → NO₃⁻, 굵은 점선은 완전 질산화), 빨강은 탈질(NO₃⁻ → NO₂⁻ → NO → N₂O → N₂), 초록은 아나목스(NH₄⁺ 와 NO₂⁻ 가 하이드라진을 거쳐 N₂), 회색은 질소 고정, 보라 점선은 DNRA(NO₃⁻ → NH₄⁺)이다.</desc>
+  <desc id="d-micro-7-nitrogen-redox-ladder">세로축은 질소의 산화수(−3 ~ +5)이다. 파랑은 질산화(암모니아 산화 NH₄⁺ → NH₂OH → NO₂⁻, 아질산 산화 NO₂⁻ → NO₃⁻, 굵은 점선은 완전 질산화), 빨강은 탈질(NO₃⁻ → NO₂⁻ → NO → N₂O → N₂), 초록은 아나목스(NH₄⁺ 와 NO₂⁻ 가 함께 하이드라진 N₂H₄ 를 만들고 그것이 N₂ 로 산화됨), 회색은 질소 고정, 보라 점선은 DNRA(NO₃⁻ → NH₄⁺)이다.</desc>
   <style>.micro-7-nitrogen-redox-ladder-t{font-size:15px;fill:var(--fig-ink)} .micro-7-nitrogen-redox-ladder-s{font-size:14px;fill:var(--fig-muted)} .micro-7-nitrogen-redox-ladder-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .micro-7-nitrogen-redox-ladder-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .micro-7-nitrogen-redox-ladder-m{font-size:14px;fill:var(--fig-ink)}</style>
   <line x1="36" y1="510" x2="712" y2="510" style="fill:none;stroke:var(--fig-line);stroke-width:0.7;stroke-dasharray:2 5"/>
   <text x="28" y="515" text-anchor="end" class="micro-7-nitrogen-redox-ladder-s">−3</text>
@@ -50,8 +50,8 @@
   <polygon points="376,460 367.1,461.2 371.7,467.8" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
   <line x1="462" y1="448" x2="512.2" y2="355" style="fill:none;stroke:var(--fig-green);stroke-width:2.6"/>
   <polygon points="516,348 508.7,353.1 515.7,356.9" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
-  <line x1="312" y1="186" x2="509.6" y2="331.3" style="fill:none;stroke:var(--fig-green);stroke-width:2.6"/>
-  <polygon points="516,336 511.9,328 507.2,334.5" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
+  <line x1="312" y1="186" x2="401.2" y2="427.5" style="fill:none;stroke:var(--fig-green);stroke-width:2.6"/>
+  <polygon points="404,435 405,426.1 397.5,428.9" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
   <path d="M560,359 L560,520 L320,520" style="fill:none;stroke:var(--fig-muted);stroke-width:2.4"/>
   <polygon points="313,520 323,515 323,525" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1"/>
   <rect x="228" y="493" width="84" height="34" rx="8" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.5"/>
@@ -70,7 +70,8 @@
   <text x="560" y="236" text-anchor="middle" class="micro-7-nitrogen-redox-ladder-b">NO</text>
   <rect x="626" y="269" width="84" height="34" rx="8" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.5"/>
   <text x="668" y="292" text-anchor="middle" class="micro-7-nitrogen-redox-ladder-b">N₂O</text>
-  <text x="420" y="488" text-anchor="middle" class="micro-7-nitrogen-redox-ladder-s">아나목스 중간체</text>
+  <text x="420" y="488" text-anchor="middle" class="micro-7-nitrogen-redox-ladder-s">하이드라진</text>
+  <text x="420" y="504" text-anchor="middle" class="micro-7-nitrogen-redox-ladder-s">(아나목스 중간체)</text>
   <text x="248" y="282" text-anchor="end" class="micro-7-nitrogen-redox-ladder-s" style="fill:var(--fig-blue)">암모니아</text>
   <text x="248" y="300" text-anchor="end" class="micro-7-nitrogen-redox-ladder-s" style="fill:var(--fig-blue)">산화·호기</text>
   <text x="248" y="114" text-anchor="end" class="micro-7-nitrogen-redox-ladder-s" style="fill:var(--fig-blue)">아질산</text>
@@ -79,7 +80,7 @@
   <text x="420" y="186" text-anchor="middle" class="micro-7-nitrogen-redox-ladder-s" style="fill:var(--fig-red)">탈질·무산소</text>
   <text x="650" y="384" text-anchor="middle" class="micro-7-nitrogen-redox-ladder-s" style="fill:var(--fig-red)">N₂O 에서 멈추면</text>
   <text x="650" y="402" text-anchor="middle" class="micro-7-nitrogen-redox-ladder-s" style="fill:var(--fig-red)">온실 기체</text>
-  <text x="380" y="372.8" text-anchor="middle" class="micro-7-nitrogen-redox-ladder-s" style="fill:var(--fig-green)">아나목스·무산소</text>
+  <text x="470" y="353.2" text-anchor="end" class="micro-7-nitrogen-redox-ladder-s" style="fill:var(--fig-green)">아나목스·무산소</text>
   <text x="570" y="454" text-anchor="start" class="micro-7-nitrogen-redox-ladder-s" style="fill:var(--fig-muted)">질소 고정</text>
   <text x="570" y="472" text-anchor="start" class="micro-7-nitrogen-redox-ladder-s" style="fill:var(--fig-muted)">(산소를 피함)</text>
 </svg>

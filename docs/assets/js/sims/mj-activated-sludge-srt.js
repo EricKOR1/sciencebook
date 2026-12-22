@@ -87,7 +87,7 @@ Sims.register('mj-activated-sludge-srt', {
       rS.set(fmt(s.S) + ' mg/L'); rN.set(fmt(s.N) + ' mg N/L'); rX.set(fmt(s.X) + ' mg/L'); rP.set(fmt(s.px) + ' kg/d');
     }
     function drawBars(T, p, s) {
-      var x0 = p[0] + 118, y0 = p[1] + 30, w = p[2] - 190, h = p[3] - 46;
+      var x0 = p[0] + 118, y0 = p[1] + 30, w = p[2] - 206, h = p[3] - 46;
       title(T, p[0] + 10, p[1] + 16, '정상 상태(유량 Q 10 000 m³/d)');
       var rows = [['유출 BOD S', s.S, st.s0, 'mg/L', T.figBlue], ['유출 암모늄 N', s.N, N0, 'mg N/L', T.figViolet],
         ['세포 X', s.X, 10000, 'mg/L', T.figTeal], ['잉여 슬러지 Px', s.px, 3000, 'kg/d', T.figAmber], ['산소', s.o2, 6000, 'kg O₂/d', T.figRed]];
@@ -101,7 +101,7 @@ Sims.register('mj-activated-sludge-srt', {
         ctx.fillText(fmt(r[1]) + ' ' + r[3], x0 + w + 6, yc + 4);
         ctx.fillStyle = T.figMuted; ctx.fillText('눈금 끝 ' + (r[2] >= 1000 ? r[2].toLocaleString('ko-KR') : r[2]), x0, yc + 20 > y0 + rh * (i + 1) ? yc + 19 : yc + 20);
       });
-      if (s.X === 0) { ctx.fillStyle = T.figRed; ctx.font = '600 12px ' + T.fontBody; ctx.textAlign = 'left'; ctx.fillText('종속 영양균 세척!', x0, p[1] + 16 + 0); }
+      if (s.X === 0) { ctx.fillStyle = T.figRed; ctx.font = '600 12px ' + T.fontBody; ctx.textAlign = 'right'; ctx.fillText('종속 영양균 세척!', p[0] + p[2] - 8, p[1] + 16); }
     }
     function drawCurves(T, p, s) {
       var x0 = p[0] + 46, y0 = p[1] + 28, w = p[2] - 62, h = p[3] - 62, a = 0.5, b = 30, ya = 0.1, yb = 1000;

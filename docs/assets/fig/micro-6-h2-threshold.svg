@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 450" role="img" aria-labelledby="t-micro-6-h2-threshold d-micro-6-h2-threshold">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" role="img" aria-labelledby="t-micro-6-h2-threshold d-micro-6-h2-threshold">
   <title id="t-micro-6-h2-threshold">그림 미생물학 6-6 수소 분압에 따른 자유 에너지와 공영양의 창</title>
   <desc id="d-micro-6-h2-threshold">가로축은 수소 분압의 상용로그(atm), 세로축은 반응 한 번의 자유 에너지이다. 메테인 생성(4H₂ + CO₂ → CH₄ + 2H₂O, 25 °C, 메테인 0.6 atm, CO₂ 0.4 atm)의 ΔG = −131 + 2.479 ln(1.5/p⁴) 는 수소가 많을수록 더 음수가 된다. −20 kJ/mol 선과 만나는 수소 문턱은 약 1.5 Pa 이다. 수소를 내놓는 발효의 직선(모식)은 수소가 낮을수록 더 음수가 되며, 두 반응이 모두 −20 아래인 좁은 구간이 공영양의 창이다.</desc>
   <style>.micro-6-h2-threshold-t{font-size:15px;fill:var(--fig-ink)} .micro-6-h2-threshold-s{font-size:14px;fill:var(--fig-muted)} .micro-6-h2-threshold-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .micro-6-h2-threshold-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .micro-6-h2-threshold-m{font-size:14px;fill:var(--fig-ink)}</style>
@@ -69,12 +69,11 @@
   <line x1="419.5" y1="53" x2="419.5" y2="58" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
   <text x="419.5" y="49" text-anchor="middle" class="micro-6-h2-threshold-s">100</text>
   <line x1="499.5" y1="53" x2="499.5" y2="58" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="499.5" y="49" text-anchor="middle" class="micro-6-h2-threshold-s">1000</text>
+  <text x="499.5" y="49" text-anchor="middle" class="micro-6-h2-threshold-s">10³</text>
   <line x1="579.5" y1="53" x2="579.5" y2="58" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
-  <text x="579.5" y="49" text-anchor="middle" class="micro-6-h2-threshold-s">10000</text>
+  <text x="579.5" y="49" text-anchor="middle" class="micro-6-h2-threshold-s">10⁴</text>
   <line x1="659.5" y1="53" x2="659.5" y2="58" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
   <text x="659.5" y="49" text-anchor="middle" class="micro-6-h2-threshold-s">10⁵</text>
-  <text x="668" y="49" text-anchor="start" class="micro-6-h2-threshold-s">Pa</text>
   <line x1="100" y1="124.7" x2="660" y2="124.7" style="fill:none;stroke:var(--fig-muted);stroke-width:1.2"/>
   <line x1="100" y1="158" x2="660" y2="158" style="fill:none;stroke:var(--fig-red);stroke-width:1.5;stroke-dasharray:6 4"/>
   <text x="656" y="151" text-anchor="end" class="micro-6-h2-threshold-s" style="fill:var(--fig-red)">세포가 쓸 수 있는 최소 에너지(약 −20)</text>
@@ -83,11 +82,12 @@
   <line x1="274.6" y1="58" x2="274.6" y2="358" style="fill:none;stroke:var(--fig-violet);stroke-width:1.3;stroke-dasharray:3 3"/>
   <text x="268.6" y="338" text-anchor="end" class="micro-6-h2-threshold-b" style="fill:var(--fig-violet)">수소 문턱</text>
   <text x="268.6" y="356" text-anchor="end" class="micro-6-h2-threshold-s" style="fill:var(--fig-violet)">약 1.5 Pa (−4.8)</text>
-  <text x="307.3" y="68" text-anchor="middle" class="micro-6-h2-threshold-b" style="fill:var(--fig-green)">공영양의 창</text>
+  <text x="307.3" y="254.7" text-anchor="middle" class="micro-6-h2-threshold-b" style="fill:var(--fig-green)">공영양의</text>
+  <text x="307.3" y="272.7" text-anchor="middle" class="micro-6-h2-threshold-b" style="fill:var(--fig-green)">창</text>
   <text x="532" y="311.3" text-anchor="middle" class="micro-6-h2-threshold-b" style="fill:var(--fig-violet)">메테인 생성</text>
   <text x="532" y="329.3" text-anchor="middle" class="micro-6-h2-threshold-s" style="fill:var(--fig-violet)">4H₂ + CO₂ → CH₄ + 2H₂O</text>
-  <text x="556" y="102" text-anchor="end" class="micro-6-h2-threshold-b" style="fill:var(--fig-amber)">수소를 내놓는 발효</text>
-  <text x="556" y="120" text-anchor="end" class="micro-6-h2-threshold-s" style="fill:var(--fig-amber)">(예: 지방산 분해, 모식)</text>
+  <text x="112" y="258" text-anchor="start" class="micro-6-h2-threshold-b" style="fill:var(--fig-amber)">수소를 내놓는 발효</text>
+  <text x="112" y="276" text-anchor="start" class="micro-6-h2-threshold-s" style="fill:var(--fig-amber)">(예: 지방산 분해, 모식)</text>
   <text x="100" y="22" text-anchor="start" class="micro-6-h2-threshold-s">수소 분압 (Pa)</text>
-  <text x="660" y="410" text-anchor="end" class="micro-6-h2-threshold-s">25 °C, 메테인 0.6 atm, CO₂ 0.4 atm. 발효 직선의 위치는 모식이다.</text>
+  <text x="660" y="424" text-anchor="end" class="micro-6-h2-threshold-s">25 °C, 메테인 0.6 atm, CO₂ 0.4 atm. 발효 직선의 위치는 모식이다.</text>
 </svg>
