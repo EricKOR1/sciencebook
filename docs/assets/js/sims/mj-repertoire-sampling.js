@@ -3,7 +3,7 @@ Sims.register('mj-repertoire-sampling', {
   title: '레퍼토리 표본 추출 — 두 번 뽑아 세는 클론형의 수',
   caption: '참 클론형 수 D 와 몸 전체 림프구 수 T 를 정하고, 클론 크기를 순위의 거듭제곱(치우침 지수 α, 0 이면 모든 클론이 같은 크기)으로 준 가상 레퍼토리에서 크기 s 인 표본을 두 번 독립으로 뽑는다. 크기 c 인 클론이 한 표본에 들어 있을 확률은 1 − e^(−cs/T) 로 두었다(푸아송 근사, 디딤돌 4). 왼쪽 위는 순위–크기 곡선, 오른쪽 위는 표본을 늘리며 새 클론형이 쌓이는 희박화 곡선, 왼쪽 아래는 두 표본의 겹침 m 으로 계산한 링컨–피터슨 추정값 n₁n₂/m 을 참값 D 와 견준 막대, 오른쪽 아래는 치우침을 바꾸며 ‘기록’ 을 누를 때마다 쌓이는 추정값÷참값이다(처음에는 빈 그래프). 치우침이 0 이면 추정값이 참값에 거의 들어맞지만, 치우침을 키우면 큰 클론이 두 표본에 모두 잡혀 겹침을 부풀리므로 추정값이 참값보다 작아진다 — 같은 수의 겹침이 ‘다양성이 낮다’ 와 ‘클론 크기가 치우쳤다’ 를 구별해 주지 못한다는 뜻이다. 군집 생태의 희박화 실험대와 달리 여기서는 표지–재포획 추정의 치우침이 중심이다. 클론 크기 분포는 순위의 거듭제곱이라는 단순한 모형이고, 순위를 200 개의 로그 구간으로 묶어 계산했으며, 난수는 씨앗을 고정해 같은 조작이면 같은 결과가 나온다.',
   init: function (api) {
-    var st = { lT: 11 + Math.log10(3), lD: 7 + Math.log10(3), al: 1.6, ls: 6 };
+    var st = { lT: 11.48, lD: 7.48, al: 0.8, ls: 6 };
     var drawn = null;          // {n1, n2, m, est}
     var recs = [];
     var seedN = 0;
@@ -24,9 +24,9 @@ Sims.register('mj-repertoire-sampling', {
     api.button('기록 지우기', function () { recs = []; draw(); }, { parent: g0 });
 
     var g1 = api.group();
-    api.slider({ parent: g1, id: 'mj-repertoire-sampling-t', label: '몸 전체 림프구 수 T', min: 9, max: 12, step: 0.05, value: st.lT,
+    api.slider({ parent: g1, id: 'mj-repertoire-sampling-t', label: '몸 전체 림프구 수 T', min: 9, max: 12, step: 0.01, value: st.lT,
       format: function (v) { return sci(Math.pow(10, v)) + ' 개'; }, onInput: function (v) { st.lT = v; drawn = null; draw(); } });
-    api.slider({ parent: g1, id: 'mj-repertoire-sampling-d', label: '참 클론형 수 D', min: 5, max: 9, step: 0.05, value: st.lD,
+    api.slider({ parent: g1, id: 'mj-repertoire-sampling-d', label: '참 클론형 수 D', min: 5, max: 9, step: 0.01, value: st.lD,
       format: function (v) { return sci(Math.pow(10, v)) + ' 가지'; }, onInput: function (v) { st.lD = v; drawn = null; draw(); } });
     var g2 = api.group();
     api.slider({ parent: g2, id: 'mj-repertoire-sampling-al', label: '클론 크기의 치우침 \u03b1', min: 0, max: 2.5, step: 0.05, value: st.al,
@@ -158,7 +158,7 @@ Sims.register('mj-repertoire-sampling', {
       rMean.set(sci(mean) + ' 개');
       rProb.set((100 * detect(mean, S())).toFixed(2) + ' %');
       rEst.set(drawn ? ('관찰 ' + sci(drawn.n1) + ' / ' + sci(drawn.n2) + ' 가지, 겹침 ' + drawn.m
-        + ', 추정 ' + sci(drawn.est) + ' 가지 (참값의 ' + (100 * drawn.est / D()).toFixed(0) + ' %)')
+        + ', 추정 ' + sci(drawn.est) + ' 가지 (참값의 ' + (100 * drawn.est / D()).toFixed(100 * drawn.est / D() < 10 ? 1 : 0) + ' %)')
         : '아직 뽑지 않았다');
     }
 
@@ -189,8 +189,8 @@ Sims.register('mj-repertoire-sampling', {
       var d = D(), B = bins();
       var cmax = B[0].c, cmin = B[B.length - 1].c;
       var ylo = Math.pow(10, Math.floor(Math.log10(Math.max(1e-2, cmin))));
-      var yhi = Math.pow(10, Math.ceil(Math.log10(cmax)));
-      var x0 = r[0] + 44, y0 = r[1] + 26, pw = r[2] - 60, ph = r[3] - 60;
+      var yhi = Math.pow(10, Math.max(Math.log10(ylo) + 1, Math.ceil(Math.log10(cmax))));
+      var x0 = r[0] + 44, y0 = r[1] + 26, pw = r[2] - 60, ph = r[3] - 72;
       var X = function (v) { return x0 + pw * Math.log10(Math.max(1, v)) / Math.log10(d); };
       var Y = function (v) { return y0 + ph - ph * (Math.log10(Math.max(ylo, v)) - Math.log10(ylo)) / (Math.log10(yhi) - Math.log10(ylo)); };
       var xt = [], yt = [];
@@ -214,7 +214,7 @@ Sims.register('mj-repertoire-sampling', {
     function panelRare(TK, r) {
       title(TK, r, '\u2461 희박화 곡선 \u2014 표본을 늘릴 때의 관찰 클론형 수');
       var smax = S(), d = D();
-      var x0 = r[0] + 44, y0 = r[1] + 26, pw = r[2] - 60, ph = r[3] - 60;
+      var x0 = r[0] + 44, y0 = r[1] + 26, pw = r[2] - 60, ph = r[3] - 72;
       var yhi = Math.pow(10, Math.ceil(Math.log10(Math.max(10, expObs(smax)))));
       var X = function (v) { return x0 + pw * (Math.log10(Math.max(1, v))) / Math.log10(smax); };
       var Y = function (v) { return y0 + ph - ph * Math.log10(Math.max(1, v)) / Math.log10(yhi); };
@@ -279,7 +279,7 @@ Sims.register('mj-repertoire-sampling', {
 
     function panelRec(TK, r) {
       title(TK, r, '\u2463 치우침에 따른 추정값 \u00f7 참값(기록)');
-      var x0 = r[0] + 44, y0 = r[1] + 26, pw = r[2] - 60, ph = r[3] - 60;
+      var x0 = r[0] + 44, y0 = r[1] + 26, pw = r[2] - 60, ph = r[3] - 72;
       var X = function (a) { return x0 + pw * a / 2.5; };
       var Y = function (v) { return y0 + ph - ph * (Math.log10(Math.max(1e-4, Math.min(2, v))) + 4) / Math.log10(2e4); };
       frame(TK, r, [0, 0.5, 1, 1.5, 2, 2.5], [1e-4, 1e-3, 1e-2, 0.1, 1], '클론 크기의 치우침 \u03b1', '추정값 \u00f7 참값', X, Y,

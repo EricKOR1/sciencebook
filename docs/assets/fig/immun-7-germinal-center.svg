@@ -7,7 +7,7 @@
   <ellipse cx="280" cy="232" rx="150" ry="150" style="fill:color-mix(in srgb, var(--fig-blue) 9%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.6"/>
   <ellipse cx="280" cy="212" rx="118" ry="104" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.8"/>
   <path d="M280 108 A118 104 0 0 0 280 316 Z" style="fill:color-mix(in srgb, var(--fig-blue) 32%, var(--fig-panel));stroke:var(--fig-ink);stroke-width:1.4"/>
-  <text x="280" y="98" text-anchor="middle" class="immun-7-germinal-center-s" style="fill:var(--fig-blue)">소포 외피(미접촉 B 세포)</text>
+  <text x="280" y="76" text-anchor="middle" class="immun-7-germinal-center-s" style="fill:var(--fig-blue)">소포 외피(미접촉 B 세포)</text>
   <circle cx="190.1" cy="221.2" r="8" style="fill:color-mix(in srgb, var(--fig-blue) 30%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.0"/>
   <circle cx="205.7" cy="233.6" r="8" style="fill:color-mix(in srgb, var(--fig-blue) 30%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.0"/>
   <circle cx="260.7" cy="207.1" r="8" style="fill:color-mix(in srgb, var(--fig-blue) 30%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.0"/>
@@ -72,33 +72,30 @@
   <circle cx="192.9" cy="204.5" r="8" style="fill:color-mix(in srgb, var(--fig-blue) 30%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.0"/>
   <circle cx="255.5" cy="246.9" r="8" style="fill:color-mix(in srgb, var(--fig-blue) 30%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.0"/>
   <circle cx="248.6" cy="225.3" r="8" style="fill:color-mix(in srgb, var(--fig-blue) 30%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.0"/>
-  <circle cx="322" cy="192" r="8.5" style="fill:color-mix(in srgb, var(--fig-blue) 30%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.1"/>
-  <circle cx="384" cy="196" r="8.5" style="fill:color-mix(in srgb, var(--fig-blue) 30%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.1"/>
-  <circle cx="330" cy="288" r="8.5" style="fill:color-mix(in srgb, var(--fig-blue) 30%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.1"/>
-  <circle cx="386" cy="252" r="8.5" style="fill:color-mix(in srgb, var(--fig-blue) 30%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.1"/>
-  <circle cx="304" cy="236" r="8.5" style="fill:color-mix(in srgb, var(--fig-blue) 30%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.1"/>
-  <circle cx="366" cy="300" r="8.5" style="fill:color-mix(in srgb, var(--fig-blue) 30%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.1"/>
+  <circle cx="324" cy="196" r="8.5" style="fill:color-mix(in srgb, var(--fig-blue) 30%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.1"/>
+  <circle cx="356" cy="186" r="8.5" style="fill:color-mix(in srgb, var(--fig-blue) 30%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.1"/>
+  <circle cx="286" cy="170" r="8.5" style="fill:color-mix(in srgb, var(--fig-blue) 30%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.1"/>
+  <circle cx="384" cy="246" r="8.5" style="fill:color-mix(in srgb, var(--fig-blue) 30%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.1"/>
   <path d="M384.6 223.0 C383.6 225.8 361.7 218.6 358.1 222.9 C354.4 227.2 365.4 247.5 362.8 249.0 C360.2 250.5 348.1 230.9 342.5 231.8 C337.0 232.8 332.3 255.4 329.3 254.8 C326.4 254.3 329.8 231.5 324.9 228.7 C320.0 225.9 301.9 240.1 300.0 237.8 C298.1 235.6 315.3 220.3 313.3 215.0 C311.4 209.6 288.4 208.9 288.4 206.0 C288.4 203.0 311.4 202.3 313.4 197.0 C315.3 191.7 298.1 176.4 300.0 174.1 C302.0 171.8 320.0 186.1 324.9 183.3 C329.8 180.4 326.5 157.7 329.4 157.1 C332.4 156.6 337.0 179.2 342.6 180.2 C348.1 181.2 360.3 161.6 362.8 163.1 C365.4 164.6 354.5 184.8 358.1 189.2 C361.7 193.5 383.6 186.3 384.6 189.1 C385.6 191.9 364.2 200.4 364.2 206.0 C364.2 211.7 385.6 220.2 384.6 223.0 Z" style="fill:color-mix(in srgb, var(--fig-amber) 45%, var(--fig-panel));stroke:var(--fig-amber);stroke-width:2"/>
-  <polygon points="383.1,216.5 389.1,227.5 377.1,227.5" style="fill:var(--fig-red);stroke:var(--fig-ink);stroke-width:0.9"/>
-  <polygon points="362,241.6 368,252.6 356,252.6" style="fill:var(--fig-red);stroke:var(--fig-ink);stroke-width:0.9"/>
-  <polygon points="329.6,247.3 335.6,258.3 323.6,258.3" style="fill:var(--fig-red);stroke:var(--fig-ink);stroke-width:0.9"/>
-  <polygon points="301.2,230.8 307.2,241.8 295.2,241.8" style="fill:var(--fig-red);stroke:var(--fig-ink);stroke-width:0.9"/>
-  <polygon points="290,200 296,211 284,211" style="fill:var(--fig-red);stroke:var(--fig-ink);stroke-width:0.9"/>
-  <polygon points="301.3,169.1 307.3,180.1 295.3,180.1" style="fill:var(--fig-red);stroke:var(--fig-ink);stroke-width:0.9"/>
-  <polygon points="329.7,152.7 335.7,163.7 323.7,163.7" style="fill:var(--fig-red);stroke:var(--fig-ink);stroke-width:0.9"/>
-  <polygon points="362,158.5 368,169.5 356,169.5" style="fill:var(--fig-red);stroke:var(--fig-ink);stroke-width:0.9"/>
-  <polygon points="383.1,183.6 389.1,194.6 377.1,194.6" style="fill:var(--fig-red);stroke:var(--fig-ink);stroke-width:0.9"/>
-  <circle cx="372" cy="176" r="10" style="fill:color-mix(in srgb, var(--fig-green) 55%, var(--fig-panel));stroke:var(--fig-green);stroke-width:1.4"/>
-  <circle cx="348" cy="258" r="10" style="fill:color-mix(in srgb, var(--fig-green) 55%, var(--fig-panel));stroke:var(--fig-green);stroke-width:1.4"/>
-  <text x="372" y="158" text-anchor="middle" class="immun-7-germinal-center-s" style="fill:var(--fig-green)">Tfh</text>
-  <text x="366" y="252" text-anchor="start" class="immun-7-germinal-center-s" style="fill:var(--fig-green)">Tfh</text>
+  <polygon points="379.3,215.1 385.3,226.1 373.3,226.1" style="fill:var(--fig-red);stroke:var(--fig-ink);stroke-width:0.9"/>
+  <polygon points="360,238.1 366,249.1 354,249.1" style="fill:var(--fig-red);stroke:var(--fig-ink);stroke-width:0.9"/>
+  <polygon points="330.3,243.3 336.3,254.3 324.3,254.3" style="fill:var(--fig-red);stroke:var(--fig-ink);stroke-width:0.9"/>
+  <polygon points="304.3,228.3 310.3,239.3 298.3,239.3" style="fill:var(--fig-red);stroke:var(--fig-ink);stroke-width:0.9"/>
+  <polygon points="294,200 300,211 288,211" style="fill:var(--fig-red);stroke:var(--fig-ink);stroke-width:0.9"/>
+  <polygon points="304.3,171.7 310.3,182.7 298.3,182.7" style="fill:var(--fig-red);stroke:var(--fig-ink);stroke-width:0.9"/>
+  <polygon points="330.4,156.7 336.4,167.7 324.4,167.7" style="fill:var(--fig-red);stroke:var(--fig-ink);stroke-width:0.9"/>
+  <polygon points="360,161.9 366,172.9 354,172.9" style="fill:var(--fig-red);stroke:var(--fig-ink);stroke-width:0.9"/>
+  <polygon points="379.4,185 385.4,196 373.4,196" style="fill:var(--fig-red);stroke:var(--fig-ink);stroke-width:0.9"/>
+  <circle cx="300" cy="268" r="10" style="fill:color-mix(in srgb, var(--fig-green) 55%, var(--fig-panel));stroke:var(--fig-green);stroke-width:1.4"/>
+  <circle cx="368" cy="268" r="10" style="fill:color-mix(in srgb, var(--fig-green) 55%, var(--fig-panel));stroke:var(--fig-green);stroke-width:1.4"/>
+  <text x="318" y="268" text-anchor="start" class="immun-7-germinal-center-s" style="fill:var(--fig-green)">Tfh</text>
   <text x="338" y="211" text-anchor="middle" class="immun-7-germinal-center-s" style="fill:var(--fig-ink);font-weight:700">FDC</text>
   <path d="M232 152 q 44 -16 84 2" style="fill:none;stroke:var(--fig-ink);stroke-width:1.8"/>
   <polygon points="316,154 306,153.4 310.5,145.6" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
-  <text x="274" y="134" text-anchor="middle" class="immun-7-germinal-center-s" style="fill:var(--fig-muted)">돌연변이 뒤 시험</text>
+  <text x="274" y="130" text-anchor="middle" class="immun-7-germinal-center-s" style="fill:var(--fig-muted)">돌연변이 뒤 시험</text>
   <path d="M318 280 q -44 18 -86 2" style="fill:none;stroke:var(--fig-ink);stroke-width:1.8"/>
   <polygon points="232,282 241.7,279.5 239.9,288.3" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
-  <text x="274" y="304" text-anchor="middle" class="immun-7-germinal-center-s" style="fill:var(--fig-muted)">통과하면 되돌아감</text>
+  <text x="268" y="314" text-anchor="middle" class="immun-7-germinal-center-s" style="fill:var(--fig-muted)">통과하면 되돌아감</text>
   <text x="212" y="340" text-anchor="middle" class="immun-7-germinal-center-h" style="fill:var(--fig-blue)">암 구역</text>
   <text x="212" y="360" text-anchor="middle" class="immun-7-germinal-center-s">중심모세포</text>
   <text x="212" y="378" text-anchor="middle" class="immun-7-germinal-center-s" style="fill:var(--fig-muted);font-size:12px">분열·과돌연변이</text>

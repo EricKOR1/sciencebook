@@ -5,7 +5,7 @@
   <rect x="30" y="46" width="660" height="72" rx="0" style="fill:color-mix(in srgb, var(--fig-red) 7%, var(--fig-panel));stroke:none;stroke-width:0;rx:0"/>
   <text x="60" y="76" text-anchor="start" class="immun-7-fcrn-recycling-b" style="fill:var(--fig-red)">혈액 — pH 7.4</text>
   <rect x="30" y="118" width="660" height="254" rx="14" style="fill:color-mix(in srgb, var(--fig-teal) 14%, var(--fig-panel));stroke:var(--fig-teal);stroke-width:1.8"/>
-  <text x="60" y="146" text-anchor="start" class="immun-7-fcrn-recycling-b" style="fill:var(--fig-teal)">혈관 내피 세포</text>
+  <text x="48" y="352" text-anchor="start" class="immun-7-fcrn-recycling-b" style="fill:var(--fig-teal)">혈관 내피 세포</text>
   <rect x="30" y="372" width="660" height="42" rx="0" style="fill:color-mix(in srgb, var(--fig-muted) 7%, var(--fig-panel));stroke:none;stroke-width:0"/>
   <text x="60" y="398" text-anchor="start" class="immun-7-fcrn-recycling-s" style="fill:var(--fig-muted)">조직 쪽</text>
   <g transform="translate(150.0 78.0) rotate(180.0) scale(0.85)">
@@ -20,9 +20,9 @@
   <polyline points="146,140 146,167" style="fill:none;stroke:var(--fig-ink);stroke-width:1.8"/>
   <line x1="146" y1="165.2" x2="146" y2="167" style="fill:none;stroke:var(--fig-ink);stroke-width:1.8"/>
   <polygon points="146,176 150.5,167 141.5,167" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
-  <text x="146" y="164" text-anchor="end" class="immun-7-fcrn-recycling-s">유체상 내포</text>
+  <text x="138" y="170" text-anchor="end" class="immun-7-fcrn-recycling-s">유체상 내포</text>
   <circle cx="258" cy="230" r="62" style="fill:color-mix(in srgb, var(--fig-amber) 12%, var(--fig-panel));stroke:var(--fig-amber);stroke-width:1.8"/>
-  <text x="258" y="182" text-anchor="middle" class="immun-7-fcrn-recycling-b" style="fill:var(--fig-amber)">엔도솜 pH 6.0</text>
+  <text x="258" y="158" text-anchor="middle" class="immun-7-fcrn-recycling-b" style="fill:var(--fig-amber)">엔도솜 pH 6.0</text>
   <line x1="300.1" y1="207" x2="287.8" y2="213.7" style="fill:none;stroke:var(--fig-teal);stroke-width:3.4"/>
   <rect x="278.1" y="206.7" width="16" height="16" rx="3" style="fill:var(--fig-teal);stroke:var(--fig-ink);stroke-width:1"/>
   <line x1="287.8" y1="267.6" x2="279.1" y2="256.6" style="fill:none;stroke:var(--fig-teal);stroke-width:3.4"/>
@@ -37,7 +37,8 @@
   <line x1="0" y1="-12" x2="-9" y2="-24" style="fill:none;stroke:var(--fig-blue);stroke-width:4"/>
   <line x1="0" y1="-12" x2="9" y2="-24" style="fill:none;stroke:var(--fig-blue);stroke-width:4"/>
   </g>
-  <text x="258" y="236" text-anchor="middle" class="immun-7-fcrn-recycling-s" style="fill:var(--fig-teal)">FcRn 에 결합</text>
+  <text x="184" y="248" text-anchor="end" class="immun-7-fcrn-recycling-s" style="fill:var(--fig-teal)">FcRn 에 결합</text>
+  <line x1="190" y1="244" x2="212" y2="238" style="fill:none;stroke:var(--fig-teal);stroke-width:1;stroke-dasharray:2 3"/>
   <ellipse cx="298" cy="206" rx="14" ry="8" style="fill:color-mix(in srgb, var(--fig-muted) 25%, var(--fig-panel));stroke:var(--fig-muted);stroke-width:1.2"/>
   <polyline points="316,206 380,186 412.3,166.6" style="fill:none;stroke:var(--fig-blue);stroke-width:2.2"/>
   <line x1="410.7" y1="167.6" x2="412.3" y2="166.6" style="fill:none;stroke:var(--fig-blue);stroke-width:2.2"/>
@@ -54,11 +55,12 @@
   <line x1="0" y1="-12" x2="-9" y2="-24" style="fill:none;stroke:var(--fig-blue);stroke-width:4"/>
   <line x1="0" y1="-12" x2="9" y2="-24" style="fill:none;stroke:var(--fig-blue);stroke-width:4"/>
   </g>
-  <polyline points="500,132 540,104 549.6,94.4" style="fill:none;stroke:var(--fig-blue);stroke-width:2.2"/>
-  <line x1="548.4" y1="95.6" x2="549.6" y2="94.4" style="fill:none;stroke:var(--fig-blue);stroke-width:2.2"/>
-  <polygon points="556,88 546.5,91.2 552.8,97.5" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1"/>
-  <text x="566" y="118" text-anchor="end" class="immun-7-fcrn-recycling-s" style="fill:var(--fig-blue)">pH 7.4 에서 놓임 → 혈액으로 복귀</text>
-  <g transform="translate(606.0 80.0) rotate(180.0) scale(0.85)">
+  <polyline points="500,132 560,112 617.1,101.6" style="fill:none;stroke:var(--fig-blue);stroke-width:2.2"/>
+  <line x1="615.4" y1="101.9" x2="617.1" y2="101.6" style="fill:none;stroke:var(--fig-blue);stroke-width:2.2"/>
+  <polygon points="626,100 616.3,97.2 618,106" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <text x="424" y="62" text-anchor="start" class="immun-7-fcrn-recycling-s" style="fill:var(--fig-blue)">pH 7.4 에서 놓임</text>
+  <text x="424" y="82" text-anchor="start" class="immun-7-fcrn-recycling-s" style="fill:var(--fig-blue)">→ 혈액으로 복귀</text>
+  <g transform="translate(660.0 76.0) rotate(180.0) scale(0.85)">
   <line x1="0" y1="0" x2="0" y2="-13" style="fill:none;stroke:var(--fig-blue);stroke-width:4"/>
   <line x1="0" y1="-12" x2="-9" y2="-24" style="fill:none;stroke:var(--fig-blue);stroke-width:4"/>
   <line x1="0" y1="-12" x2="9" y2="-24" style="fill:none;stroke:var(--fig-blue);stroke-width:4"/>
@@ -67,8 +69,8 @@
   <line x1="350.2" y1="331.4" x2="351.8" y2="332.2" style="fill:none;stroke:var(--fig-red);stroke-width:2.2"/>
   <polygon points="360,336 353.7,328.1 349.9,336.3" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1"/>
   <polygon points="378,310 448,310 436,358 390,358" style="fill:color-mix(in srgb, var(--fig-red) 14%, var(--fig-panel));stroke:var(--fig-red);stroke-width:1.8"/>
-  <text x="413" y="338" text-anchor="middle" class="immun-7-fcrn-recycling-s" style="fill:var(--fig-red)">리소좀</text>
-  <ellipse cx="404" cy="326" rx="11" ry="7" style="fill:color-mix(in srgb, var(--fig-muted) 25%, var(--fig-panel));stroke:var(--fig-muted);stroke-width:1"/>
+  <text x="413" y="350" text-anchor="middle" class="immun-7-fcrn-recycling-s" style="fill:var(--fig-red)">리소좀</text>
+  <ellipse cx="408" cy="324" rx="11" ry="7" style="fill:color-mix(in srgb, var(--fig-muted) 25%, var(--fig-panel));stroke:var(--fig-muted);stroke-width:1"/>
   <text x="470" y="332" text-anchor="start" class="immun-7-fcrn-recycling-s" style="fill:var(--fig-red)">붙지 못한 단백질 → 분해</text>
   <text x="360" y="432" text-anchor="middle" class="immun-7-fcrn-recycling-s" style="fill:var(--fig-muted)">같은 수용체가 태반을 통한 모체 IgG 전달에도 쓰인다.</text>
 </svg>

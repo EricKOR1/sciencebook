@@ -1,7 +1,7 @@
 /* 면역학 5 ④: 가슴샘 선택 친화도 창 실험대 — 신호 세기 분포와 두 문턱으로 방치·양성 선택·결실의 몫과 자기 반응성 유출을 본다 */
 Sims.register('mj-thymic-selection-window', {
   title: '가슴샘 선택 친화도 창 실험대 — 두 문턱이 내보낼 레퍼토리를 정한다',
-  caption: '가슴샘 세포가 자기 펩타이드–MHC 에서 받는 신호 세기의 로그값이 평균 μ, 표준 편차 σ 인 정규 분포를 따른다고 두고, 양성 선택 문턱 θ₁ 과 결실 문턱 θ₂ 를 움직여 본다. 왼쪽 위에서 세 구역(방치·양성 선택·결실)의 몫이, 오른쪽 위에서 저장량–흐름 상자가 바로 바뀐다. 왼쪽 아래는 실제로 내보낸 세포를 자기 반응성으로 늘어놓은 것이고, 그 가운데 결실 문턱을 넘고도 빠져나간 몫이 ‘자기 반응성 유출’ 이다. 자기 항원 제시량 배수 f 를 바꾸면 신호의 로그값이 log₂f 만큼 커진다고 보아 표준화 문턱이 z′ = z − k·log₂f 로 움직이고(k = 0.5), 동시에 속질 상피 세포와의 만남 확률이 1 − (1 − 0.02f)¹⁵⁰ 으로 바뀐다. ‘AIRE 결손 흉내’ 를 누르면 f 가 0.1 배가 되어 결실이 거의 사라지고 유출 지표가 뛴다. ‘기록’ 을 누를 때마다 오른쪽 아래에 그때의 결실 비율과 유출 지표가 찍힌다(처음에는 빈 그래프). 두 문턱이 고정된 물리 상수가 아니라는 점, 제시량과 신호 세기의 관계(k)와 만남의 확률(0.02f·150 회)이 설명을 위해 고른 간단한 모형값이라는 점에 주의한다.',
+  caption: '가슴샘 세포가 자기 펩타이드–MHC 에서 받는 신호 세기의 로그값이 평균 μ, 표준 편차 σ 인 정규 분포를 따른다고 두고, 양성 선택 문턱 θ₁ 과 결실 문턱 θ₂ 를 움직여 본다. 왼쪽 위에서 세 구역(방치·양성 선택·결실)의 몫이, 오른쪽 위에서 저장량–흐름 상자가 바로 바뀐다. 왼쪽 아래는 실제로 내보낸 세포를 자기 반응성으로 늘어놓은 것이고, 그 가운데 결실 문턱을 넘고도 빠져나간 몫이 ‘자기 반응성 유출’ 이다. 자기 항원 제시량 배수 f 를 바꾸면 신호의 로그값이 log₂f 만큼 커진다고 보아 표준화 문턱이 z′ = z − k·log₂f 로 움직이고(k = 0.5), 동시에 속질 상피 세포와의 만남 확률이 1 − (1 − 0.02f)¹⁵⁰ 으로 바뀐다. ‘제시량 0.1 배(AIRE 결손 쪽)’ 를 누르면 f 가 0.1 배가 되어 두 문턱이 함께 올라간다 — 결실이 거의 사라지는 대신 창도 좁아져 하루 출가 수 자체가 줄고, 내보낸 세포 가운데 θ₂ 를 넘고도 빠져나간 몫(유출 지표)의 비율은 커진다. 피질의 양성 선택은 그대로 두고 속질의 결실만 약해지는 두 구획 해석에서라야 ‘제시량이 줄면 출가 수가 는다’ 가 된다. ‘기록’ 을 누를 때마다 오른쪽 아래에 그때의 결실 비율과 유출 지표가 로그 눈금으로 찍힌다(처음에는 빈 그래프). 두 문턱이 고정된 물리 상수가 아니라는 점, 제시량과 신호 세기의 관계(k)와 만남의 확률(0.02f·150 회)이 설명을 위해 고른 간단한 모형값이라는 점에 주의한다.',
   init: function (api) {
     var st = { mu: 0, sg: 1, th1: 1.1, th2: 2.5, lf: 0, jin: 3.0e7, tau: 2.5 };
     var K = 0.5, Q0 = 0.02, NCON = 150;
@@ -245,9 +245,9 @@ Sims.register('mj-thymic-selection-window', {
 
     function panelRecord(T, r, m) {
       title(T, r, '\u2463 제시량에 따른 결실과 유출(기록)');
-      var x0 = r[0] + 42, y0 = r[1] + 28, pw = r[2] - 58, ph = r[3] - 78;
+      var x0 = r[0] + 50, y0 = r[1] + 28, pw = r[2] - 66, ph = r[3] - 78;
       var X = function (f) { return x0 + pw * (Math.log10(f) + 1) / 2; };
-      var Y = function (p) { return y0 + ph - ph * Math.min(1, p / 0.5); };
+      var Y = function (p) { return y0 + ph - ph * (Math.log10(Math.max(1e-4, Math.min(1, p))) + 4) / 4; };
       ctx.strokeStyle = T.figLine; ctx.lineWidth = 1;
       ctx.strokeRect(x0, y0, pw, ph);
       ctx.fillStyle = T.figMuted; ctx.textAlign = 'center';
@@ -256,14 +256,14 @@ Sims.register('mj-thymic-selection-window', {
         ctx.fillText(f < 1 ? String(f) : String(f), X(f), y0 + ph + 16);
       });
       ctx.textAlign = 'right';
-      [0, 0.1, 0.2, 0.3, 0.4, 0.5].forEach(function (p) {
+      [1e-4, 1e-3, 1e-2, 0.1, 1].forEach(function (p) {
         ctx.beginPath(); ctx.moveTo(x0 - 4, Y(p)); ctx.lineTo(x0, Y(p)); ctx.stroke();
-        ctx.fillText((100 * p).toFixed(0), x0 - 6, Y(p) + 4);
+        ctx.fillText((100 * p).toFixed(100 * p < 1 ? 2 : 0), x0 - 6, Y(p) + 4);
       });
       ctx.textAlign = 'center';
       ctx.fillText('자기 항원 제시량 배수 f', x0 + pw / 2, r[1] + r[3] - 8);
-      ctx.save(); ctx.translate(r[0] + 16, y0 + ph / 2); ctx.rotate(-Math.PI / 2);
-      ctx.fillText('비율 (%)', 0, 0); ctx.restore();
+      ctx.save(); ctx.translate(r[0] + 12, y0 + ph / 2); ctx.rotate(-Math.PI / 2);
+      ctx.fillText('비율 (%, 로그 눈금)', 0, 0); ctx.restore();
       if (!recs.length) {
         ctx.fillStyle = T.figMuted; ctx.textAlign = 'center';
         ctx.fillText('\u2018기록\u2019 을 누르면 점이 찍힌다', x0 + pw / 2, y0 + ph / 2);

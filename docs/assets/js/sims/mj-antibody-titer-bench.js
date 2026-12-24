@@ -2,7 +2,7 @@
 Sims.register('mj-antibody-titer-bench', {
   title: '항체 역가·반감기 실험대 — 생산과 소실의 수지',
   caption: '분비 속도 r, 항체 반감기, 형질 세포 수와 그 반감기를 바꾸고 2차 투여 시점을 옮겨 보자. ' +
-    '혈청 농도는 늘 그때의 정상 상태 C(ss) = rN/(N_A·k·V) 를 뒤쫓으며, 생산이 줄면 반감기를 따라 내려간다. ' +
+    '혈청 농도는 늘 그때의 정상 상태 C(ss) = rN/(Nₐ·k·V) 를 뒤쫓으며, 생산이 줄면 반감기를 따라 내려간다. ' +
     '‘접종 간격 훑기’는 2차 투여를 30~720일 사이로 옮겨 가며 투여 직전의 최저 농도를 모아 그린다. ' +
     '수동으로 받은 항체는 따로 그려 간섭이 사라지는 시점과 방어가 비는 시점 사이의 ‘창’을 보인다. ' +
     '가정: 분포 부피 V = 3.0 L 로 고정했고(IgG 는 절반 가까이가 혈관 밖에 있으므로 실제 V 는 더 크다), 항체 몰질량은 150 kDa 이다. ' +
@@ -83,8 +83,8 @@ Sims.register('mj-antibody-titer-bench', {
       taxis(b); doses(b);
       clipCurve(b, function (u) { return Y(cells(u * TEND).s); }, T.figAmber, 2.2, [6, 4]);
       clipCurve(b, function (u) { return Y(cells(u * TEND).l); }, T.figBlue, 2.4);
-      txt('수명 짧은 형질 세포', b.x + b.w - 6, b.y + 16, { a: 'right', z: 11, b: 1, c: T.figAmber });
-      txt('장수 형질 세포', b.x + b.w - 6, b.y + 32, { a: 'right', z: 11, b: 1, c: T.figBlue });
+      txt('수명 짧은 형질 세포', b.x + b.w - 6, b.y + b.h - 26, { a: 'right', z: 11, b: 1, c: T.figAmber });
+      txt('장수 형질 세포', b.x + b.w - 6, b.y + b.h - 10, { a: 'right', z: 11, b: 1, c: T.figBlue });
     }
     function pConc(b) {
       frame(b, '혈청 농도와 그때의 정상 상태(로그)');
@@ -95,10 +95,10 @@ Sims.register('mj-antibody-titer-bench', {
       txt('방어 문턱', b.x + 5, Y(st.thr) - 5, { z: 11, b: 1, c: T.figGreen });
       clipCurve(b, function (u) { return Y(nM(css(u * TEND))); }, T.figViolet, 1.8, [5, 4]);
       clipCurve(b, function (u) { return Y(nM(conc(u * TEND))); }, T.figBlue, 2.6);
-      txt('농도 C (nM)', b.x + b.w - 6, b.y + 16, { a: 'right', z: 11, b: 1, c: T.figBlue });
-      txt('정상 상태 C(ss) = rN/(N_A kV)', b.x + b.w - 6, b.y + 32, { a: 'right', z: 11, b: 1, c: T.figViolet });
+      txt('농도 C (nM)', b.x + b.w - 6, b.y + b.h - 26, { a: 'right', z: 11, b: 1, c: T.figBlue });
+      txt('정상 상태 C(ss) = rN/(Nₐ·k·V)', b.x + b.w - 6, b.y + b.h - 10, { a: 'right', z: 11, b: 1, c: T.figViolet });
       var tb = below();
-      if (tb) { var x = b.x + b.w * tb / TEND; seg(x, Y(st.thr), x, b.y + b.h, T.figGreen, 1.8); txt(Math.round(tb) + '일', x - 4, b.y + b.h - 6, { a: 'right', z: 11, b: 1, c: T.figGreen }); }
+      if (tb) { var x = b.x + b.w * tb / TEND; seg(x, b.y, x, Y(st.thr), T.figGreen, 1.8); txt(Math.round(tb) + '일에 문턱 아래', x - 4, b.y + 32, { a: 'right', z: 11, b: 1, c: T.figGreen }); }
     }
     function pPassive(b) {
       frame(b, '수동으로 받은 항체와 ‘창’');
@@ -119,7 +119,7 @@ Sims.register('mj-antibody-titer-bench', {
         txt('창', (xa + xb) / 2, b.y + 16, { a: 'center', z: 12, b: 1, c: T.figTeal });
       }
       clipCurve(b, function (u) { return Y(passive(u * TE)); }, T.figRed, 2.6);
-      txt('수동 항체의 역가', b.x + 6, b.y + 16, { z: 11, b: 1, c: T.figRed });
+      txt('수동 항체의 역가', b.x + b.w - 6, b.y + 16, { a: 'right', z: 11, b: 1, c: T.figRed });
     }
     function pScan(b) {
       frame(b, '2차 투여 간격과 투여 직전의 최저 농도');
@@ -138,8 +138,8 @@ Sims.register('mj-antibody-titer-bench', {
     function draw() {
       T = api.tokens(); var w = can.w, h = can.h, nar = w < 560; ctx.clearRect(0, 0, w, h); ctx.textBaseline = 'alphabetic';
       var P = [pCells, pConc, pPassive, pScan];
-      if (nar) { var ph = (h - 4 * 74) / 4; P.forEach(function (f, i) { f({ x: 48, y: 26 + i * (ph + 74), w: w - 60, h: ph }); }); }
-      else { var pw = (w - 112) / 2, H = (h - 2 * 72) / 2; P.forEach(function (f, i) { f({ x: 48 + (i % 2) * (pw + 64), y: 26 + (i >> 1) * (H + 76), w: pw, h: H }); }); }
+      if (nar) { var ph = (h - 4 * 74) / 4; P.forEach(function (f, i) { f({ x: 48, y: 26 + i * (ph + 74), w: w - 66, h: ph }); }); }
+      else { var pw = (w - 130) / 2, H = (h - 2 * 72) / 2; P.forEach(function (f, i) { f({ x: 48 + (i % 2) * (pw + 64), y: 26 + (i >> 1) * (H + 76), w: pw, h: H }); }); }
     }
 
     var r1 = api.readout('투여 직후의 정상 상태 C(ss) '), r2 = api.readout('900일의 농도 '), r3 = api.readout('최고 농도 '),

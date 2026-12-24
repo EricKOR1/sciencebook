@@ -10,7 +10,8 @@
 <link rel="stylesheet" href="assets/katex/katex.min.css">
 <link rel="stylesheet" href="assets/book.css">
 <script src="assets/js/book.js" defer></script>
-
+<script src="assets/js/sims/mj-immune-synapse-bench.js" defer></script>
+<script src="assets/js/sims/mj-cd4-fate-switch.js" defer></script>
 </head>
 <body class="" data-lesson="immun-6" data-title="T 세포 매개 면역" data-where="면역학">
 <header class="topbar">
@@ -634,7 +635,7 @@
 </svg>
 </div><figcaption><b>그림 면역학 6-2 면역 시냅스 — 위에서 본 동심원과 옆에서 본 막 간격</b> 접촉면을 위에서 보면 c-SMAC, p-SMAC, d-SMAC 이 동심원을 이룬다. 옆모습에서는 TCR-펩타이드-MHC 자리의 막 간격이 약 14 nm, CD45 자리가 약 40 nm 여서 세포 밖 부분이 큰 CD45 가 좁은 틈 바깥으로 밀려난다. 크기 비는 실제와 다른 모식도.</figcaption></figure>
 
-
+<figure class="sim" id="sim-mj-immune-synapse-bench" data-sim="mj-immune-synapse-bench"><noscript>이 애니메이션은 자바스크립트가 필요하다.</noscript></figure>
 
 <h4 id="바로-확인-2" class="quick-h"><span class="qc-badge">바로 확인</span><span class="qc-note">방금 읽은 내용, 바로 점검하기</span></h4>
 <ol>
@@ -1503,7 +1504,7 @@
 </svg>
 </div><figcaption><b>그림 면역학 6-7 Th1/Th2 상호 억제 모형의 상평면과 자극 지속 시간</b> 두 영점선, 고정점 세 개(안정 두 개와 안장점 하나), 분리선과 끌림 영역, 그리고 Th1 쪽 자극을 서로 다른 시간 동안 준 두 궤적의 시간 곡선. a = 3, 힐 계수 2.</figcaption></figure>
 
-
+<figure class="sim" id="sim-mj-cd4-fate-switch" data-sim="mj-cd4-fate-switch"><noscript>이 애니메이션은 자바스크립트가 필요하다.</noscript></figure>
 
 <h4 id="바로-확인-8" class="quick-h"><span class="qc-badge">바로 확인</span><span class="qc-note">방금 읽은 내용, 바로 점검하기</span></h4>
 <ol>
@@ -1646,8 +1647,8 @@
   <path d="M530.0 158.0 L530.0 158.0 L531.0 158.0 L532.0 158.0 L533.0 158.0 L534.0 158.0 L535.0 158.0 L536.0 158.0 L537.0 158.0 L538.1 158.0 L539.1 158.0 L540.1 158.0 L541.1 158.0 L542.1 158.0 L543.1 158.0 L544.1 158.0 L545.1 158.0 L546.1 158.0 L547.1 158.0 L548.1 158.0 L549.1 158.0 L550.1 158.0 L551.1 158.0 L552.1 158.0 L553.1 158.0 L554.2 158.0 L555.2 158.0 L556.2 158.0 L557.2 158.0 L558.2 158.0 L559.2 158.0 L560.2 158.0 L561.2 158.0 L562.2 158.0 L563.2 158.0 L564.2 158.0 L565.2 158.0 L566.2 158.0 L567.2 158.0 L568.2 158.0 L569.2 158.0 L570.3 158.0 L571.3 158.0 L572.3 158.0 L573.3 158.0 L574.3 158.0 L575.3 158.0 L576.3 158.0 L577.3 158.0 L578.3 158.0 L579.3 158.0 L580.3 158.0 L581.3 158.0 L582.3 158.0 L583.3 158.0 L584.3 158.0 L585.3 158.0 L586.4 158.0 L587.4 158.0 L588.4 158.0 L589.4 158.0 L590.4 158.0 L591.4 158.0 L592.4 158.0 L593.4 158.0 L594.4 158.0 L595.4 158.0 L596.4 158.0 L597.4 158.0 L598.4 158.0 L599.4 158.0 L600.4 158.0 L601.4 158.0 L602.5 158.0 L603.5 158.0 L604.5 158.0 L605.5 158.0 L606.5 158.0 L607.5 158.0 L608.5 158.0 L609.5 158.0 L610.5 158.0 L611.5 158.0 L612.5 158.0 L613.5 158.0 L614.5 158.0 L615.5 158.0 L616.5 157.9 L617.5 157.9 L618.6 157.9 L619.6 157.8 L620.6 157.7 L621.6 157.6 L622.6 157.4 L623.6 157.2 L624.6 157.0 L625.6 156.7 L626.6 156.2 L627.6 155.7 L628.6 155.1 L629.6 154.4 L630.6 153.6 L631.6 152.6 L632.6 151.5 L633.6 150.3 L634.7 149.1 L635.7 147.7 L636.7 146.3 L637.7 144.9 L638.7 143.6 L639.7 142.3 L640.7 141.2 L641.7 140.2 L642.7 139.5 L643.7 138.9 L644.7 138.7 L645.7 138.7 L646.7 139.0 L647.7 139.5 L648.7 140.3 L649.7 141.2 L650.8 142.4 L651.8 143.6 L652.8 145.0 L653.8 146.4 L654.8 147.8 L655.8 149.1 L656.8 150.4 L657.8 151.6 L658.8 152.6 L659.8 153.6 L660.8 154.4 L661.8 155.2 L662.8 155.8 L663.8 156.3 L664.8 156.7 L665.8 157.0 L666.9 157.3 L667.9 157.5 L668.9 157.6 L669.9 157.7 L670.9 157.8 L671.9 157.9 L672.9 157.9 L673.9 157.9 L674.9 158.0 L675.9 158.0 L676.9 158.0 L677.9 158.0 L678.9 158.0 L679.9 158.0 L680.9 158.0 L681.9 158.0 L683.0 158.0 L684.0 158.0 L685.0 158.0 L686.0 158.0 L687.0 158.0 L688.0 158.0 L689.0 158.0 L690.0 158.0 L690.0 158.0 Z" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.6"/>
   <text x="578" y="174" text-anchor="middle" class="immun-6-in-vivo-killing-assay-s" style="font-size:11px">옅은</text>
   <text x="645.2" y="174" text-anchor="middle" class="immun-6-in-vivo-killing-assay-s" style="font-size:11px">진한</text>
-  <text x="610" y="190" text-anchor="middle" class="immun-6-in-vivo-killing-assay-s">진한 쪽이 1/4 로 낮아진다</text>
-  <text x="400" y="214" text-anchor="start" class="immun-6-in-vivo-killing-assay-s">가로축 형광 세기, 세로축 세포 수</text>
+  <text x="610" y="206" text-anchor="middle" class="immun-6-in-vivo-killing-assay-s">진한 쪽이 1/4 로 낮아진다</text>
+  <text x="400" y="234" text-anchor="start" class="immun-6-in-vivo-killing-assay-s">가로축 형광 세기, 세로축 세포 수</text>
   <line x1="380" y1="270" x2="380" y2="490" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
   <line x1="452.5" y1="270" x2="452.5" y2="490" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
   <line x1="525" y1="270" x2="525" y2="490" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
@@ -1684,11 +1685,11 @@
   <text x="387.2" y="306.4" text-anchor="start" class="immun-6-in-vivo-killing-assay-s">절반</text>
   <circle cx="452.5" cy="313.5" r="4.4" style="fill:var(--fig-teal);stroke:var(--fig-panel);stroke-width:1.2"/>
   <circle cx="597.5" cy="313.5" r="4.4" style="fill:var(--fig-muted);stroke:var(--fig-panel);stroke-width:1.2"/>
-  <text x="503.2" y="300" text-anchor="start" class="immun-6-in-vivo-killing-assay-s" style="fill:var(--fig-teal)">E = 2×10⁶, k = 0.347 h⁻¹</text>
-  <text x="503.2" y="318.7" text-anchor="start" class="immun-6-in-vivo-killing-assay-s" style="fill:var(--fig-teal)">반감기 2.0 h</text>
-  <text x="662.8" y="285.6" text-anchor="end" class="immun-6-in-vivo-killing-assay-s">E 가 1/3 일 때</text>
-  <text x="662.8" y="302" text-anchor="end" class="immun-6-in-vivo-killing-assay-s">반감기 6.0 h</text>
-  <text x="525" y="478.6" text-anchor="middle" class="immun-6-in-vivo-killing-assay-s">대조 표적과의 비로 공통 요인을 약분한다</text>
+  <text x="390.9" y="405.7" text-anchor="start" class="immun-6-in-vivo-killing-assay-s" style="fill:var(--fig-teal)">E = 2×10⁶, k = 0.347 h⁻¹</text>
+  <text x="390.9" y="444.5" text-anchor="start" class="immun-6-in-vivo-killing-assay-s" style="fill:var(--fig-teal)">반감기 2.0 h</text>
+  <text x="662.8" y="284" text-anchor="end" class="immun-6-in-vivo-killing-assay-s">E 가 1/3 일 때</text>
+  <text x="662.8" y="300" text-anchor="end" class="immun-6-in-vivo-killing-assay-s">반감기 6.0 h</text>
+  <text x="525" y="556" text-anchor="middle" class="immun-6-in-vivo-killing-assay-s">대조 표적과의 비로 주입·분포·비특이적 소실을 약분한다.</text>
 </svg>
 </div><figcaption><b>그림 면역학 6-8 생체 내 살해 분석의 설계와 결과</b> 형광 표지가 진한 표적(항원 펩타이드를 실음)과 옅은 대조 표적을 섞어 면역된 생쥐에 넣고 4시간 뒤 지라에서 회수한다. 가운데는 유세포 분석 히스토그램 모식, 오른쪽은 효과 세포 수에 따른 표적 감소 곡선이다. 자료는 가상이다.</figcaption></figure>
 
@@ -1732,93 +1733,97 @@
 <p>그래도 완전히 없애지 못하면 몸은 <strong>가두는 쪽</strong>을 택한다. 감염된 대식세포 둘레에 활성화된 대식세포(유사 상피 세포·거대 세포로 바뀐 것)와 림프구가 겹겹이 모여 <strong>육아종</strong>(granuloma)을 만든다. 육아종은 <strong>타협의 산물</strong>이다. 퍼뜨리지는 않지만 없애지도 못하고, 그 자리의 조직은 희생된다. IFN-γ 나 그 신호 경로, 또는 TNF 가 모자라면 육아종이 제대로 유지되지 않아 가두어 둔 미생물이 다시 퍼진다 — 이것이 &quot;육아종은 숙주가 만든 봉쇄 장치&quot;라는 해석의 근거다.</p>
 <aside class="callout important"><p class="callout-title">핵심</p><p>같은 기구가 지나치면 병이 된다. 활성화된 대식세포의 산화 폭발과 단백질 분해 효소는 주변 조직도 손상시키고, 지연형 과민 반응(면역학 8)은 바로 이 Th1–대식세포 축이 과하게 작동한 것이다. 면역 반응의 세기는 &#39;강할수록 좋다&#39;가 아니라 <strong>손상과의 맞바꿈</strong>이다.</p>
 </aside>
-<figure class="fig" id="fig-immun-6-macrophage-granuloma"><div class="fig-art"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 450" role="img" aria-labelledby="t-immun-6-macrophage-granuloma d-immun-6-macrophage-granuloma">
+<figure class="fig" id="fig-immun-6-macrophage-granuloma"><div class="fig-art"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" role="img" aria-labelledby="t-immun-6-macrophage-granuloma d-immun-6-macrophage-granuloma">
   <title id="t-immun-6-macrophage-granuloma">그림 면역학 6-9 대식세포 활성화와 육아종</title>
-  <desc id="d-immun-6-macrophage-granuloma">Th1 세포가 IFN-γ 와 CD40L–CD40 접촉 신호로 감염된 대식세포의 살균력을 올리고, 대식세포가 내는 IL-12 가 Th1 분화를 더 미는 양성 고리를 이룬다. 제거되지 않으면 육아종으로 가둔다. 병원체는 소포 안에 사는 유형으로만 나타낸 모식도이다.</desc>
+  <desc id="d-immun-6-macrophage-granuloma">Th1 세포가 IFN-γ 와 CD40L–CD40 접촉 신호로 감염된 대식세포의 살균력을 올리고, 대식세포가 내는 IL-12 가 Th1 분화를 더 미는 양성 고리를 이룬다. 제거되지 않으면 육아종으로 가둔다. 병원체는 세포 안의 소포에 사는 유형으로만 나타낸 모식도이다.</desc>
   <style>.immun-6-macrophage-granuloma-t{font-size:15px;fill:var(--fig-ink)} .immun-6-macrophage-granuloma-s{font-size:14px;fill:var(--fig-muted)} .immun-6-macrophage-granuloma-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .immun-6-macrophage-granuloma-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .immun-6-macrophage-granuloma-m{font-size:14px;fill:var(--fig-ink)}</style>
-  <text x="196" y="34" text-anchor="middle" class="immun-6-macrophage-granuloma-b">① 대식세포 활성화</text>
-  <circle cx="92" cy="150" r="42" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:2"/>
-  <circle cx="92" cy="150" r="26" style="fill:color-mix(in srgb, var(--fig-green) 35%, var(--fig-panel));stroke:none;stroke-width:0"/>
-  <text x="92" y="108" text-anchor="middle" class="immun-6-macrophage-granuloma-b">Th1</text>
-  <circle cx="258" cy="186" r="76" style="fill:color-mix(in srgb, var(--fig-amber) 16%, var(--fig-panel));stroke:var(--fig-amber);stroke-width:2"/>
-  <text x="258" y="282" text-anchor="middle" class="immun-6-macrophage-granuloma-b">감염된 대식세포</text>
-  <polygon points="159,136 159,123.9 170.3,123.9 170.3,131.6 181.7,131.6 181.7,123.9 193,123.9 193,136" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1.4"/>
-  <rect x="164.8" y="122.4" width="22.4" height="5" rx="2.5" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:0.8"/>
-  <line x1="134" y1="142" x2="134" y2="151.9" style="fill:none;stroke:var(--fig-green);stroke-width:3.6"/>
-  <line x1="134" y1="151.9" x2="125" y2="164" style="fill:none;stroke:var(--fig-green);stroke-width:3.6"/>
-  <line x1="134" y1="151.9" x2="143" y2="164" style="fill:none;stroke:var(--fig-green);stroke-width:3.6"/>
-  <text x="156" y="104" text-anchor="middle" class="immun-6-macrophage-granuloma-s">TCR–펩타이드–MHC Ⅱ급</text>
-  <circle cx="140" cy="176" r="9" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6"/>
-  <circle cx="186" cy="186" r="9" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6"/>
-  <line x1="149" y1="178" x2="177" y2="184" style="fill:none;stroke:var(--fig-blue);stroke-width:2.4"/>
-  <text x="120" y="212" text-anchor="start" class="immun-6-macrophage-granuloma-s" style="fill:var(--fig-blue)">CD40L–CD40</text>
-  <circle cx="118" cy="252" r="4.6" style="fill:var(--fig-violet);stroke:none;stroke-width:0"/>
-  <circle cx="134" cy="266" r="4.6" style="fill:var(--fig-violet);stroke:none;stroke-width:0"/>
-  <circle cx="148" cy="248" r="4.6" style="fill:var(--fig-violet);stroke:none;stroke-width:0"/>
-  <path d="M104 196 Q 104 258 184 252" style="fill:none;stroke:var(--fig-violet);stroke-width:1.8"/>
-  <polygon points="188,251 179,255.5 179,246.5" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1"/>
-  <text x="96" y="290" text-anchor="middle" class="immun-6-macrophage-granuloma-s" style="fill:var(--fig-violet)">IFN-γ</text>
-  <circle cx="240" cy="170" r="20" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.6"/>
-  <text x="240" y="174" text-anchor="middle" class="immun-6-macrophage-granuloma-s" style="font-size:11px">소포</text>
-  <circle cx="290" cy="196" r="15" style="fill:color-mix(in srgb, var(--fig-teal) 24%, var(--fig-panel));stroke:var(--fig-teal);stroke-width:1.4"/>
-  <text x="292" y="200" text-anchor="middle" class="immun-6-macrophage-granuloma-s" style="font-size:11px">리소좀</text>
-  <line x1="262" y1="178" x2="268.6" y2="183.5" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
-  <polygon points="274,188 270.9,180.8 266.4,186.2" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
-  <text x="258" y="232" text-anchor="middle" class="immun-6-macrophage-granuloma-s">포식소체–리소좀 융합 ↑</text>
-  <polygon points="226,207 227.9,211.5 232.7,211.8 229,215 230.1,219.7 226,217.2 221.9,219.7 223,215 219.3,211.8 224.1,211.5" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:0.6"/>
-  <polygon points="300,153 301.9,157.5 306.7,157.8 303,161 304.1,165.7 300,163.2 295.9,165.7 297,161 293.3,157.8 298.1,157.5" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:0.6"/>
-  <text x="258" y="248" text-anchor="middle" class="immun-6-macrophage-granuloma-s">활성 산소·질소 중간체 ↑</text>
-  <path d="M232 116 Q 180 70 118 102" style="fill:none;stroke:var(--fig-green);stroke-width:2.4"/>
-  <polygon points="116,104 117.5,94 124.8,99.2" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
-  <text x="188" y="62" text-anchor="middle" class="immun-6-macrophage-granuloma-s" style="fill:var(--fig-green)">IL-12 (+)</text>
-  <text x="196" y="312" text-anchor="middle" class="immun-6-macrophage-granuloma-s">양성 고리: IFN-γ ↔ IL-12</text>
-  <text x="530" y="34" text-anchor="middle" class="immun-6-macrophage-granuloma-b">② 육아종 (봉쇄)</text>
-  <circle cx="530" cy="186" r="128" style="fill:color-mix(in srgb, var(--fig-muted) 10%, var(--fig-panel));stroke:var(--fig-muted);stroke-width:2;stroke-dasharray:6 4"/>
-  <circle cx="530" cy="186" r="98" style="fill:color-mix(in srgb, var(--fig-green) 8%, var(--fig-panel));stroke:var(--fig-green);stroke-width:1.6"/>
-  <circle cx="530" cy="186" r="68" style="fill:color-mix(in srgb, var(--fig-amber) 14%, var(--fig-panel));stroke:var(--fig-amber);stroke-width:1.6"/>
-  <circle cx="530" cy="186" r="32" style="fill:color-mix(in srgb, var(--fig-amber) 32%, var(--fig-panel));stroke:var(--fig-amber);stroke-width:1.8"/>
-  <circle cx="530" cy="186" r="12" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.4"/>
-  <circle cx="609.3" cy="210.5" r="9" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.4"/>
-  <circle cx="609.3" cy="210.5" r="5.6" style="fill:color-mix(in srgb, var(--fig-green) 35%, var(--fig-panel));stroke:none;stroke-width:0"/>
-  <circle cx="575" cy="255.8" r="9" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.4"/>
-  <circle cx="575" cy="255.8" r="5.6" style="fill:color-mix(in srgb, var(--fig-green) 35%, var(--fig-panel));stroke:none;stroke-width:0"/>
-  <circle cx="519.6" cy="268.3" r="9" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.4"/>
-  <circle cx="519.6" cy="268.3" r="5.6" style="fill:color-mix(in srgb, var(--fig-green) 35%, var(--fig-panel));stroke:none;stroke-width:0"/>
-  <circle cx="469.1" cy="242.4" r="9" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.4"/>
-  <circle cx="469.1" cy="242.4" r="5.6" style="fill:color-mix(in srgb, var(--fig-green) 35%, var(--fig-panel));stroke:none;stroke-width:0"/>
-  <circle cx="447.1" cy="190.1" r="9" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.4"/>
-  <circle cx="447.1" cy="190.1" r="5.6" style="fill:color-mix(in srgb, var(--fig-green) 35%, var(--fig-panel));stroke:none;stroke-width:0"/>
-  <circle cx="463.9" cy="135.8" r="9" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.4"/>
-  <circle cx="463.9" cy="135.8" r="5.6" style="fill:color-mix(in srgb, var(--fig-green) 35%, var(--fig-panel));stroke:none;stroke-width:0"/>
-  <circle cx="511.6" cy="105.1" r="9" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.4"/>
-  <circle cx="511.6" cy="105.1" r="5.6" style="fill:color-mix(in srgb, var(--fig-green) 35%, var(--fig-panel));stroke:none;stroke-width:0"/>
-  <circle cx="567.9" cy="112.2" r="9" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.4"/>
-  <circle cx="567.9" cy="112.2" r="5.6" style="fill:color-mix(in srgb, var(--fig-green) 35%, var(--fig-panel));stroke:none;stroke-width:0"/>
-  <circle cx="606.5" cy="153.8" r="9" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.4"/>
-  <circle cx="606.5" cy="153.8" r="5.6" style="fill:color-mix(in srgb, var(--fig-green) 35%, var(--fig-panel));stroke:none;stroke-width:0"/>
-  <circle cx="580" cy="186" r="12" style="fill:color-mix(in srgb, var(--fig-amber) 26%, var(--fig-panel));stroke:var(--fig-amber);stroke-width:1.3"/>
-  <circle cx="555" cy="229.3" r="12" style="fill:color-mix(in srgb, var(--fig-amber) 26%, var(--fig-panel));stroke:var(--fig-amber);stroke-width:1.3"/>
-  <circle cx="505" cy="229.3" r="12" style="fill:color-mix(in srgb, var(--fig-amber) 26%, var(--fig-panel));stroke:var(--fig-amber);stroke-width:1.3"/>
-  <circle cx="480" cy="186" r="12" style="fill:color-mix(in srgb, var(--fig-amber) 26%, var(--fig-panel));stroke:var(--fig-amber);stroke-width:1.3"/>
-  <circle cx="505" cy="142.7" r="12" style="fill:color-mix(in srgb, var(--fig-amber) 26%, var(--fig-panel));stroke:var(--fig-amber);stroke-width:1.3"/>
-  <circle cx="555" cy="142.7" r="12" style="fill:color-mix(in srgb, var(--fig-amber) 26%, var(--fig-panel));stroke:var(--fig-amber);stroke-width:1.3"/>
-  <circle cx="556.1" cy="225.2" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
-  <circle cx="561.1" cy="225.2" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
-  <circle cx="566.1" cy="225.2" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
-  <circle cx="480.2" cy="163.9" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
-  <circle cx="485.2" cy="163.9" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
-  <circle cx="490.2" cy="163.9" r="3" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
-  <text x="530" y="190" text-anchor="middle" class="immun-6-macrophage-granuloma-s" style="font-size:11px">감염</text>
-  <line x1="542" y1="178" x2="570" y2="156" style="fill:none;stroke:var(--fig-muted);stroke-width:1"/>
-  <circle cx="570" cy="156" r="2.2" style="fill:var(--fig-muted);stroke:none;stroke-width:0"/>
-  <text x="574" y="158" text-anchor="start" class="immun-6-macrophage-granuloma-s">감염된 대식세포</text>
-  <text x="530" y="272" text-anchor="middle" class="immun-6-macrophage-granuloma-s">유사 상피 세포·거대 세포</text>
-  <text x="530" y="304" text-anchor="middle" class="immun-6-macrophage-granuloma-s">T 세포 테두리</text>
-  <text x="530" y="334" text-anchor="middle" class="immun-6-macrophage-granuloma-s">섬유 조직</text>
-  <text x="360" y="388" text-anchor="middle" class="immun-6-macrophage-granuloma-b">봉쇄는 되지만 제거는 안 됨 / 조직 희생</text>
-  <text x="360" y="414" text-anchor="middle" class="immun-6-macrophage-granuloma-s">IFN-γ 나 TNF 가 모자라면 봉쇄가 풀린다.</text>
+  <line x1="360" y1="56" x2="360" y2="468" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+  <text x="180" y="34" text-anchor="middle" class="immun-6-macrophage-granuloma-b">① 대식세포 활성화</text>
+  <circle cx="150" cy="120" r="50" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:2"/>
+  <circle cx="150" cy="120" r="31" style="fill:color-mix(in srgb, var(--fig-green) 35%, var(--fig-panel));stroke:none;stroke-width:0"/>
+  <text x="150" y="126" text-anchor="middle" class="immun-6-macrophage-granuloma-b">Th1</text>
+  <circle cx="210" cy="280" r="84" style="fill:color-mix(in srgb, var(--fig-amber) 16%, var(--fig-panel));stroke:var(--fig-amber);stroke-width:2"/>
+  <text x="210" y="382" text-anchor="middle" class="immun-6-macrophage-granuloma-b">감염된 대식세포</text>
+  <polygon points="134,221 134,208.9 144.7,208.9 144.7,216.6 155.3,216.6 155.3,208.9 166,208.9 166,221" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <rect x="139.4" y="207.4" width="21.1" height="5" rx="2.5" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:0.8"/>
+  <line x1="150" y1="173" x2="150" y2="183.8" style="fill:none;stroke:var(--fig-green);stroke-width:3.6"/>
+  <line x1="150" y1="183.8" x2="141" y2="197" style="fill:none;stroke:var(--fig-green);stroke-width:3.6"/>
+  <line x1="150" y1="183.8" x2="159" y2="197" style="fill:none;stroke:var(--fig-green);stroke-width:3.6"/>
+  <text x="114" y="204" text-anchor="end" class="immun-6-macrophage-granuloma-b" style="fill:var(--fig-violet)">①</text>
+  <circle cx="196" cy="155" r="10" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.7"/>
+  <circle cx="204" cy="196" r="10" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.7"/>
+  <line x1="198" y1="165" x2="202" y2="186" style="fill:none;stroke:var(--fig-blue);stroke-width:2.6"/>
+  <text x="226" y="166" text-anchor="start" class="immun-6-macrophage-granuloma-b" style="fill:var(--fig-blue)">②</text>
+  <circle cx="208" cy="112" r="4.8" style="fill:var(--fig-violet);stroke:none;stroke-width:0"/>
+  <circle cx="228" cy="128" r="4.8" style="fill:var(--fig-violet);stroke:none;stroke-width:0"/>
+  <circle cx="246" cy="144" r="4.8" style="fill:var(--fig-violet);stroke:none;stroke-width:0"/>
+  <path d="M286 238 l-6 -20 l22 10 Z" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.5"/>
+  <path d="M196 104 Q 272 120 284 214" style="fill:none;stroke:var(--fig-violet);stroke-width:1.8"/>
+  <polygon points="285,216 279.3,207.7 288.2,206.5" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1"/>
+  <text x="266" y="142" text-anchor="start" class="immun-6-macrophage-granuloma-b" style="fill:var(--fig-violet)">③</text>
+  <path d="M292 252 Q 338 120 190 74" style="fill:none;stroke:var(--fig-green);stroke-width:2.2"/>
+  <polygon points="188,74 197.8,71.8 195.6,80.5" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
+  <text x="312" y="182" text-anchor="start" class="immun-6-macrophage-granuloma-b" style="fill:var(--fig-green)">④</text>
+  <circle cx="186" cy="266" r="21" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.6"/>
+  <text x="186" y="270" text-anchor="middle" class="immun-6-macrophage-granuloma-s" style="font-size:11px">소포</text>
+  <circle cx="240" cy="288" r="16" style="fill:color-mix(in srgb, var(--fig-teal) 24%, var(--fig-panel));stroke:var(--fig-teal);stroke-width:1.4"/>
+  <text x="242" y="292" text-anchor="middle" class="immun-6-macrophage-granuloma-s" style="font-size:11px">리소좀</text>
+  <line x1="208" y1="274" x2="214.2" y2="278.1" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <polygon points="220,282 216.1,275.2 212.2,281" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <polygon points="170,305 171.9,309.5 176.7,309.8 173,313 174.1,317.7 170,315.1 165.9,317.7 167,313 163.3,309.8 168.1,309.5" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:0.6"/>
+  <polygon points="256,237 257.9,241.5 262.7,241.8 259,245 260.1,249.7 256,247.2 251.9,249.7 253,245 249.3,241.8 254.1,241.5" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:0.6"/>
+  <text x="26" y="404" text-anchor="start" class="immun-6-macrophage-granuloma-s">① TCR–펩타이드–MHC Ⅱ급</text>
+  <text x="26" y="424" text-anchor="start" class="immun-6-macrophage-granuloma-s">② CD40L–CD40 접촉 신호</text>
+  <text x="26" y="444" text-anchor="start" class="immun-6-macrophage-granuloma-s">③ IFN-γ → 포식소체–리소좀 융합 ↑,</text>
+  <text x="26" y="464" text-anchor="start" class="immun-6-macrophage-granuloma-s">　　활성 산소·질소 중간체 ↑, MHC Ⅱ급·B7 ↑</text>
+  <text x="26" y="484" text-anchor="start" class="immun-6-macrophage-granuloma-s">④ IL-12 → Th1 을 더 밂 (양성 고리)</text>
+  <text x="540" y="34" text-anchor="middle" class="immun-6-macrophage-granuloma-b">② 육아종 — 가두기</text>
+  <circle cx="540" cy="200" r="124" style="fill:color-mix(in srgb, var(--fig-muted) 10%, var(--fig-panel));stroke:var(--fig-muted);stroke-width:2;stroke-dasharray:6 4"/>
+  <circle cx="540" cy="200" r="96" style="fill:color-mix(in srgb, var(--fig-green) 9%, var(--fig-panel));stroke:var(--fig-green);stroke-width:1.6"/>
+  <circle cx="540" cy="200" r="66" style="fill:color-mix(in srgb, var(--fig-amber) 14%, var(--fig-panel));stroke:var(--fig-amber);stroke-width:1.6"/>
+  <circle cx="617.4" cy="223.9" r="9" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <circle cx="617.4" cy="223.9" r="5.6" style="fill:color-mix(in srgb, var(--fig-green) 35%, var(--fig-panel));stroke:none;stroke-width:0"/>
+  <circle cx="583.9" cy="268.1" r="9" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <circle cx="583.9" cy="268.1" r="5.6" style="fill:color-mix(in srgb, var(--fig-green) 35%, var(--fig-panel));stroke:none;stroke-width:0"/>
+  <circle cx="529.9" cy="280.4" r="9" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <circle cx="529.9" cy="280.4" r="5.6" style="fill:color-mix(in srgb, var(--fig-green) 35%, var(--fig-panel));stroke:none;stroke-width:0"/>
+  <circle cx="480.6" cy="255" r="9" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <circle cx="480.6" cy="255" r="5.6" style="fill:color-mix(in srgb, var(--fig-green) 35%, var(--fig-panel));stroke:none;stroke-width:0"/>
+  <circle cx="459.1" cy="204" r="9" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <circle cx="459.1" cy="204" r="5.6" style="fill:color-mix(in srgb, var(--fig-green) 35%, var(--fig-panel));stroke:none;stroke-width:0"/>
+  <circle cx="475.5" cy="151" r="9" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <circle cx="475.5" cy="151" r="5.6" style="fill:color-mix(in srgb, var(--fig-green) 35%, var(--fig-panel));stroke:none;stroke-width:0"/>
+  <circle cx="522" cy="121" r="9" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <circle cx="522" cy="121" r="5.6" style="fill:color-mix(in srgb, var(--fig-green) 35%, var(--fig-panel));stroke:none;stroke-width:0"/>
+  <circle cx="577" cy="127.9" r="9" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <circle cx="577" cy="127.9" r="5.6" style="fill:color-mix(in srgb, var(--fig-green) 35%, var(--fig-panel));stroke:none;stroke-width:0"/>
+  <circle cx="614.7" cy="168.6" r="9" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <circle cx="614.7" cy="168.6" r="5.6" style="fill:color-mix(in srgb, var(--fig-green) 35%, var(--fig-panel));stroke:none;stroke-width:0"/>
+  <circle cx="582.1" cy="223" r="13" style="fill:color-mix(in srgb, var(--fig-amber) 26%, var(--fig-panel));stroke:var(--fig-amber);stroke-width:1.3"/>
+  <circle cx="541.1" cy="248" r="13" style="fill:color-mix(in srgb, var(--fig-amber) 26%, var(--fig-panel));stroke:var(--fig-amber);stroke-width:1.3"/>
+  <circle cx="499" cy="225" r="13" style="fill:color-mix(in srgb, var(--fig-amber) 26%, var(--fig-panel));stroke:var(--fig-amber);stroke-width:1.3"/>
+  <circle cx="497.9" cy="177" r="13" style="fill:color-mix(in srgb, var(--fig-amber) 26%, var(--fig-panel));stroke:var(--fig-amber);stroke-width:1.3"/>
+  <circle cx="538.9" cy="152" r="13" style="fill:color-mix(in srgb, var(--fig-amber) 26%, var(--fig-panel));stroke:var(--fig-amber);stroke-width:1.3"/>
+  <circle cx="581" cy="175" r="13" style="fill:color-mix(in srgb, var(--fig-amber) 26%, var(--fig-panel));stroke:var(--fig-amber);stroke-width:1.3"/>
+  <circle cx="536.1" cy="248" r="3.2" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <circle cx="541.1" cy="248" r="3.2" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <circle cx="546.1" cy="248" r="3.2" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <circle cx="533.9" cy="152" r="3.2" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <circle cx="538.9" cy="152" r="3.2" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <circle cx="543.9" cy="152" r="3.2" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
+  <circle cx="540" cy="200" r="22" style="fill:color-mix(in srgb, var(--fig-amber) 34%, var(--fig-panel));stroke:var(--fig-amber);stroke-width:1.8"/>
+  <circle cx="540" cy="200" r="9" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.4"/>
+  <circle cx="400" cy="360" r="7" style="fill:color-mix(in srgb, var(--fig-amber) 34%, var(--fig-panel));stroke:var(--fig-amber);stroke-width:1.4"/>
+  <text x="416" y="364" text-anchor="start" class="immun-6-macrophage-granuloma-s">감염된 대식세포 (가운데)</text>
+  <circle cx="400" cy="382" r="7" style="fill:color-mix(in srgb, var(--fig-amber) 26%, var(--fig-panel));stroke:var(--fig-amber);stroke-width:1.4"/>
+  <text x="416" y="386" text-anchor="start" class="immun-6-macrophage-granuloma-s">유사 상피 세포·다핵 거대 세포</text>
+  <circle cx="400" cy="404" r="7" style="fill:color-mix(in srgb, var(--fig-green) 30%, var(--fig-panel));stroke:var(--fig-green);stroke-width:1.4"/>
+  <text x="416" y="408" text-anchor="start" class="immun-6-macrophage-granuloma-s">T 세포 테두리</text>
+  <circle cx="400" cy="426" r="7" style="fill:color-mix(in srgb, var(--fig-muted) 16%, var(--fig-panel));stroke:var(--fig-muted);stroke-width:1.4"/>
+  <text x="416" y="430" text-anchor="start" class="immun-6-macrophage-granuloma-s">섬유 조직 (바깥)</text>
+  <text x="360" y="500" text-anchor="middle" class="immun-6-macrophage-granuloma-s">봉쇄는 되지만 제거는 안 됨 / 조직 희생 — IFN-γ 나 TNF 가 모자라면 봉쇄가 풀린다.</text>
 </svg>
-</div><figcaption><b>그림 면역학 6-9 대식세포 활성화와 육아종</b> Th1 세포가 IFN-γ 와 CD40L–CD40 접촉 신호로 감염된 대식세포의 살균력을 올리고, 대식세포가 내는 IL-12 가 Th1 분화를 더 미는 양성 고리를 이룬다. 제거되지 않으면 육아종으로 가둔다. 병원체는 소포 안에 사는 유형으로만 나타낸 모식도이다.</figcaption></figure>
+</div><figcaption><b>그림 면역학 6-9 대식세포 활성화와 육아종</b> Th1 세포가 IFN-γ 와 CD40L–CD40 접촉 신호로 감염된 대식세포의 살균력을 올리고, 대식세포가 내는 IL-12 가 Th1 분화를 더 미는 양성 고리를 이룬다. 제거되지 않으면 육아종으로 가둔다. 병원체는 세포 안의 소포에 사는 유형으로만 나타낸 모식도이다.</figcaption></figure>
 
 <h4 id="바로-확인-11" class="quick-h"><span class="qc-badge">바로 확인</span><span class="qc-note">방금 읽은 내용, 바로 점검하기</span></h4>
 <ol>
@@ -1919,11 +1924,11 @@
   <text x="390" y="242" text-anchor="start" class="immun-6-inhibitory-receptors-s">T 세포</text>
   <circle cx="470" cy="112" r="13" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.8"/>
   <line x1="470" y1="97" x2="470" y2="99" style="fill:none;stroke:var(--fig-violet);stroke-width:3"/>
-  <text x="470" y="140" text-anchor="middle" class="immun-6-inhibitory-receptors-s">PD-L1·PD-L2</text>
+  <text x="452" y="150" text-anchor="end" class="immun-6-inhibitory-receptors-s">PD-L1·PD-L2</text>
   <circle cx="470" cy="182" r="13" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.8"/>
   <line x1="470" y1="195" x2="470" y2="216" style="fill:none;stroke:var(--fig-violet);stroke-width:3"/>
   <line x1="470" y1="125" x2="470" y2="169" style="fill:none;stroke:var(--fig-violet);stroke-width:2.6"/>
-  <text x="470" y="232" text-anchor="middle" class="immun-6-inhibitory-receptors-s" style="fill:var(--fig-violet)">PD-1</text>
+  <text x="492" y="196" text-anchor="start" class="immun-6-inhibitory-receptors-s" style="fill:var(--fig-violet)">PD-1</text>
   <line x1="470" y1="227" x2="470" y2="260" style="fill:none;stroke:var(--fig-violet);stroke-width:3"/>
   <circle cx="452" cy="242" r="7" style="fill:var(--fig-panel);stroke:var(--fig-red);stroke-width:1.4"/>
   <text x="452" y="246" text-anchor="middle" class="immun-6-inhibitory-receptors-s" style="fill:var(--fig-red);font-size:11px;font-weight:700">P</text>
@@ -1945,13 +1950,11 @@
   <text x="650" y="248" text-anchor="middle" class="immun-6-inhibitory-receptors-s" style="fill:var(--fig-muted);font-size:11px">P</text>
   <line x1="642" y1="236" x2="658" y2="252" style="fill:none;stroke:var(--fig-red);stroke-width:2"/>
   <line x1="642" y1="252" x2="658" y2="236" style="fill:none;stroke:var(--fig-red);stroke-width:2"/>
-  <line x1="584" y1="262" x2="612.3" y2="254.1" style="fill:none;stroke:var(--fig-teal);stroke-width:1.8"/>
-  <polygon points="620,252 611.2,250.3 613.4,258" style="fill:var(--fig-teal);stroke:var(--fig-teal);stroke-width:1"/>
-  <text x="656" y="272" text-anchor="end" class="immun-6-inhibitory-receptors-s" style="fill:var(--fig-red)">인산기가 지워짐</text>
+  <line x1="584" y1="264" x2="616" y2="254" style="fill:none;stroke:var(--fig-red);stroke-width:2"/>
+  <line x1="613.6" y1="246.4" x2="618.4" y2="261.6" style="fill:none;stroke:var(--fig-red);stroke-width:2.6"/>
+  <text x="694" y="312" text-anchor="end" class="immun-6-inhibitory-receptors-s" style="fill:var(--fig-red)">인산기가 지워짐</text>
   <text x="540" y="376" text-anchor="middle" class="immun-6-inhibitory-receptors-s">작동 장소: 말초 조직, 효과기 단계</text>
-  <text x="360" y="428" text-anchor="middle" class="immun-6-inhibitory-receptors-s">억제는 막대 끝, 활성은 화살표. 억제의 세기는 기구가 다르므로 함께 비교한다.</text>
-  <line x1="214" y1="420" x2="244" y2="420" style="fill:none;stroke:var(--fig-red);stroke-width:2"/>
-  <line x1="244" y1="411" x2="244" y2="429" style="fill:none;stroke:var(--fig-red);stroke-width:2.6"/>
+  <text x="360" y="430" text-anchor="middle" class="immun-6-inhibitory-receptors-s">두 브레이크는 기구가 다르므로 작동 단계와 결손의 결과도 다르다.</text>
 </svg>
 </div><figcaption><b>그림 면역학 6-10 두 억제 수용체의 작동 원리 — 리간드 경쟁과 인산기 지우기</b> CTLA-4 는 CD28 과 같은 리간드인 B7 을 더 센 친화도로 가로채 신호 2 를 줄이고, PD-1 은 ITIM·ITSM 에 SHP-2 를 불러 TCR·CD28 의 인산기를 지운다. 크기 비는 실제와 다르다.</figcaption></figure>
 
@@ -2020,7 +2023,7 @@
 </tbody></table></div>
 <p>탈진에서 중요한 점 세 가지. ① <strong>기능 상실에 순서가 있다</strong> — 먼저 IL-2 를 잃고, 다음 TNF, 마지막으로 IFN-γ 와 세포 독성을 잃는다. 그래서 &quot;탈진 정도&quot;를 몇 가지 사이토카인을 동시에 내는 세포의 비율(다기능성)로 잰다. ② <strong>되돌릴 수 있는 정도가 상태에 따라 다르다</strong> — 억제 수용체 신호를 막으면 덜 진행된 세포는 기능을 상당히 되찾지만, 깊이 진행된 세포는 염색질 수준의 변화 때문에 잘 되돌아오지 않는다. ③ 탈진 세포 집단은 한 덩어리가 아니라 <strong>위계</strong>를 이루는 것으로 보인다 — <strong>줄기세포 같은 전구 세포</strong>(증식과 재공급을 맡는 소수)와 그 자손인 <strong>말단 세포</strong>다. 반응을 되살릴 수 있는지는 주로 이 전구 세포가 남아 있는지에 달려 있다. 다만 이 위계를 몇 단계로 나눌지, 각 단계를 어떤 표지로 가를지, 그리고 어디까지가 되돌릴 수 있는 상태인지는 <strong>아직 연구가 진행 중인 영역</strong>이고 모델·조직마다 결과가 다르다(STEP 5).</p>
 <p><strong>왜 이런 상태가 있는가.</strong> 끝나지 않는 자극에 효과기 기능을 최대로 유지하면 조직 손상이 걷잡을 수 없다. 탈진은 &quot;완전한 제거를 포기하는 대신 손상을 줄이는&quot; 타협으로 볼 수 있다 — ⑪ 의 육아종과 같은 성격의 타협이다.</p>
-<figure class="fig" id="fig-immun-6-exhaustion-progression"><div class="fig-art"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" role="img" aria-labelledby="t-immun-6-exhaustion-progression d-immun-6-exhaustion-progression">
+<figure class="fig" id="fig-immun-6-exhaustion-progression"><div class="fig-art"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 580" role="img" aria-labelledby="t-immun-6-exhaustion-progression d-immun-6-exhaustion-progression">
   <title id="t-immun-6-exhaustion-progression">그림 면역학 6-11 탈진의 진행 — 기능 상실의 순서와 집단의 위계</title>
   <desc id="d-immun-6-exhaustion-progression">항원 자극이 이어지면 IL-2, TNF, IFN-γ·세포 독성의 순서로 기능을 잃고 억제 수용체가 함께 오른다. 아래는 전구 세포와 말단 세포의 위계. 곡선은 순서를 보이는 모식이며 실제 측정값이 아니다.</desc>
   <style>.immun-6-exhaustion-progression-t{font-size:15px;fill:var(--fig-ink)} .immun-6-exhaustion-progression-s{font-size:14px;fill:var(--fig-muted)} .immun-6-exhaustion-progression-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .immun-6-exhaustion-progression-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .immun-6-exhaustion-progression-m{font-size:14px;fill:var(--fig-ink)}</style>
@@ -2052,36 +2055,39 @@
   <text x="351" y="294" text-anchor="middle" class="immun-6-exhaustion-progression-t">항원 자극이 이어진 기간 (주)</text>
   <text x="48" y="160" text-anchor="middle" class="immun-6-exhaustion-progression-t" transform="rotate(-90 48 160)">능력 (최대 = 1)</text>
   <polyline points="96,67.8 97.7,68.2 99.4,68.7 101.1,69.1 102.8,69.6 104.5,70.1 106.2,70.6 107.9,71.2 109.6,71.8 111.4,72.4 113.1,73 114.8,73.7 116.5,74.4 118.2,75.1 119.9,75.9 121.6,76.7 123.3,77.5 125,78.4 126.7,79.3 128.4,80.3 130.1,81.2 131.8,82.3 133.5,83.4 135.2,84.5 136.9,85.7 138.6,86.9 140.3,88.2 142.1,89.5 143.8,90.8 145.5,92.3 147.2,93.7 148.9,95.3 150.6,96.9 152.3,98.5 154,100.2 155.7,101.9 157.4,103.7 159.1,105.6 160.8,107.5 162.5,109.5 164.2,111.5 165.9,113.6 167.6,115.7 169.3,117.9 171.1,120.1 172.8,122.3 174.5,124.7 176.2,127 177.9,129.4 179.6,131.9 181.3,134.4 183,136.9 184.7,139.4 186.4,142 188.1,144.6 189.8,147.2 191.5,149.9 193.2,152.5 194.9,155.2 196.6,157.9 198.3,160.5 200,163.2 201.8,165.9 203.5,168.5 205.2,171.2 206.9,173.8 208.6,176.4 210.3,179 212,181.6 213.7,184.1 215.4,186.6 217.1,189.1 218.8,191.5 220.5,193.9 222.2,196.3 223.9,198.6 225.6,200.8 227.3,203 229,205.2 230.7,207.3 232.5,209.3 234.2,211.3 235.9,213.3 237.6,215.2 239.3,217 241,218.8 242.7,220.5 244.4,222.2 246.1,223.8 247.8,225.3 249.5,226.9 251.2,228.3 252.9,229.7 254.6,231.1 256.3,232.4 258,233.6 259.7,234.8 261.5,236 263.2,237.1 264.9,238.1 266.6,239.2 268.3,240.1 270,241.1 271.7,242 273.4,242.8 275.1,243.6 276.8,244.4 278.5,245.2 280.2,245.9 281.9,246.6 283.6,247.2 285.3,247.9 287,248.5 288.7,249 290.4,249.6 292.2,250.1 293.9,250.6 295.6,251 297.3,251.5 299,251.9 300.7,252.3 302.4,252.7 304.1,253.1 305.8,253.4 307.5,253.8 309.2,254.1 310.9,254.4 312.6,254.7 314.3,254.9 316,255.2 317.7,255.4 319.4,255.7 321.2,255.9 322.9,256.1 324.6,256.3 326.3,256.5 328,256.7 329.7,256.8 331.4,257 333.1,257.2 334.8,257.3 336.5,257.4 338.2,257.6 339.9,257.7 341.6,257.8 343.3,257.9 345,258 346.7,258.1 348.4,258.2 350.1,258.3 351.9,258.4 353.6,258.5 355.3,258.6 357,258.6 358.7,258.7 360.4,258.8 362.1,258.8 363.8,258.9 365.5,259 367.2,259 368.9,259.1 370.6,259.1 372.3,259.2 374,259.2 375.7,259.2 377.4,259.3 379.1,259.3 380.8,259.4 382.6,259.4 384.3,259.4 386,259.5 387.7,259.5 389.4,259.5 391.1,259.5 392.8,259.6 394.5,259.6 396.2,259.6 397.9,259.6 399.6,259.6 401.3,259.7 403,259.7 404.7,259.7 406.4,259.7 408.1,259.7 409.8,259.7 411.6,259.8 413.3,259.8 415,259.8 416.7,259.8 418.4,259.8 420.1,259.8 421.8,259.8 423.5,259.8 425.2,259.8 426.9,259.8 428.6,259.9 430.3,259.9 432,259.9 433.7,259.9 435.4,259.9 437.1,259.9 438.8,259.9 440.5,259.9 442.3,259.9 444,259.9 445.7,259.9 447.4,259.9 449.1,259.9 450.8,259.9 452.5,259.9 454.2,259.9 455.9,259.9 457.6,259.9 459.3,259.9 461,259.9 462.7,260 464.4,260 466.1,260 467.8,260 469.5,260 471.3,260 473,260 474.7,260 476.4,260 478.1,260 479.8,260 481.5,260 483.2,260 484.9,260 486.6,260 488.3,260 490,260 491.7,260 493.4,260 495.1,260 496.8,260 498.5,260 500.2,260 502,260 503.7,260 505.4,260 507.1,260 508.8,260 510.5,260 512.2,260 513.9,260 515.6,260 517.3,260 519,260 520.7,260 522.4,260 524.1,260 525.8,260 527.5,260 529.2,260 530.9,260 532.7,260 534.4,260 536.1,260 537.8,260 539.5,260 541.2,260 542.9,260 544.6,260 546.3,260 548,260 549.7,260 551.4,260 553.1,260 554.8,260 556.5,260 558.2,260 559.9,260 561.7,260 563.4,260 565.1,260 566.8,260 568.5,260 570.2,260 571.9,260 573.6,260 575.3,260 577,260 578.7,260 580.4,260 582.1,260 583.8,260 585.5,260 587.2,260 588.9,260 590.6,260 592.4,260 594.1,260 595.8,260 597.5,260 599.2,260 600.9,260 602.6,260 604.3,260 606,260" style="fill:none;stroke:var(--fig-violet);stroke-width:2.6"/>
-  <text x="206" y="88" text-anchor="start" class="immun-6-exhaustion-progression-s" style="fill:var(--fig-violet)">IL-2</text>
   <polyline points="96,60.3 97.7,60.3 99.4,60.4 101.1,60.4 102.8,60.4 104.5,60.4 106.2,60.5 107.9,60.5 109.6,60.5 111.4,60.5 113.1,60.6 114.8,60.6 116.5,60.6 118.2,60.7 119.9,60.7 121.6,60.7 123.3,60.8 125,60.8 126.7,60.9 128.4,60.9 130.1,61 131.8,61 133.5,61.1 135.2,61.1 136.9,61.2 138.6,61.3 140.3,61.3 142.1,61.4 143.8,61.5 145.5,61.6 147.2,61.6 148.9,61.7 150.6,61.8 152.3,61.9 154,62 155.7,62.1 157.4,62.3 159.1,62.4 160.8,62.5 162.5,62.6 164.2,62.8 165.9,62.9 167.6,63.1 169.3,63.3 171.1,63.4 172.8,63.6 174.5,63.8 176.2,64 177.9,64.2 179.6,64.5 181.3,64.7 183,65 184.7,65.2 186.4,65.5 188.1,65.8 189.8,66.1 191.5,66.4 193.2,66.8 194.9,67.1 196.6,67.5 198.3,67.9 200,68.3 201.8,68.8 203.5,69.2 205.2,69.7 206.9,70.2 208.6,70.7 210.3,71.3 212,71.9 213.7,72.5 215.4,73.1 217.1,73.8 218.8,74.5 220.5,75.3 222.2,76 223.9,76.8 225.6,77.7 227.3,78.6 229,79.5 230.7,80.4 232.5,81.5 234.2,82.5 235.9,83.6 237.6,84.7 239.3,85.9 241,87.1 242.7,88.4 244.4,89.7 246.1,91.1 247.8,92.6 249.5,94 251.2,95.6 252.9,97.2 254.6,98.8 256.3,100.5 258,102.3 259.7,104.1 261.5,106 263.2,107.9 264.9,109.9 266.6,111.9 268.3,114 270,116.1 271.7,118.3 273.4,120.5 275.1,122.8 276.8,125.1 278.5,127.5 280.2,129.9 281.9,132.4 283.6,134.9 285.3,137.4 287,139.9 288.7,142.5 290.4,145.1 292.2,147.8 293.9,150.4 295.6,153.1 297.3,155.7 299,158.4 300.7,161.1 302.4,163.7 304.1,166.4 305.8,169.1 307.5,171.7 309.2,174.3 310.9,177 312.6,179.5 314.3,182.1 316,184.6 317.7,187.1 319.4,189.6 321.2,192 322.9,194.4 324.6,196.7 326.3,199 328,201.3 329.7,203.5 331.4,205.6 333.1,207.7 334.8,209.7 336.5,211.7 338.2,213.7 339.9,215.5 341.6,217.4 343.3,219.1 345,220.8 346.7,222.5 348.4,224.1 350.1,225.6 351.9,227.1 353.6,228.6 355.3,230 357,231.3 358.7,232.6 360.4,233.8 362.1,235 363.8,236.2 365.5,237.3 367.2,238.3 368.9,239.4 370.6,240.3 372.3,241.3 374,242.1 375.7,243 377.4,243.8 379.1,244.6 380.8,245.3 382.6,246 384.3,246.7 386,247.4 387.7,248 389.4,248.6 391.1,249.1 392.8,249.7 394.5,250.2 396.2,250.7 397.9,251.1 399.6,251.6 401.3,252 403,252.4 404.7,252.8 406.4,253.1 408.1,253.5 409.8,253.8 411.6,254.1 413.3,254.4 415,254.7 416.7,255 418.4,255.2 420.1,255.5 421.8,255.7 423.5,255.9 425.2,256.1 426.9,256.3 428.6,256.5 430.3,256.7 432,256.9 433.7,257 435.4,257.2 437.1,257.3 438.8,257.5 440.5,257.6 442.3,257.7 444,257.8 445.7,257.9 447.4,258.1 449.1,258.2 450.8,258.3 452.5,258.3 454.2,258.4 455.9,258.5 457.6,258.6 459.3,258.7 461,258.7 462.7,258.8 464.4,258.9 466.1,258.9 467.8,259 469.5,259 471.3,259.1 473,259.1 474.7,259.2 476.4,259.2 478.1,259.3 479.8,259.3 481.5,259.3 483.2,259.4 484.9,259.4 486.6,259.4 488.3,259.5 490,259.5 491.7,259.5 493.4,259.5 495.1,259.6 496.8,259.6 498.5,259.6 500.2,259.6 502,259.6 503.7,259.7 505.4,259.7 507.1,259.7 508.8,259.7 510.5,259.7 512.2,259.7 513.9,259.8 515.6,259.8 517.3,259.8 519,259.8 520.7,259.8 522.4,259.8 524.1,259.8 525.8,259.8 527.5,259.8 529.2,259.8 530.9,259.9 532.7,259.9 534.4,259.9 536.1,259.9 537.8,259.9 539.5,259.9 541.2,259.9 542.9,259.9 544.6,259.9 546.3,259.9 548,259.9 549.7,259.9 551.4,259.9 553.1,259.9 554.8,259.9 556.5,259.9 558.2,259.9 559.9,259.9 561.7,259.9 563.4,259.9 565.1,260 566.8,260 568.5,260 570.2,260 571.9,260 573.6,260 575.3,260 577,260 578.7,260 580.4,260 582.1,260 583.8,260 585.5,260 587.2,260 588.9,260 590.6,260 592.4,260 594.1,260 595.8,260 597.5,260 599.2,260 600.9,260 602.6,260 604.3,260 606,260" style="fill:none;stroke:var(--fig-blue);stroke-width:2.6"/>
-  <text x="308" y="136" text-anchor="start" class="immun-6-exhaustion-progression-s" style="fill:var(--fig-blue)">TNF</text>
   <polyline points="96,60 97.7,60 99.4,60 101.1,60 102.8,60 104.5,60 106.2,60 107.9,60 109.6,60 111.4,60 113.1,60 114.8,60 116.5,60 118.2,60 119.9,60 121.6,60 123.3,60 125,60 126.7,60 128.4,60 130.1,60 131.8,60 133.5,60 135.2,60 136.9,60 138.6,60 140.3,60 142.1,60 143.8,60 145.5,60 147.2,60 148.9,60 150.6,60 152.3,60 154,60 155.7,60 157.4,60 159.1,60 160.8,60 162.5,60 164.2,60 165.9,60 167.6,60 169.3,60 171.1,60 172.8,60 174.5,60 176.2,60.1 177.9,60.1 179.6,60.1 181.3,60.1 183,60.1 184.7,60.1 186.4,60.1 188.1,60.1 189.8,60.1 191.5,60.1 193.2,60.1 194.9,60.1 196.6,60.1 198.3,60.1 200,60.1 201.8,60.1 203.5,60.1 205.2,60.1 206.9,60.1 208.6,60.1 210.3,60.1 212,60.2 213.7,60.2 215.4,60.2 217.1,60.2 218.8,60.2 220.5,60.2 222.2,60.2 223.9,60.2 225.6,60.2 227.3,60.3 229,60.3 230.7,60.3 232.5,60.3 234.2,60.3 235.9,60.3 237.6,60.3 239.3,60.4 241,60.4 242.7,60.4 244.4,60.4 246.1,60.5 247.8,60.5 249.5,60.5 251.2,60.5 252.9,60.6 254.6,60.6 256.3,60.6 258,60.7 259.7,60.7 261.5,60.7 263.2,60.8 264.9,60.8 266.6,60.9 268.3,60.9 270,61 271.7,61 273.4,61.1 275.1,61.1 276.8,61.2 278.5,61.2 280.2,61.3 281.9,61.4 283.6,61.5 285.3,61.5 287,61.6 288.7,61.7 290.4,61.8 292.2,61.9 293.9,62 295.6,62.1 297.3,62.2 299,62.3 300.7,62.5 302.4,62.6 304.1,62.8 305.8,62.9 307.5,63.1 309.2,63.2 310.9,63.4 312.6,63.6 314.3,63.8 316,64 317.7,64.2 319.4,64.4 321.2,64.7 322.9,64.9 324.6,65.2 326.3,65.4 328,65.7 329.7,66 331.4,66.4 333.1,66.7 334.8,67.1 336.5,67.4 338.2,67.8 339.9,68.2 341.6,68.7 343.3,69.1 345,69.6 346.7,70.1 348.4,70.6 350.1,71.2 351.9,71.8 353.6,72.4 355.3,73 357,73.7 358.7,74.4 360.4,75.1 362.1,75.9 363.8,76.7 365.5,77.5 367.2,78.4 368.9,79.3 370.6,80.2 372.3,81.2 374,82.3 375.7,83.3 377.4,84.5 379.1,85.6 380.8,86.9 382.6,88.1 384.3,89.4 386,90.8 387.7,92.2 389.4,93.7 391.1,95.2 392.8,96.8 394.5,98.5 396.2,100.1 397.9,101.9 399.6,103.7 401.3,105.5 403,107.4 404.7,109.4 406.4,111.4 408.1,113.5 409.8,115.6 411.6,117.8 413.3,120 415,122.3 416.7,124.6 418.4,127 420.1,129.4 421.8,131.8 423.5,134.3 425.2,136.8 426.9,139.4 428.6,141.9 430.3,144.5 432,147.2 433.7,149.8 435.4,152.5 437.1,155.1 438.8,157.8 440.5,160.5 442.3,163.1 444,165.8 445.7,168.5 447.4,171.1 449.1,173.8 450.8,176.4 452.5,179 454.2,181.5 455.9,184.1 457.6,186.6 459.3,189 461,191.5 462.7,193.9 464.4,196.2 466.1,198.5 467.8,200.8 469.5,203 471.3,205.1 473,207.2 474.7,209.3 476.4,211.3 478.1,213.2 479.8,215.1 481.5,217 483.2,218.7 484.9,220.5 486.6,222.1 488.3,223.7 490,225.3 491.7,226.8 493.4,228.3 495.1,229.7 496.8,231 498.5,232.3 500.2,233.6 502,234.8 503.7,235.9 505.4,237 507.1,238.1 508.8,239.1 510.5,240.1 512.2,241 513.9,241.9 515.6,242.8 517.3,243.6 519,244.4 520.7,245.2 522.4,245.9 524.1,246.6 525.8,247.2 527.5,247.9 529.2,248.4 530.9,249 532.7,249.6 534.4,250.1 536.1,250.6 537.8,251 539.5,251.5 541.2,251.9 542.9,252.3 544.6,252.7 546.3,253.1 548,253.4 549.7,253.8 551.4,254.1 553.1,254.4 554.8,254.7 556.5,254.9 558.2,255.2 559.9,255.4 561.7,255.7 563.4,255.9 565.1,256.1 566.8,256.3 568.5,256.5 570.2,256.7 571.9,256.8 573.6,257 575.3,257.2 577,257.3 578.7,257.4 580.4,257.6 582.1,257.7 583.8,257.8 585.5,257.9 587.2,258 588.9,258.1 590.6,258.2 592.4,258.3 594.1,258.4 595.8,258.5 597.5,258.6 599.2,258.6 600.9,258.7 602.6,258.8 604.3,258.8 606,258.9" style="fill:none;stroke:var(--fig-teal);stroke-width:2.6"/>
-  <text x="448.2" y="184" text-anchor="start" class="immun-6-exhaustion-progression-s" style="fill:var(--fig-teal)">IFN-γ·세포 독성</text>
   <polyline points="96,232.1 97.7,231.5 99.4,230.9 101.1,230.3 102.8,229.6 104.5,229 106.2,228.4 107.9,227.7 109.6,227.1 111.4,226.4 113.1,225.7 114.8,225 116.5,224.3 118.2,223.6 119.9,222.8 121.6,222.1 123.3,221.3 125,220.6 126.7,219.8 128.4,219 130.1,218.2 131.8,217.4 133.5,216.6 135.2,215.8 136.9,214.9 138.6,214.1 140.3,213.2 142.1,212.3 143.8,211.4 145.5,210.5 147.2,209.6 148.9,208.7 150.6,207.8 152.3,206.8 154,205.9 155.7,204.9 157.4,203.9 159.1,202.9 160.8,201.9 162.5,200.9 164.2,199.9 165.9,198.9 167.6,197.8 169.3,196.8 171.1,195.7 172.8,194.7 174.5,193.6 176.2,192.5 177.9,191.4 179.6,190.3 181.3,189.2 183,188.1 184.7,187 186.4,185.9 188.1,184.7 189.8,183.6 191.5,182.4 193.2,181.3 194.9,180.1 196.6,178.9 198.3,177.7 200,176.6 201.8,175.4 203.5,174.2 205.2,173 206.9,171.8 208.6,170.6 210.3,169.4 212,168.2 213.7,167 215.4,165.8 217.1,164.6 218.8,163.3 220.5,162.1 222.2,160.9 223.9,159.7 225.6,158.5 227.3,157.3 229,156 230.7,154.8 232.5,153.6 234.2,152.4 235.9,151.2 237.6,150 239.3,148.8 241,147.6 242.7,146.4 244.4,145.2 246.1,144 247.8,142.8 249.5,141.7 251.2,140.5 252.9,139.3 254.6,138.2 256.3,137 258,135.9 259.7,134.7 261.5,133.6 263.2,132.5 264.9,131.3 266.6,130.2 268.3,129.1 270,128 271.7,126.9 273.4,125.9 275.1,124.8 276.8,123.7 278.5,122.7 280.2,121.6 281.9,120.6 283.6,119.6 285.3,118.6 287,117.6 288.7,116.6 290.4,115.6 292.2,114.6 293.9,113.7 295.6,112.7 297.3,111.8 299,110.8 300.7,109.9 302.4,109 304.1,108.1 305.8,107.2 307.5,106.4 309.2,105.5 310.9,104.7 312.6,103.8 314.3,103 316,102.2 317.7,101.4 319.4,100.6 321.2,99.8 322.9,99 324.6,98.3 326.3,97.5 328,96.8 329.7,96.1 331.4,95.4 333.1,94.6 334.8,94 336.5,93.3 338.2,92.6 339.9,92 341.6,91.3 343.3,90.7 345,90 346.7,89.4 348.4,88.8 350.1,88.2 351.9,87.6 353.6,87.1 355.3,86.5 357,85.9 358.7,85.4 360.4,84.9 362.1,84.3 363.8,83.8 365.5,83.3 367.2,82.8 368.9,82.3 370.6,81.9 372.3,81.4 374,80.9 375.7,80.5 377.4,80 379.1,79.6 380.8,79.2 382.6,78.8 384.3,78.3 386,77.9 387.7,77.6 389.4,77.2 391.1,76.8 392.8,76.4 394.5,76.1 396.2,75.7 397.9,75.4 399.6,75 401.3,74.7 403,74.4 404.7,74 406.4,73.7 408.1,73.4 409.8,73.1 411.6,72.8 413.3,72.5 415,72.2 416.7,72 418.4,71.7 420.1,71.4 421.8,71.2 423.5,70.9 425.2,70.7 426.9,70.4 428.6,70.2 430.3,70 432,69.7 433.7,69.5 435.4,69.3 437.1,69.1 438.8,68.9 440.5,68.7 442.3,68.5 444,68.3 445.7,68.1 447.4,67.9 449.1,67.7 450.8,67.5 452.5,67.4 454.2,67.2 455.9,67 457.6,66.9 459.3,66.7 461,66.5 462.7,66.4 464.4,66.2 466.1,66.1 467.8,66 469.5,65.8 471.3,65.7 473,65.5 474.7,65.4 476.4,65.3 478.1,65.2 479.8,65 481.5,64.9 483.2,64.8 484.9,64.7 486.6,64.6 488.3,64.5 490,64.4 491.7,64.3 493.4,64.2 495.1,64.1 496.8,64 498.5,63.9 500.2,63.8 502,63.7 503.7,63.6 505.4,63.5 507.1,63.4 508.8,63.4 510.5,63.3 512.2,63.2 513.9,63.1 515.6,63.1 517.3,63 519,62.9 520.7,62.8 522.4,62.8 524.1,62.7 525.8,62.6 527.5,62.6 529.2,62.5 530.9,62.5 532.7,62.4 534.4,62.3 536.1,62.3 537.8,62.2 539.5,62.2 541.2,62.1 542.9,62.1 544.6,62 546.3,62 548,61.9 549.7,61.9 551.4,61.8 553.1,61.8 554.8,61.8 556.5,61.7 558.2,61.7 559.9,61.6 561.7,61.6 563.4,61.6 565.1,61.5 566.8,61.5 568.5,61.5 570.2,61.4 571.9,61.4 573.6,61.3 575.3,61.3 577,61.3 578.7,61.3 580.4,61.2 582.1,61.2 583.8,61.2 585.5,61.1 587.2,61.1 588.9,61.1 590.6,61.1 592.4,61 594.1,61 595.8,61 597.5,61 599.2,60.9 600.9,60.9 602.6,60.9 604.3,60.9 606,60.9" style="fill:none;stroke:var(--fig-red);stroke-width:2.6;stroke-dasharray:6 4"/>
-  <text x="491.2" y="96" text-anchor="end" class="immun-6-exhaustion-progression-s" style="fill:var(--fig-red)">억제 수용체 발현</text>
-  <text x="491.2" y="120" text-anchor="end" class="immun-6-exhaustion-progression-s" style="fill:var(--fig-red)">(PD-1, LAG-3, TIM-3, TIGIT)</text>
   <text x="159.8" y="236" text-anchor="middle" class="immun-6-exhaustion-progression-s">먼저 잃음</text>
   <text x="504" y="236" text-anchor="middle" class="immun-6-exhaustion-progression-s">나중에 잃음</text>
   <line x1="204.4" y1="248" x2="445" y2="248" style="fill:none;stroke:var(--fig-muted);stroke-width:1.4"/>
   <polygon points="453,248 445,244 445,252" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1"/>
-  <line x1="40" y1="320" x2="680" y2="320" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
-  <text x="360" y="350" text-anchor="middle" class="immun-6-exhaustion-progression-b">탈진 집단의 위계</text>
-  <circle cx="200" cy="430" r="42" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:2"/>
-  <circle cx="200" cy="430" r="26" style="fill:color-mix(in srgb, var(--fig-teal) 35%, var(--fig-panel));stroke:none;stroke-width:0"/>
-  <text x="200" y="494" text-anchor="middle" class="immun-6-exhaustion-progression-b">줄기세포 같은 전구 세포</text>
-  <text x="200" y="512" text-anchor="middle" class="immun-6-exhaustion-progression-s">증식·자기 재생, 억제 수용체 중간</text>
-  <path d="M164 406 Q 198 338 234 404" style="fill:none;stroke:var(--fig-teal);stroke-width:2"/>
-  <polygon points="234,404 226.1,397.7 234.3,393.9" style="fill:var(--fig-teal);stroke:var(--fig-teal);stroke-width:1"/>
-  <text x="200" y="352" text-anchor="middle" class="immun-6-exhaustion-progression-s" style="fill:var(--fig-teal)">자기 재생</text>
-  <line x1="246" y1="430" x2="446" y2="430" style="fill:none;stroke:var(--fig-ink);stroke-width:2"/>
-  <polygon points="454,430 446,426 446,434" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
-  <circle cx="500" cy="430" r="42" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:2"/>
-  <circle cx="500" cy="430" r="26" style="fill:color-mix(in srgb, var(--fig-violet) 35%, var(--fig-panel));stroke:none;stroke-width:0"/>
-  <text x="500" y="494" text-anchor="middle" class="immun-6-exhaustion-progression-b">말단 세포</text>
-  <text x="500" y="512" text-anchor="middle" class="immun-6-exhaustion-progression-s">증식 못 함, 억제 수용체 높음</text>
-  <text x="200" y="372" text-anchor="middle" class="immun-6-exhaustion-progression-s" style="fill:var(--fig-red)">억제 수용체 차단에 반응</text>
-  <text x="640" y="390" text-anchor="end" class="immun-6-exhaustion-progression-s">(위계의 단계 수와 표지는</text>
-  <text x="640" y="408" text-anchor="end" class="immun-6-exhaustion-progression-s">아직 연구가 진행 중이다)</text>
+  <line x1="190" y1="317" x2="214" y2="317" style="fill:none;stroke:var(--fig-violet);stroke-width:2.6"/>
+  <text x="220" y="322" text-anchor="start" class="immun-6-exhaustion-progression-s" style="fill:var(--fig-violet)">IL-2</text>
+  <line x1="282" y1="317" x2="306" y2="317" style="fill:none;stroke:var(--fig-blue);stroke-width:2.6"/>
+  <text x="312" y="322" text-anchor="start" class="immun-6-exhaustion-progression-s" style="fill:var(--fig-blue)">TNF</text>
+  <line x1="372" y1="317" x2="396" y2="317" style="fill:none;stroke:var(--fig-teal);stroke-width:2.6"/>
+  <text x="402" y="322" text-anchor="start" class="immun-6-exhaustion-progression-s" style="fill:var(--fig-teal)">IFN-γ·세포 독성</text>
+  <line x1="195" y1="341" x2="219" y2="341" style="fill:none;stroke:var(--fig-red);stroke-width:2.6;stroke-dasharray:6 4"/>
+  <text x="225" y="346" text-anchor="start" class="immun-6-exhaustion-progression-s" style="fill:var(--fig-red)">억제 수용체 발현 (PD-1, LAG-3, TIM-3, TIGIT)</text>
+  <line x1="40" y1="372" x2="680" y2="372" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+  <text x="360" y="398" text-anchor="middle" class="immun-6-exhaustion-progression-b">탈진 집단의 위계</text>
+  <circle cx="200" cy="476" r="42" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:2"/>
+  <circle cx="200" cy="476" r="26" style="fill:color-mix(in srgb, var(--fig-teal) 35%, var(--fig-panel));stroke:none;stroke-width:0"/>
+  <text x="200" y="540" text-anchor="middle" class="immun-6-exhaustion-progression-b">줄기세포 같은 전구 세포</text>
+  <text x="200" y="558" text-anchor="middle" class="immun-6-exhaustion-progression-s">증식·자기 재생, 억제 수용체 중간</text>
+  <path d="M164 452 Q 198 384 234 450" style="fill:none;stroke:var(--fig-teal);stroke-width:2"/>
+  <polygon points="234,450 226.1,443.7 234.3,439.9" style="fill:var(--fig-teal);stroke:var(--fig-teal);stroke-width:1"/>
+  <text x="200" y="398" text-anchor="middle" class="immun-6-exhaustion-progression-s" style="fill:var(--fig-teal)">자기 재생</text>
+  <line x1="246" y1="476" x2="446" y2="476" style="fill:none;stroke:var(--fig-ink);stroke-width:2"/>
+  <polygon points="454,476 446,472 446,480" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <circle cx="500" cy="476" r="42" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:2"/>
+  <circle cx="500" cy="476" r="26" style="fill:color-mix(in srgb, var(--fig-violet) 35%, var(--fig-panel));stroke:none;stroke-width:0"/>
+  <text x="500" y="540" text-anchor="middle" class="immun-6-exhaustion-progression-b">말단 세포</text>
+  <text x="500" y="558" text-anchor="middle" class="immun-6-exhaustion-progression-s">증식 못 함, 억제 수용체 높음</text>
+  <text x="200" y="418" text-anchor="middle" class="immun-6-exhaustion-progression-s" style="fill:var(--fig-red)">억제 수용체 차단에 반응</text>
+  <text x="680" y="420" text-anchor="end" class="immun-6-exhaustion-progression-s">(위계의 단계 수와 표지는</text>
+  <text x="680" y="438" text-anchor="end" class="immun-6-exhaustion-progression-s">아직 연구가 진행 중이다)</text>
 </svg>
 </div><figcaption><b>그림 면역학 6-11 탈진의 진행 — 기능 상실의 순서와 집단의 위계</b> 항원 자극이 이어지면 IL-2, TNF, IFN-γ·세포 독성의 순서로 기능을 잃고 억제 수용체가 함께 오른다. 아래는 전구 세포와 말단 세포의 위계. 곡선은 순서를 보이는 모식이며 실제 측정값이 아니다.</figcaption></figure>
 
@@ -2156,24 +2162,22 @@
   <circle cx="304" cy="108" r="13" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.6"/>
   <circle cx="304" cy="108" r="8.1" style="fill:color-mix(in srgb, var(--fig-teal) 35%, var(--fig-panel));stroke:none;stroke-width:0"/>
   <text x="200" y="140" text-anchor="middle" class="immun-6-memory-subsets-balance-b">Trm — 재순환하지 않는다 (CD69⁺ CD103⁺)</text>
-  <ellipse cx="110" cy="234" rx="54" ry="38" style="fill:color-mix(in srgb, var(--fig-blue) 10%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.6"/>
-  <text x="110" y="238" text-anchor="middle" class="immun-6-memory-subsets-balance-s">림프절·지라</text>
-  <circle cx="141.3" cy="243.3" r="9" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.4"/>
-  <circle cx="141.3" cy="243.3" r="5.6" style="fill:color-mix(in srgb, var(--fig-teal) 35%, var(--fig-panel));stroke:none;stroke-width:0"/>
-  <circle cx="99" cy="256.7" r="9" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.4"/>
-  <circle cx="99" cy="256.7" r="5.6" style="fill:color-mix(in srgb, var(--fig-teal) 35%, var(--fig-panel));stroke:none;stroke-width:0"/>
-  <circle cx="78.2" cy="225.6" r="9" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.4"/>
-  <circle cx="78.2" cy="225.6" r="5.6" style="fill:color-mix(in srgb, var(--fig-teal) 35%, var(--fig-panel));stroke:none;stroke-width:0"/>
-  <circle cx="119.6" cy="211" r="9" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.4"/>
-  <circle cx="119.6" cy="211" r="5.6" style="fill:color-mix(in srgb, var(--fig-teal) 35%, var(--fig-panel));stroke:none;stroke-width:0"/>
-  <path d="M62 210 Q 110 160 158 210" style="fill:none;stroke:var(--fig-blue);stroke-width:1.8"/>
-  <polygon points="158,212 149.6,206.5 157.4,202" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1"/>
-  <text x="110" y="182" text-anchor="middle" class="immun-6-memory-subsets-balance-s" style="fill:var(--fig-blue)">Tcm 재순환</text>
-  <text x="110" y="288" text-anchor="middle" class="immun-6-memory-subsets-balance-b">Tcm (CCR7⁺ CD62L⁺)</text>
-  <text x="110" y="306" text-anchor="middle" class="immun-6-memory-subsets-balance-s">증식 잠재력 큼</text>
+  <ellipse cx="112" cy="238" rx="56" ry="40" style="fill:color-mix(in srgb, var(--fig-blue) 10%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.6"/>
+  <text x="112" y="242" text-anchor="middle" class="immun-6-memory-subsets-balance-s">림프절·지라</text>
+  <circle cx="112" cy="212" r="10" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.4"/>
+  <circle cx="112" cy="212" r="6.2" style="fill:color-mix(in srgb, var(--fig-teal) 35%, var(--fig-panel));stroke:none;stroke-width:0"/>
+  <circle cx="84" cy="258" r="10" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.4"/>
+  <circle cx="84" cy="258" r="6.2" style="fill:color-mix(in srgb, var(--fig-teal) 35%, var(--fig-panel));stroke:none;stroke-width:0"/>
+  <circle cx="140" cy="258" r="10" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.4"/>
+  <circle cx="140" cy="258" r="6.2" style="fill:color-mix(in srgb, var(--fig-teal) 35%, var(--fig-panel));stroke:none;stroke-width:0"/>
+  <path d="M62 212 Q 112 162 160 212" style="fill:none;stroke:var(--fig-blue);stroke-width:1.8"/>
+  <polygon points="160,214 151.6,208.5 159.4,204" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <text x="112" y="184" text-anchor="middle" class="immun-6-memory-subsets-balance-s" style="fill:var(--fig-blue)">Tcm 재순환</text>
+  <text x="130" y="300" text-anchor="middle" class="immun-6-memory-subsets-balance-b">Tcm (CCR7⁺ CD62L⁺)</text>
+  <text x="130" y="318" text-anchor="middle" class="immun-6-memory-subsets-balance-s">증식 잠재력 큼</text>
   <rect x="232" y="206" width="118" height="56" rx="16" style="fill:color-mix(in srgb, var(--fig-red) 8%, var(--fig-panel));stroke:var(--fig-red);stroke-width:1.4"/>
-  <text x="291" y="230" text-anchor="middle" class="immun-6-memory-subsets-balance-s">혈액·비림프</text>
-  <text x="291" y="248" text-anchor="middle" class="immun-6-memory-subsets-balance-s">조직</text>
+  <text x="291" y="230" text-anchor="middle" class="immun-6-memory-subsets-balance-s">혈액·</text>
+  <text x="291" y="248" text-anchor="middle" class="immun-6-memory-subsets-balance-s">비림프 조직</text>
   <circle cx="254" cy="190" r="10" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.4"/>
   <circle cx="254" cy="190" r="6.2" style="fill:color-mix(in srgb, var(--fig-teal) 35%, var(--fig-panel));stroke:none;stroke-width:0"/>
   <circle cx="286" cy="190" r="10" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.4"/>
@@ -2183,25 +2187,25 @@
   <path d="M240 282 Q 291 324 342 282" style="fill:none;stroke:var(--fig-red);stroke-width:1.8"/>
   <polygon points="342,280 339.7,289.8 332.8,284" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1"/>
   <text x="291" y="316" text-anchor="middle" class="immun-6-memory-subsets-balance-s" style="fill:var(--fig-red)">Tem 재순환</text>
-  <text x="291" y="350" text-anchor="middle" class="immun-6-memory-subsets-balance-b">Tem (CCR7⁻)</text>
-  <text x="291" y="368" text-anchor="middle" class="immun-6-memory-subsets-balance-s">효과기 기능이 빠름</text>
+  <text x="288" y="348" text-anchor="middle" class="immun-6-memory-subsets-balance-b">Tem (CCR7⁻)</text>
+  <text x="288" y="366" text-anchor="middle" class="immun-6-memory-subsets-balance-s">효과기 기능이 빠름</text>
   <text x="200" y="400" text-anchor="middle" class="immun-6-memory-subsets-balance-s">세 종류의 크기 비는 실제와 다르다.</text>
   <text x="548" y="34" text-anchor="middle" class="immun-6-memory-subsets-balance-b">유지의 수지 (항원 없이)</text>
-  <rect x="452" y="170" width="196" height="96" rx="14" style="fill:color-mix(in srgb, var(--fig-teal) 12%, var(--fig-panel));stroke:var(--fig-teal);stroke-width:2"/>
-  <text x="550" y="212" text-anchor="middle" class="immun-6-memory-subsets-balance-b">기억 T 세포 집단</text>
-  <text x="550" y="234" text-anchor="middle" class="immun-6-memory-subsets-balance-t" style="font-style:italic">N</text>
-  <line x1="550" y1="112" x2="550" y2="156" style="fill:none;stroke:var(--fig-green);stroke-width:2.4"/>
-  <polygon points="550,164 554,156 546,156" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
-  <text x="550" y="86" text-anchor="middle" class="immun-6-memory-subsets-balance-s" style="fill:var(--fig-green)">IL-15 → 느린 항상성 증식</text>
-  <text x="550" y="104" text-anchor="middle" class="immun-6-memory-subsets-balance-s" style="fill:var(--fig-green)">p ≈ 0.005 d⁻¹</text>
-  <line x1="550" y1="272" x2="550" y2="316" style="fill:none;stroke:var(--fig-red);stroke-width:2.4"/>
-  <polygon points="550,324 554,316 546,316" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1"/>
-  <text x="550" y="344" text-anchor="middle" class="immun-6-memory-subsets-balance-s" style="fill:var(--fig-red)">사멸  δ ≈ 0.0086 d⁻¹</text>
-  <text x="550" y="384" text-anchor="middle" class="immun-6-memory-subsets-balance-b">순감소 = δ − p</text>
-  <text x="550" y="406" text-anchor="middle" class="immun-6-memory-subsets-balance-s">(반감기 약 194일)</text>
-  <rect x="452" y="362" width="196" height="34" rx="8" style="fill:color-mix(in srgb, var(--fig-blue) 10%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.4"/>
-  <text x="550" y="384" text-anchor="middle" class="immun-6-memory-subsets-balance-t">IL-7 → 생존</text>
-  <text x="548" y="436" text-anchor="middle" class="immun-6-memory-subsets-balance-s">분열과 사멸이 거의 균형을 이룬다.</text>
+  <rect x="452" y="152" width="196" height="96" rx="14" style="fill:color-mix(in srgb, var(--fig-teal) 12%, var(--fig-panel));stroke:var(--fig-teal);stroke-width:2"/>
+  <text x="550" y="194" text-anchor="middle" class="immun-6-memory-subsets-balance-b">기억 T 세포 집단</text>
+  <text x="550" y="216" text-anchor="middle" class="immun-6-memory-subsets-balance-t" style="font-style:italic">N</text>
+  <line x1="550" y1="94" x2="550" y2="138" style="fill:none;stroke:var(--fig-green);stroke-width:2.4"/>
+  <polygon points="550,146 554,138 546,138" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
+  <text x="550" y="68" text-anchor="middle" class="immun-6-memory-subsets-balance-s" style="fill:var(--fig-green)">IL-15 → 느린 항상성 증식</text>
+  <text x="550" y="86" text-anchor="middle" class="immun-6-memory-subsets-balance-s" style="fill:var(--fig-green)">p ≈ 0.005 d⁻¹</text>
+  <line x1="550" y1="254" x2="550" y2="298" style="fill:none;stroke:var(--fig-red);stroke-width:2.4"/>
+  <polygon points="550,306 554,298 546,298" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1"/>
+  <text x="550" y="326" text-anchor="middle" class="immun-6-memory-subsets-balance-s" style="fill:var(--fig-red)">사멸  δ ≈ 0.0086 d⁻¹</text>
+  <text x="550" y="354" text-anchor="middle" class="immun-6-memory-subsets-balance-b">순감소 = δ − p</text>
+  <text x="550" y="374" text-anchor="middle" class="immun-6-memory-subsets-balance-s">(반감기 약 194일)</text>
+  <rect x="452" y="398" width="196" height="34" rx="8" style="fill:color-mix(in srgb, var(--fig-blue) 10%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.4"/>
+  <text x="550" y="420" text-anchor="middle" class="immun-6-memory-subsets-balance-t">IL-7 → 생존</text>
+  <text x="548" y="456" text-anchor="middle" class="immun-6-memory-subsets-balance-s">분열과 사멸이 거의 균형을 이룬다.</text>
 </svg>
 </div><figcaption><b>그림 면역학 6-12 기억 T 세포 세 종류와 항원 없는 유지</b> 중심 기억(Tcm)은 림프 기관을, 효과기 기억(Tem)은 혈액과 비림프 조직을 재순환하고, 조직 상주 기억(Trm)은 조직에 눌러앉는다. 오른쪽은 느린 증식과 사멸이 거의 균형을 이루는 유지의 수지이다.</figcaption></figure>
 
@@ -2659,7 +2663,40 @@
 (3) 소비 항이 더해지면 정류 상태 농도가 소실 상수의 합에 반비례해 떨어지고, 점유율은 그보다 더 큰 폭으로 내려간다 — Treg 의 IL-2 선점이 억제로 작용하는 정량적 근거다.</p>
 </div></details>
 
-
+<figure class="fig" id="fig-immun-6-q-in-vivo-killing-design"><div class="fig-art"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 350" role="img" aria-labelledby="t-immun-6-q-in-vivo-killing-design d-immun-6-q-in-vivo-killing-design">
+  <title id="t-immun-6-q-in-vivo-killing-design">그림 면역학 6-13 생체 내 살해 분석의 설계 (문제 8)</title>
+  <desc id="d-immun-6-q-in-vivo-killing-design">형광 표지가 진한 표적과 옅은 대조 표적을 1 대 1 로 섞어 면역된 생쥐에 넣고 3시간 뒤 지라에서 회수한다. 오른쪽은 읽을 히스토그램의 빈 축이다. 결과값은 그려 넣지 않았다.</desc>
+  <style>.immun-6-q-in-vivo-killing-design-t{font-size:15px;fill:var(--fig-ink)} .immun-6-q-in-vivo-killing-design-s{font-size:14px;fill:var(--fig-muted)} .immun-6-q-in-vivo-killing-design-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .immun-6-q-in-vivo-killing-design-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .immun-6-q-in-vivo-killing-design-m{font-size:14px;fill:var(--fig-ink)}</style>
+  <text x="120" y="36" text-anchor="middle" class="immun-6-q-in-vivo-killing-design-b">① 두 표적을 1 : 1 로</text>
+  <circle cx="58" cy="86" r="18" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1.4"/>
+  <text x="86" y="78" text-anchor="start" class="immun-6-q-in-vivo-killing-design-s">진한 표지</text>
+  <text x="86" y="96" text-anchor="start" class="immun-6-q-in-vivo-killing-design-s">(항원 펩타이드를 실음)</text>
+  <circle cx="58" cy="142" r="18" style="fill:color-mix(in srgb, var(--fig-red) 22%, var(--fig-panel));stroke:var(--fig-red);stroke-width:1.4"/>
+  <text x="86" y="146" text-anchor="start" class="immun-6-q-in-vivo-killing-design-s">옅은 표지 (대조)</text>
+  <text x="120" y="186" text-anchor="middle" class="immun-6-q-in-vivo-killing-design-s">같은 수로 섞는다</text>
+  <line x1="246" y1="150" x2="288" y2="150" style="fill:none;stroke:var(--fig-ink);stroke-width:2"/>
+  <polygon points="296,150 288,146 288,154" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="272" y="136" text-anchor="middle" class="immun-6-q-in-vivo-killing-design-s">주입</text>
+  <text x="392" y="36" text-anchor="middle" class="immun-6-q-in-vivo-killing-design-b">② 면역된 생쥐</text>
+  <ellipse cx="378" cy="150" rx="56" ry="32" style="fill:color-mix(in srgb, var(--fig-muted) 14%, var(--fig-panel));stroke:var(--fig-muted);stroke-width:1.6"/>
+  <circle cx="434" cy="144" r="19" style="fill:color-mix(in srgb, var(--fig-muted) 14%, var(--fig-panel));stroke:var(--fig-muted);stroke-width:1.6"/>
+  <circle cx="428" cy="128" r="8" style="fill:color-mix(in srgb, var(--fig-muted) 22%, var(--fig-panel));stroke:var(--fig-muted);stroke-width:1.4"/>
+  <circle cx="444" cy="139" r="2.6" style="fill:var(--fig-muted);stroke:none;stroke-width:0"/>
+  <path d="M322 146 q -24 -8 -30 8" style="fill:none;stroke:var(--fig-muted);stroke-width:1.8"/>
+  <ellipse cx="366" cy="154" rx="15" ry="11" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.4"/>
+  <text x="366" y="158" text-anchor="middle" class="immun-6-q-in-vivo-killing-design-s" style="font-size:11px">지라</text>
+  <text x="392" y="204" text-anchor="middle" class="immun-6-q-in-vivo-killing-design-s">3시간 뒤 지라를 회수</text>
+  <line x1="470" y1="150" x2="512" y2="150" style="fill:none;stroke:var(--fig-ink);stroke-width:2"/>
+  <polygon points="520,150 512,146 512,154" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="495" y="136" text-anchor="middle" class="immun-6-q-in-vivo-killing-design-s">회수</text>
+  <text x="620" y="36" text-anchor="middle" class="immun-6-q-in-vivo-killing-design-b">③ 읽을 축</text>
+  <rect x="574" y="60" width="124" height="150" rx="0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="636" y="240" text-anchor="middle" class="immun-6-q-in-vivo-killing-design-t">형광 세기</text>
+  <text x="556" y="135" text-anchor="middle" class="immun-6-q-in-vivo-killing-design-t" transform="rotate(-90 556 135)">세포 수</text>
+  <text x="620" y="272" text-anchor="middle" class="immun-6-q-in-vivo-killing-design-s">두 봉우리의 높이를 견준다</text>
+  <text x="360" y="316" text-anchor="middle" class="immun-6-q-in-vivo-killing-design-s">모식도이며 크기 비는 실제와 다르다.</text>
+</svg>
+</div><figcaption><b>그림 면역학 6-13 생체 내 살해 분석의 설계 (문제 8)</b> 형광 표지가 진한 표적과 옅은 대조 표적을 1 대 1 로 섞어 면역된 생쥐에 넣고 3시간 뒤 지라에서 회수한다. 오른쪽은 읽을 히스토그램의 빈 축이다. 결과값은 그려 넣지 않았다.</figcaption></figure>
 
 <p><strong>8.</strong> 위 그림과 같은 생체 내 살해 분석에서 표지한 표적을 넣고 3시간 뒤 항원 특이 표적이 대조 표적의 40%로 줄었다. (1) 속도 상수와 반감기, (2) 효과 세포 수가 절반인 생쥐에서 3시간 뒤의 살해 비율을 구하시오.</p>
 <details class="answer"><summary><span>정답 및 해설</span></summary><div class="answer-body">
@@ -2733,7 +2770,97 @@
 (3) 교정은 &#39;질&#39;(머무는 시간)의 차이를 단계 수만큼 거듭제곱으로 키우지만, &#39;수&#39;로는 선형으로만 메워진다. 그래서 자기 펩타이드처럼 수가 압도적으로 많은 리간드도 머무는 시간이 짧으면 대개 문턱을 넘지 못하고, 거꾸로 수가 아주 많아지면(또는 교정 단계가 무뎌지면) 자기 반응이 샐 수 있다.</p>
 </div></details>
 
-
+<figure class="fig" id="fig-immun-6-q-four-apc-conditions"><div class="fig-art"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 530" role="img" aria-labelledby="t-immun-6-q-four-apc-conditions d-immun-6-q-four-apc-conditions">
+  <title id="t-immun-6-q-four-apc-conditions">그림 면역학 6-14 네 가지 자극 조건 (문제 13)</title>
+  <desc id="d-immun-6-q-four-apc-conditions">네 조건에서 항원 제시 세포 표면의 펩타이드–MHC Ⅱ급과 B7 의 유무, 그리고 항 CD28 항체의 유무만 기호로 나타냈다. 증식이나 사이토카인 결과는 그려 넣지 않았다.</desc>
+  <style>.immun-6-q-four-apc-conditions-t{font-size:15px;fill:var(--fig-ink)} .immun-6-q-four-apc-conditions-s{font-size:14px;fill:var(--fig-muted)} .immun-6-q-four-apc-conditions-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .immun-6-q-four-apc-conditions-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .immun-6-q-four-apc-conditions-m{font-size:14px;fill:var(--fig-ink)}</style>
+  <rect x="20" y="46" width="330" height="196" rx="10" style="fill:none;stroke:var(--fig-line);stroke-width:1.2"/>
+  <text x="185" y="72" text-anchor="middle" class="immun-6-q-four-apc-conditions-b">(가) 성숙 가지 세포 + 펩타이드</text>
+  <rect x="38" y="112" width="294" height="10" rx="0" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.2"/>
+  <rect x="38" y="192" width="294" height="10" rx="0" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.2"/>
+  <text x="42" y="98" text-anchor="start" class="immun-6-q-four-apc-conditions-s">항원 제시 세포</text>
+  <text x="42" y="222" text-anchor="start" class="immun-6-q-four-apc-conditions-s">T 세포</text>
+  <polygon points="94,112 94,124.1 104.7,124.1 104.7,116.4 115.3,116.4 115.3,124.1 126,124.1 126,112" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <rect x="99.4" y="120.6" width="21.1" height="5" rx="2.5" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:0.8"/>
+  <line x1="110" y1="192" x2="110" y2="181.2" style="fill:none;stroke:var(--fig-green);stroke-width:3.6"/>
+  <line x1="110" y1="181.2" x2="101" y2="168" style="fill:none;stroke:var(--fig-green);stroke-width:3.6"/>
+  <line x1="110" y1="181.2" x2="119" y2="168" style="fill:none;stroke:var(--fig-green);stroke-width:3.6"/>
+  <circle cx="216" cy="134" r="10" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6"/>
+  <line x1="216" y1="117" x2="216" y2="124" style="fill:none;stroke:var(--fig-blue);stroke-width:2.4"/>
+  <circle cx="246" cy="134" r="10" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6"/>
+  <line x1="246" y1="117" x2="246" y2="124" style="fill:none;stroke:var(--fig-blue);stroke-width:2.4"/>
+  <circle cx="276" cy="134" r="10" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6"/>
+  <line x1="276" y1="117" x2="276" y2="124" style="fill:none;stroke:var(--fig-blue);stroke-width:2.4"/>
+  <circle cx="246" cy="170" r="10" style="fill:color-mix(in srgb, var(--fig-blue) 18%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.6"/>
+  <line x1="246" y1="180" x2="246" y2="187" style="fill:none;stroke:var(--fig-blue);stroke-width:2.4"/>
+  <rect x="370" y="46" width="330" height="196" rx="10" style="fill:none;stroke:var(--fig-line);stroke-width:1.2"/>
+  <text x="535" y="72" text-anchor="middle" class="immun-6-q-four-apc-conditions-b">(나) 미성숙 가지 세포 + 펩타이드</text>
+  <rect x="388" y="112" width="294" height="10" rx="0" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.2"/>
+  <rect x="388" y="192" width="294" height="10" rx="0" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.2"/>
+  <text x="392" y="98" text-anchor="start" class="immun-6-q-four-apc-conditions-s">항원 제시 세포</text>
+  <text x="392" y="222" text-anchor="start" class="immun-6-q-four-apc-conditions-s">T 세포</text>
+  <polygon points="444,112 444,124.1 454.7,124.1 454.7,116.4 465.3,116.4 465.3,124.1 476,124.1 476,112" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <rect x="449.4" y="120.6" width="21.1" height="5" rx="2.5" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:0.8"/>
+  <line x1="460" y1="192" x2="460" y2="181.2" style="fill:none;stroke:var(--fig-green);stroke-width:3.6"/>
+  <line x1="460" y1="181.2" x2="451" y2="168" style="fill:none;stroke:var(--fig-green);stroke-width:3.6"/>
+  <line x1="460" y1="181.2" x2="469" y2="168" style="fill:none;stroke:var(--fig-green);stroke-width:3.6"/>
+  <circle cx="566" cy="134" r="10" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6"/>
+  <line x1="566" y1="117" x2="566" y2="124" style="fill:none;stroke:var(--fig-blue);stroke-width:2.4"/>
+  <circle cx="596" cy="170" r="10" style="fill:color-mix(in srgb, var(--fig-blue) 18%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.6"/>
+  <line x1="596" y1="180" x2="596" y2="187" style="fill:none;stroke:var(--fig-blue);stroke-width:2.4"/>
+  <rect x="20" y="258" width="330" height="196" rx="10" style="fill:none;stroke:var(--fig-line);stroke-width:1.2"/>
+  <text x="185" y="284" text-anchor="middle" class="immun-6-q-four-apc-conditions-b">(다) 미성숙 + 펩타이드 + 항체</text>
+  <rect x="38" y="324" width="294" height="10" rx="0" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.2"/>
+  <rect x="38" y="404" width="294" height="10" rx="0" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.2"/>
+  <text x="42" y="310" text-anchor="start" class="immun-6-q-four-apc-conditions-s">항원 제시 세포</text>
+  <text x="42" y="434" text-anchor="start" class="immun-6-q-four-apc-conditions-s">T 세포</text>
+  <polygon points="94,324 94,336.1 104.7,336.1 104.7,328.4 115.3,328.4 115.3,336.1 126,336.1 126,324" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <rect x="99.4" y="332.6" width="21.1" height="5" rx="2.5" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:0.8"/>
+  <line x1="110" y1="404" x2="110" y2="393.2" style="fill:none;stroke:var(--fig-green);stroke-width:3.6"/>
+  <line x1="110" y1="393.2" x2="101" y2="380" style="fill:none;stroke:var(--fig-green);stroke-width:3.6"/>
+  <line x1="110" y1="393.2" x2="119" y2="380" style="fill:none;stroke:var(--fig-green);stroke-width:3.6"/>
+  <circle cx="216" cy="346" r="10" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6"/>
+  <line x1="216" y1="329" x2="216" y2="336" style="fill:none;stroke:var(--fig-blue);stroke-width:2.4"/>
+  <circle cx="246" cy="382" r="10" style="fill:color-mix(in srgb, var(--fig-blue) 18%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.6"/>
+  <line x1="246" y1="392" x2="246" y2="399" style="fill:none;stroke:var(--fig-blue);stroke-width:2.4"/>
+  <line x1="294" y1="352" x2="294" y2="372" style="fill:none;stroke:var(--fig-red);stroke-width:2.6"/>
+  <line x1="294" y1="352" x2="281" y2="337" style="fill:none;stroke:var(--fig-red);stroke-width:2.6"/>
+  <line x1="294" y1="352" x2="307" y2="337" style="fill:none;stroke:var(--fig-red);stroke-width:2.6"/>
+  <line x1="294" y1="372" x2="252" y2="374" style="fill:none;stroke:var(--fig-red);stroke-width:1.6;stroke-dasharray:3 3"/>
+  <text x="336" y="434" text-anchor="end" class="immun-6-q-four-apc-conditions-s" style="fill:var(--fig-red)">+ 항 CD28 작용 항체</text>
+  <rect x="370" y="258" width="330" height="196" rx="10" style="fill:none;stroke:var(--fig-line);stroke-width:1.2"/>
+  <text x="535" y="284" text-anchor="middle" class="immun-6-q-four-apc-conditions-b">(라) 성숙 가지 세포, 펩타이드 없음</text>
+  <rect x="388" y="324" width="294" height="10" rx="0" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.2"/>
+  <rect x="388" y="404" width="294" height="10" rx="0" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.2"/>
+  <text x="392" y="310" text-anchor="start" class="immun-6-q-four-apc-conditions-s">항원 제시 세포</text>
+  <text x="392" y="434" text-anchor="start" class="immun-6-q-four-apc-conditions-s">T 세포</text>
+  <polygon points="444,324 444,336.1 454.7,336.1 454.7,328.4 465.3,328.4 465.3,336.1 476,336.1 476,324" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <line x1="460" y1="404" x2="460" y2="393.2" style="fill:none;stroke:var(--fig-green);stroke-width:3.6"/>
+  <line x1="460" y1="393.2" x2="451" y2="380" style="fill:none;stroke:var(--fig-green);stroke-width:3.6"/>
+  <line x1="460" y1="393.2" x2="469" y2="380" style="fill:none;stroke:var(--fig-green);stroke-width:3.6"/>
+  <circle cx="566" cy="346" r="10" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6"/>
+  <line x1="566" y1="329" x2="566" y2="336" style="fill:none;stroke:var(--fig-blue);stroke-width:2.4"/>
+  <circle cx="596" cy="346" r="10" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6"/>
+  <line x1="596" y1="329" x2="596" y2="336" style="fill:none;stroke:var(--fig-blue);stroke-width:2.4"/>
+  <circle cx="626" cy="346" r="10" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6"/>
+  <line x1="626" y1="329" x2="626" y2="336" style="fill:none;stroke:var(--fig-blue);stroke-width:2.4"/>
+  <circle cx="596" cy="382" r="10" style="fill:color-mix(in srgb, var(--fig-blue) 18%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.6"/>
+  <line x1="596" y1="392" x2="596" y2="399" style="fill:none;stroke:var(--fig-blue);stroke-width:2.4"/>
+  <polygon points="46,490 46,480.1 55.3,480.1 55.3,486.4 64.7,486.4 64.7,480.1 74,480.1 74,490" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <rect x="50.8" y="478.8" width="18.5" height="5" rx="2.5" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:0.8"/>
+  <text x="82" y="496" text-anchor="start" class="immun-6-q-four-apc-conditions-s">펩타이드–MHC Ⅱ급</text>
+  <polygon points="238,490 238,480.1 247.3,480.1 247.3,486.4 256.7,486.4 256.7,480.1 266,480.1 266,490" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <text x="274" y="496" text-anchor="start" class="immun-6-q-four-apc-conditions-s">펩타이드 없는 MHC</text>
+  <circle cx="448" cy="490" r="9" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6"/>
+  <text x="464" y="496" text-anchor="start" class="immun-6-q-four-apc-conditions-s">B7</text>
+  <circle cx="516" cy="490" r="9" style="fill:color-mix(in srgb, var(--fig-blue) 18%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.6"/>
+  <text x="532" y="496" text-anchor="start" class="immun-6-q-four-apc-conditions-s">CD28</text>
+  <line x1="610" y1="498" x2="610" y2="489" style="fill:none;stroke:var(--fig-green);stroke-width:3.2"/>
+  <line x1="610" y1="489" x2="602" y2="478" style="fill:none;stroke:var(--fig-green);stroke-width:3.2"/>
+  <line x1="610" y1="489" x2="618" y2="478" style="fill:none;stroke:var(--fig-green);stroke-width:3.2"/>
+  <text x="626" y="496" text-anchor="start" class="immun-6-q-four-apc-conditions-s">TCR</text>
+</svg>
+</div><figcaption><b>그림 면역학 6-14 네 가지 자극 조건 (문제 13)</b> 네 조건에서 항원 제시 세포 표면의 펩타이드–MHC Ⅱ급과 B7 의 유무, 그리고 항 CD28 항체의 유무만 기호로 나타냈다. 증식이나 사이토카인 결과는 그려 넣지 않았다.</figcaption></figure>
 
 <p><strong>13. [자료 해석]</strong> 위 그림과 같이 모델 항원 펩타이드와 네 종류의 항원 제시 세포로 미접촉 CD4 T 세포를 자극하고, 3일 뒤 분열한 전구 세포의 비율과 IL-2 를, 2주 뒤 성숙한 가지 세포로 재자극했을 때의 IL-2 를 쟀다(가상의 자료).</p>
 <div class="table-wrap"><table><thead><tr>
@@ -2793,7 +2920,69 @@
 </div></details>
 
 <h3 id="도전">도전<span class="level" title="난이도"><span class="sr">난이도 3단계(3단계 중) </span>★★★<i></i></span></h3>
-
+<figure class="fig" id="fig-immun-6-q-phase-plane-blank"><div class="fig-art"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 420" class="fig-small" role="img" aria-labelledby="t-immun-6-q-phase-plane-blank d-immun-6-q-phase-plane-blank">
+  <title id="t-immun-6-q-phase-plane-blank">그림 면역학 6-15 빈 상평면 틀 (문제 15)</title>
+  <desc id="d-immun-6-q-phase-plane-blank">가로축 x = T-bet, 세로축 y = GATA3 의 0 에서 4 까지 눈금 격자만 그린 빈 틀이다. 영점선·고정점·궤적은 그려 넣지 않았다.</desc>
+  <style>.immun-6-q-phase-plane-blank-t{font-size:14px;fill:var(--fig-ink)} .immun-6-q-phase-plane-blank-s{font-size:13px;fill:var(--fig-muted)} .immun-6-q-phase-plane-blank-b{font-size:14px;fill:var(--fig-ink);font-weight:600} .immun-6-q-phase-plane-blank-h{font-size:15px;fill:var(--fig-ink);font-weight:700} .immun-6-q-phase-plane-blank-m{font-size:13px;fill:var(--fig-ink)}</style>
+  <line x1="80" y1="44" x2="80" y2="354" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="120" y1="44" x2="120" y2="354" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="160" y1="44" x2="160" y2="354" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="200" y1="44" x2="200" y2="354" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="240" y1="44" x2="240" y2="354" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="280" y1="44" x2="280" y2="354" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="320" y1="44" x2="320" y2="354" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="360" y1="44" x2="360" y2="354" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="400" y1="44" x2="400" y2="354" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="80" y1="354" x2="400" y2="354" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="80" y1="315.2" x2="400" y2="315.2" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="80" y1="276.5" x2="400" y2="276.5" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="80" y1="237.8" x2="400" y2="237.8" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="80" y1="199" x2="400" y2="199" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="80" y1="160.2" x2="400" y2="160.2" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="80" y1="121.5" x2="400" y2="121.5" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="80" y1="82.8" x2="400" y2="82.8" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="80" y1="44" x2="400" y2="44" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <rect x="80" y="44" width="320" height="310" rx="0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="80" y1="354" x2="80" y2="359" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="80" y="374" text-anchor="middle" class="immun-6-q-phase-plane-blank-s">0</text>
+  <line x1="120" y1="354" x2="120" y2="359" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="120" y="374" text-anchor="middle" class="immun-6-q-phase-plane-blank-s"></text>
+  <line x1="160" y1="354" x2="160" y2="359" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="160" y="374" text-anchor="middle" class="immun-6-q-phase-plane-blank-s">1</text>
+  <line x1="200" y1="354" x2="200" y2="359" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="200" y="374" text-anchor="middle" class="immun-6-q-phase-plane-blank-s"></text>
+  <line x1="240" y1="354" x2="240" y2="359" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="240" y="374" text-anchor="middle" class="immun-6-q-phase-plane-blank-s">2</text>
+  <line x1="280" y1="354" x2="280" y2="359" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="280" y="374" text-anchor="middle" class="immun-6-q-phase-plane-blank-s"></text>
+  <line x1="320" y1="354" x2="320" y2="359" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="320" y="374" text-anchor="middle" class="immun-6-q-phase-plane-blank-s">3</text>
+  <line x1="360" y1="354" x2="360" y2="359" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="360" y="374" text-anchor="middle" class="immun-6-q-phase-plane-blank-s"></text>
+  <line x1="400" y1="354" x2="400" y2="359" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="400" y="374" text-anchor="middle" class="immun-6-q-phase-plane-blank-s">4</text>
+  <line x1="75" y1="354" x2="80" y2="354" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="72" y="359" text-anchor="end" class="immun-6-q-phase-plane-blank-s">0</text>
+  <line x1="75" y1="315.2" x2="80" y2="315.2" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="72" y="320.2" text-anchor="end" class="immun-6-q-phase-plane-blank-s"></text>
+  <line x1="75" y1="276.5" x2="80" y2="276.5" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="72" y="281.5" text-anchor="end" class="immun-6-q-phase-plane-blank-s">1</text>
+  <line x1="75" y1="237.8" x2="80" y2="237.8" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="72" y="242.8" text-anchor="end" class="immun-6-q-phase-plane-blank-s"></text>
+  <line x1="75" y1="199" x2="80" y2="199" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="72" y="204" text-anchor="end" class="immun-6-q-phase-plane-blank-s">2</text>
+  <line x1="75" y1="160.2" x2="80" y2="160.2" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="72" y="165.2" text-anchor="end" class="immun-6-q-phase-plane-blank-s"></text>
+  <line x1="75" y1="121.5" x2="80" y2="121.5" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="72" y="126.5" text-anchor="end" class="immun-6-q-phase-plane-blank-s">3</text>
+  <line x1="75" y1="82.8" x2="80" y2="82.8" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="72" y="87.8" text-anchor="end" class="immun-6-q-phase-plane-blank-s"></text>
+  <line x1="75" y1="44" x2="80" y2="44" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="72" y="49" text-anchor="end" class="immun-6-q-phase-plane-blank-s">4</text>
+  <text x="240" y="392" text-anchor="middle" class="immun-6-q-phase-plane-blank-t">x = T-bet (무차원)</text>
+  <text x="36" y="199" text-anchor="middle" class="immun-6-q-phase-plane-blank-t" transform="rotate(-90 36 199)">y = GATA3 (무차원)</text>
+</svg>
+</div><figcaption><b>그림 면역학 6-15 빈 상평면 틀 (문제 15)</b> 가로축 x = T-bet, 세로축 y = GATA3 의 0 에서 4 까지 눈금 격자만 그린 빈 틀이다. 영점선·고정점·궤적은 그려 넣지 않았다.</figcaption></figure>
 
 <p><strong>15. [여러 단계 추론]</strong> ⑧ 의 모형 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6679em;"></span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6679em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal">x</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.1111em;"><span class="mord">˙</span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">s</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">x</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">a</span><span class="mord">/</span><span class="mopen">(</span><span class="mord">1</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1.0641em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">x</span></span></span></span>, <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8623em;vertical-align:-0.1944em;"></span><span class="mord accent"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.6679em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.0833em;"><span class="mord">˙</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1944em;"><span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8694em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal">s</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.03588em;">y</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">a</span><span class="mord">/</span><span class="mopen">(</span><span class="mord">1</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1.0641em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span></span></span></span> 에서 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">a</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">4</span></span></span></span>, <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">s</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">x</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7167em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal">s</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.03588em;">y</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0</span></span></span></span> 이다. (1) 대칭 고정점을 만족하는 3차 방정식을 세우고 그 실근을 구하시오. (2) 비대칭 고정점 두 개를 구하시오(힌트: 한 좌표가 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1.04em;vertical-align:-0.1328em;"></span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.9072em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord" style="padding-left:0.833em;"><span class="mord">3</span></span></span><span style="top:-2.8672em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail" style="min-width:0.853em;height:1.08em;"><svg xmlns="http://www.w3.org/2000/svg" width='400em' height='1.08em' viewBox='0 0 400000 1080' preserveAspectRatio='xMinYMin slice'><path d='M95,702
 c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
@@ -2839,7 +3028,83 @@ M834 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
 <p><strong>채점 포인트</strong> ① 대칭 조건에서 3차 방정식 세우기 ② 비대칭 고정점의 확인 ③ 야코비 계산과 고윳값의 부호로 안장점 판정 ④ 고정점 개수가 바뀌는 지점으로 경계를 찾는다는 논리</p>
 </div></details>
 
-
+<figure class="fig" id="fig-immun-6-q-killing-assay-designs"><div class="fig-art"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" role="img" aria-labelledby="t-immun-6-q-killing-assay-designs d-immun-6-q-killing-assay-designs">
+  <title id="t-immun-6-q-killing-assay-designs">그림 면역학 6-16 살해 분석 설계 두 가지 (문제 16)</title>
+  <desc id="d-immun-6-q-killing-assay-designs">왼쪽은 효과 세포 대 표적 비 하나와 한 시점만 재는 설계, 오른쪽은 비를 여러 단계로 두고 여러 시점에서 재는 설계다. 아래 두 축은 비어 있으며 자료점이나 기울기는 그려 넣지 않았다.</desc>
+  <style>.immun-6-q-killing-assay-designs-t{font-size:15px;fill:var(--fig-ink)} .immun-6-q-killing-assay-designs-s{font-size:14px;fill:var(--fig-muted)} .immun-6-q-killing-assay-designs-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .immun-6-q-killing-assay-designs-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .immun-6-q-killing-assay-designs-m{font-size:14px;fill:var(--fig-ink)}</style>
+  <line x1="360" y1="46" x2="360" y2="454" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+  <text x="180" y="36" text-anchor="middle" class="immun-6-q-killing-assay-designs-b">E:T 한 가지, 한 시점</text>
+  <circle cx="120" cy="116" r="44" style="fill:color-mix(in srgb, var(--fig-muted) 7%, var(--fig-panel));stroke:var(--fig-muted);stroke-width:1.6"/>
+  <circle cx="140.3" cy="124.6" r="4.4" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.2"/>
+  <circle cx="111.4" cy="136.3" r="4.4" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.2"/>
+  <circle cx="99.7" cy="107.4" r="4.4" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.2"/>
+  <circle cx="128.6" cy="95.7" r="4.4" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.2"/>
+  <circle cx="154.3" cy="116" r="4" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.2"/>
+  <circle cx="137.2" cy="145.7" r="4" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.2"/>
+  <circle cx="102.8" cy="145.7" r="4" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.2"/>
+  <circle cx="85.7" cy="116" r="4" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.2"/>
+  <circle cx="102.8" cy="86.3" r="4" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.2"/>
+  <circle cx="137.2" cy="86.3" r="4" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.2"/>
+  <text x="120" y="180" text-anchor="middle" class="immun-6-q-killing-assay-designs-s">E:T = 10 : 1 하나</text>
+  <circle cx="262" cy="116" r="30" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.6"/>
+  <line x1="262" y1="116" x2="276.3" y2="107.8" style="fill:none;stroke:var(--fig-ink);stroke-width:1.8"/>
+  <line x1="262" y1="116" x2="262" y2="93.5" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4"/>
+  <text x="262" y="180" text-anchor="middle" class="immun-6-q-killing-assay-designs-s">4시간 한 번</text>
+  <rect x="100" y="268" width="220" height="124" rx="0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="210" y="422" text-anchor="middle" class="immun-6-q-killing-assay-designs-t">E · t</text>
+  <text x="80" y="330" text-anchor="middle" class="immun-6-q-killing-assay-designs-t" transform="rotate(-90 80 330)">ln (T/T₀)</text>
+  <text x="540" y="36" text-anchor="middle" class="immun-6-q-killing-assay-designs-b">E:T 여러 단계, 여러 시점</text>
+  <circle cx="432" cy="100" r="30" style="fill:color-mix(in srgb, var(--fig-muted) 7%, var(--fig-panel));stroke:var(--fig-muted);stroke-width:1.6"/>
+  <circle cx="445.8" cy="105.8" r="4.4" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.2"/>
+  <circle cx="420" cy="109" r="4.4" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.2"/>
+  <circle cx="430.2" cy="85.1" r="4.4" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.2"/>
+  <circle cx="455.4" cy="100" r="4" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.2"/>
+  <circle cx="439.2" cy="122.3" r="4" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.2"/>
+  <circle cx="413.1" cy="113.8" r="4" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.2"/>
+  <circle cx="413.1" cy="86.2" r="4" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.2"/>
+  <circle cx="439.2" cy="77.7" r="4" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.2"/>
+  <circle cx="494" cy="100" r="26" style="fill:color-mix(in srgb, var(--fig-muted) 7%, var(--fig-panel));stroke:var(--fig-muted);stroke-width:1.6"/>
+  <circle cx="506" cy="105.1" r="4.4" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.2"/>
+  <circle cx="483.6" cy="107.8" r="4.4" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.2"/>
+  <circle cx="492.4" cy="87.1" r="4.4" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.2"/>
+  <circle cx="514.3" cy="100" r="4" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.2"/>
+  <circle cx="494" cy="120.3" r="4" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.2"/>
+  <circle cx="473.7" cy="100" r="4" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.2"/>
+  <circle cx="494" cy="79.7" r="4" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.2"/>
+  <circle cx="556" cy="100" r="22" style="fill:color-mix(in srgb, var(--fig-muted) 7%, var(--fig-panel));stroke:var(--fig-muted);stroke-width:1.6"/>
+  <circle cx="566.1" cy="104.3" r="4.4" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.2"/>
+  <circle cx="547.2" cy="106.6" r="4.4" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.2"/>
+  <circle cx="554.6" cy="89.1" r="4.4" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.2"/>
+  <circle cx="573.2" cy="100" r="4" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.2"/>
+  <circle cx="547.4" cy="114.9" r="4" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.2"/>
+  <circle cx="547.4" cy="85.1" r="4" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.2"/>
+  <circle cx="618" cy="100" r="18" style="fill:color-mix(in srgb, var(--fig-muted) 7%, var(--fig-panel));stroke:var(--fig-muted);stroke-width:1.6"/>
+  <circle cx="626.3" cy="103.5" r="4.4" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.2"/>
+  <circle cx="610.8" cy="105.4" r="4.4" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.2"/>
+  <circle cx="616.9" cy="91.1" r="4.4" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.2"/>
+  <circle cx="632" cy="100" r="4" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.2"/>
+  <circle cx="604" cy="100" r="4" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.2"/>
+  <text x="540" y="152" text-anchor="middle" class="immun-6-q-killing-assay-designs-s">E:T 를 여러 단계로</text>
+  <circle cx="462" cy="194" r="22" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.6"/>
+  <line x1="462" y1="194" x2="462" y2="181.9" style="fill:none;stroke:var(--fig-ink);stroke-width:1.8"/>
+  <line x1="462" y1="194" x2="462" y2="177.5" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4"/>
+  <circle cx="540" cy="194" r="22" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.6"/>
+  <line x1="540" y1="194" x2="551.9" y2="191.9" style="fill:none;stroke:var(--fig-ink);stroke-width:1.8"/>
+  <line x1="540" y1="194" x2="540" y2="177.5" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4"/>
+  <circle cx="618" cy="194" r="22" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.6"/>
+  <line x1="618" y1="194" x2="622.1" y2="205.4" style="fill:none;stroke:var(--fig-ink);stroke-width:1.8"/>
+  <line x1="618" y1="194" x2="618" y2="177.5" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4"/>
+  <text x="540" y="232" text-anchor="middle" class="immun-6-q-killing-assay-designs-s">여러 시점에서 잰다</text>
+  <rect x="452" y="268" width="220" height="124" rx="0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="562" y="422" text-anchor="middle" class="immun-6-q-killing-assay-designs-t">E · t</text>
+  <text x="432" y="330" text-anchor="middle" class="immun-6-q-killing-assay-designs-t" transform="rotate(-90 432 330)">ln (T/T₀)</text>
+  <circle cx="96" cy="452" r="6" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.3"/>
+  <text x="110" y="458" text-anchor="start" class="immun-6-q-killing-assay-designs-s">효과 세포</text>
+  <circle cx="210" cy="452" r="6" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.3"/>
+  <text x="224" y="458" text-anchor="start" class="immun-6-q-killing-assay-designs-s">표적 세포</text>
+  <text x="540" y="458" text-anchor="middle" class="immun-6-q-killing-assay-designs-s">두 축은 비워 두었다.</text>
+</svg>
+</div><figcaption><b>그림 면역학 6-16 살해 분석 설계 두 가지 (문제 16)</b> 왼쪽은 효과 세포 대 표적 비 하나와 한 시점만 재는 설계, 오른쪽은 비를 여러 단계로 두고 여러 시점에서 재는 설계다. 아래 두 축은 비어 있으며 자료점이나 기울기는 그려 넣지 않았다.</figcaption></figure>
 
 <p><strong>16. [오류 찾기·실험 설계]</strong> 어떤 연구에서 &quot;우리 처리가 CTL 의 살해 능력을 2배로 높였다&quot;고 주장하며 다음 자료를 제시했다. 효과 세포와 표적을 섞고 <strong>4시간</strong> 뒤 특이 살해율을 쟀고, E:T 는 10:1 하나만 썼다(위 그림의 왼쪽 칸).</p>
 <div class="table-wrap"><table><thead><tr>

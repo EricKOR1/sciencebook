@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 506" role="img" aria-labelledby="t-immun-8-car-design-threshold d-immun-8-car-design-threshold">
+  <title id="t-immun-8-car-design-threshold">그림 면역학 8-11 CAR 의 설계와 효과 세포–표적 세포의 문턱</title>
+  <desc id="d-immun-8-car-design-threshold">왼쪽은 TCR 와 CAR 가 무엇을 보는지 나란히 둔 모식도이고, 오른쪽은 효과 세포와 표적 세포의 수가 시간에 따라 어떻게 바뀌는지를 반로그로 그린 것이다. 크기 비는 실제와 다르다.</desc>
+  <style>.immun-8-car-design-threshold-t{font-size:15px;fill:var(--fig-ink)} .immun-8-car-design-threshold-s{font-size:14px;fill:var(--fig-muted)} .immun-8-car-design-threshold-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .immun-8-car-design-threshold-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .immun-8-car-design-threshold-m{font-size:14px;fill:var(--fig-ink)}</style>
+  <text x="176" y="34" text-anchor="middle" class="immun-8-car-design-threshold-h">TCR 와 CAR 는 무엇을 보는가</text>
+  <rect x="18" y="48" width="164" height="296" rx="8" style="fill:none;stroke:var(--fig-line);stroke-width:1.1"/>
+  <text x="100" y="70" text-anchor="middle" class="immun-8-car-design-threshold-b">TCR</text>
+  <rect x="32" y="92" width="136" height="13" rx="0" style="fill:var(--fig-soft-amber);stroke:var(--fig-muted);stroke-width:1.2"/>
+  <text x="32" y="86" text-anchor="start" class="immun-8-car-design-threshold-s" style="font-size:12px">표적 세포</text>
+  <rect x="32" y="236" width="136" height="13" rx="0" style="fill:var(--fig-soft-amber);stroke:var(--fig-muted);stroke-width:1.2"/>
+  <text x="32" y="268" text-anchor="start" class="immun-8-car-design-threshold-s" style="font-size:12px">T 세포</text>
+  <polygon points="80,128 80,142.3 93.3,142.3 93.3,133.2 106.7,133.2 106.7,142.3 120,142.3 120,128" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1.4"/>
+  <rect x="86.8" y="139.1" width="26.4" height="5" rx="2.5" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:0.8"/>
+  <text x="134" y="132" text-anchor="start" class="immun-8-car-design-threshold-s" style="font-size:11px">MHC</text>
+  <text x="68" y="152" text-anchor="end" class="immun-8-car-design-threshold-s" style="font-size:11px">펩타이드</text>
+  <line x1="100" y1="236" x2="100" y2="222.5" style="fill:none;stroke:var(--fig-green);stroke-width:4"/>
+  <line x1="100" y1="222.5" x2="89" y2="206" style="fill:none;stroke:var(--fig-green);stroke-width:4"/>
+  <line x1="100" y1="222.5" x2="111" y2="206" style="fill:none;stroke:var(--fig-green);stroke-width:4"/>
+  <rect x="68" y="230" width="12" height="24" rx="3" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.3"/>
+  <rect x="120" y="230" width="12" height="24" rx="3" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.3"/>
+  <text x="100" y="310" text-anchor="middle" class="immun-8-car-design-threshold-s">펩타이드–MHC 만 본다</text>
+  <text x="100" y="330" text-anchor="middle" class="immun-8-car-design-threshold-s" style="font-size:12px">세포 안 단백질도 쓸 수 있다</text>
+  <rect x="192" y="48" width="164" height="296" rx="8" style="fill:none;stroke:var(--fig-line);stroke-width:1.1"/>
+  <text x="274" y="70" text-anchor="middle" class="immun-8-car-design-threshold-b">CAR</text>
+  <rect x="206" y="92" width="136" height="13" rx="0" style="fill:var(--fig-soft-amber);stroke:var(--fig-muted);stroke-width:1.2"/>
+  <text x="206" y="86" text-anchor="start" class="immun-8-car-design-threshold-s" style="font-size:12px">표적 세포</text>
+  <rect x="206" y="236" width="136" height="13" rx="0" style="fill:var(--fig-soft-amber);stroke:var(--fig-muted);stroke-width:1.2"/>
+  <text x="206" y="268" text-anchor="start" class="immun-8-car-design-threshold-s" style="font-size:12px">T 세포</text>
+  <rect x="265" y="105" width="18" height="32" rx="4" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.6"/>
+  <text x="298" y="124" text-anchor="start" class="immun-8-car-design-threshold-s" style="font-size:11px">표면 분자</text>
+  <rect x="259" y="144" width="14" height="20" rx="5" style="fill:var(--fig-blue);stroke:var(--fig-ink);stroke-width:1.1"/>
+  <rect x="275" y="144" width="14" height="20" rx="5" style="fill:color-mix(in srgb, var(--fig-blue) 45%, var(--fig-panel));stroke:var(--fig-ink);stroke-width:1.1"/>
+  <line x1="266" y1="144" x2="282" y2="144" style="fill:none;stroke:var(--fig-blue);stroke-width:2.4"/>
+  <text x="254" y="156" text-anchor="end" class="immun-8-car-design-threshold-s" style="font-size:11px">scFv</text>
+  <line x1="274" y1="164" x2="274" y2="230" style="fill:none;stroke:var(--fig-blue);stroke-width:3.4"/>
+  <rect x="267" y="230" width="14" height="24" rx="2" style="fill:color-mix(in srgb, var(--fig-blue) 60%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.2"/>
+  <rect x="263" y="258" width="22" height="15" rx="3" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.3"/>
+  <rect x="263" y="276" width="22" height="15" rx="3" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.3"/>
+  <text x="290" y="269" text-anchor="start" class="immun-8-car-design-threshold-s" style="font-size:11px">보조 자극 꼬리</text>
+  <text x="290" y="287" text-anchor="start" class="immun-8-car-design-threshold-s" style="font-size:11px">신호 사슬</text>
+  <text x="274" y="310" text-anchor="middle" class="immun-8-car-design-threshold-s">표면 분자만 본다</text>
+  <text x="274" y="330" text-anchor="middle" class="immun-8-car-design-threshold-s" style="font-size:12px">세포 안 단백질은 쓸 수 없다</text>
+  <text x="200" y="366" text-anchor="middle" class="immun-8-car-design-threshold-s">TCR 는 MHC 가 있어야 하고, CAR 는 표적이 표면에 있어야 한다</text>
+  <line x1="436" y1="60" x2="436" y2="350" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="471.1" y1="60" x2="471.1" y2="350" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="506.3" y1="60" x2="506.3" y2="350" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="541.4" y1="60" x2="541.4" y2="350" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="576.6" y1="60" x2="576.6" y2="350" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="611.7" y1="60" x2="611.7" y2="350" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="646.9" y1="60" x2="646.9" y2="350" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="682" y1="60" x2="682" y2="350" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="436" y1="350" x2="682" y2="350" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="436" y1="277.5" x2="682" y2="277.5" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="436" y1="205" x2="682" y2="205" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="436" y1="132.5" x2="682" y2="132.5" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="436" y1="60" x2="682" y2="60" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <rect x="436" y="60" width="246" height="290" rx="0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="436" y1="350" x2="436" y2="355" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="436" y="370" text-anchor="middle" class="immun-8-car-design-threshold-s">0</text>
+  <line x1="471.1" y1="350" x2="471.1" y2="355" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="471.1" y="370" text-anchor="middle" class="immun-8-car-design-threshold-s">2</text>
+  <line x1="506.3" y1="350" x2="506.3" y2="355" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="506.3" y="370" text-anchor="middle" class="immun-8-car-design-threshold-s">4</text>
+  <line x1="541.4" y1="350" x2="541.4" y2="355" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="541.4" y="370" text-anchor="middle" class="immun-8-car-design-threshold-s">6</text>
+  <line x1="576.6" y1="350" x2="576.6" y2="355" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="576.6" y="370" text-anchor="middle" class="immun-8-car-design-threshold-s">8</text>
+  <line x1="611.7" y1="350" x2="611.7" y2="355" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="611.7" y="370" text-anchor="middle" class="immun-8-car-design-threshold-s">10</text>
+  <line x1="646.9" y1="350" x2="646.9" y2="355" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="646.9" y="370" text-anchor="middle" class="immun-8-car-design-threshold-s">12</text>
+  <line x1="682" y1="350" x2="682" y2="355" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="682" y="370" text-anchor="middle" class="immun-8-car-design-threshold-s">14</text>
+  <line x1="431" y1="350" x2="436" y2="350" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="428" y="355" text-anchor="end" class="immun-8-car-design-threshold-s">10⁶</text>
+  <line x1="431" y1="277.5" x2="436" y2="277.5" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="428" y="282.5" text-anchor="end" class="immun-8-car-design-threshold-s">10⁷</text>
+  <line x1="431" y1="205" x2="436" y2="205" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="428" y="210" text-anchor="end" class="immun-8-car-design-threshold-s">10⁸</text>
+  <line x1="431" y1="132.5" x2="436" y2="132.5" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="428" y="137.5" text-anchor="end" class="immun-8-car-design-threshold-s">10⁹</text>
+  <line x1="431" y1="60" x2="436" y2="60" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="428" y="65" text-anchor="end" class="immun-8-car-design-threshold-s">10¹⁰</text>
+  <text x="559" y="388" text-anchor="middle" class="immun-8-car-design-threshold-t">시간 (일)</text>
+  <text x="394" y="205" text-anchor="middle" class="immun-8-car-design-threshold-t" transform="rotate(-90 394 205)">세포 수 (로그)</text>
+  <polyline points="436,277.5 436.9,276.8 437.8,276 438.6,275.3 439.5,274.6 440.4,273.9 441.3,273.1 442.1,272.4 443,271.7 443.9,271 444.8,270.2 445.7,269.5 446.5,268.8 447.4,268 448.3,267.3 449.2,266.6 450.1,265.9 450.9,265.1 451.8,264.4 452.7,263.7 453.6,263 454.4,262.2 455.3,261.5 456.2,260.8 457.1,260 458,259.3 458.8,258.6 459.7,257.9 460.6,257.1 461.5,256.4 462.4,255.7 463.2,254.9 464.1,254.2 465,253.5 465.9,252.8 466.8,252 467.6,251.3 468.5,250.6 469.4,249.9 470.3,249.1 471.1,248.4 472,247.7 472.9,246.9 473.8,246.2 474.7,245.5 475.5,244.8 476.4,244 477.3,243.3 478.2,242.6 479.1,241.9 479.9,241.1 480.8,240.4 481.7,239.7 482.6,238.9 483.4,238.2 484.3,237.5 485.2,236.8 486.1,236 487,235.3 487.8,234.6 488.7,233.9 489.6,233.1 490.5,232.4 491.4,231.7 492.2,230.9 493.1,230.2 494,229.5 494.9,228.8 495.7,228 496.6,227.3 497.5,226.6 498.4,225.8 499.3,225.1 500.1,224.4 501,223.7 501.9,222.9 502.8,222.2 503.6,221.5 504.5,220.8 505.4,220 506.3,219.3 507.2,218.6 508,217.8 508.9,217.1 509.8,216.4 510.7,215.7 511.6,214.9 512.4,214.2 513.3,213.5 514.2,212.8 515.1,212 516,211.3 516.8,210.6 517.7,209.8 518.6,209.1 519.5,208.4 520.3,207.7 521.2,206.9 522.1,206.2 523,205.5 523.9,204.8 524.7,204 525.6,203.3 526.5,202.6 527.4,201.8 528.2,201.1 529.1,200.4 530,199.7 530.9,198.9 531.8,198.2 532.6,197.5 533.5,196.7 534.4,196 535.3,195.3 536.2,194.6 537,193.8 537.9,193.1 538.8,192.4 539.7,191.7 540.5,190.9 541.4,190.2 542.3,189.5 543.2,188.7 544.1,188 544.9,187.3 545.8,186.6 546.7,185.8 547.6,185.1 548.5,184.4 549.3,183.7 550.2,182.9 551.1,182.2 552,181.5 552.9,180.7 553.7,180 554.6,179.3 555.5,178.6 556.4,177.8 557.2,177.1 558.1,176.4 559,175.7 559.9,174.9 560.8,174.2 561.6,173.5 562.5,172.7 563.4,172 564.3,171.3 565.1,170.6 566,169.8 566.9,169.1 567.8,168.4 568.7,167.6 569.5,166.9 570.4,166.2 571.3,165.5 572.2,164.7 573.1,164 573.9,163.3 574.8,162.6 575.7,161.8 576.6,161.1 577.5,160.4 578.3,159.6 579.2,158.9 580.1,158.2 581,157.5 581.8,156.7 582.7,156 583.6,155.3 584.5,154.6 585.4,153.8 586.2,153.1 587.1,152.4 588,151.6 588.9,150.9 589.8,150.2 590.6,149.5 591.5,148.7 592.4,148 593.3,147.3 594.1,146.6 595,145.8 595.9,145.1 596.8,144.4 597.7,143.6 598.5,142.9 599.4,142.2 600.3,141.5 601.2,140.7 602,140 602.9,139.3 603.8,138.5 604.7,137.8 605.6,137.1 606.4,136.4 607.3,135.6 608.2,134.9 609.1,134.2 610,133.5 610.8,132.7 611.7,132 612.6,131.3 613.5,130.5 614.4,129.8 615.2,129.1 616.1,128.4 617,127.6 617.9,126.9 618.7,126.2 619.6,125.5 620.5,124.7 621.4,124 622.3,123.3 623.1,122.5 624,121.8 624.9,121.1 625.8,120.4 626.7,119.6 627.5,118.9 628.4,118.2 629.3,117.5 630.2,116.7 631,116 631.9,115.3 632.8,114.5 633.7,113.8 634.6,113.1 635.4,112.4 636.3,111.6 637.2,110.9 638.1,110.2 639,109.5 639.8,108.7 640.7,108 641.6,107.3 642.5,106.5 643.3,105.8 644.2,105.1 645.1,104.4 646,103.6 646.9,102.9 647.7,102.2 648.6,101.4 649.5,100.7 650.4,100 651.2,99.3 652.1,98.5 653,97.8 653.9,97.1 654.8,96.4 655.6,95.6 656.5,94.9 657.4,94.2 658.3,93.4 659.2,92.7 660,92 660.9,91.3 661.8,90.5 662.7,89.8 663.5,89.1 664.4,88.4 665.3,87.6 666.2,86.9 667.1,86.2 667.9,85.4 668.8,84.7 669.7,84 670.6,83.3 671.5,82.5 672.3,81.8 673.2,81.1 674.1,80.4 675,79.6 675.9,78.9 676.7,78.2 677.6,77.4 678.5,76.7 679.4,76 680.2,75.3 681.1,74.5 682,73.8" style="fill:none;stroke:var(--fig-teal);stroke-width:2.6"/>
+  <polyline points="436,132.5 436.7,132.4 437.4,132.3 438.1,132.2 438.8,132.1 439.5,132 440.2,131.9 440.9,131.8 441.6,131.7 442.3,131.6 443,131.5 443.7,131.4 444.4,131.3 445.1,131.2 445.8,131.1 446.5,131 447.2,130.9 447.9,130.8 448.7,130.8 449.4,130.7 450.1,130.6 450.8,130.5 451.5,130.4 452.2,130.3 452.9,130.2 453.6,130.1 454.3,130 455,129.9 455.7,129.9 456.4,129.8 457.1,129.7 457.8,129.6 458.5,129.5 459.2,129.4 459.9,129.3 460.6,129.3 461.3,129.2 462,129.1 462.7,129 463.4,128.9 464.1,128.9 464.8,128.8 465.5,128.7 466.2,128.6 466.9,128.5 467.6,128.5 468.3,128.4 469,128.3 469.7,128.3 470.4,128.2 471.1,128.1 471.8,128 472.5,128 473.3,127.9 474,127.8 474.7,127.8 475.4,127.7 476.1,127.6 476.8,127.6 477.5,127.5 478.2,127.4 478.9,127.4 479.6,127.3 480.3,127.3 481,127.2 481.7,127.2 482.4,127.1 483.1,127 483.8,127 484.5,126.9 485.2,126.9 485.9,126.8 486.6,126.8 487.3,126.8 488,126.7 488.7,126.7 489.4,126.6 490.1,126.6 490.8,126.5 491.5,126.5 492.2,126.5 492.9,126.4 493.6,126.4 494.3,126.4 495,126.3 495.7,126.3 496.4,126.3 497.1,126.3 497.9,126.3 498.6,126.2 499.3,126.2 500,126.2 500.7,126.2 501.4,126.2 502.1,126.2 502.8,126.2 503.5,126.1 504.2,126.1 504.9,126.1 505.6,126.1 506.3,126.1 507,126.2 507.7,126.2 508.4,126.2 509.1,126.2 509.8,126.2 510.5,126.2 511.2,126.2 511.9,126.3 512.6,126.3 513.3,126.3 514,126.4 514.7,126.4 515.4,126.4 516.1,126.5 516.8,126.5 517.5,126.6 518.2,126.6 518.9,126.7 519.6,126.8 520.3,126.8 521,126.9 521.7,127 522.5,127 523.2,127.1 523.9,127.2 524.6,127.3 525.3,127.4 526,127.5 526.7,127.6 527.4,127.7 528.1,127.8 528.8,127.9 529.5,128.1 530.2,128.2 530.9,128.3 531.6,128.5 532.3,128.6 533,128.8 533.7,129 534.4,129.1 535.1,129.3 535.8,129.5 536.5,129.7 537.2,129.9 537.9,130.1 538.6,130.3 539.3,130.6 540,130.8 540.7,131 541.4,131.3 542.1,131.6 542.8,131.8 543.5,132.1 544.2,132.4 544.9,132.7 545.6,133.1 546.3,133.4 547.1,133.8 547.8,134.1 548.5,134.5 549.2,134.9 549.9,135.3 550.6,135.8 551.3,136.2 552,136.7 552.7,137.2 553.4,137.7 554.1,138.2 554.8,138.8 555.5,139.4 556.2,140 556.9,140.6 557.6,141.3 558.3,142 559,142.8 559.7,143.5 560.4,144.3 561.1,145.2 561.8,146.1 562.5,147.1 563.2,148.1 563.9,149.2 564.6,150.3 565.3,151.5 566,152.8 566.7,154.2 567.4,155.7 568.1,157.3 568.8,159.1 569.5,160.9 570.2,163 570.9,165.2 571.7,167.7 572.4,170.4 573.1,173.5 573.8,177 574.5,181.1 575.2,185.9 575.9,191.6 576.6,198.8 577.3,208.5 578,222.9 578.7,251.3" style="fill:none;stroke:var(--fig-red);stroke-width:2.6"/>
+  <line x1="497.5" y1="60" x2="497.5" y2="350" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4;stroke-dasharray:6 4"/>
+  <circle cx="497.5" cy="226.8" r="5" style="fill:var(--fig-teal);stroke:var(--fig-panel);stroke-width:1.4"/>
+  <text x="499.3" y="313.4" text-anchor="start" class="immun-8-car-design-threshold-b">3.5일</text>
+  <text x="594.1" y="107.7" text-anchor="middle" class="immun-8-car-design-threshold-b" style="fill:var(--fig-teal);font-style:italic">E</text>
+  <text x="471.1" y="104.9" text-anchor="middle" class="immun-8-car-design-threshold-b" style="fill:var(--fig-red);font-style:italic">S</text>
+  <text x="530" y="414" text-anchor="middle" class="immun-8-car-design-threshold-s">세로 점선 — 문턱 <tspan style="font-style:italic">E</tspan> = <tspan style="font-style:italic">rS</tspan> / <tspan style="font-style:italic">k</tspan> = 5×10<tspan dy="-5" style="font-size:10px">7</tspan><tspan dy="5"> 에 이르는 때</tspan></text>
+  <text x="530" y="436" text-anchor="middle" class="immun-8-car-design-threshold-s">문턱을 넘기 전까지 표적이 계속 늘므로</text>
+  <text x="530" y="454" text-anchor="middle" class="immun-8-car-design-threshold-s">넘어야 할 문턱도 함께 올라간다</text>
+  <text x="360" y="490" text-anchor="middle" class="immun-8-car-design-threshold-b">결과를 가르는 것은 투여한 세포 수보다 몸 안에서 몇 배로 불어나는가다</text>
+</svg>
