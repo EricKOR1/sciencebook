@@ -2,7 +2,7 @@
 Sims.register('mj-immune-complex-lattice', {
   title: '면역 복합체 — 격자는 언제 가장 커지는가',
   caption: '항체 용액 1.00 mL 에 결합가 v 인 항원을 넣는다. 항체 자리는 2[Ab], 항원 자리는 v[Ag] 이고, 두 자리 수가 같아지는 **등가대**에서 격자가 가장 크다. ' +
-    '침전량은 모식 곡선 P = (항체 질량 + 등가대 항원 질량)·exp(−(log₁₀ρ/σ)²)·q⁴ 로 그린다(ρ = v[Ag]/2[Ab], σ 는 항체 과량 쪽 0.45·항원 과량 쪽 0.36, q 는 친화도에서 온 자리 점유율). ' +
+    '침전량은 모식 곡선 P = (항체 질량 + 등가대 항원 질량)·min(1,ρ)·exp(−(log₁₀ρ/σ)²)·q⁴ 로 그린다(ρ = v[Ag]/2[Ab], σ 는 항체 과량 쪽 0.45·항원 과량 쪽 0.36, min(1,ρ) 는 있는 질량보다 많이 가라앉을 수 없다는 제한, q 는 친화도에서 온 자리 점유율). ' +
     '크기 분포는 점유율 q·min(1,ρ) 와 q·min(1,1/ρ) 로 계산한 자유 분자(작음)와 침전(큼), 그리고 그 나머지(중간)이다. 모두 평형과 균일한 표면을 가정한 **설명용 모식 모형**이고 숫자는 가상이다. ' +
     'v = 1 로 두면 이어 붙일 자리가 없어 격자가 생기지 않고, 친화도를 낮추면 등가대의 위치는 그대로인 채 침전량만 줄어든다. 항원 과량 쪽에서 중간 크기 복합체의 비율이 커지는 것이 Ⅲ형 반응과 이어진다. ' +
     '위 그림의 격자는 같은 계산에서 뽑은 보기이지 실제 모양이 아니며, 그린 분자의 수는 실제 분자 수와 다르다.',
@@ -35,7 +35,7 @@ Sims.register('mj-immune-complex-lattice', {
       var q = 1 / (1 + 1 / (Math.pow(10, P.lka) * C));
       var aAb = q * Math.min(1, rho), aAg = q * Math.min(1, rho > 0 ? 1 / rho : 0);
       if (rho === 0) { aAb = 0; aAg = 0; }
-      var pre = P.v < 2 ? 0 : (mAb + meq) * phi(rho) * Math.pow(q, 4);
+      var pre = P.v < 2 ? 0 : (mAb + meq) * Math.min(1, rho) * phi(rho) * Math.pow(q, 4);
       var M = mAb + P.x;
       var small = mAb * Math.pow(1 - aAb, 2) + P.x * Math.pow(1 - aAg, P.v);
       if (small + pre > M) small = Math.max(0, M - pre);
@@ -49,7 +49,7 @@ Sims.register('mj-immune-complex-lattice', {
     function build() {
       rngState = seed0;
       var S = state(), out = [], CAP = 48;
-      var nTry = 13;
+      var nTry = 16;
       for (var k = 0; k < nTry; k++) {
         var nodes = [], edges = [], queue = [];
         nodes.push({ ag: true, s: 0 }); queue.push(0);
@@ -69,7 +69,6 @@ Sims.register('mj-immune-complex-lattice', {
         out.push({ nodes: nodes, edges: edges, gel: nodes.length >= CAP, ang: rnd() * 6.283, w: (rnd() - 0.5) * 0.25, ph: rnd() * 6.283 });
       }
       out.forEach(function (c) { layout(c); });
-      out.sort(function (a, b) { return b.nodes.length - a.nodes.length; });
       clusters = out;
     }
     function layout(c) {
@@ -100,10 +99,10 @@ Sims.register('mj-immune-complex-lattice', {
       }
       var cs = clusters, pad = 10, cx = x0 + pad, cy = y0 + pad, rowH = 0;
       for (var k = 0; k < cs.length; k++) {
-        var c = cs[k], d = Math.min(c.r, 78) * 2;
+        var c = cs[k], d = Math.min(c.r, 52) * 2;
         if (cx + d > x0 + w - pad) { cx = x0 + pad; cy += rowH + 8; rowH = 0; }
         if (cy + d > y0 + h - pad) break;
-        var sc = Math.min(1, 78 / Math.max(c.r, 1));
+        var sc = Math.min(1, 52 / Math.max(c.r, 1));
         var a = c.ang + (tms || 0) * 0.00018 * c.w * 6;
         var bob = Math.sin((tms || 0) * 0.0012 + c.ph) * 2;
         drawCluster(T, c, cx + d / 2, cy + d / 2 + bob, sc, a);
@@ -126,7 +125,7 @@ Sims.register('mj-immune-complex-lattice', {
       });
       if (c.gel) {
         ctx.strokeStyle = T.figViolet; ctx.lineWidth = 1.4; ctx.setLineDash([4, 3]);
-        ctx.beginPath(); ctx.arc(ox, oy, Math.min(c.r, 78) * sc + 4, 0, 6.2832); ctx.stroke(); ctx.setLineDash([]);
+        ctx.beginPath(); ctx.arc(ox, oy, Math.min(c.r, 52) * sc + 4, 0, 6.2832); ctx.stroke(); ctx.setLineDash([]);
       }
     }
     function drawCurve(T, x0, y0, w, h, S) {
@@ -151,7 +150,7 @@ Sims.register('mj-immune-complex-lattice', {
       ctx.strokeStyle = T.figPanel; ctx.lineWidth = 1.5; ctx.stroke();
     }
     function drawBars(T, x0, y0, w, h, S) {
-      var padT = 20, padB = 30, padL = 36, padR = 8;
+      var padT = 20, padB = 42, padL = 36, padR = 8;
       var px = x0 + padL, py = y0 + padT, pw = w - padL - padR, ph = h - padT - padB;
       ctx.strokeStyle = T.figLine; ctx.lineWidth = 1;
       ctx.beginPath(); ctx.moveTo(px, py); ctx.lineTo(px, py + ph); ctx.lineTo(px + pw, py + ph); ctx.stroke();
@@ -166,7 +165,7 @@ Sims.register('mj-immune-complex-lattice', {
         txt(q[0], cxx, py + ph + 14, T.figMuted, 'center', false, 11);
         txt(Math.round(f * 100) + '%', cxx, py + ph - f * ph - 5, T.figInk, 'center', true, 11);
       });
-      txt('중간 크기가 많은 쪽이 Ⅲ형과 이어진다', px + pw / 2, py + ph + 27, T.figMuted, 'center', false, 11);
+      txt('중간 크기가 많은 쪽이 Ⅲ형과 이어진다', px + pw / 2, py + ph + 32, T.figMuted, 'center', false, 11);
     }
     function draw(tms) {
       var T = T0 = api.tokens(), w = cv.w, h = cv.h, S = state();
@@ -184,7 +183,7 @@ Sims.register('mj-immune-complex-lattice', {
       }
       rEq.set(S.meq.toFixed(3) + ' mg  (2[Ab] = v[Ag])');
       rRho.set('v[Ag] / 2[Ab] = ' + (S.rho < 0.01 ? S.rho.toFixed(3) : S.rho.toFixed(2)));
-      rZone.set(P.v < 2 ? '격자 없음' : S.rho < 0.92 ? '항체 과량' : S.rho > 1.09 ? '항원 과량' : '등가대');
+      rZone.set(P.v < 2 ? '격자 없음' : S.rho < 0.96 ? '항체 과량' : S.rho > 1.05 ? '항원 과량' : '등가대');
       rP.set(S.pre.toFixed(3) + ' mg   (자리 점유율 q = ' + S.q.toFixed(3) + ')');
       rMid.set(S.M > 0 ? Math.round(S.mid / S.M * 100) + ' %' : '–');
     }
