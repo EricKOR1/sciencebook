@@ -76,7 +76,7 @@ Sims.register('mj-binding-motif-explorer', {
       }
       var yb = top + rows * rh + 12;
       ctx.textAlign = 'left'; ctx.font = '12px ' + T.fontBody; ctx.fillStyle = T.figMuted;
-      ctx.fillText('색칠된 아홉 글자 = 모티프를 통과한 조각, 붉은 글자 = 고정 잔기(P2·P9)', pad, yb);
+      ctx.fillText(narrow ? '색칠 = 통과한 조각, 붉은 글자 = 고정 잔기' : '색칠된 아홉 글자 = 모티프를 통과한 조각, 붉은 글자 = 고정 잔기(P2·P9)', pad, yb);
       yb += 16;
       // 통과 개수와 기댓값 막대
       var bw = narrow ? w - 2 * pad : (w - 3 * pad) * 0.46, bx = pad;
@@ -93,7 +93,7 @@ Sims.register('mj-binding-motif-explorer', {
         ctx.fillText((d[1] < 10 ? d[1].toFixed(2) : d[1].toFixed(1)).replace(/\.0+$/, '') + '개', x0 + Math.max(1.5, ww) + 6, y + 11);
       });
       // 1 - f^k 곡선
-      var gx = narrow ? pad : bx + bw + pad, gy = narrow ? yb + 92 : yb + 20;
+      var gx = narrow ? pad : bx + bw + pad, gy = narrow ? yb + 108 : yb + 20;
       var gw = narrow ? w - 2 * pad : w - gx - pad - 8, gh = Math.min(180, Math.max(96, h - gy - 34));
       ctx.strokeStyle = T.figLine; ctx.lineWidth = 1;
       ctx.strokeRect(gx, gy, gw, gh);
