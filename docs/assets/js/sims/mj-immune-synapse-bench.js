@@ -1,7 +1,7 @@
 /* 면역학 6 ②: 면역 시냅스 신호 통합 실험대 — 2D 접촉면에서 CD45 배제와 속도론적 교정이 세 전사 인자의 판정으로 모이는 과정 */
 Sims.register('mj-immune-synapse-bench', {
   title: '면역 시냅스 신호 통합 실험대 — 접촉면·CD45 배제·세 전사 인자의 판정',
-  caption: '접촉면을 위에서 본 2D 모형이다. 리간드 하나가 신호가 되려면 N = 6 개의 느린 중간 단계를 차례로 거쳐야 하고, 중간에 떨어지면 변형이 지워진다 — 통과 확률은 원고의 식 (m/(m + k_erase))^N 이며 m 은 단계 진행 속도, k_erase 는 변형이 지워지는 속도다. 여기서는 k_erase = ρ/τ + β(1 − χ_eff) 로 두었다: ρ 는 인산 가수 분해 효소의 되돌림 세기(ρ = 1 이면 떨어지자마자 지워지는 원고의 경우 k_erase = k_off), χ_eff 는 실제로 이루어진 CD45 배제, β = 1 s⁻¹ 은 배제되지 않은 CD45 가 리간드와 무관하게 지우는 속도다. 보조 수용체 CD4 는 Lck 를 끌고 오므로 켜면 m = 1 s⁻¹, 끄면 m = 0.4 s⁻¹ 로 두었다. 액틴의 중심 방향 흐름을 끄면 덩어리가 가운데로 모이지 못해 χ_eff 가 설정값의 0.45 배로 떨어진다. 전체 신호는 원고의 ‘통과 확률 × 리간드 수’ 그대로 S = Nₐ·P(τₐ) + N_s·P(τ_w) 이고, 구동 세기는 u = S/(S + K), K = 20 이다. 세 전사 인자는 dA/dt = (g·u − A)/θ 로 따라 오르며 g 와 θ(2·6·12분)가 서로 달라 문턱 0.5 를 넘는 때가 다르다 — 셋이 모두 넘어야 ‘IL-2 켜짐’ 이 된다. N, β, K, g, θ 와 전사 인자의 1차 동역학은 설명을 위해 고른 간단한 모형값이며 측정값이 아니다. 되돌림을 약하게 하거나 CD45 배제를 늘리면 약한 리간드만으로도 판정이 켜지는 것을 같은 막대에서 확인할 수 있다.',
+  caption: '접촉면을 위에서 본 2D 모형이다. 리간드 하나가 신호가 되려면 N = 6 개의 느린 중간 단계를 차례로 거쳐야 하고, 중간에 떨어지면 변형이 지워진다 — 통과 확률은 원고의 식 (m/(m + k_erase))^N 이며 m 은 단계 진행 속도, k_erase 는 변형이 지워지는 속도다. 여기서는 k_erase = ρ/τ + β(1 − χ_eff) 로 두었다: ρ 는 인산 가수 분해 효소의 되돌림 세기(ρ = 1 이고 배제가 완전해 χ_eff = 1 이면 떨어지자마자 지워지는 원고의 경우가 되어 k_erase = k_off), χ_eff 는 실제로 이루어진 CD45 배제, β = 1 s⁻¹ 은 배제되지 않은 CD45 가 리간드와 무관하게 지우는 속도다. 보조 수용체 CD4 는 Lck 를 끌고 오므로 켜면 m = 1 s⁻¹, 끄면 m = 0.4 s⁻¹ 로 두었다. 액틴의 중심 방향 흐름을 끄면 덩어리가 가운데로 모이지 못해 χ_eff 가 설정값의 0.45 배로 떨어진다. 전체 신호는 원고의 ‘통과 확률 × 리간드 수’ 그대로 S = Nₐ·P(τₐ) + N_s·P(τ_w) 이고, 구동 세기는 u = S/(S + K), K = 20 이다. 세 전사 인자는 dA/dt = (g·u − A)/θ 로 따라 오르며 g 와 θ(2·6·12분)가 서로 달라 문턱 0.5 를 넘는 때가 다르다 — 셋이 모두 넘어야 ‘IL-2 켜짐’ 이 된다. N, β, K, g, θ 와 전사 인자의 1차 동역학은 설명을 위해 고른 간단한 모형값이며 측정값이 아니다. 되돌림을 약하게 하거나 CD45 배제를 늘리면 약한 리간드만으로도 판정이 켜지는 것을 같은 막대에서 확인할 수 있다.',
   init: function (api) {
     var D = { na: 80, ls: 4.3, ta: 8, tw: 0.3, rho: 0.9, chi: 0.8, cd4: true, actin: true };
     var st = { na: D.na, ls: D.ls, ta: D.ta, tw: D.tw, rho: D.rho, chi: D.chi,
@@ -58,12 +58,12 @@ Sims.register('mj-immune-synapse-bench', {
     var g1 = api.group();
     api.button('기록', function () { record(); }, { parent: g1 });
     api.button('기록 지우기', function () { recs = []; draw(); }, { parent: g1 });
-    api.button('약한 리간드만 두기', function () { sNa.set(1); }, { parent: g1 });
+    api.button('약한 리간드만 두기', function () { sNa.set(0); }, { parent: g1 });
     api.button('처음 설정으로', function () { restore(); }, { parent: g1 });
 
     var g2 = api.group();
     var sNa = api.slider({ parent: g2, id: 'mj-immune-synapse-bench-na', label: '맞는 펩타이드\u2013MHC 수 N\u2090',
-      min: 1, max: 300, step: 1, value: st.na,
+      min: 0, max: 300, step: 1, value: st.na,
       format: function (v) { return v + ' 개'; }, onInput: function (v) { st.na = v; draw(); } });
     var sLs = api.slider({ parent: g2, id: 'mj-immune-synapse-bench-ns', label: '자기 펩타이드\u2013MHC 수 N\u209b',
       min: 3, max: 5, step: 0.02, value: st.ls,
@@ -150,8 +150,8 @@ Sims.register('mj-immune-synapse-bench', {
 
     function panelFace(T, r, m) {
       title(T, r, '\u2460 접촉면을 위에서 본 모습');
-      var cx = r[0] + r[2] / 2, cy = r[1] + 26 + (r[3] - 46) / 2;
-      var R = Math.min(r[2] * 0.42, (r[3] - 56) / 2);
+      var cx = r[0] + r[2] / 2, cy = r[1] + 26 + (r[3] - 66) / 2;
+      var R = Math.min(r[2] * 0.42, (r[3] - 66) / 2);
       ctx.fillStyle = T.figSoftAmber; ctx.globalAlpha = 0.5;
       ctx.beginPath(); ctx.arc(cx, cy, R, 0, 6.2832); ctx.fill(); ctx.globalAlpha = 1;
       ctx.strokeStyle = T.figAmber; ctx.lineWidth = 1.6;

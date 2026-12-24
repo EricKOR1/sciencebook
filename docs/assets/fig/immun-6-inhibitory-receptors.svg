@@ -14,10 +14,10 @@
   <text x="206" y="116" text-anchor="start" class="immun-6-inhibitory-receptors-s">(CD80·CD86)</text>
   <circle cx="104" cy="182" r="12" style="fill:color-mix(in srgb, var(--fig-blue) 18%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.6"/>
   <line x1="104" y1="194" x2="104" y2="216" style="fill:none;stroke:var(--fig-blue);stroke-width:2.6"/>
-  <text x="104" y="232" text-anchor="middle" class="immun-6-inhibitory-receptors-s">CD28</text>
+  <text x="104" y="243" text-anchor="middle" class="immun-6-inhibitory-receptors-s">CD28</text>
   <circle cx="258" cy="182" r="12" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:2"/>
   <line x1="258" y1="194" x2="258" y2="216" style="fill:none;stroke:var(--fig-red);stroke-width:3"/>
-  <text x="258" y="232" text-anchor="middle" class="immun-6-inhibitory-receptors-s" style="fill:var(--fig-red)">CTLA-4</text>
+  <text x="258" y="243" text-anchor="middle" class="immun-6-inhibitory-receptors-s" style="fill:var(--fig-red)">CTLA-4</text>
   <line x1="116" y1="174" x2="158.6" y2="127.9" style="fill:none;stroke:var(--fig-blue);stroke-width:1.4"/>
   <polygon points="164,122 155.6,125.2 161.5,130.6" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1"/>
   <line x1="246" y1="174" x2="205.5" y2="130.1" style="fill:none;stroke:var(--fig-red);stroke-width:3.4"/>
@@ -26,7 +26,7 @@
   <text x="268" y="140" text-anchor="start" class="immun-6-inhibitory-receptors-s" style="fill:var(--fig-red)">높은 친화도</text>
   <rect x="26" y="268" width="308" height="72" rx="8" style="fill:color-mix(in srgb, var(--fig-muted) 7%, var(--fig-panel));stroke:var(--fig-line);stroke-width:1"/>
   <text x="180" y="296" text-anchor="middle" class="immun-6-inhibitory-receptors-t">θ<tspan dy="4" style="font-size:10px">28</tspan><tspan dy="-4" style="font-style:italic"> = ([28]/K</tspan><tspan dy="4" style="font-size:10px">28</tspan><tspan dy="-4" style="font-style:italic">) / (1 + [28]/K</tspan><tspan dy="4" style="font-size:10px">28</tspan><tspan dy="-4" style="font-style:italic"> + [C]/K</tspan><tspan dy="4" style="font-size:10px">C</tspan><tspan dy="-4">)</tspan></text>
-  <text x="180" y="324" text-anchor="middle" class="immun-6-inhibitory-receptors-t"><tspan style="font-style:italic">K</tspan><tspan dy="4" style="font-size:10px">C</tspan><tspan dy="-4" style="font-style:italic"> = K</tspan><tspan dy="4" style="font-size:10px">28</tspan><tspan dy="-4">/20</tspan></text>
+  <text x="180" y="324" text-anchor="middle" class="immun-6-inhibitory-receptors-t"><tspan style="font-style:italic">K</tspan><tspan dy="4" style="font-size:10px">C</tspan><tspan dy="-4" style="font-style:italic"> = K</tspan><tspan dy="4" style="font-size:10px">28</tspan><tspan dy="-4">/20 (예제 10 의 모형값)</tspan></text>
   <text x="180" y="376" text-anchor="middle" class="immun-6-inhibitory-receptors-s">작동 장소: 림프 기관, 활성화 초기</text>
   <text x="542" y="34" text-anchor="middle" class="immun-6-inhibitory-receptors-b" style="fill:var(--fig-violet)">PD-1 — 인산기 지우기</text>
   <rect x="386" y="86" width="308" height="11" rx="0" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.2"/>
@@ -49,8 +49,8 @@
   <text x="486" y="264" text-anchor="start" class="immun-6-inhibitory-receptors-s">ITSM</text>
   <circle cx="560" cy="270" r="22" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.8"/>
   <text x="560" y="274" text-anchor="middle" class="immun-6-inhibitory-receptors-s" style="font-size:11px">SHP-2</text>
-  <line x1="498" y1="258" x2="528.2" y2="264.4" style="fill:none;stroke:var(--fig-teal);stroke-width:1.8"/>
-  <polygon points="536,266 529,260.4 527.3,268.3" style="fill:var(--fig-teal);stroke:var(--fig-teal);stroke-width:1"/>
+  <line x1="500" y1="276" x2="528.2" y2="278" style="fill:none;stroke:var(--fig-teal);stroke-width:1.8"/>
+  <polygon points="536,278.5 528.8,273.2 527.6,281.1" style="fill:var(--fig-teal);stroke:var(--fig-teal);stroke-width:1"/>
   <line x1="628" y1="216" x2="628" y2="204.3" style="fill:none;stroke:var(--fig-green);stroke-width:3.6"/>
   <line x1="628" y1="204.3" x2="619" y2="190" style="fill:none;stroke:var(--fig-green);stroke-width:3.6"/>
   <line x1="628" y1="204.3" x2="637" y2="190" style="fill:none;stroke:var(--fig-green);stroke-width:3.6"/>
@@ -66,4 +66,5 @@
   <text x="694" y="312" text-anchor="end" class="immun-6-inhibitory-receptors-s" style="fill:var(--fig-red)">인산기가 지워짐</text>
   <text x="540" y="376" text-anchor="middle" class="immun-6-inhibitory-receptors-s">작동 장소: 말초 조직, 효과기 단계</text>
   <text x="360" y="430" text-anchor="middle" class="immun-6-inhibitory-receptors-s">두 브레이크는 기구가 다르므로 작동 단계와 결손의 결과도 다르다.</text>
+  <text x="360" y="450" text-anchor="middle" class="immun-6-inhibitory-receptors-s">친화도 차이는 해리 상수로 약 10~20배이고, 보고된 값은 측정법과 리간드(CD80·CD86)에 따라 다르다.</text>
 </svg>

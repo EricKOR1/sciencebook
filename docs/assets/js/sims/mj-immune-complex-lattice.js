@@ -1,9 +1,9 @@
 /* 면역학 8 면역과 질병: 면역 복합체의 격자와 침강 곡선 — 항체와 다가 항원의 비를 바꾸어 격자 크기·침전량·복합체 크기 분포가 어떻게 달라지는지 본다 */
 Sims.register('mj-immune-complex-lattice', {
   title: '면역 복합체 — 격자는 언제 가장 커지는가',
-  caption: '항체 용액 1.00 mL 에 결합가 v 인 항원을 넣는다. 항체 자리는 2[Ab], 항원 자리는 v[Ag] 이고, 두 자리 수가 같아지는 **등가대**에서 격자가 가장 크다. ' +
+  caption: '항체 용액 1.00 mL 에 결합가 v 인 항원을 넣는다. 항체 자리는 2[Ab], 항원 자리는 v[Ag] 이고, 두 자리 수가 같아지는 등가대에서 격자가 가장 크다. ' +
     '침전량은 모식 곡선 P = (항체 질량 + 등가대 항원 질량)·min(1,ρ)·exp(−(log₁₀ρ/σ)²)·q⁴ 로 그린다(ρ = v[Ag]/2[Ab], σ 는 항체 과량 쪽 0.45·항원 과량 쪽 0.36, min(1,ρ) 는 있는 질량보다 많이 가라앉을 수 없다는 제한, q 는 친화도에서 온 자리 점유율). ' +
-    '크기 분포는 점유율 q·min(1,ρ) 와 q·min(1,1/ρ) 로 계산한 자유 분자(작음)와 침전(큼), 그리고 그 나머지(중간)이다. 모두 평형과 균일한 표면을 가정한 **설명용 모식 모형**이고 숫자는 가상이다. ' +
+    '크기 분포는 점유율 q·min(1,ρ) 와 q·min(1,1/ρ) 로 계산한 자유 분자(작음)와 침전(큼), 그리고 그 나머지(중간)이다. 모두 평형과 균일한 표면을 가정한 설명용 모식 모형이고 숫자는 가상이다. ' +
     'v = 1 로 두면 이어 붙일 자리가 없어 격자가 생기지 않고, 친화도를 낮추면 등가대의 위치는 그대로인 채 침전량만 줄어든다. 항원 과량 쪽에서 중간 크기 복합체의 비율이 커지는 것이 Ⅲ형 반응과 이어진다. ' +
     '위 그림의 격자는 같은 계산에서 뽑은 보기이지 실제 모양이 아니며, 그린 분자의 수는 실제 분자 수와 다르다.',
   init: function (api) {
@@ -38,6 +38,7 @@ Sims.register('mj-immune-complex-lattice', {
       var pre = P.v < 2 ? 0 : (mAb + meq) * Math.min(1, rho) * phi(rho) * Math.pow(q, 4);
       var M = mAb + P.x;
       var small = mAb * Math.pow(1 - aAb, 2) + P.x * Math.pow(1 - aAg, P.v);
+      if (P.v < 2) small = M;                      // 결합가 1 — 이어 붙일 자리가 없어 작은 덩이뿐이다
       if (small + pre > M) small = Math.max(0, M - pre);
       var mid = Math.max(0, M - small - pre);
       return { mAb: mAb, meq: meq, rho: rho, q: q, aAb: aAb, aAg: aAg, pre: pre, M: M, small: small, mid: mid, A: A, G: G };
