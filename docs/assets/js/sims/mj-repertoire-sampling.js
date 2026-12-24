@@ -169,7 +169,7 @@ Sims.register('mj-repertoire-sampling', {
       xt.forEach(function (t, i) {
         ctx.beginPath(); ctx.moveTo(X(t), y0 + ph); ctx.lineTo(X(t), y0 + ph + 4); ctx.stroke();
         ctx.textAlign = i === 0 ? 'left' : (i === xt.length - 1 ? 'right' : 'center');
-        ctx.fillText(xf(t), X(t) + (i === 0 ? -4 : (i === xt.length - 1 ? 4 : 0)), y0 + ph + 18);
+        ctx.fillText(xf(t), X(t) + (i === 0 ? 4 : (i === xt.length - 1 ? 4 : 0)), y0 + ph + 18);
       });
       ctx.textAlign = 'center';
       ctx.textAlign = 'right';
@@ -242,7 +242,7 @@ Sims.register('mj-repertoire-sampling', {
         ctx.beginPath(); ctx.arc(X(smax), Y(drawn.n1), 4.5, 0, 2 * Math.PI); ctx.fill();
       }
       ctx.fillStyle = TK.figMuted; ctx.textAlign = 'right';
-      ctx.fillText('곡선은 기대값', x0 + pw - 4, y0 + 14);
+      ctx.fillText('곡선은 기대값', x0 + pw - 6, y0 + ph - 8);
     }
 
     function panelEst(TK, r) {
@@ -257,8 +257,8 @@ Sims.register('mj-repertoire-sampling', {
         return;
       }
       var d = D();
-      var vals = [[d, '참 클론형 수 D', TK.figRed, TK.figSoftRed], [drawn.n1, '표본 1 의 관찰 수', TK.figGreen, TK.figSoftGreen],
-        [drawn.est, '링컨\u2013피터슨 추정', TK.figBlue, TK.figSoftBlue]];
+      var vals = [[d, '참값 D', TK.figRed, TK.figSoftRed], [drawn.n1, '표본 1 관찰', TK.figGreen, TK.figSoftGreen],
+        [drawn.est, '링컨\u2013피터슨', TK.figBlue, TK.figSoftBlue]];
       var hi = Math.pow(10, Math.ceil(Math.log10(Math.max(d, drawn.est, drawn.n1))));
       var bw = pw / 3.6;
       vals.forEach(function (v, i) {
@@ -281,10 +281,10 @@ Sims.register('mj-repertoire-sampling', {
       title(TK, r, '\u2463 치우침에 따른 추정값 \u00f7 참값(기록)');
       var x0 = r[0] + 44, y0 = r[1] + 26, pw = r[2] - 60, ph = r[3] - 60;
       var X = function (a) { return x0 + pw * a / 2.5; };
-      var Y = function (v) { return y0 + ph - ph * (Math.log10(Math.max(0.01, Math.min(2, v))) + 2) / Math.log10(200); };
-      frame(TK, r, [0, 0.5, 1, 1.5, 2, 2.5], [0.01, 0.1, 1], '클론 크기의 치우침 \u03b1', '추정값 \u00f7 참값', X, Y,
+      var Y = function (v) { return y0 + ph - ph * (Math.log10(Math.max(1e-4, Math.min(2, v))) + 4) / Math.log10(2e4); };
+      frame(TK, r, [0, 0.5, 1, 1.5, 2, 2.5], [1e-4, 1e-3, 1e-2, 0.1, 1], '클론 크기의 치우침 \u03b1', '추정값 \u00f7 참값', X, Y,
         function (t) { return t.toFixed(1); },
-        function (t) { return t >= 1 ? '1' : String(t); });
+        function (t) { return t >= 1 ? '1' : p10(Math.round(Math.log10(t))); });
       ctx.strokeStyle = TK.figMuted; ctx.setLineDash([5, 4]); ctx.lineWidth = 1.2;
       ctx.beginPath(); ctx.moveTo(x0, Y(1)); ctx.lineTo(x0 + pw, Y(1)); ctx.stroke(); ctx.setLineDash([]);
       if (!recs.length) {
