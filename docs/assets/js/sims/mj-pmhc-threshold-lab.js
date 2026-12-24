@@ -43,9 +43,9 @@ Sims.register('mj-pmhc-threshold-lab', {
       ctx.clearRect(0, 0, w, h); ctx.textBaseline = 'alphabetic';
       var pad = 12;
       // 위: 세포와 접촉면
-      var top = 24, R = narrow ? 56 : 72, cx = pad + R + 6, cy = top + R;
+      var top = 32, R = narrow ? 56 : 72, cx = pad + R + 6, cy = top + R;
       ctx.font = 'bold 13px ' + T.fontBody; ctx.fillStyle = T.figInk; ctx.textAlign = 'left';
-      ctx.fillText('항원 제시 세포(지름 10 µm)와 접촉면', pad, 16);
+      ctx.fillText('항원 제시 세포(지름 10 µm)와 접촉면', pad, 20);
       ctx.beginPath(); ctx.arc(cx, cy, R, 0, 2 * Math.PI);
       ctx.fillStyle = T.figPaper; ctx.fill(); ctx.strokeStyle = T.figMuted; ctx.lineWidth = 1.4; ctx.stroke();
       // 복합체 점(최대 160개까지 그린다)
@@ -88,7 +88,9 @@ Sims.register('mj-pmhc-threshold-lab', {
       ctx.fillText('문턱 ' + st.thr, thx, by + bh + 24);
       ctx.textAlign = 'left'; ctx.fillStyle = S >= st.thr ? T.figGreen : T.figRed;
       ctx.font = 'bold 13px ' + T.fontBody;
-      ctx.fillText(sci(S, 2) + (S >= st.thr ? ' — 문턱을 넘는다' : ' — 문턱에 못 미친다'), bx + 6, by - 8);
+      ctx.textAlign = 'right';
+      ctx.fillText(sci(S, 2) + (S >= st.thr ? ' — 문턱을 넘는다' : ' — 문턱에 못 미친다'), bx + bw, by - 8);
+      ctx.textAlign = 'left';
       // 아래: τ 에 따른 유효 신호 수 곡선과 기록
       var gy = by + bh + 44, gh = Math.max(96, h - gy - 36), gx = pad + 46, gw = w - gx - pad - 10;
       ctx.strokeStyle = T.figLine; ctx.lineWidth = 1; ctx.strokeRect(gx, gy, gw, gh);
@@ -127,7 +129,7 @@ Sims.register('mj-pmhc-threshold-lab', {
       ctx.fillText(sci(ymax, 1), gx - 4, gy + 10);
       if (!marks.length) {
         ctx.textAlign = 'center'; ctx.fillStyle = T.figMuted; ctx.font = '12px ' + T.fontBody;
-        ctx.fillText('‘기록’ 을 누르면 지금 조건의 점이 쌓인다', gx + gw / 2, gy + 16);
+        ctx.fillText('‘기록’ 을 누르면 지금 조건의 점이 쌓인다', gx + gw / 2, gy + gh - 12);
       }
     }
 

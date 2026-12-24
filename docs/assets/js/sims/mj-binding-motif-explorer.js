@@ -42,12 +42,13 @@ Sims.register('mj-binding-motif-explorer', {
     function expected() { return (SEQS[st.p].length - 8) * pPass(); }
     function fFail() { return Math.pow(1 - pPass(), SEQS[st.p].length - 8); }
 
-    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.55 : 0.78; }, label: '모식 단백질 서열 위에 모티프를 통과한 9-잔기 조각이 색칠되고, 오른쪽에 제시 확률 곡선이 그려진다' });
+    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.5 : 0.62; }, label: '모식 단백질 서열 위에 모티프를 통과한 9-잔기 조각이 색칠되고, 오른쪽에 제시 확률 곡선이 그려진다' });
     var ctx = cv.ctx;
     var rMotif = api.readout('모티프 ');
     var rHit = api.readout('통과한 9-잔기 조각 ');
     var rExp = api.readout('기댓값 (L−8)×(a/20)×(b/20) ');
     var rProb = api.readout('k 가지로 적어도 하나를 제시할 확률 ');
+    var rF = api.readout('분자 하나가 하나도 싣지 못할 확률 f ');
 
     function draw() {
       var T = api.tokens(), w = cv.w, h = cv.h, narrow = w < 560;
@@ -93,7 +94,7 @@ Sims.register('mj-binding-motif-explorer', {
       });
       // 1 - f^k 곡선
       var gx = narrow ? pad : bx + bw + pad, gy = narrow ? yb + 92 : yb + 20;
-      var gw = narrow ? w - 2 * pad : w - gx - pad - 8, gh = Math.max(96, h - gy - 34);
+      var gw = narrow ? w - 2 * pad : w - gx - pad - 8, gh = Math.min(180, Math.max(96, h - gy - 34));
       ctx.strokeStyle = T.figLine; ctx.lineWidth = 1;
       ctx.strokeRect(gx, gy, gw, gh);
       var f = fFail();
@@ -122,6 +123,7 @@ Sims.register('mj-binding-motif-explorer', {
       rHit.set(H.length + '개');
       rExp.set(expected().toFixed(2) + '개');
       rProb.set('k = ' + st.k + ' 일 때 ' + (100 * (1 - Math.pow(fFail(), st.k))).toFixed(1) + ' %');
+      rF.set(fFail().toFixed(3));
     }
     function refresh() { stats(); draw(); }
 
