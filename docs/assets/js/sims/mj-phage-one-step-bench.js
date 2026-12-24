@@ -2,7 +2,7 @@
 Sims.register('mj-phage-one-step-bench', {
   title: '파지 한 단계 증식 실험대 — 잠복기와 방출량은 어떻게 읽히나',
   caption: '조건을 정하고 세 곡선(감염 중심 · 세포 내 입자 · 자유 파지)을 보자. 곡선에서 잠복기와 방출량을 눈으로 읽어 아래 두 슬라이더에 넣고 ‘읽은 값 판정’을 누르면 설정값과 대조해 준다. ' +
-    '희석 배율을 1~10 배로 낮추면 자유 파지가 남은 숙주를 다시 감염해 평탄기가 계단으로 바뀌고, 여러 주기가 겹치면 매끈해져 잠복기도 방출량도 읽을 수 없게 된다. 방출 산포를 키우면 상승기가 완만해져 잠복기 추정이 흔들린다. ' +
+    '희석 배율을 1~10 배로 낮추면 자유 파지가 남은 숙주를 곧바로 다시 감염해 평탄기가 계단으로 바뀌고, 여러 주기가 겹치면 매끈해져 잠복기도 방출량도 읽을 수 없게 된다. 100 배로 희석해도 두 번째 주기쯤에는 다시 오르므로, 평탄기는 첫 주기 동안만 평탄하다. 방출 산포를 키우면 상승기가 완만해져 잠복기 추정이 흔들린다. ' +
     '모형의 단순화: 흡착 속도 상수는 k = 2.0×10⁻⁹ mL/분으로 고정했고, 세포 하나가 품는 감염성 입자는 암흑기 뒤 잠복기까지 일정한 속도로 선형으로 늘어난다고 보았다. 용해 시각은 평균이 잠복기인 정규 분포(음수는 자름)로 흩었고, 숙주의 생장·사멸과 용해 억제는 넣지 않았다. 감염 중심은 ‘아직 터지지 않은 감염 세포 + 자유 파지’로 센다.',
   init: function (api) {
     var ID = 'mj-phage-one-step-bench';
@@ -58,12 +58,13 @@ Sims.register('mj-phage-one-step-bench', {
         if (dI > P) dI = P;
         U -= dI; P -= dI;
         if (j + 1 < N) coh[j + 1] += dI;
-        cen[j] = unlysed + P; intra[j] = unlysed + inside + P; free[j] = P; uninf[j] = U;
+        cen[j] = unlysed + P; intra[j] = inside + P; free[j] = P; uninf[j] = U;
         lys[j] = rel;
       }
       // 관측되는 방출량(평탄기 ÷ 처음 감염 중심)
       var plateau = cen[Math.min(N - 1, Math.round((L * 1.6 + 10) / DT))];
-      return { t: t, cen: cen, intra: intra, free: free, I0: I0, plateau: plateau, obsB: plateau / I0, meff: meff, fads: fads };
+      var c0 = cen[0];                                       // 곡선이 t = 0 에서 보이는 값(감염 세포 + 붙지 않은 자유 파지)
+      return { t: t, cen: cen, intra: intra, free: free, I0: c0, plateau: plateau, obsB: plateau / c0, meff: meff, fads: fads };
     }
 
     // ── 화면 ──
