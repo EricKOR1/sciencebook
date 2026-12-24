@@ -3,11 +3,11 @@ Sims.register('mj-antibody-titer-bench', {
   title: '항체 역가·반감기 실험대 — 생산과 소실의 수지',
   caption: '분비 속도 r, 항체 반감기, 형질 세포 수와 그 반감기를 바꾸고 2차 투여 시점을 옮겨 보자. ' +
     '혈청 농도는 늘 그때의 정상 상태 C(ss) = rN/(Nₐ·k·V) 를 뒤쫓으며, 생산이 줄면 반감기를 따라 내려간다. ' +
-    '‘접종 간격 훑기’는 2차 투여를 30~720일 사이로 옮겨 가며 투여 직전의 최저 농도를 모아 그린다. ' +
+    '‘접종 간격 훑기’는 2차 투여를 30~720일 사이로 옮겨 가며 그 직전의 농도를 모아 그린다 — 장수 형질 세포의 반감기가 길면 간격을 늘려도 거의 평평하고, 짧으면 가파르게 내려간다. ' +
     '수동으로 받은 항체는 따로 그려 간섭이 사라지는 시점과 방어가 비는 시점 사이의 ‘창’을 보인다. ' +
     '가정: 분포 부피 V = 3.0 L 로 고정했고(IgG 는 절반 가까이가 혈관 밖에 있으므로 실제 V 는 더 크다), 항체 몰질량은 150 kDa 이다. ' +
     '투여 때마다 수명 짧은 형질 세포와 장수 형질 세포가 한꺼번에 생겨 각각 반감기 3일과 슬라이더 값으로 줄어든다고 보았다(실제로는 배중심에서 몇 주에 걸쳐 나온다). ' +
-    '잠복기·친화도 성숙·항체의 되먹임은 넣지 않았고, 수동 항체의 간섭 수준은 본문 ⑫를 따라 1:16 으로 두었다. 모두 설명용 모형이다.',
+    '잠복기·친화도 성숙·항체의 되먹임은 넣지 않았고, 수동 항체의 간섭 수준은 본문 ⑫를 따라 1:16 으로 두었다. 모두 생산–소실의 수지를 보이는 설명용 모형이며, 실제 접종 시기는 이 모형으로 정하는 것이 아니다(본문 ⑫).',
   init: function (api) {
     var ID = 'mj-ab-titer', NA = 6.022e23, V = 3.0, MW = 1.5e5, TS = 3.0, TEND = 900;
     var st = { t1: 0, t2: 180, ns: 2.0e7, nl: 4.0e6, r: 2000, tab: 21, tpl: 200, thr: 1.0, pas: 128 };
@@ -46,15 +46,13 @@ Sims.register('mj-antibody-titer-bench', {
       for (; t <= TEND; t += 0.5) { var v = nM(conc(t)); if (prev >= st.thr && v < st.thr) return t; prev = v; }
       return null;
     }
-    function trough(t2) {                                       // 2차 투여 직전의 최저 농도
-      var lo = st.t1 + 1, m = Infinity;
-      for (var t = lo; t <= t2; t += 1) { var v = nM(conc(t, t2)); if (v < m) m = v; }
-      return m;
+    function trough(t2) {                                       // 2차 투여 바로 전의 농도(그때 2차 기여는 0)
+      return nM(conc(t2, t2));
     }
     function runScan() { var p = []; for (var d = 30; d <= 720; d += 15) p.push({ d: d, v: trough(st.t1 + d) }); scan = p; }
 
     // ── 그리기 ──
-    var can = api.canvas({ aspect: function (w) { return w < 560 ? 3.3 : 1.0; }, label: '형질 세포 수, 혈청 농도와 정상 상태, 수동 항체의 감쇠와 창, 접종 간격에 따른 최저 농도' });
+    var can = api.canvas({ aspect: function (w) { return w < 560 ? 3.3 : 1.0; }, label: '형질 세포 수, 혈청 농도와 정상 상태, 수동 항체의 감쇠와 창, 접종 간격에 따른 투여 직전의 농도' });
     var ctx = can.ctx, T, SUP = '⁰¹²³⁴⁵⁶⁷⁸⁹';
     function sup(e) { return String(e).split('').map(function (c) { return c === '-' ? '⁻' : SUP[+c]; }).join(''); }
     function p10(v) { var e = Math.round(Math.log10(v)); return e >= 0 && e <= 3 ? String(Math.round(v)) : '10' + sup(e); }
@@ -122,11 +120,11 @@ Sims.register('mj-antibody-titer-bench', {
       txt('수동 항체의 역가', b.x + b.w - 6, b.y + 16, { a: 'right', z: 11, b: 1, c: T.figRed });
     }
     function pScan(b) {
-      frame(b, '2차 투여 간격과 투여 직전의 최저 농도');
+      frame(b, '2차 투여 간격과 투여 직전의 농도');
       var LO = -3, HI = 2, Y = function (v) { return b.y + b.h - b.h * (Math.log10(Math.max(v, 1e-6)) - LO) / (HI - LO); };
       for (var e = LO; e <= HI; e++) { seg(b.x, Y(Math.pow(10, e)), b.x + b.w, Y(Math.pow(10, e)), T.figLine, 0.35); txt(p10(Math.pow(10, e)), b.x - 6, Y(Math.pow(10, e)) + 4, { a: 'right', z: 11, c: T.figMuted }); }
       for (var d = 0; d <= 720; d += 180) { var x = b.x + b.w * d / 720; seg(x, b.y, x, b.y + b.h, T.figLine, 0.35); txt(String(d), x, b.y + b.h + 16, { a: 'center', z: 11, c: T.figMuted }); }
-      txt('1차와 2차 사이의 간격(일), 세로는 최저 농도(nM)', b.x + b.w / 2, b.y + b.h + 32, { a: 'center' });
+      txt('1차와 2차 사이의 간격(일), 세로는 투여 직전의 농도(nM)', b.x + b.w / 2, b.y + b.h + 32, { a: 'center' });
       seg(b.x, Y(st.thr), b.x + b.w, Y(st.thr), T.figGreen, 1.4, [5, 4]);
       if (!scan) { txt('‘접종 간격 훑기’를 누르면 그려진다', b.x + b.w / 2, b.y + b.h / 2, { a: 'center', c: T.figMuted }); return; }
       ctx.save(); ctx.beginPath(); ctx.rect(b.x, b.y, b.w, b.h); ctx.clip(); ctx.beginPath();
@@ -143,7 +141,7 @@ Sims.register('mj-antibody-titer-bench', {
     }
 
     var r1 = api.readout('투여 직후의 정상 상태 C(ss) '), r2 = api.readout('900일의 농도 '), r3 = api.readout('최고 농도 '),
-        r4 = api.readout('2차 투여 뒤 문턱 아래로 '), r5 = api.readout('2차 투여 직전의 최저 농도 '), r6 = api.readout('창의 구간 ');
+        r4 = api.readout('2차 투여 뒤 문턱 아래로 '), r5 = api.readout('2차 투여 직전의 농도 '), r6 = api.readout('창의 구간 ');
     function fmtC(v) { return v >= 100 ? v.toFixed(0) : v >= 1 ? v.toPrecision(3) : v.toExponential(2); }
     function show() {
       r1.set(fmtC(nM(css(st.t1))) + ' nM (' + (nM(css(st.t1)) * MW / 1e6).toPrecision(2) + ' mg/L)');
