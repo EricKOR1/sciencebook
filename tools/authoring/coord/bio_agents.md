@@ -198,3 +198,4 @@
 - V 끝: micro-5(그림 16·시뮬 mj-phage-one-step-bench, mj-plaque-assay-bench; 어긋남 0). 시작: VR micro-5
 - R 끝: immun-3(활동 A 자료 두 점, 문제 14 해설, 카이제곱 자유도 등; 1427줄). 시작: V immun-3
 - V 끝: micro-2(그림 21·시뮬 mj-run-tumble-chemotaxis, mj-min-oscillation-rod; 어긋남 0). 시작: VR micro-2
+- R 끝: immun-1(역가 정의 바로잡음, 문제 18 답, 뺀 종두 대목을 약속하던 문구 정리; 범위 표도 맞춤. 1448줄). 시작: V immun-1

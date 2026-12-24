@@ -108,29 +108,28 @@ Sims.register('mj-syntrophy-h2-bench', {
         ctx.stroke(); ctx.setLineDash([]);
       }
       curve(dG1, T.figBlue);
-      curve(dG2, T.figAmber, [7, 4]);
+      if (st.cons) curve(dG2, T.figAmber, [7, 4]);
       // 보는 분압
       ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.2;
       ctx.beginPath(); ctx.moveTo(X(st.pv), A.y); ctx.lineTo(X(st.pv), A.y + A.h); ctx.stroke();
-      [[dG1(st.pv), T.figBlue], [dG2(st.pv), T.figAmber]].forEach(function (q) { ctx.fillStyle = q[1]; ctx.beginPath(); ctx.arc(X(st.pv), Y(q[0]), 4.5, 0, 7); ctx.fill(); });
+      [[dG1(st.pv), T.figBlue], [dG2(st.pv), T.figAmber]].slice(0, st.cons ? 2 : 1).forEach(function (q) { ctx.fillStyle = q[1]; ctx.beginPath(); ctx.arc(X(st.pv), Y(q[0]), 4.5, 0, 7); ctx.fill(); });
       if (st.p != null && st.rec.length) {
         var pp = Math.min(Math.max(st.p, 0.01), 1000);
         ctx.fillStyle = T.figGreen; ctx.beginPath(); ctx.moveTo(X(pp), A.y + A.h - 2); ctx.lineTo(X(pp) - 7, A.y + A.h - 14); ctx.lineTo(X(pp) + 7, A.y + A.h - 14); ctx.closePath(); ctx.fill();
       }
       ctx.restore();
-      // 범례
-      ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'left';
-      var lgx = A.x + 8, lgy = A.y + 16;
-      ctx.fillStyle = T.figPanel; ctx.globalAlpha = 0.85; ctx.fillRect(lgx - 4, lgy - 12, 150, 54); ctx.globalAlpha = 1;
-      ctx.strokeStyle = T.figBlue; ctx.lineWidth = 2.4; ctx.beginPath(); ctx.moveTo(lgx, lgy - 4); ctx.lineTo(lgx + 22, lgy - 4); ctx.stroke();
-      ctx.fillStyle = T.figInk; ctx.fillText(SUBS[st.sub].name + ' 산화균', lgx + 28, lgy);
-      ctx.strokeStyle = T.figAmber; ctx.setLineDash([7, 4]); ctx.beginPath(); ctx.moveTo(lgx, lgy + 14); ctx.lineTo(lgx + 22, lgy + 14); ctx.stroke(); ctx.setLineDash([]);
-      ctx.fillText(CONS[st.con].name, lgx + 28, lgy + 18);
-      ctx.strokeStyle = T.figRed; ctx.lineWidth = 1.4; ctx.setLineDash([6, 4]); ctx.beginPath(); ctx.moveTo(lgx, lgy + 32); ctx.lineTo(lgx + 22, lgy + 32); ctx.stroke(); ctx.setLineDash([]);
-      ctx.fillText('최소 에너지', lgx + 28, lgy + 36);
+      // 범례(그래프 아래)
+      ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left';
+      var lgx = A.x - 44, lgy = A.y + A.h + 50;
+      [[SUBS[st.sub].name + ' 산화균', T.figBlue, 2.4, []], [CONS[st.con].name + (st.cons ? '' : '(뺌)'), T.figAmber, 2.4, [5, 3]], ['최소 에너지', T.figRed, 1.4, [4, 3]]].forEach(function (q) {
+        ctx.strokeStyle = q[1]; ctx.lineWidth = q[2]; ctx.setLineDash(q[3]);
+        ctx.beginPath(); ctx.moveTo(lgx, lgy - 4); ctx.lineTo(lgx + 16, lgy - 4); ctx.stroke(); ctx.setLineDash([]);
+        ctx.fillStyle = T.figInk; ctx.fillText(q[0], lgx + 20, lgy);
+        lgx += 20 + ctx.measureText(q[0]).width + 9;
+      });
       if (!W.open) {
         ctx.font = 'bold 13px ' + T.fontBody; ctx.fillStyle = T.figRed; ctx.textAlign = 'right';
-        ctx.fillText(st.cons ? '창이 닫혔다' : '소비균 없음 — 창이 없다', A.x + A.w - 8, A.y + A.h - 10);
+        ctx.fillText(st.cons ? '창이 닫혔다' : '소비균 없음 — 창이 없다', A.x + A.w - 8, A.y + 18);
       }
       // ── 기록 ──
       ctx.font = 'bold 12px ' + T.fontBody; ctx.fillStyle = T.figInk; ctx.textAlign = 'left';
@@ -151,8 +150,8 @@ Sims.register('mj-syntrophy-h2-bench', {
       for (var t = 0; t <= TMAX; t += 20) ctx.fillText(String(t), BX(t), B.y + B.h + 15);
       ctx.fillStyle = T.figInk;
       ctx.fillText('시간 (일, 모형)', B.x + B.w / 2, B.y + B.h + 32);
-      ctx.textAlign = 'left'; ctx.fillStyle = T.figGreen;
-      ctx.fillText('0', B.x + B.w + 6, B.y + B.h + 4); ctx.fillText('최대', B.x + B.w + 6, B.y + 8);
+      ctx.textAlign = 'left'; ctx.fillStyle = T.figMuted;
+      ctx.fillText('0', B.x + B.w + 6, B.y + B.h + 4); ctx.fillText('균 양', B.x + B.w + 6, B.y + 23); ctx.fillText('최대', B.x + B.w + 6, B.y + 8);
       ctx.save(); ctx.translate(B.x - 36, B.y + B.h / 2); ctx.rotate(-Math.PI / 2); ctx.textAlign = 'center'; ctx.fillStyle = T.figInk; ctx.fillText('p(H₂) (Pa)', 0, 0); ctx.restore();
       ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.2; ctx.strokeRect(B.x, B.y, B.w, B.h);
       if (!st.rec.length) {
@@ -178,8 +177,8 @@ Sims.register('mj-syntrophy-h2-bench', {
     function readouts() {
       var W = windowPa(), s0 = SUBS[st.sub];
       rE.set(s0.eq + ', ΔG′° ' + (s0.dG0 > 0 ? '+' : '') + m(s0.dG0, 1) + ' kJ/mol');
-      rW.set(!st.cons ? '소비균 없음: 수소를 치울 짝이 없어 산화균 상한 ' + pfmt(W.hi) + ' 까지 쌓인다' : W.open ? '창: ' + pfmt(W.lo) + ' ~ ' + pfmt(W.hi) + ' (' + m(W.hi / W.lo, 1) + ' 배)' : '창 닫힘 (소비균 하한 ' + pfmt(W.lo) + ' > 산화균 상한 ' + pfmt(W.hi) + ')');
-      rG.set(pfmt(st.pv) + ' 에서 ΔG′: 산화균 ' + m(dG1(st.pv), 1) + ', 소비균 ' + m(dG2(st.pv), 1) + ' kJ/mol');
+      rW.set(!st.cons ? '소비균 없음: 수소를 치울 짝이 없어 산화균 상한 ' + pfmt(W.hi) + ' 까지 쌓인다' : W.open ? '창: ' + pfmt(W.lo) + ' ~ ' + pfmt(W.hi) + ' (' + (W.hi / W.lo < 100 ? m(W.hi / W.lo, 1) : Math.round(W.hi / W.lo).toLocaleString('en-US')) + ' 배)' : '창 닫힘 (소비균 하한 ' + pfmt(W.lo) + ' > 산화균 상한 ' + pfmt(W.hi) + ')');
+      rG.set(pfmt(st.pv) + ' 에서 ΔG′: 산화균 ' + m(dG1(st.pv), 1) + (st.cons ? ', 소비균 ' + m(dG2(st.pv), 1) : '') + ' kJ/mol');
       rS.set(st.rec.length ? '기르기 ' + st.t.toFixed(0) + ' 일: p(H₂) ' + pfmt(st.p) + (st.cons ? '' : ' (소비균 없음)') : '기르기: 아직 시작 전');
     }
     function update() { draw(); readouts(); }
