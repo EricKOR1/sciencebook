@@ -184,7 +184,7 @@ Sims.register('mj-ani-16s-species-boundary', {
       var j16 = m - 2 * sd >= 98.7 ? '98.7% 이상' : m + 2 * sd < 98.7 ? '98.7% 미만' : '측정 범위가 98.7% 에 걸침';
       rJ.set('ANI → ' + ja + ' / 16S → ' + j16);
       var tA = cross(ani, 95), t16 = cross(s16obs, 98.7);
-      rX.set('ANI 95% 는 ' + fmtT(tA) + ', 16S 98.7%(측정) 는 ' + fmtT(t16) + ' 백만 년에서 넘는다');
+      rX.set(t16 > 0 ? 'ANI 95% 는 ' + fmtT(tA) + ', 16S 98.7%(측정) 는 ' + fmtT(t16) + ' 백만 년에서 넘는다' : 'ANI 95% 는 ' + fmtT(tA) + ' 백만 년에서 넘는다. 16S 는 서열 오류만으로도 처음부터 98.7% 에 못 미친다');
       rH.set('쌍 ' + nPairs + '개 가운데 83~95% 구간 ' + (100 * gapFrac).toFixed(1) + '%');
     }
     function update() { draw(); readouts(); }

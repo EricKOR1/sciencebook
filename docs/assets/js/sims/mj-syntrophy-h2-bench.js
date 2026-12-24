@@ -67,7 +67,7 @@ Sims.register('mj-syntrophy-h2-bench', {
       var T = api.tokens(), w = cv.w, h = cv.h;
       ctx.clearRect(0, 0, w, h);
       var narrow = w < 560, A, B;
-      if (narrow) { A = { x: 52, y: 30, w: w - 66, h: h * 0.5 - 70 }; B = { x: 52, y: h * 0.5 + 34, w: w - 100, h: h * 0.5 - 96 }; }
+      if (narrow) { A = { x: 52, y: 30, w: w - 66, h: h * 0.5 - 84 }; B = { x: 52, y: h * 0.5 + 34, w: w - 100, h: h * 0.5 - 96 }; }
       else { A = { x: 56, y: 30, w: w * 0.52 - 70, h: h - 92 }; B = { x: w * 0.52 + 46, y: 30, w: w * 0.48 - 100, h: h - 92 }; }
       ctx.font = '12px ' + T.fontBody; ctx.lineWidth = 1;
       // ── 창 그래프 ──
