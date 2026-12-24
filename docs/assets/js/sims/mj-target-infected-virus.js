@@ -7,7 +7,7 @@ Sims.register('mj-target-infected-virus', {
     'R₀ 를 1 보다 작게 맞추면 감염이 자리를 잡지 못하고 사라진다. ' +
     '모수는 **설명용**으로 고른 값이고 어떤 특정 바이러스의 값이 아니다. 특히 이 모수에서 I*/T* 는 몇 %로, 실제로 보고되는 값보다 큰 편이다. 숫자는 모두 가상이며 진단·치료와 무관한 수학 모형이다.',
   init: function (api) {
-    var D = { llam: 4.4771, ld: -1.699, lbeta: -7.3979, p: 600, delta: 0.80, c: 25 };
+    var D = { llam: 4.5, ld: -1.7, lbeta: -7.4, p: 600, delta: 0.80, c: 25 };
     var P = { llam: D.llam, ld: D.ld, lbeta: D.lbeta, p: D.p, delta: D.delta, c: D.c };
     var S, loop, T0, TMAX0 = 60;
     var cv = api.canvas({
@@ -101,7 +101,8 @@ Sims.register('mj-target-infected-virus', {
       if (S.block != null) {
         ctx.strokeStyle = T.figInk; ctx.setLineDash([6, 4]); ctx.lineWidth = 1.4;
         ctx.beginPath(); ctx.moveTo(X(S.block), y0); ctx.lineTo(X(S.block), y0 + ph); ctx.stroke(); ctx.setLineDash([]);
-        txt('차단 (β = 0)', X(S.block) - 4, y0 + 12, T.figInk, 'right', true, 11);
+        var bl = X(S.block) < x0 + 100;
+        txt('차단 (β = 0)', X(S.block) + (bl ? 5 : -5), y0 + 12, T.figInk, bl ? 'left' : 'right', true, 11);
       }
       // 곡선
       [[1, T.figGreen, 'T'], [2, T.figAmber, 'I'], [3, T.figRed, 'V']].forEach(function (q) {

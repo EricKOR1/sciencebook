@@ -175,7 +175,7 @@ Sims.register('mj-immune-complex-lattice', {
       var narrow = w < 560;
       var topH = narrow ? h * 0.40 : h * 0.47;
       drawLattice(T, 8, 24, w - 16, topH - 24, tms);
-      txt('격자 모식 — 빨강 = 항원(자리 v 개), 파랑 = 항체(자리 2개), 보라 테두리 = 아주 큰 격자', 8, 16, T.figInk, 'left', true, 12);
+      txt(narrow ? '빨강 = 항원, 파랑 = 항체, 보라 테두리 = 큰 격자' : '격자 모식 — 빨강 = 항원(자리 v 개), 파랑 = 항체(자리 2개), 보라 테두리 = 아주 큰 격자', 8, 16, T.figInk, 'left', true, narrow ? 11 : 12);
       if (narrow) {
         drawCurve(T, 8, topH + 6, w - 16, (h - topH - 6) * 0.54, S);
         drawBars(T, 8, topH + 6 + (h - topH - 6) * 0.54, w - 16, (h - topH - 6) * 0.46, S);
