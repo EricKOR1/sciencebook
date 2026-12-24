@@ -130,7 +130,7 @@ Sims.register('mj-elisa-titer-bench', {
     var r1 = api.readout('LOD / LOQ '), r2 = api.readout('가운데 농도 c '), r3 = api.readout('우물 속 시료의 되읽은 농도 '), r4 = api.readout('× 희석 배수 = 원래 농도(참값) '), r5 = api.readout('계단 역가 / 보간 역가 / 참 역가 '), r6 = api.readout('벗어난 계단 수의 표준 편차(계단 / 보간) ');
     function show() {
       r1.set(num(inv(st.a + 3 * st.s, C())) + ' / ' + num(inv(st.a + 10 * st.s, C())) + ' pg/mL'); r2.set(num(C()) + ' pg/mL');
-      r3.set(num(smp.mid) + ' (' + num(smp.lo) + ' ~ ' + num(smp.hi) + ') pg/mL'); r4.set(num(smp.mid * st.dil) + ' (' + num(smp.x0) + ') pg/mL');
+      r3.set(smp.mid === Infinity ? '포화 — 읽을 수 없음' : smp.mid === 0 ? '바탕 아래 — 읽을 수 없음' : num(smp.mid) + ' (' + num(smp.lo) + ' ~ ' + num(smp.hi) + ') pg/mL'); r4.set((isFinite(smp.mid) && smp.mid > 0 ? num(smp.mid * st.dil) : '–') + ' (' + num(smp.x0) + ') pg/mL');
       r5.set(serum.step ? num(serum.step) + ' / ' + num(serum.interp) + ' / ' + num(serum.truth) : '희석 범위 밖');
       function dev(k) { var m = 0, v = 0; errs.forEach(function (e) { m += e[k]; }); m /= errs.length; errs.forEach(function (e) { v += (e[k] - m) * (e[k] - m); }); return Math.sqrt(v / (errs.length - 1)).toFixed(2); }
       r6.set(errs.length > 1 ? dev('s') + ' / ' + dev('i') + ' (' + errs.length + '개)' : '–');

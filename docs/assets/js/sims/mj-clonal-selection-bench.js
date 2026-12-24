@@ -167,7 +167,7 @@ Sims.register('mj-clonal-selection-bench', {
       var p = res.p, s = res.s, k = s.n0 / p.n0;
       function one(o, lim) { return (o.lag === null || o.lag > lim ? '검출 안 됨' : o.lag.toFixed(1) + '일') + ' · ' + sci(o.peakA); }
       r1.set(one(p, st.gap)); r2.set(one(s, AFTER));
-      r3.set(p.r.toFixed(2) + ' d⁻¹');
+      r3.set(p.r.toFixed(2).replace('-', '−') + ' d⁻¹');
       r4.set(p.X > 1 ? sci(p.X) + '배 · ' + Math.ceil(Math.log2(p.X) - 1e-9) + '번' : '늘지 않음');
       r5.set(sci(k) + '배' + (p.r > 0 && k > 1 ? ' (ln 비 / r = ' + (Math.log(k) / p.r).toFixed(1) + '일)' : ''));
       r6.set(ld ? sci(ld.est) + ' / ' + sci(ld.f) : '아직 재지 않음');
