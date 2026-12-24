@@ -113,7 +113,7 @@ Sims.register('mj-fermentation-balance-bench', {
       var rmax = 1.3, bx = P2.x + 70, bww = P2.w - 120;
       [['탄소', o.C], ['전자', o.E]].forEach(function (r, i) {
         var y = P2.y + 8 + i * (P2.h / 2), bh = Math.min(22, P2.h / 2 - 10);
-        var ok = o.task ? Math.abs(o.C - o.E) < 0.01 && o.C > 0.9 && o.C <= 1.0 : Math.abs(r[1] - 1) <= 0.005;
+        var ok = o.task ? Math.abs(o.C - o.E) < 0.01 && o.C > 0.9 && o.C <= 1.0 : i === 0 ? Math.abs(r[1] - 1) <= 0.005 : Math.abs(o.made - o.used) < 0.02;
         ctx.fillStyle = T.figInk; ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'right';
         ctx.fillText(r[0], bx - 8, y + bh * 0.72);
         ctx.strokeStyle = T.figLine; ctx.strokeRect(bx, y, bww, bh);
@@ -179,7 +179,8 @@ Sims.register('mj-fermentation-balance-bench', {
     var gMode = api.group();
     var modeBtns = {};
     function setMode(m, t) {
-      st.mode = m; if (t) st.task = t;
+      st.mode = m;
+      if (t && t !== st.task) { st.task = t; sAmt.set(0); candBtns[CAND[0]].click(); }
       Object.keys(modeBtns).forEach(function (k) { modeBtns[k].setAttribute('aria-pressed', k === (m === 'free' ? 'free' : t) ? 'true' : 'false'); });
       gFree.style.display = m === 'free' ? '' : 'none'; gFree2.style.display = m === 'free' ? '' : 'none';
       gTask.style.display = m === 'free' ? 'none' : '';
@@ -203,7 +204,7 @@ Sims.register('mj-fermentation-balance-bench', {
         onInput: function (v) { st.w[i] = v; refreshFmt(); update(); } });
     });
     function refreshFmt() { sl.forEach(function (s, j) { var out = s.input.parentNode.querySelector('output'); var sum = st.w.reduce(function (a, b) { return a + b; }, 0); out.textContent = (sum > 0 ? (100 * st.w[j] / sum).toFixed(0) : '0') + ' %'; }); }
-    var sH = api.slider({ parent: gFree2, id: 'mj-fermentation-balance-bench-h2', label: 'NADH → H₂ (기질 1 당)', min: 0, max: 2, step: 0.05, value: st.h,
+    var sH = api.slider({ parent: gFree2, id: 'mj-fermentation-balance-bench-h2', label: 'NADH → H₂ (기질 1 당)', min: 0, max: 2, step: 0.01, value: st.h,
       format: function (v) { return v.toFixed(2); }, onInput: function (v) { st.h = v; update(); } });
     var sP = api.slider({ parent: gFree2, id: 'mj-fermentation-balance-bench-ph2', label: '수소 분압 p(H₂)', min: 0, max: 5, step: 0.01, value: Math.log10(st.p),
       format: function (v) { return pfmt(Math.pow(10, v)); }, onInput: function (v) { st.p = Math.pow(10, v); update(); } });

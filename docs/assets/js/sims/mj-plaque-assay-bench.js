@@ -111,7 +111,7 @@ Sims.register('mj-plaque-assay-bench', {
           }
         }
       }
-      var y0 = top + 14 + 2 * rad + 48;
+      var y0 = top + 14 + 2 * rad + 62;
       // 막대: 추정 역가와 95 % 구간
       var bx = narrow ? 20 : 60, bw = w - bx - 20, bh = 54;
       ctx.textAlign = 'left'; ctx.fillStyle = T.figInk; ctx.font = 'bold 13px ' + T.fontBody;
@@ -131,7 +131,7 @@ Sims.register('mj-plaque-assay-bench', {
         ctx.strokeStyle = T.figBlue; ctx.lineWidth = 2.4;
         ctx.beginPath(); ctx.moveTo(X(Math.log10(cur.est)), y0 + 18); ctx.lineTo(X(Math.log10(cur.est)), y0 + 44); ctx.stroke();
         ctx.fillStyle = T.figInk; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'center';
-        ctx.fillText(sci(cur.est) + ' PFU/mL', X(Math.log10(cur.est)), y0 + 54);
+        ctx.fillText(sci(cur.est) + ' PFU/mL', X(Math.log10(cur.est)), y0 + bh + 15);
       }
       // 분포
       var hy = y0 + bh + 44, hh = h - hy - 34;

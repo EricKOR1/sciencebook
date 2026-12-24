@@ -4,7 +4,7 @@
    ΔG′ = ΔG′° + RT ln Q, 표준 자유 에너지의 온도 변화는 무시(RT 만 바뀜). */
 Sims.register('mj-syntrophy-h2-bench', {
   title: '공영양 수소 분압 실험대 — 에너지 창과 수소의 자기 조절',
-  caption: '왼쪽 그래프는 산화균(실선)과 수소 소비균(점선)이 반응 한 번으로 얻는 ΔG′ 를 수소 분압에 대해 그린 것이다. 두 선이 모두 최소 에너지(가로 점선) 아래인 구간이 공영양의 창(초록)이다. 기질과 소비균, 농도, 온도, 최소 에너지를 바꾸며 창이 넓어지고 좁아지고 닫히는 것을 보자. 시작을 누르면 두 무리를 함께 기르는 모형이 돌아간다: 산화균이 내놓는 H₂ 와 소비균이 쓰는 H₂ 가 맞아떨어지는 분압이 매 순간 정해지고(수소 웅덩이는 아주 작아 금방 맞춰진다고 본다), 각 무리는 얻는 에너지가 최소 에너지보다 클수록 빨리 자란다. 왼쪽 그래프 아래의 초록 삼각형이 모형의 지금 분압이다. 창이 좁으면 두 무리 모두 문턱 가까이에서 겨우 버티고, 소비균을 빼면 수소가 쌓여 산화균이 멈춘다. 가정: 25 °C 의 ΔG′° 를 그대로 쓰고 RT 만 온도에 따라 바꾼다. [HCO₃⁻] = 20 mM, p(CH₄) = 0.6 bar, p(CO₂) = 0.4 bar, [SO₄²⁻] = 20 mM, [HS⁻] = 1 mM. 생장 모형의 속도 상수는 모양을 보이기 위한 임의의 값이다.',
+  caption: '왼쪽(좁은 화면에서는 위) 그래프는 산화균(실선)과 수소 소비균(점선)이 반응 한 번으로 얻는 ΔG′ 를 수소 분압에 대해 그린 것이다. 두 선이 모두 최소 에너지(가로 점선) 아래인 구간이 공영양의 창(초록)이다. 기질과 소비균, 농도, 온도, 최소 에너지를 바꾸며 창이 넓어지고 좁아지고 닫히는 것을 보자. 시작을 누르면 두 무리를 함께 기르는 모형이 돌아간다: 산화균이 내놓는 H₂ 와 소비균이 쓰는 H₂ 가 맞아떨어지는 분압이 매 순간 정해지고(수소 웅덩이는 아주 작아 금방 맞춰진다고 본다), 각 무리는 얻는 에너지가 최소 에너지보다 클수록 빨리 자란다. 왼쪽 그래프 아래의 초록 삼각형이 모형의 지금 분압이다. 창이 좁으면 두 무리 모두 문턱 가까이에서 겨우 버티고, 소비균을 빼면 수소가 쌓여 산화균이 멈춘다. 가정: 25 °C 의 ΔG′° 를 그대로 쓰고 RT 만 온도에 따라 바꾼다. [HCO₃⁻] = 20 mM, p(CH₄) = 0.6 bar, p(CO₂) = 0.4 bar, [SO₄²⁻] = 20 mM, [HS⁻] = 1 mM. 위에 적힌 ΔG′° 는 HCO₃⁻ 와 pH 7 을 기준으로 한 값이다(젖산의 −4.0 은 생성 자유 에너지로 계산한 값). 생장 모형의 속도 상수는 모양을 보이기 위한 임의의 값이다.',
   init: function (api) {
     var SUBS = {
       eth: { name: '에탄올', dG0: 9.6, n: 2, q: function (S, A) { return A / S; }, eq: '에탄올 + H₂O → 아세트산⁻ + H⁺ + 2H₂' },
@@ -55,6 +55,7 @@ Sims.register('mj-syntrophy-h2-bench', {
 
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.5 : 0.5; }, label: '수소 분압에 따른 두 무리의 ΔG′ 와 공영양 창, 함께 기르기 기록' });
     var ctx = cv.ctx;
+    var rE = api.readout('');
     var rW = api.readout('');
     var rG = api.readout('');
     var rS = api.readout('');
@@ -74,6 +75,7 @@ Sims.register('mj-syntrophy-h2-bench', {
       function X(p) { return A.x + (Math.log10(p) - lx0) / (lx1 - lx0) * A.w; }
       function Y(g) { return A.y + (y0 - g) / (y0 - y1) * A.h; }
       var W = windowPa();
+      if (!st.cons) W.open = false;
       if (W.open) {
         var a = Math.max(W.lo, 0.01), b2 = Math.min(W.hi, 1000);
         if (b2 > a) { ctx.fillStyle = T.figSoftGreen; ctx.fillRect(X(a), A.y, X(b2) - X(a), A.h); }
@@ -128,7 +130,7 @@ Sims.register('mj-syntrophy-h2-bench', {
       ctx.fillText('최소 에너지', lgx + 28, lgy + 36);
       if (!W.open) {
         ctx.font = 'bold 13px ' + T.fontBody; ctx.fillStyle = T.figRed; ctx.textAlign = 'right';
-        ctx.fillText('창이 닫혔다', A.x + A.w - 8, A.y + A.h - 10);
+        ctx.fillText(st.cons ? '창이 닫혔다' : '소비균 없음 — 창이 없다', A.x + A.w - 8, A.y + A.h - 10);
       }
       // ── 기록 ──
       ctx.font = 'bold 12px ' + T.fontBody; ctx.fillStyle = T.figInk; ctx.textAlign = 'left';
@@ -174,8 +176,9 @@ Sims.register('mj-syntrophy-h2-bench', {
       ctx.fillStyle = T.figAmber; ctx.fillText('┅ 소비균 양', B.x + 140, ly);
     }
     function readouts() {
-      var W = windowPa();
-      rW.set(W.open ? '창: ' + pfmt(W.lo) + ' ~ ' + pfmt(W.hi) + ' (' + m(W.hi / W.lo, 1) + ' 배)' : '창 닫힘 (소비균 하한 ' + pfmt(W.lo) + ' > 산화균 상한 ' + pfmt(W.hi) + ')');
+      var W = windowPa(), s0 = SUBS[st.sub];
+      rE.set(s0.eq + ', ΔG′° ' + (s0.dG0 > 0 ? '+' : '') + m(s0.dG0, 1) + ' kJ/mol');
+      rW.set(!st.cons ? '소비균 없음: 수소를 치울 짝이 없어 산화균 상한 ' + pfmt(W.hi) + ' 까지 쌓인다' : W.open ? '창: ' + pfmt(W.lo) + ' ~ ' + pfmt(W.hi) + ' (' + m(W.hi / W.lo, 1) + ' 배)' : '창 닫힘 (소비균 하한 ' + pfmt(W.lo) + ' > 산화균 상한 ' + pfmt(W.hi) + ')');
       rG.set(pfmt(st.pv) + ' 에서 ΔG′: 산화균 ' + m(dG1(st.pv), 1) + ', 소비균 ' + m(dG2(st.pv), 1) + ' kJ/mol');
       rS.set(st.rec.length ? '기르기 ' + st.t.toFixed(0) + ' 일: p(H₂) ' + pfmt(st.p) + (st.cons ? '' : ' (소비균 없음)') : '기르기: 아직 시작 전');
     }

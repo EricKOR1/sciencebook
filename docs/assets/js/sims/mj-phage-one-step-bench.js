@@ -129,7 +129,8 @@ Sims.register('mj-phage-one-step-bench', {
       });
       ctx.setLineDash([]);
       // 범례
-      var lx = narrow ? x0 + 8 : x0 + pw + 12, ly = narrow ? y0 + ph - 54 : y0 + 10;
+      var lx = narrow ? x0 + pw * 0.44 : x0 + pw + 12, ly = narrow ? y0 + ph - 58 : y0 + 10;
+      if (narrow) { ctx.fillStyle = T.figPaper; ctx.globalAlpha = 0.88; ctx.fillRect(lx - 6, ly - 14, pw * 0.56 - 2, 60); ctx.globalAlpha = 1; }
       [['감염 중심', T.figBlue, []], ['세포 내 입자', T.figViolet, [7, 4]], ['자유 파지', T.figGreen, [2, 4]]].forEach(function (q, i) {
         ctx.strokeStyle = q[1]; ctx.lineWidth = 2.6; ctx.setLineDash(q[2]);
         ctx.beginPath(); ctx.moveTo(lx, ly + i * 20); ctx.lineTo(lx + 24, ly + i * 20); ctx.stroke(); ctx.setLineDash([]);

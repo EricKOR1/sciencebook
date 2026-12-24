@@ -195,3 +195,5 @@
 - (12-24 재개) 사용 한도로 멈췄던 작업을 이어서 시작. V 끝: micro-4(그림 18·시뮬 mj-fermentation-balance-bench, mj-syntrophy-h2-bench). 시작: VR micro-4
 - R 끝: immun-4(교차비로 바로잡음, 프로테아솜 가리킴 생화학 12, 예제 10 보탬; 1496줄). 시작: V immun-4
 - R 끝: immun-2(노벨상 서술·C9 수·iNOS 식 등; 1453줄). 시작: V immun-2
+- V 끝: micro-5(그림 16·시뮬 mj-phage-one-step-bench, mj-plaque-assay-bench; 어긋남 0). 시작: VR micro-5
+- R 끝: immun-3(활동 A 자료 두 점, 문제 14 해설, 카이제곱 자유도 등; 1427줄). 시작: V immun-3

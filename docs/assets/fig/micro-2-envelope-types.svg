@@ -2,7 +2,7 @@
   <title id="t-micro-2-envelope-types">그림 미생물학 2-6 세 가지 외피의 단면 비교</title>
   <desc id="d-micro-2-envelope-types">모식도(아래가 세포막, 위가 바깥, 두께는 대략 같은 축척). ① 그람 양성: 세포막 위의 두꺼운 펩티도글리칸(20~80 nm, 여러 층)을 벽 테이코산(벽에 결합)과 지질 테이코산(막에 닻)이 꿰뚫고, 표면 단백질이 소테이스로 벽에 붙는다. ② 그람 음성: 세포막(내막) – 주변 세포질 – 얇은 펩티도글리칸(수 nm) – Lpp 로 묶인 바깥막. 바깥막 안쪽 잎층은 인지질, 바깥쪽 잎층은 LPS(지질 A – 중심 올리고당 – O 항원), 포린 삼량체와 TonB 의존 수송체가 있고 내막의 TonB–ExbB–ExbD 가 에너지를 전달한다. ③ 미코박테리아형: 펩티도글리칸 – 아라비노갈락탄 – 미콜산 바깥층.</desc>
   <style>.micro-2-envelope-types-t{font-size:15px;fill:var(--fig-ink)} .micro-2-envelope-types-s{font-size:14px;fill:var(--fig-muted)} .micro-2-envelope-types-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .micro-2-envelope-types-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .micro-2-envelope-types-m{font-size:14px;fill:var(--fig-ink)}</style>
-  <text x="105" y="26" text-anchor="middle" class="micro-2-envelope-types-h" style="fill:#7b3fb5">① 그람 양성</text>
+  <text x="105" y="26" text-anchor="middle" class="micro-2-envelope-types-h" style="fill:var(--fig-violet)">① 그람 양성</text>
   <text x="347" y="26" text-anchor="middle" class="micro-2-envelope-types-h" style="fill:#d23a6e">② 그람 음성</text>
   <text x="615" y="26" text-anchor="middle" class="micro-2-envelope-types-h" style="fill:var(--fig-ink)">③ 미코박테리아형</text>
   <line x1="22.1" y1="290.6" x2="22.1" y2="299" style="fill:none;stroke:var(--fig-amber);stroke-width:0.9"/>
@@ -452,9 +452,9 @@
   <polyline points="383,182 387,175 383,168 387,161 383,154 387,147 383,140" style="fill:none;stroke:var(--fig-teal);stroke-width:1.6"/>
   <rect x="421" y="184" width="6" height="8" rx="0" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:0.9"/>
   <polyline points="422,182 426,175 422,168 426,161" style="fill:none;stroke:var(--fig-teal);stroke-width:1.6"/>
-  <text x="432" y="116" text-anchor="end" class="micro-2-envelope-types-s" style="fill:var(--fig-teal)">O 항원</text>
+  <text x="350" y="158" text-anchor="end" class="micro-2-envelope-types-s" style="fill:var(--fig-teal)">O 항원</text>
   <text x="264" y="182" text-anchor="end" class="micro-2-envelope-types-s" style="fill:var(--fig-red)">중심 당</text>
-  <text x="264" y="212" text-anchor="end" class="micro-2-envelope-types-s">지질 A</text>
+  <text x="257" y="212" text-anchor="end" class="micro-2-envelope-types-s">지질 A</text>
   <text x="436" y="212" text-anchor="start" class="micro-2-envelope-types-s">바깥막</text>
   <text x="436" y="254.8" text-anchor="start" class="micro-2-envelope-types-s">펩티도글리칸</text>
   <text x="436" y="272.8" text-anchor="start" class="micro-2-envelope-types-s">(수 nm)</text>

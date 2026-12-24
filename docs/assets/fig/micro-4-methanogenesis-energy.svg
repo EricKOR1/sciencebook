@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" role="img" aria-labelledby="t-micro-4-methanogenesis-energy d-micro-4-methanogenesis-energy">
   <title id="t-micro-4-methanogenesis-energy">그림 미생물학 4-6 수소 이용 메테인 생성 경로와 에너지를 붙잡는 곳(모식도)</title>
-  <desc id="d-micro-4-methanogenesis-energy">CO₂ 가 메타노퓨란(MFR)에 붙어 포밀기가 되고(환원된 페레독신의 전자), H₄MPT 위에서 포밀 → 메텐일 → 메틸렌 → 메틸로 환원된다(F₄₂₀H₂ 가 전자 공급). 막 효소 Mtr 가 메틸기를 CoM 으로 옮기며 Na⁺ 2개를 바깥으로 퍼낸다. MCR(F₄₃₀, 니켈)가 CH₃–S–CoM 과 HS–CoB 에서 CH₄ 와 이황화물 CoM–S–S–CoB 를 만들고, 이황화물 환원 효소 Hdr 가 H₂ 의 전자로 HS–CoM 과 HS–CoB 를 되돌린다. 이때 전자가 둘로 갈라져(전자 분기) 일부는 내리막으로 이황화물에, 일부는 오르막으로 페레독신에 가며, 환원된 페레독신은 첫 단계의 CO₂ 환원으로 되돌아간다. 막을 가로지르는 Na⁺ 기울기는 Na⁺/H⁺ 역수송체를 거쳐 ATP 합성 효소를 돌린다. 기질 수준 인산화는 없다.</desc>
+  <desc id="d-micro-4-methanogenesis-energy">CO₂ 가 메타노퓨란(MFR)에 붙어 포밀기가 되고(환원된 페레독신의 전자), H₄MPT 위에서 포밀 → 메텐일 → 메틸렌 → 메틸로 환원된다(F₄₂₀H₂ 가 전자 공급). 막 효소 Mtr 가 메틸기를 CoM 으로 옮기며 Na⁺ 2개를 바깥으로 퍼낸다. MCR(F₄₃₀, 니켈)가 CH₃–S–CoM 과 HS–CoB 에서 CH₄ 와 이황화물 CoM–S–S–CoB 를 만들고, 이황화물 환원 효소 Hdr 가 H₂ 의 전자로 HS–CoM 과 HS–CoB 를 되돌린다. HS–CoM 은 Mtr 로 가서 다음 메틸기를 받고 HS–CoB 는 MCR 로 간다. 이때 전자가 둘로 갈라져(전자 분기) 일부는 내리막으로 이황화물에, 일부는 오르막으로 페레독신에 가며, 환원된 페레독신은 첫 단계의 CO₂ 환원으로 되돌아간다. 막을 가로지르는 Na⁺ 기울기는 Na⁺/H⁺ 역수송체를 거쳐 ATP 합성 효소를 돌린다. 기질 수준 인산화는 없다.</desc>
   <style>.micro-4-methanogenesis-energy-t{font-size:15px;fill:var(--fig-ink)} .micro-4-methanogenesis-energy-s{font-size:14px;fill:var(--fig-muted)} .micro-4-methanogenesis-energy-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .micro-4-methanogenesis-energy-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .micro-4-methanogenesis-energy-m{font-size:14px;fill:var(--fig-ink)}</style>
   <rect x="20" y="70" width="692" height="26" rx="0" style="fill:var(--fig-soft-amber);stroke:none;stroke-width:0"/>
   <circle cx="23.5" cy="72.6" r="2.6" style="fill:var(--fig-amber);stroke:none;stroke-width:0"/>
@@ -211,7 +211,7 @@
   <text x="107" y="178" text-anchor="middle" class="micro-4-methanogenesis-energy-s">ADP + Pᵢ → ATP</text>
   <line x1="80" y1="30" x2="80" y2="97" style="fill:none;stroke:var(--fig-blue);stroke-width:1.8"/>
   <polygon points="80,104 83.5,97 76.5,97" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1"/>
-  <text x="75" y="72" text-anchor="end" class="micro-4-methanogenesis-energy-b" style="fill:var(--fig-blue)">H⁺</text>
+  <text x="74" y="56" text-anchor="end" class="micro-4-methanogenesis-energy-b" style="fill:var(--fig-blue)">H⁺</text>
   <rect x="196" y="60" width="40" height="46" rx="6" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.6"/>
   <line x1="206" y1="30" x2="206" y2="105" style="fill:none;stroke:var(--fig-teal);stroke-width:1.8"/>
   <polygon points="206,112 209.5,105 202.5,105" style="fill:var(--fig-teal);stroke:var(--fig-teal);stroke-width:1"/>
@@ -246,22 +246,22 @@
   <polygon points="428,274 432,266 424,266" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
   <rect x="375.1" y="276" width="105.9" height="24" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.1"/>
   <text x="428" y="293" text-anchor="middle" class="micro-4-methanogenesis-energy-m">메틸렌-H₄MPT</text>
-  <line x1="494" y1="288" x2="516" y2="288" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
-  <polygon points="524,288 516,284 516,292" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
-  <rect x="542.1" y="276" width="91.9" height="24" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.1"/>
-  <text x="588" y="293" text-anchor="middle" class="micro-4-methanogenesis-energy-m">메틸-H₄MPT</text>
-  <line x1="588" y1="276" x2="588" y2="122" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
-  <polygon points="588,114 584,122 592,122" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <line x1="483" y1="288" x2="502" y2="288" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <polygon points="510,288 502,284 502,292" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <rect x="512.1" y="276" width="91.9" height="24" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.1"/>
+  <text x="558" y="293" text-anchor="middle" class="micro-4-methanogenesis-energy-m">메틸-H₄MPT</text>
+  <line x1="572" y1="276" x2="572" y2="122" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <polygon points="572,114 568,122 576,122" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
   <rect x="188.1" y="276" width="123.8" height="24" rx="6" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.1"/>
   <text x="250" y="293" text-anchor="middle" class="micro-4-methanogenesis-energy-m">F₄₂₀H₂ (H₂ 에서)</text>
   <line x1="312" y1="284" x2="417.3" y2="252" style="fill:none;stroke:var(--fig-blue);stroke-width:1.4"/>
   <polygon points="424,250 416.3,248.7 418.3,255.4" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1"/>
-  <polyline points="296,300 296,326 509,326" style="fill:none;stroke:var(--fig-blue);stroke-width:1.4"/>
-  <line x1="509" y1="326" x2="509" y2="303" style="fill:none;stroke:var(--fig-blue);stroke-width:1.4"/>
-  <polygon points="509,296 505.5,303 512.5,303" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <polyline points="296,300 296,326 496,326" style="fill:none;stroke:var(--fig-blue);stroke-width:1.4"/>
+  <line x1="496" y1="326" x2="496" y2="301" style="fill:none;stroke:var(--fig-blue);stroke-width:1.4"/>
+  <polygon points="496,294 492.5,301 499.5,301" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1"/>
   <text x="232" y="318" text-anchor="end" class="micro-4-methanogenesis-energy-s">전자 공급 (두 단계)</text>
-  <line x1="620" y1="96" x2="659.5" y2="153.4" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
-  <polygon points="664,160 662.8,151.1 656.2,155.7" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <line x1="606" y1="112" x2="635.5" y2="155.4" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <polygon points="640,162 638.8,153.1 632.2,157.6" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
   <rect x="607.5" y="164" width="89.1" height="24" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.1"/>
   <text x="652" y="181" text-anchor="middle" class="micro-4-methanogenesis-energy-m">CH₃–S–CoM</text>
   <line x1="652" y1="188" x2="652" y2="208" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
@@ -269,24 +269,28 @@
   <rect x="612" y="218" width="82" height="40" rx="7" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.8"/>
   <text x="653" y="236" text-anchor="middle" class="micro-4-methanogenesis-energy-b">MCR</text>
   <text x="653" y="252" text-anchor="middle" class="micro-4-methanogenesis-energy-s">F₄₃₀, Ni</text>
-  <line x1="662" y1="258" x2="662" y2="306" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
-  <polygon points="662,314 666,306 658,306" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
-  <rect x="642.7" y="318" width="38.7" height="24" rx="6" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.1"/>
-  <text x="662" y="335" text-anchor="middle" class="micro-4-methanogenesis-energy-b">CH₄</text>
-  <line x1="630" y1="258" x2="578.5" y2="414.4" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
-  <polygon points="576,422 582.3,415.7 574.7,413.2" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
-  <rect x="485.8" y="424" width="108.4" height="24" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.1"/>
-  <text x="540" y="441" text-anchor="middle" class="micro-4-methanogenesis-energy-m">CoM–S–S–CoB</text>
-  <line x1="478" y1="436" x2="428" y2="436" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <line x1="648" y1="258" x2="648" y2="306" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <polygon points="648,314 652,306 644,306" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <rect x="630.7" y="318" width="38.7" height="24" rx="6" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.1"/>
+  <text x="650" y="335" text-anchor="middle" class="micro-4-methanogenesis-energy-b">CH₄</text>
+  <line x1="630" y1="258" x2="599.5" y2="414.1" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <polygon points="598,422 603.5,414.9 595.6,413.4" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <rect x="505.8" y="424" width="108.4" height="24" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.1"/>
+  <text x="560" y="441" text-anchor="middle" class="micro-4-methanogenesis-energy-m">CoM–S–S–CoB</text>
+  <line x1="505" y1="436" x2="428" y2="436" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
   <polygon points="420,436 428,440 428,432" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
   <text x="450" y="470" text-anchor="middle" class="micro-4-methanogenesis-energy-s">2e⁻ 내리막</text>
   <rect x="330" y="416" width="88" height="40" rx="7" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.8"/>
   <text x="374" y="434" text-anchor="middle" class="micro-4-methanogenesis-energy-b">Hdr</text>
   <text x="374" y="450" text-anchor="middle" class="micro-4-methanogenesis-energy-s">(전자 분기)</text>
-  <path d="M374 456 C 374 520, 712 520, 712 330" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
-  <line x1="712" y1="334" x2="699.3" y2="257.9" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
-  <polygon points="698,250 695.4,258.5 703.3,257.2" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
-  <text x="560" y="512" text-anchor="middle" class="micro-4-methanogenesis-energy-s">HS–CoM + HS–CoB 를 다시 쓴다</text>
+  <path d="M374 456 C 374 520, 708 520, 708 400 V 106 H 634" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <line x1="640" y1="106" x2="629" y2="106" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <polygon points="621,106 629,110 629,102" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <line x1="708" y1="240" x2="703" y2="240" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <polygon points="695,240 703,244 703,236" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="700" y="124" text-anchor="end" class="micro-4-methanogenesis-energy-m" style="font-size:12px">HS–CoM</text>
+  <text x="702" y="276" text-anchor="end" class="micro-4-methanogenesis-energy-m" style="font-size:12px">HS–CoB</text>
+  <text x="540" y="520" text-anchor="middle" class="micro-4-methanogenesis-energy-s">HS–CoM 은 Mtr 로, HS–CoB 는 MCR 로 돌아가 다시 쓰인다</text>
   <rect x="380.7" y="360" width="38.7" height="24" rx="6" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.1"/>
   <text x="400" y="377" text-anchor="middle" class="micro-4-methanogenesis-energy-b">2H₂</text>
   <line x1="392" y1="384" x2="386.1" y2="406.3" style="fill:none;stroke:var(--fig-green);stroke-width:2"/>

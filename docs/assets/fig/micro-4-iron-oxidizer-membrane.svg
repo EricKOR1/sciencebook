@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" role="img" aria-labelledby="t-micro-4-iron-oxidizer-membrane d-micro-4-iron-oxidizer-membrane">
   <title id="t-micro-4-iron-oxidizer-membrane">그림 미생물학 4-9 호산성 철 산화 세균의 내리막·오르막 전자 흐름(모식도)</title>
-  <desc id="d-micro-4-iron-oxidizer-membrane">위에서부터 바깥(pH 2), 바깥막, 주변 세포질, 세포막, 세포질(pH 6.5)이다. Fe²⁺ 의 전자(Fe³⁺/Fe²⁺ +0.77 V)가 바깥막 사이토크롬을 거쳐 주변 세포질의 러스티사이아닌에서 두 갈래로 나뉜다. (가) 내리막: aa₃ 산화 효소로 가서 세포질 쪽의 ½O₂ + 2H⁺ 를 H₂O 로 환원한다. (나) 오르막: bc₁ 복합체(약 +0.3 V) → 퀴논 풀(0 V 부근) → 거꾸로 도는 복합체 Ⅰ 을 지나 NAD⁺ 를 NADH(−0.32 V)로 환원하며, 이때 H⁺ 가 들어오면서 양성자 구동력을 소비한다. ATP 합성 효소로는 H⁺ 가 바깥(주변 세포질)에서 안으로 들어온다. 바깥과 안의 큰 pH 차이가 양성자 구동력의 바탕이다.</desc>
+  <desc id="d-micro-4-iron-oxidizer-membrane">위에서부터 바깥(pH 2), 바깥막, 주변 세포질, 세포막, 세포질(pH 6.5)이다. Fe²⁺ 의 전자(Fe³⁺/Fe²⁺ +0.77 V)가 바깥막 사이토크롬을 거쳐 주변 세포질의 러스티사이아닌에서 두 갈래로 나뉜다. (가) 내리막: aa₃ 산화 효소로 가서 세포질 쪽의 ½O₂ + 2H⁺ 를 H₂O 로 환원한다(½O₂/H₂O 는 안쪽 pH 6.5 에서 약 +0.85 V, 바깥 pH 2 를 기준으로 하면 +1.11 V). (나) 오르막: bc₁ 복합체(약 +0.3 V) → 퀴논 풀(0 V 부근) → 거꾸로 도는 복합체 Ⅰ 을 지나 NAD⁺ 를 NADH(−0.32 V)로 환원하며, 이때 H⁺ 가 들어오면서 양성자 구동력을 소비한다. ATP 합성 효소로는 H⁺ 가 바깥(주변 세포질)에서 안으로 들어온다. 바깥과 안의 큰 pH 차이가 양성자 구동력의 바탕이다.</desc>
   <style>.micro-4-iron-oxidizer-membrane-t{font-size:15px;fill:var(--fig-ink)} .micro-4-iron-oxidizer-membrane-s{font-size:14px;fill:var(--fig-muted)} .micro-4-iron-oxidizer-membrane-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .micro-4-iron-oxidizer-membrane-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .micro-4-iron-oxidizer-membrane-m{font-size:14px;fill:var(--fig-ink)}</style>
   <rect x="96" y="14" width="616" height="44" rx="0" style="fill:var(--fig-soft-red);stroke:none;stroke-width:0;fill-opacity:0.5"/>
   <rect x="96" y="58" width="616" height="24" rx="0" style="fill:var(--fig-soft-amber);stroke:none;stroke-width:0"/>
@@ -456,14 +456,14 @@
   <text x="150" y="38" text-anchor="middle" class="micro-4-iron-oxidizer-membrane-b">Fe²⁺ → Fe³⁺</text>
   <text x="240" y="38" text-anchor="start" class="micro-4-iron-oxidizer-membrane-s">+0.77 (pH 2)</text>
   <rect x="138" y="50" width="40" height="40" rx="6" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.6"/>
-  <text x="158" y="74" text-anchor="middle" class="micro-4-iron-oxidizer-membrane-s" style="font-size:12px">cyt</text>
-  <text x="106" y="122" text-anchor="start" class="micro-4-iron-oxidizer-membrane-s" style="font-size:12px">바깥막 사이토크롬</text>
+  <text x="153" y="74" text-anchor="middle" class="micro-4-iron-oxidizer-membrane-s" style="font-size:12px">cyt</text>
+  <text x="168" y="122" text-anchor="end" class="micro-4-iron-oxidizer-membrane-s" style="font-size:12px">바깥막 사이토크롬</text>
   <circle cx="218" cy="150" r="22" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6"/>
   <text x="218" y="155" text-anchor="middle" class="micro-4-iron-oxidizer-membrane-b" style="font-size:13px">Cu</text>
   <text x="246" y="140" text-anchor="start" class="micro-4-iron-oxidizer-membrane-s">러스티사이아닌</text>
-  <line x1="158" y1="48" x2="158" y2="92" style="fill:none;stroke:var(--fig-amber);stroke-width:2.6"/>
-  <line x1="158" y1="92" x2="194.5" y2="130.2" style="fill:none;stroke:var(--fig-amber);stroke-width:2.6"/>
-  <polygon points="200,136 197.4,127.5 191.6,133" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
+  <line x1="170" y1="48" x2="170" y2="96" style="fill:none;stroke:var(--fig-amber);stroke-width:2.6"/>
+  <line x1="170" y1="96" x2="197.8" y2="128" style="fill:none;stroke:var(--fig-amber);stroke-width:2.6"/>
+  <polygon points="203,134 200.8,125.3 194.7,130.6" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
   <rect x="140" y="222" width="50" height="54" rx="7" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.6"/>
   <text x="165" y="254" text-anchor="middle" class="micro-4-iron-oxidizer-membrane-b">aa₃</text>
   <line x1="206" y1="168" x2="174.7" y2="211.5" style="fill:none;stroke:var(--fig-amber);stroke-width:2.6"/>
@@ -471,7 +471,7 @@
   <text x="165" y="300" text-anchor="middle" class="micro-4-iron-oxidizer-membrane-m">½O₂ + 2H⁺</text>
   <text x="165" y="318" text-anchor="middle" class="micro-4-iron-oxidizer-membrane-m">→ H₂O</text>
   <text x="165" y="346" text-anchor="middle" class="micro-4-iron-oxidizer-membrane-b" style="fill:var(--fig-red)">(가) 내리막</text>
-  <text x="165" y="364" text-anchor="middle" class="micro-4-iron-oxidizer-membrane-s">약 +0.8</text>
+  <text x="165" y="364" text-anchor="middle" class="micro-4-iron-oxidizer-membrane-s" style="font-size:13px">약 +0.85 (안쪽 pH 6.5)</text>
   <rect x="318" y="222" width="60" height="54" rx="7" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.6"/>
   <text x="348" y="254" text-anchor="middle" class="micro-4-iron-oxidizer-membrane-b">bc₁</text>
   <text x="348" y="296" text-anchor="middle" class="micro-4-iron-oxidizer-membrane-s">약 +0.3</text>
@@ -485,18 +485,18 @@
   <polygon points="412,249 405,245.5 405,252.5" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
   <rect x="488" y="222" width="52" height="54" rx="7" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6"/>
   <rect x="500" y="276" width="64" height="40" rx="7" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6"/>
-  <text x="514" y="254" text-anchor="middle" class="micro-4-iron-oxidizer-membrane-b">Ⅰ</text>
+  <text x="518" y="254" text-anchor="middle" class="micro-4-iron-oxidizer-membrane-b">Ⅰ</text>
   <text x="532" y="302" text-anchor="middle" class="micro-4-iron-oxidizer-membrane-s" style="font-size:12px">복합체 Ⅰ</text>
-  <line x1="448" y1="249" x2="479" y2="249" style="fill:none;stroke:var(--fig-amber);stroke-width:2.6"/>
-  <polygon points="486,249 479,245.5 479,252.5" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
+  <line x1="448" y1="249" x2="480" y2="249" style="fill:none;stroke:var(--fig-amber);stroke-width:2.6"/>
+  <polygon points="487,249 480,245.5 480,252.5" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
   <line x1="548" y1="316" x2="548" y2="333" style="fill:none;stroke:var(--fig-amber);stroke-width:2.6"/>
   <polygon points="548,340 551.5,333 544.5,333" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
-  <text x="560" y="358" text-anchor="middle" class="micro-4-iron-oxidizer-membrane-b">NAD⁺ → NADH</text>
-  <text x="560" y="376" text-anchor="middle" class="micro-4-iron-oxidizer-membrane-s">−0.32</text>
+  <text x="546" y="358" text-anchor="middle" class="micro-4-iron-oxidizer-membrane-b">NAD⁺ → NADH</text>
+  <text x="546" y="376" text-anchor="middle" class="micro-4-iron-oxidizer-membrane-s">−0.32</text>
   <text x="496" y="338" text-anchor="end" class="micro-4-iron-oxidizer-membrane-b" style="fill:var(--fig-violet);font-size:13px">거꾸로 돈다</text>
-  <line x1="524" y1="196" x2="524" y2="223" style="fill:none;stroke:var(--fig-blue);stroke-width:1.8"/>
-  <polygon points="524,230 527.5,223 520.5,223" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1"/>
-  <text x="519" y="218" text-anchor="end" class="micro-4-iron-oxidizer-membrane-b" style="fill:var(--fig-blue)">H⁺</text>
+  <line x1="495" y1="192" x2="495" y2="287" style="fill:none;stroke:var(--fig-blue);stroke-width:1.8"/>
+  <polygon points="495,294 498.5,287 491.5,287" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <text x="489" y="210" text-anchor="end" class="micro-4-iron-oxidizer-membrane-b" style="fill:var(--fig-blue)">H⁺</text>
   <text x="430" y="400" text-anchor="middle" class="micro-4-iron-oxidizer-membrane-b" style="fill:var(--fig-violet)">(나) 오르막: 양성자 구동력 소비 (역전자 흐름)</text>
   <rect x="640" y="226" width="36" height="46" rx="6" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.6"/>
   <line x1="658" y1="272" x2="658" y2="288" style="fill:none;stroke:var(--fig-green);stroke-width:5"/>
