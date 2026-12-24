@@ -166,7 +166,8 @@ Sims.register('mj-immune-complex-lattice', {
         ctx.fillStyle = q[2]; ctx.fillRect(cxx - bw / 2, py + ph - f * ph, bw, f * ph);
         if (j === 1) { ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.6; ctx.strokeRect(cxx - bw / 2, py + ph - f * ph, bw, f * ph); }
         txt(q[0], cxx, py + ph + 14, T.figMuted, 'center', false, 11);
-        txt(Math.round(f * 100) + '%', cxx, py + ph - f * ph - 5, T.figInk, 'center', true, 11);
+        var ty = py + ph - f * ph - 5, inBar = ty < py + 6;   // 막대가 천장에 닿으면 값을 막대 안에 쓴다
+        txt(Math.round(f * 100) + '%', cxx, inBar ? py + 15 : ty, inBar ? T.figPanel : T.figInk, 'center', true, 11);
       });
       txt('중간 크기가 많은 쪽이 Ⅲ형과 이어진다', px + pw / 2, py + ph + 32, T.figMuted, 'center', false, 11);
     }
