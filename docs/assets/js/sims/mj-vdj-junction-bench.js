@@ -67,23 +67,23 @@ Sims.register('mj-vdj-junction-bench', {
     // ── 잇기 ──
     function click(k, i) {
       var l = L(), id = k + i;
-      if (!st.pick) { st.pick = [k, i]; st.msg = k + (i + 1) + ' 을 골랐다. 이을 상대를 누르자'; sync(); return; }
+      if (!st.pick) { st.pick = [k, i]; st.msg = k + (i + 1) + ' 선택. 이을 상대를 누르자'; sync(); return; }
       var p = st.pick; st.pick = null;
       if (p[0] === k && p[1] === i) { st.msg = '고르기를 취소했다'; sync(); return; }
       var ord = { V: 0, D: 1, J: 2 }, a = p, b = [k, i];
       if (ord[a[0]] > ord[b[0]] || (a[0] === b[0] && a[1] > b[1])) { a = b; b = p; }
       var ra = l.rss[a[0]][1], rb = l.rss[b[0]][0], nm = a[0] + (a[1] + 1) + '–' + b[0] + (b[1] + 1);
-      if (!ra || !rb) { st.msg = '거절: ' + nm + ' 은 마주 보는 신호 서열이 없다'; sync(); return; }
-      if (ra === rb) { st.msg = '거절: ' + nm + ' 은 간격 ' + ra + '–' + rb + ' 이라 12/23 규칙에 어긋난다'; sync(); return; }
+      if (!ra || !rb) { st.msg = '거절: ' + nm + ': 마주 보는 신호 서열이 없다'; sync(); return; }
+      if (ra === rb) { st.msg = '거절: ' + nm + ': 간격 ' + ra + '–' + rb + ' 짝이라 12/23 규칙에 어긋난다'; sync(); return; }
       st.skipD = false;
-      if (a[0] === 'V' && b[0] === 'D' && !(st.D === b[1] && st.J >= 0)) { st.msg = nm + ' 은 규칙(' + ra + '–' + rb + ')에는 맞지만, 세포는 D–J 를 먼저 잇는다'; sync(); return; }
+      if (a[0] === 'V' && b[0] === 'D' && !(st.D === b[1] && st.J >= 0)) { st.msg = nm + ': 규칙(' + ra + '–' + rb + ')에는 맞지만, 세포는 D–J 를 먼저 잇는다'; sync(); return; }
       if (a[0] === 'D') { st.D = a[1]; st.J = b[1]; st.V = -1; st.cur = 1; st.msg = nm + ' 연결(' + ra + '–' + rb + '). 이제 V 를 D 에 잇자'; }
       else if (b[0] === 'D') { st.V = a[1]; st.cur = 0; st.msg = nm + ' 연결(' + ra + '–' + rb + '). 접합부를 바꾸어 보자'; }
-      else { st.V = a[1]; st.J = b[1]; st.D = -1; st.cur = 0; if (l.D.length) { st.skipD = true; st.msg = nm + ' 은 규칙(' + ra + '–' + rb + ')에는 맞지만 실제로는 드물다(D 없이 이어 봄)'; } else st.msg = nm + ' 연결(' + ra + '–' + rb + '). 접합부를 바꾸어 보자'; }
+      else { st.V = a[1]; st.J = b[1]; st.D = -1; st.cur = 0; if (l.D.length) { st.skipD = true; st.msg = nm + ': 규칙(' + ra + '–' + rb + ')에는 맞지만 실제로는 드물다(D 없이 이어 봄)'; } else st.msg = nm + ' 연결(' + ra + '–' + rb + '). 접합부를 바꾸어 보자'; }
       sync();
     }
 
-    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 2.1 : 0.72; }, label: '절편과 신호 서열, 접합부 서열과 번역, CDR3 길이 분포' });
+    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 2.24 : 0.72; }, label: '절편과 신호 서열, 접합부 서열과 번역, CDR3 길이 분포' });
     var ctx = cv.ctx;
     var rM = api.readout('잇기 '), rJ = api.readout('판정 '), rC = api.readout('가짓수(상한) ');
     function sup(e) { return String(e).split('').map(function (c) { return '⁰¹²³⁴⁵⁶⁷⁸⁹'[+c]; }).join(''); }
@@ -100,17 +100,22 @@ Sims.register('mj-vdj-junction-bench', {
       ctx.fillStyle = T.figInk; ctx.font = '600 13px ' + T.fontBody; ctx.textAlign = 'left';
       ctx.fillText(l.name + ' 자리(단순화)', 8, 16);
       var segs = []; ['V', 'D', 'J'].forEach(function (k) { l[k].forEach(function (_, i) { segs.push([k, i]); }); });
-      var y = 50, step = (w - 16) / segs.length, bw = Math.min(46, step * 0.36), ts = Math.min(26, step * 0.27);
+      // 좁은 화면에서 절편이 많으면 V 를 윗줄, D·J 를 아랫줄에 둔다
+      var y = 50, two = nar && segs.length > 5, lines = two ? [segs.filter(function (s) { return s[0] === 'V'; }), segs.filter(function (s) { return s[0] !== 'V'; })] : [segs];
+      lines.forEach(function (row, li) {
+      if (li) y += 44;
+      var step = (w - 16) / row.length, bw = Math.min(46, step * 0.36), ts = Math.min(26, step * 0.27);
       ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.6; ctx.beginPath(); ctx.moveTo(8, y); ctx.lineTo(w - 8, y); ctx.stroke();
-      segs.forEach(function (s, q) {
+      row.forEach(function (s, q) {
         var x = 8 + step * (q + 0.5), k = s[0], r = l.rss[k], sel = st[k] === s[1], pk = st.pick && st.pick[0] === k && st.pick[1] === s[1];
         if (r[0]) tri(x - bw / 2, y, -1, r[0], T, ts); if (r[1]) tri(x + bw / 2, y, 1, r[1], T, ts);
         ctx.fillStyle = sel ? C[k][1] : C[k][0]; ctx.fillRect(x - bw / 2, y - 14, bw, 28); ctx.strokeStyle = pk ? T.figRed : C[k][1]; ctx.lineWidth = pk ? 3 : 1.5; ctx.strokeRect(x - bw / 2, y - 14, bw, 28);
         ctx.fillStyle = sel ? T.figPanel : T.figInk; ctx.font = '600 12px ' + T.fontBody; ctx.textAlign = 'center'; ctx.fillText(k + (s[1] + 1), x, y + 4);
         hits.push([x - bw / 2 - 4, y - 18, bw + 8, 36, k, s[1]]);
       });
+      });
       ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left';
-      ctx.fillText('삼각형 안: 신호 서열의 간격(12 / 23 bp). 진한 절편이 이어진 것.', 8, y + 32);
+      ctx.fillText('삼각형 안: 신호 서열의 간격(12 / 23 bp). 진한 절편이 이어진 것.' + (two && w > 420 ? ' 두 줄은 한 염색체다.' : ''), 8, y + 32);
       // ② 접합부 서열
       var x = current(), y0 = y + 62, cw = nar ? 12.5 : 16, ch = nar ? 18 : 21;
       ctx.fillStyle = T.figInk; ctx.font = '600 13px ' + T.fontBody; ctx.fillText('접합부 서열(위 가닥)과 번역', 8, y0);
@@ -163,7 +168,7 @@ Sims.register('mj-vdj-junction-bench', {
       // 읽기 값
       rM.set(st.msg);
       rJ.set(!x ? '–' : (x.ok ? '생산적: 틀이 맞고 종결 코돈이 없다 · CDR3 ' + x.cdr3 + '잔기' : !x.inF ? '비생산적: 틀이 ' + (x.seq.length % 3) + ' 염기 밀렸다' + (x.stop ? ' · 종결 코돈도 생겼다' : '') : '비생산적: 틀은 맞지만 종결 코돈이 있다'));
-      var comb = l.V.length * Math.max(1, l.D.length) * l.J.length, per1 = (tdt ? (Math.pow(4, 11) - 1) / 3 : 1) * Math.pow(35, 2), jn = Math.pow(per1, l.D.length ? 2 : 1);
+      var comb = l.V.length * Math.max(1, l.D.length) * l.J.length, per1 = (tdt ? (Math.pow(4, 11) - 1) / 3 : 1) * Math.pow(35, 2), jn = Math.pow(per1, l.D.length && !st.skipD ? 2 : 1);
       rC.set('절편 조합 ' + comb + ' × 접합부 약 10' + sup(Math.round(Math.log10(jn))) + (tdt ? '' : ' (TdT 없음)'));
     }
     cv.canvas.addEventListener('click', function (e) {

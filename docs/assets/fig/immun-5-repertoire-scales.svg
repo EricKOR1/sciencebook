@@ -7,19 +7,16 @@
   <rect x="102" y="116" width="160" height="160" rx="0" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.8;fill-opacity:0.65"/>
   <rect x="162" y="176" width="40" height="40" rx="0" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.8;fill-opacity:0.65"/>
   <text x="182" y="64" text-anchor="middle" class="immun-5-repertoire-scales-b" style="fill:var(--fig-blue)">10¹⁵ 이상</text>
-  <text x="182" y="99.2" text-anchor="middle" class="immun-5-repertoire-scales-b" style="fill:var(--fig-teal)">3×10¹¹ 개</text>
-  <text x="182" y="134" text-anchor="middle" class="immun-5-repertoire-scales-b" style="fill:var(--fig-green)">약 10⁸ 가지</text>
-  <text x="182" y="194" text-anchor="middle" class="immun-5-repertoire-scales-b" style="fill:var(--fig-red)">약 100 가지 클론형</text>
-  <text x="182" y="404" text-anchor="middle" class="immun-5-repertoire-scales-s">네모의 한 변은 수의 상용로그에 비례(넓이 비가 아니다)</text>
-  <rect x="32" y="352" width="0" height="0" rx="0" style="fill:none;stroke:none;stroke-width:0"/>
-  <rect x="32" y="352" width="0" height="0" rx="0" style="fill:none;stroke:none;stroke-width:0"/>
-  <rect x="32" y="352" width="0" height="0" rx="0" style="fill:none;stroke:none;stroke-width:0"/>
-  <rect x="32" y="352" width="0" height="0" rx="0" style="fill:none;stroke:none;stroke-width:0"/>
-  <text x="182" y="366" text-anchor="middle" class="immun-5-repertoire-scales-s">바깥→안: 이론적 다양성 › T 세포 수 › 클론형 수 › 전구 세포</text>
   <text x="182" y="82" text-anchor="middle" class="immun-5-repertoire-scales-s" style="fill:var(--fig-blue)">이론적 TCR 다양성</text>
+  <text x="182" y="99.2" text-anchor="middle" class="immun-5-repertoire-scales-b" style="fill:var(--fig-teal)">3×10¹¹ 개</text>
   <text x="182" y="117.2" text-anchor="middle" class="immun-5-repertoire-scales-s" style="fill:var(--fig-teal)">몸 전체 T 세포</text>
+  <text x="182" y="134" text-anchor="middle" class="immun-5-repertoire-scales-b" style="fill:var(--fig-green)">약 10⁸ 가지</text>
   <text x="182" y="152" text-anchor="middle" class="immun-5-repertoire-scales-s" style="fill:var(--fig-green)">서로 다른 클론형</text>
-  <text x="182" y="200" text-anchor="middle" class="immun-5-repertoire-scales-s" style="fill:var(--fig-red)">전구 세포</text>
+  <text x="182" y="200" text-anchor="middle" class="immun-5-repertoire-scales-s" style="fill:var(--fig-red)">약 100 가지 클론형</text>
+  <line x1="278" y1="352" x2="196" y2="206" style="fill:none;stroke:var(--fig-muted);stroke-width:1"/>
+  <circle cx="196" cy="206" r="2.2" style="fill:var(--fig-muted);stroke:none;stroke-width:0"/>
+  <text x="278" y="348" text-anchor="middle" class="immun-5-repertoire-scales-s">한 펩타이드–MHC 반응 전구 세포</text>
+  <text x="182" y="404" text-anchor="middle" class="immun-5-repertoire-scales-s">네모의 한 변은 수의 상용로그에 비례(넓이 비가 아니다)</text>
   <line x1="438" y1="52" x2="438" y2="310" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
   <line x1="482.2" y1="52" x2="482.2" y2="310" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
   <line x1="526.5" y1="52" x2="526.5" y2="310" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
