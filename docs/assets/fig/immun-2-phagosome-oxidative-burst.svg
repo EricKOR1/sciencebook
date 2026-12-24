@@ -7,22 +7,22 @@
   <rect x="262" y="66" width="436" height="440" rx="110" style="fill:var(--fig-panel);stroke:var(--fig-amber);stroke-width:10"/>
   <rect x="262" y="66" width="436" height="440" rx="110" style="fill:none;stroke:var(--fig-soft-amber);stroke-width:5"/>
   <text x="560" y="102" text-anchor="middle" class="immun-2-phagosome-oxidative-burst-b">식포 안</text>
-  <rect x="244" y="214" width="38" height="54" rx="8" style="fill:var(--fig-teal);stroke:var(--fig-teal);stroke-width:1.4"/>
-  <rect x="244" y="270" width="38" height="34" rx="8" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.6"/>
-  <rect x="206" y="210" width="36" height="28" rx="9" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.5"/>
-  <text x="224" y="229" text-anchor="middle" class="immun-2-phagosome-oxidative-burst-s" style="fill:var(--fig-ink)">p47</text>
-  <rect x="206" y="240" width="36" height="28" rx="9" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.5"/>
-  <text x="224" y="259" text-anchor="middle" class="immun-2-phagosome-oxidative-burst-s" style="fill:var(--fig-ink)">p67</text>
-  <rect x="206" y="270" width="36" height="28" rx="9" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.5"/>
-  <text x="224" y="289" text-anchor="middle" class="immun-2-phagosome-oxidative-burst-s" style="fill:var(--fig-ink)">p40</text>
-  <rect x="170" y="240" width="34" height="28" rx="9" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.5"/>
-  <text x="187" y="259" text-anchor="middle" class="immun-2-phagosome-oxidative-burst-s" style="fill:var(--fig-ink)">Rac</text>
-  <text x="292" y="200" text-anchor="start" class="immun-2-phagosome-oxidative-burst-h">NOX2</text>
-  <text x="292" y="290" text-anchor="start" class="immun-2-phagosome-oxidative-burst-s">p22phox</text>
-  <text x="292" y="222" text-anchor="start" class="immun-2-phagosome-oxidative-burst-s">gp91phox</text>
-  <path d="M112 196 C 150 196 205 196 262 236 L 318 246" style="fill:none;stroke:var(--fig-blue);stroke-width:2.6"/>
-  <polygon points="326,247 316.6,250.5 317.5,241.6" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1"/>
-  <text x="196" y="190" text-anchor="middle" class="immun-2-phagosome-oxidative-burst-b" style="fill:var(--fig-blue)">전자 e⁻</text>
+  <rect x="244" y="196" width="38" height="60" rx="8" style="fill:var(--fig-teal);stroke:var(--fig-teal);stroke-width:1.4"/>
+  <rect x="244" y="258" width="38" height="40" rx="8" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.6"/>
+  <rect x="206" y="226" width="36" height="26" rx="9" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.5"/>
+  <text x="224" y="244" text-anchor="middle" class="immun-2-phagosome-oxidative-burst-s" style="fill:var(--fig-ink)">p47</text>
+  <rect x="206" y="254" width="36" height="26" rx="9" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.5"/>
+  <text x="224" y="272" text-anchor="middle" class="immun-2-phagosome-oxidative-burst-s" style="fill:var(--fig-ink)">p67</text>
+  <rect x="206" y="282" width="36" height="26" rx="9" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.5"/>
+  <text x="224" y="300" text-anchor="middle" class="immun-2-phagosome-oxidative-burst-s" style="fill:var(--fig-ink)">p40</text>
+  <rect x="170" y="254" width="34" height="26" rx="9" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.5"/>
+  <text x="187" y="272" text-anchor="middle" class="immun-2-phagosome-oxidative-burst-s" style="fill:var(--fig-ink)">Rac</text>
+  <text x="292" y="182" text-anchor="start" class="immun-2-phagosome-oxidative-burst-h">NOX2</text>
+  <text x="292" y="292" text-anchor="start" class="immun-2-phagosome-oxidative-burst-s">p22phox</text>
+  <text x="292" y="252" text-anchor="start" class="immun-2-phagosome-oxidative-burst-s">gp91phox</text>
+  <path d="M108 183 C 150 183 200 206 262 214 L 338 221" style="fill:none;stroke:var(--fig-blue);stroke-width:2.6"/>
+  <polygon points="346,222 336.6,225.5 337.5,216.6" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <text x="190" y="184" text-anchor="middle" class="immun-2-phagosome-oxidative-burst-b" style="fill:var(--fig-blue)">전자 e⁻</text>
   <text x="66" y="188" text-anchor="middle" class="immun-2-phagosome-oxidative-burst-b">NADPH</text>
   <line x1="66" y1="196" x2="66" y2="228" style="fill:none;stroke:var(--fig-ink);stroke-width:1.8"/>
   <polygon points="66,236 70,228 62,228" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
@@ -33,25 +33,26 @@
   <polygon points="66,168 70,160 62,160" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
   <text x="76" y="118" text-anchor="start" class="immun-2-phagosome-oxidative-burst-m">오탄당 인산 경로</text>
   <text x="76" y="136" text-anchor="start" class="immun-2-phagosome-oxidative-burst-s">(산화 단계)</text>
-  <path d="M24 250 C 12 250 14 128 60 128" style="fill:none;stroke:var(--fig-green);stroke-width:1.6;stroke-dasharray:4 3"/>
-  <text x="350" y="172" text-anchor="middle" class="immun-2-phagosome-oxidative-burst-b">2 O₂</text>
-  <path d="M350 180 C 350 214 356 232 372 243" style="fill:none;stroke:var(--fig-ink);stroke-width:1.8"/>
-  <polygon points="378,247 368,245.5 373.2,238.2" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
-  <text x="414" y="252" text-anchor="middle" class="immun-2-phagosome-oxidative-burst-h">2 O₂•⁻</text>
-  <text x="414" y="272" text-anchor="middle" class="immun-2-phagosome-oxidative-burst-s">초과산화물</text>
-  <line x1="446" y1="247" x2="512" y2="247" style="fill:none;stroke:var(--fig-ink);stroke-width:2.2"/>
-  <polygon points="520,247 512,243 512,251" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
-  <text x="482" y="236" text-anchor="middle" class="immun-2-phagosome-oxidative-burst-m">SOD</text>
-  <text x="482" y="268" text-anchor="middle" class="immun-2-phagosome-oxidative-burst-s">2 H⁺</text>
-  <text x="560" y="252" text-anchor="middle" class="immun-2-phagosome-oxidative-burst-h">H₂O₂</text>
-  <text x="562" y="230" text-anchor="middle" class="immun-2-phagosome-oxidative-burst-s">과산화 수소</text>
-  <path d="M498 247 C 510 226 512 216 516 200" style="fill:none;stroke:var(--fig-muted);stroke-width:1.5"/>
-  <polygon points="517,194 520.2,203.5 511.3,202.3" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1"/>
-  <text x="520" y="184" text-anchor="middle" class="immun-2-phagosome-oxidative-burst-s">O₂</text>
-  <line x1="560" y1="262" x2="560" y2="328" style="fill:none;stroke:var(--fig-ink);stroke-width:2.2"/>
+  <path d="M20 236 C 14 200 16 138 52 129" style="fill:none;stroke:var(--fig-green);stroke-width:1.6;stroke-dasharray:4 3"/>
+  <polygon points="60,128 51,132.5 51,123.5" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
+  <text x="366" y="148" text-anchor="middle" class="immun-2-phagosome-oxidative-burst-b">2 O₂</text>
+  <path d="M366 156 C 366 184 372 194 384 202" style="fill:none;stroke:var(--fig-ink);stroke-width:1.8"/>
+  <polygon points="390,206 380,204.5 385.2,197.2" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="414" y="227" text-anchor="middle" class="immun-2-phagosome-oxidative-burst-h">2 O₂•⁻</text>
+  <text x="414" y="247" text-anchor="middle" class="immun-2-phagosome-oxidative-burst-s">초과산화물</text>
+  <line x1="446" y1="222" x2="512" y2="222" style="fill:none;stroke:var(--fig-ink);stroke-width:2.2"/>
+  <polygon points="520,222 512,218 512,226" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="482" y="211" text-anchor="middle" class="immun-2-phagosome-oxidative-burst-m">SOD</text>
+  <text x="482" y="243" text-anchor="middle" class="immun-2-phagosome-oxidative-burst-s">2 H⁺</text>
+  <text x="560" y="227" text-anchor="middle" class="immun-2-phagosome-oxidative-burst-h">H₂O₂</text>
+  <text x="566" y="205" text-anchor="middle" class="immun-2-phagosome-oxidative-burst-s">과산화 수소</text>
+  <path d="M498 222 C 508 204 510 190 513 176" style="fill:none;stroke:var(--fig-muted);stroke-width:1.5"/>
+  <polygon points="514,170 517.2,179.5 508.3,178.3" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1"/>
+  <text x="516" y="160" text-anchor="middle" class="immun-2-phagosome-oxidative-burst-s">O₂</text>
+  <line x1="560" y1="238" x2="560" y2="328" style="fill:none;stroke:var(--fig-ink);stroke-width:2.2"/>
   <polygon points="560,336 564,328 556,328" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
-  <text x="572" y="296" text-anchor="start" class="immun-2-phagosome-oxidative-burst-m">MPO</text>
-  <text x="572" y="316" text-anchor="start" class="immun-2-phagosome-oxidative-burst-s">Cl⁻, H⁺</text>
+  <text x="572" y="284" text-anchor="start" class="immun-2-phagosome-oxidative-burst-m">MPO</text>
+  <text x="572" y="304" text-anchor="start" class="immun-2-phagosome-oxidative-burst-s">Cl⁻, H⁺</text>
   <text x="560" y="360" text-anchor="middle" class="immun-2-phagosome-oxidative-burst-h">HOCl</text>
   <text x="560" y="380" text-anchor="middle" class="immun-2-phagosome-oxidative-burst-s">차아염소산</text>
   <line x1="528" y1="362" x2="483.2" y2="384.4" style="fill:none;stroke:var(--fig-red);stroke-width:2.4"/>

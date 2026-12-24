@@ -4,7 +4,7 @@
   <style>.micro-5-baltimore-wheel-t{font-size:15px;fill:var(--fig-ink)} .micro-5-baltimore-wheel-s{font-size:14px;fill:var(--fig-muted)} .micro-5-baltimore-wheel-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .micro-5-baltimore-wheel-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .micro-5-baltimore-wheel-m{font-size:14px;fill:var(--fig-ink)}</style>
   <rect x="288" y="240" width="144" height="52" rx="10" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:2"/>
   <text x="360" y="264" text-anchor="middle" class="micro-5-baltimore-wheel-b">mRNA</text>
-  <text x="360" y="284" text-anchor="middle" class="micro-5-baltimore-wheel-s" style="font-size:11px">(+가닥) — 숙주 리보솜이 읽는다</text>
+  <text x="360" y="284" text-anchor="middle" class="micro-5-baltimore-wheel-s" style="font-size:10px">(+)가닥 — 리보솜이 읽는다</text>
   <rect x="282" y="21.4" width="156" height="54" rx="8" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6"/>
   <text x="360" y="42.4" text-anchor="middle" class="micro-5-baltimore-wheel-b" style="font-size:13px">1군 dsDNA</text>
   <text x="360" y="62.4" text-anchor="middle" class="micro-5-baltimore-wheel-s" style="font-size:10.5px">숙주 RNA 중합 효소가 전사</text>
@@ -22,7 +22,7 @@
   <polygon points="439.9,275.3 447.3,283.7 451.1,274.5" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1"/>
   <rect x="378.3" y="435" width="156" height="54" rx="8" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6"/>
   <text x="456.3" y="456" text-anchor="middle" class="micro-5-baltimore-wheel-b" style="font-size:13px">4군 +ssRNA</text>
-  <text x="456.3" y="476" text-anchor="middle" class="micro-5-baltimore-wheel-s" style="font-size:10.5px">유전체가 곧 mRNA(단계 없음)</text>
+  <text x="456.3" y="476" text-anchor="middle" class="micro-5-baltimore-wheel-s" style="font-size:10.5px">유전체가 곧 mRNA</text>
   <line x1="430.3" y1="432" x2="398.2" y2="313.5" style="fill:none;stroke:var(--fig-blue);stroke-width:1.6"/>
   <polygon points="395.6,303.8 393.4,314.8 403,312.2" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1"/>
   <rect x="185.7" y="435" width="156" height="54" rx="8" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.6"/>
@@ -46,7 +46,7 @@
   <text x="76" y="533" text-anchor="start" class="micro-5-baltimore-wheel-s">비리온에 효소 적재 (3·5·6·7군)</text>
   <line x1="30" y1="552" x2="58" y2="552" style="fill:none;stroke:var(--fig-blue);stroke-width:1.6"/>
   <polygon points="68,552 58,547 58,557" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1"/>
-  <text x="76" y="557" text-anchor="start" class="micro-5-baltimore-wheel-s">숙주의 효소를 빌린다 (1·2·4군)</text>
+  <text x="76" y="557" text-anchor="start" class="micro-5-baltimore-wheel-s">비리온에 효소를 싣지 않는다 (1·2·4군)</text>
   <text x="706" y="533" text-anchor="end" class="micro-5-baltimore-wheel-s">숙주에는 RNA 를 주형으로 RNA 를 만드는</text>
   <text x="706" y="557" text-anchor="end" class="micro-5-baltimore-wheel-s">효소가 없다 — 그래서 RdRp 는 스스로 갖춘다.</text>
 </svg>
