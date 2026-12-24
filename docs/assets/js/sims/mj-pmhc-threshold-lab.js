@@ -88,11 +88,16 @@ Sims.register('mj-pmhc-threshold-lab', {
       ctx.fillText('문턱 ' + st.thr, thx, by + bh + 24);
       ctx.textAlign = 'left'; ctx.fillStyle = S >= st.thr ? T.figGreen : T.figRed;
       ctx.font = 'bold 13px ' + T.fontBody;
-      ctx.textAlign = 'right';
-      ctx.fillText(sci(S, 2) + (S >= st.thr ? ' — 문턱을 넘는다' : ' — 문턱에 못 미친다'), bx + bw, by - 8);
-      ctx.textAlign = 'left';
+      if (narrow) {
+        ctx.textAlign = 'left';
+        ctx.fillText(sci(S, 2) + (S >= st.thr ? ' — 문턱을 넘는다' : ' — 문턱에 못 미친다'), pad, by + bh + 46);
+      } else {
+        ctx.textAlign = 'right';
+        ctx.fillText(sci(S, 2) + (S >= st.thr ? ' — 문턱을 넘는다' : ' — 문턱에 못 미친다'), bx + bw, by - 8);
+        ctx.textAlign = 'left';
+      }
       // 아래: τ 에 따른 유효 신호 수 곡선과 기록
-      var gy = by + bh + 44, gh = Math.max(96, h - gy - 36), gx = pad + 46, gw = w - gx - pad - 10;
+      var gy = by + bh + (narrow ? 68 : 44), gh = Math.max(96, h - gy - 36), gx = pad + 46, gw = w - gx - pad - 10;
       ctx.strokeStyle = T.figLine; ctx.lineWidth = 1; ctx.strokeRect(gx, gy, gw, gh);
       var TAU0 = 0.5, TAU1 = 20;
       function X(t) { return gx + (Math.log(t / TAU0) / Math.log(TAU1 / TAU0)) * gw; }
