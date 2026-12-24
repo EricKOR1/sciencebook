@@ -95,7 +95,7 @@ Sims.register('mj-immune-complex-lattice', {
       ctx.strokeStyle = T.figLine; ctx.lineWidth = 1; ctx.strokeRect(x0 + 0.5, y0 + 0.5, w - 1, h - 1);
       if (P.v < 2) {
         txt('결합가 1 — 이어 붙일 자리가 없어 격자가 생기지 않는다', x0 + w / 2, y0 + h / 2 - 6, T.figMuted, 'center', true, 13);
-        txt('항체 하나에 항원 하나가 붙은 작은 쌍만 떠다닌다', x0 + w / 2, y0 + h / 2 + 16, T.figMuted, 'center', false, 12);
+        txt('항체 하나에 항원이 한둘 붙은 작은 덩이만 떠다닌다', x0 + w / 2, y0 + h / 2 + 16, T.figMuted, 'center', false, 12);
       }
       var cs = clusters, pad = 10, cx = x0 + pad, cy = y0 + pad, rowH = 0;
       for (var k = 0; k < cs.length; k++) {
@@ -131,7 +131,9 @@ Sims.register('mj-immune-complex-lattice', {
     function drawCurve(T, x0, y0, w, h, S) {
       var padL = 46, padB = 28, padT = 20, padR = 10;
       var px = x0 + padL, py = y0 + padT, pw = w - padL - padR, ph = h - padT - padB;
-      var ymax = Math.max(0.2, (S.mAb + S.meq) * 1.15);
+      var pk = 0;
+      for (var q0 = 0; q0 <= 200; q0++) pk = Math.max(pk, precipAt(q0 / 100));
+      var ymax = Math.max(0.2, pk * 1.2);
       var X = function (v) { return px + v / 2 * pw; }, Y = function (v) { return py + ph - v / ymax * ph; };
       ctx.strokeStyle = T.figLine; ctx.lineWidth = 1;
       ctx.beginPath(); ctx.moveTo(px, py); ctx.lineTo(px, py + ph); ctx.lineTo(px + pw, py + ph); ctx.stroke();
@@ -156,7 +158,7 @@ Sims.register('mj-immune-complex-lattice', {
       ctx.beginPath(); ctx.moveTo(px, py); ctx.lineTo(px, py + ph); ctx.lineTo(px + pw, py + ph); ctx.stroke();
       txt('복합체 크기 분포 (질량 %)', x0 + 4, py - 6, T.figMuted, 'left', false, 11);
       for (var k = 0; k <= 4; k++) { txt(String(k * 25), px - 5, py + ph - k / 4 * ph + 4, T.figMuted, 'right', false, 11); }
-      var vals = [['작음', S.small, T.figMuted], ['중간', S.mid, T.figAmber], ['큼(침전)', S.pre, T.figBlue]];
+      var vals = [['작음(자유)', S.small, T.figMuted], ['중간(녹은)', S.mid, T.figAmber], ['큼(침전)', S.pre, T.figBlue]];
       var bw = pw / 3 * 0.56;
       vals.forEach(function (q, j) {
         var f = S.M > 0 ? q[1] / S.M : 0, cxx = px + pw * (j + 0.5) / 3;
