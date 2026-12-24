@@ -193,3 +193,4 @@
 - W 끝: immun-1(1446줄; 종두 역사 대목은 분류기에 막혀 뺌). 시작: R immun-1
 - V 끝: micro-6(그림 16·시뮬 mj-ani-16s-species-boundary, mj-pangenome-sampling-bench; 어긋남 0). 원고의 'α 편향' 서술 의심 → VR 이 판단. 시작: VR micro-6
 - (12-24 재개) 사용 한도로 멈췄던 작업을 이어서 시작. V 끝: micro-4(그림 18·시뮬 mj-fermentation-balance-bench, mj-syntrophy-h2-bench). 시작: VR micro-4
+- R 끝: immun-4(교차비로 바로잡음, 프로테아솜 가리킴 생화학 12, 예제 10 보탬; 1496줄). 시작: V immun-4

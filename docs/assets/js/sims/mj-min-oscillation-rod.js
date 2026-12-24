@@ -2,12 +2,12 @@
    극–극 진동, 시간 평균 MinC 의 가운데 최소, 긴 세포의 여러 마디, 핵양체 가림으로 분열 후보가 좁혀지는 것을 보여 준다. */
 Sims.register('mj-min-oscillation-rod', {
   title: '막대 세포 안의 Min 진동',
-  caption: '세포를 길이 L 의 선분으로 보고 다섯 농도를 계산한다. 세포질의 MinD-ATP 는 막에 붙고(속도 σD + σdD·[막 MinD], 막의 MinD 가 더 끌어들인다), 막 MinD 는 세포질 MinE 를 불러 MinDE 가 되며(σE), MinE 가 ATP 가수 분해를 일으키면 둘 다 세포질로 떨어진다(σde). 떨어진 MinD-ADP 는 세포질에서 교환 속도 k 로 다시 MinD-ATP 가 된다. 세포질 확산 계수 2.5 µm²/s, 막 확산 계수 0.005 µm²/s(500 배 작게), σD = 0.025 µm/s, σdD = 0.02 µm³/s, σE = 0.093 µm³/s, σde = 0.5 /s, MinD 1000 개/µm³, 세포 반지름 0.5 µm 이며, 값은 대장균 모형 연구들에서 흔히 쓰는 크기를 1차원에 맞게 고른 것이다. 위: 막의 MinD(초록)와 MinE(빨강) — 진할수록 많다. 가운데: 시간(가로)–위치(세로) 키모그래프. 아래: 시간 평균 막 MinD(MinC 는 MinD 에 실려 다니므로 이에 비례, 최댓값 = 1)와 그 국소 최솟값 가운데 최댓값의 60 % 아래인 자리(분열 후보, ▼). 「핵양체 가림」을 켜면 핵양체(보라, 약 2 µm 마다 하나) 위의 후보를 지운다. 값을 바꾸면 처음 분포(MinD 를 모두 막에, 세포 길이 4 µm 마다 반파장 하나인 코사인 모양으로)에서 200 초를 먼저 계산해 처음의 들뜬 상태를 건너뛴다. MinE/MinD 비가 너무 크거나 세포가 너무 짧으면 이 모형에서는 진동이 멈춘다. 화면은 실제의 10 배 빠르기이다.',
+  caption: '세포를 길이 L 의 선분으로 보고 다섯 농도를 계산한다. 세포질의 MinD-ATP 는 막에 붙고(속도 σD + σdD·[막 MinD], 막의 MinD 가 더 끌어들인다), 막 MinD 는 세포질 MinE 를 불러 MinDE 가 되며(σE), MinE 가 ATP 가수 분해를 일으키면 둘 다 세포질로 떨어진다(σde). 떨어진 MinD-ADP 는 세포질에서 교환 속도 k 로 다시 MinD-ATP 가 된다. 세포질 확산 계수 2.5 µm²/s, 막 확산 계수 0.005 µm²/s(500 배 작게), σD = 0.025 µm/s, σdD = 0.02 µm³/s, σE = 0.093 µm³/s, σde = 0.5 /s, MinD 1000 개/µm³, 세포 반지름 0.5 µm 이며, 값은 대장균 모형 연구들에서 흔히 쓰는 크기를 1차원에 맞게 고른 것이다. 위: 막의 MinD(초록)와 MinE(빨강) — 진할수록 많다. 가운데: 시간(가로)–위치(세로) 키모그래프. 아래: 시간 평균 막 MinD(MinC 는 MinD 에 실려 다니므로 이에 비례, 최댓값 = 1)와 그 국소 최솟값 가운데 최댓값의 60 % 아래인 자리(분열 후보, ▼). 「핵양체 가림」을 켜면 핵양체(보라, 약 2 µm 마다 하나) 위에 놓인 후보는 지우고(회색), 평균 MinC 가 60 % 아래이면서 핵양체가 없는 구간마다 가장 낮은 자리만 남긴다. 값을 바꾸면 처음 분포(MinD 를 모두 막에, 세포 길이 4 µm 마다 반파장 하나인 코사인 모양으로)에서 200 초를 먼저 계산해 처음의 들뜬 상태를 건너뛴다. MinE/MinD 비나 교환 속도가 알맞은 범위를 벗어나거나 세포가 너무 짧으면 이 모형에서는 진동이 멈춘다. 화면은 실제의 10 배 빠르기이다.',
   init: function (api) {
     var DX = 0.2, DT = 0.002, R = 0.5, GG = 2 / R, DC = 2.5, DM = 0.005, SD = 0.025, SDD = 0.02, SE = 0.093, SDE = 0.5, TOT = 1000;
     var SPEED = 10, WARM = 200, KYMO = 240, KSTEP = 0.5;
     var st = { L: 4, ratio: 0.35, kex: 1.0, minc: true, noc: false };
-    var n, cADP, cATP, cE, m, de, lap, t, sumM, nAvg, kymo, asym, cross, acc = 0;
+    var n, cADP, cATP, cE, m, de, lap, t, sumM, nAvg, kymo, asym, acc = 0;
 
     function alloc() {
       n = Math.max(6, Math.round(st.L / DX));
@@ -15,7 +15,7 @@ Sims.register('mj-min-oscillation-rod', {
       // 처음 모양: MinD 를 모두 막에 반파장 N 개짜리 코사인(N ≈ L/4)으로 깔아 둔다 — 긴 세포도 바로 여러 마디 무늬로 자리 잡는다
       var N = Math.max(1, Math.round(st.L / 4));
       for (var i = 0; i < n; i++) { var x = n > 1 ? i / (n - 1) : 0; m[i] = TOT * R / 2 * (1 + Math.cos(Math.PI * N * x)); cE[i] = TOT * st.ratio; }
-      sumM = new Float64Array(n); nAvg = 0; kymo = []; asym = []; cross = []; t = 0;
+      sumM = new Float64Array(n); nAvg = 0; kymo = []; asym = []; t = 0;
     }
     function L_(u, D) {
       var k = D / (DX * DX);
@@ -39,7 +39,8 @@ Sims.register('mj-min-oscillation-rod', {
       for (var i = 0; i < n; i++) { row[i] = m[i] + de[i]; row[n + i] = de[i]; sumM[i] += m[i] + de[i]; }
       nAvg++;
       for (i = 0; i < q; i++) a += m[i] + de[i];
-      asym.push([t, a / q]);   // 왼쪽 극 1/4 의 막 MinD if (asym.length > 2000) asym.shift();
+      asym.push([t, a / q]);   // 왼쪽 극 1/4 의 막 MinD
+      if (asym.length > 2000) asym.shift();
       kymo.push(row); if (kymo.length > KYMO / KSTEP) kymo.shift();
     }
     var sinceSample = 0;
@@ -55,12 +56,13 @@ Sims.register('mj-min-oscillation-rod', {
       if (!api.reduced) loop.play();
     }
     function period() {
-      if (asym.length < 20) return NaN;
-      var mean = 0; asym.forEach(function (p) { mean += p[1]; }); mean /= asym.length;
-      var amp = 0; asym.forEach(function (p) { amp = Math.max(amp, Math.abs(p[1] - mean)); });
-      if (amp < 0.1 * Math.max(1, Math.abs(mean))) return 0;
-      var z = []; for (var i = 1; i < asym.length; i++) if (asym[i - 1][1] < mean && asym[i][1] >= mean) z.push(asym[i][0]);
-      if (z.length < 2) return NaN;
+      var A = asym.slice(-Math.round(150 / KSTEP));   // 최근 150 초
+      if (A.length < 60) return NaN;
+      var lo = Infinity, hi = -Infinity; A.forEach(function (p) { lo = Math.min(lo, p[1]); hi = Math.max(hi, p[1]); });
+      var mean = (lo + hi) / 2;
+      if (hi - lo < 0.3 * mean) return 0;   // 흔들림이 평균의 30 % 보다 작으면 진동이 아니라고 본다
+      var z = []; for (var i = 1; i < A.length; i++) if (A[i - 1][1] < mean && A[i][1] >= mean) z.push(A[i][0]);
+      if (z.length < 2) return A.length * KSTEP >= 149 ? 0 : NaN;
       return (z[z.length - 1] - z[0]) / (z.length - 1);
     }
     function nucleoids() {   // 약 2 µm 마다 하나, 폭 1.1 µm
@@ -80,9 +82,21 @@ Sims.register('mj-min-oscillation-rod', {
       var out = [], nuc = nucleoids(), i;
       for (i = 1; i < n - 1; i++) {
         if (p[i] <= p[i - 1] && p[i] < p[i + 1] && p[i] < 0.6) {
-          var x = (i + 0.5) * DX, blocked = false;
+          // 이웃 세 칸을 지나는 포물선의 꼭짓점으로 칸 사이의 최소 자리를 잡는다
+          var cv2 = p[i - 1] - 2 * p[i] + p[i + 1], off = cv2 > 0 ? 0.5 * (p[i - 1] - p[i + 1]) / cv2 : 0;
+          var x = (i + 0.5 + off) * DX, blocked = false;
           if (st.noc) nuc.forEach(function (r) { if (x > r[0] && x < r[1]) blocked = true; });
           out.push({ x: x, blocked: blocked });
+        }
+      }
+      if (st.noc) {   // 가림을 켜면: MinC 가 60 % 아래이면서 핵양체가 없는 구간마다 가장 낮은 자리
+        out = out.filter(function (c) { return c.blocked; });
+        var h = 0.05, seg = null, N = Math.round(st.L / h);
+        for (i = 0; i <= N; i++) {
+          var z = i * h, u = Math.max(0, Math.min(n - 1, z / DX - 0.5)), k = Math.min(n - 2, Math.floor(u)), y = p[k] + (p[k + 1] - p[k]) * (u - k);
+          var ok = i < N && y < 0.6 && !nuc.some(function (r) { return z > r[0] && z < r[1]; });
+          if (ok) { if (!seg) seg = { a: z, b: z, x: z, y: y }; seg.b = z; if (y < seg.y - 1e-3) { seg.y = y; seg.x = z; seg.e = z; } else if (y < seg.y + 1e-3) { seg.e = z; } }
+          else if (seg) { if (seg.b - seg.a > 0.15) out.push({ x: (seg.x + (seg.e || seg.x)) / 2, blocked: false }); seg = null; }
         }
       }
       return out;
@@ -96,13 +110,12 @@ Sims.register('mj-min-oscillation-rod', {
     function draw() {
       var T = api.tokens(), w = cv.w, h = cv.h;
       ctx.clearRect(0, 0, w, h);
-      var left = 56, right = 16, W = w - left - right, Lmax = 12;
+      var left = 56, right = 16, W = w - left - right;
       var sc = W / Math.max(st.L, 4);    // 짧은 세포는 4 µm 폭에 맞춰 그린다
       var cellW = st.L * sc, x0 = left + (W - cellW) / 2;
       var rad = Math.min(26, h * 0.06), cy = 14 + rad + 10;
       // ── 세포 ──
       var Mmax = 1, Emax = 1, i;
-      var last = kymo.length ? kymo[kymo.length - 1] : null;
       var cur = new Float64Array(2 * n);
       for (i = 0; i < n; i++) { cur[i] = m[i] + de[i]; cur[n + i] = de[i]; }
       for (i = 0; i < n; i++) { Mmax = Math.max(Mmax, cur[i]); Emax = Math.max(Emax, cur[n + i]); }
@@ -136,12 +149,14 @@ Sims.register('mj-min-oscillation-rod', {
       var Kmax = 1, Kemax = 1; kymo.forEach(function (r) { for (var j = 0; j < n; j++) { Kmax = Math.max(Kmax, r[j]); Kemax = Math.max(Kemax, r[n + j]); } });
       var rowH = kh / n;
       kymo.forEach(function (r, c) {
-        var xx = kx0 + (cols - kymo.length + c) * cw;
+        var xx = Math.round(kx0 + (cols - kymo.length + c) * cw), xw = Math.round(kx0 + (cols - kymo.length + c + 1) * cw) - xx;
+        if (xw < 1) return;
         for (var j = 0; j < n; j++) {
+          var ya = Math.round(ky + j * rowH), yh = Math.round(ky + (j + 1) * rowH) - ya;
           ctx.fillStyle = T.figGreen; ctx.globalAlpha = Math.pow(Math.min(1, r[j] / Kmax), 0.8);
-          ctx.fillRect(xx, ky + j * rowH, cw + 0.6, rowH + 0.6);
+          ctx.fillRect(xx, ya, xw, yh);
           var e = Math.pow(Math.min(1, r[n + j] / Kemax), 1.2);
-          if (e > 0.15) { ctx.fillStyle = T.figRed; ctx.globalAlpha = e * 0.85; ctx.fillRect(xx, ky + j * rowH, cw + 0.6, rowH + 0.6); }
+          if (e > 0.15) { ctx.fillStyle = T.figRed; ctx.globalAlpha = e * 0.85; ctx.fillRect(xx, ya, xw, yh); }
         }
       });
       ctx.globalAlpha = 1; ctx.strokeStyle = T.figInk; ctx.lineWidth = 1; ctx.strokeRect(kx0, ky, kw, kh);
@@ -184,7 +199,7 @@ Sims.register('mj-min-oscillation-rod', {
     }
     function readouts() {
       var P = period();
-      rP.set(P === 0 ? '진동 없음' : isFinite(P) ? P.toFixed(0) + ' s' : '재는 중…');
+      rP.set(P === 0 ? '뚜렷한 진동 없음' : isFinite(P) ? P.toFixed(0) + ' s' : '재는 중…');
       var p = avgProf();
       if (!p || nAvg < 20) { rC.set('—'); return; }
       var c = candidates(p).filter(function (q) { return !q.blocked; });
