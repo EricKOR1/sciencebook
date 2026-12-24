@@ -197,3 +197,4 @@
 - R 끝: immun-2(노벨상 서술·C9 수·iNOS 식 등; 1453줄). 시작: V immun-2
 - V 끝: micro-5(그림 16·시뮬 mj-phage-one-step-bench, mj-plaque-assay-bench; 어긋남 0). 시작: VR micro-5
 - R 끝: immun-3(활동 A 자료 두 점, 문제 14 해설, 카이제곱 자유도 등; 1427줄). 시작: V immun-3
+- V 끝: micro-2(그림 21·시뮬 mj-run-tumble-chemotaxis, mj-min-oscillation-rod; 어긋남 0). 시작: VR micro-2

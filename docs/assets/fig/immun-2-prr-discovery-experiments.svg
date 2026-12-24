@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 730" role="img" aria-labelledby="t-immun-2-prr-discovery-experiments d-immun-2-prr-discovery-experiments">
+  <title id="t-immun-2-prr-discovery-experiments">그림 면역학 2-2 패턴 인식 수용체를 찾아낸 두 실험의 설계</title>
+  <desc id="d-immun-2-prr-discovery-experiments">위는 초파리 세 무리를 두 미생물 무리에 노출해 생존을 비교한 설계, 아래는 LPS 에 반응하지 않는 생쥐의 형질을 교배로 추적해 유전자 구간을 좁힌 흐름이다. 생존 곡선은 모식이며 실제 측정값이 아니다.</desc>
+  <style>.immun-2-prr-discovery-experiments-t{font-size:15px;fill:var(--fig-ink)} .immun-2-prr-discovery-experiments-s{font-size:14px;fill:var(--fig-muted)} .immun-2-prr-discovery-experiments-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .immun-2-prr-discovery-experiments-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .immun-2-prr-discovery-experiments-m{font-size:14px;fill:var(--fig-ink)}</style>
+  <text x="16" y="24" text-anchor="start" class="immun-2-prr-discovery-experiments-h">실험 Ⅰ. 초파리 — 무리마다 어느 미생물에 약한가</text>
+  <text x="209" y="88" text-anchor="middle" class="immun-2-prr-discovery-experiments-b">진균에 노출</text>
+  <line x1="78" y1="100" x2="78" y2="276" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="130.4" y1="100" x2="130.4" y2="276" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="182.8" y1="100" x2="182.8" y2="276" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="235.2" y1="100" x2="235.2" y2="276" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="287.6" y1="100" x2="287.6" y2="276" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="340" y1="100" x2="340" y2="276" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="78" y1="276" x2="340" y2="276" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="78" y1="192.2" x2="340" y2="192.2" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="78" y1="108.4" x2="340" y2="108.4" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <rect x="78" y="100" width="262" height="176" rx="0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="78" y1="276" x2="78" y2="281" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="78" y="296" text-anchor="middle" class="immun-2-prr-discovery-experiments-s">0</text>
+  <line x1="130.4" y1="276" x2="130.4" y2="281" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="130.4" y="296" text-anchor="middle" class="immun-2-prr-discovery-experiments-s">1</text>
+  <line x1="182.8" y1="276" x2="182.8" y2="281" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="182.8" y="296" text-anchor="middle" class="immun-2-prr-discovery-experiments-s">2</text>
+  <line x1="235.2" y1="276" x2="235.2" y2="281" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="235.2" y="296" text-anchor="middle" class="immun-2-prr-discovery-experiments-s">3</text>
+  <line x1="287.6" y1="276" x2="287.6" y2="281" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="287.6" y="296" text-anchor="middle" class="immun-2-prr-discovery-experiments-s">4</text>
+  <line x1="340" y1="276" x2="340" y2="281" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="340" y="296" text-anchor="middle" class="immun-2-prr-discovery-experiments-s">5</text>
+  <line x1="73" y1="276" x2="78" y2="276" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="70" y="281" text-anchor="end" class="immun-2-prr-discovery-experiments-s">0</text>
+  <line x1="73" y1="192.2" x2="78" y2="192.2" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="70" y="197.2" text-anchor="end" class="immun-2-prr-discovery-experiments-s">50</text>
+  <line x1="73" y1="108.4" x2="78" y2="108.4" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="70" y="113.4" text-anchor="end" class="immun-2-prr-discovery-experiments-s">100</text>
+  <text x="209" y="316" text-anchor="middle" class="immun-2-prr-discovery-experiments-t">노출 뒤 시간(일)</text>
+  <text x="34" y="188" text-anchor="middle" class="immun-2-prr-discovery-experiments-t" transform="rotate(-90 34 188)">생존(%)</text>
+  <polyline points="78,108.4 80.6,108.4 83.2,108.5 85.9,108.5 88.5,108.5 91.1,108.6 93.7,108.6 96.3,108.7 99,108.7 101.6,108.8 104.2,108.8 106.8,108.9 109.4,109 112.1,109 114.7,109.1 117.3,109.2 119.9,109.3 122.5,109.4 125.2,109.5 127.8,109.5 130.4,109.7 133,109.8 135.6,109.9 138.3,110 140.9,110.1 143.5,110.3 146.1,110.4 148.7,110.5 151.4,110.7 154,110.9 156.6,111 159.2,111.2 161.8,111.4 164.5,111.6 167.1,111.8 169.7,112 172.3,112.2 174.9,112.4 177.6,112.7 180.2,112.9 182.8,113.2 185.4,113.4 188,113.7 190.7,114 193.3,114.3 195.9,114.6 198.5,114.9 201.1,115.2 203.8,115.5 206.4,115.9 209,116.2 211.6,116.5 214.2,116.9 216.9,117.3 219.5,117.6 222.1,118 224.7,118.3 227.3,118.7 230,119.1 232.6,119.5 235.2,119.8 237.8,120.2 240.4,120.6 243.1,121 245.7,121.3 248.3,121.7 250.9,122.1 253.5,122.4 256.2,122.8 258.8,123.1 261.4,123.5 264,123.8 266.6,124.1 269.3,124.5 271.9,124.8 274.5,125.1 277.1,125.4 279.7,125.7 282.4,126 285,126.2 287.6,126.5 290.2,126.8 292.8,127 295.5,127.2 298.1,127.5 300.7,127.7 303.3,127.9 305.9,128.1 308.6,128.3 311.2,128.5 313.8,128.7 316.4,128.8 319,129 321.7,129.1 324.3,129.3 326.9,129.4 329.5,129.6 332.1,129.7 334.8,129.8 337.4,129.9 340,130" style="fill:none;stroke:var(--fig-ink);stroke-width:2.6"/>
+  <polyline points="78,108.4 80.6,108.4 83.2,108.5 85.9,108.6 88.5,108.7 91.1,108.8 93.7,108.9 96.3,109.1 99,109.2 101.6,109.4 104.2,109.6 106.8,109.8 109.4,110 112.1,110.3 114.7,110.6 117.3,111 119.9,111.4 122.5,111.8 125.2,112.3 127.8,112.8 130.4,113.4 133,114.1 135.6,114.8 138.3,115.7 140.9,116.6 143.5,117.7 146.1,118.8 148.7,120.1 151.4,121.5 154,123.1 156.6,124.8 159.2,126.7 161.8,128.8 164.5,131 167.1,133.5 169.7,136.2 172.3,139.1 174.9,142.2 177.6,145.5 180.2,149 182.8,152.8 185.4,156.8 188,160.9 190.7,165.2 193.3,169.7 195.9,174.3 198.5,179 201.1,183.8 203.8,188.6 206.4,193.4 209,198.1 211.6,202.8 214.2,207.4 216.9,211.9 219.5,216.2 222.1,220.4 224.7,224.3 227.3,228.1 230,231.7 232.6,235 235.2,238.1 237.8,241 240.4,243.6 243.1,246.1 245.7,248.4 248.3,250.5 250.9,252.3 253.5,254.1 256.2,255.6 258.8,257 261.4,258.3 264,259.5 266.6,260.5 269.3,261.5 271.9,262.3 274.5,263.1 277.1,263.7 279.7,264.3 282.4,264.9 285,265.4 287.6,265.8 290.2,266.2 292.8,266.5 295.5,266.8 298.1,267.1 300.7,267.3 303.3,267.6 305.9,267.8 308.6,267.9 311.2,268.1 313.8,268.2 316.4,268.3 319,268.4 321.7,268.5 324.3,268.6 326.9,268.7 329.5,268.8 332.1,268.8 334.8,268.9 337.4,268.9 340,269" style="fill:none;stroke:var(--fig-amber);stroke-width:2.6"/>
+  <polyline points="78,108.4 80.6,108.4 83.2,108.5 85.9,108.6 88.5,108.7 91.1,108.7 93.7,108.8 96.3,108.9 99,109 101.6,109.1 104.2,109.2 106.8,109.3 109.4,109.5 112.1,109.6 114.7,109.7 117.3,109.9 119.9,110 122.5,110.2 125.2,110.4 127.8,110.5 130.4,110.7 133,110.9 135.6,111.2 138.3,111.4 140.9,111.6 143.5,111.9 146.1,112.1 148.7,112.4 151.4,112.7 154,113 156.6,113.3 159.2,113.6 161.8,114 164.5,114.3 167.1,114.7 169.7,115.1 172.3,115.5 174.9,115.9 177.6,116.4 180.2,116.8 182.8,117.3 185.4,117.8 188,118.3 190.7,118.8 193.3,119.4 195.9,119.9 198.5,120.5 201.1,121.1 203.8,121.7 206.4,122.3 209,122.9 211.6,123.5 214.2,124.2 216.9,124.9 219.5,125.5 222.1,126.2 224.7,126.9 227.3,127.6 230,128.3 232.6,129 235.2,129.7 237.8,130.4 240.4,131.1 243.1,131.7 245.7,132.4 248.3,133.1 250.9,133.8 253.5,134.5 256.2,135.1 258.8,135.8 261.4,136.4 264,137 266.6,137.7 269.3,138.3 271.9,138.8 274.5,139.4 277.1,140 279.7,140.5 282.4,141 285,141.5 287.6,142 290.2,142.5 292.8,143 295.5,143.4 298.1,143.8 300.7,144.2 303.3,144.6 305.9,145 308.6,145.4 311.2,145.7 313.8,146 316.4,146.3 319,146.6 321.7,146.9 324.3,147.2 326.9,147.5 329.5,147.7 332.1,147.9 334.8,148.2 337.4,148.4 340,148.6" style="fill:none;stroke:var(--fig-violet);stroke-width:2.6;stroke-dasharray:7 4"/>
+  <text x="559" y="88" text-anchor="middle" class="immun-2-prr-discovery-experiments-b">그람 음성균에 노출</text>
+  <line x1="428" y1="100" x2="428" y2="276" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="480.4" y1="100" x2="480.4" y2="276" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="532.8" y1="100" x2="532.8" y2="276" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="585.2" y1="100" x2="585.2" y2="276" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="637.6" y1="100" x2="637.6" y2="276" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="690" y1="100" x2="690" y2="276" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="428" y1="276" x2="690" y2="276" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="428" y1="192.2" x2="690" y2="192.2" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="428" y1="108.4" x2="690" y2="108.4" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <rect x="428" y="100" width="262" height="176" rx="0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="428" y1="276" x2="428" y2="281" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="428" y="296" text-anchor="middle" class="immun-2-prr-discovery-experiments-s">0</text>
+  <line x1="480.4" y1="276" x2="480.4" y2="281" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="480.4" y="296" text-anchor="middle" class="immun-2-prr-discovery-experiments-s">1</text>
+  <line x1="532.8" y1="276" x2="532.8" y2="281" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="532.8" y="296" text-anchor="middle" class="immun-2-prr-discovery-experiments-s">2</text>
+  <line x1="585.2" y1="276" x2="585.2" y2="281" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="585.2" y="296" text-anchor="middle" class="immun-2-prr-discovery-experiments-s">3</text>
+  <line x1="637.6" y1="276" x2="637.6" y2="281" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="637.6" y="296" text-anchor="middle" class="immun-2-prr-discovery-experiments-s">4</text>
+  <line x1="690" y1="276" x2="690" y2="281" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="690" y="296" text-anchor="middle" class="immun-2-prr-discovery-experiments-s">5</text>
+  <line x1="423" y1="276" x2="428" y2="276" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="420" y="281" text-anchor="end" class="immun-2-prr-discovery-experiments-s">0</text>
+  <line x1="423" y1="192.2" x2="428" y2="192.2" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="420" y="197.2" text-anchor="end" class="immun-2-prr-discovery-experiments-s">50</text>
+  <line x1="423" y1="108.4" x2="428" y2="108.4" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="420" y="113.4" text-anchor="end" class="immun-2-prr-discovery-experiments-s">100</text>
+  <text x="559" y="316" text-anchor="middle" class="immun-2-prr-discovery-experiments-t">노출 뒤 시간(일)</text>
+  <text x="384" y="188" text-anchor="middle" class="immun-2-prr-discovery-experiments-t" transform="rotate(-90 384 188)">생존(%)</text>
+  <polyline points="428,108.4 430.6,108.4 433.2,108.5 435.9,108.5 438.5,108.5 441.1,108.6 443.7,108.6 446.3,108.7 449,108.7 451.6,108.8 454.2,108.8 456.8,108.9 459.4,109 462.1,109 464.7,109.1 467.3,109.2 469.9,109.3 472.5,109.4 475.2,109.5 477.8,109.5 480.4,109.7 483,109.8 485.6,109.9 488.3,110 490.9,110.1 493.5,110.3 496.1,110.4 498.7,110.5 501.4,110.7 504,110.9 506.6,111 509.2,111.2 511.8,111.4 514.5,111.6 517.1,111.8 519.7,112 522.3,112.2 524.9,112.4 527.6,112.7 530.2,112.9 532.8,113.2 535.4,113.4 538,113.7 540.7,114 543.3,114.3 545.9,114.6 548.5,114.9 551.1,115.2 553.8,115.5 556.4,115.9 559,116.2 561.6,116.5 564.2,116.9 566.9,117.3 569.5,117.6 572.1,118 574.7,118.3 577.3,118.7 580,119.1 582.6,119.5 585.2,119.8 587.8,120.2 590.4,120.6 593.1,121 595.7,121.3 598.3,121.7 600.9,122.1 603.5,122.4 606.2,122.8 608.8,123.1 611.4,123.5 614,123.8 616.6,124.1 619.3,124.5 621.9,124.8 624.5,125.1 627.1,125.4 629.7,125.7 632.4,126 635,126.2 637.6,126.5 640.2,126.8 642.8,127 645.5,127.2 648.1,127.5 650.7,127.7 653.3,127.9 655.9,128.1 658.6,128.3 661.2,128.5 663.8,128.7 666.4,128.8 669,129 671.7,129.1 674.3,129.3 676.9,129.4 679.5,129.6 682.1,129.7 684.8,129.8 687.4,129.9 690,130" style="fill:none;stroke:var(--fig-ink);stroke-width:2.6"/>
+  <polyline points="428,108.4 430.6,108.4 433.2,108.5 435.9,108.6 438.5,108.7 441.1,108.7 443.7,108.8 446.3,108.9 449,109 451.6,109.1 454.2,109.2 456.8,109.3 459.4,109.5 462.1,109.6 464.7,109.7 467.3,109.9 469.9,110 472.5,110.2 475.2,110.4 477.8,110.5 480.4,110.7 483,110.9 485.6,111.2 488.3,111.4 490.9,111.6 493.5,111.9 496.1,112.1 498.7,112.4 501.4,112.7 504,113 506.6,113.3 509.2,113.6 511.8,114 514.5,114.3 517.1,114.7 519.7,115.1 522.3,115.5 524.9,115.9 527.6,116.4 530.2,116.8 532.8,117.3 535.4,117.8 538,118.3 540.7,118.8 543.3,119.4 545.9,119.9 548.5,120.5 551.1,121.1 553.8,121.7 556.4,122.3 559,122.9 561.6,123.5 564.2,124.2 566.9,124.9 569.5,125.5 572.1,126.2 574.7,126.9 577.3,127.6 580,128.3 582.6,129 585.2,129.7 587.8,130.4 590.4,131.1 593.1,131.7 595.7,132.4 598.3,133.1 600.9,133.8 603.5,134.5 606.2,135.1 608.8,135.8 611.4,136.4 614,137 616.6,137.7 619.3,138.3 621.9,138.8 624.5,139.4 627.1,140 629.7,140.5 632.4,141 635,141.5 637.6,142 640.2,142.5 642.8,143 645.5,143.4 648.1,143.8 650.7,144.2 653.3,144.6 655.9,145 658.6,145.4 661.2,145.7 663.8,146 666.4,146.3 669,146.6 671.7,146.9 674.3,147.2 676.9,147.5 679.5,147.7 682.1,147.9 684.8,148.2 687.4,148.4 690,148.6" style="fill:none;stroke:var(--fig-amber);stroke-width:2.6"/>
+  <polyline points="428,108.4 430.6,108.6 433.2,108.9 435.9,109.3 438.5,109.6 441.1,110.1 443.7,110.5 446.3,111.1 449,111.7 451.6,112.4 454.2,113.2 456.8,114.1 459.4,115.1 462.1,116.2 464.7,117.5 467.3,118.9 469.9,120.5 472.5,122.2 475.2,124.2 477.8,126.4 480.4,128.8 483,131.5 485.6,134.4 488.3,137.5 490.9,141 493.5,144.7 496.1,148.7 498.7,152.9 501.4,157.4 504,162.1 506.6,167 509.2,172.1 511.8,177.3 514.5,182.6 517.1,187.9 519.7,193.3 522.3,198.6 524.9,203.8 527.6,208.9 530.2,213.8 532.8,218.5 535.4,223 538,227.2 540.7,231.2 543.3,234.9 545.9,238.3 548.5,241.5 551.1,244.4 553.8,247 556.4,249.4 559,251.6 561.6,253.6 564.2,255.4 566.9,256.9 569.5,258.4 572.1,259.6 574.7,260.8 577.3,261.8 580,262.7 582.6,263.4 585.2,264.1 587.8,264.8 590.4,265.3 593.1,265.8 595.7,266.2 598.3,266.6 600.9,266.9 603.5,267.2 606.2,267.5 608.8,267.7 611.4,267.9 614,268.1 616.6,268.2 619.3,268.3 621.9,268.5 624.5,268.6 627.1,268.6 629.7,268.7 632.4,268.8 635,268.9 637.6,268.9 640.2,269 642.8,269 645.5,269 648.1,269.1 650.7,269.1 653.3,269.1 655.9,269.1 658.6,269.2 661.2,269.2 663.8,269.2 666.4,269.2 669,269.2 671.7,269.2 674.3,269.2 676.9,269.2 679.5,269.2 682.1,269.3 684.8,269.3 687.4,269.3 690,269.3" style="fill:none;stroke:var(--fig-violet);stroke-width:2.6;stroke-dasharray:7 4"/>
+  <line x1="120" y1="57" x2="154" y2="57" style="fill:none;stroke:var(--fig-ink);stroke-width:2.8"/>
+  <text x="162" y="62" text-anchor="start" class="immun-2-prr-discovery-experiments-t">야생형</text>
+  <line x1="295" y1="57" x2="329" y2="57" style="fill:none;stroke:var(--fig-amber);stroke-width:2.8"/>
+  <text x="337" y="62" text-anchor="start" class="immun-2-prr-discovery-experiments-t"><tspan style="font-style:italic">Toll</tspan> 돌연변이</text>
+  <line x1="470" y1="57" x2="504" y2="57" style="fill:none;stroke:var(--fig-violet);stroke-width:2.8;stroke-dasharray:7 4"/>
+  <text x="512" y="62" text-anchor="start" class="immun-2-prr-discovery-experiments-t">Imd 경로 돌연변이</text>
+  <text x="360" y="344" text-anchor="middle" class="immun-2-prr-discovery-experiments-m">해석: 톨 경로는 진균 쪽, Imd 경로는 그람 음성균 쪽 신호를 맡는다</text>
+  <line x1="16" y1="362" x2="704" y2="362" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+  <text x="16" y="390" text-anchor="start" class="immun-2-prr-discovery-experiments-h">실험 Ⅱ. 생쥐 — LPS 에 반응하지 않는 형질의 유전자 찾기</text>
+  <rect x="20" y="410" width="170" height="52" rx="8" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.5"/>
+  <text x="105" y="433" text-anchor="middle" class="immun-2-prr-discovery-experiments-b">보통 계통</text>
+  <text x="105" y="452" text-anchor="middle" class="immun-2-prr-discovery-experiments-s">LPS 에 반응</text>
+  <rect x="20" y="488" width="170" height="52" rx="8" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.5"/>
+  <text x="105" y="511" text-anchor="middle" class="immun-2-prr-discovery-experiments-b">C3H/HeJ 계통</text>
+  <text x="105" y="530" text-anchor="middle" class="immun-2-prr-discovery-experiments-s">LPS 에 비반응</text>
+  <text x="105" y="481" text-anchor="middle" class="immun-2-prr-discovery-experiments-h">×</text>
+  <polyline points="192,436 210,436 210,475 227,475" style="fill:none;stroke:var(--fig-ink);stroke-width:1.8"/>
+  <line x1="225.2" y1="475" x2="227" y2="475" style="fill:none;stroke:var(--fig-ink);stroke-width:1.8"/>
+  <polygon points="236,475 227,470.5 227,479.5" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <line x1="192" y1="514" x2="210" y2="514" style="fill:none;stroke:var(--fig-ink);stroke-width:1.8"/>
+  <line x1="210" y1="514" x2="210" y2="475" style="fill:none;stroke:var(--fig-ink);stroke-width:1.8"/>
+  <rect x="238" y="432" width="150" height="86" rx="8" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.5"/>
+  <text x="313" y="454" text-anchor="middle" class="immun-2-prr-discovery-experiments-b">자손(F₂)</text>
+  <circle cx="257" cy="474" r="6.5" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.5"/>
+  <circle cx="273" cy="474" r="6.5" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.5"/>
+  <circle cx="289" cy="474" r="6.5" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1.5"/>
+  <circle cx="305" cy="474" r="6.5" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.5"/>
+  <circle cx="321" cy="474" r="6.5" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.5"/>
+  <circle cx="337" cy="474" r="6.5" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.5"/>
+  <circle cx="353" cy="474" r="6.5" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1.5"/>
+  <circle cx="369" cy="474" r="6.5" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.5"/>
+  <text x="313" y="505" text-anchor="middle" class="immun-2-prr-discovery-experiments-s">반응 / 비반응 판정</text>
+  <line x1="390" y1="475" x2="416" y2="475" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+  <polygon points="424,475 416,471 416,479" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="565" y="412" text-anchor="middle" class="immun-2-prr-discovery-experiments-b">4번 염색체에서 구간 좁히기</text>
+  <rect x="430" y="432" width="270" height="16" rx="7" style="fill:color-mix(in srgb, var(--fig-muted) 18%, var(--fig-panel));stroke:var(--fig-muted);stroke-width:1.1"/>
+  <rect x="586.6" y="432" width="75.6" height="16" rx="0" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1.1"/>
+  <line x1="586.6" y1="449" x2="430" y2="491" style="fill:none;stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:3 3"/>
+  <line x1="662.2" y1="449" x2="700" y2="491" style="fill:none;stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:3 3"/>
+  <text x="565" y="468" text-anchor="middle" class="immun-2-prr-discovery-experiments-s">표지와 함께 유전되는 구간</text>
+  <rect x="430" y="492" width="270" height="16" rx="2" style="fill:color-mix(in srgb, var(--fig-muted) 18%, var(--fig-panel));stroke:var(--fig-muted);stroke-width:1.1"/>
+  <rect x="538" y="492" width="59.4" height="16" rx="0" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1.1"/>
+  <line x1="538" y1="509" x2="430" y2="551" style="fill:none;stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:3 3"/>
+  <line x1="597.4" y1="509" x2="700" y2="551" style="fill:none;stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:3 3"/>
+  <text x="565" y="528" text-anchor="middle" class="immun-2-prr-discovery-experiments-s">재조합 자손으로 더 좁힌 구간</text>
+  <rect x="430" y="552" width="270" height="16" rx="2" style="fill:color-mix(in srgb, var(--fig-muted) 18%, var(--fig-panel));stroke:var(--fig-muted);stroke-width:1.1"/>
+  <rect x="511" y="552" width="108" height="16" rx="0" style="fill:var(--fig-teal);stroke:var(--fig-teal);stroke-width:1.1"/>
+  <text x="565" y="588" text-anchor="middle" class="immun-2-prr-discovery-experiments-b">유전자 <tspan style="font-style:italic">Tlr4</tspan></text>
+  <rect x="20" y="610" width="680" height="104" rx="8" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="36" y="634" text-anchor="start" class="immun-2-prr-discovery-experiments-b">구간의 유전자 서열 비교</text>
+  <text x="118" y="676" text-anchor="middle" class="immun-2-prr-discovery-experiments-s">반응 계통</text>
+  <rect x="38" y="682" width="92" height="14" rx="0" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.2"/>
+  <rect x="130" y="682" width="14" height="14" rx="0" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.2"/>
+  <rect x="144" y="682" width="54" height="14" rx="0" style="fill:var(--fig-teal);stroke:var(--fig-teal);stroke-width:1.2"/>
+  <text x="348" y="676" text-anchor="middle" class="immun-2-prr-discovery-experiments-s">C3H/HeJ: TIR 영역 한 아미노산 치환</text>
+  <rect x="268" y="682" width="92" height="14" rx="0" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.2"/>
+  <rect x="360" y="682" width="14" height="14" rx="0" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.2"/>
+  <rect x="374" y="682" width="54" height="14" rx="0" style="fill:var(--fig-teal);stroke:var(--fig-teal);stroke-width:1.2"/>
+  <line x1="396" y1="683" x2="408" y2="695" style="fill:none;stroke:var(--fig-red);stroke-width:2.4"/>
+  <line x1="396" y1="695" x2="408" y2="683" style="fill:none;stroke:var(--fig-red);stroke-width:2.4"/>
+  <text x="592" y="676" text-anchor="middle" class="immun-2-prr-discovery-experiments-s">다른 비반응 계통: 구간 없음</text>
+  <line x1="512" y1="689" x2="672" y2="689" style="fill:none;stroke:var(--fig-red);stroke-width:1.6;stroke-dasharray:5 4"/>
+  <text x="684" y="634" text-anchor="end" class="immun-2-prr-discovery-experiments-s">막대: 바깥쪽 영역 · 막 통과 · TIR(짙은 칸)</text>
+</svg>
