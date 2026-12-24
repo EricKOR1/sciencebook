@@ -7,7 +7,7 @@ Sims.register('mj-leukocyte-rolling-bench', {
   init: function (api) {
     var ID = 'mj-leukocyte-rolling-bench';
     var KT = 4.28, A = 4, ETA = 1.0e-3, TMAX = 30, MAXB = 8;
-    var st = { tau: 0.15, dens: 0.5, type: 'slip', k0: 1.5, xb: 0.05, chemo: false };
+    var st = { tau: 0.15, dens: 0.5, type: 'slip', k0: Math.pow(10, 0.18), xb: 0.05, chemo: false };   // k0 초기값은 로그 슬라이더 눈금(0.18)에 맞춘 1.51 s⁻¹
     var S, running = false, hist = [], trace = [];
     var seed = 20261224;
     function rnd() { seed |= 0; seed = seed + 0x6D2B79F5 | 0; var t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }
