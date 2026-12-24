@@ -163,13 +163,15 @@ Sims.register('mj-repertoire-sampling', {
     }
 
     function frame(TK, r, xt, yt, xlab, ylab, X, Y, xf, yf) {
-      var x0 = r[0] + 44, y0 = r[1] + 26, pw = r[2] - 60, ph = r[3] - 60;
+      var x0 = r[0] + 44, y0 = r[1] + 26, pw = r[2] - 60, ph = r[3] - 72;
       ctx.strokeStyle = TK.figLine; ctx.lineWidth = 1; ctx.strokeRect(x0, y0, pw, ph);
       ctx.fillStyle = TK.figMuted; ctx.textAlign = 'center';
-      xt.forEach(function (t) {
+      xt.forEach(function (t, i) {
         ctx.beginPath(); ctx.moveTo(X(t), y0 + ph); ctx.lineTo(X(t), y0 + ph + 4); ctx.stroke();
-        ctx.fillText(xf(t), X(t), y0 + ph + 16);
+        ctx.textAlign = i === 0 ? 'left' : (i === xt.length - 1 ? 'right' : 'center');
+        ctx.fillText(xf(t), X(t) + (i === 0 ? -4 : (i === xt.length - 1 ? 4 : 0)), y0 + ph + 18);
       });
+      ctx.textAlign = 'center';
       ctx.textAlign = 'right';
       yt.forEach(function (t) {
         ctx.beginPath(); ctx.moveTo(x0 - 4, Y(t)); ctx.lineTo(x0, Y(t)); ctx.stroke();
@@ -251,6 +253,7 @@ Sims.register('mj-repertoire-sampling', {
         ctx.fillStyle = TK.figMuted; ctx.textAlign = 'center';
         ctx.fillText('\u2018표본 두 개 뽑기\u2019 를 누르면', x0 + pw / 2, y0 + ph / 2 - 8);
         ctx.fillText('참값과 추정값을 견준다', x0 + pw / 2, y0 + ph / 2 + 10);
+        ctx.fillText('막대는 로그 눈금', x0 + pw / 2, r[1] + r[3] - 6);
         return;
       }
       var d = D();
@@ -269,10 +272,9 @@ Sims.register('mj-repertoire-sampling', {
         ctx.fillStyle = TK.figMuted;
         ctx.fillText(v[1], bx + bw / 2, y0 + ph - 5);
       });
-      ctx.fillStyle = TK.figInk; ctx.textAlign = 'left';
-      ctx.fillText('겹침 m = ' + drawn.m + ' \u21d2 n\u2081n\u2082/m', x0 + 6, y0 + 16);
-      ctx.fillStyle = TK.figMuted; ctx.textAlign = 'center';
-      ctx.fillText('막대 길이는 로그 눈금', x0 + pw / 2, r[1] + r[3] - 6);
+      ctx.fillStyle = TK.figInk; ctx.textAlign = 'center';
+      ctx.fillText('겹침 m = ' + drawn.m + ' \u21d2 추정 = n\u2081n\u2082/m (막대는 로그 눈금)',
+        x0 + pw / 2, r[1] + r[3] - 6);
     }
 
     function panelRec(TK, r) {

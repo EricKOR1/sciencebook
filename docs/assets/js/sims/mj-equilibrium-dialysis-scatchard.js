@@ -193,7 +193,7 @@ Sims.register('mj-equilibrium-dialysis-scatchard', {
       };
     }
     api.button('예제 4 조건', preset({ Ab: 1, L0: 9.6, lk: [6, 5.3, 4.3], g: 1 }), { parent: g2 });
-    api.button('예제 5 조건', preset({ Ab: 1, L0: 60, lk: [7, 5, 4.3], g: 2, dec: 4 }), { parent: g2 });
+    api.button('예제 5 조건', preset({ Ab: 1, L0: 61.75, lk: [7, 5, 4.3], g: 2, dec: 4 }), { parent: g2 });
     api.button('처음으로', preset({}), { parent: g2 });
     function marks() {
       [1, 2, 10].forEach(function (n, i) { nb[i].setAttribute('aria-pressed', String(st.n === n)); });

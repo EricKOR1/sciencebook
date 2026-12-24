@@ -1,54 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" role="img" aria-labelledby="t-immun-6-three-signals d-immun-6-three-signals">
-  <title id="t-immun-6-three-signals">그림 면역학 6-3 활성화의 세 가지 신호와 신호가 모자랄 때의 결과</title>
-  <desc id="d-immun-6-three-signals">신호 1(TCR-펩타이드-MHC Ⅱ급), 신호 2(CD28-B7), 신호 3(사이토카인)을 받는 T 세포와, 신호 조합에 따른 세 가지 결과. 크기 비는 실제와 다른 모식도.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 450" role="img" aria-labelledby="t-immun-6-three-signals d-immun-6-three-signals">
+  <title id="t-immun-6-three-signals">그림 면역학 6-3 활성화의 세 가지 신호와 신호 조합에 따른 결과</title>
+  <desc id="d-immun-6-three-signals">신호 1(TCR-펩타이드-MHC Ⅱ급), 신호 2(CD28-B7), 신호 3(사이토카인)을 주고받는 가지 세포와 T 세포의 접촉면, 그리고 신호 조합에 따른 세 가지 결과. 크기 비는 실제와 다르다.</desc>
   <style>.immun-6-three-signals-t{font-size:15px;fill:var(--fig-ink)} .immun-6-three-signals-s{font-size:14px;fill:var(--fig-muted)} .immun-6-three-signals-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .immun-6-three-signals-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .immun-6-three-signals-m{font-size:14px;fill:var(--fig-ink)}</style>
-  <rect x="16" y="18" width="250" height="52" rx="10" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.6"/>
-  <text x="141" y="40" text-anchor="middle" class="immun-6-three-signals-b">가지 세포의 성숙</text>
-  <text x="141" y="58" text-anchor="middle" class="immun-6-three-signals-s">PRR 신호 → B7 증가 (면역학 2·4)</text>
-  <path d="M241.1 248.5 C240.0 254.2 198.9 247.5 193.4 256.5 C187.8 265.6 212.5 299.1 207.9 302.7 C203.4 306.4 176.2 274.8 166.2 278.2 C156.1 281.6 153.4 323.1 147.6 323.0 C141.8 322.8 141.3 281.2 131.4 277.3 C121.5 273.4 92.8 303.5 88.4 299.7 C84.1 295.9 110.4 263.6 105.3 254.3 C100.3 245.0 58.9 249.5 58.0 243.8 C57.2 238.1 98.1 230.3 100.2 219.9 C102.3 209.5 67.6 186.4 70.7 181.5 C73.7 176.5 110.0 196.8 118.3 190.2 C126.6 183.6 114.9 143.7 120.4 141.8 C125.9 140.0 140.7 178.9 151.3 179.2 C161.9 179.4 178.6 141.3 184.0 143.4 C189.4 145.6 175.7 184.9 183.7 191.9 C191.6 198.9 228.9 180.5 231.7 185.6 C234.5 190.7 198.7 212.0 200.3 222.4 C201.9 232.9 242.3 242.8 241.1 248.5 Z" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:2"/>
-  <text x="150" y="336" text-anchor="middle" class="immun-6-three-signals-b">가지 세포</text>
-  <circle cx="330" cy="230" r="60" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:2"/>
-  <circle cx="330" cy="230" r="37.2" style="fill:color-mix(in srgb, var(--fig-green) 35%, var(--fig-panel));stroke:none;stroke-width:0"/>
-  <text x="330" y="336" text-anchor="middle" class="immun-6-three-signals-b">미접촉 CD4 T 세포</text>
-  <polygon points="193,176 193,162.8 205.7,162.8 205.7,171.2 218.3,171.2 218.3,162.8 231,162.8 231,176" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1.4"/>
-  <rect x="199.5" y="161.1" width="25.1" height="5" rx="2.5" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:0.8"/>
-  <line x1="272" y1="170" x2="272" y2="180.8" style="fill:none;stroke:var(--fig-green);stroke-width:4"/>
-  <line x1="272" y1="180.8" x2="263" y2="194" style="fill:none;stroke:var(--fig-green);stroke-width:4"/>
-  <line x1="272" y1="180.8" x2="281" y2="194" style="fill:none;stroke:var(--fig-green);stroke-width:4"/>
-  <line x1="226" y1="158" x2="262" y2="158" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
-  <text x="243" y="132" text-anchor="middle" class="immun-6-three-signals-b">신호 1</text>
-  <text x="243" y="148" text-anchor="middle" class="immun-6-three-signals-s">TCR–펩타이드–MHC Ⅱ급</text>
-  <circle cx="214" cy="230" r="10" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.8"/>
-  <circle cx="268" cy="230" r="10" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.8"/>
-  <line x1="224" y1="230" x2="258" y2="230" style="fill:none;stroke:var(--fig-blue);stroke-width:2.6"/>
-  <text x="241" y="210" text-anchor="middle" class="immun-6-three-signals-b">신호 2  CD28–B7</text>
-  <path d="M141 70 Q 150 120 196 222" style="fill:none;stroke:var(--fig-amber);stroke-width:1.8"/>
-  <polygon points="200,224 190.2,221.7 196,214.8" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
-  <circle cx="216" cy="284" r="4.2" style="fill:var(--fig-violet);stroke:none;stroke-width:0"/>
-  <circle cx="230" cy="296" r="4.2" style="fill:var(--fig-violet);stroke:none;stroke-width:0"/>
-  <circle cx="242" cy="276" r="4.2" style="fill:var(--fig-violet);stroke:none;stroke-width:0"/>
-  <circle cx="256" cy="290" r="4.2" style="fill:var(--fig-violet);stroke:none;stroke-width:0"/>
-  <path d="M266 284 l12 -7 l0 14 Z" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4"/>
-  <text x="243" y="318" text-anchor="middle" class="immun-6-three-signals-b">신호 3  사이토카인</text>
-  <text x="243" y="334" text-anchor="middle" class="immun-6-three-signals-s">(사이토카인 수용체)</text>
-  <rect x="440" y="120" width="264" height="62" rx="10" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.6"/>
-  <text x="572" y="146" text-anchor="middle" class="immun-6-three-signals-b">1 + 2 + 3</text>
-  <text x="572" y="168" text-anchor="middle" class="immun-6-three-signals-s">완전 활성화 — 증식·분화·생존</text>
-  <line x1="394" y1="230" x2="430.4" y2="158.1" style="fill:none;stroke:var(--fig-ink);stroke-width:1.7"/>
-  <polygon points="434,151 426.8,156.3 434,159.9" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
-  <rect x="440" y="212" width="264" height="62" rx="10" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.6"/>
-  <text x="572" y="238" text-anchor="middle" class="immun-6-three-signals-b">1 만</text>
-  <text x="572" y="260" text-anchor="middle" class="immun-6-three-signals-s">무반응 (anergy)</text>
-  <line x1="394" y1="230" x2="426.4" y2="240.5" style="fill:none;stroke:var(--fig-ink);stroke-width:1.7"/>
-  <polygon points="434,243 427.6,236.7 425.2,244.3" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
-  <rect x="440" y="304" width="264" height="62" rx="10" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.6"/>
-  <text x="572" y="330" text-anchor="middle" class="immun-6-three-signals-b">1 + 2, 3 없음</text>
-  <text x="572" y="352" text-anchor="middle" class="immun-6-three-signals-s">증식하되 효과기 기능 미흡</text>
-  <line x1="394" y1="230" x2="431.2" y2="327.5" style="fill:none;stroke:var(--fig-ink);stroke-width:1.7"/>
-  <polygon points="434,335 434.9,326.1 427.4,328.9" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
-  <text x="430" y="392" text-anchor="middle" class="immun-6-three-signals-s">활성은 화살표, 억제는 막대 끝 기호로 나타냈다.</text>
-  <line x1="300" y1="384" x2="330" y2="384" style="fill:none;stroke:var(--fig-red);stroke-width:2"/>
-  <line x1="330" y1="375" x2="330" y2="393" style="fill:none;stroke:var(--fig-red);stroke-width:2.6"/>
-  <line x1="240" y1="384" x2="268" y2="384" style="fill:none;stroke:var(--fig-ink);stroke-width:1.7"/>
-  <polygon points="276,384 268,380 268,388" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <rect x="14" y="12" width="252" height="48" rx="10" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.6"/>
+  <text x="140" y="32" text-anchor="middle" class="immun-6-three-signals-b">가지 세포의 성숙</text>
+  <text x="140" y="50" text-anchor="middle" class="immun-6-three-signals-s">PRR 신호 → B7 증가 (면역학 2·4)</text>
+  <rect x="30" y="68" width="660" height="16" rx="0" style="fill:color-mix(in srgb, var(--fig-amber) 12%, var(--fig-panel));stroke:none;stroke-width:0"/>
+  <rect x="30" y="84" width="660" height="11" rx="0" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.2"/>
+  <text x="676" y="80" text-anchor="end" class="immun-6-three-signals-s">가지 세포</text>
+  <rect x="30" y="196" width="660" height="11" rx="0" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.2"/>
+  <rect x="30" y="207" width="660" height="18" rx="0" style="fill:color-mix(in srgb, var(--fig-green) 8%, var(--fig-panel));stroke:none;stroke-width:0"/>
+  <text x="676" y="220" text-anchor="end" class="immun-6-three-signals-s">미접촉 CD4 T 세포</text>
+  <polygon points="118,95 118,109.3 132.7,109.3 132.7,100.2 147.3,100.2 147.3,109.3 162,109.3 162,95" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <rect x="125.5" y="106.1" width="29" height="5" rx="2.5" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:0.8"/>
+  <line x1="140" y1="196" x2="140" y2="182.5" style="fill:none;stroke:var(--fig-green);stroke-width:4.4"/>
+  <line x1="140" y1="182.5" x2="129" y2="166" style="fill:none;stroke:var(--fig-green);stroke-width:4.4"/>
+  <line x1="140" y1="182.5" x2="151" y2="166" style="fill:none;stroke:var(--fig-green);stroke-width:4.4"/>
+  <circle cx="360" cy="108" r="11" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.8"/>
+  <circle cx="360" cy="172" r="11" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.8"/>
+  <line x1="360" y1="119" x2="360" y2="161" style="fill:none;stroke:var(--fig-blue);stroke-width:2.8"/>
+  <line x1="360" y1="183" x2="360" y2="196" style="fill:none;stroke:var(--fig-blue);stroke-width:2.8"/>
+  <path d="M140 62 Q 200 76 346 102" style="fill:none;stroke:var(--fig-amber);stroke-width:1.8"/>
+  <polygon points="347,104 337.5,100.8 343.8,94.5" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
+  <circle cx="554" cy="113" r="4.4" style="fill:var(--fig-violet);stroke:none;stroke-width:0"/>
+  <circle cx="572" cy="129" r="4.4" style="fill:var(--fig-violet);stroke:none;stroke-width:0"/>
+  <circle cx="590" cy="109" r="4.4" style="fill:var(--fig-violet);stroke:none;stroke-width:0"/>
+  <circle cx="604" cy="133" r="4.4" style="fill:var(--fig-violet);stroke:none;stroke-width:0"/>
+  <circle cx="560" cy="147" r="4.4" style="fill:var(--fig-violet);stroke:none;stroke-width:0"/>
+  <path d="M580 190 l-13 -16 l26 0 Z" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.6"/>
+  <text x="140" y="248" text-anchor="middle" class="immun-6-three-signals-b">신호 1 — 항원</text>
+  <text x="140" y="266" text-anchor="middle" class="immun-6-three-signals-s">TCR–펩타이드–MHC Ⅱ급</text>
+  <text x="360" y="248" text-anchor="middle" class="immun-6-three-signals-b">신호 2 — 보조 자극</text>
+  <text x="360" y="266" text-anchor="middle" class="immun-6-three-signals-s">CD28–B7(CD80·CD86)</text>
+  <text x="580" y="248" text-anchor="middle" class="immun-6-three-signals-b">신호 3 — 분화 지시</text>
+  <text x="580" y="266" text-anchor="middle" class="immun-6-three-signals-s">사이토카인과 그 수용체</text>
+  <rect x="35" y="338" width="210" height="84" rx="10" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.6"/>
+  <text x="140" y="362" text-anchor="middle" class="immun-6-three-signals-b">1 + 2 + 3</text>
+  <text x="140" y="384" text-anchor="middle" class="immun-6-three-signals-t">완전 활성화</text>
+  <text x="140" y="404" text-anchor="middle" class="immun-6-three-signals-s">증식·분화·생존</text>
+  <line x1="140" y1="296" x2="140" y2="328" style="fill:none;stroke:var(--fig-ink);stroke-width:1.8"/>
+  <polygon points="140,336 144,328 136,328" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <rect x="255" y="338" width="210" height="84" rx="10" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.6"/>
+  <text x="360" y="362" text-anchor="middle" class="immun-6-three-signals-b">1 만</text>
+  <text x="360" y="384" text-anchor="middle" class="immun-6-three-signals-t">무반응 (anergy)</text>
+  <text x="360" y="404" text-anchor="middle" class="immun-6-three-signals-s">살아 있으나 IL-2 를 못 냄</text>
+  <line x1="360" y1="296" x2="360" y2="328" style="fill:none;stroke:var(--fig-ink);stroke-width:1.8"/>
+  <polygon points="360,336 364,328 356,328" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <rect x="475" y="338" width="210" height="84" rx="10" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.6"/>
+  <text x="580" y="362" text-anchor="middle" class="immun-6-three-signals-b">1 + 2, 3 없음</text>
+  <text x="580" y="384" text-anchor="middle" class="immun-6-three-signals-t">증식하되</text>
+  <text x="580" y="404" text-anchor="middle" class="immun-6-three-signals-s">효과기 기능 미흡</text>
+  <line x1="580" y1="296" x2="580" y2="328" style="fill:none;stroke:var(--fig-ink);stroke-width:1.8"/>
+  <polygon points="580,336 584,328 576,328" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
 </svg>

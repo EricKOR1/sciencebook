@@ -2,7 +2,7 @@
 Sims.register('mj-vdj-junction-bench', {
   title: 'V(D)J 접합 다양성 실험대 — 자르고, 깎고, 덧붙이고, 읽어 보기',
   caption: '절편 단추 두 개를 차례로 눌러 이어 보자. 12/23 규칙에 어긋난 짝은 거절된다. 이은 뒤에는 머리핀을 여는 자리, 깎기, N 첨가를 바꾸며 틀이 맞는지, 종결 코돈이 생기는지 본다. ‘1000개 세포 돌리기’를 TdT 를 켜고 한 번, 끄고 한 번 눌러 생산적 비율과 CDR3 길이를 견주자. ' +
-    '모형의 단순화: 절편은 자리마다 몇 개만 둔 가상 서열이고, 깎기는 P 뉴클레오타이드까지 붙은 끝에서부터 센다. 1000개 세포에서는 절편, 머리핀 자리(0~4), 깎기(0~6), N 의 수(0~10)를 모두 고른 확률로 뽑았다. 실제 분포는 고르지 않다. CDR3 길이는 C 코돈과 끝의 W/F 코돈 사이의 아미노산 수이고, 접합부 가짓수는 겹침을 무시한 상한이다.',
+    '모형의 단순화: 절편은 자리마다 몇 개만 둔 가상 서열이고, 깎기는 P 뉴클레오타이드까지 붙은 끝에서부터 센다. 1000개 세포에서는 절편, 머리핀 자리(0~4), 깎기(0~6), N 의 수(0~10)를 모두 고른 확률로 뽑았다. 실제 분포는 고르지 않다. CDR3 길이는 C 코돈과 끝의 W/F 코돈 사이의 아미노산 수이고, 접합부 가짓수는 겹침을 무시한 상한이다. 틀이 맞는 비율(약 1/3)과 생산적 비율은 다르다: 틀이 맞아도 종결 코돈이 생기면 버려지므로 그만큼 낮다. N 은 그림과 같은 호박색이되 D 절편과 달리 점선 테두리로 그렸다.',
   init: function (api) {
     var ID = 'mj-vdjb';
     var LOCI = {
@@ -94,7 +94,9 @@ Sims.register('mj-vdj-junction-bench', {
     }
     function draw() {
       var T = api.tokens(), w = cv.w, h = cv.h, nar = w < 560, l = L();
-      var C = { V: [T.figSoftBlue, T.figBlue], D: [T.figSoftAmber, T.figAmber], J: [T.figSoftGreen, T.figGreen], P: [T.figSoftViolet, T.figViolet], N: [T.figSoftRed, T.figRed] };
+      // N 은 그림(암호 접합부 단계)과 같은 호박색을 쓰되, D 절편과 헷갈리지 않도록 점선 테두리로 구별한다
+      var C = { V: [T.figSoftBlue, T.figBlue], D: [T.figSoftAmber, T.figAmber], J: [T.figSoftGreen, T.figGreen], P: [T.figSoftViolet, T.figViolet], N: [T.figSoftAmber, T.figAmber] };
+      var dash = function (k) { ctx.setLineDash(k === 'N' ? [2.5, 1.8] : []); };
       ctx.clearRect(0, 0, w, h); hits = [];
       // ① 자리 그림
       ctx.fillStyle = T.figInk; ctx.font = '600 13px ' + T.fontBody; ctx.textAlign = 'left';
@@ -121,15 +123,15 @@ Sims.register('mj-vdj-junction-bench', {
       ctx.fillStyle = T.figInk; ctx.font = '600 13px ' + T.fontBody; ctx.fillText('접합부 서열(위 가닥)과 번역', 8, y0);
       var lx = nar ? 8 : 210, ly = nar ? y0 + 20 : y0;
       [['V', 'V'], ['D', 'D'], ['J', 'J'], ['P', 'P 뉴클레오타이드'], ['N', 'N 뉴클레오타이드']].forEach(function (q) {
-        ctx.fillStyle = C[q[0]][0]; ctx.fillRect(lx, ly - 10, 12, 12); ctx.strokeStyle = C[q[0]][1]; ctx.lineWidth = 1.2; ctx.strokeRect(lx, ly - 10, 12, 12);
+        ctx.fillStyle = C[q[0]][0]; ctx.fillRect(lx, ly - 10, 12, 12); ctx.strokeStyle = C[q[0]][1]; ctx.lineWidth = q[0] === 'N' ? 1.6 : 1.2; dash(q[0]); ctx.strokeRect(lx, ly - 10, 12, 12); ctx.setLineDash([]);
         ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody; ctx.fillText(q[1], lx + 16, ly); lx += 26 + ctx.measureText(q[1]).width;
       });
       var ys = y0 + (nar ? 34 : 18), per = Math.floor((w - 16) / cw / 3) * 3, rowH = ch + 24, rows = nar ? 4 : 2;
-      if (!x) { ctx.fillStyle = T.figMuted; ctx.font = '13px ' + T.fontBody; ctx.fillText('아직 이어진 접합부가 없다. 위의 절편(또는 아래 단추)을 차례로 누르자.'.slice(0, nar ? 17 : 99), 8, ys + 24); }
+      if (!x) { ctx.fillStyle = T.figMuted; ctx.font = '13px ' + T.fontBody; ctx.fillText('아직 이어진 접합부가 없다. 위의 절편(또는 아래 단추)을 차례로 누르자.'.slice(0, nar ? 15 : 99), 8, ys + 24); }
       else {
         x.cells.forEach(function (c, i) {
           var r = Math.floor(i / per), xx = 8 + (i % per) * cw, yy = ys + r * rowH;
-          ctx.fillStyle = C[c[1]][0]; ctx.fillRect(xx + 0.5, yy, cw - 1, ch); ctx.strokeStyle = C[c[1]][1]; ctx.lineWidth = 0.9; ctx.strokeRect(xx + 0.5, yy, cw - 1, ch);
+          ctx.fillStyle = C[c[1]][0]; ctx.fillRect(xx + 0.5, yy, cw - 1, ch); ctx.strokeStyle = C[c[1]][1]; ctx.lineWidth = c[1] === 'N' ? 1.6 : 0.9; dash(c[1]); ctx.strokeRect(xx + 0.5, yy, cw - 1, ch); ctx.setLineDash([]);
           ctx.fillStyle = T.figInk; ctx.font = '600 ' + (nar ? 11 : 13) + 'px ' + T.fontBody; ctx.textAlign = 'center'; ctx.fillText(c[0], xx + cw / 2, yy + ch * 0.72);
         });
         for (var i = 0; i < x.prot.length; i++) {

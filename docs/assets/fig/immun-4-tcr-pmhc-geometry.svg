@@ -25,8 +25,8 @@
   <text x="258" y="276" text-anchor="middle" class="immun-4-tcr-pmhc-geometry-s" style="fill:var(--fig-green)">CDR2β</text>
   <text x="208" y="232" text-anchor="middle" class="immun-4-tcr-pmhc-geometry-s" style="fill:var(--fig-red)">CDR3α</text>
   <text x="252" y="172" text-anchor="middle" class="immun-4-tcr-pmhc-geometry-s" style="fill:var(--fig-red)">CDR3β</text>
-  <text x="230" y="312" text-anchor="middle" class="immun-4-tcr-pmhc-geometry-s">CDR1·CDR2 → 두 α 나선 / CDR3α·CDR3β → 홈 가운데의 펩타이드</text>
-  <text x="230" y="332" text-anchor="middle" class="immun-4-tcr-pmhc-geometry-s">(고리의 자리는 모식적으로 그렸다)</text>
+  <text x="230" y="310" text-anchor="middle" class="immun-4-tcr-pmhc-geometry-s">CDR1·CDR2 → 두 α 나선, CDR3α·CDR3β → 펩타이드</text>
+  <text x="230" y="330" text-anchor="middle" class="immun-4-tcr-pmhc-geometry-s">(고리의 자리는 모식적으로 그렸다)</text>
   <rect x="438" y="56" width="258" height="290" rx="8" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.2"/>
   <text x="567" y="78" text-anchor="middle" class="immun-4-tcr-pmhc-geometry-b">측면도 — 함께 잡는다</text>
   <rect x="452" y="300" width="232" height="12" rx="0" style="fill:var(--fig-soft-amber);stroke:var(--fig-muted);stroke-width:1.2"/>
@@ -45,7 +45,7 @@
   <line x1="604" y1="230" x2="588" y2="262" style="fill:none;stroke:var(--fig-teal);stroke-width:2.4"/>
   <rect x="40" y="360" width="380" height="124" rx="8" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.2"/>
   <text x="230" y="382" text-anchor="middle" class="immun-4-tcr-pmhc-geometry-b">CD4 와 MHC Ⅱ급(β2)도 같은 꼴</text>
-  <rect x="70" y="452" width="220" height="10" rx="0" style="fill:var(--fig-soft-violet);stroke:var(--fig-muted);stroke-width:1.2"/>
+  <rect x="70" y="452" width="192" height="10" rx="0" style="fill:var(--fig-soft-violet);stroke:var(--fig-muted);stroke-width:1.2"/>
   <polygon points="125,452 125,430 141.7,430 141.7,444 158.3,444 158.3,430 175,430 175,452" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1.4"/>
   <rect x="133" y="427.2" width="34" height="5" rx="2.5" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:0.8"/>
   <rect x="182" y="420" width="24" height="32" rx="6" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4"/>
@@ -53,9 +53,9 @@
   <polygon points="138,400 162,400 156,434 144,434" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.5"/>
   <polygon points="236,400 258,400 252,428 242,428" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.5"/>
   <line x1="247" y1="428" x2="202" y2="436" style="fill:none;stroke:var(--fig-green);stroke-width:2.2"/>
-  <text x="296" y="420" text-anchor="start" class="immun-4-tcr-pmhc-geometry-s">CD4 는 β2 를,</text>
-  <text x="296" y="442" text-anchor="start" class="immun-4-tcr-pmhc-geometry-s">CD8 은 α3 를 잡는다</text>
-  <text x="296" y="464" text-anchor="start" class="immun-4-tcr-pmhc-geometry-s">홈에서 먼 보존된 자리</text>
+  <text x="268" y="420" text-anchor="start" class="immun-4-tcr-pmhc-geometry-s">CD4 는 β2 를,</text>
+  <text x="268" y="442" text-anchor="start" class="immun-4-tcr-pmhc-geometry-s">CD8 은 α3 를 잡는다</text>
+  <text x="268" y="464" text-anchor="start" class="immun-4-tcr-pmhc-geometry-s">홈에서 먼 보존된 자리</text>
   <rect x="438" y="360" width="258" height="124" rx="8" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1.2"/>
   <text x="567" y="386" text-anchor="middle" class="immun-4-tcr-pmhc-geometry-s">보조 수용체 자체의 결합은 아주 약하다.</text>
   <text x="567" y="408" text-anchor="middle" class="immun-4-tcr-pmhc-geometry-s">TCR 이 같은 분자를 잡고 있는 동안에만</text>

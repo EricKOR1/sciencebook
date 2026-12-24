@@ -36,15 +36,16 @@
   <text x="346" y="364" text-anchor="middle" class="immun-7-activity-a-example-t">배중심 주기 수</text>
   <text x="34" y="182" text-anchor="middle" class="immun-7-activity-a-example-t" transform="rotate(-90 34 182)">집단 평균 log(10) K(a)</text>
   <line x1="86" y1="131.1" x2="606" y2="131.1" style="fill:none;stroke:var(--fig-muted);stroke-width:1.4;stroke-dasharray:6 4"/>
-  <text x="93.8" y="123.1" text-anchor="start" class="immun-7-activity-a-example-s" style="fill:var(--fig-muted)">실제 항체 친화도의 대략적 상한 — 이 위는 상한을 넣지 않은 모형의 값</text>
+  <text x="598.2" y="124.1" text-anchor="end" class="immun-7-activity-a-example-s" style="fill:var(--fig-muted)">실제 항체 친화도의 대략적 상한</text>
+  <text x="93.8" y="54.7" text-anchor="start" class="immun-7-activity-a-example-s" style="fill:var(--fig-muted)">이 선 위의 값은 상한을 넣지 않은 모형 탓이다</text>
   <polyline points="86,182 112,189.2 138,196.1 164,202.4 190,209.8 216,215.5 242,220.7 268,226.1 294,232.5 320,238.8 346,246.5 372,254.9 398,262 424,269 450,274.2 476,280.8 502,286.8 528,291.7 554,297.2 580,302.9 606,308.5" style="fill:none;stroke:var(--fig-red);stroke-width:2.5"/>
   <polyline points="86,182 112,181.8 138,181.4 164,180.8 190,180 216,177.9 242,174.9 268,171.8 294,170.7 320,169.1 346,166.9 372,163.9 398,162.3 424,161.2 450,158.8 476,155.7 502,152.4 528,150.5 554,147 580,143.9 606,142.1" style="fill:none;stroke:var(--fig-amber);stroke-width:2.5"/>
   <polyline points="86,182 112,181.6 138,179.8 164,172.9 190,171.3 216,163.8 242,161.3 268,155.3 294,154.6 320,152.4 346,145.5 372,142.9 398,137.1 424,134.4 450,126.8 476,120.2 502,116.6 528,110.6 554,108.8 580,101.9 606,100.8" style="fill:none;stroke:var(--fig-green);stroke-width:2.5"/>
   <polyline points="86,182 112,180.2 138,173.1 164,171.3 190,164.2 216,155.3 242,150.9 268,146.4 294,143.7 320,136.6 346,127.7 372,119.7 398,115.3 424,108.2 450,93 476,87.7 502,83.3 528,75.2 554,70.8 580,66.4 606,61.9" style="fill:none;stroke:var(--fig-blue);stroke-width:2.5"/>
-  <text x="600" y="51.9" text-anchor="end" class="immun-7-activity-a-example-s" style="fill:var(--fig-blue)">선택이 강할수록 빠르다</text>
-  <text x="600" y="328.5" text-anchor="end" class="immun-7-activity-a-example-s" style="fill:var(--fig-red)">선택이 없으면 해로운 돌연변이가 쌓인다</text>
+  <text x="413.6" y="75.1" text-anchor="end" class="immun-7-activity-a-example-s" style="fill:var(--fig-blue)">선택이 강할수록 빠르다</text>
+  <text x="205.6" y="310.5" text-anchor="start" class="immun-7-activity-a-example-s" style="fill:var(--fig-red)">선택이 없으면 해로운 돌연변이가 쌓인다</text>
   <circle cx="86" cy="182" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:2"/>
-  <text x="94" y="200" text-anchor="start" class="immun-7-activity-a-example-s">출발 6.0</text>
+  <text x="93.8" y="161.6" text-anchor="start" class="immun-7-activity-a-example-s">출발 6.0</text>
   <line x1="120" y1="382" x2="146" y2="382" style="fill:none;stroke:var(--fig-red);stroke-width:2.8"/>
   <text x="152" y="387" text-anchor="start" class="immun-7-activity-a-example-s">q = 1</text>
   <line x1="238" y1="382" x2="264" y2="382" style="fill:none;stroke:var(--fig-amber);stroke-width:2.8"/>

@@ -235,7 +235,7 @@ details.answer[open] summary::before { content: "−"; }
 .diagram svg .edgeLabel, .diagram svg .edgeLabel rect, .diagram svg .labelBkg { background-color: var(--mm-label) !important; fill: var(--mm-label) !important; }
 
 /* 그림(SVG 일러스트)·사진 */
-.fig, .photo { margin-inline: 0; }
+.fig, .photo { margin-inline: 0; scroll-margin-top: 4.2rem; }
 .fig-art { background: var(--fig-paper); border: 1px solid var(--rule); border-radius: var(--radius); padding: 0.8rem; overflow-x: auto; }
 .fig-art svg { display: block; width: 100%; height: auto; max-width: 100%; margin-inline: auto; font-family: var(--font-body); }
 @media (max-width: 600px) { .fig-art svg { min-width: 540px; max-width: none; } }

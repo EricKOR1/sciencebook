@@ -18,7 +18,7 @@ Sims.register('mj-thymic-selection-window', {
     var rLeak = api.readout('자기 반응성 유출 지표: ');
 
     var g0 = api.group();
-    api.button('AIRE 결손 흉내(제시량 0.1배)', function () { sF.set(-1); }, { parent: g0, primary: true });
+    api.button('제시량 0.1 배(AIRE 결손 쪽)', function () { sF.set(-1); }, { parent: g0, primary: true });
     api.button('제시량 되돌리기(1배)', function () { sF.set(0); }, { parent: g0 });
     api.button('기록', function () { record(); }, { parent: g0 });
     api.button('기록 지우기', function () { recs = []; draw(); }, { parent: g0 });
@@ -125,7 +125,7 @@ Sims.register('mj-thymic-selection-window', {
 
     function panelDist(T, r, m) {
       title(T, r, '\u2460 신호 세기 분포와 두 문턱');
-      var x0 = r[0] + 34, y0 = r[1] + 28, pw = r[2] - 50, ph = r[3] - 62;
+      var x0 = r[0] + 34, y0 = r[1] + 28, pw = r[2] - 50, ph = r[3] - 72;
       var t1 = st.mu + st.sg * m.z1, t2 = st.mu + st.sg * m.z2;
       var lo = Math.min(st.mu - 3.4 * st.sg, t1 - 0.4 * st.sg);
       var hi = Math.max(st.mu + 3.8 * st.sg, t2 + 0.4 * st.sg);
@@ -162,11 +162,10 @@ Sims.register('mj-thymic-selection-window', {
       });
       ctx.setLineDash([]);
       // 이름표
-      ctx.textAlign = 'center'; ctx.fillStyle = T.figInk;
-      ctx.fillText('방치 ' + pct(m.pNeg, 1), (x0 + X(t1)) / 2, Y(0) + 16);
-      ctx.fillText('창 안 ' + pct(m.pWin, 1), (X(t1) + X(t2)) / 2, Y(0) + 16);
-      ctx.fillText('\u03b8\u2082 초과 ' + pct(m.pAbove, 2), Math.min(x0 + pw - 36, (X(t2) + x0 + pw) / 2), Y(0) + 32);
-      ctx.fillStyle = T.figMuted;
+      ctx.fillStyle = T.figInk; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'center';
+      ctx.fillText('방치 ' + pct(m.pNeg, 1) + '  \u00b7  창 안 ' + pct(m.pWin, 1) + '  \u00b7  \u03b8\u2082 초과 ' + pct(m.pAbove, 2),
+        x0 + pw / 2, Y(0) + 16);
+      ctx.font = '12px ' + T.fontBody; ctx.fillStyle = T.figMuted;
       ctx.fillText('신호 세기(로그값, 임의 단위)', x0 + pw / 2, r[1] + r[3] - 8);
       ctx.save(); ctx.translate(r[0] + 14, y0 + ph / 2); ctx.rotate(-Math.PI / 2);
       ctx.fillText('상대 빈도', 0, 0); ctx.restore();
@@ -204,7 +203,9 @@ Sims.register('mj-thymic-selection-window', {
       ctx.fillText('출가', cxm + bw / 2 + 31, cym - 10);
       ctx.fillText(sci(m.Jout) + '/일', cxm + bw / 2 + 31, cym + 22);
       ctx.fillStyle = T.figRed;
-      ctx.fillText('가슴샘 내 사망 ' + sci(m.Jdeath) + '/일', cxm, cym + bh / 2 + 56);
+      ctx.textAlign = 'right';
+      ctx.fillText('가슴샘 내 사망 ' + sci(m.Jdeath) + '/일', cxm - 12, cym + bh / 2 + 30);
+      ctx.textAlign = 'center';
       ctx.fillStyle = T.figMuted;
       ctx.fillText('\u03c4 = N / 생성 = ' + st.tau.toFixed(1) + ' 일', cxm, r[1] + r[3] - 26);
       ctx.fillText('생존율 = 출가 / 생성 = ' + pct(m.pOut), cxm, r[1] + r[3] - 10);
@@ -235,7 +236,7 @@ Sims.register('mj-thymic-selection-window', {
       ctx.fillStyle = T.figInk; ctx.textAlign = 'center';
       ctx.fillText('\u03b8\u2082', X(m.z2), y0 - 2);
       ctx.fillStyle = T.figRed;
-      ctx.fillText('유출 ' + pct(m.leakIdx, 2), Math.min(x0 + pw - 30, X(m.z2) + 46), Y(0) - 14);
+      ctx.textAlign = 'right'; ctx.fillText('유출 ' + pct(m.leakIdx, 2), x0 + pw, Y(0) - 16);
       ctx.fillStyle = T.figMuted; ctx.textAlign = 'center';
       ctx.fillText('자기 반응성(표준 편차 단위)', x0 + pw / 2, r[1] + r[3] - 8);
       ctx.save(); ctx.translate(r[0] + 14, y0 + ph / 2); ctx.rotate(-Math.PI / 2);
@@ -244,7 +245,7 @@ Sims.register('mj-thymic-selection-window', {
 
     function panelRecord(T, r, m) {
       title(T, r, '\u2463 제시량에 따른 결실과 유출(기록)');
-      var x0 = r[0] + 42, y0 = r[1] + 28, pw = r[2] - 58, ph = r[3] - 62;
+      var x0 = r[0] + 42, y0 = r[1] + 28, pw = r[2] - 58, ph = r[3] - 78;
       var X = function (f) { return x0 + pw * (Math.log10(f) + 1) / 2; };
       var Y = function (p) { return y0 + ph - ph * Math.min(1, p / 0.5); };
       ctx.strokeStyle = T.figLine; ctx.lineWidth = 1;
@@ -260,7 +261,7 @@ Sims.register('mj-thymic-selection-window', {
         ctx.fillText((100 * p).toFixed(0), x0 - 6, Y(p) + 4);
       });
       ctx.textAlign = 'center';
-      ctx.fillText('자기 항원 제시량 배수 f', x0 + pw / 2, r[1] + r[3] - 22);
+      ctx.fillText('자기 항원 제시량 배수 f', x0 + pw / 2, r[1] + r[3] - 8);
       ctx.save(); ctx.translate(r[0] + 16, y0 + ph / 2); ctx.rotate(-Math.PI / 2);
       ctx.fillText('비율 (%)', 0, 0); ctx.restore();
       if (!recs.length) {

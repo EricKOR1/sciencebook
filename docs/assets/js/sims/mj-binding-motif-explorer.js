@@ -14,10 +14,11 @@ Sims.register('mj-binding-motif-explorer', {
       { name: '나형', p2: ['P'], p9: ['L', 'I'] },
       { name: '다형', p2: ['R', 'K'], p9: ['Y', 'F'] },
     ];
+    // 씨앗은 아미노산 조성이 고르고(χ² ≈ 19, 자유도 19) 세 대립유전자 모두 통과 조각이 생기도록 골랐다
     var PROTS = [
-      { name: '모식 단백질 ㉠', L: 180, seed: 20261224 },
-      { name: '모식 단백질 ㉡', L: 260, seed: 777001 },
-      { name: '모식 단백질 ㉢', L: 420, seed: 424242 },
+      { name: '모식 단백질 ㉠', L: 180, seed: 20272568 },
+      { name: '모식 단백질 ㉡', L: 260, seed: 20264955 },
+      { name: '모식 단백질 ㉢', L: 400, seed: 20279696 },
     ];
     var st = { a: 0, p: 1, k: 3 };
 
@@ -42,7 +43,8 @@ Sims.register('mj-binding-motif-explorer', {
     function expected() { return (SEQS[st.p].length - 8) * pPass(); }
     function fFail() { return Math.pow(1 - pPass(), SEQS[st.p].length - 8); }
 
-    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.5 : 0.62; }, label: '모식 단백질 서열 위에 모티프를 통과한 9-잔기 조각이 색칠되고, 오른쪽에 제시 확률 곡선이 그려진다' });
+    // 좁은 화면에서는 서열이 여러 줄로 접히므로 가장 긴 단백질이 들어갈 높이를 쓴다(아래 곡선이 잘리지 않게)
+    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 624 / w : 0.62; }, label: '모식 단백질 서열 위에 모티프를 통과한 9-잔기 조각이 색칠되고, 오른쪽에 제시 확률 곡선이 그려진다' });
     var ctx = cv.ctx;
     var rMotif = api.readout('모티프 ');
     var rHit = api.readout('통과한 9-잔기 조각 ');
@@ -94,7 +96,7 @@ Sims.register('mj-binding-motif-explorer', {
       });
       // 1 - f^k 곡선
       var gx = narrow ? pad : bx + bw + pad, gy = narrow ? yb + 108 : yb + 20;
-      var gw = narrow ? w - 2 * pad : w - gx - pad - 8, gh = Math.min(180, Math.max(96, h - gy - 34));
+      var gw = narrow ? w - 2 * pad : w - gx - pad - 8, gh = Math.max(96, Math.min(220, h - gy - 34));
       ctx.strokeStyle = T.figLine; ctx.lineWidth = 1;
       ctx.strokeRect(gx, gy, gw, gh);
       var f = fFail();
