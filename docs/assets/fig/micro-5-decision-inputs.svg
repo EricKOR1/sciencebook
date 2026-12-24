@@ -29,7 +29,8 @@
   <circle cx="406.3" cy="95.3" r="6.5" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4"/>
   <circle cx="423.8" cy="97.3" r="6.5" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4"/>
   <text x="414" y="174" text-anchor="middle" class="micro-5-decision-inputs-s">유전체 5개</text>
-  <text x="262" y="196" text-anchor="start" class="micro-5-decision-inputs-s" style="font-size:12px">유전체가 여럿이면 용원 쪽 조절 단백질의 양도 여러 배가 된다</text>
+  <text x="224" y="206" text-anchor="start" class="micro-5-decision-inputs-s" style="font-size:12px">유전체가 여럿이면 용원 쪽</text>
+  <text x="224" y="226" text-anchor="start" class="micro-5-decision-inputs-s" style="font-size:12px">조절 단백질의 양도 여러 배가 된다</text>
   <text x="500" y="26" text-anchor="start" class="micro-5-decision-inputs-h">결과</text>
   <rect x="500" y="48" width="206" height="74" rx="8" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.6"/>
   <text x="510" y="70" text-anchor="start" class="micro-5-decision-inputs-b" style="font-size:13px">용균 — 부품 조립 뒤 용해</text>
@@ -40,26 +41,25 @@
   <polygon points="622,96 630,100 630,110 622,106" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1"/>
   <polygon points="648,96 656,100 656,110 648,106" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1"/>
   <polygon points="674,96 682,100 682,110 674,106" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1"/>
-  <rect x="500" y="140" width="206" height="96" rx="8" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6"/>
-  <text x="510" y="162" text-anchor="start" class="micro-5-decision-inputs-b" style="font-size:13px">용원 — 프로파지로 전해짐</text>
-  <line x1="512" y1="186" x2="694" y2="186" style="fill:none;stroke:var(--fig-ink);stroke-width:2"/>
-  <rect x="576" y="180" width="40" height="12" rx="0" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4"/>
-  <text x="596" y="176" text-anchor="middle" class="micro-5-decision-inputs-s" style="fill:var(--fig-violet);font-size:11px">프로파지</text>
-  <ellipse cx="548" cy="216" rx="30" ry="15" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.4"/>
-  <rect x="538" y="211" width="20" height="9" rx="0" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.2"/>
-  <ellipse cx="648" cy="216" rx="30" ry="15" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.4"/>
-  <rect x="638" y="211" width="20" height="9" rx="0" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.2"/>
-  <text x="598" y="234" text-anchor="middle" class="micro-5-decision-inputs-s" style="font-size:11px">딸세포에 전해진다</text>
+  <rect x="500" y="140" width="206" height="112" rx="8" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6"/>
+  <text x="510" y="160" text-anchor="start" class="micro-5-decision-inputs-b" style="font-size:13px">용원 — 프로파지로 전해짐</text>
+  <text x="596" y="180" text-anchor="middle" class="micro-5-decision-inputs-s" style="fill:var(--fig-violet);font-size:11px">프로파지</text>
+  <line x1="512" y1="194" x2="694" y2="194" style="fill:none;stroke:var(--fig-ink);stroke-width:2"/>
+  <rect x="576" y="188" width="40" height="12" rx="0" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <ellipse cx="548" cy="222" rx="28" ry="14" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.4"/>
+  <rect x="540" y="218" width="18" height="8" rx="0" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.2"/>
+  <ellipse cx="648" cy="222" rx="28" ry="14" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.4"/>
+  <rect x="640" y="218" width="18" height="8" rx="0" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.2"/>
+  <text x="510" y="246" text-anchor="start" class="micro-5-decision-inputs-s" style="font-size:11px">딸세포에 전해진다</text>
   <line x1="432" y1="96" x2="488.3" y2="80.2" style="fill:none;stroke:var(--fig-red);stroke-width:1.8"/>
   <polygon points="496,78 487.2,76.3 489.4,84" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1"/>
   <line x1="432" y1="128" x2="489.3" y2="165.6" style="fill:none;stroke:var(--fig-blue);stroke-width:1.8"/>
   <polygon points="496,170 491.5,162.3 487.1,169" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1"/>
-  <rect x="500" y="254" width="206" height="46" rx="8" style="fill:var(--fig-paper);stroke:var(--fig-red);stroke-width:1.3"/>
-  <text x="603" y="276" text-anchor="middle" class="micro-5-decision-inputs-s" style="font-size:12px">유도: DNA 손상 → 억제자 끊김</text>
-  <text x="603" y="294" text-anchor="middle" class="micro-5-decision-inputs-s" style="font-size:12px">→ 용균 쪽으로</text>
-  <line x1="500" y1="268" x2="473.2" y2="207.3" style="fill:none;stroke:var(--fig-red);stroke-width:1.6;stroke-dasharray:5 3"/>
-  <polygon points="470,200 469.6,208.9 476.9,205.7" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1"/>
-  <text x="452" y="252" text-anchor="middle" class="micro-5-decision-inputs-s" style="fill:var(--fig-red);font-size:11px">프로파지에서</text>
+  <rect x="500" y="262" width="206" height="46" rx="8" style="fill:var(--fig-paper);stroke:var(--fig-red);stroke-width:1.3"/>
+  <text x="603" y="284" text-anchor="middle" class="micro-5-decision-inputs-s" style="font-size:12px">유도: DNA 손상 → 억제자 끊김</text>
+  <text x="603" y="302" text-anchor="middle" class="micro-5-decision-inputs-s" style="font-size:12px">→ 용균 쪽으로</text>
+  <line x1="498" y1="276" x2="471.3" y2="117.9" style="fill:none;stroke:var(--fig-red);stroke-width:1.6;stroke-dasharray:5 3"/>
+  <polygon points="470,110 467.4,118.6 475.3,117.2" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1"/>
   <line x1="14" y1="318" x2="706" y2="318" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
   <text x="14" y="346" text-anchor="start" class="micro-5-decision-inputs-h">감염 세포당 평균 유전체 수와 용원화 비율</text>
   <line x1="90" y1="360" x2="90" y2="494" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
@@ -100,8 +100,7 @@
   <circle cx="129.5" cy="457.1" r="4.4" style="fill:var(--fig-blue);stroke:var(--fig-ink);stroke-width:1.2"/>
   <circle cx="364.8" cy="366.7" r="4.4" style="fill:var(--fig-blue);stroke:var(--fig-ink);stroke-width:1.2"/>
   <polyline points="93.4,487.3 364.8,461.9" style="fill:none;stroke:var(--fig-muted);stroke-width:1.6;stroke-dasharray:6 4"/>
-  <text x="294.5" y="450.4" text-anchor="middle" class="micro-5-decision-inputs-s" style="fill:var(--fig-muted)">단순 비례라면</text>
-  <text x="294.5" y="473.9" text-anchor="middle" class="micro-5-decision-inputs-s" style="fill:var(--fig-muted)">이 선</text>
+  <text x="260.5" y="443.8" text-anchor="middle" class="micro-5-decision-inputs-s" style="fill:var(--fig-muted)">단순 비례라면 이 선</text>
   <text x="410" y="392" text-anchor="start" class="micro-5-decision-inputs-s">실제 자료는 비례 직선보다 가파르다.</text>
   <text x="410" y="416" text-anchor="start" class="micro-5-decision-inputs-s">조절 단백질 여럿이 함께 작용하는</text>
   <text x="410" y="438" text-anchor="start" class="micro-5-decision-inputs-s">스위치의 특징이다.</text>

@@ -190,3 +190,6 @@
 - W 끝: immun-5(1319줄). 집필 중 응답 하나가 안전 분류기에 막혔다고 보고 — 막힌 범위를 확인하는 중이라 R 은 보류
 - W 끝: immun-3(1425줄). 시작: R immun-3
 - immun-5: 막힌 응답이 쓰던 ①·②(160~288줄)를 집필자가 다시 쓴 것으로 확인 → 규칙대로 지우기로. 시작: R immun-5(지우기 포함)
+- W 끝: immun-1(1446줄; 종두 역사 대목은 분류기에 막혀 뺌). 시작: R immun-1
+- V 끝: micro-6(그림 16·시뮬 mj-ani-16s-species-boundary, mj-pangenome-sampling-bench; 어긋남 0). 원고의 'α 편향' 서술 의심 → VR 이 판단. 시작: VR micro-6
+- (12-24 재개) 사용 한도로 멈췄던 작업을 이어서 시작. V 끝: micro-4(그림 18·시뮬 mj-fermentation-balance-bench, mj-syntrophy-h2-bench). 시작: VR micro-4
