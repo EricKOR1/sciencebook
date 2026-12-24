@@ -140,7 +140,9 @@ Sims.register('mj-run-tumble-chemotaxis', {
     }
     function legend(R, items) {
       ctx.font = '11px ' + api.tokens().fontBody; ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
-      items.forEach(function (it, k) { ctx.fillStyle = it[1]; ctx.fillText(it[0], R.x + 6, R.y + 10 + 14 * k); });
+      items.forEach(function (it, k) {   // 곡선 위에 놓여도 읽히게 옅은 바탕을 깐다
+        ctx.fillStyle = api.tokens().figPanel; ctx.globalAlpha = 0.8; ctx.fillRect(R.x + 4, R.y + 3 + 14 * k, ctx.measureText(it[0]).width + 5, 14); ctx.globalAlpha = 1;
+        ctx.fillStyle = it[1]; ctx.fillText(it[0], R.x + 6, R.y + 10 + 14 * k); });
     }
 
     function draw() {
@@ -154,7 +156,8 @@ Sims.register('mj-run-tumble-chemotaxis', {
         var x0 = -halfX + 2 * halfX * b / nb, xm = x0 + halfX / nb;
         var lc = lnC(xm), lo = lnC(-halfX), hi = lnC(halfX), f = (lc - lo) / Math.max(1e-9, hi - lo);
         ctx.fillStyle = T.figGreen; ctx.globalAlpha = 0.04 + 0.28 * Math.max(0, Math.min(1, f));
-        ctx.fillRect(cx + x0 * sc, R.y, 2 * halfX * sc / nb + 1, R.h);
+        var pa = Math.round(cx + x0 * sc), pb = Math.round(cx + (x0 + 2 * halfX / nb) * sc);   // 칸이 겹쳐 줄무늬가 생기지 않게 화소에 맞춘다
+        ctx.fillRect(pa, R.y, pb - pa, R.h);
       }
       ctx.globalAlpha = 1; ctx.strokeStyle = T.figLine; ctx.lineWidth = 1; ctx.strokeRect(R.x, R.y, R.w, R.h);
       ctx.save(); ctx.beginPath(); ctx.rect(R.x, R.y, R.w, R.h); ctx.clip();
@@ -211,7 +214,7 @@ Sims.register('mj-run-tumble-chemotaxis', {
         ctx.fillStyle = T.figBlue; ctx.beginPath(); ctx.arc(C.X(p.a), C.Y(Math.min(p.D, dmax)), 4.5, 0, 7); ctx.fill();
         ctx.fillStyle = T.figRed; ctx.fillRect(C.X(p.a) - 4, VY(Math.max(0, Math.min(vmax, p.vd))) - 4, 8, 8);
       });
-      legend(R3, [['● 잰 D, - - 이론 D(α)', T.figBlue], ['■ 잰 표류 속도, - - 이론', T.figRed]]);
+      legend(R3, [['● 잰 D, - - 이론 D(α)', T.figBlue], ['■ 잰 표류 속도, - - ' + (st.mode === 'adapt' ? '참고 vβ/3' : '이론'), T.figRed]]);
       if (!rec.length) { ctx.fillStyle = T.figMuted; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('「기록」을 누르면 점이 찍힌다', R3.x + R3.w / 2, R3.y + R3.h / 2 + 14); }
     }
     function readouts() {

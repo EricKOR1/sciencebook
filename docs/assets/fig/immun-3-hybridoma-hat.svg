@@ -1,0 +1,377 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 776" role="img" aria-labelledby="t-immun-3-hybridoma-hat d-immun-3-hybridoma-hat">
+  <title id="t-immun-3-hybridoma-hat">그림 면역학 3-16 하이브리도마 만들기와 HAT 선별의 원리</title>
+  <desc id="d-immun-3-hybridoma-hat">B 세포와 골수종 세포를 융합한 뒤 섞여 있는 다섯 종류의 세포 가운데 융합 세포만 HAT 배지에서 자라는 논리, 그 뒤 한 클론을 고르는 순서, 뉴클레오타이드 합성의 두 길을 나타낸 원리 모식도.</desc>
+  <style>.immun-3-hybridoma-hat-t{font-size:15px;fill:var(--fig-ink)} .immun-3-hybridoma-hat-s{font-size:14px;fill:var(--fig-muted)} .immun-3-hybridoma-hat-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .immun-3-hybridoma-hat-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .immun-3-hybridoma-hat-m{font-size:14px;fill:var(--fig-ink)}</style>
+  <text x="118" y="28" text-anchor="middle" class="immun-3-hybridoma-hat-h">두 모세포</text>
+  <rect x="14" y="42" width="208" height="128" rx="8" style="fill:none;stroke:var(--fig-blue);stroke-width:1.5"/>
+  <text x="118" y="62" text-anchor="middle" class="immun-3-hybridoma-hat-b">면역한 생쥐의 지라: B 세포</text>
+  <circle cx="76" cy="92" r="17" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:2"/>
+  <circle cx="76" cy="92" r="7.7" style="fill:color-mix(in srgb, var(--fig-blue) 45%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.1"/>
+  <circle cx="118" cy="92" r="17" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:2"/>
+  <circle cx="118" cy="92" r="7.7" style="fill:color-mix(in srgb, var(--fig-blue) 45%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.1"/>
+  <circle cx="160" cy="92" r="17" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:2"/>
+  <circle cx="160" cy="92" r="7.7" style="fill:color-mix(in srgb, var(--fig-blue) 45%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.1"/>
+  <text x="118" y="132" text-anchor="middle" class="immun-3-hybridoma-hat-m">HGPRT 있음</text>
+  <text x="118" y="152" text-anchor="middle" class="immun-3-hybridoma-hat-m">배양에서 오래 살지 못한다</text>
+  <rect x="14" y="190" width="208" height="128" rx="8" style="fill:none;stroke:var(--fig-muted);stroke-width:1.5"/>
+  <text x="118" y="210" text-anchor="middle" class="immun-3-hybridoma-hat-b">배양한 골수종 세포</text>
+  <circle cx="76" cy="240" r="17" style="fill:color-mix(in srgb, var(--fig-muted) 26%, var(--fig-panel));stroke:var(--fig-muted);stroke-width:2"/>
+  <circle cx="76" cy="240" r="7.7" style="fill:color-mix(in srgb, var(--fig-muted) 45%, var(--fig-panel));stroke:var(--fig-muted);stroke-width:1.1"/>
+  <circle cx="118" cy="240" r="17" style="fill:color-mix(in srgb, var(--fig-muted) 26%, var(--fig-panel));stroke:var(--fig-muted);stroke-width:2"/>
+  <circle cx="118" cy="240" r="7.7" style="fill:color-mix(in srgb, var(--fig-muted) 45%, var(--fig-panel));stroke:var(--fig-muted);stroke-width:1.1"/>
+  <circle cx="160" cy="240" r="17" style="fill:color-mix(in srgb, var(--fig-muted) 26%, var(--fig-panel));stroke:var(--fig-muted);stroke-width:2"/>
+  <circle cx="160" cy="240" r="7.7" style="fill:color-mix(in srgb, var(--fig-muted) 45%, var(--fig-panel));stroke:var(--fig-muted);stroke-width:1.1"/>
+  <text x="118" y="280" text-anchor="middle" class="immun-3-hybridoma-hat-m">HGPRT 없음</text>
+  <text x="118" y="300" text-anchor="middle" class="immun-3-hybridoma-hat-m">끝없이 증식한다</text>
+  <line x1="224" y1="106" x2="257.4" y2="153.5" style="fill:none;stroke:var(--fig-ink);stroke-width:2"/>
+  <polygon points="262,160 260.7,151.2 254.1,155.8" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <line x1="224" y1="254" x2="257.4" y2="206.5" style="fill:none;stroke:var(--fig-ink);stroke-width:2"/>
+  <polygon points="262,200 254.1,204.2 260.7,208.8" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="292" y="176" text-anchor="middle" class="immun-3-hybridoma-hat-b">막 융합</text>
+  <text x="292" y="195" text-anchor="middle" class="immun-3-hybridoma-hat-s">드물다</text>
+  <line x1="322" y1="180" x2="342" y2="180" style="fill:none;stroke:var(--fig-ink);stroke-width:2"/>
+  <polygon points="350,180 342,176 342,184" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="442" y="28" text-anchor="middle" class="immun-3-hybridoma-hat-h">섞여 있는 다섯 종류</text>
+  <text x="634" y="28" text-anchor="middle" class="immun-3-hybridoma-hat-h">HAT 배지에서</text>
+  <rect x="352" y="42" width="184" height="276" rx="8" style="fill:none;stroke:var(--fig-line);stroke-width:1.3"/>
+  <rect x="560" y="42" width="146" height="276" rx="8" style="fill:color-mix(in srgb, var(--fig-teal) 9%, var(--fig-panel));stroke:var(--fig-teal);stroke-width:1.5"/>
+  <circle cx="384" cy="72" r="15" style="fill:color-mix(in srgb, var(--fig-muted) 26%, var(--fig-panel));stroke:var(--fig-muted);stroke-width:2"/>
+  <circle cx="384" cy="72" r="6.8" style="fill:color-mix(in srgb, var(--fig-muted) 45%, var(--fig-panel));stroke:var(--fig-muted);stroke-width:1.1"/>
+  <text x="412" y="77" text-anchor="start" class="immun-3-hybridoma-hat-m">골수종</text>
+  <line x1="538" y1="72" x2="551" y2="72" style="fill:none;stroke:var(--fig-muted);stroke-width:1.8"/>
+  <polygon points="558,72 551,68.5 551,75.5" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1"/>
+  <line x1="582" y1="64" x2="598" y2="80" style="fill:none;stroke:var(--fig-red);stroke-width:2.4"/>
+  <line x1="582" y1="80" x2="598" y2="64" style="fill:none;stroke:var(--fig-red);stroke-width:2.4"/>
+  <text x="608" y="77" text-anchor="start" class="immun-3-hybridoma-hat-m">죽음</text>
+  <circle cx="384" cy="126" r="15" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:2"/>
+  <circle cx="384" cy="126" r="6.8" style="fill:color-mix(in srgb, var(--fig-blue) 45%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.1"/>
+  <text x="412" y="131" text-anchor="start" class="immun-3-hybridoma-hat-m">B 세포</text>
+  <line x1="538" y1="126" x2="551" y2="126" style="fill:none;stroke:var(--fig-muted);stroke-width:1.8"/>
+  <polygon points="558,126 551,122.5 551,129.5" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1"/>
+  <line x1="582" y1="118" x2="598" y2="134" style="fill:none;stroke:var(--fig-red);stroke-width:2.4"/>
+  <line x1="582" y1="134" x2="598" y2="118" style="fill:none;stroke:var(--fig-red);stroke-width:2.4"/>
+  <text x="608" y="131" text-anchor="start" class="immun-3-hybridoma-hat-m">얼마 뒤 사라짐</text>
+  <path d="M384.0 165.0 A20.2 15.0 0 0 0 384.0 195.0 Z" style="fill:color-mix(in srgb, var(--fig-muted) 26%, var(--fig-panel));stroke:none;stroke-width:0"/>
+  <circle cx="375.8" cy="180" r="5.7" style="fill:color-mix(in srgb, var(--fig-muted) 45%, var(--fig-panel));stroke:var(--fig-muted);stroke-width:1.1"/>
+  <path d="M384.0 165.0 A20.2 15.0 0 0 1 384.0 195.0 Z" style="fill:color-mix(in srgb, var(--fig-muted) 26%, var(--fig-panel));stroke:none;stroke-width:0"/>
+  <circle cx="392.2" cy="180" r="5.7" style="fill:color-mix(in srgb, var(--fig-muted) 45%, var(--fig-panel));stroke:var(--fig-muted);stroke-width:1.1"/>
+  <ellipse cx="384" cy="180" rx="20.2" ry="15" style="fill:none;stroke:var(--fig-muted);stroke-width:2"/>
+  <text x="412" y="185" text-anchor="start" class="immun-3-hybridoma-hat-m">골수종 × 골수종</text>
+  <line x1="538" y1="180" x2="551" y2="180" style="fill:none;stroke:var(--fig-muted);stroke-width:1.8"/>
+  <polygon points="558,180 551,176.5 551,183.5" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1"/>
+  <line x1="582" y1="172" x2="598" y2="188" style="fill:none;stroke:var(--fig-red);stroke-width:2.4"/>
+  <line x1="582" y1="188" x2="598" y2="172" style="fill:none;stroke:var(--fig-red);stroke-width:2.4"/>
+  <text x="608" y="185" text-anchor="start" class="immun-3-hybridoma-hat-m">죽음</text>
+  <path d="M384.0 219.0 A20.2 15.0 0 0 0 384.0 249.0 Z" style="fill:var(--fig-soft-blue);stroke:none;stroke-width:0"/>
+  <circle cx="375.8" cy="234" r="5.7" style="fill:color-mix(in srgb, var(--fig-blue) 45%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.1"/>
+  <path d="M384.0 219.0 A20.2 15.0 0 0 1 384.0 249.0 Z" style="fill:var(--fig-soft-blue);stroke:none;stroke-width:0"/>
+  <circle cx="392.2" cy="234" r="5.7" style="fill:color-mix(in srgb, var(--fig-blue) 45%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.1"/>
+  <ellipse cx="384" cy="234" rx="20.2" ry="15" style="fill:none;stroke:var(--fig-blue);stroke-width:2"/>
+  <text x="412" y="239" text-anchor="start" class="immun-3-hybridoma-hat-m">B × B</text>
+  <line x1="538" y1="234" x2="551" y2="234" style="fill:none;stroke:var(--fig-muted);stroke-width:1.8"/>
+  <polygon points="558,234 551,230.5 551,237.5" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1"/>
+  <line x1="582" y1="226" x2="598" y2="242" style="fill:none;stroke:var(--fig-red);stroke-width:2.4"/>
+  <line x1="582" y1="242" x2="598" y2="226" style="fill:none;stroke:var(--fig-red);stroke-width:2.4"/>
+  <text x="608" y="239" text-anchor="start" class="immun-3-hybridoma-hat-m">사라짐</text>
+  <path d="M384.0 273.0 A20.2 15.0 0 0 0 384.0 303.0 Z" style="fill:var(--fig-soft-blue);stroke:none;stroke-width:0"/>
+  <circle cx="375.8" cy="288" r="5.7" style="fill:color-mix(in srgb, var(--fig-blue) 45%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.1"/>
+  <path d="M384.0 273.0 A20.2 15.0 0 0 1 384.0 303.0 Z" style="fill:color-mix(in srgb, var(--fig-muted) 26%, var(--fig-panel));stroke:none;stroke-width:0"/>
+  <circle cx="392.2" cy="288" r="5.7" style="fill:color-mix(in srgb, var(--fig-muted) 45%, var(--fig-panel));stroke:var(--fig-muted);stroke-width:1.1"/>
+  <ellipse cx="384" cy="288" rx="20.2" ry="15" style="fill:none;stroke:var(--fig-green);stroke-width:2.6"/>
+  <text x="412" y="293" text-anchor="start" class="immun-3-hybridoma-hat-b">B × 골수종</text>
+  <line x1="538" y1="288" x2="551" y2="288" style="fill:none;stroke:var(--fig-green);stroke-width:1.8"/>
+  <polygon points="558,288 551,284.5 551,291.5" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
+  <path d="M581.0 273.5 A11.5 8.5 0 0 0 581.0 290.5 Z" style="fill:var(--fig-soft-blue);stroke:none;stroke-width:0"/>
+  <circle cx="576.3" cy="282" r="3.2" style="fill:color-mix(in srgb, var(--fig-blue) 45%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.1"/>
+  <path d="M581.0 273.5 A11.5 8.5 0 0 1 581.0 290.5 Z" style="fill:color-mix(in srgb, var(--fig-muted) 26%, var(--fig-panel));stroke:none;stroke-width:0"/>
+  <circle cx="585.7" cy="282" r="3.2" style="fill:color-mix(in srgb, var(--fig-muted) 45%, var(--fig-panel));stroke:var(--fig-muted);stroke-width:1.1"/>
+  <ellipse cx="581" cy="282" rx="11.5" ry="8.5" style="fill:none;stroke:var(--fig-green);stroke-width:2.6"/>
+  <path d="M609.0 273.5 A11.5 8.5 0 0 0 609.0 290.5 Z" style="fill:var(--fig-soft-blue);stroke:none;stroke-width:0"/>
+  <circle cx="604.3" cy="282" r="3.2" style="fill:color-mix(in srgb, var(--fig-blue) 45%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.1"/>
+  <path d="M609.0 273.5 A11.5 8.5 0 0 1 609.0 290.5 Z" style="fill:color-mix(in srgb, var(--fig-muted) 26%, var(--fig-panel));stroke:none;stroke-width:0"/>
+  <circle cx="613.7" cy="282" r="3.2" style="fill:color-mix(in srgb, var(--fig-muted) 45%, var(--fig-panel));stroke:var(--fig-muted);stroke-width:1.1"/>
+  <ellipse cx="609" cy="282" rx="11.5" ry="8.5" style="fill:none;stroke:var(--fig-green);stroke-width:2.6"/>
+  <path d="M595.0 288.5 A11.5 8.5 0 0 0 595.0 305.5 Z" style="fill:var(--fig-soft-blue);stroke:none;stroke-width:0"/>
+  <circle cx="590.3" cy="297" r="3.2" style="fill:color-mix(in srgb, var(--fig-blue) 45%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.1"/>
+  <path d="M595.0 288.5 A11.5 8.5 0 0 1 595.0 305.5 Z" style="fill:color-mix(in srgb, var(--fig-muted) 26%, var(--fig-panel));stroke:none;stroke-width:0"/>
+  <circle cx="599.7" cy="297" r="3.2" style="fill:color-mix(in srgb, var(--fig-muted) 45%, var(--fig-panel));stroke:var(--fig-muted);stroke-width:1.1"/>
+  <ellipse cx="595" cy="297" rx="11.5" ry="8.5" style="fill:none;stroke:var(--fig-green);stroke-width:2.6"/>
+  <text x="630" y="293" text-anchor="start" class="immun-3-hybridoma-hat-b" style="fill:var(--fig-green)">계속 자람</text>
+  <line x1="14" y1="338" x2="706" y2="338" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+  <text x="14" y="364" text-anchor="start" class="immun-3-hybridoma-hat-h">한 클론 고르기</text>
+  <rect x="18" y="380" width="151.2" height="104.8" rx="5" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.4"/>
+  <circle cx="29.8" cy="391.8" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="29.8" cy="403.4" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="29.8" cy="415" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="29.8" cy="426.6" r="4.4" style="fill:var(--fig-soft-blue);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="29.8" cy="438.2" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="29.8" cy="449.8" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="29.8" cy="461.4" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="29.8" cy="473" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="41.4" cy="391.8" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="41.4" cy="403.4" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="41.4" cy="415" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="41.4" cy="426.6" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="41.4" cy="438.2" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="41.4" cy="449.8" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="41.4" cy="461.4" r="4.4" style="fill:var(--fig-soft-blue);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="41.4" cy="473" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="53" cy="391.8" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="53" cy="403.4" r="4.4" style="fill:var(--fig-amber);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="53" cy="415" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="53" cy="426.6" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="53" cy="438.2" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="53" cy="449.8" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="53" cy="461.4" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="53" cy="473" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="64.6" cy="391.8" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="64.6" cy="403.4" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="64.6" cy="415" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="64.6" cy="426.6" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="64.6" cy="438.2" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="64.6" cy="449.8" r="4.4" style="fill:var(--fig-soft-blue);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="64.6" cy="461.4" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="64.6" cy="473" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="76.2" cy="391.8" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="76.2" cy="403.4" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="76.2" cy="415" r="4.4" style="fill:var(--fig-soft-blue);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="76.2" cy="426.6" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="76.2" cy="438.2" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="76.2" cy="449.8" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="76.2" cy="461.4" r="4.4" style="fill:var(--fig-soft-blue);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="76.2" cy="473" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="87.8" cy="391.8" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="87.8" cy="403.4" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="87.8" cy="415" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="87.8" cy="426.6" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="87.8" cy="438.2" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="87.8" cy="449.8" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="87.8" cy="461.4" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="87.8" cy="473" r="4.4" style="fill:var(--fig-soft-blue);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="99.4" cy="391.8" r="4.4" style="fill:var(--fig-soft-blue);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="99.4" cy="403.4" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="99.4" cy="415" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="99.4" cy="426.6" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="99.4" cy="438.2" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="99.4" cy="449.8" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="99.4" cy="461.4" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="99.4" cy="473" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="111" cy="391.8" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="111" cy="403.4" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="111" cy="415" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="111" cy="426.6" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="111" cy="438.2" r="4.4" style="fill:var(--fig-amber);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="111" cy="449.8" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="111" cy="461.4" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="111" cy="473" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="122.6" cy="391.8" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="122.6" cy="403.4" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="122.6" cy="415" r="4.4" style="fill:var(--fig-soft-blue);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="122.6" cy="426.6" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="122.6" cy="438.2" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="122.6" cy="449.8" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="122.6" cy="461.4" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="122.6" cy="473" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="134.2" cy="391.8" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="134.2" cy="403.4" r="4.4" style="fill:var(--fig-soft-blue);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="134.2" cy="415" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="134.2" cy="426.6" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="134.2" cy="438.2" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="134.2" cy="449.8" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="134.2" cy="461.4" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="134.2" cy="473" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="145.8" cy="391.8" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="145.8" cy="403.4" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="145.8" cy="415" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="145.8" cy="426.6" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="145.8" cy="438.2" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="145.8" cy="449.8" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="145.8" cy="461.4" r="4.4" style="fill:var(--fig-amber);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="145.8" cy="473" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="157.4" cy="391.8" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="157.4" cy="403.4" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="157.4" cy="415" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="157.4" cy="426.6" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="157.4" cy="438.2" r="4.4" style="fill:var(--fig-soft-blue);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="157.4" cy="449.8" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="157.4" cy="461.4" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="157.4" cy="473" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <text x="94" y="510" text-anchor="middle" class="immun-3-hybridoma-hat-b">자란 칸의 배양액 검사</text>
+  <text x="94" y="529" text-anchor="middle" class="immun-3-hybridoma-hat-s">항원에 붙는 칸을 고른다</text>
+  <circle cx="32" cy="552" r="5.5" style="fill:var(--fig-amber);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <text x="42" y="557" text-anchor="start" class="immun-3-hybridoma-hat-s">ELISA 양성</text>
+  <circle cx="122" cy="552" r="5.5" style="fill:var(--fig-soft-blue);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <text x="132" y="557" text-anchor="start" class="immun-3-hybridoma-hat-s">세포가 자란 칸</text>
+  <line x1="184" y1="432" x2="250" y2="432" style="fill:none;stroke:var(--fig-ink);stroke-width:2"/>
+  <polygon points="258,432 250,428 250,436" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="221" y="422" text-anchor="middle" class="immun-3-hybridoma-hat-s">묽게 나눔</text>
+  <rect x="272" y="380" width="151.2" height="104.8" rx="5" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.4"/>
+  <circle cx="283.8" cy="391.8" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="283.8" cy="403.4" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="283.8" cy="415" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="283.8" cy="426.6" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="283.8" cy="438.2" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="283.8" cy="449.8" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="283.8" cy="461.4" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="283.8" cy="473" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="295.4" cy="391.8" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="295.4" cy="403.4" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="295.4" cy="415" r="4.4" style="fill:var(--fig-amber);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="295.4" cy="426.6" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="295.4" cy="438.2" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="295.4" cy="449.8" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="295.4" cy="461.4" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="295.4" cy="473" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="307" cy="391.8" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="307" cy="403.4" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="307" cy="415" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="307" cy="426.6" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="307" cy="438.2" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="307" cy="449.8" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="307" cy="461.4" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="307" cy="473" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="318.6" cy="391.8" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="318.6" cy="403.4" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="318.6" cy="415" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="318.6" cy="426.6" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="318.6" cy="438.2" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="318.6" cy="449.8" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="318.6" cy="461.4" r="4.4" style="fill:var(--fig-amber);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="318.6" cy="473" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="330.2" cy="391.8" r="4.4" style="fill:var(--fig-amber);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="330.2" cy="403.4" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="330.2" cy="415" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="330.2" cy="426.6" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="330.2" cy="438.2" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="330.2" cy="449.8" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="330.2" cy="461.4" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="330.2" cy="473" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="341.8" cy="391.8" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="341.8" cy="403.4" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="341.8" cy="415" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="341.8" cy="426.6" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="341.8" cy="438.2" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="341.8" cy="449.8" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="341.8" cy="461.4" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="341.8" cy="473" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="353.4" cy="391.8" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="353.4" cy="403.4" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="353.4" cy="415" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="353.4" cy="426.6" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="353.4" cy="438.2" r="4.4" style="fill:var(--fig-amber);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="353.4" cy="449.8" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="353.4" cy="461.4" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="353.4" cy="473" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="365" cy="391.8" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="365" cy="403.4" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="365" cy="415" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="365" cy="426.6" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="365" cy="438.2" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="365" cy="449.8" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="365" cy="461.4" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="365" cy="473" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="376.6" cy="391.8" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="376.6" cy="403.4" r="4.4" style="fill:var(--fig-amber);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="376.6" cy="415" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="376.6" cy="426.6" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="376.6" cy="438.2" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="376.6" cy="449.8" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="376.6" cy="461.4" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="376.6" cy="473" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="388.2" cy="391.8" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="388.2" cy="403.4" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="388.2" cy="415" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="388.2" cy="426.6" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="388.2" cy="438.2" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="388.2" cy="449.8" r="4.4" style="fill:var(--fig-amber);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="388.2" cy="461.4" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="388.2" cy="473" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="399.8" cy="391.8" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="399.8" cy="403.4" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="399.8" cy="415" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="399.8" cy="426.6" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="399.8" cy="438.2" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="399.8" cy="449.8" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="399.8" cy="461.4" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="399.8" cy="473" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="411.4" cy="391.8" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="411.4" cy="403.4" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="411.4" cy="415" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="411.4" cy="426.6" r="4.4" style="fill:var(--fig-amber);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="411.4" cy="438.2" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="411.4" cy="449.8" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="411.4" cy="461.4" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <circle cx="411.4" cy="473" r="4.4" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:0.8"/>
+  <text x="348" y="510" text-anchor="middle" class="immun-3-hybridoma-hat-b">한계 희석</text>
+  <text x="348" y="529" text-anchor="middle" class="immun-3-hybridoma-hat-s">한 칸에 세포 하나쯤만</text>
+  <line x1="438" y1="432" x2="504" y2="432" style="fill:none;stroke:var(--fig-ink);stroke-width:2"/>
+  <polygon points="512,432 504,428 504,436" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="475" y="422" text-anchor="middle" class="immun-3-hybridoma-hat-s">늘림</text>
+  <path d="M612.0 421.0 A14.9 11.0 0 0 0 612.0 443.0 Z" style="fill:var(--fig-soft-blue);stroke:none;stroke-width:0"/>
+  <circle cx="606" cy="432" r="4.2" style="fill:color-mix(in srgb, var(--fig-blue) 45%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.1"/>
+  <path d="M612.0 421.0 A14.9 11.0 0 0 1 612.0 443.0 Z" style="fill:color-mix(in srgb, var(--fig-muted) 26%, var(--fig-panel));stroke:none;stroke-width:0"/>
+  <circle cx="618" cy="432" r="4.2" style="fill:color-mix(in srgb, var(--fig-muted) 45%, var(--fig-panel));stroke:var(--fig-muted);stroke-width:1.1"/>
+  <ellipse cx="612" cy="432" rx="14.9" ry="11" style="fill:none;stroke:var(--fig-green);stroke-width:2.6"/>
+  <path d="M579.8 407.0 A14.9 11.0 0 0 0 579.8 429.0 Z" style="fill:var(--fig-soft-blue);stroke:none;stroke-width:0"/>
+  <circle cx="573.8" cy="418" r="4.2" style="fill:color-mix(in srgb, var(--fig-blue) 45%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.1"/>
+  <path d="M579.8 407.0 A14.9 11.0 0 0 1 579.8 429.0 Z" style="fill:color-mix(in srgb, var(--fig-muted) 26%, var(--fig-panel));stroke:none;stroke-width:0"/>
+  <circle cx="585.8" cy="418" r="4.2" style="fill:color-mix(in srgb, var(--fig-muted) 45%, var(--fig-panel));stroke:var(--fig-muted);stroke-width:1.1"/>
+  <ellipse cx="579.8" cy="418" rx="14.9" ry="11" style="fill:none;stroke:var(--fig-green);stroke-width:2.6"/>
+  <path d="M641.9 405.0 A14.9 11.0 0 0 0 641.9 427.0 Z" style="fill:var(--fig-soft-blue);stroke:none;stroke-width:0"/>
+  <circle cx="635.9" cy="416" r="4.2" style="fill:color-mix(in srgb, var(--fig-blue) 45%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.1"/>
+  <path d="M641.9 405.0 A14.9 11.0 0 0 1 641.9 427.0 Z" style="fill:color-mix(in srgb, var(--fig-muted) 26%, var(--fig-panel));stroke:none;stroke-width:0"/>
+  <circle cx="647.9" cy="416" r="4.2" style="fill:color-mix(in srgb, var(--fig-muted) 45%, var(--fig-panel));stroke:var(--fig-muted);stroke-width:1.1"/>
+  <ellipse cx="641.9" cy="416" rx="14.9" ry="11" style="fill:none;stroke:var(--fig-green);stroke-width:2.6"/>
+  <path d="M582.1 439.0 A14.9 11.0 0 0 0 582.1 461.0 Z" style="fill:var(--fig-soft-blue);stroke:none;stroke-width:0"/>
+  <circle cx="576.1" cy="450" r="4.2" style="fill:color-mix(in srgb, var(--fig-blue) 45%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.1"/>
+  <path d="M582.1 439.0 A14.9 11.0 0 0 1 582.1 461.0 Z" style="fill:color-mix(in srgb, var(--fig-muted) 26%, var(--fig-panel));stroke:none;stroke-width:0"/>
+  <circle cx="588.1" cy="450" r="4.2" style="fill:color-mix(in srgb, var(--fig-muted) 45%, var(--fig-panel));stroke:var(--fig-muted);stroke-width:1.1"/>
+  <ellipse cx="582.1" cy="450" rx="14.9" ry="11" style="fill:none;stroke:var(--fig-green);stroke-width:2.6"/>
+  <path d="M644.2 437.0 A14.9 11.0 0 0 0 644.2 459.0 Z" style="fill:var(--fig-soft-blue);stroke:none;stroke-width:0"/>
+  <circle cx="638.2" cy="448" r="4.2" style="fill:color-mix(in srgb, var(--fig-blue) 45%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.1"/>
+  <path d="M644.2 437.0 A14.9 11.0 0 0 1 644.2 459.0 Z" style="fill:color-mix(in srgb, var(--fig-muted) 26%, var(--fig-panel));stroke:none;stroke-width:0"/>
+  <circle cx="650.2" cy="448" r="4.2" style="fill:color-mix(in srgb, var(--fig-muted) 45%, var(--fig-panel));stroke:var(--fig-muted);stroke-width:1.1"/>
+  <ellipse cx="644.2" cy="448" rx="14.9" ry="11" style="fill:none;stroke:var(--fig-green);stroke-width:2.6"/>
+  <path d="M612.0 389.0 A14.9 11.0 0 0 0 612.0 411.0 Z" style="fill:var(--fig-soft-blue);stroke:none;stroke-width:0"/>
+  <circle cx="606" cy="400" r="4.2" style="fill:color-mix(in srgb, var(--fig-blue) 45%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.1"/>
+  <path d="M612.0 389.0 A14.9 11.0 0 0 1 612.0 411.0 Z" style="fill:color-mix(in srgb, var(--fig-muted) 26%, var(--fig-panel));stroke:none;stroke-width:0"/>
+  <circle cx="618" cy="400" r="4.2" style="fill:color-mix(in srgb, var(--fig-muted) 45%, var(--fig-panel));stroke:var(--fig-muted);stroke-width:1.1"/>
+  <ellipse cx="612" cy="400" rx="14.9" ry="11" style="fill:none;stroke:var(--fig-green);stroke-width:2.6"/>
+  <path d="M612.0 455.0 A14.9 11.0 0 0 0 612.0 477.0 Z" style="fill:var(--fig-soft-blue);stroke:none;stroke-width:0"/>
+  <circle cx="606" cy="466" r="4.2" style="fill:color-mix(in srgb, var(--fig-blue) 45%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.1"/>
+  <path d="M612.0 455.0 A14.9 11.0 0 0 1 612.0 477.0 Z" style="fill:color-mix(in srgb, var(--fig-muted) 26%, var(--fig-panel));stroke:none;stroke-width:0"/>
+  <circle cx="618" cy="466" r="4.2" style="fill:color-mix(in srgb, var(--fig-muted) 45%, var(--fig-panel));stroke:var(--fig-muted);stroke-width:1.1"/>
+  <ellipse cx="612" cy="466" rx="14.9" ry="11" style="fill:none;stroke:var(--fig-green);stroke-width:2.6"/>
+  <text x="612" y="510" text-anchor="middle" class="immun-3-hybridoma-hat-b">단일 클론</text>
+  <text x="612" y="529" text-anchor="middle" class="immun-3-hybridoma-hat-s">한 종류의 항체만 만든다</text>
+  <line x1="14" y1="576" x2="706" y2="576" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+  <text x="14" y="602" text-anchor="start" class="immun-3-hybridoma-hat-h">HAT 의 논리: 뉴클레오타이드를 얻는 두 길</text>
+  <text x="14" y="640" text-anchor="start" class="immun-3-hybridoma-hat-b">새로 합성</text>
+  <rect x="102.5" y="621" width="115" height="28" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.1"/>
+  <text x="160" y="640.4" text-anchor="middle" class="immun-3-hybridoma-hat-m">작은 재료 분자</text>
+  <rect x="415.2" y="621" width="209.5" height="28" rx="6" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.1"/>
+  <text x="520" y="640.4" text-anchor="middle" class="immun-3-hybridoma-hat-m">퓨린 뉴클레오타이드 · dTMP</text>
+  <line x1="222" y1="635" x2="400" y2="635" style="fill:none;stroke:var(--fig-muted);stroke-width:2;stroke-dasharray:6 4"/>
+  <polygon points="408,635 400,631 400,639" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1"/>
+  <line x1="300" y1="606" x2="300" y2="628" style="fill:none;stroke:var(--fig-red);stroke-width:2"/>
+  <line x1="309" y1="628" x2="291" y2="628" style="fill:none;stroke:var(--fig-red);stroke-width:2.6"/>
+  <text x="310" y="618" text-anchor="start" class="immun-3-hybridoma-hat-m" style="fill:var(--fig-red)">아미노프테린(A)이 막음</text>
+  <text x="14" y="688" text-anchor="start" class="immun-3-hybridoma-hat-b">구제 경로</text>
+  <rect x="101" y="669" width="118" height="28" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.1"/>
+  <text x="160" y="688.4" text-anchor="middle" class="immun-3-hybridoma-hat-m">하이포잔틴(H)</text>
+  <rect x="442.2" y="669" width="155.5" height="28" rx="6" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.1"/>
+  <text x="520" y="688.4" text-anchor="middle" class="immun-3-hybridoma-hat-m">퓨린 뉴클레오타이드</text>
+  <line x1="218" y1="683" x2="428" y2="683" style="fill:none;stroke:var(--fig-green);stroke-width:2.2"/>
+  <polygon points="436,683 428,679 428,687" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
+  <text x="327" y="675" text-anchor="middle" class="immun-3-hybridoma-hat-b">HGPRT</text>
+  <rect x="116" y="711" width="88" height="28" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.1"/>
+  <text x="160" y="730.4" text-anchor="middle" class="immun-3-hybridoma-hat-m">티미딘(T)</text>
+  <rect x="494" y="711" width="52" height="28" rx="6" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.1"/>
+  <text x="520" y="730.4" text-anchor="middle" class="immun-3-hybridoma-hat-m">dTMP</text>
+  <line x1="204" y1="725" x2="482" y2="725" style="fill:none;stroke:var(--fig-green);stroke-width:2.2"/>
+  <polygon points="490,725 482,721 482,729" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
+  <text x="347" y="717" text-anchor="middle" class="immun-3-hybridoma-hat-b">티미딘 인산화 효소</text>
+  <text x="612" y="678" text-anchor="start" class="immun-3-hybridoma-hat-s">골수종에는</text>
+  <text x="612" y="695" text-anchor="start" class="immun-3-hybridoma-hat-s">HGPRT 가 없다</text>
+  <text x="14" y="766" text-anchor="start" class="immun-3-hybridoma-hat-s">원리 모식도: 세포의 크기와 칸의 수는 실제 자료가 아니다.</text>
+</svg>

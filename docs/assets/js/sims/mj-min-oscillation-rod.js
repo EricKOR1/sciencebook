@@ -2,7 +2,7 @@
    극–극 진동, 시간 평균 MinC 의 가운데 최소, 긴 세포의 여러 마디, 핵양체 가림으로 분열 후보가 좁혀지는 것을 보여 준다. */
 Sims.register('mj-min-oscillation-rod', {
   title: '막대 세포 안의 Min 진동',
-  caption: '세포를 길이 L 의 선분으로 보고 다섯 농도를 계산한다. 세포질의 MinD-ATP 는 막에 붙고(속도 σD + σdD·[막 MinD], 막의 MinD 가 더 끌어들인다), 막 MinD 는 세포질 MinE 를 불러 MinDE 가 되며(σE), MinE 가 ATP 가수 분해를 일으키면 둘 다 세포질로 떨어진다(σde). 떨어진 MinD-ADP 는 세포질에서 교환 속도 k 로 다시 MinD-ATP 가 된다. 세포질 확산 계수 2.5 µm²/s, 막 확산 계수 0.005 µm²/s(500 배 작게), σD = 0.025 µm/s, σdD = 0.02 µm³/s, σE = 0.093 µm³/s, σde = 0.5 /s, MinD 1000 개/µm³, 세포 반지름 0.5 µm 이며, 값은 대장균 모형 연구들에서 흔히 쓰는 크기를 1차원에 맞게 고른 것이다. 위: 막의 MinD(초록)와 MinE(빨강) — 진할수록 많다. 가운데: 시간(가로)–위치(세로) 키모그래프. 아래: 시간 평균 막 MinD(MinC 는 MinD 에 실려 다니므로 이에 비례, 최댓값 = 1)와 그 국소 최솟값 가운데 최댓값의 60 % 아래인 자리(분열 후보, ▼). 「핵양체 가림」을 켜면 핵양체(보라, 약 2 µm 마다 하나) 위에 놓인 후보는 지우고(회색), 평균 MinC 가 60 % 아래이면서 핵양체가 없는 구간마다 가장 낮은 자리만 남긴다. 값을 바꾸면 처음 분포(MinD 를 모두 막에, 세포 길이 4 µm 마다 반파장 하나인 코사인 모양으로)에서 200 초를 먼저 계산해 처음의 들뜬 상태를 건너뛴다. MinE/MinD 비나 교환 속도가 알맞은 범위를 벗어나거나 세포가 너무 짧으면 이 모형에서는 진동이 멈춘다. 화면은 실제의 10 배 빠르기이다.',
+  caption: '세포를 길이 L 의 선분으로 보고 다섯 농도를 계산한다. 세포질의 MinD-ATP 는 막에 붙고(속도 σD + σdD·[막 MinD], 막의 MinD 가 더 끌어들인다), 막 MinD 는 세포질 MinE 를 불러 MinDE 가 되며(σE), MinE 가 ATP 가수 분해를 일으키면 둘 다 세포질로 떨어진다(σde). 떨어진 MinD-ADP 는 세포질에서 교환 속도 k 로 다시 MinD-ATP 가 된다. 세포질 확산 계수 2.5 µm²/s, 막 확산 계수 0.005 µm²/s(500 배 작게), σD = 0.025 µm/s, σdD = 0.02 µm³/s, σE = 0.093 µm³/s, σde = 0.5 /s, MinD 1000 개/µm³, 세포 반지름 0.5 µm 이며, 값은 대장균 모형 연구들에서 흔히 쓰는 크기를 1차원에 맞게 고른 것이다. 위: 막의 MinD(초록)와 MinE(빨강) — 진할수록 많다. 가운데: 시간(가로)–위치(세로) 키모그래프. 아래: 시간 평균 막 MinD(MinC 는 MinD 에 실려 다니므로 이에 비례, 최댓값 = 1)와 그 국소 최솟값 가운데 최댓값의 60 % 아래인 자리(분열 후보, ▼ — 60 % 는 설명을 위해 정한 기준이다). 「핵양체 가림」을 켜면 핵양체(보라, 약 2 µm 마다 하나) 위에 놓인 후보는 지우고(회색), 평균 MinC 가 60 % 아래이면서 핵양체가 없는 구간마다 가장 낮은 자리만 남긴다. 값을 바꾸면 처음 분포(MinD 를 모두 막에, 세포 길이 4 µm 마다 반파장 하나인 코사인 모양으로)에서 200 초를 먼저 계산해 처음의 들뜬 상태를 건너뛴다. MinE/MinD 비나 교환 속도가 알맞은 범위를 벗어나거나 세포가 너무 짧으면 이 모형에서는 진동이 멈춘다. 화면은 실제의 10 배 빠르기이다.',
   init: function (api) {
     var DX = 0.2, DT = 0.002, R = 0.5, GG = 2 / R, DC = 2.5, DM = 0.005, SD = 0.025, SDD = 0.02, SE = 0.093, SDE = 0.5, TOT = 1000;
     var SPEED = 10, WARM = 200, KYMO = 240, KSTEP = 0.5;
@@ -61,6 +61,11 @@ Sims.register('mj-min-oscillation-rod', {
       var lo = Infinity, hi = -Infinity; A.forEach(function (p) { lo = Math.min(lo, p[1]); hi = Math.max(hi, p[1]); });
       var mean = (lo + hi) / 2;
       if (hi - lo < 0.3 * mean) return 0;   // 흔들림이 평균의 30 % 보다 작으면 진동이 아니라고 본다
+      if (A.length >= 290) {   // 창의 뒤쪽 절반 진폭이 앞쪽 절반의 80 % 아래면 잦아드는 흔들림이다(이어지는 진동은 두 절반이 같다)
+        var amp = function (B) { var a = Infinity, c = -Infinity; B.forEach(function (p) { a = Math.min(a, p[1]); c = Math.max(c, p[1]); }); return c - a; };
+        var hf = A.length >> 1;
+        if (amp(A.slice(hf)) < 0.8 * amp(A.slice(0, hf))) return -1;
+      }
       var z = []; for (var i = 1; i < A.length; i++) if (A[i - 1][1] < mean && A[i][1] >= mean) z.push(A[i][0]);
       if (z.length < 2) return A.length * KSTEP >= 149 ? 0 : NaN;
       return (z[z.length - 1] - z[0]) / (z.length - 1);
@@ -181,7 +186,7 @@ Sims.register('mj-min-oscillation-rod', {
       ctx.save(); ctx.translate(gx0 - 30, gy + gh / 2); ctx.rotate(-Math.PI / 2); ctx.textBaseline = 'middle'; ctx.fillText('평균 MinC', 0, 0); ctx.restore();
       if (st.noc) { ctx.fillStyle = T.figViolet; ctx.globalAlpha = 0.14; nucleoids().forEach(function (r) { ctx.fillRect(gx0 + r[0] * sc, gy, (r[1] - r[0]) * sc, gh); }); ctx.globalAlpha = 1; }
       var p = avgProf();
-      if (st.minc && p && nAvg > 20) {
+      if (st.minc && p && nAvg >= 120) {
         ctx.strokeStyle = T.figViolet; ctx.lineWidth = 2.4; ctx.beginPath();
         for (i = 0; i < n; i++) { var X = gx0 + (i + 0.5) * DX * sc, Y = gy + gh - p[i] * gh; if (i) ctx.lineTo(X, Y); else ctx.moveTo(X, Y); }
         ctx.stroke();
@@ -199,9 +204,9 @@ Sims.register('mj-min-oscillation-rod', {
     }
     function readouts() {
       var P = period();
-      rP.set(P === 0 ? '뚜렷한 진동 없음' : isFinite(P) ? P.toFixed(0) + ' s' : '재는 중…');
+      rP.set(P === 0 ? '뚜렷한 진동 없음' : P < 0 ? '잦아드는 중(곧 멈춤)' : isFinite(P) ? P.toFixed(0) + ' s' : '재는 중…');
       var p = avgProf();
-      if (!p || nAvg < 20) { rC.set('—'); return; }
+      if (!p || nAvg < 120) { rC.set('—'); return; }
       var c = candidates(p).filter(function (q) { return !q.blocked; });
       rC.set(c.length ? c.length + ' 곳 (' + c.map(function (q) { return q.x.toFixed(1); }).join(', ') + ' µm)' : '없음');
     }
