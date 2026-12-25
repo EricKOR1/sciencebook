@@ -98,7 +98,10 @@ Sims.register('mj-stem-renewal-balance', {
       var A = { L: padL, R: w - padR, T: 24, B: h * 0.60 - 22 };
       var Bx = { L: padL, R: w - padR, T: h * 0.66, B: h - 34 };
       var LO = -1, HI = 6;                                  // 로그 눈금 범위
-      var ly = function (v) { return A.B - (Math.log(Math.max(v, 1e-6)) / Math.LN10 - LO) / (HI - LO) * (A.B - A.T); };
+      var ly = function (v) {
+        var y = A.B - (Math.log(Math.max(v, 1e-6)) / Math.LN10 - LO) / (HI - LO) * (A.B - A.T);
+        return Math.max(A.T, Math.min(A.B, y));          // 눈금 밖으로 삐져나가지 않게
+      };
       var lx = function (t) { return A.L + t / TEND * (A.R - A.L); };
       for (var e = LO; e <= HI; e++) {
         seg(A.L, ly(Math.pow(10, e)), A.R, ly(Math.pow(10, e)), T.rule, 1, [3, 4]);
@@ -109,7 +112,7 @@ Sims.register('mj-stem-renewal-balance', {
         seg(lx(d), A.B, lx(d), A.B + 4, T.figMuted, 1.2);
         txt(String(Math.round(d)), lx(d), A.B + 16, { a: 'center', c: T.figMuted, z: 11 });
       }
-      txt('세포 수 (로그 눈금)', A.L - 6, A.T - 8, { a: 'right', c: T.figInk, z: 11 });
+      txt('세포 수 (로그 눈금)', A.L, A.T - 8, { a: 'start', c: T.figInk, z: 11 });
       [['S', 'figBlue', 2.6], ['D', 'figAmber', 2.2]].forEach(function (c) {
         ctx.beginPath(); ctx.strokeStyle = T[c[1]]; ctx.lineWidth = c[2];
         data.forEach(function (o, i) {
@@ -163,7 +166,7 @@ Sims.register('mj-stem-renewal-balance', {
       }
     }
     function num(v) {
-      if (v >= 1000) return String(Math.round(v));
+      if (v >= 1000) return String(Math.round(v)).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
       if (v >= 10) return v.toFixed(0);
       return v.toFixed(2);
     }

@@ -4,7 +4,7 @@ Sims.register('mj-lineage-clone', {
   caption: '전구 세포 하나를 표지하면 그 자손이 모두 같은 표를 달고 한 덩어리(클론)가 된다. 표지 효율 f 가 충분히 작으면 ' +
     '클론의 수 n 이 표지된 전구 세포의 수이므로 전구 세포 수는 약 n/f 로, 전체 세포 수를 평균 클론 크기로 나눠도 같은 값이 나온다. ' +
     'f 를 키우면 이웃한 표지 세포가 맞닿아 한 덩어리로 세어져 클론 수가 덜 늘고 추정값이 참값보다 작아진다. ' +
-    '표지 시점을 전구 세포 단계보다 뒤로 미루면 이미 갈라진 자손을 표지하게 되어 n/f 가 전구 세포 수를 2의 거듭제곱만큼 부풀린다. ' +
+    '표지 시점을 전구 세포 단계보다 뒤로 미루면 이미 갈라진 자손을 표지하게 되어 두 추정값이 모두 전구 세포 수를 2의 거듭제곱만큼 부풀린다. ' +
     '모형: 표지 시점의 세포들을 정사각 격자에 놓고 저마다 확률 f 로 표지한 뒤, 맞닿은 표지 세포를 한 클론으로 센다. ' +
     '세포마다 남은 분열 횟수는 평균 둘레에서 흩어지고 한 번 분열에 수가 두 배가 된다. 세포가 죽거나 옮겨 가는 일, ' +
     '표가 희미해지는 일은 넣지 않았다.',
@@ -16,7 +16,7 @@ Sims.register('mj-lineage-clone', {
 
     function rng(seed) {
       var a = (seed >>> 0) || 1;
-      return function () { a ^= a << 13; a >>>= 0; a ^= a >> 17; a ^= a << 5; a >>>= 0; return a / 4294967296; };
+      return function () { a ^= a << 13; a >>>= 0; a ^= a >>> 17; a ^= a << 5; a >>>= 0; return a / 4294967296; };
     }
     function gauss(r) { var u = Math.max(r(), 1e-9); return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * r()); }
 
@@ -134,8 +134,8 @@ Sims.register('mj-lineage-clone', {
       }
       ctx.strokeStyle = T.figInk; ctx.lineWidth = 1;
       ctx.beginPath(); ctx.moveTo(b.x + 26, b.y + 10); ctx.lineTo(b.x + 26, y0); ctx.lineTo(b.x + b.w - 8, y0); ctx.stroke();
-      txt('클론 크기(세포 수)', b.x + b.w - 8, b.y + b.h - 4, { a: 'right', z: 11, c: T.figMuted });
-      txt('클론 수', b.x + 28, b.y + 10, { z: 11, c: T.figMuted });
+      txt('가로: 클론 크기(세포 수)', b.x + b.w - 8, b.y + 14, { a: 'right', z: 11, c: T.figMuted });
+      txt('클론 수', b.x + 28, b.y + 14, { z: 11, c: T.figMuted });
     }
 
     function pSweep(b) {
@@ -158,7 +158,7 @@ Sims.register('mj-lineage-clone', {
       ctx.beginPath(); ctx.moveTo(x0, Y(1)); ctx.lineTo(x1, Y(1)); ctx.stroke(); ctx.setLineDash([]);
       txt('참값과 같음', x1 - 2, Y(1) - 6, { a: 'right', z: 10, c: T.figGreen });
       txt('추정값 ÷ 참값', x0 - 34, y1 + 2, { z: 11, c: T.figMuted });
-      txt('표지 효율 f', (x0 + x1) / 2, b.y + b.h - 2, { a: 'center', z: 11, c: T.figMuted });
+      txt('표지 효율 f', x1, b.y + b.h - 2, { a: 'right', z: 11, c: T.figMuted });
       if (!sweep) {
         txt('‘f 훑기 기록’ 을 누르면 여기에 그려진다', (x0 + x1) / 2, (y0 + y1) / 2, { a: 'center', z: 12, c: T.figMuted });
         return;
@@ -171,6 +171,7 @@ Sims.register('mj-lineage-clone', {
       });
       ctx.beginPath(); ctx.arc(X(st.f), Y(sweepAt(st.f)), 5, 0, 2 * Math.PI);
       ctx.strokeStyle = T.figRed; ctx.lineWidth = 1.8; ctx.stroke();
+      txt('6번씩 평균 낸 값 (빨간 동그라미가 지금의 f)', x0 + 6, y1 + 12, { z: 10, c: T.figMuted });
     }
     function sweepAt(f) {
       var best = sweep[0];
@@ -221,8 +222,8 @@ Sims.register('mj-lineage-clone', {
       H[id] = api.slider({ id: ID + '-' + id, label: label, min: min, max: max, step: step, value: v, format: fmt, onInput: fn });
     }
     sl('n', '전구 세포 수', Math.log10(100), Math.log10(5000), 0.01, Math.log10(st.N),
-       function (v) { return Math.round(Math.pow(10, v)) + '개'; },
-       function (v) { st.N = Math.round(Math.pow(10, v)); sweep = null; all(); });
+       function (v) { return Math.round(Math.pow(10, v) / 10) * 10 + '개'; },
+       function (v) { st.N = Math.round(Math.pow(10, v) / 10) * 10; sweep = null; all(); });
     sl('d', '평균 분열 횟수', 3, 12, 1, st.div, function (v) { return v + '번 (세포 ' + Math.pow(2, v) + '배)'; },
        function (v) { st.div = v; sweep = null; all(); });
     sl('p', '분열 횟수의 세포 간 편차', 0, 3, 0.1, st.sp, function (v) { return '±' + v.toFixed(1) + '번'; },
@@ -237,12 +238,16 @@ Sims.register('mj-lineage-clone', {
     var g2 = api.group();
     api.button('f 훑기 기록', function () {
       sweep = [];
-      var lo = Math.log10(0.002), hi = Math.log10(0.4);
+      var lo = Math.log10(0.002), hi = Math.log10(0.4), keep = bump;
       for (var i = 0; i <= 12; i++) {
-        var f = Math.pow(10, lo + (hi - lo) * i / 12), s = sim(f);
-        sweep.push({ f: f, r: (s.n * s.scale / f) / st.N });
+        var f = Math.pow(10, lo + (hi - lo) * i / 12), acc = 0, R = 6;
+        for (var t = 0; t < R; t++) {
+          bump = keep + 101 * (t + 1);
+          var o = sim(f); acc += (o.n * o.scale / f) / st.N;
+        }
+        sweep.push({ f: f, r: acc / R });
       }
-      draw();
+      bump = keep; draw();
     }, { primary: true, parent: g2 });
     api.button('다시 뽑기(다른 난수)', function () { bump++; sweep = null; all(); }, { parent: g2 });
     api.button('예제 보기(전구 1000개, f = 3.2 %)', function () {

@@ -46,6 +46,7 @@ Sims.register('mj-metamorphosis-threshold', {
     }
     function crossing(i) {                     // 점유율이 0.5 를 처음 넘는 시각
       var prev = theta(i, 0);
+      if (prev >= 0.5) return 0;
       for (var t = 0.05; t <= TEND; t += 0.05) {
         var v = theta(i, t);
         if (prev < 0.5 && v >= 0.5) return t - 0.05 + 0.05 * (0.5 - prev) / (v - prev);
@@ -61,7 +62,11 @@ Sims.register('mj-metamorphosis-threshold', {
     var ctx = cv.ctx, T;
 
     var rOrder = api.readout('반응 순서');
-    var rOut = st.tis.map(function (x) { return api.readout(x.nm + '이 문턱을 넘는 시각'); });
+    function ga(w) {                           // 받침에 맞춘 조사
+      var c = w.charCodeAt(w.length - 1) - 0xac00;
+      return (c >= 0 && c < 11172 && c % 28 === 0) ? '가' : '이';
+    }
+    var rOut = st.tis.map(function (x) { return api.readout(x.nm + ga(x.nm) + ' 문턱을 넘는 시각'); });
 
     var sBase = api.slider({ id: ID + '-base', label: '혈중 바닥값', min: 0.05, max: 0.5, step: 0.01, value: st.base,
       format: function (v) { return v.toFixed(2) + ' nM'; }, onInput: function (v) { st.base = v; redraw(); } });
@@ -143,7 +148,7 @@ Sims.register('mj-metamorphosis-threshold', {
       var w = cv.w, h = cv.h, narrow = w < 560;
       ctx.clearRect(0, 0, w, h);
       var padL = 44, padR = narrow ? 10 : 120;
-      var topBox = { L: padL, R: w - padR, T: 22, B: h * 0.47 - 24 };
+      var topBox = { L: padL, R: w - padR, T: 34, B: h * 0.47 - 24 };
       var botBox = { L: padL, R: w - padR, T: h * 0.52, B: h - 34 };
 
       // 위: 농도
@@ -189,7 +194,7 @@ Sims.register('mj-metamorphosis-threshold', {
     }
     function redraw() {
       var ord = st.tis.map(function (x, i) { return { nm: x.nm, t: crossing(i) }; });
-      ord.forEach(function (o, i) { rOut[i].set(o.t === null ? '문턱을 넘지 못함' : o.t.toFixed(1) + ' 일'); });
+      ord.forEach(function (o, i) { rOut[i].set(o.t === null ? '문턱을 넘지 못함' : (o.t === 0 ? '처음부터 문턱 위' : o.t.toFixed(1) + ' 일')); });
       var done = ord.filter(function (o) { return o.t !== null; }).sort(function (a, b) { return a.t - b.t; });
       rOrder.set(done.length ? done.map(function (o) { return o.nm; }).join(' → ') : '아무 조직도 넘지 못함');
       draw();

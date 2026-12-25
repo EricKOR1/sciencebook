@@ -55,7 +55,7 @@ Sims.register('mj-morphogen-flag', {
       aspect: function (w) { return w < 560 ? 1.65 : 0.80; },
       label: '위는 농도 곡선과 두 문턱, 가운데는 세포 줄을 칠한 세 띠, 아래는 세 띠의 상대 비율 막대',
     });
-    var ctx = can.ctx, T;
+    var ctx = can.ctx, T, NARROW = false;
     function txt(s, x, y, o) {
       o = o || {};
       ctx.font = (o.b ? 'bold ' : '') + (o.z || 12) + 'px ' + T.fontBody;
@@ -128,7 +128,9 @@ Sims.register('mj-morphogen-flag', {
         });
         txt('경계가 흔들린 범위(±1 표준 편차)', b.x, b.y + b.h + 26, { z: 11, c: T.figMuted });
       } else {
-        txt('‘경계 떨림 100회 재기’를 누르면 흔들린 범위가 여기에 그려진다', b.x, b.y + b.h + 22, { z: 11, c: T.figMuted });
+        txt(NARROW ? '‘경계 떨림 100회 재기’를 누르면 그려진다'
+                   : '‘경계 떨림 100회 재기’를 누르면 흔들린 범위가 여기에 그려진다',
+            b.x, b.y + b.h + 22, { z: 11, c: T.figMuted });
       }
     }
 
@@ -137,8 +139,11 @@ Sims.register('mj-morphogen-flag', {
       txt('세 띠의 상대 비율 (%)', b.x, b.y - 8, { z: 12 });
       var x1 = Math.min(bound(TH1), st.L), x2 = Math.min(bound(TH2), st.L);
       var now = [x1 / st.L, (x2 - x1) / st.L, (st.L - x2) / st.L];
-      var ref = [0.283, 0.424, 0.293];              // L = 250 µm, λ = 51 µm 의 비율
-      var rows = [['지금 설정', now, 1], ['견줄 기준(L = 250 µm, λ = 51 µm)', ref, 0]];
+      // 견줄 기준: 같은 D·k·공급으로 길이만 250 µm 인 배아(λ 는 비례 조절하지 않은 값)
+      var rx1 = Math.min(lamRaw() * Math.log(st.s / TH1), L0), rx2 = Math.min(lamRaw() * Math.log(st.s / TH2), L0);
+      var ref = [rx1 / L0, (rx2 - rx1) / L0, (L0 - rx2) / L0];
+      var rows = [['지금 설정 (L = ' + st.L + ' µm)', now, 1],
+                  [NARROW ? '견줄 기준 — 같은 설정, L = 250' : '견줄 기준 — 같은 설정으로 L = 250 µm 인 배아', ref, 0]];
       rows.forEach(function (row, ri) {
         var y = b.y + 26 + ri * 54, h = 24, x = b.x + 16, w = b.w - 32;
         txt(row[0], x, y - 6, { z: 11, c: T.figMuted });
@@ -152,13 +157,15 @@ Sims.register('mj-morphogen-flag', {
           acc += ww;
         });
       });
-      txt('λ 가 고정이면 L 을 키울 때 앞 띠의 몫이 줄고, ‘λ ∝ L’ 을 켜면 비율이 되돌아온다.',
+      txt(NARROW ? 'λ 가 고정이면 L 을 키울 때 비율이 깨진다'
+                 : 'λ 가 고정이면 L 을 키울 때 앞 띠의 몫이 줄고, ‘λ ∝ L’ 을 켜면 비율이 되돌아온다.',
           b.x + 16, b.y + b.h - 10, { z: 11, c: T.figMuted });
     }
 
     function draw() {
       T = api.tokens(); var w = can.w, h = can.h; ctx.clearRect(0, 0, w, h); ctx.textBaseline = 'alphabetic';
-      var left = 56, right = 16;
+      NARROW = w < 560;
+      var left = NARROW ? 44 : 56, right = NARROW ? 10 : 16;
       var cw = w - left - right;
       var ch = Math.round((h - 170) * 0.56);
       pCurve({ x: left, y: 26, w: cw, h: ch });

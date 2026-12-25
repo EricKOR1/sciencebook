@@ -7,12 +7,12 @@ Sims.register('mj-limb-patterning-bench', {
     '등쪽 외배엽을 떼면 Wnt7a 가 없어져 Shh 가 약해진다. 아래의 뼈 그림과 D 곡선은 기르기 전에는 비어 있다. ' +
     '값은 설명용 어림값이고 특정 종의 측정값이 아니다.',
   init: function (api) {
-    var D0 = { ta: 25, tz: 25, gp: 0, gs: 0 };
+    var D0 = { ta: 25, tz: 25, gp: 100, gs: 0 };
     var P = { ta: D0.ta, tz: D0.tz, gp: D0.gp, gs: D0.gs };
-    var W = 400, LAM = 100, AMP = 10, TEND = 24, NG = 101;
+    var W = 800, LAM = 100, AMP = 10, TEND = 24, NG = 101;
     var S, loop, TK, noDorsal = false, bead = false, bD = null, bB = null;
     var cv = api.canvas({
-      aspect: function (w) { return w < 560 ? 1.35 : 0.62; },
+      aspect: function (w) { return w < 560 ? 1.62 : 0.62; },
       label: '왼쪽은 위에서 본 사지싹과 앞뒤 자리에 따른 누적 노출량 곡선, 오른쪽은 그 결과로 만들어진 뼈대와 손가락 번호',
     });
     var ctx = cv.ctx;
@@ -29,7 +29,7 @@ Sims.register('mj-limb-patterning-bench', {
       if (on) S.pd = Math.min(TEND, S.pd + dt);
       var nat = (on && t < P.tz) ? AMP * (noDorsal ? 0.35 : 1) : 0;
       var gr = (on && P.gs > 0) ? AMP * (P.gs / 100) : 0;
-      var xg = P.gp / 100 * W;
+      var xg = (1 - P.gp / 100) * W;
       for (var i = 0; i < NG; i++) {
         var x = i / (NG - 1) * W, c = 0;
         if (nat) c += nat * Math.exp(-(W - x) / LAM);
@@ -65,23 +65,22 @@ Sims.register('mj-limb-patterning-bench', {
     function bud(T, bx, by, bw, bh) {
       var on = fgfOn(S.t), grow = 0.42 + 0.58 * (S.pd / TEND);
       var dw = bw * grow;
+      var rxE = Math.min(dw * 0.5, bh * 0.58), cxE = bx + dw - rxE, cyE = by + bh / 2;
       ctx.fillStyle = T.figPanel; ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.6;
       ctx.beginPath();
-      ctx.moveTo(bx, by);
-      ctx.bezierCurveTo(bx + dw * 0.7, by, bx + dw, by + bh * 0.12, bx + dw, by + bh * 0.5);
-      ctx.bezierCurveTo(bx + dw, by + bh * 0.88, bx + dw * 0.7, by + bh, bx, by + bh);
-      ctx.closePath();
+      ctx.moveTo(bx, by); ctx.lineTo(cxE, by);
+      ctx.ellipse(cxE, cyE, rxE, bh / 2, 0, -Math.PI / 2, Math.PI / 2);
+      ctx.lineTo(bx, by + bh); ctx.closePath();
       ctx.globalAlpha = 0.5; ctx.fill(); ctx.globalAlpha = 1; ctx.stroke();
       ctx.strokeStyle = T.figRed; ctx.lineWidth = 4.5;
       if (!on) ctx.setLineDash([5, 4]);
       ctx.beginPath();
-      ctx.moveTo(bx + dw, by + bh * 0.12);
-      ctx.bezierCurveTo(bx + dw + 2, by + bh * 0.3, bx + dw + 2, by + bh * 0.7, bx + dw, by + bh * 0.88);
+      ctx.ellipse(cxE, cyE, rxE, bh / 2, 0, -Math.PI / 2.35, Math.PI / 2.35);
       ctx.stroke(); ctx.setLineDash([]);
       txt(on ? '끝 외배엽 능선' : '능선 없음', bx + dw + 7, by + bh * 0.5 + 4, T.figRed, 'left', true, 11);
       if (bead) {
         ctx.fillStyle = T.figAmber; ctx.strokeStyle = T.figAmber; ctx.lineWidth = 1.4;
-        ctx.beginPath(); ctx.arc(bx + dw - 10, by + bh * 0.5, 7, 0, 6.2832); ctx.globalAlpha = 0.6; ctx.fill();
+        ctx.beginPath(); ctx.arc(bx + dw - 12, by + bh * 0.5, 7, 0, 6.2832); ctx.globalAlpha = 0.6; ctx.fill();
         ctx.globalAlpha = 1; ctx.stroke();
         txt('FGF 구슬', bx + dw + 7, by + bh * 0.5 + 20, T.figAmber, 'left', false, 11);
       }
@@ -106,10 +105,11 @@ Sims.register('mj-limb-patterning-bench', {
       ctx.clearRect(0, 0, w, h);
       var lw = narrow ? w : w * 0.54;
       // 싹
-      var bx = narrow ? 44 : 50, by = 34, bh = narrow ? 92 : 112, bw = lw - bx - 96;
+      var bx = narrow ? 42 : 50, by = 34, bh = narrow ? 78 : 112, bw = lw - bx - (narrow ? 86 : 96);
       bud(T, bx, by, bw, bh);
       // D 곡선
-      var cx0 = narrow ? 46 : 52, cy0 = by + bh + 44, cw = lw - cx0 - (narrow ? 16 : 28), ch = h - cy0 - 36;
+      var cx0 = narrow ? 48 : 52, cy0 = by + bh + 44, cw = lw - cx0 - (narrow ? 16 : 28);
+      var ch = narrow ? 104 : h - cy0 - 36;
       var DMAX = 280;
       var CX = function (x) { return cx0 + x / W * cw; };
       var CY = function (d) { return cy0 + ch - Math.min(DMAX, d) / DMAX * ch; };
@@ -135,43 +135,47 @@ Sims.register('mj-limb-patterning-bench', {
       if (!S.started) txt('아직 기르지 않았다', cx0 + cw / 2, cy0 + ch / 2, T.figMuted, 'center', false, 12);
 
       // 뼈대
-      var rx = narrow ? 0 : lw + 6, ry = narrow ? 0 : 34, rw = narrow ? 0 : w - rx - 16, rh = narrow ? 0 : h - 60;
-      if (narrow) { return finish(); }
-      ctx.strokeStyle = T.figLine; ctx.lineWidth = 1;
-      ctx.beginPath(); ctx.moveTo(lw, 24); ctx.lineTo(lw, h - 16); ctx.stroke();
+      var rx, ry, rw, rh;
+      if (narrow) { rx = 8; ry = cy0 + ch + 50; rw = w - 16; rh = h - ry - 12; }
+      else {
+        rx = lw + 6; ry = 34; rw = w - rx - 16; rh = h - 60;
+        ctx.strokeStyle = T.figLine; ctx.lineWidth = 1;
+        ctx.beginPath(); ctx.moveTo(lw, 24); ctx.lineTo(lw, h - 16); ctx.stroke();
+      }
       txt('만들어진 뼈대', rx + rw / 2, ry - 6, T.figInk, 'center', true, 12);
       var sg = segs(), dg = digits();
       if (!S.started) { txt('기르기를 누르면 여기에 결과가 나온다', rx + rw / 2, ry + rh / 2, T.figMuted, 'center', false, 12); return finish(); }
-      var ox = rx + 26, oy = ry + 24, ch2 = rh - 60;
+      var ox = rx + 20, oy = ry + 20, ch2 = rh - 52, mid = oy + ch2 * 0.5;
       ctx.lineCap = 'round';
       if (sg.indexOf('위팔') >= 0) {
         ctx.strokeStyle = T.figInk; ctx.lineWidth = 11;
-        ctx.beginPath(); ctx.moveTo(ox, oy + ch2 * 0.5); ctx.lineTo(ox + 54, oy + ch2 * 0.5); ctx.stroke();
-        txt('위팔', ox + 27, oy + ch2 * 0.5 + 24, T.figMuted, 'center', false, 11);
+        ctx.beginPath(); ctx.moveTo(ox, mid); ctx.lineTo(ox + 50, mid); ctx.stroke();
+        txt('위팔', ox + 25, oy + ch2 + 14, T.figMuted, 'center', false, 11);
       }
       if (sg.indexOf('아래팔') >= 0) {
         ctx.strokeStyle = T.figInk; ctx.lineWidth = 8;
-        ctx.beginPath(); ctx.moveTo(ox + 58, oy + ch2 * 0.42); ctx.lineTo(ox + 108, oy + ch2 * 0.34); ctx.stroke();
-        ctx.beginPath(); ctx.moveTo(ox + 58, oy + ch2 * 0.58); ctx.lineTo(ox + 108, oy + ch2 * 0.66); ctx.stroke();
-        txt('아래팔', ox + 83, oy + ch2 * 0.5 + 34, T.figMuted, 'center', false, 11);
+        ctx.beginPath(); ctx.moveTo(ox + 54, mid - ch2 * 0.07); ctx.lineTo(ox + 98, mid - ch2 * 0.15); ctx.stroke();
+        ctx.beginPath(); ctx.moveTo(ox + 54, mid + ch2 * 0.07); ctx.lineTo(ox + 98, mid + ch2 * 0.15); ctx.stroke();
+        txt('아래팔', ox + 76, oy + ch2 + 14, T.figMuted, 'center', false, 11);
       }
       if (sg.indexOf('손') >= 0) {
-        if (!dg.length) txt('손가락이 생기지 않았다', ox + 150, oy + ch2 * 0.5, T.figMuted, 'left', false, 12);
-        var n = dg.length, hx = ox + 116;
+        if (!dg.length) txt('손가락이 생기지 않았다', ox + 112, mid, T.figMuted, 'left', false, 12);
+        var n = dg.length, hx = ox + 106, rr = narrow ? 9 : 11;
         for (var j = 0; j < n; j++) {
-          var fy = oy + ch2 * (0.12 + 0.76 * (n === 1 ? 0.5 : j / (n - 1)));
+          var fy = oy + ch2 * (0.08 + 0.84 * (n === 1 ? 0.5 : j / (n - 1)));
           ctx.strokeStyle = T.figInk; ctx.lineWidth = 6;
-          ctx.beginPath(); ctx.moveTo(hx, fy); ctx.lineTo(hx + 46, fy); ctx.stroke();
+          ctx.beginPath(); ctx.moveTo(hx, fy); ctx.lineTo(hx + 38, fy); ctx.stroke();
           ctx.fillStyle = T.figPanel; ctx.strokeStyle = T.figBlue; ctx.lineWidth = 1.4;
-          ctx.beginPath(); ctx.arc(hx + 60, fy, 11, 0, 6.2832); ctx.fill(); ctx.stroke();
-          txt(String(dg[j].id), hx + 60, fy + 4, T.figBlue, 'center', true, 12);
+          ctx.beginPath(); ctx.arc(hx + 52, fy, rr, 0, 6.2832); ctx.fill(); ctx.stroke();
+          txt(String(dg[j].id), hx + 52, fy + 4, T.figBlue, 'center', true, 12);
         }
-        txt('손가락 번호', hx + 60, oy + ch2 + 24, T.figMuted, 'center', false, 11);
+        txt('앞', hx + 52, oy + 2, T.figMuted, 'center', false, 10);
+        txt('손가락 번호', hx + 52, oy + ch2 + 14, T.figMuted, 'center', false, 11);
       } else if (S.done) {
-        txt('손까지 자라지 못했다', ox + 120, oy + ch2 * 0.5, T.figMuted, 'left', false, 12);
+        txt('손까지 자라지 못했다', ox + 112, mid, T.figMuted, 'left', false, 12);
       }
       ctx.lineCap = 'butt';
-      if (noDorsal) txt('등쪽 외배엽 없음 — Wnt7a 가 없어 Shh 가 약하고 등쪽 구조가 배쪽처럼 된다', rx + rw / 2, h - 22, T.figRed, 'center', false, 11);
+      if (noDorsal) txt('등쪽 외배엽 없음 — Wnt7a 가 없어 Shh 가 약하다', rx + rw / 2, ry + rh + 2, T.figRed, 'center', false, 11);
       return finish();
 
       function finish() {
@@ -193,7 +197,7 @@ Sims.register('mj-limb-patterning-bench', {
       format: function (v) { return v >= 25 ? '떼지 않음' : v + ' 시간'; }, onInput: function (v) { P.ta = v; restart(); } });
     SD.tz = api.slider({ id: 'mj-limb-patterning-bench-tz', label: '본래 ZPA 를 떼는 시각', min: 0, max: 25, step: 1, value: P.tz,
       format: function (v) { return v >= 25 ? '떼지 않음' : v + ' 시간'; }, onInput: function (v) { P.tz = v; restart(); } });
-    SD.gp = api.slider({ id: 'mj-limb-patterning-bench-gp', label: '옮겨 심는 자리 (0 % 가 뒤, 100 % 가 앞)', min: 0, max: 100, step: 5, value: P.gp,
+    SD.gp = api.slider({ id: 'mj-limb-patterning-bench-gp', label: '옮겨 심는 자리 (뒤 0 % → 앞 100 %)', min: 0, max: 100, step: 5, value: P.gp,
       format: function (v) { return v + ' %'; }, onInput: function (v) { P.gp = v; restart(); } });
     SD.gs = api.slider({ id: 'mj-limb-patterning-bench-gs', label: '옮겨 심는 ZPA 의 세포 수', min: 0, max: 200, step: 10, value: P.gs,
       format: function (v) { return v === 0 ? '이식 없음' : v + ' %'; }, onInput: function (v) { P.gs = v; restart(); } });

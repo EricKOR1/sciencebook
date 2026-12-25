@@ -144,7 +144,7 @@
         ctx.restore();
       }
       function gx(x0, w, n) { return x0 + 34 + (w - 46) * n / nmax(); }
-      function gy(y0, h, v, dec) { var e = Math.log(v) / Math.LN10; return y0 + h - 22 - (h - 48) * Math.max(0, Math.min(1, e / dec)); }
+      function gy(y0, h, v, dec) { var e = Math.log(v) / Math.LN10; return y0 + h - 36 - (h - 62) * Math.max(0, Math.min(1, e / dec)); }
       function grid(x0, y0, w, h, dec) {
         ctx.save(); ctx.strokeStyle = T.figLine; ctx.lineWidth = 1; ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody;
         for (var e = 0; e <= dec; e++) {
@@ -153,8 +153,8 @@
           ctx.textAlign = 'right'; ctx.fillText(e === 0 ? '1' : '10^' + e, x0 + 30, y + 4);
         }
         ctx.textAlign = 'center';
-        for (var n = 0; n <= nmax(); n += 2) ctx.fillText(n, gx(x0, w, n), y0 + h - 6);
-        ctx.fillText('난할 횟수 n', x0 + w / 2 + 10, y0 + h + 10);
+        for (var n = 0; n <= nmax(); n += 2) ctx.fillText(n, gx(x0, w, n), y0 + h - 20);
+        ctx.fillText('난할 횟수 n', x0 + w / 2 + 10, y0 + h - 6);
         ctx.restore();
       }
       function curve(x0, y0, w, h, dec, f, col, dash) {
@@ -177,12 +177,12 @@
         var X = gx(x0, w, N), Y = gy(y0, h, Math.pow(2, N) * pl, dec);
         ctx.beginPath(); ctx.arc(X, Y, 5, 0, 7); ctx.fillStyle = T.figBlue; ctx.fill();
         ctx.strokeStyle = T.figRed; ctx.lineWidth = 1.5; ctx.setLineDash([3, 3]);
-        ctx.beginPath(); ctx.moveTo(X, Y); ctx.lineTo(X, y0 + h - 22); ctx.stroke(); ctx.setLineDash([]);
+        ctx.beginPath(); ctx.moveTo(X, Y); ctx.lineTo(X, y0 + h - 36); ctx.stroke(); ctx.setLineDash([]);
         ctx.fillStyle = T.figRed; ctx.textAlign = 'center'; ctx.font = '600 12px ' + T.fontBody;
-        ctx.fillText('n = ' + N, X, y0 + h - 26);
+        ctx.fillText('n = ' + N, X, y0 + h - 40);
         var Xn = gx(x0, w, st.n);
         ctx.strokeStyle = T.figMuted; ctx.lineWidth = 1;
-        ctx.beginPath(); ctx.moveTo(Xn, y0 + 24); ctx.lineTo(Xn, y0 + h - 22); ctx.stroke();
+        ctx.beginPath(); ctx.moveTo(Xn, y0 + 24); ctx.lineTo(Xn, y0 + h - 36); ctx.stroke();
         ctx.fillStyle = T.figBlue; ctx.textAlign = 'left'; ctx.font = '12px ' + T.fontBody;
         ctx.fillText('세포 하나의 DNA 양(처음 a 의 배수)', x0 + 56, y0 + 36);
         ctx.restore();
@@ -197,7 +197,7 @@
         curve(x0, y0, w, h, dec, function (n) { return Math.pow(2, n / 3); }, T.figGreen);
         var Xn = gx(x0, w, st.n);
         ctx.save(); ctx.strokeStyle = T.figMuted; ctx.lineWidth = 1;
-        ctx.beginPath(); ctx.moveTo(Xn, y0 + 24); ctx.lineTo(Xn, y0 + h - 22); ctx.stroke();
+        ctx.beginPath(); ctx.moveTo(Xn, y0 + 24); ctx.lineTo(Xn, y0 + h - 36); ctx.stroke();
         ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'left';
         var items = [[T.figBlue, '세포 수 2^n'], [T.figRed, '세포 지름 µm'], [T.figGreen, '막 넓이 합(배)']];
         for (var i = 0; i < items.length; i++) {
