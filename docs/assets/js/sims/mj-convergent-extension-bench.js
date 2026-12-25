@@ -65,11 +65,14 @@
       + '넓이가 보존되므로 폭이 1/k 로 줄면 길이는 꼭 k 배가 된다. 읽기 값의 폭·길이를 곱해 보면 늘 처음 세포 수와 같다. '
       + '세포 색은 처음에 있던 줄을 나타낸다. 색이 섞여 갈수록 공간 삽입이 많이 일어난 것이다. '
       + '오른쪽 기록은 세포당 자리 바꿈 횟수(가로)에 대한 폭의 비(파랑)와 길이 배율(초록)이다. 붉은 점선은 자리 바꿈 횟수의 하한, 곧 폭의 비가 그 아래로 내려갈 수 없는 선이다. '
-      + '극성을 1 가까이 두면 파란 곡선이 이 선에 바짝 붙어 가장 적은 자리 바꿈으로 좁아지고, 극성을 0 으로 내리면(PCP 교란) 세포는 똑같이 바삐 자리를 바꾸는데 조직 모양은 그대로다. '
+      + '극성을 1 가까이 두면 파란 곡선이 이 선에 가장 가까워지고, 극성을 0 으로 내리면(PCP 교란) 세포는 똑같이 바삐 자리를 바꾸는데 조직 모양은 그대로다. '
+      + '다만 곡선이 이 선에 닿지는 않는다. 기본값에서 하한은 0.70 회인데 실제로는 1.2 회쯤 들고, 극성을 1 로 올려도 1.0 회 아래로는 내려가지 않는다. '
+      + '세포가 한 번에 한 줄씩만 건너가고 줄 하나가 사라지려면 그 줄의 세포가 모두 옮겨 가야 하기 때문이다 — 예제 7 이 말한 ‘하한이며 실제로는 더 많다’ 가 이것이다. '
+      + '그러니 이 횟수는 자리 바꿈을 어떻게 세는가에 달린 모형 값이고, 하한만이 기하에서 나온 값이다. '
       + '모양 변화 단추를 켜면 세포가 길이 방향으로 길쭉해지는 다른 방식이 더해진다. 이것은 공간 삽입과 달리 세포 배열을 바꾸지 않는다 — 색이 섞이지 않는 것으로 알 수 있다. 읽기 값의 폭·길이는 세포 수이므로, 모양 변화는 그림에만 나타난다.',
     init: function (api) {
       var T, st = { m0: 30, L0: 5, pol: 0.85, target: 9, rate: 0.5, shape: false, run: false, ar: 1 };
-      var rnd, S, cols, moves = 0, N = 0, hist = [], started = false;
+      var rnd, S, cols, moves = 0, N = 0, hist = [], started = false, sTg = null;
       var c = api.canvas({ aspect: function (w) { return w < 560 ? 1.3 : 0.58; }, label: '수렴 확장하는 조직과 폭·길이 기록 그래프' });
       var ctx = c.ctx;
       var rW = api.readout('폭 × 길이 = ');
@@ -84,14 +87,14 @@
         show();
       }
       api.slider({ id: 'mj-ce-m0', label: '처음 폭(세포 수)', min: 8, max: 48, step: 1, value: st.m0,
-        format: function (v) { return v + ' 개'; }, onInput: function (v) { st.m0 = +v; if (st.target > v - 2) st.target = v - 2; reset(); } });
+        format: function (v) { return v + ' 개'; }, onInput: function (v) { st.m0 = +v; if (st.target > v - 2) { st.target = v - 2; if (sTg) sTg.set(st.target); } reset(); } });
       api.slider({ id: 'mj-ce-l0', label: '처음 길이(세포 수)', min: 2, max: 10, step: 1, value: st.L0,
         format: function (v) { return v + ' 개'; }, onInput: function (v) { st.L0 = +v; reset(); } });
       var sPol = api.slider({ id: 'mj-ce-pol', label: '끼어들기의 극성', min: 0, max: 1, step: 0.05, value: st.pol,
         format: function (v) { return (+v).toFixed(2) + (+v === 0 ? ' (무작위)' : (+v === 1 ? ' (중앙–외측으로만)' : '')); }, onInput: function (v) { st.pol = +v; show(); } });
       api.slider({ id: 'mj-ce-rate', label: '끼어들기 확률(빠르기)', min: 0.1, max: 1, step: 0.05, value: st.rate,
         format: function (v) { return (+v).toFixed(2); }, onInput: function (v) { st.rate = +v; show(); } });
-      api.slider({ id: 'mj-ce-tg', label: '여기까지 좁아지면 멈춤', min: 2, max: 20, step: 1, value: st.target,
+      sTg = api.slider({ id: 'mj-ce-tg', label: '여기까지 좁아지면 멈춤', min: 2, max: 20, step: 1, value: st.target,
         format: function (v) { return '폭 ' + v + ' 개'; }, onInput: function (v) { st.target = +v; show(); } });
       var g1 = api.group();
       var bRun = api.button('시작', function (b) {
