@@ -142,7 +142,7 @@ Sims.register('mj-polyspermy-block', {
       if (w < 560) {
         var u = (h - 230) / 3;
         drawEgg({ x: 8, y: 48, w: w - 16, h: u });
-        drawCurves({ x: 36, y: 118 + u, w: w - 56, h: u });
+        drawCurves({ x: 34, y: 118 + u, w: w - 66, h: u });
         drawBars({ x: 8, y: 180 + 2 * u, w: w - 16, h: u });
       } else {
         var lw = Math.round(w * 0.42);

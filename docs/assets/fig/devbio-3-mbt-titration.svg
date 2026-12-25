@@ -45,8 +45,8 @@
   <circle cx="492" cy="101.5" r="4.6" style="fill:var(--fig-blue);stroke:var(--fig-panel);stroke-width:1.2"/>
   <circle cx="528" cy="101.5" r="4.6" style="fill:var(--fig-blue);stroke:var(--fig-panel);stroke-width:1.2"/>
   <circle cx="564" cy="101.5" r="4.6" style="fill:var(--fig-blue);stroke:var(--fig-panel);stroke-width:1.2"/>
-  <text x="484" y="135.5" text-anchor="end" class="devbio-3-mbt-titration-s" style="fill:var(--fig-blue)">4배체</text>
-  <text x="572" y="135.5" text-anchor="start" class="devbio-3-mbt-titration-s" style="fill:var(--fig-blue)">반수체</text>
+  <text x="484" y="135.5" text-anchor="end" class="devbio-3-mbt-titration-s" style="fill:var(--fig-blue);paint-order:stroke;stroke:var(--fig-paper);stroke-width:3.5">4배체</text>
+  <text x="572" y="135.5" text-anchor="start" class="devbio-3-mbt-titration-s" style="fill:var(--fig-blue);paint-order:stroke;stroke:var(--fig-paper);stroke-width:3.5">반수체</text>
   <line x1="528" y1="163.5" x2="528" y2="119.5" style="fill:none;stroke:var(--fig-amber);stroke-width:2"/>
   <polygon points="528,111.5 524,119.5 532,119.5" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
   <text x="528" y="181.5" text-anchor="middle" class="devbio-3-mbt-titration-b" style="fill:var(--fig-amber)">MBT (n = 12)</text>
