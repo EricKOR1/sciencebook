@@ -232,3 +232,4 @@
 - W 끝: devbio-4(1498줄). 시작: R devbio-4. 결정: 기울기 정량 도구($\lambda=\sqrt{D/k}$, $\sigma_x$)의 유도 주인은 devbio-4, devbio-5 는 가리키기만
 - W 끝: devbio-8(1499줄, 마무리 표 포함). 시작: R devbio-8
 - W 끝: devbio-7(1491줄). 집필 8개 전부 완료. 시작: R devbio-7. 결정: 상대 생장 표기는 aphys-1 의 '양의/등척/음의'
+- W 끝: devbio-1(1418줄, 소절 15개). **집필 8개 전부 완료**. 시작: R devbio-1. 결정: 기울기 정량의 층위(devbio-1 소개 / devbio-4 유도 / 나머지 가리킴)
