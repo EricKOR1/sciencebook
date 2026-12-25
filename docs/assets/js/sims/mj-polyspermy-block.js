@@ -149,7 +149,7 @@ Sims.register('mj-polyspermy-block', {
         drawEgg({ x: 8, y: 48, w: lw - 16, h: h - 58 });
         var rx = lw + 40, rw = w - rx - 34, hh = (h - 162) / 2;
         drawCurves({ x: rx, y: 76, w: rw, h: hh });
-        drawBars({ x: rx, y: 76 + hh + 80, w: rw, h: hh });
+        drawBars({ x: rx, y: 76 + hh + 80, w: rw, h: hh - 42 });
       }
     }
 
