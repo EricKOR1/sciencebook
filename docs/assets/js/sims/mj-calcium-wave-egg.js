@@ -138,8 +138,8 @@ Sims.register('mj-calcium-wave-egg', {
         var y = b.y + i * bh, o = items[i];
         txt(o.n, b.x, y + bh * 0.62, { z: 12 });
         var x0 = b.x + 152, wmax = b.w - 152;
-        seg(x0, y + bh * 0.5, x0 + wmax, y + bh * 0.5, T.figLine, 0.5);
         if (isFinite(o.v)) {
+          seg(x0, y + bh * 0.5, x0 + wmax, y + bh * 0.5, T.figLine, 0.5);
           var bwid = Math.max(2, wmax * o.v / mx);
           ctx.fillStyle = cols[i]; ctx.globalAlpha = 0.75;
           ctx.fillRect(x0, y + bh * 0.28, bwid, bh * 0.44); ctx.globalAlpha = 1;
