@@ -3,14 +3,13 @@
   <desc id="d-devbio-8-embryo-stages">접합자의 비대칭 가로 분열, 8분체, 원표피를 떼어 내는 접선 분열(16세포), 구형기, 심장형기를 왼쪽에서 오른쪽으로 늘어놓은 모식도. 단계마다 시기 이름과 세포 수를 적었다. 아래에 정단–기부 축(위아래)과 방사 축(안팎)을 따로 표시했다. 세포 수와 비율은 모식이다.</desc>
   <style>.devbio-8-embryo-stages-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .devbio-8-embryo-stages-cap{font-size:14px;fill:var(--fig-ink);font-weight:600} .devbio-8-embryo-stages-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .devbio-8-embryo-stages-m{font-size:13px;fill:var(--fig-ink)} .devbio-8-embryo-stages-n{font-size:13px;fill:var(--fig-muted)} .devbio-8-embryo-stages-s{font-size:13px;fill:var(--fig-muted)} .devbio-8-embryo-stages-sb{font-size:11px;fill:var(--fig-ink)} .devbio-8-embryo-stages-t{font-size:15px;fill:var(--fig-ink)} .devbio-8-embryo-stages-tag{font-size:12.5px;fill:var(--fig-ink)}</style>
   <defs><marker id="devbio-8-embryo-stages-ar" viewBox="0 0 8 7" refX="8" refY="3.5" markerWidth="8" markerUnits="userSpaceOnUse" markerHeight="7" orient="auto"><path d="M0,0 L8,3.5 L0,7 z" style="fill:var(--fig-ink)"/></marker><marker id="devbio-8-embryo-stages-ap" viewBox="0 0 8 7" refX="8" refY="3.5" markerWidth="8" markerUnits="userSpaceOnUse" markerHeight="7" orient="auto"><path d="M0,0 L8,3.5 L0,7 z" style="fill:var(--fig-accent)"/></marker></defs>
-  <ellipse cx="82.00" cy="126.00" rx="25.00" ry="56.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.4"/>
-  <line x1="57.00" y1="102.00" x2="107.00" y2="102.00" style="fill:none;stroke:var(--fig-line);stroke-width:1.4"/>
-  <rect x="57.00" y="71.00" width="50.00" height="31.00" rx="0" style="fill:var(--fig-soft-amber);stroke:none;stroke-width:0"/>
-  <ellipse cx="82.00" cy="126.00" rx="25.00" ry="56.00" style="fill:none;stroke:var(--fig-line);stroke-width:1.4"/>
-  <line x1="57.00" y1="102.00" x2="107.00" y2="102.00" style="fill:none;stroke:var(--fig-line);stroke-width:1.4"/>
-  <text x="82.00" y="90.00" text-anchor="middle" class="devbio-8-embryo-stages-tag">정단 세포</text>
-  <text x="82.00" y="134.00" text-anchor="middle" class="devbio-8-embryo-stages-tag">기부 세포</text>
-  <text x="82.00" y="152.00" text-anchor="middle" class="devbio-8-embryo-stages-tag">(더 크다)</text>
+  <ellipse cx="82.00" cy="126.00" rx="40.00" ry="64.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.4"/>
+  <path d="M 44,106 A 40,64 0 0 1 120,106 Z" style="fill:var(--fig-soft-amber);stroke:none;stroke-width:0"/>
+  <ellipse cx="82.00" cy="126.00" rx="40.00" ry="64.00" style="fill:none;stroke:var(--fig-line);stroke-width:1.4"/>
+  <line x1="44.00" y1="106.00" x2="120.00" y2="106.00" style="fill:none;stroke:var(--fig-line);stroke-width:1.4"/>
+  <text x="82.00" y="98.00" text-anchor="middle" class="devbio-8-embryo-stages-tag">정단 세포</text>
+  <text x="82.00" y="144.00" text-anchor="middle" class="devbio-8-embryo-stages-tag">기부 세포</text>
+  <text x="82.00" y="162.00" text-anchor="middle" class="devbio-8-embryo-stages-tag">(더 크다)</text>
   <circle cx="220.00" cy="104.00" r="35.00" style="fill:var(--fig-soft-blue);stroke:var(--fig-line);stroke-width:1.4"/>
   <path d="M 185,104 A 35,35 0 0 1 255,104 Z" style="fill:var(--fig-soft-amber);stroke:var(--fig-line);stroke-width:1.4"/>
   <line x1="185.00" y1="104.00" x2="255.00" y2="104.00" style="fill:none;stroke:var(--fig-line);stroke-width:1.4"/>

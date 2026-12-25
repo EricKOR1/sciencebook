@@ -2,16 +2,18 @@
 Sims.register('mj-gradient-precision-bench', {
   title: '기울기 읽기 실험대 — 잡음과 위치 정밀도',
   caption: '기울기 c(x) = c0 exp(−x/λ) 를 핵이 읽어 문턱 cθ 와 견준다. 핵 안 분자 수가 유한하므로 읽은 농도는 ' +
-    '상대 흔들림 1/√(N·m) 로 흔들리고(m 은 평균 낸 이웃 핵 수), 그 흔들림이 λ 를 곱해 위치 오차가 된다. ' +
+    '상대 흔들림 1/√(N·m) 로 흔들리고(m 은 평균 낸 이웃 핵 수), 그 흔들림에 λ 를 곱한 값이 위치 오차의 바닥이다. ' +
     '‘배아 20개 재기’ 를 누르면 배아마다 켜진 핵의 수로 경계 위치를 재어 아래 칸에 쌓는다(처음에는 비어 있다). ' +
-    '점선은 분자 수만으로 정해지는 바닥 σ(위치) = λ/√(N·m) 이고, 힐 계수 n 은 경계 폭 4.394λ/n 를 정한다. ' +
-    '핵 사이 간격은 6.7 µm 로 고정했고, 난수 씨앗을 고정해 같은 설정이면 늘 같은 결과가 나온다. ' +
-    '비례 맞춤을 켜면 λ 가 배아 길이에 비례해 커져 %EL 경계가 보존되고, 끄면 L 을 키울 때 %EL 경계가 앞으로 밀린다. ' +
+    '점선은 분자 수만으로 정해지는 바닥 σ(위치) = λ/√(N·m) 이다. 잰 흩어짐은 이 바닥보다 늘 크다 — 켜짐을 힐 함수의 확률로 정하므로 ' +
+    '경계 폭 4.394λ/n 이 함께 섞이기 때문이다. 힐 계수 n 을 올리면 둘이 가까워진다. ' +
+    '본문 ⑨ 의 ‘관측이 예측의 절반’ 은 실제 배아가 시간·공간 평균으로 바닥 쪽으로 더 내려간다는 뜻이다. ' +
+    '핵 사이 간격 6.7 µm, 배아 길이 500 µm 로 고정했다. 난수 씨앗을 고정해 같은 설정이면 늘 같은 결과가 나온다. ' +
+    '기울기의 모양과 비례 조절은 발생생물학 1 의 「모르포겐 기울기와 문턱 읽기」가 맡는다 — 여기서는 잡음과 위치 정밀도만 본다. ' +
     '측정 잡음·전사 폭발·시간 평균은 넣지 않은 단순 모형이다.',
   init: function (api) {
-    var D0 = { lam: 100, Dc: 5, N: 660, cth: 0.09, n: 5, m: 1, L: 500, scale: 0 };
+    var D0 = { lam: 100, Dc: 5, N: 660, cth: 0.09, n: 5, m: 1 };
     var P = {}; Object.keys(D0).forEach(function (k) { P[k] = D0[k]; });
-    var SP = 6.7;                       // 핵 사이 간격 (µm)
+    var SP = 6.7, L = 500;              // 핵 사이 간격·배아 길이 (µm, 고정)
     var rec = [];                       // 잰 배아들의 경계 위치 (µm)
     var seed = 20251225;
 
@@ -27,9 +29,8 @@ Sims.register('mj-gradient-precision-bench', {
         rPr = api.readout('농도 잡음만의 위치 오차 (바닥)  '), rW = api.readout('힐 경계 폭  '),
         rM = api.readout('잰 배아  '), rB = api.readout('경계 평균  ');
 
-    function lamEff() { return P.scale ? P.lam * P.L / 500 : P.lam; }
-    function nnuc() { return Math.floor(P.L / SP) + 1; }
-    function conc(x) { return Math.exp(-x / lamEff()); }
+    function nnuc() { return Math.floor(L / SP) + 1; }
+    function conc(x) { return Math.exp(-x / P.lam); }
     function sigRel(c) {                               // 그 농도에서의 상대 흔들림
       var N = P.N * c / P.cth;
       if (!(N > 0)) N = 1e-6;
@@ -64,7 +65,7 @@ Sims.register('mj-gradient-precision-bench', {
       var ph1 = (h - padT - padB - gapY) * 0.56, ph2 = (h - padT - padB - gapY) * 0.44;
       var x0 = padL, pw = w - padL - padR, y1 = padT, y2 = padT + ph1 + gapY;
       var LO = Math.min(0.01, P.cth / 3), HI = 1.2;
-      var X = function (x) { return x0 + x / P.L * pw; };
+      var X = function (x) { return x0 + x / L * pw; };
       var Y1 = function (c) { var l = Math.log(Math.max(LO, Math.min(HI, c))); return y1 + ph1 - (l - Math.log(LO)) / (Math.log(HI) - Math.log(LO)) * ph1; };
       var Y2 = function (v) { return y2 + ph2 - v * ph2; };
 
@@ -81,13 +82,13 @@ Sims.register('mj-gradient-precision-bench', {
 
       // 평균 기울기
       ctx.strokeStyle = T.figBlue; ctx.lineWidth = 2.2; ctx.beginPath();
-      for (var i = 0; i <= 120; i++) { var xx = P.L * i / 120; var p = Y1(conc(xx)); if (i) ctx.lineTo(X(xx), p); else ctx.moveTo(X(xx), p); }
+      for (var i = 0; i <= 120; i++) { var xx = L * i / 120; var p = Y1(conc(xx)); if (i) ctx.lineTo(X(xx), p); else ctx.moveTo(X(xx), p); }
       ctx.stroke();
       // 잡음 띠 (±1σ)
       ctx.strokeStyle = T.figBlue; ctx.lineWidth = 1; ctx.setLineDash([3, 3]);
       [1, -1].forEach(function (s) {
         ctx.beginPath();
-        for (var i = 0; i <= 120; i++) { var xx = P.L * i / 120, c = conc(xx); var p = Y1(c * (1 + s * sigRel(c))); if (i) ctx.lineTo(X(xx), p); else ctx.moveTo(X(xx), p); }
+        for (var i = 0; i <= 120; i++) { var xx = L * i / 120, c = conc(xx); var p = Y1(c * (1 + s * sigRel(c))); if (i) ctx.lineTo(X(xx), p); else ctx.moveTo(X(xx), p); }
         ctx.stroke();
       });
       ctx.setLineDash([]);
@@ -96,14 +97,14 @@ Sims.register('mj-gradient-precision-bench', {
       ctx.beginPath(); ctx.moveTo(x0, Y1(P.cth)); ctx.lineTo(x0 + pw, Y1(P.cth)); ctx.stroke(); ctx.setLineDash([]);
       txt('문턱 cθ = ' + P.cth.toFixed(2), x0 + pw - 4, Y1(P.cth) - 6, T.figRed, 'right', true, 11);
       // 문턱이 정하는 경계
-      var xth = lamEff() * Math.log(1 / P.cth);
-      if (xth <= P.L) {
+      var xth = P.lam * Math.log(1 / P.cth);
+      if (xth <= L) {
         ctx.strokeStyle = T.figRed; ctx.lineWidth = 1.1; ctx.setLineDash([3, 3]);
         ctx.beginPath(); ctx.moveTo(X(xth), Y1(P.cth)); ctx.lineTo(X(xth), y1 + ph1); ctx.stroke(); ctx.setLineDash([]);
       }
       // 핵 한 줄
       var yn = y1 + ph1 + 11;
-      for (var k = 0; k * SP <= P.L; k++) {
+      for (var k = 0; k * SP <= L; k++) {
         ctx.beginPath(); ctx.arc(X(k * SP), yn, 2.2, 0, 6.2832);
         ctx.fillStyle = T.figSoftBlue || T.figPanel; ctx.fill();
         ctx.strokeStyle = T.figMuted; ctx.lineWidth = 0.7; ctx.stroke();
@@ -117,7 +118,7 @@ Sims.register('mj-gradient-precision-bench', {
       txt('켜짐 확률', x0 + 4, y2 - 6, T.figMuted, 'left', false, 11);
       ctx.strokeStyle = T.figViolet; ctx.lineWidth = 2.2; ctx.beginPath();
       for (var j = 0; j <= 160; j++) {
-        var xv = P.L * j / 160, cc = conc(xv);
+        var xv = L * j / 160, cc = conc(xv);
         var th = Math.pow(cc, P.n) / (Math.pow(cc, P.n) + Math.pow(P.cth, P.n));
         if (j) ctx.lineTo(X(xv), Y2(th)); else ctx.moveTo(X(xv), Y2(th));
       }
@@ -128,7 +129,7 @@ Sims.register('mj-gradient-precision-bench', {
         var bins = {}, mx = 0;
         rec.forEach(function (v) { var b = Math.round(v / SP); bins[b] = (bins[b] || 0) + 1; if (bins[b] > mx) mx = bins[b]; });
         Object.keys(bins).forEach(function (b) {
-          var cnt = bins[b], bw = Math.max(3, pw / (P.L / SP) - 1.5);
+          var cnt = bins[b], bw = Math.max(3, pw / (L / SP) - 1.5);
           var hgt = cnt / Math.max(3, mx) * ph2 * 0.72;
           ctx.fillStyle = T.figGreen;
           ctx.globalAlpha = 0.55;
@@ -139,31 +140,35 @@ Sims.register('mj-gradient-precision-bench', {
         txt('아직 잰 배아가 없다 — 단추를 눌러 재어 보자', x0 + pw / 2, y2 + ph2 / 2 + 4, T.figMuted, 'center', false, 12);
       }
       // 바닥 σ 표시
-      var floor = lamEff() / Math.sqrt(P.N * P.m);
-      if (xth <= P.L) {
+      var floor = P.lam / Math.sqrt(P.N * P.m);
+      if (xth <= L) {
         ctx.strokeStyle = T.figAmber; ctx.lineWidth = 1.6; ctx.setLineDash([2, 3]);
-        ctx.beginPath(); ctx.moveTo(X(Math.max(0, xth - floor)), y2 + ph2 - 5); ctx.lineTo(X(Math.min(P.L, xth + floor)), y2 + ph2 - 5); ctx.stroke(); ctx.setLineDash([]);
-        txt('바닥 ±λ/√(N·m)', X(xth), y2 + ph2 - 10, T.figAmber, 'center', false, 11);
+        ctx.beginPath(); ctx.moveTo(X(Math.max(0, xth - floor)), y2 + ph2 - 5); ctx.lineTo(X(Math.min(L, xth + floor)), y2 + ph2 - 5); ctx.stroke(); ctx.setLineDash([]);
+        ctx.font = '11px ' + T0.fontBody;
+        var lw = ctx.measureText('바닥 ±λ/√(N·m)').width + 8;
+        ctx.fillStyle = T.figPanel; ctx.globalAlpha = 0.88;
+        ctx.fillRect(X(xth) - lw / 2, y2 + ph2 - 22, lw, 15); ctx.globalAlpha = 1;
+        txt('바닥 ±λ/√(N·m)', X(xth), y2 + ph2 - 11, T.figAmber, 'center', false, 11);
       }
       // 가로축
-      var step = P.L > 520 ? 100 : 100;
-      for (var t = 0; t <= P.L + 0.5; t += step) {
+      var step = 100;
+      for (var t = 0; t <= L + 0.5; t += step) {
         ctx.strokeStyle = T.figLine; ctx.beginPath(); ctx.moveTo(X(t), y2 + ph2); ctx.lineTo(X(t), y2 + ph2 + 4); ctx.stroke();
         txt(String(Math.round(t)), X(t), y2 + ph2 + 17, T.figMuted, 'center', false, 11);
       }
       txt('앞 극에서의 거리 (µm)', x0 + pw / 2, y2 + ph2 + 34, T.figMuted, 'center', false, 11);
 
       // 값판
-      var k = P.Dc / (lamEff() * lamEff());
+      var k = P.Dc / (P.lam * P.lam);
       rK.set('k = D/λ² = ' + k.toExponential(2) + ' /s   →   1/k ≈ ' + (1 / k / 60).toFixed(1) + '분');
       var sg = sigRel(P.cth);
       rNz.set('문턱 자리에서 σ(c)/c = ' + (sg * 100).toFixed(1) + ' %   (분자 ' + Math.round(P.N) + '개, 평균 ' + P.m + '핵)');
-      rPr.set('λ·σ(c)/c = ' + floor.toFixed(1) + ' µm = ' + (floor / P.L * 100).toFixed(2) + ' %EL = 핵 ' + (floor / SP).toFixed(2) + '줄');
-      var bw2 = 4.394 * lamEff() / P.n;
-      rW.set('4.394λ/n = ' + bw2.toFixed(0) + ' µm = ' + (bw2 / P.L * 100).toFixed(1) + ' %EL = 핵 ' + (bw2 / SP).toFixed(1) + '줄');
+      rPr.set('λ·σ(c)/c = ' + floor.toFixed(1) + ' µm = ' + (floor / L * 100).toFixed(2) + ' %EL = 핵 ' + (floor / SP).toFixed(2) + '줄');
+      var bw2 = 4.394 * P.lam / P.n;
+      rW.set('4.394λ/n = ' + bw2.toFixed(0) + ' µm = ' + (bw2 / L * 100).toFixed(1) + ' %EL = 핵 ' + (bw2 / SP).toFixed(1) + '줄');
       rM.set(rec.length ? rec.length + '개   잰 σ(위치) = ' + (st ? st.sd.toFixed(1) + ' µm = 핵 ' + (st.sd / SP).toFixed(2) + '줄' : '–') : '0개 (기록이 비어 있다)');
-      rB.set(st ? st.mu.toFixed(1) + ' µm = ' + (st.mu / P.L * 100).toFixed(1) + ' %EL   (문턱이 정하는 자리 ' + (xth / P.L * 100).toFixed(1) + ' %EL)'
-        : '문턱이 정하는 자리 ' + (xth / P.L * 100).toFixed(1) + ' %EL');
+      rB.set(st ? st.mu.toFixed(1) + ' µm = ' + (st.mu / L * 100).toFixed(1) + ' %EL   (문턱이 정하는 자리 ' + (xth / L * 100).toFixed(1) + ' %EL)'
+        : '문턱이 정하는 자리 ' + (xth / L * 100).toFixed(1) + ' %EL');
     }
 
     function reset(keep) { rec = []; seed = 20251225; draw(); }
@@ -176,13 +181,11 @@ Sims.register('mj-gradient-precision-bench', {
     S.cth = api.slider({ id: 'mj-gradient-precision-bench-cth', label: '문턱 농도 cθ/c0', min: 0.02, max: 0.5, step: 0.01, value: P.cth, format: function (v) { return v.toFixed(2); }, onInput: function (v) { P.cth = v; reset(); } });
     S.n = api.slider({ id: 'mj-gradient-precision-bench-hill', label: '힐 계수 n', min: 1, max: 20, step: 1, value: P.n, format: function (v) { return String(v); }, onInput: function (v) { P.n = v; reset(); } });
     S.m = api.slider({ id: 'mj-gradient-precision-bench-m', label: '평균 낼 이웃 핵 수 m', min: 1, max: 25, step: 1, value: P.m, format: function (v) { return String(v); }, onInput: function (v) { P.m = v; reset(); } });
-    S.L = api.slider({ id: 'mj-gradient-precision-bench-l', label: '배아 길이 L (µm)', min: 400, max: 600, step: 10, value: P.L, format: function (v) { return v + ' µm'; }, onInput: function (v) { P.L = v; reset(); } });
 
     var g = api.group();
     api.button('배아 20개 재기', function () { add(20); }, { primary: true, parent: g });
     api.button('한 배아 더', function () { add(1); }, { parent: g });
     api.button('기록 지우기', function () { reset(); }, { parent: g });
-    api.button('비례 맞춤 켜기 / 끄기', function () { P.scale = P.scale ? 0 : 1; reset(); }, { toggle: true, parent: g });
     api.button('처음 값으로', function () { Object.keys(D0).forEach(function (k) { P[k] = D0[k]; if (S[k]) S[k].set(D0[k]); }); reset(); }, { parent: g });
 
     api.onResize(draw); api.onTheme(draw);

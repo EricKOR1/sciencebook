@@ -2,12 +2,12 @@
 Sims.register('mj-turing-pattern-bench', {
   title: '튜링 무늬 실험대 — 확산이 만드는 불안정',
   caption: '활성제 u 와 억제제 v 의 요동에 대해 du/dt = f_u·u + f_v·v − u³/3 + D_u∇²u, dv/dt = g_u·u + g_v·v + D_v∇²v 를 영유출 경계에서 적분한다(u, v 는 균일 정류 상태로부터의 벗어남, −u³/3 은 진폭을 묶어 두는 포화항이라 선형 안정성에는 영향이 없다). ' +
-    '활성제의 확산 계수는 0.10 μm²/s 로 고정하고 확산비 d = D_v/D_u 만 바꾼다. 처음 값은 d = 1.5 로 네 조건 가운데 (ⅲ)이 깨져 있어 무늬가 생기지 않는다 — d 를 임계값 위로 올려 보라. ' +
+    '활성제의 확산 계수는 0.10 μm²/s 로 고정하고 확산비 d = D_v/D_u 만 바꾼다. 처음 값은 d = 1.2 로 네 조건 가운데 (ⅲ)이 깨져 있어 무늬가 생기지 않는다 — d 를 임계값 위로 올려 보라. ' +
     '오른쪽 위의 성장률 곡선에 양수 구간이 열리는 순간이 무늬가 생기기 시작하는 때이고, 오른쪽 아래의 스펙트럼에서 측정한 지배 파장이 선형 안정성의 예측과 맞는지 볼 수 있다. ' +
     '「영역 2배」를 누르면 간격은 그대로이고 봉우리 수만 느는 튜링 무늬의 지문이 보인다. 초기 잡음의 난수 씨앗은 고정되어 있어 같은 설정이면 늘 같은 무늬가 나온다. 반응 항을 1차까지만 쓴 설명용 모형이다.',
   init: function (api) {
     var DU = 0.10;                                  // μm^2/s
-    var D0 = { fu: 0.8, fv: -1.0, gu: 1.0, gv: -1.2, d: 1.5, L: 1.5, noise: 1.0 };
+    var D0 = { fu: 0.8, fv: -1.0, gu: 1.0, gv: -1.2, d: 1.2, L: 1.5, noise: 1.0 };
     var P = { fu: D0.fu, fv: D0.fv, gu: D0.gu, gv: D0.gv, d: D0.d, L: D0.L, noise: D0.noise };
     var two = true, N = 64, u = null, v = null, tsec = 0, started = false, spec = null, fcount = 0;
     var bufU = null, bufV = null;
@@ -280,6 +280,8 @@ Sims.register('mj-turing-pattern-bench', {
       if ((fcount++ % 8) === 0) spec = spectrum();
       draw();
     });
+
+    loop.pause();                                   // 처음에는 멈춘 채로 — 기록 그래프가 비어 있어야 한다
 
     var SD = {};
     function sl(key, label, min, max, st, fmt) {

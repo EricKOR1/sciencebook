@@ -115,7 +115,7 @@ Sims.register('mj-organizer-graft-sim', {
     }
 
     function drawCurves(T, x0, y0, w, h, S) {
-      var padL = 48, padB = 34, padT = 18, padR = 14;
+      var padL = 48, padB = 60, padT = 18, padR = 14;
       var px = x0 + padL, py = y0 + padT, pw = w - padL - padR, ph = h - padT - padB;
       var ymax = 2.4;
       var X = function (i) { return px + pw * i / (N - 1); };
@@ -139,7 +139,9 @@ Sims.register('mj-organizer-graft-sim', {
         for (var i = 0; i < N; i++) { if (i) ctx.lineTo(X(i), Y(arr[i])); else ctx.moveTo(X(i), Y(arr[i])); }
         ctx.stroke(); ctx.setLineDash([]);
       }
-      curve(S.AT, T.figAmber, 1.8, [4, 3]);
+      var A5 = new Float64Array(N);
+      for (var q = 0; q < N; q++) A5[q] = S.AT[q] / 5;
+      curve(A5, T.figAmber, 1.8, [4, 3]);
       curve(S.BT, T.figMuted, 1.8, [8, 5]);
       curve(S.B, T.figBlue, 2.8);
       // 문턱선
@@ -149,10 +151,10 @@ Sims.register('mj-organizer-graft-sim', {
         txt(T, t[1], px + pw - 4, Y(t[0]) - 4, T.figRed, 'right', false, 11);
       });
       txt(T, '자유 BMP', px + 6, py + 14, T.figBlue, 'left', true, 11);
-      txt(T, '길항제 총량(자름)', px + 6, py + 30, T.figAmber, 'left', false, 11);
+      txt(T, '길항제 총량 × 1/5', px + 6, py + 30, T.figAmber, 'left', false, 11);
       txt(T, '총 BMP', px + 6, py + 46, T.figMuted, 'left', false, 11);
       // 운명 띠
-      var by = py + ph + 26, bh = 20;
+      var by = py + ph + 32, bh = 20;
       for (var i2 = 0; i2 < N; i2++) {
         ctx.fillStyle = fateCol(T, S.fate[i2]);
         ctx.fillRect(X(i2) - pw / (2 * N), by, pw / N + 1, bh);
@@ -162,7 +164,7 @@ Sims.register('mj-organizer-graft-sim', {
     }
 
     function drawSection(T, x0, y0, w, h, S) {
-      var cx = x0 + w / 2, cy = y0 + h / 2, rr = Math.min(w, h) / 2 - 34;
+      var cx = x0 + w / 2, cy = y0 + h / 2 + 10, rr = Math.min(w, h) / 2 - 46;
       // 운명을 입힌 둘레 고리
       for (var i = 0; i < N; i++) {
         var a0 = Math.PI - 2 * Math.PI * i / N - Math.PI / N;     // θ=0 → 왼쪽(등쪽)
@@ -177,8 +179,8 @@ Sims.register('mj-organizer-graft-sim', {
       ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.6; ctx.stroke();
       ctx.beginPath(); ctx.arc(cx, cy, rr * 0.76, 0, 6.2832);
       ctx.strokeStyle = T.figMuted; ctx.lineWidth = 1.2; ctx.stroke();
-      txt(T, '등쪽', cx - rr - 6, cy + 4, T.figInk, 'right', true, 12);
-      txt(T, '배쪽', cx + rr + 6, cy + 4, T.figInk, 'left', true, 12);
+      txt(T, '등쪽', cx - rr - 14, cy + 4, T.figInk, 'right', true, 12);
+      txt(T, '배쪽', cx + rr + 14, cy + 4, T.figInk, 'left', true, 12);
       // 길항제 분비원 표시
       var size = P.size * Math.PI / 180, org = P.pos * Math.PI / 180;
       var srcs = mode === 'uv' ? [] : (mode === 'li' ? [[0, 2 * Math.PI]] : (mode === 'graft' ? [[org, size], [org + Math.PI, size]] : [[org, size]]));
@@ -191,7 +193,7 @@ Sims.register('mj-organizer-graft-sim', {
       // 범례
       var lg = [[0, '신경판'], [1, '신경판 경계'], [2, '표피']];
       lg.forEach(function (it, q) {
-        var ly = y0 + 14 + q * 20;
+        var ly = y0 + 28 + q * 20;
         ctx.fillStyle = fateCol(T, it[0]); ctx.strokeStyle = fateEdge(T, it[0]); ctx.lineWidth = 1.3;
         ctx.fillRect(x0 + 6, ly - 10, 18, 13); ctx.strokeRect(x0 + 6, ly - 10, 18, 13);
         txt(T, it[1], x0 + 30, ly + 1, T.figInk, 'left', false, 11);

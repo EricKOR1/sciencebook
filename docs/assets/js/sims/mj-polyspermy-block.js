@@ -2,7 +2,7 @@
 Sims.register('mj-polyspermy-block', {
   title: '다수정 차단의 경쟁 — 빠른 차단이 메우는 빈 시간',
   caption: '정자 농도와 융합 효율을 바꾸어 융합 빈도를 조절하고, ‘빠른 차단 끄기’를 눌러 보자. 빠른 차단을 끄면 겉질 반응이 완성되기까지 수십 초 동안 둘째 정자가 들어올 수 있어 다수정 비율이 크게 오른다. ' +
-    '모형: 충돌 빈도는 n σ v(σ 는 지름 100 µm 난자의 단면적, v = 200 µm/s), 충돌은 푸아송 과정이고 첫 융합 확률은 효율 그대로다. 첫 융합 뒤에는 차단 정도 B(t)만큼 융합 확률이 줄어, 빠른 차단은 t_fast 에서 계단으로, 느린 차단은 t_slow 에 걸쳐 S자로 선다(둘 가운데 큰 쪽이 B). ' +
+    '모형: 충돌 빈도는 n σ v(σ 는 지름 100 µm 난자의 단면적, v = 200 µm/s), 충돌은 푸아송 과정이고 첫 융합 확률은 효율 그대로다. 첫 융합 뒤에는 차단 정도 B(t)만큼 융합 확률이 줄어, 빠른 차단은 서는 시각에서 계단으로, 느린 차단은 완성 시각에 걸쳐 S자로 선다(둘 가운데 큰 쪽이 B). ' +
     '막 전위 곡선과 겉질 반응 곡선은 축과 모양만 맞춘 모식이며, 난수 씨앗은 고정되어 있어 같은 설정이면 늘 같은 결과가 나온다. 관찰 창은 첫 충돌부터 180초다.',
   init: function (api) {
     var ID = 'mj-polyspermy-block';
@@ -90,7 +90,7 @@ Sims.register('mj-polyspermy-block', {
         ctx.lineTo(sx + 11 * Math.cos(a), sy + 11 * Math.sin(a));
         ctx.strokeStyle = T.figBlue; ctx.lineWidth = 1.2; ctx.stroke();
       }
-      txt('융합한 정자 ' + k + '개', cx, cy - R - 16, { a: 'center', b: 1, z: 14, c: col });
+      txt('융합한 정자 ' + k + '개', cx, cy - R - 22, { a: 'center', b: 1, z: 14, c: col });
       txt('t = ' + anim.t.toFixed(1) + ' s', b.x + 8, b.y + b.h - 10, { z: 12, c: T.figMuted });
       txt(k >= 2 ? '다수정 — 중심체가 둘이 된다' : (k === 1 ? '정상 수정' : '아직 수정되지 않음'),
         b.x + b.w - 8, b.y + b.h - 10, { a: 'right', z: 12, c: col });
@@ -116,10 +116,10 @@ Sims.register('mj-polyspermy-block', {
       ctx.beginPath(); ctx.setLineDash([6, 4]);
       for (i = 0; i <= 200; i++) { t = Math.pow(10, -2 + 5 * i / 200); x = X(t); y = YF(slowB(t)); if (i) ctx.lineTo(x, y); else ctx.moveTo(x, y); }
       ctx.strokeStyle = T.figRed; ctx.lineWidth = 2.4; ctx.stroke(); ctx.setLineDash([]);
-      if (st.fast) { seg(X(tf()), b.y, X(tf()), b.y + b.h, T.figGreen, 1.6, [5, 4]); txt('t_fast', X(tf()) + 4, b.y + 14, { z: 11, c: T.figGreen }); }
+      if (st.fast) { seg(X(tf()), b.y, X(tf()), b.y + b.h, T.figGreen, 1.6, [5, 4]); txt('빠른 차단', X(tf()) + 4, b.y + 14, { z: 11, c: T.figGreen }); }
       else txt('빠른 차단 꺼짐 — 막 전위가 뒤집히지 않는다', b.x + 8, b.y + 16, { z: 12, c: T.figMuted });
       seg(X(st.ts), b.y, X(st.ts), b.y + b.h, T.figAmber, 1.6, [5, 4]);
-      txt('t_slow', X(st.ts) + 4, b.y + b.h - 8, { z: 11, c: T.figAmber });
+      txt('느린 차단', X(st.ts) + 4, b.y + b.h - 8, { z: 11, c: T.figAmber });
     }
 
     function drawBars(b) {
@@ -140,10 +140,10 @@ Sims.register('mj-polyspermy-block', {
       T = api.tokens(); var w = cv.w, h = cv.h;
       ctx.clearRect(0, 0, w, h); ctx.textBaseline = 'alphabetic';
       if (w < 560) {
-        var u = (h - 200) / 3;
+        var u = (h - 230) / 3;
         drawEgg({ x: 8, y: 48, w: w - 16, h: u });
-        drawCurves({ x: 36, y: 48 + u + 68, w: w - 56, h: u });
-        drawBars({ x: 8, y: 48 + 2 * u + 128, w: w - 16, h: u });
+        drawCurves({ x: 36, y: 118 + u, w: w - 56, h: u });
+        drawBars({ x: 8, y: 180 + 2 * u, w: w - 16, h: u });
       } else {
         var lw = Math.round(w * 0.42);
         drawEgg({ x: 8, y: 48, w: lw - 16, h: h - 58 });
@@ -168,8 +168,8 @@ Sims.register('mj-polyspermy-block', {
 
     api.slider({ id: ID + '-conc', label: '정자 농도', min: 4, max: 7, step: 0.1, value: st.lc, format: conc, onInput: function (v) { st.lc = v; upd(); } });
     api.slider({ id: ID + '-eff', label: '융합 효율', min: 0.01, max: 1, step: 0.01, value: st.eff, format: function (v) { return v.toFixed(2); }, onInput: function (v) { st.eff = v; upd(); } });
-    api.slider({ id: ID + '-tf', label: '빠른 차단이 서는 시간 t_fast', min: -2, max: 0.477, step: 0.023, value: st.ltf, format: function (v) { var x = Math.pow(10, v); return (x < 0.1 ? x.toFixed(3) : x < 1 ? x.toFixed(2) : x.toFixed(2)) + ' s'; }, onInput: function (v) { st.ltf = v; upd(); } });
-    api.slider({ id: ID + '-ts', label: '느린 차단이 완성되는 시간 t_slow', min: 5, max: 120, step: 5, value: st.ts, format: function (v) { return v + ' s'; }, onInput: function (v) { st.ts = v; upd(); } });
+    api.slider({ id: ID + '-tf', label: '빠른 차단이 서는 시각', min: -2, max: 0.477, step: 0.023, value: st.ltf, format: function (v) { var x = Math.pow(10, v); return (x < 0.1 ? x.toFixed(3) : x < 1 ? x.toFixed(2) : x.toFixed(2)) + ' s'; }, onInput: function (v) { st.ltf = v; upd(); } });
+    api.slider({ id: ID + '-ts', label: '느린 차단이 완성되는 시각', min: 5, max: 120, step: 5, value: st.ts, format: function (v) { return v + ' s'; }, onInput: function (v) { st.ts = v; upd(); } });
     var g = api.group();
     var bt = api.button('빠른 차단 끄기', function () {
       st.fast = !st.fast; bt.textContent = st.fast ? '빠른 차단 끄기' : '빠른 차단 켜기'; upd();

@@ -65,11 +65,13 @@
   <line x1="153.6" y1="430" x2="346" y2="430" style="fill:none;stroke:var(--fig-green);stroke-width:1.5"/>
   <line x1="346" y1="430" x2="346" y2="411" style="fill:none;stroke:var(--fig-green);stroke-width:1.5"/>
   <polygon points="346,403 342,411 350,411" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
+  <rect x="159.9" y="411" width="179.7" height="18" rx="0" style="fill:var(--fig-paper);stroke:none;stroke-width:0"/>
   <text x="249.8" y="424" text-anchor="middle" class="devbio-4-gap-gene-circuit-s" style="fill:var(--fig-green)">허치백이 낮은 농도에서 활성</text>
   <line x1="173.6" y1="401" x2="173.6" y2="464" style="fill:none;stroke:var(--fig-green);stroke-width:1.5"/>
   <line x1="173.6" y1="464" x2="366" y2="464" style="fill:none;stroke:var(--fig-green);stroke-width:1.5"/>
   <line x1="366" y1="464" x2="366" y2="403" style="fill:none;stroke:var(--fig-green);stroke-width:1.5"/>
   <line x1="359" y1="403" x2="373" y2="403" style="fill:none;stroke:var(--fig-green);stroke-width:2.1"/>
+  <rect x="165" y="445" width="209.6" height="18" rx="0" style="fill:var(--fig-paper);stroke:none;stroke-width:0"/>
   <text x="269.8" y="458" text-anchor="middle" class="devbio-4-gap-gene-circuit-s" style="fill:var(--fig-green)">같은 허치백이 높은 농도에서 억제</text>
   <line x1="257.2" y1="401" x2="257.2" y2="498" style="fill:none;stroke:color-mix(in srgb, var(--fig-red) 50%, var(--fig-amber));stroke-width:1.5"/>
   <line x1="257.2" y1="498" x2="382" y2="498" style="fill:none;stroke:color-mix(in srgb, var(--fig-red) 50%, var(--fig-amber));stroke-width:1.5"/>
@@ -77,6 +79,7 @@
   <line x1="375" y1="403" x2="389" y2="403" style="fill:none;stroke:color-mix(in srgb, var(--fig-red) 50%, var(--fig-amber));stroke-width:2.1"/>
   <line x1="257.2" y1="498" x2="257.2" y2="403" style="fill:none;stroke:color-mix(in srgb, var(--fig-red) 50%, var(--fig-amber));stroke-width:1.5"/>
   <line x1="250.2" y1="403" x2="264.2" y2="403" style="fill:none;stroke:color-mix(in srgb, var(--fig-red) 50%, var(--fig-amber));stroke-width:2.1"/>
+  <rect x="230.4" y="479" width="178.4" height="18" rx="0" style="fill:var(--fig-paper);stroke:none;stroke-width:0"/>
   <text x="319.6" y="492" text-anchor="middle" class="devbio-4-gap-gene-circuit-s" style="fill:color-mix(in srgb, var(--fig-red) 50%, var(--fig-amber))">자이언트 ↔ 크루펠 서로 억제</text>
   <line x1="137.6" y1="401" x2="137.6" y2="532" style="fill:none;stroke:color-mix(in srgb, var(--fig-green) 50%, var(--fig-violet));stroke-width:1.5"/>
   <line x1="137.6" y1="532" x2="454.8" y2="532" style="fill:none;stroke:color-mix(in srgb, var(--fig-green) 50%, var(--fig-violet));stroke-width:1.5"/>
@@ -84,6 +87,7 @@
   <line x1="447.8" y1="403" x2="461.8" y2="403" style="fill:none;stroke:color-mix(in srgb, var(--fig-green) 50%, var(--fig-violet));stroke-width:2.1"/>
   <line x1="137.6" y1="532" x2="137.6" y2="403" style="fill:none;stroke:color-mix(in srgb, var(--fig-green) 50%, var(--fig-violet));stroke-width:1.5"/>
   <line x1="130.6" y1="403" x2="144.6" y2="403" style="fill:none;stroke:color-mix(in srgb, var(--fig-green) 50%, var(--fig-violet));stroke-width:2.1"/>
+  <rect x="207" y="513" width="178.4" height="18" rx="0" style="fill:var(--fig-paper);stroke:none;stroke-width:0"/>
   <text x="296.2" y="526" text-anchor="middle" class="devbio-4-gap-gene-circuit-s" style="fill:color-mix(in srgb, var(--fig-green) 50%, var(--fig-violet))">허치백 ↔ 크니릅스 서로 억제</text>
   <text x="360" y="566" text-anchor="middle" class="devbio-4-gap-gene-circuit-s">경계는 기울기 하나가 아니라 이웃과의 힘겨루기로 정해진다 (캐달은 자이언트의 뒤쪽 띠도 켠다)</text>
 </svg>

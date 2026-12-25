@@ -108,9 +108,9 @@ Sims.register('mj-stripe-enhancer-bench', {
       ctx.beginPath(); ctx.moveTo(X(pr.peak), Y(0)); ctx.lineTo(X(pr.peak), Y(pr.top)); ctx.stroke(); ctx.setLineDash([]);
       ctx.strokeStyle = T.figViolet; ctx.lineWidth = 2;
       ctx.beginPath(); ctx.moveTo(X(pr.lo), Y(pr.top / 2)); ctx.lineTo(X(pr.hi), Y(pr.top / 2)); ctx.stroke();
-      txt('반값 폭', X((pr.lo + pr.hi) / 2), Y(pr.top / 2) - 6, T.figViolet, 'center', false, 11);
+      txt('반값 폭', X(Math.min(96, pr.hi + 2)), Y(pr.top / 2) + 4, T.figViolet, 'left', false, 11);
       if (!narrow) {
-        txt('활성 점유율 θA', X(2), Y(0.96), T.figBlue, 'left', false, 11);
+        txt('활성 점유율 θA', X(2), Y(0.88), T.figBlue, 'left', false, 11);
         if (!offG) txt('자이언트', X(Math.max(2, P.gE - 14)), Y(0.62), T.figRed, 'left', false, 11);
         if (!offK) txt('크루펠', X(Math.min(92, P.kE + 6)), Y(0.78), T.figAmber, 'left', false, 11);
         txt('출력', X(Math.min(94, pr.peak + 7)), Y(Math.min(0.9, pr.top * 0.6)), T.figViolet, 'left', true, 12);

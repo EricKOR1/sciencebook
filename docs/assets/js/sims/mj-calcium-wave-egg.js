@@ -59,7 +59,7 @@ Sims.register('mj-calcium-wave-egg', {
     }
 
     // ── 그리기 ──
-    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.9 : 1.06; }, label: '난자 단면의 칼슘 농도 색 지도, 농도–위치 곡선, 도달 시간 세 가지 비교' });
+    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 2.1 : 1.06; }, label: '난자 단면의 칼슘 농도 색 지도, 농도–위치 곡선, 도달 시간 세 가지 비교' });
     var ctx = cv.ctx;
     function txt(s, x, y, o) { o = o || {}; ctx.font = (o.b ? 'bold ' : '') + (o.z || 12) + 'px ' + T.fontBody; ctx.fillStyle = o.c || T.figInk; ctx.textAlign = o.a || 'left'; ctx.fillText(s, x, y); }
     function seg(x1, y1, x2, y2, c, w, d) { ctx.beginPath(); ctx.setLineDash(d || []); ctx.strokeStyle = c; ctx.lineWidth = w || 1; ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke(); ctx.setLineDash([]); }
@@ -153,17 +153,11 @@ Sims.register('mj-calcium-wave-egg', {
     function draw() {
       T = api.tokens(); var w = cv.w, h = cv.h;
       ctx.clearRect(0, 0, w, h); ctx.textBaseline = 'alphabetic';
-      if (w < 560) {
-        var eh = h * 0.37, ph = h * 0.25, bh2 = h * 0.20;
-        drawEgg({ x: 8, y: 44, w: w - 16, h: eh });
-        drawProfile({ x: 40, y: 44 + eh + 30, w: w - 56, h: ph });
-        drawBars({ x: 8, y: 44 + eh + ph + 96, w: w - 16, h: bh2 });
-      } else {
-        var e2 = h * 0.40, p2 = h * 0.25;
-        drawEgg({ x: 10, y: 44, w: w - 20, h: e2 });
-        drawProfile({ x: 50, y: 44 + e2 + 30, w: w - 70, h: p2 });
-        drawBars({ x: 10, y: 44 + e2 + p2 + 96, w: w - 20, h: h - (44 + e2 + p2 + 100) });
-      }
+      var T0 = h - 170, eh = T0 * 0.45, ph = T0 * 0.28, bh2 = T0 * 0.27;
+      var pad = w < 560 ? 8 : 10, px = w < 560 ? 40 : 50;
+      drawEgg({ x: pad, y: 44, w: w - 2 * pad, h: eh });
+      drawProfile({ x: px, y: 44 + eh + 30, w: w - px - 20, h: ph });
+      drawBars({ x: pad, y: 140 + eh + ph, w: w - 2 * pad, h: bh2 });
     }
 
     // ── 읽기 값 ──
