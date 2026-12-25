@@ -173,7 +173,7 @@
         var yA = gy(y0, h, A, dec);
         ctx.beginPath(); ctx.moveTo(x0 + 34, yA); ctx.lineTo(x0 + w - 12, yA); ctx.stroke(); ctx.setLineDash([]);
         ctx.fillStyle = T.figRed; ctx.font = '600 12px ' + T.fontBody; ctx.textAlign = 'left';
-        ctx.fillText('문턱 ' + Math.round(A) + ' a', x0 + 38, yA - 6);
+        ctx.fillText('문턱 ' + Math.round(A) + ' a', x0 + 38, yA - 6 < y0 + 52 ? yA + 17 : yA - 6);
         curve(x0, y0, w, h, dec, function (n) { return Math.pow(2, n) * pl; }, T.figBlue);
         var X = gx(x0, w, N), Y = gy(y0, h, Math.pow(2, N) * pl, dec);
         ctx.beginPath(); ctx.arc(X, Y, 5, 0, 7); ctx.fillStyle = T.figBlue; ctx.fill();
@@ -184,8 +184,10 @@
         var Xn = gx(x0, w, st.n);
         ctx.strokeStyle = T.figMuted; ctx.lineWidth = 1;
         ctx.beginPath(); ctx.moveTo(Xn, y0 + 24); ctx.lineTo(Xn, y0 + h - 36); ctx.stroke();
-        ctx.fillStyle = T.figBlue; ctx.textAlign = 'left'; ctx.font = '12px ' + T.fontBody;
-        ctx.fillText('세포 하나의 DNA 양(처음 a 의 배수)', x0 + 72, y0 + 36);
+        ctx.textAlign = 'left'; ctx.font = '12px ' + T.fontBody;
+        var lab = '세포 하나의 DNA 양(처음 a 의 배수)';
+        ctx.fillStyle = T.figPanel; ctx.fillRect(x0 + 69, y0 + 24, ctx.measureText(lab).width + 6, 16);
+        ctx.fillStyle = T.figBlue; ctx.fillText(lab, x0 + 72, y0 + 36);
         ctx.restore();
       }
       function drawSize(x0, y0, w, h) {
@@ -201,6 +203,9 @@
         ctx.beginPath(); ctx.moveTo(Xn, y0 + 24); ctx.lineTo(Xn, y0 + h - 36); ctx.stroke();
         ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'left';
         var items = [[T.figBlue, '세포 수 2^n'], [T.figRed, '세포 지름 µm'], [T.figGreen, '막 넓이 합(배)']];
+        var lw = 0;
+        for (var k = 0; k < items.length; k++) lw = Math.max(lw, ctx.measureText(items[k][1]).width);
+        ctx.fillStyle = T.figPanel; ctx.fillRect(x0 + 53, y0 + 22, lw + 32, items.length * 16 + 2);
         for (var i = 0; i < items.length; i++) {
           ctx.strokeStyle = items[i][0]; ctx.lineWidth = 2;
           ctx.beginPath(); ctx.moveTo(x0 + 56, y0 + 30 + i * 16); ctx.lineTo(x0 + 76, y0 + 30 + i * 16); ctx.stroke();
@@ -224,7 +229,7 @@
         }
         var N = ns(), cells = Math.pow(2, N);
         rN.set(N + ' 회');
-        rC.set((cells >= 1e4 ? (cells / 1000) + ' 천' : cells) + ' 개');
+        rC.set((cells >= 1e4 ? (cells / 1000).toFixed(1) + ' 천' : cells) + ' 개');
         rD.set(part() ? '부분 할 — 해당 없음' : fmt(st.d0 * Math.pow(st.frac, 1 / 3) * Math.pow(2, -N / 3)) + ' µm');
         rA.set(Math.pow(2, N / 3).toFixed(1) + ' 배');
         rT.set(hm(timeTo(N, N)));

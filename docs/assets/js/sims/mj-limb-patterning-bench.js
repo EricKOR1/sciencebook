@@ -1,9 +1,9 @@
-/* 발생생물학 6 사지 패턴화 실험대: 끝 외배엽 능선과 극성화 활성 구역을 떼고 옮겨 심어 누적 노출량 D 가 만드는 손가락 차례를 본다 */
+/* 발생생물학 6 사지 패턴화 실험대: 정단 외배엽 능선과 극성화 활성대를 떼고 옮겨 심어 누적 노출량 D 가 만드는 손가락 차례를 본다 */
 Sims.register('mj-limb-patterning-bench', {
   title: '사지 패턴화 실험대 — 누적 노출량이 손가락을 정한다',
-  caption: '사지싹을 24시간 동안 길러 본다. 끝 외배엽 능선이 있는 동안에만 싹이 길어지고 극성화 활성 구역이 Shh 를 낸다. ' +
-    '앞뒤 자리 x 마다 누적 노출량 D = Σ C·Δt 가 쌓이고, D 가 100·40·10 nM·h 의 문턱을 넘는 곳에서 손가락 4·3·2 가 나온다(농도만이 아니라 농도×시간이다). ' +
-    '능선을 일찍 떼면 먼쪽 마디가 없어지고, 구슬로 FGF 를 대어 주면 다시 자란다. 극성화 활성 구역을 앞쪽에 옮겨 심으면 거울상 차례가 나오고, ' +
+  caption: '사지싹을 24시간 동안 길러 본다. 정단 외배엽 능선이 있는 동안에만 싹이 길어지고 극성화 활성대가 Shh 를 낸다. ' +
+    '앞뒤 자리마다 누적 노출량 D = Σ C·Δt 가 쌓이고, D 가 100·40·10 nM·h 의 문턱을 넘는 곳에서 손가락 4·3·2 가 나온다(농도만이 아니라 농도×시간이다). ' +
+    '능선을 일찍 떼면 원위 쪽 마디가 없어지고, 구슬로 FGF 를 대어 주면 다시 자란다. 극성화 활성대를 앞쪽에 옮겨 심으면 거울상 차례가 나오고, ' +
     '등쪽 외배엽을 떼면 Wnt7a 가 없어져 Shh 가 약해진다. 아래의 뼈 그림과 D 곡선은 기르기 전에는 비어 있다. ' +
     '값은 설명용 어림값이고 특정 종의 측정값이 아니다.',
   init: function (api) {
@@ -77,7 +77,7 @@ Sims.register('mj-limb-patterning-bench', {
       ctx.beginPath();
       ctx.ellipse(cxE, cyE, rxE, bh / 2, 0, -Math.PI / 2.35, Math.PI / 2.35);
       ctx.stroke(); ctx.setLineDash([]);
-      txt(on ? '끝 외배엽 능선' : '능선 없음', bx + dw + 7, by + bh * 0.5 + 4, T.figRed, 'left', true, 11);
+      txt(on ? '정단 외배엽 능선' : '능선 없음', bx + dw + 7, by + bh * 0.5 + 4, T.figRed, 'left', true, 11);
       if (bead) {
         ctx.fillStyle = T.figAmber; ctx.strokeStyle = T.figAmber; ctx.lineWidth = 1.4;
         ctx.beginPath(); ctx.arc(bx + dw - 12, by + bh * 0.5, 7, 0, 6.2832); ctx.globalAlpha = 0.6; ctx.fill();
@@ -131,7 +131,7 @@ Sims.register('mj-limb-patterning-bench', {
       ctx.stroke();
       txt('앞', cx0, cy0 + ch + 15, T.figMuted, 'center', false, 11);
       txt('뒤', cx0 + cw, cy0 + ch + 15, T.figMuted, 'center', false, 11);
-      txt('앞뒤 자리 x 와 누적 노출량 D (nM·h)', cx0 + cw / 2, cy0 + ch + 29, T.figMuted, 'center', false, 11);
+      txt('앞뒤 자리(뒤 끝이 ZPA, 폭 800 µm) 와 누적 노출량 D (nM·h)', cx0 + cw / 2, cy0 + ch + 29, T.figMuted, 'center', false, 11);
       if (!S.started) txt('아직 기르지 않았다', cx0 + cw / 2, cy0 + ch / 2, T.figMuted, 'center', false, 12);
 
       // 뼈대
@@ -193,7 +193,7 @@ Sims.register('mj-limb-patterning-bench', {
     function restart() { S = newRun(); draw(); }
 
     var SD = {};
-    SD.ta = api.slider({ id: 'mj-limb-patterning-bench-ta', label: '끝 외배엽 능선을 떼는 시각', min: 0, max: 25, step: 1, value: P.ta,
+    SD.ta = api.slider({ id: 'mj-limb-patterning-bench-ta', label: '정단 외배엽 능선을 떼는 시각', min: 0, max: 25, step: 1, value: P.ta,
       format: function (v) { return v >= 25 ? '떼지 않음' : v + ' 시간'; }, onInput: function (v) { P.ta = v; restart(); } });
     SD.tz = api.slider({ id: 'mj-limb-patterning-bench-tz', label: '본래 ZPA 를 떼는 시각', min: 0, max: 25, step: 1, value: P.tz,
       format: function (v) { return v >= 25 ? '떼지 않음' : v + ' 시간'; }, onInput: function (v) { P.tz = v; restart(); } });

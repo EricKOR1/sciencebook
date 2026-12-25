@@ -171,7 +171,7 @@ Sims.register('mj-lineage-clone', {
       });
       ctx.beginPath(); ctx.arc(X(st.f), Y(sweepAt(st.f)), 5, 0, 2 * Math.PI);
       ctx.strokeStyle = T.figRed; ctx.lineWidth = 1.8; ctx.stroke();
-      if (!NARROW) txt('6번씩 평균 낸 값 (빨간 동그라미가 지금의 f)', x0 + 6, y1 + 12, { z: 10, c: T.figMuted });
+      if (!NARROW) txt('24번씩 평균 낸 값 (빨간 동그라미가 지금의 f)', x0 + 6, y1 + 26, { z: 10, c: T.figMuted });
     }
     function sweepAt(f) {
       var best = sweep[0];
@@ -241,7 +241,7 @@ Sims.register('mj-lineage-clone', {
       sweep = [];
       var lo = Math.log10(0.002), hi = Math.log10(0.4), keep = bump;
       for (var i = 0; i <= 12; i++) {
-        var f = Math.pow(10, lo + (hi - lo) * i / 12), acc = 0, R = 6;
+        var f = Math.pow(10, lo + (hi - lo) * i / 12), acc = 0, R = 24;
         for (var t = 0; t < R; t++) {
           bump = keep + 101 * (t + 1);
           var o = sim(f); acc += (o.n * o.scale / f) / st.N;

@@ -32,8 +32,8 @@
   <circle cx="160" cy="116" r="4" style="fill:var(--fig-violet);stroke:var(--fig-panel);stroke-width:0.8"/>
   <circle cx="132" cy="110" r="4" style="fill:var(--fig-violet);stroke:var(--fig-panel);stroke-width:0.8"/>
   <circle cx="104" cy="108" r="4" style="fill:var(--fig-violet);stroke:var(--fig-panel);stroke-width:0.8"/>
-  <line x1="352" y1="150" x2="300" y2="178" style="fill:none;stroke:var(--fig-muted);stroke-width:1"/>
-  <circle cx="300" cy="178" r="2.2" style="fill:var(--fig-muted);stroke:none;stroke-width:0"/>
+  <polyline points="352,140 346,122 272,126" style="fill:none;stroke:var(--fig-muted);stroke-width:1"/>
+  <circle cx="272" cy="126" r="2.2" style="fill:var(--fig-muted);stroke:none;stroke-width:0"/>
   <text x="356" y="146" text-anchor="start" class="devbio-6-crest-pathways-s">등뿌리</text>
   <text x="356" y="162" text-anchor="start" class="devbio-6-crest-pathways-s">신경절</text>
   <line x1="352" y1="230" x2="294" y2="224" style="fill:none;stroke:var(--fig-muted);stroke-width:1"/>
@@ -43,8 +43,8 @@
   <line x1="332" y1="300" x2="278" y2="282" style="fill:none;stroke:var(--fig-muted);stroke-width:1"/>
   <circle cx="278" cy="282" r="2.2" style="fill:var(--fig-muted);stroke:none;stroke-width:0"/>
   <text x="336" y="304" text-anchor="start" class="devbio-6-crest-pathways-s">부신 속질</text>
-  <line x1="60" y1="136" x2="90" y2="112" style="fill:none;stroke:var(--fig-muted);stroke-width:1"/>
-  <circle cx="90" cy="112" r="2.2" style="fill:var(--fig-muted);stroke:none;stroke-width:0"/>
+  <line x1="52" y1="126" x2="80" y2="118" style="fill:none;stroke:var(--fig-muted);stroke-width:1"/>
+  <circle cx="80" cy="118" r="2.2" style="fill:var(--fig-muted);stroke:none;stroke-width:0"/>
   <text x="16" y="140" text-anchor="start" class="devbio-6-crest-pathways-s">멜라닌 세포</text>
   <text x="80" y="350" text-anchor="start" class="devbio-6-crest-pathways-s" style="fill:var(--fig-red)">⑴ 배쪽 경로: 체절의 앞 반쪽을 지나 대동맥 옆까지</text>
   <text x="80" y="372" text-anchor="start" class="devbio-6-crest-pathways-s" style="fill:var(--fig-violet)">⑵ 등쪽 경로: 체절과 표피 사이로</text>
