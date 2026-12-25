@@ -63,7 +63,7 @@ Sims.register('mj-lineage-clone', {
       aspect: function (w) { return w < 560 ? 2.0 : 0.86; },
       label: '왼쪽 위는 표지 직후의 세포 격자, 오른쪽 위는 다 자란 기관 속 클론 덩어리, 왼쪽 아래는 클론 크기의 분포, 오른쪽 아래는 표지 효율을 훑은 기록',
     });
-    var ctx = can.ctx, T;
+    var ctx = can.ctx, T, NARROW = false;
     function txt(s, x, y, o) {
       o = o || {}; ctx.font = (o.b ? 'bold ' : '') + (o.z || 12) + 'px ' + T.fontBody;
       ctx.fillStyle = o.c || T.figInk; ctx.textAlign = o.a || 'left'; ctx.fillText(s, x, y);
@@ -157,7 +157,7 @@ Sims.register('mj-lineage-clone', {
       ctx.strokeStyle = T.figGreen; ctx.lineWidth = 1.2; ctx.setLineDash([5, 4]);
       ctx.beginPath(); ctx.moveTo(x0, Y(1)); ctx.lineTo(x1, Y(1)); ctx.stroke(); ctx.setLineDash([]);
       txt('참값과 같음', x1 - 2, Y(1) - 6, { a: 'right', z: 10, c: T.figGreen });
-      txt('추정값 ÷ 참값', x0 - 34, y1 + 2, { z: 11, c: T.figMuted });
+      if (!NARROW) txt('추정값 ÷ 참값', x0 - 34, y1 + 2, { z: 11, c: T.figMuted });
       txt('표지 효율 f', x1, b.y + b.h - 2, { a: 'right', z: 11, c: T.figMuted });
       if (!sweep) {
         txt('‘f 훑기 기록’ 을 누르면 여기에 그려진다', (x0 + x1) / 2, (y0 + y1) / 2, { a: 'center', z: 12, c: T.figMuted });
@@ -171,7 +171,7 @@ Sims.register('mj-lineage-clone', {
       });
       ctx.beginPath(); ctx.arc(X(st.f), Y(sweepAt(st.f)), 5, 0, 2 * Math.PI);
       ctx.strokeStyle = T.figRed; ctx.lineWidth = 1.8; ctx.stroke();
-      txt('6번씩 평균 낸 값 (빨간 동그라미가 지금의 f)', x0 + 6, y1 + 12, { z: 10, c: T.figMuted });
+      if (!NARROW) txt('6번씩 평균 낸 값 (빨간 동그라미가 지금의 f)', x0 + 6, y1 + 12, { z: 10, c: T.figMuted });
     }
     function sweepAt(f) {
       var best = sweep[0];
@@ -182,6 +182,7 @@ Sims.register('mj-lineage-clone', {
     function draw() {
       T = api.tokens(); var w = can.w, h = can.h; ctx.clearRect(0, 0, w, h); ctx.textBaseline = 'alphabetic';
       var narrow = w < 560, pad = 12;
+      NARROW = narrow;
       if (narrow) {
         var ph = (h - 5 * 34) / 4;
         pGrid({ x: pad + 2, y: 24, w: w - 2 * pad - 4, h: ph });
