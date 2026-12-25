@@ -83,17 +83,18 @@ Sims.register('mj-organizer-graft-sim', {
       }
       return res;
     }
+    /* 길항제 총량이 BMP 총량과 같아지는 자리(화학량론적 문턱)에서 잰 유효 힐 계수 */
     function hillAt(S) {
-      var best = -1, bi = -1;
+      var i0 = -1;
       for (var i = 0; i < N; i++) {
         var j = (i + 1) % N;
-        if ((S.B[i] - TH_HI) * (S.B[j] - TH_HI) < 0) { best = i; break; }
+        if ((S.AT[i] - S.BT[i]) * (S.AT[j] - S.BT[j]) < 0) { i0 = i; break; }
       }
-      if (best < 0) return null;
-      var a = (best - 4 + N) % N, b = (best + 5) % N;
-      if (S.B[a] <= 0 || S.B[b] <= 0 || S.AT[a] <= 0 || S.AT[b] <= 0) return null;
+      if (i0 < 0) return null;
+      var a = (i0 - 2 + N) % N, b = (i0 + 3) % N;
+      if (S.B[a] <= 1e-9 || S.B[b] <= 1e-9 || S.AT[a] <= 1e-9 || S.AT[b] <= 1e-9) return null;
       var dB = Math.log(S.B[b] / S.B[a]), dA = Math.log(S.AT[a] / S.AT[b]);
-      if (Math.abs(dA) < 1e-9) return null;
+      if (Math.abs(dA) < 1e-6) return null;
       return Math.abs(dB / dA);
     }
 
@@ -216,7 +217,8 @@ Sims.register('mj-organizer-graft-sim', {
       var bs = boundary(S);
       rBnd.set(bs.length ? bs.map(function (a) { return Math.round(a) + '°'; }).join(' , ') : '없음');
       var hc = hillAt(S);
-      rHill.set(hc === null ? '–' : hc.toFixed(1) + '   (해리 상수 ' + P.kd.toFixed(2) + ' nM)');
+      rHill.set(hc === null ? '–  (길항제가 BMP 를 가로지르는 자리가 없다)'
+        : hc.toFixed(1) + '   (해리 상수 ' + (P.kd < 1 ? P.kd.toFixed(3) : P.kd.toFixed(2)) + ' nM)');
       var cnt = [0, 0, 0];
       for (var i = 0; i < N; i++) cnt[S.fate[i]]++;
       rFrac.set('신경판 ' + Math.round(cnt[0] / N * 100) + ' % · 경계 ' + Math.round(cnt[1] / N * 100) +

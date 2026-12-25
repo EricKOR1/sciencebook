@@ -16,7 +16,7 @@ Sims.register('mj-abce-combinations', {
 
     function organ(a, b, c, e) {
       if (!e) return { nm: '잎 같은 기관', ic: 'leaf', warn: false };
-      if (a && c) return { nm: '모형이 예측하지 않음', ic: 'bad', warn: true };
+      if (a && c) return { nm: '금지 조합', full: '모형이 예측하지 않음', ic: 'bad', warn: true };
       if (!a && !b && !c) return { nm: '잎 같은 기관', ic: 'leaf', warn: false };
       if (a && !b && !c) return { nm: '꽃받침', ic: 'sepal', warn: false };
       if (a && b && !c) return { nm: '꽃잎', ic: 'petal', warn: false };
@@ -40,7 +40,7 @@ Sims.register('mj-abce-combinations', {
       return '해당하는 이름 없음';
     }
 
-    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.35 : 0.58; },
+    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.18 : 0.43; },
       label: 'A·B·C·E 네 기능의 바퀴별 켜짐 표와 그에 따라 정해진 네 바퀴의 기관' });
     var ctx = cv.ctx;
     var rO = api.readout('네 바퀴의 기관: ');
@@ -143,7 +143,7 @@ Sims.register('mj-abce-combinations', {
       var names = [], warn = false;
       for (i = 0; i < 4; i++) {
         var o = organ(st.on.A[i], st.on.B[i], st.on.C[i], st.on.E[i]);
-        names.push(o.nm); if (o.warn) warn = true;
+        names.push(o.full || o.nm); if (o.warn) warn = true;
         icon(gx + (i + 0.5) * cw, fy, s, o.ic, T);
         ctx.fillStyle = o.warn ? T.figRed : T.figInk; ctx.textAlign = 'center';
         var txt = o.nm.length > 7 ? o.nm.slice(0, 7) : o.nm;
@@ -151,10 +151,10 @@ Sims.register('mj-abce-combinations', {
         if (o.nm.length > 7) ctx.fillText(o.nm.slice(7), gx + (i + 0.5) * cw, fy + s + 36);
       }
       var det = st.term && !!(st.on.C[3] && st.on.E[3]);
-      ctx.textAlign = 'left'; ctx.fillStyle = T.figMuted;
-      ctx.fillText(det ? '→ 4 바퀴에서 끝맺음' : '→ 끝나지 않고 바퀴가 되풀이된다 …', gx + 4 * cw + 6, fy + 4);
-      ctx.fillStyle = T.figMuted; ctx.textAlign = 'left';
-      ctx.fillText('A–C 배척: ' + (st.excl ? '켬' : '끔') + '   ·   C 의 끝맺음: ' + (st.term ? '켬' : '끔'), gx - 40, h - 10);
+      ctx.textAlign = 'center'; ctx.fillStyle = T.figMuted;
+      ctx.fillText(det ? '→ 4 바퀴에서 끝맺는다' : '→ 끝나지 않고 바퀴가 되풀이된다 …', gx + 2 * cw, fy + s + 56);
+      ctx.textAlign = 'right';
+      ctx.fillText('A–C 배척: ' + (st.excl ? '켬' : '끔') + '  ·  C 의 끝맺음: ' + (st.term ? '켬' : '끔'), w - 6, 16);
 
       rO.set(names.join(' / '));
       rG.set(genotype());
@@ -163,31 +163,40 @@ Sims.register('mj-abce-combinations', {
     }
 
     function drawTable(T, w, h) {
+      var narrow = w < 560;
       var rows = [[0, 0, 0], [1, 0, 0], [1, 1, 0], [0, 1, 1], [0, 0, 1], [0, 1, 0], [1, 0, 1], [1, 1, 1]];
       var notes = ['삼중 돌연변이', '야생형 1 바퀴', '야생형 2 바퀴', '야생형 3 바퀴', '야생형 4 바퀴',
-        'A·C 를 함께 잃고 B 는 남은 경우', '배척 규칙이 금지', '배척 규칙이 금지'];
-      var x0 = 20, cw = [40, 40, 40], ow = Math.min(190, w * 0.3);
-      var rh = Math.min(26, (h - 54) / 9);
+        'A·C 를 함께 잃은 경우', '배척 규칙이 금지', '배척 규칙이 금지'];
+      var x0 = 12, cw = narrow ? 26 : 40;
+      var colX = x0 + 3 * cw + 14;
+      var noteX = colX + Math.min(196, w * 0.34);
+      var rh = Math.min(26, (h - 62) / 9);
       ctx.textAlign = 'center'; ctx.fillStyle = T.figInk;
-      ['A', 'B', 'C'].forEach(function (k, i) { ctx.fillText(k, x0 + cw[i] * (i + 0.5), 24); });
+      ['A', 'B', 'C'].forEach(function (k, i) { ctx.fillText(k, x0 + cw * (i + 0.5), 22); });
       ctx.textAlign = 'left';
-      ctx.fillText('기관 (E 는 있다고 둔다)', x0 + 130, 24);
-      ctx.fillText('이 조합이 나타나는 곳', x0 + 130 + ow, 24);
+      ctx.fillText(narrow ? '기관' : '기관 (E 는 있다고 둔다)', colX, 22);
+      if (!narrow) ctx.fillText('이 조합이 나타나는 곳', noteX, 22);
       for (var r = 0; r < 8; r++) {
-        var y = 32 + r * rh;
+        var y = 30 + r * rh;
         ctx.fillStyle = r % 2 ? T.figPanel : T.figPaper; ctx.fillRect(x0, y, w - 2 * x0, rh);
         var o = organ(rows[r][0], rows[r][1], rows[r][2], 1);
         ctx.textAlign = 'center';
         for (var c = 0; c < 3; c++) {
           ctx.fillStyle = rows[r][c] ? T.figInk : T.figMuted;
-          ctx.fillText(rows[r][c] ? '＋' : '－', x0 + cw[c] * (c + 0.5), y + rh * 0.7);
+          ctx.fillText(rows[r][c] ? '＋' : '－', x0 + cw * (c + 0.5), y + rh * 0.7);
         }
         ctx.textAlign = 'left'; ctx.fillStyle = o.warn ? T.figRed : T.figInk;
-        ctx.fillText(o.warn ? '모형이 금지' : o.nm, x0 + 130, y + rh * 0.7);
-        ctx.fillStyle = T.figMuted; ctx.fillText(notes[r], x0 + 130 + ow, y + rh * 0.7);
+        ctx.fillText(o.warn ? '모형이 금지' : o.nm, colX, y + rh * 0.7);
+        if (!narrow) { ctx.fillStyle = T.figMuted; ctx.fillText(notes[r], noteX, y + rh * 0.7); }
       }
       ctx.fillStyle = T.figMuted; ctx.textAlign = 'left';
-      ctx.fillText('여덟 조합 가운데 넷을 야생형이 쓰고, 둘은 돌연변이에서만 나타나며, 둘은 모형이 금지한다', x0, h - 8);
+      var fy2 = 30 + 8 * rh + 22;
+      if (narrow) {
+        ctx.fillText('넷은 야생형이 쓰고, 둘은 돌연변이에서만', x0, fy2);
+        ctx.fillText('나타나며, 둘은 모형이 금지한다', x0, fy2 + 18);
+      } else {
+        ctx.fillText('여덟 조합 가운데 넷을 야생형이 쓰고, 둘은 돌연변이에서만 나타나며, 둘은 모형이 금지한다', x0, fy2);
+      }
       rO.set('여덟 조합 표를 보는 중');
       rG.set('–'); rT.set('–'); rW.set('없음');
     }

@@ -148,7 +148,7 @@ Sims.register('mj-turing-pattern-bench', {
 
     function drawField(T, x0, y0, w, h) {
       ctx.strokeStyle = T.figLine; ctx.lineWidth = 1;
-      var amp = 0.02;
+      var amp = 0.35;                               // 처음 잡음(약 0.01)이 거의 평평하게 보이도록 바닥을 둔다
       for (var i = 0; i < u.length; i++) amp = Math.max(amp, Math.abs(u[i]));
       if (two) {
         var cell = Math.min(w, h) / N, sx = x0 + (w - cell * N) / 2, sy = y0 + (h - cell * N) / 2;
@@ -264,7 +264,7 @@ Sims.register('mj-turing-pattern-bench', {
       }
       // 읽기 값
       var dc = dcrit(), C = conds(), km = kmax();
-      rDc.set(dc === null ? '없음 (조건 (ⅰ)(ⅱ)가 깨졌다)' : dc.toFixed(2) + '   (지금 d = ' + P.d.toFixed(2) + ')');
+      rDc.set(dc === null ? '없음 — 어떤 확산비로도 무늬가 생기지 않는다' : dc.toFixed(2) + '   (지금 d = ' + P.d.toFixed(2) + ')');
       rCond.set((C.c1 ? '(ⅰ)✓ ' : '(ⅰ)✗ ') + (C.c2 ? '(ⅱ)✓ ' : '(ⅱ)✗ ') + (C.c3 ? '(ⅲ)✓ ' : '(ⅲ)✗ ') + (C.c4 ? '(ⅳ)✓' : '(ⅳ)✗') + (C.all ? '  → 무늬가 생긴다' : '  → 무늬가 생기지 않는다'));
       rT.set((tsec / 3600).toFixed(1) + ' 시간');
       rPred.set(km.s > 0 ? Math.round(2 * Math.PI / km.k) + ' μm  (최대 성장률 파수 ' + km.k.toFixed(4) + ' μm⁻¹)' : '–  (양수 성장률이 없다)');
@@ -291,7 +291,7 @@ Sims.register('mj-turing-pattern-bench', {
       });
     }
     var f2 = function (x) { return x.toFixed(2); }, f1 = function (x) { return x.toFixed(1); };
-    sl('fu', '활성제 자기 활성화 (h⁻¹)', 0, 1.5, 0.05, f2);
+    sl('fu', '활성제 자기 활성화 (h⁻¹)', -1, 1.5, 0.05, f2);
     sl('fv', '활성제가 받는 억제 (h⁻¹)', -2, 0, 0.05, f2);
     sl('gu', '억제제 생성 (h⁻¹)', 0, 2, 0.05, f2);
     sl('gv', '억제제 분해 (h⁻¹)', -2, 0, 0.05, f2);

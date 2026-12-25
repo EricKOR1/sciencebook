@@ -6,7 +6,7 @@ Sims.register('mj-phyllotaxis-bench', {
     '“원기 40개까지”를 누르고 오른쪽 기록 그래프를 보라. 억제 반지름을 줄이면 발산각이 한 값으로 모이고, 초기 두 원기의 각도를 ' +
     '90°·150°·179° 어디로 바꾸어도 같은 값으로 간다. 반대로 억제 반지름을 키우면 2열(180°)로 갈아탄다. ' +
     '밀려남 속도를 바꾸면 플라스토크론이 그만큼 짧아지거나 길어져 무늬는 거의 그대로다 — 무늬를 정하는 것은 둘의 곱 Γ 이다. ' +
-    '접촉 나선은 가장 가까운 두 이웃의 번호 차이로 재어 표시한다. 단순화: 원기를 점으로 보고 억제를 거리의 세제곱에 반비례하는 양으로 ' +
+    '접촉 나선은 가장 가까운 두 이웃의 번호 차이로 재어 표시한다. 원반 그림의 반지름은 로그 눈금이라 안쪽이 눌려 보이지만 각도는 그대로다. 단순화: 원기를 점으로 보고 억제를 거리의 세제곱에 반비례하는 양으로 ' +
     '더했으며, 반지름은 플라스토크론마다 일정 배수로 커진다고 두었다. 그래서 나선 쌍이 바뀌는 h 값은 ⑥ 예제 5 의 원통 격자 값과 ' +
     '그대로 맞지 않는다(바뀌는 차례가 피보나치 수열을 따르는 점은 같다). 난수는 쓰지 않아 같은 설정이면 늘 같은 결과가 나온다.',
   init: function (api) {
@@ -69,7 +69,7 @@ Sims.register('mj-phyllotaxis-bench', {
       return m;
     }
 
-    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.3 : 0.56; },
+    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.3 : 0.58; },
       label: '왼쪽은 분열 조직 꼭대기를 위에서 본 원기 배치, 오른쪽은 원기 번호에 대한 발산각 기록 그래프' });
     var ctx = cv.ctx;
     var rN = api.readout('원기 수 · 마지막 발산각: ');
@@ -107,17 +107,21 @@ Sims.register('mj-phyllotaxis-bench', {
       var gx0 = narrow ? 0 : w * 0.5, gy0 = narrow ? h * 0.52 : 0;
       var gw = narrow ? w : w * 0.5, gh = narrow ? h * 0.48 : h;
 
-      /* ── 왼쪽: 원반 ── */
-      var cx = dw / 2, cy = dh / 2 + (narrow ? 4 : 0);
-      var Rmax = st.R0;
-      for (var i = 0; i < st.P.length; i++) Rmax = Math.max(Rmax, rad(i, st.t));
-      var sc = (Math.min(dw, dh) / 2 - 16) / Rmax;
-      ctx.fillStyle = T.figPanel; ctx.beginPath(); ctx.arc(cx, cy, Math.min(dw, dh) / 2 - 8, 0, 6.2832); ctx.fill();
+      /* ── 왼쪽: 원반 (반지름은 로그 눈금) ── */
+      var cx = dw / 2, cy = dh / 2 + 10;
+      var Rpix = Math.min(dw, dh) / 2 - 24, R0pix = Rpix * 0.17;
+      var lmax = 0;
+      for (var i = 0; i < st.P.length; i++) lmax = Math.max(lmax, Math.log(rad(i, st.t) / st.R0));
+      function rho(r) {
+        var l = Math.log(r / st.R0);
+        return lmax < 1e-6 ? R0pix : R0pix + (Rpix - R0pix) * l / lmax;
+      }
+      ctx.fillStyle = T.figPanel; ctx.beginPath(); ctx.arc(cx, cy, Rpix + 14, 0, 6.2832); ctx.fill();
       ctx.strokeStyle = T.figLine; ctx.lineWidth = 1; ctx.stroke();
       var pt = [];
       for (i = 0; i < st.P.length; i++) {
-        var r = rad(i, st.t) * sc;
-        pt.push([cx + r * Math.cos(-st.P[i].a), cy + r * Math.sin(-st.P[i].a), r]);
+        var r = rho(rad(i, st.t));
+        pt.push([cx + r * Math.cos(-st.P[i].a), cy + r * Math.sin(-st.P[i].a)]);
       }
       var par = parastichy();
       if (st.para && par) {
@@ -129,25 +133,28 @@ Sims.register('mj-phyllotaxis-bench', {
           }
         });
       }
-      ctx.fillStyle = T.figSoftBlue; ctx.beginPath(); ctx.arc(cx, cy, st.R0 * sc, 0, 6.2832); ctx.fill();
+      ctx.fillStyle = T.figSoftBlue; ctx.beginPath(); ctx.arc(cx, cy, R0pix, 0, 6.2832); ctx.fill();
       ctx.strokeStyle = T.figBlue; ctx.lineWidth = 1.6; ctx.stroke();
-      ctx.fillStyle = T.figInk; ctx.textAlign = 'center';
-      ctx.fillText('꼭대기', cx, cy - 2); ctx.fillText('영역', cx, cy + 12);
+      var md = Infinity;
+      for (i = 1; i < pt.length; i++) for (var q = 0; q < i; q++) {
+        var ddx = pt[i][0] - pt[q][0], ddy = pt[i][1] - pt[q][1];
+        md = Math.min(md, Math.sqrt(ddx * ddx + ddy * ddy));
+      }
+      var pr = pt.length < 2 ? 14 : Math.max(3.5, Math.min(0.52 * md, R0pix * 0.5, 15));
       for (i = 0; i < pt.length; i++) {
-        var rr = Math.min(0.30 * rad(i, st.t), 0.85 * st.R0) * sc;
-        rr = Math.max(4, Math.min(rr, 26));
         ctx.fillStyle = i >= pt.length - 1 ? T.figSoftAmber : T.figSoftGreen;
-        ctx.beginPath(); ctx.arc(pt[i][0], pt[i][1], rr, 0, 6.2832); ctx.fill();
+        ctx.beginPath(); ctx.arc(pt[i][0], pt[i][1], pr, 0, 6.2832); ctx.fill();
         ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.4; ctx.stroke();
-        if (i >= pt.length - 10 && rr > 7) {
-          ctx.fillStyle = T.figInk; ctx.fillText(String(i), pt[i][0], pt[i][1] + 4);
+        if (i >= pt.length - 12 && pr >= 8) {
+          ctx.fillStyle = T.figInk; ctx.textAlign = 'center'; ctx.fillText(String(i), pt[i][0], pt[i][1] + 4);
         }
       }
       ctx.fillStyle = T.figMuted; ctx.textAlign = 'left';
-      ctx.fillText('위에서 내려다본 분열 조직 (번호는 생긴 차례)', 8, 16);
+      ctx.fillText('위에서 내려다본 분열 조직 (번호는 생긴 차례)', 4, 12);
+      ctx.fillText('가운데 파란 원 = 꼭대기 영역 · 반지름은 로그 눈금', 4, dh - 4);
 
       /* ── 오른쪽: 기록 그래프 ── */
-      var PL = gx0 + 44, PR = gx0 + gw - 14, PT = gy0 + 30, PB = gy0 + gh - 34;
+      var PL = gx0 + 44, PR = gx0 + gw - 14, PT = gy0 + 30, PB = gy0 + gh - 38;
       ctx.fillStyle = T.figPanel; ctx.fillRect(PL, PT, PR - PL, PB - PT);
       ctx.strokeStyle = T.figLine; ctx.lineWidth = 1; ctx.strokeRect(PL, PT, PR - PL, PB - PT);
       ctx.fillStyle = T.figMuted; ctx.textAlign = 'right';
@@ -159,7 +166,7 @@ Sims.register('mj-phyllotaxis-bench', {
       ctx.textAlign = 'left';
       ctx.fillStyle = T.figInk; ctx.fillText('발산각 기록', PL, gy0 + 20);
       ctx.fillStyle = T.figMuted; ctx.textAlign = 'center';
-      ctx.fillText('원기 번호', (PL + PR) / 2, PB + 24);
+      ctx.fillText('원기 번호', (PL + PR) / 2, PB + 30);
       var NX = 40;
       if (st.ang.length === 0) {
         ctx.fillStyle = T.figMuted;
@@ -177,11 +184,11 @@ Sims.register('mj-phyllotaxis-bench', {
           ctx.beginPath(); ctx.arc(X2, Y2, 2.6, 0, 6.2832); ctx.fill();
         }
       }
-      for (var q = 0; q <= NX; q += 10) {
-        var XT = PL + q / NX * (PR - PL);
+      for (var qq = 0; qq <= NX; qq += 10) {
+        var XT = PL + qq / NX * (PR - PL);
         ctx.strokeStyle = T.figLine; ctx.lineWidth = 0.6;
         ctx.beginPath(); ctx.moveTo(XT, PT); ctx.lineTo(XT, PB); ctx.stroke();
-        ctx.fillStyle = T.figMuted; ctx.textAlign = 'center'; ctx.fillText(String(q), XT, PB + 14);
+        ctx.fillStyle = T.figMuted; ctx.textAlign = 'center'; ctx.fillText(String(qq), XT, PB + 13);
       }
 
       var last = st.ang.length ? Math.abs(st.ang[st.ang.length - 1]).toFixed(1) + '°' : '–';
