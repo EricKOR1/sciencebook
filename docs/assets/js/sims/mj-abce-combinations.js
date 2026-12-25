@@ -40,7 +40,7 @@ Sims.register('mj-abce-combinations', {
       return '해당하는 이름 없음';
     }
 
-    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.18 : 0.43; },
+    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.18 : Math.max(0.43, 314 / w); },
       label: 'A·B·C·E 네 기능의 바퀴별 켜짐 표와 그에 따라 정해진 네 바퀴의 기관' });
     var ctx = cv.ctx;
     var rO = api.readout('네 바퀴의 기관: ');
@@ -153,8 +153,9 @@ Sims.register('mj-abce-combinations', {
       var det = st.term && !!(st.on.C[3] && st.on.E[3]);
       ctx.textAlign = 'center'; ctx.fillStyle = T.figMuted;
       ctx.fillText(det ? '→ 4 바퀴에서 끝맺는다' : '→ 끝나지 않고 바퀴가 되풀이된다 …', gx + 2 * cw, fy + s + 56);
-      ctx.textAlign = 'right';
-      ctx.fillText('A–C 배척: ' + (st.excl ? '켬' : '끔') + '  ·  C 의 끝맺음: ' + (st.term ? '켬' : '끔'), w - 6, 16);
+      /* 두 규칙의 켬·끔은 맨 아래 줄에 둔다 — 오른쪽 위에 두면 '4 바퀴' 이름표와 겹친다 */
+      ctx.textAlign = 'center';
+      ctx.fillText('A–C 배척: ' + (st.excl ? '켬' : '끔') + '  ·  C 의 끝맺음: ' + (st.term ? '켬' : '끔'), w / 2, fy + s + 76);
 
       rO.set(names.join(' / '));
       rG.set(genotype());
