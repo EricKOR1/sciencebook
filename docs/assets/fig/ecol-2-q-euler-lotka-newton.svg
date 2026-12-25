@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" role="img" aria-labelledby="t-ecol-2-q-euler-lotka-newton d-ecol-2-q-euler-lotka-newton">
+  <title id="t-ecol-2-q-euler-lotka-newton">그림 생태학 2-7 예제 5 — f(r) = 1 의 해를 뉴턴법 한 걸음으로</title>
+  <desc id="d-ecol-2-q-euler-lotka-newton">곡선은 예제 5 의 f(r) = 0.60 exp(−r) + 0.45 exp(−2r) + 0.15 exp(−3r) 이다. 단조 감소하므로 f(r) = 1 을 만족하는 실근은 하나뿐이다. r = 0 에서의 값이 순 번식률 1.20 이고, 출발값 0.1122 에서 그은 접선이 가로 점선과 만나는 자리가 한 걸음 뒤의 값 0.1141 이다.</desc>
+  <style>.ecol-2-q-euler-lotka-newton-t{font-size:14px;fill:var(--fig-ink)} .ecol-2-q-euler-lotka-newton-s{font-size:13px;fill:var(--fig-muted)} .ecol-2-q-euler-lotka-newton-b{font-size:14px;fill:var(--fig-ink);font-weight:600} .ecol-2-q-euler-lotka-newton-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .ecol-2-q-euler-lotka-newton-k{font-size:12px;fill:var(--fig-muted)} .ecol-2-q-euler-lotka-newton-lb{font-size:13.5px;fill:var(--fig-ink)}</style>
+  <defs><marker id="ecol-2-q-euler-lotka-newton-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" style="fill:var(--fig-ink)"/></marker></defs>
+  <rect x="96" y="60" width="540" height="276" style="fill:var(--fig-panel);stroke:none;stroke-width:1"/>
+  <line x1="96" y1="304.64" x2="636" y2="304.64" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4;stroke-opacity:0.55"/>
+  <line x1="96" y1="273.27" x2="636" y2="273.27" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4;stroke-opacity:0.55"/>
+  <line x1="96" y1="241.91" x2="636" y2="241.91" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4;stroke-opacity:0.55"/>
+  <line x1="96" y1="210.55" x2="636" y2="210.55" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4;stroke-opacity:0.55"/>
+  <line x1="96" y1="179.18" x2="636" y2="179.18" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4;stroke-opacity:0.55"/>
+  <line x1="96" y1="147.82" x2="636" y2="147.82" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4;stroke-opacity:0.55"/>
+  <line x1="96" y1="116.45" x2="636" y2="116.45" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4;stroke-opacity:0.55"/>
+  <line x1="96" y1="85.09" x2="636" y2="85.09" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4;stroke-opacity:0.55"/>
+  <line x1="150" y1="336" x2="150" y2="60" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4;stroke-opacity:0.55"/>
+  <line x1="204" y1="336" x2="204" y2="60" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4;stroke-opacity:0.55"/>
+  <line x1="258" y1="336" x2="258" y2="60" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4;stroke-opacity:0.55"/>
+  <line x1="312" y1="336" x2="312" y2="60" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4;stroke-opacity:0.55"/>
+  <line x1="366" y1="336" x2="366" y2="60" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4;stroke-opacity:0.55"/>
+  <line x1="420" y1="336" x2="420" y2="60" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4;stroke-opacity:0.55"/>
+  <line x1="474" y1="336" x2="474" y2="60" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4;stroke-opacity:0.55"/>
+  <line x1="528" y1="336" x2="528" y2="60" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4;stroke-opacity:0.55"/>
+  <line x1="582" y1="336" x2="582" y2="60" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4;stroke-opacity:0.55"/>
+  <line x1="636" y1="336" x2="636" y2="60" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4;stroke-opacity:0.55"/>
+  <line x1="96" y1="336" x2="636" y2="336" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="96" y1="336" x2="96" y2="60" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="96" y1="336" x2="96" y2="341" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="96" y="355" text-anchor="middle" class="ecol-2-q-euler-lotka-newton-s">-0.10</text>
+  <line x1="204" y1="336" x2="204" y2="341" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="204" y="355" text-anchor="middle" class="ecol-2-q-euler-lotka-newton-s">0</text>
+  <line x1="312" y1="336" x2="312" y2="341" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="312" y="355" text-anchor="middle" class="ecol-2-q-euler-lotka-newton-s">0.10</text>
+  <line x1="420" y1="336" x2="420" y2="341" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="420" y="355" text-anchor="middle" class="ecol-2-q-euler-lotka-newton-s">0.20</text>
+  <line x1="528" y1="336" x2="528" y2="341" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="528" y="355" text-anchor="middle" class="ecol-2-q-euler-lotka-newton-s">0.30</text>
+  <line x1="636" y1="336" x2="636" y2="341" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="636" y="355" text-anchor="middle" class="ecol-2-q-euler-lotka-newton-s">0.40</text>
+  <line x1="91" y1="336" x2="96" y2="336" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="87" y="340.5" text-anchor="end" class="ecol-2-q-euler-lotka-newton-s">0.6</text>
+  <line x1="91" y1="273.27" x2="96" y2="273.27" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="87" y="277.77" text-anchor="end" class="ecol-2-q-euler-lotka-newton-s">0.8</text>
+  <line x1="91" y1="210.55" x2="96" y2="210.55" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="87" y="215.05" text-anchor="end" class="ecol-2-q-euler-lotka-newton-s">1.0</text>
+  <line x1="91" y1="147.82" x2="96" y2="147.82" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="87" y="152.32" text-anchor="end" class="ecol-2-q-euler-lotka-newton-s">1.2</text>
+  <line x1="91" y1="85.09" x2="96" y2="85.09" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="87" y="89.59" text-anchor="end" class="ecol-2-q-euler-lotka-newton-s">1.4</text>
+  <text x="366" y="368" text-anchor="middle" class="ecol-2-q-euler-lotka-newton-t">시험하는 r  (1/년)</text>
+  <text x="40" y="48" text-anchor="start" class="ecol-2-q-euler-lotka-newton-k">f(r) = 합 l m exp(−rx)</text>
+  <text x="366" y="26" text-anchor="middle" class="ecol-2-q-euler-lotka-newton-h">오일러–로트카 식의 좌변은 단조 감소한다</text>
+  <line x1="96" y1="210.55" x2="636" y2="210.55" style="fill:none;stroke:var(--fig-red);stroke-width:1.6;stroke-dasharray:7 5"/>
+  <text x="630" y="202.55" text-anchor="end" class="ecol-2-q-euler-lotka-newton-b">f = 1</text>
+  <path d="M 96 80.32 L 98.25 81.86 L 100.5 83.4 L 102.75 84.94 L 105 86.46 L 107.25 87.98 L 109.5 89.5 L 111.75 91 L 114 92.51 L 116.25 94 L 118.5 95.49 L 120.75 96.97 L 123 98.45 L 125.25 99.92 L 127.5 101.39 L 129.75 102.85 L 132 104.3 L 134.25 105.75 L 136.5 107.19 L 138.75 108.62 L 141 110.05 L 143.25 111.48 L 145.5 112.89 L 147.75 114.31 L 150 115.71 L 152.25 117.11 L 154.5 118.51 L 156.75 119.9 L 159 121.28 L 161.25 122.66 L 163.5 124.03 L 165.75 125.4 L 168 126.76 L 170.25 128.12 L 172.5 129.47 L 174.75 130.81 L 177 132.15 L 179.25 133.49 L 181.5 134.82 L 183.75 136.14 L 186 137.46 L 188.25 138.77 L 190.5 140.08 L 192.75 141.38 L 195 142.68 L 197.25 143.97 L 199.5 145.26 L 201.75 146.54 L 204 147.82 L 206.25 149.09 L 208.5 150.36 L 210.75 151.62 L 213 152.87 L 215.25 154.13 L 217.5 155.37 L 219.75 156.61 L 222 157.85 L 224.25 159.08 L 226.5 160.31 L 228.75 161.53 L 231 162.75 L 233.25 163.96 L 235.5 165.17 L 237.75 166.37 L 240 167.57 L 242.25 168.76 L 244.5 169.95 L 246.75 171.13 L 249 172.31 L 251.25 173.48 L 253.5 174.65 L 255.75 175.82 L 258 176.98 L 260.25 178.14 L 262.5 179.29 L 264.75 180.43 L 267 181.58 L 269.25 182.71 L 271.5 183.85 L 273.75 184.98 L 276 186.1 L 278.25 187.22 L 280.5 188.34 L 282.75 189.45 L 285 190.55 L 287.25 191.66 L 289.5 192.75 L 291.75 193.85 L 294 194.94 L 296.25 196.02 L 298.5 197.1 L 300.75 198.18 L 303 199.25 L 305.25 200.32 L 307.5 201.39 L 309.75 202.45 L 312 203.5 L 314.25 204.56 L 316.5 205.6 L 318.75 206.65 L 321 207.69 L 323.25 208.72 L 325.5 209.75 L 327.75 210.78 L 330 211.81 L 332.25 212.83 L 334.5 213.84 L 336.75 214.85 L 339 215.86 L 341.25 216.87 L 343.5 217.87 L 345.75 218.86 L 348 219.85 L 350.25 220.84 L 352.5 221.83 L 354.75 222.81 L 357 223.79 L 359.25 224.76 L 361.5 225.73 L 363.75 226.7 L 366 227.66 L 368.25 228.62 L 370.5 229.57 L 372.75 230.52 L 375 231.47 L 377.25 232.42 L 379.5 233.36 L 381.75 234.29 L 384 235.23 L 386.25 236.16 L 388.5 237.08 L 390.75 238 L 393 238.92 L 395.25 239.84 L 397.5 240.75 L 399.75 241.66 L 402 242.57 L 404.25 243.47 L 406.5 244.37 L 408.75 245.26 L 411 246.15 L 413.25 247.04 L 415.5 247.93 L 417.75 248.81 L 420 249.69 L 422.25 250.56 L 424.5 251.43 L 426.75 252.3 L 429 253.17 L 431.25 254.03 L 433.5 254.89 L 435.75 255.74 L 438 256.59 L 440.25 257.44 L 442.5 258.29 L 444.75 259.13 L 447 259.97 L 449.25 260.81 L 451.5 261.64 L 453.75 262.47 L 456 263.3 L 458.25 264.12 L 460.5 264.94 L 462.75 265.76 L 465 266.57 L 467.25 267.38 L 469.5 268.19 L 471.75 269 L 474 269.8 L 476.25 270.6 L 478.5 271.4 L 480.75 272.19 L 483 272.98 L 485.25 273.77 L 487.5 274.55 L 489.75 275.33 L 492 276.11 L 494.25 276.89 L 496.5 277.66 L 498.75 278.43 L 501 279.2 L 503.25 279.96 L 505.5 280.72 L 507.75 281.48 L 510 282.24 L 512.25 282.99 L 514.5 283.74 L 516.75 284.49 L 519 285.24 L 521.25 285.98 L 523.5 286.72 L 525.75 287.45 L 528 288.19 L 530.25 288.92 L 532.5 289.65 L 534.75 290.37 L 537 291.1 L 539.25 291.82 L 541.5 292.54 L 543.75 293.25 L 546 293.97 L 548.25 294.68 L 550.5 295.38 L 552.75 296.09 L 555 296.79 L 557.25 297.49 L 559.5 298.19 L 561.75 298.88 L 564 299.57 L 566.25 300.26 L 568.5 300.95 L 570.75 301.64 L 573 302.32 L 575.25 303 L 577.5 303.68 L 579.75 304.35 L 582 305.02 L 584.25 305.69 L 586.5 306.36 L 588.75 307.03 L 591 307.69 L 593.25 308.35 L 595.5 309.01 L 597.75 309.66 L 600 310.32 L 602.25 310.97 L 604.5 311.61 L 606.75 312.26 L 609 312.9 L 611.25 313.55 L 613.5 314.19 L 615.75 314.82 L 618 315.46 L 620.25 316.09 L 622.5 316.72 L 624.75 317.35 L 627 317.97 L 629.25 318.6 L 631.5 319.22 L 633.75 319.84 L 636 320.45" style="fill:none;stroke:var(--fig-blue);stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="204" y1="336" x2="204" y2="147.82" style="fill:none;stroke:var(--fig-green);stroke-width:1.6;stroke-dasharray:5 4"/>
+  <circle cx="204" cy="147.82" r="4.6" style="fill:var(--fig-green);stroke:none;stroke-width:1"/>
+  <text x="212" y="137.82" text-anchor="start" class="ecol-2-q-euler-lotka-newton-lb">f(0) = 순 번식률 1.20</text>
+  <path d="M 265.77 182.4 L 416.97 251.64" style="fill:none;stroke:var(--fig-amber);stroke-width:2;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:6 4"/>
+  <circle cx="325.17" cy="209.6" r="4.6" style="fill:var(--fig-amber);stroke:none;stroke-width:1"/>
+  <circle cx="327.23" cy="210.55" r="4.8" style="fill:var(--fig-ink);stroke:none;stroke-width:1"/>
+  <text x="319.17" y="197.6" text-anchor="end" class="ecol-2-q-euler-lotka-newton-lb">출발값 0.1122</text>
+  <text x="337.23" y="232.55" text-anchor="start" class="ecol-2-q-euler-lotka-newton-lb">한 걸음 뒤 0.1141 = 참값</text>
+  <line x1="325.17" y1="215.6" x2="325.23" y2="204.55" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6;marker-end:url(#ecol-2-q-euler-lotka-newton-ar)"/>
+  <text x="366" y="400" text-anchor="middle" class="ecol-2-q-euler-lotka-newton-k">접선의 기울기 f ′(0.1122) = −1.5768 이 곧 번식하는 어미의 평균 나이의 음수다.</text>
+</svg>

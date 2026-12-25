@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="t-ecol-2-q-exponential-fit d-ecol-2-q-exponential-fit">
+  <title id="t-ecol-2-q-exponential-fit">그림 생태학 2-8 예제 6 — 같은 자료를 선형 축과 반로그 축에서</title>
+  <desc id="d-ecol-2-q-exponential-fit">왼쪽은 선형 축의 개체 수와 맞춘 지수 곡선, 오른쪽은 같은 자료의 반로그 축과 최소 제곱 직선이다. ln N 을 연차에 대해 회귀한 기울기가 0.2608/년, 절편에서 되돌린 처음 값이 31.9 천 마리다. 제시된 가상 자료이며, 반로그에서 직선이면 1인당 증가율이 일정하다는 뜻이다.</desc>
+  <style>.ecol-2-q-exponential-fit-t{font-size:14px;fill:var(--fig-ink)} .ecol-2-q-exponential-fit-s{font-size:13px;fill:var(--fig-muted)} .ecol-2-q-exponential-fit-b{font-size:14px;fill:var(--fig-ink);font-weight:600} .ecol-2-q-exponential-fit-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .ecol-2-q-exponential-fit-k{font-size:12px;fill:var(--fig-muted)} .ecol-2-q-exponential-fit-lb{font-size:13.5px;fill:var(--fig-ink)}</style>
+  <text x="360" y="28" text-anchor="middle" class="ecol-2-q-exponential-fit-h">예제 6 — 반로그에서 직선이면 1인당 증가율이 일정하다</text>
+  <rect x="70" y="62" width="260" height="258" style="fill:var(--fig-panel);stroke:none;stroke-width:1"/>
+  <line x1="70" y1="268.4" x2="330" y2="268.4" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4;stroke-opacity:0.55"/>
+  <line x1="70" y1="216.8" x2="330" y2="216.8" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4;stroke-opacity:0.55"/>
+  <line x1="70" y1="165.2" x2="330" y2="165.2" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4;stroke-opacity:0.55"/>
+  <line x1="70" y1="113.6" x2="330" y2="113.6" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4;stroke-opacity:0.55"/>
+  <line x1="70" y1="62" x2="330" y2="62" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4;stroke-opacity:0.55"/>
+  <line x1="70" y1="320" x2="330" y2="320" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="70" y1="320" x2="70" y2="62" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="70" y1="320" x2="70" y2="325" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="70" y="339" text-anchor="middle" class="ecol-2-q-exponential-fit-s">0</text>
+  <line x1="119.06" y1="320" x2="119.06" y2="325" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="119.06" y="339" text-anchor="middle" class="ecol-2-q-exponential-fit-s">1</text>
+  <line x1="168.11" y1="320" x2="168.11" y2="325" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="168.11" y="339" text-anchor="middle" class="ecol-2-q-exponential-fit-s">2</text>
+  <line x1="217.17" y1="320" x2="217.17" y2="325" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="217.17" y="339" text-anchor="middle" class="ecol-2-q-exponential-fit-s">3</text>
+  <line x1="266.23" y1="320" x2="266.23" y2="325" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="266.23" y="339" text-anchor="middle" class="ecol-2-q-exponential-fit-s">4</text>
+  <line x1="315.28" y1="320" x2="315.28" y2="325" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="315.28" y="339" text-anchor="middle" class="ecol-2-q-exponential-fit-s">5</text>
+  <line x1="65" y1="320" x2="70" y2="320" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="61" y="324.5" text-anchor="end" class="ecol-2-q-exponential-fit-s">0</text>
+  <line x1="65" y1="268.4" x2="70" y2="268.4" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="61" y="272.9" text-anchor="end" class="ecol-2-q-exponential-fit-s">25</text>
+  <line x1="65" y1="216.8" x2="70" y2="216.8" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="61" y="221.3" text-anchor="end" class="ecol-2-q-exponential-fit-s">50</text>
+  <line x1="65" y1="165.2" x2="70" y2="165.2" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="61" y="169.7" text-anchor="end" class="ecol-2-q-exponential-fit-s">75</text>
+  <line x1="65" y1="113.6" x2="70" y2="113.6" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="61" y="118.1" text-anchor="end" class="ecol-2-q-exponential-fit-s">100</text>
+  <line x1="65" y1="62" x2="70" y2="62" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="61" y="66.5" text-anchor="end" class="ecol-2-q-exponential-fit-s">125</text>
+  <text x="200" y="352" text-anchor="middle" class="ecol-2-q-exponential-fit-t">연차 t (년)</text>
+  <text x="26" y="50" text-anchor="start" class="ecol-2-q-exponential-fit-k">N (천 마리)</text>
+  <text x="200" y="378" text-anchor="middle" class="ecol-2-q-exponential-fit-b">(가) 선형 축 — 곡선 N = 31.9 exp(0.2608 t)</text>
+  <path d="M 70 254.16 L 70.98 253.82 L 71.96 253.47 L 72.94 253.12 L 73.92 252.77 L 74.91 252.42 L 75.89 252.07 L 76.87 251.71 L 77.85 251.36 L 78.83 251 L 79.81 250.64 L 80.79 250.27 L 81.77 249.91 L 82.75 249.54 L 83.74 249.17 L 84.72 248.8 L 85.7 248.43 L 86.68 248.06 L 87.66 247.68 L 88.64 247.3 L 89.62 246.92 L 90.6 246.54 L 91.58 246.16 L 92.57 245.77 L 93.55 245.38 L 94.53 244.99 L 95.51 244.6 L 96.49 244.2 L 97.47 243.81 L 98.45 243.41 L 99.43 243.01 L 100.42 242.61 L 101.4 242.2 L 102.38 241.79 L 103.36 241.38 L 104.34 240.97 L 105.32 240.56 L 106.3 240.14 L 107.28 239.73 L 108.26 239.31 L 109.25 238.89 L 110.23 238.46 L 111.21 238.03 L 112.19 237.61 L 113.17 237.18 L 114.15 236.74 L 115.13 236.31 L 116.11 235.87 L 117.09 235.43 L 118.08 234.99 L 119.06 234.54 L 120.04 234.09 L 121.02 233.65 L 122 233.19 L 122.98 232.74 L 123.96 232.28 L 124.94 231.82 L 125.92 231.36 L 126.91 230.9 L 127.89 230.43 L 128.87 229.97 L 129.85 229.49 L 130.83 229.02 L 131.81 228.55 L 132.79 228.07 L 133.77 227.59 L 134.75 227.1 L 135.74 226.62 L 136.72 226.13 L 137.7 225.64 L 138.68 225.14 L 139.66 224.65 L 140.64 224.15 L 141.62 223.65 L 142.6 223.14 L 143.58 222.64 L 144.57 222.13 L 145.55 221.62 L 146.53 221.1 L 147.51 220.58 L 148.49 220.06 L 149.47 219.54 L 150.45 219.02 L 151.43 218.49 L 152.42 217.96 L 153.4 217.42 L 154.38 216.89 L 155.36 216.35 L 156.34 215.81 L 157.32 215.26 L 158.3 214.71 L 159.28 214.16 L 160.26 213.61 L 161.25 213.05 L 162.23 212.49 L 163.21 211.93 L 164.19 211.37 L 165.17 210.8 L 166.15 210.23 L 167.13 209.65 L 168.11 209.08 L 169.09 208.5 L 170.08 207.91 L 171.06 207.33 L 172.04 206.74 L 173.02 206.14 L 174 205.55 L 174.98 204.95 L 175.96 204.35 L 176.94 203.74 L 177.92 203.14 L 178.91 202.52 L 179.89 201.91 L 180.87 201.29 L 181.85 200.67 L 182.83 200.05 L 183.81 199.42 L 184.79 198.79 L 185.77 198.16 L 186.75 197.52 L 187.74 196.88 L 188.72 196.23 L 189.7 195.59 L 190.68 194.94 L 191.66 194.28 L 192.64 193.62 L 193.62 192.96 L 194.6 192.3 L 195.58 191.63 L 196.57 190.96 L 197.55 190.28 L 198.53 189.61 L 199.51 188.92 L 200.49 188.24 L 201.47 187.55 L 202.45 186.86 L 203.43 186.16 L 204.42 185.46 L 205.4 184.76 L 206.38 184.05 L 207.36 183.34 L 208.34 182.62 L 209.32 181.91 L 210.3 181.18 L 211.28 180.46 L 212.26 179.73 L 213.25 178.99 L 214.23 178.26 L 215.21 177.51 L 216.19 176.77 L 217.17 176.02 L 218.15 175.27 L 219.13 174.51 L 220.11 173.75 L 221.09 172.98 L 222.08 172.22 L 223.06 171.44 L 224.04 170.67 L 225.02 169.88 L 226 169.1 L 226.98 168.31 L 227.96 167.52 L 228.94 166.72 L 229.92 165.92 L 230.91 165.11 L 231.89 164.3 L 232.87 163.49 L 233.85 162.67 L 234.83 161.85 L 235.81 161.02 L 236.79 160.19 L 237.77 159.35 L 238.75 158.51 L 239.74 157.67 L 240.72 156.82 L 241.7 155.96 L 242.68 155.11 L 243.66 154.24 L 244.64 153.38 L 245.62 152.51 L 246.6 151.63 L 247.58 150.75 L 248.57 149.86 L 249.55 148.97 L 250.53 148.08 L 251.51 147.18 L 252.49 146.28 L 253.47 145.37 L 254.45 144.45 L 255.43 143.54 L 256.42 142.61 L 257.4 141.69 L 258.38 140.75 L 259.36 139.82 L 260.34 138.87 L 261.32 137.93 L 262.3 136.97 L 263.28 136.02 L 264.26 135.05 L 265.25 134.09 L 266.23 133.11 L 267.21 132.14 L 268.19 131.15 L 269.17 130.17 L 270.15 129.17 L 271.13 128.18 L 272.11 127.17 L 273.09 126.16 L 274.08 125.15 L 275.06 124.13 L 276.04 123.11 L 277.02 122.08 L 278 121.04 L 278.98 120 L 279.96 118.96 L 280.94 117.9 L 281.92 116.85 L 282.91 115.78 L 283.89 114.72 L 284.87 113.64 L 285.85 112.56 L 286.83 111.48 L 287.81 110.39 L 288.79 109.29 L 289.77 108.19 L 290.75 107.08 L 291.74 105.97 L 292.72 104.85 L 293.7 103.72 L 294.68 102.59 L 295.66 101.46 L 296.64 100.31 L 297.62 99.16 L 298.6 98.01 L 299.58 96.85 L 300.57 95.68 L 301.55 94.51 L 302.53 93.33 L 303.51 92.14 L 304.49 90.95 L 305.47 89.75 L 306.45 88.55 L 307.43 87.34 L 308.42 86.12 L 309.4 84.9 L 310.38 83.67 L 311.36 82.43 L 312.34 81.19 L 313.32 79.94 L 314.3 78.69 L 315.28 77.42 L 316.26 76.15 L 317.25 74.88 L 318.23 73.6 L 319.21 72.31 L 320.19 71.01 L 321.17 69.71 L 322.15 68.4 L 323.13 67.09 L 324.11 65.76 L 325.09 64.43 L 326.08 63.1 L 327.06 61.75 L 328.04 60.4 L 329.02 59.05 L 330 57.68" style="fill:none;stroke:var(--fig-blue);stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round"/>
+  <circle cx="70" cy="253.95" r="4.6" style="fill:var(--fig-amber);stroke:var(--fig-ink);stroke-width:1"/>
+  <circle cx="119.06" cy="235.38" r="4.6" style="fill:var(--fig-amber);stroke:var(--fig-ink);stroke-width:1"/>
+  <circle cx="168.11" cy="206.48" r="4.6" style="fill:var(--fig-amber);stroke:var(--fig-ink);stroke-width:1"/>
+  <circle cx="217.17" cy="179.65" r="4.6" style="fill:var(--fig-amber);stroke:var(--fig-ink);stroke-width:1"/>
+  <circle cx="266.23" cy="132.18" r="4.6" style="fill:var(--fig-amber);stroke:var(--fig-ink);stroke-width:1"/>
+  <circle cx="315.28" cy="76.45" r="4.6" style="fill:var(--fig-amber);stroke:var(--fig-ink);stroke-width:1"/>
+  <rect x="420" y="62" width="260" height="258" style="fill:var(--fig-panel);stroke:none;stroke-width:1"/>
+  <line x1="420" y1="269.69" x2="680" y2="269.69" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4;stroke-opacity:0.55"/>
+  <line x1="420" y1="206.31" x2="680" y2="206.31" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4;stroke-opacity:0.55"/>
+  <line x1="420" y1="164.57" x2="680" y2="164.57" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4;stroke-opacity:0.55"/>
+  <line x1="420" y1="120.31" x2="680" y2="120.31" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4;stroke-opacity:0.55"/>
+  <line x1="420" y1="70.01" x2="680" y2="70.01" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4;stroke-opacity:0.55"/>
+  <line x1="420" y1="320" x2="680" y2="320" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-opacity:0.4"/>
+  <line x1="420" y1="234" x2="680" y2="234" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-opacity:0.4"/>
+  <line x1="420" y1="183.69" x2="680" y2="183.69" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-opacity:0.4"/>
+  <line x1="420" y1="148" x2="680" y2="148" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-opacity:0.4"/>
+  <line x1="420" y1="133.39" x2="680" y2="133.39" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-opacity:0.4"/>
+  <line x1="420" y1="97.69" x2="680" y2="97.69" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-opacity:0.4"/>
+  <line x1="420" y1="78.57" x2="680" y2="78.57" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-opacity:0.4"/>
+  <line x1="420" y1="62" x2="680" y2="62" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-opacity:0.4"/>
+  <line x1="420" y1="320" x2="680" y2="320" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="420" y1="320" x2="420" y2="62" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="420" y1="320" x2="420" y2="325" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="420" y="339" text-anchor="middle" class="ecol-2-q-exponential-fit-s">0</text>
+  <line x1="469.06" y1="320" x2="469.06" y2="325" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="469.06" y="339" text-anchor="middle" class="ecol-2-q-exponential-fit-s">1</text>
+  <line x1="518.11" y1="320" x2="518.11" y2="325" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="518.11" y="339" text-anchor="middle" class="ecol-2-q-exponential-fit-s">2</text>
+  <line x1="567.17" y1="320" x2="567.17" y2="325" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="567.17" y="339" text-anchor="middle" class="ecol-2-q-exponential-fit-s">3</text>
+  <line x1="616.23" y1="320" x2="616.23" y2="325" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="616.23" y="339" text-anchor="middle" class="ecol-2-q-exponential-fit-s">4</text>
+  <line x1="665.28" y1="320" x2="665.28" y2="325" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="665.28" y="339" text-anchor="middle" class="ecol-2-q-exponential-fit-s">5</text>
+  <line x1="415" y1="320" x2="420" y2="320" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="411" y="324.5" text-anchor="end" class="ecol-2-q-exponential-fit-s">20</text>
+  <line x1="415" y1="269.69" x2="420" y2="269.69" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="411" y="274.19" text-anchor="end" class="ecol-2-q-exponential-fit-s">30</text>
+  <line x1="415" y1="206.31" x2="420" y2="206.31" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="411" y="210.81" text-anchor="end" class="ecol-2-q-exponential-fit-s">50</text>
+  <line x1="415" y1="164.57" x2="420" y2="164.57" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="411" y="169.07" text-anchor="end" class="ecol-2-q-exponential-fit-s">70</text>
+  <line x1="415" y1="120.31" x2="420" y2="120.31" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="411" y="124.81" text-anchor="end" class="ecol-2-q-exponential-fit-s">100</text>
+  <line x1="415" y1="70.01" x2="420" y2="70.01" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="411" y="74.51" text-anchor="end" class="ecol-2-q-exponential-fit-s">150</text>
+  <text x="550" y="352" text-anchor="middle" class="ecol-2-q-exponential-fit-t">연차 t (년)</text>
+  <text x="378" y="50" text-anchor="start" class="ecol-2-q-exponential-fit-k">N (천 마리, 로그 눈금)</text>
+  <text x="550" y="378" text-anchor="middle" class="ecol-2-q-exponential-fit-b">(나) 반로그 축 — 기울기 0.2608/년</text>
+  <path d="M 420 262.08 L 420.98 261.43 L 421.96 260.79 L 422.94 260.14 L 423.92 259.49 L 424.91 258.84 L 425.89 258.2 L 426.87 257.55 L 427.85 256.9 L 428.83 256.25 L 429.81 255.61 L 430.79 254.96 L 431.77 254.31 L 432.75 253.67 L 433.74 253.02 L 434.72 252.37 L 435.7 251.72 L 436.68 251.08 L 437.66 250.43 L 438.64 249.78 L 439.62 249.14 L 440.6 248.49 L 441.58 247.84 L 442.57 247.19 L 443.55 246.55 L 444.53 245.9 L 445.51 245.25 L 446.49 244.61 L 447.47 243.96 L 448.45 243.31 L 449.43 242.66 L 450.42 242.02 L 451.4 241.37 L 452.38 240.72 L 453.36 240.07 L 454.34 239.43 L 455.32 238.78 L 456.3 238.13 L 457.28 237.49 L 458.26 236.84 L 459.25 236.19 L 460.23 235.54 L 461.21 234.9 L 462.19 234.25 L 463.17 233.6 L 464.15 232.96 L 465.13 232.31 L 466.11 231.66 L 467.09 231.01 L 468.08 230.37 L 469.06 229.72 L 470.04 229.07 L 471.02 228.42 L 472 227.78 L 472.98 227.13 L 473.96 226.48 L 474.94 225.84 L 475.92 225.19 L 476.91 224.54 L 477.89 223.89 L 478.87 223.25 L 479.85 222.6 L 480.83 221.95 L 481.81 221.31 L 482.79 220.66 L 483.77 220.01 L 484.75 219.36 L 485.74 218.72 L 486.72 218.07 L 487.7 217.42 L 488.68 216.77 L 489.66 216.13 L 490.64 215.48 L 491.62 214.83 L 492.6 214.19 L 493.58 213.54 L 494.57 212.89 L 495.55 212.24 L 496.53 211.6 L 497.51 210.95 L 498.49 210.3 L 499.47 209.66 L 500.45 209.01 L 501.43 208.36 L 502.42 207.71 L 503.4 207.07 L 504.38 206.42 L 505.36 205.77 L 506.34 205.13 L 507.32 204.48 L 508.3 203.83 L 509.28 203.18 L 510.26 202.54 L 511.25 201.89 L 512.23 201.24 L 513.21 200.59 L 514.19 199.95 L 515.17 199.3 L 516.15 198.65 L 517.13 198.01 L 518.11 197.36 L 519.09 196.71 L 520.08 196.06 L 521.06 195.42 L 522.04 194.77 L 523.02 194.12 L 524 193.48 L 524.98 192.83 L 525.96 192.18 L 526.94 191.53 L 527.92 190.89 L 528.91 190.24 L 529.89 189.59 L 530.87 188.94 L 531.85 188.3 L 532.83 187.65 L 533.81 187 L 534.79 186.36 L 535.77 185.71 L 536.75 185.06 L 537.74 184.41 L 538.72 183.77 L 539.7 183.12 L 540.68 182.47 L 541.66 181.83 L 542.64 181.18 L 543.62 180.53 L 544.6 179.88 L 545.58 179.24 L 546.57 178.59 L 547.55 177.94 L 548.53 177.29 L 549.51 176.65 L 550.49 176 L 551.47 175.35 L 552.45 174.71 L 553.43 174.06 L 554.42 173.41 L 555.4 172.76 L 556.38 172.12 L 557.36 171.47 L 558.34 170.82 L 559.32 170.18 L 560.3 169.53 L 561.28 168.88 L 562.26 168.23 L 563.25 167.59 L 564.23 166.94 L 565.21 166.29 L 566.19 165.65 L 567.17 165 L 568.15 164.35 L 569.13 163.7 L 570.11 163.06 L 571.09 162.41 L 572.08 161.76 L 573.06 161.11 L 574.04 160.47 L 575.02 159.82 L 576 159.17 L 576.98 158.53 L 577.96 157.88 L 578.94 157.23 L 579.92 156.58 L 580.91 155.94 L 581.89 155.29 L 582.87 154.64 L 583.85 154 L 584.83 153.35 L 585.81 152.7 L 586.79 152.05 L 587.77 151.41 L 588.75 150.76 L 589.74 150.11 L 590.72 149.46 L 591.7 148.82 L 592.68 148.17 L 593.66 147.52 L 594.64 146.88 L 595.62 146.23 L 596.6 145.58 L 597.58 144.93 L 598.57 144.29 L 599.55 143.64 L 600.53 142.99 L 601.51 142.35 L 602.49 141.7 L 603.47 141.05 L 604.45 140.4 L 605.43 139.76 L 606.42 139.11 L 607.4 138.46 L 608.38 137.81 L 609.36 137.17 L 610.34 136.52 L 611.32 135.87 L 612.3 135.23 L 613.28 134.58 L 614.26 133.93 L 615.25 133.28 L 616.23 132.64 L 617.21 131.99 L 618.19 131.34 L 619.17 130.7 L 620.15 130.05 L 621.13 129.4 L 622.11 128.75 L 623.09 128.11 L 624.08 127.46 L 625.06 126.81 L 626.04 126.17 L 627.02 125.52 L 628 124.87 L 628.98 124.22 L 629.96 123.58 L 630.94 122.93 L 631.92 122.28 L 632.91 121.63 L 633.89 120.99 L 634.87 120.34 L 635.85 119.69 L 636.83 119.05 L 637.81 118.4 L 638.79 117.75 L 639.77 117.1 L 640.75 116.46 L 641.74 115.81 L 642.72 115.16 L 643.7 114.52 L 644.68 113.87 L 645.66 113.22 L 646.64 112.57 L 647.62 111.93 L 648.6 111.28 L 649.58 110.63 L 650.57 109.98 L 651.55 109.34 L 652.53 108.69 L 653.51 108.04 L 654.49 107.4 L 655.47 106.75 L 656.45 106.1 L 657.43 105.45 L 658.42 104.81 L 659.4 104.16 L 660.38 103.51 L 661.36 102.87 L 662.34 102.22 L 663.32 101.57 L 664.3 100.92 L 665.28 100.28 L 666.26 99.63 L 667.25 98.98 L 668.23 98.33 L 669.21 97.69 L 670.19 97.04 L 671.17 96.39 L 672.15 95.75 L 673.13 95.1 L 674.11 94.45 L 675.09 93.8 L 676.08 93.16 L 677.06 92.51 L 678.04 91.86 L 679.02 91.22 L 680 90.57" style="fill:none;stroke:var(--fig-blue);stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round"/>
+  <circle cx="420" cy="261.69" r="4.6" style="fill:var(--fig-amber);stroke:var(--fig-ink);stroke-width:1"/>
+  <circle cx="469.06" cy="230.94" r="4.6" style="fill:var(--fig-amber);stroke:var(--fig-ink);stroke-width:1"/>
+  <circle cx="518.11" cy="194.49" r="4.6" style="fill:var(--fig-amber);stroke:var(--fig-ink);stroke-width:1"/>
+  <circle cx="567.17" cy="168.16" r="4.6" style="fill:var(--fig-amber);stroke:var(--fig-ink);stroke-width:1"/>
+  <circle cx="616.23" cy="132.02" r="4.6" style="fill:var(--fig-amber);stroke:var(--fig-ink);stroke-width:1"/>
+  <circle cx="665.28" cy="99.78" r="4.6" style="fill:var(--fig-amber);stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="567.17" y="201.45" text-anchor="middle" class="ecol-2-q-exponential-fit-lb">기울기 = r</text>
+  <text x="360" y="402" text-anchor="middle" class="ecol-2-q-exponential-fit-k">맞춤이 좋다고 지수 모형이 맞는 것은 아니다 — 짧은 구간에서는 S자 곡선의 앞부분도 직선으로 보인다.</text>
+</svg>
