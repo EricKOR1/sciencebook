@@ -230,3 +230,4 @@
 - W 끝: devbio-2(1494줄, 압축 완료). 시작: R devbio-2
 - W 끝: devbio-6(1491줄). 시작: R devbio-6. 원고 줄 수: 1:1105 2:1494 3:1414 4:1496 5:1466 6:1491 7:1498 8:1499
 - W 끝: devbio-4(1498줄). 시작: R devbio-4. 결정: 기울기 정량 도구($\lambda=\sqrt{D/k}$, $\sigma_x$)의 유도 주인은 devbio-4, devbio-5 는 가리키기만
+- W 끝: devbio-8(1499줄, 마무리 표 포함). 시작: R devbio-8
