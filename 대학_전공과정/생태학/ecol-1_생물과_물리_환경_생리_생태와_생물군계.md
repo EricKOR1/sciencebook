@@ -351,7 +351,7 @@ $$
 
 **풀이**
 
-(1) 각 요인의 상대 수행을 먼저 구한다. $f_\mathrm{N} = \frac{3.0}{3.0+1.5} = 0.667,\qquad f_\mathrm{P} = \frac{0.02}{0.02+0.08} = 0.200$
+(1) 각 요인의 상대 수행을 먼저 구한다 — $f_\mathrm{N} = 3.0/(3.0+1.5) = 0.667$, $f_\mathrm{P} = 0.02/(0.02+0.08) = 0.200$ 이다.
 
 $\min = 0.200$ 이므로 $\mu = 1.2 \times 0.200 = 0.24\ \mathrm{d^{-1}}$ 이고 **제한 요인은 인**이다.
 
@@ -437,7 +437,7 @@ $$
 
 양지의 작용 온도는 $\mathrm{CT_{max}}$ 를 7 °C 넘는다. **같은 기온의 같은 장소에서도 양지와 그늘의 차이가 12 °C** 이고, 그 차이가 생사를 가른다.
 
-(2) $T_\mathrm{e} \le 43$ 이려면 $250/h \le 13$, 즉 $h \ge 19.2\ \mathrm{W/(m^2\cdot{}^\circ C)}$ 이다. $5.5\sqrt{\frac{u}{0.02}} \ge 19.2 \;\Rightarrow\; \frac{u}{0.02} \ge \left(\frac{19.2}{5.5}\right)^{2} = 12.2 \;\Rightarrow\; u \ge 0.24\ \mathrm{m/s}$ 다. 즉 약 0.24 m/s 이상의 미풍이면 양지에서도 버틸 수 있다.
+(2) $T_\mathrm{e} \le 43$ 이려면 $250/h \le 13$, 즉 $h \ge 19.2\ \mathrm{W/(m^2\cdot{}^\circ C)}$ 이다. $5.5\sqrt{\frac{u}{0.02}} \ge 19.2 \;\Rightarrow\; \frac{u}{0.02} \ge \left(\frac{19.2}{5.5}\right)^{2} = 12.2 \;\Rightarrow\; u \ge 0.24\ \mathrm{m/s}$ 다. 이 정도의 미풍만 불어도 양지에서 버틸 수 있다.
 
 (3) $h = 5.5\sqrt{1/0.5} = 5.5 \times 1.414 = 7.8\ \mathrm{W/(m^2\cdot{}^\circ C)}$ 이므로 $T_\mathrm{e} = 30 + 250/7.8 = 62\ {}^\circ\mathrm{C}$. 바람이 10배 세게 부는데도 작은 도마뱀보다 훨씬 뜨겁다. 큰 몸은 대류로 식기 어려우므로 사막의 대형 외온 동물은 낮에 **반드시** 그늘이나 굴이 필요하다. 다만 이 계산은 몸 전체를 하나의 온도로 보는 어림이며, 큰 동물은 열용량이 커서(예제 1 의 $\tau$) 짧은 노출에서는 $T_\mathrm{e}$ 까지 가지 않는다는 점도 함께 고려해야 한다.
 
@@ -512,7 +512,7 @@ $\mathrm{AI}$ 가 쾨펜 구분의 건조 한계(일반지구과학 9 ②)보다
 
 **풀이**
 
-(1) $\mathrm{AI}_\text{가} = \frac{250}{1500} = 0.167,\quad \mathrm{AI}_\text{나} = \frac{700}{1100} = 0.636,\quad \mathrm{AI}_\text{다} = \frac{1300}{750} = 1.733,\quad \mathrm{AI}_\text{라} = \frac{80}{2000} = 0.040$
+(1) $\mathrm{AI}_\text{가} = 250/1500 = 0.167$, $\mathrm{AI}_\text{나} = 700/1100 = 0.636$, $\mathrm{AI}_\text{다} = 1300/750 = 1.733$, $\mathrm{AI}_\text{라} = 80/2000 = 0.040$ 이다.
 
 가: 건조(사막·반사막 관목). 나: 건조 아습윤(소림·관목림, 삼림 경계). 다: 습윤(삼림). 라: 극건조(사막).
 
@@ -678,7 +678,7 @@ $$
 
 **풀이**
 
-(1) 먼저 $\Delta w$ 를 몰 분율로 바꾼다. $\Delta w = \frac{\mathrm{VPD}}{P_\mathrm{atm}} = \frac{2.0\ \mathrm{kPa}}{101.3\ \mathrm{kPa}} = 0.0197\ \mathrm{mol/mol} = 19.7\ \mathrm{mmol/mol}$ 이다.
+(1) 먼저 $\Delta w$ 를 몰 분율로 바꾼다 — $\Delta w = \mathrm{VPD}/P_\mathrm{atm} = 2.0/101.3 = 0.0197\ \mathrm{mol/mol} = 19.7\ \mathrm{mmol/mol}$ 이다.
 
 C₃: $c_\mathrm{i} = 0.70 \times 400 = 280$, $\Delta c = 120\ \mathrm{\mu mol/mol}$. $\mathrm{WUE} = \frac{120\times10^{-6}}{1.6 \times 19.7\times10^{-3}} = 3.80\times10^{-3}\ \mathrm{mol/mol} = 3.80\ \mathrm{mmol\ CO_2/mol\ H_2O}$
 
