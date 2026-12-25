@@ -137,10 +137,12 @@ Sims.register('mj-morphogen-flag', {
     function pRatio(b) {
       ctx.strokeStyle = T.figLine; ctx.lineWidth = 1; ctx.strokeRect(b.x, b.y, b.w, b.h);
       txt('세 띠의 상대 비율 (%)', b.x, b.y - 8, { z: 12 });
-      var x1 = Math.min(bound(TH1), st.L), x2 = Math.min(bound(TH2), st.L);
+      // 경계가 줄 밖으로 나가면 줄의 끝으로 자른다(공급이 약하면 x₁ 이 음수가 된다)
+      var x1 = Math.min(Math.max(bound(TH1), 0), st.L), x2 = Math.min(Math.max(bound(TH2), x1), st.L);
       var now = [x1 / st.L, (x2 - x1) / st.L, (st.L - x2) / st.L];
       // 견줄 기준: 같은 D·k·공급으로 길이만 250 µm 인 배아(λ 는 비례 조절하지 않은 값)
-      var rx1 = Math.min(lamRaw() * Math.log(st.s / TH1), L0), rx2 = Math.min(lamRaw() * Math.log(st.s / TH2), L0);
+      var rx1 = Math.min(Math.max(lamRaw() * Math.log(st.s / TH1), 0), L0);
+      var rx2 = Math.min(Math.max(lamRaw() * Math.log(st.s / TH2), rx1), L0);
       var ref = [rx1 / L0, (rx2 - rx1) / L0, (L0 - rx2) / L0];
       var rows = [['지금 설정 (L = ' + st.L + ' µm)', now, 1],
                   [NARROW ? '견줄 기준 — 같은 설정, L = 250' : '견줄 기준 — 같은 설정으로 L = 250 µm 인 배아', ref, 0]];
@@ -180,7 +182,8 @@ Sims.register('mj-morphogen-flag', {
       var x1 = bound(TH1), x2 = bound(TH2), s = strip(rng(20261225));
       var cnt = [0, 0, 0]; s.forEach(function (v) { cnt[v]++; });
       r1.set(lam().toFixed(1) + ' µm' + (st.scale ? ' (λ ∝ L 적용, 계산값 ' + lamRaw().toFixed(1) + ')' : ''));
-      r2.set(x1.toFixed(1) + ' / ' + x2.toFixed(1) + ' µm' + (x2 > st.L ? ' (x₂ 는 줄 밖)' : ''));
+      r2.set(x1.toFixed(1) + ' / ' + x2.toFixed(1) + ' µm'
+             + (x1 < 0 || x1 > st.L ? ' (x₁ 은 줄 밖)' : '') + (x2 > st.L ? ' (x₂ 는 줄 밖)' : ''));
       r3.set((x2 - x1).toFixed(1) + ' µm = λ ln8');
       r4.set(cnt[0] + ' / ' + cnt[1] + ' / ' + cnt[2] + ' 칸');
       r5.set(st.noise > 0 ? (lam() * st.noise / Math.sqrt(st.M)).toFixed(1) + ' µm ('

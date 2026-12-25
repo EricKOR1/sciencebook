@@ -26,7 +26,7 @@
   <line x1="96" y1="142" x2="96" y2="92" style="fill:none;stroke:var(--fig-muted);stroke-width:0.9;stroke-dasharray:3 3"/>
   <line x1="96" y1="142" x2="141.7" y2="121.7" style="fill:none;stroke:var(--fig-muted);stroke-width:0.9"/>
   <path d="M96.0 124.0 A18 18 0 0 1 112.4 134.7" style="fill:none;stroke:var(--fig-amber);stroke-width:1.4"/>
-  <text x="112.3" y="121.8" text-anchor="middle" class="devbio-3-fish-bird-gastrulation-s" style="fill:var(--fig-amber)">66°</text>
+  <text x="112.3" y="121.8" text-anchor="middle" class="devbio-3-fish-bird-gastrulation-s" style="fill:var(--fig-amber);paint-order:stroke;stroke:var(--fig-soft-amber);stroke-width:3.5">66°</text>
   <text x="96" y="72" text-anchor="middle" class="devbio-3-fish-bird-gastrulation-b">30 % 덮어 싸기</text>
   <text x="96" y="218" text-anchor="middle" class="devbio-3-fish-bird-gastrulation-s" style="fill:var(--fig-blue)">5층</text>
   <circle cx="262" cy="142" r="50" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.6"/>
@@ -52,7 +52,7 @@
   <line x1="262" y1="142" x2="262" y2="92" style="fill:none;stroke:var(--fig-muted);stroke-width:0.9;stroke-dasharray:3 3"/>
   <line x1="262" y1="142" x2="312" y2="142" style="fill:none;stroke:var(--fig-muted);stroke-width:0.9"/>
   <path d="M262.0 124.0 A18 18 0 0 1 280.0 142.0" style="fill:none;stroke:var(--fig-amber);stroke-width:1.4"/>
-  <text x="283.2" y="125.8" text-anchor="middle" class="devbio-3-fish-bird-gastrulation-s" style="fill:var(--fig-amber)">90°</text>
+  <text x="283.2" y="125.8" text-anchor="middle" class="devbio-3-fish-bird-gastrulation-s" style="fill:var(--fig-amber);paint-order:stroke;stroke:var(--fig-soft-amber);stroke-width:3.5">90°</text>
   <text x="262" y="72" text-anchor="middle" class="devbio-3-fish-bird-gastrulation-b">50 % 덮어 싸기</text>
   <text x="262" y="218" text-anchor="middle" class="devbio-3-fish-bird-gastrulation-s" style="fill:var(--fig-blue)">3층</text>
   <circle cx="428" cy="142" r="50" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.6"/>
@@ -78,7 +78,7 @@
   <line x1="428" y1="142" x2="428" y2="92" style="fill:none;stroke:var(--fig-muted);stroke-width:0.9;stroke-dasharray:3 3"/>
   <line x1="428" y1="142" x2="471.3" y2="167" style="fill:none;stroke:var(--fig-muted);stroke-width:0.9"/>
   <path d="M428.0 124.0 A18 18 0 0 1 443.6 151.0" style="fill:none;stroke:var(--fig-amber);stroke-width:1.4"/>
-  <text x="454" y="132" text-anchor="middle" class="devbio-3-fish-bird-gastrulation-s" style="fill:var(--fig-amber)">120°</text>
+  <text x="454" y="132" text-anchor="middle" class="devbio-3-fish-bird-gastrulation-s" style="fill:var(--fig-amber);paint-order:stroke;stroke:var(--fig-soft-amber);stroke-width:3.5">120°</text>
   <text x="428" y="72" text-anchor="middle" class="devbio-3-fish-bird-gastrulation-b">75 % 덮어 싸기</text>
   <text x="428" y="218" text-anchor="middle" class="devbio-3-fish-bird-gastrulation-s" style="fill:var(--fig-blue)">2층</text>
   <circle cx="594" cy="142" r="50" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.6"/>
@@ -104,15 +104,15 @@
   <line x1="594" y1="142" x2="594" y2="92" style="fill:none;stroke:var(--fig-muted);stroke-width:0.9;stroke-dasharray:3 3"/>
   <line x1="594" y1="142" x2="624.1" y2="181.9" style="fill:none;stroke:var(--fig-muted);stroke-width:0.9"/>
   <path d="M594.0 124.0 A18 18 0 0 1 604.8 156.4" style="fill:none;stroke:var(--fig-amber);stroke-width:1.4"/>
-  <text x="622.4" y="137.5" text-anchor="middle" class="devbio-3-fish-bird-gastrulation-s" style="fill:var(--fig-amber)">143°</text>
+  <text x="622.4" y="137.5" text-anchor="middle" class="devbio-3-fish-bird-gastrulation-s" style="fill:var(--fig-amber);paint-order:stroke;stroke:var(--fig-soft-amber);stroke-width:3.5">143°</text>
   <text x="594" y="72" text-anchor="middle" class="devbio-3-fish-bird-gastrulation-b">90 % 덮어 싸기</text>
   <text x="594" y="218" text-anchor="middle" class="devbio-3-fish-bird-gastrulation-s" style="fill:var(--fig-blue)">2층</text>
   <text x="262" y="238" text-anchor="middle" class="devbio-3-fish-bird-gastrulation-s" style="fill:var(--fig-red)">가장자리에서 내재화</text>
   <line x1="328" y1="144" x2="308.5" y2="151.5" style="fill:none;stroke:var(--fig-red);stroke-width:1.8"/>
   <polygon points="302,154 309.8,154.8 307.3,148.2" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1"/>
   <path d="M307.2 104.1 A59.0 59.0 0 0 1 321.0 142.0 L312.0 142.0 A50.0 50.0 0 0 0 300.3 109.9 Z" style="fill:color-mix(in srgb, var(--fig-blue) 60%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.3"/>
-  <text x="308" y="116" text-anchor="start" class="devbio-3-fish-bird-gastrulation-s" style="fill:var(--fig-blue)">배방패</text>
-  <line x1="306" y1="112" x2="314" y2="124" style="fill:none;stroke:var(--fig-muted);stroke-width:1"/>
+  <text x="318" y="100" text-anchor="start" class="devbio-3-fish-bird-gastrulation-s" style="fill:var(--fig-blue)">배방패</text>
+  <line x1="318" y1="104" x2="311" y2="114" style="fill:none;stroke:var(--fig-muted);stroke-width:1"/>
   <text x="96" y="238" text-anchor="middle" class="devbio-3-fish-bird-gastrulation-s" style="fill:var(--fig-violet)">보라 띠 = YSL</text>
   <text x="360" y="254" text-anchor="middle" class="devbio-3-fish-bird-gastrulation-t">덮인 길이의 비 = 덮인 넓이의 비 (디딤돌 2) — 50 % 는 꼭 적도다</text>
   <line x1="30" y1="278" x2="690" y2="278" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
