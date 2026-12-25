@@ -247,3 +247,4 @@
 - 알림: figorder_check.py 는 id 가 아니라 원고 글로브 패턴을 받는다. 'devbio-N' 으로 부르면 '그림 0 어긋남 0' 으로 조용히 통과한다. V·VR 담당 전원에게 알림. devbio-4 는 올바른 호출로 재확인: 그림 16 어긋남 0
 - V 끝: devbio-7(그림 20, 시뮬 2, 요청 0, figorder 그림 20 어긋남 0). 시작: VR devbio-7
 - V 끝: devbio-1(그림 16, 시뮬 2, 요청 0, figorder 그림 16 어긋남 0, 길이 상수 반영). 시작: VR devbio-1
+- V 끝: devbio-3(그림 18, 시뮬 2, 요청 0, figorder 그림 18 어긋남 0). 시작: VR devbio-3 (가리킴 'devbio-5 ④·⑤' → ④·⑤·⑨ 로 고칠 것 포함)

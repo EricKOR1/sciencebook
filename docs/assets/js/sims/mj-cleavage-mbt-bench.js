@@ -101,14 +101,15 @@
         } else {
           ctx.save(); ctx.beginPath(); ctx.arc(cx, cy, R, 0, 7); ctx.clip();
           var rs = regions(n);
-          ctx.lineWidth = Math.max(0.5, Math.min(1.4, 40 / rs.length + 0.5));
+          ctx.lineWidth = Math.max(0.35, Math.min(1.4, 40 / rs.length + 0.5));
           ctx.strokeStyle = T.figBlue;
+          ctx.globalAlpha = rs.length > 512 ? 0.75 : 1;
           for (var i = 0; i < rs.length; i++) {
             var r = rs[i], px = cx + r.x0 * R, py = cy + r.y0 * R, pw = (r.x1 - r.x0) * R, ph = (r.y1 - r.y0) * R;
             ctx.fillStyle = T.figSoftBlue; ctx.fillRect(px, py, pw, ph);
-            if (rs.length <= 512) ctx.strokeRect(px, py, pw, ph);
+            ctx.strokeRect(px, py, pw, ph);
           }
-          if (rs.length > 512) { ctx.beginPath(); ctx.arc(cx, cy, R * 0.98, 0, 7); ctx.strokeStyle = T.figBlue; ctx.lineWidth = 1.5; ctx.stroke(); }
+          ctx.globalAlpha = 1;
           ctx.restore();
         }
         ctx.beginPath(); ctx.arc(cx, cy, R, 0, 7); ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.8; ctx.stroke();

@@ -49,11 +49,11 @@ Sims.register('mj-calcium-wave-egg', {
         }
       }
       // 측정 속도: 파면 위치의 중간 구간 기울기
-      var vmeas = NaN;
-      if (front.length > 6) {
-        var a = Math.floor(front.length * 0.3), b = Math.floor(front.length * 0.8);
-        if (tsf[b] > tsf[a]) vmeas = (front[b] - front[a]) / (tsf[b] - tsf[a]);
+      var vmeas = NaN, ia = -1, ib = -1;
+      for (i = 0; i < front.length; i++) {
+        if (front[i] >= 0.2 * Lx && front[i] <= 0.85 * Lx) { if (ia < 0) ia = i; ib = i; }
       }
+      if (ia >= 0 && ib > ia && tsf[ib] > tsf[ia]) vmeas = (front[ib] - front[ia]) / (tsf[ib] - tsf[ia]);
       sol = { N: N, dx: dx, Lx: Lx, snaps: snaps, tmax: tmax, arrive: arrive, vmeas: vmeas };
       nf = snaps.length; fr = 0;
     }
@@ -138,10 +138,12 @@ Sims.register('mj-calcium-wave-egg', {
         var x0 = b.x + 152, wmax = b.w - 152;
         seg(x0, y + bh * 0.5, x0 + wmax, y + bh * 0.5, T.figLine, 0.5);
         if (isFinite(o.v)) {
+          var bwid = Math.max(2, wmax * o.v / mx);
           ctx.fillStyle = cols[i]; ctx.globalAlpha = 0.75;
-          ctx.fillRect(x0, y + bh * 0.28, Math.max(2, wmax * o.v / mx), bh * 0.44); ctx.globalAlpha = 1;
-          txt(o.v < 10 ? o.v.toFixed(2) + ' s' : Math.round(o.v) + ' s',
-            x0 + Math.max(2, wmax * o.v / mx) + 6, y + bh * 0.62, { z: 12, b: 1 });
+          ctx.fillRect(x0, y + bh * 0.28, bwid, bh * 0.44); ctx.globalAlpha = 1;
+          var lab = o.v < 10 ? o.v.toFixed(2) + ' s' : Math.round(o.v) + ' s';
+          if (bwid > wmax - 74) txt(lab, x0 + bwid - 8, y + bh * 0.62, { z: 12, b: 1, a: 'right', c: T.figPaper });
+          else txt(lab, x0 + bwid + 6, y + bh * 0.62, { z: 12, b: 1 });
         } else {
           txt(st.k <= 0 && i === 1 ? 'k = 0 이라 파동이 없다' : '닿지 않음', x0 + 6, y + bh * 0.62, { z: 12, c: T.figMuted });
         }
@@ -175,7 +177,7 @@ Sims.register('mj-calcium-wave-egg', {
     var busy = false;
     function upd() { if (busy) return; busy = true; solve(); show(); loop.play(); busy = false; }
 
-    api.slider({ id: ID + '-len', label: '난자 지름', min: 1.7, max: 3.176, step: 0.038, value: st.lL, format: function (v) { return Math.round(Math.pow(10, v)) + ' µm'; }, onInput: function (v) { st.lL = v; upd(); } });
+    api.slider({ id: ID + '-len', label: '난자 지름', min: 1.7, max: 3.176, step: 0.03, value: st.lL, format: function (v) { return Math.round(Math.pow(10, v)) + ' µm'; }, onInput: function (v) { st.lL = v; upd(); } });
     api.slider({ id: ID + '-d', label: '유효 확산 계수 D', min: 2, max: 200, step: 2, value: st.D, format: function (v) { return v + ' µm²/s'; }, onInput: function (v) { st.D = v; upd(); } });
     var skK = api.slider({ id: ID + '-k', label: '자기 촉매 세기 k', min: 0, max: 3, step: 0.05, value: st.k, format: function (v) { return v.toFixed(2) + ' /s'; }, onInput: function (v) { st.k = v; if (v > 0) kSaved = v; btK.textContent = v > 0 ? '자기 촉매 끄기 (k = 0)' : '자기 촉매 되돌리기'; upd(); } });
     api.slider({ id: ID + '-g', label: '되흡수 속도 γ', min: 0.1, max: 2, step: 0.05, value: st.g, format: function (v) { return v.toFixed(2) + ' /s'; }, onInput: function (v) { st.g = v; upd(); } });
