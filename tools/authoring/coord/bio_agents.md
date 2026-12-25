@@ -248,3 +248,4 @@
 - V 끝: devbio-7(그림 20, 시뮬 2, 요청 0, figorder 그림 20 어긋남 0). 시작: VR devbio-7
 - V 끝: devbio-1(그림 16, 시뮬 2, 요청 0, figorder 그림 16 어긋남 0, 길이 상수 반영). 시작: VR devbio-1
 - V 끝: devbio-3(그림 18, 시뮬 2, 요청 0, figorder 그림 18 어긋남 0). 시작: VR devbio-3 (가리킴 'devbio-5 ④·⑤' → ④·⑤·⑨ 로 고칠 것 포함)
+- V 끝: devbio-6(그림 18, 시뮬 2, 요청 0, figorder 그림 18 어긋남 0). 시작: VR devbio-6 (문제 그림 4개의 자리 맞바꿈 검토 포함)
