@@ -184,7 +184,7 @@
         ctx.strokeStyle = T.figMuted; ctx.lineWidth = 1;
         ctx.beginPath(); ctx.moveTo(Xn, y0 + 24); ctx.lineTo(Xn, y0 + h - 36); ctx.stroke();
         ctx.fillStyle = T.figBlue; ctx.textAlign = 'left'; ctx.font = '12px ' + T.fontBody;
-        ctx.fillText('세포 하나의 DNA 양(처음 a 의 배수)', x0 + 56, y0 + 36);
+        ctx.fillText('세포 하나의 DNA 양(처음 a 의 배수)', x0 + 72, y0 + 36);
         ctx.restore();
       }
       function drawSize(x0, y0, w, h) {
@@ -202,8 +202,8 @@
         var items = [[T.figBlue, '세포 수 2^n'], [T.figRed, '세포 지름 µm'], [T.figGreen, '막 넓이 합(배)']];
         for (var i = 0; i < items.length; i++) {
           ctx.strokeStyle = items[i][0]; ctx.lineWidth = 2;
-          ctx.beginPath(); ctx.moveTo(x0 + 42, y0 + 30 + i * 16); ctx.lineTo(x0 + 62, y0 + 30 + i * 16); ctx.stroke();
-          ctx.fillStyle = items[i][0]; ctx.fillText(items[i][1], x0 + 68, y0 + 34 + i * 16);
+          ctx.beginPath(); ctx.moveTo(x0 + 56, y0 + 30 + i * 16); ctx.lineTo(x0 + 76, y0 + 30 + i * 16); ctx.stroke();
+          ctx.fillStyle = items[i][0]; ctx.fillText(items[i][1], x0 + 82, y0 + 34 + i * 16);
         }
         ctx.restore();
       }

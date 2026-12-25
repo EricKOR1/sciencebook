@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" role="img" aria-labelledby="t-devbio-2-q-zga-titration d-devbio-2-q-zga-titration">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 486" role="img" aria-labelledby="t-devbio-2-q-zga-titration d-devbio-2-q-zga-titration">
   <title id="t-devbio-2-q-zga-titration">그림 발생생물학 2-15 문제 15 풀이 — 배아 전체 DNA 와 억제 인자 용량의 범위</title>
   <desc id="d-devbio-2-q-zga-titration">핵당 DNA 2.8 Gb 인 어류 배아에서 전체 DNA 는 난할 주기마다 두 배가 된다. 활성화가 10번째 주기에 오려면 억제 인자 용량이 9주기 값과 10주기 값 사이에 있어야 하고, 용량을 1.5배로 올려도 10주기 값이 아직 그 범위 안에 들어갈 수 있다. 풀이에 쓰는 그림이다.</desc>
   <style>.devbio-2-q-zga-titration-t{font-size:15px;fill:var(--fig-ink)} .devbio-2-q-zga-titration-s{font-size:13px;fill:var(--fig-muted)} .devbio-2-q-zga-titration-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .devbio-2-q-zga-titration-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .devbio-2-q-zga-titration-m{font-size:14px;fill:var(--fig-ink)} .devbio-2-q-zga-titration-ms{font-size:13px;fill:var(--fig-ink)} .devbio-2-q-zga-titration-a{font-size:13px;fill:var(--fig-accent);font-weight:600}</style>
@@ -36,12 +36,14 @@
   <circle cx="471" cy="103.748" r="5" style="fill:var(--fig-blue);stroke:var(--fig-paper);stroke-width:1.6"/>
   <circle cx="512.667" cy="83.7798" r="5" style="fill:var(--fig-blue);stroke:var(--fig-paper);stroke-width:1.6"/>
   <circle cx="554.333" cy="63.9618" r="5" style="fill:var(--fig-blue);stroke:var(--fig-paper);stroke-width:1.6"/>
-  <text x="465" y="123.748" text-anchor="end" class="devbio-2-q-zga-titration-ms">9주기 1.43×10¹²</text>
-  <text x="508.667" y="71.7798" text-anchor="end" class="devbio-2-q-zga-titration-ms">10주기 2.87×10¹²</text>
-  <text x="544.333" y="53.9618" class="devbio-2-q-zga-titration-ms">11주기 5.73×10¹²</text>
-  <text x="106" y="99.132" class="devbio-2-q-zga-titration-t">활성화가 10주기에 오려면 X 가 이 범위</text>
-  <text x="106" y="75.5701" class="devbio-2-q-zga-titration-t">용량을 1.5배로 올렸을 때의 범위</text>
-  <text x="16" y="352" class="devbio-2-q-zga-titration-ms">칠한 띠: 1.43×10¹² &lt; X ≤ 2.87×10¹² bp — 11주기가 아니라 10주기에 처음 넘어선다.</text>
-  <text x="16" y="374" class="devbio-2-q-zga-titration-ms">점선 띠: 용량이 1.5배가 되면 2.15×10¹² ~ 4.30×10¹² 로 옮겨 가는데, 10주기 값 2.87×10¹² 가</text>
-  <text x="16" y="394" class="devbio-2-q-zga-titration-ms">아직 그 안에 들어갈 수 있다 — 그래서 시점이 그대로일 수도, 한 주기 늦을 수도 있다.</text>
+  <text x="463" y="123.748" text-anchor="end" class="devbio-2-q-zga-titration-ms">9주기 1.43×10¹²</text>
+  <text x="504.667" y="81.7798" text-anchor="end" class="devbio-2-q-zga-titration-ms">10주기 2.87×10¹²</text>
+  <text x="546.333" y="57.9618" text-anchor="end" class="devbio-2-q-zga-titration-ms">11주기 5.73×10¹²</text>
+  <rect x="16" y="368" width="30" height="13" style="fill:color-mix(in srgb, var(--fig-green) 26%, var(--fig-panel));stroke:var(--fig-green);stroke-width:1.2"/>
+  <text x="54" y="379" class="devbio-2-q-zga-titration-ms">활성화가 10주기에 오려면 X 가 들어야 할 범위</text>
+  <rect x="16" y="392" width="30" height="13" style="fill:none;stroke:var(--fig-violet);stroke-width:1.6;stroke-dasharray:6,4"/>
+  <text x="54" y="403" class="devbio-2-q-zga-titration-ms">억제 인자 용량을 1.5배로 올렸을 때의 범위</text>
+  <text x="16" y="428" class="devbio-2-q-zga-titration-ms">칠한 띠: 1.43×10¹² &lt; X ≤ 2.87×10¹² bp — 11주기가 아니라 10주기에 처음 넘어선다.</text>
+  <text x="16" y="450" class="devbio-2-q-zga-titration-ms">점선 띠: 용량이 1.5배가 되면 2.15×10¹² ~ 4.30×10¹² 로 옮겨 가는데, 10주기 값 2.87×10¹² 가</text>
+  <text x="16" y="470" class="devbio-2-q-zga-titration-ms">아직 그 안에 들어갈 수 있다 — 그래서 시점이 그대로일 수도, 한 주기 늦을 수도 있다.</text>
 </svg>
