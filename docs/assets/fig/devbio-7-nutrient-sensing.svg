@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 454" role="img" aria-labelledby="t-devbio-7-nutrient-sensing d-devbio-7-nutrient-sensing">
+  <title id="t-devbio-7-nutrient-sensing">그림 발생생물학 7-14 영양 감지 경로의 회로도</title>
+  <desc id="d-devbio-7-nutrient-sensing">뾰족 화살표는 활성, 막대 끝은 억제다. 인슐린·인슐린 유사 생장 인자 쪽 경로는 FOXO 를 억제하고, 아미노산·에너지가 풍부하면 mTORC1 이 단백질 합성을 켜고 자가 포식을 억제한다. 에너지가 모자라면 AMPK 가 mTORC1 을 억제하고, NAD⁺ 수준은 시르투인을 거쳐 탈아세틸화로 이어진다. 출력은 색으로 두 묶음으로 나누어, 같은 경로가 생장·번식과 유지·수선 사이에서 자원 배분의 설정값을 옮긴다는 것을 보인다.</desc>
+  <defs><marker id="devbio-7-nutrient-sensing-m1" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0.5 1.2L9 5L0.5 8.8z" style="fill:var(--fig-ink);stroke:none"/></marker><marker id="devbio-7-nutrient-sensing-m2" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M7.5 0.6V9.4" style="fill:none;stroke:var(--fig-red);stroke-width:2.6"/></marker></defs>
+  <rect x="10.0" y="25.0" width="164.0" height="46.0" rx="7" style="fill:color-mix(in srgb, var(--fig-amber) 22%, var(--fig-panel));stroke:var(--fig-amber);stroke-width:1.5"/>
+  <text x="92.0" y="44.2" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);font-weight:650">인슐린·인슐린 유사</text>
+  <text x="92.0" y="61.2" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">생장 인자</text>
+  <rect x="17.0" y="99.0" width="150.0" height="34.0" rx="7" style="fill:color-mix(in srgb, var(--fig-blue) 24%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.5"/>
+  <text x="92.0" y="120.7" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);font-weight:650">InR (선충의 DAF-2)</text>
+  <rect x="44.0" y="156.0" width="96.0" height="32.0" rx="7" style="fill:color-mix(in srgb, var(--fig-blue) 24%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.5"/>
+  <text x="92.0" y="176.7" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);font-weight:650">PI3K</text>
+  <rect x="44.0" y="212.0" width="96.0" height="32.0" rx="7" style="fill:color-mix(in srgb, var(--fig-blue) 24%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.5"/>
+  <text x="92.0" y="232.7" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);font-weight:650">AKT</text>
+  <rect x="10.0" y="279.0" width="164.0" height="34.0" rx="7" style="fill:color-mix(in srgb, var(--fig-teal) 26%, var(--fig-panel));stroke:var(--fig-teal);stroke-width:1.5"/>
+  <text x="92.0" y="300.7" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);font-weight:650">FOXO (선충의 DAF-16)</text>
+  <path d="M92.0 71.0L92.0 97.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2.0" marker-end="url(#devbio-7-nutrient-sensing-m1)"/>
+  <path d="M92.0 133.0L92.0 154.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2.0" marker-end="url(#devbio-7-nutrient-sensing-m1)"/>
+  <path d="M92.0 188.0L92.0 210.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2.0" marker-end="url(#devbio-7-nutrient-sensing-m1)"/>
+  <path d="M92.0 244.0L92.0 276.0" style="fill:none;stroke:var(--fig-red);stroke-width:2.0" marker-end="url(#devbio-7-nutrient-sensing-m2)"/>
+  <rect x="210.0" y="99.0" width="160.0" height="34.0" rx="7" style="fill:color-mix(in srgb, var(--fig-amber) 22%, var(--fig-panel));stroke:var(--fig-amber);stroke-width:1.5"/>
+  <text x="290.0" y="120.7" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);font-weight:650">아미노산·에너지 풍부</text>
+  <rect x="235.0" y="211.0" width="110.0" height="34.0" rx="7" style="fill:color-mix(in srgb, var(--fig-blue) 24%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.5"/>
+  <text x="290.0" y="233.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:650">mTORC1</text>
+  <path d="M290.0 133.0L290.0 209.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2.0" marker-end="url(#devbio-7-nutrient-sensing-m1)"/>
+  <path d="M140 222L188 222L188 228L228 228" style="fill:none;stroke:var(--fig-ink);stroke-width:2.0" marker-end="url(#devbio-7-nutrient-sensing-m1)"/>
+  <rect x="395.0" y="99.0" width="150.0" height="34.0" rx="7" style="fill:color-mix(in srgb, var(--fig-amber) 22%, var(--fig-panel));stroke:var(--fig-amber);stroke-width:1.5"/>
+  <text x="470.0" y="120.7" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);font-weight:650">AMP/ATP 비 상승</text>
+  <rect x="422.0" y="211.0" width="96.0" height="34.0" rx="7" style="fill:color-mix(in srgb, var(--fig-blue) 24%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.5"/>
+  <text x="470.0" y="233.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:650">AMPK</text>
+  <path d="M470.0 133.0L470.0 209.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2.0" marker-end="url(#devbio-7-nutrient-sensing-m1)"/>
+  <path d="M422.0 228.0L350.0 228.0" style="fill:none;stroke:var(--fig-red);stroke-width:2.0" marker-end="url(#devbio-7-nutrient-sensing-m2)"/>
+  <rect x="557.0" y="99.0" width="130.0" height="34.0" rx="7" style="fill:color-mix(in srgb, var(--fig-amber) 22%, var(--fig-panel));stroke:var(--fig-amber);stroke-width:1.5"/>
+  <text x="622.0" y="120.7" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);font-weight:650">NAD⁺ 수준</text>
+  <rect x="567.0" y="211.0" width="110.0" height="34.0" rx="7" style="fill:color-mix(in srgb, var(--fig-blue) 24%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.5"/>
+  <text x="622.0" y="233.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:650">시르투인</text>
+  <path d="M622.0 133.0L622.0 209.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2.0" marker-end="url(#devbio-7-nutrient-sensing-m1)"/>
+  <rect x="10.0" y="344.0" width="172.0" height="44.0" rx="7" style="fill:color-mix(in srgb, var(--fig-teal) 30%, var(--fig-panel));stroke:var(--fig-teal);stroke-width:1.5"/>
+  <text x="96.0" y="370.7" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);font-weight:650">스트레스 저항·유지 유전자</text>
+  <rect x="220.0" y="344.0" width="104.0" height="44.0" rx="7" style="fill:color-mix(in srgb, var(--fig-teal) 30%, var(--fig-panel));stroke:var(--fig-teal);stroke-width:1.5"/>
+  <text x="272.0" y="370.7" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);font-weight:650">자가 포식</text>
+  <rect x="373.0" y="344.0" width="154.0" height="44.0" rx="7" style="fill:color-mix(in srgb, var(--fig-amber) 40%, var(--fig-panel));stroke:var(--fig-amber);stroke-width:1.5"/>
+  <text x="450.0" y="370.7" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);font-weight:650">단백질 합성·세포 생장</text>
+  <rect x="557.0" y="344.0" width="130.0" height="44.0" rx="7" style="fill:color-mix(in srgb, var(--fig-teal) 30%, var(--fig-panel));stroke:var(--fig-teal);stroke-width:1.5"/>
+  <text x="622.0" y="362.3" text-anchor="middle" style="font-size:12px;fill:var(--fig-ink);font-weight:650">염색질·대사 효소의</text>
+  <text x="622.0" y="378.3" text-anchor="middle" style="font-size:12px;fill:var(--fig-ink)">탈아세틸화</text>
+  <path d="M92.0 313.0L94.0 344.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2.0" marker-end="url(#devbio-7-nutrient-sensing-m1)"/>
+  <path d="M150 300L212 318L240 344" style="fill:none;stroke:var(--fig-ink);stroke-width:2.0" marker-end="url(#devbio-7-nutrient-sensing-m1)"/>
+  <path d="M272.0 245.0L272.0 344.0" style="fill:none;stroke:var(--fig-red);stroke-width:2.0" marker-end="url(#devbio-7-nutrient-sensing-m2)"/>
+  <path d="M330 242L400 300L432 344" style="fill:none;stroke:var(--fig-ink);stroke-width:2.0" marker-end="url(#devbio-7-nutrient-sensing-m1)"/>
+  <path d="M622.0 245.0L622.0 344.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2.0" marker-end="url(#devbio-7-nutrient-sensing-m1)"/>
+  <text x="14.0" y="420.0" text-anchor="start" style="font-size:13px;fill:var(--fig-muted)">뾰족 화살표 = 활성, 막대 끝 = 억제.</text>
+  <rect x="238.0" y="408.0" width="22.0" height="13.0" rx="3" style="fill:color-mix(in srgb, var(--fig-teal) 30%, var(--fig-panel));stroke:var(--fig-teal);stroke-width:1.2"/>
+  <text x="266.0" y="420.0" text-anchor="start" style="font-size:13px;fill:var(--fig-ink)">유지·수선 쪽</text>
+  <rect x="372.0" y="408.0" width="22.0" height="13.0" rx="3" style="fill:color-mix(in srgb, var(--fig-amber) 40%, var(--fig-panel));stroke:var(--fig-amber);stroke-width:1.2"/>
+  <text x="400.0" y="420.0" text-anchor="start" style="font-size:13px;fill:var(--fig-ink)">생장·번식 쪽</text>
+  <text x="500.0" y="420.0" text-anchor="start" style="font-size:13px;fill:var(--fig-muted)">— 설정값이 옮겨 간다</text>
+  <text x="14.0" y="444.0" text-anchor="start" style="font-size:13px;fill:var(--fig-muted)">노화 기전의 분자 회로만 보인 모식도다. 이 책은 어떤 물질·용량도 다루지 않는다.</text>
+</svg>

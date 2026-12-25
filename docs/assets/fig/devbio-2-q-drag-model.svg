@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 412" role="img" aria-labelledby="t-devbio-2-q-drag-model d-devbio-2-q-drag-model">
+  <title id="t-devbio-2-q-drag-model">그림 발생생물학 2-5 예제 7 의 어림 모형 — 구 하나와 가는 막대 하나</title>
+  <desc id="d-devbio-2-q-drag-model">왼쪽은 정자의 실제 모양, 오른쪽은 머리를 반지름 a 인 구로, 편모를 길이 L·반지름 r 인 가는 원기둥으로 바꾼 어림 모형이다. 속도 v 와 그 반대 방향의 항력을 구와 막대에 각각 하나씩 그렸고, 아래는 비스듬히 놓인 토막에 걸리는 축 방향·수직 방향 항력 계수의 비를 나타낸 것이다. 치수는 문제에 주어진 기호다.</desc>
+  <style>.devbio-2-q-drag-model-t{font-size:15px;fill:var(--fig-ink)} .devbio-2-q-drag-model-s{font-size:13px;fill:var(--fig-muted)} .devbio-2-q-drag-model-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .devbio-2-q-drag-model-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .devbio-2-q-drag-model-m{font-size:14px;fill:var(--fig-ink)} .devbio-2-q-drag-model-ms{font-size:13px;fill:var(--fig-ink)} .devbio-2-q-drag-model-a{font-size:13px;fill:var(--fig-accent);font-weight:600} .devbio-2-q-drag-model-v{font-size:15px;fill:var(--fig-ink);font-style:italic} .devbio-2-q-drag-model-vs{font-size:14px;fill:var(--fig-muted);font-style:italic}</style>
+  <text x="16" y="34" class="devbio-2-q-drag-model-h">실제 모양</text>
+  <path d="M 212 108 C 180 86 140 132 100 86 C 64 126 32 98 20 108" style="fill:none;stroke:var(--fig-blue);stroke-width:2.2"/>
+  <ellipse cx="226" cy="108" rx="20" ry="13" style="fill:color-mix(in srgb, var(--fig-blue) 60%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.8"/>
+  <path d="M 212 102 A 20 13 0 0 1 240 101" style="fill:none;stroke:color-mix(in srgb, var(--fig-blue) 95%, var(--fig-panel));stroke-width:2"/>
+  <text x="226" y="144" text-anchor="middle" class="devbio-2-q-drag-model-ms">머리</text>
+  <text x="110" y="152" text-anchor="middle" class="devbio-2-q-drag-model-ms">편모(굽은 채 파동을 친다)</text>
+  <line x1="258" y1="108" x2="292" y2="108" style="fill:none;stroke:var(--fig-accent);stroke-width:2.2"/>
+  <polygon points="300,108 292,103.84 292,112.16" style="fill:var(--fig-accent);stroke:none"/>
+  <text x="279" y="98" text-anchor="middle" class="devbio-2-q-drag-model-a">진행</text>
+  <text x="330" y="180" text-anchor="middle" class="devbio-2-q-drag-model-h">⇒</text>
+  <text x="330" y="204" text-anchor="middle" class="devbio-2-q-drag-model-s">바꾸어</text>
+  <text x="330" y="221" text-anchor="middle" class="devbio-2-q-drag-model-s">어림한다</text>
+  <text x="372" y="34" class="devbio-2-q-drag-model-h">어림 모형</text>
+  <rect x="380" y="101" width="236" height="14" rx="3" style="fill:color-mix(in srgb, var(--fig-red) 45%, var(--fig-panel));stroke:var(--fig-red);stroke-width:1.6"/>
+  <circle cx="646" cy="108" r="28" style="fill:color-mix(in srgb, var(--fig-red) 55%, var(--fig-panel));stroke:var(--fig-red);stroke-width:1.8"/>
+  <line x1="646" y1="108" x2="632.464" y2="89.4046" style="fill:none;stroke:var(--fig-muted);stroke-width:1.2"/>
+  <polygon points="629.52,85.36 630.36,90.93 634.57,87.87" style="fill:var(--fig-muted);stroke:none"/>
+  <text x="638" y="92" text-anchor="end" class="devbio-2-q-drag-model-v">a</text>
+  <line x1="380" y1="152" x2="616" y2="152" style="fill:none;stroke:var(--fig-muted);stroke-width:1"/>
+  <line x1="380" y1="147" x2="380" y2="157" style="fill:none;stroke:var(--fig-muted);stroke-width:1"/>
+  <line x1="616" y1="147" x2="616" y2="157" style="fill:none;stroke:var(--fig-muted);stroke-width:1"/>
+  <text x="498" y="167" text-anchor="middle" class="devbio-2-q-drag-model-v">L</text>
+  <line x1="366" y1="101" x2="366" y2="115" style="fill:none;stroke:var(--fig-muted);stroke-width:1"/>
+  <line x1="362" y1="101" x2="370" y2="101" style="fill:none;stroke:var(--fig-muted);stroke-width:1"/>
+  <line x1="362" y1="115" x2="370" y2="115" style="fill:none;stroke:var(--fig-muted);stroke-width:1"/>
+  <text x="358" y="112" text-anchor="end" class="devbio-2-q-drag-model-v">r</text>
+  <line x1="646" y1="60" x2="692" y2="60" style="fill:none;stroke:var(--fig-accent);stroke-width:2.4"/>
+  <polygon points="700,60 692,55.84 692,64.16" style="fill:var(--fig-accent);stroke:none"/>
+  <text x="673" y="52" text-anchor="middle" class="devbio-2-q-drag-model-v">v</text>
+  <line x1="646" y1="108" x2="600" y2="108" style="fill:none;stroke:var(--fig-ink);stroke-width:2.4"/>
+  <polygon points="592,108 600,112.16 600,103.84" style="fill:var(--fig-ink);stroke:none"/>
+  <text x="600" y="98" text-anchor="end" class="devbio-2-q-drag-model-ms">구에 걸리는 항력</text>
+  <line x1="470" y1="132" x2="424" y2="132" style="fill:none;stroke:var(--fig-ink);stroke-width:2.4"/>
+  <polygon points="416,132 424,136.16 424,127.84" style="fill:var(--fig-ink);stroke:none"/>
+  <text x="478" y="137" class="devbio-2-q-drag-model-ms">막대에 걸리는 항력</text>
+  <text x="372" y="196" class="devbio-2-q-drag-model-ms">구: 스토크스 항력</text>
+  <text x="372" y="214" class="devbio-2-q-drag-model-ms">막대: 축 방향 항력 계수 × 길이 × 속력</text>
+  <line x1="16" y1="244" x2="708" y2="244" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+  <text x="16" y="268" class="devbio-2-q-drag-model-b">막대 한 토막을 확대 — 방향에 따라 항력 계수가 다르다</text>
+  <polygon points="108.35,343.91 198.6,292.24 191.65,280.09 101.4,331.76" style="fill:color-mix(in srgb, var(--fig-red) 45%, var(--fig-panel));stroke:var(--fig-red);stroke-width:1.6"/>
+  <line x1="150" y1="312" x2="183.845" y2="292.622" style="fill:none;stroke:var(--fig-teal);stroke-width:2.4"/>
+  <polygon points="189.92,289.14 182.04,289.46 185.65,295.78" style="fill:var(--fig-teal);stroke:none"/>
+  <text x="202.862" y="289.168" class="devbio-2-q-drag-model-t">ξ∥</text>
+  <line x1="150" y1="312" x2="189.254" y2="380.558" style="fill:none;stroke:var(--fig-violet);stroke-width:2.4"/>
+  <polygon points="192.73,386.63 192.41,378.75 186.09,382.37" style="fill:var(--fig-violet);stroke:none"/>
+  <text x="191.713" y="395.839" text-anchor="end" class="devbio-2-q-drag-model-t">ξ⊥</text>
+  <text x="258" y="300" class="devbio-2-q-drag-model-h">ξ⊥ ≈ 2ξ∥</text>
+  <text x="258" y="324" class="devbio-2-q-drag-model-ms">같은 속력으로 움직여도 축에 수직으로 밀 때 항력이 약 두 배다.</text>
+  <text x="258" y="342" class="devbio-2-q-drag-model-ms">이 비대칭 덕분에 비스듬한 토막에서 진행 방향 성분이 남는다.</text>
+</svg>
