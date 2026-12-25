@@ -224,3 +224,4 @@
 - VR 끝: immun-6(문제 16 그림이 정답을 드러내 해설 안으로 옮김, CTLA-4 친화도 단서, 시냅스 시뮬 겹침·단추). immun-6 공개 준비 완료. 남은 것: VR 8 하나
 - **면역학 8개 단원 공개**(326단원, 빌드 exit 0, qa 문제 없음). 내려받기 묶음을 둘로 나눔: part1-pages 52.1 MiB(본문·css·js·시뮬·katex) + part2-images 45.2 MiB(assets/fig·assets/photos). 앞으로 공개할 때 두 파일 모두 compresslevel=9 로 다시 묶는다. 다음: 발생생물학(devbio 8)
 - 발생생물학 시작: 폴더 생성, bio_common 에 경계·안전 범위 적음. W devbio-1~8 동시 시작
+- 2026-12-25: 사용 한도로 끊겼던 W devbio-1~8 을 모두 재개(각자 멈춘 줄부터 이어 쓰게 함). devbio-6 은 1534줄로 상한 초과라 압축 지시를 함께 보냄
