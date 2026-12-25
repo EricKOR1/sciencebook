@@ -37,6 +37,8 @@ Sims.register('mj-stem-renewal-balance', {
         D += DT / 6 * (k1[1] + 2 * k2[1] + 2 * k3[1] + k4[1]);
         if (S < 1e-6) S = 1e-6;
         if (D < 1e-6) D = 1e-6;
+        if (!(S < 1e30)) S = 1e30;          // 넘침(되먹임 없이 폭주)을 눈금 밖 값으로 묶는다
+        if (!(D < 1e30)) D = 1e30;
         if (st.pert && Math.abs(t - 400) < DT / 2) D *= 0.5;
         out.push({ t: t, S: S, D: D, p: pOf(D) });
       }
@@ -166,15 +168,21 @@ Sims.register('mj-stem-renewal-balance', {
       }
     }
     function num(v) {
+      if (v >= 1e9) return p10(Math.floor(Math.log(v) / Math.LN10)) + ' 쯤';
       if (v >= 1000) return String(Math.round(v)).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
       if (v >= 10) return v.toFixed(0);
       return v.toFixed(2);
     }
+    function cnt(v) {                        // 세포 수 읽기값(사라짐·폭주까지 글로 쓴다)
+      if (!(v > 0.01)) return '거의 사라짐';
+      if (v >= 1e9) return p10(Math.floor(Math.log(v) / Math.LN10)) + ' 개가 넘음';
+      return num(v) + ' 개';
+    }
     function redraw() {
       var data = run(), last = data[data.length - 1];
       rRatio.set((st.life / st.tdiv).toFixed(2) + ' 배');
-      rEnd.set(last.S < 0.01 ? '거의 사라짐' : num(last.S) + ' 개');
-      rEndD.set(last.D < 0.01 ? '거의 사라짐' : num(last.D) + ' 개');
+      rEnd.set(cnt(last.S));
+      rEndD.set(cnt(last.D));
       if (st.fb) {
         var Dss = st.q > 0 ? KS[st.fb] * (st.p / st.q - 1) : Infinity;
         rSS.set(!isFinite(Dss) || Dss <= 0 ? '없음 (p0 ≤ q)'
