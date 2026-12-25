@@ -21,7 +21,7 @@ Sims.register('mj-turing-pattern-bench', {
 
     var rDc = api.readout('임계 확산비  '), rCond = api.readout('네 조건  '),
         rT = api.readout('적분한 시간  '), rPred = api.readout('예측 파장  '),
-        rMeas = api.readout('측정 파장  '), rPeak = api.readout('봉우리  ');
+        rMeas = api.readout('측정 파장  '), rPeak = api.readout('한 변의 반복  ');
 
     /* ── 난수(씨앗 고정) ── */
     var rs = SEED;
@@ -269,8 +269,9 @@ Sims.register('mj-turing-pattern-bench', {
       rT.set((tsec / 3600).toFixed(1) + ' 시간');
       rPred.set(km.s > 0 ? Math.round(2 * Math.PI / km.k) + ' μm  (최대 성장률 파수 ' + km.k.toFixed(4) + ' μm⁻¹)' : '–  (양수 성장률이 없다)');
       var Lm = P.L * 1000;
-      rMeas.set(spec && started ? Math.round(Lm / spec.best) + ' μm' : '–');
-      rPeak.set(spec && started ? spec.best + ' 개 (한 변에서 센 수)' : '–');
+      var show = spec && started && C.all;
+      rMeas.set(show ? Math.round(Lm / spec.best) + ' μm' : (started && !C.all ? '–  (무늬가 생기는 조건이 아니다)' : '–'));
+      rPeak.set(show ? spec.best + ' 번  (영유출 경계에서는 봉우리가 ' + (spec.best + 1) + '개)' : '–');
     }
 
     var loop = api.loop(function (dt) {
