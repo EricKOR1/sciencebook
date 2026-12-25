@@ -152,15 +152,15 @@ Sims.register('mj-calcium-wave-egg', {
       T = api.tokens(); var w = cv.w, h = cv.h;
       ctx.clearRect(0, 0, w, h); ctx.textBaseline = 'alphabetic';
       if (w < 560) {
-        var eh = h * 0.40, ph = h * 0.26, bh2 = h * 0.21;
-        drawEgg({ x: 8, y: 14, w: w - 16, h: eh });
-        drawProfile({ x: 40, y: 14 + eh + 26, w: w - 56, h: ph });
-        drawBars({ x: 8, y: 14 + eh + ph + 90, w: w - 16, h: bh2 });
+        var eh = h * 0.37, ph = h * 0.25, bh2 = h * 0.20;
+        drawEgg({ x: 8, y: 44, w: w - 16, h: eh });
+        drawProfile({ x: 40, y: 44 + eh + 30, w: w - 56, h: ph });
+        drawBars({ x: 8, y: 44 + eh + ph + 96, w: w - 16, h: bh2 });
       } else {
-        var e2 = h * 0.42, p2 = h * 0.26;
-        drawEgg({ x: 10, y: 14, w: w - 20, h: e2 });
-        drawProfile({ x: 50, y: 14 + e2 + 24, w: w - 70, h: p2 });
-        drawBars({ x: 10, y: 14 + e2 + p2 + 88, w: w - 20, h: h - (14 + e2 + p2 + 92) });
+        var e2 = h * 0.40, p2 = h * 0.25;
+        drawEgg({ x: 10, y: 44, w: w - 20, h: e2 });
+        drawProfile({ x: 50, y: 44 + e2 + 30, w: w - 70, h: p2 });
+        drawBars({ x: 10, y: 44 + e2 + p2 + 96, w: w - 20, h: h - (44 + e2 + p2 + 100) });
       }
     }
 

@@ -10,6 +10,12 @@ Sims.register('mj-polyspermy-block', {
     var st = { lc: 6, eff: 0.1, ltf: 0, ts: 60, fast: true };
     var T, res = null, anim = null, playing = false;
 
+    var SUP = '\u2070\u00b9\u00b2\u00b3\u2074\u2075\u2076\u2077\u2078\u2079';
+    function sup(n) { n = String(n); var o = ''; for (var i = 0; i < n.length; i++) o += SUP[+n[i]]; return o; }
+    function conc(v) {
+      var e = Math.floor(v + 1e-9), m = Math.pow(10, v - e);
+      return (Math.abs(m - 1) < 0.02 ? '10' + sup(e) : m.toFixed(1) + '\u00d710' + sup(e)) + ' /mL';
+    }
     function mkrnd(s) { var seed = s | 0; return function () { seed |= 0; seed = seed + 0x6D2B79F5 | 0; var t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
 
     // ── 모형 ──
@@ -134,16 +140,16 @@ Sims.register('mj-polyspermy-block', {
       T = api.tokens(); var w = cv.w, h = cv.h;
       ctx.clearRect(0, 0, w, h); ctx.textBaseline = 'alphabetic';
       if (w < 560) {
-        var u = (h - 150) / 3;
-        drawEgg({ x: 8, y: 24, w: w - 16, h: u });
-        drawCurves({ x: 36, y: 24 + u + 52, w: w - 56, h: u });
-        drawBars({ x: 8, y: 24 + 2 * u + 104, w: w - 16, h: u });
+        var u = (h - 200) / 3;
+        drawEgg({ x: 8, y: 48, w: w - 16, h: u });
+        drawCurves({ x: 36, y: 48 + u + 68, w: w - 56, h: u });
+        drawBars({ x: 8, y: 48 + 2 * u + 128, w: w - 16, h: u });
       } else {
         var lw = Math.round(w * 0.42);
-        drawEgg({ x: 8, y: 24, w: lw - 16, h: h - 32 });
-        var rx = lw + 40, rw = w - rx - 34, hh = (h - 130) / 2;
-        drawCurves({ x: rx, y: 48, w: rw, h: hh });
-        drawBars({ x: rx, y: 48 + hh + 76, w: rw, h: hh });
+        drawEgg({ x: 8, y: 48, w: lw - 16, h: h - 58 });
+        var rx = lw + 40, rw = w - rx - 34, hh = (h - 162) / 2;
+        drawCurves({ x: rx, y: 76, w: rw, h: hh });
+        drawBars({ x: rx, y: 76 + hh + 80, w: rw, h: hh });
       }
     }
 
@@ -160,7 +166,7 @@ Sims.register('mj-polyspermy-block', {
     }
     function upd() { solve(); show(); draw(); }
 
-    api.slider({ id: ID + '-conc', label: '정자 농도', min: 4, max: 7, step: 0.1, value: st.lc, format: function (v) { return '10' + String(v.toFixed(1)).replace('.', '·') + ' /mL'; }, onInput: function (v) { st.lc = v; upd(); } });
+    api.slider({ id: ID + '-conc', label: '정자 농도', min: 4, max: 7, step: 0.1, value: st.lc, format: conc, onInput: function (v) { st.lc = v; upd(); } });
     api.slider({ id: ID + '-eff', label: '융합 효율', min: 0.01, max: 1, step: 0.01, value: st.eff, format: function (v) { return v.toFixed(2); }, onInput: function (v) { st.eff = v; upd(); } });
     api.slider({ id: ID + '-tf', label: '빠른 차단이 서는 시간 t_fast', min: -2, max: 0.477, step: 0.023, value: st.ltf, format: function (v) { var x = Math.pow(10, v); return (x < 0.1 ? x.toFixed(3) : x < 1 ? x.toFixed(2) : x.toFixed(2)) + ' s'; }, onInput: function (v) { st.ltf = v; upd(); } });
     api.slider({ id: ID + '-ts', label: '느린 차단이 완성되는 시간 t_slow', min: 5, max: 120, step: 5, value: st.ts, format: function (v) { return v + ' s'; }, onInput: function (v) { st.ts = v; upd(); } });
