@@ -1,4 +1,4 @@
-/* devbio-1 ⑧ 계보 추적과 클론 분석 — 드문 표지가 왜 전구 세포의 수를 알려 주나 */
+/* devbio-1 ⑤ 계보 추적과 클론 분석 — 드문 표지가 왜 전구 세포의 수를 알려 주나 */
 Sims.register('mj-lineage-clone', {
   title: '계보 추적과 클론 분석 — 클론의 수와 크기로 전구 세포를 세기',
   caption: '전구 세포 하나를 표지하면 그 자손이 모두 같은 표를 달고 한 덩어리(클론)가 된다. 표지 효율 f 가 충분히 작으면 ' +
@@ -10,9 +10,9 @@ Sims.register('mj-lineage-clone', {
     '표가 희미해지는 일은 넣지 않았다.',
   init: function (api) {
     var ID = 'mj-lcl';
-    var DEF = { N: 600, div: 6, sp: 0.8, f: 0.05, g: 0 };
+    var DEF = { N: 600, div: 6, sp: 0.9, f: 0.05, g: 0 };
     var st = { N: DEF.N, div: DEF.div, sp: DEF.sp, f: DEF.f, g: DEF.g };
-    var SEED = 20261225, bump = 0, sweep = null, res = null;
+    var SEED = 20261797, bump = 0, sweep = null, res = null;
 
     function rng(seed) {
       var a = (seed >>> 0) || 1;
@@ -88,7 +88,7 @@ Sims.register('mj-lineage-clone', {
       }
       ctx.strokeStyle = T.figInk; ctx.lineWidth = 1; ctx.strokeRect(ox, oy, cw * side, cw * side);
       txt(res.S === res.M ? (res.S + '칸 = 이 시점의 세포 전부')
-                          : (res.S + '칸만 모의했다 (전체 ' + Math.round(res.M) + '개의 일부)'),
+                          : (res.S + '칸으로 모의했다 (이 시점의 세포 ' + Math.round(res.M) + '개를 정사각 격자로 어림)'),
           b.x + 2, b.y + b.h + 14, { z: 11, c: T.figMuted });
     }
 
@@ -160,7 +160,7 @@ Sims.register('mj-lineage-clone', {
       if (!NARROW) txt('추정값 ÷ 참값', x0 - 34, y1 + 2, { z: 11, c: T.figMuted });
       txt('표지 효율 f', x1, b.y + b.h - 2, { a: 'right', z: 11, c: T.figMuted });
       if (!sweep) {
-        txt('‘f 훑기 기록’ 을 누르면 여기에 그려진다', (x0 + x1) / 2, (y0 + y1) / 2, { a: 'center', z: 12, c: T.figMuted });
+        txt('‘f 훑기 기록’ 을 누르면 여기에 그려진다', (x0 + x1) / 2, Y(0.45), { a: 'center', z: 12, c: T.figMuted });
         return;
       }
       ctx.strokeStyle = T.figBlue; ctx.lineWidth = 2.2; ctx.beginPath();
@@ -251,8 +251,9 @@ Sims.register('mj-lineage-clone', {
       bump = keep; draw();
     }, { primary: true, parent: g2 });
     api.button('다시 뽑기(다른 난수)', function () { bump++; sweep = null; all(); }, { parent: g2 });
-    api.button('예제 보기(전구 1000개, f = 3.2 %)', function () {
-      st.g = 0; H.g.set(0); H.n.set(Math.log10(1000)); H.f.set(Math.log10(0.032));
+    api.button('예제 보기(전구 1000개, f = 3.2 %)', function () {   // ⑤ 예제 4 를 그대로 되살린다
+      bump = 0; sweep = null; st.g = 0;
+      H.g.set(0); H.d.set(6); H.p.set(0.9); H.n.set(Math.log10(1000)); H.f.set(Math.log10(0.032));
     }, { parent: g2 });
     api.button('처음으로', function () {
       bump = 0; sweep = null;

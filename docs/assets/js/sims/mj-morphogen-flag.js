@@ -229,6 +229,8 @@ Sims.register('mj-morphogen-flag', {
       Object.keys(o).forEach(function (kk) { st[kk] = o[kk]; });
       [['d', Math.log10(st.D)], ['t', Math.log10(st.th)], ['s', st.s], ['l', st.L],
        ['n', st.noise * 100], ['m', st.M]].forEach(function (p) { if (H[p[0]]) H[p[0]].set(p[1]); });
+      // 슬라이더가 제 눈금으로 끌어당긴 값을 되돌린다 — 단추가 약속한 값이 그대로 나와야 한다
+      Object.keys(o).forEach(function (kk) { st[kk] = o[kk]; });
       jitter = null; all();
     }
     api.onResize(draw); api.onTheme(draw);
