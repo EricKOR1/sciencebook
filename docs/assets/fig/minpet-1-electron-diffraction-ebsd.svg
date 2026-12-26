@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 450" role="img" aria-labelledby="t-minpet-1-electron-diffraction-ebsd d-minpet-1-electron-diffraction-ebsd">
   <title id="t-minpet-1-electron-diffraction-ebsd">그림 광물·암석학 1-10 전자 회절과 EBSD 의 기하</title>
-  <desc id="d-minpet-1-electron-diffraction-ebsd">왼쪽은 투과 전자 현미경의 제한 시야 전자 회절로, 카메라 길이 L 과 회절점까지의 거리 R 사이에 Rd = λL 이 성립한다. 가운데는 그 결과로 얻는 점무늬, 오른쪽은 주사 전자 현미경에서 시료를 70° 기울여 얻는 키쿠치 띠로, 띠 너비는 2θ_B 이고 띠가 만나는 점이 정대축이다.</desc>
+  <desc id="d-minpet-1-electron-diffraction-ebsd">왼쪽은 투과 전자 현미경의 제한 시야 전자 회절로, 카메라 길이 L 과 회절점까지의 거리 R 사이에 Rd = λL 이 성립한다. 가운데는 그 결과로 얻는 점무늬, 오른쪽은 주사 전자 현미경에서 시료를 70° 기울여 얻는 키쿠치 띠로, 띠 너비는 브래그 각의 두 배이고 띠가 만나는 점이 정대축이다.</desc>
   <style>
     .mp1-lbl{font-size:14px;fill:var(--fig-ink)}
     .mp1-sm{font-size:12.5px;fill:var(--fig-muted)}
@@ -20,7 +20,7 @@
   <rect x="72.00" y="140.00" width="108.00" height="11.00" rx="2.0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:2.00"/>
   <text x="64.00" y="149.00" class="mp1-sm" text-anchor="end">얇은 시료</text>
   <line x1="56.00" y1="330.00" x2="196.00" y2="330.00" style="stroke:var(--fig-ink);stroke-width:3.00"/>
-  <text x="126.00" y="352.00" class="mp1-sm" text-anchor="middle">검출면 (사진)</text>
+  <text x="120.00" y="356.00" class="mp1-sm" text-anchor="end">검출면 (사진)</text>
   <line x1="126.00" y1="151.00" x2="126.00" y2="319.35" style="stroke:var(--fig-ink);stroke-width:2.20"/>
   <path d="M126.00 326.00 L123.15 319.61 L128.85 319.61 Z" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:0.60"/>
   <line x1="126.00" y1="151.00" x2="93.18" y2="319.94" style="stroke:var(--fig-green);stroke-width:1.80"/>
@@ -40,13 +40,13 @@
   <line x1="198.00" y1="151.00" x2="210.00" y2="151.00" style="stroke:var(--fig-muted);stroke-width:1.20"/>
   <line x1="198.00" y1="330.00" x2="210.00" y2="330.00" style="stroke:var(--fig-muted);stroke-width:1.20"/>
   <text x="212.00" y="240.00" class="mp1-lbl">L</text>
-  <line x1="126.00" y1="340.00" x2="160.00" y2="340.00" style="stroke:var(--fig-red);stroke-width:1.40"/>
-  <line x1="126.00" y1="335.00" x2="126.00" y2="345.00" style="stroke:var(--fig-red);stroke-width:1.20"/>
-  <line x1="160.00" y1="335.00" x2="160.00" y2="345.00" style="stroke:var(--fig-red);stroke-width:1.20"/>
-  <text x="143.00" y="334.00" class="mp1-sm" text-anchor="middle">R</text>
+  <line x1="126.00" y1="344.00" x2="160.00" y2="344.00" style="stroke:var(--fig-red);stroke-width:1.40"/>
+  <line x1="126.00" y1="339.00" x2="126.00" y2="349.00" style="stroke:var(--fig-red);stroke-width:1.20"/>
+  <line x1="160.00" y1="339.00" x2="160.00" y2="349.00" style="stroke:var(--fig-red);stroke-width:1.20"/>
+  <text x="143.00" y="362.00" class="mp1-lbl" text-anchor="middle">R</text>
   <text x="126.00" y="392.00" class="mp1-hd" text-anchor="middle">Rd = λL (카메라 상수)</text>
-  <text x="126.00" y="412.00" class="mp1-sm" text-anchor="middle">λ = 0.0251 Å, L = 1 m 이면</text>
-  <text x="126.00" y="430.00" class="mp1-sm" text-anchor="middle">λL = 25.1 mm·Å</text>
+  <text x="126.00" y="412.00" class="mp1-sm" text-anchor="middle">R 은 mm, d 는 Å 로 재므로</text>
+  <text x="126.00" y="430.00" class="mp1-sm" text-anchor="middle">λL 의 단위는 mm·Å</text>
   <text x="356.00" y="28.00" class="mp1-hd" text-anchor="middle">(2) 역격자 한 단면의 점무늬</text>
   <rect x="242.00" y="76.00" width="228.00" height="240.00" rx="4.0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1.20"/>
   <circle cx="252.00" cy="196.00" r="4.00" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:1.00"/>
@@ -88,12 +88,13 @@
   <text x="506.00" y="238.00" class="mp1-sm" text-anchor="start">70° 기울인 시료</text>
   <path d="M690.00 70.00 L706.00 76.00 L706.00 206.00 L690.00 200.00 Z" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:2.20"/>
   <text x="698.00" y="62.00" class="mp1-sm" text-anchor="middle">인광판</text>
-  <line x1="554.00" y1="154.00" x2="636.98" y2="260.20" style="stroke:var(--fig-green);stroke-width:1.30;stroke-dasharray:4 3"/>
-  <path d="M640.19 264.32 L635.33 261.74 L638.87 258.98 Z" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.60"/>
-  <line x1="554.00" y1="154.00" x2="670.72" y2="221.39" style="stroke:var(--fig-green);stroke-width:1.30;stroke-dasharray:4 3"/>
-  <path d="M675.24 224.00 L669.77 223.43 L672.02 219.55 Z" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.60"/>
-  <line x1="554.00" y1="154.00" x2="687.46" y2="172.76" style="stroke:var(--fig-green);stroke-width:1.30;stroke-dasharray:4 3"/>
-  <path d="M692.64 173.48 L687.35 175.01 L687.98 170.56 Z" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.60"/>
+  <line x1="554.00" y1="154.00" x2="683.26" y2="93.72" style="stroke:var(--fig-green);stroke-width:1.30;stroke-dasharray:4 3"/>
+  <path d="M688.00 91.51 L684.40 95.67 L682.50 91.60 Z" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.60"/>
+  <line x1="554.00" y1="154.00" x2="682.80" y2="140.46" style="stroke:var(--fig-green);stroke-width:1.30;stroke-dasharray:4 3"/>
+  <path d="M688.00 139.92 L683.24 142.67 L682.77 138.21 Z" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.60"/>
+  <line x1="554.00" y1="154.00" x2="682.91" y2="183.76" style="stroke:var(--fig-green);stroke-width:1.30;stroke-dasharray:4 3"/>
+  <path d="M688.00 184.94 L682.60 185.99 L683.61 181.62 Z" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.60"/>
+  <text x="610.00" y="82.00" class="mp1-sm" text-anchor="middle">되쏘인 전자</text>
   <rect x="508.00" y="252.00" width="184.00" height="96.00" rx="4.0" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.60"/>
   <path d="M508.00 334.60 L692.00 281.84 L692.00 263.11 L508.00 315.87 Z" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.50"/>
   <path d="M599.09 348.00 L619.49 252.00 L592.91 252.00 L572.51 348.00 Z" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.50"/>
@@ -104,9 +105,9 @@
   <path d="M617.86 259.66 L612.00 260.92 L613.01 256.13 Z" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:0.60"/>
   <line x1="617.86" y1="259.66" x2="598.01" y2="255.44" style="stroke:var(--fig-red);stroke-width:1.60"/>
   <path d="M592.43 254.26 L598.30 253.00 L597.28 257.79 Z" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:0.60"/>
-  <text x="631.15" y="262.96" class="mp1-sm" text-anchor="start">2θ_B</text>
+  <text x="631.15" y="262.96" class="mp1-sm">2θ<tspan dy="3.5" style="font-size:9.5px">B</tspan></text>
   <text x="600.00" y="364.00" class="mp1-sm" text-anchor="middle">인광판에 찍힌 키쿠치 띠</text>
   <text x="600.00" y="392.00" class="mp1-sm" text-anchor="middle">띠 하나 = 격자면 하나</text>
-  <text x="600.00" y="412.00" class="mp1-sm" text-anchor="middle">띠 너비 2θ_B = 2 arcsin(λ/2d)</text>
+  <text x="600.00" y="412.00" class="mp1-sm" text-anchor="middle">띠 너비 2θ<tspan dy="3.5" style="font-size:9.5px">B</tspan><tspan dy="-3.5"> = 2 arcsin(λ/2d)</tspan></text>
   <text x="600.00" y="430.00" class="mp1-sm" text-anchor="middle">면 간격이 좁을수록 띠가 넓다</text>
 </svg>

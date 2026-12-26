@@ -1,7 +1,7 @@
 /* 광물·암석학 6 — 모드 조성과 전암 조성을 QAPF·TAS 두 도표에 동시에 찍어 보기 */
 Sims.register('mj-qapf-tas-plotter', {
   title: 'QAPF 와 TAS — 같은 암석을 두 가지 잣대로 이름 짓기',
-  caption: '위 네 조절대는 현미경으로 센 부피비(모드), 아래 두 조절대는 화학 분석값이다. 모드는 넷을 합해 100 %가 되도록 자동으로 다시 계산한다. 왼쪽 QAPF 마름모에서 가로 자리는 사장석률 100P/(A+P)이고, 위 삼각형은 10·35·65·90 에서, 아래 삼각형은 10·50·90 에서 칸이 갈린다 — 경계가 서로 다르니 눈여겨보자. 석영과 준장석은 한 암석에 함께 있을 수 없으므로 둘 다 0 보다 크게 하면 경고가 뜬다. 오른쪽 TAS 는 실리카를 무수 100 %로 재계산한 값을 쓴다. 두 도표의 이름이 늘 같지는 않다. QAPF 는 눈에 보이는 알갱이가 있어야 쓸 수 있고, 유리질이거나 알갱이가 너무 고우면 TAS 를 쓴다. 칸 경계와 이름은 본문 표를 따른 간략판이며, 데이사이트와 유문암의 경계는 실리카 69 %의 세로선, 그 위 비스듬한 선은 조면암·조면데이사이트와의 경계다.',
+  caption: '위 네 조절대는 현미경으로 센 부피비(모드), 아래 두 조절대는 화학 분석값이다. 모드는 넷을 합해 100 %가 되도록 자동으로 다시 계산한다. 왼쪽 QAPF 마름모에서 가로 자리는 사장석률 100P/(A+P)이다. 위 삼각형과 아래 삼각형의 F 0~10 띠는 10·35·65·90 에서, 아래 삼각형의 F 10~60 은 10·50·90 에서 칸이 갈린다 — 경계가 서로 다르니 눈여겨보자. 석영과 준장석은 한 암석에 함께 있을 수 없으므로 둘 다 0 보다 크게 하면 경고가 뜬다. 오른쪽 TAS 는 실리카를 무수 100 %로 재계산한 값을 쓴다. 두 도표의 이름이 늘 같지는 않다. QAPF 는 눈에 보이는 알갱이가 있어야 쓸 수 있고, 유리질이거나 알갱이가 너무 고우면 TAS 를 쓴다. TAS 의 칸 경계는 국제지질과학연맹(IUGS) 분류를 따랐다. 데이사이트와 유문암의 경계는 실리카 69·알칼리 8 인 점에서 실리카 77·알칼리 0 쪽으로 내려가는 비스듬한 선이고, 실리카 69 %의 세로선은 그 위에서 조면암·조면데이사이트와 유문암을 가른다. 붉은 파선은 알칼리 계열과 서브알칼리 계열을 가르는 어림 경계다.',
   init: function (api) {
     var st = { Q: 15, A: 45, P: 40, F: 0, si: 55.0, alk: 4.0 };
 
@@ -83,26 +83,39 @@ Sims.register('mj-qapf-tas-plotter', {
     }
 
     /* ───── TAS 이름 짓기 ───── */
+    var XTOP = 61 + (16 - 13.5) * (61 - 57.6) / (13.5 - 11.7);   /* 포놀라이트–조면암 선을 알칼리 16 까지 늘인 자리 */
     var TAS = [
       ['피크로현무암', [[41, 0], [45, 0], [45, 3], [41, 3]], 'figSoftGreen'],
       ['현무암', [[45, 0], [52, 0], [52, 5], [45, 5]], 'figSoftGreen'],
       ['현무암질 안산암', [[52, 0], [57, 0], [57, 5.9], [52, 5]], 'figSoftGreen'],
       ['안산암', [[57, 0], [63, 0], [63, 7], [57, 5.9]], 'figSoftGreen'],
-      ['데이사이트', [[63, 0], [69, 0], [69, 8], [63, 7]], 'figSoftGreen'],
-      ['유문암', [[69, 0], [80, 0], [80, 16], [69, 16]], 'figSoftGreen'],
+      ['데이사이트', [[63, 0], [77, 0], [69, 8], [63, 7]], 'figSoftGreen'],
+      ['유문암', [[77, 0], [80, 0], [80, 16], [69, 16], [69, 8]], 'figSoftTeal'],
       ['조면현무암', [[45, 5], [52, 5], [49.4, 7.3]], 'figSoftBlue'],
       ['현무암질 조면안산암', [[49.4, 7.3], [52, 5], [57, 5.9], [53, 9.3]], 'figSoftBlue'],
       ['조면안산암', [[53, 9.3], [57, 5.9], [63, 7], [57.6, 11.7]], 'figSoftBlue'],
-      ['조면암\u00b7조면데이사이트', [[63, 7], [69, 8], [69, 12.5], [57.6, 11.7]], 'figSoftBlue'],
-      ['테프라이트\u00b7바사나이트', [[41, 3], [45, 3], [45, 5], [41, 7]], 'figSoftViolet'],
-      ['포노테프라이트', [[45, 5], [49.4, 7.3], [45, 9.4], [41, 7]], 'figSoftViolet'],
-      ['테프리포놀라이트', [[49.4, 7.3], [53, 9.3], [48.4, 11.5], [45, 9.4]], 'figSoftViolet'],
-      ['포놀라이트', [[53, 9.3], [57.6, 11.7], [52.5, 14], [48.4, 11.5]], 'figSoftViolet'],
-      ['포이다이트', [[41, 7], [45, 9.4], [48.4, 11.5], [52.5, 14], [52.5, 16], [35, 16], [35, 7]],
-        'figSoftAmber'],
+      ['조면암\u00b7조면데이사이트', [[63, 7], [69, 8], [69, 16], [XTOP, 16], [61, 13.5], [57.6, 11.7]],
+        'figSoftBlue'],
+      ['테프라이트\u00b7바사나이트', [[41, 3], [45, 3], [45, 5], [49.4, 7.3], [45, 9.4], [41, 7]],
+        'figSoftViolet'],
+      ['포노테프라이트', [[45, 9.4], [48.4, 11.5], [53, 9.3], [49.4, 7.3]], 'figSoftViolet'],
+      ['테프리포놀라이트', [[48.4, 11.5], [52.5, 14], [57.6, 11.7], [53, 9.3]], 'figSoftViolet'],
+      ['포놀라이트', [[52.5, 14], [57.6, 11.7], [61, 13.5], [XTOP, 16], [52.5, 16]], 'figSoftViolet'],
+      ['포이다이트', [[35, 9], [37, 3], [41, 3], [41, 7], [45, 9.4], [48.4, 11.5], [52.5, 14],
+        [52.5, 16], [35, 16]], 'figSoftAmber'],
     ];
-    var DIVIDE = [[39.2, 0], [40, 0.4], [43.2, 2], [45, 2.8], [48, 4], [50, 4.75], [53.7, 6],
-      [55, 6.4], [60, 8], [65, 8.8], [70, 9.6], [80, 10.4]];
+    /* 알칼리·서브알칼리 경계: 알칼리 a 에서의 SiO2 (어빈·바라거의 다항식) */
+    function divideSi(a) {
+      return -3.3539e-4 * Math.pow(a, 6) + 1.2030e-2 * Math.pow(a, 5) - 1.5188e-1 * Math.pow(a, 4)
+        + 8.6096e-1 * Math.pow(a, 3) - 2.1111 * a * a + 3.9492 * a + 39.0;
+    }
+    var DIVIDE = [];
+    (function () {
+      for (var a = 0; a <= 10.3001; a += 0.1) {
+        var sv = divideSi(a);
+        if (sv <= 80) DIVIDE.push([sv, a]);
+      }
+    }());
 
     function inPoly(x, y, pts) {
       var i, j, c = false;
@@ -113,7 +126,9 @@ Sims.register('mj-qapf-tas-plotter', {
       return c;
     }
     function tasName() {
-      for (var i = 0; i < TAS.length; i++) if (inPoly(st.si, st.alk, TAS[i][1])) return TAS[i][0];
+      /* 눈금 끝(80, 16)에 놓인 점도 칸 안으로 센다 */
+      var x = Math.min(st.si, 79.999), y = Math.min(st.alk, 15.999);
+      for (var i = 0; i < TAS.length; i++) if (inPoly(x, y, TAS[i][1])) return TAS[i][0];
       return null;
     }
     function divideAt(si) {
@@ -185,7 +200,11 @@ Sims.register('mj-qapf-tas-plotter', {
         ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(c.x, c.y); ctx.stroke();
       });
       [10, 50, 90].forEach(function (p) {
-        var a = FXY(g, 0, p), c = FXY(g, 60, p);
+        var a = FXY(g, 10, p), c = FXY(g, 60, p);
+        ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(c.x, c.y); ctx.stroke();
+      });
+      [10, 35, 65, 90].forEach(function (p) {
+        var a = FXY(g, 0, p), c = FXY(g, 10, p);
         ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(c.x, c.y); ctx.stroke();
       });
       [5, 20, 60].forEach(function (q) {
@@ -204,8 +223,8 @@ Sims.register('mj-qapf-tas-plotter', {
       ctx.textAlign = 'right'; ctx.fillText('A', g.cx - g.hw - 6, g.cy - 2);
       ctx.textAlign = 'left'; ctx.fillText('P', g.cx + g.hw + 6, g.cy - 2);
       ctx.textAlign = 'left'; ctx.fillStyle = T.figMuted;
-      ctx.fillText('위 삼각형 10\u00b735\u00b765\u00b790', b.x + 4, b.y + 12);
-      ctx.fillText('아래 삼각형 10\u00b750\u00b790', b.x + 4, b.y + 26);
+      ctx.fillText('위\u00b7F 0~10: 10\u00b735\u00b765\u00b790', b.x + 4, b.y + 12);
+      ctx.fillText('F 10~60: 10\u00b750\u00b790', b.x + 4, b.y + 26);
       ctx.textAlign = 'center';
       if (res.ok) {
         var pt = res.up ? QXY(g, res.v, res.pl) : FXY(g, res.v, res.pl);
@@ -253,7 +272,7 @@ Sims.register('mj-qapf-tas-plotter', {
       ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.6; ctx.stroke();
       ctx.fillStyle = T.figInk; ctx.font = '13px ' + (T.fontBody || 'sans-serif');
       ctx.textAlign = 'center';
-      ctx.fillText(nm || '본문 표의 칸 밖', (g.l + g.r) / 2, b.y + b.h - 6);
+      ctx.fillText(nm || 'TAS 칸 밖', (g.l + g.r) / 2, b.y + b.h - 6);
       ctx.font = '11px ' + (T.fontBody || 'sans-serif'); ctx.fillStyle = T.figMuted;
       ctx.fillText('TAS (화학)', (g.l + g.r) / 2, b.y + 12);
     }
@@ -275,14 +294,14 @@ Sims.register('mj-qapf-tas-plotter', {
     function upd() {
       var res = qapf(), nm = tasName();
       if (res.ok) {
-        rMode.set('Q ' + res.Q.toFixed(0) + ' \u00b7 A ' + res.A.toFixed(0)
-          + ' \u00b7 P ' + res.P.toFixed(0) + ' \u00b7 F ' + res.F.toFixed(0));
+        rMode.set('Q ' + res.Q.toFixed(1) + ' \u00b7 A ' + res.A.toFixed(1)
+          + ' \u00b7 P ' + res.P.toFixed(1) + ' \u00b7 F ' + res.F.toFixed(1));
         rQapf.set(res.name);
         rPl.set(res.pl.toFixed(1) + ' %');
       } else {
         rMode.set('\u2014'); rQapf.set('모드가 모두 0 이다'); rPl.set('\u2014');
       }
-      rTas.set(nm || '본문 표의 칸 밖');
+      rTas.set(nm || 'TAS 칸 밖');
       rSer.set(st.alk > divideAt(st.si) ? '알칼리 계열' : '서브알칼리 계열');
       draw();
     }
