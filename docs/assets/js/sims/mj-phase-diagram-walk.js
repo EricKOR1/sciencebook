@@ -104,7 +104,7 @@ Sims.register('mj-phase-diagram-walk', {
           return { T: 1274, parts: p, xl: 42, note: '공융 — 온도가 멈춘다' };
         }
       });
-      segs.push(segLinearT(1274, 1180, function (T) {
+      segs.push(segLinearT(1274, 1190, function (T) {
         return {
           T: T, xl: null, note: '다 굳음',
           parts: [{ k: 'Di', frac: (100 - z) / 100 }, { k: 'An', frac: z / 100 }]
@@ -155,7 +155,7 @@ Sims.register('mj-phase-diagram-walk', {
             };
           }
         });
-        segs.push(segLinearT(1118, 1080, function (T) {
+        segs.push(segLinearT(1118, 1085, function (T) {
           return { T: T, xl: null, xs: null, zon: zon, note: '누대 구조가 남는다', parts: [{ k: 'Pl', frac: 1 }] };
         }));
       }
@@ -195,7 +195,7 @@ Sims.register('mj-phase-diagram-walk', {
             }
           });
           if (liquidFirst) {
-            segs.push(segLinearT(TPER, 1480, function (T) {
+            segs.push(segLinearT(TPER, 1490, function (T) {
               var x = (z - FO) / (EN - FO);
               return { T: T, xl: null, note: '다 굳음', parts: [{ k: 'Fo', frac: 1 - x }, { k: 'En', frac: x }] };
             }));
@@ -269,7 +269,7 @@ Sims.register('mj-phase-diagram-walk', {
             };
           }
         });
-        sg.push(segLinearT(TEUT, 1480, function (T) {
+        sg.push(segLinearT(TEUT, 1490, function (T) {
           return {
             T: T, xl: null, note: '다 굳음',
             parts: [{ k: 'Fo', frac: fo0 }, { k: 'En', frac: en0 + fl * rEn },
@@ -283,17 +283,17 @@ Sims.register('mj-phase-diagram-walk', {
     var SYS = {
       dian: {
         name: '투휘석–회장석 (공융계)', xlab: '회장석 An (무게 %)', x0: 0, x1: 100,
-        t0: 1200, t1: 1600, zmin: 4, zmax: 96, zstep: 1, zfmt: function (v) { return 'An ' + v.toFixed(0); },
+        t0: 1150, t1: 1600, zmin: 4, zmax: 96, zstep: 1, zfmt: function (v) { return 'An ' + v.toFixed(0); },
         left: '투휘석 Di 100', right: '회장석 An 100', build: buildDian, frac: false
       },
       plag: {
         name: '사장석 (고용체계)', xlab: '회장석 An (무게 %)', x0: 0, x1: 100,
-        t0: 1100, t1: 1600, zmin: 5, zmax: 95, zstep: 1, zfmt: function (v) { return 'An ' + v.toFixed(0); },
+        t0: 1050, t1: 1600, zmin: 5, zmax: 95, zstep: 1, zfmt: function (v) { return 'An ' + v.toFixed(0); },
         left: '조장석 Ab 100', right: '회장석 An 100', build: buildPlag, frac: true
       },
       peri: {
         name: '고토감람석–규소 (포정계)', xlab: 'SiO₂ (무게 %)', x0: 40, x1: 100,
-        t0: 1480, t1: 1950, zmin: 44, zmax: 72, zstep: 0.5, zfmt: function (v) { return v.toFixed(1) + ' %'; },
+        t0: 1450, t1: 1950, zmin: 44, zmax: 72, zstep: 0.5, zfmt: function (v) { return v.toFixed(1) + ' %'; },
         left: '', right: '', build: buildPeri, frac: true
       }
     };
@@ -370,13 +370,13 @@ Sims.register('mj-phase-diagram-walk', {
       var w = cv.w, h = cv.h;
       if (w < 560) {
         return {
-          d: { x: 48, y: 24, w: w - 70, h: h * 0.55 - 60 },
-          b: { x: 70, y: h * 0.63, w: w - 140, h: h * 0.33 }, narrow: true
+          d: { x: 58, y: 24, w: w - 80, h: h * 0.55 - 60 },
+          b: { x: 44, y: h * 0.63, w: w - 150, h: h * 0.33 }, narrow: true
         };
       }
       var dw = w * 0.60;
       return {
-        d: { x: 50, y: 24, w: dw - 94, h: h - 76 },
+        d: { x: 60, y: 24, w: dw - 104, h: h - 76 },
         b: { x: dw + 30, y: 34, w: w - dw - 62, h: h - 150 }, narrow: false
       };
     }
@@ -406,7 +406,7 @@ Sims.register('mj-phase-diagram-walk', {
         ctx.beginPath(); ctx.moveTo(A.x - 4, Y(t)); ctx.lineTo(A.x, Y(t)); ctx.stroke();
         ctx.fillText(String(t), A.x - 6, Y(t));
       }
-      ctx.save(); ctx.translate(A.x - 36, A.y + A.h / 2); ctx.rotate(-Math.PI / 2);
+      ctx.save(); ctx.translate(A.x - 48, A.y + A.h / 2); ctx.rotate(-Math.PI / 2);
       ctx.textAlign = 'center'; ctx.fillText('온도 (℃)', 0, 0); ctx.restore();
 
       function curve(f, a, b, col, wid, dash) {
@@ -513,8 +513,10 @@ Sims.register('mj-phase-diagram-walk', {
       ctx.fillText('무게 분율 (합 100 %)', B.x + B.w / 2, B.y - 14);
 
       /* 누대 구조 */
-      if (st.sys === 'plag' && st.mode === 'fr' && !L.narrow && cur.zon && cur.zon.length > 1) {
-        var cx = B.x + B.w / 2, cy = B.y + B.h + 46, R = Math.min(26, B.w / 2.6);
+      if (st.sys === 'plag' && st.mode === 'fr' && cur.zon && cur.zon.length > 1) {
+        /* 넓은 화면: 막대 아래, 좁은 화면: 막대 오른쪽 */
+        var cx = L.narrow ? B.x + B.w + 54 : B.x + B.w / 2, cy = L.narrow ? B.y + B.h / 2 - 16 : B.y + B.h + 46;
+        var R = L.narrow ? 24 : Math.min(26, B.w / 2.6);
         var tot = 0; cur.zon.forEach(function (q) { tot += q.dm; });
         var cum = 0, rings = Math.min(6, cur.zon.length);
         ctx.fillStyle = T.figSoftBlue;
@@ -530,8 +532,13 @@ Sims.register('mj-phase-diagram-walk', {
         ctx.strokeStyle = T.figBlue; ctx.lineWidth = 1.8;
         ctx.beginPath(); ctx.arc(cx, cy, R, 0, 6.2832); ctx.stroke();
         ctx.fillStyle = T.figMuted; ctx.textAlign = 'center';
-        ctx.fillText('누대: 핵 An ' + cur.zon[0].xs.toFixed(0)
-          + ' → 가장자리 An ' + cur.zon[cur.zon.length - 1].xs.toFixed(0), cx, cy + R + 14);
+        if (L.narrow) {
+          ctx.fillText('누대: 핵 An ' + cur.zon[0].xs.toFixed(0), cx, cy + R + 14);
+          ctx.fillText('가장자리 An ' + cur.zon[cur.zon.length - 1].xs.toFixed(0), cx, cy + R + 30);
+        } else {
+          ctx.fillText('누대: 핵 An ' + cur.zon[0].xs.toFixed(0)
+            + ' → 가장자리 An ' + cur.zon[cur.zon.length - 1].xs.toFixed(0), cx, cy + R + 14);
+        }
       }
 
       /* 읽기 값 */
