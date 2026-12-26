@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" role="img" aria-labelledby="t-evol-8-admixture-segments d-evol-8-admixture-segments">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 580" role="img" aria-labelledby="t-evol-8-admixture-segments d-evol-8-admixture-segments">
   <title id="t-evol-8-admixture-segments">그림 진화생물학 8-8 혼합 조각 — 어디에 얼마나, 그리고 언제</title>
   <desc id="d-evol-8-admixture-segments">위는 유전체의 10 Mb 구간 다섯 개를 막대로 그린 것으로, 어두운 띠가 다른 계통에서 들어온 구간이다. X 로 표시한 막대에는 띠가 거의 없어 조상 비율의 사막을 보인다. 왼쪽 아래는 혼합 이후 세대 수와 평균 조각 길이의 관계(두 축 모두 로그 눈금)이고, 관측된 평균 50 kb 는 약 2 000 세대 전을 가리킨다. 오른쪽 아래는 혼합 비율을 띠로 보인 것이며 추정 방법에 따라 달라진다. 지도나 집단의 자리는 그리지 않았다.</desc>
   <style>
@@ -49,10 +49,9 @@
   <text x="578.4" y="216" text-anchor="middle" class="evol-8-admixture-segments-xs">8</text>
   <line x1="700" y1="198" x2="700" y2="203" style="stroke:var(--fig-line);stroke-width:1.4"/>
   <text x="700" y="216" text-anchor="middle" class="evol-8-admixture-segments-xs">10</text>
-  <text x="700" y="216" text-anchor="start" class="evol-8-admixture-segments-xs">Mb</text>
-  <text x="92" y="234" text-anchor="start" class="evol-8-admixture-segments-sm" style="font-size:13px">막대 하나 = 유전체의 10 Mb 구간 · 어두운 띠 하나 = 평균 50 kb(구간의 0.5 %) · 어두운 몫은 구간마다 약 2 %</text>
+  <text x="92" y="234" text-anchor="start" class="evol-8-admixture-segments-sm" style="font-size:13px">가로 눈금은 Mb · 막대 하나 = 유전체의 10 Mb 구간 · 어두운 띠 하나 = 평균 50 kb(구간의 0.5 %) · 어두운 몫은 약 2 %</text>
   <line x1="14" y1="252" x2="706" y2="252" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:4 5"/>
-  <text x="14" y="278" text-anchor="start" class="evol-8-admixture-segments-hd">조각 길이가 곧 혼합 시점의 시계</text>
+  <text x="14" y="272" text-anchor="start" class="evol-8-admixture-segments-hd">조각 길이가 곧 혼합 시점의 시계</text>
   <line x1="86" y1="460" x2="378" y2="460" style="stroke:var(--fig-line);stroke-width:1.8"/>
   <line x1="86" y1="296" x2="86" y2="460" style="stroke:var(--fig-line);stroke-width:1.8"/>
   <line x1="86" y1="460" x2="86" y2="465" style="stroke:var(--fig-line);stroke-width:1.4"/>
@@ -78,43 +77,41 @@
   <line x1="83" y1="345.369" x2="86" y2="345.369" style="stroke:var(--fig-line);stroke-width:1.1"/>
   <line x1="83" y1="320.684" x2="86" y2="320.684" style="stroke:var(--fig-line);stroke-width:1.1"/>
   <text x="232" y="498" text-anchor="middle" class="evol-8-admixture-segments-sm">혼합 이후 세대 수 (로그)</text>
-  <text x="58" y="282" text-anchor="start" class="evol-8-admixture-segments-sm">평균 조각 길이 (kb, 로그)</text>
+  <text x="58" y="288" text-anchor="start" class="evol-8-admixture-segments-sm">조각 길이 (kb)</text>
   <polyline points="86,296 88.4333,297.095 90.8667,298.189 93.3,299.284 95.7333,300.379 98.1667,301.474 100.6,302.568 103.033,303.663 105.467,304.758 107.9,305.853 110.333,306.947 112.767,308.042 115.2,309.137 117.633,310.232 120.067,311.326 122.5,312.421 124.933,313.516 127.367,314.611 129.8,315.705 132.233,316.8 134.667,317.895 137.1,318.99 139.533,320.084 141.967,321.179 144.4,322.274 146.833,323.369 149.267,324.463 151.7,325.558 154.133,326.653 156.567,327.747 159,328.842 161.433,329.937 163.867,331.032 166.3,332.126 168.733,333.221 171.167,334.316 173.6,335.411 176.033,336.505 178.467,337.6 180.9,338.695 183.333,339.79 185.767,340.884 188.2,341.979 190.633,343.074 193.067,344.169 195.5,345.263 197.933,346.358 200.367,347.453 202.8,348.548 205.233,349.642 207.667,350.737 210.1,351.832 212.533,352.927 214.967,354.021 217.4,355.116 219.833,356.211 222.267,357.305 224.7,358.4 227.133,359.495 229.567,360.59 232,361.684 234.433,362.779 236.867,363.874 239.3,364.969 241.733,366.063 244.167,367.158 246.6,368.253 249.033,369.348 251.467,370.442 253.9,371.537 256.333,372.632 258.767,373.727 261.2,374.821 263.633,375.916 266.067,377.011 268.5,378.106 270.933,379.2 273.367,380.295 275.8,381.39 278.233,382.485 280.667,383.579 283.1,384.674 285.533,385.769 287.967,386.864 290.4,387.958 292.833,389.053 295.267,390.148 297.7,391.242 300.133,392.337 302.567,393.432 305,394.527 307.433,395.621 309.867,396.716 312.3,397.811 314.733,398.906 317.167,400 319.6,401.095 322.033,402.19 324.467,403.285 326.9,404.379 329.333,405.474 331.767,406.569 334.2,407.664 336.633,408.758 339.067,409.853 341.5,410.948 343.933,412.043 346.367,413.137 348.8,414.232 351.233,415.327 353.667,416.422 356.1,417.516 358.533,418.611 360.967,419.706 363.4,420.8 365.833,421.895 368.267,422.99 370.7,424.085 373.133,425.179 375.567,426.274 378,427.369" style="fill:none;stroke:var(--fig-blue);stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round"/>
   <circle cx="323.133" cy="402.684" r="5" style="fill:var(--fig-red)"/>
   <line x1="323.133" y1="402.684" x2="323.133" y2="460" style="stroke:var(--fig-red);stroke-width:1.2;stroke-dasharray:4 4"/>
   <line x1="86" y1="402.684" x2="323.133" y2="402.684" style="stroke:var(--fig-red);stroke-width:1.2;stroke-dasharray:4 4"/>
-  <line x1="199.597" y1="435.316" x2="305.781" y2="408.17" style="stroke:var(--fig-red);stroke-width:1.6"/>
-  <polygon points="312.563,406.437 307.077,410.785 305.663,405.254" style="fill:var(--fig-red)"/>
-  <text x="193.731" y="435.068" text-anchor="start" class="evol-8-admixture-segments-xs" style="fill:var(--fig-red)">관측 50 kb → 약 2 000 세대 전</text>
-  <text x="426" y="278" text-anchor="start" class="evol-8-admixture-segments-hd">혼합 비율 — 추정마다 다름</text>
+  <line x1="293.76" y1="435.316" x2="315.132" y2="412.36" style="stroke:var(--fig-red);stroke-width:1.6"/>
+  <polygon points="319.901,407.237 317.635,413.86 313.457,409.97" style="fill:var(--fig-red)"/>
+  <text x="155.299" y="441.103" text-anchor="start" class="evol-8-admixture-segments-xs" style="fill:var(--fig-red)">관측 50 kb → 약 2 000 세대 전</text>
+  <text x="426" y="272" text-anchor="start" class="evol-8-admixture-segments-hd">혼합 비율 — 추정마다 다름</text>
   <rect x="430" y="300" width="270" height="18" rx="2" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.2"/>
   <rect x="430" y="300" width="5.67" height="18" style="fill:var(--fig-ink)"/>
-  <text x="430" y="332" text-anchor="start" class="evol-8-admixture-segments-xs">유전체 전체를 100 %로 본 막대 — 왼쪽 끝의 좁은 칸</text>
-  <text x="700" y="332" text-anchor="end" class="evol-8-admixture-segments-xs">100 %</text>
-  <rect x="430" y="356" width="270" height="20" rx="2" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.2"/>
-  <polyline points="430,320 430,350" style="fill:none;stroke:var(--fig-muted);stroke-width:1.2;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:4 4"/>
-  <polyline points="435.67,320 500.875,350" style="fill:none;stroke:var(--fig-muted);stroke-width:1.2;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:4 4"/>
-  <text x="430" y="346" text-anchor="start" class="evol-8-admixture-segments-xs">위 막대의 왼쪽 끝을 확대(가로 0~8 %)</text>
-  <line x1="430" y1="376" x2="430" y2="381" style="stroke:var(--fig-line);stroke-width:1.3"/>
-  <text x="430" y="394" text-anchor="middle" class="evol-8-admixture-segments-xs">0</text>
-  <line x1="497.5" y1="376" x2="497.5" y2="381" style="stroke:var(--fig-line);stroke-width:1.3"/>
-  <text x="497.5" y="394" text-anchor="middle" class="evol-8-admixture-segments-xs">2</text>
-  <line x1="565" y1="376" x2="565" y2="381" style="stroke:var(--fig-line);stroke-width:1.3"/>
-  <text x="565" y="394" text-anchor="middle" class="evol-8-admixture-segments-xs">4</text>
-  <line x1="632.5" y1="376" x2="632.5" y2="381" style="stroke:var(--fig-line);stroke-width:1.3"/>
-  <text x="632.5" y="394" text-anchor="middle" class="evol-8-admixture-segments-xs">6</text>
-  <line x1="700" y1="376" x2="700" y2="381" style="stroke:var(--fig-line);stroke-width:1.3"/>
-  <text x="700" y="394" text-anchor="middle" class="evol-8-admixture-segments-xs">8</text>
-  <text x="700" y="394" text-anchor="start" class="evol-8-admixture-segments-xs">%</text>
-  <rect x="480.625" y="358" width="20.25" height="16" style="fill:var(--fig-red);opacity:0.85"/>
-  <rect x="531.25" y="358" width="101.25" height="16" style="fill:var(--fig-violet);opacity:0.85"/>
-  <rect x="435.062" y="358" width="3.375" height="16" style="fill:var(--fig-teal);opacity:0.85"/>
-  <rect x="430" y="408" width="14" height="10" style="fill:var(--fig-red);opacity:0.85"/>
-  <text x="450" y="418" text-anchor="start" class="evol-8-admixture-segments-sm" style="font-size:13px">네안데르탈인 1.5~2.1 %</text>
-  <rect x="430" y="428" width="14" height="10" style="fill:var(--fig-violet);opacity:0.85"/>
-  <text x="450" y="438" text-anchor="start" class="evol-8-admixture-segments-sm" style="font-size:13px">데니소바인(오세아니아 쪽 일부) 3~6 %</text>
-  <rect x="430" y="448" width="14" height="10" style="fill:var(--fig-teal);opacity:0.85"/>
-  <text x="450" y="458" text-anchor="start" class="evol-8-admixture-segments-sm" style="font-size:13px">데니소바인(여러 집단) 0.2 % 안팎</text>
-  <text x="430" y="478" text-anchor="start" class="evol-8-admixture-segments-xs">같은 자료라도 참조 유전체·통계·보정에 따라 값이 달라진다.</text>
-  <text x="14" y="542" text-anchor="start" class="evol-8-admixture-segments-sm" style="font-size:13px">어두운 띠의 자리는 보이기 위한 모식이고, 조각 길이와 비율의 값은 본문에 적힌 추정 범위를 따랐다.</text>
+  <text x="430" y="292" text-anchor="start" class="evol-8-admixture-segments-xs">유전체 전체 = 100 % · 맨 왼쪽 좁은 칸</text>
+  <rect x="430" y="368" width="270" height="20" rx="2" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.2"/>
+  <polyline points="430,320 430,362" style="fill:none;stroke:var(--fig-muted);stroke-width:1.2;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:4 4"/>
+  <polyline points="435.67,320 500.875,362" style="fill:none;stroke:var(--fig-muted);stroke-width:1.2;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:4 4"/>
+  <text x="700" y="358" text-anchor="end" class="evol-8-admixture-segments-xs">위 막대의 왼쪽 끝을 확대(가로 0~8 %)</text>
+  <line x1="430" y1="388" x2="430" y2="393" style="stroke:var(--fig-line);stroke-width:1.3"/>
+  <text x="430" y="406" text-anchor="middle" class="evol-8-admixture-segments-xs">0</text>
+  <line x1="497.5" y1="388" x2="497.5" y2="393" style="stroke:var(--fig-line);stroke-width:1.3"/>
+  <text x="497.5" y="406" text-anchor="middle" class="evol-8-admixture-segments-xs">2</text>
+  <line x1="565" y1="388" x2="565" y2="393" style="stroke:var(--fig-line);stroke-width:1.3"/>
+  <text x="565" y="406" text-anchor="middle" class="evol-8-admixture-segments-xs">4</text>
+  <line x1="632.5" y1="388" x2="632.5" y2="393" style="stroke:var(--fig-line);stroke-width:1.3"/>
+  <text x="632.5" y="406" text-anchor="middle" class="evol-8-admixture-segments-xs">6</text>
+  <line x1="700" y1="388" x2="700" y2="393" style="stroke:var(--fig-line);stroke-width:1.3"/>
+  <text x="700" y="406" text-anchor="middle" class="evol-8-admixture-segments-xs">8 %</text>
+  <rect x="480.625" y="370" width="20.25" height="16" style="fill:var(--fig-red);opacity:0.85"/>
+  <rect x="531.25" y="370" width="101.25" height="16" style="fill:var(--fig-violet);opacity:0.85"/>
+  <rect x="435.062" y="370" width="3.375" height="16" style="fill:var(--fig-teal);opacity:0.85"/>
+  <rect x="430" y="420" width="14" height="10" style="fill:var(--fig-red);opacity:0.85"/>
+  <text x="450" y="430" text-anchor="start" class="evol-8-admixture-segments-sm" style="font-size:13px">네안데르탈인 1.5~2.1 %</text>
+  <rect x="430" y="440" width="14" height="10" style="fill:var(--fig-violet);opacity:0.85"/>
+  <text x="450" y="450" text-anchor="start" class="evol-8-admixture-segments-sm" style="font-size:13px">데니소바인(오세아니아 쪽 일부) 3~6 %</text>
+  <rect x="430" y="460" width="14" height="10" style="fill:var(--fig-teal);opacity:0.85"/>
+  <text x="450" y="470" text-anchor="start" class="evol-8-admixture-segments-sm" style="font-size:13px">데니소바인(여러 집단) 0.2 % 안팎</text>
+  <text x="430" y="492" text-anchor="start" class="evol-8-admixture-segments-xs">같은 자료라도 참조 유전체·통계·보정에 따라 값이 달라진다.</text>
+  <text x="14" y="562" text-anchor="start" class="evol-8-admixture-segments-sm" style="font-size:13px">어두운 띠의 자리는 보이기 위한 모식이고, 조각 길이와 비율의 값은 본문에 적힌 추정 범위를 따랐다.</text>
 </svg>

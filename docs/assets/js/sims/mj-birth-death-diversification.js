@@ -24,7 +24,7 @@ Sims.register('mj-birth-death-diversification', {
       format: function (v) { return v.toFixed(2); }, onInput: function (v) { st.q = v; clear(); } });
     api.slider({ id: 'mj-bdd-n0', label: '처음 분류군 수', min: 1, max: 100, step: 1, value: st.n0,
       format: function (v) { return v + '개'; }, onInput: function (v) { st.n0 = v; clear(); } });
-    api.slider({ id: 'mj-bdd-mex', label: '대량 멸종 (60 Myr 에 한 번)', min: 0, max: 95, step: 5, value: st.mex,
+    api.slider({ id: 'mj-bdd-mex', label: '대량 멸종 (60 Myr)', min: 0, max: 95, step: 5, value: st.mex,
       format: function (v) { return v === 0 ? '없음' : v + ' % 사라짐'; },
       onInput: function (v) { st.mex = v; clear(); } });
     api.slider({ id: 'mj-bdd-ps', label: '구간당 발견 확률', min: 0.1, max: 1, step: 0.05, value: st.psamp,
