@@ -330,7 +330,7 @@
 | 일반지구과학 2 | [판구조론과 지구 내부](대학_일반과학/일반지구과학/uearth-2_판구조론과_지구_내부.md) | [웹으로 보기](https://erickor1.github.io/sciencebook/uearth-2.html) |
 | 일반지구과학 3 | [지진·화산·조산 운동](대학_일반과학/일반지구과학/uearth-3_지진_화산_조산_운동.md) | [웹으로 보기](https://erickor1.github.io/sciencebook/uearth-3.html) |
 | 일반지구과학 4 | [지표를 바꾸는 작용](대학_일반과학/일반지구과학/uearth-4_지표를_바꾸는_작용.md) | [웹으로 보기](https://erickor1.github.io/sciencebook/uearth-4.html) |
-| 일반지구과학 5 | [지질 시대와 지구의 역사](대학_일반과학/일반지구과학/uearth-5_지질_시대와_지구의_역사.md) | [웹으로 보기](https://erickor1.github.io/sciencebook/uearth-5.html) |
+| 일반지구과학 5 | [지질시대와 지구의 역사](대학_일반과학/일반지구과학/uearth-5_지질시대와_지구의_역사.md) | [웹으로 보기](https://erickor1.github.io/sciencebook/uearth-5.html) |
 | 일반지구과학 6 | [해양](대학_일반과학/일반지구과학/uearth-6_해양.md) | [웹으로 보기](https://erickor1.github.io/sciencebook/uearth-6.html) |
 | 일반지구과학 7 | [대기의 구조와 에너지·수분](대학_일반과학/일반지구과학/uearth-7_대기의_구조와_에너지_수분.md) | [웹으로 보기](https://erickor1.github.io/sciencebook/uearth-7.html) |
 | 일반지구과학 8 | [대기의 운동과 날씨](대학_일반과학/일반지구과학/uearth-8_대기의_운동과_날씨.md) | [웹으로 보기](https://erickor1.github.io/sciencebook/uearth-8.html) |
