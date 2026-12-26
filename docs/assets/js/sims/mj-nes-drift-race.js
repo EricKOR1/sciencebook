@@ -119,7 +119,7 @@
       var g2 = api.group();
       var sP = api.slider({ id: 'mj-nes-drift-race-p0', label: '처음 빈도 p₀', min: 0.01, max: 0.5, step: 0.01, value: P.p0, parent: g2,
         format: function (v) { return P.auto ? '1/(2Ne)' : (+v).toFixed(2); },
-        onInput: function (v) { P.p0 = +v; if (!quiet) { P.auto = false; bA.setAttribute('aria-pressed', 'false'); reset(); show(); loop.play(); } } });
+        onInput: function (v) { P.p0 = +v; if (!quiet) { var was = P.auto; P.auto = false; bA.setAttribute('aria-pressed', 'false'); if (was) { quiet = true; sP.set(P.p0); quiet = false; } reset(); show(); loop.play(); } } });
       var sR = api.slider({ id: 'mj-nes-drift-race-r', label: '반복 계통 수', min: 50, max: 2000, step: 50, value: P.R, parent: g2,
         format: function (v) { return String(v); },
         onInput: function (v) { P.R = +v; if (!quiet) { reset(); show(); loop.play(); } } });
@@ -183,7 +183,7 @@
           }
           ctx.stroke();
         });
-        txt(T, '굵은 선 = 고정, 흐린 선 = 소실', A.x + 6, A.y + 14, T.figMuted, 'left', 11);
+        txt(T, '굵은 선 = 고정, 흐린 선 = 소실', A.x, A.y + A.h + 16, T.figMuted, 'left', 11);
         // (나) 고정된 계통의 비율
         var done = run.fixed + run.lost, obs = done ? run.fixed / done : null;
         var th = kimura(d.X, d.p0c), top = Math.max(d.p0c, th, obs || 0) * 1.35 || 1e-3;
