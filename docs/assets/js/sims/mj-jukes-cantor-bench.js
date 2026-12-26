@@ -135,6 +135,11 @@ Sims.register('mj-jukes-cantor-bench', {
       // 두 세로선은 거의 겹치므로 이름표는 오른쪽 위에 따로 모아 둔다
       ctx.font = '11px ' + T.fontBody; ctx.textBaseline = 'middle'; ctx.textAlign = 'right';
       var lgx = R.x + R.w - 6, lgy = R.y + 10;
+      // 두 세로선이 이름표 자리까지 올 수 있으므로 바탕을 깔아 글자를 가리지 않게 한다
+      var lgw = Math.max(ctx.measureText('이 설정의 참 p').width,
+                         ctx.measureText('주크스–캔터 기대 p').width) + 32;
+      ctx.fillStyle = T.figPaper;
+      ctx.fillRect(lgx - lgw - 4, R.y + 1, lgw + 10, 33);
       ctx.fillStyle = T.figBlue; ctx.fillText('이 설정의 참 p', lgx - 26, lgy);
       ctx.strokeStyle = T.figBlue; ctx.lineWidth = 2.4;
       ctx.beginPath(); ctx.moveTo(lgx - 22, lgy); ctx.lineTo(lgx, lgy); ctx.stroke();
