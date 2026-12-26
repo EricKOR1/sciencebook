@@ -56,7 +56,10 @@ Sims.register('mj-two-resource-supply-bench', {
       var r1 = run(0.1, 5.0, false, 8000).end, r2 = run(5.0, 0.1, false, 8000).end;
       var liveA1 = r1[0] > 0.05, liveB1 = r1[1] > 0.05;
       var liveA2 = r2[0] > 0.05, liveB2 = r2[1] > 0.05;
-      if (liveA1 && liveB1 && liveA2 && liveB2) return '공존 — 어느 쪽에서 출발해도 둘 다 남는다';
+      if (liveA1 && liveB1 && liveA2 && liveB2) {
+        return crossing() ? '공존 — 어느 쪽에서 출발해도 둘 다 남는다'
+          : '둘 다 남지만 바닥 농도가 같다 — 안정한 공존이 아니라 중립이다';
+      }
       if (!liveA1 && !liveB1 && !liveA2 && !liveB2) return '둘 다 유지 불가 — 공급이 두 바닥 농도에 못 미친다';
       if (liveA1 !== liveA2 || liveB1 !== liveB2) return '먼저 온 쪽이 이긴다 — 초기 밀도에 따라 결말이 갈린다';
       if (liveA1 && !liveB1) return '종 A 단독';
@@ -209,7 +212,7 @@ Sims.register('mj-two-resource-supply-bench', {
         }
         var s0 = series[0], tm = s0.tmax, vm = 0.001;
         s0.ser.forEach(function (s) { picks.forEach(function (k) { vm = Math.max(vm, s[k]); }); });
-        vm *= 1.15;
+        vm = Math.max(vm, 1) * 1.15;
         var bx = function (t) { return P.L + t / tm * (P.R - P.L); };
         var by = function (val) { return P.B - val / vm * (P.B - P.T); };
         var stp = Math.pow(10, Math.floor(Math.log10(vm / 3)));
