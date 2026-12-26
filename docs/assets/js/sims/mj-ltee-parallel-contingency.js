@@ -323,7 +323,7 @@ Sims.register('mj-ltee-parallel-contingency', {
         var lg = [[T.figBlue, '실선 = 맞춘 거듭제곱 꼴'],
           [T.figAmber, '점선 = 맞춘 쌍곡선 꼴과 그 상한'],
           [T.figViolet, '굵은 선 = 새 능력이 난 계통'],
-          [T.figMuted, '옅게 칠한 구간 = 모의한 구간, 그 오른쪽 = 외삽']];
+          [T.figMuted, '칠한 구간 = 모의한 구간, 그 오른쪽 = 외삽']];
         var narrow = cv.w < 560, ly = r.y + r.h + 46;
         if (narrow) lg.length = 3;           // 좁은 화면에서는 세 줄까지 — 넷째 줄은 캡션에 이미 있다
         for (i = 0; i < lg.length; i++) {

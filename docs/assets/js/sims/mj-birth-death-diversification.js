@@ -65,7 +65,7 @@ Sims.register('mj-birth-death-diversification', {
           next.push(id);
           if (born < room && R() < pd) { taxa.push({ o: t + DT, e: -1 }); next.push(taxa.length - 1); born++; }
         }
-        if (next.length >= NCAP) capped = true;
+        if (next.length >= NCAP * 0.95) capped = true;
         alive = next;
         if (alive.length === 0) { while (nextRec <= T_END) { series.push(0); nextRec += BIN; } break; }
       }
