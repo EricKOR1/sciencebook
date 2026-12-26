@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" role="img" aria-labelledby="t-evol-1-selection-differential d-evol-1-selection-differential">
+  <title id="t-evol-1-selection-differential">그림 진화생물학 1-6 선택 기울기와 선택 차</title>
+  <desc id="d-evol-1-selection-differential">위는 열 개체의 형질값과 상대 적응도를 찍고 최소 제곱 직선을 그린 것으로, 직선의 기울기가 선택 기울기다. 아래는 같은 자료의 선택 전 분포와 자손 수로 가중한 선택 뒤 분포로, 두 평균 사이의 거리가 선택 차다.</desc>
+  <style>
+    .evol-1-selection-differential-lbl{font-size:15px;fill:var(--fig-ink)}
+    .evol-1-selection-differential-sm{font-size:13px;fill:var(--fig-muted)}
+    .evol-1-selection-differential-hd{font-size:15px;fill:var(--fig-ink);font-weight:700}
+    .evol-1-selection-differential-ink{fill:var(--fig-ink)} .evol-1-selection-differential-mut{fill:var(--fig-muted)}
+    .evol-1-selection-differential-none{fill:none}
+  </style>
+  <text x="16.0" y="26.0" text-anchor="start" class="evol-1-selection-differential-hd">형질과 상대 적응도의 관계 — 기울기가 선택 기울기</text>
+  <line x1="90.0" y1="240.0" x2="650.0" y2="240.0" style="stroke:var(--fig-line);stroke-width:1.8"/>
+  <line x1="90.0" y1="50.0" x2="90.0" y2="240.0" style="stroke:var(--fig-line);stroke-width:1.8"/>
+  <line x1="90.0" y1="240.0" x2="90.0" y2="245.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="90.0" y="258.0" text-anchor="middle" class="evol-1-selection-differential-sm" style="font-size:13px">8.0</text>
+  <line x1="183.3" y1="240.0" x2="183.3" y2="245.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="183.3" y="258.0" text-anchor="middle" class="evol-1-selection-differential-sm" style="font-size:13px">8.5</text>
+  <line x1="276.7" y1="240.0" x2="276.7" y2="245.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="276.7" y="258.0" text-anchor="middle" class="evol-1-selection-differential-sm" style="font-size:13px">9.0</text>
+  <line x1="370.0" y1="240.0" x2="370.0" y2="245.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="370.0" y="258.0" text-anchor="middle" class="evol-1-selection-differential-sm" style="font-size:13px">9.5</text>
+  <line x1="463.3" y1="240.0" x2="463.3" y2="245.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="463.3" y="258.0" text-anchor="middle" class="evol-1-selection-differential-sm" style="font-size:13px">10.0</text>
+  <line x1="556.7" y1="240.0" x2="556.7" y2="245.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="556.7" y="258.0" text-anchor="middle" class="evol-1-selection-differential-sm" style="font-size:13px">10.5</text>
+  <line x1="650.0" y1="240.0" x2="650.0" y2="245.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="650.0" y="258.0" text-anchor="middle" class="evol-1-selection-differential-sm" style="font-size:13px">11.0</text>
+  <line x1="85.0" y1="240.0" x2="90.0" y2="240.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="82.0" y="244.0" text-anchor="end" class="evol-1-selection-differential-sm" style="font-size:13px">0.0</text>
+  <line x1="85.0" y1="192.5" x2="90.0" y2="192.5" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="82.0" y="196.5" text-anchor="end" class="evol-1-selection-differential-sm" style="font-size:13px">0.5</text>
+  <line x1="85.0" y1="145.0" x2="90.0" y2="145.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="82.0" y="149.0" text-anchor="end" class="evol-1-selection-differential-sm" style="font-size:13px">1.0</text>
+  <line x1="85.0" y1="97.5" x2="90.0" y2="97.5" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="82.0" y="101.5" text-anchor="end" class="evol-1-selection-differential-sm" style="font-size:13px">1.5</text>
+  <line x1="85.0" y1="50.0" x2="90.0" y2="50.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="82.0" y="54.0" text-anchor="end" class="evol-1-selection-differential-sm" style="font-size:13px">2.0</text>
+  <text x="370.0" y="292.0" text-anchor="middle" class="evol-1-selection-differential-sm">부리 깊이 z (mm)</text>
+  <text x="44.0" y="44.0" text-anchor="start" class="evol-1-selection-differential-sm">상대 적응도 w</text>
+  <line x1="90.0" y1="145.0" x2="650.0" y2="145.0" style="stroke:var(--fig-red);stroke-width:1.6;stroke-dasharray:6 4"/>
+  <text x="642.5" y="137.0" text-anchor="end" class="evol-1-selection-differential-sm" style="fill:var(--fig-red)">w = 1</text>
+  <path d="M184.65 240.00 L592.69 50.00" style="fill:none;stroke:var(--fig-blue);stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round"/>
+  <circle cx="164.7" cy="240.0" r="5.00" style="fill:var(--fig-ink)"/>
+  <circle cx="258.0" cy="203.5" r="5.00" style="fill:var(--fig-ink)"/>
+  <circle cx="295.3" cy="203.5" r="5.00" style="fill:var(--fig-ink)"/>
+  <circle cx="332.7" cy="166.9" r="5.00" style="fill:var(--fig-ink)"/>
+  <circle cx="370.0" cy="166.9" r="5.00" style="fill:var(--fig-ink)"/>
+  <circle cx="388.7" cy="130.4" r="5.00" style="fill:var(--fig-ink)"/>
+  <circle cx="444.7" cy="130.4" r="5.00" style="fill:var(--fig-ink)"/>
+  <circle cx="500.7" cy="93.8" r="5.00" style="fill:var(--fig-ink)"/>
+  <circle cx="556.7" cy="57.3" r="5.00" style="fill:var(--fig-ink)"/>
+  <circle cx="575.3" cy="57.3" r="5.00" style="fill:var(--fig-ink)"/>
+  <text x="528.7" y="82.3" text-anchor="end" class="evol-1-selection-differential-lbl" style="fill:var(--fig-blue)">β = 0.92/mm</text>
+  <text x="528.7" y="101.3" text-anchor="end" class="evol-1-selection-differential-sm" style="fill:var(--fig-blue)">w = 1 + 0.915(z − 9.60)</text>
+  <text x="16.0" y="324.0" text-anchor="start" class="evol-1-selection-differential-hd">선택 전 분포와 선택 뒤 분포 — 평균이 옮겨 간 거리가 선택 차</text>
+  <line x1="90.0" y1="492.0" x2="650.0" y2="492.0" style="stroke:var(--fig-line);stroke-width:1.8"/>
+  <line x1="90.0" y1="342.0" x2="90.0" y2="492.0" style="stroke:var(--fig-line);stroke-width:1.8"/>
+  <line x1="90.0" y1="492.0" x2="90.0" y2="497.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="90.0" y="510.0" text-anchor="middle" class="evol-1-selection-differential-sm" style="font-size:13px">8.0</text>
+  <line x1="183.3" y1="492.0" x2="183.3" y2="497.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="183.3" y="510.0" text-anchor="middle" class="evol-1-selection-differential-sm" style="font-size:13px">8.5</text>
+  <line x1="276.7" y1="492.0" x2="276.7" y2="497.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="276.7" y="510.0" text-anchor="middle" class="evol-1-selection-differential-sm" style="font-size:13px">9.0</text>
+  <line x1="370.0" y1="492.0" x2="370.0" y2="497.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="370.0" y="510.0" text-anchor="middle" class="evol-1-selection-differential-sm" style="font-size:13px">9.5</text>
+  <line x1="463.3" y1="492.0" x2="463.3" y2="497.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="463.3" y="510.0" text-anchor="middle" class="evol-1-selection-differential-sm" style="font-size:13px">10.0</text>
+  <line x1="556.7" y1="492.0" x2="556.7" y2="497.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="556.7" y="510.0" text-anchor="middle" class="evol-1-selection-differential-sm" style="font-size:13px">10.5</text>
+  <line x1="650.0" y1="492.0" x2="650.0" y2="497.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="650.0" y="510.0" text-anchor="middle" class="evol-1-selection-differential-sm" style="font-size:13px">11.0</text>
+  <text x="370.0" y="528.0" text-anchor="middle" class="evol-1-selection-differential-sm">부리 깊이 z (mm)</text>
+  <text x="44.0" y="336.0" text-anchor="start" class="evol-1-selection-differential-sm">상대 빈도</text>
+  <path d="M90.00 486.07 L92.33 485.81 L94.67 485.53 L97.00 485.25 L99.33 484.95 L101.67 484.64 L104.00 484.33 L106.33 484.00 L108.67 483.66 L111.00 483.31 L113.33 482.95 L115.67 482.58 L118.00 482.19 L120.33 481.79 L122.67 481.38 L125.00 480.96 L127.33 480.52 L129.67 480.07 L132.00 479.61 L134.33 479.14 L136.67 478.65 L139.00 478.14 L141.33 477.63 L143.67 477.09 L146.00 476.55 L148.33 475.99 L150.67 475.41 L153.00 474.82 L155.33 474.22 L157.67 473.60 L160.00 472.97 L162.33 472.32 L164.67 471.65 L167.00 470.97 L169.33 470.28 L171.67 469.57 L174.00 468.84 L176.33 468.10 L178.67 467.34 L181.00 466.57 L183.33 465.79 L185.67 464.98 L188.00 464.17 L190.33 463.34 L192.67 462.49 L195.00 461.63 L197.33 460.76 L199.67 459.87 L202.00 458.96 L204.33 458.05 L206.67 457.12 L209.00 456.17 L211.33 455.22 L213.67 454.25 L216.00 453.27 L218.33 452.28 L220.67 451.27 L223.00 450.26 L225.33 449.24 L227.67 448.20 L230.00 447.15 L232.33 446.10 L234.67 445.04 L237.00 443.97 L239.33 442.89 L241.67 441.80 L244.00 440.71 L246.33 439.62 L248.67 438.51 L251.00 437.41 L253.33 436.30 L255.67 435.18 L258.00 434.07 L260.33 432.95 L262.67 431.83 L265.00 430.71 L267.33 429.60 L269.67 428.48 L272.00 427.37 L274.33 426.26 L276.67 425.15 L279.00 424.05 L281.33 422.95 L283.67 421.86 L286.00 420.78 L288.33 419.71 L290.67 418.64 L293.00 417.59 L295.33 416.54 L297.67 415.51 L300.00 414.49 L302.33 413.48 L304.67 412.49 L307.00 411.51 L309.33 410.55 L311.67 409.61 L314.00 408.68 L316.33 407.77 L318.67 406.88 L321.00 406.01 L323.33 405.17 L325.67 404.34 L328.00 403.54 L330.33 402.76 L332.67 402.00 L335.00 401.27 L337.33 400.56 L339.67 399.89 L342.00 399.23 L344.33 398.61 L346.67 398.01 L349.00 397.44 L351.33 396.91 L353.67 396.40 L356.00 395.92 L358.33 395.47 L360.67 395.06 L363.00 394.67 L365.33 394.32 L367.67 394.00 L370.00 393.71 L372.33 393.46 L374.67 393.24 L377.00 393.05 L379.33 392.90 L381.67 392.78 L384.00 392.69 L386.33 392.64 L388.67 392.62 L391.00 392.64 L393.33 392.69 L395.67 392.78 L398.00 392.90 L400.33 393.05 L402.67 393.24 L405.00 393.46 L407.33 393.71 L409.67 394.00 L412.00 394.32 L414.33 394.67 L416.67 395.06 L419.00 395.47 L421.33 395.92 L423.67 396.40 L426.00 396.91 L428.33 397.44 L430.67 398.01 L433.00 398.61 L435.33 399.23 L437.67 399.89 L440.00 400.56 L442.33 401.27 L444.67 402.00 L447.00 402.76 L449.33 403.54 L451.67 404.34 L454.00 405.17 L456.33 406.01 L458.67 406.88 L461.00 407.77 L463.33 408.68 L465.67 409.61 L468.00 410.55 L470.33 411.51 L472.67 412.49 L475.00 413.48 L477.33 414.49 L479.67 415.51 L482.00 416.54 L484.33 417.59 L486.67 418.64 L489.00 419.71 L491.33 420.78 L493.67 421.86 L496.00 422.95 L498.33 424.05 L500.67 425.15 L503.00 426.26 L505.33 427.37 L507.67 428.48 L510.00 429.60 L512.33 430.71 L514.67 431.83 L517.00 432.95 L519.33 434.07 L521.67 435.18 L524.00 436.30 L526.33 437.41 L528.67 438.51 L531.00 439.62 L533.33 440.71 L535.67 441.80 L538.00 442.89 L540.33 443.97 L542.67 445.04 L545.00 446.10 L547.33 447.15 L549.67 448.20 L552.00 449.24 L554.33 450.26 L556.67 451.27 L559.00 452.28 L561.33 453.27 L563.67 454.25 L566.00 455.22 L568.33 456.17 L570.67 457.12 L573.00 458.05 L575.33 458.96 L577.67 459.87 L580.00 460.76 L582.33 461.63 L584.67 462.49 L587.00 463.34 L589.33 464.17 L591.67 464.98 L594.00 465.79 L596.33 466.57 L598.67 467.34 L601.00 468.10 L603.33 468.84 L605.67 469.57 L608.00 470.28 L610.33 470.97 L612.67 471.65 L615.00 472.32 L617.33 472.97 L619.67 473.60 L622.00 474.22 L624.33 474.82 L626.67 475.41 L629.00 475.99 L631.33 476.55 L633.67 477.09 L636.00 477.63 L638.33 478.14 L640.67 478.65 L643.00 479.14 L645.33 479.61 L647.67 480.07 L650.00 480.52" style="fill:none;stroke:var(--fig-ink);stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round"/>
+  <path d="M90.00 491.92 L92.33 491.91 L94.67 491.90 L97.00 491.89 L99.33 491.88 L101.67 491.87 L104.00 491.86 L106.33 491.84 L108.67 491.83 L111.00 491.81 L113.33 491.80 L115.67 491.78 L118.00 491.76 L120.33 491.74 L122.67 491.72 L125.00 491.69 L127.33 491.67 L129.67 491.64 L132.00 491.61 L134.33 491.57 L136.67 491.54 L139.00 491.50 L141.33 491.46 L143.67 491.41 L146.00 491.37 L148.33 491.32 L150.67 491.26 L153.00 491.20 L155.33 491.14 L157.67 491.08 L160.00 491.00 L162.33 490.93 L164.67 490.85 L167.00 490.76 L169.33 490.67 L171.67 490.57 L174.00 490.46 L176.33 490.35 L178.67 490.23 L181.00 490.11 L183.33 489.97 L185.67 489.83 L188.00 489.68 L190.33 489.52 L192.67 489.35 L195.00 489.17 L197.33 488.98 L199.67 488.77 L202.00 488.56 L204.33 488.34 L206.67 488.10 L209.00 487.85 L211.33 487.58 L213.67 487.30 L216.00 487.01 L218.33 486.70 L220.67 486.38 L223.00 486.03 L225.33 485.68 L227.67 485.30 L230.00 484.90 L232.33 484.49 L234.67 484.06 L237.00 483.60 L239.33 483.13 L241.67 482.63 L244.00 482.11 L246.33 481.57 L248.67 481.00 L251.00 480.41 L253.33 479.80 L255.67 479.16 L258.00 478.49 L260.33 477.80 L262.67 477.08 L265.00 476.34 L267.33 475.56 L269.67 474.76 L272.00 473.92 L274.33 473.06 L276.67 472.17 L279.00 471.25 L281.33 470.30 L283.67 469.31 L286.00 468.30 L288.33 467.25 L290.67 466.17 L293.00 465.06 L295.33 463.92 L297.67 462.74 L300.00 461.54 L302.33 460.30 L304.67 459.03 L307.00 457.73 L309.33 456.40 L311.67 455.03 L314.00 453.64 L316.33 452.22 L318.67 450.76 L321.00 449.28 L323.33 447.77 L325.67 446.23 L328.00 444.66 L330.33 443.07 L332.67 441.45 L335.00 439.81 L337.33 438.15 L339.67 436.46 L342.00 434.76 L344.33 433.03 L346.67 431.29 L349.00 429.53 L351.33 427.76 L353.67 425.97 L356.00 424.17 L358.33 422.36 L360.67 420.54 L363.00 418.72 L365.33 416.89 L367.67 415.06 L370.00 413.24 L372.33 411.41 L374.67 409.58 L377.00 407.77 L379.33 405.96 L381.67 404.16 L384.00 402.37 L386.33 400.60 L388.67 398.85 L391.00 397.12 L393.33 395.41 L395.67 393.72 L398.00 392.06 L400.33 390.43 L402.67 388.83 L405.00 387.27 L407.33 385.74 L409.67 384.25 L412.00 382.80 L414.33 381.39 L416.67 380.03 L419.00 378.72 L421.33 377.45 L423.67 376.24 L426.00 375.07 L428.33 373.97 L430.67 372.92 L433.00 371.93 L435.33 370.99 L437.67 370.12 L440.00 369.31 L442.33 368.57 L444.67 367.89 L447.00 367.28 L449.33 366.74 L451.67 366.26 L454.00 365.86 L456.33 365.52 L458.67 365.25 L461.00 365.06 L463.33 364.93 L465.67 364.88 L468.00 364.90 L470.33 364.99 L472.67 365.15 L475.00 365.39 L477.33 365.69 L479.67 366.07 L482.00 366.51 L484.33 367.02 L486.67 367.60 L489.00 368.25 L491.33 368.96 L493.67 369.74 L496.00 370.58 L498.33 371.49 L500.67 372.45 L503.00 373.48 L505.33 374.56 L507.67 375.69 L510.00 376.88 L512.33 378.13 L514.67 379.42 L517.00 380.76 L519.33 382.15 L521.67 383.58 L524.00 385.05 L526.33 386.56 L528.67 388.11 L531.00 389.69 L533.33 391.31 L535.67 392.95 L538.00 394.63 L540.33 396.33 L542.67 398.05 L545.00 399.79 L547.33 401.56 L549.67 403.33 L552.00 405.13 L554.33 406.93 L556.67 408.74 L559.00 410.57 L561.33 412.39 L563.67 414.22 L566.00 416.05 L568.33 417.88 L570.67 419.70 L573.00 421.52 L575.33 423.34 L577.67 425.14 L580.00 426.93 L582.33 428.71 L584.67 430.48 L587.00 432.23 L589.33 433.96 L591.67 435.68 L594.00 437.37 L596.33 439.05 L598.67 440.70 L601.00 442.33 L603.33 443.93 L605.67 445.51 L608.00 447.06 L610.33 448.59 L612.67 450.08 L615.00 451.55 L617.33 452.99 L619.67 454.39 L622.00 455.77 L624.33 457.12 L626.67 458.43 L629.00 459.72 L631.33 460.97 L633.67 462.19 L636.00 463.38 L638.33 464.54 L640.67 465.66 L643.00 466.76 L645.33 467.82 L647.67 468.85 L650.00 469.84" style="fill:none;stroke:var(--fig-amber);stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:7 4"/>
+  <line x1="388.7" y1="492.0" x2="388.7" y2="392.6" style="stroke:var(--fig-ink);stroke-width:1.6;stroke-dasharray:4 4"/>
+  <line x1="466.2" y1="492.0" x2="466.2" y2="364.9" style="stroke:var(--fig-amber);stroke-width:1.6;stroke-dasharray:4 4"/>
+  <line x1="388.7" y1="357.0" x2="460.2" y2="357.0" style="stroke:var(--fig-red);stroke-width:1.8"/>
+  <path d="M466.21 357.00 L459.78 360.87 L459.78 353.13 Z" style="fill:var(--fig-red)"/>
+  <line x1="466.2" y1="357.0" x2="394.7" y2="357.0" style="stroke:var(--fig-red);stroke-width:1.8"/>
+  <path d="M388.67 357.00 L395.09 353.13 L395.09 360.87 Z" style="fill:var(--fig-red)"/>
+  <text x="474.2" y="362.0" text-anchor="start" class="evol-1-selection-differential-lbl" style="fill:var(--fig-red)">S = 0.42 mm</text>
+  <text x="101.2" y="363.0" text-anchor="start" class="evol-1-selection-differential-sm">실선: 선택 전 (평균 9.60)</text>
+  <text x="101.2" y="387.0" text-anchor="start" class="evol-1-selection-differential-sm" style="fill:var(--fig-amber)">점선: 선택 뒤 (평균 10.02)</text>
+</svg>

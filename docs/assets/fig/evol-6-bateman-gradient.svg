@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 432" role="img" aria-labelledby="t-evol-6-bateman-gradient d-evol-6-bateman-gradient">
+  <title id="t-evol-6-bateman-gradient">그림 진화생물학 6-1 베이트먼 기울기 — 짝의 수와 자손 수</title>
+  <desc id="d-evol-6-bateman-gradient">제시 자료(모식)로 그린 산점도다. 가로축은 짝의 수(0~6마리), 세로축은 자손 수(0~60마리)다. 동그라미는 수컷 자료, 세모는 암컷 자료이며 각각에 최소 제곱 회귀선을 얹었다. 수컷은 짝이 늘수록 자손이 거의 일정한 보폭으로 늘고, 암컷은 짝 1마리에서 이미 가로 점선으로 표시한 포화 수준에 닿는다. 두 회귀선의 기울기 값은 적지 않았다 — 바로 아래 예제에서 구한다. 실제 측정값이 아니라 설명을 위해 만든 모식 자료다.</desc>
+  <style>.evol-6-bateman-gradient-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .evol-6-bateman-gradient-k{font-size:12.5px;fill:var(--fig-muted)} .evol-6-bateman-gradient-sb{font-size:13px;fill:var(--fig-blue);font-weight:600} .evol-6-bateman-gradient-sr{font-size:13px;fill:var(--fig-red);font-weight:600}</style>
+  <text x="24" y="30" text-anchor="start" class="evol-6-bateman-gradient-h">짝의 수에 대한 자손 수 — 두 성의 회귀</text>
+  <rect x="76" y="70" width="572" height="278" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <line x1="76" y1="348" x2="76" y2="70" style="fill:none;stroke:var(--fig-line);stroke-width:0.7;stroke-dasharray:3 4;opacity:0.55"/>
+  <line x1="165.375" y1="348" x2="165.375" y2="70" style="fill:none;stroke:var(--fig-line);stroke-width:0.7;stroke-dasharray:3 4;opacity:0.55"/>
+  <line x1="254.75" y1="348" x2="254.75" y2="70" style="fill:none;stroke:var(--fig-line);stroke-width:0.7;stroke-dasharray:3 4;opacity:0.55"/>
+  <line x1="344.125" y1="348" x2="344.125" y2="70" style="fill:none;stroke:var(--fig-line);stroke-width:0.7;stroke-dasharray:3 4;opacity:0.55"/>
+  <line x1="433.5" y1="348" x2="433.5" y2="70" style="fill:none;stroke:var(--fig-line);stroke-width:0.7;stroke-dasharray:3 4;opacity:0.55"/>
+  <line x1="522.875" y1="348" x2="522.875" y2="70" style="fill:none;stroke:var(--fig-line);stroke-width:0.7;stroke-dasharray:3 4;opacity:0.55"/>
+  <line x1="612.25" y1="348" x2="612.25" y2="70" style="fill:none;stroke:var(--fig-line);stroke-width:0.7;stroke-dasharray:3 4;opacity:0.55"/>
+  <line x1="76" y1="348" x2="648" y2="348" style="fill:none;stroke:var(--fig-line);stroke-width:0.7;stroke-dasharray:3 4;opacity:0.55"/>
+  <line x1="76" y1="303.161" x2="648" y2="303.161" style="fill:none;stroke:var(--fig-line);stroke-width:0.7;stroke-dasharray:3 4;opacity:0.55"/>
+  <line x1="76" y1="258.323" x2="648" y2="258.323" style="fill:none;stroke:var(--fig-line);stroke-width:0.7;stroke-dasharray:3 4;opacity:0.55"/>
+  <line x1="76" y1="213.484" x2="648" y2="213.484" style="fill:none;stroke:var(--fig-line);stroke-width:0.7;stroke-dasharray:3 4;opacity:0.55"/>
+  <line x1="76" y1="168.645" x2="648" y2="168.645" style="fill:none;stroke:var(--fig-line);stroke-width:0.7;stroke-dasharray:3 4;opacity:0.55"/>
+  <line x1="76" y1="123.806" x2="648" y2="123.806" style="fill:none;stroke:var(--fig-line);stroke-width:0.7;stroke-dasharray:3 4;opacity:0.55"/>
+  <line x1="76" y1="78.9677" x2="648" y2="78.9677" style="fill:none;stroke:var(--fig-line);stroke-width:0.7;stroke-dasharray:3 4;opacity:0.55"/>
+  <line x1="76" y1="348" x2="648" y2="348" style="fill:none;stroke:var(--fig-ink);stroke-width:1.3"/>
+  <line x1="76" y1="348" x2="76" y2="70" style="fill:none;stroke:var(--fig-ink);stroke-width:1.3"/>
+  <line x1="76" y1="348" x2="76" y2="353" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="76" y="367" text-anchor="middle" class="evol-6-bateman-gradient-k">0</text>
+  <line x1="165.375" y1="348" x2="165.375" y2="353" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="165.375" y="367" text-anchor="middle" class="evol-6-bateman-gradient-k">1</text>
+  <line x1="254.75" y1="348" x2="254.75" y2="353" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="254.75" y="367" text-anchor="middle" class="evol-6-bateman-gradient-k">2</text>
+  <line x1="344.125" y1="348" x2="344.125" y2="353" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="344.125" y="367" text-anchor="middle" class="evol-6-bateman-gradient-k">3</text>
+  <line x1="433.5" y1="348" x2="433.5" y2="353" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="433.5" y="367" text-anchor="middle" class="evol-6-bateman-gradient-k">4</text>
+  <line x1="522.875" y1="348" x2="522.875" y2="353" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="522.875" y="367" text-anchor="middle" class="evol-6-bateman-gradient-k">5</text>
+  <line x1="612.25" y1="348" x2="612.25" y2="353" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="612.25" y="367" text-anchor="middle" class="evol-6-bateman-gradient-k">6</text>
+  <line x1="71" y1="348" x2="76" y2="348" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="67" y="352" text-anchor="end" class="evol-6-bateman-gradient-k">0</text>
+  <line x1="71" y1="303.161" x2="76" y2="303.161" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="67" y="307.161" text-anchor="end" class="evol-6-bateman-gradient-k">10</text>
+  <line x1="71" y1="258.323" x2="76" y2="258.323" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="67" y="262.323" text-anchor="end" class="evol-6-bateman-gradient-k">20</text>
+  <line x1="71" y1="213.484" x2="76" y2="213.484" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="67" y="217.484" text-anchor="end" class="evol-6-bateman-gradient-k">30</text>
+  <line x1="71" y1="168.645" x2="76" y2="168.645" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="67" y="172.645" text-anchor="end" class="evol-6-bateman-gradient-k">40</text>
+  <line x1="71" y1="123.806" x2="76" y2="123.806" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="67" y="127.806" text-anchor="end" class="evol-6-bateman-gradient-k">50</text>
+  <line x1="71" y1="78.9677" x2="76" y2="78.9677" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="67" y="82.9677" text-anchor="end" class="evol-6-bateman-gradient-k">60</text>
+  <text x="362" y="388" text-anchor="middle" class="evol-6-bateman-gradient-k">짝의 수(마리)</text>
+  <text x="26" y="209" text-anchor="middle" class="evol-6-bateman-gradient-k" transform="rotate(-90 26 209)">자손 수(마리)</text>
+  <line x1="76" y1="226.935" x2="478.188" y2="226.935" style="fill:none;stroke:var(--fig-red);stroke-width:1.4;stroke-dasharray:6 4"/>
+  <text x="488.912" y="230.935" text-anchor="start" class="evol-6-bateman-gradient-sr">암컷의 포화 수준</text>
+  <line x1="76" y1="344.619" x2="634.594" y2="74.6089" style="fill:none;stroke:var(--fig-blue);stroke-width:2.4"/>
+  <line x1="76" y1="297.369" x2="464.781" y2="191.718" style="fill:none;stroke:var(--fig-red);stroke-width:2.4"/>
+  <circle cx="76" cy="348" r="5.4" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.8"/>
+  <circle cx="165.375" cy="307.645" r="5.4" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.8"/>
+  <circle cx="165.375" cy="294.194" r="5.4" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.8"/>
+  <circle cx="254.75" cy="253.839" r="5.4" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.8"/>
+  <circle cx="344.125" cy="213.484" r="5.4" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.8"/>
+  <circle cx="433.5" cy="177.613" r="5.4" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.8"/>
+  <circle cx="522.875" cy="123.806" r="5.4" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.8"/>
+  <circle cx="612.25" cy="87.9355" r="5.4" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.8"/>
+  <polygon points="76,342.1 81.4,352.1 70.6,352.1" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.8"/>
+  <polygon points="165.375,252.423 170.775,262.423 159.975,262.423" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.8"/>
+  <polygon points="165.375,234.487 170.775,244.487 159.975,244.487" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.8"/>
+  <polygon points="254.75,225.519 260.15,235.519 249.35,235.519" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.8"/>
+  <polygon points="254.75,230.003 260.15,240.003 249.35,240.003" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.8"/>
+  <polygon points="344.125,221.035 349.525,231.035 338.725,231.035" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.8"/>
+  <polygon points="344.125,216.552 349.525,226.552 338.725,226.552" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.8"/>
+  <polygon points="433.5,221.035 438.9,231.035 428.1,231.035" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.8"/>
+  <text x="572.031" y="91.85" text-anchor="middle" class="evol-6-bateman-gradient-sb">수컷 회귀선</text>
+  <text x="344.125" y="248.506" text-anchor="middle" class="evol-6-bateman-gradient-sr">암컷 회귀선</text>
+  <rect x="96" y="86" width="232" height="56" rx="4" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1"/>
+  <circle cx="112" cy="104" r="5.4" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.8"/>
+  <text x="124" y="108" text-anchor="start" class="evol-6-bateman-gradient-k">수컷 (짝마다 자손이 더 는다)</text>
+  <polygon points="112,120 117.4,130 106.6,130" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.8"/>
+  <text x="124" y="130" text-anchor="start" class="evol-6-bateman-gradient-k">암컷 (첫 짝에서 거의 포화)</text>
+  <text x="24" y="404" text-anchor="start" class="evol-6-bateman-gradient-k">제시 자료(모식) — 실제 측정값이 아니다. 회귀선의 기울기는 예제에서 직접 구한다.</text>
+</svg>

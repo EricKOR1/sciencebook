@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t-evol-1-fitness-components d-evol-1-fitness-components">
+  <title id="t-evol-1-fitness-components">그림 진화생물학 1-5 적응도의 분해와 절대·상대 적응도</title>
+  <desc id="d-evol-1-fitness-components">왼쪽은 생애 단계를 지날 때마다 남는 비율이 줄어드는 깔때기 모식으로, 두 유전자형의 단계별 작은 차이가 끝에서 곱해진다. 오른쪽은 같은 자료의 절대 적응도와 상대 적응도를 막대로 견준 것이다.</desc>
+  <style>
+    .evol-1-fitness-components-lbl{font-size:15px;fill:var(--fig-ink)}
+    .evol-1-fitness-components-sm{font-size:13px;fill:var(--fig-muted)}
+    .evol-1-fitness-components-hd{font-size:15px;fill:var(--fig-ink);font-weight:700}
+    .evol-1-fitness-components-ink{fill:var(--fig-ink)} .evol-1-fitness-components-mut{fill:var(--fig-muted)}
+    .evol-1-fitness-components-none{fill:none}
+  </style>
+  <text x="16.0" y="26.0" text-anchor="start" class="evol-1-fitness-components-hd">생애 단계마다의 통과 비율 — 곱으로 묶인다</text>
+  <text x="452.0" y="26.0" text-anchor="start" class="evol-1-fitness-components-hd">같은 자료의 두 적응도</text>
+  <line x1="430.0" y1="40.0" x2="430.0" y2="386.0" style="stroke:var(--fig-line);stroke-width:1.2;stroke-dasharray:4 5"/>
+  <path d="M40.0 104.0 L130.0 117.8 L220.0 127.0 L310.0 129.3 L310.0 170.7 L220.0 173.0 L130.0 182.2 L40.0 196.0 Z" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:2;stroke-linejoin:round;stroke-linecap:round"/>
+  <path d="M40.0 104.0 L130.0 123.3 L220.0 131.6 L310.0 136.2 L310.0 163.8 L220.0 168.4 L130.0 176.7 L40.0 196.0 Z" style="fill:none;stroke:var(--fig-amber);stroke-width:2;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:6 4"/>
+  <line x1="40.0" y1="98.0" x2="40.0" y2="202.0" style="stroke:var(--fig-line);stroke-width:1.2;stroke-dasharray:3 3"/>
+  <text x="40.0" y="220.0" text-anchor="middle" class="evol-1-fitness-components-sm">접합자</text>
+  <line x1="130.0" y1="98.0" x2="130.0" y2="202.0" style="stroke:var(--fig-line);stroke-width:1.2;stroke-dasharray:3 3"/>
+  <text x="130.0" y="220.0" text-anchor="middle" class="evol-1-fitness-components-sm">유생·유체</text>
+  <line x1="220.0" y1="98.0" x2="220.0" y2="202.0" style="stroke:var(--fig-line);stroke-width:1.2;stroke-dasharray:3 3"/>
+  <text x="220.0" y="220.0" text-anchor="middle" class="evol-1-fitness-components-sm">성체</text>
+  <line x1="310.0" y1="98.0" x2="310.0" y2="202.0" style="stroke:var(--fig-line);stroke-width:1.2;stroke-dasharray:3 3"/>
+  <text x="310.0" y="220.0" text-anchor="middle" class="evol-1-fitness-components-sm">짝짓기</text>
+  <text x="370.0" y="220.0" text-anchor="middle" class="evol-1-fitness-components-sm">자손</text>
+  <line x1="316.0" y1="150.0" x2="346.0" y2="150.0" style="stroke:var(--fig-ink);stroke-width:2"/>
+  <path d="M354.00 150.00 L345.43 155.16 L345.43 144.84 Z" style="fill:var(--fig-ink)"/>
+  <text x="85.0" y="62.0" text-anchor="middle" class="evol-1-fitness-components-sm">생존율</text>
+  <text x="265.0" y="62.0" text-anchor="middle" class="evol-1-fitness-components-sm">짝짓기 성공</text>
+  <text x="372.0" y="96.0" text-anchor="middle" class="evol-1-fitness-components-sm">번식력</text>
+  <text x="40.0" y="228.0" text-anchor="start" class="evol-1-fitness-components-sm" style="fill:var(--fig-blue)">실선: 유전자형 1 (0.50 × 0.90 × 4.0)</text>
+  <text x="40.0" y="248.0" text-anchor="start" class="evol-1-fitness-components-sm" style="fill:var(--fig-amber)">점선: 유전자형 2 (0.40 × 0.75 × 3.6)</text>
+  <text x="40.0" y="276.0" text-anchor="start" class="evol-1-fitness-components-sm">단계마다의 작은 차이가 곱해져</text>
+  <text x="40.0" y="294.0" text-anchor="start" class="evol-1-fitness-components-sm">끝에서는 1.80 대 1.08 이 된다.</text>
+  <text x="40.0" y="322.0" text-anchor="start" class="evol-1-fitness-components-sm">한 성분이 0 이면 전체가 0 이다.</text>
+  <line x1="478.0" y1="300.0" x2="564.0" y2="300.0" style="stroke:var(--fig-line);stroke-width:1.8"/>
+  <line x1="478.0" y1="70.0" x2="478.0" y2="300.0" style="stroke:var(--fig-line);stroke-width:1.8"/>
+  <line x1="473.0" y1="300.0" x2="478.0" y2="300.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="470.0" y="304.0" text-anchor="end" class="evol-1-fitness-components-sm" style="font-size:13px">0.0</text>
+  <line x1="473.0" y1="242.5" x2="478.0" y2="242.5" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="470.0" y="246.5" text-anchor="end" class="evol-1-fitness-components-sm" style="font-size:13px">0.5</text>
+  <line x1="473.0" y1="185.0" x2="478.0" y2="185.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="470.0" y="189.0" text-anchor="end" class="evol-1-fitness-components-sm" style="font-size:13px">1.0</text>
+  <line x1="473.0" y1="127.5" x2="478.0" y2="127.5" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="470.0" y="131.5" text-anchor="end" class="evol-1-fitness-components-sm" style="font-size:13px">1.5</text>
+  <line x1="473.0" y1="70.0" x2="478.0" y2="70.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="470.0" y="74.0" text-anchor="end" class="evol-1-fitness-components-sm" style="font-size:13px">2.0</text>
+  <text x="478.0" y="60.0" text-anchor="start" class="evol-1-fitness-components-sm">절대 적응도 W</text>
+  <line x1="478.0" y1="185.0" x2="564.0" y2="185.0" style="stroke:var(--fig-red);stroke-width:1.6;stroke-dasharray:6 4"/>
+  <text x="568.0" y="189.0" text-anchor="start" class="evol-1-fitness-components-sm" style="fill:var(--fig-red)">W = 1</text>
+  <rect x="492.0" y="93.0" width="26.0" height="207.0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:2"/>
+  <text x="505.0" y="85.0" text-anchor="middle" class="evol-1-fitness-components-sm">1.80</text>
+  <text x="505.0" y="320.0" text-anchor="middle" class="evol-1-fitness-components-sm">1</text>
+  <rect x="532.0" y="175.8" width="26.0" height="124.2" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:2"/>
+  <text x="545.0" y="167.8" text-anchor="middle" class="evol-1-fitness-components-sm">1.08</text>
+  <text x="545.0" y="320.0" text-anchor="middle" class="evol-1-fitness-components-sm">2</text>
+  <text x="521.0" y="340.0" text-anchor="middle" class="evol-1-fitness-components-sm">유전자형</text>
+  <line x1="614.0" y1="300.0" x2="700.0" y2="300.0" style="stroke:var(--fig-line);stroke-width:1.8"/>
+  <line x1="614.0" y1="70.0" x2="614.0" y2="300.0" style="stroke:var(--fig-line);stroke-width:1.8"/>
+  <line x1="609.0" y1="300.0" x2="614.0" y2="300.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="606.0" y="304.0" text-anchor="end" class="evol-1-fitness-components-sm" style="font-size:13px">0.0</text>
+  <line x1="609.0" y1="242.5" x2="614.0" y2="242.5" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="606.0" y="246.5" text-anchor="end" class="evol-1-fitness-components-sm" style="font-size:13px">0.5</text>
+  <line x1="609.0" y1="185.0" x2="614.0" y2="185.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="606.0" y="189.0" text-anchor="end" class="evol-1-fitness-components-sm" style="font-size:13px">1.0</text>
+  <line x1="609.0" y1="127.5" x2="614.0" y2="127.5" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="606.0" y="131.5" text-anchor="end" class="evol-1-fitness-components-sm" style="font-size:13px">1.5</text>
+  <line x1="609.0" y1="70.0" x2="614.0" y2="70.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="606.0" y="74.0" text-anchor="end" class="evol-1-fitness-components-sm" style="font-size:13px">2.0</text>
+  <text x="614.0" y="60.0" text-anchor="start" class="evol-1-fitness-components-sm">상대 적응도 w</text>
+  <line x1="614.0" y1="185.0" x2="700.0" y2="185.0" style="stroke:var(--fig-red);stroke-width:1.6;stroke-dasharray:6 4"/>
+  <text x="700.0" y="177.0" text-anchor="end" class="evol-1-fitness-components-sm" style="fill:var(--fig-red)">w = 1</text>
+  <rect x="628.0" y="185.0" width="26.0" height="115.0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:2"/>
+  <text x="641.0" y="177.0" text-anchor="middle" class="evol-1-fitness-components-sm">1.00</text>
+  <text x="641.0" y="320.0" text-anchor="middle" class="evol-1-fitness-components-sm">1</text>
+  <rect x="668.0" y="231.0" width="26.0" height="69.0" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:2"/>
+  <text x="681.0" y="223.0" text-anchor="middle" class="evol-1-fitness-components-sm">0.60</text>
+  <text x="681.0" y="320.0" text-anchor="middle" class="evol-1-fitness-components-sm">2</text>
+  <line x1="641.0" y1="185.0" x2="681.0" y2="185.0" style="stroke:var(--fig-muted);stroke-width:1.2;stroke-dasharray:3 3"/>
+  <line x1="678.0" y1="185.0" x2="678.0" y2="225.0" style="stroke:var(--fig-red);stroke-width:1.8"/>
+  <path d="M678.00 231.00 L674.13 224.57 L681.87 224.57 Z" style="fill:var(--fig-red)"/>
+  <line x1="678.0" y1="231.0" x2="678.0" y2="191.0" style="stroke:var(--fig-red);stroke-width:1.8"/>
+  <path d="M678.00 185.00 L681.87 191.43 L674.13 191.43 Z" style="fill:var(--fig-red)"/>
+  <text x="672.0" y="212.0" text-anchor="end" class="evol-1-fitness-components-sm" style="fill:var(--fig-red)">s = 0.40</text>
+  <text x="657.0" y="340.0" text-anchor="middle" class="evol-1-fitness-components-sm">유전자형</text>
+  <text x="452.0" y="372.0" text-anchor="start" class="evol-1-fitness-components-sm">최댓값으로 나누면 상대 적응도가 된다. 절대 적응도는 개체군의 증감을,</text>
+  <text x="452.0" y="390.0" text-anchor="start" class="evol-1-fitness-components-sm">상대 적응도는 집단 안의 승패를 말한다.</text>
+</svg>
