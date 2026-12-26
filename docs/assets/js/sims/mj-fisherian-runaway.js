@@ -170,13 +170,15 @@ Sims.register('mj-fisherian-runaway', {
       ctx.fillStyle = T.figPanel; ctx.fillRect(bx0, by - 26, bx1 - bx0, 18);
       ctx.strokeStyle = T.figLine; ctx.lineWidth = 1; ctx.strokeRect(bx0, by - 26, bx1 - bx0, 18);
       var wfill = (bx1 - bx0) * Math.min(1, st.Gzp / tmax);
-      ctx.fillStyle = mult() > 1 ? T.figRed : T.figGreen;
+      ctx.fillStyle = away() ? T.figRed : T.figGreen;      /* 궤적 색·판정과 같은 기준으로 칠한다 */
       ctx.fillRect(bx0, by - 26, wfill, 18);
       var tp = bx0 + (bx1 - bx0) * Math.min(1, thresh() / tmax);
       ctx.strokeStyle = T.figInk; ctx.lineWidth = 2.2;
       ctx.beginPath(); ctx.moveTo(tp, by - 32); ctx.lineTo(tp, by - 2); ctx.stroke();
       ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'center';
-      ctx.fillText('문턱 ' + thresh().toFixed(2), Math.min(bx1 - 28, Math.max(bx0 + 28, tp)), by + 12);
+      var tlab = (st.c > 0 ? '비용 0 일 때 문턱 ' : '문턱 ') + thresh().toFixed(2);
+      var thw = ctx.measureText(tlab).width / 2 + 2;
+      ctx.fillText(tlab, Math.min(bx1 - thw, Math.max(bx0 + thw, tp)), by + 12);
       ctx.textAlign = 'left';
       ctx.fillText('Gzp = ' + st.Gzp.toFixed(2), bx0, by + 28);
 

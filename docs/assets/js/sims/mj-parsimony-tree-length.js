@@ -149,7 +149,7 @@ Sims.register('mj-parsimony-tree-length', {
       ctx.fillStyle = col; ctx.font = 'bold 12px ' + T.fontBody; ctx.textAlign = 'left';
       for (i = 0; i < 4; i++) ctx.fillText(names[i], xt + 4, ys[i] + 4);
       ctx.fillText('O', xt + 4, yO + 4);
-      ctx.font = (best ? 'bold ' : '') + '12px ' + T.fontBody;
+      ctx.font = (best ? 'bold ' : '') + (w < 150 ? 10 : 12) + 'px ' + T.fontBody;
       ctx.textAlign = 'center';
       ctx.fillText(label, x + w * 0.46, y + h + 14);
     }
@@ -179,6 +179,7 @@ Sims.register('mj-parsimony-tree-length', {
       ctx.fillText('형질 행렬 — 칸을 눌러 염기를 바꾼다 (O 줄은 고정)', 10, 16);
       ctx.textAlign = 'center'; ctx.font = '10px ' + T.fontBody; ctx.fillStyle = T.figMuted;
       for (var k = 0; k < show.length; k++) {
+        if (cw < 13 && (show[k] + 1) % 5 !== 0) continue;   /* 칸이 좁으면 번호가 겹치므로 5 의 배수만 */
         ctx.fillText(String(show[k] + 1), left + cw * k + cw / 2, y0 - 4);
       }
       for (var i = 0; i < 5; i++) {

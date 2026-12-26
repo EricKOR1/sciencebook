@@ -197,7 +197,16 @@
   <rect x="361.0" y="406.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.85"/>
   <rect x="96.0" y="382.0" width="275.6" height="40.0" style="fill:none;stroke:var(--fig-line);stroke-width:1.2"/>
   <text x="380.0" y="396.0" text-anchor="start" class="evol-2-sfs-history-sm">구간마다 합류 시간이 다르다</text>
-  <text x="380.0" y="416.0" text-anchor="start" class="evol-2-sfs-history-sm">(진한 칸 = 합류가 오래된 구간)</text>
+  <text x="380.0" y="416.0" text-anchor="start" class="evol-2-sfs-history-sm">(칸의 색은 아래 눈금을 따른다)</text>
+  <rect x="380.0" y="424.0" width="24.0" height="12.0" style="fill:var(--fig-violet);opacity:0.50"/>
+  <rect x="404.0" y="424.0" width="24.0" height="12.0" style="fill:var(--fig-violet);opacity:0.59"/>
+  <rect x="428.0" y="424.0" width="24.0" height="12.0" style="fill:var(--fig-violet);opacity:0.68"/>
+  <rect x="452.0" y="424.0" width="24.0" height="12.0" style="fill:var(--fig-violet);opacity:0.77"/>
+  <rect x="476.0" y="424.0" width="24.0" height="12.0" style="fill:var(--fig-violet);opacity:0.86"/>
+  <rect x="500.0" y="424.0" width="24.0" height="12.0" style="fill:var(--fig-violet);opacity:0.95"/>
+  <rect x="380.0" y="424.0" width="144.0" height="12.0" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+  <text x="380.0" y="452.0" text-anchor="start" class="evol-2-sfs-history-sm">합류가 최근</text>
+  <text x="524.0" y="452.0" text-anchor="end" class="evol-2-sfs-history-sm">오래됨</text>
   <text x="96.0" y="444.0" text-anchor="start" class="evol-2-sfs-history-sm">← 재조합으로 끊긴 구간 →</text>
   <line x1="96.0" y1="560.0" x2="576.0" y2="560.0" style="stroke:var(--fig-line);stroke-width:1.8"/>
   <line x1="96.0" y1="466.0" x2="96.0" y2="560.0" style="stroke:var(--fig-line);stroke-width:1.8"/>
@@ -215,7 +224,6 @@
   <text x="88.0" y="517.0" text-anchor="end" class="evol-2-sfs-history-sm">10⁴</text>
   <line x1="91.0" y1="466.0" x2="96.0" y2="466.0" style="stroke:var(--fig-line);stroke-width:1.4"/>
   <text x="88.0" y="470.0" text-anchor="end" class="evol-2-sfs-history-sm">10⁵</text>
-  <text x="336.0" y="596.0" text-anchor="start" class="evol-2-sfs-history-sm"></text>
   <text x="96.0" y="460.0" text-anchor="start" class="evol-2-sfs-history-sm">Ne(t)</text>
   <text x="600.0" y="500.0" text-anchor="start" class="evol-2-sfs-history-sm">가로축: 과거로 간</text>
   <text x="600.0" y="518.0" text-anchor="start" class="evol-2-sfs-history-sm">세대 수(로그)</text>

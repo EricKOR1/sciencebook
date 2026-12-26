@@ -244,6 +244,19 @@ Sims.register('mj-nj-step-bench', {
       n.kids.forEach(function (k) { out = out.concat(leavesOf(k.n)); });
       return out;
     }
+    /* 한 쪼갬은 어느 쪽에서 적어도 같은 쪼갬이다 — 기준 잎을 뺀 쪽으로 적어 맞춘다 */
+    function sameSplits(a, b) {
+      var all = st.labels.slice().sort();
+      function key(list) {
+        return list.map(function (sp) {
+          var one = sp.split(','), has = {};
+          one.forEach(function (x) { has[x] = 1; });
+          var other = all.filter(function (x) { return !has[x]; });
+          return (has[all[0]] ? other : one).slice().sort().join(',');
+        }).sort().join(' | ');
+      }
+      return key(a || []) === key(b || []);
+    }
     function gotSplits() {
       if (!st.root) return null;
       var all = leavesOf(st.root).sort(), out = [];
@@ -393,9 +406,9 @@ Sims.register('mj-nj-step-bench', {
       if (!st.root) {
         rSame.set('아직 모름');
       } else {
-        var got = gotSplits().slice().sort().join(' | ');
-        var want = st.trueSplits.slice().sort().join(' | ');
-        rSame.set(got === want ? '같다 (쪼갬 ' + (want || '없음') + ')' : '다르다 (얻은 쪼갬 ' + (got || '없음') + ')');
+        var got = gotSplits();
+        var want = st.trueSplits;
+        rSame.set(sameSplits(got, want) ? '같다 (쪼갬 ' + (want.join(' | ') || '없음') + ')' : '다르다 (얻은 쪼갬 ' + (got.join(' | ') || '없음') + ')');
       }
       bStep.disabled = !!st.root;
     }

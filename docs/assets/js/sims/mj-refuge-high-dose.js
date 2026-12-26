@@ -186,6 +186,14 @@ Sims.register('mj-refuge-high-dose', {
       var curves = [{ w: 0, c: T.figBlue, lab: '생존율 0' },
                     { w: 0.01, c: T.figViolet, lab: '0.01' },
                     { w: 0.05, c: T.figAmber, lab: '0.05' }];
+      /* 이름표 y 를 미리 구해 서로 겹치지 않게 벌린다(세 곡선이 모두 상한에 닿으면 한자리에 모인다) */
+      var labY = [];
+      for (var cj = 0; cj < curves.length; cj++) {
+        var yv = by(reach(0.6, curves[cj].w, st.c, st.q0, 0.5, 3000)) - 7;
+        if (yv < B.T + 11) yv = B.T + 11;
+        if (cj > 0 && yv < labY[cj - 1] + 14) yv = labY[cj - 1] + 14;
+        labY.push(yv);
+      }
       for (var ci = 0; ci < curves.length; ci++) {
         ctx.beginPath();
         var first = true;
@@ -196,8 +204,7 @@ Sims.register('mj-refuge-high-dose', {
           if (first) { ctx.moveTo(X2, Y2); first = false; } else ctx.lineTo(X2, Y2);
         }
         ctx.strokeStyle = curves[ci].c; ctx.lineWidth = 2.2; ctx.stroke();
-        var gend = reach(0.6, curves[ci].w, st.c, st.q0, 0.5, 3000);
-        txt(curves[ci].lab, B.R - 2, by(gend) - 7, { a: 'right', z: 11, c: curves[ci].c, b: true });
+        txt(curves[ci].lab, B.R - 2, labY[ci], { a: 'right', z: 11, c: curves[ci].c, b: true });
       }
       var gnow = reach(st.th, st.w, st.c, st.q0, 0.5, 3000);
       ctx.beginPath(); ctx.arc(bx(st.th), by(gnow), 5, 0, 6.2832);
