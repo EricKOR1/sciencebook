@@ -3,11 +3,11 @@
    그리고 질량 수지가 닫히는지를 함께 보여 준다. 산불·벌채·온난화 단추로 교란을 걸고 회복 곡선을 본다. */
 Sims.register('mj-biogeochem-box-bench', {
   title: '생지화학 상자 모형 실험대 — 저장고, 체류 시간, 그리고 수지',
-  caption: '슬라이더로 유량과 분해 상수를 바꾸면 네 상자(대기·식생·낙엽·토양)가 새 정상 상태로 옮겨 간다. 상자 안의 작은 글씨가 그때그때 계산한 체류 시간(저장고 ÷ 유출량)이고, 아래 표시등은 들어온 양과 나간 양, 쌓인 양이 맞아떨어지는지를 검사한다. 「산불」은 식생의 80 %를 낙엽으로 떨구고 20 %를 태워 대기로 보내며, 「벌채」는 식생을 모두 낙엽으로 옮기고, 「온난화」는 두 분해 상수를 20 % 키운다. 교란 뒤 식생은 몇 해, 토양은 몇십~몇백 해가 걸리는 것을 확인해 보자. 「전 지구 값」은 ⑪ 표의 자연 상태, 「토양 두 구획」은 활동 A의 값이다. 가정: 모든 유출이 저장고에 비례하는 선형 구획 모형이고, 식물 호흡은 고정한 탄소에서 바로 떼어 낸다(그래서 식생 상자로 들어가는 것은 NPP다). 이 실험대에는 바다 상자가 없으므로 대기의 체류 시간은 육상 통로만 센 값이다 — ⑪ 의 약 3년은 해양과의 교환까지 넣은 값이다. 적분은 4차 룽게–쿠타, 시간 간격 0.01년.',
+  caption: '슬라이더로 유량과 분해 상수를 바꾸면 네 상자(대기·식생·낙엽·토양)가 새 정상 상태로 옮겨 간다. 상자 안의 작은 글씨가 그때그때 계산한 체류 시간(저장고 ÷ 유출량)이고, 아래 표시등은 들어온 양과 나간 양, 쌓인 양이 맞아떨어지는지를 검사한다. 「산불」은 식생의 80 %를 낙엽으로 떨구고 20 %를 태워 대기로 보내며, 「벌채」는 식생을 모두 낙엽으로 옮기고, 「온난화」는 두 분해 상수를 20 % 키운다. 교란 뒤 식생은 몇 해, 토양은 몇십~몇백 해가 걸리는 것을 확인해 보자. 「전 지구 값」은 ⑪ 표의 자연 상태, 「토양 두 구획」은 활동 A의 값이다. 가정: 모든 유출이 저장고에 비례하는 선형 구획 모형이고, 식물 호흡은 고정한 탄소에서 바로 떼어 낸다(그래서 식생 상자로 들어가는 것은 NPP다). 대기 상자에는 체류 시간 대신 처음과의 차이를 적었다 — 이 실험대에는 바다 상자가 없어 대기가 쓰는 통로를 다 세지 못하기 때문이다. 적분은 4차 룽게–쿠타, 시간 간격 0.01년.',
   init: function (api) {
     var PRESETS = {
       base: { name: '실험용 기본값', unit: 'Pg C', G: 150, fr: 0.45, kv: 0.12, k1: 0.80, h: 0.40, k2: 0.030, lam: 0.004, A0: 700, span: 160 },
-      global: { name: '전 지구 자연 상태 (⑪)', unit: 'Pg C', G: 120, fr: 0.50, kv: 0.10909, k1: 1.00, h: 1.00, k2: 0.040, lam: 0.000, A0: 590, span: 160 },
+      global: { name: '전 지구 자연 상태 (⑪)', unit: 'Pg C', G: 120, fr: 0.50, kv: 0.110, k1: 1.00, h: 1.00, k2: 0.040, lam: 0.000, A0: 590, span: 160 },
       soil: { name: '토양 두 구획 (활동 A)', unit: 'g C/m²', G: 600, fr: 0.50, kv: 0.50, k1: 1.00, h: 0.20, k2: 0.010, lam: 0.000, A0: 4000, span: 400 },
     };
     var P = {}, st = { t: 0, A: 0, V: 0, L: 0, S: 0, leached: 0, burned: 0, total0: 0 };
@@ -25,7 +25,7 @@ Sims.register('mj-biogeochem-box-bench', {
         format: fmt, onInput: function (v) { set(v); draw(); readouts(); },
       });
     }
-    var sG = slider('g', '총 1차 생산 GPP', 20, 400, 5, 150, function (v) { return v + ' / yr'; }, function (v) { P.G = v; });
+    var sG = slider('g', '총 1차 생산 GPP', 20, 800, 5, 150, function (v) { return v + ' / yr'; }, function (v) { P.G = v; });
     var sFr = slider('fr', '식물 호흡 비율', 0.1, 0.8, 0.01, 0.45, function (v) { return (v * 100).toFixed(0) + ' %'; }, function (v) { P.fr = v; });
     var sKv = slider('kv', '낙엽 생산률', 0.02, 0.6, 0.005, 0.12, function (v) { return v.toFixed(3) + ' / yr'; }, function (v) { P.kv = v; });
     var sK1 = slider('k1', '낙엽 분해 상수 k1', 0.05, 2.5, 0.05, 0.8, function (v) { return v.toFixed(2) + ' / yr'; }, function (v) { P.k1 = v; });
@@ -33,17 +33,17 @@ Sims.register('mj-biogeochem-box-bench', {
     var sLam = slider('lam', '토양 용탈률', 0, 0.02, 0.001, 0.004, function (v) { return v.toFixed(3) + ' / yr'; }, function (v) { P.lam = v; });
 
     var g1 = api.group();
-    api.button('전 지구 값 (⑪)', function () { load('global'); }, { primary: false });
-    api.button('토양 두 구획 (활동 A)', function () { load('soil'); });
-    api.button('처음으로', function () { load(key); });
+    api.button('전 지구 값 (⑪)', function () { load('global'); }, { parent: g1 });
+    api.button('토양 두 구획 (활동 A)', function () { load('soil'); }, { parent: g1 });
+    api.button('처음으로', function () { load(key); }, { parent: g1 });
     var g2 = api.group();
-    api.button('산불', function () { var b = st.V * 0.2; st.L += st.V * 0.8; st.A += b; st.burned += b; st.V = 0; mark('산불'); });
-    api.button('벌채', function () { st.L += st.V; st.V = 0; mark('벌채'); });
+    api.button('산불', function () { var b = st.V * 0.2; st.L += st.V * 0.8; st.A += b; st.burned += b; st.V = 0; mark('산불'); }, { parent: g2 });
+    api.button('벌채', function () { st.L += st.V; st.V = 0; mark('벌채'); }, { parent: g2 });
     api.button('온난화 (k 20 % 증가)', function () {
       sK1.set(Math.min(2.5, Math.round(P.k1 * 1.2 * 20) / 20));
       sK2.set(Math.min(0.1, Math.round(P.k2 * 1.2 * 500) / 500));
       mark('온난화');
-    });
+    }, { parent: g2 });
 
     var rSet = api.readout('설정 ');
     var rPool = api.readout('저장량 ');
@@ -58,7 +58,6 @@ Sims.register('mj-biogeochem-box-bench', {
       var p = PRESETS[k];
       P = { G: p.G, fr: p.fr, kv: p.kv, k1: p.k1, h: p.h, k2: p.k2, lam: p.lam, unit: p.unit, span: p.span, name: p.name };
       sG.set(p.G); sFr.set(p.fr); sKv.set(p.kv); sK1.set(p.k1); sK2.set(p.k2); sLam.set(p.lam);
-      P.G = p.G; P.fr = p.fr; P.kv = p.kv; P.k1 = p.k1; P.k2 = p.k2; P.lam = p.lam; P.h = p.h;
       st = { t: 0, A: p.A0, V: 0, L: 0, S: 0, leached: 0, burned: 0 };
       st.total0 = st.A;
       hist = [[0, 0, 0, 0, st.A]];
@@ -106,7 +105,6 @@ Sims.register('mj-biogeochem-box-bench', {
     function taus() {
       var npp = (1 - P.fr) * P.G;
       return {
-        A: st.A / Math.max(npp, 1e-9),
         V: st.V > 1e-9 ? st.V / (P.kv * st.V) : 1 / P.kv,
         L: 1 / P.k1,
         S: 1 / (P.k2 + P.lam),
@@ -127,7 +125,7 @@ Sims.register('mj-biogeochem-box-bench', {
       rSet.set(P.name + ' · 단위 ' + P.unit + ' · 부식화 비율 ' + (P.h * 100).toFixed(0) + ' % · 경과 ' + st.t.toFixed(1) + '년');
       rPool.set('대기 ' + fnum(st.A) + ' / 식생 ' + fnum(st.V) + ' / 낙엽 ' + fnum(st.L) + ' / 토양 ' + fnum(st.S)
         + '   (정상 상태: 식생 ' + fnum(e.V) + ', 낙엽 ' + fnum(e.L) + ', 토양 ' + fnum(e.S) + ')');
-      rTau.set('식생 ' + ftau(T.V) + '년 · 낙엽 ' + ftau(T.L) + '년 · 토양 ' + ftau(T.S) + '년 · 대기(육상 통로만) ' + ftau(T.A) + '년');
+      rTau.set('식생 ' + ftau(T.V) + '년 · 낙엽 ' + ftau(T.L) + '년 · 토양 ' + ftau(T.S) + '년 (저장고 ÷ 유출량)');
       var tot = st.A + st.V + st.L + st.S + st.leached;
       var err = Math.abs(tot - st.total0) / Math.max(st.total0, 1e-9);
       rBal.set((err < 1e-6 ? '닫힘 — ' : '어긋남! — ') + '전체 ' + fnum(tot) + ' (처음 ' + fnum(st.total0)
@@ -135,8 +133,8 @@ Sims.register('mj-biogeochem-box-bench', {
     }
 
     function layout(w, h) {
-      if (w < 620) return { d: { x: 8, y: 6, w: w - 16, h: h * 0.44 }, g: { x: 54, y: h * 0.52, w: w - 86, h: h * 0.40 } };
-      return { d: { x: 6, y: 6, w: w * 0.46, h: h - 14 }, g: { x: w * 0.46 + 60, y: 16, w: w * 0.54 - 100, h: h - 72 } };
+      if (w < 620) return { d: { x: 8, y: 6, w: w - 16, h: h * 0.46 }, g: { x: 64, y: h * 0.56, w: w - 92, h: h * 0.36 } };
+      return { d: { x: 6, y: 6, w: w * 0.50, h: h - 14 }, g: { x: w * 0.50 + 80, y: 16, w: w * 0.50 - 104, h: h - 72 } };
     }
 
     function roundRect(x, y, w, h, r) {
@@ -161,10 +159,10 @@ Sims.register('mj-biogeochem-box-bench', {
       var npp = (1 - P.fr) * P.G, lf = P.kv * st.V, dL = P.k1 * st.L, dS = P.k2 * st.S, le = P.lam * st.S;
       var mx = Math.max(P.G, npp, lf, dL, dS, 1e-9);
       function wd(f) { return 1.2 + 4.2 * Math.sqrt(Math.max(f, 0) / mx); }
-      var bw = Math.min(R.w - 24, 230), bh = 48, cx = R.x + R.w / 2;
-      var rows = [R.y + 10, R.y + 10 + (R.h - 70) * 0.33, R.y + 10 + (R.h - 70) * 0.66, R.y + R.h - 60];
+      var bw = Math.min(R.w - 90, 230), bh = 48, cx = R.x + R.w / 2;
+      var avail = Math.max(R.h - 116, 160), rows = [0, 1, 2, 3].map(function (i) { return R.y + 8 + i * (avail - bh) / 3; });
       var boxes = [
-        { t: '대기', v: st.A, tau: tau.A, c: T.figTeal, s: T.figSoftTeal, note: '육상 통로만' },
+        { t: '대기', v: st.A, tau: null, c: T.figTeal, s: T.figSoftTeal, note: '처음보다 ' + (st.A - st.total0 >= 0 ? '+' : '\u2212') + fnum(Math.abs(st.A - st.total0)) },
         { t: '식생', v: st.V, tau: tau.V, c: T.figGreen, s: T.figSoftGreen, note: '' },
         { t: '낙엽', v: st.L, tau: tau.L, c: T.figAmber, s: T.figSoftAmber, note: '' },
         { t: '토양', v: st.S, tau: tau.S, c: T.figViolet, s: T.figSoftViolet, note: '' },
@@ -178,7 +176,7 @@ Sims.register('mj-biogeochem-box-bench', {
         ctx.font = '13px ' + T.fontBody; ctx.textAlign = 'right';
         ctx.fillText(fnum(b.v), x + bw - 10, y + 16);
         ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left';
-        ctx.fillText('체류 시간 ' + ftau(b.tau) + '년' + (b.note ? ' (' + b.note + ')' : ''), x + 10, y + 34);
+        ctx.fillText(b.tau === null ? b.note : '체류 시간 ' + ftau(b.tau) + '년', x + 10, y + 34);
       });
       // 화살표
       var lx = cx - bw / 2 - 16, rx = cx + bw / 2 + 16;
@@ -203,18 +201,18 @@ Sims.register('mj-biogeochem-box-bench', {
       }
       up(2, (1 - P.h) * dL, '낙엽 호흡', T.figAmber, 2);
       up(3, dS, '토양 호흡', T.figViolet, 22);
-      // 용탈(왼쪽 밖으로)
-      ctx.strokeStyle = T.figMuted; ctx.lineWidth = wd(le);
-      arrow(cx - bw / 2, rows[3] + bh / 2, lx - 10, rows[3] + bh / 2, T.figMuted, Math.max(wd(le), 1));
-      ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left'; ctx.textBaseline = 'bottom';
-      ctx.fillText('용탈 ' + fnum(le), lx - 10, rows[3] + bh / 2 - 4);
+      // 용탈(아래로 계 밖)
+      var ly = rows[3] + bh;
+      arrow(cx - 40, ly + 2, cx - 40, ly + 24, T.figMuted, Math.max(wd(le), 1));
+      ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
+      ctx.fillText('용탈 ' + fnum(le) + ' — 계 밖으로', cx - 32, ly + 16);
       // 식물 호흡 메모
-      ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'center'; ctx.textBaseline = 'top';
-      ctx.fillText('GPP ' + fnum(P.G) + ' 가운데 식물 호흡 ' + fnum(P.fr * P.G) + ' 는 바로 대기로 되돌아간다', cx, R.y + R.h - 10);
+      ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'center'; ctx.textBaseline = 'bottom';
+      ctx.fillText('GPP ' + fnum(P.G) + ' · 식물 호흡 ' + fnum(P.fr * P.G) + ' → 바로 대기로 되돌아감', cx, R.y + R.h - 4);
       // 수지 표시등
       var tot = st.A + st.V + st.L + st.S + st.leached;
       var ok = Math.abs(tot - st.total0) / Math.max(st.total0, 1e-9) < 1e-6;
-      ctx.beginPath(); ctx.arc(R.x + 14, R.y + R.h - 8, 6, 0, 2 * Math.PI);
+      ctx.beginPath(); ctx.arc(R.x + 10, R.y + R.h - 9, 6, 0, 2 * Math.PI);
       ctx.fillStyle = ok ? T.figGreen : T.figRed; ctx.fill();
     }
 
@@ -240,7 +238,7 @@ Sims.register('mj-biogeochem-box-bench', {
       for (i = 0; i <= 4; i++) ctx.fillText((span * i / 4).toFixed(0), X(span * i / 4), R.y + R.h + 4);
       ctx.fillStyle = T.figInk; ctx.font = '12px ' + T.fontBody;
       ctx.fillText('시간 (년)', R.x + R.w / 2, R.y + R.h + 20);
-      ctx.save(); ctx.translate(R.x - 40, R.y + R.h / 2); ctx.rotate(-Math.PI / 2);
+      ctx.save(); ctx.translate(R.x - 54, R.y + R.h / 2); ctx.rotate(-Math.PI / 2);
       ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
       ctx.fillText('저장량 (' + P.unit + ')', 0, 0); ctx.restore();
       // 정상 상태 선

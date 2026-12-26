@@ -147,8 +147,9 @@ Sims.register('mj-rosenzweig-isoclines', {
     }, { primary: true, parent: gB });
     api.button('끝까지', function () {
       loop.pause(); bPlay.textContent = '재생';
-      while (tNow < TMAX) step(1.0);
-      draw();
+      var guard = 0;
+      while (tNow < TMAX - 1e-6 && guard < 200) { step(1.0); guard += 1; }
+      tNow = TMAX; info(); draw();
     }, { parent: gB });
     api.button('기본값', function () {
       par.K = DEF.K; par.h = DEF.h; par.eps = DEF.eps; par.m = DEF.m;
@@ -184,7 +185,8 @@ Sims.register('mj-rosenzweig-isoclines', {
     }
     function step(sec) {
       var want = Math.min(TMAX - tNow, sec * 10);      // 1초에 10년
-      var n = Math.round(want / DT), i;
+      if (want <= 0) return;
+      var n = Math.max(1, Math.round(want / DT)), i;
       for (i = 0; i < n; i++) {
         rk4(); tNow += DT;
         if (i % 10 === 0) { ser.t.push(tNow); ser.N.push(state[0]); ser.P.push(state[1]); }
@@ -209,11 +211,13 @@ Sims.register('mj-rosenzweig-isoclines', {
 
     /* ── 그리기 ────────────────────────────── */
     function scaleP() {
+      // 피난처를 켜면 등사선이 N = Nr 에서 발산하므로, 세로 눈금은 피난처가 없을 때의
+      // 봉우리 높이를 기준으로 잡고 발산하는 쪽은 틀 위로 잘라 낸다.
       var mx = 0.6, i, N, v;
-      for (i = 1; i <= 300; i++) {
-        N = nr() + (par.K - nr()) * i / 301;
-        v = preyIso(N);
-        if (v !== null && v < 1e4) mx = Math.max(mx, v);
+      for (i = 0; i <= 300; i++) {
+        N = par.K * i / 300;
+        v = (R / A) * (1 - N / par.K) * (1 + A * par.h * N);
+        if (v > mx) mx = v;
       }
       for (i = 0; i < ser.P.length; i++) mx = Math.max(mx, ser.P[i]);
       var e = equil();

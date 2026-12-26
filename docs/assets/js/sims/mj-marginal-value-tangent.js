@@ -72,16 +72,16 @@ Sims.register('mj-marginal-value-tangent', {
         Y: function (v) { return y0 + (v - ya) / (yb - ya) * (y1 - y0); }
       };
     }
-    function frame(T, p, xa, xb, ya, yb, xlab, ylab, title) {
+    function frame(T, p, xa, xb, ya, yb, xlab, ylab, title, xoff) {
       ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.1;
       ctx.beginPath(); ctx.moveTo(p.X(xa), p.Y(ya)); ctx.lineTo(p.X(xb), p.Y(ya));
       ctx.moveTo(p.X(xa), p.Y(ya)); ctx.lineTo(p.X(xa), p.Y(yb)); ctx.stroke();
       ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody;
-      ctx.textAlign = 'center'; ctx.fillText(xlab, (p.X(xa) + p.X(xb)) / 2, p.Y(ya) + 30);
+      ctx.textAlign = 'center'; ctx.fillText(xlab, (p.X(xa) + p.X(xb)) / 2, p.Y(ya) + (xoff || 30));
       ctx.textAlign = 'left'; ctx.fillStyle = T.figInk; ctx.font = 'bold 12px ' + T.fontBody;
-      ctx.fillText(title, p.X(xa), p.Y(yb) - 8);
+      ctx.fillText(title, p.X(xa), p.Y(yb) - 6);
       ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody;
-      ctx.fillText(ylab, p.X(xa) - 4, p.Y(yb) - 22);
+      ctx.fillText(ylab, p.X(xa) - 4, p.Y(yb) - 25);
     }
     function ticks(T, p, xs, ys, fx, fy) {
       ctx.strokeStyle = T.figInk; ctx.lineWidth = 1; ctx.fillStyle = T.figMuted;
@@ -126,9 +126,9 @@ Sims.register('mj-marginal-value-tangent', {
 
       /* 위 칸: 접선 작도 */
       var topH = narrow ? H * 0.42 : H * 0.54;
-      var p1 = proj(56, topH - 44, W - 14, 30, XMIN, XMAX, 0, ymax);
+      var p1 = proj(56, topH - 52, W - 14, 48, XMIN, XMAX, 0, ymax);
       frame(T, p1, XMIN, XMAX, 0, ymax, '← 이동 시간 τ (분)      패치 체류 시간 t (분) →',
-            '누적 이득 g (개)', '접선 작도');
+            '누적 이득 g (개)', '접선 작도', 46);
       ctx.save(); ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.1;
       ctx.beginPath(); ctx.moveTo(p1.X(0), p1.Y(0)); ctx.lineTo(p1.X(0), p1.Y(ymax)); ctx.stroke(); ctx.restore();
       var xt = [-12, -8, -4, 0, 4, 8, 12];
@@ -137,7 +137,7 @@ Sims.register('mj-marginal-value-tangent', {
       curve(p1, function (t) { return gv(t, st.a, st.b); }, 0, XMAX, T.figAccent, 2.4);
       if (st.two) curve(p1, function (t) { return gv(t, st.a2, st.b2); }, 0, XMAX, T.figViolet, 2.2, [7, 4]);
 
-      function tangent(t0, a, b, col, lab) {
+      function tangent(t0, a, b, col, lab, row) {
         var g0 = gv(t0, a, b), sl = gp(t0, a, b);
         var xA, xB;
         if (st.two) { xA = Math.max(0, t0 - 2.2); xB = Math.min(XMAX, t0 + 2.8); }
@@ -149,22 +149,23 @@ Sims.register('mj-marginal-value-tangent', {
         dash(T, p1.X(t0), p1.Y(g0), p1.X(t0), p1.Y(0));
         dot(p1, t0, g0, col, T, 5);
         ctx.fillStyle = col; ctx.font = 'bold 11px ' + T.fontBody; ctx.textAlign = 'center';
-        ctx.fillText(lab, p1.X(t0), p1.Y(0) + 28);
+        ctx.fillText(lab, p1.X(t0), p1.Y(0) + 30 + 15 * (row || 0));
       }
       if (st.two) {
-        tangent(s.t1, st.a, st.b, T.figBlue, 't₁* = ' + s.t1.toFixed(2) + '분');
-        tangent(s.t2, st.a2, st.b2, T.figViolet, 't₂* = ' + s.t2.toFixed(2) + '분');
-        ctx.fillStyle = T.figInk; ctx.font = 'bold 11px ' + T.fontBody; ctx.textAlign = 'right';
-        ctx.fillText('두 접선의 기울기가 같다 (평행): R* = ' + s.R.toFixed(2) + ' 개/분', W - 16, 48);
+        tangent(s.t1, st.a, st.b, T.figBlue, 't₁* = ' + s.t1.toFixed(2) + '분', 0);
+        tangent(s.t2, st.a2, st.b2, T.figViolet, 't₂* = ' + s.t2.toFixed(2) + '분', 1);
+        ctx.fillStyle = T.figInk; ctx.font = 'bold 11px ' + T.fontBody; ctx.textAlign = 'left';
+        ctx.fillText('두 접선의 기울기가 같다 (평행): R* = ' + s.R.toFixed(2) + ' 개/분', p1.X(XMIN) + 6, p1.Y(ymax) + 26);
         ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody;
-        ctx.fillText('떠나는 기준은 패치 유형과 상관없이 하나다', W - 16, 64);
+        ctx.fillText('떠나는 기준은 패치 유형과 상관없이 하나다', p1.X(XMIN) + 6, p1.Y(ymax) + 42);
       } else {
         tangent(s.t1, st.a, st.b, T.figBlue, 't* = ' + s.t1.toFixed(2) + '분');
         dot(p1, -st.tau, 0, T.figBlue, T, 4.5);
         ctx.fillStyle = T.figBlue; ctx.font = 'bold 11px ' + T.fontBody; ctx.textAlign = 'center';
         ctx.fillText('(−τ, 0)', p1.X(-st.tau), p1.Y(0) - 10);
         ctx.fillStyle = T.figInk; ctx.textAlign = 'right';
-        ctx.fillText('접선 기울기 = R* = ' + s.R.toFixed(2) + ' 개/분', W - 16, 48);
+        ctx.textAlign = 'left';
+        ctx.fillText('접선 기울기 = R* = ' + s.R.toFixed(2) + ' 개/분', p1.X(XMIN) + 6, p1.Y(ymax) + 26);
       }
 
       /* 아래 두 칸 */
@@ -214,7 +215,9 @@ Sims.register('mj-marginal-value-tangent', {
       ctx.fillText('점선: 이론 √(bτ)', p3.X(0.4), p3.Y(11.2));
       if (!rec.length) {
         ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'center';
-        ctx.fillText('「이 값 기록」을 누르면 점이 쌓인다', (p3.X(0) + p3.X(12)) / 2, (p3.Y(0) + p3.Y(12)) / 2);
+        ctx.textAlign = 'left';
+        ctx.fillText('「이 값 기록」을 누르면', p3.X(0.4), p3.Y(9.5));
+        ctx.fillText('점이 쌓인다', p3.X(0.4), p3.Y(8.3));
       }
       rec.forEach(function (r) {
         if (r.t1 <= 12) dot(p3, Math.min(12, r.tau), r.t1, T.figBlue, T, 4);

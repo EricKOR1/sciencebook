@@ -60,7 +60,7 @@ Sims.register('mj-microhabitat-te-bench', {
       var T = api.tokens(), w = cv.w, h = cv.h;
       ctx.clearRect(0, 0, w, h);
       var narrow = w < 560;
-      var bandH = 52, sceneH = h - bandH - 28;
+      var bandH = 66, sceneH = h - bandH - 28;
       scene(T, 8, 6, w - 16, sceneH, narrow);
       band(T, 8, sceneH + 16, w - 16, bandH);
       var v = tes(st.t), p = pick(v), i, cnt = 0;
@@ -76,11 +76,11 @@ Sims.register('mj-microhabitat-te-bench', {
       ctx.fillStyle = T.figPanel; ctx.globalAlpha = 0.4; ctx.fillRect(x0, y0, w, h); ctx.globalAlpha = 1;
       ctx.strokeStyle = T.figLine; ctx.lineWidth = 1; ctx.strokeRect(x0 + 0.5, y0 + 0.5, w - 1, h - 1);
       var v = tes(st.t), p = pick(v);
-      var gy = y0 + h * 0.62, sw = w / 3;
+      var gy = y0 + h * 0.52, sw = w / 3;
       /* 해 */
       var day = S(st.t) > 0;
       var sx = x0 + w * (0.12 + 0.76 * Math.min(1, Math.max(0, (st.t - 6) / 12)));
-      var sy = y0 + h * 0.3 - (day ? h * 0.18 * Math.sin(Math.PI * (st.t - 6) / 12) : -h * 0.1);
+      var sy = y0 + h * 0.26 - (day ? h * 0.15 * Math.sin(Math.PI * (st.t - 6) / 12) : -h * 0.08);
       ctx.beginPath(); ctx.arc(sx, sy, 11, 0, 2 * Math.PI);
       ctx.fillStyle = day ? T.figSoftAmber : T.figPanel; ctx.fill();
       ctx.strokeStyle = day ? T.figAmber : T.figMuted; ctx.lineWidth = 1.6; ctx.stroke();
@@ -108,7 +108,7 @@ Sims.register('mj-microhabitat-te-bench', {
         }
         ctx.globalAlpha = 1;
         /* 온도계 */
-        var th = Math.min(96, h * 0.34), tx = cx, ty = y0 + h * 0.70;
+        var th = Math.min(80, h * 0.26), tx = cx, ty = y0 + h - 62 - Math.min(80, h * 0.26);
         var lo = 10, hi = 70, val = Math.max(lo, Math.min(hi, v[i]));
         ctx.fillStyle = T.figPanel; ctx.strokeStyle = T.figLine; ctx.lineWidth = 1.2;
         roundRect(tx - 8, ty, 16, th, 8); ctx.fill(); ctx.stroke();
@@ -119,26 +119,27 @@ Sims.register('mj-microhabitat-te-bench', {
         ctx.font = '600 13px ' + T.fontBody; ctx.fillStyle = T.figInk; ctx.textAlign = 'center';
         ctx.fillText(v[i].toFixed(1) + ' °C', tx, ty - 6);
         ctx.font = '12px ' + T.fontBody; ctx.fillStyle = T.figMuted;
-        ctx.fillText(names[i], tx, ty + th + 28);
-        if (v[i] > CTMAX) { ctx.fillStyle = T.figRed; ctx.font = '600 11px ' + T.fontBody; ctx.fillText('CTmax 넘음', tx, ty + th + 43); }
+        ctx.fillText(names[i], tx, ty + th + 27);
+        if (v[i] > CTMAX) { ctx.fillStyle = T.figRed; ctx.font = '600 11px ' + T.fontBody; ctx.fillText('CTmax 넘음', tx, ty + th + 41); }
         /* 동물 아이콘 */
         if (p === i) animal(T, cx, gy - 8, true);
       }
       if (p < 0) {
         animal(T, x0 + w / 2, gy - 8, false);
         ctx.font = '600 13px ' + T.fontBody; ctx.fillStyle = T.figMuted; ctx.textAlign = 'center';
-        ctx.fillText('활동 불가 — 어느 자리도 선호 범위에 들지 않는다', x0 + w / 2, gy - 34);
+        ctx.fillText('활동 불가 — 어느 자리도 선호 범위에 들지 않는다', x0 + w / 2, gy - 74);
       }
       ctx.font = '11px ' + T.fontBody; ctx.fillStyle = T.figMuted; ctx.textAlign = 'left';
-      ctx.fillText('선호 체온 32~38 °C · CTmax 43 °C · 굴은 하루 평균 기온으로 둔다', x0 + 8, y0 + h - 8);
+      ctx.fillText('선호 체온 32~38 °C · CTmax 43 °C · 굴은 하루 평균 기온으로 둔다', x0 + 8, y0 + h - 7);
     }
 
     function animal(T, x, y, ok) {
       ctx.fillStyle = ok ? T.figSoftGreen : T.figPanel;
       ctx.strokeStyle = ok ? T.figGreen : T.figMuted; ctx.lineWidth = 1.6;
-      ctx.beginPath(); ctx.ellipse(x, y, 15, 6.5, 0, 0, 2 * Math.PI); ctx.fill(); ctx.stroke();
-      ctx.beginPath(); ctx.ellipse(x - 16, y - 2, 6, 4.5, 0, 0, 2 * Math.PI); ctx.fill(); ctx.stroke();
-      ctx.beginPath(); ctx.moveTo(x + 14, y); ctx.lineTo(x + 28, y - 3); ctx.stroke();
+      ctx.beginPath(); ctx.ellipse(x, y, 18, 7.5, 0, 0, 2 * Math.PI); ctx.fill(); ctx.stroke();
+      ctx.beginPath(); ctx.ellipse(x - 19, y - 3, 7, 5.5, 0, 0, 2 * Math.PI); ctx.fill(); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(x + 17, y); ctx.lineTo(x + 32, y - 4); ctx.stroke();
+      ctx.beginPath(); ctx.arc(x - 21, y - 4, 1.3, 0, 2 * Math.PI); ctx.fillStyle = ok ? T.figGreen : T.figMuted; ctx.fill();
     }
 
     function roundRect(x, y, w, h, r) {
@@ -173,11 +174,11 @@ Sims.register('mj-microhabitat-te-bench', {
       ctx.beginPath(); ctx.moveTo(cx, by - 5); ctx.lineTo(cx, by + bh + 3); ctx.stroke();
       /* 범례 */
       ctx.textAlign = 'left';
-      var lx = L + 150;
+      var step = Math.min(96, (R - L) / 3), lx = L + Math.max(0, (R - L - step * 3) / 2);
       for (var j = 0; j < 3; j++) {
-        ctx.fillStyle = cols[j]; ctx.globalAlpha = 0.85; ctx.fillRect(lx, by + bh + 4, 12, 9); ctx.globalAlpha = 1;
-        ctx.fillStyle = T.figMuted; ctx.fillText(labs[j], lx + 16, by + bh + 13);
-        lx += 92;
+        ctx.fillStyle = cols[j]; ctx.globalAlpha = 0.85; ctx.fillRect(lx, by + bh + 19, 12, 9); ctx.globalAlpha = 1;
+        ctx.fillStyle = T.figMuted; ctx.fillText(labs[j], lx + 16, by + bh + 28);
+        lx += step;
       }
     }
 
