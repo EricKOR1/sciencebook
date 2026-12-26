@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" role="img" aria-labelledby="t-evol-5-distance-isolation d-evol-5-distance-isolation">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 580" role="img" aria-labelledby="t-evol-5-distance-isolation d-evol-5-distance-isolation">
   <title id="t-evol-5-distance-isolation">그림 진화생물학 5-4 유전 거리와 격리 강도</title>
   <desc id="d-evol-5-distance-isolation">본뜬 자료. 빈 동그라미는 이소 종 쌍, 채운 동그라미는 동소 종 쌍이다. 유전 거리가 클수록 두 격리가 모두 세지고, 접합 전 격리는 같은 거리에서 동소 쌍이 위쪽에 모인다. 접합 후 격리는 두 묶음이 겹치며 위로 볼록하게 자란다. 예제의 자료와는 다른 값으로 그렸다.</desc>
   <style>.evol-5-distance-isolation-t{font-size:14px;fill:var(--fig-ink)} .evol-5-distance-isolation-s{font-size:13px;fill:var(--fig-muted)} .evol-5-distance-isolation-b{font-size:14px;fill:var(--fig-ink);font-weight:600} .evol-5-distance-isolation-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .evol-5-distance-isolation-k{font-size:12px;fill:var(--fig-muted)} </style>
@@ -119,10 +119,12 @@
   <circle cx="557.17" cy="390.86" r="4.6" style="fill:var(--fig-ink);stroke:none;stroke-width:1"/>
   <circle cx="608.82" cy="382.11" r="4.6" style="fill:var(--fig-ink);stroke:none;stroke-width:1"/>
   <circle cx="668.51" cy="340.97" r="4.6" style="fill:var(--fig-ink);stroke:none;stroke-width:1"/>
-  <circle cx="470" cy="98" r="4.6" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.5"/>
-  <text x="482" y="103" text-anchor="start" class="evol-5-distance-isolation-k">이소 종 쌍</text>
-  <circle cx="570" cy="98" r="4.6" style="fill:var(--fig-ink);stroke:none;stroke-width:1"/>
-  <text x="582" y="103" text-anchor="start" class="evol-5-distance-isolation-k">동소 종 쌍</text>
-  <text x="470" y="120" text-anchor="start" class="evol-5-distance-isolation-k">추세선은 두 묶음 각각의 모식이다</text>
-  <text x="84" y="536" text-anchor="start" class="evol-5-distance-isolation-k">본뜬 자료 — 실제 관측 자료가 아니다.</text>
+  <circle cx="76" cy="552" r="4.6" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.5"/>
+  <text x="88" y="557" text-anchor="start" class="evol-5-distance-isolation-k">이소 종 쌍</text>
+  <circle cx="176" cy="552" r="4.6" style="fill:var(--fig-ink);stroke:none;stroke-width:1"/>
+  <text x="188" y="557" text-anchor="start" class="evol-5-distance-isolation-k">동소 종 쌍</text>
+  <line x1="276" y1="552" x2="306" y2="552" style="fill:none;stroke:var(--fig-muted);stroke-width:1.6;stroke-dasharray:5 4"/>
+  <line x1="276" y1="568" x2="306" y2="568" style="fill:none;stroke:var(--fig-muted);stroke-width:1.6"/>
+  <text x="314" y="557" text-anchor="start" class="evol-5-distance-isolation-k">추세선 — 두 묶음 각각의 모식</text>
+  <text x="540" y="557" text-anchor="start" class="evol-5-distance-isolation-k">본뜬 자료이며 관측 자료가 아니다</text>
 </svg>

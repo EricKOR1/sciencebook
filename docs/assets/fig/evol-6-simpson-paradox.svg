@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" role="img" aria-labelledby="t-evol-6-simpson-paradox d-evol-6-simpson-paradox">
+  <title id="t-evol-6-simpson-paradox">그림 진화생물학 6-11 심슨의 역설 — 두 집단에서 줄어드는데 전체에서는 는다</title>
+  <desc id="d-evol-6-simpson-paradox">왼쪽의 두 상자는 10마리씩인 두 집단이다. 채운 원이 이타형, 빈 원이 이기형이며 위 집단은 8대 2, 아래 집단은 2대 8 이다. 상자의 높이는 다음 세대 산출 16.4 와 11.6 에 비례한다. 두 집단 모두에서 이타형 비율이 떨어지지만, 오른쪽에서 둘을 합치면 전체 비율은 0.50 에서 0.53 으로 오른다. 아래 상자에 프라이스 분해의 두 항을 적었다.</desc>
+  <style>.evol-6-simpson-paradox-b{font-size:14px;fill:var(--fig-ink);font-weight:600} .evol-6-simpson-paradox-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .evol-6-simpson-paradox-k{font-size:12.5px;fill:var(--fig-muted)} .evol-6-simpson-paradox-bb{font-size:13px;fill:var(--fig-ink);font-weight:600} .evol-6-simpson-paradox-sg{font-size:13px;fill:var(--fig-green);font-weight:600}</style>
+  <text x="24" y="28" text-anchor="start" class="evol-6-simpson-paradox-h">부분과 전체의 방향이 어긋난다</text>
+  <rect x="24" y="62" width="268" height="150" rx="5" style="fill:var(--fig-paper);stroke:var(--fig-green);stroke-width:1.4"/>
+  <text x="158" y="84" text-anchor="middle" class="evol-6-simpson-paradox-b">집단 가 — 이타형 비율 0.8</text>
+  <circle cx="98" cy="112" r="10" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <circle cx="128" cy="112" r="10" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <circle cx="158" cy="112" r="10" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <circle cx="188" cy="112" r="10" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <circle cx="218" cy="112" r="10" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <circle cx="98" cy="140" r="10" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <circle cx="128" cy="140" r="10" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <circle cx="158" cy="140" r="10" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <circle cx="188" cy="140" r="10" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.8"/>
+  <circle cx="218" cy="140" r="10" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.8"/>
+  <text x="158" y="182" text-anchor="middle" class="evol-6-simpson-paradox-k">집단 안: 0.8 → 0.78 (줄어듦)</text>
+  <text x="158" y="204" text-anchor="middle" class="evol-6-simpson-paradox-sg">다음 세대 산출 16.4</text>
+  <rect x="24" y="232" width="268" height="106" rx="5" style="fill:var(--fig-paper);stroke:var(--fig-muted);stroke-width:1.4"/>
+  <text x="158" y="252" text-anchor="middle" class="evol-6-simpson-paradox-b">집단 나 — 이타형 비율 0.2</text>
+  <circle cx="98" cy="272" r="10" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <circle cx="128" cy="272" r="10" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <circle cx="158" cy="272" r="10" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.8"/>
+  <circle cx="188" cy="272" r="10" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.8"/>
+  <circle cx="218" cy="272" r="10" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.8"/>
+  <circle cx="98" cy="296" r="10" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.8"/>
+  <circle cx="128" cy="296" r="10" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.8"/>
+  <circle cx="158" cy="296" r="10" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.8"/>
+  <circle cx="188" cy="296" r="10" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.8"/>
+  <circle cx="218" cy="296" r="10" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.8"/>
+  <text x="158" y="328" text-anchor="middle" class="evol-6-simpson-paradox-k">집단 안: 0.2 → 0.17 (줄어듦)   산출 11.6</text>
+  <text x="158" y="356" text-anchor="middle" class="evol-6-simpson-paradox-k">상자의 높이는 산출에 비례한다</text>
+  <line x1="300" y1="200" x2="346" y2="200" style="fill:none;stroke:var(--fig-ink);stroke-width:2.4;stroke-linecap:butt"/>
+  <polygon points="356,200 346,204.2 346,195.8" style="fill:var(--fig-ink);stroke:none"/>
+  <text x="328" y="190" text-anchor="middle" class="evol-6-simpson-paradox-bb">합치면</text>
+  <rect x="368" y="62" width="332" height="276" rx="5" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.4"/>
+  <text x="534" y="84" text-anchor="middle" class="evol-6-simpson-paradox-b">두 집단을 합친 전체</text>
+  <circle cx="420" cy="118" r="11" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <circle cx="468" cy="118" r="11" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <circle cx="516" cy="118" r="11" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <circle cx="564" cy="118" r="11" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <circle cx="612" cy="118" r="11" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <circle cx="420" cy="152" r="11" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <circle cx="468" cy="152" r="11" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <circle cx="516" cy="152" r="11" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <circle cx="564" cy="152" r="11" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <circle cx="612" cy="152" r="11" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <circle cx="420" cy="186" r="11" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.8"/>
+  <circle cx="468" cy="186" r="11" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.8"/>
+  <circle cx="516" cy="186" r="11" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.8"/>
+  <circle cx="564" cy="186" r="11" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.8"/>
+  <circle cx="612" cy="186" r="11" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.8"/>
+  <circle cx="420" cy="220" r="11" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.8"/>
+  <circle cx="468" cy="220" r="11" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.8"/>
+  <circle cx="516" cy="220" r="11" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.8"/>
+  <circle cx="564" cy="220" r="11" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.8"/>
+  <circle cx="612" cy="220" r="11" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.8"/>
+  <text x="534" y="276" text-anchor="middle" class="evol-6-simpson-paradox-b">이타형 비율 0.50  →  0.5286</text>
+  <text x="534" y="300" text-anchor="middle" class="evol-6-simpson-paradox-sg">전체에서는 늘었다</text>
+  <text x="534" y="324" text-anchor="middle" class="evol-6-simpson-paradox-k">이타형이 많은 집단이 더 많은 자손을 내놓기 때문</text>
+  <circle cx="392" cy="364" r="10" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <text x="408" y="368" text-anchor="start" class="evol-6-simpson-paradox-k">이타형</text>
+  <circle cx="492" cy="364" r="10" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.8"/>
+  <text x="508" y="368" text-anchor="start" class="evol-6-simpson-paradox-k">이기형</text>
+  <rect x="24" y="384" width="676" height="46" rx="5" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
+  <text x="362" y="404" text-anchor="middle" class="evol-6-simpson-paradox-b">프라이스 분해   집단 사이 +0.0514   집단 안 −0.0229   합 +0.0286</text>
+  <text x="362" y="422" text-anchor="middle" class="evol-6-simpson-paradox-k">집단 사이 변이를 만드는 것이 혈연 구조와 제한된 분산이다.</text>
+</svg>

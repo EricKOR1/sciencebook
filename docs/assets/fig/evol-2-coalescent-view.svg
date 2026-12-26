@@ -1,0 +1,265 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 442" role="img" aria-labelledby="t-evol-2-coalescent-view d-evol-2-coalescent-view">
+  <title id="t-evol-2-coalescent-view">그림 진화생물학 2-6 라이트–피셔 모형과 융합 나무 — 같은 과정, 다른 시선</title>
+  <desc id="d-evol-2-coalescent-view">왼쪽은 세대마다 유전자 복사본 열 개를 무작위로 잇는 라이트–피셔 모형이다. 맨 아래에서 고른 표본 세 개의 조상 계보만 굵게 강조하고 나머지 연결선은 아주 연하게 그렸다. 오른쪽은 그 계보만 떼어 낸 융합 나무로, 두 구간의 이름과 평균 길이를 적었다. 왼쪽에서는 집단 전체의 복사본을 다 따라가야 하지만 오른쪽에서는 표본의 선만 따라가면 된다.</desc>
+  <style>
+    .evol-2-coalescent-view-lbl{font-size:15px;fill:var(--fig-ink)}
+    .evol-2-coalescent-view-sm{font-size:13px;fill:var(--fig-muted)}
+    .evol-2-coalescent-view-hd{font-size:15px;fill:var(--fig-ink);font-weight:700}
+    .evol-2-coalescent-view-ink{fill:var(--fig-ink)} .evol-2-coalescent-view-mut{fill:var(--fig-muted)}
+    .evol-2-coalescent-view-none{fill:none}
+  </style>
+  <text x="16.0" y="24.0" text-anchor="start" class="evol-2-coalescent-view-hd">(가) 앞으로 보는 모형 — 라이트–피셔</text>
+  <text x="402.0" y="24.0" text-anchor="start" class="evol-2-coalescent-view-hd">(나) 거꾸로 보는 모형 — 융합 나무</text>
+  <line x1="388.0" y1="36.0" x2="388.0" y2="432.0" style="stroke:var(--fig-line);stroke-width:1.2;stroke-dasharray:4 5"/>
+  <line x1="144.0" y1="54.0" x2="54.0" y2="86.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="174.0" y1="54.0" x2="84.0" y2="86.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="84.0" y1="54.0" x2="114.0" y2="86.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="234.0" y1="54.0" x2="144.0" y2="86.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="264.0" y1="54.0" x2="174.0" y2="86.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="114.0" y1="54.0" x2="204.0" y2="86.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="84.0" y1="54.0" x2="234.0" y2="86.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="84.0" y1="54.0" x2="264.0" y2="86.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="54.0" y1="54.0" x2="294.0" y2="86.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="234.0" y1="54.0" x2="324.0" y2="86.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="294.0" y1="86.0" x2="54.0" y2="118.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="174.0" y1="86.0" x2="84.0" y2="118.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="54.0" y1="86.0" x2="114.0" y2="118.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="144.0" y1="86.0" x2="144.0" y2="118.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="294.0" y1="86.0" x2="174.0" y2="118.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="294.0" y1="86.0" x2="204.0" y2="118.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="204.0" y1="86.0" x2="234.0" y2="118.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="174.0" y1="86.0" x2="264.0" y2="118.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="114.0" y1="86.0" x2="294.0" y2="118.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="84.0" y1="86.0" x2="324.0" y2="118.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="174.0" y1="118.0" x2="54.0" y2="150.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="144.0" y1="118.0" x2="84.0" y2="150.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="54.0" y1="118.0" x2="114.0" y2="150.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="174.0" y1="118.0" x2="144.0" y2="150.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="174.0" y1="118.0" x2="174.0" y2="150.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="144.0" y1="118.0" x2="204.0" y2="150.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="114.0" y1="118.0" x2="234.0" y2="150.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="174.0" y1="118.0" x2="264.0" y2="150.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="174.0" y1="118.0" x2="294.0" y2="150.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="204.0" y1="118.0" x2="324.0" y2="150.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="84.0" y1="150.0" x2="54.0" y2="182.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="324.0" y1="150.0" x2="84.0" y2="182.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="204.0" y1="150.0" x2="114.0" y2="182.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="234.0" y1="150.0" x2="144.0" y2="182.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="294.0" y1="150.0" x2="174.0" y2="182.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="144.0" y1="150.0" x2="204.0" y2="182.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="114.0" y1="150.0" x2="234.0" y2="182.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="144.0" y1="150.0" x2="264.0" y2="182.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="264.0" y1="150.0" x2="294.0" y2="182.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="174.0" y1="150.0" x2="324.0" y2="182.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="84.0" y1="182.0" x2="54.0" y2="214.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="294.0" y1="182.0" x2="84.0" y2="214.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="174.0" y1="182.0" x2="114.0" y2="214.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="54.0" y1="182.0" x2="144.0" y2="214.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="174.0" y1="182.0" x2="174.0" y2="214.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="324.0" y1="182.0" x2="204.0" y2="214.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="174.0" y1="182.0" x2="234.0" y2="214.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="294.0" y1="182.0" x2="264.0" y2="214.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="144.0" y1="182.0" x2="294.0" y2="214.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="234.0" y1="182.0" x2="324.0" y2="214.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="234.0" y1="214.0" x2="54.0" y2="246.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="324.0" y1="214.0" x2="84.0" y2="246.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="174.0" y1="214.0" x2="114.0" y2="246.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="234.0" y1="214.0" x2="144.0" y2="246.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="264.0" y1="214.0" x2="174.0" y2="246.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="114.0" y1="214.0" x2="204.0" y2="246.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="144.0" y1="214.0" x2="234.0" y2="246.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="174.0" y1="214.0" x2="264.0" y2="246.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="174.0" y1="214.0" x2="294.0" y2="246.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="54.0" y1="214.0" x2="324.0" y2="246.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="84.0" y1="246.0" x2="54.0" y2="278.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="54.0" y1="246.0" x2="84.0" y2="278.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="264.0" y1="246.0" x2="114.0" y2="278.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="174.0" y1="246.0" x2="144.0" y2="278.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="294.0" y1="246.0" x2="174.0" y2="278.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="294.0" y1="246.0" x2="204.0" y2="278.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="264.0" y1="246.0" x2="234.0" y2="278.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="204.0" y1="246.0" x2="264.0" y2="278.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="114.0" y1="246.0" x2="294.0" y2="278.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="144.0" y1="246.0" x2="324.0" y2="278.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="84.0" y1="278.0" x2="54.0" y2="310.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="234.0" y1="278.0" x2="84.0" y2="310.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="144.0" y1="278.0" x2="114.0" y2="310.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="264.0" y1="278.0" x2="144.0" y2="310.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="174.0" y1="278.0" x2="174.0" y2="310.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="114.0" y1="278.0" x2="204.0" y2="310.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="204.0" y1="278.0" x2="234.0" y2="310.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="234.0" y1="278.0" x2="264.0" y2="310.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="324.0" y1="278.0" x2="294.0" y2="310.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="204.0" y1="278.0" x2="324.0" y2="310.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="294.0" y1="310.0" x2="54.0" y2="342.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="144.0" y1="310.0" x2="84.0" y2="342.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="204.0" y1="310.0" x2="114.0" y2="342.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="84.0" y1="310.0" x2="144.0" y2="342.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="54.0" y1="310.0" x2="174.0" y2="342.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="144.0" y1="310.0" x2="204.0" y2="342.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="174.0" y1="310.0" x2="234.0" y2="342.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="324.0" y1="310.0" x2="264.0" y2="342.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="324.0" y1="310.0" x2="294.0" y2="342.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="144.0" y1="310.0" x2="324.0" y2="342.0" style="stroke:var(--fig-line);stroke-width:1;opacity:0.35"/>
+  <line x1="144.0" y1="310.0" x2="84.0" y2="342.0" style="stroke:var(--fig-blue);stroke-width:2.6"/>
+  <line x1="54.0" y1="310.0" x2="174.0" y2="342.0" style="stroke:var(--fig-blue);stroke-width:2.6"/>
+  <line x1="324.0" y1="310.0" x2="294.0" y2="342.0" style="stroke:var(--fig-blue);stroke-width:2.6"/>
+  <line x1="264.0" y1="278.0" x2="144.0" y2="310.0" style="stroke:var(--fig-blue);stroke-width:2.6"/>
+  <line x1="84.0" y1="278.0" x2="54.0" y2="310.0" style="stroke:var(--fig-blue);stroke-width:2.6"/>
+  <line x1="204.0" y1="278.0" x2="324.0" y2="310.0" style="stroke:var(--fig-blue);stroke-width:2.6"/>
+  <line x1="204.0" y1="246.0" x2="264.0" y2="278.0" style="stroke:var(--fig-blue);stroke-width:2.6"/>
+  <line x1="54.0" y1="246.0" x2="84.0" y2="278.0" style="stroke:var(--fig-blue);stroke-width:2.6"/>
+  <line x1="294.0" y1="246.0" x2="204.0" y2="278.0" style="stroke:var(--fig-blue);stroke-width:2.6"/>
+  <line x1="114.0" y1="214.0" x2="204.0" y2="246.0" style="stroke:var(--fig-blue);stroke-width:2.6"/>
+  <line x1="234.0" y1="214.0" x2="54.0" y2="246.0" style="stroke:var(--fig-blue);stroke-width:2.6"/>
+  <line x1="174.0" y1="214.0" x2="294.0" y2="246.0" style="stroke:var(--fig-blue);stroke-width:2.6"/>
+  <line x1="174.0" y1="182.0" x2="114.0" y2="214.0" style="stroke:var(--fig-blue);stroke-width:2.6"/>
+  <line x1="174.0" y1="182.0" x2="234.0" y2="214.0" style="stroke:var(--fig-blue);stroke-width:2.6"/>
+  <line x1="174.0" y1="182.0" x2="174.0" y2="214.0" style="stroke:var(--fig-blue);stroke-width:2.6"/>
+  <line x1="294.0" y1="150.0" x2="174.0" y2="182.0" style="stroke:var(--fig-blue);stroke-width:2.6"/>
+  <line x1="294.0" y1="150.0" x2="174.0" y2="182.0" style="stroke:var(--fig-blue);stroke-width:2.6"/>
+  <line x1="294.0" y1="150.0" x2="174.0" y2="182.0" style="stroke:var(--fig-blue);stroke-width:2.6"/>
+  <line x1="174.0" y1="118.0" x2="294.0" y2="150.0" style="stroke:var(--fig-blue);stroke-width:2.6"/>
+  <line x1="174.0" y1="118.0" x2="294.0" y2="150.0" style="stroke:var(--fig-blue);stroke-width:2.6"/>
+  <line x1="174.0" y1="118.0" x2="294.0" y2="150.0" style="stroke:var(--fig-blue);stroke-width:2.6"/>
+  <line x1="294.0" y1="86.0" x2="174.0" y2="118.0" style="stroke:var(--fig-blue);stroke-width:2.6"/>
+  <line x1="294.0" y1="86.0" x2="174.0" y2="118.0" style="stroke:var(--fig-blue);stroke-width:2.6"/>
+  <line x1="294.0" y1="86.0" x2="174.0" y2="118.0" style="stroke:var(--fig-blue);stroke-width:2.6"/>
+  <line x1="54.0" y1="54.0" x2="294.0" y2="86.0" style="stroke:var(--fig-blue);stroke-width:2.6"/>
+  <line x1="54.0" y1="54.0" x2="294.0" y2="86.0" style="stroke:var(--fig-blue);stroke-width:2.6"/>
+  <line x1="54.0" y1="54.0" x2="294.0" y2="86.0" style="stroke:var(--fig-blue);stroke-width:2.6"/>
+  <circle cx="54.0" cy="54.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="84.0" cy="54.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="114.0" cy="54.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="144.0" cy="54.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="174.0" cy="54.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="204.0" cy="54.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="234.0" cy="54.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="264.0" cy="54.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="294.0" cy="54.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="324.0" cy="54.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="54.0" cy="86.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="84.0" cy="86.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="114.0" cy="86.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="144.0" cy="86.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="174.0" cy="86.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="204.0" cy="86.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="234.0" cy="86.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="264.0" cy="86.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="294.0" cy="86.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="324.0" cy="86.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="54.0" cy="118.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="84.0" cy="118.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="114.0" cy="118.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="144.0" cy="118.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="174.0" cy="118.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="204.0" cy="118.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="234.0" cy="118.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="264.0" cy="118.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="294.0" cy="118.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="324.0" cy="118.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="54.0" cy="150.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="84.0" cy="150.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="114.0" cy="150.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="144.0" cy="150.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="174.0" cy="150.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="204.0" cy="150.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="234.0" cy="150.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="264.0" cy="150.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="294.0" cy="150.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="324.0" cy="150.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="54.0" cy="182.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="84.0" cy="182.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="114.0" cy="182.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="144.0" cy="182.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="174.0" cy="182.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="204.0" cy="182.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="234.0" cy="182.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="264.0" cy="182.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="294.0" cy="182.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="324.0" cy="182.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="54.0" cy="214.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="84.0" cy="214.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="114.0" cy="214.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="144.0" cy="214.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="174.0" cy="214.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="204.0" cy="214.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="234.0" cy="214.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="264.0" cy="214.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="294.0" cy="214.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="324.0" cy="214.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="54.0" cy="246.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="84.0" cy="246.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="114.0" cy="246.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="144.0" cy="246.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="174.0" cy="246.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="204.0" cy="246.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="234.0" cy="246.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="264.0" cy="246.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="294.0" cy="246.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="324.0" cy="246.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="54.0" cy="278.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="84.0" cy="278.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="114.0" cy="278.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="144.0" cy="278.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="174.0" cy="278.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="204.0" cy="278.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="234.0" cy="278.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="264.0" cy="278.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="294.0" cy="278.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="324.0" cy="278.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="54.0" cy="310.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="84.0" cy="310.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="114.0" cy="310.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="144.0" cy="310.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="174.0" cy="310.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="204.0" cy="310.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="234.0" cy="310.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="264.0" cy="310.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="294.0" cy="310.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="324.0" cy="310.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="54.0" cy="342.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="84.0" cy="342.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="114.0" cy="342.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="144.0" cy="342.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="174.0" cy="342.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="204.0" cy="342.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="234.0" cy="342.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="264.0" cy="342.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="294.0" cy="342.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="324.0" cy="342.0" r="6.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.1"/>
+  <circle cx="84.0" cy="342.0" r="6.50" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:2"/>
+  <circle cx="174.0" cy="342.0" r="6.50" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:2"/>
+  <circle cx="294.0" cy="342.0" r="6.50" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:2"/>
+  <text x="16.0" y="372.0" text-anchor="start" class="evol-2-coalescent-view-sm">표본 세 개(굵게 그린 동그라미)</text>
+  <line x1="26.0" y1="342.0" x2="26.0" y2="61.0" style="stroke:var(--fig-muted);stroke-width:1.6"/>
+  <path d="M26.00 54.00 L30.51 61.50 L21.49 61.50 Z" style="fill:var(--fig-muted)"/>
+  <text x="20.0" y="44.0" text-anchor="middle" class="evol-2-coalescent-view-sm">과거로</text>
+  <text x="16.0" y="414.0" text-anchor="start" class="evol-2-coalescent-view-lbl" style="font-weight:700">따라갈 선: 2N 개</text>
+  <line x1="432.0" y1="324.0" x2="432.0" y2="260.5" style="stroke:var(--fig-blue);stroke-width:2.6"/>
+  <line x1="530.0" y1="324.0" x2="530.0" y2="260.5" style="stroke:var(--fig-blue);stroke-width:2.6"/>
+  <line x1="432.0" y1="260.5" x2="530.0" y2="260.5" style="stroke:var(--fig-blue);stroke-width:2.6"/>
+  <line x1="481.0" y1="260.5" x2="481.0" y2="70.0" style="stroke:var(--fig-blue);stroke-width:2.6"/>
+  <line x1="628.0" y1="324.0" x2="628.0" y2="70.0" style="stroke:var(--fig-blue);stroke-width:2.6"/>
+  <line x1="481.0" y1="70.0" x2="628.0" y2="70.0" style="stroke:var(--fig-blue);stroke-width:2.6"/>
+  <circle cx="432.0" cy="334.0" r="6.50" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:2"/>
+  <circle cx="530.0" cy="334.0" r="6.50" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:2"/>
+  <circle cx="628.0" cy="334.0" r="6.50" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:2"/>
+  <circle cx="554.5" cy="70.0" r="5.00" style="fill:var(--fig-ink)"/>
+  <text x="544.5" y="60.0" text-anchor="end" class="evol-2-coalescent-view-sm">가장 가까운 공통 조상</text>
+  <line x1="676.0" y1="324.0" x2="676.0" y2="260.5" style="stroke:var(--fig-muted);stroke-width:1.4"/>
+  <line x1="670.0" y1="324.0" x2="682.0" y2="324.0" style="stroke:var(--fig-muted);stroke-width:1.4"/>
+  <line x1="670.0" y1="260.5" x2="682.0" y2="260.5" style="stroke:var(--fig-muted);stroke-width:1.4"/>
+  <text x="690.0" y="296.2" text-anchor="middle" class="evol-2-coalescent-view-lbl">T3</text>
+  <line x1="676.0" y1="260.5" x2="676.0" y2="70.0" style="stroke:var(--fig-muted);stroke-width:1.4"/>
+  <line x1="670.0" y1="70.0" x2="682.0" y2="70.0" style="stroke:var(--fig-muted);stroke-width:1.4"/>
+  <text x="690.0" y="169.2" text-anchor="middle" class="evol-2-coalescent-view-lbl">T2</text>
+  <text x="402.0" y="296.2" text-anchor="start" class="evol-2-coalescent-view-sm">평균 4N/6</text>
+  <text x="402.0" y="169.2" text-anchor="start" class="evol-2-coalescent-view-sm">평균 2N</text>
+  <text x="402.0" y="358.0" text-anchor="start" class="evol-2-coalescent-view-sm">마지막 한 걸음이 나머지 전부보다 길다</text>
+  <text x="402.0" y="414.0" text-anchor="start" class="evol-2-coalescent-view-lbl" style="font-weight:700">따라갈 선: 3 개</text>
+  <line x1="352.0" y1="230.0" x2="387.0" y2="230.0" style="stroke:var(--fig-ink);stroke-width:2.2"/>
+  <path d="M396.00 230.00 L386.36 235.80 L386.36 224.20 Z" style="fill:var(--fig-ink)"/>
+  <text x="374.0" y="212.0" text-anchor="middle" class="evol-2-coalescent-view-sm">같은 과정,</text>
+  <text x="374.0" y="254.0" text-anchor="middle" class="evol-2-coalescent-view-sm">다른 시선</text>
+</svg>

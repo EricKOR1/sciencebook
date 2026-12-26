@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 474" role="img" aria-labelledby="t-evol-6-q-runaway-cost-plane d-evol-6-q-runaway-cost-plane">
+  <title id="t-evol-6-q-runaway-cost-plane">그림 진화생물학 6-18 문제 17의 풀이 — 비용이 평형선을 한 점으로 줄인다</title>
+  <desc id="d-evol-6-q-runaway-cost-plane">가로축은 암컷 선호의 평균, 세로축은 수컷 형질의 평균으로 본문 ⑤ 와 같은 평면이다. 왼쪽은 선호에 비용이 없을 때로, 기울기 2 인 직선 전체가 평형이고 그 위를 유전적 부동이 양쪽으로 떠돈다. 오른쪽은 선호에 비용이 있을 때로, 같은 직선을 옅게 그리고 원점 한 곳에만 평형점이 남으며 평면 전체의 화살표가 그 점으로 모인다. 아래에 동차 연립식의 행렬식이 0 이 아니라는 조건과 거기서 나오는 결론을 적었다.</desc>
+  <style>.evol-6-q-runaway-cost-plane-b{font-size:14px;fill:var(--fig-ink);font-weight:600} .evol-6-q-runaway-cost-plane-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .evol-6-q-runaway-cost-plane-k{font-size:12.5px;fill:var(--fig-muted)} .evol-6-q-runaway-cost-plane-bb{font-size:13px;fill:var(--fig-ink);font-weight:600} .evol-6-q-runaway-cost-plane-sv{font-size:13px;fill:var(--fig-violet);font-weight:600}</style>
+  <text x="24" y="28" text-anchor="start" class="evol-6-q-runaway-cost-plane-h">선호에 비용이 붙으면 평형선이 점으로 줄어든다</text>
+  <text x="200" y="56" text-anchor="middle" class="evol-6-q-runaway-cost-plane-b">가. 비용 없는 선호</text>
+  <rect x="70" y="66" width="260" height="234" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <line x1="70" y1="300" x2="330" y2="300" style="fill:none;stroke:var(--fig-ink);stroke-width:1.3"/>
+  <line x1="70" y1="300" x2="70" y2="66" style="fill:none;stroke:var(--fig-ink);stroke-width:1.3"/>
+  <line x1="70" y1="300" x2="70" y2="305" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="70" y="319" text-anchor="middle" class="evol-6-q-runaway-cost-plane-k">0</text>
+  <line x1="135" y1="300" x2="135" y2="305" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="135" y="319" text-anchor="middle" class="evol-6-q-runaway-cost-plane-k">1</text>
+  <line x1="200" y1="300" x2="200" y2="305" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="200" y="319" text-anchor="middle" class="evol-6-q-runaway-cost-plane-k">2</text>
+  <line x1="265" y1="300" x2="265" y2="305" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="265" y="319" text-anchor="middle" class="evol-6-q-runaway-cost-plane-k">3</text>
+  <line x1="330" y1="300" x2="330" y2="305" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="330" y="319" text-anchor="middle" class="evol-6-q-runaway-cost-plane-k">4</text>
+  <line x1="65" y1="300" x2="70" y2="300" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="61" y="304" text-anchor="end" class="evol-6-q-runaway-cost-plane-k">0</text>
+  <line x1="65" y1="241.5" x2="70" y2="241.5" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="61" y="245.5" text-anchor="end" class="evol-6-q-runaway-cost-plane-k">2</text>
+  <line x1="65" y1="183" x2="70" y2="183" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="61" y="187" text-anchor="end" class="evol-6-q-runaway-cost-plane-k">4</text>
+  <line x1="65" y1="124.5" x2="70" y2="124.5" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="61" y="128.5" text-anchor="end" class="evol-6-q-runaway-cost-plane-k">6</text>
+  <line x1="65" y1="66" x2="70" y2="66" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="61" y="70" text-anchor="end" class="evol-6-q-runaway-cost-plane-k">8</text>
+  <text x="200" y="338" text-anchor="middle" class="evol-6-q-runaway-cost-plane-k">암컷 선호 평균 p</text>
+  <text x="28" y="183" text-anchor="middle" class="evol-6-q-runaway-cost-plane-k" transform="rotate(-90 28 183)">수컷 형질 평균 z</text>
+  <line x1="70" y1="300" x2="330" y2="66" style="fill:none;stroke:var(--fig-ink);stroke-width:3.2"/>
+  <text x="83" y="142.05" text-anchor="start" class="evol-6-q-runaway-cost-plane-bb">직선 전체가 평형</text>
+  <line x1="129.4" y1="261.4" x2="146.297" y2="246.193" data-arrow="free-0p8-1" style="fill:none;stroke:var(--fig-violet);stroke-width:2.2;stroke-linecap:butt"/>
+  <polygon points="151.5,241.51 148.264,248.378 144.33,244.007" style="fill:var(--fig-violet);stroke:none"/>
+  <line x1="114.6" y1="245" x2="97.7031" y2="260.207" data-arrow="free-0p8--1" style="fill:none;stroke:var(--fig-violet);stroke-width:2.2;stroke-linecap:butt"/>
+  <polygon points="92.5,264.89 95.7363,258.022 99.6698,262.393" style="fill:var(--fig-violet);stroke:none"/>
+  <line x1="181.4" y1="214.6" x2="198.297" y2="199.393" data-arrow="free-1p6-1" style="fill:none;stroke:var(--fig-violet);stroke-width:2.2;stroke-linecap:butt"/>
+  <polygon points="203.5,194.71 200.264,201.578 196.33,197.207" style="fill:var(--fig-violet);stroke:none"/>
+  <line x1="166.6" y1="198.2" x2="149.703" y2="213.407" data-arrow="free-1p6--1" style="fill:none;stroke:var(--fig-violet);stroke-width:2.2;stroke-linecap:butt"/>
+  <polygon points="144.5,218.09 147.736,211.222 151.67,215.593" style="fill:var(--fig-violet);stroke:none"/>
+  <line x1="233.4" y1="167.8" x2="250.297" y2="152.593" data-arrow="free-2p4-1" style="fill:none;stroke:var(--fig-violet);stroke-width:2.2;stroke-linecap:butt"/>
+  <polygon points="255.5,147.91 252.264,154.778 248.33,150.407" style="fill:var(--fig-violet);stroke:none"/>
+  <line x1="218.6" y1="151.4" x2="201.703" y2="166.607" data-arrow="free-2p4--1" style="fill:none;stroke:var(--fig-violet);stroke-width:2.2;stroke-linecap:butt"/>
+  <polygon points="196.5,171.29 199.736,164.422 203.67,168.793" style="fill:var(--fig-violet);stroke:none"/>
+  <line x1="285.4" y1="121" x2="302.297" y2="105.793" data-arrow="free-3p2-1" style="fill:none;stroke:var(--fig-violet);stroke-width:2.2;stroke-linecap:butt"/>
+  <polygon points="307.5,101.11 304.264,107.978 300.33,103.607" style="fill:var(--fig-violet);stroke:none"/>
+  <line x1="270.6" y1="104.6" x2="253.703" y2="119.807" data-arrow="free-3p2--1" style="fill:none;stroke:var(--fig-violet);stroke-width:2.2;stroke-linecap:butt"/>
+  <polygon points="248.5,124.49 251.736,117.622 255.67,121.993" style="fill:var(--fig-violet);stroke:none"/>
+  <text x="206.5" y="264.9" text-anchor="middle" class="evol-6-q-runaway-cost-plane-sv">부동이 선 위를 떠돈다</text>
+  <text x="206.5" y="284.9" text-anchor="middle" class="evol-6-q-runaway-cost-plane-k">선 위에서는 선택이 0</text>
+  <text x="560" y="56" text-anchor="middle" class="evol-6-q-runaway-cost-plane-b">나. 비용 있는 선호</text>
+  <rect x="430" y="66" width="260" height="234" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <line x1="430" y1="300" x2="690" y2="300" style="fill:none;stroke:var(--fig-ink);stroke-width:1.3"/>
+  <line x1="430" y1="300" x2="430" y2="66" style="fill:none;stroke:var(--fig-ink);stroke-width:1.3"/>
+  <line x1="430" y1="300" x2="430" y2="305" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="430" y="319" text-anchor="middle" class="evol-6-q-runaway-cost-plane-k">0</text>
+  <line x1="495" y1="300" x2="495" y2="305" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="495" y="319" text-anchor="middle" class="evol-6-q-runaway-cost-plane-k">1</text>
+  <line x1="560" y1="300" x2="560" y2="305" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="560" y="319" text-anchor="middle" class="evol-6-q-runaway-cost-plane-k">2</text>
+  <line x1="625" y1="300" x2="625" y2="305" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="625" y="319" text-anchor="middle" class="evol-6-q-runaway-cost-plane-k">3</text>
+  <line x1="690" y1="300" x2="690" y2="305" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="690" y="319" text-anchor="middle" class="evol-6-q-runaway-cost-plane-k">4</text>
+  <line x1="425" y1="300" x2="430" y2="300" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="421" y="304" text-anchor="end" class="evol-6-q-runaway-cost-plane-k">0</text>
+  <line x1="425" y1="241.5" x2="430" y2="241.5" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="421" y="245.5" text-anchor="end" class="evol-6-q-runaway-cost-plane-k">2</text>
+  <line x1="425" y1="183" x2="430" y2="183" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="421" y="187" text-anchor="end" class="evol-6-q-runaway-cost-plane-k">4</text>
+  <line x1="425" y1="124.5" x2="430" y2="124.5" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="421" y="128.5" text-anchor="end" class="evol-6-q-runaway-cost-plane-k">6</text>
+  <line x1="425" y1="66" x2="430" y2="66" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="421" y="70" text-anchor="end" class="evol-6-q-runaway-cost-plane-k">8</text>
+  <text x="560" y="338" text-anchor="middle" class="evol-6-q-runaway-cost-plane-k">암컷 선호 평균 p</text>
+  <text x="388" y="183" text-anchor="middle" class="evol-6-q-runaway-cost-plane-k" transform="rotate(-90 388 183)">수컷 형질 평균 z</text>
+  <line x1="430" y1="300" x2="690" y2="66" style="fill:none;stroke:var(--fig-line);stroke-width:1.6;stroke-dasharray:5 4"/>
+  <line x1="482" y1="253.2" x2="468.621" y2="255.006" data-arrow="cost-1-1" style="fill:none;stroke:var(--fig-teal);stroke-width:1.8;stroke-linecap:butt"/>
+  <polygon points="462.18,255.876 468.256,252.301 468.987,257.712" style="fill:var(--fig-teal);stroke:none"/>
+  <line x1="482" y1="206.4" x2="472.232" y2="215.719" data-arrow="cost-1-2" style="fill:none;stroke:var(--fig-teal);stroke-width:1.8;stroke-linecap:butt"/>
+  <polygon points="467.529,220.205 470.348,213.743 474.116,217.694" style="fill:var(--fig-teal);stroke:none"/>
+  <line x1="482" y1="159.6" x2="473.18" y2="169.82" data-arrow="cost-1-3" style="fill:none;stroke:var(--fig-teal);stroke-width:1.8;stroke-linecap:butt"/>
+  <polygon points="468.933,174.741 471.113,168.037 475.247,171.604" style="fill:var(--fig-teal);stroke:none"/>
+  <line x1="482" y1="112.8" x2="473.574" y2="123.348" data-arrow="cost-1-4" style="fill:none;stroke:var(--fig-teal);stroke-width:1.8;stroke-linecap:butt"/>
+  <polygon points="469.517,128.426 471.441,121.644 475.707,125.052" style="fill:var(--fig-teal);stroke:none"/>
+  <line x1="534" y1="253.2" x2="530.695" y2="240.111" data-arrow="cost-2-1" style="fill:none;stroke:var(--fig-teal);stroke-width:1.8;stroke-linecap:butt"/>
+  <polygon points="529.103,233.809 533.342,239.442 528.048,240.779" style="fill:var(--fig-teal);stroke:none"/>
+  <line x1="534" y1="206.4" x2="520.621" y2="208.206" data-arrow="cost-2-2" style="fill:none;stroke:var(--fig-teal);stroke-width:1.8;stroke-linecap:butt"/>
+  <polygon points="514.18,209.076 520.256,205.501 520.987,210.912" style="fill:var(--fig-teal);stroke:none"/>
+  <line x1="534" y1="159.6" x2="523.044" y2="167.488" data-arrow="cost-2-3" style="fill:none;stroke:var(--fig-teal);stroke-width:1.8;stroke-linecap:butt"/>
+  <polygon points="517.769,171.286 521.449,165.273 524.639,169.704" style="fill:var(--fig-teal);stroke:none"/>
+  <line x1="534" y1="112.8" x2="524.232" y2="122.119" data-arrow="cost-2-4" style="fill:none;stroke:var(--fig-teal);stroke-width:1.8;stroke-linecap:butt"/>
+  <polygon points="519.529,126.605 522.348,120.143 526.116,124.094" style="fill:var(--fig-teal);stroke:none"/>
+  <line x1="586" y1="253.2" x2="586" y2="239.7" data-arrow="cost-3-1" style="fill:none;stroke:var(--fig-teal);stroke-width:1.8;stroke-linecap:butt"/>
+  <polygon points="586,233.2 588.73,239.7 583.27,239.7" style="fill:var(--fig-teal);stroke:none"/>
+  <line x1="586" y1="206.4" x2="577.484" y2="195.925" data-arrow="cost-3-2" style="fill:none;stroke:var(--fig-teal);stroke-width:1.8;stroke-linecap:butt"/>
+  <polygon points="573.383,190.882 579.602,194.203 575.366,197.647" style="fill:var(--fig-teal);stroke:none"/>
+  <line x1="586" y1="159.6" x2="572.621" y2="161.406" data-arrow="cost-3-3" style="fill:none;stroke:var(--fig-teal);stroke-width:1.8;stroke-linecap:butt"/>
+  <polygon points="566.18,162.276 572.256,158.701 572.987,164.112" style="fill:var(--fig-teal);stroke:none"/>
+  <line x1="586" y1="112.8" x2="574.373" y2="119.66" data-arrow="cost-3-4" style="fill:none;stroke:var(--fig-teal);stroke-width:1.8;stroke-linecap:butt"/>
+  <polygon points="568.775,122.963 572.986,117.309 575.76,122.011" style="fill:var(--fig-teal);stroke:none"/>
+  <line x1="638" y1="253.2" x2="639.083" y2="239.744" data-arrow="cost-4-1" style="fill:none;stroke:var(--fig-teal);stroke-width:1.8;stroke-linecap:butt"/>
+  <polygon points="639.605,233.265 641.805,239.963 636.362,239.524" style="fill:var(--fig-teal);stroke:none"/>
+  <line x1="638" y1="206.4" x2="634.695" y2="193.311" data-arrow="cost-4-2" style="fill:none;stroke:var(--fig-teal);stroke-width:1.8;stroke-linecap:butt"/>
+  <polygon points="633.103,187.009 637.342,192.642 632.048,193.979" style="fill:var(--fig-teal);stroke:none"/>
+  <line x1="638" y1="159.6" x2="626.857" y2="151.978" data-arrow="cost-4-3" style="fill:none;stroke:var(--fig-teal);stroke-width:1.8;stroke-linecap:butt"/>
+  <polygon points="621.492,148.309 628.399,149.725 625.316,154.232" style="fill:var(--fig-teal);stroke:none"/>
+  <line x1="638" y1="112.8" x2="624.621" y2="114.606" data-arrow="cost-4-4" style="fill:none;stroke:var(--fig-teal);stroke-width:1.8;stroke-linecap:butt"/>
+  <polygon points="618.18,115.476 624.256,111.901 624.987,117.312" style="fill:var(--fig-teal);stroke:none"/>
+  <circle cx="430" cy="300" r="6.4" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1.6"/>
+  <rect x="437.1" y="268.865" width="132" height="18" rx="3" style="fill:var(--fig-paper);stroke:none;stroke-width:0"/>
+  <text x="439.1" y="281.865" text-anchor="start" class="evol-6-q-runaway-cost-plane-bb">유일한 평형 — 원점</text>
+  <text x="436.5" y="77.7" text-anchor="start" class="evol-6-q-runaway-cost-plane-k">Gzp / Gzz = 0.3, c = 0.1 로 그린 흐름</text>
+  <text x="436.5" y="95.25" text-anchor="start" class="evol-6-q-runaway-cost-plane-k">평형선이던 직선은 이제 평형이 아니다</text>
+  <rect x="24" y="328" width="676" height="124" rx="5" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.2"/>
+  <text x="42" y="352" text-anchor="start" class="evol-6-q-runaway-cost-plane-b">멈춤 조건 (동차 연립식)</text>
+  <text x="42" y="376" text-anchor="start" class="evol-6-q-runaway-cost-plane-bb">Gzz βz − Gzp c p = 0   그리고   Gzp βz − Gpp c p = 0</text>
+  <text x="42" y="402" text-anchor="start" class="evol-6-q-runaway-cost-plane-k">계수 행렬의 행렬식은 Gzp² − Gzz Gpp 이고, 가정에 따라 0 이 아니다 → 자명해뿐이다.</text>
+  <text x="42" y="424" text-anchor="start" class="evol-6-q-runaway-cost-plane-k">곧 βz = 0 이고 p = 0 이며, βz = a p − z / ω² = 0 에서 z = 0 이다.</text>
+  <text x="42" y="444" text-anchor="start" class="evol-6-q-runaway-cost-plane-k">비용이 없을 때 평형선이 직선이었던 것은 둘째 식이 첫째 식에 종속되었기 때문이다.</text>
+</svg>

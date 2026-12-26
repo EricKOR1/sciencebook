@@ -1,0 +1,229 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 596" role="img" aria-labelledby="t-evol-2-sfs-history d-evol-2-sfs-history">
+  <title id="t-evol-2-sfs-history">그림 진화생물학 2-13 빈도 스펙트럼과 한 개체의 유전체로 읽는 집단의 역사</title>
+  <desc id="d-evol-2-sfs-history">위 칸은 표본 스무 개에서 얻는 빈도 스펙트럼 세 가지이다. 크기가 일정한 중립 집단은 θ/i 의 1/i 모양이고, 팽창한 집단은 드문 변이가 크게 솟으며, 병목을 겪은 집단은 드문 변이가 모자라고 중간 빈도가 상대적으로 솟는다. 각 묶음 위의 작은 나무가 그 모양을 만드는 계보이고 아래에 다지마 D 의 부호를 적었다. 아래 칸은 한 개체의 두 반수체 유전체로, 재조합으로 끊긴 구간마다 합류 시간이 다르다. 그 분포에서 복원한 크기 곡선은 양 끝에서 믿을 수 없다. 모식이며 θ = 40 으로 계산했다.</desc>
+  <style>
+    .evol-2-sfs-history-lbl{font-size:15px;fill:var(--fig-ink)}
+    .evol-2-sfs-history-sm{font-size:13px;fill:var(--fig-muted)}
+    .evol-2-sfs-history-hd{font-size:15px;fill:var(--fig-ink);font-weight:700}
+    .evol-2-sfs-history-ink{fill:var(--fig-ink)} .evol-2-sfs-history-mut{fill:var(--fig-muted)}
+    .evol-2-sfs-history-none{fill:none}
+  </style>
+  <text x="16.0" y="24.0" text-anchor="start" class="evol-2-sfs-history-hd">(가) 역사가 다르면 빈도 스펙트럼이 다르다 (표본 20 개, θ = 40)</text>
+  <text x="22.0" y="50.0" text-anchor="start" class="evol-2-sfs-history-lbl" style="font-weight:700">중립 · 일정한 크기</text>
+  <line x1="166.0" y1="94.0" x2="166.0" y2="66.0" style="stroke:var(--fig-blue);stroke-width:1.6"/>
+  <line x1="148.0" y1="94.0" x2="148.0" y2="74.0" style="stroke:var(--fig-blue);stroke-width:1.4"/>
+  <line x1="160.0" y1="94.0" x2="160.0" y2="82.0" style="stroke:var(--fig-blue);stroke-width:1.4"/>
+  <line x1="172.0" y1="94.0" x2="172.0" y2="82.0" style="stroke:var(--fig-blue);stroke-width:1.4"/>
+  <line x1="184.0" y1="94.0" x2="184.0" y2="74.0" style="stroke:var(--fig-blue);stroke-width:1.4"/>
+  <line x1="148.0" y1="74.0" x2="184.0" y2="74.0" style="stroke:var(--fig-blue);stroke-width:1.4"/>
+  <line x1="160.0" y1="82.0" x2="172.0" y2="82.0" style="stroke:var(--fig-blue);stroke-width:1.4"/>
+  <line x1="154.0" y1="74.0" x2="154.0" y2="66.0" style="stroke:var(--fig-blue);stroke-width:1.4"/>
+  <line x1="154.0" y1="66.0" x2="178.0" y2="66.0" style="stroke:var(--fig-blue);stroke-width:1.4"/>
+  <text x="196.0" y="84.0" text-anchor="start" class="evol-2-sfs-history-sm">기본형</text>
+  <line x1="56.0" y1="258.0" x2="240.0" y2="258.0" style="stroke:var(--fig-line);stroke-width:1.8"/>
+  <line x1="56.0" y1="108.0" x2="56.0" y2="258.0" style="stroke:var(--fig-line);stroke-width:1.8"/>
+  <line x1="62.6" y1="258.0" x2="62.6" y2="263.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="62.6" y="276.0" text-anchor="middle" class="evol-2-sfs-history-sm" style="font-size:13px">1</text>
+  <line x1="100.6" y1="258.0" x2="100.6" y2="263.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="100.6" y="276.0" text-anchor="middle" class="evol-2-sfs-history-sm" style="font-size:13px">5</text>
+  <line x1="148.0" y1="258.0" x2="148.0" y2="263.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="148.0" y="276.0" text-anchor="middle" class="evol-2-sfs-history-sm" style="font-size:13px">10</text>
+  <line x1="195.4" y1="258.0" x2="195.4" y2="263.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="195.4" y="276.0" text-anchor="middle" class="evol-2-sfs-history-sm" style="font-size:13px">15</text>
+  <line x1="51.0" y1="258.0" x2="56.0" y2="258.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="48.0" y="262.0" text-anchor="end" class="evol-2-sfs-history-sm" style="font-size:13px">0</text>
+  <line x1="51.0" y1="216.3" x2="56.0" y2="216.3" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="48.0" y="220.3" text-anchor="end" class="evol-2-sfs-history-sm" style="font-size:13px">20</text>
+  <line x1="51.0" y1="174.7" x2="56.0" y2="174.7" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="48.0" y="178.7" text-anchor="end" class="evol-2-sfs-history-sm" style="font-size:13px">40</text>
+  <line x1="51.0" y1="133.0" x2="56.0" y2="133.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="48.0" y="137.0" text-anchor="end" class="evol-2-sfs-history-sm" style="font-size:13px">60</text>
+  <text x="12.0" y="102.0" text-anchor="start" class="evol-2-sfs-history-sm">자리 수</text>
+  <rect x="59.1" y="174.7" width="7.0" height="83.3" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:0.8"/>
+  <rect x="68.6" y="216.3" width="7.0" height="41.7" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:0.8"/>
+  <rect x="78.1" y="230.2" width="7.0" height="27.8" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:0.8"/>
+  <rect x="87.6" y="237.2" width="7.0" height="20.8" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:0.8"/>
+  <rect x="97.1" y="241.3" width="7.0" height="16.7" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:0.8"/>
+  <rect x="106.6" y="244.1" width="7.0" height="13.9" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:0.8"/>
+  <rect x="116.0" y="246.1" width="7.0" height="11.9" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:0.8"/>
+  <rect x="125.5" y="247.6" width="7.0" height="10.4" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:0.8"/>
+  <rect x="135.0" y="248.7" width="7.0" height="9.3" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:0.8"/>
+  <rect x="144.5" y="249.7" width="7.0" height="8.3" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:0.8"/>
+  <rect x="154.0" y="250.4" width="7.0" height="7.6" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:0.8"/>
+  <rect x="163.5" y="251.1" width="7.0" height="6.9" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:0.8"/>
+  <rect x="172.9" y="251.6" width="7.0" height="6.4" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:0.8"/>
+  <rect x="182.4" y="252.0" width="7.0" height="6.0" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:0.8"/>
+  <rect x="191.9" y="252.4" width="7.0" height="5.6" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:0.8"/>
+  <rect x="201.4" y="252.8" width="7.0" height="5.2" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:0.8"/>
+  <rect x="210.9" y="253.1" width="7.0" height="4.9" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:0.8"/>
+  <rect x="220.4" y="253.4" width="7.0" height="4.6" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:0.8"/>
+  <rect x="229.9" y="253.6" width="7.0" height="4.4" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:0.8"/>
+  <text x="148.0" y="292.0" text-anchor="middle" class="evol-2-sfs-history-sm">변이 서열 수 i</text>
+  <text x="22.0" y="316.0" text-anchor="start" class="evol-2-sfs-history-lbl" style="fill:var(--fig-blue);font-weight:700">D ≈ 0</text>
+  <text x="258.0" y="50.0" text-anchor="start" class="evol-2-sfs-history-lbl" style="font-weight:700">팽창</text>
+  <line x1="384.0" y1="94.0" x2="402.0" y2="66.0" style="stroke:var(--fig-green);stroke-width:1.4"/>
+  <line x1="393.0" y1="94.0" x2="402.0" y2="66.0" style="stroke:var(--fig-green);stroke-width:1.4"/>
+  <line x1="402.0" y1="94.0" x2="402.0" y2="66.0" style="stroke:var(--fig-green);stroke-width:1.4"/>
+  <line x1="411.0" y1="94.0" x2="402.0" y2="66.0" style="stroke:var(--fig-green);stroke-width:1.4"/>
+  <line x1="420.0" y1="94.0" x2="402.0" y2="66.0" style="stroke:var(--fig-green);stroke-width:1.4"/>
+  <text x="432.0" y="84.0" text-anchor="start" class="evol-2-sfs-history-sm">별 모양</text>
+  <line x1="292.0" y1="258.0" x2="476.0" y2="258.0" style="stroke:var(--fig-line);stroke-width:1.8"/>
+  <line x1="292.0" y1="108.0" x2="292.0" y2="258.0" style="stroke:var(--fig-line);stroke-width:1.8"/>
+  <line x1="298.6" y1="258.0" x2="298.6" y2="263.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="298.6" y="276.0" text-anchor="middle" class="evol-2-sfs-history-sm" style="font-size:13px">1</text>
+  <line x1="336.6" y1="258.0" x2="336.6" y2="263.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="336.6" y="276.0" text-anchor="middle" class="evol-2-sfs-history-sm" style="font-size:13px">5</text>
+  <line x1="384.0" y1="258.0" x2="384.0" y2="263.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="384.0" y="276.0" text-anchor="middle" class="evol-2-sfs-history-sm" style="font-size:13px">10</text>
+  <line x1="431.4" y1="258.0" x2="431.4" y2="263.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="431.4" y="276.0" text-anchor="middle" class="evol-2-sfs-history-sm" style="font-size:13px">15</text>
+  <rect x="295.1" y="110.6" width="7.0" height="147.4" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.8"/>
+  <rect x="304.6" y="209.4" width="7.0" height="48.6" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.8"/>
+  <rect x="314.1" y="232.6" width="7.0" height="25.4" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.8"/>
+  <rect x="323.6" y="242.0" width="7.0" height="16.0" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.8"/>
+  <rect x="333.1" y="246.8" width="7.0" height="11.2" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.8"/>
+  <rect x="342.6" y="249.6" width="7.0" height="8.4" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.8"/>
+  <rect x="352.0" y="251.4" width="7.0" height="6.6" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.8"/>
+  <rect x="361.5" y="252.7" width="7.0" height="5.3" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.8"/>
+  <rect x="371.0" y="253.6" width="7.0" height="4.4" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.8"/>
+  <rect x="380.5" y="254.3" width="7.0" height="3.7" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.8"/>
+  <rect x="390.0" y="254.8" width="7.0" height="3.2" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.8"/>
+  <rect x="399.5" y="255.2" width="7.0" height="2.8" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.8"/>
+  <rect x="408.9" y="255.6" width="7.0" height="2.4" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.8"/>
+  <rect x="418.4" y="255.8" width="7.0" height="2.2" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.8"/>
+  <rect x="427.9" y="256.1" width="7.0" height="1.9" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.8"/>
+  <rect x="437.4" y="256.3" width="7.0" height="1.7" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.8"/>
+  <rect x="446.9" y="256.4" width="7.0" height="1.6" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.8"/>
+  <rect x="456.4" y="256.6" width="7.0" height="1.4" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.8"/>
+  <rect x="465.9" y="256.7" width="7.0" height="1.3" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:0.8"/>
+  <text x="384.0" y="292.0" text-anchor="middle" class="evol-2-sfs-history-sm">변이 서열 수 i</text>
+  <text x="258.0" y="316.0" text-anchor="start" class="evol-2-sfs-history-lbl" style="fill:var(--fig-green);font-weight:700">D &lt; 0 (음수)</text>
+  <text x="494.0" y="50.0" text-anchor="start" class="evol-2-sfs-history-lbl" style="font-weight:700">병목 · 수축</text>
+  <line x1="626.0" y1="66.0" x2="650.0" y2="66.0" style="stroke:var(--fig-amber);stroke-width:1.6"/>
+  <line x1="626.0" y1="66.0" x2="626.0" y2="84.0" style="stroke:var(--fig-amber);stroke-width:1.6"/>
+  <line x1="620.0" y1="84.0" x2="632.0" y2="84.0" style="stroke:var(--fig-amber);stroke-width:1.4"/>
+  <line x1="620.0" y1="84.0" x2="620.0" y2="94.0" style="stroke:var(--fig-amber);stroke-width:1.4"/>
+  <line x1="632.0" y1="84.0" x2="632.0" y2="94.0" style="stroke:var(--fig-amber);stroke-width:1.4"/>
+  <line x1="650.0" y1="66.0" x2="650.0" y2="84.0" style="stroke:var(--fig-amber);stroke-width:1.6"/>
+  <line x1="650.0" y1="84.0" x2="662.0" y2="84.0" style="stroke:var(--fig-amber);stroke-width:1.4"/>
+  <line x1="650.0" y1="84.0" x2="650.0" y2="94.0" style="stroke:var(--fig-amber);stroke-width:1.4"/>
+  <line x1="662.0" y1="84.0" x2="662.0" y2="94.0" style="stroke:var(--fig-amber);stroke-width:1.4"/>
+  <text x="668.0" y="84.0" text-anchor="start" class="evol-2-sfs-history-sm">두 묶음형</text>
+  <line x1="528.0" y1="258.0" x2="712.0" y2="258.0" style="stroke:var(--fig-line);stroke-width:1.8"/>
+  <line x1="528.0" y1="108.0" x2="528.0" y2="258.0" style="stroke:var(--fig-line);stroke-width:1.8"/>
+  <line x1="534.6" y1="258.0" x2="534.6" y2="263.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="534.6" y="276.0" text-anchor="middle" class="evol-2-sfs-history-sm" style="font-size:13px">1</text>
+  <line x1="572.6" y1="258.0" x2="572.6" y2="263.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="572.6" y="276.0" text-anchor="middle" class="evol-2-sfs-history-sm" style="font-size:13px">5</text>
+  <line x1="620.0" y1="258.0" x2="620.0" y2="263.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="620.0" y="276.0" text-anchor="middle" class="evol-2-sfs-history-sm" style="font-size:13px">10</text>
+  <line x1="667.4" y1="258.0" x2="667.4" y2="263.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="667.4" y="276.0" text-anchor="middle" class="evol-2-sfs-history-sm" style="font-size:13px">15</text>
+  <rect x="531.1" y="221.2" width="7.0" height="36.8" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:0.8"/>
+  <rect x="540.6" y="231.1" width="7.0" height="26.9" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:0.8"/>
+  <rect x="550.1" y="235.5" width="7.0" height="22.5" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:0.8"/>
+  <rect x="559.6" y="238.3" width="7.0" height="19.7" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:0.8"/>
+  <rect x="569.1" y="240.2" width="7.0" height="17.8" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:0.8"/>
+  <rect x="578.6" y="241.6" width="7.0" height="16.4" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:0.8"/>
+  <rect x="588.0" y="242.7" width="7.0" height="15.3" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:0.8"/>
+  <rect x="597.5" y="243.6" width="7.0" height="14.4" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:0.8"/>
+  <rect x="607.0" y="244.3" width="7.0" height="13.7" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:0.8"/>
+  <rect x="616.5" y="244.9" width="7.0" height="13.1" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:0.8"/>
+  <rect x="626.0" y="245.5" width="7.0" height="12.5" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:0.8"/>
+  <rect x="635.5" y="246.0" width="7.0" height="12.0" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:0.8"/>
+  <rect x="644.9" y="246.4" width="7.0" height="11.6" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:0.8"/>
+  <rect x="654.4" y="246.8" width="7.0" height="11.2" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:0.8"/>
+  <rect x="663.9" y="247.1" width="7.0" height="10.9" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:0.8"/>
+  <rect x="673.4" y="247.4" width="7.0" height="10.6" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:0.8"/>
+  <rect x="682.9" y="247.7" width="7.0" height="10.3" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:0.8"/>
+  <rect x="692.4" y="248.0" width="7.0" height="10.0" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:0.8"/>
+  <rect x="701.9" y="248.2" width="7.0" height="9.8" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:0.8"/>
+  <text x="620.0" y="292.0" text-anchor="middle" class="evol-2-sfs-history-sm">변이 서열 수 i</text>
+  <text x="494.0" y="316.0" text-anchor="start" class="evol-2-sfs-history-lbl" style="fill:var(--fig-amber);font-weight:700">D &gt; 0 (양수)</text>
+  <text x="16.0" y="358.0" text-anchor="start" class="evol-2-sfs-history-hd">(나) 한 개체의 두 반수체 유전체에서 Ne 의 역사를 읽기</text>
+  <text x="16.0" y="392.0" text-anchor="start" class="evol-2-sfs-history-sm">두 반수체</text>
+  <text x="16.0" y="410.0" text-anchor="start" class="evol-2-sfs-history-sm">유전체</text>
+  <rect x="96.0" y="382.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.57"/>
+  <rect x="106.6" y="382.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.79"/>
+  <rect x="117.2" y="382.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.9"/>
+  <rect x="127.8" y="382.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.4"/>
+  <rect x="138.4" y="382.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.75"/>
+  <rect x="149.0" y="382.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.71"/>
+  <rect x="159.6" y="382.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.68"/>
+  <rect x="170.2" y="382.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.26"/>
+  <rect x="180.8" y="382.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.2"/>
+  <rect x="191.4" y="382.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.47"/>
+  <rect x="202.0" y="382.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.74"/>
+  <rect x="212.6" y="382.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.37"/>
+  <rect x="223.2" y="382.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.56"/>
+  <rect x="233.8" y="382.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.42"/>
+  <rect x="244.4" y="382.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.81"/>
+  <rect x="255.0" y="382.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.89"/>
+  <rect x="265.6" y="382.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.48"/>
+  <rect x="276.2" y="382.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.93"/>
+  <rect x="286.8" y="382.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.23"/>
+  <rect x="297.4" y="382.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.79"/>
+  <rect x="308.0" y="382.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.84"/>
+  <rect x="318.6" y="382.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.29"/>
+  <rect x="329.2" y="382.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.71"/>
+  <rect x="339.8" y="382.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.6"/>
+  <rect x="350.4" y="382.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.9"/>
+  <rect x="361.0" y="382.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.34"/>
+  <rect x="96.0" y="406.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.73"/>
+  <rect x="106.6" y="406.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.63"/>
+  <rect x="117.2" y="406.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.57"/>
+  <rect x="127.8" y="406.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.82"/>
+  <rect x="138.4" y="406.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.64"/>
+  <rect x="149.0" y="406.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.67"/>
+  <rect x="159.6" y="406.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.68"/>
+  <rect x="170.2" y="406.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.89"/>
+  <rect x="180.8" y="406.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.92"/>
+  <rect x="191.4" y="406.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.79"/>
+  <rect x="202.0" y="406.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.65"/>
+  <rect x="212.6" y="406.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.84"/>
+  <rect x="223.2" y="406.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.74"/>
+  <rect x="233.8" y="406.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.81"/>
+  <rect x="244.4" y="406.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.61"/>
+  <rect x="255.0" y="406.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.58"/>
+  <rect x="265.6" y="406.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.78"/>
+  <rect x="276.2" y="406.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.56"/>
+  <rect x="286.8" y="406.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.91"/>
+  <rect x="297.4" y="406.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.63"/>
+  <rect x="308.0" y="406.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.6"/>
+  <rect x="318.6" y="406.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.87"/>
+  <rect x="329.2" y="406.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.67"/>
+  <rect x="339.8" y="406.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.72"/>
+  <rect x="350.4" y="406.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.57"/>
+  <rect x="361.0" y="406.0" width="10.0" height="16.0" style="fill:var(--fig-violet);opacity:0.85"/>
+  <rect x="96.0" y="382.0" width="275.6" height="40.0" style="fill:none;stroke:var(--fig-line);stroke-width:1.2"/>
+  <text x="380.0" y="396.0" text-anchor="start" class="evol-2-sfs-history-sm">구간마다 합류 시간이 다르다</text>
+  <text x="380.0" y="416.0" text-anchor="start" class="evol-2-sfs-history-sm">(진한 칸 = 합류가 오래된 구간)</text>
+  <text x="96.0" y="444.0" text-anchor="start" class="evol-2-sfs-history-sm">← 재조합으로 끊긴 구간 →</text>
+  <line x1="96.0" y1="560.0" x2="576.0" y2="560.0" style="stroke:var(--fig-line);stroke-width:1.8"/>
+  <line x1="96.0" y1="466.0" x2="96.0" y2="560.0" style="stroke:var(--fig-line);stroke-width:1.8"/>
+  <line x1="96.0" y1="560.0" x2="96.0" y2="564.0" style="stroke:var(--fig-line);stroke-width:1.4"/>
+  <text x="96.0" y="580.0" text-anchor="middle" class="evol-2-sfs-history-sm">10³</text>
+  <line x1="256.0" y1="560.0" x2="256.0" y2="564.0" style="stroke:var(--fig-line);stroke-width:1.4"/>
+  <text x="256.0" y="580.0" text-anchor="middle" class="evol-2-sfs-history-sm">10⁴</text>
+  <line x1="416.0" y1="560.0" x2="416.0" y2="564.0" style="stroke:var(--fig-line);stroke-width:1.4"/>
+  <text x="416.0" y="580.0" text-anchor="middle" class="evol-2-sfs-history-sm">10⁵</text>
+  <line x1="576.0" y1="560.0" x2="576.0" y2="564.0" style="stroke:var(--fig-line);stroke-width:1.4"/>
+  <text x="576.0" y="580.0" text-anchor="middle" class="evol-2-sfs-history-sm">10⁶</text>
+  <line x1="91.0" y1="560.0" x2="96.0" y2="560.0" style="stroke:var(--fig-line);stroke-width:1.4"/>
+  <text x="88.0" y="564.0" text-anchor="end" class="evol-2-sfs-history-sm">10³</text>
+  <line x1="91.0" y1="513.0" x2="96.0" y2="513.0" style="stroke:var(--fig-line);stroke-width:1.4"/>
+  <text x="88.0" y="517.0" text-anchor="end" class="evol-2-sfs-history-sm">10⁴</text>
+  <line x1="91.0" y1="466.0" x2="96.0" y2="466.0" style="stroke:var(--fig-line);stroke-width:1.4"/>
+  <text x="88.0" y="470.0" text-anchor="end" class="evol-2-sfs-history-sm">10⁵</text>
+  <text x="336.0" y="596.0" text-anchor="start" class="evol-2-sfs-history-sm"></text>
+  <text x="96.0" y="460.0" text-anchor="start" class="evol-2-sfs-history-sm">Ne(t)</text>
+  <text x="600.0" y="500.0" text-anchor="start" class="evol-2-sfs-history-sm">가로축: 과거로 간</text>
+  <text x="600.0" y="518.0" text-anchor="start" class="evol-2-sfs-history-sm">세대 수(로그)</text>
+  <path d="M96.00 523.43 L98.00 523.43 L100.00 523.43 L102.00 523.43 L104.00 523.43 L106.00 523.43 L108.00 523.43 L110.00 523.43 L112.00 523.43 L114.00 523.42 L116.00 523.42 L118.00 523.42 L120.00 523.42 L122.00 523.42 L124.00 523.42 L126.00 523.42 L128.00 523.42 L130.00 523.42 L132.00 523.42 L134.00 523.42 L136.00 523.42 L138.00 523.42 L140.00 523.41 L142.00 523.41 L144.00 523.41 L146.00 523.41 L148.00 523.41 L150.00 523.40 L152.00 523.40 L154.00 523.40 L156.00 523.39 L158.00 523.39 L160.00 523.38 L162.00 523.38 L164.00 523.37 L166.00 523.36 L168.00 523.36 L170.00 523.35 L172.00 523.34 L174.00 523.32 L176.00 523.31 L178.00 523.30 L180.00 523.28 L182.00 523.27 L184.00 523.25 L186.00 523.23 L188.00 523.20 L190.00 523.18 L192.00 523.15 L194.00 523.12 L196.00 523.08 L198.00 523.05 L200.00 523.00 L202.00 522.96 L204.00 522.91 L206.00 522.85 L208.00 522.80 L210.00 522.73 L212.00 522.66 L214.00 522.59 L216.00 522.50 L218.00 522.41 L220.00 522.32 L222.00 522.21 L224.00 522.10 L226.00 521.98 L228.00 521.85 L230.00 521.71 L232.00 521.56 L234.00 521.40 L236.00 521.23 L238.00 521.05 L240.00 520.85 L242.00 520.65 L244.00 520.43 L246.00 520.20 L248.00 519.95 L250.00 519.69 L252.00 519.42 L254.00 519.14 L256.00 518.84 L258.00 518.53 L260.00 518.20 L262.00 517.86 L264.00 517.51 L266.00 517.14 L268.00 516.76 L270.00 516.36 L272.00 515.96 L274.00 515.54 L276.00 515.10 L278.00 514.66 L280.00 514.21 L282.00 513.74 L284.00 513.27 L286.00 512.78 L288.00 512.29 L290.00 511.79 L292.00 511.28 L294.00 510.77 L296.00 510.25 L298.00 509.72 L300.00 509.20 L302.00 508.67 L304.00 508.13 L306.00 507.60 L308.00 507.06 L310.00 506.53 L312.00 506.00 L314.00 505.46 L316.00 504.94 L318.00 504.41 L320.00 503.89 L322.00 503.37 L324.00 502.86 L326.00 502.35 L328.00 501.85 L330.00 501.36 L332.00 500.88 L334.00 500.40 L336.00 499.94 L338.00 499.48 L340.00 499.03 L342.00 498.60 L344.00 498.17 L346.00 497.76 L348.00 497.36 L350.00 496.97 L352.00 496.59 L354.00 496.23 L356.00 495.88 L358.00 495.54 L360.00 495.22 L362.00 494.91 L364.00 494.61 L366.00 494.33 L368.00 494.07 L370.00 493.82 L372.00 493.58 L374.00 493.36 L376.00 493.16 L378.00 492.97 L380.00 492.79 L382.00 492.64 L384.00 492.49 L386.00 492.37 L388.00 492.26 L390.00 492.16 L392.00 492.08 L394.00 492.02 L396.00 491.98 L398.00 491.94 L400.00 491.93 L402.00 491.93 L404.00 491.94 L406.00 491.97 L408.00 492.02 L410.00 492.08 L412.00 492.16 L414.00 492.24 L416.00 492.35 L418.00 492.46 L420.00 492.60 L422.00 492.74 L424.00 492.89 L426.00 493.06 L428.00 493.24 L430.00 493.43 L432.00 493.63 L434.00 493.83 L436.00 494.05 L438.00 494.27 L440.00 494.50 L442.00 494.74 L444.00 494.98 L446.00 495.22 L448.00 495.47 L450.00 495.72 L452.00 495.97 L454.00 496.21 L456.00 496.46 L458.00 496.70 L460.00 496.94 L462.00 497.17 L464.00 497.40 L466.00 497.61 L468.00 497.82 L470.00 498.02 L472.00 498.20 L474.00 498.37 L476.00 498.53 L478.00 498.68 L480.00 498.81 L482.00 498.93 L484.00 499.03 L486.00 499.11 L488.00 499.19 L490.00 499.25 L492.00 499.29 L494.00 499.32 L496.00 499.34 L498.00 499.34 L500.00 499.34 L502.00 499.33 L504.00 499.30 L506.00 499.27 L508.00 499.24 L510.00 499.20 L512.00 499.16 L514.00 499.12 L516.00 499.08 L518.00 499.04 L520.00 499.00 L522.00 498.97 L524.00 498.95 L526.00 498.93 L528.00 498.93 L530.00 498.93 L532.00 498.95 L534.00 498.98 L536.00 499.02 L538.00 499.08 L540.00 499.16 L542.00 499.25 L544.00 499.36 L546.00 499.48 L548.00 499.63 L550.00 499.79 L552.00 499.98 L554.00 500.18 L556.00 500.40 L558.00 500.65 L560.00 500.91 L562.00 501.20 L564.00 501.50 L566.00 501.82 L568.00 502.17 L570.00 502.53 L572.00 502.91 L574.00 503.31 L576.00 503.73" style="fill:none;stroke:var(--fig-ink);stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round"/>
+  <rect x="96.0" y="466.0" width="112.0" height="94.0" style="fill:var(--fig-muted);opacity:0.35"/>
+  <rect x="528.0" y="466.0" width="48.0" height="94.0" style="fill:var(--fig-muted);opacity:0.35"/>
+  <text x="152.0" y="492.0" text-anchor="middle" class="evol-2-sfs-history-sm">최근은</text>
+  <text x="152.0" y="508.0" text-anchor="middle" class="evol-2-sfs-history-sm">정보 없음</text>
+  <text x="552.0" y="492.0" text-anchor="middle" class="evol-2-sfs-history-sm">분산</text>
+  <text x="552.0" y="508.0" text-anchor="middle" class="evol-2-sfs-history-sm">큼</text>
+</svg>

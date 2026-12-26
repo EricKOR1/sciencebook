@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t-evol-8-lactase-timeseries d-evol-8-lactase-timeseries">
+  <title id="t-evol-8-lactase-timeseries">그림 진화생물학 8-10 고대 DNA 시계열에서 읽는 선택 계수</title>
+  <desc id="d-evol-8-lactase-timeseries">왼쪽은 다섯 시기의 대립유전자 빈도를 연대 축에 찍고 로짓 맞춤에서 나온 곡선을 겹친 것으로, 점선은 같은 기울기를 현재까지 외삽한 것이다. 오른쪽은 같은 자료를 로짓으로 바꾼 것으로 다섯 점이 거의 일직선이 되고 그 기울기가 세대당 선택 계수다. 실제 연구를 본뜬 제시 자료다.</desc>
+  <style>
+    .evol-8-lactase-timeseries-lbl{font-size:15px;fill:var(--fig-ink)}
+    .evol-8-lactase-timeseries-sm{font-size:13px;fill:var(--fig-muted)}
+    .evol-8-lactase-timeseries-xs{font-size:12px;fill:var(--fig-muted)}
+    .evol-8-lactase-timeseries-hd{font-size:15px;fill:var(--fig-ink);font-weight:700}
+  </style>
+  <text x="14" y="28" text-anchor="start" class="evol-8-lactase-timeseries-hd">빈도 — 연대 축에서 본 모습</text>
+  <line x1="62" y1="300" x2="330" y2="300" style="stroke:var(--fig-line);stroke-width:1.8"/>
+  <line x1="62" y1="62" x2="62" y2="300" style="stroke:var(--fig-line);stroke-width:1.8"/>
+  <line x1="62" y1="300" x2="62" y2="305" style="stroke:var(--fig-line);stroke-width:1.4"/>
+  <text x="62" y="319" text-anchor="middle" class="evol-8-lactase-timeseries-xs">6000</text>
+  <line x1="151.333" y1="300" x2="151.333" y2="305" style="stroke:var(--fig-line);stroke-width:1.4"/>
+  <text x="151.333" y="319" text-anchor="middle" class="evol-8-lactase-timeseries-xs">4000</text>
+  <line x1="240.667" y1="300" x2="240.667" y2="305" style="stroke:var(--fig-line);stroke-width:1.4"/>
+  <text x="240.667" y="319" text-anchor="middle" class="evol-8-lactase-timeseries-xs">2000</text>
+  <line x1="330" y1="300" x2="330" y2="305" style="stroke:var(--fig-line);stroke-width:1.4"/>
+  <text x="330" y="319" text-anchor="middle" class="evol-8-lactase-timeseries-xs">0</text>
+  <line x1="57" y1="300" x2="62" y2="300" style="stroke:var(--fig-line);stroke-width:1.4"/>
+  <text x="54" y="304" text-anchor="end" class="evol-8-lactase-timeseries-xs">0.0</text>
+  <line x1="62" y1="300" x2="330" y2="300" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 6"/>
+  <line x1="57" y1="252.4" x2="62" y2="252.4" style="stroke:var(--fig-line);stroke-width:1.4"/>
+  <text x="54" y="256.4" text-anchor="end" class="evol-8-lactase-timeseries-xs">0.2</text>
+  <line x1="62" y1="252.4" x2="330" y2="252.4" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 6"/>
+  <line x1="57" y1="204.8" x2="62" y2="204.8" style="stroke:var(--fig-line);stroke-width:1.4"/>
+  <text x="54" y="208.8" text-anchor="end" class="evol-8-lactase-timeseries-xs">0.4</text>
+  <line x1="62" y1="204.8" x2="330" y2="204.8" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 6"/>
+  <line x1="57" y1="157.2" x2="62" y2="157.2" style="stroke:var(--fig-line);stroke-width:1.4"/>
+  <text x="54" y="161.2" text-anchor="end" class="evol-8-lactase-timeseries-xs">0.6</text>
+  <line x1="62" y1="157.2" x2="330" y2="157.2" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 6"/>
+  <line x1="57" y1="109.6" x2="62" y2="109.6" style="stroke:var(--fig-line);stroke-width:1.4"/>
+  <text x="54" y="113.6" text-anchor="end" class="evol-8-lactase-timeseries-xs">0.8</text>
+  <line x1="62" y1="109.6" x2="330" y2="109.6" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 6"/>
+  <line x1="57" y1="62" x2="62" y2="62" style="stroke:var(--fig-line);stroke-width:1.4"/>
+  <text x="54" y="66" text-anchor="end" class="evol-8-lactase-timeseries-xs">1.0</text>
+  <line x1="62" y1="62" x2="330" y2="62" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 6"/>
+  <text x="196" y="338" text-anchor="middle" class="evol-8-lactase-timeseries-sm">년 전 (오른쪽이 현재)</text>
+  <text x="58" y="48" text-anchor="start" class="evol-8-lactase-timeseries-sm">대립유전자 빈도</text>
+  <polyline points="62,288.266 63.2953,288.052 64.5907,287.834 65.886,287.612 67.1813,287.387 68.4767,287.158 69.772,286.924 71.0673,286.687 72.3627,286.446 73.658,286.201 74.9533,285.951 76.2487,285.698 77.544,285.44 78.8393,285.177 80.1347,284.911 81.43,284.639 82.7253,284.364 84.0207,284.083 85.316,283.798 86.6113,283.509 87.9067,283.214 89.202,282.915 90.4973,282.61 91.7927,282.301 93.088,281.987 94.3833,281.667 95.6787,281.343 96.974,281.013 98.2693,280.678 99.5647,280.337 100.86,279.991 102.155,279.64 103.451,279.283 104.746,278.92 106.041,278.551 107.337,278.177 108.632,277.797 109.927,277.411 111.223,277.019 112.518,276.62 113.813,276.216 115.109,275.806 116.404,275.389 117.699,274.966 118.995,274.536 120.29,274.1 121.585,273.658 122.881,273.208 124.176,272.753 125.471,272.29 126.767,271.821 128.062,271.345 129.357,270.861 130.653,270.371 131.948,269.874 133.243,269.37 134.539,268.858 135.834,268.339 137.129,267.813 138.425,267.28 139.72,266.739 141.015,266.191 142.311,265.635 143.606,265.072 144.901,264.501 146.197,263.922 147.492,263.336 148.787,262.742 150.083,262.14 151.378,261.53 152.673,260.912 153.969,260.286 155.264,259.653 156.559,259.011 157.855,258.361 159.15,257.704 160.445,257.038 161.741,256.364 163.036,255.681 164.331,254.991 165.627,254.292 166.922,253.585 168.217,252.87 169.513,252.147 170.808,251.415 172.103,250.675 173.399,249.927 174.694,249.17 175.989,248.405 177.285,247.632 178.58,246.85 179.875,246.061 181.171,245.263 182.466,244.456 183.761,243.642 185.057,242.819 186.352,241.989 187.647,241.15 188.943,240.302 190.238,239.447 191.533,238.584 192.829,237.713 194.124,236.834 195.419,235.947 196.715,235.052 198.01,234.149 199.305,233.239 200.601,232.321 201.896,231.396 203.191,230.463 204.487,229.522 205.782,228.575 207.077,227.62 208.373,226.658 209.668,225.688 210.963,224.712 212.259,223.729 213.554,222.74 214.849,221.743 216.145,220.741 217.44,219.731 218.735,218.716 220.031,217.694 221.326,216.666 222.621,215.633 223.917,214.594 225.212,213.549 226.507,212.498 227.803,211.443 229.098,210.382 230.393,209.316 231.689,208.246 232.984,207.17 234.279,206.091 235.575,205.006 236.87,203.918 238.165,202.826 239.461,201.73" style="fill:none;stroke:var(--fig-blue);stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round"/>
+  <polyline points="239.461,201.73 240.756,200.63 242.051,199.527 243.347,198.42 244.642,197.311 245.937,196.198 247.233,195.083 248.528,193.965 249.823,192.845 251.119,191.723 252.414,190.599 253.709,189.473 255.005,188.346 256.3,187.217 257.595,186.088 258.891,184.957 260.186,183.826 261.481,182.694 262.777,181.561 264.072,180.429 265.367,179.297 266.663,178.165 267.958,177.034 269.253,175.903 270.549,174.773 271.844,173.644 273.139,172.517 274.435,171.391 275.73,170.267 277.025,169.145 278.321,168.025 279.616,166.907 280.911,165.792 282.207,164.68 283.502,163.57 284.797,162.464 286.093,161.361 287.388,160.261 288.683,159.165 289.979,158.073 291.274,156.984 292.569,155.9 293.865,154.82 295.16,153.745 296.455,152.675 297.751,151.609 299.046,150.548 300.341,149.493 301.637,148.442 302.932,147.397 304.227,146.358 305.523,145.325 306.818,144.297 308.113,143.276 309.409,142.26 310.704,141.251 311.999,140.248 313.295,139.252 314.59,138.262 315.885,137.279 317.181,136.303 318.476,135.334 319.771,134.372 321.067,133.417 322.362,132.47 323.657,131.529 324.953,130.596 326.248,129.671 327.543,128.753 328.839,127.843" style="fill:none;stroke:var(--fig-blue);stroke-width:2;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:6 5"/>
+  <circle cx="62" cy="288.1" r="4.6" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:2"/>
+  <circle cx="106.667" cy="278.58" r="4.6" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:2"/>
+  <circle cx="151.333" cy="261.92" r="4.6" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:2"/>
+  <circle cx="196" cy="235.74" r="4.6" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:2"/>
+  <circle cx="240.667" cy="200.04" r="4.6" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:2"/>
+  <circle cx="330" cy="127.033" r="4.6" style="fill:var(--fig-blue)"/>
+  <text x="324" y="117.033" text-anchor="end" class="evol-8-lactase-timeseries-xs" style="fill:var(--fig-blue)">외삽 약 0.73</text>
+  <text x="378" y="28" text-anchor="start" class="evol-8-lactase-timeseries-hd">로짓 — 다섯 점이 거의 일직선</text>
+  <line x1="412" y1="300" x2="690" y2="300" style="stroke:var(--fig-line);stroke-width:1.8"/>
+  <line x1="412" y1="62" x2="412" y2="300" style="stroke:var(--fig-line);stroke-width:1.8"/>
+  <line x1="412" y1="300" x2="412" y2="305" style="stroke:var(--fig-line);stroke-width:1.4"/>
+  <text x="412" y="319" text-anchor="middle" class="evol-8-lactase-timeseries-xs">0</text>
+  <line x1="478.19" y1="300" x2="478.19" y2="305" style="stroke:var(--fig-line);stroke-width:1.4"/>
+  <text x="478.19" y="319" text-anchor="middle" class="evol-8-lactase-timeseries-xs">50</text>
+  <line x1="544.381" y1="300" x2="544.381" y2="305" style="stroke:var(--fig-line);stroke-width:1.4"/>
+  <text x="544.381" y="319" text-anchor="middle" class="evol-8-lactase-timeseries-xs">100</text>
+  <line x1="610.571" y1="300" x2="610.571" y2="305" style="stroke:var(--fig-line);stroke-width:1.4"/>
+  <text x="610.571" y="319" text-anchor="middle" class="evol-8-lactase-timeseries-xs">150</text>
+  <line x1="676.762" y1="300" x2="676.762" y2="305" style="stroke:var(--fig-line);stroke-width:1.4"/>
+  <text x="676.762" y="319" text-anchor="middle" class="evol-8-lactase-timeseries-xs">200</text>
+  <line x1="407" y1="300" x2="412" y2="300" style="stroke:var(--fig-line);stroke-width:1.4"/>
+  <text x="404" y="304" text-anchor="end" class="evol-8-lactase-timeseries-xs">-3.5</text>
+  <line x1="412" y1="300" x2="690" y2="300" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 6"/>
+  <line x1="407" y1="252.4" x2="412" y2="252.4" style="stroke:var(--fig-line);stroke-width:1.4"/>
+  <text x="404" y="256.4" text-anchor="end" class="evol-8-lactase-timeseries-xs">-2.5</text>
+  <line x1="412" y1="252.4" x2="690" y2="252.4" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 6"/>
+  <line x1="407" y1="204.8" x2="412" y2="204.8" style="stroke:var(--fig-line);stroke-width:1.4"/>
+  <text x="404" y="208.8" text-anchor="end" class="evol-8-lactase-timeseries-xs">-1.5</text>
+  <line x1="412" y1="204.8" x2="690" y2="204.8" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 6"/>
+  <line x1="407" y1="157.2" x2="412" y2="157.2" style="stroke:var(--fig-line);stroke-width:1.4"/>
+  <text x="404" y="161.2" text-anchor="end" class="evol-8-lactase-timeseries-xs">-0.5</text>
+  <line x1="412" y1="157.2" x2="690" y2="157.2" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 6"/>
+  <line x1="407" y1="109.6" x2="412" y2="109.6" style="stroke:var(--fig-line);stroke-width:1.4"/>
+  <text x="404" y="113.6" text-anchor="end" class="evol-8-lactase-timeseries-xs">0.5</text>
+  <line x1="412" y1="109.6" x2="690" y2="109.6" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 6"/>
+  <line x1="407" y1="62" x2="412" y2="62" style="stroke:var(--fig-line);stroke-width:1.4"/>
+  <text x="404" y="66" text-anchor="end" class="evol-8-lactase-timeseries-xs">1.5</text>
+  <line x1="412" y1="62" x2="690" y2="62" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 6"/>
+  <text x="551" y="338" text-anchor="middle" class="evol-8-lactase-timeseries-sm">6 000년 전부터 지난 세대 수</text>
+  <text x="408" y="48" text-anchor="start" class="evol-8-lactase-timeseries-sm">로짓 ln[p/(1-p)]</text>
+  <polyline points="412,274.258 690,84.0265" style="fill:none;stroke:var(--fig-blue);stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round"/>
+  <circle cx="412" cy="273.555" r="4.6" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:2"/>
+  <circle cx="457.649" cy="243.529" r="4.6" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:2"/>
+  <circle cx="503.297" cy="212.332" r="4.6" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:2"/>
+  <circle cx="548.946" cy="180.744" r="4.6" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:2"/>
+  <circle cx="594.594" cy="148.764" r="4.6" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:2"/>
+  <text x="616.571" y="158.378" text-anchor="start" class="evol-8-lactase-timeseries-xs" style="fill:var(--fig-blue)">최소 제곱 직선 · 기울기 0.0190 / 세대</text>
+  <text x="14" y="352" text-anchor="start" class="evol-8-lactase-timeseries-sm">실제 연구를 본뜬 제시 자료다 — 특정 지역이나 집단의 측정값이 아니다.</text>
+  <text x="14" y="374" text-anchor="start" class="evol-8-lactase-timeseries-sm">로짓 직선의 기울기가 곧 선택 계수의 추정값이며, 문헌의 추정값은 방법에 따라 대략 0.01~0.1 로 흩어진다.</text>
+</svg>

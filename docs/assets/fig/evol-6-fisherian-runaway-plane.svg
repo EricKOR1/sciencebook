@@ -39,11 +39,10 @@
   <polygon points="239,147.9 237.153,157.485 230.863,153.292" style="fill:var(--fig-green);stroke:none"/>
   <circle cx="135" cy="241.5" r="5.2" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1.4"/>
   <circle cx="239" cy="147.9" r="5.2" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1.4"/>
-  <text x="200" y="270.75" text-anchor="middle" class="evol-6-fisherian-runaway-plane-sg">궤적 기울기 3.3</text>
-  <text x="200" y="288.75" text-anchor="middle" class="evol-6-fisherian-runaway-plane-k">평형선보다 가파름</text>
-  <text x="200" y="306.75" text-anchor="middle" class="evol-6-fisherian-runaway-plane-k">→ 평형선 위에서 멈춘다 (수렴)</text>
+  <text x="203.25" y="245.887" text-anchor="middle" class="evol-6-fisherian-runaway-plane-sg">궤적 기울기 3.3</text>
+  <text x="203.25" y="263.887" text-anchor="middle" class="evol-6-fisherian-runaway-plane-k">평형선보다 가파름 → 수렴</text>
   <text x="131.75" y="156.675" text-anchor="middle" class="evol-6-fisherian-runaway-plane-k">위에서 출발</text>
-  <text x="246.8" y="163.9" text-anchor="start" class="evol-6-fisherian-runaway-plane-k">아래에서 출발</text>
+  <text x="196.75" y="228.337" text-anchor="start" class="evol-6-fisherian-runaway-plane-k">아래에서 출발</text>
   <text x="560" y="56" text-anchor="middle" class="evol-6-fisherian-runaway-plane-b">나. 유전 공분산이 클 때 (Gzp / Gzz = 0.8)</text>
   <rect x="430" y="66" width="260" height="234" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
   <line x1="430" y1="300" x2="690" y2="300" style="fill:none;stroke:var(--fig-ink);stroke-width:1.3"/>
@@ -78,12 +77,11 @@
   <circle cx="508" cy="212.25" r="4.6" style="fill:var(--fig-paper);stroke:var(--fig-muted);stroke-width:1.6"/>
   <line x1="508" y1="212.25" x2="457.344" y2="240.744" data-arrow="run-1" style="fill:none;stroke:var(--fig-red);stroke-width:2.6;stroke-linecap:butt"/>
   <polygon points="449.5,245.156 455.491,237.449 459.197,244.038" style="fill:var(--fig-red);stroke:none"/>
-  <text x="530.75" y="267.825" text-anchor="middle" class="evol-6-fisherian-runaway-plane-sr">궤적 기울기 1.25</text>
-  <text x="530.75" y="285.825" text-anchor="middle" class="evol-6-fisherian-runaway-plane-k">평형선보다 완만함</text>
-  <text x="530.75" y="303.825" text-anchor="middle" class="evol-6-fisherian-runaway-plane-k">→ 선에서 멀어진다 (폭주)</text>
-  <text x="631.5" y="151.45" text-anchor="middle" class="evol-6-fisherian-runaway-plane-sr">달아남</text>
-  <text x="449.5" y="231.156" text-anchor="start" class="evol-6-fisherian-runaway-plane-k">반대쪽은</text>
-  <text x="449.5" y="247.156" text-anchor="start" class="evol-6-fisherian-runaway-plane-k">반대 방향으로</text>
+  <text x="576.25" y="266.363" text-anchor="middle" class="evol-6-fisherian-runaway-plane-sr">궤적 기울기 1.25</text>
+  <text x="576.25" y="284.363" text-anchor="middle" class="evol-6-fisherian-runaway-plane-k">평형선보다 완만함 → 폭주</text>
+  <text x="634.75" y="151.45" text-anchor="middle" class="evol-6-fisherian-runaway-plane-sr">달아남</text>
+  <text x="437.8" y="80.625" text-anchor="start" class="evol-6-fisherian-runaway-plane-k">반대쪽에서 출발하면</text>
+  <text x="437.8" y="97.625" text-anchor="start" class="evol-6-fisherian-runaway-plane-k">반대 방향으로 달아난다</text>
   <rect x="24" y="328" width="374" height="124" rx="5" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.2"/>
   <text x="40" y="352" text-anchor="start" class="evol-6-fisherian-runaway-plane-b">폭주 조건</text>
   <text x="40" y="376" text-anchor="start" class="evol-6-fisherian-runaway-plane-bb">Gzp / Gzz  &gt;  1 / (a ω²) = 0.5</text>

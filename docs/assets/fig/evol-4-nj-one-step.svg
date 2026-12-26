@@ -1,0 +1,209 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 660" role="img" aria-labelledby="t-evol-4-nj-one-step d-evol-4-nj-one-step">
+  <title id="t-evol-4-nj-one-step">그림 진화생물학 4-7 이웃 결합 한 단계 — Q 가 가장 작은 쌍을 묶는다</title>
+  <desc id="d-evol-4-nj-one-step">거리 행렬과 각 잎의 거리 합 r 에서 Q 행렬을 만들면 최솟값이 A·B 쌍에 온다. 거리가 가장 작은 칸은 B·C 이지만 그 쌍의 Q 는 꼴찌 무리다. A·B 를 묶어 새 마디 U 를 만들고 행렬을 한 줄 줄인 뒤 같은 일을 되풀이하면 맨 아래의 나무가 나오며, 복원된 가지 길이는 예제 6에서 읽은 값과 같다.</desc>
+  <rect x="16.00" y="26.00" width="344.00" height="216.00" rx="6" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="26.00" y="44.00" style="font-size:13px;fill:var(--fig-ink);font-weight:600">(가) 거리 행렬과 거리 합 r</text>
+  <text x="107.00" y="72.00" text-anchor="middle" style="font-size:12px;fill:var(--fig-muted)">A</text>
+  <text x="149.00" y="72.00" text-anchor="middle" style="font-size:12px;fill:var(--fig-muted)">B</text>
+  <text x="191.00" y="72.00" text-anchor="middle" style="font-size:12px;fill:var(--fig-muted)">C</text>
+  <text x="233.00" y="72.00" text-anchor="middle" style="font-size:12px;fill:var(--fig-muted)">D</text>
+  <text x="275.00" y="72.00" text-anchor="middle" style="font-size:12px;fill:var(--fig-muted)">E</text>
+  <text x="79.00" y="94.50" text-anchor="end" style="font-size:13px;fill:var(--fig-ink);font-weight:600">A</text>
+  <rect x="86.00" y="78.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <text x="107.00" y="94.50" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">—</text>
+  <rect x="128.00" y="78.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <text x="149.00" y="94.50" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">0.45</text>
+  <rect x="170.00" y="78.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <text x="191.00" y="94.50" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">0.55</text>
+  <rect x="212.00" y="78.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <text x="233.00" y="94.50" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">0.90</text>
+  <rect x="254.00" y="78.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <text x="275.00" y="94.50" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">0.76</text>
+  <text x="79.00" y="118.50" text-anchor="end" style="font-size:13px;fill:var(--fig-ink);font-weight:600">B</text>
+  <rect x="86.00" y="102.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <rect x="128.00" y="102.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <text x="149.00" y="118.50" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">—</text>
+  <rect x="170.00" y="102.00" width="42.00" height="24.00" style="fill:var(--fig-soft-red);stroke:var(--fig-line);stroke-width:0.9"/>
+  <text x="191.00" y="118.50" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);font-weight:600">0.20</text>
+  <rect x="212.00" y="102.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <text x="233.00" y="118.50" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">0.55</text>
+  <rect x="254.00" y="102.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <text x="275.00" y="118.50" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">0.41</text>
+  <text x="79.00" y="142.50" text-anchor="end" style="font-size:13px;fill:var(--fig-ink);font-weight:600">C</text>
+  <rect x="86.00" y="126.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <rect x="128.00" y="126.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <rect x="170.00" y="126.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <text x="191.00" y="142.50" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">—</text>
+  <rect x="212.00" y="126.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <text x="233.00" y="142.50" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">0.45</text>
+  <rect x="254.00" y="126.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <text x="275.00" y="142.50" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">0.39</text>
+  <text x="79.00" y="166.50" text-anchor="end" style="font-size:13px;fill:var(--fig-ink);font-weight:600">D</text>
+  <rect x="86.00" y="150.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <rect x="128.00" y="150.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <rect x="170.00" y="150.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <rect x="212.00" y="150.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <text x="233.00" y="166.50" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">—</text>
+  <rect x="254.00" y="150.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <text x="275.00" y="166.50" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">0.74</text>
+  <text x="79.00" y="190.50" text-anchor="end" style="font-size:13px;fill:var(--fig-ink);font-weight:600">E</text>
+  <rect x="86.00" y="174.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <rect x="128.00" y="174.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <rect x="170.00" y="174.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <rect x="212.00" y="174.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <rect x="254.00" y="174.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <text x="275.00" y="190.50" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">—</text>
+  <text x="320.00" y="72.00" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted);font-style:italic">r</text>
+  <rect x="298.00" y="78.00" width="46.00" height="24.00" style="fill:var(--fig-soft-teal);stroke:var(--fig-line);stroke-width:0.9"/>
+  <text x="321.00" y="94.50" text-anchor="middle" style="font-size:13px;fill:var(--fig-teal)">2.66</text>
+  <rect x="298.00" y="102.00" width="46.00" height="24.00" style="fill:var(--fig-soft-teal);stroke:var(--fig-line);stroke-width:0.9"/>
+  <text x="321.00" y="118.50" text-anchor="middle" style="font-size:13px;fill:var(--fig-teal)">1.61</text>
+  <rect x="298.00" y="126.00" width="46.00" height="24.00" style="fill:var(--fig-soft-teal);stroke:var(--fig-line);stroke-width:0.9"/>
+  <text x="321.00" y="142.50" text-anchor="middle" style="font-size:13px;fill:var(--fig-teal)">1.59</text>
+  <rect x="298.00" y="150.00" width="46.00" height="24.00" style="fill:var(--fig-soft-teal);stroke:var(--fig-line);stroke-width:0.9"/>
+  <text x="321.00" y="166.50" text-anchor="middle" style="font-size:13px;fill:var(--fig-teal)">2.64</text>
+  <rect x="298.00" y="174.00" width="46.00" height="24.00" style="fill:var(--fig-soft-teal);stroke:var(--fig-line);stroke-width:0.9"/>
+  <text x="321.00" y="190.50" text-anchor="middle" style="font-size:13px;fill:var(--fig-teal)">2.30</text>
+  <text x="32.00" y="212.00" style="font-size:12px;fill:var(--fig-red)">붉은 칸 d(B, C) = 0.20 — 가장 가깝지만 이웃이 아니다</text>
+  <text x="32.00" y="232.00" style="font-size:12px;fill:var(--fig-muted)">r 는 그 잎에서 다른 모든 잎까지의 거리 합</text>
+  <rect x="376.00" y="26.00" width="328.00" height="216.00" rx="6" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="386.00" y="44.00" style="font-size:13px;fill:var(--fig-ink);font-weight:600">(나) Q 행렬  Q = 3d − r(i) − r(j)</text>
+  <text x="467.00" y="72.00" text-anchor="middle" style="font-size:12px;fill:var(--fig-muted)">A</text>
+  <text x="509.00" y="72.00" text-anchor="middle" style="font-size:12px;fill:var(--fig-muted)">B</text>
+  <text x="551.00" y="72.00" text-anchor="middle" style="font-size:12px;fill:var(--fig-muted)">C</text>
+  <text x="593.00" y="72.00" text-anchor="middle" style="font-size:12px;fill:var(--fig-muted)">D</text>
+  <text x="635.00" y="72.00" text-anchor="middle" style="font-size:12px;fill:var(--fig-muted)">E</text>
+  <text x="439.00" y="94.50" text-anchor="end" style="font-size:13px;fill:var(--fig-ink);font-weight:600">A</text>
+  <rect x="446.00" y="78.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <text x="467.00" y="94.50" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">—</text>
+  <rect x="488.00" y="78.00" width="42.00" height="24.00" style="fill:var(--fig-soft-green);stroke:var(--fig-line);stroke-width:0.9"/>
+  <text x="509.00" y="94.50" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);font-weight:600">-2.92</text>
+  <rect x="530.00" y="78.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <text x="551.00" y="94.50" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">-2.60</text>
+  <rect x="572.00" y="78.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <text x="593.00" y="94.50" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">-2.60</text>
+  <rect x="614.00" y="78.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <text x="635.00" y="94.50" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">-2.68</text>
+  <text x="439.00" y="118.50" text-anchor="end" style="font-size:13px;fill:var(--fig-ink);font-weight:600">B</text>
+  <rect x="446.00" y="102.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <rect x="488.00" y="102.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <text x="509.00" y="118.50" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">—</text>
+  <rect x="530.00" y="102.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <text x="551.00" y="118.50" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">-2.60</text>
+  <rect x="572.00" y="102.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <text x="593.00" y="118.50" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">-2.60</text>
+  <rect x="614.00" y="102.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <text x="635.00" y="118.50" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">-2.68</text>
+  <text x="439.00" y="142.50" text-anchor="end" style="font-size:13px;fill:var(--fig-ink);font-weight:600">C</text>
+  <rect x="446.00" y="126.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <rect x="488.00" y="126.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <rect x="530.00" y="126.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <text x="551.00" y="142.50" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">—</text>
+  <rect x="572.00" y="126.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <text x="593.00" y="142.50" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">-2.88</text>
+  <rect x="614.00" y="126.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <text x="635.00" y="142.50" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">-2.72</text>
+  <text x="439.00" y="166.50" text-anchor="end" style="font-size:13px;fill:var(--fig-ink);font-weight:600">D</text>
+  <rect x="446.00" y="150.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <rect x="488.00" y="150.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <rect x="530.00" y="150.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <rect x="572.00" y="150.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <text x="593.00" y="166.50" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">—</text>
+  <rect x="614.00" y="150.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <text x="635.00" y="166.50" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">-2.72</text>
+  <text x="439.00" y="190.50" text-anchor="end" style="font-size:13px;fill:var(--fig-ink);font-weight:600">E</text>
+  <rect x="446.00" y="174.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <rect x="488.00" y="174.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <rect x="530.00" y="174.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <rect x="572.00" y="174.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <rect x="614.00" y="174.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <text x="635.00" y="190.50" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">—</text>
+  <text x="392.00" y="212.00" style="font-size:12px;fill:var(--fig-green)">최솟값 Q(A, B) = −2.92 (바탕색 칸) → A 와 B 를 묶는다</text>
+  <text x="392.00" y="232.00" style="font-size:12px;fill:var(--fig-muted)">Q(B, C) = −2.60 으로 꼴찌 — 긴 말단 가지는 r 로 깎인다</text>
+  <rect x="16.00" y="252.00" width="300.00" height="182.00" rx="6" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="26.00" y="270.00" style="font-size:13px;fill:var(--fig-ink);font-weight:600">(다) A·B 를 묶어 새 마디 U 를 만든다</text>
+  <line x1="150.00" y1="334.00" x2="60.00" y2="300.00" style="stroke:var(--fig-ink);stroke-width:2.6;fill:none;stroke-linecap:round"/>
+  <line x1="150.00" y1="334.00" x2="60.00" y2="368.00" style="stroke:var(--fig-ink);stroke-width:2.6;fill:none;stroke-linecap:round"/>
+  <line x1="150.00" y1="334.00" x2="212.00" y2="292.00" style="stroke:var(--fig-line);stroke-width:2.0;fill:none;stroke-dasharray:5 4;stroke-linecap:round"/>
+  <line x1="150.00" y1="334.00" x2="212.00" y2="334.00" style="stroke:var(--fig-line);stroke-width:2.0;fill:none;stroke-dasharray:5 4;stroke-linecap:round"/>
+  <line x1="150.00" y1="334.00" x2="212.00" y2="376.00" style="stroke:var(--fig-line);stroke-width:2.0;fill:none;stroke-dasharray:5 4;stroke-linecap:round"/>
+  <circle cx="150.00" cy="334.00" r="5.00" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:2.0"/>
+  <text x="146.00" y="356.00" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);font-weight:600">U</text>
+  <text x="52.00" y="302.00" text-anchor="end" style="font-size:14px;fill:var(--fig-ink);font-weight:600">A</text>
+  <text x="52.00" y="374.00" text-anchor="end" style="font-size:14px;fill:var(--fig-ink);font-weight:600">B</text>
+  <text x="98.00" y="302.00" text-anchor="middle" style="font-size:12px;fill:var(--fig-muted)">0.40</text>
+  <text x="98.00" y="374.00" text-anchor="middle" style="font-size:12px;fill:var(--fig-muted)">0.05</text>
+  <text x="220.00" y="297.00" style="font-size:13px;fill:var(--fig-muted)">C</text>
+  <text x="220.00" y="339.00" style="font-size:13px;fill:var(--fig-muted)">D</text>
+  <text x="220.00" y="381.00" style="font-size:13px;fill:var(--fig-muted)">E</text>
+  <text x="166.00" y="402.00" text-anchor="middle" style="font-size:12px;fill:var(--fig-muted)">0.45/2 + (2.66 − 1.61)/6 = 0.225 + 0.175 = 0.40</text>
+  <rect x="332.00" y="252.00" width="372.00" height="182.00" rx="6" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="342.00" y="270.00" style="font-size:13px;fill:var(--fig-ink);font-weight:600">(라) 축약된 4 × 4 행렬  d(U, k) = (d(A, k) + d(B, k) − d(A, B))/2</text>
+  <text x="455.00" y="300.00" text-anchor="middle" style="font-size:12px;fill:var(--fig-muted)">U</text>
+  <text x="497.00" y="300.00" text-anchor="middle" style="font-size:12px;fill:var(--fig-muted)">C</text>
+  <text x="539.00" y="300.00" text-anchor="middle" style="font-size:12px;fill:var(--fig-muted)">D</text>
+  <text x="581.00" y="300.00" text-anchor="middle" style="font-size:12px;fill:var(--fig-muted)">E</text>
+  <text x="427.00" y="322.50" text-anchor="end" style="font-size:13px;fill:var(--fig-ink);font-weight:600">U</text>
+  <rect x="434.00" y="306.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <text x="455.00" y="322.50" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">—</text>
+  <rect x="476.00" y="306.00" width="42.00" height="24.00" style="fill:var(--fig-soft-amber);stroke:var(--fig-line);stroke-width:0.9"/>
+  <text x="497.00" y="322.50" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);font-weight:600">0.15</text>
+  <rect x="518.00" y="306.00" width="42.00" height="24.00" style="fill:var(--fig-soft-amber);stroke:var(--fig-line);stroke-width:0.9"/>
+  <text x="539.00" y="322.50" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);font-weight:600">0.50</text>
+  <rect x="560.00" y="306.00" width="42.00" height="24.00" style="fill:var(--fig-soft-amber);stroke:var(--fig-line);stroke-width:0.9"/>
+  <text x="581.00" y="322.50" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);font-weight:600">0.36</text>
+  <text x="427.00" y="346.50" text-anchor="end" style="font-size:13px;fill:var(--fig-ink);font-weight:600">C</text>
+  <rect x="434.00" y="330.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <rect x="476.00" y="330.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <text x="497.00" y="346.50" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">—</text>
+  <rect x="518.00" y="330.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <text x="539.00" y="346.50" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">0.45</text>
+  <rect x="560.00" y="330.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <text x="581.00" y="346.50" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">0.39</text>
+  <text x="427.00" y="370.50" text-anchor="end" style="font-size:13px;fill:var(--fig-ink);font-weight:600">D</text>
+  <rect x="434.00" y="354.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <rect x="476.00" y="354.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <rect x="518.00" y="354.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <text x="539.00" y="370.50" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">—</text>
+  <rect x="560.00" y="354.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <text x="581.00" y="370.50" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">0.74</text>
+  <text x="427.00" y="394.50" text-anchor="end" style="font-size:13px;fill:var(--fig-ink);font-weight:600">E</text>
+  <rect x="434.00" y="378.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <rect x="476.00" y="378.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <rect x="518.00" y="378.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <rect x="560.00" y="378.00" width="42.00" height="24.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:0.9"/>
+  <text x="581.00" y="394.50" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">—</text>
+  <text x="348.00" y="404.00" style="font-size:12px;fill:var(--fig-muted)">둘째 단계는 Q(C, D) = Q(U, E) = −1.78 로 동점이지만</text>
+  <text x="348.00" y="422.00" style="font-size:12px;fill:var(--fig-muted)">두 쌍이 같은 쪼갬을 가리키므로 결과는 같다</text>
+  <rect x="16.00" y="440.00" width="688.00" height="204.00" rx="6" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="26.00" y="458.00" style="font-size:13px;fill:var(--fig-ink);font-weight:600">(마) 완성된 나무 — 가지 길이에 비례</text>
+  <line x1="350.00" y1="518.00" x2="368.00" y2="518.00" style="stroke:var(--fig-ink);stroke-width:2.6;fill:none;stroke-linecap:round"/>
+  <line x1="380.00" y1="518.00" x2="368.00" y2="518.00" style="stroke:var(--fig-ink);stroke-width:2.6;fill:none;stroke-linecap:round"/>
+  <line x1="350.00" y1="518.00" x2="234.09" y2="486.94" style="stroke:var(--fig-ink);stroke-width:2.6;fill:none;stroke-linecap:round"/>
+  <line x1="350.00" y1="518.00" x2="337.01" y2="525.50" style="stroke:var(--fig-ink);stroke-width:2.6;fill:none;stroke-linecap:round"/>
+  <line x1="380.00" y1="518.00" x2="392.99" y2="510.50" style="stroke:var(--fig-ink);stroke-width:2.6;fill:none;stroke-linecap:round"/>
+  <line x1="380.00" y1="518.00" x2="495.91" y2="549.06" style="stroke:var(--fig-ink);stroke-width:2.6;fill:none;stroke-linecap:round"/>
+  <line x1="368.00" y1="518.00" x2="368.00" y2="608.00" style="stroke:var(--fig-ink);stroke-width:2.6;fill:none;stroke-linecap:round"/>
+  <circle cx="350.00" cy="518.00" r="4.20" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.8"/>
+  <circle cx="380.00" cy="518.00" r="4.20" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.8"/>
+  <circle cx="368.00" cy="518.00" r="4.20" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.8"/>
+  <circle cx="234.09" cy="486.94" r="4.00" style="fill:var(--fig-ink)"/>
+  <text x="222.09" y="481.94" text-anchor="end" style="font-size:13px;fill:var(--fig-ink);font-weight:600">A  0.40</text>
+  <circle cx="337.01" cy="525.50" r="4.00" style="fill:var(--fig-ink)"/>
+  <text x="327.01" y="542.50" text-anchor="end" style="font-size:13px;fill:var(--fig-ink);font-weight:600">B  0.05</text>
+  <circle cx="392.99" cy="510.50" r="4.00" style="fill:var(--fig-ink)"/>
+  <text x="401.99" y="501.50" style="font-size:13px;fill:var(--fig-ink);font-weight:600">C  0.05</text>
+  <circle cx="495.91" cy="549.06" r="4.00" style="fill:var(--fig-ink)"/>
+  <text x="507.91" y="556.06" style="font-size:13px;fill:var(--fig-ink);font-weight:600">D  0.40</text>
+  <circle cx="368.00" cy="608.00" r="4.00" style="fill:var(--fig-ink)"/>
+  <text x="368.00" y="628.00" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);font-weight:600">E  0.30</text>
+  <line x1="338.00" y1="478.00" x2="359.00" y2="512.00" style="stroke:var(--fig-line);stroke-width:1.0;fill:none"/>
+  <text x="334.00" y="472.00" text-anchor="middle" style="font-size:12px;fill:var(--fig-muted)">U–W  0.06</text>
+  <line x1="420.00" y1="484.00" x2="374.00" y2="512.00" style="stroke:var(--fig-line);stroke-width:1.0;fill:none"/>
+  <text x="418.00" y="478.00" style="font-size:12px;fill:var(--fig-muted)">V–W  0.04</text>
+  <line x1="596.00" y1="466.00" x2="626.00" y2="466.00" style="stroke:var(--fig-ink);stroke-width:2.0;fill:none"/>
+  <line x1="596.00" y1="462.00" x2="596.00" y2="470.00" style="stroke:var(--fig-ink);stroke-width:1.4;fill:none"/>
+  <line x1="626.00" y1="462.00" x2="626.00" y2="470.00" style="stroke:var(--fig-ink);stroke-width:1.4;fill:none"/>
+  <text x="611.00" y="483.00" text-anchor="middle" style="font-size:11px;fill:var(--fig-muted)">0.10 치환/자리</text>
+  <text x="36.00" y="636.00" style="font-size:12px;fill:var(--fig-muted)">((A:0.40, B:0.05) U:0.06, (C:0.05, D:0.40) V:0.04, E:0.30)</text>
+</svg>

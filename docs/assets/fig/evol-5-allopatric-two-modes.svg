@@ -4,31 +4,32 @@
   <style>.evol-5-allopatric-two-modes-t{font-size:14px;fill:var(--fig-ink)} .evol-5-allopatric-two-modes-s{font-size:13px;fill:var(--fig-muted)} .evol-5-allopatric-two-modes-b{font-size:14px;fill:var(--fig-ink);font-weight:600} .evol-5-allopatric-two-modes-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .evol-5-allopatric-two-modes-k{font-size:12px;fill:var(--fig-muted)} .evol-5-allopatric-two-modes-p1{fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6} .evol-5-allopatric-two-modes-p2{fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.6} .evol-5-allopatric-two-modes-p3{fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.6}</style>
   <defs><marker id="evol-5-al-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" style="fill:var(--fig-muted)"/></marker><marker id="evol-5-al-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" style="fill:var(--fig-blue)"/></marker></defs>
   <text x="40" y="58" text-anchor="start" class="evol-5-allopatric-two-modes-b">분단 — 기존 분포가 갈라진다</text>
-  <ellipse cx="118" cy="120" rx="58" ry="36" class="evol-5-allopatric-two-modes-p1"/>
-  <ellipse cx="270" cy="120" rx="26" ry="34" class="evol-5-allopatric-two-modes-p1"/>
-  <ellipse cx="330" cy="120" rx="26" ry="34" class="evol-5-allopatric-two-modes-p1"/>
-  <path d="M 293 80 L 307 91.43 L 293 102.86 L 307 114.29 L 293 125.71 L 307 137.14 L 293 148.57 L 307 160" style="fill:none;stroke:var(--fig-ink);stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round"/>
-  <ellipse cx="438" cy="120" rx="26" ry="34" class="evol-5-allopatric-two-modes-p1"/>
-  <ellipse cx="502" cy="120" rx="26" ry="34" class="evol-5-allopatric-two-modes-p2"/>
-  <path d="M 463 80 L 477 91.43 L 463 102.86 L 477 114.29 L 463 125.71 L 477 137.14 L 463 148.57 L 477 160" style="fill:none;stroke:var(--fig-ink);stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round"/>
-  <text x="118" y="170" text-anchor="middle" class="evol-5-allopatric-two-modes-k">① 하나의 넓은 분포</text>
-  <text x="300" y="170" text-anchor="middle" class="evol-5-allopatric-two-modes-k">② 장벽이 가운데를 가름</text>
-  <text x="470" y="170" text-anchor="middle" class="evol-5-allopatric-two-modes-k">③ 양쪽이 갈라짐</text>
-  <text x="560" y="108" text-anchor="start" class="evol-5-allopatric-two-modes-t">분포 면적이 비슷하다</text>
-  <text x="560" y="128" text-anchor="start" class="evol-5-allopatric-two-modes-t">여러 분류군의 분기 시점이 겹친다</text>
+  <ellipse cx="104" cy="120" rx="54" ry="34" class="evol-5-allopatric-two-modes-p1"/>
+  <ellipse cx="248" cy="120" rx="24" ry="32" class="evol-5-allopatric-two-modes-p1"/>
+  <ellipse cx="304" cy="120" rx="24" ry="32" class="evol-5-allopatric-two-modes-p1"/>
+  <path d="M 269 82 L 283 92.86 L 269 103.71 L 283 114.57 L 269 125.43 L 283 136.29 L 269 147.14 L 283 158" style="fill:none;stroke:var(--fig-ink);stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round"/>
+  <ellipse cx="396" cy="120" rx="24" ry="32" class="evol-5-allopatric-two-modes-p1"/>
+  <ellipse cx="452" cy="120" rx="24" ry="32" class="evol-5-allopatric-two-modes-p2"/>
+  <path d="M 417 82 L 431 92.86 L 417 103.71 L 431 114.57 L 417 125.43 L 431 136.29 L 417 147.14 L 431 158" style="fill:none;stroke:var(--fig-ink);stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round"/>
+  <text x="104" y="170" text-anchor="middle" class="evol-5-allopatric-two-modes-k">① 하나의 넓은 분포</text>
+  <text x="276" y="170" text-anchor="middle" class="evol-5-allopatric-two-modes-k">② 장벽이 가운데를 가름</text>
+  <text x="424" y="170" text-anchor="middle" class="evol-5-allopatric-two-modes-k">③ 양쪽이 갈라짐</text>
+  <text x="506" y="104" text-anchor="start" class="evol-5-allopatric-two-modes-t">분포 면적이 비슷하다</text>
+  <text x="506" y="126" text-anchor="start" class="evol-5-allopatric-two-modes-t">여러 분류군의 분기 시점이</text>
+  <text x="506" y="146" text-anchor="start" class="evol-5-allopatric-two-modes-t">서로 겹친다</text>
   <line x1="40" y1="206" x2="680" y2="206" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:4 5"/>
   <text x="40" y="238" text-anchor="start" class="evol-5-allopatric-two-modes-b">주변 창시 — 소수가 가장자리로 건너간다</text>
-  <ellipse cx="110" cy="300" rx="54" ry="34" class="evol-5-allopatric-two-modes-p1"/>
-  <circle cx="176" cy="284" r="11" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6"/>
-  <ellipse cx="292" cy="300" rx="54" ry="34" class="evol-5-allopatric-two-modes-p1"/>
-  <circle cx="358" cy="284" r="11" style="fill:var(--fig-panel);stroke:var(--fig-blue);stroke-width:1.6"/>
-  <path d="M 336 288 L 346 278 L 350 280" style="fill:none;stroke:var(--fig-blue);stroke-width:1.6;marker-end:url(#evol-5-al-b);stroke-linejoin:round"/>
-  <ellipse cx="474" cy="300" rx="54" ry="34" class="evol-5-allopatric-two-modes-p1"/>
-  <circle cx="540" cy="284" r="9" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.8"/>
-  <text x="110" y="350" text-anchor="middle" class="evol-5-allopatric-two-modes-k">① 넓은 분포와 가장자리의 섬</text>
-  <text x="300" y="350" text-anchor="middle" class="evol-5-allopatric-two-modes-k">② 소수 개체가 건너감</text>
-  <text x="480" y="350" text-anchor="middle" class="evol-5-allopatric-two-modes-k">③ 섬 집단만 갈라짐</text>
-  <text x="560" y="300" text-anchor="start" class="evol-5-allopatric-two-modes-t">한쪽만 분포가 좁다</text>
-  <text x="560" y="320" text-anchor="start" class="evol-5-allopatric-two-modes-t">유전 다양성이 낮다</text>
-  <text x="560" y="340" text-anchor="start" class="evol-5-allopatric-two-modes-t">분기 시점이 제각각이다</text>
+  <ellipse cx="100" cy="300" rx="50" ry="32" class="evol-5-allopatric-two-modes-p1"/>
+  <circle cx="160" cy="286" r="11" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6"/>
+  <ellipse cx="272" cy="300" rx="50" ry="32" class="evol-5-allopatric-two-modes-p1"/>
+  <circle cx="332" cy="286" r="11" style="fill:var(--fig-panel);stroke:var(--fig-blue);stroke-width:1.6"/>
+  <path d="M 310 290 L 318 280 L 322 282" style="fill:none;stroke:var(--fig-blue);stroke-width:1.6;marker-end:url(#evol-5-al-b);stroke-linejoin:round"/>
+  <ellipse cx="426" cy="300" rx="50" ry="32" class="evol-5-allopatric-two-modes-p1"/>
+  <circle cx="486" cy="286" r="9" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.8"/>
+  <text x="100" y="350" text-anchor="middle" class="evol-5-allopatric-two-modes-k">① 넓은 분포와 가장자리의 섬</text>
+  <text x="272" y="350" text-anchor="middle" class="evol-5-allopatric-two-modes-k">② 소수 개체가 건너감</text>
+  <text x="436" y="350" text-anchor="middle" class="evol-5-allopatric-two-modes-k">③ 섬 집단만 갈라짐</text>
+  <text x="540" y="286" text-anchor="start" class="evol-5-allopatric-two-modes-t">한쪽만 분포가 좁다</text>
+  <text x="540" y="308" text-anchor="start" class="evol-5-allopatric-two-modes-t">유전 다양성이 낮다</text>
+  <text x="540" y="330" text-anchor="start" class="evol-5-allopatric-two-modes-t">분기 시점이 제각각이다</text>
 </svg>

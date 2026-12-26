@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 512" role="img" aria-labelledby="t-evol-4-likelihood-site d-evol-4-likelihood-site">
+  <title id="t-evol-4-likelihood-site">그림 진화생물학 4-8 자리 하나의 가능도 — 내부 마디의 상태를 모두 더한다</title>
+  <desc id="d-evol-4-likelihood-site">뿌리 있는 네 잎 나무에서 자리 하나의 가능도는 내부 마디 x·y 가 가질 수 있는 네 상태의 모든 조합(4 × 4 = 16항)을 더해 얻는다. 가지마다 전이 확률 P(t) 가 곱해진다. 아래 곡선은 주크스–캔터 모형에서 두 서열이 같을 확률로, 가지 길이가 길어지면 0.25 로 수렴한다.</desc>
+  <rect x="16.00" y="26.00" width="340.00" height="262.00" rx="6" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="26.00" y="44.00" style="font-size:13px;fill:var(--fig-ink);font-weight:600">(가) 가지치기로 더하는 구조</text>
+  <line x1="167.60" y1="80.00" x2="242.40" y2="80.00" style="stroke:var(--fig-ink);stroke-width:2.4;fill:none;stroke-linecap:round"/>
+  <line x1="167.60" y1="128.00" x2="242.40" y2="128.00" style="stroke:var(--fig-ink);stroke-width:2.4;fill:none;stroke-linecap:round"/>
+  <line x1="167.60" y1="80.00" x2="167.60" y2="128.00" style="stroke:var(--fig-ink);stroke-width:2.4;fill:none;stroke-linecap:round"/>
+  <line x1="120.00" y1="104.00" x2="167.60" y2="104.00" style="stroke:var(--fig-ink);stroke-width:2.4;fill:none;stroke-linecap:round"/>
+  <line x1="167.60" y1="176.00" x2="242.40" y2="176.00" style="stroke:var(--fig-ink);stroke-width:2.4;fill:none;stroke-linecap:round"/>
+  <line x1="167.60" y1="224.00" x2="242.40" y2="224.00" style="stroke:var(--fig-ink);stroke-width:2.4;fill:none;stroke-linecap:round"/>
+  <line x1="167.60" y1="176.00" x2="167.60" y2="224.00" style="stroke:var(--fig-ink);stroke-width:2.4;fill:none;stroke-linecap:round"/>
+  <line x1="120.00" y1="200.00" x2="167.60" y2="200.00" style="stroke:var(--fig-ink);stroke-width:2.4;fill:none;stroke-linecap:round"/>
+  <line x1="120.00" y1="104.00" x2="120.00" y2="200.00" style="stroke:var(--fig-ink);stroke-width:2.4;fill:none;stroke-linecap:round"/>
+  <line x1="120.00" y1="152.00" x2="120.00" y2="152.00" style="stroke:var(--fig-ink);stroke-width:2.4;fill:none;stroke-linecap:round"/>
+  <circle cx="242.40" cy="80.00" r="4.20" style="fill:var(--fig-ink)"/>
+  <text x="251.40" y="85.00" style="font-size:14px;fill:var(--fig-ink);font-weight:600;font-style:italic">i</text>
+  <circle cx="242.40" cy="128.00" r="4.20" style="fill:var(--fig-ink)"/>
+  <text x="251.40" y="133.00" style="font-size:14px;fill:var(--fig-ink);font-weight:600;font-style:italic">j</text>
+  <circle cx="242.40" cy="176.00" r="4.20" style="fill:var(--fig-ink)"/>
+  <text x="251.40" y="181.00" style="font-size:14px;fill:var(--fig-ink);font-weight:600;font-style:italic">k</text>
+  <circle cx="242.40" cy="224.00" r="4.20" style="fill:var(--fig-ink)"/>
+  <text x="251.40" y="229.00" style="font-size:14px;fill:var(--fig-ink);font-weight:600;font-style:italic">l</text>
+  <circle cx="120.00" cy="152.00" r="5.20" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:2.0"/>
+  <text x="110.00" y="157.00" text-anchor="end" style="font-size:12px;fill:var(--fig-amber)">뿌리</text>
+  <rect x="147.60" y="93.00" width="40.00" height="22.00" rx="4" style="fill:var(--fig-panel);stroke:var(--fig-blue);stroke-width:1.6"/>
+  <text x="152.60" y="109.00" text-anchor="middle" style="font-size:11px;fill:var(--fig-blue)">A</text>
+  <text x="162.60" y="109.00" text-anchor="middle" style="font-size:11px;fill:var(--fig-blue)">G</text>
+  <text x="172.60" y="109.00" text-anchor="middle" style="font-size:11px;fill:var(--fig-blue)">C</text>
+  <text x="182.60" y="109.00" text-anchor="middle" style="font-size:11px;fill:var(--fig-blue)">T</text>
+  <text x="167.60" y="88.00" text-anchor="middle" style="font-size:13px;fill:var(--fig-blue);font-weight:600;font-style:italic">x</text>
+  <rect x="147.60" y="189.00" width="40.00" height="22.00" rx="4" style="fill:var(--fig-panel);stroke:var(--fig-blue);stroke-width:1.6"/>
+  <text x="152.60" y="205.00" text-anchor="middle" style="font-size:11px;fill:var(--fig-blue)">A</text>
+  <text x="162.60" y="205.00" text-anchor="middle" style="font-size:11px;fill:var(--fig-blue)">G</text>
+  <text x="172.60" y="205.00" text-anchor="middle" style="font-size:11px;fill:var(--fig-blue)">C</text>
+  <text x="182.60" y="205.00" text-anchor="middle" style="font-size:11px;fill:var(--fig-blue)">T</text>
+  <text x="167.60" y="184.00" text-anchor="middle" style="font-size:13px;fill:var(--fig-blue);font-weight:600;font-style:italic">y</text>
+  <text x="186.00" y="250.00" text-anchor="middle" style="font-size:12px;fill:var(--fig-blue)">내부 마디 x·y 의 상태는 알 수 없으므로</text>
+  <text x="186.00" y="268.00" text-anchor="middle" style="font-size:12px;fill:var(--fig-blue)">네 상태를 모두 더한다 (4 × 4 = 16항)</text>
+  <text x="135.80" y="96.00" text-anchor="middle" style="font-size:12px;fill:var(--fig-muted)">t₀</text>
+  <text x="205.00" y="72.00" text-anchor="middle" style="font-size:12px;fill:var(--fig-muted)">t₁</text>
+  <text x="205.00" y="120.00" text-anchor="middle" style="font-size:12px;fill:var(--fig-muted)">t₂</text>
+  <text x="205.00" y="168.00" text-anchor="middle" style="font-size:12px;fill:var(--fig-muted)">t₃</text>
+  <text x="205.00" y="216.00" text-anchor="middle" style="font-size:12px;fill:var(--fig-muted)">t₄</text>
+  <rect x="372.00" y="26.00" width="332.00" height="262.00" rx="6" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="382.00" y="44.00" style="font-size:13px;fill:var(--fig-ink);font-weight:600">(나) 자리 하나의 가능도 식</text>
+  <text x="388.00" y="64.00" style="font-size:14px;fill:var(--fig-ink);font-weight:600">L(자리) = Σ(x) Σ(y) π(x) ×</text>
+  <text x="404.00" y="92.00" style="font-size:13px;fill:var(--fig-ink)">P(x→i, t₁) · P(x→j, t₂) ×</text>
+  <text x="404.00" y="116.00" style="font-size:13px;fill:var(--fig-ink)">P(x→y, t₀) ×</text>
+  <text x="404.00" y="140.00" style="font-size:13px;fill:var(--fig-ink)">P(y→k, t₃) · P(y→l, t₄)</text>
+  <text x="388.00" y="176.00" style="font-size:12px;fill:var(--fig-muted)">π(x) : 뿌리 상태의 평형 빈도</text>
+  <text x="388.00" y="196.00" style="font-size:12px;fill:var(--fig-muted)">P(x→y, t) : 길이 t 동안 x 가 y 로 바뀔 확률</text>
+  <text x="388.00" y="226.00" style="font-size:12px;fill:var(--fig-muted)">자리가 서로 독립이면 전체 가능도는 자리별</text>
+  <text x="388.00" y="244.00" style="font-size:12px;fill:var(--fig-muted)">가능도의 곱이므로 로그를 취해 더한다.</text>
+  <text x="388.00" y="272.00" style="font-size:12px;fill:var(--fig-red);font-weight:600">가능도는 “나무가 참일 확률”이 아니다.</text>
+  <rect x="16.00" y="300.00" width="688.00" height="196.00" rx="6" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="26.00" y="318.00" style="font-size:13px;fill:var(--fig-ink);font-weight:600">(다) 주크스–캔터 모형 — 세로축은 두 서열이 같을 확률</text>
+  <line x1="92.00" y1="452.00" x2="512.00" y2="452.00" style="stroke:var(--fig-ink);stroke-width:1.2;fill:none"/>
+  <line x1="92.00" y1="452.00" x2="92.00" y2="318.00" style="stroke:var(--fig-ink);stroke-width:1.2;fill:none"/>
+  <line x1="92.00" y1="452.00" x2="92.00" y2="456.00" style="stroke:var(--fig-ink);stroke-width:1.0;fill:none"/>
+  <text x="92.00" y="470.00" text-anchor="middle" style="font-size:11px;fill:var(--fig-muted)">0.0</text>
+  <line x1="197.00" y1="452.00" x2="197.00" y2="456.00" style="stroke:var(--fig-ink);stroke-width:1.0;fill:none"/>
+  <text x="197.00" y="470.00" text-anchor="middle" style="font-size:11px;fill:var(--fig-muted)">0.5</text>
+  <line x1="302.00" y1="452.00" x2="302.00" y2="456.00" style="stroke:var(--fig-ink);stroke-width:1.0;fill:none"/>
+  <text x="302.00" y="470.00" text-anchor="middle" style="font-size:11px;fill:var(--fig-muted)">1.0</text>
+  <line x1="407.00" y1="452.00" x2="407.00" y2="456.00" style="stroke:var(--fig-ink);stroke-width:1.0;fill:none"/>
+  <text x="407.00" y="470.00" text-anchor="middle" style="font-size:11px;fill:var(--fig-muted)">1.5</text>
+  <line x1="512.00" y1="452.00" x2="512.00" y2="456.00" style="stroke:var(--fig-ink);stroke-width:1.0;fill:none"/>
+  <text x="512.00" y="470.00" text-anchor="middle" style="font-size:11px;fill:var(--fig-muted)">2.0</text>
+  <line x1="88.00" y1="420.50" x2="92.00" y2="420.50" style="stroke:var(--fig-ink);stroke-width:1.0;fill:none"/>
+  <text x="84.00" y="424.50" text-anchor="end" style="font-size:11px;fill:var(--fig-muted)">0.25</text>
+  <line x1="88.00" y1="389.00" x2="92.00" y2="389.00" style="stroke:var(--fig-ink);stroke-width:1.0;fill:none"/>
+  <text x="84.00" y="393.00" text-anchor="end" style="font-size:11px;fill:var(--fig-muted)">0.50</text>
+  <line x1="88.00" y1="357.50" x2="92.00" y2="357.50" style="stroke:var(--fig-ink);stroke-width:1.0;fill:none"/>
+  <text x="84.00" y="361.50" text-anchor="end" style="font-size:11px;fill:var(--fig-muted)">0.75</text>
+  <line x1="88.00" y1="326.00" x2="92.00" y2="326.00" style="stroke:var(--fig-ink);stroke-width:1.0;fill:none"/>
+  <text x="84.00" y="330.00" text-anchor="end" style="font-size:11px;fill:var(--fig-muted)">1.00</text>
+  <text x="302.00" y="488.00" text-anchor="middle" style="font-size:12px;fill:var(--fig-muted)">가지 길이 d (치환/자리)</text>
+  <path d="M92.00 326.00 L95.50 328.08 L99.00 330.11 L102.50 332.09 L106.00 334.04 L109.50 335.94 L113.00 337.80 L116.50 339.61 L120.00 341.39 L123.50 343.13 L127.00 344.83 L130.50 346.49 L134.00 348.12 L137.50 349.71 L141.00 351.27 L144.50 352.79 L148.00 354.28 L151.50 355.73 L155.00 357.15 L158.50 358.55 L162.00 359.91 L165.50 361.24 L169.00 362.54 L172.50 363.82 L176.00 365.06 L179.50 366.28 L183.00 367.47 L186.50 368.64 L190.00 369.78 L193.50 370.89 L197.00 371.98 L200.50 373.05 L204.00 374.09 L207.50 375.11 L211.00 376.11 L214.50 377.08 L218.00 378.04 L221.50 378.97 L225.00 379.88 L228.50 380.78 L232.00 381.65 L235.50 382.50 L239.00 383.34 L242.50 384.16 L246.00 384.95 L249.50 385.74 L253.00 386.50 L256.50 387.25 L260.00 387.98 L263.50 388.69 L267.00 389.39 L270.50 390.07 L274.00 390.74 L277.50 391.40 L281.00 392.04 L284.50 392.66 L288.00 393.27 L291.50 393.87 L295.00 394.46 L298.50 395.03 L302.00 395.59 L305.50 396.14 L309.00 396.67 L312.50 397.20 L316.00 397.71 L319.50 398.21 L323.00 398.70 L326.50 399.18 L330.00 399.65 L333.50 400.11 L337.00 400.55 L340.50 400.99 L344.00 401.42 L347.50 401.84 L351.00 402.25 L354.50 402.65 L358.00 403.04 L361.50 403.43 L365.00 403.80 L368.50 404.17 L372.00 404.53 L375.50 404.88 L379.00 405.22 L382.50 405.56 L386.00 405.89 L389.50 406.21 L393.00 406.52 L396.50 406.83 L400.00 407.13 L403.50 407.42 L407.00 407.71 L410.50 407.99 L414.00 408.27 L417.50 408.54 L421.00 408.80 L424.50 409.06 L428.00 409.31 L431.50 409.55 L435.00 409.79 L438.50 410.03 L442.00 410.26 L445.50 410.48 L449.00 410.70 L452.50 410.92 L456.00 411.13 L459.50 411.34 L463.00 411.54 L466.50 411.73 L470.00 411.93 L473.50 412.12 L477.00 412.30 L480.50 412.48 L484.00 412.66 L487.50 412.83 L491.00 413.00 L494.50 413.16 L498.00 413.32 L501.50 413.48 L505.00 413.64 L508.50 413.79 L512.00 413.93" style="fill:none;stroke:var(--fig-blue);stroke-width:2.6"/>
+  <line x1="92.00" y1="420.50" x2="512.00" y2="420.50" style="stroke:var(--fig-red);stroke-width:1.4;fill:none;stroke-dasharray:5 4"/>
+  <text x="506.00" y="440.50" text-anchor="end" style="font-size:12px;fill:var(--fig-red)">d → ∞ 에서 0.25 (점근선)</text>
+  <text x="228.00" y="343.64" style="font-size:13px;fill:var(--fig-blue);font-weight:600">P(같음) = 1/4 + (3/4)e^(−4d/3)</text>
+  <text x="228.00" y="362.54" style="font-size:12px;fill:var(--fig-muted)">← 치환이 쌓이면 아무 정보도 남지 않는다</text>
+</svg>
