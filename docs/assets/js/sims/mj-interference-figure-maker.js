@@ -45,7 +45,7 @@ Sims.register('mj-interference-figure-maker', {
     var st = { biaxial: false, twoV: 40, sign: 1, tilt: 0, stage: 0, plate: false };
 
     var cv = api.canvas({
-      aspect: function (w) { return w < 560 ? 1.12 : 0.62; },
+      aspect: function (w) { return w < 560 ? 0.72 + 230 / w : 0.62; },
       label: '원형 시야 안에 계산한 소광 음영과 등색선, 그리고 보조판의 느린 방향',
     });
     var ctx = cv.ctx;

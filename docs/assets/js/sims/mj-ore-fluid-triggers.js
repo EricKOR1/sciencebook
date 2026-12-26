@@ -99,15 +99,15 @@ Sims.register('mj-ore-fluid-triggers', {
         ctx.fillText(EVN[st.ev].replace('냉각+', ''), (z0 + z1) / 2, P.y - 3);
       }
       ctx.fillStyle = T.figInk; ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'left'; ctx.textBaseline = 'top';
-      ctx.fillText('깊은 곳 ' + Math.round(st.T0) + ' \u2103 \u00b7 염분 ' + st.W0.toFixed(0) + ' wt%', P.x + 4, P.y + 5);
+      ctx.fillText('깊은 곳 ' + Math.round(st.T0) + ' \u2103', P.x + 4, P.y + 5);
       ctx.textAlign = 'right';
       ctx.fillText('얕은 곳 ' + Math.round(st.T0 - DT) + ' \u2103', P.x + P.w - 4, P.y + 5);
       ctx.textAlign = 'center'; ctx.fillStyle = T.figMuted;
       ctx.fillText((cv.w < 560 ? '' : '유체가 흐르는 통로 \u2014 ') + '칸의 색이 꽉 찰수록 그 칸에 침전한 양이 많다', P.x + P.w / 2, P.y + P.h + 6);
       // 흐름 화살표
       ctx.strokeStyle = T.figMuted; ctx.lineWidth = 1.6;
-      ctx.beginPath(); ctx.moveTo(P.x + 10, P.y + P.h * 0.22); ctx.lineTo(P.x + P.w - 16, P.y + P.h * 0.22); ctx.stroke();
-      ctx.beginPath(); ctx.moveTo(P.x + P.w - 16, P.y + P.h * 0.22 - 5); ctx.lineTo(P.x + P.w - 6, P.y + P.h * 0.22); ctx.lineTo(P.x + P.w - 16, P.y + P.h * 0.22 + 5); ctx.fillStyle = T.figMuted; ctx.fill();
+      ctx.beginPath(); ctx.moveTo(P.x + 10, P.y + Math.max(25, P.h * 0.22)); ctx.lineTo(P.x + P.w - 16, P.y + Math.max(25, P.h * 0.22)); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(P.x + P.w - 16, P.y + Math.max(25, P.h * 0.22) - 5); ctx.lineTo(P.x + P.w - 6, P.y + Math.max(25, P.h * 0.22)); ctx.lineTo(P.x + P.w - 16, P.y + Math.max(25, P.h * 0.22) + 5); ctx.fillStyle = T.figMuted; ctx.fill();
 
       // ── 그래프 ──
       var G = L.g, LO = -5, HI = 0.3;

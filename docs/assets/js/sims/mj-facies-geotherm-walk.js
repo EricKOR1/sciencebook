@@ -3,19 +3,20 @@ Sims.register('mj-facies-geotherm-walk', {
   title: 'P–T 평면 위를 걷는 지온 기울기',
   caption: '변성상 구역도 위에 겉보기 지온 기울기가 그리는 직선 경로를 얹었다. 막대로 기울기(5~70 ℃/km)와 지각 밀도, 최대 깊이를 바꾸면 경로가 다시 그려지고, 경로가 지나는 변성상의 차례와 계열 이름, 그에 해당하는 판 환경이 오른쪽 칸에 나온다. ' +
     '기울기를 10 ℃/km 가까이 내렸다가 50 ℃/km 위로 올려 보면 같은 깊이에서도 지나는 변성상이 통째로 바뀐다. 밀도를 키우면 같은 깊이의 압력이 커져 경로가 더 서고, 오른쪽 깊이 눈금도 함께 바뀐다. ' +
-    '단순화: 지온은 깊이에 정비례한다고 보았고(실제 지온 곡선은 위로 볼록하다), 압력은 암석 기둥의 무게 P = ρgz 로만 구했다. 구역의 경계는 선이 아니라 폭이 있는 전이대여서 구역 사이를 띄워 그렸고, 그 틈에 들어간 구간은 차례에서 뺐다. 용융 개시선은 물이 포화된 화강암질 조성의 것이다.',
+    '단순화: 지온은 깊이에 정비례한다고 보았고(실제 지온 곡선은 위로 볼록하다), 압력은 암석 기둥의 무게 P = ρgz 로만 구했다. 구역의 범위는 본문 표의 어림값이다. 구역의 경계는 선이 아니라 폭이 있는 전이대여서 구역 사이를 띄워 그렸고, 그 틈에 들어간 구간은 차례에서 뺐다. 용융 개시선은 물이 포화된 화강암질 조성의 것이다.',
   init: function (api) {
+    /* 구역의 범위는 본문 ⑧ 표의 온도·압력 어림값 그대로다(그림 7-8 과 같은 다각형·같은 색). 표의 범위 사이에 남는 틈은 전이대다. */
     var FAC = [
-      { k: 'diag', n: '속성 작용', f: 'fig-paper', s: 'fig-line', lab: 0, p: [[0, 0], [150, 0], [150, 0.35], [0, 0.35]] },
-      { k: 'ze', n: '비석상', f: 'fig-soft-teal', s: 'fig-teal', lab: 0, p: [[150, 0], [260, 0], [260, 0.35], [150, 0.35]] },
-      { k: 'pp', n: '프레나이트–펌펠리아이트상', f: 'fig-soft-violet', s: 'fig-violet', lab: 0, p: [[260, 0], [350, 0], [350, 0.5], [260, 0.5]] },
-      { k: 'hf', n: '혼펠스상', f: 'fig-soft-amber', s: 'fig-amber', lab: 1, lp: [610, 0.09], p: [[400, 0], [820, 0], [820, 0.2], [400, 0.2]] },
-      { k: 'sa', n: '새니디나이트상', f: 'fig-soft-red', s: 'fig-red', lab: 0, p: [[820, 0], [1000, 0], [1000, 0.2], [820, 0.2]] },
-      { k: 'gs', n: '녹색 편암상', f: 'fig-soft-green', s: 'fig-green', lab: 1, lp: [432, 0.45], p: [[350, 0], [400, 0], [400, 0.2], [520, 0.2], [520, 0.92], [350, 0.72]] },
-      { k: 'am', n: '각섬암상', f: 'fig-soft-blue', s: 'fig-blue', lab: 1, lp: [610, 0.70], p: [[520, 0.2], [700, 0.2], [700, 1.33], [520, 1.22], [520, 0.92]] },
-      { k: 'gr', n: '백립암상', f: 'fig-soft-red', s: 'fig-red', lab: 1, lp: [850, 0.75], p: [[700, 0.2], [1000, 0.2], [1000, 1.52], [700, 1.33]] },
-      { k: 'bs', n: '청색 편암상', f: 'fig-soft-blue', s: 'fig-accent', lab: 1, lp: [330, 0.98], p: [[180, 0.52], [520, 0.92], [520, 1.22], [250, 1.3], [180, 1.3]] },
-      { k: 'ec', n: '에클로자이트상', f: 'fig-soft-violet', s: 'fig-violet', lab: 1, lp: [560, 1.70], p: [[180, 1.3], [250, 1.3], [520, 1.22], [700, 1.33], [1000, 1.52], [1000, 2], [180, 2]] }
+      { k: 'diag', n: '속성 작용', f: 'fig-paper', s: 'fig-line', p: [[0, 0], [100, 0], [100, 0.30], [0, 0.30]] },
+      { k: 'ze', n: '비석상', f: 'fig-soft-teal', s: 'fig-teal', lp: [163, 0.15], p: [[100, 0], [250, 0], [250, 0.20], [200, 0.30], [100, 0.30]] },
+      { k: 'pp', n: '프레나이트–펌펠리아이트상', f: 'fig-soft-red', s: 'fig-red', p: [[250, 0.20], [300, 0.20], [300, 0.40], [200, 0.40], [200, 0.30]] },
+      { k: 'hf', n: '혼펠스상', f: 'fig-soft-violet', s: 'fig-violet', lp: [600, 0.10], p: [[400, 0], [800, 0], [800, 0.20], [400, 0.20]] },
+      { k: 'sa', n: '새니디나이트상', f: 'fig-soft-teal', s: 'fig-teal', p: [[800, 0], [1000, 0], [1000, 0.20], [800, 0.20]] },
+      { k: 'gs', n: '녹색 편암상', ln: ['녹색', '편암상'], f: 'fig-soft-green', s: 'fig-green', lp: [425, 0.48], p: [[350, 0.20], [500, 0.20], [500, 0.80], [450, 0.80], [350, 0.72]] },
+      { k: 'am', n: '각섬암상', f: 'fig-soft-amber', s: 'fig-amber', lp: [600, 0.90], p: [[500, 0.30], [700, 0.30], [700, 1.30], [500, 1.22]] },
+      { k: 'gr', n: '백립암상', f: 'fig-soft-red', s: 'fig-red', lp: [850, 0.86], p: [[700, 0.40], [1000, 0.40], [1000, 1.42], [700, 1.30]] },
+      { k: 'bs', n: '청색 편암상', f: 'fig-soft-blue', s: 'fig-blue', lp: [325, 1.40], p: [[200, 0.60], [450, 0.80], [450, 2.0], [200, 2.0]] },
+      { k: 'ec', n: '에클로자이트상', f: 'fig-soft-violet', s: 'fig-violet', lp: [770, 1.72], p: [[450, 1.20], [1000, 1.42], [1000, 2.0], [450, 2.0]] }
     ];
     var TMAX = 1000, PMAX = 2.0;
     var st = { grad: 30, rho: 2800, zmax: 30 };
@@ -38,15 +39,15 @@ Sims.register('mj-facies-geotherm-walk', {
       return null;
     }
 
-    /* 경로가 지나는 변성상의 차례 */
+    /* 경로가 지나는 변성상의 차례 — 그림(1000 ℃, 2.0 GPa) 밖으로 나간 뒤는 세지 않는다 */
     function walk() {
-      var seq = [], melt = null, N = 600, i;
+      var seq = [], melt = null, N = 1400, i;
       for (i = 0; i <= N; i++) {
         var z = st.zmax * i / N;
         var P = pressureGPa(z), T = st.grad * z;
-        if (T > TMAX) { T = TMAX; }
-        if (melt === null && P <= PMAX && T >= solidusT(Math.min(P, PMAX))) melt = { z: z, T: T, P: P };
-        var f = facAt(T, Math.min(P, PMAX - 1e-6));
+        if (T > TMAX || P > PMAX) break;
+        if (melt === null && T >= solidusT(P)) melt = { z: z, T: T, P: P };
+        var f = facAt(T, P);
         if (f && (!seq.length || seq[seq.length - 1].k !== f.k)) seq.push(f);
       }
       return { seq: seq, melt: melt };
@@ -56,7 +57,7 @@ Sims.register('mj-facies-geotherm-walk', {
       if (g <= 12) return ['고압형', '섭입대의 해구 쪽'];
       if (g < 18) return ['고압형과 중압형 사이', '섭입대 안쪽, 두꺼워진 지각의 찬 부분'];
       if (g <= 32) return ['중압형(바로우형)', '대륙 충돌대, 두꺼워진 지각'];
-      if (g < 36) return ['중압형과 저압형 사이', '충돌대 가장자리, 관입체가 더해진 지각'];
+      if (g < 35) return ['중압형과 저압형 사이', '충돌대 가장자리, 관입체가 더해진 지각'];
       return ['저압형(버컨형)', '호상 열도, 열곡, 관입체가 많은 지각'];
     }
 
@@ -135,7 +136,11 @@ Sims.register('mj-facies-geotherm-walk', {
       if (px1 - px0 > 230) {
         ctx.fillStyle = t.figInk; ctx.font = '11px ' + t.fontBody;
         ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-        FAC.forEach(function (f) { if (f.lab) ctx.fillText(f.n, X(f.lp[0]), Y(f.lp[1])); });
+        FAC.forEach(function (f) {
+          if (!f.lp) return;
+          var ls = f.ln || [f.n], j;
+          for (j = 0; j < ls.length; j++) ctx.fillText(ls[j], X(f.lp[0]), Y(f.lp[1]) + (j - (ls.length - 1) / 2) * 13);
+        });
       }
       /* 용융 개시선 */
       ctx.beginPath();

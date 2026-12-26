@@ -834,3 +834,9 @@ python3 tools/authoring/coord/figorder_check.py '대학_전공과정/발생생�
 
 ### 시뮬레이션
 - **minpet-10 ⑥** — 비등 때 금이 좁게·아연이 완만하게, 희석 때 그 반대가 되는지 **눌러서 확인해라**(본문 표와 맞아야 한다). 비등의 pH 상승도 반영되어야 한다.
+
+## SVG 안의 참조 id — 깨지면 무늬·화살촉이 통째로 사라진다
+- `url(#…)`·`href="#…"` 가 가리키는 **id 는 ASCII 영문·숫자·하이픈만** 쓴다. **한글·빈칸 금지** — 빈칸이 들어가면 무늬가 아예 그려지지 않는다(광물·암석학 10 에서 구역 4개가 민무늬로 나왔다).
+- **쓴 표식(marker)·무늬(pattern)·오림(clipPath)은 반드시 `<defs>` 에 정의돼 있어야 한다.** 색을 하나 더 쓰면서 그 색의 화살촉 표식을 안 만들면 화살촉만 조용히 사라진다(공개된 그림 3장에서 발견).
+- 그림을 다 만든 뒤 이 검사를 돌려 0 을 확인한다(저장소 루트에서):
+  `python3 -c "import re,glob;[print(f,u) for f in glob.glob('docs/assets/fig/<id>-*.svg') for t in [open(f,encoding='utf-8').read()] for u in set(re.findall(r'url\(#([^)]*)\)',t)) if u not in set(re.findall(r'\bid=\"([^\"]*)\"',t)) or re.search(r'[^\x21-\x7e]',u)]"`
