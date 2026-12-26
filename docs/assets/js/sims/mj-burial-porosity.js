@@ -9,7 +9,7 @@ Sims.register('mj-burial-porosity', {
   caption: '암석 종류를 고르면 초기 공극률 n₀ 와 감쇠 상수 c 가 함께 바뀐다. 왼쪽 그래프의 파선은 압밀만 적용한 곡선 n = n₀e^(−cz) 이고 실선은 교결까지 더한 곡선이다. 두 곡선의 사이가 교결이 가져간 몫이다. 오른쪽 칸은 같은 깊이의 박편 모식으로, 깊이를 끌면 입자가 가까워지며 접촉이 점 접촉 → 긴 접촉 → 오목볼록 접촉으로 바뀌고 교결이 시작되는 깊이 z_c 를 지나면 틈이 교결물로 메워진다. 입자 모양과 격자는 모식이며, 실제 사암은 입자 크기가 고르지 않고 압력 용해가 자리마다 다르게 일어난다. 교결을 깊이에 비례하는 일정한 속도로 둔 것도 어림이다 — 실제로는 온도와 유체의 흐름에 따라 들쭉날쭉하다.',
   init: function (api) {
     var ROCK = { sand: { n0: 0.49, c: 0.27, nm: '사암' }, mud: { n0: 0.63, c: 0.51, nm: '이암' }, carb: { n0: 0.70, c: 0.52, nm: '탄산염 이암' } };
-    var s = { rock: 'sand', n0: 0.49, c: 0.27, zc: 2.0, rate: 3.0, z: 5.0 };
+    var s = { rock: 'sand', n0: 0.49, c: 0.27, zc: 2.0, rate: 1.5, z: 3.0 };
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.5 : 0.56; }, label: '공극률–깊이 곡선과 같은 깊이의 박편 모식' });
     var ctx = cv.ctx;
     var rNow = api.readout('현재 공극률 '), rPre = api.readout('교결 전 공극률 ');
@@ -20,7 +20,7 @@ Sims.register('mj-burial-porosity', {
     Object.keys(ROCK).forEach(function (k) {
       bts[k] = api.button(ROCK[k].nm, function () { s.rock = k; slN.set(ROCK[k].n0); slC.set(ROCK[k].c); }, { toggle: true, pressed: k === 'sand', parent: g0 });
     });
-    var slZ = api.slider({ id: 'mj-burial-porosity-z', label: '현재 깊이 z', min: 0, max: 6, step: 0.1, value: 5.0,
+    var slZ = api.slider({ id: 'mj-burial-porosity-z', label: '현재 깊이 z', min: 0, max: 6, step: 0.1, value: s.z,
       format: function (v) { return v.toFixed(1) + ' km'; }, onInput: function (v) { s.z = v; update(); } });
     var slN = api.slider({ id: 'mj-burial-porosity-n0', label: '초기 공극률 n₀', min: 0.30, max: 0.70, step: 0.01, value: s.n0,
       format: function (v) { return v.toFixed(2); }, onInput: function (v) { s.n0 = v; update(); } });
@@ -28,7 +28,7 @@ Sims.register('mj-burial-porosity', {
       format: function (v) { return v.toFixed(2) + ' /km'; }, onInput: function (v) { s.c = v; update(); } });
     var slZc = api.slider({ id: 'mj-burial-porosity-zc', label: '교결이 시작되는 깊이 z_c', min: 1, max: 5, step: 0.1, value: s.zc,
       format: function (v) { return v.toFixed(1) + ' km'; }, onInput: function (v) { s.zc = v; update(); } });
-    var slR = api.slider({ id: 'mj-burial-porosity-rate', label: '교결 속도', min: 0, max: 4, step: 0.1, value: 3.0,
+    var slR = api.slider({ id: 'mj-burial-porosity-rate', label: '교결 속도', min: 0, max: 4, step: 0.1, value: s.rate,
       format: function (v) { return v.toFixed(1) + ' %/km'; }, onInput: function (v) { s.rate = v; update(); } });
 
     function nComp(z) { return s.n0 * Math.exp(-s.c * z); }
@@ -98,8 +98,8 @@ Sims.register('mj-burial-porosity', {
 
     // ── 박편 칸 ──
     // 고정된 무작위 원 채우기(한 번만 만든다). 반지름을 g 배 하면 서로 파고들고,
-    // 겹친 두 원은 거듭제곱 축(radical line)에서 잘라 나누므로 덮인 넓이 =
-    // Σπr² − Σ(겹친 렌즈 넓이) 가 된다. 이 값이 고체 부피비 (1 − n_c) 가 되도록 g 를 찾는다.
+    // 겹친 두 원은 거듭제곱 축(radical line)에서 잘라 나누어 그린다.
+    // 칸 안에서 입자가 덮는 넓이가 고체 부피비 (1 − n_c) 가 되도록 g 를 고른다.
     var PACK = (function () {
       var seed = 20240917, rnd = function () { seed = (seed * 1103515245 + 12345) & 0x7fffffff; return seed / 0x7fffffff; };
       var out = [], tries = 0;
@@ -119,27 +119,36 @@ Sims.register('mj-burial-porosity', {
       }
       return { g: out, pairs: pairs };
     })();
-    function lens(r1, r2, d) {
-      if (d >= r1 + r2) return 0;
-      if (d <= Math.abs(r1 - r2)) { var m = Math.min(r1, r2); return Math.PI * m * m; }
-      var c1 = (d * d + r1 * r1 - r2 * r2) / (2 * d * r1), c2 = (d * d + r2 * r2 - r1 * r1) / (2 * d * r2);
-      c1 = Math.max(-1, Math.min(1, c1)); c2 = Math.max(-1, Math.min(1, c2));
-      var q = (-d + r1 + r2) * (d + r1 - r2) * (d - r1 + r2) * (d + r1 + r2);
-      return r1 * r1 * Math.acos(c1) + r2 * r2 * Math.acos(c2) - 0.5 * Math.sqrt(Math.max(0, q));
-    }
-    function coverage(g) {
-      var A = 0, i;
-      for (i = 0; i < PACK.g.length; i++) A += Math.PI * Math.pow(PACK.g[i].r * g, 2);
-      for (i = 0; i < PACK.pairs.length; i++) {
-        var pr = PACK.pairs[i];
-        A -= lens(PACK.g[pr.a].r * g, PACK.g[pr.b].r * g, pr.d);
+    // 반지름을 g 배 했을 때 칸 안에서 입자가 덮는 넓이의 비를 미리 재어 둔다(70×70 격자).
+    // 거듭제곱 축에서 잘라 나누므로 그려지는 입자들의 합집합이 곧 이 넓이다.
+    var CAL = (function () {
+      var G = PACK.g, M = 70, tab = [];
+      for (var k = 0; k <= 40; k++) {
+        var g = 0.45 + k * 0.055, hit = 0;
+        for (var iy = 0; iy < M; iy++) {
+          var yy = (iy + 0.5) / M;
+          for (var ix = 0; ix < M; ix++) {
+            var xx = (ix + 0.5) / M;
+            for (var m = 0; m < G.length; m++) {
+              var rr = G[m].r * g;
+              var dx = xx - G[m].x, dy = yy - G[m].y;
+              if (dx * dx + dy * dy <= rr * rr) { hit++; break; }
+            }
+          }
+        }
+        tab.push([g, hit / (M * M)]);
       }
-      return A;          // 단위 정사각형 기준
-    }
+      return tab;
+    })();
     function solveG(target) {
-      var lo = 0.2, hi = 3.0, k;
-      for (k = 0; k < 26; k++) { var mid = (lo + hi) / 2; if (coverage(mid) < target) lo = mid; else hi = mid; }
-      return (lo + hi) / 2;
+      for (var i = 1; i < CAL.length; i++) {
+        if (CAL[i][1] >= target) {
+          var p0 = CAL[i - 1], p1 = CAL[i];
+          var t = (target - p0[1]) / Math.max(1e-6, p1[1] - p0[1]);
+          return p0[0] + t * (p1[0] - p0[0]);
+        }
+      }
+      return CAL[CAL.length - 1][0];
     }
 
     function thin(T, r) {

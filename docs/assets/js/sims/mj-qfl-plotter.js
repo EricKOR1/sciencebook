@@ -96,9 +96,9 @@ Sims.register('mj-qfl-plotter', {
     function draw() {
       var T = api.tokens(); ctx.clearRect(0, 0, cv.w, cv.h);
       var w = cv.w, h = cv.h, narrow = w < 560;
-      var side = narrow ? Math.min(w - 40, (h - 80) / 1.08) : Math.min((w - 60) / 2, (h - 70) / 0.9);
+      var side = narrow ? Math.min(w - 40, (h - 80) / 1.08) : Math.min((w - 150) / 2, (h - 70) / 0.9);
       var ytop = 40, y2 = narrow ? ytop + side * 0.866 + 60 : ytop;
-      var cx1 = narrow ? w / 2 : w / 4 + 6, cx2 = narrow ? w / 2 : w * 3 / 4 - 6;
+      var cx1 = narrow ? w / 2 : w * 0.265, cx2 = narrow ? w / 2 : w * 0.735;
       var P1 = tri(T, cx1, ytop, side, ['Q', 'F', 'L'], 'QFL — 처트를 Q 로');
       var P2 = tri(T, cx2, y2, side, ['Qm', 'F', 'Lt'], 'QmFLt — 처트를 Lt 로');
       var a = qfl(), b = qmflt();

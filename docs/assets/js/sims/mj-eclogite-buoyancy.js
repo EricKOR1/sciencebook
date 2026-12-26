@@ -53,8 +53,10 @@ Sims.register('mj-eclogite-buoyancy', {
     function geom() {
       var w = cv.w, h = cv.h, stacked = w < 620;
       return stacked
-        ? { bar: { x: 10, y: 8, w: w - 20, h: h * 0.44 }, sec: { x: 10, y: h * 0.50, w: w - 20, h: h * 0.48 }, stacked: true }
-        : { bar: { x: 8, y: 10, w: w * 0.50 - 16, h: h - 20 }, sec: { x: w * 0.52, y: 10, w: w * 0.48 - 16, h: h - 20 }, stacked: false };
+        ? { bar: { x: 10, y: 6, w: w - 20, h: 214 }, sec: { x: 10, y: 222, w: w - 20, h: h - 228 },
+            stacked: true }
+        : { bar: { x: 8, y: 10, w: w * 0.50 - 16, h: h - 20 },
+            sec: { x: w * 0.52, y: 10, w: w * 0.48 - 16, h: h - 20 }, stacked: false };
     }
 
     function draw() {
@@ -67,12 +69,13 @@ Sims.register('mj-eclogite-buoyancy', {
 
     function drawBar(T, b) {
       var lo = 2.5, hi = 3.6;
-      var x0 = b.x + 16, x1 = b.x + b.w - 16;
+      var x0 = b.x + 18, x1 = b.x + b.w - 18;
       function X(r) { return x0 + (r - lo) / (hi - lo) * (x1 - x0); }
-      var yb = b.y + b.h * 0.42, bh = 34;
+      var top0 = b.y + Math.max(6, (b.h - 206) / 2);
+      var yb = top0 + 56, bh = 32;
       ctx.font = '13px ' + (T.fontBody || 'sans-serif');
       ctx.fillStyle = T.figInk; ctx.textAlign = 'left';
-      ctx.fillText('평균 밀도', b.x + 16, b.y + 20);
+      ctx.fillText('평균 밀도 (g/cm\u00b3)', b.x + 18, top0 + 12);
 
       /* 눈금 */
       ctx.font = '11.5px ' + (T.fontBody || 'sans-serif');
@@ -82,7 +85,6 @@ Sims.register('mj-eclogite-buoyancy', {
         ctx.beginPath(); ctx.moveTo(X(r), yb + bh + 4); ctx.lineTo(X(r), yb + bh + 10); ctx.stroke();
         ctx.fillText(r.toFixed(1), X(r), yb + bh + 22);
       }
-      ctx.fillText('g/cm³', X(3.55), yb + bh + 40);
 
       /* 막대 */
       var ra = rhoAvg(), sink = ra > state.rm;
@@ -94,27 +96,30 @@ Sims.register('mj-eclogite-buoyancy', {
 
       /* 맨틀 기준선 */
       ctx.strokeStyle = T.figInk; ctx.lineWidth = 2.4;
-      ctx.beginPath(); ctx.moveTo(X(state.rm), yb - 26); ctx.lineTo(X(state.rm), yb + bh + 2); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(X(state.rm), yb - 22); ctx.lineTo(X(state.rm), yb + bh + 2); ctx.stroke();
       ctx.fillStyle = T.figInk; ctx.textAlign = 'center'; ctx.font = '12px ' + (T.fontBody || 'sans-serif');
-      ctx.fillText('맨틀 ' + state.rm.toFixed(2), X(state.rm), yb - 36);
+      ctx.fillText('맨틀 ' + state.rm.toFixed(2), X(state.rm), yb - 30);
 
       /* 양 끝 표시 */
       ctx.fillStyle = T.figMuted; ctx.font = '11.5px ' + (T.fontBody || 'sans-serif');
       ctx.textAlign = 'center';
       ctx.fillText('지각 ' + state.rc.toFixed(2), X(state.rc), yb + bh + 40);
-      ctx.fillText('에클로자이트 ' + RHO_ECL.toFixed(2), X(RHO_ECL), yb + bh + 40);
+      ctx.textAlign = 'right';
+      ctx.fillText('에클로자이트 ' + RHO_ECL.toFixed(2), x1, yb + bh + 40);
 
       /* 판정 */
+      ctx.textAlign = 'left';
       ctx.font = '15px ' + (T.fontBody || 'sans-serif');
-      ctx.fillStyle = sink ? T.figRed : T.figBlue; ctx.textAlign = 'left';
-      ctx.fillText(sink ? '가라앉음' : '떠오름', b.x + 16, yb + bh + 66);
+      ctx.fillStyle = sink ? T.figRed : T.figBlue;
+      ctx.fillText(sink ? '가라앉음' : '떠오름', b.x + 18, yb + bh + 66);
       ctx.font = '12.5px ' + (T.fontBody || 'sans-serif');
       ctx.fillStyle = T.figInk;
-      ctx.fillText('ρ = (1 − f)·' + state.rc.toFixed(2) + ' + f·' + RHO_ECL.toFixed(2)
-        + ' = ' + ra.toFixed(3), b.x + 16, yb + bh + 90);
+      ctx.fillText('\u03c1 = (1 \u2212 f)\u00b7' + state.rc.toFixed(2) + ' + f\u00b7' + RHO_ECL.toFixed(2)
+        + ' = ' + ra.toFixed(3), b.x + 18, yb + bh + 90);
       var fc = fCrit();
-      ctx.fillText('부력이 0 이 되는 f = ' + (fc === null ? '없음' : fc.toFixed(3) + ' (약 ' + fc.toFixed(2) + ')'),
-        b.x + 16, yb + bh + 110);
+      ctx.fillText('부력이 0 이 되는 f = '
+        + (fc === null ? '없음' : fc.toFixed(3) + ' (약 ' + fc.toFixed(2) + ')'),
+        b.x + 18, yb + bh + 110);
     }
 
     function drawSection(T, b) {

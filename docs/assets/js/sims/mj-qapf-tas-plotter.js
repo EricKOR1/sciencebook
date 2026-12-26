@@ -62,8 +62,8 @@ Sims.register('mj-qapf-tas-plotter', {
       if (o.up) {
         var q = (ap + Q) > 0 ? 100 * Q / (Q + ap) : 0;
         o.v = q;
-        if (q > 90) o.name = '석영암';
-        else if (q > 60) o.name = '석영이 풍부한 화강암류';
+        if (q > 90) o.name = '석영암 (본문 표 밖)';
+        else if (q > 60) o.name = '석영이 풍부한 화강암류 (본문 표 밖)';
         else if (q >= 20) o.name = plagName(pl, ROW_Q2060);
         else if (q >= 5) o.name = plagName(pl, ROW_Q520);
         else o.name = plagName(pl, ROW_Q05);
