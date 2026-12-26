@@ -460,6 +460,7 @@ Sims.register('mj-phase-diagram-walk', {
       var ends = [];
       if (cur.xl !== null && cur.xl !== undefined) ends.push([cur.xl, T.figRed]);
       if (st.sys === 'plag') { if (cur.xs !== null && cur.xs !== undefined) ends.push([cur.xs, T.figBlue]); }
+      else if (cur.note === '액체만') { /* 상이 하나뿐이면 연결선이 없다 */ }
       else if (st.sys === 'dian') { if (cur.xl !== null && cur.xl !== undefined) ends.push([st.z < 42 ? 0 : 100, T.figBlue]); }
       else if (cur.xl !== null && cur.xl !== undefined) {
         if (cur.xl <= PER && st.z < PER) ends.push([FO, T.figTeal]);
