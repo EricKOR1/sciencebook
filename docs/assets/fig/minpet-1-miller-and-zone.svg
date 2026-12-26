@@ -79,15 +79,19 @@
   <path d="M598.00 64.00 L601.26 71.30 L594.74 71.30 Z" style="fill:var(--fig-teal);stroke:var(--fig-teal);stroke-width:0.60"/>
   <text x="608.00" y="66.00" class="mp1-lbl">[001]</text>
   <path d="M598.00 125.44 L598.00 86.56 L598.00 226.56 L598.00 265.44 Z" style="fill:none;stroke:var(--fig-blue);stroke-width:2.20"/>
-  <text x="608.00" y="79.06" class="mp1-sm" text-anchor="start">(100)</text>
+  <line x1="530.00" y1="292.00" x2="556.00" y2="292.00" style="stroke:var(--fig-blue);stroke-width:2.20"/>
+  <text x="562.00" y="296.00" class="mp1-sm" text-anchor="start">(100)</text>
   <path d="M636.18 119.75 L559.82 92.25 L559.82 232.25 L636.18 259.75 Z" style="fill:none;stroke:var(--fig-red);stroke-width:2.20;stroke-dasharray:9 5"/>
-  <text x="542.94" y="85.78" class="mp1-sm" text-anchor="end">(110)</text>
+  <line x1="530.00" y1="312.00" x2="556.00" y2="312.00" style="stroke:var(--fig-red);stroke-width:2.20;stroke-dasharray:9 5"/>
+  <text x="562.00" y="316.00" class="mp1-sm" text-anchor="start">(110)</text>
   <path d="M652.00 106.00 L544.00 106.00 L544.00 246.00 L652.00 246.00 Z" style="fill:none;stroke:var(--fig-green);stroke-width:2.20;stroke-dasharray:3 3"/>
-  <text x="524.28" y="102.00" class="mp1-sm" text-anchor="end">(010)</text>
+  <line x1="530.00" y1="332.00" x2="556.00" y2="332.00" style="stroke:var(--fig-green);stroke-width:2.20;stroke-dasharray:3 3"/>
+  <text x="562.00" y="336.00" class="mp1-sm" text-anchor="start">(010)</text>
   <path d="M559.82 119.75 L636.18 92.25 L636.18 232.25 L559.82 259.75 Z" style="fill:none;stroke:var(--fig-violet);stroke-width:2.20;stroke-dasharray:10 4 2 4"/>
-  <text x="653.06" y="85.78" class="mp1-sm" text-anchor="start">(11̅0)</text>
-  <text x="598.00" y="300.00" class="mp1-sm" text-anchor="middle">네 면 모두 [001] 에 나란하다</text>
-  <text x="598.00" y="320.00" class="mp1-sm" text-anchor="middle">l = 0 이므로 hu + kv + lw = 0</text>
-  <text x="598.00" y="338.00" class="mp1-sm" text-anchor="middle">(위에서 비스듬히 본 그림)</text>
+  <line x1="530.00" y1="352.00" x2="556.00" y2="352.00" style="stroke:var(--fig-violet);stroke-width:2.20;stroke-dasharray:10 4 2 4"/>
+  <text x="562.00" y="356.00" class="mp1-sm" text-anchor="start">(11̅0)</text>
+  <text x="598.00" y="394.00" class="mp1-sm" text-anchor="middle">네 면 모두 [001] 에 나란하다</text>
+  <text x="598.00" y="412.00" class="mp1-sm" text-anchor="middle">l = 0 이므로 hu + kv + lw = 0</text>
+  <text x="598.00" y="430.00" class="mp1-sm" text-anchor="middle">(위에서 비스듬히 본 그림)</text>
   <text x="360.00" y="456.00" class="mp1-sm" text-anchor="middle">한 정대에 든 면들은 모두 정대축에 나란한 ‘칼날’이다 — 전자 회절 사진 한 장에 찍히는 점들이 바로 이 면들이다</text>
 </svg>
