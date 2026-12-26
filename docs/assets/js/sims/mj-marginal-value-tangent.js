@@ -125,6 +125,7 @@ Sims.register('mj-marginal-value-tangent', {
       ctx.fillStyle = T.figPaper; ctx.fillRect(0, 0, W, H);
       var narrow = W < 560;
       var s = solve();
+      var corner = st.two && (s.t1 <= 1e-6 || s.t2 <= 1e-6);   // 한 패치가 처음부터 R* 아래라 들를 가치가 없는 경우
       var gmax = Math.max(gv(XMAX, st.a, st.b), st.two ? gv(XMAX, st.a2, st.b2) : 0);
       var ymax = Math.ceil(gmax / 5) * 5;
 
@@ -160,10 +161,10 @@ Sims.register('mj-marginal-value-tangent', {
         tangent(s.t1, st.a, st.b, T.figBlue, 't₁* = ' + s.t1.toFixed(2) + '분', 1);
         tangent(s.t2, st.a2, st.b2, T.figViolet, 't₂* = ' + s.t2.toFixed(2) + '분', -1);
         ctx.fillStyle = T.figInk; ctx.font = 'bold 11px ' + T.fontBody; ctx.textAlign = 'left';
-        ctx.fillText('두 접선이 평행하다', p1.X(XMIN) + 6, p1.Y(ymax) + 26);
+        ctx.fillText(corner ? '한쪽은 들를 가치가 없다' : '두 접선이 평행하다', p1.X(XMIN) + 6, p1.Y(ymax) + 26);
         ctx.fillText('R* = ' + s.R.toFixed(2) + ' 개/분', p1.X(XMIN) + 6, p1.Y(ymax) + 42);
         ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody;
-        ctx.fillText('기준은 패치 유형과 무관', p1.X(XMIN) + 6, p1.Y(ymax) + 58);
+        ctx.fillText(corner ? '처음부터 순간 섭취율이 R* 아래다' : '기준은 패치 유형과 무관', p1.X(XMIN) + 6, p1.Y(ymax) + 58);
       } else {
         tangent(s.t1, st.a, st.b, T.figBlue, 't* = ' + s.t1.toFixed(2) + '분');
         dot(p1, -st.tau, 0, T.figBlue, T, 4.5);
@@ -235,7 +236,8 @@ Sims.register('mj-marginal-value-tangent', {
       if (st.two) {
         rT.set('t₁* ' + s.t1.toFixed(2) + ' 분 / t₂* ' + s.t2.toFixed(2) + ' 분');
         rTh.set('두 패치 모드에서는 쓰지 않는다');
-        rG.set('두 패치 모두 ' + s.R.toFixed(3) + ' 개/분 (같다)');
+        rG.set(corner ? s.R.toFixed(3) + ' 개/분 — 체류 시간이 0 인 패치는 들르지 않는다'
+                      : '두 패치 모두 ' + s.R.toFixed(3) + ' 개/분 (같다)');
       } else {
         rT.set(s.t1.toFixed(3) + ' 분');
         rTh.set(Math.sqrt(st.b * st.tau).toFixed(3) + ' 분');
