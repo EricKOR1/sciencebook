@@ -15,7 +15,7 @@ Sims.register('mj-qfl-plotter', {
       { nm: '절개된 마그마호', pts: [[50, 50, 0], [50, 0, 50], [0, 50, 50], [0, 100, 0]], k: 'figSoftGreen', e: 'figGreen' },
       { nm: '절개 안 된 마그마호', pts: [[50, 0, 50], [0, 50, 50], [0, 0, 100]], k: 'figSoftViolet', e: 'figViolet' }
     ];
-    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.6 : 0.6; }, label: 'QFL 삼각도와 QmFLt 삼각도에 찍힌 조성' });
+    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.6 : 0.47; }, label: 'QFL 삼각도와 QmFLt 삼각도에 찍힌 조성' });
     var ctx = cv.ctx;
     var rN = api.readout('골격 점수 N '), rQfl = api.readout('QFL '), rQmflt = api.readout('QmFLt ');
     var rSe = api.readout('표준 오차 '), rField = api.readout('든 구역 ');
@@ -96,7 +96,7 @@ Sims.register('mj-qfl-plotter', {
     function draw() {
       var T = api.tokens(); ctx.clearRect(0, 0, cv.w, cv.h);
       var w = cv.w, h = cv.h, narrow = w < 560;
-      var side = narrow ? Math.min(w - 40, (h - 80) / 1.08) : Math.min((w - 150) / 2, (h - 70) / 0.9);
+      var side = narrow ? Math.min(w - 40, (h - 80) / 1.08) : Math.min((w - 150) / 2, (h - 95) / 0.866);
       var ytop = 40, y2 = narrow ? ytop + side * 0.866 + 60 : ytop;
       var cx1 = narrow ? w / 2 : w * 0.265, cx2 = narrow ? w / 2 : w * 0.735;
       var P1 = tri(T, cx1, ytop, side, ['Q', 'F', 'L'], 'QFL — 처트를 Q 로');
