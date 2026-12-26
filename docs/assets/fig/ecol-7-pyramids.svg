@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" role="img" aria-labelledby="t-ecol-7-pyramids d-ecol-7-pyramids">
+  <title id="t-ecol-7-pyramids">그림 생태학 7-5 생태 피라미드 세 가지의 비교</title>
+  <desc id="d-ecol-7-pyramids">같은 먹이 사슬을 개체 수·생물량·생산량으로 쌓으면 모양이 달라진다. 칸의 가로 길이는 값의 로그에 비례하게 그렸으므로 길이의 비가 값의 비는 아니다.</desc>
+  <style>
+    .ecol-7-pyramids-ax{font-size:15px;fill:var(--fig-ink)}
+    .ecol-7-pyramids-tk{font-size:13px;fill:var(--fig-muted)}
+    .ecol-7-pyramids-lb{font-size:14px;fill:var(--fig-ink)}
+    .ecol-7-pyramids-sm{font-size:13px;fill:var(--fig-muted)}
+    .ecol-7-pyramids-bd{font-size:14px;fill:var(--fig-ink);font-weight:600}
+  </style>
+  <defs>
+    <marker id="ecol-7-pyramids-ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" style="fill:var(--fig-ink)"/>
+    </marker>
+  </defs>
+  <text x="118.0" y="44.0" text-anchor="middle" class="ecol-7-pyramids-bd">(가) 개체 수</text>
+  <text x="118.0" y="64.0" text-anchor="middle" class="ecol-7-pyramids-sm">(마리/m²에 비례)</text>
+  <rect x="95.0" y="206.0" width="46.0" height="34.0" rx="3" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:2"/>
+  <text x="118.0" y="228.0" text-anchor="middle" class="ecol-7-pyramids-sm">나무 1</text>
+  <rect x="26.0" y="165.0" width="184.0" height="34.0" rx="3" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:2"/>
+  <text x="118.0" y="187.0" text-anchor="middle" class="ecol-7-pyramids-sm">애벌레 3000</text>
+  <rect x="75.2" y="124.0" width="85.7" height="34.0" rx="3" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:2"/>
+  <text x="118.0" y="146.0" text-anchor="middle" class="ecol-7-pyramids-sm">새 10</text>
+  <text x="118.0" y="266.0" text-anchor="middle" class="ecol-7-pyramids-sm">아래가 좁은 역전형</text>
+  <text x="360.0" y="44.0" text-anchor="middle" class="ecol-7-pyramids-bd">(나) 생물량 (g C/m²)</text>
+  <text x="268.0" y="64.0" text-anchor="middle" class="ecol-7-pyramids-sm">숲</text>
+  <rect x="188.0" y="206.0" width="160.0" height="34.0" rx="3" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:2"/>
+  <text x="268.0" y="228.0" text-anchor="middle" class="ecol-7-pyramids-sm">생산자 10000</text>
+  <rect x="224.0" y="165.0" width="88.0" height="34.0" rx="3" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:2"/>
+  <text x="268.0" y="187.0" text-anchor="middle" class="ecol-7-pyramids-sm">초식 100</text>
+  <rect x="242.0" y="124.0" width="52.0" height="34.0" rx="3" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:2"/>
+  <text x="268.0" y="146.0" text-anchor="middle" class="ecol-7-pyramids-sm">육식 10</text>
+  <text x="268.0" y="266.0" text-anchor="middle" class="ecol-7-pyramids-sm">정상형</text>
+  <text x="452.0" y="64.0" text-anchor="middle" class="ecol-7-pyramids-sm">외양</text>
+  <rect x="409.0" y="206.0" width="86.0" height="34.0" rx="3" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:2"/>
+  <text x="452.0" y="228.0" text-anchor="middle" class="ecol-7-pyramids-sm">식물 플랑크톤 4</text>
+  <rect x="377.0" y="165.0" width="150.0" height="34.0" rx="3" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:2"/>
+  <text x="452.0" y="187.0" text-anchor="middle" class="ecol-7-pyramids-sm">동물 플랑크톤 8</text>
+  <text x="452.0" y="266.0" text-anchor="middle" class="ecol-7-pyramids-sm">역전형</text>
+  <text x="612.0" y="44.0" text-anchor="middle" class="ecol-7-pyramids-bd">(다) 생산량</text>
+  <text x="612.0" y="64.0" text-anchor="middle" class="ecol-7-pyramids-sm">(g C/(m²·yr))</text>
+  <rect x="527.0" y="206.0" width="170.0" height="34.0" rx="3" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:2"/>
+  <text x="612.0" y="228.0" text-anchor="middle" class="ecol-7-pyramids-sm">300</text>
+  <rect x="555.5" y="165.0" width="113.0" height="34.0" rx="3" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:2"/>
+  <text x="612.0" y="187.0" text-anchor="middle" class="ecol-7-pyramids-sm">60</text>
+  <rect x="584.0" y="124.0" width="56.0" height="34.0" rx="3" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:2"/>
+  <text x="612.0" y="146.0" text-anchor="middle" class="ecol-7-pyramids-sm">12</text>
+  <text x="612.0" y="266.0" text-anchor="middle" class="ecol-7-pyramids-sm">늘 정상형</text>
+  <line x1="204.0" y1="36.0" x2="204.0" y2="276.0" style="fill:none;stroke:var(--fig-line);stroke-width:1.2;stroke-dasharray:4 4"/>
+  <line x1="532.0" y1="36.0" x2="532.0" y2="276.0" style="fill:none;stroke:var(--fig-line);stroke-width:1.2;stroke-dasharray:4 4"/>
+  <rect x="286.0" y="294.0" width="348.0" height="62.0" rx="6" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.6;fill-opacity:0.5"/>
+  <text x="460.0" y="316.0" text-anchor="middle" class="ecol-7-pyramids-lb">외양의 회전 시간: 식물 플랑크톤 약 4.9일, 동물 플랑크톤 약 49일</text>
+  <text x="460.0" y="338.0" text-anchor="middle" class="ecol-7-pyramids-sm">빨리 만들어 빨리 먹히면 순간 재고가 작아진다</text>
+  <text x="36.0" y="384.0" class="ecol-7-pyramids-lb">• 개체 수와 생물량 피라미드는 뒤집힐 수 있지만, 생산량(에너지) 피라미드는 뒤집히지 않는다.</text>
+  <text x="48.0" y="406.0" class="ecol-7-pyramids-lb">단계마다 호흡으로 열이 빠져나가기 때문이다.</text>
+  <text x="36.0" y="434.0" class="ecol-7-pyramids-lb">• 칸의 가로 길이는 각 칸 안에서 값의 로그에 비례하게 그렸다. 칸끼리 길이를 직접 견주면 안 된다.</text>
+  <text x="36.0" y="462.0" class="ecol-7-pyramids-sm">• 모식도이며, 숲과 외양의 값은 서로 다른 생태계의 보기다.</text>
+</svg>

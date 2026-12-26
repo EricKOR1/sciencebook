@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 452" role="img" aria-labelledby="t-ecol-4-phase-plane-isoclines d-ecol-4-phase-plane-isoclines">
+  <title id="t-ecol-4-phase-plane-isoclines">그림 생태학 4-1 상평면과 등사선 읽는 법 — 네 칸마다 화살표 방향이 다르다</title>
+  <desc id="d-ecol-4-phase-plane-isoclines">두 종의 밀도를 두 축으로 삼은 상평면 모식도. 실선은 종 1 의 증가율이 0 이 되는 등사선, 파선은 종 2 의 등사선이다. 실선 위에서는 가로 성분이 0 이라 화살표가 세로로만, 파선 위에서는 세로 성분이 0 이라 화살표가 가로로만 놓인다. 두 선이 평면을 네 칸으로 나누고 칸마다 두 성분을 합친 화살표의 방향이 다르며, 두 선이 만나는 자리가 평형점이다. 축에 눈금을 넣지 않은 일반 모식도다.</desc>
+  <style>.ecol-4-phase-plane-isoclines-t{font-size:14px;fill:var(--fig-ink)} .ecol-4-phase-plane-isoclines-b{font-size:14px;fill:var(--fig-ink);font-weight:600} .ecol-4-phase-plane-isoclines-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .ecol-4-phase-plane-isoclines-s{font-size:13px;fill:var(--fig-muted)} .ecol-4-phase-plane-isoclines-k{font-size:11.5px;fill:var(--fig-muted)} .ecol-4-phase-plane-isoclines-i{font-size:13px;fill:var(--fig-ink);font-style:italic} .ecol-4-phase-plane-isoclines-lg{font-size:13px;fill:var(--fig-ink)}</style>
+  <defs><marker id="ecol-4-phase-plane-isoclines-a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" style="fill:var(--fig-violet)"/></marker><marker id="ecol-4-phase-plane-isoclines-a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" style="fill:var(--fig-blue)"/></marker><marker id="ecol-4-phase-plane-isoclines-a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" style="fill:var(--fig-amber)"/></marker><marker id="ecol-4-phase-plane-isoclines-ax" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" style="fill:var(--fig-ink)"/></marker></defs>
+  <line x1="88.00" y1="368.00" x2="564.00" y2="368.00" style="fill:none;stroke:var(--fig-ink);stroke-width:1.3" marker-end="url(#ecol-4-phase-plane-isoclines-ax)"/>
+  <line x1="88.00" y1="368.00" x2="88.00" y2="36.00" style="fill:none;stroke:var(--fig-ink);stroke-width:1.3" marker-end="url(#ecol-4-phase-plane-isoclines-ax)"/>
+  <text x="568.00" y="388.00" text-anchor="end" class="ecol-4-phase-plane-isoclines-t">종 1 의 밀도 N₁</text>
+  <text x="82.00" y="30.00" text-anchor="start" class="ecol-4-phase-plane-isoclines-t">종 2 의 밀도 N₂</text>
+  <text x="80.00" y="386.00" text-anchor="middle" class="ecol-4-phase-plane-isoclines-s">0</text>
+  <path d="M 88.00 368.00 L 309.93 368.00 L 174.05 174.53 L 88.00 118.53 Z" style="fill:var(--fig-soft-green);stroke:none;stroke-width:1;fill-opacity:0.35"/>
+  <line x1="88.00" y1="118.53" x2="471.33" y2="368.00" style="fill:none;stroke:var(--fig-blue);stroke-width:2.6"/>
+  <line x1="88.00" y1="52.00" x2="309.93" y2="368.00" style="fill:none;stroke:var(--fig-amber);stroke-width:2.6;stroke-dasharray:8 5"/>
+  <line x1="112.21" y1="134.28" x2="112.21" y2="100.28" style="fill:none;stroke:var(--fig-blue);stroke-width:2" marker-end="url(#ecol-4-phase-plane-isoclines-a2)"/>
+  <line x1="156.60" y1="163.17" x2="156.60" y2="129.17" style="fill:none;stroke:var(--fig-blue);stroke-width:2" marker-end="url(#ecol-4-phase-plane-isoclines-a2)"/>
+  <line x1="330.11" y1="276.09" x2="330.11" y2="310.09" style="fill:none;stroke:var(--fig-blue);stroke-width:2" marker-end="url(#ecol-4-phase-plane-isoclines-a2)"/>
+  <line x1="120.28" y1="97.96" x2="86.28" y2="97.96" style="fill:none;stroke:var(--fig-amber);stroke-width:2" marker-end="url(#ecol-4-phase-plane-isoclines-a3)"/>
+  <line x1="229.23" y1="253.09" x2="263.23" y2="253.09" style="fill:none;stroke:var(--fig-amber);stroke-width:2" marker-end="url(#ecol-4-phase-plane-isoclines-a3)"/>
+  <line x1="281.68" y1="327.78" x2="315.68" y2="327.78" style="fill:none;stroke:var(--fig-amber);stroke-width:2" marker-end="url(#ecol-4-phase-plane-isoclines-a3)"/>
+  <line x1="173.32" y1="323.68" x2="204.43" y2="292.57" style="fill:none;stroke:var(--fig-violet);stroke-width:2.6" marker-end="url(#ecol-4-phase-plane-isoclines-a1)"/>
+  <line x1="369.87" y1="146.21" x2="338.76" y2="177.32" style="fill:none;stroke:var(--fig-violet);stroke-width:2.6" marker-end="url(#ecol-4-phase-plane-isoclines-a1)"/>
+  <line x1="137.85" y1="142.40" x2="106.74" y2="111.29" style="fill:none;stroke:var(--fig-violet);stroke-width:2.6" marker-end="url(#ecol-4-phase-plane-isoclines-a1)"/>
+  <line x1="290.34" y1="280.93" x2="321.45" y2="312.04" style="fill:none;stroke:var(--fig-violet);stroke-width:2.6" marker-end="url(#ecol-4-phase-plane-isoclines-a1)"/>
+  <circle cx="174.05" cy="174.53" r="6.2" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:2.2"/>
+  <text x="187.05" y="151.53" class="ecol-4-phase-plane-isoclines-b">평형점</text>
+  <text x="187.05" y="167.53" class="ecol-4-phase-plane-isoclines-k">두 성분이 모두 0</text>
+  <rect x="564.00" y="60.00" width="140.00" height="136.00" rx="8" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1"/>
+  <line x1="572.00" y1="84.00" x2="602.00" y2="84.00" style="fill:none;stroke:var(--fig-blue);stroke-width:2.6"/>
+  <text x="608.00" y="88.00" class="ecol-4-phase-plane-isoclines-k">종 1 의 등사선</text>
+  <text x="572.00" y="106.00" class="ecol-4-phase-plane-isoclines-k">(dN₁/dt = 0)</text>
+  <line x1="572.00" y1="128.00" x2="602.00" y2="128.00" style="fill:none;stroke:var(--fig-amber);stroke-width:2.6;stroke-dasharray:8 5"/>
+  <text x="608.00" y="132.00" class="ecol-4-phase-plane-isoclines-k">종 2 의 등사선</text>
+  <text x="572.00" y="150.00" class="ecol-4-phase-plane-isoclines-k">(dN₂/dt = 0)</text>
+  <text x="572.00" y="168.00" class="ecol-4-phase-plane-isoclines-k">옅은 칸 = 둘 다 느는 자리</text>
+  <line x1="572.00" y1="186.00" x2="596.00" y2="174.00" style="fill:none;stroke:var(--fig-violet);stroke-width:2.6" marker-end="url(#ecol-4-phase-plane-isoclines-a1)"/>
+  <text x="604.00" y="184.00" class="ecol-4-phase-plane-isoclines-k">칸마다 합친 흐름</text>
+  <text x="564.00" y="222.00" class="ecol-4-phase-plane-isoclines-b">읽는 차례</text>
+  <text x="564.00" y="244.00" class="ecol-4-phase-plane-isoclines-k">① 두 등사선을 긋는다</text>
+  <text x="564.00" y="263.00" class="ecol-4-phase-plane-isoclines-k">② 선 위의 화살표 방향을</text>
+  <text x="564.00" y="282.00" class="ecol-4-phase-plane-isoclines-k">     한 번씩 따진다</text>
+  <text x="564.00" y="301.00" class="ecol-4-phase-plane-isoclines-k">③ 칸마다 두 성분을 더해</text>
+  <text x="564.00" y="320.00" class="ecol-4-phase-plane-isoclines-k">     대각 화살표를 얻는다</text>
+  <text x="88.00" y="408.00" class="ecol-4-phase-plane-isoclines-t">등사선 안쪽(원점 쪽)에서는 그 종이 늘고 바깥쪽에서는 준다 — 이 한 문장이 네 칸의 화살표를 모두 정한다.</text>
+  <text x="88.00" y="430.00" class="ecol-4-phase-plane-isoclines-s">각 칸 안에서는 두 증가율의 부호가 바뀌지 않으므로, 칸마다 한 번씩만 따져 보면 평면 전체의 흐름을 알 수 있다.</text>
+</svg>

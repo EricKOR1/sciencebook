@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 580" role="img" aria-labelledby="t-ecol-7-carbon-cycle d-ecol-7-carbon-cycle">
+  <title id="t-ecol-7-carbon-cycle">그림 생태학 7-7 산업화 이전 전 지구 탄소 순환</title>
+  <desc id="d-ecol-7-carbon-cycle">상자 안의 수는 저장고 크기(Pg C), 화살표 옆의 수는 해마다의 유량(Pg C/yr)이다. 상자 아래의 체류 시간은 저장고를 그 상자의 유출량으로 나눈 값이다. 사람이 더한 배출은 그리지 않았다.</desc>
+  <style>
+    .ecol-7-carbon-cycle-ax{font-size:15px;fill:var(--fig-ink)}
+    .ecol-7-carbon-cycle-tk{font-size:13px;fill:var(--fig-muted)}
+    .ecol-7-carbon-cycle-lb{font-size:14px;fill:var(--fig-ink)}
+    .ecol-7-carbon-cycle-sm{font-size:13px;fill:var(--fig-muted)}
+    .ecol-7-carbon-cycle-bd{font-size:14px;fill:var(--fig-ink);font-weight:600}
+  </style>
+  <defs>
+    <marker id="ecol-7-carbon-cycle-ah-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" style="fill:var(--fig-green)"/>
+    </marker>
+    <marker id="ecol-7-carbon-cycle-ah-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" style="fill:var(--fig-red)"/>
+    </marker>
+    <marker id="ecol-7-carbon-cycle-ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" style="fill:var(--fig-blue)"/>
+    </marker>
+    <marker id="ecol-7-carbon-cycle-ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" style="fill:var(--fig-amber)"/>
+    </marker>
+    <marker id="ecol-7-carbon-cycle-ah-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" style="fill:var(--fig-teal)"/>
+    </marker>
+    <marker id="ecol-7-carbon-cycle-ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" style="fill:var(--fig-violet)"/>
+    </marker>
+  </defs>
+  <rect x="80.0" y="30.0" width="560.0" height="64.0" rx="6" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:2.2"/>
+  <text x="360.0" y="59.0" text-anchor="middle" class="ecol-7-carbon-cycle-bd">대기 CO₂ (산업화 이전 280 ppm)</text>
+  <text x="360.0" y="79.0" text-anchor="middle" class="ecol-7-carbon-cycle-lb">590 Pg C   ·   체류 시간 약 3년</text>
+  <rect x="40.0" y="190.0" width="190.0" height="76.0" rx="6" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:2.2"/>
+  <text x="135.0" y="212.0" text-anchor="middle" class="ecol-7-carbon-cycle-bd">육상 식생</text>
+  <text x="135.0" y="231.0" text-anchor="middle" class="ecol-7-carbon-cycle-lb">550</text>
+  <text x="135.0" y="248.0" text-anchor="middle" class="ecol-7-carbon-cycle-sm">체류 시간 약 9년</text>
+  <rect x="40.0" y="370.0" width="190.0" height="76.0" rx="6" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:2.2"/>
+  <text x="135.0" y="392.0" text-anchor="middle" class="ecol-7-carbon-cycle-bd">토양 유기물(깊이 1 m)</text>
+  <text x="135.0" y="411.0" text-anchor="middle" class="ecol-7-carbon-cycle-lb">1500</text>
+  <text x="135.0" y="428.0" text-anchor="middle" class="ecol-7-carbon-cycle-sm">체류 시간 약 25년</text>
+  <rect x="450.0" y="190.0" width="230.0" height="76.0" rx="6" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:2.2"/>
+  <text x="565.0" y="212.0" text-anchor="middle" class="ecol-7-carbon-cycle-bd">표층 해양 용존 무기 탄소</text>
+  <text x="565.0" y="231.0" text-anchor="middle" class="ecol-7-carbon-cycle-lb">900</text>
+  <text x="565.0" y="248.0" text-anchor="middle" class="ecol-7-carbon-cycle-sm">체류 시간 약 11년 (대기 교환만)</text>
+  <rect x="450.0" y="370.0" width="230.0" height="76.0" rx="6" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:2.2"/>
+  <text x="565.0" y="392.0" text-anchor="middle" class="ecol-7-carbon-cycle-bd">심층 해양 용존 무기 탄소</text>
+  <text x="565.0" y="411.0" text-anchor="middle" class="ecol-7-carbon-cycle-lb">37000</text>
+  <text x="565.0" y="428.0" text-anchor="middle" class="ecol-7-carbon-cycle-sm">체류 시간 약 900년</text>
+  <rect x="336.0" y="470.0" width="170.0" height="56.0" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:2.2"/>
+  <text x="421.0" y="503.0" text-anchor="middle" class="ecol-7-carbon-cycle-bd">암석권(화산·변성)</text>
+  <line x1="146.0" y1="96.0" x2="112.0" y2="186.0" style="fill:none;stroke:var(--fig-green);stroke-width:2.6" marker-end="url(#ecol-7-carbon-cycle-ah-green)"/>
+  <text x="104.0" y="132.0" text-anchor="end" class="ecol-7-carbon-cycle-lb">광합성</text>
+  <text x="104.0" y="152.0" text-anchor="end" class="ecol-7-carbon-cycle-lb">GPP 120</text>
+  <line x1="182.0" y1="186.0" x2="212.0" y2="98.0" style="fill:none;stroke:var(--fig-red);stroke-width:2.6" marker-end="url(#ecol-7-carbon-cycle-ah-red)"/>
+  <text x="222.0" y="142.0" class="ecol-7-carbon-cycle-lb">식물 호흡 60</text>
+  <line x1="100.0" y1="268.0" x2="100.0" y2="366.0" style="fill:none;stroke:var(--fig-amber);stroke-width:2.6" marker-end="url(#ecol-7-carbon-cycle-ah-amber)"/>
+  <text x="94.0" y="320.0" text-anchor="end" class="ecol-7-carbon-cycle-lb">낙엽 60</text>
+  <path d="M 232 400 H 306 V 98" style="fill:none;stroke:var(--fig-red);stroke-width:2.6" marker-end="url(#ecol-7-carbon-cycle-ah-red)"/>
+  <text transform="translate(286 250) rotate(-90)" text-anchor="middle" class="ecol-7-carbon-cycle-lb">분해 호흡 60</text>
+  <line x1="500.0" y1="96.0" x2="530.0" y2="186.0" style="fill:none;stroke:var(--fig-blue);stroke-width:2.6" marker-end="url(#ecol-7-carbon-cycle-ah-blue)"/>
+  <text x="506.0" y="150.0" text-anchor="end" class="ecol-7-carbon-cycle-lb">용해 80</text>
+  <line x1="620.0" y1="186.0" x2="590.0" y2="98.0" style="fill:none;stroke:var(--fig-red);stroke-width:2.6" marker-end="url(#ecol-7-carbon-cycle-ah-red)"/>
+  <text x="626.0" y="150.0" class="ecol-7-carbon-cycle-lb">방출 80</text>
+  <line x1="520.0" y1="268.0" x2="520.0" y2="366.0" style="fill:none;stroke:var(--fig-violet);stroke-width:2.6" marker-end="url(#ecol-7-carbon-cycle-ah-violet)"/>
+  <line x1="610.0" y1="366.0" x2="610.0" y2="270.0" style="fill:none;stroke:var(--fig-blue);stroke-width:2.6" marker-end="url(#ecol-7-carbon-cycle-ah-blue)"/>
+  <text x="565.0" y="322.0" text-anchor="middle" class="ecol-7-carbon-cycle-lb">침강·용승 40</text>
+  <path d="M 232 420 H 350 V 300 H 446" style="fill:none;stroke:var(--fig-teal);stroke-width:2.4" marker-end="url(#ecol-7-carbon-cycle-ah-teal)"/>
+  <text x="356.0" y="294.0" class="ecol-7-carbon-cycle-lb">하천 0.9</text>
+  <path d="M 420 468 V 100" style="fill:none;stroke:var(--fig-muted);stroke-width:2.4" marker-end="url(#ecol-7-carbon-cycle-ah-muted)"/>
+  <text x="430.0" y="352.0" class="ecol-7-carbon-cycle-lb">화산·변성 0.1</text>
+  <text x="40.0" y="546.0" class="ecol-7-carbon-cycle-lb">수지: 대기로 들어오는 60 + 60 + 80 + 0.1 = 200.1, 나가는 120 + 80 = 200 — 반올림 안에서 닫힌다.</text>
+  <text x="40.0" y="568.0" class="ecol-7-carbon-cycle-sm">산업화 이전의 자연 상태다. 사람의 배출은 그리지 않았으며, 값은 모두 어림이고 보고마다 다르다.</text>
+</svg>

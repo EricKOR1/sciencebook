@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" role="img" aria-labelledby="t-ecol-7-npp-aet d-ecol-7-npp-aet">
+  <title id="t-ecol-7-npp-aet">그림 생태학 7-3 육상 순 1차 생산과 실제 증발산의 관계</title>
+  <desc id="d-ecol-7-npp-aet">예제 5의 다섯 지점에 맞춘 최소 제곱 직선과, 같은 자료에 맞춘 포화형 곡선. 자료 범위(1500 mm) 바깥에서 두 꼴의 예측이 갈라진다.</desc>
+  <style>
+    .ecol-7-npp-aet-ax{font-size:15px;fill:var(--fig-ink)}
+    .ecol-7-npp-aet-tk{font-size:13px;fill:var(--fig-muted)}
+    .ecol-7-npp-aet-lb{font-size:14px;fill:var(--fig-ink)}
+    .ecol-7-npp-aet-sm{font-size:13px;fill:var(--fig-muted)}
+    .ecol-7-npp-aet-bd{font-size:14px;fill:var(--fig-ink);font-weight:600}
+  </style>
+  <defs>
+    <marker id="ecol-7-npp-aet-ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" style="fill:var(--fig-ink)"/>
+    </marker>
+  </defs>
+  <rect x="78.0" y="30.0" width="580.0" height="318.0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1.2"/>
+  <line x1="78.0" y1="30.0" x2="78.0" y2="348.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.8;stroke-dasharray:3 4"/>
+  <line x1="223.0" y1="30.0" x2="223.0" y2="348.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.8;stroke-dasharray:3 4"/>
+  <line x1="368.0" y1="30.0" x2="368.0" y2="348.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.8;stroke-dasharray:3 4"/>
+  <line x1="513.0" y1="30.0" x2="513.0" y2="348.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.8;stroke-dasharray:3 4"/>
+  <line x1="658.0" y1="30.0" x2="658.0" y2="348.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.8;stroke-dasharray:3 4"/>
+  <line x1="78.0" y1="348.0" x2="658.0" y2="348.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.8;stroke-dasharray:3 4"/>
+  <line x1="78.0" y1="284.4" x2="658.0" y2="284.4" style="fill:none;stroke:var(--fig-line);stroke-width:0.8;stroke-dasharray:3 4"/>
+  <line x1="78.0" y1="220.8" x2="658.0" y2="220.8" style="fill:none;stroke:var(--fig-line);stroke-width:0.8;stroke-dasharray:3 4"/>
+  <line x1="78.0" y1="157.2" x2="658.0" y2="157.2" style="fill:none;stroke:var(--fig-line);stroke-width:0.8;stroke-dasharray:3 4"/>
+  <line x1="78.0" y1="93.6" x2="658.0" y2="93.6" style="fill:none;stroke:var(--fig-line);stroke-width:0.8;stroke-dasharray:3 4"/>
+  <line x1="78.0" y1="30.0" x2="658.0" y2="30.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.8;stroke-dasharray:3 4"/>
+  <path d="M 78 30 H 658 V 348 H 78 Z" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round"/>
+  <text x="78.0" y="367.0" text-anchor="middle" class="ecol-7-npp-aet-tk">0</text>
+  <text x="223.0" y="367.0" text-anchor="middle" class="ecol-7-npp-aet-tk">500</text>
+  <text x="368.0" y="367.0" text-anchor="middle" class="ecol-7-npp-aet-tk">1000</text>
+  <text x="513.0" y="367.0" text-anchor="middle" class="ecol-7-npp-aet-tk">1500</text>
+  <text x="658.0" y="367.0" text-anchor="middle" class="ecol-7-npp-aet-tk">2000</text>
+  <text x="70.0" y="352.5" text-anchor="end" class="ecol-7-npp-aet-tk">0</text>
+  <text x="70.0" y="288.9" text-anchor="end" class="ecol-7-npp-aet-tk">300</text>
+  <text x="70.0" y="225.3" text-anchor="end" class="ecol-7-npp-aet-tk">600</text>
+  <text x="70.0" y="161.7" text-anchor="end" class="ecol-7-npp-aet-tk">900</text>
+  <text x="70.0" y="98.1" text-anchor="end" class="ecol-7-npp-aet-tk">1200</text>
+  <text x="70.0" y="34.5" text-anchor="end" class="ecol-7-npp-aet-tk">1500</text>
+  <text x="368.0" y="388.0" text-anchor="middle" class="ecol-7-npp-aet-ax">실제 증발산 AET (mm/yr)</text>
+  <text transform="translate(34.0 189.0) rotate(-90)" text-anchor="middle" class="ecol-7-npp-aet-ax">순 1차 생산 NPP (g C/(m²·yr))</text>
+  <rect x="513.0" y="30.0" width="145.0" height="318.0" style="fill:var(--fig-soft-amber);fill-opacity:0.45"/>
+  <text x="585.5" y="318.0" text-anchor="middle" class="ecol-7-npp-aet-sm">외삽 구간</text>
+  <text x="585.5" y="336.0" text-anchor="middle" class="ecol-7-npp-aet-sm">(자료 밖)</text>
+  <path d="M 78.00 348.00 L 80.90 346.13 L 83.80 344.27 L 86.70 342.41 L 89.60 340.56 L 92.50 338.72 L 95.40 336.88 L 98.30 335.05 L 101.20 333.23 L 104.10 331.41 L 107.00 329.60 L 109.90 327.79 L 112.80 326.00 L 115.70 324.20 L 118.60 322.42 L 121.50 320.64 L 124.40 318.87 L 127.30 317.10 L 130.20 315.34 L 133.10 313.59 L 136.00 311.84 L 138.90 310.10 L 141.80 308.36 L 144.70 306.63 L 147.60 304.91 L 150.50 303.19 L 153.40 301.48 L 156.30 299.77 L 159.20 298.07 L 162.10 296.38 L 165.00 294.69 L 167.90 293.01 L 170.80 291.33 L 173.70 289.67 L 176.60 288.00 L 179.50 286.34 L 182.40 284.69 L 185.30 283.05 L 188.20 281.40 L 191.10 279.77 L 194.00 278.14 L 196.90 276.52 L 199.80 274.90 L 202.70 273.29 L 205.60 271.68 L 208.50 270.08 L 211.40 268.49 L 214.30 266.90 L 217.20 265.32 L 220.10 263.74 L 223.00 262.17 L 225.90 260.60 L 228.80 259.04 L 231.70 257.48 L 234.60 255.93 L 237.50 254.39 L 240.40 252.85 L 243.30 251.31 L 246.20 249.79 L 249.10 248.26 L 252.00 246.75 L 254.90 245.23 L 257.80 243.73 L 260.70 242.22 L 263.60 240.73 L 266.50 239.24 L 269.40 237.75 L 272.30 236.27 L 275.20 234.79 L 278.10 233.32 L 281.00 231.86 L 283.90 230.40 L 286.80 228.95 L 289.70 227.50 L 292.60 226.05 L 295.50 224.61 L 298.40 223.18 L 301.30 221.75 L 304.20 220.32 L 307.10 218.91 L 310.00 217.49 L 312.90 216.08 L 315.80 214.68 L 318.70 213.28 L 321.60 211.88 L 324.50 210.49 L 327.40 209.11 L 330.30 207.73 L 333.20 206.36 L 336.10 204.99 L 339.00 203.62 L 341.90 202.26 L 344.80 200.91 L 347.70 199.56 L 350.60 198.21 L 353.50 196.87 L 356.40 195.53 L 359.30 194.20 L 362.20 192.87 L 365.10 191.55 L 368.00 190.23 L 370.90 188.92 L 373.80 187.61 L 376.70 186.31 L 379.60 185.01 L 382.50 183.71 L 385.40 182.42 L 388.30 181.14 L 391.20 179.86 L 394.10 178.58 L 397.00 177.31 L 399.90 176.04 L 402.80 174.78 L 405.70 173.52 L 408.60 172.27 L 411.50 171.02 L 414.40 169.77 L 417.30 168.53 L 420.20 167.29 L 423.10 166.06 L 426.00 164.83 L 428.90 163.61 L 431.80 162.39 L 434.70 161.18 L 437.60 159.97 L 440.50 158.76 L 443.40 157.56 L 446.30 156.36 L 449.20 155.17 L 452.10 153.98 L 455.00 152.79 L 457.90 151.61 L 460.80 150.44 L 463.70 149.26 L 466.60 148.09 L 469.50 146.93 L 472.40 145.77 L 475.30 144.61 L 478.20 143.46 L 481.10 142.31 L 484.00 141.17 L 486.90 140.03 L 489.80 138.89 L 492.70 137.76 L 495.60 136.63 L 498.50 135.51 L 501.40 134.39 L 504.30 133.27 L 507.20 132.16 L 510.10 131.05 L 513.00 129.95 L 515.90 128.85 L 518.80 127.75 L 521.70 126.66 L 524.60 125.57 L 527.50 124.49 L 530.40 123.41 L 533.30 122.33 L 536.20 121.25 L 539.10 120.19 L 542.00 119.12 L 544.90 118.06 L 547.80 117.00 L 550.70 115.94 L 553.60 114.89 L 556.50 113.85 L 559.40 112.80 L 562.30 111.76 L 565.20 110.73 L 568.10 109.69 L 571.00 108.66 L 573.90 107.64 L 576.80 106.62 L 579.70 105.60 L 582.60 104.59 L 585.50 103.57 L 588.40 102.57 L 591.30 101.56 L 594.20 100.56 L 597.10 99.57 L 600.00 98.57 L 602.90 97.58 L 605.80 96.60 L 608.70 95.61 L 611.60 94.64 L 614.50 93.66 L 617.40 92.69 L 620.30 91.72 L 623.20 90.75 L 626.10 89.79 L 629.00 88.83 L 631.90 87.88 L 634.80 86.92 L 637.70 85.98 L 640.60 85.03 L 643.50 84.09 L 646.40 83.15 L 649.30 82.22 L 652.20 81.28 L 655.10 80.35 L 658.00 79.43" style="fill:none;stroke:var(--fig-green);stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:9 5"/>
+  <path d="M 78.00 347.58 L 513.00 119.48" style="fill:none;stroke:var(--fig-blue);stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round"/>
+  <path d="M 513.00 119.48 L 658.00 43.45" style="fill:none;stroke:var(--fig-blue);stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:6 5"/>
+  <circle cx="112.8" cy="337.4" r="6" style="fill:var(--fig-accent);stroke:var(--fig-paper);stroke-width:2"/>
+  <circle cx="194.0" cy="284.4" r="6" style="fill:var(--fig-accent);stroke:var(--fig-paper);stroke-width:2"/>
+  <circle cx="281.0" cy="231.4" r="6" style="fill:var(--fig-accent);stroke:var(--fig-paper);stroke-width:2"/>
+  <circle cx="397.0" cy="178.4" r="6" style="fill:var(--fig-accent);stroke:var(--fig-paper);stroke-width:2"/>
+  <circle cx="513.0" cy="125.4" r="6" style="fill:var(--fig-accent);stroke:var(--fig-paper);stroke-width:2"/>
+  <text x="126.8" y="343.4" class="ecol-7-npp-aet-sm">사막</text>
+  <text x="205.0" y="304.4" class="ecol-7-npp-aet-sm">초원</text>
+  <text x="292.0" y="251.4" class="ecol-7-npp-aet-sm">온대림</text>
+  <text x="408.0" y="198.4" class="ecol-7-npp-aet-sm">아열대림</text>
+  <text x="524.0" y="145.4" class="ecol-7-npp-aet-sm">열대 우림</text>
+  <circle cx="658.0" cy="43.4" r="4.5" style="fill:var(--fig-blue)"/>
+  <circle cx="658.0" cy="79.4" r="4.5" style="fill:var(--fig-green)"/>
+  <text x="585.5" y="172.0" text-anchor="middle" class="ecol-7-npp-aet-sm">직선 외삽 1440</text>
+  <text x="585.5" y="196.0" text-anchor="middle" class="ecol-7-npp-aet-sm">포화형 외삽 1270</text>
+  <line x1="92.0" y1="416.0" x2="132.0" y2="416.0" style="fill:none;stroke:var(--fig-blue);stroke-width:2.6"/>
+  <text x="138.0" y="421.0" class="ecol-7-npp-aet-lb">최소 제곱 직선  NPP = 0.717·AET + 2  (R² = 0.99)</text>
+  <line x1="92.0" y1="440.0" x2="132.0" y2="440.0" style="fill:none;stroke:var(--fig-green);stroke-width:2.4;stroke-dasharray:9 5"/>
+  <text x="138.0" y="445.0" class="ecol-7-npp-aet-lb">포화형 대안  NPP = 2500(1 − exp(−AET/2830))</text>
+  <text x="92.0" y="468.0" class="ecol-7-npp-aet-sm">두 꼴은 자료 범위 안에서는 거의 같지만 밖에서 갈라진다 — 회귀는 자료 범위 안에서만 믿는다.</text>
+</svg>

@@ -58,8 +58,9 @@
   <path d="M 265.77 182.4 L 416.97 251.64" style="fill:none;stroke:var(--fig-amber);stroke-width:2;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:6 4"/>
   <circle cx="325.17" cy="209.6" r="4.6" style="fill:var(--fig-amber);stroke:none;stroke-width:1"/>
   <circle cx="327.23" cy="210.55" r="4.8" style="fill:var(--fig-ink);stroke:none;stroke-width:1"/>
-  <text x="319.17" y="197.6" text-anchor="end" class="ecol-2-q-euler-lotka-newton-lb">출발값 0.1122</text>
-  <text x="337.23" y="232.55" text-anchor="start" class="ecol-2-q-euler-lotka-newton-lb">한 걸음 뒤 0.1141 = 참값</text>
-  <line x1="325.17" y1="215.6" x2="325.23" y2="204.55" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6;marker-end:url(#ecol-2-q-euler-lotka-newton-ar)"/>
+  <text x="630.6" y="85.09" text-anchor="end" class="ecol-2-q-euler-lotka-newton-lb">출발값 r = 0.1122</text>
+  <text x="630.6" y="107.05" text-anchor="end" class="ecol-2-q-euler-lotka-newton-k">거기서 그은 접선(점선)이 f = 1 과 만나는 자리가</text>
+  <text x="630.6" y="125.86" text-anchor="end" class="ecol-2-q-euler-lotka-newton-k">한 걸음 뒤의 값 r = 0.1141 — 이미 참값이다</text>
+  <line x1="479.4" y1="135.27" x2="333.17" y2="203.55" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4;marker-end:url(#ecol-2-q-euler-lotka-newton-ar)"/>
   <text x="366" y="400" text-anchor="middle" class="ecol-2-q-euler-lotka-newton-k">접선의 기울기 f ′(0.1122) = −1.5768 이 곧 번식하는 어미의 평균 나이의 음수다.</text>
 </svg>

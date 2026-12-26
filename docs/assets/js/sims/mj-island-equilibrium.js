@@ -54,6 +54,16 @@ Sims.register('mj-island-equilibrium', {
       ctx.font = (o.b ? '600 ' : '') + (o.z || 12) + 'px ' + T.fontBody;
       ctx.fillStyle = o.c || T.figInk; ctx.textAlign = o.a || 'left'; ctx.fillText(s, x, y);
     }
+    function chip(str, x, y, o) {
+      o = o || {};
+      ctx.font = (o.b ? '600 ' : '') + (o.z || 12) + 'px ' + T.fontBody;
+      var w = ctx.measureText(str).width, a = o.a || 'left';
+      var bx = a === 'center' ? x - w / 2 : a === 'right' ? x - w : x;
+      ctx.globalAlpha = 0.97; ctx.fillStyle = T.figPaper;
+      ctx.fillRect(bx - 3, y - (o.z || 12) - 1, w + 6, (o.z || 12) + 6);
+      ctx.globalAlpha = 1;
+      txt(str, x, y, o);
+    }
     function seg(x1, y1, x2, y2, c, w, d) {
       ctx.beginPath(); ctx.setLineDash(d || []); ctx.strokeStyle = c; ctx.lineWidth = w || 1;
       ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke(); ctx.setLineDash([]);
@@ -109,12 +119,18 @@ Sims.register('mj-island-equilibrium', {
       seg(ax(cur.Sh), A.B, ax(cur.Sh), ay(cur.T), T.figInk, 1.2, [4, 4]);
       seg(A.L, ay(cur.T), ax(cur.Sh), ay(cur.T), T.figInk, 1.2, [4, 4]);
       dot(ax(cur.Sh), ay(cur.T), 5.4, T.figInk, T.figPaper);
-      txt('이입 I(S)', ax(2), ay(st.I0) - 7, { c: T.figBlue, z: 11, b: true });
-      txt('멸종 E(S)', ax(st.P) - 2, ay(st.E1) - 7, { a: 'right', c: T.figRed, z: 11, b: true });
+      chip('이입 I(S)', ax(2), ay(st.I0) - 7, { c: T.figBlue, z: 11, b: true });
+      chip('멸종 E(S)', ax(st.P) - 2, ay(st.E1) - 7, { a: 'right', c: T.figRed, z: 11, b: true });
       txt('속도 (종/년)', A.L - 44, A.T - 10, { c: T.figInk, z: 11 });
       txt('섬에 있는 종 수 S', (A.L + A.R) / 2, A.B + 30, { a: 'center', c: T.figInk, z: 12 });
-      txt('평형 ' + nice(cur.Sh) + ' 종', ax(cur.Sh) + 6, ay(cur.T) - 8, { c: T.figInk, z: 11, b: true });
-      txt('회전율 ' + nice(cur.T), ax(cur.Sh) + 6, ay(cur.T) + 14, { c: T.figInk, z: 11 });
+      var lx = Math.min(Math.max(ax(cur.Sh), A.L + 62), A.R - 62);
+      var up = ay(cur.T) - 32 > A.T + 10;
+      if (up && Math.abs(ay(cur.T) - 26 - (ay(st.E1) - 7)) < 24 && ax(cur.Sh) > A.R - 180) up = false;
+      if (up && Math.abs(ay(cur.T) - 26 - (ay(st.I0) - 7)) < 24 && ax(cur.Sh) < A.L + 180) up = false;
+      var ly1 = up ? ay(cur.T) - 26 : ay(cur.T) + 20;
+      var ly2 = up ? ay(cur.T) - 10 : ay(cur.T) + 36;
+      chip('평형 ' + nice(cur.Sh) + ' 종', lx, ly1, { a: 'center', c: T.figInk, z: 11, b: true });
+      chip('회전율 ' + nice(cur.T), lx, ly2, { a: 'center', c: T.figInk, z: 11 });
 
       /* ── 오른쪽: 완화 곡선 ── */
       var smax = Math.max(cur.Sh, gh ? gh.Sh : 0) * 1.2;
@@ -146,7 +162,7 @@ Sims.register('mj-island-equilibrium', {
       }
       seg(B.L, by(cur.Sh), B.R, by(cur.Sh), T.figGreen, 1.4, [6, 4]);
       relax(cur, T.figBlue, null, 2.6);
-      txt('평형 종 수', B.R - 4, by(cur.Sh) - 7, { a: 'right', c: T.figGreen, z: 11, b: true });
+      chip('평형 종 수', B.R - 4, by(cur.Sh) - 7, { a: 'right', c: T.figGreen, z: 11, b: true });
       if (cur.tau <= TEND) {
         seg(bx(cur.tau), B.B, bx(cur.tau), by(cur.Sh * (1 - Math.exp(-1))), T.figAmber, 1.2, [4, 4]);
         dot(bx(cur.tau), by(cur.Sh * (1 - Math.exp(-1))), 4.4, T.figAmber, T.figPaper);

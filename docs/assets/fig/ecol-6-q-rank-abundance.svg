@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 360" role="img" aria-labelledby="t-ecol-6-q-rank-abundance d-ecol-6-q-rank-abundance">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 368" role="img" aria-labelledby="t-ecol-6-q-rank-abundance d-ecol-6-q-rank-abundance">
   <title id="t-ecol-6-q-rank-abundance">그림 생태학 6-14 문제 3 의 순위–풍부도 곡선</title>
   <desc id="d-ecol-6-q-rank-abundance">두 군집의 종을 풍부한 순서로 늘어놓고 상대 풍부도를 로그 눈금으로 그린 곡선이다. 곡선 ㄱ 은 순위 10 까지 이어지고, 곡선 ㄴ 은 순위 5 에서 끝난다. 세로축은 로그 눈금이며 눈금 값은 문제에서 쓰지 않으므로 적지 않았다.</desc>
   <style>.ecol-6-q-rank-abundance-t{font-size:14px;fill:var(--fig-ink)} .ecol-6-q-rank-abundance-s{font-size:13px;fill:var(--fig-muted)} .ecol-6-q-rank-abundance-b{font-size:14px;fill:var(--fig-ink);font-weight:600} .ecol-6-q-rank-abundance-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .ecol-6-q-rank-abundance-k{font-size:12px;fill:var(--fig-muted)} .ecol-6-q-rank-abundance-la{font-size:14px;fill:var(--fig-blue);font-weight:700} .ecol-6-q-rank-abundance-lb{font-size:14px;fill:var(--fig-amber);font-weight:700}</style>
@@ -42,7 +42,7 @@
   <line x1="73" y1="66.9" x2="76" y2="66.9" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
   <line x1="73" y1="61.15" x2="76" y2="61.15" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
   <line x1="73" y1="56" x2="76" y2="56" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
-  <text x="284" y="300" text-anchor="middle" class="ecol-6-q-rank-abundance-s">종의 순위</text>
+  <text x="284" y="314" text-anchor="middle" class="ecol-6-q-rank-abundance-s">종의 순위</text>
   <text x="26" y="164" text-anchor="middle" class="ecol-6-q-rank-abundance-s" transform="rotate(-90 26 164)">상대 풍부도 (로그 눈금)</text>
   <path d="M 92.64 128.36 L 134.24 136.06 L 175.84 146.66 L 217.44 159.06 L 259.04 172.1 L 300.64 185.82 L 342.24 200.31 L 383.84 215.86 L 425.44 231.57 L 467.04 245.06" style="fill:none;stroke:var(--fig-blue);stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round"/>
   <circle cx="92.64" cy="128.36" r="4.2" style="fill:var(--fig-blue);stroke:none;stroke-width:1"/>
@@ -61,7 +61,11 @@
   <rect x="172.04" y="167.16" width="7.6" height="7.6" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
   <rect x="213.64" y="198.5" width="7.6" height="7.6" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
   <rect x="255.24" y="215.92" width="7.6" height="7.6" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
-  <text x="400.48" y="203.86" text-anchor="middle" class="ecol-6-q-rank-abundance-la">ㄱ</text>
-  <text x="175.84" y="158.96" text-anchor="middle" class="ecol-6-q-rank-abundance-lb">ㄴ</text>
-  <text x="284" y="330" text-anchor="middle" class="ecol-6-q-rank-abundance-k">두 군집의 상대 풍부도를 같은 로그 눈금으로 그렸다.</text>
+  <line x1="275.68" y1="80.95" x2="301.68" y2="80.95" style="fill:none;stroke:var(--fig-blue);stroke-width:2.2"/>
+  <circle cx="288.68" cy="80.95" r="4.2" style="fill:var(--fig-blue);stroke:none;stroke-width:1"/>
+  <text x="309.68" y="85.95" text-anchor="start" class="ecol-6-q-rank-abundance-la">곡선 ㄱ</text>
+  <line x1="275.68" y1="114.8" x2="301.68" y2="114.8" style="fill:none;stroke:var(--fig-amber);stroke-width:2.2"/>
+  <rect x="284.68" y="111" width="7.6" height="7.6" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
+  <text x="309.68" y="119.8" text-anchor="start" class="ecol-6-q-rank-abundance-lb">곡선 ㄴ</text>
+  <text x="284" y="342" text-anchor="middle" class="ecol-6-q-rank-abundance-k">두 군집의 상대 풍부도를 같은 로그 눈금으로 그렸다.</text>
 </svg>

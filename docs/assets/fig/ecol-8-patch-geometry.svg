@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 438" role="img" aria-labelledby="t-ecol-8-patch-geometry d-ecol-8-patch-geometry">
+  <title id="t-ecol-8-patch-geometry">그림 생태학 8-1 넓이가 같은 네 조각의 핵심 면적과 모양 지수</title>
+  <desc id="d-ecol-8-patch-geometry">넓이가 모두 100 ha 인 네 조각을 같은 축척으로 나란히 그렸다. 가장자리에서 100 m 들어간 선을 점선으로 긋고 그 안쪽인 핵심 면적을 진하게, 바깥 띠인 가장자리 영역을 옅게 칠했다. (가) 반지름 564 m 원은 핵심 67.7 ha·모양 지수 1.000, (나) 한 변 1000 m 정사각형은 64.0 ha·1.128, (다) 2000×500 m 띠는 54.0 ha·1.410, (라) 5000×200 m 띠는 폭이 가장자리 깊이의 두 배와 같아 핵심 면적이 0 이고 모양 지수는 2.934 다. 지도 위 넓이가 같아도 내부 종이 쓸 수 있는 넓이는 크게 다르다.</desc>
+  <style>.ecol-8-patch-geometry-t{font-size:14px;fill:var(--fig-ink)} .ecol-8-patch-geometry-s{font-size:13px;fill:var(--fig-muted)} .ecol-8-patch-geometry-b{font-size:14px;fill:var(--fig-ink);font-weight:600} .ecol-8-patch-geometry-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .ecol-8-patch-geometry-k{font-size:12px;fill:var(--fig-muted)} .ecol-8-patch-geometry-lb{font-size:13px;fill:var(--fig-ink);font-weight:600} .ecol-8-patch-geometry-v{font-size:12.5px;fill:var(--fig-ink)} .ecol-8-patch-geometry-warn{font-size:13px;fill:var(--fig-red);font-weight:700}</style>
+  <text x="360.00" y="26.00" text-anchor="middle" class="ecol-8-patch-geometry-b">넓이는 모두 100 ha (10⁶ m²) · 가장자리 영향 깊이 d = 100 m · 같은 축척</text>
+  <rect x="214.00" y="38.00" width="16.00" height="11.00" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
+  <text x="236.00" y="48.00" class="ecol-8-patch-geometry-k">핵심 면적</text>
+  <rect x="312.00" y="38.00" width="16.00" height="11.00" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1"/>
+  <text x="334.00" y="48.00" class="ecol-8-patch-geometry-k">가장자리 영역(바깥 100 m)</text>
+  <circle cx="128.00" cy="142.00" r="67.70" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <circle cx="128.00" cy="142.00" r="55.70" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1.1;stroke-dasharray:4 3"/>
+  <text x="128.00" y="222.00" text-anchor="middle" class="ecol-8-patch-geometry-lb">(가) 원 (반지름 564 m)</text>
+  <text x="128.00" y="240.00" text-anchor="middle" class="ecol-8-patch-geometry-v">핵심 67.7 ha (68 %)</text>
+  <text x="128.00" y="257.00" text-anchor="middle" class="ecol-8-patch-geometry-v">모양 지수 1.000</text>
+  <rect x="232.00" y="82.00" width="120.00" height="120.00" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <rect x="244.00" y="94.00" width="96.00" height="96.00" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1.1;stroke-dasharray:4 3"/>
+  <text x="292.00" y="222.00" text-anchor="middle" class="ecol-8-patch-geometry-lb">(나) 정사각형 (1000 m)</text>
+  <text x="292.00" y="240.00" text-anchor="middle" class="ecol-8-patch-geometry-v">핵심 64.0 ha (64 %)</text>
+  <text x="292.00" y="257.00" text-anchor="middle" class="ecol-8-patch-geometry-v">모양 지수 1.128</text>
+  <rect x="408.00" y="112.00" width="240.00" height="60.00" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <rect x="420.00" y="124.00" width="216.00" height="36.00" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1.1;stroke-dasharray:4 3"/>
+  <text x="528.00" y="222.00" text-anchor="middle" class="ecol-8-patch-geometry-lb">(다) 2000 × 500 m 띠</text>
+  <text x="528.00" y="240.00" text-anchor="middle" class="ecol-8-patch-geometry-v">핵심 54.0 ha (54 %)</text>
+  <text x="528.00" y="257.00" text-anchor="middle" class="ecol-8-patch-geometry-v">모양 지수 1.410</text>
+  <rect x="58.00" y="300.00" width="600.00" height="24.00" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <line x1="58.00" y1="312.00" x2="658.00" y2="312.00" style="fill:none;stroke:var(--fig-red);stroke-width:1.2;stroke-dasharray:5 4"/>
+  <text x="358.00" y="352.00" text-anchor="middle" class="ecol-8-patch-geometry-lb">(라) 5000 × 200 m 띠 — 폭이 2d = 200 m 와 같아 양쪽 가장자리 띠가 한가운데서 만난다</text>
+  <text x="358.00" y="372.00" text-anchor="middle" class="ecol-8-patch-geometry-warn">핵심 면적 0 ha (0 %) — 내부 종에게는 서식지가 아니다</text>
+  <text x="358.00" y="390.00" text-anchor="middle" class="ecol-8-patch-geometry-v">모양 지수 2.934 (통로로는 쓸 수 있다)</text>
+  <line x1="58.00" y1="414.00" x2="178.00" y2="414.00" style="fill:none;stroke:var(--fig-ink);stroke-width:2;stroke-linecap:butt"/>
+  <line x1="58.00" y1="409.00" x2="58.00" y2="419.00" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4"/>
+  <line x1="178.00" y1="409.00" x2="178.00" y2="419.00" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4"/>
+  <text x="188.00" y="418.00" class="ecol-8-patch-geometry-k">1000 m</text>
+  <text x="660.00" y="418.00" text-anchor="end" class="ecol-8-patch-geometry-k">핵심 면적 = A(1 − 2d/√A)²</text>
+</svg>

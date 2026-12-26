@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 404" role="img" aria-labelledby="t-ecol-8-connectivity d-ecol-8-connectivity">
+  <title id="t-ecol-8-connectivity">그림 생태학 8-3 같은 지도, 다른 연결성 — 분산 거리가 우선순위를 뒤집는다</title>
+  <desc id="d-ecol-8-connectivity">왼쪽은 가운데 조각과 거리 500 m(넓이 50 ha)·1500 m(200 ha)·4000 m(400 ha) 에 있는 세 조각의 배치로, 조각의 지름은 넓이의 제곱근에 비례하고 거리는 축척에 맞추었다. 오른쪽은 이입 가능성 지수의 각 조각 기여 Aj exp(−αd) 를 가로 막대로 보인 것이다. 평균 분산 거리 300 m 이면 9.44 / 1.35 / 0.0007 ha 로 가장 가까운 50 ha 조각이 기여의 88 % 이고 합은 10.8 ha, 2000 m 이면 38.9 / 94.5 / 54.1 ha 로 가운데 200 ha 조각이 절반을 차지하며 합은 187.5 ha 다. 두 경우에서 가장 큰 막대가 서로 다른 조각이다.</desc>
+  <style>.ecol-8-connectivity-t{font-size:14px;fill:var(--fig-ink)} .ecol-8-connectivity-s{font-size:13px;fill:var(--fig-muted)} .ecol-8-connectivity-b{font-size:14px;fill:var(--fig-ink);font-weight:600} .ecol-8-connectivity-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .ecol-8-connectivity-k{font-size:12px;fill:var(--fig-muted)} .ecol-8-connectivity-lb{font-size:13px;fill:var(--fig-ink);font-weight:600} .ecol-8-connectivity-v{font-size:12px;fill:var(--fig-ink)} .ecol-8-connectivity-c0{font-size:12px;fill:var(--fig-blue);font-weight:700} .ecol-8-connectivity-c1{font-size:12px;fill:var(--fig-amber);font-weight:700} .ecol-8-connectivity-c2{font-size:12px;fill:var(--fig-teal);font-weight:700}</style>
+  <defs><marker id="ecol-8-connectivity-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" style="fill:var(--fig-muted)"/></marker></defs>
+  <text x="18.00" y="26.00" class="ecol-8-connectivity-b">조각 배치 (거리는 축척에 맞춤)</text>
+  <text x="466.00" y="26.00" class="ecol-8-connectivity-b">각 조각의 기여 A<tspan style="baseline-shift:sub;font-size:72%">j</tspan> e<tspan style="baseline-shift:super;font-size:72%">−αd</tspan> (ha)</text>
+  <line x1="150.50" y1="207.28" x2="151.55" y2="205.46" style="fill:none;stroke:var(--fig-muted);stroke-width:1.2;stroke-dasharray:5 4" marker-end="url(#ecol-8-connectivity-ar)"/>
+  <line x1="157.97" y1="227.81" x2="214.55" y2="248.40" style="fill:none;stroke:var(--fig-muted);stroke-width:1.2;stroke-dasharray:5 4" marker-end="url(#ecol-8-connectivity-ar)"/>
+  <line x1="158.42" y1="217.60" x2="372.86" y2="160.14" style="fill:none;stroke:var(--fig-muted);stroke-width:1.2;stroke-dasharray:5 4" marker-end="url(#ecol-8-connectivity-ar)"/>
+  <circle cx="159.00" cy="192.56" r="9.90" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6"/>
+  <text x="159.00" y="196.56" text-anchor="middle" class="ecol-8-connectivity-v">50</text>
+  <circle cx="237.85" cy="256.89" r="19.80" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.6"/>
+  <text x="237.85" y="260.89" text-anchor="middle" class="ecol-8-connectivity-v">200</text>
+  <circle cx="404.73" cy="151.60" r="28.00" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.6"/>
+  <text x="404.73" y="155.60" text-anchor="middle" class="ecol-8-connectivity-v">400</text>
+  <circle cx="142.00" cy="222.00" r="15.00" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.8"/>
+  <text x="142.00" y="226.00" text-anchor="middle" class="ecol-8-connectivity-k">중심</text>
+  <text x="165.00" y="172.56" text-anchor="middle" class="ecol-8-connectivity-c0">500 m · 50 ha</text>
+  <text x="241.85" y="294.89" text-anchor="middle" class="ecol-8-connectivity-c1">1500 m · 200 ha</text>
+  <text x="400.73" y="115.60" text-anchor="middle" class="ecol-8-connectivity-c2">4000 m · 400 ha</text>
+  <text x="18.00" y="322.00" class="ecol-8-connectivity-k">조각 지름은 √넓이 에 비례</text>
+  <text x="18.00" y="342.00" class="ecol-8-connectivity-k">가운데 조각이 받을 수 있는 이입량</text>
+  <text x="18.00" y="360.00" class="ecol-8-connectivity-v">C<tspan style="baseline-shift:sub;font-size:72%">i</tspan> = Σ A<tspan style="baseline-shift:sub;font-size:72%">j</tspan> e<tspan style="baseline-shift:super;font-size:72%">−αd</tspan>,  1/α = 평균 분산 거리</text>
+  <line x1="438.00" y1="40.00" x2="438.00" y2="380.00" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+  <text x="466.00" y="62.00" class="ecol-8-connectivity-lb">평균 분산 거리 300 m 인 종</text>
+  <text x="466.00" y="89.00" class="ecol-8-connectivity-k">50 ha</text>
+  <rect x="540.00" y="78.00" width="80.00" height="14.00" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.4"/>
+  <text x="626.00" y="89.00" class="ecol-8-connectivity-c0">9.44 ← 가장 큼</text>
+  <text x="466.00" y="115.00" class="ecol-8-connectivity-k">200 ha</text>
+  <rect x="540.00" y="104.00" width="11.42" height="14.00" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.4"/>
+  <text x="557.42" y="115.00" class="ecol-8-connectivity-c1">1.35</text>
+  <text x="466.00" y="141.00" class="ecol-8-connectivity-k">400 ha</text>
+  <rect x="540.00" y="130.00" width="0.01" height="14.00" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.4"/>
+  <line x1="540.00" y1="130.00" x2="540.00" y2="144.00" style="fill:none;stroke:var(--fig-teal);stroke-width:2"/>
+  <text x="548.00" y="141.00" class="ecol-8-connectivity-c2">0.0007</text>
+  <text x="466.00" y="170.00" class="ecol-8-connectivity-v">합 C<tspan style="baseline-shift:sub;font-size:72%">i</tspan> = 10.8 ha</text>
+  <text x="466.00" y="226.00" class="ecol-8-connectivity-lb">평균 분산 거리 2000 m 인 종</text>
+  <text x="466.00" y="253.00" class="ecol-8-connectivity-k">50 ha</text>
+  <rect x="540.00" y="242.00" width="32.97" height="14.00" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.4"/>
+  <text x="578.97" y="253.00" class="ecol-8-connectivity-c0">38.9</text>
+  <text x="466.00" y="279.00" class="ecol-8-connectivity-k">200 ha</text>
+  <rect x="540.00" y="268.00" width="80.00" height="14.00" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.4"/>
+  <text x="626.00" y="279.00" class="ecol-8-connectivity-c1">94.5 ← 가장 큼</text>
+  <text x="466.00" y="305.00" class="ecol-8-connectivity-k">400 ha</text>
+  <rect x="540.00" y="294.00" width="45.84" height="14.00" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.4"/>
+  <text x="591.84" y="305.00" class="ecol-8-connectivity-c2">54.1</text>
+  <text x="466.00" y="334.00" class="ecol-8-connectivity-v">합 C<tspan style="baseline-shift:sub;font-size:72%">i</tspan> = 187.5 ha</text>
+  <text x="466.00" y="190.00" class="ecol-8-connectivity-k">→ 가까운 50 ha 조각이 기여의 88 %</text>
+  <text x="466.00" y="354.00" class="ecol-8-connectivity-k">→ 가운데 200 ha 조각이 기여의 50 %</text>
+  <text x="466.00" y="372.00" class="ecol-8-connectivity-k">→ 먼 400 ha 조각도 29 %</text>
+</svg>
