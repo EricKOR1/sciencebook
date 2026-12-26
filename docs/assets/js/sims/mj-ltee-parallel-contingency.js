@@ -22,7 +22,7 @@ Sims.register('mj-ltee-parallel-contingency', {
     var sim = null;
 
     var cv = api.canvas({
-      aspect: function (w) { return w < 560 ? 1.55 : 0.70; },
+      aspect: function (w) { return w < 560 ? 1.75 : 0.70; },
       label: '위: 계통별 적응도 궤적과 맞춘 두 모형. 아래 왼쪽: 계통과 자리의 고정 표. 아래 오른쪽: 재연 실험의 출현 비율',
     });
     var ctx = cv.ctx;
@@ -224,11 +224,11 @@ Sims.register('mj-ltee-parallel-contingency', {
     function panels() {
       var w = cv.w, h = cv.h;
       if (w < 560) {
-        return { top: { x: 48, y: 24, w: w - 62, h: h * 0.30 },
+        return { top: { x: 48, y: 24, w: w - 62, h: h * 0.26 },
           grid: { x: 48, y: h * 0.46, w: w - 70, h: h * 0.21 },
           rep: { x: 48, y: h * 0.745, w: w - 70, h: h * 0.155 } };
       }
-      return { top: { x: 54, y: 22, w: w - 72, h: h * 0.42 },
+      return { top: { x: 54, y: 22, w: w - 72, h: h * 0.37 },
         grid: { x: 54, y: h * 0.62, w: (w - 110) * 0.56, h: h * 0.26 },
         rep: { x: 54 + (w - 110) * 0.68, y: h * 0.62, w: (w - 110) * 0.32, h: h * 0.26 } };
     }
@@ -243,7 +243,17 @@ Sims.register('mj-ltee-parallel-contingency', {
     }
 
     function drawTraj(T, r) {
-      var WTOP = 2.0, i, k;
+      var i, k, mx = 1.5;
+      if (sim) {
+        for (k = 0; k < sim.lines.length; k++) {
+          var Lk = sim.lines[k];
+          for (i = 0; i < Lk.traj.length; i++) if (Lk.traj[i][1] > mx) mx = Lk.traj[i][1];
+        }
+        if (sim.fit) {
+          mx = Math.max(mx, Math.pow(1 + sim.fit.pow.b * XMAX, sim.fit.pow.a), 1 + sim.fit.hyp.c);
+        }
+      }
+      var WTOP = Math.min(4, Math.max(2, 1 + Math.ceil((mx * 1.06 - 1) / 0.25) * 0.25));
       ctx.strokeStyle = T.figLine; ctx.lineWidth = 1.4;
       ctx.beginPath(); ctx.moveTo(r.x, r.y); ctx.lineTo(r.x, r.y + r.h); ctx.lineTo(r.x + r.w, r.y + r.h); ctx.stroke();
       if (sim && sim.gen > 0) {
@@ -259,7 +269,7 @@ Sims.register('mj-ltee-parallel-contingency', {
       }
       ctx.textAlign = 'right';
       for (i = 0; i <= 4; i++) {
-        var wv = 1 + i * 0.25, ty = r.y + r.h * (1 - (wv - 1) / (WTOP - 1));
+        var wv = 1 + i * (WTOP - 1) / 4, ty = r.y + r.h * (1 - (wv - 1) / (WTOP - 1));
         ctx.strokeStyle = T.figLine; ctx.lineWidth = 1;
         ctx.beginPath(); ctx.moveTo(r.x - 4, ty); ctx.lineTo(r.x, ty); ctx.stroke();
         ctx.fillText(wv.toFixed(2), r.x - 6, ty + 4);
@@ -272,7 +282,8 @@ Sims.register('mj-ltee-parallel-contingency', {
       function px(g) { return r.x + r.w * g / XMAX; }
       if (!sim || sim.gen === 0) {
         ctx.fillStyle = T.figMuted; ctx.textAlign = 'center';
-        ctx.fillText('「1만 세대 진행」을 누르면 계통마다의 궤적이 여기에 쌓인다', r.x + r.w / 2, r.y + r.h / 2);
+        ctx.fillText(cv.w < 560 ? '「1만 세대 진행」을 눌러 보자'
+          : '「1만 세대 진행」을 누르면 계통마다의 궤적이 여기에 쌓인다', r.x + r.w / 2, r.y + r.h / 2);
         return;
       }
       for (k = 0; k < sim.lines.length; k++) {
@@ -306,13 +317,18 @@ Sims.register('mj-ltee-parallel-contingency', {
         ctx.strokeStyle = T.figAmber; ctx.lineWidth = 1.2; ctx.setLineDash([3, 4]);
         ctx.beginPath(); ctx.moveTo(r.x, py(1 + f.hyp.c)); ctx.lineTo(r.x + r.w, py(1 + f.hyp.c)); ctx.stroke();
         ctx.setLineDash([]);
+        // 범례는 칸 밖(가로축 아래)에 둔다 — 칸 안에 두면 궤적과 상한선을 가린다
         ctx.textAlign = 'left';
-        ctx.globalAlpha = 0.85; ctx.fillStyle = T.figPaper;
-        ctx.fillRect(r.x + 3, r.y + 3, 252, 60); ctx.globalAlpha = 1;
-        ctx.fillStyle = T.figBlue; ctx.fillText('맞춘 거듭제곱 꼴', r.x + 8, r.y + 14);
-        ctx.fillStyle = T.figAmber; ctx.fillText('맞춘 쌍곡선 꼴과 그 상한', r.x + 8, r.y + 28);
-        ctx.fillStyle = T.figViolet; ctx.fillText('굵은 선 = 새 능력이 난 계통', r.x + 8, r.y + 42);
-        ctx.fillStyle = T.figMuted; ctx.fillText('옅게 칠한 구간 = 모의한 구간, 그 오른쪽 = 외삽', r.x + 8, r.y + 56);
+        var lg = [[T.figBlue, '실선 = 맞춘 거듭제곱 꼴'],
+          [T.figAmber, '점선 = 맞춘 쌍곡선 꼴과 그 상한'],
+          [T.figViolet, '굵은 선 = 새 능력이 난 계통'],
+          [T.figMuted, '옅게 칠한 구간 = 모의한 구간, 그 오른쪽 = 외삽']];
+        var narrow = cv.w < 560, ly = r.y + r.h + 46;
+        for (i = 0; i < lg.length; i++) {
+          ctx.fillStyle = lg[i][0];
+          if (narrow) ctx.fillText(lg[i][1], r.x, ly + i * 14);
+          else ctx.fillText(lg[i][1], r.x + (i % 2) * (r.w / 2), ly + ((i / 2) | 0) * 15);
+        }
       }
     }
 

@@ -109,8 +109,12 @@ Sims.register('mj-fisherian-runaway', {
       var pe = Math.min(PMAX, ZMAX / s);
       ctx.strokeStyle = T.figInk; ctx.lineWidth = 3;
       ctx.beginPath(); ctx.moveTo(p1.X(0), p1.Y(0)); ctx.lineTo(p1.X(pe), p1.Y(s * pe)); ctx.stroke();
-      ctx.fillStyle = T.figInk; ctx.font = 'bold 11px ' + T.fontBody; ctx.textAlign = 'right';
-      ctx.fillText('평형선 (기울기 ' + s.toFixed(2) + ')', p1.X(pe) - 4, p1.Y(s * pe) + (s * pe > ZMAX * 0.8 ? 16 : -8));
+      ctx.font = 'bold 11px ' + T.fontBody; ctx.textAlign = 'right';
+      var elab = '평형선 (기울기 ' + s.toFixed(2) + ')';
+      var ex = p1.X(pe) - 4, ey = p1.Y(s * pe) + (s * pe > ZMAX * 0.8 ? 16 : -8);
+      var ew = ctx.measureText(elab).width;                 /* 평형선이 글자를 가로지르지 않게 바탕을 깐다 */
+      ctx.fillStyle = T.figPaper; ctx.fillRect(ex - ew - 3, ey - 11, ew + 6, 15);
+      ctx.fillStyle = T.figInk; ctx.fillText(elab, ex, ey);
       if (st.c > 0) {
         ctx.fillStyle = T.figViolet; ctx.textAlign = 'left';
         ctx.fillText('c > 0 — 평형은 원점 한 점뿐', p1.X(0.12), p1.Y(ZMAX * 0.94));
