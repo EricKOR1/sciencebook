@@ -22,7 +22,7 @@ Sims.register('mj-ltee-parallel-contingency', {
     var sim = null;
 
     var cv = api.canvas({
-      aspect: function (w) { return w < 560 ? 1.75 : 0.70; },
+      aspect: function (w) { return w < 560 ? 1.85 : 0.70; },
       label: '위: 계통별 적응도 궤적과 맞춘 두 모형. 아래 왼쪽: 계통과 자리의 고정 표. 아래 오른쪽: 재연 실험의 출현 비율',
     });
     var ctx = cv.ctx;
@@ -268,8 +268,9 @@ Sims.register('mj-ltee-parallel-contingency', {
         ctx.fillText(i === 0 ? '0' : (5 * i + '만'), tx, r.y + r.h + 16);
       }
       ctx.textAlign = 'right';
-      for (i = 0; i <= 4; i++) {
-        var wv = 1 + i * (WTOP - 1) / 4, ty = r.y + r.h * (1 - (wv - 1) / (WTOP - 1));
+      var nTick = Math.round((WTOP - 1) / 0.25);
+      for (i = 0; i <= nTick; i++) {
+        var wv = 1 + i * 0.25, ty = r.y + r.h * (1 - (wv - 1) / (WTOP - 1));
         ctx.strokeStyle = T.figLine; ctx.lineWidth = 1;
         ctx.beginPath(); ctx.moveTo(r.x - 4, ty); ctx.lineTo(r.x, ty); ctx.stroke();
         ctx.fillText(wv.toFixed(2), r.x - 6, ty + 4);
@@ -324,6 +325,7 @@ Sims.register('mj-ltee-parallel-contingency', {
           [T.figViolet, '굵은 선 = 새 능력이 난 계통'],
           [T.figMuted, '옅게 칠한 구간 = 모의한 구간, 그 오른쪽 = 외삽']];
         var narrow = cv.w < 560, ly = r.y + r.h + 46;
+        if (narrow) lg.length = 3;           // 좁은 화면에서는 세 줄까지 — 넷째 줄은 캡션에 이미 있다
         for (i = 0; i < lg.length; i++) {
           ctx.fillStyle = lg[i][0];
           if (narrow) ctx.fillText(lg[i][1], r.x, ly + i * 14);

@@ -46,7 +46,7 @@ Sims.register('mj-birth-death-diversification', {
       var R = rng(seed), pd = st.p * DT, qd = st.q * DT;
       var alive = [], taxa = [], series = [];
       for (var i = 0; i < st.n0; i++) { taxa.push({ o: 0, e: -1 }); alive.push(i); }
-      var nSteps = Math.round(T_END / DT), nextRec = 0, mexDone = st.mex === 0;
+      var nSteps = Math.round(T_END / DT), nextRec = 0, mexDone = st.mex === 0, capped = false;
       for (var s = 0; s <= nSteps; s++) {
         var t = s * DT;
         while (nextRec <= t + 1e-9 && nextRec <= T_END) { series.push(alive.length); nextRec += BIN; }
@@ -58,13 +58,14 @@ Sims.register('mj-birth-death-diversification', {
           alive = keep; mexDone = true;
         }
         if (s === nSteps) break;
-        var next = [];
+        var next = [], room = Math.max(0, NCAP - alive.length), born = 0;   // 상한까지 남은 자리만큼만 새로 생긴다
         for (var j = 0; j < alive.length; j++) {
           var id = alive[j];
           if (R() < qd) { taxa[id].e = t + DT; continue; }
           next.push(id);
-          if (next.length < NCAP && R() < pd) { taxa.push({ o: t + DT, e: -1 }); next.push(taxa.length - 1); }
+          if (born < room && R() < pd) { taxa.push({ o: t + DT, e: -1 }); next.push(taxa.length - 1); born++; }
         }
+        if (next.length >= NCAP) capped = true;
         alive = next;
         if (alive.length === 0) { while (nextRec <= T_END) { series.push(0); nextRec += BIN; } break; }
       }
@@ -94,7 +95,7 @@ Sims.register('mj-birth-death-diversification', {
       var mean = function (A) { return A.length ? A.reduce(function (x, y) { return x + y; }, 0) / A.length : NaN; };
       // 지속 기간
       var durs = taxa.filter(function (x) { return x.e > 0 && x.e < T_END; }).map(function (x) { return x.e - x.o; });
-      return { series: series, durs: durs, qh: mean(qs), ph: mean(ps), nEnd: alive.length, nTaxa: taxa.length };
+      return { series: series, durs: durs, qh: mean(qs), ph: mean(ps), nEnd: alive.length, nTaxa: taxa.length, capped: capped };
     }
     function addRuns(k) {
       for (var i = 0; i < k; i++) st.runs.push(simulate(31337 + st.runs.length * 104729));
@@ -105,7 +106,7 @@ Sims.register('mj-birth-death-diversification', {
     function readouts() {
       var r = st.p - st.q;
       rTrue.set(st.p.toFixed(2) + ' · ' + st.q.toFixed(2) + ' · ' + (r >= 0 ? '+' : '') + r.toFixed(2) + ' Myr⁻¹');
-      rDet.set(st.n0 + ' × exp(' + r.toFixed(2) + ' × 100) = ' + fmt(st.n0 * Math.exp(r * T_END)) + '개');
+      rDet.set(st.n0 + ' × exp(' + r.toFixed(2) + ' × 100) = ' + fmtBig(st.n0 * Math.exp(r * T_END)) + '개');
       if (!st.runs.length) { rEst.set('— (아직 돌리지 않음)'); rN.set('—'); return; }
       var ph = 0, qh = 0, cp = 0, cq = 0, ns = [];
       st.runs.forEach(function (R) {
@@ -116,9 +117,18 @@ Sims.register('mj-birth-death-diversification', {
       rEst.set((cp ? (ph / cp).toFixed(3) : '—') + ' · ' + (cq ? (qh / cq).toFixed(3) : '—') + ' Myr⁻¹');
       var mn = Math.min.apply(null, ns), mx = Math.max.apply(null, ns);
       var av = ns.reduce(function (a, b) { return a + b; }, 0) / ns.length;
-      rN.set(fmt(av) + '개' + (st.runs.length > 1 ? '  (' + mn + '~' + mx + ', ' + st.runs.length + '번)' : ''));
+      var cap = st.runs.some(function (R) { return R.capped; });
+      rN.set(fmt(av) + '개' + (st.runs.length > 1 ? '  (' + mn + '~' + mx + ', ' + st.runs.length + '번)' : '')
+        + (cap ? ' — 상한 ' + NCAP + '개에 닿음(그 뒤로는 모형이 아니라 상한을 본다)' : ''));
     }
     function fmt(v) { return v >= 1000 ? Math.round(v / 10) * 10 : (v >= 10 ? Math.round(v) : v.toFixed(1)); }
+    function fmtBig(v) {
+      if (!isFinite(v)) return '—';
+      if (v < 1e5) return String(fmt(v));
+      var e = Math.floor(Math.log10(v)), SUP = '⁰¹²³⁴⁵⁶⁷⁸⁹';
+      var es = String(e).split('').map(function (c) { return SUP.charAt(+c); }).join('');
+      return (v / Math.pow(10, e)).toFixed(1) + ' × 10' + es;
+    }
 
     function box(w, h) {
       if (w < 560) {
@@ -180,7 +190,11 @@ Sims.register('mj-birth-death-diversification', {
       });
       // 결정론적 해
       ctx.strokeStyle = T.figInk; ctx.lineWidth = 3; ctx.beginPath();
-      for (var t = 0; t <= T_END; t += 1) ctx.lineTo(X(t), Y(st.n0 * Math.exp((st.p - st.q) * t)));
+      for (var t = 0; t <= T_END; t += 1) {
+        var nv = st.n0 * Math.exp((st.p - st.q) * t);
+        ctx.lineTo(X(t), Y(nv));
+        if (nv > NHI) break;                      // 칸 위로 벗어나면 거기서 끊는다
+      }
       ctx.stroke();
       ctx.fillStyle = T.figInk; ctx.textAlign = 'left';
       ctx.fillText('굵은 선 = 결정론적 해', x0 + 6, y0 + 10);
