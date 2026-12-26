@@ -85,8 +85,8 @@ Sims.register('mj-cutoff-grade-tonnage', {
       ctx.fillText('구간 광량 (Mt)', 0, 0); ctx.restore();
       ctx.textAlign = 'right'; ctx.textBaseline = 'middle'; ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody;
       [0, tmax / 2, tmax].forEach(function (t) { ctx.fillText(String(Math.round(t)), B.x - 5, byv(t)); });
-      ctx.textAlign = 'left'; ctx.textBaseline = 'top'; ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody;
-      ctx.fillText('분포: ' + DN[st.dist] + ' (합 ' + Math.round(bs.reduce(function (a, b) { return a + b.t; }, 0)) + ' Mt)', B.x + 6, B.y + 5);
+      ctx.textAlign = 'right'; ctx.textBaseline = 'top'; ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody;
+      ctx.fillText('분포: ' + DN[st.dist] + ' (합 ' + Math.round(bs.reduce(function (a, b) { return a + b.t; }, 0)) + ' Mt)', B.x + B.w - 6, B.y + 5);
 
       // ── 오른쪽 위: 세 숫자 ──
       var Nn = L.n;
@@ -104,7 +104,7 @@ Sims.register('mj-cutoff-grade-tonnage', {
       for (i = 0; i <= 230; i++) cuts.push(0.05 + 1.15 * i / 230);
       var rows = [
         { nm: '광량 (Mt)', col: T.figBlue, f: function (r) { return r.T; }, max: TOTAL * 1.08 },
-        { nm: '평균 품위 (%)', col: T.figAmber, f: function (r) { return r.g; }, max: 1.3 },
+        { nm: '평균 품위 (%)', col: T.figAmber, f: function (r) { return r.g; }, max: 1.3, up: true },
         { nm: '금속 함유량 (Mt)', col: T.figGreen, f: function (r) { return r.M; }, max: 0 },
       ];
       var vals = cuts.map(function (c) { return calc(c, bs); });
@@ -116,15 +116,20 @@ Sims.register('mj-cutoff-grade-tonnage', {
         ctx.fillStyle = T.figPaper; ctx.fillRect(R.x, R.y, R.w, R.h);
         axbox(R, T);
         ctx.strokeStyle = row.col; ctx.lineWidth = 2.4; ctx.beginPath();
-        vals.forEach(function (r, j) { var p = [X(cuts[j]), Y(row.f(r))]; if (j) ctx.lineTo(p[0], p[1]); else ctx.moveTo(p[0], p[1]); });
+        var first = true;
+        vals.forEach(function (r, j) {
+          if (r.T <= 0) return;
+          if (first) { ctx.moveTo(X(cuts[j]), Y(row.f(r))); first = false; } else ctx.lineTo(X(cuts[j]), Y(row.f(r)));
+        });
         ctx.stroke();
         ctx.strokeStyle = T.figRed; ctx.lineWidth = 1.6; ctx.setLineDash([5, 3]);
         ctx.beginPath(); ctx.moveTo(X(st.cut), R.y); ctx.lineTo(X(st.cut), R.y + R.h); ctx.stroke(); ctx.setLineDash([]);
         var cy = Y(row.f(now));
         ctx.beginPath(); ctx.arc(X(st.cut), cy, 4.5, 0, 7); ctx.fillStyle = row.col; ctx.fill();
         ctx.strokeStyle = T.figPanel; ctx.lineWidth = 1; ctx.stroke();
-        ctx.fillStyle = row.col; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left'; ctx.textBaseline = 'top';
-        ctx.fillText(row.nm, R.x + 5, R.y + 4);
+        ctx.fillStyle = row.col; ctx.font = '11px ' + T.fontBody; ctx.textBaseline = 'top';
+        ctx.textAlign = row.up ? 'left' : 'right';
+        ctx.fillText(row.nm, row.up ? R.x + 6 : R.x + R.w - 6, R.y + 4);
         ctx.fillStyle = T.figMuted; ctx.textAlign = 'right';
         ctx.fillText(k === 1 ? row.max.toFixed(1) : String(Math.round(row.max * 10) / 10), R.x - 4, R.y - 2);
         if (k === 2) {
@@ -153,7 +158,7 @@ Sims.register('mj-cutoff-grade-tonnage', {
       db[k] = api.button(DN[k], function () {
         st.dist = k; Object.keys(db).forEach(function (j) { db[j].setAttribute('aria-pressed', j === k ? 'true' : 'false'); });
         update();
-      }, { parent: g2, toggle: true, primary: k === 'logn' });
+      }, { parent: g2, toggle: true });
       db[k].setAttribute('aria-pressed', k === st.dist ? 'true' : 'false');
     });
 

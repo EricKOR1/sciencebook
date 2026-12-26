@@ -55,9 +55,12 @@
   <rect x="219" y="290" width="153" height="50" rx="8" style="fill:url(#minpet-10-th-salinity-p-천열수);stroke:var(--fig-blue);stroke-width:2.0"/>
   <rect x="264" y="40" width="360" height="250" rx="8" style="fill:url(#minpet-10-th-salinity-p-반암 );stroke:var(--fig-red);stroke-width:2.0"/>
   <rect x="129" y="190" width="135" height="90" rx="8" style="fill:url(#minpet-10-th-salinity-p-분지 );stroke:var(--fig-violet);stroke-width:2.0"/>
-  <text x="319.5" y="307" text-anchor="middle" style="font-size:14px;fill:var(--fig-blue);font-weight:700">천열수</text>
-  <text x="319.5" y="325" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-blue);font-weight:400">(금·은)</text>
+  <line x1="381" y1="315" x2="435" y2="315" style="fill:none;stroke:var(--fig-blue);stroke-width:1.2"/>
+  <rect x="453.6" y="298" width="87.8" height="26" rx="4" style="fill:var(--fig-paper);stroke:none;stroke-width:0"/>
+  <text x="497.5" y="313" text-anchor="middle" style="font-size:14px;fill:var(--fig-blue);font-weight:700">천열수 (금·은)</text>
+  <rect x="416.5" y="150" width="55" height="26" rx="4" style="fill:var(--fig-paper);stroke:none;stroke-width:0"/>
   <text x="444" y="165" text-anchor="middle" style="font-size:14px;fill:var(--fig-red);font-weight:700">반암 구리</text>
+  <rect x="152.6" y="236" width="87.8" height="44" rx="4" style="fill:var(--fig-paper);stroke:none;stroke-width:0"/>
   <text x="196.5" y="251" text-anchor="middle" style="font-size:14px;fill:var(--fig-violet);font-weight:700">분지 염수</text>
   <text x="196.5" y="269" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-violet);font-weight:400">(층상 납–아연)</text>
   <line x1="84" y1="324" x2="624" y2="324" style="fill:none;stroke:var(--fig-teal);stroke-width:1.6;stroke-dasharray:6,4"/>

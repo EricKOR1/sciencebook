@@ -7,7 +7,7 @@ Sims.register('mj-afm-tieline-explorer', {
     var state = { T: 515, A: 0.52, mg: 0.26 };
 
     var cv = api.canvas({
-      aspect: function (w) { return w < 620 ? 1.42 : 0.62; },
+      aspect: function (w) { return w < 620 ? 1.30 : 0.60; },
       label: 'AFM 삼각형 위의 광물 조성점과 묶인 선, 전암 조성점이 드는 세 상 삼각형',
     });
     var ctx = cv.ctx;
@@ -61,22 +61,41 @@ Sims.register('mj-afm-tieline-explorer', {
     /* ── 온도별 상 묶음과 삼각형 ── */
     function topology(T) {
       if (T < T_GRT) {
-        return { phases: ['Als', 'Chl', 'Bt'], tris: [['Als', 'Chl', 'Bt']], quad: null };
+        return { phases: ['Als', 'Chl', 'Bt'], tris: [['Als', 'Chl', 'Bt']], quad: null,
+          hull: ['Als', 'Bt', 'Chl'] };
       }
       if (T < T_FLIP - FLIP_W) {
         return { phases: ['Als', 'Grt', 'Chl', 'Bt'],
-          tris: [['Als', 'Grt', 'Chl'], ['Grt', 'Bt', 'Chl']], quad: null };
+          tris: [['Als', 'Grt', 'Chl'], ['Grt', 'Bt', 'Chl']], quad: null,
+          hull: ['Als', 'Grt', 'Bt', 'Chl'] };
       }
       if (T <= T_FLIP + FLIP_W) {
         return { phases: ['Als', 'Grt', 'St', 'Chl', 'Bt'], tris: [],
-          quad: ['St', 'Grt', 'Bt', 'Chl'] };
+          quad: ['St', 'Grt', 'Bt', 'Chl'], hull: ['Als', 'Grt', 'Bt', 'Chl'] };
       }
       if (T < T_ST_OUT) {
         return { phases: ['Als', 'Grt', 'St', 'Chl', 'Bt'],
           tris: [['St', 'Als', 'Grt'], ['St', 'Grt', 'Bt'], ['St', 'Bt', 'Chl'], ['St', 'Chl', 'Als']],
-          quad: null };
+          quad: null, hull: ['Als', 'Grt', 'Bt', 'Chl'] };
       }
-      return { phases: ['Als', 'Grt', 'Bt'], tris: [['Als', 'Grt', 'Bt']], quad: null };
+      return { phases: ['Als', 'Grt', 'Bt'], tris: [['Als', 'Grt', 'Bt']], quad: null,
+        hull: ['Als', 'Grt', 'Bt'] };
+    }
+
+    /* 바깥이라면 어느 변 바깥인지 */
+    function outsideEdge(T, top) {
+      var p = bulk(), h = top.hull, i, best = null;
+      function px(o) { return { x: o.M + o.A / 2, y: o.A }; }
+      var q = px(p);
+      for (i = 0; i < h.length; i++) {
+        var a = px(pt(h[i], T)), b = px(pt(h[(i + 1) % h.length], T));
+        var len = Math.sqrt(Math.pow(b.x - a.x, 2) + Math.pow(b.y - a.y, 2)) || 1;
+        var cr = ((b.x - a.x) * (q.y - a.y) - (b.y - a.y) * (q.x - a.x)) / len;
+        if (cr < -1e-9 && (best === null || cr < best.cr)) {
+          best = { cr: cr, a: h[i], b: h[(i + 1) % h.length] };
+        }
+      }
+      return best;
     }
 
     function zoneOf(T) {
@@ -117,14 +136,13 @@ Sims.register('mj-afm-tieline-explorer', {
     /* ── 화면 ── */
     function geom() {
       var w = cv.w, h = cv.h, stacked = w < 620;
-      var box = stacked ? { x: 0, y: 0, w: w, h: h * 0.70 } : { x: 0, y: 0, w: w * 0.60, h: h };
-      var info = stacked ? { x: 6, y: h * 0.72, w: w - 12, h: h * 0.28 }
-        : { x: w * 0.62, y: 10, w: w * 0.38 - 10, h: h - 20 };
-      /* A 는 1.0 ~ -0.6 까지 그린다: 세로 1.6*s*sin60, 가로 1.6*s */
-      var pad = 46;
-      var s = Math.min((box.w - pad * 2) / 1.6, (box.h - pad * 1.6) / (1.6 * Math.sqrt(3) / 2));
+      var box = stacked ? { x: 0, y: 0, w: w, h: h * 0.74 } : { x: 0, y: 0, w: w * 0.66, h: h };
+      var info = stacked ? { x: 8, y: h * 0.75, w: w - 16, h: h * 0.25 }
+        : { x: w * 0.67, y: 14, w: w * 0.33 - 10, h: h - 28 };
+      /* A 는 1.0 ~ -0.6 까지: 세로 1.6*s*sin60, 가로 1.6*s */
+      var s = Math.min((box.w - 86) / 1.6, (box.h - 76) / (1.6 * Math.sqrt(3) / 2));
       var ox = box.x + (box.w - 1.6 * s) / 2 + 0.3 * s;
-      var oy = box.y + pad * 0.6 + s * Math.sqrt(3) / 2;
+      var oy = box.y + 42 + s * Math.sqrt(3) / 2;
       return { box: box, info: info, s: s, ox: ox, oy: oy, stacked: stacked };
     }
     function XY(g, o) {
@@ -184,12 +202,12 @@ Sims.register('mj-afm-tieline-explorer', {
         var Av = k * 0.2;
         var q1 = XY(g, { A: Av, F: 1 - Av, M: 0 }), q2 = XY(g, { A: Av, F: 0, M: 1 - Av });
         if (k !== 0 && k !== 5) line(q1, q2, T.figLine, 0.8, [2, 4]);
-        ctx.fillText(fmt(Av, 1), q1.x - 7, q1.y);
+        if (k !== 0) ctx.fillText(fmt(Av, 1), q1.x - 8, q1.y);
       }
       ctx.fillStyle = T.figInk; ctx.textAlign = 'center';
-      ctx.fillText('A', apex.x, apex.y - 14);
-      ctx.textAlign = 'right'; ctx.fillText('F', fv.x - 16, fv.y);
-      ctx.textAlign = 'left'; ctx.fillText('M', mv.x + 16, mv.y);
+      ctx.fillText('A', apex.x, apex.y - 16);
+      ctx.textAlign = 'right'; ctx.fillText('F', fv.x - 12, fv.y + 16);
+      ctx.textAlign = 'left'; ctx.fillText('M', mv.x + 12, mv.y + 16);
 
       /* 드는 삼각형 채우기 */
       if (res.tri) {
@@ -215,15 +233,17 @@ Sims.register('mj-afm-tieline-explorer', {
         }
       }
       /* 광물 점 */
+      var LBL = { Als: [12, 16, 'left'], St: [0, -13, 'center'], Grt: [-10, -9, 'right'],
+        Chl: [11, 2, 'left'], Bt: [0, 19, 'center'] };
       top.phases.forEach(function (n) {
         var p = XY(g, pt(n, state.T));
         ctx.beginPath(); ctx.arc(p.x, p.y, 5, 0, Math.PI * 2);
         ctx.fillStyle = T[COL[n]]; ctx.fill();
         ctx.lineWidth = 1.2; ctx.strokeStyle = T.figInk; ctx.stroke();
         ctx.fillStyle = T.figInk;
-        var dx = (n === 'Chl' || n === 'St') ? 10 : (n === 'Grt' ? -10 : 0);
-        ctx.textAlign = dx > 0 ? 'left' : (dx < 0 ? 'right' : 'center');
-        ctx.fillText(KOR[n], p.x + dx, p.y + (dx === 0 ? (n === 'Bt' ? 16 : -14) : 0));
+        var o = LBL[n];
+        ctx.textAlign = o[2];
+        ctx.fillText(KOR[n], p.x + o[0], p.y + o[1]);
       });
       /* 전암점 */
       var bp = XY(g, bulk());
@@ -232,20 +252,23 @@ Sims.register('mj-afm-tieline-explorer', {
       ctx.beginPath(); ctx.arc(bp.x, bp.y, 11, 0, Math.PI * 2);
       ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.2; ctx.setLineDash([3, 3]); ctx.stroke(); ctx.setLineDash([]);
       ctx.textAlign = 'left'; ctx.fillStyle = T.figInk;
-      ctx.fillText('전암', bp.x + 14, bp.y - 10);
+      ctx.fillText('전암', bp.x + 15, bp.y - 11);
 
       /* 안내 */
       ctx.textAlign = 'left'; ctx.fillStyle = T.figMuted; ctx.font = '11.5px ' + (T.fontBody || 'sans-serif');
-      ctx.fillText('삼각형 위를 누르면 전암 조성점이 그 자리로 옮겨 간다', g.box.x + 8, g.box.y + 14);
+      ctx.fillText('삼각형 위를 누르면 전암 조성점이 그 자리로 옮겨 간다',
+        g.box.x + 10, g.box.y + g.box.h - 8);
 
       drawInfo(T, g, res);
     }
 
     function drawInfo(T, g, res) {
       var b = g.info;
+      var n = res.tri ? res.tri.length + 1 : 2;
+      var hh = Math.min(b.h, 42 + n * 19 + 14);
       ctx.save();
       ctx.fillStyle = T.figPaper; ctx.strokeStyle = T.figLine; ctx.lineWidth = 1;
-      ctx.beginPath(); ctx.rect(b.x, b.y, b.w, b.h); ctx.fill(); ctx.stroke();
+      ctx.beginPath(); ctx.rect(b.x, b.y, b.w, hh); ctx.fill(); ctx.stroke();
       ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
       var y = b.y + 20, lh = 19;
       ctx.font = '13px ' + (T.fontBody || 'sans-serif');
@@ -269,9 +292,11 @@ Sims.register('mj-afm-tieline-explorer', {
         ctx.fillStyle = T.figInk;
         ctx.fillText('석류석·녹니석·십자석·흑운모', b.x + 12, y); y += lh;
       } else {
+        var e = outsideEdge(state.T, res.top);
         ctx.fillStyle = T.figMuted;
-        ctx.fillText('이 모형의 삼각형 밖이다.', b.x + 12, y); y += lh;
-        ctx.fillText('A 나 Mg# 를 안쪽으로 옮겨 보자.', b.x + 12, y); y += lh;
+        ctx.fillText('삼각형 밖이다.', b.x + 12, y); y += lh;
+        ctx.fillText(e ? KOR[e.a] + '\u2013' + KOR[e.b] + ' 변 바깥' : 'A 나 Mg# 를 옮겨 보자',
+          b.x + 12, y); y += lh;
       }
       ctx.restore();
     }
@@ -286,7 +311,9 @@ Sims.register('mj-afm-tieline-explorer', {
         rAsm.set('석류석 + 녹니석 + 십자석 + 흑운모 (네 상)');
         rMode.set('반응 중이라 정해지지 않는다');
       } else {
-        rAsm.set('이 모형의 삼각형 밖');
+        var e = outsideEdge(state.T, res.top);
+        rAsm.set(e ? KOR[e.a] + '\u2013' + KOR[e.b] + ' 변 바깥 — 이 상들만으로는 만들 수 없는 조성'
+          : '이 모형의 삼각형 밖');
         rMode.set('—');
       }
       if (Math.abs(state.T - T_FLIP) <= FLIP_W) {

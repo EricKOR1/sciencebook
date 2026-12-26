@@ -46,8 +46,8 @@ Sims.register('mj-ore-fluid-triggers', {
 
     function layout() {
       var w = cv.w, h = cv.h;
-      if (w < 560) return { p: { x: 48, y: 24, w: w - 70, h: 86 }, g: { x: 48, y: 160, w: w - 96, h: h - 232 } };
-      return { p: { x: 60, y: 26, w: w - 96, h: 104 }, g: { x: 60, y: 184, w: w - 108, h: h - 254 } };
+      if (w < 560) return { p: { x: 48, y: 24, w: w - 70, h: 86 }, g: { x: 48, y: 170, w: w - 112, h: h - 242 } };
+      return { p: { x: 60, y: 26, w: w - 96, h: 104 }, g: { x: 60, y: 184, w: w - 128, h: h - 254 } };
     }
     function line(pts, col, lw, dash) {
       ctx.strokeStyle = col; ctx.lineWidth = lw; ctx.setLineDash(dash || []);
@@ -66,15 +66,23 @@ Sims.register('mj-ore-fluid-triggers', {
       var P = L.p, cw = P.w / N;
       ctx.fillStyle = T.figPanel; ctx.fillRect(P.x, P.y, P.w, P.h);
       ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.2; ctx.strokeRect(P.x, P.y, P.w, P.h);
-      var best = Math.max(showZ ? zn.mx : 0, showA ? au.mx : 0, 1e-9);
-      for (var i = 0; i < N; i++) {
-        var d = (showZ ? zn.dep[i] : 0) + (showA ? au.dep[i] : 0);
-        if (d <= 0) continue;
-        ctx.globalAlpha = Math.min(1, 0.18 + 0.82 * d / best);
-        ctx.fillStyle = (showA && au.dep[i] >= (showZ ? zn.dep[i] : 0)) ? T.figAmber : T.figBlue;
-        ctx.fillRect(P.x + i * cw, P.y + P.h * 0.42, cw, P.h * 0.58);
-        ctx.globalAlpha = 1;
-      }
+      var lanes = [];
+      if (showZ) lanes.push({ r: zn, col: T.figBlue, nm: '아연' });
+      if (showA) lanes.push({ r: au, col: T.figAmber, nm: '금' });
+      var ly0 = P.y + P.h * 0.38, lh = (P.h * 0.62) / lanes.length;
+      var best = 1e-9;
+      lanes.forEach(function (ln) { best = Math.max(best, ln.r.mx); });
+      lanes.forEach(function (ln, k) {
+        for (var i = 0; i < N; i++) {
+          if (ln.r.dep[i] <= 0) continue;
+          ctx.globalAlpha = Math.min(1, 0.12 + 0.88 * ln.r.dep[i] / best);
+          ctx.fillStyle = ln.col;
+          ctx.fillRect(P.x + i * cw, ly0 + k * lh + 2, cw, lh - 4);
+          ctx.globalAlpha = 1;
+        }
+        ctx.fillStyle = ln.col; ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'right'; ctx.textBaseline = 'middle';
+        ctx.fillText(ln.nm, P.x - 6, ly0 + k * lh + lh / 2);
+      });
       if (st.ev !== 'none') {
         var z0 = P.x + ZONE[0] * cw, z1 = P.x + (st.ev === 'neu' ? ZONE[1] + 4 : ZONE[1]) * cw;
         ctx.strokeStyle = T.figRed; ctx.lineWidth = 2; ctx.setLineDash([5, 3]);
@@ -97,7 +105,12 @@ Sims.register('mj-ore-fluid-triggers', {
       var G = L.g, LO = -5, HI = 0.3;
       var gx = function (i) { return G.x + (i + 0.5) / N * G.w; };
       var gy = function (v) { return G.y + G.h - (Math.log10(Math.max(v, Math.pow(10, LO))) - LO) / (HI - LO) * G.h; };
-      var by = function (v) { return G.y + G.h - v / 0.8 * G.h; };
+      var bpeak = 0.05;
+      if (showZ) bpeak = Math.max(bpeak, zn.mx);
+      if (showA) bpeak = Math.max(bpeak, au.mx);
+      var bmax = 1;
+      [0.1, 0.2, 0.4, 0.6, 0.8, 1].some(function (v) { if (bpeak <= v * 0.96) { bmax = v; return true; } return false; });
+      var by = function (v) { return G.y + G.h - v / bmax * G.h; };
       ctx.strokeStyle = T.figLine; ctx.lineWidth = 1;
       for (var e = LO + 1; e <= 0; e++) { ctx.beginPath(); ctx.moveTo(G.x, gy(Math.pow(10, e))); ctx.lineTo(G.x + G.w, gy(Math.pow(10, e))); ctx.stroke(); }
       ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.2; ctx.strokeRect(G.x, G.y, G.w, G.h);
@@ -108,10 +121,10 @@ Sims.register('mj-ore-fluid-triggers', {
       ctx.fillText('용존 농도 (출발 = 1, 로그)', 0, 0); ctx.restore();
       ctx.textAlign = 'center'; ctx.textBaseline = 'top'; ctx.fillStyle = T.figInk; ctx.font = '12px ' + T.fontBody;
       ctx.fillText('통로를 따라간 거리', G.x + G.w / 2, G.y + G.h + 18);
-      ctx.save(); ctx.translate(G.x + G.w + 40, G.y + G.h / 2); ctx.rotate(Math.PI / 2);
+      ctx.save(); ctx.translate(G.x + G.w + 52, G.y + G.h / 2); ctx.rotate(Math.PI / 2);
       ctx.textAlign = 'center'; ctx.fillStyle = T.figInk; ctx.fillText('칸별 침전량 (몫)', 0, 0); ctx.restore();
       ctx.textAlign = 'left'; ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody;
-      [0, 0.2, 0.4, 0.6, 0.8].forEach(function (v) { ctx.fillText(v.toFixed(1), G.x + G.w + 5, by(v) - 5); });
+      [0, 0.5, 1].forEach(function (u) { ctx.fillText((bmax * u).toFixed(2), G.x + G.w + 5, by(bmax * u) - 5); });
 
       var sets = [];
       if (showZ) sets.push({ r: zn, col: T.figBlue, nm: '아연', dash: null, off: -0.22 });
@@ -127,10 +140,10 @@ Sims.register('mj-ore-fluid-triggers', {
         line(s.r.C.map(function (c, i) { return [gx(i), gy(c)]; }), s.col, 2.6, s.dash);
       });
       ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'left'; ctx.textBaseline = 'top';
-      var ly = G.y + 5;
-      if (showZ) { ctx.fillStyle = T.figBlue; ctx.fillText('\u2014 아연 (염화물 착물)', G.x + 6, ly); ly += 16; }
-      if (showA) { ctx.fillStyle = T.figAmber; ctx.fillText('- - 금 (황화수소 착물)', G.x + 6, ly); ly += 16; }
-      ctx.fillStyle = T.figMuted; ctx.fillText('막대 = 그 칸에 침전한 몫 (오른쪽 눈금)', G.x + 6, ly);
+      var lx = G.x, ly = G.y - 22;
+      if (showZ) { ctx.fillStyle = T.figBlue; ctx.fillText('\u2014 아연 (염화물 착물)', lx, ly); lx += 132; }
+      if (showA) { ctx.fillStyle = T.figAmber; ctx.fillText('- - 금 (황화수소 착물)', lx, ly); lx += 142; }
+      ctx.fillStyle = T.figMuted; ctx.fillText('막대 = 그 칸에 침전한 몫 (오른쪽 눈금)', lx, ly);
     }
 
     function readouts() {
@@ -153,7 +166,7 @@ Sims.register('mj-ore-fluid-triggers', {
       evb[k] = api.button(EVN[k], function () {
         st.ev = k; Object.keys(evb).forEach(function (j) { evb[j].setAttribute('aria-pressed', j === k ? 'true' : 'false'); });
         update();
-      }, { parent: g2, toggle: true, primary: k === 'none' });
+      }, { parent: g2, toggle: true });
       evb[k].setAttribute('aria-pressed', k === st.ev ? 'true' : 'false');
     });
     var g3 = api.group(), mb = {}, MN = { zn: '아연만', au: '금만', both: '둘 다' };

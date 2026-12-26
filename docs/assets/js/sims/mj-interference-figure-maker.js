@@ -38,6 +38,7 @@ Sims.register('mj-interference-figure-maker', {
       }
     })();
 
+    var K530 = Math.round(530 / LUTD);
     var RHO = 60;                       /* 시야 가장자리가 나타내는 기울기(도) */
     var CDELTA = 2600;                  /* δ = C·sinθ₁·sinθ₂ 의 C (nm) */
     var N = 168;                        /* 계산 격자 */
@@ -115,6 +116,13 @@ Sims.register('mj-interference-figure-maker', {
           if (st.plate) {
             var sigma = st.sign > 0 ? psi : psi + Math.PI / 2;    /* 알갱이의 느린 방향 */
             delta = Math.abs(delta + 530 * Math.cos(2 * (sigma - plateAz)));
+            /* 알갱이가 소광하는 자리에서는 보조판만 남아 530 nm 의 색이 된다 */
+            var k1 = Math.round(Math.min(delta, DMAX) / LUTD), u = 1 - inten;
+            dat[p] = LUTR[k1] * inten + LUTR[K530] * u;
+            dat[p + 1] = LUTG[k1] * inten + LUTG[K530] * u;
+            dat[p + 2] = LUTB[k1] * inten + LUTB[K530] * u;
+            dat[p + 3] = 255;
+            continue;
           }
           var k = Math.round(Math.min(delta, DMAX) / LUTD);
           dat[p] = LUTR[k] * inten; dat[p + 1] = LUTG[k] * inten; dat[p + 2] = LUTB[k] * inten;
@@ -146,8 +154,8 @@ Sims.register('mj-interference-figure-maker', {
       ctx.textBaseline = 'middle'; ctx.textAlign = 'center';
 
       var narrow = W < 560;
-      var R = Math.min(narrow ? W * 0.34 : H * 0.38, H * 0.38);
-      var cx = narrow ? W / 2 : W * 0.38, cy = narrow ? R + 30 : H / 2;
+      var R = Math.min(narrow ? W * 0.36 : H * 0.40, narrow ? W * 0.36 : W * 0.26);
+      var cx = narrow ? W / 2 : R + 24, cy = narrow ? R + 22 : H / 2;
       var M = render(R);
 
       ctx.save();
@@ -158,8 +166,9 @@ Sims.register('mj-interference-figure-maker', {
       ctx.beginPath(); ctx.arc(cx, cy, R, 0, Math.PI * 2); ctx.stroke();
 
       /* 멜라토프 표시 */
-      var nIn = 0;
-      M.forEach(function (m) {
+      var nIn = 0, merged = !st.biaxial || st.twoV < 1.5;
+      M.forEach(function (m, mi) {
+        if (merged && mi > 0) return;
         if (m.x * m.x + m.y * m.y <= 1) {
           nIn++;
           ctx.fillStyle = '#ffffff'; ctx.strokeStyle = '#15171c'; ctx.lineWidth = 1.2;
@@ -184,23 +193,36 @@ Sims.register('mj-interference-figure-maker', {
       }
 
       /* 오른쪽(또는 아래) 설명 */
-      var tx = narrow ? W / 2 : W * 0.78, ty = narrow ? cy + R + 36 : H * 0.30;
+      var tx = narrow ? W / 2 : 2 * R + 48, ty = narrow ? cy + R + 30 : H * 0.26;
+      var tw = narrow ? W - 20 : W - tx - 8;
       ctx.textAlign = narrow ? 'center' : 'left';
-      if (!narrow) tx = W * 0.64;
       ctx.fillStyle = T.figInk || '#222';
+      function wrap(s2, x, y, lh) {
+        var ws = s2.split(' '), line = '', n = 0;
+        for (var q = 0; q < ws.length; q++) {
+          var cand = line ? line + ' ' + ws[q] : ws[q];
+          if (ctx.measureText(cand).width > tw && line) {
+            ctx.fillText(line, x, y + n * lh); n++; line = ws[q];
+          } else line = cand;
+        }
+        ctx.fillText(line, x, y + n * lh);
+        return n + 1;
+      }
       var lines = [
         st.biaxial ? '이축체 · 2V = ' + st.twoV.toFixed(0) + '°' : '단축체 (2V = 0)',
         '광학 부호 ' + (st.sign > 0 ? '+' : '\u2212'),
         '절단면 기울기 ' + st.tilt.toFixed(0) + '° · 재물대 ' + st.stage.toFixed(0) + '°',
         st.plate ? '보조판의 느린 방향 NE–SW' : '보조판 없음',
       ];
-      lines.forEach(function (s, k) { ctx.fillText(s, tx, ty + k * 20); });
+      var yy = ty;
+      lines.forEach(function (s2) { yy += wrap(s2, tx, yy, 17) * 19; });
       ctx.fillStyle = T.figMuted || '#667';
+      yy += 6;
       var hint = st.biaxial
-        ? '재물대를 돌리면 십자 ↔ 굽은 띠 둘로 번갈아 바뀐다'
+        ? '재물대를 돌리면 소광 음영이 십자 ↔ 굽은 띠 둘로 번갈아 바뀐다'
         : '광축이 가운데 서면 재물대를 돌려도 십자가 돌지 않는다';
-      ctx.fillText(hint, tx, ty + 4 * 20 + 6);
-      ctx.fillText('점선은 편광자(동–서)와 검광자(남–북)', tx, ty + 5 * 20 + 6);
+      yy += wrap(hint, tx, yy, 17) * 19;
+      wrap('점선은 편광자(동–서)와 검광자(남–북)', tx, yy, 17);
 
       rKind.set(st.biaxial ? (st.twoV < 2 ? '이축이지만 2V ≈ 0 — 단축처럼 보인다' : '이축 간섭상')
         : '단축 간섭상');

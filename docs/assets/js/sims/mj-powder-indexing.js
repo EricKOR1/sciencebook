@@ -184,7 +184,7 @@
 
         /* ── 아래 칸: 지수화 산점도 ── */
         var top2 = baseY + 48, h2 = H - top2 - 34;
-        var padL2 = 50, gw2 = Math.round(gw * 0.56);
+        var padL2 = 50, gw2 = Math.round(gw * (W < 560 ? 0.42 : 0.56));
         var Ns = pk.map(function (p) { return p.idx[0] * p.idx[0] + p.idx[1] * p.idx[1] + p.idx[2] * p.idx[2]; });
         var Nmax = 1; Ns.forEach(function (v) { if (v > Nmax) Nmax = v; });
         var s2max = 0.0001; pk.forEach(function (p) { var s = Math.pow(Math.sin(p.tt / 2 * Math.PI / 180), 2); if (s > s2max) s2max = s; });
@@ -215,18 +215,24 @@
           var s2 = Math.pow(Math.sin(p.tt / 2 * Math.PI / 180), 2);
           ctx.beginPath(); ctx.arc(PX(Ns[i4]), PY(s2), 3.6, 0, 6.2832); ctx.fill();
         });
-        // 설명 글
-        var tx = padL2 + gw2 + 36;
+        // 설명 글 \u2014 좁은 화면에서도 칸을 넘지 않게 잘라 쓴다
+        var tx = padL2 + gw2 + 30, availw = padL + gw - tx;
+        function fit(str) {
+          if (ctx.measureText(str).width <= availw) return str;
+          var s = str;
+          while (s.length > 1 && ctx.measureText(s + '\u2026').width > availw) s = s.slice(0, -1);
+          return s + '\u2026';
+        }
         ctx.fillStyle = T.figInk; ctx.textAlign = 'left';
         var aBack = lam / (2 * Math.sqrt(slope));
         if (st === 'cubic') {
-          ctx.fillText('입방이면 원점을 지나는 직선이다.', tx, top2 + 14);
-          ctx.fillText('기울기 = \u03bb\u00b2/4a\u00b2 \u2192 a = ' + aBack.toFixed(3) + ' \u00c5', tx, top2 + 32);
+          ctx.fillText(fit('입방이면 원점을 지나는 직선'), tx, top2 + 14);
+          ctx.fillText(fit('기울기 \u2192 a = ' + aBack.toFixed(3) + ' \u00c5'), tx, top2 + 32);
           roSlope.set(aBack.toFixed(3) + ' \u00c5 (입력 ' + a.toFixed(2) + ')');
         } else {
-          ctx.fillText('입방이 아니면 점이 직선에서', tx, top2 + 14);
-          ctx.fillText('흩어진다 \u2014 한 상수로는', tx, top2 + 32);
-          ctx.fillText('지수를 매길 수 없다.', tx, top2 + 50);
+          ctx.fillText(fit('입방이 아니면 점이'), tx, top2 + 14);
+          ctx.fillText(fit('직선에서 흩어진다'), tx, top2 + 32);
+          ctx.fillText(fit('\u2014 지수를 못 매긴다'), tx, top2 + 50);
           roSlope.set('입방에서만 뜻이 있다');
         }
         // 소멸된 봉우리 목록
@@ -235,7 +241,7 @@
           if (!pk.some(function (q) { return Math.abs(q.tt - p.tt) < 1e-6; })) gone.push(fmtIdx(p.idx, st));
         });
         ctx.fillStyle = T.figMuted;
-        ctx.fillText('사라진 반사: ' + (gone.length ? gone.slice(0, 6).join(' ') + (gone.length > 6 ? ' \u2026' : '') : '없음'),
+        ctx.fillText(fit('사라진 반사: ' + (gone.length ? gone.join(' ') : '없음')),
           tx, top2 + (st === 'cubic' ? 58 : 76));
 
         /* ── 읽는 값 ── */

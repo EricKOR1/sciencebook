@@ -17,10 +17,15 @@ Sims.register('mj-eclogite-buoyancy', {
     var rFc = api.readout('부력이 0 이 되는 분율');
     var rV = api.readout('어림 속도');
 
-    api.slider({
-      id: 'mj-ecl-f', label: '에클로자이트화된 부피 분율 f', min: 0, max: 1, step: 0.01, value: state.f,
-      format: function (v) { return v.toFixed(2); },
+    var sF = api.slider({
+      id: 'mj-ecl-f', label: '에클로자이트화된 부피 분율 f', min: 0, max: 1, step: 0.001, value: state.f,
+      format: function (v) { return v.toFixed(3); },
       onInput: function (v) { state.f = v; upd(); },
+    });
+    api.button('부력이 0 이 되는 f 로 맞추기', function () {
+      var fc = fCrit();
+      if (fc === null || fc < 0 || fc > 1) return;
+      sF.set(Math.round(fc * 1000) / 1000); state.f = fc; upd();
     });
     api.slider({
       id: 'mj-ecl-rc', label: '지각의 처음 밀도', min: 2.6, max: 2.9, step: 0.01, value: state.rc,
@@ -97,7 +102,7 @@ Sims.register('mj-eclogite-buoyancy', {
       ctx.fillStyle = T.figMuted; ctx.font = '11.5px ' + (T.fontBody || 'sans-serif');
       ctx.textAlign = 'center';
       ctx.fillText('지각 ' + state.rc.toFixed(2), X(state.rc), yb + bh + 40);
-      ctx.fillText('에클로자이트 ' + RHO_ECL.toFixed(2), X(RHO_ECL), yb - 10);
+      ctx.fillText('에클로자이트 ' + RHO_ECL.toFixed(2), X(RHO_ECL), yb + bh + 40);
 
       /* 판정 */
       ctx.font = '15px ' + (T.fontBody || 'sans-serif');
@@ -108,7 +113,8 @@ Sims.register('mj-eclogite-buoyancy', {
       ctx.fillText('ρ = (1 − f)·' + state.rc.toFixed(2) + ' + f·' + RHO_ECL.toFixed(2)
         + ' = ' + ra.toFixed(3), b.x + 16, yb + bh + 90);
       var fc = fCrit();
-      ctx.fillText('부력이 0 이 되는 f = ' + (fc === null ? '없음' : fc.toFixed(2)), b.x + 16, yb + bh + 110);
+      ctx.fillText('부력이 0 이 되는 f = ' + (fc === null ? '없음' : fc.toFixed(3) + ' (약 ' + fc.toFixed(2) + ')'),
+        b.x + 16, yb + bh + 110);
     }
 
     function drawSection(T, b) {
@@ -168,7 +174,7 @@ Sims.register('mj-eclogite-buoyancy', {
       var ra = rhoAvg(), fc = fCrit();
       rAvg.set(ra.toFixed(3) + ' g/cm³');
       rState.set(ra > state.rm ? '아래로 (가라앉음)' : (Math.abs(ra - state.rm) < 5e-4 ? '0 (중립)' : '위로 (떠오름)'));
-      rFc.set(fc === null ? '없음' : fc.toFixed(2));
+      rFc.set(fc === null ? '없음' : fc.toFixed(3) + ' (약 ' + fc.toFixed(2) + ')');
       rV.set(Math.abs(speed()).toFixed(2) + ' cm/년');
       draw();
     }

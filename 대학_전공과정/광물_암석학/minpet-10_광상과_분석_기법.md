@@ -427,7 +427,7 @@ $$ C_\mathrm{sul} = C_0\,D\,\frac{R+1}{R+D} $$
 
 극한을 보면 뜻이 또렷해진다.
 
-$$ R \ll D: \quad C_\mathrm{sul} \to C_0 (R+1) \quad(\text{금속이 모자라 희석된다}) \qquad R \gg D: \quad C_\mathrm{sul} \to C_0 D \quad(\text{분배 계수가 정하는 천장}) $$
+$$ R \ll D: \quad C_\mathrm{sul} \to C_0 (R+1) \quad(\text{금속이 모자라 희석된다}) \\ R \gg D: \quad C_\mathrm{sul} \to C_0 D \quad(\text{분배 계수가 정하는 천장}) $$
 
 곧 **$R$ 이 $D$ 에 견줄 만큼 커야 광상급 품위가 나온다.** 백금족은 $D$ 가 $10^4$ 대라서 $R$ 도 $10^4$ 대여야 한다 — 황화물 1 kg 이 규산염 마그마 10 t 을 겪어야 한다는 뜻이다. 그런 일은 **방울이 흐르는 마그마 통로에 오래 머물 때**만 일어난다. 그래서 니켈–구리–백금족 황화물 광상은 암체의 바닥, 통로의 좁아지는 목, 암맥의 아래쪽처럼 **마그마가 많이 지나간 자리**에 붙는다.
 
@@ -439,7 +439,7 @@ $$ R \ll D: \quad C_\mathrm{sul} \to C_0 (R+1) \quad(\text{금속이 모자라 �
 
 (1) $C_\mathrm{sul} = C_0 D (R+1)/(R+D)$ 에 대입한다.
 
-$$ R = 100:\quad 200\times500\times\frac{101}{600} = 1.68\times10^4\ \mathrm{ppm} = 1.68\ \% \qquad R = 1000:\quad 200\times500\times\frac{1001}{1500} = 6.67\times10^4\ \mathrm{ppm} = 6.67\ \% $$
+$$ R = 100:\quad 200\times500\times\frac{101}{600} = 1.68\times10^4\ \mathrm{ppm} = 1.68\ \% \\ R = 1000:\quad 200\times500\times\frac{1001}{1500} = 6.67\times10^4\ \mathrm{ppm} = 6.67\ \% $$
 
 (2) $$R = 100:\quad 10\times2\times10^4\times\frac{101}{20\,100} = 1.0\times10^3\ \mathrm{ppb} = 1.0\ \mathrm{ppm}$$
 

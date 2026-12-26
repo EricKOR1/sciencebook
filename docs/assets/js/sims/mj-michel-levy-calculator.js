@@ -102,6 +102,7 @@ Sims.register('mj-michel-levy-calculator', {
     });
 
     function orderOf(delta) {
+      if (delta < 20) return '리타데이션이 거의 0';
       if (delta < 550) return '1차';
       if (delta < 1100) return '2차';
       if (delta < 1650) return '3차';
@@ -116,7 +117,7 @@ Sims.register('mj-michel-levy-calculator', {
       ctx.textBaseline = 'middle';
 
       var narrow = W < 560;
-      var chH = Math.round(H * (narrow ? 0.60 : 0.74));
+      var chH = Math.round(H * (narrow ? 0.58 : 0.62));
       var ml = 46, mr = 14, mt = 18, mb = 34;
       var x0 = ml, x1 = W - mr, y1 = chH - mb, y0 = mt;
       var DM = 2200, TM = 60;
@@ -178,16 +179,17 @@ Sims.register('mj-michel-levy-calculator', {
       var inten = Math.pow(Math.sin(2 * st.th * Math.PI / 180), 2);
       var P = PLATES[st.p];
       var d2 = P.sign === 0 ? delta : Math.abs(delta + P.sign * P.d);
-      var by = chH + (H - chH) / 2, R = Math.min((H - chH) / 2 - 16, 54);
+      var by = chH + (H - chH) / 2 - 6, R = Math.min((H - chH) / 2 - 38, 50);
       var cxs = narrow ? [W * 0.27, W * 0.73] : [W * 0.30, W * 0.70];
-      var labs = ['보조판 없이 보이는 색', P.sign === 0 ? '보조판 없음' : P.name];
+      var short = { none: '보조판 없음', par: '나란히 — 더하기', per: '수직 — 빼기' };
+      var labs = ['보조판 없이', short[P.key]];
       [delta, d2].forEach(function (dd, k) {
         ctx.fillStyle = col(dd, inten);
         ctx.beginPath(); ctx.arc(cxs[k], by, R, 0, Math.PI * 2); ctx.fill();
         ctx.strokeStyle = T.figInk || '#222'; ctx.lineWidth = 1.4; ctx.stroke();
         ctx.fillStyle = T.figMuted || '#667'; ctx.textAlign = 'center';
-        ctx.fillText(labs[k], cxs[k], by + R + 14);
-        ctx.fillText('δ = ' + fmt(k === 0 ? delta : dd) + ' nm', cxs[k], by + R + 29);
+        ctx.fillText(labs[k], cxs[k], by + R + 15);
+        ctx.fillText('δ = ' + fmt(k === 0 ? delta : dd) + ' nm', cxs[k], by + R + 31);
       });
 
       rDelta.set(fmt(delta) + ' nm');
