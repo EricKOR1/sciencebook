@@ -20,7 +20,7 @@ Sims.register('mj-ipd-tournament', {
     var st = { T: 5, P: 1, w: 0.90, e: 0.00, pre: 0, t: 0, run: false, x: PRESETS[0].x.slice() };
     var hist = [], TMAX = 120;
     var cv = api.canvas({
-      aspect: function (w) { return w < 560 ? 1.92 : 0.64; },
+      aspect: function (w) { return w < 560 ? 2.14 : 0.64; },
       label: '왼쪽 위: 여섯 전략의 맞대결 평균 보수 행렬. 왼쪽 아래: 연속 확률과 팃포탯 안정 문턱의 비교 막대. 오른쪽 위: 전략 빈도의 세대별 기록. 오른쪽 아래: 지금의 조성 막대'
     });
     var ctx = cv.ctx;
@@ -171,7 +171,7 @@ Sims.register('mj-ipd-tournament', {
 
       /* ── 빈도 기록 ── */
       var rx0 = narrow ? 50 : lw + 48, rx1 = W - 14;
-      var ry1 = narrow ? H * 0.52 : 44, ry0 = narrow ? H * 0.74 : H * 0.56;
+      var ry1 = narrow ? H * 0.56 : 44, ry0 = narrow ? H * 0.745 : H * 0.56;
       function X(v) { return rx0 + v / TMAX * (rx1 - rx0); }
       function Y(v) { return ry0 + v * (ry1 - ry0); }
       ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.1;

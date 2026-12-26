@@ -105,7 +105,7 @@ Sims.register('mj-birth-death-diversification', {
     function readouts() {
       var r = st.p - st.q;
       rTrue.set(st.p.toFixed(2) + ' · ' + st.q.toFixed(2) + ' · ' + (r >= 0 ? '+' : '') + r.toFixed(2) + ' Myr⁻¹');
-      rDet.set(st.n0 + ' × e^(' + r.toFixed(2) + '×100) = ' + fmt(st.n0 * Math.exp(r * T_END)) + '개');
+      rDet.set(st.n0 + ' × exp(' + r.toFixed(2) + ' × 100) = ' + fmt(st.n0 * Math.exp(r * T_END)) + '개');
       if (!st.runs.length) { rEst.set('— (아직 돌리지 않음)'); rN.set('—'); return; }
       var ph = 0, qh = 0, cp = 0, cq = 0, ns = [];
       st.runs.forEach(function (R) {

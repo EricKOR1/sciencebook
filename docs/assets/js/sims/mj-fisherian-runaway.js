@@ -11,7 +11,7 @@ Sims.register('mj-fisherian-runaway', {
     var GZZ = 1.0, GPP = 1.0, PMAX = 6, ZMAX = 12, TMAX = 80;
     var traj = [], ser = [];
     var cv = api.canvas({
-      aspect: function (w) { return w < 560 ? 1.56 : 0.58; },
+      aspect: function (w) { return w < 560 ? 1.62 : 0.58; },
       label: '왼쪽: 암컷 선호 평균과 수컷 형질 평균의 상태 평면, 평형선과 궤적. 오른쪽 위: 두 평균의 세대별 변화. 오른쪽 아래: 유전 공분산과 폭주 문턱의 비교 막대'
     });
     var ctx = cv.ctx;
@@ -135,7 +135,7 @@ Sims.register('mj-fisherian-runaway', {
 
       /* ── 시계열 ── */
       var rx0 = narrow ? 56 : lw + 52, rx1 = W - 16;
-      var ry0 = narrow ? H * 0.80 : H * 0.49, ry1 = narrow ? H * 0.56 : 34;
+      var ry0 = narrow ? H * 0.755 : H * 0.49, ry1 = narrow ? H * 0.515 : 34;
       var p2 = proj(rx0, ry0, rx1, ry1, 0, TMAX, 0, ZMAX);
       frame(T, p2, 0, TMAX, 0, ZMAX, [0, 20, 40, 60, 80], [0, 4, 8, 12], '세대', '두 평균');
       if (ser.length < 2) {
@@ -157,7 +157,7 @@ Sims.register('mj-fisherian-runaway', {
 
       /* ── 문턱 막대 ── */
       var bx0 = rx0, bx1 = rx1;
-      var by = narrow ? H - 30 : H - 54;
+      var by = narrow ? H - 36 : H - 54;
       ctx.fillStyle = T.figInk; ctx.font = 'bold 12px ' + T.fontBody; ctx.textAlign = 'left';
       ctx.fillText('유전 공분산과 문턱', bx0 - 2, by - 40);
       var tmax = 1.2;
