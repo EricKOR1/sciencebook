@@ -39,6 +39,8 @@ Sims.register('mj-fisherian-runaway', {
     function eqSlope() { return st.a * st.w2; }
     function thresh() { return GZZ / (st.a * st.w2); }
     function mult() { return 1 + st.a * st.Gzp - GZZ / st.w2; }
+    /* 비용이 있으면 평형은 원점뿐이고, 그 원점이 불안정할 때만 달아난다 */
+    function away() { return st.c > 0 ? (mult() - 1 >= GPP * st.c) : (mult() > 1); }
     function beta(p, z) { return st.a * p - z / st.w2; }
 
     function step(n) {
@@ -121,7 +123,7 @@ Sims.register('mj-fisherian-runaway', {
         ctx.fillText('「재생」을 누르면 궤적이 그려진다', (p1.X(0) + p1.X(PMAX)) / 2, p1.Y(ZMAX * 0.55));
       } else {
         ctx.save();
-        ctx.strokeStyle = mult() > 1 ? T.figRed : T.figGreen; ctx.lineWidth = 2.4;
+        ctx.strokeStyle = away() ? T.figRed : T.figGreen; ctx.lineWidth = 2.4;
         ctx.beginPath(); ctx.moveTo(p1.X(1.2), p1.Y(1.2));
         traj.forEach(function (q) { ctx.lineTo(p1.X(q[0]), p1.Y(q[1])); });
         ctx.stroke(); ctx.restore();
@@ -176,7 +178,9 @@ Sims.register('mj-fisherian-runaway', {
 
       rTh.set(thresh().toFixed(3) + '  (= Gzz / (a ω²))');
       rMu.set(mult().toFixed(3) + (st.c > 0 ? '  (비용이 없을 때의 값)' : ''));
-      rJu.set(mult() > 1 ? '폭주 — 궤적이 평형선보다 완만하다' : (mult() < 1 ? '수렴 — 궤적이 평형선보다 가파르다' : '문턱 위 — 멈춘다'));
+      rJu.set(st.c > 0
+        ? (away() ? '폭주 — 비용을 이기고 달아난다' : '수렴 — 비용이 이겨 원점 한 점으로 간다')
+        : (mult() > 1 ? '폭주 — 궤적이 평형선보다 완만하다' : (mult() < 1 ? '수렴 — 궤적이 평형선보다 가파르다' : '문턱 위 — 멈춘다')));
       rNow.set('(' + st.p.toFixed(2) + ', ' + st.z.toFixed(2) + ')  ' + st.t + '세대'
                + (st.off ? ' — 틀 밖으로 나감' : ''));
     }

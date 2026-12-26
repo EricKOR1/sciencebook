@@ -119,7 +119,8 @@ Sims.register('mj-dnds-sitewise-bench', {
       if (w < 560) {
         var ph = h / 3;
         return [0, 1, 2].map(function (i) {
-          return { x: 54, y: i * ph + 28, w: w - 72, h: ph - 78 };
+          // ③ 은 세로 눈금이 '100%' 까지라 왼쪽을 더 비워 둔다
+          return { x: i === 2 ? 72 : 54, y: i * ph + 28, w: w - (i === 2 ? 90 : 72), h: ph - 78 };
         });
       }
       var cw = w / 3;
@@ -127,14 +128,14 @@ Sims.register('mj-dnds-sitewise-bench', {
         return { x: i * cw + 58, y: 32, w: cw - 84, h: h - 96 };
       });
     }
-    function frame(R, T, title, xl, yl) {
+    function frame(R, T, title, xl, yl, ydx) {
       ctx.strokeStyle = T.figInk; ctx.lineWidth = 1; ctx.strokeRect(R.x, R.y, R.w, R.h);
       ctx.fillStyle = T.figInk; ctx.font = 'bold 12px ' + T.fontBody;
       ctx.textAlign = 'left'; ctx.textBaseline = 'bottom';
       ctx.fillText(title, R.x - 32, R.y - 8);
       ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'center'; ctx.textBaseline = 'top';
       ctx.fillText(xl, R.x + R.w / 2, R.y + R.h + 19);
-      ctx.save(); ctx.translate(R.x - 40, R.y + R.h / 2); ctx.rotate(-Math.PI / 2);
+      ctx.save(); ctx.translate(R.x - (ydx || 40), R.y + R.h / 2); ctx.rotate(-Math.PI / 2);
       ctx.textBaseline = 'middle'; ctx.fillText(yl, 0, 0); ctx.restore();
     }
     function hist(R, T, vals, xmax, col, edge, marks, title, xl) {
@@ -213,7 +214,7 @@ Sims.register('mj-dnds-sitewise-bench', {
         ctx.fillStyle = T.figMuted;
         ctx.fillText(b[0], cx, R.y + R.h + 4);
       });
-      frame(R, T, '③ 판정 방식별 검출력', '판정 방식', '양성 선택을 찾아낸 비율');
+      frame(R, T, '③ 판정 방식별 검출력', '판정 방식', '양성 선택을 찾아낸 비율', 56);
       if (res.undefG + res.undefW > 0) {
         ctx.fillStyle = T.figAmber; ctx.font = '11px ' + T.fontBody;
         ctx.textAlign = 'right'; ctx.textBaseline = 'top';
