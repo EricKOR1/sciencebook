@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" role="img" aria-labelledby="t-ecol-4-two-resource-plane d-ecol-4-two-resource-plane">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 516" role="img" aria-labelledby="t-ecol-4-two-resource-plane d-ecol-4-two-resource-plane">
   <title id="t-ecol-4-two-resource-plane">그림 생태학 4-7 두 자원 경쟁 — 공급점이 두 소비 벡터의 쐐기 안에 있어야 공존한다</title>
   <desc id="d-ecol-4-two-resource-plane">두 자원의 농도를 축으로 삼은 평면이다. (가) 는 평면 전체, (나) 는 왼쪽 아래를 확대한 것이다. 실선은 종 A 의 영 증가선, 파선은 종 B 의 영 증가선이며 둘 다 필수 자원이라 직각 모양이다. 두 선이 만나는 자리가 두 종이 함께 있을 때의 자원 평형이고, 거기서 자원이 많아지는 쪽으로 두 소비 벡터 방향의 반직선을 그으면 쐐기가 열린다. 별표 세 개는 공급점이며, 쐐기 안의 공급점에서만 두 종의 밀도가 모두 양수가 된다. 가는 평행사변형은 쐐기 안 공급점에서 두 종의 소비로 자원이 평형까지 내려오는 분해를 보인 것이다.</desc>
   <style>.ecol-4-two-resource-plane-t{font-size:14px;fill:var(--fig-ink)} .ecol-4-two-resource-plane-b{font-size:14px;fill:var(--fig-ink);font-weight:600} .ecol-4-two-resource-plane-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .ecol-4-two-resource-plane-s{font-size:13px;fill:var(--fig-muted)} .ecol-4-two-resource-plane-k{font-size:11.5px;fill:var(--fig-muted)} .ecol-4-two-resource-plane-i{font-size:13px;fill:var(--fig-ink);font-style:italic} .ecol-4-two-resource-plane-ti{font-size:14px;fill:var(--fig-ink);font-weight:700}</style>
@@ -78,14 +78,14 @@
   <line x1="561.00" y1="270.50" x2="684.00" y2="270.50" style="fill:none;stroke:var(--fig-amber);stroke-width:2.4;stroke-dasharray:8 5"/>
   <circle cx="561.00" cy="168.00" r="5.6" style="fill:var(--fig-ink);stroke:var(--fig-paper);stroke-width:1.6"/>
   <text x="573.30" y="149.55" class="ecol-4-two-resource-plane-b">두 종 평형 (3.0, 4.0)</text>
-  <text x="448.25" y="114.70" class="ecol-4-two-resource-plane-k">A 는 여기서 자원 2 에</text>
-  <text x="448.25" y="129.05" class="ecol-4-two-resource-plane-k">제한된다</text>
-  <text x="571.25" y="288.95" class="ecol-4-two-resource-plane-k">B 는 자원 1 에 제한된다</text>
+  <text x="608.15" y="155.70" class="ecol-4-two-resource-plane-k">A: 자원 2 에 제한</text>
+  <text x="565.92" y="102.40" class="ecol-4-two-resource-plane-k">B: 자원 1 에 제한</text>
   <text x="499.50" y="241.80" text-anchor="middle" class="ecol-4-two-resource-plane-b">둘 다 유지 불가</text>
   <text x="442.92" y="309.45" class="ecol-4-two-resource-plane-k">A 의 모서리 (1.0, 4.0)</text>
   <text x="442.92" y="323.80" class="ecol-4-two-resource-plane-k">B 의 모서리 (3.0, 1.5)</text>
-  <text x="70.00" y="416.00" class="ecol-4-two-resource-plane-t">조건 ① 두 종이 서로 다른 자원에 제한될 것(두 영 증가선이 교차) ② 각 종이 자기를 더 제한하는 자원을 상대적으로 더 많이 소비할 것.</text>
-  <text x="70.00" y="440.00" class="ecol-4-two-resource-plane-t">A 는 자원 2 에 제한되는데 그 자원을 세 배 더 쓰고, B 는 자원 1 에 제한되는데 그 자원을 세 배 더 쓴다 — 쐐기가 올바로 열린다.</text>
-  <text x="70.00" y="464.00" class="ecol-4-two-resource-plane-s">공급 총량이 아니라 두 자원의 비가 결말을 정한다. 쐐기 밖의 공급점에서는 한 종의 밀도가 음수가 되어야 하므로 그 종이 유지되지 못한다.</text>
-  <text x="70.00" y="486.00" class="ecol-4-two-resource-plane-s">실선 = 종 A, 파선 = 종 B, 별표 = 공급점, 옅게 칠한 쐐기 = 공존 영역.</text>
+  <text x="70.00" y="410.00" class="ecol-4-two-resource-plane-t">① 두 종이 서로 다른 자원에 제한되어야 하고(두 영 증가선이 교차),</text>
+  <text x="70.00" y="432.00" class="ecol-4-two-resource-plane-t">② 각 종이 자기를 더 제한하는 자원을 상대적으로 더 많이 소비해야 한다.</text>
+  <text x="70.00" y="456.00" class="ecol-4-two-resource-plane-s">A 는 자원 2 에 제한되는데 그 자원을 세 배 더 쓰고 B 는 그 반대다 — 쐐기가 올바로 열린다.</text>
+  <text x="70.00" y="478.00" class="ecol-4-two-resource-plane-s">공급 총량이 아니라 두 자원의 비가 결말을 정한다. 쐐기 밖에서는 한 종의 밀도가 음수가 된다.</text>
+  <text x="70.00" y="500.00" class="ecol-4-two-resource-plane-s">실선 = 종 A, 파선 = 종 B, 별표 = 공급점, 옅게 칠한 쐐기 = 공존 영역.</text>
 </svg>

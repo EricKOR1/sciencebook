@@ -46,12 +46,12 @@
   <text x="634.00" y="79.40" text-anchor="end" class="ecol-8-surplus-production-hv">h = 9×10⁴ t/yr — 곡선 위를 지나 교점이 없다</text>
   <line x1="372.00" y1="116.80" x2="372.00" y2="352.00" style="fill:none;stroke:var(--fig-line);stroke-width:1.2;stroke-dasharray:4 4"/>
   <circle cx="372.00" cy="116.80" r="5.50" style="fill:var(--fig-green);stroke:none"/>
-  <text x="386.00" y="112.80" class="ecol-8-surplus-production-pk">MSY = rK/4 = 8×10⁴ t/yr</text>
-  <text x="386.00" y="130.80" class="ecol-8-surplus-production-v">N<tspan style="baseline-shift:sub;font-size:72%">MSY</tspan> = K/2 = 4×10⁵ t</text>
+  <text x="372.00" y="106.80" text-anchor="middle" class="ecol-8-surplus-production-pk">MSY = rK/4 = 8×10⁴ t/yr</text>
+  <text x="380.00" y="210.88" class="ecol-8-surplus-production-v">N<tspan style="baseline-shift:sub;font-size:72%">MSY</tspan> = K/2 = 4×10⁵ t</text>
   <circle cx="504.00" cy="175.60" r="6.00" style="fill:var(--fig-red);stroke:none"/>
-  <text x="514.00" y="197.60" class="ecol-8-surplus-production-hv">6×10⁵ t (채운 원 = 안정)</text>
+  <text x="504.00" y="201.60" text-anchor="middle" class="ecol-8-surplus-production-hv">6×10⁵ t</text>
   <circle cx="240.00" cy="175.60" r="6.00" style="fill:var(--fig-paper);stroke:var(--fig-red);stroke-width:2.2"/>
-  <text x="230.00" y="197.60" text-anchor="end" class="ecol-8-surplus-production-hv">2×10⁵ t (속 빈 원 = 불안정)</text>
+  <text x="240.00" y="201.60" text-anchor="middle" class="ecol-8-surplus-production-hv">2×10⁵ t</text>
   <text x="99.00" y="408.00" text-anchor="end" class="ecol-8-surplus-production-k">N 의 움직임</text>
   <line x1="240.00" y1="404.00" x2="127.80" y2="404.00" style="fill:none;stroke:var(--fig-ink);stroke-width:1.8" marker-end="url(#ecol-8-surplus-production-al)"/>
   <line x1="253.20" y1="404.00" x2="490.80" y2="404.00" style="fill:none;stroke:var(--fig-ink);stroke-width:1.8" marker-end="url(#ecol-8-surplus-production-al)"/>
@@ -61,5 +61,5 @@
   <text x="174.00" y="426.00" text-anchor="middle" class="ecol-8-surplus-production-k">줄어듦</text>
   <text x="372.00" y="426.00" text-anchor="middle" class="ecol-8-surplus-production-k">늘어남</text>
   <text x="576.60" y="426.00" text-anchor="middle" class="ecol-8-surplus-production-k">줄어듦</text>
-  <text x="360.00" y="442.00" text-anchor="middle" class="ecol-8-surplus-production-lb">h = 6×10⁴ 에서 아래 교점을 지나 떨어지면 수확을 줄이지 않는 한 스스로 돌아오지 못한다</text>
+  <text x="360.00" y="442.00" text-anchor="middle" class="ecol-8-surplus-production-lb">속 빈 원 = 불안정 평형, 채운 원 = 안정 평형 — 아래 교점을 지나 떨어지면 수확을 줄이지 않는 한 스스로 돌아오지 못한다</text>
 </svg>

@@ -110,7 +110,7 @@ Sims.register('mj-climate-biome-bench', {
 
     /* ── 발터식 기후 도표 ── */
     function walter(T, b, a) {
-      var L = b.x + 34, R = b.x + b.w - 34, B = b.y + b.h - 40, TP = b.y + 34;
+      var L = b.x + 34, R = b.x + b.w - 34, B = b.y + b.h - 58, TP = b.y + 34;
       var umax = 50, i;
       var p2u = function (p) { return p <= 100 ? p / 2 : 50 + (p - 100) / 20; };
       for (i = 0; i < 12; i++) umax = Math.max(umax, p2u(a.mm.P[i]) + 3, a.mm.T[i] + 3);
@@ -129,7 +129,7 @@ Sims.register('mj-climate-biome-bench', {
         ctx.textAlign = 'left'; ctx.fillText(String(u <= 50 ? u * 2 : 100 + (u - 50) * 20), R + 5, Y(u) + 4);
       }
       ctx.textAlign = 'center';
-      for (i = 0; i < 12; i += (b.w < 280 ? 2 : 1)) ctx.fillText(MON[i], X(i + 1), B + 16);
+      for (i = 0; i < 12; i += (b.w < 280 ? 2 : 1)) ctx.fillText(MON[i], X(i + 1), B + 15);
       ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.2;
       ctx.beginPath(); ctx.moveTo(L, Y(umin)); ctx.lineTo(R, Y(umin)); ctx.stroke();
       /* 건기·습윤기 채우기 */
@@ -161,10 +161,10 @@ Sims.register('mj-climate-biome-bench', {
         ctx.beginPath(); ctx.moveTo(L, Y(50)); ctx.lineTo(R, Y(50)); ctx.stroke(); ctx.setLineDash([]);
       }
       ctx.font = '11px ' + T.fontBody; ctx.fillStyle = T.figMuted; ctx.textAlign = 'left';
-      ctx.fillText('왼쪽 눈금 기온 °C · 오른쪽 눈금 강수 mm', b.x + 10, b.y + b.h - 10);
-      ctx.fillStyle = T.figRed; ctx.fillText('기온', L, b.y + b.h - 24);
-      ctx.fillStyle = T.figBlue; ctx.fillText('강수', L + 34, b.y + b.h - 24);
-      ctx.fillStyle = T.figInk; ctx.fillText('빗금 없는 칸이 습윤기', L + 74, b.y + b.h - 24);
+      ctx.fillText('왼쪽 눈금 기온 °C · 오른쪽 눈금 강수 mm', b.x + 10, b.y + b.h - 9);
+      ctx.fillStyle = T.figRed; ctx.fillText('기온', L, b.y + b.h - 26);
+      ctx.fillStyle = T.figBlue; ctx.fillText('강수', L + 34, b.y + b.h - 26);
+      ctx.fillStyle = T.figInk; ctx.fillText('파랑 칸이 습윤기 · 주황 칸이 건기', L + 74, b.y + b.h - 26);
     }
 
     function interp(arr, q) {
@@ -175,7 +175,7 @@ Sims.register('mj-climate-biome-bench', {
 
     /* ── 휘태커 도표 ── */
     function whit(T, b, a) {
-      var L = b.x + 42, R = b.x + b.w - 14, B = b.y + b.h - 34, TP = b.y + 34;
+      var L = b.x + 48, R = b.x + b.w - 14, B = b.y + b.h - 34, TP = b.y + 34;
       var X = function (t) { return L + (R - L) * (t + 15) / 45; };
       var Y = function (p) { return B - (B - TP) * p / 4500; };
       ctx.fillStyle = T.figPanel; ctx.globalAlpha = 0.4; ctx.fillRect(b.x, b.y, b.w, b.h); ctx.globalAlpha = 1;
@@ -196,6 +196,19 @@ Sims.register('mj-climate-biome-bench', {
       ctx.stroke(); ctx.setLineDash([]);
       ctx.font = '11px ' + T.fontBody; ctx.fillStyle = T.figMuted; ctx.textAlign = 'left';
       ctx.fillText('기후상 거의 없는 조합', X(-14), Y(3600));
+      /* 지금 고른 칸의 이름만 적는다 */
+      REG.forEach(function (rg) {
+        if (!(rg.nm === a.biome || (a.biome === '툰드라·한랭 사막' && rg.nm === '툰드라'))) return;
+        var sx = 0, sy = 0;
+        rg.pts.forEach(function (p) { sx += X(p[0]); sy += Y(p[1]); });
+        sx /= rg.pts.length; sy /= rg.pts.length;
+        var qx = X(Math.max(-15, Math.min(30, st.T))), qy = Y(Math.max(0, Math.min(4500, st.P)));
+        if (Math.abs(sx - qx) < 42 && Math.abs(sy - qy) < 14) sy = qy + (qy < (TP + B) / 2 ? 24 : -18);
+        ctx.font = '600 11px ' + T.fontBody; ctx.textAlign = 'center';
+        ctx.lineWidth = 3; ctx.strokeStyle = T.figPaper; ctx.strokeText(rg.nm, sx, sy);
+        ctx.fillStyle = T.figInk; ctx.fillText(rg.nm, sx, sy);
+        ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left'; ctx.fillStyle = T.figMuted;
+      });
       /* 눈금 */
       ctx.textAlign = 'center'; ctx.fillStyle = T.figMuted;
       [-15, -5, 5, 15, 25].forEach(function (t) { ctx.fillText(String(t), X(t), B + 16); });
@@ -205,7 +218,7 @@ Sims.register('mj-climate-biome-bench', {
       ctx.beginPath(); ctx.moveTo(L, B); ctx.lineTo(R, B); ctx.moveTo(L, B); ctx.lineTo(L, TP); ctx.stroke();
       ctx.textAlign = 'center'; ctx.fillStyle = T.figMuted;
       ctx.fillText('연평균 기온 (°C)', (L + R) / 2, b.y + b.h - 6);
-      ctx.save(); ctx.translate(b.x + 12, (TP + B) / 2); ctx.rotate(-Math.PI / 2);
+      ctx.save(); ctx.translate(b.x + 11, (TP + B) / 2); ctx.rotate(-Math.PI / 2);
       ctx.fillText('연 강수량 (mm)', 0, 0); ctx.restore();
       /* 현재 좌표 */
       var px = X(Math.max(-15, Math.min(30, st.T))), py = Y(Math.max(0, Math.min(4500, st.P)));
