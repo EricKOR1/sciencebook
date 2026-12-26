@@ -42,9 +42,12 @@
   <text x="330" y="126.4" text-anchor="end" class="evol-8-logit-trajectory-xs">p = 0.70</text>
   <line x1="133.473" y1="133.4" x2="133.473" y2="300" style="stroke:var(--fig-ink);stroke-width:1.2;stroke-dasharray:4 5"/>
   <text x="138.473" y="76" text-anchor="start" class="evol-8-logit-trajectory-xs">109 세대</text>
-  <text x="282.75" y="176.103" text-anchor="middle" class="evol-8-logit-trajectory-xs" style="fill:var(--fig-teal)">s = 0.015</text>
-  <text x="228.75" y="65.3553" text-anchor="middle" class="evol-8-logit-trajectory-xs" style="fill:var(--fig-violet)">s = 0.03</text>
-  <text x="161.25" y="65.3553" text-anchor="middle" class="evol-8-logit-trajectory-xs" style="fill:var(--fig-blue)">s = 0.05</text>
+  <line x1="234" y1="242" x2="258" y2="242" style="stroke:var(--fig-blue);stroke-width:2.4"/>
+  <text x="263" y="246" text-anchor="start" class="evol-8-logit-trajectory-xs" style="fill:var(--fig-blue)">s = 0.05</text>
+  <line x1="234" y1="260" x2="258" y2="260" style="stroke:var(--fig-violet);stroke-width:2.4"/>
+  <text x="263" y="264" text-anchor="start" class="evol-8-logit-trajectory-xs" style="fill:var(--fig-violet)">s = 0.03</text>
+  <line x1="234" y1="278" x2="258" y2="278" style="stroke:var(--fig-teal);stroke-width:2.4"/>
+  <text x="263" y="282" text-anchor="start" class="evol-8-logit-trajectory-xs" style="fill:var(--fig-teal)">s = 0.015</text>
   <line x1="412" y1="300" x2="690" y2="300" style="stroke:var(--fig-line);stroke-width:1.8"/>
   <line x1="412" y1="62" x2="412" y2="300" style="stroke:var(--fig-line);stroke-width:1.8"/>
   <line x1="412" y1="300" x2="412" y2="305" style="stroke:var(--fig-line);stroke-width:1.4"/>
@@ -76,7 +79,7 @@
   <text x="378" y="28" text-anchor="start" class="evol-8-logit-trajectory-hd">로짓 — 기울기가 곧 선택 계수</text>
   <line x1="412" y1="284.458" x2="690" y2="284.458" style="stroke:var(--fig-muted);stroke-width:1.2;stroke-dasharray:4 5"/>
   <line x1="412" y1="75.5392" x2="690" y2="75.5392" style="stroke:var(--fig-muted);stroke-width:1.2;stroke-dasharray:4 5"/>
-  <text x="688" y="299.458" text-anchor="end" class="evol-8-logit-trajectory-xs">p = 0.01 (로짓 -4.595)</text>
+  <text x="688" y="300.458" text-anchor="end" class="evol-8-logit-trajectory-xs">p = 0.01 (로짓 -4.595)</text>
   <text x="688" y="68.5392" text-anchor="end" class="evol-8-logit-trajectory-xs">p = 0.70 (로짓 +0.847)</text>
   <line x1="436" y1="284.458" x2="436" y2="81.5392" style="stroke:var(--fig-ink);stroke-width:1.4"/>
   <polygon points="436,75.5392 438.447,81.0177 433.553,81.0177" style="fill:var(--fig-ink)"/>
@@ -84,13 +87,16 @@
   <polygon points="436,284.458 433.553,278.979 438.447,278.979" style="fill:var(--fig-ink)"/>
   <text x="442" y="183.999" text-anchor="start" class="evol-8-logit-trajectory-xs" style="fill:var(--fig-ink)">로짓 변화 5.44</text>
   <polyline points="412,284.458 492.552,62" style="fill:none;stroke:var(--fig-blue);stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round"/>
-  <text x="486.552" y="54" text-anchor="end" class="evol-8-logit-trajectory-xs" style="fill:var(--fig-blue)">기울기 0.05</text>
   <polyline points="412,284.458 546.254,62" style="fill:none;stroke:var(--fig-violet);stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round"/>
-  <text x="540.254" y="54" text-anchor="end" class="evol-8-logit-trajectory-xs" style="fill:var(--fig-violet)">기울기 0.03</text>
   <polyline points="412,284.458 680.507,62" style="fill:none;stroke:var(--fig-teal);stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round"/>
-  <text x="674.507" y="54" text-anchor="end" class="evol-8-logit-trajectory-xs" style="fill:var(--fig-teal)">기울기 0.015</text>
+  <line x1="562" y1="228" x2="586" y2="228" style="stroke:var(--fig-blue);stroke-width:2.4"/>
+  <text x="591" y="232" text-anchor="start" class="evol-8-logit-trajectory-xs" style="fill:var(--fig-blue)">기울기 0.05</text>
+  <line x1="562" y1="246" x2="586" y2="246" style="stroke:var(--fig-violet);stroke-width:2.4"/>
+  <text x="591" y="250" text-anchor="start" class="evol-8-logit-trajectory-xs" style="fill:var(--fig-violet)">기울기 0.03</text>
+  <line x1="562" y1="264" x2="586" y2="264" style="stroke:var(--fig-teal);stroke-width:2.4"/>
+  <text x="591" y="268" text-anchor="start" class="evol-8-logit-trajectory-xs" style="fill:var(--fig-teal)">기울기 0.015</text>
   <line x1="487.65" y1="75.5392" x2="487.65" y2="300" style="stroke:var(--fig-ink);stroke-width:1.2;stroke-dasharray:4 5"/>
-  <text x="492.65" y="294" text-anchor="start" class="evol-8-logit-trajectory-xs">109 세대</text>
+  <text x="492.65" y="257.774" text-anchor="start" class="evol-8-logit-trajectory-xs">109 세대</text>
   <text x="16" y="352" text-anchor="start" class="evol-8-logit-trajectory-sm">초기 빈도 0.01, 상가적(곱셈적) 적응도, 무한 집단을 가정한 계산 곡선이다.</text>
   <text x="16" y="374" text-anchor="start" class="evol-8-logit-trajectory-sm">선택 계수가 0.05 로 강해도 빈도 0.70 에 닿는 데 109 세대가 걸린다.</text>
 </svg>

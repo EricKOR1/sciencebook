@@ -224,9 +224,9 @@ Sims.register('mj-ltee-parallel-contingency', {
     function panels() {
       var w = cv.w, h = cv.h;
       if (w < 560) {
-        return { top: { x: 48, y: 22, w: w - 62, h: h * 0.33 },
-          grid: { x: 48, y: h * 0.45, w: w - 70, h: h * 0.24 },
-          rep: { x: 48, y: h * 0.78, w: w - 70, h: h * 0.17 } };
+        return { top: { x: 48, y: 24, w: w - 62, h: h * 0.30 },
+          grid: { x: 48, y: h * 0.46, w: w - 70, h: h * 0.21 },
+          rep: { x: 48, y: h * 0.745, w: w - 70, h: h * 0.155 } };
       }
       return { top: { x: 54, y: 22, w: w - 72, h: h * 0.42 },
         grid: { x: 54, y: h * 0.62, w: (w - 110) * 0.56, h: h * 0.26 },
