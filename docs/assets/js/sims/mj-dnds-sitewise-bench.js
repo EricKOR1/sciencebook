@@ -3,7 +3,7 @@
    동의 자리 0.75개·비동의 자리 2.25개/코돈, 차이는 각 자리에서 독립으로 뽑고 주크스–캔터로 보정한다. */
 Sims.register('mj-dnds-sitewise-bench', {
   title: 'dN/dS 실험대 — 평균의 희석과 구간별 판정',
-  caption: '코돈마다 동의 자리 0.75개·비동의 자리 2.25개로 두고, 참 ω 와 분기 거리 dS 로 자리마다 차이가 생길 확률을 주크스–캔터 식으로 계산해 서열 쌍을 200번 만든다. 양성 선택을 받는 자리는 항원 결합 영역처럼 유전자 가운데 한 구간에 모여 있다고 둔다. ①은 유전자 전체로 평균한 ω 의 분포(붉은 점선이 1, 파란 선이 참 평균), ②는 같은 자료를 열 구간으로 나누어 구간마다 따로 추정한 ω 의 분포, ③은 「전체 평균이 1을 넘으면 양성 선택」과 「어느 구간의 ω 가 임계값을 넘으면 양성 선택」의 검출력이다. 임계값은 양성 자리 비율을 0으로 둔 같은 조건에서 구간 최대 ω 의 95 번째 백분위수다. 양성 자리 비율을 올려도 전체 평균은 1을 좀처럼 넘지 못하고, 구간별 판정은 훨씬 먼저 반응한다. dS 를 키우면 동의 자리가 포화해 추정 ω 가 1 쪽으로 끌려가고 「추정 불가」가 는다. 유전자를 짧게 하면 두 분포가 모두 크게 흔들린다. 단순화: 자리는 서로 독립이고 자리마다 속도가 같으며, 다형은 섞이지 않았다고 본다. 난수는 씨앗을 고정해 「다시 뽑기」를 눌러야 바뀐다.',
+  caption: '코돈마다 동의 자리 0.75개·비동의 자리 2.25개로 두고, 참 ω 와 분기 거리 dS 로 자리마다 차이가 생길 확률을 주크스–캔터 식으로 계산해 서열 쌍을 200번 만든다. 양성 선택을 받는 자리는 항원 결합 영역처럼 유전자 가운데 한 구간에 모여 있다고 둔다. ①은 유전자 전체로 평균한 ω 의 분포(붉은 점선이 1, 파란 선이 참 평균), ②는 같은 자료를 열 구간으로 나누어 구간마다 따로 추정한 ω 의 분포, ③은 「전체 평균이 1을 넘으면 양성 선택」과 「어느 구간의 ω 가 임계값을 넘으면 양성 선택」의 검출력이다. 임계값은 양성 자리 비율을 0으로 둔 같은 조건에서 구간 최대 ω 의 95 번째 백분위수다. 양성 자리 비율을 올려도 전체 평균은 1을 좀처럼 넘지 못하고, 구간별 판정은 훨씬 먼저 반응한다. dS 를 키우면 동의 자리가 포화해 「추정 불가」가 늘고, 빠른 자리의 차이가 먼저 포화하는 탓에 전체 ω 가 참 평균보다 더 낮게 나온다. 유전자를 짧게 하면 두 분포가 모두 크게 흔들린다. 단순화: 자리는 서로 독립이고 자리마다 속도가 같으며, 다형은 섞이지 않았다고 본다. 난수는 씨앗을 고정해 「다시 뽑기」를 눌러야 바뀐다.',
   init: function (api) {
     var st = { Lc: 200, f: 0.05, wpos: 4, wbg: 0.12, ds: 0.4 };
     var REP = 200, NW = 10, SATP = 0.72;
@@ -137,7 +137,7 @@ Sims.register('mj-dnds-sitewise-bench', {
       ctx.save(); ctx.translate(R.x - 40, R.y + R.h / 2); ctx.rotate(-Math.PI / 2);
       ctx.textBaseline = 'middle'; ctx.fillText(yl, 0, 0); ctx.restore();
     }
-    function hist(R, T, vals, xmax, col, marks, title, xl) {
+    function hist(R, T, vals, xmax, col, edge, marks, title, xl) {
       var NB = 24, bins = new Array(NB).fill(0);
       vals.forEach(function (v) {
         var b = Math.floor(Math.min(v, xmax * 0.999) / xmax * NB);
@@ -151,6 +151,9 @@ Sims.register('mj-dnds-sitewise-bench', {
         if (!bins[b]) continue;
         ctx.fillStyle = col;
         ctx.fillRect(R.x + b * bw + 0.8, Y(bins[b]), bw - 1.6, R.y + R.h - Y(bins[b]));
+        // 연한 채움만으로는 어두운 화면에서 막대가 묻힌다 — 테두리를 둘러 둔다
+        ctx.strokeStyle = edge; ctx.lineWidth = 1;
+        ctx.strokeRect(R.x + b * bw + 0.8, Y(bins[b]), bw - 1.6, R.y + R.h - Y(bins[b]));
       }
       ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody;
       ctx.textAlign = 'center'; ctx.textBaseline = 'top';
@@ -178,11 +181,11 @@ Sims.register('mj-dnds-sitewise-bench', {
       var sw = res.wins.slice().sort(function (a, b) { return a - b; });
       var q = sw.length ? sw[Math.min(sw.length - 1, Math.floor(sw.length * 0.94))] : 1;
       var xmax = Math.max(1.35, Math.min(4, Math.max(q * 1.25, res.crit * 1.3)));
-      hist(L[0], T, res.genes, xmax, T.figSoftBlue,
+      hist(L[0], T, res.genes, xmax, T.figSoftBlue, T.figBlue,
         [{ v: 1, col: T.figRed, t: 'ω = 1', dash: true, dy: 4 },
          { v: res.trueAvg, col: T.figBlue, t: '참 평균', dash: false, dy: 22 }],
         '① 유전자 전체의 ω', '유전자 전체 ω');
-      hist(L[1], T, res.wins, xmax, T.figSoftViolet,
+      hist(L[1], T, res.wins, xmax, T.figSoftViolet, T.figViolet,
         [{ v: 1, col: T.figRed, t: 'ω = 1', dash: true, dy: 4 },
          { v: res.crit, col: T.figViolet, t: '임계값', dash: false, dy: 22 }],
         '② 열 구간으로 나누어 추정한 ω', '구간별 ω');
