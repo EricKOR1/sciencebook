@@ -72,6 +72,7 @@ Sims.register('mj-trophic-pyramid-bench', {
       return a === 0 ? '0' : v.toFixed(4);
     }
     function farea(v) {
+      if (v >= 1e12) return sci(v / 1e6) + ' km²';
       if (v >= 1e6) return (v / 1e6).toFixed(2) + ' km²';
       if (v >= 1e4) return (v / 1e4).toFixed(2) + ' ha';
       return v.toFixed(0) + ' m²';
@@ -85,7 +86,7 @@ Sims.register('mj-trophic-pyramid-bench', {
 
     function readouts() {
       var te = TE(), p = prods(), b = bios(), t = turns();
-      rTE.set((te * 100).toFixed(2) + ' % = ' + pc(P.ce) + ' × ' + pc(P.ae) + ' × ' + pc(P.pe)
+      rTE.set((te >= 1e-4 ? (te * 100).toFixed(2) : sci(te * 100)) + ' % = ' + pc(P.ce) + ' × ' + pc(P.ae) + ' × ' + pc(P.pe)
         + ' · 뒤집힘 문턱 회전 시간 비 ' + (1 / te).toFixed(1) + ' 배');
       rP.set(p.map(function (v) { return fsig(v); }).join(' → ') + ' g C/(m²·yr)');
       rB.set(b.map(function (v) { return fsig(v); }).join(' → ') + ' g C/m² (회전 시간 ' + t.map(function (v) { return (v * 365).toFixed(0); }).join('·') + '일)');

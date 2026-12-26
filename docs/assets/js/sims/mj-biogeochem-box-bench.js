@@ -112,6 +112,7 @@ Sims.register('mj-biogeochem-box-bench', {
     }
     function fnum(v) {
       var a = Math.abs(v);
+      if (a === 0) return '0';
       if (a >= 1000) return v.toFixed(0);
       if (a >= 100) return v.toFixed(0);
       if (a >= 10) return v.toFixed(1);
