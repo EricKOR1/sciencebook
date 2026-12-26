@@ -122,8 +122,9 @@ Sims.register('mj-hawk-dove-ess', {
       seg(EH, T.figRed, 2.2);
       seg(ED, T.figTeal, 2.2);
       dash(T, p1.X(0), p1.Y(ED(0)), p1.X(1), p1.Y(ED(0)));
-      ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'right';
-      ctx.fillText('모두 비둘기: ' + ED(0).toFixed(1), p1.X(1), p1.Y(ED(0)) - 6);
+      /* 좁은 화면에서는 오른쪽 끝에 두면 p* 이름표와 겹치므로 왼쪽에 붙인다 */
+      ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody; ctx.textAlign = narrow ? 'left' : 'right';
+      ctx.fillText('모두 비둘기: ' + ED(0).toFixed(1), narrow ? p1.X(0) + 4 : p1.X(1), p1.Y(ED(0)) - 6);
       ctx.textAlign = 'left'; ctx.font = 'bold 11px ' + T.fontBody;
       function tagbox(T2, x, y, lines, align) {
         var wmax = 0, i;
