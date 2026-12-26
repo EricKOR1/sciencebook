@@ -144,12 +144,15 @@ Sims.register('mj-two-resource-supply-bench', {
       if (d && crossing()) {
         var t1 = MAXR * 2, pA = [R[0] + d.cA[0] * t1, R[1] + d.cA[1] * t1];
         var pB = [R[0] + d.cB[0] * t1, R[1] + d.cB[1] * t1];
+        ctx.save();
+        ctx.beginPath(); ctx.rect(PA.L, PA.T, PA.R - PA.L, PA.B - PA.T); ctx.clip();
         ctx.beginPath();
         ctx.moveTo(ax(R[0]), ay(R[1]));
         ctx.lineTo(ax(pA[0]), ay(pA[1]));
         ctx.lineTo(ax(pB[0]), ay(pB[1]));
         ctx.closePath();
         ctx.fillStyle = T.figSoftGreen; ctx.globalAlpha = 0.55; ctx.fill(); ctx.globalAlpha = 1;
+        ctx.restore();
       }
       seg(PA.L, PA.B, PA.R, PA.B, T.figInk, 1.4); seg(PA.L, PA.B, PA.L, PA.T, T.figInk, 1.4);
       for (var v = 0; v <= MAXR; v += 4) {

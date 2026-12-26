@@ -164,7 +164,14 @@ Sims.register('mj-climate-biome-bench', {
       ctx.fillText('왼쪽 눈금 기온 °C · 오른쪽 눈금 강수 mm', b.x + 10, b.y + b.h - 9);
       ctx.fillStyle = T.figRed; ctx.fillText('기온', L, b.y + b.h - 26);
       ctx.fillStyle = T.figBlue; ctx.fillText('강수', L + 34, b.y + b.h - 26);
-      ctx.fillStyle = T.figInk; ctx.fillText('파랑 칸이 습윤기 · 주황 칸이 건기', L + 74, b.y + b.h - 26);
+      var ly = b.y + b.h - 26;
+      ctx.strokeStyle = T.figLine; ctx.lineWidth = 1;
+      ctx.fillStyle = T.figSoftBlue; ctx.globalAlpha = 0.85; ctx.fillRect(L + 74, ly - 9, 11, 9); ctx.globalAlpha = 1;
+      ctx.strokeRect(L + 74.5, ly - 8.5, 10, 8);
+      ctx.fillStyle = T.figInk; ctx.fillText('습윤기', L + 89, ly);
+      ctx.fillStyle = T.figSoftAmber; ctx.globalAlpha = 0.85; ctx.fillRect(L + 128, ly - 9, 11, 9); ctx.globalAlpha = 1;
+      ctx.strokeRect(L + 128.5, ly - 8.5, 10, 8);
+      ctx.fillStyle = T.figInk; ctx.fillText('건기', L + 143, ly);
     }
 
     function interp(arr, q) {

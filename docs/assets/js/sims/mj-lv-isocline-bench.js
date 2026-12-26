@@ -261,8 +261,8 @@ Sims.register('mj-lv-isocline-bench', {
         runs.forEach(function (r) {
           tm = Math.max(tm, r.tmax);
           r.ser.forEach(function (s) {
-            lim = Math.max(lim, Math.abs(s[1] > 0 ? f1(s[1], s[2]) / s[1] : 0),
-              Math.abs(s[2] > 0 ? f2(s[1], s[2]) / s[2] : 0));
+            lim = Math.max(lim, Math.abs(s[1] > 1e-6 ? f1(s[1], s[2]) / s[1] : 0),
+              Math.abs(s[2] > 1e-6 ? f2(s[1], s[2]) / s[2] : 0));
           });
         });
         lim = Math.max(lim, 0.01) * 1.15; tm = Math.max(tm, 1);
@@ -276,11 +276,12 @@ Sims.register('mj-lv-isocline-bench', {
           runs.forEach(function (r) {
             ctx.beginPath(); ctx.strokeStyle = which ? T.figAmber : T.figBlue; ctx.lineWidth = 2;
             if (which) ctx.setLineDash([8, 5]);
-            r.ser.forEach(function (s, k) {
-              var g1 = s[1] > 1e-9 ? f1(s[1], s[2]) / s[1] : 0;
-              var g2 = s[2] > 1e-9 ? f2(s[1], s[2]) / s[2] : 0;
-              var X = bx(s[0]), Y = by(which ? g2 : g1);
-              if (k === 0) ctx.moveTo(X, Y); else ctx.lineTo(X, Y);
+            var pen = false;
+            r.ser.forEach(function (s) {
+              var n = which ? s[2] : s[1];
+              if (n <= 1e-6) { pen = false; return; }   /* 사라진 종은 1인당 값이 뜻을 잃는다 */
+              var X = bx(s[0]), Y = by((which ? f2(s[1], s[2]) : f1(s[1], s[2])) / n);
+              if (!pen) { ctx.moveTo(X, Y); pen = true; } else ctx.lineTo(X, Y);
             });
             ctx.stroke(); ctx.setLineDash([]);
           });
