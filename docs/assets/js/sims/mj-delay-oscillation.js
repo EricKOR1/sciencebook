@@ -194,8 +194,12 @@ Sims.register('mj-delay-oscillation', {
     function drawTS(T, X, Y, W, H) {
       panel(T, X, Y, W, H, '개체 수의 시간 변화  —  ' + MODELS[par.m]);
       var pl = X + 52, pr = X + W - 10, pt = Y + 24, pb = Y + H - 34;
-      function fmt(v, top) {
-        var u = top >= 1e6 ? 1e6 : top >= 1e4 ? 1e3 : 1, sfx = u === 1e6 ? 'M' : u === 1e3 ? 'k' : '';
+      function fmt(v, top, per) {
+        if (!isFinite(v)) return '—';
+        if (v === 0) return '0';
+        var ref = per ? v : top;                 /* 로그 눈금은 눈금마다 단위를 따로 고른다 */
+        if (ref >= 1e9) return v.toExponential(1);
+        var u = ref >= 1e6 ? 1e6 : ref >= 1e4 ? 1e3 : 1, sfx = u === 1e6 ? 'M' : u === 1e3 ? 'k' : '';
         var q = v / u;
         return (u > 1 && q < 100 && q !== Math.round(q) ? q.toFixed(1) : String(Math.round(q))) + sfx;
       }
@@ -206,13 +210,18 @@ Sims.register('mj-delay-oscillation', {
       ctx.strokeStyle = T.figLine; ctx.lineWidth = 1;
       ctx.beginPath(); ctx.moveTo(pl, pt); ctx.lineTo(pl, pb); ctx.lineTo(pr, pb); ctx.stroke();
       ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'right';
-      var ticks = S.log ? [1, 10, 100, 1000, 10000, 100000, 1000000]
-        : [0, S.hi / 4, S.hi / 2, 3 * S.hi / 4, S.hi];
+      var ticks = [0, S.hi / 4, S.hi / 2, 3 * S.hi / 4, S.hi], d;
+      if (S.log) {                               /* 자릿수 범위에 맞춰 10의 거듭제곱 눈금을 만든다 */
+        ticks = [];
+        var d0 = Math.ceil(Math.log10(S.lo)), d1 = Math.floor(Math.log10(S.hi));
+        var st = Math.max(1, Math.ceil((d1 - d0 + 1) / 7));
+        for (d = d0; d <= d1; d += st) ticks.push(Math.pow(10, d));
+      }
       ticks.forEach(function (v) {
         if (S.log && (v < S.lo || v > S.hi)) return;
         var yy = S.f(v);
         if (yy < pt - 1 || yy > pb + 1) return;
-        ctx.fillText(fmt(v, S.hi), pl - 5, yy + 4);
+        ctx.fillText(fmt(v, S.hi, S.log), pl - 5, yy + 4);
       });
       ctx.textAlign = 'center';
       var nt = 5;

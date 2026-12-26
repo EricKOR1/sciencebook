@@ -58,7 +58,7 @@ Sims.register('mj-lv-isocline-bench', {
     }
 
     var cv = api.canvas({
-      aspect: function (w) { return w < 560 ? 1.6 : 0.56; },
+      aspect: function (w) { return w < 560 ? (416 + (w - 72) * 0.78) / w : 0.56; },
       label: '왼쪽은 두 종의 밀도를 축으로 한 상평면과 두 등사선·벡터장, 오른쪽은 누른 자리에서 출발한 궤적의 시간 변화'
     });
     var ctx = cv.ctx, T;
@@ -137,9 +137,10 @@ Sims.register('mj-lv-isocline-bench', {
       ctx.clearRect(0, 0, w, h);
       var m = model(), mx = axmax();
       if (narrow) {
-        PA = { L: 56, R: w - 16, T: 22, B: h * 0.46 };
-        PB = { L: 56, R: w - 16, T: h * 0.56, B: h * 0.76 };
-        PC = { L: 56, R: w - 16, T: h * 0.80, B: h - 26 };
+        var pah = Math.round((w - 72) * 0.78);
+        PA = { L: 56, R: w - 16, T: 22, B: 22 + pah };
+        PB = { L: 56, R: w - 16, T: 22 + pah + 62, B: 22 + pah + 180 };
+        PC = { L: 56, R: w - 16, T: 22 + pah + 242, B: 22 + pah + 360 };
       } else {
         PA = { L: 56, R: w * 0.49, T: 22, B: h - 30 };
         PB = { L: w * 0.60, R: w - 16, T: 22, B: h * 0.47 };

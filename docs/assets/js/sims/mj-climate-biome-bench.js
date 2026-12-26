@@ -126,7 +126,7 @@ Sims.register('mj-climate-biome-bench', {
       for (var u = Math.ceil(umin / 10) * 10; u <= umax; u += 10) {
         ctx.globalAlpha = 0.5; ctx.beginPath(); ctx.moveTo(L, Y(u)); ctx.lineTo(R, Y(u)); ctx.stroke(); ctx.globalAlpha = 1;
         ctx.textAlign = 'right'; ctx.fillText(String(u), L - 5, Y(u) + 4);
-        ctx.textAlign = 'left'; ctx.fillText(String(u <= 50 ? u * 2 : 100 + (u - 50) * 20), R + 5, Y(u) + 4);
+        if (u >= 0) { ctx.textAlign = 'left'; ctx.fillText(String(u <= 50 ? u * 2 : 100 + (u - 50) * 20), R + 5, Y(u) + 4); }
       }
       ctx.textAlign = 'center';
       for (i = 0; i < 12; i += (b.w < 280 ? 2 : 1)) ctx.fillText(MON[i], X(i + 1), B + 15);

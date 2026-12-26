@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="t-ecol-3-smith-fretwell d-ecol-3-smith-fretwell">
   <title id="t-ecol-3-smith-fretwell">그림 생태학 3-3 최적 자손 크기 — 원점에서 그은 접선의 접점</title>
-  <desc id="d-ecol-3-smith-fretwell">가로축은 자손 하나에 들인 자원 s(그램), 세로축은 자손 하나의 생존 확률 f(s) 이다. s 가 0.2 g 이하에서는 f = 0 이고, 그 위에서는 f(s) = (s - 0.2)/((s - 0.2) + 0.8) 로 포화한다. 원점에서 그은 접선은 (0.60, 0.333) 에서 닿으며 기울기는 0.56 /g 이다. 비교로 그린 점선은 (0.40, 0.200) 과 (1.00, 0.500) 을 지나는데 두 점이 우연히 같은 직선 위에 있어 기울기가 둘 다 0.50 /g 으로 접선보다 작다. 최적 크기는 어미의 자원 총량과 무관하다.</desc>
+  <desc id="d-ecol-3-smith-fretwell">가로축은 자손 하나에 들인 자원 s(그램), 세로축은 자손 하나의 생존 확률 f(s) 이다. s 가 0.2 g 이하에서는 f = 0 이고, 그 위에서는 f(s) = (s - 0.2)/((s - 0.2) + 0.8) 로 포화한다. 원점에서 그은 접선은 (0.60, 0.333) 에서 닿으며 기울기는 0.56 /g 이다. 비교로 그린 점선은 (0.40, 0.200) 과 (1.00, 0.500) 을 지나는 할선이다. 두 점은 원점에서 본 기울기가 0.50 /g 으로 서로 같아 한 직선 위에 놓이지만, 그 값이 접선의 0.56 /g 보다 작으므로 두 점 다 최적이 아니다. 최적 크기는 어미의 자원 총량과 무관하다.</desc>
   <style>.ecol-3-smith-fretwell-t{font-size:14px;fill:var(--fig-ink)} .ecol-3-smith-fretwell-s{font-size:13px;fill:var(--fig-muted)} .ecol-3-smith-fretwell-b{font-size:14px;fill:var(--fig-ink);font-weight:600} .ecol-3-smith-fretwell-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .ecol-3-smith-fretwell-k{font-size:12px;fill:var(--fig-muted)} .ecol-3-smith-fretwell-lab{font-size:13px;fill:var(--fig-blue);font-weight:600}</style>
   <defs><marker id="m-sf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" style="fill:var(--fig-ink)"/></marker></defs>
   <line x1="104" y1="338" x2="606" y2="338" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
@@ -62,7 +62,7 @@
   <text x="380.1" y="243.05" text-anchor="start" class="ecol-3-smith-fretwell-b">접점: s* = 0.60 g, f = 0.333</text>
   <text x="198.12" y="108.29" text-anchor="start" class="ecol-3-smith-fretwell-lab">접선 기울기 = f(s*)/s* = 0.56 /g</text>
   <text x="198.12" y="125.51" text-anchor="start" class="ecol-3-smith-fretwell-lab">(이 값이 가장 크다)</text>
-  <text x="593.45" y="209.74" text-anchor="end" class="ecol-3-smith-fretwell-k">할선 기울기 0.50 /g</text>
-  <text x="593.45" y="221.23" text-anchor="end" class="ecol-3-smith-fretwell-k">— 두 점이 같은 직선 위에 있다</text>
+  <text x="593.45" y="209.74" text-anchor="end" class="ecol-3-smith-fretwell-k">할선 기울기 0.50 /g (두 점이 한 직선 위)</text>
+  <text x="593.45" y="221.23" text-anchor="end" class="ecol-3-smith-fretwell-k">— 접선보다 작으니 두 점 다 최적이 아니다</text>
   <text x="298.52" y="301.63" text-anchor="start" class="ecol-3-smith-fretwell-k">최적값은 어미의 자원 R 과 무관하다 — R 은 자손 수만 바꾼다</text>
 </svg>

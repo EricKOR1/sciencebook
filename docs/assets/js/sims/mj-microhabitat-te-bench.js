@@ -8,7 +8,7 @@
 Sims.register('mj-microhabitat-te-bench', {
   title: '미소 서식지 작용 온도 실험대 — 자리를 고르면 체온을 고른다',
   caption: '바위(양지)·관목 그늘·굴의 작용 온도를 Te = Ta + Rnet″/h 로 계산해 온도계로 보여 준다. 시각을 옮기면 동물 아이콘이 선호 범위(32~38 °C)에 드는 자리로 옮겨 가고, ' +
-    '어느 자리도 들지 않으면 동물이 가운데로 물러나며, 아래 띠그래프에 그 시각이 과열 회피인지 저온 비활동인지 표시된다. ' +
+    '어느 자리도 들지 않으면 동물이 가운데로 물러나며, 아래 띠그래프에 그 시각이 과열 회피인지 저온 비활동인지, 아니면 세 자리가 선호 범위를 비껴 걸쳐 그 사이의 자리라야 가능한 때인지 표시된다. ' +
     '몸 지름을 키우면 h 가 작아져 양지가 급격히 뜨거워지고, 바람을 세게 하면 Te 가 기온에 가까워진다. 「기온 올림」을 +3 °C 로 올려 하루의 활동 가능 구간이 어떻게 줄어드는지 보자. ' +
     '순 복사 흡수는 흡수율 0.9·투영 면적 비 0.7 로, 그늘은 양지의 15 %, 굴은 하루 평균 기온으로 둔 어림이며, 몸 전체를 하나의 온도로 보고 증발 냉각과 열용량에 따른 지연은 넣지 않았다. ' +
     'h ≈ 5.5√(u/d) 는 원기둥에 대한 강제 대류 어림으로 문헌값이 4~6 에 걸치고 몸 모양에 따라 달라진다.',
@@ -31,8 +31,10 @@ Sims.register('mj-microhabitat-te-bench', {
     function kind(t) {
       var v = tes(t), p = pick(v);
       if (p >= 0) return 1;                       /* 활동 가능 */
-      var mn = Math.min(v[0], v[1], v[2]);
-      return mn > HI ? 2 : 0;                     /* 2 과열 회피 · 0 저온 비활동 */
+      var mn = Math.min(v[0], v[1], v[2]), mx = Math.max(v[0], v[1], v[2]);
+      if (mn > HI) return 2;                      /* 세 자리 모두 너무 뜨겁다 — 과열 회피 */
+      if (mx < LO) return 0;                      /* 세 자리 모두 너무 차다 */
+      return 3;                                   /* 한쪽은 덥고 한쪽은 차다 — 세 자리로는 못 맞춘다 */
     }
 
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.35 : 0.66; },
@@ -67,7 +69,9 @@ Sims.register('mj-microhabitat-te-bench', {
       for (i = 0; i < 96; i++) if (kind(i / 4) === 1) cnt++;
       rA.set('기온 ' + Ta(st.t).toFixed(1) + ' °C · 일사량 ' + Math.round(S(st.t)) + ' W/m²');
       rH.set(hc().toFixed(1) + (hc() < 4 ? '  — 강제 대류 어림이 쓸 수 있는 범위보다 작다(실제로는 자연 대류가 바닥을 만들어 Te 가 이만큼 오르지 않는다)' : ''));
-      rP.set(p < 0 ? '없음 — 활동 불가' : ['양지 바위', '관목 그늘', '굴속'][p] + ' (Te ' + v[p].toFixed(1) + ' °C)');
+      var kn = kind(st.t);
+      rP.set(p < 0 ? ['없음 — 세 자리 모두 너무 차다', '', '없음 — 세 자리 모두 너무 뜨겁다', '없음 — 한쪽은 덥고 한쪽은 차다(사이 자리라야 가능)'][kn]
+        : ['양지 바위', '관목 그늘', '굴속'][p] + ' (Te ' + v[p].toFixed(1) + ' °C)');
       rT.set((cnt / 4).toFixed(1) + ' 시간 / 24 시간');
     }
 
@@ -155,7 +159,7 @@ Sims.register('mj-microhabitat-te-bench', {
       var L = x0 + 6, R = x0 + w - 6, by = y0 + 16, bh = 18;
       ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left'; ctx.fillStyle = T.figMuted;
       ctx.fillText('하루 24시간', L, y0 + 10);
-      var cols = [T.figBlue, T.figGreen, T.figRed], labs = ['저온 비활동', '활동 가능', '과열 회피'];
+      var cols = [T.figBlue, T.figGreen, T.figRed, T.figViolet], labs = ['저온 비활동', '활동 가능', '과열 회피', '사이 자리 필요'];
       for (var i = 0; i < 96; i++) {
         var k = kind(i / 4);
         ctx.fillStyle = cols[k]; ctx.globalAlpha = 0.85;
@@ -174,8 +178,8 @@ Sims.register('mj-microhabitat-te-bench', {
       ctx.beginPath(); ctx.moveTo(cx, by - 5); ctx.lineTo(cx, by + bh + 3); ctx.stroke();
       /* 범례 */
       ctx.textAlign = 'left';
-      var step = Math.min(96, (R - L) / 3), lx = L + Math.max(0, (R - L - step * 3) / 2);
-      for (var j = 0; j < 3; j++) {
+      var step = Math.min(104, (R - L) / 4), lx = L + Math.max(0, (R - L - step * 4) / 2);
+      for (var j = 0; j < 4; j++) {
         ctx.fillStyle = cols[j]; ctx.globalAlpha = 0.85; ctx.fillRect(lx, by + bh + 19, 12, 9); ctx.globalAlpha = 1;
         ctx.fillStyle = T.figMuted; ctx.fillText(labs[j], lx + 16, by + bh + 28);
         lx += step;

@@ -65,7 +65,7 @@ Sims.register('mj-two-resource-supply-bench', {
     }
 
     var cv = api.canvas({
-      aspect: function (w) { return w < 560 ? 1.55 : 0.56; },
+      aspect: function (w) { return w < 560 ? (416 + (w - 62) * 0.78) / w : 0.56; },
       label: '왼쪽은 두 자원의 농도를 축으로 한 평면과 두 영 증가선·소비 벡터의 쐐기·공급점, 오른쪽은 그 공급점에서 푼 시간 변화'
     });
     var ctx = cv.ctx, T;
@@ -128,9 +128,10 @@ Sims.register('mj-two-resource-supply-bench', {
       var w = cv.w, h = cv.h, narrow = w < 560;
       ctx.clearRect(0, 0, w, h);
       if (narrow) {
-        PA = { L: 46, R: w - 16, T: 22, B: h * 0.47 };
-        PB = { L: 46, R: w - 16, T: h * 0.57, B: h * 0.76 };
-        PC = { L: 46, R: w - 16, T: h * 0.81, B: h - 26 };
+        var pah = Math.round((w - 62) * 0.78);
+        PA = { L: 46, R: w - 16, T: 22, B: 22 + pah };
+        PB = { L: 46, R: w - 16, T: 22 + pah + 62, B: 22 + pah + 180 };
+        PC = { L: 46, R: w - 16, T: 22 + pah + 242, B: 22 + pah + 360 };
       } else {
         PA = { L: 46, R: w * 0.48, T: 22, B: h - 30 };
         PB = { L: w * 0.60, R: w - 16, T: 22, B: h * 0.47 };
@@ -193,7 +194,9 @@ Sims.register('mj-two-resource-supply-bench', {
       }
       /* 공급점 */
       starAt(ax(st.S1), ay(st.S2), 9, T.figRed, T.figPaper);
-      txt('공급점 (끌어 옮기기)', ax(st.S1) + 12, ay(st.S2) - 8, { z: 11, b: true });
+      var slx = ax(st.S1), sly = ay(st.S2), far = slx > (PA.L + PA.R) / 2;
+      txt('공급점 (끌어 옮기기)', slx + (far ? -12 : 12), sly - 8,
+        { z: 11, b: true, a: far ? 'right' : 'left' });
 
       /* 오른쪽 그래프 */
       function panel(P, title, picks, cols, dashes, unit) {

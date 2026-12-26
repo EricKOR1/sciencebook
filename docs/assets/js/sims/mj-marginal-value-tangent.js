@@ -52,14 +52,18 @@ Sims.register('mj-marginal-value-tangent', {
         var R = tau + t1 > 0 ? gv(t1, st.a, st.b) / (tau + t1) : st.a / st.b;
         return { t1: t1, t2: null, R: R };
       }
-      var R2 = 1;                                   // 되풀이 계산: t_i = √(a_i b_i / R) − b_i
+      /* 되풀이 계산: t_i = √(a_i b_i / R) − b_i.
+         R 은 0 보다 크고 두 패치의 처음 순간 섭취율 가운데 큰 값(mmax)을 넘지 않는다 —
+         그 범위를 벗어나면 √(a b / R) 가 발산해 NaN 이 되므로 해마다 가둔다. */
+      var mmax = Math.max(st.a / st.b, st.a2 / st.b2);
+      var R2 = mmax * 0.5;
       var u1 = 0, u2 = 0;
       for (var i = 0; i < 400; i++) {
         u1 = Math.max(0, Math.sqrt(st.a * st.b / R2) - st.b);
         u2 = Math.max(0, Math.sqrt(st.a2 * st.b2 / R2) - st.b2);
         var den = 2 * tau + u1 + u2;
-        R2 = den > 0 ? (gv(u1, st.a, st.b) + gv(u2, st.a2, st.b2)) / den
-                     : Math.max(st.a / st.b, st.a2 / st.b2);
+        var Rn = den > 0 ? (gv(u1, st.a, st.b) + gv(u2, st.a2, st.b2)) / den : mmax;
+        R2 = Math.min(mmax, Math.max(1e-6, Rn));
       }
       return { t1: u1, t2: u2, R: R2 };
     }

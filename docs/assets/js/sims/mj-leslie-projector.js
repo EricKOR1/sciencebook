@@ -159,7 +159,11 @@ Sims.register('mj-leslie-projector', {
     function reset() { tCur = 0; build(); info(); draw(); }
 
     function info() {
-      if (!ana) { rLam.set('계산 불가'); return; }
+      if (!ana) {
+        rLam.set('0 — 되먹임 고리가 끊겼다');
+        rR.set('—'); rW.set('—'); rV.set('—'); rE.set('—'); rT.set('—');
+        return;
+      }
       rLam.set(ana.lam.toFixed(4));
       rR.set(ana.lam > 0 ? Math.log(ana.lam).toFixed(4) + ' /기간' : '—');
       rW.set('(' + ana.w.map(f3).join(', ') + ')');
@@ -205,7 +209,11 @@ Sims.register('mj-leslie-projector', {
       panel(T, X, Y, W, H, '연령 계급별 개체 수');
       var pl = X + 50, pr = X + W - 10, pt = Y + 26, pb = Y + H - 34;
       function fmt(v) {
-        var u = hi >= 1e6 ? 1e6 : hi >= 1e4 ? 1e3 : 1, sfx = u === 1e6 ? 'M' : u === 1e3 ? 'k' : '';
+        if (!isFinite(v)) return '—';
+        if (v === 0) return '0';
+        var ref = par.log ? v : hi;              /* 로그 눈금은 눈금마다 단위를 따로 고른다 */
+        if (ref >= 1e9) return v.toExponential(1);
+        var u = ref >= 1e6 ? 1e6 : ref >= 1e4 ? 1e3 : 1, sfx = u === 1e6 ? 'M' : u === 1e3 ? 'k' : '';
         var q = v / u;
         return (u > 1 && q < 100 && q !== Math.round(q) ? q.toFixed(1) : String(Math.round(q))) + sfx;
       }
@@ -228,7 +236,13 @@ Sims.register('mj-leslie-projector', {
       ctx.beginPath(); ctx.moveTo(pl, pt); ctx.lineTo(pl, pb); ctx.lineTo(pr, pb); ctx.stroke();
       ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody;
       ctx.textAlign = 'right';
-      var ticks = par.log ? [1, 10, 100, 1000, 10000, 100000] : [0, hi / 2, hi];
+      var ticks = [0, hi / 2, hi], d;
+      if (par.log) {                             /* 자릿수 범위에 맞춰 10의 거듭제곱 눈금을 만든다 */
+        ticks = [];
+        var d0 = Math.ceil(Math.log10(lo)), d1 = Math.floor(Math.log10(hi));
+        var st = Math.max(1, Math.ceil((d1 - d0 + 1) / 7));
+        for (d = d0; d <= d1; d += st) ticks.push(Math.pow(10, d));
+      }
       ticks.forEach(function (v) {
         if (par.log && (v < lo || v > hi * 1.2)) return;
         var yy = py(v);
