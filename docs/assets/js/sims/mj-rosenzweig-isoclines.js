@@ -7,7 +7,8 @@ Sims.register('mj-rosenzweig-isoclines', {
     '포식자 등사선(수직선)은 K 가 변해도 꿈쩍하지 않는데 피식자 등사선의 봉우리만 오른쪽으로 옮겨 가므로, ' +
     'K 를 읽기 칸의 ‘K 임계’ 위로 올리면 교점이 봉우리 왼쪽에 놓이면서 수렴이 극한 순환으로 바뀐다(호프 분기). ' +
     '‘피난처’를 켜면 포식자 등사선이 Nr 만큼 통째로 오른쪽으로 밀리고 피식자 등사선에는 N = Nr 에 세로 점근선이 ' +
-    '생기면서 봉우리는 오히려 조금 왼쪽으로 간다. r = 1.0 /yr 과 a = 0.8 은 고정했고, 적분은 RK4(걸음 0.002 yr)다. ' +
+    '생기면서 봉우리는 오히려 조금 왼쪽으로 가고, K 가 작으면 봉우리 자체가 사라진다. ' +
+    'r = 1.0 /yr 과 a = 0.8 은 고정했고, 적분은 RK4(걸음 0.002 yr)다. ' +
     '야코비 행렬은 평형에서 수치 미분으로 구한다.',
   init: function (api) {
     var R = 1.0, A = 0.8, DT = 0.002, TMAX = 120;
@@ -245,7 +246,7 @@ Sims.register('mj-rosenzweig-isoclines', {
 
       /* ── 위상 평면 ── */
       var b = boxes[0];
-      var L = b[0] + 44, Rr = b[0] + b[2] - 10, B = b[1] + b[3] - 34, Tp = b[1] + 24;
+      var L = b[0] + 52, Rr = b[0] + b[2] - 10, B = b[1] + b[3] - 34, Tp = b[1] + 24;
       function X(v) { return L + (Rr - L) * v / Nmax; }
       function Y(v) { return B - (B - Tp) * v / Pmax; }
       ctx.strokeStyle = T.figLine; ctx.lineWidth = 1;
@@ -270,7 +271,7 @@ Sims.register('mj-rosenzweig-isoclines', {
         ctx.fillText(v.toFixed(1), L - 6, Y(v) + 4);
       });
       ctx.save();
-      ctx.translate(b[0] + 13, (Tp + B) / 2); ctx.rotate(-Math.PI / 2);
+      ctx.translate(b[0] + 10, (Tp + B) / 2); ctx.rotate(-Math.PI / 2);
       ctx.textAlign = 'center'; ctx.fillText('포식자 P (개체/ha)', 0, 0);
       ctx.restore();
 
@@ -352,7 +353,7 @@ Sims.register('mj-rosenzweig-isoclines', {
 
       /* ── 시간 그래프 ── */
       b = boxes[1];
-      var L2 = b[0] + 44, R2 = b[0] + b[2] - 10, B2 = b[1] + b[3] - 34, T2 = b[1] + 24;
+      var L2 = b[0] + 52, R2 = b[0] + b[2] - 10, B2 = b[1] + b[3] - 34, T2 = b[1] + 24;
       function X2(v) { return L2 + (R2 - L2) * v / TMAX; }
       function Y2(v) { return B2 - (B2 - T2) * v / Math.max(Nmax, 1e-6); }
       ctx.strokeStyle = T.figLine; ctx.lineWidth = 1;
@@ -374,7 +375,7 @@ Sims.register('mj-rosenzweig-isoclines', {
         ctx.fillText(v.toFixed(1), L2 - 6, Y2(v) + 4);
       });
       ctx.save();
-      ctx.translate(b[0] + 13, (T2 + B2) / 2); ctx.rotate(-Math.PI / 2);
+      ctx.translate(b[0] + 10, (T2 + B2) / 2); ctx.rotate(-Math.PI / 2);
       ctx.textAlign = 'center'; ctx.fillText('밀도 (개체/ha)', 0, 0);
       ctx.restore();
       if (ser.t.length > 1) {

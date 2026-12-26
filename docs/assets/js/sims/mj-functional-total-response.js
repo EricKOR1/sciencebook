@@ -122,7 +122,7 @@ Sims.register('mj-functional-total-response', {
     /* ── 그리기 ────────────────────────────── */
     function panel(b, title, ylab, fn, color, dash, shade) {
       var T = api.tokens();
-      var L = b[0] + 42, Rr = b[0] + b[2] - 12, B = b[1] + b[3] - 34, Tp = b[1] + 26;
+      var L = b[0] + 54, Rr = b[0] + b[2] - 12, B = b[1] + b[3] - 34, Tp = b[1] + 26;
       var n = 400, i, N, v, mx = 0;
       var ys = [];
       for (i = 0; i <= n; i++) {
@@ -157,7 +157,7 @@ Sims.register('mj-functional-total-response', {
         ctx.fillText(y < 0.1 ? y.toFixed(3) : y.toFixed(2), L - 6, Y(y) + 4);
       });
       ctx.save();
-      ctx.translate(b[0] + 12, (Tp + B) / 2); ctx.rotate(-Math.PI / 2);
+      ctx.translate(b[0] + 9, (Tp + B) / 2); ctx.rotate(-Math.PI / 2);
       ctx.textAlign = 'center'; ctx.fillText(ylab, 0, 0);
       ctx.restore();
       ctx.strokeStyle = color; ctx.lineWidth = 2.4; ctx.setLineDash(dash || []);
