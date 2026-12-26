@@ -125,17 +125,33 @@ Sims.register('mj-hawk-dove-ess', {
       ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'right';
       ctx.fillText('모두 비둘기: ' + ED(0).toFixed(1), p1.X(1), p1.Y(ED(0)) - 6);
       ctx.textAlign = 'left'; ctx.font = 'bold 11px ' + T.fontBody;
+      function tagbox(T2, x, y, lines, align) {
+        var wmax = 0, i;
+        for (i = 0; i < lines.length; i++) {
+          ctx.font = (lines[i].bold ? 'bold ' : '') + '11px ' + T2.fontBody;
+          wmax = Math.max(wmax, ctx.measureText(lines[i].t).width);
+        }
+        var h = lines.length * 14 + 6;
+        var bx = align === 'right' ? x - wmax - 5 : x - 5;
+        ctx.save(); ctx.globalAlpha = 0.82; ctx.fillStyle = T2.figPaper;
+        ctx.fillRect(bx, y - 13, wmax + 10, h); ctx.restore();
+        ctx.textAlign = 'left';
+        for (i = 0; i < lines.length; i++) {
+          ctx.font = (lines[i].bold ? 'bold ' : '') + '11px ' + T2.fontBody;
+          ctx.fillStyle = lines[i].c;
+          ctx.fillText(lines[i].t, bx + 5, y + i * 14);
+        }
+      }
       ctx.fillStyle = T.figRed; ctx.fillText('매', p1.X(0.03), p1.Y(EH(0.03)) - 8);
       ctx.fillStyle = T.figTeal; ctx.fillText('비둘기', p1.X(0.03), p1.Y(ED(0.03)) + 16);
-      ctx.fillStyle = T.figMuted; ctx.fillText('집단 평균', p1.X(0.52), p1.Y(WB(0.52)) + 18);
+      tagbox(T, p1.X(0.52), p1.Y(WB(0.52)) + 18, [{ t: '집단 평균', c: T.figMuted }], 'left');
       if (inside) {
         dash(T, p1.X(ps), p1.Y(ya), p1.X(ps), p1.Y(EH(ps)), T.figInk);
         dot(p1, ps, EH(ps), T.figInk, T, 5.2);
-        ctx.fillStyle = T.figInk; ctx.font = 'bold 11px ' + T.fontBody; ctx.textAlign = ps > 0.62 ? 'right' : 'left';
-        var dx = ps > 0.62 ? -9 : 9;
-        ctx.fillText('p* = V/C = ' + ps.toFixed(3), p1.X(ps) + dx, p1.Y(EH(ps)) - 6);
-        ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody;
-        ctx.fillText('평균 보수 ' + WB(ps).toFixed(2), p1.X(ps) + dx, p1.Y(EH(ps)) + 12);
+        var rt = ps > 0.62;
+        tagbox(T, p1.X(ps) + (rt ? -9 : 9), p1.Y(EH(ps)) - 14,
+               [{ t: 'p* = V/C = ' + ps.toFixed(3), c: T.figInk, bold: true },
+                { t: 'ESS 의 평균 보수 ' + WB(ps).toFixed(2), c: T.figMuted }], rt ? 'right' : 'left');
       } else {
         ctx.fillStyle = T.figInk; ctx.font = 'bold 11px ' + T.fontBody; ctx.textAlign = 'right';
         ctx.fillText(st.C > 0 ? 'V ≥ C — 매가 순수 ESS (p → 1)' : 'C = 0 — 매가 순수 ESS', p1.X(1), p1.Y(yb) + 6);

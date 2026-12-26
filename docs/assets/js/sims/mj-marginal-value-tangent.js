@@ -137,7 +137,7 @@ Sims.register('mj-marginal-value-tangent', {
       curve(p1, function (t) { return gv(t, st.a, st.b); }, 0, XMAX, T.figAccent, 2.4);
       if (st.two) curve(p1, function (t) { return gv(t, st.a2, st.b2); }, 0, XMAX, T.figViolet, 2.2, [7, 4]);
 
-      function tangent(t0, a, b, col, lab, row) {
+      function tangent(t0, a, b, col, lab, ali) {
         var g0 = gv(t0, a, b), sl = gp(t0, a, b);
         var xA, xB;
         if (st.two) { xA = Math.max(0, t0 - 2.2); xB = Math.min(XMAX, t0 + 2.8); }
@@ -148,16 +148,18 @@ Sims.register('mj-marginal-value-tangent', {
         ctx.lineTo(p1.X(xB), p1.Y(g0 + sl * (xB - t0))); ctx.stroke(); ctx.restore();
         dash(T, p1.X(t0), p1.Y(g0), p1.X(t0), p1.Y(0));
         dot(p1, t0, g0, col, T, 5);
-        ctx.fillStyle = col; ctx.font = 'bold 11px ' + T.fontBody; ctx.textAlign = 'center';
-        ctx.fillText(lab, p1.X(t0), p1.Y(0) + 30 + 15 * (row || 0));
+        ctx.fillStyle = col; ctx.font = 'bold 11px ' + T.fontBody;
+        ctx.textAlign = ali === 1 ? 'left' : (ali === -1 ? 'right' : 'center');
+        ctx.fillText(lab, p1.X(t0) + (ali || 0) * 6, p1.Y(0) + 30);
       }
       if (st.two) {
-        tangent(s.t1, st.a, st.b, T.figBlue, 't₁* = ' + s.t1.toFixed(2) + '분', 0);
-        tangent(s.t2, st.a2, st.b2, T.figViolet, 't₂* = ' + s.t2.toFixed(2) + '분', 1);
+        tangent(s.t1, st.a, st.b, T.figBlue, 't₁* = ' + s.t1.toFixed(2) + '분', 1);
+        tangent(s.t2, st.a2, st.b2, T.figViolet, 't₂* = ' + s.t2.toFixed(2) + '분', -1);
         ctx.fillStyle = T.figInk; ctx.font = 'bold 11px ' + T.fontBody; ctx.textAlign = 'left';
-        ctx.fillText('두 접선의 기울기가 같다 (평행): R* = ' + s.R.toFixed(2) + ' 개/분', p1.X(XMIN) + 6, p1.Y(ymax) + 26);
+        ctx.fillText('두 접선이 평행하다', p1.X(XMIN) + 6, p1.Y(ymax) + 26);
+        ctx.fillText('R* = ' + s.R.toFixed(2) + ' 개/분', p1.X(XMIN) + 6, p1.Y(ymax) + 42);
         ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody;
-        ctx.fillText('떠나는 기준은 패치 유형과 상관없이 하나다', p1.X(XMIN) + 6, p1.Y(ymax) + 42);
+        ctx.fillText('기준은 패치 유형과 무관', p1.X(XMIN) + 6, p1.Y(ymax) + 58);
       } else {
         tangent(s.t1, st.a, st.b, T.figBlue, 't* = ' + s.t1.toFixed(2) + '분');
         dot(p1, -st.tau, 0, T.figBlue, T, 4.5);
@@ -165,7 +167,8 @@ Sims.register('mj-marginal-value-tangent', {
         ctx.fillText('(−τ, 0)', p1.X(-st.tau), p1.Y(0) - 10);
         ctx.fillStyle = T.figInk; ctx.textAlign = 'right';
         ctx.textAlign = 'left';
-        ctx.fillText('접선 기울기 = R* = ' + s.R.toFixed(2) + ' 개/분', p1.X(XMIN) + 6, p1.Y(ymax) + 26);
+        ctx.fillText('접선 기울기 = R*', p1.X(XMIN) + 6, p1.Y(ymax) + 26);
+        ctx.fillText('= ' + s.R.toFixed(2) + ' 개/분', p1.X(XMIN) + 6, p1.Y(ymax) + 42);
       }
 
       /* 아래 두 칸 */

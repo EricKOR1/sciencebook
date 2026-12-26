@@ -10,7 +10,7 @@ Sims.register('mj-trophic-pyramid-bench', {
     var recs = [];
 
     var cv = api.canvas({
-      aspect: function (w) { return w < 620 ? 1.5 : 0.60; },
+      aspect: function (w) { return w < 620 ? 1.70 : 0.48; },
       label: '생산량 피라미드, 생물량 피라미드, 그리고 전달 효율에 따른 필요 넓이 기록',
     });
     var ctx = cv.ctx;
@@ -56,14 +56,20 @@ Sims.register('mj-trophic-pyramid-bench', {
     function turns() { var out = [P.T1 / 365]; for (var i = 1; i < 4; i++) out.push(out[i - 1] * P.m); return out; }
     function bios() { var p = prods(), t = turns(); return p.map(function (v, i) { return v * t[i]; }); }
     function area() { return NEED / prods()[3]; }
+    var SUP = { '0': '\u2070', '1': '\u00b9', '2': '\u00b2', '3': '\u00b3', '4': '\u2074', '5': '\u2075', '6': '\u2076', '7': '\u2077', '8': '\u2078', '9': '\u2079', '-': '\u207b' };
+    function sci(v) {
+      var e = Math.floor(Math.log10(Math.abs(v))), m = v / Math.pow(10, e);
+      var ex = String(e).split('').map(function (c) { return SUP[c] || c; }).join('');
+      return m.toFixed(2) + '\u00d710' + ex;
+    }
     function fsig(v) {
       var a = Math.abs(v);
-      if (a >= 1e5) return v.toExponential(2).replace('e+', '×10^').replace('^', '');
+      if (a >= 1e5 || (a > 0 && a < 1e-3)) return sci(v);
       if (a >= 100) return v.toFixed(0);
       if (a >= 10) return v.toFixed(1);
       if (a >= 1) return v.toFixed(2);
       if (a >= 0.01) return v.toFixed(3);
-      return v.toExponential(2);
+      return a === 0 ? '0' : v.toFixed(4);
     }
     function farea(v) {
       if (v >= 1e6) return (v / 1e6).toFixed(2) + ' km²';
@@ -90,29 +96,37 @@ Sims.register('mj-trophic-pyramid-bench', {
     }
 
     function layout(w, h) {
-      if (w < 620) return { py: { x: 6, y: 4, w: w - 12, h: h * 0.56 }, g: { x: 56, y: h * 0.64, w: w - 80, h: h * 0.28 } };
-      return { py: { x: 6, y: 4, w: w * 0.56, h: h - 10 }, g: { x: w * 0.56 + 58, y: 20, w: w * 0.44 - 86, h: h - 76 } };
+      if (w < 620) return { py: { x: 6, y: 4, w: w - 12, h: h * 0.54 }, g: { x: 70, y: h * 0.66, w: w - 92, h: h * 0.26 } };
+      return { py: { x: 6, y: 4, w: w * 0.56, h: h - 10 }, g: { x: w * 0.56 + 76, y: 30, w: w * 0.44 - 96, h: h - 86 } };
     }
 
     function pyramid(T, R, vals, title, unit, cols) {
       var n = vals.length, mx = Math.max.apply(null, vals), mn = Math.min.apply(null, vals);
       var lo = Math.log10(Math.max(mn, mx * 1e-7)), hi = Math.log10(mx);
-      var bh = Math.min((R.h - 46) / n - 8, 34), gap = 8;
+      var bh = Math.min((R.h - 56) / n - 10, 36), gap = 10;
       ctx.fillStyle = T.figInk; ctx.font = '600 12px ' + T.fontBody; ctx.textAlign = 'center'; ctx.textBaseline = 'top';
-      ctx.fillText(title, R.x + R.w / 2, R.y);
+      ctx.fillText(title, R.x + 42 + (R.w - 42) / 2, R.y);
       ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody;
-      ctx.fillText(unit, R.x + R.w / 2, R.y + 15);
-      var cx = R.x + R.w / 2, y0 = R.y + 34;
+      ctx.fillText(unit, R.x + 42 + (R.w - 42) / 2, R.y + 15);
+      var ix = R.x + 42, iw = R.w - 42, cx = ix + iw / 2, y0 = R.y + 34;
       for (var i = n - 1; i >= 0; i--) {
         var f = hi > lo ? (Math.log10(Math.max(vals[i], mx * 1e-7)) - lo) / (hi - lo) : 1;
-        var bw = Math.max(R.w * 0.10, R.w * (0.14 + 0.78 * f));
+        var bw = Math.max(iw * 0.12, iw * (0.16 + 0.82 * f));
         var y = y0 + (n - 1 - i) * (bh + gap);
         ctx.fillStyle = cols[i][1]; ctx.fillRect(cx - bw / 2, y, bw, bh);
         ctx.strokeStyle = cols[i][0]; ctx.lineWidth = 1.6; ctx.strokeRect(cx - bw / 2, y, bw, bh);
-        ctx.fillStyle = T.figInk; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-        ctx.fillText(fsig(vals[i]), cx, y + bh / 2);
+        ctx.font = '11px ' + T.fontBody; ctx.textBaseline = 'middle';
+        var lab = fsig(vals[i]);
+        if (ctx.measureText(lab).width + 10 <= bw) {
+          ctx.fillStyle = T.figInk; ctx.textAlign = 'center'; ctx.fillText(lab, cx, y + bh / 2);
+        } else {
+          ctx.fillStyle = T.figMuted;
+          var tw = ctx.measureText(lab).width;
+          if (cx + bw / 2 + 5 + tw <= R.x + R.w) { ctx.textAlign = 'left'; ctx.fillText(lab, cx + bw / 2 + 5, y + bh / 2); }
+          else { ctx.textAlign = 'right'; ctx.fillText(lab, cx - bw / 2 - 5, y + bh / 2); }
+        }
         ctx.fillStyle = T.figMuted; ctx.textAlign = 'right';
-        ctx.fillText(i === 0 ? '생산자' : '단계 ' + (i + 1), R.x + 34, y + bh / 2);
+        ctx.fillText(i === 0 ? '생산자' : '단계 ' + (i + 1), R.x + 38, y + bh / 2);
       }
     }
 
@@ -124,11 +138,13 @@ Sims.register('mj-trophic-pyramid-bench', {
       var inv = P.m > 1 / TE();
       ctx.fillStyle = inv ? T.figRed : T.figMuted;
       ctx.font = (inv ? '600 ' : '') + '11px ' + T.fontBody; ctx.textAlign = 'center'; ctx.textBaseline = 'bottom';
-      ctx.fillText(inv ? '생물량 피라미드가 뒤집혔다 — 위가 오래 살고 천천히 돌기 때문이다'
-        : '회전 시간 비를 1/전달 효율 (' + (1 / TE()).toFixed(1) + '배) 보다 크게 하면 오른쪽이 뒤집힌다',
+      var narrow = R.w < 460;
+      ctx.fillText(inv ? (narrow ? '생물량 피라미드가 뒤집혔다' : '생물량 피라미드가 뒤집혔다 — 위가 오래 살고 천천히 돌기 때문이다')
+        : (narrow ? '회전 시간 비 > ' + (1 / TE()).toFixed(1) + '배 면 오른쪽이 뒤집힌다'
+          : '회전 시간 비를 1/전달 효율 (' + (1 / TE()).toFixed(1) + '배) 보다 크게 하면 오른쪽이 뒤집힌다'),
         R.x + R.w / 2, R.y + R.h - 14);
       ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody;
-      ctx.fillText('칸의 가로 길이는 각 피라미드 안에서 값의 로그에 비례한다', R.x + R.w / 2, R.y + R.h);
+      ctx.fillText(narrow ? '가로 길이는 각 피라미드 안에서 값의 로그에 비례' : '칸의 가로 길이는 각 피라미드 안에서 값의 로그에 비례한다', R.x + R.w / 2, R.y + R.h);
     }
 
     function drawGraph(T, R) {
@@ -147,16 +163,15 @@ Sims.register('mj-trophic-pyramid-bench', {
       ctx.textAlign = 'center'; ctx.textBaseline = 'top';
       for (i = xlo; i <= xhi; i++) ctx.fillText((Math.pow(10, i) * 100).toFixed(i <= -2 ? 1 : 0) + ' %', X(Math.pow(10, i)), R.y + R.h + 4);
       ctx.textAlign = 'right'; ctx.textBaseline = 'middle';
-      var names = ['100 m²', '1000', '1 ha', '10 ha', '1 km²', '10 km²', '100 km²', '1000 km²'];
+      var names = ['100 m²', '1000 m²', '1 ha', '10 ha', '1 km²', '10 km²', '100 km²', '1000 km²'];
       for (i = ylo; i <= yhi; i++) ctx.fillText(names[i - ylo], R.x - 5, Y(Math.pow(10, i)));
       ctx.fillStyle = T.figInk; ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'center'; ctx.textBaseline = 'top';
       ctx.fillText('전달 효율 (로그 눈금)', R.x + R.w / 2, R.y + R.h + 22);
-      ctx.save(); ctx.translate(R.x - 48, R.y + R.h / 2); ctx.rotate(-Math.PI / 2);
-      ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-      ctx.fillText('필요 넓이 (로그 눈금)', 0, 0); ctx.restore();
+      ctx.textAlign = 'left'; ctx.textBaseline = 'bottom';
+      ctx.fillText('세로: 필요 넓이 (로그 눈금)', R.x - 56, R.y - 8);
       if (!recs.length) {
         ctx.fillStyle = T.figMuted; ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-        ctx.fillText('「기록」을 누르면 점이 쌓인다', R.x + R.w / 2, R.y + R.h / 2);
+        ctx.fillText('「기록」을 누르면 점이 쌓인다', R.x + R.w / 2, R.y + R.h * 0.5);
       }
       var sorted = recs.slice().sort(function (a, b) { return a.te - b.te; });
       if (sorted.length > 1) {

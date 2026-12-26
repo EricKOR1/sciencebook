@@ -14,7 +14,7 @@ Sims.register('mj-biogeochem-box-bench', {
     var hist = [], running = true, key = 'base';
 
     var cv = api.canvas({
-      aspect: function (w) { return w < 620 ? 1.45 : 0.62; },
+      aspect: function (w) { return w < 620 ? 1.95 : 0.62; },
       label: '네 상자의 저장량 변화와 상자별 체류 시간',
     });
     var ctx = cv.ctx;
@@ -133,7 +133,7 @@ Sims.register('mj-biogeochem-box-bench', {
     }
 
     function layout(w, h) {
-      if (w < 620) return { d: { x: 8, y: 6, w: w - 16, h: h * 0.46 }, g: { x: 64, y: h * 0.56, w: w - 92, h: h * 0.36 } };
+      if (w < 620) return { d: { x: 8, y: 4, w: w - 16, h: h * 0.54 }, g: { x: 62, y: h * 0.62, w: w - 90, h: h * 0.30 } };
       return { d: { x: 6, y: 6, w: w * 0.50, h: h - 14 }, g: { x: w * 0.50 + 80, y: 16, w: w * 0.50 - 104, h: h - 72 } };
     }
 
@@ -159,8 +159,10 @@ Sims.register('mj-biogeochem-box-bench', {
       var npp = (1 - P.fr) * P.G, lf = P.kv * st.V, dL = P.k1 * st.L, dS = P.k2 * st.S, le = P.lam * st.S;
       var mx = Math.max(P.G, npp, lf, dL, dS, 1e-9);
       function wd(f) { return 1.2 + 4.2 * Math.sqrt(Math.max(f, 0) / mx); }
-      var bw = Math.min(R.w - 90, 230), bh = 48, cx = R.x + R.w / 2;
-      var avail = Math.max(R.h - 116, 160), rows = [0, 1, 2, 3].map(function (i) { return R.y + 8 + i * (avail - bh) / 3; });
+      var bw = Math.min(R.w - 120, 230), cx = R.x + R.w / 2;
+      var avail = Math.max(R.h - 84, 150);
+      var bh = Math.max(26, Math.min(48, (avail - 24) / 4));
+      var rows = [0, 1, 2, 3].map(function (i) { return R.y + 6 + i * (avail - bh) / 3; });
       var boxes = [
         { t: '대기', v: st.A, tau: null, c: T.figTeal, s: T.figSoftTeal, note: '처음보다 ' + (st.A - st.total0 >= 0 ? '+' : '\u2212') + fnum(Math.abs(st.A - st.total0)) },
         { t: '식생', v: st.V, tau: tau.V, c: T.figGreen, s: T.figSoftGreen, note: '' },
@@ -172,11 +174,11 @@ Sims.register('mj-biogeochem-box-bench', {
         ctx.fillStyle = b.s; roundRect(x, y, bw, bh, 6); ctx.fill();
         ctx.strokeStyle = b.c; ctx.lineWidth = 2; ctx.stroke();
         ctx.fillStyle = T.figInk; ctx.font = '600 13px ' + T.fontBody; ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
-        ctx.fillText(b.t, x + 10, y + 16);
+        ctx.fillText(b.t, x + 10, y + bh * 0.33);
         ctx.font = '13px ' + T.fontBody; ctx.textAlign = 'right';
-        ctx.fillText(fnum(b.v), x + bw - 10, y + 16);
+        ctx.fillText(fnum(b.v), x + bw - 10, y + bh * 0.33);
         ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left';
-        ctx.fillText(b.tau === null ? b.note : '체류 시간 ' + ftau(b.tau) + '년', x + 10, y + 34);
+        ctx.fillText(b.tau === null ? b.note : '체류 시간 ' + ftau(b.tau) + '년', x + 10, y + bh * 0.72);
       });
       // 화살표
       var lx = cx - bw / 2 - 16, rx = cx + bw / 2 + 16;

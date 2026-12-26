@@ -77,7 +77,7 @@ Sims.register('mj-pva-bench', {
     function result() { if (!cache) cache = simulate(); return cache; }
 
     var cv = api.canvas({
-      aspect: function (w) { return w < 560 ? 1.72 : 0.56; },
+      aspect: function (w) { return w < 560 ? 1.88 : 0.52; },
       label: '왼쪽은 로그 눈금의 개체군 궤적 다발과 준멸종 문턱, 가운데는 시간에 따른 누적 준멸종 비율과 확산 근사의 값, 오른쪽은 기록한 설정끼리의 비교'
     });
     var ctx = cv.ctx;
@@ -85,53 +85,47 @@ Sims.register('mj-pva-bench', {
     var rP = api.readout('확산 근사 \u2018언젠가\u2019의 준멸종 확률 ');
     var rF = api.readout('모의 100년 안 준멸종 비율 ');
     var rX = api.readout('문턱까지의 거리 x_d ');
-    var rT = api.readout('참고 ');
+    var rT = api.readout('지수 2\u03bcx_d/\u03c3\u00b2 ');
 
-    api.slider({
+    var sMu = api.slider({
       id: ID + '-mu', label: '평균 추세 \u03bc (/yr)', min: -0.05, max: 0.05, step: 0.005, value: st.mu,
       format: function (v) { return v.toFixed(3); },
       onInput: function (v) { st.mu = v; refresh(); }
     });
-    api.slider({
+    var sS2 = api.slider({
       id: ID + '-s2', label: '변동 \u03c3\u00b2 (/yr)', min: 0.01, max: 0.30, step: 0.005, value: st.s2,
       format: function (v) { return v.toFixed(3); },
       onInput: function (v) { st.s2 = v; refresh(); }
     });
-    api.slider({
+    var sN0 = api.slider({
       id: ID + '-n0', label: '초기 개체 수 N\u2080', min: 10, max: 1000, step: 10, value: st.N0,
       format: function (v) { return v.toFixed(0) + ' 마리'; },
       onInput: function (v) { st.N0 = v; refresh(); }
     });
-    api.slider({
+    var sNx = api.slider({
       id: ID + '-nx', label: '준멸종 문턱 N_x', min: 1, max: 100, step: 1, value: st.Nx,
       format: function (v) { return v.toFixed(0) + ' 마리'; },
       onInput: function (v) { st.Nx = v; refresh(); }
     });
-    api.slider({
+    var sRp = api.slider({
       id: ID + '-rep', label: '모의 횟수', min: 50, max: 1000, step: 50, value: st.reps,
       format: function (v) { return v.toFixed(0) + ' 회'; },
       onInput: function (v) { st.reps = v; refresh(); }
     });
 
-    function setSlider(id, v) {
-      var el = document.getElementById(id);
-      if (el) { el.value = v; if (el.oninput) el.oninput(); else el.dispatchEvent(new Event('input', { bubbles: true })); }
-    }
-
     var g1 = api.group();
-    api.button('개체 수를 2배로', function () { setSlider(ID + '-n0', Math.min(1000, st.N0 * 2)); }, { primary: true, parent: g1 });
-    api.button('변동을 절반으로', function () { setSlider(ID + '-s2', Math.max(0.01, Math.round(st.s2 * 500) / 1000)); }, { primary: true, parent: g1 });
+    api.button('개체 수를 2배로', function () { sN0.set(Math.min(1000, st.N0 * 2)); }, { primary: true, parent: g1 });
+    api.button('변동을 절반으로', function () { sS2.set(Math.max(0.01, Math.round(st.s2 * 100) / 200)); }, { primary: true, parent: g1 });
     var g2 = api.group();
     api.button('지금 설정 기록하기', function () {
       var m = model(), rs = result();
       records.push({ mu: st.mu, s2: st.s2, N0: st.N0, Nx: st.Nx, P: m.P, frac: rs.frac });
-      if (records.length > 5) records.shift();
+      if (records.length > 4) records.shift();
       draw();
     }, { parent: g2 });
     api.button('기록 지우기', function () { records = []; draw(); }, { parent: g2 });
     api.button('처음으로', function () {
-      setSlider(ID + '-mu', DEF.mu); setSlider(ID + '-s2', DEF.s2);
-      setSlider(ID + '-n0', DEF.N0); setSlider(ID + '-nx', DEF.Nx); setSlider(ID + '-rep', DEF.reps);
+      sMu.set(DEF.mu); sS2.set(DEF.s2); sN0.set(DEF.N0); sNx.set(DEF.Nx); sRp.set(DEF.reps);
     }, { parent: g2 });
 
     function refresh() { cache = null; draw(); }
@@ -155,21 +149,20 @@ Sims.register('mj-pva-bench', {
       ctx.clearRect(0, 0, w, h);
       var m = model(), rs = result();
 
-      rP.set(m.ok ? (m.mu <= 0 ? '1.00 (\u03bc \u2264 0)' : m.P.toFixed(3)) : '\u2014');
+      rP.set(m.ok ? (st.mu <= 0 ? '1.00 (\u03bc \u2264 0)' : m.P.toFixed(3)) : '\u2014');
       rF.set(m.ok ? rs.frac.toFixed(3) : '\u2014');
       rX.set(m.ok ? m.xd.toFixed(3) : '0 이하 \u2014 N\u2080 가 문턱보다 크지 않다');
-      rT.set(st.mu <= 0 ? '\u03bc \u2264 0 이면 언젠가는 확실히 문턱에 닿는다'
-        : (m.Tmean ? '' : '근사는 기간을 못 박지 않은 \u2018언젠가\u2019의 확률'));
+      rT.set(m.ok ? (2 * st.mu * m.xd / st.s2).toFixed(2) : '\u2014');
 
       var A, B, C;
       if (narrow) {
-        A = { L: 48, R: w - 12, T: 24, B: h * 0.34 };
-        B = { L: 48, R: w - 12, T: h * 0.40 + 18, B: h * 0.70 };
-        C = { L: 14, R: w - 12, T: h * 0.76 + 10, B: h - 10 };
+        A = { L: 48, R: w - 12, T: 24, B: h * 0.32 };
+        B = { L: 48, R: w - 12, T: h * 0.38 + 14, B: h * 0.65 };
+        C = { L: 14, R: w - 12, T: h * 0.72 + 18, B: h - 26 };
       } else {
-        A = { L: 46, R: w * 0.40, T: 26, B: h * 0.74 };
-        B = { L: w * 0.47, R: w * 0.72, T: 26, B: h * 0.74 };
-        C = { L: w * 0.78, R: w - 10, T: 26, B: h * 0.74 };
+        A = { L: 46, R: w * 0.40, T: 26, B: h * 0.78 };
+        B = { L: w * 0.47, R: w * 0.72, T: 26, B: h * 0.78 };
+        C = { L: w * 0.78, R: w - 10, T: 26, B: h * 0.78 };
       }
 
       /* ── 왼쪽: 궤적 다발 ── */
@@ -239,7 +232,7 @@ Sims.register('mj-pva-bench', {
       var Pc = Math.min(1, m.P);
       seg(B.L, by(Pc), B.R, by(Pc), T.figViolet, 1.8, [7, 4]);
       txt('확산 근사 ' + (m.ok ? (st.mu <= 0 ? '1.00' : m.P.toFixed(2)) : '\u2014'),
-        B.R, by(Pc) - 7, { a: 'right', z: 11, c: T.figViolet, b: true });
+        B.L + 4, Pc > 0.92 ? by(Pc) + 15 : by(Pc) - 7, { z: 11, c: T.figViolet, b: true });
       txt('누적 준멸종 비율', B.L - 36, B.T - 10, { z: 11, c: T.figMuted });
       txt('시간 (년)', (B.L + B.R) / 2, B.B + 32, { a: 'center', z: 11, c: T.figMuted });
       txt('100년: ' + rs.frac.toFixed(3), bx(TEND), by(rs.cum[TEND]) - 8, { a: 'right', z: 11, c: T.figBlue, b: true });
@@ -251,27 +244,36 @@ Sims.register('mj-pva-bench', {
         txt('\u2018지금 설정 기록하기\u2019를', C.L, C.T + 42, { z: 11, c: T.figMuted });
         txt('누르면 여기에 쌓인다.', C.L, C.T + 58, { z: 11, c: T.figMuted });
       } else {
-        var rowH = Math.min(46, (C.B - C.T - 16) / records.length);
+        var avail = C.B - C.T - 30;
+        var rowH = Math.min(46, avail / records.length);
+        var tight = rowH < 42;
         for (var ri = 0; ri < records.length; ri++) {
           var rc = records[ri];
           var y0 = C.T + 16 + ri * rowH;
-          txt('\u03bc ' + rc.mu.toFixed(3) + ' \u00b7 \u03c3\u00b2 ' + rc.s2.toFixed(3), C.L, y0 + 10, { z: 11 });
-          txt('N\u2080 ' + rc.N0 + ' \u00b7 문턱 ' + rc.Nx, C.L, y0 + 24, { z: 11, c: T.figMuted });
-          var bw = (C.R - C.L) * rc.frac;
+          var bw = (C.R - C.L) * rc.frac, byy;
+          if (tight) {
+            txt('\u03bc ' + rc.mu.toFixed(3) + ' \u00b7 \u03c3\u00b2 ' + rc.s2.toFixed(3) +
+              ' \u00b7 N\u2080 ' + rc.N0 + ' \u00b7 문턱 ' + rc.Nx, C.L, y0 + 9, { z: 11 });
+            byy = y0 + 13;
+          } else {
+            txt('\u03bc ' + rc.mu.toFixed(3) + ' \u00b7 \u03c3\u00b2 ' + rc.s2.toFixed(3), C.L, y0 + 10, { z: 11 });
+            txt('N\u2080 ' + rc.N0 + ' \u00b7 문턱 ' + rc.Nx, C.L, y0 + 24, { z: 11, c: T.figMuted });
+            byy = y0 + 28;
+          }
           ctx.fillStyle = T.figSoftBlue;
-          ctx.fillRect(C.L, y0 + 28, bw, 9);
+          ctx.fillRect(C.L, byy, bw, 8);
           ctx.strokeStyle = T.figBlue; ctx.lineWidth = 1;
-          ctx.strokeRect(C.L, y0 + 28, Math.max(bw, 1), 9);
-          txt(rc.frac.toFixed(3), C.R, y0 + 24, { a: 'right', z: 11, c: T.figBlue, b: true });
+          ctx.strokeRect(C.L, byy, Math.max(bw, 1), 8);
+          txt(rc.frac.toFixed(3), C.R, y0 + (tight ? 9 : 24), { a: 'right', z: 11, c: T.figBlue, b: true });
         }
-        txt('막대 = 100년 안 준멸종 비율', C.L, C.B - 2, { z: 11, c: T.figMuted });
+        txt('막대 = 100년 안 준멸종 비율', C.L, C.B - 1, { z: 11, c: T.figMuted });
       }
 
       /* ── 아래 설명 ── */
       var note = (st.mu <= 0)
         ? '\u03bc \u2264 0 이면 변동이 아무리 작아도 언젠가는 문턱에 닿는다.'
         : '안전은 \u03bc/\u03c3\u00b2 와 x_d 의 곱으로 정해진다 \u2014 수를 늘리는 것과 흔들림을 줄이는 것을 견주어 보자.';
-      txt(note, narrow ? 14 : 46, h - 6, { z: 11, c: T.figMuted });
+      txt(note, narrow ? 14 : 46, h - 5, { z: 11, c: T.figMuted });
     }
 
     api.onResize(draw);
