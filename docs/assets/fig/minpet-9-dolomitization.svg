@@ -60,7 +60,8 @@
   <circle cx="279.93" cy="100.67" r="1.2" style="fill:var(--fig-accent);stroke:none"/>
   <circle cx="367.99" cy="100.15" r="1.2" style="fill:var(--fig-accent);stroke:none"/>
   <text x="155" y="95" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-ink)">고체 방해석 70</text>
-  <text x="325" y="95" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-ink)">공극 30</text>
+  <rect x="298.62" y="81.75" width="52.75" height="18.5" rx="2" style="fill:var(--fig-panel);stroke:none"/>
+  <text x="325" y="95.5" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-ink)">공극 30</text>
   <text x="36" y="168" text-anchor="start" style="font-size:12.5px;fill:var(--fig-muted)">치환 후</text>
   <rect x="36" y="176" width="207.74" height="34" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.6"/>
   <rect x="243.74" y="176" width="132.26" height="34" style="fill:var(--fig-soft-blue);stroke:var(--fig-accent);stroke-width:1.6"/>
@@ -131,7 +132,8 @@
   <circle cx="291.59" cy="196.22" r="1.2" style="fill:var(--fig-accent);stroke:none"/>
   <circle cx="280.55" cy="188.48" r="1.2" style="fill:var(--fig-accent);stroke:none"/>
   <text x="139.87" y="197" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-ink)">고체 백운석 61.1</text>
-  <text x="309.87" y="197" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-ink)">공극 38.9</text>
+  <rect x="276.25" y="183.75" width="67.25" height="18.5" rx="2" style="fill:var(--fig-panel);stroke:none"/>
+  <text x="309.87" y="197.5" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-ink)">공극 38.9</text>
   <line x1="36" y1="66" x2="36" y2="222" style="fill:none;stroke:var(--fig-line);stroke-width:1.0;stroke-dasharray:4 4"/>
   <line x1="376" y1="66" x2="376" y2="222" style="fill:none;stroke:var(--fig-line);stroke-width:1.0;stroke-dasharray:4 4"/>
   <rect x="243.74" y="74" width="30.26" height="34" style="fill:none;stroke:var(--fig-red);stroke-width:1.8;stroke-dasharray:4 3"/>
@@ -376,7 +378,6 @@
   <polygon points="420,28 443,56 420,84 397,56" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4" clip-path="url(#minpet-9-dolomitization-ts)"/>
   <polygon points="466,28 489,56 466,84 443,56" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4" clip-path="url(#minpet-9-dolomitization-ts)"/>
   <polygon points="466,40.6 478.65,56 466,71.4 453.35,56" style="fill:none;stroke:var(--fig-violet);stroke-width:0.9" clip-path="url(#minpet-9-dolomitization-ts)"/>
-  <polygon points="512,28 535,56 512,84 489,56" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4" clip-path="url(#minpet-9-dolomitization-ts)"/>
   <polygon points="558,28 581,56 558,84 535,56" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4" clip-path="url(#minpet-9-dolomitization-ts)"/>
   <polygon points="604,28 627,56 604,84 581,56" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4" clip-path="url(#minpet-9-dolomitization-ts)"/>
   <polygon points="604,40.6 616.65,56 604,71.4 591.35,56" style="fill:none;stroke:var(--fig-violet);stroke-width:0.9" clip-path="url(#minpet-9-dolomitization-ts)"/>
@@ -391,7 +392,6 @@
   <polygon points="535,56 558,84 535,112 512,84" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4" clip-path="url(#minpet-9-dolomitization-ts)"/>
   <polygon points="535,68.6 547.65,84 535,99.4 522.35,84" style="fill:none;stroke:var(--fig-violet);stroke-width:0.9" clip-path="url(#minpet-9-dolomitization-ts)"/>
   <polygon points="581,56 604,84 581,112 558,84" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4" clip-path="url(#minpet-9-dolomitization-ts)"/>
-  <polygon points="627,56 650,84 627,112 604,84" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4" clip-path="url(#minpet-9-dolomitization-ts)"/>
   <polygon points="673,56 696,84 673,112 650,84" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4" clip-path="url(#minpet-9-dolomitization-ts)"/>
   <polygon points="673,68.6 685.65,84 673,99.4 660.35,84" style="fill:none;stroke:var(--fig-violet);stroke-width:0.9" clip-path="url(#minpet-9-dolomitization-ts)"/>
   <polygon points="719,56 742,84 719,112 696,84" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4" clip-path="url(#minpet-9-dolomitization-ts)"/>
@@ -408,7 +408,6 @@
   <polygon points="397,112 420,140 397,168 374,140" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4" clip-path="url(#minpet-9-dolomitization-ts)"/>
   <polygon points="443,112 466,140 443,168 420,140" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4" clip-path="url(#minpet-9-dolomitization-ts)"/>
   <polygon points="443,124.6 455.65,140 443,155.4 430.35,140" style="fill:none;stroke:var(--fig-violet);stroke-width:0.9" clip-path="url(#minpet-9-dolomitization-ts)"/>
-  <polygon points="489,112 512,140 489,168 466,140" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4" clip-path="url(#minpet-9-dolomitization-ts)"/>
   <polygon points="535,112 558,140 535,168 512,140" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4" clip-path="url(#minpet-9-dolomitization-ts)"/>
   <polygon points="581,112 604,140 581,168 558,140" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4" clip-path="url(#minpet-9-dolomitization-ts)"/>
   <polygon points="581,124.6 593.65,140 581,155.4 568.35,140" style="fill:none;stroke:var(--fig-violet);stroke-width:0.9" clip-path="url(#minpet-9-dolomitization-ts)"/>
@@ -423,7 +422,6 @@
   <polygon points="558,140 581,168 558,196 535,168" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4" clip-path="url(#minpet-9-dolomitization-ts)"/>
   <polygon points="558,152.6 570.65,168 558,183.4 545.35,168" style="fill:none;stroke:var(--fig-violet);stroke-width:0.9" clip-path="url(#minpet-9-dolomitization-ts)"/>
   <polygon points="604,140 627,168 604,196 581,168" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4" clip-path="url(#minpet-9-dolomitization-ts)"/>
-  <polygon points="650,140 673,168 650,196 627,168" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4" clip-path="url(#minpet-9-dolomitization-ts)"/>
   <polygon points="696,140 719,168 696,196 673,168" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4" clip-path="url(#minpet-9-dolomitization-ts)"/>
   <polygon points="696,152.6 708.65,168 696,183.4 683.35,168" style="fill:none;stroke:var(--fig-violet);stroke-width:0.9" clip-path="url(#minpet-9-dolomitization-ts)"/>
   <polygon points="742,140 765,168 742,196 719,168" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4" clip-path="url(#minpet-9-dolomitization-ts)"/>
@@ -440,7 +438,6 @@
   <polygon points="420,196 443,224 420,252 397,224" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4" clip-path="url(#minpet-9-dolomitization-ts)"/>
   <polygon points="466,196 489,224 466,252 443,224" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4" clip-path="url(#minpet-9-dolomitization-ts)"/>
   <polygon points="466,208.6 478.65,224 466,239.4 453.35,224" style="fill:none;stroke:var(--fig-violet);stroke-width:0.9" clip-path="url(#minpet-9-dolomitization-ts)"/>
-  <polygon points="512,196 535,224 512,252 489,224" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4" clip-path="url(#minpet-9-dolomitization-ts)"/>
   <polygon points="558,196 581,224 558,252 535,224" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4" clip-path="url(#minpet-9-dolomitization-ts)"/>
   <polygon points="604,196 627,224 604,252 581,224" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4" clip-path="url(#minpet-9-dolomitization-ts)"/>
   <polygon points="604,208.6 616.65,224 604,239.4 591.35,224" style="fill:none;stroke:var(--fig-violet);stroke-width:0.9" clip-path="url(#minpet-9-dolomitization-ts)"/>
@@ -455,7 +452,6 @@
   <polygon points="535,224 558,252 535,280 512,252" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4" clip-path="url(#minpet-9-dolomitization-ts)"/>
   <polygon points="535,236.6 547.65,252 535,267.4 522.35,252" style="fill:none;stroke:var(--fig-violet);stroke-width:0.9" clip-path="url(#minpet-9-dolomitization-ts)"/>
   <polygon points="581,224 604,252 581,280 558,252" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4" clip-path="url(#minpet-9-dolomitization-ts)"/>
-  <polygon points="627,224 650,252 627,280 604,252" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4" clip-path="url(#minpet-9-dolomitization-ts)"/>
   <polygon points="673,224 696,252 673,280 650,252" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4" clip-path="url(#minpet-9-dolomitization-ts)"/>
   <polygon points="673,236.6 685.65,252 673,267.4 660.35,252" style="fill:none;stroke:var(--fig-violet);stroke-width:0.9" clip-path="url(#minpet-9-dolomitization-ts)"/>
   <polygon points="719,224 742,252 719,280 696,252" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4" clip-path="url(#minpet-9-dolomitization-ts)"/>
@@ -472,7 +468,6 @@
   <polygon points="397,280 420,308 397,336 374,308" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4" clip-path="url(#minpet-9-dolomitization-ts)"/>
   <polygon points="443,280 466,308 443,336 420,308" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4" clip-path="url(#minpet-9-dolomitization-ts)"/>
   <polygon points="443,292.6 455.65,308 443,323.4 430.35,308" style="fill:none;stroke:var(--fig-violet);stroke-width:0.9" clip-path="url(#minpet-9-dolomitization-ts)"/>
-  <polygon points="489,280 512,308 489,336 466,308" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4" clip-path="url(#minpet-9-dolomitization-ts)"/>
   <polygon points="535,280 558,308 535,336 512,308" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4" clip-path="url(#minpet-9-dolomitization-ts)"/>
   <polygon points="581,280 604,308 581,336 558,308" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4" clip-path="url(#minpet-9-dolomitization-ts)"/>
   <polygon points="581,292.6 593.65,308 581,323.4 568.35,308" style="fill:none;stroke:var(--fig-violet);stroke-width:0.9" clip-path="url(#minpet-9-dolomitization-ts)"/>
@@ -480,12 +475,12 @@
   <polygon points="673,280 696,308 673,336 650,308" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4" clip-path="url(#minpet-9-dolomitization-ts)"/>
   <polygon points="719,280 742,308 719,336 696,308" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4" clip-path="url(#minpet-9-dolomitization-ts)"/>
   <polygon points="719,292.6 731.65,308 719,323.4 706.35,308" style="fill:none;stroke:var(--fig-violet);stroke-width:0.9" clip-path="url(#minpet-9-dolomitization-ts)"/>
-  <circle cx="498" cy="134" r="16" style="fill:none;stroke:var(--fig-muted);stroke-width:1.6;stroke-dasharray:5 4" clip-path="url(#minpet-9-dolomitization-ts)"/>
-  <circle cx="498" cy="134" r="25" style="fill:none;stroke:var(--fig-muted);stroke-width:1.6;stroke-dasharray:5 4" clip-path="url(#minpet-9-dolomitization-ts)"/>
-  <circle cx="498" cy="134" r="34" style="fill:none;stroke:var(--fig-muted);stroke-width:1.6;stroke-dasharray:5 4" clip-path="url(#minpet-9-dolomitization-ts)"/>
-  <circle cx="616" cy="194" r="16" style="fill:none;stroke:var(--fig-muted);stroke-width:1.6;stroke-dasharray:5 4" clip-path="url(#minpet-9-dolomitization-ts)"/>
-  <circle cx="616" cy="194" r="25" style="fill:none;stroke:var(--fig-muted);stroke-width:1.6;stroke-dasharray:5 4" clip-path="url(#minpet-9-dolomitization-ts)"/>
-  <circle cx="616" cy="194" r="34" style="fill:none;stroke:var(--fig-muted);stroke-width:1.6;stroke-dasharray:5 4" clip-path="url(#minpet-9-dolomitization-ts)"/>
+  <circle cx="498" cy="134" r="16" style="fill:none;stroke:var(--fig-ink);stroke-width:1.9;stroke-dasharray:5 4" clip-path="url(#minpet-9-dolomitization-ts)"/>
+  <circle cx="498" cy="134" r="25" style="fill:none;stroke:var(--fig-ink);stroke-width:1.9;stroke-dasharray:5 4" clip-path="url(#minpet-9-dolomitization-ts)"/>
+  <circle cx="498" cy="134" r="34" style="fill:none;stroke:var(--fig-ink);stroke-width:1.9;stroke-dasharray:5 4" clip-path="url(#minpet-9-dolomitization-ts)"/>
+  <circle cx="616" cy="194" r="16" style="fill:none;stroke:var(--fig-ink);stroke-width:1.9;stroke-dasharray:5 4" clip-path="url(#minpet-9-dolomitization-ts)"/>
+  <circle cx="616" cy="194" r="25" style="fill:none;stroke:var(--fig-ink);stroke-width:1.9;stroke-dasharray:5 4" clip-path="url(#minpet-9-dolomitization-ts)"/>
+  <circle cx="616" cy="194" r="34" style="fill:none;stroke:var(--fig-ink);stroke-width:1.9;stroke-dasharray:5 4" clip-path="url(#minpet-9-dolomitization-ts)"/>
   <line x1="522" y1="110" x2="548" y2="44" style="fill:none;stroke:var(--fig-red);stroke-width:1.3"/>
   <text x="550" y="40" text-anchor="start" style="font-size:12.5px;fill:var(--fig-red);font-weight:600">잔재 조직 — 원래 우이드 윤곽</text>
   <rect x="420" y="56" width="286" height="230" style="fill:none;stroke:var(--fig-line);stroke-width:1.4"/>

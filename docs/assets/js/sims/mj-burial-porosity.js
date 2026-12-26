@@ -1,12 +1,11 @@
 /* 광물·암석학 9: 매몰 깊이에 따른 공극률 변화.
    압밀만: n_c(z) = n0 e^(−cz).   교결: z_c 보다 깊어진 뒤 깊이 1 km 당 r(부피비)씩 공극을 메운다.
    현재 공극률 n(z) = max(0, n_c(z) − r·(z − z_c)).
-   박편 칸: 육방 격자 위의 원 입자. 고체 부피비 (1 − n_c) 에 맞춰 격자 간격 d 를 정하므로
-   묻힐수록 입자가 가까워지고, d/2R 가 줄면서 점 접촉 → 긴 접촉 → 오목볼록 접촉으로 바뀐다.
-   교결물 테두리 두께 t 는 더해진 넓이가 교결 부피비와 같아지도록 t = R(√(1 + f_cem/f_sol) − 1). */
+   박편 칸: 고정된 무작위 원 채우기의 반지름을 g 배 해, 칸에서 입자가 덮는 넓이비가 고체 부피비 (1 − n_c),
+   교결물까지 덮는 넓이비가 (1 − n) 이 되게 한다. 접촉 이름은 본문의 대략적인 공극률 38·28·18·10 % 를 갈라 정한다. */
 Sims.register('mj-burial-porosity', {
   title: '묻히면 공극은 어떻게 줄어드는가 — 압밀과 교결',
-  caption: '암석 종류를 고르면 초기 공극률 n₀ 와 감쇠 상수 c 가 함께 바뀐다. 왼쪽 그래프의 파선은 압밀만 적용한 곡선 n = n₀e^(−cz) 이고 실선은 교결까지 더한 곡선이다. 두 곡선의 사이가 교결이 가져간 몫이다. 오른쪽 칸은 같은 깊이의 박편 모식으로, 깊이를 끌면 입자가 가까워지며 접촉이 점 접촉 → 긴 접촉 → 오목볼록 접촉으로 바뀌고 교결이 시작되는 깊이 z_c 를 지나면 틈이 교결물로 메워진다. 입자 모양과 격자는 모식이며, 실제 사암은 입자 크기가 고르지 않고 압력 용해가 자리마다 다르게 일어난다. 교결을 깊이에 비례하는 일정한 속도로 둔 것도 어림이다 — 실제로는 온도와 유체의 흐름에 따라 들쭉날쭉하다.',
+  caption: '암석 종류를 고르면 초기 공극률 n₀ 와 감쇠 상수 c 가 함께 바뀐다. 왼쪽 그래프의 파선은 압밀만 적용한 곡선 n = n₀e^(−cz) 이고 실선은 교결까지 더한 곡선이다. 두 곡선의 사이가 교결이 가져간 몫이다. 오른쪽 칸은 같은 깊이의 박편 모식으로, 깊이를 끌면 입자가 가까워지며 접촉이 점 접촉 → 긴 접촉 → 오목볼록 접촉 → 봉합 접촉으로 바뀌고 교결이 시작되는 깊이 z_c 를 지나면 틈이 교결물로 메워진다. 접촉 이름은 교결 전 공극률로 가른 어림이고, 이암도 같은 원으로 그린 모식이다. 실제 사암은 입자 크기가 고르지 않고 압력 용해가 자리마다 다르게 일어난다. 교결을 깊이에 비례하는 일정한 속도로 둔 것도 어림이다 — 실제로는 온도와 유체의 흐름에 따라 들쭉날쭉하다.',
   init: function (api) {
     var ROCK = { sand: { n0: 0.49, c: 0.27, nm: '사암' }, mud: { n0: 0.63, c: 0.51, nm: '이암' }, carb: { n0: 0.70, c: 0.52, nm: '탄산염 이암' } };
     var s = { rock: 'sand', n0: 0.49, c: 0.27, zc: 2.0, rate: 1.5, z: 3.0 };
@@ -89,10 +88,10 @@ Sims.register('mj-burial-porosity', {
         ctx.strokeStyle = T.figPanel; ctx.lineWidth = 2; ctx.stroke();
       });
       ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left'; ctx.fillStyle = T.figPanel;
-      ctx.globalAlpha = 0.85; ctx.fillRect(Lx + 6, B - 40, 132, 34); ctx.globalAlpha = 1;
+      ctx.globalAlpha = 0.85; ctx.fillRect(R - 112, B - 40, 108, 34); ctx.globalAlpha = 1;
       [[T.figMuted, '압밀만', [6, 4]], [T.figAccent, '압밀 + 교결', null]].forEach(function (e, i) {
-        ctx.strokeStyle = e[0]; ctx.lineWidth = 2.4; ctx.setLineDash(e[2] || []); ctx.beginPath(); ctx.moveTo(Lx + 12, B - 28 + i * 15); ctx.lineTo(Lx + 34, B - 28 + i * 15); ctx.stroke(); ctx.setLineDash([]);
-        ctx.fillStyle = T.figInk; ctx.fillText(e[1], Lx + 40, B - 24 + i * 15);
+        ctx.strokeStyle = e[0]; ctx.lineWidth = 2.4; ctx.setLineDash(e[2] || []); ctx.beginPath(); ctx.moveTo(R - 106, B - 28 + i * 15); ctx.lineTo(R - 84, B - 28 + i * 15); ctx.stroke(); ctx.setLineDash([]);
+        ctx.fillStyle = T.figInk; ctx.fillText(e[1], R - 78, B - 24 + i * 15);
       });
     }
 
@@ -175,6 +174,7 @@ Sims.register('mj-burial-porosity', {
             var dth = Math.atan2(Math.sin(th - na), Math.cos(th - na));
             if (Math.abs(dth) >= Math.PI / 2) continue;
             var lim;
+            if (kind === '오목볼록 접촉' && G.p && !O.p) continue;
             if (kind === '오목볼록 접촉' && !G.p && O.p) {
               var cp = Math.cos(dth), disc = dd * dd * cp * cp - (dd * dd - Rj * Rj);
               lim = disc > 0 ? dd * cp - Math.sqrt(disc) : R;

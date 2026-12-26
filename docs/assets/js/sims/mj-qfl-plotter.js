@@ -5,7 +5,7 @@
    구역 경계는 본문 표를 직선으로 옮긴 모식이며 자료집마다 조금씩 다르다. */
 Sims.register('mj-qfl-plotter', {
   title: 'QFL·QmFLt 삼각도에 조성을 찍어 보기',
-  caption: '점 세기 결과 네 수를 넣으면 왼쪽 QFL 삼각도와 오른쪽 QmFLt 삼각도에 점이 함께 찍힌다. 오른쪽 삼각도의 속 빈 점은 같은 자료를 QFL 로 센 자리이고, 속이 찬 점은 처트와 다결정 석영을 Lt 로 옮긴 자리다. 둘을 잇는 흐린 선이 길수록 그 사암에 처트·다결정 석영이 많다는 뜻이다. 아래에는 다시 계산한 백분율과 이항 분포로 구한 표준 오차 √(p(1−p)/N) 를 적는다 — 점을 400 개 셌을 때 50 % 근처의 표준 오차는 2.5 %p 쯤이므로, 그보다 작은 차이로 기원지를 가르는 것은 무리다. 구역 경계는 본문 표를 직선으로 옮긴 모식이고 자료집마다 조금씩 다르며, 판별은 확률적 경향이지 결정론적 규칙이 아니다.',
+  caption: '점 세기 결과 네 수를 넣으면 왼쪽 QFL 삼각도와 오른쪽 QmFLt 삼각도에 점이 함께 찍힌다. 오른쪽 삼각도의 속 빈 점은 같은 자료를 QFL 로 센 자리이고, 속이 찬 점은 처트와 다결정 석영을 Lt 로 옮긴 자리다. 둘을 잇는 파선이 길수록 그 사암에 처트·다결정 석영이 많다는 뜻이다. 아래에는 다시 계산한 백분율과 이항 분포로 구한 표준 오차 √(p(1−p)/N) 를 적는다 — 점을 400 개 셌을 때 50 % 근처의 표준 오차는 2.5 %p 쯤이므로, 그보다 작은 차이로 기원지를 가르는 것은 무리다. 구역 경계는 본문 표를 직선으로 옮긴 모식이고 자료집마다 조금씩 다르며, 판별은 확률적 경향이지 결정론적 규칙이 아니다.',
   init: function (api) {
     var s = { qm: 180, qp: 110, f: 20, l: 90 };
     var FIELDS = [
@@ -15,7 +15,7 @@ Sims.register('mj-qfl-plotter', {
       { nm: '절개된 마그마호', pts: [[50, 50, 0], [50, 0, 50], [0, 50, 50], [0, 100, 0]], k: 'figSoftGreen', e: 'figGreen' },
       { nm: '절개 안 된 마그마호', pts: [[50, 0, 50], [0, 50, 50], [0, 0, 100]], k: 'figSoftViolet', e: 'figViolet' }
     ];
-    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.6 : 0.47; }, label: 'QFL 삼각도와 QmFLt 삼각도에 찍힌 조성' });
+    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 2.05 : 0.47; }, label: 'QFL 삼각도와 QmFLt 삼각도에 찍힌 조성' });
     var ctx = cv.ctx;
     var rN = api.readout('골격 점수 N '), rQfl = api.readout('QFL '), rQmflt = api.readout('QmFLt ');
     var rSe = api.readout('표준 오차 '), rField = api.readout('든 구역 ');
@@ -96,8 +96,8 @@ Sims.register('mj-qfl-plotter', {
     function draw() {
       var T = api.tokens(); ctx.clearRect(0, 0, cv.w, cv.h);
       var w = cv.w, h = cv.h, narrow = w < 560;
-      var side = narrow ? Math.min(w - 40, (h - 80) / 1.08) : Math.min((w - 150) / 2, (h - 95) / 0.866);
-      var ytop = 40, y2 = narrow ? ytop + side * 0.866 + 60 : ytop;
+      var side = narrow ? Math.min(w - 40, (h - 165) / 1.732) : Math.min((w - 150) / 2, (h - 95) / 0.866);
+      var ytop = 40, y2 = narrow ? ytop + side * 0.866 + 80 : ytop;
       var cx1 = narrow ? w / 2 : w * 0.265, cx2 = narrow ? w / 2 : w * 0.735;
       var P1 = tri(T, cx1, ytop, side, ['Q', 'F', 'L'], 'QFL — 처트를 Q 로');
       var P2 = tri(T, cx2, y2, side, ['Qm', 'F', 'Lt'], 'QmFLt — 처트를 Lt 로');
