@@ -194,8 +194,8 @@ Sims.register('mj-delay-oscillation', {
     function drawTS(T, X, Y, W, H) {
       panel(T, X, Y, W, H, '개체 수의 시간 변화  —  ' + MODELS[par.m]);
       var pl = X + 52, pr = X + W - 10, pt = Y + 24, pb = Y + H - 34;
-      function fmt(v) {
-        var u = hi >= 1e6 ? 1e6 : hi >= 1e4 ? 1e3 : 1, sfx = u === 1e6 ? 'M' : u === 1e3 ? 'k' : '';
+      function fmt(v, top) {
+        var u = top >= 1e6 ? 1e6 : top >= 1e4 ? 1e3 : 1, sfx = u === 1e6 ? 'M' : u === 1e3 ? 'k' : '';
         var q = v / u;
         return (u > 1 && q < 100 && q !== Math.round(q) ? q.toFixed(1) : String(Math.round(q))) + sfx;
       }
@@ -212,7 +212,7 @@ Sims.register('mj-delay-oscillation', {
         if (S.log && (v < S.lo || v > S.hi)) return;
         var yy = S.f(v);
         if (yy < pt - 1 || yy > pb + 1) return;
-        ctx.fillText(fmt(v), pl - 5, yy + 4);
+        ctx.fillText(fmt(v, S.hi), pl - 5, yy + 4);
       });
       ctx.textAlign = 'center';
       var nt = 5;
