@@ -160,7 +160,7 @@ Sims.register('mj-silicate-polymerization', {
       cx /= n; cy /= n; cz /= n;
       var rad = 0;
       B.O.forEach(function (o) { rad = Math.max(rad, Math.hypot(o.p[0] - cx, o.p[1] - cy, o.p[2] - cz)); });
-      var f = 3.0 / (rad || 1);
+      var f = (B.tets.length <= 2 ? 2.1 : 2.6) / (rad || 1);        // 작은 무리는 앞뒤 원근으로 넘치지 않게
       B.O.forEach(function (o) { o.q = [(o.p[0] - cx) * f, (o.p[1] - cy) * f, (o.p[2] - cz) * f]; });
       B.tets.forEach(function (t) { t.q = [(t.si[0] - cx) * f, (t.si[1] - cy) * f, (t.si[2] - cz) * f]; });
       B.f = f;
@@ -169,13 +169,13 @@ Sims.register('mj-silicate-polymerization', {
 
     var MINUS = '\u2212';
     var info = {
-      island: { name: '섬', full: '섬규산염', b: 0, bt: '0', ratio: '1 : 4', unit: '(SiO\u2084)\u2074\u207B', cat: 2.0, ex: '감람석 · 석류석', cl: '없음 · 불량', hd: '6.5~7.5' },
-      soro: { name: '조', full: '조규산염', b: 1, bt: '1', ratio: '1 : 3.5', unit: '(Si\u2082O\u2087)\u2076\u207B', cat: 1.5, ex: '녹렴석 · 이극석', cl: '1방향', hd: '6~7' },
-      ring: { name: '고리', full: '고리규산염', b: 2, bt: '2 (닫힌 고리)', ratio: '1 : 3', unit: '(Si\u2086O\u2081\u2088)\u00B9\u00B2\u207B', cat: 1.0, ex: '녹주석 · 전기석', cl: '불량', hd: '7~8' },
-      single: { name: '홑사슬', full: '홑사슬 규산염', b: 2, bt: '2 (끝없는 사슬)', ratio: '1 : 3', unit: '(SiO\u2083)\u00B2\u207B', cat: 1.0, ex: '휘석', cl: '2방향 87° · 93°', hd: '5~6' },
-      double: { name: '겹사슬', full: '겹사슬 규산염', b: 2.5, bt: '2 와 3 (평균 2.5)', ratio: '1 : 2.75', unit: '(Si\u2084O\u2081\u2081)\u2076\u207B', cat: 0.75, ex: '각섬석', cl: '2방향 56° · 124°', hd: '5~6' },
-      sheet: { name: '판', full: '판규산염', b: 3, bt: '3', ratio: '1 : 2.5', unit: '(Si\u2082O\u2085)\u00B2\u207B', cat: 0.5, ex: '운모 · 점토 · 활석', cl: '1방향 완전', hd: '1~3' },
-      frame: { name: '그물', full: '그물규산염', b: 4, bt: '4', ratio: '1 : 2', unit: 'SiO\u2082', cat: 0.0, ex: '석영 · 장석 · 비석', cl: '석영 없음 · 장석 2방향', hd: '6~7' },
+      island: { name: '섬', full: '섬규산염', b: 0, bt: '0', ratio: '1 : 4', unit: '(SiO\u2084)\u2074\u207B', cat: 2.0, ex: '감람석 · 석류석', cl: '없음 · 불량', hd: '6.5~7.5', sg: '3.2~4.7' },
+      soro: { name: '조', full: '조규산염', b: 1, bt: '1', ratio: '1 : 3.5', unit: '(Si\u2082O\u2087)\u2076\u207B', cat: 1.5, ex: '녹렴석 · 이극석', cl: '1방향', hd: '녹렴석 6~7', sg: '3.3~3.6' },
+      ring: { name: '고리', full: '고리규산염', b: 2, bt: '2 (닫힌 고리)', ratio: '1 : 3', unit: '(Si\u2086O\u2081\u2088)\u00B9\u00B2\u207B', cat: 1.0, ex: '녹주석 · 전기석', cl: '불량', hd: '7~8', sg: '2.6~3.3' },
+      single: { name: '홑사슬', full: '홑사슬 규산염', b: 2, bt: '2 (끝없는 사슬)', ratio: '1 : 3', unit: '(SiO\u2083)\u00B2\u207B', cat: 1.0, ex: '휘석', cl: '2방향 87° · 93°', hd: '5~6', sg: '3.2~3.6' },
+      double: { name: '겹사슬', full: '겹사슬 규산염', b: 2.5, bt: '2 와 3 (평균 2.5)', ratio: '1 : 2.75', unit: '(Si\u2084O\u2081\u2081)\u2076\u207B', cat: 0.75, ex: '각섬석', cl: '2방향 56° · 124°', hd: '5~6', sg: '2.9~3.6' },
+      sheet: { name: '판', full: '판규산염', b: 3, bt: '3', ratio: '1 : 2.5', unit: '(Si\u2082O\u2085)\u00B2\u207B', cat: 0.5, ex: '운모 · 점토 · 활석', cl: '1방향 완전', hd: '1~3', sg: '2.6~3.3' },
+      frame: { name: '그물', full: '그물규산염', b: 4, bt: '4', ratio: '1 : 2', unit: 'SiO\u2082', cat: 0.0, ex: '석영 · 장석 · 비석', cl: '석영 없음 · 장석 2방향', hd: '석영 7 · 장석 6~6.5', sg: '2.0~2.8' },
     };
     var order = ['island', 'soro', 'ring', 'single', 'double', 'sheet', 'frame'];
     var state = { kind: 'ring', faces: true };
@@ -221,7 +221,7 @@ Sims.register('mj-silicate-polymerization', {
       c.strokeStyle = T.figLine; c.lineWidth = 1; c.strokeRect(0.5, 0.5, W - 1, H - 1);
       c.font = '600 13px ' + T.fontBody;
       c.fillStyle = T.figInk; c.textAlign = 'center'; c.textBaseline = 'alphabetic';
-      c.fillText('사면체 하나를 채우는 데 필요한 2가 양이온 수 = (4 ' + MINUS + ' b) / 2', W / 2, 20);
+      c.fillText((W < 420 ? '사면체당 2가 양이온 수 = (4 ' : '사면체 하나를 채우는 데 필요한 2가 양이온 수 = (4 ') + MINUS + ' b) / 2', W / 2, 20);
       var pad = 16, top = 32, botLab = 34;
       var bw = (W - pad * 2) / order.length;
       var base = H - botLab, hmax = base - top - 16;
@@ -264,7 +264,7 @@ Sims.register('mj-silicate-polymerization', {
       rKind.set(I.full); rB.set(I.bt); rRatio.set(I.ratio); rUnit.set(I.unit);
       rCharge.set(I.b === 4 ? '0' : MINUS + (4 - I.b));
       rCat.set(I.cat.toFixed(2) + ' 개');
-      rEx.set(I.ex + ' (쪼개짐 ' + I.cl + ', 굳기 ' + I.hd + ')');
+      rEx.set(I.ex + ' (쪼개짐 ' + I.cl + ', 굳기 ' + I.hd + ', 무리의 비중 약 ' + I.sg + ')');
       S.redraw(); drawBars();
     }
 

@@ -1,8 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 506" role="img" aria-labelledby="t-minpet-3-feldspar-ternary d-minpet-3-feldspar-ternary">
   <title id="t-minpet-3-feldspar-ternary">그림 광물·암석학 3-2 장석의 삼성분 도표 — Or·Ab·An 과 두 고용체 계열</title>
-  <desc id="d-minpet-3-feldspar-ternary">정삼각형의 세 꼭짓점이 끝원 Or·Ab·An 이다. 아래 변을 따라 사장석 계열이, 왼쪽 변을 따라 알칼리 장석 계열이 굵은 띠로 놓이고, 점 무늬를 채운 가운데 위쪽은 고온에서만 섞이는 자리다. ●로 찍은 점은 읽는 법을 보이려고 고른 보기 조성(An 45 · Ab 50 · Or 5)이며, 세 변과 나란한 보조선 셋으로 성분비를 읽는다. 예제에서 다루는 조성과는 다른 점이다.</desc>
-  <defs><pattern id="minpet-3-feldspar-ternary-mix" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="4.0" cy="4.0" r="1.7" style="fill:var(--fig-violet)"/></pattern></defs>
-  <polygon points="243.00,114.21 130.80,308.55 233.10,325.70 335.40,274.25" style="fill:url(#minpet-3-feldspar-ternary-mix);stroke:var(--fig-violet);stroke-width:1.6;stroke-linejoin:round;stroke-dasharray:5 4" />
+  <desc id="d-minpet-3-feldspar-ternary">정삼각형의 세 꼭짓점이 끝원 Or·Ab·An 이다. 아래 변을 따라 사장석 계열이, 왼쪽 변을 따라 알칼리 장석 계열이 굵은 띠로 놓이고, 빗금 친 알칼리 장석 띠의 가운데는 고온에서만 한 상으로 섞이고 상온에서는 두 상으로 갈라진다. 점 무늬를 채운 안쪽은 섞이지 않는 간극이며 경계는 모식이다. ●로 찍은 점은 읽는 법을 보이려고 고른 보기 조성(An 45 · Ab 50 · Or 5)이며, 세 변과 나란한 보조선 셋으로 성분비를 읽는다. 예제에서 다루는 조성과는 다른 점이다.</desc>
+  <defs><pattern id="minpet-3-feldspar-ternary-mix" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="4.0" cy="4.0" r="1.5" style="fill:var(--fig-violet)"/></pattern><pattern id="minpet-3-feldspar-ternary-hot" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(20)"><line x1="0" y1="0" x2="0" y2="6" style="stroke:var(--fig-red);stroke-width:1.3"/></pattern></defs>
+  <polygon points="246.30,137.07 218.25,185.66 191.85,242.82 173.70,297.12 167.10,342.84 198.45,362.85 257.85,374.28 325.50,382.85 384.90,388.57 403.05,391.43 251.25,128.50" style="fill:url(#minpet-3-feldspar-ternary-mix);stroke:none;stroke-width:0;stroke-linejoin:round" />
+  <path d="M 251.2 128.5 L 246.3 137.1 L 218.2 185.7 L 191.9 242.8 L 173.7 297.1 L 167.1 342.8 L 198.4 362.8 L 257.9 374.3 L 325.5 382.9 L 384.9 388.6 L 403.1 391.4" style="fill:none;stroke:var(--fig-violet);stroke-width:1.6;stroke-dasharray:5 4" />
+  <polygon points="223.20,148.51 233.10,154.22 214.95,185.66 188.55,242.82 170.40,297.12 157.20,342.84 117.60,365.71 97.80,365.71" style="fill:url(#minpet-3-feldspar-ternary-hot);stroke:var(--fig-red);stroke-width:1.4;stroke-linejoin:round" />
   <line x1="94.50" y1="371.42" x2="391.50" y2="371.42" style="stroke:var(--fig-line);stroke-width:0.7"/>
   <line x1="226.50" y1="142.79" x2="375.00" y2="400.00" style="stroke:var(--fig-line);stroke-width:0.7"/>
   <line x1="259.50" y1="142.79" x2="111.00" y2="400.00" style="stroke:var(--fig-line);stroke-width:0.7"/>
@@ -32,15 +34,16 @@
   <line x1="391.50" y1="371.42" x2="375.00" y2="400.00" style="stroke:var(--fig-line);stroke-width:0.7"/>
   <polygon points="243.00,114.21 78.00,400.00 408.00,400.00" style="fill:none;stroke:var(--fig-ink);stroke-width:2.2;stroke-linejoin:round" />
   <line x1="90.00" y1="392.00" x2="396.00" y2="392.00" style="stroke:var(--fig-green);stroke-width:7;stroke-linecap:round"/>
-  <line x1="93.26" y1="393.57" x2="245.06" y2="130.64" style="stroke:var(--fig-amber);stroke-width:7;stroke-linecap:round"/>
+  <line x1="75.94" y1="383.57" x2="227.74" y2="120.64" style="stroke:var(--fig-amber);stroke-width:7;stroke-linecap:round"/>
   <text x="243.00" y="86.21" text-anchor="middle" style="font-size:16px;fill:var(--fig-ink);font-weight:700" >Or</text>
   <text x="243.00" y="103.21" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-muted)" >KAlSi₃O₈</text>
   <text x="78.00" y="422.00" text-anchor="middle" style="font-size:16px;fill:var(--fig-ink);font-weight:700" >Ab</text>
   <text x="78.00" y="440.00" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-muted)" >NaAlSi₃O₈</text>
   <text x="408.00" y="422.00" text-anchor="middle" style="font-size:16px;fill:var(--fig-ink);font-weight:700" >An</text>
   <text x="408.00" y="440.00" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-muted)" >CaAl₂Si₂O₈</text>
-  <rect x="168.40" y="225.96" width="136.00" height="26.00" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-violet);stroke-width:1.2" />
-  <text x="236.40" y="243.96" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-violet)" >고온에서만 섞인다</text>
+  <text x="146.30" y="210.81" text-anchor="end" style="font-size:12.5px;fill:var(--fig-red)" >고온에서만</text>
+  <text x="146.30" y="227.81" text-anchor="end" style="font-size:12.5px;fill:var(--fig-red)" >한 상으로 섞인다</text>
+  <line x1="150.30" y1="222.81" x2="186.30" y2="226.81" style="stroke:var(--fig-red);stroke-width:1.2"/>
   <line x1="86.25" y1="385.71" x2="399.75" y2="385.71" style="stroke:var(--fig-red);stroke-width:1.6;stroke-dasharray:6 4"/>
   <line x1="160.50" y1="257.11" x2="243.00" y2="400.00" style="stroke:var(--fig-red);stroke-width:1.6;stroke-dasharray:6 4"/>
   <line x1="317.25" y1="242.82" x2="226.50" y2="400.00" style="stroke:var(--fig-red);stroke-width:1.6;stroke-dasharray:6 4"/>
@@ -49,6 +52,9 @@
   <rect x="276.75" y="313.71" width="152.00" height="38.00" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-red);stroke-width:1.2" />
   <text x="352.75" y="331.71" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-red)" >보기 조성</text>
   <text x="352.75" y="347.71" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-red)" >An 45 · Ab 50 · Or 5</text>
+  <rect x="190.90" y="233.11" width="124.00" height="42.00" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-violet);stroke-width:1.2" />
+  <text x="252.90" y="251.11" text-anchor="middle" style="font-size:13px;fill:var(--fig-violet);font-weight:600" >섞임 간극</text>
+  <text x="252.90" y="268.11" text-anchor="middle" style="font-size:12px;fill:var(--fig-violet)" >두 상으로 갈라진다</text>
   <rect x="466.00" y="62.00" width="244.00" height="184.00" rx="9" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1.2" />
   <text x="588.00" y="86.00" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:600" >읽는 법 — 변과 나란한 선</text>
   <text x="478.00" y="112.00" text-anchor="start" style="font-size:12.5px;fill:var(--fig-ink)" >① 밑변(Ab–An)과 나란한 선 위:</text>
@@ -59,17 +65,17 @@
   <text x="492.00" y="215.00" text-anchor="start" style="font-size:12.5px;fill:var(--fig-accent)" >→ An 성분비가 일정</text>
   <text x="588.00" y="236.00" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-ink)" >세 성분비의 합은 언제나 100 %</text>
   <rect x="466.00" y="262.00" width="244.00" height="126.00" rx="9" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.2" />
-  <text x="588.00" y="286.00" text-anchor="middle" style="font-size:13.5px;fill:var(--fig-ink);font-weight:600" >가운데와 위쪽이 비어 있는 까닭</text>
+  <text x="588.00" y="286.00" text-anchor="middle" style="font-size:13.5px;fill:var(--fig-ink);font-weight:600" >안쪽이 비어 있는 까닭</text>
   <text x="478.00" y="310.00" text-anchor="start" style="font-size:12.5px;fill:var(--fig-ink)" >K⁺(8배위 약 1.51 Å)와 Ca²⁺(약 1.12 Å)의</text>
-  <text x="478.00" y="330.00" text-anchor="start" style="font-size:12.5px;fill:var(--fig-ink)" >크기 차이가 너무 커서, K 가 많은 장석에는</text>
-  <text x="478.00" y="350.00" text-anchor="start" style="font-size:12.5px;fill:var(--fig-ink)" >An 이 거의 들어가지 못한다. 그래서 조성이</text>
-  <text x="478.00" y="370.00" text-anchor="start" style="font-size:12.5px;fill:var(--fig-ink)" >두 변 근처에만 모인다.</text>
+  <text x="478.00" y="330.00" text-anchor="start" style="font-size:12.5px;fill:var(--fig-ink)" >크기 차이가 너무 커서, K 가 많은</text>
+  <text x="478.00" y="350.00" text-anchor="start" style="font-size:12.5px;fill:var(--fig-ink)" >장석에는 An 이 거의 들어가지 못한다.</text>
+  <text x="478.00" y="370.00" text-anchor="start" style="font-size:12.5px;fill:var(--fig-ink)" >그래서 조성이 두 변 근처에만 모인다.</text>
   <text x="360.00" y="30.00" text-anchor="middle" style="font-size:15.5px;fill:var(--fig-ink);font-weight:600" >장석의 삼성분 도표 — 끝원 셋과 두 고용체 계열</text>
   <line x1="30.00" y1="462.00" x2="62.00" y2="462.00" style="stroke:var(--fig-amber);stroke-width:6;stroke-linecap:round"/>
   <text x="68.00" y="466.00" text-anchor="start" style="font-size:12.5px;fill:var(--fig-ink)" >알칼리 장석 계열 (Ab–Or)</text>
   <line x1="236.00" y1="462.00" x2="268.00" y2="462.00" style="stroke:var(--fig-green);stroke-width:6;stroke-linecap:round"/>
   <text x="274.00" y="466.00" text-anchor="start" style="font-size:12.5px;fill:var(--fig-ink)" >사장석 계열 (Ab–An)</text>
   <rect x="416.00" y="453.00" width="26.00" height="16.00" rx="3" style="fill:url(#minpet-3-feldspar-ternary-mix);stroke:var(--fig-violet);stroke-width:1.2" />
-  <text x="448.00" y="466.00" text-anchor="start" style="font-size:12.5px;fill:var(--fig-ink)" >상온에서는 두 상으로 갈라진다</text>
+  <text x="448.00" y="466.00" text-anchor="start" style="font-size:12.5px;fill:var(--fig-ink)" >섞이지 않는 간극 (경계는 모식)</text>
   <text x="360.00" y="494.00" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-muted)" >사장석은 관례상 An 값 하나만 떼어 An₄₅ 처럼 부른다.</text>
 </svg>
