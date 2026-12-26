@@ -6,12 +6,12 @@ Sims.register('mj-selection-logit-fit', {
     '찍힌 점들에만 최소 제곱 로짓 직선을 맞춰 추정 선택 계수를 참값과 나란히 보여 준다(표본이 없으면 비어 있다). ' +
     '유효 집단 크기를 줄이면 궤적이 부동으로 흔들려 추정값이 참값에서 벗어나고, 우성 정도를 0(열성)으로 하면 ' +
     '초기 구간이 로짓 직선에서 크게 휘어 어느 구간을 표본으로 잡느냐에 따라 추정값이 달라진다. ' +
-    '가정: 단일 자리, 일정한 선택 계수, 무작위 교배, 겹치지 않는 세대. 표본마다 염색체 100개를 이항 추출하고, ' +
+    '가정: 단일 자리, 일정한 선택 계수, 무작위 교배, 겹치지 않는 세대. 적응도는 곱셈적으로 주어 h = 0.5 일 때 로짓 기울기가 곧 참값 s 가 된다. 표본마다 염색체 100개를 이항 추출하고, ' +
     '빈도가 0 이나 1 로 나오면 로짓을 구할 수 없으므로 (수+0.5)/(표본+1) 로 보정한다. 난수 씨앗을 고정했으므로 같은 설정이면 같은 그림이 나온다.',
   init: function (api) {
     var ID = 'mj-selection-logit-fit';
     var GEN = 400, NSAMP = 100, MAXS = 5;
-    var DEF = { s: 0.035, h: 0.5, p0: 0.005, ne: 4, gt: 29 };
+    var DEF = { s: 0.035, h: 0.5, p0: 0.005, ne: 3, gt: 29 };
     var NES = [100, 500, 2000, 10000, 100000, Infinity];
     var st = { s: DEF.s, h: DEF.h, p0: DEF.p0, ne: DEF.ne, gt: DEF.gt, seed: 0 };
     var samples = [];
@@ -41,7 +41,10 @@ Sims.register('mj-selection-logit-fit', {
       var p = st.p0, out = [p], i;
       for (i = 0; i < GEN; i++) {
         var q = 1 - p;
-        var wAA = 1 + st.s, wAa = 1 + st.h * st.s, waa = 1;
+        /* 곱셈적(상가적) 틀: A 하나가 1+s 배. h=0.5 면 로짓 기울기가 곧 s 다.
+           h=0(열성)·h=1(우성)이면 로짓이 휘어 직선 맞춤이 어긋난다. */
+        var g1 = 1 + st.s, g2 = g1 * g1;
+        var wAA = g2, wAa = (st.h === 0.5 ? g1 : (st.h === 1 ? g2 : 1)), waa = 1;
         var wbar = p * p * wAA + 2 * p * q * wAa + q * q * waa;
         var pn = (p * p * wAA + p * q * wAa) / wbar;
         if (isFinite(Ne)) {
@@ -163,16 +166,16 @@ Sims.register('mj-selection-logit-fit', {
       if (narrow) {
         return {
           narrow: true,
-          A: { L: 46, R: w - 14, T: 26, B: h * 0.34 },
-          B: { L: 46, R: w - 14, T: h * 0.40 + 16, B: h * 0.72 },
-          C: { L: 14, R: w - 14, T: h * 0.78 + 8, B: h - 10 }
+          A: { L: 46, R: w - 14, T: 26, B: h * 0.31 },
+          B: { L: 46, R: w - 14, T: h * 0.42 + 16, B: h * 0.70 },
+          C: { L: 14, R: w - 14, T: h * 0.80 + 6, B: h - 10 }
         };
       }
       return {
         narrow: false,
-        A: { L: 48, R: w * 0.46, T: 28, B: h * 0.70 },
-        B: { L: w * 0.56, R: w - 14, T: 28, B: h * 0.70 },
-        C: { L: 14, R: w - 14, T: h * 0.78, B: h - 10 }
+        A: { L: 48, R: w * 0.46, T: 28, B: h * 0.63 },
+        B: { L: w * 0.56, R: w - 14, T: 28, B: h * 0.63 },
+        C: { L: 14, R: w - 14, T: h * 0.80, B: h - 10 }
       };
     }
 
@@ -260,7 +263,7 @@ Sims.register('mj-selection-logit-fit', {
       }
       ctx.strokeStyle = T.figMuted; ctx.lineWidth = 1.8; ctx.stroke();
       txt('로짓 ln[p/(1-p)]', B.L - 30, B.T - 8, { z: 11, c: T.figMuted });
-      txt('회색 = 참 궤적의 로짓', B.R, B.T - 8, { a: 'right', z: 11, c: T.figMuted });
+      txt('가는 선 = 참 궤적의 로짓', B.R, B.T - 8, { a: 'right', z: 11, c: T.figMuted });
       txt('세대', (B.L + B.R) / 2, B.B + 30, { a: 'center', z: 11, c: T.figMuted });
       if (ft) {
         var g0 = samples[0].g, g1x = samples[samples.length - 1].g;

@@ -28,7 +28,7 @@ Sims.register('mj-nj-step-bench', {
     };
 
     var cv = api.canvas({
-      aspect: function (w) { return w < 560 ? 1.62 : 0.62; },
+      aspect: function (w) { return w < 560 ? 1.72 : 0.52; },
       label: '왼쪽: 지금 단계의 거리 행렬과 거리 합 r, 그 아래 Q 행렬(최솟값 칸 강조). 오른쪽: 지금까지 묶인 나무와 단계 기록'
     });
     var ctx = cv.ctx;
@@ -351,8 +351,9 @@ Sims.register('mj-nj-step-bench', {
         ctx.fillStyle = T.figTeal; ctx.textAlign = 'center';
         ctx.fillText(rOf(w, a).toFixed(2), xx + 15, yy + rh * 0.72);
       });
+      var yEnd2 = yEnd + 28;
       if (crit) {
-        matrix(T, w, 10, yEnd + 26, cw, rh, crit, minK,
+        yEnd2 = matrix(T, w, 10, yEnd + 26, cw, rh, crit, minK,
                'Q 행렬  Q = (n − 2)d − r(i) − r(j)  (초록 칸 = 최솟값)', 'q');
       } else if (st.method === 'closest') {
         ctx.fillStyle = T.figMuted; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left';
@@ -364,14 +365,14 @@ Sims.register('mj-nj-step-bench', {
 
       /* 오른쪽: 나무와 기록 */
       var rx = narrow ? 10 : lw + 10;
-      var ry = narrow ? H * 0.52 : 28;
+      var ry = narrow ? Math.max(H * 0.52, yEnd2 + 24) : 28;
       var rw = narrow ? W - 20 : W - lw - 20;
       ctx.fillStyle = T.figInk; ctx.font = 'bold 11px ' + T.fontBody; ctx.textAlign = 'left';
       ctx.fillText(st.root ? '복원된 나무 (가지 길이에 비례)' : '지금까지 묶인 부분', rx, ry - 5);
       var node = st.root || { name: '*', kids: w.labels.map(function (x) { return { n: w.tree[x], l: 0.12 }; }) };
-      drawTree(T, node, rx, ry, rw, narrow ? H * 0.28 : H * 0.42);
-
-      var ly = narrow ? H * 0.84 : H * 0.50 + 28;
+      var treeH = narrow ? Math.min(H * 0.28, H - ry - 96) : H * 0.42;
+      var ly = narrow ? ry + treeH + 24 : H * 0.50 + 28;
+      drawTree(T, node, rx, ry, rw, treeH);
       ctx.fillStyle = T.figInk; ctx.font = 'bold 11px ' + T.fontBody;
       ctx.fillText('단계 기록', rx, ly);
       ctx.font = '11px ' + T.fontBody; ctx.fillStyle = T.figMuted;

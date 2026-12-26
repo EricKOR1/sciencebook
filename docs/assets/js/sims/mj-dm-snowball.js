@@ -37,8 +37,16 @@ Sims.register('mj-dm-snowball', {
         if (S.third) {                      // 3차 상호작용: 기댓값만큼 보태되 고정 씨앗으로 센다
           var tri = (toA ? nB * (nB - 1) / 2 + nA * nB : nA * (nA - 1) / 2 + nA * nB);
           var lam = tri * S.p / 5; ev += lam;
-          var cnt = 0, lp = Math.exp(-Math.min(lam, 40)), acc = lp, u = r3();
-          while (u > acc && cnt < 60) { cnt++; lp *= Math.min(lam, 40) / cnt; acc += lp; }
+          var cnt;
+          if (lam > 30) {                   // 평균이 크면 정규 근사로 뽑는다(잘라 내면 기댓값과 어긋난다)
+            var u1 = Math.max(1e-12, r3()), u2 = r3();
+            var z = Math.sqrt(-2 * Math.log(u1)) * Math.cos(2 * Math.PI * u2);
+            cnt = Math.max(0, Math.round(lam + Math.sqrt(lam) * z));
+          } else {
+            cnt = 0;
+            var lp = Math.exp(-lam), acc = lp, u = r3();
+            while (u > acc && cnt < 400) { cnt++; lp *= lam / cnt; acc += lp; }
+          }
           newInc += cnt;
         }
         inc += newInc;

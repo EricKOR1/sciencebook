@@ -50,7 +50,19 @@
       var P = { logNe: 2, t: -1.3, p0: 0.05, R: 400, auto: false }, seed = 20261226;
       var run = null, quiet = false;
 
-      function sOf(t) { return t === 0 ? 0 : (t < 0 ? -1 : 1) * 0.05 * Math.pow(10, Math.abs(t) - 3); }
+      function sOf(t) {
+        if (t === 0) return 0;
+        var m = 0.05 * Math.pow(10, Math.abs(t) - 3);
+        var e = Math.pow(10, Math.floor(Math.log10(m)) - 1);
+        return (t < 0 ? -1 : 1) * Math.round(m / e) * e;      // 두 자리로 다듬어 읽기 좋게
+      }
+      function sTxt(s) {
+        if (s === 0) return '0';
+        var a = Math.abs(s), body;
+        if (a >= 1e-4) body = String(+a.toFixed(6));
+        else { var e = Math.floor(Math.log10(a)); body = +(a / Math.pow(10, e)).toFixed(1) + ' × 10' + String(e).replace('-', '⁻').replace(/\d/g, function (d) { return '⁰¹²³⁴⁵⁶⁷⁸⁹'[d]; }); }
+        return (s < 0 ? '−' : '') + body;
+      }
       function dims() {
         var Ne = Math.round(Math.pow(10, P.logNe)), s = sOf(P.t);
         var X = 4 * Ne * s;
@@ -102,7 +114,7 @@
         format: function (v) { return num(Math.round(Math.pow(10, v))); },
         onInput: function (v) { P.logNe = +v; if (!quiet) { reset(); show(); loop.play(); } } });
       var sS = api.slider({ id: 'mj-nes-drift-race-s', label: '선택 계수 s', min: -3, max: 3, step: 0.05, value: P.t, parent: g1,
-        format: function (v) { var s = sOf(+v); return s === 0 ? '0' : (s > 0 ? '+' : '') + num(s); },
+        format: function (v) { var s = sOf(+v); return s > 0 ? '+' + sTxt(s) : sTxt(s); },
         onInput: function (v) { P.t = +v; if (!quiet) { reset(); show(); loop.play(); } } });
       var g2 = api.group();
       var sP = api.slider({ id: 'mj-nes-drift-race-p0', label: '처음 빈도 p₀', min: 0.01, max: 0.5, step: 0.01, value: P.p0, parent: g2,
@@ -129,7 +141,7 @@
       }
       function show() {
         var d = run.d, done = run.fixed + run.lost;
-        rX.set(num(d.X) + (Math.abs(d.X) < 1 ? '  — 부동 지배' : '  — 선택 지배'));
+        rX.set(num(d.X) + (Math.abs(d.X) < 1 ? '  (부동 지배)' : '  (선택 지배)'));
         rF.set(run.fixed + ' / ' + done + (run.act.length ? '  (진행 중 ' + run.act.length + ', ' + run.gen + ' 세대)' : ''));
         rR.set(done >= 30 ? num((run.fixed / done) / d.p0c) + ' 배' : '아직 모자라다');
         draw();
@@ -146,7 +158,7 @@
         var bwid = (wide ? 80 : 70), bhei = (wide ? 24 : 21);
         ctx.beginPath(); ctx.rect(bx, 22 - bhei + 4, bwid, bhei); ctx.fill(); ctx.stroke();
         txt(T, dom, bx + bwid / 2, 22, Math.abs(d.X) < 1 ? T.figBlue : T.figRed, 'center', wide ? 13 : 12, true);
-        if (wide) txt(T, 'Ne = ' + num(d.Ne) + ', s = ' + (d.s > 0 ? '+' : '') + num(d.s)
+        if (wide) txt(T, 'Ne = ' + num(d.Ne) + ', s = ' + (d.s > 0 ? '+' : '') + sTxt(d.s)
           + (d.Nc < d.Ne ? '  (계산은 Ne = ' + d.Nc + ' 로 바꾸어)' : ''), w - 4, 22, T.figMuted, 'right', 12);
         var A, B;
         if (wide) { A = { x: 46, y: hd + 26, w: w * 0.52 - 64, h: h - hd - 60 }; B = { x: w * 0.52 + 44, y: hd + 26, w: w * 0.48 - 60, h: h - hd - 60 }; }
@@ -187,13 +199,15 @@
         var bw2 = B.w * 0.36, bx2 = B.x + B.w * 0.3;
         if (done >= 30 && obs != null) {
           ctx.fillStyle = T.figBlue; ctx.fillRect(bx2, Yb(obs), bw2, B.y + B.h - Yb(obs));
-          txt(T, num(obs), bx2 + bw2 / 2, Math.max(B.y + 12, Yb(obs) - 8), T.figBlue, 'center', 12.5, true);
+          var near = Math.abs(Yb(obs) - Yb(th)) < 18, ly = near ? Yb(obs) + 18 : Math.max(B.y + 12, Yb(obs) - 8);
+          if (near && ly > B.y + B.h - 6) ly = Math.max(B.y + 12, Yb(obs) - 8);
+          txt(T, num(obs), bx2 + bw2 / 2, ly, near && ly > Yb(obs) ? T.figPaper : T.figBlue, 'center', 12.5, true);
         } else {
           txt(T, '계통이 끝나기를 기다리는 중', B.x + B.w / 2, B.y + B.h / 2, T.figMuted, 'center', 12);
         }
         ctx.strokeStyle = T.figViolet; ctx.setLineDash([6, 4]); ctx.lineWidth = 2;
         ctx.beginPath(); ctx.moveTo(B.x + 2, Yb(th)); ctx.lineTo(B.x + B.w, Yb(th)); ctx.stroke(); ctx.setLineDash([]);
-        txt(T, '기무라 식 ' + num(th), B.x + B.w - 4, Math.min(B.y + B.h - 6, Yb(th) + 16), T.figViolet, 'right', 12);
+        txt(T, '기무라 식 ' + num(th), B.x + 6, Math.max(B.y + 12, Yb(th) - 7), T.figViolet, 'left', 12);
         txt(T, '모의', bx2 + bw2 / 2, B.y + B.h + 16, T.figMuted, 'center', 11);
       }
       var loop = api.loop(function (dt) {

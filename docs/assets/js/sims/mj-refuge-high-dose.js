@@ -99,7 +99,7 @@ Sims.register('mj-refuge-high-dose', {
       var A, B;
       if (narrow) {
         A = { L: 50, R: w - 14, T: 46, B: h * 0.44 };
-        B = { L: 50, R: w - 14, T: h * 0.56 + 14, B: h - 44 };
+        B = { L: 50, R: w - 14, T: h * 0.56 + 14, B: h - 62 };
       } else {
         A = { L: 52, R: w * 0.47, T: 46, B: h - 54 };
         B = { L: w * 0.58, R: w - 16, T: 46, B: h - 54 };
@@ -123,7 +123,7 @@ Sims.register('mj-refuge-high-dose', {
         var v = Math.log(Math.max(q, 6.3e-5)) / Math.LN10;
         return A.B - (Math.max(LOGLO, v) - LOGLO) / (0 - LOGLO) * (A.B - A.T);
       };
-      txt('저항성 대립유전자 빈도의 궤적', A.L - 38, 24, { b: true, z: 13 });
+      txt('저항성 대립유전자 빈도의 궤적', A.L - 38, A.T - 22, { b: true, z: 13 });
       if (!st.log) {
         for (i = 0; i <= 4; i++) {
           var qv = i / 4;
@@ -131,11 +131,10 @@ Sims.register('mj-refuge-high-dose', {
           txt(qv.toFixed(2), A.L - 6, ay(qv) + 4, { a: 'right', z: 11, c: T.figMuted });
         }
       } else {
-        var decs = [1, 0.1, 0.01, 0.001, 0.0001];
+        var decs = [1, 0.1, 0.01, 0.001, 0.0001], dlab = ['1', '0.1', '0.01', '0.001', '0.0001'];
         for (i = 0; i < decs.length; i++) {
           seg(A.L, ay(decs[i]), A.R, ay(decs[i]), T.figLine, 1, [3, 5]);
-          txt(decs[i] >= 0.01 ? String(decs[i]) : decs[i].toExponential(0), A.L - 6, ay(decs[i]) + 4,
-            { a: 'right', z: 11, c: T.figMuted });
+          txt(dlab[i], A.L - 6, ay(decs[i]) + 4, { a: 'right', z: 11, c: T.figMuted });
         }
       }
       seg(A.L, A.B, A.R, A.B, T.figInk, 1.2);
@@ -169,7 +168,7 @@ Sims.register('mj-refuge-high-dose', {
         var v = Math.log(Math.max(1, Math.min(g, 3000))) / Math.LN10;   /* 0 ~ 3.477 */
         return B.B - (v / 3.4771) * (B.B - B.T);
       };
-      txt('피난처 비율에 따른 도달 세대', B.L - 38, 24, { b: true, z: 13 });
+      txt('피난처 비율에 따른 도달 세대', B.L - 38, B.T - 22, { b: true, z: 13 });
       var ydecs = [1, 10, 100, 1000];
       for (i = 0; i < ydecs.length; i++) {
         seg(B.L, by(ydecs[i]), B.R, by(ydecs[i]), T.figLine, 1, [3, 5]);
@@ -205,8 +204,7 @@ Sims.register('mj-refuge-high-dose', {
       ctx.fillStyle = T.figRed; ctx.fill();
       ctx.strokeStyle = T.figPaper; ctx.lineWidth = 1.4; ctx.stroke();
       txt('지금 설정', bx(st.th) + 8, by(gnow) + 16, { z: 11, c: T.figRed, b: true });
-      txt('세 곡선은 이형접합체 생존율이다 — 조금만 살아남아도 곡선이 통째로 내려앉는다.',
-        B.L - 38, B.B + 52, { z: 11, c: T.figMuted });
+      txt('조금만 살아남아도 곡선이 통째로 내려앉는다.', B.L - 38, B.B + 52, { z: 11, c: T.figMuted });
     }
 
     api.onResize(draw);
