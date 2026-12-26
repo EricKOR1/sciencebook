@@ -10,9 +10,9 @@ Sims.register('mj-qfl-plotter', {
     var s = { qm: 180, qp: 110, f: 20, l: 90 };
     var FIELDS = [
       { nm: '대륙 안쪽', pts: [[100, 0, 0], [85, 15, 0], [85, 0, 15]], k: 'figSoftAmber', e: 'figAmber' },
-      { nm: '기반암 융기대', pts: [[85, 15, 0], [85, 7.5, 7.5], [50, 25, 25], [50, 50, 0]], k: 'figSoftBlue', e: 'figBlue' },
+      { nm: '기반암 융기대', pts: [[85, 15, 0], [85, 7.5, 7.5], [50, 25, 25], [50, 35, 15], [0, 85, 15], [0, 100, 0]], k: 'figSoftBlue', e: 'figBlue' },
       { nm: '재순환 조산대', pts: [[85, 7.5, 7.5], [85, 0, 15], [50, 0, 50], [50, 25, 25]], k: 'figSoftTeal', e: 'figTeal' },
-      { nm: '절개된 마그마호', pts: [[50, 50, 0], [50, 0, 50], [0, 50, 50], [0, 100, 0]], k: 'figSoftGreen', e: 'figGreen' },
+      { nm: '절개된 마그마호', pts: [[50, 35, 15], [50, 0, 50], [0, 50, 50], [0, 85, 15]], k: 'figSoftGreen', e: 'figGreen' },
       { nm: '절개 안 된 마그마호', pts: [[50, 0, 50], [0, 50, 50], [0, 0, 100]], k: 'figSoftViolet', e: 'figViolet' }
     ];
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 2.05 : 0.47; }, label: 'QFL 삼각도와 QmFLt 삼각도에 찍힌 조성' });
@@ -22,7 +22,7 @@ Sims.register('mj-qfl-plotter', {
 
     var sl = {};
     [['qm', '단결정 석영 Qm'], ['qp', '다결정 석영 Qp(처트 포함)'], ['f', '장석 F'], ['l', '암편 L']].forEach(function (e) {
-      sl[e[0]] = api.slider({ id: 'mj-qfl-plotter-' + e[0], label: e[1], min: 0, max: 400, step: 5, value: s[e[0]],
+      sl[e[0]] = api.slider({ id: 'mj-qfl-plotter-' + e[0], label: e[1], min: 0, max: 400, step: 1, value: s[e[0]],
         format: function (v) { return v + ' 점'; }, onInput: function (v) { s[e[0]] = v; update(); } });
     });
     var g = api.group();
@@ -34,17 +34,17 @@ Sims.register('mj-qfl-plotter', {
     function qmflt() { var N = s.qm + s.qp + s.f + s.l; return N ? [s.qm / N * 100, s.f / N * 100, (s.l + s.qp) / N * 100] : null; }
     function se(p, N) { var x = p / 100; return N ? Math.sqrt(x * (1 - x) / N) * 100 : 0; }
 
+    // 구역 판정 — 위 다각형과 같은 경계를 부등식으로 적은 것(삼각형의 변 위에 놓인 점도 빠지지 않는다).
+    // Q 85 위: 대륙 안쪽.  Q 50~85: F > L 이면 기반암 융기대, L > F 이면 재순환 조산대.
+    // Q 50 아래: L 15 미만은 기반암 융기대(Q–F 변을 따라 내려온 띠), L 15~50 은 절개된 마그마호, L 50 위는 절개 안 된 마그마호.
     function inField(t) {
-      for (var i = 0; i < FIELDS.length; i++) {
-        var P = FIELDS[i].pts.map(function (v) { return [v[1] + v[0] / 2, v[0]]; });  // (f + q/2, q)
-        var pt = [t[1] + t[0] / 2, t[0]], inside = false;
-        for (var a = 0, b = P.length - 1; a < P.length; b = a++) {
-          var xi = P[a][0], yi = P[a][1], xj = P[b][0], yj = P[b][1];
-          if ((yi > pt[1]) !== (yj > pt[1]) && pt[0] < (xj - xi) * (pt[1] - yi) / (yj - yi) + xi) inside = !inside;
-        }
-        if (inside) return FIELDS[i];
-      }
-      return null;
+      var q = t[0], f = t[1], l = t[2], e = 1e-9;
+      function eq(a, b) { return Math.abs(a - b) < e; }
+      if (eq(q, 85) || eq(q, 50)) return null;
+      if (q > 85) return FIELDS[0];
+      if (q > 50) return eq(f, l) ? null : FIELDS[f > l ? 1 : 2];
+      if (eq(l, 15) || eq(l, 50)) return null;
+      return FIELDS[l < 15 ? 1 : (l < 50 ? 3 : 4)];
     }
 
     function fmt1(v) { return v.toFixed(1); }

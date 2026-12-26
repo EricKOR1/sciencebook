@@ -116,8 +116,11 @@ Sims.register('mj-feldspar-solvus', {
     }
 
     function draw() {
-      var T = api.tokens(), L = layout(), kap = k();
-      var xs = solvusX(kap), xp = spinX(kap), tc = Tc();
+      var T = api.tokens(), L = layout(), kap = k(), tc = Tc();
+      /* 읽을거리는 T_c 를 정수 K 로 보여 준다. 간극이 있는지도 그 값으로 가린다
+         (기본 W = 15.35 kJ/mol 이면 T_c = 923.1 K — 본문 표의 923 K '간극 없음'과 맞춘다) */
+      var gap = st.W > 0 && st.T < Math.round(tc);
+      var xs = gap ? solvusX(kap) : null, xp = gap ? spinX(kap) : null;
       ctx.clearRect(0, 0, cv.w, cv.h);
       var xt = [0, 0.2, 0.4, 0.6, 0.8, 1];
 

@@ -3,7 +3,7 @@
    용해도는 디딤돌 2 의 화학량론 그대로 — 아연 ∝ m(H+)^2 m(Cl-)^4 / m(H2S), 금 ∝ m(H2S)^2 — 에 온도 항을 곱해 쓴다. */
 Sims.register('mj-ore-fluid-triggers', {
   title: '열수의 통로 — 어디서 무엇이 떨어지는가',
-  caption: '유체가 왼쪽 깊은 곳에서 오른쪽 얕은 곳으로 흐르는 통로다. 출발 온도와 출발 염분을 정하고 통로에서 일어나는 사건을 골라 보자. 아래 칸의 실선은 용존 농도(로그 눈금, 출발 농도를 1 로 둔 상대값), 막대는 그 칸에 침전한 양이다. 용해도는 디딤돌 2 의 화학량론을 그대로 쓴다 — 아연(염화물 착물)은 m(H⁺)²·m(Cl⁻)⁴/m(H₂S) 에, 금(황화수소 착물)은 m(H₂S)² 에 비례하고, 둘 다 온도가 내려가면 줄어든다(아연 쪽이 온도에 더 민감하다). 비등 칸에서는 H₂S 가 기체로 빠지고 CO₂ 가 함께 빠져 pH 가 오르며 남은 염수가 조금 진해진다. 「냉각+비등」에서는 금이 한두 칸에 몰려 떨어지고 아연은 통로 전체에 완만하게 퍼지며, 「냉각+희석」에서는 그 반대가 된다 — 지수가 4 인 염화물 착물이 희석에 치명적이기 때문이다. 「냉각+중화」는 아연만 떨어뜨린다. 단순화: 1차원 정상 흐름, 활동도 계수 1, 광물은 포화하는 즉시 그 자리에 침전하고 다시 녹지 않는다. 희석은 본문 예제 2 처럼 염화 이온만 묽어지는 것으로 다루었고, 온도 항의 계수와 사건의 세기는 경향을 보이기 위한 모형 값이다.',
+  caption: '유체가 왼쪽 깊은 곳에서 오른쪽 얕은 곳으로 흐르는 통로다. 출발 온도와 출발 염분을 정하고 통로에서 일어나는 사건을 골라 보자. 출발 염분은 실을 수 있는 아연의 양을 정한다(염분의 네제곱에 비례 — 염분을 반으로 줄이면 16분의 1). 다만 곡선과 막대는 출발 농도를 1 로 둔 상대값이라 염분을 바꾸어도 모양은 그대로이고, 숫자 칸의 「실린 아연」만 바뀐다. 아래 칸의 실선은 용존 농도(로그 눈금, 출발 농도를 1 로 둔 상대값), 막대는 그 칸에 침전한 양이다. 용해도는 디딤돌 2 의 화학량론을 그대로 쓴다 — 아연(염화물 착물)은 m(H⁺)²·m(Cl⁻)⁴/m(H₂S) 에, 금(황화수소 착물)은 m(H₂S)² 에 비례하고, 둘 다 온도가 내려가면 줄어든다(아연 쪽이 온도에 더 민감하다). 비등 칸에서는 H₂S 가 기체로 빠지고 CO₂ 가 함께 빠져 pH 가 오르며 남은 염수가 조금 진해진다. 「냉각+비등」에서는 금이 한두 칸에 몰려 떨어지고 아연은 통로 전체에 완만하게 퍼지며, 「냉각+희석」에서는 그 반대가 된다 — 지수가 4 인 염화물 착물이 희석에 치명적이기 때문이다. 「냉각+중화」에서는 중화가 아연만 더 떨어뜨리고, 금은 냉각으로 떨어지는 몫 그대로다. 단순화: 1차원 정상 흐름, 활동도 계수 1, 광물은 포화하는 즉시 그 자리에 침전하고 다시 녹지 않는다. 희석은 본문 예제 2 처럼 염화 이온만 묽어지는 것으로 다루었고, 온도 항의 계수와 사건의 세기는 경향을 보이기 위한 모형 값이다.',
   init: function (api) {
     var N = 40, ZONE = [10, 13];
     var st = { T0: 320, W0: 8, ev: 'none', metal: 'both' };
@@ -15,6 +15,7 @@ Sims.register('mj-ore-fluid-triggers', {
     var rEv = api.readout('사건 ');
     var rZn = api.readout('아연 ');
     var rAu = api.readout('금 ');
+    var rLd = api.readout('실린 아연 ');
 
     function profile() {
       var ph = PH0, cl = st.W0, h2s = 1, out = [];
@@ -44,6 +45,13 @@ Sims.register('mj-ore-fluid-triggers', {
       return { C: C, dep: dep, tot: tot, mx: mx, mi: mi };
     }
 
+    function load() {   // 출발점에서 실을 수 있는 아연의 양 — 염분 8 wt% 때를 1 로 둔 배수 (m(Cl-)^4)
+      var n = Math.pow(st.W0 / 8, 4);
+      if (n >= 100) return String(Math.round(n));
+      if (n >= 1) return n.toFixed(1);
+      if (n >= 0.1) return n.toFixed(2);
+      return '1/' + Math.round(1 / n);
+    }
     function layout() {
       var w = cv.w, h = cv.h;
       if (w < 560) return { p: { x: 48, y: 24, w: w - 70, h: 86 }, g: { x: 48, y: 170, w: w - 112, h: h - 242 } };
@@ -91,11 +99,11 @@ Sims.register('mj-ore-fluid-triggers', {
         ctx.fillText(EVN[st.ev].replace('냉각+', ''), (z0 + z1) / 2, P.y - 3);
       }
       ctx.fillStyle = T.figInk; ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'left'; ctx.textBaseline = 'top';
-      ctx.fillText('깊은 곳 ' + Math.round(st.T0) + ' \u2103', P.x + 4, P.y + 5);
+      ctx.fillText('깊은 곳 ' + Math.round(st.T0) + ' \u2103 \u00b7 염분 ' + st.W0.toFixed(0) + ' wt%', P.x + 4, P.y + 5);
       ctx.textAlign = 'right';
       ctx.fillText('얕은 곳 ' + Math.round(st.T0 - DT) + ' \u2103', P.x + P.w - 4, P.y + 5);
       ctx.textAlign = 'center'; ctx.fillStyle = T.figMuted;
-      ctx.fillText('유체가 흐르는 통로 \u2014 칸의 색이 꽉 찰수록 그 칸에 침전한 양이 많다', P.x + P.w / 2, P.y + P.h + 6);
+      ctx.fillText((cv.w < 560 ? '' : '유체가 흐르는 통로 \u2014 ') + '칸의 색이 꽉 찰수록 그 칸에 침전한 양이 많다', P.x + P.w / 2, P.y + P.h + 6);
       // 흐름 화살표
       ctx.strokeStyle = T.figMuted; ctx.lineWidth = 1.6;
       ctx.beginPath(); ctx.moveTo(P.x + 10, P.y + P.h * 0.22); ctx.lineTo(P.x + P.w - 16, P.y + P.h * 0.22); ctx.stroke();
@@ -143,13 +151,16 @@ Sims.register('mj-ore-fluid-triggers', {
       var lx = G.x, ly = G.y - 22;
       if (showZ) { ctx.fillStyle = T.figBlue; ctx.fillText('\u2014 아연 (염화물 착물)', lx, ly); lx += 132; }
       if (showA) { ctx.fillStyle = T.figAmber; ctx.fillText('- - 금 (황화수소 착물)', lx, ly); lx += 142; }
-      ctx.fillStyle = T.figMuted; ctx.fillText('막대 = 그 칸에 침전한 몫 (오른쪽 눈금)', lx, ly);
+      ctx.fillStyle = T.figMuted;
+      if (cv.w < 560) ctx.fillText('막대 = 그 칸에 침전한 몫 (오른쪽 눈금)', G.x, G.y + G.h + 36);
+      else ctx.fillText('막대 = 그 칸에 침전한 몫 (오른쪽 눈금)', lx, ly);
     }
 
     function readouts() {
       var pr = profile(), zn = solve('zn', pr), au = solve('au', pr);
       rEv.set(EVN[st.ev] + ' \u00b7 출발 ' + Math.round(st.T0) + ' \u2103 \u00b7 염분 ' + st.W0.toFixed(0) + ' wt% \u00b7 pH ' + PH0.toFixed(1) + ' \u2192 ' + pr[N - 1].ph.toFixed(2));
       rZn.set('전체 침전 ' + (zn.tot * 100).toFixed(0) + ' %, 가장 많은 칸이 ' + (zn.mx * 100).toFixed(0) + ' %');
+      rLd.set('염분 8 wt% 때의 ' + load() + '배');
       rAu.set('전체 침전 ' + (au.tot * 100).toFixed(0) + ' %, 가장 많은 칸이 ' + (au.mx * 100).toFixed(0) + ' %');
     }
     function update() { draw(); readouts(); }

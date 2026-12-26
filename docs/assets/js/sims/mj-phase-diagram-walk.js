@@ -3,7 +3,7 @@
    갈라지는 것을 보여 준다 */
 Sims.register('mj-phase-diagram-walk', {
   title: '상태도 위를 걷기 — 연결선과 지렛대 규칙으로 세는 냉각 경로',
-  caption: '탭으로 세 가지 상태도를 고르고, 「전체 조성」으로 세로선을 옮긴 뒤 「냉각 진행」을 밀어 보자. 상태도 위에 지금 온도의 가로선과 연결선이 그려지고, 오른쪽 막대가 지렛대 규칙으로 센 각 상의 무게 분율(합 100 %)을 보여 준다. 공융점·포정점에서는 진행을 밀어도 온도가 멈춘 채 분율만 바뀐다 — 그 구간의 길이는 그때 남아 있던 액체의 양에 비례한다. 「분별 결정」으로 바꾸면 고용체계에서는 액체가 액상선 끝까지 내려가고 결정에 누대가 남으며, 포정계에서는 액체가 포정점을 지나 공융점까지 간다. 냉각 진행은 시간이 아니라 「빼낸 열」의 어림이며(결정화 잠열을 온도 300 ℃ 에 해당하는 양으로 잡았다), 액상선·고상선 값은 단원 본문의 표를 단조 3차로 이은 것이다.',
+  caption: '탭으로 세 가지 상태도를 고르고, 「전체 조성」으로 세로선을 옮긴 뒤 「냉각 진행」을 밀어 보자. 상태도 위에 지금 온도의 가로선과 연결선이 그려지고, 오른쪽 막대가 지렛대 규칙으로 센 각 상의 무게 분율(합 100 %)을 보여 준다. 공융점·포정점에서는 진행을 밀어도 온도가 멈춘 채 분율만 바뀐다 — 그 구간의 길이는 그때 남아 있던 액체의 양에 비례한다. 「분별 결정」으로 바꾸면 고용체계에서는 액체가 액상선 끝까지 내려가고 결정에 누대가 남으며, 포정계에서는 액체가 포정점을 지나 공융점까지 간다. 냉각 진행은 시간이 아니라 「빼낸 열」의 어림이며(결정화 잠열을 온도 300 ℃ 에 해당하는 양으로 잡았다), 액상선·고상선 값은 단원 본문의 표를 단조 3차로 이은 것이다. 포정계의 전체 조성은 두 액체 영역이 시작되는 SiO₂ 72 % 까지만 고를 수 있다.',
   init: function (api) {
 
     /* ── 단조 3차 보간(Fritsch–Carlson) ── */
@@ -55,7 +55,14 @@ Sims.register('mj-phase-diagram-walk', {
     var FO = 42.7, EN = 59.8, PER = 61.0, EUT = 65.0, SIL = 100;
     var TPER = 1557, TEUT = 1543;
     var foLq = pchip([42.7, 50, 55, 59.8, 61], [1890, 1700, 1620, 1575, 1557]);
-    var crLq = pchip([65, 72, 100], [1543, 1695, 1723]);
+    /* 크리스토발라이트 액상선: 65 → 72 % 로 올라간 뒤, 72~99 % 는 두 액체 영역의 아래 경계(1 695 ℃ 수평선), 100 % 에서 1 723 ℃ */
+    var MONO = 72, TMONO = 1695;
+    var crUp = pchip([65, 68, 72], [1543, 1620, 1695]);
+    function crLq(x) {
+      if (x <= MONO) return crUp(x);
+      if (x <= 99) return TMONO;
+      return TMONO + (1723 - TMONO) * (x - 99);
+    }
     function periLiq(x) {
       if (x <= PER) return foLq(x);
       if (x <= EUT) return TPER + (TEUT - TPER) * (x - PER) / (EUT - PER);
@@ -84,7 +91,7 @@ Sims.register('mj-phase-diagram-walk', {
           T: T, xl: xl,
           parts: left ? [{ k: 'L', frac: 1 - fs }, { k: 'Di', frac: fs }]
             : [{ k: 'L', frac: 1 - fs }, { k: 'An', frac: fs }],
-          note: (left ? '투휘석' : '회장석') + ' 정출'
+          note: (left ? '투휘석' : '회장석') + ' 정출' + (mode === 'fr' ? ' — 분별이어도 액체의 길은 같다' : '')
         };
       }));
       segs[1].w += LAT * (1 - fLe);
@@ -230,7 +237,7 @@ Sims.register('mj-phase-diagram-walk', {
       }
       /* 1차 정출 = 크리스토발라이트 */
       segs.push(segLinearT(TL, TEUT, function (T) {
-        var xl = invMono(crLq, EUT, SIL, T);
+        var xl = invMono(crUp, EUT, MONO, T);
         var fl = (SIL - z) / Math.max(SIL - xl, 1e-6);
         fl = Math.min(Math.max(fl, 0), 1);
         return {
@@ -286,7 +293,7 @@ Sims.register('mj-phase-diagram-walk', {
       },
       peri: {
         name: '고토감람석–규소 (포정계)', xlab: 'SiO₂ (무게 %)', x0: 40, x1: 100,
-        t0: 1480, t1: 1950, zmin: 44, zmax: 96, zstep: 0.5, zfmt: function (v) { return v.toFixed(1) + ' %'; },
+        t0: 1480, t1: 1950, zmin: 44, zmax: 72, zstep: 0.5, zfmt: function (v) { return v.toFixed(1) + ' %'; },
         left: '', right: '', build: buildPeri, frac: true
       }
     };
@@ -426,7 +433,11 @@ Sims.register('mj-phase-diagram-walk', {
         hline(TPER, FO, PER, T.figInk, 2.2);
         ctx.strokeStyle = T.figViolet; ctx.lineWidth = 2.4;
         ctx.beginPath(); ctx.moveTo(X(PER), Y(TPER)); ctx.lineTo(X(EUT), Y(TEUT)); ctx.stroke();
-        curve(crLq, EUT, SIL, T.figAmber);
+        curve(crUp, EUT, MONO, T.figAmber);
+        ctx.strokeStyle = T.figAmber; ctx.lineWidth = 2.4;
+        ctx.beginPath(); ctx.moveTo(X(MONO), Y(TMONO)); ctx.lineTo(X(99), Y(TMONO)); ctx.lineTo(X(SIL), Y(1723)); ctx.stroke();
+        ctx.fillStyle = T.figMuted; ctx.textAlign = 'center';
+        ctx.fillText('두 액체', X(86), Y(TMONO) - 10);
         hline(TEUT, EN, SIL, T.figInk, 2.2);
         ctx.save(); ctx.strokeStyle = T.figLine; ctx.lineWidth = 1.2; ctx.setLineDash([2, 4]);
         [FO, EN].forEach(function (p) {
