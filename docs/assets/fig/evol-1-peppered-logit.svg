@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 370" role="img" aria-labelledby="t-evol-1-peppered-logit d-evol-1-peppered-logit">
+  <title id="t-evol-1-peppered-logit">그림 진화생물학 1-9 빈도 곡선과 로짓 직선</title>
+  <desc id="d-evol-1-peppered-logit">왼쪽은 흑화형 빈도의 시계열로 내려가는 S자 곡선이고, 오른쪽은 같은 자료를 로짓으로 바꾼 것으로 직선이 된다. 직선의 기울기가 세대당 선택 계수를 준다. 보고된 양상을 본뜬 모식이다.</desc>
+  <style>
+    .evol-1-peppered-logit-lbl{font-size:15px;fill:var(--fig-ink)}
+    .evol-1-peppered-logit-sm{font-size:13px;fill:var(--fig-muted)}
+    .evol-1-peppered-logit-hd{font-size:15px;fill:var(--fig-ink);font-weight:700}
+    .evol-1-peppered-logit-ink{fill:var(--fig-ink)} .evol-1-peppered-logit-mut{fill:var(--fig-muted)}
+    .evol-1-peppered-logit-none{fill:none}
+  </style>
+  <text x="16.0" y="26.0" text-anchor="start" class="evol-1-peppered-logit-hd">빈도 — 굽은 S자 곡선</text>
+  <text x="380.0" y="26.0" text-anchor="start" class="evol-1-peppered-logit-hd">로짓 — 같은 자료가 직선이 된다</text>
+  <text x="14.0" y="362.0" text-anchor="start" class="evol-1-peppered-logit-sm">보고된 양상을 본뜬 모식 — 실제 측정값이 아니다.</text>
+  <line x1="76.0" y1="290.0" x2="326.0" y2="290.0" style="stroke:var(--fig-line);stroke-width:1.8"/>
+  <line x1="76.0" y1="50.0" x2="76.0" y2="290.0" style="stroke:var(--fig-line);stroke-width:1.8"/>
+  <line x1="76.0" y1="290.0" x2="76.0" y2="295.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="76.0" y="308.0" text-anchor="middle" class="evol-1-peppered-logit-sm" style="font-size:12px">1960</text>
+  <line x1="138.5" y1="290.0" x2="138.5" y2="295.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="138.5" y="308.0" text-anchor="middle" class="evol-1-peppered-logit-sm" style="font-size:12px">1970</text>
+  <line x1="201.0" y1="290.0" x2="201.0" y2="295.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="201.0" y="308.0" text-anchor="middle" class="evol-1-peppered-logit-sm" style="font-size:12px">1980</text>
+  <line x1="263.5" y1="290.0" x2="263.5" y2="295.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="263.5" y="308.0" text-anchor="middle" class="evol-1-peppered-logit-sm" style="font-size:12px">1990</text>
+  <line x1="326.0" y1="290.0" x2="326.0" y2="295.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="326.0" y="308.0" text-anchor="middle" class="evol-1-peppered-logit-sm" style="font-size:12px">2000</text>
+  <line x1="71.0" y1="290.0" x2="76.0" y2="290.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="68.0" y="294.0" text-anchor="end" class="evol-1-peppered-logit-sm" style="font-size:13px">0.00</text>
+  <line x1="71.0" y1="230.0" x2="76.0" y2="230.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="68.0" y="234.0" text-anchor="end" class="evol-1-peppered-logit-sm" style="font-size:13px">0.25</text>
+  <line x1="71.0" y1="170.0" x2="76.0" y2="170.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="68.0" y="174.0" text-anchor="end" class="evol-1-peppered-logit-sm" style="font-size:13px">0.50</text>
+  <line x1="71.0" y1="110.0" x2="76.0" y2="110.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="68.0" y="114.0" text-anchor="end" class="evol-1-peppered-logit-sm" style="font-size:13px">0.75</text>
+  <line x1="71.0" y1="50.0" x2="76.0" y2="50.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="68.0" y="54.0" text-anchor="end" class="evol-1-peppered-logit-sm" style="font-size:13px">1.00</text>
+  <text x="36.0" y="44.0" text-anchor="start" class="evol-1-peppered-logit-sm">흑화형 빈도 p</text>
+  <text x="201.0" y="326.0" text-anchor="middle" class="evol-1-peppered-logit-sm">연도</text>
+  <path d="M76.00 59.26 L77.25 59.56 L78.50 59.87 L79.75 60.19 L81.00 60.51 L82.25 60.85 L83.50 61.19 L84.75 61.55 L86.00 61.92 L87.25 62.30 L88.50 62.69 L89.75 63.09 L91.00 63.50 L92.25 63.93 L93.50 64.37 L94.75 64.82 L96.00 65.29 L97.25 65.77 L98.50 66.26 L99.75 66.77 L101.00 67.29 L102.25 67.82 L103.50 68.37 L104.75 68.94 L106.00 69.52 L107.25 70.12 L108.50 70.74 L109.75 71.37 L111.00 72.02 L112.25 72.69 L113.50 73.38 L114.75 74.08 L116.00 74.81 L117.25 75.55 L118.50 76.31 L119.75 77.09 L121.00 77.90 L122.25 78.72 L123.50 79.56 L124.75 80.43 L126.00 81.32 L127.25 82.22 L128.50 83.15 L129.75 84.11 L131.00 85.08 L132.25 86.08 L133.50 87.10 L134.75 88.15 L136.00 89.22 L137.25 90.31 L138.50 91.43 L139.75 92.57 L141.00 93.74 L142.25 94.93 L143.50 96.15 L144.75 97.39 L146.00 98.66 L147.25 99.95 L148.50 101.26 L149.75 102.60 L151.00 103.97 L152.25 105.36 L153.50 106.78 L154.75 108.22 L156.00 109.69 L157.25 111.18 L158.50 112.69 L159.75 114.23 L161.00 115.79 L162.25 117.38 L163.50 118.99 L164.75 120.62 L166.00 122.27 L167.25 123.95 L168.50 125.64 L169.75 127.36 L171.00 129.10 L172.25 130.86 L173.50 132.63 L174.75 134.43 L176.00 136.24 L177.25 138.07 L178.50 139.92 L179.75 141.78 L181.00 143.65 L182.25 145.54 L183.50 147.44 L184.75 149.36 L186.00 151.28 L187.25 153.22 L188.50 155.16 L189.75 157.11 L191.00 159.07 L192.25 161.03 L193.50 163.00 L194.75 164.98 L196.00 166.95 L197.25 168.93 L198.50 170.91 L199.75 172.88 L201.00 174.86 L202.25 176.83 L203.50 178.80 L204.75 180.77 L206.00 182.72 L207.25 184.68 L208.50 186.62 L209.75 188.56 L211.00 190.48 L212.25 192.40 L213.50 194.30 L214.75 196.19 L216.00 198.07 L217.25 199.93 L218.50 201.77 L219.75 203.61 L221.00 205.42 L222.25 207.22 L223.50 208.99 L224.75 210.75 L226.00 212.49 L227.25 214.21 L228.50 215.91 L229.75 217.59 L231.00 219.25 L232.25 220.88 L233.50 222.49 L234.75 224.08 L236.00 225.64 L237.25 227.18 L238.50 228.70 L239.75 230.19 L241.00 231.66 L242.25 233.10 L243.50 234.52 L244.75 235.91 L246.00 237.28 L247.25 238.63 L248.50 239.94 L249.75 241.24 L251.00 242.51 L252.25 243.75 L253.50 244.97 L254.75 246.16 L256.00 247.33 L257.25 248.47 L258.50 249.59 L259.75 250.69 L261.00 251.76 L262.25 252.81 L263.50 253.83 L264.75 254.83 L266.00 255.81 L267.25 256.77 L268.50 257.70 L269.75 258.61 L271.00 259.50 L272.25 260.36 L273.50 261.21 L274.75 262.04 L276.00 262.84 L277.25 263.62 L278.50 264.39 L279.75 265.13 L281.00 265.86 L282.25 266.56 L283.50 267.25 L284.75 267.92 L286.00 268.57 L287.25 269.21 L288.50 269.83 L289.75 270.43 L291.00 271.01 L292.25 271.58 L293.50 272.13 L294.75 272.67 L296.00 273.19 L297.25 273.70 L298.50 274.19 L299.75 274.67 L301.00 275.14 L302.25 275.59 L303.50 276.03 L304.75 276.46 L306.00 276.87 L307.25 277.28 L308.50 277.67 L309.75 278.05 L311.00 278.42 L312.25 278.78 L313.50 279.12 L314.75 279.46 L316.00 279.79 L317.25 280.11 L318.50 280.41 L319.75 280.71 L321.00 281.00 L322.25 281.28 L323.50 281.56 L324.75 281.82 L326.00 282.08" style="fill:none;stroke:var(--fig-blue);stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round"/>
+  <circle cx="76.0" cy="62.0" r="5.00" style="fill:var(--fig-ink)"/>
+  <circle cx="138.5" cy="86.0" r="5.00" style="fill:var(--fig-ink)"/>
+  <circle cx="201.0" cy="158.0" r="5.00" style="fill:var(--fig-ink)"/>
+  <circle cx="263.5" cy="246.8" r="5.00" style="fill:var(--fig-ink)"/>
+  <circle cx="294.8" cy="278.0" r="5.00" style="fill:var(--fig-ink)"/>
+  <line x1="76.0" y1="170.0" x2="326.0" y2="170.0" style="stroke:var(--fig-line);stroke-width:1.4;stroke-dasharray:5 4"/>
+  <text x="313.5" y="158.0" text-anchor="end" class="evol-1-peppered-logit-sm">p = 0.5</text>
+  <line x1="352.0" y1="40.0" x2="352.0" y2="340.0" style="stroke:var(--fig-line);stroke-width:1.2;stroke-dasharray:4 5"/>
+  <line x1="440.0" y1="290.0" x2="690.0" y2="290.0" style="stroke:var(--fig-line);stroke-width:1.8"/>
+  <line x1="440.0" y1="50.0" x2="440.0" y2="290.0" style="stroke:var(--fig-line);stroke-width:1.8"/>
+  <line x1="440.0" y1="290.0" x2="440.0" y2="295.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="440.0" y="308.0" text-anchor="middle" class="evol-1-peppered-logit-sm" style="font-size:12px">1960</text>
+  <line x1="502.5" y1="290.0" x2="502.5" y2="295.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="502.5" y="308.0" text-anchor="middle" class="evol-1-peppered-logit-sm" style="font-size:12px">1970</text>
+  <line x1="565.0" y1="290.0" x2="565.0" y2="295.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="565.0" y="308.0" text-anchor="middle" class="evol-1-peppered-logit-sm" style="font-size:12px">1980</text>
+  <line x1="627.5" y1="290.0" x2="627.5" y2="295.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="627.5" y="308.0" text-anchor="middle" class="evol-1-peppered-logit-sm" style="font-size:12px">1990</text>
+  <line x1="690.0" y1="290.0" x2="690.0" y2="295.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="690.0" y="308.0" text-anchor="middle" class="evol-1-peppered-logit-sm" style="font-size:12px">2000</text>
+  <line x1="435.0" y1="263.3" x2="440.0" y2="263.3" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="432.0" y="267.3" text-anchor="end" class="evol-1-peppered-logit-sm" style="font-size:13px">-4</text>
+  <line x1="435.0" y1="210.0" x2="440.0" y2="210.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="432.0" y="214.0" text-anchor="end" class="evol-1-peppered-logit-sm" style="font-size:13px">-2</text>
+  <line x1="435.0" y1="156.7" x2="440.0" y2="156.7" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="432.0" y="160.7" text-anchor="end" class="evol-1-peppered-logit-sm" style="font-size:13px">0</text>
+  <line x1="435.0" y1="103.3" x2="440.0" y2="103.3" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="432.0" y="107.3" text-anchor="end" class="evol-1-peppered-logit-sm" style="font-size:13px">2</text>
+  <line x1="435.0" y1="50.0" x2="440.0" y2="50.0" style="stroke:var(--fig-line);stroke-width:1.5"/>
+  <text x="432.0" y="54.0" text-anchor="end" class="evol-1-peppered-logit-sm" style="font-size:13px">4</text>
+  <text x="386.0" y="44.0" text-anchor="start" class="evol-1-peppered-logit-sm">로짓 ln[p/(1−p)]</text>
+  <text x="565.0" y="326.0" text-anchor="middle" class="evol-1-peppered-logit-sm">연도</text>
+  <line x1="440.0" y1="156.7" x2="690.0" y2="156.7" style="stroke:var(--fig-red);stroke-width:1.5;stroke-dasharray:6 4"/>
+  <text x="677.5" y="147.3" text-anchor="end" class="evol-1-peppered-logit-sm" style="fill:var(--fig-red)">로짓 0 = 빈도 0.5</text>
+  <path d="M440.00 70.93 L690.00 246.73" style="fill:none;stroke:var(--fig-blue);stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round"/>
+  <circle cx="440.0" cy="78.1" r="5.00" style="fill:var(--fig-ink)"/>
+  <circle cx="502.5" cy="110.4" r="5.00" style="fill:var(--fig-ink)"/>
+  <circle cx="565.0" cy="151.3" r="5.00" style="fill:var(--fig-ink)"/>
+  <circle cx="627.5" cy="197.1" r="5.00" style="fill:var(--fig-ink)"/>
+  <circle cx="658.8" cy="235.2" r="5.00" style="fill:var(--fig-ink)"/>
+  <text x="633.8" y="79.3" text-anchor="end" class="evol-1-peppered-logit-lbl" style="fill:var(--fig-blue)">기울기 = ln(1+s) = −0.165</text>
+  <text x="633.8" y="106.0" text-anchor="end" class="evol-1-peppered-logit-sm" style="fill:var(--fig-blue)">결정 계수 0.983</text>
+</svg>

@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 474" role="img" aria-labelledby="t-evol-6-fisherian-runaway-plane d-evol-6-fisherian-runaway-plane">
+  <title id="t-evol-6-fisherian-runaway-plane">그림 진화생물학 6-4 피셔 폭주의 상태 평면 — 궤적의 기울기가 결말을 가른다</title>
+  <desc id="d-evol-6-fisherian-runaway-plane">가로축은 암컷 선호의 평균, 세로축은 수컷 형질의 평균이다. 두 칸 모두 굵은 직선이 평형선이고 그 기울기는 2 다. 왼쪽 칸의 궤적은 기울기 3.3 으로 평형선보다 가팔라서 평형선 위의 한 점으로 다가가 멈춘다(수렴). 오른쪽 칸의 궤적은 기울기 1.25 로 평형선보다 완만해서 선에서 점점 멀어지며 달아난다(폭주). 곧 궤적이 평형선보다 완만할 때 폭주한다. 아래 왼쪽 상자에 판정식과 세대당 배수를, 아래 오른쪽에 선호에 비용이 붙으면 평형선이 한 점으로 줄어드는 것을 작게 그렸다.</desc>
+  <style>.evol-6-fisherian-runaway-plane-b{font-size:14px;fill:var(--fig-ink);font-weight:600} .evol-6-fisherian-runaway-plane-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .evol-6-fisherian-runaway-plane-k{font-size:12.5px;fill:var(--fig-muted)} .evol-6-fisherian-runaway-plane-bb{font-size:13px;fill:var(--fig-ink);font-weight:600} .evol-6-fisherian-runaway-plane-sr{font-size:13px;fill:var(--fig-red);font-weight:600} .evol-6-fisherian-runaway-plane-sg{font-size:13px;fill:var(--fig-green);font-weight:600}</style>
+  <text x="24" y="28" text-anchor="start" class="evol-6-fisherian-runaway-plane-h">궤적이 평형선보다 가파르면 수렴, 완만하면 폭주</text>
+  <text x="200" y="56" text-anchor="middle" class="evol-6-fisherian-runaway-plane-b">가. 유전 공분산이 작을 때 (Gzp / Gzz = 0.3)</text>
+  <rect x="70" y="66" width="260" height="234" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <line x1="70" y1="300" x2="330" y2="300" style="fill:none;stroke:var(--fig-ink);stroke-width:1.3"/>
+  <line x1="70" y1="300" x2="70" y2="66" style="fill:none;stroke:var(--fig-ink);stroke-width:1.3"/>
+  <line x1="70" y1="300" x2="70" y2="305" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="70" y="319" text-anchor="middle" class="evol-6-fisherian-runaway-plane-k">0</text>
+  <line x1="135" y1="300" x2="135" y2="305" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="135" y="319" text-anchor="middle" class="evol-6-fisherian-runaway-plane-k">1</text>
+  <line x1="200" y1="300" x2="200" y2="305" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="200" y="319" text-anchor="middle" class="evol-6-fisherian-runaway-plane-k">2</text>
+  <line x1="265" y1="300" x2="265" y2="305" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="265" y="319" text-anchor="middle" class="evol-6-fisherian-runaway-plane-k">3</text>
+  <line x1="330" y1="300" x2="330" y2="305" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="330" y="319" text-anchor="middle" class="evol-6-fisherian-runaway-plane-k">4</text>
+  <line x1="65" y1="300" x2="70" y2="300" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="61" y="304" text-anchor="end" class="evol-6-fisherian-runaway-plane-k">0</text>
+  <line x1="65" y1="241.5" x2="70" y2="241.5" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="61" y="245.5" text-anchor="end" class="evol-6-fisherian-runaway-plane-k">2</text>
+  <line x1="65" y1="183" x2="70" y2="183" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="61" y="187" text-anchor="end" class="evol-6-fisherian-runaway-plane-k">4</text>
+  <line x1="65" y1="124.5" x2="70" y2="124.5" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="61" y="128.5" text-anchor="end" class="evol-6-fisherian-runaway-plane-k">6</text>
+  <line x1="65" y1="66" x2="70" y2="66" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="61" y="70" text-anchor="end" class="evol-6-fisherian-runaway-plane-k">8</text>
+  <text x="200" y="338" text-anchor="middle" class="evol-6-fisherian-runaway-plane-k">암컷 선호 평균 p</text>
+  <text x="28" y="183" text-anchor="middle" class="evol-6-fisherian-runaway-plane-k" transform="rotate(-90 28 183)">수컷 형질 평균 z</text>
+  <line x1="70" y1="300" x2="330" y2="66" style="fill:none;stroke:var(--fig-ink);stroke-width:3"/>
+  <text x="283.2" y="96.12" text-anchor="middle" class="evol-6-fisherian-runaway-plane-bb">평형선 (기울기 2)</text>
+  <circle cx="181.8" cy="171.3" r="4.6" style="fill:var(--fig-paper);stroke:var(--fig-muted);stroke-width:1.6"/>
+  <line x1="181.8" y1="171.3" x2="139.992" y2="234.012" data-arrow="conv-0" style="fill:none;stroke:var(--fig-green);stroke-width:2.6;stroke-linecap:butt"/>
+  <polygon points="135,241.5 136.847,231.915 143.137,236.108" style="fill:var(--fig-green);stroke:none"/>
+  <circle cx="192.2" cy="218.1" r="4.6" style="fill:var(--fig-paper);stroke:var(--fig-muted);stroke-width:1.6"/>
+  <line x1="192.2" y1="218.1" x2="234.008" y2="155.388" data-arrow="conv-1" style="fill:none;stroke:var(--fig-green);stroke-width:2.6;stroke-linecap:butt"/>
+  <polygon points="239,147.9 237.153,157.485 230.863,153.292" style="fill:var(--fig-green);stroke:none"/>
+  <circle cx="135" cy="241.5" r="5.2" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <circle cx="239" cy="147.9" r="5.2" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <text x="200" y="270.75" text-anchor="middle" class="evol-6-fisherian-runaway-plane-sg">궤적 기울기 3.3</text>
+  <text x="200" y="288.75" text-anchor="middle" class="evol-6-fisherian-runaway-plane-k">평형선보다 가파름</text>
+  <text x="200" y="306.75" text-anchor="middle" class="evol-6-fisherian-runaway-plane-k">→ 평형선 위에서 멈춘다 (수렴)</text>
+  <text x="131.75" y="156.675" text-anchor="middle" class="evol-6-fisherian-runaway-plane-k">위에서 출발</text>
+  <text x="246.8" y="163.9" text-anchor="start" class="evol-6-fisherian-runaway-plane-k">아래에서 출발</text>
+  <text x="560" y="56" text-anchor="middle" class="evol-6-fisherian-runaway-plane-b">나. 유전 공분산이 클 때 (Gzp / Gzz = 0.8)</text>
+  <rect x="430" y="66" width="260" height="234" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <line x1="430" y1="300" x2="690" y2="300" style="fill:none;stroke:var(--fig-ink);stroke-width:1.3"/>
+  <line x1="430" y1="300" x2="430" y2="66" style="fill:none;stroke:var(--fig-ink);stroke-width:1.3"/>
+  <line x1="430" y1="300" x2="430" y2="305" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="430" y="319" text-anchor="middle" class="evol-6-fisherian-runaway-plane-k">0</text>
+  <line x1="495" y1="300" x2="495" y2="305" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="495" y="319" text-anchor="middle" class="evol-6-fisherian-runaway-plane-k">1</text>
+  <line x1="560" y1="300" x2="560" y2="305" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="560" y="319" text-anchor="middle" class="evol-6-fisherian-runaway-plane-k">2</text>
+  <line x1="625" y1="300" x2="625" y2="305" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="625" y="319" text-anchor="middle" class="evol-6-fisherian-runaway-plane-k">3</text>
+  <line x1="690" y1="300" x2="690" y2="305" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="690" y="319" text-anchor="middle" class="evol-6-fisherian-runaway-plane-k">4</text>
+  <line x1="425" y1="300" x2="430" y2="300" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="421" y="304" text-anchor="end" class="evol-6-fisherian-runaway-plane-k">0</text>
+  <line x1="425" y1="241.5" x2="430" y2="241.5" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="421" y="245.5" text-anchor="end" class="evol-6-fisherian-runaway-plane-k">2</text>
+  <line x1="425" y1="183" x2="430" y2="183" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="421" y="187" text-anchor="end" class="evol-6-fisherian-runaway-plane-k">4</text>
+  <line x1="425" y1="124.5" x2="430" y2="124.5" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="421" y="128.5" text-anchor="end" class="evol-6-fisherian-runaway-plane-k">6</text>
+  <line x1="425" y1="66" x2="430" y2="66" style="fill:none;stroke:var(--fig-ink);stroke-width:1.1"/>
+  <text x="421" y="70" text-anchor="end" class="evol-6-fisherian-runaway-plane-k">8</text>
+  <text x="560" y="338" text-anchor="middle" class="evol-6-fisherian-runaway-plane-k">암컷 선호 평균 p</text>
+  <text x="388" y="183" text-anchor="middle" class="evol-6-fisherian-runaway-plane-k" transform="rotate(-90 388 183)">수컷 형질 평균 z</text>
+  <line x1="430" y1="300" x2="690" y2="66" style="fill:none;stroke:var(--fig-ink);stroke-width:3"/>
+  <text x="643.2" y="96.12" text-anchor="middle" class="evol-6-fisherian-runaway-plane-bb">평형선 (기울기 2)</text>
+  <circle cx="462.5" cy="282.45" r="4.6" style="fill:var(--fig-paper);stroke:var(--fig-muted);stroke-width:1.6"/>
+  <line x1="462.5" y1="282.45" x2="662.656" y2="169.862" data-arrow="run-0" style="fill:none;stroke:var(--fig-red);stroke-width:2.6;stroke-linecap:butt"/>
+  <polygon points="670.5,165.45 664.509,173.157 660.803,166.568" style="fill:var(--fig-red);stroke:none"/>
+  <circle cx="508" cy="212.25" r="4.6" style="fill:var(--fig-paper);stroke:var(--fig-muted);stroke-width:1.6"/>
+  <line x1="508" y1="212.25" x2="457.344" y2="240.744" data-arrow="run-1" style="fill:none;stroke:var(--fig-red);stroke-width:2.6;stroke-linecap:butt"/>
+  <polygon points="449.5,245.156 455.491,237.449 459.197,244.038" style="fill:var(--fig-red);stroke:none"/>
+  <text x="530.75" y="267.825" text-anchor="middle" class="evol-6-fisherian-runaway-plane-sr">궤적 기울기 1.25</text>
+  <text x="530.75" y="285.825" text-anchor="middle" class="evol-6-fisherian-runaway-plane-k">평형선보다 완만함</text>
+  <text x="530.75" y="303.825" text-anchor="middle" class="evol-6-fisherian-runaway-plane-k">→ 선에서 멀어진다 (폭주)</text>
+  <text x="631.5" y="151.45" text-anchor="middle" class="evol-6-fisherian-runaway-plane-sr">달아남</text>
+  <text x="449.5" y="231.156" text-anchor="start" class="evol-6-fisherian-runaway-plane-k">반대쪽은</text>
+  <text x="449.5" y="247.156" text-anchor="start" class="evol-6-fisherian-runaway-plane-k">반대 방향으로</text>
+  <rect x="24" y="328" width="374" height="124" rx="5" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.2"/>
+  <text x="40" y="352" text-anchor="start" class="evol-6-fisherian-runaway-plane-b">폭주 조건</text>
+  <text x="40" y="376" text-anchor="start" class="evol-6-fisherian-runaway-plane-bb">Gzp / Gzz  &gt;  1 / (a ω²) = 0.5</text>
+  <text x="40" y="400" text-anchor="start" class="evol-6-fisherian-runaway-plane-k">여기서 a = 0.5, ω² = 4, Gzz = 1 이므로 평형선 기울기는 a ω² = 2 다.</text>
+  <text x="40" y="420" text-anchor="start" class="evol-6-fisherian-runaway-plane-k">세대당 βz 의 배수 = 1 + a Gzp − Gzz / ω²</text>
+  <text x="40" y="440" text-anchor="start" class="evol-6-fisherian-runaway-plane-k">가 0.900 (줄어듦) · 나 1.150 (커짐)</text>
+  <rect x="414" y="328" width="286" height="124" rx="5" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="557" y="350" text-anchor="middle" class="evol-6-fisherian-runaway-plane-b">선호에 비용이 붙으면</text>
+  <rect x="430" y="360" width="114" height="66" rx="3" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="487" y="442" text-anchor="middle" class="evol-6-fisherian-runaway-plane-k">비용 없음 — 직선 전체가 평형</text>
+  <rect x="572" y="360" width="114" height="66" rx="3" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="629" y="442" text-anchor="middle" class="evol-6-fisherian-runaway-plane-k">비용 있음 — 평형이 한 점</text>
+  <line x1="434" y1="422" x2="540" y2="364" style="fill:none;stroke:var(--fig-ink);stroke-width:3"/>
+  <line x1="576" y1="422" x2="682" y2="364" style="fill:none;stroke:var(--fig-line);stroke-width:1.6;stroke-dasharray:4 4"/>
+  <line x1="661" y1="397" x2="636.383" y2="410.255" style="fill:none;stroke:var(--fig-violet);stroke-width:1.6;stroke-linecap:butt"/>
+  <polygon points="631.1,413.1 635.188,408.037 637.578,412.474" style="fill:var(--fig-violet);stroke:none"/>
+  <line x1="598" y1="433" x2="611.312" y2="424.68" style="fill:none;stroke:var(--fig-violet);stroke-width:1.6;stroke-linecap:butt"/>
+  <polygon points="616.4,421.5 612.648,426.817 609.976,422.543" style="fill:var(--fig-violet);stroke:none"/>
+  <line x1="637" y1="445" x2="628.414" y2="429.545" style="fill:none;stroke:var(--fig-violet);stroke-width:1.6;stroke-linecap:butt"/>
+  <polygon points="625.5,424.3 630.617,428.321 626.211,430.769" style="fill:var(--fig-violet);stroke:none"/>
+  <line x1="613" y1="388" x2="618.176" y2="405.253" style="fill:none;stroke:var(--fig-violet);stroke-width:1.6;stroke-linecap:butt"/>
+  <polygon points="619.9,411 615.762,405.977 620.59,404.529" style="fill:var(--fig-violet);stroke:none"/>
+  <circle cx="622" cy="418" r="4.6" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1.2"/>
+</svg>
