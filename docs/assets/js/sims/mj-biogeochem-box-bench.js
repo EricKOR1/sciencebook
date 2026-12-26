@@ -251,11 +251,11 @@ Sims.register('mj-biogeochem-box-bench', {
         ctx.setLineDash([]); ctx.globalAlpha = 1;
       });
       // 교란 표시
-      events.forEach(function (ev) {
+      events.forEach(function (ev, ei) {
         ctx.strokeStyle = T.figRed; ctx.setLineDash([5, 4]); ctx.lineWidth = 1.4;
         ctx.beginPath(); ctx.moveTo(X(ev.t), R.y); ctx.lineTo(X(ev.t), R.y + R.h); ctx.stroke(); ctx.setLineDash([]);
         ctx.fillStyle = T.figRed; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'left'; ctx.textBaseline = 'top';
-        ctx.fillText(ev.lab, X(ev.t) + 3, R.y + 3);
+        ctx.fillText(ev.lab, X(ev.t) + 3, R.y + 3 + (ei % 3) * 14);
       });
       // 곡선
       [[1, T.figGreen, '식생'], [2, T.figAmber, '낙엽'], [3, T.figViolet, '토양']].forEach(function (q) {
