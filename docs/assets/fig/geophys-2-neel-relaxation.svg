@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 388" role="img" aria-labelledby="t-geophys-2-neel-relaxation d-geophys-2-neel-relaxation">
+<title id="t-geophys-2-neel-relaxation">그림 지구물리학 2-6 벽을 넘는 데 걸리는 시간 — 완화 시간과 얼어붙음</title>
+<desc id="d-geophys-2-neel-relaxation">왼쪽: 단자구 알갱이의 에너지. 자기화는 쉬운 축의 두 방향(0°·180°)에 앉고, 돌아서려면 높이 KV 의 벽을 넘어야 한다. 오른쪽: 완화 시간 τ = 10⁻⁹ exp(KV/k_BT) 초. 세로축이 로그 눈금이라 직선이 된다. 100초 선은 실험실의 관측 시간을 기준으로 삼은 보기이다.</desc>
+<text x="186" y="28" text-anchor="middle" style="font-size:14.5px;fill:var(--fig-ink);font-weight:700;paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">에너지의 벽</text>
+<line  x1="56" y1="330" x2="316" y2="330" style="stroke:var(--fig-ink);stroke-width:1.5"/>
+<line  x1="56" y1="330" x2="56" y2="74" style="stroke:var(--fig-ink);stroke-width:1.5"/>
+<polygon points="56,70 60.05,79 51.95,79" style="fill:var(--fig-ink);stroke:none"/>
+<text x="30" y="220" text-anchor="middle" transform="rotate(-90 30 220)" style="font-size:13px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">에너지</text>
+<path d="M56 306 L60.33 305.53 L64.67 304.14 L69 301.84 L73.33 298.65 L77.67 294.61 L82 289.77 L86.33 284.17 L90.67 277.88 L95 270.96 L99.33 263.5 L103.67 255.57 L108 247.27 L112.33 238.67 L116.67 229.88 L121 221 L125.33 212.12 L129.67 203.33 L134 194.73 L138.33 186.43 L142.67 178.5 L147 171.04 L151.33 164.12 L155.67 157.83 L160 152.23 L164.33 147.39 L168.67 143.35 L173 140.16 L177.33 137.86 L181.67 136.47 L186 136 L190.33 136.47 L194.67 137.86 L199 140.16 L203.33 143.35 L207.67 147.39 L212 152.23 L216.33 157.83 L220.67 164.12 L225 171.04 L229.33 178.5 L233.67 186.43 L238 194.73 L242.33 203.33 L246.67 212.12 L251 221 L255.33 229.88 L259.67 238.67 L264 247.27 L268.33 255.57 L272.67 263.5 L277 270.96 L281.33 277.88 L285.67 284.17 L290 289.77 L294.33 294.61 L298.67 298.65 L303 301.84 L307.33 304.14 L311.67 305.53 L316 306" data-v="E" style="fill:none;stroke:var(--fig-blue);stroke-width:3;stroke-linejoin:round;stroke-linecap:round"/>
+<line  x1="56" y1="330" x2="56" y2="335" style="stroke:var(--fig-ink);stroke-width:1.2"/>
+<text x="56" y="350" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">0°</text>
+<line  x1="186" y1="330" x2="186" y2="335" style="stroke:var(--fig-ink);stroke-width:1.2"/>
+<text x="186" y="350" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">90°</text>
+<line  x1="316" y1="330" x2="316" y2="335" style="stroke:var(--fig-ink);stroke-width:1.2"/>
+<text x="316" y="350" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">180°</text>
+<text x="186" y="372" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">자기화가 쉬운 축의 한쪽과 이루는 각</text>
+<line  x1="186" y1="136" x2="316" y2="136" style="stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:4 4"/>
+<line  x1="226.44" y1="306" x2="316" y2="306" style="stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:4 4"/>
+<line  x1="258.22" y1="221" x2="258.22" y2="143.4" style="stroke:var(--fig-ink);stroke-width:1.6"/>
+<polygon points="258.22,137 261.82,145 254.62,145" style="fill:var(--fig-ink);stroke:none"/>
+<line  x1="258.22" y1="221" x2="258.22" y2="298.6" style="stroke:var(--fig-ink);stroke-width:1.6"/>
+<polygon points="258.22,305 254.62,297 261.82,297" style="fill:var(--fig-ink);stroke:none"/>
+<text x="266.22" y="170" text-anchor="start" style="font-size:14px;fill:var(--fig-ink);font-weight:700;paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">벽 <tspan style="font-style:italic">KV</tspan></text>
+<circle  cx="64.67" cy="294.6" r="8" style="fill:var(--fig-red);stroke:var(--fig-ink);stroke-width:1.2"/>
+<line  x1="67.67" y1="271.9" x2="67.67" y2="244.3" style="stroke:var(--fig-red);stroke-width:2.2"/>
+<polygon points="67.67,237.9 71.27,245.9 64.07,245.9" style="fill:var(--fig-red);stroke:none"/>
+<text x="82" y="288.6" text-anchor="start" style="font-size:13px;fill:var(--fig-red);font-weight:700;paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">열에너지 <tspan style="font-style:italic">k</tspan><tspan dy="4" style="font-size:75%">B</tspan><tspan dy="-4">&#8203;</tspan><tspan style="font-style:italic">T</tspan></text>
+<text x="82" y="306.6" text-anchor="start" style="font-size:12.5px;fill:var(--fig-red);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">의 두드림</text>
+<path d="M156.56 117 L157.49 115.48 L158.49 114.02 L159.58 112.6 L160.73 111.25 L161.96 109.96 L163.25 108.73 L164.6 107.58 L166.02 106.49 L167.48 105.49 L169 104.56 L170.56 103.71 L172.17 102.94 L173.82 102.26 L175.49 101.66 L177.2 101.16 L178.93 100.74 L180.68 100.42 L182.45 100.19 L184.22 100.05 L186 100 L187.78 100.05 L189.55 100.19 L191.32 100.42 L193.07 100.74 L194.8 101.16 L196.51 101.66 L198.18 102.26 L199.83 102.94 L201.44 103.71 L203 104.56 L204.52 105.49 L205.98 106.49 L207.4 107.58 L208.75 108.73 L210.04 109.96 L211.27 111.25 L212.42 112.6 L213.51 114.02 L214.51 115.48 L215.44 117"  style="fill:none;stroke:var(--fig-red);stroke-width:2;stroke-linejoin:round;stroke-linecap:round"/>
+<polygon points="215.44,117 208.2,112.06 214.33,108.3" style="fill:var(--fig-red);stroke:none"/>
+<text x="186" y="92" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-red);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">넘으면 반대 방향이 된다</text>
+<text x="555" y="28" text-anchor="middle" style="font-size:14.5px;fill:var(--fig-ink);font-weight:700;paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">기억의 길이</text>
+<rect x="420" y="257.41" width="270" height="72.59" style="fill:var(--fig-soft-red);stroke:none;stroke-width:1.2"/>
+<rect x="420" y="50" width="270" height="207.41" style="fill:var(--fig-soft-blue);stroke:none;stroke-width:1.2"/>
+<line  x1="420" y1="330" x2="690" y2="330" style="stroke:var(--fig-line);stroke-width:0.8"/>
+<text x="413" y="334" text-anchor="end" style="font-size:13px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">10<tspan dy="-5" style="font-size:75%">−5</tspan><tspan dy="5">&#8203;</tspan></text>
+<line  x1="420" y1="278.15" x2="690" y2="278.15" style="stroke:var(--fig-line);stroke-width:0.8"/>
+<text x="413" y="282.15" text-anchor="end" style="font-size:13px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">1</text>
+<line  x1="420" y1="226.3" x2="690" y2="226.3" style="stroke:var(--fig-line);stroke-width:0.8"/>
+<text x="413" y="230.3" text-anchor="end" style="font-size:13px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">10<tspan dy="-5" style="font-size:75%">5</tspan><tspan dy="5">&#8203;</tspan></text>
+<line  x1="420" y1="174.44" x2="690" y2="174.44" style="stroke:var(--fig-line);stroke-width:0.8"/>
+<text x="413" y="178.44" text-anchor="end" style="font-size:13px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">10<tspan dy="-5" style="font-size:75%">10</tspan><tspan dy="5">&#8203;</tspan></text>
+<line  x1="420" y1="122.59" x2="690" y2="122.59" style="stroke:var(--fig-line);stroke-width:0.8"/>
+<text x="413" y="126.59" text-anchor="end" style="font-size:13px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">10<tspan dy="-5" style="font-size:75%">15</tspan><tspan dy="5">&#8203;</tspan></text>
+<line  x1="420" y1="70.74" x2="690" y2="70.74" style="stroke:var(--fig-line);stroke-width:0.8"/>
+<text x="413" y="74.74" text-anchor="end" style="font-size:13px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">10<tspan dy="-5" style="font-size:75%">20</tspan><tspan dy="5">&#8203;</tspan></text>
+<rect x="420" y="50" width="270" height="280" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4"/>
+<line  x1="420" y1="330" x2="420" y2="335" style="stroke:var(--fig-ink);stroke-width:1.2"/>
+<text x="420" y="350" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">10</text>
+<line  x1="465" y1="330" x2="465" y2="335" style="stroke:var(--fig-ink);stroke-width:1.2"/>
+<text x="465" y="350" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">20</text>
+<line  x1="510" y1="330" x2="510" y2="335" style="stroke:var(--fig-ink);stroke-width:1.2"/>
+<text x="510" y="350" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">30</text>
+<line  x1="555" y1="330" x2="555" y2="335" style="stroke:var(--fig-ink);stroke-width:1.2"/>
+<text x="555" y="350" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">40</text>
+<line  x1="600" y1="330" x2="600" y2="335" style="stroke:var(--fig-ink);stroke-width:1.2"/>
+<text x="600" y="350" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">50</text>
+<line  x1="645" y1="330" x2="645" y2="335" style="stroke:var(--fig-ink);stroke-width:1.2"/>
+<text x="645" y="350" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">60</text>
+<line  x1="690" y1="330" x2="690" y2="335" style="stroke:var(--fig-ink);stroke-width:1.2"/>
+<text x="690" y="350" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">70</text>
+<text x="555" y="372" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round"><tspan style="font-style:italic">KV</tspan> / <tspan style="font-style:italic">k</tspan><tspan dy="4" style="font-size:75%">B</tspan><tspan dy="-4">&#8203;</tspan><tspan style="font-style:italic">T</tspan></text>
+<text x="378" y="190" text-anchor="middle" transform="rotate(-90 378 190)" style="font-size:13px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">완화 시간 (초)</text>
+<path d="M420 326.44 L424.5 321.94 L429 317.44 L433.5 312.93 L438 308.43 L442.5 303.92 L447 299.42 L451.5 294.92 L456 290.41 L460.5 285.91 L465 281.41 L469.5 276.9 L474 272.4 L478.5 267.89 L483 263.39 L487.5 258.89 L492 254.38 L496.5 249.88 L501 245.38 L505.5 240.87 L510 236.37 L514.5 231.86 L519 227.36 L523.5 222.86 L528 218.35 L532.5 213.85 L537 209.34 L541.5 204.84 L546 200.34 L550.5 195.83 L555 191.33 L559.5 186.83 L564 182.32 L568.5 177.82 L573 173.31 L577.5 168.81 L582 164.31 L586.5 159.8 L591 155.3 L595.5 150.8 L600 146.29 L604.5 141.79 L609 137.28 L613.5 132.78 L618 128.28 L622.5 123.77 L627 119.27 L631.5 114.77 L636 110.26 L640.5 105.76 L645 101.25 L649.5 96.75 L654 92.25 L658.5 87.74 L663 83.24 L667.5 78.73 L672 74.23 L676.5 69.73 L681 65.22 L685.5 60.72 L690 56.22" data-v="tau" style="fill:none;stroke:var(--fig-ink);stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round"/>
+<line  x1="420" y1="257.41" x2="690" y2="257.41" style="stroke:var(--fig-red);stroke-width:1.6;stroke-dasharray:6 4"/>
+<circle data-v="pt" cx="488.98" cy="257.41" r="5.5" style="fill:var(--fig-amber);stroke:var(--fig-ink);stroke-width:1.2"/>
+<text x="498.98" y="271.41" text-anchor="start" style="font-size:13px;fill:var(--fig-ink);font-weight:700">100초 (실험실)</text>
+<circle data-v="pt" cx="607.08" cy="139.21" r="5.5" style="fill:var(--fig-amber);stroke:var(--fig-ink);stroke-width:1.2"/>
+<text x="597.08" y="133.21" text-anchor="end" style="font-size:13px;fill:var(--fig-ink);font-weight:700">78만 년</text>
+<circle data-v="pt" cx="645.92" cy="100.34" r="5.5" style="fill:var(--fig-amber);stroke:var(--fig-ink);stroke-width:1.2"/>
+<text x="635.92" y="94.34" text-anchor="end" style="font-size:13px;fill:var(--fig-ink);font-weight:700">45억 년</text>
+<text x="682" y="316" text-anchor="end" style="font-size:14px;fill:var(--fig-red);font-weight:700">기억이 없다</text>
+<text x="432" y="76" text-anchor="start" style="font-size:14px;fill:var(--fig-blue);font-weight:700">얼어붙는다</text>
+</svg>
