@@ -45,8 +45,9 @@ Sims.register('mj-eclogite-buoyancy', {
     }
     /* 부력의 방향: +1 가라앉음, −1 떠오름, 0 중립. 중립 판정을 먼저 한다 */
     function dir() {
+      /* 읽은값이 소수 셋째 자리까지이므로, 그 자리에서 맨틀 밀도와 같으면 중립으로 본다 */
       var d = rhoAvg() - state.rm;
-      if (Math.abs(d) < 5e-4) return 0;
+      if (Math.abs(d) < 6e-4) return 0;
       return d > 0 ? 1 : -1;
     }
     function speed() {
@@ -164,7 +165,7 @@ Sims.register('mj-eclogite-buoyancy', {
       /* 화살표 — 중립이면 그리지 않는다 */
       if (dd === 0) {
         ctx.fillStyle = T.figInk; ctx.textAlign = 'center'; ctx.font = '12px ' + (T.fontBody || 'sans-serif');
-        ctx.fillText('0.00 cm/년 \u2014 멈춤 (중립)', cx, cy + 34);
+        ctx.fillText('0.00 cm/년 \u2014 멈춤 (중립)', cx, cy - 28);
         ctx.fillStyle = T.figMuted; ctx.font = '11.5px ' + (T.fontBody || 'sans-serif');
         ctx.fillText('스토크스 어림 (지름 10 km, 점성 10²⁰ Pa·s)', cx, bot + 18);
         return;

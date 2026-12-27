@@ -8,7 +8,7 @@ Sims.register('mj-afm-tieline-explorer', {
     var state = { T: 540, A: 0.33, mg: 0.40 };   /* 처음 점 = 예제 1 의 시료 */
 
     var cv = api.canvas({
-      aspect: function (w) { return w < 620 ? 1.30 : 0.60; },
+      aspect: function (w) { return w < 620 ? 1.38 : 0.60; },
       label: 'AFM 삼각형 위의 광물 조성점과 묶인 선, 전암 조성점이 드는 세 상 삼각형',
     });
     var ctx = cv.ctx;
@@ -161,8 +161,8 @@ Sims.register('mj-afm-tieline-explorer', {
     /* ── 화면 ── */
     function geom() {
       var w = cv.w, h = cv.h, stacked = w < 620;
-      var box = stacked ? { x: 0, y: 0, w: w, h: h * 0.74 } : { x: 0, y: 0, w: w * 0.66, h: h };
-      var info = stacked ? { x: 8, y: h * 0.75, w: w - 16, h: h * 0.25 }
+      var box = stacked ? { x: 0, y: 0, w: w, h: h * 0.70 } : { x: 0, y: 0, w: w * 0.66, h: h };
+      var info = stacked ? { x: 8, y: h * 0.705, w: w - 16, h: h * 0.29 }
         : { x: w * 0.67, y: 14, w: w * 0.33 - 10, h: h - 28 };
       /* A 는 1.0 ~ -0.6 까지: 세로 1.6*s*sin60, 가로 1.6*s */
       var s = Math.min((box.w - 86) / 1.6, (box.h - 76) / (1.6 * Math.sqrt(3) / 2));
@@ -270,7 +270,7 @@ Sims.register('mj-afm-tieline-explorer', {
         line(XY(g, pt(top.quad[0], state.T)), XY(g, pt(top.quad[2], state.T)), T.figRed, 1.4, [5, 4]);
       }
       /* 광물 점 */
-      var LBL = { Als: [12, 16, 'left'], St: [0, -13, 'center'], Grt: [-10, -9, 'right'],
+      var LBL = { Als: [12, 16, 'left'], St: [-11, 0, 'right'], Grt: [-10, -9, 'right'],
         Chl: [11, 2, 'left'], Bt: [0, 19, 'center'] };
       top.phases.forEach(function (n) {
         var p = XY(g, pt(n, state.T));
