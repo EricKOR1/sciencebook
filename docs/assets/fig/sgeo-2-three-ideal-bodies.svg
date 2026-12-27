@@ -20,9 +20,11 @@
 <polygon points="48,190 44.22,199 51.78,199" style="fill:var(--fig-ink);stroke:none"/>
 <polygon points="226,366 217,362.22 217,369.78" style="fill:var(--fig-ink);stroke:none"/>
 <line x1="85.84" y1="190" x2="85.84" y2="366" style="stroke:var(--fig-muted);stroke-width:1.2;stroke-dasharray:4 4"/>
-<text x="85.84" y="384" text-anchor="middle" style="font-size:13.5px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">t<tspan dy="4" style="font-size:0.78em">1</tspan></text>
+<line x1="85.84" y1="366" x2="85.84" y2="371" style="stroke:var(--fig-ink);stroke-width:1.5"/>
+<text x="85.84" y="386" text-anchor="middle" style="font-size:13.5px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">t<tspan dy="4" style="font-size:0.78em">1</tspan></text>
 <line x1="168.4" y1="190" x2="168.4" y2="366" style="stroke:var(--fig-muted);stroke-width:1.2;stroke-dasharray:4 4"/>
-<text x="168.4" y="384" text-anchor="middle" style="font-size:13.5px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">t<tspan dy="4" style="font-size:0.78em">2</tspan></text>
+<line x1="168.4" y1="366" x2="168.4" y2="371" style="stroke:var(--fig-ink);stroke-width:1.5"/>
+<text x="168.4" y="386" text-anchor="middle" style="font-size:13.5px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">t<tspan dy="4" style="font-size:0.78em">2</tspan></text>
 <text x="85.84" y="168" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">하중을</text>
 <text x="85.84" y="184" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">건다</text>
 <text x="168.4" y="168" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">하중을</text>
@@ -31,8 +33,9 @@
 <text x="158" y="402" text-anchor="middle" style="font-size:13.5px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">시간 t</text>
 <path d="M48 366 L85.84 366 L85.84 264 L168.4 264 L168.4 366 L220 366" style="fill:none;stroke:var(--fig-blue);stroke-width:3;stroke-linecap:round;stroke-linejoin:round"/>
 <text x="127.12" y="255" text-anchor="middle" style="font-size:13px;fill:var(--fig-blue);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">일정</text>
-<text x="174.4" y="325.2" text-anchor="start" style="font-size:13px;fill:var(--fig-blue);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">모두 </text>
-<text x="195.06" y="341.2" text-anchor="middle" style="font-size:13px;fill:var(--fig-blue);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">복귀</text>
+<text x="195.92" y="304.8" text-anchor="middle" style="font-size:13px;fill:var(--fig-blue);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">모두</text>
+<text x="195.92" y="320.8" text-anchor="middle" style="font-size:13px;fill:var(--fig-blue);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">되돌아</text>
+<text x="195.92" y="336.8" text-anchor="middle" style="font-size:13px;fill:var(--fig-blue);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">온다</text>
 <rect x="250" y="10" width="220" height="400" rx="8" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1"/>
 <text x="360" y="34" text-anchor="middle" style="font-size:15px;fill:var(--fig-ink);font-weight:700;paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">점성 — 완충 통</text>
 <line x1="284" y1="60" x2="284" y2="104" style="stroke:var(--fig-ink);stroke-width:2.5"/>
@@ -49,16 +52,18 @@
 <line x1="398" y1="82" x2="428" y2="82" style="stroke:var(--fig-ink);stroke-width:2.4"/>
 <polygon points="436,82 426,77.8 426,86.2" style="fill:var(--fig-ink);stroke:none"/>
 <text x="444" y="87" text-anchor="start" style="font-size:15px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">σ</text>
-<text x="360" y="136" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">τ = ηγ̇</text>
+<text x="360" y="136" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">τ = ηγ<tspan dx="-6.6">˙</tspan><tspan dx="2.6">​</tspan></text>
 <rect x="284" y="196" width="172" height="170" rx="0" style="fill:var(--fig-panel);stroke:none;stroke-width:1"/>
 <line x1="284" y1="196" x2="284" y2="366" style="stroke:var(--fig-ink);stroke-width:1.5"/>
 <line x1="284" y1="366" x2="456" y2="366" style="stroke:var(--fig-ink);stroke-width:1.5"/>
 <polygon points="284,190 280.22,199 287.78,199" style="fill:var(--fig-ink);stroke:none"/>
 <polygon points="462,366 453,362.22 453,369.78" style="fill:var(--fig-ink);stroke:none"/>
 <line x1="321.84" y1="190" x2="321.84" y2="366" style="stroke:var(--fig-muted);stroke-width:1.2;stroke-dasharray:4 4"/>
-<text x="321.84" y="384" text-anchor="middle" style="font-size:13.5px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">t<tspan dy="4" style="font-size:0.78em">1</tspan></text>
-<line x1="404.4" y1="190" x2="404.4" y2="366" style="stroke:var(--fig-muted);stroke-width:1.2;stroke-dasharray:4 4"/>
-<text x="404.4" y="384" text-anchor="middle" style="font-size:13.5px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">t<tspan dy="4" style="font-size:0.78em">2</tspan></text>
+<line x1="321.84" y1="366" x2="321.84" y2="371" style="stroke:var(--fig-ink);stroke-width:1.5"/>
+<text x="321.84" y="386" text-anchor="middle" style="font-size:13.5px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">t<tspan dy="4" style="font-size:0.78em">1</tspan></text>
+<line x1="404.4" y1="190" x2="404.4" y2="264" style="stroke:var(--fig-muted);stroke-width:1.2;stroke-dasharray:4 4"/>
+<line x1="404.4" y1="366" x2="404.4" y2="371" style="stroke:var(--fig-ink);stroke-width:1.5"/>
+<text x="404.4" y="386" text-anchor="middle" style="font-size:13.5px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">t<tspan dy="4" style="font-size:0.78em">2</tspan></text>
 <text x="321.84" y="168" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">하중을</text>
 <text x="321.84" y="184" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">건다</text>
 <text x="404.4" y="168" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">하중을</text>
@@ -66,8 +71,8 @@
 <text x="266" y="290" text-anchor="middle" transform="rotate(-90 266 290)" style="font-size:13.5px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">변형률 ε</text>
 <text x="394" y="402" text-anchor="middle" style="font-size:13.5px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">시간 t</text>
 <path d="M284 366 L321.84 366 L404.4 264 L456 264" style="fill:none;stroke:var(--fig-red);stroke-width:3;stroke-linecap:round;stroke-linejoin:round"/>
-<text x="370" y="347.3" text-anchor="start" style="font-size:13px;fill:var(--fig-red);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">응력이 속도를</text>
-<text x="370" y="363.3" text-anchor="start" style="font-size:13px;fill:var(--fig-red);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">정한다</text>
+<text x="370" y="338.8" text-anchor="start" style="font-size:13px;fill:var(--fig-red);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">응력이 속도를</text>
+<text x="370" y="354.8" text-anchor="start" style="font-size:13px;fill:var(--fig-red);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">정한다</text>
 <text x="430.2" y="255" text-anchor="middle" style="font-size:13px;fill:var(--fig-red);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">그대로</text>
 <rect x="486" y="10" width="220" height="400" rx="8" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1"/>
 <text x="596" y="34" text-anchor="middle" style="font-size:15px;fill:var(--fig-ink);font-weight:700;paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">소성 — 바닥에 놓인 토막</text>
@@ -88,9 +93,9 @@
 <line x1="658" y1="102" x2="651" y2="109" style="stroke:var(--fig-muted);stroke-width:1"/>
 <line x1="668" y1="102" x2="661" y2="109" style="stroke:var(--fig-muted);stroke-width:1"/>
 <rect x="552" y="66" width="62" height="36" rx="0" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:2"/>
-<line x1="614" y1="82" x2="654" y2="82" style="stroke:var(--fig-ink);stroke-width:2.4"/>
-<polygon points="662,82 652,77.8 652,86.2" style="fill:var(--fig-ink);stroke:none"/>
-<text x="668" y="87" text-anchor="start" style="font-size:14px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">σ = σ<tspan dy="4" style="font-size:0.78em">y</tspan></text>
+<line x1="614" y1="82" x2="642" y2="82" style="stroke:var(--fig-ink);stroke-width:2.4"/>
+<polygon points="650,82 640,77.8 640,86.2" style="fill:var(--fig-ink);stroke:none"/>
+<text x="654" y="87" text-anchor="start" style="font-size:13.5px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">σ = σ<tspan dy="4" style="font-size:0.78em">y</tspan></text>
 <text x="596" y="136" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">σ = σ<tspan dy="4" style="font-size:0.78em">y</tspan><tspan dy="-4"> 에서 흐른다</tspan></text>
 <rect x="520" y="196" width="172" height="170" rx="0" style="fill:var(--fig-panel);stroke:none;stroke-width:1"/>
 <line x1="520" y1="196" x2="520" y2="366" style="stroke:var(--fig-ink);stroke-width:1.5"/>
@@ -98,9 +103,11 @@
 <polygon points="520,190 516.22,199 523.78,199" style="fill:var(--fig-ink);stroke:none"/>
 <polygon points="698,366 689,362.22 689,369.78" style="fill:var(--fig-ink);stroke:none"/>
 <line x1="557.84" y1="190" x2="557.84" y2="366" style="stroke:var(--fig-muted);stroke-width:1.2;stroke-dasharray:4 4"/>
-<text x="557.84" y="384" text-anchor="middle" style="font-size:13.5px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">t<tspan dy="4" style="font-size:0.78em">1</tspan></text>
-<line x1="640.4" y1="190" x2="640.4" y2="366" style="stroke:var(--fig-muted);stroke-width:1.2;stroke-dasharray:4 4"/>
-<text x="640.4" y="384" text-anchor="middle" style="font-size:13.5px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">t<tspan dy="4" style="font-size:0.78em">2</tspan></text>
+<line x1="557.84" y1="366" x2="557.84" y2="371" style="stroke:var(--fig-ink);stroke-width:1.5"/>
+<text x="557.84" y="386" text-anchor="middle" style="font-size:13.5px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">t<tspan dy="4" style="font-size:0.78em">1</tspan></text>
+<line x1="640.4" y1="190" x2="640.4" y2="264" style="stroke:var(--fig-muted);stroke-width:1.2;stroke-dasharray:4 4"/>
+<line x1="640.4" y1="366" x2="640.4" y2="371" style="stroke:var(--fig-ink);stroke-width:1.5"/>
+<text x="640.4" y="386" text-anchor="middle" style="font-size:13.5px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">t<tspan dy="4" style="font-size:0.78em">2</tspan></text>
 <text x="557.84" y="168" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">하중을</text>
 <text x="557.84" y="184" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">건다</text>
 <text x="640.4" y="168" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">하중을</text>
@@ -108,7 +115,7 @@
 <text x="502" y="290" text-anchor="middle" transform="rotate(-90 502 290)" style="font-size:13.5px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">변형률 ε</text>
 <text x="630" y="402" text-anchor="middle" style="font-size:13.5px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">시간 t</text>
 <path d="M520 366 L557.84 366 L640.4 264 L692 264" style="fill:none;stroke:var(--fig-green);stroke-width:3;stroke-linecap:round;stroke-linejoin:round"/>
-<text x="606" y="347.3" text-anchor="start" style="font-size:13px;fill:var(--fig-green);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">속도는 바깥이</text>
-<text x="606" y="363.3" text-anchor="start" style="font-size:13px;fill:var(--fig-green);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">정한다</text>
+<text x="606" y="338.8" text-anchor="start" style="font-size:13px;fill:var(--fig-green);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">속도는 바깥이</text>
+<text x="606" y="354.8" text-anchor="start" style="font-size:13px;fill:var(--fig-green);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">정한다</text>
 <text x="666.2" y="255" text-anchor="middle" style="font-size:13px;fill:var(--fig-green);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">그대로</text>
 </svg>
