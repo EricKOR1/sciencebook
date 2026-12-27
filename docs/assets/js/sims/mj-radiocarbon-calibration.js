@@ -3,7 +3,7 @@
    시료 여럿: 첫째(가장 안쪽 나이테)가 θ, 다음은 100년씩 젊다. 둘째부터의 측정값은 '숨은 참 연대'에서 곡선이 주는 값 + R(우연한 오차 없음). */
 Sims.register('mj-radiocarbon-calibration', {
   title: '방사성 탄소 보정 — 곡선의 꼴이 답의 폭을 정한다',
-  caption: '왼쪽 종 모양은 잰 방사성 탄소 나이, 아래쪽 종 모양은 곡선으로 옮긴 달력 연대이다. 오차를 그대로 두고 측정값만 옮겨 보면 곡선이 가파른 곳에서는 좁게, 평탄한 곳에서는 넓게 번지거나 봉우리가 여럿이 된다. 저수지 효과를 키우면 빼지 않았을 때의 답(아래 칸의 점선)이 늙은 쪽으로 밀려난다. 시료 수를 늘리면 나이테 간격을 아는 나무처럼 여러 값을 곡선의 꼴에 한꺼번에 맞추어 폭이 준다. 세 곡선은 모두 연습용으로 지어낸 것이며 실제 대기의 값이 아니다. 곡선 자체의 오차는 넣지 않았고, 둘째 시료부터는 우연한 오차가 없는 값을 쓴다.',
+  caption: '왼쪽 종 모양은 잰 방사성 탄소 나이, 아래쪽 종 모양은 곡선으로 옮긴 달력 연대이다. 오차를 그대로 두고 측정값만 옮겨 보면 곡선이 가파른 곳에서는 좁게, 평탄한 곳에서는 넓게 번지거나 봉우리가 여럿이 된다. 저수지 효과를 키우면 빼지 않았을 때의 답(아래 칸의 점선)이 늙은 쪽으로 밀려난다. 시료 수를 늘리면 나이테 간격을 아는 나무처럼 여러 값을 곡선의 꼴에 한꺼번에 맞추어 폭이 준다. 시료가 둘 이상이고 가로선이 곡선과 여러 번 만나면 「첫 시료의 참 연대를 다음 만나는 곳으로」 단추가 켜진다. 만나는 곳 가운데 어느 것을 참으로 놓고 나머지 시료의 값을 만들지 바꾸는 단추이다. 세 곡선은 모두 연습용으로 지어낸 것이며 실제 대기의 값이 아니다. 곡선 자체의 오차는 넣지 않았고, 둘째 시료부터는 우연한 오차가 없는 값을 쓴다.',
   init: function (api) {
     var id = 'mj-radiocarbon-calibration-', XA = 10000, XB = 11400, YA = 8800, YB = 10000;
     var CV = {
@@ -27,6 +27,7 @@ Sims.register('mj-radiocarbon-calibration', {
     function hpd(P, f) { var ix = P.map(function (v, i) { return i; }).sort(function (a, b) { return P[b] - P[a]; }), S = {}, a = 0, i, n = 0; for (i = 0; i < ix.length && a < f; i++) { a += P[ix[i]]; S[ix[i]] = 1; n++; } var o = [], on = null; for (i = 0; i <= P.length; i++) { if (S[i]) { if (on === null) on = i; } else if (on !== null) { o.push([XA + on, XA + i - 1]); on = null; } } return { iv: o, n: n - 1 }; }
     function num(v) { v = Math.round(v); return v >= 10000 ? '1만' + (v > 10000 ? ' ' + (v - 10000) : '') : String(v); }
     function ivs(a) { return a.length ? a.map(function (q) { return q[1] - q[0] < 1 ? num(q[0]) : num(q[0]) + '~' + num(q[1]); }).join(', ') + '년 전' : '곡선 밖'; }
+    function cut(o, lo, hi) { return o.length && ((hi > c(XB) && o[o.length - 1][1] >= XB) || (lo < c(XA) && o[0][0] <= XA)) ? ' (곡선이 끝나 그 바깥은 모른다)' : ''; }
     function text(t, x, y, col, al, bold, size) { ctx.font = (bold ? '600 ' : '') + (size || 13) + 'px ' + T.fontBody; ctx.textAlign = al || 'left'; ctx.textBaseline = 'alphabetic'; ctx.lineWidth = 4; ctx.lineJoin = 'round'; ctx.strokeStyle = T.figPaper; ctx.strokeText(t, x, y); ctx.fillStyle = col || T.figInk; ctx.fillText(t, x, y); }
     function line(p, col, w, dash) { ctx.beginPath(); p.forEach(function (q, i) { if (i) ctx.lineTo(q[0], q[1]); else ctx.moveTo(q[0], q[1]); }); ctx.strokeStyle = col; ctx.lineWidth = w; ctx.setLineDash(dash || []); ctx.stroke(); ctx.setLineDash([]); }
     function area(p, col) { ctx.beginPath(); p.forEach(function (q, i) { if (i) ctx.lineTo(q[0], q[1]); else ctx.moveTo(q[0], q[1]); }); ctx.closePath(); ctx.fillStyle = col; ctx.fill(); }
@@ -56,9 +57,9 @@ Sims.register('mj-radiocarbon-calibration', {
       text('연습용으로 지어낸 곡선', x1 - 8, y0 + 19, T.figBlue, 'right', true); if (!nar) text('잰 값의 분포', x0 - 8, y1 + 16, T.figRed, 'right');
       if (!inn) text('뺀 나이가 이 곡선의 범위 밖이다', (x0 + x1) / 2, (z0 + z1) / 2, T.figRed, 'center', true);
       else { var ly = z0 + 17; if (one) { text('점선: 첫 시료만 썼을 때', x0 + 8, ly, T.figAmber, 'left', false, 12); ly += 16; } if (U) { text('긴 점선: 저수지 효과를 빼지 않았을 때', x0 + 8, ly, T.figMuted, 'left', false, 12); } text('확률', x0 - 8, z0 + 17, T.figInk, 'right'); }
-      rM.set(v + ' ± ' + s.sg + '년'); rX.set(xs.length ? xs.length + '곳 — ' + xs.map(num).join(', ') + '년 전' : '없음'); rB.set(ivs(bd));
+      rM.set(v + ' ± ' + s.sg + '년'); rX.set(xs.length ? xs.length + '곳 — ' + xs.map(num).join(', ') + '년 전' : '없음'); rB.set(ivs(bd) + cut(bd, v - s.sg, v + s.sg));
       if (P) { var H = hpd(P, 0.6827); rH.set(ivs(H.iv) + (s.n > 1 ? ' (시료 ' + nn + '개' + (nn < s.n ? ', 나머지는 곡선 밖' : '') + ')' : '')); } else rH.set('—');
-      rU.set(s.R === 0 ? '효과가 0 이라 같다' : ivs(band(s.m - s.sg, s.m + s.sg)));
+      var bu = band(s.m - s.sg, s.m + s.sg); rU.set(s.R === 0 ? '효과가 0 이라 같다' : ivs(bu) + cut(bu, s.m - s.sg, s.m + s.sg));
       bk.disabled = s.n < 2 || xs.length < 2;
     }
     var yr = function (v) { return v + '년'; };
