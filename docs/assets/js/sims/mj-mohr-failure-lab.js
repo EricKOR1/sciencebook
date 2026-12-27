@@ -8,7 +8,7 @@ Sims.register('mj-mohr-failure-lab', {
     var D = Math.PI / 180, id = 'mj-mohr-failure-lab-';
     var st = { s1: 65, s3: 25, P: 0, T: 5, phi: 30, env: 0, v: 1, old: false, b: 30, mu: 0.6 };
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.75 : 0.5; }, label: '모어 원과 포락선, 깨지는 블록' }), ctx = cv.ctx, K;
-    var rD = api.readout('차등 응력 '), rS = api.readout('상태 '), rF = api.readout('처음 일어나는 파괴 '), rO = api.readout('묵은 단층 ');
+    var rD = api.readout('차등 응력 '), rS = api.readout('상태 '), rF = api.readout('새로 깨질 때의 파괴 '), rO = api.readout('묵은 단층 ');
     function n1(v) { var t = (Math.round(v * 10) / 10).toFixed(1); if (t === '-0.0') t = '0.0'; return t.replace('-', '−'); }
     // 이 크기의 원이 왼쪽으로 가다 처음 닿는 자리
     function touch(rho, T, phi, env) {
@@ -22,11 +22,12 @@ Sims.register('mj-mohr-failure-lab', {
       if (env === 2 && sn < 0) { m = Math.sqrt(rho * rho - C * C); return { m: m, sn: 0, tau: C, beta: 0.5 * Math.acos(m / rho) / D, kind: 'shear' }; }
       return { m: m, sn: sn, tau: rho * Math.cos(f), beta: 45 - phi / 2, kind: sn < 0 ? 'ext' : 'shear' };
     }
+    var TOL = 0.05;   // 화면의 값이 0.1 MPa 단위이므로 그 반올림 폭 안이면 닿은 것으로 본다
     function solve() {
       var rho = (st.s1 - st.s3) / 2, sm = (st.s1 + st.s3) / 2, t = touch(rho, st.T, st.phi, st.env), o = { rho: rho, sm: sm, m: sm - st.P, t: t, Pc: sm - t.m };
-      o.fail = st.P >= o.Pc - 1e-9;
+      o.fail = st.P >= o.Pc - TOL;
       var th = 2 * (90 - st.b) * D; o.on = sm + rho * Math.cos(th); o.ot = rho * Math.sin(th); o.one = o.on - st.P;
-      o.oPc = o.on - o.ot / st.mu; o.oslip = st.old && (o.one <= 0 || o.ot >= st.mu * o.one - 1e-9); return o;
+      o.oPc = o.on - o.ot / st.mu; o.oslip = st.old && (o.one <= 0 || (o.ot > 1e-9 && st.P >= o.oPc - TOL)); return o;
     }
     // σ1 방향 s, 블록 쪽 법선 n → 그 블록의 움직임(면에 나란)
     function slip(s, n) { var q = [-s[1], s[0]], a = n[0] * q[0] + n[1] * q[1], b = n[0] * s[0] + n[1] * s[1], d = [a * q[0] - b * s[0], a * q[1] - b * s[1]], k = d[0] * n[0] + d[1] * n[1]; d = [d[0] - k * n[0], d[1] - k * n[1]]; k = Math.hypot(d[0], d[1]); return k < 1e-6 ? null : [d[0] / k, d[1] / k]; }
@@ -91,14 +92,14 @@ Sims.register('mj-mohr-failure-lab', {
         : o.oslip && o.one <= 0 ? ['묵은 단층이 벌어진다', '면의 유효 수직 응력이 0 이하'] : o.oslip ? ['묵은 단층이 미끄러진다', st.v === 2 ? '이 면은 오른쪽 어긋남' : st.v === 1 ? '상반이 아래로' : '상반이 위로'] : ['깨지지 않음', st.old ? '점선: 멈춰 있는 묵은 단층' : ''];
       text(ln[0], bx, by + s + up + 46, o.fail ? K.figRed : o.oslip ? K.figViolet : K.figGreen, 'center', true, 14.5); text(ln[1], bx, by + s + up + 65, K.figInk, 'center', false, 12.5);
       var r = 2 * o.rho / st.T; rD.set(n1(2 * o.rho) + ' MPa = ' + n1(r) + 'T' + (r < 4 ? ' (4T 보다 작다)' : r > 4 ? ' (4T 보다 크다)' : ' (= 4T)'));
-      rS.set(o.fail ? (o.Pc < 0 ? '파괴 — 유체압이 0 이어도 이미 포락선을 넘는다' : '파괴 — Pf = ' + n1(o.Pc) + ' MPa 에서 포락선에 닿았다') : '안전 — Pf 를 ' + n1(o.Pc - st.P) + ' MPa 더 올리면 닿는다');
+      rS.set(o.fail ? (Math.abs(o.Pc) < TOL ? '파괴 — 유체압이 0 일 때 꼭 포락선에 닿는다' : o.Pc < 0 ? '파괴 — 유체압이 0 이어도 이미 포락선을 넘는다' : '파괴 — Pf = ' + n1(o.Pc) + ' MPa 에서 포락선에 닿았다') : '안전 — Pf 를 ' + n1(o.Pc - st.P) + ' MPa 더 올리면 닿는다');
       rF.set(kindWord(t, o.rho));
       rO.set(!st.old ? '끔' : 'β = ' + st.b + '°, σₙ′ = ' + n1(o.one) + ', τ = ' + n1(o.ot) + ' MPa → ' + (o.oslip ? (o.one <= 0 ? '벌어진다' : '미끄러진다') : '멈춤 (Pf ' + n1(o.oPc) + ' MPa 에서 ' + (o.ot < 1e-9 ? '벌어짐)' : '미끄러짐)')));
     }
     var mp = function (v) { return n1(v) + ' MPa'; }, sl = {}, busy = false;
     function mk(key, label, a, b, step, f) { sl[key] = api.slider({ id: id + key, label: label, min: a, max: b, step: step, value: st[key], format: f, onInput: function (v) {
       st[key] = v; if (!busy) { busy = true; if (key === 's1' && st.s3 > v) sl.s3.set(v); if (key === 's3' && st.s1 < v) sl.s1.set(v); busy = false; } draw(); } }); }
-    mk('s1', 'σ₁', 0, 200, 0.2, mp); mk('s3', 'σ₃', 0, 100, 0.2, mp); mk('P', '공극 유체압 Pf', 0, 100, 0.2, mp); mk('T', '인장 강도 T', 1, 15, 0.5, mp); mk('phi', '내부 마찰각 φ', 20, 45, 1, function (v) { return v + '°'; });
+    mk('s1', 'σ₁', 0, 200, 0.1, mp); mk('s3', 'σ₃', 0, 100, 0.1, mp); mk('P', '공극 유체압 Pf', 0, 100, 0.1, mp); mk('T', '인장 강도 T', 1, 15, 0.5, mp); mk('phi', '내부 마찰각 φ', 20, 45, 1, function (v) { return v + '°'; });
     function radio(items, key) { var g = api.group(), bs = items.map(function (it) { return api.button(it[0], function () { st[key] = it[1]; bs.forEach(function (b, i) { b.setAttribute('aria-pressed', items[i][1] === it[1]); }); draw(); }, { toggle: true, pressed: st[key] === it[1], parent: g }); }); }
     radio([['그리피스', 0], ['쿨롱 (C = 2T)', 1], ['둘을 이은 것', 2]], 'env'); radio([['σ₁ 이 연직', 1], ['σ₂ 가 연직', 2], ['σ₃ 가 연직', 3]], 'v');
     api.button('묵은 단층', function (b) { st.old = !st.old; b.setAttribute('aria-pressed', st.old); draw(); }, { toggle: true });
