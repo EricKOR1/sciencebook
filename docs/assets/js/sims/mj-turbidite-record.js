@@ -16,7 +16,7 @@ Sims.register('mj-turbidite-record', {
     function sOf(U) { return 1 - Math.pow(Math.max(0, Math.min(1, U / Up(st.x))), 2 / 3); }
     /* 지금까지 쌓인 구간들 */
     function record(s) {
-      var out = [], u0 = Up(st.x), k = Math.min(1.25, Math.max(0.55, Math.sqrt(cx(st.x) * hx(st.x) / (cx(20) * hx(20) / st.c * 0.02))));
+      var out = [], u0 = Up(st.x), k = Math.min(1.25, Math.max(0.8, Math.sqrt(cx(st.x) * hx(st.x) / (cx(20) * hx(20) / st.c * 0.02))));
       Z.forEach(function (z, i) {
         var a = i ? Math.min(u0, z.hi) : u0; if (u0 <= z.lo) return;
         var s0 = sOf(a), s1 = z.lo ? sOf(z.lo) : 1, f = Math.max(0, Math.min(1, (s - s0) / (s1 - s0))); if (f <= 0) return;
@@ -27,7 +27,7 @@ Sims.register('mj-turbidite-record', {
     }
     function cur(U) { for (var i = 0; i < 5; i++) if (U >= Z[i].lo) return i; return 4; }
     var cv = api.canvas({
-      aspect: function (w) { return w < 560 ? 1.75 : 0.74; },
+      aspect: function (w) { return w < 560 ? 1.9 : 0.74; },
       label: '위는 비탈과 평지를 왼쪽에서 오른쪽으로 흐르는 저탁류의 단면, 아래 왼쪽은 관측 지점에 자라는 주상도, 아래 오른쪽은 그 지점의 유속이 시간에 따라 줄어드는 곡선.'
     });
     var ctx = cv.ctx;
@@ -99,7 +99,7 @@ Sims.register('mj-turbidite-record', {
       var C = [], D = []; for (j = 0; j <= 200; j++) { e = j / 200; var P = [gx + gw * 0.9 * (ARR + (1 - ARR) * e), Y(Uat(e))]; D.push(P); if (e <= s) C.push(P); }
       var xa = D[0][0]; ln([[xa, gb]].concat(D), t.figMuted, 1.2, [4, 4]); if (s >= 0) { ln([[xa, gb]].concat(C), t.figRed, 3); var pn = C[C.length - 1]; ctx.beginPath(); ctx.arc(pn[0], pn[1], 5, 0, 7); ctx.fillStyle = t.figRed; ctx.fill(); ctx.strokeStyle = t.figInk; ctx.lineWidth = 1.4; ctx.stroke(); }
       ctx.strokeStyle = t.figInk; ctx.lineWidth = 1.4; ctx.strokeRect(gx, gt, gw, gh);
-      tx('앞머리가 닿은 때', xa - 5, gb - 10, t.figInk, 'right', false, 11); tx('시간 → (구간의 경계는 모식)', gx + gw / 2, gb + 15, t.figInk, 'center', false, 12);
+      tx('앞머리가 닿은 때', xa + 6, gb - 10, t.figInk, 'left', false, 11); tx('시간 → (구간의 경계는 모식)', gx + gw / 2, gb + 15, t.figInk, 'center', false, 12);
       /* 글 */
       r1.set(u0.toFixed(2) + ' m/s'); r2.set(s < 0 ? '아직 닿지 않음' : U.toFixed(2) + ' m/s'); r3.set(s < 0 ? '–' : s >= 1 ? '끝남 (T_e까지)' : Z[cur(U)].n);
       var f = cur(u0); r4.set(Z[f].n + '부터 T_e까지' + (f ? ' (빠진 구간 ' + Z.slice(0, f).map(function (z) { return z.n; }).join(', ') + ')' : ' (다섯 구간 모두)'));

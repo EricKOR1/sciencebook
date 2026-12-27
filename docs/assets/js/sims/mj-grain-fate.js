@@ -80,7 +80,7 @@ Sims.register('mj-grain-fate', {
       ctx.strokeStyle = t.figInk; ctx.lineWidth = 1.4; ctx.strokeRect(L, T, W, H);
       tx('지름 d (mm, 로그 눈금)', L + W / 2, T + H + 33, t.figInk, 'center'); tx('전단 속도 u* (m/s, 로그 눈금)', 12, T + H / 2, t.figInk, 'center', false, 12, -Math.PI / 2);
       tx('부유', X(0.03), Y(0.25), t.figBlue, 'center', true, 16); tx('소류', X(8), Y(0.2), t.figAmber, 'center', true, 16); tx('멈춤', X(3), Y(0.006), t.figInk, 'center', true, 16);
-      tx('문턱 u*c', X(0.0075), Y(usc(0.0075e-3)) + 14, t.figRed, 'left', true, 12); tx('u* = w_s', X(0.056), Y(0.0021), t.figBlue, 'left', true, 12);
+      tx('문턱 u*c', X(0.0075), Y(usc(0.0075e-3)) + 14, t.figRed, 'left', true, 12); tx('u* = w_s', X(0.040), Y(0.0022), t.figBlue, 'right', true, 12);
       var px = X(st.d), py = Y(o.us);
       ln([[px, T + H], [px, py], [L, py]], t.figMuted, 1, [3, 3]);
       ctx.beginPath(); ctx.arc(px, py, 7, 0, 7); ctx.fillStyle = t.figViolet; ctx.fill(); ctx.strokeStyle = t.figInk; ctx.lineWidth = 2; ctx.stroke();

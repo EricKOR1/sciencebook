@@ -32,7 +32,7 @@ Sims.register('mj-radiocarbon-calibration', {
     function area(p, col) { ctx.beginPath(); p.forEach(function (q, i) { if (i) ctx.lineTo(q[0], q[1]); else ctx.moveTo(q[0], q[1]); }); ctx.closePath(); ctx.fillStyle = col; ctx.fill(); }
     var rM = api.readout('저수지 효과를 뺀 나이 '), rX = api.readout('가로선이 곡선과 만나는 곳 '), rB = api.readout('첫 시료의 ±1σ 띠가 덮는 달력 연대 '), rH = api.readout('확률 68 % 구간(높은 곳부터 모음) '), rU = api.readout('저수지 효과를 빼지 않으면 ');
     function draw() {
-      T = api.tokens(); var w = cv.w, h = cv.h, nar = w < 560, x0 = nar ? 78 : 156, x1 = w - 16, y0 = 24, y1 = h * (nar ? 0.56 : 0.6), z0 = y1 + 14, z1 = h - 44, bw = nar ? 24 : 84;
+      T = api.tokens(); var w = cv.w, h = cv.h, nar = w < 560, x0 = nar ? 78 : 156, x1 = w - 24, y0 = 24, y1 = h * (nar ? 0.56 : 0.6), z0 = y1 + 14, z1 = h - 44, bw = nar ? 24 : 84;
       var v = s.m - s.R, X = function (a) { return x0 + (x1 - x0) * (XB - a) / (XB - XA); }, Y = function (a) { return y1 - (y1 - y0) * (a - YA) / (YB - YA); };
       var xs = cross(v), kk = xs.length ? s.k % xs.length : 0, inn = xs.length > 0, th = inn ? xs[kk] : (v > c(XB) ? XB : XA), nn = used(th), i, p, q;
       ctx.clearRect(0, 0, w, h); ctx.fillStyle = T.figPanel; ctx.fillRect(x0, y0, x1 - x0, y1 - y0); ctx.fillRect(x0, z0, x1 - x0, z1 - z0);

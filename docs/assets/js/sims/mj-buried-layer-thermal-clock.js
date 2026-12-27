@@ -1,7 +1,7 @@
 /* 퇴적·층서학 8 ⑧·⑨·⑮: 묻히고 솟는 층의 온도 역사, 시간–온도 지수, 폐쇄 온도를 지나 식은 때 */
 Sims.register('mj-buried-layer-thermal-clock', {
   title: '묻힌 층의 열 시계 — 언제 가장 뜨거웠고, 얼마나 익었고, 언제 식었나',
-  caption: '1억 5천만 년 전에 쌓인 층 하나를 따라간다. 신장 인자를 1 보다 크게 하면 처음에 땅이 뜨거워, 가장 깊은 때보다 먼저 가장 뜨거울 수 있다. 솟게 하면 약 110 ℃ 아래로 식은 때(인회석 핵분열 비적의 폐쇄 온도)가 남는다. 빨라지는 배수를 2 에서 6 으로 올려 보라. 두 배 규칙은 시간의 구실을 부풀린다 — 배수가 클수록 가장 뜨거운 짧은 구간이 지수를 거의 혼자 정한다. ' +
+  caption: '1억 5천만 년 전에 쌓인 층 하나를 따라간다. 신장 인자를 1 보다 크게 하면 처음에 땅이 뜨거워, 층이 가장 깊은 곳에 그대로 머물러도 뒤로 갈수록 식는다. 솟게 하면 약 110 ℃ 아래로 식은 때(인회석 핵분열 비적의 폐쇄 온도)가 남는다. 빨라지는 배수를 2 에서 6 으로 올려 보라. 두 배 규칙은 시간의 구실을 부풀린다 — 배수가 클수록 가장 뜨거운 짧은 구간이 지수를 거의 혼자 정한다. ' +
     '기울기 = 바탕값×[1+(β−1)e^(−t/τ)], τ = 46 백만 년은 예제 6 의 거친 어림식이며, 늘어남이 끝난 때를 층이 쌓인 때로 놓았다. 솟는 빠르기는 50 m/백만 년으로 고정했고, 솟기 시작하면 더 묻히지 않는다. 퇴적물이 열을 가리는 효과, 암상마다의 열전도도, 지각 속 방사성 열은 없으므로 몇 ℃의 차이에는 뜻을 두지 않는다. 폐쇄 온도도 실제로는 약 100~120 ℃의 폭이다.',
   init: function (api) {
     var ID = 'mj-buried-layer-thermal-clock', TT = 150, T0 = 15, TAU = 46, TC = 110, DT = 0.05;
@@ -60,7 +60,7 @@ Sims.register('mj-buried-layer-thermal-clock', {
       if (!test) {   /* 온도 배경: 칸마다 붉기를 달리하고 등온선을 긋는다 */
         var n = 75; for (i = 0; i < n; i++) for (var j = 0; j < 40; j++) {
           var tm = (i + 0.5) / n * end, z = (j + 0.5) / 40 * 5, T = T0 + grad(st, tm) * z;
-          ctx.globalAlpha = Math.min(0.55, Math.max(0, (T - 15) / 330)); ctx.fillStyle = t.figRed; ctx.fillRect(A.x + i / n * A.w, A.y + j / 40 * A.h, A.w / n + 0.6, A.h / 40 + 0.6);
+          ctx.globalAlpha = Math.min(0.55, Math.max(0, (T - 15) / 330)); ctx.fillStyle = t.figRed; var bx = Math.round(A.x + i / n * A.w), by = Math.round(A.y + j / 40 * A.h); ctx.fillRect(bx, by, Math.round(A.x + (i + 1) / n * A.w) - bx, Math.round(A.y + (j + 1) / 40 * A.h) - by);
         }
         ctx.globalAlpha = 1;
         [60, 110, 160, 210].forEach(function (T) {

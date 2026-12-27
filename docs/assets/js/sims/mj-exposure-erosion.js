@@ -30,11 +30,11 @@ Sims.register('mj-exposure-erosion', {
     var rN = api.readout('지금의 농도 N '), rT = api.readout('침식이 없다고 보고 읽은 연대 '), rE = api.readout('이 N 이 허락하는 가장 빠른 침식률 '), rS = api.readout('포화값에 견준 농도 '), rD = api.readout('그동안 깎인 두께 '), rR = api.readout('²⁶Al/¹⁰Be ');
     function rock(x, y, w, h, N, N1) {
       // 깊이 0~4 m, 가로는 농도. 위쪽 띠는 깎여 나간 두께(1 m 까지만 비례로 그리고 더 크면 물결로 끊는다)
-      var top = h * 0.2, d0 = y + top, H = h - top, m = H / 4, cut = st.E * st.t / 1000, cm = nice(Math.max(N1, 1)), i, z, p = [];
+      var top = h * 0.2, d0 = y + top, H = h - top, m = H / 4, cut = st.E * st.t / 1000, cm = nice(Math.max(N1, prod(st.nuc) * 1000)), i, z, p = [];
       ctx.fillStyle = T.figSoftAmber; ctx.fillRect(x, d0, w, H);
       var up = Math.min(cut, 1) * Math.min(m, top - 6);
       if (up > 0.5) { ctx.strokeStyle = T.figMuted; ctx.lineWidth = 1.2; ctx.setLineDash([4, 4]); ctx.strokeRect(x, d0 - up, w, up); ctx.setLineDash([]); if (cut > 1) { for (i = 0; i <= 40; i++) p.push([x + w * i / 40, d0 - up / 2 + 3 * Math.sin(i * 1.3)]); line(p, T.figMuted, 1.4); } }
-      text('깎여 나간 두께 ' + (cut < 1 ? (cut * 100).toFixed(cut < 0.1 ? 1 : 0) + ' cm' : cut.toFixed(1) + ' m'), x + w - 4, d0 - Math.max(up, 0) - 6, T.figInk, 'right');
+      text('깎여 나간 두께 ' + (cut < 1 ? (cut * 100).toFixed(cut < 0.1 ? 1 : 0) + ' cm' : cut.toFixed(1) + ' m'), x + w - 4, d0 - 7, T.figInk, 'right');
       p = [[x, d0]]; for (i = 0; i <= 80; i++) { z = 4 * i / 80; p.push([x + w * N * Math.exp(-RL * z * 100) / cm, d0 + z * m]); } p.push([x, d0 + H]);
       ctx.beginPath(); p.forEach(function (q, j) { if (j) ctx.lineTo(q[0], q[1]); else ctx.moveTo(q[0], q[1]); }); ctx.closePath(); ctx.fillStyle = T.figSoftBlue; ctx.fill(); line(p.slice(1, -1), T.figBlue, 2.6);
       if (st.bury) { p = []; for (i = 0; i <= 80; i++) { z = 4 * i / 80; p.push([x + w * N1 * Math.exp(-RL * z * 100) / cm, d0 + z * m]); } line(p, T.figMuted, 1.6, [6, 4]); }
@@ -52,11 +52,11 @@ Sims.register('mj-exposure-erosion', {
       var N1 = conc(n, st.E, st.t), N = st.bury ? N1 * Math.exp(-lam(n) * st.tb) : N1, sat = prod(n) / kk(n, st.E), t0 = age(n, 0, N), Em = emax(n, N);
       ctx.clearRect(0, 0, w, h);
       var A, B, C, g = nar ? h / 3 : 0;
-      if (nar) { A = [34, 14, w - 50, g - 62]; B = [56, g + 26, w - 72, g - 92]; C = [56, 2 * g + 26, w - 72, g - 92]; }
-      else { A = [36, 20, w * 0.33, h - 66]; var x = w * 0.33 + 116, ww = w - x - 14; B = [x, 34, ww, h / 2 - 84]; C = [x, h / 2 + 34, ww, h / 2 - 84]; }
+      if (nar) { A = [34, 14, w - 50, g - 62]; B = [64, g + 26, w - 84, g - 92]; C = [64, 2 * g + 26, w - 84, g - 92]; }
+      else { A = [36, 20, w * 0.33, h - 66]; var x = w * 0.33 + 116, ww = w - x - 24; B = [x, 34, ww, h / 2 - 84]; C = [x, h / 2 + 34, ww, h / 2 - 84]; }
       rock(A[0], A[1], A[2], A[3], N, N1);
       // N(t)
-      var xm = st.bury ? Math.max(1e6, nice(st.t + st.tb)) : 1e6, ym = nice(Math.max(N1, Math.min(sat, conc(n, 0, st.t)), 1) * 1.12), i, p, q;
+      var xm = st.bury ? Math.max(1e6, nice(st.t + st.tb)) : 1e6, ym = nice(Math.max(N1, Math.min(sat, conc(n, 0, st.t)), prod(n) * 1000) * 1.12), i, p, q;
       function fm(v) { return v === 0 ? '0' : (v / 1e4) + '만'; }
       var F = plot(B[0], B[1], B[2], B[3], xm, ym, fm, function (v) { return v === 0 ? '0' : sci(v).replace(/\.00×/, '×').replace(/(\.\d)0×/, '$1×'); }, '시간 (년)', nm + ' 농도 N (개/g)');
       F.clip(function () {
@@ -75,11 +75,12 @@ Sims.register('mj-exposure-erosion', {
       if (N > 0) {
         G.clip(function () {
           p = []; for (i = 0; i <= 400; i++) { var u = Em * (1 - Math.pow(1 - i / 400, 3)) * 0.999999, ta = age(n, u, N); if (ta > 2e6) { p.push([G.X(2e6), G.Y(u)]); break; } p.push([G.X(ta), G.Y(u)]); }
+          if (isFinite(Em)) p.push([G.X(2e6), G.Y(Em)]);
           line(p, T.figViolet, 2.8); line([[G.X(0), G.Y(Em)], [G.X(1e6), G.Y(Em)]], T.figRed, 1.5, [3, 4]);
         });
-        if (t0 <= 1e6) { dot(G.X(t0), G.Y(0), T.figPaper); text('E = 0 이면 ' + man(t0), Math.min(G.X(t0) + 10, G.X(1e6) - 150), G.Y(0) - 9, T.figInk, 'left', true); }
+        if (t0 <= 1.0001e6) { dot(G.X(t0), G.Y(0), T.figPaper); text('E = 0 이면 ' + man(t0), Math.min(G.X(t0) + 10, G.X(1e6) - 150), G.Y(0) - 9, T.figInk, 'left', true); }
         dot(G.X(st.t), G.Y(st.E), T.figAmber); text(st.bury ? '참 (t, E) — 곡선에서 벗어난다' : '참 (t, E)', G.X(st.t) + (st.t > 6e5 ? -10 : 10), G.Y(st.E) + (G.Y(st.E) > C[1] + C[3] - 34 ? -26 : 19), T.figInk, st.t > 6e5 ? 'right' : 'left', true);
-        text('가장 빠른 E', G.X(1e6) - 6, G.Y(Em) - 6, T.figRed, 'right', false, 12);
+        text('가장 빠른 E', G.X(1e6) - 6, G.Y(Em) - (G.Y(Em) < C[1] + 20 ? -16 : 6), T.figRed, 'right', false, 12);
       } else text('노출 시간이 0 이면 농도도 0 이다', G.X(5e5), G.Y(em / 2), T.figInk, 'center');
       rN.set(nm + ' ' + sci(N) + ' 개/g'); rT.set(N > 0 ? man(t0) + ' (참 노출 시간 ' + man(st.t) + (Math.abs(t0 / st.t - 1) < 0.0005 ? '과 같음)' : '보다 ' + Math.round((1 - t0 / st.t) * 1000) / 10 + ' % 젊음)') : '—');
       rE.set(N > 0 ? er(Em) + ' mm/년' : '—'); rS.set((N / sat * 100).toFixed(1) + ' %'); var cut = st.E * st.t / 1000; rD.set(cut < 1 ? (cut * 100).toFixed(1) + ' cm' : cut.toFixed(1) + ' m');

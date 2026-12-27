@@ -33,7 +33,7 @@ Sims.register('mj-backstripping-bench', {
     [0, 1, 2, 3].forEach(function (i) { sb[i] = api.button((i + 1) + '번 층', function () { sel = i; sync(); draw(); }, { toggle: true, pressed: i === 0, parent: g1 }); });
     var bOn = api.button('이 층 빼기', function () {
       if (sel === 0) return;
-      if (L[sel].on) { for (var j = sel; j < 4; j++) L[j].on = 0; } else { for (var m = 0; m <= sel; m++) L[m].on = 1; }
+      if (L[sel].on) { for (var j = sel; j < 4; j++) L[j].on = 0; } else { for (var m = 0; m <= sel; m++) L[m].on = 1; for (m = 1; m <= sel; m++) L[m].a = Math.round(Math.max(L[0].a, sel) * (sel - m) / sel); }   // 더한 층의 때는 고르게 나눠 둔다
       now = count() - 1; fixAges(); sync(); draw();
     });
     var g2 = api.group(), kb = {};
