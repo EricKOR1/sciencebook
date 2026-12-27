@@ -427,4 +427,12 @@
 | geophys-7 | 지구물리학 7 | 측지학과 지각 변동 | 지구물리학 | 지구와 우주 | geophys-1, sgeo-8 | 대학_전공과정/지구물리학/geophys-7_측지학과_지각_변동.md |
 | geophys-8 | 지구물리학 8 | 전기·전자기 탐사 | 지구물리학 | 지구와 우주 | emag-3, emag-6, geophys-2 | 대학_전공과정/지구물리학/geophys-8_전기_전자기_탐사.md |
 | geophys-9 | 지구물리학 9 | 탄성파 탐사와 물리 검층 | 지구물리학 | 지구와 우주 | geophys-3, geophys-8, strat-6 | 대학_전공과정/지구물리학/geophys-9_탄성파_탐사와_물리_검층.md |
+| geochem-1 | 지구화학 1 | 원소의 기원과 지구의 형성 | 지구화학 | 지구와 우주 | nucl-4, nucl-5, uearth-10 | 대학_전공과정/지구화학/geochem-1_원소의_기원과_지구의_형성.md |
+| geochem-2 | 지구화학 2 | 지구화학 열역학 | 지구화학 | 지구와 우주 | pchem-3, pchem-5, geochem-1 | 대학_전공과정/지구화학/geochem-2_지구화학_열역학.md |
+| geochem-3 | 지구화학 3 | 미량 원소와 분배 | 지구화학 | 지구와 우주 | geochem-2, minpet-6 | 대학_전공과정/지구화학/geochem-3_미량_원소와_분배.md |
+| geochem-4 | 지구화학 4 | 방사성 동위 원소와 연대학 | 지구화학 | 지구와 우주 | strat-7, geochem-1 | 대학_전공과정/지구화학/geochem-4_방사성_동위_원소와_연대학.md |
+| geochem-5 | 지구화학 5 | 안정 동위 원소 | 지구화학 | 지구와 우주 | geochem-4, pchem-6 | 대학_전공과정/지구화학/geochem-5_안정_동위_원소.md |
+| geochem-6 | 지구화학 6 | 수용액 지구화학 | 지구화학 | 지구와 우주 | geochem-2, achem-3 | 대학_전공과정/지구화학/geochem-6_수용액_지구화학.md |
+| geochem-7 | 지구화학 7 | 풍화와 생지구화학 순환 | 지구화학 | 지구와 우주 | geochem-6, geochem-5, ecol-7 | 대학_전공과정/지구화학/geochem-7_풍화와_생지구화학_순환.md |
+| geochem-8 | 지구화학 8 | 유기·환경 지구화학 | 지구화학 | 지구와 우주 | geochem-6, ochem-9, achem-5 | 대학_전공과정/지구화학/geochem-8_유기_환경_지구화학.md |
 
