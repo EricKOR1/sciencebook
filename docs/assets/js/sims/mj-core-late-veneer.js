@@ -19,9 +19,9 @@ Sims.register('mj-core-late-veneer', {
     var R = E.map(function (e) { return api.readout(e.n + ' '); });
     var g = api.group(), lock = false;
     function set(p, xc, f) { lock = true; sP.set(p); sX.set(xc); sV.set(f); lock = false; P = p; x = xc; v = f; draw(); }
-    api.button('압력만 올리기', function () { set(52, 0.32, 0); }, { parent: g });
+    api.button('압력만 올리기', function () { set(50, 0.32, 0); }, { parent: g });
     api.button('덧붙임만 넣기', function () { set(0, 0.32, 0.7); }, { parent: g });
-    api.button('둘 다', function () { set(52, 0.32, 0.7); }, { parent: g });
+    api.button('둘 다', function () { set(50, 0.32, 0.7); }, { parent: g });
     api.button('처음 값으로', function () { set(10, 0.32, 0); }, { parent: g });
     var sP = api.slider({ id: ID + '-p', label: '마지막 평형의 압력', min: 0, max: 60, step: 1, value: P, format: function (z) { return (+z).toFixed(0) + ' GPa'; }, onInput: function (z) { P = +z; if (!lock) draw(); } });
     var sX = api.slider({ id: ID + '-x', label: '핵의 질량 분율 x', min: 0.10, max: 0.40, step: 0.01, value: x, format: function (z) { return (+z).toFixed(2); }, onInput: function (z) { x = +z; if (!lock) draw(); } });
@@ -49,7 +49,7 @@ Sims.register('mj-core-late-veneer', {
         var ya = Y(e.a); ln(cx - cw * 0.47, ya, cx + cw * 0.47, ya, T.figRed, 2.2, [6, 4]);
         var up = yt < ya, yy = up ? yt - 10 : yt + 13; if (!up && yt - ya > 26) yy = yt - 10;
         lab(amt(e, c.t), cx, yy, 'center', null, true, sm ? 11 : 13, yy < yt ? T.figPanel : c.w > 0 && yy < yq ? T.figSoftAmber : T.figSoftBlue);
-        lab('실제 ' + amt(e, e.a), cx, up ? (ya + 13 > y1 - 6 ? ya - 10 : ya + 13) : ya - 11, 'center', T.figRed, true, sm ? 11 : 12);
+        lab('실제 ' + amt(e, e.a), cx, up ? (ya + 13 > y1 - 6 ? ya - 10 : ya + 13) : ya - 11, 'center', T.figRed, true, sm ? 11 : 12, up ? (ya < yq ? T.figSoftAmber : T.figSoftBlue) : null);
         lab(e.n, cx, y1 + 15, 'center', null, true, 15);
         lab(sm ? 'D = ' + D10(c.D) : 'D_ms = ' + D10(c.D), cx, y1 + 34, 'center', T.figMuted, false, 11.5);
         R[i].set(amt(e, c.t) + ' — ' + word(c.r));

@@ -4,7 +4,7 @@ Sims.register('mj-nebula-condensation', {
   caption: '온도를 낮추며 원소들이 어떤 차례로 고체에 들어가는지 보고, 도표의 세로선 왼쪽(먼저 굳은 쪽)과 오른쪽(아직 기체인 쪽)을 견주어 보자. 한 온도에서 응축이 뚝 끊겼다면 점들도 그 온도에서 뚝 떨어져야 하는데, 지구의 친석 원소는 비스듬히 내려간다. 난용 원소는 평평하고, 친철 원소는 핵이 가져가서 띠보다 아래에 있다. '
     + '고체의 몫은 50 % 응축 온도에서 0.5 라는 것만 본문의 표를 따랐고, 곡선의 꼴(모든 원소가 같은 폭으로 매끈하게 옮겨 간다)은 모식이다. 총압력 10⁻⁴ 기압의 태양 조성 기체에서 셈한 온도를 쓰며, 굳은 고체가 기체와 다시 반응하는 일은 그리지 않았다.',
   init: function (api) {
-    var ID = 'mj-nebula-condensation', T0 = 1500, Tn = T0, sid = true, W = 25;
+    var ID = 'mj-nebula-condensation', T0 = 1400, Tn = T0, sid = true, W = 25;
     var G = [
       ['난용', [['Os', 1810], ['W', 1790], ['Al', 1650], ['U', 1610], ['Ir', 1600], ['La', 1580], ['Ti', 1580], ['Ca', 1520], ['Sr', 1460]]],
       ['주성분', [['Ni', 1350], ['Mg', 1340], ['Fe', 1330], ['Si', 1310], ['Cr', 1300]]],
@@ -13,7 +13,7 @@ Sims.register('mj-nebula-condensation', {
     var LI = [['Al', 1650, 1.16], ['U', 1610, 1.16], ['La', 1580, 1.16], ['Ti', 1580, 1.16], ['Ca', 1520, 1.16], ['Mg', 1340, 1], ['Li', 1140, 0.45], ['K', 1010, 0.18], ['Na', 960, 0.22], ['Rb', 800, 0.11], ['Cs', 800, 0.05]];
     var SI = [['Ni', 1350, 0.079], ['Co', 1350, 0.089], ['Ir', 1600, 0.0030], ['Os', 1810, 0.0030]];
     var BAND = [[1870, 1.16, 1.22], [1500, 1.16, 1.22], [1340, 0.98, 1.28], [1140, 0.42, 1.45], [980, 0.21, 1.6], [800, 0.078, 1.9], [775, 0.068, 1.95]];
-    var OFF = { Al: [0, -13], U: [-3, 14], La: [14, 14], Ti: null, Ca: [0, -13], Mg: [12, -10], Li: [13, -8], K: [-12, 9], Na: [14, -7], Rb: [15, -4], Cs: [15, 5], Ni: [14, 8], Co: [-15, -3], Ir: [14, 0], Os: [14, 0] };
+    var OFF = { Al: [0, -13], U: [-3, 14], La: [14, 14], Ti: null, Ca: [0, -13], Mg: [12, -10], Li: [13, -8], K: [-12, 9], Na: [14, -7], Rb: [15, -4], Cs: [15, 5], Ni: [14, 8], Co: [-15, -3], Ir: [0, 16], Os: [0, 16] };
     function frac(t50, T) { return 1 / (1 + Math.exp((T - t50) / W)); }
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 2.05 : 0.6; }, label: '왼쪽은 원소마다 고체로 들어간 몫, 오른쪽은 규산염 지구의 존재도와 50 % 응축 온도의 도표에 지금 온도의 세로선' }), ctx = cv.ctx;
     var oT = api.readout('응축이 멈춘 온도 '), oS = api.readout('절반 넘게 고체인 원소 '), oG = api.readout('무리마다 고체의 몫(평균) '), oN = api.readout('세로선에 가장 가까운 점 ');
@@ -69,7 +69,7 @@ Sims.register('mj-nebula-condensation', {
         var a = X(p[1]), b = Y(p[2]), o = OFF[p[0]]; ctx.lineWidth = 1.8;
         if (i < LI.length) { ctx.fillStyle = T.figBlue; ctx.beginPath(); ctx.arc(a, b, 4.6, 0, 7); ctx.fill(); }
         else { ctx.beginPath(); ctx.moveTo(a, b - 6); ctx.lineTo(a + 6, b); ctx.lineTo(a, b + 6); ctx.lineTo(a - 6, b); ctx.closePath(); ctx.fillStyle = T.figPaper; ctx.fill(); ctx.strokeStyle = T.figRed; ctx.stroke(); }
-        if (o) lab(p[0] === 'La' ? 'La·Ti' : p[0], a + o[0], b + o[1], 'center', null, true, 12);
+        if (o) lab(p[0] === 'La' ? 'La·Ti' : p[0], a + o[0], b + o[1], 'center', null, true, 12, Math.abs(a + o[0] - xt) < 22 ? T.figPanel : null);
         if (!best || Math.abs(p[1] - Tn) < Math.abs(best[0][1] - Tn)) best = [p]; else if (p[1] === best[0][1]) best.push(p);
       });
       oT.set(Math.round(Tn) + ' K'); oS.set(all.length ? all.join(', ') : '없음'); oG.set(avg.join(' · '));
