@@ -88,7 +88,7 @@ Sims.register('mj-critical-wedge', {
       ctx.setLineDash([7, 5]); ctx.strokeStyle = t.figBlue; ctx.lineWidth = 1.8; ctx.beginPath(); ctx.moveTo(gx, gy); ctx.lineTo(gx + 26, gy); ctx.stroke(); ctx.setLineDash([]); lab('기준: 꼭지각 7.1°, α 3.1°', gx + 32, gy);
       /* 축척 */
       var yS = h - 34; ctx.strokeStyle = t.figInk; ctx.lineWidth = 1.6; ctx.beginPath(); ctx.moveTo(X(0), yS); ctx.lineTo(X(20), yS); ctx.moveTo(X(0), yS - 4); ctx.lineTo(X(0), yS + 4); ctx.moveTo(X(20), yS - 4); ctx.lineTo(X(20), yS + 4); ctx.stroke();
-      lab('20 km' + (ex === 1 ? ', 세로 과장 없음' : ', 세로 ' + ex + '배 과장'), X(20) + 8, yS);
+      lab('20 km' + (ex === 1 ? ', 세로 과장 없음' : ', 세로 ' + ex + '배 과장(적힌 수가 실제 각)'), X(20) + 8, yS);
       lab('작은 각 근사 — 바닥이 안만큼 강해질수록 실제보다 좁게 나온다', 12, h - 12, t.figMuted, 'left', false, small ? 11 : 12);
 
       rT.set(stop ? '–' : th.toFixed(1) + '°'); rA.set(stop ? '–' : (al < 0 && al > -0.05 ? '0.0' : al.toFixed(1)).replace('-', '−') + '°'); rC.set(cmp);
