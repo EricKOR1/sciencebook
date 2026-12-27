@@ -49,7 +49,7 @@ Sims.register('mj-fold-buckling-bench', {
       txt(mode, 14, 44, stop ? T.figRed : T.figMuted, 'left', false, 12.5);
       [[cx - half * k - 6, 1], [cx + half * k + 6, -1]].forEach(function (a) { var x0 = a[0] - a[1] * (pad > 30 ? 30 : 16); ln([[x0, cy], [a[0] - a[1] * 8, cy]], T.figInk, 2.4); head(a[0], cy, a[1], T.figInk); });
       var bw = Ld * (1 - sh) * k, by = top - 26; ln([[cx - bw / 2, by], [cx + bw / 2, by]], T.figRed, 3); ln([[cx - bw / 2, by - 5], [cx - bw / 2, by + 5]], T.figRed, 2); ln([[cx + bw / 2, by - 5], [cx + bw / 2, by + 5]], T.figRed, 2);
-      txt('우세 파장 (처음 ' + fm(Ld, 2) + ' m, 함께 짧아져 지금 ' + fm(Ld * (1 - sh), 2) + ' m)', cx, by + 18, T.figRed, 'center', false, 12);
+      txt('우세 파장 (처음 ' + fm(Ld, 1) + ' m, 함께 짧아져 지금 ' + fm(Ld * (1 - sh), 1) + ' m)', cx, by + 18, T.figRed, 'center', false, 12);
       // ── 성장률 곡선
       var ym = 1.21 * Math.pow(st.m, 2 / 3) * 1.18, step = [1, 2, 5, 10, 20, 50].filter(function (z) { return ym / z <= 6; })[0] || 50, gx = 54, gw = w - 74, gy = h - 48, gh = gy - top - (nar ? 64 : 42);
       function G(x, y) { return [gx + x / 40 * gw, gy - y / ym * gh]; }
@@ -59,9 +59,9 @@ Sims.register('mj-fold-buckling-bench', {
       ln([G(0, ym), G(0, 0), G(40, 0)], T.figInk, 1.3); var C = []; for (x = 0.1; x <= 40; x += 0.1) C.push(G(x, rate(x))); ln(C, T.figBlue, 2.6);
       txt('파장–두께 비 L/h', gx + gw / 2, gy + 34, T.figMuted, 'center', false, 12.5);
       var m = G(rd, rate(rd)); ln([m, G(rd, 0)], T.figRed, 1.4, [5, 4]); ctx.beginPath(); ctx.arc(m[0], m[1], 5.5, 0, 7); ctx.fillStyle = T.figRed; ctx.fill();
-      var right = rd < 27; txt('최대 (' + fm(rd, 2) + ', ' + fm(rate(rd), 1) + ')', m[0] + (right ? 9 : -9), m[1] - 7, T.figRed, right ? 'left' : 'right', true, 12.5);
+      var right = rd < 27; txt('최대 (' + fm(rd, 1) + ', ' + fm(rate(rd), 1) + ')', m[0] + (right ? 9 : -9), m[1] - 7, T.figRed, right ? 'left' : 'right', true, 12.5);
       if (kd > 0.7) txt('κ_d = ' + fm(kd, 2) + ' > 0.7: 얇은 층 근사가 무너진다', w - 18, top + (nar ? 44 : 24), T.figRed, 'right', false, 12.5);
-      rL.set(fm(Ld, 2) + ' m (L_d/h = ' + fm(rd, 2) + ')'); rA.set(amp >= 100 ? '약 ' + String(+amp.toPrecision(2)) + '배' : fm(amp, 1) + '배');
+      rL.set(fm(Ld, 1) + ' m (L_d/h = ' + fm(rd, 1) + ')'); rA.set(amp >= 100 ? '약 ' + String(+amp.toPrecision(2)) + '배' : fm(amp, 1) + '배');
       rS.set(fm(R.dip, 1) + '°' + (stop ? ' (여기서 멈춤)' : '')); var D = st.fast ? 1e-14 : 1e-15, my = e / D / 3.156e7 / 1e4; rT.set('약 ' + fm(my, my < 100 ? 1 : 0) + '만 년 (D = 10⁻' + (st.fast ? '¹⁴' : '¹⁵') + ' s⁻¹)');
     }
     api.onResize(draw); draw();
