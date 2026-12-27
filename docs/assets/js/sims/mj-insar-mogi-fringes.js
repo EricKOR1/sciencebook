@@ -64,7 +64,7 @@ Sims.register('mj-insar-mogi-fringes', {
       /* 위성 쪽·비행 방향 */
       var hz = Math.hypot(s[0], s[1]), ax = MX(st.asc ? -11 : 11), ay = MY(15), L = M * 0.13, al = (st.asc ? 348 : 192) * R;
       ctx.fillStyle = t.figPaper; ctx.globalAlpha = 0.86; ctx.fillRect(st.asc ? mx + 2 : mx + M - M * 0.5 - 2, my + 2, M * 0.5, M * 0.245); ctx.globalAlpha = 1;
-      arr(ax, ay, ax + s[0] / hz * L, ay - s[1] / hz * L, t.figInk, 2.6); lab('위성 쪽', ax + s[0] / hz * L, ay + 15, 'center', t.figInk, true);
+      arr(ax, ay, ax + s[0] / hz * L, ay - s[1] / hz * L, t.figInk, 2.6); lab('위성 쪽', ax + s[0] / hz * L, ay - s[1] / hz * L + 15, 'center', t.figInk, true);
       var fx = MX(st.asc ? -5 : 5), fy = ay; arr(fx - Math.sin(al) * L * 0.5, fy + Math.cos(al) * L * 0.5, fx + Math.sin(al) * L * 0.5, fy - Math.cos(al) * L * 0.5, t.figMuted, 2.2); lab('비행', fx + (st.asc ? 8 : -8), fy, st.asc ? 'left' : 'right', t.figInk);
       if (broken > 0) { lab('가운데 둘레: 이웃한 화소(100 m) 사이가', mx + M / 2, my + M - 28, 'center', t.figRed, true); lab('반 바퀴를 넘어 무늬를 셀 수 없다', mx + M / 2, my + M - 12, 'center', t.figRed, true); }
       /* 위상 막대 */

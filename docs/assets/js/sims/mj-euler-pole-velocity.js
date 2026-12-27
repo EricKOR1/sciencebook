@@ -45,20 +45,33 @@ Sims.register('mj-euler-pole-velocity', {
       ctx.save(); ctx.beginPath(); ctx.rect(G.x, G.y, G.w, G.h); ctx.clip();
       /* 관측점을 지나는 소원 */
       var D = dist(p, st.lat, st.lon), dr = D * R, prev = null, ov = vec(st.lat, st.lon, 1), pv = vec(p.lat, p.lon, 1);   /* 관측점을 극 둘레로 돌린다 */ ctx.strokeStyle = t.figAmber; ctx.lineWidth = 2; ctx.setLineDash([7, 4]); ctx.beginPath();
-      for (i = 0; i <= 720; i++) { var z = i / 2 * R, cz = Math.cos(z), sz = Math.sin(z), g = [0, 1, 2].map(function (k) { return ov[k] * cz + (pv[(k + 1) % 3] * ov[(k + 2) % 3] - pv[(k + 2) % 3] * ov[(k + 1) % 3]) * sz + pv[k] * Math.cos(dr) * (1 - cz); }), y = Math.asin(Math.max(-1, Math.min(1, g[2]))), l = Math.atan2(g[1], g[0]) / R; if (Math.abs(y / R) > PMAX) { prev = null; continue; } if (prev === null || Math.abs(l - prev) > 90) ctx.moveTo(X(l), Y(y / R)); else ctx.lineTo(X(l), Y(y / R)); prev = l; }
+      for (i = p.w ? 0 : 721; i <= 720; i++) { var z = i / 2 * R, cz = Math.cos(z), sz = Math.sin(z), g = [0, 1, 2].map(function (k) { return ov[k] * cz + (pv[(k + 1) % 3] * ov[(k + 2) % 3] - pv[(k + 2) % 3] * ov[(k + 1) % 3]) * sz + pv[k] * Math.cos(dr) * (1 - cz); }), y = Math.asin(Math.max(-1, Math.min(1, g[2]))), l = Math.atan2(g[1], g[0]) / R; if (Math.abs(y / R) > PMAX) { prev = null; continue; } if (prev === null || Math.abs(l - prev) > 90) ctx.moveTo(X(l), Y(y / R)); else ctx.lineTo(X(l), Y(y / R)); prev = l; }
       ctx.stroke(); ctx.setLineDash([]);
       var sc = G.w / 12 * 0.95 / 111.2; for (i = -60; i <= 60; i += 30) for (var j = -180; j < 180; j += 30) arr(X(j), Y(i), vel(p, i, j), sc, t.figBlue, sm ? 1.3 : 1.8);
       var ob = [X(st.lon), Y(st.lat)], v = vel(p, st.lat, st.lon), v1 = vel({ lat: st.plat, lon: st.plon, w: st.w }, st.lat, st.lon), v2 = vel(P2, st.lat, st.lon), big = sc * 1.7;
-      if (st.two) { arr(ob[0], ob[1], v1, big, t.figGreen, 2.4); arr(ob[0], ob[1], v2, big, t.figViolet, 2.4); }
-      arr(ob[0], ob[1], v, big, t.figRed, 3.4); ctx.beginPath(); ctx.arc(ob[0], ob[1], 5.5, 0, 6.29); ctx.fillStyle = t.figInk; ctx.fill(); ctx.strokeStyle = t.figPaper; ctx.lineWidth = 2; ctx.stroke();
+      /* 날짜 변경선 가까이에서는 지도의 맞은편에도 그려 잘린 끝이 이어지게 한다. 겹쳐도 보이도록 굵은 것을 먼저 */
+      [0, -G.w, G.w].forEach(function (o) { arr(ob[0] + o, ob[1], v, big, t.figRed, st.two ? 4.4 : 3.4); if (st.two) { arr(ob[0] + o, ob[1], v1, big, t.figGreen, 2); arr(ob[0] + o, ob[1], v2, big, t.figViolet, 2); } });
+      ctx.beginPath(); ctx.arc(ob[0], ob[1], 5.5, 0, 6.29); ctx.fillStyle = t.figInk; ctx.fill(); ctx.strokeStyle = t.figPaper; ctx.lineWidth = 2; ctx.stroke();
       ctx.restore();
-      if (st.two) { lab('첫째', Math.min(G.x + G.w - 26, ob[0] + v1[0] * big + (v1[0] < 0 ? -5 : 5)), Math.max(G.y + 8, Math.min(G.y + G.h - 8, ob[1] - v1[1] * big)), v1[0] < 0 ? 'right' : 'left', t.figGreen, true, 11); lab('둘째', Math.min(G.x + G.w - 26, ob[0] + v2[0] * big + (v2[0] < 0 ? -5 : 5)), Math.max(G.y + 8, Math.min(G.y + G.h - 8, ob[1] - v2[1] * big)), v2[0] < 0 ? 'right' : 'left', t.figViolet, true, 11); }
-      /* 이름표는 화살표에서 가장 먼 모서리에 */
-      var best = null, bs = -9; [[1, -1], [-1, -1], [1, 1], [-1, 1]].forEach(function (c) { if (c[0] > 0 && ob[0] > G.x + G.w - 50 || c[0] < 0 && ob[0] < G.x + 50) return; var m = 9; (st.two ? [v, v1, v2] : [v]).forEach(function (u) { var n = Math.hypot(u[0], u[1]) || 1; m = Math.min(m, 1 - (c[0] * u[0] - c[1] * u[1]) / n / 1.4142); }); if (m > bs + 0.01) { bs = m; best = c; } });
-      lab('관측점', ob[0] + 9 * best[0], ob[1] + 13 * best[1], best[0] > 0 ? 'left' : 'right', t.figInk, true);
-      function mark(q, name, fill, col) { var lon = ((q.lon + 540) % 360) - 180, x = X(lon), y = Y(q.lat), out = Math.abs(q.lat) > PMAX; ctx.beginPath(); if (out) { var u = q.lat > 0 ? 1 : -1; ctx.moveTo(x, y - 2 * u); ctx.lineTo(x - 7, y + 10 * u); ctx.lineTo(x + 7, y + 10 * u); ctx.closePath(); } else ctx.arc(x, y, 6.5, 0, 6.29); ctx.fillStyle = fill ? col : t.figPaper; ctx.fill(); ctx.strokeStyle = col; ctx.lineWidth = 2.4; ctx.stroke(); lab(name + (out ? ' (지도 밖)' : ''), x + (lon > 100 ? -11 : 11), y + (out ? 14 * (q.lat > 0 ? 1 : -1) : 0), lon > 100 ? 'right' : 'left', col, true); }
-      if (st.two) { mark({ lat: st.plat, lon: st.plon }, sm ? '첫째' : '첫째 판의 극', false, t.figGreen); mark(P2, sm ? '둘째' : '둘째 판의 극', false, t.figViolet); }
+      /* 이름표: 표식·화살표·먼저 놓은 이름표와 가장 덜 겹치고 지도 안에 드는 자리를 고른다 */
+      var busy = [[ob[0] - 7, ob[1] - 7, 14, 14, 3]], marks = [];
+      (st.two ? [v, v1, v2] : [v]).forEach(function (u) { for (var k = 1; k <= 8; k++) busy.push([ob[0] + u[0] * big * k / 8 - 3, ob[1] - u[1] * big * k / 8 - 3, 6, 6, 1]); });
+      function put(name, x, y, r, col, sz) {
+        ctx.font = 'bold ' + sz + 'px ' + t.fontBody; var tw = ctx.measureText(name).width, th = sz + 2, best = null, bs = 1e9;
+        [r, r + 11, r + 24].forEach(function (d, n) { [[1, 0], [-1, 0], [1, -1], [-1, -1], [1, 1], [-1, 1], [0, -1], [0, 1]].forEach(function (c, m) {
+          var bx = c[0] > 0 ? x + d : c[0] < 0 ? x - d - tw : x - tw / 2, by = y + c[1] * (d + (c[0] ? 0 : 4)) - th / 2, sc = n * 25 + m;
+          sc += 60 * (Math.max(0, G.x + 2 - bx) + Math.max(0, bx + tw - G.x - G.w + 2) + Math.max(0, G.y + 2 - by) + Math.max(0, by + th - G.y - G.h + 2));
+          busy.forEach(function (q) { sc += q[4] * Math.max(0, Math.min(bx + tw + 2, q[0] + q[2]) - Math.max(bx - 2, q[0])) * Math.max(0, Math.min(by + th, q[1] + q[3]) - Math.max(by, q[1])); });
+          if (sc < bs) { bs = sc; best = [bx, by]; }
+        }); });
+        busy.push([best[0], best[1], tw, th, 4]); lab(name, best[0], best[1] + th / 2, 'left', col, true, sz);
+      }
+      function mark(q, name, fill, col) { var x = X(((q.lon + 540) % 360) - 180), y = Y(q.lat), out = Math.abs(q.lat) > PMAX, r = 6.5; if (!fill) marks.forEach(function (m) { if (Math.hypot(m[1] - x, m[2] - y) < 5) r += 3.5; }); ctx.beginPath(); if (out) { var u = q.lat > 0 ? 1 : -1; r += 1; ctx.moveTo(x, y - 2 * u); ctx.lineTo(x - r, y + (r + 3) * u); ctx.lineTo(x + r, y + (r + 3) * u); ctx.closePath(); y += 6 * u; } else ctx.arc(x, y, r, 0, 6.29); if (r < 8) { ctx.fillStyle = fill ? col : t.figPaper; ctx.fill(); } ctx.strokeStyle = col; ctx.lineWidth = 2.4; ctx.stroke(); marks.push([name + (out ? ' (지도 밖)' : ''), x, y, r + 4.5, col]); busy.push([x - r, y - r, 2 * r, 2 * r, 3]); }
       if (p.w) { mark(p, st.two ? '상대 극' : '극', true, t.figRed); mark({ lat: -p.lat, lon: p.lon + 180 }, '반대쪽 극', false, t.figRed); }
+      if (st.two) { if (st.w) mark({ lat: st.plat, lon: st.plon }, sm ? '첫째 극' : '첫째 판의 극', false, t.figGreen); mark(P2, sm ? '둘째 극' : '둘째 판의 극', false, t.figViolet); }
+      put('관측점', ob[0], ob[1], 9, t.figInk, 12);
+      if (st.two) [['첫째', v1, t.figGreen], ['둘째', v2, t.figViolet]].forEach(function (q) { if (Math.hypot(q[1][0], q[1][1]) * big < 1) return; var x = ob[0] + q[1][0] * big; if (x > G.x + G.w) x -= G.w; else if (x < G.x) x += G.w; put(q[0], x, Math.max(G.y, Math.min(G.y + G.h, ob[1] - q[1][1] * big)), 5, q[2], 11); });
+      marks.forEach(function (m) { put(m[0], m[1], m[2], m[3], m[4], 12); });
       ctx.strokeStyle = t.figInk; ctx.lineWidth = 1.2; ctx.strokeRect(G.x, G.y, G.w, G.h);
       var ky = G.y + G.h + 34; arr(G.x, ky, [50, 0], sc, t.figBlue, 1.8); lab('50 mm/년 (격자)', G.x + 50 * sc + 6, ky); var kx = G.x + (sm ? 150 : 190); arr(kx, ky, [50, 0], big, t.figRed, 3.4); lab('50 mm/년 (관측점)', kx + 50 * big + 6, ky); if (!sm) lab('파선: 관측점을 지나는 소원', G.x + G.w, ky, 'right', t.figMuted);
       /* v(Δ) */
@@ -70,7 +83,7 @@ Sims.register('mj-euler-pole-velocity', {
       for (i = 0; i <= 180; i += 30) { ln(QX(i), q.y, QX(i), q.y + q.h, t.figLine, 0.6); lab(String(i), QX(i), q.y + q.h + 11, 'center', t.figInk, false, 11); }
       lab('극에서 잰 각거리 Δ (°)', q.x + q.w / 2, q.y + q.h + 28, 'center');
       ctx.strokeStyle = t.figBlue; ctx.lineWidth = 2.6; ctx.beginPath(); for (i = 0; i <= 180; i++) { var yy = QY(aw * Math.sin(i * R)); if (i) ctx.lineTo(QX(i), yy); else ctx.moveTo(QX(i), yy); } ctx.stroke();
-      var sp = Math.hypot(v[0], v[1]); ln(QX(D), QY(0), QX(D), QY(sp), t.figRed, 1.4, [4, 3]); ctx.beginPath(); ctx.arc(QX(D), QY(sp), 6, 0, 6.29); ctx.fillStyle = t.figRed; ctx.fill(); ctx.strokeStyle = t.figPanel; ctx.lineWidth = 2; ctx.stroke();
+      var sp = Math.hypot(v[0], v[1]); if (p.w) { ln(QX(D), QY(0), QX(D), QY(sp), t.figRed, 1.4, [4, 3]); ctx.beginPath(); ctx.arc(QX(D), QY(sp), 6, 0, 6.29); ctx.fillStyle = t.figRed; ctx.fill(); ctx.strokeStyle = t.figPanel; ctx.lineWidth = 2; ctx.stroke(); }
       var az = Math.atan2(v[0], v[1]) / R; if (az < 0) az += 360; if (az >= 359.5) az = 0;
       rE.set(sg(v[0], 1) + ' mm/년'); rN.set(sg(v[1], 1) + ' mm/년'); rV.set(sp.toFixed(1) + ' mm/년'); rA.set(sp < 0.05 ? '정해지지 않음' : Math.round(az) + '°'); rD.set(p.w ? D.toFixed(1) + '°' : '정해지지 않음');
       rP.set(p.w ? pt(p) + ', ' + (st.two ? p.w.toFixed(3) : sg(p.w, 2)) + '°/백만 년' : '없음(상대 운동이 없다)'); if (!p.w && !st.two) rP.set('ω = 0');
