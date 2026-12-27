@@ -6,7 +6,7 @@ Sims.register('mj-insar-mogi-fringes', {
   init: function (api) {
     var ID = 'mj-insar-mogi-fringes', R = Math.PI / 180, N = 400, HALF = 20, NU = 0.25;
     var st = { d: 6, dv: 12, th: 34, asc: true, lam: 5.6, x: -5, mark: false };
-    function sHat() { var a = (st.asc ? 348 : 192) * R, s = Math.sin(st.th * R); return [-s * Math.cos(a), s * Math.sin(a), Math.cos(st.th * R)]; }
+    function sHat() { var a = (st.asc ? 348 : 192) * R, s = Math.sin(st.th * R); return [-s * Math.cos(a), s * Math.sin(a), Math.cos(st.th * R)].map(function (v) { return Math.round(v * 100) / 100; }); }   /* 본문처럼 소수 둘째 자리까지 */
     /* 변위(cm). x, y 는 km, 동·북이 양 */
     function disp(x, y) { var c = (1 - NU) * st.dv * 1e6 / Math.PI * 1e-6 * 100, k = c / Math.pow(st.d * st.d + x * x + y * y, 1.5); return [k * x, k * y, k * st.d]; }
     function los(x, y, s) { var u = disp(x, y); return u[0] * s[0] + u[1] * s[1] + u[2] * s[2]; }
@@ -39,7 +39,7 @@ Sims.register('mj-insar-mogi-fringes', {
       for (j = 0; j < N; j++) for (i = 0; i < N; i++) psi[n++] = K * los((i + 0.5) / N * 2 * HALF - HALF, HALF - (j + 0.5) / N * 2 * HALF, s);
       for (n = 0, j = 0; j < N; j++) for (i = 0; i < N; i++, n++) {
         var p = psi[n], w = Math.floor((p + Math.PI) / T), c = tb[Math.min(255, Math.floor((p + Math.PI - w * T) / T * 256))], line = 0;
-        for (var q = 0; q < 2; q++) if (q ? j < N - 1 : i < N - 1) { var p2 = psi[q ? n + N : n + 1]; if (Math.abs(p2 - p) > Math.PI) broken++; else if (Math.floor((p2 + Math.PI) / T) !== w) line = 1; }
+        for (var q = 0; q < 4; q++) if ([i < N - 1, j < N - 1, i > 0, j > 0][q]) { var p2 = psi[n + [1, N, -1, -N][q]]; if (Math.abs(p2 - p) > Math.PI) broken++; else if (Math.floor((p2 + Math.PI) / T) !== w) line = 1; }
         if (line) c = ink; D[4 * n] = c[0]; D[4 * n + 1] = c[1]; D[4 * n + 2] = c[2]; D[4 * n + 3] = 255;
       }
       ox.putImageData(img, 0, 0); return broken;
@@ -63,7 +63,7 @@ Sims.register('mj-insar-mogi-fringes', {
       if (st.mark && st.dv) { halo(function (c, lw) { ctx.strokeStyle = c; ctx.lineWidth = lw; ctx.beginPath(); ctx.arc(MX(pk.x), MY(pk.y), 8, 0, 6.29); ctx.stroke(); }, 2); }
       /* 위성 쪽·비행 방향 */
       var hz = Math.hypot(s[0], s[1]), ax = MX(st.asc ? -11 : 11), ay = MY(15), L = M * 0.13, al = (st.asc ? 348 : 192) * R;
-      ctx.fillStyle = t.figPaper; ctx.globalAlpha = 0.86; ctx.fillRect(st.asc ? mx + 2 : mx + M - M * 0.44 - 2, my + 2, M * 0.44, M * 0.245); ctx.globalAlpha = 1;
+      ctx.fillStyle = t.figPaper; ctx.globalAlpha = 0.86; ctx.fillRect(st.asc ? mx + 2 : mx + M - M * 0.5 - 2, my + 2, M * 0.5, M * 0.245); ctx.globalAlpha = 1;
       arr(ax, ay, ax + s[0] / hz * L, ay - s[1] / hz * L, t.figInk, 2.6); lab('위성 쪽', ax + s[0] / hz * L, ay + 15, 'center', t.figInk, true);
       var fx = MX(st.asc ? -5 : 5), fy = ay; arr(fx - Math.sin(al) * L * 0.5, fy + Math.cos(al) * L * 0.5, fx + Math.sin(al) * L * 0.5, fy - Math.cos(al) * L * 0.5, t.figMuted, 2.2); lab('비행', fx + (st.asc ? 8 : -8), fy, st.asc ? 'left' : 'right', t.figInk);
       if (broken > 0) { lab('가운데 둘레: 이웃한 화소(100 m) 사이가', mx + M / 2, my + M - 28, 'center', t.figRed, true); lab('반 바퀴를 넘어 무늬를 셀 수 없다', mx + M / 2, my + M - 12, 'center', t.figRed, true); }
@@ -74,7 +74,7 @@ Sims.register('mj-insar-mogi-fringes', {
       ctx.strokeStyle = t.figInk; ctx.lineWidth = 1; if (B.v) ctx.strokeRect(B.x, B.y, 18, B.l); else ctx.strokeRect(B.x, B.y, B.l, 16);
       [['−π', 0], ['−π/2', 0.25], ['0', 0.5], ['+π/2', 0.75], ['+π', 1]].forEach(function (q) { if (B.v) { ln(B.x + 18, B.y + B.l * (1 - q[1]), B.x + 23, B.y + B.l * (1 - q[1]), t.figInk, 1); lab(q[0], B.x + 27, B.y + B.l * (1 - q[1])); } else lab(q[0], B.x + B.l * q[1], B.y + 27, q[1] === 0 ? 'left' : q[1] === 1 ? 'right' : 'center'); });
       if (!sm) {
-        var tx = B.x + 78, ty = B.y + 8, W = w - tx - 4; [['굵은 실선', '위상이 −π 와 +π 사이를', '뛰는 자리(무늬의 경계)'], ['× ', '압력원 바로 위'], ['가로 점선', '아래 단면의 자리'], ['무늬 하나', half.toFixed(1) + ' cm 의 시선 방향', '변위 (Λ/2)']].forEach(function (q) { q.forEach(function (z, k) { lab(z.trim(), tx, ty, 'left', k ? t.figMuted : t.figInk, !k); ty += 17; }); ty += 7; });
+        var tx = B.x + 78, ty = B.y + 8, W = w - tx - 4; [['실선', '위상이 −π 와 +π 사이를', '뛰는 자리(무늬의 경계)'], ['× ', '압력원 바로 위'], ['가로 점선', '아래 단면의 자리'], ['무늬 하나', half.toFixed(1) + ' cm 의 시선 방향', '변위 (Λ/2)']].forEach(function (q) { q.forEach(function (z, k) { lab(z.trim(), tx, ty, 'left', k ? t.figMuted : t.figInk, !k); ty += 17; }); ty += 7; });
       } else lab('실선: ±π 에서 뛰는 자리. 무늬 하나 = ' + half.toFixed(1) + ' cm', mx, B.y + 46, 'left', t.figMuted);
       /* 단면 */
       var gy = sm ? B.y + 88 : my + M + 66, G = { x: 48, y: gy, w: w - 62, h: h - gy - 38 }, mxv = 0.1, xs = [], a, b, c;
