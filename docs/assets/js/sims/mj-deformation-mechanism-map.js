@@ -90,7 +90,7 @@ Sims.register('mj-deformation-mechanism-map', {
       }
       lab('전위 크리프', x1 - 10, y0 + 16, t.figBlue, 'right', t.figSoftBlue, true);
       lab('확산 크리프', x0 + 10, y1 - 16, t.figGreen, 'left', t.figSoftGreen, true);
-      if (st.T !== 1200) { var zz = 1.25, by = Y(lbound(zz, 1200)); lab('1200 ℃의 경계', X(zz) + 4, by + (st.T < 1200 ? 14 : -14), t.figMuted, 'left', st.T < 1200 ? t.figSoftGreen : t.figSoftBlue); }
+      if (st.T !== 1200) { var cold = st.T < 1200, zz = cold ? 2.4 : 1.25, by = Y(lbound(zz, 1200)); lab('1200 ℃의 경계', X(zz) + (cold ? -8 : 4), by + (cold ? 10 : -14), t.figMuted, cold ? 'right' : 'left', st.T < 1200 ? t.figSoftGreen : t.figSoftBlue); }
       /* 점 */
       ctx.beginPath(); ctx.arc(geo.px, geo.py, 9, 0, 6.2832); ctx.fillStyle = t.figAmber; ctx.fill(); ctx.strokeStyle = t.figInk; ctx.lineWidth = 2.2; ctx.stroke();
 

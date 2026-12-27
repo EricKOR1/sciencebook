@@ -37,14 +37,19 @@ Sims.register('mj-strain-path-lab', {
     function txt(s, x, y, col, al, bold, size) { ctx.font = (bold ? '600 ' : '') + (size || 13) + 'px ' + T.fontBody; ctx.fillStyle = col; ctx.textAlign = al || 'left'; ctx.fillText(s, x, y); }
     function ln(P, col, w, dash, close, fill) { ctx.setLineDash(dash || []); ctx.beginPath(); P.forEach(function (q, i) { if (i) ctx.lineTo(q[0], q[1]); else ctx.moveTo(q[0], q[1]); }); if (close) ctx.closePath(); if (fill) { ctx.fillStyle = fill; ctx.fill(); } if (col) { ctx.strokeStyle = col; ctx.lineWidth = w; ctx.lineJoin = 'round'; ctx.stroke(); } ctx.setLineDash([]); }
 
-    function history(p) {
-      var N = 400, s0 = 1, down = false, up = false, lastUp = null, i, s;
-      for (i = 1; i <= N; i++) { s = len(p * i / N); if (s < s0 - 1e-7) { down = true; lastUp = false; if (up) up = 2; } else if (s > s0 + 1e-7) { if (down && lastUp === false) up = down === true ? up || 1 : up; else up = up || 1; lastUp = true; } s0 = s; }
-      var now = len(p);
-      if (lastUp === null) return '길이가 변하지 않음';
+    function history(p) {   // 늘고 준 토막을 차례대로 모은다(순서를 이은 경로에서는 셋 이상일 수 있다)
+      var N = 400, R = [], last = 1, big = 0, now = len(p), i, s, d;
+      for (i = 1; i <= N; i++) {
+        s = len(p * i / N); if (Math.abs(s - last) < 1e-9) continue; d = s > last ? 1 : -1;
+        if (R.length && R[R.length - 1].d === d) R[R.length - 1].b = s; else R.push({ d: d, a: last, b: s });
+        last = s;
+      }
+      R.forEach(function (q) { big = Math.max(big, Math.abs(q.b - q.a)); });
+      if (big < 1e-6) return '길이가 변하지 않음';
+      var Q = []; R.forEach(function (q) { if (Math.abs(q.b - q.a) < 0.005 * big) return; if (!Q.length || Q[Q.length - 1] !== q.d) Q.push(q.d); });
+      if (Q.length === 1) return Q[0] > 0 ? '줄곧 늘어남' : '줄곧 줄어듦';
       var cmp = Math.abs(now - 1) < 0.005 ? '처음과 같은 길이' : now > 1 ? '지금은 처음보다 길다' : '지금은 처음보다 짧다';
-      if (!down) return '줄곧 늘어남'; if (!up) return '줄곧 줄어듦';
-      return (lastUp ? '줄었다가 늘어남' : '늘었다가 줄어듦') + ' — ' + cmp;
+      return Q.map(function (q, k) { return k === Q.length - 1 ? (q > 0 ? '늘어남' : '줄어듦') : q > 0 ? '늘었다가' : '줄었다가'; }).join(' ') + ' — ' + cmp;
     }
 
     function draw() {
@@ -89,7 +94,8 @@ Sims.register('mj-strain-path-lab', {
       var dA = E.iso ? null : E.ang * 180 / Math.PI, dv = Math.atan2(v[1], v[0]) * 180 / Math.PI; if (dv < -1e-9) dv += 180;
       var y1 = B.y + B.h - (nar ? 34 : 42), hs = history(p);
       txt('타원: R = ' + fm(E.S1 / E.S3, 2) + (dA == null ? ' (원)' : ', 장축 ' + fm(dA, 1) + '°'), B.x + 14, y1, T.figInk, 'left', true, 13);
-      txt('암맥: ' + hs, B.x + 14, y1 + 20, T.figInk, 'left', false, 12.5);
+      var hc = hs; ctx.font = '12.5px ' + T.fontBody; if (ctx.measureText('암맥: ' + hc).width > B.w - 26) hc = hc.split(' — ')[0];   // 좁으면 짧게(전체는 아래 읽을 값에)
+      txt('암맥: ' + hc, B.x + 14, y1 + 20, T.figInk, 'left', false, 12.5);
       rE.set(fm(E.S1 / E.S3, 2) + (dA == null ? ', 원이라 정해지지 않음' : ', ' + fm(dA, 1) + '°')); rV.set(fm(len(p), 3) + ', ' + fm(dv, 1) + '°'); rH.set(hs);
     }
     api.onResize(draw); draw();

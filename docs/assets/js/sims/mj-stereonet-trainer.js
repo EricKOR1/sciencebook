@@ -28,11 +28,11 @@ Sims.register('mj-stereonet-trainer', {
       var q = s === 0 ? (d === 90 ? 'E' : 'W') : s === 90 ? (d === 0 ? 'N' : 'S') : d < 90 ? 'NE' : d < 180 ? 'SE' : d < 270 ? 'SW' : 'NW';
       return t + ', ' + st.dip + '°' + q;
     }
-    var W = function (v, k) { k = k || 1; return [v[0] * k, v[2] * k + (st.low ? 0.75 : -0.75), -v[1] * k]; };   // 고른 반구가 화면에 다 들어오게 위아래로 옮긴다
+    var W = function (v, k) { k = k || 1; return [v[0] * k, v[2] * k + (st.low ? 0.75 : -0.5), -v[1] * k]; };   // 고른 반구가 화면에 다 들어오게 위아래로 옮긴다
     var S = api.scene3d({
       aspect: function (w) { return w < 560 ? 0.95 : 0.6; }, yaw: 0, pitch: 0.42, dist: 9, scale: 0.2, label: '공의 중심을 지나는 면과 조선, 수직선',
       draw: function (g, T) {
-        var c = calc(), R = 2, sg = st.low ? 1 : -1, y0 = st.low ? 0.75 : -0.75, O = [0, y0, 0], gc = c.gc.map(function (v) { return W(sg > 0 ? v : neg(v), R); });
+        var c = calc(), R = 2, sg = st.low ? 1 : -1, y0 = st.low ? 0.75 : -0.5, O = [0, y0, 0], gc = c.gc.map(function (v) { return W(sg > 0 ? v : neg(v), R); });
         g.circle(O, R, [0, 1, 0], T.figInk, { width: 1.6 });
         [0, 45, 90, 135].forEach(function (a) {
           var p = []; for (var i = 0; i <= 30; i++) { var z = i * 6 * D; p.push([R * Math.cos(z) * Math.sin(a * D), y0 - sg * R * Math.sin(z), -R * Math.cos(z) * Math.cos(a * D)]); }
@@ -68,7 +68,7 @@ Sims.register('mj-stereonet-trainer', {
       ctx.beginPath(); ctx.arc(cx, cy, R, 0, 7); ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.6; ctx.stroke();
       text('N', cx, cy - R - 8, T.figInk, 'center', true, 15);
       var c = calc();
-      curve(c.gc.map(function (v, k) { if (k === 0 || k === 90) return [v[0], v[1], dn * eps]; return v; }), T.figAmber, 3.4);
+      curve(c.gc.map(function (v, k) { if (k === 0 || k === 90) return st.low ? [v[0], v[1], -eps] : [-v[0], -v[1], eps]; return v; }), T.figAmber, 3.4);
       var e = X([c.s[0], c.s[1]]); ctx.beginPath(); ctx.arc(e[0], e[1], 5, 0, 7); ctx.fillStyle = T.figPaper; ctx.fill(); ctx.strokeStyle = T.figAmber; ctx.lineWidth = 2.2; ctx.stroke();
       var pl = X(proj(c.L)), po = X(proj(c.pole));
       ctx.setLineDash([4, 3]); ctx.lineWidth = 1.4;

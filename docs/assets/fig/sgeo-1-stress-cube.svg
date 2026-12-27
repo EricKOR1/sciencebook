@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 392" role="img" aria-labelledby="t-sgeo-1-stress-cube d-sgeo-1-stress-cube">
   <title id="t-sgeo-1-stress-cube">그림 구조지질학 1-2 응력 텐서의 성분과 주응력</title>
-  <desc id="d-sgeo-1-stress-cube">왼쪽은 좌표축에 맞춘 정육면체 요소이다. 바깥 물질이 보이는 세 면에 미치는 힘을 나타냈으며, 전단 화살표는 성분이 양일 때의 방향이고 맞닿은 두 면의 짝이 함께 모서리로 모이거나 함께 모서리에서 멀어진다. 보이지 않는 맞은편 면에는 반대 방향으로 걸린다. 오른쪽은 요소를 주응력축에 맞추어 돌린 것으로, 면마다 누르는 주응력만 있고 전단 응력은 없다.</desc>
+  <desc id="d-sgeo-1-stress-cube">왼쪽은 좌표축에 맞춘 정육면체 요소이다. 바깥 물질이 보이는 세 면에 미치는 힘을 나타냈으며, 전단 화살표는 성분이 양일 때의 방향이다. 압축이 양이므로 +x 면의 σxy 는 −y 쪽을 가리킨다(위에서 내려다보면 오른쪽 어긋남, τ = −σxy). 맞닿은 두 면의 짝은 함께 모서리로 모이거나 함께 모서리에서 멀어진다. 보이지 않는 맞은편 면에는 반대 방향으로 걸린다. 오른쪽은 요소를 주응력축에 맞추어 돌린 것으로, 면마다 누르는 주응력만 있고 전단 응력은 없다.</desc>
   <path d="M189.72 311.61 L273.45 258.03 L273.45 140.25 L189.72 193.84 Z" style="fill:var(--fig-soft-blue);stroke:var(--fig-ink);stroke-width:1.6"/>
   <path d="M82.55 269.75 L82.55 151.97 L189.72 193.84 L189.72 311.61 Z" style="fill:var(--fig-soft-teal);stroke:var(--fig-ink);stroke-width:1.6"/>
   <path d="M82.55 151.97 L189.72 193.84 L273.45 140.25 L166.28 98.39 Z" style="fill:var(--fig-soft-amber);stroke:var(--fig-ink);stroke-width:1.6"/>
@@ -29,7 +29,7 @@
   <text x="253.1" y="190.8" text-anchor="end" style="fill:var(--fig-green);font-size:13.5px">σ<tspan dy="3.2" style="font-size:10.0px">xz</tspan></text>
   <text x="143.5" y="266.3" text-anchor="middle" style="fill:var(--fig-green);font-size:13.5px">σ<tspan dy="3.2" style="font-size:10.0px">xy</tspan></text>
   <text x="106.7" y="212.6" text-anchor="start" style="fill:var(--fig-green);font-size:13.5px">σ<tspan dy="3.2" style="font-size:10.0px">yz</tspan></text>
-  <text x="214.6" y="122.8" text-anchor="middle" style="fill:var(--fig-green);font-size:13.5px">σ<tspan dy="3.2" style="font-size:10.0px">xz</tspan></text>
+  <text x="216.0" y="154.0" text-anchor="middle" style="fill:var(--fig-green);font-size:13.5px">σ<tspan dy="3.2" style="font-size:10.0px">xz</tspan></text>
   <text x="149.6" y="143.8" text-anchor="start" style="fill:var(--fig-green);font-size:13.5px">σ<tspan dy="3.2" style="font-size:10.0px">yz</tspan></text>
   <line x1="46.00" y1="318.00" x2="66.85" y2="326.15" style="fill:none;stroke:var(--fig-muted);stroke-width:1.6"/>
   <path d="M73.19 328.62 L64.57 328.69 L66.90 322.73 Z" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:0.6"/>

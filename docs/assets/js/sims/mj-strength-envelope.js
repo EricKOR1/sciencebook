@@ -39,7 +39,7 @@ Sims.register('mj-strength-envelope', {
     }
 
     var cv = api.canvas({
-      aspect: function (w) { return w < 560 ? 1.2 : 0.62; },
+      aspect: function (w) { return w < 560 ? 1.32 : 0.62; },
       label: '가로축은 차등 응력, 세로축은 아래로 커지는 깊이 0~50 km 이다. 마찰 직선과 크리프 곡선, 둘 가운데 작은 값을 이은 포락선, 전이점이 그려진다.'
     });
     var ctx = cv.ctx;
@@ -73,7 +73,7 @@ Sims.register('mj-strength-envelope', {
 
     function draw() {
       var t = api.tokens(), w = cv.w, h = cv.h, small = w < 560;
-      var x0 = 44, x1 = w - 50, y0 = 48, y1 = h - 34, z, i;
+      var x0 = 44, x1 = w - 50, y0 = 48, y1 = h - (small ? 72 : 34), z, i;
       ctx.clearRect(0, 0, w, h);
       var tr = trans(st), mx = 0;
       for (i = 0; i <= 200; i++) mx = Math.max(mx, env(st, ZM * i / 200));
@@ -123,15 +123,15 @@ Sims.register('mj-strength-envelope', {
         ctx.beginPath(); ctx.arc(X(tr.s), Y(tr.z), 6, 0, 6.2832); ctx.fillStyle = t.figRed; ctx.fill(); ctx.strokeStyle = t.figPaper; ctx.lineWidth = 2; ctx.stroke();
         lab('전이 ' + tr.z.toFixed(1) + ' km, ' + Math.round(tr.T) + ' ℃', x1 - 8, Y(tr.z) + (Y(tr.z) + 40 > y1 ? -26 : 30), t.figInk, 'right', true);
       }
-      /* 범례 — 오른쪽 아래(크리프 곡선이 왼쪽으로 빠지는 자리) */
+      /* 범례 — 넓은 화면: 오른쪽 아래(전이가 깊어 가리면 오른쪽 위), 좁은 화면: 그래프 아래 두 줄 */
       var L = [['포락선(작은 쪽)', t.figInk, 4, []], ['마찰 강도(' + SV[st.mode] + ')', t.figBlue, 2, [2, 4]], ['크리프 강도(' + ROCK[st.rock].n + ')', t.figRed, 2, [2, 4]], ['기준 포락선', t.figMuted, 1.5, [7, 5]]];
       var lw = 188, lx = x1 - lw - 6, ly = y1 - 4 * 18 - 12;
-      if (tr === null || st.rock === 'ol' && tr.z > 33) { lx = x1 - lw - 6; ly = y0 + 6; }
-      ctx.globalAlpha = 0.88; ctx.fillStyle = t.figPaper; ctx.fillRect(lx, ly, lw, 80); ctx.globalAlpha = 1; ctx.strokeStyle = t.figLine; ctx.lineWidth = 1; ctx.strokeRect(lx, ly, lw, 80);
+      if (tr === null || Y(tr.z) + 42 > ly) ly = y0 + 6;
+      if (!small) { ctx.globalAlpha = 0.88; ctx.fillStyle = t.figPaper; ctx.fillRect(lx, ly, lw, 80); ctx.globalAlpha = 1; ctx.strokeStyle = t.figLine; ctx.lineWidth = 1; ctx.strokeRect(lx, ly, lw, 80); }
       L.forEach(function (o, k) {
-        var yy = ly + 13 + k * 18;
-        ctx.beginPath(); ctx.moveTo(lx + 8, yy); ctx.lineTo(lx + 36, yy); ctx.strokeStyle = o[1]; ctx.lineWidth = o[2]; ctx.setLineDash(o[3]); ctx.stroke(); ctx.setLineDash([]);
-        ctx.font = '12px ' + t.fontBody; ctx.textAlign = 'left'; ctx.fillStyle = t.figInk; ctx.fillText(o[0], lx + 42, yy);
+        var yy = small ? y1 + 17 + (k >> 1) * 18 : ly + 13 + k * 18, xx = small ? (k % 2 ? w / 2 + 12 : 8) : lx + 8, ll = small ? 20 : 28;
+        ctx.beginPath(); ctx.moveTo(xx, yy); ctx.lineTo(xx + ll, yy); ctx.strokeStyle = o[1]; ctx.lineWidth = o[2]; ctx.setLineDash(o[3]); ctx.stroke(); ctx.setLineDash([]);
+        ctx.font = '12px ' + t.fontBody; ctx.textAlign = 'left'; ctx.fillStyle = t.figInk; ctx.fillText(o[0], xx + ll + 6, yy);
       });
       ctx.font = '12px ' + t.fontBody; ctx.textAlign = 'center'; ctx.fillStyle = t.figMuted;
       ctx.fillText(small ? '실험식의 외삽 — 자릿수와 경향만 읽는다' : '실험식을 자연의 변형 속도로 외삽한 값이다 — 자릿수와 경향만 읽는다', (x0 + x1) / 2, h - 13);
