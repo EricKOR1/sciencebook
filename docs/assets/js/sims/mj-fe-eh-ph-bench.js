@@ -58,8 +58,8 @@ Sims.register('mj-fe-eh-ph-bench', {
       });
       return E;
     }
-    /* 산화된 고체(적철석 또는 수산화 철(III))와 Fe²⁺ 의 경계 */
-    function ehBound(pH, la, set) { var ox = set === 'ox' ? 'hm' : 'o3', a = coef(ox, la), b = coef('f2', la); return -((a[0] - b[0]) + (a[1] - b[1]) * pH) / (a[2] - b[2]); }
+    /* 고체 하나와 Fe²⁺ 의 경계 */
+    function ehBound(pH, la, sol) { var a = coef(sol, la), b = coef('f2', la); return -((a[0] - b[0]) + (a[1] - b[1]) * pH) / (a[2] - b[2]); }
     function laEq(pH, Eh, set) { var ox = set === 'ox' ? 'hm' : 'o3'; return (g(ox, pH, Eh, 0) - g('f2', pH, Eh, 0)) / s; }
     function triple(la, set) {      /* 산화된 고체·환원된 고체·Fe²⁺ */
       var ox = coef(set === 'ox' ? 'hm' : 'o3', la), rd = coef(set === 'ox' ? 'mt' : 'o2', la), f2 = coef('f2', la);
@@ -75,7 +75,7 @@ Sims.register('mj-fe-eh-ph-bench', {
       label: '가로축 pH 0~14, 세로축 Eh −1.0~+1.4 V(위가 산화)인 철–물 계의 도표. 화학종마다 영역이 나뉘고, 파선은 물이 버티는 띠의 두 끝, 고리가 달린 점은 지금 고른 물이다'
     });
     var ctx = cv.ctx;
-    var rS = api.readout('가장 안정한 화학종 '), rP = api.readout('pe '), rO = api.readout('log f(O₂) '), rA = api.readout('고체와 평형인 Fe²⁺ 의 log a '), rB = api.readout('pH 7 의 고체/Fe²⁺ 경계 '), rT = api.readout('세 선이 만나는 점 ');
+    var rS = api.readout('가장 안정한 화학종 '), rP = api.readout('pe '), rO = api.readout('log f(O₂) '), rA = api.readout('평형인 Fe²⁺ 의 log a '), rB = api.readout('pH 7 에서 Fe²⁺ 영역의 위쪽 경계 '), rT = api.readout('세 선이 만나는 점 ');
 
     api.slider({ id: 'mj-fe-eh-ph-bench-la', label: '녹은 철의 활동도', min: -8, max: -2, step: 1, value: st.la, format: function (v) { return '10' + supn(v); }, onInput: function (v) { st.la = v; draw(); } });
     var sP = api.slider({ id: 'mj-fe-eh-ph-bench-ph', label: '점의 pH', min: 0, max: 14, step: 0.1, value: st.pH, format: function (v) { return (+v).toFixed(1); }, onInput: function (v) { st.pH = v; draw(); } });
@@ -136,7 +136,7 @@ Sims.register('mj-fe-eh-ph-bench', {
       ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
       if (st.set === 'ox') E.forEach(function (e) {
         var n = NAME[e.k]; if (!n) return;
-        var f = (e.k === 'hm-mt' || e.k === 'mt-fe') ? 0.86 : (e.k === 'f3-hm' ? 0.75 : 0.5), a = e.a[0] <= e.b[0] ? e.a : e.b, b = a === e.a ? e.b : e.a;
+        var f = e.k === 'mt-fe' ? 0.6 : e.k === 'hm-mt' ? 0.86 : (e.k === 'f3-hm' ? 0.75 : 0.5), a = e.a[0] <= e.b[0] ? e.a : e.b, b = a === e.a ? e.b : e.a;
         if (e.k === 'f3-hm') { a = e.a[1] < e.b[1] ? e.a : e.b; b = a === e.a ? e.b : e.a; }
         label(n, X(a[0] + (b[0] - a[0]) * f) + (e.k === 'f3-hm' ? 12 : e.k === 'f2-mt' ? 12 : 0), Y(a[1] + (b[1] - a[1]) * f) + (e.k === 'f3-hm' ? 0 : e.k === 'f3-f2' || e.k === 'mt-fe' ? 13 : -11), '13px ' + fb, t.figInk, t.figPanel);
       });
@@ -167,11 +167,12 @@ Sims.register('mj-fe-eh-ph-bench', {
       ctx.beginPath(); ctx.arc(px, py, 6, 0, 6.2832); ctx.fillStyle = t.figRed; ctx.fill(); ctx.strokeStyle = t.figPanel; ctx.lineWidth = 1.5; ctx.stroke();
       ctx.beginPath(); ctx.arc(px, py, 11, 0, 6.2832); ctx.strokeStyle = t.figRed; ctx.lineWidth = 1.6; ctx.stroke();
 
-      var pe = st.Eh / k, id = stable(st.pH, st.Eh, st.la, st.set), tr = triple(st.la, st.set);
+      var pe = st.Eh / k, id = stable(st.pH, st.Eh, st.la, st.set), tr = triple(st.la, st.set), ox = st.set === 'ox' ? 'hm' : 'o3', rd = st.set === 'ox' ? 'mt' : 'o2';
+      var sol = tr[0] >= 7 ? ox : rd;      /* pH 7 이 삼중점보다 염기성이면 Fe²⁺ 와 맞닿는 고체는 환원된 쪽이다 */
       var out = st.Eh > 1.229 - k * st.pH ? ' (물이 산소로 분해되는 곳)' : st.Eh < -k * st.pH ? ' (물이 수소로 분해되는 곳)' : '';
       rS.set(SP[id].n + (SP[id].f ? ' ' + SP[id].f : '') + out);
-      rP.set(sgn(pe, 2)); rO.set(mns(4 * (pe + st.pH) - 83.1, 1)); rA.set(mns(laEq(st.pH, st.Eh, st.set), 1));
-      rB.set(sgn(ehBound(7, st.la, st.set), 3) + ' V'); rT.set('pH ' + tr[0].toFixed(2) + ', ' + sgn(tr[1], 3) + ' V');
+      rP.set(sgn(pe, 2)); rO.set(mns(4 * (pe + st.pH) - 83.1, 1)); rA.set(mns(laEq(st.pH, st.Eh, st.set), 1) + ' (' + SP[ox].n + '과 함께)');
+      rB.set(sgn(ehBound(7, st.la, sol), 3) + ' V (' + SP[sol].n + ')'); rT.set('pH ' + tr[0].toFixed(2) + ', ' + sgn(tr[1], 3) + ' V');
     }
     api.onResize(draw); api.onTheme(draw); draw();
   }

@@ -31,7 +31,7 @@
   var ID = 'mj-isochron-mixing-lab', XM = 6.5, U12 = Math.exp(LAM * 12 * E8);
   Sims.register(ID, {
     title: '등시선과 혼합선 실험 — 이 직선은 시간이 만들었나, 섞임이 만들었나',
-    caption: '처음 값은 예제 2 의 암체이다. 시간을 늘리면 절편은 그대로이고 직선만 가팔라진다. 점을 좌우로 끌어도 직선을 떠나지 않는다. 재설정 때를 정하면 네모(광물)만 새 직선으로 옮겨 가고 전암의 직선은 그대로이다. 「두 물질 혼합」을 켜면 섞인 뒤 흐른 시간이 0 인데도 기울기가 생긴다. 이때 셈한 나이는 사건이 아니다. 오른쪽(좁은 화면에서는 아래)의 1/Sr 도표로 혼합을 시험해 보자. 측정 오차가 없고, 전암은 재설정 때에도 닫힌계이며, 광물은 한순간에 고루 다시 맞춰진다고 본 모형이다. 전암의 Sr 농도는 Rb 농도를 정해 두고 ⁸⁷Rb/⁸⁶Sr ≈ 2.89 × Rb/Sr 로 셈했다(붕괴로 준 Rb 는 무시).',
+    caption: '처음 값은 예제 2 의 암체이다. 성긴 점선은 견주어 볼 10억~40억 년의 등시선이다(겹치는 이름표는 뺐다). 시간을 늘리면 절편은 그대로이고 직선만 가팔라진다. 점을 좌우로 끌어도 직선을 떠나지 않는다. 재설정 때를 정하면 네모(광물)만 새 직선으로 옮겨 가고 전암의 직선은 그대로이다. 「두 물질 혼합」을 켜면 섞인 뒤 흐른 시간이 0 인데도 기울기가 생긴다. 이때 셈한 나이는 사건이 아니다. 오른쪽(좁은 화면에서는 아래)의 1/Sr 도표로 혼합을 시험해 보자. 측정 오차가 없고, 전암은 재설정 때에도 닫힌계이며, 광물은 한순간에 고루 다시 맞춰진다고 본 모형이다. 전암의 Sr 농도는 Rb 농도를 정해 두고 ⁸⁷Rb/⁸⁶Sr ≈ 2.89 × Rb/Sr 로 셈했다(붕괴로 준 Rb 는 무시).',
     init: function (api) {
       var S = { mix: false, t: 12, y0: 0.7048, tr: 0, sel: 1, same: false,
         x0: [0.5, 1.2, 2.1, 3.4, 4.6].map(function (v) { return v * U12; }), rb: [90, 60, 150, 80, 130],
@@ -108,19 +108,21 @@
         // 견줄 기준: 같은 절편에서 나가는 10·20·30·40억 년의 등시선
         if (o.fit) {
           ctx.font = '11px ' + T.fontBody;
+          var used = [], now = o.fit.m > 0 ? age(o.fit.m) : 0;
           [10, 20, 30, 40].forEach(function (k) {
             var m = gr(k), e = Math.min(XM, (y1 - o.fit.b) / m); line(P, m, o.fit.b, 0, e, T.figLine, 1, [2, 4]);
-            ctx.fillStyle = T.figMuted; ctx.textAlign = 'right'; var q = P(e, o.fit.b + m * e);
-            ctx.fillText(k + '억 년', Math.min(q[0] - 3, a.x + a.w - 3), Math.max(q[1] + (e < XM ? 13 : 13), a.y + 13));
+            ctx.fillStyle = T.figMuted; ctx.textAlign = 'right'; var q = P(e, o.fit.b + m * e), lx = Math.min(q[0] - 3, a.x + a.w - 3), ly = Math.max(q[1] + 13, a.y + 13);
+            if (Math.abs(k - now) < 1.5 || lx - 42 < a.x || used.some(function (u) { return Math.abs(u[0] - lx) < 48 && Math.abs(u[1] - ly) < 14; })) return;   // 겹치는 이름표는 뺀다
+            used.push([lx, ly]); ctx.fillText(k + '억 년', lx, ly);
           });
           line(P, o.fit.m, o.fit.b, 0, XM, S.mix ? T.figViolet : T.figBlue, 2.4);
         }
         if (o.ifit) line(Q, o.ifit.m, o.ifit.b, 0, i1, T.figMuted, 1.4, [6, 4]);
         if (!S.mix) {
           if (S.tr > 0) line(P, o.mfit.m, o.mfit.b, 0, XM, T.figRed, 1.8, [9, 4]);
-          o.min.forEach(function (q, i) { var c = P(q[0], q[1]); box(c, 4.5, T.figRed); lab(MIN[i][0], c[0], c[1] + (S.tr > 0 && i === 0 ? -10 : 18), i ? 'center' : 'left'); });
+          o.min.forEach(function (q, i) { var c = P(q[0], q[1]); box(c, 4.5, T.figRed); if (i) lab(MIN[i][0], c[0], c[1] + 18, 'center'); else if (S.tr > 0) lab(MIN[i][0], c[0], c[1] - 10, 'left'); else lab(MIN[i][0], c[0] + 9, c[1] + 8, 'left'); });
           var c = P(o.W[0], o.W[1]); ctx.save(); ctx.translate(c[0], c[1]); ctx.rotate(Math.PI / 4); box([0, 0], 4.8, T.figAmber); ctx.restore(); lab('전암 W', c[0] + 8, c[1] + 17, 'left');
-        } else o.ends.forEach(function (q, i) { var c = P(q[0], q[1]); ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.6; ctx.strokeRect(c[0] - 9, c[1] - 9, 18, 18); lab(i ? 'B' : 'A', c[0], c[1] - 14, 'center', true); });
+        } else o.ends.forEach(function (q, i) { var c = P(q[0], q[1]); ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.6; ctx.strokeRect(c[0] - 9, c[1] - 9, 18, 18); lab(i ? 'B' : 'A', c[0] + (i ? 0 : 18), c[1] + (i ? -14 : 8), 'center', true); });
         o.p.forEach(function (q, i) {
           [[P, q], [Q, o.inv[i]]].forEach(function (u, k) {
             var c = u[0](u[1][0], u[1][1]), on = S.sel === i + 1; ctx.beginPath(); ctx.arc(c[0], c[1], on ? 6.5 : 5, 0, 7); ctx.fillStyle = S.mix ? T.figViolet : T.figBlue; ctx.fill(); ctx.strokeStyle = T.figInk; ctx.lineWidth = on ? 2.4 : 1.2; ctx.stroke();

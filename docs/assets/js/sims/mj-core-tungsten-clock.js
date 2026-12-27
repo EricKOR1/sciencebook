@@ -20,7 +20,7 @@
       function draw() {
         var T = api.tokens(), w = cv.w, h = cv.h, n = now(S.tc, S.q), small = w < 560, k;
         rH.set((hf(S.tc) / HF0 * 100).toFixed(hf(S.tc) / HF0 < 0.01 ? 2 : 1) + ' %'); rN.set('+' + n.toFixed(n < 1 ? 2 : 1));
-        rC.set(Math.abs(n - OBS) < 0.06 ? '거의 같다' : n > OBS ? '더 크다 (이 모형에서는 핵이 너무 이르다)' : '더 작다 (이 모형에서는 핵이 너무 늦다)');
+        rC.set(Math.abs(n - OBS) < 0.1 ? '거의 같다' : n > OBS ? '더 크다 (이 모형에서는 핵이 너무 이르다)' : '더 작다 (이 모형에서는 핵이 너무 늦다)');
         ctx.clearRect(0, 0, w, h); ctx.lineJoin = 'round';
         var L = 48, R = w - (small ? 46 : 62), h1 = (h - 104) * 0.36, a = { y: 24, h: h1 }, b = { y: 24 + h1 + 34, h: h - 104 - h1 };
         var ym = [3, 6, 12, 25, 50].filter(function (v) { return v >= n * 1.08; })[0], ys = { 3: 1, 6: 2, 12: 4, 25: 5, 50: 10 }[ym], lo = -0.06 * ym;
