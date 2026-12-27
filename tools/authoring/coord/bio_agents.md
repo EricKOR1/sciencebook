@@ -939,3 +939,6 @@ evol-2 집필자가 "`MAJOR_GUIDE` 는 '적응도'인데 genet-7(22회)·ubio-8(
 - **W 끝: strat-2 (opus)** — 1432줄, 예제 15·문제 18·탐구 2, 그림 16·시뮬 2. strat-1 기호표에 맞춤. 방위각 ψ, 경사 방향 a(입자 지름 d 와 겹쳐). 「아임계·초임계 흐름」, 「플루트 자국」. 스스로 의심: ② 하상 형태 유속 경계표, 반사구 시작 Fr 약 0.84, ⑩ 기대 횟수 식(어림)과 예제 12, 생흔상 예외.
 - `strat_titles.md` 생성(1~6단원).
 - **W 시작: strat-7·8 (opus ×2)**, **R 시작: strat-1·2·3·5 (opus ×4)** — `strat_review_common.md`. strat-4·6 검토와 구조지질학 4~8 그림은 자리가 나면.
+- **V 끝: sgeo-2 (opus)** — 그림 21(요청 19 + 보탠 2: geotherm, reading-curves), 시뮬 2(mj-strength-envelope, mj-deformation-mechanism-map). 교점 13.03 km·283.2 ℃·297.7 MPa, 통합 강도 8.4×10¹² 재현. 조정자 메모 「⑤ 그림은 예제 6 뒤」는 틀렸음(실제는 앞, 요청 수치가 예제와 달라 답은 안 드러남). **VR 시작.**
+- **V 끝: sgeo-1 (opus)** — 그림 18, 시뮬 2(mj-geo-mohr-sense, mj-strain-path-lab). 그린 뒤 SVG 좌표를 다시 읽어 방향 확인. 1-10 프라이 그림은 요청의 γ = 0.8(활동 B 의 답) 대신 γ = 1 → **조정자 승인**(답 쪽이 이긴다). 1-2 는 스크립트 검증 없음 → VR 이 먼저 봄. **VR 시작.**
+- **V 시작: sgeo-4 (opus).**

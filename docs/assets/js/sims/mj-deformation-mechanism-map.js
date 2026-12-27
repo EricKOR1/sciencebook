@@ -29,7 +29,7 @@ Sims.register('mj-deformation-mechanism-map', {
       format: function (v) { return v + ' ℃'; }, onInput: function (v) { st.T = v; draw(); } });
     var sd = api.slider({ id: 'mj-deformation-mechanism-map-d', label: '입자 크기 d', min: 1, max: 4, step: 0.01, value: st.ld,
       format: function (v) { return num(Math.pow(10, v)) + ' µm'; }, onInput: function (v) { st.ld = v; draw(); } });
-    var ss = api.slider({ id: 'mj-deformation-mechanism-map-s', label: '차등 응력 σ_d', min: -1, max: 3, step: 0.01, value: st.ls,
+    var ss = api.slider({ id: 'mj-deformation-mechanism-map-s', label: '차등 응력', min: -1, max: 3, step: 0.01, value: st.ls,
       format: function (v) { return num(Math.pow(10, v)) + ' MPa'; }, onInput: function (v) { st.ls = v; draw(); } });
 
     /* 끌기 */

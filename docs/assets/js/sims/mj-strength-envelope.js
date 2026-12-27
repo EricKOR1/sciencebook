@@ -121,8 +121,7 @@ Sims.register('mj-strength-envelope', {
       }
       if (tr) {
         ctx.beginPath(); ctx.arc(X(tr.s), Y(tr.z), 6, 0, 6.2832); ctx.fillStyle = t.figRed; ctx.fill(); ctx.strokeStyle = t.figPaper; ctx.lineWidth = 2; ctx.stroke();
-        var right = X(tr.s) + 160 < x1, tx = right ? X(tr.s) + 12 : X(tr.s) - 12;
-        lab('전이 ' + tr.z.toFixed(1) + ' km, ' + Math.round(tr.T) + ' ℃', tx, Y(tr.z) + (right ? 0 : 20), t.figInk, right ? 'left' : 'right', true);
+        lab('전이 ' + tr.z.toFixed(1) + ' km, ' + Math.round(tr.T) + ' ℃', x1 - 8, Y(tr.z) + (Y(tr.z) + 40 > y1 ? -26 : 30), t.figInk, 'right', true);
       }
       /* 범례 — 오른쪽 아래(크리프 곡선이 왼쪽으로 빠지는 자리) */
       var L = [['포락선(작은 쪽)', t.figInk, 4, []], ['마찰 강도(' + SV[st.mode] + ')', t.figBlue, 2, [2, 4]], ['크리프 강도(' + ROCK[st.rock].n + ')', t.figRed, 2, [2, 4]], ['기준 포락선', t.figMuted, 1.5, [7, 5]]];

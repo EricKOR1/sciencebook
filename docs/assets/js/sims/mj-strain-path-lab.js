@@ -76,9 +76,12 @@ Sims.register('mj-strain-path-lab', {
       var gx = B.x + 44, gw = B.w - 64, gy = B.y + B.h - (nar ? 88 : 100), gh = gy - B.y - 40;
       function G(q, y) { return [gx + q * gw, gy - y / top * gh]; }
       for (var y = 0; y <= top + 1e-9; y += step) { ln([G(0, y), G(1, y)], T.figLine, 0.6); txt(step < 1 ? y.toFixed(1) : String(y), gx - 6, G(0, y)[1] + 4, T.figMuted, 'right', false, 11.5); }
-      [0, 50, 100].forEach(function (q) { txt(q + ' %', G(q / 100, 0)[0], gy + 16, T.figMuted, 'center', false, 11.5); });
+      [0, 50, 100].forEach(function (q) { txt(q + ' %', G(q / 100, 0)[0] + (q === 100 ? 10 : 0), gy + 16, T.figMuted, q === 100 ? 'right' : 'center', false, 11.5); });
       ln([G(0, top), G(0, 0), G(1, 0)], T.figInk, 1.3); ln([G(0, 1), G(1, 1)], T.figInk, 1.5, [6, 4]); 
-      txt('처음 길이', G(1, 1)[0], G(1, 1)[1] + (L[N] < 1 ? -6 : 15), T.figMuted, 'right', false, 11.5);
+      var best = null, bd = -1, lw = 56 / gw;   // 곡선에서 가장 먼 자리에 이름표를 놓는다
+      for (var a0 = 0; a0 <= 1 - lw; a0 += 0.05) [-1, 1].forEach(function (up) {
+        var c0 = G(0, 1)[1] + (up < 0 ? -10 : 11), dm = 1e9; for (var j = Math.floor(a0 * N); j <= Math.min(N, (a0 + lw) * N); j++) dm = Math.min(dm, Math.abs(G(0, L[j])[1] - c0)); if (dm > bd) { bd = dm; best = [a0, up]; } });
+      txt('처음 길이', G(best[0], 1)[0], G(0, 1)[1] + (best[1] < 0 ? -6 : 15), T.figMuted, 'left', false, 11.5);
       ln(L.map(function (q, i) { return G(i / N, q); }), T.figGreen, 2.6);
       if (mn > 0 && L[mn] < 0.999) { var m = G(mn / N, L[mn]); ctx.beginPath(); ctx.arc(m[0], m[1], 5, 0, 7); ctx.fillStyle = T.figPanel; ctx.fill(); ctx.strokeStyle = T.figGreen; ctx.lineWidth = 2; ctx.stroke(); txt('최소 ' + fm(L[mn], 3), Math.min(m[0], G(1, 0)[0] - 28), m[1] + 19, T.figInk, 'center', false, 12); }
       var pt = G(p, len(p)); ctx.beginPath(); ctx.arc(pt[0], pt[1], 5.5, 0, 7); ctx.fillStyle = T.figRed; ctx.fill();

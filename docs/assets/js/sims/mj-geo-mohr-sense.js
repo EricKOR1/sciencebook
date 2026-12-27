@@ -64,11 +64,11 @@ Sims.register('mj-geo-mohr-sense', {
         [1, -1].forEach(function (k) {
           var i = S([k * d[0] * (H + 5), k * d[1] * (H + 5)]), o = S([k * d[0] * (H + 5 + len), k * d[1] * (H + 5 + len)]);
           if (q[1] > 0) arrow(o[0], o[1], i[0], i[1], T.figInk, 3); else if (q[1] < 0) arrow(i[0], i[1], o[0], o[1], T.figInk, 3);
-          if (k > 0) { if (d[0]) txt(q[2], o[0] + 5, o[1] + 5, T.figInk, 'left', true, 14); else txt(q[2], o[0] + 9, o[1] + 10, T.figInk, 'left', true, 14); }
+          if (k * (d[0] + d[1]) > 0) { if (d[0]) txt(q[2], o[0] + 5, o[1] + 5, T.figInk, 'left', true, 14); else txt(q[2], o[0] + 9, o[1] + 10, T.figInk, 'left', true, 14); }
         });
       });
       var ax = S([Math.cos(p0 * Math.PI / 180) * H, Math.sin(p0 * Math.PI / 180) * H]); ln(cx, cy, ax[0], ax[1], T.figMuted, 1.3, [5, 4]);
-      var nt = S([n[0] * H * 0.86, n[1] * H * 0.86]); arrow(cx, cy, nt[0], nt[1], T.figAccent, 2.4); var nl = S([n[0] * H * 1.0 + s[0] * 9, n[1] * H * 1.0 + s[1] * 9]); txt('n', nl[0], nl[1] + 5, T.figAccent, 'center', true, 15);
+      var nt = S([n[0] * H * 0.86, n[1] * H * 0.86]); arrow(cx, cy, nt[0], nt[1], T.figAccent, 2.4); var ns = st.th < 0 ? -13 : 13, nl = S([n[0] * H * 0.78 + s[0] * ns, n[1] * H * 0.78 + s[1] * ns]); txt('n', nl[0], nl[1] + 5, T.figAccent, 'center', true, 15);
       if (Math.abs(st.th) > 2) { [H * 0.36, H * 0.36 + 3].forEach(function (r) { arc(cx, cy, r, p0, p0 + st.th, T.figGreen, 1.6); });
         if (Math.abs(st.th) > 14) { var m = (p0 + st.th / 2) * Math.PI / 180, q = S([Math.cos(m) * H * 0.52, Math.sin(m) * H * 0.52]); txt('θ', q[0], q[1] + 5, T.figGreen, 'center', true, 14); } }
       if (R.beta > 2 && R.beta < 88) {   // 면 자체와 σ₁ 의 각: 법선 반대쪽으로 잰다
@@ -76,9 +76,9 @@ Sims.register('mj-geo-mohr-sense', {
         if (R.beta > 14) { var mb = (p0 + e / 2) * Math.PI / 180, qb = S([Math.cos(mb) * H * 0.42, Math.sin(mb) * H * 0.42]); txt('β', qb[0], qb[1] + 5, T.figViolet, 'center', true, 14); }
       }
       // 엇갈림 반쪽 화살표: 법선 쪽 덩어리는 sign(τ)·s 로
-      var hl = Math.abs(R.tau) / 85 * H * 0.95, tsg = R.tau > 0 ? 1 : -1;
+      var hl = Math.abs(R.tau) / 85 * H * 0.6, tsg = R.tau > 0 ? 1 : -1, sh = (st.th > 0 ? 1 : -1) * H * 0.62;   // β 호의 반대쪽으로 비켜 그린다
       if (hl > 1.5) [1, -1].forEach(function (k) {
-        var o = [k * n[0] * 11, k * n[1] * 11], d = [k * tsg * s[0], k * tsg * s[1]], P = [o[0] - d[0] * hl, o[1] - d[1] * hl], Q = [o[0] + d[0] * hl, o[1] + d[1] * hl], hh = Math.min(13, hl * 0.9);
+        var o = [k * n[0] * 10 + s[0] * sh, k * n[1] * 10 + s[1] * sh], d = [k * tsg * s[0], k * tsg * s[1]], P = [o[0] - d[0] * hl, o[1] - d[1] * hl], Q = [o[0] + d[0] * hl, o[1] + d[1] * hl], hh = Math.min(13, hl * 0.9);
         var C = S([Q[0] - d[0] * hh + k * n[0] * hh * 0.55, Q[1] - d[1] * hh + k * n[1] * hh * 0.55]), p = S(P), q = S(Q);
         ctx.beginPath(); ctx.moveTo(p[0], p[1]); ctx.lineTo(q[0], q[1]); ctx.lineTo(C[0], C[1]); ctx.strokeStyle = T.figInk; ctx.lineWidth = 3; ctx.lineJoin = 'round'; ctx.stroke();
       });
