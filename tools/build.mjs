@@ -246,6 +246,9 @@ async function convert(md, ctx) {
   md = protectMath(md, math);
 
   const marked = new Marked({ gfm: true });
+  // 취소선(~글자~)을 끈다. 이 책은 취소선을 쓰지 않는데, 한 문단에 범위 물결표가 둘 있으면
+  // (「200~300 ℃에서 0.5~0.65 GPa」) 그 사이가 취소선으로 바뀌었다. undefined 를 돌려주면 토큰이 만들어지지 않는다.
+  marked.use({ tokenizer: { del() { return undefined; } } });
   marked.use({
     renderer: {
       heading(text, level) {
