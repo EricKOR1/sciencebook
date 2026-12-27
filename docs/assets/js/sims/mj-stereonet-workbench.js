@@ -45,7 +45,7 @@ Sims.register('mj-stereonet-workbench', {
       return o;
     }
     function add(p, a, b, sel) { data.push({ p: p, v: p ? nrm(a, b) : lin(a, b), sel: sel }); }
-    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.62 : 0.62; }, label: '평사 투영 망' }), ctx = cv.ctx, T, pts = [];
+    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.72 : 0.62; }, label: '평사 투영 망' }), ctx = cv.ctx, T, pts = [];
     var r1 = api.readout('고른 자료 '), r2 = api.readout('결과 '), r3 = api.readout('회전 ');
     function text(s, x, y, col, al, bold, size) { ctx.font = (bold ? '600 ' : '') + (size || 13) + 'px ' + T.fontBody; ctx.textAlign = al || 'left'; ctx.lineWidth = 4; ctx.lineJoin = 'round'; ctx.strokeStyle = T.figPaper; ctx.strokeText(s, x, y); ctx.fillStyle = col; ctx.fillText(s, x, y); }
     function star(x, y, r, col) { ctx.beginPath(); for (var i = 0; i < 10; i++) { var q = i % 2 ? r * 0.42 : r; ctx.lineTo(x + q * Math.sin(i * 36 * D), y - q * Math.cos(i * 36 * D)); } ctx.closePath(); ctx.fillStyle = col; ctx.fill(); ctx.strokeStyle = T.figPaper; ctx.lineWidth = 1.2; ctx.stroke(); }
