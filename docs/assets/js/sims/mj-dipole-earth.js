@@ -56,10 +56,10 @@ Sims.register('mj-dipole-earth', {
       ln(ox - nx * 46, oy - ny * 46, ox + nx * 46, oy + ny * 46, t.figInk, 1.4, [4, 3]);
       var k = Rr * 0.72 / 60000; arr(ox, oy, ox + (o.X * nx + o.Z * dx) * k, oy + (o.X * ny + o.Z * dy) * k, t.figRed, 3.6, 12);
       ctx.beginPath(); ctx.arc(ox, oy, 4.5, 0, 6.29); ctx.fillStyle = t.figInk; ctx.fill();
-      lab('관측점', Math.min(ox + 12 * Math.cos(p) + 6, P.x + P.w - 46), oy - 12 * Math.sin(p) + (Math.abs(st.phi) < 8 ? 16 : 0), 'left', t.figInk, true);
+      if (o.Z < -3000) lab('관측점', ox - 12, oy + (st.phi < 0 ? -9 : 9), 'right', t.figInk, true); else lab('관측점', Math.min(ox + 12 * Math.cos(p) + 6, P.x + P.w - 46), oy - 12 * Math.sin(p) + (Math.abs(st.phi) < 8 ? 16 : 0), 'left', t.figInk, true);
       lab(o.Z > 1 ? '장이 땅속으로 들어간다' : o.Z < -1 ? '장이 땅 위로 솟아 나온다' : '장이 수평이다', 6, 12, 'left', t.figRed, true, 13);
       lab(st.pol > 0 ? '정자극기: m 은 남쪽' : '역자극기: m 은 북쪽', 6, 30, 'left');
-      lab(st.on && st.tilt > 0 ? '실선 축: 쌍극자 축(이 면에 투영)' : '점선: 지표 수평면 · 자전축', 6, P.h - 8, 'left', t.figMuted);
+      lab(st.on && st.tilt > 0 ? '실선 축: 쌍극자 축(이 면에 투영)' : '점선: 지표 수평면 · 자전축', 6, 48, 'left', t.figMuted);
       /* 성분 막대 */
       var Q = sm ? { x: 10, y: P.h + 18, w: w - 20, h: h * 0.2 } : { x: P.w + 16, y: 14, w: w - P.w - 26, h: h * 0.56 };
       lab('세 성분 (nT)', Q.x, Q.y, 'left', t.figInk, true, 13);
@@ -81,7 +81,7 @@ Sims.register('mj-dipole-earth', {
       ctx.strokeStyle = t.figBlue; ctx.lineWidth = 2.6; ctx.beginPath(); for (var i = -90; i <= 90; i++) { var iv = Math.atan2(2 * Math.sin(i * R), Math.cos(i * R)) / R * st.pol; if (i > -90) ctx.lineTo(X(i), Y(iv)); else ctx.moveTo(X(i), Y(iv)); } ctx.stroke();
       ln(X(o.L), Y(0), X(o.L), Y(o.I), t.figRed, 1.4, [4, 3]); ctx.beginPath(); ctx.arc(X(o.L), Y(o.I), 6, 0, 6.29); ctx.fillStyle = t.figRed; ctx.fill(); ctx.strokeStyle = t.figPaper; ctx.lineWidth = 2; ctx.stroke();
       lab(sm ? '점선: I = λ 라면' : '점선: 복각이 위도와 같다면', st.pol > 0 ? G.x + G.w - 6 : G.x + 6, G.y + G.h - 10, st.pol > 0 ? 'right' : 'left', t.figMuted);
-      rI.set(sg(o.I, 1) + '°'); rD.set(o.D === null ? '정해지지 않음(수평 성분 0)' : sg(o.D, 1) + '°' + (Math.abs(o.D) < 0.05 ? '' : Math.abs(o.D) > 179.95 ? ' (남쪽)' : o.D > 0 ? ' (동쪽)' : ' (서쪽)')); rF.set(nt(o.F)); rH.set(nt(o.H)); rZ.set(nt(o.Z, true)); rL.set(sg(o.L, 1) + '°');
+      rI.set(sg(o.I, 1) + '°'); rD.set(o.D === null ? '정해지지 않음(수평 성분 0)' : (Math.abs(o.D) > 179.95 ? '180.0' : sg(o.D, 1)) + '°' + (Math.abs(o.D) < 0.05 ? '' : Math.abs(o.D) > 179.95 ? ' (남쪽)' : o.D > 0 ? ' (동쪽)' : ' (서쪽)')); rF.set(nt(o.F)); rH.set(nt(o.H)); rZ.set(nt(o.Z, true)); rL.set(sg(o.L, 1) + '°');
     }
     api.onResize(draw); api.onTheme(draw); setTilt(false);
   }

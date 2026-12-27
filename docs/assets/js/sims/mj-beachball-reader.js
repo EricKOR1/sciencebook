@@ -115,18 +115,24 @@ Sims.register('mj-beachball-reader', {
       parts.forEach(function (P) {
         var S = clip(box, P.n), m = [0, 0, 0], cnt = 0;
         S.forEach(function (F) { F.p.forEach(function (q) { m = add(m, q, 1); cnt++; }); }); m = m.map(function (z) { return z / cnt; });
+        var best = -1;
         S.forEach(function (F) {
           var o = [0, 0, 0], q = F.p; q.forEach(function (z) { o = add(o, z, 1 / q.length); });
           var e = add(q[1], q[0], -1), g = add(q[2], q[1], -1), nn = [e[1] * g[2] - e[2] * g[1], e[2] * g[0] - e[0] * g[2], e[0] * g[1] - e[1] * g[0]];
           if (F.cap) nn = neg(P.n); else if (dot(nn, add(o, m, -1)) < 0) nn = neg(nn);
           if (dot(nn, to) <= 1e-9) return;
+          if (!F.cap) {   // 화살표와 이름은 윗면에, 윗면이 좁거나 없으면 보이는 가장 넓은 면에 붙인다
+            var ar = 0, f0 = X(q[0]); q.forEach(function (z, i) { var s = X(z), u = X(q[(i + 1) % q.length]); ar += (s[0] - f0[0]) * (u[1] - f0[1]) - (u[0] - f0[0]) * (s[1] - f0[1]); });
+            ar = Math.abs(ar) / 2 / sc / sc; if (q.every(function (z) { return z[2] < -h + 1e-6; }) && ar > 0.35) ar += 10;
+            if (ar > best) { best = ar; P.m = add(o, v.d, P.k); }
+          }
           ctx.beginPath(); q.forEach(function (z, i) { var s = X(add(z, v.d, P.k)); if (i) ctx.lineTo(s[0], s[1]); else ctx.moveTo(s[0], s[1]); }); ctx.closePath();
           ctx.fillStyle = F.cap ? T.figSoftAmber : P.f; ctx.fill(); ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.3; ctx.lineJoin = 'round'; ctx.stroke();
         });
-        P.m = add(m, v.d, P.k);
+        if (best < 0) P.m = add(m, v.d, P.k);
       });
-      parts.forEach(function (P) { var s = P.k > 0 ? 1 : -1; arrow(X(add(P.m, v.d, -0.3 * s)), X(add(P.m, v.d, 0.38 * s)), T.figRed, 3); });
-      parts.forEach(function (P) { var q = X(P.m); text(P.name, q[0] + 13, q[1] + (Math.abs(dot(v.d, up)) > 0.35 ? 4 : 22), { b: true, a: 'left', halo: T.figPaper }); });
+      parts.forEach(function (P) { var s = P.k > 0 ? 1 : -1; arrow(X(add(P.m, v.d, -0.3 * s)), X(add(P.m, v.d, 0.34 * s)), T.figRed, 3); });
+      parts.forEach(function (P) { var q = X(P.m); text(P.name, q[0] + (Math.abs(dot(v.d, up)) > 0.35 ? 13 : 0), q[1] + (Math.abs(dot(v.d, up)) > 0.35 ? 4 : 20), { b: true, a: Math.abs(dot(v.d, up)) > 0.35 ? 'left' : 'center', halo: T.figPaper }); });
       if (Math.hypot(dot(v.d, rt), dot(v.d, up)) < 0.3) text('움직임이 눈 쪽이나 그 반대쪽 — 보는 쪽을 돌려 보자', cx + 16, cy + sc * 1.62, { z: 12, c: T.figRed });
       var o = [cx - sc * 1.3, cy + sc * 1.42]; [[[1, 0, 0], '북'], [[0, 1, 0], '동']].forEach(function (k) { var e = [o[0] + 30 * dot(k[0], rt), o[1] - 30 * dot(k[0], up)]; arrow(o, e, T.figMuted, 1.8); text(k[1], o[0] + 42 * dot(k[0], rt), o[1] - 42 * dot(k[0], up) + 4, { c: T.figMuted, z: 12 }); });
     }

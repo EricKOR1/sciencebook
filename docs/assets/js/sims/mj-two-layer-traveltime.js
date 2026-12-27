@@ -8,7 +8,7 @@
     var d = (right ? -delta : delta) * RAD, m = { V1: V1, V2: V2, h: h, d: d };
     m.xEnd = d < -1e-9 ? h / Math.sin(-d) : Infinity;                 // 경계가 지표에 닿는 거리
     m.T0 = 2 * h / V1;
-    m.direct = function (x) { return x / V1; };
+    m.direct = function (x) { return x <= m.xEnd ? x / V1 : NaN; };
     m.reflect = function (x) { return x <= m.xEnd ? Math.sqrt(x * x + 4 * h * h + 4 * h * x * Math.sin(d)) / V1 : NaN; };
     m.head = V2 > V1;
     if (m.head) {
@@ -17,7 +17,8 @@
       m.slope = Math.sin(m.ic + d) / V1;
       m.Vapp = V1 / Math.sin(m.ic + d);
       m.xcr = Math.cos(m.ic + d) > 1e-9 ? 2 * h * Math.sin(m.ic) / Math.cos(m.ic + d) : Infinity;
-      m.xc = m.xcr <= m.xEnd ? 2 * h * Math.cos(m.ic) / (1 - Math.sin(m.ic + d)) : Infinity;
+      m.seen = isFinite(m.xcr) && m.xcr <= m.xEnd;                           // 선두파가 지표에 닿는가
+      m.xc = m.seen ? 2 * h * Math.cos(m.ic) / (1 - Math.sin(m.ic + d)) : Infinity;
     }
     m.headT = function (x) { return m.head && x >= m.xcr - 1e-9 && x <= m.xEnd ? x * m.slope + m.Ti : NaN; };
     m.first = function (x) { var a = m.direct(x), b = m.headT(x); return b < a ? { t: b, k: '선두파' } : { t: a, k: '직접파' }; };
@@ -59,13 +60,14 @@
       function side(r) { st.right = r; bL.setAttribute('aria-pressed', r ? 'false' : 'true'); bR.setAttribute('aria-pressed', r ? 'true' : 'false'); draw(); }
 
       function inLine(v) { return isFinite(v) && v <= Math.min(LINE, M.xEnd); }
-      function far(v) { return !isFinite(v) || v > M.xEnd ? '없음(경계가 먼저 지표에 닿음)' : v.toFixed(0) + ' km' + (v > LINE ? ' (측선 밖)' : ''); }
+      function far(v) { return !isFinite(v) || v > M.xEnd ? '없음' : v.toFixed(0) + ' km' + (v > LINE ? ' (측선 밖)' : ''); }
       function readouts() {
         if (M.head) {
           rIc.set((M.ic / RAD).toFixed(1) + '°'); rCr.set(far(M.xcr)); rXc.set(far(M.xc)); rTi.set(M.Ti.toFixed(2) + ' s');
-          rVa.set(M.Vapp > 0 && isFinite(M.Vapp) && M.Vapp < 1000 ? M.Vapp.toFixed(2) + ' km/s' : '매우 큼');
+          rVa.set(M.seen ? M.Vapp.toFixed(2) + ' km/s' : '선두파가 지표에 닿지 않음');
         } else { rIc.set('없음 (V₂ ≤ V₁)'); rCr.set('–'); rXc.set('–'); rTi.set('–'); rVa.set('선두파 없음'); }
         var r = M.reflect(st.x), hd = M.headT(st.x), f = M.first(st.x);
+        if (st.x > M.xEnd) { rAt.set('위층이 없는 구간이라 셈하지 않음'); rF.set('–'); return; }
         rAt.set('직접파 ' + M.direct(st.x).toFixed(2) + ' s, 반사파 ' + (isNaN(r) ? '없음' : r.toFixed(2) + ' s') + ', 선두파 ' + (isNaN(hd) ? '없음' : hd.toFixed(2) + ' s'));
         rF.set(st.x === 0 ? '진원의 자리' : f.k + ' ' + f.t.toFixed(2) + ' s');
       }
@@ -75,7 +77,7 @@
         ctx.clearRect(0, 0, w, h); ctx.lineJoin = 'round';
         var L = 44, R = w - 14, sc = (R - L) / LINE, secH = Math.min(108 * sc, h * 0.4), top = 14, secTop = h - secH - 24, bot = secTop - 62;
         var pos = function (x) { return L + (st.right ? LINE - x : x) * sc; };
-        var tm = 0, k; for (k = 0; k <= 60; k++) { var xx = LINE * k / 60; tm = Math.max(tm, M.direct(xx), M.reflect(xx) || 0); }
+        var tm = 0, k; for (k = 0; k <= 60; k++) { var xx = LINE * k / 60; tm = Math.max(tm, M.direct(xx) || 0, M.reflect(xx) || 0); }
         var step = tm > 120 ? 30 : tm > 70 ? 20 : 10, tMax = Math.ceil(tm / step) * step;
         var ty = function (t) { return bot - t / tMax * (bot - top); };
         ctx.fillStyle = T.figPanel; ctx.fillRect(L, top, R - L, bot - top);
@@ -97,7 +99,7 @@
           if (inLine(M.xc)) mark(M.xc, M.direct(M.xc), '교차', 1);
         }
         // 관측점
-        var px = pos(st.x); ctx.strokeStyle = T.figInk; ctx.lineWidth = 1; ctx.setLineDash([3, 3]); seg(px, top, px, secTop); ctx.setLineDash([]);
+        var px = pos(st.x); ctx.strokeStyle = T.figInk; ctx.lineWidth = 1; ctx.setLineDash([3, 3]); seg(px, top, px, bot); seg(px, bot + 34, px, secTop); ctx.setLineDash([]);
         [[M.direct(st.x), T.figRed], [M.reflect(st.x), T.figViolet], [M.headT(st.x), T.figBlue]].forEach(function (a) { if (!isNaN(a[0])) dot(px, ty(a[0]), a[1]); });
         // 범례
         var lx = st.right ? R - (small ? 138 : 176) : L + 8, ly = top + 15;
@@ -117,7 +119,7 @@
         if (st.x > 0) {
           if (st.x <= M.xEnd) curve(M.reflPath(st.x).map(P), T.figViolet, 2, [9, 4, 2, 4]);
           if (!isNaN(M.headT(st.x))) curve(M.headPath(st.x).map(P), T.figBlue, 2.6);
-          curve([[pos(0), secTop - 3], [px, secTop - 3]], T.figRed, 2.2);
+          if (st.x <= M.xEnd) curve([[pos(0), secTop - 3], [px, secTop - 3]], T.figRed, 2.2);
         }
         ctx.restore();
         ctx.strokeStyle = T.figInk; ctx.lineWidth = 2; seg(L, secTop, R, secTop);

@@ -33,7 +33,7 @@
     var v0 = m[0][1], mx = v0, br = [v0], k;
     for (k = 0; k < m.length; k++) {
       if (m[k][1] > mx) mx = m[k][1];
-      if (k + 1 < m.length && m[k][1] >= mx && m[k + 1][1] < m[k][1]) br.push(mx);
+      if (k + 1 < m.length && m[k][1] >= mx && m[k + 1][1] <= m[k][1]) br.push(mx);         // 고른 층의 꼭대기에서도 닿는 거리가 끊긴다
     }
     if (mx <= v0) return { none: true, gaps: [] };
     br.push(mx);
@@ -49,7 +49,7 @@
       if (hi >= lo) iv.push([lo, hi]);
     }
     iv.sort(function (p, q) { return p[0] - q[0]; });
-    var gaps = [], end = 0;
+    var gaps = [], end = m[1][1] === v0 && iv.length ? iv[0][0] : 0;     // 맨 위가 고른 층이면 가까운 곳에는 지표를 따라온 파가 있다
     iv.forEach(function (q) { if (q[0] > end + 2) gaps.push([end, q[0]]); end = Math.max(end, q[1]); });
     return { gaps: gaps, xmax: end };
   }
@@ -57,7 +57,7 @@
 
   Sims.register('mj-snell-ray-tracing', {
     title: '스넬 파선 추적 — 속도 구조가 주시 곡선에 남기는 자국',
-    caption: '왼쪽 속도–깊이 곡선의 마디 다섯을 끌어 옮기거나(위아래로도 움직인다) 아래 조절 막대로 속도를 바꾸면, sin i = pV 로 파선을 다시 추적해 지표에 닿는 거리와 시간을 점으로 찍는다. 구조 단추를 차례로 눌러 한 줄로 이어진 점, 가운데가 빈 점, 겹친 점을 견주어 본다. 속도는 깊이로만 변하고 지표는 평평하다고 보았으며, 깊이 100 km 아래로 내려간 파선은 쫓지 않는다. 저속도층의 값은 활동 B 의 모형과 일부러 다르게 두었다.',
+    caption: '왼쪽 속도–깊이 곡선의 마디 다섯을 끌어 옮기거나(위아래로도 움직인다) 아래 조절 막대로 속도를 바꾸면, sin i = pV 로 파선을 다시 추적해 지표에 닿는 거리와 시간을 점으로 찍는다. 구조 단추를 차례로 눌러 한 줄로 이어진 점, 가운데가 빈 점, 겹친 점을 견주어 본다. 속도는 깊이로만 변하고 지표는 평평하다고 보았으며, 깊이 100 km 아래로 내려간 파선은 쫓지 않는다. 속도가 계단으로 뛰는 곳에서는 전반사된 파선만 그린다. 저속도층의 값은 활동 B 의 모형과 일부러 다르게 두었다.',
     init: function (api) {
       var st = { key: 'even', n: null, g: 0, sel: 1, a0: 32, a1: 86, hi: 45 }, m, sh, VMIN = 3, VMAX = 10, XM = 360, TM = 60, geo = {}, sync = false;
       var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.75 : 0.66; }, label: '속도와 깊이의 곡선, 파선 다발, 주시 곡선' }), ctx = cv.ctx;
@@ -112,7 +112,7 @@
         ctx.textAlign = 'center'; for (var v = 3; v <= 10; v++) { seg(geo.vx(v), A.y, geo.vx(v), A.y + A.h); ctx.fillText(String(v), geo.vx(v), A.y - 5); }
         for (var x = 0; x <= XM; x += small ? 100 : 50) { seg(bxx(x), C.y, bxx(x), C.y + C.h); ctx.fillText(String(x), bxx(x), C.y + C.h + 14); }
         ctx.textAlign = 'right'; for (var z = 0; z <= 100; z += (small ? 50 : 20)) { seg(A.x, geo.vz(z), A.x + A.w, geo.vz(z)); ctx.fillText(String(z), A.x - 5, geo.vz(z) + 4); }
-        for (z = 0; z <= 100; z += 50) { ctx.fillText(String(z), B.x - 5, bz(z) + 4); }
+        for (z = 0; z <= 100; z += 50) { ctx.fillText(String(z), B.x - 8, bz(z) + 4); }
         for (var t = 0; t <= TM; t += 20) { seg(C.x, ct(t), C.x + C.w, ct(t)); ctx.fillText(String(t), C.x - 5, ct(t) + 4); }
         ctx.fillStyle = T.figInk; ctx.font = '12px ' + T.fontBody; ctx.textAlign = 'left';
         ctx.fillText('속도 (km/s)', A.x, A.y - 18); ctx.fillText('파선 다발 (30개)', B.x, B.y - 8);
