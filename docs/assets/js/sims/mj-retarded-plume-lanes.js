@@ -41,7 +41,7 @@ Sims.register('mj-retarded-plume-lanes', {
       for (k = 0; k < 3; k++) {
         var y = T + k * (lh + gap); ctx.fillStyle = t.figPanel; ctx.fillRect(L, y, W, lh);
         var n = Math.round(W / 2); ctx.fillStyle = col[k];
-        for (i = 0; i < n; i++) { var c = conc(q[k], 200 * (i + 0.5) / n, st.t); if (c > 0.004) { ctx.globalAlpha = 0.85 * Math.min(1, c); ctx.fillRect(L + W * i / n, y, W / n + 0.6, lh); } }
+        for (i = 0; i < n; i++) { var c = conc(q[k], 200 * (i + 0.5) / n, st.t); if (c > 0.004) { ctx.globalAlpha = 0.85 * Math.min(1, c); var xa = Math.round(L + W * i / n), xb = Math.round(L + W * (i + 1) / n); ctx.fillRect(xa, y, xb - xa, lh); } }
         ctx.globalAlpha = 1; ctx.fillStyle = t.figMuted; ctx.globalAlpha = 0.6;
         for (i = 0; i < W * lh / 260; i++) { ctx.beginPath(); ctx.arc(L + 3 + (i * 61.803) % (W - 6), y + 4 + (i * 17.33) % (lh - 8), 1.5, 0, 7); ctx.fill(); }
         ctx.globalAlpha = 1; ctx.strokeStyle = t.figInk; ctx.lineWidth = 1.2; ctx.strokeRect(L, y, W, lh);
