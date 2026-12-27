@@ -154,6 +154,8 @@
         if (S.mix) L.push(['A', o.ends[0]], ['B', o.ends[1]]); o.p.forEach(function (q, i) { L.push([i + 1, q]); });
         L.forEach(function (u) { var c = G.P(u[1][0], u[1][1]), d = Math.hypot(c[0] - p[0], c[1] - p[1]); if (d < bd - 0.01) { bd = d; best = u[0]; } }); return best;
       }
+      // 점 위에서 시작한 손가락 끌기는 화면 넘기기로 넘기지 않는다(빈 곳에서는 그대로 넘긴다)
+      c0.addEventListener('touchstart', function (e) { if (e.touches.length === 1 && hit(at(e.touches[0])) != null) e.preventDefault(); }, { passive: false });
       c0.addEventListener('pointerdown', function (e) { var k = hit(at(e)); if (k == null) return; drag = k; S.sel = k; try { c0.setPointerCapture(e.pointerId); } catch (err) { /* 무시 */ } ui(); draw(); });
       c0.addEventListener('pointermove', function (e) {
         var p = at(e); if (drag == null) { c0.style.cursor = hit(p) != null ? 'grab' : ''; return; }
