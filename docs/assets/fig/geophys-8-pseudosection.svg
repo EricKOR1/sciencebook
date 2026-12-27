@@ -82,13 +82,14 @@
 <line x1="256.00" y1="62.00" x2="376.00" y2="182.00" style="fill:none;stroke:var(--fig-ink);stroke-width:1.8;stroke-dasharray:6 4"/>
 <line x1="496.00" y1="62.00" x2="376.00" y2="182.00" style="fill:none;stroke:var(--fig-ink);stroke-width:1.8;stroke-dasharray:6 4"/>
 <path d="M376.00,174.00 L384.00,182.00 L376.00,190.00 L368.00,182.00 Z" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1.6;stroke-linejoin:round"/>
-<text x="256.0" y="84.0" text-anchor="middle" class="geophys-8-pseudosection-t geophys-8-pseudosection-h">전류 쌍</text>
-<text x="496.0" y="84.0" text-anchor="middle" class="geophys-8-pseudosection-t geophys-8-pseudosection-h">전위 쌍</text>
+<text x="248.0" y="85.0" text-anchor="end" class="geophys-8-pseudosection-t">전류 쌍</text>
+<text x="504.0" y="85.0" text-anchor="start" class="geophys-8-pseudosection-t">전위 쌍</text>
 <path d="M290.00,62.00 L289.98,63.11 L289.93,64.22 L289.84,65.33 L289.71,66.44 L289.55,67.54 L289.35,68.63 L289.11,69.72 L288.84,70.80 L288.54,71.87 L288.20,72.93 L287.82,73.98 L287.41,75.01 L286.97,76.03 L286.49,77.04 L285.99,78.03 L285.44,79.00 L284.87,79.95 L284.27,80.89 L283.64,81.80 L282.97,82.70 L282.28,83.57 L281.56,84.42 L280.82,85.24 L280.04,86.04" style="fill:none;stroke:var(--fig-ink);stroke-width:1.3;stroke-linejoin:round"/>
 <text x="296.0" y="81.0" text-anchor="start" class="geophys-8-pseudosection-s geophys-8-pseudosection-h">45°</text>
 <path d="M462.00,62.00 L462.02,63.11 L462.07,64.22 L462.16,65.33 L462.29,66.44 L462.45,67.54 L462.65,68.63 L462.89,69.72 L463.16,70.80 L463.46,71.87 L463.80,72.93 L464.18,73.98 L464.59,75.01 L465.03,76.03 L465.51,77.04 L466.01,78.03 L466.56,79.00 L467.13,79.95 L467.73,80.89 L468.36,81.80 L469.03,82.70 L469.72,83.57 L470.44,84.42 L471.18,85.24 L471.96,86.04" style="fill:none;stroke:var(--fig-ink);stroke-width:1.3;stroke-linejoin:round"/>
 <text x="456.0" y="81.0" text-anchor="end" class="geophys-8-pseudosection-s geophys-8-pseudosection-h">45°</text>
-<text x="390.0" y="187.0" text-anchor="start" class="geophys-8-pseudosection-t geophys-8-pseudosection-h">전극 3–4 와 8–9: <tspan class="geophys-8-pseudosection-i">n</tspan> = 4 인 자료</text>
+<path d="M100.00,224.00 L107.00,231.00 L100.00,238.00 L93.00,231.00 Z" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1.6;stroke-linejoin:round"/>
+<text x="114.0" y="236.0" text-anchor="start" class="geophys-8-pseudosection-t">전극 쌍 3–4 와 8–9 로 얻은 자료(<tspan class="geophys-8-pseudosection-i">n</tspan> = 4)</text>
 <text x="16.0" y="276.0" text-anchor="start" class="geophys-8-pseudosection-b">얕은 전도체 하나가 만드는 무늬</text>
 <line x1="60.00" y1="326.00" x2="692.00" y2="326.00" style="fill:none;stroke:var(--fig-ink);stroke-width:2.2"/>
 <line x1="88.00" y1="320.00" x2="88.00" y2="332.00" style="fill:none;stroke:var(--fig-ink);stroke-width:1.8"/>
@@ -164,7 +165,7 @@
 <circle cx="496.00" cy="470.00" r="3.4" style="fill:var(--fig-paper);stroke:var(--fig-muted);stroke-width:1.3"/>
 <text x="26.0" y="422.0" text-anchor="middle" class="geophys-8-pseudosection-t" transform="rotate(-90 26.0 422.0)"><tspan class="geophys-8-pseudosection-i">n</tspan> (참 깊이가 아님)</text>
 <ellipse cx="400.0" cy="342" rx="17" ry="9" style="fill:var(--fig-amber);stroke:var(--fig-ink);stroke-width:1.5"/>
-<text x="400.0" y="370.0" text-anchor="middle" class="geophys-8-pseudosection-t geophys-8-pseudosection-h">작은 전도체</text>
+<text x="424.0" y="348.0" text-anchor="start" class="geophys-8-pseudosection-t">작은 전도체</text>
 <rect x="94.00" y="496.00" width="12.00" height="12.00" rx="0" style="fill:var(--fig-red);stroke:var(--fig-ink);stroke-width:1.6"/>
 <text x="114.0" y="507.0" text-anchor="start" class="geophys-8-pseudosection-t">쌍 6–7 을 전류 쌍이나 전위 쌍으로 쓴 자료</text>
 <circle cx="440.00" cy="502.00" r="3.4" style="fill:var(--fig-paper);stroke:var(--fig-muted);stroke-width:1.3"/>

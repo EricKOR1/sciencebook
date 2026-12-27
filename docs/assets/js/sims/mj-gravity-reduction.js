@@ -2,31 +2,28 @@
 Sims.register('mj-gravity-reduction', {
   title: '중력 보정 계산대 — 어느 것을 더하고 어느 것을 빼나',
   caption: '관측 중력에서 정규 중력을 뺀 값에서 출발해 보정을 하나씩 쌓는다. 표고를 올리면 자유 공기 보정(위로)과 부게 보정(아래로)이 함께 커지는데, 둘의 비는 부게 밀도가 정한다. 「부호를 뒤집어 보기」를 누르면 자유 공기 보정을 더하지 않고 빼 버렸을 때의 두 이상이 빈 막대로 나란히 선다. 표고가 클수록 터무니없이 벌어진다. ' +
-    '정규 중력은 γ = 9.780327(1 + 0.0053024 sin²φ − 0.0000058 sin²2φ), 이 식이 위도 37.00°에서 주는 값(9.79906)은 예제 7 이 준 값(9.79907)보다 약 1 mGal 작다. 처음 화면은 예제 7 의 값을 그대로 쓰고, 위도를 움직이거나 단추를 누르면 식으로 셈한다. 중간값을 반올림하지 않으므로 예제의 손셈과 0.1 mGal 쯤 다를 수 있다. 부게 판은 끝없이 넓은 판(2πGρH)으로 보았다. 자유 공기 보정은 일차 항 0.3086H 만 썼으므로 표고 3 km 에서 약 0.7 mGal 의 이차 항이 빠져 있다. 옆 지형의 모양은 모식도이고, 지형 보정은 값을 직접 넣는다.',
+    '정규 중력은 이 단원의 간단한 식 γ = 9.7803(1 + 0.0053 sin²φ)으로 셈해 관측 중력과 같은 자리(소수 다섯째 자리, 1 mGal)까지 반올림해 쓴다. 그 뒤의 보정은 반올림하지 않고 더하므로, 단계마다 반올림한 손셈과 0.1 mGal 쯤 다를 수 있다. 부게 판은 끝없이 넓은 판(2πGρH)으로 보았다. 자유 공기 보정은 일차 항 0.3086H 만 썼으므로 표고 3 km 에서 약 0.7 mGal 의 이차 항이 빠져 있다. 옆 지형의 모양은 모식도이고, 지형 보정은 값을 직접 넣는다.',
   init: function (api) {
     var ID = 'mj-gravity-reduction', G = 6.674e-11, M = '−';
     function base() { return { g: 9.79658, p: 37, H: 820, r: 2670, tc: 2.3 }; }
-    var GEX = 9.79907;   // 예제 7 이 준 정규 중력
-    var st = base(), ex = true, flip = false, lock = false;
-    function gam(p) { var a = p * Math.PI / 180, s = Math.sin(a), d = Math.sin(2 * a); return 9.780327 * (1 + 0.0053024 * s * s - 0.0000058 * d * d); }
+    var st = base(), flip = false, lock = false;
+    function gam(p) { var q = Math.sin(p * Math.PI / 180); return Math.round(9.7803 * (1 + 0.0053 * q * q) * 1e5) / 1e5; }   // 본문 ③의 간단한 식, 소수 다섯째 자리까지
     function calc(s, neg) {
-      var o = { gam: ex ? GEX : gam(s.p) }; o.d = (s.g - o.gam) * 1e5; o.fa = 0.3086 * s.H; o.b = 2 * Math.PI * G * s.r * s.H * 1e5;
+      var o = { gam: gam(s.p) }; o.d = (s.g - o.gam) * 1e5; o.fa = 0.3086 * s.H; o.b = 2 * Math.PI * G * s.r * s.H * 1e5;
       o.FA = o.d + (neg ? -o.fa : o.fa); o.B = o.FA - o.b + s.tc; return o;
     }
     function num(v, plus) { var a = Math.abs(v).toFixed(1); return (a === '0.0' ? '' : v < 0 ? M : plus ? '+' : '') + a; }
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.75 : 0.56; }, label: '왼쪽은 해수면과 관측점, 발밑의 판을 그린 단면, 오른쪽은 보정을 차례로 쌓은 막대 사다리이다. 위쪽이 양이다.' });
     var ctx = cv.ctx;
     var rG = api.readout('정규 중력 γ '), rD = api.readout('g − γ '), rF = api.readout('자유 공기 이상 '), rB = api.readout('부게 이상 '), rN = api.readout('부호를 뒤집으면 ');
-    function sl(k, id, label, a, b, step, f) { return api.slider({ id: ID + '-' + id, label: label, min: a, max: b, step: step, value: st[k], format: f, onInput: function (v) { if (lock) return; st[k] = v; if (k === 'p') setEx(false); draw(); } }); }
-    function setEx(v) { ex = v; if (eb) eb.setAttribute('aria-pressed', v ? 'true' : 'false'); }
+    function sl(k, id, label, a, b, step, f) { return api.slider({ id: ID + '-' + id, label: label, min: a, max: b, step: step, value: st[k], format: f, onInput: function (v) { if (lock) return; st[k] = v; draw(); } }); }
     var S = {
       g: sl('g', 'g', '관측 중력 g', 9.76, 9.84, 0.00001, function (v) { return v.toFixed(5) + ' m/s²'; }), p: sl('p', 'lat', '위도 φ', 0, 90, 0.5, function (v) { return v.toFixed(1) + '°'; }),
       H: sl('H', 'height', '표고 H', 0, 4000, 10, function (v) { return v + ' m'; }), r: sl('r', 'rho', '부게 밀도 ρ', 1800, 3000, 10, function (v) { return v + ' kg/m³'; }),
       tc: sl('tc', 'tc', '지형 보정 TC', 0, 30, 0.1, function (v) { return v.toFixed(1) + ' mGal'; })
     };
-    var eb = api.button('γ 를 예제 7 의 값으로', function () { if (ex) setEx(false); else { lock = true; st.p = 37; S.p.set(37); lock = false; setEx(true); } draw(); }, { toggle: true, pressed: true });
     var fb = api.button('부호를 뒤집어 보기', function () { flip = !flip; fb.setAttribute('aria-pressed', flip ? 'true' : 'false'); draw(); }, { toggle: true });
-    api.button('처음 값으로', function () { st = base(); flip = false; setEx(true); fb.setAttribute('aria-pressed', 'false'); lock = true; Object.keys(S).forEach(function (k) { S[k].set(st[k]); }); lock = false; draw(); }, { primary: true });
+    api.button('처음 값으로', function () { st = base(); flip = false; fb.setAttribute('aria-pressed', 'false'); lock = true; Object.keys(S).forEach(function (k) { S[k].set(st[k]); }); lock = false; draw(); }, { primary: true });
     function draw() {
       var t = api.tokens(), w = cv.w, h = cv.h, small = w < 560, o = calc(st, false), n = calc(st, true), i;
       ctx.clearRect(0, 0, w, h); ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
@@ -77,7 +74,7 @@ Sims.register('mj-gravity-reduction', {
         else { lab(c[0], cx, yb, 'center', null, c[3] === 2, small ? 11 : 12); lab(w2, cx, yb + 15, 'center', null, c[3] === 2, small ? 11 : 12); lab(small && k === 3 ? M + '판' : sub[k], cx, yb + 31, 'center', t.figMuted, false, 11); }
       });
       lab(flip ? '점선의 빈 막대: 자유 공기 보정을 빼 버린 잘못된 셈' : '화살표: 위쪽은 더함, 아래쪽은 뺌', small ? 8 : B.x, h - 10, 'left', t.figMuted);
-      rG.set(o.gam.toFixed(5) + ' m/s²' + (ex ? ' (예제 7 의 값)' : ' (식)')); rD.set(num(o.d, true) + ' mGal'); rF.set(num(o.FA, true) + ' mGal'); rB.set(num(o.B, true) + ' mGal');
+      rG.set(o.gam.toFixed(5) + ' m/s²' + ' (이 단원의 간단한 식)'); rD.set(num(o.d, true) + ' mGal'); rF.set(num(o.FA, true) + ' mGal'); rB.set(num(o.B, true) + ' mGal');
       rN.set(flip ? '자유 공기 ' + num(n.FA, true) + ', 부게 ' + num(n.B, true) + ' mGal' : '단추를 누르면 보인다');
     }
     api.onResize(draw); draw();

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" role="img" aria-labelledby="t-geophys-7-q-three-station-strain d-geophys-7-q-three-station-strain">
+  <title id="t-geophys-7-q-three-station-strain">그림 지구물리학 7-5 예제 7의 속도, 상대 속도, 변형률 속도의 주축</title>
+  <desc id="d-geophys-7-q-three-station-strain">세 칸 모두 북이 위, 동이 오른쪽이다. 왼쪽은 잰 속도, 가운데는 관측소 A의 속도를 뺀 것, 오른쪽은 풀이에서 얻은 주축과 회전이다. 칸마다 화살표의 축척이 다르고, 관측소는 가상이다.</desc>
+  <defs><marker id="geophys-7-q-three-station-strain-ah-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.8 L10 5 L0 9.2 Z" style="fill:var(--fig-blue);stroke:none"/></marker><marker id="geophys-7-q-three-station-strain-ah-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.8 L10 5 L0 9.2 Z" style="fill:var(--fig-ink);stroke:none"/></marker><marker id="geophys-7-q-three-station-strain-ah-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.8 L10 5 L0 9.2 Z" style="fill:var(--fig-red);stroke:none"/></marker><marker id="geophys-7-q-three-station-strain-ah-violet" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.8 L10 5 L0 9.2 Z" style="fill:var(--fig-violet);stroke:none"/></marker></defs>
+  <text x="116.0" y="26.0" text-anchor="middle" style="fill:var(--fig-ink);font-size:15px;font-weight:600">속도</text>
+  <path d="M38.00 234.00 L163.00 234.00 L100.50 109.00 Z" style="fill:var(--fig-soft-green);stroke:var(--fig-muted);stroke-width:1.3;stroke-linejoin:round;fill-opacity:0.6"/>
+  <path d="M38.00 234.00 L90.00 208.00" style="fill:none;stroke:var(--fig-blue);stroke-width:2.6;stroke-linejoin:round" marker-end="url(#geophys-7-q-three-station-strain-ah-blue)"/>
+  <path d="M163.00 234.00 L199.40 213.20" style="fill:none;stroke:var(--fig-blue);stroke-width:2.6;stroke-linejoin:round" marker-end="url(#geophys-7-q-three-station-strain-ah-blue)"/>
+  <path d="M100.50 109.00 L170.70 85.60" style="fill:none;stroke:var(--fig-blue);stroke-width:2.6;stroke-linejoin:round" marker-end="url(#geophys-7-q-three-station-strain-ah-blue)"/>
+  <circle cx="38.00" cy="234.00" r="4.50" style="fill:var(--fig-ink);stroke:none;stroke-width:1.4"/>
+  <text x="29.0" y="252.0" text-anchor="end" style="fill:var(--fig-ink);font-size:15px;font-weight:600">A</text>
+  <circle cx="163.00" cy="234.00" r="4.50" style="fill:var(--fig-ink);stroke:none;stroke-width:1.4"/>
+  <text x="154.0" y="252.0" text-anchor="end" style="fill:var(--fig-ink);font-size:15px;font-weight:600">B</text>
+  <circle cx="100.50" cy="109.00" r="4.50" style="fill:var(--fig-ink);stroke:none;stroke-width:1.4"/>
+  <text x="91.5" y="105.0" text-anchor="end" style="fill:var(--fig-ink);font-size:15px;font-weight:600">C</text>
+  <path d="M78.00 290.00 L130.00 290.00" style="fill:none;stroke:var(--fig-ink);stroke-width:2.4;stroke-linejoin:round" marker-end="url(#geophys-7-q-three-station-strain-ah-ink)"/>
+  <text x="104.0" y="312.0" text-anchor="middle" style="fill:var(--fig-ink);font-size:13px">20 mm/년</text>
+  <text x="356.0" y="26.0" text-anchor="middle" style="fill:var(--fig-ink);font-size:15px;font-weight:600">A에 대한 상대 속도</text>
+  <path d="M278.00 234.00 L403.00 234.00 L340.50 109.00 Z" style="fill:var(--fig-soft-green);stroke:var(--fig-muted);stroke-width:1.3;stroke-linejoin:round;fill-opacity:0.6"/>
+  <path d="M403.00 234.00 L361.00 248.00" style="fill:none;stroke:var(--fig-blue);stroke-width:2.6;stroke-linejoin:round" marker-end="url(#geophys-7-q-three-station-strain-ah-blue)"/>
+  <path d="M340.50 109.00 L389.50 116.00" style="fill:none;stroke:var(--fig-blue);stroke-width:2.6;stroke-linejoin:round" marker-end="url(#geophys-7-q-three-station-strain-ah-blue)"/>
+  <circle cx="278.00" cy="234.00" r="4.50" style="fill:var(--fig-ink);stroke:none;stroke-width:1.4"/>
+  <text x="269.0" y="252.0" text-anchor="end" style="fill:var(--fig-ink);font-size:15px;font-weight:600">A</text>
+  <circle cx="403.00" cy="234.00" r="4.50" style="fill:var(--fig-ink);stroke:none;stroke-width:1.4"/>
+  <text x="412.0" y="252.0" text-anchor="start" style="fill:var(--fig-ink);font-size:15px;font-weight:600">B</text>
+  <circle cx="340.50" cy="109.00" r="4.50" style="fill:var(--fig-ink);stroke:none;stroke-width:1.4"/>
+  <text x="331.5" y="105.0" text-anchor="end" style="fill:var(--fig-ink);font-size:15px;font-weight:600">C</text>
+  <text x="270.0" y="271.0" text-anchor="start" style="fill:var(--fig-ink);font-size:13px">(0 으로 둔다)</text>
+  <path d="M318.00 290.00 L353.00 290.00" style="fill:none;stroke:var(--fig-ink);stroke-width:2.4;stroke-linejoin:round" marker-end="url(#geophys-7-q-three-station-strain-ah-ink)"/>
+  <text x="335.5" y="312.0" text-anchor="middle" style="fill:var(--fig-ink);font-size:13px">5 mm/년</text>
+  <path d="M236.00 14.00 L236.00 322.00" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-linejoin:round"/>
+  <path d="M476.00 14.00 L476.00 322.00" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-linejoin:round"/>
+  <text x="598.0" y="26.0" text-anchor="middle" style="fill:var(--fig-ink);font-size:15px;font-weight:600">변형률 속도의 주축과 회전</text>
+  <path d="M598.68 154.63 L608.52 134.96" style="fill:none;stroke:var(--fig-red);stroke-width:2.8;stroke-linejoin:round" marker-end="url(#geophys-7-q-three-station-strain-ah-red)"/>
+  <path d="M680.08 202.04 L601.37 162.68" style="fill:none;stroke:var(--fig-blue);stroke-width:2.8;stroke-linejoin:round" marker-end="url(#geophys-7-q-three-station-strain-ah-blue)"/>
+  <path d="M593.32 165.37 L583.48 185.04" style="fill:none;stroke:var(--fig-red);stroke-width:2.8;stroke-linejoin:round" marker-end="url(#geophys-7-q-three-station-strain-ah-red)"/>
+  <path d="M511.92 117.96 L590.63 157.32" style="fill:none;stroke:var(--fig-blue);stroke-width:2.8;stroke-linejoin:round" marker-end="url(#geophys-7-q-three-station-strain-ah-blue)"/>
+  <path d="M596.00 160.00 L596.00 66.00" style="fill:none;stroke:var(--fig-muted);stroke-width:1;stroke-linejoin:round;stroke-dasharray:4 3"/>
+  <text x="596.0" y="60.0" text-anchor="middle" style="fill:var(--fig-muted);font-size:13px">북</text>
+  <path d="M596.00 84.00 L599.20 84.07 L602.40 84.27 L605.58 84.61 L608.75 85.08 L611.90 85.68 L615.02 86.42 L618.10 87.28 L621.14 88.28 L624.14 89.40 L627.09 90.65 L629.99 92.02" style="fill:none;stroke:var(--fig-muted);stroke-width:1.1;stroke-linejoin:round"/>
+  <text x="618.0" y="78.0" text-anchor="start" style="fill:var(--fig-ink);font-size:13px">26.6°</text>
+  <text x="626.0" y="128.0" text-anchor="start" style="fill:var(--fig-red);font-size:14px;font-weight:600">늘어남 +20</text>
+  <text x="488.0" y="92.0" text-anchor="start" style="fill:var(--fig-blue);font-size:14px;font-weight:600">줄어듦 −80</text>
+  <path d="M568.98 291.30 L567.62 289.24 L566.47 287.06 L565.53 284.78 L564.81 282.43 L564.31 280.01 L564.05 277.56 L564.02 275.09 L564.22 272.64 L564.65 270.21 L565.32 267.83 L566.20 265.53 L567.30 263.32 L568.60 261.23 L570.10 259.27 L571.77 257.46 L573.61 255.82 L575.60 254.35 L577.71 253.09 L579.94 252.03 L582.25 251.18 L584.64 250.56 L587.07 250.17 L589.53 250.00 L592.00 250.08 L594.44 250.38 L596.85 250.92 L599.20 251.68 L601.46 252.66 L603.62 253.85 L605.66 255.24 L607.55 256.82 L609.29 258.57 L610.85 260.47 L612.23 262.52 L613.41 264.68 L614.38 266.95 L615.12 269.30 L615.64 271.71 L615.93 274.16" style="fill:none;stroke:var(--fig-violet);stroke-width:2.4;stroke-linejoin:round" marker-end="url(#geophys-7-q-three-station-strain-ah-violet)"/>
+  <text x="590.0" y="312.0" text-anchor="middle" style="fill:var(--fig-violet);font-size:14px;font-weight:600">시계 방향 60 나노 rad/년</text>
+  <text x="488.0" y="236.0" text-anchor="start" style="fill:var(--fig-muted);font-size:13px">(나노 변형률/년)</text>
+</svg>
