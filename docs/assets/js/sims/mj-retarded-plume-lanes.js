@@ -2,7 +2,7 @@
    입구 C₀ 가 계속될 때의 해(입구에서 조금 떨어진 뒤): C/C₀ = ½ e^{(v−u)x/2D} erfc[(x − ut/R_f)/(2√(D t/R_f))], u = v√(1+4μD/v²) */
 Sims.register('mj-retarded-plume-lanes', {
   title: '땅속을 가는 세 물질',
-  caption: '「시간 보내기」로 세 물질을 함께 떠나보내고, 파과 곡선에서 고른 거리에 언제 얼마나 닿는지 보자. 그다음 K_d 를 키우면서 줄어드는 자리를 바꾸어 보자. 물속에서만 분해되면 도착만 늦어지고 마지막 농도는 그대로이지만, 붙은 채로도 붕괴하면 마지막 농도까지 낮아진다. ' +
+  caption: '「시간 보내기」로 세 물질을 함께 떠나보내고, 파과 곡선에서 고른 거리에 언제 얼마나 닿는지 보자. 그다음 K_d 를 키우면서 줄어드는 자리를 바꾸어 보자. 물속에서만 분해되면 도착만 늦어지고 마지막 농도는 그대로이지만, 붙은 채로도 붕괴하면 마지막 농도까지 낮아진다. 본문의 정상 상태 식은 분산을 뺀 것이다. 분산이 있으면 일찍 닿는 몫이 덜 줄어들어, 곡선의 마지막 높이가 그 값보다 조금 크다. ' +
     '단순화: 흐름과 분산은 1차원이고 지층은 균질하며, 흡착은 순식간에 평형에 이르는 직선 등온선(K_d 일정)이다. 「분해」는 물속에서만 일어난다고 둔다. ρ_b/θ = 6.0 kg/L 이고 입구의 농도는 계속 C₀ 이다. 본문의 어림 해를 쓰므로 입구 가까이와 이른 때에는 어긋난다. 가상의 모래층이며 시간은 로그로 흐른다.',
   init: function (api) {
     var ID = 'mj-retarded-plume-lanes', RB = 6, HL = [1, 2, 3, 5, 7, 10, 12.3, 15, 20, 28.8, 30, 40, 50, 70, 100, 0];
@@ -68,7 +68,7 @@ Sims.register('mj-retarded-plume-lanes', {
       for (k = 0; k < 3; k++) { var fin = steady(q[k], st.L).disp, half = null; for (i = 0; i <= 300; i++) if (conc(q[k], st.L, tv(i)) >= fin * [0.35, 0.55, 0.8][k]) { half = tv(i); break; } if (half) tx(SY[k], x(half) + (k === 1 ? -12 : 13), yy(fin * [0.35, 0.55, 0.8][k]) , col[k], 'center', true, 13, t.figPanel); }
       var R = Rf(), s2 = steady(q[2], st.L), now = [0, 1, 2].map(function (k) { var c = conc(q[k], st.L, st.t); return SY[k] + ' ' + (c < 0.001 ? '0.001 아래' : f3(c)); });
       rR.set(R.toFixed(1)); rF.set((100 / R).toFixed(R > 10 ? 1 : 0) + ' %'); rT.set('물 ' + ft(st.L / st.v) + '년, 붙는 물질 ' + ft(R * st.L / st.v) + '년');
-      rS.set(st.hl ? '본문의 식 ' + f3(s2.plug) + ', 분산을 넣으면 ' + f3(s2.disp) : '1 (줄지 않음)'); rN.set(now.join(', '));
+      rS.set(!st.hl ? '1 (줄지 않음)' : f3(s2.plug) + ' (본문의 식)' + (f3(s2.disp) === f3(s2.plug) ? '' : ' — 그림의 곡선은 분산 때문에 ' + f3(s2.disp) + ' 로 간다')); rN.set(now.join(', '));
     }
     var loop = api.loop(function (dt) { if (!run || !(dt > 0)) return; acc = Math.min(300, acc + dt * 32); sT.set(Math.round(acc)); if (acc >= 300) stop(); });
     loop.pause(); api.onResize(draw); api.onTheme(draw); draw();

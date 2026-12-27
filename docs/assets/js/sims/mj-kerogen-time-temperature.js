@@ -2,10 +2,10 @@
    온도는 20 ℃ 에서 일정한 빠르기로 오르고, 고른 온도에서 멈추어 머문 뒤 끝난다. */
 Sims.register('mj-kerogen-time-temperature', {
   title: '성숙의 시간–온도 맞바꿈',
-  caption: '가열 속도를 열 배 바꾸어도 전환율 곡선은 십몇 ℃ 만 옮겨 간다. 이번에는 멈출 온도를 몇 ℃ 만 바꾸고 머무는 동안의 변화를 견주어 보자. 에너지의 폭을 넓히면 곡선이 누워 생성 구간이 넓어진다. 「10 ℃ 에 두 배」 규칙을 겹치면 낮은 온도의 구실을 얼마나 부풀리는지 보인다. ' +
+  caption: '가열 속도를 열 배 바꾸어도 전환율 곡선은 십몇 ℃ 만 옮겨 간다. 이번에는 멈출 온도를 몇 ℃ 만 바꾸고 머무는 동안의 변화를 견주어 보자. 에너지의 폭을 넓히면 곡선이 누워 생성 구간이 넓어진다. 「10 ℃ 에 두 배」 규칙을 겹치면(130 ℃ 에서 속도를 같게 맞추었다) 낮은 온도의 구실을 얼마나 부풀리는지 보인다. ' +
     '단순화: 나란히 가는 1차 반응만 있고 A 는 10¹⁴ /s 로 모두 같다. 온도는 20 ℃ 에서 일정한 빠르기로 오르며, 식거나 다시 묻히는 일과 압력, 생긴 것이 더 깨지는 일은 넣지 않았다. 폭은 종 모양 분포의 표준 편차이다.',
   init: function (api) {
-    var ID = 'mj-kerogen-time-temperature', R = 8.314, A = 1e14, YR = 3.156e7, T0 = 20;
+    var ID = 'mj-kerogen-time-temperature', R = 8.314, A = 1e14, YR = 3.156e7, T0 = 20, HV = [0.5, 0.6, 0.8, 1, 1.2, 1.5, 2, 2.5, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 16, 18, 20]; // 가열 속도의 칸(본문의 2·5·10 ℃ 를 정확히 고를 수 있게)
     var st = { h: 4, E: 215, sd: 5, stop: 135, hold: 0, three: false, rule: false };
     /* 에너지의 분포 → [[E, 몫], …] */
     function dist() {
@@ -36,9 +36,8 @@ Sims.register('mj-kerogen-time-temperature', {
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.95 : 0.6; }, label: '왼쪽은 시간에 따른 온도의 경로, 오른쪽은 온도에 따른 전환율 곡선. 멈춘 동안의 전환율은 멈춘 온도에서 위로 오르는 화살표로 나타난다.' });
     var ctx = cv.ctx;
     var r1 = api.readout('생성이 가장 빠른 온도(계속 데울 때) '), r2 = api.readout('10~90 % 의 온도와 폭 '), r3 = api.readout('멈출 온도에 닿았을 때 TR '), r4 = api.readout('머문 뒤 TR '), r5 = api.readout('두 배 규칙이면 ');
-    api.slider({ id: ID + '-h', label: '가열 속도(100만 년에)', min: 0, max: 100, step: 1, value: Math.round(100 * Math.log(st.h / 0.5) / Math.log(40)), format: function (v) { return hv(v).toFixed(hv(v) < 10 ? 1 : 0) + ' ℃'; }, onInput: function (v) { st.h = hv(v); draw(); } });
-    function hv(v) { var x = 0.5 * Math.pow(40, v / 100); return x < 10 ? Math.round(x * 10) / 10 : Math.round(x); }
-    st.h = hv(Math.round(100 * Math.log(st.h / 0.5) / Math.log(40)));
+    api.slider({ id: ID + '-h', label: '가열 속도(100만 년에)', min: 0, max: HV.length - 1, step: 1, value: HV.indexOf(st.h), format: function (v) { return hv(v).toFixed(hv(v) < 10 ? 1 : 0) + ' ℃'; }, onInput: function (v) { st.h = hv(v); draw(); } });
+    function hv(v) { return HV[+v]; }
     api.slider({ id: ID + '-e', label: '활성화 에너지의 가운데 값', min: 200, max: 240, step: 1, value: st.E, format: function (v) { return v + ' kJ/mol'; }, onInput: function (v) { st.E = v; three(false); } });
     api.slider({ id: ID + '-w', label: '활성화 에너지의 폭', min: 0, max: 15, step: 0.5, value: st.sd, format: function (v) { return (+v === 0 ? '0 (한 가지)' : v + ' kJ/mol'); }, onInput: function (v) { st.sd = +v; three(false); } });
     api.slider({ id: ID + '-t', label: '멈출 온도', min: 80, max: 180, step: 1, value: st.stop, format: function (v) { return v + ' ℃'; }, onInput: function (v) { st.stop = v; draw(); } });
