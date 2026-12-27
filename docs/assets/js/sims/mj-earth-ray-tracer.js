@@ -143,9 +143,10 @@ Sims.register('mj-earth-ray-tracer', {
       poly([[zx(p), y0], [zx(p), y0 + H]], T.figRed, 1.6, [5, 3]); lab('p', zx(p) + 5, y0 + H - 9, 'left', T.figRed, true, 13);
       if (ry) { ctx.beginPath(); ctx.arc(zx(p), zy(ry.r), 5, 0, 6.2832); ctx.fillStyle = T.figRed; ctx.fill(); ctx.strokeStyle = T.figInk; ctx.lineWidth = 1; ctx.stroke(); }
       /* 주시 곡선 */
-      var y1 = y0 + H + (sm ? 74 : 72), H1 = h - y1 - 44, tx = function (d) { return X0 + d / 180 * W; }, ty = function (t) { return y1 + H1 - t / 1800 * H1; };
+      var y1 = y0 + H + (sm ? 74 : 72), H1 = h - y1 - 44, tx = function (d) { return X0 + d / 180 * W; }, tm = 1800, ty = function (t) { return y1 + H1 - t / tm * H1; };
+      Object.keys(M.c).forEach(function (n) { M.c[n].forEach(function (x) { if (x[2] > tm) tm = x[2]; }); }); tm = Math.ceil(tm / 600) * 600;
       lab('주시 곡선 — 시간 T (분)', X0 - 38, y1 - 18, 'left', null, true); box(X0, y1, W, H1);
-      for (a = 0; a <= 180; a += 30) { poly([[tx(a), y1], [tx(a), y1 + H1]], T.figLine, 0.5); lab(a + '°', tx(a), y1 + H1 + 12, 'center', T.figMuted, false, 11); } for (a = 0; a <= 30; a += 10) { poly([[X0, ty(a * 60)], [X0 + W, ty(a * 60)]], T.figLine, 0.5); lab(String(a), X0 - 7, ty(a * 60), 'right', T.figMuted, false, 11); }
+      for (a = 0; a <= 180; a += 30) { poly([[tx(a), y1], [tx(a), y1 + H1]], T.figLine, 0.5); lab(a + '°', tx(a), y1 + H1 + 12, 'center', T.figMuted, false, 11); } for (a = 0; a <= tm / 60; a += 10) { poly([[X0, ty(a * 60)], [X0 + W, ty(a * 60)]], T.figLine, 0.5); lab(String(a), X0 - 7, ty(a * 60), 'right', T.figMuted, false, 11); }
       lab('각거리 Δ', X0 + W / 2, y1 + H1 + 30, 'center');
       ctx.save(); ctx.beginPath(); ctx.rect(X0, y1, W, H1); ctx.clip();
       function curve(name, lw, c) { var cu = M.c[name] || [], run = [], prev = null; function flush() { if (run.length > 1) poly(run, c, lw, name[0] === 'S' ? [6, 4] : null); run = []; } cu.forEach(function (x) { var d = fold(x[1]); if (prev && Math.abs(d - prev) > 25) flush(); run.push([tx(d), ty(x[2])]); prev = d; }); flush(); }
@@ -159,7 +160,7 @@ Sims.register('mj-earth-ray-tracer', {
       }
       ctx.restore();
       function tag(name, d, dy) { var cu = M.c[name] || [], b = null; cu.forEach(function (x) { if (!b || Math.abs(fold(x[1]) - d) < Math.abs(fold(b[1]) - d)) b = x; }); if (b && ty(b[2]) > y1 + 8) lab(name === 'SKs' ? '외핵도 S로' : name, tx(Math.min(170, fold(b[1]))), ty(b[2]) + dy, 'center', name === ph ? T.figRed : T.figMuted, name === ph); }
-      tag('P', 68, 13); tag('S', 62, -13); tag('PcP', 18, -11); tag('PKP', 158, -15); tag('PKIKP', 132, 13); tag('SKS', 124, 13); if (st.solid) tag('SKs', 165, 12);
+      tag('P', 68, 13); tag('S', 62, -13); tag('PcP', 18, -11); tag('PKP', 158, -15); tag('PKIKP', 132, 13); tag('SKS', 124, 13); if (st.solid) tag('SKs', 150, 15);
       /* 읽을거리 */
       if (ry) { oI.set(st.i0.toFixed(1) + '°'); oP.set(p.toFixed(0) + ' s = ' + (p / D).toFixed(2) + ' s/°'); oR.set(ph === 'PcP' ? Math.round(R - st.rc) + ' km(핵의 겉에서 반사)' : Math.round(R - ry.r) + ' km'); oD.set(fold(ry.d).toFixed(1) + '°'); oT.set(Math.floor(ry.t / 60) + '분 ' + Math.floor(ry.t % 60) + '초'); oS.set(slope === null ? '–' : slope.toFixed(2) + ' s/°'); }
       else { [oI, oP, oR, oD, oT, oS].forEach(function (o) { o.set('이 모형에는 이 파가 없다'); }); }

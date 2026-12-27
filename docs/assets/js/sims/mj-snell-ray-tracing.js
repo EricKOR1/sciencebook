@@ -57,7 +57,7 @@
 
   Sims.register('mj-snell-ray-tracing', {
     title: '스넬 파선 추적 — 속도 구조가 주시 곡선에 남기는 자국',
-    caption: '왼쪽 속도–깊이 곡선의 마디 다섯을 끌어 옮기거나(위아래로도 움직인다) 아래 조절 막대로 속도를 바꾸면, sin i = pV 로 파선을 다시 추적해 지표에 닿는 거리와 시간을 점으로 찍는다. 구조 단추를 차례로 눌러 한 줄로 이어진 점, 가운데가 빈 점, 겹친 점을 견주어 본다. 속도는 깊이로만 변하고 지표는 평평하다고 보았으며, 깊이 100 km 아래로 내려간 파선은 쫓지 않는다. 속도가 계단으로 뛰는 곳에서는 전반사된 파선만 그린다. 저속도층의 값은 활동 B 의 모형과 일부러 다르게 두었다.',
+    caption: '왼쪽 속도–깊이 곡선의 마디 다섯을 끌어 옮기거나(위아래로도 움직인다) 아래 조절 막대로 속도를 바꾸면, sin i = pV 로 파선을 다시 추적해 지표에 닿는 거리와 시간을 점으로 찍는다. 구조 단추를 차례로 눌러 한 줄로 이어진 점, 가운데가 빈 점, 겹친 점을 견주어 본다. 속도는 깊이로만 변하고 지표는 평평하다고 보았으며, 깊이 100 km 아래로 내려간 파선은 쫓지 않는다. 파선 칸은 깊이를 거리보다 늘여 그렸다. 속도가 계단으로 뛰는 곳에서는 전반사된 파선만 그린다. 저속도층의 값은 활동 B 의 모형과 일부러 다르게 두었다.',
     init: function (api) {
       var st = { key: 'even', n: null, g: 0, sel: 1, a0: 32, a1: 86, hi: 45 }, m, sh, VMIN = 3, VMAX = 10, XM = 360, TM = 60, geo = {}, sync = false;
       var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.75 : 0.66; }, label: '속도와 깊이의 곡선, 파선 다발, 주시 곡선' }), ctx = cv.ctx;
@@ -100,7 +100,7 @@
         if (!m) return;
         var T = api.tokens(), w = cv.w, h = cv.h, small = w < 560;
         var A, B, C;
-        if (small) { A = box(40, 30, w - 52, h * 0.24); B = box(40, h * 0.24 + 82, w - 52, h * 0.25); C = box(40, h * 0.49 + 128, w - 52, h - (h * 0.49 + 128) - 38); }
+        if (small) { A = box(46, 30, w - 58, h * 0.24); B = box(46, h * 0.24 + 82, w - 58, h * 0.25); C = box(46, h * 0.49 + 128, w - 58, h - (h * 0.49 + 128) - 38); }
         else { A = box(46, 30, w * 0.26, h - 48); var bx = 46 + w * 0.26 + 52, bw = w - bx - 14; B = box(bx, 30, bw, (h - 48) * 0.42); C = box(bx, 30 + (h - 48) * 0.42 + 44, bw, h - (30 + (h - 48) * 0.42 + 44) - 38); }
         ctx.clearRect(0, 0, w, h); ctx.lineJoin = 'round';
         geo.vx = function (v) { return A.x + (v - VMIN) / (VMAX - VMIN) * A.w; }; geo.vz = function (z) { return A.y + z / ZM * A.h; };

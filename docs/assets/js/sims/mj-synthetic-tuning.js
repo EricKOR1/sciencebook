@@ -39,7 +39,7 @@
         rZ.set(m.Z.map(function (z) { return z.toFixed(2); }).join(' / ')); rR.set(m.R.map(function (r) { return sg(r, 3); }).join(' / '));
         var mid = k === 1 || k === 2;
         rL.set(NAME[k] + ' 층, Λ/4 = ' + q.toFixed(1) + ' m' + (mid ? ', 두께는 Λ/4 의 ' + (b / q).toFixed(2) + '배' : ''));
-        rJ.set(!mid ? '두께를 정하지 않은 층' : b === 0 ? '두께 0 (층이 없음)' : b >= q ? '갈라져 보임 (두께 ≥ Λ/4)' : '한 파형으로 붙음 (두께 < Λ/4)');
+        rJ.set(!mid ? '두께를 정하지 않은 층' : b === 0 ? '두께 0 (층이 없음)' : Math.min(Math.abs(m.R[k - 1]), Math.abs(m.R[k])) < 0.0005 ? '한쪽 경계에 반사가 없음 (R = 0)' : b >= q ? '갈라져 보임 (두께 ≥ Λ/4)' : '한 파형으로 붙음 (두께 < Λ/4)');
         rA.set(A.toFixed(3) + (Math.abs(m.R[0]) > 0.0005 ? ' (첫 경계 |R| 의 ' + (A / Math.abs(m.R[0])).toFixed(2) + '배)' : ''));
 
         var T = api.tokens(), w = cv.w, h = cv.h, small = w < 560; ctx.clearRect(0, 0, w, h); ctx.lineJoin = 'round';

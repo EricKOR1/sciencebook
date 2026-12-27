@@ -1,7 +1,7 @@
 /* 지구물리학 3 ⑧⑨: 두 층의 주시 곡선 — 직접파·반사파·선두파, 기운 경계의 겉보기 속도 */
 (function () {
   'use strict';
-  var RAD = Math.PI / 180, LINE = 300;
+  var RAD = Math.PI / 180, LINE = 300, HMAX = 105;
   /* V1, V2 (km/s), h = 진원에서 경계면에 수직으로 잰 두께(km), delta = 오른쪽으로 깊어지면 양(도), right = 진원이 오른쪽 끝
      거리 x 는 진원에서 잰다. 진원에서 멀어지는 쪽의 경사 d = +delta(왼쪽 진원) 또는 -delta(오른쪽 진원) */
   function model(V1, V2, h, delta, right) {
@@ -39,31 +39,40 @@
 
   Sims.register('mj-two-layer-traveltime', {
     title: '2층 주시 곡선 실험대 — 어느 파가 먼저 오나',
-    caption: '속도·두께·경사를 바꾸며 직접파, 반사파, 선두파의 시간이 어떻게 달라지는지 본다. 처음 값은 본문의 지각(6.4 / 8.0 km/s, 30 km)이다. V₂ 를 V₁ 보다 작게 하면 선두파가 사라지고, 경계를 기울인 뒤 진원을 반대쪽 끝으로 옮기면 같은 경계인데도 겉보기 속도가 달라진다. 두 층은 저마다 균질하고 경계는 평평하다고 보았으며, 시간만 셈하고 파의 세기는 다루지 않는다. 단면은 가로와 세로의 축척이 같다.',
+    caption: '속도·두께·경사를 바꾸며 직접파, 반사파, 선두파의 시간이 어떻게 달라지는지 본다. 처음 값은 본문의 지각(6.4 / 8.0 km/s, 30 km)이다. V₂ 를 V₁ 보다 작게 하면 선두파가 사라지고, 경계를 기울인 뒤 진원을 반대쪽 끝으로 옮기면 같은 경계인데도 겉보기 속도와 절편 시간이 달라지고, 끝에서 끝까지(x = 300 km) 걸린 시간은 같다. 이때 h 는 새 진원에서 잰 값으로 바뀐다. 다만 그 끝의 위층이 5 km 보다 얇거나 없으면 h 를 그대로 두므로 다른 경계가 된다. 두 층은 저마다 균질하고 경계는 평평하다고 보았으며, 시간만 셈하고 파의 세기는 다루지 않는다. 단면은 가로와 세로의 축척이 같다.',
     init: function (api) {
-      var st = { V1: 6.4, V2: 8.0, h: 30, delta: 0, x: 200, right: false }, M;
+      var st = { V1: 6.4, V2: 8.0, h: 30, delta: 0, x: 200, right: false }, M, sync = false;
       var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.42 : 0.86; }, label: '위 칸은 두 층의 주시 곡선, 아래 칸은 단면과 고른 관측점까지의 파선' });
       var ctx = cv.ctx;
-      var rIc = api.readout('임계각 '), rCr = api.readout('임계 거리 '), rXc = api.readout('교차 거리 '), rTi = api.readout('절편 시간 '), rVa = api.readout('선두파의 겉보기 속도 '), rAt = api.readout('관측점의 도착 '), rF = api.readout('첫 도착 ');
+      var rIc = api.readout('임계각 '), rCr = api.readout('임계 거리 '), rXc = api.readout('교차 거리 '), rTi = api.readout('절편 시간 '), rH = api.readout('두 끝에서 경계면까지 '), rVa = api.readout('선두파의 겉보기 속도 '), rAt = api.readout('관측점의 도착 '), rF = api.readout('첫 도착 ');
       function sl(id, label, min, max, step, key, fmt) {
-        return api.slider({ id: 'mj-two-layer-traveltime-' + id, label: label, min: min, max: max, step: step, value: st[key], format: fmt, onInput: function (v) { st[key] = v; draw(); } });
+        return api.slider({ id: 'mj-two-layer-traveltime-' + id, label: label, min: min, max: max, step: step, value: st[key], format: fmt, onInput: function (v) { if (sync) return; st[key] = v; fit(); draw(); } });
       }
       function kms(v) { return v.toFixed(1) + ' km/s'; }
       sl('v1', '위층 속도 V₁', 2, 7, 0.1, 'V1', kms);
       sl('v2', '아래층 속도 V₂', 1.5, 8.5, 0.1, 'V2', kms);
-      sl('h', '진원에서 경계면까지의 수직 두께 h', 5, 50, 1, 'h', function (v) { return v.toFixed(0) + ' km'; });
+      var sH = sl('h', '진원에서 경계면까지의 수직 두께 h', 5, HMAX, 0.1, 'h', function (v) { return v.toFixed(1) + ' km'; });
       sl('d', '경사 δ (양이면 오른쪽으로 깊어짐)', -10, 10, 0.5, 'delta', function (v) { return (v < 0 ? '−' : v > 0 ? '+' : '') + Math.abs(v).toFixed(1) + '°'; });
       sl('x', '진원에서 관측점까지 x', 0, LINE, 5, 'x', function (v) { return v.toFixed(0) + ' km'; });
       var g = api.group();
       var bL = api.button('진원을 왼쪽 끝에', function () { side(false); }, { toggle: true, pressed: true, parent: g });
       var bR = api.button('진원을 오른쪽 끝에', function () { side(true); }, { toggle: true, pressed: false, parent: g });
-      function side(r) { st.right = r; bL.setAttribute('aria-pressed', r ? 'false' : 'true'); bR.setAttribute('aria-pressed', r ? 'true' : 'false'); draw(); }
+      /* 진원 반대쪽 끝에서 잰 두께(같은 경계). 측선에서 가장 깊은 곳이 단면 칸을 넘지 않게 h 를 줄인다 */
+      function other() { return st.h + (st.right ? -1 : 1) * LINE * Math.sin(st.delta * RAD); }
+      function setH(v) { st.h = v; sync = true; sH.set(v); sync = false; }          // 막대의 반올림이 셈에 들지 않게
+      function fit() { var o = other(); if (o > HMAX) setH(st.h - (o - HMAX)); }
+      function side(r) {
+        var o = other(); if (r !== st.right && o >= 5) setH(o);
+        st.right = r; bL.setAttribute('aria-pressed', r ? 'false' : 'true'); bR.setAttribute('aria-pressed', r ? 'true' : 'false'); draw();
+      }
 
       function inLine(v) { return isFinite(v) && v <= Math.min(LINE, M.xEnd); }
       function far(v) { return !isFinite(v) || v > M.xEnd ? '없음' : v.toFixed(0) + ' km' + (v > LINE ? ' (측선 밖)' : ''); }
       function readouts() {
+        var o = other(), a = st.h.toFixed(1) + ' km', b = o > 0 ? o.toFixed(1) + ' km' : '위층 없음';
+        rH.set('왼쪽 ' + (st.right ? b : a) + ', 오른쪽 ' + (st.right ? a : b));
         if (M.head) {
-          rIc.set((M.ic / RAD).toFixed(1) + '°'); rCr.set(far(M.xcr)); rXc.set(far(M.xc)); rTi.set(M.Ti.toFixed(2) + ' s');
+          rIc.set((M.ic / RAD).toFixed(1) + '°'); rCr.set(far(M.xcr)); rXc.set(far(M.xc)); rTi.set(M.seen ? M.Ti.toFixed(2) + ' s' : '–');
           rVa.set(M.seen ? M.Vapp.toFixed(2) + ' km/s' : '선두파가 지표에 닿지 않음');
         } else { rIc.set('없음 (V₂ ≤ V₁)'); rCr.set('–'); rXc.set('–'); rTi.set('–'); rVa.set('선두파 없음'); }
         var r = M.reflect(st.x), hd = M.headT(st.x), f = M.first(st.x);
@@ -134,7 +143,7 @@
 
         function mark(x, tt, name, row) {
           var X = pos(x), al = row ? 1 : 0; ctx.strokeStyle = T.figMuted; ctx.lineWidth = 1; ctx.setLineDash([3, 4]); seg(X, ty(tt), X, bot); ctx.setLineDash([]);
-          dot(X, ty(tt), T.figInk); ctx.fillStyle = T.figInk; ctx.font = '11px ' + T.fontBody; ctx.textAlign = 'center'; ctx.fillText(name, X, bot - 6 - al * 14);
+          dot(X, ty(tt), T.figInk); ctx.fillStyle = T.figInk; ctx.font = '11px ' + T.fontBody; var rt = X > R - 34; ctx.textAlign = rt ? 'right' : 'left'; ctx.fillText(name, X + (rt ? -5 : 5), bot - 6 - al * 14);
         }
       }
       function seg(a, b, c, d) { ctx.beginPath(); ctx.moveTo(a, b); ctx.lineTo(c, d); ctx.stroke(); }
