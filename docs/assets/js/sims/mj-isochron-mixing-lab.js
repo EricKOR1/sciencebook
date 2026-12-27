@@ -120,7 +120,7 @@
         if (o.ifit) line(Q, o.ifit.m, o.ifit.b, 0, i1, T.figMuted, 1.4, [6, 4]);
         if (!S.mix) {
           if (S.tr > 0) line(P, o.mfit.m, o.mfit.b, 0, XM, T.figRed, 1.8, [9, 4]);
-          o.min.forEach(function (q, i) { var c = P(q[0], q[1]); box(c, 4.5, T.figRed); if (i) lab(MIN[i][0], c[0], c[1] + 18, 'center'); else if (S.tr > 0) lab(MIN[i][0], c[0], c[1] - 10, 'left'); else lab(MIN[i][0], c[0] + 9, c[1] + 8, 'left'); });
+          o.min.forEach(function (q, i) { var c = P(q[0], q[1]); box(c, 4.5, T.figRed); if (i) lab(MIN[i][0], c[0] + 8, c[1] + 15, 'left'); else if (S.tr > 0) lab(MIN[i][0], c[0], c[1] - 10, 'left'); else lab(MIN[i][0], c[0] + 9, c[1] + 8, 'left'); });
           var c = P(o.W[0], o.W[1]); ctx.save(); ctx.translate(c[0], c[1]); ctx.rotate(Math.PI / 4); box([0, 0], 4.8, T.figAmber); ctx.restore(); lab('전암 W', c[0] + 8, c[1] + 17, 'left');
         } else o.ends.forEach(function (q, i) { var c = P(q[0], q[1]); ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.6; ctx.strokeRect(c[0] - 9, c[1] - 9, 18, 18); lab(i ? 'B' : 'A', c[0] + (i ? 0 : 18), c[1] + (i ? -14 : 8), 'center', true); });
         o.p.forEach(function (q, i) {

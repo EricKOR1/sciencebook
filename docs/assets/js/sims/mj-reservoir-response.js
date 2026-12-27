@@ -60,14 +60,14 @@ Sims.register('mj-reservoir-response', {
         if (same) tx('τ = τ/s', X(b, 1) + 5, yb, t.figViolet, 'left', true, 12);
         else {
           tx('τ', X(b, 1) + (r < 1 ? 5 : -5), yb, t.figViolet, r < 1 ? 'left' : 'right', true, 13);
-          if (r <= XM) { ln([[X(b, r), b.T], [X(b, r), b.T + gH]], t.figInk, 1.6, [2, 3]); tx('τ/s', X(b, r) + (r < 1 ? -5 : r > 6.8 ? -5 : 5), yb, t.figInk, r < 1 || r > 6.8 ? 'right' : 'left', true, 13); }
+          if (r <= XM) { ln([[X(b, r), b.T], [X(b, r), b.T + gH]], t.figInk, 1.6, [2, 3]); var tight = r < 1 && X(b, r) - b.L < 26, lf = tight || (r > 1 && r <= 6.8); tx('τ/s', X(b, r) + (lf ? 5 : -5), tight ? yb - 18 : yb, t.figInk, lf ? 'left' : 'right', true, 13); }
           else tx(st.s > 0 ? 'τ/s 는 화면 밖 →' : 'τ/s 는 끝없이 길다 →', b.L + gW - 5, yb, t.figInk, 'right', true, 12);
         }
       }
       function dot(x, y, col) { ctx.beginPath(); ctx.arc(x, y, 5.5, 0, 7); ctx.fillStyle = col; ctx.fill(); ctx.strokeStyle = t.figInk; ctx.lineWidth = 1.4; ctx.stroke(); }
       var Y1 = frame(A, ym, '저장량 M/M₀'), eq = st.s > 0 ? Math.pow(st.step, 1 / st.s) : null, a = [], b = [], x;
       guides(A); ln([[A.L, Y1(1)], [A.L + gW, Y1(1)]], t.figMuted, 1.2, [4, 4]);
-      if (eq !== null && eq <= ym && Math.abs(eq - 1) > 1e-9) { ln([[A.L, Y1(eq)], [A.L + gW, Y1(eq)]], t.figGreen, 1.6, [8, 4]); tx('새 정상값', A.L + gW - 4, Y1(eq) - (eq > 0.93 * ym ? -10 : 10), t.figGreen, 'right', false, 11); }
+      if (eq !== null && eq <= ym && Math.abs(eq - 1) > 1e-9) { ln([[A.L, Y1(eq)], [A.L + gW, Y1(eq)]], t.figGreen, 1.6, [8, 4]); tx('새 정상값', A.L + gW - 4, Y1(eq) - (eq > 0.93 * ym ? -10 : st.s < 1 / XM && eq < 0.2 * ym ? 28 : 10), t.figGreen, 'right', false, 11); }
       for (i = 0; i <= N; i += 4) { x = i / N * XM; a.push([X(A, x), Y1(U[i])]); }
       ln(a, t.figBlue, 2.8); ctx.strokeStyle = t.figInk; ctx.lineWidth = 1.3; ctx.strokeRect(A.L, A.T, gW, gH); dot(X(A, st.x), Y1(u), t.figBlue);
       var Y2 = frame(B, fy, '흐름 (J₀ 로 나눈 값)'); guides(B);
@@ -76,7 +76,7 @@ Sims.register('mj-reservoir-response', {
       var lx = B.L + gW - 6; ln([[lx - 112, B.T + 14], [lx - 84, B.T + 14]], t.figRed, 2.8); tx('나가는 흐름', lx - 78, B.T + 14, t.figInk, 'left', false, 12); ln([[lx - 112, B.T + 31], [lx - 84, B.T + 31]], t.figGreen, 2.2, [8, 4]); tx('들어오는 흐름', lx - 78, B.T + 31, t.figInk, 'left', false, 12);
       rT.set(yr(tau)); rR.set(st.s > 0 ? (1 / st.s).toFixed(2) + ' τ = ' + yr(tau / st.s) : '없음(되돌아오지 않는다)');
       rM.set(u.toFixed(2) + ' (' + yr(st.x * tau) + ' 뒤)'); rJ.set('J₀ 의 ' + jo.toFixed(2) + '배');
-      rE.set(eq === null ? (st.step === 1 ? '없음(들어간 만큼 그대로 남는다)' : st.step > 1 ? '없음(끝없이 는다)' : u === 0 ? '바닥났다' : '없음(바닥날 때까지 준다)') : Math.abs(eq - 1) < 1e-9 ? '처음과 같다(1.00)' : 'M₀ 의 ' + (eq >= 100 ? Math.round(eq) : eq.toFixed(2)) + '배');
+      rE.set(eq === null ? (st.step === 1 ? '없음(들어간 만큼 그대로 남는다)' : st.step > 1 ? '없음(끝없이 는다)' : u === 0 ? '바닥났다' : '없음(바닥날 때까지 준다)') : Math.abs(eq - 1) < 1e-9 ? '처음과 같다(1.00)' : 'M₀ 의 ' + (eq >= 100 ? Math.round(eq) : eq < 0.05 ? eq.toFixed(3) : eq.toFixed(2)) + '배');
     }
     var loop = api.loop(function (dt) { if (!run || !(dt > 0)) return; acc = Math.min(XM, acc + dt); sX.set(acc); if (acc >= XM) stop(); });
     loop.pause(); api.onResize(draw); api.onTheme(draw); draw();

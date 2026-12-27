@@ -2,7 +2,7 @@
    산소의 실험식은 상수항 2.0667 을 2.1230 로 0.06 ‰ 옮겨 17 ℃ 에서 본문의 α = 1.0100 이 되게 했다. */
 Sims.register('mj-rayleigh-cloud', {
   title: '구름의 여행과 레일리 분별',
-  caption: '비로 잃은 몫을 늘려 구름을 바다에서 내륙으로 보내 보자. 비는 언제나 그 순간의 수증기보다 무거운데도, 잃을수록 남은 수증기도 비도 모인 비도 모두 도표의 왼쪽 아래(가벼운 쪽)로 간다. 「비가 구름에 남는다」로 바꾸면 수증기의 변화가 분별의 크기에서 멈춘다. ' +
+  caption: '비로 잃은 몫을 늘려 구름을 바다에서 내륙으로 보내 보자. 비는 언제나 그 순간의 수증기보다 무거운데도, 잃을수록 남은 수증기도 비도 모인 비도 모두 도표의 왼쪽 아래(가벼운 쪽)로 간다. 「비가 구름에 남는다」로 바꾸면 수증기의 변화가 분별의 크기에서 멈춘다. 거의 다 잃으면 도표의 기울기가 8 에서 벗어나 d 도 10 에서 멀어진다(극지의 눈에서 d 를 곧바로 읽지 못하는 까닭). ' +
     '단순화: 여행하는 동안 응결 온도, 곧 분별 계수가 일정하다고 보고 본문의 식으로 셈했다(실제로는 식으면서 α 가 커진다). 산소의 α 는 실험식을 17 ℃ 에서 본문의 표·예제와 같은 1.0100 이 되게 맞춘 것이다. 응결은 평형이고 비가 떨어지며 다시 증발하는 일, 새 수증기가 섞이는 일은 넣지 않았다. 단면의 모양과 구름의 자리는 모식이다.',
   init: function (api) {
     var ID = 'mj-rayleigh-cloud', st = { loss: 0.4, t: 17, open: true };
@@ -20,7 +20,7 @@ Sims.register('mj-rayleigh-cloud', {
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 2.35 : 0.88; }, label: '위는 바다, 해안, 산맥, 내륙으로 가며 비를 뿌리는 구름의 단면. 아래 왼쪽은 δD 와 δ¹⁸O 도표에 천수선과 남은 수증기·그때의 비·모인 비의 점, 아래 오른쪽은 남은 수증기의 몫 F 에 따른 δ¹⁸O 곡선.' });
     var ctx = cv.ctx;
     var rv = api.readout('남은 수증기 '), rr = api.readout('그때의 비 '), ra = api.readout('모인 비 '), rx = api.readout('분별 계수 ');
-    var sL = api.slider({ id: ID + '-loss', label: '비로 잃은 몫', min: 0, max: 95, step: 1, value: 40, format: function (v) { return v + ' % (F = ' + (1 - v / 100).toFixed(2) + ')'; }, onInput: function (v) { st.loss = v / 100; draw(); } });
+    var sL = api.slider({ id: ID + '-loss', label: '비로 잃은 몫', min: 0, max: 95, step: 1, value: 40, format: function (v) { return v + ' % (F = ' + (1 - v / 100).toFixed(2) + ')'; }, onInput: function (v) { if (run && Math.abs(v - acc) > 1) stop(); st.loss = v / 100; draw(); } });
     api.slider({ id: ID + '-t', label: '응결 온도', min: 0, max: 25, step: 1, value: 17, format: function (v) { return v + ' ℃'; }, onInput: function (v) { st.t = v; draw(); } });
     var g = api.group(), b1 = api.button('비가 떠난다(레일리)', function () { mode(true); }, { parent: g, toggle: true, pressed: true }), b2 = api.button('비가 구름에 남는다(닫힌계)', function () { mode(false); }, { parent: g, toggle: true });
     var run = false, acc = 0, bP = api.button('구름 보내기', function () { if (run) { stop(); return; } acc = st.loss >= 0.95 ? 0 : st.loss * 100; sL.set(Math.round(acc)); run = true; bP.textContent = '멈춤'; loop.play(); }, { primary: true });

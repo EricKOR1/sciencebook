@@ -33,7 +33,7 @@ Sims.register('mj-redox-zones-flow', {
       /* 로그 자 */
       var L = small ? 38 : 52, W = w - L - (small ? 14 : 22), lx = function (d) { return d <= 0 ? L - 1 : L + W * Math.log10(d) / 6; }, y = 36;
       tx('띠가 놓인 거리 — 로그 자', L, 16, t.figInk, 'left', true, 13); band(lx, L, L + W, y, 34, 12);
-      for (i = 0; i <= 6; i++) { ln([[lx(Math.pow(10, i)), y + 34], [lx(Math.pow(10, i)), y + 41]], t.figInk, 1.2); tx(['1 m', '10 m', '100 m', '1 km', '10 km', '100 km', small ? '10³' : '1000 km'][i], lx(Math.pow(10, i)), y + 52, t.figInk, 'center', false, 11); }
+      for (i = 0; i <= 6; i++) { ln([[lx(Math.pow(10, i)), y + 34], [lx(Math.pow(10, i)), y + 41]], t.figInk, 1.2); tx(['1 m', '10 m', '100 m', '1 km', '10 km', '100 km', small ? '10³ km' : '1000 km'][i], lx(Math.pow(10, i)) + (small && i === 6 ? 12 : 0), y + 52, t.figInk, small && i === 6 ? 'right' : 'center', false, 11); }
       /* 농도 곡선 */
       var T = y + 118, H = h - T - 50, end = x[5] > 0 ? x[5] * 1.3 : 0.2 * m.v / m.R, stp = nice(end / (small ? 4 : 6)), gx = function (d) { return L + W * d / end; }, top = Math.max(0.1, st.o, st.n, st.s, m.at(end).ch4, st.solid ? 0.16 : 0) * 1.12, ys = nice(top / 5), gy = function (c) { return T + H * (1 - c / top); };
       tx('흐른 거리에 따른 농도 (mmol/kg)', L, y + 78, t.figInk, 'left', true, 13); band(gx, L, L + W, T - 24, 22, 11);

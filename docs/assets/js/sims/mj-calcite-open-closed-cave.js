@@ -47,7 +47,7 @@ Sims.register('mj-calcite-open-closed-cave', {
     api.button('③ 방해석과 평형에 이른다', function () { go(3); }, { parent: g2 });
     function sg(v, k) { var s = Math.abs(v).toFixed(k); return (+s === 0 ? '' : v < 0 ? '−' : '+') + s; }
     function draw() {
-      var t = api.tokens(), w = cv.w, h = cv.h, small = w < 560, e = ends(), s = water(e, st.u), i, k = st.u <= 1 ? 0 : st.u <= 2 ? 1 : 2, si = s.ca > 0 ? Math.log10(s.om) : -Infinity, out = e.s2.dic < e.s1.dic, ppt = e.c3 < e.c1;
+      var t = api.tokens(), w = cv.w, h = cv.h, small = w < 560, e = ends(), s = water(e, st.u), i, k = st.u <= 1 ? 0 : st.u <= 2 ? 1 : 2, si = s.ca > 0 ? Math.log10(s.om) : -Infinity, same = Math.abs(e.s2.dic - e.s1.dic) < 5e-7, out = e.s2.dic < e.s1.dic, ppt = !same && e.c3 < e.c1;   /* same: 토양과 동굴의 분압이 같아 ②·③ 에서 바뀌는 것이 없다 */
       ctx.clearRect(0, 0, w, h); ctx.setLineDash([]); ctx.lineJoin = 'round'; ctx.textBaseline = 'middle';
       function tx(q, x, y, col, a, b, sz) { ctx.font = (b ? 'bold ' : '') + (sz || 12) + 'px ' + t.fontBody; ctx.textAlign = a || 'left'; ctx.strokeStyle = t.figPaper; ctx.lineWidth = 4; ctx.strokeText(q, x, y); ctx.fillStyle = col || t.figInk; ctx.fillText(q, x, y); }
       function ln(a, col, lw, dash) { ctx.beginPath(); a.forEach(function (p, j) { if (j) ctx.lineTo(p[0], p[1]); else ctx.moveTo(p[0], p[1]); }); ctx.setLineDash(dash || []); ctx.strokeStyle = col; ctx.lineWidth = lw; ctx.stroke(); ctx.setLineDash([]); }
@@ -55,7 +55,7 @@ Sims.register('mj-calcite-open-closed-cave', {
       function arr(x1, y1, x2, y2, c) { var a = Math.atan2(y2 - y1, x2 - x1); ln([[x1, y1], [x2, y2]], c, 2); ctx.beginPath(); ctx.moveTo(x2, y2); ctx.lineTo(x2 - 8 * Math.cos(a - 0.45), y2 - 8 * Math.sin(a - 0.45)); ctx.lineTo(x2 - 8 * Math.cos(a + 0.45), y2 - 8 * Math.sin(a + 0.45)); ctx.closePath(); ctx.fillStyle = c; ctx.fill(); }
       function drop(x, y, r) { ctx.beginPath(); ctx.moveTo(x, y - r * 1.7); ctx.quadraticCurveTo(x + r * 1.2, y - r * 0.2, x + r * 0.9, y + r * 0.3); ctx.arc(x, y + r * 0.3, r * 0.9, 0, Math.PI); ctx.quadraticCurveTo(x - r * 1.2, y - r * 0.2, x, y - r * 1.7); ctx.fillStyle = t.figSoftBlue; ctx.fill(); ctx.strokeStyle = t.figBlue; ctx.lineWidth = 2; ctx.stroke(); }
       /* ── 위: 세 단계 ── */
-      var M = 10, gap = 8, cw = small ? w - 2 * M : (w - 2 * M - 2 * gap) / 3, ch = small ? 84 : h * 0.24, ttl = [st.open ? '① 토양 기체와 닿은 채 녹는다' : '① 토양 기체와 끊긴 채 녹는다', out ? '② 동굴에서 CO₂ 가 나간다' : '② 동굴에서 CO₂ 가 들어온다', ppt ? '③ 방해석이 침전한다' : '③ 방해석이 더 녹는다'];
+      var M = 10, gap = 8, cw = small ? w - 2 * M : (w - 2 * M - 2 * gap) / 3, ch = small ? 84 : h * 0.24, ttl = [st.open ? '① 토양 기체와 닿은 채 녹는다' : '① 토양 기체와 끊긴 채 녹는다', same ? '② CO₂ 가 드나들지 않는다' : out ? '② 동굴에서 CO₂ 가 나간다' : '② 동굴에서 CO₂ 가 들어온다', same ? '③ 이미 평형이다' : ppt ? '③ 방해석이 침전한다' : '③ 방해석이 더 녹는다'];
       for (i = 0; i < 3; i++) {
         var X = small ? M : M + i * (cw + gap), Y = small ? 8 + i * (ch + 6) : 8, cx = small ? X + cw - 74 : X + cw / 2; box(X, Y, cw, ch, t.figPanel, null);
         ctx.save(); ctx.beginPath(); ctx.rect(X, Y, cw, ch); ctx.clip(); var y0 = small ? Y : Y + 26, hh = ch - (small ? 0 : 26), xl = small ? cx - 66 : X, wl = small ? 140 : cw;
@@ -68,19 +68,19 @@ Sims.register('mj-calcite-open-closed-cave', {
           box(xl, y0, wl, hh * 0.18, t.figSoftTeal, t.figInk, 1); var L = i === 2 && ppt ? hh * (0.24 + 0.16 * Math.max(0, st.u - 2)) : hh * 0.24;
           ctx.beginPath(); ctx.moveTo(cx - 18, y0 + hh * 0.18); ctx.lineTo(cx, y0 + hh * 0.18 + L); ctx.lineTo(cx + 18, y0 + hh * 0.18); ctx.closePath(); ctx.fillStyle = t.figSoftTeal; ctx.fill(); ctx.strokeStyle = t.figInk; ctx.lineWidth = 1.4; ctx.stroke();
           var dy = y0 + hh * 0.18 + L + 13; drop(cx, dy, 8);
-          if (i === 1) [-1, 1].forEach(function (q) { if (out) arr(cx + q * 14, dy, cx + q * 44, dy, t.figRed); else arr(cx + q * 44, dy, cx + q * 14, dy, t.figRed); });
-          if (!small && i === 1) tx('CO₂', cx + 50, dy, t.figRed, 'left', true, 12);
+          if (i === 1 && !same) [-1, 1].forEach(function (q) { if (out) arr(cx + q * 14, dy, cx + q * 44, dy, t.figRed); else arr(cx + q * 44, dy, cx + q * 14, dy, t.figRed); });
+          if (!small && i === 1 && !same) tx('CO₂', cx + 50, dy, t.figRed, 'left', true, 12);
         }
         ctx.restore();
         tx(ttl[i], X + 8, small ? Y + ch / 2 : Y + 13, t.figInk, 'left', i === k, 12.5);
         ctx.strokeStyle = i === k ? t.figAccent : t.figLine; ctx.lineWidth = i === k ? 3.5 : 1; ctx.strokeRect(X, Y, cw, ch);
       }
       /* ── 아래 왼쪽: P–Ca 도표 ── */
-      var T = (small ? 8 + 3 * (ch + 6) : ch + 8) + 34, gL = 46, gW = small ? w - gL - 14 : w * 0.54 - gL, gH = small ? 260 : h - T - 46, lo = -5, px = function (v) { return gL + gW * (Math.max(lo, v) - lo) / (-1 - lo); }, py = function (c) { return T + gH * (3.5 - c * 1000) / 3.5; }, a, c;
+      var T = (small ? 8 + 3 * (ch + 6) : ch + 8) + 34, gL = 46, gW = small ? w - gL - 14 : w * 0.54 - gL, gH = small ? 260 : h - T - 46, lo = -6.2, px = function (v) { return gL + gW * (Math.max(lo, v) - lo) / (-1 - lo); }, py = function (c) { return T + gH * (3.5 - c * 1000) / 3.5; }, a, c;
       box(gL, T, gW, gH, t.figPanel, null);
       a = []; for (i = 0; i <= 80; i++) { c = lo + (-1 - lo) * i / 80; a.push([px(c), py(satP(c))]); }
       ctx.beginPath(); ctx.moveTo(px(lo), py(0)); a.forEach(function (p) { ctx.lineTo(p[0], p[1]); }); ctx.lineTo(px(-1), py(0)); ctx.closePath(); ctx.fillStyle = t.figSoftBlue; ctx.fill();
-      for (i = lo; i <= -1; i++) { ln([[px(i), T], [px(i), T + gH]], t.figLine, 0.6); tx('10', px(i) - 5, T + gH + 13, t.figInk, 'center', false, 11); tx('−' + -i, px(i) + 9, T + gH + 8, t.figInk, 'center', false, 10); }
+      for (i = Math.ceil(lo); i <= -1; i++) { ln([[px(i), T], [px(i), T + gH]], t.figLine, 0.6); tx('10', px(i) - 5, T + gH + 13, t.figInk, 'center', false, 11); tx('−' + -i, px(i) + 9, T + gH + 8, t.figInk, 'center', false, 10); }
       for (i = 0; i <= 3; i++) { ln([[gL, py(i / 1000)], [gL + gW, py(i / 1000)]], t.figLine, 0.6); tx(String(i), gL - 6, py(i / 1000), t.figInk, 'right', false, 11); }
       ln(a, t.figInk, 2);
       [st.lp, st.lc].forEach(function (v, j) { ln([[px(v), T], [px(v), T + gH]], j ? t.figTeal : t.figAmber, 1.5, [3, 4]); });
@@ -88,14 +88,14 @@ Sims.register('mj-calcite-open-closed-cave', {
       a = []; for (c = 0; c <= st.u + 1e-9; c += 0.02) { var q = water(e, c); a.push([px(Math.log10(q.P)), py(q.ca)]); } a.push([px(Math.log10(s.P)), py(s.ca)]); ln(a, t.figRed, 3.2);
       ctx.strokeStyle = t.figInk; ctx.lineWidth = 1.3; ctx.strokeRect(gL, T, gW, gH);
       ctx.beginPath(); ctx.arc(px(Math.log10(s.P)), py(s.ca), 6.5, 0, 7); ctx.fillStyle = t.figRed; ctx.fill(); ctx.strokeStyle = t.figInk; ctx.lineWidth = 1.5; ctx.stroke();
-      if (s.P < 1e-5) tx('← 분압이 도표 왼쪽 밖', gL + 12, py(s.ca) - 16, t.figRed, 'left', true, 12);
+      if (Math.log10(s.P) < lo) tx('← 분압이 도표 왼쪽 밖', gL + 12, py(s.ca) - 16, t.figRed, 'left', true, 12);
       tx('과포화', px(-4.55), py(0.0021), t.figInk, 'center', true, 13); tx('불포화', px(-1.42), py(0.00022), t.figInk, 'center', true, 13);
       tx('Ca²⁺ (mmol/kg)', 10, T - 13, t.figInk, 'left', true, 12); tx('곡선 = 포화(열린계)', gL + gW, T - 13, t.figInk, 'right', false, 12); tx('물이 품은 P(CO₂) (bar, 로그 눈금)', gL + gW / 2, T + gH + 32, t.figInk, 'center', false, 12);
       /* ── 아래 오른쪽: 막대와 SI ── */
       var bL = small ? 90 : w * 0.54 + 96, bT = small ? T + gH + 72 : T, bW = w - bL - 52, bH = small ? h - bT - 62 + 22 : gH + 26, rh = Math.min(34, bH / 6.2), mx = 11, bx = function (v) { return bL + bW * v / mx; };
       tx('물 1 kg 에 녹은 양 (mmol, 알칼리도는 전하로)', bL - 82, bT - 13, t.figInk, 'left', true, 12);
       [['Ca²⁺', s.ca, t.figSoftGreen, t.figGreen], ['알칼리도', s.alk, t.figSoftBlue, t.figBlue], ['DIC', s.dic, t.figSoftAmber, t.figAmber]].forEach(function (b, j) {
-        var y = bT + j * (rh + 12) + 4; box(bL, y, bW, rh, t.figPanel, t.figLine, 0.8); box(bL, y, Math.max(0.5, bW * Math.min(1, b[1] * 1000 / mx)), rh, b[2], b[3], 2); if (st.u > 1) { var v0 = (j === 0 ? e.c1 : j === 1 ? 2 * e.c1 : e.s1.dic) * 1000; ln([[bx(v0), y - 4], [bx(v0), y + rh + 4]], t.figInk, 1.6, [3, 2]); } tx(b[0], bL - 8, y + rh / 2, t.figInk, 'right', true, 12.5); tx((b[1] * 1000).toFixed(2), bx(b[1] * 1000) + 6, y + rh / 2, t.figInk, 'left', true, 12.5);
+        var y = bT + j * (rh + 12) + 4; box(bL, y, bW, rh, t.figPanel, t.figLine, 0.8); box(bL, y, Math.max(0.5, bW * Math.min(1, b[1] * 1000 / mx)), rh, b[2], b[3], 2); var lx = bx(b[1] * 1000); if (st.u > 1) { var v0 = (j === 0 ? e.c1 : j === 1 ? 2 * e.c1 : e.s1.dic) * 1000; ln([[bx(v0), y - 4], [bx(v0), y + rh + 4]], t.figInk, 1.6, [3, 2]); if (bx(v0) > lx - 1 && bx(v0) < lx + 40) lx = bx(v0); } tx(b[0], bL - 8, y + rh / 2, t.figInk, 'right', true, 12.5); tx((b[1] * 1000).toFixed(2), lx + 6, y + rh / 2, t.figInk, 'left', true, 12.5);
       });
       var yy = bT + 3 * (rh + 12) + 24, sx = function (v) { return bL + (bW + 34) * (Math.max(-3, Math.min(3, v)) + 3) / 6; };
       box(sx(-3), yy, sx(0) - sx(-3), 18, t.figSoftBlue, t.figInk, 1); box(sx(0), yy, sx(3) - sx(0), 18, t.figSoftRed, t.figInk, 1); for (i = -3; i <= 3; i++) tx(sg(i, 0), sx(i), yy + 31, t.figInk, 'center', false, 11);
@@ -103,7 +103,7 @@ Sims.register('mj-calcite-open-closed-cave', {
       var mxs = sx(si); ctx.beginPath(); ctx.moveTo(mxs, yy - 2); ctx.lineTo(mxs - 7, yy + 9); ctx.lineTo(mxs, yy + 20); ctx.lineTo(mxs + 7, yy + 9); ctx.closePath(); ctx.fillStyle = t.figRed; ctx.fill(); ctx.strokeStyle = t.figInk; ctx.lineWidth = 1.4; ctx.stroke();
       if (st.u > 1) tx('세로 점선 = ①이 끝났을 때의 값', bL - 82, yy + 53, t.figInk, 'left', false, 12);
       r0.set(ttl[k]); r1.set(s.ph.toFixed(2)); r2.set((s.ca * 1000).toFixed(2) + ' mmol/kg'); r3.set((s.alk * 1000).toFixed(2) + ' mmol(전하)/kg'); r4.set((s.dic * 1000).toFixed(2) + ' mmol/kg');
-      r5.set(s.ca > 0 ? sg(si, 2) : '정할 수 없다(Ca²⁺ 가 없다)'); r6.set(s.P >= 0.999e-3 ? s.P.toFixed(4) + ' bar' : (s.P * 1000).toFixed(3) + '×10⁻³ bar');
+      r5.set(s.ca > 0 ? sg(si, 2) : '정할 수 없다(Ca²⁺ 가 없다)'); r6.set(s.P >= 0.999e-3 ? s.P.toFixed(4) + ' bar' : s.P >= 0.95e-4 ? (s.P * 1e4).toFixed(1) + '×10⁻⁴ bar' : s.P >= 0.95e-5 ? (s.P * 1e5).toFixed(1) + '×10⁻⁵ bar' : (s.P * 1e6).toFixed(1) + '×10⁻⁶ bar');
     }
     var memo = {}; function satP(l) { var key = l.toFixed(3); return memo[key] || (memo[key] = satCa(function (c) { return byP(c, Math.pow(10, l)); })); }
     api.onResize(draw); api.onTheme(draw); draw();
