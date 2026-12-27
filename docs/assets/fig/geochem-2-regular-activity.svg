@@ -20,12 +20,14 @@
   <line x1="134.88" y1="136.79" x2="627.12" y2="136.79" style="stroke:var(--fig-red);stroke-width:2.4;fill:none"/>
   <circle cx="134.88" cy="136.79" r="5.5" style="fill:var(--fig-red);stroke:var(--fig-panel);stroke-width:1"/>
   <circle cx="627.12" cy="136.79" r="5.5" style="fill:var(--fig-red);stroke:var(--fig-panel);stroke-width:1"/>
-  <text x="300.7" y="154.8" text-anchor="middle" style="fill:var(--fig-ink);font-size:13px;font-weight:600;stroke:var(--fig-panel);stroke-width:4px;stroke-linejoin:round;paint-order:stroke">두 상이 공존 — 활동도가 같다 (<tspan style="font-style:italic;">a</tspan> = 0.924)</text>
+  <text aria-hidden="true" x="300.7" y="154.8" text-anchor="middle" style="fill:var(--fig-ink);font-size:13px;font-weight:600;fill:none;stroke:var(--fig-panel);stroke-width:4px;stroke-linejoin:round">두 상이 공존 — 활동도가 같다 (<tspan style="font-style:italic;">a</tspan> = 0.924)</text>
+  <text x="300.7" y="154.8" text-anchor="middle" style="fill:var(--fig-ink);font-size:13px;font-weight:600">두 상이 공존 — 활동도가 같다 (<tspan style="font-style:italic;">a</tspan> = 0.924)</text>
   <text x="125.9" y="127.8" text-anchor="end" style="fill:var(--fig-ink);font-size:13px;stroke:var(--fig-panel);stroke-width:4px;stroke-linejoin:round;paint-order:stroke">0.102</text>
   <text x="625.0" y="124.8" text-anchor="middle" style="fill:var(--fig-ink);font-size:13px;stroke:var(--fig-panel);stroke-width:4px;stroke-linejoin:round;paint-order:stroke">0.898</text>
   <text x="275.9" y="52.5" text-anchor="start" style="fill:var(--fig-red);font-size:13px;stroke:var(--fig-panel);stroke-width:4px;stroke-linejoin:round;paint-order:stroke">400 ℃ — 하나의 상으로 버틴다면</text>
   <text x="294.5" y="204.0" text-anchor="start" style="fill:var(--fig-blue);font-size:13px;stroke:var(--fig-panel);stroke-width:4px;stroke-linejoin:round;paint-order:stroke">700 ℃ — 갈라지지 않는다</text>
-  <text x="455.2" y="249.0" text-anchor="start" style="fill:var(--fig-muted);font-size:13px;stroke:var(--fig-panel);stroke-width:4px;stroke-linejoin:round;paint-order:stroke">이상 혼합 <tspan style="font-style:italic;">a</tspan> = <tspan style="font-style:italic;">X</tspan></text>
+  <text aria-hidden="true" x="455.2" y="249.0" text-anchor="start" style="fill:var(--fig-muted);font-size:13px;fill:none;stroke:var(--fig-panel);stroke-width:4px;stroke-linejoin:round">이상 혼합 <tspan style="font-style:italic;">a</tspan> = <tspan style="font-style:italic;">X</tspan></text>
+  <text x="455.2" y="249.0" text-anchor="start" style="fill:var(--fig-muted);font-size:13px">이상 혼합 <tspan style="font-style:italic;">a</tspan> = <tspan style="font-style:italic;">X</tspan></text>
   <line x1="134.88" y1="373.80" x2="134.88" y2="151.99" style="stroke:var(--fig-ink);stroke-width:1.8;fill:none"/>
   <path d="M134.88 144.79 L131.21 153.00 L138.55 153.00 Z" style="fill:var(--fig-ink);stroke:none"/>
   <path d="M134.88 381.00 L138.55 372.78 L131.21 372.78 Z" style="fill:var(--fig-ink);stroke:none"/>

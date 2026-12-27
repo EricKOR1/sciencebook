@@ -13,15 +13,18 @@
   <line x1="72.00" y1="234.93" x2="690.00" y2="58.02" data-k="a1" style="stroke:var(--fig-ink);stroke-width:3.4;fill:none"/>
   <circle cx="442.80" cy="128.78" r="5" style="fill:var(--fig-ink);stroke:var(--fig-panel);stroke-width:1"/>
   <text x="452.8" y="145.8" text-anchor="start" style="fill:var(--fig-ink);font-size:14px;font-weight:600;stroke:var(--fig-panel);stroke-width:4px;stroke-linejoin:round;paint-order:stroke">14.3 kbar</text>
-  <text x="210.4" y="186.3" text-anchor="middle" transform="rotate(-15.9751 210.4 186.3)" style="fill:var(--fig-ink);font-size:14px;stroke:var(--fig-panel);stroke-width:4px;stroke-linejoin:round;paint-order:stroke">순수한 경옥 (<tspan style="font-style:italic;">a</tspan> = 1)</text>
+  <text aria-hidden="true" x="210.4" y="186.3" text-anchor="middle" transform="rotate(-15.9751 210.4 186.3)" style="fill:var(--fig-ink);font-size:14px;fill:none;stroke:var(--fig-panel);stroke-width:4px;stroke-linejoin:round">순수한 경옥 (<tspan style="font-style:italic;">a</tspan> = 1)</text>
+  <text x="210.4" y="186.3" text-anchor="middle" transform="rotate(-15.9751 210.4 186.3)" style="fill:var(--fig-ink);font-size:14px">순수한 경옥 (<tspan style="font-style:italic;">a</tspan> = 1)</text>
   <line x1="72.00" y1="282.61" x2="690.00" y2="147.29" data-k="a0.4" style="stroke:var(--fig-blue);stroke-width:2;fill:none"/>
   <circle cx="442.80" cy="201.41" r="5" style="fill:var(--fig-blue);stroke:var(--fig-panel);stroke-width:1"/>
   <text x="452.8" y="218.4" text-anchor="start" style="fill:var(--fig-ink);font-size:14px;font-weight:600;stroke:var(--fig-panel);stroke-width:4px;stroke-linejoin:round;paint-order:stroke">10.4 kbar</text>
-  <text x="210.4" y="243.3" text-anchor="middle" transform="rotate(-12.3509 210.4 243.3)" style="fill:var(--fig-blue);font-size:14px;stroke:var(--fig-panel);stroke-width:4px;stroke-linejoin:round;paint-order:stroke"><tspan style="font-style:italic;">a</tspan> = 0.40</text>
+  <text aria-hidden="true" x="210.4" y="243.3" text-anchor="middle" transform="rotate(-12.3509 210.4 243.3)" style="fill:var(--fig-blue);font-size:14px;fill:none;stroke:var(--fig-panel);stroke-width:4px;stroke-linejoin:round"><tspan style="font-style:italic;">a</tspan> = 0.40</text>
+  <text x="210.4" y="243.3" text-anchor="middle" transform="rotate(-12.3509 210.4 243.3)" style="fill:var(--fig-blue);font-size:14px"><tspan style="font-style:italic;">a</tspan> = 0.40</text>
   <line x1="72.00" y1="330.28" x2="690.00" y2="236.55" data-k="a0.16" style="stroke:var(--fig-violet);stroke-width:2;stroke-dasharray:7 5;fill:none"/>
   <circle cx="442.80" cy="274.04" r="5" style="fill:var(--fig-violet);stroke:var(--fig-panel);stroke-width:1"/>
   <text x="452.8" y="291.0" text-anchor="start" style="fill:var(--fig-ink);font-size:14px;font-weight:600;stroke:var(--fig-panel);stroke-width:4px;stroke-linejoin:round;paint-order:stroke">6.5 kbar</text>
-  <text x="210.4" y="300.3" text-anchor="middle" transform="rotate(-8.62347 210.4 300.3)" style="fill:var(--fig-violet);font-size:14px;stroke:var(--fig-panel);stroke-width:4px;stroke-linejoin:round;paint-order:stroke"><tspan style="font-style:italic;">a</tspan> = 0.16</text>
+  <text aria-hidden="true" x="210.4" y="300.3" text-anchor="middle" transform="rotate(-8.62347 210.4 300.3)" style="fill:var(--fig-violet);font-size:14px;fill:none;stroke:var(--fig-panel);stroke-width:4px;stroke-linejoin:round"><tspan style="font-style:italic;">a</tspan> = 0.16</text>
+  <text x="210.4" y="300.3" text-anchor="middle" transform="rotate(-8.62347 210.4 300.3)" style="fill:var(--fig-violet);font-size:14px"><tspan style="font-style:italic;">a</tspan> = 0.16</text>
   <line x1="319.20" y1="170.17" x2="319.20" y2="279.59" style="stroke:var(--fig-red);stroke-width:2.4;fill:none"/>
   <path d="M319.20 286.79 L322.87 278.57 L315.53 278.57 Z" style="fill:var(--fig-red);stroke:none"/>
   <text x="327.2" y="246.2" text-anchor="start" style="fill:var(--fig-red);font-size:13px;stroke:var(--fig-panel);stroke-width:4px;stroke-linejoin:round;paint-order:stroke">묽힐수록</text>
