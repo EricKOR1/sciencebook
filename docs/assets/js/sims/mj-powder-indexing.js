@@ -36,7 +36,7 @@
     var smax = 2 * Math.sin(tmax / 2 * Math.PI / 180) / lam;
     var Nh = Math.ceil(a * smax), Nk = Math.ceil(b * smax), Nl = Math.ceil(c * smax);
     var map = {}, h, k, l;
-    for (h = -Nh; h <= Nh; h++) for (k = -Nk; k <= Nk; k++) for (l = -Nl; l <= Nl; l++) {
+    for (h = -Nh; h <= Nh; h++) for (k = -Nk; k <= Nk; k++) for (l = 0; l <= Nl; l++) {   // l 과 −l 은 d 도 소멸 여부도 같아 한쪽만 돌고 두 번 센다
       if (!h && !k && !l) continue;
       if (!allowed(cent, h, k, l)) continue;
       var q = invd2(st, a, b, c, h, k, l);
@@ -47,9 +47,9 @@
       if (tt > tmax || tt < 3) continue;
       var key = q.toFixed(7);
       if (!map[key]) map[key] = { d: d, tt: tt, m: 0, idx: null, best: 1e9 };
-      map[key].m += 1;
-      var neg = (h < 0 || k < 0 || l < 0) ? 1000 : 0;
-      var ord = (h >= k && k >= l) ? 0 : 100;
+      map[key].m += l ? 2 : 1;
+      var neg = (h < 0 || k < 0) ? 1000 : 0;
+      var ord = (h >= k && (st !== 'cubic' || k >= l)) ? 0 : 100;   // 입방이 아니면 l 은 h, k 와 바꿀 수 없다
       var rank = neg + ord + Math.abs(h) + Math.abs(k) + Math.abs(l);
       if (rank < map[key].best) { map[key].best = rank; map[key].idx = [h, k, l]; }
     }
@@ -65,7 +65,8 @@
   }
   function fmtIdx(v, st) {
     var q = (st === 'hexa') ? [v[0], v[1], -(v[0] + v[1]), v[2]] : v;
-    return '(' + q.map(function (x) { return x < 0 ? (-x) + '\u0305' : '' + x; }).join('') + ')';
+    var wide = q.some(function (x) { return Math.abs(x) > 9; });      // 두 자리 지수가 있으면 띄어 적는다
+    return '(' + q.map(function (x) { return x < 0 ? (-x) + '\u0305' : '' + x; }).join(wide ? ' ' : '') + ')';
   }
 
   window.Sims.register('mj-powder-indexing', {
@@ -96,7 +97,7 @@
         format: function (v) { return v.toFixed(2); }, onInput: function (v) { aA = v; draw(); } });
       var sc = api.slider({ id: 'mj-powder-indexing-c', label: 'c (\u00c5)', min: 3, max: 20, step: 0.01, value: cA,
         format: function (v) { return v.toFixed(2); }, onInput: function (v) { cA = v; draw(); } });
-      var sd = api.slider({ id: 'mj-powder-indexing-size', label: '결정 크기 (nm)', min: Math.log10(5), max: Math.log10(500), step: 0.005, value: Math.log10(Dnm),
+      var sd = api.slider({ id: 'mj-powder-indexing-size', label: '결정 크기 (nm)', min: Math.log10(5), max: Math.log10(500) + 1e-6, step: 0.001, value: Math.log10(Dnm),
         format: function (v) { return Math.round(Math.pow(10, v)) + ' nm'; }, onInput: function (v) { Dnm = Math.pow(10, v); draw(); } });
       var roCell = api.readout('세포 ');
       var roSlope = api.readout('기울기에서 되찾은 a ');
@@ -135,14 +136,17 @@
         function X(tt) { return padL + tt / TMAX * gw; }
         var mmax = 1; pk.forEach(function (p) { if (p.m > mmax) mmax = p.m; });
         // 세기 곡선(가우스 합)
-        var prof = new Float64Array(gw + 1);
+        var prof = new Float64Array(gw + 1), halfPx = TMAX / gw / 2;
         pk.forEach(function (p) {
           var fw = fwhmDeg(Dnm, lam, p.tt), sg = fw / 2.3548;
           var i0 = Math.max(0, Math.floor(X(p.tt) - padL - 6 * sg / TMAX * gw));
           var i1 = Math.min(gw, Math.ceil(X(p.tt) - padL + 6 * sg / TMAX * gw));
           for (var i = i0; i <= i1; i++) {
-            var tt = (i / gw) * TMAX;
-            prof[i] += p.m / mmax * Math.exp(-0.5 * Math.pow((tt - p.tt) / sg, 2));
+            /* 화소 하나가 덮는 2θ 구간 안에서 봉우리에 가장 가까운 점의 값을 쓴다.
+               화소 한가운데 값만 쓰면 화소보다 좁은 봉우리의 높이가 자리에 따라 들쭉날쭉해진다. */
+            var dtt = Math.abs((i / gw) * TMAX - p.tt) - halfPx;
+            if (dtt < 0) dtt = 0;
+            prof[i] += p.m / mmax * Math.exp(-0.5 * Math.pow(dtt / sg, 2));
           }
         });
         var pmax = 0.0001; for (var i = 0; i <= gw; i++) if (prof[i] > pmax) pmax = prof[i];
@@ -179,11 +183,13 @@
         ctx.fillStyle = T.figInk; ctx.textAlign = 'center';
         lab.forEach(function (p) {
           var x = X(p.tt);
-          if (taken.some(function (t) { return Math.abs(t - x) < 34; })) return;
           if (taken.length >= 9) return;
-          taken.push(x);
+          var txt = fmtIdx(p.idx, st), hw = Math.max(17, ctx.measureText(txt).width / 2 + 3);
+          if (x - hw < padL || x + hw > W - 2) return;
+          if (taken.some(function (t) { return Math.abs(t.x - x) < t.hw + hw; })) return;
+          taken.push({ x: x, hw: hw });
           var yy = baseY - (p.m / mmax) * (h1 - 16) - 7;
-          ctx.fillText(fmtIdx(p.idx, st), x, Math.max(topY + 12, yy));
+          ctx.fillText(txt, x, Math.max(topY + 12, yy));
         });
 
         /* ── 아래 칸: 지수화 산점도 ── */
@@ -212,7 +218,8 @@
         pk.forEach(function (p, i3) { sNN += Ns[i3] * Ns[i3]; sNs += Ns[i3] * Math.pow(Math.sin(p.tt / 2 * Math.PI / 180), 2); });
         if (sNN > 0) slope = sNs / sNN;
         ctx.strokeStyle = T.figRed; ctx.lineWidth = 1.6; ctx.setLineDash([6, 4]);
-        ctx.beginPath(); ctx.moveTo(PX(0), PY(0)); ctx.lineTo(PX(Nmax), PY(slope * Nmax)); ctx.stroke();
+        var Nend = slope > 0 ? Math.min(Nmax, s2max * 1.08 / slope) : Nmax;      // 아래 칸 위로 넘어가지 않게 끊는다
+        ctx.beginPath(); ctx.moveTo(PX(0), PY(0)); ctx.lineTo(PX(Nend), PY(slope * Nend)); ctx.stroke();
         ctx.setLineDash([]);
         ctx.fillStyle = T.figBlue;
         pk.forEach(function (p, i4) {
