@@ -53,26 +53,27 @@ Sims.register('mj-march-rotation', {
       ctx.beginPath(); ctx.moveTo(cx - r * e * Math.cos(a5), cy + r * e * Math.sin(a5)); ctx.lineTo(cx + r * e * Math.cos(a5), cy - r * e * Math.sin(a5)); ctx.strokeStyle = t.figInk; ctx.lineWidth = 5; ctx.stroke();
       ctx.restore();
       ctx.strokeStyle = t.figInk; ctx.lineWidth = 1.2; ctx.strokeRect(A.x, A.y, A.w, A.h);
-      txt('점선: 처음의 원과 45° 판', A.x, A.y + A.h + 16, t.figMuted); if (!small || w > 380) txt('실선 타원: 변형 타원', A.x + A.w, A.y + A.h + 16, t.figRed, 'right');
+      txt('점선: 처음의 원과 45° 판', A.x, A.y + A.h + 16, t.figMuted); txt('실선: 변형 타원', A.x + A.w, A.y + A.h + 16, t.figRed, 'right');
 
       /* 히스토그램 */
       var nb = 18, H = [], mx, tot20 = 0; for (k = 0; k < nb; k++) H.push(0);
       plates.forEach(function (p) { var a = turn(p.a[st.init]); H[Math.min(nb - 1, Math.floor((a + 90) / 10))]++; if (Math.abs(a) <= 20) tot20++; });
-      mx = Math.max.apply(null, H); var top = [40, 80, 120, 160, 200].filter(function (v) { return v >= mx * 1.05; })[0] || 200;
+      mx = Math.max.apply(null, H); var top = [40, 80, 120, 160, 200].filter(function (v) { return v >= Math.max(mx * 1.05, st.init ? 0 : N / 18 * R()); })[0] || 200;
       txt('판과 X 가 이루는 각의 분포', B.x, B.y - 15, t.figInk, 'left', true);
       ctx.fillStyle = t.figPanel; ctx.fillRect(B.x, B.y, B.w, B.h);
       for (k = 0; k < nb; k++) { var bh = H[k] / top * B.h; ctx.fillStyle = t.figSoftBlue; ctx.strokeStyle = t.figBlue; ctx.lineWidth = 1.3; if (bh) { ctx.fillRect(B.x + k * B.w / nb, B.y + B.h - bh, B.w / nb, bh); ctx.strokeRect(B.x + k * B.w / nb, B.y + B.h - bh, B.w / nb, bh); } }
       if (!st.init) {   /* 고른 분포에서 온 이론 곡선: dθ/dθ′ */
+        ctx.save(); ctx.beginPath(); ctx.rect(B.x, B.y, B.w, B.h); ctx.clip();
         ctx.beginPath(); var rr = R();
-        for (k = -90; k <= 90; k += 0.5) { var c = Math.cos(k * D), s = Math.sin(k * D), v = N / 18 * rr / (c * c + rr * rr * s * s), y = Math.max(B.y, B.y + B.h - v / top * B.h); ctx[k === -90 ? 'moveTo' : 'lineTo'](B.x + (k + 90) / 180 * B.w, y); }
-        ctx.strokeStyle = t.figRed; ctx.lineWidth = 2; ctx.stroke();
+        for (k = -90; k <= 90; k += 0.5) { var c = Math.cos(k * D), s = Math.sin(k * D), v = N / 18 * rr / (c * c + rr * rr * s * s), y = B.y + B.h - v / top * B.h; ctx[k === -90 ? 'moveTo' : 'lineTo'](B.x + (k + 90) / 180 * B.w, y); }
+        ctx.strokeStyle = t.figRed; ctx.lineWidth = 2; ctx.stroke(); ctx.restore();
       }
       ctx.strokeStyle = t.figInk; ctx.lineWidth = 1.2; ctx.strokeRect(B.x, B.y, B.w, B.h);
       ctx.font = '12px ' + t.fontBody; ctx.fillStyle = t.figInk; ctx.textAlign = 'center';
       [-90, -45, 0, 45, 90].forEach(function (v) { var x = B.x + (v + 90) / 180 * B.w; ctx.beginPath(); ctx.moveTo(x, B.y + B.h); ctx.lineTo(x, B.y + B.h + 5); ctx.stroke(); ctx.fillText(fm(v, 0) + '°', x, B.y + B.h + 14); });
       ctx.fillText('지금 각 θ′ (0° 가 X 방향)', B.x + B.w / 2, B.y + B.h + 32);
       ctx.textAlign = 'right'; [0, top / 2, top].forEach(function (v) { var y = B.y + B.h - v / top * B.h; ctx.fillText(String(v), B.x - 7, y); ctx.beginPath(); ctx.moveTo(B.x - 4, y); ctx.lineTo(B.x, y); ctx.stroke(); });
-      ctx.save(); ctx.translate(B.x - 34, B.y + B.h / 2); ctx.rotate(-Math.PI / 2); ctx.textAlign = 'center'; ctx.fillText('판의 수', 0, 0); ctx.restore();
+      ctx.save(); ctx.translate(B.x - 39, B.y + B.h / 2); ctx.rotate(-Math.PI / 2); ctx.textAlign = 'center'; ctx.fillText('판의 수', 0, 0); ctx.restore();
       if (!st.init) txt('곡선: 식으로 구한 분포', B.x + 8, B.y + 14, t.figRed);
 
       rR.set(R().toFixed(R() < 10 ? 2 : 1)); r45.set(turn(45).toFixed(0) + '°'); rZ.set((100 * (1 - SZ())).toFixed(0) + ' %'); r20.set(tot20 + ' / ' + N + '개');
