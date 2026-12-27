@@ -3,7 +3,7 @@
 Sims.register('mj-bedform-flume', {
   title: '하상 형태 수로 — 유속·수심·입도가 모양을 고른다',
   caption: '물은 언제나 왼쪽에서 오른쪽으로 흐른다. 유속을 천천히 올리며 바닥의 모양과 마루가 옮겨 가는 쪽을 보자. 반사구가 나온 조건에서 수심만 10 m 로 올리면 프루드 수가 작아져 반사구가 사라지고 상부 평탄층이 남는다. ' +
-    '입도를 φ = 0 으로 바꾸면 연흔이, φ = 3 이면 사구가 빠진다. 단순화: 경계는 수심 약 0.4 m 실험의 어림표를 그대로 이은 것이라 ±20 % 쯤 흔들리고, 깊은 물에서는 같은 모양에 더 빠른 유속이 필요하므로 근사다. ' +
+    '입도를 φ = 0 으로 바꾸면 연흔이, φ = 3 이면 사구가 빠진다. 단순화: 경계는 수심 약 0.4 m 실험의 어림표를 그대로 이은 것이라 ±20 % 쯤 흔들리고, 깊은 물에서는 같은 모양에 더 빠른 유속이 필요하므로 근사다. 사구가 사라지는 φ ≈ 2.6 과 연흔이 사라지는 약 0.7 mm 의 경계도 칼로 자른 선이 아니라 어림이다. ' +
     '반사구의 조건은 Fr ≥ 0.84 하나로 두었다. 실제 반사구는 제자리에 서 있거나 하류로 가기도 한다. 수로 그림의 크기와 걸음의 빠르기는 실제 비율이 아니다.',
   init: function (api) {
     var id = 'mj-bedform-flume-', G = 9.8, PT = 2.6, PR = -Math.log(0.7) / Math.LN2;
@@ -33,7 +33,7 @@ Sims.register('mj-bedform-flume', {
     var rF = api.readout('하상 형태 '), rR = api.readout('프루드 수 '), rG = api.readout('마루가 가는 쪽 '), rL = api.readout('남는 층리 ');
     api.slider({ id: id + 'U', label: '평균 유속 U', min: 0.1, max: 2.5, step: 0.05, value: st.U, format: function (v) { return v.toFixed(2) + ' m/s'; }, onInput: function (v) { st.U = v; draw(); } });
     api.slider({ id: id + 'h', label: '수심 h', min: Math.log10(0.2), max: 1, step: 0.00001, value: st.lh, format: function (v) { return Math.pow(10, v).toFixed(2) + ' m'; }, onInput: function (v) { st.lh = v; draw(); } });
-    api.slider({ id: id + 'p', label: '입도 φ', min: 0, max: 3, step: 0.1, value: st.p, format: function (v) { return v.toFixed(1) + ' (' + Math.pow(2, -v).toFixed(2) + ' mm)'; }, onInput: function (v) { st.p = v; draw(); } });
+    api.slider({ id: id + 'p', label: '입도 φ', min: 0, max: 3, step: 0.1, value: st.p, format: function (v) { return v.toFixed(1) + ' (' + Number(Math.pow(2, -v).toPrecision(3)) + ' mm)'; }, onInput: function (v) { st.p = v; draw(); } });
     var g = api.group();
     var loop = api.loop(function (dt) { st.s += dt; draw(); });
     var bp = api.button(api.reduced ? '움직이기' : '멈춤', function () { if (loop.wanted) { loop.pause(); bp.textContent = '움직이기'; } else { loop.play(); bp.textContent = '멈춤'; } }, { parent: g, primary: true });
@@ -114,7 +114,8 @@ Sims.register('mj-bedform-flume', {
       reg(COL.none, c(0.1), move, 3, 0); reg(COL.up, upper, c(2.5), 3, 0); reg(COL.rip, move, upper, 3, PT); reg(COL.rip, move, ripDune, PT, PR); reg(COL.low, move, ripDune, PR, 0); reg(COL.dune, ripDune, upper, PT, 0);
       if (uf < 2.5) reg(t.figSoftViolet, function (p) { return Math.max(uf, move(p)); }, c(2.5), 3, 0);
       function ln(fn, p0, p1, col, lw) { ctx.beginPath(); for (i = 0; i <= N; i++) { var p = p0 + (p1 - p0) * i / N; ctx[i ? 'lineTo' : 'moveTo'](X(p), Y(Math.min(2.5, fn(p)))); } ctx.strokeStyle = col; ctx.lineWidth = lw; ctx.stroke(); }
-      ln(move, 3, 0, t.figInk, 1.6); ln(ripDune, PT, 0, t.figInk, 1.6); ln(upper, 3, 0, t.figRed, 2.4);
+      ln(move, 3, 0, t.figInk, 1.6); ln(ripDune, PT, 0, t.figInk, 1.6); 
+      ctx.save(); ctx.beginPath(); ctx.rect(a0, Y(uf), a1 - a0, b1 - Y(uf)); ctx.clip(); ln(upper, 3, 0, t.figRed, 2.4); ctx.restore();   // 반사구 영역 안에는 긋지 않는다
       ctx.beginPath(); ctx.moveTo(X(PR), Y(move(PR))); ctx.lineTo(X(PR), Y(ripDune(PR))); ctx.strokeStyle = t.figInk; ctx.lineWidth = 1.6; ctx.stroke();
       if (uf < 2.5) { ctx.beginPath(); ctx.setLineDash([6, 4]); ctx.moveTo(a0, Y(uf)); ctx.lineTo(a1, Y(uf)); ctx.strokeStyle = t.figViolet; ctx.lineWidth = 2; ctx.stroke(); ctx.setLineDash([]); }
       ctx.strokeStyle = t.figInk; ctx.lineWidth = 1.2; ctx.strokeRect(a0, b0, a1 - a0, b1 - b0);
@@ -124,11 +125,13 @@ Sims.register('mj-bedform-flume', {
       txt(t, '평균 유속 (m/s)', a0 - 26, b0 - 14, t.figInk, 'left');
       var P = t.figPaper;
       txt(t, '움직임 없음', X(1.9), Y(0.14), t.figInk, 'center', false, P);
-      txt(t, '연흔', X(2.2), Y(0.32), t.figInk, 'center', false, P); txt(t, '하부 평탄층', X(0) - 4, Y(0.42), t.figInk, 'right', false, P);
-      if (uf > 0.62) txt(t, '사구', X(0.9), Y(0.66), t.figInk, 'center', false, P);
+      txt(t, '연흔', X(2.2), Y(0.32), t.figInk, 'center', false, P); 
+      ctx.strokeStyle = t.figInk; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(X(0.3), Y(0.385)); ctx.lineTo(X(0.36), Y(0.225)); ctx.stroke();   // 영역이 좁아 이름은 아래 빈 곳에 두고 지시선으로 잇는다
+      txt(t, '하부 평탄층', X(0) - 5, Y(0.2), t.figInk, 'right', false, P);
+      if (uf > 0.62) txt(t, '사구', X(1.5), Y(0.66), t.figInk, 'center', false, P);
       if (uf > 1.35) txt(t, '상부 평탄층', X(2.3), Y(Math.min(1.35, uf * 0.82)), t.figInk, 'center', false, P);
       if (uf < 2.4) txt(t, '반사구', X(2.6), Math.max(b0 + 9, (Y(uf) + b0) / 2), t.figInk, 'center', false, P);
-      txt(t, uf < 2.5 ? 'Fr = 0.84' : 'Fr = 0.84 는 ' + (0.84 * Math.sqrt(G * hh)).toFixed(1) + ' m/s(도표 밖)', a1 - 4, uf < 2.5 ? Math.min(Y(uf) + 11, b1 - 8) : b0 - 14, t.figViolet, 'right', false, uf < 2.5 ? P : null);
+      txt(t, uf < 2.5 ? 'Fr = 0.84' : 'Fr = 0.84 는 ' + (0.84 * Math.sqrt(G * hh)).toFixed(1) + ' m/s(도표 밖)', a1 - 4, uf < 2.5 ? (Y(uf) - b0 > 22 ? Y(uf) - 11 : Y(uf) + 11) : b0 - 14, t.figViolet, 'right', false, uf < 2.5 ? P : null);
       ctx.beginPath(); ctx.arc(X(st.p), Y(st.U), 7.5, 0, 6.3); ctx.fillStyle = t.figAmber; ctx.fill(); ctx.strokeStyle = t.figInk; ctx.lineWidth = 2.4; ctx.stroke();
 
       rF.set(NAME[k]); rR.set(fr.toFixed(2) + (fr < 0.995 ? ' (아임계 흐름)' : fr > 1.005 ? ' (초임계 흐름)' : ' (임계 부근)'));

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 600" role="img" aria-labelledby="t-strat-2-graphic-log d-strat-2-graphic-log">
 <title id="t-strat-2-graphic-log">그림 퇴적·층서학 2-14 주상도 읽는 법</title>
-<desc id="d-strat-2-graphic-log">높이 10 m 의 가상 단면. 세로축은 두께이고 아래가 오래된 쪽, 가로축은 입도이고 오른쪽이 굵다. φ 는 오른쪽으로 갈수록 작아진다. 아래 5 m 는 테두리가 위로 갈수록 오른쪽으로 나가는 상향 조립, 물결선 경계 위의 5 m 는 왼쪽으로 들어가는 상향 세립이다. 본문의 예제·활동과는 다른 단면이다. 가로축의 칸은 φ 에 비례하지 않는다.</desc>
+<desc id="d-strat-2-graphic-log">높이 10 m 의 가상 단면. 세로축은 두께이고 아래가 오래된 쪽, 가로축은 입도이고 오른쪽이 굵다. φ 는 오른쪽으로 갈수록 작아진다. 아래 5 m 는 테두리가 위로 갈수록 오른쪽으로 나가는 상향 조립, 물결선 경계 위의 5 m 는 왼쪽으로 들어가는 상향 세립이다. 고수류 칸에서 화살촉이 하나면 흐름이 간 쪽, 둘이면 앞뒤를 모르는 줄(평행 엽층 층면의 박리 선구조)이다. 본문의 예제·활동과는 다른 단면이다. 가로축의 칸은 φ 에 비례하지 않는다.</desc>
 <defs>
 <pattern id="strat-2-graphic-log-sand" width="11" height="9" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r="1" style="fill:var(--fig-muted)"/><circle cx="8" cy="6.8" r="1" style="fill:var(--fig-muted)"/></pattern>
 <pattern id="strat-2-graphic-log-mud" width="16" height="9" patternUnits="userSpaceOnUse"><path d="M1 2.5h7M9 7h6" style="stroke:var(--fig-muted);stroke-width:1;fill:none"/></pattern>
@@ -146,8 +146,10 @@
 </g>
 <text x="486" y="302.2" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:700;paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">Sh</text>
 <text x="592" y="302.2" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">0</text>
-<line x1="526.84" y1="301.99" x2="546.39" y2="294.87" style="stroke:var(--fig-blue);stroke-width:2.4"/>
+<line x1="535.3" y1="298.91" x2="546.39" y2="294.87" style="stroke:var(--fig-blue);stroke-width:2.4"/>
 <polygon points="553.16,292.41 543.41,291.94 545.99,299.04" style="fill:var(--fig-blue);stroke:none"/>
+<line x1="544.7" y1="295.49" x2="533.61" y2="299.53" style="stroke:var(--fig-blue);stroke-width:2.4"/>
+<polygon points="526.84,301.99 536.59,302.46 534.01,295.36" style="fill:var(--fig-blue);stroke:none"/>
 <line x1="374.5" y1="272" x2="374.5" y2="322.4" style="stroke:var(--fig-ink);stroke-width:2.4"/>
 <path d="M262 196.4 L399.5 196.4 L399.5 272 L262 272 Z" style="fill:var(--fig-soft-amber);stroke:none"/><path d="M262 196.4 L399.5 196.4 L399.5 272 L262 272 Z" style="fill:url(#strat-2-graphic-log-sand);stroke:none;stroke-width:1.2"/>
 <clipPath id="strat-2-graphic-log-c5"><path d="M262 196.4 L399.5 196.4 L399.5 272 L262 272 Z"/></clipPath>
@@ -420,6 +422,8 @@
 <text x="662" y="268" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-muted);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">빈칸으로 두고</text>
 <text x="662" y="286" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-muted);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">따로 적는다</text>
 <text x="540" y="502" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-blue);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">↑ 북</text>
+<text x="480" y="526" text-anchor="start" style="font-size:12.5px;fill:var(--fig-blue);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">화살촉 하나: 흐름이 간 쪽</text>
+<text x="480" y="544" text-anchor="start" style="font-size:12.5px;fill:var(--fig-blue);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">화살촉 둘: 줄만 안다(박리 선구조)</text>
 <text x="14" y="46" text-anchor="start" style="font-size:14.5px;fill:var(--fig-ink);font-weight:700;paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">기호 풀이</text>
 <path d="M14 62 L62 62 L62 90 L14 90 Z" style="fill:var(--fig-soft-amber);stroke:none"/><path d="M14 62 L62 62 L62 90 L14 90 Z" style="fill:url(#strat-2-graphic-log-sand);stroke:none;stroke-width:1.2"/>
 <clipPath id="strat-2-graphic-log-c9"><path d="M14 62 L62 62 L62 90 L14 90 Z"/></clipPath>

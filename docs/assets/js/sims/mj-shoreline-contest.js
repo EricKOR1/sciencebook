@@ -26,7 +26,7 @@ Sims.register('mj-shoreline-contest', {
       return x < 0 ? 'F' : 'N';
     }
     function num(v, d) { var s = v.toFixed(d); if (+s === 0) s = s.replace('-', ''); return s.replace('-', '−'); }
-    function tf(t) { return num(t, st.T >= 0.95 ? 2 : 3); }
+    function tf(t) { return num(t, st.T >= 1.95 ? 2 : 3); }
 
     var cv = api.canvas({
       aspect: function (w) { return w < 560 ? 1.5 : 0.86; },
@@ -80,7 +80,7 @@ Sims.register('mj-shoreline-contest', {
       ln([[L, gy(0)], [Rr, gy(0)]], t.figMuted, 1.2); ln([[L, gy(st.S)], [Rr, gy(st.S)]], t.figAmber, 2.4);
       var p = []; for (i = 0; i <= 200; i++) p.push([gx(T * i / 200), gy(A(T * i / 200))]);
       ln(p, t.figGreen, 2.8);
-      var raw = (hi - lo) / 4, mag = Math.pow(10, Math.floor(Math.log(raw) / Math.LN10)), stp = [1, 2, 5, 10].map(function (q) { return q * mag; }).filter(function (q) { return q >= raw; })[0];
+      var raw = (hi - lo) / 5, mag = Math.pow(10, Math.floor(Math.log(raw) / Math.LN10)), stp = [1, 2, 5, 10].map(function (q) { return q * mag; }).filter(function (q) { return q >= raw; })[0];
       for (var v = Math.ceil(lo / stp) * stp; v <= hi; v += stp) { ln([[L - 4, gy(v)], [L, gy(v)]], t.figInk, 1); lab(num(v, 0), L - 7, gy(v), t.figInk, 'right', false, 11); }
       lab('속도 (m/백만 년)', L - 40, 14, t.figInk); lab('A = dE/dt + B', Rr - 104, 14, t.figGreen, 'right', true); lab('S = ' + num(st.S, 0), Rr - 4, 14, t.figAmber, 'right', true);
       /* 띠 */
@@ -107,14 +107,14 @@ Sims.register('mj-shoreline-contest', {
       if (cs === -1) msg.push(Math.abs(st.B - st.S) < 1e-9 && st.a === 0 ? '해안선이 제자리에서 쌓인다(누적)' : 'A 가 S 를 넘지 못해 해침이 없다');
       else if (cs === 1) msg.push('A 가 늘 S 보다 커서 내내 해침이다');
       if (c0 === 1) msg.push('A 의 가장 작은 값 ' + (st.B - M() > 0 ? '+' : '') + num(st.B - M(), 1) + ' — 순차 경계가 없다'); else if (c0 === -1) msg.push('A 가 늘 0 이하라 상대 해수면이 오르지 않는다');
-      if (both) msg.push('해침과 강제 해퇴가 모두 있다');
+      if (both) msg.push('해침과 강제 해퇴가 모두 있다'); else if (Array.isArray(c0)) msg.push('강제 해퇴는 있다'); else if (Array.isArray(cs)) msg.push('해침은 있다');
       if (small) msg.forEach(function (s, q) { lab(s, 12, ym - 6 + q * 16, t.figInk, 'left', true, 12); }); else lab(msg.join(' · '), L, ym, t.figInk, 'left', true, 13);
       /* 2단: 단면 */
       var s1 = ym + (small ? 44 : 26), s2 = h - 30, xs = [], n = 0;
       for (i = 0; i <= 200; i++) xs.push(X(T * i / 200));
       var xl = Math.min.apply(null, xs), xr = Math.max.apply(null, xs), Rm = -1e9; for (i = 0; i <= 200; i++) Rm = Math.max(Rm, R(T * i / 200));
       var sp = Math.max(xr - xl, 1.5 * (Rm - Math.min(0, R(T))) / st.m / 1000 * 0.4, 2 / 1000 / st.m); xl -= sp * 0.3; xr += sp * 0.3;
-      var K = st.m * 1000, z0 = -K * xr, z1 = Math.max(Rm, -K * xl, st.S * T - K * xr) * 1.0; z1 += (z1 - z0) * 0.06; z0 -= (z1 - z0) * 0.04;
+      var K = st.m * 1000, z0 = -K * xr, z1 = Math.max(Rm, -K * xl, st.S * T - K * xr) * 1.0; z1 += (z1 - z0) * 0.14; z0 -= (z1 - z0) * 0.04;
       var px = function (q) { return 12 + (q - xl) / (xr - xl) * (w - 24); }, py = function (z) { return s2 - (z - z0) / (z1 - z0) * (s2 - s1); };
       ctx.save(); ctx.beginPath(); ctx.rect(12, s1, w - 24, s2 - s1); ctx.clip(); ctx.fillStyle = t.figPanel; ctx.fillRect(12, s1, w - 24, s2 - s1);
       var NX = 240, gxk = [], sf = []; for (j = 0; j <= NX; j++) { gxk.push(xl + (xr - xl) * j / NX); sf.push(-K * gxk[j]); }
