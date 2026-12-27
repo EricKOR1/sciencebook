@@ -1,10 +1,11 @@
 /* 광물·암석학 8 — AFM 도표에서 변성도를 올려 가며 광물 조합 읽기 */
 Sims.register('mj-afm-tieline-explorer', {
   title: 'AFM 도표 읽기 — 묶인 선과 세 상 삼각형',
-  caption: '삼각형 위를 눌러(또는 두 조절대로) 전암 조성점을 찍고 온도를 올려 보자. 온도가 오르면 Fe–Mg 고용체의 조성점이 Mg 쪽으로 옮겨 가고, 묶인 선이 다시 그려지며 세 상 삼각형의 목록이 바뀐다. 약 565 ℃에서 석류석–녹니석 묶인 선과 십자석–흑운모 묶인 선이 뒤집히며 네 상 사각형이 잠깐 나타난다(불연속 반응). Fe 쪽과 Mg 쪽에 각각 점을 찍어 보면 같은 온도에서도 조합이 다르다. 석영·백운모·유체는 과잉 상으로 보았고, A 꼭짓점은 줄곧 알루미늄 규산염으로 두었다. 조성점의 Mg#와 상의 출현·소멸 온도는 설명을 위한 모형 값이며, 읽은 비율은 투영한 성분의 비율이지 부피 모드가 아니다.',
+  caption: '삼각형 위를 눌러(또는 두 조절대로) 전암 조성점을 찍고 온도를 올려 보자. 처음 찍혀 있는 점은 예제 1의 시료(A = 0.33, Mg# = 0.40)다. 온도가 오르면 Fe–Mg 고용체의 조성점이 Mg 쪽으로 옮겨 가고, 묶인 선이 다시 그려지며 세 상 삼각형의 목록이 바뀐다. 500 ℃에서 석류석이, 560 ℃에서 십자석이 나타난다. 십자석이 나온 직후에는 석류석–녹니석 묶인 선이 아직 남아 있다가, 약 565 ℃(563~567 ℃)에서 십자석–흑운모 묶인 선과 뒤집히며 네 상 사각형이 잠깐 나타난다(불연속 반응). 600 ℃에서는 십자석과 녹니석이 사라진다. Fe 쪽과 Mg 쪽에 각각 점을 찍어 보면 같은 온도에서도 조합이 다르다. 석영·백운모·유체는 과잉 상으로 보았고, A 꼭짓점은 줄곧 알루미늄 규산염으로 두었다(이름은 분대에 따라 남정석·규선석으로 바뀐다). 조성점의 Mg#와 상의 출현·소멸 온도는 설명을 위한 모형 값이어서 본문 그림의 고정된 조성점과 조금 다르며, 읽은 비율은 투영한 성분의 비율이지 부피 모드가 아니다.',
   init: function (api) {
-    var T_FLIP = 565, FLIP_W = 3, T_GRT = 500, T_ST_OUT = 655;
-    var state = { T: 515, A: 0.52, mg: 0.26 };
+    /* 분대 경계는 본문 ② 의 분대 표와 같다: 석류석 500, 십자석 560, 남정석 600, 규선석 650 ℃ */
+    var T_FLIP = 565, FLIP_W = 2, T_GRT = 500, T_ST_IN = 560, T_ST_OUT = 600, T_SIL = 650;
+    var state = { T: 540, A: 0.33, mg: 0.40 };   /* 처음 점 = 예제 1 의 시료 */
 
     var cv = api.canvas({
       aspect: function (w) { return w < 620 ? 1.30 : 0.60; },
@@ -18,7 +19,7 @@ Sims.register('mj-afm-tieline-explorer', {
     var rZone = api.readout('분대');
 
     api.slider({
-      id: 'mj-afm-t', label: '온도', min: 400, max: 700, step: 1, value: state.T,
+      id: 'mj-afm-t', label: '온도', min: 420, max: 700, step: 1, value: state.T,
       format: function (v) { return v.toFixed(0) + ' ℃'; },
       onInput: function (v) { state.T = v; upd(); },
     });
@@ -64,13 +65,21 @@ Sims.register('mj-afm-tieline-explorer', {
         return { phases: ['Als', 'Chl', 'Bt'], tris: [['Als', 'Chl', 'Bt']], quad: null,
           hull: ['Als', 'Bt', 'Chl'] };
       }
-      if (T < T_FLIP - FLIP_W) {
+      if (T < T_ST_IN) {
         return { phases: ['Als', 'Grt', 'Chl', 'Bt'],
           tris: [['Als', 'Grt', 'Chl'], ['Grt', 'Bt', 'Chl']], quad: null,
           hull: ['Als', 'Grt', 'Bt', 'Chl'] };
       }
+      if (T < T_FLIP - FLIP_W) {
+        /* 십자석이 나왔지만 석류석–녹니석 묶인 선이 아직 안정한 구간(본문 ④ 의 '반응 전') */
+        return { phases: ['Als', 'Grt', 'St', 'Chl', 'Bt'],
+          tris: [['St', 'Als', 'Grt'], ['St', 'Grt', 'Chl'], ['St', 'Chl', 'Als'], ['Grt', 'Bt', 'Chl']],
+          quad: null, hull: ['Als', 'Grt', 'Bt', 'Chl'] };
+      }
       if (T <= T_FLIP + FLIP_W) {
-        return { phases: ['Als', 'Grt', 'St', 'Chl', 'Bt'], tris: [],
+        /* 반응 중: 사각형 안의 조성만 네 상이 공존한다. 사각형 위쪽의 두 삼각형은 그대로다 */
+        return { phases: ['Als', 'Grt', 'St', 'Chl', 'Bt'],
+          tris: [['St', 'Als', 'Grt'], ['St', 'Chl', 'Als']],
           quad: ['St', 'Grt', 'Bt', 'Chl'], hull: ['Als', 'Grt', 'Bt', 'Chl'] };
       }
       if (T < T_ST_OUT) {
@@ -99,11 +108,18 @@ Sims.register('mj-afm-tieline-explorer', {
     }
 
     function zoneOf(T) {
-      if (T < 420) return '녹니석대';
       if (T < T_GRT) return '흑운모대';
-      if (T < T_FLIP) return '석류석대';
+      if (T < T_ST_IN) return '석류석대';
       if (T < T_ST_OUT) return '십자석대';
-      return '남정석·규선석대';
+      if (T < T_SIL) return '남정석대';
+      return '규선석대';
+    }
+    /* A 꼭짓점의 알루미늄 규산염은 분대에 따라 이름이 달라진다 */
+    function kor(n, T) {
+      if (n !== 'Als') return KOR[n];
+      if (T >= T_SIL) return '규선석';
+      if (T >= T_ST_OUT) return '남정석';
+      return KOR.Als;
     }
 
     /* ── 무게 중심(지렛대 규칙) ── */
@@ -128,9 +144,18 @@ Sims.register('mj-afm-tieline-explorer', {
       for (i = 0; i < top.tris.length; i++) {
         var t = top.tris[i];
         var w = bary(p, pt(t[0], T), pt(t[1], T), pt(t[2], T));
-        if (w && w[0] > -1e-9 && w[1] > -1e-9 && w[2] > -1e-9) return { tri: t, w: w, top: top };
+        if (w && w[0] > -1e-9 && w[1] > -1e-9 && w[2] > -1e-9) return { tri: t, w: w, top: top, inQuad: false };
       }
-      return { tri: null, w: null, top: top };
+      /* 반응 중에는 전암점이 사각형 안에 있을 때만 네 상이 공존한다 */
+      var inQuad = false;
+      if (top.quad) {
+        var q = top.quad, h1 = [q[0], q[1], q[2]], h2 = [q[0], q[2], q[3]];
+        [h1, h2].forEach(function (h) {
+          var ww = bary(p, pt(h[0], T), pt(h[1], T), pt(h[2], T));
+          if (ww && ww[0] > -1e-9 && ww[1] > -1e-9 && ww[2] > -1e-9) inQuad = true;
+        });
+      }
+      return { tri: null, w: null, top: top, inQuad: inQuad };
     }
 
     /* ── 화면 ── */
@@ -228,9 +253,21 @@ Sims.register('mj-afm-tieline-explorer', {
         }
       });
       if (top.quad) {
+        if (res.inQuad) {
+          ctx.save(); ctx.fillStyle = T.figSoftRed; ctx.globalAlpha = 0.95;
+          ctx.beginPath();
+          top.quad.forEach(function (n, i) {
+            var p = XY(g, pt(n, state.T));
+            if (i === 0) ctx.moveTo(p.x, p.y); else ctx.lineTo(p.x, p.y);
+          });
+          ctx.closePath(); ctx.fill(); ctx.restore();
+        }
         for (var i = 0; i < 4; i++) {
           line(XY(g, pt(top.quad[i], state.T)), XY(g, pt(top.quad[(i + 1) % 4], state.T)), T.figRed, 3.0);
         }
+        /* 뒤집히는 두 대각선(석류석–녹니석, 십자석–흑운모)을 점선으로 */
+        line(XY(g, pt(top.quad[1], state.T)), XY(g, pt(top.quad[3], state.T)), T.figRed, 1.4, [5, 4]);
+        line(XY(g, pt(top.quad[0], state.T)), XY(g, pt(top.quad[2], state.T)), T.figRed, 1.4, [5, 4]);
       }
       /* 광물 점 */
       var LBL = { Als: [12, 16, 'left'], St: [0, -13, 'center'], Grt: [-10, -9, 'right'],
@@ -243,7 +280,7 @@ Sims.register('mj-afm-tieline-explorer', {
         ctx.fillStyle = T.figInk;
         var o = LBL[n];
         ctx.textAlign = o[2];
-        ctx.fillText(KOR[n], p.x + o[0], p.y + o[1]);
+        ctx.fillText(kor(n, state.T), p.x + o[0], p.y + o[1]);
       });
       /* 전암점 */
       var bp = XY(g, bulk());
@@ -283,10 +320,10 @@ Sims.register('mj-afm-tieline-explorer', {
           ctx.fillStyle = T[COL[n]];
           ctx.beginPath(); ctx.arc(b.x + 20, y - 1, 4.5, 0, Math.PI * 2); ctx.fill();
           ctx.fillStyle = T.figInk;
-          ctx.fillText(KOR[n] + '   ' + (res.w[i] * 100).toFixed(1) + ' %', b.x + 30, y);
+          ctx.fillText(kor(n, state.T) + '   ' + (res.w[i] * 100).toFixed(1) + ' %', b.x + 30, y);
           y += lh;
         });
-      } else if (res.top.quad) {
+      } else if (res.inQuad) {
         ctx.fillStyle = T.figRed;
         ctx.fillText('네 상 공존 (사각형)', b.x + 12, y); y += lh;
         ctx.fillStyle = T.figInk;
@@ -295,7 +332,7 @@ Sims.register('mj-afm-tieline-explorer', {
         var e = outsideEdge(state.T, res.top);
         ctx.fillStyle = T.figMuted;
         ctx.fillText('삼각형 밖이다.', b.x + 12, y); y += lh;
-        ctx.fillText(e ? KOR[e.a] + '\u2013' + KOR[e.b] + ' 변 바깥' : 'A 나 Mg# 를 옮겨 보자',
+        ctx.fillText(e ? kor(e.a, state.T) + '\u2013' + kor(e.b, state.T) + ' 변 바깥' : 'A 나 Mg# 를 옮겨 보자',
           b.x + 12, y); y += lh;
       }
       ctx.restore();
@@ -305,23 +342,25 @@ Sims.register('mj-afm-tieline-explorer', {
       var res = solve(state.T);
       rZone.set(zoneOf(state.T));
       if (res.tri) {
-        rAsm.set(res.tri.map(function (n) { return KOR[n]; }).join(' + '));
+        rAsm.set(res.tri.map(function (n) { return kor(n, state.T); }).join(' + '));
         rMode.set(res.w.map(function (v) { return (v * 100).toFixed(1) + ' %'; }).join(' : '));
-      } else if (res.top.quad) {
+      } else if (res.inQuad) {
         rAsm.set('석류석 + 녹니석 + 십자석 + 흑운모 (네 상)');
         rMode.set('반응 중이라 정해지지 않는다');
       } else {
         var e = outsideEdge(state.T, res.top);
-        rAsm.set(e ? KOR[e.a] + '\u2013' + KOR[e.b] + ' 변 바깥 — 이 상들만으로는 만들 수 없는 조성'
+        rAsm.set(e ? kor(e.a, state.T) + '\u2013' + kor(e.b, state.T) + ' 변 바깥 — 이 상들만으로는 만들 수 없는 조성'
           : '이 모형의 삼각형 밖');
         rMode.set('—');
       }
-      if (Math.abs(state.T - T_FLIP) <= FLIP_W) {
+      if (res.inQuad) {
         rRxn.set('불연속 반응 — 묶인 선이 교차해 뒤집힌다');
-      } else if (res.tri && res.tri.indexOf('Als') < 0) {
-        rRxn.set('연속 반응 진행 중 — 삼각형이 Mg 쪽으로 걸어간다');
+      } else if (res.top.quad && res.tri) {
+        rRxn.set('불연속 반응 온도이지만 이 조성은 사각형 밖이라 조합이 그대로다');
+      } else if (res.tri && state.T >= T_ST_IN && state.T < T_FLIP - FLIP_W) {
+        rRxn.set('십자석이 나왔다 — 석류석\u2013녹니석 묶인 선은 아직 안정하다');
       } else if (res.tri) {
-        rRxn.set('알루미늄 규산염이 꼭짓점인 삼각형 — 조성이 묶여 있다');
+        rRxn.set('연속 반응 진행 중 — 삼각형이 Mg 쪽으로 걸어간다');
       } else {
         rRxn.set('—');
       }

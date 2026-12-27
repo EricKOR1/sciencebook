@@ -1,7 +1,7 @@
-/* 광물·암석학 3 — 알칼리 장석의 출발 용리: 모식 솔버스, 지렛대 규칙, 퍼사이트 판 */
+/* 광물·암석학 3 — 알칼리 장석의 출용: 모식 솔버스, 지렛대 규칙, 퍼사이트 판 */
 Sims.register('mj-feldspar-exsolution', {
-  title: '알칼리 장석의 출발 용리 — 솔버스와 지렛대 규칙',
-  caption: '벌크 조성과 확산이 멈춘 온도를 바꿔 보자. 온도의 수평선이 솔버스 안쪽을 지나면 두 교점이 갈라진 두 상의 조성이고, 벌크 조성에서 먼 쪽 선분의 길이가 그 상의 양에 비례한다. 수평선이 솔버스 위에 있거나 벌크 조성이 곡선 밖이면 한 상으로 남는다. 몰 비율 막대는 상태도와 같은 차례로 왼쪽 칸이 Na가 많은 상, 오른쪽 칸이 K가 많은 상이다. 결정 단면 모식은 양이 많은 상을 바탕으로, 적은 상을 판으로 그렸고 어느 쪽이 바탕인지는 그 아래에 적힌다 — K가 많은 쪽이 바탕이면 퍼사이트, Na가 많은 쪽이 바탕이면 안티퍼사이트다. 확산이 낮은 온도까지 이어졌을수록 판이 굵다. 솔버스는 건조한 조건의 임계점 약 660 ℃와 400 ℃의 Or 5·Or 95 를 지나게 그린 모식 곡선이며, 판의 굵기는 크기 순서만 보이는 정성적 표현이다. 판의 넓이 비는 두 상의 몰 부피가 같다고 본 값이다.',
+  title: '알칼리 장석의 출용 — 솔버스와 지렛대 규칙',
+  caption: '전체 조성과 확산이 멈춘 온도를 바꿔 보자. 온도의 수평선이 솔버스 안쪽을 지나면 두 교점이 갈라진 두 상의 조성이고, 전체 조성에서 먼 쪽 선분의 길이가 그 상의 양에 비례한다. 수평선이 솔버스 위에 있거나 전체 조성이 곡선 밖이면 한 상으로 남는다. 몰 비율 막대는 상태도와 같은 차례로 왼쪽 칸이 Na가 많은 상, 오른쪽 칸이 K가 많은 상이다. 결정 단면 모식은 양이 많은 상을 바탕으로, 적은 상을 판으로 그렸고 어느 쪽이 바탕인지는 그 아래에 적힌다 — K가 많은 쪽이 바탕이면 퍼사이트, Na가 많은 쪽이 바탕이면 안티퍼사이트다. 확산이 낮은 온도까지 이어졌을수록 판이 굵다. 솔버스는 건조한 조건의 임계점 약 660 ℃와 400 ℃의 Or 5·Or 95 를 지나게 그린 모식 곡선이며, 판의 굵기는 크기 순서만 보이는 정성적 표현이다. 판의 넓이 비는 두 상의 몰 부피가 같다고 본 값이다.',
   init: function (api) {
     var TC = 660, XC = 36, st = { x: 30, t: 500 };
 
@@ -12,7 +12,7 @@ Sims.register('mj-feldspar-exsolution', {
       return [XC - (55.79 * s - 22.36 * s * s - 0.43 * s * s * s),
               XC + (19.32 * s + 145.42 * s * s - 101.74 * s * s * s)];
     }
-    function solvusT(x) {                       // 벌크 조성에서의 솔버스 온도
+    function solvusT(x) {                       // 전체 조성에서의 솔버스 온도
       var lo = 300, hi = TC, L = limbs(lo);
       if (x <= L[0] || x >= L[1]) return null;
       for (var i = 0; i < 60; i++) {
@@ -35,10 +35,10 @@ Sims.register('mj-feldspar-exsolution', {
     var rS = api.readout('상태 ');
     var rA = api.readout('Na가 많은 상 ');
     var rB = api.readout('K가 많은 상 ');
-    var rT = api.readout('이 벌크의 솔버스 온도 ');
+    var rT = api.readout('이 조성의 솔버스 온도 ');
 
     var sx = api.slider({
-      id: 'mj-feldspar-exsolution-x', label: '벌크 조성', min: 0, max: 100, step: 1, value: st.x,
+      id: 'mj-feldspar-exsolution-x', label: '전체 조성', min: 0, max: 100, step: 1, value: st.x,
       format: function (v) { return 'Or ' + v.toFixed(0) + ' · Ab ' + (100 - v).toFixed(0); },
       onInput: function (v) { st.x = v; draw(); }
     });
@@ -75,7 +75,7 @@ Sims.register('mj-feldspar-exsolution', {
       var X = function (v) { return P.x + v / 100 * P.w; };
       var Y = function (t) { return P.y + P.h - (t - 300) / 600 * P.h; };
 
-      /* ── 상평형 도표 ── */
+      /* ── 상태도 ── */
       ctx.fillStyle = T.figPanel; ctx.fillRect(P.x, P.y, P.w, P.h);
       var i, L, pts = [];
       for (i = 80; i >= 0; i--) { var ta = TC - 360 * (i / 80) * (i / 80); L = limbs(ta) || [XC, XC]; pts.push([X(L[0]), Y(ta)]); }
@@ -97,7 +97,7 @@ Sims.register('mj-feldspar-exsolution', {
       txt(T, '한 상', P.x + P.w - 10, Y(870), T.figAccent, 'right', '600 13px ' + T.fontBody);
       txt(T, '두 상', X(47), Y(325), T.figViolet, 'center', '600 13px ' + T.fontBody);
 
-      /* 지금의 온도선과 벌크 조성선 */
+      /* 지금의 온도선과 전체 조성선 */
       ctx.setLineDash([5, 4]); ctx.lineWidth = 1.4;
       ctx.strokeStyle = T.figRed; ctx.beginPath(); ctx.moveTo(P.x, Y(st.t)); ctx.lineTo(P.x + P.w, Y(st.t)); ctx.stroke();
       ctx.strokeStyle = T.figGreen; ctx.beginPath(); ctx.moveTo(X(st.x), P.y); ctx.lineTo(X(st.x), P.y + P.h); ctx.stroke();
@@ -115,7 +115,7 @@ Sims.register('mj-feldspar-exsolution', {
         tag(T, 'Or ' + S.b.toFixed(0), X(S.b) + 8, ly, T.figAmber, X((S.a + S.b) / 2) + 2, P.x + P.w - 2);
       }
       dot(st.x, T.figGreen);
-      tag(T, '벌크 Or ' + st.x.toFixed(0), X(st.x), P.y + 12, T.figGreen, P.x + 2, P.x + P.w - 50);
+      tag(T, '전체 Or ' + st.x.toFixed(0), X(st.x), P.y + 12, T.figGreen, P.x + 2, P.x + P.w - 50);
 
       /* ── 몰 비율 막대 ── */
       var fk = S.one ? null : S.fk;
