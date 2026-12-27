@@ -20,7 +20,7 @@ Sims.register('mj-rayleigh-convection', {
     var s3 = api.slider({ id: ID + '-eta', label: '점도 η', min: 19, max: 25, step: 0.1, value: st.e, format: function (v) { return sci(Math.pow(10, v)) + ' Pa·s'; }, onInput: function (v) { st.e = v; draw(); } });
     var g = api.group();
     function pre(a, b, c) { s1.set(a); s2.set(b); s3.set(c); }
-    api.button('맨틀 전체', function () { pre(2500, 200, 22); }, { parent: g, primary: true });
+    api.button('맨틀 전체', function () { pre(2500, 200, 22); }, { parent: g });
     api.button('10 km 층', function () { pre(2500, 0, 22); }, { parent: g });
     function draw() {
       var T = api.tokens(), w = cv.w, h = cv.h, sm = w < 560, d = dkm(st.n), o = calc(st.dT, d, Math.pow(10, st.e)), i, j;

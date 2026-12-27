@@ -77,7 +77,7 @@ Sims.register('mj-cooling-ocean-plate', {
       lab('막대 자리의 온도 단면', P.x, P.y - 32, 'left', null, true); lab('세로: 해저면 아래 깊이 (km)', P.x, P.y - 14, 'left', T.figMuted);
       ctx.fillStyle = T.figPanel; ctx.fillRect(P.x, P.y, P.w, P.h);
       [0, 50, 100, 150].forEach(function (z) { ln(P.x, py(z), P.x + P.w, py(z), T.figLine, 0.5); lab(String(z), P.x - 7, py(z), 'right', T.figMuted, false, 11); });
-      [0, 500, 1000, 1500].forEach(function (t) { ln(px(t), P.y, px(t), P.y + P.h, T.figLine, 0.5); lab(String(t), px(t), P.y + P.h + 13, 'center', T.figMuted, false, 11); });
+      [0, 500, 1000, 1500].forEach(function (t) { ln(px(t), P.y, px(t), P.y + P.h, T.figLine, 0.5); lab(String(t), t === 1500 ? cv.w - 1 : px(t), P.y + P.h + 13, t === 1500 ? 'right' : 'center', T.figMuted, false, 11); });
       lab('온도 (℃)', P.x + P.w / 2, P.y + P.h + 30, 'center');
       ln(px(st.Tm), P.y, px(st.Tm), P.y + P.h, T.figMuted, 1.2, [2, 3]);
       var zs = []; for (i = 0; i <= 170; i++) zs.push(i);

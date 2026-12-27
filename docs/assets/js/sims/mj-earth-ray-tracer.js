@@ -2,7 +2,7 @@
 Sims.register('mj-earth-ray-tracer', {
   title: '지구 속 파선 추적과 주시 곡선 — 떠나는 각 하나가 점 하나',
   caption: '파의 종류를 고르고 「떠나는 각」을 끌어 보자. 세로 선 p 와 r/V 곡선이 만나는 깊이에서 파선이 되돌고, 주시 곡선 위의 점에서 그은 접선의 기울기가 그 p 와 같다. 「파선 다발」을 켜고 핵의 반지름과 외핵의 속도를 바꾸면 그림자대의 두 끝이 어떻게 움직이는지, 외핵을 고체로 바꾸면 핵에 닿은 S파가 어떻게 되는지 견주어 볼 수 있다. '
-    + '속도는 모형 PREM 의 다항식에서 지각을 뺀 것이고 깊이로만 변한다. 핵의 크기를 바꾸면 맨틀과 외핵의 식을 그대로 늘여 쓰며, 고체 외핵의 S파 속도는 P파의 절반으로 둔 가정이다. 파선만 셈하므로 회절파와 진폭은 나오지 않고, 저마다의 파가 실제로 뚜렷한지는 말하지 않는다.',
+    + '속도는 모형 PREM 의 다항식에서 느린 지각을 뺀 것이고 깊이로만 변한다. 그래서 본문의 주시표보다 P 는 약 2초, S 는 약 4초 이르다. 핵의 크기를 바꾸면 맨틀과 외핵의 식을 그대로 늘여 쓰며, 고체 외핵의 S파 속도는 P파의 절반으로 둔 가정이다. 파선만 셈하므로 회절파와 진폭은 나오지 않고(그래서 그림자대의 두 끝도 기록에서 읽은 값과 몇 도 다르다), 저마다의 파가 실제로 뚜렷한지는 말하지 않는다.',
   init: function (api) {
     var ID = 'mj-earth-ray-tracer', R = 6371, RI = 1221.5, D = 180 / Math.PI;
     // PREM 다항식(x = r/R). [바깥 반지름, V_P, V_S]
@@ -73,7 +73,7 @@ Sims.register('mj-earth-ray-tracer', {
     }
     /* ── 조작 ── */
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 3.05 : 0.8; }, label: '왼쪽은 지구 단면의 파선, 오른쪽 위는 속도와 r/V 의 깊이 곡선, 오른쪽 아래는 각거리에 대한 주시 곡선이다.' }), ctx = cv.ctx;
-    var oI = api.readout('떠나는 각 '), oP = api.readout('p '), oR = api.readout('되도는 깊이 '), oD = api.readout('닿는 각거리 Δ '), oT = api.readout('주시 T '), oS = api.readout('접선의 기울기 '), oE = api.readout('핵을 스치는 P·S 의 각거리 '), oK = api.readout('PKP 가 닿는 가장 가까운 각거리 '), oZ = api.readout('P파 그림자대 ');
+    var oI = api.readout('떠나는 각 '), oP = api.readout('p '), oR = api.readout('되도는 깊이 '), oD = api.readout('닿는 각거리 Δ '), oT = api.readout('주시 T '), oS = api.readout('접선의 기울기 '), oE = api.readout('핵을 스치는 P·S 의 각거리 '), oK = api.readout('PKP 가 닿는 가장 가까운 각거리 '), oZ = api.readout('P파 그림자대(파선만 셈한 것) ');
     var g1 = api.group(), pb = {};
     Object.keys(PH).forEach(function (k) { pb[k] = api.button(k, function () { st.ph = k; fitAngle(true); draw(); }, { toggle: true, pressed: k === 'P', parent: g1 }); });
     var sI = api.slider({ id: ID + '-i', label: '떠나는 각(아래로 곧장이 0°)', min: 0, max: 1000, step: 1, value: 400, format: function () { return st.i0.toFixed(1) + '°'; }, onInput: function (v) { if (lock) return; var a = lim(); st.i0 = a[0] + (a[1] - a[0]) * v / 1000; sI.input.parentNode.querySelector('output').textContent = st.i0.toFixed(1) + '°'; draw(); } });
@@ -82,7 +82,7 @@ Sims.register('mj-earth-ray-tracer', {
     var g2 = api.group();
     var bF = api.button('파선 다발', function () { st.fan = !st.fan; draw(); }, { toggle: true, pressed: false, parent: g2 });
     var bS = api.button('외핵을 고체로', function () { st.solid = !st.solid; change(); }, { toggle: true, pressed: false, parent: g2 });
-    api.button('처음으로', function () { st.rc = 3480; st.k = 1; st.solid = false; st.fan = false; st.ph = 'P'; lock = true; sC.set(3480); sK.set(1); lock = false; build(); st.i0 = 26; fitAngle(false); draw(); }, { primary: true, parent: g2 });
+    api.button('처음으로', function () { st.rc = 3480; st.k = 1; st.solid = false; st.fan = false; st.ph = 'P'; lock = true; sC.set(3480); sK.set(1); lock = false; build(); fitAngle(true); draw(); }, { primary: true, parent: g2 });
     function v0(ph) { return ph[0] === 'S' ? M.sh.mS[0][2](R) : M.sh.mP[0][2](R); }
     function lim() { var q = range(st.ph), v = v0(st.ph), w = (q[1] - q[0]) * 2e-5; if (q[1] <= q[0]) return [0, 0]; return [Math.asin(Math.min(1, (q[0] + w) * v / R)) * D, Math.asin(Math.min(1, (q[1] - w) * v / R)) * D]; }
     function fitAngle(mid) { var a = lim(); if (mid) st.i0 = a[0] + (a[1] - a[0]) * (st.ph === 'P' || st.ph === 'S' ? 0.18 : 0.5); st.i0 = Math.max(a[0], Math.min(a[1], st.i0)); lock = true; sI.set(a[1] > a[0] ? (st.i0 - a[0]) / (a[1] - a[0]) * 1000 : 0); lock = false; }
@@ -130,7 +130,7 @@ Sims.register('mj-earth-ray-tracer', {
       box(X0, y0, Wv, H); box(X1, y0, Wv, H);
       var zmax = ph[0] === 'S' ? 1500 : 900, vx = function (q) { return X0 + q / 18 * Wv; }, zx = function (q) { return X1 + Math.min(q / zmax, 1) * Wv; };
       lab('속도 V (km/s)', X0 + Wv / 2, y0 - 26, 'center', null, true); lab('r/V (s)', X1 + Wv / 2, y0 - 26, 'center', null, true);
-      [0, 6, 12, 18].forEach(function (q) { lab(String(q), vx(q), y0 - 10, 'center', T.figMuted, false, 11); }); for (a = 0; a <= zmax; a += zmax / 3) lab(String(Math.round(a)), X1 + a / zmax * Wv, y0 - 10, 'center', T.figMuted, false, 11);
+      [0, 6, 12, 18].forEach(function (q) { lab(String(q), vx(q), y0 - 10, 'center', T.figMuted, false, 11); }); for (a = 0; a <= zmax; a += zmax / 3) lab(String(Math.round(a)), Math.min(X1 + a / zmax * Wv, w - 16), y0 - 10, 'center', T.figMuted, false, 11);
       [0, 2000, 4000, 6000].forEach(function (z) { poly([[X0 - 4, y0 + z / R * H], [X0, y0 + z / R * H]], T.figInk, 1); lab(String(z), X0 - 6, y0 + z / R * H, 'right', T.figMuted, false, 11); });
       lab('깊이 (km)', X0 - 38, y0 + H + 13, 'left', T.figMuted, false, 11);
       [st.rc, RI].forEach(function (r) { poly([[X0, zy(r)], [X0 + Wv, zy(r)]], T.figMuted, 1, [3, 3]); poly([[X1, zy(r)], [X1 + Wv, zy(r)]], T.figMuted, 1, [3, 3]); });
@@ -153,7 +153,7 @@ Sims.register('mj-earth-ray-tracer', {
       curve(ph, 3.2, ph[0] === 'S' ? cS : cP);
       var slope = null;
       if (ry) {
-        var q = range(ph), e = (q[1] - q[0]) * 1e-4, A = trace(ph, Math.max(q[0] + e * 0.01, p - e)), B = trace(ph, Math.min(q[1] - e * 0.01, p + e)), dd = fold(ry.d), sg = ry.d > 180 ? -1 : 1; if (A && B && Math.abs(A.d - B.d) > 1e-7) slope = (A.t - B.t) / (A.d - B.d);
+        var q = range(ph), e = (q[1] - q[0]) * 1e-4, A = trace(ph, Math.max(q[0] + e * 0.01, p - e), true), B = trace(ph, Math.min(q[1] - e * 0.01, p + e), true), dd = fold(ry.d), sg = ry.d > 180 ? -1 : 1; if (A && B && Math.abs(A.d - B.d) > 1e-7) slope = (A.t - B.t) / (A.d - B.d);
         if (slope !== null) poly([[tx(dd - 28), ty(ry.t - 28 * slope * sg)], [tx(dd + 28), ty(ry.t + 28 * slope * sg)]], T.figRed, 2);
         ctx.beginPath(); ctx.arc(tx(dd), ty(ry.t), 5, 0, 6.2832); ctx.fillStyle = T.figRed; ctx.fill(); ctx.strokeStyle = T.figInk; ctx.lineWidth = 1; ctx.stroke();
       }

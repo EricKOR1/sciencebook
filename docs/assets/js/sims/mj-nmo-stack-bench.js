@@ -16,7 +16,14 @@
   }
   /* 겹쌓은 진폭: T0 앞 0.1 s ~ 뒤 0.4 s 의 창에서 가장 큰 절댓값 */
   function peak(ev, f, xs, Vc, T0, noise, amp, dt) {
-    var m = 0; for (var t = T0 - WIN0; t <= T0 + WIN1 + 1e-9; t += dt || 0.001) m = Math.max(m, Math.abs(stack(ev, f, xs, Vc, t, noise, amp))); return m;
+    /* 봉우리가 표본 사이에 놓여도 낮게 읽지 않도록 이웃한 세 점에 포물선을 맞춘다 */
+    var h = Math.min(dt || 0.001, 0.1 / f), n = Math.round((WIN0 + WIN1) / h), m = 0, p = 0, q = 0; h = (WIN0 + WIN1) / n;
+    for (var i = 0; i <= n; i++) {
+      var s = stack(ev, f, xs, Vc, T0 - WIN0 + i * h, noise, amp), c = p - 2 * q + s; m = Math.max(m, Math.abs(s));
+      if (i > 1 && (q - p) * (s - q) < 0 && c) m = Math.max(m, Math.abs(q - (s - p) * (s - p) / (8 * c)));
+      p = q; q = s;
+    }
+    return m;
   }
   function lerp(a, t) { var u = t / DT, i = Math.floor(u); return i < 0 || i + 1 >= a.length ? 0 : a[i] + (u - i) * (a[i + 1] - a[i]); }
   /* 표준 편차 1 의 잡음(파형과 같은 주파수 띠). 씨앗이 정해져 있어 늘 같은 잡음이다 */
