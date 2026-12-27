@@ -498,7 +498,7 @@ CI 조성에서 Al 0.86 wt%, Ca 0.925 wt%, Ti 0.044 wt% 만 산화물($\mathrm{A
 | $2\mathrm{Mn}\to2\mathrm{MnO}$ | −580 | 〃 |
 | $2\mathrm{Fe}\to2\mathrm{FeO}$ | −360 | **기준** |
 | $2\mathrm{Co}\to2\mathrm{CoO}$ | −280 | 산소를 빼앗기고 금속으로 남는다 |
-| $2\mathrm{Ni}\to2\mathrm{NiO}$ | −250 | 〃 |
+| $2\mathrm{Ni}\to2\mathrm{NiO}$ | −240 | 〃 |
 | $4\mathrm{Cu}\to2\mathrm{Cu_2O}$ | −150 | 〃 |
 
 지구에서는 **철이 경계선**이다. 철보다 산소를 좋아하는 원소는 친석, 덜 좋아하는 원소는 친철(또는 친황)이 된다. 철 자신은 산소가 돌아온 만큼만 산화되어 맨틀로 가고 나머지는 핵이 되었다.
@@ -510,7 +510,7 @@ CI 조성에서 Al 0.86 wt%, Ca 0.925 wt%, Ti 0.044 wt% 만 산화물($\mathrm{A
 <details>
 <summary>풀이</summary>
 
-**(1)** $2\mathrm{Mn}+2\mathrm{NiO}\to2\mathrm{MnO}+2\mathrm{Ni}$ 의 $\Delta G^\circ = -580-(-250) = -330\ \mathrm{kJ}$ 로 음이다. 망가니즈가 니켈의 산소를 빼앗는다.
+**(1)** $2\mathrm{Mn}+2\mathrm{NiO}\to2\mathrm{MnO}+2\mathrm{Ni}$ 의 $\Delta G^\circ = -580-(-240) = -340\ \mathrm{kJ}$ 로 음이다. 망가니즈가 니켈의 산소를 빼앗는다.
 
 **(2)** Al: $-840$ 은 철의 $-360$ 보다 훨씬 낮으므로 산화물로 남아 규산염에 들어간다(친석). Ni: $\mathrm{NiO}$ 의 산소를 철이 빼앗아 금속이 된다(친철).
 
