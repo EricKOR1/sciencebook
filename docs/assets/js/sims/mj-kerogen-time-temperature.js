@@ -64,7 +64,7 @@ Sims.register('mj-kerogen-time-temperature', {
       [0.1, 0.5, 0.9].forEach(function (v) {
         var x, y; if (c.a >= v) { for (i = 1; i <= c.is; i++) if (c.tr[i] >= v) break; var T = T0 + (i - 1 + (v - c.tr[i - 1]) / (c.tr[i] - c.tr[i - 1])) * dT; x = (T - T0) / st.h; y = T; }
         else if (c.z >= v) { var a = 0, b = st.hold; for (i = 0; i < 40; i++) { var m = (a + b) / 2; if (c.held(m) < v) a = m; else b = m; } x = th + b; y = st.stop; } else return;
-        dot(bx(x), by(y), 4.5, t.figPaper); var fl = y < st.stop - 0.01; tx('TR ' + v, bx(x) + (fl ? 9 : 0), by(y) + (fl ? 9 : -14), t.figInk, fl && bx(x) + 55 > B.L + pW ? 'right' : fl ? 'left' : 'center', false, 11);
+        dot(bx(x), by(y), 4.5, t.figPaper); var fl = y < st.stop - 0.01; var lf = fl && bx(x) + 55 > B.L + pW; tx('TR ' + v, bx(x) + (lf ? -9 : fl ? 9 : 0), by(y) + (lf ? -9 : fl ? 9 : -14), t.figInk, lf ? 'right' : fl ? 'left' : 'center', false, 11);
       });
       dot(bx(end), by(st.stop), 5, t.figRed);
       /* 오른쪽: 전환율 */
