@@ -19,7 +19,7 @@ Sims.register('mj-platform-drowning', {
       var h = st.h0, th = 0, H = [h], S = [0], hit = st.h0 <= 0 && st.r < P(0) ? 0 : null, i;
       for (i = 1; i <= TM / DT; i++) {
         var a = (st.r - P(h)) / 1000, hm = Math.max(0, h + a * DT / 2), d = (st.r - P(hm)) / 1000 * DT, n = h + d;
-        if (n <= 0) { n = 0; if (hit === null) hit = i * DT; }
+        if (n <= 0) { if (hit === null) hit = (i - 1 + h / Math.max(h - n, 1e-9)) * DT; n = 0; }
         th += st.r / 1000 * DT - (n - h); h = n; H.push(h); S.push(th);
       }
       tr = { H: H, S: S, hit: hit, hs: threshold() };
@@ -134,7 +134,7 @@ Sims.register('mj-platform-drowning', {
         if (hn > 9) txt('물 깊이 ' + hn.toFixed(1) + ' m', c, Y(C, hn / 2), 'center'); else if (hn < 0.05) txt('꼭대기가 수면에 있다', c, Y(C, 0) + 12 , 'center', t.figInk, false, true);
         if (hn + sn < HM - 8) txt('처음 바닥', c, Y(C, hn + sn) + 11, 'center');
       }
-      ctx.save(); ctx.translate(9, (A.y0 + A.y1) / 2); ctx.rotate(-Math.PI / 2); txt('수심 (m)', 0, 0, 'center', t.figInk, false, false); ctx.restore();
+      ctx.save(); ctx.translate(9, Y(A, 30)); ctx.rotate(-Math.PI / 2); txt('수심 (m)', 0, 0, 'center', t.figInk, false, false); ctx.restore();
       txt(small ? '빛 하나로 정한 모형 — 시동 지연·옆 이동은 없다' : '빛 하나로 정한 간단한 모형이다 — 시동 지연·옆으로의 이동·진흙의 매몰은 넣지 않았다. 점선은 빛 1 % 깊이, 파선은 익사 문턱', w / 2, h - 10, 'center', t.figMuted, false, false);
 
       rH.set(hs === null ? '없음 (r ≥ P_m)' : hs === Infinity ? '없음 (r = 0)' : hs.toFixed(1) + ' m' + (hs > HM ? ' (축 밖)' : ''));

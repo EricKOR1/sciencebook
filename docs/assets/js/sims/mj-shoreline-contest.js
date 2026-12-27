@@ -1,7 +1,7 @@
 /* 퇴적·층서학 6 해안선 겨루기(⑥): 수용 공간이 생기는 속도 A 와 공급 S 를 견주어 해안선·쌓임·면의 때를 셈한다 */
 Sims.register('mj-shoreline-contest', {
   title: '해안선 겨루기 — 자리가 생기는 속도 A 와 채우는 속도 S',
-  caption: '위 그래프에서 A 곡선이 S 선을 내려가며 지나는 때가 최대 범람면이다. 시간을 옮기거나 재생해 그때 해안선이 어느 쪽으로 가는지 아래 단면에서 확인해 보자. 처음 값은 예제 6 이다. 침강 B 를 80 으로 올리면 순차 경계가, 공급 S 를 103 이상으로 올리면 해침이 사라진다. ' +
+  caption: '위 그래프에서 A 곡선이 S 선을 내려가며 지나는 때가 최대 범람면이다. 시간을 옮기거나 재생해 그때 해안선이 어느 쪽으로 가는지 아래 단면에서 확인해 보자. 처음 값은 예제 6 이다. 침강 B 만 크게 올릴 때와 공급 S 만 크게 올릴 때 띠에서 각각 무엇이 사라지는지 보자. ' +
     '단순화: E = a sin(2πt/T), A = dE/dt + B, 해안선의 속도 (S − A)/tanα 만 셈했다. 경사는 어디서나 같고 바다 밑에는 고르게 S 로 쌓이며, 드러난 땅의 깎임·압밀·심해로 비켜 간 퇴적물은 넣지 않았다.',
   init: function (api) {
     var ID = 'mj-shoreline-contest', PI2 = Math.PI * 2;
@@ -141,7 +141,7 @@ Sims.register('mj-shoreline-contest', {
       var sgn = Math.abs(st.S - A(st.t)) < 0.05 ? 0 : (st.S > A(st.t) ? 1 : -1);
       if (sgn) { var ax = px(xn) + sgn * 12, bx = px(xn) + sgn * 44, ay = py(rn) - 14; ln([[ax, ay], [bx - sgn * 7, ay]], t.figInk, 2.6); ctx.beginPath(); ctx.moveTo(bx, ay); ctx.lineTo(bx - sgn * 10, ay - 5); ctx.lineTo(bx - sgn * 10, ay + 5); ctx.closePath(); ctx.fillStyle = t.figInk; ctx.fill(); }
       ctx.restore(); ln([[12, s1], [w - 12, s1], [w - 12, s2], [12, s2], [12, s1]], t.figLine, 1);
-      lab('육지', 18, s2 - 12, t.figInk); lab('바다', w - 18, s1 + 12, t.figInk, 'right'); lab('굵은 선: 지나간 해안선(빈 동그라미에서 시작)', 18, h - 12, t.figInk, 'left', false, small ? 11 : 12);
+      lab('육지', 18, s2 - 12, t.figInk); lab('바다', w - 18, Math.min(py(rn) + 11, s2 - 36), t.figInk, 'right'); lab('굵은 선: 지나간 해안선(빈 동그라미에서 시작)', 18, h - 12, t.figInk, 'left', false, small ? 11 : 12);
       var ex = ((s2 - s1) / (z1 - z0)) / ((w - 24) / (xr - xl) / 1000), kmr = (xr - xl) / 4, mg = Math.pow(10, Math.floor(Math.log(kmr) / Math.LN10)), km = kmr >= 5 * mg ? 5 * mg : kmr >= 2 * mg ? 2 * mg : mg;
       var bx1 = w - 18 - km / (xr - xl) * (w - 24); ln([[bx1, s2 - 12], [w - 18, s2 - 12]], t.figInk, 2); lab(+km.toPrecision(1) + ' km', (bx1 + w - 18) / 2, s2 - 22, t.figInk, 'center', false, 11);
       lab('세로 과장 약 ' + (+ex.toPrecision(2)) + '배', w - 14, h - 12, t.figMuted, 'right', false, small ? 11 : 12);
@@ -153,7 +153,7 @@ Sims.register('mj-shoreline-contest', {
       rM.set(Array.isArray(cs) ? tf(cs[0]) + un : '없음'); rT.set(Array.isArray(cs) ? tf(cs[1]) + un : '없음');
       rF.set(Array.isArray(c0) ? tf(c0[0]) + un : '없음'); rL.set(Array.isArray(c0) ? tf(c0[1]) + un : '없음');
       rD.set(Array.isArray(c0) ? num(R(c0[0]) - R(c0[1]), R(c0[0]) - R(c0[1]) < 1 ? 2 : 1) + ' m' : c0 === 1 ? '없음' : '내내 내림');
-      if (Array.isArray(cs)) { var d = (T / 4 - cs[0]) * 1e6, ab = Math.abs(d); rG.set(ab < 1 ? '같은 때' : (ab >= 1e4 ? num(ab / 1e4, 1) + '만 년 ' : Math.round(ab / 10) * 10 + '년 ') + (d > 0 ? '앞선다' : '늦다')); } else rG.set('–');
+      if (Array.isArray(cs)) { var d = (T / 4 - cs[0]) * 1e6, ab = Math.abs(d); rG.set(ab < 1 ? '앞서지도 늦지도 않는다(같은 때)' : (ab >= 1e4 ? num(ab / 1e4, 1) + '만 년 ' : Math.round(ab / 10) * 10 + '년 ') + (d > 0 ? '앞선다' : '늦다')); } else rG.set('–');
     }
     api.onResize(draw); if (api.onTheme) api.onTheme(draw); draw();
   }
