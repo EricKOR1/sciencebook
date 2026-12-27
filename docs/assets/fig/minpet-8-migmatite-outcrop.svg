@@ -1,25 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" role="img" aria-labelledby="t-minpet-8-migmatite-outcrop d-minpet-8-migmatite-outcrop">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 444" role="img" aria-labelledby="t-minpet-8-migmatite-outcrop d-minpet-8-migmatite-outcrop">
   <title id="t-minpet-8-migmatite-outcrop">그림 광물·암석학 8-10 혼성암의 모식 노두</title>
   <desc id="d-minpet-8-migmatite-outcrop">가로로 놓인 편마암 바탕에 층을 따라 자란 레우코솜 띠가 테두리만 두른 빈 칸으로 그려져 있고, 그 가장자리를 따라 흑운모와 석류석이 모인 멜라노솜이 점무늬 칸으로 붙어 있다. 레우코솜 하나는 층을 가로질러 위로 뻗은 맥이 되어 액체가 빠져나간 길을 보인다. 거의 녹지 않고 남은 부분이 메소솜이다.</desc>
   <defs>
-    <pattern id="mp10-gn" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(0)"><line x1="0" y1="0" x2="0" y2="9" style="stroke:var(--fig-muted);stroke-width:1.0"/></pattern>
+    <pattern id="mp10-gn" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(90)"><line x1="0" y1="0" x2="0" y2="9" style="stroke:var(--fig-muted);stroke-width:1.0"/></pattern>
     <pattern id="mp10-mel" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="3.5" cy="3.5" r="1.8" style="fill:var(--fig-teal)"/></pattern>
   </defs>
   <rect x="36.00" y="62.00" width="440.00" height="286.00" rx="0" style="fill:var(--fig-panel)" />
   <rect x="36.00" y="62.00" width="440.00" height="286.00" rx="0" style="fill:url(#mp10-gn);stroke:var(--fig-ink);stroke-width:1.8" />
-  <line x1="40.00" y1="82.43" x2="472.00" y2="82.43" style="stroke:var(--fig-line);stroke-width:1.0;fill:none;stroke-linecap:round" />
-  <line x1="40.00" y1="102.86" x2="472.00" y2="102.86" style="stroke:var(--fig-line);stroke-width:1.0;fill:none;stroke-linecap:round" />
-  <line x1="40.00" y1="123.29" x2="472.00" y2="123.29" style="stroke:var(--fig-line);stroke-width:1.0;fill:none;stroke-linecap:round" />
-  <line x1="40.00" y1="143.71" x2="472.00" y2="143.71" style="stroke:var(--fig-line);stroke-width:1.0;fill:none;stroke-linecap:round" />
-  <line x1="40.00" y1="164.14" x2="472.00" y2="164.14" style="stroke:var(--fig-line);stroke-width:1.0;fill:none;stroke-linecap:round" />
-  <line x1="40.00" y1="184.57" x2="472.00" y2="184.57" style="stroke:var(--fig-line);stroke-width:1.0;fill:none;stroke-linecap:round" />
-  <line x1="40.00" y1="205.00" x2="472.00" y2="205.00" style="stroke:var(--fig-line);stroke-width:1.0;fill:none;stroke-linecap:round" />
-  <line x1="40.00" y1="225.43" x2="472.00" y2="225.43" style="stroke:var(--fig-line);stroke-width:1.0;fill:none;stroke-linecap:round" />
-  <line x1="40.00" y1="245.86" x2="472.00" y2="245.86" style="stroke:var(--fig-line);stroke-width:1.0;fill:none;stroke-linecap:round" />
-  <line x1="40.00" y1="266.29" x2="472.00" y2="266.29" style="stroke:var(--fig-line);stroke-width:1.0;fill:none;stroke-linecap:round" />
-  <line x1="40.00" y1="286.71" x2="472.00" y2="286.71" style="stroke:var(--fig-line);stroke-width:1.0;fill:none;stroke-linecap:round" />
-  <line x1="40.00" y1="307.14" x2="472.00" y2="307.14" style="stroke:var(--fig-line);stroke-width:1.0;fill:none;stroke-linecap:round" />
-  <line x1="40.00" y1="327.57" x2="472.00" y2="327.57" style="stroke:var(--fig-line);stroke-width:1.0;fill:none;stroke-linecap:round" />
   <clipPath id="clip-mp10"><rect x="36" y="62" width="440" height="286"/></clipPath>
   <rect x="70.00" y="99.00" width="200.00" height="34.00" rx="5" style="fill:url(#mp10-mel);stroke:var(--fig-teal);stroke-width:1.2" clip-path="url(#clip-mp10)"/>
   <rect x="76.00" y="106.00" width="188.00" height="20.00" rx="4" style="fill:var(--fig-panel);stroke:var(--fig-amber);stroke-width:2.2" clip-path="url(#clip-mp10)"/>
@@ -30,13 +17,13 @@
   <path d="M 336 202 L 358 202 L 408 76 L 386 76 Z" style="fill:var(--fig-panel);stroke:var(--fig-amber);stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" clip-path="url(#clip-mp10)"/>
   <line x1="374.00" y1="182.00" x2="397.65" y2="109.23" style="stroke:var(--fig-amber);stroke-width:1.8;fill:none;stroke-linecap:round" clip-path="url(#clip-mp10)"/>
   <polygon points="400.00,102.00 400.84,109.96 394.64,107.94" style="fill:var(--fig-amber)" />
-  <text x="332.00" y="76.00" text-anchor="end" style="font-size:11.8px;fill:var(--fig-ink)" clip-path="url(#clip-mp10)">층을 가로지른 맥</text>
-  <text x="332.00" y="91.00" text-anchor="end" style="font-size:11.8px;fill:var(--fig-muted)" clip-path="url(#clip-mp10)">= 액체가 빠져나간 길</text>
-  <text x="156.00" y="88.00" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-ink);font-weight:600" >레우코솜</text>
+  <text x="332.00" y="76.00" text-anchor="end" style="font-size:11.8px;fill:var(--fig-ink)" paint-order="stroke" stroke="var(--fig-panel)" stroke-width="4.5" stroke-linejoin="round">층을 가로지른 맥</text>
+  <text x="332.00" y="91.00" text-anchor="end" style="font-size:11.8px;fill:var(--fig-ink)" paint-order="stroke" stroke="var(--fig-panel)" stroke-width="4.5" stroke-linejoin="round">= 액체가 빠져나간 길</text>
+  <text x="156.00" y="88.00" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-ink);font-weight:600" paint-order="stroke" stroke="var(--fig-panel)" stroke-width="4.5" stroke-linejoin="round">레우코솜</text>
   <line x1="156.00" y1="92.00" x2="156.00" y2="102.00" style="stroke:var(--fig-line);stroke-width:1;fill:none;stroke-linecap:round" />
-  <text x="300.00" y="224.00" text-anchor="start" style="font-size:12.5px;fill:var(--fig-ink);font-weight:600" >멜라노솜</text>
+  <text x="300.00" y="226.00" text-anchor="start" style="font-size:12.5px;fill:var(--fig-ink);font-weight:600" paint-order="stroke" stroke="var(--fig-panel)" stroke-width="4.5" stroke-linejoin="round">멜라노솜</text>
   <line x1="298.00" y1="220.00" x2="286.00" y2="208.00" style="stroke:var(--fig-line);stroke-width:1;fill:none;stroke-linecap:round" />
-  <text x="96.00" y="232.00" text-anchor="start" style="font-size:12.5px;fill:var(--fig-ink);font-weight:600" >메소솜</text>
+  <text x="96.00" y="234.00" text-anchor="start" style="font-size:12.5px;fill:var(--fig-ink);font-weight:600" paint-order="stroke" stroke="var(--fig-panel)" stroke-width="4.5" stroke-linejoin="round">메소솜</text>
   <line x1="94.00" y1="228.00" x2="80.00" y2="218.00" style="stroke:var(--fig-line);stroke-width:1;fill:none;stroke-linecap:round" />
   <text x="36.00" y="48.00" text-anchor="start" style="font-size:14px;fill:var(--fig-ink);font-weight:600" >편마암 바탕에 흰빛 맥·주머니가 섞인 모습 (모식)</text>
   <text x="470.00" y="368.00" text-anchor="end" style="font-size:12px;fill:var(--fig-muted)" >너비 수십 cm ~ 수 m</text>
@@ -44,21 +31,21 @@
   <rect x="500.00" y="70.00" width="184.00" height="54.00" rx="5" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1" />
   <rect x="500.00" y="70.00" width="5.00" height="54.00" rx="0" style="fill:var(--fig-amber)" />
   <text x="514.00" y="90.00" text-anchor="start" style="font-size:12.5px;fill:var(--fig-ink);font-weight:600" >레우코솜</text>
-  <text x="514.00" y="107.00" text-anchor="start" style="font-size:11.5px;fill:var(--fig-ink)" >석영 + 장석</text>
+  <text x="514.00" y="105.00" text-anchor="start" style="font-size:11.5px;fill:var(--fig-ink)" >석영 + 장석</text>
   <text x="514.00" y="120.00" text-anchor="start" style="font-size:11.5px;fill:var(--fig-muted)" >(액체에서 굳은 부분)</text>
   <rect x="500.00" y="132.00" width="184.00" height="54.00" rx="5" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1" />
   <rect x="500.00" y="132.00" width="5.00" height="54.00" rx="0" style="fill:var(--fig-teal)" />
   <text x="514.00" y="152.00" text-anchor="start" style="font-size:12.5px;fill:var(--fig-ink);font-weight:600" >멜라노솜</text>
-  <text x="514.00" y="169.00" text-anchor="start" style="font-size:11.5px;fill:var(--fig-ink)" >흑운모 + 석류석 + 규선석</text>
+  <text x="514.00" y="167.00" text-anchor="start" style="font-size:11.5px;fill:var(--fig-ink)" >흑운모 + 석류석 + 규선석</text>
   <text x="514.00" y="182.00" text-anchor="start" style="font-size:11.5px;fill:var(--fig-muted)" >(잔류물)</text>
   <rect x="500.00" y="194.00" width="184.00" height="54.00" rx="5" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1" />
   <rect x="500.00" y="194.00" width="5.00" height="54.00" rx="0" style="fill:var(--fig-muted)" />
   <text x="514.00" y="214.00" text-anchor="start" style="font-size:12.5px;fill:var(--fig-ink);font-weight:600" >메소솜</text>
-  <text x="514.00" y="231.00" text-anchor="start" style="font-size:11.5px;fill:var(--fig-ink)" >편마암과 같은 조합</text>
+  <text x="514.00" y="229.00" text-anchor="start" style="font-size:11.5px;fill:var(--fig-ink)" >편마암과 같은 조합</text>
   <text x="514.00" y="244.00" text-anchor="start" style="font-size:11.5px;fill:var(--fig-muted)" >(거의 녹지 않음)</text>
   <text x="500.00" y="268.00" text-anchor="start" style="font-size:11.5px;fill:var(--fig-muted)" >메타텍사이트: 원래 구조가 남음</text>
   <text x="500.00" y="284.00" text-anchor="start" style="font-size:11.5px;fill:var(--fig-muted)" >디아텍사이트: 구조가 흐트러짐</text>
-  <text x="36.00" y="382.00" text-anchor="start" style="font-size:12.5px;fill:var(--fig-muted)" >흰 부분이 보인다고 모두 그 자리에서 녹은 것은 아니다 — 옆에서 흘러든 액체이거나 고체 상태의 압력 용해로 분리된 맥일 수도 있다.</text>
-  <text x="36.00" y="402.00" text-anchor="start" style="font-size:12.5px;fill:var(--fig-muted)" >‘녹았다’고 말하려면 둥근 모서리의 석영, 장석의 막 모양 테두리, 멜라노솜의 무수 잔류 광물 같은 조직을 함께 들어야 한다.</text>
-  <text x="36.00" y="422.00" text-anchor="start" style="font-size:12.5px;fill:var(--fig-muted)" >칸은 테두리와 무늬로 구별했고, 레우코솜은 테두리만 두른 빈 칸이다.</text>
+  <text x="36.00" y="396.00" text-anchor="start" style="font-size:12.5px;fill:var(--fig-muted)" >흰 부분이 보인다고 모두 그 자리에서 녹은 것은 아니다 — 옆에서 흘러든 액체이거나 고체 상태의 압력 용해로 분리된 맥일 수도 있다.</text>
+  <text x="36.00" y="416.00" text-anchor="start" style="font-size:12.5px;fill:var(--fig-muted)" >‘녹았다’고 말하려면 둥근 모서리의 석영, 장석의 막 모양 테두리, 멜라노솜의 무수 잔류 광물 같은 조직을 함께 들어야 한다.</text>
+  <text x="36.00" y="436.00" text-anchor="start" style="font-size:12.5px;fill:var(--fig-muted)" >칸은 테두리와 무늬로 구별했고, 레우코솜은 테두리만 두른 빈 칸이다.</text>
 </svg>

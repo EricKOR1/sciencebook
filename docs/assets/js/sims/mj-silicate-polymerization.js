@@ -1,7 +1,7 @@
 /* 광물·암석학 3 — 중합도 b 가 0에서 4로 커지는 일곱 무리와 전하 셈 */
 Sims.register('mj-silicate-polymerization', {
   title: '중합도가 성질을 정한다 — 일곱 무리와 전하 셈',
-  caption: '무리를 골라 모형을 끌어 돌려 보자. 빨간 공은 이웃과 함께 쓰는 다리 산소, 주황 공은 한 사면체만 쓰는 끝 산소, 파란 작은 공은 규소다. 사면체당 다리 산소 b 가 0 → 4 로 커지면 (Si,Al):O 비가 1:4 에서 1:2 로 줄고, 사면체당 남는 음전하 b − 4 가 0 에 가까워져 틈을 메울 양이온이 덜 필요해진다. 아래 막대가 그 양(2가 양이온 몇 개가 필요한가)을 일곱 무리에 걸쳐 견주어 준다. 사면체만 그렸고 양이온과 실제 결정의 비틀림은 생략했으며, 모형 가장자리의 끝 산소는 실제 결정에서는 다음 사면체와 이어진다.',
+  caption: '무리를 골라 모형을 끌어 돌려 보자. 테두리를 두른 빨간 공은 이웃과 함께 쓰는 다리 산소, 테두리 없는 주황 공은 한 사면체만 쓰는 끝 산소, 사면체 속의 작은 공은 규소다. 사면체당 다리 산소 b 가 0 → 4 로 커지면 (Si,Al):O 비가 1:4 에서 1:2 로 줄고, 사면체당 남는 음전하 b − 4 가 0 에 가까워져 틈을 메울 양이온이 덜 필요해진다. 아래 막대가 그 양(2가 양이온 몇 개가 필요한가)을 일곱 무리에 걸쳐 견주어 준다. 사면체만 그렸고 양이온과 실제 결정의 비틀림은 생략했으며, 모형 가장자리의 끝 산소는 실제 결정에서는 다음 사면체와 이어진다.',
   init: function (api) {
     var SIO = 1.62, EDGE = SIO * 2 * Math.sqrt(2 / 3);      // Si–O, O–O
     var HAP = EDGE * Math.sqrt(2 / 3), HSI = HAP / 4;
@@ -205,7 +205,8 @@ Sims.register('mj-silicate-polymerization', {
           for (var a = 0; a < 4; a++) for (var b = a + 1; b < 4; b++) g.line(P[a], P[b], T.figBlue, { width: 1.3, alpha: 0.85 });
           g.sphere(t.q, rS, T.figBlue);
         });
-        model.O.forEach(function (o) { g.sphere(o.q, rO, o.n > 1 ? T.figRed : T.figAmber); });
+        /* 다리 산소는 색과 함께 테두리로도 가른다 */
+        model.O.forEach(function (o) { g.sphere(o.q, rO, o.n > 1 ? T.figRed : T.figAmber, o.n > 1 ? { outline: true } : {}); });
       },
     });
 

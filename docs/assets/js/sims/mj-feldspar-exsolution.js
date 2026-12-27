@@ -1,7 +1,7 @@
-/* 광물·암석학 3 — 알칼리 장석의 출발 용리: 모식 솔버스, 지레 법칙, 퍼사이트 판 */
+/* 광물·암석학 3 — 알칼리 장석의 출발 용리: 모식 솔버스, 지렛대 규칙, 퍼사이트 판 */
 Sims.register('mj-feldspar-exsolution', {
-  title: '알칼리 장석의 출발 용리 — 솔버스와 지레 법칙',
-  caption: '벌크 조성과 확산이 멈춘 온도를 바꿔 보자. 온도의 수평선이 솔버스 안쪽을 지나면 두 교점이 갈라진 두 상의 조성이고, 벌크 조성에서 먼 쪽 선분의 길이가 그 상의 양에 비례한다. 수평선이 솔버스 위에 있거나 벌크 조성이 곡선 밖이면 한 상으로 남는다. 오른쪽 결정에서 노랑은 K가 많은 상, 파랑은 Na가 많은 상이고, 양이 적은 쪽을 판으로 그렸다. 확산이 낮은 온도까지 이어졌을수록 판이 굵다. 솔버스는 건조한 조건의 임계점 약 660 ℃와 400 ℃의 Or 5·Or 95 를 지나게 그린 모식 곡선이며, 판의 굵기는 크기 순서만 보이는 정성적 표현이다. 판의 넓이 비는 두 상의 몰 부피가 같다고 본 값이다.',
+  title: '알칼리 장석의 출발 용리 — 솔버스와 지렛대 규칙',
+  caption: '벌크 조성과 확산이 멈춘 온도를 바꿔 보자. 온도의 수평선이 솔버스 안쪽을 지나면 두 교점이 갈라진 두 상의 조성이고, 벌크 조성에서 먼 쪽 선분의 길이가 그 상의 양에 비례한다. 수평선이 솔버스 위에 있거나 벌크 조성이 곡선 밖이면 한 상으로 남는다. 몰 비율 막대는 상태도와 같은 차례로 왼쪽 칸이 Na가 많은 상, 오른쪽 칸이 K가 많은 상이다. 결정 단면 모식은 양이 많은 상을 바탕으로, 적은 상을 판으로 그렸고 어느 쪽이 바탕인지는 그 아래에 적힌다 — K가 많은 쪽이 바탕이면 퍼사이트, Na가 많은 쪽이 바탕이면 안티퍼사이트다. 확산이 낮은 온도까지 이어졌을수록 판이 굵다. 솔버스는 건조한 조건의 임계점 약 660 ℃와 400 ℃의 Or 5·Or 95 를 지나게 그린 모식 곡선이며, 판의 굵기는 크기 순서만 보이는 정성적 표현이다. 판의 넓이 비는 두 상의 몰 부피가 같다고 본 값이다.',
   init: function (api) {
     var TC = 660, XC = 36, st = { x: 30, t: 500 };
 
@@ -119,7 +119,7 @@ Sims.register('mj-feldspar-exsolution', {
 
       /* ── 몰 비율 막대 ── */
       var fk = S.one ? null : S.fk;
-      txt(T, S.one ? '몰 비율 — 한 상' : '몰 비율 — 지레 법칙', R.x, R.y - 14, T.figInk, 'left', '600 13px ' + T.fontBody);
+      txt(T, S.one ? '몰 비율 — 한 상' : '몰 비율 — 지렛대 규칙', R.x, R.y - 14, T.figInk, 'left', '600 13px ' + T.fontBody);
       var bh = 26;
       if (S.one) {
         ctx.fillStyle = T.figSoftGreen; ctx.fillRect(R.x, R.y, R.w, bh);
@@ -134,7 +134,7 @@ Sims.register('mj-feldspar-exsolution', {
         if (wn > 48) txt(T, ((1 - fk) * 100).toFixed(1) + ' %', R.x + wn / 2, R.y + bh / 2, T.figBlue, 'center', '600 12px ' + T.fontBody);
         if (R.w - wn > 48) txt(T, (fk * 100).toFixed(1) + ' %', R.x + wn + (R.w - wn) / 2, R.y + bh / 2, T.figAmber, 'center', '600 12px ' + T.fontBody);
       }
-      txt(T, S.one ? '두 상이 없으므로 지레를 쓰지 않는다'
+      txt(T, S.one ? '두 상이 없으므로 지렛대 규칙을 쓰지 않는다'
         : 'K 쪽 = (' + st.x.toFixed(0) + ' − ' + S.a.toFixed(1) + ') / (' + S.b.toFixed(1) + ' − ' + S.a.toFixed(1) + ') = ' + fk.toFixed(3),
         R.x, R.y + bh + 15, T.figMuted, 'left');
 
@@ -145,7 +145,7 @@ Sims.register('mj-feldspar-exsolution', {
       ctx.fillStyle = S.one ? T.figSoftGreen : (kHost ? T.figSoftAmber : T.figSoftBlue);
       ctx.fillRect(R.x, cy, cw, ch);
       if (!S.one) {
-        /* 간격: 멈춘 온도가 낮을수록 넓다(정성적) — 넓이 비는 지레 법칙 그대로 */
+        /* 간격: 멈춘 온도가 낮을수록 넓다(정성적) — 넓이 비는 지렛대 규칙 그대로 */
         var n = Math.max(3, Math.round(4 + (st.t - 300) / 360 * 34)), gap = cw / n;
         for (i = 0; i < n; i++) {
           var lx = R.x + gap * (i + 0.5 - f / 2);
@@ -160,7 +160,7 @@ Sims.register('mj-feldspar-exsolution', {
 
       /* ── 읽은 값 ── */
       var ts = solvusT(st.x);
-      rS.set(S.one ? '한 상 — 갈라지지 않음' : '두 상 — 퍼사이트');
+      rS.set(S.one ? '한 상 — 갈라지지 않음' : (kHost ? '두 상 — 퍼사이트' : '두 상 — 안티퍼사이트'));
       rA.set(S.one ? '없음' : 'Or ' + S.a.toFixed(1) + ', ' + ((1 - fk) * 100).toFixed(1) + ' %');
       rB.set(S.one ? '없음' : 'Or ' + S.b.toFixed(1) + ', ' + (fk * 100).toFixed(1) + ' %');
       rT.set(ts == null ? '300 ℃ 위에서는 늘 한 상' : '약 ' + ts.toFixed(0) + ' ℃ (모식)');

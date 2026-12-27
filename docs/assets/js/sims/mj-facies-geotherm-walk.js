@@ -3,7 +3,7 @@ Sims.register('mj-facies-geotherm-walk', {
   title: 'P–T 평면 위를 걷는 지온 기울기',
   caption: '변성상 구역도 위에 겉보기 지온 기울기가 그리는 직선 경로를 얹었다. 막대로 기울기(5~70 ℃/km)와 지각 밀도, 최대 깊이를 바꾸면 경로가 다시 그려지고, 경로가 지나는 변성상의 차례와 계열 이름, 그에 해당하는 판 환경이 오른쪽 칸에 나온다. ' +
     '기울기를 10 ℃/km 가까이 내렸다가 50 ℃/km 위로 올려 보면 같은 깊이에서도 지나는 변성상이 통째로 바뀐다. 밀도를 키우면 같은 깊이의 압력이 커져 경로가 더 서고, 오른쪽 깊이 눈금도 함께 바뀐다. ' +
-    '단순화: 지온은 깊이에 정비례한다고 보았고(실제 지온 곡선은 위로 볼록하다), 압력은 암석 기둥의 무게 P = ρgz 로만 구했다. 구역의 범위는 본문 표의 어림값이다. 구역의 경계는 선이 아니라 폭이 있는 전이대여서 구역 사이를 띄워 그렸고, 그 틈에 들어간 구간은 차례에서 뺐다. 용융 개시선은 물이 포화된 화강암질 조성의 것이다.',
+    '단순화: 지온은 깊이에 정비례한다고 보았고(실제 지온 곡선은 위로 볼록하다), 압력은 암석 기둥의 무게 P = ρgz 로만 구했다. 구역의 범위는 본문 표의 어림값이다. 구역의 경계는 선이 아니라 폭이 있는 전이대여서 구역 사이를 띄워 그렸고, 그 틈에 들어간 구간과 구역의 모서리만 스치는 짧은 구간은 차례에서 뺐다. 용융 개시선은 물이 포화된 화강암질 조성의 것이다.',
   init: function (api) {
     /* 구역의 범위는 본문 ⑧ 표의 온도·압력 어림값 그대로다(그림 7-8 과 같은 다각형·같은 색). 표의 범위 사이에 남는 틈은 전이대다. */
     var FAC = [
@@ -16,7 +16,7 @@ Sims.register('mj-facies-geotherm-walk', {
       { k: 'am', n: '각섬암상', f: 'fig-soft-amber', s: 'fig-amber', lp: [600, 0.90], p: [[500, 0.30], [700, 0.30], [700, 1.30], [500, 1.22]] },
       { k: 'gr', n: '백립암상', f: 'fig-soft-red', s: 'fig-red', lp: [850, 0.86], p: [[700, 0.40], [1000, 0.40], [1000, 1.42], [700, 1.30]] },
       { k: 'bs', n: '청색 편암상', f: 'fig-soft-blue', s: 'fig-blue', lp: [325, 1.40], p: [[200, 0.60], [450, 0.80], [450, 2.0], [200, 2.0]] },
-      { k: 'ec', n: '에클로자이트상', f: 'fig-soft-violet', s: 'fig-violet', lp: [770, 1.72], p: [[450, 1.20], [1000, 1.42], [1000, 2.0], [450, 2.0]] }
+      { k: 'ec', n: '에클로자이트상', f: 'fig-soft-violet', s: 'fig-violet', lp: [815, 1.60], p: [[450, 1.20], [1000, 1.42], [1000, 2.0], [450, 2.0]] }
     ];
     var TMAX = 1000, PMAX = 2.0;
     var st = { grad: 30, rho: 2800, zmax: 30 };
@@ -39,17 +39,26 @@ Sims.register('mj-facies-geotherm-walk', {
       return null;
     }
 
-    /* 경로가 지나는 변성상의 차례 — 그림(1000 ℃, 2.0 GPa) 밖으로 나간 뒤는 세지 않는다 */
+    /* 경로가 지나는 변성상의 차례 — 그림(1000 ℃, 2.0 GPa) 밖으로 나간 뒤는 세지 않는다.
+       구역의 모서리만 스치는 짧은 구간(그림 대각선의 약 3 % 미만)은 차례에서 뺀다. */
     function walk() {
-      var seq = [], melt = null, N = 1400, i;
+      var runs = [], seq = [], melt = null, N = 1400, i, cur = null;
       for (i = 0; i <= N; i++) {
         var z = st.zmax * i / N;
         var P = pressureGPa(z), T = st.grad * z;
         if (T > TMAX || P > PMAX) break;
         if (melt === null && T >= solidusT(P)) melt = { z: z, T: T, P: P };
         var f = facAt(T, P);
-        if (f && (!seq.length || seq[seq.length - 1].k !== f.k)) seq.push(f);
+        if (f && cur && cur.f.k === f.k) { cur.T1 = T; cur.P1 = P; }
+        else if (f) { cur = { f: f, T0: T, P0: P, T1: T, P1: P, first: i === 0 }; runs.push(cur); }
+        else cur = null;
       }
+      runs.forEach(function (r, j) {
+        var len = Math.hypot((r.T1 - r.T0) / TMAX, (r.P1 - r.P0) / PMAX);
+        var open = j === runs.length - 1 && cur === r;       /* 경로 끝이 이 구역 안에 있으면 짧아도 센다 */
+        if (len < 0.03 && !open && !r.first) return;
+        if (!seq.length || seq[seq.length - 1].k !== r.f.k) seq.push(r.f);
+      });
       return { seq: seq, melt: melt };
     }
     function series() {
@@ -82,7 +91,7 @@ Sims.register('mj-facies-geotherm-walk', {
       onInput: function (v) { st.rho = v; draw(); }
     });
     api.slider({
-      id: 'mj-facies-geotherm-walk-zmax', label: '최대 깊이', min: 10, max: 70, step: 1, value: st.zmax,
+      id: 'mj-facies-geotherm-walk-zmax', label: '최대 깊이', min: 5, max: 70, step: 1, value: st.zmax,
       format: function (v) { return v + ' km'; },
       onInput: function (v) { st.zmax = v; draw(); }
     });
@@ -132,16 +141,6 @@ Sims.register('mj-facies-geotherm-walk', {
         ctx.strokeStyle = t[f.s.replace(/-([a-z])/g, function (_, c) { return c.toUpperCase(); })];
         ctx.lineWidth = 1; ctx.stroke();
       });
-      /* 넓은 구역에만 이름 */
-      if (px1 - px0 > 230) {
-        ctx.fillStyle = t.figInk; ctx.font = '11px ' + t.fontBody;
-        ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-        FAC.forEach(function (f) {
-          if (!f.lp) return;
-          var ls = f.ln || [f.n], j;
-          for (j = 0; j < ls.length; j++) ctx.fillText(ls[j], X(f.lp[0]), Y(f.lp[1]) + (j - (ls.length - 1) / 2) * 13);
-        });
-      }
       /* 용융 개시선 */
       ctx.beginPath();
       for (var P = 0; P <= PMAX + 1e-9; P += 0.02) {
@@ -152,7 +151,7 @@ Sims.register('mj-facies-geotherm-walk', {
       ctx.setLineDash([]);
       ctx.font = '11px ' + t.fontBody; ctx.fillStyle = t.figRed;
       ctx.textAlign = 'left'; ctx.textBaseline = 'bottom';
-      ctx.fillText('용융 개시선', X(solidusT(1.35)) + 6, Y(1.35));
+      ctx.fillText('용융 개시선', X(solidusT(1.84)) + 6, Y(1.84));
 
       /* 축 */
       ctx.strokeStyle = t.figInk; ctx.lineWidth = 1.2;
@@ -197,6 +196,22 @@ Sims.register('mj-facies-geotherm-walk', {
         var mx2 = X(r.melt.T), my2 = Y(Math.min(r.melt.P, PMAX));
         ctx.beginPath(); ctx.arc(mx2, my2, 6, 0, 6.2832);
         ctx.strokeStyle = t.figRed; ctx.lineWidth = 2.2; ctx.stroke();
+      }
+
+      /* 넓은 구역에만 이름 — 경로를 그린 뒤에, 바탕색 테를 둘러 적는다(경로에 가리지 않게) */
+      if (px1 - px0 > 230) {
+        ctx.font = '11px ' + t.fontBody;
+        ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+        ctx.lineJoin = 'round';
+        FAC.forEach(function (f) {
+          if (!f.lp) return;
+          var ls = f.ln || [f.n], j;
+          for (j = 0; j < ls.length; j++) {
+            var lx = X(f.lp[0]), ly = Y(f.lp[1]) + (j - (ls.length - 1) / 2) * 13;
+            ctx.strokeStyle = t.figPanel || t.paper; ctx.lineWidth = 3.5; ctx.strokeText(ls[j], lx, ly);
+            ctx.fillStyle = t.figInk; ctx.fillText(ls[j], lx, ly);
+          }
+        });
       }
 
       /* 옆 칸(또는 아래 칸) */

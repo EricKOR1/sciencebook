@@ -31,8 +31,12 @@
   }
   /* 분말 봉우리 목록: 같은 d 를 주는 반사를 한 봉우리로 묶고 다중도를 센다 */
   function peaks(st, a, b, c, cent, lam, tmax) {
-    var N = 7, map = {}, h, k, l;
-    for (h = -N; h <= N; h++) for (k = -N; k <= N; k++) for (l = -N; l <= N; l++) {
+    /* 지수 범위는 2θ 상한에서 정한다: 1/d ≤ 2 sin(θmax)/λ 이므로 |h| ≤ a·2 sin(θmax)/λ (k, l 도 같다).
+       범위를 고정해 두면 큰 세포나 짧은 파장에서 높은 각 봉우리가 빠진다. */
+    var smax = 2 * Math.sin(tmax / 2 * Math.PI / 180) / lam;
+    var Nh = Math.ceil(a * smax), Nk = Math.ceil(b * smax), Nl = Math.ceil(c * smax);
+    var map = {}, h, k, l;
+    for (h = -Nh; h <= Nh; h++) for (k = -Nk; k <= Nk; k++) for (l = -Nl; l <= Nl; l++) {
       if (!h && !k && !l) continue;
       if (!allowed(cent, h, k, l)) continue;
       var q = invd2(st, a, b, c, h, k, l);
@@ -236,10 +240,9 @@
           roSlope.set('입방에서만 뜻이 있다');
         }
         // 소멸된 봉우리 목록
-        var gone = [];
-        pkP.forEach(function (p) {
-          if (!pk.some(function (q) { return Math.abs(q.tt - p.tt) < 1e-6; })) gone.push(fmtIdx(p.idx, st));
-        });
+        var gone = [], has = {};
+        pk.forEach(function (q) { has[q.tt.toFixed(6)] = 1; });
+        pkP.forEach(function (p) { if (!has[p.tt.toFixed(6)]) gone.push(fmtIdx(p.idx, st)); });
         ctx.fillStyle = T.figMuted;
         ctx.fillText(fit('사라진 반사: ' + (gone.length ? gone.join(' ') : '없음')),
           tx, top2 + (st === 'cubic' ? 58 : 76));
