@@ -56,7 +56,7 @@ Sims.register('mj-fo2-buffer-magma', {
       ctx.strokeStyle = t.figAmber; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(px, pq); ctx.lineTo(px, py); ctx.stroke();
       ctx.beginPath(); ctx.arc(px, py, 6.5, 0, 6.2832); ctx.fillStyle = t.figAmber; ctx.fill(); ctx.strokeStyle = t.figPanel; ctx.lineWidth = 1.5; ctx.stroke();
       var right = st.T <= 1150; ctx.textAlign = right ? 'left' : 'right';
-      halo('ΔQFM ' + sgn(st.d, 1), px + (right ? 12 : -12), py + (st.d >= 0 ? -12 : 13), 'bold 12px ' + fb, t.figInk, t.figPanel);
+      halo('ΔQFM ' + sgn(st.d, 1), px + (right ? 12 : -12), py + (st.d >= 0 && py > y0 + 24 ? -12 : 15), 'bold 12px ' + fb, t.figInk, t.figPanel);
 
       /* 옆 칸: ΔQFM 자와 철의 막대 */
       var bx = nar ? 16 : Math.round(w * 0.6) + 26, bw = (nar ? w - 16 : w - 14) - bx, by = nar ? Math.round(h * 0.56) + 10 : 18;

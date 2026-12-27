@@ -66,7 +66,7 @@ Sims.register('mj-retarded-plume-lanes', {
       for (k = 0; k < 3; k++) { var cn = conc(q[k], st.L, st.t); ctx.beginPath(); ctx.arc(x(st.t), yy(cn), 4.5, 0, 7); ctx.fillStyle = col[k]; ctx.fill(); ctx.strokeStyle = t.figInk; ctx.lineWidth = 1.3; ctx.stroke(); }
       /* 곡선 이름: 절반에 이르는 자리 옆, 가까우면 높이를 어긋나게 */
       for (k = 0; k < 3; k++) { var fin = steady(q[k], st.L).disp, half = null; for (i = 0; i <= 300; i++) if (conc(q[k], st.L, tv(i)) >= fin * [0.35, 0.55, 0.8][k]) { half = tv(i); break; } if (half) tx(SY[k], x(half) + (k === 1 ? -12 : 13), yy(fin * [0.35, 0.55, 0.8][k]) , col[k], 'center', true, 13, t.figPanel); }
-      var R = Rf(), s2 = steady(q[2], st.L), now = [0, 1, 2].map(function (k) { return SY[k] + ' ' + f3(conc(q[k], st.L, st.t)); });
+      var R = Rf(), s2 = steady(q[2], st.L), now = [0, 1, 2].map(function (k) { var c = conc(q[k], st.L, st.t); return SY[k] + ' ' + (c < 0.001 ? '0.001 아래' : f3(c)); });
       rR.set(R.toFixed(1)); rF.set((100 / R).toFixed(R > 10 ? 1 : 0) + ' %'); rT.set('물 ' + ft(st.L / st.v) + '년, 붙는 물질 ' + ft(R * st.L / st.v) + '년');
       rS.set(st.hl ? '본문의 식 ' + f3(s2.plug) + ', 분산을 넣으면 ' + f3(s2.disp) : '1 (줄지 않음)'); rN.set(now.join(', '));
     }

@@ -82,7 +82,7 @@ Sims.register('mj-kerogen-time-temperature', {
       if (isFinite(c.t90)) tx('10~90 %', Math.max(C.L + 26, Math.min(C.L + pW - 26, (cx(c.t10) + cx(c.t90)) / 2)), C.T + pH - 12, t.figInk, 'center', false, 11);
       if (st.rule) tx('파선: 두 배 규칙', C.L + 8, C.T + 28, t.figViolet, 'left', true, 12);
       tx('실선: 이 식', C.L + 8, C.T + 12, t.figBlue, 'left', true, 12);
-      r1.set(c.Tp.toFixed(0) + ' ℃'); r2.set(c.t10.toFixed(0) + '~' + c.t90.toFixed(0) + ' ℃, 폭 ' + (c.t90 - c.t10).toFixed(0) + ' ℃'); r3.set(f2(c.a)); r4.set(st.hold > 0 ? f2(c.z) : '머물지 않음'); r5.set(st.rule ? f2(c.r2(c.is)) + (st.hold > 0 ? ' → ' + f2(c.r2h(st.hold)) : '') : '겹치지 않음');
+      r1.set(c.Tp.toFixed(0) + ' ℃'); r2.set(c.t10.toFixed(0) + '~' + c.t90.toFixed(0) + ' ℃, 폭 ' + (Math.round(c.t90) - Math.round(c.t10)) + ' ℃'); r3.set(f2(c.a)); r4.set(st.hold > 0 ? f2(c.z) : '머물지 않음'); r5.set(st.rule ? f2(c.r2(c.is)) + (st.hold > 0 ? ' → ' + f2(c.r2h(st.hold)) : '') : '겹치지 않음');
     }
     api.onResize(draw); api.onTheme(draw); draw();
   }
