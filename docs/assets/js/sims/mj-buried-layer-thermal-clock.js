@@ -1,7 +1,7 @@
 /* 퇴적·층서학 8 ⑧·⑨·⑮: 묻히고 솟는 층의 온도 역사, 시간–온도 지수, 폐쇄 온도를 지나 식은 때 */
 Sims.register('mj-buried-layer-thermal-clock', {
   title: '묻힌 층의 열 시계 — 언제 가장 뜨거웠고, 얼마나 익었고, 언제 식었나',
-  caption: '1억 5천만 년 전에 쌓인 층 하나를 따라간다. 신장 인자를 1 보다 크게 하면 처음에 땅이 뜨거워, 층이 가장 깊은 곳에 그대로 머물러도 뒤로 갈수록 식는다. 솟게 하면 약 110 ℃ 아래로 식은 때(인회석 핵분열 비적의 폐쇄 온도)가 남는다. 빨라지는 배수를 2 에서 6 으로 올려 보라. 두 배 규칙은 시간의 구실을 부풀린다 — 배수가 클수록 가장 뜨거운 짧은 구간이 지수를 거의 혼자 정한다. ' +
+  caption: '1억 5000만 년 전에 쌓인 층 하나를 따라간다. 신장 인자를 1 보다 크게 하면 처음에 땅이 뜨거워, 층이 가장 깊은 곳에 그대로 머물러도 뒤로 갈수록 식는다. 솟게 하면 약 110 ℃ 아래로 식은 때(인회석 핵분열 비적의 폐쇄 온도)가 남는다. 빨라지는 배수를 2 에서 6 으로 올려 보라. 두 배 규칙은 시간의 구실을 부풀린다 — 배수가 클수록 가장 뜨거운 짧은 구간이 지수를 거의 혼자 정한다. ' +
     '기울기 = 바탕값×[1+(β−1)e^(−t/τ)], τ = 46 백만 년은 예제 6 의 거친 어림식이며, 늘어남이 끝난 때를 층이 쌓인 때로 놓았다. 솟는 빠르기는 50 m/백만 년으로 고정했고, 솟기 시작하면 더 묻히지 않는다. 퇴적물이 열을 가리는 효과, 암상마다의 열전도도, 지각 속 방사성 열은 없으므로 몇 ℃의 차이에는 뜻을 두지 않는다. 폐쇄 온도도 실제로는 약 100~120 ℃의 폭이다.',
   init: function (api) {
     var ID = 'mj-buried-layer-thermal-clock', TT = 150, T0 = 15, TAU = 46, TC = 110, DT = 0.05;
@@ -47,7 +47,8 @@ Sims.register('mj-buried-layer-thermal-clock', {
     api.button('묻혔다가 솟은 층', function () { test = false; put({ v: 50, zm: 4.5, up: 2.5, tu: 90, g: 25, b: 1, m: 2 }); draw(); });
     api.button('예제 7 의 온도 역사', function () { test = true; lock = true; st.m = 2; S.m.set(2); lock = false; draw(); });
     function ago(t, end) { return t === null ? '없음' : Math.round(end - t) === 0 ? '지금' : Math.round(end - t) + '백만 년 전'; }
-    function num(v) { return v >= 100 ? v.toFixed(0) : v.toFixed(1); }
+    function sup(n) { return '10' + String(n).replace(/\d/g, function (d) { return '⁰¹²³⁴⁵⁶⁷⁸⁹'[+d]; }); }
+    function num(v) { return v >= 1e6 ? '약 ' + sup(Math.round(Math.log(v) / Math.LN10)) : v >= 100 ? v.toFixed(0) : v.toFixed(1); }
     function draw() {
       var o = calc(st), t = api.tokens(), w = cv.w, h = cv.h, small = w < 560, end = o.end, i;
       ctx.clearRect(0, 0, w, h); ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
@@ -80,9 +81,10 @@ Sims.register('mj-buried-layer-thermal-clock', {
       /* 지수 */
       var mark2 = st.m === 2, lmax = Math.max(3, Math.ceil(Math.log(Math.max(o.S, 1)) / Math.LN10 + 0.05)), lmin = -1, YB = function (v) { return B.y + B.h - (Math.log(Math.max(v, 0.1)) / Math.LN10 - lmin) / (lmax - lmin) * B.h; };
       lab(small ? '시간–온도 지수 (쌓인 값, 로그 눈금)' : '시간–온도 지수 (쌓인 값, 로그 눈금) — 100~110 ℃ 칸의 빠르기를 1 로', 6, B.y - 16, 'left');
-      for (i = lmin; i <= lmax; i++) { if (lmax - lmin > 6 && (i - lmin) % 2) continue; var pv = Math.pow(10, i); ln(B.x, YB(pv), B.x + B.w, YB(pv), t.figLine, 0.6); lab(i < 0 ? '0.1' : i < 5 ? String(pv) : pv / 1e4 + '만', B.x - 6, YB(pv), 'right'); }
+      var ls = Math.ceil((lmax - lmin) / 6); for (i = lmin; i <= lmax; i++) { if ((i - lmin) % ls) continue; var pv = Math.pow(10, i); ln(B.x, YB(pv), B.x + B.w, YB(pv), t.figLine, 0.6); lab(i < 0 ? '0.1' : i < 5 ? String(pv) : sup(i), B.x - 6, YB(pv), 'right'); }
       if (mark2) [[15, '15: 석유 창 들머리(어림)'], [160, '160: 끝 무렵(어림)']].forEach(function (r) { ln(B.x, YB(r[0]), B.x + B.w, YB(r[0]), t.figAccent, 1.6, [6, 4]); lab(r[1], B.x + 6, YB(r[0]) - 9, 'left', t.figAccent); });
-      else lab('15·160 의 눈금은 두 배 규칙에 맞춘 것이라 긋지 않는다', B.x + 6, B.y + 12, 'left', t.figAccent);
+      else lab(small ? '15·160 선은 두 배 규칙일 때만 긋는다' : '15·160 의 눈금은 두 배 규칙에 맞춘 것이라 긋지 않는다', B.x + B.w - 6, B.y + B.h - 28, 'right', t.figAccent);
+      if (o.Tm > 250) lab(small ? '석유 창을 크게 넘은 지수에는 뜻이 없다' : '석유 창(약 70~150 ℃)을 크게 넘은 구간의 지수에는 뜻을 두지 않는다', B.x + B.w - 6, B.y + B.h - 11, 'right', t.figAccent);
       ctx.save(); ctx.beginPath(); ctx.rect(B.x, B.y, B.w, B.h); ctx.clip(); ctx.strokeStyle = t.figRed; ctx.lineWidth = 3; ctx.beginPath(); var go = false; for (i = 0; i < o.t.length; i += 5) { if (o.I[i] < 0.1) continue; if (go) ctx.lineTo(X(o.t[i]), YB(o.I[i])); else ctx.moveTo(X(o.t[i]), YB(o.I[i])); go = true; } ctx.stroke(); ctx.restore();
       lab(test ? '시간 (백만 년, 120 ℃에 이른 때를 0 으로) — 왼쪽이 옛날' : '시간 (백만 년 전) — 왼쪽이 옛날', B.x + B.w / 2, B.y + B.h + 31, 'center');
       lab(small ? '두 배 규칙은 시간의 구실을 부풀린다 — 손으로 셈하는 어림' : '두 배 규칙은 시간의 구실을 부풀린다 — 열이 쌓이는 이치를 보는 어림이며 실제 성숙 모형이 아니다', 6, h - 10, 'left', t.figMuted);

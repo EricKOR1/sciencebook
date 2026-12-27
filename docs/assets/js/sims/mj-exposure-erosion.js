@@ -67,7 +67,7 @@ Sims.register('mj-exposure-erosion', {
       });
       if (sat <= ym) text('포화값 ' + sci(sat), F.X(xm) - 6, F.Y(sat) - 6 < B[1] + 14 ? F.Y(sat) + 16 : F.Y(sat) - 6, T.figRed, 'right', false, 12);
       else text('포화값 ' + sci(sat) + ' (그림 밖)', F.X(xm) - 6, B[1] + 16, T.figRed, 'right', false, 12);
-      text('긴 점선: 침식이 없을 때', F.X(xm) - 6, B[1] + B[3] - 8, T.figMuted, 'right', false, 12);
+      text('긴 점선: 침식이 없을 때', F.X(xm) - 6, st.bury && F.Y(sat) > B[1] + 44 ? B[1] + 16 : B[1] + B[3] - 8, T.figMuted, 'right', false, 12);
       dot(F.X(st.t + (st.bury ? st.tb : 0)), F.Y(N), T.figAmber);
       // (t, E)
       var em = isFinite(Em) ? nice(Math.max(Em, st.bury ? st.E : 0) * 1.05) : 0.05;

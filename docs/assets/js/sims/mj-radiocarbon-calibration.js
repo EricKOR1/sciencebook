@@ -46,8 +46,8 @@ Sims.register('mj-radiocarbon-calibration', {
       function bell(m, col, fill, dash) { p = [[x0, Y(m + 4 * s.sg)]]; for (i = -40; i <= 40; i++) p.push([x0 - bw * 0.92 * Math.exp(-i * i / 200), Y(m - i / 10 * s.sg)]); p.push([x0, Y(m - 4 * s.sg)]); if (fill) area(p, fill); line(p, col, 2, dash); }
       if (s.R > 0) bell(s.m, T.figMuted, null, [5, 4]); bell(v, T.figRed, T.figSoftRed);
       line(CV[s.c].p.map(function (a) { return [X(a[0]), Y(a[1])]; }), T.figBlue, 3);
-      for (i = 1; i < nn; i++) { q = th - 100 * i; line([[X(q), Y(c(q) + s.sg)], [X(q), Y(c(q) - s.sg)]], T.figInk, 1.6); ctx.beginPath(); ctx.arc(X(q), Y(c(q)), 4.5, 0, 7); ctx.fillStyle = T.figGreen; ctx.fill(); ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.2; ctx.stroke(); }
       xs.forEach(function (a, j) { ctx.beginPath(); ctx.arc(X(a), Y(v), 5, 0, 7); ctx.fillStyle = s.n > 1 && j !== kk ? T.figPaper : T.figAmber; ctx.fill(); ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.4; ctx.stroke(); });
+      for (i = 1; i < nn; i++) { q = th - 100 * i; line([[X(q), Y(c(q) + s.sg)], [X(q), Y(c(q) - s.sg)]], T.figInk, 1.6); ctx.beginPath(); ctx.arc(X(q), Y(c(q)), 4.5, 0, 7); ctx.fillStyle = T.figGreen; ctx.fill(); ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.2; ctx.stroke(); }
       var P = inn ? post(v, th, nn) : null, xu = s.R > 0 ? cross(s.m) : [], U = xu.length ? post(s.m, 0, 1) : null, one = inn && nn > 1 ? post(v, th, 1) : null, mx = 0;
       [P, U, one].forEach(function (D) { if (D) D.forEach(function (a) { if (a > mx) mx = a; }); });
       function dist(D, col, fill, dash) { p = [[X(XB), z1]]; for (i = XB - XA; i >= 0; i -= 2) p.push([X(XA + i), z1 - (z1 - z0 - 26) * D[i] / mx]); p.push([X(XA), z1]); if (fill) area(p, fill); line(p.slice(1, -1), col, 2.4, dash); }

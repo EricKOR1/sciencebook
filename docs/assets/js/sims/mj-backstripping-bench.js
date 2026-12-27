@@ -1,7 +1,7 @@
 /* 퇴적·층서학 8 ⑥: 층 넷의 두께·암상·연대·고수심·해수면을 바꾸며 압밀 되돌리기와 백스트리핑을 한다 */
 Sims.register('mj-backstripping-bench', {
   title: '백스트리핑 작업대 — 층을 벗기고, 부풀리고, 무게를 걷어 낸다',
-  caption: '「벗겨 보는 때」를 끌면 위층이 차례로 사라지고 아래층이 부푼다. 처음 화면은 예제 4 이다(이암이 다 쌓인 때 1.23 km, 지금 1.30 km). 압밀 되돌리기를 끄면 앞의 값이 0.87 km 로 줄어, 뒤 구간의 구조 침강이 실제보다 크게 나온다. 층의 자료를 바꾸거나 층을 더해 보고, 구간마다 적힌 빠르기가 어떻게 달라지는지 견주어 보라. ' +
+  caption: '「벗겨 보는 때」를 끌면 위층이 차례로 사라지고 아래층이 부푼다. 처음 화면은 예제 4 이다(이암이 다 쌓인 때 1.23 km, 지금 1.30 km). 압밀 되돌리기를 끄면 앞의 값이 0.87 km 로 줄어, 뒤 구간의 구조 침강이 실제보다 크게 나온다. 층의 자료를 바꾸거나 층을 더해 보고, 구간마다 적힌 빠르기가 어떻게 달라지는지 견주어 보라. 층을 더하면 새 층의 때가 아래층과 지금 사이에 고르게 놓이니, 자료의 값으로 고친다. ' +
     '지층 전체가 저마다 평형을 이룬다는 에어리 가정과, 공극률이 깊이만으로 정해진다는 지수 곡선을 쓴 셈이다. 판의 힘, 깎여 나간 층, 교결과 과압은 넣지 않았다. 고수심과 해수면은 각 층의 맨 위가 쌓인 때의 값이고, 침강이 시작한 때는 깊이 0 으로 놓는다.',
   init: function (api) {
     var ID = 'mj-backstripping-bench', RA = 3250, RW = 1030;
@@ -33,13 +33,17 @@ Sims.register('mj-backstripping-bench', {
     [0, 1, 2, 3].forEach(function (i) { sb[i] = api.button((i + 1) + '번 층', function () { sel = i; sync(); draw(); }, { toggle: true, pressed: i === 0, parent: g1 }); });
     var bOn = api.button('이 층 빼기', function () {
       if (sel === 0) return;
-      if (L[sel].on) { for (var j = sel; j < 4; j++) L[j].on = 0; } else { for (var m = 0; m <= sel; m++) L[m].on = 1; for (m = 1; m <= sel; m++) L[m].a = Math.round(Math.max(L[0].a, sel) * (sel - m) / sel); }   // 더한 층의 때는 고르게 나눠 둔다
+      if (L[sel].on) { for (var j = sel; j < 4; j++) L[j].on = 0; } else {   // 적어 둔 때는 그대로 두고, 새 층(과 자리가 모자라는 맨 위층)의 때만 그 아래층과 지금 사이를 고르게 나눠 둔다
+        var p = count() - 1, m; while (p > 0 && L[p].a < sel - p) p--;
+        var a0 = L[p].a = Math.max(L[p].a, sel - p); for (m = 0; m <= sel; m++) L[m].on = 1;
+        for (m = p + 1; m <= sel; m++) L[m].a = Math.round(a0 * (sel - m) / (sel - p));
+      }
       now = count() - 1; fixAges(); sync(); draw();
     });
     var g2 = api.group(), kb = {};
     Object.keys(LI).forEach(function (k) { kb[k] = api.button(LI[k].n, function () { L[sel].k = k; sync(); draw(); }, { toggle: true, pressed: false, parent: g2 }); });
     var sH = api.slider({ id: ID + '-h', label: '고른 층의 지금 두께', min: 0.1, max: 2.5, step: 0.01, value: 1.5, format: function (v) { return v.toFixed(2) + ' km'; }, onInput: function (v) { if (lock) return; L[sel].h = v; draw(); } });
-    var sA = api.slider({ id: ID + '-a', label: '고른 층의 맨 위가 쌓인 때', min: 0, max: 145, step: 1, value: 50, format: function (v) { return v + '백만 년 전'; }, onInput: function (v) { if (lock) return; L[sel].a = v; fixAges(); sync(); draw(); } });
+    var sA = api.slider({ id: ID + '-a', label: '고른 층의 맨 위가 쌓인 때', min: 0, max: 148, step: 1, value: 50, format: function (v) { return v + '백만 년 전'; }, onInput: function (v) { if (lock) return; L[sel].a = v; fixAges(); sync(); draw(); } });
     var sW = api.slider({ id: ID + '-w', label: '그때의 고수심', min: 0, max: 1000, step: 10, value: 200, format: function (v) { return v + ' m'; }, onInput: function (v) { if (lock) return; L[sel].w = v; draw(); } });
     var sE = api.slider({ id: ID + '-e', label: '그때의 해수면(지금보다)', min: -100, max: 200, step: 10, value: 0, format: function (v) { return (v > 0 ? '+' : '') + mm(v) + ' m'; }, onInput: function (v) { if (lock) return; L[sel].E = v; draw(); } });
     var sS = api.slider({ id: ID + '-start', label: '퇴적이 시작한 때', min: 1, max: 150, step: 1, value: 100, format: function (v) { return v + '백만 년 전'; }, onInput: function (v) { if (lock) return; start = v; fixAges(); sync(); draw(); } });
@@ -50,7 +54,7 @@ Sims.register('mj-backstripping-bench', {
     api.button('예제 4 값으로', function () { L = ex4(); start = 100; sel = 0; now = 1; opt = { dc: true, w: true, E: true }; sync(); draw(); }, { primary: true });
     function count() { return L.filter(function (x) { return x.on; }).length; }
     function fixAges() {   // 고른 층의 때를 지키면서 아래층은 더 오래, 위층은 더 젊게 맞춘다
-      var n = count(), i; if (n > sel) L[sel].a = Math.max(n - 1 - sel, L[sel].a);
+      var n = count(), i; if (n > sel) L[sel].a = Math.min(148 - sel, Math.max(n - 1 - sel, L[sel].a));   // 아래층과 시작한 때가 150 안에 들어가게
       for (i = Math.min(sel, n - 1) - 1; i >= 0; i--) L[i].a = Math.max(L[i].a, L[i + 1].a + 1);
       for (i = Math.min(sel, n - 1) + 1; i < n; i++) L[i].a = Math.max(n - 1 - i, Math.min(L[i].a, L[i - 1].a - 1));
       start = Math.min(150, Math.max(start, L[0].a + 1));
@@ -92,7 +96,8 @@ Sims.register('mj-backstripping-bench', {
         }
         ctx.restore(); ctx.strokeStyle = t.figInk; ctx.lineWidth = 1.2; ctx.strokeRect(cx, y1, cw, y2 - y1);
         if (y2 - y1 > 15) lab(nm, cx + cw / 2, (y1 + y2) / 2, 'center', null, true);
-        if (y2 - y1 > 12) lab((s.bot - s.top).toFixed(2) + ' km', cx + cw + 8, (y1 + y2) / 2, 'left');
+        var ym = (y1 + y2) / 2, yy = YA(cur.Y); if (Math.abs(ym - yy) < 14) ym = yy + (ym < yy ? -14 : 14);   // 파선 Y 의 이름표와 겹치지 않게
+        if (y2 - y1 > 12) lab((s.bot - s.top).toFixed(2) + ' km', cx + cw + 8, ym, 'left');
       });
       ln(cx - 6, YA(cur.Y), cx + cw + 16, YA(cur.Y), t.figRed, 2.4, [6, 4]); lab('Y', cx + cw + 19, YA(cur.Y), 'left', t.figRed, true);
       lab('파선 Y: 물만 있었다면 바닥이 있을 깊이', small ? 6 : 6, A.y + A.h + 18, 'left', t.figRed); lab('맨 위의 칸은 그때의 물', 6, A.y + A.h + 35, 'left', t.figMuted);
