@@ -1,7 +1,7 @@
 /* 광물·암석학 8 — 섭입한 대륙 지각의 에클로자이트화와 부력 */
 Sims.register('mj-eclogite-buoyancy', {
   title: '에클로자이트화와 부력 — 어디까지 반응하면 가라앉는가',
-  caption: '에클로자이트가 된 부피 분율 f 와 두 밀도를 바꿔 보자. 평균 밀도 ρ = (1−f)·ρ(지각) + f·ρ(에클로자이트)가 둘레 맨틀의 밀도를 넘는 순간 부력의 방향이 뒤집힌다. 기본값(지각 2.75, 맨틀 3.30, 에클로자이트 3.50 g/cm³)에서 부력이 0이 되는 분율은 약 0.73(0.55/0.75 = 0.733)이다. 「부력이 0 이 되는 f 로 맞추기」를 누르면 막대 끝이 기준선에 정확히 닿는다. 오른쪽 어림 속도는 지름 10 km 덩어리가 점성 10²⁰ Pa·s 의 맨틀 속을 움직인다고 본 스토크스 어림이며, 실제 되돌아옴은 섭입 통로의 흐름과 변형이 함께 정한다. 밀도는 예제 12 의 모형 값이다.',
+  caption: '에클로자이트가 된 부피 분율 f 와 두 밀도를 바꿔 보자. 평균 밀도 ρ = (1−f)·ρ(지각) + f·ρ(에클로자이트)가 둘레 맨틀의 밀도를 넘는 순간 부력의 방향이 뒤집힌다. 기본값(지각 2.75, 맨틀 3.30, 에클로자이트 3.50 g/cm³)에서 부력이 0이 되는 분율은 약 0.73(0.55/0.75 = 0.733)이다. 「부력이 0 이 되는 f 로 맞추기」를 누르면 막대 끝이 기준선에 정확히 닿고 조각이 멈춘다. 지각의 처음 밀도는 대륙 지각(2.6~2.8)에서 해양 지각(약 3.0)까지 바꿀 수 있다. 오른쪽 어림 속도는 지름 10 km 덩어리가 점성 10²⁰ Pa·s 의 맨틀 속을 움직인다고 본 스토크스 어림이며, 실제 되돌아옴은 섭입 통로의 흐름과 변형이 함께 정한다. 밀도는 예제 12 의 모형 값이다.',
   init: function (api) {
     var RHO_ECL = 3.50;
     var state = { f: 0.30, rc: 2.75, rm: 3.30 };
@@ -28,7 +28,7 @@ Sims.register('mj-eclogite-buoyancy', {
       sF.set(Math.round(fc * 1000) / 1000); state.f = fc; upd();
     });
     api.slider({
-      id: 'mj-ecl-rc', label: '지각의 처음 밀도', min: 2.6, max: 2.9, step: 0.01, value: state.rc,
+      id: 'mj-ecl-rc', label: '지각의 처음 밀도', min: 2.6, max: 3.0, step: 0.01, value: state.rc,
       format: function (v) { return v.toFixed(2) + ' g/cm³'; },
       onInput: function (v) { state.rc = v; upd(); },
     });
@@ -42,6 +42,12 @@ Sims.register('mj-eclogite-buoyancy', {
     function fCrit() {
       if (RHO_ECL <= state.rc) return null;
       return (state.rm - state.rc) / (RHO_ECL - state.rc);
+    }
+    /* 부력의 방향: +1 가라앉음, −1 떠오름, 0 중립. 중립 판정을 먼저 한다 */
+    function dir() {
+      var d = rhoAvg() - state.rm;
+      if (Math.abs(d) < 5e-4) return 0;
+      return d > 0 ? 1 : -1;
     }
     function speed() {
       /* 스토크스 어림: v = 2 Δρ g a² / (9 η), a = 5 km, η = 1e20 Pa·s */
@@ -87,11 +93,11 @@ Sims.register('mj-eclogite-buoyancy', {
       }
 
       /* 막대 */
-      var ra = rhoAvg(), sink = ra > state.rm;
+      var ra = rhoAvg(), dd = dir(), sink = dd > 0;
       ctx.fillStyle = T.figPanel; ctx.strokeStyle = T.figLine; ctx.lineWidth = 1;
       ctx.beginPath(); ctx.rect(x0, yb, x1 - x0, bh); ctx.fill(); ctx.stroke();
-      ctx.fillStyle = sink ? T.figSoftRed : T.figSoftBlue;
-      ctx.strokeStyle = sink ? T.figRed : T.figBlue; ctx.lineWidth = 2;
+      ctx.fillStyle = dd === 0 ? T.figSoftAmber : (sink ? T.figSoftRed : T.figSoftBlue);
+      ctx.strokeStyle = dd === 0 ? T.figInk : (sink ? T.figRed : T.figBlue); ctx.lineWidth = 2;
       ctx.beginPath(); ctx.rect(x0, yb, Math.max(2, X(ra) - x0), bh); ctx.fill(); ctx.stroke();
 
       /* 맨틀 기준선 */
@@ -110,8 +116,8 @@ Sims.register('mj-eclogite-buoyancy', {
       /* 판정 */
       ctx.textAlign = 'left';
       ctx.font = '15px ' + (T.fontBody || 'sans-serif');
-      ctx.fillStyle = sink ? T.figRed : T.figBlue;
-      ctx.fillText(sink ? '가라앉음' : '떠오름', b.x + 18, yb + bh + 66);
+      ctx.fillStyle = dd === 0 ? T.figInk : (sink ? T.figRed : T.figBlue);
+      ctx.fillText(dd === 0 ? '중립 (부력 0)' : (sink ? '가라앉음' : '떠오름'), b.x + 18, yb + bh + 66);
       ctx.font = '12.5px ' + (T.fontBody || 'sans-serif');
       ctx.fillStyle = T.figInk;
       ctx.fillText('\u03c1 = (1 \u2212 f)\u00b7' + state.rc.toFixed(2) + ' + f\u00b7' + RHO_ECL.toFixed(2)
@@ -148,14 +154,21 @@ Sims.register('mj-eclogite-buoyancy', {
 
       /* 지각 조각 — 깊이 100 km 에 둔다 */
       var cx = b.x + (b.w - 16 + 44) / 2, cy = Y(100);
-      var sink = rhoAvg() > state.rm;
-      ctx.fillStyle = sink ? T.figSoftRed : T.figSoftBlue;
-      ctx.strokeStyle = sink ? T.figRed : T.figBlue; ctx.lineWidth = 2.2;
+      var dd = dir(), sink = dd > 0;
+      ctx.fillStyle = dd === 0 ? T.figSoftAmber : (sink ? T.figSoftRed : T.figSoftBlue);
+      ctx.strokeStyle = dd === 0 ? T.figInk : (sink ? T.figRed : T.figBlue); ctx.lineWidth = 2.2;
       ctx.beginPath(); ctx.rect(cx - 34, cy - 15, 68, 30); ctx.fill(); ctx.stroke();
       ctx.fillStyle = T.figInk; ctx.textAlign = 'center'; ctx.font = '11.5px ' + (T.fontBody || 'sans-serif');
       ctx.fillText('지각 조각', cx, cy);
 
-      /* 화살표 */
+      /* 화살표 — 중립이면 그리지 않는다 */
+      if (dd === 0) {
+        ctx.fillStyle = T.figInk; ctx.textAlign = 'center'; ctx.font = '12px ' + (T.fontBody || 'sans-serif');
+        ctx.fillText('0.00 cm/년 \u2014 멈춤 (중립)', cx, cy + 34);
+        ctx.fillStyle = T.figMuted; ctx.font = '11.5px ' + (T.fontBody || 'sans-serif');
+        ctx.fillText('스토크스 어림 (지름 10 km, 점성 10²⁰ Pa·s)', cx, bot + 18);
+        return;
+      }
       var v = speed(), up = v < 0;
       var len = Math.min(60, 14 + Math.abs(v) * 16);
       var ya = up ? cy - 20 : cy + 20, yb2 = up ? cy - 20 - len : cy + 20 + len;
@@ -178,9 +191,10 @@ Sims.register('mj-eclogite-buoyancy', {
     function upd() {
       var ra = rhoAvg(), fc = fCrit();
       rAvg.set(ra.toFixed(3) + ' g/cm³');
-      rState.set(ra > state.rm ? '아래로 (가라앉음)' : (Math.abs(ra - state.rm) < 5e-4 ? '0 (중립)' : '위로 (떠오름)'));
+      var dd = dir();
+      rState.set(dd === 0 ? '0 (중립)' : (dd > 0 ? '아래로 (가라앉음)' : '위로 (떠오름)'));
       rFc.set(fc === null ? '없음' : fc.toFixed(3) + ' (약 ' + fc.toFixed(2) + ')');
-      rV.set(Math.abs(speed()).toFixed(2) + ' cm/년');
+      rV.set(dd === 0 ? '0.00 cm/년 (멈춤)' : Math.abs(speed()).toFixed(2) + ' cm/년 ' + (dd > 0 ? '아래로' : '위로'));
       draw();
     }
 
