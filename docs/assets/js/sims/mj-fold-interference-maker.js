@@ -22,8 +22,8 @@ Sims.register('mj-fold-interference-maker', {
     function type() {
       if (st.A1 < 0.05 || st.A2 < 0.05) return ['습곡이 하나뿐', '간섭 없음'];
       var par = st.t <= 20, cro = st.t >= 60, keep = st.d >= 70, bend = st.d <= 50;
-      if (keep && par) return ['0형', '무늬 없음 — 습곡이 커지거나 상쇄된 듯 보인다']; if (keep && cro) return ['1형 (돔–분지)', '닫힌 고리'];
-      if (bend && cro) return ['2형 (버섯–초승달)', '휜 축적을 따라 초승달·버섯']; if (bend && par) return ['3형 (갈고리)', st.sec ? '갈고리, 닫힌 고리 없음' : '힌지선에 나란한 면이라 줄무늬만'];
+      if (keep && par) return ['0형', '무늬 없음 — 습곡이 커지거나 상쇄된 듯 보인다']; if (keep && cro) return ['1형 (돔–분지)', st.sec ? '이 면에는 닫힌 고리가 없다. 수평면으로 자르면 보인다' : '닫힌 고리'];
+      if (bend && cro) return ['2형 (버섯–초승달)', st.sec ? '초승달·버섯은 수평면으로 자르면 보인다' : '휜 축적을 따라 초승달·버섯']; if (bend && par) return ['3형 (갈고리)', st.sec ? '갈고리, 닫힌 고리 없음' : st.t < 1 ? '힌지선에 나란한 면이라 줄무늬만' : '두 힌지선에 나란한 면이라 거의 줄무늬'];
       return ['중간', (keep || bend ? '두 힌지선의 각이' : '축면의 경사가') + ' 유형 사이에 있다'];
     }
     function rgb(c) { var m = /^#?([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})/i.exec(c.trim()); return m ? [1, 2, 3].map(function (i) { return parseInt(m[i], 16); }) : [120, 150, 160]; }
@@ -56,9 +56,9 @@ Sims.register('mj-fold-interference-maker', {
       var kx = nar ? lx + B - 44 : lx + 52, ky = nar ? y0 + 52 : y0 + 158, kr = nar ? 34 : 44;   // 힌지선의 방향판(위에서 본 것)
       ctx.beginPath(); ctx.arc(kx, ky, kr, 0, 7); ctx.strokeStyle = T.figLine; ctx.lineWidth = 1; ctx.stroke(); ln(kx, ky - kr, kx, ky + kr, T.figRed, 2.6); ln(kx + sn * kr, ky + ct * kr, kx - sn * kr, ky - ct * kr, T.figViolet, 2.6, [9, 5]);
       if (nar) txt('오른쪽 원: 위에서 본 두 힌지선', lx, y0 + 72, T.figMuted, 'left', false, 12); else txt('위에서 본 두 힌지선의 방향', lx, ky + kr + 20, T.figMuted, 'left', false, 12.5);
-      var yy = nar ? y0 + 92 : ky + kr + 48; txt(bent ? 'F1 축면이 휘었다 → F1 이 먼저' : st.d >= 88 ? 'F1 축면이 곧다' : '', lx, yy, T.figInk, 'left', true, 13);
+      var yy = nar ? y0 + 92 : ky + kr + 48; txt(bent ? (st.d >= 70 ? 'F1 축면이 조금 휘었다' : 'F1 축면이 휘었다 → F1 이 먼저') : st.d >= 88 ? 'F1 축면이 곧다' : '', lx, yy, T.figInk, 'left', true, 13);
       if (!nar) { txt('F1 축면은 x 가 커지는 쪽으로 ' + st.d + '° 기운다', lx, yy + 22, T.figMuted, 'left', false, 12.5); }
-      rT.set(ty[0]); rA.set(st.A1 < 0.05 ? '없음' : bent ? '휨' : '곧음'); rS.set(st.sec ? 'F1 힌지선에 수직인 연직면' : '수평면(두 힌지선에 나란함)');
+      rT.set(ty[0]); rA.set(st.A1 < 0.05 ? '없음' : bent ? (st.d >= 70 ? '조금 휨' : '휨') : '곧음'); rS.set(st.sec ? 'F1 힌지선에 수직인 연직면' : '수평면(두 힌지선에 나란함)');
     }
     api.onResize(draw); draw();
   },
