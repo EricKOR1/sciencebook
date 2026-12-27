@@ -21,14 +21,16 @@ Sims.register('mj-stripe-anomaly-fit', {
     var sE = api.slider({ id: ID + '-east', label: '동쪽 반확장 속도', min: 0.5, max: 8, step: 0.1, value: 3, format: vf, onInput: function (v) { st.e = v; if (st.tie && !lock) { lock = true; sW.set(v); lock = false; } draw(); } });
     var bTie = api.button('대칭으로 묶기', function () { tie(!st.tie); }, { toggle: true, pressed: true });
     api.slider({ id: ID + '-depth', label: '자성층 깊이 h', min: 2, max: 5, step: 0.1, value: 3, format: function (v) { return v.toFixed(1) + ' km'; }, onInput: function (v) { st.h = v; draw(); } });
-    api.slider({ id: ID + '-x', label: '읽는 자리 (동쪽이 양)', min: -160, max: 160, step: 0.1, value: 0, format: function (v) { return sg(v, 1) + ' km'; }, onInput: function (v) { st.x = v; draw(); } });
+    var sX = api.slider({ id: ID + '-x', label: '읽는 자리 (동쪽이 양)', min: -160, max: 160, step: 0.1, value: 0, format: function (v) { return sg(v, 1) + ' km'; }, onInput: function (v) { st.x = v; draw(); } });
     var sT = api.slider({ id: ID + '-time', label: '시각', min: 0, max: T0, step: 0.01, value: T0, format: function (v) { return T0 - v < 0.005 ? '지금' : Math.round((T0 - v) * 100) + '만 년 전'; }, onInput: function (v) { st.ago = Math.max(0, T0 - v); if (st.ago < 0.005) st.ago = 0; draw(); } });
     var gG = api.group(), geo = {}; [['high', '고위도 해령'], ['ew', '적도의 동서 해령'], ['ns', '적도의 남북 해령']].forEach(function (q) { geo[q[0]] = api.button(q[1], function () { if (fit) endFit(); setGeo(q[0]); }, { toggle: true, pressed: q[0] === 'high', parent: gG }); });
     var gR = api.group(), rng = {}; [40, 80, 160].forEach(function (r) { rng[r] = api.button('±' + r + ' km', function () { st.range = r; Object.keys(rng).forEach(function (k) { rng[k].setAttribute('aria-pressed', +k === r ? 'true' : 'false'); }); draw(); }, { toggle: true, pressed: r === 80, parent: gR }); });
     var gP = api.group(), bP = api.button('시간 재생 ▶', function () { toggle(); }, { parent: gP });
     var bF = api.button('관측 곡선 맞추기', function () { newFit(); }, { primary: true, parent: gP }), bA = api.button('숨은 속도 보기', function () { if (fit) { fit.show = !fit.show; draw(); } }, { parent: gP }), bE = api.button('맞추기 끝내기', function () { endFit(); draw(); }, { parent: gP });
     function tie(o) { st.tie = o; bTie.setAttribute('aria-pressed', o ? 'true' : 'false'); if (o) sE.set(st.w); else draw(); }
-    function setGeo(g) { st.geo = g; Object.keys(geo).forEach(function (k) { geo[k].setAttribute('aria-pressed', k === g ? 'true' : 'false'); }); draw(); }
+    /* 동서 해령에서는 단면이 남북이므로 조절 이름도 남쪽·북쪽으로 바꾼다 */
+    function rename(sl, s) { sl.input.parentNode.firstChild.firstChild.nodeValue = s + ' '; }
+    function setGeo(g) { st.geo = g; var n = g === 'ew'; rename(sW, (n ? '남쪽' : '서쪽') + ' 반확장 속도'); rename(sE, (n ? '북쪽' : '동쪽') + ' 반확장 속도'); rename(sX, '읽는 자리 (' + (n ? '북쪽' : '동쪽') + '이 양)'); Object.keys(geo).forEach(function (k) { geo[k].setAttribute('aria-pressed', k === g ? 'true' : 'false'); }); draw(); }
     function newFit() {
       stop(); function r() { return Math.round((1 + Math.random() * 5) * 10) / 10; }
       var q; do { q = nth ? [r(), r()] : [2.2, 4.1]; } while (Math.abs(q[0] - st.w) < 0.05 || Math.abs(q[1] - st.e) < 0.05); nth++;
@@ -36,7 +38,7 @@ Sims.register('mj-stripe-anomaly-fit', {
       bA.hidden = bE.hidden = false; bF.textContent = '새 관측 곡선'; st.tie = false; bTie.setAttribute('aria-pressed', 'false'); sT.set(T0); setGeo('high');
     }
     function endFit() { fit = null; bA.hidden = bE.hidden = true; bF.textContent = '관측 곡선 맞추기'; }
-    function rms(f) { var s = 0, n = 0; fit.pts.forEach(function (p) { if (f(p[0])) { var d = p[1] - dF(p[0], st.w, st.e, st.h, 0, 'high'); s += d * d; n++; } }); return Math.sqrt(s / n); }
+    function rms(f) { var s = 0, n = 0; fit.pts.forEach(function (p) { if (f(p[0])) { var d = p[1] - dF(p[0], st.w, st.e, st.h, st.ago, 'high'); s += d * d; n++; } }); return Math.sqrt(s / n); }
     function toggle() {
       if (play) { stop(); return; } if (fit) endFit();
       if (api.reduced) { sT.set(st.ago < 0.005 ? 0 : Math.min(T0, T0 - st.ago + 0.5)); return; }
@@ -87,9 +89,9 @@ Sims.register('mj-stripe-anomaly-fit', {
       var ay = S.y + S.h, stp = RR / 4; for (i = -4; i <= 4; i++) { if (sm && i % 2) continue; ln(X(i * stp), ay, X(i * stp), ay + 5, t.figInk, 1); lab(i ? sg(i * stp, 0) : '0', X(i * stp), ay + 15, 'center'); }
       var ew = st.geo === 'ew'; lab('해령 축에서의 거리 (km)', A.x + A.w / 2, ay + 33, 'center'); lab(ew ? '남' : '서', A.x, ay + 33, 'left', t.figInk, true, 13); lab(ew ? '북' : '동', A.x + A.w, ay + 33, 'right', t.figInk, true, 13);
       var ky = ay + 55; ctx.fillStyle = t.figSoftBlue; ctx.fillRect(A.x, ky - 7, 22, 14); ctx.save(); ctx.beginPath(); ctx.rect(A.x, ky - 7, 22, 14); ctx.clip(); for (i = -14; i < 22; i += 7) ln(A.x + i, ky + 7, A.x + i + 14, ky - 7, t.figBlue, 1.6); ctx.restore(); ctx.strokeStyle = t.figInk; ctx.lineWidth = 1; ctx.strokeRect(A.x, ky - 7, 22, 14); lab('정자극 띠', A.x + 28, ky, 'left'); ctx.strokeStyle = t.figInk; ctx.lineWidth = 1; ctx.strokeRect(A.x + 98, ky - 7, 22, 14); lab('역자극 띠', A.x + 126, ky, 'left');
-      var msg = fit ? (fit.show ? '숨은 속도: 서 ' + fit.w.toFixed(1) + ', 동 ' + fit.e.toFixed(1) + ' cm/년, 깊이 3.0 km' : '점: 관측 곡선(고위도, 깊이 3.0 km 로 만든 가상 자료)') : ew ? '이때 ‘서쪽’ 조절은 남쪽, ‘동쪽’ 조절은 북쪽 판이다' : st.geo === 'ns' ? '⊗ 화면 안쪽(북) · ⊙ 바깥쪽(남)으로 자기화' : '띠 속의 화살표: 자기화의 방향';
+      var msg = fit ? (fit.show ? '숨은 속도: 서 ' + fit.w.toFixed(1) + ', 동 ' + fit.e.toFixed(1) + ' cm/년, 깊이 3.0 km' : '점: 관측 곡선(고위도, 깊이 3.0 km 로 만든 가상 자료)') : ew ? '띠 속의 화살표: 자기화의 방향(오른쪽이 북)' : st.geo === 'ns' ? '⊗ 화면 안쪽(북) · ⊙ 바깥쪽(남)으로 자기화' : '띠 속의 화살표: 자기화의 방향';
       if (sm) lab(msg, 6, ky + 23, 'left', fit && fit.show ? t.figAccent : t.figInk); else lab(msg, A.x + A.w, ky, 'right', fit && fit.show ? t.figAccent : t.figInk);
-      rX.set(sg(st.x, 1) + ' km 에서 ' + sg(here, 0) + ' nT'); rW.set((st.w + st.e).toFixed(1) + ' cm/년'); rJ.set(Math.abs(st.w - st.e) < 0.05 ? (0.8 * st.e).toFixed(1) + ' km' : '서 ' + (0.8 * st.w).toFixed(1) + ' / 동 ' + (0.8 * st.e).toFixed(1) + ' km');
+      rX.set(sg(st.x, 1) + ' km 에서 ' + sg(here, 0) + ' nT'); rW.set((st.w + st.e).toFixed(1) + ' cm/년'); rJ.set(Math.abs(st.w - st.e) < 0.05 ? (0.8 * st.e).toFixed(1) + ' km' : (ew ? '남 ' : '서 ') + (0.8 * st.w).toFixed(1) + (ew ? ' / 북 ' : ' / 동 ') + (0.8 * st.e).toFixed(1) + ' km');
       rR.set(fit ? rms(function (x) { return x < 0; }).toFixed(0) + ' / ' + rms(function (x) { return x > 0; }).toFixed(0) + ' / ' + rms(function () { return true; }).toFixed(0) + ' nT' : '맞추기를 누르면 셈한다');
     }
     bA.hidden = bE.hidden = true;

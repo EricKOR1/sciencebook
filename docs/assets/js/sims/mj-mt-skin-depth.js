@@ -52,8 +52,8 @@ Sims.register('mj-mt-skin-depth', {
       var p = [], E = 0; for (i = 0; i <= 140; i++) { var z = Math.pow(10, -1 + zr * i / 140); p.push([ax(field(z, Tp)), zy(z)]); } path(p, T.figBlue, 2.8, [], { x: L.x, y: L.y, w: L.w + 3, h: L.h });
       function chip(s, x, y, al, c) { ctx.font = 'bold 12px ' + T.fontBody; var q = ctx.measureText(s).width; ctx.globalAlpha = 0.85; ctx.fillStyle = T.figPaper; ctx.fillRect(al === 'right' ? x - q - 3 : x - 3, y - 8, q + 6, 16); ctx.globalAlpha = 1; lab(s, x, y, al, c, true); }
       var y1 = Math.max(L.y + 12, yh - 13), y2 = Math.min(L.y + L.h - 12, yh + 13); if (y2 - y1 < 18) { if (y1 <= L.y + 12) y2 = y1 + 19; else y1 = y2 - 19; }
-      chip('위층 ' + sg(r1) + ' Ω·m', L.x + 8, y1, 'left', T.figInk); chip('아래층 ' + sg(r2) + ' Ω·m', L.x + 8, y2, 'left', T.figInk);
       if (d1 >= 0.1 && d1 <= 300) { var yd = zy(d1); ln(L.x, yd, L.x + L.w, yd, T.figRed, 1.8, [6, 4]); chip('δ₁ = ' + sg(d1) + ' km', L.x + L.w - 8, yd + (yd > L.y + L.h - 24 ? -11 : 11), 'right', T.figRed); } else chip(d1 < 0.1 ? 'δ₁ < 0.1 km ↑' : 'δ₁ > 300 km ↓', L.x + L.w - 8, d1 < 0.1 ? L.y + 12 : L.y + L.h - 12, 'right', T.figRed);
+      chip('위층 ' + sg(r1) + ' Ω·m', L.x + 8, y1, 'left', T.figInk); chip('아래층 ' + sg(r2) + ' Ω·m', L.x + 8, y2, 'left', T.figInk);
       /* 곡선 */
       function tx(b, t) { return b.x + (Math.log10(t) + 3) / 7 * b.w; } function ry(r) { return A.y + A.h - Math.log10(r) / 4 * A.h; } function phy(v) { return B.y + B.h - v / 90 * B.h; }
       [A, B].forEach(function (b) { ctx.fillStyle = T.figPanel; ctx.fillRect(b.x, b.y, b.w, b.h); for (i = -3; i <= 4; i++) { ln(tx(b, Math.pow(10, i)), b.y, tx(b, Math.pow(10, i)), b.y + b.h, T.figLine, 0.6); lab(ten(i), tx(b, Math.pow(10, i)), b.y + b.h + 12, 'center', T.figMuted, false, 11); } });

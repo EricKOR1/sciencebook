@@ -60,25 +60,27 @@ Sims.register('mj-sounding-curve', {
       function lab(s, x, y, al, c, b, z) { ctx.font = (b ? 'bold ' : '') + (z || 12) + 'px ' + T.fontBody; ctx.textAlign = al || 'left'; ctx.fillStyle = c || T.figInk; ctx.fillText(s, x, y); }
       function ln(x1, y1, x2, y2, c, lw, d) { ctx.strokeStyle = c; ctx.lineWidth = lw || 1; ctx.setLineDash(d || []); ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke(); ctx.setLineDash([]); }
       /* 층 기둥 */
-      var X = 44, Y = 44, W = sm ? w - 60 : w * 0.34 - 20, Hc = sm ? h * 0.36 - 44 : h - 84, zm = Math.max(depth(M), held ? depth(held) : 0) > 56 ? 120 : 60;
+      var X = 44, Y = 44, W = sm ? w - 60 : w * 0.34 - 34, Hc = sm ? h * 0.36 - 44 : h - 84, zm = Math.max(depth(M), held ? depth(held) : 0) > 56 ? 120 : 60;
       function zy(z) { return Y + z / zm * Hc; }
-      var cw = held ? (W - 10) / 2 : W * 0.62;
+      var cw = held ? (W - 10) / 2 : W * 0.8, sw = Math.max(22, cw - (sm ? 90 : 72));   // 기둥의 폭과 그 안의 땅 그림 폭
       lab('깊이 (m)', 4, 14, 'left', T.figMuted); for (i = 0; i <= 6; i++) { ln(X - 5, zy(i * zm / 6), X, zy(i * zm / 6), T.figLine); lab('' + i * zm / 6, X - 8, zy(i * zm / 6), 'right', T.figMuted, false, 11); }
       function col(m, x, dash, name) {
         var L = layers(m), z = 0, soft = m.n === 2 ? [T.figSoftAmber, T.figSoftGreen] : [T.figSoftAmber, T.figSoftBlue, T.figSoftGreen], last = -99;
         lab(name, x, 30, 'left', null, true);
         L.r.forEach(function (r, k) {
-          var y1 = zy(z), y2 = k < L.h.length ? zy(z + L.h[k]) : Y + Hc; ctx.fillStyle = soft[k]; ctx.fillRect(x, y1, cw, y2 - y1); z += L.h[k] || 0;
-          if (k) ln(x, y1, x + cw, y1, T.figInk, 1.6, dash);
+          var y1 = zy(z), y2 = k < L.h.length ? zy(z + L.h[k]) : Y + Hc; ctx.fillStyle = soft[k]; ctx.fillRect(x, y1, sw, y2 - y1); z += L.h[k] || 0;
+          if (k) ln(x, y1, x + sw, y1, T.figInk, 1.6, dash);
         });
-        ctx.setLineDash(dash); ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.4; ctx.strokeRect(x, Y, cw, Hc); ctx.setLineDash([]);
-        z = 0; L.r.forEach(function (r, k) { var y1 = zy(z), y2 = k < L.h.length ? zy(z + L.h[k]) : Y + Hc, y = k === L.r.length - 1 ? Math.max(y1 + 16, Math.min(y1 + 40, (y1 + y2) / 2)) : (y1 + y2) / 2; if (k === 0) y = Math.max(y, Y + 8); y = Math.max(y, last + 15); last = y; lab(sg(r) + ' Ω·m', x + cw / 2, y, 'center', null, true, 12); z += L.h[k] || 0; });
+        ctx.setLineDash(dash); ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.4; ctx.strokeRect(x, Y, sw, Hc); ctx.setLineDash([]);
+        z = 0; L.r.forEach(function (r, k) {   // 이름표는 기둥 밖에 두고 이음선으로 가리킨다
+          var y1 = zy(z), y2 = k < L.h.length ? zy(z + L.h[k]) : Y + Hc, c = k === L.r.length - 1 ? Math.min(y1 + 30, (y1 + y2) / 2) : (y1 + y2) / 2, y = Math.max(c, last + 17, Y + 7); last = y; z += L.h[k] || 0;
+          ln(x + sw - 6, c, x + sw + 4, y, T.figInk, 1); lab(sg(r) + ' Ω·m', x + sw + 7, y, 'left', null, true, 12);
+        });
       }
       col(M, X, [], held ? '지금' : '지금 땅'); if (held) col(held, X + cw + 10, [5, 4], '붙든 땅');
-      var zq = Math.min(z0, zm), yq = zy(zq); ln(X, yq, X + cw, yq, T.figRed, 1.8, [2, 3]);
+      var zq = Math.min(z0, zm), yq = zy(zq); ln(X, yq, X + sw, yq, T.figRed, 1.8, [2, 3]);
       ctx.fillStyle = T.figRed; ctx.beginPath(); ctx.moveTo(X, yq); ctx.lineTo(X + 9, yq - 5); ctx.lineTo(X + 9, yq + 5); ctx.fill();
-      if (!held) { lab('0.52a', X + cw + 6, Math.max(Y + 6, Math.min(yq, Y + Hc - 18)) - 0, 'left', T.figRed, true); lab(z0 > zm ? '더 깊다 ↓' : '= ' + sg(z0) + ' m', X + cw + 6, Math.max(Y + 6, Math.min(yq, Y + Hc - 18)) + 15, 'left', T.figRed); }
-      else lab('붉은 세모: 0.52a = ' + sg(z0) + ' m' + (z0 > zm ? ' (더 깊다)' : ''), X, Y + Hc + 14, 'left', T.figRed, false, 11);
+      lab('세모: 0.52a = ' + sg(z0) + ' m' + (z0 > zm ? ' (더 깊다)' : ''), X, Y + Hc + 14, 'left', T.figRed, true, 11.5);
       /* 곡선 */
       var gx = sm ? 50 : w * 0.34 + 60, gy = sm ? h * 0.36 + 56 : 44, gw = w - gx - 14, gh = h - gy - 42; box = { x: gx, y: gy, w: gw, h: gh };
       function px(a) { return gx + Math.log10(a) / 3 * gw; } function py(r) { return gy + gh - Math.log10(r) / 4 * gh; }

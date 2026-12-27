@@ -21,7 +21,7 @@
       var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.6 : 0.86; }, label: '위 칸은 왼쪽부터 깊이의 임피던스, 시간의 임피던스, 반사 계수, 합성 기록. 아래 칸은 둘째 층의 두께에 따른 최대 진폭' }), ctx = cv.ctx;
       var rZ = api.readout('임피던스 Z (10⁶ kg/(m²·s)) '), rR = api.readout('반사 계수 R '), rL = api.readout('고른 층 '), rJ = api.readout('고른 층의 위아래 '), rA = api.readout('최대 진폭 ');
       function clone(a) { return a.map(function (l) { return { rho: l.rho, V: l.V }; }); }
-      function sg(v, d) { return (v < -0.5 * Math.pow(10, -d) ? '−' : '+') + Math.abs(v).toFixed(d); }
+      function sg(v, d) { var e = 0.5 * Math.pow(10, -d); return (v < -e ? '−' : v > e ? '+' : '') + Math.abs(v).toFixed(d); }
       var g1 = api.group(), lb = NAME.map(function (n, i) { return api.button(n + ' 층', function () { pick(i); }, { toggle: true, pressed: i === 1, parent: g1 }); });
       var sV = api.slider({ id: ID + 'v', label: '고른 층의 속도', min: 1.5, max: 6, step: 0.05, value: 3, format: function (v) { return v.toFixed(2) + ' km/s'; }, onInput: function (v) { st.L[st.k].V = v; draw(); } });
       var sD = api.slider({ id: ID + 'rho', label: '고른 층의 밀도', min: 1.8, max: 2.9, step: 0.01, value: 2.2, format: function (v) { return v.toFixed(2) + ' g/cm³'; }, onInput: function (v) { st.L[st.k].rho = v; draw(); } });
