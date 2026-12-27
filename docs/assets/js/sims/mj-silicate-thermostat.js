@@ -65,7 +65,7 @@ Sims.register('mj-silicate-thermostat', {
       series(B, function (q) { return dT(pOf(q)); }, t.figRed); dot(B.X(st.t), B.Y(dT(p)), t.figRed); lab1e(B, d1 < 0);
       if (!R.same) tx('새 정상값' + (st.show ? ' ' + sg(d1, 1) : ''), B.X(TM) - 4, B.Y(d1) + (d1 > 0 ? -10 : 11), t.figGreen, 'right', true, 12);
       /* 흐름 */
-      var fm = Math.max(st.V, 0.08 * st.w, 0.12) > 0.155 ? 0.2 : 0.16, C = panel({ L: 48, T: g3T, W: g3W, H: g3H }, 0, fm, rng(0, fm, 0.04), '흐름 (GtC/년)', function (v) { return v.toFixed(2); });
+      var fm = Math.max(st.V, 0.08 * st.w, 0.12) > 0.145 ? 0.2 : 0.16, C = panel({ L: 48, T: g3T, W: g3W, H: g3H }, 0, fm, rng(0, fm, 0.04), '흐름 (GtC/년)', function (v) { return v.toFixed(2); });
       ln([[C.X(T0), C.Y(0.10)], [C.X(0), C.Y(0.10)], [C.X(0), C.Y(st.V)], [C.X(TM), C.Y(st.V)]], t.figAmber, 2.2, [3, 3]);
       ln([[C.X(T0), C.Y(0.08)], [C.X(0), C.Y(0.08)], [C.X(0), C.Y(R.need)], [C.X(TM), C.Y(R.need)]], t.figGreen, 2.2, [8, 4]);
       series(C, function (q, before) { return before ? 0.08 : 0.08 * st.w * Math.pow(q, 2 * st.n); }, t.figInk); dot(C.X(st.t), C.Y(jw), t.figPanel);

@@ -12,7 +12,7 @@ Sims.register('mj-fo2-buffer-magma', {
     function logf(T, d) { return buf(2, T) + d; }
     function ratio(d) { return 0.183 * Math.pow(10, 0.196 * d); }
     function frac(d) { var r = ratio(d); return r / (1 + r); }
-    function env(d) { var a = ENV.filter(function (e) { return d >= e[0] - 1e-9 && d <= e[1] + 1e-9; }).map(function (e) { return e[2]; }); return a.length ? a.join(' · ') : '본문 표의 범위 사이'; }
+    function env(d) { var a = ENV.filter(function (e) { return d >= e[0] - 1e-9 && d <= e[1] + 1e-9; }).map(function (e) { return e[2]; }); return a.length ? a.join(' · ') : '본문 표에 없는 범위'; }
     function mns(v, n) { return v.toFixed(n).replace('-', '−'); }
     function sgn(v, n) { var r = v.toFixed(n); if (+r === 0) r = (0).toFixed(n); return (+r > 0 ? '+' : '') + r.replace('-', '−'); }
 

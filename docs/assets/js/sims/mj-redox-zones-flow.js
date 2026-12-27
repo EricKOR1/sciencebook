@@ -6,8 +6,9 @@ Sims.register('mj-redox-zones-flow', {
     '단순화: 유속과 산화 속도는 어디서나 같고, 받개는 앞의 것이 다 떨어져야 다음 것이 쓰이며(실제로는 이웃한 띠가 겹친다), 섞임·퍼짐과 새로 드는 산소는 없다. 고체 산화물의 몫은 기본으로 꺼 두었고, 켜면 물 1 kg 이 유기물 0.05 mmol 을 태울 만큼의 망가니즈·철 산화물을 만난다고 두었다(지어낸 값). 생긴 Mn²⁺·Fe²⁺ 가 황화물 등으로 침전하는 것은 넣지 않았다. 메테인을 만들 이산화 탄소는 모자라지 않는다고 보았다.',
   init: function (api) {
     var ID = 'mj-redox-zones-flow', st = { lv: 1, lr: -1.7, o: 0.2, n: 0.1, s: 0.25, solid: false };
+    function two(l) { return +Math.pow(10, l).toPrecision(2); }
     function model() {
-      var v = Math.pow(10, st.lv), R = Math.pow(10, st.lr), c = [st.o, st.n * 5 / 4, st.solid ? 0.01 : 0, st.solid ? 0.04 : 0, st.s * 2], x = [0], i; for (i = 0; i < 5; i++) x.push(x[i] + c[i] * v / R);
+      var v = two(st.lv), R = two(st.lr), c = [st.o, st.n * 5 / 4, st.solid ? 0.01 : 0, st.solid ? 0.04 : 0, st.s * 2], x = [0], i; for (i = 0; i < 5; i++) x.push(x[i] + c[i] * v / R);
       function at(d) { var b = d * R / v, u = c.map(function (q, j) { var q0 = 0, m; for (m = 0; m < j; m++) q0 += c[m]; return Math.max(0, Math.min(q, b - q0)); }), tot = c.reduce(function (p, q) { return p + q; }, 0);
         return { o: st.o - u[0], n: st.n - 0.8 * u[1], mn: 2 * u[2], fe: 4 * u[3], s: st.s - 0.5 * u[4], ch4: 0.5 * Math.max(0, b - tot) }; }
       return { v: v, R: R, x: x, at: at };
@@ -16,8 +17,8 @@ Sims.register('mj-redox-zones-flow', {
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.55 : 0.68; }, label: '위는 1 m 에서 1000 km 까지의 로그 자에 놓은 산화환원 띠, 아래는 흐른 거리에 따른 산소·질산염·황산염·메테인의 농도 곡선.' }), ctx = cv.ctx;
     var a0 = api.readout('산소 띠의 끝 '), a1 = api.readout('질산염 띠의 끝 '), a3 = api.readout('망가니즈·철 띠의 끝 '), a2 = api.readout('황산염 띠의 끝 '), a4 = api.readout('받개를 모두 쓰는 데 걸리는 시간 ');
     function sig(v) { return v >= 10 ? v.toFixed(0) : v.toFixed(1); }
-    api.slider({ id: ID + '-v', label: '유속', min: 0, max: 2, step: 'any', value: st.lv, format: function (v) { return sig(Math.pow(10, v)) + ' m/년'; }, onInput: function (v) { st.lv = v; draw(); } });
-    api.slider({ id: ID + '-r', label: '유기물 산화 속도', min: -3, max: -1, step: 'any', value: st.lr, format: function (v) { return Math.pow(10, v).toFixed(4) + ' mmol/(kg·년)'; }, onInput: function (v) { st.lr = v; draw(); } });
+    api.slider({ id: ID + '-v', label: '유속', min: 0, max: 2, step: 'any', value: st.lv, format: function (v) { return sig(two(v)) + ' m/년'; }, onInput: function (v) { st.lv = v; draw(); } });
+    api.slider({ id: ID + '-r', label: '유기물 산화 속도', min: -3, max: -1, step: 'any', value: st.lr, format: function (v) { return two(v).toFixed(two(v) < 0.00995 ? 4 : two(v) < 0.0995 ? 3 : 2) + ' mmol/(kg·년)'; }, onInput: function (v) { st.lr = v; draw(); } });
     [['o', 'O₂', 0.35], ['n', 'NO₃⁻', 0.6], ['s', 'SO₄²⁻', 1]].forEach(function (q) { api.slider({ id: ID + '-' + q[0], label: '들어오는 ' + q[1], min: 0, max: q[2], step: 0.01, value: st[q[0]], format: function (v) { return v.toFixed(2) + ' mmol/kg'; }, onInput: function (v) { st[q[0]] = v; draw(); } }); });
     var bS = api.button('고체 산화물(Mn·Fe)의 몫 넣기', function () { st.solid = !st.solid; bS.setAttribute('aria-pressed', st.solid ? 'true' : 'false'); draw(); }, { toggle: true, pressed: false });
     function dist(v) { return v >= 9995 ? (v / 1000).toFixed(1) + ' km' : v >= 100 ? v.toFixed(0) + ' m' : v.toFixed(1) + ' m'; }
@@ -44,9 +45,9 @@ Sims.register('mj-redox-zones-flow', {
       S.forEach(function (q) { var a = [], pts = x.concat([end]); pts.sort(function (p, r) { return p - r; }); pts.forEach(function (d) { a.push([gx(d), gy(m.at(d)[q[0]])]); }); ln(a, q[2], 2.8, q[3]); });
       ctx.strokeStyle = t.figInk; ctx.lineWidth = 1.3; ctx.strokeRect(L, T, W, H);
       /* 이름표: 곡선의 가운데 옆 */
-      var used = []; function lab(q, d, c, dx, al, col) { var X = gx(d) + dx, Y = gy(c), g = 0; while (used.some(function (p) { return Math.abs(p[0] - X) < 40 && Math.abs(p[1] - Y) < 15; }) && g++ < 12) Y += 15; Y = Math.max(T + 11, Math.min(T + H - 10, Y)); used.push([X, Y]); tx(q, X, Y, col, al, true, 13); }
+      var used = []; function lab(q, d, c, dx, al, col, dy) { var X = gx(d) + dx, Y = gy(c) + (dy || 0), g = 0; while (used.some(function (p) { return Math.abs(p[0] - X) < 40 && Math.abs(p[1] - Y) < 15; }) && g++ < 12) Y += 15; Y = Math.max(T + 11, Math.min(T + H - 10, Y)); used.push([X, Y]); tx(q, X, Y, col, al, true, 13); }
       if (st.o > 0) lab('O₂', x[1] * 0.4, st.o * 0.6, 8, 'left', t.figBlue); if (st.n > 0) lab('NO₃⁻', x[1] + (x[2] - x[1]) * 0.55, st.n * 0.45, 9, 'left', t.figTeal); if (st.s > 0) lab('SO₄²⁻', x[4] + (x[5] - x[4]) * 0.5, st.s * 0.5, 9, 'left', t.figViolet);
-      lab('CH₄', end * 0.985, m.at(end).ch4, -4, 'right', t.figRed); if (st.solid) { lab('Mn²⁺', x[4], 0.02, 8, 'left', t.figAmber); lab('Fe²⁺', x[4], 0.16, 8, 'left', t.figAmber); }
+      lab('CH₄', end * 0.985, m.at(end).ch4, -4, 'right', t.figRed); if (st.solid) { lab('Fe²⁺', x[4], 0.16, 8, 'left', t.figAmber, -11); lab('Mn²⁺', x[4], 0.02, 8, 'left', t.figAmber, -11); }
       tx(end > 5000 ? '흐른 거리 (km)' : '흐른 거리 (m)', L + W / 2, T + H + 33, t.figInk, 'center', false, 12); if (!small) tx('가로 눈금은 띠에 맞추어 늘고 준다', L + W, y + 78, t.figMuted, 'right', false, 12);
       a0.set(st.o > 0 ? dist(x[1]) : '띠가 없다'); a1.set(st.n > 0 ? dist(x[2]) : '띠가 없다'); a3.set(st.solid ? dist(x[4]) : '꺼 둠'); a2.set(st.s > 0 ? dist(x[5]) : '띠가 없다'); var yr = x[5] / m.v; a4.set((yr >= 100 ? yr.toFixed(0) : yr.toFixed(1)) + '년');
     }

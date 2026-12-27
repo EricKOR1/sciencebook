@@ -60,7 +60,12 @@ Sims.register('mj-fe-eh-ph-bench', {
     }
     /* 고체 하나와 Fe²⁺ 의 경계 */
     function ehBound(pH, la, sol) { var a = coef(sol, la), b = coef('f2', la); return -((a[0] - b[0]) + (a[1] - b[1]) * pH) / (a[2] - b[2]); }
-    function laEq(pH, Eh, set) { var ox = set === 'ox' ? 'hm' : 'o3'; return (g(ox, pH, Eh, 0) - g('f2', pH, Eh, 0)) / s; }
+    /* 고체마다 평형인 Fe²⁺ 의 log a 를 셈해 가장 작은 것(그 자리에서 가장 안정한 고체)을 돌려준다 */
+    function laEq(pH, Eh, set) {
+      var m = Infinity, b = null;
+      SETS[set].forEach(function (id) { if (SP[id].na) return; var v = (g(id, pH, Eh, 0) - g('f2', pH, Eh, 0)) / s; if (v < m) { m = v; b = id; } });
+      return { la: m, id: b };
+    }
     function triple(la, set) {      /* 산화된 고체·환원된 고체·Fe²⁺ */
       var ox = coef(set === 'ox' ? 'hm' : 'o3', la), rd = coef(set === 'ox' ? 'mt' : 'o2', la), f2 = coef('f2', la);
       var a1 = ox[1] - f2[1], b1 = ox[2] - f2[2], c1 = f2[0] - ox[0], a2 = rd[1] - f2[1], b2 = rd[2] - f2[2], c2 = f2[0] - rd[0];
@@ -167,11 +172,11 @@ Sims.register('mj-fe-eh-ph-bench', {
       ctx.beginPath(); ctx.arc(px, py, 6, 0, 6.2832); ctx.fillStyle = t.figRed; ctx.fill(); ctx.strokeStyle = t.figPanel; ctx.lineWidth = 1.5; ctx.stroke();
       ctx.beginPath(); ctx.arc(px, py, 11, 0, 6.2832); ctx.strokeStyle = t.figRed; ctx.lineWidth = 1.6; ctx.stroke();
 
-      var pe = st.Eh / k, id = stable(st.pH, st.Eh, st.la, st.set), tr = triple(st.la, st.set), ox = st.set === 'ox' ? 'hm' : 'o3', rd = st.set === 'ox' ? 'mt' : 'o2';
+      var pe = st.Eh / k, eq = laEq(st.pH, st.Eh, st.set), id = stable(st.pH, st.Eh, st.la, st.set), tr = triple(st.la, st.set), ox = st.set === 'ox' ? 'hm' : 'o3', rd = st.set === 'ox' ? 'mt' : 'o2';
       var sol = tr[0] >= 7 ? ox : rd;      /* pH 7 이 삼중점보다 염기성이면 Fe²⁺ 와 맞닿는 고체는 환원된 쪽이다 */
       var out = st.Eh > 1.229 - k * st.pH ? ' (물이 산소로 분해되는 곳)' : st.Eh < -k * st.pH ? ' (물이 수소로 분해되는 곳)' : '';
       rS.set(SP[id].n + (SP[id].f ? ' ' + SP[id].f : '') + out);
-      rP.set(sgn(pe, 2)); rO.set(mns(4 * (pe + st.pH) - 83.1, 1)); rA.set(mns(laEq(st.pH, st.Eh, st.set), 1) + ' (' + SP[ox].n + '과 함께)');
+      rP.set(sgn(pe, 2)); rO.set(mns(4 * (pe + st.pH) - 83.1, 1)); rA.set(mns(eq.la, 1) + ' (고체는 ' + SP[eq.id].n + ')');
       rB.set(sgn(ehBound(7, st.la, sol), 3) + ' V (' + SP[sol].n + ')'); rT.set('pH ' + tr[0].toFixed(2) + ', ' + sgn(tr[1], 3) + ' V');
     }
     api.onResize(draw); api.onTheme(draw); draw();

@@ -30,9 +30,9 @@ Sims.register('mj-calcite-open-closed-cave', {
       return byP(e.c1 + (e.c3 - e.c1) * (u - 2), e.Pc);
     }
     api.model = { byP: byP, byD: byD, satCa: satCa, ends: ends, water: water, st: st };
-    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 2.45 : 0.84; }, label: '위는 토양과 석회암 틈, 동굴의 물방울, 종유석의 세 단계. 아래 왼쪽은 이산화 탄소 분압과 칼슘 이온의 도표에 그린 물의 길, 아래 오른쪽은 칼슘 이온·알칼리도·용존 무기 탄소의 막대와 포화 지수 눈금.' }), ctx = cv.ctx;
+    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 2.62 : 0.84; }, label: '위는 토양과 석회암 틈, 동굴의 물방울, 종유석의 세 단계. 아래 왼쪽은 이산화 탄소 분압과 칼슘 이온의 도표에 그린 물의 길, 아래 오른쪽은 칼슘 이온·알칼리도·용존 무기 탄소의 막대와 포화 지수 눈금.' }), ctx = cv.ctx;
     var r0 = api.readout('지금 '), r1 = api.readout('pH '), r2 = api.readout('Ca²⁺ '), r3 = api.readout('알칼리도 '), r4 = api.readout('DIC '), r5 = api.readout('SI(방해석) '), r6 = api.readout('물이 품은 P(CO₂) ');
-    function pf(v) { return '10^' + v.toFixed(1).replace('-', '−') + ' bar (' + (Math.pow(10, v) / 4.2e-4).toFixed(1) + ' × 대기)'; }
+    function pf(v) { return '10' + v.toFixed(1).replace(/./g, function (c) { return c === '-' ? '⁻' : c === '.' ? '·' : '⁰¹²³⁴⁵⁶⁷⁸⁹'[+c]; }) + ' bar (' + (Math.pow(10, v) / 4.2e-4).toFixed(1) + ' × 대기)'; }
     api.slider({ id: ID + '-soil', label: '토양의 P(CO₂)', min: -3.4, max: -1, step: 0.1, value: st.lp, format: pf, onInput: function (v) { st.lp = v; draw(); } });
     api.slider({ id: ID + '-cave', label: '동굴 공기의 P(CO₂)', min: -3.4, max: -2, step: 0.1, value: st.lc, format: pf, onInput: function (v) { st.lc = v; draw(); } });
     var su = api.slider({ id: ID + '-step', label: '과정', min: 0, max: 3, step: 0.01, value: 1, format: function (v) { return v <= 1 ? '① ' + Math.round(v * 100) + ' %' : v <= 2 ? '② ' + Math.round((v - 1) * 100) + ' %' : '③ ' + Math.round((v - 2) * 100) + ' %'; }, onInput: function (v) { st.u = v; draw(); } });
@@ -84,18 +84,18 @@ Sims.register('mj-calcite-open-closed-cave', {
       for (i = 0; i <= 3; i++) { ln([[gL, py(i / 1000)], [gL + gW, py(i / 1000)]], t.figLine, 0.6); tx(String(i), gL - 6, py(i / 1000), t.figInk, 'right', false, 11); }
       ln(a, t.figInk, 2);
       [st.lp, st.lc].forEach(function (v, j) { ln([[px(v), T], [px(v), T + gH]], j ? t.figTeal : t.figAmber, 1.5, [3, 4]); });
-      var near = Math.abs(px(st.lp) - px(st.lc)) < 62; tx('토양', px(st.lp), T + 11, t.figAmber, 'center', true, 12); tx('동굴', px(st.lc), T + (near ? 27 : 11), t.figTeal, 'center', true, 12);
+      var near = Math.abs(px(st.lp) - px(st.lc)) < 62; tx('토양', Math.min(px(st.lp), gL + gW - 16), T + 11, t.figAmber, 'center', true, 12); tx('동굴', px(st.lc), T + (near ? 27 : 11), t.figTeal, 'center', true, 12);
       a = []; for (c = 0; c <= st.u + 1e-9; c += 0.02) { var q = water(e, c); a.push([px(Math.log10(q.P)), py(q.ca)]); } a.push([px(Math.log10(s.P)), py(s.ca)]); ln(a, t.figRed, 3.2);
       ctx.strokeStyle = t.figInk; ctx.lineWidth = 1.3; ctx.strokeRect(gL, T, gW, gH);
       ctx.beginPath(); ctx.arc(px(Math.log10(s.P)), py(s.ca), 6.5, 0, 7); ctx.fillStyle = t.figRed; ctx.fill(); ctx.strokeStyle = t.figInk; ctx.lineWidth = 1.5; ctx.stroke();
+      if (s.P < 1e-5) tx('← 분압이 도표 왼쪽 밖', gL + 12, py(s.ca) - 16, t.figRed, 'left', true, 12);
       tx('과포화', px(-4.55), py(0.0021), t.figInk, 'center', true, 13); tx('불포화', px(-1.42), py(0.00022), t.figInk, 'center', true, 13);
       tx('Ca²⁺ (mmol/kg)', 10, T - 13, t.figInk, 'left', true, 12); tx('곡선 = 포화(열린계)', gL + gW, T - 13, t.figInk, 'right', false, 12); tx('물이 품은 P(CO₂) (bar, 로그 눈금)', gL + gW / 2, T + gH + 32, t.figInk, 'center', false, 12);
       /* ── 아래 오른쪽: 막대와 SI ── */
-      var bL = small ? 90 : w * 0.54 + 96, bT = small ? T + gH + 72 : T, bW = w - bL - 52, bH = small ? h - bT - 12 : gH + 26, rh = Math.min(34, bH / 6.2), mx = 11, bx = function (v) { return bL + bW * v / mx; };
+      var bL = small ? 90 : w * 0.54 + 96, bT = small ? T + gH + 72 : T, bW = w - bL - 52, bH = small ? h - bT - 62 + 22 : gH + 26, rh = Math.min(34, bH / 6.2), mx = 11, bx = function (v) { return bL + bW * v / mx; };
       tx('물 1 kg 에 녹은 양 (mmol, 알칼리도는 전하로)', bL - 82, bT - 13, t.figInk, 'left', true, 12);
       [['Ca²⁺', s.ca, t.figSoftGreen, t.figGreen], ['알칼리도', s.alk, t.figSoftBlue, t.figBlue], ['DIC', s.dic, t.figSoftAmber, t.figAmber]].forEach(function (b, j) {
-        var y = bT + j * (rh + 12) + 4; box(bL, y, bW, rh, t.figPanel, t.figLine, 0.8); box(bL, y, Math.max(0.5, bW * Math.min(1, b[1] * 1000 / mx)), rh, b[2], b[3], 2); tx(b[0], bL - 8, y + rh / 2, t.figInk, 'right', true, 12.5); tx((b[1] * 1000).toFixed(2), bx(b[1] * 1000) + 6, y + rh / 2, t.figInk, 'left', true, 12.5);
-        if (st.u > 1) { var v0 = (j === 0 ? e.c1 : j === 1 ? 2 * e.c1 : e.s1.dic) * 1000; ln([[bx(v0), y - 4], [bx(v0), y + rh + 4]], t.figInk, 1.6, [3, 2]); }
+        var y = bT + j * (rh + 12) + 4; box(bL, y, bW, rh, t.figPanel, t.figLine, 0.8); box(bL, y, Math.max(0.5, bW * Math.min(1, b[1] * 1000 / mx)), rh, b[2], b[3], 2); if (st.u > 1) { var v0 = (j === 0 ? e.c1 : j === 1 ? 2 * e.c1 : e.s1.dic) * 1000; ln([[bx(v0), y - 4], [bx(v0), y + rh + 4]], t.figInk, 1.6, [3, 2]); } tx(b[0], bL - 8, y + rh / 2, t.figInk, 'right', true, 12.5); tx((b[1] * 1000).toFixed(2), bx(b[1] * 1000) + 6, y + rh / 2, t.figInk, 'left', true, 12.5);
       });
       var yy = bT + 3 * (rh + 12) + 24, sx = function (v) { return bL + (bW + 34) * (Math.max(-3, Math.min(3, v)) + 3) / 6; };
       box(sx(-3), yy, sx(0) - sx(-3), 18, t.figSoftBlue, t.figInk, 1); box(sx(0), yy, sx(3) - sx(0), 18, t.figSoftRed, t.figInk, 1); for (i = -3; i <= 3; i++) tx(sg(i, 0), sx(i), yy + 31, t.figInk, 'center', false, 11);
