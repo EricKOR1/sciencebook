@@ -34,8 +34,8 @@ Sims.register('mj-warning-lead-time', {
       var rp = front(VP, t), rs = front(VS, t);
       if (rp) { ctx.beginPath(); ctx.arc(o[0], o[1], rp * k, 0, 7); ctx.strokeStyle = T.figBlue; ctx.lineWidth = 2; ctx.setLineDash([7, 5]); ctx.stroke(); ctx.setLineDash([]); }
       if (rs) { ctx.beginPath(); ctx.arc(o[0], o[1], rs * k, 0, 7); ctx.strokeStyle = T.figRed; ctx.lineWidth = 4; ctx.stroke(); }
-      function lab(r, s, c, a) { if (r * k < 12) return; var q = polar(r, a), z = X(q); if (z[0] > 14 && z[0] < W - 20 && z[1] > 14 && z[1] < H - 8) text(s, z[0], z[1] + 4, { c: c, b: true, a: 'center', halo: true }); }
-      lab(rp, 'P파', T.figBlue, 128); lab(rs, 'S파', T.figRed, 285);
+      function lab(r, s, c, a, dy) { if (r * k < 12) return; var q = polar(r, a), z = X(q); z[1] += dy; if (z[0] > 14 && z[0] < W - 20 && z[1] > 14 && z[1] < H - 8) text(s, z[0], z[1] + 4, { c: c, b: true, a: 'center', halo: true }); }
+      lab(rp, 'P파', T.figBlue, 128, 0); lab(rs, 'S파', T.figRed, 270, 13);   // S파 이름은 원 바로 아래 바깥에(「진앙」 글자와 겹치지 않게)
       [polar(st.d1, 215)].concat(others).forEach(function (p, i) {
         var q = X(p), hit = rp >= Math.hypot(p[0], p[1]) - 1e-9 && rp > 0; ctx.beginPath(); ctx.moveTo(q[0], q[1] - 7); ctx.lineTo(q[0] + 7, q[1] + 5); ctx.lineTo(q[0] - 7, q[1] + 5); ctx.closePath();
         ctx.fillStyle = hit ? T.figBlue : T.figPanel; ctx.fill(); ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.5; ctx.stroke();
