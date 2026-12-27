@@ -63,8 +63,8 @@ Sims.register('mj-platform-drowning', {
       ctx.clearRect(0, 0, w, h); ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
       var top = 50, bot = small ? h * 0.56 : h - 30, A, B, C;
       if (small) {
-        var half = (w - 34 - 26) / 2;
-        A = { x: 34, w: half, y0: top, y1: bot }; B = { x: 34 + half + 26, w: half - 6, y0: top, y1: bot }; C = { x: 34, w: w - 40, y0: h * 0.56 + 50, y1: h - 26 };
+        var hf = (w - 34 - 26) / 2;
+        A = { x: 34, w: hf, y0: top, y1: bot }; B = { x: 34 + hf + 26, w: hf - 12, y0: top, y1: bot }; C = { x: 34, w: w - 40, y0: h * 0.56 + 62, y1: h - 26 };
       } else {
         var u = (w - 44 - 30 - 30 - 6) / 3;
         A = { x: 44, w: u, y0: top, y1: bot }; B = { x: 74 + u, w: u, y0: top, y1: bot }; C = { x: 104 + 2 * u, w: u, y0: top, y1: bot };
@@ -89,14 +89,14 @@ Sims.register('mj-platform-drowning', {
       if (h1 < HM) { ln(A.x, Y(A, h1), A.x + A.w, Y(A, h1), t.figAmber, 1.6, [2, 4]); txt('빛 1 %: ' + h1.toFixed(0) + ' m', A.x + A.w - 4, Y(A, h1) + (Y(A, h1) + 18 > A.y1 ? -9 : 10), 'right'); }
       ln(X(st.r), A.y0, X(st.r), A.y1, t.figInk, 2);
       ctx.beginPath(); for (i = 0; i <= 160; i++) ctx[i ? 'lineTo' : 'moveTo'](X(P(i / 2)), Y(A, i / 2)); ctx.strokeStyle = t.figBlue; ctx.lineWidth = 2.6; ctx.stroke();
-      var ax = A.x + A.w * 0.86;
+      var ax = A.x + A.w * 0.86, by = h1 < 45 ? A.y1 - 105 : A.y0 + 30;
       if (hs !== null && hs <= HM) {
         ln(A.x, Y(A, hs), A.x + A.w, Y(A, hs), t.figRed, 1.4, [7, 4]);
         ctx.beginPath(); ctx.arc(X(st.r), Y(A, hs), 6.5, 0, 6.2832); ctx.fillStyle = t.figPanel; ctx.fill(); ctx.strokeStyle = t.figRed; ctx.lineWidth = 2.4; ctx.stroke();
         if (Y(A, hs) - A.y0 > 46) { arrow(ax, Y(A, hs) - 8, Y(A, hs) - 26, t.figGreen); txt('얕아진다', ax - 9, Y(A, hs) - 17, 'right'); }
         if (A.y1 - Y(A, hs) > 40) { arrow(ax, Y(A, hs) + 8, Y(A, hs) + 26, t.figRed); if (!(Math.abs(h1 + 4 - hs) * (A.y1 - A.y0) / HM < 34 && h1 < HM)) txt('깊어진다', ax - 9, Y(A, hs) + 17, 'right'); }
-      } else if (hs === null) { arrow(ax, A.y0 + 40, A.y0 + 90, t.figRed); txt('어디서나', A.x + A.w - 6, A.y0 + 108, 'right'); txt('깊어진다', A.x + A.w - 6, A.y0 + 123, 'right'); }
-      else { arrow(ax, A.y0 + 90, A.y0 + 40, t.figGreen); txt('이 범위에서는', A.x + A.w - 6, A.y0 + 108, 'right'); txt('늘 얕아진다', A.x + A.w - 6, A.y0 + 123, 'right'); }
+      } else if (hs === null) { arrow(ax, by, by + 36, t.figRed); txt('어디서나', A.x + A.w - 6, by + 54, 'right'); txt('깊어진다', A.x + A.w - 6, by + 69, 'right'); }
+      else { arrow(ax, by + 38, by + 6, t.figGreen); txt('이 범위에서는', A.x + A.w - 6, by + 54, 'right'); txt('늘 얕아진다', A.x + A.w - 6, by + 69, 'right'); }
       box(A);
       txt('r', X(st.r) + (st.r > 18 ? -9 : 6), A.y1 - 10, st.r > 18 ? 'right' : 'left'); 
       txt('P(h)', Math.min(X(P(4)) + 5, A.x + A.w - 26), Y(A, 4), 'left', t.figBlue);
