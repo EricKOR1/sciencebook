@@ -3,7 +3,7 @@ Sims.register('mj-polarity-match', {
   title: '자기 띠무늬 맞대기',
   caption: '왼쪽 단면의 띠를 오른쪽 극성 연대표의 여러 자리에 대어 본다. 채운 칸이 정자극, 빈칸이 역자극이다. 처음 값은 예제 9 의 단면이라 온전한 띠가 하나뿐이고 후보가 여럿 남는다(예제의 화석 범위를 넣지 않아 답이 하나 더 있다). 화산재 고정점을 넣거나 볼 수 있는 두께를 늘려 띠를 여럿 넣으면 후보가 줄어든다. ' +
     '자리마다 띠의 두께를 연대표의 길이로 나누면 띠별 속도가 나오고, 속도의 표준편차를 평균으로 나눈 값이 흩어짐(변동 계수)이다. 속도가 바뀌거나 결층이 끼면 참 자리에서도 흩어짐이 커지고, 결층이 띠를 통째로 지우면 그대로 맞는 자리가 없어진다. ' +
-    '단순화: 연대표는 본문과 같은 약값이고 수만 년짜리 정자극기는 뺐다. 양 끝의 띠는 잘렸으므로 속도 셈에 넣지 않고 연대표의 칸 안에 들어가는지만 본다(여유 15 %). 흩어짐이 0.25 이하인 자리를 후보로 삼은 것과, 화산재와 어긋남 15만 년까지 받아들인 것은 이 화면의 약속이다.',
+    '후보에 없다고 틀린 자리라는 뜻은 아니다. 이때는 화석대나 침식면으로 결층부터 찾아 토막마다 따로 맞댄다. 단순화: 연대표는 258만 년 전까지 본문 표와 같고 그 앞도 약값이며, 수만 년짜리 아주 짧은 정자극기는 뺐다. 양 끝의 띠는 잘렸으므로 속도 셈에 넣지 않고 연대표의 칸 안에 들어가는지만 본다(여유 15 %). 흩어짐이 0.25 이하인 자리를 후보로 삼은 것과, 화산재와 어긋남 15만 년까지 받아들인 것은 이 화면의 약속이다.',
   init: function (api) {
     var E = [0, 0.78, 0.99, 1.07, 1.78, 1.95, 2.58, 3.03, 3.12, 3.21, 3.33, 3.60, 4.19, 4.30, 4.49, 4.63, 4.80, 4.90, 5.00, 5.24, 6.0];
     var NB = E.length - 1;                                  /* 띠 j: E[j]~E[j+1], j 가 짝수면 정자극 */
@@ -76,7 +76,7 @@ Sims.register('mj-polarity-match', {
     sl('a', '퇴적 속도', 5, 50, 1, rate);
     sl('hc', '속도가 바뀌는 높이', 0, 100, 0.5, function (v) { return v >= 100 ? '바뀌지 않음' : met(v); });
     sl('b', '바뀐 뒤의 속도', 5, 50, 1, rate);
-    sl('hg', '결층의 높이', 0, 100, 0.5, met);
+    sl('hg', '결층의 높이', 0.5, 100, 0.5, met);
     sl('g', '결층의 길이', 0, 1, 0.01, function (v) { return v > 0 ? Math.round(v * 100) + '만 년' : '없음'; });
     api.button('젊은 자리로 밀기 ↑', function () { st.pos--; draw(); });
     api.button('오래된 자리로 밀기 ↓', function () { st.pos++; draw(); });
@@ -134,12 +134,13 @@ Sims.register('mj-polarity-match', {
       }
       py += lh * 1.7; ctx.font = 'bold 13px ' + t.fontBody; txt('후보 자리 (온전한 띠가 놓이는 때 / 흩어짐)', px, py); ctx.font = '12px ' + t.fontBody;
       var room = Math.max(1, Math.floor((h - 8 - py) / lh) - 1);
-      if (!s.cand.length) { txt('없다 — 결층이 띠를 지웠거나 속도가 크게 변했다.', px, py + lh, 'left', t.figRed); }
+      if (!s.cand.length) { py += lh; txt('기준에 드는 자리가 없다. 결층이나 속도의 변화가', px, py, 'left', t.figRed); py += lh; txt('크면 참 자리도 여기서 빠진다.', px, py, 'left', t.figRed); }
       s.cand.slice(0, room).forEach(function (c) {
         py += lh; txt((f && c.k === f.k ? '▶ ' : '· ') + where(c, n) + ' / ' + (c.cv === null ? '따질 수 없음' : c.cv.toFixed(2)) + (st.truth && c.real ? '  ← 참 자리' : ''), px, py);
       });
       if (s.cand.length > room) txt('… 밖에 ' + (s.cand.length - room) + '곳', px, py + lh);
-      if (st.truth && !tr) txt('띠의 차례가 연대표와 달라 그대로 맞는 자리가 없다.', px, Math.min(h - 6, py + lh * 2.2), 'left', t.figRed);
+      var note = !st.truth ? '' : !tr ? '띠의 차례가 연대표와 달라 그대로 맞는 자리가 없다.' : s.cand.indexOf(tr) < 0 ? '참 자리(' + where(tr, n) + ')는 기준을 벗어나 빠졌다.' : '';
+      if (note) txt(note, px, Math.min(h - 6, py + lh * 2.2), 'left', t.figRed);
       rP.set(f ? where(f, n) : '없음(띠가 연대표보다 많다)');
       rC.set(!f || f.cv === null ? '따질 수 없음(온전한 띠 ' + Math.max(0, n - 2) + '개)' : f.cv.toFixed(2) + ' (온전한 띠 ' + (n - 2) + '개)');
       rN.set(s.cand.length + '곳');

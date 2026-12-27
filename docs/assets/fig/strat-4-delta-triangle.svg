@@ -77,7 +77,9 @@
 <polygon points="192,430 192.83,439.73 199.52,436.22" style="fill:var(--fig-accent);stroke:none"/>
 </g>
 <text x="24" y="336" text-anchor="start" style="font-size:13px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">육지</text>
-<text x="122" y="476" text-anchor="middle" style="font-size:13px;fill:var(--fig-blue);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">바다(파랑 →해안)</text>
+<text x="122" y="476" text-anchor="middle" style="font-size:13px;fill:var(--fig-blue);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">바다</text>
+<text x="34" y="480" text-anchor="middle" style="font-size:13px;fill:var(--fig-accent);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">파랑</text>
+<text x="210" y="480" text-anchor="middle" style="font-size:13px;fill:var(--fig-accent);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">파랑</text>
 <text x="16" y="264" text-anchor="start" style="font-size:15px;fill:var(--fig-ink);font-weight:700;paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">파랑 우세</text>
 <text x="16" y="286" text-anchor="start" style="font-size:13.5px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">매끈한 부리 꼴의 해안선</text>
 <text x="16" y="306" text-anchor="start" style="font-size:13.5px;fill:var(--fig-red);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">모래체 ∥ 해안선(나란)</text>
@@ -94,8 +96,8 @@
 <path d="M574 396 L573.64 400.83 L573.22 405.67 L572.65 410.5 L571.9 415.33 L570.9 420.17 L569.65 425 L568.12 429.83 L566.33 434.67 L564.3 439.5 L562.08 444.33 L559.72 449.17 L557.3 454 L557.3 454 L557.65 449.17 L558.08 444.33 L558.64 439.5 L559.4 434.67 L560.39 429.83 L561.65 425 L563.18 420.17 L564.97 415.33 L567 410.5 L569.22 405.67 L571.57 400.83 L574 396 Z" style="fill:url(#strat-4-delta-triangle-p-sand);stroke:var(--fig-amber);stroke-width:1.2"/>
 </g>
 <g data-k="tidalridge">
-<path d="M598 382 L599.04 387.83 L600 393.67 L600.83 399.5 L601.46 405.33 L601.86 411.17 L602 417 L601.86 422.83 L601.46 428.67 L600.83 434.5 L600 440.33 L599.04 446.17 L598 452 L598 452 L596.96 446.17 L596 440.33 L595.17 434.5 L594.54 428.67 L594.14 422.83 L594 417 L594.14 411.17 L594.54 405.33 L595.17 399.5 L596 393.67 L596.96 387.83 L598 382 Z" style="fill:var(--fig-soft-amber);stroke:none"/>
-<path d="M598 382 L599.04 387.83 L600 393.67 L600.83 399.5 L601.46 405.33 L601.86 411.17 L602 417 L601.86 422.83 L601.46 428.67 L600.83 434.5 L600 440.33 L599.04 446.17 L598 452 L598 452 L596.96 446.17 L596 440.33 L595.17 434.5 L594.54 428.67 L594.14 422.83 L594 417 L594.14 411.17 L594.54 405.33 L595.17 399.5 L596 393.67 L596.96 387.83 L598 382 Z" style="fill:url(#strat-4-delta-triangle-p-sand);stroke:var(--fig-amber);stroke-width:1.2"/>
+<path d="M598 382 L599.04 387.17 L600 392.33 L600.83 397.5 L601.46 402.67 L601.86 407.83 L602 413 L601.86 418.17 L601.46 423.33 L600.83 428.5 L600 433.67 L599.04 438.83 L598 444 L598 444 L596.96 438.83 L596 433.67 L595.17 428.5 L594.54 423.33 L594.14 418.17 L594 413 L594.14 407.83 L594.54 402.67 L595.17 397.5 L596 392.33 L596.96 387.17 L598 382 Z" style="fill:var(--fig-soft-amber);stroke:none"/>
+<path d="M598 382 L599.04 387.17 L600 392.33 L600.83 397.5 L601.46 402.67 L601.86 407.83 L602 413 L601.86 418.17 L601.46 423.33 L600.83 428.5 L600 433.67 L599.04 438.83 L598 444 L598 444 L596.96 438.83 L596 433.67 L595.17 428.5 L594.54 423.33 L594.14 418.17 L594 413 L594.14 407.83 L594.54 402.67 L595.17 397.5 L596 392.33 L596.96 387.17 L598 382 Z" style="fill:url(#strat-4-delta-triangle-p-sand);stroke:var(--fig-amber);stroke-width:1.2"/>
 </g>
 <g data-k="tidalridge">
 <path d="M622 396 L624.43 400.83 L626.78 405.67 L629 410.5 L631.03 415.33 L632.82 420.17 L634.35 425 L635.61 429.83 L636.6 434.67 L637.36 439.5 L637.92 444.33 L638.35 449.17 L638.7 454 L638.7 454 L636.28 449.17 L633.92 444.33 L631.7 439.5 L629.67 434.67 L627.88 429.83 L626.35 425 L625.1 420.17 L624.1 415.33 L623.35 410.5 L622.78 405.67 L622.36 400.83 L622 396 Z" style="fill:var(--fig-soft-amber);stroke:none"/>
@@ -114,7 +116,8 @@
 <line x1="676" y1="448" x2="676" y2="467.6" style="stroke:var(--fig-accent);stroke-width:2"/>
 <polygon points="676,474 679.36,466 672.64,466" style="fill:var(--fig-accent);stroke:none"/>
 <text x="500" y="336" text-anchor="start" style="font-size:13px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">육지</text>
-<text x="500" y="480" text-anchor="start" style="font-size:13px;fill:var(--fig-blue);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">바다</text>
+<text x="598" y="478" text-anchor="middle" style="font-size:13px;fill:var(--fig-blue);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">바다</text>
+<text x="520" y="418" text-anchor="middle" style="font-size:13px;fill:var(--fig-accent);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">조석</text>
 <text x="704" y="264" text-anchor="end" style="font-size:15px;fill:var(--fig-ink);font-weight:700;paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">조석 우세</text>
 <text x="704" y="286" text-anchor="end" style="font-size:13.5px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">나팔처럼 벌어진 하구</text>
 <text x="704" y="306" text-anchor="end" style="font-size:13.5px;fill:var(--fig-red);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">모래체 ⊥ 해안선(수직)</text>
