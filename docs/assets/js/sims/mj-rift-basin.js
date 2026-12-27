@@ -13,7 +13,7 @@ Sims.register('mj-rift-basin', {
       return d >= 0 ? d / (RA - FILL[s.f].r) : d / RA;
     }
     var cv = api.canvas({
-      aspect: function (w) { return w < 560 ? 1.75 : 0.62; },
+      aspect: function (w) { return w < 560 ? 1.9 : 0.62; },
       label: '왼쪽은 늘어나기 전과 지금의 암석권 기둥, 오른쪽은 시간에 따른 침강 깊이 그래프이다. 깊이는 아래로 커진다.'
     });
     var ctx = cv.ctx;
@@ -45,7 +45,7 @@ Sims.register('mj-rift-basin', {
       var t = api.tokens(), w = cv.w, h = cv.h, small = w < 560;
       ctx.clearRect(0, 0, w, h); ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
       var A = small ? { x: 34, y: 58, w: w - 44, h: h * 0.42 } : { x: 38, y: 58, w: w * 0.44 - 38, h: h - 118 };
-      var G = small ? { x: 42, y: h * 0.42 + 128, w: w - 56, h: h - (h * 0.42 + 128) - 62 } : { x: w * 0.44 + 56, y: 58, w: w - (w * 0.44 + 56) - 14, h: h - 142 };
+      var G = small ? { x: 42, y: h * 0.42 + 128, w: w - 56, h: h - (h * 0.42 + 128) - 86 } : { x: w * 0.44 + 56, y: 58, w: w - (w * 0.44 + 56) - 14, h: h - 142 };
       function lab(s, x, y, al, col, bold, halo) {
         ctx.font = (bold ? 'bold ' : '') + '12px ' + t.fontBody; ctx.textAlign = al || 'left';
         if (halo !== false) { ctx.strokeStyle = t.figPaper; ctx.lineWidth = 4; ctx.strokeText(s, x, y); } ctx.fillStyle = col || t.figInk; ctx.fillText(s, x, y);
@@ -55,7 +55,7 @@ Sims.register('mj-rift-basin', {
       /* ── 기둥 ── */
       var ZB = 150, Z0 = -4, YZ = function (z) { return A.y + (z - Z0) / (ZB - Z0) * A.h; };
       ctx.strokeStyle = t.figInk; ctx.lineWidth = 1.1; ctx.beginPath(); ctx.moveTo(A.x, YZ(0)); ctx.lineTo(A.x, YZ(ZB)); ctx.stroke();
-      for (var z = 0; z <= 150; z += 30) { ctx.beginPath(); ctx.moveTo(A.x - 4, YZ(z)); ctx.lineTo(A.x, YZ(z)); ctx.stroke(); lab(String(z), A.x - 7, YZ(z), 'right'); }
+      for (var z = 0; z <= 150; z += 30) { ctx.lineWidth = 1.1; ctx.strokeStyle = t.figInk; ctx.beginPath(); ctx.moveTo(A.x - 4, YZ(z)); ctx.lineTo(A.x, YZ(z)); ctx.stroke(); lab(String(z), A.x - 7, YZ(z), 'right'); }
       lab('깊이 (km)', 4, A.y - 20, 'left');
       var q = 1 - 1 / st.b, now = dep(st, st.t), neu = (st.h + HL) * q * (1 - Math.exp(-st.t / tau(st)));
       var w0 = (A.w - 26) / 6.15, x1 = A.x + 10, x2 = x1 + w0 + 16;
@@ -64,28 +64,28 @@ Sims.register('mj-rift-basin', {
         list.forEach(function (o) {
           var th = o[0] === null ? ZB - zz : o[0]; if (th <= 0) return;
           ctx.fillStyle = o[1]; ctx.fillRect(x, YZ(zz), cw, YZ(zz + th) - YZ(zz)); ctx.strokeStyle = t.figInk; ctx.lineWidth = 1; ctx.strokeRect(x, YZ(zz), cw, YZ(zz + th) - YZ(zz));
-          if (o[2] && YZ(zz + th) - YZ(zz) > 13 && cw > 50) lab(o[2], x + cw / 2, YZ(zz + th / 2), 'center', null, false, false);
+          if (o[2] && YZ(zz + th) - YZ(zz) > 13) { ctx.font = '12px ' + t.fontBody; if (ctx.measureText(o[2]).width < cw - 6) lab(o[2], x + cw / 2, YZ(zz + th / 2), 'center', null, false, false); else lab(o[2], x + cw + 5, YZ(zz + th / 2), 'left'); }
           zz += th;
         });
       }
       col(x1, w0, 0, [[st.h, t.figSoftGreen], [HL, t.figSoftViolet], [null, t.figSoftAmber]]);
       var fillc = st.f === 'w' ? t.figBlue : t.figAmber;
-      col(x2, w0 * st.b, Math.min(0, now), [[Math.max(0, now), fillc], [st.h / st.b, t.figSoftGreen, '지각 ' + (st.h / st.b).toFixed(1) + ' km'], [HL / st.b, t.figSoftViolet, '처음부터 있던 ' + (HL / st.b).toFixed(1) + ' km'], [neu, t.figSoftTeal, '식어서 생긴 ' + neu.toFixed(1) + ' km'], [null, t.figSoftAmber, '연약권']]);
-      ctx.setLineDash([5, 4]); ctx.strokeStyle = t.figMuted; ctx.beginPath(); ctx.moveTo(A.x, YZ(0)); ctx.lineTo(A.x + A.w, YZ(0)); ctx.stroke(); ctx.setLineDash([]);
+      col(x2, w0 * st.b, Math.min(0, now), [[Math.max(0, now), fillc], [st.h / st.b, t.figSoftGreen, '지각 ' + (st.h / st.b).toFixed(1) + ' km'], [HL / st.b, t.figSoftViolet, '남은 ' + (HL / st.b).toFixed(1) + ' km'], [neu, t.figSoftTeal, '새로 생긴 ' + neu.toFixed(1) + ' km'], [null, t.figSoftAmber, '연약권']]);
+      ctx.setLineDash([5, 4]); ctx.lineWidth = 1; ctx.strokeStyle = t.figMuted; ctx.beginPath(); ctx.moveTo(A.x, YZ(0)); ctx.lineTo(A.x + A.w, YZ(0)); ctx.stroke(); ctx.setLineDash([]);
       lab('처음', x1 + w0 / 2, YZ(-4) - 11, 'center', null, true); lab('지금: 폭 ' + st.b.toFixed(2) + '배', x2 + Math.max(w0 * st.b / 2, 42), YZ(-4) - 11, 'center', null, true);
       /* 층 이름과 밀도 */
       var ky = A.y + A.h + (small ? 18 : 16), kx = 8, LG = [['지각 2800', t.figSoftGreen], ['맨틀 암석권 3300', t.figSoftViolet], ['연약권 3250', t.figSoftAmber]];
       LG.forEach(function (o) { ctx.fillStyle = o[1]; ctx.fillRect(kx, ky - 6, 12, 12); ctx.strokeStyle = t.figInk; ctx.lineWidth = 1; ctx.strokeRect(kx, ky - 6, 12, 12); lab(o[0], kx + 16, ky); ctx.font = '12px ' + t.fontBody; kx += 26 + ctx.measureText(o[0]).width; });
-      lab('kg/m³', 8, ky + 17, 'left', t.figMuted); ctx.fillStyle = fillc; ctx.fillRect(56, ky + 11, 12, 12); ctx.strokeRect(56, ky + 11, 12, 12); lab(FILL[st.f].n + ' ' + FILL[st.f].r, 72, ky + 17);
+      lab('kg/m³', 8, ky + 17, 'left', t.figMuted); ctx.fillStyle = fillc; ctx.fillRect(56, ky + 11, 12, 12); ctx.strokeRect(56, ky + 11, 12, 12); lab(FILL[st.f].n + ' ' + FILL[st.f].r, 72, ky + 17); ctx.lineWidth = 1; ctx.fillStyle = t.figSoftTeal; ctx.fillRect(154, ky + 11, 12, 12); ctx.strokeStyle = t.figInk; ctx.strokeRect(154, ky + 11, 12, 12); lab('식어서 새로 생긴 몫 3300', 170, ky + 17);
       /* ── 침강 곡선 ── */
       var Si = dep(st, 0), Sf = dep(st, -1), mx = Math.max(Sf, dep(B0, -1), 0) * 1.08;
       var ymax = [5, 10, 15, 20, 25].filter(function (a) { return a >= mx; })[0], ymin = Si < -0.005 ? -1 : 0, stp = ymax <= 5 ? 1 : ymax <= 10 ? 2 : 5;
       var GX = function (a) { return G.x + a / 200 * G.w; }, GY = function (d) { return G.y + (d - ymin) / (ymax - ymin) * G.h; };
       ctx.fillStyle = t.figPanel; ctx.fillRect(G.x, G.y, G.w, G.h); ctx.lineWidth = 0.6;
-      for (var d = ymin; d <= ymax + 1e-9; d += (d < 0 ? 1 : stp)) { ctx.strokeStyle = t.figLine; ctx.beginPath(); ctx.moveTo(G.x, GY(d)); ctx.lineTo(G.x + G.w, GY(d)); ctx.stroke(); lab(String(d).replace('-', '−'), G.x - 6, GY(d), 'right'); }
-      for (var a = 0; a <= 200; a += 50) { ctx.strokeStyle = t.figLine; ctx.beginPath(); ctx.moveTo(GX(a), G.y); ctx.lineTo(GX(a), G.y + G.h); ctx.stroke(); lab(String(a), GX(a), G.y + G.h + 13, 'center'); }
+      for (var d = ymin; d <= ymax + 1e-9; d += (d < 0 ? 1 : stp)) { ctx.lineWidth = 0.6; ctx.strokeStyle = t.figLine; ctx.beginPath(); ctx.moveTo(G.x, GY(d)); ctx.lineTo(G.x + G.w, GY(d)); ctx.stroke(); lab(String(d).replace('-', '−'), G.x - 6, GY(d), 'right'); }
+      for (var a = 0; a <= 200; a += 50) { ctx.lineWidth = 0.6; ctx.strokeStyle = t.figLine; ctx.beginPath(); ctx.moveTo(GX(a), G.y); ctx.lineTo(GX(a), G.y + G.h); ctx.stroke(); lab(String(a), GX(a), G.y + G.h + 13, 'center'); }
       ctx.strokeStyle = t.figInk; ctx.lineWidth = 1.2; ctx.strokeRect(G.x, G.y, G.w, G.h);
-      if (ymin < 0) { ctx.beginPath(); ctx.moveTo(G.x, GY(0)); ctx.lineTo(G.x + G.w, GY(0)); ctx.stroke(); lab('0 보다 위: 솟음', G.x + G.w - 6, GY(-0.5), 'right', t.figRed); }
+      if (ymin < 0) { ctx.lineWidth = 1.2; ctx.beginPath(); ctx.moveTo(G.x, GY(0)); ctx.lineTo(G.x + G.w, GY(0)); ctx.stroke(); lab('0 보다 위: 솟음', G.x + G.w - 6, GY(-0.5), 'right', t.figRed); }
       lab('시간 (백만 년)', G.x + G.w / 2, G.y + G.h + 30, 'center'); lab('침강 깊이 (km, 아래로 커진다)', G.x - 30, G.y - 20, 'left');
       function curve(s, colr, lw, dash, to) {
         ctx.beginPath(); ctx.moveTo(GX(0), GY(0)); for (var k = 0; k <= 200; k++) { var tt = to * k / 200; ctx.lineTo(GX(tt), GY(dep(s, tt))); }
@@ -94,7 +94,7 @@ Sims.register('mj-rift-basin', {
       curve(B0, t.figMuted, 1.5, [6, 5], 200); curve(st, t.figRed, 1.4, [2, 3], 200); curve(st, t.figRed, 3.4, [], st.t);
       ctx.beginPath(); ctx.arc(GX(st.t), GY(now), 5.5, 0, 6.2832); ctx.fillStyle = t.figRed; ctx.fill(); ctx.strokeStyle = t.figPaper; ctx.lineWidth = 2; ctx.stroke();
       if (Math.abs(Si) > 0.05) lab(Si > 0 ? '처음 침강' : '처음에 솟음', GX(0) + 8, GY(Si) + (Si > 0 ? -11 : -9), 'left', t.figRed, true);
-      lab('파선: 예제 11 의 분지', G.x + G.w - 6, G.y + 12, 'right', t.figMuted);
+      lab('파선: 예제 11 의 분지', G.x + G.w - 6, G.y + G.h - 11, 'right', t.figMuted);
       rI.set(km(Si)); rT.set(km(now - Si)); rN.set(km(now)); rA.set(km(Sf)); rU.set(tau(st).toFixed(1) + '백만 년');
     }
     api.onResize(draw); api.onTheme(draw); draw();

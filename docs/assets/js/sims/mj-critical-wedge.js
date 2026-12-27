@@ -20,7 +20,7 @@ Sims.register('mj-critical-wedge', {
     }
 
     var cv = api.canvas({
-      aspect: function (w) { return w < 560 ? 1.0 : 0.56; },
+      aspect: function (w) { return w < 560 ? 1.0 : 0.64; },
       label: '뾰족한 끝이 왼쪽인 쐐기 단면. 지표는 오른쪽으로 갈수록 높아지고 바닥은 오른쪽으로 갈수록 깊어진다. 기준 쐐기가 점선으로 겹쳐 있다.'
     });
     var ctx = cv.ctx;
@@ -73,8 +73,8 @@ Sims.register('mj-critical-wedge', {
       if (!stop) {
         var yb = function (x) { return Y(-x * tn(st.be)); };
         arrow(X(44), yb(44) + 13, X(44) + 48, yb(44 + 48 / kx) + 13, t.figViolet);
-        lab('아래 판', X(44) + 56, yb(44 + 48 / kx) + 20, t.figViolet);
-        if (ex * kx * 60 * (tn(al) + tn(st.be)) > 34) { var ym = Y(60 * (tn(al) - tn(st.be)) / 2); arrow(X(60) + 26, ym, X(60) - 26, ym, t.figRed); lab('쐐기', X(60) + 32, ym, t.figRed); }
+        var lx = X(44) + 54; lab('아래 판', lx, yb(44 + (54 + 44) / kx) + 15, t.figViolet);
+        if (al > 0 && ex * kx * 60 * (tn(al) + tn(st.be)) > 34) { var ym = Y(60 * (tn(al) - tn(st.be)) / 2); arrow(X(60) + 26, ym, X(60) - 26, ym, t.figRed); lab('쐐기', X(60) + 32, ym, t.figRed); }
       }
       /* 위쪽 글 */
       var msg, col = t.figInk;
