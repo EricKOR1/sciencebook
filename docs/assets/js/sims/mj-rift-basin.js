@@ -6,7 +6,7 @@ Sims.register('mj-rift-basin', {
   init: function (api) {
     var ID = 'mj-rift-basin', RA = 3250, RC = 2800, RL = 3300, HL = 85, YR = 3.156e7;
     var FILL = { w: { n: '물', r: 1030 }, s: { n: '퇴적물', r: 2300 } };
-    var st = { b: 2, h: 35, f: 'w', t: 0 }, B0 = { b: 2, h: 35, f: 'w' };
+    var auto = false, st = { b: 2, h: 35, f: 'w', t: 0 }, B0 = { b: 2, h: 35, f: 'w' };
     function tau(s) { var L = (s.h + HL) * 1e3; return L * L / (Math.PI * Math.PI * 1e-6) / YR / 1e6; }        // 백만 년
     function dep(s, t) {   // t<0 이면 다 식은 뒤. 아래로 내려간 깊이(km), 음이면 솟음
       var q = 1 - 1 / s.b, d = q * ((RA - RC) * s.h - (RL - RA) * HL + (RL - RA) * (s.h + HL) * (t < 0 ? 1 : 1 - Math.exp(-t / tau(s))));
@@ -20,7 +20,7 @@ Sims.register('mj-rift-basin', {
     var rI = api.readout('처음 침강 '), rT = api.readout('열 침강(지금까지) '), rN = api.readout('지금 깊이 '), rA = api.readout('다 식은 뒤 '), rU = api.readout('식는 시간 눈금 τ ');
     var sB = api.slider({ id: ID + '-beta', label: '늘어난 정도 β', min: 1, max: 5, step: 0.05, value: 2, format: function (v) { return v.toFixed(2); }, onInput: function (v) { st.b = v; draw(); } });
     var sH = api.slider({ id: ID + '-crust', label: '처음 지각 두께', min: 5, max: 45, step: 0.5, value: 35, format: function (v) { return v.toFixed(1) + ' km'; }, onInput: function (v) { st.h = v; draw(); } });
-    var sT = api.slider({ id: ID + '-time', label: '늘어난 뒤의 시간', min: 0, max: 200, step: 1, value: 0, format: function (v) { return v + '백만 년'; }, onInput: function (v) { stop(); st.t = v; draw(); } });
+    var sT = api.slider({ id: ID + '-time', label: '늘어난 뒤의 시간', min: 0, max: 200, step: 1, value: 0, format: function (v) { return v + '백만 년'; }, onInput: function (v) { if (auto) return; stop(); st.t = v; draw(); } });
     var g = api.group(), fb = {};
     Object.keys(FILL).forEach(function (k) {
       fb[k] = api.button(FILL[k].n + '이 채운다', function () { setF(k); draw(); }, { toggle: true, pressed: k === 'w', parent: g });
@@ -35,7 +35,7 @@ Sims.register('mj-rift-basin', {
     api.button('예제 11 값으로', function () { stop(); st = { b: 2, h: 35, f: 'w', t: 0 }; setF('w'); sB.set(2); sH.set(35); sT.set(0); draw(); });
     var loop = api.loop(function (dt) {
       if (!(dt > 0)) return;
-      st.t = Math.min(200, st.t + dt * 25); sT.set(Math.round(st.t)); draw(); if (st.t >= 200) stop();
+      st.t = Math.min(200, st.t + dt * 25); auto = true; sT.set(Math.round(st.t)); auto = false; draw(); if (st.t >= 200) stop();
     });
     loop.pause();
     function stop() { loop.pause(); if (play) play.textContent = '시간 흐르기'; }

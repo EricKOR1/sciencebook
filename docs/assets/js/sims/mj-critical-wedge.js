@@ -30,8 +30,8 @@ Sims.register('mj-critical-wedge', {
     var sP = api.slider({ id: ID + '-phi', label: '내부 마찰각 φ', min: 20, max: 40, step: 1, value: 30, format: function (v) { return v + '°'; }, onInput: function (v) { st.ph = v; draw(); } });
     var sM = api.slider({ id: ID + '-mub', label: '바닥 마찰 μ_b', min: 0.05, max: 0.6, step: 0.01, value: 0.3, format: f2, onInput: function (v) { st.mu = v; draw(); } });
     var sB = api.slider({ id: ID + '-beta', label: '바닥 경사 β_b', min: 0, max: 10, step: 0.5, value: 4, format: function (v) { return v.toFixed(1) + '°'; }, onInput: function (v) { st.be = v; draw(); } });
-    var sL = api.slider({ id: ID + '-lam', label: '속의 유체압비 λ', min: 0, max: 0.95, step: 0.05, value: 0, format: f2, onInput: function (v) { st.l = v; if (link) { st.lb = v; sK.set(v); } draw(); } });
-    var sK = api.slider({ id: ID + '-lamb', label: '바닥의 유체압비 λ_b', min: 0, max: 0.95, step: 0.05, value: 0, format: f2, onInput: function (v) { st.lb = v; if (link) { st.l = v; sL.set(v); } draw(); } });
+    var sL = api.slider({ id: ID + '-lam', label: '속의 유체압비 λ', min: 0, max: 0.95, step: 0.05, value: 0, format: f2, onInput: function (v) { st.l = v; if (link && st.lb !== v) { st.lb = v; sK.set(v); } draw(); } });
+    var sK = api.slider({ id: ID + '-lamb', label: '바닥의 유체압비 λ_b', min: 0, max: 0.95, step: 0.05, value: 0, format: f2, onInput: function (v) { st.lb = v; if (link && st.l !== v) { st.l = v; sL.set(v); } draw(); } });
     var bL = api.button('λ 와 λ_b 를 함께', function () {
       link = !link; bL.setAttribute('aria-pressed', link ? 'true' : 'false');
       if (link) { st.lb = st.l; sK.set(st.l); } draw();
