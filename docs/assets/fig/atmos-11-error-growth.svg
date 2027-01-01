@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t-atmos-11-error-growth d-atmos-11-error-growth">
+<title id="t-atmos-11-error-growth">그림 대기과학 11-10 예보 오차의 성장과 쓸모의 한계</title>
+<desc id="d-atmos-11-error-growth">예제 12 의 로지스틱 식으로 셈한 것이다. 처음 오차가 5.0 m 인 곡선(실선)과 2.5 m 인 곡선(파선)은 처음에 이틀마다 두 배로 자라고 포화값 100 m 에 다가가며 느려진다. 처음 오차를 반으로 줄이면 곡선이 통째로 약 이틀 오른쪽으로 옮겨질 뿐이다.</desc>
+<style>.atmos-11-error-growth-t{font-size:13px;fill:var(--fig-ink)}.atmos-11-error-growth-s{font-size:12px;fill:var(--fig-muted)}.atmos-11-error-growth-b{font-size:14px;font-weight:600;fill:var(--fig-ink)}.atmos-11-error-growth-i{font-style:italic}.atmos-11-error-growth-h{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}</style>
+<rect x="66.00" y="30.00" width="624.00" height="310.00" rx="0" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1"/>
+<line x1="66.00" y1="340.00" x2="66.00" y2="344.00" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+<text x="66.0" y="357.0" text-anchor="middle" class="atmos-11-error-growth-s">0</text>
+<line x1="144.00" y1="30.00" x2="144.00" y2="340.00" style="fill:none;stroke:var(--fig-line);stroke-width:0.5;stroke-dasharray:2 3"/>
+<line x1="144.00" y1="340.00" x2="144.00" y2="344.00" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+<text x="144.0" y="357.0" text-anchor="middle" class="atmos-11-error-growth-s">2</text>
+<line x1="222.00" y1="30.00" x2="222.00" y2="340.00" style="fill:none;stroke:var(--fig-line);stroke-width:0.5;stroke-dasharray:2 3"/>
+<line x1="222.00" y1="340.00" x2="222.00" y2="344.00" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+<text x="222.0" y="357.0" text-anchor="middle" class="atmos-11-error-growth-s">4</text>
+<line x1="300.00" y1="30.00" x2="300.00" y2="340.00" style="fill:none;stroke:var(--fig-line);stroke-width:0.5;stroke-dasharray:2 3"/>
+<line x1="300.00" y1="340.00" x2="300.00" y2="344.00" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+<text x="300.0" y="357.0" text-anchor="middle" class="atmos-11-error-growth-s">6</text>
+<line x1="378.00" y1="30.00" x2="378.00" y2="340.00" style="fill:none;stroke:var(--fig-line);stroke-width:0.5;stroke-dasharray:2 3"/>
+<line x1="378.00" y1="340.00" x2="378.00" y2="344.00" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+<text x="378.0" y="357.0" text-anchor="middle" class="atmos-11-error-growth-s">8</text>
+<line x1="456.00" y1="30.00" x2="456.00" y2="340.00" style="fill:none;stroke:var(--fig-line);stroke-width:0.5;stroke-dasharray:2 3"/>
+<line x1="456.00" y1="340.00" x2="456.00" y2="344.00" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+<text x="456.0" y="357.0" text-anchor="middle" class="atmos-11-error-growth-s">10</text>
+<line x1="534.00" y1="30.00" x2="534.00" y2="340.00" style="fill:none;stroke:var(--fig-line);stroke-width:0.5;stroke-dasharray:2 3"/>
+<line x1="534.00" y1="340.00" x2="534.00" y2="344.00" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+<text x="534.0" y="357.0" text-anchor="middle" class="atmos-11-error-growth-s">12</text>
+<line x1="612.00" y1="30.00" x2="612.00" y2="340.00" style="fill:none;stroke:var(--fig-line);stroke-width:0.5;stroke-dasharray:2 3"/>
+<line x1="612.00" y1="340.00" x2="612.00" y2="344.00" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+<text x="612.0" y="357.0" text-anchor="middle" class="atmos-11-error-growth-s">14</text>
+<line x1="690.00" y1="340.00" x2="690.00" y2="344.00" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+<text x="690.0" y="357.0" text-anchor="middle" class="atmos-11-error-growth-s">16</text>
+<line x1="62.00" y1="340.00" x2="66.00" y2="340.00" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+<text x="59.0" y="344.0" text-anchor="end" class="atmos-11-error-growth-s">0</text>
+<line x1="66.00" y1="283.64" x2="690.00" y2="283.64" style="fill:none;stroke:var(--fig-line);stroke-width:0.5;stroke-dasharray:2 3"/>
+<line x1="62.00" y1="283.64" x2="66.00" y2="283.64" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+<text x="59.0" y="287.6" text-anchor="end" class="atmos-11-error-growth-s">20</text>
+<line x1="66.00" y1="227.27" x2="690.00" y2="227.27" style="fill:none;stroke:var(--fig-line);stroke-width:0.5;stroke-dasharray:2 3"/>
+<line x1="62.00" y1="227.27" x2="66.00" y2="227.27" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+<text x="59.0" y="231.3" text-anchor="end" class="atmos-11-error-growth-s">40</text>
+<line x1="66.00" y1="170.91" x2="690.00" y2="170.91" style="fill:none;stroke:var(--fig-line);stroke-width:0.5;stroke-dasharray:2 3"/>
+<line x1="62.00" y1="170.91" x2="66.00" y2="170.91" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+<text x="59.0" y="174.9" text-anchor="end" class="atmos-11-error-growth-s">60</text>
+<line x1="66.00" y1="114.55" x2="690.00" y2="114.55" style="fill:none;stroke:var(--fig-line);stroke-width:0.5;stroke-dasharray:2 3"/>
+<line x1="62.00" y1="114.55" x2="66.00" y2="114.55" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+<text x="59.0" y="118.5" text-anchor="end" class="atmos-11-error-growth-s">80</text>
+<line x1="66.00" y1="58.18" x2="690.00" y2="58.18" style="fill:none;stroke:var(--fig-line);stroke-width:0.5;stroke-dasharray:2 3"/>
+<line x1="62.00" y1="58.18" x2="66.00" y2="58.18" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+<text x="59.0" y="62.2" text-anchor="end" class="atmos-11-error-growth-s">100</text>
+<text x="378.0" y="375.0" text-anchor="middle" class="atmos-11-error-growth-t">예보 시간 (일)</text>
+<text x="24.0" y="185.0" text-anchor="middle" class="atmos-11-error-growth-t" transform="rotate(-90 24.0 185.0)">500 hPa 고도 오차 (m)</text>
+<line x1="66.00" y1="58.18" x2="690.00" y2="58.18" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6;stroke-dasharray:8 5"/>
+<text x="74.0" y="51.2" text-anchor="start" class="atmos-11-error-growth-t">포화값 100 m</text>
+<line x1="66.00" y1="170.91" x2="690.00" y2="170.91" style="fill:none;stroke:var(--fig-green);stroke-width:1.6;stroke-dasharray:2 4"/>
+<text x="74.0" y="163.9" text-anchor="start" class="atmos-11-error-growth-t">쓸모의 한계 60 m</text>
+<path d="M66.00,325.91 L69.90,325.44 L73.80,324.95 L77.70,324.45 L81.60,323.93 L85.50,323.40 L89.40,322.85 L93.30,322.28 L97.20,321.70 L101.10,321.10 L105.00,320.48 L108.90,319.84 L112.80,319.18 L116.70,318.50 L120.60,317.80 L124.50,317.08 L128.40,316.34 L132.30,315.58 L136.20,314.80 L140.10,313.99 L144.00,313.16 L147.90,312.31 L151.80,311.43 L155.70,310.53 L159.60,309.60 L163.50,308.65 L167.40,307.67 L171.30,306.66 L175.20,305.63 L179.10,304.57 L183.00,303.48 L186.90,302.37 L190.80,301.22 L194.70,300.05 L198.60,298.85 L202.50,297.61 L206.40,296.35 L210.30,295.06 L214.20,293.73 L218.10,292.38 L222.00,290.99 L225.90,289.57 L229.80,288.12 L233.70,286.63 L237.60,285.12 L241.50,283.57 L245.40,281.99 L249.30,280.38 L253.20,278.73 L257.10,277.05 L261.00,275.34 L264.90,273.60 L268.80,271.83 L272.70,270.02 L276.60,268.18 L280.50,266.31 L284.40,264.41 L288.30,262.48 L292.20,260.51 L296.10,258.52 L300.00,256.50 L303.90,254.45 L307.80,252.37 L311.70,250.26 L315.60,248.13 L319.50,245.97 L323.40,243.79 L327.30,241.58 L331.20,239.35 L335.10,237.09 L339.00,234.82 L342.90,232.52 L346.80,230.21 L350.70,227.88 L354.60,225.53 L358.50,223.17 L362.40,220.79 L366.30,218.40 L370.20,216.00 L374.10,213.59 L378.00,211.17 L381.90,208.74 L385.80,206.31 L389.70,203.87 L393.60,201.43 L397.50,198.99 L401.40,196.55 L405.30,194.11 L409.20,191.67 L413.10,189.24 L417.00,186.81 L420.90,184.39 L424.80,181.98 L428.70,179.58 L432.60,177.19 L436.50,174.82 L440.40,172.45 L444.30,170.11 L448.20,167.78 L452.10,165.47 L456.00,163.17 L459.90,160.90 L463.80,158.65 L467.70,156.42 L471.60,154.21 L475.50,152.03 L479.40,149.87 L483.30,147.74 L487.20,145.64 L491.10,143.56 L495.00,141.51 L498.90,139.50 L502.80,137.50 L506.70,135.54 L510.60,133.61 L514.50,131.72 L518.40,129.85 L522.30,128.01 L526.20,126.21 L530.10,124.43 L534.00,122.69 L537.90,120.99 L541.80,119.31 L545.70,117.67 L549.60,116.06 L553.50,114.48 L557.40,112.94 L561.30,111.42 L565.20,109.94 L569.10,108.49 L573.00,107.08 L576.90,105.69 L580.80,104.34 L584.70,103.02 L588.60,101.73 L592.50,100.47 L596.40,99.23 L600.30,98.03 L604.20,96.86 L608.10,95.72 L612.00,94.61 L615.90,93.52 L619.80,92.46 L623.70,91.43 L627.60,90.43 L631.50,89.45 L635.40,88.50 L639.30,87.58 L643.20,86.68 L647.10,85.80 L651.00,84.95 L654.90,84.12 L658.80,83.32 L662.70,82.54 L666.60,81.78 L670.50,81.04 L674.40,80.32 L678.30,79.62 L682.20,78.95 L686.10,78.29 L690.00,77.65" style="fill:none;stroke:var(--fig-blue);stroke-width:2.6;stroke-linejoin:round"/>
+<line x1="442.97" y1="170.91" x2="442.97" y2="340.00" style="fill:none;stroke:var(--fig-blue);stroke-width:1.4;stroke-dasharray:3 3"/>
+<circle cx="442.97" cy="170.91" r="5" style="fill:var(--fig-panel);stroke:var(--fig-blue);stroke-width:2"/>
+<text x="437.0" y="317.5" text-anchor="end" class="atmos-11-error-growth-b atmos-11-error-growth-h">9.7일</text>
+<path d="M66.00,332.95 L69.90,332.71 L73.80,332.46 L77.70,332.20 L81.60,331.94 L85.50,331.66 L89.40,331.38 L93.30,331.08 L97.20,330.78 L101.10,330.46 L105.00,330.14 L108.90,329.80 L112.80,329.46 L116.70,329.10 L120.60,328.73 L124.50,328.35 L128.40,327.96 L132.30,327.55 L136.20,327.13 L140.10,326.70 L144.00,326.25 L147.90,325.79 L151.80,325.32 L155.70,324.83 L159.60,324.32 L163.50,323.80 L167.40,323.26 L171.30,322.71 L175.20,322.14 L179.10,321.55 L183.00,320.94 L186.90,320.32 L190.80,319.67 L194.70,319.01 L198.60,318.33 L202.50,317.62 L206.40,316.90 L210.30,316.15 L214.20,315.39 L218.10,314.60 L222.00,313.78 L225.90,312.95 L229.80,312.09 L233.70,311.21 L237.60,310.30 L241.50,309.36 L245.40,308.40 L249.30,307.42 L253.20,306.41 L257.10,305.37 L261.00,304.30 L264.90,303.21 L268.80,302.08 L272.70,300.93 L276.60,299.75 L280.50,298.54 L284.40,297.30 L288.30,296.03 L292.20,294.73 L296.10,293.39 L300.00,292.03 L303.90,290.64 L307.80,289.21 L311.70,287.75 L315.60,286.26 L319.50,284.73 L323.40,283.18 L327.30,281.59 L331.20,279.97 L335.10,278.32 L339.00,276.63 L342.90,274.91 L346.80,273.16 L350.70,271.38 L354.60,269.56 L358.50,267.71 L362.40,265.84 L366.30,263.93 L370.20,261.99 L374.10,260.02 L378.00,258.02 L381.90,255.99 L385.80,253.93 L389.70,251.84 L393.60,249.73 L397.50,247.59 L401.40,245.43 L405.30,243.24 L409.20,241.02 L413.10,238.79 L417.00,236.53 L420.90,234.25 L424.80,231.95 L428.70,229.63 L432.60,227.29 L436.50,224.94 L440.40,222.57 L444.30,220.19 L448.20,217.80 L452.10,215.40 L456.00,212.98 L459.90,210.56 L463.80,208.13 L467.70,205.70 L471.60,203.26 L475.50,200.82 L479.40,198.38 L483.30,195.94 L487.20,193.50 L491.10,191.06 L495.00,188.63 L498.90,186.21 L502.80,183.79 L506.70,181.38 L510.60,178.98 L514.50,176.60 L518.40,174.22 L522.30,171.87 L526.20,169.52 L530.10,167.20 L534.00,164.89 L537.90,162.60 L541.80,160.33 L545.70,158.09 L549.60,155.86 L553.50,153.66 L557.40,151.49 L561.30,149.34 L565.20,147.21 L569.10,145.12 L573.00,143.05 L576.90,141.01 L580.80,138.99 L584.70,137.01 L588.60,135.06 L592.50,133.14 L596.40,131.24 L600.30,129.38 L604.20,127.56 L608.10,125.76 L612.00,124.00 L615.90,122.26 L619.80,120.56 L623.70,118.90 L627.60,117.26 L631.50,115.66 L635.40,114.09 L639.30,112.55 L643.20,111.05 L647.10,109.58 L651.00,108.14 L654.90,106.73 L658.80,105.35 L662.70,104.01 L666.60,102.69 L670.50,101.41 L674.40,100.15 L678.30,98.93 L682.20,97.74 L686.10,96.57 L690.00,95.44" style="fill:none;stroke:var(--fig-red);stroke-width:2.6;stroke-dasharray:9 5;stroke-linejoin:round"/>
+<line x1="523.89" y1="170.91" x2="523.89" y2="340.00" style="fill:none;stroke:var(--fig-red);stroke-width:1.4;stroke-dasharray:3 3"/>
+<circle cx="523.89" cy="170.91" r="5" style="fill:var(--fig-panel);stroke:var(--fig-red);stroke-width:2"/>
+<text x="529.9" y="317.5" text-anchor="start" class="atmos-11-error-growth-b atmos-11-error-growth-h">11.7일</text>
+<circle cx="66.00" cy="325.91" r="3.5" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:0"/>
+<circle cx="222.00" cy="290.99" r="3.5" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:0"/>
+<circle cx="378.00" cy="211.17" r="3.5" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:0"/>
+<circle cx="534.00" cy="122.69" r="3.5" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:0"/>
+<circle cx="690.00" cy="77.65" r="3.5" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:0"/>
+<text x="276.6" y="235.7" text-anchor="end" class="atmos-11-error-growth-t">처음 오차 5.0 m</text>
+<text x="576.9" y="199.1" text-anchor="start" class="atmos-11-error-growth-t atmos-11-error-growth-h">처음 오차 2.5 m</text>
+<line x1="574.95" y1="194.86" x2="508.65" y2="182.18" style="fill:none;stroke:var(--fig-red);stroke-width:1.1"/>
+<path d="M508.65,182.18 L515.46,180.58 L514.39,186.19 Z" style="fill:var(--fig-red);stroke:none;stroke-width:0"/>
+</svg>

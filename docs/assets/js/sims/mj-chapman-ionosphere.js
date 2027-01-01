@@ -3,7 +3,7 @@
 Sims.register('mj-chapman-ionosphere', {
   title: '전리층 만들기 — 빛과 분자의 겨룸, 그리고 전파',
   caption: '앞의 조절 셋은 왼쪽 그림을 바꾼다. 해를 기울이면 생성률의 봉우리가 어디로 가고 얼마나 작아지는지, 흡수 단면적을 키우면 어디로 가는지 보자. 어떻게 바꾸어도 봉우리는 광학 두께가 1 인 높이에 있다. 뒤의 조절 셋은 오른쪽 그림을 바꾼다. 주파수와 쏘는 각을 바꾸어 전파가 되돌아오는 경계를 찾아보자. ' +
-    '가정: 왼쪽은 한 파장의 빛, 높이마다 같은 규모 높이, 150 km 에서 분자 5.2×10¹⁶ m⁻³ 로 묶은 공기이다(실제 전리층은 여러 파장의 층이 겹치고, 전자의 소멸과 확산까지 넣어야 봉우리의 높이가 정해진다). 오른쪽은 200~400 km 에 놓인 대칭인 층이고, 지구의 굽음과 D 층의 흡수를 넣지 않았다. 왼쪽의 층과 오른쪽의 전자 밀도는 따로 고른다.',
+    '가정: 왼쪽은 한 파장의 빛, 높이마다 같은 규모 높이, 150 km 에서 분자 5.2×10¹⁶ m⁻³ 로 묶은 공기이다(실제 전리층은 여러 파장의 층이 겹치고, 전자의 소멸과 확산까지 넣어야 봉우리의 높이가 정해진다). 오른쪽은 200~400 km 에 놓인 대칭인 층이고, D 층의 흡수를 넣지 않았다. 지구의 굽음은 양쪽 모두 넣지 않았다. 전자 밀도 10¹² m⁻³ 에서 본문의 9.0 과 (60° 로 쏠 때) 18 MHz 는 반올림한 값이며, 여기서는 8.98 과 17.96 MHz 가 경계이다. 왼쪽의 층과 오른쪽의 전자 밀도는 따로 고른다.',
   init: function (api) {
     var ID = 'mj-chapman-ionosphere', N150 = 5.2e16, D2R = Math.PI / 180;
     var st = { th: 0, ls: -21.3, H: 20, ln: 12, f: 15, i: 60 };
@@ -71,7 +71,7 @@ Sims.register('mj-chapman-ionosphere', {
       tx('광학 두께 1', pk.q > 0.35 ? L + 6 : L + W - 4, Y(pk.z) - 9, t.figViolet, pk.q > 0.35 ? 'left' : 'right', true, 12);
       ctx.strokeStyle = t.figInk; ctx.lineWidth = 1.2; ctx.strokeRect(L, T, W, HH);
       /* ── 오른쪽: 전파의 길(가로세로 같은 배율) ── */
-      var x0 = sm ? 14 : w * 0.49, wr = w - x0 - 6, top = sm ? T + HH + 62 : 28, sc = wr / 1250, gy = top + 470 * sc, RY = ray(), f0 = fp(), fm = f0 / Math.cos(st.i * D2R);
+      var x0 = sm ? 14 : w * 0.49, wr = w - x0 - 6, top = sm ? T + HH + 62 : 28, sc = wr / 1250, gy = top + 470 * sc, RY = ray(), f0 = fp(), fm = f0 / Math.cos(st.i * D2R), near = !RY.refl && st.f < fm * 1.01;
       var PX = function (x) { return x0 + 8 + x * sc; }, PY = function (v) { return gy - v * sc; };
       tx('쏘아 올린 전파의 길', x0, top - 16, t.figInk, 'left', true, 12);
       ctx.fillStyle = t.figPanel; ctx.fillRect(x0, top, wr, gy - top); ctx.fillStyle = t.figSoftViolet; ctx.fillRect(x0, PY(400), wr, 200 * sc);
@@ -89,7 +89,7 @@ Sims.register('mj-chapman-ionosphere', {
       tx('층 200~400 km', x0 + wr - 4, PY(400) + 9, t.figInk, 'right', false, 11);
       tx('지표', x0 + wr - 4, gy + 12, t.figInk, 'right', false, 11); tx('송신점', x0, gy + 15, t.figInk, 'left', false, 11);
       var out = RY.refl && e[0] >= x0 + wr;
-      tx(RY.refl ? '되돌아온다' + (out ? ' (닿는 곳은 그림 밖)' : '') : '뚫고 나간다', x0 + wr / 2, gy + 34, RY.refl ? t.figGreen : t.figRed, 'center', true, 14);
+      tx(RY.refl ? '되돌아온다' + (out ? ' (닿는 곳은 그림 밖)' : '') : '뚫고 나간다' + (near ? ' (경계를 아주 조금 넘었다)' : ''), x0 + wr / 2, gy + 34, RY.refl ? t.figGreen : t.figRed, 'center', true, 14);
       /* 주파수 눈금 1~100 MHz */
       var ay = sm ? gy + 100 : Math.min(h - 62, gy + 140), FX = function (v) { return x0 + 10 + (wr - 20) * Math.log10(Math.max(v, 0.8)) / 2; };
       tx('주파수 (MHz, 로그 눈금)', x0, ay - 44, t.figInk, 'left', true, 12);
@@ -103,7 +103,7 @@ Sims.register('mj-chapman-ionosphere', {
       /* 읽을 거리 */
       var up = pk.z - p0.z;
       rZ.set(pk.z.toFixed(0) + ' km'); rU.set(st.th === 0 ? '기준' : up.toFixed(1) + ' km 높다 (' + (up / st.H).toFixed(2) + ' H)'); rQ.set((pk.q / p0.q).toFixed(2) + '배'); rT.set(pk.tau.toFixed(2));
-      rF.set(MHz(f0)); rM.set(MHz(fm)); rR.set(RY.refl ? '되돌아온다 (' + RY.top.toFixed(0) + ' km 에서)' : '뚫고 나간다');
+      rF.set(MHz(f0)); rM.set(MHz(fm)); rR.set(RY.refl ? '되돌아온다 (' + RY.top.toFixed(0) + ' km 에서)' : near ? '경계 ' + MHz(fm) + ' 를 아주 조금 넘어 뚫고 나간다' : '뚫고 나간다');
     }
     api.onResize(draw); draw();
   }
