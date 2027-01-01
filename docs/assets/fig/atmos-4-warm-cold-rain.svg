@@ -10,20 +10,20 @@
 <line x1="366.0" y1="520.0" x2="676.0" y2="520.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
 <text x="199.0" y="32.0" text-anchor="middle" style="font-size:15px;fill:var(--fig-ink);font-weight:600">따뜻한 비</text>
 <text x="521.0" y="32.0" text-anchor="middle" style="font-size:15px;fill:var(--fig-ink);font-weight:600">찬 비</text>
-<circle cx="110" cy="400" r="40" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:3"/>
-<circle cx="150" cy="372" r="40" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:3"/>
-<circle cx="200" cy="364" r="42" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:3"/>
-<circle cx="250" cy="374" r="40" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:3"/>
-<circle cx="290" cy="402" r="38" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:3"/>
+<circle cx="110" cy="406" r="36" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:3"/>
+<circle cx="150" cy="386" r="40" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:3"/>
+<circle cx="200" cy="378" r="42" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:3"/>
+<circle cx="250" cy="388" r="40" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:3"/>
+<circle cx="290" cy="408" r="34" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:3"/>
 <circle cx="200" cy="410" r="44" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:3"/>
 <circle cx="150" cy="412" r="42" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:3"/>
 <circle cx="250" cy="412" r="42" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:3"/>
 <rect x="72" y="405" width="254" height="50" rx="12" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:3"/>
-<circle cx="110" cy="400" r="40" style="fill:var(--fig-paper);stroke:none"/>
-<circle cx="150" cy="372" r="40" style="fill:var(--fig-paper);stroke:none"/>
-<circle cx="200" cy="364" r="42" style="fill:var(--fig-paper);stroke:none"/>
-<circle cx="250" cy="374" r="40" style="fill:var(--fig-paper);stroke:none"/>
-<circle cx="290" cy="402" r="38" style="fill:var(--fig-paper);stroke:none"/>
+<circle cx="110" cy="406" r="36" style="fill:var(--fig-paper);stroke:none"/>
+<circle cx="150" cy="386" r="40" style="fill:var(--fig-paper);stroke:none"/>
+<circle cx="200" cy="378" r="42" style="fill:var(--fig-paper);stroke:none"/>
+<circle cx="250" cy="388" r="40" style="fill:var(--fig-paper);stroke:none"/>
+<circle cx="290" cy="408" r="34" style="fill:var(--fig-paper);stroke:none"/>
 <circle cx="200" cy="410" r="44" style="fill:var(--fig-paper);stroke:none"/>
 <circle cx="150" cy="412" r="42" style="fill:var(--fig-paper);stroke:none"/>
 <circle cx="250" cy="412" r="42" style="fill:var(--fig-paper);stroke:none"/>
@@ -70,7 +70,7 @@
 <line x1="366.0" y1="300.0" x2="676.0" y2="300.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6;stroke-dasharray:5 4"/>
 <text x="50.0" y="292.0" text-anchor="start" style="font-size:13px;fill:var(--fig-ink);font-weight:600;stroke:var(--fig-panel);stroke-width:4px;stroke-linejoin:round;paint-order:stroke">0 ℃ 높이</text>
 <line x1="366.0" y1="158.0" x2="676.0" y2="158.0" style="fill:none;stroke:var(--fig-muted);stroke-width:1.2;stroke-dasharray:2 4"/>
-<text x="672.0" y="152.0" text-anchor="end" style="font-size:12.5px;fill:var(--fig-ink);stroke:var(--fig-panel);stroke-width:4px;stroke-linejoin:round;paint-order:stroke">약 −15 ℃</text>
+<text x="672.0" y="152.0" text-anchor="end" style="font-size:12.5px;fill:var(--fig-ink);stroke:var(--fig-panel);stroke-width:4px;stroke-linejoin:round;paint-order:stroke">−15 ℃</text>
 <text x="672.0" y="292.0" text-anchor="end" style="font-size:13px;fill:var(--fig-ink);font-weight:600;stroke:var(--fig-panel);stroke-width:4px;stroke-linejoin:round;paint-order:stroke">0 ℃</text>
 <line x1="96.0" y1="500.0" x2="96.0" y2="394.0" marker-end="url(#atmos-4-warm-cold-rain-ar-ink)" style="fill:none;stroke:var(--fig-ink);stroke-width:3"/>
 <text x="106.0" y="500.0" text-anchor="start" style="font-size:13px;fill:var(--fig-ink);stroke:var(--fig-panel);stroke-width:4px;stroke-linejoin:round;paint-order:stroke">상승 기류</text>
@@ -82,28 +82,27 @@
 <circle cx="268.86" cy="423.25" r="2.6" style="fill:var(--fig-blue);stroke:var(--fig-ink);stroke-width:1"/>
 <circle cx="174.39" cy="405.82" r="2.6" style="fill:var(--fig-blue);stroke:var(--fig-ink);stroke-width:1"/>
 <circle cx="251.20" cy="427.90" r="2.6" style="fill:var(--fig-blue);stroke:var(--fig-ink);stroke-width:1"/>
-<circle cx="278.17" cy="353.41" r="2.6" style="fill:var(--fig-blue);stroke:var(--fig-ink);stroke-width:1"/>
 <circle cx="283.41" cy="400.52" r="2.6" style="fill:var(--fig-blue);stroke:var(--fig-ink);stroke-width:1"/>
 <circle cx="147.36" cy="374.60" r="2.6" style="fill:var(--fig-blue);stroke:var(--fig-ink);stroke-width:1"/>
 <circle cx="126.43" cy="405.76" r="2.6" style="fill:var(--fig-blue);stroke:var(--fig-ink);stroke-width:1"/>
-<circle cx="299.50" cy="363.97" r="2.6" style="fill:var(--fig-blue);stroke:var(--fig-ink);stroke-width:1"/>
 <circle cx="129.21" cy="367.20" r="2.6" style="fill:var(--fig-blue);stroke:var(--fig-ink);stroke-width:1"/>
 <circle cx="257.26" cy="404.70" r="2.6" style="fill:var(--fig-blue);stroke:var(--fig-ink);stroke-width:1"/>
 <circle cx="150.31" cy="389.52" r="2.6" style="fill:var(--fig-blue);stroke:var(--fig-ink);stroke-width:1"/>
-<circle cx="281.06" cy="437.61" r="2.6" style="fill:var(--fig-blue);stroke:var(--fig-ink);stroke-width:1"/>
-<circle cx="178.30" cy="345.91" r="2.6" style="fill:var(--fig-blue);stroke:var(--fig-ink);stroke-width:1"/>
 <circle cx="296.68" cy="386.12" r="2.6" style="fill:var(--fig-blue);stroke:var(--fig-ink);stroke-width:1"/>
 <circle cx="241.18" cy="359.52" r="2.6" style="fill:var(--fig-blue);stroke:var(--fig-ink);stroke-width:1"/>
 <circle cx="258.83" cy="384.70" r="2.6" style="fill:var(--fig-blue);stroke:var(--fig-ink);stroke-width:1"/>
-<circle cx="143.79" cy="349.97" r="2.6" style="fill:var(--fig-blue);stroke:var(--fig-ink);stroke-width:1"/>
 <circle cx="240.21" cy="377.07" r="2.6" style="fill:var(--fig-blue);stroke:var(--fig-ink);stroke-width:1"/>
-<circle cx="259.34" cy="351.49" r="2.6" style="fill:var(--fig-blue);stroke:var(--fig-ink);stroke-width:1"/>
 <circle cx="173.02" cy="426.13" r="2.6" style="fill:var(--fig-blue);stroke:var(--fig-ink);stroke-width:1"/>
 <circle cx="241.17" cy="404.12" r="2.6" style="fill:var(--fig-blue);stroke:var(--fig-ink);stroke-width:1"/>
 <circle cx="282.15" cy="381.08" r="2.6" style="fill:var(--fig-blue);stroke:var(--fig-ink);stroke-width:1"/>
 <circle cx="150.70" cy="408.46" r="2.6" style="fill:var(--fig-blue);stroke:var(--fig-ink);stroke-width:1"/>
 <circle cx="177.45" cy="374.16" r="2.6" style="fill:var(--fig-blue);stroke:var(--fig-ink);stroke-width:1"/>
 <circle cx="299.35" cy="432.20" r="2.6" style="fill:var(--fig-blue);stroke:var(--fig-ink);stroke-width:1"/>
+<circle cx="184.30" cy="437.25" r="2.6" style="fill:var(--fig-blue);stroke:var(--fig-ink);stroke-width:1"/>
+<circle cx="130.32" cy="439.46" r="2.6" style="fill:var(--fig-blue);stroke:var(--fig-ink);stroke-width:1"/>
+<circle cx="299.35" cy="413.53" r="2.6" style="fill:var(--fig-blue);stroke:var(--fig-ink);stroke-width:1"/>
+<circle cx="179.97" cy="389.20" r="2.6" style="fill:var(--fig-blue);stroke:var(--fig-ink);stroke-width:1"/>
+<circle cx="127.36" cy="424.54" r="2.6" style="fill:var(--fig-blue);stroke:var(--fig-ink);stroke-width:1"/>
 <rect x="197.0" y="396.0" width="30.0" height="46.0" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1;fill-opacity:0.7;stroke-dasharray:3 3"/>
 <circle cx="204.00" cy="408.00" r="2.6" style="fill:var(--fig-blue);stroke:var(--fig-ink);stroke-width:1"/>
 <circle cx="219.00" cy="414.00" r="2.6" style="fill:var(--fig-blue);stroke:var(--fig-ink);stroke-width:1"/>
@@ -112,8 +111,8 @@
 <circle cx="203.00" cy="437.00" r="2.6" style="fill:var(--fig-blue);stroke:var(--fig-ink);stroke-width:1"/>
 <circle cx="212.00" cy="384.00" r="14" style="fill:var(--fig-blue);stroke:var(--fig-ink);stroke-width:1"/>
 <line x1="212.0" y1="400.0" x2="212.0" y2="446.0" marker-end="url(#atmos-4-warm-cold-rain-ar-red)" style="fill:none;stroke:var(--fig-red);stroke-width:2"/>
-<line x1="212.0" y1="340.0" x2="212.0" y2="366.0" style="fill:none;stroke:var(--fig-muted);stroke-width:1.1"/>
-<text x="212.0" y="318.0" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-ink);stroke:var(--fig-panel);stroke-width:4px;stroke-linejoin:round;paint-order:stroke">큰 방울이 작은 방울을 쓸어 담는다</text>
+<line x1="212.0" y1="328.0" x2="212.0" y2="366.0" style="fill:none;stroke:var(--fig-muted);stroke-width:1.1"/>
+<text x="207.0" y="321.0" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-ink);stroke:var(--fig-panel);stroke-width:4px;stroke-linejoin:round;paint-order:stroke">큰 방울이 작은 방울을 쓸어 담는다</text>
 <ellipse cx="170.0" cy="474.0" rx="6.7" ry="5.4" style="fill:var(--fig-blue);stroke:var(--fig-ink);stroke-width:1"/>
 <ellipse cx="232.0" cy="470.0" rx="6.7" ry="5.4" style="fill:var(--fig-blue);stroke:var(--fig-ink);stroke-width:1"/>
 <ellipse cx="262.0" cy="486.0" rx="6.7" ry="5.4" style="fill:var(--fig-blue);stroke:var(--fig-ink);stroke-width:1"/>
@@ -141,11 +140,11 @@
 <path d="M496,260 h2 M502,259 h2 M499,265 h2" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6;stroke-linejoin:round"/>
 <circle cx="486.00" cy="280.00" r="8" style="fill:var(--fig-soft-amber);stroke:var(--fig-ink);stroke-width:1.6"/>
 <path d="M482,278 h2 M488,277 h2 M485,283 h2" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6;stroke-linejoin:round"/>
-<path d="M566.0,262.0 L575.5,267.5 M570.3,264.5 L573.5,262.6 M570.3,264.5 L570.3,268.2 M572.7,265.9 L575.0,264.5 M572.7,265.9 L572.7,268.5 M566.0,262.0 L566.0,273.0 M566.0,266.9 L569.2,268.8 M566.0,266.9 L562.8,268.8 M566.0,269.7 L568.3,271.0 M566.0,269.7 L563.7,271.0 M566.0,262.0 L556.5,267.5 M561.7,264.5 L561.7,268.2 M561.7,264.5 L558.5,262.6 M559.3,265.9 L559.3,268.5 M559.3,265.9 L557.0,264.5 M566.0,262.0 L556.5,256.5 M561.7,259.5 L558.5,261.4 M561.7,259.5 L561.7,255.8 M559.3,258.1 L557.0,259.5 M559.3,258.1 L559.3,255.5 M566.0,262.0 L566.0,251.0 M566.0,257.1 L562.8,255.2 M566.0,257.1 L569.2,255.2 M566.0,254.3 L563.7,253.0 M566.0,254.3 L568.3,253.0 M566.0,262.0 L575.5,256.5 M570.3,259.5 L570.3,255.8 M570.3,259.5 L573.5,261.4 M572.7,258.1 L572.7,255.5 M572.7,258.1 L575.0,259.5 " style="fill:none;stroke:var(--fig-ink);stroke-width:1.3;stroke-linejoin:round"/>
-<path d="M576.0,270.0 L585.5,275.5 M580.3,272.5 L583.5,270.6 M580.3,272.5 L580.3,276.2 M582.7,273.9 L585.0,272.5 M582.7,273.9 L582.7,276.5 M576.0,270.0 L576.0,281.0 M576.0,274.9 L579.2,276.8 M576.0,274.9 L572.8,276.8 M576.0,277.7 L578.3,279.0 M576.0,277.7 L573.7,279.0 M576.0,270.0 L566.5,275.5 M571.7,272.5 L571.7,276.2 M571.7,272.5 L568.5,270.6 M569.3,273.9 L569.3,276.5 M569.3,273.9 L567.0,272.5 M576.0,270.0 L566.5,264.5 M571.7,267.5 L568.5,269.4 M571.7,267.5 L571.7,263.8 M569.3,266.1 L567.0,267.5 M569.3,266.1 L569.3,263.5 M576.0,270.0 L576.0,259.0 M576.0,265.1 L572.8,263.2 M576.0,265.1 L579.2,263.2 M576.0,262.3 L573.7,261.0 M576.0,262.3 L578.3,261.0 M576.0,270.0 L585.5,264.5 M580.3,267.5 L580.3,263.8 M580.3,267.5 L583.5,269.4 M582.7,266.1 L582.7,263.5 M582.7,266.1 L585.0,267.5 " style="fill:none;stroke:var(--fig-ink);stroke-width:1.3;stroke-linejoin:round"/>
-<path d="M562.0,275.0 L571.5,280.5 M566.3,277.5 L569.5,275.6 M566.3,277.5 L566.3,281.2 M568.7,278.9 L571.0,277.5 M568.7,278.9 L568.7,281.5 M562.0,275.0 L562.0,286.0 M562.0,279.9 L565.2,281.8 M562.0,279.9 L558.8,281.8 M562.0,282.7 L564.3,284.0 M562.0,282.7 L559.7,284.0 M562.0,275.0 L552.5,280.5 M557.7,277.5 L557.7,281.2 M557.7,277.5 L554.5,275.6 M555.3,278.9 L555.3,281.5 M555.3,278.9 L553.0,277.5 M562.0,275.0 L552.5,269.5 M557.7,272.5 L554.5,274.4 M557.7,272.5 L557.7,268.8 M555.3,271.1 L553.0,272.5 M555.3,271.1 L555.3,268.5 M562.0,275.0 L562.0,264.0 M562.0,270.1 L558.8,268.2 M562.0,270.1 L565.2,268.2 M562.0,267.3 L559.7,266.0 M562.0,267.3 L564.3,266.0 M562.0,275.0 L571.5,269.5 M566.3,272.5 L566.3,268.8 M566.3,272.5 L569.5,274.4 M568.7,271.1 L568.7,268.5 M568.7,271.1 L571.0,272.5 " style="fill:none;stroke:var(--fig-ink);stroke-width:1.3;stroke-linejoin:round"/>
+<path d="M552.0,262.0 L561.5,267.5 M556.3,264.5 L559.5,262.6 M556.3,264.5 L556.3,268.2 M558.7,265.9 L561.0,264.5 M558.7,265.9 L558.7,268.5 M552.0,262.0 L552.0,273.0 M552.0,266.9 L555.2,268.8 M552.0,266.9 L548.8,268.8 M552.0,269.7 L554.3,271.0 M552.0,269.7 L549.7,271.0 M552.0,262.0 L542.5,267.5 M547.7,264.5 L547.7,268.2 M547.7,264.5 L544.5,262.6 M545.3,265.9 L545.3,268.5 M545.3,265.9 L543.0,264.5 M552.0,262.0 L542.5,256.5 M547.7,259.5 L544.5,261.4 M547.7,259.5 L547.7,255.8 M545.3,258.1 L543.0,259.5 M545.3,258.1 L545.3,255.5 M552.0,262.0 L552.0,251.0 M552.0,257.1 L548.8,255.2 M552.0,257.1 L555.2,255.2 M552.0,254.3 L549.7,253.0 M552.0,254.3 L554.3,253.0 M552.0,262.0 L561.5,256.5 M556.3,259.5 L556.3,255.8 M556.3,259.5 L559.5,261.4 M558.7,258.1 L558.7,255.5 M558.7,258.1 L561.0,259.5 " style="fill:none;stroke:var(--fig-ink);stroke-width:1.3;stroke-linejoin:round"/>
+<path d="M562.0,270.0 L571.5,275.5 M566.3,272.5 L569.5,270.6 M566.3,272.5 L566.3,276.2 M568.7,273.9 L571.0,272.5 M568.7,273.9 L568.7,276.5 M562.0,270.0 L562.0,281.0 M562.0,274.9 L565.2,276.8 M562.0,274.9 L558.8,276.8 M562.0,277.7 L564.3,279.0 M562.0,277.7 L559.7,279.0 M562.0,270.0 L552.5,275.5 M557.7,272.5 L557.7,276.2 M557.7,272.5 L554.5,270.6 M555.3,273.9 L555.3,276.5 M555.3,273.9 L553.0,272.5 M562.0,270.0 L552.5,264.5 M557.7,267.5 L554.5,269.4 M557.7,267.5 L557.7,263.8 M555.3,266.1 L553.0,267.5 M555.3,266.1 L555.3,263.5 M562.0,270.0 L562.0,259.0 M562.0,265.1 L558.8,263.2 M562.0,265.1 L565.2,263.2 M562.0,262.3 L559.7,261.0 M562.0,262.3 L564.3,261.0 M562.0,270.0 L571.5,264.5 M566.3,267.5 L566.3,263.8 M566.3,267.5 L569.5,269.4 M568.7,266.1 L568.7,263.5 M568.7,266.1 L571.0,267.5 " style="fill:none;stroke:var(--fig-ink);stroke-width:1.3;stroke-linejoin:round"/>
+<path d="M548.0,275.0 L557.5,280.5 M552.3,277.5 L555.5,275.6 M552.3,277.5 L552.3,281.2 M554.7,278.9 L557.0,277.5 M554.7,278.9 L554.7,281.5 M548.0,275.0 L548.0,286.0 M548.0,279.9 L551.2,281.8 M548.0,279.9 L544.8,281.8 M548.0,282.7 L550.3,284.0 M548.0,282.7 L545.7,284.0 M548.0,275.0 L538.5,280.5 M543.7,277.5 L543.7,281.2 M543.7,277.5 L540.5,275.6 M541.3,278.9 L541.3,281.5 M541.3,278.9 L539.0,277.5 M548.0,275.0 L538.5,269.5 M543.7,272.5 L540.5,274.4 M543.7,272.5 L543.7,268.8 M541.3,271.1 L539.0,272.5 M541.3,271.1 L541.3,268.5 M548.0,275.0 L548.0,264.0 M548.0,270.1 L544.8,268.2 M548.0,270.1 L551.2,268.2 M548.0,267.3 L545.7,266.0 M548.0,267.3 L550.3,266.0 M548.0,275.0 L557.5,269.5 M552.3,272.5 L552.3,268.8 M552.3,272.5 L555.5,274.4 M554.7,271.1 L554.7,268.5 M554.7,271.1 L557.0,272.5 " style="fill:none;stroke:var(--fig-ink);stroke-width:1.3;stroke-linejoin:round"/>
 <text x="475.0" y="262.0" text-anchor="end" style="font-size:12.5px;fill:var(--fig-ink);stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round;paint-order:stroke">싸락눈</text>
-<text x="590.0" y="262.0" text-anchor="start" style="font-size:12.5px;fill:var(--fig-ink);stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round;paint-order:stroke">눈송이</text>
+<text x="575.0" y="264.0" text-anchor="start" style="font-size:12.5px;fill:var(--fig-ink);stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round;paint-order:stroke">눈송이</text>
 <line x1="524.0" y1="232.0" x2="524.0" y2="288.0" marker-end="url(#atmos-4-warm-cold-rain-ar-ink)" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
 <rect x="408.0" y="301.0" width="226.0" height="26.0" rx="0" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1;fill-opacity:0.85"/>
 <text x="521.0" y="319.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);font-weight:600">녹는 층</text>
