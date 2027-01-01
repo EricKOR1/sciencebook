@@ -31,19 +31,19 @@ Sims.register('mj-oxygen-minimum-column', {
       ctx.clearRect(0, 0, w, H); ctx.fillStyle = t.figPanel; ctx.fillRect(0, 0, w, H); ctx.textBaseline = 'middle'; ctx.setLineDash([]);
       function tx(s, x, y, c, al, b, sz) { ctx.font = (b ? 'bold ' : '') + (sz || 12) + 'px ' + t.fontBody; ctx.textAlign = al || 'left'; ctx.lineJoin = 'round'; ctx.strokeStyle = t.figPanel; ctx.lineWidth = 4; ctx.strokeText(s, x, y); ctx.fillStyle = c || t.figInk; ctx.fillText(s, x, y); }
       function pl(p, c, lw, ds) { ctx.beginPath(); p.forEach(function (q, i) { if (i) ctx.lineTo(q[0], q[1]); else ctx.moveTo(q[0], q[1]); }); ctx.setLineDash(ds || []); ctx.strokeStyle = c; ctx.lineWidth = lw; ctx.stroke(); ctx.setLineDash([]); }
-      var ml = 50, B;
-      if (small) { var hw = (w - ml - 26) / 2, hh = H * 0.5 - 92; B = [[ml, 48, hw, hh], [ml + hw + 16, 48, hw, hh], [ml, H * 0.5 + 48, w - ml - 12, hh]]; }
-      else { var g = 20, tw = w - ml - 14 - 2 * g, h2 = H - 100; B = [[ml, 52, tw * 0.28, h2], [ml + tw * 0.28 + g, 52, tw * 0.28, h2], [ml + tw * 0.56 + 2 * g, 52, tw * 0.44, h2]]; }
+      var ml = 56, B;
+      if (small) { var hw = (w - ml - 32) / 2, hh = H * 0.5 - 92; B = [[ml, 48, hw, hh], [ml + hw + 22, 48, hw, hh], [ml, H * 0.5 + 48, w - ml - 12, hh]]; }
+      else { var g = 30, tw = w - ml - 14 - 2 * g, h2 = H - 100; B = [[ml, 52, tw * 0.28, h2], [ml + tw * 0.28 + g, 52, tw * 0.28, h2], [ml + tw * 0.56 + 2 * g, 52, tw * 0.44, h2]]; }
       function Y(bx, d) { return bx[1] + bx[3] * (d - 100) / 1900; }
       var ttl = ['탄소 흐름 F', '산소 소비 R', '산소'], un = ['mol C/m²/년', 'µmol/kg/년(로그)', 'µmol/kg'];
-      var tk = [[0, 2, 4, 6], [0.01, 0.1, 1, 10, 100], [0, 100, 200, 300]];
+      var tk = [[0, 2, 4, 6], [0.1, 1, 10, 100], [0, 100, 200, 300]];
       var Xf = [function (v) { return v / 6; }, function (v) { return (L(v) / Math.LN10 + 2) / 4; }, function (v) { return v / 350; }];
       function X(i, v) { return B[i][0] + B[i][2] * Xf[i](v); }
       B.forEach(function (bx, i) {
         tx(ttl[i], bx[0] + bx[2] / 2, bx[1] - 30, t.figInk, 'center', true, 13); tx(un[i], bx[0] + bx[2] / 2, bx[1] - 13, t.figInk, 'center', false, 11);
         [200, 500, 1000, 1500, 2000].forEach(function (d) { pl([[bx[0], Y(bx, d)], [bx[0] + bx[2], Y(bx, d)]], t.figLine, 0.6); if (bx[0] === ml) tx(String(d), ml - 6, Y(bx, d), t.figInk, 'right', false, 11); });
         tk[i].forEach(function (v) { pl([[X(i, v), bx[1] + bx[3]], [X(i, v), bx[1] + bx[3] + 5]], t.figInk, 1); tx(String(v), X(i, v), bx[1] + bx[3] + 15, t.figInk, 'center', false, 11); });
-        if (bx[0] === ml) { ctx.save(); ctx.translate(11, bx[1] + bx[3] / 2); ctx.rotate(-Math.PI / 2); tx('깊이(m)', 0, 0, t.figInk, 'center', false, 12); ctx.restore(); }
+        if (bx[0] === ml) { ctx.save(); ctx.translate(10, bx[1] + bx[3] / 2); ctx.rotate(-Math.PI / 2); tx('깊이(m)', 0, 0, t.figInk, 'center', false, 12); ctx.restore(); }
       });
       var ds = [], i, d; for (i = 0; i <= 180; i++) ds.push(100 * Math.pow(20, i / 180));
       var dz = []; for (i = 0; i <= 180; i++) dz.push(200 * Math.pow(10, i / 180));
@@ -64,7 +64,7 @@ Sims.register('mj-oxygen-minimum-column', {
       tx('AOU', (X(2, A.s) + X(2, A.o)) / 2, yA, t.figInk, 'center', true, 12);
       tx('포화', X(2, oxy(1650, st).s) - 6, Y(bx, 1650), t.figRed, 'right', true, 12);
       var q7 = oxy(1850, st); tx('산소', X(2, q7.o) - 7, Y(bx, 1850), t.figBlue, q7.o < 60 ? 'left' : 'right', true, 12);
-      if (o1 !== null) { ctx.fillStyle = t.figRed; ctx.fillRect(bx[0] - 1, Y(bx, o1), 6, Math.max(3, Y(bx, o2) - Y(bx, o1))); tx('산소가 바닥났다', bx[0] + 9, Math.max(Y(bx, 150), Y(bx, o1) - 9), t.figRed, 'left', true, 12); }
+      if (o1 !== null) { ctx.fillStyle = t.figRed; ctx.fillRect(bx[0] - 1, Y(bx, o1), 6, Math.max(3, Y(bx, o2) - Y(bx, o1))); tx('산소가 바닥났다', bx[0] + 10, Y(bx, (o1 + o2) / 2), t.figRed, 'left', true, 12); }
       if (moved) tx('점선: 처음 값', B[0][0] + B[0][2] - 6, B[0][1] + B[0][3] - 12, t.figInk, 'right', false, 11);
       B.forEach(function (b2) { ctx.strokeStyle = t.figInk; ctx.lineWidth = 1.2; ctx.strokeRect(b2[0], b2[1], b2[2], b2[3]); });
       function ox(z) { var v = oxy(z, st); return v.out ? '0 (바닥났다)' : v.o.toFixed(0) + ' µmol/kg'; }

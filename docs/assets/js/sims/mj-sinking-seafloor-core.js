@@ -23,8 +23,8 @@ Sims.register('mj-sinking-seafloor-core', {
     var km = function (v) { return v.toFixed(1) + ' km'; }, mm = function (v) { return v + ' m/백만 년'; };
     function up() { if (!ready) return; if (st.view > st.A) st.view = st.A; calc(); draw(); }
     api.slider({ id: ID + '-age', label: '지금 해저의 나이', min: 10, max: 80, step: 1, value: st.A, format: function (v) { return v + ' 백만 년'; }, onInput: function (v) { st.A = v; up(); } });
-    api.slider({ id: ID + '-c1', label: '보상 심도 — 3400만 년 전 이전', min: 3, max: 4.5, step: 0.1, value: st.c1, format: km, onInput: function (v) { st.c1 = v; up(); } });
-    api.slider({ id: ID + '-c2', label: '보상 심도 — 그 이후', min: 4, max: 5, step: 0.1, value: st.c2, format: km, onInput: function (v) { st.c2 = v; up(); } });
+    api.slider({ id: ID + '-c1', label: '처음의 보상 심도', min: 3, max: 4.5, step: 0.1, value: st.c1, format: km, onInput: function (v) { st.c1 = v; up(); } });
+    api.slider({ id: ID + '-c2', label: '3400만 년 전 이후', min: 4, max: 5, step: 0.1, value: st.c2, format: km, onInput: function (v) { st.c2 = v; up(); } });
     api.slider({ id: ID + '-so', label: '연니의 퇴적 속도', min: 5, max: 30, step: 1, value: st.so, format: mm, onInput: function (v) { st.so = v; up(); } });
     api.slider({ id: ID + '-sc', label: '점토의 퇴적 속도', min: 0.5, max: 3, step: 0.5, value: st.sc, format: mm, onInput: function (v) { st.sc = v; up(); } });
     var g = api.group();
@@ -51,7 +51,7 @@ Sims.register('mj-sinking-seafloor-core', {
       function tx(s, x, y, al, b, col) { ctx.font = (b ? '600 12px ' : '11px ') + T.fontBody; ctx.textAlign = al || 'left'; ctx.strokeStyle = T.figPaper; ctx.lineWidth = 4; ctx.strokeText(s, x, y); ctx.fillStyle = col || T.figInk; ctx.fillText(s, x, y); }
       function ln(x1, y1, x2, y2, c, lw, d) { ctx.setLineDash(d || []); ctx.strokeStyle = c; ctx.lineWidth = lw; ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke(); ctx.setLineDash([]); }
       G = sm ? { x: 42, y: 30, w: w - 54, h: h * 0.44 - 30 } : { x: 50, y: 30, w: w * 0.6 - 50, h: h - 84 };
-      var C = sm ? { x: 42, y: h * 0.44 + 92, w: 84, h: h - h * 0.44 - 110 } : { x: w * 0.6 + 40, y: 52, w: 86, h: h - 92 };
+      var C = sm ? { x: 42, y: h * 0.44 + 92, w: 84, h: h - h * 0.44 - 122 } : { x: w * 0.6 + 40, y: 52, w: 86, h: h - 92 };
       var X = function (t) { return G.x + (1 - t / st.A) * G.w; }, Y = function (d) { return G.y + (d - 2000) / 4000 * G.h; }; G.inv = function (x) { return (1 - (x - G.x) / G.w) * st.A; };
       // 시간–깊이 그래프
       ctx.fillStyle = T.figPanel; ctx.fillRect(G.x, G.y, G.w, G.h);
@@ -66,11 +66,12 @@ Sims.register('mj-sinking-seafloor-core', {
         var s = Math.max(1, Math.floor((b - a) / 120)), pts = []; for (var j = a; j < b; j += s) pts.push(R.P[j]); pts.push(R.P[b]);
         ctx.save(); ctx.beginPath(); pts.forEach(function (p, j) { var x = X(p[0]), y = Y(p[1]); if (j) ctx.lineTo(x, y); else ctx.moveTo(x, y); }); for (j = pts.length - 1; j >= 0; j--) ctx.lineTo(X(pts[j][0]), Y(pts[j][1]) + 12); ctx.closePath(); ctx.clip();
         var x0 = X(pts[0][0]), x1 = X(pts[pts.length - 1][0]), y0 = Y(pts[0][1]) - 4, y1 = Y(pts[pts.length - 1][1]) + 16; (q.k === 'o' ? brick : lines)(x0, Math.min(y0, y1), x1 - x0, Math.abs(y1 - y0) + 4, T); ctx.restore();
+        ctx.strokeStyle = T.figInk; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(x0, Y(pts[0][1])); pts.forEach(function (p) { ctx.lineTo(X(p[0]), Y(p[1]) + 12); }); ctx.lineTo(x1, Y(pts[pts.length - 1][1])); ctx.stroke();
       });
       ctx.strokeStyle = T.figInk; ctx.lineWidth = 2; ctx.beginPath(); for (i = 0; i < R.P.length; i += 5) { var p = R.P[i]; if (i) ctx.lineTo(X(p[0]), Y(p[1])); else ctx.moveTo(X(p[0]), Y(p[1])); } ctx.stroke();
       if (st.A > T0) { ln(G.x, Y(st.c1 * 1000), X(T0), Y(st.c1 * 1000), T.figBlue, 3.5); ln(X(T0), Y(st.c1 * 1000), X(T0), Y(st.c2 * 1000), T.figBlue, 3.5); }
       ln(X(Math.min(T0, st.A)), Y(st.c2 * 1000), G.x + G.w, Y(st.c2 * 1000), T.figBlue, 3.5);
-      tx('보상 심도', G.x + G.w - 4, Y(st.c2 * 1000) + 13, 'right', true); tx('해저의 경로', X(st.A * 0.93) + 10, Y(2500 + 350 * Math.sqrt(st.A * 0.07)) - 10, 'left', true);
+      tx('굵은 선: 보상 심도', G.x + 8, G.y + G.h - 14, 'left', true); tx('해저의 경로', X(st.A * 0.93) + 10, Y(2500 + 350 * Math.sqrt(st.A * 0.07)) - 10, 'left', true);
       function dot(x, y) { ctx.beginPath(); ctx.arc(x, y, 5, 0, 6.2832); ctx.fillStyle = T.figPanel; ctx.fill(); ctx.strokeStyle = T.figInk; ctx.lineWidth = 2; ctx.stroke(); }
       R.ch.forEach(function (c) { if (c.T >= st.view - 1e-6) dot(X(c.T), Y(c.d)); });
       ln(X(st.view), G.y, X(st.view), G.y + G.h, T.figInk, 1.5, [4, 3]);

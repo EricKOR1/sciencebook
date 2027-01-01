@@ -5,7 +5,7 @@ Sims.register('mj-dic-alkalinity-bottle', {
     '단순화: 염분 35, 해면 압력이다. 과정 단추를 누르는 동안 병은 대기와 떨어져 있다. 광합성과 호흡은 질산염을 쓰고 내놓는다(알칼리도는 탄소의 0.15배). 상수를 반올림하는 자리에 따라 본문 표와 끝자리가 1 만큼 다를 수 있다.',
   init: function (api) {
     var ID = 'mj-dic-alkalinity-bottle', S = 35, BT = 416, CA = 10.28e-3, L = Math.log, X0 = 1800, X1 = 2400, Y0 = 2100, Y1 = 2500;
-    var st, lastT, dC = 20;
+    var st, dC = 20;
     function K(tc) {
       var T = tc + 273.15, s = Math.sqrt(S), p10 = function (x) { return Math.pow(10, x); };
       return {
@@ -53,7 +53,7 @@ Sims.register('mj-dic-alkalinity-bottle', {
       ctx.clearRect(0, 0, w, H); ctx.fillStyle = t.figPanel; ctx.fillRect(0, 0, w, H); ctx.textBaseline = 'middle'; ctx.setLineDash([]); ctx.lineJoin = 'round';
       function tx(s, x, y, c, al, b, sz) { ctx.font = (b ? 'bold ' : '') + (sz || 12) + 'px ' + t.fontBody; ctx.textAlign = al || 'left'; ctx.strokeStyle = t.figPanel; ctx.lineWidth = 4; ctx.strokeText(s, x, y); ctx.fillStyle = c || t.figInk; ctx.fillText(s, x, y); }
       function ln(a, b, c, d, col, lw) { ctx.beginPath(); ctx.moveTo(a, b); ctx.lineTo(c, d); ctx.strokeStyle = col; ctx.lineWidth = lw; ctx.stroke(); }
-      var bx = small ? [48, 26, w - 62, H * 0.62 - 66] : [58, 28, w * 0.66 - 70, H - 82];
+      var bx = small ? [48, 26, w - 62, H * 0.62 - 80] : [58, 28, w * 0.66 - 70, H - 82];
       function X(v) { return bx[0] + bx[2] * (v - X0) / (X1 - X0); } function Y(v) { return bx[1] + bx[3] * (Y1 - v) / (Y1 - Y0); }
       for (var v = X0; v <= X1; v += 100) { ln(X(v), bx[1], X(v), bx[1] + bx[3] + 4, t.figLine, 0.6); tx(String(v), X(v), bx[1] + bx[3] + 14, t.figInk, 'center', false, 11); }
       for (v = Y0; v <= Y1; v += 100) { ln(bx[0] - 4, Y(v), bx[0] + bx[2], Y(v), t.figLine, 0.6); tx(String(v), bx[0] - 7, Y(v), t.figInk, 'right', false, 11); }
@@ -61,7 +61,7 @@ Sims.register('mj-dic-alkalinity-bottle', {
       ctx.save(); ctx.beginPath(); ctx.rect(bx[0], bx[1], bx[2], bx[3]); ctx.clip();
       var lab = [];
       [200, 280, 420, 600, 1000, 1500].forEach(function (p, j) {
-        var c = p * k.H, on = false, best = null, ya = Y0 + (Y1 - Y0) * 0.84; ctx.beginPath();
+        var c = p * k.H, on = false, best = null, ya = Y0 + (Y1 - Y0) * (j % 2 ? 0.7 : 0.86); ctx.beginPath();
         for (var ph = 6.6; ph <= 9.2; ph += 0.01) { var h = Math.pow(10, -ph), b = c * k.k1 / h, o = b * k.k2 / h, A = b + 2 * o + other(k, h), D = c + b + o; if (A < Y0 - 60 || A > Y1 + 60) continue; if (on) ctx.lineTo(X(D), Y(A)); else ctx.moveTo(X(D), Y(A)); on = true; if (!best || Math.abs(A - ya) < Math.abs(best[1] - ya)) best = [D, A]; }
         ctx.strokeStyle = t.figRed; ctx.lineWidth = p === 420 ? 2.6 : 1.4; ctx.stroke(); if (best && best[0] > X0 + 15 && best[0] < X1 - 15) lab.push([p, best]);
       });

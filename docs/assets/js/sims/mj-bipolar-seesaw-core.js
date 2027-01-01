@@ -57,13 +57,13 @@ Sims.register('mj-bipolar-seesaw-core', {
       var Y3 = panel(B3, 1, '섞이는 층 8 cm 에 남는 남쪽 신호 (℃)', T.figTeal);
       function dot(x, y) { ctx.beginPath(); ctx.arc(x, y, 4.5, 0, 6.2832); ctx.fillStyle = T.figPanel; ctx.fill(); ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.8; ctx.stroke(); }
       for (i = 0; i < 2; i++) { t = LEAD + st.c + i * (st.c + st.w); ln(X(t), B1[0], X(t), B3[1], T.figInk, 1.3, [4, 4]); dot(X(t), Y2(at(t)[0])); }
-      var cp = corePeak(); if (st.e) dot(X(cp[0]), Y3(cp[1]));
+      var cp = corePeak(), none = cp[0] >= LEAD + st.c + st.w - 1; if (st.e && !none) dot(X(cp[0]), Y3(cp[1]));
       if (st.cur !== null) ln(X(st.cur), B1[0], X(st.cur), B3[1], T.figViolet, 2);
       var step = tot > 8000 ? 2000 : tot > 3000 ? 1000 : 500; for (t = 0; t <= tot; t += step) { ln(X(t), B3[1], X(t), B3[1] + 4, T.figLine, 1); tx(String(t / 1000), X(t), B3[1] + 13, 'center', false, T.figMuted); }
       tx(w < 560 ? '시간 (천 년) — 오른쪽이 젊은 쪽' : '시간 (천 년) — 오른쪽이 젊은 쪽, 세로 점선은 북쪽이 갑자기 따뜻해지는 때', (L + R) / 2, B3[1] + 31, 'center');
       var p = at(LEAD + st.c)[0], q = at(LEAD + st.c + st.w)[0];
       rP.set(p.toFixed(2) + ' ℃'); rW.set(st.e ? '추위가 시작된 지 ' + st.c + '년, 북쪽이 따뜻해지는 순간' : '봉우리 없음'); rE.set(q.toFixed(2) + ' ℃');
-      rC.set(cp[1].toFixed(2) + ' ℃' + (p > 0 ? ' (원래의 ' + Math.round(cp[1] / p * 100) + ' %, ' + Math.round((cp[0] - LEAD - st.c) / 10) * 10 + '년 늦게)' : ''));
+      if (none) rC.set('첫 주기 안에 꺾이지 않는다 (' + cp[1].toFixed(2) + ' ℃ 까지)'); else rC.set(cp[1].toFixed(2) + ' ℃' + (p > 0 ? ' (원래의 ' + Math.round(cp[1] / p * 100) + ' %, ' + (cp[0] - LEAD - st.c < 20 ? '거의 같은 때)' : Math.round((cp[0] - LEAD - st.c) / 10) * 10 + '년 늦게)') : ''));
       if (st.cur === null) rX.set('그래프를 눌러 끈다'); else { var z = at(st.cur); rX.set(Math.round(st.cur) + '년: 남쪽 ' + z[0].toFixed(2) + ' ℃, 코어 ' + z[1].toFixed(2) + ' ℃'); }
     }
     var c = cv.canvas, drag = false; c.style.touchAction = 'pan-y'; c.style.cursor = 'ew-resize';
