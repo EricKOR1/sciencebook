@@ -1139,3 +1139,7 @@ evol-2 집필자가 "`MAJOR_GUIDE` 는 '적응도'인데 genet-7(22회)·ubio-8(
 - W ocean-5 끝(1480줄, check OK). W ocean-8 시작.
 - W ocean-1 끝(1477줄, check OK). W ocean-9 시작.
 - W ocean-2 끝(1477줄, check OK. 남극 중층수 염분 34.3 ↔ 해양학 1 의 34.20, ⑭ 탄소·산성화가 해양학 8 과 겹치는지 — 교차 점검에서 볼 것). R ocean-1 시작.
+- W ocean-3 끝(1454줄, check OK. 예제 10 은 근사해와 정확한 해가 다름 — 검토에서 볼 것). R ocean-2 시작.
+- W ocean-4 끝(1481줄, check OK. 걸프 해류 32 Sv ↔ 일반지구과학 6 의 30 — 검토에서 까닭을 적게 함). R ocean-3 시작.
+- R ocean-1 끝([중대] 1 — 중립면 식을 면을 따른 기울기로, [보통] 3. 최종 답이 틀린 문항 0. 감사 항목은 ocean_audit_items.md). R ocean-4 시작.
+- R ocean-2 끝([중대] 0, [보통] 6 — 예제 5 의 띠 넓이·수송 표, 그림 요청이 바로 확인의 답을 보이던 것. 답이 틀린 문항 0). R ocean-5 시작.
