@@ -50,7 +50,7 @@ Sims.register('mj-collapse-or-swell', {
       function arr(x1, y1, x2, y2, col) { var a = Math.atan2(y2 - y1, x2 - x1), L = Math.hypot(x2 - x1, y2 - y1), hd = Math.min(8, L); if (L < 1) return; ln([[x1, y1], [x2 - hd * 0.7 * Math.cos(a), y2 - hd * 0.7 * Math.sin(a)]], col, 2.4); ctx.beginPath(); ctx.moveTo(x2, y2); ctx.lineTo(x2 - hd * Math.cos(a - 0.45), y2 - hd * Math.sin(a - 0.45)); ctx.lineTo(x2 - hd * Math.cos(a + 0.45), y2 - hd * Math.sin(a + 0.45)); ctx.closePath(); ctx.fillStyle = col; ctx.fill(); }
       var t = st.u * sol.end, x = at(t), R = x * st.r, press = 5 * sol.c / R * Math.pow(1 / x, sol.e), grav = G * st.m / (R * R), ek = 3 * st.m * sol.c * Math.pow(1 / x, sol.e), eg = 0.6 * G * st.m * st.m / R;
       /* 공 */
-      var pw = small ? w : w * 0.42, ph = small ? h * 0.56 : h, half = Math.min(pw / 2 - 16, (ph - 128) / 2), cx = pw / 2, cy = 30 + half, top = Math.max(1, sol.max), base = (half - 22) / top, rad = Math.max(1.5, base * x);
+      var pw = small ? w : w * 0.42, ph = small ? h * 0.56 : h, half = Math.min(pw / 2 - 16, (ph - 128) / 2), cx = pw / 2, cy = 30 + half, top = Math.max(1, sol.max), base = (half - 36) / top, rad = Math.max(1.5, base * x);
       tx('공의 크기 (비례)', cx, 14, 'center', true, 13);
       ctx.beginPath(); ctx.arc(cx, cy, rad, 0, 7); ctx.fillStyle = T.figSoftBlue; ctx.fill(); ctx.strokeStyle = T.figBlue; ctx.lineWidth = 2; ctx.stroke();
       ctx.beginPath(); ctx.arc(cx, cy, base, 0, 7); ctx.setLineDash([5, 4]); ctx.strokeStyle = T.figMuted; ctx.lineWidth = 1.5; ctx.stroke(); ctx.setLineDash([]);
