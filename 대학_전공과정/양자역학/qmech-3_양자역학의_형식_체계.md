@@ -86,7 +86,7 @@ flowchart LR
 <details>
 <summary>정답 및 해설</summary>
 
-**Q1.** $E_1$ 과 $E_2=4E_1$ 이 각각 $\lvert1/\sqrt2\rvert^2=\tfrac12$, $\lvert i/\sqrt2\rvert^2=\tfrac12$ 의 확률로 나온다. 계수의 위상($i$)은 에너지 확률에 영향을 주지 않지만, ⑦에서 보듯 다른 관측량의 확률에는 영향을 준다.
+**Q1.** $E_1$ 과 $E_2=4E_1$ 이 각각 $\lvert1/\sqrt2\rvert^2=\tfrac12$, $\lvert i/\sqrt2\rvert^2=\tfrac12$ 의 확률로 나온다. 계수의 위상($i$)은 에너지 확률에 영향을 주지 않지만, ①의 예제 1에서 보듯 다른 관측량의 확률에는 영향을 준다.
 
 **Q2.** 대각합 2, 행렬식 0이므로 고유값 0, 2. $\lambda=2$: $(1,1)/\sqrt2$, $\lambda=0$: $(1,-1)/\sqrt2$.
 
@@ -1100,7 +1100,7 @@ $\lvert2\rangle$ 에서 발견될 진폭은 $\langle2\vert-\rangle=\sin\theta$, 
 
 ### 맛보기 ② 상호작용 묘사와 다이슨 급수
 
-해밀토니안이 $\hat H=\hat H^0+\hat H'(t)$ 일 때, 잘 아는 $\hat H^0$ 의 시간 변화는 연산자에 맡기고(하이젠베르크처럼) $\hat H'$ 에 의한 변화만 상태에 남기는 중간 묘사를 **상호작용 묘사**라 한다. 그 시간 전개 연산자는 시간 순서를 지킨 급수 $\hat U_I=\hat 1-\tfrac{i}{\hbar}\int\hat H'_I dt_1+\left(-\tfrac{i}{\hbar}\right)^2\iint_{t_1>t_2}\hat H'_I(t_1)\hat H'_I(t_2)dt_1dt_2+\cdots$ (**다이슨 급수**)로 쓰인다. 첫째 항이 「시간 의존 섭동 이론과 빛–물질 상호작용」의 1차 섭동론이고, 항 하나하나를 그림으로 그린 것이 양자장론의 파인먼 도표이다.
+해밀토니안이 $\hat H=\hat H^0+\hat H'(t)$ 일 때, 잘 아는 $\hat H^0$ 의 시간 변화는 연산자에 맡기고(하이젠베르크처럼) $\hat H'$ 에 의한 변화만 상태에 남기는 중간 묘사를 **상호작용 묘사**라 한다. 그 시간 전개 연산자는 시간 순서를 지킨 급수 $\hat U_I=\hat 1-\tfrac{i}{\hbar}\int\hat H'_I dt_1+\left(-\tfrac{i}{\hbar}\right)^2\iint_{t_1>t_2}\hat H'_I(t_1)\hat H'_I(t_2)dt_1dt_2+\cdots$ (**다이슨 급수**)로 쓰인다. $\hat H'_I$ 가 한 번 들어간 항까지가 「시간 의존 섭동 이론과 빛–물질 상호작용」의 1차 섭동론이고, 항 하나하나를 그림으로 그린 것이 양자장론의 파인먼 도표이다.
 
 ### 학부 vs 대학원·연구
 
@@ -1387,7 +1387,7 @@ print(np.linalg.eigvalsh(H)[:3])
 
 </details>
 
-**14.** 균일한 힘의 퍼텐셜 $V(x)=Fx$ ($F>0$)에서 에너지 $E$ 의 정상 상태를 운동량 표현으로 구하려 한다. (1) ⑤의 표를 써서 운동량 공간의 시간 무관 방정식을 쓰시오. (2) 그것을 풀어 $\phi_E(p)$ 를 구하고, $\langle\phi_E\vert\phi_{E'}\rangle=\delta(E-E')$ 가 되도록 정규화 상수를 정하시오. (3) $\lvert\phi_E(p)\rvert^2$ 이 $p$ 와 무관하다는 결과를 고전 운동으로 해석하시오.
+**14.** 균일한 힘의 퍼텐셜 $V(x)=Fx$ ($F>0$)에서 에너지 $E$ 의 정상 상태를 운동량 표현으로 구하려 한다. (1) ⑤의 $\hat x$, $\hat p$ 작용 표를 써서 운동량 공간의 시간 무관 방정식을 쓰시오. (2) 그것을 풀어 $\phi_E(p)$ 를 구하고, $\langle\phi_E\vert\phi_{E'}\rangle=\delta(E-E')$ 가 되도록 정규화 상수를 정하시오. (3) $\lvert\phi_E(p)\rvert^2$ 이 $p$ 와 무관하다는 결과를 고전 운동으로 해석하시오.
 
 <details>
 <summary>정답 및 해설</summary>

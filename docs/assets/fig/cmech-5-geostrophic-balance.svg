@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-labelledby="t-cmech-5-geostrophic-balance d-cmech-5-geostrophic-balance">
+  <title id="t-cmech-5-geostrophic-balance">그림 고전역학 5-10 압력 경도력과 코리올리 힘이 균형에 이르기까지(북반구)</title>
+  <desc id="d-cmech-5-geostrophic-balance">위에서 본 그림. 위쪽이 저기압, 아래쪽이 고기압이고 가로 점선은 등압선이다. 왼쪽: 정지한 공기에는 저기압 쪽 압력 경도력만 작용한다. 가운데: 움직이기 시작하면 속도의 오른쪽 직각으로 코리올리 힘이 생겨 진행 방향을 오른쪽으로 꺾는다. 오른쪽: 두 힘이 크기가 같고 방향이 반대인 정상 상태에서 공기는 등압선과 나란히 흐르며 저기압을 왼쪽에 둔다. 가운데 장면의 화살표 길이는 한 순간을 보기로 고른 것이다.</desc>
+  <style>
+    .cmech-5-gb-t{font-size:15px;fill:var(--fig-ink)}
+    .cmech-5-gb-tb{font-size:16px;fill:var(--fig-ink);font-weight:600}
+    .cmech-5-gb-m{font-size:15px;fill:var(--fig-muted)}
+    .cmech-5-gb-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+  </style>
+  <text x="130.0" y="26.0" text-anchor="middle" class="cmech-5-gb-tb cmech-5-gb-halo">① 정지해 있을 때</text>
+  <path d="M30.0 76.0 L230.0 76.0" style="fill:none;stroke:var(--fig-line);stroke-width:1.2;stroke-dasharray:6 4;stroke-linejoin:round"/>
+  <path d="M30.0 176.0 L230.0 176.0" style="fill:none;stroke:var(--fig-line);stroke-width:1.2;stroke-dasharray:6 4;stroke-linejoin:round"/>
+  <path d="M30.0 276.0 L230.0 276.0" style="fill:none;stroke:var(--fig-line);stroke-width:1.2;stroke-dasharray:6 4;stroke-linejoin:round"/>
+  <text x="30.0" y="66.0" text-anchor="start" class="cmech-5-gb-m cmech-5-gb-halo">저기압</text>
+  <text x="30.0" y="296.0" text-anchor="start" class="cmech-5-gb-m cmech-5-gb-halo">고기압</text>
+  <path d="M130.0 176.0 L130.0 107.2" style="fill:none;stroke:var(--fig-blue);stroke-width:2.6;stroke-linejoin:round"/>
+  <path d="M130.0 98.0 L134.3 108.2 L125.7 108.2 L130.0 98.0" style="fill:var(--fig-blue);stroke:none;stroke-width:0;stroke-linejoin:round"/>
+  <circle cx="130.0" cy="176.0" r="5" style="fill:var(--fig-ink);stroke:var(--fig-paper);stroke-width:1.2"/>
+  <text x="360.0" y="26.0" text-anchor="middle" class="cmech-5-gb-tb cmech-5-gb-halo">② 움직이기 시작하면</text>
+  <path d="M260.0 76.0 L460.0 76.0" style="fill:none;stroke:var(--fig-line);stroke-width:1.2;stroke-dasharray:6 4;stroke-linejoin:round"/>
+  <path d="M260.0 176.0 L460.0 176.0" style="fill:none;stroke:var(--fig-line);stroke-width:1.2;stroke-dasharray:6 4;stroke-linejoin:round"/>
+  <path d="M260.0 276.0 L460.0 276.0" style="fill:none;stroke:var(--fig-line);stroke-width:1.2;stroke-dasharray:6 4;stroke-linejoin:round"/>
+  <text x="260.0" y="66.0" text-anchor="start" class="cmech-5-gb-m cmech-5-gb-halo">저기압</text>
+  <text x="260.0" y="296.0" text-anchor="start" class="cmech-5-gb-m cmech-5-gb-halo">고기압</text>
+  <path d="M360.0 176.0 L360.0 107.2" style="fill:none;stroke:var(--fig-blue);stroke-width:2.6;stroke-linejoin:round"/>
+  <path d="M360.0 98.0 L364.3 108.2 L355.7 108.2 L360.0 98.0" style="fill:var(--fig-blue);stroke:none;stroke-width:0;stroke-linejoin:round"/>
+  <path d="M360.0 176.0 L406.7 195.3" style="fill:none;stroke:var(--fig-violet);stroke-width:2.6;stroke-linejoin:round"/>
+  <path d="M415.2 198.8 L404.1 199.0 L407.4 190.9 L415.2 198.8" style="fill:var(--fig-violet);stroke:none;stroke-width:0;stroke-linejoin:round"/>
+  <path d="M360.0 176.0 L379.3 129.3" style="fill:none;stroke:var(--fig-green);stroke-width:2.6;stroke-linejoin:round"/>
+  <path d="M382.8 120.8 L383.0 131.9 L374.9 128.6 L382.8 120.8" style="fill:var(--fig-green);stroke:none;stroke-width:0;stroke-linejoin:round"/>
+  <circle cx="360.0" cy="176.0" r="5" style="fill:var(--fig-ink);stroke:var(--fig-paper);stroke-width:1.2"/>
+  <text x="590.0" y="26.0" text-anchor="middle" class="cmech-5-gb-tb cmech-5-gb-halo">③ 균형(지균풍)</text>
+  <path d="M490.0 76.0 L690.0 76.0" style="fill:none;stroke:var(--fig-line);stroke-width:1.2;stroke-dasharray:6 4;stroke-linejoin:round"/>
+  <path d="M490.0 176.0 L690.0 176.0" style="fill:none;stroke:var(--fig-line);stroke-width:1.2;stroke-dasharray:6 4;stroke-linejoin:round"/>
+  <path d="M490.0 276.0 L690.0 276.0" style="fill:none;stroke:var(--fig-line);stroke-width:1.2;stroke-dasharray:6 4;stroke-linejoin:round"/>
+  <text x="490.0" y="66.0" text-anchor="start" class="cmech-5-gb-m cmech-5-gb-halo">저기압</text>
+  <text x="490.0" y="296.0" text-anchor="start" class="cmech-5-gb-m cmech-5-gb-halo">고기압</text>
+  <path d="M590.0 176.0 L590.0 107.2" style="fill:none;stroke:var(--fig-blue);stroke-width:2.6;stroke-linejoin:round"/>
+  <path d="M590.0 98.0 L594.3 108.2 L585.7 108.2 L590.0 98.0" style="fill:var(--fig-blue);stroke:none;stroke-width:0;stroke-linejoin:round"/>
+  <path d="M590.0 176.0 L590.0 244.8" style="fill:none;stroke:var(--fig-violet);stroke-width:2.6;stroke-linejoin:round"/>
+  <path d="M590.0 254.0 L585.7 243.8 L594.3 243.8 L590.0 254.0" style="fill:var(--fig-violet);stroke:none;stroke-width:0;stroke-linejoin:round"/>
+  <path d="M590.0 176.0 L658.8 176.0" style="fill:none;stroke:var(--fig-green);stroke-width:2.6;stroke-linejoin:round"/>
+  <path d="M668.0 176.0 L657.8 180.3 L657.8 171.7 L668.0 176.0" style="fill:var(--fig-green);stroke:none;stroke-width:0;stroke-linejoin:round"/>
+  <circle cx="590.0" cy="176.0" r="5" style="fill:var(--fig-ink);stroke:var(--fig-paper);stroke-width:1.2"/>
+  <text x="140.0" y="112.0" text-anchor="start" class="cmech-5-gb-t cmech-5-gb-halo" style="fill:var(--fig-blue)">압력 경도력</text>
+  <text x="350.0" y="132.0" text-anchor="end" class="cmech-5-gb-t cmech-5-gb-halo" style="fill:var(--fig-blue)">압력 경도력</text>
+  <text x="390.8" y="122.8" text-anchor="start" class="cmech-5-gb-tb cmech-5-gb-halo" style="fill:var(--fig-green)"><tspan style="font-weight:700">v</tspan></text>
+  <text x="411.2" y="220.8" text-anchor="middle" class="cmech-5-gb-t cmech-5-gb-halo" style="fill:var(--fig-violet)">코리올리 힘</text>
+  <text x="580.0" y="132.0" text-anchor="end" class="cmech-5-gb-t cmech-5-gb-halo" style="fill:var(--fig-blue)">압력 경도력</text>
+  <text x="580.0" y="236.0" text-anchor="end" class="cmech-5-gb-t cmech-5-gb-halo" style="fill:var(--fig-violet)">코리올리 힘</text>
+  <text x="666.0" y="164.0" text-anchor="middle" class="cmech-5-gb-tb cmech-5-gb-halo" style="fill:var(--fig-green)"><tspan style="font-weight:700">v</tspan><tspan style="font-style:italic;font-size:11px" dy="4">g</tspan></text>
+  <text x="360.0" y="320.0" text-anchor="middle" class="cmech-5-gb-m cmech-5-gb-halo">위에서 본 모식도(북반구). 점선은 등압선, 초록 화살표는 속도. ②의 화살표 길이는 보기로 고른 것이다.</text>
+</svg>

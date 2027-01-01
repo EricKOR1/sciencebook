@@ -26,7 +26,7 @@
   <path d="M 518.0 160.0 L 518.0 204.0 L 451.0 330.0 Q 445.0 340.0 459.0 340.0 L 621.0 340.0 Q 635.0 340.0 629.0 330.0 L 562.0 204.0 L 562.0 160.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2;stroke-linejoin:round"/>
   <rect x="390.0" y="100.0" width="300.0" height="58.0" rx="10" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.4"/>
   <text x="570.0" y="122.0" class="bchem-1-open-closed-bicarbonate-tl" text-anchor="start">폐포 기체상 (고정)</text>
-  <text x="570.0" y="142.0" class="bchem-1-open-closed-bicarbonate-tl" text-anchor="start">p_CO₂ = 40 mmHg</text>
+  <text x="570.0" y="142.0" class="bchem-1-open-closed-bicarbonate-tl" text-anchor="start">p<tspan dy="0.28em" font-size="0.72em">CO</tspan><tspan dy="-0.2em">₂ = 40 mmHg</tspan></text>
   <line x1="532.0" y1="240.0" x2="532.0" y2="136.4" style="stroke:var(--fig-violet);stroke-width:1.8;fill:none"/>
   <path d="M 532.0 130.0 L 536.0 138.0 L 532.0 136.0 L 528.0 138.0 Z" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:0.8;stroke-linejoin:round"/>
   <line x1="548.0" y1="240.0" x2="548.0" y2="136.4" style="stroke:var(--fig-violet);stroke-width:1.8;fill:none"/>
@@ -42,5 +42,5 @@
   <text x="540.0" y="448.0" class="bchem-1-open-closed-bicarbonate-s" text-anchor="middle">[HCO₃⁻]/[CO₂(aq)] : 20 → 11.7</text>
   <rect x="170.0" y="490.0" width="380.0" height="56.0" rx="8" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.2"/>
   <text x="360.0" y="514.0" class="bchem-1-open-closed-bicarbonate-b" text-anchor="middle">H⁺ + HCO₃⁻ → CO₂ + H₂O   (탄산 무수화 효소)</text>
-  <text x="360.0" y="534.0" class="bchem-1-open-closed-bicarbonate-s" text-anchor="middle">pH = 6.1 + log([HCO₃⁻] / (0.03 × p_CO₂))</text>
+  <text x="360.0" y="534.0" class="bchem-1-open-closed-bicarbonate-s" text-anchor="middle">pH = 6.1 + log([HCO₃⁻] / (0.03 × p<tspan dy="0.28em" font-size="0.72em">CO</tspan><tspan dy="-0.2em">₂))</tspan></text>
 </svg>

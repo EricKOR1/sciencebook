@@ -24,13 +24,13 @@
   <path d="M545.0 50.0 L541.3 60.4 L535.0 54.6 Z" style="fill:var(--fig-ink)"/>
   <circle cx="430" cy="175" r="9" style="fill:var(--fig-amber);stroke:var(--fig-ink);stroke-width:1.2"/>
   <text x="436" y="205" class="astro-2-space-motion-lbl">별</text>
-  <text x="515" y="174.8" class="astro-2-space-motion-lbl astro-2-space-motion-b" style="fill:var(--fig-red)">시선속도 v_r</text>
+  <text x="515" y="174.8" class="astro-2-space-motion-lbl astro-2-space-motion-b" style="fill:var(--fig-red)">시선속도 v<tspan dy="0.28em" font-size="0.72em">r</tspan><tspan dy="-0.2em">&#8203;</tspan></text>
   <text x="515" y="192.8" class="astro-2-space-motion-sm">스펙트럼선의 도플러 이동</text>
-  <text x="515" y="209.8" class="astro-2-space-motion-sm">v_r = c·Δλ/λ₀ (멀어지면 +)</text>
-  <text x="399.8" y="80.2" text-anchor="end" class="astro-2-space-motion-lbl astro-2-space-motion-b" style="fill:var(--fig-blue)">접선속도 v_t</text>
+  <text x="515" y="209.8" class="astro-2-space-motion-sm">v<tspan dy="0.28em" font-size="0.72em">r</tspan><tspan dy="-0.2em"> = c·Δλ/λ₀ (멀어지면 +)</tspan></text>
+  <text x="399.8" y="80.2" text-anchor="end" class="astro-2-space-motion-lbl astro-2-space-motion-b" style="fill:var(--fig-blue)">접선속도 v<tspan dy="0.28em" font-size="0.72em">t</tspan><tspan dy="-0.2em">&#8203;</tspan></text>
   <text x="399.8" y="98.2" text-anchor="end" class="astro-2-space-motion-sm">하늘 면을 따라 움직임</text>
-  <text x="399.8" y="115.2" text-anchor="end" class="astro-2-space-motion-sm">v_t = 4.74 μ d (km/s)</text>
+  <text x="399.8" y="115.2" text-anchor="end" class="astro-2-space-motion-sm">v<tspan dy="0.28em" font-size="0.72em">t</tspan><tspan dy="-0.2em"> = 4.74 μ d (km/s)</tspan></text>
   <text x="555.0" y="54.0" class="astro-2-space-motion-lbl astro-2-space-motion-b">공간 속도 v</text>
-  <text x="555.0" y="72.0" class="astro-2-space-motion-sm">v = √(v_r² + v_t²)</text>
+  <text x="555.0" y="72.0" class="astro-2-space-motion-sm">v = √(v<tspan dy="0.28em" font-size="0.72em">r</tspan><tspan dy="-0.2em">² + v</tspan><tspan dy="0.28em" font-size="0.72em">t</tspan><tspan dy="-0.2em">²)</tspan></text>
   <text x="360" y="308" text-anchor="middle" class="astro-2-space-motion-sm">모식도: 각도와 길이는 실제 비율이 아니다 (μ는 실제로 1년에 1″ 안팎으로 매우 작다)</text>
 </svg>

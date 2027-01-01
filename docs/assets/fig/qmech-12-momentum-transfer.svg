@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 270" class="fig-small" role="img" aria-labelledby="t-qmech-12-momentum-transfer d-qmech-12-momentum-transfer">
+  <title id="t-qmech-12-momentum-transfer">그림 양자역학 12-7 운동량 전달 — 탄성 산란의 이등변 삼각형</title>
+  <desc id="d-qmech-12-momentum-transfer">들어오는 파동 벡터 k 와 나가는 파동 벡터 k′ 을 한 점에서 그린 이등변 삼각형. 탄성 산란이라 두 벡터의 길이가 k 로 같고 사이각이 산란각 θ 이다. k 의 끝에서 k′ 의 끝으로 가는 벡터가 q = k′ − k 이다. 꼭지각의 이등분선이 q 를 수직으로 반 나누어 반쪽의 길이가 k sin(θ/2) 이다.</desc>
+  <style>
+    .q12mt-sink{fill:none;stroke:var(--fig-ink)}
+    .q12mt-fink{fill:var(--fig-ink);stroke:none}
+    .q12mt-tink{fill:var(--fig-ink)}
+    .q12mt-smuted{fill:none;stroke:var(--fig-muted)}
+    .q12mt-fmuted{fill:var(--fig-muted);stroke:none}
+    .q12mt-tmuted{fill:var(--fig-muted)}
+    .q12mt-sline{fill:none;stroke:var(--fig-line)}
+    .q12mt-fline{fill:var(--fig-line);stroke:none}
+    .q12mt-tline{fill:var(--fig-line)}
+    .q12mt-sblue{fill:none;stroke:var(--fig-blue)}
+    .q12mt-fblue{fill:var(--fig-blue);stroke:none}
+    .q12mt-tblue{fill:var(--fig-blue)}
+    .q12mt-sred{fill:none;stroke:var(--fig-red)}
+    .q12mt-fred{fill:var(--fig-red);stroke:none}
+    .q12mt-tred{fill:var(--fig-red)}
+    .q12mt-sgreen{fill:none;stroke:var(--fig-green)}
+    .q12mt-fgreen{fill:var(--fig-green);stroke:none}
+    .q12mt-tgreen{fill:var(--fig-green)}
+    .q12mt-samber{fill:none;stroke:var(--fig-amber)}
+    .q12mt-famber{fill:var(--fig-amber);stroke:none}
+    .q12mt-tamber{fill:var(--fig-amber)}
+    .q12mt-steal{fill:none;stroke:var(--fig-teal)}
+    .q12mt-fteal{fill:var(--fig-teal);stroke:none}
+    .q12mt-tteal{fill:var(--fig-teal)}
+    .q12mt-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .q12mt-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+  </style>
+  <line x1="50.0" y1="225.0" x2="295.0" y2="126.0" class="q12mt-smuted" style="stroke-width:1.3;stroke-dasharray:5 4"/>
+  <polyline points="284.8,130.1 288.9,140.3 299.1,136.2" class="q12mt-smuted" style="stroke-width:1.2;stroke-linejoin:round"/>
+  <line x1="50.0" y1="225.0" x2="325.0" y2="225.0" class="q12mt-sblue" style="stroke-width:2.4"/>
+  <polygon points="335.0,225.0 324.0,230.2 324.0,219.8" class="q12mt-fblue"/>
+  <line x1="50.0" y1="225.0" x2="247.8" y2="34.0" class="q12mt-samber" style="stroke-width:2.4"/>
+  <polygon points="255.0,27.0 250.7,38.4 243.5,30.9" class="q12mt-famber"/>
+  <line x1="335.0" y1="225.0" x2="258.8" y2="36.3" class="q12mt-sred" style="stroke-width:2.6"/>
+  <polygon points="255.0,27.0 263.9,35.3 254.3,39.2" class="q12mt-fred"/>
+  <polyline points="108.0,225.0 108.0,223.5 107.9,221.9 107.8,220.4 107.7,218.9 107.5,217.3 107.3,215.8 107.0,214.3 106.7,212.8 106.4,211.3 106.0,209.8 105.6,208.3 105.1,206.9 104.6,205.4 104.1,204.0 103.5,202.6 102.9,201.2 102.2,199.8 101.5,198.4 100.8,197.0 100.1,195.7 99.3,194.4 98.4,193.1 97.6,191.8 96.7,190.6 95.7,189.3 94.8,188.1 93.8,187.0 92.8,185.8 91.7,184.7" class="q12mt-sink" style="stroke-width:1.3;stroke-linejoin:round"/>
+  <text x="132.6" y="215.5" class="q12mt-tink q12mt-halo" style="font-size:13px" text-anchor="middle"><tspan style="font-style:italic">θ</tspan>/2</text>
+  <text x="119.7" y="188.6" class="q12mt-tink q12mt-halo" style="font-size:13px" text-anchor="middle"><tspan style="font-style:italic">θ</tspan>/2</text>
+  <text x="192.5" y="247.0" class="q12mt-tblue q12mt-halo" style="font-size:15px" text-anchor="middle"><tspan style="font-weight:700">k</tspan> (길이 <tspan style="font-style:italic">k</tspan>)</text>
+  <text x="152.8" y="104.1" class="q12mt-tamber q12mt-halo" style="font-size:15px" text-anchor="end"><tspan style="font-weight:700">k′</tspan> (길이 <tspan style="font-style:italic">k</tspan>)</text>
+  <text x="289.0" y="74.5" class="q12mt-tred q12mt-halo" style="font-size:15px" text-anchor="start"><tspan style="font-weight:700">q</tspan> = <tspan style="font-weight:700">k′</tspan> − <tspan style="font-weight:700">k</tspan></text>
+  <text x="329.0" y="179.5" class="q12mt-tink q12mt-halo" style="font-size:14px" text-anchor="start"><tspan style="font-style:italic">k</tspan> sin(<tspan style="font-style:italic">θ</tspan>/2)</text>
+  <circle cx="50.0" cy="225.0" r="4" class="q12mt-fink"/>
+</svg>

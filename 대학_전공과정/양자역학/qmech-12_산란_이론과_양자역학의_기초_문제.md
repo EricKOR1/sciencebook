@@ -112,6 +112,8 @@ $$
 
 물리적 그림은 고전적이다. 운동량 $\hbar k$ 인 입자가 충격 매개변수 $b$ 로 지나가면 각운동량은 $L=\hbar kb$ 이다. $L=\hbar\sqrt{l(l+1)}\approx\hbar(l+\tfrac12)$ 로 놓으면 **$l$ 번째 부분파는 $b\approx(l+\tfrac12)/k$ 근처를 지나는 입자**에 해당한다. 퍼텐셜의 범위가 $a$ 이면 $b>a$ 인 부분파, 곧 $l\gtrsim ka$ 는 거의 산란되지 않는다.
 
+<!-- fig:qmech-12-partial-wave-impact -->
+
 #### 디딤 예제 1 — 몇 개의 부분파가 필요한가
 
 범위 $a=2.0\ \mathrm{fm}$ 인 핵력으로 (1) 운동 에너지 $1.0\ \mathrm{MeV}$, (2) $100\ \mathrm{MeV}$ 의 중성자가 양성자에 산란된다. 질량 중심 틀에서 중요한 부분파는 대략 몇 개인가? (환산 질량 $mc^2=469.5\ \mathrm{MeV}$, 실험실 에너지의 절반이 질량 중심 에너지이다.)
@@ -147,7 +149,14 @@ $$
 \end{aligned}
 $$
 
-넷은 서로 직교하고 정규화되어 곱 공간의 기저(**벨 기저**)를 이룬다. $\lvert\Psi^-\rangle$ 이 바로 양자역학 7 의 단일항, $\lvert\Psi^+\rangle$ 과 $\lvert\Phi^\pm\rangle$ 의 적당한 결합이 삼중항이다. 거꾸로 계산 기저를 벨 기저로 쓰면 $\lvert00\rangle=\tfrac{1}{\sqrt2}(\lvert\Phi^+\rangle+\lvert\Phi^-\rangle)$, $\lvert11\rangle=\tfrac{1}{\sqrt2}(\lvert\Phi^+\rangle-\lvert\Phi^-\rangle)$, $\lvert01\rangle=\tfrac{1}{\sqrt2}(\lvert\Psi^+\rangle+\lvert\Psi^-\rangle)$, $\lvert10\rangle=\tfrac{1}{\sqrt2}(\lvert\Psi^+\rangle-\lvert\Psi^-\rangle)$ 이다.
+넷은 서로 직교하고 정규화되어 곱 공간의 기저(**벨 기저**)를 이룬다. $\lvert\Psi^-\rangle$ 이 바로 양자역학 7 의 단일항, $\lvert\Psi^+\rangle$ 과 $\lvert\Phi^\pm\rangle$ 의 적당한 결합이 삼중항이다. 거꾸로 계산 기저를 벨 기저로 쓰면 다음과 같다.
+
+| 두 큐비트 | 계산 기저 | 벨 기저로 쓰면 |
+|---|---|---|
+| 같다 | $\lvert00\rangle$ | $\tfrac{1}{\sqrt2}(\lvert\Phi^+\rangle+\lvert\Phi^-\rangle)$ |
+| 같다 | $\lvert11\rangle$ | $\tfrac{1}{\sqrt2}(\lvert\Phi^+\rangle-\lvert\Phi^-\rangle)$ |
+| 다르다 | $\lvert01\rangle$ | $\tfrac{1}{\sqrt2}(\lvert\Psi^+\rangle+\lvert\Psi^-\rangle)$ |
+| 다르다 | $\lvert10\rangle$ | $\tfrac{1}{\sqrt2}(\lvert\Psi^+\rangle-\lvert\Psi^-\rangle)$ |
 
 한쪽 입자만 볼 때 쓰는 것이 **밀도 연산자** $\hat\rho=\lvert\psi\rangle\langle\psi\rvert$ (양자역학 3 맛보기 '밀도 연산자')와 **부분 대각합**(partial trace)이다. 둘째 입자에 대해 대각합을 취한 $\hat\rho_A=\mathrm{Tr}_B\hat\rho=\sum_{j}\langle j_B\vert\hat\rho\vert j_B\rangle$ 는 첫째 입자만 재는 모든 측정의 확률을 준다. 2×2 행렬로 쓰면 성분은 $(\rho_A)_{ik}=\sum_j c_{ij}c_{kj}^*$ ($\lvert\psi\rangle=\sum c_{ij}\lvert ij\rangle$)이다.
 
@@ -250,7 +259,13 @@ $$
 u_l(r)\;\xrightarrow{\;r\to\infty\;}\;A_l\sin\!\Big(kr-\frac{l\pi}{2}+\delta_l\Big)
 $$
 
-$\delta_l$ 이 **위상 이동**(phase shift)이다. 자유 입자($V=0$)이면 $u_l=kr\,j_l(kr)$ 이므로 $\delta_l=0$ 이다. 끌림 퍼텐셜은 파동을 안에서 빨리 진동하게 해 위상을 앞당기고($\delta_l>0$), 밀침 퍼텐셜은 늦춘다($\delta_l<0$).
+$\delta_l$ 이 **위상 이동**(phase shift)이다. 퍼텐셜에 따라 부호가 이렇게 갈린다.
+
+| 퍼텐셜 | 파동에 일어나는 일 | 위상 이동 |
+|---|---|---|
+| 없음($V=0$, 자유 입자) | $u_l=kr\,j_l(kr)$ 그대로 | $\delta_l=0$ |
+| 끌림 | 안에서 빨리 진동하게 해 위상을 앞당긴다 | $\delta_l>0$ |
+| 밀침 | 위상을 늦춘다 | $\delta_l<0$ |
 
 #### $f(\theta)$ 를 $\delta_l$ 로 쓰기
 
@@ -377,7 +392,15 @@ $$
 a_s=a\left(1-\frac{\tan K_0a}{K_0a}\right)
 $$
 
-를 얻는다. 우물이 얕으면 $\tan x\approx x+x^3/3$ 으로 $a_s\approx-K_0^2a^3/3<0$. $K_0a\to\pi/2$ 에서 $a_s$ 는 발산한다(아래쪽에서 다가가면 $-\infty$, 위쪽에서 $+\infty$). $K_0a=\pi/2$ 는 양자역학 6 에서 구한 **첫 속박 상태가 막 생기는 문턱**이다. 문턱 바로 위에서 $a_s$ 는 크고 양수이며, 결합 에너지가 아주 작은 속박 상태가 있으면 $a_s\approx1/\kappa$ ($E_B=\hbar^2\kappa^2/2m$, 바깥 파동 함수 $e^{-\kappa r}$ 의 꼬리 길이)이다. 문턱 바로 아래에서는 크고 음수로, '거의 속박될 뻔한' **가상 상태**를 뜻한다. 어느 쪽이든 단면적 $4\pi a_s^2$ 은 우물의 크기보다 훨씬 클 수 있다.
+를 얻는다. $K_0a\to\pi/2$ 에서 $a_s$ 는 발산하는데, $K_0a=\pi/2$ 는 양자역학 6 에서 구한 **첫 속박 상태가 막 생기는 문턱**이다. 우물을 얕은 데서부터 이 문턱 너머까지 깊게 하면 $a_s$ 는 이렇게 바뀐다.
+
+| 우물의 깊이 | $a_s$ | 뜻 |
+|---|---|---|
+| 얕다 | $\approx-K_0^2a^3/3<0$ | 약한 끌림($\tan x\approx x+x^3/3$ 으로 어림) |
+| 문턱 바로 아래 | 크고 음수(문턱에 다가가면 $-\infty$) | '거의 속박될 뻔한' **가상 상태** |
+| 문턱 바로 위 | 크고 양수(문턱에 다가가면 $+\infty$) | 결합 에너지가 아주 작은 속박 상태가 있다. $a_s\approx1/\kappa$ |
+
+여기서 $\kappa$ 는 $E_B=\hbar^2\kappa^2/2m$ 으로 정해지고, $1/\kappa$ 는 바깥 파동 함수 $e^{-\kappa r}$ 의 꼬리 길이이다. 문턱 바로 아래와 위 어느 쪽이든 단면적 $4\pi a_s^2$ 은 우물의 크기보다 훨씬 클 수 있다.
 
 #### 예제 3 — 핵력의 우물 모형: 산란 길이의 부호와 크기
 
@@ -395,6 +418,8 @@ $$
 #### 람자우어 효과 — $\delta_0=\pi$
 
 끌림 우물을 더 깊게 하면 안쪽 파동이 더 많이 감기고, 어떤 에너지에서 $\delta_0$ 가 정확히 $\pi$ (의 정수배)가 될 수 있다. 그러면 $\sin\delta_0=0$ 이라 **s파 산란이 완전히 사라진다.** 에너지가 낮아 $l\ge1$ 의 기여도 작으면 원자가 거의 투명해진다. 아르곤·크립톤·제논에 약 1 eV 이하의 전자를 쏠 때 단면적이 깊게 떨어지는 **람자우어–타운센드 효과**가 이것이다. 양자역학 2 에서 본 1차원 우물의 공명 투과와 같은 간섭이 3차원 s파에서 일어난 것으로, 고전 입자 그림으로는 설명할 수 없다.
+
+<!-- fig:qmech-12-ramsauer-phase -->
 
 #### 예제 4 — 람자우어 극소의 모형
 
@@ -474,6 +499,8 @@ $$
 
 이다. 구 대칭이면 디딤돌 2 로 $f_\mathrm{B}(\theta)=-\dfrac{2m}{\hbar^2q}\displaystyle\int_0^\infty rV(r)\sin(qr)\,dr$.
 
+<!-- fig:qmech-12-momentum-transfer -->
+
 | 성질 | 1차 보른 근사의 결과 | 까닭 |
 |---|---|---|
 | $f$ 의 위상 | 실수(구 대칭 $V$) | $\tilde V$ 가 실수. 그래서 광학 정리는 다음 차수에서야 맞는다 |
@@ -485,8 +512,10 @@ $$
 
 근사는 표적 안에서 산란파가 입사파보다 훨씬 작을 때 맞다. 원점에서 리프먼–슈윙거 식의 적분 항을 어림하면 두 가지 조건이 나온다.
 
-- 낮은 에너지($ka\lesssim1$): $\dfrac{m\lvert V_0\rvert a^2}{\hbar^2}\ll1$. 퍼텐셜이 속박 상태를 만들기에 한참 모자랄 만큼 얕아야 한다(구형 우물의 문턱은 $2mV_0a^2/\hbar^2=\pi^2/4$).
-- 높은 에너지($ka\gg1$): $\dfrac{\lvert V_0\rvert a}{\hbar v}\ll1$. 입자가 범위 $a$ 를 지나는 시간 $a/v$ 동안 퍼텐셜이 쌓는 위상 $V_0a/\hbar v$ 가 작아야 한다. 에너지가 높을수록 좋아진다.
+| 에너지 | 조건 | 뜻 |
+|---|---|---|
+| 낮다, ${ka\lesssim1}$ | ${\dfrac{m\lvert V_0\rvert a^2}{\hbar^2}\ll1}$ | 퍼텐셜이 속박 상태를 만들기에 한참 모자랄 만큼 얕아야 한다(구형 우물의 문턱은 $2mV_0a^2/\hbar^2=\pi^2/4$) |
+| 높다, ${ka\gg1}$ | ${\dfrac{\lvert V_0\rvert a}{\hbar v}\ll1}$ | 입자가 범위 $a$ 를 지나는 시간 $a/v$ 동안 퍼텐셜이 쌓는 위상 $V_0a/\hbar v$ 가 작아야 한다. 에너지가 높을수록 좋아진다 |
 
 같은 식을 한 번 더 되먹이면(적분 안의 $\psi$ 에 1차 결과를 넣으면) 2차, 3차 … 보른 근사가 되고, 이 급수를 **보른 급수**라 한다. 그림으로 쓰면 '한 번 산란 + 두 번 산란 + …'이고, 양자 장론의 파인먼 도표가 같은 구조를 가진다.
 
@@ -569,6 +598,14 @@ $$
 $$
 
 이다. **형상 인자** $F(q)$ 가 러더퍼드 공식에서 벗어나는 정도로 전하 분포를 잰다. 전자 산란으로 원자핵의 전하 분포를 재는 본론은 「원자핵의 성질」에서 다룬다. 원자 속 전자 구름이 핵을 가리는 효과도 같은 식으로 쓸 수 있다(문제 15).
+
+이 절에서 1차 보른 근사로 얻은 세 가지 미분 단면적을 나란히 놓으면 이렇다.
+
+| 퍼텐셜 | $d\sigma/d\Omega$ | 작은 각에서 | 재면 알 수 있는 것 |
+|---|---|---|---|
+| 유카와 | $\left(\dfrac{2m\beta}{\hbar^2}\right)^2\dfrac{1}{(\mu^2+q^2)^2}$ | $\theta\lesssim\mu/k$ 에서 평평하다 | 힘이 미치는 거리 $1/\mu$ |
+| 점전하의 쿨롱, ${\mu\to0}$ | $\left(\dfrac{Z_1Z_2e^2}{16\pi\varepsilon_0E}\right)^2\dfrac{1}{\sin^4(\theta/2)}$ | $1/\sin^4(\theta/2)$ 로 끝없이 커진다 | 전하의 곱의 크기 $\lvert Z_1Z_2\rvert$ |
+| 퍼진 전하의 쿨롱 | 러더퍼드 공식 $\times\lvert F(q)\rvert^2$ | $F(0)=\int\rho_c=1$ 이라 점전하와 같아진다 | 전하 분포 $\rho_c$ |
 
 #### 예제 6 — 가려진 탄소 핵에 흩어지는 5.0 keV 전자
 
@@ -768,9 +805,13 @@ $S=-0.582-0.581-0.612-0.571=-2.35$.
 
 실험이 위반을 보여도, 실험이 유도의 가정을 그대로 구현하지 못하면 국소 숨은 변수 이론이 빠져나갈 '허점'(loophole)이 남는다.
 
-- **국소성(통신) 허점**: 앨리스의 설정 선택과 결과 기록이 끝나기 전에 그 정보가 빛의 속도로 밥에게 닿을 수 있으면, 숨은 변수가 서로 '연락'했다고 볼 수 있다. 두 측정 사건이 **공간꼴로 떨어져 있어야** 한다(고전역학 「특수 상대성 이론」). 설정은 짝이 날아가는 동안 무작위로 골라야 한다.
-- **검출(공정 표본) 허점**: 검출기가 일부 짝만 잡으면, 숨은 변수가 '불리한 짝은 검출되지 않게' 고를 수 있다. CHSH 에서 최대 얽힘 상태로 이 허점을 닫으려면 검출 효율이 $2/(1+\sqrt2)=2(\sqrt2-1)\approx82.8\ \%$ 를 넘어야 한다. 최대로 얽히지 않은 상태와 다른 꼴의 부등식(에버하드(Eberhard), 1993)을 쓰면 문턱이 $2/3$ 까지 내려간다.
-- **선택의 자유 허점**: 설정을 고르는 난수 자체가 $\lambda$ 와 상관되어 있을 가능성. 원리적으로 완전히 닫을 수는 없고, 멀리 떨어진 별빛으로 설정을 고르는 실험 등으로 그 가능성을 수백 년 이전의 과거로 밀어냈다.
+| 허점 | 숨은 변수 이론이 빠져나가는 길 | 막는 방법 |
+|---|---|---|
+| **국소성(통신) 허점** | 앨리스의 설정 선택과 결과 기록이 끝나기 전에 그 정보가 빛의 속도로 밥에게 닿을 수 있으면, 숨은 변수가 서로 '연락'했다고 볼 수 있다 | 두 측정 사건이 **공간꼴로 떨어져 있어야** 한다(고전역학 「특수 상대성 이론」). 설정은 짝이 날아가는 동안 무작위로 고른다 |
+| **검출(공정 표본) 허점** | 검출기가 일부 짝만 잡으면, 숨은 변수가 '불리한 짝은 검출되지 않게' 고를 수 있다 | 검출 효율이 문턱을 넘어야 한다(아래) |
+| **선택의 자유 허점** | 설정을 고르는 난수 자체가 $\lambda$ 와 상관되어 있을 수 있다 | 원리적으로 완전히 닫을 수는 없다. 멀리 떨어진 별빛으로 설정을 고르는 실험 등으로 그 가능성을 수백 년 이전의 과거로 밀어냈다 |
+
+CHSH 에서 최대 얽힘 상태로 검출 허점을 닫으려면 검출 효율이 $2/(1+\sqrt2)=2(\sqrt2-1)\approx82.8\ \%$ 를 넘어야 한다. 최대로 얽히지 않은 상태와 다른 꼴의 부등식(에버하드(Eberhard), 1993)을 쓰면 문턱이 $2/3$ 까지 내려간다.
 
 #### 예제 9 — 공간꼴 조건과 검출 효율
 
@@ -815,7 +856,15 @@ $$
 \hat\rho=\begin{pmatrix}\rho_{\uparrow\uparrow}&\rho_{\uparrow\downarrow}\\ \rho_{\downarrow\uparrow}&\rho_{\downarrow\downarrow}\end{pmatrix},\qquad \mathrm{Tr}\,\hat\rho=1,\quad \hat\rho^\dagger=\hat\rho
 $$
 
-이고 확률은 $P(a)=\mathrm{Tr}(\hat\rho\hat P_a)$ 이다. 순수한 상태 $\alpha\lvert\uparrow\rangle+\beta\lvert\downarrow\rangle$ 이면 $\rho_{\uparrow\downarrow}=\alpha\beta^*$ 이고, 반반 섞인 상태(반은 $\lvert\uparrow\rangle$, 반은 $\lvert\downarrow\rangle$ 로 준비한 모음)이면 $\rho_{\uparrow\downarrow}=0$ 이다. 대각 원소(**모집단**)는 $z$ 측정 확률이라 두 경우가 같고, 비대각 원소(**결맞음**)가 $x$ 방향 측정 같은 간섭을 정한다. 순도 $\mathrm{Tr}\,\hat\rho^2$ 은 순수한 상태에서 1, 그 밖에서는 1보다 작다(2×2 에서 최소 $\tfrac12$). 블로흐 벡터 $\mathbf r$ 로 $\hat\rho=\tfrac12(\hat1+\mathbf r\cdot\boldsymbol\sigma)$ 라 쓰면 $\mathrm{Tr}\,\hat\rho^2=\tfrac12(1+\lvert\mathbf r\rvert^2)$ 이고, 순수한 상태는 블로흐 구의 겉면($\lvert\mathbf r\rvert=1$), 섞인 상태는 속이다.
+이고 확률은 $P(a)=\mathrm{Tr}(\hat\rho\hat P_a)$ 이다. 순수한 상태 $\alpha\lvert\uparrow\rangle+\beta\lvert\downarrow\rangle$ 와 반반 섞인 상태(반은 $\lvert\uparrow\rangle$, 반은 $\lvert\downarrow\rangle$ 로 준비한 모음)를 견주면 이렇다.
+
+| 양 | 순수한 상태 | 반반 섞인 상태 | 무엇을 말하나 |
+|---|---|---|---|
+| 대각 원소(**모집단**) | $\lvert\alpha\rvert^2$, $\lvert\beta\rvert^2$ | $\tfrac12$, $\tfrac12$ | $z$ 측정 확률. $\lvert\alpha\rvert^2=\tfrac12$ 이면 두 경우가 같다 |
+| 비대각 원소 $\rho_{\uparrow\downarrow}$(**결맞음**) | $\alpha\beta^*$ | $0$ | $x$ 방향 측정 같은 간섭을 정한다 |
+| 순도 $\mathrm{Tr}\,\hat\rho^2$ | $1$ | $\tfrac12$(2×2 에서 최소) | 순수한 상태가 아니면 1보다 작다 |
+
+블로흐 벡터 $\mathbf r$ 로 $\hat\rho=\tfrac12(\hat1+\mathbf r\cdot\boldsymbol\sigma)$ 라 쓰면 $\mathrm{Tr}\,\hat\rho^2=\tfrac12(1+\lvert\mathbf r\rvert^2)$ 이고, 순수한 상태는 블로흐 구의 겉면($\lvert\mathbf r\rvert=1$), 섞인 상태는 속이다.
 
 #### 결어긋남
 
@@ -915,7 +964,15 @@ $$
 
 이다. 절댓값을 취하면 $\lvert\langle\phi\vert\psi\rangle\rvert\,(1-\lvert\langle\phi\vert\psi\rangle\rvert\,\lvert\langle M_\phi\vert M_\psi\rangle\rvert)=0$ 이고, $\lvert\langle M_\phi\vert M_\psi\rangle\rvert\le1$ 이므로 $\lvert\langle\phi\vert\psi\rangle\rvert$ 은 0 또는 1이어야 한다. 곧 **서로 직교하거나 같은 상태들만 복제할 수 있다.** 임의의 미지 상태를 복제하는 기계는 없다. 이것이 **복제 불가 정리**(no-cloning theorem, 우터스·주렉, 디크스, 1982)이다. 측정 뒤 결과를 보고 다시 만드는 방법도 안 된다. 한 번의 측정으로는 $\alpha$, $\beta$ 를 알아낼 수 없기 때문이다(양자역학 3 의 측정 규칙).
 
-선형성만으로도 같은 결론이 나온다. $\lvert0\rangle\to\lvert00\rangle$, $\lvert1\rangle\to\lvert11\rangle$ 를 하는 기계는 선형이므로 $\alpha\lvert0\rangle+\beta\lvert1\rangle\to\alpha\lvert00\rangle+\beta\lvert11\rangle$ 을 만든다. 원하는 복사본 $(\alpha\lvert0\rangle+\beta\lvert1\rangle)^{\otimes2}$ 에는 $\alpha\beta\lvert01\rangle$ 같은 항이 있어야 하지만 없다. 기계는 복제 대신 **얽힘**을 만든다.
+선형성만으로도 같은 결론이 나온다. $\lvert0\rangle$ 과 $\lvert1\rangle$ 을 제대로 베끼는 기계에 둘의 겹침을 넣어 보자.
+
+| 넣는 상태 | 원하는 복사본 | 기계가 만드는 것(선형) |
+|---|---|---|
+| $\lvert0\rangle$ | $\lvert00\rangle$ | $\lvert00\rangle$ |
+| $\lvert1\rangle$ | $\lvert11\rangle$ | $\lvert11\rangle$ |
+| $\alpha\lvert0\rangle+\beta\lvert1\rangle$ | $(\alpha\lvert0\rangle+\beta\lvert1\rangle)^{\otimes2}$ | $\alpha\lvert00\rangle+\beta\lvert11\rangle$ |
+
+마지막 줄이 어긋난다. 원하는 복사본에는 $\alpha\beta\lvert01\rangle$ 같은 항이 있어야 하지만 기계가 만든 상태에는 없다. 기계는 복제 대신 **얽힘**을 만든다.
 
 #### 이 정리가 지키는 것
 

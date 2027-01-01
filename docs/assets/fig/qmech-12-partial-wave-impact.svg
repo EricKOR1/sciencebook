@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 290" class="fig-small" role="img" aria-labelledby="t-qmech-12-partial-wave-impact d-qmech-12-partial-wave-impact">
+  <title id="t-qmech-12-partial-wave-impact">그림 양자역학 12-1 부분파와 충격 매개변수</title>
+  <desc id="d-qmech-12-partial-wave-impact">고전적 그림으로 본 부분파. 왼쪽에서 들어오는 입자의 길을 충격 매개변수 b ≈ (l + ½)/k 의 높이에 그렸다. 퍼텐셜의 범위 a 안을 지나는 l = 0, 1 은 산란되고, 밖을 지나는 l = 2, 3, 4 는 거의 산란되지 않는다. ka = 1.8 로 잡은 모식도.</desc>
+  <style>
+    .q12pi-sink{fill:none;stroke:var(--fig-ink)}
+    .q12pi-fink{fill:var(--fig-ink);stroke:none}
+    .q12pi-tink{fill:var(--fig-ink)}
+    .q12pi-smuted{fill:none;stroke:var(--fig-muted)}
+    .q12pi-fmuted{fill:var(--fig-muted);stroke:none}
+    .q12pi-tmuted{fill:var(--fig-muted)}
+    .q12pi-sline{fill:none;stroke:var(--fig-line)}
+    .q12pi-fline{fill:var(--fig-line);stroke:none}
+    .q12pi-tline{fill:var(--fig-line)}
+    .q12pi-sblue{fill:none;stroke:var(--fig-blue)}
+    .q12pi-fblue{fill:var(--fig-blue);stroke:none}
+    .q12pi-tblue{fill:var(--fig-blue)}
+    .q12pi-sred{fill:none;stroke:var(--fig-red)}
+    .q12pi-fred{fill:var(--fig-red);stroke:none}
+    .q12pi-tred{fill:var(--fig-red)}
+    .q12pi-sgreen{fill:none;stroke:var(--fig-green)}
+    .q12pi-fgreen{fill:var(--fig-green);stroke:none}
+    .q12pi-tgreen{fill:var(--fig-green)}
+    .q12pi-samber{fill:none;stroke:var(--fig-amber)}
+    .q12pi-famber{fill:var(--fig-amber);stroke:none}
+    .q12pi-tamber{fill:var(--fig-amber)}
+    .q12pi-steal{fill:none;stroke:var(--fig-teal)}
+    .q12pi-fteal{fill:var(--fig-teal);stroke:none}
+    .q12pi-tteal{fill:var(--fig-teal)}
+    .q12pi-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .q12pi-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+  </style>
+  <path d="M207.2 250 A82.8 82.8 0 0 1 372.8 250 Z" class="q12pi-fsteal" style="stroke:var(--fig-teal);stroke-width:1.5"/>
+  <line x1="70.0" y1="250.0" x2="450.0" y2="250.0" class="q12pi-smuted" style="stroke-width:1.2;stroke-dasharray:6 4"/>
+  <line x1="70.0" y1="227.0" x2="202.5" y2="227.0" class="q12pi-samber" style="stroke-width:2.2"/>
+  <polygon points="210.5,227.0 201.5,231.2 201.5,222.8" class="q12pi-famber"/>
+  <text x="60.0" y="232.0" class="q12pi-tamber q12pi-halo" style="font-size:14px" text-anchor="end"><tspan style="font-style:italic">l</tspan> = 0</text>
+  <line x1="70.0" y1="181.0" x2="236.2" y2="181.0" class="q12pi-samber" style="stroke-width:2.2"/>
+  <polygon points="244.2,181.0 235.2,185.2 235.2,176.8" class="q12pi-famber"/>
+  <text x="60.0" y="186.0" class="q12pi-tamber q12pi-halo" style="font-size:14px" text-anchor="end"><tspan style="font-style:italic">l</tspan> = 1</text>
+  <line x1="70.0" y1="135.0" x2="442.0" y2="135.0" class="q12pi-sblue" style="stroke-width:1.8"/>
+  <polygon points="450.0,135.0 441.0,139.2 441.0,130.8" class="q12pi-fblue"/>
+  <text x="60.0" y="140.0" class="q12pi-tblue q12pi-halo" style="font-size:14px" text-anchor="end"><tspan style="font-style:italic">l</tspan> = 2</text>
+  <line x1="70.0" y1="89.0" x2="442.0" y2="89.0" class="q12pi-sblue" style="stroke-width:1.8"/>
+  <polygon points="450.0,89.0 441.0,93.2 441.0,84.8" class="q12pi-fblue"/>
+  <text x="60.0" y="94.0" class="q12pi-tblue q12pi-halo" style="font-size:14px" text-anchor="end"><tspan style="font-style:italic">l</tspan> = 3</text>
+  <line x1="70.0" y1="43.0" x2="442.0" y2="43.0" class="q12pi-sblue" style="stroke-width:1.8"/>
+  <polygon points="450.0,43.0 441.0,47.2 441.0,38.8" class="q12pi-fblue"/>
+  <text x="60.0" y="48.0" class="q12pi-tblue q12pi-halo" style="font-size:14px" text-anchor="end"><tspan style="font-style:italic">l</tspan> = 4</text>
+  <line x1="290.0" y1="250.0" x2="354.3" y2="209.8" class="q12pi-steal" style="stroke-width:1.6"/>
+  <polygon points="360.2,206.1 355.4,213.6 351.4,207.2" class="q12pi-fteal"/>
+  <text x="320.0" y="218.0" class="q12pi-tteal q12pi-halo" style="font-size:16px" text-anchor="middle"><tspan style="font-style:italic">a</tspan></text>
+  <line x1="145.0" y1="250.0" x2="145.0" y2="141.0" class="q12pi-sink" style="stroke-width:1.2"/>
+  <polygon points="145.0,135.0 148.3,142.0 141.7,142.0" class="q12pi-fink"/>
+  <line x1="145.0" y1="155.0" x2="145.0" y2="244.0" class="q12pi-sink" style="stroke-width:1.2"/>
+  <polygon points="145.0,250.0 141.7,243.0 148.3,243.0" class="q12pi-fink"/>
+  <text x="151.0" y="163.0" class="q12pi-tink q12pi-halo" style="font-size:15px" text-anchor="start"><tspan style="font-style:italic">b</tspan></text>
+  <text x="452.0" y="162.0" class="q12pi-tblue q12pi-halo" style="font-size:13px" text-anchor="end">범위 밖: 거의 산란되지 않는다</text>
+  <text x="290.0" y="195.2" class="q12pi-tteal" style="font-size:13px" text-anchor="middle">퍼텐셜</text>
+  <text x="260.0" y="278.0" class="q12pi-tink q12pi-halo" style="font-size:14px" text-anchor="middle"><tspan style="font-style:italic">b</tspan> ≈ (<tspan style="font-style:italic">l</tspan> + ½)/<tspan style="font-style:italic">k</tspan></text>
+</svg>

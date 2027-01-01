@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" class="fig-small" aria-labelledby="t-emag-9-flux-distance d-emag-9-flux-distance">
+  <title id="t-emag-9-flux-distance">그림 전자기학 9-6 큰 구면을 지나는 에너지 흐름의 거리 의존</title>
+  <desc id="d-emag-9-flux-distance">양대수 그래프. 가로축은 구면의 반지름 R 을 속도장과 가속도장의 크기가 같아지는 거리 R₁ 으로 나눈 값, 세로축은 R² 과 두 장의 곱을 R = R₁ 에서 1 로 맞춘 상댓값이다. 속도장끼리의 곱은 1/R² 로, 속도장과 가속도장의 곱은 1/R 로 줄고, 가속도장끼리의 곱만 거리에 무관하다. 방향에 따른 인수는 빼고 거리 의존만 그렸다.</desc>
+  <style>
+    .e9rd-t{font-size:15px;fill:var(--fig-ink)}.e9rd-s{font-size:15px;fill:var(--fig-muted)}.e9rd-b{font-size:15px;fill:var(--fig-ink);font-weight:700}
+    .e9rd-box{fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.6}.e9rd-gh{fill:none;stroke:var(--fig-red);stroke-width:1.4;stroke-dasharray:5 4}
+    .e9rd-i{font-style:italic}.e9rd-v{font-weight:700}
+    .e9rd-ink{stroke:var(--fig-ink);stroke-width:2.2;fill:none}.e9rd-inkd{stroke:var(--fig-ink);stroke-width:1.6;stroke-dasharray:6 4;fill:none}.e9rd-inkth{stroke:var(--fig-ink);stroke-width:1.2;fill:none}.e9rd-fink{fill:var(--fig-ink);stroke:none}.e9rd-tink{font-size:15px;fill:var(--fig-ink)}
+    .e9rd-muted{stroke:var(--fig-muted);stroke-width:2.2;fill:none}.e9rd-mutedd{stroke:var(--fig-muted);stroke-width:1.6;stroke-dasharray:6 4;fill:none}.e9rd-mutedth{stroke:var(--fig-muted);stroke-width:1.2;fill:none}.e9rd-fmuted{fill:var(--fig-muted);stroke:none}.e9rd-tmuted{font-size:15px;fill:var(--fig-muted)}
+    .e9rd-line{stroke:var(--fig-line);stroke-width:2.2;fill:none}.e9rd-lined{stroke:var(--fig-line);stroke-width:1.6;stroke-dasharray:6 4;fill:none}.e9rd-lineth{stroke:var(--fig-line);stroke-width:1.2;fill:none}.e9rd-fline{fill:var(--fig-line);stroke:none}.e9rd-tline{font-size:15px;fill:var(--fig-line)}
+    .e9rd-blue{stroke:var(--fig-blue);stroke-width:2.2;fill:none}.e9rd-blued{stroke:var(--fig-blue);stroke-width:1.6;stroke-dasharray:6 4;fill:none}.e9rd-blueth{stroke:var(--fig-blue);stroke-width:1.2;fill:none}.e9rd-fblue{fill:var(--fig-blue);stroke:none}.e9rd-tblue{font-size:15px;fill:var(--fig-blue)}
+    .e9rd-red{stroke:var(--fig-red);stroke-width:2.2;fill:none}.e9rd-redd{stroke:var(--fig-red);stroke-width:1.6;stroke-dasharray:6 4;fill:none}.e9rd-redth{stroke:var(--fig-red);stroke-width:1.2;fill:none}.e9rd-fred{fill:var(--fig-red);stroke:none}.e9rd-tred{font-size:15px;fill:var(--fig-red)}
+    .e9rd-green{stroke:var(--fig-green);stroke-width:2.2;fill:none}.e9rd-greend{stroke:var(--fig-green);stroke-width:1.6;stroke-dasharray:6 4;fill:none}.e9rd-greenth{stroke:var(--fig-green);stroke-width:1.2;fill:none}.e9rd-fgreen{fill:var(--fig-green);stroke:none}.e9rd-tgreen{font-size:15px;fill:var(--fig-green)}
+    .e9rd-amber{stroke:var(--fig-amber);stroke-width:2.2;fill:none}.e9rd-amberd{stroke:var(--fig-amber);stroke-width:1.6;stroke-dasharray:6 4;fill:none}.e9rd-amberth{stroke:var(--fig-amber);stroke-width:1.2;fill:none}.e9rd-famber{fill:var(--fig-amber);stroke:none}.e9rd-tamber{font-size:15px;fill:var(--fig-amber)}
+    </style>
+  <line x1="75.0" y1="50.0" x2="75.0" y2="290.0" class="e9rd-lineth"/>
+  <text x="75.0" y="310.0" class="e9rd-t" text-anchor="middle">0.1</text>
+  <line x1="160.0" y1="50.0" x2="160.0" y2="290.0" class="e9rd-lineth"/>
+  <text x="160.0" y="310.0" class="e9rd-t" text-anchor="middle">1</text>
+  <line x1="245.0" y1="50.0" x2="245.0" y2="290.0" class="e9rd-lineth"/>
+  <text x="245.0" y="310.0" class="e9rd-t" text-anchor="middle">10</text>
+  <line x1="330.0" y1="50.0" x2="330.0" y2="290.0" class="e9rd-lineth"/>
+  <text x="330.0" y="310.0" class="e9rd-t" text-anchor="middle">100</text>
+  <line x1="75.0" y1="50.0" x2="330.0" y2="50.0" class="e9rd-lineth"/>
+  <text x="67.0" y="55.0" class="e9rd-t" text-anchor="end">10²</text>
+  <line x1="75.0" y1="130.0" x2="330.0" y2="130.0" class="e9rd-lineth"/>
+  <text x="67.0" y="135.0" class="e9rd-t" text-anchor="end">1</text>
+  <line x1="75.0" y1="210.0" x2="330.0" y2="210.0" class="e9rd-lineth"/>
+  <text x="67.0" y="215.0" class="e9rd-t" text-anchor="end">10⁻²</text>
+  <line x1="75.0" y1="290.0" x2="330.0" y2="290.0" class="e9rd-lineth"/>
+  <text x="67.0" y="295.0" class="e9rd-t" text-anchor="end">10⁻⁴</text>
+  <line x1="75.0" y1="50.0" x2="75.0" y2="290.0" class="e9rd-inkth"/>
+  <line x1="75.0" y1="290.0" x2="330.0" y2="290.0" class="e9rd-inkth"/>
+  <line x1="75.0" y1="50.0" x2="330.0" y2="290.0" class="e9rd-blue"/>
+  <line x1="75.0" y1="90.0" x2="330.0" y2="210.0" class="e9rd-amber"/>
+  <line x1="75.0" y1="130.0" x2="330.0" y2="130.0" class="e9rd-red"/>
+  <circle cx="160.0" cy="130.0" r="4" class="e9rd-fink"/>
+  <text x="340.0" y="127.0" class="e9rd-tred" text-anchor="start">가속도장끼리</text>
+  <text x="340.0" y="146.0" class="e9rd-tred" text-anchor="start">일정</text>
+  <text x="340.0" y="207.0" class="e9rd-tamber" text-anchor="start">속도장×가속도장</text>
+  <text x="340.0" y="226.0" class="e9rd-tamber" text-anchor="start">∝ 1/<tspan class="e9rd-i">R</tspan></text>
+  <text x="340.0" y="268.0" class="e9rd-tblue" text-anchor="start">속도장끼리</text>
+  <text x="340.0" y="287.0" class="e9rd-tblue" text-anchor="start">∝ 1/<tspan class="e9rd-i">R</tspan>²</text>
+  <text x="202.5" y="334.0" class="e9rd-t" text-anchor="middle"><tspan class="e9rd-i">R</tspan> / <tspan class="e9rd-i">R</tspan>₁</text>
+  <text x="20.0" y="28.0" class="e9rd-t" text-anchor="start"><tspan class="e9rd-i">R</tspan>² × (두 장의 곱), <tspan class="e9rd-i">R</tspan> = <tspan class="e9rd-i">R</tspan>₁ 에서 1 로 맞춤</text>
+</svg>

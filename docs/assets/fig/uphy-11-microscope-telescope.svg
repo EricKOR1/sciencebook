@@ -13,11 +13,11 @@
 <text x="150.0" y="62.0" text-anchor="middle" class="u11m-s">대물렌즈</text>
 <text x="410.0" y="18.0" text-anchor="middle" class="u11m-s">접안렌즈</text>
 <circle cx="110.0" cy="110.0" r="3" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
-<text x="110.0" y="128.0" text-anchor="middle" class="u11m-s">F_ob</text>
+<text x="110.0" y="128.0" text-anchor="middle" class="u11m-s">F<tspan dy="0.28em" font-size="0.72em">ob</tspan><tspan dy="-0.2em">&#8203;</tspan></text>
 <circle cx="190.0" cy="110.0" r="3" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
-<text x="190.0" y="101.0" text-anchor="middle" class="u11m-s">F′_ob</text>
+<text x="190.0" y="101.0" text-anchor="middle" class="u11m-s">F′<tspan dy="0.28em" font-size="0.72em">ob</tspan><tspan dy="-0.2em">&#8203;</tspan></text>
 <circle cx="350.0" cy="110.0" r="3" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
-<text x="350.0" y="101.0" text-anchor="middle" class="u11m-s">F_e</text>
+<text x="350.0" y="101.0" text-anchor="middle" class="u11m-s">F<tspan dy="0.28em" font-size="0.72em">e</tspan><tspan dy="-0.2em">&#8203;</tspan></text>
 <line x1="100.0" y1="110.0" x2="100.0" y2="102.5" style="stroke:var(--fig-green);stroke-width:2.5;fill:none"/>
 <path d="M100.0 96.0 L103.2 103.0 L96.8 103.0 Z" style="fill:var(--fig-green);stroke:none"/>
 <text x="96.0" y="92.0" text-anchor="end" class="u11m-s">물체</text>
@@ -36,7 +36,7 @@
 <path d="M194.0 84.0 L200.0 81.3 L200.0 86.7 Z" style="fill:var(--fig-muted);stroke:none"/>
 <text x="270.0" y="78.0" text-anchor="middle" class="u11m-s">s (경통 길이)</text>
 <text x="436.0" y="200.0" class="u11m-s">나란한 빛 → 눈</text>
-<text x="530.0" y="120.0" class="u11m-sm">M ≈ −(s/f_ob)·(25 cm/f_e)</text>
+<text x="530.0" y="120.0" class="u11m-sm">M ≈ −(s/f<tspan dy="0.28em" font-size="0.72em">ob</tspan><tspan dy="-0.2em">)·(25 cm/f</tspan><tspan dy="0.28em" font-size="0.72em">e</tspan><tspan dy="-0.2em">)</tspan></text>
 <text x="530.0" y="142.0" class="u11m-s">대물렌즈: 확대 실상</text>
 <text x="530.0" y="160.0" class="u11m-s">접안렌즈: 확대경처럼 봄</text>
 <line x1="14.0" y1="222.0" x2="706.0" y2="222.0" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:4 4;fill:none"/>
@@ -47,7 +47,7 @@
 <text x="110.0" y="280.0" class="u11m-s">대물렌즈</text>
 <text x="350.0" y="270.0" text-anchor="middle" class="u11m-s">접안렌즈</text>
 <circle cx="300.0" cy="330.0" r="3" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
-<text x="300.0" y="321.0" text-anchor="middle" class="u11m-s">F′_ob = F_e</text>
+<text x="300.0" y="321.0" text-anchor="middle" class="u11m-s">F′<tspan dy="0.28em" font-size="0.72em">ob</tspan><tspan dy="-0.2em"> = F</tspan><tspan dy="0.28em" font-size="0.72em">e</tspan><tspan dy="-0.2em">&#8203;</tspan></text>
 <line x1="20.0" y1="280.4" x2="100.0" y2="290.0" style="stroke:var(--fig-red);stroke-width:1.6;fill:none"/>
 <path d="M100.0 290.0 L300.0 354.0 L350.0 370.0" style="fill:none;stroke:var(--fig-red);stroke-width:1.6"/>
 <line x1="350.0" y1="370.0" x2="433.2" y2="330.0" style="stroke:var(--fig-red);stroke-width:1.6;fill:none"/>
@@ -69,14 +69,14 @@
 <path d="M300.0 402.0 L294.0 404.7 L294.0 399.3 Z" style="fill:var(--fig-muted);stroke:none"/>
 <line x1="200.0" y1="402.0" x2="105.5" y2="402.0" style="stroke:var(--fig-muted);stroke-width:1.1;fill:none"/>
 <path d="M100.0 402.0 L106.0 399.3 L106.0 404.7 Z" style="fill:var(--fig-muted);stroke:none"/>
-<text x="200.0" y="396.0" text-anchor="middle" class="u11m-s">f_ob</text>
+<text x="200.0" y="396.0" text-anchor="middle" class="u11m-s">f<tspan dy="0.28em" font-size="0.72em">ob</tspan><tspan dy="-0.2em">&#8203;</tspan></text>
 <line x1="325.0" y1="402.0" x2="344.5" y2="402.0" style="stroke:var(--fig-muted);stroke-width:1.1;fill:none"/>
 <path d="M350.0 402.0 L344.0 404.7 L344.0 399.3 Z" style="fill:var(--fig-muted);stroke:none"/>
 <line x1="325.0" y1="402.0" x2="305.5" y2="402.0" style="stroke:var(--fig-muted);stroke-width:1.1;fill:none"/>
 <path d="M300.0 402.0 L306.0 399.3 L306.0 404.7 Z" style="fill:var(--fig-muted);stroke:none"/>
-<text x="325.0" y="420.0" text-anchor="middle" class="u11m-s">f_e</text>
+<text x="325.0" y="420.0" text-anchor="middle" class="u11m-s">f<tspan dy="0.28em" font-size="0.72em">e</tspan><tspan dy="-0.2em">&#8203;</tspan></text>
 <text x="452.0" y="292.0" class="u11m-sm">θ′</text>
-<text x="530.0" y="312.0" class="u11m-sm">m_θ = θ′/θ = −f_ob/f_e</text>
-<text x="530.0" y="334.0" class="u11m-s">두 렌즈 사이 ≈ f_ob + f_e</text>
+<text x="530.0" y="312.0" class="u11m-sm">m<tspan dy="0.28em" font-size="0.72em">θ</tspan><tspan dy="-0.2em"> = θ′/θ = −f</tspan><tspan dy="0.28em" font-size="0.72em">ob</tspan><tspan dy="-0.2em">/f</tspan><tspan dy="0.28em" font-size="0.72em">e</tspan><tspan dy="-0.2em">&#8203;</tspan></text>
+<text x="530.0" y="334.0" class="u11m-s">두 렌즈 사이 ≈ f<tspan dy="0.28em" font-size="0.72em">ob</tspan><tspan dy="-0.2em"> + f</tspan><tspan dy="0.28em" font-size="0.72em">e</tspan><tspan dy="-0.2em">&#8203;</tspan></text>
 <text x="530.0" y="352.0" class="u11m-s">상은 거꾸로 선다</text>
 </svg>

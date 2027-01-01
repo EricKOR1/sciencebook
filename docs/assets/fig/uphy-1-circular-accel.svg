@@ -15,7 +15,7 @@
   <polygon points="180.0,178.0 175.1,167.0 184.9,167.0" style="fill:var(--fig-red);stroke:none;stroke-width:1;stroke-linejoin:round"/>
   <circle cx="180.0" cy="100.0" r="7.0" style="fill:var(--fig-ink);stroke:none;stroke-width:1.5"/>
   <text x="85.0" y="90.0" class="uphy-1-circular-accel-t" style="fill:var(--fig-blue);font-weight:600">속도 v (접선)</text>
-  <text x="188.0" y="162.0" class="uphy-1-circular-accel-t" style="fill:var(--fig-red);font-weight:600">a_c = v²/R</text>
+  <text x="188.0" y="162.0" class="uphy-1-circular-accel-t" style="fill:var(--fig-red);font-weight:600">a<tspan dy="0.28em" font-size="0.72em">c</tspan><tspan dy="-0.2em"> = v²/R</tspan></text>
   <text x="188.0" y="180.0" class="uphy-1-circular-accel-s">(중심 쪽)</text>
   <text x="30.0" y="340.0" class="uphy-1-circular-accel-s">속력 일정: 가속도는 방향만 바꾼다</text>
   <text x="30.0" y="358.0" class="uphy-1-circular-accel-s">a = −ω² r  (언제나 중심 쪽)</text>
@@ -35,12 +35,12 @@
   <line x1="460.4" y1="167.5" x2="512.5" y2="239.1" style="stroke:var(--fig-violet);stroke-width:3.2;stroke-linecap:butt"/>
   <polygon points="518.3,247.1 507.9,241.2 515.9,235.3" style="fill:var(--fig-violet);stroke:none;stroke-width:1;stroke-linejoin:round"/>
   <circle cx="460.4" cy="167.5" r="7.0" style="fill:var(--fig-ink);stroke:none;stroke-width:1.5"/>
-  <text x="544.3" y="204.5" class="uphy-1-circular-accel-t" style="fill:var(--fig-red);font-weight:600">a_c = v²/R</text>
-  <text x="430.4" y="206.1" text-anchor="end" class="uphy-1-circular-accel-t" style="fill:var(--fig-amber);font-weight:600">a_t = dv/dt</text>
+  <text x="544.3" y="204.5" class="uphy-1-circular-accel-t" style="fill:var(--fig-red);font-weight:600">a<tspan dy="0.28em" font-size="0.72em">c</tspan><tspan dy="-0.2em"> = v²/R</tspan></text>
+  <text x="430.4" y="206.1" text-anchor="end" class="uphy-1-circular-accel-t" style="fill:var(--fig-amber);font-weight:600">a<tspan dy="0.28em" font-size="0.72em">t</tspan><tspan dy="-0.2em"> = dv/dt</tspan></text>
   <text x="522.3" y="267.1" class="uphy-1-circular-accel-t" style="fill:var(--fig-violet);font-weight:600">전체 a</text>
   <path d="M487.5 204.7 A46 46 0 0 0 500.2 190.5" style="fill:none;stroke:var(--fig-violet);stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round"/>
   <text x="512.4" y="213.5" class="uphy-1-circular-accel-t" style="fill:var(--fig-violet);font-style:italic">φ</text>
-  <text x="390.0" y="322.0" class="uphy-1-circular-accel-s">예제 10: a_c = 4.50, a_t = 2.00 (m/s²)</text>
-  <text x="390.0" y="340.0" class="uphy-1-circular-accel-s">|a| = √(a_t² + a_c²) = 4.92 m/s²</text>
-  <text x="390.0" y="358.0" class="uphy-1-circular-accel-s">tan φ = a_t / a_c → φ = 24.0° (진행 방향 쪽)</text>
+  <text x="390.0" y="322.0" class="uphy-1-circular-accel-s">예제 10: a<tspan dy="0.28em" font-size="0.72em">c</tspan><tspan dy="-0.2em"> = 4.50, a</tspan><tspan dy="0.28em" font-size="0.72em">t</tspan><tspan dy="-0.2em"> = 2.00 (m/s²)</tspan></text>
+  <text x="390.0" y="340.0" class="uphy-1-circular-accel-s">|a| = √(a<tspan dy="0.28em" font-size="0.72em">t</tspan><tspan dy="-0.2em">² + a</tspan><tspan dy="0.28em" font-size="0.72em">c</tspan><tspan dy="-0.2em">²) = 4.92 m/s²</tspan></text>
+  <text x="390.0" y="358.0" class="uphy-1-circular-accel-s">tan φ = a<tspan dy="0.28em" font-size="0.72em">t</tspan><tspan dy="-0.2em"> / a</tspan><tspan dy="0.28em" font-size="0.72em">c</tspan><tspan dy="-0.2em"> → φ = 24.0° (진행 방향 쪽)</tspan></text>
 </svg>

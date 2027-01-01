@@ -119,6 +119,8 @@ $$
 
 이 단원에서는 $\hat L_i=\varepsilon_{ijk}\hat x_j\hat p_k$ 로 쓴다. $\hat x_j$ 와 $\hat p_k$ 는 $j\ne k$ 이면 교환하고, $\varepsilon_{ijk}$ 는 $j=k$ 이면 0이므로 곱의 순서를 걱정할 필요가 없다. 그래서 $\hat{\mathbf L}$ 은 에르미트 연산자이다.
 
+<!-- fig:qmech-5-epsilon-cycle -->
+
 #### 디딤 예제 1 — $\varepsilon$ 두 개의 축약
 
 $\varepsilon_{ijk}\varepsilon_{ijm}$ 과 $\varepsilon_{ijk}\varepsilon_{ijk}$ 를 구하시오.
@@ -146,7 +148,15 @@ $[\hat A,\hat B]=i\hat C$ 이고 $\hat C$ 가 $\hat B$ 와 교환하지 않을 �
 
 ### 디딤돌 3. 구면 좌표의 미분 바꾸기
 
-$x=r\sin\theta\cos\phi$, $y=r\sin\theta\sin\phi$, $z=r\cos\theta$ 이다. 연쇄 법칙(수학 도구 1)으로 $\partial/\partial\phi$ 를 직교 좌표의 미분으로 쓰면
+직교 좌표를 구면 좌표로 쓰고 $\theta$, $\phi$ 로 미분한 값은 이렇다($\theta$ 미분은 ④에서 쓴다).
+
+| 좌표 | $\theta$ 로 미분 | $\phi$ 로 미분 |
+|---|---|---|
+| $x=r\sin\theta\cos\phi$ | $r\cos\theta\cos\phi$ | $-r\sin\theta\sin\phi=-y$ |
+| $y=r\sin\theta\sin\phi$ | $r\cos\theta\sin\phi$ | $r\sin\theta\cos\phi=x$ |
+| $z=r\cos\theta$ | $-r\sin\theta$ | $0$ |
+
+연쇄 법칙(수학 도구 1)으로 $\partial/\partial\phi$ 를 직교 좌표의 미분으로 쓰면
 
 $$
 \begin{aligned}
@@ -221,7 +231,14 @@ $$
 \end{aligned}
 $$
 
-여기에 $\varepsilon_{lab}$ 을 곱해 더하고 디딤돌 1의 축약 공식을 쓴다. 첫 항은 $\varepsilon_{lab}\varepsilon_{iac}=\delta_{bc}\delta_{li}-\delta_{bi}\delta_{lc}$ 이므로 $\delta_{il}\hat{\mathbf r}\cdot\hat{\mathbf p}-\hat x_l\hat p_i$, 둘째 항은 $\varepsilon_{lab}\varepsilon_{ibc}=\delta_{lc}\delta_{ai}-\delta_{li}\delta_{ac}$ 이므로 $\hat x_i\hat p_l-\delta_{il}\hat{\mathbf r}\cdot\hat{\mathbf p}$ 가 된다. $\hat{\mathbf r}\cdot\hat{\mathbf p}$ 항은 지워지고 $\hat x_i\hat p_l-\hat x_l\hat p_i=\varepsilon_{ilk}\hat L_k$ 만 남는다.
+여기에 $\varepsilon_{lab}$ 을 곱해 더하고 디딤돌 1의 축약 공식을 쓴다. 괄호 안의 두 항은 이렇게 바뀐다.
+
+| 항 | 축약 | 남는 것 |
+|---|---|---|
+| 첫 항 $\varepsilon_{iac}\hat x_c\hat p_b$ | $\varepsilon_{lab}\varepsilon_{iac}=\delta_{bc}\delta_{li}-\delta_{bi}\delta_{lc}$ | $\delta_{il}\hat{\mathbf r}\cdot\hat{\mathbf p}-\hat x_l\hat p_i$ |
+| 둘째 항 $\varepsilon_{ibc}\hat x_a\hat p_c$ | $\varepsilon_{lab}\varepsilon_{ibc}=\delta_{lc}\delta_{ai}-\delta_{li}\delta_{ac}$ | $\hat x_i\hat p_l-\delta_{il}\hat{\mathbf r}\cdot\hat{\mathbf p}$ |
+
+둘을 더하면 $\hat{\mathbf r}\cdot\hat{\mathbf p}$ 항은 지워지고 $\hat x_i\hat p_l-\hat x_l\hat p_i=\varepsilon_{ilk}\hat L_k$ 만 남는다.
 
 $$
 \boxed{\;[\hat L_i,\hat L_j]=i\hbar\,\varepsilon_{ijk}\hat L_k\;}
@@ -408,7 +425,15 @@ $$
 \end{aligned}
 $$
 
-같은 논리로 바닥 $m=j'$ 에서 $\hat J_-\lvert\lambda,j'\rangle=0$ 이고, $\hat J_+\hat J_-=\hat J^2-\hat J_z^2+\hbar\hat J_z$ 에서 $\lambda=j'(j'-1)$ 이다. 두 식을 같게 놓으면 $j(j+1)=j'(j'-1)$, 곧 $(j+j')(j-j'+1)=0$ 이다. $j'\le j$ 이므로 $j'=-j$ 이다. 바닥에서 꼭대기까지 $\hat J_+$ 로 정수 번($N$ 번) 올라가야 하므로 $j-(-j)=2j=N$ 이다.
+$\hat J_-$ 로 내려가는 쪽에도 같은 논리로 바닥 $m=j'$ 이 있다. 꼭대기와 바닥을 나란히 놓으면 이렇다.
+
+| | 꼭대기 $m=j$ | 바닥 $m=j'$ |
+|---|---|---|
+| 막히는 조건 | $\hat J_+\lvert\lambda,j\rangle=0$ | $\hat J_-\lvert\lambda,j'\rangle=0$ |
+| 쓰는 곱 | $\hat J_-\hat J_+=\hat J^2-\hat J_z^2-\hbar\hat J_z$ | $\hat J_+\hat J_-=\hat J^2-\hat J_z^2+\hbar\hat J_z$ |
+| 얻는 $\lambda$ | $j(j+1)$ | $j'(j'-1)$ |
+
+$\lambda$ 의 두 식을 같게 놓으면 $j(j+1)=j'(j'-1)$, 곧 $(j+j')(j-j'+1)=0$ 이다. $j'\le j$ 이므로 $j'=-j$ 이다. 바닥에서 꼭대기까지 $\hat J_+$ 로 정수 번($N$ 번) 올라가야 하므로 $j-(-j)=2j=N$ 이다.
 
 $$
 \boxed{\;\begin{aligned}
@@ -491,6 +516,8 @@ $\lvert\psi\rangle=\tfrac{1}{\sqrt2}\left(\lvert1,1\rangle+\lvert1,0\rangle\righ
 
 **의미** 평균 벡터의 길이는 $\sqrt{0.5+0.25}\,\hbar=0.87\hbar$ 로, $\sqrt{j(j+1)}\hbar=1.41\hbar$ 보다 짧다. 겹친 상태의 벡터는 $xz$ 평면 쪽으로 기울어 있지만 요동이 커서 '평균'이 짧아진 것이다. ⑤에서 이렇게 기운 상태를 $\lvert1,1\rangle$ 을 회전시켜 정확히 만들 수 있는지 살펴본다(답: 이 상태는 회전으로 만들 수 없다. 문제 14).
 
+<!-- fig:qmech-5-tilted-mean-vector -->
+
 #### 예제 6 — 팽이의 원뿔과 분자의 원뿔
 
 (1) 관성 모멘트 $1.0\times10^{-4}\ \mathrm{kg\cdot m^2}$ 인 자이로스코프가 초당 100회 돈다. 각운동량을 $\hbar$ 단위로 나타낸 $j$ 와, 가장 정렬된 상태의 원뿔 반각을 구하시오. (2) 실온의 HF 분자($\tilde B\approx20.96\ \mathrm{cm^{-1}}$)는 $J\approx2$ 근처에 가장 많다. $\lvert2,2\rangle$ 의 원뿔 반각은?
@@ -536,7 +563,15 @@ $$
 \hat L_\pm=\pm\hbar\,e^{\pm i\phi}\left(\frac{\partial}{\partial\theta}\pm i\cot\theta\,\frac{\partial}{\partial\phi}\right)
 $$
 
-$\hat L^2=\hat L_-\hat L_++\hat L_z^2+\hbar\hat L_z$ 에 넣는다. 직접 전개하면 $\hat L_-\hat L_+=-\hbar^2\left(\partial_\theta^2+\cot\theta\,\partial_\theta+\cot^2\theta\,\partial_\phi^2-i\partial_\phi\right)$ 이고, $\hat L_z^2+\hbar\hat L_z=-\hbar^2(\partial_\phi^2+i\partial_\phi)$ 를 더하면 $-i\partial_\phi$ 항이 지워지고 $\cot^2\theta+1=1/\sin^2\theta$ 가 되어
+$\hat L^2=\hat L_-\hat L_++\hat L_z^2+\hbar\hat L_z$ 에 넣는다. 직접 전개해 $-\hbar^2$ 으로 묶고, 각 미분 앞의 계수를 적으면 이렇다.
+
+| 항 | $\partial_\theta^2+\cot\theta\,\partial_\theta$ | $\partial_\phi^2$ | $\partial_\phi$ |
+|---|---|---|---|
+| $\hat L_-\hat L_+$ | $1$ | $\cot^2\theta$ | $-i$ |
+| $\hat L_z^2+\hbar\hat L_z$ | $0$ | $1$ | $i$ |
+| 합 $\hat L^2$ | $1$ | $\cot^2\theta+1=1/\sin^2\theta$ | $0$ |
+
+$\partial_\phi$ 의 1차 항은 지워지고 다음이 남는다.
 
 $$
 \hat L^2=-\hbar^2\left[\frac{1}{\sin\theta}\frac{\partial}{\partial\theta}\left(\sin\theta\frac{\partial}{\partial\theta}\right)+\frac{1}{\sin^2\theta}\frac{\partial^2}{\partial\phi^2}\right]
@@ -608,6 +643,8 @@ $$
 | 여기에 $\hat{\mathbf J}=\hat{\mathbf r}\times\hat{\mathbf p}$, 파동 함수가 공간의 한 값 함수 | $l=0,1,2,\dots$ 만 |
 | 공간 좌표에 의존하지 않는 내부 자유도 | 반정수가 실현될 수 있다 → 스핀 (「스핀과 각운동량의 덧셈」) |
 
+<!-- fig:qmech-5-half-integer-mismatch -->
+
 #### 홀짝성
 
 공간 반전 $\mathbf r\to-\mathbf r$ 은 구면 좌표에서 $\theta\to\pi-\theta$, $\phi\to\phi+\pi$ 이다. $Y_l^l\propto\sin^l\theta\,e^{il\phi}$ 에서 $\sin(\pi-\theta)=\sin\theta$ 이고 $e^{il\pi}=(-1)^l$ 이다. 한편 $\hat{\mathbf L}=\hat{\mathbf r}\times\hat{\mathbf p}$ 는 반전에서 $\hat{\mathbf r}$, $\hat{\mathbf p}$ 가 모두 부호를 바꾸므로 그대로이다. 그래서 $\hat L_-$ 로 내려가도 홀짝성이 바뀌지 않는다.
@@ -671,7 +708,13 @@ $$
 \hat U(\hat{\mathbf n},\phi)=e^{-i\phi\,\hat{\mathbf n}\cdot\hat{\mathbf J}/\hbar}
 $$
 
-이다. 궤도 각운동량이면 $\hat{\mathbf J}=\hat{\mathbf L}$ 이고, 일반적으로는 이것을 **각운동량의 정의**로 삼는다. "회전을 만드는 에르미트 연산자"가 각운동량이다. $\hat{\mathbf J}$ 가 에르미트이므로 $\hat U$ 는 유니터리이고 확률을 보존한다. 확인: $\hat U(\hat{\mathbf z},\alpha)Y_l^m=e^{-im\alpha}Y_l^m=Y_l^m(\theta,\phi-\alpha)$, 함수가 $\alpha$ 만큼 돌아간 것이다.
+이다. 궤도 각운동량이면 $\hat{\mathbf J}=\hat{\mathbf L}$ 이고, 일반적으로는 이것을 **각운동량의 정의**로 삼는다. "회전을 만드는 에르미트 연산자"가 각운동량이다. $\hat{\mathbf J}$ 가 에르미트이므로 $\hat U$ 는 유니터리이고 확률을 보존한다. 확인: $\hat U(\hat{\mathbf z},\alpha)Y_l^m=e^{-im\alpha}Y_l^m=Y_l^m(\theta,\phi-\alpha)$, 함수가 $\alpha$ 만큼 돌아간 것이다. 평행 이동과 회전은 이렇게 짝이 맞는다.
+
+| | 평행 이동 | 회전 |
+|---|---|---|
+| 새 파동 함수 | $\psi(x-a)$ | $\psi(R^{-1}\mathbf r)$ |
+| 생성원 | 운동량 $\hat p$ | 각운동량의 축 성분 $\hat{\mathbf n}\cdot\hat{\mathbf J}$ |
+| 연산자 | $e^{-ia\hat p/\hbar}$ | $e^{-i\phi\,\hat{\mathbf n}\cdot\hat{\mathbf J}/\hbar}$ |
 
 #### 교환 관계는 회전의 기하학이다
 
@@ -787,7 +830,15 @@ $$
 
 이다. 행렬 곱으로 $[\hat J_x,\hat J_y]=i\hbar\hat J_z$ 와 $\hat J_x^2+\hat J_y^2+\hat J_z^2=2\hbar^2\cdot\mathbb 1$ 을 확인할 수 있다(검산 스크립트는 $j=\tfrac12,1,\tfrac32,2$ 모두 확인했다). 세 행렬 모두 고유값이 $\hbar,0,-\hbar$ 이다. 어느 축을 고르든 그 축 성분의 측정값은 같은 세 값이다. 공간에 특별한 방향이 없다는 뜻이다.
 
-$j=\tfrac12$ 이면 같은 방법으로 $2\times2$ 행렬이 나온다. 계수는 $\hbar\sqrt{\tfrac34+\tfrac14}=\hbar$ 하나뿐이며, 이 세 행렬을 $\hbar/2$ 로 나눈 것이 파울리 행렬이다. 그 성질과 쓰임은 「스핀과 각운동량의 덧셈」에서 본격적으로 다룬다.
+$j=\tfrac12$ 이면 같은 방법으로 $2\times2$ 행렬이 나온다. 두 경우를 견주면 이렇다.
+
+| | $j=\tfrac12$ | $j=1$ |
+|---|---|---|
+| 행렬의 크기 | $2\times2$ | $3\times3$ |
+| 0이 아닌 사다리 계수 | $\hbar\sqrt{\tfrac34+\tfrac14}=\hbar$ 하나뿐 | $\sqrt2\hbar$ 둘 |
+| 한 성분의 고유값 | $\tfrac12\hbar,\ -\tfrac12\hbar$ | $\hbar,\ 0,\ -\hbar$ |
+
+$j=\tfrac12$ 의 세 행렬을 $\hbar/2$ 로 나눈 것이 파울리 행렬이다. 그 성질과 쓰임은 「스핀과 각운동량의 덧셈」에서 본격적으로 다룬다.
 
 #### 직교 기저와 구면 기저
 
@@ -875,7 +926,15 @@ $$
 E(r)=\frac{L^2}{2\mu r^2}+\frac12k(r-r_\mathrm e)^2
 $$
 
-이다. 회전이 결합을 늘이는 정도는 $dE/dr=0$, 곧 $k(r-r_\mathrm e)=L^2/\mu r^3$ 에서 $\delta r\approx L^2/k\mu r_\mathrm e^3$ 이다. 이때의 에너지를 $\delta r$ 의 2차까지 전개하면, 첫 항의 1차 감소분 $-L^2\delta r/\mu r_\mathrm e^3=-k\,\delta r^2$ 과 용수철 에너지 $\tfrac12k\,\delta r^2$ 이 합쳐져
+이다. 회전이 결합을 늘이는 정도는 $dE/dr=0$, 곧 $k(r-r_\mathrm e)=L^2/\mu r^3$ 에서 $\delta r\approx L^2/k\mu r_\mathrm e^3$ 이다. 이때의 에너지를 $\delta r$ 로 전개해 $L^4$ 차수까지 남는 항을 적으면 이렇다(회전 항의 $\delta r^2$ 항은 $L^6$ 차수라 버린다).
+
+| 항 | $r=r_\mathrm e$ 에서의 값 | $\delta r$ 만큼 늘 때의 변화 |
+|---|---|---|
+| 회전 $L^2/2\mu r^2$ | $L^2/2I$ | $-L^2\delta r/\mu r_\mathrm e^3=-k\,\delta r^2$ (1차 감소분) |
+| 용수철 $\tfrac12k(r-r_\mathrm e)^2$ | $0$ | $+\tfrac12k\,\delta r^2$ |
+| 합 | $L^2/2I$ | $-\tfrac12k\,\delta r^2$ |
+
+여기에 $\delta r$ 을 넣으면
 
 $$
 E\approx\frac{L^2}{2I}-\frac12k\,\delta r^2=\frac{L^2}{2I}-\frac{L^4}{2kI^2r_\mathrm e^2}

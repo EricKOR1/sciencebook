@@ -25,17 +25,17 @@
   <circle cx="571.8" cy="303.8" r="5" style="fill:var(--fig-ink)"/>
   <text x="565.8" y="291.8" class="uphy-7-otto-cycle-b">4</text>
   <text x="200.5" y="145" text-anchor="end" class="uphy-7-otto-cycle-s" style="fill:var(--fig-amber)">등적 가열(점화)</text>
-  <text x="200.5" y="163" text-anchor="end" class="uphy-7-otto-cycle-s" style="fill:var(--fig-amber)">Q_H 흡수</text>
+  <text x="200.5" y="163" text-anchor="end" class="uphy-7-otto-cycle-s" style="fill:var(--fig-amber)">Q<tspan dy="0.28em" font-size="0.72em">H</tspan><tspan dy="-0.2em"> 흡수</tspan></text>
   <text x="585.8" y="281.8" class="uphy-7-otto-cycle-t" style="fill:var(--fig-teal)">등적 냉각(배기)</text>
-  <text x="585.8" y="299.8" class="uphy-7-otto-cycle-t" style="fill:var(--fig-teal)">Q_C 방출</text>
+  <text x="585.8" y="299.8" class="uphy-7-otto-cycle-t" style="fill:var(--fig-teal)">Q<tspan dy="0.28em" font-size="0.72em">C</tspan><tspan dy="-0.2em"> 방출</tspan></text>
   <text x="343" y="235.5" class="uphy-7-otto-cycle-t" style="fill:var(--fig-red)">3 → 4 단열 팽창(일을 함)</text>
   <text x="216.5" y="328.8" class="uphy-7-otto-cycle-t" style="fill:var(--fig-blue)">1 → 2 단열 압축</text>
   <text x="385.1" y="198.1" class="uphy-7-otto-cycle-b">W = 둘러싼 넓이</text>
   <line x1="382.7" y1="201.9" x2="276.7" y2="229.9" style="stroke:var(--fig-muted);stroke-width:1"/>
   <line x1="210.5" y1="340" x2="210.5" y2="346" style="stroke:var(--fig-ink);stroke-width:1.5"/>
   <line x1="571.8" y1="340" x2="571.8" y2="346" style="stroke:var(--fig-ink);stroke-width:1.5"/>
-  <text x="210.5" y="360" text-anchor="middle" class="uphy-7-otto-cycle-s">V_min</text>
-  <text x="571.8" y="360" text-anchor="middle" class="uphy-7-otto-cycle-s">V_max = r V_min</text>
+  <text x="210.5" y="360" text-anchor="middle" class="uphy-7-otto-cycle-s">V<tspan dy="0.28em" font-size="0.72em">min</tspan><tspan dy="-0.2em">&#8203;</tspan></text>
+  <text x="571.8" y="360" text-anchor="middle" class="uphy-7-otto-cycle-s">V<tspan dy="0.28em" font-size="0.72em">max</tspan><tspan dy="-0.2em"> = r V</tspan><tspan dy="0.28em" font-size="0.72em">min</tspan><tspan dy="-0.2em">&#8203;</tspan></text>
   <text x="367" y="70" class="uphy-7-otto-cycle-b">e = 1 − 1/r^(γ−1)</text>
   <text x="367" y="90" class="uphy-7-otto-cycle-s">(r = 4이면 약 0.43, r = 10이면 약 0.60)</text>
 </svg>
