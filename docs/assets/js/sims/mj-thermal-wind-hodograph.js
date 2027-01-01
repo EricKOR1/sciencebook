@@ -14,7 +14,7 @@ Sims.register('mj-thermal-wind-hodograph', {
       return { f: f, ln: ln, uT: uT, vT: vT, u1: u1, v1: v1, adv: ln > 0 ? f / (RD * ln) * (s.v0 * u1 - s.u0 * v1) * 86400 : 0, cross: s.u0 * v1 - s.v0 * u1, dot: s.u0 * u1 + s.v0 * v1, side: -(uT * ty - vT * tx) };
     }
     /* calc-end */
-    var cv = api.canvas({ aspect: function (w) { return w < 560 ? (270 + 2 * (w - 20) + 96) / w : (282 + (w - 30) / 2 + 56) / w; }, label: '위는 남북 연직 단면의 기압면, 아래는 등층후선과 바람을 그린 평면도와 호도그래프.' }), ctx = cv.ctx;
+    var cv = api.canvas({ aspect: function (w) { return w < 560 ? (280 + 2 * (w - 20) + 88) / w : (292 + (w - 30) / 2 + 36) / w; }, label: '위는 남북 연직 단면의 기압면, 아래는 등층후선과 바람을 그린 평면도와 호도그래프.' }), ctx = cv.ctx;
     var rT = api.readout('온도풍 '), r0 = api.readout('1000 hPa 지균풍 '), r1 = api.readout('위 기압면 지균풍 '), rV = api.readout('높이에 따른 회전 '), rA = api.readout('기온 이류 '), rC = api.readout('찬 공기 ');
     function sg(v, d) { var s = Math.abs(v).toFixed(d); return (+s === 0 ? '' : v < 0 ? '−' : '+') + s; }
     function sl(id, label, k, a, b, unit) { return api.slider({ id: ID + '-' + id, label: label, min: a, max: b, step: 1, value: st[k], format: function (v) { return (k === 'lat' ? v : sg(v, 0)) + unit; }, onInput: function (v) { st[k] = v; draw(); } }); }
@@ -41,15 +41,15 @@ Sims.register('mj-thermal-wind-hodograph', {
         ln(L, zy(z - d), Rr, zy(z + d), on ? t.figInk : t.figMuted, on ? 2.4 : 1.4); tx(p + ' hPa', Rr + 5, zy(z + d), 'left', on, null, 11, t.figPaper);
         var uu = p === 1000 ? st.u0 : calc(st, p).u1, r = Math.min(15, 2.6 * Math.sqrt(Math.abs(uu))), X = (L + Rr) / 2, Y = zy(z);
         if (Math.abs(uu) > 0.05) { r = Math.max(4, r); ctx.beginPath(); ctx.arc(X, Y, r, 0, 7); ctx.fillStyle = t.figPanel; ctx.fill(); ctx.strokeStyle = t.figBlue; ctx.lineWidth = 2; ctx.stroke(); if (uu > 0) { ctx.beginPath(); ctx.arc(X, Y, Math.max(1.6, r * 0.22), 0, 7); ctx.fillStyle = t.figBlue; ctx.fill(); } else { var k = r * 0.7; ln(X - k, Y - k, X + k, Y + k, t.figBlue, 2); ln(X - k, Y + k, X + k, Y - k, t.figBlue, 2); } }
-        tx('u ' + sg(uu, 1), X + 20, Y, 'left', false, t.figBlue, 11);
+        tx('u ' + sg(uu, 1), X + 18, Y - 9, 'left', false, t.figBlue, 11);
       });
       var zn = RD * q.ln / G, yN = L + (Rr - L) * 0.94, yS = L + (Rr - L) * 0.06;
-      [[yS, -1, '남'], [yN, 1, '북']].forEach(function (e) { var d0 = e[1] * 0.88 * dev(1000) * EX, d1 = e[1] * 0.88 * dev(st.p1) * EX, a = zy(d0) - 3, b = zy(mid(st.p1) + d1) + 3; ln(e[0], a, e[0], b, t.figAmber, 2); ln(e[0] - 4, a, e[0] + 4, a, t.figAmber, 2); ln(e[0] - 4, b, e[0] + 4, b, t.figAmber, 2); tx(Math.round(zn * (TC + e[1] * st.ty / 2)) + ' m', e[0] + (e[1] < 0 ? 7 : -7), (a + b) / 2, e[1] < 0 ? 'left' : 'right', true, null, 11); });
+      [[yS, -1, '남'], [yN, 1, '북']].forEach(function (e) { var d0 = e[1] * 0.88 * dev(1000) * EX, d1 = e[1] * 0.88 * dev(st.p1) * EX, a = zy(d0) - 3, b = zy(mid(st.p1) + d1) + 3; ln(e[0], a, e[0], b, t.figAmber, 2); ln(e[0] - 4, a, e[0] + 4, a, t.figAmber, 2); ln(e[0] - 4, b, e[0] + 4, b, t.figAmber, 2); tx(Math.round(zn * (TC + e[1] * st.ty / 2)) + ' m', e[0] + (e[1] < 0 ? -6 : 6), b - 13, e[1] < 0 ? 'left' : 'right', true, null, 11); });
       tx('남', L, B + 12, 'center', true, null, 12, t.figPaper); tx('북', Rr, B + 12, 'center', true, null, 12, t.figPaper); tx('1000 km', (L + Rr) / 2, B + 12, 'center', false, t.figMuted, 11, t.figPaper);
       ctx.save(); ctx.translate(small ? 14 : 22, (T + B) / 2); ctx.rotate(-Math.PI / 2); tx('높이 (비탈 8배 과장)', 0, 0, 'center', false, t.figMuted, 11, t.figPaper); ctx.restore();
       tx(small ? '⊙ 서풍, ⊗ 동풍. 양 끝의 수는 층후' : '⊙ = 지면에서 나옴(서풍), ⊗ = 지면으로 들어감(동풍). 양 끝의 수는 1000~' + st.p1 + ' hPa 층후', L, B + 28, 'left', false, t.figMuted, 11, t.figPaper);
       /* ── (나)·(다) ── */
-      var P = small ? w - 20 : (w - 30) / 2, y0 = 282 + 8, x0 = small ? 10 : 4, hx = small ? 10 : w - 4 - P, hy = small ? y0 + P + 44 : y0;
+      var P = small ? w - 20 : (w - 30) / 2, y0 = 282 + 18, x0 = small ? 10 : 4, hx = small ? 10 : w - 4 - P, hy = small ? y0 + P + 44 : y0;
       var mx = Math.max(Math.hypot(st.u0, st.v0), Math.hypot(q.u1, q.v1), Math.hypot(q.uT, q.vT)), rg = [10, 20, 30, 40, 60, 80, 120, 160, 200, 300].filter(function (r) { return r >= mx * 1.15; })[0] || 300, sc = P / 2 / rg, cx = x0 + P / 2, cy = y0 + P / 2;
       tx('(나) 평면도 — 등층후선과 바람', x0, y0 - 13, 'left', true, null, 13, t.figPaper);
       ctx.fillStyle = t.figPanel; ctx.fillRect(x0, y0, P, P); ctx.strokeStyle = t.figLine; ctx.lineWidth = 1; ctx.strokeRect(x0, y0, P, P);
@@ -64,7 +64,7 @@ Sims.register('mj-thermal-wind-hodograph', {
       } else tx('층후가 고르다 — 등층후선이 없다', cx, y0 + 18, 'center');
       function lab(s, x, y, u, v, c) { var V = Math.hypot(u, v); if (V * sc < 8) return; tx(s, x + u * sc + 15 * u / V, y - v * sc - 11 * v / V, 'center', true, c); }
       arrow(cx, cy, st.u0 * sc, st.v0 * sc, t.figBlue, 3.2); arrow(cx, cy, q.u1 * sc, q.v1 * sc, t.figTeal, 3.2); arrow(cx, cy, q.uT * sc, q.vT * sc, t.figRed, 2.6, [7, 4]);
-      lab('아래', cx, cy, st.u0, st.v0, t.figBlue); lab('위', cx, cy, q.u1, q.v1, t.figTeal); lab('온도풍', cx, cy, q.uT, q.vT, t.figRed);
+      lab('아래', cx, cy, st.u0, st.v0, t.figBlue); lab('위', cx, cy, q.u1, q.v1, t.figTeal); var LT = Math.hypot(q.uT, q.vT); if (LT * sc > 24) tx('온도풍', cx + 0.6 * q.uT * sc + 19 * q.vT / LT, cy - 0.6 * q.vT * sc + 15 * q.uT / LT, 'center', true, t.figRed);
       tx('북 ↑', x0 + P - 6, y0 + 12, 'right', false, t.figMuted, 11);
       var HX = hx + P / 2, HY = hy + P / 2; tx('(다) 호도그래프', hx, hy - 13, 'left', true, null, 13, t.figPaper);
       ctx.fillStyle = t.figPanel; ctx.fillRect(hx, hy, P, P); ctx.strokeStyle = t.figLine; ctx.lineWidth = 1; ctx.strokeRect(hx, hy, P, P);
