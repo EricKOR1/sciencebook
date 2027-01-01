@@ -388,7 +388,7 @@ $$
 \end{aligned}
 $$
 
-이다. 표준 배치($\mathbf{v} = v\hat{\mathbf{x}}$)에서 성분으로 쓰면 다음 표와 같다. ⑥에서 장 텐서를 변환해 같은 결과를 다시 얻는다(sympy 로 검산한 결과가 일치한다).
+이다. 표준 배치($\mathbf{v} = v\hat{\mathbf{x}}$)에서 성분으로 쓰면 다음 표와 같다. ⑥에서 장 텐서를 변환해 같은 결과를 다시 얻는다.
 
 | 성분 | 변환 |
 |---|---|
@@ -600,7 +600,7 @@ $$
 이고 $r' = \sqrt{\gamma^2(x - vt)^2 + y^2 + z^2}$ 이다.
 2. $V$ 는 $x - vt$ 의 함수이므로 $\partial V/\partial t = -v\,\partial V/\partial x$. $\nabla\cdot\mathbf{A} = \dfrac{v}{c^2}\dfrac{\partial V}{\partial x}$. 둘을 넣으면 $\dfrac{1}{c^2}\left(-v\dfrac{\partial V}{\partial x}\right) + \dfrac{v}{c^2}\dfrac{\partial V}{\partial x} = 0$.
 
-**점검** $\mathbf{E} = -\nabla V - \partial\mathbf{A}/\partial t$ 를 계산하면 ④의 장이 나온다(검산 스크립트에서 확인). 전자기학 「퍼텐셜과 복사」의 리에나르–비헤르트 퍼텐셜을 등속 운동에 적용한 결과와 같다. $\mathbf{A} = \mathbf{v}V/c^2$ 은 4-속도에 나란한 4-퍼텐셜, 곧 $A^\mu \propto U^\mu$ 라는 뜻이다.
+**점검** $\mathbf{E} = -\nabla V - \partial\mathbf{A}/\partial t$ 를 계산하면 ④의 장이 나온다. 전자기학 「퍼텐셜과 복사」의 리에나르–비헤르트 퍼텐셜을 등속 운동에 적용한 결과와 같다. $\mathbf{A} = \mathbf{v}V/c^2$ 은 4-속도에 나란한 4-퍼텐셜, 곧 $A^\mu \propto U^\mu$ 라는 뜻이다.
 
 #### ✔ 바로 확인
 
@@ -644,7 +644,7 @@ E_z/c & -B_y & B_x & 0
 \end{pmatrix}
 $$
 
-이다. 이것이 **전자기장 텐서**(electromagnetic field tensor)이다. 첫 행·첫 열에 전기장이, 오른쪽 아래 3×3 블록에 자기장이 들어 있다. 지표를 둘 다 내리면($F_{\mu\nu} = \eta_{\mu\alpha}\eta_{\nu\beta}F^{\alpha\beta}$) 시간–공간 성분의 부호만 바뀌어 $F_{0i} = +E_i/c$, $F_{ij} = F^{ij}$ 이다. sympy 로 $F^{\mu\nu}$ 를 $V$, $\mathbf{A}$ 의 임의 함수에서 계산해 위 행렬과 같음을 확인하였다.
+이다. 이것이 **전자기장 텐서**(electromagnetic field tensor)이다. 첫 행·첫 열에 전기장이, 오른쪽 아래 3×3 블록에 자기장이 들어 있다. 지표를 둘 다 내리면($F_{\mu\nu} = \eta_{\mu\alpha}\eta_{\nu\beta}F^{\alpha\beta}$) 시간–공간 성분의 부호만 바뀌어 $F_{0i} = +E_i/c$, $F_{ij} = F^{ij}$ 이다. $F^{\mu\nu}$ 를 $V$, $\mathbf{A}$ 의 임의 함수에서 성분마다 계산하면 위 행렬과 같다.
 
 > [!WARNING]
 > 성분의 부호는 계량 부호, $F^{\mu\nu}$ 의 정의 순서, $x^0 = ct$ 의 선택에 따라 교재마다 다르다. 다른 책의 식을 옮겨 올 때는 그 책의 약속을 먼저 확인한다. 이 책은 $(+,-,-,-)$, $F^{\mu\nu} = \partial^\mu A^\nu - \partial^\nu A^\mu$ 이다.
@@ -681,7 +681,7 @@ B_z & E_y/c & -E_x/c & 0
 \end{pmatrix}
 $$
 
-4차원 레비-치비타 기호($\varepsilon^{0123} = +1$, 지표 두 개를 바꿀 때마다 부호가 바뀜)로는 $G^{\mu\nu} = \frac{1}{2}\varepsilon^{\mu\nu\alpha\beta}F_{\alpha\beta}$ 이다(sympy 로 확인). ③의 요령 "$\mathbf{E} \to c\mathbf{B}$, $c\mathbf{B} \to -\mathbf{E}$"가 바로 이 쌍대성이다. 두 텐서의 성분은 이렇게 짝을 이룬다.
+4차원 레비-치비타 기호($\varepsilon^{0123} = +1$, 지표 두 개를 바꿀 때마다 부호가 바뀜)로는 $G^{\mu\nu} = \frac{1}{2}\varepsilon^{\mu\nu\alpha\beta}F_{\alpha\beta}$ 이다. ③의 요령 "$\mathbf{E} \to c\mathbf{B}$, $c\mathbf{B} \to -\mathbf{E}$"가 바로 이 쌍대성이다. 두 텐서의 성분은 이렇게 짝을 이룬다.
 
 | 성분 | $F^{\mu\nu}$ | $G^{\mu\nu}$ |
 |---|---|---|
@@ -736,7 +736,7 @@ $$
 - **$\nu = 0$**: $\partial_iG^{i0} = \nabla\cdot\mathbf{B} = 0$.
 - **$\nu = 1$**: $\dfrac{1}{c}\left(-\dfrac{\partial B_x}{\partial t} + \dfrac{\partial E_y}{\partial z} - \dfrac{\partial E_z}{\partial y}\right) = 0$, 곧 $(\nabla\times\mathbf{E})_x = -\partial B_x/\partial t$, **패러데이 법칙**이다.
 
-네 맥스웰 방정식이 두 줄의 텐서 방정식이 되었다(sympy 로 네 성분씩 모두 확인). 각 식의 양변이 같은 종류의 텐서이므로 **한 기준틀에서 성립하면 모든 관성 기준틀에서 성립한다.** ①에서 남겨 둔 숙제가 이것으로 끝난다.
+네 맥스웰 방정식이 두 줄의 텐서 방정식이 되었다. 각 식의 양변이 같은 종류의 텐서이므로 **한 기준틀에서 성립하면 모든 관성 기준틀에서 성립한다.** ①에서 남겨 둔 숙제가 이것으로 끝난다.
 
 | 3차원 꼴 | 공변 꼴 |
 |---|---|
@@ -756,7 +756,7 @@ $$
 \Box A^\nu - \partial^\nu(\partial_\mu A^\mu) = \mu_0J^\nu
 $$
 
-이고(sympy 로 확인), 로런츠 게이지 $\partial_\mu A^\mu = 0$ 을 고르면 ⑤의 $\Box A^\nu = \mu_0J^\nu$ 가 된다. 전자기학 「퍼텐셜과 복사」의 지연 퍼텐셜은 이 방정식의 해이다.
+이고, 로런츠 게이지 $\partial_\mu A^\mu = 0$ 을 고르면 ⑤의 $\Box A^\nu = \mu_0J^\nu$ 가 된다. 전자기학 「퍼텐셜과 복사」의 지연 퍼텐셜은 이 방정식의 해이다.
 
 #### ✔ 바로 확인
 
@@ -788,7 +788,7 @@ $$
 - **공간 성분($\mu = i$)**: $q\left[F^{i0}U_0 + F^{ij}U_j\right] = q\gamma_u\left[E_i + \varepsilon_{ijk}u_jB_k\right] = q\gamma_u(\mathbf{E} + \mathbf{u}\times\mathbf{B})_i$. 왼쪽은 $d\mathbf{p}/d\tau = \gamma_u\,d\mathbf{p}/dt$ 이므로 $d\mathbf{p}/dt = q(\mathbf{E} + \mathbf{u}\times\mathbf{B})$, 상대론적 운동량 $\mathbf{p} = \gamma_um\mathbf{u}$ 에 대한 **로런츠 힘**이다.
 - **시간 성분($\mu = 0$)**: $qF^{0j}U_j = q(-E_j/c)(-\gamma_uu_j) = q\gamma_u\mathbf{E}\cdot\mathbf{u}/c$. 왼쪽은 $\dfrac{d}{d\tau}\dfrac{E}{c} = \dfrac{\gamma_u}{c}\dfrac{dE}{dt}$ 이므로 $dE/dt = q\mathbf{E}\cdot\mathbf{u}$. **일률 식**이며, 자기장이 일을 하지 않는다는 전자기학 4 의 결론이 들어 있다.
 
-(sympy 로 $qF^{\mu\nu}U_\nu$ 의 네 성분을 계산해 확인하였다. 여기서 $E$ 는 입자 에너지, $E_j$ 는 전기장 성분이다.) 이 식이 로런츠 힘의 '정의'로서 모든 기준틀에서 성립하므로, ③에서 가정으로 썼던 "로런츠 힘이 모든 기준틀에서 같은 꼴"이 텐서 구조로 정당화된다.
+($qF^{\mu\nu}U_\nu$ 의 네 성분을 계산하면 확인된다. 여기서 $E$ 는 입자 에너지, $E_j$ 는 전기장 성분이다.) 이 식이 로런츠 힘의 '정의'로서 모든 기준틀에서 성립하므로, ③에서 가정으로 썼던 "로런츠 힘이 모든 기준틀에서 같은 꼴"이 텐서 구조로 정당화된다.
 
 $F^{\mu\nu}$ 가 반대칭이므로 $U_\mu\,dp^\mu/d\tau = qF^{\mu\nu}U_\mu U_\nu = 0$ 이다. 고전역학 10 에서 본 대로 4-가속도는 4-속도에 '수직'이어야 하고($U^2 = c^2$ 이 일정하므로), 전자기력은 이 조건을 자동으로 만족한다. **전자기력은 입자의 정지 질량을 바꾸지 않는다.**
 
@@ -832,7 +832,7 @@ F_{\mu\nu}G^{\mu\nu} &= -\frac{4}{c}\,\mathbf{E}\cdot\mathbf{B}
 \end{aligned}
 $$
 
-(sympy 로 계산하였다.) 그러므로 **$E^2 - c^2B^2$ 과 $\mathbf{E}\cdot\mathbf{B}$ 는 모든 관성 기준틀에서 같다.** 임의의 장과 임의 방향의 부스트에 대해 수치로 확인한 결과도 소수점 끝자리까지 같았다(검산 스크립트). 이 두 불변량만으로 다음이 결정된다.
+그러므로 **$E^2 - c^2B^2$ 과 $\mathbf{E}\cdot\mathbf{B}$ 는 모든 관성 기준틀에서 같다.** 임의의 장과 임의 방향의 부스트를 넣어 수치로 계산해 보아도 두 값은 같다. 이 두 불변량만으로 다음이 결정된다.
 
 | 불변량 | 결론 |
 |---|---|

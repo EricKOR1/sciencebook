@@ -1344,7 +1344,7 @@ $$
 
 **정답** (1) $h^* = \sqrt{AK_\mathrm{a}/B}$ (2) $v_\text{최대} \approx \tfrac{1}{2}\sqrt{ABK_\mathrm{a}}$ (3) 2.3만큼 낮은 쪽으로
 
-(1) $v$가 최대이려면 분모 $D(h) = \dfrac{1}{Af} + \dfrac{1}{Bh} = \dfrac{h + K_\mathrm{a}}{AK_\mathrm{a}} + \dfrac{1}{Bh}$가 최소여야 한다. $\dfrac{dD}{dh} = \dfrac{1}{AK_\mathrm{a}} - \dfrac{1}{Bh^2} = 0 \Rightarrow h^{*2} = \dfrac{AK_\mathrm{a}}{B}$. $\dfrac{d^2D}{dh^2} = \dfrac{2}{Bh^3} > 0$이므로 최소(즉 $v$의 최대)이다. 로그를 취해 $-2\log h^* = -\log K_\mathrm{a} - \log(A/B)$, 곧 $\mathrm{pH}^* = \tfrac{1}{2}(\mathrm{p}K_\mathrm{aH} + \log(B/A))$. $f$의 분모 $h + K_\mathrm{a}$의 $K_\mathrm{a}$ 항은 $h$에 대해 상수이므로 미분에서 사라져, 이 결과는 근사 없이 성립한다(sympy로 확인).
+(1) $v$가 최대이려면 분모 $D(h) = \dfrac{1}{Af} + \dfrac{1}{Bh} = \dfrac{h + K_\mathrm{a}}{AK_\mathrm{a}} + \dfrac{1}{Bh}$가 최소여야 한다. $\dfrac{dD}{dh} = \dfrac{1}{AK_\mathrm{a}} - \dfrac{1}{Bh^2} = 0 \Rightarrow h^{*2} = \dfrac{AK_\mathrm{a}}{B}$. $\dfrac{d^2D}{dh^2} = \dfrac{2}{Bh^3} > 0$이므로 최소(즉 $v$의 최대)이다. 로그를 취해 $-2\log h^* = -\log K_\mathrm{a} - \log(A/B)$, 곧 $\mathrm{pH}^* = \tfrac{1}{2}(\mathrm{p}K_\mathrm{aH} + \log(B/A))$. $f$의 분모 $h + K_\mathrm{a}$의 $K_\mathrm{a}$ 항은 $h$에 대해 상수이므로 미분에서 사라져, 이 결과는 근사 없이 성립한다.
 (2) $D(h^*) = \dfrac{h^*}{AK_\mathrm{a}} + \dfrac{1}{A} + \dfrac{1}{Bh^*}$. $h^* \gg K_\mathrm{a}$이면 가운데 항 $1/A$는 첫 항 $h^*/(AK_\mathrm{a})$보다 훨씬 작아 버릴 수 있고, 나머지 두 항은 $h^*$에서 같은 값 $1/\sqrt{ABK_\mathrm{a}}$를 가지므로 $D \approx 2/\sqrt{ABK_\mathrm{a}}$, $v_\text{최대} \approx \tfrac{1}{2}\sqrt{ABK_\mathrm{a}}$.
 (3) $\Delta\mathrm{pH}^* = \tfrac{1}{2}(6.0 - 10.6) = -2.3$. 염기성이 약한 아민일수록 최적 pH가 낮아진다. 약한 염기는 낮은 pH에서도 자유 형태가 남아 있으므로, 탈수를 빠르게 하는 산성 쪽으로 꼭대기가 옮겨 간다(실제로는 $A$, $B$도 아민마다 달라 꼭대기가 이만큼 옮겨 가지는 않는다).
 

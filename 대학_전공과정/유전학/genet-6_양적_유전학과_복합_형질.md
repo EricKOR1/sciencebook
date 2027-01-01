@@ -1261,7 +1261,7 @@ $$
 \delta_{11} = -2q^2d, \qquad \delta_{12} = 2pqd, \qquad \delta_{22} = -2p^2d
 $$
 
-이다(예: $A_1A_1$ 은 $a - M - 2q\alpha$ 를 정리하면 $-2q^2d$). 빈도로 가중한 평균은 $p^2(-2q^2d) + 2pq(2pqd) + q^2(-2p^2d) = 0$, $x$ 와의 공분산은 $p^2(2)(-2q^2d) + 2pq(1)(2pqd) + 0 - 2p \times 0 = -4p^2q^2d + 4p^2q^2d = 0$ 이다. 그러므로 $V_G = \mathrm{Var}(\alpha x) + \mathrm{Var}(\delta) = 2pq\alpha^2 + [p^2(4q^4) + 2pq(4p^2q^2) + q^2(4p^4)]d^2$. 대괄호는 $4p^2q^2(q^2 + 2pq + p^2) = 4p^2q^2$ 이므로 $V_D = (2pqd)^2$ 이다. sympy 로 $V_G$ 를 세 항의 가중 제곱합으로 전개해도 같다.
+이다(예: $A_1A_1$ 은 $a - M - 2q\alpha$ 를 정리하면 $-2q^2d$). 빈도로 가중한 평균은 $p^2(-2q^2d) + 2pq(2pqd) + q^2(-2p^2d) = 0$, $x$ 와의 공분산은 $p^2(2)(-2q^2d) + 2pq(1)(2pqd) + 0 - 2p \times 0 = -4p^2q^2d + 4p^2q^2d = 0$ 이다. 그러므로 $V_G = \mathrm{Var}(\alpha x) + \mathrm{Var}(\delta) = 2pq\alpha^2 + [p^2(4q^4) + 2pq(4p^2q^2) + q^2(4p^4)]d^2$. 대괄호는 $4p^2q^2(q^2 + 2pq + p^2) = 4p^2q^2$ 이므로 $V_D = (2pqd)^2$ 이다. $V_G$ 를 세 항의 가중 제곱합으로 전개해도 같다.
 
 **채점 포인트** ① 예측값과 잔차로 나누는 틀 ② 우성 편차 세 값 ③ 평균 0·공분산 0 확인 ④ $V_D$ 의 정리
 

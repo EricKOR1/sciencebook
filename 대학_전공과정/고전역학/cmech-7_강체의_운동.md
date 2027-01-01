@@ -592,7 +592,7 @@ $$
 \end{aligned}
 $$
 
-이다. (회전 행렬로 반대칭 행렬 $\mathsf{A}\dot{\mathsf{A}}^{\mathsf{T}}$ 을 계산해 성분을 읽어도 같은 결과가 나온다. 검산 스크립트로 확인할 수 있다.)
+이다. (회전 행렬로 반대칭 행렬 $\mathsf{A}\dot{\mathsf{A}}^{\mathsf{T}}$ 을 계산해 성분을 읽어도 같은 결과가 나온다.)
 
 대칭 팽이 ($I_1 = I_2$)에서는 $\omega_1^2 + \omega_2^2 = \dot\phi^2\sin^2\theta + \dot\theta^2$ 으로 $\psi$ 가 사라진다. 그래서 회전 운동 에너지는
 

@@ -444,7 +444,7 @@ $$
 \end{aligned}
 $$
 
-이다(sympy 로 행렬 곱을 확인했다). 반파장판($e^{i\Gamma} = -1$)은 $\begin{pmatrix}\cos 2\theta & \sin 2\theta\\ \sin 2\theta & -\cos 2\theta\end{pmatrix}$ 로, 방위각 $\alpha$ 인 선편광을 $2\theta - \alpha$ 로 보낸다. **빠른 축에 대한 거울 대칭**이다. 축과 $\alpha$ 차이 나는 편광이 반대쪽으로 $\alpha$ 차이 나게 되므로 편광 방위가 $2(\theta - \alpha)$ 만큼 돈다.
+이다. 반파장판($e^{i\Gamma} = -1$)은 $\begin{pmatrix}\cos 2\theta & \sin 2\theta\\ \sin 2\theta & -\cos 2\theta\end{pmatrix}$ 로, 방위각 $\alpha$ 인 선편광을 $2\theta - \alpha$ 로 보낸다. **빠른 축에 대한 거울 대칭**이다. 축과 $\alpha$ 차이 나는 편광이 반대쪽으로 $\alpha$ 차이 나게 되므로 편광 방위가 $2(\theta - \alpha)$ 만큼 돈다.
 
 #### 예제 5 — 반파장판과 사분파장판으로 원편광 만들기
 

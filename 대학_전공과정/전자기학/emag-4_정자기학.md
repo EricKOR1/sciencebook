@@ -533,7 +533,7 @@ $$
 \begin{aligned}B(z) = \frac{\mu_0NIR^2}{2}\Bigg\{&\frac{1}{\left[R^2+(z-\tfrac{d}{2})^2\right]^{3/2}} \\ &+\frac{1}{\left[R^2+(z+\tfrac{d}{2})^2\right]^{3/2}}\Bigg\}\end{aligned}
 $$
 
-이다. 대칭 때문에 $B(z)$ 는 짝함수여서 $z=0$ 에서 1계 미분이 저절로 0이다. 2계 미분을 계산하면(검산 스크립트에서 sympy 로 확인)
+이다. 대칭 때문에 $B(z)$ 는 짝함수여서 $z=0$ 에서 1계 미분이 저절로 0이다. 2계 미분을 계산하면
 
 $$
 \left.\frac{d^2B}{dz^2}\right|_{z=0} \propto (d-R)(d+R)
@@ -711,7 +711,7 @@ $$
 \oint_C\mathbf{A}\cdot d\mathbf{l} = \int_S(\nabla\times\mathbf{A})\cdot d\mathbf{a} = \Phi_B
 $$
 
-앙페르 법칙에서 '$\mathbf{B}$ 의 순환 = $\mu_0\times$ 전류'였던 관계가 한 단계 위에서 '$\mathbf{A}$ 의 순환 = 자기 선속'으로 되풀이된다. 그래서 전류가 $\mathbf{B}$ 를 감고 돌듯 $\mathbf{B}$ 는 $\mathbf{A}$ 에 감긴다. 이제 전류에서 $\mathbf{A}$ 를 구하는 식까지 다음 차례로 간다.
+앙페르 법칙에서 '$\mathbf{B}$ 의 순환 = $\mu_0\times$ 전류'였던 관계가 한 단계 위에서 '$\mathbf{A}$ 의 순환 = 자기 선속'으로 되풀이된다. 그래서 $\mathbf{B}$ 가 전류를 감고 돌듯 $\mathbf{A}$ 는 $\mathbf{B}$ 를 감고 돈다. 이제 전류에서 $\mathbf{A}$ 를 구하는 식까지 다음 차례로 간다.
 
 | 하는 일 | 쓰는 식 | 얻는 것 |
 |---|---|---|
@@ -939,7 +939,7 @@ B_\theta &= -\frac{1}{r}\frac{\partial}{\partial r}\left(rA_\phi\right) = \frac{
 \end{aligned}
 $$
 
-이다(검산 스크립트에서 sympy 로 확인). 좌표에 매이지 않은 꼴로 쓰면
+이다. 좌표에 매이지 않은 꼴로 쓰면
 
 $$
 \mathbf{B}_\text{쌍극자}(\mathbf{r}) = \frac{\mu_0}{4\pi r^3}\left[3(\mathbf{m}\cdot\hat{\mathbf{r}})\hat{\mathbf{r}}-\mathbf{m}\right]

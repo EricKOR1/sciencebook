@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 290" role="img" aria-labelledby="t-optics-1-principal-plane-shapes d-optics-1-principal-plane-shapes">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 314" role="img" aria-labelledby="t-optics-1-principal-plane-shapes d-optics-1-principal-plane-shapes">
   <title id="t-optics-1-principal-plane-shapes">그림 광학 1-7 렌즈 모양에 따른 두 주요면의 자리</title>
-  <desc id="d-optics-1-principal-plane-shapes">빛이 왼쪽에서 올 때 네 렌즈의 앞 주요면 H 와 뒤 주요면 H′. 양볼록 렌즈에서는 둘 다 렌즈 안쪽에 있고, 볼록면이 앞인 평볼록 렌즈에서는 H 가 볼록면의 꼭짓점에 닿으며, 이 메니스커스 렌즈에서는 둘 다 볼록면 바깥으로 나가 있고, 공 렌즈에서는 둘 다 중심을 지난다. 굴절률 1.5168 로 본문의 주요면 공식에 넣어 계산한 자리이다.</desc>
+  <desc id="d-optics-1-principal-plane-shapes">빛이 왼쪽에서 올 때 네 렌즈의 앞 주요면 H 와 뒤 주요면 H′. 양볼록 렌즈에서는 둘 다 렌즈 안쪽에 있고, 볼록면이 앞인 평볼록 렌즈에서는 H 가 볼록면의 꼭짓점에 닿으며, 이 메니스커스 렌즈에서는 둘 다 볼록면 바깥으로 나가 있고, 공 렌즈에서는 둘 다 중심을 지난다. 굴절률 1.5168 과 그림에 적은 곡률 반지름 R₁, R₂, 중심 두께 d 를 본문의 주요면 공식에 넣어 계산한 자리이다. 평볼록 렌즈에서는 R₂ 가 무한대라 첫 꼭짓점에서 H 까지의 거리가 0 이다.</desc>
   <style>
     .o1pp-sink{fill:none;stroke:var(--fig-ink)} .o1pp-fink{fill:var(--fig-ink);stroke:none} .o1pp-tink{fill:var(--fig-ink)}
     .o1pp-smuted{fill:none;stroke:var(--fig-muted)} .o1pp-fmuted{fill:var(--fig-muted);stroke:none} .o1pp-tmuted{fill:var(--fig-muted)}
@@ -42,5 +42,9 @@
   <text x="620.0" y="60.0" class="o1pp-tviolet o1pp-halo" style="font-size:15px" text-anchor="middle">H, H′</text>
   <text x="620.0" y="30.0" class="o1pp-tink o1pp-halo" style="font-size:15px;font-weight:600" text-anchor="middle">공 렌즈</text>
   <text x="620.0" y="256.0" class="o1pp-tink o1pp-halo" style="font-size:14px" text-anchor="middle">둘 다 중심에</text>
-  <text x="360.0" y="280.0" class="o1pp-tmuted o1pp-halo" style="font-size:13px" text-anchor="middle">빛은 왼쪽에서 온다. 모식도</text>
+  <text x="90.0" y="276.0" class="o1pp-tmuted o1pp-halo" style="font-size:13px" text-anchor="middle"><tspan font-style="italic">R</tspan>₁ = 100, <tspan font-style="italic">R</tspan>₂ = −100, <tspan font-style="italic">d</tspan> = 46</text>
+  <text x="265.0" y="276.0" class="o1pp-tmuted o1pp-halo" style="font-size:13px" text-anchor="middle"><tspan font-style="italic">R</tspan>₁ = 84, <tspan font-style="italic">R</tspan>₂ = ∞, <tspan font-style="italic">d</tspan> = 36</text>
+  <text x="450.0" y="276.0" class="o1pp-tmuted o1pp-halo" style="font-size:13px" text-anchor="middle"><tspan font-style="italic">R</tspan>₁ = 68, <tspan font-style="italic">R</tspan>₂ = 140, <tspan font-style="italic">d</tspan> = 30</text>
+  <text x="620.0" y="276.0" class="o1pp-tmuted o1pp-halo" style="font-size:13px" text-anchor="middle"><tspan font-style="italic">R</tspan>₁ = 58, <tspan font-style="italic">R</tspan>₂ = −58, <tspan font-style="italic">d</tspan> = 116</text>
+  <text x="360.0" y="302.0" class="o1pp-tmuted o1pp-halo" style="font-size:13px" text-anchor="middle">빛은 왼쪽에서 온다. <tspan font-style="italic">n</tspan> = 1.5168 로 계산한 자리이고, 길이는 모두 같은 임의 단위이다.</text>
 </svg>
