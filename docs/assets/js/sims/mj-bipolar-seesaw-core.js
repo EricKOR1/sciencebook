@@ -52,8 +52,8 @@ Sims.register('mj-bipolar-seesaw-core', {
         ctx.setLineDash(d || []); ctx.strokeStyle = c; ctx.lineWidth = 2.5; ctx.beginPath(); for (i = 0; i <= 600; i++) { t = tot * i / 600; var y = Y(at(t)[j]); if (i) ctx.lineTo(X(t), y); else ctx.moveTo(X(t), y); } ctx.stroke(); ctx.setLineDash([]); return Y;
       }
       var Y2 = panel(B2, 0, '남쪽 바다의 기온 (℃, 처음과의 차)', T.figRed);
-      for (i = 0; i <= 200; i += 1) { if (i % 2) continue; var t1 = tot * i / 200, t2 = tot * (i + 1) / 200; ln(X(t1), Y2(north(t1)[1]), X(t2), Y2(north(t1)[1]), T.figMuted, 1.2); }
-      tx('점선: 그때의 평형', R - 4, B2[0] + 10, 'right', false, T.figMuted);
+      for (i = 0; i < 200; i += 2) { var t1 = tot * i / 200, t2 = tot * (i + 1) / 200; ln(X(t1), Y2(north(t1)[1]), X(t2), Y2(north(t1)[1]), T.figMuted, 1.2); }
+      tx('점선: 그때의 평형', R, B2[0] - 12, 'right', false, T.figMuted);
       var Y3 = panel(B3, 1, '섞이는 층 8 cm 속의 남쪽 신호 (℃)', T.figTeal);
       function dot(x, y) { ctx.beginPath(); ctx.arc(x, y, 4.5, 0, 6.2832); ctx.fillStyle = T.figPanel; ctx.fill(); ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.8; ctx.stroke(); }
       for (i = 0; i < 2; i++) { t = LEAD + st.c + i * (st.c + st.w); ln(X(t), B1[0], X(t), B3[1], T.figInk, 1.3, [4, 4]); dot(X(t), Y2(at(t)[0])); }
