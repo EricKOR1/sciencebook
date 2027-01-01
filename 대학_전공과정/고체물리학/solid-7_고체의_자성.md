@@ -315,7 +315,13 @@ $$
 \end{aligned}
 $$
 
-이다($\mathbf A\cdot\hat{\mathbf p} = \tfrac12(\mathbf B\times\mathbf r)\cdot\hat{\mathbf p} = \tfrac12\mathbf B\cdot(\mathbf r\times\hat{\mathbf p}) = \tfrac12\hbar B\hat L_z$, $A^2 = \tfrac14B^2(x^2 + y^2)$). 둘째 항이 궤도 제이만 항(상자성), 셋째 항이 **반자성 항**이다. 셋째 항은 언제나 양수이고 $B^2$ 에 비례한다.
+이다($\mathbf A\cdot\hat{\mathbf p} = \tfrac12(\mathbf B\times\mathbf r)\cdot\hat{\mathbf p} = \tfrac12\mathbf B\cdot(\mathbf r\times\hat{\mathbf p}) = \tfrac12\hbar B\hat L_z$, $A^2 = \tfrac14B^2(x^2 + y^2)$). 세 항의 구실은 이렇게 나뉜다.
+
+| 항 | 장에 대한 의존 | 이름과 구실 |
+|---|---|---|
+| 첫째 | 없음 | 장이 없을 때의 운동 에너지 |
+| 둘째 | $B$ 에 비례 | 궤도 제이만 항(상자성) |
+| 셋째 | $B^2$ 에 비례, 언제나 양수 | **반자성 항** |
 
 #### 랑주뱅 반자성
 
@@ -404,15 +410,6 @@ $$
 $$
 
 이 된다(열·통계물리학 5 ⑧). 금속의 전체 감수율은 파울리 몫, 란다우 몫($-\chi_\mathrm{P}/3$), 이온 껍질의 랑주뱅 몫의 합이다.
-
-스핀이 내는 두 상자성은 다음과 같이 갈린다.
-
-| | 국소 모멘트 | 전도 전자 |
-|---|---|---|
-| 모멘트의 주인 | 서로 독립인 이온 | 페르미 기체를 이룬 전자(스핀 $\tfrac12$) |
-| 장에 반응하는 몫 | 모든 이온 | 페르미 면 근처 $k_\mathrm{B}T$ 폭의 전자만 |
-| 감수율 | $\dfrac{\mu_0ng_J^2\mu_\mathrm{B}^2J(J+1)}{3k_\mathrm{B}T}$ | $\dfrac{3n\mu_0\mu_\mathrm{B}^2}{2\varepsilon_\mathrm{F}}$ |
-| 분모의 에너지 | 열에너지 $k_\mathrm{B}T$ | 페르미 에너지 $\varepsilon_\mathrm{F}$ |
 
 #### 예제 4 — 알루미늄의 감수율
 
@@ -690,7 +687,7 @@ $$
 |---|---|---|
 | 바깥 장 | $B$ 를 건다 | $B = 0$ |
 | 두 부분 격자 | 함께 장 쪽으로: $M = M_A + M_B$ | 서로 반대로: $\mathbf M_B = -\mathbf M_A$ |
-| 같은 부분 격자의 결합 $\lambda_{AA}$ | 다른 쪽과 **함께** 장을 거스른다 | 다른 쪽이 만드는 질서를 **방해**한다 |
+| $\lambda_{AA} > 0$ 인 항이 만드는 분자장 | $\lambda_{AB}$ 항과 **같은** 방향: 둘 다 바깥 장을 줄인다 | $\lambda_{AB}$ 항과 **반대** 방향: 질서를 세우는 장을 줄인다 |
 | 계수의 꼴 | $\lambda_{AB} + \lambda_{AA}$ | $\lambda_{AB} - \lambda_{AA}$ |
 
 #### 닐 온도 아래의 감수율 — $\chi_\perp$ 와 $\chi_\parallel$

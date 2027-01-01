@@ -705,11 +705,21 @@
         if (k.getBoundingClientRect().right > right) k.classList.add('katex-scroll');
       });
     };
-    fixWideMath();
-    window.addEventListener('load', fixWideMath);
+    // 화면보다 넓은 표에는 옆으로 밀어 볼 수 있다는 안내를 붙인다
+    var markWideTables = function () {
+      [].slice.call(document.querySelectorAll('.table-wrap')).forEach(function (w) {
+        var wide = w.scrollWidth > w.clientWidth + 2;
+        var tip = w.previousElementSibling && w.previousElementSibling.classList.contains('scroll-tip') ? w.previousElementSibling : null;
+        if (wide && !tip) { tip = document.createElement('p'); tip.className = 'scroll-tip'; tip.setAttribute('aria-hidden', 'true'); tip.textContent = '표를 옆으로 밀어 볼 수 있다 →'; w.parentNode.insertBefore(tip, w); }
+        else if (!wide && tip) tip.parentNode.removeChild(tip);
+      });
+    };
+    fixWideMath(); markWideTables();
+    document.addEventListener('toggle', markWideTables, true);
+    window.addEventListener('load', function () { fixWideMath(); markWideTables(); });
     window.addEventListener('resize', function () {
       [].slice.call(document.querySelectorAll('.katex-scroll')).forEach(function (k) { k.classList.remove('katex-scroll'); });
-      fixWideMath();
+      fixWideMath(); markWideTables();
     });
     // 학습 기록
     paintMarks(); initLessonProgress(); initCoverProgress();

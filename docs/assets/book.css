@@ -534,3 +534,8 @@ tbody tr:nth-child(even) td { background: color-mix(in srgb, var(--accent-soft) 
 /* 글자 크기 단추 */
 .size-btn { white-space: nowrap; }
 @media (max-width: 420px) { .size-btn { padding-inline: 0.65rem; } }
+
+/* 화면보다 넓은 표: 옆으로 밀어 볼 수 있다는 안내 */
+.prose p.scroll-tip { margin: 1.1rem 0 -0.55rem; font-family: var(--sans, inherit); font-size: 0.78rem; color: var(--muted, #667); text-align: right; letter-spacing: 0; }
+.prose p.scroll-tip + .table-wrap { margin-top: 0.75rem; }
+@media print { .scroll-tip { display: none !important; } }
