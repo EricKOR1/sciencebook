@@ -533,7 +533,7 @@ $$
 \begin{aligned}\phi(p)&=\langle p\vert\psi\rangle=\int\langle p\vert x\rangle\langle x\vert\psi\rangle dx\\&=\frac{1}{\sqrt{2\pi\hbar}}\int\psi(x)\,e^{-ipx/\hbar}dx\end{aligned}
 $$
 
-파스발 정리는 $\langle\psi\vert\psi\rangle$ 를 두 기저에서 계산한 것이 같다는 말이다. 운동량 표현에서 $\hat x$ 는 $\langle p\vert\hat x\vert\psi\rangle=i\hbar\,\partial\phi/\partial p$ 로 작용한다(같은 논리를 $\hat p$ 의 병진 $e^{i\hat xb/\hbar}$ 에 쓰면 된다). 두 표현에서 연산자가 하는 일은 서로 맞바뀐 꼴이다.
+파스발 정리는 $\langle\psi\vert\psi\rangle$ 를 두 기저에서 계산한 것이 같다는 말이다. 운동량 표현에서 $\hat x$ 는 $\langle p\vert\hat x\vert\psi\rangle=i\hbar\,\partial\phi/\partial p$ 로 작용한다(같은 논리를 $\hat p$ 의 병진 $e^{i\hat xb/\hbar}$ 에 쓰면 된다). 두 표현에서 연산자가 하는 일은 서로 맞바뀐 꼴이고, 미분 앞의 부호는 반대이다.
 
 | | 위치 표현 $\psi(x)$ | 운동량 표현 $\phi(p)$ |
 |---|---|---|
@@ -945,7 +945,7 @@ $\hat H=\tfrac{\hat p^2}{2m}+\tfrac12m\omega^2\hat x^2$ 에서 (1) 하이젠베�
 
 **의미** 묶음의 중심은 에렌페스트 정리대로 고전 진동을 하지만(여기서는 원점에 머문다), 폭은 '숨을 쉰다'. $\sigma_x=x_0/\sqrt2$ 로 시작하면 $\sigma_x^2(t)$ 가 상수가 되어 숨쉬기가 멈춘다. 그 상태가 바닥 상태이며, 그것을 옮겨 놓은 결맞는 상태와 이 단원의 숨 쉬는 묶음(압착 상태(squeezed state))은 「조화 진동자와 연산자 방법」에서 사다리 연산자로 다시 만난다.
 
-예제 14와 15의 결과를 $\mathrm{cov}_{xp}=0$ 에서 출발한 묶음으로 견주면 이렇다(셋째 열 칸 안의 $\sigma_x$, $\sigma_p$ 는 처음 값).
+예제 14와 15의 결과를 $\mathrm{cov}_{xp}=0$ 에서 출발한 묶음으로 견주면 이렇다(칸 안의 $\sigma_x$, $\sigma_p$ 는 처음 값).
 
 | 계 | $\hat x_H(t)$ | $\sigma_x^2(t)$ | 폭의 움직임 |
 |---|---|---|---|

@@ -582,7 +582,7 @@ $$
 | 무엇 | 충전되는 축전기 | 전류가 늘어나는 솔레노이드 |
 |---|---|---|
 | 에너지를 쌓는 장 | $\mathbf{E} = \dfrac{Q}{\varepsilon_0\pi R^2}\hat{\mathbf{z}}$ | $\mathbf{B} = \mu_0nI\,\hat{\mathbf{z}}$ |
-| 그 장이 변해 생기는 장 | $\mathbf{B} = \dfrac{\mu_0Is}{2\pi R^2}\hat{\boldsymbol{\phi}}$ (앙페르–맥스웰) | $\mathbf{E} = -\dfrac{s}{2}\mu_0n\dot{I}\,\hat{\boldsymbol{\phi}}$ (패러데이) |
+| 그 장이 변해 생기는 장($s \le R$) | $\mathbf{B} = \dfrac{\mu_0Is}{2\pi R^2}\hat{\boldsymbol{\phi}}$ (앙페르–맥스웰) | $\mathbf{E} = -\dfrac{s}{2}\mu_0n\dot{I}\,\hat{\boldsymbol{\phi}}$ (패러데이) |
 | $s = R$의 옆면에서 축 쪽($-\hat{\mathbf{s}}$)으로 들어오는 일률 | $\dfrac{d}{dt}\left(\dfrac{Q^2}{2C}\right) = VI$ | $\dfrac{d}{dt}\left(\dfrac{1}{2}LI^2\right) = IL\dot{I}$ |
 
 > [!TIP]
@@ -958,7 +958,7 @@ $$
 P_\text{반사} = \left\langle\frac{(2B_0\cos\omega t)^2}{2\mu_0}\right\rangle = \frac{B_0^2}{\mu_0}
 $$
 
-이다. 들어오는 파동의 $\langle u\rangle = B_0^2/2\mu_0$가 $I/c$이므로 $P_\text{반사} = 2I/c$이다. 거울이 받는 복사압은 표면에 겹친 자기장의 자기 압력이라는 해석이 나온다. 햇빛의 복사압은 대기압의 $10^{-10}$ 정도이다. 수직 입사의 두 경우를 견주면 다음과 같다.
+이다. 들어오는 파동의 $\langle u\rangle = B_0^2/2\mu_0$가 $I/c$이므로 $P_\text{반사} = 2I/c$이다. 거울이 받는 복사압은 표면에 겹친 자기장의 자기 압력이라는 해석이 나온다. 지구 궤도에서 햇빛의 복사압은 대기압의 $10^{-10}$ 정도이다. 수직 입사의 두 경우를 견주면 다음과 같다.
 
 | 면 | 면 바로 앞의 $-T_{zz}$ | 시간 평균 압력 | 지구 궤도의 햇빛($I = 1361\ \mathrm{W/m^2}$) |
 |---|---|---|---|
