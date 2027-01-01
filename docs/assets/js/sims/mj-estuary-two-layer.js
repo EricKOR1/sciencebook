@@ -6,7 +6,7 @@ Sims.register('mj-estuary-two-layer', {
     '단순화: 본문의 식 그대로이며 조석으로 평균한 정상 상태, 깊이에 따라 고른 염분 기울기와 에디 점성, 바닥에서 유속 0 을 둔다. 관성과 바람은 넣지 않아 유속이 큰 값으로 나오면 실제와 멀어진다. 가로 단면의 기울기는 방향만 나타내는 모식이다. 가상의 하구에서 원리를 보는 모형이며 예보·판단에 쓰지 않는다.',
   init: function (api) {
     var ID = 'mj-estuary-two-layer', G = 9.81, BS = 7.6e-4;
-    var st = { s: 3, h: 12, a: Math.log10(2e-3), r: 0.01, north: true }, run = false, ph = 0;
+    var st = { s: 3, h: 12, a: -2.7, r: 0.01, north: true }, run = false, ph = 0;
     function us() { return G * BS * st.s / 1e4 * st.h * st.h * st.h / (48 * Math.pow(10, st.a)); }
     function u(x, U) { return -U * (1 - 9 * x * x - 8 * x * x * x) - 1.5 * st.r * (1 - x * x); }
     function I(x, U) { return -U * (x - 3 * x * x * x - 2 * x * x * x * x) - 1.5 * st.r * (x - x * x * x / 3); }        // u 의 부정적분(ξ)
@@ -17,7 +17,7 @@ Sims.register('mj-estuary-two-layer', {
     var SUP = { 3: '⁻³', 4: '⁻⁴', 2: '⁻²' };
     sl('s', '염분의 수평 기울기 |∂S/∂x|', 0, 10, 0.1, function (v) { return v.toFixed(1) + ' /10 km'; });
     sl('h', '수심 h', 4, 20, 0.5, function (v) { return v.toFixed(1) + ' m'; });
-    sl('a', '연직 에디 점성 A_z', Math.log10(3e-4), -2, 'any', function (v) { var e = Math.floor(v + 1e-9), m = Math.pow(10, v - e); if (m > 9.95) { m = 1; e++; } return m.toFixed(1) + '×10' + SUP[-e] + ' m²/s'; });
+    sl('a', '연직 에디 점성 A_z', -3.52, -2, 0.01, function (v) { var e = Math.floor(v + 1e-9), m = Math.pow(10, v - e); if (m > 9.95) { m = 1; e++; } return m.toFixed(1) + '×10' + SUP[-e] + ' m²/s'; });
     sl('r', '강의 유속 u_R', 0, 0.2, 0.005, function (v) { return v.toFixed(3) + ' m/s'; });
     var g = api.group(), bP = api.button('흐름 보기', function () { run = !run; bP.textContent = run ? '멈춤' : '흐름 보기'; if (run) loop.play(); else loop.pause(); }, { primary: true, parent: g });
     var bH = api.button('반구: 북반구', function () { st.north = !st.north; bH.textContent = '반구: ' + (st.north ? '북반구' : '남반구'); draw(); }, { parent: g });
