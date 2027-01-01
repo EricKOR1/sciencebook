@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t-astrop-9-tangent-point d-astrop-9-tangent-point">
+<title id="t-astrop-9-tangent-point">그림 천문·천체물리학 9-3 접선점 방법 — 한 시선 위의 네 구름과 21 cm 선</title>
+<desc id="d-astrop-9-tangent-point">왼쪽은 은하를 북쪽에서 내려다본 것으로, 은경 0°와 90° 사이의 한 방향을 보고 있다. 오른쪽은 이 네 구름만 있다고 볼 때의 선 윤곽(모식)이다. 회전 속도가 어디서나 같다고 보고 각 구름의 시선속도를 셈해 놓았다.</desc>
+<style>.astrop-9-tangent-point-t{font-size:13px;fill:var(--fig-ink)}.astrop-9-tangent-point-s{font-size:12px;fill:var(--fig-muted)}.astrop-9-tangent-point-b{font-size:14px;font-weight:600;fill:var(--fig-ink)}.astrop-9-tangent-point-h{paint-order:stroke;stroke:var(--fig-panel);stroke-width:4px;stroke-linejoin:round}</style>
+<text x="14.0" y="22.0" text-anchor="start" class="astrop-9-tangent-point-b">위에서 본 은하</text>
+<rect x="14.00" y="32.00" width="382.00" height="338.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1"/>
+<circle data-k="sunorb" cx="228.00" cy="188.00" r="141.04" style="fill:none;stroke:var(--fig-ink);stroke-width:1.8"/>
+<circle cx="228.00" cy="188.00" r="90.66" style="fill:none;stroke:var(--fig-line);stroke-width:1.2;stroke-dasharray:3 4"/>
+<circle cx="228.00" cy="188.00" r="114.66" style="fill:none;stroke:var(--fig-line);stroke-width:1.2;stroke-dasharray:8 4"/>
+<line x1="228.00" y1="329.04" x2="228.00" y2="188.00" style="fill:none;stroke:var(--fig-muted);stroke-width:1.1;stroke-dasharray:5 4"/>
+<line data-k="los" x1="228.00" y1="329.04" x2="48.52" y2="115.15" style="fill:none;stroke:var(--fig-muted);stroke-width:1.6"/>
+<path d="M44.47 110.32 L46.94 118.97 L52.56 114.26 Z" style="fill:var(--fig-muted);stroke:none;stroke-linejoin:round"/>
+<line data-k="perp" x1="228.00" y1="188.00" x2="158.55" y2="246.27" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+<path d="M166.72 239.42 L173.58 247.59 L165.41 254.44" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2;stroke-linejoin:round"/>
+<circle cx="228.00" cy="188.00" r="4.00" style="fill:var(--fig-ink);stroke:none"/>
+<text x="236.0" y="192.0" text-anchor="start" class="astrop-9-tangent-point-t astrop-9-tangent-point-h">은하 중심</text>
+<text x="199.3" y="207.1" text-anchor="middle" class="astrop-9-tangent-point-t astrop-9-tangent-point-h"><tspan font-style="italic">R</tspan><tspan dy="4" font-size="10">0</tspan><tspan dy="-4"> sin </tspan><tspan font-style="italic">l</tspan></text>
+<circle data-k="sun" cx="228.00" cy="329.04" r="6.00" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.6"/>
+<circle cx="228.00" cy="329.04" r="1.70" style="fill:var(--fig-ink);stroke:none"/>
+<text x="240.0" y="345.0" text-anchor="start" class="astrop-9-tangent-point-t">태양</text>
+<text x="234.0" y="262.5" text-anchor="start" class="astrop-9-tangent-point-t astrop-9-tangent-point-h"><tspan font-style="italic">R</tspan><tspan dy="4" font-size="10">0</tspan></text>
+<path d="M228.00 289.04 L226.60 289.06 L225.21 289.14 L223.82 289.26 L222.43 289.43 L221.05 289.65 L219.68 289.91 L218.32 290.23 L216.97 290.59 L215.64 291.00 L214.32 291.45 L213.02 291.95 L211.73 292.50 L210.47 293.09 L209.22 293.72 L208.00 294.40 L206.80 295.12 L205.63 295.88 L204.49 296.68 L203.37 297.52 L202.29 298.40" style="fill:none;stroke:var(--fig-ink);stroke-width:1.3;stroke-linejoin:round"/>
+<text x="213.0" y="283.0" text-anchor="middle" class="astrop-9-tangent-point-t astrop-9-tangent-point-h"><tspan font-style="italic">l</tspan></text>
+<circle data-k="cA" cx="203.68" cy="300.05" r="7.00" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:2"/>
+<text x="187.7" y="308.1" text-anchor="middle" class="astrop-9-tangent-point-b astrop-9-tangent-point-h">A</text>
+<circle data-k="cB" cx="158.55" cy="246.27" r="7.00" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:2"/>
+<text x="142.6" y="254.3" text-anchor="middle" class="astrop-9-tangent-point-b astrop-9-tangent-point-h">B</text>
+<circle data-k="cC" cx="113.43" cy="192.50" r="7.00" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:2"/>
+<text x="109.4" y="178.5" text-anchor="middle" class="astrop-9-tangent-point-b astrop-9-tangent-point-h">C</text>
+<circle data-k="cD" cx="59.95" cy="128.77" r="7.00" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:2"/>
+<text x="63.9" y="114.8" text-anchor="middle" class="astrop-9-tangent-point-b astrop-9-tangent-point-h">D</text>
+<text x="186.6" y="268.3" text-anchor="start" class="astrop-9-tangent-point-t astrop-9-tangent-point-h">접선점</text>
+<path data-k="rot" d="M305.52 53.73 L310.16 56.52 L314.70 59.47 L319.13 62.57 L323.45 65.83 L327.66 69.23 L331.74 72.78 L335.70 76.47 L339.53 80.30 L343.22 84.26 L346.77 88.34 L350.17 92.55 L353.43 96.87 L356.53 101.30 L359.48 105.84 L362.27 110.48 L364.89 115.21" style="fill:none;stroke:var(--fig-muted);stroke-width:2;stroke-linejoin:round"/>
+<path d="M364.89 115.21 L364.12 106.25 L357.70 109.80 Z" style="fill:var(--fig-muted);stroke:none;stroke-linejoin:round"/>
+<text x="353.0" y="69.0" text-anchor="start" class="astrop-9-tangent-point-s">회전</text>
+<rect x="446.00" y="60.00" width="258.00" height="240.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1"/>
+<text x="420.0" y="22.0" text-anchor="start" class="astrop-9-tangent-point-b">같은 방향의 21 cm 선 윤곽(모식)</text>
+<path data-k="prof" d="M446.00 300.00 L447.07 300.00 L448.15 300.00 L449.22 300.00 L450.30 300.00 L451.38 300.00 L452.45 300.00 L453.52 300.00 L454.60 299.99 L455.68 299.99 L456.75 299.99 L457.82 299.98 L458.90 299.97 L459.98 299.96 L461.05 299.94 L462.12 299.91 L463.20 299.87 L464.27 299.82 L465.35 299.74 L466.43 299.64 L467.50 299.51 L468.57 299.34 L469.65 299.10 L470.73 298.80 L471.80 298.41 L472.88 297.91 L473.95 297.29 L475.02 296.50 L476.10 295.52 L477.18 294.33 L478.25 292.88 L479.32 291.14 L480.40 289.07 L481.48 286.64 L482.55 283.81 L483.62 280.56 L484.70 276.87 L485.77 272.72 L486.85 268.11 L487.93 263.05 L489.00 257.57 L490.07 251.72 L491.15 245.55 L492.23 239.14 L493.30 232.57 L494.38 225.97 L495.45 219.44 L496.52 213.12 L497.60 207.14 L498.68 201.63 L499.75 196.72 L500.82 192.53 L501.90 189.17 L502.98 186.72 L504.05 185.25 L505.12 184.80 L506.20 185.38 L507.27 186.97 L508.35 189.53 L509.43 192.99 L510.50 197.27 L511.57 202.26 L512.65 207.83 L513.73 213.86 L514.80 220.22 L515.88 226.76 L516.95 233.36 L518.02 239.91 L519.10 246.30 L520.17 252.44 L521.25 258.25 L522.33 263.68 L523.40 268.68 L524.48 273.24 L525.55 277.33 L526.62 280.97 L527.70 284.17 L528.77 286.95 L529.85 289.34 L530.92 291.36 L532.00 293.07 L533.08 294.49 L534.15 295.65 L535.23 296.60 L536.30 297.37 L537.38 297.98 L538.45 298.46 L539.52 298.84 L540.60 299.13 L541.67 299.35 L542.75 299.51 L543.83 299.63 L544.90 299.71 L545.98 299.77 L547.05 299.79 L548.12 299.79 L549.20 299.76 L550.27 299.71 L551.35 299.62 L552.42 299.50 L553.50 299.32 L554.58 299.07 L555.65 298.75 L556.73 298.32 L557.80 297.77 L558.88 297.06 L559.95 296.15 L561.02 295.01 L562.10 293.58 L563.17 291.82 L564.25 289.68 L565.33 287.08 L566.40 283.98 L567.48 280.30 L568.55 276.01 L569.62 271.03 L570.70 265.33 L571.77 258.88 L572.85 251.67 L573.92 243.70 L575.00 235.00 L576.08 225.62 L577.15 215.65 L578.23 205.19 L579.30 194.39 L580.38 183.40 L581.45 172.42 L582.52 161.65 L583.60 151.30 L584.67 141.60 L585.75 132.78 L586.83 125.04 L587.90 118.57 L588.98 113.54 L590.05 110.07 L591.12 108.27 L592.20 108.17 L593.27 109.78 L594.35 113.06 L595.42 117.92 L596.50 124.24 L597.58 131.84 L598.65 140.55 L599.73 150.16 L600.80 160.44 L601.88 171.18 L602.95 182.15 L604.02 193.14 L605.10 203.97 L606.17 214.47 L607.25 224.50 L608.33 233.95 L609.40 242.72 L610.48 250.76 L611.55 258.04 L612.62 264.55 L613.70 270.29 L614.77 275.29 L615.85 279.59 L616.92 283.23 L618.00 286.25 L619.08 288.72 L620.15 290.67 L621.23 292.15 L622.30 293.20 L623.38 293.84 L624.45 294.10 L625.52 293.99 L626.60 293.51 L627.67 292.65 L628.75 291.40 L629.83 289.74 L630.90 287.65 L631.98 285.09 L633.05 282.04 L634.12 278.47 L635.20 274.36 L636.27 269.68 L637.35 264.45 L638.42 258.66 L639.50 252.35 L640.58 245.55 L641.65 238.32 L642.73 230.76 L643.80 222.96 L644.88 215.05 L645.95 207.15 L647.02 199.42 L648.10 192.03 L649.17 185.12 L650.25 178.85 L651.33 173.39 L652.40 168.85 L653.48 165.37 L654.55 163.02 L655.62 161.87 L656.70 161.96 L657.77 163.28 L658.85 165.78 L659.92 169.42 L661.00 174.09 L662.08 179.68 L663.15 186.04 L664.23 193.03 L665.30 200.48 L666.38 208.24 L667.45 216.15 L668.52 224.06 L669.60 231.83 L670.67 239.36 L671.75 246.53 L672.83 253.28 L673.90 259.54 L674.98 265.27 L676.05 270.46 L677.12 275.09 L678.20 279.19 L679.27 282.77 L680.35 285.85 L681.42 288.49 L682.50 290.72 L683.58 292.59 L684.65 294.13 L685.73 295.39 L686.80 296.42 L687.88 297.24 L688.95 297.89 L690.02 298.40 L691.10 298.80 L692.17 299.11 L693.25 299.34 L694.33 299.52 L695.40 299.65 L696.48 299.75 L697.55 299.82 L698.62 299.87 L699.70 299.91 L700.77 299.94 L701.85 299.96 L702.92 299.97 L704.00 299.98" style="fill:none;stroke:var(--fig-blue);stroke-width:2.4;stroke-linejoin:round"/>
+<line x1="546.26" y1="60.00" x2="546.26" y2="305.00" style="fill:none;stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:5 4"/>
+<text x="546.3" y="318.0" text-anchor="middle" class="astrop-9-tangent-point-s">0</text>
+<text x="575.0" y="340.0" text-anchor="middle" class="astrop-9-tangent-point-t">시선속도 <tspan font-style="italic">v</tspan><tspan dy="4" font-size="10">r</tspan></text>
+<text x="446.0" y="318.0" text-anchor="start" class="astrop-9-tangent-point-s">← 다가온다</text>
+<text x="704.0" y="318.0" text-anchor="end" class="astrop-9-tangent-point-s">멀어진다 →</text>
+<text x="432.0" y="180.0" text-anchor="middle" class="astrop-9-tangent-point-t" transform="rotate(-90 432.0 180.0)">밝기 온도</text>
+<text x="505.1" y="175.8" text-anchor="middle" class="astrop-9-tangent-point-b">D</text>
+<text x="591.7" y="99.0" text-anchor="middle" class="astrop-9-tangent-point-b">A와 C</text>
+<text x="656.1" y="152.8" text-anchor="middle" class="astrop-9-tangent-point-b">B</text>
+<line data-k="vmax" x1="656.09" y1="184.80" x2="656.09" y2="305.00" style="fill:none;stroke:var(--fig-red);stroke-width:1.3;stroke-dasharray:4 3"/>
+<text x="662.1" y="50.0" text-anchor="middle" class="astrop-9-tangent-point-t"><tspan font-style="italic">v</tspan><tspan dy="4" font-size="10">r,max</tspan><tspan dy="-4"> → 접선점</tspan></text>
+<line x1="656.09" y1="56.00" x2="656.09" y2="132.42" style="fill:none;stroke:var(--fig-red);stroke-width:1.6"/>
+<path d="M656.09 138.72 L659.76 130.50 L652.42 130.50 Z" style="fill:var(--fig-red);stroke:none;stroke-linejoin:round"/>
+<text x="420.0" y="366.0" text-anchor="start" class="astrop-9-tangent-point-s">A 와 C 는 중심에서의 거리가 같아 시선속도도</text>
+<text x="420.0" y="383.0" text-anchor="start" class="astrop-9-tangent-point-s">같다. 거리는 다르지만 한 봉우리로 겹친다.</text>
+</svg>
