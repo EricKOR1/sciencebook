@@ -878,13 +878,12 @@ $$
 \begin{aligned} E &= \frac12I_1\left(\dot\theta^2 + \dot\phi^2\sin^2\theta\right)\\ &\quad + \frac12I_3\omega_3^2 + Mg\ell\cos\theta \end{aligned}
 $$
 
-이다. 세 보존량의 뜻과 까닭은 다음과 같다.
+이다. 앞의 두 일반화 운동량이 무엇이고 왜 보존되는지는 다음과 같다.
 
 | 보존량 | 뜻 | 보존되는 까닭 |
 |---|---|---|
 | $p_\psi = I_1a$ | 대칭축 방향의 각운동량 $L_3$ | $\psi$ 가 순환 좌표 — 중력의 토크가 대칭축에 수직이다 |
 | $p_\phi = I_1b$ | 연직 방향의 각운동량 $L_z$ | $\phi$ 가 순환 좌표 — 중력의 토크가 수평이다 |
-| $E$ | 운동 에너지와 퍼텐셜 에너지의 합 | 에너지 보존 |
 
 #### 1차원 문제로 줄이기 — 유효 퍼텐셜
 
@@ -928,9 +927,9 @@ $$
 \Omega_\text{느림} \approx \frac{Mg\ell}{I_3\omega_3}, \qquad \Omega_\text{빠름} \approx \frac{I_3\omega_3}{I_1\cos\theta_0}
 $$
 
-이다. 두 세차는 성격이 다르다.
+이다. 빠른 팽이에서 두 어림식이 말하는 세차는 성격이 다르다.
 
-| | 느린 세차 $\Omega_-$ | 빠른 세차 $\Omega_+$ |
+| | 느린 세차 $\Omega_\text{느림}$ | 빠른 세차 $\Omega_\text{빠름}$ |
 |---|---|---|
 | 중력과 기울기 | $Mg\ell$ 에 비례하고 $\theta_0$ 와 무관하다 | 중력이 거의 상관없고 $\cos\theta_0$ 가 들어간다 |
 | 이미 배운 식과의 관계 | 일반물리학의 어림식 $\Omega = Mgr/(I\omega)$ 그 자체 | ⑧의 자유 세차 $L/I_1$ 과 같은 꼴 |

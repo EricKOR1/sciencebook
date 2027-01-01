@@ -4,7 +4,7 @@ bad=0;tot=0
 for p in sorted(glob.glob(pat)):
     t=open(p,encoding='utf-8').read()
     label=re.match(r'^# (.+?)\. ',t).group(1)
-    names=re.findall(r'^<!--\s*fig:([\w-]+)\s*-->\s*$',t,flags=re.M)
+    names=re.findall(r'<!--\s*fig:([\w-]+)\s*-->',t)
     seen=[]
     for n in names:
         if n not in seen: seen.append(n)

@@ -6,7 +6,7 @@ p = sys.argv[1]
 t = open(p, encoding='utf-8').read()
 label = re.match(r'^# (.+?)\. ', t).group(1)
 seen = []
-for n in re.findall(r'^<!--\s*fig:([\w-]+)\s*-->\s*$', t, flags=re.M):
+for n in re.findall(r'<!--\s*fig:([\w-]+)\s*-->', t):
     if n not in seen: seen.append(n)
 ch = 0
 for i, n in enumerate(seen, 1):
