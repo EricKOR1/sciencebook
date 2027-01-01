@@ -20,7 +20,7 @@ Sims.register('mj-pulsar-life', {
     function up(e) { return String(e).split('').map(function (c) { return SUP[c]; }).join(''); }
     function sci(v) { var e = Math.floor(LG(v)), m = v / Math.pow(10, e); if (m >= 9.95) { m = 1; e++; } return m.toFixed(1) + '×10' + up(e); }
     function yr(y) {
-      if (!isFinite(y) || y >= 1e12) return y < 1e99 ? sci(y) + ' 년' : '아주 길다';
+      if (!isFinite(y) || y >= 1e12) return y < 1e15 ? sci(y) + ' 년' : '아주 길다';
       if (y >= 1e8) return (y / 1e8).toPrecision(2) * 1 + '억 년'; if (y >= 9950) return (y / 1e4).toPrecision(2) * 1 + '만 년';
       return y < 1 && y > 0 ? y.toFixed(2) + '년' : (y >= 100 ? y.toPrecision(2) * 1 : Math.round(y)) + '년';
     }

@@ -58,7 +58,7 @@ Sims.register('mj-cluster-age-fit', {
     function star(M, age, clump) {
       var I = iso(age), mt = I.K.m;
       if (M <= I.Ms) return [interp(M, 2, 0), interp(M, 2, 1)];
-      if (M <= mt) { for (var j = 1; j < I.nm.length - 1; j++) if (I.nm[j] >= M) break; var g0 = I.nm[j - 1], g1 = I.nm[j]; return pick(I.near, (j - 1 + (g1 > g0 ? Math.max(0, Math.min(1, (M - g0) / (g1 - g0))) : 1)) / (I.near.length - 1)); }
+      if (M <= mt) { for (var j = 1; j < I.nm.length - 1; j++) if (I.nm[j] >= M) break; var g0 = I.nm[j - 1], g1 = I.nm[j]; var ps = pick(I.near, (j - 1 + (g1 > g0 ? Math.max(0, Math.min(1, (M - g0) / (g1 - g0))) : 1)) / (I.near.length - 1)); return [ps[0], Math.min(ps[1], interp(M, 2, 1))]; }   // 주계열 동안 제 영년 주계열의 밝기보다 어두워지지 않게
       var f = (M / mt - 1) / EV; if (f > 1) return null;
       var gi = I.up.slice(16);
       if (clump !== undefined && f > 0.72) return [I.K.p[6][0] + 0.03 * clump, I.K.p[6][1] + 0.12 * clump];

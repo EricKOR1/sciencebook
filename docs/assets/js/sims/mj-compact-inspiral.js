@@ -17,7 +17,7 @@ Sims.register('mj-compact-inspiral', {
     api.model = { mc: mc, left: left, freq: freq, sep: sep, strain: strain, fend: fend, phase: phase, st: st };
     function win() {                                    /* 화면에 보이는 구간: 남은 시간 tA → tB */
       var fe = fend(st.m1, st.m2), f0 = Math.min(st.f0, 0.6 * fe), A = left(f0, st.m1, st.m2), B = left(fe, st.m1, st.m2);
-      if (st.last) A = Math.min(A, B + 0.2); return { A: A, B: B, fe: fe, f0: f0, low: st.f0 > 0.6 * fe };
+      if (st.last) A = Math.min(A, B + 0.2); f0 = freq(A, st.m1, st.m2); return { A: A, B: B, fe: fe, f0: f0, low: f0 < st.f0 - 0.01 };
     }
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.9 : 0.62; }, label: '왼쪽은 서로 도는 두 천체, 오른쪽 위는 변형의 파형, 오른쪽 아래는 시간에 따른 중력파 진동수.' }), ctx = cv.ctx;
     var r0 = api.readout('처프 질량 '), r1 = api.readout('진동수 f '), r2 = api.readout('병합까지 남은 시간 '), r3 = api.readout('거리 a '), r4 = api.readout('변형 h '), r5 = api.readout('끝나는 진동수 ');
@@ -45,8 +45,8 @@ Sims.register('mj-compact-inspiral', {
       function tx(s, x, y, c, al, b, z) { ctx.font = (b ? 'bold ' : '') + (z || 12) + 'px ' + t.fontBody; ctx.textAlign = al || 'left'; ctx.lineJoin = 'round'; ctx.strokeStyle = t.figPanel; ctx.lineWidth = 4; ctx.strokeText(s, x, y); ctx.fillStyle = c || t.figInk; ctx.fillText(s, x, y); }
       function ln(p, c, lw, ds) { ctx.beginPath(); p.forEach(function (q, i) { if (i) ctx.lineTo(q[0], q[1]); else ctx.moveTo(q[0], q[1]); }); ctx.setLineDash(ds || []); ctx.strokeStyle = c; ctx.lineWidth = lw; ctx.stroke(); ctx.setLineDash([]); }
       /* 궤도: 처음 거리에 맞춘 축척 */
-      var oh = sm ? H * 0.43 : H - 34, ow = sm ? w : w * 0.4, cx = ow / 2, cy = 30 + (oh - 30) / 2, a0 = sep(freq(W.A, st.m1, st.m2), st.m1, st.m2), big = Math.max(st.m1, st.m2) / M, RS = 2 * G * MS / C / C;
-      var sc = (Math.min(ow, oh - 30) / 2 - 12) / (a0 * big + RS * Math.max(st.m1, st.m2) * 0.2), ae = sep(W.fe, st.m1, st.m2);
+      var oh = sm ? H * 0.43 : H - 34, ow = sm ? w : w * 0.4, cx = ow / 2, cy = 30 + (oh - 30) / 2, a0 = sep(freq(W.A, st.m1, st.m2), st.m1, st.m2), RS = 2 * G * MS / C / C;
+      var sc = (Math.min(ow, oh - 30) / 2 - 22) / Math.max(a0 * st.m2 / M + RS * st.m1, a0 * st.m1 / M + RS * st.m2), ae = sep(W.fe, st.m1, st.m2);
       function ring(r, c, ds, lw) { ctx.beginPath(); ctx.arc(cx, cy, r, 0, 7); ctx.setLineDash(ds || []); ctx.strokeStyle = c; ctx.lineWidth = lw || 1; ctx.stroke(); ctx.setLineDash([]); }
       var f1 = st.m2 / M, f2 = st.m1 / M;
       ring(a * f1 * sc, t.figBlue, null, 1); ring(a * f2 * sc, t.figRed, null, 1); ring(ae * f1 * sc, t.figInk, [3, 4], 1.4); ring(ae * f2 * sc, t.figInk, [3, 4], 1.4);
@@ -77,8 +77,11 @@ Sims.register('mj-compact-inspiral', {
       [[gx, g1, gr - gx, hh], [gx, g2, gr - gx, h2]].forEach(function (b) { ctx.strokeStyle = t.figInk; ctx.lineWidth = 1.2; ctx.strokeRect(b[0], b[1], b[2], b[3]); });
       for (i = 0; i <= 4; i++) { ta = W.A * (1 - i / 4); tx(i === 4 ? '0' : ta.toPrecision(2) * 1 + '', X(ta), g2 + h2 + 11, t.figInk, i === 4 ? 'right' : i ? 'center' : 'left', false, 11); }
       tx('남은 시간 (s) · 오른쪽 끝이 병합', (gx + gr) / 2, g2 + h2 + 27, t.figInk, 'center', false, 12);
-      var sp = (W.A - W.B) / DUR, note = st.u >= 1 ? '여기서부터는 일반 상대성 이론의 수치 계산이 필요하다' : msg || (W.low ? '시작 진동수가 너무 높아 ' + num(W.f0) + ' Hz 에서 시작한다' : '');
-      if (note) { var nx = sm ? w / 2 : ow / 2 + 4, wd = sm ? 99 : 25, p2 = note.length > wd ? [note.slice(0, note.lastIndexOf(' ', wd)), note.slice(note.lastIndexOf(' ', wd) + 1)] : [note]; p2.forEach(function (s, j) { tx(s, nx, 34 + j * 16, t.figInk, 'center', true); }); }
+      var sp = (W.A - W.B) / DUR, nx = sm ? w / 2 : ow / 2 + 4, wd = sm ? 99 : 25;
+      function wrap(q) { var p = ['']; q.split(' ').forEach(function (v) { var k = p.length - 1; if (!p[k] || (p[k] + ' ' + v).length <= wd) p[k] += (p[k] ? ' ' : '') + v; else p.push(v); }); return p; }
+      var top = wrap(st.u >= 1 ? '여기서부터는 일반 상대성 이론의 수치 계산이 필요하다' : W.low ? '시작 진동수를 ' + num(W.f0) + ' Hz 로 낮추었다(끝에 가까워서)' : ''), low = msg ? wrap(msg) : [];
+      top.forEach(function (q, k) { if (q) tx(q, nx, 34 + k * 16, t.figInk, 'center', true); });
+      low.forEach(function (q, k) { tx(q, nx, sm ? 34 + (top[0] ? top.length : 0) * 16 + k * 16 : H - 14 - (low.length - k) * 16, t.figInk, 'center', true); });
       tx('재생 배율: 실제의 ' + (sp >= 1 ? num(sp) + '배 빠르기' : '1/' + num(1 / sp) + ' 빠르기'), gr, g1 - 13 - (sm ? 16 : 0), t.figInk, 'right', false, 11);
       r0.set(mc(st.m1, st.m2).toPrecision(3) + ' 태양 질량'); r1.set(num(f) + ' Hz'); r2.set(tau >= 1 ? num(tau) + ' s' : num(tau * 1000) + ' ms'); r3.set(num(a / 1000) + ' km');
       var hv = strain(f, st.m1, st.m2, st.d), e = Math.floor(Math.log10(hv)), ms = (hv / Math.pow(10, e)).toFixed(1); if (ms === '10.0') { ms = '1.0'; e++; } r4.set(ms + '×10⁻' + String(-e).split('').map(function (c) { return '⁰¹²³⁴⁵⁶⁷⁸⁹'[+c]; }).join('')); r5.set('약 ' + num(W.fe) + ' Hz');
