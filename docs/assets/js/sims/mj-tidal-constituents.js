@@ -61,7 +61,7 @@ Sims.register('mj-tidal-constituents', {
       });
       tx(small ? '파선 화살표: 두 화살표의 합' : '보는 때의 모습. 방향각은 위상 지연이고 M₂ 와 K₁ 을 멈춰 두고 본다. 파선 화살표는 합이다.', w / 2, h - 9, T.figInk, 'center', false, 11);
       /* 읽을 거리 */
-      var den = st.M + st.S, num = st.K + st.O, F = den > 0 ? num / den : Infinity;
+      var den = st.M + st.S, num = st.K + st.O, F = den > 0 ? Math.round(num / den * 1e6) / 1e6 : Infinity;
       if (sum === 0) { rF.set('–'); rT.set('–'); } else { rF.set(den > 0 ? F.toFixed(2) : '한없이 큼'); rT.set(F < 0.25 ? '반일주조형' : F < 1.5 ? '혼합형(주로 반일주조)' : F <= 3 ? '혼합형(주로 일주조)' : '일주조형'); }
       rS.set((2 * den).toFixed(2) + ' m'); rN.set((2 * Math.abs(st.M - st.S)).toFixed(2) + ' m');
       var age = wrap(st.pS - st.pM) / (W.S - W.M); rA.set(st.M > 0 && st.S > 0 ? mi(age, 0) + '시간' : '정할 수 없음');

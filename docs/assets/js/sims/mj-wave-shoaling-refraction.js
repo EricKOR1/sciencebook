@@ -21,7 +21,7 @@ Sims.register('mj-wave-shoaling-refraction', {
       var l0 = g * st.T * st.T / (2 * Math.PI), lo = 0.05, hi = l0;
       for (var i = 0; i < 60; i++) { var m = (lo + hi) / 2; if (at(m).H > GAM * m) lo = m; else hi = m; }   // H − 0.78h 는 깊은 쪽에서 음
       var hb = (lo + hi) / 2, c0 = g * st.T / (2 * Math.PI), xi = 1 / st.n / Math.sqrt(st.H0 / l0);
-      W = { l0: l0, hb: hb, Hb: GAM * hb, hs: Math.pow(st.H0 * st.H0 * c0 / (2 * GAM * GAM * Math.sqrt(g)), 0.4), xi: xi, type: xi < 0.5 ? '붕괴형' : xi < 3 ? '권파형' : '쇄기형', X: 6 * l0 };
+      W = { l0: l0, hb: hb, Hb: GAM * hb, hs: Math.pow(st.H0 * st.H0 * c0 / (2 * GAM * GAM * Math.sqrt(g)), 0.4), xi: xi, type: xi < 0.5 ? '붕괴형' : xi < 3 ? '권파형' : '쇄기형', X: Math.max(6 * l0, 2 * hb * st.n) };   // 왼쪽 끝은 언제나 쇄파 수심의 두 배보다 깊게
       // 평면도: 해안에서 X 만큼 떨어진 왼쪽 끝부터 위상과 파선을 쌓는다
       var M = 700, dx = W.X / M, ph = [0], ys = [0], xs = [0], p = at(W.X / st.n); W.ky = p.k * p.sa;
       for (i = 1; i <= M; i++) {
@@ -44,7 +44,7 @@ Sims.register('mj-wave-shoaling-refraction', {
       var w = cv.w, h = cv.h, nar = w < 560, L = 46, R = w - 12, p = { L: L, R: R, pl: 10, pt: 24, pb: nar ? h * 0.27 : h * 0.36 };
       var t0 = p.pb + 62, av = h - 38 - t0, gap = 30;
       p.A = [t0, t0 + (av - 2 * gap) * 0.46]; p.B = [p.A[1] + gap, p.A[1] + gap + (av - 2 * gap) * 0.27]; p.C = [p.B[1] + gap, h - 38];
-      p.h1 = W.l0 * 0.7; p.h0 = 0.5; return p;
+      p.h1 = Math.max(W.l0 * 0.7, 65);   /* 읽는 수심의 끝값 60 m 가 칸 안에 들도록 */ p.h0 = 0.5; return p;
     }
     function X(G, h) { return G.L + (G.R - G.L) * Math.log(G.h1 / h) / Math.log(G.h1 / G.h0); }
     function draw() {

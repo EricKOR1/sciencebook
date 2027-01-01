@@ -71,7 +71,7 @@ Sims.register('mj-advection-diffusion-decay', {
       arr(ax + Math.min(84, pw * 0.22), ay - ph * 0.19, ay + ph * 0.05, t.figViolet); tx('섞임: 열이 내려감', A.x + pw - 8, ay - ph * 0.24, t.figViolet, 'right', false, 11);
       ctx.save(); ctx.beginPath(); ctx.rect(C.x, C.y - 6, pw, ph + 12); ctx.clip(); ln(crv(C, m.c), t.figGreen, 3); if (g) ln(crv(C, g.c), t.figInk, 1.6, [4, 4]); ctx.restore();
       if (m.md > 1000 && m.md < 4000) { ctx.beginPath(); ctx.arc(C.X(m.min), C.Y(m.md), 5, 0, 7); ctx.fillStyle = t.figGreen; ctx.fill(); ctx.strokeStyle = t.figInk; ctx.lineWidth = 1.2; ctx.stroke(); tx('최저', C.X(m.min) + 10, C.Y(m.md), t.figInk, 'left', true, 12); }
-      if (g) tx('점선: 견줄 곡선', C.x + pw - 8, C.y + ph - 14, t.figInk, 'right', false, 11);
+      if (g) { var lf = C.X(Math.min(st.cb, ghost.cb)) > C.x + pw * 0.5; tx('점선: 견줄 곡선', lf ? C.x + 8 : C.x + pw - 8, C.y + ph - 14, t.figInk, lf ? 'left' : 'right', false, 11); }
       rD.set(m.D >= 9950 ? (m.D / 1000).toFixed(0) + ' km' : Math.round(m.D / 10) * 10 + ' m'); rT.set(m.th(2000).toFixed(2) + ' · ' + m.th(3000).toFixed(2) + ' ℃');
       rC.set(mn(m.c(2000), 0) + ' · ' + mn(m.c(3000), 0) + ' ‰'); rM.set(m.md > 1000 && m.md < 4000 ? Math.round(m.md / 50) * 50 + ' m 부근, ' + mn(m.min, 0) + ' ‰' : '기둥의 끝');
       rN.set(note || (m.D < 300 ? '확산이 약해 변화가 1000 m 가까이에 몰린다' : m.D > 3000 ? '확산이 세어 곡선이 곧은 선에 가깝다' : '곡선의 휜 정도는 D* 하나가 정한다'));
