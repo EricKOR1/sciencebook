@@ -39,6 +39,7 @@ Sims.register('mj-gray-column-rce', {
       var t = api.tokens(), w = cv.w, h = cv.h, small = w < 560, zt = solve(), T0 = Tre(zt) + st.G * zt, Te = Math.pow(st.F / SIG, 0.25);
       var Tg = Math.pow(st.F / 2 * (2 + st.ts) / SIG, 0.25), ze = st.on ? (T0 - Te) / st.G : st.H * Math.log(st.ts), i;
       if (st.on && ze > zt) ze = st.H * Math.log(st.ts);
+      ZM = Math.max(ze, st.on ? zt : 0) > 18.5 ? 30 : 20;
       var Ts = st.on ? T0 : Tg, back = st.on ? down(zt) : st.F * st.ts / 2, emit = SIG * Math.pow(Ts, 4), Q = st.F + back - emit;
       if (!st.on) Q = 0;
       function Tc(z) { return z < zt ? T0 - st.G * z : Tre(z); }
@@ -46,11 +47,11 @@ Sims.register('mj-gray-column-rce', {
       function tx(s, x, y, c, a, b, sz, bg) { ctx.font = (b ? 'bold ' : '') + (sz || 12) + 'px ' + t.fontBody; ctx.textAlign = a || 'left'; ctx.strokeStyle = bg || t.figPanel; ctx.lineWidth = 4; ctx.strokeText(s, x, y); ctx.fillStyle = c || t.figInk; ctx.fillText(s, x, y); }
       function ln(a, c, lw, d) { ctx.beginPath(); a.forEach(function (p, j) { if (j) ctx.lineTo(p[0], p[1]); else ctx.moveTo(p[0], p[1]); }); ctx.setLineDash(d || []); ctx.strokeStyle = c; ctx.lineWidth = lw; ctx.stroke(); ctx.setLineDash([]); }
       var PL = 44, PT = 30, PW = small ? w - PL - 12 : Math.round(w * 0.63) - PL, PH = small ? Math.round(h * 0.60) - PT - 44 : h - PT - 48;
-      var X = function (T) { return PL + PW * (T - 190) / 280; }, Y = function (z) { return PT + PH * (1 - z / ZM); };
+      var X = function (T) { return PL + PW * (T - 190) / 345; }, Y = function (z) { return PT + PH * (1 - z / ZM); };
       tx('기온의 연직 분포', 8, 13, t.figInk, 'left', true, 13, t.figPaper);
       ctx.fillStyle = t.figPanel; ctx.fillRect(PL, PT, PW, PH);
       for (i = 0; i <= ZM; i += 5) { ln([[PL, Y(i)], [PL + PW, Y(i)]], t.figLine, 0.6); tx(String(i), PL - 6, Y(i), t.figInk, 'right', false, 11, t.figPaper); }
-      for (i = 200; i <= 450; i += 50) { ln([[X(i), PT], [X(i), PT + PH]], t.figLine, 0.6); tx(String(i), X(i), PT + PH + 12, t.figInk, 'center', false, 11, t.figPaper); }
+      for (i = 200; i <= 500; i += 50) { ln([[X(i), PT], [X(i), PT + PH]], t.figLine, 0.6); tx(String(i), X(i), PT + PH + 12, t.figInk, 'center', false, 11, t.figPaper); }
       tx('기온 (K)', PL + PW / 2, PT + PH + 30, t.figInk, 'center', false, 12, t.figPaper); tx('높이 (km)', PL, PT + PH + 30, t.figInk, 'left', false, 12, t.figPaper);
       ctx.strokeStyle = t.figInk; ctx.lineWidth = 1.2; ctx.strokeRect(PL, PT, PW, PH);
       ctx.save(); ctx.beginPath(); ctx.rect(PL, PT, PW, PH + 8); ctx.clip();
@@ -60,10 +61,11 @@ Sims.register('mj-gray-column-rce', {
       ctx.restore();
       if (st.on && zt < ZM) { ln([[PL, Y(zt)], [PL + PW, Y(zt)]], t.figInk, 1.3, [7, 4]); tx('대류권 계면 ' + zt.toFixed(1) + ' km', PL + PW - 6, Y(zt) - 10, t.figInk, 'right', true, 12); }
       ln([[X(Te), Y(0)], [X(Te), Y(ze)]], t.figGreen, 1.3, [3, 3]); ctx.beginPath(); ctx.arc(X(Te), Y(ze), 5.5, 0, 7); ctx.fillStyle = t.figGreen; ctx.fill(); ctx.strokeStyle = t.figInk; ctx.lineWidth = 1.2; ctx.stroke();
-      tx('유효 방출 고도 ' + ze.toFixed(1) + ' km', X(Te) + 62, Y(ze) - (Math.abs(ze - zt) < 1.2 && st.on ? -14 : 13), t.figGreen, 'left', true, 12);
-      ln([[X(Te) + 7, Y(ze) - 2], [X(Te) + 58, Y(ze) - (Math.abs(ze - zt) < 1.2 && st.on ? -13 : 12)]], t.figGreen, 1);
+      var dy = ze < 3.5 ? 62 : Math.abs(ze - zt) < 1.8 && st.on ? -14 : 13;
+      tx('유효 방출 고도 ' + ze.toFixed(1) + ' km', X(Te) + 62, Y(ze) - dy, t.figGreen, 'left', true, 12);
+      ln([[X(Te) + 7, Y(ze) - (dy > 20 ? 7 : 2)], [X(Te) + 58, Y(ze) - dy + 1]], t.figGreen, 1);
       ctx.beginPath(); ctx.arc(X(Tg), Y(0), 5.5, 0, 7); ctx.fillStyle = t.figPanel; ctx.fill(); ctx.strokeStyle = t.figRed; ctx.lineWidth = 2.2; ctx.stroke();
-      var lx = Math.min(X(Tg) - 4, PL + PW - 66); tx('복사만일 때', lx, Y(0) - 32, t.figRed, 'left', false, 11); tx('지표면 ' + Tg.toFixed(0) + ' K', lx, Y(0) - 17, t.figRed, 'left', false, 11);
+      var lx = Math.min(X(Tg) + 9, PL + PW - 68); tx('복사만일 때', lx, Y(0) - 25, t.figRed, 'left', false, 11); tx('지표면 ' + Tg.toFixed(0) + ' K', lx, Y(0) - 10, t.figRed, 'left', false, 11);
       tx(st.on ? '굵은 선: 복사–대류 평형' : '굵은 선: 복사 평형(대류 없음)', PL + PW - 6, PT + 14, st.on ? t.figBlue : t.figRed, 'right', true, 12);
       tx(st.on ? '파선: 복사 평형' : '파선: 복사–대류 평형', PL + PW - 6, PT + 31, st.on ? t.figRed : t.figBlue, 'right', false, 12);
       /* 지표의 장부 */

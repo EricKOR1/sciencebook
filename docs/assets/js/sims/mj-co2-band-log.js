@@ -55,7 +55,7 @@ Sims.register('mj-co2-band-log', {
       function pl(T, col, lw, d) { var a = []; for (var k = 0; k <= 60; k++) a.push([X(540 + 260 * k / 60), Yb(B(540 + 260 * k / 60, T))]); ln(a, col, lw, d); }
       pl(st.Ts, t.figMuted, 1.2, [3, 3]); pl(st.Tq, t.figMuted, 1.2, [3, 3]);
       var p = []; for (i = 0; i <= 520; i++) { var n = 540 + i / 2, inb = Math.abs(n - N0) < E1; if (i && inb !== (Math.abs(n - 0.5 - N0) < E1)) { var ne = N0 + (n < N0 ? -E1 : E1); p.push([X(ne), Yb(B(ne, inb ? st.Ts : st.Tq))]); p.push([X(ne), Yb(B(ne, inb ? st.Tq : st.Ts))]); } p.push([X(n), Yb(B(n, inb ? st.Tq : st.Ts))]); } ln(p, t.figBlue, 2.6);
-      tx('지표 ' + st.Ts + ' K', X(N0), Yb(B(N0, st.Ts)) - 11, t.figInk, 'center', false, 11); tx('성층권 ' + st.Tq + ' K', X(N0), Yb(B(N0, st.Tq)) + 13, t.figInk, 'center', false, 11); fr(r2); nx(r2);
+      var up = st.Ts >= st.Tq; tx('지표 ' + st.Ts + ' K', X(N0), Yb(B(N0, st.Ts)) + (up ? -11 : 13), t.figInk, 'center', false, 11); tx('성층권 ' + st.Tq + ' K', X(N0), Yb(B(N0, st.Tq)) + (up ? 13 : -11), t.figInk, 'center', false, 11); fr(r2); nx(r2);
       /* ③ 강제력 */
       box(r3); var ymin = -14, ymax = 20, Yf = function (v) { return r3.y + r3.h * (ymax - v) / (ymax - ymin); }, Xc = function (q) { return st.log ? r3.x + r3.w * Math.log(q / 70) / Math.log(32) : r3.x + r3.w * (q - 70) / 2170; };
       tx('강제력 ΔF (W/m², 280 ppm 기준)', r3.x - 34, r3.y - 15, t.figInk, 'left', true, 12, t.figPaper);
