@@ -707,7 +707,13 @@ $\chi_m$ 은 **자기 감수율**(magnetic susceptibility)로, 단위 부피당 
 
 #### 균일한 선형 매질 속의 속박 전류
 
-$\chi_m$ 이 일정한 매질에서는 $\mathbf{J}_b = \nabla\times\mathbf{M} = \chi_m\nabla\times\mathbf{H} = \chi_m\mathbf{J}_f$ 이다. 따라서 자유 전류가 흐르지 않는 곳에는 부피 속박 전류도 없고, 속박 전류는 **표면**과 **자유 전류가 흐르는 곳**에만 있다. 또 $\nabla\cdot\mathbf{H} = -\nabla\cdot\mathbf{M} = -\chi_m\nabla\cdot\mathbf{H}$ 이므로 매질 속에서는 $\nabla\cdot\mathbf{H} = 0$ 이다. $\mathbf{H}$ 의 발산은 매질의 경계에만 숨어 있다.
+$\chi_m$ 이 일정한 매질에서는 $\mathbf{J}_b = \nabla\times\mathbf{M} = \chi_m\nabla\times\mathbf{H} = \chi_m\mathbf{J}_f$ 이다. 또 $\nabla\cdot\mathbf{H} = -\nabla\cdot\mathbf{M} = -\chi_m\nabla\cdot\mathbf{H}$ 이므로 매질 속에서는 $\nabla\cdot\mathbf{H} = 0$ 이다. 따라서 속박 전류와 $\mathbf{H}$ 의 발산이 있는 곳은 다음과 같다.
+
+| 곳 | 속박 전류 | $\mathbf{H}$ 의 발산 |
+|---|---|---|
+| 매질 속, 자유 전류가 흐르지 않는 곳 | 없다($\mathbf{J}_b = 0$) | 0 |
+| 매질 속, 자유 전류가 흐르는 곳 | $\mathbf{J}_b = \chi_m\mathbf{J}_f$ | 0 |
+| 매질의 경계(표면) | 표면 속박 전류 $\mathbf{K}_b$ 가 있을 수 있다 | 여기에만 숨어 있다 |
 
 #### 예제 10 — 솔레노이드와 도선을 자성 물질로 채우기
 
@@ -1004,14 +1010,6 @@ B = -\mu_0\frac{L_m}{g}H_m
 $$
 
 의 교점이다. 네오디뮴 자석의 반자기화 곡선은 거의 직선 $B \approx B_r + \mu_0H$ 이므로 교점은 $B = \dfrac{B_r}{1 + g/L_m}$ 이다. 간극에 저장되는 장의 에너지는 자석 부피당 $\lvert BH\rvert$ 에 비례하므로, 같은 간극을 만드는 데 필요한 자석의 부피는 $\lvert BH\rvert$ 가 클수록 작다. 그 최댓값 $(BH)_\text{max}$ (**최대 에너지 곱**)이 영구 자석의 성능 지표이며, 직선 반자기화 곡선에서는 $B = B_r/2$ 일 때 $(BH)_\text{max} = B_r^2/4\mu_0$ 이다.
-
-두 장치의 간극을 나란히 놓으면 이렇다(철심·자석과 간극의 단면적이 같다고 볼 때).
-
-| 견줄 것 | 간극이 있는 전자석 | 영구 자석과 간극 |
-|---|---|---|
-| $\oint\mathbf{H}\cdot d\mathbf{l}$ | $NI$ | 0 (자유 전류 없음) |
-| 간극의 $B$ | $\dfrac{\mu_0NI}{L/\mu_r + g}$ | $\dfrac{B_r}{1 + g/L_m}$ (반자기화 곡선이 $B \approx B_r + \mu_0H$ 일 때) |
-| 철심 또는 자석 속의 $\mathbf{H}$ | $\mathbf{B}$ 와 같은 방향, 크기 $\dfrac{B}{\mu_r\mu_0}$ | $\mathbf{B}$ 와 반대 방향, 크기 $\dfrac{g}{L_m}\dfrac{B}{\mu_0}$ |
 
 #### 예제 15 — 네오디뮴 자석이 만드는 간극 자기장
 

@@ -415,15 +415,6 @@ $$
 
 #### 유도 — 볼츠만 인자와 나란한 논리
 
-디딤돌 1의 논리에서 무엇이 늘어나는지 먼저 견주어 두면 유도를 따라가기 쉽다.
-
-| 계가 상태 $s$에 있을 때 | 볼츠만 인자(디딤돌 1) | 깁스 인자(여기) |
-|---|---|---|
-| 주고받는 것 | 열원과 에너지만 | 저장고와 에너지, 입자 |
-| 열원·저장고의 미시 상태 수 | $\Omega_R(U_0 - E_s)$ | $\Omega_R(U_0 - E_s,\ N_0 - N_s)$ |
-| 그 엔트로피의 1차 변화 | $-E_s/T$ | $-E_s/T + \mu N_s/T$ |
-| 확률이 비례하는 것 | $e^{-E_s/k_\mathrm{B}T}$ | $e^{-(E_s - \mu N_s)/k_\mathrm{B}T}$ |
-
 작은 계 S가 아주 큰 **저장고(reservoir)** R와 맞닿아 에너지와 입자를 함께 주고받는다고 하자. 둘을 합친 전체는 고립되어 있어 에너지 $U_0$와 입자 수 $N_0$가 일정하다. 계가 에너지 $E_s$, 입자 수 $N_s$인 미시 상태 $s$ **하나**에 있을 확률은, 그때 저장고가 가질 수 있는 미시 상태의 수에 비례한다(같은 선험 확률).
 
 $$
@@ -517,15 +508,13 @@ $$
 \boxed{\;\Phi_G = -k_\mathrm{B}T\ln\mathcal{Z} = -pV\;}, \qquad d\Phi_G = -S\,dT - p\,dV - \langle N\rangle\,d\mu
 $$
 
-바른틀에서 $F$가 하던 '다리' 노릇을 큰 바른틀에서는 $\Phi_G$가 한다. 각 퍼텐셜의 미분에서 읽는 양을 나란히 놓으면 이렇다.
+$F = -k_\mathrm{B}T\ln Z$가 $T$, $V$, $N$을 고정한 계의 '다리'였듯, $\Phi_G$는 $T$, $V$, $\mu$를 고정한 계의 다리이다. 각 퍼텐셜의 미분에서 읽는 양을 나란히 놓으면 이렇다.
 
-| | 바른틀 | 큰 바른틀 |
+| 읽는 양 | 바른틀: $F(T, V, N)$ | 큰 바른틀: $\Phi_G(T, V, \mu)$ |
 |---|---|---|
-| 고정한 변수 | $T$, $V$, $N$ | $T$, $V$, $\mu$ |
-| 다리 | $F = -k_\mathrm{B}T\ln Z$ | $\Phi_G = -k_\mathrm{B}T\ln\mathcal{Z}$ |
 | 엔트로피 | $S = -(\partial F/\partial T)_{V,N}$ | $S = -(\partial\Phi_G/\partial T)_{V,\mu}$ |
 | 압력 | $p = -(\partial F/\partial V)_{T,N}$ | $p = -(\partial\Phi_G/\partial V)_{T,\mu}$ |
-| 고정하지 않은 짝 | $\mu = (\partial F/\partial N)_{T,V}$ | $\langle N\rangle = -(\partial\Phi_G/\partial\mu)_{T,V}$ |
+| 입자 쪽 | $\mu = (\partial F/\partial N)_{T,V}$ | $\langle N\rangle = -(\partial\Phi_G/\partial\mu)_{T,V}$ |
 
 큰 바른틀에서는 오일러 정리 덕분에 상태 방정식이 한 줄로 나온다.
 
@@ -606,9 +595,7 @@ $$
 |---|---|---|---|
 | 이상 기체 | $\kappa_T = 1/p$ | 1 | 푸아송 분포(⑤)와 맞는다 |
 | 잘 눌리지 않는 액체 | 작다 | 1보다 훨씬 작다 | 같은 $\langle N\rangle$의 이상 기체보다 작다 |
-| 기체–액체 임계점 | $\kappa_T \to \infty$ | 한없이 커진다 | 밀도 요동이 거시적 크기로 자라 빛을 강하게 산란한다 |
-
-임계점의 이 산란을 임계 단백광(critical opalescence)이라 부르며, 열·통계물리학 7에서 다룬다.
+| 기체–액체 임계점 | $\kappa_T \to \infty$ | 한없이 커진다 | 밀도 요동이 거시적 크기로 자라 빛을 강하게 산란한다. 임계 단백광(critical opalescence)이라 하며 열·통계물리학 7에서 다룬다 |
 
 #### 예제 6 — 1 μm³의 공기와 물
 
