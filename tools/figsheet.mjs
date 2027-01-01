@@ -17,7 +17,7 @@ for (const it of items) {
   const [pg, fig] = it.split(':');
   let p = pages.get(pg);
   if (!p) { p = await b.newPage(); await p.setViewport({ width: 1100, height: 900, deviceScaleFactor: 1 }); await p.emulateMediaFeatures([{ name: 'prefers-color-scheme', value: theme }]); await p.goto('file://' + path.resolve(HERE, '../docs', pg + '.html'), { waitUntil: 'load' }); pages.set(pg, p); }
-  await p.evaluate(() => document.querySelectorAll('details').forEach((d) => { d.open = true; }));   // 정답·해설 안의 그림도 찍히게 펼친다
+  await p.evaluate(() => { document.querySelectorAll('details').forEach((d) => { d.open = true; }); document.querySelectorAll('.flow-btn, .resume-toast').forEach((e) => e.remove()); });   // 정답·해설 안의 그림도 찍히게 펼친다
   const el = await p.$('#fig-' + fig + ' .fig-art') || await p.$('#fig-' + fig);
   if (!el) { console.log('없음:', it); continue; }
   const f = path.join(tmp, fig + '.png');
