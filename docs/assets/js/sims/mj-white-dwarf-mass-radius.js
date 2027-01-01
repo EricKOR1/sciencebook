@@ -61,7 +61,7 @@ Sims.register('mj-white-dwarf-mass-radius', {
       var out = []; for (var i = 0; i <= 60; i++) { var s = star(Math.pow(10, -1.6 + 4.6 * i / 60), eos, mue); out.push([s.M, s.R]); }
       return (cache[key] = out);
     }
-    function Mch(mue) { return star(1e4, 'ultra', mue).M; } // 극상대론(ν = 3) 질량 = 렌–엠든 한계
+    function Mch(mue) { return star(1e4, 'ultra', mue).M; } // 극상대론(ν = 3) 질량 = 레인–엠든 한계
     // 고른 공의 전자당 평균 운동 에너지 (m_ec² 단위)
     function ekin(x) {
       if (x < 0.05) return 0.3 * x * x - 3 * Math.pow(x, 4) / 56;
