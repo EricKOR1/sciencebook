@@ -104,7 +104,7 @@ Sims.register('mj-stellar-life-hr', {
       var hr = nar ? [0, 0, w, h * 0.42] : [0, 0, w * 0.55, h * 0.74], inr = nar ? [0, h * 0.43, w, h * 0.36] : [w * 0.57, 0, w * 0.43, h * 0.74], ck = nar ? [0, h * 0.80, w, h * 0.20] : [0, h * 0.77, w, h * 0.23];
       drawHR(T, hr, o); drawIn(T, inr, o); drawClock(T, ck, o);
       rS.set(o.s.n); rT.set(o.s.t); rL.set(sig(o.L) + ' L⊙'); rR.set(sig(o.R) + ' R⊙'); rTe.set(Math.round(o.T / 10) * 10 + ' K');
-      rC.set(o.Mc < 0.02 ? '아직 작다' : o.s.c + ' 약 ' + o.Mc.toFixed(2) + ' M⊙'); rK.set(CLOCK[o.s.k]);
+      rC.set(o.Mc < 0.02 ? '아직 작다' : o.s.c + ' 약 ' + o.Mc.toFixed(o.Mc >= 1 ? 1 : 2) + ' M⊙'); rK.set(CLOCK[o.s.k] + (o.s.i === 'fe' ? '(중심핵만의 시계는 1초 안쪽)' : ''));
     }
     function drawHR(T, r, o) {
       var x0 = r[0] + 44, x1 = r[0] + r[2] - 10, y0 = r[1] + 12, y1 = r[1] + r[3] - 38, TA = 220000, TB = 2400, LA = -3.2, LB = 5.4;
