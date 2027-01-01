@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" role="img" aria-labelledby="t-astrop-2-virial-ledger d-astrop-2-virial-ledger">
+  <title id="t-astrop-2-virial-ledger">그림 천문·천체물리학 2-7 비리얼 정리로 본 에너지 장부</title>
+  <desc id="d-astrop-2-virial-ledger">막대의 단위는 임의이다. 평형인 두 상태에서는 운동 에너지가 전체 에너지의 부호를 바꾼 값과 같다. 빛으로 에너지를 잃고 오그라들면 운동 에너지는 오히려 커진다. 오른쪽처럼 전체 에너지가 양이면 관성 모멘트의 이계 미분이 늘 양이어서 계가 흩어진다.</desc>
+  <defs><pattern id="astrop-2-virial-ledger-hk" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" style="fill:none;stroke:var(--fig-blue);stroke-width:1.1"/></pattern><pattern id="astrop-2-virial-ledger-hg" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="6" style="fill:none;stroke:var(--fig-red);stroke-width:1.1"/></pattern><marker id="astrop-2-virial-ledger-ah-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.8 L10,5 L0,9.2 Z" style="fill:var(--fig-amber);stroke:none"/></marker></defs>
+  <line x1="50.00" y1="230.00" x2="700.00" y2="230.00" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4"/>
+  <text x="44.00" y="235.00" text-anchor="end" style="font-size:13px;fill:var(--fig-ink)">0</text>
+  <line x1="46.00" y1="386.00" x2="50.00" y2="386.00" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="42.00" y="390.00" text-anchor="end" style="font-size:12px;fill:var(--fig-ink)">−3</text>
+  <line x1="46.00" y1="334.00" x2="50.00" y2="334.00" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="42.00" y="338.00" text-anchor="end" style="font-size:12px;fill:var(--fig-ink)">−2</text>
+  <line x1="46.00" y1="282.00" x2="50.00" y2="282.00" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="42.00" y="286.00" text-anchor="end" style="font-size:12px;fill:var(--fig-ink)">−1</text>
+  <line x1="46.00" y1="178.00" x2="50.00" y2="178.00" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="42.00" y="182.00" text-anchor="end" style="font-size:12px;fill:var(--fig-ink)">1</text>
+  <line x1="46.00" y1="126.00" x2="50.00" y2="126.00" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="42.00" y="130.00" text-anchor="end" style="font-size:12px;fill:var(--fig-ink)">2</text>
+  <line x1="50.00" y1="84.00" x2="50.00" y2="401.60" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="16.00" y="230.00" text-anchor="middle" transform="rotate(-90 16.00 230.00)" style="font-size:13px;fill:var(--fig-ink)">에너지(임의 단위)</text>
+  <text x="154.00" y="38.00" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:600">평형</text>
+  <rect x="78.00" y="178.00" width="40.00" height="52.00" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6"/>
+  <rect x="78.00" y="178.00" width="40.00" height="52.00" style="fill:url(#astrop-2-virial-ledger-hk);stroke:none"/>
+  <!-- bar 1 E_{K} 1 -->
+  <text x="98.00" y="171.00" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:600;paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">+1</text>
+  <text x="98.00" y="248.00" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">E<tspan dy="3.9" style="font-size:10.4px">K</tspan></text>
+  <rect x="132.00" y="230.00" width="40.00" height="104.00" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.6"/>
+  <rect x="132.00" y="230.00" width="40.00" height="104.00" style="fill:url(#astrop-2-virial-ledger-hg);stroke:none"/>
+  <!-- bar 1 E_{G} -2 -->
+  <text x="152.00" y="352.00" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:600;paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">−2</text>
+  <text x="152.00" y="223.00" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">E<tspan dy="3.9" style="font-size:10.4px">G</tspan></text>
+  <rect x="186.00" y="230.00" width="40.00" height="52.00" style="fill:var(--fig-soft-violet);stroke:var(--fig-ink);stroke-width:1.6"/>
+  <!-- bar 1 E -1 -->
+  <text x="206.00" y="300.00" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:600;paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">−1</text>
+  <text x="206.00" y="223.00" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">E</text>
+  <text x="376.00" y="38.00" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:600">에너지를 잃고 오그라든 뒤</text>
+  <rect x="300.00" y="152.00" width="40.00" height="78.00" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6"/>
+  <rect x="300.00" y="152.00" width="40.00" height="78.00" style="fill:url(#astrop-2-virial-ledger-hk);stroke:none"/>
+  <!-- bar 2 E_{K} 1.5 -->
+  <text x="320.00" y="145.00" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:600;paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">+1.5</text>
+  <text x="320.00" y="248.00" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">E<tspan dy="3.9" style="font-size:10.4px">K</tspan></text>
+  <rect x="354.00" y="230.00" width="40.00" height="156.00" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.6"/>
+  <rect x="354.00" y="230.00" width="40.00" height="156.00" style="fill:url(#astrop-2-virial-ledger-hg);stroke:none"/>
+  <!-- bar 2 E_{G} -3 -->
+  <text x="374.00" y="404.00" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:600;paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">−3</text>
+  <text x="374.00" y="223.00" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">E<tspan dy="3.9" style="font-size:10.4px">G</tspan></text>
+  <rect x="408.00" y="230.00" width="40.00" height="78.00" style="fill:var(--fig-soft-violet);stroke:var(--fig-ink);stroke-width:1.6"/>
+  <!-- bar 2 E -1.5 -->
+  <text x="428.00" y="326.00" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:600;paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">−1.5</text>
+  <text x="428.00" y="223.00" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">E</text>
+  <text x="598.00" y="38.00" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:600">묶이지 않음</text>
+  <rect x="522.00" y="100.00" width="40.00" height="130.00" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6"/>
+  <rect x="522.00" y="100.00" width="40.00" height="130.00" style="fill:url(#astrop-2-virial-ledger-hk);stroke:none"/>
+  <!-- bar 3 E_{K} 2.5 -->
+  <text x="542.00" y="93.00" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:600;paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">+2.5</text>
+  <text x="542.00" y="248.00" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">E<tspan dy="3.9" style="font-size:10.4px">K</tspan></text>
+  <rect x="576.00" y="230.00" width="40.00" height="104.00" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.6"/>
+  <rect x="576.00" y="230.00" width="40.00" height="104.00" style="fill:url(#astrop-2-virial-ledger-hg);stroke:none"/>
+  <!-- bar 3 E_{G} -2 -->
+  <text x="596.00" y="352.00" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:600;paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">−2</text>
+  <text x="596.00" y="223.00" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">E<tspan dy="3.9" style="font-size:10.4px">G</tspan></text>
+  <rect x="630.00" y="204.00" width="40.00" height="26.00" style="fill:var(--fig-soft-violet);stroke:var(--fig-ink);stroke-width:1.6"/>
+  <!-- bar 3 E 0.5 -->
+  <text x="650.00" y="197.00" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:600;paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">+0.5</text>
+  <text x="650.00" y="248.00" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">E</text>
+  <line x1="190.00" y1="426.00" x2="345.00" y2="426.00" marker-end="url(#astrop-2-virial-ledger-ah-amber)" style="fill:none;stroke:var(--fig-amber);stroke-width:2.2"/>
+  <text x="267.00" y="448.00" text-anchor="middle" style="font-size:13.5px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">빛으로 나간 에너지 0.5</text>
+  <text x="267.00" y="468.00" text-anchor="middle" style="font-size:13.5px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">E<tspan dy="3.8" style="font-size:10.0px">K</tspan><tspan dy="-3.8"> 증가 0.5</tspan></text>
+  <text x="153.00" y="431.00" text-anchor="middle" style="font-size:13.5px;fill:var(--fig-ink)">평형</text>
+  <text x="378.00" y="431.00" text-anchor="middle" style="font-size:13.5px;fill:var(--fig-ink)">그 뒤</text>
+  <text x="598.00" y="398.00" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:600;paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">½Ï &gt; 0, 흩어진다</text>
+  <line x1="560.00" y1="412.00" x2="520.00" y2="428.00" marker-end="url(#astrop-2-virial-ledger-ah-amber)" style="fill:none;stroke:var(--fig-amber);stroke-width:2"/>
+  <line x1="636.00" y1="412.00" x2="676.00" y2="428.00" marker-end="url(#astrop-2-virial-ledger-ah-amber)" style="fill:none;stroke:var(--fig-amber);stroke-width:2"/>
+</svg>

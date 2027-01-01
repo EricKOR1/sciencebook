@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" role="img" aria-labelledby="t-astrop-4-hydrostatic-shell d-astrop-4-hydrostatic-shell">
+<title id="t-astrop-4-hydrostatic-shell">그림 천문·천체물리학 4-1 별 속 한 조각을 받치는 힘</title>
+<desc id="d-astrop-4-hydrostatic-shell">왼쪽은 별의 단면과 그 안의 얇은 껍질, 오른쪽은 껍질에서 떼어 낸 조각을 크게 그린 것이다. 조각의 위쪽이 별의 바깥쪽이다. 아랫면을 미는 힘의 크기는 윗면을 미는 힘과 중력을 더한 것과 같다. 껍질의 두께와 조각의 크기는 비례가 아니다.</desc>
+<defs><marker id="astrop-4-hydrostatic-shell-ar-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--fig-blue)"/></marker><marker id="astrop-4-hydrostatic-shell-ar-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--fig-ink)"/></marker><marker id="astrop-4-hydrostatic-shell-ar-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--fig-muted)"/></marker><marker id="astrop-4-hydrostatic-shell-ar-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--fig-red)"/></marker></defs>
+<circle cx="185" cy="215" r="165" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:2"/>
+<circle data-k="r1" cx="185" cy="215" r="112" style="fill:var(--fig-soft-amber);stroke:var(--fig-ink);stroke-width:1.4"/>
+<circle data-k="r0" cx="185" cy="215" r="90" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.4"/>
+<path d="M199.08 126.11L196.53 125.74L193.98 125.45L191.42 125.23L188.85 125.08L186.29 125.01L183.71 125.01L181.15 125.08L178.58 125.23L176.02 125.45L173.47 125.74L170.92 126.11L167.48 104.38L170.65 103.92L173.82 103.56L177.01 103.29L180.2 103.1L183.4 103.01L186.6 103.01L189.8 103.1L192.99 103.29L196.18 103.56L199.35 103.92L202.52 104.38Z" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:2;stroke-linejoin:round"/>
+<circle cx="185" cy="215" r="3" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1.8"/>
+<text x="175" y="220" text-anchor="end" style="font-size:13px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-panel);stroke-width:4px;stroke-linejoin:round">중심 O</text>
+<path d="M185 215L269.57 184.22" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2;stroke-linejoin:round" marker-end="url(#astrop-4-hydrostatic-shell-ar-ink)"/>
+<text x="229" y="211" text-anchor="start" style="font-size:14px;fill:var(--fig-ink);font-weight:700;paint-order:stroke;stroke:var(--fig-panel);stroke-width:4px;stroke-linejoin:round">r</text>
+<path d="M185 215L273.26 283.95" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2;stroke-linejoin:round" marker-end="url(#astrop-4-hydrostatic-shell-ar-ink)"/>
+<text x="223" y="265" text-anchor="end" style="font-size:13px;fill:var(--fig-ink);font-weight:700;paint-order:stroke;stroke:var(--fig-panel);stroke-width:4px;stroke-linejoin:round">r + dr</text>
+<text x="185" y="169" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);font-weight:700;paint-order:stroke;stroke:var(--fig-panel);stroke-width:4px;stroke-linejoin:round">m(r): 당기는 질량</text>
+<text x="185" y="354" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);font-weight:700;paint-order:stroke;stroke:var(--fig-panel);stroke-width:4px;stroke-linejoin:round">바깥 껍질: 알짜 인력 0</text>
+<text x="185" y="401" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">별의 표면 r = R</text>
+<path d="M202.52 104.38L430 170" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-linejoin:round;stroke-dasharray:4 4"/>
+<path d="M199.08 126.11L430 256" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-linejoin:round;stroke-dasharray:4 4"/>
+<rect x="430" y="170" width="110" height="86" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:2"/>
+<path data-k="Pin" d="M485 361L485 256" style="fill:none;stroke:var(--fig-blue);stroke-width:4;stroke-linejoin:round" marker-end="url(#astrop-4-hydrostatic-shell-ar-blue)"/>
+<path data-k="Pout" d="M485 107L485 170" style="fill:none;stroke:var(--fig-blue);stroke-width:4;stroke-linejoin:round" marker-end="url(#astrop-4-hydrostatic-shell-ar-blue)"/>
+<path data-k="grav" d="M485 209L485 251" style="fill:none;stroke:var(--fig-red);stroke-width:4;stroke-linejoin:round" marker-end="url(#astrop-4-hydrostatic-shell-ar-red)"/>
+<text x="499" y="136" text-anchor="start" style="font-size:14px;fill:var(--fig-ink);font-weight:700;paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">P(r + dr) dA</text>
+<text x="499" y="154" text-anchor="start" style="font-size:13px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">(안쪽으로)</text>
+<text x="499" y="318" text-anchor="start" style="font-size:14px;fill:var(--fig-ink);font-weight:700;paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">P(r) dA</text>
+<text x="499" y="336" text-anchor="start" style="font-size:13px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">(바깥쪽으로)</text>
+<text x="584" y="228" text-anchor="start" style="font-size:14px;fill:var(--fig-ink);font-weight:700;paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">중력</text>
+<text x="584" y="248" text-anchor="start" style="font-size:13px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">Gmρ dA dr / r<tspan dy="-5" style="font-size:75%">2</tspan><tspan dy="5"></tspan></text>
+<path d="M580 223L490 223" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-linejoin:round"/>
+<text x="546" y="188" text-anchor="start" style="font-size:12.5px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">윗면과 아랫면의 넓이 dA</text>
+<path d="M420 170L420 256" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2;stroke-linejoin:round" marker-end="url(#astrop-4-hydrostatic-shell-ar-ink)" marker-start="url(#astrop-4-hydrostatic-shell-ar-ink)"/>
+<text x="414" y="229" text-anchor="end" style="font-size:14px;fill:var(--fig-ink);font-weight:700;paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">dr</text>
+<path d="M372 118L372 62" style="fill:none;stroke:var(--fig-muted);stroke-width:1.5;stroke-linejoin:round" marker-end="url(#astrop-4-hydrostatic-shell-ar-muted)"/>
+<text x="372" y="50" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">바깥쪽</text>
+</svg>
