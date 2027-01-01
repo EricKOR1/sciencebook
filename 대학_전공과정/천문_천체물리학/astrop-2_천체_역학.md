@@ -1,5 +1,5 @@
 # 천문·천체물리학 2. 천체 역학 — 움직임을 읽어 질량을 재고, 궤도의 앞날을 가늠한다
-<!-- prev: cmech-4, cmech-5, uearth-10 -->
+<!-- prev: cmech-4, cmech-5, cmech-6, uearth-10 -->
 <!-- next: astrop-3 -->
 
 > [!NOTE]
