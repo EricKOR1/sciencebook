@@ -58,7 +58,7 @@ Sims.register('mj-dust-drift-trap', {
       P.forEach(function (p) { if (p.d) return; /* 지나온 길: 그려 보인 공전과 실제 미끄러짐으로 잇는다 */
         var q = [], rr = p.r, a = p.a, tau = 0.05, yr = tau * Math.pow(10, st.lv), dr; for (i = 0; i < 7; i++) { q.push([cx + rr * k * Math.cos(a), cy - rr * k * Math.sin(a)]); dr = vt(Math.min(rr, RMAX)) * yr; dr = Math.max(-1, Math.min(1, dr)); rr = Math.min(RMAX, rr + dr); a -= Math.min(spin(rr), 6) * tau; }
         ln(q, T.figAmber, 1); circle(q[0][0], q[0][1], 2.4, T.figAmber, T.figInk, 0.7); });
-      circle(cx, cy, 6, T.figAmber, T.figInk, 1.4); tx('별', cx, cy + 15, 'center', false, 11);
+      circle(cx, cy, 6, T.figAmber, T.figInk, 1.4); tx('별', cx, cy - 15, 'center', false, 11);
       [10, 30, 50].forEach(function (r) { tx(r + ' AU', cx + r * k * 0.707 - (r === 50 ? 4 : 0), cy + r * k * 0.707, 'center', false, 11); });
       if (st.bump) tx('압력 봉우리', cx, cy - 30 * k, 'center', true, 12);
       ctx.beginPath(); ctx.arc(cx, cy, R + 6, -0.25, -0.6, true); ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.6; ctx.stroke(); var ax = cx + (R + 6) * Math.cos(0.6), ay = cy - (R + 6) * Math.sin(0.6), an = -0.6 - Math.PI / 2;
@@ -75,7 +75,7 @@ Sims.register('mj-dust-drift-trap', {
       ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.2; ctx.strokeRect(L, t0, Rr - L, b0 - t0);
       var v = vin(st.r0, size()); circle(X(st.ls), Y(Math.abs(v)), 6, T.figPanel, T.figInk, 2.4); 
       var S = stokes(st.r0, size()), still = Math.abs(W) < 0.5;
-      oS.set(S.toPrecision(2)); oV.set((Math.abs(v) < 0.005 ? '0' : Math.abs(v) < 0.1 ? Math.abs(v).toFixed(3) : Math.abs(v).toPrecision(2)) + ' m/s' + (still ? '' : out ? ' (바깥쪽)' : ' (안쪽)'));
+      oS.set(S >= 100 ? String(+S.toPrecision(2)) : S.toPrecision(2)); oV.set((still ? '0' : Math.abs(v) < 0.1 ? String(+Math.abs(v).toPrecision(2)) : Math.abs(v).toPrecision(2)) + ' m/s' + (still ? '' : out ? ' (바깥쪽)' : ' (안쪽)'));
       oT.set(still || out ? '가지 않는다' : '약 ' + num(st.r0 * AU / v / YR) + '년'); oP.set(num(time) + '년'); oF.set(fallen + ' / ' + N);
     }
     api.onResize(draw); build(); sow(); for (var z = 0; z < 10; z++) advance(0.1); draw();
