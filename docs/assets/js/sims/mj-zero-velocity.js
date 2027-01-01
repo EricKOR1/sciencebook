@@ -142,7 +142,7 @@
         }
         var e = rot(S.s[0], S.s[1], S.t); if (!st0) ctx.lineTo(e[0], e[1]); ctx.stroke();
         var c1 = rot(-b, 0, S.t), c2 = rot(1 - b, 0, S.t); dot(c1[0], c1[1], 5, T.figAmber, T); dot(c2[0], c2[1], 4, T.figAmber, T); dot(e[0], e[1], 3.5, T.figBlue, T);
-        ctx.restore(); ctx.strokeStyle = T.figLine; ctx.strokeRect(q.x, q.y, q.s, q.s);
+        ctx.restore(); ctx.strokeStyle = T.figLine; ctx.lineWidth = 1; ctx.strokeRect(q.x, q.y, q.s, q.s);
         ['빗금: 갈 수 없는 영역', '○ 와 화살표: 출발점과 속도', '공전: 반시계 방향', S.end ? '상태: ' + S.end : ''].forEach(function (s, n) { text(s, L.tx.x, L.tx.y + n * 19, n === 3 ? T.figRed : T.figMuted, 'left', (n === 3 ? '600 ' : '') + '12px ' + fb); });
         var ph = LP.map(function (p) { return Phi(p[0], p[1], b); });
         rC.set(sgn(S.c0, 3)); rE.set(S.t === 0 ? '–' : S.err < 1e-15 ? '0' : S.err.toExponential(0).replace(/e([-+])(\d+)/, function (z, m, d) { return ' × 10' + (m === '-' ? '⁻' : '') + d.replace(/\d/g, function (k) { return '⁰¹²³⁴⁵⁶⁷⁸⁹'[k]; }); }));

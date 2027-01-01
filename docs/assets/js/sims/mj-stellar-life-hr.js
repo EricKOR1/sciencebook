@@ -118,7 +118,7 @@ Sims.register('mj-stellar-life-hr', {
       if (st.lines) [0.01, 1, 100].forEach(function (R) {
         ctx.setLineDash([2, 4]); ctx.strokeStyle = T.figMuted; ctx.lineWidth = 1; ctx.beginPath();
         [TA, TB].forEach(function (t, i) { ctx[i ? 'lineTo' : 'moveTo'](X(t), Y(R * R * Math.pow(t / TSUN, 4))); }); ctx.stroke(); ctx.setLineDash([]);
-        var tl = R === 0.01 ? 45000 : R === 1 ? 20000 : 4300, l = R * R * Math.pow(tl / TSUN, 4); txt(T, R + ' R⊙', X(tl) + 5, Y(l) - 5, { z: 11, c: T.figMuted, h: 1 });
+        var tl = R === 0.01 ? 45000 : R === 1 ? 20000 : 5600, l = R * R * Math.pow(tl / TSUN, 4); txt(T, R + ' R⊙', X(tl) + (R === 100 ? -6 : 5), Y(l) + (R === 100 ? 4 : -5), { a: R === 100 ? 'right' : 'left', z: 11, c: T.figMuted, h: 1 });
       });
       // 영년 주계열
       var Z = [[3250, 0.005], [3450, 0.011], [3800, 0.04], [5000, 0.27], [5600, 0.70], [7100, 4.7], [8900, 16], [12200, 80], [17000, 550], [24800, 4000], [30700, 20000], [37500, 80000]];
@@ -165,7 +165,7 @@ Sims.register('mj-stellar-life-hr', {
     function drawClock(T, r, o) {
       var nar = r[2] < 560, x0 = r[0] + (nar ? 8 : 12), x1 = r[0] + r[2] - 12, top = r[1] + 16, rows = [['동역학 t_dyn', o.dyn, fmtS(o.dyn), 0], ['열 t_KH', o.kh * YR, fmtYr(o.kh), 1], ['핵 t_nuc', o.nuc * YR, o.s.wd ? '연료 없음' : fmtYr(o.nuc), 2]], bx = x0 + (nar ? 84 : 96), X = function (s) { return bx + Math.log10(Math.max(s, 1)) / 19.5 * (x1 - bx - 84); }, dh = (r[3] - 42) / 3;
       var act = o.s.k === 4 ? 2 : o.s.k;
-      [[1, '1초'], [3600, '1시간'], [YR, '1년'], [1e4 * YR, '1만 년'], [1e8 * YR, '1억 년'], [1e12 * YR, '1조 년']].forEach(function (t) { var x = X(t[0]); ctx.strokeStyle = T.figLine; ctx.globalAlpha = 0.6; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(x, top - 6); ctx.lineTo(x, top + 3 * dh); ctx.stroke(); ctx.globalAlpha = 1; txt(T, t[1], x, top + 3 * dh + 14, { a: 'center', z: 11, c: T.figMuted }); });
+      [[1, '1초'], [3600, '1시간'], [YR, '1년'], [1e4 * YR, '1만 년'], [1e8 * YR, '1억 년'], [1e12 * YR, '1조 년']].filter(function (t, i) { return !nar || i % 2 === 0 || i === 5; }).filter(function (t, i) { return !nar || i !== 2; }).forEach(function (t) { var x = X(t[0]); ctx.strokeStyle = T.figLine; ctx.globalAlpha = 0.6; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(x, top - 6); ctx.lineTo(x, top + 3 * dh); ctx.stroke(); ctx.globalAlpha = 1; txt(T, t[1], x, top + 3 * dh + 14, { a: 'center', z: 11, c: T.figMuted }); });
       rows.forEach(function (q, i) {
         var y = top + i * dh, on = act === q[3] || (act === 3 && i === 2); txt(T, (on ? '▶ ' : '') + q[0], x0, y + dh * 0.5 + 2, { b: on, z: 12 });
         if (!(i === 2 && o.s.wd)) { var x = X(q[1]); ctx.fillStyle = on ? T.figSoftAmber : T.figSoftBlue; ctx.strokeStyle = on ? T.figAmber : T.figBlue; ctx.lineWidth = on ? 2 : 1; ctx.beginPath(); ctx.rect(bx, y + 2, Math.max(2, x - bx), dh - 8); ctx.fill(); ctx.stroke(); txt(T, q[2], x + 6, y + dh * 0.5 + 2, { b: on, h: 1 }); } else txt(T, q[2], bx + 6, y + dh * 0.5 + 2);

@@ -35,7 +35,7 @@ Sims.register('mj-cluster-age-fit', {
       }
       return o;
     }
-    var cache = {};
+    var cache = {}, cn = 0;
     // 등연령선: 아래(영년 주계열) + 꺾임(arc) + 위(up)
     function iso(age) {
       var key = age.toFixed(4); if (cache[key]) return cache[key];
@@ -44,8 +44,11 @@ Sims.register('mj-cluster-age-fit', {
       var b = [[cs, ms], [cs - sl * 0.6, ms - 0.6], [c, m + 0.55], [c, m]];
       for (i = 0; i <= 24; i++) { var t = i / 24, s = 1 - t, w = [s * s * s, 3 * s * s * t, 3 * s * t * t, t * t * t]; arc.push([Math.max(c, b.reduce(function (q, e, j) { return q + w[j] * e[0]; }, 0)), b.reduce(function (q, e, j) { return q + w[j] * e[1]; }, 0)]); }
       var up = crom([[c, m + 0.35]].concat(K.p.slice(0, 6)), 16).map(function (q) { return [Math.max(c, q[0]), q[1]]; });
-      var r = { K: K, low: low, arc: arc, up: up, Ms: interp(ms, 1, 2), c: c, mv: m };
-      if (Object.keys(cache).length > 400) cache = {};
+      // 질량을 매긴다: 영년 주계열의 제자리에서 붉고 밝은 쪽으로 옮겨 온 만큼을 되돌려 읽는다
+      var near = arc.concat(up.slice(1, 17)), sh = K.p[1][0] - interp(K.m, 2, 0), nm = [], big = 0;
+      near.forEach(function (q, j) { var f = j / (near.length - 1); big = Math.max(big, interp(q[0] - f * f * sh, 0, 2)); nm.push(big); });
+      var r = { near: near, nm: nm, K: K, low: low, arc: arc, up: up, Ms: interp(ms, 1, 2), c: c, mv: m };
+      if (++cn > 4000) { cache = {}; cn = 0; }
       return (cache[key] = r);
     }
     function pick(P, f) { f = Math.max(0, Math.min(1, f)) * (P.length - 1); var i = Math.min(P.length - 2, Math.floor(f)), g = f - i; return [P[i][0] + g * (P[i + 1][0] - P[i][0]), P[i][1] + g * (P[i + 1][1] - P[i][1])]; }
@@ -54,14 +57,13 @@ Sims.register('mj-cluster-age-fit', {
     function star(M, age, clump) {
       var I = iso(age), mt = I.K.m;
       if (M <= I.Ms) return [interp(M, 2, 0), interp(M, 2, 1)];
-      var near = I.arc.concat(I.up.slice(1, 17));
-      if (M <= mt) return pick(near, (M - I.Ms) / (mt - I.Ms));
+      if (M <= mt) { for (var j = 1; j < I.nm.length - 1; j++) if (I.nm[j] >= M) break; var g0 = I.nm[j - 1], g1 = I.nm[j]; return pick(I.near, (j - 1 + (g1 > g0 ? Math.max(0, Math.min(1, (M - g0) / (g1 - g0))) : 1)) / (I.near.length - 1)); }
       var f = (M / mt - 1) / EV; if (f > 1) return null;
       var gi = I.up.slice(16);
       if (clump !== undefined && f > 0.72) return [I.K.p[6][0] + 0.03 * clump, I.K.p[6][1] + 0.12 * clump];
       var young = age < 6 ? Math.max(0, 1 - age / 6) : 0;                       // 젊으면 간극을 빨리 지난다
       var s = clump !== undefined ? f / 0.72 : f, gf = 1 - Math.pow(1 - s, 1.0 - 0.45 * young);
-      return pick(gi, young && clump !== undefined ? 0.45 * young + (1 - 0.45 * young) * gf : Math.pow(s, 1.15));
+      return pick(gi, young && clump !== undefined ? 0.66 * young + (1 - 0.66 * young) * gf : Math.pow(s, 1.15));
     }
     function rng(seed) { var a = seed >>> 0; return function () { a = (a + 0x6D2B79F5) >>> 0; var t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
     function makeStars(seed) {
@@ -109,7 +111,7 @@ Sims.register('mj-cluster-age-fit', {
       line(ZC, T.figMuted, 1.3, [5, 4]);
       var I = iso(st.age), tx = X(I.c + ex), ty = Y(I.mv + ey);
       if (st.track) {
-        var P = [], now = star(st.tm, st.age); for (i = 0; i <= 500; i++) { p = star(st.tm, 0.3 * Math.pow(130 / 0.3, i / 500)); if (!p) break; P.push(p); }
+        var P = [], now = star(st.tm, st.age); for (i = 0; i <= 3000; i++) { p = star(st.tm, 0.3 * Math.pow(130 / 0.3, i / 3000)); if (!p) break; P.push(p); }
         line(P, T.figRed, 2.4); txt(T, '질량 ' + st.tm.toFixed(2) + ' M⊙ 별 하나가 지나는 자취', x1 - 8, y0 + 18, { a: 'right', b: 1, h: 1 });
         if (now) { ctx.beginPath(); ctx.rect(X(now[0] + ex) - 6, Y(now[1] + ey) - 6, 12, 12); ctx.fillStyle = T.figPanel; ctx.fill(); ctx.strokeStyle = T.figRed; ctx.lineWidth = 2.5; ctx.stroke(); }
         txt(T, now ? '네모 — 나이 ' + fa(st.age) + '일 때의 자리' : '나이 ' + fa(st.age) + ' — 이 별은 이미 떠났다', x1 - 8, y0 + 35, { a: 'right', h: 1 });
