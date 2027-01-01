@@ -1,7 +1,7 @@
 /* 천문·천체물리학 5: 별의 일생 — H–R도의 자취, 속의 단면, 세 시계 */
 Sims.register('mj-stellar-life-hr', {
   title: '별의 일생 — H–R도와 속, 그리고 세 시계',
-  caption: '질량을 고르고 진행 막대를 밀어 보자. 왼쪽 H–R도는 왼쪽이 뜨겁고 위가 밝다. 중심핵이 수축할 때 별이 어느 쪽으로 가는지, 그때 어느 시계로 가고 있는지를 함께 본다. 막대는 단계마다 같은 길이를 주었으므로 실제 시간에 비례하지 않는다. 태양질량 1 의 자취는 본문 표의 점을 이었고, 5 와 15 의 자취는 본문의 값(수명, 광도, 마지막 질량)에 맞춘 모식이다. 단면의 층 두께도 비례가 아니다. 반지름은 광도와 유효 온도에서, 세 시계는 본문의 식에서 셈한다. 핵 시계는 지금의 질량 10 % 가 수소로 탄다고 본 눈금이라 실제로 남은 시간이 아니다. 15 태양질량 별의 질량 손실은 넣지 않았다.',
+  caption: '질량을 고르고 진행 막대를 밀어 보자. 왼쪽 H–R도는 왼쪽이 뜨겁고 위가 밝다. 중심핵이 수축할 때 별이 어느 쪽으로 가는지, 그때 어느 시계로 가고 있는지를 함께 본다. 막대는 단계마다 같은 길이를 주었으므로 실제 시간에 비례하지 않는다. 태양질량 1 의 자취는 본문 표의 점을 이었고 그 사이의 모양은 모식이다. 5 와 15 의 자취는 본문의 값(수명, 광도, 마지막 질량)에 맞춘 모식이며, 본문에 없는 단계의 길이는 대략의 대표값이다. 중심핵 질량도 표와 식에 없는 구간은 어림이고, 적색 거성 가지에서는 본문의 광도식을 거꾸로 풀어 얻는다(태양질량의 0.2 아래는 식의 범위를 벗어난 어림). 단면의 층 두께도 비례가 아니다. 반지름은 광도와 유효 온도에서, 세 시계는 본문의 식에서 셈한다. 핵 시계는 지금의 질량 10 % 가 수소로 탄다고 본 눈금이라 실제로 남은 시간이 아니다. 15 태양질량 별의 질량 손실은 넣지 않았다.',
   init: function (api) {
     var TSUN = 5772, YR = 3.156e7;
     function radius(L, T) { return Math.sqrt(L) * Math.pow(TSUN / T, 2); }
@@ -163,7 +163,7 @@ Sims.register('mj-stellar-life-hr', {
       ctx.fillStyle = c; ctx.beginPath(); ctx.moveTo(ex + 5 * Math.cos(t), ey + 5 * Math.sin(t)); ctx.lineTo(ex + 4 * Math.cos(t + 2.3), ey + 4 * Math.sin(t + 2.3)); ctx.lineTo(ex + 4 * Math.cos(t - 2.3), ey + 4 * Math.sin(t - 2.3)); ctx.fill();
     }
     function drawClock(T, r, o) {
-      var nar = r[2] < 560, x0 = r[0] + (nar ? 8 : 12), x1 = r[0] + r[2] - 12, top = r[1] + 16, rows = [['동역학 t_dyn', o.dyn, fmtS(o.dyn), 0], ['열 t_KH', o.kh * YR, fmtYr(o.kh), 1], ['핵 t_nuc', o.nuc * YR, o.s.wd ? '연료 없음' : fmtYr(o.nuc), 2]], bx = x0 + (nar ? 84 : 96), X = function (s) { return bx + Math.log10(Math.max(s, 1)) / 19.5 * (x1 - bx - 84); }, dh = (r[3] - 42) / 3;
+      var nar = r[2] < 560, x0 = r[0] + (nar ? 8 : 12), x1 = r[0] + r[2] - 12, top = r[1] + 16, rows = [['동역학 t_dyn', o.dyn, fmtS(o.dyn) + (o.s.i === 'fe' ? ' (별 전체)' : ''), 0], ['열 t_KH', o.kh * YR, fmtYr(o.kh), 1], ['핵 t_nuc', o.nuc * YR, o.s.wd ? '연료 없음' : fmtYr(o.nuc) + (/^(he|agb|c|adv|fe)$/.test(o.s.i) ? ' (수소로 셈)' : ''), 2]], bx = x0 + (nar ? 84 : 96), X = function (s) { return bx + Math.log10(Math.max(s, 1)) / 19.5 * (x1 - bx - 84); }, dh = (r[3] - 42) / 3;
       var act = o.s.k >= 4 ? 2 : o.s.k;
       [[1, '1초'], [3600, '1시간'], [YR, '1년'], [1e4 * YR, '1만 년'], [1e8 * YR, '1억 년'], [1e12 * YR, '1조 년']].filter(function (t, i) { return !nar || i % 2 === 0 || i === 5; }).filter(function (t, i) { return !nar || i !== 2; }).forEach(function (t) { var x = X(t[0]); ctx.strokeStyle = T.figLine; ctx.globalAlpha = 0.6; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(x, top - 6); ctx.lineTo(x, top + 3 * dh); ctx.stroke(); ctx.globalAlpha = 1; txt(T, t[1], x, top + 3 * dh + 14, { a: 'center', z: 11, c: T.figMuted }); });
       rows.forEach(function (q, i) {
