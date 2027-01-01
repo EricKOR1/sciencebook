@@ -253,7 +253,14 @@ $$
 
 #### 바깥 곱, 투영 연산자, 완전성 관계
 
-켓 뒤에 브라를 붙인 $\lvert a\rangle\langle b\rvert$ 를 **바깥 곱**(outer product)이라 한다. 이것은 숫자가 아니라 연산자이다: $(\lvert a\rangle\langle b\rvert)\lvert\psi\rangle=\lvert a\rangle\,\langle b\vert\psi\rangle$. 특히 정규화된 켓으로 만든 $\hat P_n=\lvert n\rangle\langle n\rvert$ 은 $\lvert n\rangle$ 방향으로의 **투영 연산자**이다. $\hat P_n^2=\hat P_n$ (두 번 투영해도 같다), $\hat P_n^\dagger=\hat P_n$ 이다.
+켓 뒤에 브라를 붙인 $\lvert a\rangle\langle b\rvert$ 를 **바깥 곱**(outer product)이라 한다. 이것은 숫자가 아니라 연산자이다: $(\lvert a\rangle\langle b\rvert)\lvert\psi\rangle=\lvert a\rangle\,\langle b\vert\psi\rangle$. 특히 정규화된 켓으로 만든 $\hat P_n=\lvert n\rangle\langle n\rvert$ 은 $\lvert n\rangle$ 방향으로의 **투영 연산자**이다. $\hat P_n^2=\hat P_n$ (두 번 투영해도 같다), $\hat P_n^\dagger=\hat P_n$ 이다. 정규 직교 기저 하나를 정해 놓고 디랙 기호를 행렬로 읽으면 이렇다.
+
+| 기호 | 기저에서의 모습 | 무엇인가 |
+|---|---|---|
+| $\lvert\psi\rangle$ | 성분 $c_n$ 을 세운 열벡터 | 켓 |
+| $\langle\phi\rvert$ | 켤레 $b_n^*$ 를 눕힌 행벡터 | 브라 |
+| $\langle\phi\vert\psi\rangle$ | 행 × 열 $=\sum_nb_n^*c_n$ | 숫자 |
+| $\lvert\psi\rangle\langle\phi\rvert$ | 열 × 행, $(m,n)$ 원소가 $c_mb_n^*$ | 연산자 |
 
 전개식 $\lvert\psi\rangle=\sum_n\lvert n\rangle\langle n\vert\psi\rangle$ 은 모든 $\lvert\psi\rangle$ 에 대해 성립하므로 연산자 등식으로 쓸 수 있다.
 
@@ -264,7 +271,14 @@ $$
 > $$
 > 기저의 투영 연산자를 모두 더하면 단위 연산자이다. 어떤 식 한가운데에든 $\hat 1$ 을 끼워 넣을 수 있으므로, 이 한 줄이 디랙 표기 계산의 거의 모든 기술이다.
 
-예를 들어 $\langle\phi\vert\psi\rangle=\langle\phi\vert\hat 1\vert\psi\rangle=\sum_n\langle\phi\vert n\rangle\langle n\vert\psi\rangle=\sum_nb_n^*c_n$ 이고, $\langle m\vert\hat A\hat B\vert n\rangle=\sum_kA_{mk}B_{kn}$ 은 행렬 곱이다. 연산자 자신도 $\hat A=\hat 1\hat A\hat 1=\sum_{m,n}A_{mn}\lvert m\rangle\langle n\rvert$ 로 펼쳐진다.
+$\hat 1$ 을 어디에 끼우느냐에 따라 나오는 것이 다르다. 마지막 줄은 바로 아래에서 쓴다.
+
+| 처음 식 | $\hat 1$ 을 끼운 식 | 얻는 것 |
+|---|---|---|
+| $\langle\phi\vert\psi\rangle=\langle\phi\vert\hat 1\vert\psi\rangle$ | $\sum_n\langle\phi\vert n\rangle\langle n\vert\psi\rangle$ | 성분의 합 $\sum_nb_n^*c_n$ |
+| $\langle m\vert\hat A\hat B\vert n\rangle$ | $\sum_k\langle m\vert\hat A\vert k\rangle\langle k\vert\hat B\vert n\rangle$ | 행렬 곱 $\sum_kA_{mk}B_{kn}$ |
+| $\hat A=\hat 1\hat A\hat 1$ | $\sum_{m,n}\lvert m\rangle\langle m\vert\hat A\vert n\rangle\langle n\rvert$ | 연산자의 펼침 $\sum_{m,n}A_{mn}\lvert m\rangle\langle n\rvert$ |
+| $\langle m'\vert\psi\rangle$ | $\sum_n\langle m'\vert n\rangle\langle n\vert\psi\rangle$ | 다른 기저 $\{\lvert n'\rangle\}$ 에서 본 성분 |
 
 #### 기저 바꾸기
 
@@ -503,6 +517,8 @@ $$
 
 물리화학 7과 양자역학 1에서 평면파나 연속 방정식에서 얻은 $\hat p=-i\hbar\,d/dx$ 가 '운동량은 공간 병진을 만든다'는 구조에서 나왔다. 고전역학 3·9에서 공간 병진 대칭이 운동량 보존을 준 것과 같은 짝이다.
 
+<!-- fig:qmech-3-translation -->
+
 #### $\langle x\vert p\rangle$ 와 운동량 표현
 
 운동량 고유 켓 $\hat p\lvert p\rangle=p\lvert p\rangle$ 의 위치 성분 $u_p(x)=\langle x\vert p\rangle$ 은 $-i\hbar u_p'=pu_p$ 를 풀어 $u_p=Ne^{ipx/\hbar}$ 이다. 운동량 고유 켓도 $\langle p\vert p'\rangle=\delta(p-p')$ 로 정규화하면 디딤돌 4의 적분 표현에서 $\lvert N\rvert^22\pi\hbar\,\delta(p-p')=\delta(p-p')$, 곧
@@ -517,7 +533,14 @@ $$
 \begin{aligned}\phi(p)&=\langle p\vert\psi\rangle=\int\langle p\vert x\rangle\langle x\vert\psi\rangle dx\\&=\frac{1}{\sqrt{2\pi\hbar}}\int\psi(x)\,e^{-ipx/\hbar}dx\end{aligned}
 $$
 
-파스발 정리는 $\langle\psi\vert\psi\rangle$ 를 두 기저에서 계산한 것이 같다는 말이다. 운동량 표현에서 $\hat x$ 는 $\langle p\vert\hat x\vert\psi\rangle=i\hbar\,\partial\phi/\partial p$ 로 작용한다(같은 논리를 $\hat p$ 의 병진 $e^{i\hat xb/\hbar}$ 에 쓰면 된다).
+파스발 정리는 $\langle\psi\vert\psi\rangle$ 를 두 기저에서 계산한 것이 같다는 말이다. 운동량 표현에서 $\hat x$ 는 $\langle p\vert\hat x\vert\psi\rangle=i\hbar\,\partial\phi/\partial p$ 로 작용한다(같은 논리를 $\hat p$ 의 병진 $e^{i\hat xb/\hbar}$ 에 쓰면 된다). 두 표현에서 연산자가 하는 일은 서로 맞바뀐 꼴이다.
+
+| | 위치 표현 $\psi(x)$ | 운동량 표현 $\phi(p)$ |
+|---|---|---|
+| $\hat x$ 의 작용 | $x$ 를 곱한다: $x\,\psi(x)$ | 미분한다: $i\hbar\,\partial\phi/\partial p$ |
+| $\hat p$ 의 작용 | 미분한다: $-i\hbar\,d\psi/dx$ | $p$ 를 곱한다: $p\,\phi(p)$ |
+
+이산 기저에서 쓰던 식은 연속 기저에서 다음과 같이 바뀐다.
 
 | 이산 기저 $\{\lvert n\rangle\}$ | 연속 기저 $\{\lvert x\rangle\}$, $\{\lvert p\rangle\}$ |
 |---|---|
@@ -581,6 +604,8 @@ $$
 - $a$ 가 축퇴되지 않았으면 그 고유 공간은 1차원이므로 $\hat B\lvert a\rangle\propto\lvert a\rangle$, 곧 $\lvert a\rangle$ 은 이미 $\hat B$ 의 고유 켓이다.
 - $a$ 가 $g$ 겹 축퇴되었으면 $\hat B$ 는 그 $g$ 차원 고유 공간 안의 에르미트 연산자($g\times g$ 에르미트 행렬)이다. 이 행렬을 대각화하면(스펙트럼 정리) 그 공간 안에 $\hat B$ 의 고유 켓 $g$ 개가 나오고, 이들은 모두 여전히 $\hat A$ 의 고유값 $a$ 를 가진다.
 모든 고유 공간에서 이렇게 하면 $\hat A$ 와 $\hat B$ 의 공통 고유 기저 $\lvert a,b\rangle$ 가 얻어진다.
+
+<!-- fig:qmech-3-commuting-blocks -->
 
 교환하는 관측량은 차례로 재도 서로의 결과를 지우지 않으므로 **양립한다**(compatible)고 한다. 공통 고유 켓을 하나로 정해 줄 때까지 양립하는 관측량을 모은 것을 **완전한 교환 관측량 집합**(CSCO)이라 하고, 그 고유값들이 상태의 이름표, 곧 **양자수**가 된다. 수소 원자의 $\lvert n,l,m_l\rangle$ 은 $\{\hat H,\hat L^2,\hat L_z\}$ 의 공통 고유 켓이다(「3차원 문제와 수소 원자」).
 
@@ -657,6 +682,8 @@ $$
 > $$
 > 첫 부등식을 **로버트슨–슈뢰딩거 부등식**, 공분산 항을 버린 둘째를 **로버트슨 부등식** $\sigma_A\sigma_B\ge\tfrac12\lvert\langle[\hat A,\hat B]\rangle\rvert$ 이라 한다.
 
+<!-- fig:qmech-3-uncertainty-complex-plane -->
+
 $\hat A=\hat x$, $\hat B=\hat p$ 이면 $\langle[\hat x,\hat p]\rangle/2i=\hbar/2$ 로 상태와 무관한 하한 $\sigma_x\sigma_p\ge\hbar/2$ 가 된다. 그러나 일반적으로 하한은 **상태에 따라 달라진다**. 교환자의 기댓값이 0인 상태에서는 로버트슨 부등식이 아무 말도 하지 않는다.
 
 #### 등호 조건과 최소 불확정 상태
@@ -673,7 +700,13 @@ $$
 \psi(x)\propto\exp\!\left[-\frac{\lambda(x-x_0)^2}{2\hbar}+\frac{ip_0x}{\hbar}\right]
 $$
 
-이고, 정규화하려면 $\lambda>0$ 이다($\lambda=\hbar/2\sigma_x^2$). 양자역학 1 ⑦에서 푸리에 폭으로 얻은 가우스 묶음이 연산자 방정식 하나에서 나왔다. $c$ 가 실수 부분을 가지면(처프된 묶음) 로버트슨 등호는 깨지지만 로버트슨–슈뢰딩거 부등식은 여전히 등호일 수 있다(문제 15).
+이고, 정규화하려면 $\lambda>0$ 이다($\lambda=\hbar/2\sigma_x^2$). 양자역학 1 ⑦에서 푸리에 폭으로 얻은 가우스 묶음이 연산자 방정식 하나에서 나왔다. $c$ 가 실수 부분을 가지면(처프된 묶음) 로버트슨 등호는 깨지지만 로버트슨–슈뢰딩거 부등식은 여전히 등호일 수 있다(문제 15). 두 부등식의 등호 조건을 견주면 이렇다($\sigma_A$, $\sigma_B$ 가 0이 아닐 때).
+
+| $\lvert f\rangle$ 와 $\lvert g\rangle$ 의 관계 | 로버트슨–슈뢰딩거 | 로버트슨 |
+|---|---|---|
+| 평행하지 않다 | 등호 아님 | 등호 아님 |
+| $\lvert g\rangle=c\lvert f\rangle$, $c$ 에 실수부가 있다 | 등호 | 등호 아님(공분산이 남는다) |
+| $\lvert g\rangle=c\lvert f\rangle$, $c$ 가 순허수 | 등호 | 등호($\hat x$, $\hat p$ 이면 가우스 묶음) |
 
 #### 예제 10 — 2준위계의 불확정성: 강화된 부등식이 등호가 되는 경우
 
@@ -747,7 +780,13 @@ $$
 t_\perp\ \ge\ \frac{\pi\hbar}{2\sigma_E}
 $$
 
-이다. 양자역학이 허락하는 '변화의 속도 제한'이다. 수명이 $\tau$ 인 들뜬 상태의 에너지 폭 $\Gamma\approx\hbar/\tau$ (물리화학 7의 자연 선 너비)도 같은 정신의 관계이며, 정확한 로런츠 꼴은 「시간 의존 섭동 이론과 빛–물질 상호작용」에서 유도한다.
+이다. 양자역학이 허락하는 '변화의 속도 제한'이다. 수명이 $\tau$ 인 들뜬 상태의 에너지 폭 $\Gamma\approx\hbar/\tau$ (물리화학 7의 자연 선 너비)도 같은 정신의 관계이며, 정확한 로런츠 꼴은 「시간 의존 섭동 이론과 빛–물질 상호작용」에서 유도한다. 세 관계는 '시간'의 뜻이 저마다 다르다.
+
+| 관계 | 시간의 뜻 | 에너지 쪽의 양 |
+|---|---|---|
+| $\sigma_E\,\tau_Q\ge\hbar/2$ | $\langle\hat Q\rangle$ 가 표준 편차 $\sigma_Q$ 만큼 변하는 데 걸리는 시간 | 상태의 에너지 퍼짐 $\sigma_E$ |
+| $t_\perp\ge\pi\hbar/2\sigma_E$ | 처음 상태와 직교하게 되는 데 걸리는 시간 | 상태의 에너지 퍼짐 $\sigma_E$ |
+| $\Gamma\approx\hbar/\tau$ | 들뜬 상태의 수명 $\tau$ | 들뜬 상태의 에너지 폭 $\Gamma$ |
 
 #### 예제 11 — 우물 속 두 상태 중첩의 속도 제한
 
@@ -870,7 +909,14 @@ $\hat A_H(t)=\hat U^\dagger\hat A\hat U$ 를 미분하고 $d\hat U/dt=\hat H\hat
 > \frac{d\hat A_H}{dt}=\frac{1}{i\hbar}\big[\hat A_H,\hat H\big]+\left(\frac{\partial\hat A}{\partial t}\right)_H
 > $$
 
-양변의 기댓값을 고정된 $\lvert\psi(0)\rangle$ 에서 취하면 $d\langle\hat A\rangle/dt=\langle[\hat A,\hat H]\rangle/i\hbar+\langle\partial\hat A/\partial t\rangle$, 곧 양자역학 1 ⑤의 **일반화된 에렌페스트 정리**가 된다. 고전역학 9 '교환자와의 대응'에서 표로만 보았던 $df/dt=\{f,H\}+\partial f/\partial t$ 와 $\{\,,\}\to[\,,]/i\hbar$ 의 대응이 이제 **연산자 방정식**으로 성립한다. $[\hat A,\hat H]=0$ 이고 $\hat A$ 가 시간을 드러내지 않으면 $\hat A_H$ 자체가 일정하다(보존량). 또 교환 관계는 같은 시각끼리 보존된다: $[\hat x_H(t),\hat p_H(t)]=\hat U^\dagger[\hat x,\hat p]\hat U=i\hbar$.
+양변의 기댓값을 고정된 $\lvert\psi(0)\rangle$ 에서 취하면 $d\langle\hat A\rangle/dt=\langle[\hat A,\hat H]\rangle/i\hbar+\langle\partial\hat A/\partial t\rangle$, 곧 양자역학 1 ⑤의 **일반화된 에렌페스트 정리**가 된다. 고전역학 9 '교환자와의 대응'에서 표로만 보았던 $df/dt=\{f,H\}+\partial f/\partial t$ 와 $\{\,,\}\to[\,,]/i\hbar$ 의 대응이 이제 **연산자 방정식**으로 성립한다. $[\hat A,\hat H]=0$ 이고 $\hat A$ 가 시간을 드러내지 않으면 $\hat A_H$ 자체가 일정하다(보존량). 또 교환 관계는 같은 시각끼리 보존된다: $[\hat x_H(t),\hat p_H(t)]=\hat U^\dagger[\hat x,\hat p]\hat U=i\hbar$. 두 묘사를 나란히 놓으면 이렇다($\hat H$ 는 시간에 무관).
+
+| | 슈뢰딩거 묘사 | 하이젠베르크 묘사 |
+|---|---|---|
+| 상태 | $\hat U(t)\lvert\psi(0)\rangle$ 로 움직인다 | $\lvert\psi(0)\rangle$ 에 고정 |
+| 연산자($\hat A$ 가 시간을 드러내지 않을 때) | $\hat A$ 로 고정 | $\hat U^\dagger\hat A\hat U$ 로 움직인다 |
+| 운동 방정식(위와 같은 $\hat A$) | $i\hbar\,d\lvert\psi\rangle/dt=\hat H\lvert\psi\rangle$ | $d\hat A_H/dt=[\hat A_H,\hat H]/i\hbar$ |
+| 기댓값 | $\langle\psi(t)\vert\hat A\vert\psi(t)\rangle$ | $\langle\psi(0)\vert\hat A_H(t)\vert\psi(0)\rangle$, 같은 값 |
 
 #### 예제 14 — 자유 입자의 하이젠베르크 연산자와 퍼짐
 
@@ -898,6 +944,13 @@ $\hat H=\tfrac{\hat p^2}{2m}+\tfrac12m\omega^2\hat x^2$ 에서 (1) 하이젠베�
 (2) $\sigma_x^2(t)=\sigma_x^2\cos^2\omega t+\dfrac{\sigma_p^2}{m^2\omega^2}\sin^2\omega t$ (공분산 항은 0). 최소 불확정 상태이므로 $\sigma_p=\hbar/2\sigma_x=\hbar/x_0$, $\sigma_p/m\omega=x_0$. 따라서 $\sigma_x^2(t)=\tfrac{x_0^2}{4}\cos^2\omega t+x_0^2\sin^2\omega t$, $\sigma_x$ 는 $x_0/2$ 와 $x_0$ 사이를 진동수 $2\omega$ 로 오간다.
 
 **의미** 묶음의 중심은 에렌페스트 정리대로 고전 진동을 하지만(여기서는 원점에 머문다), 폭은 '숨을 쉰다'. $\sigma_x=x_0/\sqrt2$ 로 시작하면 $\sigma_x^2(t)$ 가 상수가 되어 숨쉬기가 멈춘다. 그 상태가 바닥 상태이며, 그것을 옮겨 놓은 결맞는 상태와 이 단원의 숨 쉬는 묶음(압착 상태(squeezed state))은 「조화 진동자와 연산자 방법」에서 사다리 연산자로 다시 만난다.
+
+예제 14와 15의 결과를 $\mathrm{cov}_{xp}=0$ 에서 출발한 묶음으로 견주면 이렇다(셋째 열 칸 안의 $\sigma_x$, $\sigma_p$ 는 처음 값).
+
+| 계 | $\hat x_H(t)$ | $\sigma_x^2(t)$ | 폭의 움직임 |
+|---|---|---|---|
+| 자유 입자 | $\hat x+\hat pt/m$ | $\sigma_x^2+\sigma_p^2t^2/m^2$ | 계속 퍼진다 |
+| 조화 진동자 | $\hat x\cos\omega t+(\hat p/m\omega)\sin\omega t$ | $\sigma_x^2\cos^2\omega t+(\sigma_p^2/m^2\omega^2)\sin^2\omega t$ | 진동수 $2\omega$ 로 숨 쉰다($\sigma_x=x_0/\sqrt2$ 인 최소 불확정 묶음이면 일정) |
 
 #### ✔ 바로 확인
 
@@ -955,7 +1008,14 @@ $\lvert2\rangle$ 에서 발견될 진폭은 $\langle2\vert-\rangle=\sin\theta$, 
 > \sin^22\theta=\frac{A^2}{\delta^2+A^2}
 > $$
 
-이다($\lvert e^{-i\alpha}-e^{-i\beta}\rvert^2=4\sin^2\tfrac{\alpha-\beta}{2}$). 진폭은 섞임의 정도가, 진동수는 고유 에너지의 갈라짐이 정한다. 두 기저 상태의 에너지가 같으면($\delta=0$) 확률이 0과 1 사이를 완전히 오가고, 많이 다르면($\lvert\delta\rvert\gg A$) 조금만 새어 나갔다 돌아온다. 이것은 외부에서 흔들어 주지 않아도 생기는 진동이다(바깥 진동장에 의한 2준위 진동은 「스핀과 각운동량의 덧셈」과 「시간 의존 섭동 이론과 빛–물질 상호작용」에서 다룬다).
+이다($\lvert e^{-i\alpha}-e^{-i\beta}\rvert^2=4\sin^2\tfrac{\alpha-\beta}{2}$). 진폭은 섞임의 정도가, 진동수는 고유 에너지의 갈라짐이 정한다. $\delta$ 와 $A$ 의 크기에 따른 두 극단은 이렇다.
+
+| 두 기저 상태의 에너지 | 갈라짐 $\Delta E$ | 진폭 $\sin^22\theta$ | 확률 $P_{1\to2}$ |
+|---|---|---|---|
+| 같다($\delta=0$) | $2A$ | 1 | 0과 1 사이를 완전히 오간다 |
+| 많이 다르다($\lvert\delta\rvert\gg A$) | 약 $2\lvert\delta\rvert$ | 약 $A^2/\delta^2$ | 조금만 새어 나갔다 돌아온다 |
+
+이 진동은 외부에서 흔들어 주지 않아도 생긴다(바깥 진동장에 의한 2준위 진동은 「스핀과 각운동량의 덧셈」과 「시간 의존 섭동 이론과 빛–물질 상호작용」에서 다룬다).
 
 <!-- fig:qmech-3-avoided-crossing -->
 

@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-labelledby="t-qmech-3-commuting-blocks d-qmech-3-commuting-blocks">
+  <title id="t-qmech-3-commuting-blocks">그림 양자역학 3-6 교환하는 두 관측량의 행렬</title>
+  <desc id="d-qmech-3-commuting-blocks">A의 고유 켓으로 짠 기저에서 본 5×5 행렬의 보기. 왼쪽: A의 행렬은 대각이고 고유값 a₁(1겹), a₂(3겹), a₃(1겹)이 놓인다. 가운데: A와 교환하는 B의 행렬은 A의 고유 공간끼리만 0이 아닌 블록을 가진다. 오른쪽: 3겹 고유 공간 안에서 기저를 다시 골라 그 블록을 대각화하면 B도 대각 행렬이 되고, A의 행렬은 그대로이다.</desc>
+  <style>
+    .q3cb-sink{fill:none;stroke:var(--fig-ink)}.q3cb-fink{fill:var(--fig-ink);stroke:none}.q3cb-tink{fill:var(--fig-ink)}
+    .q3cb-smuted{fill:none;stroke:var(--fig-muted)}.q3cb-fmuted{fill:var(--fig-muted);stroke:none}.q3cb-tmuted{fill:var(--fig-muted)}
+    .q3cb-sline{fill:none;stroke:var(--fig-line)}.q3cb-fline{fill:var(--fig-line);stroke:none}.q3cb-tline{fill:var(--fig-line)}
+    .q3cb-sblue{fill:none;stroke:var(--fig-blue)}.q3cb-fblue{fill:var(--fig-blue);stroke:none}.q3cb-tblue{fill:var(--fig-blue)}
+    .q3cb-sred{fill:none;stroke:var(--fig-red)}.q3cb-fred{fill:var(--fig-red);stroke:none}.q3cb-tred{fill:var(--fig-red)}
+    .q3cb-sgreen{fill:none;stroke:var(--fig-green)}.q3cb-fgreen{fill:var(--fig-green);stroke:none}.q3cb-tgreen{fill:var(--fig-green)}
+    .q3cb-samber{fill:none;stroke:var(--fig-amber)}.q3cb-famber{fill:var(--fig-amber);stroke:none}.q3cb-tamber{fill:var(--fig-amber)}
+    .q3cb-sviolet{fill:none;stroke:var(--fig-violet)}.q3cb-fviolet{fill:var(--fig-violet);stroke:none}.q3cb-tviolet{fill:var(--fig-violet)}
+    .q3cb-steal{fill:none;stroke:var(--fig-teal)}.q3cb-fteal{fill:var(--fig-teal);stroke:none}.q3cb-tteal{fill:var(--fig-teal)}
+    .q3cb-saccent{fill:none;stroke:var(--fig-accent)}.q3cb-faccent{fill:var(--fig-accent);stroke:none}.q3cb-taccent{fill:var(--fig-accent)}
+    .q3cb-it{font-style:italic}.q3cb-b{font-weight:600}.q3cb-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+  </style>
+  <text x="130.0" y="40.0" class="q3cb-tink q3cb-b" style="font-size:16px" text-anchor="middle"><tspan class="q3cb-it">Â</tspan> (고유 기저)</text>
+  <rect x="35.0" y="58.0" width="38" height="38" rx="0" style="fill:var(--fig-soft-amber);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="54.0" y="82.0" class="q3cb-tink " style="font-size:16px" text-anchor="middle"><tspan class="q3cb-it">a</tspan><tspan dy="4" style="font-size:12px">1</tspan><tspan dy="-4">​</tspan></text>
+  <rect x="73.0" y="58.0" width="38" height="38" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="92.0" y="82.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="111.0" y="58.0" width="38" height="38" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="130.0" y="82.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="149.0" y="58.0" width="38" height="38" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="168.0" y="82.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="187.0" y="58.0" width="38" height="38" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="206.0" y="82.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="35.0" y="96.0" width="38" height="38" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="54.0" y="120.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="73.0" y="96.0" width="38" height="38" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="92.0" y="120.0" class="q3cb-tink " style="font-size:16px" text-anchor="middle"><tspan class="q3cb-it">a</tspan><tspan dy="4" style="font-size:12px">2</tspan><tspan dy="-4">​</tspan></text>
+  <rect x="111.0" y="96.0" width="38" height="38" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="130.0" y="120.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="149.0" y="96.0" width="38" height="38" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="168.0" y="120.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="187.0" y="96.0" width="38" height="38" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="206.0" y="120.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="35.0" y="134.0" width="38" height="38" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="54.0" y="158.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="73.0" y="134.0" width="38" height="38" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="92.0" y="158.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="111.0" y="134.0" width="38" height="38" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="130.0" y="158.0" class="q3cb-tink " style="font-size:16px" text-anchor="middle"><tspan class="q3cb-it">a</tspan><tspan dy="4" style="font-size:12px">2</tspan><tspan dy="-4">​</tspan></text>
+  <rect x="149.0" y="134.0" width="38" height="38" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="168.0" y="158.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="187.0" y="134.0" width="38" height="38" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="206.0" y="158.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="35.0" y="172.0" width="38" height="38" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="54.0" y="196.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="73.0" y="172.0" width="38" height="38" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="92.0" y="196.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="111.0" y="172.0" width="38" height="38" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="130.0" y="196.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="149.0" y="172.0" width="38" height="38" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="168.0" y="196.0" class="q3cb-tink " style="font-size:16px" text-anchor="middle"><tspan class="q3cb-it">a</tspan><tspan dy="4" style="font-size:12px">2</tspan><tspan dy="-4">​</tspan></text>
+  <rect x="187.0" y="172.0" width="38" height="38" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="206.0" y="196.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="35.0" y="210.0" width="38" height="38" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="54.0" y="234.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="73.0" y="210.0" width="38" height="38" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="92.0" y="234.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="111.0" y="210.0" width="38" height="38" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="130.0" y="234.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="149.0" y="210.0" width="38" height="38" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="168.0" y="234.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="187.0" y="210.0" width="38" height="38" rx="0" style="fill:var(--fig-soft-green);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="206.0" y="234.0" class="q3cb-tink " style="font-size:16px" text-anchor="middle"><tspan class="q3cb-it">a</tspan><tspan dy="4" style="font-size:12px">3</tspan><tspan dy="-4">​</tspan></text>
+  <rect x="35" y="58" width="38" height="38" class="q3cb-sink" style="stroke-width:2"/>
+  <rect x="73" y="96" width="114" height="114" class="q3cb-sink" style="stroke-width:2"/>
+  <rect x="187" y="210" width="38" height="38" class="q3cb-sink" style="stroke-width:2"/>
+  <text x="360.0" y="40.0" class="q3cb-tink q3cb-b" style="font-size:16px" text-anchor="middle"><tspan class="q3cb-it">B̂</tspan> (같은 기저)</text>
+  <rect x="265.0" y="58.0" width="38" height="38" rx="0" style="fill:var(--fig-soft-amber);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="284.0" y="82.0" class="q3cb-tink " style="font-size:18px" text-anchor="middle">∗</text>
+  <rect x="303.0" y="58.0" width="38" height="38" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="322.0" y="82.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="341.0" y="58.0" width="38" height="38" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="360.0" y="82.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="379.0" y="58.0" width="38" height="38" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="398.0" y="82.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="417.0" y="58.0" width="38" height="38" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="436.0" y="82.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="265.0" y="96.0" width="38" height="38" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="284.0" y="120.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="303.0" y="96.0" width="38" height="38" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="322.0" y="120.0" class="q3cb-tink " style="font-size:18px" text-anchor="middle">∗</text>
+  <rect x="341.0" y="96.0" width="38" height="38" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="360.0" y="120.0" class="q3cb-tink " style="font-size:18px" text-anchor="middle">∗</text>
+  <rect x="379.0" y="96.0" width="38" height="38" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="398.0" y="120.0" class="q3cb-tink " style="font-size:18px" text-anchor="middle">∗</text>
+  <rect x="417.0" y="96.0" width="38" height="38" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="436.0" y="120.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="265.0" y="134.0" width="38" height="38" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="284.0" y="158.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="303.0" y="134.0" width="38" height="38" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="322.0" y="158.0" class="q3cb-tink " style="font-size:18px" text-anchor="middle">∗</text>
+  <rect x="341.0" y="134.0" width="38" height="38" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="360.0" y="158.0" class="q3cb-tink " style="font-size:18px" text-anchor="middle">∗</text>
+  <rect x="379.0" y="134.0" width="38" height="38" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="398.0" y="158.0" class="q3cb-tink " style="font-size:18px" text-anchor="middle">∗</text>
+  <rect x="417.0" y="134.0" width="38" height="38" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="436.0" y="158.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="265.0" y="172.0" width="38" height="38" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="284.0" y="196.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="303.0" y="172.0" width="38" height="38" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="322.0" y="196.0" class="q3cb-tink " style="font-size:18px" text-anchor="middle">∗</text>
+  <rect x="341.0" y="172.0" width="38" height="38" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="360.0" y="196.0" class="q3cb-tink " style="font-size:18px" text-anchor="middle">∗</text>
+  <rect x="379.0" y="172.0" width="38" height="38" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="398.0" y="196.0" class="q3cb-tink " style="font-size:18px" text-anchor="middle">∗</text>
+  <rect x="417.0" y="172.0" width="38" height="38" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="436.0" y="196.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="265.0" y="210.0" width="38" height="38" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="284.0" y="234.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="303.0" y="210.0" width="38" height="38" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="322.0" y="234.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="341.0" y="210.0" width="38" height="38" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="360.0" y="234.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="379.0" y="210.0" width="38" height="38" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="398.0" y="234.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="417.0" y="210.0" width="38" height="38" rx="0" style="fill:var(--fig-soft-green);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="436.0" y="234.0" class="q3cb-tink " style="font-size:18px" text-anchor="middle">∗</text>
+  <rect x="265" y="58" width="38" height="38" class="q3cb-sink" style="stroke-width:2"/>
+  <rect x="303" y="96" width="114" height="114" class="q3cb-sink" style="stroke-width:2"/>
+  <rect x="417" y="210" width="38" height="38" class="q3cb-sink" style="stroke-width:2"/>
+  <text x="590.0" y="40.0" class="q3cb-tink q3cb-b" style="font-size:16px" text-anchor="middle"><tspan class="q3cb-it">B̂</tspan> (다시 고른 기저)</text>
+  <rect x="495.0" y="58.0" width="38" height="38" rx="0" style="fill:var(--fig-soft-amber);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="514.0" y="82.0" class="q3cb-tink " style="font-size:16px" text-anchor="middle"><tspan class="q3cb-it">b</tspan><tspan dy="4" style="font-size:12px">1</tspan><tspan dy="-4">​</tspan></text>
+  <rect x="533.0" y="58.0" width="38" height="38" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="552.0" y="82.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="571.0" y="58.0" width="38" height="38" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="590.0" y="82.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="609.0" y="58.0" width="38" height="38" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="628.0" y="82.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="647.0" y="58.0" width="38" height="38" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="666.0" y="82.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="495.0" y="96.0" width="38" height="38" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="514.0" y="120.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="533.0" y="96.0" width="38" height="38" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="552.0" y="120.0" class="q3cb-tink " style="font-size:16px" text-anchor="middle"><tspan class="q3cb-it">b</tspan><tspan dy="4" style="font-size:12px">2</tspan><tspan dy="-4">​</tspan></text>
+  <rect x="571.0" y="96.0" width="38" height="38" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="590.0" y="120.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="609.0" y="96.0" width="38" height="38" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="628.0" y="120.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="647.0" y="96.0" width="38" height="38" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="666.0" y="120.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="495.0" y="134.0" width="38" height="38" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="514.0" y="158.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="533.0" y="134.0" width="38" height="38" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="552.0" y="158.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="571.0" y="134.0" width="38" height="38" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="590.0" y="158.0" class="q3cb-tink " style="font-size:16px" text-anchor="middle"><tspan class="q3cb-it">b</tspan><tspan dy="4" style="font-size:12px">3</tspan><tspan dy="-4">​</tspan></text>
+  <rect x="609.0" y="134.0" width="38" height="38" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="628.0" y="158.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="647.0" y="134.0" width="38" height="38" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="666.0" y="158.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="495.0" y="172.0" width="38" height="38" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="514.0" y="196.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="533.0" y="172.0" width="38" height="38" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="552.0" y="196.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="571.0" y="172.0" width="38" height="38" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="590.0" y="196.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="609.0" y="172.0" width="38" height="38" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="628.0" y="196.0" class="q3cb-tink " style="font-size:16px" text-anchor="middle"><tspan class="q3cb-it">b</tspan><tspan dy="4" style="font-size:12px">4</tspan><tspan dy="-4">​</tspan></text>
+  <rect x="647.0" y="172.0" width="38" height="38" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="666.0" y="196.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="495.0" y="210.0" width="38" height="38" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="514.0" y="234.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="533.0" y="210.0" width="38" height="38" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="552.0" y="234.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="571.0" y="210.0" width="38" height="38" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="590.0" y="234.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="609.0" y="210.0" width="38" height="38" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="628.0" y="234.0" class="q3cb-tmuted " style="font-size:13px" text-anchor="middle">0</text>
+  <rect x="647.0" y="210.0" width="38" height="38" rx="0" style="fill:var(--fig-soft-green);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="666.0" y="234.0" class="q3cb-tink " style="font-size:16px" text-anchor="middle"><tspan class="q3cb-it">b</tspan><tspan dy="4" style="font-size:12px">5</tspan><tspan dy="-4">​</tspan></text>
+  <rect x="495" y="58" width="38" height="38" class="q3cb-sink" style="stroke-width:2"/>
+  <rect x="533" y="96" width="114" height="114" class="q3cb-sink" style="stroke-width:2"/>
+  <rect x="647" y="210" width="38" height="38" class="q3cb-sink" style="stroke-width:2"/>
+  <line x1="460.0" y1="153.0" x2="481.0" y2="153.0" class="q3cb-sred" style="stroke-width:2;"/>
+  <polygon points="490.0,153.0 480.0,157.5 480.0,148.5" class="q3cb-fred"/>
+  <line x1="230.0" y1="153.0" x2="251.0" y2="153.0" class="q3cb-smuted" style="stroke-width:2;"/>
+  <polygon points="260.0,153.0 250.0,157.5 250.0,148.5" class="q3cb-fmuted"/>
+  <text x="130.0" y="276.0" class="q3cb-tink " style="font-size:15px" text-anchor="middle"><tspan class="q3cb-it">a</tspan><tspan dy="4" style="font-size:11px">1</tspan><tspan dy="-4">​</tspan>, <tspan class="q3cb-it">a</tspan><tspan dy="4" style="font-size:11px">2</tspan><tspan dy="-4">​</tspan>, <tspan class="q3cb-it">a</tspan><tspan dy="4" style="font-size:11px">3</tspan><tspan dy="-4">​</tspan> 은 서로 다르다</text>
+  <text x="360.0" y="276.0" class="q3cb-tink " style="font-size:15px" text-anchor="middle">다른 고유 공간 사이는 0</text>
+  <text x="590.0" y="276.0" class="q3cb-tink " style="font-size:15px" text-anchor="middle">블록 안에서 대각화</text>
+  <text x="360.0" y="312.0" class="q3cb-tink " style="font-size:15px" text-anchor="middle">파란 블록 = <tspan class="q3cb-it">a</tspan><tspan dy="4" style="font-size:11px">2</tspan><tspan dy="-4">​</tspan> 의 3겹 고유 공간. 그 안에서 기저를 바꾸어도 <tspan class="q3cb-it">Â</tspan> 의 행렬은 그대로이다.</text>
+</svg>
