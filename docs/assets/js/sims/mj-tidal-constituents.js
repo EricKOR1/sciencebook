@@ -9,7 +9,7 @@ Sims.register('mj-tidal-constituents', {
     var ID = 'mj-tidal-constituents', D = Math.PI / 180, W = { M: 28.9841, S: 30, K: 15.0411, O: 13.9430 }, NM = { M: 'M₂', S: 'S₂', K: 'K₁', O: 'O₁' };
     var st = { M: 1.2, S: 0.45, K: 0, O: 0, pM: 110, pS: 150, pK: 200, pO: 170, span: 30, day: 1.6 };
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.5 : 0.78; }, label: '네 분조를 더한 조위 곡선과 포락선, 반일주조와 일주조의 위상자 그림.' }), ctx = cv.ctx;
-    var rF = api.readout('형태 수 F '), rT = api.readout('유형 '), rS = api.readout('사리 조차 '), rN = api.readout('조금 조차 '), rA = api.readout('조석의 나이 '), rI = api.readout('조차가 커지는 간격 '), rE = api.readout('보는 때의 해면 '), sl = {};
+    var rF = api.readout('형태 수 F '), rT = api.readout('유형 '), rS = api.readout('반일주조의 사리 조차 '), rN = api.readout('반일주조의 조금 조차 '), rA = api.readout('조석의 나이 '), rI = api.readout('조차가 커지는 간격 '), rE = api.readout('보는 때의 해면 '), sl = {};
     ['M', 'S', 'K', 'O'].forEach(function (k) {
       sl[k] = api.slider({ id: ID + '-' + k, label: NM[k] + ' 진폭', min: 0, max: 1.5, step: 0.05, value: st[k], format: function (v) { return v.toFixed(2) + ' m'; }, onInput: function (v) { st[k] = v; draw(); } });
       sl['p' + k] = api.slider({ id: ID + '-p' + k, label: NM[k] + ' 위상 지연', min: 0, max: 360, step: 5, value: st['p' + k], format: function (v) { return v + '°'; }, onInput: function (v) { st['p' + k] = v; draw(); } });
@@ -48,7 +48,7 @@ Sims.register('mj-tidal-constituents', {
       var tn = st.day * 24, en = eta(tn); ln([[X(st.day), y0], [X(st.day), y1]], T.figInk, 1.6); ctx.beginPath(); ctx.arc(X(st.day), Y(en), 5, 0, 7); ctx.fillStyle = T.figPanel; ctx.fill(); ctx.strokeStyle = T.figInk; ctx.lineWidth = 2; ctx.stroke();
       if (!small) tx('실선: 조위, 파선: 포락선, 굵은 세로선: 보는 때', x1, 12, T.figInk, 'right', false, 11);
       /* 위상자 */
-      var py = y1 + 46, R = Math.min((w - 40) / 4 - 4, (h - py - 34) / 2), cy = py + 20 + R, mx = Math.max(st.M + st.S, st.K + st.O, 0.1);
+      var py = y1 + 46, R = Math.min((w - 40) / 4 - 16, (h - py - 44) / 2), cy = py + 20 + R, mx = Math.max(st.M + st.S, st.K + st.O, 0.1);
       [['M', 'S', '반일주조의 위상자', 0.25], ['K', 'O', '일주조의 위상자', 0.75]].forEach(function (q) {
         var a = q[0], b = q[1], cx = w * q[3], sc = R * 0.94 / mx, fa = st['p' + a], fb = st['p' + b] - (W[b] - W[a]) * tn;
         tx(q[2], cx, py + 4, T.figInk, 'center', true); ctx.beginPath(); ctx.arc(cx, cy, R, 0, 7); ctx.strokeStyle = T.figLine; ctx.lineWidth = 1; ctx.stroke();

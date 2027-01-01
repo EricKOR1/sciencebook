@@ -10,7 +10,7 @@ Sims.register('mj-kelvin-amphidrome', {
     var ID = 'mj-kelvin-amphidrome', OM = 2 * Math.PI / (12.42 * 3600), D = Math.PI / 180;
     var st = { lat: 45, h: 60, W: 200, r: 1, g: 0.15 }, ph = 0, run = false;
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.6 : 0.84; }, label: '위에서 본 만의 해면 높이, 무조점, 등조시선과 등조차선, 두 해안의 해면과 검조소의 조위 곡선.' }), ctx = cv.ctx;
-    var rC = api.readout('파의 속력 '), rL = api.readout('변형 반지름 L_R '), rX = api.readout('막힌 끝에서 무조점까지 '), rY = api.readout('가운데에서 벗어난 거리 '), rD = api.readout('만조가 도는 방향 ');
+    var rC = api.readout('파의 속력 '), rL = api.readout('변형 반지름 '), rX = api.readout('막힌 끝에서 무조점까지 '), rY = api.readout('가운데에서 벗어난 거리 '), rD = api.readout('만조가 도는 방향 ');
     function sl(k, label, a, b, s, f) { return api.slider({ id: ID + '-' + k, label: label, min: a, max: b, step: s, value: st[k], format: f, onInput: function (v) { st[k] = v; draw(); } }); }
     sl('lat', '위도', -60, 60, 1, function (v) { return v === 0 ? '0°' : Math.abs(v) + '°' + (v > 0 ? 'N' : 'S') + (Math.abs(v) < 10 ? '(자전 무시)' : ''); });
     sl('h', '수심', 20, 200, 5, function (v) { return v + ' m'; });
@@ -34,17 +34,22 @@ Sims.register('mj-kelvin-amphidrome', {
       [-HW, HW].forEach(function (y) { for (i = 0; i <= 60; i++) { var q = AB(p, XM * i / 60, y); mx = Math.max(mx, Math.hypot(q[0], q[1])); } });
       /* 해면: 색과 ＋/− 의 크기 */
       var nx = small ? 50 : 88, ny = small ? 20 : 30, cw = (x1 - x0) / nx, ch = (y1 - y0) / ny;
-      for (j = 0; j < ny; j++) for (i = 0; i < nx; i++) { var q = AB(p, XM * (i + 0.5) / nx, HW * (1 - 2 * (j + 0.5) / ny)), e = (q[0] * C + q[1] * S) / mx; ctx.globalAlpha = Math.min(1, Math.abs(e)) * 0.62; ctx.fillStyle = e > 0 ? T.figRed : T.figBlue; ctx.fillRect(x0 + i * cw, y0 + j * ch, cw + 0.6, ch + 0.6); }
+      for (j = 0; j < ny; j++) for (i = 0; i < nx; i++) { var q = AB(p, XM * (i + 0.5) / nx, HW * (1 - 2 * (j + 0.5) / ny)), e = (q[0] * C + q[1] * S) / mx; ctx.globalAlpha = Math.min(1, Math.abs(e)) * 0.62; ctx.fillStyle = e > 0 ? T.figRed : T.figBlue; var ix = Math.round(x0 + i * cw), iy = Math.round(y0 + j * ch); ctx.fillRect(ix, iy, Math.round(x0 + (i + 1) * cw) - ix, Math.round(y0 + (j + 1) * ch) - iy); }
       ctx.globalAlpha = 1;
       var gx = small ? 8 : 14, gy = 4;
       for (j = 0; j < gy; j++) for (i = 0; i < gx; i++) { var xx = XM * (i + 0.5) / gx, yy = HW * (1 - 2 * (j + 0.5) / gy), r = AB(p, xx, yy), v = (r[0] * C + r[1] * S) / mx, L1 = 9 * Math.abs(v); if (L1 < 0.9) continue; var px = X(xx), py = Y(yy); ln([[px - L1, py], [px + L1, py]], T.figInk, 1.7); if (v > 0) ln([[px, py - L1], [px, py + L1]], T.figInk, 1.7); }
       /* 등치선 */
       function contour(fn, ok, col, lw, ds) {
-        var Nx = small ? 70 : 120, Ny = 40, V = []; for (j = 0; j <= Ny; j++) { V.push([]); for (i = 0; i <= Nx; i++) V[j].push(fn(XM * i / Nx, HW * (2 * j / Ny - 1))); }
+        var i, j, n, Nx = small ? 70 : 120, Ny = 40, V = []; for (j = 0; j <= Ny; j++) { V.push([]); for (i = 0; i <= Nx; i++) V[j].push(fn(XM * i / Nx, HW * (2 * j / Ny - 1))); }
         var segs = []; for (j = 0; j < Ny; j++) for (i = 0; i < Nx; i++) { var c4 = [[i, j], [i + 1, j], [i + 1, j + 1], [i, j + 1]], hit = []; for (n = 0; n < 4; n++) { var a = c4[n], b = c4[(n + 1) % 4], va = V[a[1]][a[0]], vb = V[b[1]][b[0]]; if ((va < 0) !== (vb < 0)) { var u = va / (va - vb); hit.push([XM * (a[0] + u * (b[0] - a[0])) / Nx, HW * (2 * (a[1] + u * (b[1] - a[1])) / Ny - 1)]); } } for (n = 0; n + 1 < hit.length; n += 2) { var m0 = (hit[n][0] + hit[n + 1][0]) / 2, m1 = (hit[n][1] + hit[n + 1][1]) / 2; if (ok(m0, m1)) segs.push([hit[n], hit[n + 1]]); } }
-        ctx.beginPath(); segs.forEach(function (s, m) { if (ds && m % 2) return; ctx.moveTo(X(s[0][0]), Y(s[0][1])); ctx.lineTo(X(s[1][0]), Y(s[1][1])); }); ctx.strokeStyle = col; ctx.lineWidth = lw; ctx.stroke(); return segs;
+        /* 토막을 한 줄로 이어야 점선이 제대로 보인다 */
+        var at = {}, key = function (v) { return v[0].toFixed(3) + ',' + v[1].toFixed(3); }, L = segs.map(function (s) { return { p: s, used: false }; });
+        L.forEach(function (z) { z.p.forEach(function (v) { (at[key(v)] = at[key(v)] || []).push(z); }); });
+        function grow(q) { for (;;) { var e = q[q.length - 1], nb = (at[key(e)] || []).filter(function (z) { return !z.used; })[0]; if (!nb) return q; nb.used = true; q.push(key(nb.p[0]) === key(e) ? nb.p[1] : nb.p[0]); } }
+        L.forEach(function (z) { if (z.used) return; z.used = true; var q = grow(grow([z.p[0], z.p[1]]).reverse()); ln(q.map(function (v) { return [X(v[0]), Y(v[1])]; }), col, lw, ds); });
+        return segs;
       }
-      [0.2, 0.4, 0.6, 0.8].forEach(function (F) { contour(function (x, y) { var q = AB(p, x, y); return Math.hypot(q[0], q[1]) - F * mx; }, function () { return true; }, T.figViolet, 1.8, true); });
+      [0.2, 0.4, 0.6, 0.8].forEach(function (F) { contour(function (x, y) { var q = AB(p, x, y); return Math.hypot(q[0], q[1]) - F * mx; }, function () { return true; }, T.figViolet, 1.8, [3, 4]); });
       var node = !p.rot && st.r === 1, lab = [];
       if (!node) for (i = 0; i < 12; i++) (function (k0) {
         var s = contour(function (x, y) { var q = AB(p, x, y); return q[0] * Math.sin(k0) - q[1] * Math.cos(k0); }, function (x, y) { var q = AB(p, x, y); return q[0] * Math.cos(k0) + q[1] * Math.sin(k0) > 0; }, T.figInk, 1);
@@ -69,7 +74,7 @@ Sims.register('mj-kelvin-amphidrome', {
       var yb = y1 + band + 27; tx('막힌 끝에서 동쪽으로 잰 거리 (km)', (x0 + x1) / 2, yb, T.figInk, 'center', false, 11);
       tx(small ? '＋ 높다, − 낮다. 선: 등조시선(시간), 점선: 등조차선' : '＋ 평균보다 높다, − 낮다(클수록 많이). 가는 실선: 등조시선(만조 시각, 시간), 점선: 등조차선(최댓값의 0.2, 0.4, 0.6, 0.8 배)', w / 2, yb + 17, T.figInk, 'center', false, 11);
       /* 아래 두 칸 */
-      var t0 = yb + 48, bot = h - 34, bx = small ? [[x0, x1, t0, t0 + (bot - t0 - 56) / 2], [x0, x1, t0 + (bot - t0 + 56) / 2, bot]] : [[x0, w / 2 - 20, t0, bot], [w / 2 + 36, x1, t0, bot]], lim = Math.max(1, Math.ceil(mx * 1.05));
+      var t0 = yb + 48, bot = h - 44, bx = small ? [[x0, x1, t0, t0 + (bot - t0 - 56) / 2], [x0, x1, t0 + (bot - t0 + 56) / 2, bot]] : [[x0, w / 2 - 20, t0, bot], [w / 2 + 36, x1, t0, bot]], lim = Math.max(1, Math.ceil(mx * 1.05));
       function frame(b, title, xl) { tx(title, b[0], b[2] - 12, T.figInk, 'left', true); ctx.strokeStyle = T.figInk; ctx.lineWidth = 1; ctx.strokeRect(b[0], b[2], b[1] - b[0], b[3] - b[2]); [-lim, 0, lim].forEach(function (v) { var yy = (b[2] + b[3]) / 2 - v * (b[3] - b[2]) / 2 / lim; if (!v) ln([[b[0], yy], [b[1], yy]], T.figLine, 1); tx(sym(v, 0), b[0] - 5, yy, T.figInk, 'right', false, 11); }); tx(xl, (b[0] + b[1]) / 2, b[3] + 13, T.figInk, 'center', false, 11); }
       function YY(b, v) { return (b[2] + b[3]) / 2 - v * (b[3] - b[2]) / 2 / lim; }
       var b1 = bx[0], b2 = bx[1]; frame(b1, '지금 두 해안을 따라 본 해면 (m)', '막힌 끝 → 열린 바다'); frame(b2, '두 검조소의 조위 (m)', '시간 (0~12.42시간)');

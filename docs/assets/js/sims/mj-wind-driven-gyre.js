@@ -55,7 +55,7 @@ Sims.register('mj-wind-driven-gyre', {
     function vel(x, y) { var s = sg() / D; return [-s * S.X(x) * l * Math.cos(l * y), s * S.V(x) * Math.sin(l * y)]; }   // u = −∂ψ/∂y, v = ∂ψ/∂x
 
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.42 : 0.80; }, label: '위에서 본 직사각형 분지의 흐름 함수 등치선과 떠다니는 입자, 그리고 가운데 위도의 남북 유속 단면.' }), ctx = cv.ctx;
-    var o0 = api.readout('스베르드럽 수송 ψ₀ '), oD = api.readout('경계층의 폭 규모 '), oP = api.readout('정확한 해: 흐름 함수의 최대 크기 '), oV = api.readout('정확한 해: 가장 빠른 북향·남향 경계류 '), oT = api.readout('정확한 해: 흐름이 바뀌는 자리 '), oA = api.readout('근사해(점선) ');
+    var o0 = api.readout('스베르드럽 수송 ψ₀ '), oD = api.readout('경계층의 폭 규모 '), oP = api.readout('정확한 해: 흐름 함수의 최대 크기 '), oV = api.readout('정확한 해: 가장 빠른 경계류 '), oT = api.readout('정확한 해: 흐름이 바뀌는 자리 '), oA = api.readout('근사해(점선) ');
     function sl(k, lab, a, b, s, f) { return api.slider({ id: ID + '-' + k, label: lab, min: a, max: b, step: s, value: st[k], format: f, onInput: function (v) { st[k] = v; upd(); } }); }
     sl('tau', '바람 응력의 진폭 τ₀', 0.02, 0.20, 0.01, function (v) { return v.toFixed(2) + ' N/m²'; });
     var sA = sl('al', '스톰멜의 마찰 계수 α', 0.5, 8, 0.1, function (v) { return v.toFixed(1) + ' × 10⁻⁶ s⁻¹'; }), sH = sl('ah', '뭉크의 수평 에디 점성 계수', 1000, 20000, 500, function (v) { return v + ' m²/s'; });

@@ -34,20 +34,20 @@ Sims.register('mj-rossby-gyre-adjustment', {
       function sym(x, y, r, inn, col) { ctx.beginPath(); ctx.arc(x, y, r, 0, 7); ctx.fillStyle = T.figPanel; ctx.fill(); ctx.strokeStyle = col; ctx.lineWidth = 2; ctx.stroke(); if (inn) { var k = r * 0.7; ln([[x - k, y - k], [x + k, y + k]], col, 2); ln([[x - k, y + k], [x + k, y - k]], col, 2); } else { ctx.beginPath(); ctx.arc(x, y, 2.4, 0, 7); ctx.fillStyle = col; ctx.fill(); } }
       var x0 = small ? 46 : 62, x1 = w - 14, X = function (d) { return x1 - (x1 - x0) * d / W; };                 // d 는 동해안에서 서쪽으로: 서쪽이 왼쪽
       var y0 = 50, A = (h - 50 - 96) , p1 = y0 + A * 0.2, q0 = p1 + 32, q1 = q0 + A * 0.4, r0 = q1 + 32, r1 = h - 34;
-      var xf = Math.min(W, c.c * st.t * YR), hmax = Math.max(20, Math.abs(st.w) * Math.min(TM, yrs)), hs = nice(hmax / 4), P = [[W, hp(W, st.t, c.c)], [xf, hp(xf, st.t, c.c)], [0, 0]];
+      var xf = Math.min(W, c.c * st.t * YR), hmax = Math.max(20, Math.abs(st.w) * Math.min(TM, yrs)), hs = nice(hmax / 8), P = [[W, hp(W, st.t, c.c)], [xf, hp(xf, st.t, c.c)], [0, 0]];
       tx((st.north ? '북위 ' : '남위 ') + st.lat + '°, ' + st.t.toFixed(1) + '년 뒤 (북쪽을 바라본 동서 단면)', x0, 13, T.figInk, 'left', true, 13);
       tx('서', x0, 34, T.figInk, 'left', true, 12); tx('동해안', x1, 34, T.figInk, 'right', true, 12); tx(small ? '해면 높이의 변화 (m)' : '해면 높이의 변화 (m, 크게 과장)', (x0 + x1) / 2, 34, T.figInk, 'center', false, 12);
       var lo = sW > 0 ? -0.08 : -1.08, E = function (v) { return p1 - (p1 - y0) * (v / (R * hmax) - lo) / 1.16; };
       function box(a, b) { ctx.strokeStyle = T.figLine; ctx.lineWidth = 1; ctx.strokeRect(x0, a, x1 - x0, b - a); }
       function grid(a, b) { for (var i = 0; i <= 10; i += 2) ln([[X(i * 1e6), a], [X(i * 1e6), b]], T.figLine, 0.5); }
       [[y0, p1], [q0, q1], [r0, r1]].forEach(function (q) { grid(q[0], q[1]); });
-      var es = nice(R * hmax / 2.2); for (i = 0; i * es <= R * hmax * 1.05; i++) { ln([[x0, E(sW * i * es)], [x1, E(sW * i * es)]], i ? T.figLine : T.figInk, i ? 0.6 : 1); tx(sg(i ? sW * i * es : 0, es < 0.1 ? 2 : es < 1 ? 1 : 0), x0 - 5, E(sW * i * es), T.figInk, 'right', false, 11); }
+      var es = nice(R * hmax / 2.2); for (i = 0; i * es <= R * hmax * 1.05; i++) { ln([[x0, E(sW * i * es)], [x1, E(sW * i * es)]], i ? T.figLine : T.figInk, i ? 0.6 : 1); tx(i ? sg(sW * i * es, es < 0.1 ? 2 : es < 1 ? 1 : 0) : '0', x0 - 5, E(sW * i * es), T.figInk, 'right', false, 11); }
       ln(P.map(function (q) { return [X(q[0]), E(R * q[1])]; }), T.figBlue, 2.6); box(y0, p1);
       /* 시간–경도 도표: 왼쪽은 −wt(가로선), 오른쪽은 −wd/c_R(세로선)이 로스비파의 선에서 만난다 */
       var TY = function (t) { return q1 - (q1 - q0) * t / TM; }, tE = Math.min(TM, yrs);
       tx(small ? '시간(년)–경도: h′ 의 등치선 (간격 ' + hs + ' m)' : '시간(년)–경도 도표: 수온 약층 변화의 등치선 (간격 ' + hs + ' m), 굵은 선은 로스비파', small ? x0 : (x0 + x1) / 2, q0 - 13, T.figInk, small ? 'left' : 'center', false, small ? 11 : 12);
       ctx.save(); ctx.beginPath(); ctx.rect(x0, q0, x1 - x0, q1 - q0); ctx.clip();
-      if (st.w) for (i = 1; i < 60; i++) { var tt = i * hs / Math.abs(st.w), dd = c.c * tt * YR; if (tt > TM && dd > W) break; if (dd <= W) ln([[X(W), TY(tt)], [X(dd), TY(tt)], [X(dd), q0]], sW > 0 ? T.figRed : T.figBlue, 1.3, sW > 0 ? [] : [5, 4]); else ln([[X(W), TY(tt)], [X(0), TY(tt)]], T.figLine, 0); }
+      if (st.w) for (i = 1; i < 60; i++) { var tt = i * hs / Math.abs(st.w), dd = c.c * tt * YR; if (tt > TM || dd > W) break; ln([[X(W), TY(tt)], [X(dd), TY(tt)], [X(dd), q0]], sW > 0 ? T.figRed : T.figBlue, 1.3, sW > 0 ? [] : [5, 4]); }
       ln([[X(0), TY(0)], [X(Math.min(W, c.c * tE * YR)), TY(tE)]], T.figGreen, 3.4); ln([[x0, TY(st.t)], [x1, TY(st.t)]], T.figInk, 1.6, [7, 4]); ctx.restore();
       for (i = 0; i <= TM; i += 10) { ln([[x0 - 4, TY(i)], [x0, TY(i)]], T.figInk, 1); tx(String(i), x0 - 6, TY(i), T.figInk, 'right', false, 11); } box(q0, q1);
       ctx.beginPath(); ctx.arc(X(xf), TY(Math.min(st.t, xf / c.c / YR)), 5, 0, 7); ctx.fillStyle = T.figGreen; ctx.fill();
@@ -62,12 +62,12 @@ Sims.register('mj-rossby-gyre-adjustment', {
       if (xf < W && st.t > 0) { arrowW(X(xf), HY(P[1][1]), 30, T.figGreen, 3.4); arrowW(X(xf), E(R * P[1][1]), 30, T.figGreen, 3.4); }
       ctx.beginPath(); ctx.arc(X(st.d * 1e3), HY(H), 5.5, 0, 7); ctx.fillStyle = T.figPanel; ctx.fill(); ctx.strokeStyle = T.figInk; ctx.lineWidth = 2.2; ctx.stroke(); ctx.beginPath(); ctx.arc(X(st.d * 1e3), E(R * H), 5.5, 0, 7); ctx.fillStyle = T.figPanel; ctx.fill(); ctx.stroke();
       /* 지나간 곳의 위층 흐름: 북쪽을 바라보므로 v > 0 은 ⊗, v < 0 은 ⊙ */
-      var sy = sW > 0 ? HY(-0.0 * hmax) + 16 : r1 - 14, nm = c.v > 0 ? '북쪽' : '남쪽', eq = (c.v < 0) === (c.f > 0) ? '적도 쪽' : '극 쪽';
-      if (st.w && (x1 - X(xf)) > 30) { sym(X(Math.min(xf * 0.75, xf)), sW > 0 ? r0 + 12 : r1 - 12, 8, c.v > 0, T.figBlue); }
-      if (st.w) { var ty = sW > 0 ? r1 - 12 : r0 + 12; sym(small ? x0 + 14 : x0 + 20, ty, 7, c.v > 0, T.figBlue); tx((c.v > 0 ? '지면으로 들어감: ' : '지면에서 나옴: ') + nm + ' (' + eq + ')', x0 + (small ? 26 : 34), ty, T.figInk, 'left', false, 11); }
-      oL.set((c.L / 1e3).toFixed(0) + ' km'); oC.set('서쪽으로 ' + (c.c >= 0.1 ? (c.c * 100).toFixed(1) : (c.c * 100).toPrecision(2)) + ' cm/s'); oW.set(yrs.toPrecision(2) * 1 + '년'); oA.set(tp.toFixed(1) + '년' + (st.t >= tp ? ' (이미 지났다)' : ' (아직)'));
+      var nm = c.v > 0 ? '북쪽' : '남쪽', eq = (c.v < 0) === (c.f > 0) ? '적도 쪽' : '극 쪽';
+      if (st.w && (x1 - X(xf)) > 30) { sym(X(xf * 0.75), Math.max(r0 + 10, HY(hp(xf * 0.75, st.t, c.c)) - 17), 8, c.v > 0, T.figBlue); }
+      if (st.w) { var ty = sW > 0 ? r1 - 12 : r0 + 12; sym(x1 - 186, ty, 7, c.v > 0, T.figBlue); tx((c.v > 0 ? '지면으로 들어감: ' : '지면에서 나옴: ') + nm + ' (' + eq + ')', x1 - 173, ty, T.figInk, 'left', false, 11); }
+      oL.set((c.L / 1e3).toFixed(0) + ' km'); oC.set('서쪽으로 ' + (c.c >= 0.1 ? (c.c * 100).toFixed(1) : (c.c * 100).toPrecision(2)) + ' cm/s'); oW.set((yrs < 10 ? yrs.toFixed(1) : yrs.toFixed(0)) + '년'); oA.set(tp.toFixed(1) + '년' + (st.t >= tp ? ' (이미 지났다)' : ' (아직)'));
       oH.set(Math.abs(H) < 0.5 ? '0 m' : Math.abs(H).toFixed(0) + ' m ' + (H > 0 ? '깊어짐' : '얕아짐')); oE.set(Math.abs(H) < 0.5 ? '0 m' : (R * Math.abs(H)).toFixed(2) + ' m ' + (H > 0 ? '높아짐' : '낮아짐'));
-      oV.set(st.w ? nm + ' (' + eq + ') ' + (Math.abs(c.v) * 100).toFixed(1) + ' cm/s' : '0'); warn.textContent = -Math.min(0, P[0][1]) > c.h1 ? '⚠ 위층이 평균 두께(약 ' + c.h1.toFixed(0) + ' m)보다 더 얕아져야 하는 값이다. 이 선형 식을 쓸 수 있는 범위를 벗어났다.' : P[0][1] > 2 * c.h1 ? '⚠ 위층의 변화가 평균 두께(약 ' + c.h1.toFixed(0) + ' m)의 두 배를 넘었다. 선형 식의 값은 크기를 짐작하는 데에만 쓴다.' : '실선·점선의 모양은 본문의 해를 그대로 셈한 것이다. 적도 부근(위도 10° 안쪽)은 제외한다.';
+      oV.set(st.w ? nm + ' (' + eq + ') ' + (Math.abs(c.v) * 100).toFixed(1) + ' cm/s' : '0'); warn.textContent = -Math.min(0, P[0][1]) > c.h1 ? '⚠ 위층이 평균 두께(약 ' + c.h1.toFixed(0) + ' m)보다 더 얕아져야 하는 값이다. 이 선형 식을 쓸 수 있는 범위를 벗어났다.' : P[0][1] > 2 * c.h1 ? '⚠ 위층의 변화가 평균 두께(약 ' + c.h1.toFixed(0) + ' m)의 두 배를 넘었다. 선형 식의 값은 크기를 짐작하는 데에만 쓴다.' : '바닥은 평평하고 아래층은 멈추어 있다고 둔다. 적도 부근(위도 10° 안쪽)은 제외한다.';
     }
     var warn = api.el('p', 'sim-hint', ''); api.stage.appendChild(warn);
     var loop = api.loop(function (dt) { if (!run || !(dt > 0)) return; self = true; sT.set(Math.min(TM, st.t + dt * 2)); self = false; if (st.t >= TM) toggle(); });
