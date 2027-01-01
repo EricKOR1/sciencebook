@@ -84,8 +84,8 @@
         ctx.save(); ctx.beginPath(); ctx.rect(B.x, B.y, B.w, B.h); ctx.clip(); ctx.strokeStyle = T.figMuted; ctx.lineWidth = 1.6; ctx.setLineDash([6, 4]); ctx.beginPath(); for (i = 1; i <= 200; i++) { var r = i * 0.05; if (i > 1) ctx.lineTo(bX(r), bY(vc(k, r))); else ctx.moveTo(bX(r), bY(vc(k, r))); } ctx.stroke(); ctx.setLineDash([]); ctx.restore();
         pts.forEach(function (p) { dot(bX(p.R), bY(p.v), 4.5, T.figRed, T.figInk, 1.2); });
         if (tp) dot(bX(tp.R), bY(tp.v), 5.5, 'transparent', T.figRed, 2);
-        text('파선: 정해 둔 회전', B.x + B.w - 5, B.y + (k === 2 ? B.h - 20 : k === 1 ? 14 : 14), { a: 'right', s: 11, c: T.figMuted, halo: 1 });
-        text(pts.length ? '찍은 점 ' + pts.length + '개' : '아직 찍은 점이 없다', B.x + B.w - 5, B.y + (k === 2 ? B.h - 6 : 28), { a: 'right', s: 11, c: T.figMuted, halo: 1 });
+        text('파선: 정해 둔 회전', B.x + B.w - 5, B.y + (k === 1 ? 14 : B.h - 20), { a: 'right', s: 11, c: T.figMuted, halo: 1 });
+        text(pts.length ? '찍은 점 ' + pts.length + '개' : '아직 찍은 점이 없다', B.x + B.w - 5, B.y + (k === 1 ? 28 : B.h - 6), { a: 'right', s: 11, c: T.figMuted, halo: 1 });
         rR.set(R.toFixed(1) + ' kpc'); rV.set((vv > 0.5 ? '+' : '') + num(vv, 0) + ' km/s' + (vv > 0.5 ? ' (멀어진다)' : vv < -0.5 ? ' (다가온다)' : ''));
         rT.set(tp ? 'R = ' + tp.R.toFixed(1) + ' kpc, 시선속도 ' + (tp.vr > 0.5 ? '+' : '') + num(tp.vr, 0) + ' km/s' : '접선점이 없다');
         rD.set(k === 2 ? '어디서나 0 이라 정할 수 없다' : tw != null ? tw.toFixed(1) + ' kpc' : '없다'); bP.disabled = !tp;

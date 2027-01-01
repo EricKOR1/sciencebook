@@ -56,7 +56,7 @@
         flow(xg + uw * 0.3, L.y + 38, xg + uw * 0.3, bt + 14, st.q, T.figBlue); text('유입 ' + st.q.toFixed(1), xg + uw * 0.3, L.y + 28, { a: 'center', b: 1 }); 
         flow(x0 + bw * 0.47, bt + 14, x0 + bw * 0.47, L.y + 38, st.e, T.figRed); text('유출 ' + st.e.toFixed(1), x0 + bw * 0.47, L.y + 28, { a: 'center', b: 1 });
         text('점: 기체 속 금속(빽빽할수록 Z 가 크다)', x0, bb + 20, { s: 11.5, c: T.figMuted }); text('지금 기체의 몫 ' + fg.toFixed(2) + ',  Z = ' + Z.toFixed(4), x0, bb + 40, { b: 1, s: 12.5 });
-        if (r.blocked) { text('유입이 많아 기체의 몫이 ' + r.lim.toFixed(2) + ' 아래로', x0 + bw - 4, L.y + 50, { a: 'right', s: 11, c: T.figRed, halo: 1 }); text('내려가지 못한다. ' + r.f.toFixed(2) + ' 에서 멈췄다.', x0 + bw - 4, L.y + 65, { a: 'right', s: 11, c: T.figRed, halo: 1 }); }
+        if (r.blocked) text('유입이 많아 ' + r.lim.toFixed(2) + ' 아래로 못 내려간다. ' + r.f.toFixed(2) + ' 에서 멈춘다.', x0, bb + 56, { s: 11, c: T.figRed });
         // ── Z – ln(1/f)
         function frame(F, t, xn) { text(t, F.x - 46, F.y - 13, { b: 1, s: 12.5 }); ctx.fillStyle = T.figPanel; ctx.fillRect(F.x, F.y, F.w, F.h); ctx.strokeStyle = T.figLine; ctx.lineWidth = 1; ctx.strokeRect(F.x, F.y, F.w, F.h); text(xn, F.x + F.w / 2, F.y + F.h + 32, { a: 'center', s: 11.5, c: T.figMuted }); }
         frame(A, '기체의 금속 함량 Z', 'ln(1/기체의 몫) — 오른쪽일수록 기체가 적다');
