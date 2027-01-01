@@ -144,7 +144,14 @@ $$
 
 **확인** $\nabla\cdot(\mathbf{v}\times\mathbf{c}) = \mathbf{c}\cdot(\nabla\times\mathbf{v})$ 이므로 $\mathbf{c}\cdot\int(\nabla\times\mathbf{v})\,d\tau = \oint(\mathbf{v}\times\mathbf{c})\cdot d\mathbf{a} = -\mathbf{c}\cdot\oint\mathbf{v}\times d\mathbf{a}$ 이다. $\mathbf{c}$ 가 임의이므로 위 식이 성립한다.
 
-이 두 식은 전자기학 3에서 $\mathbf{P}\cdot\nabla'(1/\lvert\mathbf{r}-\mathbf{r}'\rvert)$ 를 '발산 + 표면 항'으로 나누어 속박 전하를 얻은 계산의 **회전판**이다. 그때 발산이 $\rho_b$ 를, 표면 항이 $\sigma_b$ 를 주었듯이, 이번에는 회전이 $\mathbf{J}_b$ 를, 표면 항이 $\mathbf{K}_b$ 를 준다.
+이 두 식은 전자기학 3에서 속박 전하를 얻은 계산의 **회전판**이다. 두 계산을 나란히 놓으면 이렇다.
+
+| 견줄 것 | 전기(전자기학 3) | 자기(이 단원 ③) |
+|---|---|---|
+| 나누는 식 | $\mathbf{P}\cdot\nabla'(1/\lvert\mathbf{r}-\mathbf{r}'\rvert)$ | $\mathbf{M}\times\nabla'(1/\lvert\mathbf{r}-\mathbf{r}'\rvert)$ |
+| 나눈 꼴 | 발산 + 표면 항 | 회전 + 표면 항 |
+| 부피에 남는 것 | 발산이 $\rho_b$ 를 준다 | 회전이 $\mathbf{J}_b$ 를 준다 |
+| 표면에 남는 것 | 표면 항이 $\sigma_b$ 를 준다 | 표면 항이 $\mathbf{K}_b$ 를 준다 |
 
 ### 디딤돌 3. 균일하게 편극된 구 — 전자기학 3의 결과 빌려 오기
 
@@ -235,6 +242,17 @@ $$
 $$
 
 이다. 이것은 $d\mathbf{L}/dt = \boldsymbol{\omega}\times\mathbf{L}$ 꼴이므로 $\mathbf{L}$ 은 크기와 $\mathbf{B}$ 와의 각을 그대로 둔 채 $\mathbf{B}$ 축 둘레를 각속도 $\boldsymbol{\omega} = -\gamma\mathbf{B}$ 로 돈다. 이것이 **라모어 세차 운동**(Larmor precession)이다. 팽이가 중력 토크를 받아 쓰러지지 않고 도는 것과 같다. 토크는 $\mathbf{m}$ 을 $\mathbf{B}$ 쪽으로 '쓰러뜨리지' 못하고 돌게만 하므로, 실제 정렬은 원자끼리의 충돌·격자 진동이 에너지를 빼앗아 갈 때 일어난다(②의 상자성).
+
+<!-- fig:emag-5-larmor-precession -->
+
+지금까지 얻은 네 식은 쓰는 조건이 서로 다르다.
+
+| 양 | 식 | 언제 쓰는가 | 뜻 |
+|---|---|---|---|
+| 토크 | $\mathbf{N} = \mathbf{m}\times\mathbf{B}$ | 균일한 장 속의 모든 전류 고리(알짜 힘은 0) | $\mathbf{m}$ 을 $\mathbf{B}$ 쪽으로 돌리려 한다 |
+| 에너지 | $U = -\mathbf{m}\cdot\mathbf{B}$ | 크기가 일정한 $\mathbf{m}$ ($\theta = \pi/2$ 에서 $U = 0$) | $\mathbf{m}\parallel\mathbf{B}$ 일 때 가장 낮다 |
+| 힘 | $\mathbf{F} = \nabla(\mathbf{m}\cdot\mathbf{B})$ | 불균일한 장 속의 작은 고리($\mathbf{m}$ 은 상수로 놓고 미분) | $\mathbf{m}\parallel\mathbf{B}$ 이면 센 장 쪽으로 끌린다 |
+| 세차 각속도 | $\boldsymbol{\omega} = -\gamma\mathbf{B}$ | 각운동량을 가진 쌍극자($\mathbf{m} = \gamma\mathbf{L}$) | $\mathbf{L}$ 의 크기와 $\mathbf{B}$ 와의 각은 그대로이다 |
 
 #### 예제 2 — 코일 축 위의 작은 자석이 받는 힘
 
@@ -355,13 +373,18 @@ $$
 
 이다(**랑주뱅 함수**. 전자기학 3의 $L(x)$ 와 같은 함수인데, 이 단원에서는 각운동량 $L$ 과 구별하려고 $\mathcal{L}$ 로 쓴다). 자기화는 $M = nm\,\mathcal{L}(x)$ 이다.
 
-- $x \ll 1$ (약한 장, 높은 온도): $\mathcal{L}(x) \approx x/3$ 이므로 $M = \dfrac{nm^2}{3k_\mathrm{B}T}B$. $B \approx \mu_0H$ 로 놓으면 **퀴리 법칙**
+두 극한에서 이 식은 간단해진다.
+
+| 극한 | 조건 | $\mathcal{L}(x)$ | 자기화 $M$ |
+|---|---|---|---|
+| $x \ll 1$ | 약한 장, 높은 온도 | $\approx x/3$ | $\dfrac{nm^2}{3k_\mathrm{B}T}B$ |
+| $x \gg 1$ | 센 장, 낮은 온도 | $\to 1$ (모든 쌍극자가 정렬) | **포화 자기화** $M_s = nm$ 에 다가간다 |
+
+$x \ll 1$ 인 쪽에서 $B \approx \mu_0H$ 로 놓으면 **퀴리 법칙**을 얻는다.
 
 $$
 \chi_\text{상자성} = \frac{\mu_0nm^2}{3k_\mathrm{B}T} = \frac{C}{T}
 $$
-
-- $x \gg 1$ (센 장, 낮은 온도): $\mathcal{L}\to1$, 모든 쌍극자가 정렬하여 **포화 자기화** $M_s = nm$ 에 다가간다.
 
 무기화학 「배위 화학 Ⅱ」에서는 같은 법칙을 양자화된 스핀 준위의 볼츠만 분포로 유도하여 $m^2$ 자리에 $g^2\mu_\mathrm{B}^2S(S+1)$ 이 들어간 식을 얻었다. 고전적 계산은 모멘트의 방향이 연속적이라고 본 극한이며, $x \ll 1$ 에서는 $m^2 \to g^2\mu_\mathrm{B}^2S(S+1)$ 로 바꾸기만 하면 두 결과가 일치한다. 실온에서 $\mu_\mathrm{B}$ 하나가 $1\ \mathrm{T}$ 속에서 갖는 $x$ 는 $\mu_\mathrm{B}B/k_\mathrm{B}T = 2.2\times10^{-3}$ 에 불과하므로, 보통의 실험실 조건은 언제나 퀴리 법칙 영역이다.
 
@@ -442,6 +465,15 @@ $$
 편극 $\mathbf{P}$ 가 전기 쌍극자 밀도였던 것과 같다. 이제 물음은 "자기화 $\mathbf{M}(\mathbf{r}')$ 를 가진 물체가 바깥(또는 안)의 점 $\mathbf{r}$ 에 만드는 자기장은 무엇인가"이다.
 
 #### 유도 — 쌍극자의 퍼텐셜을 부피에 대해 더하기
+
+유도는 네 단계로 나아간다.
+
+| 단계 | 하는 일 | 쓰는 식 | 얻는 것 |
+|---|---|---|---|
+| 1 | $\mathbf{M}\,d\tau'$ 의 퍼텐셜을 모두 더한다 | 쌍극자의 $\mathbf{A}$ (디딤돌 1) | $\mathbf{A}(\mathbf{r})$ 의 부피 적분 |
+| 2 | 적분할 식을 두 항으로 나눈다 | 곱의 회전(디딤돌 2) | $\nabla'\times\mathbf{M}$ 이 든 항과 전체가 회전인 항 |
+| 3 | 전체가 회전인 항을 표면으로 옮긴다 | 회전의 부피 적분(디딤돌 2) | $\mathbf{M}\times\hat{\mathbf{n}}'$ 의 표면 적분 |
+| 4 | 전류가 만드는 퍼텐셜과 꼴을 견준다 | $\mathbf{J}$, $\mathbf{K}$ 의 퍼텐셜 | 속박 전류 $\mathbf{J}_b$, $\mathbf{K}_b$ |
 
 부피 요소 $d\tau'$ 의 쌍극자 $\mathbf{M}\,d\tau'$ 가 만드는 벡터 퍼텐셜(디딤돌 1)을 더하고, $\nabla'\dfrac{1}{\lvert\mathbf{r}-\mathbf{r}'\rvert} = \dfrac{\mathbf{r}-\mathbf{r}'}{\lvert\mathbf{r}-\mathbf{r}'\rvert^3}$ 를 쓰면
 
@@ -532,6 +564,14 @@ $\mathbf{H}$ 의 단위는 $\mathbf{M}$ 과 같은 $\mathrm{A/m}$ 이다. 실험
 > \nabla\cdot\mathbf{H} = -\nabla\cdot\mathbf{M}
 > $$
 > 이므로, $\mathbf{M}$ 의 발산이 0이 아닌 곳(특히 $\mathbf{M}$ 이 표면을 뚫고 끝나는 곳)이 있으면 $\mathbf{H}$ 는 $\mathbf{J}_f$ 와 비오–사바르 꼴로 계산한 것과 다르다. 앙페르 법칙만으로 $\mathbf{H}$ 를 구할 수 있는 것은 무한 솔레노이드·토로이드·무한 원통처럼 **대칭이 충분하고 $\mathbf{M}$ 이 표면에서 끊기지 않는** 경우뿐이다. 전자기학 3에서 $\nabla\times\mathbf{D} = \nabla\times\mathbf{P}$ 때문에 $\mathbf{D}$ 를 자유 전하만으로 구할 수 없었던 것과 정확히 대응한다.
+
+$\mathbf{B}$, $\mathbf{M}$, $\mathbf{H}$ 의 회전과 발산을 나란히 놓으면 이렇다.
+
+| 장 | 회전 | 발산 | 읽는 법 |
+|---|---|---|---|
+| $\mathbf{B}$ | $\mu_0(\mathbf{J}_f + \mathbf{J}_b)$ | 언제나 0 | 모든 전류가 만든다 |
+| $\mathbf{M}$ | $\mathbf{J}_b$ | 0이 아닐 수 있다 | 표면을 뚫고 끝나는 곳에 발산이 있다 |
+| $\mathbf{H}$ | $\mathbf{J}_f$ | $-\nabla\cdot\mathbf{M}$ | 자유 전류와 $\mathbf{M}$ 의 발산을 모두 알아야 정해진다 |
 
 #### '자기 전하' 그림
 
@@ -700,6 +740,8 @@ $$
 
 부피 $V$ 가 지워지므로 조건은 물질(밀도와 감수율)에만 의존한다.
 
+<!-- fig:emag-5-para-dia-force -->
+
 #### 예제 11 — 개구리를 띄우는 데 필요한 자기장
 
 생물은 대부분 물이다. 물($\rho = 1000\ \mathrm{kg/m^3}$, $\chi_m = -9.0\times10^{-6}$)로 된 물체를 띄우는 데 필요한 $B\,dB/dz$ 를 구하시오. 중심 자기장이 $16\ \mathrm{T}$ 인 자석이라면 필요한 장의 기울기는 대략 얼마인가?
@@ -735,10 +777,12 @@ $B \approx 16\ \mathrm{T}$ 근처라면 $dB/dz \approx 1370/16 \approx 86\ \math
 
 #### 균일하게 자기화된 구
 
-반지름 $R$ 인 구가 균일한 자기화 $\mathbf{M} = M\hat{\mathbf{z}}$ 를 가진다(영구 자석 공). 자유 전류가 어디에도 없으므로 $\nabla\times\mathbf{H} = 0$ 이고, $\mathbf{H}$ 를 **자기 스칼라 퍼텐셜** $W$ 의 기울기로 쓸 수 있다: $\mathbf{H} = -\nabla W$. 그러면 $\nabla\cdot\mathbf{H} = -\nabla\cdot\mathbf{M}$ 은 $\nabla^2W = \nabla\cdot\mathbf{M}$ 이 되고, 구의 안과 밖에서 $\mathbf{M}$ 이 균일하거나 0이므로 $\nabla^2W = 0$ 이다. 남은 일은 표면의 경계 조건이다.
+반지름 $R$ 인 구가 균일한 자기화 $\mathbf{M} = M\hat{\mathbf{z}}$ 를 가진다(영구 자석 공). 자유 전류가 어디에도 없으므로 $\nabla\times\mathbf{H} = 0$ 이고, $\mathbf{H}$ 를 **자기 스칼라 퍼텐셜** $W$ 의 기울기로 쓸 수 있다: $\mathbf{H} = -\nabla W$. 그러면 $\nabla\cdot\mathbf{H} = -\nabla\cdot\mathbf{M}$ 은 $\nabla^2W = \nabla\cdot\mathbf{M}$ 이 되고, 구의 안과 밖에서 $\mathbf{M}$ 이 균일하거나 0이므로 $\nabla^2W = 0$ 이다. 남은 일은 표면($r = R$)의 경계 조건이다. 두 조건을 $W$ 로 옮기면 이렇다.
 
-- $K_f = 0$ 이므로 $\mathbf{H}^\parallel$ 연속 → $W$ 연속: $W_\text{안}(R,\theta) = W_\text{밖}(R,\theta)$
-- $B^\perp$ 연속 → $H^\perp + M^\perp$ 연속: $-\dfrac{\partial W_\text{밖}}{\partial r}\Big|_R = -\dfrac{\partial W_\text{안}}{\partial r}\Big|_R + M\cos\theta$
+| 경계 조건 | 뜻하는 것 | $r = R$ 에서 $W$ 로 쓴 식 |
+|---|---|---|
+| $\mathbf{H}^\parallel$ 연속($K_f = 0$ 이므로) | $W$ 연속 | $W_\text{안}(R,\theta) = W_\text{밖}(R,\theta)$ |
+| $B^\perp$ 연속 | $H^\perp + M^\perp$ 연속 | $-\dfrac{\partial W_\text{밖}}{\partial r} = -\dfrac{\partial W_\text{안}}{\partial r} + M\cos\theta$ |
 
 경계 조건이 $\cos\theta$ 하나만 담고 있으므로, 전자기학 2의 변수 분리 해 가운데 $l = 1$ 항만 남는다. 원점에서 유한하고 무한대에서 0이 되는 해는
 
@@ -781,6 +825,8 @@ $$
 
 긴 막대는 자기 전하가 멀리 떨어진 두 끝에만 있어 안쪽 $\mathbf{H}$ 가 거의 0이고, 얇은 판은 넓은 두 면의 자기 전하가 평행판 축전기처럼 안쪽에 $-\mathbf{M}$ 의 장을 만든다. (타원체에서는 세 축의 인자를 더하면 1이다.) 영구 자석을 짧고 넓게 만들수록 자기 스스로 만든 반자기화 장이 커져 자기화를 거꾸로 돌리려 하므로, 자석의 재료는 그 장을 버틸 만큼 보자력이 커야 한다(⑧, ⑨).
 
+<!-- fig:emag-5-demag-shapes -->
+
 #### 균일한 장 속의 선형 자성체 구
 
 이번에는 균일한 장 $\mathbf{B}_0 = \mu_0\mathbf{H}_0$ 속에 투자율 $\mu$ 인 선형 물질의 구를 놓는다. 구가 균일하게 자기화된다고 가정하고 모순이 없는지 확인하자. 구 안의 $\mathbf{H}$ 는 걸어 준 장과 구 자신의 반자기화 장의 합이다.
@@ -800,10 +846,13 @@ $$
 
 이다. 전자기학 3의 유전체 구 $\mathbf{E}_\text{안} = \dfrac{3}{\varepsilon_r+2}\mathbf{E}_0$ 와 비교하면 $\mathbf{H}_\text{안}$ 이 $\mathbf{E}_\text{안}$ 의 자리에 있다($\mathbf{H}_\text{안} = \dfrac{3}{\mu_r+2}\mathbf{H}_0$).
 
-**극한 점검**
-- $\mu_r = 1$: $\mathbf{B}_\text{안} = \mathbf{B}_0$ (물질이 없는 것과 같다).
-- $\mu_r\to\infty$ (연철): $\mathbf{B}_\text{안}\to3\mathbf{B}_0$. 아무리 투자율이 커도 구 안의 자기장은 3배를 넘지 못한다. 반자기화 장이 자기화를 제한하기 때문이다.
-- $\mu_r = 0$ ($\chi_m = -1$, **완전 반자성**): $\mathbf{B}_\text{안} = 0$. 초전도체가 자기장을 밀어내는 마이스너 효과의 거시적 모형이다.
+**극한 점검** 비투자율이 세 극한값일 때 $\mathbf{B}_\text{안}$ 은 다음과 같다.
+
+| 극한 | $\mathbf{B}_\text{안}$ | 뜻 |
+|---|---|---|
+| $\mu_r = 1$ | $\mathbf{B}_0$ | 물질이 없는 것과 같다 |
+| $\mu_r\to\infty$ (연철) | $\to3\mathbf{B}_0$ | 아무리 투자율이 커도 3배를 넘지 못한다. 반자기화 장이 자기화를 제한하기 때문이다 |
+| $\mu_r = 0$ ($\chi_m = -1$, **완전 반자성**) | 0 | 초전도체가 자기장을 밀어내는 마이스너 효과의 거시적 모형이다 |
 
 #### 예제 12 — 철 구, 알루미늄 구, 초전도체 구
 
@@ -955,6 +1004,14 @@ B = -\mu_0\frac{L_m}{g}H_m
 $$
 
 의 교점이다. 네오디뮴 자석의 반자기화 곡선은 거의 직선 $B \approx B_r + \mu_0H$ 이므로 교점은 $B = \dfrac{B_r}{1 + g/L_m}$ 이다. 간극에 저장되는 장의 에너지는 자석 부피당 $\lvert BH\rvert$ 에 비례하므로, 같은 간극을 만드는 데 필요한 자석의 부피는 $\lvert BH\rvert$ 가 클수록 작다. 그 최댓값 $(BH)_\text{max}$ (**최대 에너지 곱**)이 영구 자석의 성능 지표이며, 직선 반자기화 곡선에서는 $B = B_r/2$ 일 때 $(BH)_\text{max} = B_r^2/4\mu_0$ 이다.
+
+두 장치의 간극을 나란히 놓으면 이렇다(철심·자석과 간극의 단면적이 같다고 볼 때).
+
+| 견줄 것 | 간극이 있는 전자석 | 영구 자석과 간극 |
+|---|---|---|
+| $\oint\mathbf{H}\cdot d\mathbf{l}$ | $NI$ | 0 (자유 전류 없음) |
+| 간극의 $B$ | $\dfrac{\mu_0NI}{L/\mu_r + g}$ | $\dfrac{B_r}{1 + g/L_m}$ (반자기화 곡선이 $B \approx B_r + \mu_0H$ 일 때) |
+| 철심 또는 자석 속의 $\mathbf{H}$ | $\mathbf{B}$ 와 같은 방향, 크기 $\dfrac{B}{\mu_r\mu_0}$ | $\mathbf{B}$ 와 반대 방향, 크기 $\dfrac{g}{L_m}\dfrac{B}{\mu_0}$ |
 
 #### 예제 15 — 네오디뮴 자석이 만드는 간극 자기장
 

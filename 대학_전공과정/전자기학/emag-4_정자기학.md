@@ -169,7 +169,13 @@ $$
 
 전기 쌍극자 항이 이 둘째 항에서 나왔듯, ⑧에서 자기 쌍극자 항도 이 항에서 나온다.
 
-**예** $r=10r'$ 이고 $\gamma=0$ 이면 정확한 값은 $1/(r-r')=1/(0.9r)=1.1111/r$ 이고, 두 항까지의 전개는 $1/r+0.1/r=1.1000/r$ 로 1 % 안으로 맞는다. 셋째 항 $r'^2P_2(1)/r^3=0.01/r$ 까지 넣으면 $1.1100/r$ 이 된다.
+**예** $r=10r'$ 이고 $\gamma=0$ 이면 정확한 값은 $1/(r-r')=1/(0.9r)=1.1111/r$ 이다. 항을 하나씩 더하면 다음처럼 이 값에 다가간다.
+
+| 어디까지 | 더한 항 | 합 | 정확한 값보다 |
+|---|---|---|---|
+| $l=0$ | $1/r$ | $1.0000/r$ | 10 % 작다 |
+| $l=1$ | $r'P_1(1)/r^2=0.1/r$ | $1.1000/r$ | 1 % 작다 |
+| $l=2$ | $r'^2P_2(1)/r^3=0.01/r$ | $1.1100/r$ | 0.1 % 작다 |
 
 ---
 
@@ -185,13 +191,21 @@ $$
 \mathbf{F} = q\left(\mathbf{E} + \mathbf{v}\times\mathbf{B}\right)
 $$
 
-이것이 **로런츠 힘(Lorentz force)** 이다. 전기장은 정지한 시험 전하로, 자기장 $\mathbf{B}$ 는 움직이는 시험 전하가 받는 힘 가운데 속도에 비례하는 부분으로 정의된다. 이 식은 맥스웰 방정식에서 나오는 것이 아니라 그와 나란히 세우는 독립된 가정이다. 장이 전하를 어떻게 움직이는지는 이 식이, 전하가 장을 어떻게 만드는지는 맥스웰 방정식이 말한다.
+이것이 **로런츠 힘(Lorentz force)** 이다. 두 장은 이 힘으로 정의된다(아래 표). 이 식은 맥스웰 방정식에서 나오는 것이 아니라 그와 나란히 세우는 독립된 가정이다. 장이 전하를 어떻게 움직이는지는 이 식이, 전하가 장을 어떻게 만드는지는 맥스웰 방정식이 말한다.
 
 **자기력은 일을 하지 않는다.** 전하가 $d\mathbf{l}=\mathbf{v}\,dt$ 만큼 움직일 때 자기력이 하는 일은 $q(\mathbf{v}\times\mathbf{B})\cdot\mathbf{v}\,dt=0$ 이다. 따라서 운동 에너지의 변화율은 전기장만으로 정해진다.
 
 $$
 \frac{dK}{dt} = \mathbf{F}\cdot\mathbf{v} = q\,\mathbf{E}\cdot\mathbf{v}
 $$
+
+로런츠 힘의 두 부분을 나란히 놓으면 이렇다.
+
+| | 전기력 | 자기력 |
+|---|---|---|
+| 식 | $q\mathbf{E}$ | $q\mathbf{v}\times\mathbf{B}$ |
+| 장을 정의하는 방법 | 정지한 시험 전하가 받는 힘 | 움직이는 시험 전하가 받는 힘 가운데 속도에 비례하는 부분 |
+| 전하에 하는 일의 시간 비율 | $q\mathbf{E}\cdot\mathbf{v}$ | 0 (힘이 늘 $\mathbf{v}$ 에 수직) |
 
 자석이 쇠붙이를 들어 올리는 장면은 이 결론과 어긋나 보이지만, 그 일을 실제로 하는 것은 자기력이 아니라는 점을 「물질 속의 자기장」과 「전자기 유도와 맥스웰 방정식」에서 따져 본다.
 
@@ -222,6 +236,8 @@ $$
 
 > [!IMPORTANT]
 > **도는 전하는 반자성이다.** 도는 양전하는 $+z$ 에서 보아 시계 방향, 즉 $-\hat{\mathbf{z}}$ 방향의 자기 쌍극자 모멘트를 가진 고리 전류와 같다. 음전하는 반대 방향으로 돌지만 전하의 부호도 반대여서 역시 $-\hat{\mathbf{z}}$ 방향이다. 어느 전하든 회전 운동이 만드는 자기 모멘트는 **바깥 자기장과 반대**이고 그 크기는 $\mu=\tfrac{1}{2}\lvert q\rvert v_\perp r_c=K_\perp/B$ ($K_\perp=\tfrac{1}{2}mv_\perp^2$)이다. 플라스마가 자기장을 밀어내는 성질과 STEP 5의 자기 거울이 이 사실에서 나온다.
+
+<!-- fig:emag-4-gyration-moment -->
 
 #### 속력이 빠를 때
 
@@ -286,8 +302,15 @@ $$
 
 물리적 그림은 이렇다. 양전하가 전기장 방향으로 가속되면 빨라져 회전 반지름이 커지고, 되돌아올 때는 느려져 반지름이 작아진다. 큰 반원과 작은 반원이 번갈아 이어지면서 궤도의 중심이 $\mathbf{E}$ 와 $\mathbf{B}$ 모두에 수직으로 밀려간다. 전하 부호가 바뀌면 가속되는 쪽과 도는 방향이 함께 뒤집혀 표류 방향은 그대로이다.
 
+전기장 대신 일정한 힘 $\mathbf{F}$ (예: 중력 $m\mathbf{g}$)가 있어도 같은 논리로 표류 속도를 얻는다. 두 표류의 차이는 $q$ 가 약분되는지에서 온다.
+
+| 표류의 원인 | 표류 속도 | 전하 $q$ | 양이온과 전자 | 알짜 전류 |
+|---|---|---|---|---|
+| $\mathbf{B}$ 에 수직인 전기장 $\mathbf{E}$ | $\mathbf{v}_d=\mathbf{E}\times\mathbf{B}/B^2$ | $\mathbf{F}=q\mathbf{E}$ 의 $q$ 가 약분된다 | 같은 방향, 같은 속력 | 없다 |
+| 일정한 힘 $\mathbf{F}$ | $\mathbf{v}_F=\mathbf{F}\times\mathbf{B}/(qB^2)$ | 분모에 남는다 | **반대** 방향 | 생긴다 |
+
 > [!NOTE]
-> 전기장 대신 일정한 힘 $\mathbf{F}$ (예: 중력 $m\mathbf{g}$)가 있으면 같은 논리로 $\mathbf{v}_F=\mathbf{F}\times\mathbf{B}/(qB^2)$ 이다. 이때는 $q$ 가 분모에 남아 양이온과 전자가 **반대로** 표류하고 전류가 생긴다. 전기장의 경우에만 $\mathbf{F}=q\mathbf{E}$ 의 $q$ 가 약분된다. 또 $\mathbf{E}$ 에 $\mathbf{B}$ 와 나란한 성분이 있으면 그 성분은 자기장 방향으로 입자를 계속 가속한다. 표류 속도가 광속을 넘는 $E>cB$ 이면 이 풀이는 성립하지 않는다(그런 기준틀이 없다).
+> $\mathbf{E}$ 에 $\mathbf{B}$ 와 나란한 성분이 있으면 그 성분은 자기장 방향으로 입자를 계속 가속한다. 표류 속도가 광속을 넘는 $E>cB$ 이면 이 풀이는 성립하지 않는다(그런 기준틀이 없다).
 
 #### 처음에 정지한 입자 — 사이클로이드
 
@@ -352,6 +375,8 @@ $\mathbf{E}=1.00\times10^4\ \mathrm{V/m}\ \hat{\mathbf{y}}$, $\mathbf{B}=0.0100\
 
 운반자가 여러 종류이면 $\mathbf{J}=\sum_in_iq_i\mathbf{v}_i$ 이다(일반물리학 「전류·회로와 자기장」의 $J=nqv_d$). 곡면 $S$ 를 지나는 전류는 $I=\int_S\mathbf{J}\cdot d\mathbf{a}$, 곡선 $C$ 를 가로지르는 면전류는 $I=\int_C\lvert\mathbf{K}\times d\mathbf{l}\rvert$ 처럼 흐름에 수직인 성분만 센다. 세 표현은 서로 바꿔 쓸 수 있다: $I\,d\mathbf{l}\leftrightarrow\mathbf{K}\,da\leftrightarrow\mathbf{J}\,d\tau$. 아래의 모든 공식을 선전류로 쓴 것은 이 대응으로 면·부피 전류의 식으로 옮겨 쓴다.
 
+<!-- fig:emag-4-current-distributions -->
+
 #### 전하 보존에서 연속 방정식으로
 
 부피 $\mathcal{V}$ 안의 전하 $Q=\int\rho\,d\tau$ 가 줄어드는 비율은 경계면 $S$ 로 빠져나가는 전류와 같아야 한다. 전하는 생기거나 없어지지 않기 때문이다.
@@ -377,6 +402,15 @@ $$
 $$
 
 이 되어, 전류는 어디서도 쌓이거나 비지 않고 닫힌 고리를 이루며 흐른다. 회로의 분기점 법칙(키르히호프 제1법칙)은 이 식을 분기점을 둘러싼 작은 곡면에 적분한 것이다. 하나의 점전하가 움직이는 것은 정상 전류가 아니다(그 자리의 $\rho$ 가 변한다). 그래서 이 단원의 식은 '움직이는 점전하 하나의 자기장'을 정확히 주지 않으며, 그것은 「퍼텐셜과 복사」의 리에나르–비헤르트 장에서 다룬다. 다만 속력이 작으면 근사적으로 쓸 수 있다.
+
+전하 밀도가 변하는 흐름과 정상 전류를 견주면 이렇다.
+
+| | 전하 밀도가 변하는 흐름 | 정상 전류 |
+|---|---|---|
+| 연속 방정식 | $\nabla\cdot\mathbf{J}=-\partial\rho/\partial t$ | $\nabla\cdot\mathbf{J}=0$ |
+| 닫힌 곡면을 빠져나가는 전류 | 안쪽 전하가 줄어드는 비율 | 0 (분기점 법칙) |
+| 예 | 움직이는 점전하 하나, 충전되는 축전기(⑤) | 닫힌 고리를 이루는 일정한 전류 |
+| 이 단원의 식 | 정확하지 않다 | 정확하다 |
 
 #### 예제 3 — 고르지 않은 전류 밀도와 도는 원판
 
@@ -483,7 +517,11 @@ $$
 \begin{aligned}B(z) = \frac{\mu_0nI}{2}\Bigg[&\frac{z_2-z}{\sqrt{R^2+(z_2-z)^2}} \\ &-\frac{z_1-z}{\sqrt{R^2+(z_1-z)^2}}\Bigg]\end{aligned}
 $$
 
-여기서 $z_1$, $z_2$ 는 두 끝의 위치이다. 대괄호 안의 두 항은 관측점에서 두 끝의 테두리를 보는 각의 코사인이므로 $B=\tfrac{1}{2}\mu_0nI(\cos\alpha_2+\cos\alpha_1)$ 로 쓸 수도 있다($\alpha_i$ 는 축과 각 끝 테두리를 잇는 선 사이의 각). $L\gg R$ 이고 관측점이 가운데이면 두 코사인이 1에 가까워 $\mu_0nI$, 관측점이 한 끝이면 한 코사인이 0이 되어 약 $\tfrac{1}{2}\mu_0nI$ 이다.
+여기서 $z_1$, $z_2$ 는 두 끝의 위치이다. 대괄호 안의 두 항은 관측점에서 두 끝의 테두리를 보는 각의 코사인이므로 $B=\tfrac{1}{2}\mu_0nI(\cos\alpha_2+\cos\alpha_1)$ 로 쓸 수도 있다($\alpha_i$ 는 축과 각 끝 테두리를 잇는 선 사이의 각).
+
+<!-- fig:emag-4-solenoid-angles -->
+
+$L\gg R$ 이고 관측점이 가운데이면 두 코사인이 1에 가까워 $\mu_0nI$, 관측점이 한 끝이면 한 코사인이 0이 되어 약 $\tfrac{1}{2}\mu_0nI$ 이다.
 
 #### 예제 5 — 실험실 솔레노이드는 얼마나 '무한'한가
 
@@ -551,7 +589,14 @@ $R=15.0\ \mathrm{cm}$, $N=100$, $I=1.00\ \mathrm{A}$ 인 헬름홀츠 코일이 
 
 ### ⑤ $\nabla\cdot\mathbf{B} = 0$ 과 앙페르 법칙
 
-정전기학에서는 쿨롱 법칙의 적분을 직접 미분해 $\nabla\cdot\mathbf{E}=\rho/\varepsilon_0$, $\nabla\times\mathbf{E}=0$ 을 얻었다. 같은 일을 비오–사바르 법칙에 한다. 관측점 $\mathbf{r}$ 에 대한 미분 $\nabla$ 는 적분 변수 $\mathbf{r}'$ 에 걸리지 않으므로 적분 안으로 들어가고, $\mathbf{J}(\mathbf{r}')$ 는 $\mathbf{r}$ 의 함수가 아니어서 $\nabla$ 에 대해 상수처럼 행동한다.
+정전기학에서는 쿨롱 법칙의 적분을 직접 미분해 $\nabla\cdot\mathbf{E}=\rho/\varepsilon_0$, $\nabla\times\mathbf{E}=0$ 을 얻었다. 같은 일을 비오–사바르 법칙에 한다. 관측점 $\mathbf{r}$ 에 대한 미분 $\nabla$ 는 적분 변수 $\mathbf{r}'$ 에 걸리지 않으므로 적분 안으로 들어가고, $\mathbf{J}(\mathbf{r}')$ 는 $\mathbf{r}$ 의 함수가 아니어서 $\nabla$ 에 대해 상수처럼 행동한다. 아래 두 계산의 뼈대는 이렇다.
+
+| 계산 | 나오는 항 | 쓰는 사실 | 적분한 값 |
+|---|---|---|---|
+| 발산, 회전 | $\mathbf{J}(\mathbf{r}')$ 를 미분한 항 | $\mathbf{J}(\mathbf{r}')$ 는 $\mathbf{r}$ 의 함수가 아니다 | 0 |
+| 발산 | 분리 벡터 꼴의 회전이 든 항 | 기울기의 회전은 0이다 | 0 |
+| 회전 | 분리 벡터 꼴의 발산이 든 항 | 디딤돌 2의 $4\pi\delta^3(\mathbf{r}-\mathbf{r}')$ | $\mu_0\mathbf{J}(\mathbf{r})$ |
+| 회전 | $(\mathbf{J}\cdot\nabla)$ 가 든 항 | $\nabla\to-\nabla'$, 국소적인 **정상 전류** | 0 |
 
 #### 발산: 자기 홀극은 없다
 
@@ -678,6 +723,16 @@ $$
 $$
 
 앙페르 법칙에서 '$\mathbf{B}$ 의 순환 = $\mu_0\times$ 전류'였던 관계가 한 단계 위에서 '$\mathbf{A}$ 의 순환 = 자기 선속'으로 되풀이된다. 그래서 전류가 $\mathbf{B}$ 를 감고 돌듯 $\mathbf{B}$ 는 $\mathbf{A}$ 에 감긴다.
+
+이제 전류에서 $\mathbf{A}$ 를 구하는 식까지 다음 차례로 간다.
+
+| 하는 일 | 쓰는 식 | 얻는 것 |
+|---|---|---|
+| 1. 퍼텐셜의 자유를 확인한다 | $\nabla\times\nabla\lambda=0$ | $\mathbf{A}$ 와 $\mathbf{A}+\nabla\lambda$ 는 같은 $\mathbf{B}$ 를 준다 |
+| 2. 쿨롱 게이지를 고른다 | $\nabla^2\lambda=-\nabla\cdot\mathbf{A}_0$ | $\nabla\cdot\mathbf{A}=0$ |
+| 3. 앙페르 법칙에 $\mathbf{B}=\nabla\times\mathbf{A}$ 를 넣는다 | 회전의 회전 항등식 | $\nabla^2\mathbf{A}=-\mu_0\mathbf{J}$ |
+| 4. 쿨롱 적분을 옮겨 쓴다(국소적인 전류) | $\rho/\varepsilon_0\to\mu_0\mathbf{J}$ | $\mathbf{A}$ 의 적분식 |
+| 5. 얻은 해를 점검한다 | 정상 전류 $\nabla'\cdot\mathbf{J}=0$ | $\nabla\cdot\mathbf{A}=0$, 회전은 비오–사바르 법칙 |
 
 #### 게이지 자유
 
@@ -848,10 +903,15 @@ $$
 \mathbf{A}(\mathbf{r}) = \frac{\mu_0I}{4\pi}\sum_{l=0}^{\infty}\frac{1}{r^{l+1}}\oint(r')^lP_l(\cos\gamma)\,d\mathbf{l}'
 $$
 
-이다. 「전위를 구하는 방법」에서 전위를 홀극($1/r$)·쌍극자($1/r^2$)·사중극자($1/r^3$) 항으로 나눈 것과 같은 전개이다.
+이다. 「전위를 구하는 방법」에서 전위를 나눈 것과 같은 전개이다. 처음 세 항을 전위와 나란히 놓으면 이렇다.
 
-- **홀극 항** ($l=0$): $\dfrac{\mu_0I}{4\pi r}\oint d\mathbf{l}'$. 닫힌 고리를 한 바퀴 돌면 변위 벡터의 합은 0이므로 이 항은 **언제나 0**이다. 전위의 홀극 항이 전체 전하 $Q$ 에 비례했던 것과 대응하여, 자기 홀극 항이 사라지는 것은 $\nabla\cdot\mathbf{B}=0$ 의 다른 얼굴이다.
-- **쌍극자 항** ($l=1$): $\dfrac{\mu_0I}{4\pi r^2}\oint(\hat{\mathbf{r}}\cdot\mathbf{r}')\,d\mathbf{l}'$. 따라서 고리 전류의 장은 쌍극자 항이 앞선다.
+| 항 | 거리 의존 | 전위를 정하는 것 | 고리 전류의 벡터 퍼텐셜 |
+|---|---|---|---|
+| 홀극 ($l=0$) | $1/r$ | 전체 전하 $Q$ | $\dfrac{\mu_0I}{4\pi r}\oint d\mathbf{l}'$, **언제나 0** |
+| 쌍극자 ($l=1$) | $1/r^2$ | 전기 쌍극자 모멘트 $\mathbf{p}$ | $\dfrac{\mu_0I}{4\pi r^2}\oint(\hat{\mathbf{r}}\cdot\mathbf{r}')\,d\mathbf{l}'$ |
+| 사중극자 ($l=2$) | $1/r^3$ | 사중극자 모멘트 | $\dfrac{\mu_0I}{4\pi r^3}\oint r'^2P_2(\cos\gamma)\,d\mathbf{l}'$ |
+
+홀극 항이 언제나 0인 것은 닫힌 고리를 한 바퀴 돌면 변위 벡터의 합이 0이기 때문이다. 이것은 $\nabla\cdot\mathbf{B}=0$ 의 다른 얼굴이다. 따라서 고리 전류의 장은 쌍극자 항이 앞선다.
 
 쌍극자 항의 적분을 정리하자. 스토크스 정리의 따름 정리 $\oint f\,d\mathbf{l}=\int d\mathbf{a}\times\nabla f$ (스토크스 정리를 $f\mathbf{c}$ 에 쓰면 $\nabla\times(f\mathbf{c})=\nabla f\times\mathbf{c}$ 이므로 $\mathbf{c}\cdot\oint f\,d\mathbf{l}=\mathbf{c}\cdot\int d\mathbf{a}\times\nabla f$ 이고, $\mathbf{c}$ 는 아무 상수 벡터)에 $f=\mathbf{c}\cdot\mathbf{r}'$ ($\mathbf{c}$ 는 상수 벡터, $\nabla'f=\mathbf{c}$)를 넣으면
 
@@ -879,7 +939,11 @@ $$
 
 #### 쌍극자의 자기장
 
-$\mathbf{m}=m\hat{\mathbf{z}}$ 를 원점에 두면 $\mathbf{m}\times\hat{\mathbf{r}}=m\sin\theta\,\hat{\boldsymbol{\phi}}$ 이므로 $\mathbf{A}=\dfrac{\mu_0m\sin\theta}{4\pi r^2}\hat{\boldsymbol{\phi}}$ 이다. 구면 좌표의 회전 공식($A_\phi$ 만 있을 때)으로
+$\mathbf{m}=m\hat{\mathbf{z}}$ 를 원점에 두면 $\mathbf{m}\times\hat{\mathbf{r}}=m\sin\theta\,\hat{\boldsymbol{\phi}}$ 이므로 $\mathbf{A}=\dfrac{\mu_0m\sin\theta}{4\pi r^2}\hat{\boldsymbol{\phi}}$ 이다.
+
+<!-- fig:emag-4-dipole-vector-potential -->
+
+구면 좌표의 회전 공식($A_\phi$ 만 있을 때)으로
 
 $$
 \begin{aligned}
@@ -896,8 +960,15 @@ $$
 
 로, 전기 쌍극자의 장 $\frac{1}{4\pi\varepsilon_0r^3}[3(\mathbf{p}\cdot\hat{\mathbf{r}})\hat{\mathbf{r}}-\mathbf{p}]$ 와 **바깥에서는 똑같은 모양**이다. 축 위($\theta=0$)에서 $B=\mu_0m/2\pi r^3$ 이 되어 원형 고리 축 위 식의 $z\gg R$ 극한과 일치한다. 장선의 방정식은 $dr/(r\,d\theta)=B_r/B_\theta=2\cot\theta$ 를 적분한 $r=r_0\sin^2\theta$ 이다(도전 문제 18).
 
-> [!NOTE]
-> **안쪽은 다르다.** 작은 전류 고리와 작은 전하쌍을 바깥에서 구별할 수 없지만, 원천 **안쪽**의 장은 반대이다. 전하쌍 사이의 전기장은 $\mathbf{p}$ 와 반대 방향이고, 전류 고리 속의 자기장은 $\mathbf{m}$ 과 같은 방향이다. 점 쌍극자로 줄인 극한에서 이 차이는 원점의 델타 함수 항으로 남는다: 전기는 $-\frac{1}{3\varepsilon_0}\mathbf{p}\,\delta^3(\mathbf{r})$, 자기는 $+\frac{2\mu_0}{3}\mathbf{m}\,\delta^3(\mathbf{r})$. 수소 원자 21 cm 선의 초미세 갈라짐은 원자핵의 자기 모멘트가 '전류 고리'라는 이 사실에 따라 계산된다(「시간 무관 섭동 이론」).
+**안쪽은 다르다.** 작은 전류 고리와 작은 전하쌍을 바깥에서 구별할 수 없지만, 원천 **안쪽**의 장은 반대이다. 점 쌍극자로 줄인 극한에서 이 차이는 원점의 델타 함수 항으로 남는다.
+
+| 자리 | 전하쌍의 전기장 | 전류 고리의 자기장 |
+|---|---|---|
+| 먼 바깥 | $3(\mathbf{p}\cdot\hat{\mathbf{r}})\hat{\mathbf{r}}-\mathbf{p}$ 에 비례 | $3(\mathbf{m}\cdot\hat{\mathbf{r}})\hat{\mathbf{r}}-\mathbf{m}$ 에 비례 |
+| 원천 안쪽 | 두 전하 사이에서 $\mathbf{p}$ 와 반대 방향 | 고리 속에서 $\mathbf{m}$ 과 같은 방향 |
+| 점 쌍극자 극한의 원점 항 | $-\frac{1}{3\varepsilon_0}\mathbf{p}\,\delta^3(\mathbf{r})$ | $+\frac{2\mu_0}{3}\mathbf{m}\,\delta^3(\mathbf{r})$ |
+
+수소 원자 21 cm 선의 초미세 갈라짐은 원자핵의 자기 모멘트가 '전류 고리'라는 이 사실에 따라 계산된다(「시간 무관 섭동 이론」).
 
 <!-- fig:emag-4-dipole-vs-loop -->
 

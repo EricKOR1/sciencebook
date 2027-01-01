@@ -1282,3 +1282,4 @@ evol-2 집필자가 "`MAJOR_GUIDE` 는 '적응도'인데 genet-7(22회)·ubio-8(
 - 그림 글자의 밑줄 꼴 아래 첨자(U_G, k_BT …) 81장 263곳을 tspan 아래 첨자로 바꿈(`coord/fig_subscripts.py`). 기존 그림 손봄: solid-5-standing-waves(진행파 이름표), solid-5-hole-concept·graphene-bands(남은 첨자), solid-6-pn-forward(이름표 4개 자리).
 - 3차 묶음 검수 끝(중대 0): cmech-5·qmech-12·qmech-10·emag-9(지연 표 1개는 본문에 없는 반대 경우를 담아 지움 → 표 6)·qmech-5·solid-3. 조정자 본문 수정: cmech-5(𝐀=0 굵은 글씨, 「인력에 관성력을 더한」), qmech-10(포물선 장벽 γ≳1 단서, 「들뜸 에너지의 1 %」), emag-9(회전의 발산, 십여 피코초, 준정적 조건 「원천에서 관측점까지」), qmech-5(원심력 전개 「L⁴ 차수까지」), solid-3(니오브산 리튬·탄탈산 리튬, dos-1d-debye 가로축 첨자). 6개 단원 빌드 수식 오류 0·qa 문제 없음·check_lesson OK·그림 차례 어긋남 0, 새 그림 19장 어두운 화면 확인.
 - 4차 묶음 보충 시작: tstat-4, emag-3, emag-5, emag-4, tstat-3, optics-1.
+- 기존 그림 이름표 겹침 손봄: emag-9-half-wave-dipole(식 이름표를 축 아래로), emag-9-lw-geometry, solid-3-velocities-standing(v_p·v_g 이름표), solid-3-monatomic-dispersion(긴 파장의 소리 두 줄로).

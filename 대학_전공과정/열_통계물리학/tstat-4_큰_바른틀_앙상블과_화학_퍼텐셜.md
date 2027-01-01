@@ -116,6 +116,8 @@ $$
 
 를 얻어, $P(s) \propto e^{-E_s/k_\mathrm{B}T}$가 된다. 여기서 버린 2차 항은 $\tfrac12E_s^2\,\partial^2S_R/\partial U^2 = -E_s^2/(2T^2C_R)$이다. 열원의 열용량 $C_R$이 계의 에너지 규모에 비해 무한히 크면 0이 된다. **열원이 크다는 것은 열원의 온도가 계 때문에 바뀌지 않는다는 뜻**이다. STEP 3 ④는 이 전개를 입자 수 방향으로 한 번 더 한다.
 
+<!-- fig:tstat-4-reservoir-expansion -->
+
 #### 디딤돌 예제 1 — 버린 2차 항은 얼마나 작은가
 
 1 mol의 단원자 이상 기체(300 K)를 열원으로 쓰고, 계의 에너지가 $E_s = 1\ \mathrm{eV}$라 하자. 1차 항 $E_s/T$와 2차 항 $E_s^2/(2T^2C_R)$의 비를 구하시오.
@@ -190,7 +192,15 @@ $$
 \mu = \left(\frac{\partial U}{\partial N}\right)_{S,V} = \left(\frac{\partial F}{\partial N}\right)_{T,V} = \left(\frac{\partial G}{\partial N}\right)_{T,p} = \frac{G}{N}
 $$
 
-마지막 등호는 오일러 관계이다. 세 가지로 읽을 수 있다. ① **에너지의 눈**: 엔트로피와 부피를 그대로 둔 채 입자 하나를 넣을 때 드는 에너지. ② **엔트로피의 눈**(열·통계물리학 2): $\mu/T = -(\partial S/\partial N)_{U,V}$, 곧 입자 하나를 넣을 때 엔트로피가 얼마나 느는가에 마이너스를 붙인 것. ③ **흐름의 눈**: 입자는 $\mu$가 높은 곳에서 낮은 곳으로 흘러 전체 엔트로피를 늘리고, $\mu$가 같아지면 멈춘다. 온도가 열의 흐름을 정하듯 화학 퍼텐셜은 입자의 흐름을 정한다.
+마지막 등호는 오일러 관계이다. 이 하나의 양을 세 가지로 읽을 수 있다.
+
+| 읽는 눈 | 식 | 뜻 |
+|---|---|---|
+| ① **에너지의 눈** | $\mu = (\partial U/\partial N)_{S,V}$ | 엔트로피와 부피를 그대로 둔 채 입자 하나를 넣을 때 드는 에너지 |
+| ② **엔트로피의 눈**(열·통계물리학 2) | $\mu/T = -(\partial S/\partial N)_{U,V}$ | 입자 하나를 넣을 때 엔트로피가 얼마나 느는가에 마이너스를 붙인 것 |
+| ③ **흐름의 눈** | 온도가 같으면 평형에서 $\mu_1 = \mu_2$ | 입자는 $\mu$가 높은 곳에서 낮은 곳으로 흘러 전체 엔트로피를 늘리고, $\mu$가 같아지면 멈춘다 |
+
+온도가 열의 흐름을 정하듯 화학 퍼텐셜은 입자의 흐름을 정한다.
 
 ①과 ②가 같은 말인 까닭을 보자. 고전 기체에 에너지를 그대로 둔 채 입자를 하나 넣으면 놓일 자리가 늘어 엔트로피가 커진다. 엔트로피를 처음 값으로 되돌리려면 에너지를 **빼야** 한다. 그래서 묽은 기체의 $\mu$는 음수이다.
 
@@ -269,7 +279,15 @@ $$
 \mu_\text{전체} = \underbrace{E_0 + k_\mathrm{B}T\ln\frac{n}{n_QZ_\mathrm{int}}}_{\mu_\text{내부}} + \underbrace{U_\mathrm{ext}}_{\mu_\text{외부}}
 $$
 
-가 된다. 기체의 밀도·온도·분자 구조로 정해지는 몫을 **내부 화학 퍼텐셜(internal chemical potential)**, 위치의 퍼텐셜 에너지로 정해지는 몫을 **외부 화학 퍼텐셜(external chemical potential)** 이라 한다. 입자의 흐름과 평형을 정하는 것은 이 둘의 합, **전체 화학 퍼텐셜**이다. 평형에서 전체 화학 퍼텐셜은 어디서나 같지만, 그 안의 두 몫은 장소마다 다르며 서로를 맞바꾼다.
+가 된다. 두 몫과 그 합을 이렇게 부른다.
+
+| 이름 | 무엇으로 정해지나 | 평형에서 |
+|---|---|---|
+| **내부 화학 퍼텐셜(internal chemical potential)** $\mu_\text{내부}$ | 기체의 밀도·온도·분자 구조 | 장소마다 다르다 |
+| **외부 화학 퍼텐셜(external chemical potential)** $\mu_\text{외부}$ | 위치의 퍼텐셜 에너지 | 장소마다 다르다 |
+| **전체 화학 퍼텐셜** $\mu_\text{전체}$ | 위의 둘을 더한 값 | 어디서나 같다 |
+
+입자의 흐름과 평형을 정하는 것은 전체 화학 퍼텐셜이다. 평형에서는 그 안의 두 몫이 서로를 맞바꾼다.
 
 #### 기압 공식의 유도
 
@@ -397,6 +415,15 @@ $$
 
 #### 유도 — 볼츠만 인자와 나란한 논리
 
+디딤돌 1의 논리에서 무엇이 늘어나는지 먼저 견주어 두면 유도를 따라가기 쉽다.
+
+| 계가 상태 $s$에 있을 때 | 볼츠만 인자(디딤돌 1) | 깁스 인자(여기) |
+|---|---|---|
+| 주고받는 것 | 열원과 에너지만 | 저장고와 에너지, 입자 |
+| 열원·저장고의 미시 상태 수 | $\Omega_R(U_0 - E_s)$ | $\Omega_R(U_0 - E_s,\ N_0 - N_s)$ |
+| 그 엔트로피의 1차 변화 | $-E_s/T$ | $-E_s/T + \mu N_s/T$ |
+| 확률이 비례하는 것 | $e^{-E_s/k_\mathrm{B}T}$ | $e^{-(E_s - \mu N_s)/k_\mathrm{B}T}$ |
+
 작은 계 S가 아주 큰 **저장고(reservoir)** R와 맞닿아 에너지와 입자를 함께 주고받는다고 하자. 둘을 합친 전체는 고립되어 있어 에너지 $U_0$와 입자 수 $N_0$가 일정하다. 계가 에너지 $E_s$, 입자 수 $N_s$인 미시 상태 $s$ **하나**에 있을 확률은, 그때 저장고가 가질 수 있는 미시 상태의 수에 비례한다(같은 선험 확률).
 
 $$
@@ -490,7 +517,17 @@ $$
 \boxed{\;\Phi_G = -k_\mathrm{B}T\ln\mathcal{Z} = -pV\;}, \qquad d\Phi_G = -S\,dT - p\,dV - \langle N\rangle\,d\mu
 $$
 
-$F = -k_\mathrm{B}T\ln Z$가 $T$, $V$, $N$을 고정한 계의 '다리'였듯, $\Phi_G$는 $T$, $V$, $\mu$를 고정한 계의 다리이다. 미분에서 $S$, $p$, $\langle N\rangle$을 읽고, 오일러 정리 덕분에 상태 방정식이 한 줄로 나온다.
+바른틀에서 $F$가 하던 '다리' 노릇을 큰 바른틀에서는 $\Phi_G$가 한다. 각 퍼텐셜의 미분에서 읽는 양을 나란히 놓으면 이렇다.
+
+| | 바른틀 | 큰 바른틀 |
+|---|---|---|
+| 고정한 변수 | $T$, $V$, $N$ | $T$, $V$, $\mu$ |
+| 다리 | $F = -k_\mathrm{B}T\ln Z$ | $\Phi_G = -k_\mathrm{B}T\ln\mathcal{Z}$ |
+| 엔트로피 | $S = -(\partial F/\partial T)_{V,N}$ | $S = -(\partial\Phi_G/\partial T)_{V,\mu}$ |
+| 압력 | $p = -(\partial F/\partial V)_{T,N}$ | $p = -(\partial\Phi_G/\partial V)_{T,\mu}$ |
+| 고정하지 않은 짝 | $\mu = (\partial F/\partial N)_{T,V}$ | $\langle N\rangle = -(\partial\Phi_G/\partial\mu)_{T,V}$ |
+
+큰 바른틀에서는 오일러 정리 덕분에 상태 방정식이 한 줄로 나온다.
 
 $$
 pV = k_\mathrm{B}T\ln\mathcal{Z}
@@ -563,7 +600,15 @@ $$
 \boxed{\;\frac{\langle(\Delta N)^2\rangle}{\langle N\rangle} = nk_\mathrm{B}T\kappa_T\;}
 $$
 
-이상 기체는 $\kappa_T = 1/p$이므로 오른쪽이 1이 되어 푸아송 분포(⑤)와 맞는다. 잘 눌리지 않는 액체는 1보다 훨씬 작고, 기체–액체 임계점에서는 $\kappa_T \to \infty$이므로 밀도 요동이 거시적 크기로 자라 빛을 강하게 산란한다. 임계 단백광(critical opalescence)이라 부르는 이 현상은 열·통계물리학 7에서 다룬다.
+이다. 얼마나 잘 눌리는가에 따라 요동이 이렇게 갈린다.
+
+| 계 | 등온 압축률 | $nk_\mathrm{B}T\kappa_T$ | 요동 |
+|---|---|---|---|
+| 이상 기체 | $\kappa_T = 1/p$ | 1 | 푸아송 분포(⑤)와 맞는다 |
+| 잘 눌리지 않는 액체 | 작다 | 1보다 훨씬 작다 | 같은 $\langle N\rangle$의 이상 기체보다 작다 |
+| 기체–액체 임계점 | $\kappa_T \to \infty$ | 한없이 커진다 | 밀도 요동이 거시적 크기로 자라 빛을 강하게 산란한다 |
+
+임계점의 이 산란을 임계 단백광(critical opalescence)이라 부르며, 열·통계물리학 7에서 다룬다.
 
 #### 예제 6 — 1 μm³의 공기와 물
 
@@ -620,7 +665,13 @@ $$
 \boxed{\;f = \frac{p}{p + p_0(T)}, \qquad p_0(T) = \frac{k_\mathrm{B}T\,n_Q Z_\mathrm{int}}{Z_\mathrm{ads}}\,e^{\beta\varepsilon}\;}
 $$
 
-이다. 이것이 **랭뮤어 흡착 등온식(Langmuir adsorption isotherm)** 이다. 랭뮤어(Langmuir)는 붙는 속도와 떨어지는 속도가 같다는 조건으로 이 꼴을 얻었는데, 통계역학은 같은 꼴에 더해 **반 점유 압력 $p_0(T)$의 크기와 온도 의존**까지 준다. $e^{\beta\varepsilon}$은 결합이 깊을수록 $p_0$를 지수적으로 줄이고(잘 붙는다), 앞의 $k_\mathrm{B}Tn_QZ_\mathrm{int}$는 '기체 쪽에 남아 있으면 누릴 상태의 수'로 결합을 방해한다.
+이다. 이것이 **랭뮤어 흡착 등온식(Langmuir adsorption isotherm)** 이다. 랭뮤어(Langmuir)는 붙는 속도와 떨어지는 속도가 같다는 조건으로 이 꼴을 얻었는데, 통계역학은 같은 꼴에 더해 **반 점유 압력 $p_0(T)$의 크기와 온도 의존**까지 준다. $p_0$는 세 인자로 나누어 읽는다.
+
+| $p_0$의 인자 | 나타내는 것 | $p_0$에 미치는 영향 |
+|---|---|---|
+| $e^{\beta\varepsilon}$ ($\varepsilon < 0$) | 붙을 때의 에너지 이득 | 결합이 깊을수록 지수적으로 줄인다(잘 붙는다) |
+| $k_\mathrm{B}Tn_QZ_\mathrm{int}$ | 기체 쪽에 남아 있으면 누릴 상태의 수 | 키운다(결합을 방해한다) |
+| $1/Z_\mathrm{ads}$ | 붙은 분자가 자리 안에서 누릴 내부 상태 | $Z_\mathrm{ads}$가 클수록 줄인다(더 잘 붙는다) |
 
 자리들이 독립이므로 표면 전체의 큰 분배 함수는 곱 $\mathcal{Z} = \mathcal{Z}_\text{자리}^M$이고, 붙은 분자 수의 평균은 $Mf$, 분산은 $Mf(1 - f)$이다(실력 다지기 문제). 바른틀에서 같은 문제를 풀려면 '$M$개 자리에 정확히 $N$개'라는 조합 $\binom{M}{N}$을 다루어야 하지만, 큰 바른틀에서는 자리마다 인수분해된다. ⑥의 '계산하기 쉬운 앙상블을 고른다'의 첫 보기이다.
 
@@ -692,7 +743,11 @@ $$
 \mathcal{Z}_2 = 1 + 2x + cx^2, \qquad f = \frac{1}{2}\langle N\rangle = \frac{x + cx^2}{1 + 2x + cx^2}
 $$
 
-이다. $c = 1$이면 $f = x/(1 + x)$로 독립 자리 두 개(랭뮤어)와 같다. 반 포화는 $x = c^{-1/2}$에서 일어나고, 그곳에서 곡선의 가파름을 나타내는 **힐 계수**는
+이다.
+
+<!-- fig:tstat-4-site-states -->
+
+$c = 1$이면 $f = x/(1 + x)$로 독립 자리 두 개(랭뮤어)와 같다. 반 포화는 $x = c^{-1/2}$에서 일어나고, 그곳에서 곡선의 가파름을 나타내는 **힐 계수**는
 
 $$
 n_\mathrm{H} \equiv \left.\frac{d\ln[f/(1 - f)]}{d\ln x}\right|_{f = 1/2} = \frac{2\sqrt{c}}{1 + \sqrt{c}}
@@ -795,6 +850,8 @@ $$
 
 이다(온도·압력이 일정하면 $G$로 같은 결론. 물리화학 6 '반응 진행도와 반응 깁스 에너지'). 반응은 화학 퍼텐셜의 '저울'이 맞을 때 멈춘다. 이 조건 자체는 열역학이다. 통계역학은 각 $\mu_J$를 **계산**해 준다.
 
+<!-- fig:tstat-4-free-energy-extent -->
+
 #### 이상 기체 반응의 평형 상수
 
 각 화학종이 이상 기체이면 ①의 식을 공통 에너지 기준으로 쓴다. 화학종 $J$의 정지·바닥 상태 에너지 $E_{0,J}$를 같은 기준(예: 모든 원자가 떨어져 정지한 상태)에서 재고 $\Delta E_0 \equiv \sum_J\nu_JE_{0,J}$라 하면
@@ -853,7 +910,15 @@ $$
 
 #### 이온화도 질량 작용 법칙이다
 
-뜨거운 수소 기체에서는 $\mathrm{H \rightleftharpoons p + e^-}$의 평형이 생긴다. 이것을 ⑩의 반응으로 보자. 에너지 기준을 '양성자와 전자가 떨어져 정지한 상태'로 잡으면 $E_{0,\mathrm{p}} = E_{0,\mathrm{e}} = 0$, $E_{0,\mathrm{H}} = -I$($I = 13.61\ \mathrm{eV}$, 이온화 에너지)이므로 $\Delta E_0 = +I$이다. 내부 상태는 스핀 축퇴만 센다. 전자 2, 양성자 2, 바닥 상태 수소 원자 $2\times2 = 4$(전자 스핀 × 핵스핀. 초미세 갈라짐은 $k_\mathrm{B}T$에 비해 무시)이고, 수소 원자의 들뜬 상태는 $n = 2$ 준위도 10.2 eV 위에 있어 별의 대기 온도에서는 무시한다. 양성자와 수소 원자의 질량은 거의 같아 $n_Q$가 지워진다. ⑩의 식에 넣으면
+뜨거운 수소 기체에서는 $\mathrm{H \rightleftharpoons p + e^-}$의 평형이 생긴다. 이것을 ⑩의 반응으로 보자. 에너지 기준을 '양성자와 전자가 떨어져 정지한 상태'로 잡고 내부 상태는 스핀 축퇴만 세면, ⑩의 식에 넣을 값은 이렇다($I = 13.61\ \mathrm{eV}$는 이온화 에너지).
+
+| 입자 | 바닥 에너지 $E_0$ | 내부 상태 수 $Z_\mathrm{int}$ | 양자 농도 |
+|---|---|---|---|
+| 양성자 | 0 | 2 (핵스핀) | 수소 원자와 거의 같다 |
+| 전자 | 0 | 2 (전자 스핀) | $n_Q(m_e)$ |
+| 바닥 상태 수소 원자 | $-I$ | $2\times2 = 4$ (전자 스핀 × 핵스핀) | 양성자와 거의 같다 |
+
+따라서 $\Delta E_0 = +I$이고, 질량이 거의 같은 양성자와 수소 원자의 $n_Q$는 지워진다. 초미세 갈라짐은 $k_\mathrm{B}T$에 비해 무시했고, 수소 원자의 들뜬 상태도 $n = 2$ 준위부터 10.2 eV 위에 있어 별의 대기 온도에서는 무시한다. ⑩의 식에 넣으면
 
 $$
 \boxed{\;\frac{n_\mathrm{e}n_\mathrm{p}}{n_\mathrm{H}} = \frac{2\cdot2}{4}\,n_Q(m_e)\,e^{-I/k_\mathrm{B}T} = \left(\frac{m_ek_\mathrm{B}T}{2\pi\hbar^2}\right)^{3/2}e^{-I/k_\mathrm{B}T}\;}
@@ -935,7 +1000,13 @@ $$
 L \approx \varepsilon_\mathrm{c} - \tfrac12k_\mathrm{B}T, \qquad \varepsilon_\mathrm{c} \equiv \varepsilon_0 + \tfrac32k_\mathrm{B}\theta_\mathrm{E}
 $$
 
-이다. $\varepsilon_\mathrm{c}$는 퍼텐셜 우물 바닥에서 잰 결합 에너지(영점 에너지를 빼기 전)이다. 같은 극한에서 $(1 - e^{-\theta_\mathrm{E}/T})^3 \approx (\theta_\mathrm{E}/T)^3e^{-3\theta_\mathrm{E}/2T}$이므로 $p \propto T\cdot T^{3/2}\cdot T^{-3}e^{-\varepsilon_\mathrm{c}/k_\mathrm{B}T} = T^{-1/2}e^{-\varepsilon_\mathrm{c}/k_\mathrm{B}T}$이고, 이것을 미분해도 같은 $L$이 나온다. 고전적 고체(우물 바닥 $-\varepsilon_\mathrm{c}$에 등분배 $3k_\mathrm{B}T$)와 기체($\tfrac32k_\mathrm{B}T + k_\mathrm{B}T$)의 엔탈피 차가 $\varepsilon_\mathrm{c} - \tfrac12k_\mathrm{B}T$인 것과 맞는다. 영점 에너지를 넣은 $\varepsilon_0$에 바로 $-\tfrac12k_\mathrm{B}T$를 붙이면 $\tfrac32k_\mathrm{B}\theta_\mathrm{E}$만큼 틀린다는 점에 주의한다.
+이다. $\varepsilon_\mathrm{c}$는 퍼텐셜 우물 바닥에서 잰 결합 에너지(영점 에너지를 빼기 전)이다. 같은 극한에서 $(1 - e^{-\theta_\mathrm{E}/T})^3 \approx (\theta_\mathrm{E}/T)^3e^{-3\theta_\mathrm{E}/2T}$이므로 $p \propto T\cdot T^{3/2}\cdot T^{-3}e^{-\varepsilon_\mathrm{c}/k_\mathrm{B}T} = T^{-1/2}e^{-\varepsilon_\mathrm{c}/k_\mathrm{B}T}$이고, 이것을 미분해도 같은 $L$이 나온다. 고전적 고체(우물 바닥 $-\varepsilon_\mathrm{c}$에 등분배 $3k_\mathrm{B}T$)와 기체($\tfrac32k_\mathrm{B}T + k_\mathrm{B}T$)의 엔탈피 차가 $\varepsilon_\mathrm{c} - \tfrac12k_\mathrm{B}T$인 것과 맞는다. 결합 에너지의 기준과 승화열 식을 짝지어 쓰는 데 주의한다.
+
+| 승화열의 식 | 결합 에너지의 기준 | 쓰는 조건 |
+|---|---|---|
+| $\varepsilon_0 + \tfrac52k_\mathrm{B}T - 3k_\mathrm{B}\theta_\mathrm{E}/(e^{\theta_\mathrm{E}/T} - 1)$ | 영점 에너지를 넣은 값 $\varepsilon_0$ | 이 모형의 정확한 식. 고온 조건이 필요 없다 |
+| $\varepsilon_\mathrm{c} - \tfrac12k_\mathrm{B}T$ | 우물 바닥에서 잰 값 $\varepsilon_\mathrm{c}$ | $T \gg \theta_\mathrm{E}$일 때의 근사 |
+| $\varepsilon_0 - \tfrac12k_\mathrm{B}T$ | 기준이 어긋남 | 쓰지 않는다. 고온에서 $\tfrac32k_\mathrm{B}\theta_\mathrm{E}$만큼 틀린다 |
 
 #### 예제 12 — 고체 아르곤의 증기 압력
 
@@ -957,6 +1028,8 @@ $p = 4.21\times10^{10}\times1.55\times10^{-5}\times0.134 = 8.7\times10^4\ \mathr
 
 - **페르미온**은 파울리 배타 원리 때문에 $n = 0, 1$뿐이다. 깁스 합은 $\mathcal{Z} = 1 + e^{-\beta(\varepsilon - \mu)}$로, $Z_\mathrm{ads} = 1$인 **랭뮤어 자리와 똑같은 꼴**이다.
 - **보손**은 $n = 0, 1, 2, \ldots$ 몇 개든 들어가므로 $\mathcal{Z} = \sum_ne^{-n\beta(\varepsilon - \mu)}$, 준비 운동 Q4의 등비급수이다.
+
+<!-- fig:tstat-4-level-occupancy -->
 
 두 경우 모두 $e^{-\beta(\varepsilon - \mu)} \ll 1$이면, 곧 ①의 고전 극한처럼 $\mu$가 $\varepsilon$보다 $k_\mathrm{B}T$의 여러 배 아래에 있으면 $n = 1$ 항만 남아 평균 입자 수가 볼츠만 인자 $e^{-\beta(\varepsilon - \mu)}$에 비례한다. 밀도가 양자 농도에 다가가 $\mu$가 올라오면 두 통계가 갈라진다. 이 두 깁스 합에 $\langle N\rangle = k_\mathrm{B}T\,\partial\ln\mathcal{Z}/\partial\mu$를 쓰는 일, 그리고 그 결과로 금속 전자와 별의 축퇴 압력을 계산하는 일은 다음 단원 「양자 통계와 페르미 기체」의 몫이다.
 
