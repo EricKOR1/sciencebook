@@ -25,7 +25,7 @@ Sims.register('mj-curve-of-growth', {
     }
     function hornerAlt(c, u) { var r = [c[c.length - 1], 0]; for (var i = c.length - 2; i >= 0; i--) { r = cm(r, u); r = [c[i] - r[0], -r[1]]; } return r; }
     // 적분 격자: 0~10 은 고르게, 그 밖은 로그 간격
-    var G = [], i; for (i = 0; i <= 1000; i++) G.push(i * 0.01); for (i = 1; i <= 500; i++) G.push(10 * Math.pow(1000, i / 500));
+    var G = [], i; for (i = 0; i <= 1000; i++) G.push(i * 0.01); for (i = 1; i <= 1000; i++) G.push(10 * Math.pow(1000, i / 1000));
     var phi = [], phiA = null;
     function prep(a) { if (phiA === a) return; phiA = a; phi = G.map(function (u) { return voigt(a, u); }); }
     function W(t0) {   // W_λ/Δλ_D (지금의 a_V 로)

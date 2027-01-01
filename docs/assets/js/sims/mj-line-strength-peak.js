@@ -5,7 +5,7 @@ Sims.register('mj-line-strength-peak', {
     '찬 쪽에서는 들뜨지 못하거나 아직 이온이 되지 못해서, 뜨거운 쪽에서는 한 번 더 이온화되어서 줄기 때문에 봉우리가 생긴다. 전자 압력을 올리면 봉우리가 뜨거운 쪽(왼쪽)으로 옮겨 간다. ' +
     '국소 열역학 평형의 사하 식과 볼츠만 분포로 계산했고, 분배 함수는 온도에 상관없는 상수로 어림했다. 몫은 그 원소 전체에 견준 값이라 원소의 존재도는 들어 있지 않다. 실제 선의 세기는 존재도와 연속 불투명도에도 달렸다.',
   init: function (api) {
-    // 사하 식의 상수는 본문의 1.48 을 반올림하기 전 값(1.4772)을 쓴다
+    // 사하 식의 상수는 본문 식에 적힌 1.48 을 그대로 쓴다(반올림 전 값은 1.4772)
     // stages: 이온화 단계 이름, ion: [χ(eV), U뒤/U앞], st: 선을 흡수하는 단계, E: 아래 준위(eV), g: 통계적 무게 ÷ 분배 함수
     var LN = [
       { n: '수소 발머선', s: '발머선', el: '수소', stages: ['HI', 'HII'], ion: [[13.6, 1 / 2]], st: 0, E: 10.20, g: 4, c: 'figRed', dash: [], need: '중성(HI)이면서 n = 2' },
@@ -13,7 +13,7 @@ Sims.register('mj-line-strength-peak', {
       { n: 'HeI 선', s: 'HeI', el: '헬륨', stages: ['HeI', 'HeII', 'HeIII'], ion: [[24.59, 2], [54.42, 1 / 2]], st: 0, E: 20.97, g: 9, c: 'figBlue', dash: [3, 4], need: '중성(HeI)이면서 20.97 eV 위의 준위' }];
     var st = { i: 0, T: 7000, lp: 1.7, all: false };
     var TMIN = 3000, TMAX = 30000, YMIN = -12;
-    function logSaha(T, Pe, chi, u) { return 2.5 * Math.log10(T) - 5040 / T * chi + Math.log10(2 * u) - Math.log10(Pe) - 1.4772; }
+    function logSaha(T, Pe, chi, u) { return 2.5 * Math.log10(T) - 5040 / T * chi + Math.log10(2 * u) - Math.log10(Pe) - 1.48; }
     function fracs(L, T, Pe) {
       var lg = [0], i, mx = 0, s = 0;
       for (i = 0; i < L.ion.length; i++) { lg.push(lg[i] + logSaha(T, Pe, L.ion[i][0], L.ion[i][1])); mx = Math.max(mx, lg[i + 1]); }
