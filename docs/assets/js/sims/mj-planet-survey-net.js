@@ -24,8 +24,8 @@ Sims.register('mj-planet-survey-net', {
     }
     function com(n) { return String(n).replace(/\B(?=(\d{3})+$)/g, ','); }
     function f3(x) { return x >= 1000 ? com(+x.toPrecision(2)) : String(+x.toPrecision(2)); }
-    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.95 : 0.6; }, label: '긴반지름과 질량 평면의 행성과 문턱선, 실제와 목록의 비율 막대' }), ctx = cv.ctx;
-    var oP = api.readout('실제 행성 '), oD = api.readout('찾은 행성 '), oL = api.readout(''), oN = api.readout('');
+    var cv = api.canvas({ aspect: function (w) { return w < 560 ? 2.04 : 0.6; }, label: '긴반지름과 질량 평면의 행성과 문턱선, 실제와 목록의 비율 막대' }), ctx = cv.ctx;
+    var oP = api.readout('실제 행성 '), oD = api.readout('찾은 행성 '), oL = api.readout('0.05 · 1 · 5 AU 에서 '), oN = api.readout('그림의 점 ');
     var mg = api.group(), mb = M.map(function (q, i) { return api.button(q.n, function () { st.k = i; sync(); }, { toggle: true, pressed: i === st.k, parent: mg }); });
     var ts = api.slider({ id: ID + '-t', label: '문턱', min: 0, max: 1, step: 0.001, value: M[st.k].u, format: function (u) { var t = thr(st.k, u); return st.k === 0 ? 'K > ' + t.toPrecision(2) + ' m/s' : st.k === 1 ? '깊이 > ' + f3(t) + ' ppm' : 'α⋆ > ' + t.toPrecision(2) + ' 마이크로초각'; }, onInput: function (u) { M[st.k].u = u; draw(); } });
     api.slider({ id: ID + '-n', label: '별의 수', min: 3, max: 5, step: 0.05, value: st.ln, format: function (v) { return com(+Math.pow(10, v).toPrecision(2)) + '개'; }, onInput: function (v) { st.ln = v; make(); draw(); } });
@@ -56,16 +56,16 @@ Sims.register('mj-planet-survey-net', {
       ring(L + 6, 31, false); tx('놓친 것', L + 14, 31, 'left', false, 11); ring(L + 70, 31, true); tx('찾은 것', L + 78, 31, 'left', false, 11); ln([[L + 134, 31], [L + 158, 31]], T.figViolet, 2.6, [8, 4]); tx('문턱', L + 163, 31, 'left', false, 11);
       G.forEach(function (g) { var x = X(g.a), e = g.a < 0.06 ? 4 : 0; tx(g.n, x + e, Y(g.m * (g.m > 100 ? 7.5 : g.m > 5 ? 3.6 : 2.6)), 'center', true, 12); });
       /* 비율 막대 */
-      var L2 = small ? 14 : w * 0.6 + 26, R2 = w - 14, top = small ? h * 0.52 + 62 : 13, gh = (small ? h - top - 30 : h - 62) / 4, bw = R2 - L2 - 50;
+      var L2 = small ? 14 : w * 0.6 + 26, R2 = w - 14, top = small ? h * 0.52 + 62 : 13, gh = (small ? h - top - 42 : h - 62) / 4, bw = R2 - L2 - 50;
       tx('무리마다의 비율 (네 무리의 합 100 %)', (L2 + R2) / 2, top, 'center', true, 13);
       G.forEach(function (g, j) { var y = top + 26 + j * gh, r = [nA ? all[j] / nA : 0, nD ? det[j] / nD : 0]; tx(g.n + (j === st.g ? ' ◂' : ''), L2, y, 'left', true, 12);
         [0, 1].forEach(function (z) { var yy = y + 12 + z * 17; ctx.fillStyle = z ? T.figRed : T.figPanel; ctx.fillRect(L2, yy, bw * r[z], 13); ctx.strokeStyle = z ? T.figInk : T.figMuted; ctx.lineWidth = 1.2; ctx.strokeRect(L2, yy, Math.max(bw * r[z], 0.6), 13); tx(z && !nD ? '–' : (r[z] * 100).toFixed(1) + ' %', L2 + bw * r[z] + 5, yy + 7, 'left', false, 11); });
         if (gh > 62) tx(com(all[j]) + '개 가운데 ' + com(det[j]) + '개를 찾음', L2, y + 54, 'left', false, 11); });
       tx('위 빈 막대: 실제 비율 · 아래 채운 막대: 목록의 비율', (L2 + R2) / 2, h - 10, 'center', false, 11);
       oP.set(com(nA) + '개'); oD.set(com(nD) + '개');
-      if (st.k === 1) { oL.set('통과 확률 0.05 · 1 · 5 AU: ' + [0.05, 1, 5].map(function (a) { return (100 * RSUN / a).toPrecision(a === 5 ? 1 : 2) + ' %'; }).join(' · ')); }
-      else oL.set('잡을 수 있는 가장 가벼운 행성 0.05 · 1 · 5 AU: ' + [0.05, 1, 5].map(function (a) { return f3(mlim(a)); }).join(' · ') + ' M⊕');
-      oN.set(s0 > 1 || s1 > 1 ? '점이 많아 그림에는 일부만 찍었다' : '');
+      if (st.k === 1) { oL.set('통과 확률 ' + [0.05, 1, 5].map(function (a) { return (100 * RSUN / a).toPrecision(a === 5 ? 1 : 2) + ' %'; }).join(' · ')); }
+      else oL.set('잡히는 가장 가벼운 행성 ' + [0.05, 1, 5].map(function (a) { return f3(mlim(a)); }).join(' · ') + ' M⊕');
+      oN.set(s0 > 1 || s1 > 1 ? '많아서 일부만 찍음' : '모두 찍음');
     }
     api.onResize(draw); make(); draw();
   },

@@ -30,7 +30,7 @@ Sims.register('mj-dust-drift-trap', {
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.95 : 0.54; }, label: '위에서 본 원반의 알갱이와 크기에 따른 미끄러지는 빠르기 그래프' }), ctx = cv.ctx;
     var oS = api.readout('고른 자리의 St '), oV = api.readout('미끄러지는 빠르기 '), oT = api.readout('그 빠르기로 별까지 '), oP = api.readout('흐른 시간 '), oF = api.readout('별로 떨어진 알갱이 ');
     function fs(v) { var s = Math.pow(10, v); return s < 0.01 ? (s * 1000).toPrecision(2) + ' mm' : s < 1 ? (s * 100).toPrecision(2) + ' cm' : s.toFixed(1) + ' m'; }
-    function num(n) { var x = +n.toPrecision(2); return x >= 1e8 ? (x / 1e8) + '억' : x >= 1e4 ? (x / 1e4) + '만' : String(x); }
+    function num(n) { var x = +n.toPrecision(2); return x >= 1e8 ? (x / 1e8) + '억 ' : x >= 1e4 ? (x / 1e4) + '만 ' : String(x); }
     api.slider({ id: ID + '-s', label: '알갱이의 반지름', min: -4, max: 0, step: 0.01, value: st.ls, format: fs, onInput: function (v) { st.ls = v; build(); draw(); } });
     api.slider({ id: ID + '-m', label: '원반 기체의 배수', min: -0.52, max: 1, step: 0.01, value: 0, format: function (v) { return Math.pow(10, v).toPrecision(2) + '배'; }, onInput: function (v) { st.lm = v; build(); draw(); } });
     api.slider({ id: ID + '-r', label: '값을 읽는 자리', min: 5, max: 45, step: 0.2, value: st.r0, format: function (v) { return v.toFixed(1) + ' AU'; }, onInput: function (v) { st.r0 = v; draw(); } });

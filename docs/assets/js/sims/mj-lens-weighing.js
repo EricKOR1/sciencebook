@@ -32,7 +32,8 @@ Sims.register('mj-lens-weighing', {
     sl('z1', '렌즈의 적색 편이 z₁', 0.1, 1, 0.01, function (v) { return v.toFixed(2); });
     sl('z2', '광원의 적색 편이 z₂', 1.1, 5, 0.1, function (v) { return v.toFixed(1); });
     function kind(p) { st.point = p; bP.setAttribute('aria-pressed', String(p)); bS.setAttribute('aria-pressed', String(!p)); sM.input.parentNode.style.display = p ? '' : 'none'; sS.input.parentNode.style.display = p ? 'none' : ''; keep(); draw(); }
-    function keep() { var H = half(model().tE) * 0.95, b = Math.hypot(st.bx, st.by); if (b > H) { st.bx *= H / b; st.by *= H / b; } }
+    /* 바깥쪽 상이 그림 안에 머물도록 광원의 자리를 묶는다 */
+    function keep() { var e = model().tE, t = half(e) * 0.93, H = st.point ? t - e * e / t : t - e, b = Math.hypot(st.bx, st.by); if (b > H) { st.bx *= H / b; st.by *= H / b; } }
     var geo = null, drag = false, el = sky.canvas;
     function at(e) { var r = el.getBoundingClientRect(); st.bx = (e.clientX - r.left - geo.cx) / geo.k; st.by = -(e.clientY - r.top - geo.cy) / geo.k; if (Math.hypot(st.bx, st.by) * geo.k < 4) st.bx = st.by = 0; keep(); draw(); }
     function near(e) { var r = el.getBoundingClientRect(); return Math.hypot(e.clientX - r.left - geo.cx, e.clientY - r.top - geo.cy) < geo.s * 1.05; }
