@@ -1265,3 +1265,4 @@ evol-2 집필자가 "`MAJOR_GUIDE` 는 '적응도'인데 genet-7(22회)·ubio-8(
 - 화면(책 전체, 빌드 단계에서 적용 — 원고는 그대로): 소제목(①·디딤돌·사례·활동)에 번호 배지, 소제목은 모두 굵은 고딕으로 통일(STEP 제목만 바탕체), 예제는 제목~「의미」를 한 상자로(5441개), 풀이·의미·정답 이름표, 문항 번호 내어쓰기, 표 줄무늬, 「이 단원의 흐름」에 소제목 펼침·따라가기, 좁은 화면에서는 아래 단추로 여는 판, 글자 크기 3단계. 기준 커밋 c15c3d17.
 - 보충: 표·그림이 가장 적고 글만 긴 단원부터(밀도 순위 `scratchpad/ux/density.json`). 지침 `coord/supp_common.md`, 검수 `coord/supp_review.md`, 도구 `coord/supp_runs.py`·`coord/fig_renumber.py`. 검수는 `git diff c15c3d17` 로 바뀐 곳만.
 - 1차 묶음(시작): solid-7, qmech-9, cmech-8, qmech-11, emag-10, cmech-7. 다음 차례: solid-5, emag-7, nucl-3, solid-6, qmech-3, tstat-1 / qmech-5, emag-9, cmech-5, qmech-10, solid-3, qmech-12 / tstat-4, emag-3, emag-5, emag-4, tstat-3, optics-1.
+- 보충 끝: cmech-7(표 8·그림 4, +55줄), cmech-8(표 8·그림 4, +60줄) → 검수 시작. 검수 뒤 조정자가 고칠 본문: cmech-7 293·335행 「대각 성분 > 0/언제나 양수」(회전자·가는 막대에서는 0 → ≥ 0), cmech-8 373행 「⑤의 수소를 포함한 결합」(⑤에 그 이야기 없음).

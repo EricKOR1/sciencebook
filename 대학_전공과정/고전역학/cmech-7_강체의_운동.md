@@ -148,7 +148,13 @@ $$
 \left(\frac{d\mathbf{A}}{dt}\right)_\text{공간} = \left(\frac{d\mathbf{A}}{dt}\right)_\text{몸체} + \boldsymbol{\omega}\times\mathbf{A}
 $$
 
-이다. 기저 벡터 $\hat{\mathbf{e}}_i$ 가 몸체와 함께 돌아 $d\hat{\mathbf{e}}_i/dt = \boldsymbol{\omega}\times\hat{\mathbf{e}}_i$ 이고, $\mathbf{A} = A_i\hat{\mathbf{e}}_i$ 를 미분하면 $\dot A_i\hat{\mathbf{e}}_i + A_i\,\boldsymbol{\omega}\times\hat{\mathbf{e}}_i$ 가 되는 것이 이 식의 전부이다. 이 식은 $\boldsymbol{\omega}$ 가 시간에 따라 변해도 그 순간의 $\boldsymbol{\omega}$ 로 성립한다. 특히 $\mathbf{A} = \boldsymbol{\omega}$ 이면 $\boldsymbol{\omega}\times\boldsymbol{\omega} = 0$ 이라 **각가속도는 어느 틀에서 보아도 같다.**
+이다. 기저 벡터 $\hat{\mathbf{e}}_i$ 가 몸체와 함께 돌아 $d\hat{\mathbf{e}}_i/dt = \boldsymbol{\omega}\times\hat{\mathbf{e}}_i$ 이고, $\mathbf{A} = A_i\hat{\mathbf{e}}_i$ 를 미분하면 $\dot A_i\hat{\mathbf{e}}_i + A_i\,\boldsymbol{\omega}\times\hat{\mathbf{e}}_i$ 가 되는 것이 이 식의 전부이다. 이 식은 $\boldsymbol{\omega}$ 가 시간에 따라 변해도 그 순간의 $\boldsymbol{\omega}$ 로 성립한다. $\mathbf{A}$ 자리에 무엇을 넣느냐에 따라 이 단원에서는 다음 세 가지로 쓴다.
+
+| $\mathbf{A}$ 에 넣는 것 | 몸체에서 본 변화율 | 공간에서 본 변화율 | 뜻·쓰이는 곳 |
+|---|---|---|---|
+| 몸체에 붙은 벡터 $\hat{\mathbf{e}}_i$ | $0$ | $\boldsymbol{\omega}\times\hat{\mathbf{e}}_i$ | 크기는 그대로, 방향만 $\boldsymbol{\omega}$ 둘레로 돈다 |
+| 각속도 $\boldsymbol{\omega}$ | $\dot{\boldsymbol{\omega}}$ | $\dot{\boldsymbol{\omega}}$ | $\boldsymbol{\omega}\times\boldsymbol{\omega} = 0$ 이라 **각가속도는 어느 틀에서 보아도 같다** |
+| 각운동량 $\mathbf{L}$ | $(d\mathbf{L}/dt)_\text{몸체}$ | $(d\mathbf{L}/dt)_\text{몸체} + \boldsymbol{\omega}\times\mathbf{L}$ | 오일러 방정식(⑦) |
 
 #### 디딤 예제 3 — 회전하는 원판 위 화살표
 
@@ -204,6 +210,8 @@ $$
 $$
 
 가 모든 P 에 대해 성립해야 하므로 $\boldsymbol{\omega}' = \boldsymbol{\omega}$ 이다. **기준점은 마음대로 골라도 각속도 벡터는 하나로 정해진다.** 그래서 '강체의 각속도'라는 말이 뜻을 갖는다. 바뀌는 것은 기준점의 속도뿐이다.
+
+<!-- fig:cmech-7-base-point -->
 
 #### 각속도는 더할 수 있지만 유한 회전은 더할 수 없다
 
@@ -347,7 +355,14 @@ $$
 \boxed{\,I_{ij}(\mathrm{O}) = I^\text{cm}_{ij} + M\left(d^2\delta_{ij} - d_id_j\right)\,}
 $$
 
-이다. 둘째 항은 질량 $M$ 이 모두 질량 중심에 모인 질점 하나의 관성 텐서이다. 대각 성분만 보면 $I_{xx} = I^\text{cm}_{xx} + M(d_y^2 + d_z^2)$ 로 일반물리학의 평행축 정리와 같고, 새로 생긴 것은 **관성곱의 이동** $I_{xy} = I^\text{cm}_{xy} - Md_xd_y$ 이다. 정육면체에 적용하면 $I^\text{cm} = \tfrac16Ma^2\,\mathsf{1}$, $\mathbf{d} = (a/2, a/2, a/2)$ 에서 대각 $\tfrac16 + \tfrac12 = \tfrac23$, 비대각 $0 - \tfrac14 = -\tfrac14$ (단위 $Ma^2$)로 예제 2를 적분 없이 다시 얻는다.
+이다. 둘째 항은 질량 $M$ 이 모두 질량 중심에 모인 질점 하나의 관성 텐서이다. 대각 성분과 비대각 성분을 따로 쓰고 정육면체($I^\text{cm} = \tfrac16Ma^2\,\mathsf{1}$, $\mathbf{d} = (a/2, a/2, a/2)$)에 적용하면 다음과 같다.
+
+| 성분 | 옮기는 식 | 일반물리학과 견주면 | 정육면체의 꼭짓점(단위 $Ma^2$) |
+|---|---|---|---|
+| 대각 | $I_{xx} = I^\text{cm}_{xx} + M(d_y^2 + d_z^2)$ | 그때의 평행축 정리와 같다 | $\tfrac16 + \tfrac12 = \tfrac23$ |
+| 비대각 | $I_{xy} = I^\text{cm}_{xy} - Md_xd_y$ | 새로 생긴 **관성곱의 이동** | $0 - \tfrac14 = -\tfrac14$ |
+
+예제 2의 결과를 적분 없이 다시 얻었다.
 
 > [!WARNING]
 > 평행축 정리는 **질량 중심**과 다른 점 사이에서만 이 꼴이다. 질량 중심이 아닌 두 점 A, B 사이를 옮길 때는 A → C → B 로 두 번 쓴다. A 에서 B 로 바로 $M(d^2\delta_{ij} - d_id_j)$ 를 더하면 틀린다.
@@ -407,8 +422,11 @@ $$
 
 계산하기 전에 대칭성으로 주축을 찾을 수 있는 경우가 많다.
 
-- 물체가 어떤 평면에 대해 거울 대칭이면 그 평면에 **수직인 방향이 주축**이다(그 평면을 $xy$ 로 잡으면 $z \to -z$ 대칭으로 $I_{xz} = I_{yz} = 0$).
-- 물체가 어떤 축 둘레로 $360^\circ/n$ ($n \ge 2$) 회전 대칭이면 그 축이 주축이고, $n \ge 3$ 이면 그 축에 수직인 모든 방향이 같은 주 관성 모멘트를 갖는다(축퇴).
+| 물체의 대칭 | 주축이 되는 방향 | 주 관성 모멘트 |
+|---|---|---|
+| 어떤 평면에 대한 거울 대칭 | 그 평면에 **수직인 방향**(그 평면을 $xy$ 로 잡으면 $z \to -z$ 대칭으로 $I_{xz} = I_{yz} = 0$) | 이 대칭만으로는 겹친다고 할 수 없다 |
+| 축 둘레의 $360^\circ/n$ 회전 대칭, $n = 2$ | 그 축 | 이 대칭만으로는 겹친다고 할 수 없다 |
+| 축 둘레의 $360^\circ/n$ 회전 대칭, $n \ge 3$ | 그 축과, 그 축에 수직인 모든 방향 | 수직인 모든 방향에서 같다(축퇴) |
 
 주 관성 모멘트가 겹치는 정도로 강체를 분류한다.
 
@@ -492,6 +510,8 @@ $$
 
 의 토크가 끊임없이 필요하다. 이 토크는 회전축을 받치는 베어링이 준다. 바꿔 말해 베어링은 반작용으로 $-\boldsymbol{\tau}$ 를 받으며, 이 힘의 방향이 몸체와 함께 돌아 진동을 만든다. 이것이 **동적 불균형(dynamic imbalance)** 이다. 질량 중심이 축 위에 있어도(정적 균형) 관성곱이 0이 아니면 생긴다.
 
+<!-- fig:cmech-7-l-omega-tilt -->
+
 #### 예제 6 — 모서리를 축으로 도는 정육면체
 
 예제 2의 정육면체($M = 0.80\ \mathrm{kg}$, $a = 0.10\ \mathrm{m}$)가 $x$ 축 모서리를 축으로 $\omega = 10\ \mathrm{rad/s}$ 로 돈다. $\mathbf{L}$, $\mathbf{L}$ 과 회전축 사이의 각, 회전 운동 에너지를 구하시오.
@@ -554,7 +574,15 @@ $$
 \boldsymbol{\omega} = \dot\phi\,\hat{\mathbf{z}} + \dot\theta\,\hat{\mathbf{N}} + \dot\psi\,\hat{\mathbf{e}}_3
 $$
 
-이것을 몸체 축 성분으로 옮기자. 교선 $\hat{\mathbf{N}}$ 은 $\hat{\mathbf{e}}_1\hat{\mathbf{e}}_2$ 평면 안에 있고 $\hat{\mathbf{e}}_1$ 과 각 $\psi$ 를 이루므로 $\hat{\mathbf{N}} = \cos\psi\,\hat{\mathbf{e}}_1 - \sin\psi\,\hat{\mathbf{e}}_2$ 이다. $\hat{\mathbf{z}}$ 는 $\hat{\mathbf{e}}_3$ 과 각 $\theta$ 를 이루고, 수평 성분 $\sin\theta$ 는 $\hat{\mathbf{N}}$ 에 수직인 방향, 곧 $\sin\psi\,\hat{\mathbf{e}}_1 + \cos\psi\,\hat{\mathbf{e}}_2$ 방향이다. 따라서 $\hat{\mathbf{z}} = \sin\theta\sin\psi\,\hat{\mathbf{e}}_1 + \sin\theta\cos\psi\,\hat{\mathbf{e}}_2 + \cos\theta\,\hat{\mathbf{e}}_3$ 이고
+이것을 몸체 축 성분으로 옮기자. 교선 $\hat{\mathbf{N}}$ 은 $\hat{\mathbf{e}}_1\hat{\mathbf{e}}_2$ 평면 안에 있고 $\hat{\mathbf{e}}_1$ 과 각 $\psi$ 를 이룬다. $\hat{\mathbf{z}}$ 는 $\hat{\mathbf{e}}_3$ 과 각 $\theta$ 를 이루고, 수평 성분 $\sin\theta$ 는 $\hat{\mathbf{N}}$ 에 수직인 방향, 곧 $\sin\psi\,\hat{\mathbf{e}}_1 + \cos\psi\,\hat{\mathbf{e}}_2$ 방향이다. 따라서 세 회전축의 몸체 성분은 다음과 같다.
+
+| 회전(각속도) | 회전축 | $\hat{\mathbf{e}}_1$ 성분 | $\hat{\mathbf{e}}_2$ 성분 | $\hat{\mathbf{e}}_3$ 성분 |
+|---|---|---|---|---|
+| 세차 $\dot\phi$ | $\hat{\mathbf{z}}$ | $\sin\theta\sin\psi$ | $\sin\theta\cos\psi$ | $\cos\theta$ |
+| 기울기 변화 $\dot\theta$ | $\hat{\mathbf{N}}$ | $\cos\psi$ | $-\sin\psi$ | $0$ |
+| 자전 $\dot\psi$ | $\hat{\mathbf{e}}_3$ | $0$ | $0$ | $1$ |
+
+각 행에 그 각속도를 곱해 열마다 더하면
 
 $$
 \begin{aligned}
@@ -639,7 +667,13 @@ $$
 \begin{aligned} \sum_k I_k^2\omega_k\dot\omega_k &= \omega_1\omega_2\omega_3\big[I_1(I_2 - I_3) + I_2(I_3 - I_1)\\ &\qquad\qquad + I_3(I_1 - I_2)\big] = 0 \end{aligned}
 $$
 
-이므로 $L^2 = \sum_k I_k^2\omega_k^2$ 이 보존된다. 대신 $\omega_k$ 를 곱해 더하면 대괄호가 $(I_2 - I_3) + (I_3 - I_1) + (I_1 - I_2) = 0$ 이 되어 $2T = \sum_k I_k\omega_k^2$ 가 보존된다. 공간에서 $\mathbf{L}$ 은 벡터 전체가 보존되지만, 몸체에서 보면 $\mathbf{L}$ 의 **크기만** 보존되고 방향은 몸체에 대해 움직인다. 이 두 보존량이 ⑨의 안정성 그림의 재료이다.
+이므로 $L^2 = \sum_k I_k^2\omega_k^2$ 이 보존된다. 대신 $\omega_k$ 를 곱해 더하면 대괄호가 $(I_2 - I_3) + (I_3 - I_1) + (I_1 - I_2) = 0$ 이 되어 $2T = \sum_k I_k\omega_k^2$ 가 보존된다. 이 두 보존량이 ⑨의 안정성 그림의 재료이다. 지금까지의 내용을 어느 축에서 보느냐로 나누면 다음과 같다.
+
+| | 공간 축에서 | 몸체 주축에서 |
+|---|---|---|
+| $\mathsf{I}$ 의 성분 | 몸체가 돌 때마다 바뀐다 | 상수 $I_1, I_2, I_3$ |
+| 운동 방정식 | $(d\mathbf{L}/dt)_\text{공간} = \boldsymbol{\tau}$ | $(d\mathbf{L}/dt)_\text{몸체} + \boldsymbol{\omega}\times\mathbf{L} = \boldsymbol{\tau}$ |
+| $\boldsymbol{\tau} = 0$ 일 때의 $\mathbf{L}$ | 벡터 전체가 보존된다 | **크기만** 보존되고 방향은 움직인다 |
 
 #### 예제 9 — 회전하는 우주선의 감속
 
@@ -677,7 +711,7 @@ $$
 \dot\omega_1 = -\Omega_b\,\omega_2, \qquad \dot\omega_2 = \Omega_b\,\omega_1, \qquad \Omega_b \equiv \frac{I_3 - I_1}{I_1}\,\omega_3
 $$
 
-가 되고, 해는 $\omega_1 = \omega_\perp\cos\Omega_bt$, $\omega_2 = \omega_\perp\sin\Omega_bt$ ($\omega_\perp$ 상수)이다. 몸체에 올라탄 관찰자가 보면 각속도 벡터가 대칭축 둘레로 일정한 각을 유지한 채 각속도 $\Omega_b$ 로 원뿔을 그린다. 이것을 **몸체 원뿔(body cone)** 이라 한다. 납작한 팽이($I_3 > I_1$)는 $\Omega_b$ 가 $\omega_3$ 과 같은 방향, 길쭉한 팽이는 반대 방향이다.
+가 되고, 해는 $\omega_1 = \omega_\perp\cos\Omega_bt$, $\omega_2 = \omega_\perp\sin\Omega_bt$ ($\omega_\perp$ 상수)이다. 몸체에 올라탄 관찰자가 보면 각속도 벡터가 대칭축 둘레로 일정한 각을 유지한 채 각속도 $\Omega_b$ 로 원뿔을 그린다. 이것을 **몸체 원뿔(body cone)** 이라 한다.
 
 #### 공간에서 본 운동
 
@@ -695,7 +729,12 @@ $$
 
 이다(마지막 줄에서 $L\cos\theta = I_3\omega_3$ 을 썼다). 대칭축이 $\mathbf{L}$ 둘레를 도는 공간 세차의 각속도는 $L/I_1$ 이고, 몸체 안에서 본 각속도 벡터의 회전은 $-\dot\psi = \Omega_b$ 와 맞는다.
 
-이 운동은 기하학적으로 **몸체 원뿔이 공간 원뿔 위를 미끄러지지 않고 구르는 것**으로 그릴 수 있다. $\boldsymbol{\omega}$ 를 축으로 하는 순간 회전에서 $\boldsymbol{\omega}$ 위의 점들은 멈춰 있으므로, 두 원뿔이 맞닿은 선(순간 회전축)이 정지해 있는 구름 조건과 같다. 납작한 팽이에서는 몸체 원뿔이 공간 원뿔을 감싸고 돌며, 길쭉한 팽이에서는 몸체 원뿔이 공간 원뿔 바깥에서 구른다.
+이 운동은 기하학적으로 **몸체 원뿔이 공간 원뿔 위를 미끄러지지 않고 구르는 것**으로 그릴 수 있다. $\boldsymbol{\omega}$ 를 축으로 하는 순간 회전에서 $\boldsymbol{\omega}$ 위의 점들은 멈춰 있으므로, 두 원뿔이 맞닿은 선(순간 회전축)이 정지해 있는 구름 조건과 같다. 어느 쪽이 어느 쪽을 감싸는지는 팽이의 모양으로 갈린다.
+
+| 팽이의 모양 | $\Omega_b$ 의 방향 | 대칭축에서 잰 각 | 두 원뿔 |
+|---|---|---|---|
+| 납작한($I_3 > I_1$) | $\omega_3$ 과 같다 | $\theta < \alpha$ | 몸체 원뿔이 공간 원뿔을 감싸고 돈다 |
+| 길쭉한($I_3 < I_1$) | $\omega_3$ 과 반대 | $\theta > \alpha$ | 몸체 원뿔이 공간 원뿔 바깥에서 구른다 |
 
 <!-- fig:cmech-7-body-space-cones -->
 
@@ -833,13 +872,19 @@ p_\phi &= \frac{\partial\mathcal{L}}{\partial\dot\phi}\\ &= I_1\dot\phi\sin^2\th
 \end{aligned}
 $$
 
-$p_\psi$ 는 대칭축 방향의 각운동량 $L_3$, $p_\phi$ 는 연직 방향의 각운동량 $L_z$ 이다. 중력의 토크가 수평이고 대칭축에도 수직이어서 두 성분을 바꾸지 못하기 때문이다. 상수를 $I_1$ 로 나눠 $a$, $b$ (단위 $\mathrm{s^{-1}}$)로 쓰면 식이 깔끔해진다. 셋째 보존량은 에너지
+상수를 $I_1$ 로 나눠 $a$, $b$ (단위 $\mathrm{s^{-1}}$)로 쓰면 식이 깔끔해진다. 셋째 보존량은 에너지
 
 $$
 \begin{aligned} E &= \frac12I_1\left(\dot\theta^2 + \dot\phi^2\sin^2\theta\right)\\ &\quad + \frac12I_3\omega_3^2 + Mg\ell\cos\theta \end{aligned}
 $$
 
-이다.
+이다. 세 보존량의 뜻과 까닭은 다음과 같다.
+
+| 보존량 | 뜻 | 보존되는 까닭 |
+|---|---|---|
+| $p_\psi = I_1a$ | 대칭축 방향의 각운동량 $L_3$ | $\psi$ 가 순환 좌표 — 중력의 토크가 대칭축에 수직이다 |
+| $p_\phi = I_1b$ | 연직 방향의 각운동량 $L_z$ | $\phi$ 가 순환 좌표 — 중력의 토크가 수평이다 |
+| $E$ | 운동 에너지와 퍼텐셜 에너지의 합 | 에너지 보존 |
 
 #### 1차원 문제로 줄이기 — 유효 퍼텐셜
 
@@ -883,7 +928,15 @@ $$
 \Omega_\text{느림} \approx \frac{Mg\ell}{I_3\omega_3}, \qquad \Omega_\text{빠름} \approx \frac{I_3\omega_3}{I_1\cos\theta_0}
 $$
 
-이다. 느린 세차는 일반물리학의 어림식 $\Omega = Mgr/(I\omega)$ 그 자체이며, 기울기 $\theta_0$ 와 무관하다. 빠른 세차는 중력이 거의 상관없는 운동으로, ⑧의 자유 세차 $L/I_1$ 과 같은 꼴이다. 보통 팽이에서 보는 것은 느린 세차이다.
+이다. 두 세차는 성격이 다르다.
+
+| | 느린 세차 $\Omega_-$ | 빠른 세차 $\Omega_+$ |
+|---|---|---|
+| 중력과 기울기 | $Mg\ell$ 에 비례하고 $\theta_0$ 와 무관하다 | 중력이 거의 상관없고 $\cos\theta_0$ 가 들어간다 |
+| 이미 배운 식과의 관계 | 일반물리학의 어림식 $\Omega = Mgr/(I\omega)$ 그 자체 | ⑧의 자유 세차 $L/I_1$ 과 같은 꼴 |
+| 실제 팽이 | 보통 팽이에서 보는 것 | 보통 보는 것이 아니다 |
+
+<!-- fig:cmech-7-steady-roots -->
 
 #### 장동의 어림 — 가만히 놓은 빠른 팽이
 
@@ -916,6 +969,8 @@ a^2 > 2\beta \quad\Longleftrightarrow\quad I_3^2\omega_3^2 > 4I_1Mg\ell
 $$
 
 이다. 마찰로 $\omega_3$ 이 이 값 아래로 줄어들면 팽이가 '잠에서 깨어' 비틀거리기 시작한다.
+
+<!-- fig:cmech-7-sleeping-top -->
 
 #### 예제 13 — 장난감 팽이의 세차와 장동
 

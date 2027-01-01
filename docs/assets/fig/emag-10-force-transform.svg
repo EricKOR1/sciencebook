@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 290" class="fig-small" role="img" aria-labelledby="t-emag-10-force-transform d-emag-10-force-transform">
+  <title id="t-emag-10-force-transform">그림 전자기학 10-1 힘의 변환 — 나란한 성분은 그대로, 가로 성분은 1/γ 배</title>
+  <desc id="d-emag-10-force-transform">왼쪽: 입자가 순간 정지한 기준틀 S′ 에서 잰 힘 F′. 오른쪽: 입자가 오른쪽으로 v 로 움직이는 기준틀 S 에서 잰 힘 F. 운동 방향 성분은 두 기준틀에서 같고, 가로 성분은 S 에서 1/γ 배로 작아져 힘이 운동 방향으로 기운다. 그림은 γ = 1.5 로 그렸다.</desc>
+  <style>
+    .e10forcetrans-ink{stroke:var(--fig-ink);stroke-width:2.2;fill:none}
+    .e10forcetrans-fink{fill:var(--fig-ink);stroke:none}
+    .e10forcetrans-mutedd{stroke:var(--fig-muted);stroke-width:1.8;stroke-dasharray:6 4;fill:none}
+    .e10forcetrans-blue{stroke:var(--fig-blue);stroke-width:2.2;fill:none}
+    .e10forcetrans-fblue{fill:var(--fig-blue);stroke:none}
+    .e10forcetrans-tblue{font-size:14px;fill:var(--fig-blue)}
+    .e10forcetrans-red{stroke:var(--fig-red);stroke-width:2.2;fill:none}
+    .e10forcetrans-fred{fill:var(--fig-red);stroke:none}
+    .e10forcetrans-tred{font-size:14px;fill:var(--fig-red)}
+    .e10forcetrans-green{stroke:var(--fig-green);stroke-width:2.2;fill:none}
+    .e10forcetrans-fgreen{fill:var(--fig-green);stroke:none}
+    .e10forcetrans-tgreen{font-size:14px;fill:var(--fig-green)}
+    .e10forcetrans-violet{stroke:var(--fig-violet);stroke-width:2.2;fill:none}
+    .e10forcetrans-fviolet{fill:var(--fig-violet);stroke:none}
+    .e10forcetrans-tviolet{font-size:14px;fill:var(--fig-violet)}
+    .e10forcetrans-t{font-size:14px;fill:var(--fig-ink)}
+    .e10forcetrans-s{font-size:13px;fill:var(--fig-muted)}
+    .e10forcetrans-b{font-size:14px;fill:var(--fig-ink);font-weight:700}
+    .e10forcetrans-grid{stroke:var(--fig-line);stroke-width:0.7;stroke-dasharray:3 4;fill:none}
+  </style>
+  <line x1="50.0" y1="80.0" x2="150.0" y2="80.0" class="e10forcetrans-mutedd"/>
+  <line x1="150.0" y1="200.0" x2="150.0" y2="80.0" class="e10forcetrans-mutedd"/>
+  <line x1="50.0" y1="200.0" x2="142.5" y2="200.0" class="e10forcetrans-red"/>
+  <path d="M150.0 200.0 L140.7 203.7 L140.7 196.3 Z" class="e10forcetrans-fred"/>
+  <line x1="50.0" y1="200.0" x2="50.0" y2="87.5" class="e10forcetrans-green"/>
+  <path d="M50.0 80.0 L53.7 89.3 L46.3 89.3 Z" class="e10forcetrans-fgreen"/>
+  <line x1="50.0" y1="200.0" x2="145.2" y2="85.8" class="e10forcetrans-blue"/>
+  <path d="M150.0 80.0 L146.9 89.5 L141.2 84.8 Z" class="e10forcetrans-fblue"/>
+  <circle cx="50.0" cy="200.0" r="5" class="e10forcetrans-fink"/>
+  <text x="156.0" y="76.0" class="e10forcetrans-tblue"><tspan font-weight="bold">F</tspan><tspan dx="2">′</tspan></text>
+  <text x="100.0" y="221.0" text-anchor="middle" class="e10forcetrans-tred"><tspan font-style="italic">F</tspan><tspan dx="2">′</tspan><tspan baseline-shift="sub" style="font-size:72%">∥</tspan></text>
+  <text x="42.0" y="145.0" text-anchor="end" class="e10forcetrans-tgreen"><tspan font-style="italic">F</tspan><tspan dx="2">′</tspan><tspan baseline-shift="sub" style="font-size:72%">⊥</tspan></text>
+  <line x1="290.0" y1="120.0" x2="390.0" y2="120.0" class="e10forcetrans-mutedd"/>
+  <line x1="390.0" y1="200.0" x2="390.0" y2="120.0" class="e10forcetrans-mutedd"/>
+  <line x1="290.0" y1="200.0" x2="382.5" y2="200.0" class="e10forcetrans-red"/>
+  <path d="M390.0 200.0 L380.7 203.7 L380.7 196.3 Z" class="e10forcetrans-fred"/>
+  <line x1="290.0" y1="200.0" x2="290.0" y2="127.5" class="e10forcetrans-green"/>
+  <path d="M290.0 120.0 L293.7 129.3 L286.3 129.3 Z" class="e10forcetrans-fgreen"/>
+  <line x1="290.0" y1="200.0" x2="384.1" y2="124.7" class="e10forcetrans-violet"/>
+  <path d="M390.0 120.0 L385.0 128.7 L380.4 122.9 Z" class="e10forcetrans-fviolet"/>
+  <circle cx="290.0" cy="200.0" r="5" class="e10forcetrans-fink"/>
+  <text x="396.0" y="116.0" class="e10forcetrans-tviolet"><tspan font-weight="bold">F</tspan></text>
+  <text x="340.0" y="221.0" text-anchor="middle" class="e10forcetrans-tred"><tspan font-style="italic">F</tspan><tspan baseline-shift="sub" style="font-size:72%">∥</tspan></text>
+  <text x="282.0" y="165.0" text-anchor="end" class="e10forcetrans-tgreen"><tspan font-style="italic">F</tspan><tspan baseline-shift="sub" style="font-size:72%">⊥</tspan></text>
+  <line x1="50.0" y1="80.0" x2="290.0" y2="80.0" class="e10forcetrans-grid"/>
+  <line x1="290.0" y1="80.0" x2="290.0" y2="120.0" class="e10forcetrans-grid"/>
+  <text x="20.0" y="26.0" class="e10forcetrans-b">입자의 정지 기준틀 S′</text>
+  <text x="20.0" y="47.0" class="e10forcetrans-s">입자 정지</text>
+  <text x="262.0" y="26.0" class="e10forcetrans-b">실험실 기준틀 S</text>
+  <text x="262.0" y="47.0" class="e10forcetrans-s">입자가 오른쪽으로 <tspan font-style="italic">v</tspan></text>
+  <line x1="395.0" y1="42.0" x2="432.5" y2="42.0" class="e10forcetrans-ink"/>
+  <path d="M440.0 42.0 L430.7 45.7 L430.7 38.3 Z" class="e10forcetrans-fink"/>
+  <text x="262.0" y="246.0" class="e10forcetrans-t"><tspan font-style="italic">F</tspan><tspan baseline-shift="sub" style="font-size:72%">∥</tspan> = <tspan font-style="italic">F</tspan><tspan dx="2">′</tspan><tspan baseline-shift="sub" style="font-size:72%">∥</tspan>,  <tspan font-style="italic">F</tspan><tspan baseline-shift="sub" style="font-size:72%">⊥</tspan> = <tspan font-style="italic">F</tspan><tspan dx="2">′</tspan><tspan baseline-shift="sub" style="font-size:72%">⊥</tspan>/<tspan font-style="italic">γ</tspan></text>
+  <text x="240.0" y="276.0" text-anchor="middle" class="e10forcetrans-s">화살표 길이는 <tspan font-style="italic">γ</tspan> = 1.5 로 계산했다.</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 372" role="img" aria-labelledby="t-qmech-9-spin-orbit-frames d-qmech-9-spin-orbit-frames">
+  <title id="t-qmech-9-spin-orbit-frames">그림 양자역학 9-7 전자가 느끼는 자기장의 출처</title>
+  <desc id="d-qmech-9-spin-orbit-frames">모식도. 왼쪽은 양성자가 멈춘 틀로, 전자가 위에서 보아 반시계 방향으로 돌고 궤도 각운동량 L 은 위를 향한다. 오른쪽은 전자와 함께 움직이는 틀로, 양성자가 같은 방향으로 돌아 고리 전류 I 를 만들고 전자 자리의 자기장 B 는 L 과 같은 위쪽을 향한다. 전자의 스핀 자기 모멘트 μ 는 스핀 S 와 반대 방향이다.</desc>
+  <style>
+    .q9so-tink{fill:var(--fig-ink)}
+    .q9so-smuted{fill:none;stroke:var(--fig-muted)}
+    .q9so-tmuted{fill:var(--fig-muted)}
+    .q9so-sline{fill:none;stroke:var(--fig-line)}
+    .q9so-sblue{fill:none;stroke:var(--fig-blue)}
+    .q9so-fblue{fill:var(--fig-blue);stroke:none}
+    .q9so-tblue{fill:var(--fig-blue)}
+    .q9so-sred{fill:none;stroke:var(--fig-red)}
+    .q9so-fred{fill:var(--fig-red);stroke:none}
+    .q9so-tred{fill:var(--fig-red)}
+    .q9so-sgreen{fill:none;stroke:var(--fig-green)}
+    .q9so-fgreen{fill:var(--fig-green);stroke:none}
+    .q9so-tgreen{fill:var(--fig-green)}
+    .q9so-samber{fill:none;stroke:var(--fig-amber)}
+    .q9so-famber{fill:var(--fig-amber);stroke:none}
+    .q9so-tamber{fill:var(--fig-amber)}
+    .q9so-sviolet{fill:none;stroke:var(--fig-violet)}
+    .q9so-fviolet{fill:var(--fig-violet);stroke:none}
+    .q9so-tviolet{fill:var(--fig-violet)}
+    .q9so-b{font-weight:600}
+  </style>
+  <text x="170.0" y="30.0" class="q9so-tink  q9so-b" style="font-size:16px" text-anchor="middle">양성자가 멈춘 틀</text>
+  <ellipse cx="170.0" cy="225.0" rx="110.0" ry="40.0" class="q9so-smuted" style="stroke-width:1.6;stroke-dasharray:6 4"/>
+  <text x="550.0" y="30.0" class="q9so-tink  q9so-b" style="font-size:16px" text-anchor="middle">전자와 함께 움직이는 틀</text>
+  <ellipse cx="550.0" cy="225.0" rx="110.0" ry="40.0" class="q9so-smuted" style="stroke-width:1.6;stroke-dasharray:6 4"/>
+  <line x1="360.0" y1="50.0" x2="360.0" y2="345.0" class="q9so-sline" style="stroke-width:1"/>
+  <line x1="170.0" y1="225.0" x2="170.0" y2="93.0" class="q9so-sviolet" style="stroke-width:3"/>
+  <polygon points="170.0,85.0 165.5,95.0 174.5,95.0" class="q9so-fviolet"/>
+  <text x="182.0" y="98.0" class="q9so-tviolet " style="font-size:17px" text-anchor="start"><tspan style="font-weight:700">L</tspan></text>
+  <circle cx="170.0" cy="225.0" r="11" class="q9so-fred"/>
+  <text x="170.0" y="257.0" class="q9so-tred " style="font-size:15px" text-anchor="middle">양성자 +<tspan style="font-style:italic">e</tspan></text>
+  <polyline points="278.6,218.6 278.0,217.4 277.3,216.3 276.6,215.1 275.7,213.9 274.8,212.8 273.7,211.7 272.6,210.5 271.3,209.4 270.0,208.3 268.6,207.2 267.1,206.2 265.5,205.1 263.8,204.1 262.0,203.1 260.2,202.1 258.2,201.1 256.2,200.2 254.1,199.2 252.0,198.3" class="q9so-sblue" style="stroke-width:2.6;stroke-linejoin:round"/>
+  <polygon points="249.7,197.4 257.3,205.4 260.7,197.0" class="q9so-fblue"/>
+  <circle cx="280.0" cy="225.0" r="8" class="q9so-fblue"/>
+  <text x="292.0" y="230.0" class="q9so-tblue " style="font-size:15px" text-anchor="start">전자 −<tspan style="font-style:italic">e</tspan></text>
+  <polyline points="442.2,232.9 442.9,234.1 443.7,235.3 444.6,236.4 445.6,237.6 446.7,238.7 447.8,239.8 449.1,240.9 450.5,242.0 451.9,243.1 453.5,244.2 455.1,245.2 456.8,246.2 458.6,247.3 460.5,248.2 462.4,249.2 464.5,250.2 466.6,251.1 468.8,252.0 471.0,252.8" class="q9so-sred" style="stroke-width:2.6;stroke-linejoin:round"/>
+  <polygon points="473.4,253.7 465.6,246.0 462.4,254.4" class="q9so-fred"/>
+  <line x1="550.0" y1="225.0" x2="550.0" y2="93.0" class="q9so-sgreen" style="stroke-width:3"/>
+  <polygon points="550.0,85.0 545.5,95.0 554.5,95.0" class="q9so-fgreen"/>
+  <text x="540.0" y="98.0" class="q9so-tgreen " style="font-size:17px" text-anchor="end"><tspan style="font-weight:700">B</tspan> (∥ <tspan style="font-weight:700">L</tspan>)</text>
+  <line x1="550.0" y1="225.0" x2="601.4" y2="163.7" class="q9so-sblue" style="stroke-width:2.6"/>
+  <polygon points="606.6,157.6 596.7,162.4 603.6,168.1" class="q9so-fblue"/>
+  <text x="614.0" y="154.0" class="q9so-tblue " style="font-size:17px" text-anchor="start"><tspan style="font-weight:700">S</tspan></text>
+  <line x1="550.0" y1="225.0" x2="498.6" y2="286.3" class="q9so-samber" style="stroke-width:2.6"/>
+  <polygon points="493.4,292.4 503.3,287.6 496.4,281.9" class="q9so-famber"/>
+  <text x="500.0" y="312.0" class="q9so-tamber " style="font-size:15px" text-anchor="end"><tspan style="font-weight:700">μ</tspan> = −(<tspan style="font-style:italic">e</tspan>/<tspan style="font-style:italic">m</tspan>)<tspan style="font-weight:700">S</tspan></text>
+  <circle cx="550.0" cy="225.0" r="8" class="q9so-fblue"/>
+  <text x="564.0" y="242.0" class="q9so-tblue " style="font-size:15px" text-anchor="start">전자</text>
+  <circle cx="440.0" cy="225.0" r="11" class="q9so-fred"/>
+  <text x="424.0" y="230.0" class="q9so-tred " style="font-size:15px" text-anchor="end">양성자</text>
+  <text x="642.0" y="284.0" class="q9so-tred " style="font-size:15px" text-anchor="middle">고리 전류 <tspan style="font-style:italic">I</tspan></text>
+  <text x="360.0" y="362.0" class="q9so-tmuted " style="font-size:14px" text-anchor="middle">위에서 보면 두 그림 모두 반시계 방향으로 돈다 (모식도)</text>
+</svg>

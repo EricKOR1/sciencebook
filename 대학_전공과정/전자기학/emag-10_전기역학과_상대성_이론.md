@@ -116,7 +116,15 @@ $$
 \end{aligned}
 $$
 
-로 쓴다. 위치는 위 지표인데 미분은 아래 지표라는 점, 그래서 공간 성분의 부호가 $x_\mu$ 와 반대라는 점에 주의한다. 4-벡터 $A^\mu$ 의 **4-발산** $\partial_\mu A^\mu = \frac{1}{c}\partial_t A^0 + \nabla\cdot\mathbf{A}$ 는 불변량이고, 두 번 미분해 만든
+로 쓴다. 위치는 위 지표인데 미분은 아래 지표라는 점, 그래서 공간 성분의 부호가 $x_\mu$ 와 반대라는 점에 주의한다. 세 양의 공간 성분 부호를 견주면 이렇다.
+
+| 양 | 위 지표 | 아래 지표 |
+|---|---|---|
+| 위치 | $x^\mu = (ct,\ \mathbf{r})$ | $x_\mu = (ct,\ -\mathbf{r})$ |
+| 미분 | $\partial^\mu = (\partial_t/c,\ -\nabla)$ | $\partial_\mu = (\partial_t/c,\ \nabla)$ |
+| 4-속도 | $U^\mu = \gamma_u(c,\ \mathbf{u})$ | $U_\mu = \gamma_u(c,\ -\mathbf{u})$ |
+
+4-벡터 $A^\mu$ 의 **4-발산** $\partial_\mu A^\mu = \frac{1}{c}\partial_t A^0 + \nabla\cdot\mathbf{A}$ 는 불변량이고, 두 번 미분해 만든
 
 $$
 \Box \equiv \partial_\mu\partial^\mu = \frac{1}{c^2}\frac{\partial^2}{\partial t^2} - \nabla^2
@@ -169,6 +177,8 @@ $$
 
 이다. **운동 방향의 힘은 같고, 가로 방향의 힘은 입자의 정지 기준틀에서 $\gamma$ 배 크다.** 가로 방향 운동량은 변하지 않는데($p_\perp = p'_\perp$) 정지 기준틀의 시간이 $\gamma$ 배 빨리 흐르기 때문이라고 기억하면 된다.
 
+<!-- fig:emag-10-force-transform -->
+
 **예** $S'$ 에 정지한 전하가 $S'$ 에서 $y'$ 방향으로 $1.0\times10^{-15}\ \mathrm{N}$ 의 힘을 받는다. $S'$ 이 $\beta = 0.80$ 으로 움직이면 $S$ 에서 잰 힘은 $1.0\times10^{-15}/1.667 = 6.0\times10^{-16}\ \mathrm{N}$ 이다.
 
 ---
@@ -198,7 +208,11 @@ $$
 
 #### 로런츠 변환에서는 바뀌지 않는다
 
-디딤돌 1 에서 $\partial_\mu$ 가 4-벡터이므로 $\Box = \partial_\mu\partial^\mu$ 는 불변량이었다. 따라서 진공의 파동 방정식 $\Box\mathbf{E} = 0$ 은 로런츠 변환에서 꼴이 그대로이다(예제 1 에서 손으로 확인한다). 그러나 이것만으로는 부족하다. 맥스웰 방정식 전체가 로런츠 불변이려면
+디딤돌 1 에서 $\partial_\mu$ 가 4-벡터이므로 $\Box = \partial_\mu\partial^\mu$ 는 불변량이었다. 따라서 진공의 파동 방정식 $\Box\mathbf{E} = 0$ 은 로런츠 변환에서 꼴이 그대로이다(예제 1 에서 손으로 확인한다).
+
+<!-- fig:emag-10-light-speed-frames -->
+
+그러나 이것만으로는 부족하다. 맥스웰 방정식 전체가 로런츠 불변이려면
 
 1. 원천 $\rho$, $\mathbf{J}$ 가 정해진 방식으로 바뀌어야 하고(⑤: 4-전류),
 2. 장 $\mathbf{E}$, $\mathbf{B}$ 가 정해진 방식으로 바뀌어야 하며(③·⑥: 장의 변환, 장 텐서),
@@ -265,8 +279,12 @@ $$
 
 ①의 '전하 불변'과 길이 수축만 쓴다. 선전하 밀도는 '전하 ÷ 길이'이므로, 정지 기준틀의 밀도가 $\lambda_0$ 인 전하열이 속력 $w$ 로 움직이면 밀도는 $\gamma_w\lambda_0$ 이다.
 
-- **양이온**: $S$ 에서 정지해 있으므로 $\lambda_0 = \lambda$. $S'$ 에서는 속력 $u$ 로 움직이므로 $\lambda'_+ = \gamma_u\lambda$.
-- **전자**: $S$ 에서 속력 $v$ 로 움직이며 밀도가 $-\lambda$ 이므로 정지 밀도는 $-\lambda/\gamma_v$. $S'$ 에서 전자의 속력은 속도 덧셈(고전역학 10)으로 $w = (v + u)/(1 + uv/c^2)$ 이고, 그 로런츠 인자는 $\gamma_w = \gamma_u\gamma_v(1 + uv/c^2)$ 이다(직접 확인해 보자). 따라서 $\lambda'_- = -\gamma_u\lambda(1 + uv/c^2)$.
+전자의 $S'$ 속력 $w$ 는 속도 덧셈(고전역학 10)으로 $w = (v + u)/(1 + uv/c^2)$ 이고, 그 로런츠 인자는 $\gamma_w = \gamma_u\gamma_v(1 + uv/c^2)$ 이다(직접 확인해 보자). 두 전하열의 밀도를 차례로 구하면 이렇다.
+
+| 전하열 | $S$ 의 속력과 밀도 | 정지 밀도 $\lambda_0$ | $S'$ 의 속력 | $S'$ 의 밀도 |
+|---|---|---|---|---|
+| 양이온 | 정지, $+\lambda$ | $\lambda$ | $u$ | $\lambda'_+ = \gamma_u\lambda$ |
+| 전자 | $v$, $-\lambda$ | $-\lambda/\gamma_v$ | $w$ | $\lambda'_- = -\gamma_u\lambda(1 + uv/c^2)$ |
 
 두 밀도를 더하면
 
@@ -286,7 +304,16 @@ $$
 F = \frac{\mu_0 quI}{2\pi s}
 $$
 
-$S$ 에서 계산한 자기력과 **정확히 같다.** $S$ 의 관찰자가 '자기력'이라 부르는 것을 $S'$ 의 관찰자는 '전기력'이라 부른다. 쿨롱 법칙, 전하의 불변성, 특수 상대론만으로 자기력이 나온 것이다.
+$S$ 에서 계산한 자기력과 **정확히 같다.** 한 현상을 두 관찰자가 이렇게 다르게 부른다.
+
+| 무엇 | 실험실 $S$ | 전하의 기준틀 $S'$ |
+|---|---|---|
+| 전하 $q$ 의 속력 | $u$ | 0 |
+| 도선의 알짜 선전하 밀도 | 0 | $-\gamma_u uI/c^2$ |
+| $q$ 를 끄는 힘 | 자기력 $quB$ | 전기력 $qE'$ |
+| 힘의 크기 | $\mu_0quI/2\pi s$ | $\gamma_u\,\mu_0quI/2\pi s$ |
+
+쿨롱 법칙, 전하의 불변성, 특수 상대론만으로 자기력이 나온 것이다.
 
 > [!IMPORTANT]
 > 자기 효과는 전기 효과보다 $uv/c^2$ 배 작다. 표류 속력 $v$ 는 초속 1 mm 도 안 되므로 이 비는 터무니없이 작다. 그런데도 전동기를 돌릴 만큼 자기력이 센 까닭은 도선 속 전자의 전하 밀도 $\lambda$ 가 엄청나게 크고, 양이온의 전하가 그것을 거의 완벽하게 상쇄해 **전기 효과를 0 으로 만들어 주기** 때문이다. 상쇄되고 남은 $10^{-14}$ 의 찌꺼기가 우리가 보는 자기력이다.
@@ -321,7 +348,13 @@ $S$ 에서 계산한 자기력과 **정확히 같다.** $S$ 의 관찰자가 '�
 
 #### 유도 — 로런츠 힘이 모든 기준틀에서 성립한다면
 
-②는 특별한 배치였다. 일반적인 변환 법칙을 얻기 위해 다음을 가정한다. **로런츠 힘 $\mathbf{F} = q(\mathbf{E} + \mathbf{u}\times\mathbf{B})$, $\mathbf{F} = d\mathbf{p}/dt$ 는 모든 관성 기준틀에서 같은 꼴로 성립한다**(상대성 원리). $S$ 에서 장이 $\mathbf{E}$, $\mathbf{B}$ 이고, $S'$ 은 $S$ 에 대해 속도 $\mathbf{v}$ 로 움직인다.
+②는 특별한 배치였다. 일반적인 변환 법칙을 얻기 위해 다음을 가정한다. **로런츠 힘 $\mathbf{F} = q(\mathbf{E} + \mathbf{u}\times\mathbf{B})$, $\mathbf{F} = d\mathbf{p}/dt$ 는 모든 관성 기준틀에서 같은 꼴로 성립한다**(상대성 원리). $S$ 에서 장이 $\mathbf{E}$, $\mathbf{B}$ 이고, $S'$ 은 $S$ 에 대해 속도 $\mathbf{v}$ 로 움직인다. 유도는 세 단계이다.
+
+| 단계 | 생각하는 상황 | 쓰는 것 | 얻는 것 |
+|---|---|---|---|
+| 1 | $S'$ 에 순간 정지한 시험 전하 | 로런츠 힘, 힘의 변환 | $\mathbf{E}'_\parallel$, $\mathbf{E}'_\perp$ |
+| 2 | 1단계 결과를 역변환에 대입 | 상대성 원리($\mathbf{v} \to -\mathbf{v}$) | $\mathbf{B}'_\perp$ |
+| 3 | 운동 방향을 축으로 하는 긴 솔레노이드 | 길이 수축, 시간 팽창 | $\mathbf{B}'_\parallel$ |
 
 **1단계: $\mathbf{E}'$.** $S'$ 에 순간 정지한 시험 전하를 생각한다. $S'$ 에서는 정지해 있으므로 $\mathbf{F}' = q\mathbf{E}'$ 이고, $S$ 에서는 속도 $\mathbf{v}$ 로 움직이므로 $\mathbf{F} = q(\mathbf{E} + \mathbf{v}\times\mathbf{B})$ 이다. 디딤돌 3 의 힘의 변환($F'_\parallel = F_\parallel$, $\mathbf{F}'_\perp = \gamma\mathbf{F}_\perp$)에 넣고, $\mathbf{v}\times\mathbf{B}$ 가 $\mathbf{v}$ 에 수직임을 쓰면
 
@@ -455,6 +488,8 @@ $$
 - 운동 방향($\theta = 0, \pi$): $E = (1 - \beta^2)\,E_\text{쿨롱} = E_\text{쿨롱}/\gamma^2$.
 - 수직 방향($\theta = \pi/2$): $E = \gamma\,E_\text{쿨롱}$.
 
+<!-- fig:emag-10-field-angle -->
+
 $\gamma \gg 1$ 이면 장은 운동에 수직인 얇은 원판(**팬케이크**)에 모이고, 그 각 폭은 약 $1/\gamma$ 이다. 그래도 가우스 법칙은 그대로 성립한다. 반지름 $R$ 인 구면을 지나는 선속은
 
 $$
@@ -542,7 +577,14 @@ $$
 \partial_\mu A^\mu = \frac{1}{c^2}\frac{\partial V}{\partial t} + \nabla\cdot\mathbf{A} = 0
 $$
 
-로런츠 게이지가 '로런츠'라는 이름에 걸맞게 모든 관성 기준틀에서 같은 조건인 까닭이다(이름은 덴마크의 로렌츠(Lorenz)에서 왔다는 지적이 있지만 이 책은 앞 단원과 같은 이름을 쓴다). 쿨롱 게이지 $\nabla\cdot\mathbf{A} = 0$ 은 3차원 발산만 보므로 한 기준틀에서 정한 조건이 다른 기준틀에서는 깨진다.
+로런츠 게이지가 '로런츠'라는 이름에 걸맞게 모든 관성 기준틀에서 같은 조건인 까닭이다(이름은 덴마크의 로렌츠(Lorenz)에서 왔다는 지적이 있지만 이 책은 앞 단원과 같은 이름을 쓴다). 쿨롱 게이지 $\nabla\cdot\mathbf{A} = 0$ 은 3차원 발산만 보므로 한 기준틀에서 정한 조건이 다른 기준틀에서는 깨진다. 이 소절에서 3차원 식이 4차원 식으로 묶인 자리는 다음과 같다.
+
+| 3차원 꼴 | 4차원 꼴 | 꼴이 기준틀과 무관한 까닭 |
+|---|---|---|
+| $\rho$, $\mathbf{J}$ | $J^\mu = \rho_0U^\mu$ | $\rho_0$ 은 불변량, $U^\mu$ 는 4-벡터 |
+| 연속 방정식 | $\partial_\mu J^\mu = 0$ | 4-발산은 불변량 |
+| $V$ 와 $\mathbf{A}$ 의 파동 방정식 | $\Box A^\mu = \mu_0J^\mu$ | $\Box$ 는 불변 연산자, $J^\mu$ 는 4-벡터 |
+| 로런츠 게이지 조건 | $\partial_\mu A^\mu = 0$ | 4-발산은 불변량 |
 
 #### 예제 6 — 움직이는 점전하의 퍼텐셜
 
@@ -639,7 +681,12 @@ B_z & E_y/c & -E_x/c & 0
 \end{pmatrix}
 $$
 
-4차원 레비-치비타 기호($\varepsilon^{0123} = +1$, 지표 두 개를 바꿀 때마다 부호가 바뀜)로는 $G^{\mu\nu} = \frac{1}{2}\varepsilon^{\mu\nu\alpha\beta}F_{\alpha\beta}$ 이다(sympy 로 확인). ③의 요령 "$\mathbf{E} \to c\mathbf{B}$, $c\mathbf{B} \to -\mathbf{E}$"가 바로 이 쌍대성이다.
+4차원 레비-치비타 기호($\varepsilon^{0123} = +1$, 지표 두 개를 바꿀 때마다 부호가 바뀜)로는 $G^{\mu\nu} = \frac{1}{2}\varepsilon^{\mu\nu\alpha\beta}F_{\alpha\beta}$ 이다(sympy 로 확인). ③의 요령 "$\mathbf{E} \to c\mathbf{B}$, $c\mathbf{B} \to -\mathbf{E}$"가 바로 이 쌍대성이다. 두 텐서의 성분은 이렇게 짝을 이룬다.
+
+| 성분 | $F^{\mu\nu}$ | $G^{\mu\nu}$ |
+|---|---|---|
+| 시간–공간 ($0i$) | $-E_i/c$ | $-B_i$ |
+| 공간–공간 ($ij$) | $-\varepsilon_{ijk}B_k$ | $+\varepsilon_{ijk}E_k/c$ |
 
 #### 예제 7 — 텐서로 장 변환하기
 
@@ -750,7 +797,12 @@ $F^{\mu\nu}$ 가 반대칭이므로 $U_\mu\,dp^\mu/d\tau = qF^{\mu\nu}U_\mu U_\n
 
 #### 힘 밀도
 
-전하 구름이면 $q U_\nu$ 를 $J_\nu$ 로 바꾼 $f^\mu = F^{\mu\nu}J_\nu$ 가 단위 부피당 4-힘이다. 공간 성분은 $\rho\mathbf{E} + \mathbf{J}\times\mathbf{B}$, 시간 성분은 $\mathbf{J}\cdot\mathbf{E}/c$ 로, 전자기학 7 의 운동량·에너지 보존 식에 나온 힘 밀도와 일률 밀도이다.
+전하 구름이면 $q U_\nu$ 를 $J_\nu$ 로 바꾼 $f^\mu = F^{\mu\nu}J_\nu$ 가 단위 부피당 4-힘이다. 점전하의 식과 나란히 놓으면 다음과 같고, 둘째 줄의 두 성분은 전자기학 7 의 운동량·에너지 보존 식에 나온 힘 밀도와 일률 밀도이다.
+
+| 대상 | 4차원 꼴 | 공간 성분 | 시간 성분 |
+|---|---|---|---|
+| 점전하 | $qF^{\mu\nu}U_\nu$ | $q\gamma_u(\mathbf{E} + \mathbf{u}\times\mathbf{B})$ | $q\gamma_u\mathbf{E}\cdot\mathbf{u}/c$ |
+| 전하 구름(단위 부피당) | $F^{\mu\nu}J_\nu$ | $\rho\mathbf{E} + \mathbf{J}\times\mathbf{B}$ | $\mathbf{J}\cdot\mathbf{E}/c$ |
 
 #### ✔ 바로 확인
 
@@ -814,6 +866,8 @@ $$
 $$
 
 이다. 오른쪽은 전자기학 7 의 운동량 밀도 $g = \varepsilon_0\lvert\mathbf{E}\times\mathbf{B}\rvert$ 와 에너지 밀도 $u = \frac{\varepsilon_0}{2}(E^2 + c^2B^2)$ 로 $cg/2u$ 이고, $2cEB \le E^2 + c^2B^2$ 이므로 늘 $\frac{1}{2}$ 이하이다. 따라서 $\beta < 1$ 인 근이 늘 있다.
+
+<!-- fig:emag-10-parallel-frame-beta -->
 
 #### 예제 8 — 장을 나란하게 만드는 기준틀
 
@@ -900,7 +954,13 @@ $$
 
 ### ⑪ 교차장 속의 상대론적 운동 — $\mathbf{E}\times\mathbf{B}$ 표류와 $E > cB$
 
-$\mathbf{E}\perp\mathbf{B}$ 인 균일한 장에서 운동 방정식을 직접 푸는 대신, ⑨의 불변량으로 장이 단순해지는 기준틀로 옮겨 푼다.
+$\mathbf{E}\perp\mathbf{B}$ 인 균일한 장에서 운동 방정식을 직접 푸는 대신, ⑨의 불변량으로 장이 단순해지는 기준틀로 옮겨 푼다. 세 경우에 옮겨 갈 기준틀과 결과는 이렇다.
+
+| 경우 | 옮겨 갈 기준틀의 속도 | 거기서의 장 | 실험실에서 본 운동 |
+|---|---|---|---|
+| (가) $E < cB$ | $\mathbf{E}\times\mathbf{B}/B^2$ | $\mathbf{E}' = 0$, 자기장만 | 원운동이 흘러가는 표류 |
+| (나) $E > cB$ | $c^2\,\mathbf{E}\times\mathbf{B}/E^2$ | $\mathbf{B}' = 0$, 전기장만 | 갇히지 않고 에너지가 한없이 커짐 |
+| (다) $E = cB$ | 없다 | 어느 기준틀에서나 $E = cB$ | $\mathbf{E}\times\mathbf{B}$ 쪽으로 기울며 끝없이 가속 |
 
 **(가) $E < cB$**: 예제 4 의 표류 기준틀 $\mathbf{v}_d = \mathbf{E}\times\mathbf{B}/B^2$ 에서 $\mathbf{E}' = 0$, $B' = B/\gamma_d$ 이다. 거기서 입자는 일정한 속력으로 원운동을 하고, 실험실에서는 그 원운동을 로런츠 변환한 궤도가 속도 $\mathbf{v}_d$ 로 흘러간다. 전자기학 4 의 '표류 속도 $E/B$'는 상대론에서도 **정확한 결과**이다. 다만 궤도는 사이클로이드에서 조금 찌그러진다(표류 방향으로 길이 수축되고 시간 팽창으로 주기가 늘어난다).
 

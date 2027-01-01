@@ -116,6 +116,8 @@ $$
 
 '작은'의 뜻은 3차 항이 2차 항보다 무시할 만큼 작다는 것이다. 진자라면 $\cos\theta\approx1-\theta^2/2$ 의 다음 항 $\theta^4/24$ 가 $\theta^2/2$ 의 $\theta^2/12$ 배이므로, $\theta=0.3\ \mathrm{rad}$(약 17°)에서 상대 오차가 1 % 안팎이다.
 
+<!-- fig:cmech-8-quadratic-approx -->
+
 #### 디딤 예제 1 — 두 용수철 사이의 물체
 
 질량 $m$ 인 물체가 수평면에서 두 벽 사이에 힘상수 $k$, 자연 길이 $l_0$ 인 용수철 두 개로 매여 있다. 벽 사이 거리는 $2l$ ($l>l_0$, 용수철이 늘어나 장력 $\tau_0=k(l-l_0)$ 을 받는다. 장력은 일반물리학의 $T$ 대신 $\tau$ 로 쓴다)이다. 물체가 줄에 수직 방향으로 $y$ 만큼 비켜날 때 $U(y)$ 를 2차까지 전개하시오.
@@ -155,7 +157,12 @@ $$
 \begin{aligned}&\cos\omega_1t+\cos\omega_2t\\&= 2\cos\!\left(\frac{\omega_2-\omega_1}{2}t\right)\cos\!\left(\frac{\omega_1+\omega_2}{2}t\right)\end{aligned}
 $$
 
-느리게 변하는 앞의 인수가 **포락선**, 빠른 뒤의 인수가 **반송파**이다. 계산은 고전역학 「진동」에서처럼 복소 지수로 하고 마지막에 실수부를 취하면 편하다. 선형 방정식 $\mathsf{M}\ddot{\mathbf{q}}+\mathsf{K}\mathbf{q}=0$ 에 $\mathbf{q}=\mathbf{a}e^{i\omega t}$ 를 넣으면 시간 미분이 $-\omega^2$ 곱하기로 바뀌어 미분방정식이 대수 방정식이 된다. 진행파도 $e^{i(kx-\omega t)}$ 로 쓰면 $\partial/\partial x\to ik$, $\partial/\partial t\to-i\omega$ 로 바뀐다.
+느리게 변하는 앞의 인수가 **포락선**, 빠른 뒤의 인수가 **반송파**이다. 계산은 고전역학 「진동」에서처럼 복소 지수로 하고 마지막에 실수부를 취하면 편하다. 미분이 곱하기로 바뀌어 미분방정식이 대수 방정식이 되기 때문이다.
+
+| 넣는 해 | 미분이 바뀌는 꼴 | 미분방정식에서 남는 것 |
+|---|---|---|
+| 진동 $\mathbf{q}=\mathbf{a}e^{i\omega t}$ | $d^2/dt^2\to-\omega^2$ | $\mathsf{M}\ddot{\mathbf{q}}+\mathsf{K}\mathbf{q}=0$ 이 $(\mathsf{K}-\omega^2\mathsf{M})\mathbf{a}=0$ 으로 |
+| 진행파 $e^{i(kx-\omega t)}$ | $\partial/\partial x\to ik$, $\partial/\partial t\to-i\omega$ | $\omega$ 와 $k$ 사이의 관계식(⑦) |
 
 ### 디딤돌 4. 푸리에 사인 급수 — 줄의 초기 모양 분해
 
@@ -216,7 +223,14 @@ $$
 \ddot{X}_-=-\left(\frac{g}{l}+\frac{2k}{m}\right)X_-
 $$
 
-로 결합이 풀린다. $X_+$ 만 움직이면($X_-=0$, 즉 $x_1=x_2$) 두 진자가 함께 흔들려 용수철이 늘지 않으므로 각진동수는 홀로 있는 진자와 같은 $\omega_1=\sqrt{g/l}$ 이다. $X_-$ 만 움직이면($x_1=-x_2$) 용수철 가운데가 움직이지 않으므로, 각 추는 길이가 절반인 용수철(힘상수 $2k$)에 매인 것과 같아 $\omega_2=\sqrt{g/l+2k/m}$ 이다. 이렇게 **모든 좌표가 같은 진동수, 같은 위상(또는 반대 위상)으로 함께 움직이는 운동**을 **기준 진동 방식**(normal mode, 줄여서 **기준 모드**)이라 한다.
+로 결합이 풀린다. 한 좌표만 움직이는 두 운동을 나란히 놓으면 이렇다.
+
+| 움직이는 좌표 | 두 진자 | 용수철 | 각진동수 |
+|---|---|---|---|
+| $X_+$ 만 ($X_-=0$) | $x_1=x_2$, 함께 흔들린다 | 늘지 않으므로 홀로 있는 진자와 같다 | $\omega_1=\sqrt{g/l}$ |
+| $X_-$ 만 ($X_+=0$) | $x_1=-x_2$, 반대로 흔들린다 | 가운데가 움직이지 않으므로 각 추가 길이가 절반인 용수철(힘상수 $2k$)에 매인 것과 같다 | $\omega_2=\sqrt{g/l+2k/m}$ |
+
+이렇게 **모든 좌표가 같은 진동수, 같은 위상(또는 반대 위상)으로 함께 움직이는 운동**을 **기준 진동 방식**(normal mode, 줄여서 **기준 모드**)이라 한다.
 
 #### 맥놀이와 에너지 주고받기
 
@@ -318,6 +332,8 @@ $$
 
 **(나) 안정 평형이면 $\omega^2>0$.** 극소점에서는 $\mathsf{K}$ 가 양의 정부호이므로 위 식의 분자도 양수이다. 반대로 $\mathsf{K}$ 에 음의 고유 방향이 있으면(안장점, 극대점) 어떤 모드에서 $\omega^2<0$ 이 되어 $e^{i\omega t}$ 가 $e^{\pm\gamma t}$ ($\gamma=\sqrt{-\omega^2}$) 로 바뀐다. 작은 흔들림이 지수적으로 커지므로 평형은 **불안정**하다. 영년 방정식은 진동수뿐 아니라 평형의 안정성도 판정한다.
 
+<!-- fig:cmech-8-omega-squared-sign -->
+
 **(다) 서로 다른 모드는 $\mathsf{M}$-직교한다.** $\mathsf{K}\mathbf{a}_r=\omega_r^2\mathsf{M}\mathbf{a}_r$ 의 왼쪽에 $\mathbf{a}_s^{\mathsf{T}}$, $\mathsf{K}\mathbf{a}_s=\omega_s^2\mathsf{M}\mathbf{a}_s$ 의 왼쪽에 $\mathbf{a}_r^{\mathsf{T}}$ 를 곱해 빼면, $\mathsf{K}$, $\mathsf{M}$ 이 대칭이므로 $\mathbf{a}_s^{\mathsf{T}}\mathsf{K}\mathbf{a}_r=\mathbf{a}_r^{\mathsf{T}}\mathsf{K}\mathbf{a}_s$ 이고
 
 $$
@@ -327,6 +343,8 @@ $$
 $$
 
 이다. 두 모드의 진동수가 같으면(**축퇴**) 그 둘이 펼치는 평면 안에서 $\mathsf{M}$-직교인 두 벡터를 골라 쓰면 된다(그람–슈미트). 이때 $\mathbf{a}_s^{\mathsf{T}}\mathsf{K}\mathbf{a}_r=0$ 도 함께 성립한다.
+
+<!-- fig:cmech-8-m-orthogonality -->
 
 > [!TIP]
 > 💡 **요령** — 영년 방정식을 풀기 전에 **대칭**을 먼저 본다. 계가 좌우 대칭이면 모드는 대칭(짝) 모드와 반대칭(홀) 모드로 나뉘므로, 그 모양을 넣어 보면 행렬식을 풀지 않고도 진동수가 나오는 경우가 많다. ①의 $(1,\pm1)$ 이 그 예이다.
@@ -401,10 +419,14 @@ $$
 
 #### 초기값 문제를 푸는 절차
 
-1. $\mathsf{M}$, $\mathsf{K}$ 를 세우고 $\omega_r$, $\mathbf{a}_r$ 를 구한다(규격화 $\mathbf{a}_r^{\mathsf{T}}\mathsf{M}\mathbf{a}_r=1$).
-2. 초기 조건을 모드로 투영한다: $Q_r(0)=\mathbf{a}_r^{\mathsf{T}}\mathsf{M}\mathbf{q}(0)$, $\dot{Q}_r(0)=\mathbf{a}_r^{\mathsf{T}}\mathsf{M}\dot{\mathbf{q}}(0)$.
-3. 각 모드를 따로 푼다: $Q_r(t)=Q_r(0)\cos\omega_rt+\dfrac{\dot{Q}_r(0)}{\omega_r}\sin\omega_rt$.
-4. 다시 합친다: $\mathbf{q}(t)=\sum_rQ_r(t)\mathbf{a}_r$.
+처음 위치와 속도에서 나중 운동을 얻는 계산은 네 단계이다.
+
+| 단계 | 하는 일 | 쓰는 식 |
+|---|---|---|
+| 1 | $\mathsf{M}$, $\mathsf{K}$ 를 세우고 $\omega_r$, $\mathbf{a}_r$ 를 구한다 | $\det(\mathsf{K}-\omega^2\mathsf{M})=0$, 규격화 $\mathbf{a}_r^{\mathsf{T}}\mathsf{M}\mathbf{a}_r=1$ |
+| 2 | 초기 조건을 모드로 투영한다 | $Q_r(0)=\mathbf{a}_r^{\mathsf{T}}\mathsf{M}\mathbf{q}(0)$, $\dot{Q}_r(0)=\mathbf{a}_r^{\mathsf{T}}\mathsf{M}\dot{\mathbf{q}}(0)$ |
+| 3 | 각 모드를 따로 푼다 | $Q_r(t)=Q_r(0)\cos\omega_rt+\dfrac{\dot{Q}_r(0)}{\omega_r}\sin\omega_rt$ |
+| 4 | 다시 합친다 | $\mathbf{q}(t)=\sum_rQ_r(t)\mathbf{a}_r$ |
 
 규격화하지 않은 $\mathbf{a}_r$ 를 쓰면 2단계의 투영을 $\mathbf{a}_r^{\mathsf{T}}\mathsf{M}\mathbf{q}(0)/(\mathbf{a}_r^{\mathsf{T}}\mathsf{M}\mathbf{a}_r)$ 로 나누어 계수 $c_r$ ($\mathbf{q}=\sum c_r\mathbf{a}_r$)를 얻는다. 투영에 **$\mathsf{M}$ 을 끼우는 것**을 빠뜨리지 않는 것이 핵심이다. 질량이 다르면 보통의 내적으로는 성분이 바르게 나오지 않는다.
 
@@ -466,7 +488,13 @@ $$
 \mathsf{K}=\begin{pmatrix}(m_1+m_2)gl_1&0\\0&m_2gl_2\end{pmatrix}
 $$
 
-이번에는 **질량 행렬에 비대각 성분**이 있고 힘 상수 행렬은 대각이다. 결합이 용수철이 아니라 **관성**(위 추가 움직이면 아래 추의 받침점이 움직인다)을 통해 일어나기 때문이다.
+이번에는 **질량 행렬에 비대각 성분**이 있고 힘 상수 행렬은 대각이다. 결합이 용수철이 아니라 **관성**(위 추가 움직이면 아래 추의 받침점이 움직인다)을 통해 일어나기 때문이다. 앞에서 다룬 계와 견주면 비대각 성분이 놓인 자리가 다르다.
+
+| 계 (좌표) | 질량 행렬 $\mathsf{M}$ | 힘 상수 행렬 $\mathsf{K}$ | 결합을 만드는 것 |
+|---|---|---|---|
+| ①의 결합 진자 ($x_1,x_2$) | $\begin{pmatrix}m&0\\0&m\end{pmatrix}$ | $\begin{pmatrix}mg/l+k&-k\\-k&mg/l+k\end{pmatrix}$ | 용수철: $\mathsf{K}$ 의 비대각 성분 |
+| 예제 2의 두 물체 ($x_1,x_2$) | $\begin{pmatrix}m&0\\0&2m\end{pmatrix}$ | $\begin{pmatrix}2k&-k\\-k&2k\end{pmatrix}$ | 용수철: $\mathsf{K}$ 의 비대각 성분 |
+| 이중 진자 ($\theta_1,\theta_2$) | 비대각 성분 $m_2l_1l_2$ | 대각 행렬 | 관성: $\mathsf{M}$ 의 비대각 성분 |
 
 #### 같은 길이일 때의 일반해
 
@@ -756,13 +784,15 @@ $$
 \omega^2(k)=\omega_p^2+4\omega_c^2\sin^2\frac{ka}{2}
 $$
 
-이다. 진동수는 $\omega_p$ (모두가 같이 흔들리는 $k=0$ 모드, 용수철이 늘지 않는다)에서 $\sqrt{\omega_p^2+4\omega_c^2}$ (이웃이 반대로 흔들리는 $k=\pi/a$ 모드) 사이의 **띠**(통과대) 안에만 있다. 띠 아래로 흔들면 $ka=i\kappa a$ 로 두어
+이다. 진동수는 $\omega_p$ (모두가 같이 흔들리는 $k=0$ 모드, 용수철이 늘지 않는다)에서 $\sqrt{\omega_p^2+4\omega_c^2}$ (이웃이 반대로 흔들리는 $k=\pi/a$ 모드) 사이의 **띠**(통과대) 안에만 있다. 띠 밖의 진동수로 흔들면 ⑦처럼 $ka$ 를 복소수로 두어야 식이 풀린다.
 
-$$
-\omega^2=\omega_p^2-4\omega_c^2\sinh^2\frac{\kappa a}{2}
-$$
+| 흔드는 진동수 | $ka$ | 진동수의 식 | 사슬의 움직임 |
+|---|---|---|---|
+| 띠 아래 ($\omega<\omega_p$) | $i\kappa a$ | $\omega^2=\omega_p^2-4\omega_c^2\sinh^2(\kappa a/2)$ | 진폭이 같은 부호로 줄어든다 |
+| 띠 안 | 실수 | $\omega^2=\omega_p^2+4\omega_c^2\sin^2(ka/2)$ | 진행파가 지나간다 |
+| 띠 위 ($\omega>\sqrt{\omega_p^2+4\omega_c^2}$) | $\pi+i\kappa a$ | $\omega^2=\omega_p^2+4\omega_c^2\cosh^2(\kappa a/2)$ | 이웃끼리 부호가 번갈며 진폭이 줄어든다 |
 
-이고 진폭이 같은 부호로 줄어든다. 띠 위로 흔들면 ⑦처럼 부호가 번갈며 줄어든다. 결합 진자 사슬은 **띠 통과 필터**이다. 띠의 너비는 결합의 세기 $\omega_c$ 가 정한다. 결합이 약하면 띠가 좁아져 모든 모드가 거의 $\omega_p$ 근처에 몰린다. ①의 두 모드 $\omega_1=\omega_p$, $\omega_2=\sqrt{\omega_p^2+2\omega_c^2}$ 는 $N=2$ 인 경우이다.
+결합 진자 사슬은 **띠 통과 필터**이다. 띠의 너비는 결합의 세기 $\omega_c$ 가 정한다. 결합이 약하면 띠가 좁아져 모든 모드가 거의 $\omega_p$ 근처에 몰린다. ①의 두 모드 $\omega_1=\omega_p$, $\omega_2=\sqrt{\omega_p^2+2\omega_c^2}$ 는 $N=2$ 인 경우이다.
 
 > [!TIP]
 > 💡 **비유** — 원자 하나하나가 같은 에너지 준위를 가진 채 가까이 모이면 준위가 띠로 퍼진다(고체물리학 「에너지띠」의 꽉 묶음 근사). 결합 진자 사슬의 띠는 그 고전판이다. 홀로 있는 진동자의 진동수 $\omega_p$ 가 띠의 바닥이 되고, 이웃 결합이 띠의 너비를 만든다.
@@ -825,6 +855,16 @@ $$
 $$
 
 로 같은 파동 방정식이 나온다. 자유도가 '위치마다 하나씩' 연속적으로 있는 계를 **장**(field)이라 하며, 이 형식은 전자기장과 양자장론까지 그대로 이어진다.
+
+구슬 사슬의 양이 연속 줄에서 무엇으로 바뀌었는지 짝지으면 이렇다.
+
+| 무엇 | 구슬 사슬 | 연속 줄 ($a\to0$, $\mu=m/a$ 일정) |
+|---|---|---|
+| 자리와 변위 | 번호 $j$, $y_j(t)$ | $x=ja$, $y(x,t)$ |
+| 모두 더하기 | $\sum_j$ | $\int dx/a$ |
+| 이웃과의 차이 | $(y_{j+1}-y_j)/a$ | $\partial y/\partial x$ |
+| 양쪽 이웃과의 차이 | $(y_{j+1}-2y_j+y_{j-1})/a^2$ | $\partial^2y/\partial x^2$ |
+| 운동 방정식 | $\ddot{y}_j=\omega_0^2(y_{j+1}-2y_j+y_{j-1})$ | $\ddot{y}=v^2y''$, $v=a\omega_0$ |
 
 **결합 진자 사슬의 연속 극한.** ⑧의 사슬에서는 $\mathscr{L}$ 에 $-\frac12\mu\omega_p^2y^2$ 항이 더해져
 
@@ -896,7 +936,13 @@ A_n=\frac{2}{L}\int_0^Ly(x,0)\sin\frac{n\pi x}{L}dx,
 B_n=\frac{2}{\omega_nL}\int_0^L\dot{y}(x,0)\sin\frac{n\pi x}{L}dx
 $$
 
-이것은 ③의 "초기 조건을 기준 좌표로 투영한다"와 정확히 같은 일이다. 구슬 사슬의 합 $\sum_j$ 이 적분 $\int dx$ 로, 모드 벡터가 사인 함수로 바뀌었을 뿐이다.
+이것은 ③의 "초기 조건을 기준 좌표로 투영한다"와 정확히 같은 일이다. 모드 벡터가 사인 함수로, 합이 적분으로 바뀌었을 뿐이다.
+
+| | 자유도 $n$ 개의 계(③) | 구슬 사슬(⑥) | 연속 줄 |
+|---|---|---|---|
+| 모드의 모양 | $\mathbf{a}_r$ | $\sin\dfrac{jn\pi}{N+1}$ | $\sin\dfrac{n\pi x}{L}$ |
+| 직교성 ($r\ne s$, $n\ne n'$) | $\mathbf{a}_r^{\mathsf{T}}\mathsf{M}\mathbf{a}_s=0$ | $\sum_j\sin\dfrac{jn\pi}{N+1}\sin\dfrac{jn'\pi}{N+1}=0$ | $\int_0^L\sin\dfrac{n\pi x}{L}\sin\dfrac{n'\pi x}{L}\,dx=0$ |
+| 처음 변위의 투영 | $\mathbf{a}_r^{\mathsf{T}}\mathsf{M}\mathbf{q}(0)$ | $\dfrac{2}{N+1}\sum_jy_j(0)\sin\dfrac{jn\pi}{N+1}$ | $\dfrac2L\int_0^Ly(x,0)\sin\dfrac{n\pi x}{L}\,dx$ |
 
 **달랑베르 풀이와 같다.** 처음 속도가 0이면 $\sin(k_nx)\cos(\omega_nt)=\frac12[\sin k_n(x-vt)+\sin k_n(x+vt)]$ 이므로
 
@@ -993,7 +1039,21 @@ $$
 \boxed{\;v_g=\frac{d\omega}{dk}\;}
 $$
 
-를 **군속도**(group velocity)라 한다. 에너지와 정보는 포락선을 따라 군속도로 전달된다. ⑦에서 영역 끝($v_g=0$)의 정상파가 에너지를 나르지 않은 것, 에바네센트파가 에너지를 들여보내지 못한 것과 맞아떨어진다. 위상 속도와 군속도가 다른 매질을 **분산 매질**이라 한다. $v_g=v_p+k\,dv_p/dk$ 이므로 파장이 짧을수록 느린 매질($dv_p/dk<0$)에서는 $v_g<v_p$ (**정상 분산**), 반대이면 $v_g>v_p$ (**이상 분산**)이다.
+를 **군속도**(group velocity)라 한다. 에너지와 정보는 포락선을 따라 군속도로 전달된다. ⑦에서 영역 끝($v_g=0$)의 정상파가 에너지를 나르지 않은 것, 에바네센트파가 에너지를 들여보내지 못한 것과 맞아떨어진다.
+
+두 속력은 묻는 것이 다르다.
+
+| | 위상 속도 $v_p$ | 군속도 $v_g$ |
+|---|---|---|
+| 무엇의 속력인가 | 한 마루(일정한 위상) | 포락선(묶음) |
+| 식 | $\omega/k$ | $d\omega/dk$ |
+| 두 파의 합에서 | $\bar{\omega}/\bar{k}$ | $\Delta\omega/\Delta k$ |
+| 분산 곡선에서 | 원점과 잇는 할선의 기울기 | 접선의 기울기 |
+| 에너지와 정보 | 나르지 않는다 | 나른다 |
+
+위상 속도와 군속도가 다른 매질을 **분산 매질**이라 한다. $v_g=v_p+k\,dv_p/dk$ 이므로 파장이 짧을수록 느린 매질($dv_p/dk<0$)에서는 $v_g<v_p$ (**정상 분산**), 반대이면 $v_g>v_p$ (**이상 분산**)이다.
+
+<!-- fig:cmech-8-normal-anomalous -->
 
 **묶음의 퍼짐.** $\beta\neq0$ 이면 포락선이 퍼진다. 처음 포락선이 가우스 꼴 $e^{-x^2/4\sigma_0^2}$ ($\lvert y\rvert^2$ 의 표준 편차 $\sigma_0$)이면 $A(k_0+q)\propto e^{-\sigma_0^2q^2}$ 이고, 위 적분의 지수가 $-(\sigma_0^2+i\beta t/2)q^2$ 이 되어 가우스 적분(수학 도구 「적분과 급수」) 결과 $\sigma_0^2$ 자리에 복소수 $\sigma_0^2+i\beta t/2$ 가 들어간다. $\lvert y\rvert^2$ 의 폭을 다시 읽으면
 

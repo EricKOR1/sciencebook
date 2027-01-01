@@ -134,6 +134,8 @@ $$
 - $\lvert H'_{12}\rvert\ll\Delta$ (준위가 멀다): $\sqrt{\Delta^2+\lvert H'_{12}\rvert^2}\approx\Delta+\lvert H'_{12}\rvert^2/2\Delta$ 이므로 $E_-\approx E_1^0+H'_{11}-\lvert H'_{12}\rvert^2/(E_2^0-E_1^0)$. 대각 원소가 1차 보정, 비대각 원소의 제곱을 준위 간격으로 나눈 것이 2차 보정이다(①·②의 일반식과 같다).
 - $\Delta\to0$ (준위가 축퇴한다): $E_\pm=\bar E\pm\lvert H'_{12}\rvert$. 보정이 비대각 원소의 **1차**로 나타나고, 고유 상태는 처음 두 상태의 반반 섞임이다. 비축퇴 전개는 $\lvert H'_{12}\rvert^2/2\Delta\to\infty$ 로 무너진다. ⑤의 축퇴 섭동 이론이 이 경우이다.
 
+<!-- fig:qmech-9-two-level -->
+
 #### 디딤 예제 2 — 전개는 어디까지 믿을 수 있나
 
 $E_1^0=0$, $E_2^0=1$, $H'_{11}=H'_{22}=0$, $H'_{12}=g$ (실수)일 때 아래 고유값의 엄밀해와 2차 섭동값을 $g=0.1$, $0.5$ 에서 비교하시오.
@@ -226,6 +228,15 @@ $$
 $$
 
 0차 식은 이미 풀었다. 모든 차수의 식이 같은 꼴, 곧 "왼쪽은 $(\hat H^0-E_n^0)$ 이 미지의 보정에 작용한 것, 오른쪽은 아는 것"이다. 차수를 하나씩 올려 가며 풀 수 있다.
+
+앞으로의 계산은 모두 이 식의 왼쪽에 알맞은 브라를 곱하는 일이다. 무엇을 곱해 무엇을 얻는지 먼저 훑으면 이렇다.
+
+| 쓰는 식 | 곱하는 브라 | 왼쪽 변 | 얻는 것 |
+|---|---|---|---|
+| 1차 | $\langle n^0\vert$ | 0 | 1차 에너지(바로 아래) |
+| 1차 | $\langle m^0\vert$ ($m\ne n$) | $(E_m^0-E_n^0)\langle m^0\vert n^{(1)}\rangle$ | 1차 파동 함수(②) |
+| 2차 | $\langle n^0\vert$ | 0 | 2차 에너지(②) |
+| 1차(축퇴 준위) | $\langle n_j^0\vert$ | 0 | 행렬 $W$ 의 고유값 문제(⑤) |
 
 #### 1차 에너지
 
@@ -347,11 +358,13 @@ $$
 
 #### 4차 항 — 1차 보정
 
-실제 분자의 퍼텐셜은 포물선에서 벗어난다. 먼저 대칭인 비조화 항 $\hat H'=b\hat x^4$ ($b>0$ 이면 벽이 포물선보다 가파르다)를 보자. $(\hat a+\hat a^\dagger)^4$ 의 대각 원소는 네 걸음 가운데 두 번 올라가고 두 번 내려오는 경로 여섯 가지의 합이다.
+실제 분자의 퍼텐셜은 포물선에서 벗어난다. 먼저 대칭인 비조화 항 $\hat H'=b\hat x^4$ ($b>0$ 이면 벽이 포물선보다 가파르다)를 보자. $(\hat a+\hat a^\dagger)^4$ 의 대각 원소는 네 걸음 가운데 두 번 올라가고 두 번 내려오는 경로 여섯 가지의 합이다. 경로마다의 몫은 그림과 같다.
 
 $$
 \langle n\vert(\hat a+\hat a^\dagger)^4\vert n\rangle=6n^2+6n+3
 $$
+
+<!-- fig:qmech-9-x4-paths -->
 
 따라서
 
@@ -422,6 +435,14 @@ E_n^{(2)}&=\frac{q^2\mathcal{E}^2x_0^2}{2}\left[\frac{n}{\hbar\omega}+\frac{n+1}
 $$
 
 이다. 이것은 엄밀해의 에너지 이동과 **정확히** 같다. 엄밀해가 $\mathcal{E}^2$ 에 정확히 비례하므로 3차 이상의 보정은 모두 0이어야 한다.
+
+세 섭동을 나란히 놓으면 이렇다.
+
+| 섭동 | 잇는 칸 | 처음 나타나는 보정 | 준위에 생기는 일 |
+|---|---|---|---|
+| $b\hat x^4$ ($b>0$) | $0,\pm2,\pm4$ | 1차, $2n^2+2n+1$ 에 비례 | 올라가며, 높은 준위일수록 간격이 넓어진다 |
+| $c\hat x^3$ | $\pm1,\pm3$ | 2차, $30n^2+30n+11$ 에 비례 | 내려가며, 높은 준위일수록 더 내려간다 |
+| $-q\mathcal{E}\hat x$ | $\pm1$ | 2차(엄밀해와 같다), $n$ 에 무관 | $q^2\mathcal{E}^2/2m\omega^2$ 만큼 내려간다 |
 
 #### 예제 5 — 1차 파동 함수는 평행 이동한 바닥 상태이다
 
@@ -603,6 +624,15 @@ $$
 
 #### 적분을 피하는 손놀림
 
+$\hat p^4$ 을 직접 미분하지 않고 네 단계로 돌아간다.
+
+| 단계 | 하는 일 | 남는 것 |
+|---|---|---|
+| 1 | $\hat p^2$ 하나를 왼쪽 상태에 작용시킨다 | $\langle\hat p^2\psi\vert\hat p^2\psi\rangle$ |
+| 2 | 슈뢰딩거 방정식으로 $\hat p^2/2m$ 을 $E_n-V$ 로 바꾼다 | $\langle(E_n-V)^2\rangle$ |
+| 3 | 제곱을 펼친다 | $\langle V\rangle$ 와 $\langle V^2\rangle$ |
+| 4 | $\langle1/r\rangle$, $\langle1/r^2\rangle$ 을 넣는다 | $E_n$, $n$, $l$ 만의 식 |
+
 $\hat p^2/2m$ 은 에르미트이므로 $\langle\psi\vert\hat p^4\vert\psi\rangle=\langle\hat p^2\psi\vert\hat p^2\psi\rangle$ 이다. 고유 상태에서는 슈뢰딩거 방정식에 따라 $\dfrac{\hat p^2}{2m}\psi=(E_n-V)\psi$ 이므로
 
 $$
@@ -674,6 +704,8 @@ $$
 
 이고 방향은 $\mathbf L$ 과 같다. 전자의 스핀 자기 모멘트는 $g=2$ 로 $\boldsymbol\mu=-\dfrac{e}{m}\mathbf S$ 이다(물리화학 「진동·회전 운동과 수소 원자」 ⑩). 에너지 $-\boldsymbol\mu\cdot\mathbf B$ 는 $\dfrac{e^2}{4\pi\varepsilon_0}\dfrac{1}{m^2c^2r^3}\mathbf S\cdot\mathbf L$ 이 된다.
 
+<!-- fig:qmech-9-spin-orbit-frames -->
+
 #### 토머스 인자
 
 그런데 전자의 틀은 원운동하는, 곧 **가속하는** 틀이다. 가속하는 틀로 연달아 로런츠 변환을 하면 틀 자체가 회전한다(**토머스 세차**). 이 운동학적 회전이 위 에너지의 정확히 절반을 지운다. 그래서
@@ -741,9 +773,12 @@ $j=\tfrac12$: 대괄호 $=-2$, $E_\mathrm{so}=-3.02\times10^{-5}\ \mathrm{eV}$.
 
 #### 두 보정의 합
 
-$j=l\pm\tfrac12$ 두 경우를 나누어 ⑥과 ⑦을 더한다. 공통 인자 $E_n^2/2mc^2$ 을 앞으로 빼면
-- $j=l+\tfrac12$: ⑦의 대괄호가 $l$ 이므로 $E_\mathrm{so}=\dfrac{E_n^2}{2mc^2}\cdot\dfrac{2n}{(l+\frac12)(l+1)}$. 합의 괄호는 $3-\dfrac{4n}{l+\frac12}+\dfrac{2n}{(l+\frac12)(l+1)}=3-\dfrac{4n}{l+1}$.
-- $j=l-\tfrac12$: 대괄호가 $-(l+1)$ 이므로 합의 괄호는 $3-\dfrac{4n}{l+\frac12}-\dfrac{2n}{l(l+\frac12)}=3-\dfrac{4n}{l}$.
+$j=l\pm\tfrac12$ 두 경우를 나누어 ⑥과 ⑦을 더한다. 공통 인자 $E_n^2/2mc^2$ 을 앞으로 빼고 남는 괄호를 견주면 이렇다.
+
+| $j$ | ⑦의 대괄호 | $E_\mathrm{so}$ 의 몫 | 합의 괄호 |
+|---|---|---|---|
+| $l+\tfrac12$ | $l$ | $\dfrac{2n}{(l+\frac12)(l+1)}$ | $3-\dfrac{4n}{l+\frac12}+\dfrac{2n}{(l+\frac12)(l+1)}=3-\dfrac{4n}{l+1}$ |
+| $l-\tfrac12$ | $-(l+1)$ | $-\dfrac{2n}{l(l+\frac12)}$ | $3-\dfrac{4n}{l+\frac12}-\dfrac{2n}{l(l+\frac12)}=3-\dfrac{4n}{l}$ |
 
 두 경우 모두 분모가 $j+\tfrac12$ 이다. 따라서
 
@@ -824,6 +859,8 @@ $$
 
 이다. $\langle\hat S_z\rangle$ 을 구하는 데는 **투영 정리**를 쓴다. 고전적인 그림으로 말하면, $\mathbf L$ 과 $\mathbf S$ 는 스핀–궤도 결합 때문에 보존되는 $\mathbf J$ 둘레를 빠르게 세차하므로 $\mathbf S$ 의 시간 평균은 $\mathbf J$ 방향 성분만 남는다.
 
+<!-- fig:qmech-9-vector-model -->
+
 $$
 \langle\hat{\mathbf S}\rangle=\frac{\langle\hat{\mathbf S}\cdot\hat{\mathbf J}\rangle}{j(j+1)\hbar^2}\,\langle\hat{\mathbf J}\rangle
 $$
@@ -891,9 +928,12 @@ $$
 #### 중간 장: $n=2$ 의 8×8 행렬
 
 두 효과가 비슷하면 어느 것도 섭동으로 둘 수 없다. 축퇴 섭동 이론의 정신대로, $n=2$ 의 여덟 상태 전체에서 $\hat H'_\mathrm{fs}+\hat H'_Z$ 의 행렬을 만들어 대각화한다. 기저는 $\lvert l\,j\,m_j\rangle$ 로 잡고 $\gamma=E_2^2/2mc^2=(\alpha/8)^2\,13.6\ \mathrm{eV}=1.13\times10^{-5}\ \mathrm{eV}$, $\beta=\mu_BB$ 라 쓴다. 미세 구조는 대각($2s_{1/2}$, $2p_{1/2}$ 는 $-5\gamma$, $2p_{3/2}$ 는 $-\gamma$)이다. $\hat H'_Z$ 는 $m_j$ 와 $l$ 을 바꾸지 않으므로 행렬은 작은 덩어리로 나뉜다.
-- $2s_{1/2}$, $m_j=\pm\tfrac12$: $1\times1$, $E=-5\gamma\pm\beta$.
-- $2p_{3/2}$, $m_j=\pm\tfrac32$: $1\times1$ ($\lvert\pm1,\pm\tfrac12\rangle$ 하나뿐), $E=-\gamma\pm2\beta$.
-- $2p$, $m_j=\pm\tfrac12$: $j=\tfrac32$ 와 $j=\tfrac12$ 가 섞이는 $2\times2$ 두 개.
+
+| 상태 | 덩어리 | 에너지($E_2$ 기준) |
+|---|---|---|
+| $2s_{1/2}$, $m_j=\pm\tfrac12$ | $1\times1$ 두 개 | $-5\gamma\pm\beta$ |
+| $2p_{3/2}$, $m_j=\pm\tfrac32$ | $1\times1$ 두 개($\lvert\pm1,\pm\tfrac12\rangle$ 하나뿐) | $-\gamma\pm2\beta$ |
+| $2p$, $m_j=\pm\tfrac12$ | $2\times2$ 두 개($j=\tfrac32$ 와 $j=\tfrac12$ 가 섞인다) | 아래에서 대각화 |
 
 $m_j=+\tfrac12$ 덩어리를 디딤돌 4의 클렙슈–고르단 계수로 계산하자. $\hat L_z+2\hat S_z=\hat J_z+\hat S_z$ 이고, 대각 원소는 ⑨에서 구한 $\tfrac23\beta$, $\tfrac13\beta$ 이다. 비대각 원소는
 
@@ -917,6 +957,14 @@ E_\pm=E_2-3\gamma+\frac{\beta}{2}\pm\sqrt{4\gamma^2+\frac23\gamma\beta+\frac{\be
 $$
 
 이다. $m_j=-\tfrac12$ 덩어리는 $\beta\to-\beta$ 로 바꾼 같은 꼴이다. 두 극한을 확인하자. $\beta\ll\gamma$ 이면 제곱근 $\approx2\gamma+\beta/6$ 이므로 $E_+\approx E_2-\gamma+\tfrac23\beta$ ($2p_{3/2}$, $g_Jm_j=\tfrac43\cdot\tfrac12$), $E_-\approx E_2-5\gamma+\tfrac13\beta$ ($2p_{1/2}$, $\tfrac23\cdot\tfrac12$)로 ⑨와 같다. $\beta\gg\gamma$ 이면 $E_\pm\approx E_2+\tfrac{\beta}{2}\pm\tfrac{\beta}{2}$, 곧 $m_l+2m_s=1$ 과 $0$ 으로 파셴–바크 결과와 같다.
+
+자기장의 세기에 따른 세 가지 셈법을 견주면 이렇다.
+
+| 영역 | 섭동으로 두는 것 | 기저 | 에너지 |
+|---|---|---|---|
+| 약한 장(⑨), $\mu_BB\ll$ 미세 구조 | $\hat H'_Z$ | $\lvert n\,l\,j\,m_j\rangle$ | 미세 구조 준위 $+\,g_J\mu_BBm_j$ |
+| 중간 장, 두 효과가 비슷 | 어느 것도 따로 두지 않는다 | $n=2$ 의 여덟 상태 전체 | $\hat H'_\mathrm{fs}+\hat H'_Z$ 의 고유값을 $E_2$ 에 더한다 |
+| 강한 장, $\mu_BB\gg$ 미세 구조 | 미세 구조 | $\lvert n\,l\,m_l\,m_s\rangle$ | 보어 준위 $+\,\mu_BB(m_l+2m_s)+E_\mathrm{fs}^{(1)}$ |
 
 #### 예제 12 — 1 T 에서의 $n=2$ 준위
 
@@ -971,7 +1019,14 @@ $$
 \hat H'_\mathrm{hf}\to\frac{\mu_0g_pe^2}{3\pi m_pm_ea_0^3}\,\hat{\mathbf S}_p\cdot\hat{\mathbf S}_e
 $$
 
-이다. 바닥 상태는 두 스핀 때문에 4겹 축퇴해 있다. $\hat{\mathbf S}_p\cdot\hat{\mathbf S}_e$ 는 전체 스핀 $\hat{\mathbf F}=\hat{\mathbf S}_e+\hat{\mathbf S}_p$ 의 $\hat F^2$, $\hat F_z$ 와 교환하므로, 좋은 상태는 「스핀과 각운동량의 덧셈」의 **삼중항**($F=1$)과 **단일항**($F=0$)이다. $\hat{\mathbf S}_p\cdot\hat{\mathbf S}_e=\tfrac12(\hat F^2-\hat S_e^2-\hat S_p^2)$ 는 삼중항에서 $+\tfrac14\hbar^2$, 단일항에서 $-\tfrac34\hbar^2$ 이다. 따라서 삼중항이 위, 단일항이 아래이고 간격은
+이다. 바닥 상태는 두 스핀 때문에 4겹 축퇴해 있다. $\hat{\mathbf S}_p\cdot\hat{\mathbf S}_e$ 는 전체 스핀 $\hat{\mathbf F}=\hat{\mathbf S}_e+\hat{\mathbf S}_p$ 의 $\hat F^2$, $\hat F_z$ 와 교환하므로, 좋은 상태는 「스핀과 각운동량의 덧셈」의 **삼중항**($F=1$)과 **단일항**($F=0$)이다. $\hat{\mathbf S}_p\cdot\hat{\mathbf S}_e=\tfrac12(\hat F^2-\hat S_e^2-\hat S_p^2)$ 의 값은 이렇다(1차 보정은 두 준위의 간격 $\Delta E_\mathrm{hf}$ 로 나타냈다).
+
+| 상태 | 상태 수 | $\hat{\mathbf S}_p\cdot\hat{\mathbf S}_e$ | 1차 보정 |
+|---|---|---|---|
+| 삼중항 $F=1$ | 3 | $+\tfrac14\hbar^2$ | $+\tfrac14\Delta E_\mathrm{hf}$ |
+| 단일항 $F=0$ | 1 | $-\tfrac34\hbar^2$ | $-\tfrac34\Delta E_\mathrm{hf}$ |
+
+따라서 삼중항이 위, 단일항이 아래이고 간격은
 
 $$
 \Delta E_\mathrm{hf}=\frac{\mu_0g_pe^2\hbar^2}{3\pi m_pm_ea_0^3}
@@ -1043,8 +1098,11 @@ E_1^{(2)}&=e^2\mathcal{E}^2\sum_{n\ge2}\frac{\lvert\langle n10\vert\hat z\vert10
 $$
 
 이다(연속 상태까지 합한다). 전기장이 쌍극자 $\alpha_\mathrm{pol}\mathcal{E}$ 를 유도하고, 그 에너지가 $-\tfrac12\alpha_\mathrm{pol}\mathcal{E}^2$ 이다. 「조화 진동자와 연산자 방법」 ⑨의 진동자 결과와 같은 꼴이다. 무한 합을 직접 하지 않고도 $\alpha_\mathrm{pol}$ 을 위아래로 묶을 수 있다.
-- **아래 한계**: 합의 첫 항($2p_0$)만 남긴다. $\langle210\vert\hat z\vert100\rangle=\dfrac{2^7\sqrt2}{3^5}a_0=0.745a_0$, $E_2-E_1=\tfrac38\,ke^2/a_0$ 이므로 $\alpha_\mathrm{pol}\ge\dfrac{2(0.745)^2}{3/8}(4\pi\varepsilon_0a_0^3)=2.96\,(4\pi\varepsilon_0a_0^3)$.
-- **위 한계**: 모든 분모를 가장 작은 간격 $E_2-E_1$ 로 바꾸면 크기가 커진다. 그러면 남은 합은 디딤 예제 1에서 $\langle z^2\rangle-\langle z\rangle^2=a_0^2$ 이 되므로 $\alpha_\mathrm{pol}\le\dfrac{2a_0^2}{3/8}\cdot\dfrac{1}{a_0^3}(4\pi\varepsilon_0a_0^3)=\tfrac{16}{3}(4\pi\varepsilon_0a_0^3)$.
+
+| 한계 | 하는 일 | 쓰는 값 | 결과($4\pi\varepsilon_0a_0^3$ 단위) |
+|---|---|---|---|
+| 아래 | 합의 첫 항($2p_0$)만 남긴다 | $\langle210\vert\hat z\vert100\rangle=\dfrac{2^7\sqrt2}{3^5}a_0=0.745a_0$, $E_2-E_1=\tfrac38\,ke^2/a_0$ | $\alpha_\mathrm{pol}\ge\dfrac{2(0.745)^2}{3/8}=2.96$ |
+| 위 | 모든 분모를 가장 작은 간격 $E_2-E_1$ 로 바꾼다(크기가 커진다) | 남은 합은 디딤 예제 1에서 $\langle z^2\rangle-\langle z\rangle^2=a_0^2$ | $\alpha_\mathrm{pol}\le\dfrac{2}{3/8}=\tfrac{16}{3}$ |
 
 정확한 값은 $\alpha_\mathrm{pol}=\tfrac92(4\pi\varepsilon_0a_0^3)=0.667\ \text{Å}^3\times4\pi\varepsilon_0$ 이다(1차 파동 함수를 미분방정식으로 직접 푸는 방법으로 얻는다). 두 한계 $2.96\le4.5\le5.33$ 사이에 들어간다.
 
