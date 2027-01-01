@@ -26,7 +26,7 @@ Sims.register('mj-skewt-parcel', {
       for (i = 0; i <= N; i++) if (q.p[i] <= b && q.D[i] > 0.02) { i0 = i; break; }
       if (i0 >= 0) { for (i = N; i > i0; i--) if (q.D[i] > 0) { i1 = i; break; }
         while (i0 > 0 && q.D[i0 - 1] > 0) i0--; /* 아래로 이어진 따뜻한 구간의 바닥 */
-        for (i = 0; i < N; i++) { var d = (q.D[i] + q.D[i + 1]) / 2 * dl * Rd; if (i >= i0 && i <= i1) { if (d > 0) cape += d; } else if (i < i0 && d < 0) cin -= d; }
+        for (i = 0; i < N; i++) { var d = (q.D[i] + q.D[i + 1]) / 2 * dl * Rd; if (i >= i0 && i <= i1) { if (d > 0) cape += d; else if (q.D[i] < 0 && q.D[i + 1] < 0) q.gap = true; } else if (i < i0 && d < 0) cin -= d; }
         function cross(j) { var d0 = q.D[j], d1 = q.D[j + 1]; return q.p[j] * Math.exp(-dl * d0 / (d0 - d1)); }
         q.lfc = i0 === 0 ? 1000 : cross(i0 - 1); q.top = i1 >= N; q.el = q.top ? 200 : cross(i1); }
       q.i0 = i0; q.i1 = i1; q.cape = cape; q.cin = cin; q.ok = i0 >= 0 && cape >= 1; return q;
@@ -70,8 +70,8 @@ Sims.register('mj-skewt-parcel', {
       for (i = -50; i <= 70; i += 10) { var bx = X(i, 1000); if (bx > L + 6 && bx < L + W - 6) tx(String(i).replace('-', '−'), bx, T + H + 11, t.figInk, 'center', false, 11); }
       tx(a === 0 ? '기온 (℃) — 등온선이 곧추선다' : small ? '1000 hPa 의 기온 (℃), 등온선은 오른쪽 위로' : '1000 hPa 에서의 기온 (℃) — 등온선(가는 점선)은 오른쪽 위로 기운다', L + W / 2, T + H + 27, t.figInk, 'center', false, small ? 11 : 12);
       /* 높이 표시: 가까우면 이름표를 벌린다 */
-      var lab = [[q.pL, small ? '응결 고도' : '상승 응결 고도']]; if (q.ok) { lab.push([q.lfc, small ? '자유 대류' : '자유 대류 고도']); lab.push([q.el, q.top ? '200 hPa 에서도 따뜻함' : small ? '평형' : '평형 고도']); }
-      var xr = L + W - 6, ly = null; lab.forEach(function (o) { var y = Y(o[0]), y2 = Math.min(Math.max(y, T + 10), T + H - 10); if (ly !== null && ly - y2 < 17) y2 = ly - 17; ly = y2; var xp = X(q.P[Math.min(N, Math.round(LN(1000 / o[0]) / YM * N))], o[0]); ctx.font = 'bold 12px ' + t.fontBody; var tw = ctx.measureText(o[1]).width; ln([[xp + 4, y], [xr - tw - 20, y], [xr - tw - 5, y2]], t.figInk, 1.2, [5, 3]); tx(o[1], xr, y2, t.figInk, 'right', true, 12); });
+      var lab = [[q.pL, small ? '응결 고도' : '상승 응결 고도']]; if (q.ok) { lab.push([q.lfc, small ? '자유 대류' : '자유 대류 고도']); lab.push([q.el, q.top ? (small ? '200 hPa 위' : '200 hPa 에서도 따뜻함') : small ? '평형' : '평형 고도']); }
+      lab.sort(function (u, v) { return v[0] - u[0]; }); var xr = L + W - 6, ly = null; lab.forEach(function (o) { var y = Y(o[0]), y2 = Math.min(Math.max(y, T + 10), T + H - 10); if (ly !== null && ly - y2 < 17) y2 = ly - 17; ly = y2; var xp = X(q.P[Math.min(N, Math.round(LN(1000 / o[0]) / YM * N))], o[0]); ctx.font = 'bold 12px ' + t.fontBody; var tw = ctx.measureText(o[1]).width; if (xp + 30 > xr - tw) { ln([[xp - 4, y], [L + tw + 24, y], [L + tw + 11, y2]], t.figInk, 1.2, [5, 3]); tx(o[1], L + 6, y2, t.figInk, 'left', true, 12); } else { ln([[xp + 4, y], [xr - tw - 20, y], [xr - tw - 5, y2]], t.figInk, 1.2, [5, 3]); tx(o[1], xr, y2, t.figInk, 'right', true, 12); } });
       var ky = T + H + (small ? 46 : 46), kx = L - (small ? 30 : 0), its = [['환경의 기온', t.figInk, []], ['덩어리의 길', t.figRed, [12, 4, 2, 4]], [small ? '이슬점 길' : '덩어리의 이슬점(등혼합비선)', t.figGreen, [2, 4]]];
       its.forEach(function (o) { ln([[kx, ky], [kx + 26, ky]], o[1], 2.6, o[2]); tx(o[0], kx + 31, ky, t.figInk, 'left', false, 11); ctx.font = '11px ' + t.fontBody; kx += 31 + ctx.measureText(o[0]).width + (small ? 12 : 26); });
       if (q.ok) { var im = q.i0, mx = 0; for (i = q.i0; i <= q.i1; i++) if (q.D[i] > mx) { mx = q.D[i]; im = i; } var yc = Y(q.p[im]), xe = X((q.P[im] + q.E[im]) / 2, q.p[im]); if (q.cape > 60) { ln([[xe, yc], [xe - (small ? 58 : 90), yc + 22]], t.figInk, 1.2); tx('CAPE', xe - (small ? 60 : 92), yc + 26, t.figRed, 'right', true, 13); }
@@ -80,8 +80,8 @@ Sims.register('mj-skewt-parcel', {
       /* 화면 좌표의 다각형 넓이(신발끈)를 되돌려 J/kg 으로 */
       var S = 0; if (q.ok) { var pg = []; for (i = q.i0; i <= q.i1; i++) if (q.D[i] > 0) pg.push([X(q.P[i], q.p[i]), Y(q.p[i])]); for (i = q.i1; i >= q.i0; i--) if (q.D[i] > 0) pg.push([X(q.E[i], q.p[i]), Y(q.p[i])]); for (i = 0; i < pg.length; i++) { var u = pg[i], v = pg[(i + 1) % pg.length]; S += u[0] * v[1] - v[0] * u[1]; } S = Math.abs(S) / 2 / sx / (H / YM) * Rd; }
       function r10(v) { return v < 100 ? v.toFixed(0) : (Math.round(v / 10) * 10).toLocaleString('ko-KR'); }
-      rL.set(q.pL.toFixed(0) + ' hPa, ' + f1(q.tL)); rF.set(q.ok ? q.lfc.toFixed(0) + ' hPa' : '없음'); rE.set(q.ok ? (q.top ? '200 hPa 위(자료의 끝)' : q.el.toFixed(0) + ' hPa') : '없음');
-      rC.set(q.ok ? r10(q.cape) + ' J/kg' + (q.top ? ' (200 hPa 까지)' : '') : '0 — 대류 없음'); rI.set(q.ok ? q.cin.toFixed(0) + ' J/kg' : '정해지지 않음(자유 대류 고도가 없다)'); rW.set(q.ok ? Math.sqrt(2 * q.cape).toFixed(0) + ' m/s (넘기 어려운 천장)' : '—'); rA.set(q.ok ? r10(S) + ' J/kg (a = ' + a + ')' : '—');
+      rL.set(q.pL.toFixed(0) + ' hPa, ' + f1(q.tL)); rF.set(q.ok ? q.lfc > 999 ? '지표부터 따뜻하다' : q.lfc.toFixed(0) + ' hPa' : '없음'); rE.set(q.ok ? (q.top ? '200 hPa 보다 위(자료의 끝)' : q.el.toFixed(0) + ' hPa') : '없음');
+      rC.set(q.ok ? r10(q.cape) + ' J/kg' + (q.top ? ' (200 hPa 까지)' : q.gap ? ' (사이에 둘레보다 찬 구간이 있다)' : '') : '0 — 대류 없음'); rI.set(q.ok ? q.cin.toFixed(0) + ' J/kg' : '정해지지 않음(자유 대류 고도가 없다)'); rW.set(q.ok ? Math.sqrt(2 * q.cape).toFixed(0) + ' m/s (넘기 어려운 천장)' : '—'); rA.set(q.ok ? r10(S) + ' J/kg (a = ' + a + ')' : '—');
     }
     api.onResize(draw); api.onTheme(draw); draw();
   }

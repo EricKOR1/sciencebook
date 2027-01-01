@@ -20,10 +20,10 @@
 <line x1="158.00" y1="310.00" x2="158.00" y2="304.19" style="fill:none;stroke:var(--fig-green);stroke-width:2.6;stroke-dasharray:2 3"/>
 <path d="M158.00,296.99 L161.67,305.21 L154.33,305.21 Z" style="fill:var(--fig-green);stroke:none;stroke-width:0"/>
 <circle cx="184.00" cy="310.00" r="6" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
-<text x="194.0" y="260.0" text-anchor="start" class="atmos-5-gradient-wind-forces-t atmos-5-gradient-wind-forces-h">기압 경도력</text>
+<text x="194.0" y="248.0" text-anchor="start" class="atmos-5-gradient-wind-forces-t atmos-5-gradient-wind-forces-h">기압 경도력</text>
 <text x="194.0" y="372.0" text-anchor="start" class="atmos-5-gradient-wind-forces-t atmos-5-gradient-wind-forces-h">코리올리 힘</text>
-<text x="261.0" y="330.0" text-anchor="middle" class="atmos-5-gradient-wind-forces-t atmos-5-gradient-wind-forces-h">바람 (지균풍보다 느림)</text>
-<text x="150.0" y="292.0" text-anchor="end" class="atmos-5-gradient-wind-forces-t atmos-5-gradient-wind-forces-h">구심 가속도</text>
+<text x="196.0" y="330.0" text-anchor="start" class="atmos-5-gradient-wind-forces-t atmos-5-gradient-wind-forces-h">바람 (지균풍보다 느림)</text>
+<text x="172.0" y="330.0" text-anchor="end" class="atmos-5-gradient-wind-forces-t atmos-5-gradient-wind-forces-h">구심 가속도 (점선)</text>
 <text x="368.0" y="26.0" text-anchor="start" class="atmos-5-gradient-wind-forces-b">고기압 둘레 (시계 방향)</text>
 <rect x="368.00" y="38.00" width="336.00" height="386.00" rx="0" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1"/>
 <circle cx="536.00" cy="176.00" r="46" style="fill:none;stroke:var(--fig-muted);stroke-width:1.3"/>
@@ -43,9 +43,9 @@
 <path d="M562.00,273.14 L565.67,281.36 L558.33,281.36 Z" style="fill:var(--fig-green);stroke:none;stroke-width:0"/>
 <circle cx="536.00" cy="310.00" r="6" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
 <text x="546.0" y="372.0" text-anchor="start" class="atmos-5-gradient-wind-forces-t atmos-5-gradient-wind-forces-h">기압 경도력</text>
-<text x="526.0" y="228.0" text-anchor="end" class="atmos-5-gradient-wind-forces-t atmos-5-gradient-wind-forces-h">코리올리 힘</text>
-<text x="476.0" y="332.0" text-anchor="middle" class="atmos-5-gradient-wind-forces-t atmos-5-gradient-wind-forces-h">바람 (지균풍보다 빠름)</text>
-<text x="571.0" y="280.0" text-anchor="start" class="atmos-5-gradient-wind-forces-t atmos-5-gradient-wind-forces-h">구심 가속도</text>
+<text x="526.0" y="248.0" text-anchor="end" class="atmos-5-gradient-wind-forces-t atmos-5-gradient-wind-forces-h">코리올리 힘</text>
+<text x="526.0" y="330.0" text-anchor="end" class="atmos-5-gradient-wind-forces-t atmos-5-gradient-wind-forces-h">바람 (지균풍보다 빠름)</text>
+<text x="548.0" y="330.0" text-anchor="start" class="atmos-5-gradient-wind-forces-t atmos-5-gradient-wind-forces-h">구심 가속도 (점선)</text>
 <text x="16.0" y="446.0" text-anchor="start" class="atmos-5-gradient-wind-forces-s">힘의 길이 비 (기압 경도력 : 코리올리 힘 : 차) — 저기압 1 : 0.85 : 0.15, 고기압 1 : 1.43 : 0.43</text>
 <text x="16.0" y="463.0" text-anchor="start" class="atmos-5-gradient-wind-forces-s">두 칸은 등고선 간격과 곡률 반지름이 같다. 바람 화살표의 길이도 풍속에 비례한다. 위가 북쪽.</text>
 </svg>

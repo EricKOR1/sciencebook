@@ -36,7 +36,7 @@ Sims.register('mj-mixed-layer-day', {
       function seq(a, b, s) { var r = []; for (var v = Math.ceil(a / s) * s; v <= b + 1e-9; v += s) r.push(v); return r; }
       /* 1 온위 */
       var tt = Math.max(TH0 + st.g * zm / 1000, thm(10) + 1), sp = tt - TH0, s1 = sp > 24 ? 10 : sp > 11 ? 5 : 2, p1 = panel(0, '온위와 높이(m)', '온위 (K)', 288, Math.ceil(tt + 0.5), seq(288, Math.ceil(tt + 0.5), s1));
-      clip(p1); ctx.beginPath(); ctx.moveTo(p1.X(TH0), p1.Y(0)); ctx.lineTo(p1.X(th), p1.Y(0)); ctx.lineTo(p1.X(th), p1.Y(hn)); ctx.lineTo(p1.X(TH0 + st.g * hn / 1000), p1.Y(hn)); ctx.closePath(); ctx.fillStyle = t.figSoftAmber; ctx.fill();
+      clip(p1); ctx.beginPath(); ctx.moveTo(p1.X(TH0), p1.Y(0)); ctx.lineTo(p1.X(th), p1.Y(0)); ctx.lineTo(p1.X(th), p1.Y((th - TH0) * 1000 / st.g)); ctx.closePath(); ctx.fillStyle = t.figSoftAmber; ctx.fill();
       ln([[p1.X(TH0), p1.Y(0)], [p1.X(TH0 + st.g * zm / 1000), p1.Y(zm)]], t.figBlue, 2, [7, 4]);
       ln([[p1.X(th), p1.Y(0)], [p1.X(th), p1.Y(hn)], [p1.X(TH0 + st.g * hn / 1000), p1.Y(hn)], [p1.X(TH0 + st.g * zm / 1000), p1.Y(zm)]], t.figRed, 2.8); ctx.restore();
       tx('아침(파선)', p1.X(288) + 6, p1.Y(0.93 * zm), t.figBlue, 'left', true, 11); tx('지금(실선)', p1.X(288) + 6, p1.Y(0.93 * zm) + 16, t.figRed, 'left', true, 11);

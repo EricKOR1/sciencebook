@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 640" role="img" aria-labelledby="t-atmos-2-cloud-effects d-atmos-2-cloud-effects">
+  <title id="t-atmos-2-cloud-effects">그림 대기과학 2-8 구름 세 종류의 복사 효과</title>
+  <desc id="d-atmos-2-cloud-effects">화살표의 굵기는 대기 꼭대기를 지나는 양(W/m²)에 비례한다. 민무늬 화살표는 햇빛, 빗금 화살표는 장파이다. 구름이 없을 때와 견주어 반사가 얼마나 늘고 장파가 얼마나 줄었는지를 더한 것이 아래의 막대이며, 음수는 식히고 양수는 데운다. 구름의 꼭대기 높이는 세로 눈금에 맞추었고 모양은 모식이다.</desc>
+  <style>.atmos-2-cloud-effects-t{font-size:13px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-panel);stroke-width:3.5px;stroke-linejoin:round} .atmos-2-cloud-effects-n{stroke:none}</style>
+  <defs><pattern id="atmos-2-cloud-effects-lw" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" style="stroke:var(--fig-red);stroke-width:1.4"/></pattern></defs>
+  <rect x="58.00" y="92.00" width="600.00" height="280.00" rx="0" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="51.00" y="376.00" class="atmos-2-cloud-effects-t" text-anchor="end">0</text>
+  <path d="M58.00,372.00 L64.00,372.00" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2;stroke-linejoin:round"/>
+  <text x="51.00" y="282.67" class="atmos-2-cloud-effects-t" text-anchor="end">5</text>
+  <path d="M58.00,278.67 L64.00,278.67" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2;stroke-linejoin:round"/>
+  <text x="51.00" y="189.33" class="atmos-2-cloud-effects-t" text-anchor="end">10</text>
+  <path d="M58.00,185.33 L64.00,185.33" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2;stroke-linejoin:round"/>
+  <text x="51.00" y="96.00" class="atmos-2-cloud-effects-t" text-anchor="end">15</text>
+  <path d="M58.00,92.00 L64.00,92.00" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2;stroke-linejoin:round"/>
+  <path d="M58.00,110.67 L658.00,110.67" style="fill:none;stroke:var(--fig-muted);stroke-width:1.3;stroke-dasharray:6 4;stroke-linejoin:round"/>
+  <text x="664.00" y="110.67" class="atmos-2-cloud-effects-t" text-anchor="start" style="fill:var(--fig-muted);">대류권</text>
+  <text x="664.00" y="126.67" class="atmos-2-cloud-effects-t" text-anchor="start" style="fill:var(--fig-muted);">계면</text>
+  <rect x="58.00" y="372.00" width="600.00" height="20.00" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <text x="358.00" y="387.00" class="atmos-2-cloud-effects-t atmos-2-cloud-effects-n" text-anchor="middle">바다</text>
+  <text x="133.00" y="22.00" class="atmos-2-cloud-effects-t" text-anchor="middle" style="font-weight:700;font-size:15px;">구름 없음</text>
+  <path d="M73.04,64.00 L73.04,356.00 L67.00,356.00 L88.00,372.00 L109.00,356.00 L102.96,356.00 L102.96,64.00 Z" style="fill:var(--fig-amber);stroke:var(--fig-ink);stroke-width:0.8;stroke-linejoin:round"/>
+  <path d="M135.76,372.00 L135.76,73.00 L132.26,73.00 L138.00,64.00 L143.74,73.00 L140.24,73.00 L140.24,372.00 Z" style="fill:var(--fig-amber);stroke:var(--fig-ink);stroke-width:0.8;stroke-linejoin:round"/>
+  <path d="M172.34,372.00 L172.34,76.83 L167.09,76.83 L184.00,64.00 L200.91,76.83 L195.66,76.83 L195.66,372.00 Z" style="fill:var(--fig-soft-red);stroke:var(--fig-ink);stroke-width:0.8;stroke-linejoin:round"/>
+  <path d="M172.34,372.00 L172.34,76.83 L167.09,76.83 L184.00,64.00 L200.91,76.83 L195.66,76.83 L195.66,372.00 Z" style="fill:url(#atmos-2-cloud-effects-lw);stroke:var(--fig-ink);stroke-width:0.8;stroke-linejoin:round"/>
+  <text x="88.00" y="57.00" class="atmos-2-cloud-effects-t" text-anchor="middle" style="font-weight:700;">340</text>
+  <text x="138.00" y="57.00" class="atmos-2-cloud-effects-t" text-anchor="middle" style="font-weight:700;">51</text>
+  <text x="184.00" y="57.00" class="atmos-2-cloud-effects-t" text-anchor="middle" style="font-weight:700;">265</text>
+  <text x="88.00" y="41.00" class="atmos-2-cloud-effects-t" text-anchor="middle">햇빛</text>
+  <text x="138.00" y="41.00" class="atmos-2-cloud-effects-t" text-anchor="middle">반사</text>
+  <text x="184.00" y="41.00" class="atmos-2-cloud-effects-t" text-anchor="middle">장파</text>
+  <path d="M208.00,92.00 L208.00,372.00" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-linejoin:round"/>
+  <text x="283.00" y="22.00" class="atmos-2-cloud-effects-t" text-anchor="middle" style="font-weight:700;font-size:15px;">층적운</text>
+  <path d="M214.0,360.8 L214.0,351.0 A11.7,7.0 0 0 1 237.3,351.0 A11.7,7.0 0 0 1 260.7,351.0 A11.7,7.0 0 0 1 284.0,351.0 A11.7,7.0 0 0 1 307.3,351.0 A11.7,7.0 0 0 1 330.7,351.0 A11.7,7.0 0 0 1 354.0,351.0 L354.0,360.8 Z" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.4;stroke-linejoin:round"/>
+  <path d="M223.04,64.00 L223.04,328.00 L217.00,328.00 L238.00,344.00 L259.00,328.00 L252.96,328.00 L252.96,64.00 Z" style="fill:var(--fig-amber);stroke:var(--fig-ink);stroke-width:0.8;stroke-linejoin:round"/>
+  <path d="M277.84,344.00 L277.84,75.18 L273.26,75.18 L288.00,64.00 L302.74,75.18 L298.16,75.18 L298.16,344.00 Z" style="fill:var(--fig-amber);stroke:var(--fig-ink);stroke-width:0.8;stroke-linejoin:round"/>
+  <path d="M323.00,344.00 L323.00,76.10 L318.05,76.10 L334.00,64.00 L349.95,76.10 L345.00,76.10 L345.00,344.00 Z" style="fill:var(--fig-soft-red);stroke:var(--fig-ink);stroke-width:0.8;stroke-linejoin:round"/>
+  <path d="M323.00,344.00 L323.00,76.10 L318.05,76.10 L334.00,64.00 L349.95,76.10 L345.00,76.10 L345.00,344.00 Z" style="fill:url(#atmos-2-cloud-effects-lw);stroke:var(--fig-ink);stroke-width:0.8;stroke-linejoin:round"/>
+  <text x="238.00" y="57.00" class="atmos-2-cloud-effects-t" text-anchor="middle" style="font-weight:700;">340</text>
+  <text x="288.00" y="57.00" class="atmos-2-cloud-effects-t" text-anchor="middle" style="font-weight:700;">231</text>
+  <text x="334.00" y="57.00" class="atmos-2-cloud-effects-t" text-anchor="middle" style="font-weight:700;">250</text>
+  <text x="238.00" y="41.00" class="atmos-2-cloud-effects-t" text-anchor="middle">햇빛</text>
+  <text x="288.00" y="41.00" class="atmos-2-cloud-effects-t" text-anchor="middle">반사</text>
+  <text x="334.00" y="41.00" class="atmos-2-cloud-effects-t" text-anchor="middle">장파</text>
+  <path d="M358.00,92.00 L358.00,372.00" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-linejoin:round"/>
+  <text x="433.00" y="22.00" class="atmos-2-cloud-effects-t" text-anchor="middle" style="font-weight:700;font-size:15px;">얇은 권운</text>
+  <path d="M368,153.6 Q403,142.4 436,150.8 T504,151.7 L504,159.2 Q468,166.7 438,159.2 T368,161.1 Z" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.2;opacity:0.9;stroke-linejoin:round"/>
+  <path d="M373.04,64.00 L373.04,356.00 L367.00,356.00 L388.00,372.00 L409.00,356.00 L402.96,356.00 L402.96,64.00 Z" style="fill:var(--fig-amber);stroke:var(--fig-ink);stroke-width:0.8;stroke-linejoin:round"/>
+  <path d="M435.10,148.00 L435.10,73.00 L431.60,73.00 L438.00,64.00 L444.40,73.00 L440.90,73.00 L440.90,148.00 Z" style="fill:var(--fig-amber);stroke:var(--fig-ink);stroke-width:0.8;stroke-linejoin:round"/>
+  <path d="M474.50,148.00 L474.50,74.45 L470.22,74.45 L484.00,64.00 L497.78,74.45 L493.50,74.45 L493.50,148.00 Z" style="fill:var(--fig-soft-red);stroke:var(--fig-ink);stroke-width:0.8;stroke-linejoin:round"/>
+  <path d="M474.50,148.00 L474.50,74.45 L470.22,74.45 L484.00,64.00 L497.78,74.45 L493.50,74.45 L493.50,148.00 Z" style="fill:url(#atmos-2-cloud-effects-lw);stroke:var(--fig-ink);stroke-width:0.8;stroke-linejoin:round"/>
+  <text x="388.00" y="57.00" class="atmos-2-cloud-effects-t" text-anchor="middle" style="font-weight:700;">340</text>
+  <text x="438.00" y="57.00" class="atmos-2-cloud-effects-t" text-anchor="middle" style="font-weight:700;">66</text>
+  <text x="484.00" y="57.00" class="atmos-2-cloud-effects-t" text-anchor="middle" style="font-weight:700;">216</text>
+  <text x="388.00" y="41.00" class="atmos-2-cloud-effects-t" text-anchor="middle">햇빛</text>
+  <text x="438.00" y="41.00" class="atmos-2-cloud-effects-t" text-anchor="middle">반사</text>
+  <text x="484.00" y="41.00" class="atmos-2-cloud-effects-t" text-anchor="middle">장파</text>
+  <path d="M508.00,92.00 L508.00,372.00" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-linejoin:round"/>
+  <text x="583.00" y="22.00" class="atmos-2-cloud-effects-t" text-anchor="middle" style="font-weight:700;font-size:15px;">깊은 적란운</text>
+  <path d="M538,362.7 L638,362.7 Q650,316.0 636,278.7 Q646,222.7 638,176.0 L656,148.0 L653,129.3 L514,129.3 L512,148.0 L538,176.0 Q528,222.7 540,278.7 Q526,316.0 538,362.7 Z" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.4;stroke-linejoin:round"/>
+  <path d="M523.04,64.00 L523.04,113.33 L517.00,113.33 L538.00,129.33 L559.00,113.33 L552.96,113.33 L552.96,64.00 Z" style="fill:var(--fig-amber);stroke:var(--fig-ink);stroke-width:0.8;stroke-linejoin:round"/>
+  <path d="M574.98,129.33 L574.98,78.33 L569.12,78.33 L588.00,64.00 L606.88,78.33 L601.02,78.33 L601.02,129.33 Z" style="fill:var(--fig-amber);stroke:var(--fig-ink);stroke-width:0.8;stroke-linejoin:round"/>
+  <path d="M628.15,129.33 L628.15,73.00 L624.65,73.00 L634.00,64.00 L643.35,73.00 L639.85,73.00 L639.85,129.33 Z" style="fill:var(--fig-soft-red);stroke:var(--fig-ink);stroke-width:0.8;stroke-linejoin:round"/>
+  <path d="M628.15,129.33 L628.15,73.00 L624.65,73.00 L634.00,64.00 L643.35,73.00 L639.85,73.00 L639.85,129.33 Z" style="fill:url(#atmos-2-cloud-effects-lw);stroke:var(--fig-ink);stroke-width:0.8;stroke-linejoin:round"/>
+  <text x="538.00" y="57.00" class="atmos-2-cloud-effects-t" text-anchor="middle" style="font-weight:700;">340</text>
+  <text x="588.00" y="57.00" class="atmos-2-cloud-effects-t" text-anchor="middle" style="font-weight:700;">296</text>
+  <text x="634.00" y="57.00" class="atmos-2-cloud-effects-t" text-anchor="middle" style="font-weight:700;">133</text>
+  <text x="538.00" y="41.00" class="atmos-2-cloud-effects-t" text-anchor="middle">햇빛</text>
+  <text x="588.00" y="41.00" class="atmos-2-cloud-effects-t" text-anchor="middle">반사</text>
+  <text x="634.00" y="41.00" class="atmos-2-cloud-effects-t" text-anchor="middle">장파</text>
+  <text x="24.00" y="232.00" class="atmos-2-cloud-effects-t" text-anchor="middle" style="font-weight:700;" transform="rotate(-90 24.00 232.00)">높이 (km)</text>
+  <text x="14.00" y="430.00" class="atmos-2-cloud-effects-t" text-anchor="start" style="font-weight:700;">구름이 없을 때와 견준 합 (W/m²)</text>
+  <rect x="58.00" y="446.00" width="600.00" height="174.00" rx="0" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="51.00" y="466.56" class="atmos-2-cloud-effects-t" text-anchor="end">50</text>
+  <path d="M58.00,462.56 L658.00,462.56" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-linejoin:round"/>
+  <text x="51.00" y="499.36" class="atmos-2-cloud-effects-t" text-anchor="end">0</text>
+  <path d="M58.00,495.36 L658.00,495.36" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6;stroke-linejoin:round"/>
+  <text x="51.00" y="532.16" class="atmos-2-cloud-effects-t" text-anchor="end">−50</text>
+  <path d="M58.00,528.16 L658.00,528.16" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-linejoin:round"/>
+  <text x="51.00" y="564.96" class="atmos-2-cloud-effects-t" text-anchor="end">−100</text>
+  <path d="M58.00,560.96 L658.00,560.96" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-linejoin:round"/>
+  <text x="51.00" y="597.76" class="atmos-2-cloud-effects-t" text-anchor="end">−150</text>
+  <path d="M58.00,593.76 L658.00,593.76" style="fill:none;stroke:var(--fig-line);stroke-width:0.6;stroke-linejoin:round"/>
+  <text x="133.00" y="487.36" class="atmos-2-cloud-effects-t" text-anchor="middle">견주는 기준</text>
+  <rect x="257.00" y="495.36" width="52.00" height="108.24" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6"/>
+  <text x="315.00" y="554.48" class="atmos-2-cloud-effects-t" text-anchor="start" style="font-weight:700;font-size:15px;">−165</text>
+  <text x="251.00" y="554.48" class="atmos-2-cloud-effects-t" text-anchor="end">식힌다</text>
+  <rect x="407.00" y="473.06" width="52.00" height="22.30" rx="0" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.6"/>
+  <text x="465.00" y="484.21" class="atmos-2-cloud-effects-t" text-anchor="start" style="font-weight:700;font-size:15px;">+34</text>
+  <text x="401.00" y="484.21" class="atmos-2-cloud-effects-t" text-anchor="end">데운다</text>
+  <rect x="557.00" y="495.36" width="52.00" height="74.13" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6"/>
+  <text x="615.00" y="537.42" class="atmos-2-cloud-effects-t" text-anchor="start" style="font-weight:700;font-size:15px;">−113</text>
+  <text x="551.00" y="537.42" class="atmos-2-cloud-effects-t" text-anchor="end">식힌다</text>
+</svg>

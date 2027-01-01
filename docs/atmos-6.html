@@ -10,7 +10,8 @@
 <link rel="stylesheet" href="assets/katex/katex.min.css">
 <link rel="stylesheet" href="assets/book.css">
 <script src="assets/js/book.js" defer></script>
-
+<script src="assets/js/sims/mj-surface-layer-wind.js" defer></script>
+<script src="assets/js/sims/mj-atmosphere-ekman-spiral.js" defer></script>
 </head>
 <body class="" data-lesson="atmos-6" data-title="경계층과 난류" data-where="대기과학">
 <header class="topbar">
@@ -452,7 +453,7 @@ M1001 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
 <text x="134.0" y="322.0" text-anchor="middle" class="atmos-6-flux-quadrants-s atmos-6-flux-quadrants-h">찬 공기가 내려옴</text>
 <text x="280.0" y="322.0" text-anchor="middle" class="atmos-6-flux-quadrants-s atmos-6-flux-quadrants-h">찬 공기가 올라감</text>
 <circle cx="297.62" cy="106.00" r="5" style="fill:var(--fig-red);stroke:var(--fig-paper);stroke-width:1"/>
-<text x="305.6" y="100.0" text-anchor="start" class="atmos-6-flux-quadrants-t atmos-6-flux-quadrants-h">1</text>
+<text x="289.6" y="100.0" text-anchor="end" class="atmos-6-flux-quadrants-t atmos-6-flux-quadrants-h">1</text>
 <circle cx="152.62" cy="218.00" r="5" style="fill:var(--fig-red);stroke:var(--fig-paper);stroke-width:1"/>
 <text x="160.6" y="212.0" text-anchor="start" class="atmos-6-flux-quadrants-t atmos-6-flux-quadrants-h">2</text>
 <circle cx="315.75" cy="92.00" r="5" style="fill:var(--fig-red);stroke:var(--fig-paper);stroke-width:1"/>
@@ -464,7 +465,7 @@ M1001 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
 <circle cx="152.62" cy="190.00" r="5" style="fill:var(--fig-red);stroke:var(--fig-paper);stroke-width:1"/>
 <text x="160.6" y="182.0" text-anchor="start" class="atmos-6-flux-quadrants-t atmos-6-flux-quadrants-h">6</text>
 <circle cx="116.38" cy="274.00" r="5" style="fill:var(--fig-red);stroke:var(--fig-paper);stroke-width:1"/>
-<text x="124.4" y="268.0" text-anchor="start" class="atmos-6-flux-quadrants-t atmos-6-flux-quadrants-h">7</text>
+<text x="108.4" y="268.0" text-anchor="end" class="atmos-6-flux-quadrants-t atmos-6-flux-quadrants-h">7</text>
 <circle cx="243.25" cy="218.00" r="5" style="fill:var(--fig-red);stroke:var(--fig-paper);stroke-width:1"/>
 <text x="251.2" y="212.0" text-anchor="start" class="atmos-6-flux-quadrants-t atmos-6-flux-quadrants-h">8</text>
 <text x="559.0" y="28.0" text-anchor="middle" class="atmos-6-flux-quadrants-b">서풍 운동량: <tspan class="atmos-6-flux-quadrants-i" style="text-decoration:overline">u′w′</tspan> = −0.21 m²/s²</text>
@@ -510,7 +511,7 @@ M1001 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
 <text x="486.0" y="322.0" text-anchor="middle" class="atmos-6-flux-quadrants-s atmos-6-flux-quadrants-h">느린 공기가 내려옴</text>
 <text x="632.0" y="322.0" text-anchor="middle" class="atmos-6-flux-quadrants-s atmos-6-flux-quadrants-h">느린 공기가 올라감</text>
 <circle cx="649.62" cy="295.00" r="5" style="fill:var(--fig-blue);stroke:var(--fig-paper);stroke-width:1"/>
-<text x="657.6" y="289.0" text-anchor="start" class="atmos-6-flux-quadrants-t atmos-6-flux-quadrants-h">1</text>
+<text x="641.6" y="289.0" text-anchor="end" class="atmos-6-flux-quadrants-t atmos-6-flux-quadrants-h">1</text>
 <circle cx="504.62" cy="190.00" r="5" style="fill:var(--fig-blue);stroke:var(--fig-paper);stroke-width:1"/>
 <text x="512.6" y="182.0" text-anchor="start" class="atmos-6-flux-quadrants-t atmos-6-flux-quadrants-h">2</text>
 <circle cx="667.75" cy="306.67" r="5" style="fill:var(--fig-blue);stroke:var(--fig-paper);stroke-width:1"/>
@@ -635,7 +636,7 @@ M1001 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
 <text x="140.0" y="235.5" text-anchor="middle" class="atmos-6-diurnal-cycle-b">대류 혼합층</text>
 <text x="140.0" y="131.5" text-anchor="middle" class="atmos-6-diurnal-cycle-t">유입층</text>
 <text x="380.0" y="231.0" text-anchor="middle" class="atmos-6-diurnal-cycle-b">잔류층</text>
-<text x="380.0" y="331.5" text-anchor="middle" class="atmos-6-diurnal-cycle-b">안정 경계층</text>
+<text x="465.3" y="333.0" text-anchor="middle" class="atmos-6-diurnal-cycle-b">안정 경계층</text>
 <text x="380.0" y="127.5" text-anchor="middle" class="atmos-6-diurnal-cycle-t">뚜껑 역전(얇다)</text>
 <text x="380.0" y="81.0" text-anchor="middle" class="atmos-6-diurnal-cycle-b">자유 대기</text>
 <text x="612.0" y="235.5" text-anchor="end" class="atmos-6-diurnal-cycle-b atmos-6-diurnal-cycle-h">새 혼합층</text>
@@ -900,24 +901,24 @@ M1001 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
 <path d="M40.00,40.00 L43.67,48.22 L36.33,48.22 Z" style="fill:var(--fig-ink);stroke:none;stroke-width:0"/>
 <text x="360.0" y="334.0" text-anchor="end" class="atmos-6-eddy-heat-flux-t">온위 →</text>
 <text x="30.0" y="179.0" text-anchor="middle" class="atmos-6-eddy-heat-flux-t" transform="rotate(-90 30.0 179.0)">높이 →</text>
-<line x1="324.20" y1="303.20" x2="75.80" y2="54.80" style="fill:none;stroke:var(--fig-ink);stroke-width:2.6"/>
-<text x="93.9" y="66.9" text-anchor="start" class="atmos-6-eddy-heat-flux-t atmos-6-eddy-heat-flux-h">둘레의 온위</text>
-<path d="M289.10,258.10 L292.49,254.67 L295.83,251.24 L299.05,247.81 L302.10,244.38 L304.93,240.95 L307.48,237.53 L309.73,234.10 L311.62,230.67 L313.12,227.24 L314.21,223.81 L314.88,220.38 L315.10,216.95 L314.88,213.52 L314.21,210.09 L313.12,206.66 L311.62,203.23 L309.73,199.80 L307.48,196.38 L304.93,192.95 L302.10,189.52 L299.05,186.09 L295.83,182.66 L292.49,179.23 L289.10,175.80" style="fill:none;stroke:var(--fig-red);stroke-width:2;stroke-linejoin:round"/>
-<path d="M289.10,175.80 L298.41,179.46 L292.58,185.17 Z" style="fill:var(--fig-red);stroke:none;stroke-width:0"/>
-<circle cx="289.10" cy="268.10" r="9" style="fill:var(--fig-paper);stroke:var(--fig-muted);stroke-width:1.3;stroke-dasharray:3 2"/>
-<line x1="183.80" y1="162.80" x2="279.10" y2="162.80" style="fill:none;stroke:var(--fig-muted);stroke-width:1.3"/>
-<path d="M279.10,162.80 L272.71,165.65 L272.71,159.95 Z" style="fill:var(--fig-muted);stroke:none;stroke-width:0"/>
-<circle cx="289.10" cy="162.80" r="9" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.6"/>
-<text x="295.1" y="146.8" text-anchor="start" class="atmos-6-eddy-heat-flux-t atmos-6-eddy-heat-flux-h">올라감, <tspan class="atmos-6-eddy-heat-flux-i">w</tspan>′ &gt; 0</text>
-<text x="295.1" y="129.8" text-anchor="start" class="atmos-6-eddy-heat-flux-t atmos-6-eddy-heat-flux-h">따뜻하다, <tspan class="atmos-6-eddy-heat-flux-i">θ</tspan>′ &gt; 0</text>
-<path d="M110.90,99.90 L107.51,103.33 L104.17,106.76 L100.95,110.19 L97.90,113.62 L95.07,117.05 L92.52,120.47 L90.27,123.90 L88.38,127.33 L86.88,130.76 L85.79,134.19 L85.12,137.62 L84.90,141.05 L85.12,144.48 L85.79,147.91 L86.88,151.34 L88.38,154.77 L90.27,158.20 L92.52,161.62 L95.07,165.05 L97.90,168.48 L100.95,171.91 L104.17,175.34 L107.51,178.77 L110.90,182.20" style="fill:none;stroke:var(--fig-blue);stroke-width:2;stroke-linejoin:round"/>
-<path d="M110.90,182.20 L101.59,178.54 L107.42,172.83 Z" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
-<circle cx="110.90" cy="89.90" r="9" style="fill:var(--fig-paper);stroke:var(--fig-muted);stroke-width:1.3;stroke-dasharray:3 2"/>
-<line x1="216.20" y1="195.20" x2="120.90" y2="195.20" style="fill:none;stroke:var(--fig-muted);stroke-width:1.3"/>
-<path d="M120.90,195.20 L127.29,192.35 L127.29,198.05 Z" style="fill:var(--fig-muted);stroke:none;stroke-width:0"/>
-<circle cx="110.90" cy="195.20" r="9" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6"/>
-<text x="104.9" y="219.2" text-anchor="end" class="atmos-6-eddy-heat-flux-t atmos-6-eddy-heat-flux-h">내려옴, <tspan class="atmos-6-eddy-heat-flux-i">w</tspan>′ &lt; 0</text>
-<text x="104.9" y="236.2" text-anchor="end" class="atmos-6-eddy-heat-flux-t atmos-6-eddy-heat-flux-h">차다, <tspan class="atmos-6-eddy-heat-flux-i">θ</tspan>′ &lt; 0</text>
+<line x1="279.12" y1="303.20" x2="120.88" y2="54.80" style="fill:none;stroke:var(--fig-ink);stroke-width:2.6"/>
+<text x="136.0" y="66.9" text-anchor="start" class="atmos-6-eddy-heat-flux-t atmos-6-eddy-heat-flux-h">둘레의 온위</text>
+<path d="M256.76,258.10 L259.63,254.67 L262.45,251.24 L265.18,247.81 L267.76,244.38 L270.15,240.95 L272.32,237.53 L274.21,234.10 L275.81,230.67 L277.09,227.24 L278.01,223.81 L278.57,220.38 L278.76,216.95 L278.57,213.52 L278.01,210.09 L277.09,206.66 L275.81,203.23 L274.21,199.80 L272.32,196.38 L270.15,192.95 L267.76,189.52 L265.18,186.09 L262.45,182.66 L259.63,179.23 L256.76,175.80" style="fill:none;stroke:var(--fig-red);stroke-width:2;stroke-linejoin:round"/>
+<path d="M256.76,175.80 L265.73,180.22 L259.46,185.43 Z" style="fill:var(--fig-red);stroke:none;stroke-width:0"/>
+<circle cx="256.76" cy="268.10" r="9" style="fill:var(--fig-paper);stroke:var(--fig-muted);stroke-width:1.3;stroke-dasharray:3 2"/>
+<line x1="189.68" y1="162.80" x2="246.76" y2="162.80" style="fill:none;stroke:var(--fig-muted);stroke-width:1.3"/>
+<path d="M246.76,162.80 L240.37,165.65 L240.37,159.95 Z" style="fill:var(--fig-muted);stroke:none;stroke-width:0"/>
+<circle cx="256.76" cy="162.80" r="9" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.6"/>
+<text x="262.8" y="146.8" text-anchor="start" class="atmos-6-eddy-heat-flux-t atmos-6-eddy-heat-flux-h">올라감, <tspan class="atmos-6-eddy-heat-flux-i">w</tspan>′ &gt; 0</text>
+<text x="262.8" y="129.8" text-anchor="start" class="atmos-6-eddy-heat-flux-t atmos-6-eddy-heat-flux-h">따뜻하다, <tspan class="atmos-6-eddy-heat-flux-i">θ</tspan>′ &gt; 0</text>
+<path d="M143.24,99.90 L140.37,103.33 L137.55,106.76 L134.82,110.19 L132.24,113.62 L129.85,117.05 L127.68,120.47 L125.79,123.90 L124.19,127.33 L122.91,130.76 L121.99,134.19 L121.43,137.62 L121.24,141.05 L121.43,144.48 L121.99,147.91 L122.91,151.34 L124.19,154.77 L125.79,158.20 L127.68,161.62 L129.85,165.05 L132.24,168.48 L134.82,171.91 L137.55,175.34 L140.37,178.77 L143.24,182.20" style="fill:none;stroke:var(--fig-blue);stroke-width:2;stroke-linejoin:round"/>
+<path d="M143.24,182.20 L134.27,177.78 L140.54,172.57 Z" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
+<circle cx="143.24" cy="89.90" r="9" style="fill:var(--fig-paper);stroke:var(--fig-muted);stroke-width:1.3;stroke-dasharray:3 2"/>
+<line x1="210.32" y1="195.20" x2="153.24" y2="195.20" style="fill:none;stroke:var(--fig-muted);stroke-width:1.3"/>
+<path d="M153.24,195.20 L159.63,192.35 L159.63,198.05 Z" style="fill:var(--fig-muted);stroke:none;stroke-width:0"/>
+<circle cx="143.24" cy="195.20" r="9" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6"/>
+<text x="137.2" y="219.2" text-anchor="end" class="atmos-6-eddy-heat-flux-t atmos-6-eddy-heat-flux-h">내려옴, <tspan class="atmos-6-eddy-heat-flux-i">w</tspan>′ &lt; 0</text>
+<text x="137.2" y="236.2" text-anchor="end" class="atmos-6-eddy-heat-flux-t atmos-6-eddy-heat-flux-h">차다, <tspan class="atmos-6-eddy-heat-flux-i">θ</tspan>′ &lt; 0</text>
 <path d="M80.00,388.00 L80.00,360.00 L74.00,360.00 L86.00,340.00 L98.00,360.00 L92.00,360.00 L92.00,388.00 Z" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.3;stroke-linejoin:round"/>
 <text x="114.0" y="360.0" text-anchor="start" class="atmos-6-eddy-heat-flux-t">두 짝의 곱 <tspan class="atmos-6-eddy-heat-flux-i">w</tspan>′<tspan class="atmos-6-eddy-heat-flux-i">θ</tspan>′ 이 모두 +</text>
 <text x="114.0" y="380.0" text-anchor="start" class="atmos-6-eddy-heat-flux-b">열은 위로</text>
@@ -929,24 +930,24 @@ M1001 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
 <path d="M390.00,40.00 L393.67,48.22 L386.33,48.22 Z" style="fill:var(--fig-ink);stroke:none;stroke-width:0"/>
 <text x="710.0" y="334.0" text-anchor="end" class="atmos-6-eddy-heat-flux-t">온위 →</text>
 <text x="380.0" y="179.0" text-anchor="middle" class="atmos-6-eddy-heat-flux-t" transform="rotate(-90 380.0 179.0)">높이 →</text>
-<line x1="425.80" y1="303.20" x2="674.20" y2="54.80" style="fill:none;stroke:var(--fig-ink);stroke-width:2.6"/>
-<text x="656.1" y="66.9" text-anchor="end" class="atmos-6-eddy-heat-flux-t atmos-6-eddy-heat-flux-h">둘레의 온위</text>
-<path d="M460.90,258.10 L457.51,254.67 L454.17,251.24 L450.95,247.81 L447.90,244.38 L445.07,240.95 L442.52,237.53 L440.27,234.10 L438.38,230.67 L436.88,227.24 L435.79,223.81 L435.12,220.38 L434.90,216.95 L435.12,213.52 L435.79,210.09 L436.88,206.66 L438.38,203.23 L440.27,199.80 L442.52,196.38 L445.07,192.95 L447.90,189.52 L450.95,186.09 L454.17,182.66 L457.51,179.23 L460.90,175.80" style="fill:none;stroke:var(--fig-blue);stroke-width:2;stroke-linejoin:round"/>
-<path d="M460.90,175.80 L457.42,185.17 L451.59,179.46 Z" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
-<circle cx="460.90" cy="268.10" r="9" style="fill:var(--fig-paper);stroke:var(--fig-muted);stroke-width:1.3;stroke-dasharray:3 2"/>
-<line x1="566.20" y1="162.80" x2="470.90" y2="162.80" style="fill:none;stroke:var(--fig-muted);stroke-width:1.3"/>
-<path d="M470.90,162.80 L477.29,159.95 L477.29,165.65 Z" style="fill:var(--fig-muted);stroke:none;stroke-width:0"/>
-<circle cx="460.90" cy="162.80" r="9" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6"/>
-<text x="454.9" y="146.8" text-anchor="end" class="atmos-6-eddy-heat-flux-t atmos-6-eddy-heat-flux-h">올라감, <tspan class="atmos-6-eddy-heat-flux-i">w</tspan>′ &gt; 0</text>
-<text x="454.9" y="129.8" text-anchor="end" class="atmos-6-eddy-heat-flux-t atmos-6-eddy-heat-flux-h">차다, <tspan class="atmos-6-eddy-heat-flux-i">θ</tspan>′ &lt; 0</text>
-<path d="M639.10,99.90 L642.49,103.33 L645.83,106.76 L649.05,110.19 L652.10,113.62 L654.93,117.05 L657.48,120.47 L659.73,123.90 L661.62,127.33 L663.12,130.76 L664.21,134.19 L664.88,137.62 L665.10,141.05 L664.88,144.48 L664.21,147.91 L663.12,151.34 L661.62,154.77 L659.73,158.20 L657.48,161.62 L654.93,165.05 L652.10,168.48 L649.05,171.91 L645.83,175.34 L642.49,178.77 L639.10,182.20" style="fill:none;stroke:var(--fig-red);stroke-width:2;stroke-linejoin:round"/>
-<path d="M639.10,182.20 L642.58,172.83 L648.41,178.54 Z" style="fill:var(--fig-red);stroke:none;stroke-width:0"/>
-<circle cx="639.10" cy="89.90" r="9" style="fill:var(--fig-paper);stroke:var(--fig-muted);stroke-width:1.3;stroke-dasharray:3 2"/>
-<line x1="533.80" y1="195.20" x2="629.10" y2="195.20" style="fill:none;stroke:var(--fig-muted);stroke-width:1.3"/>
-<path d="M629.10,195.20 L622.71,198.05 L622.71,192.35 Z" style="fill:var(--fig-muted);stroke:none;stroke-width:0"/>
-<circle cx="639.10" cy="195.20" r="9" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.6"/>
-<text x="645.1" y="219.2" text-anchor="start" class="atmos-6-eddy-heat-flux-t atmos-6-eddy-heat-flux-h">내려옴, <tspan class="atmos-6-eddy-heat-flux-i">w</tspan>′ &lt; 0</text>
-<text x="645.1" y="236.2" text-anchor="start" class="atmos-6-eddy-heat-flux-t atmos-6-eddy-heat-flux-h">따뜻하다, <tspan class="atmos-6-eddy-heat-flux-i">θ</tspan>′ &gt; 0</text>
+<line x1="470.88" y1="303.20" x2="629.12" y2="54.80" style="fill:none;stroke:var(--fig-ink);stroke-width:2.6"/>
+<text x="614.0" y="66.9" text-anchor="end" class="atmos-6-eddy-heat-flux-t atmos-6-eddy-heat-flux-h">둘레의 온위</text>
+<path d="M493.24,258.10 L490.37,254.67 L487.55,251.24 L484.82,247.81 L482.24,244.38 L479.85,240.95 L477.68,237.53 L475.79,234.10 L474.19,230.67 L472.91,227.24 L471.99,223.81 L471.43,220.38 L471.24,216.95 L471.43,213.52 L471.99,210.09 L472.91,206.66 L474.19,203.23 L475.79,199.80 L477.68,196.38 L479.85,192.95 L482.24,189.52 L484.82,186.09 L487.55,182.66 L490.37,179.23 L493.24,175.80" style="fill:none;stroke:var(--fig-blue);stroke-width:2;stroke-linejoin:round"/>
+<path d="M493.24,175.80 L490.54,185.43 L484.27,180.22 Z" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
+<circle cx="493.24" cy="268.10" r="9" style="fill:var(--fig-paper);stroke:var(--fig-muted);stroke-width:1.3;stroke-dasharray:3 2"/>
+<line x1="560.32" y1="162.80" x2="503.24" y2="162.80" style="fill:none;stroke:var(--fig-muted);stroke-width:1.3"/>
+<path d="M503.24,162.80 L509.63,159.95 L509.63,165.65 Z" style="fill:var(--fig-muted);stroke:none;stroke-width:0"/>
+<circle cx="493.24" cy="162.80" r="9" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6"/>
+<text x="487.2" y="146.8" text-anchor="end" class="atmos-6-eddy-heat-flux-t atmos-6-eddy-heat-flux-h">올라감, <tspan class="atmos-6-eddy-heat-flux-i">w</tspan>′ &gt; 0</text>
+<text x="487.2" y="129.8" text-anchor="end" class="atmos-6-eddy-heat-flux-t atmos-6-eddy-heat-flux-h">차다, <tspan class="atmos-6-eddy-heat-flux-i">θ</tspan>′ &lt; 0</text>
+<path d="M606.76,99.90 L609.63,103.33 L612.45,106.76 L615.18,110.19 L617.76,113.62 L620.15,117.05 L622.32,120.47 L624.21,123.90 L625.81,127.33 L627.09,130.76 L628.01,134.19 L628.57,137.62 L628.76,141.05 L628.57,144.48 L628.01,147.91 L627.09,151.34 L625.81,154.77 L624.21,158.20 L622.32,161.62 L620.15,165.05 L617.76,168.48 L615.18,171.91 L612.45,175.34 L609.63,178.77 L606.76,182.20" style="fill:none;stroke:var(--fig-red);stroke-width:2;stroke-linejoin:round"/>
+<path d="M606.76,182.20 L609.46,172.57 L615.73,177.78 Z" style="fill:var(--fig-red);stroke:none;stroke-width:0"/>
+<circle cx="606.76" cy="89.90" r="9" style="fill:var(--fig-paper);stroke:var(--fig-muted);stroke-width:1.3;stroke-dasharray:3 2"/>
+<line x1="539.68" y1="195.20" x2="596.76" y2="195.20" style="fill:none;stroke:var(--fig-muted);stroke-width:1.3"/>
+<path d="M596.76,195.20 L590.37,198.05 L590.37,192.35 Z" style="fill:var(--fig-muted);stroke:none;stroke-width:0"/>
+<circle cx="606.76" cy="195.20" r="9" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.6"/>
+<text x="612.8" y="219.2" text-anchor="start" class="atmos-6-eddy-heat-flux-t atmos-6-eddy-heat-flux-h">내려옴, <tspan class="atmos-6-eddy-heat-flux-i">w</tspan>′ &lt; 0</text>
+<text x="612.8" y="236.2" text-anchor="start" class="atmos-6-eddy-heat-flux-t atmos-6-eddy-heat-flux-h">따뜻하다, <tspan class="atmos-6-eddy-heat-flux-i">θ</tspan>′ &gt; 0</text>
 <path d="M442.00,340.00 L442.00,368.00 L448.00,368.00 L436.00,388.00 L424.00,368.00 L430.00,368.00 L430.00,340.00 Z" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.3;stroke-linejoin:round"/>
 <text x="464.0" y="360.0" text-anchor="start" class="atmos-6-eddy-heat-flux-t">두 짝의 곱 <tspan class="atmos-6-eddy-heat-flux-i">w</tspan>′<tspan class="atmos-6-eddy-heat-flux-i">θ</tspan>′ 이 모두 −</text>
 <text x="464.0" y="380.0" text-anchor="start" class="atmos-6-eddy-heat-flux-b">열은 아래로</text>
@@ -1223,7 +1224,9 @@ c-10,0,-16.667,5,-20,15z M188 15 H145 v585 v1200 v585 h43z'/></svg></span></span
 <line x1="485.71" y1="195.77" x2="670.84" y2="44.00" style="fill:none;stroke:var(--fig-green);stroke-width:2.5"/>
 <line x1="424.00" y1="246.36" x2="485.71" y2="195.77" style="fill:none;stroke:var(--fig-green);stroke-width:2;stroke-dasharray:4 4"/>
 <circle cx="424.00" cy="246.36" r="4.5" style="fill:var(--fig-paper);stroke:var(--fig-green);stroke-width:1.8"/>
-<text x="436.0" y="260.4" text-anchor="start" class="atmos-6-log-law-two-views-t atmos-6-log-law-two-views-h"><tspan class="atmos-6-log-law-two-views-i">z</tspan><tspan dy="4" style="font-size:80%">0</tspan><tspan dy="-4"> = 0.01 m</tspan></text>
+<line x1="519.14" y1="228.26" x2="431.00" y2="245.36" style="fill:none;stroke:var(--fig-muted);stroke-width:1"/>
+<path d="M431.00,245.36 L435.91,241.92 L436.84,246.72 Z" style="fill:var(--fig-muted);stroke:none;stroke-width:0"/>
+<text x="520.5" y="232.3" text-anchor="start" class="atmos-6-log-law-two-views-t atmos-6-log-law-two-views-h"><tspan class="atmos-6-log-law-two-views-i">z</tspan><tspan dy="4" style="font-size:80%">0</tspan><tspan dy="-4"> = 0.01 m</tspan></text>
 <text x="304.0" y="132.2" text-anchor="start" class="atmos-6-log-law-two-views-b atmos-6-log-law-two-views-h" style="fill:var(--fig-green)">풀밭</text>
 <line x1="485.71" y1="195.77" x2="547.42" y2="195.77" style="fill:none;stroke:var(--fig-muted);stroke-width:1.2"/>
 <line x1="547.42" y1="195.77" x2="547.42" y2="145.18" style="fill:none;stroke:var(--fig-muted);stroke-width:1.2"/>
@@ -1420,7 +1423,7 @@ c-10,0,-16.667,5,-20,15z M188 15 H145 v585 v1200 v585 h43z'/></svg></span></span
 (1) 낮: <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">L</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathrm mtight">O</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.2604em;vertical-align:-0.7693em;"></span><span class="mord">−</span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.4911em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">0.4</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">9.81</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">0.15</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">300</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">0.3</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">3</span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.7693em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">−</span><span class="mord">14</span><span class="mspace"> </span><span class="mord mathrm">m</span></span></span></span>. 밤: <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">L</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathrm mtight">O</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:2.4271em;vertical-align:-0.936em;"></span><span class="mord">−</span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.4911em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">0.4</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">9.81</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mopen">(</span><span class="mord">−</span><span class="mord">0.015</span><span class="mclose">)</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">285</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">0.1</span><span class="mord"><span class="mord">5</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">3</span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.936em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">+</span><span class="mord">16</span><span class="mspace"> </span><span class="mord mathrm">m</span></span></span></span>.
 (2) <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.7936em;vertical-align:-0.686em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.1076em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.03148em;">k</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord mathnormal">u</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1757em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mbin mtight">∗</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0.375</span></span></span></span>, <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:2.0074em;vertical-align:-0.686em;"></span><span class="mop">ln</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">0.030</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">10</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">5.81</span></span></span></span>. 중립이면 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">2.2</span><span class="mspace"> </span><span class="mord"><span class="mord mathrm">m/s</span></span></span></span></span>, 보정하면 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">0.375</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:2.4em;vertical-align:-0.95em;"></span><span class="minner"><span class="mopen delimcenter" style="top:0em;"><span class="delimsizing size3">(</span></span><span class="mord">5.81</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">16.3</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">5</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">9.97</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mclose delimcenter" style="top:0em;"><span class="delimsizing size3">)</span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">3.3</span><span class="mspace"> </span><span class="mord"><span class="mord mathrm">m/s</span></span></span></span></span>.</p>
 <p><strong>의미</strong> 밤에는 같은 응력에 더 큰 시어가 붙는다. 뒤집어 읽는 것이 실제에 가깝다. <strong>10 m 바람이 같다면 밤의 응력이 훨씬 작다.</strong> 밤 10 m 풍속 3.3 m/s 를 중립 식에 넣으면 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">u</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1757em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mbin mtight">∗</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0.23</span></span></span></span> 으로, 응력을 실제의 2배 넘게 셈하게 된다.</p>
-
+<figure class="sim" id="sim-mj-surface-layer-wind" data-sim="mj-surface-layer-wind"><noscript>이 애니메이션은 자바스크립트가 필요하다.</noscript></figure>
 
 <h4 id="바로-확인-8" class="quick-h"><span class="qc-badge">바로 확인</span><span class="qc-note">방금 읽은 내용, 바로 점검하기</span></h4>
 <ol>
@@ -1694,7 +1697,7 @@ M1001 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
 <p>관측에서 지상풍의 각은 바다에서 10~20°, 평탄한 육지에서 25~35°이다(일반지구과학 8). 곧게 45°로 부는 일은 드물다. 가정 ②가 땅 가까이에서 크게 틀리기 때문이다. 지표층에서 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.07153em;">K</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.0715em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">m</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8444em;vertical-align:-0.15em;"></span><span class="mord mathnormal" style="margin-right:0.03148em;">k</span><span class="mord"><span class="mord mathnormal">u</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1757em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mbin mtight">∗</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mord mathnormal" style="margin-right:0.04398em;">z</span></span></span></span> 는 땅으로 갈수록 0 으로 간다. 그래서 풍속의 대부분이 맨 아래 수십 m 의 로그 층에서 <strong>방향은 바뀌지 않은 채</strong> 회복되고, 나선은 이미 상당히 빨라진 바람에서 출발한다. 그만큼 돌아갈 각이 작다. 지표층을 한 겹 끼워 넣으면 각이 45°보다 작아지는 것을 문제 18 에서 유도하고, 탐구 활동 B 에서 셈으로 확인한다. 이 밖에도 낮에는 대류가 바람을 고르게 섞어 나선 자체를 뭉개고, 온도풍이 있으면 지균풍이 높이에 따라 변하며, 날마다 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.07153em;">K</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.0715em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">m</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> 이 크게 변해 정상 상태에 이를 틈이 없다. <strong>매끈한 에크만 나선을 하늘에서 보기는 어렵다.</strong> 그래도 저기압 쪽으로 가로지른다는 것과 나르는 양은 다음 절처럼 튼튼하게 남는다.</p>
 <aside class="callout warning"><p class="callout-title">주의</p><p>북반구에서 높이에 따라 바람이 시계 방향으로 도는 것을 대기과학 5 &#39;온도풍과 층후&#39;에서는 <strong>온난 이류</strong>의 표시로 읽었다. 그 규칙은 지균풍에만 쓴다. 경계층 안의 시계 방향 회전은 기온 이류가 전혀 없어도 <strong>마찰만으로</strong> 생긴다. 맨 아래 1 km 의 회전으로 이류를 판정하지 않는다.</p>
 </aside>
-
+<figure class="sim" id="sim-mj-atmosphere-ekman-spiral" data-sim="mj-atmosphere-ekman-spiral"><noscript>이 애니메이션은 자바스크립트가 필요하다.</noscript></figure>
 
 <h4 id="바로-확인-9" class="quick-h"><span class="qc-badge">바로 확인</span><span class="qc-note">방금 읽은 내용, 바로 점검하기</span></h4>
 <ol>
@@ -2467,15 +2470,35 @@ h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">​</span
 <rect x="402.00" y="272.00" width="26.00" height="48.00" rx="0" style="fill:var(--fig-soft-amber);stroke:var(--fig-ink);stroke-width:1.2"/>
 <rect x="434.00" y="286.00" width="20.00" height="34.00" rx="0" style="fill:var(--fig-soft-amber);stroke:var(--fig-ink);stroke-width:1.2"/>
 <rect x="460.00" y="298.00" width="20.00" height="22.00" rx="0" style="fill:var(--fig-soft-amber);stroke:var(--fig-ink);stroke-width:1.2"/>
-<circle cx="300.00" cy="272.00" r="1.5" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
-<circle cx="335.00" cy="250.00" r="1.5" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
-<circle cx="365.00" cy="232.00" r="1.5" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
-<circle cx="395.00" cy="214.00" r="1.5" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
-<circle cx="430.00" cy="262.00" r="1.5" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
-<circle cx="450.00" cy="236.00" r="1.5" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
-<circle cx="318.00" cy="222.00" r="1.5" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
-<circle cx="410.00" cy="190.00" r="1.5" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
-<circle cx="350.00" cy="196.00" r="1.5" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
+<circle cx="487.62" cy="306.49" r="1.5" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
+<circle cx="265.71" cy="235.00" r="1.5" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
+<circle cx="397.33" cy="190.85" r="1.5" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
+<circle cx="481.40" cy="216.98" r="1.5" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
+<circle cx="351.48" cy="259.67" r="1.5" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
+<circle cx="283.36" cy="306.17" r="1.5" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
+<circle cx="317.07" cy="197.35" r="1.5" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
+<circle cx="420.19" cy="266.11" r="1.5" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
+<circle cx="303.84" cy="265.29" r="1.5" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
+<circle cx="447.72" cy="176.13" r="1.5" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
+<circle cx="489.41" cy="259.82" r="1.5" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
+<circle cx="385.60" cy="240.68" r="1.5" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
+<circle cx="445.64" cy="227.18" r="1.5" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
+<circle cx="289.95" cy="214.65" r="1.5" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
+<circle cx="271.92" cy="275.25" r="1.5" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
+<circle cx="361.90" cy="187.29" r="1.5" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
+<circle cx="432.83" cy="199.61" r="1.5" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
+<circle cx="339.88" cy="223.59" r="1.5" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
+<circle cx="470.41" cy="239.48" r="1.5" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
+<circle cx="458.89" cy="293.94" r="1.5" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
+<circle cx="460.40" cy="202.56" r="1.5" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
+<circle cx="447.32" cy="259.92" r="1.5" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
+<circle cx="313.37" cy="240.72" r="1.5" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
+<circle cx="286.42" cy="186.83" r="1.5" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
+<circle cx="492.13" cy="285.38" r="1.5" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
+<circle cx="396.82" cy="214.41" r="1.5" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
+<circle cx="418.86" cy="240.04" r="1.5" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
+<circle cx="335.93" cy="175.57" r="1.5" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
+<circle cx="328.88" cy="275.17" r="1.5" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
 <path d="M93.00,320.00 L100.00,303.00 L107.00,320.00 Z" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2;stroke-linejoin:round"/>
 <path d="M133.00,320.00 L140.00,303.00 L147.00,320.00 Z" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2;stroke-linejoin:round"/>
 <path d="M173.00,320.00 L180.00,303.00 L187.00,320.00 Z" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2;stroke-linejoin:round"/>
@@ -2581,7 +2604,7 @@ h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">​</span
 <line x1="652.15" y1="156.00" x2="652.15" y2="127.10" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
 <path d="M652.15,127.10 L654.60,132.58 L649.70,132.58 Z" style="fill:var(--fig-ink);stroke:none;stroke-width:0"/>
 <path d="M652.15,156.00 L649.70,150.52 L654.60,150.52 Z" style="fill:var(--fig-ink);stroke:none;stroke-width:0"/>
-<text x="652.1" y="117.1" text-anchor="middle" class="atmos-6-sea-breeze-circulation-t atmos-6-sea-breeze-circulation-h">약 15 m(10배 과장)</text>
+<text x="694.0" y="117.1" text-anchor="end" class="atmos-6-sea-breeze-circulation-t atmos-6-sea-breeze-circulation-h">약 15 m(10배 과장)</text>
 <text x="62.0" y="412.0" text-anchor="start" class="atmos-6-sea-breeze-circulation-s">모식: 세로를 가로보다 크게 늘였다. 등압면의 기울기는 과장이다.</text>
 </svg>
 </div><figcaption><b>그림 대기과학 6-12 해풍 순환의 연직 단면(낮)</b> 모식도이다. 왼쪽이 바다, 오른쪽이 뭍이다. 점선 둘은 1000 hPa 와 900 hPa 의 등압면으로, 900 hPa 면은 공기가 따뜻한 뭍 쪽에서 약 15 m 높다(그림에서는 10배로 과장했다). 굵은 화살표는 두 등압면과 양쪽의 연직선으로 된 닫힌 길을 따라 커지는 순환이다. 지상에서는 바다에서 뭍으로 불고, 뭍에서 올라 상층에서 바다 쪽으로 돌아가, 바다에서 내려온다.</figcaption></figure>
@@ -3362,7 +3385,7 @@ M1001 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
 <text x="135.0" y="40.0" text-anchor="middle" class="atmos-6-q-p13-two-columns-b">해 뜰 무렵</text>
 <text x="365.0" y="40.0" text-anchor="middle" class="atmos-6-q-p13-two-columns-b">낮</text>
 <text x="365" y="216" text-anchor="middle" class="atmos-6-q-p13-two-columns-b" style="font-size:30px">?</text>
-<line x1="40.00" y1="360.00" x2="460.00" y2="360.00" style="fill:none;stroke:var(--fig-ink);stroke-width:2.4"/>
+<line x1="60.00" y1="360.00" x2="460.00" y2="360.00" style="fill:none;stroke:var(--fig-ink);stroke-width:2.4"/>
 <text x="60.0" y="390.0" text-anchor="start" class="atmos-6-q-p13-two-columns-s">점의 촘촘함은 농도에 비례한다.</text>
 </svg>
 </div><figcaption><b>그림 대기과학 6-15 문제 13 의 두 공기 기둥</b> 가상의 도시 위의 공기 기둥이다. 왼쪽은 해 뜰 무렵으로 150 m 를 경계로 농도가 다르고, 점의 촘촘함이 농도에 비례한다. 오른쪽은 1200 m 까지 고르게 섞인 낮으로, 농도는 구할 값이라 점을 찍지 않았다.</figcaption></figure>
@@ -3437,8 +3460,8 @@ M1001 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
 <line x1="190.00" y1="302.00" x2="190.00" y2="394.00" style="fill:none;stroke:var(--fig-line);stroke-width:0.8"/>
 <text x="190.0" y="297.0" text-anchor="middle" class="atmos-6-q-p15-wind-profile-s">북</text>
 <line x1="190.00" y1="348.00" x2="201.46" y2="339.36" style="fill:none;stroke:var(--fig-blue);stroke-width:3"/>
-<path d="M201.46,339.36 L196.14,348.99 L190.74,341.83 Z" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
-<circle cx="190.00" cy="348.00" r="3" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1.5"/>
+<path d="M201.46,339.36 L198.07,345.49 L194.64,340.93 Z" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
+<circle cx="190.00" cy="348.00" r="2" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1.5"/>
 <text x="241.0" y="386.0" text-anchor="start" class="atmos-6-q-p15-wind-profile-b">233°</text>
 <text x="241.0" y="403.0" text-anchor="start" class="atmos-6-q-p15-wind-profile-s">100 m</text>
 <line x1="110.00" y1="320.00" x2="284.00" y2="320.00" style="fill:none;stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:3 3"/>
@@ -3449,7 +3472,7 @@ M1001 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
 <text x="330.0" y="269.0" text-anchor="middle" class="atmos-6-q-p15-wind-profile-s">북</text>
 <line x1="330.00" y1="320.00" x2="359.59" y2="306.83" style="fill:none;stroke:var(--fig-blue);stroke-width:3"/>
 <path d="M359.59,306.83 L352.24,315.01 L348.59,306.81 Z" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
-<circle cx="330.00" cy="320.00" r="3" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1.5"/>
+<circle cx="330.00" cy="320.00" r="2" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1.5"/>
 <text x="381.0" y="358.0" text-anchor="start" class="atmos-6-q-p15-wind-profile-b">246°</text>
 <text x="381.0" y="375.0" text-anchor="start" class="atmos-6-q-p15-wind-profile-s">300 m</text>
 <line x1="110.00" y1="230.00" x2="424.00" y2="230.00" style="fill:none;stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:3 3"/>
@@ -3460,7 +3483,7 @@ M1001 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
 <text x="470.0" y="179.0" text-anchor="middle" class="atmos-6-q-p15-wind-profile-s">북</text>
 <line x1="470.00" y1="230.00" x2="511.99" y2="222.60" style="fill:none;stroke:var(--fig-blue);stroke-width:3"/>
 <path d="M511.99,222.60 L502.88,228.76 L501.32,219.92 Z" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
-<circle cx="470.00" cy="230.00" r="3" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1.5"/>
+<circle cx="470.00" cy="230.00" r="2" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1.5"/>
 <text x="521.0" y="268.0" text-anchor="start" class="atmos-6-q-p15-wind-profile-b">260°</text>
 <text x="521.0" y="285.0" text-anchor="start" class="atmos-6-q-p15-wind-profile-s">600 m</text>
 <line x1="110.00" y1="80.00" x2="574.00" y2="80.00" style="fill:none;stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:3 3"/>
@@ -3471,7 +3494,7 @@ M1001 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
 <text x="620.0" y="29.0" text-anchor="middle" class="atmos-6-q-p15-wind-profile-s">북</text>
 <line x1="620.00" y1="80.00" x2="662.64" y2="80.00" style="fill:none;stroke:var(--fig-blue);stroke-width:3"/>
 <path d="M662.64,80.00 L652.60,84.49 L652.60,75.51 Z" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
-<circle cx="620.00" cy="80.00" r="3" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1.5"/>
+<circle cx="620.00" cy="80.00" r="2" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1.5"/>
 <text x="671.0" y="118.0" text-anchor="start" class="atmos-6-q-p15-wind-profile-b">270°</text>
 <text x="671.0" y="135.0" text-anchor="start" class="atmos-6-q-p15-wind-profile-s">1100 m</text>
 <line x1="130.00" y1="70.00" x2="171.00" y2="70.00" style="fill:none;stroke:var(--fig-blue);stroke-width:3"/>
@@ -3579,9 +3602,9 @@ M1001 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
 <path d="M466.00,84.00 L469.26,91.30 L462.74,91.30 Z" style="fill:var(--fig-ink);stroke:none;stroke-width:0"/>
 <text x="466.0" y="76.0" text-anchor="middle" class="atmos-6-q-p18-surface-layer-t"><tspan class="atmos-6-q-p18-surface-layer-i">z</tspan></text>
 <text x="440.0" y="296.0" text-anchor="end" class="atmos-6-q-p18-surface-layer-t"><tspan class="atmos-6-q-p18-surface-layer-i">z</tspan> = 0</text>
-<line x1="60.00" y1="252.00" x2="150.00" y2="252.00" style="fill:none;stroke:var(--fig-blue);stroke-width:3"/>
-<path d="M150.00,252.00 L139.96,256.49 L139.96,247.51 Z" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
-<text x="160.0" y="257.0" text-anchor="start" class="atmos-6-q-p18-surface-layer-t">바람 <tspan class="atmos-6-q-p18-surface-layer-i">U</tspan><tspan dy="4" style="font-size:80%">0</tspan></text>
+<line x1="60.00" y1="244.00" x2="150.00" y2="244.00" style="fill:none;stroke:var(--fig-blue);stroke-width:3"/>
+<path d="M150.00,244.00 L139.96,248.49 L139.96,239.51 Z" style="fill:var(--fig-blue);stroke:none;stroke-width:0"/>
+<text x="160.0" y="248.0" text-anchor="start" class="atmos-6-q-p18-surface-layer-t">바람 <tspan class="atmos-6-q-p18-surface-layer-i">U</tspan><tspan dy="4" style="font-size:80%">0</tspan></text>
 <line x1="60.00" y1="270.00" x2="128.00" y2="270.00" style="fill:none;stroke:var(--fig-red);stroke-width:3"/>
 <path d="M128.00,270.00 L117.96,274.49 L117.96,265.51 Z" style="fill:var(--fig-red);stroke:none;stroke-width:0"/>
 <text x="160.0" y="275.0" text-anchor="start" class="atmos-6-q-p18-surface-layer-t atmos-6-q-p18-surface-layer-h">응력(바람과 같은 방향)</text>
