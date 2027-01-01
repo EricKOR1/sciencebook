@@ -47,7 +47,7 @@
       function upd() {
         var L = M.LO(st.us, st.F), lim = zmax(L); rL.set(Ls(L));
         if (rough(L)) {
-          rU.set(M.u(2, st.z0, st.us, L).toFixed(1) + ' · ' + M.u(10, st.z0, st.us, L).toFixed(1) + ' m/s (거친 어림)'); rS.set('– (|L_O| < 5 m, 식이 맞지 않는 범위)'); rZ.set('–');
+          rU.set(M.u(2, st.z0, st.us, L).toFixed(1) + ' · ' + M.u(10, st.z0, st.us, L).toFixed(1) + ' m/s (거친 어림)'); rS.set('– (이 범위에서는 식이 맞지 않는다)'); rZ.set('–');
         } else if (lim >= 10) {
           var a = M.u(2, st.z0, st.us, L), b = M.u(10, st.z0, st.us, L), k = M.back(a, b);
           rU.set(a.toFixed(1) + ' · ' + b.toFixed(1) + ' m/s'); rS.set(k.us.toFixed(3) + ' (' + st.us.toFixed(3) + ') m/s'); rZ.set((k.z0 < 1e-4 ? sg(k.z0, 2) + ' m' : z0s(k.z0)) + ' (' + z0s(st.z0) + ')');
@@ -86,7 +86,6 @@
         [2, 10].forEach(function (z) { if (z > lim) return; var px = X(M.u(z, st.z0, st.us, L)), py = ly(z); c.beginPath(); c.arc(px, py, 4, 0, 7); c.fillStyle = T.figPaper || T.paper; c.fill(); c.strokeStyle = T.figAccent; c.lineWidth = 2; c.stroke(); var rt = px > x1 - 46; tx(z + ' m', px + (rt ? -9 : 9), py + (rt ? -6 : 13), { a: rt ? 'right' : 'left', h: 1, s: 11 }); });
         if (lim < ZT) tx('z > L_O : 상사 식의 범위 밖', x0 + 8, y0 + 16, { h: 1 });
         if (lim <= st.z0) tx('L_O 가 z₀ 보다 작아 보정식을 쓸 수 없다', x0 + 8, y0 + 34, { h: 1 });
-        if (rough(L)) tx('|L_O| < 5 m : 식이 맞지 않는 범위', x0 + 8, y0 + 16, { h: 1 });
         // ── 오른쪽(아래): 시어와 부력
         var X0 = nar ? 50 : w * 0.56 + 56, X1 = w - 10, Y0 = nar ? h * 0.52 + 50 : 46, Y1 = nar ? h - 42 : h - 42, xm = (X0 + X1) / 2, hw = (X1 - X0) / 2 - 6;
         tx('난류 에너지의 두 항(높이마다 큰 쪽이 1)', X0 - (nar ? 0 : 18), Y0 - 30, { b: 1, s: 13 });
@@ -105,7 +104,7 @@
         var yL = isFinite(L) ? Yc(Math.abs(L)) : null;
         if (yL) { ln(X0, yL, X1, yL, T.figInk, 1.4, [6, 3]); tx('|L_O|', b > 0 ? X0 + 5 : X1 - 4, yL - 4, { a: b > 0 ? 'left' : 'right', b: 1, h: 1, s: 11 }); }
         var ky = Y1 + 16; c.fillStyle = T.figSoftBlue; c.strokeStyle = T.figBlue; c.lineWidth = 1.3; c.fillRect(X0, ky - 9, 12, 9); c.strokeRect(X0, ky - 9, 12, 9); tx('시어(위 막대)', X0 + 17, ky); c.fillStyle = T.figRed; c.fillRect(X0 + 106, ky - 9, 12, 9); tx('부력(아래 막대)', X0 + 123, ky);
-        tx(b === 0 ? '부력 항이 0 이다.' : lim < ZT ? 'L_O 보다 높은 줄: 상사 식의 범위 밖' : '', X0, ky + 18, { s: 11, c: T.figMuted });
+        tx(b === 0 ? '부력 항이 0 이다.' : lim < ZT ? 'L_O 보다 높은 줄: 상사 식의 범위 밖' : rough(L) ? '|L_O| < 5 m: 식이 맞지 않는 범위' : '', X0, ky + 18, { s: 11, c: T.figMuted });
       }
       api.onResize(draw); upd();
     },

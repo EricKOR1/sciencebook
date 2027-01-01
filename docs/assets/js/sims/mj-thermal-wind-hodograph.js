@@ -64,7 +64,7 @@ Sims.register('mj-thermal-wind-hodograph', {
       } else tx('층후가 고르다 — 등층후선이 없다', cx, y0 + 18, 'center');
       function lab(s, x, y, u, v, c) { var V = Math.hypot(u, v); if (V * sc < 8) return; tx(s, x + u * sc + 15 * u / V, y - v * sc - 11 * v / V, 'center', true, c); }
       arrow(cx, cy, st.u0 * sc, st.v0 * sc, t.figBlue, 3.2); arrow(cx, cy, q.u1 * sc, q.v1 * sc, t.figTeal, 3.2); arrow(cx, cy, q.uT * sc, q.vT * sc, t.figRed, 2.6, [7, 4]);
-      lab('아래', cx, cy, st.u0, st.v0, t.figBlue); lab('위', cx, cy, q.u1, q.v1, t.figTeal); var LT = Math.hypot(q.uT, q.vT); if (LT * sc > 24) tx('온도풍', cx + 0.6 * q.uT * sc + 19 * q.vT / LT, cy - 0.6 * q.vT * sc + 15 * q.uT / LT, 'center', true, t.figRed);
+      lab('아래', cx, cy, st.u0, st.v0, t.figBlue); lab('위', cx, cy, q.u1, q.v1, t.figTeal); var LT = Math.hypot(q.uT, q.vT); if (LT * sc > 24) { var sd = st.u0 * q.vT - st.v0 * q.uT > 0 ? -1 : 1; /* 바람 화살표의 반대쪽에 이름을 둔다 */ tx('온도풍', cx + 0.6 * q.uT * sc + sd * 21 * q.vT / LT, cy - 0.6 * q.vT * sc + sd * 15 * q.uT / LT, 'center', true, t.figRed); }
       tx('북 ↑', x0 + P - 6, y0 + 12, 'right', false, t.figMuted, 11);
       var HX = hx + P / 2, HY = hy + P / 2; tx('(다) 호도그래프', hx, hy - 13, 'left', true, null, 13, t.figPaper);
       ctx.fillStyle = t.figPanel; ctx.fillRect(hx, hy, P, P); ctx.strokeStyle = t.figLine; ctx.lineWidth = 1; ctx.strokeRect(hx, hy, P, P);
@@ -75,7 +75,7 @@ Sims.register('mj-thermal-wind-hodograph', {
       tx((small ? '굵은 실선: 지균풍, 파선: 온도풍' : '실선 화살표 = 지균풍(아래 1000 hPa, 위 ' + st.p1 + ' hPa), 파선 화살표 = 온도풍. 두 칸의 화살표는 같은 눈금이다.'), small ? 10 : 4, hy + P + 16, 'left', false, t.figMuted, 11, t.figPaper);
       /* ── 읽을 거리 ── */
       rT.set('u ' + sg(q.uT, 1) + ', v ' + sg(q.vT, 1) + ' m/s'); r0.set(wind(st.u0, st.v0)); r1.set(st.p1 + ' hPa: ' + wind(q.u1, q.v1));
-      var turn = Math.abs(q.cross) < 1e-6 ? (gm === 0 ? '없음 (온도풍 0)' : q.dot < 0 ? '없음 (정반대로 뒤집힘)' : '없음 (방향이 같음)') : q.cross < 0 ? '순전 (시계 방향)' : '반전 (반시계 방향)';
+      var turn = Math.min(Math.hypot(st.u0, st.v0), Math.hypot(q.u1, q.v1)) < 0.05 ? '정할 수 없음 (한쪽 바람이 0)' : Math.abs(q.cross) < 1e-6 ? (gm === 0 ? '없음 (온도풍 0)' : q.dot < 0 ? '없음 (정반대로 뒤집힘)' : '없음 (방향이 같음)') : q.cross < 0 ? '순전 (시계 방향)' : '반전 (반시계 방향)';
       rV.set(turn); rA.set(Math.abs(q.adv) < 0.05 ? '거의 0 K/일' : sg(q.adv, 1) + ' K/일 (' + (q.adv > 0 ? '온난 이류' : '한랭 이류') + ')');
       rC.set(gm === 0 ? '따로 없음 (기온이 고름)' : '온도풍의 ' + (q.side > 0 ? '왼쪽' : '오른쪽') + '에 있음');
     }

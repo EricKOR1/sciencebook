@@ -62,12 +62,12 @@ Sims.register('mj-rossby-wave-packet', {
       });
       ctx.setLineDash([]); ln([[x0, ym], [x1, ym]], T.figInk, 1.2, [7, 5]);
       /* 소용돌이: ψ′ 마루는 시계(ζ′ < 0), 골은 반시계(ζ′ > 0) — 묶음 중심의 조금 북쪽에서, 같은 위상의 선 위에 */
-      var n0 = phase(c, xc, yc) / Math.PI, rr = small ? 9 : 13;
+      var n0 = phase(c, xc, yc) / Math.PI, gap = Math.PI / c.k / 1e3 * (x1 - x0) / XM, rr = Math.min(small ? 9 : 13, 0.36 * gap), hv = Math.max(4.5, 0.72 * rr);
       for (i = Math.ceil(n0 - 6); i <= n0 + 6; i++) {
-        var dv = small ? 2000 : 1700, yv = yc + dv, xv = xc + (i - n0) * Math.PI / c.k / 1e3 - c.l * dv / c.k; if (env(xc + (i - n0) * Math.PI / c.k / 1e3, yc, s) < 0.33) continue;
-        var cw = i % 2 === 0, cx = X(xv), cy = Y(yv), a0 = cw ? -2.2 : 2.2 + Math.PI, a1 = cw ? 1.9 : -1.9 + Math.PI;
-        ctx.beginPath(); ctx.arc(cx, cy, rr, a0, a1, !cw); ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.8; ctx.stroke(); head(cx + rr * Math.cos(a1) + (cw ? -3 : 3) * 1, cy + rr * Math.sin(a1) + 1, a1 + (cw ? Math.PI / 2 : -Math.PI / 2), small ? 7 : 9, T.figInk);
-        if (!small) tx(cw ? '시계' : '반시계', cx, cy - rr - 9, T.figInk, 'center', false, 11);
+        var dv = (small ? 2000 : 1700) / (1 + 0.5 * c.l * c.l / (c.k * c.k)), yv = yc + dv, xv = xc + (i - n0) * Math.PI / c.k / 1e3 - c.l * dv / c.k; if (env(xc + (i - n0) * Math.PI / c.k / 1e3, yc, s) < 0.33) continue;
+        var cw = i % 2 === 0, cx = X(xv), cy = Y(yv), a0 = cw ? -2.2 : 2.2 + Math.PI, a1 = cw ? 1.45 : -1.45 + Math.PI, ta = a1 + (cw ? Math.PI / 2 : -Math.PI / 2);
+        ctx.beginPath(); ctx.arc(cx, cy, rr, a0, a1, !cw); ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.8; ctx.stroke(); head(cx + rr * Math.cos(a1) + hv * 0.9 * Math.cos(ta), cy + rr * Math.sin(a1) + hv * 0.9 * Math.sin(ta), ta, hv, T.figInk);
+        if (!small && gap > 38) tx(cw ? '시계' : '반시계', cx, cy - rr - 9, T.figInk, 'center', false, 11);
       }
       /* 공기 덩어리: 평균 자리는 바람을 타고, 남북 변위는 ψ′ 와 같은 위상(ω̂ < 0) */
       var sp = 1500, off = ((st.U * t * DAY / 1e3) % sp + sp) % sp;

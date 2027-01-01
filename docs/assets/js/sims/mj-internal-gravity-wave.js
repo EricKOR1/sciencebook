@@ -86,7 +86,7 @@ Sims.register('mj-internal-gravity-wave', {
       for (i = 0; i <= 120; i += small ? 40 : 20) { ln([[X(i), y1], [X(i), y1 + 4]], T.figInk, 1); tx(String(i), X(i), y1 + 13, T.figInk, 'center', false, 11); }
       tx('높이(km)', 6, 14, T.figInk, 'left', false, 11); tx('서 ← 수평 거리(km) → 동', (x0 + x1) / 2, y1 + 29, T.figInk, 'center', false, 11);
       tx('지난 시간 ' + (t / 60).toFixed(0) + '분', x1, 14, T.figInk, 'right', true, 12);
-      if (st.U !== 0) { var wa = arrow(small ? 90 : 130, 14, st.U, 0, 14 + Math.abs(st.U) * 1.6, T.figTeal, 2.4); tx('바람', wa[0] + (st.U > 0 ? 8 : 14 + Math.abs(st.U) * 1.6 + 8), 14, T.figTeal, 'left', true, 12); }
+      if (st.U !== 0) { var wl = 14 + Math.abs(st.U) * 1.6, wx = small ? 74 : 130; arrow(st.U > 0 ? wx : wx + wl, 14, st.U, 0, wl, T.figTeal, 2.4); tx('바람', wx + wl + 8, 14, T.figTeal, 'left', true, 12); }
       var L1 = '굵은 실선: 마루, 점선: 골, 네모: 마루 하나의 표식', L2 = '속 찬 큰 점: 묶음의 중심, 작은 점: 공기 덩어리';
       if (small) { tx(L1, x0 - 30, y1 + 50, T.figInk, 'left', false, 11); tx(L2, x0 - 30, y1 + 68, T.figInk, 'left', false, 11); } else tx(L1 + '. ' + L2, (x0 + x1) / 2, y1 + 49, T.figInk, 'center', false, 12);
       rP.set(per(c.oh)); rB.set(per(st.N)); rG.set(per(c.om)); rX.set(sg(c.cx, 1) + ' m/s' + (still ? '' : c.cx > 0 ? ' (동쪽)' : ' (서쪽)')); rZ.set(still ? '0.0 m/s' : sg(c.cz, 1) + ' m/s' + (Math.abs(c.cz) < 0.05 ? '' : c.cz > 0 ? ' (위로)' : ' (아래로)'));

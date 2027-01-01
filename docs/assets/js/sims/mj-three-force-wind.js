@@ -46,10 +46,10 @@ Sims.register('mj-three-force-wind', {
       ctx.restore(); ctx.strokeStyle = t.figLine; ctx.lineWidth = 1; ctx.strokeRect(X0, Y0, W, H);
       var yl = S > 0 ? Y0 + 15 : Y0 + H - 15, yh = S > 0 ? Y0 + H - 15 : Y0 + 15;
       tx('낮은 쪽 (저기압)', X0 + 8, yl, 'left', true); tx('높은 쪽 (고기압)', X0 + 8, yh, 'left', true);
-      if (st.k && yc > Y0 + 12 && yc < Y0 + H - 12) { tx(st.k > 0 ? '저 L' : '고 H', cx - 14, yc, 'right', true, null, 14); ln(cx - 4, yc, cx + 4, yc, t.figInk, 2); ln(cx, yc - 4, cx, yc + 4, t.figInk, 2); }
+      if (st.k && yc > Y0 + 12 && yc < Y0 + H - 12) { tx(st.k > 0 ? '저 L' : '고 H', cx + st.k * 14, yc, st.k > 0 ? 'left' : 'right', true, null, 14); ln(cx - 4, yc, cx + 4, yc, t.figInk, 2); ln(cx, yc - 4, cx, yc + 4, t.figInk, 2); }
       tx('북 ↑', X0 + W - 8, Y0 + 15, 'right', false, t.figMuted, 11);
       /* 화살표: 기압 경도력과 지균풍의 길이를 고정하고 나머지는 비례 */
-      var fs = H * 0.2 / q.P, ws = W * (small ? 0.19 : 0.17) / (q.Vg || 1);
+      var fs = H * 0.24 / q.P, ws = W * (small ? 0.19 : 0.17) / (q.Vg || 1);
       function force(v, c, name, al, off, dy) { if (Math.hypot(v[0], v[1]) * fs < 2) return; var dx = v[0] * fs, Dy = v[1] * fs; arrow(cx + (off || 0), cy, dx, Dy, c, 2.6, [7, 4]); tx(name, cx + (off || 0) + dx * 0.9 + (al === 'left' ? 10 : -10), cy - Dy * 0.72 + (dy || 0), al, false); }
       force(q.pgf, t.figRed, '기압 경도력', 'right');
       if (!q.near && !q.none) {
@@ -58,13 +58,13 @@ Sims.register('mj-three-force-wind', {
         arrow(cx, cy, q.Vg * ws, 0, t.figInk, 2, [2, 4]); arrow(cx, cy, q.u * ws, q.v * ws, t.figBlue, 3.8);
         var tipV = q.u * ws, yv = cy - q.v * ws;
         if (st.k === 0 && st.a < 0.12) tx(st.a === 0 ? '바람 = 지균풍' : '바람과 지균풍(점선)', cx + q.Vg * ws * 0.6, cy - S * 18, 'left', true);
-        else if (st.k === 0) { tx('바람', cx + tipV + 6, yv - S * 9, 'left', true); tx('지균풍 (점선)', cx + q.Vg * ws * 0.62, cy + S * 15, 'left'); }
-        else { tx('바람', cx + tipV - 2, cy - S * 17, 'center', true); tx('지균풍 (점선)', cx + q.Vg * ws + (st.k < 0 ? -6 : 8), cy + S * 17, st.k < 0 ? 'center' : 'left'); }
+        else if (st.k === 0) { tx('바람', cx + tipV + 6, yv - S * 9, 'left', true); tx('지균풍 (점선)', cx + q.Vg * ws + 7, cy + S * 4, 'left'); }
+        else { tx('바람', cx + tipV - 2, cy - S * 17, 'center', true); tx('지균풍 (점선)', cx + q.Vg * ws + (st.k < 0 ? -6 : 7), cy + S * (st.k < 0 ? 17 : 4), st.k < 0 ? 'center' : 'left'); }
       } else {
         var m = q.near ? ['위도 10° 안쪽 — 지균 균형을 쓰지 않음', 'f 가 0 에 가까워 식이 발산한다'] : ['균형 없음', '지균풍 ' + q.Vg.toFixed(1) + ' > 상한 |f|R/4 = ' + q.cap.toFixed(1) + ' m/s'];
         tx(m[0], cx, cy + S * 30, 'center', true, t.figRed, 15); tx(m[1], cx, cy + S * 52, 'center');
       }
-      ctx.beginPath(); ctx.arc(cx, cy, 6.5, 0, 7); ctx.fillStyle = t.figInk; ctx.fill();
+      ctx.beginPath(); ctx.arc(cx, cy, 5, 0, 7); ctx.fillStyle = t.figInk; ctx.fill();
       var yb = Y0 + H + 14; tx('실선: 바람   파선: 힘   촘촘한 점선: 지균풍' + (st.k ? '·구심 가속도' : ''), 4, yb, 'left', false, null, 11, t.figPaper);
       if (small) { tx('기압 경도력과 지균풍을 늘 같은 길이로 두고', 4, yb + 16, 'left', false, t.figMuted, 11, t.figPaper); tx('나머지를 그 비로 그렸다.', 4, yb + 31, 'left', false, t.figMuted, 11, t.figPaper); } else tx('기압 경도력과 지균풍을 늘 같은 길이로 두고 나머지를 그 비로 그렸다. 실제 크기는 아래의 수로 읽는다.', 4, yb + 16, 'left', false, t.figMuted, 11, t.figPaper);
       function e3(v) { return (Math.hypot(v[0], v[1]) * 1e3).toFixed(2); }

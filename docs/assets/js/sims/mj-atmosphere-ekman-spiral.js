@@ -65,7 +65,7 @@
         c.strokeStyle = T.figLine; c.lineWidth = 1; c.strokeRect(hx0, hy0, hx1 - hx0, hH);
         var stp = G <= 8 ? 2 : G <= 14 ? 4 : 5;
         for (var u = 0; u <= 1.2 * G; u += stp) { ln(X(u), hy0, X(u), hy1, T.figLine, 0.5, [2, 3]); tx(String(u), X(u), hy1 + 15, { a: 'center', s: 11, c: T.figMuted }); }
-        for (var v = -10; v <= 10; v += stp / 2) { var yv = Y(v); if (yv < hy0 + 4 || yv > hy1 - 4) continue; if (Math.abs(v % stp) > 1e-9 && !(stp === 5)) continue; ln(hx0, yv, hx1, yv, T.figLine, 0.5, [2, 3]); tx(String(v).replace('-', '−'), hx0 - 5, yv + 4, { a: 'right', s: 11, c: T.figMuted }); }
+        for (var v = -10; v <= 10; v += stp / 2) { var yv = Y(v); if (yv < hy0 + 4 || yv > hy1 - 4) continue; if (Math.abs(v % stp) > 1e-9 && !(stp === 5)) continue; ln(hx0, yv, hx1, yv, T.figLine, 0.5, [2, 3]); if (Math.abs(v % stp) < 1e-9) tx(String(v).replace('-', '−'), hx0 - 5, yv + 4, { a: 'right', s: 11, c: T.figMuted }); }
         tx('u (m/s, 오른쪽이 동쪽)', hx0 + 4, hy1 + 32);
         c.save(); c.translate(11, hy0 + hH / 2); c.rotate(-Math.PI / 2); tx('v (m/s, 위가 북쪽)', 0, 0, { a: 'center' }); c.restore();
         var lx = hx0 + (hx1 - hx0) * 0.62;
