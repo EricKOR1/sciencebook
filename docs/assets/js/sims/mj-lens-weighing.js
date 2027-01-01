@@ -18,7 +18,7 @@ Sims.register('mj-lens-weighing', {
     api.root.simModel = { st: st, model: model };
     var SC = [1, 2, 5, 10, 20, 50, 100, 200];
     function half(tE) { for (var i = 0; i < SC.length; i++) if (SC[i] >= tE * 2.1) return SC[i]; return 200; }
-    var SUP = { 1: '¹', 2: '²', 3: '³', 4: '⁴', 5: '⁵', 6: '⁶', 0: '⁰' };
+    var SUP = { 1: '¹', 2: '²', 3: '³', 4: '⁴', 5: '⁵', 6: '⁶', 7: '⁷', 8: '⁸', 9: '⁹', 0: '⁰' };
     function sci(v) { var e = Math.floor(Math.log10(v)), m = v / Math.pow(10, e); if (+m.toFixed(1) >= 10) { m /= 10; e++; } return m.toFixed(1) + '×10' + String(e).split('').map(function (c) { return SUP[c]; }).join(''); }
     function n3(v) { return String(+v.toPrecision(3)); }
     var sky = api.canvas({ aspect: function (w) { return w < 560 ? 1.02 : 0.52; }, label: '하늘에서 본 렌즈와 상. 광원을 끌어 옮길 수 있다.' });
@@ -68,7 +68,7 @@ Sims.register('mj-lens-weighing', {
       if (m.tm != null) q2.ln([[z, Y(m.b * m.c2)], [X(m.c1), Y(m.tm * m.c1)], [a, y1]], T.figViolet, 2, [7, 4]);
       q2.ln([[z, Y(m.b * m.c2)], [X(m.c1), Y(m.tp * m.c1)], [a, y1]], T.figBlue, 2.4);
       q2.ci(a, y1, 5, T.figInk); q2.ci(X(m.c1), y1, 8, T.figAmber, T.figInk, 1.2); q2.ci(z, Y(m.b * m.c2), 6, T.figRed, T.figInk, 1.2);
-      q2.tx('관측자', a, y1 + 18, 'center'); q2.tx('렌즈', X(m.c1) + 13, y1 + 15); q2.tx('광원', z, Y(m.b * m.c2) + 17, 'center'); q2.tx('z₁ = ' + st.z1.toFixed(2), X(m.c1), Hh - 12, 'center'); q2.tx('z₂ = ' + st.z2.toFixed(1), z, Hh - 12, 'center');
+      q2.tx('관측자', a, y1 + 18, 'center'); var nr = z - X(m.c1) < 75; /* 렌즈와 광원이 가까우면 렌즈의 이름을 왼쪽에 */ q2.tx('렌즈', X(m.c1) + (nr ? -13 : 13), y1 + 15 + (nr ? 8 : 0), nr ? 'right' : 'left'); q2.tx('광원', z, Y(m.b * m.c2) + 17, 'center'); q2.tx('z₁ = ' + st.z1.toFixed(2), nr ? Math.min(X(m.c1), z - 34) : X(m.c1), Hh - 12, nr ? 'right' : 'center'); q2.tx('z₂ = ' + st.z2.toFixed(1), z, Hh - 12, 'center');
       oE.set(n3(m.tE) + '″'); oM.set(sci(m.M) + ' M⊙'); oR.set(n3(m.kpc) + ' kpc'); oB.set(m.b ? n3(m.b) + '″' : '0 (바로 뒤)'); oD.set(Math.round(m.d1) + ' · ' + Math.round(m.d2) + ' · ' + Math.round(m.d12) + ' Mpc');
       oP.set(m.b < rs ? '고리로 이어짐' : n3(m.tp) + '″'); oI.set(m.b < rs ? '고리로 이어짐' : m.tm == null ? '없음 (β 가 θ_E 보다 크다)' : n3(-m.tm) + '″ (반대쪽)');
     }

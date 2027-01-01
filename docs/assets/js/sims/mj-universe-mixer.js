@@ -107,8 +107,8 @@ Sims.register('mj-universe-mixer', {
       if (isFinite(U.age)) {
         var ax = U.age * TH(s.h);
         if (ax <= TMAX) { ctx.fillStyle = T.figPanel; ctx.strokeStyle = T.figBlue; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(X(-ax), Y(0), 5, 0, 7); ctx.fill(); ctx.stroke(); tag('나이 ' + ax.toFixed(0) + '억 년', Math.max(X(-ax / 2), X(-ax) + 54), B - 8); }
-        else tag('a = 0 은 왼쪽 밖 (나이 ' + ax.toFixed(0) + '억 년)', L + 90, B - 8);
-      } else tag('a = 0 을 지나지 않는다', X(-TMAX / 2), B - 8);
+        else tag('a = 0 은 왼쪽 밖 (나이 ' + ax.toFixed(0) + '억 년)', X(-TMAX / 2), Y(2.05));
+      } else tag('a = 0 을 지나지 않는다', X(-TMAX / 2), Y(2.05));
     }
     api.onResize(draw); update();
   },

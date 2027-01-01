@@ -31,7 +31,7 @@ Sims.register('mj-perturbation-growth', {
     for (i = 0; i < N; i++) for (j = 0; j < N; j++) { var qx = (i + 0.5 + (rnd() - 0.5) * 0.5) / N, qy = (j + 0.5 + (rnd() - 0.5) * 0.5) / N; v = field(qx, qy); P.push([qx, qy, v[1] / mx, v[2] / mx]); }
     var pp = field(pk[0], pk[1]), pkd = [pp[1] / mx, pp[2] / mx];
     /* ── 글 ── */
-    var SUP = { '-': '⁻', 0: '⁰', 1: '¹', 2: '²', 3: '³', 4: '⁴', 5: '⁵', 6: '⁶', 7: '⁷' };
+    var SUP = { '-': '⁻', 0: '⁰', 1: '¹', 2: '²', 3: '³', 4: '⁴', 5: '⁵', 6: '⁶', 7: '⁷', 8: '⁸', 9: '⁹' };
     function sup(e) { return String(e).split('').map(function (c) { return SUP[c]; }).join(''); }
     function num(v) { if (v >= 0.01 && v < 1000) return String(+v.toPrecision(3)); var e = Math.floor(Math.log10(v)), m = v / Math.pow(10, e); if (+m.toFixed(1) >= 10) { m /= 10; e++; } return m.toFixed(1) + '×10' + sup(e); }
     function az(a) { return a <= 1 ? 'a = ' + num(a) + ' (z = ' + (1 / a - 1 < 10 ? (1 / a - 1).toFixed(1) : Math.round(+(1 / a - 1).toPrecision(3))) + ')' : 'a = ' + num(a) + ' (미래)'; }

@@ -1,7 +1,7 @@
 /* 천문·천체물리학 11: 자와 촛불 — 적색 편이에 따른 각지름, 겉보기 밝기, 표면 밝기 */
 Sims.register('mj-ruler-candle-redshift', {
   title: '자와 촛불 — 적색 편이를 바꾸면 얼마나 작고 어두워 보이나',
-  caption: '적색 편이를 천천히 키우며 은하의 각지름이 계속 작아지기만 하는지 보자. 우주를 바꾸면 꺾이는 자리도 달라진다. 겉보기 등급과 표면 밝기는 어느 우주에서나 멀수록 어두워지고, 표면 밝기의 감소는 우주를 가리지 않는다. H₀ = 70 km/(s·Mpc) 로 고정했다. K 보정과 소광, 은하가 스스로 변하는 몫은 넣지 않았다. 빈 우주는 공간이 음의 곡률로 휘어 있어 d_L = (1 + z)d_C 가 성립하지 않으므로 d_L = (c/H₀)(z + z²/2) 를 따로 썼다.',
+  caption: '적색 편이를 천천히 키우며 은하의 각지름이 계속 작아지기만 하는지 보자. 우주를 바꾸면 꺾이는 자리가 달라지고, 꺾이지 않는 우주도 있다. 겉보기 등급과 표면 밝기는 어느 우주에서나 멀수록 어두워지고, 표면 밝기의 감소는 우주를 가리지 않는다. H₀ = 70 km/(s·Mpc) 로 고정했다. K 보정과 소광, 은하가 스스로 변하는 몫은 넣지 않았다. 본문의 d_L = (1 + z)d_C 와 d_A = d_C/(1 + z) 는 편평한 우주의 식이다. 빈 우주는 공간이 음의 곡률로 휘어 있어, 시선 방향으로 잰 동행 거리 d_C 만으로는 빛이 퍼진 넓이와 각지름이 정해지지 않는다. 그래서 d_L = (c/H₀)(z + z²/2) 와 어느 우주에서나 통하는 d_A = d_L/(1 + z)² 을 썼다.',
   init: function (api) {
     var P = 'mj-ruler-candle-redshift-', C = 4283, ZM = 8, DM = 12;
     var s = { z: 0.3, u: 0, D: 20, M: -20 };
@@ -74,8 +74,8 @@ Sims.register('mj-ruler-candle-redshift', {
         else { ctx.beginPath(); ctx.moveTo(X(s.z), t + 1); ctx.lineTo(X(s.z) - 6, t + 12); ctx.lineTo(X(s.z) + 6, t + 12); ctx.closePath(); ctx.fill(); }
       });
       function lab(str, px, py, al) { ctx.textAlign = al; ctx.lineWidth = 4; ctx.strokeStyle = T.figPanel; ctx.lineJoin = 'round'; ctx.strokeText(str, px, py); ctx.fillStyle = T.figInk; ctx.fillText(str, px, py); }
-      var zl = 1; while (dist(zl, s.u).l < 10500 && zl < ZM) zl += 0.02;
-      lab('광도 거리 d_L', X(zl) + 8, Y(10500), 'left'); lab('동행 거리 d_C', X(6.6), Y(dist(6.6, s.u).c) + 20, 'center'); lab('각지름 거리 d_A', X(6.4), Y(dist(6.4, s.u).a) - 9, 'center');
+      var zl = 1; while (dist(zl, s.u).l < 9800 && zl < ZM) zl += 0.02;
+      lab('광도 거리 d_L', X(zl) + 8, Y(9800), 'left'); lab('동행 거리 d_C', X(6.6), Y(dist(6.6, s.u).c) + 20, 'center'); lab('각지름 거리 d_A', X(6.4), Y(dist(6.4, s.u).a) - 9, 'center');
       if (d.l > DM * 1000) lab('d_L 은 칸 밖', X(s.z) + (s.z > 5.5 ? -10 : 10), t + 12, s.z > 5.5 ? 'right' : 'left');
     }
     api.onResize(draw); update();
