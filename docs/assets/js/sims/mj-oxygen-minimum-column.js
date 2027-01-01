@@ -63,7 +63,7 @@ Sims.register('mj-oxygen-minimum-column', {
       var A = oxy(900, st), bx = B[2], yA = Y(bx, 900);
       tx('AOU', (X(2, A.s) + X(2, A.o)) / 2, yA, t.figInk, 'center', true, 12);
       tx('포화', X(2, oxy(1650, st).s) - 6, Y(bx, 1650), t.figRed, 'right', true, 12);
-      var q7 = oxy(1850, st); tx('산소', X(2, q7.o) - 7, Y(bx, 1850), t.figBlue, q7.o < 60 ? 'left' : 'right', true, 12);
+      var q7 = oxy(1850, st); tx('산소', X(2, q7.o) + (q7.o < 60 ? 11 : -7), Y(bx, 1850), t.figBlue, q7.o < 60 ? 'left' : 'right', true, 12);
       if (o1 !== null) { ctx.fillStyle = t.figRed; ctx.fillRect(bx[0] - 1, Y(bx, o1), 6, Math.max(3, Y(bx, o2) - Y(bx, o1))); tx('산소가 바닥났다', bx[0] + 10, Y(bx, (o1 + o2) / 2), t.figRed, 'left', true, 12); }
       if (moved) tx('점선: 처음 값', B[0][0] + B[0][2] - 6, B[0][1] + B[0][3] - 12, t.figInk, 'right', false, 11);
       B.forEach(function (b2) { ctx.strokeStyle = t.figInk; ctx.lineWidth = 1.2; ctx.strokeRect(b2[0], b2[1], b2[2], b2[3]); });
