@@ -91,7 +91,8 @@ Sims.register('mj-curve-of-growth', {
       var x = XB(st.lt), y = YB(Math.log10(w0));
       // 접선
       var k = -sl * (B.y1 - B.y0) / 4.6 / ((B.x1 - B.x0) / 7.5), dx = 42 / Math.sqrt(1 + k * k);
-      ctx.strokeStyle = T.figBlue; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(x - dx, y - k * dx); ctx.lineTo(x + dx, y + k * dx); ctx.stroke();
+      ctx.save(); ctx.beginPath(); ctx.rect(B.x0, B.y0, B.x1 - B.x0, B.y1 - B.y0); ctx.clip();
+      ctx.strokeStyle = T.figBlue; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(x - dx, y - k * dx); ctx.lineTo(x + dx, y + k * dx); ctx.stroke(); ctx.restore();
       ctx.fillStyle = T.figBlue; ctx.strokeStyle = T.figInk; ctx.beginPath(); ctx.arc(x, y, 6, 0, 6.3); ctx.fill(); ctx.stroke();
       if (st.dbl) { ctx.fillStyle = T.figPanel; ctx.strokeStyle = T.figRed; ctx.lineWidth = 2.4; ctx.beginPath(); ctx.arc(XB(st.lt + Math.log10(2)), YB(Math.log10(w2)), 5, 0, 6.3); ctx.fill(); ctx.stroke(); }
       var right = x > (B.x0 + B.x1) / 2;

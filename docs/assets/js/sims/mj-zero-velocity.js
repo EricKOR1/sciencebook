@@ -23,7 +23,7 @@
     var h = 0.005, t1 = 0.02 * Math.sqrt(r1 * r1 * r1 / (1 - b)), t2 = 0.02 * Math.sqrt(r2 * r2 * r2 / b);
     return Math.max(1e-7, Math.min(h, t1, t2));
   }
-  var HIT1 = 0.02, HIT2 = 0.01, FAR = 3;
+  var HIT1 = 0.01, HIT2 = 0.002, FAR = 3;
   function advance(S, b, tEnd, each) {   // S: { s, t, end, err, c0, far }
     var n = 0;
     while (!S.end && S.t < tEnd - 1e-12 && n < 400000) {
@@ -41,9 +41,9 @@
 
   Sims.register('mj-zero-velocity', {
     title: '제한 삼체 문제 — 영속도 곡선과 궤도',
-    caption: '큰 칸에서 출발점(속 빈 동그라미)을 끌어 옮기고 속력과 방향을 정한 뒤 출발시켜 보자. 빗금 친 곳은 퍼텐셜이 야코비 상수보다 높아 갈 수 없는 영역이다. 속력을 올리면 빗금의 담장이 차례로 열린다. 열려 있다고 해서 꼭 나가는 것은 아니다. 가벼운 셋째 물체는 두 큰 천체를 끌지 않고, 두 천체는 원 궤도를 돈다고 본다. 거리는 두 천체 사이를 1, 시간은 공전 한 번을 2π 로 잡고 4차 룽게–쿠타법으로 적분한다. 큰 천체에 아주 가까워지거나 중심에서 3 넘게 멀어지면 셈을 멈춘다.',
+    caption: '큰 칸에서 출발점(속 빈 동그라미)을 끌어 옮기고 속력과 방향을 정한 뒤 출발시켜 보자. 빗금 친 곳은 퍼텐셜이 야코비 상수보다 높아 갈 수 없는 영역이다. 속력을 올리면 빗금의 담장이 차례로 열린다. 열려 있다고 해서 꼭 나가는 것은 아니다. 가벼운 셋째 물체는 두 큰 천체를 끌지 않고, 두 천체는 원 궤도를 돈다고 본다. 거리는 두 천체 사이를 1, 시간은 공전 한 번을 2π 로 잡고 4차 룽게–쿠타법으로 적분한다. 큰 천체에 아주 가까워지거나 중심에서 3 넘게 멀어지면 셈을 멈춘다. 큰 천체를 가까이 스치는 궤도는 걸음의 크기에 민감해서, 걸음이 다른 셈과는 그 뒤의 길과 달아나는 시각이 다를 수 있다.',
     init: function (api) {
-      var V = 1.6, st = { b: 0.2, x: -0.65, y: 0, v: 0.75, dir: 90, run: false, L4: false }, S, trail, LP, geo;
+      var V = 1.6, st = { b: 0.2, x: -0.65, y: 0, v: 0.75, dir: 270, run: false, L4: false }, S, trail, LP, geo;
       var cv = api.canvas({ aspect: function (w) { return w < 620 ? 1.5 : 0.62; }, label: '함께 도는 기준틀의 영속도 곡선과 궤도, 관성 기준틀의 궤도' }), ctx = cv.ctx;
       var rC = api.readout('C_J'), rE = api.readout('C_J 의 오차(최대)'), rP = api.readout('Φ(L₁), Φ(L₂), Φ(L₃), Φ(L₄)'), rO = api.readout('담장'), rT = api.readout('공전 횟수'), rF = api.readout('L₄ 에서 가장 멀어진 거리');
       var sB = api.slider({ id: 'mj-zero-velocity-b', label: '질량 몫 β', min: 0.001, max: 0.5, step: 0.001, value: st.b, format: function (v) { return v.toFixed(3); }, onInput: function (v) { st.b = v; if (st.L4) putL4(); reset(true); } });

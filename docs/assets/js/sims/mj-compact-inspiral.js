@@ -2,7 +2,7 @@
 Sims.register('mj-compact-inspiral', {
   title: '두 밀집성의 마지막 순간 — 줄어드는 궤도와 처프',
   caption: '「재생」으로 거리·변형·진동수를 함께 보자. 「지금 곡선 남기기」를 누른 뒤 「처프 질량 고정」을 켜고 M₁ 을 바꾸면, 남겨 둔 곡선과 새 곡선은 어떻게 되는가? 무엇이 달라지는가? ' +
-    '본문의 사중극자 어림이고 원 궤도를 정면에서 본다. 적색 편이와 자전은 넣지 않았다. 검은 원은 슈바르츠실트 반지름이므로 중성자별의 실제 크기는 이보다 몇 배 크다. 궤도를 도는 빠르기는 눈에 보이도록 늦추어 그렸고(진동수에 비례), 시간의 배율은 화면에 적었다.',
+    '본문의 사중극자 어림이고 원 궤도를 정면에서 본다. 적색 편이와 자전은 넣지 않았다. 속이 찬 원은 슈바르츠실트 반지름이므로 중성자별의 실제 크기는 이보다 몇 배 크다. 궤도를 도는 빠르기는 눈에 보이도록 늦추어 그렸고(진동수에 비례), 시간의 배율은 화면에 적었다.',
   init: function (api) {
     var ID = 'mj-compact-inspiral', G = 6.674e-11, C = 2.998e8, MS = 1.99e30, MP = 3.086e22, PI = Math.PI;
     var st = { m1: 30, m2: 20, d: 400, f0: 20, lock: false, last: false, u: 0 }, ref = null, ang = 0.5, run = false;
@@ -57,18 +57,18 @@ Sims.register('mj-compact-inspiral', {
       ln([[cx - 4, cy], [cx + 4, cy]], t.figInk, 1.5); ln([[cx, cy - 4], [cx, cy + 4]], t.figInk, 1.5);
       tx('궤도(축척대로)', 10, 14, t.figInk, 'left', true); tx('점선: 끝나는 거리 ' + num(ae / 1000) + ' km 의 두 궤도', 10, sm ? oh + 8 : H - 12, t.figInk, 'left', false, 11);
       /* 그래프 */
-      var gx = sm ? 46 : w * 0.4 + 58, gr = w - 14, g1 = sm ? H * 0.43 + 44 : 32, hh = sm ? H * 0.19 : H * 0.34, g2 = sm ? H * 0.43 + 44 + hh + 34 : 32 + hh + 40, h2 = H - g2 - 40;
+      var gx = sm ? 46 : w * 0.4 + 58, gr = w - 14, g1 = sm ? H * 0.43 + 62 : 32, hh = sm ? H * 0.17 : H * 0.34, g2 = sm ? H * 0.43 + 62 + hh + 34 : 32 + hh + 40, h2 = H - g2 - 40;
       function X(ta) { return gx + (gr - gx) * (W.A - ta) / (W.A - W.B * 0); }          /* 오른쪽 끝이 병합(남은 시간 0) */
       var hm = strain(W.fe, st.m1, st.m2, 1), mid = g1 + hh / 2;
       function Yh(v) { return mid - v / hm * hh * 0.46; }
       tx('변형 h(세로 눈금은 상대값)', gx, g1 - 13, t.figInk, 'left', true); ln([[gx, mid], [gr, mid]], t.figLine, 1);
-      var N = Math.max(200, Math.round((gr - gx) * 1)), i, ta, fr, E1 = [], E2 = [], wav = [], dt = W.A / N, dense = false;
-      for (i = 0; i <= N; i++) { ta = W.A - i * dt; if (ta < W.B) ta = W.B; fr = freq(ta, st.m1, st.m2); var am = strain(fr, st.m1, st.m2, 1); E1.push([X(ta), Yh(am)]); E2.unshift([X(ta), Yh(-am)]); if (fr * dt > 0.3) dense = true; if (ta === W.B) break; }
-      if (dense) { ctx.beginPath(); E1.concat(E2).forEach(function (q, j) { if (j) ctx.lineTo(q[0], q[1]); else ctx.moveTo(q[0], q[1]); }); ctx.closePath(); ctx.fillStyle = t.figSoftBlue; ctx.fill(); ln(E1, t.figBlue, 1.5); ln(E2, t.figBlue, 1.5); tx('물결이 촘촘해 띠로 보인다', gx + 8, mid, t.figInk, 'left', false, 11); }
-      else { var n2 = N * 6; for (i = 0; i <= n2; i++) { ta = W.A + (W.B - W.A) * i / n2; fr = freq(ta, st.m1, st.m2); wav.push([X(ta), Yh(strain(fr, st.m1, st.m2, 1) * Math.cos(phase(ta, st.m1, st.m2)))]); } ln(wav, t.figBlue, 1.3); }
+      var N = Math.max(200, Math.round((gr - gx) * 1)), i, ta, fr, E1 = [], E2 = [], wav = [], dt = W.A / N, dense = false, tD = W.B;
+      for (i = 0; i <= N; i++) { ta = W.A - i * dt; if (ta < W.B) ta = W.B; fr = freq(ta, st.m1, st.m2); var am = strain(fr, st.m1, st.m2, 1); E1.push([X(ta), Yh(am)]); E2.unshift([X(ta), Yh(-am)]); if (fr * dt > 0.2 && !dense) { dense = true; E1 = E1.slice(-1); E2 = E2.slice(0, 1); tD = ta; } if (ta === W.B) break; }
+      if (dense) { ctx.beginPath(); E1.concat(E2).forEach(function (q, j) { if (j) ctx.lineTo(q[0], q[1]); else ctx.moveTo(q[0], q[1]); }); ctx.closePath(); ctx.fillStyle = t.figSoftBlue; ctx.fill(); ln(E1, t.figBlue, 1.5); ln(E2, t.figBlue, 1.5); tx('색칠한 띠: 물결이 촘촘한 곳', gr - 8, g1 + hh - 9, t.figInk, 'right', false, 11); }
+      if (tD < W.A) { var n2 = N * 6; for (i = 0; i <= n2; i++) { ta = W.A + (tD - W.A) * i / n2; fr = freq(ta, st.m1, st.m2); wav.push([X(ta), Yh(strain(fr, st.m1, st.m2, 1) * Math.cos(phase(ta, st.m1, st.m2)))]); } ln(wav, t.figBlue, 1.3); }
       var fm = W.fe; if (ref) fm = Math.max(fm, fend(ref.a, ref.b)); fm *= 1.12; function Yf(v) { return g2 + h2 * (1 - v / fm); }
       tx('중력파의 진동수 (Hz)', gx, g2 - 13, t.figInk, 'left', true);
-      var stp = [5, 10, 20, 50, 100, 200, 500, 1000].filter(function (s) { return fm / s <= 5; })[0]; for (i = 0; i <= fm; i += stp) { ln([[gx, Yf(i)], [gr, Yf(i)]], t.figLine, 0.6); tx(String(i), gx - 5, Yf(i), t.figInk, 'right', false, 11); }
+      var stp = [5, 10, 20, 50, 100, 200, 500, 1000].filter(function (s) { return fm / s <= 5; })[0]; for (i = 0; i <= fm; i += stp) { ln([[gx, Yf(i)], [gr, Yf(i)]], t.figLine, 0.6); tx(String(i), gx - 9, Yf(i), t.figInk, 'right', false, 11); }
       function fc(A, B, fe) { var te = left(fe, A, B), p = [], k, q; for (k = 0; k <= 400; k++) { q = te + (W.A - te) * Math.pow(1 - k / 400, 3); if (q <= W.A * 1.0001) p.push([X(q), Yf(freq(q, A, B))]); } return p; }
       if (ref && left(fend(ref.a, ref.b), ref.a, ref.b) < W.A) { var rp = fc(ref.a, ref.b, fend(ref.a, ref.b)); ln(rp, t.figInk, 5, [2, 5]); }
       ln(fc(st.m1, st.m2, W.fe), t.figRed, 2.4); ctx.beginPath(); ctx.arc(X(W.B), Yf(W.fe), 4, 0, 7); ctx.fillStyle = t.figPanel; ctx.fill(); ctx.strokeStyle = t.figRed; ctx.lineWidth = 2; ctx.stroke();
