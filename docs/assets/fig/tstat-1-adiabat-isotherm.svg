@@ -65,8 +65,8 @@
   <polygon points="173.9,270.4 182.9,266.3 182.9,274.4" class="t1ai-fred"/>
   <line x1="256.0" y1="297.0" x2="138.3" y2="297.0" class="t1ai-sblue" style="stroke-width:2"/>
   <polygon points="129.3,297.0 138.3,292.9 138.3,301.1" class="t1ai-fblue"/>
-  <text x="266.0" y="275.4" class="t1ai-fred t1ai-halo" style="font-size:14px" text-anchor="start">단열에서 준 부피</text>
-  <text x="266.0" y="302.0" class="t1ai-fblue t1ai-halo" style="font-size:14px" text-anchor="start">등온에서 준 부피</text>
+  <text x="266.0" y="275.4" class="t1ai-fred t1ai-halo" style="font-size:14px" text-anchor="start">단열에서 줄어든 부피</text>
+  <text x="266.0" y="302.0" class="t1ai-fblue t1ai-halo" style="font-size:14px" text-anchor="start">등온에서 줄어든 부피</text>
   <circle cx="256.0" cy="178.0" r="4.5" class="t1ai-fink"/>
   <circle cx="173.9" cy="108.0" r="4.5" class="t1ai-fink"/>
   <circle cx="129.3" cy="108.0" r="4.5" class="t1ai-fink"/>
@@ -75,4 +75,5 @@
   <text x="446.0" y="192.0" class="t1ai-fblue t1ai-halo" style="font-size:15px" text-anchor="end">등온선 (<tspan class="t1ai-it">T</tspan> 일정)</text>
   <text x="256.0" y="364.0" class="t1ai-fink t1ai-halo" style="font-size:15px" text-anchor="middle"><tspan class="t1ai-it">V</tspan> / <tspan class="t1ai-it">V</tspan><tspan dy="4" style="font-size:12px">0</tspan><tspan dy="-4">​</tspan></text>
   <text x="60.0" y="24.0" class="t1ai-fink t1ai-halo" style="font-size:15px" text-anchor="middle"><tspan class="t1ai-it">p</tspan> / <tspan class="t1ai-it">p</tspan><tspan dy="4" style="font-size:12px">0</tspan><tspan dy="-4">​</tspan></text>
+  <text x="446.0" y="48.0" class="t1ai-fmuted t1ai-halo" style="font-size:14px" text-anchor="end">단원자 이상 기체</text>
 </svg>
