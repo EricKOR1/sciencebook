@@ -45,7 +45,8 @@ Sims.register('mj-stripe-anomaly-fit', {
       if (st.ago < 0.005) sT.set(0); play = true; bP.textContent = '멈추기 ❚❚'; loop.play();
     }
     function stop() { play = false; bP.textContent = '시간 재생 ▶'; loop.pause(); }
-    var loop = api.loop(function (dt) { if (!play || !(dt > 0)) return; sT.set(Math.min(T0, T0 - st.ago + dt * 0.35)); if (st.ago < 0.005) stop(); }); loop.pause();
+    var acc = null; /* 슬라이더 눈금(0.01)보다 작은 걸음이 반올림으로 사라지지 않게 따로 쌓는다 */
+    var loop = api.loop(function (dt) { if (!play || !(dt > 0)) { acc = null; return; } var el = T0 - st.ago; if (acc === null || Math.abs(acc - el) > 0.02) acc = el; acc = Math.min(T0, acc + dt * 0.35); sT.set(acc); if (acc >= T0 - 1e-6) stop(); }); loop.pause();
     function sg(v, n) { var s = Math.abs(v).toFixed(n); return +s === 0 ? '0' : (v > 0 ? '+' : '−') + s; }
     function draw() {
       if (!cv || !bE) return;

@@ -33,10 +33,13 @@ Sims.register('u-seafloor-spreading', {
       state.play = true; pb.textContent = '멈추기 ❚❚'; loop.play();
     }
     function stop() { state.play = false; pb.textContent = '확장 재생 ▶'; loop.pause(); }
+    var acc = null; /* 슬라이더 눈금(0.01)보다 작은 걸음이 반올림으로 사라지지 않게 따로 쌓는다 */
     var loop = api.loop(function (dt) {
-      if (!state.play) return;
-      ts.set(Math.min(TMAX, state.el + dt * 0.45));
-      if (state.el >= TMAX - 1e-6) stop();
+      if (!state.play || !(dt > 0)) { acc = null; return; }
+      if (acc === null || Math.abs(acc - state.el) > 0.02) acc = state.el;
+      acc = Math.min(TMAX, acc + dt * 0.45);
+      ts.set(acc);
+      if (acc >= TMAX - 1e-6) stop();
     });
     loop.pause();
 
