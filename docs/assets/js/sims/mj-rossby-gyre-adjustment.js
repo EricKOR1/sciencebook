@@ -7,7 +7,7 @@ Sims.register('mj-rossby-gyre-adjustment', {
     '단순화: 본문의 선형 식 그대로이며, 폭 10 000 km 에 걸쳐 에크만 펌핑이 고르고 아래층은 멈추어 있다고 둔다. 해면의 높이는 수온 약층이 깊어진 양의 0.003 배이다(밀도 차의 비 0.003). 위층 두께의 변화가 크면 이 식은 실제와 멀어진다. 적도 부근에서는 이 식을 쓸 수 없어 위도 10° 안쪽은 제외한다. 원리를 보는 모형이며 예보·판단에 쓰지 않는다.',
   init: function (api) {
     var ID = 'mj-rossby-gyre-adjustment', W = 1e7, YR = 3.156e7, R = 0.003, G = 9.81, TM = 40;
-    var st = { lat: 30, c1: 2.1, w: -20.25, t: 5, d: 5000, north: true }, run = false, self = false;
+    var st = { lat: 30, c1: 2.1, w: -20.25, t: 5, d: 5000, north: true }, run = false, self = false, clock = st.t;   // clock: 슬라이더 눈금(0.1년)에 반올림되지 않은 시각
     function calc() {
       var p = st.lat * Math.PI / 180, f = 2 * 7.292e-5 * Math.sin(p) * (st.north ? 1 : -1), b = 2 * 7.292e-5 * Math.cos(p) / 6.371e6, L = st.c1 / Math.abs(f), c = b * L * L;
       return { f: f, b: b, L: L, c: c, v: G / f * R * (st.w / YR) / c, h1: st.c1 * st.c1 / (G * R) };
@@ -15,12 +15,12 @@ Sims.register('mj-rossby-gyre-adjustment', {
     function hp(d, t, c) { return -st.w * Math.min(t, d / c / YR); }           // m, d: m, t: 년
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.75 : 0.86; }, label: '해면 높이의 동서 단면, 시간–경도 도표, 수온 약층 깊이 변화의 동서 단면.' }), ctx = cv.ctx;
     var oL = api.readout('로스비 변형 반지름 '), oC = api.readout('긴 로스비파 '), oW = api.readout('폭 10 000 km 를 건너는 시간 '), oA = api.readout('관측점에 이르는 시간 '), oH = api.readout('관측점의 수온 약층 변화 '), oE = api.readout('관측점의 해면 '), oV = api.readout('지나간 곳의 위층 남북 지형류 ');
-    function sl(k, lab, a, b, s, f) { return api.slider({ id: ID + '-' + k, label: lab, min: a, max: b, step: s, value: st[k], format: f, onInput: function (v) { st[k] = v; if (k === 't' && !self && run) toggle(); draw(); } }); }
+    function sl(k, lab, a, b, s, f) { return api.slider({ id: ID + '-' + k, label: lab, min: a, max: b, step: s, value: st[k], format: f, onInput: function (v) { st[k] = v; if (k === 't' && !self) { clock = v; if (run) toggle(); } draw(); } }); }
     var sg = function (v, n) { return (v < 0 ? '−' : '') + Math.abs(v).toFixed(n); };
     sl('lat', '위도', 10, 45, 1, function (v) { return v + '°'; }); sl('c1', '내부 중력파의 속력', 1.5, 3.0, 0.1, function (v) { return v.toFixed(1) + ' m/s'; });
     sl('w', '에크만 펌핑(위가 양)', -60, 60, 0.25, function (v) { return sg(v, 2) + ' m/년' + (v < 0 ? ' (누름)' : v > 0 ? ' (끌어올림)' : ''); });
     var sT = sl('t', '바람이 바뀐 뒤의 시간', 0, TM, 0.1, function (v) { return v.toFixed(1) + '년'; }); sl('d', '관측점(동해안에서 서쪽으로)', 0, 10000, 100, function (v) { return v + ' km'; });
-    var g = api.group(), bP = api.button('시간 보내기', function () { if (!run && st.t >= TM) { self = true; sT.set(0); self = false; } toggle(); }, { primary: true, parent: g });
+    var g = api.group(), bP = api.button('시간 보내기', function () { if (!run && st.t >= TM) { clock = 0; self = true; sT.set(0); self = false; } toggle(); }, { primary: true, parent: g });
     api.button('처음으로', function () { if (run) toggle(); sT.set(0); }, { parent: g });
     var bH = api.button('반구: 북반구', function () { st.north = !st.north; bH.textContent = '반구: ' + (st.north ? '북반구' : '남반구'); draw(); }, { parent: g });
     function toggle() { run = !run; bP.textContent = run ? '멈춤' : '시간 보내기'; if (run) loop.play(); else loop.pause(); }
@@ -70,7 +70,7 @@ Sims.register('mj-rossby-gyre-adjustment', {
       oV.set(st.w ? nm + ' (' + eq + ') ' + (Math.abs(c.v) * 100).toFixed(1) + ' cm/s' : '0'); warn.textContent = -Math.min(0, P[0][1]) > c.h1 ? '⚠ 위층이 평균 두께(약 ' + c.h1.toFixed(0) + ' m)보다 더 얕아져야 하는 값이다. 이 선형 식을 쓸 수 있는 범위를 벗어났다.' : P[0][1] > c.h1 ? '⚠ 서쪽에서 위층의 변화가 평균 두께(약 ' + c.h1.toFixed(0) + ' m)보다 커졌다. 변위가 작다고 본 선형 식의 범위를 넘으므로 값은 크기의 어림으로만 읽는다.' : '바닥은 평평하고 아래층은 멈추어 있다고 둔다. 적도 부근(위도 10° 안쪽)은 제외한다.';
     }
     var warn = api.el('p', 'sim-hint', ''); api.stage.appendChild(warn);
-    var loop = api.loop(function (dt) { if (!run || !(dt > 0)) return; self = true; sT.set(Math.min(TM, st.t + dt * 2)); self = false; if (st.t >= TM) toggle(); });
+    var loop = api.loop(function (dt) { if (!run || !(dt > 0)) return; clock = Math.min(TM, clock + dt * 2); self = true; sT.set(clock); self = false; if (st.t >= TM) toggle(); });
     loop.pause(); api.onResize(draw); draw();
   }
 });

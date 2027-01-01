@@ -57,12 +57,12 @@ Sims.register('mj-mixed-layer-cool-stir', {
         tx(title, f.x, f.y - 15, t.figInk, 'left', true, small ? 12 : 13); tx(xl, f.x + pw / 2, f.y + ph + 32, t.figInk, 'center', false, 12);
         if (ok || hot) { var yb = Y(hh) + 12 > f.y + ph - (o.mode < 0 ? 48 : 6) ? Y(hh) - 11 : Y(hh) + 12; if (k === 0) tx('혼합층의 바닥', f.x + pw - 6, yb, t.figBlue, 'right', false, 11); }
         if (k === 0) { var ly = o.mode > 0 ? f.y + 14 : f.y + ph - 34; tx('파선: 처음', f.x + (o.mode > 0 ? 6 : pw - 6), ly, t.figInk, o.mode > 0 ? 'left' : 'right', false, 11); tx('실선: 지금', f.x + (o.mode > 0 ? 6 : pw - 6), ly + 16, t.figRed, o.mode > 0 ? 'left' : 'right', false, 11); }
-        if (!ok && k === 0) tx(o.mode === 0 ? '부력의 출입이 비긴다' : big ? '400 m 넘게 저어진다' : hot ? (o.dT > 0 ? '너무 데워져 범위 밖' : '너무 식어 범위 밖') : st.t === 0 ? '' : '1 m 보다 얕다', f.x + pw / 2, f.y + 22, t.figRed, 'center', true, 12);
+        if (!ok && k === 0) tx(o.mode === 0 ? '부력의 출입이 비긴다' : big ? '400 m 넘게 저어진다' : hot ? (o.dT > 0 ? '너무 데워져 범위 밖' : '너무 식어 범위 밖') : st.t === 0 ? '' : '1 m 보다 얕다', f.x + pw / 2, f.y + (hot ? ph * 0.6 : 22), t.figRed, 'center', true, 12);
       }
       prof(0, '깊이(m)와 수온', '처음 해면에서의 수온 차 (℃)', T0, dsT);
       prof(1, small ? '깊이(m)와 밀도' : '깊이(m)와 밀도', '처음 해면에서의 밀도 차 (kg/m³)', function (d) { return rhoT(T0(d), 0); }, rhoT(dsT, o.dS || 0));
       /* 부력 막대 */
-      var f = frame(2), x0 = small ? f.x : w - 14 - bw, vals = [o.bh * 1e8, o.bs * 1e8, o.b * 1e8], m = nice(Math.max.apply(null, vals.map(Math.abs)) * 1.25, [1, 2, 5, 10, 20, 40, 60]), Yb = function (v) { return f.y + ph / 2 - v / m * ph / 2; };
+      var f = frame(2), x0 = small ? f.x : w - 14 - bw, vals = [o.bh * 1e8, o.bs * 1e8, o.b * 1e8], m = nice(Math.max.apply(null, vals.map(Math.abs)) * 1.45, [1, 2, 5, 10, 20, 40, 60]), Yb = function (v) { return f.y + ph / 2 - v / m * ph / 2; };
       [-1, -0.5, 0, 0.5, 1].forEach(function (q) { ln([[x0, Yb(q * m)], [x0 + bw, Yb(q * m)]], q ? t.figLine : t.figInk, q ? 0.6 : 1.6); tx(sg(q * m, q * m % 1 ? 1 : 0), x0 - 5, Yb(q * m), t.figInk, 'right', false, 11); });
       ['열 항', '소금 항', '합 B₀'].forEach(function (s, i) {
         var cx = x0 + bw * (i + 0.5) / 3, b = bw * 0.19, v = vals[i]; ctx.fillStyle = [t.figAmber, t.figTeal, t.figBlue][i]; ctx.fillRect(cx - b / 2, Math.min(Yb(0), Yb(v)), b, Math.abs(Yb(v) - Yb(0))); ctx.strokeStyle = t.figInk; ctx.lineWidth = 1.2; ctx.strokeRect(cx - b / 2, Math.min(Yb(0), Yb(v)), b, Math.abs(Yb(v) - Yb(0)));
