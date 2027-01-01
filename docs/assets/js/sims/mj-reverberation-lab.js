@@ -1,7 +1,7 @@
 /* 천문·천체물리학 10: 반향 측량 — 기체 고리의 지연, 광도곡선의 어긋남, 비리얼 인자 */
 Sims.register('mj-reverberation-lab', {
   title: '반향 측량 실험실 — 메아리의 시간으로 블랙홀의 무게 재기',
-  caption: '재생을 누르면 중심의 빛이 밝아진 소식이 고리에 닿고(파선 원), 관측자에게는 가까운 쪽 기체부터 차례로 밝아지는 것이 보인다(굵은 곡선). 반지름을 바꾸면 지연이, 기울기를 바꾸면 지연의 범위와 선의 너비가 바뀐다. 지연이 같은 점들은 공간에서 회전 포물면을 이룬다 — 옆에서 본 단면에서는 포물선, 고리의 면에서는 타원으로 보인다. 모형의 가정: 넓은 선 영역은 얇은 고리 하나이고 기체는 원 궤도를 돌며, 받은 빛에 비례하는 선을 곧바로 사방에 고르게 낸다. 실제 영역은 두껍고 궤도도 섞여 있어 선의 너비와 질량의 관계가 이처럼 깔끔하지 않다. 불규칙한 변광에서는 지켜본 기간이 지연의 몇 배뿐이라 상호 상관의 답이 참값에서 조금 벗어난다.',
+  caption: '재생을 누르면 중심의 빛이 밝아진 소식이 고리로 퍼지고(파선 원), 관측자에게는 가까운 쪽 기체부터 차례로 밝아지는 것이 보인다(굵은 곡선). 두 선은 시계가 다르다 — 파선은 중심에서 섬광이 난 뒤, 굵은 곡선은 관측자가 그 섬광을 본 뒤 같은 시간이 흘렀을 때이다. 가까운 쪽의 메아리는 섬광을 바짝 뒤따라오므로 굵은 곡선이 파선보다 앞서 나간다. 반지름을 바꾸면 지연이, 기울기를 바꾸면 지연의 범위와 선의 너비가 바뀐다. 지연이 같은 점들은 공간에서 회전 포물면을 이룬다 — 옆에서 본 단면에서는 포물선, 고리의 면에서는 타원으로 보인다. 모형의 가정: 넓은 선 영역은 얇은 고리 하나이고 기체는 원 궤도를 돌며, 받은 빛에 비례하는 선을 곧바로 사방에 고르게 낸다. 실제 영역은 두껍고 궤도도 섞여 있어 선의 너비와 질량의 관계가 이처럼 깔끔하지 않다. 섬광 하나이고 기울기가 크면 상관 계수의 봉우리가 둘로 갈라진다. 고리를 따라 지연이 가장 천천히 바뀌는 곳이 가장 가까운 쪽과 가장 먼 쪽이어서, 그 두 지연에 빛이 몰리기 때문이다. 그래서 봉우리 하나가 아니라 무게중심을 읽는다. 불규칙한 변광에서는 지켜본 기간이 한정되고 느린 변화가 섞여 답이 참값에서 벗어난다 — 대개 몇 %, 기울기가 크면 1할을 넘기도 한다.',
   init: function (api) {
     var G = 4.30e-3, LD = 8.39e-4, NP = 180, NL = 320;   // pc (km/s)² / M⊙, 1광일(pc)
     var st = { R: 40, M: 3e7, i: 40, irr: false, side: false, T: 0 };
@@ -32,6 +32,7 @@ Sims.register('mj-reverberation-lab', {
       }
       // 봉우리의 무게중심: 가장 큰 값의 80 %(섬광은 두 봉우리를 함께 담도록 50 %)를 넘는 부분의 평균
       var w = 0, wl = 0; D.cc.forEach(function (c, i) { var e = c - (st.irr ? 0.8 : 0.5) * peak; if (e > 0) { if (st.irr) e = c; w += e; wl += e * D.lag[i]; } }); D.cen = wl / w; D.peak = peak;
+      D.split = !st.irr && D.cc.filter(function (c, i) { return i && i < NL && c > 0.5 * peak && c > D.cc[i - 1] && c >= D.cc[i + 1]; }).length > 1;
     }
     function fwhm() { return 2 * Math.sqrt(G * st.M / (st.R * LD)) * Math.sin(st.i * Math.PI / 180); }
     function mvir() { var v = fwhm(); return 1.1 * st.R * LD * v * v / G; }
@@ -73,7 +74,7 @@ Sims.register('mj-reverberation-lab', {
       var Cc = nar ? { x: 34, y: h * 0.795, w: w - 44, h: h * 0.145 } : { x: B.x, y: h * 0.63, w: B.w, h: h * 0.27 };
       scene(T, A); curves(T, B); ccf(T, Cc);
       var s = D.s, v = fwhm(), q = mvir() / st.M;
-      rL.set(st.R + '일'); rG.set((st.R * (1 - s)).toFixed(st.R < 20 ? 1 : 0) + '~' + (st.R * (1 + s)).toFixed(st.R < 20 ? 1 : 0) + '일'); rC.set(D.cen.toFixed(1) + '일');
+      rL.set(st.R + '일'); rG.set((st.R * (1 - s)).toFixed(st.R < 20 ? 1 : 0) + '~' + (st.R * (1 + s)).toFixed(st.R < 20 ? 1 : 0) + '일'); var off = Math.round((D.cen / st.R - 1) * 100); rC.set(D.cen.toFixed(1) + '일' + (st.irr ? (off ? '(참값' + (off > 0 ? '보다 ' + off + ' % 길다)' : '보다 ' + (-off) + ' % 짧다)') : '(참값과 거의 같다)') : ''));
       rV.set((+v.toPrecision(3)).toLocaleString('en-US').replace(/,/g, ' ') + ' km/s'); rM.set(sci(mvir()) + ' M⊙'); rQ.set(q >= 0.995 ? q.toFixed(2) + '배' : q.toFixed(2) + '배(' + (1 / q).toFixed(1) + '분의 1)');
     }
     function scene(T, r) {
@@ -104,7 +105,7 @@ Sims.register('mj-reverberation-lab', {
       var bl = st.R >= 40 ? 20 : st.R >= 15 ? 10 : 2; seg(r.x + 12, r.y + r.h - 14, r.x + 12 + bl * k, r.y + r.h - 14, T.figInk, 2.5); txt(T, bl + '광일', r.x + 12, r.y + r.h - 22, { h: 1 });
       ctx.restore();
       txt(T, st.side ? '옆에서 본 단면(시선과 고리의 축을 담은 면)' : '고리를 그 면에 수직으로 내려다본 모습', r.x + 2, 14, { b: 1 });
-      txt(T, st.irr ? '파선 — 가장 밝던 때의 빛이 지금 닿은 곳' : '파선 — 중심의 빛이 지금 닿은 곳', r.x + r.w - 8, r.y + r.h - 28, { a: 'right', z: 11, h: 1 }); txt(T, '굵은 선 — 관측자가 지금 그 메아리를 보는 곳', r.x + r.w - 8, r.y + r.h - 12, { a: 'right', z: 11, h: 1 });
+      txt(T, st.irr ? '파선 — 가장 밝던 때의 빛이 그 뒤 간 거리' : '파선 — 섬광의 빛이 그 뒤 간 거리', r.x + r.w - 8, r.y + r.h - 28, { a: 'right', z: 11, h: 1 }); txt(T, '굵은 선 — 관측자가 지금 그 메아리를 보는 곳', r.x + r.w - 8, r.y + r.h - 12, { a: 'right', z: 11, h: 1 });
     }
     function curves(T, r) {
       box(T, r); var X = function (t) { return r.x + (t - D.a) / (D.b - D.a) * r.w; }, mid = r.y + r.h * 0.5, hh = r.h * 0.5 - 20;
@@ -114,13 +115,14 @@ Sims.register('mj-reverberation-lab', {
       poly(P, T.figAmber, 1, [3, 3]); poly(Q, T.figTeal, 1, [3, 3]); poly(P.slice(0, m + 1), T.figAmber, 2.6); poly(Q.slice(0, m + 1), T.figTeal, 2.6);
       seg(X(st.T), r.y, X(st.T), r.y + r.h, T.figMuted, 1); seg(r.x, mid, r.x + r.w, mid, T.figLine, 1);
       txt(T, '연속 스펙트럼', r.x + r.w - 6, r.y + 13, { a: 'right', h: 1 }); txt(T, '방출선', r.x + r.w - 6, mid + 13, { a: 'right', h: 1 });
-      var L = D.b - D.a, step = L < 60 ? 10 : L < 130 ? 20 : L < 260 ? 50 : L < 520 ? 100 : 200; for (var q = Math.ceil(D.a / step) * step; q <= D.b; q += step) { seg(X(q), r.y + r.h, X(q), r.y + r.h + 4, T.figLine, 1); txt(T, String(q), X(q), r.y + r.h + 16, { a: 'center', z: 11, c: T.figMuted }); }
+      var L = D.b - D.a, step = L < 60 ? 10 : L < 130 ? 20 : L < 260 ? 50 : L < 520 ? 100 : 200; for (var q = Math.ceil(D.a / step) * step; q <= D.b; q += step) { seg(X(q), r.y + r.h, X(q), r.y + r.h + 4, T.figLine, 1); txt(T, String(q).replace('-', '−'), X(q), r.y + r.h + 16, { a: 'center', z: 11, c: T.figMuted }); }
       txt(T, '관측자의 시각 (일)', r.x + r.w / 2, r.y + r.h + 31, { a: 'center' }); txt(T, '광도곡선(각각 가장 큰 값에 맞춤)', r.x, r.y - 8, { b: 1 });
     }
     function ccf(T, r) {
       box(T, r); var l0 = D.lag[0], l1 = D.lag[NL], X = function (l) { return r.x + (l - l0) / (l1 - l0) * r.w; }, Y = function (c) { return r.y + r.h - (c + 0.6) / 1.75 * r.h; };
       ctx.save(); ctx.beginPath(); ctx.rect(r.x, r.y, r.w, r.h); ctx.clip(); seg(r.x, Y(0), r.x + r.w, Y(0), T.figLine, 1); seg(X(D.cen), r.y, X(D.cen), r.y + r.h, T.figInk, 1.5, [5, 4]);
       poly(D.lag.map(function (l, i) { return [X(l), Y(D.cc[i])]; }), T.figBlue, 2.4); ctx.restore();
+      if (D.split) { txt(T, '가까운 쪽', X(st.R * (1 - D.s)), Y(0) + 18, { a: 'center', z: 11, h: 1 }); txt(T, '먼 쪽', X(st.R * (1 + D.s)), Y(0) + 18, { a: 'center', z: 11, h: 1 }); }
       [0, 1].forEach(function (c) { txt(T, String(c), r.x - 6, Y(c) + 4, { a: 'right', z: 11, c: T.figMuted }); });
       var sp = l1 - l0, step = sp < 35 ? 5 : sp < 70 ? 10 : sp < 140 ? 20 : 50; for (var q = Math.ceil(l0 / step) * step; q <= l1; q += step) { seg(X(q), r.y + r.h, X(q), r.y + r.h + 4, T.figLine, 1); txt(T, String(q).replace('-', '−'), X(q), r.y + r.h + 16, { a: 'center', z: 11, c: T.figMuted }); }
       txt(T, '방출선을 당긴 시간 (일)', r.x + r.w / 2, r.y + r.h + 31, { a: 'center' }); txt(T, '상관 계수 — 세로 파선은 봉우리의 무게중심', r.x, r.y - 8, { b: 1 });

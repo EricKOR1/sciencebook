@@ -1,7 +1,7 @@
 /* 천문·천체물리학 10: 겉보기 초광속 운동과 도플러 쏠림 */
 Sims.register('mj-superluminal-jet', {
   title: '초광속 제트 — 제 빛을 뒤쫓는 덩이',
-  caption: '핵에서 두 덩이가 같은 속력으로 반대로 나간다. 재생을 누르면 덩이가 한 해마다 내는 빛의 파면이 퍼진다. 덩이가 관측자 쪽으로 빠르게 갈수록 오른쪽으로 가는 파면들이 촘촘해져, 여러 해 동안 나온 빛이 짧은 시간에 몰려 도착한다. 그래서 하늘에서는 빛보다 빠르게 움직인 것처럼 보인다. 각을 바꾸어 겉보기 속력이 가장 큰 곳을 찾고, 그때 한쪽 덩이가 어떻게 되는지 보자. 가정: 덩이는 일정한 속력으로 곧게 가고 두 덩이는 똑같으며, 우주의 팽창(적색 편이)은 넣지 않았다. 덩이의 크기는 밝기의 로그에 맞춘 표시일 뿐 실제 크기가 아니다.',
+  caption: '핵에서 두 덩이가 같은 속력으로 반대로 나간다. 재생을 누르면 덩이가 한 해마다 내는 빛의 파면이 퍼진다. 덩이가 관측자 쪽으로 빠르게 갈수록 오른쪽으로 가는 파면들이 촘촘해져, 여러 해 동안 나온 빛이 짧은 시간에 몰려 도착한다. 그래서 하늘에서는 빛보다 빠르게 움직인 것처럼 보인다. 각을 바꾸어 겉보기 속력이 가장 큰 곳을 찾고, 그때 한쪽 덩이가 어떻게 되는지 보자. 가정: 덩이는 일정한 속력으로 곧게 가고 두 덩이는 똑같으며, 우주의 팽창(적색 편이)은 넣지 않았다. 밝기 비는 꾸준히 이어진 제트의 식(지수 2 + α_ν)으로 셈한다. 홀로 떨어진 덩이라면 지수가 3 + α_ν 여서 두 쪽의 차이가 더 크다. 덩이의 크기는 이 밝기의 로그에 맞춘 표시일 뿐 실제 크기가 아니다.',
   init: function (api) {
     var st = { b: 0.92, th: 35, al: 0.5, t: 7 }, TM = 10;
     function rad(d) { return d * Math.PI / 180; }
@@ -9,7 +9,7 @@ Sims.register('mj-superluminal-jet', {
     function gam(b) { return 1 / Math.sqrt(1 - b * b); }
     function dop(b, d) { return 1 / (gam(b) * (1 - b * Math.cos(rad(d)))); }
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 2.05 : 0.8; }, label: '옆에서 본 제트와 파면, 관측자가 보는 하늘, 겉보기 속력 곡선' }), ctx = cv.ctx;
-    var rG = api.readout('로런츠 인자 Γ'), rA = api.readout('겉보기 속력 β_app'), rD = api.readout('도플러 인자 𝒟'), rI = api.readout('한 해 간격의 빛이 도착하는 간격'), rR = api.readout('밝기 비(덩이 1 / 덩이 2)');
+    var rG = api.readout('로런츠 인자 Γ'), rA = api.readout('겉보기 속력 β_app'), rD = api.readout('도플러 인자 𝒟'), rI = api.readout('한 해 간격의 빛이 도착하는 간격'), rR = api.readout('이어진 제트의 밝기 비(1 쪽 / 2 쪽)');
     function sig(v) { return v === 0 ? '0' : v >= 100 ? String(Math.round(v)) : v >= 10 ? v.toFixed(1) : v.toFixed(2); }
     function big(v) { if (v >= 1000 || v < 0.01) { var e = Math.floor(Math.log10(v)), m = v / Math.pow(10, e); if (m >= 9.95) { m = 1; e++; } return m.toFixed(1) + '×10' + String(e).replace(/./g, function (d) { return d === '-' ? '⁻' : '⁰¹²³⁴⁵⁶⁷⁸⁹'[+d]; }); } return sig(v); }
     api.slider({ id: 'mj-superluminal-jet-b', label: '덩이의 속력 β = v/c', min: 0.3, max: 0.995, step: 0.005, value: 0.92, format: function (v) { return v.toFixed(3); }, onInput: function (v) { st.b = v; draw(); } });
@@ -64,7 +64,7 @@ Sims.register('mj-superluminal-jet', {
       p = pos(1); if (horiz) txt(T, '1광년', p[0], cy + 34, { a: 'center', z: 11, h: 1 }); else txt(T, '1광년', cx + 26, p[1] + 4, { z: 11, h: 1 });
       var P1 = pos(a1 * f), P2 = pos(-a2 * f), O = pos(0); seg(O[0], O[1], P1[0], P1[1], T.figBlue, 1.5); seg(O[0], O[1], P2[0], P2[1], T.figRed, 1.5);
       disc(P2[0], P2[1], size(180 - st.th), T.figPanel, T.figRed, 2); disc(P1[0], P1[1], size(st.th), T.figBlue, T.figInk, 1.5); disc(O[0], O[1], 3.5, T.figInk, T.figPanel, 1);
-      if (f > 0.25) { if (horiz) { txt(T, '덩이 1', Math.min(P1[0], r.x + r.w - 22), cy - 24, { a: 'center', b: 1, h: 1 }); txt(T, '덩이 2', Math.min(P2[0], O[0] - 26), cy - 24, { a: 'center', b: 1, h: 1 }); } else { txt(T, '덩이 1', cx - 20, P1[1] + 4, { a: 'right', b: 1, h: 1 }); txt(T, '덩이 2', cx - 20, P2[1] + 4, { a: 'right', b: 1, h: 1 }); } }
+      if (f > 0.25) { if (horiz) { txt(T, '덩이 1', Math.max(O[0] + 26, Math.min(P1[0], r.x + r.w - 22)), cy - 24, { a: 'center', b: 1, h: 1 }); txt(T, '덩이 2', Math.min(P2[0], O[0] - 26), cy - 24, { a: 'center', b: 1, h: 1 }); } else { txt(T, '덩이 1', cx - 20, Math.min(P1[1], O[1] - 9) + 4, { a: 'right', b: 1, h: 1 }); txt(T, '덩이 2', cx - 20, Math.max(P2[1], O[1] + 9) + 4, { a: 'right', b: 1, h: 1 }); } }
       ctx.restore();
       txt(T, '관측자가 보는 하늘 — ' + f.toFixed(2) + '년 동안', r.x + 2, r.y - 8, { b: 1 }); txt(T, '파선 눈금 — 빛이 1년에 가는 거리', r.x + 8, r.y + r.h - 8, { z: 11, h: 1 });
     }
