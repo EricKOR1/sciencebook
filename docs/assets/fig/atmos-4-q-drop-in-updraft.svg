@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 320" class="fig-small" role="img" aria-labelledby="t-atmos-4-q-drop-in-updraft d-atmos-4-q-drop-in-updraft">
+<title id="t-atmos-4-q-drop-in-updraft">그림 대기과학 4-14 문제 12 의 상황</title>
+<desc id="d-atmos-4-q-drop-in-updraft">고른 상승 기류 속에서 구름 밑면을 떠나는 방울. 높이 z 는 밑면에서 위쪽으로 잰다. 상승 기류 w 는 위쪽, 공기에 대한 방울의 종단 속도 v 는 아래쪽이다. 화살표의 길이는 크기와 무관하다.</desc>
+<defs><marker id="atmos-4-q-drop-in-updraft-ar-ink" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 Z" style="fill:var(--fig-ink)"/></marker><marker id="atmos-4-q-drop-in-updraft-ar-red" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 Z" style="fill:var(--fig-red)"/></marker></defs>
+<rect x="20.0" y="20.0" width="420.0" height="210.0" rx="0" style="fill:var(--fig-soft-blue);stroke:none;stroke-width:0;fill-opacity:0.6"/>
+<line x1="20.0" y1="230.0" x2="440.0" y2="230.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2"/>
+<text x="430.0" y="250.0" text-anchor="end" style="font-size:13.5px;fill:var(--fig-ink)">구름 밑면 <tspan style="font-style:italic">z</tspan> = 0</text>
+<text x="430.0" y="42.0" text-anchor="end" style="font-size:13.5px;fill:var(--fig-ink);font-weight:600">구름</text>
+<line x1="56.0" y1="230.0" x2="56.0" y2="60.0" marker-end="url(#atmos-4-q-drop-in-updraft-ar-ink)" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6"/>
+<text x="66.0" y="70.0" text-anchor="start" style="font-size:15px;fill:var(--fig-ink)"><tspan style="font-style:italic">z</tspan></text>
+<line x1="110.0" y1="290.0" x2="110.0" y2="110.0" marker-end="url(#atmos-4-q-drop-in-updraft-ar-red)" style="fill:none;stroke:var(--fig-red);stroke-width:2.6"/>
+<line x1="150.0" y1="290.0" x2="150.0" y2="110.0" marker-end="url(#atmos-4-q-drop-in-updraft-ar-red)" style="fill:none;stroke:var(--fig-red);stroke-width:2.6"/>
+<text x="130.0" y="96.0" text-anchor="middle" style="font-size:13.5px;fill:var(--fig-red);font-weight:600;stroke:var(--fig-soft-blue);stroke-width:4px;stroke-linejoin:round;paint-order:stroke">상승 기류 <tspan style="font-style:italic">w</tspan> = 1.0 m/s</text>
+<circle cx="270.00" cy="230.00" r="11" style="fill:var(--fig-blue);stroke:var(--fig-ink);stroke-width:1.4"/>
+<line x1="270.0" y1="243.0" x2="270.0" y2="296.0" marker-end="url(#atmos-4-q-drop-in-updraft-ar-ink)" style="fill:none;stroke:var(--fig-ink);stroke-width:2.4"/>
+<text x="282.0" y="290.0" text-anchor="start" style="font-size:13.5px;fill:var(--fig-ink);stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round;paint-order:stroke"><tspan style="font-style:italic">v</tspan> (공기에 대한 종단 속도)</text>
+<text x="286.0" y="216.0" text-anchor="start" style="font-size:13.5px;fill:var(--fig-ink);stroke:var(--fig-soft-blue);stroke-width:4px;stroke-linejoin:round;paint-order:stroke"><tspan style="font-style:italic">a</tspan><tspan dy="4" style="font-size:75%">0</tspan><tspan dy="-4">​</tspan> = 50 µm</text>
+</svg>
