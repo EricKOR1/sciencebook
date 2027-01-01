@@ -399,7 +399,7 @@ $$
 |---|---|---|
 | 연속 방정식 | $\nabla\cdot\mathbf{J}=-\partial\rho/\partial t$ | $\nabla\cdot\mathbf{J}=0$ |
 | 닫힌 곡면을 빠져나가는 전류 | 안쪽 전하가 줄어드는 비율 | 0 (분기점 법칙) |
-| 예 | 움직이는 점전하 하나, 충전되는 축전기(⑤) | 닫힌 고리를 이루는 일정한 전류 |
+| 예 | 움직이는 점전하 하나, 충전되는 축전기(⑤) | 닫힌 고리를 이루며 흐르는 전류 |
 
 #### 예제 3 — 고르지 않은 전류 밀도와 도는 원판
 
@@ -716,7 +716,7 @@ $$
 | 하는 일 | 쓰는 식 | 얻는 것 |
 |---|---|---|
 | 1. 퍼텐셜의 자유를 확인한다 | $\nabla\times\nabla\lambda=0$ | $\mathbf{A}$ 와 $\mathbf{A}+\nabla\lambda$ 는 같은 $\mathbf{B}$ 를 준다 |
-| 2. 쿨롱 게이지를 고른다 | $\nabla^2\lambda=-\nabla\cdot\mathbf{A}_0$ | $\nabla\cdot\mathbf{A}=0$ |
+| 2. 쿨롱 게이지를 고른다($\mathbf{A}=\mathbf{A}_0+\nabla\lambda$) | $\nabla^2\lambda=-\nabla\cdot\mathbf{A}_0$ | $\nabla\cdot\mathbf{A}=0$ |
 | 3. 앙페르 법칙에 $\mathbf{B}=\nabla\times\mathbf{A}$ 를 넣는다 | 회전의 회전 항등식 | $\nabla^2\mathbf{A}=-\mu_0\mathbf{J}$ |
 | 4. 쿨롱 적분을 옮겨 쓴다(국소적인 전류) | $\rho/\varepsilon_0\to\mu_0\mathbf{J}$ | $\mathbf{A}$ 의 적분식 |
 | 5. 얻은 해를 점검한다 | 정상 전류 $\nabla'\cdot\mathbf{J}=0$ | $\nabla\cdot\mathbf{A}=0$, 회전은 비오–사바르 법칙 |
@@ -898,7 +898,7 @@ $$
 | 쌍극자 ($l=1$) | $1/r^2$ | 전기 쌍극자 모멘트 $\mathbf{p}$ | $\dfrac{\mu_0I}{4\pi r^2}\oint(\hat{\mathbf{r}}\cdot\mathbf{r}')\,d\mathbf{l}'$ |
 | 사중극자 ($l=2$) | $1/r^3$ | 사중극자 모멘트 | $\dfrac{\mu_0I}{4\pi r^3}\oint r'^2P_2(\cos\gamma)\,d\mathbf{l}'$ |
 
-홀극 항이 언제나 0인 것은 닫힌 고리를 한 바퀴 돌면 변위 벡터의 합이 0이기 때문이다. 이것은 $\nabla\cdot\mathbf{B}=0$ 의 다른 얼굴이다. 따라서 고리 전류의 장은 쌍극자 항이 앞선다.
+홀극 항이 언제나 0인 것은 닫힌 고리를 한 바퀴 돌면 변위 벡터의 합이 0이기 때문이다. 전체 전하 $Q$ 에 비례하는 전위의 홀극 항과 달리 자기 홀극 항이 사라지는 것은 $\nabla\cdot\mathbf{B}=0$ 의 다른 얼굴이다. 따라서 고리 전류의 장은 쌍극자 항이 앞선다.
 
 쌍극자 항의 적분을 정리하자. 스토크스 정리의 따름 정리 $\oint f\,d\mathbf{l}=\int d\mathbf{a}\times\nabla f$ (스토크스 정리를 $f\mathbf{c}$ 에 쓰면 $\nabla\times(f\mathbf{c})=\nabla f\times\mathbf{c}$ 이므로 $\mathbf{c}\cdot\oint f\,d\mathbf{l}=\mathbf{c}\cdot\int d\mathbf{a}\times\nabla f$ 이고, $\mathbf{c}$ 는 아무 상수 벡터)에 $f=\mathbf{c}\cdot\mathbf{r}'$ ($\mathbf{c}$ 는 상수 벡터, $\nabla'f=\mathbf{c}$)를 넣으면
 

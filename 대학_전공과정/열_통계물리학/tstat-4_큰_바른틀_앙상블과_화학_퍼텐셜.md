@@ -530,7 +530,7 @@ $$
 \mathcal{Z} = \sum_{N=0}^\infty\frac{(e^{\beta\mu}Z_1)^N}{N!} = \exp\!\left(e^{\beta\mu}Z_1\right), \qquad \ln\mathcal{Z} = e^{\beta\mu}Z_1
 $$
 
-$\mu$로 미분하면 $\langle N\rangle = e^{\beta\mu}Z_1$, 곧 $\mu = k_\mathrm{B}T\ln(\langle N\rangle/Z_1)$으로 ①의 결과가 다시 나온다. 그리고 $pV = k_\mathrm{B}T\ln\mathcal{Z} = \langle N\rangle k_\mathrm{B}T$, 이상 기체 법칙이다. 바른틀에서는 $\ln Z_1^N/N!$을 스털링 근사로 다루어야 했지만 큰 바른틀에서는 근사 없이 합이 닫힌다. 입자 수의 분포도 바로 나온다.
+$\mu$로 미분하면 $\langle N\rangle = e^{\beta\mu}Z_1$, 곧 $\mu = k_\mathrm{B}T\ln(\langle N\rangle/Z_1)$으로 ①의 결과가 다시 나온다. 그리고 $pV = k_\mathrm{B}T\ln\mathcal{Z} = \langle N\rangle k_\mathrm{B}T$, 이상 기체 법칙이다. 바른틀에서는 $\ln(Z_1^N/N!)$을 스털링 근사로 다루어야 했지만 큰 바른틀에서는 근사 없이 합이 닫힌다. 입자 수의 분포도 바로 나온다.
 
 $$
 P(N) = \frac{e^{\beta\mu N}Z_1^N/N!}{\mathcal{Z}} = \frac{\langle N\rangle^N}{N!}e^{-\langle N\rangle}
@@ -595,7 +595,7 @@ $$
 |---|---|---|---|
 | 이상 기체 | $\kappa_T = 1/p$ | 1 | 푸아송 분포(⑤)와 맞는다 |
 | 잘 눌리지 않는 액체 | 작다 | 1보다 훨씬 작다 | 같은 $\langle N\rangle$의 이상 기체보다 작다 |
-| 기체–액체 임계점 | $\kappa_T \to \infty$ | 한없이 커진다 | 밀도 요동이 거시적 크기로 자라 빛을 강하게 산란한다. 임계 단백광(critical opalescence)이라 하며 열·통계물리학 7에서 다룬다 |
+| 기체–액체 임계점 | $\kappa_T \to \infty$ | 한없이 커진다 | 밀도 요동이 거시적 크기로 자라 빛을 강하게 산란한다. 이 현상을 임계 단백광(critical opalescence)이라 하며 열·통계물리학 7에서 다룬다 |
 
 #### 예제 6 — 1 μm³의 공기와 물
 
@@ -657,7 +657,7 @@ $$
 | $p_0$의 인자 | 나타내는 것 | $p_0$에 미치는 영향 |
 |---|---|---|
 | $e^{\beta\varepsilon}$ ($\varepsilon < 0$) | 붙을 때의 에너지 이득 | 결합이 깊을수록 지수적으로 줄인다(잘 붙는다) |
-| $k_\mathrm{B}Tn_QZ_\mathrm{int}$ | 기체 쪽에 남아 있으면 누릴 상태의 수 | 키운다(결합을 방해한다) |
+| $k_\mathrm{B}Tn_QZ_\mathrm{int}$ | 기체 쪽에 남아 있으면 누릴 상태의 수 | 상태가 많을수록 키운다(결합을 방해한다) |
 | $1/Z_\mathrm{ads}$ | 붙은 분자가 자리 안에서 누릴 내부 상태 | $Z_\mathrm{ads}$가 클수록 줄인다(더 잘 붙는다) |
 
 자리들이 독립이므로 표면 전체의 큰 분배 함수는 곱 $\mathcal{Z} = \mathcal{Z}_\text{자리}^M$이고, 붙은 분자 수의 평균은 $Mf$, 분산은 $Mf(1 - f)$이다(실력 다지기 문제). 바른틀에서 같은 문제를 풀려면 '$M$개 자리에 정확히 $N$개'라는 조합 $\binom{M}{N}$을 다루어야 하지만, 큰 바른틀에서는 자리마다 인수분해된다. ⑥의 '계산하기 쉬운 앙상블을 고른다'의 첫 보기이다.

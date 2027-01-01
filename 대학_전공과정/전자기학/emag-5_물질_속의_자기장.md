@@ -250,7 +250,7 @@ $$
 | 양 | 식 | 언제 쓰는가 | 뜻 |
 |---|---|---|---|
 | 토크 | $\mathbf{N} = \mathbf{m}\times\mathbf{B}$ | 균일한 장 속의 모든 전류 고리(알짜 힘은 0) | $\mathbf{m}$ 을 $\mathbf{B}$ 쪽으로 돌리려 한다 |
-| 에너지 | $U = -\mathbf{m}\cdot\mathbf{B}$ | 크기가 일정한 $\mathbf{m}$ ($\theta = \pi/2$ 에서 $U = 0$) | $\mathbf{m}\parallel\mathbf{B}$ 일 때 가장 낮다 |
+| 에너지 | $U = -\mathbf{m}\cdot\mathbf{B}$ | 이미 있는 쌍극자($\theta = \pi/2$ 에서 $U = 0$). 장과 함께 0에서부터 자라는 쌍극자에는 쓰지 않는다(⑥) | $\mathbf{m}\parallel\mathbf{B}$ 일 때 가장 낮다 |
 | 힘 | $\mathbf{F} = \nabla(\mathbf{m}\cdot\mathbf{B})$ | 불균일한 장 속의 작은 고리($\mathbf{m}$ 은 상수로 놓고 미분) | $\mathbf{m}\parallel\mathbf{B}$ 이면 센 장 쪽으로 끌린다 |
 | 세차 각속도 | $\boldsymbol{\omega} = -\gamma\mathbf{B}$ | 각운동량을 가진 쌍극자($\mathbf{m} = \gamma\mathbf{L}$) | $\mathbf{L}$ 의 크기와 $\mathbf{B}$ 와의 각은 그대로이다 |
 
@@ -852,7 +852,7 @@ $$
 
 이다. 전자기학 3의 유전체 구 $\mathbf{E}_\text{안} = \dfrac{3}{\varepsilon_r+2}\mathbf{E}_0$ 와 비교하면 $\mathbf{H}_\text{안}$ 이 $\mathbf{E}_\text{안}$ 의 자리에 있다($\mathbf{H}_\text{안} = \dfrac{3}{\mu_r+2}\mathbf{H}_0$).
 
-**극한 점검** 비투자율이 세 극한값일 때 $\mathbf{B}_\text{안}$ 은 다음과 같다.
+**극한 점검** 비투자율에 따라 $\mathbf{B}_\text{안}$ 은 다음과 같다.
 
 | 극한 | $\mathbf{B}_\text{안}$ | 뜻 |
 |---|---|---|
@@ -907,7 +907,7 @@ $$
 | 고리의 넓이 $\oint H\,dB$ | 한 주기에 단위 부피당 열로 잃는 에너지 | 철심의 이력 손실 |
 | 기울기 $dB/dH$ | 미분 투자율 | 작은 신호에 대한 응답 |
 
-마지막 줄의 손실 식은 코일이 철심을 자기화하는 데 한 일 $dW = \mathbf{H}\cdot d\mathbf{B}$ (단위 부피당)에서 나온다. 이 관계는 패러데이 법칙이 필요하므로 「전자기 유도와 맥스웰 방정식」에서 유도한다. 강자성체의 '투자율' $\mu = B/H$ 는 상수가 아니라 $H$ 와 이력에 따라 수백에서 수십만까지 변하는 값이다.
+고리의 넓이 줄의 손실 식은 코일이 철심을 자기화하는 데 한 일 $dW = \mathbf{H}\cdot d\mathbf{B}$ (단위 부피당)에서 나온다. 이 관계는 패러데이 법칙이 필요하므로 「전자기 유도와 맥스웰 방정식」에서 유도한다. 강자성체의 '투자율' $\mu = B/H$ 는 상수가 아니라 $H$ 와 이력에 따라 수백에서 수십만까지 변하는 값이다.
 
 | 구분 | 연자성 재료(soft) | 경자성 재료(hard) |
 |---|---|---|
