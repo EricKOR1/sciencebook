@@ -64,7 +64,7 @@
       function orbits(T, r, toXY, isSky) {
         var fb = T.fontBody, cx = r.x + r.s / 2, cy = r.y + 22 + r.s / 2, a1 = 1 / (1 + st.q), a2 = st.q / (1 + st.q);
         ctx.fillStyle = T.figPanel; ctx.strokeStyle = T.figLine; ctx.lineWidth = 1; ctx.fillRect(r.x + 1, r.y + 22, r.s - 2, r.s); ctx.strokeRect(r.x + 1, r.y + 22, r.s - 2, r.s);
-        var S = r.s / 2 * 0.84 / (Math.max(a1, a2) * (1 + 0.8));
+        var S = r.s / 2 * 0.8 / (Math.max(a1, a2) * (1 + st.e));
         function P(star, f) { var p = plane(f, st.e, st.w + (star === 2 ? 180 : 0), star === 2 ? a2 : a1), q = toXY(p); return [cx + q[0] * S, cy - q[1] * S]; }
         [[1, T.figBlue, []], [2, T.figRed, [6, 4]]].forEach(function (o) {
           ctx.strokeStyle = o[1]; ctx.lineWidth = 1.8; ctx.setLineDash(o[2]); ctx.beginPath();
@@ -87,7 +87,7 @@
           text('× 질량 중심', bx - 2, r.y + 37, T.figMuted, 'left', '11px ' + fb);
         } else {
           if (st.i > 0) { arrow(r.x + 16, by - 32, r.x + 16, by - 8, T.figAccent, 2); text('관측자 쪽', r.x + 26, by - 10, T.figAccent, 'left', '11px ' + fb); }
-          else text('관측자는 지면에 수직', bx, by - 10, T.figAccent, 'left', '11px ' + fb);
+          else text('시선이 이 면에 수직', bx, by - 10, T.figAccent, 'left', '11px ' + fb);
           text('○ 별 1 의 근점', bx - 2, r.y + 37, T.figMuted, 'left', '11px ' + fb);
           // 공전 방향(반시계)
           ctx.strokeStyle = T.figMuted; ctx.lineWidth = 1.4; ctx.beginPath(); var R = r.s * 0.46; ctx.arc(cx, cy, R, -0.95, -0.72); ctx.stroke();

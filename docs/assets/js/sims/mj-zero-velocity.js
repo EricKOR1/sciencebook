@@ -68,8 +68,8 @@
       }
       function advanceTo(t) {
         var last = trail[trail.length - 1];
-        advance(S, st.b, t, function (Q) { if (Math.hypot(Q.s[0] - last[0], Q.s[1] - last[1]) > 0.008 || Q.end) { last = [Q.s[0], Q.s[1], Q.t]; trail.push(last); } });
-        if (trail.length > 30000) trail.splice(1, trail.length - 30000);
+        advance(S, st.b, t, function (Q) { if (Math.hypot(Q.s[0] - last[0], Q.s[1] - last[1]) > (st.L4 && S.far < 0.4 ? 0.002 : 0.008) || Q.end) { last = [Q.s[0], Q.s[1], Q.t]; trail.push(last); } });
+        if (trail.length > 30000) trail.splice(0, trail.length - 30000);
       }
       // 영속도 곡선(사각 격자 위의 선형 보간)과 빗금
       function contour(c) {
@@ -114,13 +114,21 @@
         lab('M₁', X(-b), Y(0) + 21); lab('M₂', X(1 - b), Y(0) + 20);
         LP.forEach(function (p, i) { ctx.beginPath(); ctx.arc(X(p[0]), Y(p[1]), 3, 0, TAU); ctx.fillStyle = T.figInk; ctx.fill(); lab('L' + '₁₂₃₄₅'[i], X(p[0]) + [0, 4, -4, 0, 0][i], Y(p[1]) + (i === 4 ? 17 : -8), ['center', 'left', 'right', 'center', 'center'][i]); });
         // 출발점과 속도
-        if (S.t === 0 || trail.length < 4000) {
+        {
           var a = st.dir * Math.PI / 180, px = X(st.x), py = Y(st.y), ln = st.v * r.s * 0.11;
           if (st.v > 0) { var ex = px + ln * Math.cos(a), ey = py - ln * Math.sin(a), an = Math.atan2(ey - py, ex - px); ctx.strokeStyle = ctx.fillStyle = T.figGreen; ctx.lineWidth = 2.2; ctx.beginPath(); ctx.moveTo(px, py); ctx.lineTo(ex, ey); ctx.stroke(); ctx.beginPath(); ctx.moveTo(ex + 7 * Math.cos(an), ey + 7 * Math.sin(an)); ctx.lineTo(ex - 5 * Math.cos(an - 0.9), ey - 5 * Math.sin(an - 0.9)); ctx.lineTo(ex - 5 * Math.cos(an + 0.9), ey - 5 * Math.sin(an + 0.9)); ctx.closePath(); ctx.fill(); }
           ctx.beginPath(); ctx.arc(px, py, 7, 0, TAU); ctx.strokeStyle = T.figGreen; ctx.lineWidth = 2.4; ctx.stroke();
         }
         dot(X(S.s[0]), Y(S.s[1]), 4, T.figBlue, T);
         ctx.restore(); ctx.strokeStyle = T.figLine; ctx.lineWidth = 1; ctx.strokeRect(r.x, r.y, r.s, r.s);
+        // L₄ 둘레 확대(가까이 머무는 동안만)
+        if (st.L4 && S.far < 0.4) {
+          var hw = S.far < 0.12 ? 0.13 : 0.42, bs = r.s * 0.3, bx = r.x + 6, by = r.y + r.s - bs - 6, ZX = function (v) { return bx + bs / 2 + (v - LP[3][0]) / hw * bs / 2; }, ZY = function (v) { return by + bs / 2 - (v - LP[3][1]) / hw * bs / 2; };
+          ctx.fillStyle = T.figPaper; ctx.fillRect(bx, by, bs, bs); ctx.save(); ctx.beginPath(); ctx.rect(bx, by, bs, bs); ctx.clip();
+          ctx.strokeStyle = T.figBlue; ctx.lineWidth = 0.9; ctx.beginPath(); trail.forEach(function (p, i) { if (i) ctx.lineTo(ZX(p[0]), ZY(p[1])); else ctx.moveTo(ZX(p[0]), ZY(p[1])); }); ctx.stroke();
+          ctx.beginPath(); ctx.arc(ZX(LP[3][0]), ZY(LP[3][1]), 3, 0, TAU); ctx.fillStyle = T.figInk; ctx.fill(); dot(ZX(S.s[0]), ZY(S.s[1]), 3.5, T.figBlue, T); ctx.restore();
+          ctx.strokeStyle = T.figInk; ctx.strokeRect(bx, by, bs, bs); lab('L₄ 둘레 확대(반 폭 ' + hw + ')', bx + 2, by - 6, 'left');
+        }
         // 관성 기준틀
         var q = L.n, IV = 1.75, cx = q.x + q.s / 2, cy = q.y + q.s / 2, k = q.s / 2 / IV, rot = function (x, y, t) { var c = Math.cos(t), s = Math.sin(t); return [cx + k * (x * c - y * s), cy - k * (x * s + y * c)]; };
         text('관성 기준틀(최근 3번 공전)', q.x, q.y - 8, T.figInk, 'left', '600 12.5px ' + fb);
@@ -137,7 +145,7 @@
         ctx.restore(); ctx.strokeStyle = T.figLine; ctx.strokeRect(q.x, q.y, q.s, q.s);
         ['빗금: 갈 수 없는 영역', '○ 와 화살표: 출발점과 속도', '공전: 반시계 방향', S.end ? '상태: ' + S.end : ''].forEach(function (s, n) { text(s, L.tx.x, L.tx.y + n * 19, n === 3 ? T.figRed : T.figMuted, 'left', (n === 3 ? '600 ' : '') + '12px ' + fb); });
         var ph = LP.map(function (p) { return Phi(p[0], p[1], b); });
-        rC.set(sgn(S.c0, 3)); rE.set(S.t === 0 ? '–' : S.err < 1e-15 ? '0' : S.err.toExponential(0).replace('-', '−').replace(/e(.)(\d+)/, function (z, s, d) { return ' × 10^' + (s === '−' ? '−' : '') + d; }));
+        rC.set(sgn(S.c0, 3)); rE.set(S.t === 0 ? '–' : S.err < 1e-15 ? '0' : S.err.toExponential(0).replace(/e([-+])(\d+)/, function (z, m, d) { return ' × 10' + (m === '-' ? '⁻' : '') + d.replace(/\d/g, function (k) { return '⁰¹²³⁴⁵⁶⁷⁸⁹'[k]; }); }));
         rP.set(ph.slice(0, 4).map(function (v) { return sgn(v, 3); }).join(', '));
         var open = [0, 1, 2].filter(function (n) { return S.c0 > ph[n]; });
         rO.set(S.c0 > ph[3] ? '금지된 곳이 없다' : open.length ? '열린 곳 ' + open.map(function (n) { return 'L' + '₁₂₃'[n]; }).join(', ') : 'L₁ 도 닫힘');
