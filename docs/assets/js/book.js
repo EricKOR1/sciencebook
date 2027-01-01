@@ -5,6 +5,7 @@
 
   /* ───── 화면 테마 ───── */
   try { var saved = localStorage.getItem('sb-theme'); if (saved) root.setAttribute('data-theme', saved); } catch (e) { /* 저장소 없음 */ }
+  try { var savedSize = +localStorage.getItem('sb-size'); if (savedSize > 100 && savedSize <= 125) root.style.fontSize = savedSize + '%'; } catch (e) { /* 저장소 없음 */ }
   var themeListeners = [];
   function isDark() {
     var t = root.getAttribute('data-theme');
@@ -611,19 +612,54 @@
     var drawer = document.getElementById('drawer');
     // 서랍 목차만 움직인다(본문 위치는 건드리지 않는다)
     if (cur && drawer) drawer.scrollTop += cur.getBoundingClientRect().top - drawer.getBoundingClientRect().top - drawer.clientHeight / 2;
-    // 단원 흐름 사다리: 지금 읽는 위치 표시
+    // 단원 흐름 사다리: 지금 읽는 STEP 과 그 안의 소제목을 표시한다
+    var ladder = document.querySelector('.ladder');
     var links = [].slice.call(document.querySelectorAll('.ladder a'));
-    if (links.length && 'IntersectionObserver' in window) {
-      var map = {};
-      links.forEach(function (a) { map[a.getAttribute('href').slice(1)] = a.parentNode; });
-      var io = new IntersectionObserver(function (ents) {
-        ents.forEach(function (en) {
-          if (!en.isIntersecting) return;
-          links.forEach(function (a) { a.parentNode.classList.remove('active'); });
-          var li = map[en.target.id]; if (li) li.classList.add('active');
-        });
-      }, { rootMargin: '0px 0px -70% 0px' });
-      Object.keys(map).forEach(function (id) { var h = document.getElementById(id); if (h) io.observe(h); });
+    if (ladder && links.length) {
+      var marks = [];
+      links.forEach(function (a) {
+        var h = document.getElementById(a.getAttribute('href').slice(1));
+        if (h) marks.push({ h: h, li: a.parentNode, sub: !!a.closest('ol.sub') });
+      });
+      var lastTop = null, lastSub = null, ticking = false;
+      var spy = function () {
+        ticking = false;
+        var line = window.innerHeight * 0.3, top = null, sub = null;
+        for (var i = 0; i < marks.length; i++) {
+          if (marks[i].h.getBoundingClientRect().top > line) break;
+          if (marks[i].sub) sub = marks[i]; else { top = marks[i]; sub = null; }
+        }
+        if (top !== lastTop) {
+          if (lastTop) lastTop.li.classList.remove('active');
+          if (top) top.li.classList.add('active');
+          lastTop = top;
+        }
+        if (sub !== lastSub) {
+          if (lastSub) lastSub.li.classList.remove('here');
+          if (sub) { sub.li.classList.add('here'); if (sub.li.scrollIntoView && ladder.scrollHeight > ladder.clientHeight && !document.body.classList.contains('flow-open')) { var r = sub.li.getBoundingClientRect(), lr = ladder.getBoundingClientRect(); if (r.bottom > lr.bottom || r.top < lr.top) ladder.scrollTop += r.top - lr.top - ladder.clientHeight / 2; } }
+          lastSub = sub;
+        }
+      };
+      window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(spy); } }, { passive: true });
+      spy();
+      // 좁은 화면: 단원 흐름을 아래에서 올라오는 판으로 연다
+      var fb = document.createElement('button');
+      fb.className = 'flow-btn'; fb.type = 'button'; fb.setAttribute('aria-expanded', 'false'); fb.textContent = '이 단원 흐름';
+      document.body.appendChild(fb);
+      var setFlow = function (on) { document.body.classList.toggle('flow-open', on); fb.setAttribute('aria-expanded', on ? 'true' : 'false'); fb.textContent = on ? '닫기' : '이 단원 흐름'; };
+      fb.addEventListener('click', function () { setFlow(!document.body.classList.contains('flow-open')); });
+      ladder.addEventListener('click', function (e) { if (e.target.closest('a')) setFlow(false); });
+      document.addEventListener('click', function (e) { if (document.body.classList.contains('flow-open') && !e.target.closest('.ladder') && !e.target.closest('.flow-btn')) setFlow(false); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setFlow(false); });
+    }
+    // 글자 크기: 보통 → 크게 → 더 크게 (이 기기의 브라우저에만 저장)
+    var sb = document.getElementById('size-btn');
+    if (sb) {
+      var SIZES = [100, 112.5, 125], NAMES = ['보통', '크게', '더 크게'];
+      var si = 0; try { si = Math.max(0, SIZES.indexOf(+localStorage.getItem('sb-size'))); } catch (e) { /* 저장소 없음 */ }
+      var applySize = function () { root.style.fontSize = si ? SIZES[si] + '%' : ''; sb.textContent = '글자 ' + NAMES[si]; };
+      applySize();
+      sb.addEventListener('click', function () { si = (si + 1) % SIZES.length; applySize(); try { window.dispatchEvent(new Event('resize')); } catch (e) { /* 옛 브라우저 */ } try { localStorage.setItem('sb-size', String(SIZES[si])); } catch (e) { /* 저장소 없음 */ } });
     }
     // 목차에서 단원 이름으로 찾기
     var nf = document.getElementById('nav-filter');

@@ -262,7 +262,18 @@ async function convert(md, ctx) {
         const stars = level === 3 ? { 기본: 1, 응용: 2, '융합·서술형': 2, '실력 다지기': 2, 도전: 3 }[label] : 0;
         if (stars) label += `<span class="level" title="난이도"><span class="sr">난이도 ${stars}단계(3단계 중) </span>${'★'.repeat(stars)}<i>${'★'.repeat(3 - stars)}</i></span>`;
         const id = uniq(slug(step ? `step-${step[1]}` : stripEmoji(text)));
-        if (level === 2) toc.push({ id, text: stripEmoji(text), step: step ? +step[1] : 0 });
+        if (level === 2) toc.push({ id, text: stripEmoji(text), step: step ? +step[1] : 0, subs: [] });
+        // 소제목(디딤돌·사례·활동)과 예제: 번호는 배지로, ' — ' 뒤의 부제는 한 단계 낮춰 보여 준다
+        const plain = (h) => h.replace(/<[^>]+>/g, '').replace(/@@MATH\d+@@/g, '…').trim();
+        const circ = !cls && level === 3 ? label.match(/^([①-⑳])\s*(.+)$/) : null;
+        const sec = circ ? [0, '', String(circ[1].codePointAt(0) - 0x245f), circ[2]] : !cls && (level === 3 ? label.match(/^(디딤돌|사례|활동)\s*([0-9]+|[A-Z])[.:]?\s+(.+)$/) : level === 4 ? (label.match(/^(예제|디딤 예제|디딤돌 예제)(?:\s+(\d+))?(?:\s*[—–.:-]\s+|\s+|$)(.*)$/) || label.match(/^(유도)()(?:\s*[—–:]\s*(.+))?$/)) : null);
+        if (level === 3 && toc.length) toc[toc.length - 1].subs.push({ id, text: sec ? `${sec[1] === '디딤돌' || !sec[1] ? '' : sec[1] + ' '}${sec[2]}. ${plain(sec[3].split(' — ')[0])}` : plain(label.replace(/<span class="level".*$/, '')) });
+        if (sec) {
+          const [main, ...rest] = (sec[3] || '').split(' — ');
+          const kind = { '': 'k-core', 디딤돌: 'k-step', 사례: 'k-case', 활동: 'k-act', 유도: 'k-derive' }[sec[1]] || 'k-ex';
+          label = `<span class="sec-badge">${sec[1] || '개념'}${sec[2] ? ' ' + sec[2] : ''}</span>${main ? `<span class="h-text">${main}</span>` : ''}${rest.length ? `<span class="h-sub">${rest.join(' — ')}</span>` : ''}`;
+          cls = ` class="sec-h ${kind}"`;
+        }
         return `<h${level} id="${id}"${cls}>${label}</h${level}>\n`;
       },
       code(code, lang) {
@@ -290,7 +301,27 @@ async function convert(md, ctx) {
     },
   });
 
-  let html = marked.parse(md);
+  // 예제는 제목부터 '의미' 문단(없으면 다음 제목 앞)까지를 한 상자로 묶는다. 본문 설명과 풀이가 눈으로 구분되게 하려는 것이다.
+  const tokens = marked.lexer(md);
+  const grouped = [];
+  const htmlTok = (t) => ({ type: 'html', raw: t, text: t, block: true, pre: false });
+  let exOpen = -1, exDepth = 0, det = 0;
+  const closeEx = () => { if (exOpen < 0) return; if (det === exDepth) grouped.push(htmlTok('</section>\n')); else grouped[exOpen] = { type: 'space', raw: '\n' }; exOpen = -1; };
+  for (const tok of tokens) {
+    if (tok.type === 'html') det += (tok.raw.match(/<details[\s>]/g) || []).length - (tok.raw.match(/<\/details>/g) || []).length;
+    const isHead = tok.type === 'heading' && tok.depth <= 4;
+    if (isHead || tok.type === 'hr') closeEx();
+    if (isHead && tok.depth === 4 && /^(예제|디딤 예제|디딤돌 예제)(\s|$)/.test(tok.text)) { grouped.push(htmlTok('<section class="ex">\n')); exOpen = grouped.length - 1; exDepth = det; }
+    grouped.push(tok);
+    if (exOpen >= 0 && tok.type === 'paragraph' && det === exDepth && /^\*\*의미\*\*/.test(tok.text)) closeEx();
+  }
+  closeEx();
+  grouped.links = tokens.links;
+  let html = marked.parser(grouped);
+  // 줄머리의 이름표(풀이·의미·정답 …)와 문항 번호를 눈에 띄게 한다
+  html = html.replace(/<p><strong>(풀이|의미|정답|채점 포인트|예시 답안|모범 답안|목표|과정|준비물|결과 기록|점검|생각해 보기|가정|자료|해석|한계|원리|유도|설계|물음|결과|답)<\/strong>/g, (_, w) => `<p class="lead-p"><strong class="lead l-${{ 풀이: 'sol', 의미: 'mean', 정답: 'ans' }[w] || 'etc'}">${w}</strong>`)
+    .replace(/<p><strong>(Q?\d+)\.<\/strong>/g, '<p class="q-item"><strong class="q-no">$1</strong>')
+    .replace(/<p><strong>(\d+)\. \[([^\]<]+)\]<\/strong>/g, '<p class="q-item"><strong class="q-no">$1</strong><span class="q-kind">$2</span>');
   // 수식 복원
   html = html.replace(/@@MATH(\d+)@@/g, (_, i) => renderMath(math[+i]));
   // mermaid 복원 (문단으로 감싸진 경우 포함)
@@ -397,6 +428,7 @@ ${simTags}
 <header class="topbar">
   <button class="menu-btn" id="menu-btn" aria-controls="drawer" aria-expanded="false">목차</button>
   <a class="brand" href="index.html">${BOOK}</a>
+  <button class="theme-btn size-btn" id="size-btn" aria-label="글자 크기 바꾸기">글자 크기</button>
   <button class="theme-btn" id="theme-btn" aria-label="밝은 화면과 어두운 화면 바꾸기">화면</button>
   ${lesson ? '<div class="read-bar" id="read-bar" aria-hidden="true"><i></i></div>' : ''}
 </header>
@@ -414,7 +446,8 @@ ${body}
 function ladder(toc) {
   const items = toc.filter((t) => t.step || /단원 들어가기|탐구 활동|개념 확인 문제|한눈에 정리/.test(t.text));
   return `<nav class="ladder" aria-label="이 단원의 흐름"><p class="ladder-title">이 단원의 흐름</p><ol>${items.map((t) =>
-    `<li class="${t.step ? `s${t.step}` : 'extra'}"><a href="#${t.id}">${t.step ? `<b>STEP ${t.step}</b> ` : ''}${escapeHtml(t.text.replace(/^STEP \d\.\s*/, ''))}</a></li>`).join('')}</ol></nav>`;
+    `<li class="${t.step ? `s${t.step}` : 'extra'}"><a href="#${t.id}">${t.step ? `<b>STEP ${t.step}</b> ` : ''}${escapeHtml(t.text.replace(/^STEP \d\.\s*/, ''))}</a>${
+      t.subs && t.subs.length > 1 ? `<ol class="sub">${t.subs.map((x) => `<li><a href="#${x.id}">${escapeHtml(x.text)}</a></li>`).join('')}</ol>` : ''}</li>`).join('')}</ol></nav>`;
 }
 const where = (l) => l.part.short || l.part.name;
 const linkItem = (l) => `<li><a href="${l.out}"><span class="lp-where">${escapeHtml(where(l))}</span>${escapeHtml(l.title)}</a></li>`;
