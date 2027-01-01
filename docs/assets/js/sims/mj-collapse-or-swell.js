@@ -11,21 +11,22 @@ Sims.register('mj-collapse-or-swell', {
     function solve() {
       var M = st.m, R0 = st.r, c = c2(st.t), e = 3 * GM[st.g] - 3, tff = Math.PI / (2 * Math.SQRT2) * Math.sqrt(R0 * R0 * R0 / (G * M)), TM = 200 / UT;
       function acc(r) { return 5 * c / r * Math.pow(R0 / r, e) - G * M / (r * r); }
-      var r = R0, v = 0, t = 0, a = [[0, 1]], kind = acc(R0) < 0 ? 'fall' : 'swell', bounce = 0, tb = 0, end = TM, hit = false, n = 0, lastT = 0;
+      var r = R0, v = 0, t = 0, a = [[0, 1]], kind = acc(R0) < 0 ? 'fall' : 'swell', bounce = 0, tb = 0, end = TM, hit = false, turn = 0, tt = 0, n = 0, lastT = 0;
       while (t < TM && n++ < 400000) {
         var h = 0.01 * Math.min(r / Math.max(Math.abs(v), 1e-9), Math.sqrt(r / Math.max(Math.abs(acc(r)), 1e-12)), tff); if (t + h > TM) h = TM - t;
         var k1 = acc(r), r2 = r + h / 2 * v, v2 = v + h / 2 * k1, k2 = acc(r2), r3 = r + h / 2 * v2, v3 = v + h / 2 * k2, k3 = acc(r3), r4 = r + h * v3, v4 = v + h * k3, k4 = acc(r4);
         var rn = r + h / 6 * (v + 2 * v2 + 2 * v3 + v4), vn = v + h / 6 * (k1 + 2 * k2 + 2 * k3 + k4);
         if (kind === 'fall' && !bounce && v < 0 && vn >= 0) { bounce = rn / R0; tb = t + h; end = Math.min(TM, tb * 2.6); }
+        if (kind === 'swell' && !turn && v > 0 && vn <= 0) { turn = rn / R0; tt = t + h; }
         t += h; r = rn; v = vn;
         if (r <= 0.01 * R0) { a.push([t, 0.01]); hit = true; end = t; break; }
         if (t - lastT > tff / 400 || t >= TM) { a.push([t, r / R0]); lastT = t; }
         if (bounce && t > end) break;
         if (h <= 0) break;
       }
-      if (kind === 'swell') end = Math.min(TM, tff * 8);
+      if (kind === 'swell') { end = Math.min(TM, tff * 8); if (tt > end) turn = 0; }
       var max = 1; a.forEach(function (p) { if (p[0] <= end) max = Math.max(max, p[1]); });
-      sol = { a: a, tff: tff, end: end, max: max, kind: kind, bounce: bounce, tb: tb, hit: hit, c: c, e: e, mth: 5 * c * R0 / G, view: kind === 'fall' ? Math.max(end, tff) * 1.08 : end };
+      sol = { a: a, tff: tff, end: end, max: max, kind: kind, bounce: bounce, tb: tb, turn: turn, tt: tt, hit: hit, c: c, e: e, mth: 5 * c * R0 / G, view: kind === 'fall' ? Math.max(end, tff) * 1.08 : end };
     }
     function at(t) { var a = sol.a, i = 1; while (i < a.length - 1 && a[i][0] < t) i++; var p = a[i - 1], q = a[i], f = q[0] > p[0] ? (t - p[0]) / (q[0] - p[0]) : 0; return p[1] + (q[1] - p[1]) * Math.max(0, Math.min(1, f)); }
     function yr(t) { var v = t * UT; return v >= 100 ? v.toFixed(0) + '만 년' : v.toFixed(1) + '만 년'; }
@@ -73,8 +74,8 @@ Sims.register('mj-collapse-or-swell', {
       ctx.beginPath(); ctx.arc(X(t), Y(x), 5.5, 0, 7); ctx.fillStyle = T.figPanel; ctx.fill(); ctx.strokeStyle = T.figInk; ctx.lineWidth = 2.2; ctx.stroke();
       /* 숫자판 */
       var rho = 3 * st.m / (4 * Math.PI * R * R * R), cj = Math.sqrt(sol.c * Math.pow(1 / x, sol.e));
-      oK.set(sol.mth.toFixed(2) + ' M⊙'); oF.set(yr(sol.tff)); oJ.set((Math.PI / 6 * Math.pow(Math.PI, 1.5) * cj * cj * cj / (Math.pow(G, 1.5) * Math.sqrt(rho))).toPrecision(3) + ' M⊙'); oN.set(yr(t) + ', R/R₀ = ' + (x < 0.1 ? x.toFixed(3) : x.toFixed(2)));
-      oS.set(sol.kind === 'swell' ? '부푼다' : sol.hit ? '무너진다 — ' + yr(sol.end) + '에 1 %' : sol.bounce ? 'R/R₀ = ' + sol.bounce.toFixed(sol.bounce < 0.1 ? 3 : 2) + ' 에서 되튄다 (' + yr(sol.tb) + ')' : '오그라드는 중 (200만 년까지)');
+      oK.set(sol.mth.toFixed(2) + ' M⊙'); oF.set(yr(sol.tff)); var mj = Math.PI / 6 * Math.pow(Math.PI, 1.5) * cj * cj * cj / (Math.pow(G, 1.5) * Math.sqrt(rho)); oJ.set((mj >= 1000 ? String(Math.round(mj / 100) * 100) : mj.toPrecision(3)) + ' M⊙'); oN.set(yr(t) + ', R/R₀ = ' + (x < 0.1 ? x.toFixed(3) : x.toFixed(2)));
+      oS.set(sol.kind === 'swell' ? (sol.turn ? '부풀다가 R/R₀ = ' + sol.turn.toFixed(2) + ' 에서 돌아선다 (' + yr(sol.tt) + ')' : '부푼다') : sol.hit ? (GM[st.g] > 4 / 3 ? '1 % 까지 오그라든다 (' + yr(sol.end) + ') — 되튀는 자리는 더 안쪽' : '무너진다 — ' + yr(sol.end) + '에 1 %') : sol.bounce ? 'R/R₀ = ' + sol.bounce.toFixed(sol.bounce < 0.1 ? 3 : 2) + ' 에서 되튄다 (' + yr(sol.tb) + ')' : '오그라드는 중 (200만 년까지)');
     }
     api.onResize(draw); solve(); draw();
   },
