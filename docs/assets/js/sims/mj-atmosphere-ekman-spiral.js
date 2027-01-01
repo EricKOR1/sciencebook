@@ -26,7 +26,7 @@
     caption: '높이를 천천히 올리며 굵은 바람 화살표가 지균풍 쪽으로 돌아가는 것을 보고, 위도를 남반구로 바꾸어 도는 방향과 저기압의 자리를 견주어 보자. 에디 확산 계수를 바꾸면 나선의 모양은 그대로이고 높이만 늘고 준다. 아래 힘 그림에서는 세 힘이 늘 균형을 이루지만 난류 마찰력이 바람의 정반대가 아니라는 것을 볼 수 있다. 지표층을 켜면 바람과 나란한 응력을 받는 얇은 층을 끼운 해(문제 18의 모형)를 쓴다. 에디 확산 계수와 지균풍이 높이에 상관없이 일정하고, 정상 상태이며, 땅은 평평하다고 놓은 이상적인 해라 실제 바람은 이렇게 매끈하지 않다. 적도에서 10° 안쪽은 지균 균형을 쓰지 않는다. 원리를 보는 모형이며 예보에 쓰지 않는다.',
     init: function (api) {
       var P = 'mj-atmosphere-ekman-spiral-', st = { K: 5, lat: 43.3, G: 10, z: 100, on: false, lam: 5 };
-      var cv = api.canvas({ aspect: function (w) { return w < 620 ? 2.05 : 0.66; }, label: '위에서 본 높이별 바람 화살표와 호도그래프, 바람 성분의 연직 분포, 고른 높이의 세 힘' }), c = cv.ctx;
+      var cv = api.canvas({ aspect: function (w) { return w < 620 ? 2.0 : 0.86; }, label: '위에서 본 높이별 바람 화살표와 호도그래프, 바람 성분의 연직 분포, 고른 높이의 세 힘' }), c = cv.ctx;
       var rD = api.readout('d_E · h_E '), rA = api.readout('맨 아래에서 등압선과의 각 '), rW = api.readout('고른 높이의 바람 (u, v) '), rV = api.readout('풍속 · 방향 '), rF = api.readout('마찰력과 「바람의 정반대」의 사이각 '), rM = api.readout('등압선을 가로지르는 수송 ');
       function latS(v) { return v === 0 ? '적도' : Math.abs(v).toFixed(1) + (v > 0 ? '°N' : '°S'); }
       api.slider({ id: P + 'K', label: '에디 확산 계수 K_m', min: 1, max: 50, step: 0.5, value: st.K, format: function (v) { return v + ' m²/s'; }, onInput: function (v) { st.K = v; upd(); } });
@@ -43,7 +43,7 @@
         R = Math.abs(st.lat) < 10 ? null : make(st.K, st.lat, st.G, st.on ? st.lam : null);
         if (!R) { [rD, rA, rW, rV, rF, rM].forEach(function (r) { r.set('–'); }); draw(); return; }
         var u = R.wind(st.z), V = Math.hypot(u[0], u[1]), a = R.ang(st.z), side = R.s > 0 ? '왼쪽' : '오른쪽', other = R.s > 0 ? '오른쪽' : '왼쪽';
-        rD.set(Math.round(R.d) + ' · ' + Math.round(R.h) + ' m'); rA.set(R.ang(0).toFixed(1) + '° (풍속 ' + (Math.hypot.apply(null, R.wind(0)) / st.G).toFixed(2) + 'G)');
+        rD.set(Math.round(R.d) + ' · ' + Math.round(R.h) + ' m'); rA.set(R.ang(0).toFixed(1) + '°' + (st.on ? ' (풍속 ' + (Math.hypot.apply(null, R.wind(0)) / st.G).toFixed(2) + 'G)' : ' (풍속 0)'));
         rW.set('(' + n1(u[0]) + ', ' + n1(u[1]) + ') m/s');
         rV.set(V < 1e-6 ? '0 m/s' : V.toFixed(1) + ' m/s · ' + (Math.abs(a) < 0.5 ? '지균풍과 나란함' : '지균풍의 ' + (a > 0 ? side : other) + ' ' + Math.abs(a).toFixed(0) + '°'));
         var F = R.forces(st.z).F, Fm = Math.hypot(F[0], F[1]);
@@ -66,7 +66,7 @@
         var stp = G <= 8 ? 2 : G <= 14 ? 4 : 5;
         for (var u = 0; u <= 1.2 * G; u += stp) { ln(X(u), hy0, X(u), hy1, T.figLine, 0.5, [2, 3]); tx(String(u), X(u), hy1 + 15, { a: 'center', s: 11, c: T.figMuted }); }
         for (var v = -10; v <= 10; v += stp / 2) { var yv = Y(v); if (yv < hy0 + 4 || yv > hy1 - 4) continue; if (Math.abs(v % stp) > 1e-9 && !(stp === 5)) continue; ln(hx0, yv, hx1, yv, T.figLine, 0.5, [2, 3]); tx(String(v).replace('-', '−'), hx0 - 5, yv + 4, { a: 'right', s: 11, c: T.figMuted }); }
-        tx('u (m/s, 오른쪽이 동쪽)', (hx0 + hx1) / 2, hy1 + 31, { a: 'center' });
+        tx('u (m/s, 오른쪽이 동쪽)', hx0 + 4, hy1 + 32);
         c.save(); c.translate(11, hy0 + hH / 2); c.rotate(-Math.PI / 2); tx('v (m/s, 위가 북쪽)', 0, 0, { a: 'center' }); c.restore();
         var lx = hx0 + (hx1 - hx0) * 0.62;
         if (s > 0) { ar(lx, hy0 - 4, lx, hy0 - 24, T.figTeal, 3); tx('저기압 쪽(북쪽)', lx + 12, hy0 - 9, { b: 1, c: T.figTeal }); }
@@ -76,10 +76,10 @@
         ar(X(0), Y(0), X(G), Y(0), T.figInk, 3); tx('지균풍 G', X(0.45 * G), Y(0) + (s > 0 ? 18 : -9), { b: 1, h: 1 });
         c.strokeStyle = T.figBlue; c.lineWidth = 2.2; c.beginPath(); for (j = 0; j <= 300; j++) { q = R.wind(j / 300 * 8 * R.d); if (j) c.lineTo(X(q[0]), Y(q[1])); else c.moveTo(X(q[0]), Y(q[1])); } c.stroke();
         var cu = R.wind(st.z); ar(X(0), Y(0), X(cu[0]), Y(cu[1]), T.figAccent, 4); c.beginPath(); c.arc(X(cu[0]), Y(cu[1]), 4.5, 0, 7); c.fillStyle = T.figAccent; c.fill();
-        tx('z = ' + st.z + ' m', X(cu[0]) + (cu[0] > 0.8 * G ? 8 : -4), Y(cu[1]) + (s > 0 ? -10 : 20), { b: 1, h: 1, a: cu[0] > 0.8 * G ? 'left' : 'right', c: T.figAccent });
+        tx('굵은 화살표: z = ' + st.z + ' m', hx1 - 6, s > 0 ? hy0 + 16 : hy1 - 8, { b: 1, h: 1, a: 'right', c: T.figAccent });
         tx('가는 화살표: 0 ~ h_E 를 열로 나눈 높이의 바람. 파선: 45°', hx0, hy1 + (nar ? 60 : 60), { s: 11, c: T.figMuted });
         // ── 연직 분포
-        var px0 = nar ? 46 : w * 0.60 + 56, px1 = nar ? w * 0.47 : w - 12, py0 = nar ? hy1 + 104 : 50, py1 = nar ? h - 42 : h * 0.47;
+        var px0 = nar ? 46 : w * 0.60 + 56, px1 = nar ? w * 0.47 : w - 12, py0 = nar ? hy1 + 124 : 50, py1 = h - 42;
         var a0 = -0.45, b0 = 1.2, PX = function (r) { return px0 + (r - a0) / (b0 - a0) * (px1 - px0); }, PY = function (z) { return py1 - z / 3000 * (py1 - py0); };
         tx('연직 분포', px0, py0 - 32, { b: 1, s: 13 }); ln(px0, py0 - 15, px0 + 18, py0 - 15, T.figBlue, 2.4); tx('u', px0 + 23, py0 - 11); ln(px0 + 42, py0 - 15, px0 + 60, py0 - 15, T.figRed, 2.4, [3, 3]); tx('v', px0 + 65, py0 - 11);
         c.strokeStyle = T.figLine; c.lineWidth = 1; c.strokeRect(px0, py0, px1 - px0, py1 - py0);
@@ -91,9 +91,9 @@
         ln(px0, PY(st.z), px1, PY(st.z), T.figAccent, 1.8);
         if (R.h <= 3000) { ln(px0, PY(R.h), px1, PY(R.h), T.figInk, 1.1, [6, 3]); tx('h_E', px0 + 4, PY(R.h) - 4, { h: 1, b: 1, s: 11 }); } else tx('h_E 는 3000 m 위', px0 + 4, py0 + 14, { h: 1, s: 11 });
         // ── 세 힘
-        var fx0 = nar ? w * 0.53 : px0 - 20, fx1 = w - 6, fy0 = nar ? hy1 + 86 : h * 0.47 + 62, fy1 = nar ? h - 74 : h - 42, cx = (fx0 + fx1) / 2, cyy = (fy0 + fy1) / 2;
+        var fx0 = nar ? w * 0.53 : hx0, fx1 = nar ? w - 6 : hx0 + (hx1 - hx0) * 0.58, fy0 = nar ? hy1 + 124 : hy1 + 96, fy1 = nar ? Math.min(h - 74, fy0 + (w * 0.47 - 6) * 1.3) : h - 10, cx = (fx0 + fx1) / 2, cyy = (fy0 + fy1) / 2;
         var fs = Math.min((fy1 - fy0) / 2 - 10, (fx1 - fx0) / 2 - 12) / 1.1, Fo = R.forces(st.z), fn = Math.abs(R.f) * G;
-        tx('z = ' + st.z + ' m 의 세 힘과 바람', fx0, fy0 - 10, { b: 1, s: nar ? 11.5 : 13 });
+        tx('z = ' + st.z + ' m 의 세 힘과 바람', fx0, fy0 - (nar ? 32 : 10), { b: 1, s: nar ? 11.5 : 13 });
         c.strokeStyle = T.figLine; c.lineWidth = 1; c.strokeRect(fx0, fy0, fx1 - fx0, fy1 - fy0);
         ln(cx, cyy, cx - cu[0] / G * fs, cyy + cu[1] / G * fs, T.figMuted, 1, [2, 3]);
         [['P', Fo.P, T.figRed, [], fn], ['C', Fo.C, T.figViolet, [7, 4], fn], ['F', Fo.F, T.figAmber, [3, 3], fn], ['V', cu, T.figAccent, null, G]].forEach(function (k) {
@@ -104,7 +104,7 @@
         c.beginPath(); c.arc(cx, cyy, 3, 0, 7); c.fillStyle = T.figInk; c.fill();
         var kl = ['P 기압 경도력', 'C 코리올리 힘', 'F 난류 마찰력', 'V 바람'];
         if (nar) { kl.forEach(function (t, i) { tx(t, fx0 + (i % 2) * (fx1 - fx0) * 0.52, fy1 + 15 + Math.floor(i / 2) * 15, { s: 11 }); }); tx('점선: 바람의 정반대', fx0, fy1 + 46, { s: 11, c: T.figMuted }); }
-        else { tx(kl.join('   '), fx0, fy1 + 16, { s: 11 }); tx('가는 점선: 바람의 정반대. 힘의 길이는 크기에 비례', fx0, fy1 + 32, { s: 11, c: T.figMuted }); }
+        else { kl.forEach(function (t, i) { tx(t, fx1 + 14, fy0 + 18 + i * 22, { s: 12.5 }); }); ['가는 점선: 바람의 정반대.', '세 힘의 길이는 크기에', '비례한다(셋의 합은 0).'].forEach(function (t, i) { tx(t, fx1 + 14, fy0 + 118 + i * 17, { s: 11, c: T.figMuted }); }); }
       }
       api.onResize(draw); upd();
     },

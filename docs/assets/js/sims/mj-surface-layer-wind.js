@@ -100,7 +100,7 @@
         var yL = isFinite(L) ? Yc(Math.abs(L)) : null;
         if (yL) { ln(X0, yL, X1, yL, T.figInk, 1.4, [6, 3]); tx('|L_O|', b > 0 ? X0 + 5 : X1 - 4, yL - 4, { a: b > 0 ? 'left' : 'right', b: 1, h: 1, s: 11 }); }
         var ky = Y1 + 16; c.fillStyle = T.figSoftBlue; c.strokeStyle = T.figBlue; c.lineWidth = 1.3; c.fillRect(X0, ky - 9, 12, 9); c.strokeRect(X0, ky - 9, 12, 9); tx('시어(위 막대)', X0 + 17, ky); c.fillStyle = T.figRed; c.fillRect(X0 + 106, ky - 9, 12, 9); tx('부력(아래 막대)', X0 + 123, ky);
-        tx(b === 0 ? '부력 항이 0 이다.' : lim < ZT ? '흐린 막대: 상사 식의 범위 밖' : '', X0, ky + 18, { s: 11, c: T.figMuted });
+        tx(b === 0 ? '부력 항이 0 이다.' : lim < ZT ? 'L_O 보다 높은 줄: 상사 식의 범위 밖' : '', X0, ky + 18, { s: 11, c: T.figMuted });
       }
       api.onResize(draw); upd();
     },
