@@ -3,7 +3,7 @@
 Sims.register('mj-mixed-layer-cool-stir', {
   title: '식고 저어지는 혼합층',
   caption: '시간을 늘려 식는 바다의 혼합층이 처음에는 빨리, 나중에는 천천히 깊어지는 것을 보자. 그다음 열 플럭스를 양으로 바꾸면 깊이를 정하는 것이 잃은 부력의 합에서 그날의 바람으로 넘어간다. 풍속을 바꾸어 세제곱의 힘을 확인해 보자. 열과 담수의 막대가 서로 반대쪽을 향하게 만들 수도 있다. ' +
-    '단순화: 플럭스와 바람은 내내 일정하고 열은 모두 겉에서 드나들며 옆 흐름은 없다. 처음 성층은 수온만으로 섰고 염분은 35 로 고르다. 부력을 잃을 때는 바람의 몫을, 얻을 때는 아래 성층을 파고드는 일을 셈하지 않는다. 부력을 얻는 경우의 처음 단면은 그 깊이까지 이미 섞여 있었다고 본다. 얼음과 어는점은 넣지 않았다. 원리를 보는 모형이며 예보·판단에 쓰지 않는다.',
+    '단순화: 플럭스와 바람은 내내 일정하고(해면이 따뜻해져도 더 잃지 않는다) 열은 모두 겉에서 드나들며 옆 흐름은 없다. 처음 성층은 수온만으로 섰고 염분은 35 로 고르다. 부력을 잃을 때는 바람의 몫을, 얻을 때는 아래 성층을 파고드는 일을 셈하지 않는다. 부력을 얻는 경우의 처음 단면은 그 깊이까지 이미 섞여 있었다고 본다. 얼음과 어는점은 넣지 않았다. 원리를 보는 모형이며 예보·판단에 쓰지 않는다.',
   init: function (api) {
     var ID = 'mj-mixed-layer-cool-stir', g = 9.81, RC = 4.09e6, R0 = 1025, BS = 7.6e-4, S0 = 35, YR = 3.156e7;
     var st = { q: -200, u: 8, e: 0, n: Math.log10(2e-5), a: 2, t: 30 };
@@ -38,7 +38,7 @@ Sims.register('mj-mixed-layer-cool-stir', {
       function ln(p, c, lw, d) { ctx.beginPath(); p.forEach(function (q, j) { if (j) ctx.lineTo(q[0], q[1]); else ctx.moveTo(q[0], q[1]); }); ctx.setLineDash(d || []); ctx.strokeStyle = c; ctx.lineWidth = lw; ctx.stroke(); ctx.setLineDash([]); }
       var pw = small ? w - 62 : (w - 76) * 0.345, bw = small ? w - 62 : (w - 76) * 0.25, gap = (w - 76 - 2 * pw - bw) / 2, ph = small ? (H - 3 * 78) / 3 : H - 92;
       function frame(k) { return { x: small ? 52 : 52 + k * (pw + gap), y: small ? 34 + k * (ph + 78) : 38 }; }
-      var big = o.mode > 0 && o.h > zm, hh = Math.min(o.h, zm), ok = o.mode !== 0 && o.h >= 1 && o.dT !== null && !big;
+      var big = o.mode > 0 && o.h > zm, hot = !big && o.dT !== null && Math.abs(o.dT) > 15, hh = Math.min(o.h, zm), ok = o.mode !== 0 && o.h >= 1 && o.dT !== null && !big && !hot;
       /* 처음 단면 f0(깊이): 부력을 얻는 경우 0~h 는 고르고 그 아래는 같은 기울기 */
       function T0(d) { return o.mode > 0 ? (d <= hh ? 0 : -o.G * (d - hh)) : -o.G * d; }
       var dsT = o.dT || 0, rhoT = function (T, S) { return -R0 * o.al * T + R0 * BS * S; };
@@ -52,11 +52,12 @@ Sims.register('mj-mixed-layer-cool-stir', {
         ctx.save(); ctx.beginPath(); ctx.rect(f.x, f.y, pw, ph); ctx.clip();
         ln([[X(ini(0)), Y(0)]].concat(o.mode > 0 ? [[X(ini(hh)), Y(hh)]] : []).concat([[X(ini(zm)), Y(zm)]]), t.figInk, 1.8, [6, 4]);
         if (ok) { ln([[X(mix), Y(0)], [X(mix), Y(hh)], [X(ini(hh)), Y(hh)], [X(ini(zm)), Y(zm)]], k ? t.figViolet : t.figRed, 3); ln([[f.x, Y(hh)], [f.x + pw, Y(hh)]], t.figBlue, 1.6, [2, 3]); }
+        if (hot) ln([[f.x, Y(hh)], [f.x + pw, Y(hh)]], t.figBlue, 1.6, [2, 3]);
         ctx.restore(); ctx.strokeStyle = t.figInk; ctx.lineWidth = 1.2; ctx.strokeRect(f.x, f.y, pw, ph);
         tx(title, f.x, f.y - 15, t.figInk, 'left', true, small ? 12 : 13); tx(xl, f.x + pw / 2, f.y + ph + 32, t.figInk, 'center', false, 12);
-        if (ok) { var yb = Y(hh) + 12 > f.y + ph - (o.mode < 0 ? 48 : 6) ? Y(hh) - 11 : Y(hh) + 12; if (k === 0) tx('혼합층의 바닥', f.x + pw - 6, yb, t.figBlue, 'right', false, 11); }
+        if (ok || hot) { var yb = Y(hh) + 12 > f.y + ph - (o.mode < 0 ? 48 : 6) ? Y(hh) - 11 : Y(hh) + 12; if (k === 0) tx('혼합층의 바닥', f.x + pw - 6, yb, t.figBlue, 'right', false, 11); }
         if (k === 0) { var ly = o.mode > 0 ? f.y + 14 : f.y + ph - 34; tx('파선: 처음', f.x + (o.mode > 0 ? 6 : pw - 6), ly, t.figInk, o.mode > 0 ? 'left' : 'right', false, 11); tx('실선: 지금', f.x + (o.mode > 0 ? 6 : pw - 6), ly + 16, t.figRed, o.mode > 0 ? 'left' : 'right', false, 11); }
-        if (!ok && k === 0) tx(o.mode === 0 ? '부력의 출입이 비긴다' : big ? '400 m 넘게 저어진다' : st.t === 0 ? '' : '1 m 보다 얕다', f.x + pw / 2, f.y + 22, t.figRed, 'center', true, 12);
+        if (!ok && k === 0) tx(o.mode === 0 ? '부력의 출입이 비긴다' : big ? '400 m 넘게 저어진다' : hot ? (o.dT > 0 ? '너무 데워져 범위 밖' : '너무 식어 범위 밖') : st.t === 0 ? '' : '1 m 보다 얕다', f.x + pw / 2, f.y + 22, t.figRed, 'center', true, 12);
       }
       prof(0, '깊이(m)와 수온', '처음 해면에서의 수온 차 (℃)', T0, dsT);
       prof(1, small ? '깊이(m)와 밀도' : '깊이(m)와 밀도', '처음 해면에서의 밀도 차 (kg/m³)', function (d) { return rhoT(T0(d), 0); }, rhoT(dsT, o.dS || 0));
@@ -71,7 +72,7 @@ Sims.register('mj-mixed-layer-cool-stir', {
       tx('↑ 가볍게', x0 + bw - 5, f.y + 11, t.figInk, 'right', false, 11); tx('↓ 무겁게', x0 + bw - 5, f.y + ph - 11, t.figInk, 'right', false, 11);
       rB.set(o.mode === 0 ? '0' : (o.b < 0 ? '−' : '+') + sci(o.b) + ' m²/s³ (' + (o.b < 0 ? '무겁게' : '가볍게') + ')');
       rH.set(o.mode === 0 ? '정해지지 않음' : big ? '400 m 넘음(바람만으로 본 이 식의 범위 밖)' : o.h === 0 ? '0 m' : o.h < 1 ? '1 m 미만(이 식의 범위 밖)' : o.h.toFixed(o.h < 10 ? 1 : 0) + ' m');
-      rT.set(o.mode === 0 || big || (o.h < 1 && st.t > 0) ? '—' : sg(o.dT, 1) + ' ℃');
+      rT.set(o.mode === 0 || big || (o.h < 1 && st.t > 0) ? '—' : hot ? (o.dT > 0 ? '15 ℃ 넘게 오름(되돌림이 없는 이 식의 범위 밖)' : '15 ℃ 넘게 내려감(얼음을 넣지 않은 이 식의 범위 밖)') : sg(o.dT, 1) + ' ℃');
       rM.set(o.mode < 0 ? '잃은 부력의 합과 처음 성층' : o.mode > 0 ? '바람과 부력의 겨루기' : '부력이 드나들지 않음');
     }
     var loop = api.loop(function (dt) { if (!run || !(dt > 0)) return; acc = Math.min(120, acc + dt * 15); sT.set(Math.round(acc)); if (acc >= 120) stop(); });

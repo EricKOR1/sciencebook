@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" role="img" aria-labelledby="t-ocean-1-freezing-max-density d-ocean-1-freezing-max-density">
 <title id="t-ocean-1-freezing-max-density">그림 해양학 1-8 최대 밀도의 수온과 어는점</title>
-<desc id="d-ocean-1-freezing-max-density">가로축은 염분, 세로축은 수온이다. 두 직선은 본문의 어림식이다. 두 선이 만나는 점의 왼쪽에서는 얼기 전에 최대 밀도의 수온을 지나고, 오른쪽에서는 그 수온이 어는점보다 낮아 실제로는 닿지 못한다(파선).</desc>
+<desc id="d-ocean-1-freezing-max-density">가로축은 염분, 세로축은 수온이다. 두 직선은 본문의 어림식이다. 두 선이 만나는 점의 왼쪽에서는 얼기 전에 최대 밀도의 수온을 지나 그 아래에서는 식은 물이 위에 머물고, 오른쪽에서는 그 수온이 어는점보다 낮아 실제로는 닿지 못한다(파선).</desc>
 <defs><pattern id="ocean-1-freezing-max-density-h" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="10" style="stroke:var(--fig-line);stroke-width:1"/></pattern></defs>
 <rect x="66" y="24" width="600" height="416" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.2"/>
 <path d="M66 440L66 445" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2;stroke-linejoin:round"/>
@@ -75,8 +75,10 @@
 <text x="126" y="95.37" text-anchor="start" style="font-size:14px;fill:var(--fig-red);font-weight:700;paint-order:stroke;stroke:var(--fig-panel);stroke-width:4px;stroke-linejoin:round">최대 밀도의 수온</text>
 <text x="99" y="257.79" text-anchor="start" style="font-size:14px;fill:var(--fig-blue);font-weight:700;paint-order:stroke;stroke:var(--fig-panel);stroke-width:4px;stroke-linejoin:round">어는점</text>
 <text x="193.5" y="381.76" text-anchor="start" style="font-size:14px;fill:var(--fig-muted);font-weight:700;paint-order:stroke;stroke:var(--fig-panel);stroke-width:4px;stroke-linejoin:round">어는점 아래</text>
-<text x="276" y="51.04" text-anchor="middle" style="font-size:15px;fill:var(--fig-ink);font-weight:700;paint-order:stroke;stroke:var(--fig-panel);stroke-width:4px;stroke-linejoin:round">식으면 위에 머문다</text>
-<text x="276" y="71.84" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-panel);stroke-width:4px;stroke-linejoin:round">(호수처럼 — 최대 밀도의 수온 아래에서)</text>
+<text x="76" y="196" text-anchor="start" style="font-size:15px;fill:var(--fig-ink);font-weight:700;paint-order:stroke;stroke:var(--fig-panel);stroke-width:4px;stroke-linejoin:round">식으면 위에 머문다</text>
+<text x="76" y="215" text-anchor="start" style="font-size:12.5px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-panel);stroke-width:4px;stroke-linejoin:round">(호수처럼)</text>
+<text x="290" y="51.04" text-anchor="middle" style="font-size:15px;fill:var(--fig-ink);font-weight:700;paint-order:stroke;stroke:var(--fig-panel);stroke-width:4px;stroke-linejoin:round">식으면 가라앉는다</text>
+<text x="290" y="71.84" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-panel);stroke-width:4px;stroke-linejoin:round">(최대 밀도의 수온에 이를 때까지)</text>
 <text x="505.5" y="169.6" text-anchor="middle" style="font-size:15px;fill:var(--fig-ink);font-weight:700;paint-order:stroke;stroke:var(--fig-panel);stroke-width:4px;stroke-linejoin:round">얼 때까지</text>
 <text x="505.5" y="190.4" text-anchor="middle" style="font-size:15px;fill:var(--fig-ink);font-weight:700;paint-order:stroke;stroke:var(--fig-panel);stroke-width:4px;stroke-linejoin:round">가라앉는다</text>
 <text x="505.5" y="211.2" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-panel);stroke-width:4px;stroke-linejoin:round">(보통의 바다)</text>

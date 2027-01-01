@@ -67,7 +67,7 @@ Sims.register('mj-rossby-gyre-adjustment', {
       if (st.w) { var ty = sW > 0 ? r1 - 12 : r0 + 12; sym(x1 - 186, ty, 7, c.v > 0, T.figBlue); tx((c.v > 0 ? '지면으로 들어감: ' : '지면에서 나옴: ') + nm + ' (' + eq + ')', x1 - 173, ty, T.figInk, 'left', false, 11); }
       oL.set((c.L / 1e3).toFixed(0) + ' km'); oC.set('서쪽으로 ' + (c.c >= 0.1 ? (c.c * 100).toFixed(1) : (c.c * 100).toPrecision(2)) + ' cm/s'); oW.set((yrs < 10 ? yrs.toFixed(1) : yrs.toFixed(0)) + '년'); oA.set(tp.toFixed(1) + '년' + (st.t >= tp ? ' (이미 지났다)' : ' (아직)'));
       oH.set(Math.abs(H) < 0.5 ? '0 m' : Math.abs(H).toFixed(0) + ' m ' + (H > 0 ? '깊어짐' : '얕아짐')); oE.set(Math.abs(H) < 0.5 ? '0 m' : (R * Math.abs(H)).toFixed(2) + ' m ' + (H > 0 ? '높아짐' : '낮아짐'));
-      oV.set(st.w ? nm + ' (' + eq + ') ' + (Math.abs(c.v) * 100).toFixed(1) + ' cm/s' : '0'); warn.textContent = -Math.min(0, P[0][1]) > c.h1 ? '⚠ 위층이 평균 두께(약 ' + c.h1.toFixed(0) + ' m)보다 더 얕아져야 하는 값이다. 이 선형 식을 쓸 수 있는 범위를 벗어났다.' : P[0][1] > 2 * c.h1 ? '⚠ 위층의 변화가 평균 두께(약 ' + c.h1.toFixed(0) + ' m)의 두 배를 넘었다. 선형 식의 값은 크기를 짐작하는 데에만 쓴다.' : '바닥은 평평하고 아래층은 멈추어 있다고 둔다. 적도 부근(위도 10° 안쪽)은 제외한다.';
+      oV.set(st.w ? nm + ' (' + eq + ') ' + (Math.abs(c.v) * 100).toFixed(1) + ' cm/s' : '0'); warn.textContent = -Math.min(0, P[0][1]) > c.h1 ? '⚠ 위층이 평균 두께(약 ' + c.h1.toFixed(0) + ' m)보다 더 얕아져야 하는 값이다. 이 선형 식을 쓸 수 있는 범위를 벗어났다.' : P[0][1] > c.h1 ? '⚠ 서쪽에서 위층의 변화가 평균 두께(약 ' + c.h1.toFixed(0) + ' m)보다 커졌다. 변위가 작다고 본 선형 식의 범위를 넘으므로 값은 크기의 어림으로만 읽는다.' : '바닥은 평평하고 아래층은 멈추어 있다고 둔다. 적도 부근(위도 10° 안쪽)은 제외한다.';
     }
     var warn = api.el('p', 'sim-hint', ''); api.stage.appendChild(warn);
     var loop = api.loop(function (dt) { if (!run || !(dt > 0)) return; self = true; sT.set(Math.min(TM, st.t + dt * 2)); self = false; if (st.t >= TM) toggle(); });
