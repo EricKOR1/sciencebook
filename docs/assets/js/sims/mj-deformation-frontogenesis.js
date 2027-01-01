@@ -15,7 +15,7 @@ Sims.register('mj-deformation-frontogenesis', {
       return { gx: gx, gy: gy, b: b * 180 / Math.PI, ratio: m, rate: (E * Math.cos(2 * b) - D) / 2 * 1e5, ex: Math.exp((D + E) * t / 2), ey: Math.exp((D - E) * t / 2) };
     }
     /* calc-end */
-    var cv = api.canvas({ aspect: function (w) { return w < 560 ? (w + 250) / w : (w * 0.5 + 66) / w; }, label: '왼쪽은 바람과 등온위선을 그린 평면도, 오른쪽은 기온 기울기의 배수를 시간에 따라 그린 그래프.' }), ctx = cv.ctx;
+    var cv = api.canvas({ aspect: function (w) { return w < 560 ? (w + 268) / w : (w * 0.5 + 66) / w; }, label: '왼쪽은 바람과 등온위선을 그린 평면도, 오른쪽은 기온 기울기의 배수를 시간에 따라 그린 그래프.' }), ctx = cv.ctx;
     var rB = api.readout('지금의 각 b '), rR = api.readout('기울기 |∇θ| 는 처음의 '), rG = api.readout('지금의 증가율 '), rS = api.readout('지금 ');
     function num(v, d) { var s = Math.abs(v).toFixed(d); return (+s === 0 ? '' : v < 0 ? '−' : '+') + s; }
     function sl(id, label, k, a, b, step, f) { return api.slider({ id: ID + '-' + id, label: label, min: a, max: b, step: step, value: st[k], format: f, onInput: function (v) { st[k] = v; draw(); } }); }
@@ -51,7 +51,7 @@ Sims.register('mj-deformation-frontogenesis', {
       tx('늘어나는 축', x0 + P - 6, cy + 13, 'right', false, T.figViolet, 11);
       if (q.b > 4) { ctx.beginPath(); ctx.arc(cx, cy, 30, -q.b * Math.PI / 180, 0); ctx.strokeStyle = T.figInk; ctx.lineWidth = 2; ctx.stroke(); var hb = Math.min(q.b / 2, 40) * Math.PI / 180; tx('b', cx + 42 * Math.cos(hb), cy - 42 * Math.sin(hb) - 3, 'center', true, null, 13); }
       /* 그래프 */
-      var gx0 = small ? 42 : P + 62, gx1 = w - 10, gy0 = small ? y0 + P + 34 : y0, gy1 = small ? h - 62 : y0 + P - 40;
+      var gx0 = small ? 42 : P + 62, gx1 = w - 10, gy0 = small ? y0 + P + 34 : y0, gy1 = small ? h - 80 : y0 + P - 40;
       tx('기울기의 배수 |∇θ| / |∇θ|₀ (로그 눈금)', small ? 4 : P + 22, gy0 - 13, 'left', true, null, 13, T.figPaper);
       var mn = 1, mx = 1, pts = []; for (i = 0; i <= 96; i++) { var r = calc(st, i / 2).ratio; pts.push(r); mn = Math.min(mn, r); mx = Math.max(mx, r); }
       var lo = Math.min(0.5, mn * 0.9), hi = Math.max(2, mx * 1.1), ty = function (v) { return gy1 - (gy1 - gy0) * Math.log(v / lo) / Math.log(hi / lo); }, tt = function (v) { return gx0 + (gx1 - gx0) * v / 48; };

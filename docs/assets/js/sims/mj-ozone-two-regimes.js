@@ -34,11 +34,11 @@ Sims.register('mj-ozone-two-regimes', {
       cache = { ph: ph, list: out }; return cache;
     }
     function fn(v) { return v < 1 ? v.toFixed(2) : v < 10 ? v.toFixed(1) : v.toFixed(0); }
-    var cv = api.canvas({ aspect: function (w) { return w < 560 ? (w * 0.92 + w * 0.68 + 250) / w : 0.66; }, label: '왼쪽은 VOC 반응성과 NOx 의 평면에 그린 오존 생성 속도의 등치선 지도와 지금의 점, 오른쪽은 지금의 VOC 반응성에서 NOx 에 따른 오존 생성 속도, 아래는 라디칼 종결의 두 몫.' }), ctx = cv.ctx;
+    var cv = api.canvas({ aspect: function (w) { return w < 560 ? (w * 0.92 + w * 0.68 + 122) / w : 0.66; }, label: '왼쪽은 VOC 반응성과 NOx 의 평면에 그린 오존 생성 속도의 등치선 지도와 지금의 점, 오른쪽은 지금의 VOC 반응성에서 NOx 에 따른 오존 생성 속도, 아래는 라디칼 종결의 두 몫.' }), ctx = cv.ctx;
     var rP = api.readout('오존 생성 속도 '), rZ = api.readout('지금의 자리 '), rL = api.readout('방금 한 일 ');
     var sn = api.slider({ id: ID + '-n', label: 'NOx (로그 눈금)', min: Math.log10(N0), max: Math.log10(N1), step: 'any', value: Math.log10(st.n), format: function (v) { return fn(Math.pow(10, v)) + ' ppb'; }, onInput: function (v) { st.n = Math.pow(10, v); last = '점을 옮김'; draw(); } });
-    var sr = api.slider({ id: ID + '-r', label: 'VOC 반응성 R_V', min: R0, max: R1, step: 'any', value: st.R, format: function (v) { return v.toFixed(1) + ' s⁻¹'; }, onInput: function (v) { st.R = v; last = '점을 옮김'; draw(); } });
-    api.slider({ id: ID + '-p', label: '라디칼 생성 P_H', min: 0.2, max: 2, step: 0.1, value: st.ph, format: function (v) { return v.toFixed(1) + '×10⁷ 개/(cm³ s)'; }, onInput: function (v) { st.ph = v; last = '라디칼 생성을 바꿈'; draw(); } });
+    var sr = api.slider({ id: ID + '-r', label: 'VOC 반응성', min: R0, max: R1, step: 'any', value: st.R, format: function (v) { return v.toFixed(1) + ' s⁻¹'; }, onInput: function (v) { st.R = v; last = '점을 옮김'; draw(); } });
+    api.slider({ id: ID + '-p', label: '라디칼 생성', min: 0.2, max: 2, step: 0.1, value: st.ph, format: function (v) { return v.toFixed(1) + '×10⁷ 개/(cm³ s)'; }, onInput: function (v) { st.ph = v; last = '라디칼 생성을 바꿈'; draw(); } });
     var g = api.group();
     function cut(k, nm, s, lo) {
       if (st[k] * 0.9 < lo - 1e-9) { last = nm + ' 는 눈금의 끝이라 더 줄일 수 없음'; draw(); return; }
@@ -69,7 +69,7 @@ Sims.register('mj-ozone-two-regimes', {
       var C = contours(st.ph).list, labs = [], M = function (p) { return [X(p[0]), Y(p[1])]; };
       C.forEach(function (c) {
         if (c.joined) pl(c.lo.slice().reverse().concat(c.hi).map(M), t.figBlue, 1.5); else { pl(c.lo.map(M), t.figBlue, 1.5); pl(c.hi.map(M), t.figBlue, 1.5); }
-        var a = Math.max(c.hi[0][0], 1), R = a + (R1 - a) * 0.62; labs.push([X(R), Y(solve(R, st.ph, c.L, true)), c.L]);
+        var a = Math.max(c.hi[0][0], 1), R = a + (R1 - a) * 0.62; if (a < 9) labs.push([X(R), Y(solve(R, st.ph, c.L, true)), c.L]);
       });
       var rd = []; for (i = 0; i <= 60; i++) { var R = R0 + (R1 - R0) * i / 60; rd.push([X(R), Y(ridge(R, st.ph))]); } pl(rd, t.figRed, 3, [9, 5]);
       ctx.restore();
@@ -77,12 +77,12 @@ Sims.register('mj-ozone-two-regimes', {
       tx('VOC 제한', X(2.3), Y(18), 'center', true, null, 13); tx('NOx 제한', X(7.8), Y(0.5), 'center', true, null, 13); tx('능선', X(1.15), Y(ridge(1.15, st.ph)) + 13, 'left', true, t.figRed, 11);
       ctx.strokeStyle = t.figInk; ctx.lineWidth = 1.2; ctx.strokeRect(L, T, W, H);
       pl([[L, Y(st.n)], [X(st.R), Y(st.n)], [X(st.R), T + H]], t.figInk, 1, [3, 3]); dot(X(st.R), Y(st.n));
-      tx('VOC 반응성 R_V (s⁻¹)', L + W / 2, T + H + 28, 'center', false, null, 12, t.figPaper);
+      tx('VOC 반응성 (s⁻¹)', L + W / 2, T + H + 28, 'center', false, null, 12, t.figPaper);
       ctx.save(); ctx.translate(11, T + H / 2); ctx.rotate(-Math.PI / 2); tx('NOx (ppb, 로그)', 0, 0, 'center', false, null, 12, t.figPaper); ctx.restore();
       /* ── (나) 곡선 ── */
       var L2 = sm ? 44 : w * 0.5 + 44, T2 = sm ? T + H + 78 : T, W2 = sm ? w - 54 : w * 0.5 - 54, H2 = sm ? w * 0.68 - 70 : H, top = pk(st.R, st.ph), yt = [1, 2, 5, 10, 20].filter(function (s) { return top * 1.18 / s <= 5; })[0] || 20, ym = Math.ceil(top * 1.18 / yt) * yt;
       var X2 = function (n) { return L2 + W2 * Math.log(n / N0) / lr; }, Y2 = function (v) { return T2 + H2 * (1 - v / ym); };
-      tx('(나) R_V = ' + st.R.toFixed(1) + ' s⁻¹ 에서 본 단면', L2 - 40, T2 - 20, 'left', true, null, 13, t.figPaper);
+      tx('(나) VOC 반응성 ' + st.R.toFixed(1) + ' s⁻¹ 에서 본 단면', L2 - 40, T2 - 20, 'left', true, null, 13, t.figPaper);
       ctx.fillStyle = t.figPanel; ctx.fillRect(L2, T2, W2, H2);
       for (i = 0; i <= ym + 1e-9; i += yt) { pl([[L2, Y2(i)], [L2 + W2, Y2(i)]], t.figLine, 0.6); tx(String(i), L2 - 6, Y2(i), 'right', false, null, 11, t.figPaper); }
       NT.forEach(function (n) { pl([[X2(n), T2], [X2(n), T2 + H2]], t.figLine, 0.6); tx(String(n), X2(n), T2 + H2 + 11, 'center', false, null, 11, t.figPaper); });

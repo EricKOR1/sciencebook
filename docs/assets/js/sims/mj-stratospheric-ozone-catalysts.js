@@ -17,7 +17,7 @@ Sims.register('mj-stratospheric-ozone-catalysts', {
     }
     /* calc-end */
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.32 : 0.62; }, label: '위는 오존 수 밀도가 처음 값에서 새 정상 상태로 다가가는 시간 곡선과 관측값의 가로 점선, 아래는 정상 상태에서 오존을 없애는 길의 몫.' }), ctx = cv.ctx;
-    var rY = api.readout('정상 상태의 오존 '), rO = api.readout('관측값의 '), rC = api.readout('산소만의 화학이 주는 값 '), rT = api.readout('처음과의 차이가 절반이 되는 때 ');
+    var rY = api.readout('정상 상태의 오존 '), rO = api.readout('관측값과의 비 '), rC = api.readout('산소만의 화학이 주는 값 '), rT = api.readout('처음과의 차이가 절반이 되는 때 ');
     function sl(id, label, k, a, b, step, f) { return api.slider({ id: ID + '-' + id, label: label, min: a, max: b, step: step, value: st[k], format: f, onInput: function (v) { st[k] = v; draw(); } }); }
     var sn = sl('n', '활성 촉매 NO₂', 'n', 0, 10, 0.1, function (v) { return v.toFixed(1) + ' ppb'; }), sc = sl('c', '활성 촉매 ClO', 'c', 0, 2, 0.05, function (v) { return v.toFixed(2) + ' ppb'; });
     sl('a', '산소의 광분해 J₂', 'j2', 0.5, 4, 0.1, function (v) { return v.toFixed(1) + '×10⁻¹¹ s⁻¹'; }); sl('b', '오존의 광분해 J₃', 'j3', 0.5, 2, 0.05, function (v) { return v.toFixed(2) + '×10⁻³ s⁻¹'; });
