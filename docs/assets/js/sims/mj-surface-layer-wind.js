@@ -23,7 +23,7 @@
 
   Sims.register('mj-surface-layer-wind', {
     title: '지표층의 바람 — 거칠기와 안정도',
-    caption: '거칠기 길이, 마찰 속도, 지표의 열 플럭스를 바꾸며 점선(중립의 대수 법칙)과 실선(안정도 보정)이 얼마나 벌어지는지 보자. 높이 눈금을 로그로 바꾸면 점선은 곧은 직선이 된다. 오른쪽 막대는 높이마다 시어 항 u*³/(kz)와 부력 항 (g/θ)w′θ′ 가운데 큰 쪽을 1로 놓고 견준 것이다. 읽을 거리의 「되구한 값」은 실선의 2 m·10 m 풍속을 중립 식에 넣어 거꾸로 셈한 값이라, 중립이 아니면 참값과 어긋난다. 평균 온위는 300 K, 카르만 상수는 0.4로 두었다. 땅은 넓고 고르며 플럭스가 높이에 따라 같다고 놓았다. 보정식은 안정할 때 1+5z/L_O, 불안정할 때 (1−16z/L_O)^(−1/4)이고, 안정 쪽은 z ≤ L_O에서만 쓴다. 불안정 쪽도 높이가 |L_O|의 몇 배를 넘으면 어림이 거칠어진다.',
+    caption: '거칠기 길이, 마찰 속도, 지표의 열 플럭스를 바꾸며 점선(중립의 대수 법칙)과 실선(안정도 보정)이 얼마나 벌어지는지 보자. 높이 눈금을 로그로 바꾸면 점선은 곧은 직선이 된다. 오른쪽 막대는 높이마다 시어 항 u*³/(kz)와 부력 항 (g/θ)w′θ′ 가운데 큰 쪽을 1로 놓고 견준 것이다. 읽을 거리의 「되구한 값」은 실선의 2 m·10 m 풍속을 중립 식에 넣어 거꾸로 셈한 값이라, 중립이 아니면 참값과 어긋난다. 평균 온위는 300 K, 카르만 상수는 0.4로 두었다. 땅은 넓고 고르며 플럭스가 높이에 따라 같다고 놓았다. 보정식은 안정할 때 1+5z/L_O, 불안정할 때 (1−16z/L_O)^(−1/4)이고, 안정 쪽은 z ≤ L_O에서만 쓴다. 불안정 쪽도 높이가 |L_O|의 몇 배를 넘으면 어림이 거칠어져, |L_O|가 5 m보다 작으면(10 m가 |L_O|의 2배를 넘으면) 식이 맞지 않는 범위로 보고 되구한 값을 보이지 않는다.',
     init: function (api) {
       var P = 'mj-surface-layer-wind-', st = { z0: 0.03, us: 0.3, F: 0.15, log: false }, ZT = 50, busy = false;
       var cv = api.canvas({ aspect: function (w) { return w < 620 ? 1.95 : 0.58; }, label: '풍속의 연직 분포와, 높이마다 시어 항과 부력 항을 견준 막대' }), c = cv.ctx;
@@ -42,9 +42,13 @@
       api.button('안정한 밤', function () { preset(0.03, 0.2, -0.015); }, { parent: g });
 
       function zmax(L) { return L > 0 && isFinite(L) ? Math.min(ZT, L) : ZT; }
+      // 불안정 쪽: 10 m 가 |L_O| 의 2배를 넘으면 되구한 값이 뜻을 잃는다
+      function rough(L) { return L < 0 && L > -5; }
       function upd() {
         var L = M.LO(st.us, st.F), lim = zmax(L); rL.set(Ls(L));
-        if (lim >= 10) {
+        if (rough(L)) {
+          rU.set(M.u(2, st.z0, st.us, L).toFixed(1) + ' · ' + M.u(10, st.z0, st.us, L).toFixed(1) + ' m/s (거친 어림)'); rS.set('– (|L_O| < 5 m, 식이 맞지 않는 범위)'); rZ.set('–');
+        } else if (lim >= 10) {
           var a = M.u(2, st.z0, st.us, L), b = M.u(10, st.z0, st.us, L), k = M.back(a, b);
           rU.set(a.toFixed(1) + ' · ' + b.toFixed(1) + ' m/s'); rS.set(k.us.toFixed(3) + ' (' + st.us.toFixed(3) + ') m/s'); rZ.set((k.z0 < 1e-4 ? sg(k.z0, 2) + ' m' : z0s(k.z0)) + ' (' + z0s(st.z0) + ')');
         } else {
@@ -82,6 +86,7 @@
         [2, 10].forEach(function (z) { if (z > lim) return; var px = X(M.u(z, st.z0, st.us, L)), py = ly(z); c.beginPath(); c.arc(px, py, 4, 0, 7); c.fillStyle = T.figPaper || T.paper; c.fill(); c.strokeStyle = T.figAccent; c.lineWidth = 2; c.stroke(); var rt = px > x1 - 46; tx(z + ' m', px + (rt ? -9 : 9), py + (rt ? -6 : 13), { a: rt ? 'right' : 'left', h: 1, s: 11 }); });
         if (lim < ZT) tx('z > L_O : 상사 식의 범위 밖', x0 + 8, y0 + 16, { h: 1 });
         if (lim <= st.z0) tx('L_O 가 z₀ 보다 작아 보정식을 쓸 수 없다', x0 + 8, y0 + 34, { h: 1 });
+        if (rough(L)) tx('|L_O| < 5 m : 식이 맞지 않는 범위', x0 + 8, y0 + 16, { h: 1 });
         // ── 오른쪽(아래): 시어와 부력
         var X0 = nar ? 50 : w * 0.56 + 56, X1 = w - 10, Y0 = nar ? h * 0.52 + 50 : 46, Y1 = nar ? h - 42 : h - 42, xm = (X0 + X1) / 2, hw = (X1 - X0) / 2 - 6;
         tx('난류 에너지의 두 항(높이마다 큰 쪽이 1)', X0 - (nar ? 0 : 18), Y0 - 30, { b: 1, s: 13 });

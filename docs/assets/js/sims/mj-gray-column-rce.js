@@ -65,7 +65,7 @@ Sims.register('mj-gray-column-rce', {
       tx('유효 방출 고도 ' + ze.toFixed(1) + ' km', X(Te) + 62, Y(ze) - dy, t.figGreen, 'left', true, 12);
       ln([[X(Te) + 7, Y(ze) - (dy > 20 ? 7 : 2)], [X(Te) + 58, Y(ze) - dy + 1]], t.figGreen, 1);
       ctx.beginPath(); ctx.arc(X(Tg), Y(0), 5.5, 0, 7); ctx.fillStyle = t.figPanel; ctx.fill(); ctx.strokeStyle = t.figRed; ctx.lineWidth = 2.2; ctx.stroke();
-      var lx = Math.min(X(Tg) + 9, PL + PW - 68); tx('복사만일 때', lx, Y(0) - 25, t.figRed, 'left', false, 11); tx('지표면 ' + Tg.toFixed(0) + ' K', lx, Y(0) - 10, t.figRed, 'left', false, 11);
+      var lx = Math.min(X(Tg) + 9, PL + PW - 68); var ly = lx < X(Tg) + 9 ? 16 : 0; /* 오른쪽 끝에 붙으면 점과 겹치지 않게 올린다 */ tx('복사만일 때', lx, Y(0) - 25 - ly, t.figRed, 'left', false, 11); tx('지표면 ' + Tg.toFixed(0) + ' K', lx, Y(0) - 10 - ly, t.figRed, 'left', false, 11);
       tx(st.on ? '굵은 선: 복사–대류 평형' : '굵은 선: 복사 평형(대류 없음)', PL + PW - 6, PT + 14, st.on ? t.figBlue : t.figRed, 'right', true, 12);
       tx(st.on ? '파선: 복사 평형' : '파선: 복사–대류 평형', PL + PW - 6, PT + 31, st.on ? t.figRed : t.figBlue, 'right', false, 12);
       /* 지표의 장부 */
@@ -73,7 +73,7 @@ Sims.register('mj-gray-column-rce', {
       mx = Math.max(st.F + back, 800) * 1.06; tx('지표의 장부 (W/m²)', small ? 8 : BL - 30, BT - 32, t.figInk, 'left', true, 13, t.figPaper);
       var yb = BT + BH, k = BH / mx, bw = Math.min(64, BW * 0.3), xa = BL + BW * 0.25, xb = BL + BW * 0.75;
       ln([[BL, yb], [BL + BW, yb]], t.figInk, 1.5);
-      function bar(x, items, head) { var y = yb; items.forEach(function (q) { if (q[1] < 0.5) return; var hh = q[1] * k; ctx.fillStyle = q[2]; ctx.fillRect(x - bw / 2, y - hh, bw, hh); ctx.strokeStyle = t.figInk; ctx.lineWidth = 1.1; ctx.strokeRect(x - bw / 2, y - hh, bw, hh); tx(q[0], x, y - hh / 2 - (hh > 32 ? 7 : 0), t.figInk, hh > 32 ? 'center' : 'center', false, 11, q[2]); if (hh > 32) tx(q[1].toFixed(0), x, y - hh / 2 + 8, t.figInk, 'center', true, 12, q[2]); y -= hh; }); tx(head, x, yb + 14, t.figInk, 'center', true, 12, t.figPaper); }
+      function bar(x, items, head) { var y = yb; items.forEach(function (q) { if (q[1] < 0.5) return; var hh = q[1] * k; ctx.fillStyle = q[2]; ctx.fillRect(x - bw / 2, y - hh, bw, hh); ctx.strokeStyle = t.figInk; ctx.lineWidth = 1.1; ctx.strokeRect(x - bw / 2, y - hh, bw, hh); tx(hh > 32 ? q[0] : q[0] + ' ' + q[1].toFixed(0), x, y - hh / 2 - (hh > 32 ? 7 : 0), t.figInk, 'center', false, 11, q[2]); if (hh > 32) tx(q[1].toFixed(0), x, y - hh / 2 + 8, t.figInk, 'center', true, 12, q[2]); y -= hh; }); tx(head, x, yb + 14, t.figInk, 'center', true, 12, t.figPaper); }
       bar(xa, [['햇빛', st.F, t.figSoftAmber], ['역복사', back, t.figSoftRed]], '들어옴'); bar(xb, [['장파 방출', emit, t.figSoftRed], ['대류', Q, t.figSoftTeal]], '나감');
       rT.set(Ts.toFixed(1) + ' K'); rZ.set(st.on ? zt.toFixed(1) + ' km' : '없음(대류 꺼짐)'); rE.set(ze.toFixed(1) + ' km (' + Te.toFixed(0) + ' K)'); rQ.set(Q.toFixed(0) + ' W/m²');
     }

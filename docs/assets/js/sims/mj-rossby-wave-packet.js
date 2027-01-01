@@ -1,27 +1,28 @@
 /* 대기과학 7 ⑦⑧: 로스비파의 위상과 에너지(북반구 베타 면).
    ω = ūk − βk/(k² + l² + F), F = 0(발산 무시) 또는 1/L_R²(L_R = 1000 km), β = 2Ω cosφ/R_E.
+   F 는 본문처럼 정지한 바탕(ū = 0)에서만 켠다: 얕은 물에 평균류가 있으면 겉면의 기울기가 분자에 ūF 를 더해 이 식이 아니다.
    c = ω/k, c_gx = ū + β(k² − l² − F)/(k² + l² + F)², c_gy = 2βkl/(k² + l² + F)². */
 Sims.register('mj-rossby-wave-packet', {
   title: '로스비파 — 무늬가 가는 쪽과 에너지가 가는 쪽',
   caption: '「움직이기」를 누르고 마루 하나에 붙은 네모 표식과 묶음의 중심(속 찬 점)을 견주어 보자. 평균 서풍을 조금씩 바꾸어 마루가 땅에 대해 멈추는 바람을 찾고, 그때에도 묶음이 움직이는지 보자. 평균 바람을 음수(동풍)로 하면 어떤 파장에서도 마루가 멈추지 않는다. 공기 덩어리는 평균 바람에 실려 가며 처음 위도(파선)의 남북으로 오갈 뿐이다. ' +
-    '단순화: 북반구의 한 위도에서 f 가 남북으로 곧게 변한다고 보고(베타 면), 평균 바람은 고르며 진폭은 작다고 둔다. 묶음은 모양을 바꾸지 않고 군속도로 옮긴다고 두어 퍼짐은 보이지 않고, 묶음의 남북 폭은 보기 좋게 고른 것이다. 공기 덩어리의 흔들림은 과장했다. 「변형 반지름 보정」은 공기 기둥의 늘고 줆을 넣은 것으로 변형 반지름을 1000 km 로 둔다. 원리를 보는 모형이므로 예보·판단에 쓰지 않는다.',
+    '단순화: 북반구의 한 위도에서 f 가 남북으로 곧게 변한다고 보고(베타 면), 평균 바람은 고르며 진폭은 작다고 둔다. 묶음은 모양을 바꾸지 않고 군속도로 옮긴다고 두어 퍼짐은 보이지 않고, 묶음의 남북 폭은 보기 좋게 고른 것이다. 공기 덩어리의 흔들림은 과장했다. 「변형 반지름 보정」은 공기 기둥의 늘고 줆을 넣은 것으로, 변형 반지름을 1000 km 로 두고 본문의 식대로 정지한 바탕(평균 바람 0)에서만 셈한다. 그래서 켜 두는 동안 평균 바람은 0 에 묶이고, 끄면 앞의 값으로 돌아간다. 원리를 보는 모형이므로 예보·판단에 쓰지 않는다.',
   init: function (api) {
     var ID = 'mj-rossby-wave-packet', XM = 30000, YH = 5000, DAY = 86400, RATE = 0.5, LYM = 20000;   // 화면 1초 = 0.5일
-    var st = { lat: 40, U: 18, lx: 4500, ly: 9000, F: 0 }, t = 0, xc = 0, yc = 0, crest = null, run = false;
+    var st = { lat: 40, U: 18, lx: 4500, ly: 9000, F: 0 }, U0 = 18, t = 0, xc = 0, yc = 0, crest = null, run = false;
     function calc(lx) {
       var b = 2 * 7.292e-5 * Math.cos(st.lat * Math.PI / 180) / 6.371e6, k = 2 * Math.PI / ((lx || st.lx) * 1e3), l = st.ly > LYM ? 0 : 2 * Math.PI / (st.ly * 1e3), F = st.F ? 1e-12 : 0, Q = k * k + l * l + F;
       return { b: b, k: k, l: l, om: st.U * k - b * k / Q, c: st.U - b / Q, cgx: st.U + b * (k * k - l * l - F) / (Q * Q), cgy: 2 * b * k * l / (Q * Q) };
     }
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 1.45 : 0.68; }, label: '위에서 본 지도에서 움직이는 로스비파 묶음과, 동서 파장에 따른 위상 속도 곡선.' }), ctx = cv.ctx;
     var rB = api.readout('β '), rR = api.readout('바람에 대한 마루의 속도 c − ū '), rC = api.readout('땅에서 본 마루의 속도 c '), rX = api.readout('동서 군속도 '), rY = api.readout('남북 군속도 ');
-    function sl(key, label, min, max, step, f) { api.slider({ id: ID + '-' + key, label: label, min: min, max: max, step: step, value: st[key], format: f, onInput: function (v) { st[key] = v; reset(); } }); }
+    function sl(key, label, min, max, step, f) { return api.slider({ id: ID + '-' + key, label: label, min: min, max: max, step: step, value: st[key], format: f, onInput: function (v) { st[key] = v; reset(); } }); }
     sl('lat', '위도', 20, 70, 1, function (v) { return v + '°N'; });
-    sl('U', '평균 바람 ū(서풍이 양)', -10, 40, 0.2, function (v) { return v.toFixed(1).replace('-', '−') + ' m/s'; });
+    var sU = sl('U', '평균 바람 ū(서풍이 양)', -10, 40, 0.2, function (v) { return v.toFixed(1).replace('-', '−') + ' m/s' + (st.F ? '(보정을 켠 동안 0)' : ''); });
     sl('lx', '동서 파장', 2000, 12000, 100, function (v) { return v + ' km'; });
     sl('ly', '남북 파장', 4000, LYM + 100, 100, function (v) { return v > LYM ? '무한대(남북으로 고름)' : v + ' km'; });
-    var g0 = api.group(), bF = api.button('변형 반지름 보정', function () { st.F = st.F ? 0 : 1; bF.setAttribute('aria-pressed', st.F ? 'true' : 'false'); reset(); }, { toggle: true, parent: g0 });
+    var g0 = api.group(), bF = api.button('변형 반지름 보정(바람 0)', function () { st.F = st.F ? 0 : 1; if (st.F) U0 = st.U; bF.setAttribute('aria-pressed', st.F ? 'true' : 'false'); sU.input.disabled = !!st.F; sU.set(st.F ? 0 : U0); }, { toggle: true, parent: g0 });
     var bP = api.button('움직이기', function () { run = !run; bP.textContent = run ? '멈춤' : '움직이기'; if (run) loop.play(); else loop.pause(); }, { primary: true, parent: g0 });
-    api.button('반나절 뒤로', function () { step(0.5); draw(); }, { parent: g0 });
+    api.button('반나절 보내기', function () { step(0.5); draw(); }, { parent: g0 });
     api.button('처음으로', function () { reset(); }, { parent: g0 });
     function sig() { return { x: Math.min(6000, Math.max(3200, 0.9 * st.lx)), y: 2100 }; }
     function reset() { var c = calc(); t = 0; xc = c.cgx > 2 ? 8000 : c.cgx < -2 ? 22000 : 15000; yc = c.cgy > 1 ? -1700 : 0; crest = null; draw(); }

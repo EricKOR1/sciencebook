@@ -51,9 +51,10 @@ Sims.register('mj-mixed-layer-day', {
       clip(p3); ln(a, t.figRed, 2.8); ln(b, t.figGreen, 2.4, [3, 4]); ln([[p3.X(st.t), p3.y0], [p3.X(st.t), p3.y0 + ph]], t.figInk, 1.2, [5, 4]); ctx.restore();
       [[hn, t.figRed], [L, t.figGreen]].forEach(function (o) { if (o[0] <= zm) { ctx.beginPath(); ctx.arc(p3.X(st.t), p3.Y(o[0]), 4.5, 0, 7); ctx.fillStyle = o[1]; ctx.fill(); ctx.strokeStyle = t.figInk; ctx.lineWidth = 1.2; ctx.stroke(); } });
       tx('실선: 혼합층 꼭대기', p3.x0 + 6, p3.Y(0.93 * zm), t.figRed, 'left', true, 11); tx('점선: 상승 응결 고도', p3.x0 + 6, p3.Y(0.93 * zm) + 16, t.figGreen, 'left', true, 11);
-      if (cu) [p1, p2, p3].forEach(function (p, k) { var cx = k === 2 ? p.X(Math.min(9, Math.max(1, st.t))) : p.x0 + pw * (k ? 0.2 : 0.8), y = p.Y(L) , r = small ? 8 : 9; ctx.beginPath(); ctx.moveTo(cx - 2.1 * r, y); ctx.arc(cx - 1.2 * r, y - 0.4 * r, 0.9 * r, Math.PI * 0.85, Math.PI * 1.6); ctx.arc(cx, y - r, 1.1 * r, Math.PI * 1.1, Math.PI * 1.9); ctx.arc(cx + 1.2 * r, y - 0.4 * r, 0.9 * r, Math.PI * 1.4, Math.PI * 0.15); ctx.closePath(); ctx.fillStyle = t.figPaper; ctx.fill(); ctx.strokeStyle = t.figInk; ctx.lineWidth = 1.6; ctx.stroke(); });
+      /* 구름의 밑면은 상승 응결 고도. 꺾인 자리와 점을 가리지 않게 앞의 두 칸에서 선과 떨어진 자리에 그린다 */
+      if (cu) [p1, p2].forEach(function (p, k) { var fr = (p2.X(tn - GD * L / 1000) - p2.x0) / pw, cx = p.x0 + pw * (k ? (fr < 0.5 ? fr + 0.25 : 0.1) : 0.89), y = p.Y(L), r = small ? 8 : 9; ctx.beginPath(); ctx.moveTo(cx - 2.1 * r, y); ctx.arc(cx - 1.2 * r, y - 0.4 * r, 0.9 * r, Math.PI * 0.85, Math.PI * 1.6); ctx.arc(cx, y - r, 1.1 * r, Math.PI * 1.1, Math.PI * 1.9); ctx.arc(cx + 1.2 * r, y - 0.4 * r, 0.9 * r, Math.PI * 1.4, Math.PI * 0.15); ctx.closePath(); ctx.fillStyle = t.figPaper; ctx.fill(); ctx.strokeStyle = t.figInk; ctx.lineWidth = 1.6; ctx.stroke(); });
       rH.set(hn.toFixed(0) + ' m'); rT.set(th.toFixed(1) + ' K (아침의 바닥보다 ' + (th - TH0).toFixed(1) + ' K 높다)'); rG.set(tn.toFixed(1) + ' ℃'); rL.set(L > 0 ? L.toFixed(0) + ' m' : '0 m (지표가 포화)');
-      var jump = st.g * hn / 1000 - (th - TH0); rJ.set(jump.toFixed(1) + ' K');
+      var jump = st.g * hn / 1000 - (th - TH0); rJ.set(Math.max(0, jump).toFixed(1) + ' K');
       rC.set(fog ? '아침 지표가 이미 포화 — 이 모형의 범위 밖' : cu ? '생긴다(구름 표시)' : m === null ? '10시간 안에는 생기지 않는다' : '아직 생기지 않는다');
     }
     var loop = api.loop(function (dt) { if (!run || !(dt > 0)) return; acc = Math.min(10, acc + dt * 1.25); sT.set(acc.toFixed(1)); if (acc >= 10) stop(); });

@@ -12,9 +12,12 @@ Sims.register('mj-kohler-fate', {
     function f(x) { var a = Math.exp(x); return G / (a * a) * (st.s - eq(a)) / 100; }   /* d(ln a)/dt, 1/s */
     function crit() { if (st.k === 0) return null; var ac = Math.sqrt(3 * b() / AK); return { a: ac, s: 200 * AK / (3 * ac) }; }
     function bis(lo, hi) { var u = f(Math.log(lo)) > 0, i, m; for (i = 0; i < 80; i++) { m = Math.sqrt(lo * hi); if ((f(Math.log(m)) > 0) === u) lo = m; else hi = m; } return m; }
+    /* 안정한 평형은 봉우리의 왼쪽에만 있다. 오른쪽과 κ = 0 의 평형은 불안정하다 */
+    function stable() { var c = crit(); return !!c && st.a <= c.a && st.s <= c.s; }
     function fate() {
       var c = crit(), e = eq(st.a), d = st.s - e, near = Math.abs(d) < 1e-3;
-      if (!c) return d > 0 ? { s: '자란다 — 켈빈 효과를 이겼다', d: 1 } : { s: '증발한다 — 알갱이만 남는다', d: near ? 0 : -1 };
+      if (near && st.done !== 'max' && !stable() && !(c && st.s > c.s)) return { s: '불안정한 평형 부근 — ' + (d === 0 ? '조금만 어긋나도 떠난다' : d > 0 ? '조금씩 자라며 떠난다' : '조금씩 줄어들며 떠난다'), d: d === 0 ? 0 : d > 0 ? 1 : -1 };
+      if (!c) return d > 0 ? { s: '자란다 — 켈빈 효과를 이겼다', d: 1 } : { s: '증발한다 — 알갱이만 남는다', d: -1 };
       if (st.s > c.s) return { s: '활성화됨 — 막힘없이 자란다', d: 1 };
       if (st.a > c.a && d > 0) return { s: '활성화됨 — 이미 봉우리의 오른쪽에서 자란다', d: 1 };
       return { s: '연무 방울 — ' + (near || st.done === 'eq' ? '안정한 평형에 머문다' : d > 0 ? '조금 자라다 멈춘다' : '줄어들다 멈춘다'), d: near || st.done === 'eq' ? 0 : d > 0 ? 1 : -1 };
@@ -41,7 +44,7 @@ Sims.register('mj-kohler-fate', {
     function stop() { run = false; loop.pause(); bP.textContent = '시간 흐르게'; }
     /* ln a 를 h 만큼 옮기고 걸린 시간을 더한다. 평형을 지나치면 평형의 자리에 놓는다 */
     function step(h) {
-      var x = Math.log(st.a), v = f(x); if (Math.abs(st.s - eq(st.a)) < 2e-4) { st.done = 'eq'; return; }
+      var x = Math.log(st.a), v = f(x); if (v === 0 || (stable() && Math.abs(st.s - eq(st.a)) < 2e-4)) { st.done = 'eq'; return; }
       var s = v > 0 ? 1 : -1, x2, q = h;
       while (q > 1e-4 && f(x + s * q) * s <= 0) q /= 2;
       if (q <= 1e-4) { st.a = s > 0 ? bis(st.a, st.a * Math.exp(h)) : bis(st.a * Math.exp(-h), st.a); st.done = 'eq'; return; }

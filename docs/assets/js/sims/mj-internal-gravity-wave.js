@@ -24,7 +24,7 @@ Sims.register('mj-internal-gravity-wave', {
     var g1 = api.group(), bU = api.button('에너지 위로', function () { st.up = 1; sync(); }, { toggle: true, parent: g1 }), bD = api.button('에너지 아래로', function () { st.up = -1; sync(); }, { toggle: true, parent: g1 });
     var g2 = api.group(), bE = api.button('바람에 대해 동쪽으로', function () { st.east = 1; sync(); }, { toggle: true, parent: g2 }), bW = api.button('바람에 대해 서쪽으로', function () { st.east = -1; sync(); }, { toggle: true, parent: g2 });
     var g3 = api.group(), bP = api.button('움직이기', function () { run = !run; bP.textContent = run ? '멈춤' : '움직이기'; if (run) loop.play(); else loop.pause(); }, { primary: true, parent: g3 });
-    api.button('5분 뒤로', function () { step(300); draw(); }, { parent: g3 });
+    api.button('5분 보내기', function () { step(300); draw(); }, { parent: g3 });
     api.button('처음으로', function () { reset(); }, { parent: g3 });
     function sync() { bU.setAttribute('aria-pressed', st.up > 0); bD.setAttribute('aria-pressed', st.up < 0); bE.setAttribute('aria-pressed', st.east > 0); bW.setAttribute('aria-pressed', st.east < 0); reset(); }
     function sig() { return { x: Math.min(22, Math.max(9, 0.75 * st.lx)), z: Math.min(4.5, Math.max(2.6, 0.7 * st.lz)) }; }
@@ -89,8 +89,8 @@ Sims.register('mj-internal-gravity-wave', {
       if (st.U !== 0) { var wa = arrow(small ? 90 : 130, 14, st.U, 0, 14 + Math.abs(st.U) * 1.6, T.figTeal, 2.4); tx('바람', wa[0] + (st.U > 0 ? 8 : 14 + Math.abs(st.U) * 1.6 + 8), 14, T.figTeal, 'left', true, 12); }
       var L1 = '굵은 실선: 마루, 점선: 골, 네모: 마루 하나의 표식', L2 = '속 찬 큰 점: 묶음의 중심, 작은 점: 공기 덩어리';
       if (small) { tx(L1, x0 - 30, y1 + 50, T.figInk, 'left', false, 11); tx(L2, x0 - 30, y1 + 68, T.figInk, 'left', false, 11); } else tx(L1 + '. ' + L2, (x0 + x1) / 2, y1 + 49, T.figInk, 'center', false, 12);
-      rP.set(per(c.oh)); rB.set(per(st.N)); rG.set(per(c.om)); rX.set(sg(c.cx, 1) + ' m/s' + (still ? '' : c.cx > 0 ? ' (동쪽)' : ' (서쪽)')); rZ.set(still ? '0.0 m/s' : sg(c.cz, 1) + ' m/s' + (c.cz > 0 ? ' (위로)' : ' (아래로)'));
-      rGX.set(sg(c.cgx, 1) + ' m/s' + (Math.abs(c.cgx) < 0.05 ? '' : c.cgx > 0 ? ' (동쪽)' : ' (서쪽)')); rGZ.set(sg(c.cgz, 1) + ' m/s' + (c.cgz > 0 ? ' (위로)' : ' (아래로)'));
+      rP.set(per(c.oh)); rB.set(per(st.N)); rG.set(per(c.om)); rX.set(sg(c.cx, 1) + ' m/s' + (still ? '' : c.cx > 0 ? ' (동쪽)' : ' (서쪽)')); rZ.set(still ? '0.0 m/s' : sg(c.cz, 1) + ' m/s' + (Math.abs(c.cz) < 0.05 ? '' : c.cz > 0 ? ' (위로)' : ' (아래로)'));
+      rGX.set(sg(c.cgx, 1) + ' m/s' + (Math.abs(c.cgx) < 0.05 ? '' : c.cgx > 0 ? ' (동쪽)' : ' (서쪽)')); rGZ.set(sg(c.cgz, 1) + ' m/s' + (Math.abs(c.cgz) < 0.05 ? '' : c.cgz > 0 ? ' (위로)' : ' (아래로)'));
     }
     var loop = api.loop(function (dt) { if (!run || !(dt > 0)) return; step(dt * RATE); draw(); });
     loop.pause(); api.onResize(draw); sync();

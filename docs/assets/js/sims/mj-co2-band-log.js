@@ -4,7 +4,7 @@
 Sims.register('mj-co2-band-log', {
   title: '이산화 탄소 띠의 날개와 강제력',
   caption: '농도를 두 배씩 올리면서 τ = 1 인 가장자리가 몇 cm⁻¹ 씩 밀려나는지 재어 보자. 띠의 가운데는 처음부터 불투명한데도 나가는 장파는 계속 준다. 강제력 그래프를 로그 축으로 바꾸어 곡선의 꼴을 견주고, 성층권 온도를 지표 온도 가까이 올리면 강제력이 어떻게 되는지 확인하자. ' +
-    '단순화: 띠의 너비 l = 10.2 cm⁻¹ 과 가운데의 광학 두께 7000(280 ppm)은 모양을 어림한 도식용 값이다. 빛은 성층권이나 지표 두 곳에서만 떠난다고 보고, 수증기·구름과 겹치는 것과 성층권의 조정은 뺐다. 경험식은 실제 대기에 맞춘 것이라 두 온도를 바꾸어도 변하지 않는다.',
+    '농도 막대는 두 배마다 여덟 칸으로 나뉜다. 단순화: 띠의 너비 l = 10.2 cm⁻¹ 과 가운데의 광학 두께 7000(280 ppm)은 모양을 어림한 도식용 값이다. 빛은 성층권이나 지표 두 곳에서만 떠난다고 보고, 수증기·구름과 겹치는 것과 성층권의 조정은 뺐다. 경험식은 실제 대기에 맞춘 것이라 두 온도를 바꾸어도 변하지 않는다.',
   init: function (api) {
     var ID = 'mj-co2-band-log', L = 10.2, N0 = 667, st = { i: 8, Ts: 288, Tq: 220, log: false };
     function B(n, T) { var h = 6.62607e-34, c = 2.99792458e8, k = 1.380649e-23, v = n * 100; return Math.PI * 2 * h * c * c * v * v * v / (Math.exp(h * c * v / (k * T)) - 1) * 100; }
@@ -18,7 +18,7 @@ Sims.register('mj-co2-band-log', {
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 2.25 : 0.72; }, label: '파수에 따른 광학 두께, 우주로 나가는 스펙트럼, 강제력과 농도의 그래프' });
     var ctx = cv.ctx;
     var rC = api.readout('농도 '), rE = api.readout('τ = 1 인 가장자리 '), rD = api.readout('280 ppm 때보다 밀려난 폭(한쪽) '), rM = api.readout('모형의 강제력 '), rP = api.readout('경험식 5.35 ln(C/C₀) ');
-    var sC = api.slider({ id: ID + '-c', label: '이산화 탄소 농도(두 배마다 여덟 칸)', min: -16, max: 24, step: 1, value: st.i, format: function (v) { return conc(+v).toFixed(0) + ' ppm'; }, onInput: function (v) { st.i = +v; draw(); } });
+    var sC = api.slider({ id: ID + '-c', label: '이산화 탄소 농도', min: -16, max: 24, step: 1, value: st.i, format: function (v) { return conc(+v).toFixed(0) + ' ppm'; }, onInput: function (v) { st.i = +v; draw(); } });
     api.slider({ id: ID + '-s', label: '지표 온도', min: 260, max: 310, step: 1, value: st.Ts, format: function (v) { return v + ' K'; }, onInput: function (v) { st.Ts = +v; draw(); } });
     api.slider({ id: ID + '-q', label: '성층권 온도', min: 200, max: 288, step: 1, value: st.Tq, format: function (v) { return v + ' K'; }, onInput: function (v) { st.Tq = +v; draw(); } });
     var g = api.group();
