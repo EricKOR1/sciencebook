@@ -69,8 +69,8 @@ Sims.register('mj-reverberation-lab', {
       var T = api.tokens(), w = cv.w, h = cv.h, nar = w < 560;
       ctx.clearRect(0, 0, w, h);
       var A = nar ? { x: 1, y: 22, w: w - 2, h: h * 0.43 } : { x: 1, y: 22, w: w * 0.47, h: h - 24 };
-      var B = nar ? { x: 34, y: h * 0.53, w: w - 44, h: h * 0.19 } : { x: w * 0.47 + 42, y: 22, w: w * 0.53 - 52, h: h * 0.44 };
-      var Cc = nar ? { x: 34, y: h * 0.80, w: w - 44, h: h * 0.14 } : { x: B.x, y: h * 0.63, w: B.w, h: h * 0.27 };
+      var B = nar ? { x: 34, y: h * 0.52, w: w - 44, h: h * 0.18 } : { x: w * 0.47 + 42, y: 22, w: w * 0.53 - 52, h: h * 0.44 };
+      var Cc = nar ? { x: 34, y: h * 0.795, w: w - 44, h: h * 0.145 } : { x: B.x, y: h * 0.63, w: B.w, h: h * 0.27 };
       scene(T, A); curves(T, B); ccf(T, Cc);
       var s = D.s, v = fwhm(), q = mvir() / st.M;
       rL.set(st.R + '일'); rG.set((st.R * (1 - s)).toFixed(st.R < 20 ? 1 : 0) + '~' + (st.R * (1 + s)).toFixed(st.R < 20 ? 1 : 0) + '일'); rC.set(D.cen.toFixed(1) + '일');
@@ -104,7 +104,7 @@ Sims.register('mj-reverberation-lab', {
       var bl = st.R >= 40 ? 20 : st.R >= 15 ? 10 : 2; seg(r.x + 12, r.y + r.h - 14, r.x + 12 + bl * k, r.y + r.h - 14, T.figInk, 2.5); txt(T, bl + '광일', r.x + 12, r.y + r.h - 22, { h: 1 });
       ctx.restore();
       txt(T, st.side ? '옆에서 본 단면(시선과 고리의 축을 담은 면)' : '고리를 그 면에 수직으로 내려다본 모습', r.x + 2, 14, { b: 1 });
-      txt(T, '파선 — 중심의 빛이 지금 닿은 곳', r.x + r.w - 8, r.y + r.h - 28, { a: 'right', z: 11, h: 1 }); txt(T, '굵은 선 — 관측자에게 지금 빛이 닿는 곳', r.x + r.w - 8, r.y + r.h - 12, { a: 'right', z: 11, h: 1 });
+      txt(T, st.irr ? '파선 — 가장 밝던 때의 빛이 지금 닿은 곳' : '파선 — 중심의 빛이 지금 닿은 곳', r.x + r.w - 8, r.y + r.h - 28, { a: 'right', z: 11, h: 1 }); txt(T, '굵은 선 — 관측자가 지금 그 메아리를 보는 곳', r.x + r.w - 8, r.y + r.h - 12, { a: 'right', z: 11, h: 1 });
     }
     function curves(T, r) {
       box(T, r); var X = function (t) { return r.x + (t - D.a) / (D.b - D.a) * r.w; }, mid = r.y + r.h * 0.5, hh = r.h * 0.5 - 20;

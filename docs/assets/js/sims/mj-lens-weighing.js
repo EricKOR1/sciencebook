@@ -59,7 +59,7 @@ Sims.register('mj-lens-weighing', {
       p.ci(cx, cy, 7, T.figAmber, T.figInk, 1.2); p.ci(cx + st.bx * k, cy - st.by * k, Math.max(rs * k, 6), null, T.figRed, 2, [3, 3]);
       p.tx('렌즈', cx, cy + 18, 'center'); p.tx('광원', cx + st.bx * k, cy - st.by * k - Math.max(rs * k, 6) - 9, 'center'); p.tx('θ_E', cx - m.tE * k * 0.707 - 6, cy + m.tE * k * 0.707 + 10, 'right');
       var u = H / 2, x0 = w < 560 ? 8 : 20, y0 = h - 16; p.ln([[x0, y0], [x0 + u * k, y0]], T.figInk, 3); p.tx(u + '″', x0 + u * k / 2, y0 - 13, 'center');
-      if (w >= 560) { [['굵은 상', '렌즈가 만든 상'], ['점선 원', '아인슈타인 반지름'], ['점선 동그라미', '광원의 본래 자리']].forEach(function (q, j) { p.tx(q[0], 14, 46 + j * 40, 'left', true); p.tx(q[1], 14, 62 + j * 40); }); p.tx('눈금은 θ_E 에 맞추어', w - 12, h - 34, 'right', false, 12); p.tx('단계로 바뀐다', w - 12, h - 17, 'right', false, 12); }
+      if (w >= 560) { [['채운 모양', '렌즈가 만든 상'], ['점선 원', '아인슈타인 반지름'], ['점선 동그라미', '광원의 본래 자리']].forEach(function (q, j) { p.tx(q[0], 14, 46 + j * 40, 'left', true); p.tx(q[1], 14, 62 + j * 40); }); p.tx('눈금은 θ_E 에 맞추어', w - 12, h - 34, 'right', false, 12); p.tx('단계로 바뀐다', w - 12, h - 17, 'right', false, 12); }
       /* 옆모습: 가로는 동행 거리, 세로는 동행 길이(크게 부풀림). β d_C2 = θ d_C2 − (꺾임)(d_C2 − d_C1) */
       var q2 = pen(side, T), W = side.w, Hh = side.h, y1 = Hh / 2 + 4, a = 34, z = W - 44, X = function (d) { return a + d / m.c2 * (z - a); }, sc = (Hh / 2 - 34) / Math.max(m.tp * m.c1, m.b * m.c2, H * 0.3 * m.c2, m.tm ? -m.tm * m.c1 : 0), Y = function (v) { return y1 - v * sc; };
       q2.tx('옆에서 본 빛줄기 (각은 크게 부풀렸다)', W / 2, 12, 'center', true, 13);

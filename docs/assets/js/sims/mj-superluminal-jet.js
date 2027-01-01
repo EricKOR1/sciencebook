@@ -31,7 +31,7 @@ Sims.register('mj-superluminal-jet', {
       var T = api.tokens(), w = cv.w, h = cv.h, nar = w < 560;
       ctx.clearRect(0, 0, w, h);
       var A = nar ? { x: 1, y: 22, w: w - 2, h: h * 0.40 } : { x: 1, y: 22, w: w - 2, h: h * 0.50 };
-      var y2 = A.y + A.h + 30, B = nar ? { x: 1, y: y2, w: w - 2, h: h * 0.20 } : { x: 1, y: y2, w: w * 0.38, h: h - y2 - 4 };
+      var y2 = A.y + A.h + (nar ? 46 : 30), B = nar ? { x: 1, y: y2, w: w - 2, h: h * 0.20 } : { x: 1, y: y2, w: w * 0.38, h: h - y2 - 4 };
       var C = nar ? { x: 34, y: y2 + h * 0.20 + 28, w: w - 50, h: h - (y2 + h * 0.20 + 28) - 38 } : { x: w * 0.38 + 44, y: y2, w: w * 0.62 - 64, h: h - y2 - 38 };
       side(T, A); sky(T, B); curve(T, C);
       var a = app(st.b, st.th); rG.set(sig(gam(st.b))); rA.set(sig(Math.abs(a) < 1e-9 ? 0 : a)); rD.set(sig(dop(st.b, st.th))); rI.set((1 - st.b * Math.cos(rad(st.th))).toFixed(3) + '년');
@@ -47,12 +47,12 @@ Sims.register('mj-superluminal-jet', {
       });
       for (j = -1; j <= 1; j += 2) disc(cx + j * st.b * st.t * c * k, cy - j * st.b * st.t * s * k, 6, j > 0 ? T.figBlue : T.figPanel, j > 0 ? T.figInk : T.figRed, 2);
       disc(cx, cy, 5, T.figInk, T.figPanel, 1.5);
-      [1, -1].forEach(function (q) { if (st.t * st.b * k < 26) return; txt(T, q > 0 ? '덩이 1' : '덩이 2', cx + q * st.b * st.t * c * k, cy - q * st.b * st.t * s * k + (q * s >= 0 === (q > 0) && q > 0 ? -12 : 22), { a: 'center', b: 1, h: 1 }); });
+      [1, -1].forEach(function (q) { if (st.t * st.b * k < 26) return; txt(T, q > 0 ? '덩이 1' : '덩이 2', cx + q * (st.b * st.t * c * k + (s > 0.8 && st.t > 8.5 ? (c < 0 ? -28 : 28) : 0)), Math.max(r.y + 14, Math.min(r.y + r.h - 6, cy - q * st.b * st.t * s * k + (q > 0 ? -12 : 22))), { a: 'center', b: 1, h: 1 }); });
       ctx.beginPath(); ctx.arc(cx, cy, 24, -rad(st.th), 0); ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.4; ctx.stroke(); txt(T, 'θ', cx + 36 * Math.cos(rad(st.th / 2)), cy - 36 * Math.sin(rad(st.th / 2)) + 4, { a: 'center', b: 1, h: 1 });
       var ax = r.x + r.w - 10; seg(ax - 46, r.y + 32, ax - 7, r.y + 32, T.figInk, 1.6); head(ax, r.y + 32, T.figInk); txt(T, '먼 관측자 쪽', ax, r.y + 20, { a: 'right', h: 1 });
       seg(r.x + 12, r.y + r.h - 12, r.x + 12 + 2 * k, r.y + r.h - 12, T.figInk, 2.5); txt(T, '2광년', r.x + 12, r.y + r.h - 20, { h: 1 });
       ctx.restore();
-      txt(T, '옆에서 본 모습 — ' + st.t.toFixed(1) + '년째', r.x + 2, 14, { b: 1 }); txt(T, '실선 원 — 덩이 1 의 파면, 점선 원 — 덩이 2', r.x + r.w - 8, r.y + r.h - 12, { a: 'right', z: 11, h: 1 });
+      txt(T, '옆에서 본 모습 — ' + st.t.toFixed(1) + '년째', r.x + 2, 14, { b: 1 }); txt(T, '실선 원 — 덩이 1 의 파면, 점선 원 — 덩이 2', r.x + r.w - 8, r.y + r.h + (cv.w < 560 ? 15 : -12), { a: 'right', z: 11, h: 1 });
     }
     function sky(T, r) {
       // 관측자의 시계로 1년 동안 하늘에서 움직인 거리(광년) = β_app

@@ -1,8 +1,8 @@
 /* 천문·천체물리학 12 ②·④: 밀도 대비의 성장. D(a) = (5/2)Ωm (H/H0) ∫da/(aH/H0)³ (물질 + 곡률 + 우주 상수),
-   복사는 ② 의 1 + (3/2)a/a_eq 를 곱해 잇는다. 바리온은 재결합 뒤 ④ 의 δ_b/δ_c = 1 − 3a*/a + 2(a*/a)^{3/2}. */
+   복사는 ② 의 1 + (3/2)a/a_eq 를 곱해 잇는다. 바리온은 재결합 뒤 ④ 의 δ_b/δ_c = 1 − 3/x + 2x^{−3/2} (x = a ÷ 재결합 때의 a). */
 Sims.register('mj-perturbation-growth', {
   title: '얼룩이 자라는 우주',
-  caption: '「우주 키우기」를 누르거나 척도 인자를 움직여 보자. 오른쪽 그래프에서 암흑 물질의 선은 어느 시대에 가파르고 어느 시대에 눕는가? 우주의 내용물을 바꾸면 지금의 D 는 어떻게 되는가? 같아짐을 재결합 뒤로 늦추면 지금의 대비는 커지는가 작아지는가? ' +
+  caption: '「우주 키우기」를 누르거나 척도 인자를 움직여 보자. 오른쪽 그래프에서 암흑 물질의 선은 어느 시대에 가파르고 어느 시대에 눕는가? 우주의 내용물을 바꾸면 지금의 D 는 어떻게 되는가? 같아짐을 늦추면 지금의 대비는 커지는가 작아지는가? ' +
     '단순화: 선형 이론이다. 가장 밀한 곳의 대비가 1 을 넘으면 식이 맞지 않으므로 점의 모임을 거기서 멈춘다. 내용물과 같아짐의 때를 따로 고르므로 실제로는 짝이 맞지 않는 우주도 만들어진다. 재결합 전 바리온의 출렁임은 세기와 횟수를 정해 둔 모식이다.',
   init: function (api) {
     var ID = 'mj-perturbation-growth', AR = 1 / 1101, L0 = -5, L1 = 1;
@@ -78,7 +78,7 @@ Sims.register('mj-perturbation-growth', {
       var p1 = [], p1b = [], p2 = []; for (i = 0; i <= 900; i++) { var u = L0 + i / 150, q = Math.pow(10, u), v = dc(q), z = [X(u), Y(v)]; if (v <= 1) p1.push(z); else { if (!p1b.length && p1.length) p1b.push(p1[p1.length - 1]); p1b.push(z); } p2.push([X(u), Y(Math.max(db(q), 1e-8))]); }
       ln(p2, T.figRed, 2); if (p1.length) ln(p1, T.figBlue, 2.8); if (p1b.length) ln(p1b, T.figBlue, 2, [5, 4]);
       ctx.restore(); ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.2; ctx.strokeRect(l, t, R - l, b - t);
-      tx('같아짐', X(le) - 4, t + 12 + (le > lr - 0.7 ? 17 : 0), 'right'); tx('재결합', X(lr) + 4, t + 12); tx('오늘', X(0) + 4, b - 12); if (lL < L1) tx('Λ', X(lL) - 5, b - 12, 'right'); tx('δ = 1', l + 6, Y(1) - 9);
+      tx('같아짐', X(le) - 4, t + 12 + (le > lr - 0.7 ? 17 : 0), 'right'); tx('재결합', X(lr) + 4, t + 12); tx('오늘', X(0) + 4, b - 12); if (lL < L1) tx('Λ', X(lL) - 5, b - 12, 'right'); tx('δ = 1', l + 6, Y(1) + 11);
       tx('암흑 물질', l + 8, Math.max(t + 46, Y(dc(2e-5)) - 11), 'left', true); var yb = Y(dr() / 60) - 11; tx('바리온', l + 8, Math.min(yb, b - 12), 'left', true);
       [[c, T.figBlue], [db(a), T.figRed]].forEach(function (q) { var y = Math.max(t, Math.min(b, Y(Math.max(q[0], 1e-8)))); ctx.beginPath(); ctx.arc(X(la), y, 5.5, 0, 7); ctx.fillStyle = q[1]; ctx.fill(); ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.5; ctx.stroke(); });
       oA.set(az(a)); oD.set(num(D(a))); oN.set(D(1).toFixed(3)); oM.set(Math.round(D(1) / D(AR)) + '배'); oR.set(Math.round(G(1) / G(AR)) + '배'); oC.set(num(c)); oB.set(num(Math.max(db(a), 1e-9)));
