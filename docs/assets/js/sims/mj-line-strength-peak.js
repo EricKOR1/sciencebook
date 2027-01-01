@@ -97,7 +97,7 @@ Sims.register('mj-line-strength-peak', {
       });
       var la = Math.log10(Math.max(ab, 1e-300));
       if (la >= YMIN) { ctx.fillStyle = T[L.c]; ctx.strokeStyle = T.figInk; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(X(st.T), Y(la), 6.5, 0, 6.3); ctx.fill(); ctx.stroke(); }
-      else { ctx.fillStyle = T.figInk; ctx.textAlign = X(st.T) > (x0 + x1) / 2 ? 'right' : 'left'; ctx.fillText('눈금 아래(10⁻¹² 보다 작다)', X(st.T) + (X(st.T) > (x0 + x1) / 2 ? -6 : 6), py1 - 8); }
+      else { ctx.fillStyle = T.figInk; ctx.textAlign = X(st.T) > (x0 + x1) / 2 ? 'right' : 'left'; ctx.lineWidth = 4; ctx.strokeStyle = T.figPanel; ctx.strokeText('눈금 아래(10⁻¹² 보다 작다)', X(st.T) + (X(st.T) > (x0 + x1) / 2 ? -6 : 6), py1 - 8); ctx.fillText('눈금 아래(10⁻¹² 보다 작다)', X(st.T) + (X(st.T) > (x0 + x1) / 2 ? -6 : 6), py1 - 8); }
     }
     api.onResize(draw); draw();
   },

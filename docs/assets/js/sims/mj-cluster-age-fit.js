@@ -43,6 +43,7 @@ Sims.register('mj-cluster-age-fit', {
       for (i = 0; i <= 50; i++) { var v = 11 + (ms - 11) * i / 50; low.push([interp(v, 1, 0), v]); }
       var b = [[cs, ms], [cs - sl * 0.6, ms - 0.6], [c, m + 0.55], [c, m]];
       for (i = 0; i <= 24; i++) { var t = i / 24, s = 1 - t, w = [s * s * s, 3 * s * s * t, 3 * s * t * t, t * t * t]; arc.push([Math.max(c, b.reduce(function (q, e, j) { return q + w[j] * e[0]; }, 0)), b.reduce(function (q, e, j) { return q + w[j] * e[1]; }, 0)]); }
+      arc.forEach(function (q) { q[1] = Math.min(q[1], interp(q[0], 0, 1)); });   // 영년 주계열보다 어두워지지 않게
       var up = crom([[c, m + 0.35]].concat(K.p.slice(0, 6)), 16).map(function (q) { return [Math.max(c, q[0]), q[1]]; });
       // 질량을 매긴다: 영년 주계열의 제자리에서 붉고 밝은 쪽으로 옮겨 온 만큼을 되돌려 읽는다
       var near = arc.concat(up.slice(1, 17)), sh = K.p[1][0] - interp(K.m, 2, 0), nm = [], big = 0;

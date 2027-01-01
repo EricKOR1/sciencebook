@@ -44,7 +44,7 @@ Sims.register('mj-stellar-fire-focus', {
       /* 배치 */
       var S = small ? { x: 0, y: 0, w: w, h: w * 1.0 } : { x: 0, y: 0, w: w * 0.44, h: h }, cx = S.x + S.w / 2, rad = small ? Math.min(w * 0.36, 150) : Math.min(S.w * 0.42, h * 0.33), cy = S.y + 34 + rad;
       tx('별 단면의 에너지 생성률 ε/ε_c', cx, 15, 'center', true, 13);
-      for (i = 60; i >= 1; i--) { var r1 = i / 60, e = Math.pow(interp(rf, TH, r1 - 0.5 / 60), 3 + st.nu); if (e < 0.003) continue; ctx.beginPath(); ctx.arc(cx, cy, r1 * rad, 0, 7); ctx.arc(cx, cy, (i - 1) / 60 * rad, 0, 7, true); ctx.globalAlpha = e; ctx.fillStyle = T.figAmber; ctx.fill(); ctx.globalAlpha = 1; }
+      for (i = 60; i >= 1; i--) { var r1 = i / 60, e = Math.pow(interp(rf, TH, r1 - 0.5 / 60), 3 + st.nu); if (e < 0.003) continue; ctx.beginPath(); ctx.arc(cx, cy, r1 * rad, 0, 2 * Math.PI); ctx.moveTo(cx + (i - 1) / 60 * rad, cy); ctx.arc(cx, cy, (i - 1) / 60 * rad, 0, 2 * Math.PI, true); ctx.globalAlpha = e; ctx.fillStyle = T.figAmber; ctx.fill(); ctx.globalAlpha = 1; }
       ring(rad, T.figInk, 2); tx('표면', cx, cy + rad + 12, 'center', false, 12);
       if (res.conv && res.rc > 0.004) ring(res.rc * rad, T.figBlue, 2.6);
       ring(res.rh * rad, T.figRed, 2.4, [5, 3]);

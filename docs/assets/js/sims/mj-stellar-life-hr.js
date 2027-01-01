@@ -5,8 +5,8 @@ Sims.register('mj-stellar-life-hr', {
   init: function (api) {
     var TSUN = 5772, YR = 3.156e7;
     function radius(L, T) { return Math.sqrt(L) * Math.pow(TSUN / T, 2); }
-    function tDyn(M, R) { return 27 * 60 * Math.sqrt(R * R * R / M); }            // 초
-    function tKH(M, R, L) { return 3.1e7 * M * M / (R * L); }                     // 년
+    function tDyn(M, R) { return 1593 * Math.sqrt(R * R * R / M); }               // 초 — 태양 √(R³/GM) = 1593 s(27분)
+    function tKH(M, R, L) { return 3.14e7 * M * M / (R * L); }                    // 년 — 태양 GM²/RL = 3.14e7 년
     function tNuc(M, L) { return 1.0e10 * M / L; }                                // 년 (f = 0.1)
     function rgbCore(L) { return Math.pow(L / 2.3e5, 1 / 6); }                    // 적색 거성: L = 2.3e5 Mc^6
     // 층: [이름, 바깥 반지름(0~1), 종류]  종류: conv 대류, rad 복사, shell 연소 껍질, burn 연소 중심, core 타지 않는 중심핵
@@ -33,7 +33,7 @@ Sims.register('mj-stellar-life-hr', {
         { n: '헬륨 섬광 뒤의 이동', t: '아주 짧다', k: 1, i: 'he', c: '헬륨', dash: true, p: [[3100, 2500, 0.9, 0.47], [3700, 1200, 0.9, 0.47], [4140, 400, 0.9, 0.47], [4470, 130, 0.9, 0.47], [4700, 50, 0.9, 0.47]] },
         { n: '중심 헬륨 연소', t: '약 1억 년', k: 2, i: 'he', c: '헬륨', p: [[4700, 50, 0.9, 0.47], [4700, 50, 0.9, 0.48]] },
         { n: '점근 거성 가지', t: '1000만 년대', k: 3, i: 'agb', c: '탄소·산소', p: [[4700, 50, 0.9, 0.48], [4590, 180, 0.88, 0.50], [4350, 600, 0.85, 0.515], [3990, 1400, 0.78, 0.53], [3300, 4000, 0.60, 0.54]] },
-        { n: '행성상 성운의 중심별', t: '약 1만 년', k: 1, i: 'pn', c: '탄소·산소', p: [[3300, 4000, 0.541, 0.54], [10000, 4200, 0.541, 0.54], [40000, 4100, 0.541, 0.54], [100000, 3900, 0.541, 0.54], [130000, 900, 0.54, 0.54], [95000, 12.4, 0.54, 0.54]] },
+        { n: '행성상 성운의 중심별', t: '약 1만 년', k: 5, i: 'pn', c: '탄소·산소', p: [[3300, 4000, 0.541, 0.54], [10000, 4200, 0.541, 0.54], [40000, 4100, 0.541, 0.54], [100000, 3900, 0.541, 0.54], [130000, 900, 0.54, 0.54], [95000, 12.4, 0.54, 0.54]] },
         { n: '백색 왜성의 냉각', t: '수십억 년 넘게', k: 1, i: 'wd', c: '탄소·산소', wd: true, p: [[95000, 12.4, 0.54, 0.54], [30000, 0.1234, 0.54, 0.54], [9600, 0.00129, 0.54, 0.54]] },
       ],
       5: [
@@ -43,7 +43,7 @@ Sims.register('mj-stellar-life-hr', {
         { n: '적색 거성 가지', t: '짧다', k: 1, i: 'sg', c: '헬륨', p: [[4900, 700, 5, 0.52], [4650, 850, 5, 0.55], [4250, 1550, 5, 0.6]] },
         { n: '조용한 점화와 청색 고리', t: '약 2000만 년', k: 2, i: 'he', c: '헬륨', p: [[4250, 1550, 5, 0.6], [4600, 950, 5, 0.65], [6000, 1200, 5, 0.75], [8000, 2000, 5, 0.9], [6500, 2600, 4.95, 1.0], [4500, 2500, 4.9, 1.05]] },
         { n: '점근 거성 가지', t: '100만 년대', k: 3, i: 'agb', c: '탄소·산소', p: [[4500, 2500, 4.9, 0.85], [4000, 7000, 4.8, 0.88], [3500, 16000, 4, 0.92], [3200, 24800, 1.6, 0.94]] },
-        { n: '행성상 성운의 중심별', t: '1만 년보다 짧다', k: 1, i: 'pn', c: '탄소·산소', p: [[3200, 24800, 0.941, 0.94], [20000, 25000, 0.941, 0.94], [120000, 24000, 0.941, 0.94], [165000, 4000, 0.94, 0.94], [120000, 14.5, 0.94, 0.94]] },
+        { n: '행성상 성운의 중심별', t: '1만 년보다 짧다', k: 5, i: 'pn', c: '탄소·산소', p: [[3200, 24800, 0.941, 0.94], [20000, 25000, 0.941, 0.94], [120000, 24000, 0.941, 0.94], [165000, 4000, 0.94, 0.94], [120000, 14.5, 0.94, 0.94]] },
         { n: '백색 왜성의 냉각', t: '수십억 년 넘게', k: 1, i: 'wd', c: '탄소·산소', wd: true, p: [[120000, 14.5, 0.94, 0.94], [35000, 0.1049, 0.94, 0.94], [11500, 0.00122, 0.94, 0.94]] },
       ],
       15: [
@@ -57,7 +57,7 @@ Sims.register('mj-stellar-life-hr', {
         { n: '철 중심핵의 붕괴', t: '몇 분의 1초', k: 0, i: 'fe', c: '철', p: [[3463, 87000, 15, 1.4], [3463, 87000, 15, 1.4]] },
       ],
     };
-    var CLOCK = ['동역학의 시계', '열의 시계', '핵의 시계', '바람과 껍질 연소의 경주', '핵의 시계(중성미자가 재촉한다)'];
+    var CLOCK = ['동역학의 시계', '열의 시계', '핵의 시계', '바람과 껍질 연소의 경주', '핵의 시계(중성미자가 재촉한다)', '핵의 시계(얇게 남은 외피를 껍질이 태운다)'];
     var st = { m: 1, u: 0, lines: true, acc: 0 };
     function at(m, u) {
       var S = STARS[m], k = Math.min(S.length - 1, Math.floor(u)), s = S[k], f = Math.min(1, u - k), n = s.p.length - 1;
@@ -73,7 +73,7 @@ Sims.register('mj-stellar-life-hr', {
       if (y >= 1e4) return sig(y / 1e4) + '만 년';
       return sig(y) + '년';
     }
-    function fmtS(s) { return s < 90 ? sig(s) + '초' : s < 5400 ? sig(s / 60) + '분' : s < 129600 ? sig(s / 3600) + '시간' : s < 2 * YR ? sig(s / 86400) + '일' : fmtYr(s / YR); }
+    function fmtS(s) { return s < 90 ? sig(s) + '초' : s < 3600 ? sig(s / 60) + '분' : s < 129600 ? sig(s / 3600) + '시간' : s < 2 * YR ? sig(s / 86400) + '일' : fmtYr(s / YR); }
 
     var cv = api.canvas({ aspect: function (w) { return w < 560 ? 2.35 : 0.80; }, label: '별의 H–R도 자취, 속의 단면, 세 시간 규모' }), ctx = cv.ctx;
     var rS = api.readout('단계'), rT = api.readout('이 단계의 길이'), rL = api.readout('광도'), rR = api.readout('반지름'), rTe = api.readout('유효 온도'), rC = api.readout('중심핵'), rK = api.readout('지금 가고 있는 시계');
@@ -164,7 +164,7 @@ Sims.register('mj-stellar-life-hr', {
     }
     function drawClock(T, r, o) {
       var nar = r[2] < 560, x0 = r[0] + (nar ? 8 : 12), x1 = r[0] + r[2] - 12, top = r[1] + 16, rows = [['동역학 t_dyn', o.dyn, fmtS(o.dyn), 0], ['열 t_KH', o.kh * YR, fmtYr(o.kh), 1], ['핵 t_nuc', o.nuc * YR, o.s.wd ? '연료 없음' : fmtYr(o.nuc), 2]], bx = x0 + (nar ? 84 : 96), X = function (s) { return bx + Math.log10(Math.max(s, 1)) / 19.5 * (x1 - bx - 84); }, dh = (r[3] - 42) / 3;
-      var act = o.s.k === 4 ? 2 : o.s.k;
+      var act = o.s.k >= 4 ? 2 : o.s.k;
       [[1, '1초'], [3600, '1시간'], [YR, '1년'], [1e4 * YR, '1만 년'], [1e8 * YR, '1억 년'], [1e12 * YR, '1조 년']].filter(function (t, i) { return !nar || i % 2 === 0 || i === 5; }).filter(function (t, i) { return !nar || i !== 2; }).forEach(function (t) { var x = X(t[0]); ctx.strokeStyle = T.figLine; ctx.globalAlpha = 0.6; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(x, top - 6); ctx.lineTo(x, top + 3 * dh); ctx.stroke(); ctx.globalAlpha = 1; txt(T, t[1], x, top + 3 * dh + 14, { a: 'center', z: 11, c: T.figMuted }); });
       rows.forEach(function (q, i) {
         var y = top + i * dh, on = act === q[3] || (act === 3 && i === 2); txt(T, (on ? '▶ ' : '') + q[0], x0, y + dh * 0.5 + 2, { b: on, z: 12 });

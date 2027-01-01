@@ -2,10 +2,10 @@
    S/N = N⋆t / √(N⋆t + N_sky Ω t + n_pix N_dark t + n·n_pix σ_R²),  N⋆ = η·8.8e9·10^(−0.4m)·πD²/4 × (원 안의 몫 1 − e^(−r²/2s²)) */
 Sims.register('mj-exposure-time-calculator', {
   title: '노출 시간 계산기 — 어느 잡음이 이기는가',
-  caption: '노출 시간을 늘리며 별이 하늘에서 떠오르는 것을 보자. 막대에서 읽기 잡음이 이기는 동안 S/N 은 시간에 비례하고, 별이나 하늘의 광자가 이기면 제곱근으로 눕는다. 노출을 여러 장으로 나누면 읽기 잡음만 늘어난다. 원을 줄이면 하늘이 덜 들어오지만 별빛도 흘린다. 회절 한계로 바꾸면 카메라도 상에 맞추어 화소를 반치 전폭의 절반, 원의 반지름을 반치 전폭의 1.5배로 한다. 별의 상은 정규 분포로, η = 0.40, 암전류 0.010 전자/(초·화소), V 띠로 놓았다. 화소의 포화와 플랫의 오차, 우주선의 흔적은 넣지 않았다.',
+  caption: '노출 시간을 늘리며 별이 하늘에서 떠오르는 것을 보자. 막대에서 읽기 잡음이 이기는 동안 S/N 은 시간에 비례하고, 별이나 하늘의 광자가 이기면 제곱근으로 눕는다. 노출을 여러 장으로 나누면 읽기 잡음만 늘어난다. 원을 줄이면 하늘이 덜 들어오지만 별빛도 흘린다. 회절 한계로 바꾸면 카메라도 상에 맞추어 화소를 반치 전폭의 절반, 원의 반지름을 반치 전폭의 1.5배로 한다. 작은 구경에서 시상이 회절 한계보다 작으면 회절 한계를 상의 크기로 쓴다. 별의 상은 정규 분포로, η = 0.40, 암전류 0.010 전자/(초·화소), V 띠로 놓았다. 화소의 포화와 플랫의 오차, 우주선의 흔적은 넣지 않았다.',
   init: function (api) {
     var id = 'mj-exposure-time-calculator-', st = { m: 18, D: 1, see: 0.8, sky: 20, R: 5, t: 30, n: 1, r: 1.5, dif: false, seed: 7 }, T, N = 41, DARK = 0.01;
-    function geo() { var f = st.dif ? 1.03 * 0.55e-6 / st.D * 206265 : st.see; return { f: f, s: f / 2.3548, r: st.dif ? 1.5 * f : st.r, px: st.dif ? f / 2 : 0.5 }; }
+    function geo() { var q = 1.03 * 0.55e-6 / st.D * 206265, f = st.dif ? q : Math.max(st.see, q); return { f: f, s: f / 2.3548, r: st.dif ? 1.5 * f : st.r, px: st.dif ? f / 2 : 0.5 }; }
     function calc(t) {
       var g = geo(), k = 0.4 * 8.8e9 * Math.PI * st.D * st.D / 4, om = Math.PI * g.r * g.r, np = om / g.px / g.px, fr = 1 - Math.exp(-g.r * g.r / 2 / g.s / g.s);
       var o = { g: g, fr: fr, full: k * Math.pow(10, -0.4 * st.m) * t, skyA: k * Math.pow(10, -0.4 * st.sky) * t, np: np };
@@ -50,7 +50,7 @@ Sims.register('mj-exposure-time-calculator', {
       ctx.save(); ctx.beginPath(); ctx.rect(x0, y0, x1 - x0, y1 - y0); ctx.clip(); ctx.strokeStyle = T.figBlue; ctx.lineWidth = 2.6; ctx.beginPath();
       for (i = 0; i <= 120; i++) { var t = Math.pow(10, i / 24), v = calc(t).sn; if (i) ctx.lineTo(X(t), Y(v)); else ctx.moveTo(X(t), Y(v)); } ctx.stroke(); ctx.restore();
       if (o.sn >= 0.1) { ctx.beginPath(); ctx.arc(X(st.t), Y(o.sn), 6, 0, 7); ctx.fillStyle = T.figRed; ctx.fill(); ctx.strokeStyle = T.figInk; ctx.lineWidth = 1.4; ctx.stroke(); }
-      else text('지금의 점은 그래프 아래(S/N 0.1 미만)', X(Math.min(st.t, 300)), y1 - 8, { halo: true });
+      else text('지금의 점은 그래프 아래(S/N 0.1 미만)', X(Math.min(st.t, 300)) + 5, y1 - 8, { halo: true });
       text('S/N (로그 눈금)', x0 + 4, y0 - 8, { b: true }); text('노출 시간 (초, 로그 눈금)', (x0 + x1) / 2, y1 + 32, { a: 'center' });
     }
     function bar(o, x0, y, x1, nar) {
