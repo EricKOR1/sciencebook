@@ -40,7 +40,7 @@ Sims.register('mj-stratospheric-ozone-catalysts', {
       ctx.beginPath(); ctx.arc(X(0), Y(q.y0), 5, 0, 7); ctx.fillStyle = t.figBlue; ctx.fill(); ctx.strokeStyle = t.figInk; ctx.lineWidth = 1.4; ctx.stroke();
       ctx.strokeStyle = t.figInk; ctx.lineWidth = 1.2; ctx.strokeRect(L, T, W, H);
       var yE = Y(q.at(200)), yO = Y(OBS), up = yE <= yO; /* 이름표는 서로 반대쪽에 */
-      tx('관측값 3.1 (점선)', L + W - 8, yO + (up ? 13 : -13), 'right', true, t.figAmber, 12); tx('오존 (실선)', L + W - 8, yE + (up ? -13 : 13), 'right', true, t.figBlue, 12);
+      tx('관측값 3.1 (점선)', L + W - 8, yO + (up ? 13 : -13), 'right', true, t.figAmber, 12); tx('오존 (실선)', L + W - 8, yE + (up || yE > T + H - 22 ? -13 : 13), 'right', true, t.figBlue, 12);
       tx('시간 (일)', L + W / 2, T + H + 28, 'center', false, null, 12, t.figPaper);
       /* ── 손실의 몫 ── */
       var by = h - 100, bw = w - 24, x = 12, bh = 28, P = [[q.f4, '산소만 (O + O₃)', t.figSoftBlue, t.figBlue, 0], [q.fn, 'NO₂ 순환', t.figSoftRed, t.figRed, 1], [q.fc, 'ClO 순환', t.figSoftGreen, t.figGreen, 2]];

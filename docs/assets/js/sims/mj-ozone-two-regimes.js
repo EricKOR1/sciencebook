@@ -100,7 +100,7 @@ Sims.register('mj-ozone-two-regimes', {
       if (s > 90) tx('질산 (빗금)', bx + 8, by + bh / 2, 'left', true, null, 12, t.figSoftRed); if (bw - s > 90) tx('과산화 수소', bx + bw - 8, by + bh / 2, 'right', true, null, 12, t.figSoftBlue);
       [0, 25, 50, 75, 100].forEach(function (v) { var x = bx + bw * v / 100; pl([[x, by + bh], [x, by + bh + 5]], t.figInk, 1); tx(v + (v === 100 ? ' %' : ''), x, by + bh + 14, v === 0 ? 'left' : v === 100 ? 'right' : 'center', false, null, 11, t.figPaper); });
       tx('원리를 보는 모형이며 예보·판단에 쓰지 않는다', w / 2, h - 10, 'center', false, t.figMuted, 11, t.figPaper);
-      rP.set(q.P.toFixed(1) + ' ppb/h'); var k = st.n / ridge(st.R, st.ph); rZ.set(Math.abs(Math.log(k)) < 0.05 ? '능선 위' : k > 1 ? '능선의 위쪽 — VOC 제한' : '능선의 아래쪽 — NOx 제한'); rL.set(last);
+      rP.set(q.P.toFixed(1) + ' ppb/h'); var k = st.n / ridge(st.R, st.ph); rZ.set(Math.abs(Math.log(k)) < 0.05 ? '능선에 걸침 — 두 영역의 경계' : k > 1 ? '능선의 위쪽 — VOC 제한' : '능선의 아래쪽 — NOx 제한'); rL.set(last);
     }
     /* ── 끌기 ── */
     var c = cv.canvas, drag = false;

@@ -26,7 +26,7 @@
 
   Sims.register('mj-lorenz-ensemble', {
     title: '로렌즈 나비와 앙상블',
-    caption: '출발점을 바꾸어 가며 같은 크기로 흩어 놓은 구성원이 언제 두 날개로 갈라지는지 견주어 보자. 나비 그림의 한 곳을 누르면 그 곳에서 가장 가까운 나비 위의 상태가 출발점이 된다. 식에는 우연이 없는데도 작은 차이가 자라고, 흩어짐이 날개의 크기에 이르면 더 자라지 않는다. X₁ > 0 인 구성원의 비율을 확률로 읽는다. 구성원이 2명이면 X₁ 만 정한 크기만큼 다르게 하고, 그 밖에는 세 변수에 정규 분포의 흔들림을 넣는다. 4차 룽게–쿠타, 시간 간격 0.002 로 셈하며, 긴 시간 뒤의 자세한 값은 셈하는 방법에 따라 달라진다. r 이 약 24 보다 작으면 나비가 사라지고 고정점으로 빨려 들 수 있다. 변수와 시간은 단위 없는 수이다. 원리를 보는 모형이며 예보·판단에 쓰지 않는다.',
+    caption: '출발점을 바꾸어 가며 같은 크기로 흩어 놓은 구성원이 언제 두 날개로 갈라지는지 견주어 보자. 나비 그림의 한 곳을 누르면 그 곳에서 가장 가까운 나비 위의 상태가 출발점이 된다. 식에는 우연이 없는데도 작은 차이가 자라고, 흩어짐이 날개의 크기에 이르면 더 자라지 않는다. X₁ > 0 인 구성원의 비율을 확률로 읽는다. 구성원이 2명이면 X₁ 만 정한 크기만큼 다르게 하고, 그 밖에는 세 변수에 저마다 그 크기의 정규 분포 흔들림을 넣는다. 화면의 흩어짐은 세 변수의 분산을 더한 값의 제곱근이라 처음에는 정한 크기의 약 1.7배이다. 4차 룽게–쿠타, 시간 간격 0.002 로 셈하며, 긴 시간 뒤의 자세한 값은 셈하는 방법에 따라 달라진다. r 이 약 24 보다 작으면 나비가 사라지고 고정점으로 빨려 들 수 있다. 변수와 시간은 단위 없는 수이다. 원리를 보는 모형이며 예보·판단에 쓰지 않는다.',
     init: function (api) {
       var P = 'mj-lorenz-ensemble-', ST = [[5, 5, 20], [6.6, -6.8, 37.2], [3, 5.4, 11.8]], st = { k: 0, s: ST[0].slice(), sig: 0.1, n: 30, r: 28 }, TM = 20, E, t, hist, bg = [], box = null, lm = null, tmr = 0;
       var cv = api.canvas({ aspect: function (w) { return w < 620 ? 2.5 : 0.78; }, label: '로렌즈 나비와 그 위를 가는 구성원, X1 의 시간 그래프, 흩어짐의 시간 그래프' }), c = cv.ctx;
@@ -66,7 +66,7 @@
         function tx(s, x, y, o) { o = o || {}; c.font = (o.b ? '600 ' : '') + (o.s || 12) + 'px ' + T.fontBody; c.textAlign = o.a || 'left'; if (o.h) { c.lineWidth = 4; c.lineJoin = 'round'; c.strokeStyle = T.figPaper; c.strokeText(s, x, y); } c.fillStyle = o.c || T.figInk; c.fillText(s, x, y); }
         function ln(x1, y1, x2, y2, col, lw, ds) { c.strokeStyle = col; c.lineWidth = lw || 1; c.setLineDash(ds || []); c.beginPath(); c.moveTo(x1, y1); c.lineTo(x2, y2); c.stroke(); c.setLineDash([]); }
         // ── 나비
-        var x0 = 44, x1 = nar ? w - 12 : w * 0.45, y0 = 30, y1 = nar ? h * 0.37 - 40 : h - 96, ZM = 60;
+        var x0 = 44, x1 = nar ? w - 12 : w * 0.45, y0 = 30, y1 = nar ? h * 0.37 - 40 : h - 96, ZM = 70;
         var X = function (v) { return x0 + (v + 25) / 50 * (x1 - x0); }, Y = function (v) { return y1 - v / ZM * (y1 - y0); };
         box = { x0: x0, x1: x1, y0: y0, y1: y1, ix: function (x) { return (x - x0) / (x1 - x0) * 50 - 25; }, iy: function (y) { return (y1 - y) / (y1 - y0) * ZM; } };
         tx('X₁–X₃ 평면 — 누르면 출발점을 고른다', x0, 18, { b: 1, s: 13 });

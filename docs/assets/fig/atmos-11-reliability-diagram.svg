@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 580" class="fig-small" role="img" aria-labelledby="t-atmos-11-reliability-diagram d-atmos-11-reliability-diagram">
 <title id="t-atmos-11-reliability-diagram">그림 대기과학 11-11 신뢰도 도표 — 가상 도시의 250일</title>
-<desc id="d-atmos-11-reliability-diagram">위는 예보 확률마다 실제로 비가 온 비율을 찍은 것이다. 대각선은 말한 확률이 그대로 실현되는 경우이고, 가로 점선은 250일 전체의 비 온 비율 0.368 이다. 점을 이은 선은 대각선보다 누워 있어 낮은 확률에서는 위, 높은 확률에서는 아래에 있다. 아래 막대는 그 확률을 말한 날수이다.</desc>
+<desc id="d-atmos-11-reliability-diagram">위는 예보 확률마다 실제로 비가 온 비율을 찍은 것이다. 대각선은 말한 확률이 그대로 실현되는 경우이고, 가로 점선은 250일 전체의 비 온 비율 0.368 이다. 날마다 이 값만 말하는 예보는 대각선 위의 점 하나(네모)가 된다. 점을 이은 선은 대각선보다 누워 있어 낮은 확률에서는 위, 높은 확률에서는 아래에 있다. 아래 막대는 그 확률을 말한 날수이다.</desc>
 <style>.atmos-11-reliability-diagram-t{font-size:13px;fill:var(--fig-ink)}.atmos-11-reliability-diagram-s{font-size:12px;fill:var(--fig-muted)}.atmos-11-reliability-diagram-b{font-size:14px;font-weight:600;fill:var(--fig-ink)}.atmos-11-reliability-diagram-i{font-style:italic}.atmos-11-reliability-diagram-h{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}</style>
 <rect x="70.00" y="24.00" width="370.00" height="370.00" rx="0" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1"/>
 <line x1="70.00" y1="394.00" x2="70.00" y2="398.00" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
@@ -39,7 +39,7 @@
 <line x1="70.00" y1="394.00" x2="440.00" y2="24.00" style="fill:none;stroke:var(--fig-ink);stroke-width:1.8"/>
 <text x="319.3" y="128.7" text-anchor="middle" class="atmos-11-reliability-diagram-t" transform="rotate(-45 319.3 128.7)">완전한 신뢰도</text>
 <line x1="70.00" y1="257.84" x2="440.00" y2="257.84" style="fill:none;stroke:var(--fig-green);stroke-width:1.8;stroke-dasharray:3 4"/>
-<text x="434.0" y="274.8" text-anchor="end" class="atmos-11-reliability-diagram-t atmos-11-reliability-diagram-h">늘 평균만 말하는 예보(0.368)</text>
+<text x="434.0" y="251.0" text-anchor="end" class="atmos-11-reliability-diagram-t atmos-11-reliability-diagram-h">전체의 비 온 비율 0.368</text><text x="220.0" y="275.5" text-anchor="start" class="atmos-11-reliability-diagram-t atmos-11-reliability-diagram-h">네모: 늘 평균만 말하는 예보</text><rect x="201.16" y="252.84" width="10" height="10" style="fill:var(--fig-green);stroke:var(--fig-ink);stroke-width:1.2"/>
 <path d="M107.00,327.40 L181.00,264.50 L255.00,209.00 L329.00,172.00 L403.00,116.50" style="fill:none;stroke:var(--fig-red);stroke-width:2.4;stroke-linejoin:round"/>
 <circle cx="107.00" cy="327.40" r="5" style="fill:var(--fig-panel);stroke:var(--fig-red);stroke-width:2"/>
 <circle cx="181.00" cy="264.50" r="5" style="fill:var(--fig-panel);stroke:var(--fig-red);stroke-width:2"/>

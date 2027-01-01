@@ -1,5 +1,6 @@
 # 지구화학 8. 유기·환경 지구화학 — 묻힌 탄소의 기억과 떠도는 원소의 발걸음
 <!-- prev: geochem-5, geochem-6, geochem-7, ochem-9, achem-5 -->
+<!-- next: atmos-1 -->
 
 > [!NOTE]
 > **이 단원의 범위**

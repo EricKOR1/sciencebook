@@ -67,7 +67,7 @@ Sims.register('mj-hodograph-storm', {
       tx('원리를 보는 모형이며 예보·판단에 쓰지 않는다.', 4, h - 10, 'left', true, null, 11, T.figPaper);
       var s0 = Math.round(q.srh); rS.set((s0 > 0 ? '+' : '') + num(q.srh) + ' m²/s²' + (s0 > 0 ? ' (반시계, 저기압성 쪽)' : s0 < 0 ? ' (시계, 고기압성 쪽)' : ' (알짜 회전 없음)'));
       rU.set(q.U.toFixed(1) + ' m/s'); rB.set(q.brn == null ? '정할 수 없음 (시어 0)' : q.brn.toFixed(q.brn < 100 ? 1 : 0));
-      rK.set(cape === 0 ? '부력이 없어 깊은 뇌우가 서지 않음' : q.brn != null && q.brn < 1 ? '시어의 에너지가 부력보다 커서 구름이 찢기기 쉬움' : q.kind);
+      rK.set(cape === 0 ? '부력이 없어 깊은 뇌우가 서지 않음' : q.brn != null && q.brn < 1 ? '시어의 에너지가 부력보다 커서 구름이 찢기기 쉬움' : q.kind + ' 쪽의 짜임새');
     }
     api.onResize(draw); draw();
   }
