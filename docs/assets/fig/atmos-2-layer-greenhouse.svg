@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" role="img" aria-labelledby="t-atmos-2-layer-greenhouse d-atmos-2-layer-greenhouse">
+  <title id="t-atmos-2-layer-greenhouse">그림 대기과학 2-5 검은 대기층이 0, 1, 2개일 때</title>
+  <desc id="d-atmos-2-layer-greenhouse">층은 단파를 통과시키고 장파는 모두 흡수하며, 온도에 따라 위와 아래로 같은 양을 내보낸다. 화살표의 굵기는 크기에 비례하고 수는 흡수한 햇빛의 배수이다. 민무늬 화살표는 햇빛, 빗금 화살표는 장파이다. 어느 틈에서나 위로 가는 알짜 장파는 F₀ 이고, 우주로 나가는 장파는 세 칸 모두 F₀ 로 같다. 층의 높이는 모식이다.</desc>
+  <style>.atmos-2-layer-greenhouse-t{font-size:13px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-panel);stroke-width:3.5px;stroke-linejoin:round} .atmos-2-layer-greenhouse-n{stroke:none}</style>
+  <defs><pattern id="atmos-2-layer-greenhouse-lw" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" style="stroke:var(--fig-red);stroke-width:1.4"/></pattern></defs>
+  <rect x="12.00" y="40.00" width="224.00" height="470.00" rx="0" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="124.00" y="28.00" class="atmos-2-layer-greenhouse-t" text-anchor="middle" style="font-weight:700;font-size:15px;"><tspan style="font-style:italic">n</tspan> = 0</text>
+  <rect x="13.00" y="440.00" width="222.00" height="38.00" rx="0" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
+  <text x="124.00" y="464.00" class="atmos-2-layer-greenhouse-t atmos-2-layer-greenhouse-n" text-anchor="middle" style="font-weight:700;">지표 255 K</text>
+  <path d="M34.50,62.00 L34.50,431.00 L31.00,431.00 L40.00,440.00 L49.00,431.00 L45.50,431.00 L45.50,62.00 Z" style="fill:var(--fig-amber);stroke:var(--fig-ink);stroke-width:0.8;stroke-linejoin:round"/>
+  <text x="52.00" y="76.00" class="atmos-2-layer-greenhouse-t" text-anchor="start">햇빛 <tspan style="font-style:italic">F</tspan><tspan dy="4" style="font-size:0.75em">0</tspan></text>
+  <path d="M98.50,440.00 L98.50,71.00 L95.00,71.00 L104.00,62.00 L113.00,71.00 L109.50,71.00 L109.50,440.00 Z" style="fill:var(--fig-soft-red);stroke:var(--fig-ink);stroke-width:0.8;stroke-linejoin:round"/>
+  <path d="M98.50,440.00 L98.50,71.00 L95.00,71.00 L104.00,62.00 L113.00,71.00 L109.50,71.00 L109.50,440.00 Z" style="fill:url(#atmos-2-layer-greenhouse-lw);stroke:var(--fig-ink);stroke-width:0.8;stroke-linejoin:round"/>
+  <text x="115.50" y="257.00" class="atmos-2-layer-greenhouse-t" text-anchor="start" style="font-weight:700;"><tspan style="font-style:italic">F</tspan><tspan dy="4" style="font-size:0.75em">0</tspan></text>
+  <text x="124.00" y="500.00" class="atmos-2-layer-greenhouse-t" text-anchor="middle">우주로 나가는 장파 <tspan style="font-style:italic">F</tspan><tspan dy="4" style="font-size:0.75em">0</tspan></text>
+  <rect x="248.00" y="40.00" width="224.00" height="470.00" rx="0" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="360.00" y="28.00" class="atmos-2-layer-greenhouse-t" text-anchor="middle" style="font-weight:700;font-size:15px;"><tspan style="font-style:italic">n</tspan> = 1</text>
+  <rect x="249.00" y="440.00" width="222.00" height="38.00" rx="0" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
+  <text x="360.00" y="464.00" class="atmos-2-layer-greenhouse-t atmos-2-layer-greenhouse-n" text-anchor="middle" style="font-weight:700;">지표 303 K</text>
+  <rect x="249.00" y="170.00" width="222.00" height="36.00" rx="0" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <path d="M270.50,62.00 L270.50,431.00 L267.00,431.00 L276.00,440.00 L285.00,431.00 L281.50,431.00 L281.50,62.00 Z" style="fill:var(--fig-amber);stroke:var(--fig-ink);stroke-width:0.8;stroke-linejoin:round"/>
+  <text x="288.00" y="76.00" class="atmos-2-layer-greenhouse-t" text-anchor="start">햇빛 <tspan style="font-style:italic">F</tspan><tspan dy="4" style="font-size:0.75em">0</tspan></text>
+  <text x="384.00" y="193.00" class="atmos-2-layer-greenhouse-t atmos-2-layer-greenhouse-n" text-anchor="middle" style="font-weight:700;">1번 층 255 K</text>
+  <path d="M334.50,170.00 L334.50,71.00 L331.00,71.00 L340.00,62.00 L349.00,71.00 L345.50,71.00 L345.50,170.00 Z" style="fill:var(--fig-soft-red);stroke:var(--fig-ink);stroke-width:0.8;stroke-linejoin:round"/>
+  <path d="M334.50,170.00 L334.50,71.00 L331.00,71.00 L340.00,62.00 L349.00,71.00 L345.50,71.00 L345.50,170.00 Z" style="fill:url(#atmos-2-layer-greenhouse-lw);stroke:var(--fig-ink);stroke-width:0.8;stroke-linejoin:round"/>
+  <text x="351.50" y="140.00" class="atmos-2-layer-greenhouse-t" text-anchor="start" style="font-weight:700;"><tspan style="font-style:italic">F</tspan><tspan dy="4" style="font-size:0.75em">0</tspan></text>
+  <path d="M329.00,440.00 L329.00,218.10 L324.05,218.10 L340.00,206.00 L355.95,218.10 L351.00,218.10 L351.00,440.00 Z" style="fill:var(--fig-soft-red);stroke:var(--fig-ink);stroke-width:0.8;stroke-linejoin:round"/>
+  <path d="M329.00,440.00 L329.00,218.10 L324.05,218.10 L340.00,206.00 L355.95,218.10 L351.00,218.10 L351.00,440.00 Z" style="fill:url(#atmos-2-layer-greenhouse-lw);stroke:var(--fig-ink);stroke-width:0.8;stroke-linejoin:round"/>
+  <text x="357.00" y="329.00" class="atmos-2-layer-greenhouse-t" text-anchor="start" style="font-weight:700;">2<tspan style="font-style:italic">F</tspan><tspan dy="4" style="font-size:0.75em">0</tspan></text>
+  <path d="M410.50,206.00 L410.50,431.00 L407.00,431.00 L416.00,440.00 L425.00,431.00 L421.50,431.00 L421.50,206.00 Z" style="fill:var(--fig-soft-red);stroke:var(--fig-ink);stroke-width:0.8;stroke-linejoin:round"/>
+  <path d="M410.50,206.00 L410.50,431.00 L407.00,431.00 L416.00,440.00 L425.00,431.00 L421.50,431.00 L421.50,206.00 Z" style="fill:url(#atmos-2-layer-greenhouse-lw);stroke:var(--fig-ink);stroke-width:0.8;stroke-linejoin:round"/>
+  <text x="426.50" y="329.00" class="atmos-2-layer-greenhouse-t" text-anchor="start" style="font-weight:700;"><tspan style="font-style:italic">F</tspan><tspan dy="4" style="font-size:0.75em">0</tspan></text>
+  <text x="360.00" y="500.00" class="atmos-2-layer-greenhouse-t" text-anchor="middle">우주로 나가는 장파 <tspan style="font-style:italic">F</tspan><tspan dy="4" style="font-size:0.75em">0</tspan></text>
+  <rect x="484.00" y="40.00" width="224.00" height="470.00" rx="0" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="596.00" y="28.00" class="atmos-2-layer-greenhouse-t" text-anchor="middle" style="font-weight:700;font-size:15px;"><tspan style="font-style:italic">n</tspan> = 2</text>
+  <rect x="485.00" y="440.00" width="222.00" height="38.00" rx="0" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
+  <text x="596.00" y="464.00" class="atmos-2-layer-greenhouse-t atmos-2-layer-greenhouse-n" text-anchor="middle" style="font-weight:700;">지표 336 K</text>
+  <rect x="485.00" y="170.00" width="222.00" height="36.00" rx="0" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <rect x="485.00" y="300.00" width="222.00" height="36.00" rx="0" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <path d="M506.50,62.00 L506.50,431.00 L503.00,431.00 L512.00,440.00 L521.00,431.00 L517.50,431.00 L517.50,62.00 Z" style="fill:var(--fig-amber);stroke:var(--fig-ink);stroke-width:0.8;stroke-linejoin:round"/>
+  <text x="524.00" y="76.00" class="atmos-2-layer-greenhouse-t" text-anchor="start">햇빛 <tspan style="font-style:italic">F</tspan><tspan dy="4" style="font-size:0.75em">0</tspan></text>
+  <text x="620.00" y="193.00" class="atmos-2-layer-greenhouse-t atmos-2-layer-greenhouse-n" text-anchor="middle" style="font-weight:700;">1번 층 255 K</text>
+  <text x="620.00" y="323.00" class="atmos-2-layer-greenhouse-t atmos-2-layer-greenhouse-n" text-anchor="middle" style="font-weight:700;">2번 층 303 K</text>
+  <path d="M570.50,170.00 L570.50,71.00 L567.00,71.00 L576.00,62.00 L585.00,71.00 L581.50,71.00 L581.50,170.00 Z" style="fill:var(--fig-soft-red);stroke:var(--fig-ink);stroke-width:0.8;stroke-linejoin:round"/>
+  <path d="M570.50,170.00 L570.50,71.00 L567.00,71.00 L576.00,62.00 L585.00,71.00 L581.50,71.00 L581.50,170.00 Z" style="fill:url(#atmos-2-layer-greenhouse-lw);stroke:var(--fig-ink);stroke-width:0.8;stroke-linejoin:round"/>
+  <text x="587.50" y="140.00" class="atmos-2-layer-greenhouse-t" text-anchor="start" style="font-weight:700;"><tspan style="font-style:italic">F</tspan><tspan dy="4" style="font-size:0.75em">0</tspan></text>
+  <path d="M565.00,300.00 L565.00,218.10 L560.05,218.10 L576.00,206.00 L591.95,218.10 L587.00,218.10 L587.00,300.00 Z" style="fill:var(--fig-soft-red);stroke:var(--fig-ink);stroke-width:0.8;stroke-linejoin:round"/>
+  <path d="M565.00,300.00 L565.00,218.10 L560.05,218.10 L576.00,206.00 L591.95,218.10 L587.00,218.10 L587.00,300.00 Z" style="fill:url(#atmos-2-layer-greenhouse-lw);stroke:var(--fig-ink);stroke-width:0.8;stroke-linejoin:round"/>
+  <text x="593.00" y="259.00" class="atmos-2-layer-greenhouse-t" text-anchor="start" style="font-weight:700;">2<tspan style="font-style:italic">F</tspan><tspan dy="4" style="font-size:0.75em">0</tspan></text>
+  <path d="M559.50,440.00 L559.50,352.00 L552.08,352.00 L576.00,336.00 L599.92,352.00 L592.50,352.00 L592.50,440.00 Z" style="fill:var(--fig-soft-red);stroke:var(--fig-ink);stroke-width:0.8;stroke-linejoin:round"/>
+  <path d="M559.50,440.00 L559.50,352.00 L552.08,352.00 L576.00,336.00 L599.92,352.00 L592.50,352.00 L592.50,440.00 Z" style="fill:url(#atmos-2-layer-greenhouse-lw);stroke:var(--fig-ink);stroke-width:0.8;stroke-linejoin:round"/>
+  <text x="598.50" y="394.00" class="atmos-2-layer-greenhouse-t" text-anchor="start" style="font-weight:700;">3<tspan style="font-style:italic">F</tspan><tspan dy="4" style="font-size:0.75em">0</tspan></text>
+  <path d="M646.50,206.00 L646.50,291.00 L643.00,291.00 L652.00,300.00 L661.00,291.00 L657.50,291.00 L657.50,206.00 Z" style="fill:var(--fig-soft-red);stroke:var(--fig-ink);stroke-width:0.8;stroke-linejoin:round"/>
+  <path d="M646.50,206.00 L646.50,291.00 L643.00,291.00 L652.00,300.00 L661.00,291.00 L657.50,291.00 L657.50,206.00 Z" style="fill:url(#atmos-2-layer-greenhouse-lw);stroke:var(--fig-ink);stroke-width:0.8;stroke-linejoin:round"/>
+  <text x="662.50" y="259.00" class="atmos-2-layer-greenhouse-t" text-anchor="start" style="font-weight:700;"><tspan style="font-style:italic">F</tspan><tspan dy="4" style="font-size:0.75em">0</tspan></text>
+  <path d="M641.00,336.00 L641.00,427.90 L636.05,427.90 L652.00,440.00 L667.95,427.90 L663.00,427.90 L663.00,336.00 Z" style="fill:var(--fig-soft-red);stroke:var(--fig-ink);stroke-width:0.8;stroke-linejoin:round"/>
+  <path d="M641.00,336.00 L641.00,427.90 L636.05,427.90 L652.00,440.00 L667.95,427.90 L663.00,427.90 L663.00,336.00 Z" style="fill:url(#atmos-2-layer-greenhouse-lw);stroke:var(--fig-ink);stroke-width:0.8;stroke-linejoin:round"/>
+  <text x="668.00" y="394.00" class="atmos-2-layer-greenhouse-t" text-anchor="start" style="font-weight:700;">2<tspan style="font-style:italic">F</tspan><tspan dy="4" style="font-size:0.75em">0</tspan></text>
+  <text x="596.00" y="500.00" class="atmos-2-layer-greenhouse-t" text-anchor="middle">우주로 나가는 장파 <tspan style="font-style:italic">F</tspan><tspan dy="4" style="font-size:0.75em">0</tspan></text>
+</svg>
