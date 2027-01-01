@@ -32,8 +32,8 @@
       function draw() {
         var T = api.tokens(), fb = T.fontBody, w = cv.w, h = cv.h, nar = w < 620, k = st.k, l = st.l, sl = Math.sin(l * D2R), cl = Math.cos(l * D2R);
         var M = nar ? { x: 0, y: 22, s: w } : { x: 0, y: 22, s: Math.min(h - 24, w * 0.52) };
-        var gx = nar ? 48 : M.s + 62, gw = w - gx - 8, gh = nar ? (h - w - 22 - 110) / 2 : (h - 22 - 92) / 2;
-        var A = { x: gx, y: nar ? w + 48 : 22, w: gw, h: gh }, B = { x: gx, y: A.y + gh + 58, w: gw, h: gh };
+        var gx = nar ? 48 : M.s + 62, gw = w - gx - 8, gh = nar ? (h - w - 22 - 126) / 2 : (h - 28 - 96) / 2;
+        var A = { x: gx, y: nar ? w + 52 : 28, w: gw, h: gh }, B = { x: gx, y: A.y + gh + 60, w: gw, h: gh };
         ctx.clearRect(0, 0, w, h); ctx.lineJoin = 'round';
         function text(s, x, y, o) { o = o || {}; ctx.font = (o.b ? '600 ' : '') + (o.s || 12) + 'px ' + fb; ctx.textAlign = o.a || 'left'; if (o.halo) { ctx.strokeStyle = T.figPanel; ctx.lineWidth = 4; ctx.strokeText(s, x, y); } ctx.fillStyle = o.c || T.figInk; ctx.fillText(s, x, y); }
         function line(x1, y1, x2, y2, c, lw, dash) { ctx.strokeStyle = c; ctx.lineWidth = lw; ctx.setLineDash(dash || []); ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke(); ctx.setLineDash([]); }
@@ -59,11 +59,11 @@
         dot(X(0), Y(-R0), 5.5, T.figPaper, T.figInk, 1.6); dot(X(0), Y(-R0), 1.4, T.figInk, T.figInk, 1); text('태양', X(0) + 9, Y(-R0) + 15, { halo: 1 });
         dot(X(cx0), Y(cy0), 5.5, T.figBlue, T.figInk, 1.3); text('구름', X(cx0) + (sl >= 0 ? 10 : -10), Y(cy0) + 16, { halo: 1, a: sl >= 0 ? 'left' : 'right' });
         if (tp) text('접선점', X(tx) + (sl >= 0 ? -9 : 9), Y(ty) + 4, { halo: 1, c: T.figRed, a: sl >= 0 ? 'right' : 'left' });
-        text(tp ? '화살표: 회전 속도(관성 기준틀)' : '이 방향에는 접선점이 없다', M.x + 8, M.y + M.s - 9, { halo: 1, c: tp ? T.figMuted : T.figRed, b: !tp, s: tp ? 11.5 : 13 });
+        text(tp ? '화살표: 회전 속도(관성 기준틀)' : '이 방향에는 접선점이 없다', M.x + 8, tp ? M.y + M.s - 9 : M.y + 20, { halo: 1, c: tp ? T.figMuted : T.figRed, b: !tp, s: tp ? 11.5 : 13 });
         var bx = M.x + M.s - 10; line(bx - 5 * sc, M.y + M.s - 12, bx, M.y + M.s - 12, T.figInk, 2); text('5 kpc', bx - 2.5 * sc, M.y + M.s - 18, { a: 'center', s: 11, halo: 1 });
         ctx.restore(); ctx.strokeStyle = T.figLine; ctx.lineWidth = 1; ctx.strokeRect(M.x, M.y, M.s, M.s);
         // ── v_r(d)
-        function frame(F, title, xn) { text(title, F.x - 44, F.y - 8, { b: 1, s: 12.5 }); ctx.fillStyle = T.figPanel; ctx.fillRect(F.x, F.y, F.w, F.h); ctx.strokeStyle = T.figLine; ctx.lineWidth = 1; ctx.strokeRect(F.x, F.y, F.w, F.h); text(xn, F.x + F.w / 2, F.y + F.h + 30, { a: 'center', c: T.figMuted, s: 11.5 }); }
+        function frame(F, title, xn) { text(title, F.x - 44, F.y - 13, { b: 1, s: 12.5 }); ctx.fillStyle = T.figPanel; ctx.fillRect(F.x, F.y, F.w, F.h); ctx.strokeStyle = T.figLine; ctx.lineWidth = 1; ctx.strokeRect(F.x, F.y, F.w, F.h); text(xn, F.x + F.w / 2, F.y + F.h + 30, { a: 'center', c: T.figMuted, s: 11.5 }); }
         frame(A, '시선을 따라 본 시선속도 (km/s)', '태양에서의 거리 d (kpc)');
         var i, big = 20; for (i = 0; i <= 400; i++) big = Math.max(big, Math.abs(vr(k, l, i * 0.05))); if (tp) big = Math.max(big, Math.abs(tp.vr));
         var top = [50, 100, 200, 400, 600].filter(function (q) { return q >= big; })[0] || 600;

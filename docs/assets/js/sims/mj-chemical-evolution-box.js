@@ -24,9 +24,9 @@
     title: '은하의 화학 진화 상자',
     caption: '유입과 유출을 0 으로 두면 닫힌 상자이다. 금속이 적은 별의 몫을 눈여겨보고, 금속 없는 기체를 흘려 넣거나 기체를 내보내며 금속 함량과 별의 분포가 각각 어떻게 바뀌는지 견주어 보자. 양은 모두 처음 기체를 1 로 놓은 값이다. 기체는 늘 고르게 섞이고, 무거운 별은 태어나자마자 금속을 내놓으며, 유입과 유출이 별 탄생에 늘 같은 비로 비례한다고 본다. 나가는 기체의 금속 함량은 상자 안과 같다. 실제 유입의 역사가 이렇게 가지런하다는 뜻은 아니다.',
     init: function (api) {
-      var st = { y: 0.01, q: 0.5, e: 0, f: 0.4 }, p = 1, go = false, r, cur;
+      var st = { y: 0.01, q: 0.3, e: 0, f: 0.4 }, p = 1, go = false, r, cur;
       var cv = api.canvas({ aspect: function (w) { return w < 620 ? 2.35 : 0.66; }, label: '기체와 별과 금속이 든 상자, 금속 함량의 자취, 별의 금속 함량 분포' }), ctx = cv.ctx;
-      var rZ = api.readout('끝의 기체 금속 함량 Z'), rC = api.readout('같은 기체의 몫인 닫힌 상자'), rE = api.readout('유효 산출률 Z/ln(1/f_g)'), rL = api.readout('끝값의 ¼ 보다 금속이 적은 별'), rS = api.readout('묶인 별의 질량(처음 기체 = 1)');
+      var rZ = api.readout('끝의 기체 금속 함량 Z'), rC = api.readout('같은 기체의 몫인 닫힌 상자'), rE = api.readout('유효 산출률 Z/ln(1/기체의 몫)'), rL = api.readout('끝값의 ¼ 보다 금속이 적은 별'), rS = api.readout('묶인 별의 질량(처음 기체 = 1)');
       function sl(id, lab, a, b, step, key, f) { api.slider({ id: 'mj-chemical-evolution-box-' + id, label: lab, min: a, max: b, step: step, value: st[key], format: f, onInput: function (v) { st[key] = v; solve(); } }); }
       sl('y', '산출률 y', 0.005, 0.03, 0.001, 'y', function (v) { return v.toFixed(3); });
       sl('in', '들어오는 기체 / 태어나는 별', 0, 1.5, 0.1, 'q', function (v) { return v.toFixed(1); });
@@ -39,7 +39,7 @@
       function draw() {
         var T = api.tokens(), fb = T.fontBody, w = cv.w, h = cv.h, nar = w < 620, s = p * r.S, Mg = gas(s, st.q, st.e), Z = at(r, s), fg = Mg / (Mg + s);
         var L = nar ? { x: 0, y: 22, w: w, h: w * 0.8 } : { x: 0, y: 22, w: w * 0.45, h: h - 26 };
-        var gx = nar ? 50 : L.w + 66, gw = w - gx - 8, gh = nar ? (h - L.y - L.h - 134) / 2 : (h - 22 - 96) / 2, A = { x: gx, y: nar ? L.y + L.h + 34 : 22, w: gw, h: gh }, B = { x: gx, y: A.y + gh + 62, w: gw, h: gh };
+        var gx = nar ? 50 : L.w + 66, gw = w - gx - 8, gh = nar ? (h - L.y - L.h - 142) / 2 : (h - 28 - 98) / 2, A = { x: gx, y: nar ? L.y + L.h + 38 : 28, w: gw, h: gh }, B = { x: gx, y: A.y + gh + 62, w: gw, h: gh };
         ctx.clearRect(0, 0, w, h);
         function text(t, x, y, o) { o = o || {}; ctx.font = (o.b ? '600 ' : '') + (o.s || 12) + 'px ' + fb; ctx.textAlign = o.a || 'left'; if (o.halo) { ctx.lineJoin = 'round'; ctx.strokeStyle = T.figPanel; ctx.lineWidth = 4; ctx.strokeText(t, x, y); } ctx.fillStyle = o.c || T.figInk; ctx.fillText(t, x, y); }
         function line(x1, y1, x2, y2, c, lw, dash) { ctx.strokeStyle = c; ctx.lineWidth = lw; ctx.setLineDash(dash || []); ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke(); ctx.setLineDash([]); }
@@ -51,15 +51,15 @@
         function tank(x, m, c, cs, name) { var hh = m * H; ctx.fillStyle = cs; ctx.fillRect(x, bb - hh, uw, hh); ctx.strokeStyle = c; ctx.lineWidth = 1.8; ctx.strokeRect(x, bb - hh, uw, hh); text(name + ' ' + m.toFixed(2), x + uw / 2, bb - hh - 7, { a: 'center', b: 1, halo: 1 }); }
         tank(xg, Mg, T.figBlue, T.figSoftBlue, '기체'); tank(xs, s, T.figAmber, T.figSoftAmber, '별');
         // 기체 속 금속: 점의 빽빽함이 Z 에 비례
-        var hh = Mg * H, n = Math.round(Z / 0.03 * uw * hh / 90), i, gr = 0.618034, gr2 = 0.754878; ctx.fillStyle = T.figRed; if (hh > 6) for (i = 1; i <= Math.min(n, 1500); i++) { ctx.beginPath(); ctx.arc(xg + 3 + (i * gr % 1) * (uw - 6), bb - 3 - (i * gr2 % 1) * (hh - 6), 1.5, 0, 7); ctx.fill(); }
+        var hh = Mg * H, n = Math.round(Z / 0.03 * uw * hh / 35), i, gr = 0.75487767, gr2 = 0.56984029; ctx.fillStyle = T.figRed; if (hh > 6) for (i = 1; i <= Math.min(n, 1500); i++) { ctx.beginPath(); ctx.arc(xg + 3 + (i * gr % 1) * (uw - 6), bb - 3 - (i * gr2 % 1) * (hh - 6), 1.5, 0, 7); ctx.fill(); }
         var yy = bb - BH * 0.24; flow(xg + uw + 5, yy, xs - 5, yy, 1, T.figInk); text('별 탄생 1', (xg + uw + xs) / 2, yy - 13, { a: 'center', s: 11.5, halo: 1 });
         flow(xg + uw * 0.3, L.y + 38, xg + uw * 0.3, bt + 14, st.q, T.figBlue); text('유입 ' + st.q.toFixed(1), xg + uw * 0.3, L.y + 28, { a: 'center', b: 1 }); 
         flow(x0 + bw * 0.47, bt + 14, x0 + bw * 0.47, L.y + 38, st.e, T.figRed); text('유출 ' + st.e.toFixed(1), x0 + bw * 0.47, L.y + 28, { a: 'center', b: 1 });
         text('점: 기체 속 금속(빽빽할수록 Z 가 크다)', x0, bb + 20, { s: 11.5, c: T.figMuted }); text('지금 기체의 몫 ' + fg.toFixed(2) + ',  Z = ' + Z.toFixed(4), x0, bb + 40, { b: 1, s: 12.5 });
         if (r.blocked) { text('유입이 많아 기체의 몫이 ' + r.lim.toFixed(2) + ' 아래로', x0 + bw - 4, L.y + 50, { a: 'right', s: 11, c: T.figRed, halo: 1 }); text('내려가지 못한다. ' + r.f.toFixed(2) + ' 에서 멈췄다.', x0 + bw - 4, L.y + 65, { a: 'right', s: 11, c: T.figRed, halo: 1 }); }
         // ── Z – ln(1/f)
-        function frame(F, t, xn) { text(t, F.x - 46, F.y - 8, { b: 1, s: 12.5 }); ctx.fillStyle = T.figPanel; ctx.fillRect(F.x, F.y, F.w, F.h); ctx.strokeStyle = T.figLine; ctx.lineWidth = 1; ctx.strokeRect(F.x, F.y, F.w, F.h); text(xn, F.x + F.w / 2, F.y + F.h + 32, { a: 'center', s: 11.5, c: T.figMuted }); }
-        frame(A, '기체의 금속 함량 Z', 'ln(1/f_g) — 오른쪽일수록 기체가 적다');
+        function frame(F, t, xn) { text(t, F.x - 46, F.y - 13, { b: 1, s: 12.5 }); ctx.fillStyle = T.figPanel; ctx.fillRect(F.x, F.y, F.w, F.h); ctx.strokeStyle = T.figLine; ctx.lineWidth = 1; ctx.strokeRect(F.x, F.y, F.w, F.h); text(xn, F.x + F.w / 2, F.y + F.h + 32, { a: 'center', s: 11.5, c: T.figMuted }); }
+        frame(A, '기체의 금속 함량 Z', 'ln(1/기체의 몫) — 오른쪽일수록 기체가 적다');
         var Xm = Math.max(1, Math.ceil(Math.log(1 / r.f) * 2 + 0.2) / 2), need = Math.max(r.Z, st.y * Math.log(1 / r.f)) * 1.08, top = [0.01, 0.02, 0.04, 0.06, 0.08, 0.1].filter(function (v) { return v >= need; })[0] || 0.1;
         function ax(u) { return A.x + u / Xm * A.w; } function ay(z) { return A.y + A.h - z / top * A.h; }
         for (i = 0; i <= Xm * 2 + 0.01; i++) { if (Xm > 1.6 && i % 2) continue; line(ax(i / 2), A.y, ax(i / 2), A.y + A.h, T.figLine, 0.5); text(Xm > 1.6 ? String(i / 2) : (i / 2).toFixed(1), ax(i / 2), A.y + A.h + 15, { a: 'center', s: 11, c: T.figMuted }); }

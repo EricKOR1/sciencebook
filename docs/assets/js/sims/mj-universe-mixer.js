@@ -23,7 +23,7 @@ Sims.register('mj-universe-mixer', {
       // 나이: a = s² 로 바꾸어 심프슨 공식
       if (u.turnPast || (m === 0 && r === 0 && k <= 0)) u.age = Infinity;
       else {
-        var N = 4000, S = 0, h = 1 / N, q = function (x) { if (x === 0) return r ? 0 : (m ? 0 : 0); return 2 * x / Math.sqrt(f(x * x, u)); };
+        var N = 4000, S = 0, h = 1 / N, q = function (x) { if (x === 0) return 0; return 2 * x / Math.sqrt(f(x * x, u)); };
         for (i = 0; i <= N; i++) S += (i === 0 || i === N ? 1 : i % 2 ? 4 : 2) * q(i * h);
         u.age = S * h / 3;
       }
@@ -37,7 +37,7 @@ Sims.register('mj-universe-mixer', {
     }
     function curve(u) {   // 지금에서 앞뒤로 룽게–쿠타 적분, 시간 단위 1/H0
       function go(dir) {
-        var a = 1, v = 1, t = 0, out = [], lim = TMAX / 100 * 1.02 * 1.0;
+        var a = 1, v = 1, t = 0, out = [], lim = 2.55;
         for (var i = 0; i < 20000 && Math.abs(t) < lim * 1.3 && a < 40; i++) {
           var h = dir * 0.01 * Math.min(1, a, a / Math.max(Math.abs(v), 1e-3));
           var k1 = acc(a, u), a2 = a + h * v / 2, v2 = v + h * k1 / 2, k2 = acc(a2, u), a3 = a + h * v2 / 2, v3 = v + h * k2 / 2, k3 = acc(a3, u), a4 = a + h * v3, v4 = v + h * k3, k4 = acc(a4, u);
@@ -64,10 +64,9 @@ Sims.register('mj-universe-mixer', {
     function when(a) {
       var z = 1 / a - 1;
       if (Math.abs(z) < 0.005) return '바로 지금';
-      if (a < 1) return u0(U) && a < U.turnPast ? '그런 때가 없다' : 'z = ' + (z < 10 ? z.toFixed(2) : z.toFixed(0));
+      if (a < 1) return a < U.turnPast ? '그런 때가 없다' : 'z = ' + (z < 10 ? z.toFixed(2) : z.toFixed(0));
       return U.turnFuture && a > U.turnFuture ? '그런 때가 없다' : '앞으로 a = ' + a.toFixed(2) + ' 일 때';
     }
-    function u0(u) { return u.turnPast > 0; }
     function update() {
       U = solve(Math.round(s.m * 100) / 100, Math.round(s.l * 100) / 100, s.rad);
       var flat = Math.abs(U.k) < 5e-4;
@@ -75,7 +74,7 @@ Sims.register('mj-universe-mixer', {
       rT.set(isFinite(U.age) ? (U.age * TH(s.h)).toFixed(0) + '억 년' : 'a = 0 을 지나지 않는다');
       var q = U.q0; rQ.set((q < -0.0005 ? '−' : '') + Math.abs(q).toFixed(3).replace(/0$/, '') + (Math.abs(q) < 0.0005 ? ' (일정한 팽창)' : q < 0 ? ' (가속)' : ' (감속)'));
       rE.set(U.aEq ? when(U.aEq) : U.m > 0 ? '그런 때가 없다' : '물질이 없다');
-      rA.set(U.aAcc ? when(U.aAcc) : U.l > 0 ? '늘 가속' : '가속하지 않는다');
+      rA.set(U.aAcc && U.aAcc < U.turnPast ? '늘 가속' : U.aAcc ? when(U.aAcc) : U.l > 0 ? '늘 가속' : '가속하지 않는다');
       rF.set(U.turnFuture ? '되돌아온다 (a 의 최댓값 ' + U.turnFuture.toFixed(2) + ')' : '끝없이 늘어난다');
       draw();
     }
@@ -107,7 +106,7 @@ Sims.register('mj-universe-mixer', {
       function tag(str, x, y) { ctx.font = '600 ' + (small ? 11 : 12) + 'px ' + T.fontBody; var tw = ctx.measureText(str).width + 12; x = Math.max(L + 4, Math.min(R - tw - 4, x - tw / 2)); ctx.fillStyle = T.figPaper; ctx.strokeStyle = T.figInk; ctx.lineWidth = 1; ctx.fillRect(x, y - 13, tw, 19); ctx.strokeRect(x, y - 13, tw, 19); ctx.fillStyle = T.figInk; ctx.textAlign = 'left'; ctx.fillText(str, x + 6, y + 1); }
       if (isFinite(U.age)) {
         var ax = U.age * TH(s.h);
-        if (ax <= TMAX) { ctx.fillStyle = T.figPanel; ctx.strokeStyle = T.figBlue; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(X(-ax), Y(0), 5, 0, 7); ctx.fill(); ctx.stroke(); tag('나이 ' + ax.toFixed(0) + '억 년', X(-ax / 2), B - 8); }
+        if (ax <= TMAX) { ctx.fillStyle = T.figPanel; ctx.strokeStyle = T.figBlue; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(X(-ax), Y(0), 5, 0, 7); ctx.fill(); ctx.stroke(); tag('나이 ' + ax.toFixed(0) + '억 년', Math.max(X(-ax / 2), X(-ax) + 54), B - 8); }
         else tag('a = 0 은 왼쪽 밖 (나이 ' + ax.toFixed(0) + '억 년)', L + 90, B - 8);
       } else tag('a = 0 을 지나지 않는다', X(-TMAX / 2), B - 8);
     }
