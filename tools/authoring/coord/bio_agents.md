@@ -1405,3 +1405,4 @@ evol-2 집필자가 "`MAJOR_GUIDE` 는 '적응도'인데 genet-7(22회)·ubio-8(
 - minpet-2: 표 4·그림 4(bond-valence-curves, gibbs-slopes, mixing-terms, opx-closure-path). 검수: 문제 6 을 Ba(예제 5 표에 답이 있던 것) → 휘석 팔면체 자리의 Li⁺ 로 바꿈(조정자가 다시 셈: 5.6 %, Li⁺ + Al³⁺ ↔ 2Mg²⁺, 수용), q-cooling-lamellae 의 잠재 퍼사이트 간격을 본문대로 「0.1 μm 아래」, kfeldspar-order 「보기로 고른 값」, 이름표 넷. 1529줄(+31).
 - 두 단원 build 수식 오류 0, qa 문제 없음, check_lesson OK, figorder 어긋남 0, 어두운 화면 확인.
 - 28차 묶음 보충 시작: cbio-9 devbio-1 (이어서 atmos-2 cbio-5 aphys-3 ecol-5).
+- mbio-8: 표 7·그림 4(dpcr-lambda, het-binomial, cv-depth, doublet-tradeoff). 안전 때문에 ⑪ 선별 설계의 수와 ⑩ 표적 밖 기대 수는 표로 만들지 않음. 검수: 문제 6 (2) 「100 kb 미만」→「300 kb 미만」(N50 900 kb), ④ N50 문장 바로잡음, clone-number 를 예제 1 뒤로, ⑤ 바로 확인 2 를 「1.5배라면」으로, 덮임 표 이끄는 문장, 기존 그림 여섯 이름표. 조정자: Q 표의 보기 길이를 150 → 100 염기(1·0.1·0.01개)로 바꿔 예제 4 (2) 답과 겹치지 않게. 1491줄(+54). 새 표 안전 확인(교과서 원리 수준).
