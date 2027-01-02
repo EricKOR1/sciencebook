@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" class="fig-small" role="img" aria-labelledby="t-tstat-7-loglog-slope d-tstat-7-loglog-slope">
+  <title id="t-tstat-7-loglog-slope">그림 열·통계물리학 7-2 감수율의 로그–로그 기울기 (디딤돌 예제 3)</title>
+  <desc id="d-tstat-7-loglog-slope">디딤돌 예제 3 의 두 점 (t = 0.01, 감수율 50) 과 (t = 0.001, 감수율 870) 을 로그–로그 눈금에 찍고 직선으로 이은 것. 기울기의 부호를 바꾼 값이 γ = 1.24 이다. 파선은 같은 점 (0.01, 50) 에서 평균장의 γ = 1 로 그은 직선이며 t = 0.001 에서 500 을 지난다.</desc>
+  <style>
+    .t7ls-sink{fill:none;stroke:var(--fig-ink)}
+    .t7ls-fink{fill:var(--fig-ink);stroke:none}
+    .t7ls-smuted{fill:none;stroke:var(--fig-muted)}
+    .t7ls-fmuted{fill:var(--fig-muted);stroke:none}
+    .t7ls-sline{fill:none;stroke:var(--fig-line)}
+    .t7ls-fline{fill:var(--fig-line);stroke:none}
+    .t7ls-sblue{fill:none;stroke:var(--fig-blue)}
+    .t7ls-fblue{fill:var(--fig-blue);stroke:none}
+    .t7ls-sred{fill:none;stroke:var(--fig-red)}
+    .t7ls-fred{fill:var(--fig-red);stroke:none}
+    .t7ls-sgreen{fill:none;stroke:var(--fig-green)}
+    .t7ls-fgreen{fill:var(--fig-green);stroke:none}
+    .t7ls-samber{fill:none;stroke:var(--fig-amber)}
+    .t7ls-famber{fill:var(--fig-amber);stroke:none}
+    .t7ls-sviolet{fill:none;stroke:var(--fig-violet)}
+    .t7ls-fviolet{fill:var(--fig-violet);stroke:none}
+    .t7ls-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .t7ls-fsred{fill:var(--fig-soft-red);stroke:none}
+    .t7ls-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .t7ls-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .t7ls-fpaper{fill:var(--fig-paper)}
+    .t7ls-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+  </style>
+  <line x1="145.4" y1="282.0" x2="145.4" y2="26.0" class="t7ls-sline" style="stroke-width:0.8;stroke-dasharray:2 4"/>
+  <line x1="145.4" y1="282.0" x2="145.4" y2="288.0" class="t7ls-sink" style="stroke-width:1"/>
+  <text x="145.4" y="304.0" class="t7ls-fink" style="font-size:13px" text-anchor="middle">0.001</text>
+  <line x1="376.6" y1="282.0" x2="376.6" y2="26.0" class="t7ls-sline" style="stroke-width:0.8;stroke-dasharray:2 4"/>
+  <line x1="376.6" y1="282.0" x2="376.6" y2="288.0" class="t7ls-sink" style="stroke-width:1"/>
+  <text x="376.6" y="304.0" class="t7ls-fink" style="font-size:13px" text-anchor="middle">0.01</text>
+  <line x1="76.0" y1="192.4" x2="446.0" y2="192.4" class="t7ls-sline" style="stroke-width:0.8;stroke-dasharray:2 4"/>
+  <line x1="71.0" y1="192.4" x2="76.0" y2="192.4" class="t7ls-sink" style="stroke-width:1"/>
+  <text x="67.0" y="197.4" class="t7ls-fink" style="font-size:13px" text-anchor="end">100</text>
+  <line x1="76.0" y1="64.4" x2="446.0" y2="64.4" class="t7ls-sline" style="stroke-width:0.8;stroke-dasharray:2 4"/>
+  <line x1="71.0" y1="64.4" x2="76.0" y2="64.4" class="t7ls-sink" style="stroke-width:1"/>
+  <text x="67.0" y="69.4" class="t7ls-fink" style="font-size:13px" text-anchor="end">1000</text>
+  <rect x="76" y="26" width="370" height="256" class="t7ls-sink" style="stroke-width:1.2"/>
+  <line x1="109.6" y1="83.1" x2="410.4" y2="249.6" class="t7ls-sblue" style="stroke-width:1.8;stroke-dasharray:7 5"/>
+  <line x1="109.6" y1="47.5" x2="410.4" y2="254.1" class="t7ls-sred" style="stroke-width:2.4"/>
+  <circle cx="145.4" cy="102.9" r="4.5" style="fill:var(--fig-paper);stroke:var(--fig-blue);stroke-width:2"/>
+  <circle cx="376.6" cy="230.9" r="5.5" style="fill:var(--fig-red)"/>
+  <circle cx="145.4" cy="72.1" r="5.5" style="fill:var(--fig-red)"/>
+  <text x="158.4" y="53.1" class="t7ls-fred" style="font-size:13px" text-anchor="start">870</text>
+  <text x="386.6" y="221.9" class="t7ls-fred" style="font-size:13px" text-anchor="start">50</text>
+  <text x="136.4" y="121.9" class="t7ls-fblue" style="font-size:13px" text-anchor="end">500</text>
+  <text x="265.3" y="138.5" class="t7ls-fred" style="font-size:13px" text-anchor="start">기울기 −1.24</text>
+  <text x="155.4" y="183.2" class="t7ls-fblue" style="font-size:13px" text-anchor="start">기울기 −1 (평균장)</text>
+  <text x="261.0" y="330.0" class="t7ls-fink" style="font-size:14px" text-anchor="middle">|<tspan style="font-style:italic">t</tspan>| (로그 눈금)</text>
+  <text x="24.0" y="154.0" class="t7ls-fink" style="font-size:14px" text-anchor="middle" transform="rotate(-90 24 154.0)">감수율 (임의 단위, 로그 눈금)</text>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t-optics-3-film-multiple-beams d-optics-3-film-multiple-beams">
+  <title id="t-optics-3-film-multiple-beams">그림 광학 3-6 막 하나에서 차례로 나오는 반사 빛</title>
+  <desc id="d-optics-3-film-multiple-beams">매질 0 에서 들어온 진폭 1 의 빛이 막 1 과 기판 s 의 두 경계에서 거듭 반사해, 매질 0 으로 나란히 나오는 빛들이다. 첫 빛은 위 경계에서 바로 반사한 것이고, 둘째 빛은 막을 한 번 왕복한 것이다. 그다음부터는 왕복이 한 번 늘 때마다 같은 공비가 곱해진다. 빛들을 갈라 보이려고 비스듬한 입사로 그렸다(입사각은 보기로 고른 값 35°).</desc>
+  <style>
+.optics-3-film-multiple-beams-sink{fill:none;stroke:var(--fig-ink)}.optics-3-film-multiple-beams-fink{fill:var(--fig-ink);stroke:none}.optics-3-film-multiple-beams-tink{fill:var(--fig-ink)}
+.optics-3-film-multiple-beams-smuted{fill:none;stroke:var(--fig-muted)}.optics-3-film-multiple-beams-fmuted{fill:var(--fig-muted);stroke:none}.optics-3-film-multiple-beams-tmuted{fill:var(--fig-muted)}
+.optics-3-film-multiple-beams-sline{fill:none;stroke:var(--fig-line)}.optics-3-film-multiple-beams-fline{fill:var(--fig-line);stroke:none}.optics-3-film-multiple-beams-tline{fill:var(--fig-line)}
+.optics-3-film-multiple-beams-sblue{fill:none;stroke:var(--fig-blue)}.optics-3-film-multiple-beams-fblue{fill:var(--fig-blue);stroke:none}.optics-3-film-multiple-beams-tblue{fill:var(--fig-blue)}
+.optics-3-film-multiple-beams-sred{fill:none;stroke:var(--fig-red)}.optics-3-film-multiple-beams-fred{fill:var(--fig-red);stroke:none}.optics-3-film-multiple-beams-tred{fill:var(--fig-red)}
+.optics-3-film-multiple-beams-sgreen{fill:none;stroke:var(--fig-green)}.optics-3-film-multiple-beams-fgreen{fill:var(--fig-green);stroke:none}.optics-3-film-multiple-beams-tgreen{fill:var(--fig-green)}
+.optics-3-film-multiple-beams-samber{fill:none;stroke:var(--fig-amber)}.optics-3-film-multiple-beams-famber{fill:var(--fig-amber);stroke:none}.optics-3-film-multiple-beams-tamber{fill:var(--fig-amber)}
+.optics-3-film-multiple-beams-sviolet{fill:none;stroke:var(--fig-violet)}.optics-3-film-multiple-beams-fviolet{fill:var(--fig-violet);stroke:none}.optics-3-film-multiple-beams-tviolet{fill:var(--fig-violet)}
+.optics-3-film-multiple-beams-steal{fill:none;stroke:var(--fig-teal)}.optics-3-film-multiple-beams-fteal{fill:var(--fig-teal);stroke:none}.optics-3-film-multiple-beams-tteal{fill:var(--fig-teal)}
+.optics-3-film-multiple-beams-saccent{fill:none;stroke:var(--fig-accent)}.optics-3-film-multiple-beams-faccent{fill:var(--fig-accent);stroke:none}.optics-3-film-multiple-beams-taccent{fill:var(--fig-accent)}
+.optics-3-film-multiple-beams-fsblue{fill:var(--fig-soft-blue)}.optics-3-film-multiple-beams-fsteal{fill:var(--fig-soft-teal)}.optics-3-film-multiple-beams-fsamber{fill:var(--fig-soft-amber)}.optics-3-film-multiple-beams-it{font-style:italic}.optics-3-film-multiple-beams-b{font-weight:600}.optics-3-film-multiple-beams-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+</style>
+  <rect x="10.0" y="180.0" width="700.0" height="140.0" class="optics-3-film-multiple-beams-fsblue" style="stroke:none"/>
+  <rect x="10.0" y="320.0" width="700.0" height="70.0" class="optics-3-film-multiple-beams-fsteal" style="stroke:none"/>
+  <line x1="10.0" y1="180.0" x2="710.0" y2="180.0" class="optics-3-film-multiple-beams-sink" style="stroke-width:1.6"/>
+  <line x1="10.0" y1="320.0" x2="710.0" y2="320.0" class="optics-3-film-multiple-beams-sink" style="stroke-width:1.6"/>
+  <line x1="69.0" y1="85.8" x2="129.3" y2="171.8" class="optics-3-film-multiple-beams-sink" style="stroke-width:2.2"/>
+  <polygon points="135.0,180.0 125.8,174.2 132.7,169.4" class="optics-3-film-multiple-beams-fink"/>
+  <text x="61.0" y="89.8" class="optics-3-film-multiple-beams-tink" style="font-size:15px" text-anchor="end">1</text>
+  <line x1="135.0" y1="180.0" x2="195.2" y2="94.0" class="optics-3-film-multiple-beams-sred" style="stroke-width:2.2"/>
+  <polygon points="201.0,85.8 198.7,96.4 191.8,91.6" class="optics-3-film-multiple-beams-fred"/>
+  <line x1="135.0" y1="180.0" x2="195.7" y2="312.7" class="optics-3-film-multiple-beams-sblue" style="stroke-width:1.5"/>
+  <polygon points="199.0,320.0 192.6,314.1 198.7,311.3" class="optics-3-film-multiple-beams-fblue"/>
+  <line x1="199.0" y1="320.0" x2="259.6" y2="187.3" class="optics-3-film-multiple-beams-sblue" style="stroke-width:1.5"/>
+  <polygon points="263.0,180.0 262.7,188.7 256.6,185.9" class="optics-3-film-multiple-beams-fblue"/>
+  <line x1="199.0" y1="320.0" x2="216.7" y2="363.5" class="optics-3-film-multiple-beams-smuted" style="stroke-width:1.2;stroke-dasharray:4 3"/>
+  <polygon points="219.4,370.0 214.0,364.6 219.4,362.4" class="optics-3-film-multiple-beams-fmuted"/>
+  <circle cx="135.0" cy="180.0" r="3" class="optics-3-film-multiple-beams-fink"/>
+  <line x1="263.0" y1="180.0" x2="323.2" y2="94.0" class="optics-3-film-multiple-beams-sblue" style="stroke-width:2.2"/>
+  <polygon points="328.9,85.8 326.6,96.4 319.7,91.6" class="optics-3-film-multiple-beams-fblue"/>
+  <line x1="263.0" y1="180.0" x2="323.6" y2="312.7" class="optics-3-film-multiple-beams-sblue" style="stroke-width:1.5"/>
+  <polygon points="326.9,320.0 320.5,314.1 326.7,311.3" class="optics-3-film-multiple-beams-fblue"/>
+  <line x1="326.9" y1="320.0" x2="387.6" y2="187.3" class="optics-3-film-multiple-beams-sblue" style="stroke-width:1.5"/>
+  <polygon points="390.9,180.0 390.6,188.7 384.5,185.9" class="optics-3-film-multiple-beams-fblue"/>
+  <line x1="326.9" y1="320.0" x2="344.7" y2="363.5" class="optics-3-film-multiple-beams-smuted" style="stroke-width:1.2;stroke-dasharray:4 3"/>
+  <polygon points="347.3,370.0 341.9,364.6 347.4,362.4" class="optics-3-film-multiple-beams-fmuted"/>
+  <circle cx="263.0" cy="180.0" r="3" class="optics-3-film-multiple-beams-fink"/>
+  <line x1="390.9" y1="180.0" x2="451.1" y2="94.0" class="optics-3-film-multiple-beams-sblue" style="stroke-width:1.5"/>
+  <polygon points="456.9,85.8 454.6,96.4 447.7,91.6" class="optics-3-film-multiple-beams-fblue"/>
+  <line x1="390.9" y1="180.0" x2="451.6" y2="312.7" class="optics-3-film-multiple-beams-sblue" style="stroke-width:1.5"/>
+  <polygon points="454.9,320.0 448.5,314.1 454.6,311.3" class="optics-3-film-multiple-beams-fblue"/>
+  <line x1="454.9" y1="320.0" x2="515.5" y2="187.3" class="optics-3-film-multiple-beams-sblue" style="stroke-width:1.5"/>
+  <polygon points="518.9,180.0 518.6,188.7 512.5,185.9" class="optics-3-film-multiple-beams-fblue"/>
+  <line x1="454.9" y1="320.0" x2="472.6" y2="363.5" class="optics-3-film-multiple-beams-smuted" style="stroke-width:1.2;stroke-dasharray:4 3"/>
+  <polygon points="475.3,370.0 469.9,364.6 475.3,362.4" class="optics-3-film-multiple-beams-fmuted"/>
+  <circle cx="390.9" cy="180.0" r="3" class="optics-3-film-multiple-beams-fink"/>
+  <line x1="518.9" y1="180.0" x2="579.1" y2="94.0" class="optics-3-film-multiple-beams-sblue" style="stroke-width:1.5"/>
+  <polygon points="584.8,85.8 582.5,96.4 575.6,91.6" class="optics-3-film-multiple-beams-fblue"/>
+  <circle cx="518.9" cy="180.0" r="3" class="optics-3-film-multiple-beams-fink"/>
+  <text x="201.0" y="73.8" class="optics-3-film-multiple-beams-tred" style="font-size:16px" text-anchor="middle"><tspan class="optics-3-film-multiple-beams-it">r</tspan><tspan dy="4" style="font-size:12px">01</tspan><tspan dy="-4">​</tspan></text>
+  <text x="318.9" y="73.8" class="optics-3-film-multiple-beams-tblue" style="font-size:16px" text-anchor="middle"><tspan class="optics-3-film-multiple-beams-it">t</tspan><tspan dy="4" style="font-size:12px">01</tspan><tspan dy="-4">​</tspan><tspan class="optics-3-film-multiple-beams-it">r</tspan><tspan dy="4" style="font-size:12px">1s</tspan><tspan dy="-4">​</tspan><tspan class="optics-3-film-multiple-beams-it">t</tspan><tspan dy="4" style="font-size:12px">10</tspan><tspan dy="-4">​</tspan><tspan class="optics-3-film-multiple-beams-it">e</tspan><tspan dy="-6" style="font-size:12px"><tspan class="optics-3-film-multiple-beams-it">iδ</tspan></tspan><tspan dy="6">​</tspan></text>
+  <line x1="386.9" y1="68.8" x2="438.9" y2="68.8" class="optics-3-film-multiple-beams-samber" style="stroke-width:1.4"/>
+  <polygon points="446.9,68.8 438.9,72.2 438.9,65.4" class="optics-3-film-multiple-beams-famber"/>
+  <text x="418.9" y="56.8" class="optics-3-film-multiple-beams-tamber" style="font-size:16px" text-anchor="middle">× <tspan class="optics-3-film-multiple-beams-it">r</tspan><tspan dy="4" style="font-size:12px">10</tspan><tspan dy="-4">​</tspan><tspan class="optics-3-film-multiple-beams-it">r</tspan><tspan dy="4" style="font-size:12px">1s</tspan><tspan dy="-4">​</tspan><tspan class="optics-3-film-multiple-beams-it">e</tspan><tspan dy="-6" style="font-size:12px"><tspan class="optics-3-film-multiple-beams-it">iδ</tspan></tspan><tspan dy="6">​</tspan></text>
+  <line x1="470.9" y1="68.8" x2="566.8" y2="68.8" class="optics-3-film-multiple-beams-samber" style="stroke-width:1.4"/>
+  <polygon points="574.8,68.8 566.8,72.2 566.8,65.4" class="optics-3-film-multiple-beams-famber"/>
+  <text x="522.8" y="56.8" class="optics-3-film-multiple-beams-tamber" style="font-size:16px" text-anchor="middle">× <tspan class="optics-3-film-multiple-beams-it">r</tspan><tspan dy="4" style="font-size:12px">10</tspan><tspan dy="-4">​</tspan><tspan class="optics-3-film-multiple-beams-it">r</tspan><tspan dy="4" style="font-size:12px">1s</tspan><tspan dy="-4">​</tspan><tspan class="optics-3-film-multiple-beams-it">e</tspan><tspan dy="-6" style="font-size:12px"><tspan class="optics-3-film-multiple-beams-it">iδ</tspan></tspan><tspan dy="6">​</tspan></text>
+  <text x="592.8" y="73.8" class="optics-3-film-multiple-beams-tblue" style="font-size:16px" text-anchor="start">…</text>
+  <text x="20.0" y="170.0" class="optics-3-film-multiple-beams-tmuted" style="font-size:15px" text-anchor="start">매질 0</text>
+  <text x="20.0" y="202.0" class="optics-3-film-multiple-beams-tmuted" style="font-size:15px" text-anchor="start">막 1</text>
+  <text x="20.0" y="344.0" class="optics-3-film-multiple-beams-tmuted" style="font-size:15px" text-anchor="start">기판 s</text>
+  <line x1="690.0" y1="250.0" x2="690.0" y2="190.0" class="optics-3-film-multiple-beams-sink" style="stroke-width:1.2"/>
+  <polygon points="690.0,182.0 693.4,190.0 686.6,190.0" class="optics-3-film-multiple-beams-fink"/>
+  <line x1="690.0" y1="250.0" x2="690.0" y2="310.0" class="optics-3-film-multiple-beams-sink" style="stroke-width:1.2"/>
+  <polygon points="690.0,318.0 686.6,310.0 693.4,310.0" class="optics-3-film-multiple-beams-fink"/>
+  <text x="682.0" y="255.0" class="optics-3-film-multiple-beams-tink" style="font-size:15px" text-anchor="end"><tspan class="optics-3-film-multiple-beams-it">d</tspan></text>
+  <text x="566.0" y="306.0" class="optics-3-film-multiple-beams-tink" style="font-size:14px" text-anchor="middle">한 번 왕복: 위상 <tspan class="optics-3-film-multiple-beams-it">δ</tspan></text>
+  <text x="16.0" y="24.0" class="optics-3-film-multiple-beams-tmuted" style="font-size:14px" text-anchor="start">빛을 갈라 보이려고 비스듬히 그렸다(입사각 35°는 보기로 고른 값)</text>
+</svg>
