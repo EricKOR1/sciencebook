@@ -58,9 +58,9 @@
   <circle cx="186" cy="185.9" r="4.2" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.6"/>
   <circle cx="116" cy="267.5" r="4.5" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1"/>
   <line x1="116" y1="267.5" x2="116" y2="326" style="fill:none;stroke:var(--fig-red);stroke-width:1.2;stroke-dasharray:3 3"/>
-  <text x="122" y="314" text-anchor="start" class="micro-3-batch-growth-curve-s" style="fill:var(--fig-red)"><tspan style="font-style:italic">λ</tspan> (지연 시간) = 1.5 h</text>
-  <text x="270" y="272.5" text-anchor="start" class="micro-3-batch-growth-curve-s">처음 높이 log₁₀ N₀ = 5.3</text>
-  <text x="206" y="213.5" text-anchor="start" class="micro-3-batch-growth-curve-s" style="fill:var(--fig-red)">기울기 <tspan style="font-style:italic">μ</tspan>/2.303</text>
+  <rect x="121" y="303" width="123" height="12" style="fill:var(--fig-paper);stroke:none"/><text x="122" y="314" text-anchor="start" class="micro-3-batch-growth-curve-s" style="fill:var(--fig-red)"><tspan style="font-style:italic">λ</tspan> (지연 시간) = 1.5 h</text>
+  <text x="270" y="272.5" text-anchor="start" class="micro-3-batch-growth-curve-s" style="paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">처음 높이 log₁₀ N₀ = 5.3</text>
+  <rect x="206" y="203" width="92" height="12" style="fill:var(--fig-paper);stroke:none"/><text x="206" y="213.5" text-anchor="start" class="micro-3-batch-growth-curve-s" style="fill:var(--fig-red)">기울기 <tspan style="font-style:italic">μ</tspan>/2.303</text>
   <text x="206" y="231.5" text-anchor="start" class="micro-3-batch-growth-curve-s" style="fill:var(--fig-red)">(μ = 1.2 h⁻¹)</text>
   <line x1="88" y1="44" x2="114" y2="44" style="fill:none;stroke:var(--fig-muted);stroke-width:1.4"/>
   <line x1="88" y1="40" x2="88" y2="48" style="fill:none;stroke:var(--fig-muted);stroke-width:1.4"/>
@@ -80,7 +80,7 @@
   <text x="566" y="34" text-anchor="middle" class="micro-3-batch-growth-curve-b">사멸기</text>
   <line x1="101" y1="24" x2="101" y2="38" style="fill:none;stroke:var(--fig-muted);stroke-width:1"/>
   <line x1="470" y1="150" x2="496" y2="150" style="fill:none;stroke:var(--fig-blue);stroke-width:2.8"/>
-  <text x="504" y="155" text-anchor="start" class="micro-3-batch-growth-curve-s">생장 곡선(모식)</text>
+  <text x="504" y="155" text-anchor="start" class="micro-3-batch-growth-curve-s" style="paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">생장 곡선(모식)</text>
   <circle cx="484" cy="174" r="4.2" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.6"/>
   <text x="504" y="179" text-anchor="start" class="micro-3-batch-growth-curve-s">예제 2 자료</text>
 </svg>
