@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 338" role="img" aria-labelledby="t-genet-1-two-layer-binomial d-genet-1-two-layer-binomial">
+  <title id="t-genet-1-two-layer-binomial">그림 유전학 1-5 예제 3의 두 이항 분포</title>
+  <desc id="d-genet-1-two-layer-binomial">예제 3을 두 이항 분포로 그린 막대그래프. 왼쪽은 자손 하나에서 네 형질 가운데 우성인 형질 수의 분포로, 둘일 확률이 0.211, 넷일 확률이 0.316이다. 오른쪽은 이 0.211을 한 번의 확률로 삼아 자손 8개를 센 분포로, 셋일 확률이 0.161, 하나도 없을 확률이 0.150이다.</desc>
+  <text x="190.0" y="24.0" text-anchor="middle" style="font-size:15px;fill:var(--fig-ink);font-weight:700">첫째 층 — 유전자 4개 사이</text>
+  <text x="190.0" y="44.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted);font-weight:400">유전자마다 우성일 확률 3/4</text>
+  <text x="540.0" y="24.0" text-anchor="middle" style="font-size:15px;fill:var(--fig-ink);font-weight:700">둘째 층 — 자손 8개 사이</text>
+  <text x="540.0" y="44.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-red);font-weight:700">자손마다 확률 <tspan style="font-style:italic">p</tspan> = 0.211</text>
+  <text x="58.0" y="255.0" text-anchor="end" style="font-size:13px;fill:var(--fig-muted);font-weight:400">0.0</text>
+  <line x1="65.0" y1="210.0" x2="315.0" y2="210.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <text x="58.0" y="215.0" text-anchor="end" style="font-size:13px;fill:var(--fig-muted);font-weight:400">0.1</text>
+  <line x1="65.0" y1="170.0" x2="315.0" y2="170.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <text x="58.0" y="175.0" text-anchor="end" style="font-size:13px;fill:var(--fig-muted);font-weight:400">0.2</text>
+  <line x1="65.0" y1="130.0" x2="315.0" y2="130.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <text x="58.0" y="135.0" text-anchor="end" style="font-size:13px;fill:var(--fig-muted);font-weight:400">0.3</text>
+  <line x1="65.0" y1="90.0" x2="315.0" y2="90.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <text x="58.0" y="95.0" text-anchor="end" style="font-size:13px;fill:var(--fig-muted);font-weight:400">0.4</text>
+  <rect x="71.0" y="248.4" width="38.0" height="1.6" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <text x="90.0" y="269.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted);font-weight:400">0</text>
+  <rect x="121.0" y="231.2" width="38.0" height="18.8" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <text x="140.0" y="269.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted);font-weight:400">1</text>
+  <rect x="171.0" y="165.6" width="38.0" height="84.4" rx="0" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1"/>
+  <text x="190.0" y="269.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted);font-weight:400">2</text>
+  <text x="190.0" y="158.6" text-anchor="middle" style="font-size:13px;fill:var(--fig-red);font-weight:700">0.211</text>
+  <rect x="221.0" y="81.2" width="38.0" height="168.8" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <text x="240.0" y="269.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted);font-weight:400">3</text>
+  <rect x="271.0" y="123.4" width="38.0" height="126.6" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <text x="290.0" y="269.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted);font-weight:400">4</text>
+  <text x="290.0" y="116.4" text-anchor="middle" style="font-size:13px;fill:var(--fig-blue);font-weight:700">0.316</text>
+  <line x1="65.0" y1="66.0" x2="65.0" y2="250.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.3"/>
+  <line x1="65.0" y1="250.0" x2="315.0" y2="250.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.3"/>
+  <text x="393.0" y="255.0" text-anchor="end" style="font-size:13px;fill:var(--fig-muted);font-weight:400">0.0</text>
+  <line x1="400.0" y1="210.0" x2="690.0" y2="210.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <text x="393.0" y="215.0" text-anchor="end" style="font-size:13px;fill:var(--fig-muted);font-weight:400">0.1</text>
+  <line x1="400.0" y1="170.0" x2="690.0" y2="170.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <text x="393.0" y="175.0" text-anchor="end" style="font-size:13px;fill:var(--fig-muted);font-weight:400">0.2</text>
+  <line x1="400.0" y1="130.0" x2="690.0" y2="130.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <text x="393.0" y="135.0" text-anchor="end" style="font-size:13px;fill:var(--fig-muted);font-weight:400">0.3</text>
+  <line x1="400.0" y1="90.0" x2="690.0" y2="90.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <text x="393.0" y="95.0" text-anchor="end" style="font-size:13px;fill:var(--fig-muted);font-weight:400">0.4</text>
+  <rect x="403.9" y="189.9" width="24.5" height="60.1" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <text x="416.1" y="269.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted);font-weight:400">0</text>
+  <text x="416.1" y="182.9" text-anchor="middle" style="font-size:13px;fill:var(--fig-blue);font-weight:700">0.150</text>
+  <rect x="436.1" y="121.4" width="24.5" height="128.6" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <text x="448.3" y="269.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted);font-weight:400">1</text>
+  <rect x="468.3" y="129.7" width="24.5" height="120.3" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <text x="480.6" y="269.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted);font-weight:400">2</text>
+  <rect x="500.5" y="185.7" width="24.5" height="64.3" rx="0" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1"/>
+  <text x="512.8" y="269.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted);font-weight:400">3</text>
+  <text x="512.8" y="178.7" text-anchor="middle" style="font-size:13px;fill:var(--fig-red);font-weight:700">0.161</text>
+  <rect x="532.8" y="228.5" width="24.5" height="21.5" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <text x="545.0" y="269.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted);font-weight:400">4</text>
+  <rect x="565.0" y="245.4" width="24.5" height="4.6" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <text x="577.2" y="269.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted);font-weight:400">5</text>
+  <rect x="597.2" y="249.4" width="24.5" height="0.6" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <text x="609.4" y="269.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted);font-weight:400">6</text>
+  <rect x="629.4" y="250.0" width="24.5" height="0.0" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <text x="641.7" y="269.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted);font-weight:400">7</text>
+  <rect x="661.6" y="250.0" width="24.5" height="0.0" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <text x="673.9" y="269.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted);font-weight:400">8</text>
+  <line x1="400.0" y1="66.0" x2="400.0" y2="250.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.3"/>
+  <line x1="400.0" y1="250.0" x2="690.0" y2="250.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.3"/>
+  <text x="190.0" y="292.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:400">자손 하나가 우성인 형질의 수</text>
+  <text x="545.0" y="292.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:400">정확히 두 형질이 우성인 자손의 수</text>
+  <text transform="translate(22,160) rotate(-90)" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink)">확률</text>
+  <text x="360.0" y="322.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted);font-weight:400">왼쪽의 빨간 막대 하나가 오른쪽 계산의 한 번 확률이 된다.</text>
+</svg>
