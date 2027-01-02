@@ -358,7 +358,7 @@ $$
 | 변하는 것 | 회로의 모양·위치(자기장은 시간에 일정) | 자기장(경로와 면은 고정) |
 | 단위 전하가 받는 힘 | $\mathbf{v}\times\mathbf{B}$ | 유도 전기장 $\mathbf{E}$ |
 | 기전력 | $\oint(\mathbf{v}\times\mathbf{B})\cdot d\mathbf{l}$ | $\oint\mathbf{E}\cdot d\mathbf{l}$ |
-| $-d\Phi/dt$ 와 같은 근거 | 로런츠 힘과 $\nabla\cdot\mathbf{B} = 0$ | 패러데이 법칙(실험) |
+| 기전력이 $-d\Phi/dt$ 인 근거 | 로런츠 힘과 $\nabla\cdot\mathbf{B} = 0$ | 패러데이 법칙(실험) |
 
 #### 렌츠 법칙 — 부호가 말하는 것
 
@@ -792,7 +792,7 @@ $$
 |---|---|---|---|
 | 속박 전하 | $\rho_b = -\nabla\cdot\mathbf{P}$ | 편극 $\mathbf{P}$ | (쌓인 전하 자체) |
 | 속박 전류(자기화 전류) | $\mathbf{J}_b = \nabla\times\mathbf{M}$ | 자기화 $\mathbf{M}$ | 쌓지 않는다. 발산이 0이다 |
-| 분극 전류 | $\mathbf{J}_p = \partial\mathbf{P}/\partial t$ | 편극의 시간 변화 | 쌓는다. $\nabla\cdot\mathbf{J}_p = -\partial\rho_b/\partial t$ |
+| 분극 전류 | $\mathbf{J}_p = \partial\mathbf{P}/\partial t$ | 편극의 시간 변화 | 발산이 0이 아닌 곳에서 쌓는다. $\nabla\cdot\mathbf{J}_p = -\partial\rho_b/\partial t$ |
 
 <!-- fig:emag-6-polarization-current -->
 
@@ -928,7 +928,7 @@ $$
 
 | 경로의 구간 | $\int\mathbf{E}\cdot d\mathbf{l}$ 의 기여 | 그곳의 전기장 |
 |---|---|---|
-| 도선(저항 0) | $0$ | $\mathbf{E} = 0$ |
+| 도선(저항 0, 인덕터의 코일 포함) | $0$ | $\mathbf{E} = 0$ |
 | 저항 | $IR$ | $\mathbf{E} = \mathbf{J}/\sigma$, 전류 방향 |
 | 축전기 판 사이 | $Q/C$ | 쌓인 전하 $Q$ 가 만드는 장 |
 | 전원 내부 | $-\mathcal{E}$ | 원천의 힘과 반대 방향, $\mathbf{E} = -\mathbf{f}_s$(①) |
