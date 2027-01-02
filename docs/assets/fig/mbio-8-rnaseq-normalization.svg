@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" role="img" aria-labelledby="t-mbio-8-rnaseq-normalization d-mbio-8-rnaseq-normalization">
-  <title id="t-mbio-8-rnaseq-normalization">그림 분자생물학 8-6 RNA-seq 정규화의 두 단계 — 길이 보정과 깊이 보정(모식도)</title>
+  <title id="t-mbio-8-rnaseq-normalization">그림 분자생물학 8-8 RNA-seq 정규화의 두 단계 — 길이 보정과 깊이 보정(모식도)</title>
   <desc id="d-mbio-8-rnaseq-normalization">위: 길이 2.0 kb 와 0.5 kb 인 두 유전자의 전사체가 같은 수만큼 있을 때 읽기는 같은 밀도로 깔리므로, 긴 유전자에서 읽기가 네 배 많다. 가운데: 같은 유전자라도 전체 읽기가 2000만 개인 시료보다 4000만 개인 시료에서 읽기 수가 두 배로 보인다. 아래: 읽기 수를 길이(kb)로 나누어 r_g 를 얻고(길이 보정), 그 시료의 r_g 합으로 나누어 10⁶ 을 곱하면 TPM 이 된다(깊이 보정).</desc>
   <text x="20.0" y="30.0" text-anchor="start" style="font-size:15px;fill:var(--fig-ink);font-weight:700">① 길이가 다르면 — 분자 수가 같아도 읽기 수가 다르다</text>
   <rect x="80.0" y="104.0" width="380.0" height="14.0" rx="3" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.4"/>
