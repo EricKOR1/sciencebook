@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 392" role="img" aria-labelledby="t-ocean-4-acc-deep-shear d-ocean-4-acc-deep-shear">
+<title id="t-ocean-4-acc-deep-shear">그림 해양학 4-13 밀도 차가 닿는 깊이와 수송 (예제 15)</title>
+<desc id="d-ocean-4-acc-deep-shear">예제 15 의 두 경우를 식으로 셈했다. 두 칸 모두 아래로 갈수록 깊다. 왼쪽은 남쪽 끝과 북쪽 끝의 밀도 차로, 해면의 값은 같고 줄어드는 깊이만 다르다. 오른쪽은 바닥의 유속을 0 으로 놓고 얻은, 남북으로 더한 동향 유속이다. 곡선과 왼쪽 세로축 사이의 넓이가 수송이며, 밀도 차가 깊이 닿는 파선 쪽이 2배 넘게 크다.</desc>
+<style>.ocean-4-acc-deep-shear-t{font-size:13px;fill:var(--fig-ink)}.ocean-4-acc-deep-shear-s{font-size:12px;fill:var(--fig-muted)}.ocean-4-acc-deep-shear-b{font-size:14px;font-weight:600;fill:var(--fig-ink)}.ocean-4-acc-deep-shear-i{font-style:italic}.ocean-4-acc-deep-shear-h{paint-order:stroke;stroke:var(--fig-panel);stroke-width:4px;stroke-linejoin:round}</style>
+<rect x="72.00" y="48.00" width="262.00" height="270.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1"/>
+<line x1="72.00" y1="318.00" x2="72.00" y2="322.00" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+<text x="72.0" y="335.0" text-anchor="middle" class="ocean-4-acc-deep-shear-s">0</text>
+<line x1="159.33" y1="48.00" x2="159.33" y2="318.00" style="fill:none;stroke:var(--fig-line);stroke-width:0.5;stroke-dasharray:2 3"/>
+<line x1="159.33" y1="318.00" x2="159.33" y2="322.00" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+<text x="159.3" y="335.0" text-anchor="middle" class="ocean-4-acc-deep-shear-s">0.2</text>
+<line x1="246.67" y1="48.00" x2="246.67" y2="318.00" style="fill:none;stroke:var(--fig-line);stroke-width:0.5;stroke-dasharray:2 3"/>
+<line x1="246.67" y1="318.00" x2="246.67" y2="322.00" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+<text x="246.7" y="335.0" text-anchor="middle" class="ocean-4-acc-deep-shear-s">0.4</text>
+<line x1="334.00" y1="318.00" x2="334.00" y2="322.00" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+<text x="334.0" y="335.0" text-anchor="middle" class="ocean-4-acc-deep-shear-s">0.6</text>
+<line x1="68.00" y1="48.00" x2="72.00" y2="48.00" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+<text x="65.0" y="52.0" text-anchor="end" class="ocean-4-acc-deep-shear-s">0</text>
+<line x1="72.00" y1="115.50" x2="334.00" y2="115.50" style="fill:none;stroke:var(--fig-line);stroke-width:0.5;stroke-dasharray:2 3"/>
+<line x1="68.00" y1="115.50" x2="72.00" y2="115.50" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+<text x="65.0" y="119.5" text-anchor="end" class="ocean-4-acc-deep-shear-s">1000</text>
+<line x1="72.00" y1="183.00" x2="334.00" y2="183.00" style="fill:none;stroke:var(--fig-line);stroke-width:0.5;stroke-dasharray:2 3"/>
+<line x1="68.00" y1="183.00" x2="72.00" y2="183.00" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+<text x="65.0" y="187.0" text-anchor="end" class="ocean-4-acc-deep-shear-s">2000</text>
+<line x1="72.00" y1="250.50" x2="334.00" y2="250.50" style="fill:none;stroke:var(--fig-line);stroke-width:0.5;stroke-dasharray:2 3"/>
+<line x1="68.00" y1="250.50" x2="72.00" y2="250.50" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+<text x="65.0" y="254.5" text-anchor="end" class="ocean-4-acc-deep-shear-s">3000</text>
+<line x1="68.00" y1="318.00" x2="72.00" y2="318.00" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+<text x="65.0" y="322.0" text-anchor="end" class="ocean-4-acc-deep-shear-s">4000</text>
+<text x="203.0" y="354.0" text-anchor="middle" class="ocean-4-acc-deep-shear-t">남쪽 끝 − 북쪽 끝의 밀도 (kg/m<tspan dy="-5" style="font-size:10px">3</tspan><tspan dy="5">&#8203;</tspan>)</text>
+<text x="26.0" y="183.0" text-anchor="middle" class="ocean-4-acc-deep-shear-t" transform="rotate(-90 26.0 183.0)">깊이 (m)</text>
+<text x="203.0" y="34.0" text-anchor="middle" class="ocean-4-acc-deep-shear-b">밀도 차</text>
+<path d="M334.00,48.00 L321.22,51.38 L309.07,54.75 L297.51,58.12 L286.51,61.50 L276.05,64.88 L266.09,68.25 L256.63,71.62 L247.62,75.00 L239.06,78.38 L230.91,81.75 L223.16,85.12 L215.79,88.50 L208.78,91.88 L202.11,95.25 L195.76,98.62 L189.72,102.00 L183.98,105.38 L178.52,108.75 L173.33,112.12 L168.38,115.50 L163.68,118.88 L159.21,122.25 L154.96,125.62 L150.91,129.00 L147.06,132.38 L143.40,135.75 L139.92,139.12 L136.61,142.50 L133.46,145.88 L130.46,149.25 L127.61,152.62 L124.90,156.00 L122.32,159.38 L119.86,162.75 L117.53,166.12 L115.31,169.50 L113.20,172.88 L111.19,176.25 L109.28,179.62 L107.46,183.00 L105.73,186.38 L104.08,189.75 L102.52,193.12 L101.03,196.50 L99.61,199.88 L98.27,203.25 L96.99,206.62 L95.77,210.00 L94.61,213.38 L93.51,216.75 L92.46,220.12 L91.46,223.50 L90.51,226.88 L89.61,230.25 L88.75,233.62 L87.93,237.00 L87.16,240.38 L86.42,243.75 L85.71,247.12 L85.04,250.50 L84.41,253.88 L83.80,257.25 L83.23,260.62 L82.68,264.00 L82.16,267.38 L81.66,270.75 L81.19,274.12 L80.74,277.50 L80.32,280.88 L79.91,284.25 L79.53,287.62 L79.16,291.00 L78.81,294.38 L78.48,297.75 L78.16,301.12 L77.86,304.50 L77.58,307.88 L77.30,311.25 L77.04,314.62 L76.80,318.00" style="fill:none;stroke:var(--fig-blue);stroke-width:2.6;stroke-linejoin:round"/>
+<path d="M334.00,48.00 L327.53,51.38 L321.22,54.75 L315.07,58.12 L309.07,61.50 L303.21,64.88 L297.51,68.25 L291.94,71.62 L286.51,75.00 L281.21,78.38 L276.05,81.75 L271.01,85.12 L266.09,88.50 L261.30,91.88 L256.63,95.25 L252.07,98.62 L247.62,102.00 L243.29,105.38 L239.06,108.75 L234.93,112.12 L230.91,115.50 L226.99,118.88 L223.16,122.25 L219.43,125.62 L215.79,129.00 L212.24,132.38 L208.78,135.75 L205.40,139.12 L202.11,142.50 L198.89,145.88 L195.76,149.25 L192.70,152.62 L189.72,156.00 L186.82,159.38 L183.98,162.75 L181.22,166.12 L178.52,169.50 L175.89,172.88 L173.33,176.25 L170.82,179.62 L168.38,183.00 L166.00,186.38 L163.68,189.75 L161.42,193.12 L159.21,196.50 L157.06,199.88 L154.96,203.25 L152.91,206.62 L150.91,210.00 L148.96,213.38 L147.06,216.75 L145.21,220.12 L143.40,223.50 L141.64,226.88 L139.92,230.25 L138.24,233.62 L136.61,237.00 L135.01,240.38 L133.46,243.75 L131.94,247.12 L130.46,250.50 L129.02,253.88 L127.61,257.25 L126.24,260.62 L124.90,264.00 L123.59,267.38 L122.32,270.75 L121.07,274.12 L119.86,277.50 L118.68,280.88 L117.53,284.25 L116.40,287.62 L115.31,291.00 L114.24,294.38 L113.20,297.75 L112.18,301.12 L111.19,304.50 L110.22,307.88 L109.28,311.25 L108.36,314.62 L107.46,318.00" style="fill:none;stroke:var(--fig-red);stroke-width:2.6;stroke-linejoin:round;stroke-dasharray:9 4"/>
+<text x="155.0" y="115.5" text-anchor="end" class="ocean-4-acc-deep-shear-t ocean-4-acc-deep-shear-h" style="fill:var(--fig-blue)">(1) 1000 m</text>
+<text x="203.0" y="172.9" text-anchor="start" class="ocean-4-acc-deep-shear-t ocean-4-acc-deep-shear-h" style="fill:var(--fig-red)">(2) 2000 m</text>
+<rect x="428.00" y="48.00" width="262.00" height="270.00" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1"/>
+<line x1="428.00" y1="318.00" x2="428.00" y2="322.00" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+<text x="428.0" y="335.0" text-anchor="middle" class="ocean-4-acc-deep-shear-s">0</text>
+<line x1="480.40" y1="48.00" x2="480.40" y2="318.00" style="fill:none;stroke:var(--fig-line);stroke-width:0.5;stroke-dasharray:2 3"/>
+<line x1="480.40" y1="318.00" x2="480.40" y2="322.00" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+<text x="480.4" y="335.0" text-anchor="middle" class="ocean-4-acc-deep-shear-s">2</text>
+<line x1="532.80" y1="48.00" x2="532.80" y2="318.00" style="fill:none;stroke:var(--fig-line);stroke-width:0.5;stroke-dasharray:2 3"/>
+<line x1="532.80" y1="318.00" x2="532.80" y2="322.00" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+<text x="532.8" y="335.0" text-anchor="middle" class="ocean-4-acc-deep-shear-s">4</text>
+<line x1="585.20" y1="48.00" x2="585.20" y2="318.00" style="fill:none;stroke:var(--fig-line);stroke-width:0.5;stroke-dasharray:2 3"/>
+<line x1="585.20" y1="318.00" x2="585.20" y2="322.00" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+<text x="585.2" y="335.0" text-anchor="middle" class="ocean-4-acc-deep-shear-s">6</text>
+<line x1="637.60" y1="48.00" x2="637.60" y2="318.00" style="fill:none;stroke:var(--fig-line);stroke-width:0.5;stroke-dasharray:2 3"/>
+<line x1="637.60" y1="318.00" x2="637.60" y2="322.00" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+<text x="637.6" y="335.0" text-anchor="middle" class="ocean-4-acc-deep-shear-s">8</text>
+<line x1="690.00" y1="318.00" x2="690.00" y2="322.00" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+<text x="690.0" y="335.0" text-anchor="middle" class="ocean-4-acc-deep-shear-s">10</text>
+<line x1="424.00" y1="48.00" x2="428.00" y2="48.00" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+<text x="421.0" y="52.0" text-anchor="end" class="ocean-4-acc-deep-shear-s">0</text>
+<line x1="428.00" y1="115.50" x2="690.00" y2="115.50" style="fill:none;stroke:var(--fig-line);stroke-width:0.5;stroke-dasharray:2 3"/>
+<line x1="424.00" y1="115.50" x2="428.00" y2="115.50" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+<text x="421.0" y="119.5" text-anchor="end" class="ocean-4-acc-deep-shear-s">1000</text>
+<line x1="428.00" y1="183.00" x2="690.00" y2="183.00" style="fill:none;stroke:var(--fig-line);stroke-width:0.5;stroke-dasharray:2 3"/>
+<line x1="424.00" y1="183.00" x2="428.00" y2="183.00" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+<text x="421.0" y="187.0" text-anchor="end" class="ocean-4-acc-deep-shear-s">2000</text>
+<line x1="428.00" y1="250.50" x2="690.00" y2="250.50" style="fill:none;stroke:var(--fig-line);stroke-width:0.5;stroke-dasharray:2 3"/>
+<line x1="424.00" y1="250.50" x2="428.00" y2="250.50" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+<text x="421.0" y="254.5" text-anchor="end" class="ocean-4-acc-deep-shear-s">3000</text>
+<line x1="424.00" y1="318.00" x2="428.00" y2="318.00" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+<text x="421.0" y="322.0" text-anchor="end" class="ocean-4-acc-deep-shear-s">4000</text>
+<text x="559.0" y="354.0" text-anchor="middle" class="ocean-4-acc-deep-shear-t">남북으로 더한 동향 유속 (10<tspan dy="-5" style="font-size:10px">4</tspan><tspan dy="5">&#8203;</tspan> m<tspan dy="-5" style="font-size:10px">2</tspan><tspan dy="5">&#8203;</tspan>/s)</text>
+<text x="382.0" y="183.0" text-anchor="middle" class="ocean-4-acc-deep-shear-t" transform="rotate(-90 382.0 183.0)">깊이 (m)</text>
+<text x="559.0" y="34.0" text-anchor="middle" class="ocean-4-acc-deep-shear-b">바닥에 대한 흐름</text>
+<path d="M544.94,48.00 L539.13,51.38 L533.60,54.75 L528.35,58.12 L523.35,61.50 L518.59,64.88 L514.07,68.25 L509.76,71.62 L505.67,75.00 L501.77,78.38 L498.07,81.75 L494.55,85.12 L491.19,88.50 L488.01,91.88 L484.97,95.25 L482.09,98.62 L479.34,102.00 L476.73,105.38 L474.25,108.75 L471.89,112.12 L469.64,115.50 L467.50,118.88 L465.47,122.25 L463.54,125.62 L461.70,129.00 L459.95,132.38 L458.28,135.75 L456.70,139.12 L455.19,142.50 L453.76,145.88 L452.40,149.25 L451.10,152.62 L449.87,156.00 L448.70,159.38 L447.58,162.75 L446.52,166.12 L445.51,169.50 L444.55,172.88 L443.64,176.25 L442.77,179.62 L441.94,183.00 L441.15,186.38 L440.41,189.75 L439.69,193.12 L439.02,196.50 L438.37,199.88 L437.76,203.25 L437.18,206.62 L436.62,210.00 L436.10,213.38 L435.60,216.75 L435.12,220.12 L434.67,223.50 L434.23,226.88 L433.82,230.25 L433.43,233.62 L433.06,237.00 L432.71,240.38 L432.37,243.75 L432.05,247.12 L431.75,250.50 L431.46,253.88 L431.18,257.25 L430.92,260.62 L430.67,264.00 L430.44,267.38 L430.21,270.75 L430.00,274.12 L429.79,277.50 L429.60,280.88 L429.42,284.25 L429.24,287.62 L429.07,291.00 L428.91,294.38 L428.76,297.75 L428.62,301.12 L428.48,304.50 L428.35,307.88 L428.23,311.25 L428.11,314.62 L428.00,318.00" style="fill:none;stroke:var(--fig-blue);stroke-width:2.6;stroke-linejoin:round"/>
+<path d="M634.00,48.00 L628.12,51.38 L622.38,54.75 L616.79,58.12 L611.33,61.50 L606.01,64.88 L600.82,68.25 L595.75,71.62 L590.82,75.00 L586.00,78.38 L581.30,81.75 L576.72,85.12 L572.25,88.50 L567.90,91.88 L563.65,95.25 L559.50,98.62 L555.46,102.00 L551.51,105.38 L547.67,108.75 L543.92,112.12 L540.26,115.50 L536.69,118.88 L533.21,122.25 L529.82,125.62 L526.51,129.00 L523.28,132.38 L520.13,135.75 L517.06,139.12 L514.07,142.50 L511.15,145.88 L508.30,149.25 L505.52,152.62 L502.81,156.00 L500.16,159.38 L497.59,162.75 L495.07,166.12 L492.62,169.50 L490.23,172.88 L487.90,176.25 L485.62,179.62 L483.40,183.00 L481.24,186.38 L479.13,189.75 L477.07,193.12 L475.06,196.50 L473.10,199.88 L471.19,203.25 L469.33,206.62 L467.52,210.00 L465.74,213.38 L464.02,216.75 L462.33,220.12 L460.69,223.50 L459.08,226.88 L457.52,230.25 L455.99,233.62 L454.51,237.00 L453.06,240.38 L451.64,243.75 L450.26,247.12 L448.92,250.50 L447.60,253.88 L446.32,257.25 L445.08,260.62 L443.86,264.00 L442.67,267.38 L441.51,270.75 L440.38,274.12 L439.28,277.50 L438.21,280.88 L437.16,284.25 L436.14,287.62 L435.14,291.00 L434.17,294.38 L433.22,297.75 L432.29,301.12 L431.39,304.50 L430.51,307.88 L429.65,311.25 L428.82,314.62 L428.00,318.00" style="fill:none;stroke:var(--fig-red);stroke-width:2.6;stroke-linejoin:round;stroke-dasharray:9 4"/>
+<text x="434.6" y="80.4" text-anchor="start" class="ocean-4-acc-deep-shear-t ocean-4-acc-deep-shear-h" style="fill:var(--fig-blue)">(1) 넓이</text>
+<text x="434.6" y="98.4" text-anchor="start" class="ocean-4-acc-deep-shear-t ocean-4-acc-deep-shear-h" style="fill:var(--fig-blue)">41 Sv</text>
+<text x="543.3" y="172.9" text-anchor="start" class="ocean-4-acc-deep-shear-t ocean-4-acc-deep-shear-h" style="fill:var(--fig-red)">(2) 넓이(축까지)</text>
+<text x="543.3" y="190.9" text-anchor="start" class="ocean-4-acc-deep-shear-t ocean-4-acc-deep-shear-h" style="fill:var(--fig-red)">108 Sv</text>
+<text x="72.0" y="382.0" text-anchor="start" class="ocean-4-acc-deep-shear-s">(1)·(2) 옆의 길이는 밀도 차가 줄어드는 깊이의 규모. 바닥의 유속은 0 으로 놓았다.</text>
+</svg>

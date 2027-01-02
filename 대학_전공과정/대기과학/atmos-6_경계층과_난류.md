@@ -243,6 +243,15 @@ $$U_c = \frac{G}{1 + \alpha/(if)} = \frac{G}{1 - i\,\alpha/f}$$
 
 대기과학 5 의 방정식을 순간값 그대로 쓰려면 1 mm 의 소용돌이까지 알아야 한다. 그래서 각 양을 평균과 요동으로 나누는 **레이놀즈 분해**(Reynolds decomposition)를 하고, 식을 통째로 평균한다. 평균 시간은 난류의 큰 소용돌이보다 길고 날씨의 변화보다 짧아야 한다. 약 30분이 흔히 쓰인다.
 
+아래의 유도는 네 걸음이다.
+
+| 걸음 | 하는 일 | 쓰는 것 | 얻는 것 |
+|---|---|---|---|
+| 1 | 이류 항을 플럭스의 발산으로 바꾼다 | 순간 바람의 연속 방정식 | $uu,\ uv,\ uw$ 의 미분 |
+| 2 | 식을 통째로 평균한다 | $\overline{uw} = \overline u\,\overline w + \overline{u'w'}$ | 평균끼리의 곱과 요동의 곱 |
+| 3 | 평균끼리의 곱을 다시 묶는다 | 평균 바람의 연속 방정식 | $D\overline u/Dt$ |
+| 4 | 수평 미분과 분자의 점성을 버린다 | 넓고 고른 땅 | $\overline{u'w'}$ 의 연직 미분만 남는다 |
+
 얇은 경계층에서 밀도는 거의 일정하므로 연속 방정식은 $\dfrac{\partial u}{\partial x} + \dfrac{\partial v}{\partial y} + \dfrac{\partial w}{\partial z} = 0$ 으로 쓸 수 있다. 이것에 $u$ 를 곱해 $Du/Dt$ 에 더하면 이류 항이 **플럭스의 발산**으로 바뀐다.
 
 $$\frac{Du}{Dt} = \frac{\partial u}{\partial t} + \frac{\partial(uu)}{\partial x} + \frac{\partial(uv)}{\partial y} + \frac{\partial(uw)}{\partial z}$$
@@ -352,7 +361,15 @@ $$-\overline u\,\frac{\partial\overline{u'w'}}{\partial z} = -\frac{\partial}{\p
 
 $$\frac{\partial E}{\partial t} = \underbrace{-\overline{u'w'}\frac{\partial\overline u}{\partial z} - \overline{v'w'}\frac{\partial\overline v}{\partial z}}_{\text{시어 생성}} + \underbrace{\frac{g}{\overline\theta}\overline{w'\theta'}}_{\text{부력}} - \underbrace{\frac{\partial(\cdots)}{\partial z}}_{\text{연직 수송}} - \underbrace{\varepsilon_d}_{\text{소산}}$$
 
-이다. 시어 생성은 보통 양수이고 소산은 늘 $E$ 를 줄인다. **부력 항만 부호가 바뀐다.** 낮에는 $\overline{w'\theta'} > 0$ 이라 난류를 키우고, 밤에는 음이라 난류를 누른다. 찬 공기를 들어 올리고 따뜻한 공기를 끌어내리는 데 난류가 제 에너지를 쓰기 때문이다.
+이다. 연직 수송을 뺀 세 항의 구실은 이렇다.
+
+| 항 | $E$ 를 키우는가, 줄이는가 | 까닭 |
+|---|---|---|
+| 시어 생성 | 보통 양수여서 키운다 | 평균 바람이 잃은 에너지를 난류가 얻는다 |
+| 부력 | 낮에는 키우고 밤에는 누른다 | $\overline{w'\theta'}$ 가 낮에는 양, 밤에는 음이다 |
+| 소산 | 늘 줄인다 | 점성이 난류의 에너지를 열로 바꾼다 |
+
+**부력 항만 부호가 바뀐다.** 밤에 부력이 난류를 누르는 것은, 찬 공기를 들어 올리고 따뜻한 공기를 끌어내리는 데 난류가 제 에너지를 쓰기 때문이다.
 
 소산이 $\varepsilon_d$ 이므로 공급이 끊긴 난류는 $E/\varepsilon_d$ 쯤이면 사그라든다. $E \approx 1\ \mathrm{m^2/s^2}$, $\varepsilon_d \approx 10^{-3}\ \mathrm{m^2/s^3}$ 이면 약 1000초, 십수 분이다. 해 진 뒤의 고요가 금방 찾아오는 까닭이다.
 
@@ -366,7 +383,15 @@ $$\tfrac12m\left[u_1^2 + u_2^2 - 2\left(\tfrac{u_1 + u_2}{2}\right)^2\right] = \
 
 $$\boxed{\ \mathrm{Ri} = \frac{\dfrac{g}{\theta}\dfrac{\partial\overline\theta}{\partial z}}{\left(\dfrac{\partial\overline u}{\partial z}\right)^2 + \left(\dfrac{\partial\overline v}{\partial z}\right)^2} < \frac14\ }$$
 
-이 **리처드슨 수**(Richardson number)는 안정한 층의 뻣뻣함과 시어의 세기의 비이다. 다만 위의 셈은 속도는 다 섞이고 온위는 섞이지 않는다고 놓은 어림이라, 계수까지 증명한 것은 아니다. 매끈한 흐름의 안정성을 엄밀하게 따지는 이론이 같은 수를 준다. 어느 높이에서나 $\mathrm{Ri} > 1/4$ 이면 작은 흔들림이 자라지 못한다. $\mathrm{Ri} < 0$ 이면 부력까지 난류를 돕고, $0 < \mathrm{Ri} < 1/4$ 이면 시어가 부력을 이기며, 그보다 크면 새 난류가 생기기 어렵다. 다만 이미 있던 난류는 $\mathrm{Ri}$ 가 약 1 에 이르도록 드문드문 이어지는 일이 관측되므로, $1/4$ 은 칼로 자른 경계가 아니라 기준으로 읽는다. 또 이 $\mathrm{Ri}$ 는 평균값의 기울기로 만든 **기울기 리처드슨 수**이다. 난류 에너지 식에서 부력이 없애는 양을 시어 생성으로 나눈 비는 **플럭스 리처드슨 수**라 하며, ⑤의 K 이론을 쓰면 $(K_h/K_m)\,\mathrm{Ri}$ 이다. 이 비가 1 을 넘으면 시어가 만드는 것보다 부력이 없애는 것이 많다.
+이 **리처드슨 수**(Richardson number)는 안정한 층의 뻣뻣함과 시어의 세기의 비이다. 다만 위의 셈은 속도는 다 섞이고 온위는 섞이지 않는다고 놓은 어림이라, 계수까지 증명한 것은 아니다. 매끈한 흐름의 안정성을 엄밀하게 따지는 이론이 같은 수를 준다. 어느 높이에서나 $\mathrm{Ri} > 1/4$ 이면 작은 흔들림이 자라지 못한다. 값의 범위마다 이렇게 읽는다.
+
+| $\mathrm{Ri}$ 의 범위 | 부력의 구실 | 난류 |
+|---|---|---|
+| $\mathrm{Ri} < 0$ | 난류를 돕는다 | 시어에 부력까지 보태진다 |
+| $0 < \mathrm{Ri} < 1/4$ | 난류를 막지만 시어에 진다 | 시어가 부력을 이긴다 |
+| $\mathrm{Ri} > 1/4$ | 난류를 막는다 | 새 난류가 생기기 어렵다. 이미 있던 난류는 $\mathrm{Ri}$ 가 약 1 에 이르도록 드문드문 이어지는 일이 관측된다 |
+
+마지막 줄의 관측 때문에 $1/4$ 은 칼로 자른 경계가 아니라 기준으로 읽는다. 또 이 $\mathrm{Ri}$ 는 평균값의 기울기로 만든 **기울기 리처드슨 수**이다. 난류 에너지 식에서 부력이 없애는 양을 시어 생성으로 나눈 비는 **플럭스 리처드슨 수**라 하며, ⑤의 K 이론을 쓰면 $(K_h/K_m)\,\mathrm{Ri}$ 이다. 이 비가 1 을 넘으면 시어가 만드는 것보다 부력이 없애는 것이 많다.
 
 #### 예제 4 — 같은 역전, 다른 밤 (계산·판정)
 
@@ -377,6 +402,8 @@ $$\boxed{\ \mathrm{Ri} = \frac{\dfrac{g}{\theta}\dfrac{\partial\overline\theta}{
 (2) 시어 $0.025\ \mathrm{s^{-1}}$, $\mathrm{Ri} = 1.72\times10^{-3}/6.25\times10^{-4} = 2.7$. 난류가 거의 꺼진다.
 
 **의미** 시어는 **제곱**으로 들어간다. 바람의 차가 4분의 1이 되자 $\mathrm{Ri}$ 는 16배가 되었다. 게다가 되먹임이 있다. 난류가 꺼지면 위의 열이 내려오지 않아 바닥이 더 식고, 역전이 더 세져 난류는 더 꺼진다. 바람 약한 맑은 밤의 최저 기온이 유난히 낮은 까닭이다.
+
+<!-- fig:atmos-6-ri-shear-plane -->
 
 #### ✔ 바로 확인
 
@@ -405,7 +432,15 @@ $$\boxed{\ \mathrm{Ri} = \frac{\dfrac{g}{\theta}\dfrac{\partial\overline\theta}{
 
 $$\overline{u'w'} = -K_m\frac{\partial\overline u}{\partial z}, \qquad \overline{v'w'} = -K_m\frac{\partial\overline v}{\partial z}, \qquad \overline{w'\theta'} = -K_h\frac{\partial\overline\theta}{\partial z}, \qquad \overline{w'q'} = -K_h\frac{\partial\overline q}{\partial z}$$
 
-이다. 이를 **K 이론**(기울기–플럭스 관계)이라 하고 $K_m,\ K_h$ 를 **에디 확산 계수**라 한다. 분자의 점성 계수와 겉모습은 같지만 뜻은 매우 다르다. $K$ 는 공기의 성질이 아니라 **흐름의 성질**이어서, 높이와 안정도와 바람에 따라 몇 자리씩 변한다. 낮의 혼합층에서는 10~100, 고요한 밤에는 0.1 m²/s 안팎까지 떨어진다. 분자의 $1.5\times10^{-5}$ 에 견주면 그래도 수천 배 이상이다.
+이다. 이를 **K 이론**(기울기–플럭스 관계)이라 하고 $K_m,\ K_h$ 를 **에디 확산 계수**라 한다. 분자의 점성 계수와 겉모습은 같지만 뜻은 매우 다르다.
+
+| | 분자의 점성 계수 $\nu$ | 에디 확산 계수 $K$ |
+|---|---|---|
+| 나르는 것 | 분자 | 에디 |
+| 무엇의 성질인가 | 공기의 성질 | **흐름의 성질**. 높이와 안정도와 바람에 따라 몇 자리씩 변한다 |
+| 크기 (m²/s) | $1.5\times10^{-5}$ | 낮의 혼합층에서 10~100, 고요한 밤에는 0.1 안팎까지 떨어진다 |
+
+고요한 밤의 $K$ 도 분자의 값에 견주면 수천 배 이상이다.
 
 #### 혼합 길이 — K 는 얼마인가
 
@@ -414,6 +449,8 @@ $K$ 의 크기는 기체 분자의 평균 자유 거리를 본떠 어림할 수 
 $$\lvert\overline{u'w'}\rvert \approx \ell_m^2\left(\frac{\partial\overline u}{\partial z}\right)^2 \quad\Rightarrow\quad K_m = \ell_m^2\left\lvert\frac{\partial\overline u}{\partial z}\right\rvert$$
 
 이다. 땅 가까이에서 소용돌이의 크기는 땅까지의 거리가 정하므로 $\ell_m = kz$ 로 놓는다. $k = 0.4$ 가 실험으로 정한 카르만 상수이다.
+
+<!-- fig:atmos-6-mixing-length -->
 
 #### 예제 5 — 기울기에서 플럭스로 (계산)
 
@@ -523,6 +560,14 @@ $$\boxed{\ \tau_0 = \rho C_DV^2, \qquad Q_H = \rho c_pC_HV(\theta_s - \theta_a),
 아래 글자 $s$ 는 지표, $a$ 는 관측 높이(보통 10 m)의 공기이다. 이것이 **벌크 공식**(bulk formula)이다. 물이나 젖은 땅에서 $q_s$ 는 지표 온도의 포화 비습이다. 마른 땅에서는 $q_s$ 를 알 수 없어 토양과 식물의 저항을 따로 넣어야 한다. 부호는 저절로 맞는다. 지표가 더 따뜻하면 $Q_H > 0$, 위로 나간다.
 
 바다의 $C_D$ 는 보통 풍속에서 약 $1.1\times10^{-3}$~$1.5\times10^{-3}$ 이고(일반지구과학 6 은 $1.3\times10^{-3}$ 을 썼다), $C_H$ 와 $C_E$ 도 약 $1.1\times10^{-3}$~$1.3\times10^{-3}$ 이다. 육지에서는 $C_H$ 가 $C_D$ 보다 작다. 운동량은 풀잎과 건물이 앞뒤의 **압력 차**로도 빼앗지만, 열은 표면에 닿은 분자의 전도를 거쳐야만 건너가기 때문이다.
+
+지금까지 나온, 현열 플럭스를 얻는 세 길을 나란히 놓으면 이렇다.
+
+| 길 | 재는 것 | 식 | 살필 것 |
+|---|---|---|---|
+| 에디 공분산법(③) | 요동 $w',\ \theta'$ | $Q_H = \rho c_p\overline{w'\theta'}$ | 30분 동안 수만 번의 값으로 평균한다 |
+| K 이론(⑤) | 온위의 연직 기울기 | $Q_H = -\rho c_pK_h\,\partial\overline\theta/\partial z$ | 대류 혼합층에서는 무너진다 |
+| 벌크 공식 | 지표와 한 높이의 온위, 풍속 | $Q_H = \rho c_pC_HV(\theta_s - \theta_a)$ | 전달 계수는 기준 높이와 짝이 맞아야 한다 |
 
 #### 예제 7 — 따뜻한 바다가 내놓는 열 (계산)
 
@@ -733,6 +778,14 @@ $$\zeta = \zeta_0e^{-t/t_\mathrm{sd}}, \qquad t_\mathrm{sd} = \frac{2H_T}{fd_\ma
 
 이를 **스핀다운**(spin-down)이라 한다. 남반구에서도 $f$ 를 $\lvert f\rvert$ 로 바꾼 같은 식이다. 자유 대기의 공기는 땅을 만진 적이 없다. 마찰력도 받지 않는다. 경계층이 만든 얕은 2차 순환이 기둥 전체를 옆으로 늘여 회전을 늦춘 것이다.
 
+이 절의 세 식은 기대는 가정이 서로 다르다.
+
+| 식(북반구) | 말하는 것 | 기대는 가정 |
+|---|---|---|
+| $\int_0^\infty v\,dz = \tau_{x0}/(\rho f)$ | 가로지르는 수송(지균풍이 서풍일 때) | 정상 상태. K 이론도 나선도 필요 없다 |
+| $w_\mathrm{Ek} = \zeta_gd_\mathrm E/2$ | 경계층 꼭대기의 연직 속도 | 이상적인 에크만 해, 일정한 $f$, 평평한 땅 |
+| $t_\mathrm{sd} = 2H_T/(fd_\mathrm E)$ | 회전이 풀리는 시간 | 위의 것에 더해, 와도 방정식의 어림과 밀도의 변화와 온도풍을 무시한 기둥 |
+
 > [!TIP]
 > 💡 **비유** — 저은 찻잔을 보자. 바닥의 물은 마찰로 느려져, 원심력이 압력의 비탈을 못 이기고 가운데로 모여든다. 찻잎이 가운데 쌓이는 까닭이다. 이 흐름이 가운데에서 올라가 바깥으로 돌아 나가며, 찻물 전체가 1분 안팎에 멎는다. 점성이 안쪽까지 스며들기를 기다린다면 훨씬 오래 걸린다. 저기압에서는 원심력의 자리에 코리올리 힘이 선다.
 
@@ -841,9 +894,11 @@ $$\overline{w'\theta'}_h = -A_e\,\overline{w'\theta'}_0, \qquad A_e \approx 0.2$
 
 지표의 플럭스를 $F_0 = \overline{w'\theta'}_0$, 혼합층의 온위를 $\theta_m$, 꼭대기에서 뛰는 온위의 폭을 $\Delta\theta$ 라 하자. 큰 규모의 하강은 없다고 둔다. 세 가지를 적는다.
 
-1. 혼합층의 열 수지: $h\dfrac{d\theta_m}{dt} = F_0 + A_eF_0 = (1 + A_e)F_0$
-2. 꼭대기의 열 플럭스: 두께 $dh$ 만큼의 공기를 $\Delta\theta$ 만큼 식혀 들이므로 $\Delta\theta\dfrac{dh}{dt} = A_eF_0$
-3. 모양의 조건: 혼합층 바로 위는 아침의 온위이므로 $\theta_m + \Delta\theta = \theta_0 + \gamma_\theta h$
+| 번호 | 무엇 | 까닭 | 식 |
+|---|---|---|---|
+| 1 | 혼합층의 열 수지 | 열이 바닥과 꼭대기 양쪽에서 들어온다 | $h\dfrac{d\theta_m}{dt} = F_0 + A_eF_0 = (1 + A_e)F_0$ |
+| 2 | 꼭대기의 열 플럭스 | 두께 $dh$ 만큼의 공기를 $\Delta\theta$ 만큼 식혀 들인다 | $\Delta\theta\dfrac{dh}{dt} = A_eF_0$ |
+| 3 | 모양의 조건 | 혼합층 바로 위는 아침의 온위이다 | $\theta_m + \Delta\theta = \theta_0 + \gamma_\theta h$ |
 
 3을 미분하면 $\dfrac{d\Delta\theta}{dt} = \gamma_\theta\dfrac{dh}{dt} - \dfrac{d\theta_m}{dt}$ 이다. $\Delta\theta = c\gamma_\theta h$ 꼴의 해를 찾는다. 2에서 $c\gamma_\theta h\,dh = A_eF_0dt$, 3과 1에서 $(1 - c)\gamma_\theta h\,dh = (1 + A_e)F_0dt$ 이다. 두 식을 더하면 $\gamma_\theta h\,dh = (1 + 2A_e)F_0\,dt$ 이므로
 
@@ -868,6 +923,8 @@ $\gamma_\theta = 5.0\ \mathrm{K/km}$, $Q_H = 150\ \mathrm{W/m^2}$(일정), $\rho
 (2) $\dfrac{dh}{dt} = \dfrac{(1 + 2A_e)F_0}{\gamma_\theta h} = \dfrac{1.4\times0.1245}{0.0050\times868} = 0.040\ \mathrm{m/s}$, 한 시간에 약 145 m.
 
 **의미** 끌어들임이 없을 때의 733 m 보다 135 m 높다. 고기압권에서는 큰 규모의 하강이 약 1 cm/s 로 뚜껑을 눌러 성장을 늦춘다. 하강이 $dh/dt$ 와 맞먹으면 혼합층은 더 자라지 않는다.
+
+<!-- fig:atmos-6-mixed-layer-growth -->
 
 #### 혼합층의 높이로 대기질을 읽기
 
