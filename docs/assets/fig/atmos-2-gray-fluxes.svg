@@ -28,9 +28,9 @@
   <path d="M213.00,298.50 L222.00,294.00 L222.00,303.00 Z" style="fill:var(--fig-muted);stroke:none"/>
   <path d="M329.00,298.50 L320.00,303.00 L320.00,294.00 Z" style="fill:var(--fig-muted);stroke:none"/>
   <text x="199.00" y="303.50" class="atmos-2-gray-fluxes-t" text-anchor="end" style="fill:var(--fig-muted);font-weight:700">간격 <tspan font-style="italic">F</tspan><tspan dy="4" font-size="10">0</tspan><tspan dy="-4">​</tspan></text>
-  <text x="71.20" y="181.50" class="atmos-2-gray-fluxes-t" text-anchor="start" style="fill:var(--fig-blue);font-weight:700"><tspan font-style="italic">F</tspan><tspan dy="-5" font-size="10">↓</tspan><tspan dy="5">​</tspan> (점선)</text>
-  <text x="250.00" y="161.00" class="atmos-2-gray-fluxes-t" text-anchor="start" style="fill:var(--fig-red);font-weight:700"><tspan font-style="italic">F</tspan><tspan dy="-5" font-size="10">↑</tspan><tspan dy="5">​</tspan> (파선)</text>
-  <text x="258.40" y="100.20" class="atmos-2-gray-fluxes-t" text-anchor="start" style="fill:var(--fig-ink);font-weight:700"><tspan font-style="italic">σT</tspan><tspan dy="-5" font-size="10">4</tspan><tspan dy="5"> (실선): 공기</tspan></text>
+  <text x="71.20" y="226.50" class="atmos-2-gray-fluxes-t" text-anchor="start" style="fill:var(--fig-blue);font-weight:700"><tspan font-style="italic">F</tspan><tspan dx="2" dy="-5" font-size="10">↓</tspan><tspan dy="5">​</tspan> (점선)</text>
+  <text x="250.00" y="161.00" class="atmos-2-gray-fluxes-t" text-anchor="start" style="fill:var(--fig-red);font-weight:700"><tspan font-style="italic">F</tspan><tspan dx="2" dy="-5" font-size="10">↑</tspan><tspan dy="5">​</tspan> (파선)</text>
+  <text x="258.40" y="100.20" class="atmos-2-gray-fluxes-t" text-anchor="start" style="fill:var(--fig-ink);font-weight:700">σ<tspan font-style="italic">T</tspan><tspan dx="3" dy="-5" font-size="10">4</tspan><tspan dy="5"> (실선): 공기</tspan></text>
   <path d="M139.80,94.20 L253.40,94.20" style="fill:none;stroke:var(--fig-muted);stroke-width:1;stroke-linejoin:round"/>
   <circle cx="304.00" cy="348.00" r="5" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1"/>
   <circle cx="364.00" cy="348.00" r="5" style="fill:var(--fig-panel);stroke:var(--fig-red);stroke-width:2.2"/>

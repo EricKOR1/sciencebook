@@ -1411,3 +1411,4 @@ evol-2 집필자가 "`MAJOR_GUIDE` 는 '적응도'인데 genet-7(22회)·ubio-8(
 - ochem-3: 표 7·그림 4(ee-bars, halflife-barrier, ts-energy-profiles, selectivity-temperature). 검수: 예제 15 (2) 를 95 % ee 로(c 약 58 % — 조정자 다시 셈), 활동 B 의 s 를 10·30·50 으로, fischer-rules 에서 (R)/(S) 뺌, 네 걸음 표 다듬음, halflife-barrier 에 「25 ℃에서 약 91」, 칸 기호 정리, 이름표 일곱. 1524줄(+58). 남김: 예제 18 은 본문 반응식을 다시 확인하는 꼴이라 그대로.
 ### 27차 묶음 끝 (2027-01-02) — 여섯 단원 모두 build 수식 오류 0, qa 문제 없음, check_lesson OK, figorder 어긋남 0, 어두운 화면 확인.
 - 28차 묶음: cbio-9 검수 중, devbio-1 검수 중, atmos-2·cbio-5·aphys-3·ecol-5 보충 중.
+- cbio-9: 표 7·그림 4(donnan-pressure, rgd-competition, bond-lifetime, limiting-dilution). 검수: ⑩ 「디딤돌 3의 표처럼」 말 맞춤, ⑨ 「펴진–닫힌 꼴」 한 구절 보탬(소제목 「세 가지 모양」과 맞춤), ⑬ 「문제 17에서 다룬다」, 기존 그림 여덟 이름표. 1554줄(+57). 남김: q-crypt-rings 고리의 세포 수(10)와 문제 14 의 N = 8 (모식도). 새 표 안전 확인.
