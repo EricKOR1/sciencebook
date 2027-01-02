@@ -5,7 +5,7 @@
   <circle cx="300" cy="244" r="172" style="fill:color-mix(in srgb, var(--fig-soft-amber) 30%, var(--fig-panel));stroke:var(--fig-ink);stroke-width:2"/>
   <path d="M 128 244 A 172 172 0 0 0 472 244 Z" style="fill:color-mix(in srgb, var(--fig-soft-amber) 55%, var(--fig-panel));stroke:none;stroke-width:1.4"/>
   <line x1="128" y1="244" x2="472" y2="244" style="fill:none;stroke:var(--fig-line);stroke-width:1.2;stroke-dasharray:6,5"/>
-  <text x="464" y="236" text-anchor="end" class="devbio-2-oocyte-polarity-s">적도</text>
+  <text x="452" y="236" text-anchor="end" class="devbio-2-oocyte-polarity-s">적도</text>
   <ellipse cx="406.48" cy="340.259" rx="8.64689" ry="6.91751" style="fill:color-mix(in srgb, var(--fig-amber) 62%, var(--fig-panel));stroke:color-mix(in srgb, var(--fig-amber) 90%, var(--fig-panel));stroke-width:0.9"/>
   <ellipse cx="286.216" cy="339.086" rx="8.58724" ry="6.86979" style="fill:color-mix(in srgb, var(--fig-amber) 62%, var(--fig-panel));stroke:color-mix(in srgb, var(--fig-amber) 90%, var(--fig-panel));stroke-width:0.9"/>
   <ellipse cx="215.443" cy="270.902" rx="5.11856" ry="4.09485" style="fill:color-mix(in srgb, var(--fig-amber) 62%, var(--fig-panel));stroke:color-mix(in srgb, var(--fig-amber) 90%, var(--fig-panel));stroke-width:0.9"/>
@@ -267,6 +267,7 @@
   <circle cx="265.365" cy="167.991" r="2.3" style="fill:var(--fig-violet);stroke:none;stroke-width:1.4"/>
   <circle cx="266.53" cy="145.674" r="2.3" style="fill:var(--fig-violet);stroke:none;stroke-width:1.4"/>
   <circle cx="305.088" cy="177.179" r="2.3" style="fill:var(--fig-violet);stroke:none;stroke-width:1.4"/>
+  <rect x="276" y="151" width="48" height="22" rx="4" style="fill:var(--fig-panel);stroke:none"/>
   <text x="300" y="167" text-anchor="middle" class="devbio-2-oocyte-polarity-lb">난핵포</text>
   <circle cx="181.738" cy="340.396" r="3" style="fill:var(--fig-red);stroke:none;stroke-width:1.4"/>
   <circle cx="180.254" cy="339.025" r="3" style="fill:var(--fig-red);stroke:none;stroke-width:1.4"/>
@@ -366,7 +367,8 @@
   <circle cx="460.324" cy="201.041" r="3.4" style="fill:color-mix(in srgb, var(--fig-teal) 55%, var(--fig-panel));stroke:var(--fig-teal);stroke-width:0.9"/>
   <circle cx="463.458" cy="215.178" r="3.4" style="fill:color-mix(in srgb, var(--fig-teal) 55%, var(--fig-panel));stroke:var(--fig-teal);stroke-width:0.9"/>
   <circle cx="465.348" cy="229.534" r="3.4" style="fill:color-mix(in srgb, var(--fig-teal) 55%, var(--fig-panel));stroke:var(--fig-teal);stroke-width:0.9"/>
-  <line x1="298" y1="56" x2="298" y2="426" style="fill:none;stroke:var(--fig-accent);stroke-width:2"/>
+  <line x1="298" y1="56" x2="298" y2="149" style="fill:none;stroke:var(--fig-accent);stroke-width:2"/>
+  <line x1="298" y1="175" x2="298" y2="426" style="fill:none;stroke:var(--fig-accent);stroke-width:2"/>
   <polygon points="298,434 302.16,426 293.84,426" style="fill:var(--fig-accent);stroke:none"/>
   <text x="310" y="64" class="devbio-2-oocyte-polarity-a">동물극</text>
   <text x="310" y="438" class="devbio-2-oocyte-polarity-a">식물극</text>
