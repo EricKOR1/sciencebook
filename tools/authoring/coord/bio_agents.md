@@ -1294,3 +1294,6 @@ evol-2 집필자가 "`MAJOR_GUIDE` 는 '적응도'인데 genet-7(22회)·ubio-8(
 - 5차: pchem-6, micro-7, pchem-3, umath-1, umath-6, pchem-1 · 6차: umath-9, aphys-5, atmos-5, mbio-4, umath-10, genet-6 · 7차: pchem-8, aphys-6, pphys-2, umath-3, pphys-1, ichem-8 · 8차: geophys-7, aphys-9, ichem-6, umath-4, aphys-8, geophys-4
 - supp_common.md 에 화학·생물·지구과학 안전 줄, 과목별 그림 지침 안내, 검수 지적 ⑧~⑫ 를 보탬.
 - 5차 묶음 보충 끝 → 검수 중: pchem-6(표 6+열 1·그림 3), micro-7(표 8·그림 3), pchem-3(표 8·그림 3), umath-1(표 6·그림 4), umath-6(표 7·그림 4), pchem-1(표 6·그림 4). 검수 뒤 볼 본문 의심: umath-1 「열팽창 10배·압축률 1만 배」·문제 18 (다) 함수가 앞 정답에 나옴, pchem-3 예제 2 의 −72.4/−72.5·학습 사다리 STEP 6 「인조 다이아몬드」·들어가기 어순, 기존 그림 이름표 겹침(micro-7-aggregate-oxygen, umath-1-q-gibbs-mixing, umath-6-transform-pairs·diffraction-ft).
+
+- 묶음 5 검수 끝(중대 0). 조정자가 고친 본문: umath-1(열팽창·압축률 비 문장, 문제 18 (다) 함수를 x²+4xy+2y² 로 바꿔 앞의 보기와 겹치지 않게), micro-7(SRT 문장에 운전 범위 단서), pchem-3(TΔS° −72.5 로 본문 수끼리 맞춤·그림 2곳, 사다리 STEP 6 사례 이름, 들어가기 어순, 연습 번호 3). 이름표 겹침 정리: umath-1-q-gibbs-mixing, micro-7-aggregate-oxygen, umath-6-transform-pairs, umath-6-diffraction-ft. 여섯 단원 build 수식 오류 0 · qa 문제 없음 · check_lesson OK · 대학 전공 그림 5077 어긋남 0 · 새 그림 21장 어두운 화면 확인.
+- 묶음 6 보충 시작: umath-9, aphys-5, atmos-5, mbio-4, umath-10, genet-6.

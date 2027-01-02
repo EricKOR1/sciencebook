@@ -216,7 +216,7 @@ $\mathrm{CaCO_3(s) \rightarrow CaO(s) + CO_2(g)}$를 $\mathrm{CO_2}$ 분압이 �
 | 혼합 항 | 있다(언제나 음수) | 없다(두 고체는 순수한 상) |
 | $G(\xi)$의 꼴 | 양 끝의 기울기가 $\mp\infty$인 곡선 | 직선 |
 | $G$의 바닥 | 반드시 안쪽 | 한쪽 끝(평형 압력에서는 $G$가 $\xi$에 따라 변하지 않는다) |
-| 결과 | 반응물이 조금 남은 채 멈춘다 | 완전히 일어나거나 전혀 일어나지 않는다. 두 고체의 공존은 평형 압력일 때뿐 |
+| 결과 | 결코 '완전히' 끝나지 않고 바닥에서 멈춘다 | 완전히 일어나거나 전혀 일어나지 않는다. 두 고체의 공존은 평형 압력일 때뿐 |
 
 #### 예제 1 — 이성질화 반응의 깁스 에너지 곡선
 
@@ -296,7 +296,7 @@ $\Delta_\mathrm{r}G^\circ$는 온도와 표준 상태의 선택에만 의존하�
 | 평형 상수 | 정의 | $K$와의 관계(이상 기체) | 무엇에 따라 변하나 |
 |---|---|---|---|
 | $K_p$ | $\prod(p_J/p^\circ)^{\nu_J}$ | $K_p = K$ | 온도만 |
-| $K_c$ | $\prod(c_J/c^\circ)^{\nu_J}$ | $K = K_c\left(\dfrac{c^\circ RT}{p^\circ}\right)^{\Delta\nu}$ | 온도($(c^\circ RT/p^\circ)^{\Delta\nu}$ 인자 때문에 $K$와 다르게) |
+| $K_c$ | $\prod(c_J/c^\circ)^{\nu_J}$ | $K = K_c\left(\dfrac{c^\circ RT}{p^\circ}\right)^{\Delta\nu}$ | 온도만($(c^\circ RT/p^\circ)^{\Delta\nu}$ 인자 때문에 $K$와 다른 온도 의존) |
 | $K_x$ | $\prod x_J^{\nu_J}$ | $K = K_x\left(\dfrac{p}{p^\circ}\right)^{\Delta\nu}$ | 온도, $\Delta\nu \neq 0$이면 압력에도 |
 | (실제 기체) | $K = K_\phi K_p$ | $K_\phi = \prod\phi_J^{\nu_J}$ | $K$는 온도만, $K_\phi$와 $K_p$는 압력·조성에도 |
 
@@ -453,7 +453,7 @@ $$
 
 | 식 | 가정 | $\ln K$–$1/T$ 그래프 | 쓰는 곳 |
 |---|---|---|---|
-| 미분 꼴 | 없다 | 각 온도의 **접선 기울기**가 $-\Delta_\mathrm{r}H^\circ(T)/R$ | 한 온도의 기울기 |
+| 미분 꼴 | 없다(근사 없이 나온 식) | 각 온도의 **접선 기울기**가 $-\Delta_\mathrm{r}H^\circ(T)/R$ | 그 온도의 $\Delta_\mathrm{r}H^\circ$ |
 | 적분 (가) | $\Delta_\mathrm{r}H^\circ$ 일정 | 직선, 기울기 $-\Delta_\mathrm{r}H^\circ/R$ | 좁은 온도 범위 |
 | 적분 (나) | $\Delta_\mathrm{r}C_p^\circ$ 일정 | $\Delta_\mathrm{r}C_p^\circ \neq 0$이면 직선이 아니라 휘어진 곡선 | 넓은 온도 범위 |
 
@@ -741,7 +741,7 @@ $E$는 ①의 기울기 $\Delta_\mathrm{r}G$를 전자의 몰 전하 $\nu F$로 
 
 $\Delta_\mathrm{r}G = -\nu FE$에 음의 부호가 있으므로 $E$의 부호는 ①의 표에 있는 $\Delta_\mathrm{r}G$의 부호와 반대이다.
 
-| 전지 전위 | $\Delta_\mathrm{r}G = -\nu FE$ | $G(\xi)$의 기울기 | 쓴 대로의 전지 반응 |
+| 전지 전위 | $\Delta_\mathrm{r}G = -\nu FE$ | $G(\xi)$의 모양 | 쓴 대로의 전지 반응 |
 |---|---|---|---|
 | $E > 0$ | $< 0$ | 오른쪽으로 내려간다 | 자발적 |
 | $E = 0$ | $= 0$ | 바닥 | 평형 |
@@ -903,7 +903,7 @@ $$
 -\nu_3FE_3^\circ = -\nu_1FE_1^\circ - \nu_2FE_2^\circ \quad\Longrightarrow\quad E_3^\circ = \frac{\nu_1E_1^\circ + \nu_2E_2^\circ}{\nu_1 + \nu_2}
 $$
 
-앞의 두 계산과 견주면 이렇다. 전지 반응에서는 두 반쪽 반응의 전자 수를 같은 $\nu$로 맞추어 빼므로 $\nu F$가 지워지고 전위만 빼면 되지만, 반쪽 반응을 만들 때에는 전자가 남아 지워지지 않는다.
+앞의 두 계산과 견주면 이렇다. 전지 반응에서는 두 반쪽 반응의 전자 수를 같은 $\nu$로 맞추어 빼므로 $\nu F$가 모두 지워지고 전위만 빼면 된다. 반쪽 반응을 만들 때에는 전자가 남고 전자 수가 $\nu_1$, $\nu_2$, $\nu_1 + \nu_2$로 서로 달라, $F$만 지워지고 전자 수는 남는다.
 
 | 만드는 것 | 예 | 전자 | $E^\circ$를 얻는 법 |
 |---|---|---|---|
