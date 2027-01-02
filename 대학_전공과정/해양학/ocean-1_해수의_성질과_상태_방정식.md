@@ -1447,7 +1447,7 @@ $\alpha_T/\beta_S > \Delta S/\Delta\theta = 0.36/2.70 = 0.133$ 이면 찬 B 가 
 | $\Theta = h^0/c_p^0$ | 보존 온도 |
 | $S = \sum x_iS_i,\ \theta = \sum x_i\theta_i,\ \sum x_i = 1$ | 수괴의 몫 |
 | $N^2 = g\,(\alpha_T\,\partial\theta/\partial z-\beta_S\,\partial S/\partial z)$ | 부력 진동수 |
-| $\cos\chi/c_s = $ 일정 | 음선의 휨 |
+| $\cos\chi/c_s =$ 일정 | 음선의 휨 |
 | $I = I_0\,e^{k_dz}$ ($z \le 0$) | 빛의 감쇠 |
 
 ### 핵심 용어

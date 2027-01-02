@@ -1303,3 +1303,6 @@ evol-2 집필자가 "`MAJOR_GUIDE` 는 '적응도'인데 genet-7(22회)·ubio-8(
 - 묶음 7: pchem-8·aphys-6·pphys-2·pphys-1·umath-3 검수 끝. aphys-6 에서 [중대] 1: 기존 그림 aphys-6-pulse-halflife 가 예제 4 (1)의 답을 보이던 것을 검수자가 뺌. 조정자가 고친 본문: aphys-6(장일 번식 동물 칸의 말·명금류, 스캐처드 「아래로 볼록」, S_I 단위, 결합 비율), 그림 aphys-6-q-binding-scatchard 글자·자리, pphys-1 그림 두 곳의 아래첨자. 검수자가 고친 본문: pphys-2 들어가기·예제 10 의미, pphys-1 활동 A(자주색 표피는 바깥쪽), pchem-8 ③(A 풀이·가리키는 표), umath-3 조사 3곳. 다섯 단원 build 수식 오류 0 · qa 문제 없음 · check_lesson OK · 그림 27장 어두운 화면 확인. ichem-8 검수 중.
 - 묶음 8 보충: geophys-7(끝, 검수 중), aphys-9, ichem-6, umath-4, aphys-8 진행. geophys-4 는 자리 나면 시작.
 - 찾은 것: 닫는 `$` 앞(또는 여는 `$` 뒤)에 빈칸이 있으면 build 가 수식으로 바꾸지 않아 `$…$` 가 글자 그대로 보인다(62쪽). 원고에서 빈칸을 없애 고친다.
+- 묶음 7 끝: ichem-8 검수 끝(중대 0; 기존 그림 16장의 첨자 속성에 유니코드 마이너스가 쓰여 내려가지 않던 129곳을 검수자가 고침 — 같은 흠이 ichem-4 그림 6장에도 있어 조정자가 고침). 이름표 겹침 정리: ichem-8-jahn-teller, ichem-8-hydration-enthalpy, ichem-4-q-arrhenius-plot.
+- 묶음 8: geophys-7 검수 끝([중대] 1: ⑥ 표의 「둘의 합」 행이 문제 8 (4)의 답이라 검수자가 지움), ichem-6 검수 끝(중대 0), umath-4 검수 끝([중대] 1: 예제 5 의미의 「높게 기록」은 모형과 반대라 「낮게」로 고침 — 원래 있던 본문 오류. 조정자가 DSC 문장에 방향 단서를 덧붙임). aphys-9·aphys-8 검수 중, geophys-4 보충 중.
+- 수식 빈칸 고침: 책 전체 원고에서 188곳(닫는 `$` 앞·여는 `$` 뒤 빈칸)을 없애고, solid-2 의 `[1$\bar1$0]` 5곳·`\ $Å` 2곳, cmech-7 `$-$2축` 1곳을 손으로 고침. 코드 안의 `$B$1` 꼴(스프레드시트 식)은 그대로 둠. 도구: scratchpad/ux/dollar.py.

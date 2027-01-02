@@ -1396,7 +1396,7 @@ RPKM $=$ 읽기 수 $/(\mathrm{kb} \times 25)$: X $= 6000/(3.0\times25) = 80$, Y
 | $Q = -10\log_{10}P$ | Phred 품질 점수 |
 | $c = NL/G$, 빈틈 $= Ge^{-c}$, 콘티그 $\approx Ne^{-c(1-\theta)}$ | 랜더–워터먼 셈 |
 | $\sum_{k<k_0}\binom{D}{k}(1/2)^D$ | 이형 접합 변이를 놓칠 확률 |
-| $\text{TPM} = r_g/\sum_j r_j \times 10^6$, $r_g = $ 읽기 수$/\mathrm{kb}$ | RNA-seq 정규화 |
+| $\text{TPM} = r_g/\sum_j r_j \times 10^6$, $r_g =$ 읽기 수$/\mathrm{kb}$ | RNA-seq 정규화 |
 | $\sigma^2 = \mu + \phi\mu^2$, $\mathrm{CV} = \sqrt{1/\mu + \phi}$ | 읽기 수의 과분산 |
 | $(1-p)^m$, $M(1-e^{-m/M})$ | 탈락 확률, 관측 UMI 수 |
 | $\lambda = Nw/G$, $P(X \ge k)$ | 봉우리의 배경 모형 |

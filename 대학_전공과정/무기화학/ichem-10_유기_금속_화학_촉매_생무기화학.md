@@ -1221,7 +1221,7 @@ $\mathrm{NH_3}$ 두 분자에 전자 6개면 충분할 것 같지만, 실제로�
 
 **풀이**
 (1) $f(\mathrm{Zn{-}OH^-}) = \dfrac{1}{1 + 10^{\mathrm{p}K_\mathrm{a} - \mathrm{pH}}}$. pH 7.4: $1/(1 + 10^{-0.4}) = 0.72$. pH 6.0: $1/(1 + 10^{1.0}) = 0.091$. 친핵체 Zn–OH⁻가 8분의 1 수준으로 줄어 $\mathrm{CO_2}$ 수화 활성이 크게 떨어지고, 활성–pH 곡선은 $\mathrm{p}K_\mathrm{a}$ 약 7 근처에서 S자로 꺾일 것이다.
-(2) $\mathrm{NH_3}$ 2 mol당 ATP 16 mol, 전자 8 mol이므로 $\mathrm{NH_3}$ 1 mol당 **ATP 8 mol, 전자 4 mol**. $\mathrm{H_2}$ 하나에 전자 2개가 들므로 $2/8 = $ **25 %** 가 $\mathrm{H_2}$로 간다.
+(2) $\mathrm{NH_3}$ 2 mol당 ATP 16 mol, 전자 8 mol이므로 $\mathrm{NH_3}$ 1 mol당 **ATP 8 mol, 전자 4 mol**. $\mathrm{H_2}$ 하나에 전자 2개가 들므로 $2/8 =$ **25 %** 가 $\mathrm{H_2}$로 간다.
 
 #### ✔ 바로 확인
 

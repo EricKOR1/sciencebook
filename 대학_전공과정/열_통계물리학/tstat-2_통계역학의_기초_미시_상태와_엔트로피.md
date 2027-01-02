@@ -1141,7 +1141,7 @@ $S = k_\mathrm{B}\ln\Omega$에서 $\ln\Omega/\ln2$는 미시 상태 하나를 �
 **과정**
 1. A열에 $q_A = 0, 1, \dots, q$를 넣는다. 처음에는 $N_A = 30$, $N_B = 60$, $q = 90$으로 한다.
 2. B열에 $\ln\Omega_A$, C열에 $\ln\Omega_B$를 계산한다. 스프레드시트에서는 `GAMMALN`으로 $\ln\Omega(N, q) = \ln\Gamma(q + N) - \ln\Gamma(q + 1) - \ln\Gamma(N)$을 쓴다(계승을 직접 쓰면 넘친다).
-3. D열에 $\ln\Omega_\text{전체} = $ B $+$ C, E열에 확률 $\exp(D - \max D)$를 계산한 뒤 E열의 합으로 나누어 정규화한다.
+3. D열에 $\ln\Omega_\text{전체} =$ B $+$ C, E열에 확률 $\exp(D - \max D)$를 계산한 뒤 E열의 합으로 나누어 정규화한다.
 4. F열과 G열에 두 고체의 온도 $k_\mathrm{B}T/\varepsilon = 2/[\ln\Omega(q+1) - \ln\Omega(q-1)]$를 중심 차분으로 계산한다.
 5. 확률 그래프를 그리고 평균, 표준 편차 $\sigma$, $\sigma/q$를 구한다. F열과 G열이 만나는 $q_A$를 찾는다.
 6. $N_A$, $N_B$, $q$를 모두 10배, 100배로 키워 2~5를 되풀이한다.

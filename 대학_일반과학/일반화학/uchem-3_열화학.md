@@ -358,7 +358,7 @@ $\mathrm{N_2(g) + 3H_2(g) \rightarrow 2NH_3(g)}$, $\Delta H = -92.2\ \mathrm{kJ}
 
 #### ✔ 바로 확인
 
-1. 빈칸: PV 일만 있을 때 일정 압력에서는 $\Delta H = $ (    ), 일정 부피에서는 $\Delta U = $ (    )이다.
+1. 빈칸: PV 일만 있을 때 일정 압력에서는 $\Delta H =$ (    ), 일정 부피에서는 $\Delta U =$ (    )이다.
 2. $\mathrm{2H_2(g) + O_2(g) \rightarrow 2H_2O(l)}$의 $\Delta n_\text{기체}$는?
 3. 25 °C에서 $\Delta n_\text{기체} = +1$인 반응의 $\Delta U$가 +100.0 kJ이다. $\Delta H$는?
 4. (O/X) $\mathrm{C(s) + O_2(g) \rightarrow CO_2(g)}$에서는 $\Delta H$와 $\Delta U$가 같다.

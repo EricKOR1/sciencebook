@@ -3,7 +3,7 @@
   <desc id="d-ichem-6-chord-rule">나란한 두 프로스트 도표 모식도(눈금 없음, 점의 자리는 보기로 고른 것). 가로축 산화수 N, 세로축 NE°. 세 점 A(N₁, y₁), B(N₂, y₂), C(N₃, y₃)와 A–C를 잇는 점선 현, N₂에서 읽은 현의 높이 y현을 나타냈다. 왼쪽은 B가 현보다 위(볼록)여서 B → A + C로 불균등화하고, 오른쪽은 B가 현보다 아래(오목)여서 A + C → B로 균등화한다.</desc>
   <style>.ichem-6-chord-rule-t{font-size:14px;fill:var(--fig-ink)} .ichem-6-chord-rule-b{font-size:14px;fill:var(--fig-ink);font-weight:700} .ichem-6-chord-rule-s{font-size:13px;fill:var(--fig-muted)} .ichem-6-chord-rule-c{font-size:13px;fill:var(--fig-ink)} .ichem-6-chord-rule-h{font-size:15px;fill:var(--fig-ink);font-weight:700} .ichem-6-chord-rule-halo{paint-order:stroke;stroke:var(--fig-panel);stroke-width:4px;stroke-linejoin:round}</style>
   <rect x="50" y="50" width="290" height="235" rx="0" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.2"/>
-  <text x="195.0" y="34.0" class="ichem-6-chord-rule-h" text-anchor="middle" style="fill:var(--fig-red)">볼록: y₂ &gt; y현</text>
+  <text x="195.0" y="34.0" class="ichem-6-chord-rule-h" text-anchor="middle" style="fill:var(--fig-red)">볼록: y₂ &gt; y<tspan dy="4" style="font-size:11px">현</tspan></text>
   <line x1="90.0" y1="285.0" x2="90.0" y2="290.0" style="stroke:var(--fig-line);stroke-width:1.2;stroke-linecap:round"/>
   <text x="90.0" y="305.0" class="ichem-6-chord-rule-s" text-anchor="middle">N₁</text>
   <line x1="175.0" y1="285.0" x2="175.0" y2="290.0" style="stroke:var(--fig-line);stroke-width:1.2;stroke-linecap:round"/>
@@ -22,12 +22,12 @@
   <text x="82.0" y="259.0" class="ichem-6-chord-rule-b ichem-6-chord-rule-halo" text-anchor="middle">A</text>
   <text x="302.0" y="103.0" class="ichem-6-chord-rule-b ichem-6-chord-rule-halo" text-anchor="middle">C</text>
   <text x="163.0" y="87.0" class="ichem-6-chord-rule-b ichem-6-chord-rule-halo" text-anchor="end">B</text>
-  <text x="185.0" y="206.4" class="ichem-6-chord-rule-c ichem-6-chord-rule-halo" text-anchor="start" style="fill:var(--fig-red)">현의 높이 y현</text>
+  <text x="185.0" y="206.4" class="ichem-6-chord-rule-c ichem-6-chord-rule-halo" text-anchor="start" style="fill:var(--fig-red)">현의 높이 y<tspan dy="4" style="font-size:11px">현</tspan></text>
   <text x="195.0" y="327.0" class="ichem-6-chord-rule-t" text-anchor="middle">산화수 N</text>
   <text x="195.0" y="349.0" class="ichem-6-chord-rule-b" text-anchor="middle" style="fill:var(--fig-red)">불균등화 B → A + C</text>
   <text x="26.0" y="170.0" class="ichem-6-chord-rule-t" text-anchor="middle" transform="rotate(-90 26 170)">NE°</text>
   <rect x="400" y="50" width="290" height="235" rx="0" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.2"/>
-  <text x="545.0" y="34.0" class="ichem-6-chord-rule-h" text-anchor="middle" style="fill:var(--fig-green)">오목: y₂ &lt; y현</text>
+  <text x="545.0" y="34.0" class="ichem-6-chord-rule-h" text-anchor="middle" style="fill:var(--fig-green)">오목: y₂ &lt; y<tspan dy="4" style="font-size:11px">현</tspan></text>
   <line x1="440.0" y1="285.0" x2="440.0" y2="290.0" style="stroke:var(--fig-line);stroke-width:1.2;stroke-linecap:round"/>
   <text x="440.0" y="305.0" class="ichem-6-chord-rule-s" text-anchor="middle">N₁</text>
   <line x1="525.0" y1="285.0" x2="525.0" y2="290.0" style="stroke:var(--fig-line);stroke-width:1.2;stroke-linecap:round"/>
@@ -46,7 +46,7 @@
   <text x="432.0" y="221.0" class="ichem-6-chord-rule-b ichem-6-chord-rule-halo" text-anchor="middle">A</text>
   <text x="652.0" y="103.0" class="ichem-6-chord-rule-b ichem-6-chord-rule-halo" text-anchor="middle">C</text>
   <text x="513.0" y="268.0" class="ichem-6-chord-rule-b ichem-6-chord-rule-halo" text-anchor="end">B</text>
-  <text x="515.0" y="176.4" class="ichem-6-chord-rule-c ichem-6-chord-rule-halo" text-anchor="end" style="fill:var(--fig-green)">현의 높이 y현</text>
+  <text x="515.0" y="176.4" class="ichem-6-chord-rule-c ichem-6-chord-rule-halo" text-anchor="end" style="fill:var(--fig-green)">현의 높이 y<tspan dy="4" style="font-size:11px">현</tspan></text>
   <text x="545.0" y="327.0" class="ichem-6-chord-rule-t" text-anchor="middle">산화수 N</text>
   <text x="545.0" y="349.0" class="ichem-6-chord-rule-b" text-anchor="middle" style="fill:var(--fig-green)">균등화 A + C → B</text>
   <text x="376.0" y="170.0" class="ichem-6-chord-rule-t" text-anchor="middle" transform="rotate(-90 376 170)">NE°</text>

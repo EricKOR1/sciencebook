@@ -769,7 +769,7 @@ $$
 
 #### 예제 14 — 빈 변위 법칙: 별과 지구가 가장 밝게 빛나는 파장
 
-온도 $T$인 흑체의 단위 파장당 복사 에너지 밀도는 플랑크 법칙 $u(\lambda) = \dfrac{8\pi hc}{\lambda^5}\dfrac{1}{e^{hc/\lambda k_\mathrm{B}T} - 1}$을 따른다. $u(\lambda)$가 최대인 파장 $\lambda_\text{max}$가 $\lambda_\text{max}T = $ 일정(빈 변위 법칙)임을 보이고, 태양 표면($T \approx 5772\ \mathrm{K}$)과 지구($T \approx 288\ \mathrm{K}$)의 $\lambda_\text{max}$를 구하시오.
+온도 $T$인 흑체의 단위 파장당 복사 에너지 밀도는 플랑크 법칙 $u(\lambda) = \dfrac{8\pi hc}{\lambda^5}\dfrac{1}{e^{hc/\lambda k_\mathrm{B}T} - 1}$을 따른다. $u(\lambda)$가 최대인 파장 $\lambda_\text{max}$가 $\lambda_\text{max}T =$ 일정(빈 변위 법칙)임을 보이고, 태양 표면($T \approx 5772\ \mathrm{K}$)과 지구($T \approx 288\ \mathrm{K}$)의 $\lambda_\text{max}$를 구하시오.
 
 **풀이**
 ① 상수와 무관한 최댓값을 찾으려면 $\ln u$를 미분하는 편이 쉽다. $x = hc/(\lambda k_\mathrm{B}T)$로 두면 $dx/d\lambda = -x/\lambda$이다.

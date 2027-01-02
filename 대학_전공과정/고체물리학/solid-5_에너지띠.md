@@ -165,7 +165,7 @@ $a = 2.00\ \mathrm{eV}$, $b = 2.10\ \mathrm{eV}$, $\lvert c\rvert = 0.30\ \mathr
 
 ### 디딤돌 4. 등에너지선과 기울기, 넓이의 미분
 
-$\mathbf{k}$ 공간에서 $\varepsilon(\mathbf{k}) = $ 일정인 곡선(3차원에서는 곡면)을 **등에너지선**이라 한다. 수학 도구 「다변수 미분」에서 본 대로 기울기 $\nabla_\mathbf{k}\varepsilon$ 는 등에너지선에 **수직**이고 에너지가 커지는 쪽을 향한다. ⑨에서 이것이 전자의 속도 방향이 된다. 2차원에서 등에너지선 $\varepsilon$ 이 둘러싼 넓이를 $A(\varepsilon)$ 라 하자. 에너지를 $d\varepsilon$ 만큼 올리면 곡선은 각 점에서 수직으로 $d\varepsilon/\lvert\nabla_\mathbf{k}\varepsilon\rvert$ 만큼 밀려나므로
+$\mathbf{k}$ 공간에서 $\varepsilon(\mathbf{k}) =$ 일정인 곡선(3차원에서는 곡면)을 **등에너지선**이라 한다. 수학 도구 「다변수 미분」에서 본 대로 기울기 $\nabla_\mathbf{k}\varepsilon$ 는 등에너지선에 **수직**이고 에너지가 커지는 쪽을 향한다. ⑨에서 이것이 전자의 속도 방향이 된다. 2차원에서 등에너지선 $\varepsilon$ 이 둘러싼 넓이를 $A(\varepsilon)$ 라 하자. 에너지를 $d\varepsilon$ 만큼 올리면 곡선은 각 점에서 수직으로 $d\varepsilon/\lvert\nabla_\mathbf{k}\varepsilon\rvert$ 만큼 밀려나므로
 
 $$
 \frac{dA}{d\varepsilon} = \oint \frac{dk}{\lvert\nabla_\mathbf{k}\varepsilon\rvert}

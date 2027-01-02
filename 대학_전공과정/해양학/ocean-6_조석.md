@@ -1285,7 +1285,7 @@ $c = 15.7\ \mathrm{m/s}$, $T_n = 4\times10^5/15.7 = 2.55\times10^4\ \mathrm s = 
 <details>
 <summary>정답 및 해설</summary>
 
-일주조와 반일주조의 진폭을 $D_1, D_2$ 라 하면 $\eta_e = D_1\cos A + D_2\cos2A + $ 상수이다. $A = 180^\circ$ 가 두 번째 만조(극대)이려면 그곳의 이차 미분 $D_1 - 4D_2 < 0$ 이어야 한다. $D_1/D_2 = \sin2\phi\sin2\delta/(\cos^2\phi\cos^2\delta) = 4\tan\phi\tan\delta$ 이므로 조건은 $\tan\phi\tan\delta < 1$ 이다. $\tan\phi = 1/\tan25^\circ$, $\phi = 65^\circ$. **북위 65°** 보다 극 쪽에서는 하루 한 번이다. $90^\circ - \delta$, 곧 그날 달이 지지 않는 위도와 같다.
+일주조와 반일주조의 진폭을 $D_1, D_2$ 라 하면 $\eta_e = D_1\cos A + D_2\cos2A +$ 상수이다. $A = 180^\circ$ 가 두 번째 만조(극대)이려면 그곳의 이차 미분 $D_1 - 4D_2 < 0$ 이어야 한다. $D_1/D_2 = \sin2\phi\sin2\delta/(\cos^2\phi\cos^2\delta) = 4\tan\phi\tan\delta$ 이므로 조건은 $\tan\phi\tan\delta < 1$ 이다. $\tan\phi = 1/\tan25^\circ$, $\phi = 65^\circ$. **북위 65°** 보다 극 쪽에서는 하루 한 번이다. $90^\circ - \delta$, 곧 그날 달이 지지 않는 위도와 같다.
 
 </details>
 

@@ -168,7 +168,7 @@ $$
 v = \frac{\omega}{k} = \frac{\lambda}{T} = f\lambda
 $$
 
-이다. 위상이 일정한 점(예: 마루, $kx - \omega t = $ 일정)을 따라가면 $dx/dt = \omega/k$이므로 이 속력을 **위상 속도**라고도 한다.
+이다. 위상이 일정한 점(예: 마루, $kx - \omega t =$ 일정)을 따라가면 $dx/dt = \omega/k$이므로 이 속력을 **위상 속도**라고도 한다.
 
 <!-- fig:uphy-6-wave-snapshot -->
 

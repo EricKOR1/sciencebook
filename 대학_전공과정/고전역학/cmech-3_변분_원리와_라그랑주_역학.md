@@ -138,7 +138,7 @@ $\mathcal{L} = \frac12 m(\dot{r}^2 + r^2\dot{\phi}^2) - U(r)$ 에서 $\dfrac{d}{
 
 ### 디딤돌 2. 오일러–라그랑주 방정식 되짚기 — 수학 도구 9에서 가져올 결과
 
-수학 도구 9 「변분법과 텐서」에서 익힌 결과를 한 문단으로 정리한다. 함수 $y(x)$ 를 넣으면 수 하나를 내놓는 **범함수(functional)** $J[y] = \int_{x_1}^{x_2} f(y, y', x)\,dx$ 가 있을 때, 양 끝값 $y(x_1)$, $y(x_2)$ 를 고정한 채 $y$ 를 $y + \delta y$ 로 조금 바꾸면 $J$ 의 1차 변화는 부분 적분 뒤 $\delta J = \int [\partial f/\partial y - (d/dx)(\partial f/\partial y')]\,\delta y\,dx$ 가 된다(끝점에서 $\delta y = 0$ 이라 경계항이 사라진다). 임의의 $\delta y$ 에 대해 $\delta J = 0$ 이려면 괄호가 모든 점에서 0이어야 하므로 **오일러–라그랑주 방정식** $\dfrac{d}{dx}\dfrac{\partial f}{\partial y'} - \dfrac{\partial f}{\partial y} = 0$ 이 나온다. 함수가 여럿이면 각각에 대해 한 식씩 성립하고, $f$ 가 $x$ 를 드러나게 포함하지 않으면 제1적분 $y'\,\partial f/\partial y' - f = $ 일정(벨트라미 항등식)이 있다. 최단 경로·최속 강하선·현수선은 모두 이 방정식의 풀이였다.
+수학 도구 9 「변분법과 텐서」에서 익힌 결과를 한 문단으로 정리한다. 함수 $y(x)$ 를 넣으면 수 하나를 내놓는 **범함수(functional)** $J[y] = \int_{x_1}^{x_2} f(y, y', x)\,dx$ 가 있을 때, 양 끝값 $y(x_1)$, $y(x_2)$ 를 고정한 채 $y$ 를 $y + \delta y$ 로 조금 바꾸면 $J$ 의 1차 변화는 부분 적분 뒤 $\delta J = \int [\partial f/\partial y - (d/dx)(\partial f/\partial y')]\,\delta y\,dx$ 가 된다(끝점에서 $\delta y = 0$ 이라 경계항이 사라진다). 임의의 $\delta y$ 에 대해 $\delta J = 0$ 이려면 괄호가 모든 점에서 0이어야 하므로 **오일러–라그랑주 방정식** $\dfrac{d}{dx}\dfrac{\partial f}{\partial y'} - \dfrac{\partial f}{\partial y} = 0$ 이 나온다. 함수가 여럿이면 각각에 대해 한 식씩 성립하고, $f$ 가 $x$ 를 드러나게 포함하지 않으면 제1적분 $y'\,\partial f/\partial y' - f =$ 일정(벨트라미 항등식)이 있다. 최단 경로·최속 강하선·현수선은 모두 이 방정식의 풀이였다.
 
 | 수학 도구 9 (기하 문제) | 이 단원 (역학) |
 |---|---|
@@ -153,7 +153,7 @@ $\mathcal{L} = \frac12 m(\dot{r}^2 + r^2\dot{\phi}^2) - U(r)$ 에서 $\dfrac{d}{
 
 $f = \sqrt{1 + y'^2}$ (곡선의 길이)에 오일러–라그랑주 방정식을 쓰면 어떤 곡선이 나오는가?
 
-**풀이** $\partial f/\partial y = 0$ 이므로 $\partial f/\partial y' = y'/\sqrt{1 + y'^2} = $ 일정, 따라서 $y' = $ 일정, 곧 직선이다. $f$ 에 $y$ 가 없으면 $\partial f/\partial y'$ 가 보존된다는 이 구조가 ⑥의 **순환 좌표와 일반화 운동량 보존**의 원형이다.
+**풀이** $\partial f/\partial y = 0$ 이므로 $\partial f/\partial y' = y'/\sqrt{1 + y'^2} =$ 일정, 따라서 $y' =$ 일정, 곧 직선이다. $f$ 에 $y$ 가 없으면 $\partial f/\partial y'$ 가 보존된다는 이 구조가 ⑥의 **순환 좌표와 일반화 운동량 보존**의 원형이다.
 
 ### 디딤돌 3. 곡선 좌표에서 속도의 제곱
 
@@ -705,7 +705,7 @@ $$
 <details>
 <summary>정답</summary>
 
-1. $p_\phi = m\ell^2\sin^2\theta\,\dot{\phi} = $ 일정(연직축 둘레의 각운동량).
+1. $p_\phi = m\ell^2\sin^2\theta\,\dot{\phi} =$ 일정(연직축 둘레의 각운동량).
 2. $7.0\ \mathrm{rad/s}$ — $\sqrt{9.80/0.20}$.
 3. O — 맨 아래의 $\omega_\text{진동}^2 = g/R - \omega^2$ 가 음수가 된다.
 4. 약 2.41 — $\sqrt{(2 + \sqrt{2})/(2 - \sqrt{2})} = 1 + \sqrt{2}$.
@@ -749,7 +749,7 @@ $$
 **풀이**
 ① 일반화 좌표: 쐐기의 수평 위치 $X$, 빗면을 따라 아래로 잰 블록의 거리 $s$. 블록의 위치는 $(X + s\cos\alpha,\ -s\sin\alpha)$.
 ② $\mathcal{L} = \frac12 M\dot{X}^2 + \frac12 m\left(\dot{X}^2 + 2\dot{X}\dot{s}\cos\alpha + \dot{s}^2\right) + mgs\sin\alpha$.
-③ $X$ 는 순환 좌표: $p_X = (M + m)\dot{X} + m\dot{s}\cos\alpha = $ 일정 → $(M + m)\ddot{X} = -m\ddot{s}\cos\alpha$.
+③ $X$ 는 순환 좌표: $p_X = (M + m)\dot{X} + m\dot{s}\cos\alpha =$ 일정 → $(M + m)\ddot{X} = -m\ddot{s}\cos\alpha$.
 ④ $s$ 의 방정식: $m\ddot{s} + m\ddot{X}\cos\alpha = mg\sin\alpha$.
 ⑤ 두 식을 연립하면
 
@@ -1263,7 +1263,7 @@ r:&\quad m\ddot{r} = mr\dot{\theta}^2 - k(r - \ell_0) + mg\cos\theta \\
 \end{aligned}
 $$
 
-$r$ 식: 지름 방향 가속도 $= $ 구심 가속도 항 $r\dot{\theta}^2$ (원운동이 용수철을 늘림) $+$ 용수철 복원력 $+$ 중력의 지름 성분. $\theta$ 식: 받침점에 대한 각운동량의 변화율 $=$ 중력의 토크. 두 식은 $r\dot{\theta}^2$ 와 $r^2$ 을 통해 묶여 있어 지름 진동과 흔들림이 에너지를 주고받는다. $r$ 을 $\ell$ 로 고정하면 단진자로 돌아간다.
+$r$ 식: 지름 방향 가속도 $=$ 구심 가속도 항 $r\dot{\theta}^2$ (원운동이 용수철을 늘림) $+$ 용수철 복원력 $+$ 중력의 지름 성분. $\theta$ 식: 받침점에 대한 각운동량의 변화율 $=$ 중력의 토크. 두 식은 $r\dot{\theta}^2$ 와 $r^2$ 을 통해 묶여 있어 지름 진동과 흔들림이 에너지를 주고받는다. $r$ 을 $\ell$ 로 고정하면 단진자로 돌아간다.
 
 </details>
 

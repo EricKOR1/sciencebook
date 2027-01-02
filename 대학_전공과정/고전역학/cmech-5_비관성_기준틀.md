@@ -948,7 +948,7 @@ $\theta = 0$(달 쪽)과 $\theta = 180^\circ$(반대쪽)에서는 바깥으로 $
 
 #### 평형 조석의 높이
 
-바다가 조석 퍼텐셜에 곧바로 따른다고 보는 **평형 조석**에서는, 해수면이 지구 중력과 조석을 합친 퍼텐셜의 등퍼텐셜면이 된다. 해수면 높이의 변화 $h$ 에 대해 $gh + \Phi_\text{조석}(R, \theta) = $ 일정이므로, $g = GM_\oplus/R^2$ 을 써서
+바다가 조석 퍼텐셜에 곧바로 따른다고 보는 **평형 조석**에서는, 해수면이 지구 중력과 조석을 합친 퍼텐셜의 등퍼텐셜면이 된다. 해수면 높이의 변화 $h$ 에 대해 $gh + \Phi_\text{조석}(R, \theta) =$ 일정이므로, $g = GM_\oplus/R^2$ 을 써서
 
 $$
 h(\theta) = \frac{GMR^2}{gd^3}P_2(\cos\theta) = \frac{M}{M_\oplus}\left(\frac{R}{d}\right)^3R\,P_2(\cos\theta) + \text{상수}
@@ -1510,7 +1510,7 @@ $T = \text{항성일}/(2\sin\lambda)$ 에서 $\sin\lambda = 23.93/(2\times14.0) 
 | $m\ddot{\mathbf{r}}' = \mathbf{F} - m\mathbf{A}$ | 병진 가속 기준틀 |
 | $(d\mathbf{A}/dt)_\text{관성} = (d\mathbf{A}/dt)_\text{회전} + \boldsymbol{\omega}\times\mathbf{A}$ | 회전 기준틀의 시간 미분 |
 | $\mathbf{a} = \mathbf{a}' + 2\boldsymbol{\omega}\times\mathbf{v}' + \boldsymbol{\omega}\times(\boldsymbol{\omega}\times\mathbf{r}) + \dot{\boldsymbol{\omega}}\times\mathbf{r}$ | 가속도의 변환, 세 관성력 |
-| $\tfrac12v'^2 + U/m - \tfrac12\omega^2r_\perp^2 = $ 일정 | 야코비 적분 |
+| $\tfrac12v'^2 + U/m - \tfrac12\omega^2r_\perp^2 =$ 일정 | 야코비 적분 |
 | $\alpha \approx (\Omega^2R/2g)\sin2\lambda$ | 연직선의 편향 |
 | $\Delta x = \tfrac13\Omega\cos\lambda\sqrt{8h^3/g}$ | 낙하체의 동쪽 편향 |
 | $T_\text{푸코} = 2\pi/(\Omega\sin\lambda)$ | 푸코 진자 |

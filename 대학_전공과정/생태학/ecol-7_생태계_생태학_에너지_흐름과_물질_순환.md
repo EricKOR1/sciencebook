@@ -88,7 +88,7 @@ flowchart TB
 <details>
 <summary>정답 및 해설</summary>
 
-**Q1.** 20년 — $\tau = $ 저장고 ÷ 유출량 $= 1200/60$.
+**Q1.** 20년 — $\tau =$ 저장고 ÷ 유출량 $= 1200/60$.
 
 **Q2.** $\mathrm{NPP} = 1800 - 900 = 900$, $\mathrm{NEP} = 1800 - 1700 = 100\ \mathrm{g\,C/(m^2{\cdot}yr)}$.
 

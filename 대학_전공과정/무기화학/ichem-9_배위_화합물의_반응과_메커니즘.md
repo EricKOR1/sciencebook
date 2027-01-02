@@ -507,7 +507,7 @@ $$
 | 착물의 전하가 커질수록 느려진다 | 음이온 X를 양이온 중심에서 떼어 내기가 어려워진다 |
 | 역반응(아쿠아 착물에 음이온이 들어가는 반응)의 속도 상수가 음이온에 따라 크게 다르지 않다 | 들어오는 리간드에 둔감한 $\mathrm{I_d}$ |
 
-둘째 줄의 **직선 자유 에너지 관계**(linear free energy relationship)를 식으로 써 보자. X가 바뀔 때 $\delta\Delta^\ddagger G = \alpha\,\delta\Delta G^\circ$이면 $\log k = \alpha\log K + $ 상수이다. $\alpha = 1$은 전이 상태가 X에 관한 한 생성물(떨어진 $\mathrm{X^-}$)과 같다는 뜻이다. 유기화학 「유기 반응의 개관과 알킬 할라이드의 치환·제거 반응」의 해먼드 가설과 같은 생각이다.
+둘째 줄의 **직선 자유 에너지 관계**(linear free energy relationship)를 식으로 써 보자. X가 바뀔 때 $\delta\Delta^\ddagger G = \alpha\,\delta\Delta G^\circ$이면 $\log k = \alpha\log K +$ 상수이다. $\alpha = 1$은 전이 상태가 X에 관한 한 생성물(떨어진 $\mathrm{X^-}$)과 같다는 뜻이다. 유기화학 「유기 반응의 개관과 알킬 할라이드의 치환·제거 반응」의 해먼드 가설과 같은 생각이다.
 
 #### 팔면체 치환의 입체화학
 
@@ -643,7 +643,7 @@ Y가 평면의 위(또는 아래, $z$ 축)에서 다가와 사각뿔을 이루�
 
 #### 들어오는 리간드와 떠나는 리간드
 
-들어오는 리간드의 세기는 **백금 친핵성 상수** $n_\mathrm{Pt}$로 정리한다. 기준 기질(트랜스-$\mathrm{[Pt(py)_2Cl_2]}$, 메탄올, 30 ℃)에서 $n_\mathrm{Pt} = \log(k_2^\mathrm{Y}/k_\mathrm{S})$($k_\mathrm{S}$는 용매 메탄올의 기준 2차 속도 상수)로 정의하고, 다른 기질에는 $\log k_2^\mathrm{Y} = s\,n_\mathrm{Pt} + $ 상수로 쓴다($s$는 기질의 '구별 능력', 기준 기질에서 1).
+들어오는 리간드의 세기는 **백금 친핵성 상수** $n_\mathrm{Pt}$로 정리한다. 기준 기질(트랜스-$\mathrm{[Pt(py)_2Cl_2]}$, 메탄올, 30 ℃)에서 $n_\mathrm{Pt} = \log(k_2^\mathrm{Y}/k_\mathrm{S})$($k_\mathrm{S}$는 용매 메탄올의 기준 2차 속도 상수)로 정의하고, 다른 기질에는 $\log k_2^\mathrm{Y} = s\,n_\mathrm{Pt} +$ 상수로 쓴다($s$는 기질의 '구별 능력', 기준 기질에서 1).
 
 | Y | $\mathrm{CH_3OH}$ | $\mathrm{Cl^-}$ | $\mathrm{NH_3}$ | py | $\mathrm{Br^-}$ | $\mathrm{I^-}$ | $\mathrm{SCN^-}$ | $\mathrm{PPh_3}$ |
 |---|---|---|---|---|---|---|---|---|

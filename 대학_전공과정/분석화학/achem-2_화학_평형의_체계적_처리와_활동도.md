@@ -1265,7 +1265,7 @@ pH 4.00에서 $f_\mathrm{F^-} = 6.8\times10^{-4}/(6.8\times10^{-4} + 1.0\times10
 
 **정답** (1) 미지수 5개, 식 5개 (2) $[\mathrm{H^+}]^3 = K_{a1}^2K_{a2}[\mathrm{H_2CO_3}]^2/(2K_\mathrm{sp})$, pH 8.24, $s = 5.3\times10^{-4}\ \mathrm{M}$ (3) 근사 성립, 서술
 
-(1) $[\mathrm{H_2CO_3}] = 0.034\times4.2\times10^{-4} = 1.43\times10^{-5}\ \mathrm{M}$로 정해지므로 미지수는 $[\mathrm{Ca^{2+}}]$, $[\mathrm{HCO_3^-}]$, $[\mathrm{CO_3^{2-}}]$, $[\mathrm{H^+}]$, $[\mathrm{OH^-}]$ 5개이고, 식은 $K_\mathrm{sp}$, $K_{a1}$, $K_{a2}$, $K_w$, 전하 균형 5개이다. 탄소가 공기와 드나들므로 닫힌 계의 질량 균형 $[\mathrm{Ca^{2+}}] = $ (탄산계 전체)는 더 이상 성립하지 않고, 그 자리를 헨리 법칙이 채운다.
+(1) $[\mathrm{H_2CO_3}] = 0.034\times4.2\times10^{-4} = 1.43\times10^{-5}\ \mathrm{M}$로 정해지므로 미지수는 $[\mathrm{Ca^{2+}}]$, $[\mathrm{HCO_3^-}]$, $[\mathrm{CO_3^{2-}}]$, $[\mathrm{H^+}]$, $[\mathrm{OH^-}]$ 5개이고, 식은 $K_\mathrm{sp}$, $K_{a1}$, $K_{a2}$, $K_w$, 전하 균형 5개이다. 탄소가 공기와 드나들므로 닫힌 계의 질량 균형 $[\mathrm{Ca^{2+}}] =$ (탄산계 전체)는 더 이상 성립하지 않고, 그 자리를 헨리 법칙이 채운다.
 (2) 근사한 전하 균형 $2[\mathrm{Ca^{2+}}] = [\mathrm{HCO_3^-}]$. $[\mathrm{HCO_3^-}] = K_{a1}[\mathrm{H_2CO_3}]/h$, $[\mathrm{CO_3^{2-}}] = K_{a1}K_{a2}[\mathrm{H_2CO_3}]/h^2$, $[\mathrm{Ca^{2+}}] = K_\mathrm{sp}/[\mathrm{CO_3^{2-}}] = K_\mathrm{sp}h^2/(K_{a1}K_{a2}[\mathrm{H_2CO_3}])$를 넣으면
 $\dfrac{2K_\mathrm{sp}h^2}{K_{a1}K_{a2}[\mathrm{H_2CO_3}]} = \dfrac{K_{a1}[\mathrm{H_2CO_3}]}{h}$ → $h^3 = \dfrac{K_{a1}^2K_{a2}[\mathrm{H_2CO_3}]^2}{2K_\mathrm{sp}}$.
 대입하면 $h = 5.78\times10^{-9}$, pH 8.24, $[\mathrm{HCO_3^-}] = 1.05\times10^{-3}$, $s = [\mathrm{Ca^{2+}}] = 5.3\times10^{-4}\ \mathrm{M}$.

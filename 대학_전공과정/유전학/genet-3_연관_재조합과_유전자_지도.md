@@ -1435,7 +1435,7 @@ $\tfrac12 \times 40/250 \times 100 = 8$ cM. MII 자낭에서도 네 가닥 가�
 
 | 주요 식 | 쓰임 |
 |---|---|
-| $\mathrm{RF} = $ 재조합형 수 / 전체, $\mathrm{SE} = \sqrt{r(1-r)/n}$ | 재조합 빈도와 그 오차 |
+| $\mathrm{RF} =$ 재조합형 수 / 전체, $\mathrm{SE} = \sqrt{r(1-r)/n}$ | 재조합 빈도와 그 오차 |
 | $P(A\_\,B\_) = \tfrac12 + P(aabb)$; 상인 F₂ $P(aabb) = \bigl(\tfrac{1-r}{2}\bigr)^2$ | F₂ 자료의 재조합 빈도 |
 | $\chi^2_L = [(n_{AB}+n_{ab}) - (n_{Ab}+n_{aB})]^2/n$ | 연관만 따로 검정(자유도 1) |
 | $c = \dfrac{\text{관찰 이중 교차}}{r_1 r_2 N}$, $I = 1 - c$ | 일치 계수와 간섭 |
