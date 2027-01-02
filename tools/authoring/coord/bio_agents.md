@@ -1406,3 +1406,8 @@ evol-2 집필자가 "`MAJOR_GUIDE` 는 '적응도'인데 genet-7(22회)·ubio-8(
 - 두 단원 build 수식 오류 0, qa 문제 없음, check_lesson OK, figorder 어긋남 0, 어두운 화면 확인.
 - 28차 묶음 보충 시작: cbio-9 devbio-1 (이어서 atmos-2 cbio-5 aphys-3 ecol-5).
 - mbio-8: 표 7·그림 4(dpcr-lambda, het-binomial, cv-depth, doublet-tradeoff). 안전 때문에 ⑪ 선별 설계의 수와 ⑩ 표적 밖 기대 수는 표로 만들지 않음. 검수: 문제 6 (2) 「100 kb 미만」→「300 kb 미만」(N50 900 kb), ④ N50 문장 바로잡음, clone-number 를 예제 1 뒤로, ⑤ 바로 확인 2 를 「1.5배라면」으로, 덮임 표 이끄는 문장, 기존 그림 여섯 이름표. 조정자: Q 표의 보기 길이를 150 → 100 염기(1·0.1·0.01개)로 바꿔 예제 4 (2) 답과 겹치지 않게. 1491줄(+54). 새 표 안전 확인(교과서 원리 수준).
+- mbio-6: 표 5·그림 4(polya-chance, cotranscriptional-fraction, information-gap, response-cost). 검수: r-loop 를 예제 4 뒤로, 예제 7 (2) 「약 13 분의 1」로 바로잡음, ③ 바로 확인 2 물음 바꿈, spliceosome-cycle ILS 칸의 남은 엑손 상자 지움, 세로축 이름·이름표 넷. 1441줄(+48). 새 표 안전 확인.
+- bchem-4: 표 6·그림 4(example1-energy-levels, inhibition-vs-substrate, hill-switch, temperature-optimum). 검수: 예제 8 의 pK 를 6.6·8.2 로(답 0.201·0.759·0.048, 최적 pH 7.4 — 조정자 다시 셈), inhibition-lb-grid (다)를 K_I 0.20·K_I′ 0.50 mM 으로 다시 그림(교점 (−0.80, 0.0060) — 조정자 다시 셈), atcase-kinetics 「약 1.1 nm」 뺌, 이름표. 1362줄(+59). 남김: atcase-kinetics 「회전」, binding-energy-profiles 「ES‡」 자리.
+- ochem-3: 표 7·그림 4(ee-bars, halflife-barrier, ts-energy-profiles, selectivity-temperature). 검수: 예제 15 (2) 를 95 % ee 로(c 약 58 % — 조정자 다시 셈), 활동 B 의 s 를 10·30·50 으로, fischer-rules 에서 (R)/(S) 뺌, 네 걸음 표 다듬음, halflife-barrier 에 「25 ℃에서 약 91」, 칸 기호 정리, 이름표 일곱. 1524줄(+58). 남김: 예제 18 은 본문 반응식을 다시 확인하는 꼴이라 그대로.
+### 27차 묶음 끝 (2027-01-02) — 여섯 단원 모두 build 수식 오류 0, qa 문제 없음, check_lesson OK, figorder 어긋남 0, 어두운 화면 확인.
+- 28차 묶음: cbio-9 검수 중, devbio-1 검수 중, atmos-2·cbio-5·aphys-3·ecol-5 보충 중.
