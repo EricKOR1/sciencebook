@@ -50,12 +50,12 @@
   <text x="36" y="432.5" text-anchor="start" class="pphys-4-starch-sugar-pathway-s" style="fill:var(--fig-red)">P<tspan dy="4" style="font-size:10px">i</tspan></text>
   <text x="264" y="397.5" text-anchor="start" class="pphys-4-starch-sugar-pathway-s">PPi → 2Pi</text>
   <rect x="338" y="114" width="44" height="52" rx="10" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.8"/>
-  <text x="360" y="108" text-anchor="middle" class="pphys-4-starch-sugar-pathway-b">TPT</text>
+  <text x="347" y="103" text-anchor="end" class="pphys-4-starch-sugar-pathway-b">TPT</text>
   <line x1="260" y1="131" x2="457" y2="131" style="fill:none;stroke:var(--fig-amber);stroke-width:2.2"/>
   <polygon points="465,131 457,127 457,135" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
   <line x1="465" y1="151" x2="268" y2="151" style="fill:none;stroke:var(--fig-violet);stroke-width:2.2"/>
   <polygon points="260,151 268,155 268,147" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1"/>
-  <text x="372" y="188" text-anchor="start" class="pphys-4-starch-sugar-pathway-s">1 : 1 맞교환</text>
+  <text x="299" y="122" text-anchor="middle" class="pphys-4-starch-sugar-pathway-s">1 : 1 맞교환</text>
   <text x="330" y="170" text-anchor="end" class="pphys-4-starch-sugar-pathway-s" style="fill:var(--fig-violet)">P<tspan dy="4" style="font-size:10px">i</tspan><tspan dy="-4"> → ATP 합성</tspan></text>
   <rect x="465" y="125" width="160" height="30" rx="6" style="fill:var(--fig-soft-amber);stroke:var(--fig-ink);stroke-width:1.3"/>
   <text x="545" y="145" text-anchor="middle" class="pphys-4-starch-sugar-pathway-m">삼탄당 인산</text>
@@ -90,6 +90,7 @@
   <line x1="625" y1="565" x2="690" y2="565" style="fill:none;stroke:var(--fig-amber);stroke-width:3"/>
   <polygon points="700,565 690,560 690,570" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
   <text x="690" y="595" text-anchor="end" class="pphys-4-starch-sugar-pathway-b" style="fill:var(--fig-amber)">체관으로</text>
+  <path d="M 410 520 L 410 162" style="fill:none;stroke:var(--fig-violet);stroke-width:1.6;stroke-dasharray:5 4"/>
   <text x="537" y="230" text-anchor="end" class="pphys-4-starch-sugar-pathway-s">cFBPase</text>
   <rect x="395" y="215" width="30" height="20" rx="9" style="fill:var(--fig-paper);stroke:var(--fig-violet);stroke-width:1.2"/>
   <text x="410" y="230" text-anchor="middle" class="pphys-4-starch-sugar-pathway-s" style="fill:var(--fig-violet)">P<tspan dy="4" style="font-size:10px">i</tspan></text>
@@ -102,7 +103,6 @@
   <text x="537" y="535" text-anchor="end" class="pphys-4-starch-sugar-pathway-s">SPP</text>
   <rect x="395" y="520" width="30" height="20" rx="9" style="fill:var(--fig-paper);stroke:var(--fig-violet);stroke-width:1.2"/>
   <text x="410" y="535" text-anchor="middle" class="pphys-4-starch-sugar-pathway-s" style="fill:var(--fig-violet)">P<tspan dy="4" style="font-size:10px">i</tspan></text>
-  <path d="M 410 520 L 410 162" style="fill:none;stroke:var(--fig-violet);stroke-width:1.6;stroke-dasharray:5 4"/>
   <line x1="410" y1="180" x2="410" y2="171" style="fill:none;stroke:var(--fig-violet);stroke-width:1.6"/>
   <polygon points="410,164 406.5,171 413.5,171" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1"/>
   <rect x="440" y="50" width="268" height="66" rx="6" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.3"/>
