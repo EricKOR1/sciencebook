@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" role="img" aria-labelledby="t-aphys-1-diffusion-convection-time d-aphys-1-diffusion-convection-time">
+  <title id="t-aphys-1-diffusion-convection-time">그림 동물생리학 1-6 거리에 따른 확산 시간과 대류 시간</title>
+  <desc id="d-aphys-1-diffusion-convection-time">로그–로그 그래프. 가로축은 거리 L(1 µm~1 cm), 세로축은 걸리는 시간(초)이다. 확산 시간 L²/D(빨강, 산소 D = 2×10⁻⁹ m²/s)는 기울기 2, 대류 시간 L/v(파랑, 모세 혈관의 혈류 속도 v = 0.5 mm/s)는 기울기 1 인 직선이다. 두 직선은 페클레 수가 1 인 4 µm 에서 만난다. 그보다 짧은 거리에서는 확산이, 긴 거리에서는 대류가 빠르다. 모세 혈관 길이 0.5 mm 에서 두 시간의 비는 125 이다.</desc>
+  <style>.aphys-1-diffusion-convection-time-t{font-size:15px;fill:var(--fig-ink)} .aphys-1-diffusion-convection-time-s{font-size:14px;fill:var(--fig-muted)} .aphys-1-diffusion-convection-time-h{font-size:16px;fill:var(--fig-ink);font-weight:700}</style>
+  <line x1="95.0" y1="25.0" x2="95.0" y2="375.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <text x="95.0" y="395.0" text-anchor="middle" class="aphys-1-diffusion-convection-time-s">1 µm</text>
+  <line x1="195.0" y1="25.0" x2="195.0" y2="375.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <text x="195.0" y="395.0" text-anchor="middle" class="aphys-1-diffusion-convection-time-s">10 µm</text>
+  <line x1="295.0" y1="25.0" x2="295.0" y2="375.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <text x="295.0" y="395.0" text-anchor="middle" class="aphys-1-diffusion-convection-time-s">0.1 mm</text>
+  <line x1="395.0" y1="25.0" x2="395.0" y2="375.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <text x="395.0" y="395.0" text-anchor="middle" class="aphys-1-diffusion-convection-time-s">1 mm</text>
+  <line x1="495.0" y1="25.0" x2="495.0" y2="375.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <text x="495.0" y="395.0" text-anchor="middle" class="aphys-1-diffusion-convection-time-s">1 cm</text>
+  <line x1="95.0" y1="375.0" x2="495.0" y2="375.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <text x="87.0" y="380.0" text-anchor="end" class="aphys-1-diffusion-convection-time-s">10⁻⁴</text>
+  <line x1="95.0" y1="336.1" x2="495.0" y2="336.1" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="95.0" y1="297.2" x2="495.0" y2="297.2" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <text x="87.0" y="302.2" text-anchor="end" class="aphys-1-diffusion-convection-time-s">10⁻²</text>
+  <line x1="95.0" y1="258.3" x2="495.0" y2="258.3" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="95.0" y1="219.4" x2="495.0" y2="219.4" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <text x="87.0" y="224.4" text-anchor="end" class="aphys-1-diffusion-convection-time-s">1</text>
+  <line x1="95.0" y1="180.6" x2="495.0" y2="180.6" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="95.0" y1="141.7" x2="495.0" y2="141.7" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <text x="87.0" y="146.7" text-anchor="end" class="aphys-1-diffusion-convection-time-s">10²</text>
+  <line x1="95.0" y1="102.8" x2="495.0" y2="102.8" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="95.0" y1="63.9" x2="495.0" y2="63.9" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <text x="87.0" y="68.9" text-anchor="end" class="aphys-1-diffusion-convection-time-s">10⁴</text>
+  <line x1="95.0" y1="25.0" x2="495.0" y2="25.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <rect x="95" y="25" width="400" height="350" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <polyline points="95.0,347.8 495.0,36.7" style="fill:none;stroke:var(--fig-red);stroke-width:2.4"/>
+  <polyline points="95.0,324.4 495.0,168.8" style="fill:none;stroke:var(--fig-blue);stroke-width:2.4"/>
+  <line x1="155.2" y1="301.0" x2="155.2" y2="375.0" style="fill:none;stroke:var(--fig-muted);stroke-width:1.4;stroke-dasharray:5 4"/>
+  <circle cx="155.2" cy="301.0" r="5.5" style="fill:var(--fig-ink);stroke:var(--fig-panel);stroke-width:1.2"/>
+  <line x1="364.9" y1="217.4" x2="364.9" y2="139.9" style="fill:none;stroke:var(--fig-violet);stroke-width:1.6"/>
+  <polygon points="364.9,139.9 361.4,148.2 368.4,148.2" style="fill:var(--fig-violet);stroke:none"/>
+  <polygon points="364.9,217.4 368.4,209.2 361.4,209.2" style="fill:var(--fig-violet);stroke:none"/>
+  <text x="295.0" y="420.0" text-anchor="middle" class="aphys-1-diffusion-convection-time-t">거리 <tspan style="font-style:italic">L</tspan> (로그 눈금)</text>
+  <text x="32.0" y="200.0" text-anchor="middle" class="aphys-1-diffusion-convection-time-t" transform="rotate(-90 32.0 200.0)">걸리는 시간 (s, 로그 눈금)</text>
+  <line x1="515.0" y1="55.0" x2="541.0" y2="55.0" style="fill:none;stroke:var(--fig-red);stroke-width:2.4"/>
+  <text x="549.0" y="60.0" text-anchor="start" class="aphys-1-diffusion-convection-time-t" style="fill:var(--fig-red);">확산 <tspan style="font-style:italic">L</tspan>²/<tspan style="font-style:italic">D</tspan></text>
+  <text x="549.0" y="80.0" text-anchor="start" class="aphys-1-diffusion-convection-time-s"><tspan style="font-style:italic">D</tspan> = 2×10⁻⁹ m²/s</text>
+  <line x1="515.0" y1="113.0" x2="541.0" y2="113.0" style="fill:none;stroke:var(--fig-blue);stroke-width:2.4"/>
+  <text x="549.0" y="118.0" text-anchor="start" class="aphys-1-diffusion-convection-time-t" style="fill:var(--fig-blue);">대류 <tspan style="font-style:italic">L</tspan>/<tspan style="font-style:italic">v</tspan></text>
+  <text x="549.0" y="138.0" text-anchor="start" class="aphys-1-diffusion-convection-time-s"><tspan style="font-style:italic">v</tspan> = 0.5 mm/s</text>
+  <line x1="528.0" y1="192.0" x2="528.0" y2="164.0" style="fill:none;stroke:var(--fig-violet);stroke-width:1.6"/>
+  <polygon points="528.0,164.0 524.5,172.3 531.5,172.3" style="fill:var(--fig-violet);stroke:none"/>
+  <polygon points="528.0,192.0 531.5,183.7 524.5,183.7" style="fill:var(--fig-violet);stroke:none"/>
+  <text x="549.0" y="176.0" text-anchor="start" class="aphys-1-diffusion-convection-time-t" style="fill:var(--fig-violet);">모세 혈관 길이 0.5 mm</text>
+  <text x="549.0" y="196.0" text-anchor="start" class="aphys-1-diffusion-convection-time-t" style="fill:var(--fig-violet);">두 시간의 비 Pe = 125</text>
+  <circle cx="528.0" cy="232.0" r="5.5" style="fill:var(--fig-ink);stroke:var(--fig-panel);stroke-width:1.2"/>
+  <text x="549.0" y="237.0" text-anchor="start" class="aphys-1-diffusion-convection-time-t">Pe = 1 (4 µm)</text>
+  <text x="549.0" y="259.0" text-anchor="start" class="aphys-1-diffusion-convection-time-s">왼쪽: 확산이 빠르다</text>
+  <text x="549.0" y="279.0" text-anchor="start" class="aphys-1-diffusion-convection-time-s">오른쪽: 대류가 빠르다</text>
+</svg>

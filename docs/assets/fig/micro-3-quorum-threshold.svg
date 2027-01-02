@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 370" class="fig-small" role="img" aria-labelledby="t-micro-3-quorum-threshold d-micro-3-quorum-threshold">
+  <title id="t-micro-3-quorum-threshold">그림 미생물학 3-13 켜지는 밀도와 꺼지는 밀도가 다른 까닭</title>
+  <desc id="d-micro-3-quorum-threshold">두 축 모두 로그 눈금이다. 가로축 세포 밀도 N(10⁷~10¹⁰ 세포/mL), 세로축 정상 상태 AHL 농도(nM). 예제 9의 값으로 그린 두 직선 가운데 아래는 꺼진 상태(p), 위는 켜진 상태(10p)이다. 밀도가 늘 때는 아래 직선을 따라가다 10⁹ 세포/mL에서 문턱 10 nM에 닿아 위 직선으로 올라가고, 밀도가 줄 때는 위 직선을 따라 10⁸ 세포/mL까지 내려와야 아래 직선으로 떨어진다.</desc>
+  <style>.micro-3-quorum-threshold-t{font-size:14px;fill:var(--fig-ink)} .micro-3-quorum-threshold-s{font-size:13px;fill:var(--fig-muted)} .micro-3-quorum-threshold-m{font-size:13.5px;fill:var(--fig-ink)}</style>
+  <line x1="76.0" y1="284.0" x2="76.0" y2="289.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="76" y="305" text-anchor="middle" class="micro-3-quorum-threshold-s">10⁷</text>
+  <line x1="202.7" y1="284.0" x2="202.7" y2="289.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="202.7" y="305" text-anchor="middle" class="micro-3-quorum-threshold-s">10⁸</text>
+  <line x1="329.3" y1="284.0" x2="329.3" y2="289.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="329.3" y="305" text-anchor="middle" class="micro-3-quorum-threshold-s">10⁹</text>
+  <line x1="456.0" y1="284.0" x2="456.0" y2="289.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="456" y="305" text-anchor="middle" class="micro-3-quorum-threshold-s">10¹⁰</text>
+  <line x1="76.0" y1="284.0" x2="456.0" y2="284.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="71.0" y1="284.0" x2="76.0" y2="284.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="68" y="289" text-anchor="end" class="micro-3-quorum-threshold-s">0.1</text>
+  <line x1="76.0" y1="219.0" x2="456.0" y2="219.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="71.0" y1="219.0" x2="76.0" y2="219.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="68" y="224" text-anchor="end" class="micro-3-quorum-threshold-s">1</text>
+  <line x1="76.0" y1="154.0" x2="456.0" y2="154.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="71.0" y1="154.0" x2="76.0" y2="154.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="68" y="159" text-anchor="end" class="micro-3-quorum-threshold-s">10</text>
+  <line x1="76.0" y1="89.0" x2="456.0" y2="89.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="71.0" y1="89.0" x2="76.0" y2="89.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="68" y="94" text-anchor="end" class="micro-3-quorum-threshold-s">100</text>
+  <line x1="76.0" y1="24.0" x2="456.0" y2="24.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="71.0" y1="24.0" x2="76.0" y2="24.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="68" y="29" text-anchor="end" class="micro-3-quorum-threshold-s">1000</text>
+  <rect x="76" y="24" width="380" height="260" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="266" y="327" text-anchor="middle" class="micro-3-quorum-threshold-t">세포 밀도 <tspan style="font-style:italic">N</tspan> (세포/mL, 로그 눈금)</text>
+  <text x="20" y="154" text-anchor="middle" transform="rotate(-90 20 154)" class="micro-3-quorum-threshold-t">AHL 농도 <tspan style="font-style:italic">A</tspan>* (nM, 로그 눈금)</text>
+  <line x1="76.0" y1="154.0" x2="456.0" y2="154.0" style="fill:none;stroke:var(--fig-red);stroke-width:1.5;stroke-dasharray:6 4"/>
+  <line x1="76.0" y1="284.0" x2="329.3" y2="154.0" style="fill:none;stroke:var(--fig-blue);stroke-width:2.8"/>
+  <line x1="202.7" y1="154.0" x2="456.0" y2="24.0" style="fill:none;stroke:var(--fig-amber);stroke-width:2.8"/>
+  <line x1="329.3" y1="147.0" x2="329.3" y2="98.0" style="fill:none;stroke:var(--fig-blue);stroke-width:2;stroke-dasharray:5 3"/>
+  <polygon points="329.3,92.0 325.3,100.0 333.3,100.0" style="fill:var(--fig-blue);stroke:none"/>
+  <line x1="202.7" y1="161.0" x2="202.7" y2="210.0" style="fill:none;stroke:var(--fig-amber);stroke-width:2;stroke-dasharray:5 3"/>
+  <polygon points="202.7,216.0 198.7,208.0 206.7,208.0" style="fill:var(--fig-amber);stroke:none"/>
+  <circle cx="329.3" cy="154.0" r="5" style="fill:var(--fig-blue);stroke:var(--fig-blue);stroke-width:2"/>
+  <circle cx="202.7" cy="154.0" r="5" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:2"/>
+  <text x="84" y="146" text-anchor="start" class="micro-3-quorum-threshold-m" style="fill:var(--fig-red)">문턱 10 nM</text>
+  <text x="337.3" y="127" text-anchor="start" class="micro-3-quorum-threshold-m" style="fill:var(--fig-blue)">켜짐</text>
+  <text x="194.7" y="189.3" text-anchor="end" class="micro-3-quorum-threshold-m" style="fill:var(--fig-amber)">꺼짐</text>
+  <text x="228.5" y="241" text-anchor="start" class="micro-3-quorum-threshold-m" style="fill:var(--fig-blue)">꺼진 상태: 합성 속도 <tspan style="font-style:italic">p</tspan></text>
+  <text x="236.8" y="74" text-anchor="middle" class="micro-3-quorum-threshold-m" style="fill:var(--fig-amber)">켜진 상태: 10<tspan style="font-style:italic">p</tspan></text>
+  <text x="240" y="354" text-anchor="middle" class="micro-3-quorum-threshold-s">예제 9의 값: <tspan style="font-style:italic">γ</tspan> = 0.50 h⁻¹, 켜진 뒤 <tspan style="font-style:italic">p</tspan>는 10배</text>
+</svg>
