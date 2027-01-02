@@ -1393,3 +1393,9 @@ evol-2 집필자가 "`MAJOR_GUIDE` 는 '적응도'인데 genet-7(22회)·ubio-8(
 - bchem-1: 표 5·그림 4(pka-shift, beta-open-closed, threonine-rs, dg-mass-action). 검수: phosphate-buffer 의 0.69·0.31(예제 8 답) 뺌, ⑧ 표·fischer-dl-rs 의 (2S,3R) → 「예제 11」, ⑥ 바로 확인 4 를 pH 6.8(답 0.14)로, 「네 가지 까닭」, 디바이 길이 말 바로잡음, 이름표 둘. 조정자: transfer-temperature 의 T_S 이름표를 테두리 안으로. 1457줄(+52).
 - geophys-3: 표 8·그림 4(poisson-velocity-ratio, love-wave-trapping, love-depth-amplitude, reflection-vs-impedance). 검수: ⑦ SH 행 「둘로 충분하다」 되살림, ⑫·⑪ 표 빠진 말, 이름표(rayleigh-ellipse, seismometer-response, two-layer-traveltime). 1528줄(+58). 남김: seismometer-response (가)의 글이 ⑫ 바로 확인 2 와 비슷한 말(본문도 같은 말).
 - 두 단원 build 수식 오류 0, qa 문제 없음, check_lesson OK, figorder 어긋남 0, 어두운 화면 확인.
+- ecol-8: 표 6·그림 4(extinction-prob-curve, occupancy-threshold, extinction-debt-curve, range-shift-speed). 검수: 400 ha 핵심 비율 81 %, 「약 3.5 배」, 승수 문장, 굵은 글씨 `**` 9곳(빌드 결과 0개), SLOSS 표 머리글, ⑧ 표를 원문 뜻으로, 오타, 기존 그림 이름표 8장. 조정자: ⑩ 「공업만으로 두 배쯤, 다 합치면 약 3.5 배」. 새 표 안전 확인. 1550줄(+53). 남김: fragmentation-paths 의 「남은 서식지 조각 하나」 자리.
+- immun-3: 표 8·그림 4(ka-saturation, two-population-binding, dissociation-time, limiting-dilution-tradeoff). 검수: 가정 ② 까닭 한 구절, 예제 15 (3) 초고 흔적, 문제 6 수치 바꿈(활동 A 와 같던 자료; 조정자가 다시 셈해 맞음: n = 2, K_a = 4.0×10⁶, −37.7 kJ/mol), scatchard-line-curve 「r = n/2」, 이름표 둘. 새 표 안전 확인. 1486줄(+60).
+- ecol-3: 표 6·그림 4(cole-threshold, ideal-free, polygyny-threshold, dilution-eyes). 검수: 문제 11 해설 「성체」, 디딤돌 1 「두 번」, 활동 A 「4번」, 예제 9·10·12 에 「의미」(상자가 뒤 본문을 삼키던 것), 기존 그림 이름표 12장. 나머지 예제는 상자 안에 자기 덧붙임·그림만 있어 그대로. 1551줄(+52).
+- mbio-2: 표 6·그림 4(copy-ratio-average, gap-tail, telomere-balance, fragile-timing). 검수: 예제 18 「의미」(거리 ÷ 속도), ⑨ 표 끝 행 단서(측정된 전체 값), okazaki-maturation 의 「30 nt 이상」 뺌, 이름표 8장. 새 표 안전 확인. 1432줄(+51).
+- 26차 묶음 끝. 여섯 단원 모두 build 수식 오류 0, qa 문제 없음, check_lesson OK, figorder 어긋남 0, 어두운 화면 확인.
+- 27차 묶음 보충 시작: geochem-7 minpet-2 mbio-8 ochem-3 bchem-4 mbio-6.
