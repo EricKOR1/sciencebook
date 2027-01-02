@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 600" role="img" aria-labelledby="t-aphys-3-epsc-iv d-aphys-3-epsc-iv">
   <title id="t-aphys-3-epsc-iv">그림 동물생리학 3-7 시냅스 후 전류의 전류–전압 관계(모식)</title>
-  <desc id="d-aphys-3-epsc-iv">위: 막 전위를 −100, −60, −20, 0, +20, +40 mV 로 고정하고 기록한 EPSC(전도도 최대 0.5 μS, 역전 전위 0 mV). 안쪽 전류(음)는 아래로 그렸다. −100 mV 에서 가장 큰 안쪽 전류, 0 mV 에서 0, 그 위에서는 바깥 전류이다. 아래: 최대 전류를 고정 전위에 대해 그리면 기울기 g(syn) = 0.5 μS, x 절편 역전 전위 = 0 mV 인 직선이 된다. 점선은 GABAᴀ(Cl⁻) 전류로 x 절편이 E(Cl⁻) = −70 mV 이다(바깥으로 나가는 양전하 전류를 양으로 둔다).</desc>
+  <desc id="d-aphys-3-epsc-iv">위: 막 전위를 −100, −60, −20, 0, +20, +40 mV 로 고정하고 기록한 EPSC(역전 전위 0 mV). 안쪽 전류(음)는 아래로 그렸다. −100 mV 에서 가장 큰 안쪽 전류, 0 mV 에서 0, 그 위에서는 바깥 전류이다. 아래: 최대 전류를 고정 전위에 대해 그리면 기울기 g(syn), x 절편 역전 전위 = 0 mV 인 직선이 된다. 점선은 GABAᴀ(Cl⁻) 전류로 x 절편이 E(Cl⁻) = −70 mV 이다(바깥으로 나가는 양전하 전류를 양으로 둔다).</desc>
   <style>.aphys-3-epsc-iv-t{font-size:15px;fill:var(--fig-ink)} .aphys-3-epsc-iv-s{font-size:14px;fill:var(--fig-muted)} .aphys-3-epsc-iv-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .aphys-3-epsc-iv-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .aphys-3-epsc-iv-m{font-size:14px;fill:var(--fig-ink)}</style>
   <rect x="30" y="32" width="100" height="186" rx="0" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:0.8"/>
   <line x1="34" y1="88.6" x2="126" y2="88.6" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 3"/>
@@ -89,7 +89,7 @@
   <line x1="120" y1="384.7" x2="590" y2="384.7" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
   <line x1="443.1" y1="540" x2="443.1" y2="300" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
   <polyline points="120,540 590,314.1" style="fill:none;stroke:var(--fig-blue);stroke-width:2.4"/>
-  <polyline points="120,418.6 590,300" style="fill:none;stroke:var(--fig-red);stroke-width:2.2;stroke-dasharray:6 5"/>
+  <polyline points="120,418.6 531.3,300" style="fill:none;stroke:var(--fig-red);stroke-width:2.2;stroke-dasharray:6 5"/>
   <circle cx="149.4" cy="525.9" r="5" style="fill:var(--fig-blue);stroke:var(--fig-paper);stroke-width:1.2"/>
   <circle cx="266.9" cy="469.4" r="5" style="fill:var(--fig-blue);stroke:var(--fig-paper);stroke-width:1.2"/>
   <circle cx="384.4" cy="412.9" r="5" style="fill:var(--fig-blue);stroke:var(--fig-paper);stroke-width:1.2"/>
@@ -101,7 +101,7 @@
   <text x="233.5" y="372.7" text-anchor="end" class="aphys-3-epsc-iv-t"><tspan style="font-style:italic">E</tspan><tspan dy="4" style="font-size:10px">Cl</tspan><tspan dy="-4"> = −70 mV</tspan></text>
   <line x1="612" y1="340" x2="634" y2="340" style="fill:none;stroke:var(--fig-blue);stroke-width:2.4"/>
   <text x="612" y="362" text-anchor="start" class="aphys-3-epsc-iv-t">양이온 통로</text>
-  <text x="612" y="382" text-anchor="start" class="aphys-3-epsc-iv-s">(<tspan style="font-style:italic">g</tspan><tspan dy="4" style="font-size:10px">syn</tspan><tspan dy="-4"> = 0.5 μS)</tspan></text>
+  <text x="612" y="382" text-anchor="start" class="aphys-3-epsc-iv-s">(기울기 <tspan style="font-style:italic">g</tspan><tspan dy="4" style="font-size:10px">syn</tspan><tspan dy="-4">)</tspan></text>
   <line x1="612" y1="420" x2="634" y2="420" style="fill:none;stroke:var(--fig-red);stroke-width:2.2;stroke-dasharray:6 5"/>
   <text x="612" y="442" text-anchor="start" class="aphys-3-epsc-iv-t">GABA<tspan dy="4" style="font-size:10px">A</tspan><tspan dy="-4"> 전류</tspan></text>
   <text x="612" y="462" text-anchor="start" class="aphys-3-epsc-iv-s">(Cl⁻ 통로)</text>
