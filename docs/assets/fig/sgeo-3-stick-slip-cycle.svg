@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" role="img" aria-labelledby="t-sgeo-3-stick-slip-cycle d-sgeo-3-stick-slip-cycle">
+  <title id="t-sgeo-3-stick-slip-cycle">그림 구조지질학 3-17 고착–미끄러짐이 되풀이될 때의 전단 응력과 미끄러진 거리</title>
+  <desc id="d-sgeo-3-stick-slip-cycle">위는 단층면의 전단 응력, 아래는 미끄러진 거리이며 가로축의 시간은 같다. 응력은 일정한 빠르기로 쌓이다가 μₛσₙ′ 에 이르면 Δτ 만큼 한꺼번에 떨어지는 톱니 꼴이다. 떨어진 끝은 미끄러질 때의 마찰 μ_dσₙ′ 보다 그만큼 더 아래이다. 미끄러진 거리는 붙어 있는 동안 그대로이다가 한 번에 Δu 씩 오르는 계단 꼴이고, 일정한 속도 V 로 가는 끄는 쪽의 직선을 뒤따른다. 계단 사이의 시간이 되풀이 간격이다. 미끄러지는 동안은 세로선으로 그렸고, 눈금은 모식이다.</desc>
+  <line x1="150.00" y1="80.00" x2="690.00" y2="80.00" style="stroke:var(--fig-muted);stroke-width:1.2;stroke-dasharray:5 4"/>
+  <line x1="150.00" y1="120.00" x2="690.00" y2="120.00" style="stroke:var(--fig-muted);stroke-width:1.2;stroke-dasharray:5 4"/>
+  <path d="M150.00 160.00 L290.00 80.00 L290.00 160.00 L430.00 80.00 L430.00 160.00 L570.00 80.00 L570.00 160.00 L647.00 116.00" style="fill:none;stroke:var(--fig-red);stroke-width:2.8"/>
+  <line x1="150.00" y1="185.00" x2="150.00" y2="49.20" style="stroke:var(--fig-ink);stroke-width:1.5"/>
+  <polygon points="150.00,42.00 153.60,51.00 146.40,51.00" style="fill:var(--fig-ink)"/>
+  <line x1="150.00" y1="185.00" x2="682.80" y2="185.00" style="stroke:var(--fig-ink);stroke-width:1.5"/>
+  <polygon points="690.00,185.00 681.00,188.60 681.00,181.40" style="fill:var(--fig-ink)"/>
+  <text x="158.0" y="48.0" text-anchor="start" style="font-size:14px;fill:var(--fig-ink)">전단 응력 τ</text>
+  <text x="690.0" y="203.0" text-anchor="end" style="font-size:14px;fill:var(--fig-ink)">시간</text>
+  <text x="142.0" y="85.0" text-anchor="end" style="font-size:14px;fill:var(--fig-ink)">μ<tspan dy="4" style="font-size:10.1px">s</tspan><tspan dy="-4">&#8203;σₙ′</tspan></text>
+  <text x="142.0" y="125.0" text-anchor="end" style="font-size:14px;fill:var(--fig-ink)">μ<tspan dy="4" style="font-size:10.1px">d</tspan><tspan dy="-4">&#8203;σₙ′</tspan></text>
+  <line x1="444.00" y1="82.00" x2="444.00" y2="153.60" style="stroke:var(--fig-green);stroke-width:2"/>
+  <polygon points="444.00,160.00 440.80,152.00 447.20,152.00" style="fill:var(--fig-green)"/>
+  <text x="452.0" y="105.0" text-anchor="start" style="font-size:14.5px;fill:var(--fig-green);font-weight:700">Δτ</text>
+  <text x="156.0" y="203.0" text-anchor="start" style="font-size:13px;fill:var(--fig-muted)">세로축은 아래쪽 일부를 줄여 그림</text>
+  <line x1="150.00" y1="390.00" x2="150.00" y2="229.20" style="stroke:var(--fig-ink);stroke-width:1.5"/>
+  <polygon points="150.00,222.00 153.60,231.00 146.40,231.00" style="fill:var(--fig-ink)"/>
+  <line x1="150.00" y1="390.00" x2="682.80" y2="390.00" style="stroke:var(--fig-ink);stroke-width:1.5"/>
+  <polygon points="690.00,390.00 681.00,393.60 681.00,386.40" style="fill:var(--fig-ink)"/>
+  <path d="M150.00 390.00 L647.00 240.90" style="fill:none;stroke:var(--fig-violet);stroke-width:2;stroke-dasharray:6 4"/>
+  <path d="M150.00 390.00 L290.00 390.00 L290.00 348.00 L430.00 348.00 L430.00 306.00 L570.00 306.00 L570.00 264.00 L647.00 264.00" style="fill:none;stroke:var(--fig-blue);stroke-width:2.8"/>
+  <text x="158.0" y="232.0" text-anchor="start" style="font-size:14px;fill:var(--fig-ink)">미끄러진 거리</text>
+  <text x="690.0" y="408.0" text-anchor="end" style="font-size:14px;fill:var(--fig-ink)">시간</text>
+  <text x="493.0" y="253.1" text-anchor="end" style="font-size:14px;fill:var(--fig-violet);font-weight:700">끄는 쪽: 기울기 V</text>
+  <line x1="444.00" y1="348.00" x2="444.00" y2="314.40" style="stroke:var(--fig-green);stroke-width:2"/>
+  <polygon points="444.00,308.00 447.20,316.00 440.80,316.00" style="fill:var(--fig-green)"/>
+  <text x="452.0" y="333.0" text-anchor="start" style="font-size:14.5px;fill:var(--fig-green);font-weight:700">Δu</text>
+  <text x="647.0" y="284.0" text-anchor="end" style="font-size:14px;fill:var(--fig-blue);font-weight:700">단층</text>
+  <line x1="290.00" y1="390.00" x2="290.00" y2="414.00" style="stroke:var(--fig-muted);stroke-width:1"/>
+  <line x1="430.00" y1="390.00" x2="430.00" y2="414.00" style="stroke:var(--fig-muted);stroke-width:1"/>
+  <line x1="296.40" y1="408.00" x2="423.60" y2="408.00" style="stroke:var(--fig-ink);stroke-width:1.5"/>
+  <polygon points="430.00,408.00 422.00,411.20 422.00,404.80" style="fill:var(--fig-ink)"/>
+  <polygon points="290.00,408.00 298.00,404.80 298.00,411.20" style="fill:var(--fig-ink)"/>
+  <text x="360.0" y="426.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink)">되풀이 간격 T<tspan dy="4" style="font-size:10.1px">r</tspan><tspan dy="-4">&#8203;</tspan></text>
+</svg>

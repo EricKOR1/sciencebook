@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 397" role="img" aria-labelledby="t-micro-1-error-budget d-micro-1-error-budget">
+  <title id="t-micro-1-error-budget">그림 미생물학 1-11 예제 12 의 오차 예산</title>
+  <desc id="d-micro-1-error-budget">예제 12 의 세 설계에서 희석, 바른 부피, 집락 수(푸아송)가 낸 상대 오차의 제곱을 이어 붙인 막대이다. (가)는 28 + 9 + 66.7, (나)는 16 + 9 + 66.7, (다)는 28 + 9 + 22.2 이고 단위는 %² 이다. 합의 제곱근인 전체 변동 계수는 차례로 10.2 %, 9.6 %, 7.7 % 이다.</desc>
+  <style>.micro-1-error-budget-t{font-size:15px;fill:var(--fig-ink)} .micro-1-error-budget-s{font-size:14px;fill:var(--fig-muted)} .micro-1-error-budget-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .micro-1-error-budget-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .micro-1-error-budget-m{font-size:14px;fill:var(--fig-ink)}</style>
+  <line x1="150.0" y1="70.0" x2="150.0" y2="292.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <text x="150.0" y="312.0" text-anchor="middle" class="micro-1-error-budget-s">0</text>
+  <line x1="236.0" y1="70.0" x2="236.0" y2="292.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <text x="236.0" y="312.0" text-anchor="middle" class="micro-1-error-budget-s">20</text>
+  <line x1="322.0" y1="70.0" x2="322.0" y2="292.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <text x="322.0" y="312.0" text-anchor="middle" class="micro-1-error-budget-s">40</text>
+  <line x1="408.0" y1="70.0" x2="408.0" y2="292.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <text x="408.0" y="312.0" text-anchor="middle" class="micro-1-error-budget-s">60</text>
+  <line x1="494.0" y1="70.0" x2="494.0" y2="292.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <text x="494.0" y="312.0" text-anchor="middle" class="micro-1-error-budget-s">80</text>
+  <line x1="580.0" y1="70.0" x2="580.0" y2="292.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <text x="580.0" y="312.0" text-anchor="middle" class="micro-1-error-budget-s">100</text>
+  <line x1="666.0" y1="70.0" x2="666.0" y2="292.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <text x="666.0" y="312.0" text-anchor="middle" class="micro-1-error-budget-s">120</text>
+  <line x1="150.0" y1="70.0" x2="150.0" y2="292.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.5"/>
+  <rect x="150.0" y="28.0" width="18.0" height="18.0" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.5"/>
+  <text x="176.0" y="42.0" text-anchor="start" class="micro-1-error-budget-t">희석 단계</text>
+  <rect x="275.0" y="28.0" width="18.0" height="18.0" rx="0" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.5"/>
+  <text x="301.0" y="42.0" text-anchor="start" class="micro-1-error-budget-t">바른 부피</text>
+  <rect x="400.0" y="28.0" width="18.0" height="18.0" rx="0" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.5"/>
+  <text x="426.0" y="42.0" text-anchor="start" class="micro-1-error-budget-t">집락 수(푸아송)</text>
+  <text x="38.0" y="113.0" text-anchor="middle" class="micro-1-error-budget-b">(가)</text>
+  <text x="138.0" y="103.0" text-anchor="end" class="micro-1-error-budget-m">희석 7번</text>
+  <text x="138.0" y="123.0" text-anchor="end" class="micro-1-error-budget-m">평판 1장</text>
+  <rect x="150.0" y="84.0" width="120.4" height="46.0" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.5"/>
+  <text x="210.2" y="112.0" text-anchor="middle" class="micro-1-error-budget-m">28</text>
+  <rect x="270.4" y="84.0" width="38.7" height="46.0" rx="0" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.5"/>
+  <text x="289.8" y="112.0" text-anchor="middle" class="micro-1-error-budget-m">9</text>
+  <rect x="309.1" y="84.0" width="286.7" height="46.0" rx="0" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.5"/>
+  <text x="452.4" y="112.0" text-anchor="middle" class="micro-1-error-budget-m">66.7</text>
+  <rect x="601.8" y="96.0" width="58.0" height="24.0" rx="0" style="fill:var(--fig-paper);stroke:none;stroke-width:1.5"/>
+  <text x="607.8" y="113.0" text-anchor="start" class="micro-1-error-budget-b">10.2 %</text>
+  <text x="38.0" y="183.0" text-anchor="middle" class="micro-1-error-budget-b">(나)</text>
+  <text x="138.0" y="173.0" text-anchor="end" class="micro-1-error-budget-m">희석 4번</text>
+  <text x="138.0" y="193.0" text-anchor="end" class="micro-1-error-budget-m">평판 1장</text>
+  <rect x="150.0" y="154.0" width="68.8" height="46.0" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.5"/>
+  <text x="184.4" y="182.0" text-anchor="middle" class="micro-1-error-budget-m">16</text>
+  <rect x="218.8" y="154.0" width="38.7" height="46.0" rx="0" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.5"/>
+  <text x="238.2" y="182.0" text-anchor="middle" class="micro-1-error-budget-m">9</text>
+  <rect x="257.5" y="154.0" width="286.7" height="46.0" rx="0" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.5"/>
+  <text x="400.8" y="182.0" text-anchor="middle" class="micro-1-error-budget-m">66.7</text>
+  <rect x="550.2" y="166.0" width="58.0" height="24.0" rx="0" style="fill:var(--fig-paper);stroke:none;stroke-width:1.5"/>
+  <text x="556.2" y="183.0" text-anchor="start" class="micro-1-error-budget-b">9.6 %</text>
+  <text x="38.0" y="253.0" text-anchor="middle" class="micro-1-error-budget-b">(다)</text>
+  <text x="138.0" y="243.0" text-anchor="end" class="micro-1-error-budget-m">희석 7번</text>
+  <text x="138.0" y="263.0" text-anchor="end" class="micro-1-error-budget-m">평판 3장</text>
+  <rect x="150.0" y="224.0" width="120.4" height="46.0" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.5"/>
+  <text x="210.2" y="252.0" text-anchor="middle" class="micro-1-error-budget-m">28</text>
+  <rect x="270.4" y="224.0" width="38.7" height="46.0" rx="0" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.5"/>
+  <text x="289.8" y="252.0" text-anchor="middle" class="micro-1-error-budget-m">9</text>
+  <rect x="309.1" y="224.0" width="95.6" height="46.0" rx="0" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.5"/>
+  <text x="356.9" y="252.0" text-anchor="middle" class="micro-1-error-budget-m">22.2</text>
+  <rect x="410.7" y="236.0" width="58.0" height="24.0" rx="0" style="fill:var(--fig-paper);stroke:none;stroke-width:1.5"/>
+  <text x="416.7" y="253.0" text-anchor="start" class="micro-1-error-budget-b">7.7 %</text>
+  <text x="408.0" y="336.0" text-anchor="middle" class="micro-1-error-budget-t">상대 오차의 제곱 (%²)</text>
+  <text x="360.0" y="360.0" text-anchor="middle" class="micro-1-error-budget-s">막대 오른쪽 값은 합의 제곱근, 곧 전체 변동 계수</text>
+  <text x="360.0" y="381.0" text-anchor="middle" class="micro-1-error-budget-s">(다)의 바른 부피 항은 예제의 계산처럼 평판 한 장의 값을 그대로 썼다</text>
+</svg>

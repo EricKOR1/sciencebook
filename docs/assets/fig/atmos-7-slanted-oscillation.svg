@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 366" class="fig-small" role="img" aria-labelledby="t-atmos-7-slanted-oscillation d-atmos-7-slanted-oscillation">
+<title id="t-atmos-7-slanted-oscillation">그림 대기과학 7-3 비스듬한 길에서 되돌리는 힘</title>
+<desc id="d-atmos-7-slanted-oscillation">모식도이다. 연직에서 각 알파만큼 기운 길을 따라 공기 덩어리를 델타 s 만큼 옮겼다. 높이는 델타 s 곱하기 코사인 알파만큼만 달라진다. 되돌리는 힘은 곧장 아래를 향하고, 그 가운데 길 방향의 몫만 덩어리를 처음 자리로 끌어 내린다. 코사인이 두 번 곱해진다.</desc>
+<style>.atmos-7-slanted-oscillation-t{font-size:13px;fill:var(--fig-ink)}.atmos-7-slanted-oscillation-s{font-size:12px;fill:var(--fig-muted)}.atmos-7-slanted-oscillation-b{font-size:14px;font-weight:600;fill:var(--fig-ink)}.atmos-7-slanted-oscillation-i{font-style:italic}</style>
+<defs><marker id="atmos-7-slanted-oscillation-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--fig-ink)"/></marker><marker id="atmos-7-slanted-oscillation-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--fig-red)"/></marker><marker id="atmos-7-slanted-oscillation-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--fig-violet)"/></marker></defs>
+<line x1="130.00" y1="300.00" x2="130.00" y2="40.00" style="fill:none;stroke:var(--fig-muted);stroke-width:1.2;stroke-dasharray:5 4"/>
+<text x="130.0" y="30.0" text-anchor="middle" class="atmos-7-slanted-oscillation-s">연직</text>
+<line x1="112.79" y1="324.57" x2="297.48" y2="60.81" style="fill:none;stroke:var(--fig-line);stroke-width:5"/>
+<text x="303.5" y="56.8" text-anchor="middle" class="atmos-7-slanted-oscillation-s">흔드는 길</text>
+<path d="M130.00,238.00 L131.89,238.03 L133.79,238.12 L135.67,238.26 L137.56,238.46 L139.43,238.72 L141.30,239.04 L143.16,239.41 L145.00,239.84 L146.83,240.33 L148.64,240.87 L150.44,241.47 L152.22,242.12 L153.98,242.82 L155.71,243.58 L157.42,244.39 L159.11,245.26 L160.77,246.17 L162.39,247.14 L163.99,248.15 L165.56,249.21" style="fill:none;stroke:var(--fig-ink);stroke-width:1.3"/>
+<text x="156.1" y="227.7" text-anchor="middle" class="atmos-7-slanted-oscillation-t"><tspan class="atmos-7-slanted-oscillation-i">α</tspan><tspan dy="4" style="font-size:80%">i</tspan></text>
+<circle cx="130.00" cy="300.00" r="5" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.5"/>
+<text x="116.0" y="305.0" text-anchor="end" class="atmos-7-slanted-oscillation-t">처음 자리</text>
+<line x1="261.92" y1="111.60" x2="70.00" y2="111.60" style="fill:none;stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:3 3"/>
+<line x1="84.00" y1="290.00" x2="84.00" y2="113.60" style="fill:none;stroke:var(--fig-ink);stroke-width:1.3" marker-end="url(#atmos-7-slanted-oscillation-ink)" marker-start="url(#atmos-7-slanted-oscillation-ink)"/>
+<text x="76.0" y="201.8" text-anchor="end" class="atmos-7-slanted-oscillation-t">높이</text>
+<text x="76.0" y="219.8" text-anchor="end" class="atmos-7-slanted-oscillation-t">δ<tspan class="atmos-7-slanted-oscillation-i">s</tspan> cos <tspan class="atmos-7-slanted-oscillation-i">α</tspan><tspan dy="4" style="font-size:80%">i</tspan></text>
+<text x="173.8" y="267.4" text-anchor="start" class="atmos-7-slanted-oscillation-t">길을 따라 δ<tspan class="atmos-7-slanted-oscillation-i">s</tspan></text>
+<circle cx="261.92" cy="111.60" r="9" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.5"/>
+<line x1="261.92" y1="120.60" x2="261.92" y2="231.60" style="fill:none;stroke:var(--fig-red);stroke-width:3" marker-end="url(#atmos-7-slanted-oscillation-red)"/>
+<text x="271.9" y="207.6" text-anchor="start" class="atmos-7-slanted-oscillation-t" style="fill:var(--fig-red)">되돌리는 힘</text>
+<text x="271.9" y="225.6" text-anchor="start" class="atmos-7-slanted-oscillation-t" style="fill:var(--fig-red)"><tspan class="atmos-7-slanted-oscillation-i">N</tspan><tspan dy="-5" style="font-size:80%">2</tspan><tspan dy="5">δ</tspan><tspan class="atmos-7-slanted-oscillation-i">s</tspan> cos <tspan class="atmos-7-slanted-oscillation-i">α</tspan><tspan dy="4" style="font-size:80%">i</tspan></text>
+<line x1="256.76" y1="118.97" x2="205.54" y2="192.12" style="fill:none;stroke:var(--fig-violet);stroke-width:3.2" marker-end="url(#atmos-7-slanted-oscillation-violet)"/>
+<line x1="261.92" y1="231.60" x2="205.54" y2="192.12" style="fill:none;stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:3 3"/>
+<text x="138.0" y="133.6" text-anchor="start" class="atmos-7-slanted-oscillation-t" style="fill:var(--fig-violet)">길 방향의 몫</text>
+<text x="138.0" y="152.6" text-anchor="start" class="atmos-7-slanted-oscillation-t" style="fill:var(--fig-violet)"><tspan class="atmos-7-slanted-oscillation-i">N</tspan><tspan dy="-5" style="font-size:80%">2</tspan><tspan dy="5">δ</tspan><tspan class="atmos-7-slanted-oscillation-i">s</tspan> cos<tspan dy="-5" style="font-size:80%">2</tspan><tspan dy="5" class="atmos-7-slanted-oscillation-i">α</tspan><tspan dy="4" style="font-size:80%">i</tspan></text>
+<text x="20.0" y="348.0" text-anchor="start" class="atmos-7-slanted-oscillation-s">힘은 단위 질량에 대한 값이다. 두 화살표의 길이 비는 cos <tspan class="atmos-7-slanted-oscillation-i">α</tspan><tspan dy="4" style="font-size:80%">i</tspan><tspan dy="-4"> 이다. 기운 각은 보기로 고른 값이다.</tspan></text>
+</svg>

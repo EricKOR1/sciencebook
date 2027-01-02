@@ -2,23 +2,23 @@
   <title id="t-pphys-4-pore-gradient">그림 식물생리학 4-4 체판 구멍의 반지름과 필요한 압력 기울기</title>
   <desc id="d-pphys-4-pore-gradient">예제 2의 식에서 구멍 반지름만 바꾸고 나머지(체관 반지름 10 µm, 체관 요소 길이 250 µm, 구멍 60 개, 체판 두께 1.2 µm, 점성 1.5 mPa·s, 속도 0.80 m/h)는 그대로 두어 계산한 곡선. 점은 예제 2의 구멍 반지름 0.90 µm 에서의 0.059 MPa/m, 점선은 체판이 없는 관의 0.027 MPa/m 이다. 구멍이 좁아지면 필요한 기울기가 가파르게 커지고, 넓어지면 점선에 다가간다.</desc>
   <style>.pphys-4-pore-gradient-t{font-size:15px;fill:var(--fig-ink)} .pphys-4-pore-gradient-s{font-size:14px;fill:var(--fig-muted)} .pphys-4-pore-gradient-b{font-size:15px;fill:var(--fig-ink);font-weight:600}</style>
-  <line x1="96.0" y1="40.0" x2="96.0" y2="320.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="96.0" y1="320.0" x2="96.0" y2="326.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
   <text x="96.0" y="340.0" text-anchor="middle" class="pphys-4-pore-gradient-s">0.4</text>
-  <line x1="169.8" y1="40.0" x2="169.8" y2="320.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="169.8" y1="320.0" x2="169.8" y2="326.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
   <text x="169.8" y="340.0" text-anchor="middle" class="pphys-4-pore-gradient-s">0.6</text>
-  <line x1="243.5" y1="40.0" x2="243.5" y2="320.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="243.5" y1="320.0" x2="243.5" y2="326.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
   <text x="243.5" y="340.0" text-anchor="middle" class="pphys-4-pore-gradient-s">0.8</text>
-  <line x1="317.2" y1="40.0" x2="317.2" y2="320.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="317.2" y1="320.0" x2="317.2" y2="326.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
   <text x="317.2" y="340.0" text-anchor="middle" class="pphys-4-pore-gradient-s">1.0</text>
-  <line x1="391.0" y1="40.0" x2="391.0" y2="320.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="391.0" y1="320.0" x2="391.0" y2="326.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
   <text x="391.0" y="340.0" text-anchor="middle" class="pphys-4-pore-gradient-s">1.2</text>
-  <line x1="464.7" y1="40.0" x2="464.7" y2="320.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="464.7" y1="320.0" x2="464.7" y2="326.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
   <text x="464.7" y="340.0" text-anchor="middle" class="pphys-4-pore-gradient-s">1.4</text>
-  <line x1="538.5" y1="40.0" x2="538.5" y2="320.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="538.5" y1="320.0" x2="538.5" y2="326.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
   <text x="538.5" y="340.0" text-anchor="middle" class="pphys-4-pore-gradient-s">1.6</text>
-  <line x1="612.2" y1="40.0" x2="612.2" y2="320.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="612.2" y1="320.0" x2="612.2" y2="326.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
   <text x="612.2" y="340.0" text-anchor="middle" class="pphys-4-pore-gradient-s">1.8</text>
-  <line x1="686.0" y1="40.0" x2="686.0" y2="320.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="686.0" y1="320.0" x2="686.0" y2="326.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
   <text x="686.0" y="340.0" text-anchor="middle" class="pphys-4-pore-gradient-s">2.0</text>
   <line x1="96.0" y1="320.0" x2="686.0" y2="320.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
   <text x="88.0" y="325.0" text-anchor="end" class="pphys-4-pore-gradient-s">0</text>
@@ -36,8 +36,8 @@
   <circle cx="280.4" cy="278.6" r="5" style="fill:var(--fig-red);stroke:var(--fig-paper);stroke-width:1.5"/>
   <line x1="284.4" y1="272.6" x2="323.2" y2="225.5" style="fill:none;stroke:var(--fig-muted);stroke-width:1"/>
   <text x="327.2" y="224.0" text-anchor="start" class="pphys-4-pore-gradient-b" style="fill:var(--fig-red)">예제 2의 구멍: 0.90 µm, 0.059 MPa/m</text>
-  <text x="163.0" y="145.0" text-anchor="start" class="pphys-4-pore-gradient-b" style="fill:var(--fig-amber)">체판이 있는 관</text>
-  <text x="678.0" y="318.3" text-anchor="end" class="pphys-4-pore-gradient-s">체판이 없는 관: 0.027 MPa/m</text>
+  <text x="173.0" y="145.0" text-anchor="start" class="pphys-4-pore-gradient-b" style="fill:var(--fig-amber)">체판이 있는 관</text>
+  <text x="678.0" y="285.0" text-anchor="end" class="pphys-4-pore-gradient-s">점선 — 체판이 없는 관: 0.027 MPa/m</text>
   <text x="391.0" y="366.0" text-anchor="middle" class="pphys-4-pore-gradient-t">체판 구멍의 반지름 <tspan style="font-style:italic">r</tspan><tspan dy="4" style="font-size:11px">p</tspan><tspan dy="-4">&#8203;</tspan> (µm)</text>
   <text x="36.0" y="180.0" text-anchor="middle" class="pphys-4-pore-gradient-t" transform="rotate(-90 36 180.0)">필요한 압력 기울기 Δ<tspan style="font-style:italic">P</tspan>/<tspan style="font-style:italic">L</tspan> (MPa/m)</text>
 </svg>
