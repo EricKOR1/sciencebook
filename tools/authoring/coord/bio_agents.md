@@ -1399,3 +1399,9 @@ evol-2 집필자가 "`MAJOR_GUIDE` 는 '적응도'인데 genet-7(22회)·ubio-8(
 - mbio-2: 표 6·그림 4(copy-ratio-average, gap-tail, telomere-balance, fragile-timing). 검수: 예제 18 「의미」(거리 ÷ 속도), ⑨ 표 끝 행 단서(측정된 전체 값), okazaki-maturation 의 「30 nt 이상」 뺌, 이름표 8장. 새 표 안전 확인. 1432줄(+51).
 - 26차 묶음 끝. 여섯 단원 모두 build 수식 오류 0, qa 문제 없음, check_lesson OK, figorder 어긋남 0, 어두운 화면 확인.
 - 27차 묶음 보충 시작: geochem-7 minpet-2 mbio-8 ochem-3 bchem-4 mbio-6.
+
+### 27차 묶음 진행 (2027-01-02)
+- geochem-7: 표 8·그림 4(arrhenius-ratio, river-charge, feedback-decay, pulse-four-terms). 검수: ④ 표의 이름 행과 잇는 문장, ⑨ 견줌 표 「(퇴적·층서학 5)」, isotope-responses 에 「보기로 고른 값」과 이름표, 디딤돌 2 표 칸, supply-kinetic 이름표. 1551줄(+60).
+- minpet-2: 표 4·그림 4(bond-valence-curves, gibbs-slopes, mixing-terms, opx-closure-path). 검수: 문제 6 을 Ba(예제 5 표에 답이 있던 것) → 휘석 팔면체 자리의 Li⁺ 로 바꿈(조정자가 다시 셈: 5.6 %, Li⁺ + Al³⁺ ↔ 2Mg²⁺, 수용), q-cooling-lamellae 의 잠재 퍼사이트 간격을 본문대로 「0.1 μm 아래」, kfeldspar-order 「보기로 고른 값」, 이름표 넷. 1529줄(+31).
+- 두 단원 build 수식 오류 0, qa 문제 없음, check_lesson OK, figorder 어긋남 0, 어두운 화면 확인.
+- 28차 묶음 보충 시작: cbio-9 devbio-1 (이어서 atmos-2 cbio-5 aphys-3 ecol-5).
