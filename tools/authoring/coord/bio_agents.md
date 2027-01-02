@@ -1299,3 +1299,4 @@ evol-2 집필자가 "`MAJOR_GUIDE` 는 '적응도'인데 genet-7(22회)·ubio-8(
 - 묶음 6 보충 시작: umath-9, aphys-5, atmos-5, mbio-4, umath-10, genet-6.
 - 묶음 6: umath-9·aphys-5·atmos-5 검수 끝(중대 0). 조정자가 고친 본문: umath-9 ⑦ 관성곱 문장, aphys-5 힐의 식 정리 설명(−bF 를 왼쪽으로)·이동 비용 문장(알짜와 전체를 가름). 세 단원 build 수식 오류 0 · qa 문제 없음 · check_lesson OK · 새 그림 11장 어두운 화면 확인. mbio-4·genet-6·umath-10 검수 중. 묶음 7 보충 시작: pchem-8, aphys-6, pphys-2.
 - 묶음 6: mbio-4·genet-6 검수 끝(중대 0). 검수자가 genet-6 ⑩ QTL–GWAS 표의 「묶임」 칸을 바로잡음(재조합 세대 수가 구간 길이를 정한다), 카터 효과 그림에 친척 문턱 설명을 넣음. 조정자가 고친 본문: genet-6 ⑤ 비상가 효과에 「공유 환경의 몫이 작으면」 단서. 두 단원 build 수식 오류 0 · qa 문제 없음 · check_lesson OK · 새 그림 7장 어두운 화면 확인. umath-10 검수 중. 묶음 7 보충: pchem-8, aphys-6, pphys-2, umath-3, pphys-1 진행.
+- 묶음 6 끝: umath-10 검수 끝(중대 0; 그림 안 「보기로 고른 값」·축척 안내·경로 방향 조건을 검수자가 보탬, 기존 그림 bessel·wave-green 이름표 겹침 정리). build 수식 오류 0 · qa 문제 없음 · check_lesson OK · 그림 6장 어두운 화면 확인. 묶음 7 보충 여섯(pchem-8, aphys-6, pphys-2, umath-3, pphys-1, ichem-8) 진행.
