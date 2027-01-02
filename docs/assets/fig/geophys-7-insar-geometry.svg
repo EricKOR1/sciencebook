@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" role="img" aria-labelledby="t-geophys-7-insar-geometry d-geophys-7-insar-geometry">
+  <title id="t-geophys-7-insar-geometry">그림 지구물리학 7-10 두 궤도의 시선 방향</title>
+  <desc id="d-geophys-7-insar-geometry">왼쪽은 남쪽에서 북쪽을 바라본 단면으로, 상승 궤도의 위성은 서쪽 하늘에, 하강 궤도의 위성은 동쪽 하늘에 있다. 점선은 솟음과 동쪽 이동을 두 시선에 비춘 것이다. 오른쪽은 위에서 본 지도로, 두 위성 모두 나는 방향의 오른쪽을 비춘다. 거리의 비율은 맞지 않는다.</desc>
+  <defs><marker id="geophys-7-insar-geometry-ah-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.8 L10 5 L0 9.2 Z" style="fill:var(--fig-blue);stroke:none"/></marker><marker id="geophys-7-insar-geometry-ah-violet" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.8 L10 5 L0 9.2 Z" style="fill:var(--fig-violet);stroke:none"/></marker><marker id="geophys-7-insar-geometry-ah-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.8 L10 5 L0 9.2 Z" style="fill:var(--fig-red);stroke:none"/></marker><marker id="geophys-7-insar-geometry-ah-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.8 L10 5 L0 9.2 Z" style="fill:var(--fig-green);stroke:none"/></marker><marker id="geophys-7-insar-geometry-ah-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.8 L10 5 L0 9.2 Z" style="fill:var(--fig-ink);stroke:none"/></marker></defs>
+  <text x="212.0" y="26.0" text-anchor="middle" style="fill:var(--fig-ink);font-size:15px;font-weight:600">연직 단면 (북쪽을 바라봄)</text>
+  <rect x="16" y="262" width="392" height="66" style="fill:var(--fig-soft-amber);fill-opacity:.6;stroke:none"/>
+  <path d="M16.00 262.00 L408.00 262.00" style="fill:none;stroke:var(--fig-ink);stroke-width:2;stroke-linejoin:round"/>
+  <path d="M212.00 262.00 L212.00 56.00" style="fill:none;stroke:var(--fig-muted);stroke-width:1.1;stroke-linejoin:round;stroke-dasharray:5 4"/>
+  <text x="212.0" y="48.0" text-anchor="middle" style="fill:var(--fig-muted);font-size:13px">연직</text>
+  <path d="M246.67 313.40 L84.50 72.98" style="fill:none;stroke:var(--fig-blue);stroke-width:1.2;stroke-linejoin:round;stroke-dasharray:2 4"/>
+  <path d="M212.00 262.00 L138.19 152.57" style="fill:none;stroke:var(--fig-blue);stroke-width:2.8;stroke-linejoin:round" marker-end="url(#geophys-7-insar-geometry-ah-blue)"/>
+  <rect x="68.8" y="56.0" width="18" height="14" style="fill:var(--fig-panel);stroke:var(--fig-blue);stroke-width:2"/><path d="M49.8 63.0 H68.8 M86.8 63.0 H105.8" style="fill:none;stroke:var(--fig-blue);stroke-width:5"/>
+  <text x="18.0" y="93.0" text-anchor="start" style="fill:var(--fig-blue);font-size:14px;font-weight:600">상승 궤도</text>
+  <text x="18.0" y="111.0" text-anchor="start" style="fill:var(--fig-blue);font-size:13px">서쪽 하늘</text>
+  <path d="M212.00 166.00 L207.62 166.10 L203.25 166.40 L198.89 166.90 L194.57 167.60 L190.28 168.49 L186.03 169.58 L181.84 170.86 L177.72 172.33 L173.66 173.99 L169.68 175.83 L165.80 177.85 L162.01 180.05 L158.32 182.41" style="fill:none;stroke:var(--fig-muted);stroke-width:1.2;stroke-linejoin:round"/>
+  <text x="182.0" y="158.0" text-anchor="middle" style="fill:var(--fig-ink);font-size:13px">34°</text>
+  <path d="M212.00 188.00 L177.69 211.14" style="fill:none;stroke:var(--fig-red);stroke-width:1.3;stroke-linejoin:round;stroke-dasharray:4 3"/>
+  <circle cx="177.69" cy="211.14" r="3.40" style="fill:var(--fig-red);stroke:none;stroke-width:1.4"/>
+  <path d="M286.00 262.00 L235.14 296.31" style="fill:none;stroke:var(--fig-green);stroke-width:1.3;stroke-linejoin:round;stroke-dasharray:4 3"/>
+  <circle cx="235.14" cy="296.31" r="3.40" style="fill:var(--fig-green);stroke:none;stroke-width:1.4"/>
+  <path d="M177.33 313.40 L339.50 72.98" style="fill:none;stroke:var(--fig-violet);stroke-width:1.2;stroke-linejoin:round;stroke-dasharray:2 4"/>
+  <path d="M212.00 262.00 L285.81 152.57" style="fill:none;stroke:var(--fig-violet);stroke-width:2.8;stroke-linejoin:round" marker-end="url(#geophys-7-insar-geometry-ah-violet)"/>
+  <rect x="337.2" y="56.0" width="18" height="14" style="fill:var(--fig-panel);stroke:var(--fig-violet);stroke-width:2"/><path d="M318.2 63.0 H337.2 M355.2 63.0 H374.2" style="fill:none;stroke:var(--fig-violet);stroke-width:5"/>
+  <text x="406.0" y="93.0" text-anchor="end" style="fill:var(--fig-violet);font-size:14px;font-weight:600">하강 궤도</text>
+  <text x="406.0" y="111.0" text-anchor="end" style="fill:var(--fig-violet);font-size:13px">동쪽 하늘</text>
+  <path d="M212.00 166.00 L216.38 166.10 L220.75 166.40 L225.11 166.90 L229.43 167.60 L233.72 168.49 L237.97 169.58 L242.16 170.86 L246.28 172.33 L250.34 173.99 L254.32 175.83 L258.20 177.85 L261.99 180.05 L265.68 182.41" style="fill:none;stroke:var(--fig-muted);stroke-width:1.2;stroke-linejoin:round"/>
+  <text x="242.0" y="158.0" text-anchor="middle" style="fill:var(--fig-ink);font-size:13px">34°</text>
+  <path d="M212.00 188.00 L246.31 211.14" style="fill:none;stroke:var(--fig-red);stroke-width:1.3;stroke-linejoin:round;stroke-dasharray:4 3"/>
+  <circle cx="246.31" cy="211.14" r="3.40" style="fill:var(--fig-red);stroke:none;stroke-width:1.4"/>
+  <path d="M286.00 262.00 L235.14 227.69" style="fill:none;stroke:var(--fig-green);stroke-width:1.3;stroke-linejoin:round;stroke-dasharray:4 3"/>
+  <circle cx="235.14" cy="227.69" r="3.40" style="fill:var(--fig-green);stroke:none;stroke-width:1.4"/>
+  <path d="M212.00 262.00 L212.00 188.00" style="fill:none;stroke:var(--fig-red);stroke-width:3.4;stroke-linejoin:round" marker-end="url(#geophys-7-insar-geometry-ah-red)"/>
+  <path d="M212.00 262.00 L286.00 262.00" style="fill:none;stroke:var(--fig-green);stroke-width:3.4;stroke-linejoin:round" marker-end="url(#geophys-7-insar-geometry-ah-green)"/>
+  <circle cx="212.00" cy="262.00" r="4.60" style="fill:var(--fig-ink);stroke:none;stroke-width:1.4"/>
+  <text x="292.0" y="280.0" text-anchor="start" style="fill:var(--fig-green);font-size:13px;font-weight:600">동쪽 이동</text>
+  <text x="160.0" y="248.0" text-anchor="end" style="fill:var(--fig-red);font-size:13px;font-weight:600">솟음</text>
+  <path d="M163.00 244.00 L207.00 230.00" style="fill:none;stroke:var(--fig-red);stroke-width:0.9;stroke-linejoin:round"/>
+  <text x="20.0" y="280.0" text-anchor="start" style="fill:var(--fig-ink);font-size:13px">서</text>
+  <text x="404.0" y="280.0" text-anchor="end" style="fill:var(--fig-ink);font-size:13px">동</text>
+  <rect x="20" y="352" width="384" height="84" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.2"/>
+  <path d="M20.00 380.00 L404.00 380.00" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-linejoin:round"/>
+  <path d="M20.00 408.00 L404.00 408.00" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-linejoin:round"/>
+  <text x="32.0" y="371.0" text-anchor="start" style="fill:var(--fig-ink);font-size:13px;font-weight:600">시선 방향 변위의 부호</text>
+  <text x="260.0" y="371.0" text-anchor="middle" style="fill:var(--fig-blue);font-size:14px;font-weight:600">상승</text>
+  <text x="354.0" y="371.0" text-anchor="middle" style="fill:var(--fig-violet);font-size:14px;font-weight:600">하강</text>
+  <text x="32.0" y="399.0" text-anchor="start" style="fill:var(--fig-ink);font-size:13px">솟음 (위로 1)</text>
+  <text x="260.0" y="399.0" text-anchor="middle" style="fill:var(--fig-blue);font-size:14px;font-weight:600">+0.83</text>
+  <text x="354.0" y="399.0" text-anchor="middle" style="fill:var(--fig-violet);font-size:14px;font-weight:600">+0.83</text>
+  <text x="32.0" y="427.0" text-anchor="start" style="fill:var(--fig-ink);font-size:13px">동쪽 이동 (동으로 1)</text>
+  <text x="260.0" y="427.0" text-anchor="middle" style="fill:var(--fig-blue);font-size:14px;font-weight:600">−0.55</text>
+  <text x="354.0" y="427.0" text-anchor="middle" style="fill:var(--fig-violet);font-size:14px;font-weight:600">+0.55</text>
+  <text x="212.0" y="460.0" text-anchor="middle" style="fill:var(--fig-muted);font-size:13px">위성 쪽으로 가까워지면 양. ŝ는 땅에서 위성을 향한 단위 벡터</text>
+  <path d="M424.00 14.00 L424.00 466.00" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-linejoin:round"/>
+  <text x="572.0" y="26.0" text-anchor="middle" style="fill:var(--fig-ink);font-size:15px;font-weight:600">위에서 본 지도</text>
+  <path d="M552.18 373.16 L489.81 79.71 L587.62 58.92 L650.00 352.37 Z" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.2;stroke-linejoin:round;fill-opacity:0.45"/>
+  <path d="M507.19 382.72 L444.81 89.28" style="fill:none;stroke:var(--fig-blue);stroke-width:3;stroke-linejoin:round" marker-end="url(#geophys-7-insar-geometry-ah-blue)"/>
+  <path d="M500.58 322.79 L537.75 314.89" style="fill:none;stroke:var(--fig-blue);stroke-width:1.6;stroke-linejoin:round" marker-end="url(#geophys-7-insar-geometry-ah-blue)"/>
+  <path d="M481.87 234.75 L519.04 226.85" style="fill:none;stroke:var(--fig-blue);stroke-width:1.6;stroke-linejoin:round" marker-end="url(#geophys-7-insar-geometry-ah-blue)"/>
+  <path d="M463.16 146.72 L500.33 138.82" style="fill:none;stroke:var(--fig-blue);stroke-width:1.6;stroke-linejoin:round" marker-end="url(#geophys-7-insar-geometry-ah-blue)"/>
+  <text x="436.0" y="414.0" text-anchor="start" style="fill:var(--fig-blue);font-size:14px;font-weight:600">상승 궤도</text>
+  <text x="436.0" y="432.0" text-anchor="start" style="fill:var(--fig-blue);font-size:13px">방위각 348°</text>
+  <path d="M654.19 79.71 L591.82 373.16 L494.00 352.37 L556.38 58.92 Z" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.2;stroke-linejoin:round;stroke-dasharray:5 4;fill-opacity:0.45"/>
+  <path d="M699.19 89.28 L636.81 382.72" style="fill:none;stroke:var(--fig-violet);stroke-width:3;stroke-linejoin:round" marker-end="url(#geophys-7-insar-geometry-ah-violet)"/>
+  <path d="M680.84 146.72 L643.67 138.82" style="fill:none;stroke:var(--fig-violet);stroke-width:1.6;stroke-linejoin:round" marker-end="url(#geophys-7-insar-geometry-ah-violet)"/>
+  <path d="M662.13 234.75 L624.96 226.85" style="fill:none;stroke:var(--fig-violet);stroke-width:1.6;stroke-linejoin:round" marker-end="url(#geophys-7-insar-geometry-ah-violet)"/>
+  <path d="M643.42 322.79 L606.25 314.89" style="fill:none;stroke:var(--fig-violet);stroke-width:1.6;stroke-linejoin:round" marker-end="url(#geophys-7-insar-geometry-ah-violet)"/>
+  <text x="712.0" y="414.0" text-anchor="end" style="fill:var(--fig-violet);font-size:14px;font-weight:600">하강 궤도</text>
+  <text x="712.0" y="432.0" text-anchor="end" style="fill:var(--fig-violet);font-size:13px">방위각 192°</text>
+  <path d="M572.00 434.00 L572.00 396.00" style="fill:none;stroke:var(--fig-ink);stroke-width:2;stroke-linejoin:round" marker-end="url(#geophys-7-insar-geometry-ah-ink)"/>
+  <text x="580.0" y="412.0" text-anchor="start" style="fill:var(--fig-ink);font-size:13px;font-weight:600">북</text>
+  <text x="572.0" y="236.0" text-anchor="middle" style="fill:var(--fig-ink);font-size:13px;font-weight:600;paint-order:stroke;stroke:var(--fig-soft-blue);stroke-width:4px;stroke-linejoin:round">비추는 띠</text>
+  <text x="572.0" y="460.0" text-anchor="middle" style="fill:var(--fig-muted);font-size:13px">비추는 쪽은 나는 방향의 오른쪽</text>
+</svg>

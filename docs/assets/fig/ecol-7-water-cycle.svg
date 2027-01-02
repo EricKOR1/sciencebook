@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" role="img" aria-labelledby="t-ecol-7-water-cycle d-ecol-7-water-cycle">
+  <title id="t-ecol-7-water-cycle">그림 생태학 7-9 전 지구 물 순환</title>
+  <desc id="d-ecol-7-water-cycle">상자 안의 수는 저장고 크기, 화살표 옆의 수는 해마다의 유량이며 단위는 모두 천 세제곱킬로미터다. 바다에서 증발한 물 가운데 일부가 대기를 거쳐 육지로 옮겨 가고 하천으로 되돌아온다.</desc>
+  <style>
+    .ecol-7-water-cycle-ax{font-size:15px;fill:var(--fig-ink)}
+    .ecol-7-water-cycle-tk{font-size:13px;fill:var(--fig-muted)}
+    .ecol-7-water-cycle-lb{font-size:14px;fill:var(--fig-ink)}
+    .ecol-7-water-cycle-sm{font-size:13px;fill:var(--fig-muted)}
+    .ecol-7-water-cycle-bd{font-size:14px;fill:var(--fig-ink);font-weight:600}
+  </style>
+  <defs>
+    <marker id="ecol-7-water-cycle-ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" style="fill:var(--fig-blue)"/>
+    </marker>
+    <marker id="ecol-7-water-cycle-ah-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" style="fill:var(--fig-teal)"/>
+    </marker>
+    <marker id="ecol-7-water-cycle-ah-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" style="fill:var(--fig-green)"/>
+    </marker>
+    <marker id="ecol-7-water-cycle-ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" style="fill:var(--fig-violet)"/>
+    </marker>
+    <marker id="ecol-7-water-cycle-ah-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" style="fill:var(--fig-muted)"/>
+    </marker>
+  </defs>
+  <rect x="60.0" y="26.0" width="620.0" height="70.0" rx="6" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:2.2"/>
+  <text x="370.0" y="58.0" text-anchor="middle" class="ecol-7-water-cycle-bd">대기(수증기)</text>
+  <text x="370.0" y="78.0" text-anchor="middle" class="ecol-7-water-cycle-lb">12.9   ·   체류 시간 약 10일</text>
+  <line x1="240.0" y1="128.0" x2="410.0" y2="128.0" style="fill:none;stroke:var(--fig-teal);stroke-width:2.6" marker-end="url(#ecol-7-water-cycle-ah-teal)"/>
+  <text x="325.0" y="120.0" text-anchor="middle" class="ecol-7-water-cycle-bd">대기 수송 40</text>
+  <rect x="30.0" y="300.0" width="210.0" height="120.0" rx="6" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:2.2"/>
+  <text x="135.0" y="322.0" text-anchor="middle" class="ecol-7-water-cycle-bd">바다</text>
+  <text x="135.0" y="341.0" text-anchor="middle" class="ecol-7-water-cycle-lb">1338000</text>
+  <text x="135.0" y="358.0" text-anchor="middle" class="ecol-7-water-cycle-sm">체류 시간 약 3000년</text>
+  <rect x="330.0" y="170.0" width="360.0" height="258.0" rx="6" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1.4"/>
+  <text x="510.0" y="192.0" text-anchor="middle" class="ecol-7-water-cycle-bd">육지의 저장고</text>
+  <rect x="344.0" y="204.0" width="332.0" height="34.0" rx="4" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <text x="356.0" y="227.0" class="ecol-7-water-cycle-lb">빙하·만년설</text>
+  <text x="500.0" y="227.0" text-anchor="end" class="ecol-7-water-cycle-bd">24000</text>
+  <text x="668.0" y="227.0" text-anchor="end" class="ecol-7-water-cycle-sm">약 1만 년</text>
+  <rect x="344.0" y="246.0" width="332.0" height="34.0" rx="4" style="fill:var(--fig-panel);stroke:var(--fig-green);stroke-width:1.4"/>
+  <text x="356.0" y="269.0" class="ecol-7-water-cycle-lb">지하수</text>
+  <text x="500.0" y="269.0" text-anchor="end" class="ecol-7-water-cycle-bd">23400</text>
+  <text x="668.0" y="269.0" text-anchor="end" class="ecol-7-water-cycle-sm">수백~수만 년</text>
+  <rect x="344.0" y="288.0" width="332.0" height="34.0" rx="4" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <text x="356.0" y="311.0" class="ecol-7-water-cycle-lb">호수</text>
+  <text x="500.0" y="311.0" text-anchor="end" class="ecol-7-water-cycle-bd">176</text>
+  <rect x="344.0" y="330.0" width="332.0" height="34.0" rx="4" style="fill:var(--fig-panel);stroke:var(--fig-green);stroke-width:1.4"/>
+  <text x="356.0" y="353.0" class="ecol-7-water-cycle-lb">토양 수분</text>
+  <text x="500.0" y="353.0" text-anchor="end" class="ecol-7-water-cycle-bd">16.5</text>
+  <text x="668.0" y="353.0" text-anchor="end" class="ecol-7-water-cycle-sm">약 3개월</text>
+  <rect x="344.0" y="372.0" width="332.0" height="34.0" rx="4" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <text x="356.0" y="395.0" class="ecol-7-water-cycle-lb">하천</text>
+  <text x="500.0" y="395.0" text-anchor="end" class="ecol-7-water-cycle-bd">2.1</text>
+  <text x="668.0" y="395.0" text-anchor="end" class="ecol-7-water-cycle-sm">약 3주</text>
+  <line x1="80.0" y1="296.0" x2="80.0" y2="102.0" style="fill:none;stroke:var(--fig-blue);stroke-width:2.8" marker-end="url(#ecol-7-water-cycle-ah-blue)"/>
+  <text x="88.0" y="150.0" class="ecol-7-water-cycle-lb">해양 증발 413</text>
+  <line x1="200.0" y1="102.0" x2="200.0" y2="296.0" style="fill:none;stroke:var(--fig-violet);stroke-width:2.8" marker-end="url(#ecol-7-water-cycle-ah-violet)"/>
+  <text x="208.0" y="200.0" class="ecol-7-water-cycle-lb">해양 강수 373</text>
+  <line x1="460.0" y1="102.0" x2="460.0" y2="166.0" style="fill:none;stroke:var(--fig-violet);stroke-width:2.8" marker-end="url(#ecol-7-water-cycle-ah-violet)"/>
+  <text x="468.0" y="128.0" class="ecol-7-water-cycle-lb">육상 강수 113</text>
+  <line x1="640.0" y1="166.0" x2="640.0" y2="102.0" style="fill:none;stroke:var(--fig-blue);stroke-width:2.8" marker-end="url(#ecol-7-water-cycle-ah-blue)"/>
+  <text x="632.0" y="150.0" text-anchor="end" class="ecol-7-water-cycle-lb">육상 증발산 73</text>
+  <path d="M 328 404 H 246" style="fill:none;stroke:var(--fig-teal);stroke-width:2.6" marker-end="url(#ecol-7-water-cycle-ah-teal)"/>
+  <text x="288.0" y="396.0" text-anchor="middle" class="ecol-7-water-cycle-lb">하천 40</text>
+  <text x="30.0" y="450.0" class="ecol-7-water-cycle-lb">수지: 바다에서 413 = 373 + 40, 육지에서 113 = 73 + 40.</text>
+  <text x="30.0" y="470.0" class="ecol-7-water-cycle-sm">단위는 10³ km³(저장고)와 10³ km³/yr(유량)이다. 체류 시간은 저장고를 주요 유출량으로 나눈 값이다.</text>
+  <text x="30.0" y="490.0" class="ecol-7-water-cycle-sm">빙하는 축적량, 지하수는 함양량을 기준으로 한 어림이다. 상자의 크기는 저장량에 비례하지 않는다.</text>
+</svg>

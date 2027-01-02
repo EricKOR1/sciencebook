@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 386" role="img" aria-labelledby="t-micro-2-vessel-cuts d-micro-2-vessel-cuts">
+  <title id="t-micro-2-vessel-cuts">그림 미생물학 2-1 원통 벽의 응력을 얻는 두 가지 자르기</title>
+  <desc id="d-micro-2-vessel-cuts">반지름 R, 벽 두께 t 인 원통을 두 방향으로 자른 힘의 평형. 왼쪽: 축을 지나는 면으로 자르면 투영 면적 2Rℓ 에 걸린 압력을 두 벽 단면 2tℓ 의 원주 방향 응력이 버텨 PR/t 가 된다. 오른쪽: 축에 수직으로 자르면 마개 면적에 걸린 압력을 고리 모양 벽 단면 2πRt 의 축 방향 응력이 버텨 PR/2t 가 된다.</desc>
+  <style>.micro-2-vessel-cuts-t{font-size:15px;fill:var(--fig-ink);font-weight:400} .micro-2-vessel-cuts-s{font-size:14px;fill:var(--fig-muted);font-weight:400} .micro-2-vessel-cuts-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .micro-2-vessel-cuts-h{font-size:16px;fill:var(--fig-ink);font-weight:700} </style>
+  <text x="180" y="28" text-anchor="middle" class="micro-2-vessel-cuts-h">축을 지나는 면으로 자를 때</text>
+  <text x="180" y="49" text-anchor="middle" class="micro-2-vessel-cuts-s">(축 방향에서 본 위쪽 반)</text>
+  <path d="M 90 190 A 90 90 0 0 1 270 190 Z" style="fill:var(--fig-soft-blue);stroke:none;stroke-width:1.8"/>
+  <path d="M 78 190 A 102 102 0 0 1 282 190 L 270 190 A 90 90 0 0 0 90 190 Z" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.6"/>
+  <line x1="90.0" y1="190.0" x2="270.0" y2="190.0" style="stroke:var(--fig-muted);stroke-width:1.3;stroke-dasharray:5 4"/>
+  <line x1="114.0" y1="232.0" x2="114.0" y2="202.0" style="stroke:var(--fig-blue);stroke-width:2.2"/><polygon points="114.0,194.0 118.0,202.0 110.0,202.0" style="fill:var(--fig-blue);stroke:none"/>
+  <line x1="147.0" y1="232.0" x2="147.0" y2="202.0" style="stroke:var(--fig-blue);stroke-width:2.2"/><polygon points="147.0,194.0 151.0,202.0 143.0,202.0" style="fill:var(--fig-blue);stroke:none"/>
+  <line x1="180.0" y1="232.0" x2="180.0" y2="202.0" style="stroke:var(--fig-blue);stroke-width:2.2"/><polygon points="180.0,194.0 184.0,202.0 176.0,202.0" style="fill:var(--fig-blue);stroke:none"/>
+  <line x1="213.0" y1="232.0" x2="213.0" y2="202.0" style="stroke:var(--fig-blue);stroke-width:2.2"/><polygon points="213.0,194.0 217.0,202.0 209.0,202.0" style="fill:var(--fig-blue);stroke:none"/>
+  <line x1="246.0" y1="232.0" x2="246.0" y2="202.0" style="stroke:var(--fig-blue);stroke-width:2.2"/><polygon points="246.0,194.0 250.0,202.0 242.0,202.0" style="fill:var(--fig-blue);stroke:none"/>
+  <line x1="84.0" y1="192.0" x2="84.0" y2="232.0" style="stroke:var(--fig-red);stroke-width:3"/><polygon points="84.0,242.0 79.0,232.0 89.0,232.0" style="fill:var(--fig-red);stroke:none"/>
+  <line x1="276.0" y1="192.0" x2="276.0" y2="232.0" style="stroke:var(--fig-red);stroke-width:3"/><polygon points="276.0,242.0 271.0,232.0 281.0,232.0" style="fill:var(--fig-red);stroke:none"/>
+  <line x1="180.0" y1="190.0" x2="113.6" y2="129.2" style="stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="158" y="152" text-anchor="middle" class="micro-2-vessel-cuts-b"><tspan style="font-style:italic">R</tspan></text>
+  <text x="180" y="252" text-anchor="middle" class="micro-2-vessel-cuts-t" style="fill:var(--fig-blue)">압력 <tspan style="font-style:italic">P</tspan></text>
+  <text x="294" y="234" text-anchor="start" class="micro-2-vessel-cuts-b" style="fill:var(--fig-red)"><tspan style="font-style:italic">σ</tspan><tspan dy="4" style="font-size:11px">θ</tspan><tspan dy="-4">&#8203;</tspan></text>
+  <text x="66" y="234" text-anchor="end" class="micro-2-vessel-cuts-b" style="fill:var(--fig-red)"><tspan style="font-style:italic">σ</tspan><tspan dy="4" style="font-size:11px">θ</tspan><tspan dy="-4">&#8203;</tspan></text>
+  <line x1="273.0" y1="108.0" x2="249.5" y2="121.0" style="stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="276.8" y="111.2" text-anchor="start" class="micro-2-vessel-cuts-t">벽 두께 <tspan style="font-style:italic">t</tspan></text>
+  <text x="180" y="290" text-anchor="middle" class="micro-2-vessel-cuts-t">압력의 힘 <tspan style="font-style:italic">P</tspan>·2<tspan style="font-style:italic">Rℓ</tspan></text>
+  <text x="180" y="313" text-anchor="middle" class="micro-2-vessel-cuts-t">벽이 버티는 힘 <tspan style="font-style:italic">σ</tspan><tspan dy="4" style="font-size:11px">θ</tspan><tspan dy="-4">&#8203;</tspan> · 2<tspan style="font-style:italic">tℓ</tspan></text>
+  <text x="180" y="342" text-anchor="middle" class="micro-2-vessel-cuts-h"><tspan style="font-style:italic">σ</tspan><tspan dy="4" style="font-size:11px">θ</tspan><tspan dy="-4">&#8203;</tspan> = <tspan style="font-style:italic">PR</tspan>/<tspan style="font-style:italic">t</tspan></text>
+  <line x1="360.0" y1="20.0" x2="360.0" y2="345.0" style="stroke:var(--fig-line);stroke-width:1.2"/>
+  <text x="545" y="28" text-anchor="middle" class="micro-2-vessel-cuts-h">축에 수직으로 자를 때</text>
+  <text x="545" y="49" text-anchor="middle" class="micro-2-vessel-cuts-s">(옆에서 본 왼쪽 토막)</text>
+  <path d="M 560 88 L 500 88 A 62 62 0 0 0 500 212 L 560 212 Z" style="fill:var(--fig-soft-blue);stroke:none;stroke-width:1.8"/>
+  <path d="M 560 76 L 500 76 A 74 74 0 0 0 500 224 L 560 224 L 560 212 L 500 212 A 62 62 0 0 1 500 88 L 560 88 Z" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.6"/>
+  <line x1="560.0" y1="88.0" x2="560.0" y2="212.0" style="stroke:var(--fig-muted);stroke-width:1.3;stroke-dasharray:5 4"/>
+  <line x1="602.0" y1="108.0" x2="572.0" y2="108.0" style="stroke:var(--fig-blue);stroke-width:2.2"/><polygon points="564.0,108.0 572.0,104.0 572.0,112.0" style="fill:var(--fig-blue);stroke:none"/>
+  <line x1="602.0" y1="129.0" x2="572.0" y2="129.0" style="stroke:var(--fig-blue);stroke-width:2.2"/><polygon points="564.0,129.0 572.0,125.0 572.0,133.0" style="fill:var(--fig-blue);stroke:none"/>
+  <line x1="602.0" y1="150.0" x2="572.0" y2="150.0" style="stroke:var(--fig-blue);stroke-width:2.2"/><polygon points="564.0,150.0 572.0,146.0 572.0,154.0" style="fill:var(--fig-blue);stroke:none"/>
+  <line x1="602.0" y1="171.0" x2="572.0" y2="171.0" style="stroke:var(--fig-blue);stroke-width:2.2"/><polygon points="564.0,171.0 572.0,167.0 572.0,175.0" style="fill:var(--fig-blue);stroke:none"/>
+  <line x1="602.0" y1="192.0" x2="572.0" y2="192.0" style="stroke:var(--fig-blue);stroke-width:2.2"/><polygon points="564.0,192.0 572.0,188.0 572.0,196.0" style="fill:var(--fig-blue);stroke:none"/>
+  <line x1="562.0" y1="82.0" x2="602.0" y2="82.0" style="stroke:var(--fig-red);stroke-width:3"/><polygon points="612.0,82.0 602.0,87.0 602.0,77.0" style="fill:var(--fig-red);stroke:none"/>
+  <line x1="562.0" y1="218.0" x2="602.0" y2="218.0" style="stroke:var(--fig-red);stroke-width:3"/><polygon points="612.0,218.0 602.0,223.0 602.0,213.0" style="fill:var(--fig-red);stroke:none"/>
+  <text x="610" y="155" text-anchor="start" class="micro-2-vessel-cuts-t" style="fill:var(--fig-blue)">압력 <tspan style="font-style:italic">P</tspan></text>
+  <text x="620" y="87" text-anchor="start" class="micro-2-vessel-cuts-b" style="fill:var(--fig-red)"><tspan style="font-style:italic">σ</tspan><tspan dy="4" style="font-size:11px">z</tspan><tspan dy="-4">&#8203;</tspan></text>
+  <text x="620" y="223" text-anchor="start" class="micro-2-vessel-cuts-b" style="fill:var(--fig-red)"><tspan style="font-style:italic">σ</tspan><tspan dy="4" style="font-size:11px">z</tspan><tspan dy="-4">&#8203;</tspan></text>
+  <line x1="490.0" y1="150.0" x2="490.0" y2="88.0" style="stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="502" y="124" text-anchor="middle" class="micro-2-vessel-cuts-b"><tspan style="font-style:italic">R</tspan></text>
+  <line x1="408.0" y1="150.0" x2="538.0" y2="150.0" style="stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:8 3 2 3"/>
+  <text x="404" y="155" text-anchor="end" class="micro-2-vessel-cuts-s">축</text>
+  <text x="545" y="290" text-anchor="middle" class="micro-2-vessel-cuts-t">압력의 힘 <tspan style="font-style:italic">P</tspan> · π<tspan style="font-style:italic">R</tspan>²</text>
+  <text x="545" y="313" text-anchor="middle" class="micro-2-vessel-cuts-t">벽이 버티는 힘 <tspan style="font-style:italic">σ</tspan><tspan dy="4" style="font-size:11px">z</tspan><tspan dy="-4">&#8203;</tspan> · 2π<tspan style="font-style:italic">Rt</tspan></text>
+  <text x="545" y="342" text-anchor="middle" class="micro-2-vessel-cuts-h"><tspan style="font-style:italic">σ</tspan><tspan dy="4" style="font-size:11px">z</tspan><tspan dy="-4">&#8203;</tspan> = <tspan style="font-style:italic">PR</tspan>/2<tspan style="font-style:italic">t</tspan></text>
+  <text x="360" y="372" text-anchor="middle" class="micro-2-vessel-cuts-s">모식도. 벽 두께는 실제 비율보다 크게 그렸다.</text>
+</svg>

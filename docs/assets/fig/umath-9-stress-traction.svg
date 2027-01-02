@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="t-umath-9-stress-traction d-umath-9-stress-traction">
+  <title id="t-umath-9-stress-traction">그림 수학 도구 9-13 변형력 텐서의 성분과 기울어진 면의 견인력</title>
+  <desc id="d-umath-9-stress-traction">왼쪽: 연속체 속 작은 정육면체 조각의 법선이 +x, +y, +z인 세 면에 작용하는 변형력 성분. σᵢⱼ의 j는 면의 법선 방향, i는 힘의 방향이며, 대각 성분(빨강)은 면에 수직, 비대각 성분(파랑)은 면을 따라 작용한다. 오른쪽: 법선이 n̂인 기울어진 면에 작용하는 견인력 t = σn̂을 법선 성분 σₙ = t·n̂과 면을 따르는 전단 성분 τ로 나눈다.</desc>
+  <style>.u9stress-traction-t{font-size:15px;fill:var(--fig-ink)} .u9stress-traction-s{font-size:15px;fill:var(--fig-muted)} .u9stress-traction-b{font-size:15.5px;fill:var(--fig-ink);font-weight:600} .u9stress-traction-i{font-style:italic} .u9stress-traction-h{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round} </style>
+  <path d="M97.4 288.7 L231.8 329.2 L231.8 175.5 L97.4 134.9 Z" style="fill:var(--fig-soft-amber);fill-opacity:0.6;stroke:none"/>
+  <path d="M332.6 275.1 L231.8 329.2 L231.8 175.5 L332.6 121.3 Z" style="fill:var(--fig-soft-amber);fill-opacity:0.6;stroke:none"/>
+  <path d="M198.2 80.8 L97.4 134.9 L231.8 175.5 L332.6 121.3 Z" style="fill:var(--fig-soft-amber);fill-opacity:0.6;stroke:none"/>
+  <line x1="198.2" y1="80.8" x2="332.6" y2="121.3" style="stroke:var(--fig-amber);stroke-width:1.4"/>
+  <line x1="198.2" y1="80.8" x2="97.4" y2="134.9" style="stroke:var(--fig-amber);stroke-width:1.4"/>
+  <line x1="332.6" y1="275.1" x2="332.6" y2="121.3" style="stroke:var(--fig-amber);stroke-width:1.4"/>
+  <line x1="332.6" y1="275.1" x2="231.8" y2="329.2" style="stroke:var(--fig-amber);stroke-width:1.4"/>
+  <line x1="332.6" y1="121.3" x2="231.8" y2="175.5" style="stroke:var(--fig-amber);stroke-width:1.4"/>
+  <line x1="97.4" y1="288.7" x2="97.4" y2="134.9" style="stroke:var(--fig-amber);stroke-width:1.4"/>
+  <line x1="97.4" y1="288.7" x2="231.8" y2="329.2" style="stroke:var(--fig-amber);stroke-width:1.4"/>
+  <line x1="97.4" y1="134.9" x2="231.8" y2="175.5" style="stroke:var(--fig-amber);stroke-width:1.4"/>
+  <line x1="231.8" y1="329.2" x2="231.8" y2="175.5" style="stroke:var(--fig-amber);stroke-width:1.4"/>
+  <line x1="164.6" y1="232.1" x2="123.8" y2="254" style="stroke:var(--fig-red);stroke-width:2.4;fill:none"/>
+  <path d="M116.7 257.8 L123.1 250.1 L126.7 256.6 Z" style="fill:var(--fig-red);stroke:none"/>
+  <text x="103.5" y="269.9" class="u9stress-traction-b u9stress-traction-h" text-anchor="middle" style="fill:var(--fig-red)">σ<tspan dy="4" style="font-size:11px">11</tspan><tspan dy="-4"> </tspan></text>
+  <line x1="164.6" y1="232.1" x2="190.5" y2="239.9" style="stroke:var(--fig-blue);stroke-width:2.4;fill:none"/>
+  <path d="M198.2 242.2 L188.2 243.1 L190.4 236 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <text x="212.6" y="251.6" class="u9stress-traction-b u9stress-traction-h" text-anchor="middle" style="fill:var(--fig-blue)">σ<tspan dy="4" style="font-size:11px">21</tspan><tspan dy="-4"> </tspan></text>
+  <line x1="164.6" y1="232.1" x2="164.6" y2="201.6" style="stroke:var(--fig-blue);stroke-width:2.4;fill:none"/>
+  <path d="M164.6 193.6 L168.3 202.9 L160.9 202.9 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <text x="164.6" y="183.6" class="u9stress-traction-b u9stress-traction-h" text-anchor="middle" style="fill:var(--fig-blue)">σ<tspan dy="4" style="font-size:11px">31</tspan><tspan dy="-4"> </tspan></text>
+  <circle cx="164.6" cy="232.1" r="3.2" style="fill:var(--fig-ink);stroke:none"/>
+  <line x1="282.2" y1="225.3" x2="264" y2="235" style="stroke:var(--fig-blue);stroke-width:2.4;fill:none"/>
+  <path d="M257 238.8 L263.4 231.2 L266.9 237.7 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <text x="243.8" y="250.9" class="u9stress-traction-b u9stress-traction-h" text-anchor="middle" style="fill:var(--fig-blue)">σ<tspan dy="4" style="font-size:11px">12</tspan><tspan dy="-4"> </tspan></text>
+  <line x1="282.2" y1="225.3" x2="338.4" y2="242.3" style="stroke:var(--fig-red);stroke-width:2.4;fill:none"/>
+  <path d="M346 244.6 L336.1 245.4 L338.2 238.3 Z" style="fill:var(--fig-red);stroke:none"/>
+  <text x="360.4" y="253.9" class="u9stress-traction-b u9stress-traction-h" text-anchor="middle" style="fill:var(--fig-red)">σ<tspan dy="4" style="font-size:11px">22</tspan><tspan dy="-4"> </tspan></text>
+  <line x1="282.2" y1="225.3" x2="282.2" y2="194.9" style="stroke:var(--fig-blue);stroke-width:2.4;fill:none"/>
+  <path d="M282.2 186.9 L285.9 196.1 L278.5 196.1 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <text x="282.2" y="176.9" class="u9stress-traction-b u9stress-traction-h" text-anchor="middle" style="fill:var(--fig-blue)">σ<tspan dy="4" style="font-size:11px">32</tspan><tspan dy="-4"> </tspan></text>
+  <circle cx="282.2" cy="225.3" r="3.2" style="fill:var(--fig-ink);stroke:none"/>
+  <line x1="215" y1="128.1" x2="196.8" y2="137.9" style="stroke:var(--fig-blue);stroke-width:2.4;fill:none"/>
+  <path d="M189.8 141.6 L196.2 134 L199.7 140.5 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <text x="176.6" y="153.7" class="u9stress-traction-b u9stress-traction-h" text-anchor="middle" style="fill:var(--fig-blue)">σ<tspan dy="4" style="font-size:11px">13</tspan><tspan dy="-4"> </tspan></text>
+  <line x1="215" y1="128.1" x2="240.9" y2="135.9" style="stroke:var(--fig-blue);stroke-width:2.4;fill:none"/>
+  <path d="M248.6 138.3 L238.6 139.1 L240.8 132 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <text x="263" y="147.6" class="u9stress-traction-b u9stress-traction-h" text-anchor="middle" style="fill:var(--fig-blue)">σ<tspan dy="4" style="font-size:11px">23</tspan><tspan dy="-4"> </tspan></text>
+  <line x1="215" y1="128.1" x2="215" y2="63.1" style="stroke:var(--fig-red);stroke-width:2.4;fill:none"/>
+  <path d="M215 55.1 L218.7 64.4 L211.3 64.4 Z" style="fill:var(--fig-red);stroke:none"/>
+  <text x="215" y="45.1" class="u9stress-traction-b u9stress-traction-h" text-anchor="middle" style="fill:var(--fig-red)">σ<tspan dy="4" style="font-size:11px">33</tspan><tspan dy="-4"> </tspan></text>
+  <circle cx="215" cy="128.1" r="3.2" style="fill:var(--fig-ink);stroke:none"/>
+  <line x1="55" y1="345" x2="29.7" y2="358.6" style="stroke:var(--fig-muted);stroke-width:1.3;fill:none"/>
+  <path d="M24.8 361.2 L29.3 355.9 L31.7 360.5 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <text x="14.2" y="370.9" class="u9stress-traction-s u9stress-traction-i" text-anchor="middle">x</text>
+  <line x1="55" y1="345" x2="90" y2="355.6" style="stroke:var(--fig-muted);stroke-width:1.3;fill:none"/>
+  <path d="M95.3 357.2 L88.3 357.8 L89.8 352.8 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <text x="109.4" y="365.4" class="u9stress-traction-s u9stress-traction-i" text-anchor="middle">y</text>
+  <line x1="55" y1="345" x2="55" y2="304.5" style="stroke:var(--fig-muted);stroke-width:1.3;fill:none"/>
+  <path d="M55 298.9 L57.6 305.4 L52.4 305.4 Z" style="fill:var(--fig-muted);stroke:none"/>
+  <text x="55" y="286.7" class="u9stress-traction-s u9stress-traction-i" text-anchor="middle">z</text>
+  <text x="200" y="400" class="u9stress-traction-s" text-anchor="middle">σᵢⱼ: 법선이 j 방향인 면에 작용하는 힘의 i 성분</text>
+  <path d="M420 330 L640 330 L420 170.5 Z" style="fill:var(--fig-soft-amber);fill-opacity:0.6;stroke:var(--fig-amber);stroke-width:1.4"/>
+  <line x1="640" y1="330" x2="420" y2="170.5" style="stroke:var(--fig-ink);stroke-width:3"/>
+  <circle cx="489.9" cy="221.2" r="2.5" style="fill:var(--fig-ink);stroke:none"/>
+  <line x1="489.9" y1="221.2" x2="524.4" y2="173.6" style="stroke:var(--fig-ink);stroke-width:2;fill:none"/>
+  <path d="M528.7 167.8 L526.5 176.5 L521.1 172.6 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <text x="535.7" y="171.8" class="u9stress-traction-b" style="font-size:16px">n̂</text>
+  <line x1="530" y1="250.2" x2="590.6" y2="166.7" style="stroke:var(--fig-red);stroke-width:2.4;fill:none"/>
+  <path d="M595.2 160.3 L592.8 170 L586.8 165.6 Z" style="fill:var(--fig-red);stroke:none"/>
+  <line x1="595.2" y1="160.3" x2="660.8" y2="207.8" style="stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:3 3"/>
+  <line x1="595.5" y1="297.8" x2="660.8" y2="207.8" style="stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:3 3"/>
+  <line x1="530" y1="250.2" x2="589" y2="293.1" style="stroke:var(--fig-blue);stroke-width:2.6;fill:none"/>
+  <path d="M595.5 297.8 L585.8 295.3 L590.2 289.3 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <line x1="530" y1="250.2" x2="651.6" y2="210.7" style="stroke:var(--fig-violet);stroke-width:3.2;fill:none"/>
+  <path d="M660.8 207.8 L651.5 215.4 L648.8 207 Z" style="fill:var(--fig-violet);stroke:none"/>
+  <text x="656.8" y="231.8" class="u9stress-traction-b u9stress-traction-h" text-anchor="middle" style="fill:var(--fig-violet)">t = σn̂</text>
+  <text x="603.2" y="154.3" class="u9stress-traction-b u9stress-traction-h" style="fill:var(--fig-red)">σₙ = t·n̂</text>
+  <text x="605.5" y="311.8" class="u9stress-traction-b u9stress-traction-h" style="fill:var(--fig-blue);font-size:17px">τ</text>
+  <circle cx="530" cy="250.2" r="3.5" style="fill:var(--fig-ink);stroke:none"/>
+  <text x="434.5" y="175.7" class="u9stress-traction-s u9stress-traction-h">기울어진 면</text>
+  <text x="560" y="388" class="u9stress-traction-s" text-anchor="middle">σₙ: 면에 수직(누르거나 당김)</text>
+  <text x="560" y="410" class="u9stress-traction-s" text-anchor="middle">τ: 면을 따라 미끄러뜨림</text>
+</svg>

@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="t-emag-9-dipole-radiation-fields d-emag-9-dipole-radiation-fields">
+  <title id="t-emag-9-dipole-radiation-fields">그림 전자기학 9-9 전기 쌍극자 복사의 좌표와 장</title>
+  <desc id="d-emag-9-dipole-radiation-fields">z 축을 따라 놓인 짧은 쌍극자(+q, −q 공과 도선, 길이 d)와 거리 r, 극각 θ 의 관측점. 관측점에서 r̂ 는 바깥, θ̂ 는 θ 가 커지는 쪽, φ̂ 는 지면에서 나오는 쪽(⊙)이다. 복사장의 E 는 θ̂ 축 위, B 는 φ̂ 축 위에 있다(화살표는 지연 시각에 p̈ 가 +z 를 향하는 순간으로, 이때 E 는 +θ̂, B 는 +φ̂). 포인팅 벡터 S = E × B/μ₀ 는 r̂ 방향(바깥)이다. 근사 조건은 d ≪ λ ≪ r.</desc>
+  <style>
+    .e9dr-ax{stroke:var(--fig-ink);stroke-width:1.4;fill:none}
+    .e9dr-grid{stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:3 4;fill:none}
+    .e9dr-t{font-size:15px;fill:var(--fig-ink)}
+    .e9dr-s{font-size:15px;fill:var(--fig-muted)}
+    .e9dr-b{font-size:15px;fill:var(--fig-ink);font-weight:700}
+    .e9dr-tk{stroke:var(--fig-ink);stroke-width:1.2}
+    .e9dr-ink{stroke:var(--fig-ink);stroke-width:2.2;fill:none}
+    .e9dr-inkd{stroke:var(--fig-ink);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9dr-inkth{stroke:var(--fig-ink);stroke-width:1.2;fill:none}
+    .e9dr-fink{fill:var(--fig-ink);stroke:none}
+    .e9dr-tink{font-size:15px;fill:var(--fig-ink)}
+    .e9dr-muted{stroke:var(--fig-muted);stroke-width:2.2;fill:none}
+    .e9dr-mutedd{stroke:var(--fig-muted);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9dr-mutedth{stroke:var(--fig-muted);stroke-width:1.2;fill:none}
+    .e9dr-fmuted{fill:var(--fig-muted);stroke:none}
+    .e9dr-tmuted{font-size:15px;fill:var(--fig-muted)}
+    .e9dr-line{stroke:var(--fig-line);stroke-width:2.2;fill:none}
+    .e9dr-lined{stroke:var(--fig-line);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9dr-lineth{stroke:var(--fig-line);stroke-width:1.2;fill:none}
+    .e9dr-fline{fill:var(--fig-line);stroke:none}
+    .e9dr-tline{font-size:15px;fill:var(--fig-line)}
+    .e9dr-blue{stroke:var(--fig-blue);stroke-width:2.2;fill:none}
+    .e9dr-blued{stroke:var(--fig-blue);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9dr-blueth{stroke:var(--fig-blue);stroke-width:1.2;fill:none}
+    .e9dr-fblue{fill:var(--fig-blue);stroke:none}
+    .e9dr-tblue{font-size:15px;fill:var(--fig-blue)}
+    .e9dr-red{stroke:var(--fig-red);stroke-width:2.2;fill:none}
+    .e9dr-redd{stroke:var(--fig-red);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9dr-redth{stroke:var(--fig-red);stroke-width:1.2;fill:none}
+    .e9dr-fred{fill:var(--fig-red);stroke:none}
+    .e9dr-tred{font-size:15px;fill:var(--fig-red)}
+    .e9dr-green{stroke:var(--fig-green);stroke-width:2.2;fill:none}
+    .e9dr-greend{stroke:var(--fig-green);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9dr-greenth{stroke:var(--fig-green);stroke-width:1.2;fill:none}
+    .e9dr-fgreen{fill:var(--fig-green);stroke:none}
+    .e9dr-tgreen{font-size:15px;fill:var(--fig-green)}
+    .e9dr-amber{stroke:var(--fig-amber);stroke-width:2.2;fill:none}
+    .e9dr-amberd{stroke:var(--fig-amber);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9dr-amberth{stroke:var(--fig-amber);stroke-width:1.2;fill:none}
+    .e9dr-famber{fill:var(--fig-amber);stroke:none}
+    .e9dr-tamber{font-size:15px;fill:var(--fig-amber)}
+    .e9dr-violet{stroke:var(--fig-violet);stroke-width:2.2;fill:none}
+    .e9dr-violetd{stroke:var(--fig-violet);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9dr-violetth{stroke:var(--fig-violet);stroke-width:1.2;fill:none}
+    .e9dr-fviolet{fill:var(--fig-violet);stroke:none}
+    .e9dr-tviolet{font-size:15px;fill:var(--fig-violet)}
+    .e9dr-teal{stroke:var(--fig-teal);stroke-width:2.2;fill:none}
+    .e9dr-teald{stroke:var(--fig-teal);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9dr-tealth{stroke:var(--fig-teal);stroke-width:1.2;fill:none}
+    .e9dr-fteal{fill:var(--fig-teal);stroke:none}
+    .e9dr-tteal{font-size:15px;fill:var(--fig-teal)}
+    .e9dr-accent{stroke:var(--fig-accent);stroke-width:2.2;fill:none}
+    .e9dr-accentd{stroke:var(--fig-accent);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9dr-accentth{stroke:var(--fig-accent);stroke-width:1.2;fill:none}
+    .e9dr-faccent{fill:var(--fig-accent);stroke:none}
+    .e9dr-taccent{font-size:15px;fill:var(--fig-accent)}
+    .e9dr-softblue{fill:var(--fig-soft-blue);stroke:none}
+    .e9dr-softred{fill:var(--fig-soft-red);stroke:none}
+    .e9dr-softgreen{fill:var(--fig-soft-green);stroke:none}
+    .e9dr-softamber{fill:var(--fig-soft-amber);stroke:none}
+    .e9dr-softviolet{fill:var(--fig-soft-violet);stroke:none}
+    .e9dr-softteal{fill:var(--fig-soft-teal);stroke:none}
+    .e9dr-panel{fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1}
+    .e9dr-paper{fill:var(--fig-paper);stroke:none}
+    .e9dr-dash{stroke:var(--fig-muted);stroke-width:1.3;stroke-dasharray:5 4;fill:none}
+    .e9dr-pt{fill:var(--fig-ink);stroke:var(--fig-paper);stroke-width:1.5}
+    .e9dr-tw{font-size:16px;fill:var(--fig-paper);font-weight:700}
+  </style>
+  <line x1="500" y1="390" x2="500" y2="41.2" class="e9dr-ax"/>
+  <path d="M500 34 L503.5 42.3 L496.5 42.3 Z" class="e9dr-fink"/>
+  <text x="510" y="44" class="e9dr-t"><tspan font-style="italic">z</tspan></text>
+  <line x1="500" y1="256" x2="500" y2="324" style="stroke-width:3" class="e9dr-ink"/>
+  <circle cx="500" cy="252" r="11" class="e9dr-fred"/>
+  <text x="500" y="257" text-anchor="middle" class="e9dr-tw">+</text>
+  <circle cx="500" cy="328" r="11" class="e9dr-fblue"/>
+  <text x="500" y="333" text-anchor="middle" class="e9dr-tw">−</text>
+  <text x="518" y="256" class="e9dr-tred">+<tspan font-style="italic">q</tspan></text>
+  <text x="518" y="336" class="e9dr-tblue">−<tspan font-style="italic">q</tspan></text>
+  <line x1="552" y1="308" x2="552" y2="270.4" class="e9dr-ink"/>
+  <path d="M552 264 L555.1 271.4 L548.9 271.4 Z" class="e9dr-fink"/>
+  <text x="560" y="288" class="e9dr-t"><tspan font-weight="700">p</tspan>(<tspan font-style="italic">t</tspan>)</text>
+  <line x1="478" y1="252" x2="478" y2="328" class="e9dr-inkth"/>
+  <text x="472" y="295" text-anchor="end" class="e9dr-t"><tspan font-style="italic">d</tspan></text>
+  <line x1="500" y1="290" x2="318.8" y2="148.4" class="e9dr-dash"/>
+  <text x="417.4" y="239.2" class="e9dr-t"><tspan font-style="italic">r</tspan></text>
+  <path d="M500 220 L491.3 220.5 L482.7 222.2 L474.3 224.9 L468.3 227.6 L462.6 230.8 L455.5 235.9 L450.7 240.4 L444.8 246.9" class="e9dr-amber"/>
+  <text x="463.2" y="218.5" text-anchor="middle" class="e9dr-tamber"><tspan font-style="italic">θ</tspan></text>
+  <circle cx="318.8" cy="148.4" r="5" class="e9dr-fink"/>
+  <line x1="318.8" y1="148.4" x2="269.3" y2="109.7" class="e9dr-ink"/>
+  <path d="M263.6 105.3 L272.3 107.6 L268 113.2 Z" class="e9dr-fink"/>
+  <text x="271.6" y="103.3" class="e9dr-t"><tspan font-weight="700">r</tspan><tspan dx="-7.5" dy="-8" font-size="12" font-weight="700">^</tspan><tspan dy="8">&#8203;</tspan></text>
+  <line x1="318.8" y1="148.4" x2="256.5" y2="228.1" class="e9dr-red"/>
+  <path d="M251 235.1 L253.9 224.5 L260.6 229.7 Z" class="e9dr-fred"/>
+  <text x="261.7" y="211.6" text-anchor="end" class="e9dr-t"><tspan font-weight="700">θ</tspan><tspan dx="-7.5" dy="-8" font-size="12" font-weight="700">^</tspan><tspan dy="8">&#8203;</tspan></text>
+  <text x="261" y="241.1" class="e9dr-tred"><tspan font-weight="700">E</tspan> ∥ <tspan font-weight="700">θ</tspan><tspan dx="-7.5" dy="-8" font-size="12" font-weight="700">^</tspan><tspan dy="8">&#8203;</tspan></text>
+  <circle cx="350.8" cy="107.4" r="11" class="e9dr-blue"/>
+  <circle cx="350.8" cy="107.4" r="3.1" class="e9dr-fblue"/>
+  <text x="366.8" y="112.4" class="e9dr-tblue"><tspan font-weight="700">B</tspan> ∥ <tspan font-weight="700">φ</tspan><tspan dx="-7.5" dy="-8" font-size="12" font-weight="700">^</tspan><tspan dy="8">&#8203;</tspan> (지면 밖)</text>
+  <line x1="246.3" y1="91.8" x2="207.5" y2="61.5" class="e9dr-green"/>
+  <path d="M200.6 56 L211.2 58.9 L205.9 65.7 Z" class="e9dr-fgreen"/>
+  <text x="194.6" y="52" text-anchor="end" class="e9dr-tgreen"><tspan font-weight="700">S</tspan> = <tspan font-weight="700">E</tspan> × <tspan font-weight="700">B</tspan>/<tspan font-style="italic">μ</tspan><tspan font-size="12" dy="4">0</tspan><tspan dy="-4">&#8203;</tspan></text>
+  <text x="20" y="382" class="e9dr-s"><tspan font-weight="700">E</tspan>, <tspan font-weight="700">B</tspan> 화살표는 <tspan font-weight="700">p̈</tspan> 가 +<tspan font-style="italic">z</tspan> 를 향하는 (지연) 순간의 방향</text>
+  <text x="20" y="408" class="e9dr-t">근사 조건: <tspan font-style="italic">d</tspan> ≪ <tspan font-style="italic">λ</tspan> ≪ <tspan font-style="italic">r</tspan>  (거리는 모식적)</text>
+  <text x="560" y="408" class="e9dr-s">관측점은 <tspan font-style="italic">xz</tspan> 평면 위</text>
+</svg>

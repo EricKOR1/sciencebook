@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 410" role="img" aria-labelledby="t-cmech-6-two-frames d-cmech-6-two-frames">
+  <title id="t-cmech-6-two-frames">그림 고전역학 6-3 같은 충돌을 두 기준틀에서 보기 — 충돌 전의 속도·운동량·운동 에너지</title>
+  <desc id="d-cmech-6-two-frames">충돌 전의 두 입자를 실험실 틀과 질량 중심 틀에서 나란히 그렸다. 질량비는 예제 2와 같은 m₁ : m₂ = 3 : 2이다. 실험실 틀에서는 입자 1만 움직이고 질량 중심 C가 속도 V로 나아간다. 질량 중심 틀에서는 C가 정지하고 두 입자가 크기가 같고 방향이 반대인 운동량으로 다가온다. 실험실 틀의 운동 에너지 T₀ 가운데 질량 중심 틀에 있는 몫은 (m₂/M)T₀이고, 나머지 (m₁/M)T₀는 질량 중심의 운동 에너지이다.</desc>
+  <style>
+    .c6-two-frames-t{font-size:15px;fill:var(--fig-ink)}
+    .c6-two-frames-s{font-size:15px;fill:var(--fig-muted)}
+    .c6-two-frames-b{font-size:15px;fill:var(--fig-ink);font-weight:600}
+    .c6-two-frames-nf{fill:none}
+    .c6-two-frames-dash{stroke-dasharray:6 4}
+    .c6-two-frames-dot{stroke-dasharray:2 3}
+    .c6-two-frames-sink{stroke:var(--fig-ink)} .c6-two-frames-fink{fill:var(--fig-ink)}
+    .c6-two-frames-smuted{stroke:var(--fig-muted)} .c6-two-frames-fmuted{fill:var(--fig-muted)}
+    .c6-two-frames-sline{stroke:var(--fig-line)} .c6-two-frames-fline{fill:var(--fig-line)}
+    .c6-two-frames-sblue{stroke:var(--fig-blue)} .c6-two-frames-fblue{fill:var(--fig-blue)}
+    .c6-two-frames-sred{stroke:var(--fig-red)} .c6-two-frames-fred{fill:var(--fig-red)}
+    .c6-two-frames-sgreen{stroke:var(--fig-green)} .c6-two-frames-fgreen{fill:var(--fig-green)}
+    .c6-two-frames-samber{stroke:var(--fig-amber)} .c6-two-frames-famber{fill:var(--fig-amber)}
+    .c6-two-frames-sviolet{stroke:var(--fig-violet)} .c6-two-frames-fviolet{fill:var(--fig-violet)}
+    .c6-two-frames-steal{stroke:var(--fig-teal)} .c6-two-frames-fteal{fill:var(--fig-teal)}
+    .c6-two-frames-qblue{fill:var(--fig-soft-blue)}
+    .c6-two-frames-qred{fill:var(--fig-soft-red)}
+    .c6-two-frames-qgreen{fill:var(--fig-soft-green)}
+    .c6-two-frames-qamber{fill:var(--fig-soft-amber)}
+    .c6-two-frames-qviolet{fill:var(--fig-soft-violet)}
+    .c6-two-frames-qteal{fill:var(--fig-soft-teal)}
+  </style>
+  <text x="170.0" y="32.0" text-anchor="middle" class="c6-two-frames-b">실험실 기준틀</text>
+  <line x1="30.0" y1="100.0" x2="310.0" y2="100.0" class="c6-two-frames-nf c6-two-frames-sline c6-two-frames-dot" style="stroke-width:1"/>
+  <circle cx="70.0" cy="100.0" r="15" class="c6-two-frames-sink c6-two-frames-qblue" style="stroke-width:1.5"/>
+  <circle cx="270.0" cy="100.0" r="12.5" class="c6-two-frames-sink c6-two-frames-qamber" style="stroke-width:1.5"/>
+  <text x="70.0" y="76.0" text-anchor="middle" class="c6-two-frames-b">m₁</text>
+  <text x="270.0" y="76.0" text-anchor="middle" class="c6-two-frames-b">m₂</text>
+  <line x1="145.0" y1="95.0" x2="155.0" y2="105.0" class="c6-two-frames-nf c6-two-frames-sgreen" style="stroke-width:2"/>
+  <line x1="145.0" y1="105.0" x2="155.0" y2="95.0" class="c6-two-frames-nf c6-two-frames-sgreen" style="stroke-width:2"/>
+  <text x="150.0" y="86.0" text-anchor="middle" class="c6-two-frames-b c6-two-frames-fgreen">C(질량 중심)</text>
+  <line x1="70.0" y1="134.0" x2="168.0" y2="134.0" class="c6-two-frames-nf c6-two-frames-sblue" style="stroke-width:2.6"/>
+  <path d="M175.0 134.0 L165.0 137.8 L165.0 130.2 Z" class="c6-two-frames-fblue" style="stroke:none"/>
+  <text x="70.0" y="156.0" text-anchor="start" class="c6-two-frames-b c6-two-frames-fblue"><tspan font-weight="bold">v</tspan>₀</text>
+  <line x1="150.0" y1="158.0" x2="206.0" y2="158.0" class="c6-two-frames-nf c6-two-frames-sgreen" style="stroke-width:2.6"/>
+  <path d="M213.0 158.0 L203.0 161.8 L203.0 154.2 Z" class="c6-two-frames-fgreen" style="stroke:none"/>
+  <text x="221.0" y="163.0" text-anchor="start" class="c6-two-frames-t c6-two-frames-fgreen"><tspan font-weight="bold">V</tspan> = (m₁/M)<tspan font-weight="bold">v</tspan>₀</text>
+  <text x="270.0" y="139.0" text-anchor="middle" class="c6-two-frames-s">정지</text>
+  <text x="30.0" y="222.0" text-anchor="start" class="c6-two-frames-b">운동량</text>
+  <line x1="100.0" y1="244.0" x2="219.0" y2="244.0" class="c6-two-frames-nf c6-two-frames-sblue" style="stroke-width:3.2"/>
+  <path d="M226.0 244.0 L216.0 247.8 L216.0 240.2 Z" class="c6-two-frames-fblue" style="stroke:none"/>
+  <text x="236.0" y="249.0" text-anchor="start" class="c6-two-frames-t">전체 = M<tspan font-weight="bold">V</tspan></text>
+  <text x="30.0" y="296.0" text-anchor="start" class="c6-two-frames-b">운동 에너지</text>
+  <rect x="40.0" y="308.0" width="156.0" height="28.0" class="c6-two-frames-sgreen c6-two-frames-qgreen" style="stroke-width:1.3"/>
+  <text x="118.0" y="327.0" text-anchor="middle" class="c6-two-frames-t">(m₁/M)T₀</text>
+  <rect x="196.0" y="308.0" width="104.0" height="28.0" class="c6-two-frames-sred c6-two-frames-qred" style="stroke-width:1.3"/>
+  <text x="248.0" y="327.0" text-anchor="middle" class="c6-two-frames-t">(m₂/M)T₀</text>
+  <text x="118.0" y="356.0" text-anchor="middle" class="c6-two-frames-t c6-two-frames-fgreen">½MV²</text>
+  <text x="248.0" y="356.0" text-anchor="middle" class="c6-two-frames-t c6-two-frames-fred">T′</text>
+  <text x="530.0" y="32.0" text-anchor="middle" class="c6-two-frames-b">질량 중심 기준틀</text>
+  <line x1="390.0" y1="100.0" x2="670.0" y2="100.0" class="c6-two-frames-nf c6-two-frames-sline c6-two-frames-dot" style="stroke-width:1"/>
+  <circle cx="430.0" cy="100.0" r="15" class="c6-two-frames-sink c6-two-frames-qblue" style="stroke-width:1.5"/>
+  <circle cx="630.0" cy="100.0" r="12.5" class="c6-two-frames-sink c6-two-frames-qamber" style="stroke-width:1.5"/>
+  <text x="430.0" y="76.0" text-anchor="middle" class="c6-two-frames-b">m₁</text>
+  <text x="630.0" y="76.0" text-anchor="middle" class="c6-two-frames-b">m₂</text>
+  <line x1="505.0" y1="95.0" x2="515.0" y2="105.0" class="c6-two-frames-nf c6-two-frames-sgreen" style="stroke-width:2"/>
+  <line x1="505.0" y1="105.0" x2="515.0" y2="95.0" class="c6-two-frames-nf c6-two-frames-sgreen" style="stroke-width:2"/>
+  <text x="510.0" y="86.0" text-anchor="middle" class="c6-two-frames-b c6-two-frames-fgreen">C</text>
+  <line x1="430.0" y1="134.0" x2="465.0" y2="134.0" class="c6-two-frames-nf c6-two-frames-sblue" style="stroke-width:2.6"/>
+  <path d="M472.0 134.0 L462.0 137.8 L462.0 130.2 Z" class="c6-two-frames-fblue" style="stroke:none"/>
+  <text x="430.0" y="156.0" text-anchor="start" class="c6-two-frames-t c6-two-frames-fblue"><tspan font-weight="bold">u</tspan>₁ = (m₂/M)<tspan font-weight="bold">v</tspan>₀</text>
+  <line x1="630.0" y1="134.0" x2="574.0" y2="134.0" class="c6-two-frames-nf c6-two-frames-samber" style="stroke-width:2.6"/>
+  <path d="M567.0 134.0 L577.0 130.2 L577.0 137.8 Z" class="c6-two-frames-famber" style="stroke:none"/>
+  <text x="658.0" y="156.0" text-anchor="end" class="c6-two-frames-t c6-two-frames-famber"><tspan font-weight="bold">u</tspan>₂ = −(m₁/M)<tspan font-weight="bold">v</tspan>₀</text>
+  <text x="390.0" y="222.0" text-anchor="start" class="c6-two-frames-b">운동량</text>
+  <line x1="460.0" y1="244.0" x2="503.4" y2="244.0" class="c6-two-frames-nf c6-two-frames-sblue" style="stroke-width:3.2"/>
+  <path d="M510.4 244.0 L500.4 247.8 L500.4 240.2 Z" class="c6-two-frames-fblue" style="stroke:none"/>
+  <line x1="574.8" y1="244.0" x2="531.4" y2="244.0" class="c6-two-frames-nf c6-two-frames-samber" style="stroke-width:3.2"/>
+  <path d="M524.4 244.0 L534.4 240.2 L534.4 247.8 Z" class="c6-two-frames-famber" style="stroke:none"/>
+  <text x="586.8" y="249.0" text-anchor="start" class="c6-two-frames-t">전체 = 0</text>
+  <text x="390.0" y="296.0" text-anchor="start" class="c6-two-frames-b">운동 에너지</text>
+  <rect x="400.0" y="308" width="156.0" height="28" class="c6-two-frames-nf c6-two-frames-smuted c6-two-frames-dash" style="stroke-width:1"/>
+  <text x="478.0" y="327.0" text-anchor="middle" class="c6-two-frames-s">C가 정지: 0</text>
+  <rect x="556.0" y="308.0" width="104.0" height="28.0" class="c6-two-frames-sred c6-two-frames-qred" style="stroke-width:1.3"/>
+  <text x="608.0" y="327.0" text-anchor="middle" class="c6-two-frames-t">(m₂/M)T₀</text>
+  <text x="608.0" y="356.0" text-anchor="middle" class="c6-two-frames-t c6-two-frames-fred">T′</text>
+  <line x1="360.0" y1="20.0" x2="360.0" y2="366.0" class="c6-two-frames-nf c6-two-frames-sline" style="stroke-width:1"/>
+  <text x="360.0" y="396.0" text-anchor="middle" class="c6-two-frames-s">예제 2와 같은 질량비 m₁ : m₂ = 3 : 2로 그렸다 · 화살표와 막대의 길이는 같은 양끼리 크기에 비례</text>
+</svg>

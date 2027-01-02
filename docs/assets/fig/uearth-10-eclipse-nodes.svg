@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="t-uearth-10-eclipse-nodes d-uearth-10-eclipse-nodes">
+  <title id="t-uearth-10-eclipse-nodes">그림 일반지구과학 10-6 교점선과 식 계절</title>
+  <desc id="d-uearth-10-eclipse-nodes">왼쪽: 위에서 본 지구 공전 궤도. 달 궤도면(백도)과 황도면이 만나는 교점선은 공간에서 거의 같은 방향을 유지하므로, 1년에 두 번(약 173일 간격) 교점선이 태양을 향한다. 오른쪽: 옆에서 본 모습. 교점선이 태양을 향하면 삭의 달이 교점, 곧 황도면 안에 있어 그림자가 지구에 닿고(일식), 교점선이 태양 방향과 직각이면 달이 황도면 위나 아래로 비켜 지나가 식이 일어나지 않는다.</desc>
+  <style>
+    .uearth-10-eclipse-nodes-h{font-size:14px;font-weight:600;fill:var(--fig-ink)}
+    .uearth-10-eclipse-nodes-t{font-size:13px;fill:var(--fig-ink)}
+    .uearth-10-eclipse-nodes-s{font-size:13px;fill:var(--fig-muted)}
+    .uearth-10-eclipse-nodes-n{font-size:12px;fill:var(--fig-muted)}
+  </style>
+  <defs><marker id="uearth-10-eclipse-nodes-ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" style="fill:var(--fig-muted)"/></marker></defs>
+  <text x="196" y="22" text-anchor="middle" class="uearth-10-eclipse-nodes-h">위에서 본 모습</text>
+  <circle cx="196" cy="206" r="128" style="fill:none;stroke:var(--fig-line);stroke-width:1.5"/>
+  <path d="M91.1 279.4 A128 128 0 0 0 122.6 310.9" style="fill:none;stroke:var(--fig-muted);stroke-width:2.5" marker-end="url(#uearth-10-eclipse-nodes-ar)"/>
+  <text x="87.1" y="309.4" text-anchor="middle" class="uearth-10-eclipse-nodes-n">지구 공전</text>
+  <line x1="196" y1="206" x2="68" y2="206" style="stroke:var(--fig-amber);stroke-width:1.2;stroke-dasharray:3 4"/>
+  <line x1="196" y1="206" x2="324" y2="206" style="stroke:var(--fig-amber);stroke-width:1.2;stroke-dasharray:3 4"/>
+  <line x1="196" y1="206" x2="196" y2="78" style="stroke:var(--fig-amber);stroke-width:1.2;stroke-dasharray:3 4"/>
+  <line x1="196" y1="206" x2="196" y2="334" style="stroke:var(--fig-amber);stroke-width:1.2;stroke-dasharray:3 4"/>
+  <circle cx="196" cy="206" r="15" style="fill:var(--fig-amber)"/>
+  <text x="196" y="238" text-anchor="middle" class="uearth-10-eclipse-nodes-t">태양</text>
+  <path d="M38 206 A30 30 0 0 1 98 206" style="fill:none;stroke:var(--fig-violet);stroke-width:2"/>
+  <path d="M38 206 A30 30 0 0 0 98 206" style="fill:none;stroke:var(--fig-violet);stroke-width:2;stroke-dasharray:4 3"/>
+  <line x1="30" y1="206" x2="106" y2="206" style="stroke:var(--fig-ink);stroke-width:1.2"/>
+  <circle cx="38" cy="206" r="3.2" style="fill:var(--fig-ink)"/>
+  <circle cx="98" cy="206" r="3.2" style="fill:var(--fig-ink)"/>
+  <circle cx="68" cy="206" r="8" style="fill:var(--fig-teal);stroke:var(--fig-panel);stroke-width:1.5"/>
+  <circle cx="98.0" cy="206.0" r="5.5" style="fill:var(--fig-ink);stroke:var(--fig-panel);stroke-width:1.2"/>
+  <path d="M294 206 A30 30 0 0 1 354 206" style="fill:none;stroke:var(--fig-violet);stroke-width:2"/>
+  <path d="M294 206 A30 30 0 0 0 354 206" style="fill:none;stroke:var(--fig-violet);stroke-width:2;stroke-dasharray:4 3"/>
+  <line x1="286" y1="206" x2="362" y2="206" style="stroke:var(--fig-ink);stroke-width:1.2"/>
+  <circle cx="294" cy="206" r="3.2" style="fill:var(--fig-ink)"/>
+  <circle cx="354" cy="206" r="3.2" style="fill:var(--fig-ink)"/>
+  <circle cx="324" cy="206" r="8" style="fill:var(--fig-teal);stroke:var(--fig-panel);stroke-width:1.5"/>
+  <circle cx="294.0" cy="206.0" r="5.5" style="fill:var(--fig-ink);stroke:var(--fig-panel);stroke-width:1.2"/>
+  <path d="M166 78 A30 30 0 0 1 226 78" style="fill:none;stroke:var(--fig-violet);stroke-width:2"/>
+  <path d="M166 78 A30 30 0 0 0 226 78" style="fill:none;stroke:var(--fig-violet);stroke-width:2;stroke-dasharray:4 3"/>
+  <line x1="158" y1="78" x2="234" y2="78" style="stroke:var(--fig-ink);stroke-width:1.2"/>
+  <circle cx="166" cy="78" r="3.2" style="fill:var(--fig-ink)"/>
+  <circle cx="226" cy="78" r="3.2" style="fill:var(--fig-ink)"/>
+  <circle cx="196" cy="78" r="8" style="fill:var(--fig-teal);stroke:var(--fig-panel);stroke-width:1.5"/>
+  <circle cx="196.0" cy="108.0" r="5.5" style="fill:var(--fig-ink);stroke:var(--fig-panel);stroke-width:1.2"/>
+  <path d="M166 334 A30 30 0 0 1 226 334" style="fill:none;stroke:var(--fig-violet);stroke-width:2"/>
+  <path d="M166 334 A30 30 0 0 0 226 334" style="fill:none;stroke:var(--fig-violet);stroke-width:2;stroke-dasharray:4 3"/>
+  <line x1="158" y1="334" x2="234" y2="334" style="stroke:var(--fig-ink);stroke-width:1.2"/>
+  <circle cx="166" cy="334" r="3.2" style="fill:var(--fig-ink)"/>
+  <circle cx="226" cy="334" r="3.2" style="fill:var(--fig-ink)"/>
+  <circle cx="196" cy="334" r="8" style="fill:var(--fig-teal);stroke:var(--fig-panel);stroke-width:1.5"/>
+  <circle cx="196.0" cy="304.0" r="5.5" style="fill:var(--fig-ink);stroke:var(--fig-panel);stroke-width:1.2"/>
+  <text x="68" y="258" text-anchor="middle" class="uearth-10-eclipse-nodes-h" style="fill:var(--fig-red)">식 계절</text>
+  <text x="324" y="258" text-anchor="middle" class="uearth-10-eclipse-nodes-h" style="fill:var(--fig-red)">식 계절</text>
+  <text x="324" y="276" text-anchor="middle" class="uearth-10-eclipse-nodes-n">(약 173일 뒤)</text>
+  <text x="240" y="83" class="uearth-10-eclipse-nodes-h" style="fill:var(--fig-green)">식 없음</text>
+  <text x="240" y="339" class="uearth-10-eclipse-nodes-h" style="fill:var(--fig-green)">식 없음</text>
+  <line x1="14" y1="380" x2="40" y2="380" style="stroke:var(--fig-violet);stroke-width:2"/><text x="46" y="384" class="uearth-10-eclipse-nodes-n">백도: 황도면 위</text>
+  <line x1="150" y1="380" x2="176" y2="380" style="stroke:var(--fig-violet);stroke-width:2;stroke-dasharray:4 3"/><text x="182" y="384" class="uearth-10-eclipse-nodes-n">황도면 아래</text>
+  <line x1="14" y1="402" x2="40" y2="402" style="stroke:var(--fig-ink);stroke-width:1.2"/><circle cx="27" cy="402" r="3.2" style="fill:var(--fig-ink)"/><text x="46" y="406" class="uearth-10-eclipse-nodes-n">교점선과 교점</text>
+  <circle cx="160" cy="402" r="5.5" style="fill:var(--fig-ink)"/><text x="172" y="406" class="uearth-10-eclipse-nodes-n">삭일 때의 달</text>
+  <line x1="388" y1="14" x2="388" y2="406" style="stroke:var(--fig-line);stroke-width:1"/>
+  <text x="552" y="22" text-anchor="middle" class="uearth-10-eclipse-nodes-h">옆에서 본 모습(삭일 때)</text>
+  <text x="404" y="68" class="uearth-10-eclipse-nodes-h" style="fill:var(--fig-red)">교점선이 태양을 향할 때</text>
+  <text x="404" y="86" class="uearth-10-eclipse-nodes-n">삭의 달이 교점에 → 그림자가 지구에(일식)</text>
+  <line x1="404" y1="130" x2="706" y2="130" style="stroke:var(--fig-line);stroke-width:1.2;stroke-dasharray:6 4"/>
+  <text x="706" y="186" text-anchor="end" class="uearth-10-eclipse-nodes-n">점선: 황도면</text>
+  <circle cx="420" cy="130" r="16" style="fill:var(--fig-amber)"/>
+  <ellipse cx="640" cy="130" rx="50" ry="9" style="fill:none;stroke:var(--fig-violet);stroke-width:1.8"/>
+  <path d="M590.0 125.0 L700.0 128.5 L700.0 131.5 L590.0 135.0 Z" style="fill:var(--fig-muted);opacity:0.55"/>
+  <circle cx="640" cy="130" r="9" style="fill:var(--fig-teal);stroke:var(--fig-panel);stroke-width:1.5"/>
+  <circle cx="590.0" cy="130.0" r="5.5" style="fill:var(--fig-ink);stroke:var(--fig-panel);stroke-width:1.2"/>
+  <text x="590.0" y="118.0" text-anchor="middle" class="uearth-10-eclipse-nodes-n">달</text>
+  <text x="640" y="156" text-anchor="middle" class="uearth-10-eclipse-nodes-n">지구</text>
+  <text x="404" y="248" class="uearth-10-eclipse-nodes-h" style="fill:var(--fig-green)">교점선이 태양 방향과 직각일 때</text>
+  <text x="404" y="266" class="uearth-10-eclipse-nodes-n">삭의 달이 황도면 위 → 그림자가 비껴감</text>
+  <line x1="404" y1="310" x2="706" y2="310" style="stroke:var(--fig-line);stroke-width:1.2;stroke-dasharray:6 4"/>
+  <text x="706" y="366" text-anchor="end" class="uearth-10-eclipse-nodes-n">점선: 황도면</text>
+  <circle cx="420" cy="310" r="16" style="fill:var(--fig-amber)"/>
+  <line x1="583.6" y1="289.5" x2="696.4" y2="330.5" style="stroke:var(--fig-violet);stroke-width:1.8"/>
+  <path d="M593.0 287.9 L703.0 291.4 L703.0 294.4 L593.0 297.9 Z" style="fill:var(--fig-muted);opacity:0.55"/>
+  <circle cx="640" cy="310" r="9" style="fill:var(--fig-teal);stroke:var(--fig-panel);stroke-width:1.5"/>
+  <circle cx="593.0" cy="292.9" r="5.5" style="fill:var(--fig-ink);stroke:var(--fig-panel);stroke-width:1.2"/>
+  <text x="593.0" y="280.9" text-anchor="middle" class="uearth-10-eclipse-nodes-n">달</text>
+  <text x="640" y="336" text-anchor="middle" class="uearth-10-eclipse-nodes-n">지구</text>
+  <text x="706" y="412" text-anchor="end" class="uearth-10-eclipse-nodes-n">모식도: 기울기(실제 5.1°)와 크기·거리는 과장</text>
+</svg>

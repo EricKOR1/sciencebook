@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" role="img" aria-labelledby="t-qmech-12-teleportation-spacetime d-qmech-12-teleportation-spacetime">
+  <title id="t-qmech-12-teleportation-spacetime">그림 양자역학 12-12 양자 순간 이동의 시공간 도식</title>
+  <desc id="d-qmech-12-teleportation-spacetime">세로축은 시간(위로), 가로축은 공간. 아래 가운데 원천에서 큐비트 2(앨리스 쪽)와 큐비트 3(밥 쪽)이 얽힌 짝 |Φ⁺⟩₂₃ 으로 갈라져 나간다. 앨리스는 큐비트 1(|ψ⟩)과 큐비트 2 에 벨 측정을 하고, 결과 2비트(m₁, m₂)를 빛보다 느린 고전 통신(이중선)으로 밥에게 보낸다. 밥은 도착한 결과에 따라 X 를 먼저, 이어서 Z 를 건다(Z^{m₁}X^{m₂}). 옅은 점선은 벨 측정 사건의 빛원뿔이고, 보정은 그 미래 빛원뿔 안에 있다. 모식도(빛의 속도 c = 1, 45° 선).</desc>
+  <style>
+    .q12tp-sink{fill:none;stroke:var(--fig-ink)}
+    .q12tp-fink{fill:var(--fig-ink);stroke:none}
+    .q12tp-tink{fill:var(--fig-ink)}
+    .q12tp-smuted{fill:none;stroke:var(--fig-muted)}
+    .q12tp-fmuted{fill:var(--fig-muted);stroke:none}
+    .q12tp-tmuted{fill:var(--fig-muted)}
+    .q12tp-sline{fill:none;stroke:var(--fig-line)}
+    .q12tp-fline{fill:var(--fig-line);stroke:none}
+    .q12tp-tline{fill:var(--fig-line)}
+    .q12tp-sblue{fill:none;stroke:var(--fig-blue)}
+    .q12tp-fblue{fill:var(--fig-blue);stroke:none}
+    .q12tp-tblue{fill:var(--fig-blue)}
+    .q12tp-sred{fill:none;stroke:var(--fig-red)}
+    .q12tp-fred{fill:var(--fig-red);stroke:none}
+    .q12tp-tred{fill:var(--fig-red)}
+    .q12tp-sgreen{fill:none;stroke:var(--fig-green)}
+    .q12tp-fgreen{fill:var(--fig-green);stroke:none}
+    .q12tp-tgreen{fill:var(--fig-green)}
+    .q12tp-samber{fill:none;stroke:var(--fig-amber)}
+    .q12tp-famber{fill:var(--fig-amber);stroke:none}
+    .q12tp-tamber{fill:var(--fig-amber)}
+    .q12tp-sviolet{fill:none;stroke:var(--fig-violet)}
+    .q12tp-fviolet{fill:var(--fig-violet);stroke:none}
+    .q12tp-tviolet{fill:var(--fig-violet)}
+    .q12tp-steal{fill:none;stroke:var(--fig-teal)}
+    .q12tp-fteal{fill:var(--fig-teal);stroke:none}
+    .q12tp-tteal{fill:var(--fig-teal)}
+    .q12tp-saccent{fill:none;stroke:var(--fig-accent)}
+    .q12tp-faccent{fill:var(--fig-accent);stroke:none}
+    .q12tp-taccent{fill:var(--fig-accent)}
+    .q12tp-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .q12tp-fsred{fill:var(--fig-soft-red);stroke:none}
+    .q12tp-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .q12tp-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .q12tp-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .q12tp-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .q12tp-fpaper{fill:var(--fig-paper)}
+    .q12tp-fpanel{fill:var(--fig-panel)}
+    .q12tp-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .q12tp-it{font-style:italic}
+    .q12tp-b{font-weight:600}
+  </style>
+  <line x1="254.4" y1="364.7" x2="181.8" y2="292.1" class="q12tp-sline" style="stroke-width:1.3;stroke-dasharray:4 5"/>
+  <line x1="254.4" y1="364.7" x2="567.9" y2="51.2" class="q12tp-sline" style="stroke-width:1.3;stroke-dasharray:4 5"/>
+  <text x="409.5" y="216.2" class="q12tp-tmuted q12tp-halo" style="font-size:13px" text-anchor="middle">빛원뿔</text>
+  <line x1="60.0" y1="510.0" x2="60.0" y2="48.0" class="q12tp-sink" style="stroke-width:1.3"/>
+  <polygon points="60.0,40.0 64.2,49.0 55.8,49.0" class="q12tp-fink"/>
+  <text x="66.0" y="46.0" class="q12tp-tink" style="font-size:14px" text-anchor="start">시간</text>
+  <line x1="60.0" y1="510.0" x2="682.0" y2="510.0" class="q12tp-sink" style="stroke-width:1.3"/>
+  <polygon points="690.0,510.0 681.0,514.2 681.0,505.8" class="q12tp-fink"/>
+  <text x="690.0" y="530.0" class="q12tp-tink" style="font-size:14px" text-anchor="end">공간</text>
+  <line x1="246.5" y1="506.6" x2="246.5" y2="364.7" class="q12tp-sblue" style="stroke-width:2.4"/>
+  <text x="238.5" y="473.6" class="q12tp-tblue" style="font-size:14px" text-anchor="end">큐비트 1  |<tspan style="font-style:italic">ψ</tspan>⟩</text>
+  <line x1="360.0" y1="500.0" x2="254.4" y2="353.3" class="q12tp-sviolet" style="stroke-width:2.4"/>
+  <line x1="254.4" y1="353.3" x2="254.4" y2="364.7" class="q12tp-sviolet" style="stroke-width:2.4"/>
+  <line x1="360.0" y1="500.0" x2="465.6" y2="353.3" class="q12tp-sviolet" style="stroke-width:2.4"/>
+  <line x1="465.6" y1="353.3" x2="465.6" y2="47.9" class="q12tp-sviolet" style="stroke-width:2.4"/>
+  <circle cx="360.0" cy="500.0" r="6.0" class="q12tp-famber" style="stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="360.0" y="533.0" class="q12tp-tink" style="font-size:14px" text-anchor="middle">원천  |Φ<tspan dy="-6" style="font-size:10px">+</tspan><tspan dy="6">​</tspan>⟩<tspan dy="4" style="font-size:10px">23</tspan><tspan dy="-4">​</tspan></text>
+  <text x="286.0" y="426.7" class="q12tp-tviolet" style="font-size:14px" text-anchor="end">큐비트 2</text>
+  <text x="434.0" y="426.7" class="q12tp-tviolet" style="font-size:14px" text-anchor="start">큐비트 3</text>
+  <text x="475.6" y="282.2" class="q12tp-tink" style="font-size:14px" text-anchor="start">밥</text>
+  <text x="244.4" y="282.2" class="q12tp-tink" style="font-size:14px" text-anchor="end">앨리스</text>
+  <rect x="154.4" y="349.7" width="90.0" height="30.0" rx="4" class="q12tp-fsred" style="stroke:var(--fig-ink);stroke-width:1.4"/>
+  <text x="199.4" y="370.7" class="q12tp-tink" style="font-size:14px" text-anchor="middle">벨 측정</text>
+  <circle cx="254.4" cy="364.7" r="4.0" class="q12tp-fink" style="stroke:none"/>
+  <line x1="252.6" y1="363.4" x2="456.6" y2="91.4" class="q12tp-sred" style="stroke-width:1.4"/>
+  <line x1="256.2" y1="366.0" x2="460.2" y2="94.0" class="q12tp-sred" style="stroke-width:1.4"/>
+  <line x1="457.2" y1="94.3" x2="460.2" y2="90.3" class="q12tp-sred" style="stroke-width:1.6"/>
+  <polygon points="465.6,83.1 463.6,94.1 455.6,88.1" class="q12tp-fred"/>
+  <text x="343.5" y="204.1" class="q12tp-tred q12tp-halo" style="font-size:14px" text-anchor="middle" transform="rotate(-53.13010235415598 343.5 204.1)">고전 2비트 (<tspan style="font-style:italic">m</tspan><tspan dy="4" style="font-size:10px">1</tspan><tspan dy="-4">​</tspan>, <tspan style="font-style:italic">m</tspan><tspan dy="4" style="font-size:10px">2</tspan><tspan dy="-4">​</tspan>) — 빛보다 느림</text>
+  <rect x="461.6" y="68.1" width="128.0" height="30.0" rx="4" class="q12tp-fsgreen" style="stroke:var(--fig-ink);stroke-width:1.4"/>
+  <text x="525.6" y="89.1" class="q12tp-tink" style="font-size:15px" text-anchor="middle">보정 <tspan style="font-style:italic">Z</tspan><tspan dy="-6" style="font-size:11px"><tspan style="font-style:italic">m</tspan>₁</tspan><tspan dy="6">​</tspan><tspan style="font-style:italic">X</tspan><tspan dy="-6" style="font-size:11px"><tspan style="font-style:italic">m</tspan>₂</tspan><tspan dy="6">​</tspan></text>
+  <text x="525.6" y="113.1" class="q12tp-tmuted" style="font-size:12px" text-anchor="middle">(<tspan style="font-style:italic">X</tspan> 를 먼저)</text>
+  <circle cx="465.6" cy="83.1" r="4.0" class="q12tp-fink" style="stroke:none"/>
+  <text x="475.6" y="62.8" class="q12tp-tblue" style="font-size:16px" text-anchor="start">|<tspan style="font-style:italic">ψ</tspan>⟩</text>
+  <line x1="465.6" y1="79.8" x2="465.6" y2="47.9" class="q12tp-sblue" style="stroke-width:2.6"/>
+</svg>

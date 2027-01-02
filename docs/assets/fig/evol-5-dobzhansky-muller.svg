@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" role="img" aria-labelledby="t-evol-5-dobzhansky-muller d-evol-5-dobzhansky-muller">
+  <title id="t-evol-5-dobzhansky-muller">그림 진화생물학 5-5 도브잔스키–멀러 모형 — 골짜기는 옆길에 있다</title>
+  <desc id="d-evol-5-dobzhansky-muller">두 유전자좌 모형. 조상 aabb 에서 한 계보는 a 를 A 로, 다른 계보는 b 를 B 로 바꾼다. 두 경로 위의 유전형은 모두 정상이고, A 와 B 는 잡종 AaBb 에서 처음 만난다. 아래 띠는 한 유전자좌만으로 설명하려 할 때 반드시 이형접합 단계를 지나야 함을 보인다.</desc>
+  <style>.evol-5-dobzhansky-muller-t{font-size:14px;fill:var(--fig-ink)} .evol-5-dobzhansky-muller-s{font-size:13px;fill:var(--fig-muted)} .evol-5-dobzhansky-muller-b{font-size:14px;fill:var(--fig-ink);font-weight:600} .evol-5-dobzhansky-muller-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .evol-5-dobzhansky-muller-k{font-size:12px;fill:var(--fig-muted)} .evol-5-dobzhansky-muller-nf{fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.8} .evol-5-dobzhansky-muller-bad{fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.8}</style>
+  <defs><marker id="evol-5-dm-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" style="fill:var(--fig-green)"/></marker><marker id="evol-5-dm-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" style="fill:var(--fig-red)"/></marker><marker id="evol-5-dm-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" style="fill:var(--fig-muted)"/></marker></defs>
+  <line x1="175" y1="145" x2="360" y2="215" style="fill:none;stroke:var(--fig-muted);stroke-width:1.3;marker-end:url(#evol-5-dm-m);stroke-dasharray:4 4"/>
+  <line x1="485" y1="292" x2="383" y2="232" style="fill:none;stroke:var(--fig-muted);stroke-width:1.3;marker-end:url(#evol-5-dm-m);stroke-dasharray:4 4"/>
+  <line x1="239" y1="120" x2="481" y2="120" style="fill:none;stroke:var(--fig-red);stroke-width:1.6;marker-end:url(#evol-5-dm-r);stroke-dasharray:5 4"/>
+  <line x1="545" y1="287" x2="545" y2="143" style="fill:none;stroke:var(--fig-red);stroke-width:1.6;marker-end:url(#evol-5-dm-r);stroke-dasharray:5 4"/>
+  <line x1="175" y1="287" x2="175" y2="143" style="fill:none;stroke:var(--fig-green);stroke-width:2.6;marker-end:url(#evol-5-dm-g)"/>
+  <line x1="239" y1="310" x2="481" y2="310" style="fill:none;stroke:var(--fig-green);stroke-width:2.6;marker-end:url(#evol-5-dm-g)"/>
+  <text x="185" y="220" text-anchor="start" class="evol-5-dobzhansky-muller-b">계보 1: a → A</text>
+  <text x="360" y="298" text-anchor="middle" class="evol-5-dobzhansky-muller-b">계보 2: b → B</text>
+  <rect x="111" y="287" width="128" height="46" rx="9" class="evol-5-dobzhansky-muller-nf"/>
+  <text x="175" y="308" text-anchor="middle" class="evol-5-dobzhansky-muller-b">aabb</text>
+  <text x="175" y="325" text-anchor="middle" class="evol-5-dobzhansky-muller-k">조상 — 정상</text>
+  <rect x="111" y="97" width="128" height="46" rx="9" class="evol-5-dobzhansky-muller-nf"/>
+  <text x="175" y="118" text-anchor="middle" class="evol-5-dobzhansky-muller-b">AAbb</text>
+  <text x="175" y="135" text-anchor="middle" class="evol-5-dobzhansky-muller-k">계보 1 — 정상</text>
+  <rect x="481" y="287" width="128" height="46" rx="9" class="evol-5-dobzhansky-muller-nf"/>
+  <text x="545" y="308" text-anchor="middle" class="evol-5-dobzhansky-muller-b">aaBB</text>
+  <text x="545" y="325" text-anchor="middle" class="evol-5-dobzhansky-muller-k">계보 2 — 정상</text>
+  <rect x="481" y="97" width="128" height="46" rx="9" class="evol-5-dobzhansky-muller-bad"/>
+  <text x="545" y="118" text-anchor="middle" class="evol-5-dobzhansky-muller-b">AABB</text>
+  <text x="545" y="135" text-anchor="middle" class="evol-5-dobzhansky-muller-k">불화합 가능</text>
+  <rect x="295" y="200" width="150" height="48" rx="9" class="evol-5-dobzhansky-muller-bad"/>
+  <text x="370" y="222" text-anchor="middle" class="evol-5-dobzhansky-muller-b">AaBb</text>
+  <text x="370" y="239" text-anchor="middle" class="evol-5-dobzhansky-muller-k">잡종 — 불화합 가능</text>
+  <text x="370" y="268" text-anchor="middle" class="evol-5-dobzhansky-muller-b">A 와 B 가 처음 만나는 조합</text>
+  <text x="175" y="72" text-anchor="start" class="evol-5-dobzhansky-muller-t">각 치환은 자기 배경에서 한 번도 불리한 적이 없다</text>
+  <line x1="40" y1="356" x2="680" y2="356" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:4 5"/>
+  <text x="40" y="384" text-anchor="start" class="evol-5-dobzhansky-muller-b">한 유전자좌만으로 설명하려 하면</text>
+  <rect x="241" y="389" width="118" height="42" rx="9" class="evol-5-dobzhansky-muller-nf"/>
+  <text x="300" y="408" text-anchor="middle" class="evol-5-dobzhansky-muller-b">AA</text>
+  <text x="300" y="425" text-anchor="middle" class="evol-5-dobzhansky-muller-k">정상</text>
+  <rect x="381" y="389" width="118" height="42" rx="9" class="evol-5-dobzhansky-muller-bad"/>
+  <text x="440" y="408" text-anchor="middle" class="evol-5-dobzhansky-muller-b">Aa</text>
+  <text x="440" y="425" text-anchor="middle" class="evol-5-dobzhansky-muller-k">불리 — 골짜기</text>
+  <line x1="359" y1="410" x2="377" y2="410" style="fill:none;stroke:var(--fig-muted);stroke-width:1.4;marker-end:url(#evol-5-dm-m)"/>
+  <rect x="521" y="389" width="118" height="42" rx="9" class="evol-5-dobzhansky-muller-nf"/>
+  <text x="580" y="408" text-anchor="middle" class="evol-5-dobzhansky-muller-b">aa</text>
+  <text x="580" y="425" text-anchor="middle" class="evol-5-dobzhansky-muller-k">정상</text>
+  <line x1="499" y1="410" x2="517" y2="410" style="fill:none;stroke:var(--fig-muted);stroke-width:1.4;marker-end:url(#evol-5-dm-m)"/>
+  <text x="40" y="404" text-anchor="start" class="evol-5-dobzhansky-muller-k">중간 단계가 곧 잡종이므로</text>
+  <text x="40" y="419" text-anchor="start" class="evol-5-dobzhansky-muller-k">그 변이는 퍼질 수 없다</text>
+</svg>

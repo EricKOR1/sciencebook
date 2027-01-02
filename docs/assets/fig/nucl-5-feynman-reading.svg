@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" role="img" aria-labelledby="t-nucl-5-feynman-reading d-nucl-5-feynman-reading">
+  <title id="t-nucl-5-feynman-reading">그림 핵·입자물리학 5-7 파인먼 도표 읽기 — 꼭짓점, 전파 인자, 돌려 그린 꼭짓점</title>
+  <desc id="d-nucl-5-feynman-reading">시간은 모두 왼쪽에서 오른쪽으로 흐른다. (가) e⁺e⁻ → μ⁺μ⁻: 전자와 양전자가 소멸해 만든 가상 광자(q² = s)가 뮤온 쌍이 된다. 꼭짓점마다 결합 e, 광자선에 전파 인자 1/q². (나) e⁻μ⁻ → e⁻μ⁻: 두 선이 공간꼴 가상 광자(q² = t &lt; 0)를 주고받는다. (다) 같은 eeγ 꼭짓점을 돌려 그리면 광자 방출, 쌍소멸, 쌍생성이 된다. 아래는 선의 약속이다.</desc>
+  <style>
+    .nucl-5-feynman-reading-sink{fill:none;stroke:var(--fig-ink)}
+    .nucl-5-feynman-reading-fink{fill:var(--fig-ink);stroke:none}
+    .nucl-5-feynman-reading-tink{fill:var(--fig-ink)}
+    .nucl-5-feynman-reading-smuted{fill:none;stroke:var(--fig-muted)}
+    .nucl-5-feynman-reading-fmuted{fill:var(--fig-muted);stroke:none}
+    .nucl-5-feynman-reading-tmuted{fill:var(--fig-muted)}
+    .nucl-5-feynman-reading-sline{fill:none;stroke:var(--fig-line)}
+    .nucl-5-feynman-reading-fline{fill:var(--fig-line);stroke:none}
+    .nucl-5-feynman-reading-tline{fill:var(--fig-line)}
+    .nucl-5-feynman-reading-sblue{fill:none;stroke:var(--fig-blue)}
+    .nucl-5-feynman-reading-fblue{fill:var(--fig-blue);stroke:none}
+    .nucl-5-feynman-reading-tblue{fill:var(--fig-blue)}
+    .nucl-5-feynman-reading-sred{fill:none;stroke:var(--fig-red)}
+    .nucl-5-feynman-reading-fred{fill:var(--fig-red);stroke:none}
+    .nucl-5-feynman-reading-tred{fill:var(--fig-red)}
+    .nucl-5-feynman-reading-sgreen{fill:none;stroke:var(--fig-green)}
+    .nucl-5-feynman-reading-fgreen{fill:var(--fig-green);stroke:none}
+    .nucl-5-feynman-reading-tgreen{fill:var(--fig-green)}
+    .nucl-5-feynman-reading-samber{fill:none;stroke:var(--fig-amber)}
+    .nucl-5-feynman-reading-famber{fill:var(--fig-amber);stroke:none}
+    .nucl-5-feynman-reading-tamber{fill:var(--fig-amber)}
+    .nucl-5-feynman-reading-sviolet{fill:none;stroke:var(--fig-violet)}
+    .nucl-5-feynman-reading-fviolet{fill:var(--fig-violet);stroke:none}
+    .nucl-5-feynman-reading-tviolet{fill:var(--fig-violet)}
+    .nucl-5-feynman-reading-steal{fill:none;stroke:var(--fig-teal)}
+    .nucl-5-feynman-reading-fteal{fill:var(--fig-teal);stroke:none}
+    .nucl-5-feynman-reading-tteal{fill:var(--fig-teal)}
+    .nucl-5-feynman-reading-saccent{fill:none;stroke:var(--fig-accent)}
+    .nucl-5-feynman-reading-faccent{fill:var(--fig-accent);stroke:none}
+    .nucl-5-feynman-reading-taccent{fill:var(--fig-accent)}
+    .nucl-5-feynman-reading-spaper{fill:none;stroke:var(--fig-paper)}
+    .nucl-5-feynman-reading-fpaper{fill:var(--fig-paper);stroke:none}
+    .nucl-5-feynman-reading-tpaper{fill:var(--fig-paper)}
+    .nucl-5-feynman-reading-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .nucl-5-feynman-reading-fsred{fill:var(--fig-soft-red);stroke:none}
+    .nucl-5-feynman-reading-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .nucl-5-feynman-reading-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .nucl-5-feynman-reading-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .nucl-5-feynman-reading-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .nucl-5-feynman-reading-fpaper{fill:var(--fig-paper)}
+    .nucl-5-feynman-reading-fpanel{fill:var(--fig-panel)}
+    .nucl-5-feynman-reading-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .nucl-5-feynman-reading-it{font-style:italic}
+    .nucl-5-feynman-reading-b{font-weight:600}
+  </style>
+  <line x1="20.0" y1="70.0" x2="95.0" y2="150.0" class="nucl-5-feynman-reading-sink" style="stroke-width:2.0"/>
+  <polygon points="64.7,117.6 54.2,113.8 61.5,106.9" class="nucl-5-feynman-reading-fink"/>
+  <line x1="20.0" y1="230.0" x2="95.0" y2="150.0" class="nucl-5-feynman-reading-sink" style="stroke-width:2.0"/>
+  <polygon points="57.8,189.6 61.0,178.9 68.3,185.8" class="nucl-5-feynman-reading-fink"/>
+  <polyline points="95.0,150.0 97.1,154.0 97.8,154.8 98.5,155.0 99.2,154.8 100.5,152.9 104.0,146.0 104.7,145.2 105.4,145.0 106.1,145.2 106.8,146.0 110.2,152.9 111.6,154.8 112.3,155.0 113.0,154.8 113.7,154.0 117.2,147.1 118.5,145.2 119.2,145.0 119.9,145.2 120.6,146.0 124.1,152.9 125.5,154.8 126.2,155.0 126.8,154.8 127.5,154.0 131.0,147.1 132.4,145.2 133.1,145.0 133.8,145.2 134.5,146.0 137.9,152.9 139.3,154.8 140.0,155.0 140.7,154.8 141.4,154.0 144.8,147.1 146.2,145.2 146.9,145.0 147.6,145.2 148.3,146.0 151.8,152.9 153.2,154.8 153.8,155.0 154.5,154.8 155.2,154.0 158.7,147.1 160.1,145.2 160.8,145.0 161.5,145.2 162.2,146.0 165.6,152.9 167.0,154.8 167.7,155.0 168.4,154.8 169.1,154.0 172.5,147.1 173.9,145.2 174.6,145.0 175.3,145.2 176.0,146.0 179.5,152.9 180.8,154.8 181.5,155.0 182.2,154.8 182.9,154.0 185.0,150.0" class="nucl-5-feynman-reading-sink" style="stroke-width:1.8;stroke-linejoin:round"/>
+  <line x1="185.0" y1="150.0" x2="260.0" y2="70.0" class="nucl-5-feynman-reading-sink" style="stroke-width:2.0"/>
+  <polygon points="229.7,102.4 226.5,113.1 219.2,106.2" class="nucl-5-feynman-reading-fink"/>
+  <line x1="185.0" y1="150.0" x2="260.0" y2="230.0" class="nucl-5-feynman-reading-sink" style="stroke-width:2.0"/>
+  <polygon points="222.8,190.4 233.3,194.2 226.0,201.1" class="nucl-5-feynman-reading-fink"/>
+  <circle cx="95.0" cy="150.0" r="4.0" class="nucl-5-feynman-reading-fink" style="stroke:none"/>
+  <circle cx="185.0" cy="150.0" r="4.0" class="nucl-5-feynman-reading-fink" style="stroke:none"/>
+  <text x="28.0" y="62.0" class="nucl-5-feynman-reading-tink" style="font-size:15px" text-anchor="start">e<tspan dy="-6" style="font-size:10px">−</tspan><tspan dy="6">​</tspan></text>
+  <text x="28.0" y="252.0" class="nucl-5-feynman-reading-tink" style="font-size:15px" text-anchor="start">e<tspan dy="-6" style="font-size:10px">+</tspan><tspan dy="6">​</tspan></text>
+  <text x="252.0" y="62.0" class="nucl-5-feynman-reading-tink" style="font-size:15px" text-anchor="end">μ<tspan dy="-6" style="font-size:10px">−</tspan><tspan dy="6">​</tspan></text>
+  <text x="252.0" y="252.0" class="nucl-5-feynman-reading-tink" style="font-size:15px" text-anchor="end">μ<tspan dy="-6" style="font-size:10px">+</tspan><tspan dy="6">​</tspan></text>
+  <text x="140.0" y="136.0" class="nucl-5-feynman-reading-tink" style="font-size:15px" text-anchor="middle">γ</text>
+  <text x="85.0" y="155.0" class="nucl-5-feynman-reading-tred nucl-5-feynman-reading-it" style="font-size:14px" text-anchor="end">e</text>
+  <text x="195.0" y="155.0" class="nucl-5-feynman-reading-tred nucl-5-feynman-reading-it" style="font-size:14px" text-anchor="start">e</text>
+  <text x="140.0" y="182.0" class="nucl-5-feynman-reading-tblue" style="font-size:14px" text-anchor="middle">1/q<tspan dy="-6" style="font-size:10px">2</tspan><tspan dy="6">​</tspan>, q<tspan dy="-6" style="font-size:10px">2</tspan><tspan dy="6">​</tspan> = s</text>
+  <text x="140.0" y="300.0" class="nucl-5-feynman-reading-tink nucl-5-feynman-reading-b" style="font-size:15px" text-anchor="middle">(가) e⁺e⁻ → μ⁺μ⁻</text>
+  <line x1="290.0" y1="80.0" x2="370.0" y2="80.0" class="nucl-5-feynman-reading-sink" style="stroke-width:2.0"/>
+  <polygon points="339.0,80.0 329.0,85.0 329.0,75.0" class="nucl-5-feynman-reading-fink"/>
+  <line x1="370.0" y1="80.0" x2="450.0" y2="80.0" class="nucl-5-feynman-reading-sink" style="stroke-width:2.0"/>
+  <polygon points="419.0,80.0 409.0,85.0 409.0,75.0" class="nucl-5-feynman-reading-fink"/>
+  <line x1="290.0" y1="220.0" x2="370.0" y2="220.0" class="nucl-5-feynman-reading-sink" style="stroke-width:2.0"/>
+  <polygon points="339.0,220.0 329.0,225.0 329.0,215.0" class="nucl-5-feynman-reading-fink"/>
+  <line x1="370.0" y1="220.0" x2="450.0" y2="220.0" class="nucl-5-feynman-reading-sink" style="stroke-width:2.0"/>
+  <polygon points="419.0,220.0 409.0,225.0 409.0,215.0" class="nucl-5-feynman-reading-fink"/>
+  <polyline points="370.0,80.0 366.0,82.1 365.2,82.8 365.0,83.5 365.2,84.2 366.0,84.9 372.9,88.4 374.8,89.8 375.0,90.5 374.8,91.2 374.0,91.9 367.1,95.4 365.2,96.8 365.0,97.5 365.2,98.2 366.0,98.9 372.9,102.4 374.8,103.8 375.0,104.5 374.8,105.2 374.0,105.9 367.1,109.4 365.2,110.8 365.0,111.5 365.2,112.2 366.0,112.9 372.9,116.4 374.8,117.8 375.0,118.5 374.8,119.2 374.0,119.9 367.1,123.4 365.2,124.8 365.0,125.5 365.2,126.2 366.0,126.9 372.9,130.4 374.8,131.8 375.0,132.5 374.8,133.2 374.0,133.9 367.1,137.4 365.2,138.8 365.0,139.5 365.2,140.2 366.0,140.9 372.9,144.4 374.8,145.8 375.0,146.5 374.8,147.2 374.0,147.9 367.1,151.4 365.2,152.8 365.0,153.5 365.2,154.2 366.0,154.9 372.9,158.4 374.8,159.8 375.0,160.5 374.8,161.2 374.0,161.9 367.1,165.4 365.2,166.8 365.0,167.5 365.2,168.2 366.0,168.9 372.9,172.4 374.8,173.8 375.0,174.5 374.8,175.2 374.0,175.9 367.1,179.4 365.2,180.8 365.0,181.5 365.2,182.2 366.0,182.9 372.9,186.4 374.8,187.8 375.0,188.5 374.8,189.2 374.0,189.9 367.1,193.4 365.2,194.8 365.0,195.5 365.2,196.2 367.1,197.6 374.0,201.1 374.8,201.8 375.0,202.5 374.8,203.2 374.0,203.9 367.1,207.4 365.2,208.8 365.0,209.5 365.2,210.2 366.0,210.9 372.9,214.4 374.8,215.8 375.0,216.5 374.8,217.2 374.0,217.9 370.0,220.0" class="nucl-5-feynman-reading-sink" style="stroke-width:1.8;stroke-linejoin:round"/>
+  <circle cx="370.0" cy="80.0" r="4.0" class="nucl-5-feynman-reading-fink" style="stroke:none"/>
+  <circle cx="370.0" cy="220.0" r="4.0" class="nucl-5-feynman-reading-fink" style="stroke:none"/>
+  <text x="290.0" y="70.0" class="nucl-5-feynman-reading-tink" style="font-size:15px" text-anchor="start">e<tspan dy="-6" style="font-size:10px">−</tspan><tspan dy="6">​</tspan></text>
+  <text x="450.0" y="70.0" class="nucl-5-feynman-reading-tink" style="font-size:15px" text-anchor="end">e<tspan dy="-6" style="font-size:10px">−</tspan><tspan dy="6">​</tspan></text>
+  <text x="290.0" y="244.0" class="nucl-5-feynman-reading-tink" style="font-size:15px" text-anchor="start">μ<tspan dy="-6" style="font-size:10px">−</tspan><tspan dy="6">​</tspan></text>
+  <text x="450.0" y="244.0" class="nucl-5-feynman-reading-tink" style="font-size:15px" text-anchor="end">μ<tspan dy="-6" style="font-size:10px">−</tspan><tspan dy="6">​</tspan></text>
+  <text x="382.0" y="155.0" class="nucl-5-feynman-reading-tink" style="font-size:15px" text-anchor="start">γ</text>
+  <text x="384.0" y="176.0" class="nucl-5-feynman-reading-tblue" style="font-size:14px" text-anchor="start">q<tspan dy="-6" style="font-size:10px">2</tspan><tspan dy="6">​</tspan> = t &lt; 0</text>
+  <text x="370.0" y="300.0" class="nucl-5-feynman-reading-tink nucl-5-feynman-reading-b" style="font-size:15px" text-anchor="middle">(나) e⁻μ⁻ → e⁻μ⁻</text>
+  <line x1="520.0" y1="97.0" x2="590.0" y2="75.0" class="nucl-5-feynman-reading-sink" style="stroke-width:2.0"/>
+  <polygon points="563.3,83.4 555.2,91.2 552.2,81.6" class="nucl-5-feynman-reading-fink"/>
+  <line x1="590.0" y1="75.0" x2="660.0" y2="97.0" class="nucl-5-feynman-reading-sink" style="stroke-width:2.0"/>
+  <polygon points="633.3,88.6 622.2,90.4 625.2,80.8" class="nucl-5-feynman-reading-fink"/>
+  <polyline points="590.0,75.0 593.6,77.8 594.6,78.2 595.3,78.1 595.9,77.6 596.5,75.4 597.1,67.5 597.4,66.6 598.0,66.1 598.8,66.0 599.7,66.4 605.8,71.3 607.9,72.4 608.7,72.4 609.2,71.9 609.6,70.9 610.2,63.1 610.8,60.8 611.3,60.3 612.1,60.2 614.2,61.3 620.3,66.3 621.2,66.7 622.0,66.6 622.6,66.1 622.9,65.1 623.5,57.3 624.1,55.0 624.7,54.5 625.4,54.5 626.4,54.8 632.5,59.8 634.6,60.9 635.3,60.8 635.9,60.3 636.5,58.1 637.1,50.2 637.4,49.3 638.0,48.7 638.8,48.7 639.7,49.0 645.8,54.0 647.9,55.1 648.7,55.0 649.2,54.5 649.6,53.6 650.0,49.0" class="nucl-5-feynman-reading-sink" style="stroke-width:1.8;stroke-linejoin:round"/>
+  <text x="520.0" y="115.0" class="nucl-5-feynman-reading-tink" style="font-size:13px" text-anchor="start">e<tspan dy="-5" style="font-size:9px">−</tspan><tspan dy="5">​</tspan></text>
+  <text x="662.0" y="115.0" class="nucl-5-feynman-reading-tink" style="font-size:13px" text-anchor="end">e<tspan dy="-5" style="font-size:9px">−</tspan><tspan dy="5">​</tspan></text>
+  <text x="656.0" y="53.0" class="nucl-5-feynman-reading-tink" style="font-size:13px" text-anchor="start">γ</text>
+  <circle cx="590.0" cy="75.0" r="4.0" class="nucl-5-feynman-reading-fink" style="stroke:none"/>
+  <text x="590.0" y="43.0" class="nucl-5-feynman-reading-tviolet nucl-5-feynman-reading-b" style="font-size:14px" text-anchor="middle">방출</text>
+  <line x1="525.0" y1="134.0" x2="590.0" y2="160.0" class="nucl-5-feynman-reading-sink" style="stroke-width:2.0"/>
+  <polygon points="565.4,150.2 554.3,151.1 558.0,141.8" class="nucl-5-feynman-reading-fink"/>
+  <line x1="525.0" y1="186.0" x2="590.0" y2="160.0" class="nucl-5-feynman-reading-sink" style="stroke-width:2.0"/>
+  <polygon points="556.1,173.6 563.5,165.2 567.2,174.5" class="nucl-5-feynman-reading-fink"/>
+  <polyline points="590.0,160.0 592.1,164.0 592.8,164.8 593.5,165.0 594.2,164.8 594.9,164.0 598.4,157.1 599.8,155.2 600.5,155.0 601.2,155.2 601.9,156.0 605.4,162.9 606.8,164.8 607.5,165.0 608.2,164.8 608.9,164.0 612.4,157.1 613.8,155.2 614.5,155.0 615.2,155.2 615.9,156.0 619.4,162.9 620.8,164.8 621.5,165.0 622.2,164.8 622.9,164.0 626.4,157.1 627.8,155.2 628.5,155.0 629.2,155.2 629.9,156.0 633.4,162.9 634.8,164.8 635.5,165.0 636.2,164.8 636.9,164.0 640.4,157.1 641.8,155.2 642.5,155.0 643.2,155.2 643.9,156.0 647.4,162.9 648.8,164.8 649.5,165.0 650.2,164.8 650.9,164.0 654.4,157.1 655.8,155.2 656.5,155.0 657.2,155.2 657.9,156.0 660.0,160.0" class="nucl-5-feynman-reading-sink" style="stroke-width:1.8;stroke-linejoin:round"/>
+  <text x="510.0" y="138.0" class="nucl-5-feynman-reading-tink" style="font-size:13px" text-anchor="end">e<tspan dy="-5" style="font-size:9px">−</tspan><tspan dy="5">​</tspan></text>
+  <text x="510.0" y="198.0" class="nucl-5-feynman-reading-tink" style="font-size:13px" text-anchor="end">e<tspan dy="-5" style="font-size:9px">+</tspan><tspan dy="5">​</tspan></text>
+  <text x="666.0" y="165.0" class="nucl-5-feynman-reading-tink" style="font-size:13px" text-anchor="start">γ</text>
+  <circle cx="590.0" cy="160.0" r="4.0" class="nucl-5-feynman-reading-fink" style="stroke:none"/>
+  <text x="590.0" y="128.0" class="nucl-5-feynman-reading-tviolet nucl-5-feynman-reading-b" style="font-size:14px" text-anchor="middle">쌍소멸</text>
+  <polyline points="520.0,240.0 522.1,244.0 522.8,244.8 523.5,245.0 524.2,244.8 524.9,244.0 528.4,237.1 529.8,235.2 530.5,235.0 531.2,235.2 531.9,236.0 535.4,242.9 536.8,244.8 537.5,245.0 538.2,244.8 538.9,244.0 542.4,237.1 543.8,235.2 544.5,235.0 545.2,235.2 545.9,236.0 549.4,242.9 550.8,244.8 551.5,245.0 552.2,244.8 552.9,244.0 556.4,237.1 557.8,235.2 558.5,235.0 559.2,235.2 559.9,236.0 563.4,242.9 564.8,244.8 565.5,245.0 566.2,244.8 566.9,244.0 570.4,237.1 571.8,235.2 572.5,235.0 573.2,235.2 573.9,236.0 577.4,242.9 578.8,244.8 579.5,245.0 580.2,244.8 580.9,244.0 584.4,237.1 585.8,235.2 586.5,235.0 587.2,235.2 587.9,236.0 590.0,240.0" class="nucl-5-feynman-reading-sink" style="stroke-width:1.8;stroke-linejoin:round"/>
+  <line x1="590.0" y1="240.0" x2="655.0" y2="214.0" class="nucl-5-feynman-reading-sink" style="stroke-width:2.0"/>
+  <polygon points="630.4,223.8 623.0,232.2 619.3,222.9" class="nucl-5-feynman-reading-fink"/>
+  <line x1="590.0" y1="240.0" x2="655.0" y2="266.0" class="nucl-5-feynman-reading-sink" style="stroke-width:2.0"/>
+  <polygon points="621.1,252.4 632.2,251.5 628.5,260.8" class="nucl-5-feynman-reading-fink"/>
+  <text x="508.0" y="245.0" class="nucl-5-feynman-reading-tink" style="font-size:13px" text-anchor="end">γ</text>
+  <text x="668.0" y="220.0" class="nucl-5-feynman-reading-tink" style="font-size:13px" text-anchor="start">e<tspan dy="-5" style="font-size:9px">−</tspan><tspan dy="5">​</tspan></text>
+  <text x="668.0" y="276.0" class="nucl-5-feynman-reading-tink" style="font-size:13px" text-anchor="start">e<tspan dy="-5" style="font-size:9px">+</tspan><tspan dy="5">​</tspan></text>
+  <circle cx="590.0" cy="240.0" r="4.0" class="nucl-5-feynman-reading-fink" style="stroke:none"/>
+  <text x="590.0" y="208.0" class="nucl-5-feynman-reading-tviolet nucl-5-feynman-reading-b" style="font-size:14px" text-anchor="middle">쌍생성</text>
+  <text x="590.0" y="300.0" class="nucl-5-feynman-reading-tink nucl-5-feynman-reading-b" style="font-size:15px" text-anchor="middle">(다) 꼭짓점 하나를 돌려 그리기</text>
+  <line x1="40.0" y1="314.0" x2="672.0" y2="314.0" class="nucl-5-feynman-reading-smuted" style="stroke-width:1.4"/>
+  <polygon points="680.0,314.0 671.0,318.0 671.0,310.0" class="nucl-5-feynman-reading-fmuted"/>
+  <text x="360.0" y="332.0" class="nucl-5-feynman-reading-tmuted" style="font-size:14px" text-anchor="middle">시간 →</text>
+  <rect x="10.0" y="344.0" width="700.0" height="90.0" rx="6" class="nucl-5-feynman-reading-fpanel" style="stroke:var(--fig-line);stroke-width:1"/>
+  <line x1="24.0" y1="366.0" x2="84.0" y2="366.0" class="nucl-5-feynman-reading-sink" style="stroke-width:2.0"/>
+  <polygon points="62.0,366.0 52.0,371.0 52.0,361.0" class="nucl-5-feynman-reading-fink"/>
+  <text x="92.0" y="371.0" class="nucl-5-feynman-reading-tink" style="font-size:13px" text-anchor="start">페르미온(입자: 화살표가 시간 방향,</text>
+  <text x="92.0" y="388.0" class="nucl-5-feynman-reading-tink" style="font-size:13px" text-anchor="start">반입자: 시간 반대 방향)</text>
+  <polyline points="24.0,412.0 26.0,416.0 26.7,416.8 27.3,417.0 28.0,416.8 29.3,414.9 32.7,408.0 33.3,407.2 34.0,407.0 34.7,407.2 36.0,409.1 39.3,416.0 40.0,416.8 40.7,417.0 41.3,416.8 42.0,416.0 45.3,409.1 46.7,407.2 47.3,407.0 48.0,407.2 48.7,408.0 52.0,414.9 53.3,416.8 54.0,417.0 54.7,416.8 55.3,416.0 58.7,409.1 60.0,407.2 60.7,407.0 61.3,407.2 62.7,409.1 66.0,416.0 66.7,416.8 67.3,417.0 68.0,416.8 69.3,414.9 72.7,408.0 73.3,407.2 74.0,407.0 74.7,407.2 75.3,408.0 78.7,414.9 80.0,416.8 80.7,417.0 81.3,416.8 82.0,416.0 84.0,412.0" class="nucl-5-feynman-reading-sink" style="stroke-width:1.8;stroke-linejoin:round"/>
+  <text x="92.0" y="417.0" class="nucl-5-feynman-reading-tink" style="font-size:13px" text-anchor="start">광자 γ, W·Z(이름표를 붙임)</text>
+  <polyline points="390.0,362.0 390.5,363.3 391.4,364.5 392.5,365.5 393.9,366.3 395.4,366.8 397.1,367.0 398.7,366.8 400.3,366.3 401.7,365.5 402.8,364.5 403.6,363.3 404.2,362.0 404.3,360.7 404.2,359.5 403.7,358.5 403.1,357.7 402.2,357.2 401.2,357.0 400.3,357.2 399.4,357.7 398.8,358.5 398.3,359.5 398.2,360.7 398.3,362.0 398.9,363.3 399.7,364.5 400.8,365.5 402.2,366.3 403.8,366.8 405.4,367.0 407.1,366.8 408.6,366.3 410.0,365.5 411.1,364.5 412.0,363.3 412.5,362.0 412.7,360.7 412.5,359.5 412.1,358.5 411.4,357.7 410.5,357.2 409.6,357.0 408.6,357.2 407.8,357.7 407.1,358.5 406.6,359.5 406.5,360.7 406.7,362.0 407.2,363.3 408.0,364.5 409.2,365.5 410.6,366.3 412.1,366.8 413.8,367.0 415.4,366.8 416.9,366.3 418.3,365.5 419.5,364.5 420.3,363.3 420.8,362.0 421.0,360.7 420.9,359.5 420.4,358.5 419.7,357.7 418.9,357.2 417.9,357.0 417.0,357.2 416.1,357.7 415.4,358.5 415.0,359.5 414.8,360.7 415.0,362.0 415.5,363.3 416.4,364.5 417.5,365.5 418.9,366.3 420.4,366.8 422.1,367.0 423.7,366.8 425.3,366.3 426.7,365.5 427.8,364.5 428.6,363.3 429.2,362.0 429.3,360.7 429.2,359.5 428.7,358.5 428.1,357.7 427.2,357.2 426.2,357.0 425.3,357.2 424.4,357.7 423.8,358.5 423.3,359.5 423.2,360.7 423.3,362.0 423.9,363.3 424.7,364.5 425.8,365.5 427.2,366.3 428.8,366.8 430.4,367.0 432.1,366.8 433.6,366.3 435.0,365.5 436.1,364.5 437.0,363.3 437.5,362.0 437.7,360.7 437.5,359.5 437.1,358.5 436.4,357.7 435.5,357.2 434.6,357.0 433.6,357.2 432.8,357.7 432.1,358.5 431.6,359.5 431.5,360.7 431.7,362.0 432.2,363.3 433.0,364.5 434.2,365.5 435.6,366.3 437.1,366.8 438.8,367.0 440.4,366.8 441.9,366.3 443.3,365.5 444.5,364.5 445.3,363.3 445.8,362.0 446.0,360.7 445.9,359.5 445.4,358.5 444.7,357.7 443.9,357.2 442.9,357.0 442.0,357.2 441.1,357.7 440.4,358.5 440.0,359.5 439.8,360.7 440.0,362.0 450.0,362.0" class="nucl-5-feynman-reading-sink" style="stroke-width:1.6;stroke-linejoin:round"/>
+  <text x="460.0" y="367.0" class="nucl-5-feynman-reading-tink" style="font-size:13px" text-anchor="start">글루온 g</text>
+  <line x1="390.0" y1="412.0" x2="450.0" y2="412.0" class="nucl-5-feynman-reading-sink" style="stroke-width:1.8;stroke-dasharray:6 5"/>
+  <text x="460.0" y="417.0" class="nucl-5-feynman-reading-tink" style="font-size:13px" text-anchor="start">힉스 H</text>
+  <circle cx="580.0" cy="366.0" r="4.0" class="nucl-5-feynman-reading-fink" style="stroke:none"/>
+  <text x="592.0" y="371.0" class="nucl-5-feynman-reading-tink" style="font-size:13px" text-anchor="start">꼭짓점: 결합 상수</text>
+</svg>

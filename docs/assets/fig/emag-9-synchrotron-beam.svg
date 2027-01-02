@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" aria-labelledby="t-emag-9-synchrotron-beam d-emag-9-synchrotron-beam">
+  <title id="t-emag-9-synchrotron-beam">그림 전자기학 9-14 싱크로트론 복사의 빔과 섬광</title>
+  <desc id="d-emag-9-synchrotron-beam">왼쪽: 위에서 본 반지름 ρ 의 원궤도와 전자. 복사는 속도 방향(접선)으로 반각 약 1/γ 의 좁은 원뿔로 나간다(여기서는 10° 로 과장). 원뿔이 먼 관측자를 스칠 때만 빛이 닿는다. 오른쪽: 궤도면 위 먼 관측자가 받는 전기장(가속도장)을 β = 0.9 의 원운동에 대해 계산한 것. 회전 주기 2πρ/v 마다 폭 약 ρ/cγ³ 의 좁은 펄스가 반복된다.</desc>
+  <style>
+    .e9sy-ax{stroke:var(--fig-ink);stroke-width:1.4;fill:none}
+    .e9sy-grid{stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:3 4;fill:none}
+    .e9sy-t{font-size:15px;fill:var(--fig-ink)}
+    .e9sy-s{font-size:15px;fill:var(--fig-muted)}
+    .e9sy-b{font-size:15px;fill:var(--fig-ink);font-weight:700}
+    .e9sy-tk{stroke:var(--fig-ink);stroke-width:1.2}
+    .e9sy-ink{stroke:var(--fig-ink);stroke-width:2.2;fill:none}
+    .e9sy-inkd{stroke:var(--fig-ink);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9sy-inkth{stroke:var(--fig-ink);stroke-width:1.2;fill:none}
+    .e9sy-fink{fill:var(--fig-ink);stroke:none}
+    .e9sy-tink{font-size:15px;fill:var(--fig-ink)}
+    .e9sy-muted{stroke:var(--fig-muted);stroke-width:2.2;fill:none}
+    .e9sy-mutedd{stroke:var(--fig-muted);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9sy-mutedth{stroke:var(--fig-muted);stroke-width:1.2;fill:none}
+    .e9sy-fmuted{fill:var(--fig-muted);stroke:none}
+    .e9sy-tmuted{font-size:15px;fill:var(--fig-muted)}
+    .e9sy-line{stroke:var(--fig-line);stroke-width:2.2;fill:none}
+    .e9sy-lined{stroke:var(--fig-line);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9sy-lineth{stroke:var(--fig-line);stroke-width:1.2;fill:none}
+    .e9sy-fline{fill:var(--fig-line);stroke:none}
+    .e9sy-tline{font-size:15px;fill:var(--fig-line)}
+    .e9sy-blue{stroke:var(--fig-blue);stroke-width:2.2;fill:none}
+    .e9sy-blued{stroke:var(--fig-blue);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9sy-blueth{stroke:var(--fig-blue);stroke-width:1.2;fill:none}
+    .e9sy-fblue{fill:var(--fig-blue);stroke:none}
+    .e9sy-tblue{font-size:15px;fill:var(--fig-blue)}
+    .e9sy-red{stroke:var(--fig-red);stroke-width:2.2;fill:none}
+    .e9sy-redd{stroke:var(--fig-red);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9sy-redth{stroke:var(--fig-red);stroke-width:1.2;fill:none}
+    .e9sy-fred{fill:var(--fig-red);stroke:none}
+    .e9sy-tred{font-size:15px;fill:var(--fig-red)}
+    .e9sy-green{stroke:var(--fig-green);stroke-width:2.2;fill:none}
+    .e9sy-greend{stroke:var(--fig-green);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9sy-greenth{stroke:var(--fig-green);stroke-width:1.2;fill:none}
+    .e9sy-fgreen{fill:var(--fig-green);stroke:none}
+    .e9sy-tgreen{font-size:15px;fill:var(--fig-green)}
+    .e9sy-amber{stroke:var(--fig-amber);stroke-width:2.2;fill:none}
+    .e9sy-amberd{stroke:var(--fig-amber);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9sy-amberth{stroke:var(--fig-amber);stroke-width:1.2;fill:none}
+    .e9sy-famber{fill:var(--fig-amber);stroke:none}
+    .e9sy-tamber{font-size:15px;fill:var(--fig-amber)}
+    .e9sy-violet{stroke:var(--fig-violet);stroke-width:2.2;fill:none}
+    .e9sy-violetd{stroke:var(--fig-violet);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9sy-violetth{stroke:var(--fig-violet);stroke-width:1.2;fill:none}
+    .e9sy-fviolet{fill:var(--fig-violet);stroke:none}
+    .e9sy-tviolet{font-size:15px;fill:var(--fig-violet)}
+    .e9sy-teal{stroke:var(--fig-teal);stroke-width:2.2;fill:none}
+    .e9sy-teald{stroke:var(--fig-teal);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9sy-tealth{stroke:var(--fig-teal);stroke-width:1.2;fill:none}
+    .e9sy-fteal{fill:var(--fig-teal);stroke:none}
+    .e9sy-tteal{font-size:15px;fill:var(--fig-teal)}
+    .e9sy-accent{stroke:var(--fig-accent);stroke-width:2.2;fill:none}
+    .e9sy-accentd{stroke:var(--fig-accent);stroke-width:2;stroke-dasharray:6 4;fill:none}
+    .e9sy-accentth{stroke:var(--fig-accent);stroke-width:1.2;fill:none}
+    .e9sy-faccent{fill:var(--fig-accent);stroke:none}
+    .e9sy-taccent{font-size:15px;fill:var(--fig-accent)}
+    .e9sy-softblue{fill:var(--fig-soft-blue);stroke:none}
+    .e9sy-softred{fill:var(--fig-soft-red);stroke:none}
+    .e9sy-softgreen{fill:var(--fig-soft-green);stroke:none}
+    .e9sy-softamber{fill:var(--fig-soft-amber);stroke:none}
+    .e9sy-softviolet{fill:var(--fig-soft-violet);stroke:none}
+    .e9sy-softteal{fill:var(--fig-soft-teal);stroke:none}
+    .e9sy-panel{fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1}
+    .e9sy-paper{fill:var(--fig-paper);stroke:none}
+    .e9sy-dash{stroke:var(--fig-muted);stroke-width:1.3;stroke-dasharray:5 4;fill:none}
+    .e9sy-pt{fill:var(--fig-ink);stroke:var(--fig-paper);stroke-width:1.5}
+  </style>
+  <circle cx="140" cy="160" r="105" class="e9sy-ink" style="fill:none"/>
+  <circle cx="140" cy="160" r="3" class="e9sy-fink"/>
+  <line x1="140" y1="160" x2="140" y2="265" class="e9sy-dash"/>
+  <text x="136" y="204.5" text-anchor="middle" class="e9sy-t"><tspan font-style="italic">ρ</tspan></text>
+  <path d="M140 265 L425.6 214.6 L425.6 315.4 Z" class="e9sy-softamber"/>
+  <line x1="140" y1="265" x2="425.6" y2="214.6" class="e9sy-amber"/>
+  <line x1="140" y1="265" x2="425.6" y2="315.4" class="e9sy-amber"/>
+  <line x1="140" y1="265" x2="192.8" y2="265" class="e9sy-green"/>
+  <path d="M200 265 L191.7 268.5 L191.7 261.5 Z" class="e9sy-fgreen"/>
+  <circle cx="140" cy="265" r="7" class="e9sy-fblue"/>
+  <text x="128" y="285" text-anchor="end" class="e9sy-tblue">전자</text>
+  <text x="212" y="269" class="e9sy-tgreen"><tspan font-weight="700">v</tspan></text>
+  <path d="M79.5 55.2 L70.1 61.2 L61.4 68 L53.3 75.6 L49.5 79.7 L42.5 88.3 L36.3 97.6 L31.1 107.4 L28.7 112.4 L24.9 122.8 L21.9 133.5 L20.8 139" class="e9sy-ink"/>
+  <path d="M20.8 139 L19.2 131.2 L25.3 132.4 Z" class="e9sy-fink"/>
+  <text x="280" y="335" class="e9sy-tamber">반각 1/γ (10° 로 과장)</text>
+  <ellipse cx="452" cy="265" rx="14" ry="8" class="e9sy-ink" style="fill:var(--fig-panel)"/>
+  <circle cx="452" cy="265" r="4" class="e9sy-fink"/>
+  <text x="452" y="249" text-anchor="middle" class="e9sy-t">관측자</text>
+  <text x="20" y="26" class="e9sy-b">위에서 본 원궤도</text>
+  <text x="530" y="26" class="e9sy-b">관측자가 받는 전기장</text>
+  <line x1="540" y1="231.7" x2="708" y2="231.7" class="e9sy-ax"/>
+  <line x1="540" y1="80" x2="540" y2="280" class="e9sy-ax"/>
+  <path d="M540 93.8 L540.4 216.7 L540.6 233.4 L540.8 236.8 L541 238 L541.2 237.8 L542.3 235.6 L543.2 234.5 L544.5 233.6 L546.5 233 L549.4 232.6 L553.7 232.3 L569.3 232.1 L586.7 232.3 L591.5 232.5 L594.7 232.9 L596.8 233.5 L598.3 234.3 L599.2 235.4 L600.3 237.9 L600.5 238 L600.6 237.9 L600.8 236.4 L600.9 232.6 L601.1 215.4 L601.5 93.8 L601.9 216.2 L602.1 233.1 L602.3 236.7 L602.5 238 L602.7 237.8 L603.8 235.5 L604.7 234.4 L606.1 233.6 L608.1 233 L611 232.6 L615.4 232.3 L631.2 232.1 L648.4 232.3 L653.1 232.5 L656.3 232.9 L658.4 233.5 L659.8 234.4 L660.7 235.4 L661.9 237.9 L662 238 L662.1 237.9 L662.3 236.4 L662.5 232.6 L662.7 215.4 L663.1 93.8 L663.5 214.4 L663.7 232 L664 237.8 L664.1 238 L664.2 237.9 L665.4 235.5 L666.5 234.2 L668.1 233.4 L670.4 232.8 L674.1 232.5 L679.7 232.2 L700 232.1" class="e9sy-red"/>
+  <text x="710" y="236.7" class="e9sy-t"><tspan font-style="italic">t</tspan></text>
+  <text x="534" y="92" text-anchor="end" class="e9sy-t"><tspan font-style="italic">E</tspan></text>
+  <line x1="544.8" y1="85.5" x2="596.7" y2="85.5" class="e9sy-inkth"/>
+  <path d="M540 85.5 L545.5 83.2 L545.5 87.9 Z" class="e9sy-fink"/>
+  <path d="M601.5 85.5 L596 87.9 L596 83.2 Z" class="e9sy-fink"/>
+  <text x="570.8" y="77.5" text-anchor="middle" class="e9sy-t">2π<tspan font-style="italic">ρ</tspan>/<tspan font-style="italic">v</tspan></text>
+  <text x="620" y="308" text-anchor="middle" class="e9sy-t">펄스 폭 ~ <tspan font-style="italic">ρ</tspan>/<tspan font-style="italic">c</tspan>γ³</text>
+  <text x="620" y="332" text-anchor="middle" class="e9sy-s">β = 0.9 로 계산</text>
+  <text x="620" y="352" text-anchor="middle" class="e9sy-s">(실제 펄스는 훨씬 좁다)</text>
+</svg>

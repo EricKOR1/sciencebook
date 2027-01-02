@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-labelledby="t-solid-6-drift-diffusion-directions d-solid-6-drift-diffusion-directions">
+  <title id="t-solid-6-drift-diffusion-directions">그림 고체물리학 6-8 표류와 확산에서 입자의 흐름과 전류의 방향</title>
+  <desc id="d-solid-6-drift-diffusion-directions">왼쪽: +x 방향 전기장 𝓔 속에서 전자는 −x 로, 양공은 +x 로 끌리지만 전류는 둘 다 +x 이다. 오른쪽: 농도가 +x 로 갈수록 줄어들면 두 운반자가 모두 +x 로 퍼지는데, 전하의 부호가 반대라서 전자의 전류는 −x, 양공의 전류는 +x 이다. 화살표는 방향만 나타낸다(길이는 크기와 무관).</desc>
+  <style>
+    .s6dd-sink{fill:none;stroke:var(--fig-ink)}
+    .s6dd-fink{fill:var(--fig-ink);stroke:none}
+    .s6dd-tink{fill:var(--fig-ink)}
+    .s6dd-smuted{fill:none;stroke:var(--fig-muted)}
+    .s6dd-fmuted{fill:var(--fig-muted);stroke:none}
+    .s6dd-tmuted{fill:var(--fig-muted)}
+    .s6dd-sline{fill:none;stroke:var(--fig-line)}
+    .s6dd-fline{fill:var(--fig-line);stroke:none}
+    .s6dd-tline{fill:var(--fig-line)}
+    .s6dd-sblue{fill:none;stroke:var(--fig-blue)}
+    .s6dd-fblue{fill:var(--fig-blue);stroke:none}
+    .s6dd-tblue{fill:var(--fig-blue)}
+    .s6dd-sred{fill:none;stroke:var(--fig-red)}
+    .s6dd-fred{fill:var(--fig-red);stroke:none}
+    .s6dd-tred{fill:var(--fig-red)}
+    .s6dd-sgreen{fill:none;stroke:var(--fig-green)}
+    .s6dd-fgreen{fill:var(--fig-green);stroke:none}
+    .s6dd-tgreen{fill:var(--fig-green)}
+    .s6dd-samber{fill:none;stroke:var(--fig-amber)}
+    .s6dd-famber{fill:var(--fig-amber);stroke:none}
+    .s6dd-tamber{fill:var(--fig-amber)}
+    .s6dd-sviolet{fill:none;stroke:var(--fig-violet)}
+    .s6dd-fviolet{fill:var(--fig-violet);stroke:none}
+    .s6dd-tviolet{fill:var(--fig-violet)}
+    .s6dd-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .s6dd-fsred{fill:var(--fig-soft-red);stroke:none}
+    .s6dd-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .s6dd-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .s6dd-fpan{fill:var(--fig-panel);stroke:none}
+    .s6dd-b{font-weight:600}
+    .s6dd-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+  </style>
+  <rect x="20.0" y="44.0" width="330.0" height="232.0" class="s6dd-fpan"/>
+  <text x="185.0" y="28.0" class="s6dd-tink s6dd-b" style="font-size:15px" text-anchor="middle">표류 — 전기장에 끌린다</text>
+  <circle cx="48.0" cy="167.0" r="10" class="s6dd-sblue" style="stroke-width:1.3"/>
+  <line x1="43.0" y1="167.0" x2="53.0" y2="167.0" class="s6dd-sblue" style="stroke-width:1.3"/>
+  <text x="66.0" y="172.0" class="s6dd-tblue" style="font-size:14px" text-anchor="start">전자</text>
+  <line x1="193.0" y1="167.0" x2="124.0" y2="167.0" class="s6dd-sblue" style="stroke-width:2.4"/>
+  <polygon points="117.0,167.0 127.0,162.5 127.0,171.5" class="s6dd-fblue"/>
+  <line x1="232.0" y1="167.0" x2="301.0" y2="167.0" class="s6dd-sgreen" style="stroke-width:2.4"/>
+  <polygon points="308.0,167.0 298.0,171.5 298.0,162.5" class="s6dd-fgreen"/>
+  <text x="270.0" y="192.0" class="s6dd-tgreen" style="font-size:13px" text-anchor="middle">enμ<tspan dy="4" style="font-size:9px">e</tspan><tspan dy="-4">​</tspan>𝓔</text>
+  <circle cx="48.0" cy="229.0" r="10" class="s6dd-sred" style="stroke-width:1.3"/>
+  <line x1="43.0" y1="229.0" x2="53.0" y2="229.0" class="s6dd-sred" style="stroke-width:1.3"/>
+  <line x1="48.0" y1="224.0" x2="48.0" y2="234.0" class="s6dd-sred" style="stroke-width:1.3"/>
+  <text x="66.0" y="234.0" class="s6dd-tred" style="font-size:14px" text-anchor="start">양공</text>
+  <line x1="117.0" y1="229.0" x2="186.0" y2="229.0" class="s6dd-sred" style="stroke-width:2.4"/>
+  <polygon points="193.0,229.0 183.0,233.5 183.0,224.5" class="s6dd-fred"/>
+  <line x1="232.0" y1="229.0" x2="301.0" y2="229.0" class="s6dd-sgreen" style="stroke-width:2.4"/>
+  <polygon points="308.0,229.0 298.0,233.5 298.0,224.5" class="s6dd-fgreen"/>
+  <text x="270.0" y="254.0" class="s6dd-tgreen" style="font-size:13px" text-anchor="middle">epμ<tspan dy="4" style="font-size:9px">h</tspan><tspan dy="-4">​</tspan>𝓔</text>
+  <text x="155.0" y="142.0" class="s6dd-tmuted" style="font-size:13px" text-anchor="middle">입자의 흐름</text>
+  <text x="270.0" y="142.0" class="s6dd-tgreen" style="font-size:13px" text-anchor="middle">전류</text>
+  <rect x="370.0" y="44.0" width="330.0" height="232.0" class="s6dd-fpan"/>
+  <text x="535.0" y="28.0" class="s6dd-tink s6dd-b" style="font-size:15px" text-anchor="middle">확산 — 농도 차로 퍼진다</text>
+  <circle cx="398.0" cy="167.0" r="10" class="s6dd-sblue" style="stroke-width:1.3"/>
+  <line x1="393.0" y1="167.0" x2="403.0" y2="167.0" class="s6dd-sblue" style="stroke-width:1.3"/>
+  <text x="416.0" y="172.0" class="s6dd-tblue" style="font-size:14px" text-anchor="start">전자</text>
+  <line x1="467.0" y1="167.0" x2="536.0" y2="167.0" class="s6dd-sblue" style="stroke-width:2.4"/>
+  <polygon points="543.0,167.0 533.0,171.5 533.0,162.5" class="s6dd-fblue"/>
+  <line x1="658.0" y1="167.0" x2="589.0" y2="167.0" class="s6dd-sgreen" style="stroke-width:2.4"/>
+  <polygon points="582.0,167.0 592.0,162.5 592.0,171.5" class="s6dd-fgreen"/>
+  <text x="620.0" y="192.0" class="s6dd-tgreen" style="font-size:13px" text-anchor="middle">+eD<tspan dy="4" style="font-size:9px">e</tspan><tspan dy="-4">​</tspan> dn/dx</text>
+  <circle cx="398.0" cy="229.0" r="10" class="s6dd-sred" style="stroke-width:1.3"/>
+  <line x1="393.0" y1="229.0" x2="403.0" y2="229.0" class="s6dd-sred" style="stroke-width:1.3"/>
+  <line x1="398.0" y1="224.0" x2="398.0" y2="234.0" class="s6dd-sred" style="stroke-width:1.3"/>
+  <text x="416.0" y="234.0" class="s6dd-tred" style="font-size:14px" text-anchor="start">양공</text>
+  <line x1="467.0" y1="229.0" x2="536.0" y2="229.0" class="s6dd-sred" style="stroke-width:2.4"/>
+  <polygon points="543.0,229.0 533.0,233.5 533.0,224.5" class="s6dd-fred"/>
+  <line x1="582.0" y1="229.0" x2="651.0" y2="229.0" class="s6dd-sgreen" style="stroke-width:2.4"/>
+  <polygon points="658.0,229.0 648.0,233.5 648.0,224.5" class="s6dd-fgreen"/>
+  <text x="620.0" y="254.0" class="s6dd-tgreen" style="font-size:13px" text-anchor="middle">−eD<tspan dy="4" style="font-size:9px">h</tspan><tspan dy="-4">​</tspan> dp/dx</text>
+  <text x="505.0" y="142.0" class="s6dd-tmuted" style="font-size:13px" text-anchor="middle">입자의 흐름</text>
+  <text x="620.0" y="142.0" class="s6dd-tgreen" style="font-size:13px" text-anchor="middle">전류</text>
+  <line x1="105.0" y1="88.0" x2="258.0" y2="88.0" class="s6dd-samber" style="stroke-width:3"/>
+  <polygon points="265.0,88.0 255.0,92.5 255.0,83.5" class="s6dd-famber"/>
+  <text x="185.0" y="74.0" class="s6dd-tamber" style="font-size:14px" text-anchor="middle">전기장 𝓔</text>
+  <circle cx="402.0" cy="58.0" r="2.6" class="s6dd-fmuted" style="stroke-width:1.3"/>
+  <circle cx="406.0" cy="73.3" r="2.6" class="s6dd-fmuted" style="stroke-width:1.3"/>
+  <circle cx="410.1" cy="58.0" r="2.6" class="s6dd-fmuted" style="stroke-width:1.3"/>
+  <circle cx="414.3" cy="73.3" r="2.6" class="s6dd-fmuted" style="stroke-width:1.3"/>
+  <circle cx="418.5" cy="58.0" r="2.6" class="s6dd-fmuted" style="stroke-width:1.3"/>
+  <circle cx="422.8" cy="73.3" r="2.6" class="s6dd-fmuted" style="stroke-width:1.3"/>
+  <circle cx="427.2" cy="58.0" r="2.6" class="s6dd-fmuted" style="stroke-width:1.3"/>
+  <circle cx="431.6" cy="73.3" r="2.6" class="s6dd-fmuted" style="stroke-width:1.3"/>
+  <circle cx="436.2" cy="58.0" r="2.6" class="s6dd-fmuted" style="stroke-width:1.3"/>
+  <circle cx="440.8" cy="73.3" r="2.6" class="s6dd-fmuted" style="stroke-width:1.3"/>
+  <circle cx="445.5" cy="58.0" r="2.6" class="s6dd-fmuted" style="stroke-width:1.3"/>
+  <circle cx="450.4" cy="73.3" r="2.6" class="s6dd-fmuted" style="stroke-width:1.3"/>
+  <circle cx="455.3" cy="58.0" r="2.6" class="s6dd-fmuted" style="stroke-width:1.3"/>
+  <circle cx="460.3" cy="73.3" r="2.6" class="s6dd-fmuted" style="stroke-width:1.3"/>
+  <circle cx="465.5" cy="58.0" r="2.6" class="s6dd-fmuted" style="stroke-width:1.3"/>
+  <circle cx="470.8" cy="73.3" r="2.6" class="s6dd-fmuted" style="stroke-width:1.3"/>
+  <circle cx="476.3" cy="58.0" r="2.6" class="s6dd-fmuted" style="stroke-width:1.3"/>
+  <circle cx="481.9" cy="73.3" r="2.6" class="s6dd-fmuted" style="stroke-width:1.3"/>
+  <circle cx="487.7" cy="58.0" r="2.6" class="s6dd-fmuted" style="stroke-width:1.3"/>
+  <circle cx="493.7" cy="73.3" r="2.6" class="s6dd-fmuted" style="stroke-width:1.3"/>
+  <circle cx="499.9" cy="58.0" r="2.6" class="s6dd-fmuted" style="stroke-width:1.3"/>
+  <circle cx="506.3" cy="73.3" r="2.6" class="s6dd-fmuted" style="stroke-width:1.3"/>
+  <circle cx="513.0" cy="58.0" r="2.6" class="s6dd-fmuted" style="stroke-width:1.3"/>
+  <circle cx="520.0" cy="73.3" r="2.6" class="s6dd-fmuted" style="stroke-width:1.3"/>
+  <circle cx="527.3" cy="58.0" r="2.6" class="s6dd-fmuted" style="stroke-width:1.3"/>
+  <circle cx="535.0" cy="73.3" r="2.6" class="s6dd-fmuted" style="stroke-width:1.3"/>
+  <circle cx="543.2" cy="58.0" r="2.6" class="s6dd-fmuted" style="stroke-width:1.3"/>
+  <circle cx="551.9" cy="73.3" r="2.6" class="s6dd-fmuted" style="stroke-width:1.3"/>
+  <circle cx="561.4" cy="58.0" r="2.6" class="s6dd-fmuted" style="stroke-width:1.3"/>
+  <circle cx="571.8" cy="73.3" r="2.6" class="s6dd-fmuted" style="stroke-width:1.3"/>
+  <circle cx="583.4" cy="58.0" r="2.6" class="s6dd-fmuted" style="stroke-width:1.3"/>
+  <circle cx="596.8" cy="73.3" r="2.6" class="s6dd-fmuted" style="stroke-width:1.3"/>
+  <circle cx="613.3" cy="58.0" r="2.6" class="s6dd-fmuted" style="stroke-width:1.3"/>
+  <circle cx="637.3" cy="73.3" r="2.6" class="s6dd-fmuted" style="stroke-width:1.3"/>
+  <text x="412.0" y="112.0" class="s6dd-tmuted" style="font-size:13px" text-anchor="middle">농도 높다</text>
+  <text x="658.0" y="112.0" class="s6dd-tmuted" style="font-size:13px" text-anchor="middle">농도 낮다</text>
+  <text x="700.0" y="311.0" class="s6dd-tmuted" style="font-size:13px" text-anchor="end">모식도 — 화살표는 방향만 나타낸다</text>
+  <line x1="310.0" y1="306.0" x2="403.0" y2="306.0" class="s6dd-sink" style="stroke-width:1.4"/>
+  <polygon points="410.0,306.0 400.0,310.5 400.0,301.5" class="s6dd-fink"/>
+  <text x="424.0" y="311.0" class="s6dd-tink" style="font-size:14px" text-anchor="middle">x</text>
+</svg>

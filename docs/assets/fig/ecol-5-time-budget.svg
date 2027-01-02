@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 352" role="img" aria-labelledby="t-ecol-5-time-budget d-ecol-5-time-budget">
+  <title id="t-ecol-5-time-budget">그림 생태학 5-1 포식자의 시간 예산 — 찾는 시간과 처리 시간</title>
+  <desc id="d-ecol-5-time-budget">하루 활동 시간 T = 12시간을 찾는 시간과 처리 시간으로 쪼갠 막대 그림이다. 처리 칸 하나는 먹이 1마리를 쫓고 먹고 소화하는 데 드는 시간 h = 0.4시간이다. 먹이가 드물면 거의 모든 시간을 찾는 데 쓰고(찾는 시간 11시간, 처리 1시간) 2.5마리를 먹으며, 중간이면 찾는 시간 8시간·처리 시간 4시간으로 10마리, 먹이가 아주 많으면 찾는 시간이 0에 가까워져 12시간을 모두 처리에 쓰고 30마리를 먹는다. 마지막 경우가 최대 포식률 T 나누기 h 이며, 먹이를 만나는 횟수는 찾는 시간에만 비례한다는 점이 포화를 낳는다.</desc>
+  <style>.ecol-5-time-budget-t{font-size:14px;fill:var(--fig-ink)} .ecol-5-time-budget-s{font-size:13px;fill:var(--fig-muted)} .ecol-5-time-budget-b{font-size:14px;fill:var(--fig-ink);font-weight:600} .ecol-5-time-budget-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .ecol-5-time-budget-k{font-size:12px;fill:var(--fig-muted)} .ecol-5-time-budget-ser{font-size:13px;fill:var(--fig-ink)} .ecol-5-time-budget-cnt{font-size:14px;fill:var(--fig-ink);font-weight:600}</style>
+  <text x="360" y="30" text-anchor="middle" class="ecol-5-time-budget-h">전체 활동 시간 T = 12시간을 어떻게 쪼개는가</text>
+  <rect x="190" y="44" width="22" height="14" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1"/>
+  <text x="218" y="55" text-anchor="start" class="ecol-5-time-budget-s">찾는 시간</text>
+  <rect x="300" y="44" width="22" height="14" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1"/>
+  <text x="328" y="55" text-anchor="start" class="ecol-5-time-budget-s">처리 시간 (칸 하나 = 먹이 1마리, h = 0.4시간)</text>
+  <text x="94" y="112" text-anchor="end" class="ecol-5-time-budget-b">먹이가 드묾</text>
+  <rect x="104" y="92" width="429" height="34" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.2"/>
+  <text x="318.5" y="114" text-anchor="middle" class="ecol-5-time-budget-ser">11시간</text>
+  <rect x="533" y="92" width="39" height="34" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.2"/>
+  <line x1="548.6" y1="92" x2="548.6" y2="126" style="fill:none;stroke:var(--fig-amber);stroke-width:0.8;stroke-opacity:0.75"/>
+  <line x1="564.2" y1="92" x2="564.2" y2="126" style="fill:none;stroke:var(--fig-amber);stroke-width:0.8;stroke-opacity:0.75"/>
+  <line x1="564.2" y1="92" x2="564.2" y2="126" style="fill:none;stroke:var(--fig-amber);stroke-width:1;stroke-dasharray:3 2"/>
+  <text x="584" y="106" text-anchor="start" class="ecol-5-time-budget-k">먹은 수</text>
+  <text x="584" y="122" text-anchor="start" class="ecol-5-time-budget-cnt">2.5마리</text>
+  <text x="94" y="184" text-anchor="end" class="ecol-5-time-budget-b">중간</text>
+  <rect x="104" y="164" width="312" height="34" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.2"/>
+  <text x="260" y="186" text-anchor="middle" class="ecol-5-time-budget-ser">8시간</text>
+  <rect x="416" y="164" width="156" height="34" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.2"/>
+  <line x1="431.6" y1="164" x2="431.6" y2="198" style="fill:none;stroke:var(--fig-amber);stroke-width:0.8;stroke-opacity:0.75"/>
+  <line x1="447.2" y1="164" x2="447.2" y2="198" style="fill:none;stroke:var(--fig-amber);stroke-width:0.8;stroke-opacity:0.75"/>
+  <line x1="462.8" y1="164" x2="462.8" y2="198" style="fill:none;stroke:var(--fig-amber);stroke-width:0.8;stroke-opacity:0.75"/>
+  <line x1="478.4" y1="164" x2="478.4" y2="198" style="fill:none;stroke:var(--fig-amber);stroke-width:0.8;stroke-opacity:0.75"/>
+  <line x1="494" y1="164" x2="494" y2="198" style="fill:none;stroke:var(--fig-amber);stroke-width:0.8;stroke-opacity:0.75"/>
+  <line x1="509.6" y1="164" x2="509.6" y2="198" style="fill:none;stroke:var(--fig-amber);stroke-width:0.8;stroke-opacity:0.75"/>
+  <line x1="525.2" y1="164" x2="525.2" y2="198" style="fill:none;stroke:var(--fig-amber);stroke-width:0.8;stroke-opacity:0.75"/>
+  <line x1="540.8" y1="164" x2="540.8" y2="198" style="fill:none;stroke:var(--fig-amber);stroke-width:0.8;stroke-opacity:0.75"/>
+  <line x1="556.4" y1="164" x2="556.4" y2="198" style="fill:none;stroke:var(--fig-amber);stroke-width:0.8;stroke-opacity:0.75"/>
+  <text x="584" y="178" text-anchor="start" class="ecol-5-time-budget-k">먹은 수</text>
+  <text x="584" y="194" text-anchor="start" class="ecol-5-time-budget-cnt">10마리</text>
+  <text x="94" y="256" text-anchor="end" class="ecol-5-time-budget-b">먹이가 아주 많음</text>
+  <rect x="104" y="236" width="468" height="34" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.2"/>
+  <line x1="119.6" y1="236" x2="119.6" y2="270" style="fill:none;stroke:var(--fig-amber);stroke-width:0.8;stroke-opacity:0.75"/>
+  <line x1="135.2" y1="236" x2="135.2" y2="270" style="fill:none;stroke:var(--fig-amber);stroke-width:0.8;stroke-opacity:0.75"/>
+  <line x1="150.8" y1="236" x2="150.8" y2="270" style="fill:none;stroke:var(--fig-amber);stroke-width:0.8;stroke-opacity:0.75"/>
+  <line x1="166.4" y1="236" x2="166.4" y2="270" style="fill:none;stroke:var(--fig-amber);stroke-width:0.8;stroke-opacity:0.75"/>
+  <line x1="182" y1="236" x2="182" y2="270" style="fill:none;stroke:var(--fig-amber);stroke-width:0.8;stroke-opacity:0.75"/>
+  <line x1="197.6" y1="236" x2="197.6" y2="270" style="fill:none;stroke:var(--fig-amber);stroke-width:0.8;stroke-opacity:0.75"/>
+  <line x1="213.2" y1="236" x2="213.2" y2="270" style="fill:none;stroke:var(--fig-amber);stroke-width:0.8;stroke-opacity:0.75"/>
+  <line x1="228.8" y1="236" x2="228.8" y2="270" style="fill:none;stroke:var(--fig-amber);stroke-width:0.8;stroke-opacity:0.75"/>
+  <line x1="244.4" y1="236" x2="244.4" y2="270" style="fill:none;stroke:var(--fig-amber);stroke-width:0.8;stroke-opacity:0.75"/>
+  <line x1="260" y1="236" x2="260" y2="270" style="fill:none;stroke:var(--fig-amber);stroke-width:0.8;stroke-opacity:0.75"/>
+  <line x1="275.6" y1="236" x2="275.6" y2="270" style="fill:none;stroke:var(--fig-amber);stroke-width:0.8;stroke-opacity:0.75"/>
+  <line x1="291.2" y1="236" x2="291.2" y2="270" style="fill:none;stroke:var(--fig-amber);stroke-width:0.8;stroke-opacity:0.75"/>
+  <line x1="306.8" y1="236" x2="306.8" y2="270" style="fill:none;stroke:var(--fig-amber);stroke-width:0.8;stroke-opacity:0.75"/>
+  <line x1="322.4" y1="236" x2="322.4" y2="270" style="fill:none;stroke:var(--fig-amber);stroke-width:0.8;stroke-opacity:0.75"/>
+  <line x1="338" y1="236" x2="338" y2="270" style="fill:none;stroke:var(--fig-amber);stroke-width:0.8;stroke-opacity:0.75"/>
+  <line x1="353.6" y1="236" x2="353.6" y2="270" style="fill:none;stroke:var(--fig-amber);stroke-width:0.8;stroke-opacity:0.75"/>
+  <line x1="369.2" y1="236" x2="369.2" y2="270" style="fill:none;stroke:var(--fig-amber);stroke-width:0.8;stroke-opacity:0.75"/>
+  <line x1="384.8" y1="236" x2="384.8" y2="270" style="fill:none;stroke:var(--fig-amber);stroke-width:0.8;stroke-opacity:0.75"/>
+  <line x1="400.4" y1="236" x2="400.4" y2="270" style="fill:none;stroke:var(--fig-amber);stroke-width:0.8;stroke-opacity:0.75"/>
+  <line x1="416" y1="236" x2="416" y2="270" style="fill:none;stroke:var(--fig-amber);stroke-width:0.8;stroke-opacity:0.75"/>
+  <line x1="431.6" y1="236" x2="431.6" y2="270" style="fill:none;stroke:var(--fig-amber);stroke-width:0.8;stroke-opacity:0.75"/>
+  <line x1="447.2" y1="236" x2="447.2" y2="270" style="fill:none;stroke:var(--fig-amber);stroke-width:0.8;stroke-opacity:0.75"/>
+  <line x1="462.8" y1="236" x2="462.8" y2="270" style="fill:none;stroke:var(--fig-amber);stroke-width:0.8;stroke-opacity:0.75"/>
+  <line x1="478.4" y1="236" x2="478.4" y2="270" style="fill:none;stroke:var(--fig-amber);stroke-width:0.8;stroke-opacity:0.75"/>
+  <line x1="494" y1="236" x2="494" y2="270" style="fill:none;stroke:var(--fig-amber);stroke-width:0.8;stroke-opacity:0.75"/>
+  <line x1="509.6" y1="236" x2="509.6" y2="270" style="fill:none;stroke:var(--fig-amber);stroke-width:0.8;stroke-opacity:0.75"/>
+  <line x1="525.2" y1="236" x2="525.2" y2="270" style="fill:none;stroke:var(--fig-amber);stroke-width:0.8;stroke-opacity:0.75"/>
+  <line x1="540.8" y1="236" x2="540.8" y2="270" style="fill:none;stroke:var(--fig-amber);stroke-width:0.8;stroke-opacity:0.75"/>
+  <line x1="556.4" y1="236" x2="556.4" y2="270" style="fill:none;stroke:var(--fig-amber);stroke-width:0.8;stroke-opacity:0.75"/>
+  <text x="584" y="250" text-anchor="start" class="ecol-5-time-budget-k">먹은 수</text>
+  <text x="584" y="266" text-anchor="start" class="ecol-5-time-budget-cnt">30마리</text>
+  <line x1="104" y1="280" x2="572" y2="280" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="104" y1="280" x2="104" y2="285" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="104" y="300" text-anchor="middle" class="ecol-5-time-budget-s">0</text>
+  <line x1="182" y1="280" x2="182" y2="285" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="182" y="300" text-anchor="middle" class="ecol-5-time-budget-s">2</text>
+  <line x1="260" y1="280" x2="260" y2="285" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="260" y="300" text-anchor="middle" class="ecol-5-time-budget-s">4</text>
+  <line x1="338" y1="280" x2="338" y2="285" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="338" y="300" text-anchor="middle" class="ecol-5-time-budget-s">6</text>
+  <line x1="416" y1="280" x2="416" y2="285" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="416" y="300" text-anchor="middle" class="ecol-5-time-budget-s">8</text>
+  <line x1="494" y1="280" x2="494" y2="285" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="494" y="300" text-anchor="middle" class="ecol-5-time-budget-s">10</text>
+  <line x1="572" y1="280" x2="572" y2="285" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="572" y="300" text-anchor="middle" class="ecol-5-time-budget-s">12</text>
+  <text x="338" y="320" text-anchor="middle" class="ecol-5-time-budget-t">시간 (h)</text>
+  <text x="584" y="300" text-anchor="start" class="ecol-5-time-budget-b">최대 = T / h</text>
+</svg>

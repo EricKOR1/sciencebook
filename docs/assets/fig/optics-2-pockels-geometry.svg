@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" role="img" aria-labelledby="t-optics-2-pockels-geometry d-optics-2-pockels-geometry">
+  <title id="t-optics-2-pockels-geometry">그림 광학 2-17 포켈스 효과의 두 배치 — 세로형과 가로형</title>
+  <desc id="d-optics-2-pockels-geometry">모식도(비율은 실제와 다름). 왼쪽 세로형: 결정 양 끝의 전극 고리가 빛의 진행 방향과 나란한 전기장을 만들고 E = V/L 이다. 오른쪽 가로형: 결정 위아래의 전극이 빛에 수직인 전기장을 만들고 E = V/d 이다. d 는 전극 간격, L 은 결정 길이이다.</desc>
+  <style>
+    .o2pg-sink{fill:none;stroke:var(--fig-ink)}
+    .o2pg-fink{fill:var(--fig-ink);stroke:none}
+    .o2pg-tink{fill:var(--fig-ink)}
+    .o2pg-smuted{fill:none;stroke:var(--fig-muted)}
+    .o2pg-fmuted{fill:var(--fig-muted);stroke:none}
+    .o2pg-tmuted{fill:var(--fig-muted)}
+    .o2pg-sline{fill:none;stroke:var(--fig-line)}
+    .o2pg-fline{fill:var(--fig-line);stroke:none}
+    .o2pg-tline{fill:var(--fig-line)}
+    .o2pg-sblue{fill:none;stroke:var(--fig-blue)}
+    .o2pg-fblue{fill:var(--fig-blue);stroke:none}
+    .o2pg-tblue{fill:var(--fig-blue)}
+    .o2pg-sred{fill:none;stroke:var(--fig-red)}
+    .o2pg-fred{fill:var(--fig-red);stroke:none}
+    .o2pg-tred{fill:var(--fig-red)}
+    .o2pg-samber{fill:none;stroke:var(--fig-amber)}
+    .o2pg-famber{fill:var(--fig-amber);stroke:none}
+    .o2pg-tamber{fill:var(--fig-amber)}
+    .o2pg-sviolet{fill:none;stroke:var(--fig-violet)}
+    .o2pg-fviolet{fill:var(--fig-violet);stroke:none}
+    .o2pg-tviolet{fill:var(--fig-violet)}
+    .o2pg-it{font-style:italic}
+    .o2pg-b{font-weight:600}
+  </style>
+  <text x="180.0" y="26.0" class="o2pg-tink o2pg-b" style="font-size:16px" text-anchor="middle">세로형(KDP)</text>
+  <text x="540.0" y="26.0" class="o2pg-tink o2pg-b" style="font-size:16px" text-anchor="middle">가로형(LiNbO<tspan dy="4" style="font-size:12px">3</tspan><tspan dy="-4">&#8203;</tspan>)</text>
+  <line x1="360.0" y1="45.0" x2="360.0" y2="300.0" class="o2pg-sline" style="stroke-width:1"/>
+  <rect x="90.0" y="100.0" width="180.0" height="80.0" rx="3" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <rect x="82.0" y="92.0" width="8.0" height="34.0" rx="1" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.4"/>
+  <rect x="82.0" y="154.0" width="8.0" height="34.0" rx="1" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.4"/>
+  <rect x="270.0" y="92.0" width="8.0" height="34.0" rx="1" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.4"/>
+  <rect x="270.0" y="154.0" width="8.0" height="34.0" rx="1" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.4"/>
+  <line x1="20.0" y1="140.0" x2="337.0" y2="140.0" class="o2pg-sred" style="stroke-width:2.2"/>
+  <polygon points="345.0,140.0 335.0,144.5 335.0,135.5" class="o2pg-fred"/>
+  <text x="22.0" y="130.0" class="o2pg-tred" style="font-size:15px" text-anchor="start">빛 </text>
+  <line x1="115.0" y1="120.0" x2="237.0" y2="120.0" class="o2pg-sblue" style="stroke-width:2.2"/>
+  <polygon points="245.0,120.0 235.0,124.5 235.0,115.5" class="o2pg-fblue"/>
+  <text x="180.0" y="113.0" class="o2pg-tblue" style="font-size:14px" text-anchor="middle">전기장 <tspan class="o2pg-it">E</tspan></text>
+  <text x="180.0" y="166.0" class="o2pg-tviolet" style="font-size:14px" text-anchor="middle">광축 <tspan class="o2pg-it">z</tspan> ∥ 빛</text>
+  <line x1="86.0" y1="92.0" x2="86.0" y2="66.0" class="o2pg-sink" style="stroke-width:1.3"/>
+  <line x1="274.0" y1="92.0" x2="274.0" y2="66.0" class="o2pg-sink" style="stroke-width:1.3"/>
+  <line x1="86.0" y1="66.0" x2="160.0" y2="66.0" class="o2pg-sink" style="stroke-width:1.3"/>
+  <line x1="200.0" y1="66.0" x2="274.0" y2="66.0" class="o2pg-sink" style="stroke-width:1.3"/>
+  <text x="180.0" y="71.0" class="o2pg-tink" style="font-size:16px" text-anchor="middle"><tspan class="o2pg-it">V</tspan></text>
+  <text x="86.0" y="208.0" class="o2pg-tamber" style="font-size:14px" text-anchor="middle">전극 고리</text>
+  <line x1="98.0" y1="228.0" x2="262.0" y2="228.0" class="o2pg-smuted" style="stroke-width:1.2"/>
+  <polygon points="270.0,228.0 260.0,232.5 260.0,223.5" class="o2pg-fmuted"/>
+  <polygon points="90.0,228.0 100.0,223.5 100.0,232.5" class="o2pg-fmuted"/>
+  <text x="180.0" y="247.0" class="o2pg-tink" style="font-size:15px" text-anchor="middle">길이 <tspan class="o2pg-it">L</tspan></text>
+  <text x="180.0" y="285.0" class="o2pg-tink o2pg-b" style="font-size:17px" text-anchor="middle"><tspan class="o2pg-it">E</tspan> = <tspan class="o2pg-it">V</tspan>/<tspan class="o2pg-it">L</tspan></text>
+  <rect x="440.0" y="105.0" width="200.0" height="70.0" rx="3" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <rect x="440.0" y="96.0" width="200.0" height="9.0" rx="1" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.4"/>
+  <rect x="440.0" y="175.0" width="200.0" height="9.0" rx="1" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.4"/>
+  <line x1="372.0" y1="140.0" x2="700.0" y2="140.0" class="o2pg-sred" style="stroke-width:2.2"/>
+  <polygon points="708.0,140.0 698.0,144.5 698.0,135.5" class="o2pg-fred"/>
+  <text x="374.0" y="130.0" class="o2pg-tred" style="font-size:15px" text-anchor="start">빛</text>
+  <line x1="465.0" y1="170.0" x2="465.0" y2="118.0" class="o2pg-sblue" style="stroke-width:2.2"/>
+  <polygon points="465.0,110.0 469.5,120.0 460.5,120.0" class="o2pg-fblue"/>
+  <text x="474.0" y="128.0" class="o2pg-tblue" style="font-size:14px" text-anchor="start">전기장 <tspan class="o2pg-it">E</tspan></text>
+  <text x="545.0" y="166.0" class="o2pg-tviolet" style="font-size:14px" text-anchor="middle">광축 <tspan class="o2pg-it">z</tspan> ∥ 전기장</text>
+  <line x1="620.0" y1="96.0" x2="620.0" y2="66.0" class="o2pg-sink" style="stroke-width:1.3"/>
+  <line x1="620.0" y1="66.0" x2="682.0" y2="66.0" class="o2pg-sink" style="stroke-width:1.3"/>
+  <line x1="682.0" y1="66.0" x2="682.0" y2="76.0" class="o2pg-sink" style="stroke-width:1.3"/>
+  <text x="682.0" y="94.0" class="o2pg-tink" style="font-size:16px" text-anchor="middle"><tspan class="o2pg-it">V</tspan></text>
+  <line x1="682.0" y1="102.0" x2="682.0" y2="205.0" class="o2pg-sink" style="stroke-width:1.3"/>
+  <line x1="682.0" y1="205.0" x2="620.0" y2="205.0" class="o2pg-sink" style="stroke-width:1.3"/>
+  <line x1="620.0" y1="205.0" x2="620.0" y2="184.0" class="o2pg-sink" style="stroke-width:1.3"/>
+  <text x="520.0" y="88.0" class="o2pg-tamber" style="font-size:14px" text-anchor="middle">전극</text>
+  <line x1="425.0" y1="113.0" x2="425.0" y2="167.0" class="o2pg-smuted" style="stroke-width:1.2"/>
+  <polygon points="425.0,175.0 420.5,165.0 429.5,165.0" class="o2pg-fmuted"/>
+  <polygon points="425.0,105.0 429.5,115.0 420.5,115.0" class="o2pg-fmuted"/>
+  <text x="414.0" y="166.0" class="o2pg-tink" style="font-size:16px" text-anchor="end"><tspan class="o2pg-it">d</tspan></text>
+  <line x1="448.0" y1="228.0" x2="632.0" y2="228.0" class="o2pg-smuted" style="stroke-width:1.2"/>
+  <polygon points="640.0,228.0 630.0,232.5 630.0,223.5" class="o2pg-fmuted"/>
+  <polygon points="440.0,228.0 450.0,223.5 450.0,232.5" class="o2pg-fmuted"/>
+  <text x="540.0" y="247.0" class="o2pg-tink" style="font-size:15px" text-anchor="middle">길이 <tspan class="o2pg-it">L</tspan></text>
+  <text x="540.0" y="285.0" class="o2pg-tink o2pg-b" style="font-size:17px" text-anchor="middle"><tspan class="o2pg-it">E</tspan> = <tspan class="o2pg-it">V</tspan>/<tspan class="o2pg-it">d</tspan></text>
+  <text x="360.0" y="314.0" class="o2pg-tmuted" style="font-size:13px" text-anchor="middle">모식도 — 비율은 실제와 다름</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" class="fig-small" role="img" aria-labelledby="t-umath-9-isoperimetric-ring d-umath-9-isoperimetric-ring">
+  <title id="t-umath-9-isoperimetric-ring">그림 수학 도구 9-5 둘레를 dℓ만큼 늘릴 때 늘어나는 넓이</title>
+  <desc id="d-umath-9-isoperimetric-ring">반지름 ρ인 원(실선)의 둘레를 dℓ만큼 늘린 원(점선). 두 원 사이의 얇은 고리가 늘어난 넓이이며 그 크기는 ρ dℓ이다. 고리의 두께는 크게 부풀려 그렸다.</desc>
+  <style>.u9isoperimetric-ring-t{font-size:14px;fill:var(--fig-ink)} .u9isoperimetric-ring-s{font-size:14px;fill:var(--fig-muted)} .u9isoperimetric-ring-b{font-size:14.5px;fill:var(--fig-ink);font-weight:600} .u9isoperimetric-ring-i{font-style:italic}</style>
+  <circle cx="150" cy="145" r="111" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.8;stroke-dasharray:6 4"/>
+  <circle cx="150" cy="145" r="95" style="fill:var(--fig-paper);stroke:var(--fig-blue);stroke-width:2.4"/>
+  <circle cx="150" cy="145" r="3.5" style="fill:var(--fig-ink);stroke:none"/>
+  <line x1="150" y1="145" x2="221.9" y2="94.6" style="stroke:var(--fig-blue);stroke-width:2;fill:none"/>
+  <path d="M227.8 90.5 L222.5 98.6 L218.4 92.7 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <text x="182" y="107" class="u9isoperimetric-ring-b u9isoperimetric-ring-i" text-anchor="middle" style="fill:var(--fig-blue)">ρ</text>
+  <text x="150" y="187" class="u9isoperimetric-ring-t" text-anchor="middle">넓이 A = πρ²</text>
+  <line x1="252" y1="159.3" x2="292" y2="175" style="stroke:var(--fig-muted);stroke-width:1.2;fill:none"/>
+  <text x="296" y="80" class="u9isoperimetric-ring-t" text-anchor="start" style="fill:var(--fig-blue)">안쪽 둘레 ℓ = 2πρ</text>
+  <text x="296" y="104" class="u9isoperimetric-ring-t" text-anchor="start">바깥쪽 둘레 ℓ + dℓ</text>
+  <text x="296" y="180" class="u9isoperimetric-ring-b" text-anchor="start">고리의 넓이</text>
+  <text x="296" y="203" class="u9isoperimetric-ring-b" text-anchor="start">dA = ρ dℓ</text>
+  <text x="240" y="285" class="u9isoperimetric-ring-s" text-anchor="middle">고리의 두께는 부풀려 그렸다.</text>
+</svg>

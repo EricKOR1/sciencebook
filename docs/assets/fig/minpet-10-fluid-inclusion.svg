@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 580" role="img" aria-labelledby="t-minpet-10-fluid-inclusion d-minpet-10-fluid-inclusion">
+  <title id="t-minpet-10-fluid-inclusion">그림 광물·암석학 10-7 유체 포유물을 읽는 법</title>
+  <desc id="d-minpet-10-fluid-inclusion">왼쪽 위는 석영 한 알의 성장 띠 세 개와 가운데 띠에 갇힌 포유물 다섯 개다. 셋은 액체가 대부분이고 기포가 작으며, 둘은 기체가 대부분이고 액체가 테두리에만 남아 있다 — 한 성장 띠에 두 가지가 함께 있는 비등 집합이다. 오른쪽 위는 가열 실험 세 칸으로, 데울수록 기포가 작아지다가 균질화 온도 285 ℃ 에서 사라진다. 왼쪽 아래는 냉각 실험 두 칸으로, 마지막 얼음이 녹는 온도가 빙점이다. 오른쪽 아래 P-T 칸에서 포화 증기압선과 등용선(기울기 20 bar/℃)이 285 ℃, 70 bar 에서 만난다. 액체는 가로줄 무늬, 기체는 속이 빈 것으로 그렸다.</desc>
+  <defs>
+    <pattern id="minpet-10-fluid-inclusion-p-liq" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" style="fill:var(--fig-soft-blue)"/><path d="M 0 4 L 8 4" style="stroke:var(--fig-blue);stroke-width:1.3;fill:none"/></pattern>
+    <pattern id="minpet-10-fluid-inclusion-p-ice" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" style="fill:var(--fig-soft-teal)"/><path d="M 0 8 L 8 0 M 0 0 L 8 8" style="stroke:var(--fig-teal);stroke-width:1.1;fill:none"/></pattern>
+  </defs>
+  <text x="20" y="32" text-anchor="start" style="font-size:14px;fill:var(--fig-ink);font-weight:700">(가) 성장 띠에 갇힌 포유물</text>
+  <polygon points="74,64 206,64 232,160 206,256 74,256 48,160" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1.8"/>
+  <polygon points="94,92 186,92 212,160 186,228 94,228 68,160" style="fill:none;stroke:var(--fig-amber);stroke-width:2.0"/>
+  <polygon points="116,122 164,122 190,160 164,198 116,198 90,160" style="fill:none;stroke:var(--fig-line);stroke-width:1.2"/>
+  <text x="140" y="272" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-muted)">석영 한 알 (성장 띠 세 개)</text>
+  <ellipse cx="140" cy="92" rx="13" ry="9" style="fill:url(#minpet-10-fluid-inclusion-p-liq);stroke:var(--fig-blue);stroke-width:1.6"/>
+  <circle cx="140" cy="92" r="7.38" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.4"/>
+  <ellipse cx="199" cy="126" rx="13" ry="9" style="fill:url(#minpet-10-fluid-inclusion-p-liq);stroke:var(--fig-blue);stroke-width:1.6"/>
+  <circle cx="199" cy="126" r="2.52" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.4"/>
+  <ellipse cx="199" cy="194" rx="13" ry="9" style="fill:url(#minpet-10-fluid-inclusion-p-liq);stroke:var(--fig-blue);stroke-width:1.6"/>
+  <circle cx="199" cy="194" r="7.2" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.4"/>
+  <ellipse cx="140" cy="228" rx="13" ry="9" style="fill:url(#minpet-10-fluid-inclusion-p-liq);stroke:var(--fig-blue);stroke-width:1.6"/>
+  <circle cx="140" cy="228" r="2.7" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.4"/>
+  <ellipse cx="81" cy="126" rx="13" ry="9" style="fill:url(#minpet-10-fluid-inclusion-p-liq);stroke:var(--fig-blue);stroke-width:1.6"/>
+  <circle cx="81" cy="126" r="2.97" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.4"/>
+  <text x="20" y="55" text-anchor="start" style="font-size:13.5px;fill:var(--fig-red);font-weight:700">비등 집합</text>
+  <line x1="80" y1="53" x2="123.1" y2="80.2" style="stroke:var(--fig-red);stroke-width:1.4;fill:none"/>
+  <polygon points="129,84 121.6,82.6 124.5,78" style="fill:var(--fig-red);stroke:none"/>
+  <text x="20" y="294" text-anchor="start" style="font-size:12px;fill:var(--fig-muted)">● 액체 우세 셋 · 기체 우세 둘이 한 띠에</text>
+  <text x="276" y="32" text-anchor="start" style="font-size:14px;fill:var(--fig-ink);font-weight:700">(나) 가열 — 기포가 사라지는 온도가 균질화 온도</text>
+  <rect x="290" y="52" width="118" height="108" rx="5" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1.2"/>
+  <ellipse cx="349" cy="104" rx="40" ry="27" style="fill:url(#minpet-10-fluid-inclusion-p-liq);stroke:var(--fig-blue);stroke-width:1.6"/>
+  <circle cx="349" cy="104" r="12.42" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.4"/>
+  <text x="349" y="178" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);font-weight:700">① 실온</text>
+  <line x1="412" y1="106" x2="416" y2="106" style="stroke:var(--fig-amber);stroke-width:2.4;fill:none"/>
+  <polygon points="424,106 416.63,109.12 416.63,102.88" style="fill:var(--fig-amber);stroke:none"/>
+  <rect x="428" y="52" width="118" height="108" rx="5" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1.2"/>
+  <ellipse cx="487" cy="104" rx="40" ry="27" style="fill:url(#minpet-10-fluid-inclusion-p-liq);stroke:var(--fig-blue);stroke-width:1.6"/>
+  <circle cx="487" cy="104" r="7.29" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.4"/>
+  <text x="487" y="178" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);font-weight:700">② 데우는 중</text>
+  <line x1="550" y1="106" x2="554" y2="106" style="stroke:var(--fig-amber);stroke-width:2.4;fill:none"/>
+  <polygon points="562,106 554.63,109.12 554.63,102.88" style="fill:var(--fig-amber);stroke:none"/>
+  <rect x="566" y="52" width="118" height="108" rx="5" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1.2"/>
+  <ellipse cx="625" cy="104" rx="40" ry="27" style="fill:url(#minpet-10-fluid-inclusion-p-liq);stroke:var(--fig-blue);stroke-width:1.6"/>
+  <text x="625" y="178" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);font-weight:700">③ Th = 285 ℃</text>
+  <text x="290" y="200" text-anchor="start" style="font-size:12px;fill:var(--fig-muted)">기포는 식으면서 생긴 것이다 — Th 는 가둘 때 온도의 아래 끝값.</text>
+  <text x="20" y="332" text-anchor="start" style="font-size:14px;fill:var(--fig-ink);font-weight:700">(다) 냉각 — 마지막 얼음이 녹는 온도가 빙점</text>
+  <rect x="24" y="352" width="128" height="106" rx="5" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1.2"/>
+  <ellipse cx="88" cy="404" rx="44" ry="29" style="fill:url(#minpet-10-fluid-inclusion-p-ice);stroke:var(--fig-teal);stroke-width:1.6"/>
+  <circle cx="88" cy="404" r="9" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.4"/>
+  <text x="88" y="408" text-anchor="middle" style="font-size:11px;fill:var(--fig-ink)"></text>
+  <text x="88" y="476" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-ink);font-weight:700">① 얼린 뒤</text>
+  <rect x="172" y="352" width="128" height="106" rx="5" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1.2"/>
+  <ellipse cx="236" cy="404" rx="44" ry="29" style="fill:url(#minpet-10-fluid-inclusion-p-liq);stroke:var(--fig-blue);stroke-width:1.6"/>
+  <circle cx="222" cy="404" r="7.5" style="fill:url(#minpet-10-fluid-inclusion-p-ice);stroke:var(--fig-teal);stroke-width:1.4"/>
+  <circle cx="248" cy="400" r="9" style="fill:var(--fig-paper);stroke:var(--fig-ink);stroke-width:1.4"/>
+  <text x="236" y="476" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-ink);font-weight:700">② 마지막 얼음이 녹는 순간</text>
+  <text x="172" y="500" text-anchor="middle" style="font-size:13.5px;fill:var(--fig-red);font-weight:700">Tm(ice) = −4.2 ℃  →  염분 약 6.7 wt% NaCl 상당</text>
+  <text x="172" y="520" text-anchor="middle" style="font-size:12px;fill:var(--fig-muted)">빙점 강하는 용질 입자 수에만 반응하므로 ‘상당값’이다.</text>
+  <text x="372" y="332" text-anchor="start" style="font-size:14px;fill:var(--fig-ink);font-weight:700">(라) P–T 평면</text>
+  <rect x="426" y="352" width="240" height="164" style="fill:var(--fig-paper);stroke:none"/>
+  <rect x="426" y="352" width="240" height="164" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="426" y1="516" x2="426" y2="521" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="426" y="531" text-anchor="middle" style="font-size:11px;fill:var(--fig-muted)">200</text>
+  <line x1="486" y1="516" x2="486" y2="521" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="486" y="531" text-anchor="middle" style="font-size:11px;fill:var(--fig-muted)">250</text>
+  <line x1="546" y1="516" x2="546" y2="521" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="546" y="531" text-anchor="middle" style="font-size:11px;fill:var(--fig-muted)">300</text>
+  <line x1="606" y1="516" x2="606" y2="521" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="606" y="531" text-anchor="middle" style="font-size:11px;fill:var(--fig-muted)">350</text>
+  <line x1="666" y1="516" x2="666" y2="521" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="666" y="531" text-anchor="middle" style="font-size:11px;fill:var(--fig-muted)">400</text>
+  <text x="546" y="548" text-anchor="middle" style="font-size:12px;fill:var(--fig-ink)">온도 (℃)</text>
+  <line x1="421" y1="516" x2="426" y2="516" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="417" y="520" text-anchor="end" style="font-size:11px;fill:var(--fig-muted)">0</text>
+  <line x1="421" y1="461.33" x2="426" y2="461.33" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="417" y="465.33" text-anchor="end" style="font-size:11px;fill:var(--fig-muted)">400</text>
+  <line x1="421" y1="406.67" x2="426" y2="406.67" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="417" y="410.67" text-anchor="end" style="font-size:11px;fill:var(--fig-muted)">800</text>
+  <line x1="421" y1="352" x2="426" y2="352" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="417" y="356" text-anchor="end" style="font-size:11px;fill:var(--fig-muted)">1200</text>
+  <text x="386" y="434" text-anchor="middle" transform="rotate(-90 386 434)" style="font-size:12px;fill:var(--fig-ink)">압력 (bar)</text>
+  <polyline points="426,513.87 428.4,513.78 430.8,513.69 433.2,513.59 435.6,513.5 438,513.39 440.4,513.29 442.8,513.18 445.2,513.07 447.6,512.95 450,512.83 452.4,512.71 454.8,512.58 457.2,512.45 459.6,512.32 462,512.18 464.4,512.04 466.8,511.89 469.2,511.74 471.6,511.58 474,511.43 476.4,511.26 478.8,511.1 481.2,510.92 483.6,510.75 486,510.57 488.4,510.38 490.8,510.19 493.2,509.99 495.6,509.79 498,509.59 500.4,509.38 502.8,509.16 505.2,508.94 507.6,508.71 510,508.48 512.4,508.24 514.8,508 517.2,507.75 519.6,507.49 522,507.23 524.4,506.96 526.8,506.69 529.2,506.41 531.6,506.12 534,505.83 536.4,505.53 538.8,505.22 541.2,504.91 543.6,504.59 546,504.26 548.4,503.93 550.8,503.59 553.2,503.24 555.6,502.88 558,502.52 560.4,502.15 562.8,501.77 565.2,501.38 567.6,500.98 570,500.58 572.4,500.17 574.8,499.74 577.2,499.31 579.6,498.88 582,498.43 584.4,497.97 586.8,497.5 589.2,497.03 591.6,496.54 594,496.05 596.4,495.54 598.8,495.02 601.2,494.5 603.6,493.96 606,493.41 608.4,492.85 610.8,492.28 613.2,491.69 615.6,491.1 618,490.49 620.4,489.87 622.8,489.23 625.2,488.58 627.6,487.92 630,487.24 632.4,486.54" style="fill:none;stroke:var(--fig-blue);stroke-width:2.6"/>
+  <polyline points="528,506.43 594,356.1" style="fill:none;stroke:var(--fig-violet);stroke-width:2.4;stroke-dasharray:7,4"/>
+  <circle cx="528" cy="506.43" r="5" style="fill:var(--fig-ink);stroke:var(--fig-paper);stroke-width:1"/>
+  <line x1="532" y1="502.43" x2="546" y2="481.83" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="549.6" y="480.47" text-anchor="start" style="font-size:12px;fill:var(--fig-ink);font-weight:700">285 ℃, 70 bar</text>
+  <text x="579.6" y="382.07" text-anchor="end" style="font-size:12.5px;fill:var(--fig-violet);font-weight:700">등용선</text>
+  <text x="663.6" y="512" text-anchor="end" style="font-size:12.5px;fill:var(--fig-blue);font-weight:700">포화 증기압선</text>
+  <text x="546" y="566" text-anchor="middle" style="font-size:12px;fill:var(--fig-muted)">비등 집합이면 가둠 압력이 포화 증기압선 위라서 보정이 필요 없다.</text>
+</svg>

@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" role="img" aria-labelledby="t-mbio-2-oric-initiation d-mbio-2-oric-initiation">
+  <title id="t-mbio-2-oric-initiation">그림 분자생물학 2-4 대장균 oriC 의 구조와 개시 단계</title>
+  <desc id="d-mbio-2-oric-initiation">위: oriC 약 250 bp 의 선형 지도(모식). 왼쪽 끝에 A·T 가 많은 13 bp 반복 L, M, R(풀림 구간), 오른쪽으로 DnaA 상자들이 있다. 진한 주황은 고친화 상자 R1, R2, R4, 연한 주황은 저친화 상자, 회색 삼각형은 IHF 결합 자리, 작은 세로선은 GATC 11개로 풀림 구간과 그 주변에 몰려 있다. 아래 왼쪽: (1) DnaA–ATP 가 상자를 채워 나선 필라멘트를 만든다 → (2) 풀림 구간이 녹아 단일 가닥 거품이 생긴다 → (3) DnaC 가 DnaB 고리 두 개를 두 단일 가닥에 하나씩 반대 방향으로 끼운다. 아래 오른쪽: 개시 뒤 재개시를 막는 장치. SeqA 가 한 가닥에만 메틸기가 있는 반메틸화 GATC 를 덮고, 분기점이 실은 β 집게 위의 Hda 가 DnaA–ATP 를 DnaA–ADP 로 바꾼다.</desc>
+  <text x="360.0" y="26.0" text-anchor="middle" style="font-size:15px;fill:var(--fig-ink);font-weight:700">oriC 지도(약 250 bp, 모식)</text>
+  <line x1="40.0" y1="84.0" x2="690.0" y2="84.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2.2;stroke-linecap:round"/>
+  <rect x="50.4" y="71.0" width="33.8" height="26.0" rx="3" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <text x="67.3" y="89.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-green);font-weight:700">L</text>
+  <rect x="89.4" y="71.0" width="33.8" height="26.0" rx="3" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <text x="106.3" y="89.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-green);font-weight:700">M</text>
+  <rect x="128.4" y="71.0" width="33.8" height="26.0" rx="3" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <text x="145.3" y="89.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-green);font-weight:700">R</text>
+  <text x="105.0" y="62.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-green)">13 bp 반복 ×3(AT 풍부 풀림 구간)</text>
+  <rect x="206.4" y="74.0" width="23.4" height="20.0" rx="2" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1.3"/>
+  <text x="218.1" y="116.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);font-weight:700">R1</text>
+  <rect x="279.2" y="74.0" width="23.4" height="20.0" rx="2" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.3"/>
+  <text x="290.9" y="116.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">R5M</text>
+  <rect x="315.6" y="74.0" width="23.4" height="20.0" rx="2" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.3"/>
+  <text x="327.3" y="116.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">I1</text>
+  <rect x="349.4" y="74.0" width="23.4" height="20.0" rx="2" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.3"/>
+  <text x="361.1" y="116.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">I2</text>
+  <rect x="388.4" y="74.0" width="23.4" height="20.0" rx="2" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1.3"/>
+  <text x="400.1" y="116.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);font-weight:700">R2</text>
+  <rect x="435.2" y="74.0" width="23.4" height="20.0" rx="2" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.3"/>
+  <text x="446.9" y="116.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">C3</text>
+  <rect x="469.0" y="74.0" width="23.4" height="20.0" rx="2" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.3"/>
+  <text x="480.7" y="116.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">R3</text>
+  <rect x="502.8" y="74.0" width="23.4" height="20.0" rx="2" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.3"/>
+  <text x="514.5" y="116.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">C2</text>
+  <rect x="536.6" y="74.0" width="23.4" height="20.0" rx="2" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.3"/>
+  <text x="548.3" y="116.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">I3</text>
+  <rect x="570.4" y="74.0" width="23.4" height="20.0" rx="2" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.3"/>
+  <text x="582.1" y="116.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">C1</text>
+  <rect x="632.8" y="74.0" width="23.4" height="20.0" rx="2" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1.3"/>
+  <text x="644.5" y="116.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);font-weight:700">R4</text>
+  <polygon points="240.0,96.0 256.0,96.0 248.0,82.0" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1;stroke-linejoin:round"/>
+  <text x="248.0" y="116.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">IHF</text>
+  <line x1="47.8" y1="124.0" x2="47.8" y2="136.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2;stroke-linecap:round"/>
+  <line x1="68.6" y1="124.0" x2="68.6" y2="136.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2;stroke-linecap:round"/>
+  <line x1="86.8" y1="124.0" x2="86.8" y2="136.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2;stroke-linecap:round"/>
+  <line x1="107.6" y1="124.0" x2="107.6" y2="136.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2;stroke-linecap:round"/>
+  <line x1="120.6" y1="124.0" x2="120.6" y2="136.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2;stroke-linecap:round"/>
+  <line x1="141.4" y1="124.0" x2="141.4" y2="136.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2;stroke-linecap:round"/>
+  <line x1="162.2" y1="124.0" x2="162.2" y2="136.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2;stroke-linecap:round"/>
+  <line x1="180.4" y1="124.0" x2="180.4" y2="136.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2;stroke-linecap:round"/>
+  <line x1="237.6" y1="124.0" x2="237.6" y2="136.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2;stroke-linecap:round"/>
+  <line x1="333.8" y1="124.0" x2="333.8" y2="136.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2;stroke-linecap:round"/>
+  <line x1="596.4" y1="124.0" x2="596.4" y2="136.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2;stroke-linecap:round"/>
+  <rect x="70.0" y="149.0" width="16.0" height="13.0" rx="0" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
+  <text x="92.0" y="160.0" text-anchor="start" style="font-size:13px;fill:var(--fig-ink)">고친화 DnaA 상자</text>
+  <rect x="230.0" y="149.0" width="16.0" height="13.0" rx="0" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1"/>
+  <text x="252.0" y="160.0" text-anchor="start" style="font-size:13px;fill:var(--fig-ink)">저친화 상자(DnaA–ATP 가 주로 채움)</text>
+  <line x1="510.0" y1="149.0" x2="510.0" y2="161.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2;stroke-linecap:round"/>
+  <text x="518.0" y="160.0" text-anchor="start" style="font-size:13px;fill:var(--fig-ink)">GATC(대부분 왼쪽에 몰림)</text>
+  <line x1="18.0" y1="178.0" x2="702.0" y2="178.0" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:4 4;stroke-linecap:round"/>
+  <text x="232.0" y="202.0" text-anchor="middle" style="font-size:15px;fill:var(--fig-ink);font-weight:700">개시의 세 단계</text>
+  <text x="30.0" y="232.0" text-anchor="start" style="font-size:14px;fill:var(--fig-ink);font-weight:700">(1)</text>
+  <line x1="60.0" y1="280.0" x2="420.0" y2="280.0" style="fill:none;stroke:var(--fig-blue);stroke-width:2.2;stroke-linecap:round"/>
+  <line x1="60.0" y1="288.0" x2="420.0" y2="288.0" style="fill:none;stroke:var(--fig-blue);stroke-width:2.2;stroke-linecap:round"/>
+  <rect x="70.0" y="276.0" width="60.0" height="16.0" rx="3" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
+  <circle cx="160.0" cy="268.0" r="10" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
+  <text x="160.0" y="272.5" text-anchor="middle" style="font-size:12px;fill:var(--fig-paper);font-weight:700">T</text>
+  <circle cx="186.0" cy="261.7" r="10" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
+  <text x="186.0" y="266.2" text-anchor="middle" style="font-size:12px;fill:var(--fig-paper);font-weight:700">T</text>
+  <circle cx="212.0" cy="260.2" r="10" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
+  <text x="212.0" y="264.7" text-anchor="middle" style="font-size:12px;fill:var(--fig-paper);font-weight:700">T</text>
+  <circle cx="238.0" cy="264.6" r="10" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
+  <text x="238.0" y="269.1" text-anchor="middle" style="font-size:12px;fill:var(--fig-paper);font-weight:700">T</text>
+  <circle cx="264.0" cy="271.5" r="10" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
+  <text x="264.0" y="276.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-paper);font-weight:700">T</text>
+  <circle cx="290.0" cy="275.8" r="10" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
+  <text x="290.0" y="280.3" text-anchor="middle" style="font-size:12px;fill:var(--fig-paper);font-weight:700">T</text>
+  <circle cx="316.0" cy="274.2" r="10" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
+  <text x="316.0" y="278.7" text-anchor="middle" style="font-size:12px;fill:var(--fig-paper);font-weight:700">T</text>
+  <circle cx="342.0" cy="267.9" r="10" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
+  <text x="342.0" y="272.4" text-anchor="middle" style="font-size:12px;fill:var(--fig-paper);font-weight:700">T</text>
+  <circle cx="368.0" cy="261.7" r="10" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
+  <text x="368.0" y="266.2" text-anchor="middle" style="font-size:12px;fill:var(--fig-paper);font-weight:700">T</text>
+  <text x="290.0" y="236.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-amber)">DnaA–ATP 필라멘트(T = ATP)</text>
+  <text x="30.0" y="334.0" text-anchor="start" style="font-size:14px;fill:var(--fig-ink);font-weight:700">(2)</text>
+  <line x1="60.0" y1="336.0" x2="80.0" y2="336.0" style="fill:none;stroke:var(--fig-blue);stroke-width:2.2;stroke-linecap:round"/>
+  <line x1="60.0" y1="344.0" x2="80.0" y2="344.0" style="fill:none;stroke:var(--fig-blue);stroke-width:2.2;stroke-linecap:round"/>
+  <path d="M80,336.0 Q105,314.0 130,336.0" style="fill:none;stroke:var(--fig-blue);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round"/>
+  <path d="M80,344.0 Q105,366.0 130,344.0" style="fill:none;stroke:var(--fig-blue);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round"/>
+  <line x1="130.0" y1="336.0" x2="420.0" y2="336.0" style="fill:none;stroke:var(--fig-blue);stroke-width:2.2;stroke-linecap:round"/>
+  <line x1="130.0" y1="344.0" x2="420.0" y2="344.0" style="fill:none;stroke:var(--fig-blue);stroke-width:2.2;stroke-linecap:round"/>
+  <circle cx="160.0" cy="322.0" r="10" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
+  <text x="160.0" y="326.5" text-anchor="middle" style="font-size:12px;fill:var(--fig-paper);font-weight:700">T</text>
+  <circle cx="186.0" cy="317.3" r="10" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
+  <text x="186.0" y="321.8" text-anchor="middle" style="font-size:12px;fill:var(--fig-paper);font-weight:700">T</text>
+  <circle cx="212.0" cy="316.2" r="10" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
+  <text x="212.0" y="320.7" text-anchor="middle" style="font-size:12px;fill:var(--fig-paper);font-weight:700">T</text>
+  <circle cx="238.0" cy="319.4" r="10" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
+  <text x="238.0" y="323.9" text-anchor="middle" style="font-size:12px;fill:var(--fig-paper);font-weight:700">T</text>
+  <circle cx="264.0" cy="324.7" r="10" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
+  <text x="264.0" y="329.2" text-anchor="middle" style="font-size:12px;fill:var(--fig-paper);font-weight:700">T</text>
+  <circle cx="290.0" cy="327.9" r="10" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
+  <text x="290.0" y="332.4" text-anchor="middle" style="font-size:12px;fill:var(--fig-paper);font-weight:700">T</text>
+  <circle cx="316.0" cy="326.6" r="10" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
+  <text x="316.0" y="331.1" text-anchor="middle" style="font-size:12px;fill:var(--fig-paper);font-weight:700">T</text>
+  <circle cx="342.0" cy="321.9" r="10" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
+  <text x="342.0" y="326.4" text-anchor="middle" style="font-size:12px;fill:var(--fig-paper);font-weight:700">T</text>
+  <circle cx="368.0" cy="317.2" r="10" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
+  <text x="368.0" y="321.7" text-anchor="middle" style="font-size:12px;fill:var(--fig-paper);font-weight:700">T</text>
+  <text x="105.0" y="384.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">풀림 구간이 녹음</text>
+  <text x="30.0" y="428.0" text-anchor="start" style="font-size:14px;fill:var(--fig-ink);font-weight:700">(3)</text>
+  <line x1="56.0" y1="434.0" x2="90.0" y2="434.0" style="fill:none;stroke:var(--fig-blue);stroke-width:2.2;stroke-linecap:round"/>
+  <line x1="56.0" y1="442.0" x2="90.0" y2="442.0" style="fill:none;stroke:var(--fig-blue);stroke-width:2.2;stroke-linecap:round"/>
+  <path d="M90,434.0 C110,398.0 210,398.0 230,434.0" style="fill:none;stroke:var(--fig-blue);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round"/>
+  <path d="M90,442.0 C110,478.0 210,478.0 230,442.0" style="fill:none;stroke:var(--fig-blue);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round"/>
+  <line x1="230.0" y1="434.0" x2="420.0" y2="434.0" style="fill:none;stroke:var(--fig-blue);stroke-width:2.2;stroke-linecap:round"/>
+  <line x1="230.0" y1="442.0" x2="420.0" y2="442.0" style="fill:none;stroke:var(--fig-blue);stroke-width:2.2;stroke-linecap:round"/>
+  <text x="56.0" y="424.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-blue)">5′</text>
+  <text x="56.0" y="464.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-blue)">3′</text>
+  <ellipse cx="198.0" cy="407.0" rx="9" ry="15" style="fill:none;stroke:var(--fig-teal);stroke-width:4"/>
+  <ellipse cx="122.0" cy="469.0" rx="9" ry="15" style="fill:none;stroke:var(--fig-teal);stroke-width:4"/>
+  <line x1="212.0" y1="386.0" x2="238.4" y2="386.0" style="fill:none;stroke:var(--fig-teal);stroke-width:2;stroke-linecap:round"/>
+  <polygon points="244.0,386.0 236.9,389.8 236.9,382.2" style="fill:var(--fig-teal);stroke:var(--fig-teal);stroke-width:1;stroke-linejoin:round"/>
+  <line x1="108.0" y1="490.0" x2="81.6" y2="490.0" style="fill:none;stroke:var(--fig-teal);stroke-width:2;stroke-linecap:round"/>
+  <polygon points="76.0,490.0 83.1,486.2 83.1,493.8" style="fill:var(--fig-teal);stroke:var(--fig-teal);stroke-width:1;stroke-linejoin:round"/>
+  <text x="198.0" y="378.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-teal);font-weight:700">DnaB</text>
+  <text x="122.0" y="512.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-teal);font-weight:700">DnaB</text>
+  <ellipse cx="176.0" cy="392.0" rx="10" ry="7" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.2"/>
+  <ellipse cx="144.0" cy="484.0" rx="10" ry="7" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.2"/>
+  <text x="258.0" y="488.0" text-anchor="start" style="font-size:13px;fill:var(--fig-ink)">DnaC(보라)가 DnaB 고리를</text>
+  <text x="258.0" y="506.0" text-anchor="start" style="font-size:13px;fill:var(--fig-ink)">한 가닥에 하나씩 끼움</text>
+  <text x="258.0" y="406.0" text-anchor="start" style="font-size:13px;fill:var(--fig-ink)">두 헬리케이스는 반대 방향</text>
+  <rect x="452.0" y="216.0" width="252.0" height="330.0" rx="8" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.2"/>
+  <text x="578.0" y="240.0" text-anchor="middle" style="font-size:15px;fill:var(--fig-ink);font-weight:700">개시 뒤 재개시 막기</text>
+  <line x1="474.0" y1="295.0" x2="682.0" y2="295.0" style="fill:none;stroke:var(--fig-blue);stroke-width:2.2;stroke-linecap:round"/>
+  <line x1="474.0" y1="305.0" x2="682.0" y2="305.0" style="fill:none;stroke:var(--fig-red);stroke-width:2.2;stroke-linecap:round"/>
+  <line x1="522.0" y1="293.0" x2="522.0" y2="281.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4;stroke-linecap:round"/>
+  <text x="522.0" y="278.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-ink)">CH₃</text>
+  <line x1="602.0" y1="293.0" x2="602.0" y2="281.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.4;stroke-linecap:round"/>
+  <text x="602.0" y="278.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-ink)">CH₃</text>
+  <ellipse cx="562.0" cy="300.0" rx="66" ry="15" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.6;opacity:0.85"/>
+  <text x="562.0" y="305.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-violet);font-weight:700">SeqA</text>
+  <text x="578.0" y="332.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">반메틸화 GATC 를 덮음</text>
+  <text x="578.0" y="350.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">(옛 가닥에만 CH₃, 새 가닥은 빨강)</text>
+  <line x1="474.0" y1="426.0" x2="682.0" y2="426.0" style="fill:none;stroke:var(--fig-blue);stroke-width:2.2;stroke-linecap:round"/>
+  <line x1="474.0" y1="434.0" x2="682.0" y2="434.0" style="fill:none;stroke:var(--fig-blue);stroke-width:2.2;stroke-linecap:round"/>
+  <ellipse cx="522.0" cy="430.0" rx="11" ry="24" style="fill:none;stroke:var(--fig-muted);stroke-width:4"/>
+  <text x="522.0" y="472.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">β 집게</text>
+  <ellipse cx="544.0" cy="402.0" rx="17" ry="11" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.4"/>
+  <text x="544.0" y="407.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-teal);font-weight:700">Hda</text>
+  <circle cx="612.0" cy="390.0" r="11" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
+  <text x="612.0" y="394.5" text-anchor="middle" style="font-size:12px;fill:var(--fig-paper);font-weight:700">T</text>
+  <circle cx="662.0" cy="390.0" r="11" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.4"/>
+  <text x="662.0" y="394.5" text-anchor="middle" style="font-size:12px;fill:var(--fig-amber);font-weight:700">D</text>
+  <line x1="626.0" y1="390.0" x2="643.1" y2="390.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.6;stroke-linecap:round"/>
+  <polygon points="648.0,390.0 641.8,393.3 641.8,386.7" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1;stroke-linejoin:round"/>
+  <text x="612.0" y="372.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-amber)">DnaA–ATP</text>
+  <text x="666.0" y="372.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-amber)">–ADP</text>
+  <text x="634.0" y="450.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">ATP 가수 분해</text>
+  <text x="634.0" y="468.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">(RIDA)</text>
+  <text x="578.0" y="506.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">T = ATP 결합, D = ADP 결합</text>
+  <text x="578.0" y="526.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">(각 장치의 시기는 모식)</text>
+</svg>

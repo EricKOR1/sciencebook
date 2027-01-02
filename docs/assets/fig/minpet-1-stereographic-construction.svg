@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 436" role="img" aria-labelledby="t-minpet-1-stereographic-construction d-minpet-1-stereographic-construction">
+  <title id="t-minpet-1-stereographic-construction">그림 광물·암석학 1-1 평사 투영의 작도</title>
+  <desc id="d-minpet-1-stereographic-construction">왼쪽은 결정을 감싼 구 위의 극점 P 를 남극 S 와 이어 적도면에 찍는 작도이고, 중심에서의 거리는 r = R tan(ρ/2) 이다. 오른쪽은 같은 작도로 얻은 투영 그림으로, 위 반구의 극점은 속이 찬 동그라미, 아래 반구의 극점은 속이 빈 동그라미다. 보기로 든 것은 능면체(점군 3̅m)의 여섯 면으로, 가운데 삼각형은 3회 축(가운데가 빈 것은 반전 중심이 함께 있다는 표시), 굵은 선 셋은 거울면, 가는 점선 끝의 렌즈꼴은 거울면에 수직인 2회 축이다.</desc>
+  <style>
+    .mp1-lbl{font-size:14px;fill:var(--fig-ink)}
+    .mp1-sm{font-size:12.5px;fill:var(--fig-muted)}
+    .mp1-hd{font-size:15px;fill:var(--fig-ink);font-weight:600}
+    .mp1-ink{fill:var(--fig-ink)} .mp1-mut{fill:var(--fig-muted)}
+    .mp1-mir{stroke:var(--fig-violet);stroke-width:3.4;fill:none}
+  </style>
+  <text x="178.00" y="26.00" class="mp1-hd" text-anchor="middle">(가) 구 위의 극점을 적도면에 옮긴다</text>
+  <text x="545.00" y="26.00" class="mp1-hd" text-anchor="middle">(나) 그 결과로 얻은 평사 투영</text>
+  <ellipse cx="178.0" cy="212.0" rx="112.0" ry="33.6" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6"/>
+  <circle cx="178.00" cy="212.00" r="112.00" style="fill:none;stroke:var(--fig-line);stroke-width:1.60"/>
+  <line x1="178.00" y1="84.00" x2="178.00" y2="340.00" style="stroke:var(--fig-line);stroke-width:1.20;stroke-dasharray:4 4"/>
+  <text x="178.00" y="78.00" class="mp1-sm" text-anchor="middle">N</text>
+  <text x="178.00" y="356.00" class="mp1-sm" text-anchor="middle">S (남극)</text>
+  <line x1="178.00" y1="212.00" x2="290.00" y2="212.00" style="stroke:var(--fig-muted);stroke-width:1.30;stroke-dasharray:3 3"/>
+  <text x="247.44" y="205.00" class="mp1-sm" text-anchor="middle">R</text>
+  <line x1="178.00" y1="212.00" x2="249.99" y2="126.20" style="stroke:var(--fig-green);stroke-width:2.20"/>
+  <line x1="178.00" y1="324.00" x2="249.99" y2="126.20" style="stroke:var(--fig-red);stroke-width:2.20;stroke-dasharray:6 4"/>
+  <path d="M178.00 168.00 A44.00 44.00 0 0 1 206.28 178.29" style="fill:none;stroke:var(--fig-muted);stroke-width:1.40"/>
+  <text x="198.00" y="160.00" class="mp1-lbl">ρ</text>
+  <circle cx="249.99" cy="126.20" r="5.00" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1.00"/>
+  <text x="259.99" y="120.20" class="mp1-hd">P</text>
+  <circle cx="218.76" cy="212.00" r="5.00" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1.00"/>
+  <text x="209.76" y="203.00" class="mp1-hd" text-anchor="end">P′</text>
+  <circle cx="178.00" cy="324.00" r="3.40" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1.00"/>
+  <circle cx="178.00" cy="212.00" r="2.60" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1.00"/>
+  <line x1="178.00" y1="275.60" x2="218.76" y2="275.60" style="stroke:var(--fig-red);stroke-width:1.40"/>
+  <line x1="178.00" y1="212.00" x2="178.00" y2="279.60" style="stroke:var(--fig-red);stroke-width:1.00;stroke-dasharray:2 3"/>
+  <line x1="218.76" y1="212.00" x2="218.76" y2="279.60" style="stroke:var(--fig-red);stroke-width:1.00;stroke-dasharray:2 3"/>
+  <text x="228.76" y="279.60" class="mp1-sm">r = R tan(ρ/2)</text>
+  <text x="178.00" y="392.00" class="mp1-sm" text-anchor="middle">ρ = 0° 면 중심, ρ = 90° 면 바탕 원 위에 찍힌다</text>
+  <circle cx="545.00" cy="206.00" r="112.00" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:2.00"/>
+  <line x1="433.00" y1="206.00" x2="657.00" y2="206.00" style="stroke:var(--fig-violet);stroke-width:3.40"/>
+  <line x1="601.00" y1="302.99" x2="489.00" y2="109.01" style="stroke:var(--fig-violet);stroke-width:3.40"/>
+  <line x1="601.00" y1="109.01" x2="489.00" y2="302.99" style="stroke:var(--fig-violet);stroke-width:3.40"/>
+  <line x1="545.00" y1="318.00" x2="545.00" y2="94.00" style="stroke:var(--fig-teal);stroke-width:1.00;stroke-dasharray:3 3"/>
+  <path d="M551.50 94.00 Q545.00 87.83 538.50 94.00 Q545.00 100.17 551.50 94.00 Z" style="fill:var(--fig-teal);stroke:var(--fig-teal);stroke-width:1.00"/>
+  <path d="M551.50 318.00 Q545.00 311.82 538.50 318.00 Q545.00 324.18 551.50 318.00 Z" style="fill:var(--fig-teal);stroke:var(--fig-teal);stroke-width:1.00"/>
+  <line x1="641.99" y1="150.00" x2="448.01" y2="262.00" style="stroke:var(--fig-teal);stroke-width:1.00;stroke-dasharray:3 3"/>
+  <path d="M444.76 256.37 Q442.66 265.09 451.26 267.63 Q453.35 258.91 444.76 256.37 Z" style="fill:var(--fig-teal);stroke:var(--fig-teal);stroke-width:1.00"/>
+  <path d="M638.74 144.37 Q636.65 153.09 645.24 155.63 Q647.34 146.91 638.74 144.37 Z" style="fill:var(--fig-teal);stroke:var(--fig-teal);stroke-width:1.00"/>
+  <line x1="448.01" y1="150.00" x2="641.99" y2="262.00" style="stroke:var(--fig-teal);stroke-width:1.00;stroke-dasharray:3 3"/>
+  <path d="M638.74 267.63 Q647.34 265.09 645.24 256.37 Q636.65 258.91 638.74 267.63 Z" style="fill:var(--fig-teal);stroke:var(--fig-teal);stroke-width:1.00"/>
+  <path d="M444.76 155.63 Q453.35 153.09 451.26 144.37 Q442.66 146.91 444.76 155.63 Z" style="fill:var(--fig-teal);stroke:var(--fig-teal);stroke-width:1.00"/>
+  <circle cx="585.76" cy="206.00" r="5.00" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1.00"/>
+  <circle cx="524.62" cy="170.70" r="5.00" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1.00"/>
+  <circle cx="524.62" cy="241.30" r="5.00" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1.00"/>
+  <circle cx="565.38" cy="170.70" r="5.40" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.60"/>
+  <circle cx="504.24" cy="206.00" r="5.40" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.60"/>
+  <circle cx="565.38" cy="241.30" r="5.40" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.60"/>
+  <path d="M545.00 197.50 L537.64 210.25 L552.36 210.25 Z" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1.00"/>
+  <circle cx="545.00" cy="206.00" r="2.00" style="fill:var(--fig-panel);stroke:var(--fig-panel);stroke-width:0.80"/>
+  <circle cx="545.00" cy="206.00" r="3.00" style="fill:var(--fig-panel);stroke:var(--fig-violet);stroke-width:1.40"/>
+  <text x="597.76" y="211.00" class="mp1-hd">P′</text>
+  <text x="545.00" y="348.00" class="mp1-sm" text-anchor="middle">능면체(점군 3̅m) — 위 반구의 면 3장과 아래 반구의 면 3장</text>
+  <text x="360.00" y="408.00" class="mp1-sm" text-anchor="middle">● 위 반구의 극점 · ○ 아래 반구의 극점 · ▲ 3회 축 · 렌즈꼴 = 2회 축 · 굵은 선 = 거울면</text>
+  <text x="360.00" y="428.00" class="mp1-sm" text-anchor="middle">등각 사상이므로 구면 위의 각이 투영 그림에서도 그대로 보존된다</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 350" class="fig-small" role="img" aria-labelledby="t-geophys-4-wadati-schematic d-geophys-4-wadati-schematic">
+  <title id="t-geophys-4-wadati-schematic">그림 지구물리학 4-3 와다치 도표의 생김새</title>
+  <desc id="d-geophys-4-wadati-schematic">가로축은 P파가 닿은 시각, 세로축은 S파와 P파 도착 시각의 차이인 모식 그래프이다(눈금 없음). 관측소들의 점은 한 직선 위에 놓이고, 직선을 늘여 가로축과 만나는 자리가 발진 시각이다. 직선에서 아래로 벗어난 점은 S파를 잘못 읽은 관측소이다.</desc>
+  <defs><marker id="geophys-4-wadati-schematic-ah-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.8 L10 5 L0 9.2 Z" style="fill:var(--fig-ink);stroke:none"/></marker></defs>
+  <path d="M58.00 296.00 L458.00 296.00" style="fill:none;stroke:var(--fig-ink);stroke-width:1.8;stroke-linejoin:round" marker-end="url(#geophys-4-wadati-schematic-ah-ink)"/>
+  <path d="M58.00 296.00 L58.00 30.00" style="fill:none;stroke:var(--fig-ink);stroke-width:1.8;stroke-linejoin:round" marker-end="url(#geophys-4-wadati-schematic-ah-ink)"/>
+  <path d="M128.00 296.00 L195.00 247.09" style="fill:none;stroke:var(--fig-blue);stroke-width:2;stroke-linejoin:round;stroke-dasharray:6 5"/>
+  <path d="M195.00 247.09 L424.00 79.92" style="fill:none;stroke:var(--fig-blue);stroke-width:2.4;stroke-linejoin:round"/>
+  <circle cx="205.00" cy="239.79" r="5.00" style="fill:var(--fig-blue);stroke:var(--fig-ink);stroke-width:1.4"/>
+  <circle cx="250.00" cy="206.94" r="5.00" style="fill:var(--fig-blue);stroke:var(--fig-ink);stroke-width:1.4"/>
+  <circle cx="298.00" cy="171.90" r="5.00" style="fill:var(--fig-blue);stroke:var(--fig-ink);stroke-width:1.4"/>
+  <circle cx="345.00" cy="137.59" r="5.00" style="fill:var(--fig-blue);stroke:var(--fig-ink);stroke-width:1.4"/>
+  <circle cx="408.00" cy="91.60" r="5.00" style="fill:var(--fig-blue);stroke:var(--fig-ink);stroke-width:1.4"/>
+  <circle cx="128.00" cy="296.00" r="5.00" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:2"/>
+  <text x="128.0" y="316.0" text-anchor="middle" style="fill:var(--fig-ink);font-size:13px;font-weight:600">t<tspan dy="4" style="font-size:.76em">0</tspan><tspan dy="-4"> 발진 시각</tspan></text>
+  <path d="M250.00 206.94 L345.00 206.94" style="fill:none;stroke:var(--fig-muted);stroke-width:1.5;stroke-linejoin:round"/>
+  <path d="M345.00 206.94 L345.00 137.59" style="fill:none;stroke:var(--fig-muted);stroke-width:1.5;stroke-linejoin:round"/>
+  <text x="353.0" y="188.3" text-anchor="start" style="fill:var(--fig-ink);font-size:13px;font-weight:600">기울기</text>
+  <text x="353.0" y="206.3" text-anchor="start" style="fill:var(--fig-ink);font-size:13px;font-weight:600">= V<tspan dy="4" style="font-size:.76em">P</tspan><tspan dy="-4">/V</tspan><tspan dy="4" style="font-size:.76em">S</tspan><tspan dy="-4"> − 1</tspan></text>
+  <circle cx="374.00" cy="234.42" r="5.00" style="fill:var(--fig-red);stroke:var(--fig-ink);stroke-width:1.4"/>
+  <text x="362.0" y="239.4" text-anchor="end" style="fill:var(--fig-red);font-size:13px">S파를 잘못 읽은 관측소</text>
+  <text x="454.0" y="316.0" text-anchor="end" style="fill:var(--fig-ink);font-size:13px">P파 도착 시각 t<tspan dy="4" style="font-size:.76em">P</tspan></text>
+  <text x="68.0" y="38.0" text-anchor="start" style="fill:var(--fig-ink);font-size:13px">t<tspan dy="4" style="font-size:.76em">S</tspan><tspan dy="-4"> − t</tspan><tspan dy="4" style="font-size:.76em">P</tspan></text>
+</svg>

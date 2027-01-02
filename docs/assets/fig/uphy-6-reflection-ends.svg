@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t-uphy-6-reflection-ends d-uphy-6-reflection-ends">
+  <title id="t-uphy-6-reflection-ends">그림 일반물리학 6-4 고정단과 자유단에서의 반사</title>
+  <desc id="d-uphy-6-reflection-ends">고정단에서는 끝점의 변위가 0이어야 하므로 반사 펄스가 뒤집혀(위상 π 변화) 돌아오고, 자유단(막대를 따라 미끄러지는 고리)에서는 끝의 기울기가 0이어야 하므로 뒤집히지 않고 돌아온다.</desc>
+  <style>
+    .u6re-t{font-size:14px;fill:var(--fig-ink)} .u6re-s{font-size:13px;fill:var(--fig-muted)}
+    .u6re-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .u6re-i{font-size:14px;fill:var(--fig-ink);font-style:italic}
+  </style>
+  <text x="30" y="30" class="u6re-b">고정단</text>
+  <path d="M50 100 L53 100 L56 100 L59 100 L62 100 L65 100 L68 100 L71 100 L74 100 L77 100 L80 100 L83 100 L86 100 L89 100 L92 100 L95 100 L98 100 L101 100 L104 100 L107 100 L110 100 L113 100 L116 100 L119 100 L122 100 L125 100 L128 100 L131 100 L134 99.9 L137 99.9 L140 99.8 L143 99.6 L146 99.4 L149 99 L152 98.5 L155 97.7 L158 96.6 L161 95.2 L164 93.2 L167 90.8 L170 87.9 L173 84.4 L176 80.4 L179 76 L182 71.5 L185 67 L188 62.8 L191 59.2 L194 56.4 L197 54.6 L200 54 L203 54.6 L206 56.4 L209 59.2 L212 62.8 L215 67 L218 71.5 L221 76 L224 80.4 L227 84.4 L230 87.9 L233 90.8 L236 93.2 L239 95.2 L242 96.6 L245 97.7 L248 98.5 L251 99 L254 99.4 L257 99.6 L260 99.8 L263 99.9 L266 99.9 L269 100 L272 100 L275 100 L278 100 L281 100 L284 100 L287 100 L290 100 L293 100 L296 100 L299 100 L302 100 L305 100 L308 100 L311 100 L314 100 L317 100 L320 100" style="fill:none;stroke:var(--fig-blue);stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="200" y1="38" x2="243" y2="38" style="stroke:var(--fig-blue);stroke-width:2;stroke-linecap:butt"/>
+  <path d="M250 38 L242 41.6 L242 34.4 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <text x="200" y="124" text-anchor="middle" class="u6re-s" style="fill:var(--fig-blue)">들어오는 펄스</text>
+  <rect x="320" y="40" width="14" height="120" rx="0" style="fill:var(--fig-soft-red);stroke:var(--fig-ink);stroke-width:1.5"/>
+  <text x="345" y="105" class="u6re-t" style="fill:var(--fig-muted);font-size:22px">→</text>
+  <path d="M380 100 L383 100 L386 100 L389 100 L392 100 L395 100 L398 100 L401 100 L404 100 L407 100 L410 100 L413 100 L416 100 L419 100 L422 100 L425 100 L428 100 L431 100 L434 100 L437 100 L440 100 L443 100 L446 100 L449 100 L452 100 L455 100.1 L458 100.2 L461 100.3 L464 100.4 L467 100.7 L470 101.1 L473 101.8 L476 102.6 L479 103.8 L482 105.4 L485 107.5 L488 110.1 L491 113.3 L494 116.9 L497 121 L500 125.5 L503 130 L506 134.4 L509 138.5 L512 141.8 L515 144.3 L518 145.7 L521 145.9 L524 144.9 L527 142.8 L530 139.7 L533 135.8 L536 131.5 L539 127 L542 122.5 L545 118.2 L548 114.4 L551 111.1 L554 108.3 L557 106.1 L560 104.3 L563 103 L566 102 L569 101.3 L572 100.8 L575 100.5 L578 100.3 L581 100.2 L584 100.1 L587 100.1 L590 100 L593 100 L596 100 L599 100 L602 100 L605 100 L608 100 L611 100 L614 100 L617 100 L620 100 L623 100 L626 100 L629 100 L632 100 L635 100 L638 100 L641 100 L644 100 L647 100 L650 100" style="fill:none;stroke:var(--fig-red);stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="540" y1="162" x2="497" y2="162" style="stroke:var(--fig-red);stroke-width:2;stroke-linecap:butt"/>
+  <path d="M490 162 L498 158.4 L498 165.6 Z" style="fill:var(--fig-red);stroke:none"/>
+  <text x="520" y="82" text-anchor="middle" class="u6re-s" style="fill:var(--fig-red)">돌아가는 펄스</text>
+  <rect x="650" y="40" width="14" height="120" rx="0" style="fill:var(--fig-soft-red);stroke:var(--fig-ink);stroke-width:1.5"/>
+  <text x="690" y="18" text-anchor="end" class="u6re-s">끝점 y = 0</text>
+  <text x="640" y="192" text-anchor="end" class="u6re-t" style="fill:var(--fig-red)">뒤집혀 돌아온다(위상 π 변화)</text>
+  <text x="30" y="215" class="u6re-b">자유단</text>
+  <path d="M50 285 L53 285 L56 285 L59 285 L62 285 L65 285 L68 285 L71 285 L74 285 L77 285 L80 285 L83 285 L86 285 L89 285 L92 285 L95 285 L98 285 L101 285 L104 285 L107 285 L110 285 L113 285 L116 285 L119 285 L122 285 L125 285 L128 285 L131 285 L134 284.9 L137 284.9 L140 284.8 L143 284.6 L146 284.4 L149 284 L152 283.5 L155 282.7 L158 281.6 L161 280.2 L164 278.2 L167 275.8 L170 272.9 L173 269.4 L176 265.4 L179 261 L182 256.5 L185 252 L188 247.8 L191 244.2 L194 241.4 L197 239.6 L200 239 L203 239.6 L206 241.4 L209 244.2 L212 247.8 L215 252 L218 256.5 L221 261 L224 265.4 L227 269.4 L230 272.9 L233 275.8 L236 278.2 L239 280.2 L242 281.6 L245 282.7 L248 283.5 L251 284 L254 284.4 L257 284.6 L260 284.8 L263 284.9 L266 284.9 L269 285 L272 285 L275 285 L278 285 L281 285 L284 285 L287 285 L290 285 L293 285 L296 285 L299 285 L302 285 L305 285 L308 285 L311 285 L314 285 L317 285 L320 285" style="fill:none;stroke:var(--fig-blue);stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="200" y1="223" x2="243" y2="223" style="stroke:var(--fig-blue);stroke-width:2;stroke-linecap:butt"/>
+  <path d="M250 223 L242 226.6 L242 219.4 Z" style="fill:var(--fig-blue);stroke:none"/>
+  <text x="200" y="309" text-anchor="middle" class="u6re-s" style="fill:var(--fig-blue)">들어오는 펄스</text>
+  <rect x="326" y="225" width="6" height="120" rx="0" style="fill:var(--fig-line);stroke:var(--fig-ink);stroke-width:1"/>
+  <circle cx="329" cy="285" r="7" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:2"/>
+  <text x="345" y="290" class="u6re-t" style="fill:var(--fig-muted);font-size:22px">→</text>
+  <path d="M380 285 L383 285 L386 285 L389 285 L392 285 L395 285 L398 285 L401 285 L404 285 L407 285 L410 285 L413 285 L416 285 L419 285 L422 285 L425 285 L428 285 L431 285 L434 285 L437 285 L440 285 L443 285 L446 285 L449 285 L452 285 L455 284.9 L458 284.8 L461 284.7 L464 284.6 L467 284.3 L470 283.9 L473 283.2 L476 282.4 L479 281.2 L482 279.6 L485 277.5 L488 274.9 L491 271.7 L494 268.1 L497 264 L500 259.5 L503 255 L506 250.6 L509 246.5 L512 243.2 L515 240.7 L518 239.3 L521 239.1 L524 240.1 L527 242.2 L530 245.3 L533 249.2 L536 253.5 L539 258 L542 262.5 L545 266.8 L548 270.6 L551 273.9 L554 276.7 L557 278.9 L560 280.7 L563 282 L566 283 L569 283.7 L572 284.2 L575 284.5 L578 284.7 L581 284.8 L584 284.9 L587 284.9 L590 285 L593 285 L596 285 L599 285 L602 285 L605 285 L608 285 L611 285 L614 285 L617 285 L620 285 L623 285 L626 285 L629 285 L632 285 L635 285 L638 285 L641 285 L644 285 L647 285 L650 285" style="fill:none;stroke:var(--fig-red);stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round"/>
+  <line x1="540" y1="223" x2="497" y2="223" style="stroke:var(--fig-red);stroke-width:2;stroke-linecap:butt"/>
+  <path d="M490 223 L498 219.4 L498 226.6 Z" style="fill:var(--fig-red);stroke:none"/>
+  <text x="520" y="309" text-anchor="middle" class="u6re-s" style="fill:var(--fig-red)">돌아가는 펄스</text>
+  <rect x="656" y="225" width="6" height="120" rx="0" style="fill:var(--fig-line);stroke:var(--fig-ink);stroke-width:1"/>
+  <circle cx="659" cy="285" r="7" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:2"/>
+  <text x="690" y="203" text-anchor="end" class="u6re-s">끝점 ∂y/∂x = 0</text>
+  <text x="640" y="339" text-anchor="end" class="u6re-t" style="fill:var(--fig-red)">그대로 돌아온다(위상 변화 없음)</text>
+  <text x="360" y="390" text-anchor="middle" class="u6re-s">자유단: 마찰 없이 막대를 따라 위아래로 움직이는 가벼운 고리에 줄 끝을 맨다(끝에 가로 힘이 작용하지 않는다)</text>
+</svg>

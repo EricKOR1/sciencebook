@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" class="fig-small" role="img" aria-labelledby="t-cmech-10-force-acceleration d-cmech-10-force-acceleration">
+  <title id="t-cmech-10-force-acceleration">그림 고전역학 10-16 속도에 비스듬한 힘과 가속도의 방향</title>
+  <desc id="d-cmech-10-force-acceleration">힘 F가 속도 u와 45°를 이룰 때(u = 0.80c인 보기) 가속도 a는 힘보다 속도에 수직인 쪽으로 기운다. 힘 벡터는 가속도에 나란한 첫째 항과 속도에 나란한 둘째 항의 합이다.</desc>
+  <style>
+    .cm10fa-ax{stroke:var(--fig-ink);stroke-width:1.4;fill:none}
+    .cm10fa-grid{stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:3 4;fill:none}
+    .cm10fa-t{font-size:14px;fill:var(--fig-ink)}
+    .cm10fa-s{font-size:13px;fill:var(--fig-muted)}
+    .cm10fa-b{font-size:14px;fill:var(--fig-ink);font-weight:600}
+    .cm10fa-tb{font-size:14px;fill:var(--fig-blue);font-weight:600}
+    .cm10fa-tr{font-size:14px;fill:var(--fig-red);font-weight:600}
+    .cm10fa-ta{font-size:14px;fill:var(--fig-amber);font-weight:600}
+    .cm10fa-box{fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1}
+    .cm10fa-dot{stroke:var(--fig-ink);stroke-width:1.2;stroke-dasharray:2 4;fill:none}
+  </style>
+  <line x1="60.0" y1="212.0" x2="380.0" y2="212.0" class="cm10fa-dot"/>
+  <path d="M184 212 A34 34 0 0 0 174.0 188.0" class="cm10fa-ax"/>
+  <text x="190.0" y="199.0" text-anchor="start" class="cm10fa-t">45°</text>
+  <line x1="150.0" y1="212.0" x2="341.0" y2="212.0" style="stroke:var(--fig-ink);stroke-width:2.2;fill:none"/>
+  <path d="M350.0 212.0 L340.0 216.2 L340.0 207.8 Z" style="fill:var(--fig-ink)"/>
+  <text x="356.0" y="232.0" text-anchor="start" class="cm10fa-b"><tspan font-weight="700">u</tspan></text>
+  <line x1="196.8" y1="82.0" x2="271.0" y2="82.0" style="stroke:var(--fig-green);stroke-width:2.4;fill:none"/>
+  <path d="M280.0 82.0 L270.0 86.2 L270.0 77.8 Z" style="fill:var(--fig-green)"/>
+  <line x1="150.0" y1="212.0" x2="193.8" y2="90.5" style="stroke:var(--fig-blue);stroke-width:2.8;fill:none"/>
+  <path d="M196.8 82.0 L197.4 92.8 L189.5 90.0 Z" style="fill:var(--fig-blue)"/>
+  <line x1="150.0" y1="212.0" x2="273.6" y2="88.4" style="stroke:var(--fig-red);stroke-width:2.8;fill:none"/>
+  <path d="M280.0 82.0 L275.9 92.0 L270.0 86.1 Z" style="fill:var(--fig-red)"/>
+  <text x="244.6" y="141.4" text-anchor="start" class="cm10fa-tr"><tspan font-weight="700">F</tspan></text>
+  <text x="159.4" y="147.0" text-anchor="end" class="cm10fa-tb" style="font-weight:400">γ<tspan dy="4" font-size="11">u</tspan><tspan dy="-4">m<tspan font-weight="700">a</tspan></tspan></text>
+  <text x="198.8" y="68.0" text-anchor="start" style="font-size:14px;font-weight:600;fill:var(--fig-green)">위 식의 둘째 항</text>
+  <circle cx="150" cy="212" r="6" style="fill:var(--fig-ink);stroke:var(--fig-paper);stroke-width:1.5"/>
+  <text x="20.0" y="258.0" text-anchor="start" class="cm10fa-s">보기로 고른 값: u = 0.80c, 힘과 속도 사이 45°</text>
+  <text x="20.0" y="279.0" text-anchor="start" class="cm10fa-s">화살표 길이는 힘의 단위로 맞추었다(<tspan font-weight="700">u</tspan> 는 방향만).</text>
+</svg>

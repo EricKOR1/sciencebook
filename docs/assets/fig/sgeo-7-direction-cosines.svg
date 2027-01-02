@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 392" role="img" aria-labelledby="t-sgeo-7-direction-cosines d-sgeo-7-direction-cosines">
+  <title id="t-sgeo-7-direction-cosines">그림 구조지질학 7-1 선과 면을 벡터로 — 동·북·위 좌표계</title>
+  <desc id="d-sgeo-7-direction-cosines">왼쪽은 선주향 120°, 침강각 25°인 선의 아래쪽 단위 벡터이다. 수평 성분의 길이는 cos p, 아래 성분의 길이는 sin p 이고, T 는 북에서 시계 방향으로 잰다. 오른쪽은 면 N30°E, 40°SE 이다(판을 가로지르는 선은 주향선, 판 위의 화살표는 경사 방향). 위로 향한 법선은 연직에서 40°만큼 경사 방향(120°)으로 넘어지고, 그 반대쪽 끝이 아래 반구의 극점 300°, 50° 가 된다.</desc>
+  
+  <polygon points="134.22,141.08 142.72,139.95 151.39,139.08 160.19,138.44 169.07,138.06 178.00,137.94 186.93,138.06 195.81,138.44 204.61,139.08 213.28,139.95 221.78,141.08 230.06,142.44 238.09,144.03 245.83,145.85 253.24,147.88 260.28,150.12 266.92,152.55 273.12,155.16 278.87,157.95 284.12,160.89 288.85,163.97 293.05,167.18 296.68,170.50 299.74,173.91 302.20,177.40 304.06,180.96 305.30,184.56 305.92,188.18 305.92,191.82 305.30,195.44 304.06,199.04 302.20,202.60 299.74,206.09 296.68,209.50 293.05,212.82 288.85,216.03 284.12,219.11 278.87,222.05 273.12,224.84 266.92,227.45 260.28,229.88 253.24,232.12 245.83,234.15 238.09,235.97 230.06,237.56 221.78,238.92 213.28,240.05 204.61,240.92 195.81,241.56 186.93,241.94 178.00,242.06 169.07,241.94 160.19,241.56 151.39,240.92 142.72,240.05 134.22,238.92 125.94,237.56 117.91,235.97 110.17,234.15 102.76,232.12 95.72,229.88 89.08,227.45 82.88,224.84 77.13,222.05 71.88,219.11 67.15,216.03 62.95,212.82 59.32,209.50 56.26,206.09 53.80,202.60 51.94,199.04 50.70,195.44 50.08,191.82 50.08,188.18 50.70,184.56 51.94,180.96 53.80,177.40 56.26,173.91 59.32,170.50 62.95,167.18 67.15,163.97 71.88,160.89 77.13,157.95 82.88,155.16 89.08,152.55 95.72,150.12 102.76,147.88 110.17,145.85 117.91,144.03 125.94,142.44 134.22,141.08" style="fill:var(--fig-panel);fill-opacity:0.6;stroke:var(--fig-line);stroke-width:1.2;stroke-linejoin:round" />
+  <line x1="178.00" y1="190.00" x2="50.02" y2="208.95" style="stroke:var(--fig-line);stroke-width:1"/>
+  <line x1="178.00" y1="190.00" x2="304.80" y2="171.23" style="stroke:var(--fig-muted);stroke-width:1.6"/>
+  <polygon points="312.71,170.06 305.80,174.08 304.93,168.21" style="fill:var(--fig-muted)" />
+  <text x="312.7" y="161.1" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">x = 동</text>
+  <line x1="178.00" y1="190.00" x2="224.58" y2="242.05" style="stroke:var(--fig-line);stroke-width:1"/>
+  <line x1="178.00" y1="190.00" x2="134.30" y2="141.17" style="stroke:var(--fig-muted);stroke-width:1.6"/>
+  <polygon points="128.97,135.21 136.13,138.76 131.71,142.72" style="fill:var(--fig-muted)" />
+  <text x="129.0" y="127.2" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">y = 북</text>
+  <line x1="178.00" y1="190.00" x2="178.00" y2="190.00" style="stroke:var(--fig-line);stroke-width:1"/>
+  <line x1="178.00" y1="190.00" x2="178.00" y2="67.03" style="stroke:var(--fig-muted);stroke-width:1.6"/>
+  <polygon points="178.00,59.03 180.97,66.46 175.03,66.46" style="fill:var(--fig-muted)" />
+  <text x="178.0" y="51.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">z = 위</text>
+  <polygon points="178.00,190.00 292.24,198.19 292.24,247.61" style="fill:var(--fig-soft-blue);fill-opacity:0.8" />
+  <line x1="178.00" y1="190.00" x2="292.24" y2="198.19" style="stroke:var(--fig-blue);stroke-width:2;stroke-dasharray:6 4"/>
+  <line x1="292.24" y1="198.19" x2="292.24" y2="247.61" style="stroke:var(--fig-blue);stroke-width:2;stroke-dasharray:6 4"/>
+  <line x1="178.00" y1="190.00" x2="282.42" y2="242.66" style="stroke:var(--fig-blue);stroke-width:3.2"/>
+  <polygon points="292.24,247.61 281.29,246.66 284.96,239.37" style="fill:var(--fig-blue)" />
+  <path d="M159.61 169.45 L163.18 168.98 L166.82 168.61 L170.52 168.35 L174.25 168.19 L178.00 168.13 L181.75 168.19 L185.48 168.35 L189.18 168.61 L192.82 168.98 L196.39 169.45 L199.87 170.02 L203.24 170.69 L206.49 171.46 L209.60 172.31 L212.56 173.25 L215.34 174.27 L217.95 175.37 L220.36 176.54 L222.57 177.77 L224.56 179.07 L226.32 180.41 L227.85 181.81 L229.13 183.24 L230.16 184.71 L230.94 186.20 L231.47 187.71 L231.73 189.24 L231.73 190.76 L231.47 192.29 L230.94 193.80" style="fill:none;stroke:var(--fig-red);stroke-width:2" />
+  <line x1="231.73" y1="190.76" x2="232.94" y2="186.05" style="stroke:var(--fig-red);stroke-width:2"/>
+  <polygon points="230.94,193.80 229.93,185.86 235.67,187.35" style="fill:var(--fig-red)" />
+  <text x="236.1" y="168.4" text-anchor="middle" style="font-size:13.5px;fill:var(--fig-red);font-weight:600;paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">T = 120°</text>
+  <text x="260.8" y="190.1" text-anchor="start" style="font-size:13.5px;fill:var(--fig-blue);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">cos p</text>
+  <text x="300.2" y="227.9" text-anchor="start" style="font-size:13.5px;fill:var(--fig-blue);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">sin p</text>
+  <path d="M223.38 193.25 L223.21 196.91 L222.69 200.52 L221.83 204.04 L220.64 207.46 L219.13 210.74" style="fill:none;stroke:var(--fig-blue);stroke-width:1.8" />
+  <text x="217.8" y="221.0" text-anchor="middle" style="font-size:13.5px;fill:var(--fig-blue);font-weight:600;paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">p</text>
+  <text x="296.2" y="267.6" text-anchor="middle" style="font-size:14px;fill:var(--fig-blue);font-weight:700;paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">선 120°, 25°</text>
+  <text x="180.0" y="374.0" text-anchor="middle" style="font-size:13.5px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">(cos p sin T, cos p cos T, −sin p)</text>
+  <text x="180.0" y="24.0" text-anchor="middle" style="font-size:15px;fill:var(--fig-ink);font-weight:700;paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">선 → 벡터</text>
+  <polygon points="496.22,141.08 504.72,139.95 513.39,139.08 522.19,138.44 531.07,138.06 540.00,137.94 548.93,138.06 557.81,138.44 566.61,139.08 575.28,139.95 583.78,141.08 592.06,142.44 600.09,144.03 607.83,145.85 615.24,147.88 622.28,150.12 628.92,152.55 635.12,155.16 640.87,157.95 646.12,160.89 650.85,163.97 655.05,167.18 658.68,170.50 661.74,173.91 664.20,177.40 666.06,180.96 667.30,184.56 667.92,188.18 667.92,191.82 667.30,195.44 666.06,199.04 664.20,202.60 661.74,206.09 658.68,209.50 655.05,212.82 650.85,216.03 646.12,219.11 640.87,222.05 635.12,224.84 628.92,227.45 622.28,229.88 615.24,232.12 607.83,234.15 600.09,235.97 592.06,237.56 583.78,238.92 575.28,240.05 566.61,240.92 557.81,241.56 548.93,241.94 540.00,242.06 531.07,241.94 522.19,241.56 513.39,240.92 504.72,240.05 496.22,238.92 487.94,237.56 479.91,235.97 472.17,234.15 464.76,232.12 457.72,229.88 451.08,227.45 444.88,224.84 439.13,222.05 433.88,219.11 429.15,216.03 424.95,212.82 421.32,209.50 418.26,206.09 415.80,202.60 413.94,199.04 412.70,195.44 412.08,191.82 412.08,188.18 412.70,184.56 413.94,180.96 415.80,177.40 418.26,173.91 421.32,170.50 424.95,167.18 429.15,163.97 433.88,160.89 439.13,157.95 444.88,155.16 451.08,152.55 457.72,150.12 464.76,147.88 472.17,145.85 479.91,144.03 487.94,142.44 496.22,141.08" style="fill:var(--fig-panel);fill-opacity:0.6;stroke:var(--fig-line);stroke-width:1.2;stroke-linejoin:round" />
+  <line x1="540.00" y1="190.00" x2="412.02" y2="208.95" style="stroke:var(--fig-line);stroke-width:1"/>
+  <line x1="540.00" y1="190.00" x2="666.80" y2="171.23" style="stroke:var(--fig-muted);stroke-width:1.6"/>
+  <polygon points="674.71,170.06 667.80,174.08 666.93,168.21" style="fill:var(--fig-muted)" />
+  <text x="674.7" y="161.1" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">x = 동</text>
+  <line x1="540.00" y1="190.00" x2="586.58" y2="242.05" style="stroke:var(--fig-line);stroke-width:1"/>
+  <line x1="540.00" y1="190.00" x2="496.30" y2="141.17" style="stroke:var(--fig-muted);stroke-width:1.6"/>
+  <polygon points="490.97,135.21 498.13,138.76 493.71,142.72" style="fill:var(--fig-muted)" />
+  <line x1="540.00" y1="190.00" x2="540.00" y2="190.00" style="stroke:var(--fig-line);stroke-width:1"/>
+  <line x1="540.00" y1="190.00" x2="540.00" y2="67.03" style="stroke:var(--fig-muted);stroke-width:1.6"/>
+  <polygon points="540.00,59.03 542.97,66.46 537.03,66.46" style="fill:var(--fig-muted)" />
+  <text x="540.0" y="51.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">z = 위</text>
+  <polygon points="632.66,214.04 482.02,85.98 447.34,165.96 597.98,294.02" style="fill:var(--fig-soft-amber);fill-opacity:0.8;stroke:var(--fig-amber);stroke-width:2;stroke-linejoin:round" />
+  <line x1="522.66" y1="229.99" x2="557.34" y2="150.01" style="stroke:var(--fig-amber);stroke-width:2"/>
+  <line x1="540.00" y1="190.00" x2="609.22" y2="248.85" style="stroke:var(--fig-amber);stroke-width:2"/>
+  <polygon points="615.32,254.03 607.74,251.48 611.58,246.96" style="fill:var(--fig-amber)" />
+  <line x1="540.00" y1="190.00" x2="617.43" y2="109.95" style="stroke:var(--fig-red);stroke-width:3.2"/>
+  <polygon points="625.08,102.05 620.91,112.23 615.04,106.55" style="fill:var(--fig-red)" />
+  <line x1="540.00" y1="190.00" x2="462.57" y2="270.05" style="stroke:var(--fig-green);stroke-width:3;stroke-dasharray:7 4"/>
+  <polygon points="454.92,277.95 459.09,267.77 464.96,273.45" style="fill:var(--fig-green)" />
+  <line x1="540.00" y1="190.00" x2="540.00" y2="67.03" style="stroke:var(--fig-muted);stroke-width:1.6"/>
+  <polygon points="540.00,59.03 542.97,66.46 537.03,66.46" style="fill:var(--fig-muted)" />
+  <path d="M540.00 131.53 L544.40 131.99 L548.77 132.73 L553.10 133.75 L557.37 135.04 L561.56 136.61 L565.64 138.43 L569.59 140.50 L573.40 142.81 L577.05 145.36 L580.51 148.12" style="fill:none;stroke:var(--fig-red);stroke-width:2" />
+  <text x="571.5" y="121.5" text-anchor="middle" style="font-size:13.5px;fill:var(--fig-red);font-weight:600;paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">40°</text>
+  <text x="633.1" y="98.0" text-anchor="start" style="font-size:14px;fill:var(--fig-red);font-weight:700;paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">법선 n</text>
+  <text x="448.9" y="298.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-green);font-weight:700;paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">극점 300°, 50°</text>
+  <text x="641.3" y="252.0" text-anchor="start" style="font-size:13px;fill:var(--fig-amber);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">경사 방향</text>
+  <text x="641.3" y="270.0" text-anchor="start" style="font-size:13px;fill:var(--fig-amber);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">120°</text>
+  <text x="457.0" y="137.2" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">y = 북</text>
+  <text x="540.0" y="374.0" text-anchor="middle" style="font-size:13.5px;fill:var(--fig-ink);paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">n = (sin δ sin d, sin δ cos d, cos δ)</text>
+  <text x="540.0" y="24.0" text-anchor="middle" style="font-size:15px;fill:var(--fig-ink);font-weight:700;paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">면 → 위쪽 법선과 극점</text>
+</svg>

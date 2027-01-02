@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" role="img" aria-labelledby="t-devbio-4-wing-disc-compartment d-devbio-4-wing-disc-compartment">
+  <title id="t-devbio-4-wing-disc-compartment">그림 발생생물학 4-12 날개 원기의 구획, 클론, 그리고 경계가 만드는 새 기울기</title>
+  <desc id="d-devbio-4-wing-disc-compartment">왼쪽: 날개 원기가 앞/뒤와 등/배 구획으로 나뉘고, 표지 클론은 모양이 제각각이어도 구획 경계를 넘지 않는다. 가운데: 뒤 구획이 내놓은 헤지호그를 받은 앞 구획의 경계 세포가 데카펜타플레직을 분비해 새 기울기를 만든다. 오른쪽: 펼쳐진 성충 날개의 같은 경계. 모두 모식도다.</desc>
+  <style>.devbio-4-wing-disc-compartment-t{font-size:15px;fill:var(--fig-ink)} .devbio-4-wing-disc-compartment-s{font-size:14px;fill:var(--fig-muted)} .devbio-4-wing-disc-compartment-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .devbio-4-wing-disc-compartment-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .devbio-4-wing-disc-compartment-m{font-size:14px;fill:var(--fig-ink)}</style>
+  <text x="150" y="26" text-anchor="middle" class="devbio-4-wing-disc-compartment-b">(가) 구획과 클론</text>
+  <ellipse cx="150" cy="180" rx="112" ry="86" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.6"/>
+  <path d="M150 94 A 112 86 0 0 1 150 266 L 150 266 A 112 86 0 0 0 150 94 Z" style="fill:var(--fig-soft-green);stroke:none;stroke-width:0;fill-opacity:0.5"/>
+  <line x1="150" y1="94" x2="150" y2="266" style="fill:none;stroke:var(--fig-violet);stroke-width:2.6"/>
+  <line x1="38" y1="180" x2="262" y2="180" style="fill:none;stroke:var(--fig-amber);stroke-width:2.2;stroke-dasharray:7 4"/>
+  <text x="94" y="84" text-anchor="middle" class="devbio-4-wing-disc-compartment-s">앞 구획</text>
+  <text x="206" y="84" text-anchor="middle" class="devbio-4-wing-disc-compartment-s">뒤 구획</text>
+  <text x="32" y="166" text-anchor="end" class="devbio-4-wing-disc-compartment-s">등</text>
+  <text x="32" y="200" text-anchor="end" class="devbio-4-wing-disc-compartment-s">배</text>
+  <path d="M148 112 L 148 164 Q 104 160 98 136 Q 94 118 120 110 Z" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.4"/>
+  <path d="M152 188 L 152 250 Q 194 242 202 216 Q 208 194 178 186 Z" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.4"/>
+  <path d="M152 156 L 152 118 Q 184 110 208 132 Q 226 150 190 160 Z" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <text x="150" y="290" text-anchor="middle" class="devbio-4-wing-disc-compartment-s" style="fill:var(--fig-green)">뒤 구획에 <tspan style="font-style:italic">engrailed</tspan></text>
+  <text x="150" y="310" text-anchor="middle" class="devbio-4-wing-disc-compartment-s" style="fill:var(--fig-amber)">등 구획에 <tspan style="font-style:italic">apterous</tspan></text>
+  <text x="150" y="334" text-anchor="middle" class="devbio-4-wing-disc-compartment-s">클론은 모양이 달라도</text>
+  <text x="150" y="354" text-anchor="middle" class="devbio-4-wing-disc-compartment-s">같은 선을 넘지 않는다</text>
+  <text x="400" y="26" text-anchor="middle" class="devbio-4-wing-disc-compartment-b">(나) 경계가 새 신호원이 된다</text>
+  <rect x="316" y="70" width="170" height="150" rx="0" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.2"/>
+  <rect x="401" y="70" width="85" height="150" rx="0" style="fill:var(--fig-soft-green);stroke:none;stroke-width:0;fill-opacity:0.5"/>
+  <line x1="401" y1="70" x2="401" y2="220" style="fill:none;stroke:var(--fig-violet);stroke-width:2.6"/>
+  <line x1="427" y1="104" x2="412" y2="104" style="fill:none;stroke:var(--fig-green);stroke-width:1.8"/>
+  <polygon points="405,104 412,107.5 412,100.5" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
+  <text x="431" y="96" text-anchor="start" class="devbio-4-wing-disc-compartment-s" style="fill:var(--fig-green)">헤지호그</text>
+  <text x="395" y="96" text-anchor="end" class="devbio-4-wing-disc-compartment-s" style="fill:var(--fig-green)">뒤 → 앞</text>
+  <polygon points="401,166 324,210 401,210" style="fill:var(--fig-amber);stroke:none;stroke-width:0;fill-opacity:0.5"/>
+  <polygon points="401,166 478,210 401,210" style="fill:var(--fig-amber);stroke:none;stroke-width:0;fill-opacity:0.5"/>
+  <text x="401" y="236" text-anchor="middle" class="devbio-4-wing-disc-compartment-s" style="fill:var(--fig-amber)">데카펜타플레직</text>
+  <text x="401" y="278" text-anchor="middle" class="devbio-4-wing-disc-compartment-s">경계 세포가 새 기울기의</text>
+  <text x="401" y="298" text-anchor="middle" class="devbio-4-wing-disc-compartment-s">출발점이 된다</text>
+  <text x="600" y="26" text-anchor="middle" class="devbio-4-wing-disc-compartment-b">(다) 펼쳐진 성충 날개</text>
+  <path d="M520 150 C 580 94 680 110 704 152 C 680 190 570 194 520 150 Z" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.5"/>
+  <line x1="536" y1="126" x2="690" y2="144" style="fill:none;stroke:var(--fig-violet);stroke-width:2;stroke-dasharray:6 4"/>
+  <text x="612" y="116" text-anchor="middle" class="devbio-4-wing-disc-compartment-s" style="fill:var(--fig-violet)">앞/뒤 경계</text>
+  <path d="M530 152.4 C 580 159 640 160.2 692 156.6" style="fill:none;stroke:color-mix(in srgb, var(--fig-blue) 55%, var(--fig-panel));stroke-width:1.1"/>
+  <path d="M530 154 C 580 165 640 167 692 161" style="fill:none;stroke:color-mix(in srgb, var(--fig-blue) 55%, var(--fig-panel));stroke-width:1.1"/>
+  <path d="M530 155.6 C 580 171 640 173.8 692 165.4" style="fill:none;stroke:color-mix(in srgb, var(--fig-blue) 55%, var(--fig-panel));stroke-width:1.1"/>
+  <text x="600" y="226" text-anchor="middle" class="devbio-4-wing-disc-compartment-s">원기의 경계가 성충 날개의</text>
+  <text x="600" y="246" text-anchor="middle" class="devbio-4-wing-disc-compartment-s">같은 자리에 대응한다</text>
+  <text x="360" y="400" text-anchor="middle" class="devbio-4-wing-disc-compartment-t">축을 세우고 → 구역을 나누고 → 경계를 긋고 → 경계에서 새 축을 세운다</text>
+</svg>

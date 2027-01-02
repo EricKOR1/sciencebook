@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 330" class="fig-small" role="img" aria-labelledby="t-umath-3-geostrophic d-umath-3-geostrophic">
+  <title id="t-umath-3-geostrophic">그림 수학 도구 3-6 기압 경도력과 전향력의 균형</title>
+  <desc id="d-umath-3-geostrophic">위에서 내려다본 북반구의 나란한 등압선. 기압 경도력은 등압선에 수직으로 낮은 쪽을 향하고, 전향력은 그 반대쪽으로 같은 크기이며, 바람은 등압선에 나란하다.</desc>
+  <style>.umath-3-geostrophic-t{font-size:14px;fill:var(--fig-ink)} .umath-3-geostrophic-s{font-size:13px;fill:var(--fig-muted)} .umath-3-geostrophic-b{font-size:14px;font-weight:700;fill:var(--fig-ink)} .umath-3-geostrophic-bl{font-size:14px;fill:var(--fig-blue)} .umath-3-geostrophic-rd{font-size:14px;fill:var(--fig-red)} .umath-3-geostrophic-gr{font-size:14px;fill:var(--fig-green)} .umath-3-geostrophic-am{font-size:14px;fill:var(--fig-amber)} .umath-3-geostrophic-vi{font-size:14px;fill:var(--fig-violet)} .umath-3-geostrophic-te{font-size:14px;fill:var(--fig-teal)}</style>
+  <line x1="30.0" y1="65.0" x2="360.0" y2="65.0" style="stroke:var(--fig-blue);stroke-width:1.8"/>
+  <line x1="30.0" y1="165.0" x2="360.0" y2="165.0" style="stroke:var(--fig-blue);stroke-width:1.8"/>
+  <line x1="30.0" y1="265.0" x2="360.0" y2="265.0" style="stroke:var(--fig-blue);stroke-width:1.8"/>
+  <text x="36.0" y="45.0" class="umath-3-geostrophic-bl">기압이 낮은 쪽</text>
+  <text x="36.0" y="295.0" class="umath-3-geostrophic-rd">기압이 높은 쪽</text>
+  <text x="36.0" y="158.0" class="umath-3-geostrophic-bl">등압선</text>
+  <line x1="385.0" y1="65.0" x2="385.0" y2="165.0" style="stroke:var(--fig-muted);stroke-width:1.2"/>
+  <line x1="380.0" y1="65.0" x2="390.0" y2="65.0" style="stroke:var(--fig-muted);stroke-width:1.2"/>
+  <line x1="380.0" y1="165.0" x2="390.0" y2="165.0" style="stroke:var(--fig-muted);stroke-width:1.2"/>
+  <text x="394.0" y="111.0" class="umath-3-geostrophic-s">150 km</text>
+  <text x="394.0" y="129.0" class="umath-3-geostrophic-s">(4 hPa)</text>
+  <line x1="165.0" y1="165.0" x2="165.0" y2="104.0" style="stroke:var(--fig-green);stroke-width:3"/>
+  <path d="M165.0 93.0 L170.3 104.0 L159.7 104.0 Z" style="fill:var(--fig-green);stroke:none"/>
+  <line x1="165.0" y1="165.0" x2="165.0" y2="226.0" style="stroke:var(--fig-violet);stroke-width:3"/>
+  <path d="M165.0 237.0 L159.7 226.0 L170.3 226.0 Z" style="fill:var(--fig-violet);stroke:none"/>
+  <line x1="165.0" y1="165.0" x2="284.0" y2="165.0" style="stroke:var(--fig-red);stroke-width:3"/>
+  <path d="M295.0 165.0 L284.0 170.3 L284.0 159.7 Z" style="fill:var(--fig-red);stroke:none"/>
+  <circle cx="165.0" cy="165.0" r="6" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1.5"/>
+  <text x="176.0" y="112.0" class="umath-3-geostrophic-gr">기압 경도력 −∇<tspan style="font-style:italic">p</tspan>/<tspan style="font-style:italic">ρ</tspan></text>
+  <text x="176.0" y="228.0" class="umath-3-geostrophic-vi">전향력 (크기 <tspan style="font-style:italic">fv</tspan>)</text>
+  <text x="240.0" y="154.0" class="umath-3-geostrophic-rd">바람 <tspan style="font-style:italic">v</tspan></text>
+  <text x="230.0" y="320.0" class="umath-3-geostrophic-s" text-anchor="middle">위에서 내려다본 북반구. 두 힘의 크기는 같다(단위 질량당).</text>
+</svg>

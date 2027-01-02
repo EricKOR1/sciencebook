@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 390" role="img" aria-labelledby="t-geophys-1-terrain-correction d-geophys-1-terrain-correction">
+  <title id="t-geophys-1-terrain-correction">그림 지구물리학 1-7 지형 보정이 언제나 양인 까닭</title>
+  <desc id="d-geophys-1-terrain-correction">두 칸 모두 위쪽이 높은 곳이고, 가로 점선은 관측점 P 의 높이를 지나는 부게 판의 윗면이다. (가) 점선 위로 솟은 봉우리는 P 를 비스듬히 위로 당긴다. 옆으로 당기는 몫은 양쪽이 지우고 위로 당기는 몫이 남아 잰 값이 작아진다. (나) 점선 아래로 파인 골짜기에는 암석이 없는데 부게 보정은 있다고 보고 뺐다. 두 경우 모두 더해서 되돌린다. 세로는 과장했다.</desc>
+  <defs><pattern id="geophys-1-terrain-correction-p-hatch" patternUnits="userSpaceOnUse" width="10" height="10"><path d="M0 10L10 0" style="fill:none;stroke:var(--fig-muted);stroke-width:1"/></pattern></defs>
+  <polygon points="25.40,200.00 52.00,200.00 52.00,116.00 118.50,116.00 118.50,200.00 251.50,200.00 251.50,116.00 318.00,116.00 318.00,200.00 344.60,200.00 344.60,310.00 25.40,310.00" style="fill:var(--fig-soft-amber);stroke:none;stroke-width:0;stroke-linejoin:round"/>
+  <polyline points="25.40,200.00 52.00,200.00 52.00,116.00 118.50,116.00 118.50,200.00 251.50,200.00 251.50,116.00 318.00,116.00 318.00,200.00 344.60,200.00" style="fill:none;stroke:var(--fig-ink);stroke-width:2.2;stroke-linejoin:round"/>
+  <line x1="17.40" y1="200.00" x2="352.60" y2="200.00" style="fill:none;stroke:var(--fig-blue);stroke-width:1.8;stroke-dasharray:7 4"/>
+  <line x1="185.00" y1="200.00" x2="97.90" y2="163.77" style="fill:none;stroke:var(--fig-red);stroke-width:2.2"/>
+  <polygon points="91.25,161.00 101.12,160.72 98.00,168.20" style="fill:var(--fig-red);stroke:none;stroke-width:0;stroke-linejoin:round"/>
+  <line x1="185.00" y1="200.00" x2="272.10" y2="163.77" style="fill:none;stroke:var(--fig-red);stroke-width:2.2"/>
+  <polygon points="278.75,161.00 272.00,168.20 268.88,160.72" style="fill:var(--fig-red);stroke:none;stroke-width:0;stroke-linejoin:round"/>
+  <line x1="185.00" y1="200.00" x2="185.00" y2="162.00" style="fill:none;stroke:var(--fig-violet);stroke-width:3"/>
+  <polygon points="185.00,154.00 189.50,164.00 180.50,164.00" style="fill:var(--fig-violet);stroke:none;stroke-width:0;stroke-linejoin:round"/>
+  <text x="185.00" y="146.00" text-anchor="middle" style="font-size:13px;fill:var(--fig-violet);font-weight:600">연직 성분은 위쪽</text>
+  <text x="85.25" y="108.00" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);font-weight:600">봉우리</text>
+  <text x="284.75" y="108.00" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);font-weight:600">봉우리</text>
+  <circle cx="185.00" cy="200.00" r="5.5" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="185.00" y="222.00" text-anchor="middle" style="font-size:15px;fill:var(--fig-ink);font-weight:600">P</text>
+  <text x="185.00" y="30.00" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:600">(가) 옆에 봉우리</text>
+  <text x="185.00" y="56.00" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink)">잰 값이 작아졌다 → 더한다</text>
+  <text x="185.00" y="300.00" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">부게 판으로 보는 암석</text>
+  <text x="185.00" y="340.00" text-anchor="middle" style="font-size:15px;fill:var(--fig-ink);font-weight:600">TC = +2.1 mGal</text>
+  <polygon points="375.40,200.00 402.00,200.00 402.00,284.00 468.50,284.00 468.50,200.00 601.50,200.00 601.50,284.00 668.00,284.00 668.00,200.00 694.60,200.00 694.60,310.00 375.40,310.00" style="fill:var(--fig-soft-amber);stroke:none;stroke-width:0;stroke-linejoin:round"/>
+  <polyline points="375.40,200.00 402.00,200.00 402.00,284.00 468.50,284.00 468.50,200.00 601.50,200.00 601.50,284.00 668.00,284.00 668.00,200.00 694.60,200.00" style="fill:none;stroke:var(--fig-ink);stroke-width:2.2;stroke-linejoin:round"/>
+  <rect x="402.00" y="200.00" width="66.50" height="84.00" style="fill:none;stroke:none;stroke-width:0"/>
+  <rect x="402.00" y="200.00" width="66.50" height="84.00" style="fill:url(#geophys-1-terrain-correction-p-hatch);stroke:none;stroke-width:0"/>
+  <rect x="601.50" y="200.00" width="66.50" height="84.00" style="fill:none;stroke:none;stroke-width:0"/>
+  <rect x="601.50" y="200.00" width="66.50" height="84.00" style="fill:url(#geophys-1-terrain-correction-p-hatch);stroke:none;stroke-width:0"/>
+  <line x1="367.40" y1="200.00" x2="702.60" y2="200.00" style="fill:none;stroke:var(--fig-blue);stroke-width:1.8;stroke-dasharray:7 4"/>
+  <text x="435.25" y="248.00" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);font-weight:600;paint-order:stroke;stroke:var(--fig-paper);stroke-width:4;stroke-linejoin:round">빈 곳</text>
+  <text x="634.75" y="248.00" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);font-weight:600;paint-order:stroke;stroke:var(--fig-paper);stroke-width:4;stroke-linejoin:round">빈 곳</text>
+  <circle cx="535.00" cy="200.00" r="5.5" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="535.00" y="222.00" text-anchor="middle" style="font-size:15px;fill:var(--fig-ink);font-weight:600">P</text>
+  <text x="535.00" y="30.00" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:600">(나) 옆에 골짜기</text>
+  <text x="535.00" y="56.00" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink)">없는 암석까지 뺐다 → 더한다</text>
+  <text x="535.00" y="300.00" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">부게 판으로 보는 암석</text>
+  <text x="535.00" y="340.00" text-anchor="middle" style="font-size:15px;fill:var(--fig-ink);font-weight:600">TC = +2.1 mGal</text>
+  <text x="535.00" y="188.00" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-ink)">빗금: 판이 있다고 보고 뺀 자리</text>
+  <text x="360.00" y="374.00" text-anchor="middle" style="font-size:12.5px;fill:var(--fig-muted)">봉우리와 골짜기는 P 를 둘러싼 고리의 단면이다. 반지름 500~1000 m, 높이차 200 m, 밀도 2670 kg/m³. 세로는 과장했다.</text>
+</svg>

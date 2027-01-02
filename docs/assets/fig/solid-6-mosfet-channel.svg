@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-labelledby="t-solid-6-mosfet-channel d-solid-6-mosfet-channel">
+  <title id="t-solid-6-mosfet-channel">그림 고체물리학 6-16 게이트·드레인 전압에 따른 채널의 모양</title>
+  <desc id="d-solid-6-mosfet-channel">n채널 MOSFET 의 단면 모식도(공핍층은 생략, 채널 두께는 크게 과장). 왼쪽: V_G &lt; V_T 이면 채널이 없다. 가운데: V_G &gt; V_T 이고 V_D 가 작으면 반전층이 소스와 드레인을 잇는다. 오른쪽: V_D = V_G − V_T 이면 드레인 쪽 끝에서 반전층이 사라진다(핀치 오프). 채널의 두께는 점진적 채널 근사로 계산한 반전 전하 V_G − V_T − V(y)에 비례하게 그렸다. 전자는 소스에서 드레인으로 간다.</desc>
+  <style>
+    .s6mc-sink{fill:none;stroke:var(--fig-ink)}
+    .s6mc-fink{fill:var(--fig-ink);stroke:none}
+    .s6mc-tink{fill:var(--fig-ink)}
+    .s6mc-smuted{fill:none;stroke:var(--fig-muted)}
+    .s6mc-fmuted{fill:var(--fig-muted);stroke:none}
+    .s6mc-tmuted{fill:var(--fig-muted)}
+    .s6mc-sline{fill:none;stroke:var(--fig-line)}
+    .s6mc-fline{fill:var(--fig-line);stroke:none}
+    .s6mc-tline{fill:var(--fig-line)}
+    .s6mc-sblue{fill:none;stroke:var(--fig-blue)}
+    .s6mc-fblue{fill:var(--fig-blue);stroke:none}
+    .s6mc-tblue{fill:var(--fig-blue)}
+    .s6mc-sred{fill:none;stroke:var(--fig-red)}
+    .s6mc-fred{fill:var(--fig-red);stroke:none}
+    .s6mc-tred{fill:var(--fig-red)}
+    .s6mc-sgreen{fill:none;stroke:var(--fig-green)}
+    .s6mc-fgreen{fill:var(--fig-green);stroke:none}
+    .s6mc-tgreen{fill:var(--fig-green)}
+    .s6mc-samber{fill:none;stroke:var(--fig-amber)}
+    .s6mc-famber{fill:var(--fig-amber);stroke:none}
+    .s6mc-tamber{fill:var(--fig-amber)}
+    .s6mc-sviolet{fill:none;stroke:var(--fig-violet)}
+    .s6mc-fviolet{fill:var(--fig-violet);stroke:none}
+    .s6mc-tviolet{fill:var(--fig-violet)}
+    .s6mc-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .s6mc-fsred{fill:var(--fig-soft-red);stroke:none}
+    .s6mc-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .s6mc-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .s6mc-b{font-weight:600}
+    .s6mc-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+  </style>
+  <text x="120.0" y="26.0" class="s6mc-tink s6mc-b" style="font-size:15px" text-anchor="middle">문턱 아래</text>
+  <text x="120.0" y="48.0" class="s6mc-tink" style="font-size:14px" text-anchor="middle">V<tspan dy="4" style="font-size:10px">G</tspan><tspan dy="-4">​</tspan> &lt; V<tspan dy="4" style="font-size:10px">T</tspan><tspan dy="-4">​</tspan></text>
+  <rect x="12.0" y="120.0" width="216.0" height="120.0" class="s6mc-fsred"/>
+  <rect x="12.0" y="120.0" width="216.0" height="120.0" class="s6mc-sink" style="stroke-width:1.2"/>
+  <rect x="12.0" y="120.0" width="52.0" height="38.0" class="s6mc-fsblue"/>
+  <rect x="12.0" y="120.0" width="52.0" height="38.0" class="s6mc-sink" style="stroke-width:1.2"/>
+  <rect x="176.0" y="120.0" width="52.0" height="38.0" class="s6mc-fsblue"/>
+  <rect x="176.0" y="120.0" width="52.0" height="38.0" class="s6mc-sink" style="stroke-width:1.2"/>
+  <text x="38.0" y="144.0" class="s6mc-tink" style="font-size:13px" text-anchor="middle">n⁺</text>
+  <text x="202.0" y="144.0" class="s6mc-tink" style="font-size:13px" text-anchor="middle">n⁺</text>
+  <rect x="58.0" y="110.0" width="124.0" height="10.0" class="s6mc-fsamber"/>
+  <rect x="58.0" y="110.0" width="124.0" height="10.0" class="s6mc-sink" style="stroke-width:1.2"/>
+  <rect x="58.0" y="86.0" width="124.0" height="24.0" class="s6mc-fsviolet"/>
+  <rect x="58.0" y="86.0" width="124.0" height="24.0" class="s6mc-sink" style="stroke-width:1.2"/>
+  <text x="120.0" y="103.0" class="s6mc-tink" style="font-size:13px" text-anchor="middle">게이트</text>
+  <rect x="17.0" y="112.0" width="30.0" height="8.0" class="s6mc-fmuted"/>
+  <text x="32.0" y="106.0" class="s6mc-tink" style="font-size:13px" text-anchor="middle">소스</text>
+  <rect x="193.0" y="112.0" width="30.0" height="8.0" class="s6mc-fmuted"/>
+  <text x="208.0" y="106.0" class="s6mc-tink" style="font-size:13px" text-anchor="middle">드레인</text>
+  <line x1="120.0" y1="142.0" x2="120.0" y2="115.0" class="s6mc-sink" style="stroke-width:1"/>
+  <text x="120.0" y="157.0" class="s6mc-tink" style="font-size:13px" text-anchor="middle">산화막</text>
+  <text x="120.0" y="224.0" class="s6mc-tred" style="font-size:13px" text-anchor="middle">p형 몸체</text>
+  <text x="120.0" y="262.0" class="s6mc-tmuted" style="font-size:13px" text-anchor="middle">채널이 없다</text>
+  <text x="360.0" y="26.0" class="s6mc-tink s6mc-b" style="font-size:15px" text-anchor="middle">채널</text>
+  <text x="360.0" y="48.0" class="s6mc-tink" style="font-size:14px" text-anchor="middle">V<tspan dy="4" style="font-size:10px">G</tspan><tspan dy="-4">​</tspan> > V<tspan dy="4" style="font-size:10px">T</tspan><tspan dy="-4">​</tspan>, 작은 V<tspan dy="4" style="font-size:10px">D</tspan><tspan dy="-4">​</tspan></text>
+  <rect x="252.0" y="120.0" width="216.0" height="120.0" class="s6mc-fsred"/>
+  <rect x="252.0" y="120.0" width="216.0" height="120.0" class="s6mc-sink" style="stroke-width:1.2"/>
+  <rect x="252.0" y="120.0" width="52.0" height="38.0" class="s6mc-fsblue"/>
+  <rect x="252.0" y="120.0" width="52.0" height="38.0" class="s6mc-sink" style="stroke-width:1.2"/>
+  <rect x="416.0" y="120.0" width="52.0" height="38.0" class="s6mc-fsblue"/>
+  <rect x="416.0" y="120.0" width="52.0" height="38.0" class="s6mc-sink" style="stroke-width:1.2"/>
+  <text x="278.0" y="144.0" class="s6mc-tink" style="font-size:13px" text-anchor="middle">n⁺</text>
+  <text x="442.0" y="144.0" class="s6mc-tink" style="font-size:13px" text-anchor="middle">n⁺</text>
+  <rect x="298.0" y="110.0" width="124.0" height="10.0" class="s6mc-fsamber"/>
+  <rect x="298.0" y="110.0" width="124.0" height="10.0" class="s6mc-sink" style="stroke-width:1.2"/>
+  <rect x="298.0" y="86.0" width="124.0" height="24.0" class="s6mc-fsviolet"/>
+  <rect x="298.0" y="86.0" width="124.0" height="24.0" class="s6mc-sink" style="stroke-width:1.2"/>
+  <text x="360.0" y="103.0" class="s6mc-tink" style="font-size:13px" text-anchor="middle">게이트</text>
+  <rect x="257.0" y="112.0" width="30.0" height="8.0" class="s6mc-fmuted"/>
+  <text x="272.0" y="106.0" class="s6mc-tink" style="font-size:13px" text-anchor="middle">소스</text>
+  <rect x="433.0" y="112.0" width="30.0" height="8.0" class="s6mc-fmuted"/>
+  <text x="448.0" y="106.0" class="s6mc-tink" style="font-size:13px" text-anchor="middle">드레인</text>
+  <polygon points="304.0,120.0 304.0,137.0 305.9,136.9 307.7,136.9 309.6,136.8 311.5,136.8 313.3,136.7 315.2,136.6 317.1,136.6 318.9,136.5 320.8,136.4 322.7,136.4 324.5,136.3 326.4,136.2 328.3,136.2 330.1,136.1 332.0,136.0 333.9,136.0 335.7,135.9 337.6,135.8 339.5,135.8 341.3,135.7 343.2,135.6 345.1,135.6 346.9,135.5 348.8,135.4 350.7,135.4 352.5,135.3 354.4,135.2 356.3,135.2 358.1,135.1 360.0,135.0 361.9,135.0 363.7,134.9 365.6,134.8 367.5,134.7 369.3,134.7 371.2,134.6 373.1,134.5 374.9,134.5 376.8,134.4 378.7,134.3 380.5,134.2 382.4,134.2 384.3,134.1 386.1,134.0 388.0,133.9 389.9,133.9 391.7,133.8 393.6,133.7 395.5,133.6 397.3,133.6 399.2,133.5 401.1,133.4 402.9,133.3 404.8,133.2 406.7,133.2 408.5,133.1 410.4,133.0 412.3,132.9 414.1,132.8 416.0,132.8 416.0,120.0" class="s6mc-fblue"/>
+  <line x1="318.0" y1="170.0" x2="395.0" y2="170.0" class="s6mc-sblue" style="stroke-width:1.8"/>
+  <polygon points="402.0,170.0 392.0,174.5 392.0,165.5" class="s6mc-fblue"/>
+  <text x="360.0" y="190.0" class="s6mc-tblue" style="font-size:13px" text-anchor="middle">전자</text>
+  <text x="360.0" y="224.0" class="s6mc-tred" style="font-size:13px" text-anchor="middle">p형 몸체</text>
+  <text x="360.0" y="262.0" class="s6mc-tmuted" style="font-size:13px" text-anchor="middle">반전층이 둘을 잇는다</text>
+  <text x="600.0" y="26.0" class="s6mc-tink s6mc-b" style="font-size:15px" text-anchor="middle">핀치 오프</text>
+  <text x="600.0" y="48.0" class="s6mc-tink" style="font-size:14px" text-anchor="middle">V<tspan dy="4" style="font-size:10px">D</tspan><tspan dy="-4">​</tspan> = V<tspan dy="4" style="font-size:10px">G</tspan><tspan dy="-4">​</tspan> − V<tspan dy="4" style="font-size:10px">T</tspan><tspan dy="-4">​</tspan></text>
+  <rect x="492.0" y="120.0" width="216.0" height="120.0" class="s6mc-fsred"/>
+  <rect x="492.0" y="120.0" width="216.0" height="120.0" class="s6mc-sink" style="stroke-width:1.2"/>
+  <rect x="492.0" y="120.0" width="52.0" height="38.0" class="s6mc-fsblue"/>
+  <rect x="492.0" y="120.0" width="52.0" height="38.0" class="s6mc-sink" style="stroke-width:1.2"/>
+  <rect x="656.0" y="120.0" width="52.0" height="38.0" class="s6mc-fsblue"/>
+  <rect x="656.0" y="120.0" width="52.0" height="38.0" class="s6mc-sink" style="stroke-width:1.2"/>
+  <text x="518.0" y="144.0" class="s6mc-tink" style="font-size:13px" text-anchor="middle">n⁺</text>
+  <text x="682.0" y="144.0" class="s6mc-tink" style="font-size:13px" text-anchor="middle">n⁺</text>
+  <rect x="538.0" y="110.0" width="124.0" height="10.0" class="s6mc-fsamber"/>
+  <rect x="538.0" y="110.0" width="124.0" height="10.0" class="s6mc-sink" style="stroke-width:1.2"/>
+  <rect x="538.0" y="86.0" width="124.0" height="24.0" class="s6mc-fsviolet"/>
+  <rect x="538.0" y="86.0" width="124.0" height="24.0" class="s6mc-sink" style="stroke-width:1.2"/>
+  <text x="600.0" y="103.0" class="s6mc-tink" style="font-size:13px" text-anchor="middle">게이트</text>
+  <rect x="497.0" y="112.0" width="30.0" height="8.0" class="s6mc-fmuted"/>
+  <text x="512.0" y="106.0" class="s6mc-tink" style="font-size:13px" text-anchor="middle">소스</text>
+  <rect x="673.0" y="112.0" width="30.0" height="8.0" class="s6mc-fmuted"/>
+  <text x="688.0" y="106.0" class="s6mc-tink" style="font-size:13px" text-anchor="middle">드레인</text>
+  <polygon points="544.0,120.0 544.0,137.0 545.9,136.9 547.7,136.7 549.6,136.6 551.5,136.4 553.3,136.3 555.2,136.1 557.1,136.0 558.9,135.8 560.8,135.7 562.7,135.5 564.5,135.4 566.4,135.2 568.3,135.0 570.1,134.9 572.0,134.7 573.9,134.6 575.7,134.4 577.6,134.2 579.5,134.1 581.3,133.9 583.2,133.7 585.1,133.5 586.9,133.3 588.8,133.2 590.7,133.0 592.5,132.8 594.4,132.6 596.3,132.4 598.1,132.2 600.0,132.0 601.9,131.8 603.7,131.6 605.6,131.4 607.5,131.2 609.3,131.0 611.2,130.8 613.1,130.5 614.9,130.3 616.8,130.1 618.7,129.8 620.5,129.6 622.4,129.3 624.3,129.0 626.1,128.8 628.0,128.5 629.9,128.2 631.7,127.9 633.6,127.6 635.5,127.3 637.3,126.9 639.2,126.6 641.1,126.2 642.9,125.8 644.8,125.4 646.7,124.9 648.5,124.4 650.4,123.8 652.3,123.1 654.1,122.2 656.0,120.0 656.0,120.0" class="s6mc-fblue"/>
+  <line x1="558.0" y1="170.0" x2="635.0" y2="170.0" class="s6mc-sblue" style="stroke-width:1.8"/>
+  <polygon points="642.0,170.0 632.0,174.5 632.0,165.5" class="s6mc-fblue"/>
+  <text x="600.0" y="190.0" class="s6mc-tblue" style="font-size:13px" text-anchor="middle">전자</text>
+  <text x="600.0" y="224.0" class="s6mc-tred" style="font-size:13px" text-anchor="middle">p형 몸체</text>
+  <text x="600.0" y="262.0" class="s6mc-tmuted" style="font-size:13px" text-anchor="middle">드레인 쪽 끝에서 반전층이 사라진다</text>
+  <text x="12.0" y="289.0" class="s6mc-tmuted" style="font-size:13px" text-anchor="start">모식도 — 공핍층은 생략하고 채널 두께는 크게 과장했다</text>
+  <line x1="540.0" y1="284.0" x2="653.0" y2="284.0" class="s6mc-sink" style="stroke-width:1.2"/>
+  <polygon points="660.0,284.0 650.0,288.5 650.0,279.5" class="s6mc-fink"/>
+  <text x="672.0" y="289.0" class="s6mc-tink" style="font-size:14px" text-anchor="middle">y</text>
+</svg>

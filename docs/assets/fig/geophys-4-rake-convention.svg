@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" role="img" aria-labelledby="t-geophys-4-rake-convention d-geophys-4-rake-convention">
+  <title id="t-geophys-4-rake-convention">그림 지구물리학 4-1 미끄럼각의 약속 — 하반 위에서 본 상반의 움직임</title>
+  <desc id="d-geophys-4-rake-convention">주향각 0°(북), 경사 50°로 동쪽으로 기운 가상의 단층면을 남동쪽 위에서 내려다본 모식도이다. 상반(동쪽 블록)은 떼어 내어 점선으로 그렸다. 면 안의 네 화살표는 상반이 움직인 방향이고, 굽은 화살표는 미끄럼각 λ 를 재는 방향(상반 쪽에서 보아 시계 반대 방향이 양)이다. n 은 하반에서 상반 쪽을 향하는 단위 법선이다.</desc>
+  <defs><marker id="geophys-4-rake-convention-ah-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.8 L10 5 L0 9.2 Z" style="fill:var(--fig-blue);stroke:none"/></marker><marker id="geophys-4-rake-convention-ah-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.8 L10 5 L0 9.2 Z" style="fill:var(--fig-red);stroke:none"/></marker><marker id="geophys-4-rake-convention-ah-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.8 L10 5 L0 9.2 Z" style="fill:var(--fig-ink);stroke:none"/></marker><marker id="geophys-4-rake-convention-ah-violet" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0.8 L10 5 L0 9.2 Z" style="fill:var(--fig-violet);stroke:none"/></marker></defs>
+  <path d="M64.11 170.00 L188.74 70.27 L284.32 100.13 L159.68 199.87 Z" style="fill:var(--fig-soft-green);stroke:var(--fig-ink);stroke-width:1.5;stroke-linejoin:round"/>
+  <path d="M64.11 170.00 L159.68 199.87 L295.67 407.85 L64.11 335.50 Z" style="fill:var(--fig-soft-green);stroke:var(--fig-ink);stroke-width:1.5;stroke-linejoin:round"/>
+  <path d="M159.68 199.87 L284.32 100.13 L420.30 308.12 L295.67 407.85 Z" style="fill:var(--fig-soft-amber);stroke:var(--fig-ink);stroke-width:2;stroke-linejoin:round"/>
+  <path d="M354.99 260.89 L479.62 161.15 L658.31 216.98 L533.67 316.71 Z" style="fill:var(--fig-soft-blue);stroke:var(--fig-muted);stroke-width:1.4;stroke-linejoin:round;stroke-dasharray:6 4;fill-opacity:0.35"/>
+  <path d="M354.99 260.89 L533.67 316.71 L533.67 482.21 L490.97 468.87 Z" style="fill:var(--fig-soft-blue);stroke:var(--fig-muted);stroke-width:1.4;stroke-linejoin:round;stroke-dasharray:6 4;fill-opacity:0.35"/>
+  <path d="M533.67 316.71 L658.31 216.98 L658.31 382.48 L533.67 482.21 Z" style="fill:var(--fig-soft-blue);stroke:var(--fig-muted);stroke-width:1.4;stroke-linejoin:round;stroke-dasharray:6 4;fill-opacity:0.35"/>
+  <path d="M284.15 259.57 L333.48 220.09" style="fill:none;stroke:var(--fig-blue);stroke-width:3;stroke-linejoin:round" marker-end="url(#geophys-4-rake-convention-ah-blue)"/>
+  <path d="M284.15 259.57 L233.40 181.95" style="fill:none;stroke:var(--fig-red);stroke-width:3;stroke-linejoin:round" marker-end="url(#geophys-4-rake-convention-ah-red)"/>
+  <path d="M284.15 259.57 L234.81 299.05" style="fill:none;stroke:var(--fig-blue);stroke-width:3;stroke-linejoin:round" marker-end="url(#geophys-4-rake-convention-ah-blue)"/>
+  <path d="M284.15 259.57 L334.90 337.19" style="fill:none;stroke:var(--fig-red);stroke-width:3;stroke-linejoin:round" marker-end="url(#geophys-4-rake-convention-ah-red)"/>
+  <path d="M306.73 234.05 L304.60 231.45 L302.37 228.99 L300.05 226.67 L297.66 224.52 L295.19 222.54 L292.68 220.74 L290.12 219.13 L287.53 217.72 L284.93 216.51 L282.32 215.52 L279.72 214.74 L277.14 214.18 L274.60 213.85 L272.10 213.74 L269.66 213.85 L267.30 214.19 L265.01 214.75 L262.82 215.53 L260.74 216.52" style="fill:none;stroke:var(--fig-ink);stroke-width:1.8;stroke-linejoin:round" marker-end="url(#geophys-4-rake-convention-ah-ink)"/>
+  <text x="284.8" y="207.3" text-anchor="start" style="fill:var(--fig-ink);font-size:13px;font-weight:600;paint-order:stroke;stroke:var(--fig-soft-amber);stroke-width:4px;stroke-linejoin:round">λ &gt; 0</text>
+  <circle cx="284.15" cy="259.57" r="3.50" style="fill:var(--fig-ink);stroke:none;stroke-width:1.4"/>
+  <path d="M289.90 128.03 L340.83 100.30" style="fill:none;stroke:var(--fig-violet);stroke-width:3;stroke-linejoin:round" marker-end="url(#geophys-4-rake-convention-ah-violet)"/>
+  <circle cx="289.90" cy="128.03" r="3.00" style="fill:var(--fig-violet);stroke:none;stroke-width:1.4"/>
+  <text x="347.8" y="102.3" text-anchor="start" style="fill:var(--fig-violet);font-size:13px;font-weight:600">n (단위 법선)</text>
+  <text x="341.5" y="222.1" text-anchor="start" style="fill:var(--fig-blue);font-size:13px;font-weight:600;paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round">λ = 0°</text>
+  <text x="223.4" y="185.9" text-anchor="end" style="fill:var(--fig-red);font-size:13px;font-weight:600;paint-order:stroke;stroke:var(--fig-soft-green);stroke-width:4px;stroke-linejoin:round">λ = 90° 역단층</text>
+  <text x="224.8" y="304.0" text-anchor="end" style="fill:var(--fig-blue);font-size:13px;font-weight:600;paint-order:stroke;stroke:var(--fig-soft-green);stroke-width:4px;stroke-linejoin:round">λ = 180° 오른쪽 어긋남</text>
+  <text x="342.9" y="351.2" text-anchor="start" style="fill:var(--fig-red);font-size:13px;font-weight:600;paint-order:stroke;stroke:var(--fig-soft-amber);stroke-width:4px;stroke-linejoin:round">λ = −90° 정단층</text>
+  <text x="189.8" y="122.6" text-anchor="middle" style="fill:var(--fig-ink);font-size:13px;font-weight:600">하반 (서쪽 블록)</text>
+  <text x="506.6" y="242.9" text-anchor="middle" style="fill:var(--fig-ink);font-size:13px;font-weight:600">상반 (동쪽 블록)</text>
+  <text x="20.0" y="28.0" text-anchor="start" style="fill:var(--fig-ink);font-size:13px;font-weight:600">주향각 φ<tspan dy="4" style="font-size:.76em">s</tspan><tspan dy="-4"> = 0°, 경사 δ = 50°</tspan></text>
+  <text x="20.0" y="48.0" text-anchor="start" style="fill:var(--fig-muted);font-size:13px">상반은 떼어 내어 점선으로 그렸다(모식도)</text>
+  <path d="M70.00 415.00 L95.44 394.65" style="fill:none;stroke:var(--fig-ink);stroke-width:2;stroke-linejoin:round" marker-end="url(#geophys-4-rake-convention-ah-ink)"/>
+  <text x="105.4" y="392.6" text-anchor="middle" style="fill:var(--fig-ink);font-size:13px;font-weight:600">북</text>
+  <path d="M70.00 415.00 L110.71 427.72" style="fill:none;stroke:var(--fig-ink);stroke-width:2;stroke-linejoin:round" marker-end="url(#geophys-4-rake-convention-ah-ink)"/>
+  <text x="118.7" y="439.7" text-anchor="middle" style="fill:var(--fig-ink);font-size:13px;font-weight:600">동</text>
+  <path d="M70.00 415.00 L70.00 456.57" style="fill:none;stroke:var(--fig-ink);stroke-width:2;stroke-linejoin:round" marker-end="url(#geophys-4-rake-convention-ah-ink)"/>
+  <text x="70.0" y="474.6" text-anchor="middle" style="fill:var(--fig-ink);font-size:13px;font-weight:600">아래</text>
+</svg>

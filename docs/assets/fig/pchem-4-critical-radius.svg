@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 396" role="img" aria-labelledby="t-pchem-4-critical-radius d-pchem-4-critical-radius">
+  <title id="t-pchem-4-critical-radius">그림 물리화학 4-15 예제 12의 임계 반지름 읽기</title>
+  <desc id="d-pchem-4-critical-radius">25 ℃ 물방울의 증기 압력 비 p/p*를 반지름에 대해 그린 두 그래프. 곡선은 exp(1.05 nm/r)이고 가로선은 주위 수증기의 과포화도 S이다. (1) S = 4.0의 가로선은 곡선과 0.76 nm에서, (2) S = 1.01의 가로선은 약 110 nm에서 만난다. 만나는 점보다 작은 물방울은 곡선이 가로선보다 위에 있어 증발하고, 큰 물방울은 곡선이 아래에 있어 자란다.</desc>
+  <style>.pc4critical-radius-t{font-size:14px;fill:var(--fig-ink)} .pc4critical-radius-s{font-size:13px;fill:var(--fig-muted)} .pc4critical-radius-b{font-size:15px;font-weight:600;fill:var(--fig-ink)}</style>
+  <defs><marker id="pc4critical-radius-ar-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 z" style="fill:var(--fig-red)"/></marker><marker id="pc4critical-radius-ar-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 z" style="fill:var(--fig-blue)"/></marker><marker id="pc4critical-radius-ar-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 z" style="fill:var(--fig-amber)"/></marker><marker id="pc4critical-radius-ar-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 z" style="fill:var(--fig-ink)"/></marker><marker id="pc4critical-radius-ar-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 z" style="fill:var(--fig-green)"/></marker></defs>
+  <text x="72.0" y="30.0" text-anchor="start" class="pc4critical-radius-b">(1) <tspan style="font-style:italic">S</tspan> = 4.0</text>
+  <rect x="72" y="50" width="262" height="250" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1"/>
+  <line x1="72.0" y1="175.0" x2="334.0" y2="175.0" style="stroke:var(--fig-blue);stroke-width:2;stroke-dasharray:7 4"/>
+  <polyline points="72.6,50.0 72.8,51.0 73.0,52.9 73.4,55.5 73.8,58.6 74.3,62.1 74.8,65.9 75.4,70.1 76.1,74.4 76.8,78.8 77.6,83.4 78.4,88.1 79.2,92.8 80.1,97.5 81.0,102.2 82.0,106.9 83.0,111.5 84.1,116.1 85.2,120.6 86.3,125.0 87.5,129.3 88.7,133.5 90.0,137.6 91.2,141.6 92.5,145.4 93.9,149.2 95.3,152.8 96.7,156.4 98.1,159.8 99.6,163.0 101.1,166.2 102.6,169.3 104.2,172.2 105.8,175.1 107.4,177.8 109.0,180.5 110.7,183.0 112.4,185.5 114.2,187.9 115.9,190.2 117.7,192.4 119.5,194.5 121.4,196.5 123.2,198.5 125.1,200.4 127.1,202.2 129.0,204.0 131.0,205.6 133.0,207.3 135.0,208.9 137.0,210.4 139.1,211.8 141.2,213.2 143.3,214.6 145.5,215.9 147.7,217.2 149.9,218.4 152.1,219.6 154.3,220.8 156.6,221.9 158.9,222.9 161.2,224.0 163.5,225.0 165.9,225.9 168.2,226.9 170.6,227.8 173.1,228.6 175.5,229.5 178.0,230.3 180.5,231.1 183.0,231.9 185.5,232.6 188.1,233.3 190.6,234.0 193.2,234.7 195.9,235.4 198.5,236.0 201.2,236.7 203.8,237.3 206.5,237.8 209.3,238.4 212.0,239.0 214.8,239.5 217.5,240.0 220.3,240.5 223.2,241.0 226.0,241.5 228.9,242.0 231.8,242.5 234.7,242.9 237.6,243.3 240.5,243.8 243.5,244.2 246.5,244.6 249.5,245.0 252.5,245.3 255.5,245.7 258.6,246.1 261.7,246.4 264.8,246.8 267.9,247.1 271.0,247.4 274.2,247.8 277.3,248.1 280.5,248.4 283.7,248.7 286.9,249.0 290.2,249.3 293.5,249.5 296.7,249.8 300.0,250.1 303.4,250.3 306.7,250.6 310.0,250.8 313.4,251.1 316.8,251.3 320.2,251.6 323.6,251.8 327.1,252.0 330.5,252.2 334.0,252.4" style="fill:none;stroke:var(--fig-red);stroke-width:2.8;stroke-linejoin:round"/>
+  <line x1="105.7" y1="175.0" x2="105.7" y2="300.0" style="stroke:var(--fig-muted);stroke-width:1.2;stroke-dasharray:4 4"/>
+  <circle cx="105.7" cy="175.0" r="5" style="fill:var(--fig-ink);stroke:none"/>
+  <line x1="72.0" y1="300.0" x2="72.0" y2="304.0" style="stroke:var(--fig-muted);stroke-width:1"/>
+  <text x="72.0" y="318.0" text-anchor="middle" class="pc4critical-radius-s">0.5</text>
+  <line x1="137.5" y1="300.0" x2="137.5" y2="304.0" style="stroke:var(--fig-muted);stroke-width:1"/>
+  <text x="137.5" y="318.0" text-anchor="middle" class="pc4critical-radius-s">1</text>
+  <line x1="203.0" y1="300.0" x2="203.0" y2="304.0" style="stroke:var(--fig-muted);stroke-width:1"/>
+  <text x="203.0" y="318.0" text-anchor="middle" class="pc4critical-radius-s">1.5</text>
+  <line x1="268.5" y1="300.0" x2="268.5" y2="304.0" style="stroke:var(--fig-muted);stroke-width:1"/>
+  <text x="268.5" y="318.0" text-anchor="middle" class="pc4critical-radius-s">2</text>
+  <line x1="334.0" y1="300.0" x2="334.0" y2="304.0" style="stroke:var(--fig-muted);stroke-width:1"/>
+  <text x="334.0" y="318.0" text-anchor="middle" class="pc4critical-radius-s">2.5</text>
+  <line x1="68.0" y1="300.0" x2="72.0" y2="300.0" style="stroke:var(--fig-muted);stroke-width:1"/>
+  <text x="64.0" y="304.5" text-anchor="end" class="pc4critical-radius-s">0</text>
+  <line x1="68.0" y1="237.5" x2="72.0" y2="237.5" style="stroke:var(--fig-muted);stroke-width:1"/>
+  <text x="64.0" y="242.0" text-anchor="end" class="pc4critical-radius-s">2</text>
+  <line x1="68.0" y1="175.0" x2="72.0" y2="175.0" style="stroke:var(--fig-muted);stroke-width:1"/>
+  <text x="64.0" y="179.5" text-anchor="end" class="pc4critical-radius-s">4</text>
+  <line x1="68.0" y1="112.5" x2="72.0" y2="112.5" style="stroke:var(--fig-muted);stroke-width:1"/>
+  <text x="64.0" y="117.0" text-anchor="end" class="pc4critical-radius-s">6</text>
+  <line x1="68.0" y1="50.0" x2="72.0" y2="50.0" style="stroke:var(--fig-muted);stroke-width:1"/>
+  <text x="64.0" y="54.5" text-anchor="end" class="pc4critical-radius-s">8</text>
+  <text x="203.0" y="338.0" text-anchor="middle" class="pc4critical-radius-t">물방울의 반지름 <tspan style="font-style:italic">r</tspan> (nm)</text>
+  <text x="26.0" y="175.0" text-anchor="middle" class="pc4critical-radius-t" transform="rotate(-90 26.0 175.0)"><tspan style="font-style:italic">p</tspan>/<tspan style="font-style:italic">p</tspan>*</text>
+  <text x="326.0" y="166.0" text-anchor="end" class="pc4critical-radius-s" style="fill:var(--fig-blue)">주위 수증기</text>
+  <text x="117.7" y="120.0" text-anchor="start" class="pc4critical-radius-s" style="fill:var(--fig-red)">곡선: 물방울의 증기 압력</text>
+  <text x="112.7" y="254.0" text-anchor="start" class="pc4critical-radius-t"><tspan style="font-style:italic">r</tspan>* = 0.76 nm</text>
+  <line x1="101.7" y1="286.0" x2="76.0" y2="286.0" style="stroke:var(--fig-red);stroke-width:2" marker-end="url(#pc4critical-radius-ar-red)"/>
+  <line x1="111.7" y1="286.0" x2="175.7" y2="286.0" style="stroke:var(--fig-green);stroke-width:2" marker-end="url(#pc4critical-radius-ar-green)"/>
+  <text x="183.7" y="290.0" text-anchor="start" class="pc4critical-radius-s" style="fill:var(--fig-green)">자란다</text>
+  <text x="77.0" y="276.0" text-anchor="start" class="pc4critical-radius-s" style="fill:var(--fig-red)">증발</text>
+  <text x="432.0" y="30.0" text-anchor="start" class="pc4critical-radius-b">(2) <tspan style="font-style:italic">S</tspan> = 1.01</text>
+  <rect x="432" y="50" width="262" height="250" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1"/>
+  <line x1="432.0" y1="200.0" x2="694.0" y2="200.0" style="stroke:var(--fig-blue);stroke-width:2;stroke-dasharray:7 4"/>
+  <polyline points="432.0,87.8 432.1,88.2 432.4,89.0 432.7,90.1 433.1,91.4 433.6,93.0 434.2,94.7 434.8,96.5 435.4,98.5 436.2,100.6 436.9,102.7 437.7,105.0 438.6,107.3 439.5,109.7 440.4,112.2 441.4,114.7 442.4,117.2 443.5,119.7 444.6,122.3 445.7,124.9 446.9,127.5 448.1,130.0 449.4,132.6 450.6,135.2 452.0,137.7 453.3,140.3 454.7,142.8 456.1,145.3 457.5,147.7 459.0,150.2 460.5,152.6 462.0,155.0 463.6,157.4 465.2,159.7 466.8,162.0 468.5,164.2 470.2,166.4 471.9,168.6 473.6,170.8 475.4,172.9 477.2,174.9 479.0,177.0 480.8,179.0 482.7,180.9 484.6,182.9 486.5,184.8 488.5,186.6 490.5,188.4 492.5,190.2 494.5,192.0 496.6,193.7 498.6,195.4 500.7,197.0 502.9,198.6 505.0,200.2 507.2,201.8 509.4,203.3 511.6,204.8 513.9,206.2 516.1,207.7 518.4,209.1 520.7,210.4 523.1,211.8 525.4,213.1 527.8,214.4 530.2,215.6 532.7,216.9 535.1,218.1 537.6,219.3 540.1,220.4 542.6,221.6 545.1,222.7 547.7,223.8 550.3,224.9 552.9,225.9 555.5,227.0 558.2,228.0 560.8,229.0 563.5,229.9 566.2,230.9 568.9,231.8 571.7,232.7 574.5,233.6 577.3,234.5 580.1,235.4 582.9,236.2 585.7,237.1 588.6,237.9 591.5,238.7 594.4,239.5 597.3,240.2 600.3,241.0 603.3,241.7 606.3,242.5 609.3,243.2 612.3,243.9 615.3,244.6 618.4,245.2 621.5,245.9 624.6,246.6 627.7,247.2 630.8,247.8 634.0,248.4 637.2,249.1 640.4,249.7 643.6,250.2 646.8,250.8 650.1,251.4 653.4,251.9 656.6,252.5 659.9,253.0 663.3,253.5 666.6,254.1 670.0,254.6 673.4,255.1 676.8,255.6 680.2,256.1 683.6,256.5 687.0,257.0 690.5,257.5 694.0,257.9" style="fill:none;stroke:var(--fig-red);stroke-width:2.8;stroke-linejoin:round"/>
+  <line x1="504.7" y1="200.0" x2="504.7" y2="300.0" style="stroke:var(--fig-muted);stroke-width:1.2;stroke-dasharray:4 4"/>
+  <circle cx="504.7" cy="200.0" r="5" style="fill:var(--fig-ink);stroke:none"/>
+  <line x1="432.0" y1="300.0" x2="432.0" y2="304.0" style="stroke:var(--fig-muted);stroke-width:1"/>
+  <text x="432.0" y="318.0" text-anchor="middle" class="pc4critical-radius-s">50</text>
+  <line x1="497.5" y1="300.0" x2="497.5" y2="304.0" style="stroke:var(--fig-muted);stroke-width:1"/>
+  <text x="497.5" y="318.0" text-anchor="middle" class="pc4critical-radius-s">100</text>
+  <line x1="563.0" y1="300.0" x2="563.0" y2="304.0" style="stroke:var(--fig-muted);stroke-width:1"/>
+  <text x="563.0" y="318.0" text-anchor="middle" class="pc4critical-radius-s">150</text>
+  <line x1="628.5" y1="300.0" x2="628.5" y2="304.0" style="stroke:var(--fig-muted);stroke-width:1"/>
+  <text x="628.5" y="318.0" text-anchor="middle" class="pc4critical-radius-s">200</text>
+  <line x1="694.0" y1="300.0" x2="694.0" y2="304.0" style="stroke:var(--fig-muted);stroke-width:1"/>
+  <text x="694.0" y="318.0" text-anchor="middle" class="pc4critical-radius-s">250</text>
+  <line x1="428.0" y1="300.0" x2="432.0" y2="300.0" style="stroke:var(--fig-muted);stroke-width:1"/>
+  <text x="424.0" y="304.5" text-anchor="end" class="pc4critical-radius-s">1.000</text>
+  <line x1="428.0" y1="250.0" x2="432.0" y2="250.0" style="stroke:var(--fig-muted);stroke-width:1"/>
+  <text x="424.0" y="254.5" text-anchor="end" class="pc4critical-radius-s">1.005</text>
+  <line x1="428.0" y1="200.0" x2="432.0" y2="200.0" style="stroke:var(--fig-muted);stroke-width:1"/>
+  <text x="424.0" y="204.5" text-anchor="end" class="pc4critical-radius-s">1.010</text>
+  <line x1="428.0" y1="150.0" x2="432.0" y2="150.0" style="stroke:var(--fig-muted);stroke-width:1"/>
+  <text x="424.0" y="154.5" text-anchor="end" class="pc4critical-radius-s">1.015</text>
+  <line x1="428.0" y1="100.0" x2="432.0" y2="100.0" style="stroke:var(--fig-muted);stroke-width:1"/>
+  <text x="424.0" y="104.5" text-anchor="end" class="pc4critical-radius-s">1.020</text>
+  <line x1="428.0" y1="50.0" x2="432.0" y2="50.0" style="stroke:var(--fig-muted);stroke-width:1"/>
+  <text x="424.0" y="54.5" text-anchor="end" class="pc4critical-radius-s">1.025</text>
+  <text x="563.0" y="338.0" text-anchor="middle" class="pc4critical-radius-t">물방울의 반지름 <tspan style="font-style:italic">r</tspan> (nm)</text>
+  <text x="382.0" y="175.0" text-anchor="middle" class="pc4critical-radius-t" transform="rotate(-90 382.0 175.0)"><tspan style="font-style:italic">p</tspan>/<tspan style="font-style:italic">p</tspan>*</text>
+  <text x="686.0" y="191.0" text-anchor="end" class="pc4critical-radius-s" style="fill:var(--fig-blue)">주위 수증기</text>
+  <text x="516.7" y="120.0" text-anchor="start" class="pc4critical-radius-s" style="fill:var(--fig-red)">곡선: 물방울의 증기 압력</text>
+  <text x="511.7" y="254.0" text-anchor="start" class="pc4critical-radius-t"><tspan style="font-style:italic">r</tspan>* ≈ 110 nm</text>
+  <line x1="500.7" y1="286.0" x2="436.0" y2="286.0" style="stroke:var(--fig-red);stroke-width:2" marker-end="url(#pc4critical-radius-ar-red)"/>
+  <line x1="510.7" y1="286.0" x2="574.7" y2="286.0" style="stroke:var(--fig-green);stroke-width:2" marker-end="url(#pc4critical-radius-ar-green)"/>
+  <text x="582.7" y="290.0" text-anchor="start" class="pc4critical-radius-s" style="fill:var(--fig-green)">자란다</text>
+  <text x="437.0" y="276.0" text-anchor="start" class="pc4critical-radius-s" style="fill:var(--fig-red)">증발</text>
+  <text x="360.0" y="372.0" text-anchor="middle" class="pc4critical-radius-s">곡선이 가로선보다 위에 있으면 물방울이 증발하고, 아래에 있으면 자란다. 두 그림의 눈금은 서로 다르다.</text>
+</svg>

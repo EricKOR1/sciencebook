@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 350" class="fig-small" role="img" aria-labelledby="t-solid-6-velocity-saturation d-solid-6-velocity-saturation">
+  <title id="t-solid-6-velocity-saturation">그림 고체물리학 6-7 규소 전자의 표류 속도와 전기장(두 극한)</title>
+  <desc id="d-solid-6-velocity-saturation">로그–로그 눈금. 약한 장에서는 기울기 1 의 직선 v = μ_e𝓔(μ_e = 1400 cm²/(V·s)), 센 장에서는 약 1×10⁷ cm/s 의 수평선이다. 두 직선을 늘인 부분은 점선이다. 두 극한만 그린 것으로, 실제 곡선은 꺾이는 곳에서 매끄럽게 이어진다.</desc>
+  <style>
+    .s6vs-sink{fill:none;stroke:var(--fig-ink)}
+    .s6vs-fink{fill:var(--fig-ink);stroke:none}
+    .s6vs-tink{fill:var(--fig-ink)}
+    .s6vs-smuted{fill:none;stroke:var(--fig-muted)}
+    .s6vs-fmuted{fill:var(--fig-muted);stroke:none}
+    .s6vs-tmuted{fill:var(--fig-muted)}
+    .s6vs-sline{fill:none;stroke:var(--fig-line)}
+    .s6vs-fline{fill:var(--fig-line);stroke:none}
+    .s6vs-tline{fill:var(--fig-line)}
+    .s6vs-sblue{fill:none;stroke:var(--fig-blue)}
+    .s6vs-fblue{fill:var(--fig-blue);stroke:none}
+    .s6vs-tblue{fill:var(--fig-blue)}
+    .s6vs-sred{fill:none;stroke:var(--fig-red)}
+    .s6vs-fred{fill:var(--fig-red);stroke:none}
+    .s6vs-tred{fill:var(--fig-red)}
+    .s6vs-sgreen{fill:none;stroke:var(--fig-green)}
+    .s6vs-fgreen{fill:var(--fig-green);stroke:none}
+    .s6vs-tgreen{fill:var(--fig-green)}
+    .s6vs-samber{fill:none;stroke:var(--fig-amber)}
+    .s6vs-famber{fill:var(--fig-amber);stroke:none}
+    .s6vs-tamber{fill:var(--fig-amber)}
+    .s6vs-sviolet{fill:none;stroke:var(--fig-violet)}
+    .s6vs-fviolet{fill:var(--fig-violet);stroke:none}
+    .s6vs-tviolet{fill:var(--fig-violet)}
+    .s6vs-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .s6vs-fsred{fill:var(--fig-soft-red);stroke:none}
+    .s6vs-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .s6vs-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .s6vs-b{font-weight:600}
+    .s6vs-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+  </style>
+  <rect x="320.0" y="40.0" width="120.0" height="240.0" class="s6vs-fsamber"/>
+  <line x1="80.0" y1="40.0" x2="80.0" y2="280.0" class="s6vs-sline" style="stroke-width:0.7;stroke-dasharray:2 4"/>
+  <line x1="80.0" y1="280.0" x2="80.0" y2="285.0" class="s6vs-sink" style="stroke-width:1.3"/>
+  <text x="80.0" y="300.0" class="s6vs-tink" style="font-size:13px" text-anchor="middle">10²</text>
+  <line x1="200.0" y1="40.0" x2="200.0" y2="280.0" class="s6vs-sline" style="stroke-width:0.7;stroke-dasharray:2 4"/>
+  <line x1="200.0" y1="280.0" x2="200.0" y2="285.0" class="s6vs-sink" style="stroke-width:1.3"/>
+  <text x="200.0" y="300.0" class="s6vs-tink" style="font-size:13px" text-anchor="middle">10³</text>
+  <line x1="320.0" y1="40.0" x2="320.0" y2="280.0" class="s6vs-sline" style="stroke-width:0.7;stroke-dasharray:2 4"/>
+  <line x1="320.0" y1="280.0" x2="320.0" y2="285.0" class="s6vs-sink" style="stroke-width:1.3"/>
+  <text x="320.0" y="300.0" class="s6vs-tink" style="font-size:13px" text-anchor="middle">10⁴</text>
+  <line x1="440.0" y1="40.0" x2="440.0" y2="280.0" class="s6vs-sline" style="stroke-width:0.7;stroke-dasharray:2 4"/>
+  <line x1="440.0" y1="280.0" x2="440.0" y2="285.0" class="s6vs-sink" style="stroke-width:1.3"/>
+  <text x="440.0" y="300.0" class="s6vs-tink" style="font-size:13px" text-anchor="middle">10⁵</text>
+  <line x1="80.0" y1="280.0" x2="440.0" y2="280.0" class="s6vs-sline" style="stroke-width:0.7;stroke-dasharray:2 4"/>
+  <line x1="75.0" y1="280.0" x2="80.0" y2="280.0" class="s6vs-sink" style="stroke-width:1.3"/>
+  <text x="70.0" y="285.0" class="s6vs-tink" style="font-size:13px" text-anchor="end">10⁵</text>
+  <line x1="80.0" y1="200.0" x2="440.0" y2="200.0" class="s6vs-sline" style="stroke-width:0.7;stroke-dasharray:2 4"/>
+  <line x1="75.0" y1="200.0" x2="80.0" y2="200.0" class="s6vs-sink" style="stroke-width:1.3"/>
+  <text x="70.0" y="205.0" class="s6vs-tink" style="font-size:13px" text-anchor="end">10⁶</text>
+  <line x1="80.0" y1="120.0" x2="440.0" y2="120.0" class="s6vs-sline" style="stroke-width:0.7;stroke-dasharray:2 4"/>
+  <line x1="75.0" y1="120.0" x2="80.0" y2="120.0" class="s6vs-sink" style="stroke-width:1.3"/>
+  <text x="70.0" y="125.0" class="s6vs-tink" style="font-size:13px" text-anchor="end">10⁷</text>
+  <line x1="80.0" y1="40.0" x2="440.0" y2="40.0" class="s6vs-sline" style="stroke-width:0.7;stroke-dasharray:2 4"/>
+  <line x1="75.0" y1="40.0" x2="80.0" y2="40.0" class="s6vs-sink" style="stroke-width:1.3"/>
+  <text x="70.0" y="45.0" class="s6vs-tink" style="font-size:13px" text-anchor="end">10⁸</text>
+  <line x1="80.0" y1="280.0" x2="440.0" y2="280.0" class="s6vs-sink" style="stroke-width:1.3"/>
+  <line x1="80.0" y1="40.0" x2="80.0" y2="280.0" class="s6vs-sink" style="stroke-width:1.3"/>
+  <polyline points="302.5,120.0 422.5,40.0" class="s6vs-sblue" style="stroke-width:1.3;stroke-dasharray:5 4"/>
+  <polyline points="80.0,120.0 302.5,120.0" class="s6vs-sred" style="stroke-width:1.3;stroke-dasharray:5 4"/>
+  <polyline points="80.0,268.3 302.5,120.0" class="s6vs-sblue" style="stroke-width:2.8"/>
+  <polyline points="302.5,120.0 440.0,120.0" class="s6vs-sred" style="stroke-width:2.8"/>
+  <text x="212.0" y="226.0" class="s6vs-tblue" style="font-size:14px" text-anchor="start">v = μ<tspan dy="4" style="font-size:10px">e</tspan><tspan dy="-4">​</tspan>𝓔</text>
+  <text x="212.0" y="242.0" class="s6vs-tblue" style="font-size:13px" text-anchor="start">(옴 법칙)</text>
+  <text x="380.0" y="142.0" class="s6vs-tred" style="font-size:13px" text-anchor="middle">약 1×10⁷ cm/s</text>
+  <text x="380.0" y="168.0" class="s6vs-tred s6vs-b" style="font-size:14px" text-anchor="middle">속도 포화</text>
+  <text x="260.0" y="324.0" class="s6vs-tink" style="font-size:14px" text-anchor="middle">전기장 𝓔 (V/cm)</text>
+  <text x="28.0" y="160.0" class="s6vs-tink" style="font-size:14px" text-anchor="middle" transform="rotate(-90 28.0 160.0)">표류 속도 v (cm/s)</text>
+  <text x="260.0" y="344.0" class="s6vs-tmuted" style="font-size:12.5px" text-anchor="middle">두 극한만 그렸다 — 꺾이는 곳은 실제로는 매끄럽다</text>
+</svg>

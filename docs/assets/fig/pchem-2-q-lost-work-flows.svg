@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 432" role="img" aria-labelledby="t-pchem-2-q-lost-work-flows d-pchem-2-q-lost-work-flows">
+  <title id="t-pchem-2-q-lost-work-flows">그림 물리화학 2-9 비가역 기관과 카르노 기관의 에너지 흐름(예제 5)</title>
+  <desc id="d-pchem-2-q-lost-work-flows">500 K 열원과 300 K 열원 사이의 두 기관을 견준다. 화살표의 굵기는 에너지에 비례한다. 예제의 기관은 1000 J을 받아 일 300 J을 하고 700 J을 버리며 두 열원의 엔트로피 합이 0.333 J/K 늘어난다. 카르노 기관은 같은 1000 J로 일 400 J을 하고 600 J을 버리며 엔트로피 합이 변하지 않는다. 일의 차이 100 J이 잃어버린 일이다.</desc>
+  <style>
+    .pc2q-lost-work-flows-t{font-size:14px;fill:var(--fig-ink)}
+    .pc2q-lost-work-flows-s{font-size:13px;fill:var(--fig-muted)}
+    .pc2q-lost-work-flows-b{font-size:14px;fill:var(--fig-ink);font-weight:600}
+  </style>
+  <defs><marker id="pc2q-lost-work-flows-ar-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 z" style="fill:var(--fig-red)"/></marker><marker id="pc2q-lost-work-flows-ar-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 z" style="fill:var(--fig-blue)"/></marker><marker id="pc2q-lost-work-flows-ar-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 z" style="fill:var(--fig-amber)"/></marker></defs>
+  <text x="180" y="24" text-anchor="middle" class="pc2q-lost-work-flows-b">(가) 예제의 비가역 기관</text>
+  <rect x="20" y="38" width="320" height="36" rx="6" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.5"/>
+  <text x="180" y="61" text-anchor="middle" class="pc2q-lost-work-flows-t">고온 열원 500 K</text>
+  <rect x="20" y="286" width="320" height="36" rx="6" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.5"/>
+  <text x="180" y="309" text-anchor="middle" class="pc2q-lost-work-flows-t">저온 열원 300 K</text>
+  <polygon points="130.0,76.0 130.0,134.0 124.0,134.0 150.0,148.0 176.0,134.0 170.0,134.0 170.0,76.0" style="fill:var(--fig-red)"/>
+  <text x="186" y="116" text-anchor="start" class="pc2q-lost-work-flows-t">1000 J</text>
+  <polygon points="184.0,189.0 256.0,189.0 256.0,195.0 270.0,183.0 256.0,171.0 256.0,177.0 184.0,177.0" style="fill:var(--fig-amber)"/>
+  <text x="278" y="180" text-anchor="start" class="pc2q-lost-work-flows-s">일</text>
+  <text x="278" y="198" text-anchor="start" class="pc2q-lost-work-flows-b">300 J</text>
+  <polygon points="136.0,218.0 136.0,270.0 130.0,270.0 150.0,284.0 170.0,270.0 164.0,270.0 164.0,218.0" style="fill:var(--fig-blue)"/>
+  <text x="186" y="250" text-anchor="start" class="pc2q-lost-work-flows-t">700 J</text>
+  <circle cx="150" cy="183" r="34" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:2"/>
+  <text x="150" y="188" text-anchor="middle" class="pc2q-lost-work-flows-b">기관</text>
+  <text x="180" y="346" text-anchor="middle" class="pc2q-lost-work-flows-t">두 열원의 Δ<tspan style="font-style:italic">S</tspan>: −2.000 + 2.333 = +0.333 J/K</text>
+  <text x="180" y="368" text-anchor="middle" class="pc2q-lost-work-flows-b"><tspan style="font-style:italic">S</tspan><tspan baseline-shift="sub" style="font-size:10px">생성</tspan><tspan dx="1.5">&#8203;</tspan> = 0.333 J/K</text>
+  <text x="540" y="24" text-anchor="middle" class="pc2q-lost-work-flows-b">(나) 카르노 기관</text>
+  <rect x="380" y="38" width="320" height="36" rx="6" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.5"/>
+  <text x="540" y="61" text-anchor="middle" class="pc2q-lost-work-flows-t">고온 열원 500 K</text>
+  <rect x="380" y="286" width="320" height="36" rx="6" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.5"/>
+  <text x="540" y="309" text-anchor="middle" class="pc2q-lost-work-flows-t">저온 열원 300 K</text>
+  <polygon points="490.0,76.0 490.0,134.0 484.0,134.0 510.0,148.0 536.0,134.0 530.0,134.0 530.0,76.0" style="fill:var(--fig-red)"/>
+  <text x="546" y="116" text-anchor="start" class="pc2q-lost-work-flows-t">1000 J</text>
+  <polygon points="544.0,191.0 616.0,191.0 616.0,197.0 630.0,183.0 616.0,169.0 616.0,175.0 544.0,175.0" style="fill:var(--fig-amber)"/>
+  <text x="638" y="180" text-anchor="start" class="pc2q-lost-work-flows-s">일</text>
+  <text x="638" y="198" text-anchor="start" class="pc2q-lost-work-flows-b">400 J</text>
+  <polygon points="498.0,218.0 498.0,270.0 492.0,270.0 510.0,284.0 528.0,270.0 522.0,270.0 522.0,218.0" style="fill:var(--fig-blue)"/>
+  <text x="546" y="250" text-anchor="start" class="pc2q-lost-work-flows-t">600 J</text>
+  <circle cx="510" cy="183" r="34" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:2"/>
+  <text x="510" y="188" text-anchor="middle" class="pc2q-lost-work-flows-b">기관</text>
+  <text x="540" y="346" text-anchor="middle" class="pc2q-lost-work-flows-t">두 열원의 Δ<tspan style="font-style:italic">S</tspan>: −2.000 + 2.000 = 0</text>
+  <text x="540" y="368" text-anchor="middle" class="pc2q-lost-work-flows-b"><tspan style="font-style:italic">S</tspan><tspan baseline-shift="sub" style="font-size:10px">생성</tspan><tspan dx="1.5">&#8203;</tspan> = 0</text>
+  <text x="360" y="396" text-anchor="middle" class="pc2q-lost-work-flows-b">잃어버린 일 400 − 300 = 100 J = <tspan style="font-style:italic">T</tspan><tspan baseline-shift="sub" style="font-size:10px">c</tspan><tspan dx="1.5">&#8203;</tspan><tspan style="font-style:italic">S</tspan><tspan baseline-shift="sub" style="font-size:10px">생성</tspan><tspan dx="1.5">&#8203;</tspan></text>
+  <text x="360" y="420" text-anchor="middle" class="pc2q-lost-work-flows-s">화살표의 굵기는 에너지에 비례한다</text>
+</svg>

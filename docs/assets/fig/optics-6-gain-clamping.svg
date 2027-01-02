@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" role="img" aria-labelledby="t-optics-6-gain-clamping d-optics-6-gain-clamping">
+  <title id="t-optics-6-gain-clamping">그림 광학 6-6 4준위 레이저의 정상 상태 — 펌프에 따른 반전과 광자 밀도</title>
+  <desc id="d-optics-6-gain-clamping">가로축은 문턱 값으로 나눈 펌프율 R_p/R_p,th. 위: 반전 N₂ 를 문턱 반전 N_th 로 나눈 값으로, 문턱까지 펌프에 비례해 자라고 문턱 위에서는 1 에 고정된다. 가는 점선은 문턱 아래의 식 R_pτ₂ 를 그대로 늘인 선이다. 아래: 광자 밀도 Φ 를 τ_p R_p,th 로 나눈 값으로, 문턱 아래에서 0 이고 문턱 위에서 직선으로 자란다.</desc>
+  <style>
+    .o6gc-sink{fill:none;stroke:var(--fig-ink)}
+    .o6gc-fink{fill:var(--fig-ink);stroke:none}
+    .o6gc-tink{fill:var(--fig-ink)}
+    .o6gc-smuted{fill:none;stroke:var(--fig-muted)}
+    .o6gc-fmuted{fill:var(--fig-muted);stroke:none}
+    .o6gc-tmuted{fill:var(--fig-muted)}
+    .o6gc-sline{fill:none;stroke:var(--fig-line)}
+    .o6gc-fline{fill:var(--fig-line);stroke:none}
+    .o6gc-tline{fill:var(--fig-line)}
+    .o6gc-sblue{fill:none;stroke:var(--fig-blue)}
+    .o6gc-fblue{fill:var(--fig-blue);stroke:none}
+    .o6gc-tblue{fill:var(--fig-blue)}
+    .o6gc-sred{fill:none;stroke:var(--fig-red)}
+    .o6gc-fred{fill:var(--fig-red);stroke:none}
+    .o6gc-tred{fill:var(--fig-red)}
+    .o6gc-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .o6gc-fsred{fill:var(--fig-soft-red);stroke:none}
+    .o6gc-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .o6gc-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .o6gc-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .o6gc-b{font-weight:600}
+  </style>
+  <rect x="296.7" y="36.0" width="393.3" height="184.0" class="o6gc-fsblue"/>
+  <rect x="296.7" y="284.0" width="393.3" height="146.0" class="o6gc-fsblue"/>
+  <line x1="100.0" y1="220.0" x2="690.0" y2="220.0" class="o6gc-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="95.0" y1="220.0" x2="100.0" y2="220.0" class="o6gc-sink" style="stroke-width:1"/>
+  <text x="91.0" y="225.0" class="o6gc-tink" style="font-size:14px" text-anchor="end">0</text>
+  <line x1="100.0" y1="152.0" x2="690.0" y2="152.0" class="o6gc-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="95.0" y1="152.0" x2="100.0" y2="152.0" class="o6gc-sink" style="stroke-width:1"/>
+  <text x="91.0" y="157.0" class="o6gc-tink" style="font-size:14px" text-anchor="end">1</text>
+  <line x1="100.0" y1="84.0" x2="690.0" y2="84.0" class="o6gc-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="95.0" y1="84.0" x2="100.0" y2="84.0" class="o6gc-sink" style="stroke-width:1"/>
+  <text x="91.0" y="89.0" class="o6gc-tink" style="font-size:14px" text-anchor="end">2</text>
+  <line x1="100.0" y1="220.0" x2="690.0" y2="220.0" class="o6gc-sink" style="stroke-width:1.3"/>
+  <line x1="100.0" y1="74.0" x2="100.0" y2="220.0" class="o6gc-sink" style="stroke-width:1.3"/>
+  <line x1="100.0" y1="220.0" x2="100.0" y2="225.0" class="o6gc-sink" style="stroke-width:1"/>
+  <text x="100.0" y="241.0" class="o6gc-tink" style="font-size:14px" text-anchor="middle">0</text>
+  <line x1="296.7" y1="220.0" x2="296.7" y2="225.0" class="o6gc-sink" style="stroke-width:1"/>
+  <text x="296.7" y="241.0" class="o6gc-tink" style="font-size:14px" text-anchor="middle">1</text>
+  <line x1="493.3" y1="220.0" x2="493.3" y2="225.0" class="o6gc-sink" style="stroke-width:1"/>
+  <text x="493.3" y="241.0" class="o6gc-tink" style="font-size:14px" text-anchor="middle">2</text>
+  <line x1="690.0" y1="220.0" x2="690.0" y2="225.0" class="o6gc-sink" style="stroke-width:1"/>
+  <text x="690.0" y="241.0" class="o6gc-tink" style="font-size:14px" text-anchor="middle">3</text>
+  <line x1="100.0" y1="430.0" x2="690.0" y2="430.0" class="o6gc-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="95.0" y1="430.0" x2="100.0" y2="430.0" class="o6gc-sink" style="stroke-width:1"/>
+  <text x="91.0" y="435.0" class="o6gc-tink" style="font-size:14px" text-anchor="end">0</text>
+  <line x1="100.0" y1="362.0" x2="690.0" y2="362.0" class="o6gc-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="95.0" y1="362.0" x2="100.0" y2="362.0" class="o6gc-sink" style="stroke-width:1"/>
+  <text x="91.0" y="367.0" class="o6gc-tink" style="font-size:14px" text-anchor="end">1</text>
+  <line x1="100.0" y1="294.0" x2="690.0" y2="294.0" class="o6gc-sline" style="stroke-width:0.6;stroke-dasharray:2 4"/>
+  <line x1="95.0" y1="294.0" x2="100.0" y2="294.0" class="o6gc-sink" style="stroke-width:1"/>
+  <text x="91.0" y="299.0" class="o6gc-tink" style="font-size:14px" text-anchor="end">2</text>
+  <line x1="100.0" y1="430.0" x2="690.0" y2="430.0" class="o6gc-sink" style="stroke-width:1.3"/>
+  <line x1="100.0" y1="284.0" x2="100.0" y2="430.0" class="o6gc-sink" style="stroke-width:1.3"/>
+  <line x1="100.0" y1="430.0" x2="100.0" y2="435.0" class="o6gc-sink" style="stroke-width:1"/>
+  <text x="100.0" y="451.0" class="o6gc-tink" style="font-size:14px" text-anchor="middle">0</text>
+  <line x1="296.7" y1="430.0" x2="296.7" y2="435.0" class="o6gc-sink" style="stroke-width:1"/>
+  <text x="296.7" y="451.0" class="o6gc-tink" style="font-size:14px" text-anchor="middle">1</text>
+  <line x1="493.3" y1="430.0" x2="493.3" y2="435.0" class="o6gc-sink" style="stroke-width:1"/>
+  <text x="493.3" y="451.0" class="o6gc-tink" style="font-size:14px" text-anchor="middle">2</text>
+  <line x1="690.0" y1="430.0" x2="690.0" y2="435.0" class="o6gc-sink" style="stroke-width:1"/>
+  <text x="690.0" y="451.0" class="o6gc-tink" style="font-size:14px" text-anchor="middle">3</text>
+  <line x1="296.7" y1="36.0" x2="296.7" y2="220.0" class="o6gc-smuted" style="stroke-width:1.2;stroke-dasharray:5 4"/>
+  <line x1="296.7" y1="284.0" x2="296.7" y2="430.0" class="o6gc-smuted" style="stroke-width:1.2;stroke-dasharray:5 4"/>
+  <line x1="296.7" y1="152.0" x2="513.0" y2="77.2" class="o6gc-smuted" style="stroke-width:1.3;stroke-dasharray:3 4"/>
+  <polyline points="100.0,220.0 296.7,152.0 690.0,152.0" class="o6gc-sblue" style="stroke-width:2.8;stroke-linejoin:round"/>
+  <polyline points="100.0,430.0 296.7,430.0 690.0,294.0" class="o6gc-sred" style="stroke-width:2.8;stroke-linejoin:round"/>
+  <text x="20.0" y="30.0" class="o6gc-tblue" style="font-size:15px" text-anchor="start">반전 <tspan style="font-style:italic">N</tspan><tspan dy="4" style="font-size:11px">2</tspan><tspan dy="-4">​</tspan> / <tspan style="font-style:italic">N</tspan><tspan dy="4" style="font-size:11px">th</tspan><tspan dy="-4">​</tspan></text>
+  <text x="20.0" y="272.0" class="o6gc-tred o6gc-halo" style="font-size:15px" text-anchor="start">광자 밀도 <tspan style="font-style:italic">Φ</tspan> / (τ<tspan dy="4" style="font-size:11px">p</tspan><tspan dy="-4">​</tspan><tspan style="font-style:italic">R</tspan><tspan dy="4" style="font-size:11px">p,th</tspan><tspan dy="-4">​</tspan>)</text>
+  <text x="198.3" y="60.0" class="o6gc-tink o6gc-b" style="font-size:15px" text-anchor="middle">문턱 아래</text>
+  <text x="591.7" y="60.0" class="o6gc-tink o6gc-b" style="font-size:15px" text-anchor="middle">문턱 위</text>
+  <text x="513.0" y="176.0" class="o6gc-tblue" style="font-size:15px" text-anchor="middle">문턱 값에 고정</text>
+  <text x="434.5" y="123.0" class="o6gc-tmuted" style="font-size:14px" text-anchor="start"><tspan style="font-style:italic">R</tspan><tspan dy="4" style="font-size:11px">p</tspan><tspan dy="-4">​</tspan>τ<tspan dy="4" style="font-size:11px">2</tspan><tspan dy="-4">​</tspan> 를 늘인 선</text>
+  <text x="581.8" y="387.8" class="o6gc-tred" style="font-size:15px" text-anchor="middle">늘어난 펌프가 광자로</text>
+  <text x="690.0" y="476.0" class="o6gc-tink" style="font-size:15px" text-anchor="end">펌프율 <tspan style="font-style:italic">R</tspan><tspan dy="4" style="font-size:11px">p</tspan><tspan dy="-4">​</tspan> / <tspan style="font-style:italic">R</tspan><tspan dy="4" style="font-size:11px">p,th</tspan><tspan dy="-4">​</tspan></text>
+</svg>

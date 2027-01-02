@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="t-strat-6-accommodation d-strat-6-accommodation">
+<title id="t-strat-6-accommodation">그림 퇴적·층서학 6-1 수용 공간과 상대 해수면</title>
+<desc id="d-strat-6-accommodation">왼쪽이 육지, 오른쪽이 바다인 모식 단면이다. 기반암 윗면에서 해수면까지의 높이 R 은 그 사이에 쌓인 퇴적물의 두께 h 와 수심 w 의 합이고, E 는 지구 중심에서 잰 해수면의 높이이다. 오른쪽 세 칸에서 점선은 처음, 실선은 나중 자리이다. 해수면이 오르는 속도와 기반암이 가라앉는 속도를 더하면 자리가 생기는 속도 A 가 된다.</desc>
+<defs><pattern id="strat-6-accommodation-p-sand" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r="1" style="fill:var(--fig-muted)"/><circle cx="7.5" cy="7.5" r="1" style="fill:var(--fig-muted)"/></pattern><pattern id="strat-6-accommodation-p-rock" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M2 3 L5 6 M5 3 L2 6 M9 10 L12 13 M12 10 L9 13" style="fill:none;stroke:var(--fig-muted);stroke-width:1"/></pattern></defs>
+<path d="M108.24 92 L440 92 L440 204.8 Z" style="fill:var(--fig-soft-blue);stroke:none;stroke-linejoin:round"/>
+<path d="M20 62 L440 204.8 L440 290.8 L20 190 Z" style="fill:var(--fig-soft-amber);stroke:none;stroke-linejoin:round"/>
+<path d="M20 62 L440 204.8 L440 290.8 L20 190 Z" style="fill:url(#strat-6-accommodation-p-sand);stroke:none;stroke-linejoin:round"/>
+<path d="M20 190 L440 290.8 L440 345 L20 345 Z" style="fill:var(--fig-panel);stroke:none;stroke-linejoin:round"/>
+<path d="M20 190 L440 290.8 L440 345 L20 345 Z" style="fill:url(#strat-6-accommodation-p-rock);stroke:none;stroke-linejoin:round"/>
+<path d="M20 62 L440 204.8" style="fill:none;stroke:var(--fig-ink);stroke-width:2;stroke-linejoin:round"/>
+<path d="M20 190 L440 290.8" style="fill:none;stroke:var(--fig-ink);stroke-width:2.5;stroke-linejoin:round"/>
+<path d="M108.24 92 L440 92" style="fill:none;stroke:var(--fig-blue);stroke-width:2.5;stroke-linejoin:round"/>
+<text x="24" y="48" text-anchor="start" style="fill:var(--fig-muted);font-size:13px">육지</text>
+<text x="440" y="80" text-anchor="end" style="fill:var(--fig-muted);font-size:13px">바다</text>
+<text x="214" y="82" text-anchor="start" style="fill:var(--fig-blue);font-size:13px;paint-order:stroke;stroke:var(--fig-paper);stroke-width:4;stroke-linejoin:round">해수면</text>
+<text x="40" y="150" text-anchor="start" style="fill:var(--fig-ink);font-size:14px;paint-order:stroke;stroke:var(--fig-paper);stroke-width:4;stroke-linejoin:round">퇴적물</text>
+<text x="40" y="245" text-anchor="start" style="fill:var(--fig-ink);font-size:14px;paint-order:stroke;stroke:var(--fig-paper);stroke-width:4;stroke-linejoin:round">기반암</text>
+<path d="M235 98.6 L235 128.5" style="fill:none;stroke:var(--fig-blue);stroke-width:2;stroke-linejoin:round"/>
+<path d="M235 134.1 L232.27 127.65 L237.73 127.65 Z" style="fill:var(--fig-blue);stroke:none;stroke-linejoin:round"/>
+<path d="M235 93 L237.73 99.45 L232.27 99.45 Z" style="fill:var(--fig-blue);stroke:none;stroke-linejoin:round"/>
+<text x="227" y="118.55" text-anchor="end" style="fill:var(--fig-blue);font-size:15px;font-weight:700;paint-order:stroke;stroke:var(--fig-paper);stroke-width:4;stroke-linejoin:round">w</text>
+<path d="M235 143.3 L235 233.4" style="fill:none;stroke:var(--fig-amber);stroke-width:2;stroke-linejoin:round"/>
+<path d="M235 240.6 L231.5 232.31 L238.5 232.31 Z" style="fill:var(--fig-amber);stroke:none;stroke-linejoin:round"/>
+<path d="M235 136.1 L238.5 144.39 L231.5 144.39 Z" style="fill:var(--fig-amber);stroke:none;stroke-linejoin:round"/>
+<text x="227" y="193.35" text-anchor="end" style="fill:var(--fig-amber);font-size:15px;font-weight:700;paint-order:stroke;stroke:var(--fig-paper);stroke-width:4;stroke-linejoin:round">h</text>
+<path d="M290 100.2 L290 246.6" style="fill:none;stroke:var(--fig-red);stroke-width:2.4;stroke-linejoin:round"/>
+<path d="M290 253.8 L286.5 245.51 L293.5 245.51 Z" style="fill:var(--fig-red);stroke:none;stroke-linejoin:round"/>
+<path d="M290 93 L293.5 101.29 L286.5 101.29 Z" style="fill:var(--fig-red);stroke:none;stroke-linejoin:round"/>
+<text x="298" y="185.4" text-anchor="start" style="fill:var(--fig-red);font-size:15px;font-weight:700;paint-order:stroke;stroke:var(--fig-paper);stroke-width:4;stroke-linejoin:round">R = h + w</text>
+<path d="M415 392 L415 100.2" style="fill:none;stroke:var(--fig-violet);stroke-width:2.4;stroke-linejoin:round"/>
+<path d="M415 93 L418.5 101.29 L411.5 101.29 Z" style="fill:var(--fig-violet);stroke:none;stroke-linejoin:round"/>
+<rect x="406" y="350" width="18" height="12" style="fill:var(--fig-paper);stroke:none;stroke-linejoin:round"/>
+<path d="M405 354 L412 350 L418 358 L425 352" style="fill:none;stroke:var(--fig-violet);stroke-width:1.6;stroke-linejoin:round"/>
+<path d="M405 362 L412 358 L418 366 L425 360" style="fill:none;stroke:var(--fig-violet);stroke-width:1.6;stroke-linejoin:round"/>
+<text x="407" y="335" text-anchor="end" style="fill:var(--fig-violet);font-size:15px;font-weight:700;paint-order:stroke;stroke:var(--fig-paper);stroke-width:4;stroke-linejoin:round">E</text>
+<text x="401" y="396" text-anchor="end" style="fill:var(--fig-muted);font-size:13px">지구 중심에서(화살표를 끊어 줄임)</text>
+<rect x="462" y="16" width="248" height="118" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1;stroke-linejoin:round"/>
+<text x="472" y="36" text-anchor="start" style="fill:var(--fig-ink);font-size:13.5px;font-weight:700">(1) 해수면이 dE/dt 로 오름</text>
+<rect x="462" y="144" width="248" height="118" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1;stroke-linejoin:round"/>
+<text x="472" y="164" text-anchor="start" style="fill:var(--fig-ink);font-size:13.5px;font-weight:700">(2) 기반암이 B 로 내려감</text>
+<rect x="462" y="272" width="248" height="118" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1;stroke-linejoin:round"/>
+<text x="472" y="292" text-anchor="start" style="fill:var(--fig-ink);font-size:13.5px;font-weight:700">(3) 둘의 합 A = dE/dt + B</text>
+<path d="M480 86 L600 86" style="fill:none;stroke:var(--fig-blue);stroke-width:2.2;stroke-dasharray:5 4;stroke-linejoin:round"/>
+<path d="M480 56 L600 56" style="fill:none;stroke:var(--fig-blue);stroke-width:2.2;stroke-linejoin:round"/>
+<path d="M540 86 L540 63.4" style="fill:none;stroke:var(--fig-blue);stroke-width:2.2;stroke-linejoin:round"/>
+<path d="M540 57 L543.12 64.37 L536.88 64.37 Z" style="fill:var(--fig-blue);stroke:none;stroke-linejoin:round"/>
+<text x="610" y="60" text-anchor="start" style="fill:var(--fig-ink);font-size:12.5px">나중 해수면</text>
+<text x="610" y="90" text-anchor="start" style="fill:var(--fig-ink);font-size:12.5px">처음 해수면</text>
+<path d="M480 120 L600 120" style="fill:none;stroke:var(--fig-ink);stroke-width:2.2;stroke-linejoin:round"/>
+<text x="610" y="124" text-anchor="start" style="fill:var(--fig-ink);font-size:12.5px">기반암</text>
+<path d="M480 184 L600 184" style="fill:none;stroke:var(--fig-blue);stroke-width:2.2;stroke-linejoin:round"/>
+<text x="610" y="188" text-anchor="start" style="fill:var(--fig-ink);font-size:12.5px">해수면</text>
+<path d="M480 214 L600 214" style="fill:none;stroke:var(--fig-ink);stroke-width:2.2;stroke-dasharray:5 4;stroke-linejoin:round"/>
+<path d="M480 238 L600 238" style="fill:none;stroke:var(--fig-ink);stroke-width:2.2;stroke-linejoin:round"/>
+<path d="M540 214 L540 230.6" style="fill:none;stroke:var(--fig-ink);stroke-width:2.2;stroke-linejoin:round"/>
+<path d="M540 237 L536.88 229.63 L543.12 229.63 Z" style="fill:var(--fig-ink);stroke:none;stroke-linejoin:round"/>
+<text x="610" y="218" text-anchor="start" style="fill:var(--fig-ink);font-size:12.5px">처음 기반암</text>
+<text x="610" y="242" text-anchor="start" style="fill:var(--fig-ink);font-size:12.5px">나중 기반암</text>
+<text x="472" y="256" text-anchor="start" style="fill:var(--fig-muted);font-size:12px">가라앉음이 양</text>
+<path d="M480 332 L600 332" style="fill:none;stroke:var(--fig-blue);stroke-width:2.2;stroke-dasharray:5 4;stroke-linejoin:round"/>
+<path d="M480 308 L600 308" style="fill:none;stroke:var(--fig-blue);stroke-width:2.2;stroke-linejoin:round"/>
+<path d="M480 348 L600 348" style="fill:none;stroke:var(--fig-ink);stroke-width:2.2;stroke-dasharray:5 4;stroke-linejoin:round"/>
+<path d="M480 372 L600 372" style="fill:none;stroke:var(--fig-ink);stroke-width:2.2;stroke-linejoin:round"/>
+<path d="M505 337 L505 343" style="fill:none;stroke:var(--fig-muted);stroke-width:1.6;stroke-linejoin:round"/>
+<path d="M505 347 L503.05 342.39 L506.95 342.39 Z" style="fill:var(--fig-muted);stroke:none;stroke-linejoin:round"/>
+<path d="M505 333 L506.95 337.61 L503.05 337.61 Z" style="fill:var(--fig-muted);stroke:none;stroke-linejoin:round"/>
+<path d="M570 315.4 L570 364.6" style="fill:none;stroke:var(--fig-red);stroke-width:2.2;stroke-linejoin:round"/>
+<path d="M570 371 L566.88 363.63 L573.12 363.63 Z" style="fill:var(--fig-red);stroke:none;stroke-linejoin:round"/>
+<path d="M570 309 L573.12 316.37 L566.88 316.37 Z" style="fill:var(--fig-red);stroke:none;stroke-linejoin:round"/>
+<text x="610" y="336" text-anchor="start" style="fill:var(--fig-muted);font-size:12.5px">처음 R</text>
+<text x="610" y="358" text-anchor="start" style="fill:var(--fig-red);font-size:12.5px;font-weight:700">나중 R</text>
+<text x="472" y="386" text-anchor="start" style="fill:var(--fig-muted);font-size:12px">R 이 느는 속도가 A</text>
+</svg>

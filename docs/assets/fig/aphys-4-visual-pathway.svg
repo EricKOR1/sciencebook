@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 615" role="img" aria-labelledby="t-aphys-4-visual-pathway d-aphys-4-visual-pathway">
+  <title id="t-aphys-4-visual-pathway">그림 동물생리학 4-19 시각 경로 — 시야의 왼쪽 절반이 오른쪽 1차 시각 겉질로 가는 길(위에서 본 모식도)</title>
+  <desc id="d-aphys-4-visual-pathway">뇌를 위에서 투시한 모식도(앞이 위, 그림의 왼쪽이 몸의 왼쪽). 시야의 왼쪽 절반(파랑)의 빛은 두 눈 망막의 오른쪽 절반(왼눈은 코 쪽, 오른눈은 관자 쪽)에 맺힌다. 시신경 교차에서 코 쪽 망막의 섬유만 교차하므로 파랑 신호는 모두 오른쪽 시각로 → 오른쪽 가쪽 무릎핵(6층) → 시각 방사 → 오른쪽 뒤통수엽 V1 로 간다. 곁가지는 위둔덕(눈 돌리기), 덮개앞 구역(동공 반사), 시각 교차 위 핵(생체 시계)으로 간다. 아래 작은 그림: V1 에서 마루엽으로 가는 등쪽 경로("어디·어떻게")와 관자엽으로 가는 배쪽 경로("무엇").</desc>
+  <style>.aphys-4-visual-pathway-t{font-size:15px;fill:var(--fig-ink)} .aphys-4-visual-pathway-s{font-size:14px;fill:var(--fig-muted)} .aphys-4-visual-pathway-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .aphys-4-visual-pathway-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .aphys-4-visual-pathway-m{font-size:14px;fill:var(--fig-ink)}</style>
+  <path d="M 300 30 A 60 60 0 0 0 240 90 L 300 90 Z" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.4"/>
+  <path d="M 300 30 A 60 60 0 0 1 360 90 L 300 90 Z" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.4"/>
+  <text x="232" y="60" text-anchor="end" class="aphys-4-visual-pathway-s" style="fill:var(--fig-blue)">시야 왼쪽</text>
+  <text x="368" y="60" text-anchor="start" class="aphys-4-visual-pathway-s" style="fill:var(--fig-red)">시야 오른쪽</text>
+  <circle cx="230" cy="140" r="30" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.6"/>
+  <path d="M 200 140 A 30 30 0 0 0 230 170" style="fill:none;stroke:var(--fig-red);stroke-width:5"/>
+  <path d="M 260 140 A 30 30 0 0 1 230 170" style="fill:none;stroke:var(--fig-blue);stroke-width:5"/>
+  <ellipse cx="230" cy="114" rx="10" ry="4" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1"/>
+  <circle cx="370" cy="140" r="30" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.6"/>
+  <path d="M 340 140 A 30 30 0 0 0 370 170" style="fill:none;stroke:var(--fig-red);stroke-width:5"/>
+  <path d="M 400 140 A 30 30 0 0 1 370 170" style="fill:none;stroke:var(--fig-blue);stroke-width:5"/>
+  <ellipse cx="370" cy="114" rx="10" ry="4" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1"/>
+  <text x="196" y="124" text-anchor="end" class="aphys-4-visual-pathway-s">왼눈</text>
+  <text x="404" y="124" text-anchor="start" class="aphys-4-visual-pathway-s">오른눈</text>
+  <text x="296" y="146" text-anchor="end" class="aphys-4-visual-pathway-s" style="font-size:12px">코 쪽</text>
+  <text x="304" y="146" text-anchor="start" class="aphys-4-visual-pathway-s" style="font-size:12px">코 쪽</text>
+  <text x="204" y="182" text-anchor="end" class="aphys-4-visual-pathway-s" style="font-size:12px">관자 쪽</text>
+  <text x="396" y="182" text-anchor="start" class="aphys-4-visual-pathway-s" style="font-size:12px">관자 쪽</text>
+  <path d="M 224 170 L 276 236 L 282 270 L 240 330" style="fill:none;stroke:var(--fig-red);stroke-width:3"/>
+  <path d="M 236 170 L 285 240 L 318 262 L 360 330" style="fill:none;stroke:var(--fig-blue);stroke-width:3"/>
+  <path d="M 364 170 L 315 240 L 282 262 L 246 330" style="fill:none;stroke:var(--fig-red);stroke-width:3"/>
+  <path d="M 376 170 L 324 236 L 318 270 L 354 330" style="fill:none;stroke:var(--fig-blue);stroke-width:3"/>
+  <ellipse cx="300" cy="250" rx="26" ry="14" style="fill:none;stroke:var(--fig-muted);stroke-width:1.2;stroke-dasharray:3 3"/>
+  <line x1="326" y1="252" x2="482" y2="262" style="fill:none;stroke:var(--fig-muted);stroke-width:1"/>
+  <text x="486" y="266" text-anchor="start" class="aphys-4-visual-pathway-s">시신경 교차</text>
+  <text x="206" y="240" text-anchor="end" class="aphys-4-visual-pathway-s">시신경</text>
+  <text x="212" y="300" text-anchor="end" class="aphys-4-visual-pathway-s">시각로</text>
+  <circle cx="300" cy="224" r="6" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1.5"/>
+  <line x1="306" y1="224" x2="482" y2="226" style="fill:none;stroke:var(--fig-violet);stroke-width:1"/>
+  <text x="486" y="230" text-anchor="start" class="aphys-4-visual-pathway-s" style="fill:var(--fig-violet)">시각 교차 위 핵</text>
+  <ellipse cx="243" cy="345" rx="22" ry="16" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.6"/>
+  <path d="M 225 337 Q 243 331 261 337" style="fill:none;stroke:var(--fig-red);stroke-width:0.6"/>
+  <path d="M 225 341 Q 243 335 261 341" style="fill:none;stroke:var(--fig-red);stroke-width:0.6"/>
+  <path d="M 225 345 Q 243 339 261 345" style="fill:none;stroke:var(--fig-red);stroke-width:0.6"/>
+  <path d="M 225 349 Q 243 343 261 349" style="fill:none;stroke:var(--fig-red);stroke-width:0.6"/>
+  <path d="M 225 353 Q 243 347 261 353" style="fill:none;stroke:var(--fig-red);stroke-width:0.6"/>
+  <ellipse cx="357" cy="345" rx="22" ry="16" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6"/>
+  <path d="M 339 337 Q 357 331 375 337" style="fill:none;stroke:var(--fig-blue);stroke-width:0.6"/>
+  <path d="M 339 341 Q 357 335 375 341" style="fill:none;stroke:var(--fig-blue);stroke-width:0.6"/>
+  <path d="M 339 345 Q 357 339 375 345" style="fill:none;stroke:var(--fig-blue);stroke-width:0.6"/>
+  <path d="M 339 349 Q 357 343 375 349" style="fill:none;stroke:var(--fig-blue);stroke-width:0.6"/>
+  <path d="M 339 353 Q 357 347 375 353" style="fill:none;stroke:var(--fig-blue);stroke-width:0.6"/>
+  <text x="486" y="350" text-anchor="start" class="aphys-4-visual-pathway-s">가쪽 무릎핵(6층)</text>
+  <line x1="380" y1="345" x2="482" y2="345" style="fill:none;stroke:var(--fig-muted);stroke-width:1"/>
+  <path d="M 226 315 Q 278 330 284 360" style="fill:none;stroke:var(--fig-red);stroke-width:1.4;stroke-dasharray:4 3"/>
+  <path d="M 372 315 Q 322 330 316 360" style="fill:none;stroke:var(--fig-blue);stroke-width:1.4;stroke-dasharray:4 3"/>
+  <circle cx="316" cy="362" r="5" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1.5"/>
+  <circle cx="284" cy="362" r="5" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1.5"/>
+  <circle cx="300" cy="382" r="6" style="fill:var(--fig-teal);stroke:var(--fig-teal);stroke-width:1.5"/>
+  <line x1="321" y1="364" x2="482" y2="380" style="fill:none;stroke:var(--fig-muted);stroke-width:1"/>
+  <text x="486" y="384" text-anchor="start" class="aphys-4-visual-pathway-s">덮개앞 구역(동공 반사)</text>
+  <line x1="306" y1="384" x2="482" y2="404" style="fill:none;stroke:var(--fig-muted);stroke-width:1"/>
+  <text x="486" y="408" text-anchor="start" class="aphys-4-visual-pathway-s">위둔덕(눈 돌리기)</text>
+  <path d="M 243 361 C 200 420 190 470 250 515" style="fill:none;stroke:var(--fig-red);stroke-width:3"/>
+  <path d="M 357 361 C 400 420 410 470 350 515" style="fill:none;stroke:var(--fig-blue);stroke-width:3"/>
+  <text x="382" y="450" text-anchor="end" class="aphys-4-visual-pathway-s">시각 방사</text>
+  <path d="M 160 520 Q 300 600 440 520 L 440 505 L 160 505 Z" style="fill:none;stroke:none;stroke-width:0"/>
+  <path d="M 205 512 Q 240 545 295 548 L 295 512 Z" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.6"/>
+  <path d="M 395 512 Q 360 545 305 548 L 305 512 Z" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6"/>
+  <text x="250" y="578" text-anchor="middle" class="aphys-4-visual-pathway-b" style="fill:var(--fig-red)">왼쪽 V1</text>
+  <text x="350" y="578" text-anchor="middle" class="aphys-4-visual-pathway-b" style="fill:var(--fig-blue)">오른쪽 V1</text>
+  <text x="300" y="598" text-anchor="middle" class="aphys-4-visual-pathway-s">(뒤통수엽)</text>
+  <path d="M 300 105 C 120 110 110 260 130 400 C 150 520 220 560 300 560 C 380 560 450 520 470 400 C 490 260 480 110 300 105" style="fill:none;stroke:var(--fig-line);stroke-width:1.2;stroke-dasharray:6 4"/>
+  <text x="610" y="450" text-anchor="middle" class="aphys-4-visual-pathway-b">두 경로(옆에서 본 뇌)</text>
+  <path d="M 520 560 C 500 490 560 465 620 468 C 690 470 712 510 702 555 C 688 585 560 590 520 560 Z" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.4"/>
+  <circle cx="697" cy="545" r="6" style="fill:var(--fig-violet);stroke:var(--fig-violet);stroke-width:1.5"/>
+  <line x1="692" y1="539" x2="645.5" y2="490.8" style="fill:none;stroke:var(--fig-green);stroke-width:2.2"/>
+  <polygon points="640,485 642.7,493.5 648.4,488" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
+  <line x1="690" y1="551" x2="593" y2="561.2" style="fill:none;stroke:var(--fig-amber);stroke-width:2.2"/>
+  <polygon points="585,562 593.4,565.1 592.5,557.2" style="fill:var(--fig-amber);stroke:var(--fig-amber);stroke-width:1"/>
+  <text x="590" y="505" text-anchor="middle" class="aphys-4-visual-pathway-s" style="fill:var(--fig-green)">등쪽(마루엽)</text>
+  <text x="590" y="523" text-anchor="middle" class="aphys-4-visual-pathway-s" style="fill:var(--fig-green)">어디·어떻게</text>
+  <text x="612" y="604" text-anchor="middle" class="aphys-4-visual-pathway-s" style="fill:var(--fig-amber)">배쪽(관자엽): 무엇</text>
+  <text x="674" y="546" text-anchor="middle" class="aphys-4-visual-pathway-s" style="fill:var(--fig-violet)">V1</text>
+</svg>

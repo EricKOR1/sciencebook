@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" role="img" aria-labelledby="t-aphys-10-appetite-circuit d-aphys-10-appetite-circuit">
+  <title id="t-aphys-10-appetite-circuit">그림 동물생리학 10-8 식욕 조절 회로 — 궁상핵의 두 뉴런 집단</title>
+  <desc id="d-aphys-10-appetite-circuit">왼쪽 신호원: 지방 조직(렙틴, 장기 신호), 이자(인슐린), 위(그렐린, 공복에 오름), 장(CCK·PYY·GLP-1, 식사 중 포만). 가운데 궁상핵: 렙틴·인슐린이 POMC 뉴런을 활성화하고, 렙틴은 NPY/AgRP 뉴런을 억제하며 그렐린은 활성화한다. 오른쪽 실방핵의 MC4R 은 α-MSH 가 활성화하고 AgRP 가 억제한다. 출력은 POMC 경로의 섭식↓·에너지 소비↑, NPY/AgRP 경로의 섭식↑이다. 화살표는 활성, 막대 끝은 억제이다. 모식도이다.</desc>
+  <style>.aphys-10-appetite-circuit-t{font-size:15px;fill:var(--fig-ink)} .aphys-10-appetite-circuit-s{font-size:14px;fill:var(--fig-muted)} .aphys-10-appetite-circuit-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .aphys-10-appetite-circuit-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .aphys-10-appetite-circuit-m{font-size:14px;fill:var(--fig-ink)}</style>
+  <rect x="16" y="30" width="150" height="60" rx="8" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.5"/>
+  <text x="91" y="56" text-anchor="middle" class="aphys-10-appetite-circuit-b">지방 조직</text>
+  <text x="91" y="74" text-anchor="middle" class="aphys-10-appetite-circuit-s">렙틴 (장기)</text>
+  <rect x="16" y="120" width="150" height="60" rx="8" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.5"/>
+  <text x="91" y="146" text-anchor="middle" class="aphys-10-appetite-circuit-b">이자</text>
+  <text x="91" y="164" text-anchor="middle" class="aphys-10-appetite-circuit-s">인슐린</text>
+  <rect x="16" y="220" width="150" height="60" rx="8" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.5"/>
+  <text x="91" y="246" text-anchor="middle" class="aphys-10-appetite-circuit-b">위</text>
+  <text x="91" y="264" text-anchor="middle" class="aphys-10-appetite-circuit-s">그렐린 (공복 ↑)</text>
+  <rect x="16" y="320" width="150" height="60" rx="8" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.5"/>
+  <text x="91" y="346" text-anchor="middle" class="aphys-10-appetite-circuit-b">장</text>
+  <text x="91" y="364" text-anchor="middle" class="aphys-10-appetite-circuit-s">CCK·PYY·GLP-1</text>
+  <text x="91" y="410" text-anchor="middle" class="aphys-10-appetite-circuit-s">(식사 중 포만)</text>
+  <rect x="250" y="40" width="210" height="380" rx="14" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.5;fill-opacity:0.5"/>
+  <text x="355" y="62" text-anchor="middle" class="aphys-10-appetite-circuit-b">시상하부 궁상핵</text>
+  <rect x="280" y="100" width="150" height="70" rx="8" style="fill:var(--fig-panel);stroke:var(--fig-green);stroke-width:2"/>
+  <text x="355" y="131" text-anchor="middle" class="aphys-10-appetite-circuit-b">POMC 뉴런</text>
+  <text x="355" y="149" text-anchor="middle" class="aphys-10-appetite-circuit-s">→ α-MSH</text>
+  <rect x="280" y="260" width="150" height="70" rx="8" style="fill:var(--fig-panel);stroke:var(--fig-red);stroke-width:2"/>
+  <text x="355" y="291" text-anchor="middle" class="aphys-10-appetite-circuit-b">NPY/AgRP 뉴런</text>
+  <text x="355" y="309" text-anchor="middle" class="aphys-10-appetite-circuit-s">NPY · AgRP</text>
+  <line x1="166" y1="56" x2="273" y2="116.1" style="fill:none;stroke:var(--fig-green);stroke-width:2"/>
+  <polygon points="280,120 275,112.6 271.1,119.6" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
+  <line x1="166" y1="66" x2="276" y2="276" style="fill:none;stroke:var(--fig-red);stroke-width:2"/>
+  <line x1="284" y1="271.8" x2="268" y2="280.2" style="fill:none;stroke:var(--fig-red);stroke-width:2.6"/>
+  <text x="206" y="116" text-anchor="middle" class="aphys-10-appetite-circuit-s" style="fill:var(--fig-ink)">렙틴</text>
+  <line x1="166" y1="150" x2="272" y2="145.4" style="fill:none;stroke:var(--fig-green);stroke-width:2"/>
+  <polygon points="280,145 271.8,141.4 272.2,149.3" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
+  <line x1="166" y1="250" x2="272.6" y2="293" style="fill:none;stroke:var(--fig-green);stroke-width:2"/>
+  <polygon points="280,296 274.1,289.3 271.1,296.7" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
+  <line x1="166" y1="350" x2="242.1" y2="359.1" style="fill:none;stroke:var(--fig-muted);stroke-width:1.8;stroke-dasharray:5 4"/>
+  <polygon points="250,360 242.5,355.1 241.6,363" style="fill:var(--fig-muted);stroke:var(--fig-muted);stroke-width:1"/>
+  <text x="355" y="380" text-anchor="middle" class="aphys-10-appetite-circuit-s">장 신호: 포만</text>
+  <text x="355" y="398" text-anchor="middle" class="aphys-10-appetite-circuit-s">(뇌줄기·미주 신경 경유 포함)</text>
+  <rect x="520" y="160" width="180" height="70" rx="8" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.5"/>
+  <text x="610" y="191" text-anchor="middle" class="aphys-10-appetite-circuit-b">실방핵</text>
+  <text x="610" y="209" text-anchor="middle" class="aphys-10-appetite-circuit-s">MC4R 수용체</text>
+  <line x1="430" y1="135" x2="512.9" y2="178.3" style="fill:none;stroke:var(--fig-green);stroke-width:2"/>
+  <polygon points="520,182 514.8,174.8 511.1,181.8" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
+  <text x="486" y="140" text-anchor="middle" class="aphys-10-appetite-circuit-s">α-MSH</text>
+  <line x1="430" y1="285" x2="532" y2="216" style="fill:none;stroke:var(--fig-red);stroke-width:2"/>
+  <line x1="527" y1="208.5" x2="537" y2="223.5" style="fill:none;stroke:var(--fig-red);stroke-width:2.6"/>
+  <text x="492" y="270" text-anchor="middle" class="aphys-10-appetite-circuit-s">AgRP</text>
+  <rect x="520" y="60" width="180" height="56" rx="8" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.5"/>
+  <text x="610" y="84" text-anchor="middle" class="aphys-10-appetite-circuit-b">섭식 ↓</text>
+  <text x="610" y="102" text-anchor="middle" class="aphys-10-appetite-circuit-s">에너지 소비 ↑</text>
+  <line x1="610" y1="160" x2="610" y2="125" style="fill:none;stroke:var(--fig-green);stroke-width:2"/>
+  <polygon points="610,117 606,125 614,125" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
+  <rect x="520" y="320" width="180" height="56" rx="8" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.5"/>
+  <text x="610" y="344" text-anchor="middle" class="aphys-10-appetite-circuit-b">섭식 ↑</text>
+  <text x="610" y="362" text-anchor="middle" class="aphys-10-appetite-circuit-s">(NPY/AgRP 경로)</text>
+  <line x1="430" y1="310" x2="512.5" y2="339.3" style="fill:none;stroke:var(--fig-green);stroke-width:2"/>
+  <polygon points="520,342 513.8,335.6 511.1,343.1" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
+  <text x="475" y="345" text-anchor="middle" class="aphys-10-appetite-circuit-s">NPY</text>
+  <line x1="520" y1="420" x2="548" y2="420" style="fill:none;stroke:var(--fig-green);stroke-width:2"/>
+  <polygon points="556,420 548,416 548,424" style="fill:var(--fig-green);stroke:var(--fig-green);stroke-width:1"/>
+  <text x="562" y="425" text-anchor="start" class="aphys-10-appetite-circuit-s">활성</text>
+  <line x1="610" y1="420" x2="646" y2="420" style="fill:none;stroke:var(--fig-red);stroke-width:2"/>
+  <line x1="646" y1="411" x2="646" y2="429" style="fill:none;stroke:var(--fig-red);stroke-width:2.6"/>
+  <text x="654" y="425" text-anchor="start" class="aphys-10-appetite-circuit-s">억제</text>
+</svg>

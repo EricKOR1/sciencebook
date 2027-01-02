@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" role="img" aria-labelledby="t-micro-6-relative-rate-tree d-micro-6-relative-rate-tree">
+  <title id="t-micro-6-relative-rate-tree">그림 미생물학 6-2 상대 속도 검정의 나무</title>
+  <desc id="d-micro-6-relative-rate-tree">뿌리 있는 나무 (O,(A,B)) 모식. A·B 의 공통 조상 X 에서 A 로 가는 가지 a, B 로 가는 가지 b, X 에서 뿌리를 거쳐 바깥군 O 까지의 길이 o. A 가 B 보다 빨리 변한 경우를 그렸으며 가지 길이는 모식이다. 오른쪽은 세 거리 식과, 바깥군까지의 거리 차이에서 o 가 지워진다는 것이다.</desc>
+  <style>.micro-6-relative-rate-tree-t{font-size:15px;fill:var(--fig-ink)} .micro-6-relative-rate-tree-s{font-size:14px;fill:var(--fig-muted)} .micro-6-relative-rate-tree-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .micro-6-relative-rate-tree-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .micro-6-relative-rate-tree-m{font-size:14px;fill:var(--fig-ink)}</style>
+  <line x1="80" y1="92" x2="80" y2="222" style="fill:none;stroke:var(--fig-ink);stroke-width:2.2"/>
+  <line x1="80" y1="92" x2="150" y2="92" style="fill:none;stroke:var(--fig-green);stroke-width:3"/>
+  <line x1="80" y1="222" x2="340" y2="222" style="fill:none;stroke:var(--fig-green);stroke-width:3"/>
+  <line x1="80" y1="92" x2="80" y2="222" style="fill:none;stroke:var(--fig-green);stroke-width:3"/>
+  <line x1="62" y1="157" x2="80" y2="157" style="fill:none;stroke:var(--fig-ink);stroke-width:2.2"/>
+  <line x1="150" y1="52" x2="150" y2="132" style="fill:none;stroke:var(--fig-ink);stroke-width:2.2"/>
+  <line x1="150" y1="52" x2="390" y2="52" style="fill:none;stroke:var(--fig-red);stroke-width:3"/>
+  <line x1="150" y1="132" x2="260" y2="132" style="fill:none;stroke:var(--fig-blue);stroke-width:3"/>
+  <circle cx="150" cy="92" r="4.5" style="fill:var(--fig-ink);stroke:none;stroke-width:0"/>
+  <circle cx="62" cy="157" r="4.5" style="fill:var(--fig-ink);stroke:none;stroke-width:0"/>
+  <text x="400" y="57" text-anchor="start" class="micro-6-relative-rate-tree-h">A</text>
+  <text x="270" y="137" text-anchor="start" class="micro-6-relative-rate-tree-h">B</text>
+  <text x="350" y="227" text-anchor="start" class="micro-6-relative-rate-tree-h">O</text>
+  <text x="142" y="84" text-anchor="end" class="micro-6-relative-rate-tree-b">X</text>
+  <text x="62" y="179" text-anchor="middle" class="micro-6-relative-rate-tree-s">뿌리</text>
+  <text x="270" y="43" text-anchor="middle" class="micro-6-relative-rate-tree-h" style="fill:var(--fig-red)"><tspan style="font-style:italic">a</tspan></text>
+  <text x="205" y="123" text-anchor="middle" class="micro-6-relative-rate-tree-h" style="fill:var(--fig-blue)"><tspan style="font-style:italic">b</tspan></text>
+  <text x="210" y="213" text-anchor="middle" class="micro-6-relative-rate-tree-h" style="fill:var(--fig-green)"><tspan style="font-style:italic">o</tspan></text>
+  <text x="40" y="26" text-anchor="start" class="micro-6-relative-rate-tree-s">가지 길이는 모식(A 계통이 B 보다 빨리 변한 경우)</text>
+  <text x="80" y="268" text-anchor="start" class="micro-6-relative-rate-tree-s" style="fill:var(--fig-green)">초록: o 는 X 에서 뿌리를 거쳐 O 까지의 길이</text>
+  <text x="470" y="60" text-anchor="start" class="micro-6-relative-rate-tree-b">거리 = 지나는 가지 길이의 합</text>
+  <text x="480" y="98" text-anchor="start" class="micro-6-relative-rate-tree-t"><tspan style="font-style:italic">d</tspan><tspan dy="4" style="font-size:10px">AB</tspan><tspan dy="-4"> = </tspan><tspan style="font-style:italic">a</tspan> + <tspan style="font-style:italic">b</tspan></text>
+  <text x="480" y="128" text-anchor="start" class="micro-6-relative-rate-tree-t"><tspan style="font-style:italic">d</tspan><tspan dy="4" style="font-size:10px">AO</tspan><tspan dy="-4"> = </tspan><tspan style="font-style:italic">a</tspan> + <tspan style="font-style:italic">o</tspan></text>
+  <text x="480" y="158" text-anchor="start" class="micro-6-relative-rate-tree-t"><tspan style="font-style:italic">d</tspan><tspan dy="4" style="font-size:10px">BO</tspan><tspan dy="-4"> = </tspan><tspan style="font-style:italic">b</tspan> + <tspan style="font-style:italic">o</tspan></text>
+  <line x1="470" y1="176" x2="700" y2="176" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
+  <text x="480" y="204" text-anchor="start" class="micro-6-relative-rate-tree-b"><tspan style="font-style:italic">d</tspan><tspan dy="4" style="font-size:10px">AO</tspan><tspan dy="-4"> − </tspan><tspan style="font-style:italic">d</tspan><tspan dy="4" style="font-size:10px">BO</tspan><tspan dy="-4"> = </tspan><tspan style="font-style:italic">a</tspan> − <tspan style="font-style:italic">b</tspan></text>
+  <text x="480" y="230" text-anchor="start" class="micro-6-relative-rate-tree-s"><tspan style="font-style:italic">o</tspan> 는 지워진다 — 바깥군이 언제</text>
+  <text x="480" y="248" text-anchor="start" class="micro-6-relative-rate-tree-s">갈라졌는지 몰라도 된다</text>
+</svg>

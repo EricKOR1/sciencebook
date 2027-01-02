@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-labelledby="t-achem-7-atr d-achem-7-atr">
+  <title id="t-achem-7-atr">그림 분석화학 7-13 감쇠 전반사(ATR) 부속의 단면(모식도)</title>
+  <desc id="d-achem-7-atr">양 끝이 45°로 깎인 사다리꼴 결정(ZnSe 또는 다이아몬드, n₁ ≈ 2.4) 위에 시료층(n₂ ≈ 1.5)이 얹혀 있다. 적외선은 왼쪽 경사면에 수직으로 들어가 결정 안에서 위아래 면에 45°로 닿으며 다섯 번 전반사한 뒤(위 면 3번, 아래 면 2번) 오른쪽 경사면으로 나와 검출기로 간다. 입사각 45°는 임계각 θc = sin⁻¹(1.5/2.4) = 38.7°보다 크다. 오른쪽 확대 그림은 시료와 닿은 반사점 하나에서 경계 너머로 스며 나간 에바네센트 파의 전기장 E = E₀e^(−z/dₚ)이 지수적으로 사그라지는 모습이고, 전기장이 1/e로 줄어드는 스며드는 깊이는 1000 cm⁻¹(λ = 10 μm)에서 dₚ ≈ 2.0 μm이다. 두께와 깊이의 비율은 실제와 다르다.</desc>
+  <style>.achem-7-atr-lbl{font-size:14px;fill:var(--fig-ink)} .achem-7-atr-sm{font-size:13px;fill:var(--fig-muted)} .achem-7-atr-b{font-size:14px;font-weight:600;fill:var(--fig-ink)} .achem-7-atr-tk{font-size:13px;fill:var(--fig-muted)} .achem-7-atr-ax{font-size:14px;fill:var(--fig-ink)} .achem-7-atr-red{font-size:14px;fill:var(--fig-red)} .achem-7-atr-blue{font-size:14px;fill:var(--fig-blue)} .achem-7-atr-green{font-size:14px;fill:var(--fig-green)} .achem-7-atr-amber{font-size:14px;fill:var(--fig-amber)} .achem-7-atr-violet{font-size:14px;fill:var(--fig-violet)} .achem-7-atr-teal{font-size:14px;fill:var(--fig-teal)} .achem-7-atr-acc{font-size:14px;fill:var(--fig-accent)} .achem-7-atr-mut{font-size:14px;fill:var(--fig-muted)} .achem-7-atr-big{font-size:16px;font-weight:700;fill:var(--fig-ink)}</style>
+  <path d="M40.0 110.0 L460.0 110.0 L390.0 180.0 L110.0 180.0 Z" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.8"/>
+  <rect x="50.0" y="76.0" width="400.0" height="34.0" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.4"/>
+  <text x="250.0" y="98.0" text-anchor="middle" class="achem-7-atr-green">시료층 (n₂ ≈ 1.5)</text>
+  <text x="250.0" y="202.0" text-anchor="middle" class="achem-7-atr-blue">결정: ZnSe 또는 다이아몬드 (n₁ ≈ 2.4)</text>
+  <path d="M75.0 145.0 L71.8 154.5 L65.5 148.2 Z" style="fill:var(--fig-red);stroke:none"/>
+  <line x1="30.0" y1="190.0" x2="68.8" y2="151.2" style="stroke:var(--fig-red);stroke-width:2.2"/>
+  <path d="M75.0 145.0 L110.0 110.0 L180.0 180.0 L250.0 110.0 L320.0 180.0 L390.0 110.0 L425.0 145.0" style="fill:none;stroke:var(--fig-red);stroke-width:2.2"/>
+  <path d="M94.6 125.4 L91.8 133.9 L86.1 128.2 Z" style="fill:var(--fig-red);stroke:none"/>
+  <path d="M149.2 149.2 L140.7 146.4 L146.4 140.7 Z" style="fill:var(--fig-red);stroke:none"/>
+  <path d="M219.2 140.8 L216.4 149.3 L210.7 143.6 Z" style="fill:var(--fig-red);stroke:none"/>
+  <path d="M289.2 149.2 L280.7 146.4 L286.4 140.7 Z" style="fill:var(--fig-red);stroke:none"/>
+  <path d="M359.2 140.8 L356.4 149.3 L350.7 143.6 Z" style="fill:var(--fig-red);stroke:none"/>
+  <path d="M409.6 129.6 L401.1 126.8 L406.8 121.1 Z" style="fill:var(--fig-red);stroke:none"/>
+  <path d="M485.0 205.0 L475.5 201.8 L481.8 195.5 Z" style="fill:var(--fig-red);stroke:none"/>
+  <line x1="425.0" y1="145.0" x2="478.8" y2="198.8" style="stroke:var(--fig-red);stroke-width:2.2"/>
+  <text x="22.0" y="208.0" class="achem-7-atr-red">적외선</text>
+  <rect x="483.0" y="207.0" width="40.0" height="28.0" rx="3" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.5"/>
+  <text x="503.0" y="253.0" text-anchor="middle" class="achem-7-atr-sm">검출기</text>
+  <circle cx="110.0" cy="110.0" r="3.5" style="fill:var(--fig-red);stroke:none"/>
+  <circle cx="180.0" cy="180.0" r="3.5" style="fill:var(--fig-red);stroke:none"/>
+  <circle cx="250.0" cy="110.0" r="3.5" style="fill:var(--fig-red);stroke:none"/>
+  <circle cx="320.0" cy="180.0" r="3.5" style="fill:var(--fig-red);stroke:none"/>
+  <circle cx="390.0" cy="110.0" r="3.5" style="fill:var(--fig-red);stroke:none"/>
+  <line x1="250.0" y1="110.0" x2="250.0" y2="156.0" style="stroke:var(--fig-ink);stroke-width:1;stroke-dasharray:3 3"/>
+  <path d="M250.0 140.0 L247.9 139.9 L245.7 139.7 L243.6 139.3 L241.5 138.8 L239.5 138.1 L237.5 137.3 L235.6 136.3 L233.8 135.2 L232.0 134.0 L230.4 132.7 L228.8 131.2" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="250.0" y="172.0" text-anchor="middle" class="achem-7-atr-lbl">θ = 45°</text>
+  <text x="40.0" y="276.0" class="achem-7-atr-lbl">입사각 45° &gt; 임계각 θc = sin⁻¹(n₂/n₁) = 38.7° → 전반사 5번</text>
+  <circle cx="615.0" cy="150.0" r="100" style="fill:var(--fig-paper);stroke:var(--fig-muted);stroke-width:1.5"/>
+  <line x1="258.0" y1="102.0" x2="535.0" y2="95.0" style="stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:4 3"/>
+  <circle cx="250.0" cy="110.0" r="10" style="fill:none;stroke:var(--fig-muted);stroke-width:1.2"/>
+  <clipPath id="achem-7-atr-clip"><circle cx="615" cy="150" r="99"/></clipPath>
+  <g clip-path="url(#achem-7-atr-clip)">
+  <rect x="515.0" y="190.0" width="200.0" height="100.0" style="fill:var(--fig-soft-blue);stroke:none"/>
+  <rect x="515.0" y="50.0" width="200.0" height="140.0" style="fill:var(--fig-soft-green);stroke:none"/>
+  <line x1="515.0" y1="190.0" x2="715.0" y2="190.0" style="stroke:var(--fig-ink);stroke-width:1.5"/>
+  <line x1="575.0" y1="230.0" x2="615.0" y2="190.0" style="stroke:var(--fig-red);stroke-width:2"/>
+  <line x1="615.0" y1="190.0" x2="655.0" y2="230.0" style="stroke:var(--fig-red);stroke-width:2"/>
+  <path d="M615.0 190.0 L685.0 190.0 L682.6 188.0 L680.2 186.1 L677.9 184.1 L675.7 182.2 L673.6 180.2 L671.6 178.3 L669.6 176.3 L667.7 174.3 L665.9 172.4 L664.1 170.4 L662.4 168.5 L660.7 166.5 L659.1 164.6 L657.6 162.6 L656.1 160.6 L654.7 158.7 L653.3 156.7 L651.9 154.8 L650.7 152.8 L649.4 150.8 L648.2 148.9 L647.1 146.9 L645.9 145.0 L644.9 143.0 L643.8 141.1 L642.8 139.1 L641.8 137.1 L640.9 135.2 L640.0 133.2 L639.1 131.3 L638.3 129.3 L637.5 127.4 L636.7 125.4 L635.9 123.4 L635.2 121.5 L634.5 119.5 L633.8 117.6 L633.2 115.6 L632.5 113.7 L631.9 111.7 L631.3 109.7 L630.8 107.8 L630.2 105.8 L629.7 103.9 L629.2 101.9 L628.7 99.9 L628.2 98.0 L627.7 96.0 L627.3 94.1 L626.9 92.1 L626.4 90.2 L626.0 88.2 L625.7 86.2 L625.3 84.3 L624.9 82.3 L624.6 80.4 L624.3 78.4 L623.9 76.5 L623.6 74.5 L615.0 74.5" style="fill:var(--fig-soft-red);stroke:none;opacity:0.8"/>
+  <path d="M685.0 190.0 L682.6 188.0 L680.2 186.1 L677.9 184.1 L675.7 182.2 L673.6 180.2 L671.6 178.3 L669.6 176.3 L667.7 174.3 L665.9 172.4 L664.1 170.4 L662.4 168.5 L660.7 166.5 L659.1 164.6 L657.6 162.6 L656.1 160.6 L654.7 158.7 L653.3 156.7 L651.9 154.8 L650.7 152.8 L649.4 150.8 L648.2 148.9 L647.1 146.9 L645.9 145.0 L644.9 143.0 L643.8 141.1 L642.8 139.1 L641.8 137.1 L640.9 135.2 L640.0 133.2 L639.1 131.3 L638.3 129.3 L637.5 127.4 L636.7 125.4 L635.9 123.4 L635.2 121.5 L634.5 119.5 L633.8 117.6 L633.2 115.6 L632.5 113.7 L631.9 111.7 L631.3 109.7 L630.8 107.8 L630.2 105.8 L629.7 103.9 L629.2 101.9 L628.7 99.9 L628.2 98.0 L627.7 96.0 L627.3 94.1 L626.9 92.1 L626.4 90.2 L626.0 88.2 L625.7 86.2 L625.3 84.3 L624.9 82.3 L624.6 80.4 L624.3 78.4 L623.9 76.5 L623.6 74.5" style="fill:none;stroke:var(--fig-red);stroke-width:2"/>
+  </g>
+  <path d="M655.0 230.0 L646.5 227.2 L652.2 221.5 Z" style="fill:var(--fig-red);stroke:none"/>
+  <line x1="615.0" y1="190.0" x2="615.0" y2="70.0" style="stroke:var(--fig-ink);stroke-width:1"/>
+  <text x="609.0" y="84.0" text-anchor="end" class="achem-7-atr-lbl">z</text>
+  <line x1="607.0" y1="134.9" x2="644.8" y2="134.9" style="stroke:var(--fig-ink);stroke-width:1;stroke-dasharray:3 2"/>
+  <path d="M593.0 134.9 L596.0 140.9 L590.0 140.9 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <path d="M593.0 190.0 L590.0 184.0 L596.0 184.0 Z" style="fill:var(--fig-ink);stroke:none"/>
+  <line x1="593.0" y1="184.0" x2="593.0" y2="140.9" style="stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="587.0" y="166.4" text-anchor="end" class="achem-7-atr-b">dₚ ≈ 2.0 μm</text>
+  <text x="687.0" y="184.0" class="achem-7-atr-red">E₀</text>
+  <text x="647.0" y="126.9" class="achem-7-atr-red">E₀/e</text>
+  <text x="615.0" y="270.0" text-anchor="middle" class="achem-7-atr-sm">반사점 확대:</text>
+  <text x="615.0" y="287.0" text-anchor="middle" class="achem-7-atr-sm">에바네센트 파 (1000 cm⁻¹)</text>
+</svg>

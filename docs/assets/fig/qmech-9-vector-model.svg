@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 420" class="fig-small" role="img" aria-labelledby="t-qmech-9-vector-model d-qmech-9-vector-model">
+  <title id="t-qmech-9-vector-model">그림 양자역학 9-9 J 둘레를 세차하는 L 과 S</title>
+  <desc id="d-qmech-9-vector-model">l = 1, s = 1/2, j = 3/2 의 벡터 길이와 각도로 계산한 고전 모형 그림. L 과 S 가 보존되는 J 둘레를 함께 세차한다(타원). S 에서 J 에 수직한 성분은 평균하면 사라지고 J 방향 성분만 남는다(축 위의 굵은 선). L + 2S 는 J 와 나란하지 않다.</desc>
+  <style>
+    .q9vm-sink{fill:none;stroke:var(--fig-ink)}
+    .q9vm-fink{fill:var(--fig-ink);stroke:none}
+    .q9vm-tink{fill:var(--fig-ink)}
+    .q9vm-smuted{fill:none;stroke:var(--fig-muted)}
+    .q9vm-tmuted{fill:var(--fig-muted)}
+    .q9vm-sline{fill:none;stroke:var(--fig-line)}
+    .q9vm-sblue{fill:none;stroke:var(--fig-blue)}
+    .q9vm-fblue{fill:var(--fig-blue);stroke:none}
+    .q9vm-tblue{fill:var(--fig-blue)}
+    .q9vm-sred{fill:none;stroke:var(--fig-red)}
+    .q9vm-fred{fill:var(--fig-red);stroke:none}
+    .q9vm-tred{fill:var(--fig-red)}
+    .q9vm-sviolet{fill:none;stroke:var(--fig-violet)}
+    .q9vm-fviolet{fill:var(--fig-violet);stroke:none}
+    .q9vm-tviolet{fill:var(--fig-violet)}
+    .q9vm-b{font-weight:600}
+  </style>
+  <line x1="230.0" y1="386.0" x2="230.0" y2="28.0" class="q9vm-sline" style="stroke-width:1.2;stroke-dasharray:2 4"/>
+  <ellipse cx="230.0" cy="219.7" rx="68.1" ry="17.7" class="q9vm-smuted" style="stroke-width:1.3;stroke-dasharray:5 4"/>
+  <ellipse cx="230.0" cy="295.8" rx="68.1" ry="17.7" class="q9vm-smuted" style="stroke-width:1.3;stroke-dasharray:5 4"/>
+  <line x1="161.9" y1="219.7" x2="230.0" y2="143.5" class="q9vm-smuted" style="stroke-width:1;stroke-dasharray:3 3"/>
+  <line x1="298.1" y1="295.8" x2="230.0" y2="143.5" class="q9vm-smuted" style="stroke-width:1;stroke-dasharray:3 3"/>
+  <line x1="298.1" y1="295.8" x2="298.1" y2="75.3" class="q9vm-smuted" style="stroke-width:1;stroke-dasharray:3 3"/>
+  <line x1="230.0" y1="372.0" x2="296.4" y2="75.1" class="q9vm-sviolet" style="stroke-width:2.6"/>
+  <polygon points="298.1,67.3 291.6,76.1 300.3,78.1" class="q9vm-fviolet"/>
+  <line x1="230.0" y1="372.0" x2="230.0" y2="151.5" class="q9vm-sink" style="stroke-width:3"/>
+  <polygon points="230.0,143.5 225.5,153.5 234.5,153.5" class="q9vm-fink"/>
+  <line x1="230.0" y1="372.0" x2="165.1" y2="227.0" class="q9vm-sblue" style="stroke-width:2.8"/>
+  <polygon points="161.9,219.7 161.8,230.6 170.1,227.0" class="q9vm-fblue"/>
+  <line x1="230.0" y1="372.0" x2="292.8" y2="301.8" class="q9vm-sred" style="stroke-width:2.8"/>
+  <polygon points="298.1,295.8 288.1,300.3 294.8,306.3" class="q9vm-fred"/>
+  <line x1="230.0" y1="372.0" x2="230.0" y2="295.8" class="q9vm-sred" style="stroke-width:7"/>
+  <line x1="298.1" y1="295.8" x2="230.0" y2="295.8" class="q9vm-sred" style="stroke-width:1.2;stroke-dasharray:3 3"/>
+  <text x="220.0" y="145.5" class="q9vm-tink " style="font-size:18px" text-anchor="end"><tspan style="font-weight:700">J</tspan></text>
+  <text x="151.9" y="215.7" class="q9vm-tblue " style="font-size:18px" text-anchor="end"><tspan style="font-weight:700">L</tspan></text>
+  <text x="310.1" y="300.8" class="q9vm-tred " style="font-size:18px" text-anchor="start"><tspan style="font-weight:700">S</tspan></text>
+  <text x="310.1" y="77.3" class="q9vm-tviolet " style="font-size:17px" text-anchor="start"><tspan style="font-weight:700">L</tspan> + 2<tspan style="font-weight:700">S</tspan></text>
+  <text x="310.1" y="97.3" class="q9vm-tviolet " style="font-size:13px" text-anchor="start"><tspan style="font-weight:700">J</tspan> 와 나란하지 않다</text>
+  <text x="282.0" y="360.0" class="q9vm-tred " style="font-size:14px" text-anchor="start">굵은 선: <tspan style="font-weight:700">S</tspan> 의 평균</text>
+  <text x="282.0" y="379.0" class="q9vm-tred " style="font-size:14px" text-anchor="start">(<tspan style="font-weight:700">J</tspan> 방향 성분)</text>
+  <text x="230.0" y="412.0" class="q9vm-tmuted " style="font-size:13px" text-anchor="middle">타원: 끝점이 세차하는 길</text>
+</svg>

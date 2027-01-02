@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" role="img" aria-labelledby="t-cbio-5-rho-gtpase-pathway d-cbio-5-rho-gtpase-pathway">
+  <title id="t-cbio-5-rho-gtpase-pathway">그림 세포생물학 5-17 Rho 계열 GTPase 의 스위치와 효과 경로</title>
+  <desc id="d-cbio-5-rho-gtpase-pathway">위: GDP형 ⇄ GTP형 순환. GEF 는 GDP 를 GTP 로 바꾸어 켜고, GAP 은 GTP 가수 분해를 촉진해 끄며, GDI 는 GDP형을 막에서 떼어 세포질에 붙잡아 둔다. 아래: Cdc42 → WASP → Arp2/3·포민 → 사상 위족, Rac → WAVE → Arp2/3 → 판상 위족, RhoA → mDia(포민) → 긴 필라멘트, RhoA → ROCK → 경사슬 인산화·MLCP 억제 → 마이오신 Ⅱ → 스트레스 섬유. Rac 과 RhoA 는 서로 억제한다. 뾰족 화살표는 활성, 막대 끝은 억제이다.</desc>
+  <rect x="150.0" y="30.0" width="140.0" height="40.0" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-muted);stroke-width:1.3"/>
+  <text x="220.0" y="54.9" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:600">GTPase-GDP</text>
+  <rect x="430.0" y="30.0" width="140.0" height="40.0" rx="6" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.3"/>
+  <text x="500.0" y="54.9" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:600">GTPase-GTP</text>
+  <path d="M290.0 40.0 Q360.0 14.0 422.1 37.8" style="fill:none;stroke:var(--fig-green);stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round"/>
+  <polygon points="428.0,40.0 419.1,41.1 422.1,33.2" style="fill:var(--fig-green);stroke:none"/>
+  <text x="360.0" y="22.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-green);font-weight:600">GEF (켜기)</text>
+  <path d="M430.0 64.0 Q360.0 92.0 297.8 66.4" style="fill:none;stroke:var(--fig-red);stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round"/>
+  <polygon points="292.0,64.0 301.0,63.1 297.7,70.9" style="fill:var(--fig-red);stroke:none"/>
+  <text x="360.0" y="104.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-red);font-weight:600">GAP (끄기)</text>
+  <rect x="20.0" y="30.0" width="90.0" height="40.0" rx="6" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.3"/>
+  <text x="65.0" y="54.9" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:600">GDI</text>
+  <line x1="110.0" y1="50.0" x2="148.0" y2="50.0" style="stroke:var(--fig-amber);stroke-width:2.2;stroke-linecap:round"/>
+  <text x="64.0" y="88.0" text-anchor="middle" style="font-size:12px;fill:var(--fig-amber)">세포질에 보관</text>
+  <text x="590.0" y="46.0" style="font-size:12px;fill:var(--fig-muted)">켜진 상태가</text>
+  <text x="590.0" y="62.0" style="font-size:12px;fill:var(--fig-muted)">효과 단백질에 결합</text>
+  <line x1="20.0" y1="122.0" x2="700.0" y2="122.0" style="stroke:var(--fig-line);stroke-width:1;stroke-linecap:round"/>
+  <rect x="20.0" y="150.0" width="90.0" height="36.0" rx="6" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.3"/>
+  <text x="65.0" y="172.9" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:600">Cdc42</text>
+  <line x1="110.0" y1="168.0" x2="139.7" y2="168.0" style="stroke:var(--fig-ink);stroke-width:1.8;stroke-linecap:round"/>
+  <polygon points="146.0,168.0 138.1,172.2 138.1,163.8" style="fill:var(--fig-ink);stroke:none"/>
+  <rect x="148.0" y="150.0" width="90.0" height="36.0" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.3"/>
+  <text x="193.0" y="172.6" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">WASP</text>
+  <line x1="238.0" y1="168.0" x2="267.7" y2="168.0" style="stroke:var(--fig-ink);stroke-width:1.8;stroke-linecap:round"/>
+  <polygon points="274.0,168.0 266.1,172.2 266.1,163.8" style="fill:var(--fig-ink);stroke:none"/>
+  <rect x="276.0" y="150.0" width="120.0" height="36.0" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.3"/>
+  <text x="336.0" y="172.6" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">Arp2/3 · 포민</text>
+  <line x1="396.0" y1="168.0" x2="449.7" y2="168.0" style="stroke:var(--fig-ink);stroke-width:1.8;stroke-linecap:round"/>
+  <polygon points="456.0,168.0 448.1,172.2 448.1,163.8" style="fill:var(--fig-ink);stroke:none"/>
+  <rect x="458.0" y="150.0" width="120.0" height="36.0" rx="6" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.3"/>
+  <text x="518.0" y="172.6" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);font-weight:600">사상 위족</text>
+  <rect x="20.0" y="220.0" width="90.0" height="36.0" rx="6" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.3"/>
+  <text x="65.0" y="242.9" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:600">Rac</text>
+  <line x1="110.0" y1="238.0" x2="139.7" y2="238.0" style="stroke:var(--fig-ink);stroke-width:1.8;stroke-linecap:round"/>
+  <polygon points="146.0,238.0 138.1,242.2 138.1,233.8" style="fill:var(--fig-ink);stroke:none"/>
+  <rect x="148.0" y="220.0" width="90.0" height="36.0" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.3"/>
+  <text x="193.0" y="242.6" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">WAVE</text>
+  <line x1="238.0" y1="238.0" x2="267.7" y2="238.0" style="stroke:var(--fig-ink);stroke-width:1.8;stroke-linecap:round"/>
+  <polygon points="274.0,238.0 266.1,242.2 266.1,233.8" style="fill:var(--fig-ink);stroke:none"/>
+  <rect x="276.0" y="220.0" width="90.0" height="36.0" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.3"/>
+  <text x="321.0" y="242.6" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">Arp2/3</text>
+  <line x1="366.0" y1="238.0" x2="449.7" y2="238.0" style="stroke:var(--fig-ink);stroke-width:1.8;stroke-linecap:round"/>
+  <polygon points="456.0,238.0 448.1,242.2 448.1,233.8" style="fill:var(--fig-ink);stroke:none"/>
+  <rect x="458.0" y="220.0" width="120.0" height="36.0" rx="6" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.3"/>
+  <text x="518.0" y="242.6" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);font-weight:600">판상 위족</text>
+  <rect x="20.0" y="300.0" width="90.0" height="36.0" rx="6" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.3"/>
+  <text x="65.0" y="322.9" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:600">RhoA</text>
+  <line x1="110.0" y1="318.0" x2="139.7" y2="318.0" style="stroke:var(--fig-ink);stroke-width:1.8;stroke-linecap:round"/>
+  <polygon points="146.0,318.0 138.1,322.2 138.1,313.8" style="fill:var(--fig-ink);stroke:none"/>
+  <rect x="148.0" y="300.0" width="120.0" height="36.0" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.3"/>
+  <text x="208.0" y="322.6" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">mDia(포민)</text>
+  <line x1="268.0" y1="318.0" x2="449.7" y2="318.0" style="stroke:var(--fig-ink);stroke-width:1.8;stroke-linecap:round"/>
+  <polygon points="456.0,318.0 448.1,322.2 448.1,313.8" style="fill:var(--fig-ink);stroke:none"/>
+  <rect x="458.0" y="300.0" width="120.0" height="36.0" rx="6" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.3"/>
+  <text x="518.0" y="322.6" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);font-weight:600">긴 필라멘트</text>
+  <line x1="65.0" y1="338.0" x2="65.0" y2="398.0" style="stroke:var(--fig-ink);stroke-width:1.6;stroke-linecap:round"/>
+  <line x1="65.0" y1="398.0" x2="101.7" y2="398.0" style="stroke:var(--fig-ink);stroke-width:1.8;stroke-linecap:round"/>
+  <polygon points="108.0,398.0 100.1,402.2 100.1,393.8" style="fill:var(--fig-ink);stroke:none"/>
+  <rect x="110.0" y="380.0" width="80.0" height="36.0" rx="6" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.3"/>
+  <text x="150.0" y="402.9" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:600">ROCK</text>
+  <line x1="190.0" y1="398.0" x2="229.7" y2="398.0" style="stroke:var(--fig-ink);stroke-width:1.8;stroke-linecap:round"/>
+  <polygon points="236.0,398.0 228.1,402.2 228.1,393.8" style="fill:var(--fig-ink);stroke:none"/>
+  <rect x="238.0" y="370.0" width="150.0" height="56.0" rx="6" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.3"/>
+  <text x="313.0" y="396.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">경사슬 인산화</text>
+  <text x="313.0" y="410.0" text-anchor="middle" style="font-size:11px;fill:var(--fig-muted)">+ MLCP 억제</text>
+  <line x1="388.0" y1="398.0" x2="413.7" y2="398.0" style="stroke:var(--fig-ink);stroke-width:1.8;stroke-linecap:round"/>
+  <polygon points="420.0,398.0 412.1,402.2 412.1,393.8" style="fill:var(--fig-ink);stroke:none"/>
+  <rect x="422.0" y="380.0" width="100.0" height="36.0" rx="6" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.3"/>
+  <text x="472.0" y="402.6" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);font-weight:600">마이오신 Ⅱ</text>
+  <line x1="522.0" y1="398.0" x2="549.7" y2="398.0" style="stroke:var(--fig-ink);stroke-width:1.8;stroke-linecap:round"/>
+  <polygon points="556.0,398.0 548.1,402.2 548.1,393.8" style="fill:var(--fig-ink);stroke:none"/>
+  <rect x="558.0" y="380.0" width="120.0" height="36.0" rx="6" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.3"/>
+  <text x="618.0" y="402.6" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);font-weight:600">스트레스 섬유</text>
+  <text x="20.0" y="450.0" style="font-size:13px;fill:var(--fig-muted)">Cdc42 는 Rac 의 활성화에도 관여한다. 앞쪽은 Rac·Cdc42, 뒤쪽은 RhoA 가 우세하다.</text>
+  <line x1="48.0" y1="258.0" x2="48.0" y2="296.0" style="stroke:var(--fig-red);stroke-width:2;stroke-linecap:round"/>
+  <line x1="57.0" y1="296.0" x2="39.0" y2="296.0" style="stroke:var(--fig-red);stroke-width:2.8;stroke-linecap:round"/>
+  <line x1="82.0" y1="298.0" x2="82.0" y2="260.0" style="stroke:var(--fig-red);stroke-width:2;stroke-linecap:round"/>
+  <line x1="73.0" y1="260.0" x2="91.0" y2="260.0" style="stroke:var(--fig-red);stroke-width:2.8;stroke-linecap:round"/>
+  <text x="96.0" y="284.0" style="font-size:12px;fill:var(--fig-red);font-weight:600">서로 억제</text>
+</svg>

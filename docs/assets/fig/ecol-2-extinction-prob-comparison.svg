@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="t-ecol-2-extinction-prob-comparison d-ecol-2-extinction-prob-comparison">
+  <title id="t-ecol-2-extinction-prob-comparison">그림 생태학 2-17 같은 개체 수라도 두 확률성의 셈법이 다르다</title>
+  <desc id="d-ecol-2-extinction-prob-comparison">가로축은 처음 개체 수, 세로축은 멸종 확률의 로그 눈금이다. 인구통계학적 확률성만 있을 때는 분지 과정으로 계산하며, 자손 수가 푸아송 분포를 따르고 순 번식률이 1.2 라는 전제에서 한 계보가 끊길 확률이 0.686 이므로 처음 개체 수의 거듭제곱으로 급격히 떨어진다. 환경 확률성의 확산 근사는 거듭제곱 법칙이어서 훨씬 느리게 떨어진다. 둘 다 기간을 정하지 않은 궁극적 멸종 확률이다.</desc>
+  <style>.ecol-2-extinction-prob-comparison-t{font-size:14px;fill:var(--fig-ink)} .ecol-2-extinction-prob-comparison-s{font-size:13px;fill:var(--fig-muted)} .ecol-2-extinction-prob-comparison-b{font-size:14px;fill:var(--fig-ink);font-weight:600} .ecol-2-extinction-prob-comparison-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .ecol-2-extinction-prob-comparison-k{font-size:12px;fill:var(--fig-muted)} .ecol-2-extinction-prob-comparison-lb{font-size:13px;fill:var(--fig-ink)}</style>
+  <rect x="112" y="62" width="528" height="250" style="fill:var(--fig-panel);stroke:none;stroke-width:1"/>
+  <line x1="112" y1="312" x2="640" y2="312" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4;stroke-opacity:0.55"/>
+  <line x1="112" y1="262" x2="640" y2="262" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4;stroke-opacity:0.55"/>
+  <line x1="112" y1="212" x2="640" y2="212" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4;stroke-opacity:0.55"/>
+  <line x1="112" y1="162" x2="640" y2="162" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4;stroke-opacity:0.55"/>
+  <line x1="112" y1="112" x2="640" y2="112" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4;stroke-opacity:0.55"/>
+  <line x1="112" y1="62" x2="640" y2="62" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4;stroke-opacity:0.55"/>
+  <line x1="112" y1="312" x2="112" y2="62" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4;stroke-opacity:0.55"/>
+  <line x1="288" y1="312" x2="288" y2="62" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4;stroke-opacity:0.55"/>
+  <line x1="464" y1="312" x2="464" y2="62" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4;stroke-opacity:0.55"/>
+  <line x1="640" y1="312" x2="640" y2="62" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4;stroke-opacity:0.55"/>
+  <line x1="112" y1="312" x2="640" y2="312" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="112" y1="312" x2="112" y2="62" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="112" y1="312" x2="112" y2="317" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="112" y="331" text-anchor="middle" class="ecol-2-extinction-prob-comparison-s">1</text>
+  <line x1="288" y1="312" x2="288" y2="317" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="288" y="331" text-anchor="middle" class="ecol-2-extinction-prob-comparison-s">10</text>
+  <line x1="464" y1="312" x2="464" y2="317" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="464" y="331" text-anchor="middle" class="ecol-2-extinction-prob-comparison-s">100</text>
+  <line x1="640" y1="312" x2="640" y2="317" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="640" y="331" text-anchor="middle" class="ecol-2-extinction-prob-comparison-s">1000</text>
+  <line x1="107" y1="312" x2="112" y2="312" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="103" y="316.5" text-anchor="end" class="ecol-2-extinction-prob-comparison-s">0.001 %</text>
+  <line x1="107" y1="262" x2="112" y2="262" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="103" y="266.5" text-anchor="end" class="ecol-2-extinction-prob-comparison-s">0.01 %</text>
+  <line x1="107" y1="212" x2="112" y2="212" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="103" y="216.5" text-anchor="end" class="ecol-2-extinction-prob-comparison-s">0.1 %</text>
+  <line x1="107" y1="162" x2="112" y2="162" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="103" y="166.5" text-anchor="end" class="ecol-2-extinction-prob-comparison-s">1 %</text>
+  <line x1="107" y1="112" x2="112" y2="112" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="103" y="116.5" text-anchor="end" class="ecol-2-extinction-prob-comparison-s">10 %</text>
+  <line x1="107" y1="62" x2="112" y2="62" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="103" y="66.5" text-anchor="end" class="ecol-2-extinction-prob-comparison-s">100 %</text>
+  <text x="376" y="344" text-anchor="middle" class="ecol-2-extinction-prob-comparison-t">처음 개체 수 (로그 눈금)</text>
+  <text x="46" y="50" text-anchor="start" class="ecol-2-extinction-prob-comparison-k">궁극적 멸종 확률 (로그 눈금)</text>
+  <text x="376" y="28" text-anchor="middle" class="ecol-2-extinction-prob-comparison-h">수십 마리면 끝나는 우연과, 수백 마리라야 끝나는 우연</text>
+  <path d="M 112 70.17 L 164.98 78.35 L 195.97 86.52 L 217.96 94.7 L 235.02 102.87 L 248.95 111.05 L 260.74 119.22 L 270.94 127.39 L 279.95 135.57 L 288 143.74 L 295.29 151.92 L 301.94 160.09 L 308.05 168.27 L 313.72 176.44 L 318.99 184.61 L 323.93 192.79 L 328.56 200.96 L 332.93 209.14 L 337.06 217.31 L 340.98 225.48 L 344.71 233.66 L 348.27 241.83 L 351.66 250.01 L 354.92 258.18 L 358.04 266.36 L 361.04 274.53 L 363.92 282.7 L 366.7 290.88 L 369.38 299.05 L 371.97 307.23" style="fill:none;stroke:var(--fig-violet);stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round"/>
+  <path d="M 112 62 L 114.93 62.42 L 117.87 62.83 L 120.8 63.25 L 123.73 63.67 L 126.67 64.08 L 129.6 64.5 L 132.53 64.92 L 135.47 65.33 L 138.4 65.75 L 141.33 66.17 L 144.27 66.58 L 147.2 67 L 150.13 67.42 L 153.07 67.83 L 156 68.25 L 158.93 68.67 L 161.87 69.08 L 164.8 69.5 L 167.73 69.92 L 170.67 70.33 L 173.6 70.75 L 176.53 71.17 L 179.47 71.58 L 182.4 72 L 185.33 72.42 L 188.27 72.83 L 191.2 73.25 L 194.13 73.67 L 197.07 74.08 L 200 74.5 L 202.93 74.92 L 205.87 75.33 L 208.8 75.75 L 211.73 76.17 L 214.67 76.58 L 217.6 77 L 220.53 77.42 L 223.47 77.83 L 226.4 78.25 L 229.33 78.67 L 232.27 79.08 L 235.2 79.5 L 238.13 79.92 L 241.07 80.33 L 244 80.75 L 246.93 81.17 L 249.87 81.58 L 252.8 82 L 255.73 82.42 L 258.67 82.83 L 261.6 83.25 L 264.53 83.67 L 267.47 84.08 L 270.4 84.5 L 273.33 84.92 L 276.27 85.33 L 279.2 85.75 L 282.13 86.17 L 285.07 86.58 L 288 87 L 290.93 87.42 L 293.87 87.83 L 296.8 88.25 L 299.73 88.67 L 302.67 89.08 L 305.6 89.5 L 308.53 89.92 L 311.47 90.33 L 314.4 90.75 L 317.33 91.17 L 320.27 91.58 L 323.2 92 L 326.13 92.42 L 329.07 92.83 L 332 93.25 L 334.93 93.67 L 337.87 94.08 L 340.8 94.5 L 343.73 94.92 L 346.67 95.33 L 349.6 95.75 L 352.53 96.17 L 355.47 96.58 L 358.4 97 L 361.33 97.42 L 364.27 97.83 L 367.2 98.25 L 370.13 98.67 L 373.07 99.08 L 376 99.5 L 378.93 99.92 L 381.87 100.33 L 384.8 100.75 L 387.73 101.17 L 390.67 101.58 L 393.6 102 L 396.53 102.42 L 399.47 102.83 L 402.4 103.25 L 405.33 103.67 L 408.27 104.08 L 411.2 104.5 L 414.13 104.92 L 417.07 105.33 L 420 105.75 L 422.93 106.17 L 425.87 106.58 L 428.8 107 L 431.73 107.42 L 434.67 107.83 L 437.6 108.25 L 440.53 108.67 L 443.47 109.08 L 446.4 109.5 L 449.33 109.92 L 452.27 110.33 L 455.2 110.75 L 458.13 111.17 L 461.07 111.58 L 464 112 L 466.93 112.42 L 469.87 112.83 L 472.8 113.25 L 475.73 113.67 L 478.67 114.08 L 481.6 114.5 L 484.53 114.92 L 487.47 115.33 L 490.4 115.75 L 493.33 116.17 L 496.27 116.58 L 499.2 117 L 502.13 117.42 L 505.07 117.83 L 508 118.25 L 510.93 118.67 L 513.87 119.08 L 516.8 119.5 L 519.73 119.92 L 522.67 120.33 L 525.6 120.75 L 528.53 121.17 L 531.47 121.58 L 534.4 122 L 537.33 122.42 L 540.27 122.83 L 543.2 123.25 L 546.13 123.67 L 549.07 124.08 L 552 124.5 L 554.93 124.92 L 557.87 125.33 L 560.8 125.75 L 563.73 126.17 L 566.67 126.58 L 569.6 127 L 572.53 127.42 L 575.47 127.83 L 578.4 128.25 L 581.33 128.67 L 584.27 129.08 L 587.2 129.5 L 590.13 129.92 L 593.07 130.33 L 596 130.75 L 598.93 131.17 L 601.87 131.58 L 604.8 132 L 607.73 132.42 L 610.67 132.83 L 613.6 133.25 L 616.53 133.67 L 619.47 134.08 L 622.4 134.5 L 625.33 134.92 L 628.27 135.33 L 631.2 135.75 L 634.13 136.17 L 637.07 136.58 L 640 137" style="fill:none;stroke:var(--fig-green);stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round"/>
+  <circle cx="112" cy="70.17" r="4.4" style="fill:var(--fig-violet);stroke:none;stroke-width:1"/>
+  <circle cx="288" cy="143.74" r="4.4" style="fill:var(--fig-violet);stroke:none;stroke-width:1"/>
+  <circle cx="340.98" cy="225.48" r="4.4" style="fill:var(--fig-violet);stroke:none;stroke-width:1"/>
+  <rect x="145.5" y="227.05" width="258" height="44" rx="5" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="161.06" y="238.88" text-anchor="start" class="ecol-2-extinction-prob-comparison-lb">분지 과정 — 인구통계학적 확률성</text>
+  <text x="161.06" y="262" text-anchor="start" class="ecol-2-extinction-prob-comparison-k">(푸아송 자손 분포, 순 번식률 1.2 전제)</text>
+  <rect x="390.04" y="122.38" width="212" height="42" rx="5" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1"/>
+  <text x="404.65" y="133.59" text-anchor="start" class="ecol-2-extinction-prob-comparison-lb">확산 근사 — 환경 확률성</text>
+  <text x="404.65" y="155.48" text-anchor="start" class="ecol-2-extinction-prob-comparison-k">(거듭제곱 법칙, 지수 0.50)</text>
+  <text x="376" y="378" text-anchor="middle" class="ecol-2-extinction-prob-comparison-k">같은 20 마리라도 셈법에 따라 0.05 % 와 22 % 로 갈린다 — 어느 우연을 다루는지 먼저 정해야 한다.</text>
+  <text x="376" y="400" text-anchor="middle" class="ecol-2-extinction-prob-comparison-k">두 곡선 모두 기간을 정하지 않은 궁극적 멸종 확률이다.</text>
+</svg>

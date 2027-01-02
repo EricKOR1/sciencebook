@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" class="fig-small" role="img" aria-labelledby="t-ichem-6-dg-t-lines d-ichem-6-dg-t-lines">
+  <title id="t-ichem-6-dg-t-lines">그림 무기화학 6-1 ΔG°–T 직선의 절편·기울기·교점·꺾임</title>
+  <desc id="d-ichem-6-dg-t-lines">가로축 온도 T, 세로축 ΔG°. 눈금이 없는 모식도로, 기울기와 절편은 보기로 고른 것이다. 반응 1은 ΔS°가 음수여서 올라가는 직선, 반응 2는 ΔS°가 양수여서 내려가는 직선이다. 두 직선이 세로축과 만나는 높이가 각각의 ΔH°이다. 두 직선이 만나는 온도에서는 반응 2에서 반응 1을 뺀 반응의 ΔG°가 0이다. 반응 1의 직선은 상전이 온도에서 꺾여 기울기가 바뀐다.</desc>
+  <style>.ichem-6-dg-t-lines-t{font-size:14px;fill:var(--fig-ink)} .ichem-6-dg-t-lines-b{font-size:14px;fill:var(--fig-ink);font-weight:700} .ichem-6-dg-t-lines-s{font-size:13px;fill:var(--fig-muted)} .ichem-6-dg-t-lines-c{font-size:13px;fill:var(--fig-ink)} .ichem-6-dg-t-lines-h{font-size:15px;fill:var(--fig-ink);font-weight:700} .ichem-6-dg-t-lines-halo{paint-order:stroke;stroke:var(--fig-panel);stroke-width:4px;stroke-linejoin:round}</style>
+  <rect x="70" y="30" width="370" height="270" rx="0" style="fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1.2"/>
+  <line x1="289.7" y1="185.9" x2="289.7" y2="300.0" style="stroke:var(--fig-red);stroke-width:1.2;stroke-linecap:round;stroke-dasharray:4 4"/>
+  <line x1="378.0" y1="154.1" x2="378.0" y2="300.0" style="stroke:var(--fig-muted);stroke-width:1.2;stroke-linecap:round;stroke-dasharray:4 4"/>
+  <line x1="70.0" y1="265.0" x2="378.0" y2="154.1" style="stroke:var(--fig-accent);stroke-width:2.6;stroke-linecap:round"/>
+  <line x1="378.0" y1="154.1" x2="430.0" y2="104.7" style="stroke:var(--fig-accent);stroke-width:2.6;stroke-linecap:round"/>
+  <line x1="70.0" y1="120.0" x2="430.0" y2="228.0" style="stroke:var(--fig-green);stroke-width:2.6;stroke-linecap:round"/>
+  <circle cx="289.7" cy="185.9" r="6" style="fill:var(--fig-panel);stroke:var(--fig-red);stroke-width:2"/>
+  <circle cx="378.0" cy="154.1" r="4.5" style="fill:var(--fig-panel);stroke:var(--fig-accent);stroke-width:2"/>
+  <text x="62.0" y="270.0" class="ichem-6-dg-t-lines-b" text-anchor="end" style="fill:var(--fig-accent)">ΔH°₁</text>
+  <text x="62.0" y="125.0" class="ichem-6-dg-t-lines-b" text-anchor="end" style="fill:var(--fig-green)">ΔH°₂</text>
+  <text x="84.0" y="98.0" class="ichem-6-dg-t-lines-c ichem-6-dg-t-lines-halo" text-anchor="start" style="fill:var(--fig-green)">반응 2: ΔS° &gt; 0, 내려간다</text>
+  <text x="120.0" y="281.0" class="ichem-6-dg-t-lines-c ichem-6-dg-t-lines-halo" text-anchor="start" style="fill:var(--fig-accent)">반응 1: ΔS° &lt; 0, 올라간다</text>
+  <text x="289.7" y="169.9" class="ichem-6-dg-t-lines-b ichem-6-dg-t-lines-halo" text-anchor="middle" style="fill:var(--fig-red)">교점</text>
+  <text x="366.0" y="142.1" class="ichem-6-dg-t-lines-b ichem-6-dg-t-lines-halo" text-anchor="end" style="fill:var(--fig-accent)">꺾임</text>
+  <text x="289.7" y="319.0" class="ichem-6-dg-t-lines-c" text-anchor="middle" style="fill:var(--fig-red)">전환 온도</text>
+  <text x="378.0" y="319.0" class="ichem-6-dg-t-lines-c" text-anchor="middle">상전이 온도</text>
+  <text x="255.0" y="344.0" class="ichem-6-dg-t-lines-t" text-anchor="middle">온도 T (모식도, 기울기 = −ΔS°)</text>
+  <text x="70.0" y="21.0" class="ichem-6-dg-t-lines-t" text-anchor="middle">ΔG°</text>
+</svg>

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 545" role="img" aria-labelledby="t-umath-8-radial-distribution d-umath-8-radial-distribution">
+  <title id="t-umath-8-radial-distribution">그림 수학 도구 8-12 수소 원자의 지름 분포 함수 P(r) = r²R²</title>
+  <desc id="d-umath-8-radial-distribution">1s, 2s, 2p, 3s 오비탈의 지름 분포 함수를 같은 가로축 r/a₀(0~25)에 위아래 네 칸으로 그렸다. 1s의 최댓값 r = a₀, 2s의 마디 r = 2a₀, 3s의 마디 r = 1.90a₀와 7.10a₀를 점선으로 표시했다. 칸마다 세로 배율은 다르다.</desc>
+  <style>
+    .u8rd-ax{stroke:var(--fig-ink);stroke-width:1.4;fill:none}
+    .u8rd-grid{stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:3 4;fill:none}
+    .u8rd-t{font-size:14px;fill:var(--fig-ink)}
+    .u8rd-s{font-size:13px;fill:var(--fig-muted)}
+    .u8rd-b{font-size:14px;fill:var(--fig-ink);font-weight:600}
+    .u8rd-tk{stroke:var(--fig-ink);stroke-width:1.2}
+    .u8rd-c{stroke:var(--fig-blue);stroke-width:2.2;fill:none}
+    .u8rd-fl{fill:var(--fig-soft-blue)}
+    .u8rd-nd{stroke:var(--fig-red);stroke-width:1.4;stroke-dasharray:4 3;fill:none}
+    .u8rd-mx{stroke:var(--fig-green);stroke-width:1.4;stroke-dasharray:4 3;fill:none}
+    .u8rd-r{font-size:13px;fill:var(--fig-red);font-weight:600}
+    .u8rd-g{font-size:13px;fill:var(--fig-green);font-weight:600}
+
+  </style>
+  <path d="M92 112 L92 112 L92.5 111.8 L93.4 110.1 L95.2 103 L102.7 60.8 L106.4 44.5 L108.2 38.7 L110.6 33.6 L112.9 30.7 L113.8 30.2 L115.2 29.9 L116.6 30.1 L118.4 31.3 L120.3 33.3 L122.6 36.5 L126.3 43.1 L137 64.8 L142.6 75.1 L148.6 84.5 L155.1 92.5 L158.8 96.1 L162.5 99.2 L166.2 101.7 L170.4 104 L175.1 106 L179.7 107.5 L190.4 109.7 L199.2 110.7 L209.4 111.4 L241.4 111.9 L672 112 L672 112 Z" class="u8rd-fl"/>
+  <path d="M92 112 L92.5 111.8 L93.4 110.1 L95.2 103 L102.7 60.8 L106.4 44.5 L108.2 38.7 L110.6 33.6 L112.9 30.7 L113.8 30.2 L115.2 29.9 L116.6 30.1 L118.4 31.3 L120.3 33.3 L122.6 36.5 L126.3 43.1 L137 64.8 L142.6 75.1 L148.6 84.5 L155.1 92.5 L158.8 96.1 L162.5 99.2 L166.2 101.7 L170.4 104 L175.1 106 L179.7 107.5 L190.4 109.7 L199.2 110.7 L209.4 111.4 L241.4 111.9 L672 112" class="u8rd-c"/>
+  <path d="M92 20 L92 112 L672 112" class="u8rd-ax"/>
+  <line x1="92" y1="112" x2="92" y2="116" class="u8rd-tk"/>
+  <line x1="208" y1="112" x2="208" y2="116" class="u8rd-tk"/>
+  <line x1="324" y1="112" x2="324" y2="116" class="u8rd-tk"/>
+  <line x1="440" y1="112" x2="440" y2="116" class="u8rd-tk"/>
+  <line x1="556" y1="112" x2="556" y2="116" class="u8rd-tk"/>
+  <line x1="672" y1="112" x2="672" y2="116" class="u8rd-tk"/>
+  <text x="80" y="71" text-anchor="end" class="u8rd-b">1s</text>
+  <text x="672" y="36" text-anchor="end" class="u8rd-t">지름 마디 n − l − 1 = 0</text>
+  <line x1="115.2" y1="24" x2="115.2" y2="112" class="u8rd-mx"/>
+  <line x1="115.2" y1="32" x2="135.4" y2="32" class="u8rd-mx"/>
+  <text x="138.4" y="36" class="u8rd-g">a₀ (최대)</text>
+  <path d="M92 230 L92 230 L93.4 229.3 L94.8 227.6 L101.3 215.2 L104.1 211.1 L106.8 208.5 L109.6 207.7 L112.4 208.3 L115.7 210.6 L118.4 213.5 L127.3 223.7 L130 226.4 L132.8 228.3 L136.1 229.7 L138.9 230 L141.6 229.4 L144.9 227.8 L147.2 225.9 L150 223.1 L155.6 215.7 L161.1 206.7 L178.3 176.7 L183.9 168.3 L189 161.7 L195 155.6 L201 151.2 L207.1 148.7 L210.3 148.1 L213.6 147.9 L218.7 148.4 L223.8 149.8 L229.3 152.2 L235.4 155.7 L246 163.3 L270.2 182.7 L281.3 191.2 L293.4 199.3 L305 205.9 L317 211.6 L329.6 216.3 L343 220.2 L357.4 223.3 L373.2 225.6 L390.8 227.3 L411.2 228.5 L436.3 229.3 L500.8 229.9 L672 230 L672 230 Z" class="u8rd-fl"/>
+  <path d="M92 230 L93.4 229.3 L94.8 227.6 L101.3 215.2 L104.1 211.1 L106.8 208.5 L109.6 207.7 L112.4 208.3 L115.7 210.6 L118.4 213.5 L127.3 223.7 L130 226.4 L132.8 228.3 L136.1 229.7 L138.9 230 L141.6 229.4 L144.9 227.8 L147.2 225.9 L150 223.1 L155.6 215.7 L161.1 206.7 L178.3 176.7 L183.9 168.3 L189 161.7 L195 155.6 L201 151.2 L207.1 148.7 L210.3 148.1 L213.6 147.9 L218.7 148.4 L223.8 149.8 L229.3 152.2 L235.4 155.7 L246 163.3 L270.2 182.7 L281.3 191.2 L293.4 199.3 L305 205.9 L317 211.6 L329.6 216.3 L343 220.2 L357.4 223.3 L373.2 225.6 L390.8 227.3 L411.2 228.5 L436.3 229.3 L500.8 229.9 L672 230" class="u8rd-c"/>
+  <path d="M92 138 L92 230 L672 230" class="u8rd-ax"/>
+  <line x1="92" y1="230" x2="92" y2="234" class="u8rd-tk"/>
+  <line x1="208" y1="230" x2="208" y2="234" class="u8rd-tk"/>
+  <line x1="324" y1="230" x2="324" y2="234" class="u8rd-tk"/>
+  <line x1="440" y1="230" x2="440" y2="234" class="u8rd-tk"/>
+  <line x1="556" y1="230" x2="556" y2="234" class="u8rd-tk"/>
+  <line x1="672" y1="230" x2="672" y2="234" class="u8rd-tk"/>
+  <text x="80" y="189" text-anchor="end" class="u8rd-b">2s</text>
+  <text x="672" y="154" text-anchor="end" class="u8rd-t">지름 마디 n − l − 1 = 1</text>
+  <line x1="138.4" y1="142" x2="138.4" y2="230" class="u8rd-nd"/>
+  <text x="133.4" y="154" text-anchor="end" class="u8rd-r">2a₀</text>
+  <path d="M92 348 L92 348 L100.4 347.8 L105.9 346.8 L111 344.5 L116.1 340.8 L121.2 335.5 L126.3 328.9 L131.9 320.5 L149.1 293.2 L154.6 285.4 L159.7 279.3 L166.2 273.1 L172.3 269.1 L178.3 266.7 L181.6 266.1 L184.8 265.9 L189.9 266.3 L195.5 267.9 L201 270.2 L207.5 273.9 L218.7 281.8 L242.3 300.6 L253.9 309.3 L266 317.3 L278.1 324.2 L290.6 330 L303.6 334.7 L317.5 338.6 L332.4 341.6 L348.6 343.9 L366.7 345.5 L388 346.7 L414 347.4 L481.3 347.9 L672 348 L672 348 Z" class="u8rd-fl"/>
+  <path d="M92 348 L100.4 347.8 L105.9 346.8 L111 344.5 L116.1 340.8 L121.2 335.5 L126.3 328.9 L131.9 320.5 L149.1 293.2 L154.6 285.4 L159.7 279.3 L166.2 273.1 L172.3 269.1 L178.3 266.7 L181.6 266.1 L184.8 265.9 L189.9 266.3 L195.5 267.9 L201 270.2 L207.5 273.9 L218.7 281.8 L242.3 300.6 L253.9 309.3 L266 317.3 L278.1 324.2 L290.6 330 L303.6 334.7 L317.5 338.6 L332.4 341.6 L348.6 343.9 L366.7 345.5 L388 346.7 L414 347.4 L481.3 347.9 L672 348" class="u8rd-c"/>
+  <path d="M92 256 L92 348 L672 348" class="u8rd-ax"/>
+  <line x1="92" y1="348" x2="92" y2="352" class="u8rd-tk"/>
+  <line x1="208" y1="348" x2="208" y2="352" class="u8rd-tk"/>
+  <line x1="324" y1="348" x2="324" y2="352" class="u8rd-tk"/>
+  <line x1="440" y1="348" x2="440" y2="352" class="u8rd-tk"/>
+  <line x1="556" y1="348" x2="556" y2="352" class="u8rd-tk"/>
+  <line x1="672" y1="348" x2="672" y2="352" class="u8rd-tk"/>
+  <text x="80" y="307" text-anchor="end" class="u8rd-b">2p</text>
+  <text x="672" y="272" text-anchor="end" class="u8rd-t">지름 마디 n − l − 1 = 0</text>
+  <path d="M92 466 L92 466 L93.4 465.6 L94.8 464.6 L100.8 458.3 L103.6 455.9 L106.4 454.5 L109.2 454 L112 454.4 L114.7 455.5 L125.9 462.7 L130.5 465 L133.3 465.7 L136.1 466 L138.4 465.8 L141.2 465.2 L145.4 463.3 L150 460.1 L167.2 444.8 L174.1 439.6 L177.8 437.5 L181.6 436 L185.3 435 L189 434.7 L192.7 435 L196.4 435.8 L200.1 437.1 L204.3 439.1 L211.7 443.6 L231.2 457.2 L237.2 460.7 L242.8 463.2 L248.8 465.1 L254.4 465.9 L260 465.8 L266 464.7 L271.6 462.8 L277.1 460.1 L283.2 456.4 L289.2 451.9 L300.3 442.4 L323.1 420.7 L332.8 411.8 L343 403.5 L352.3 397.1 L363 391.2 L368.1 389 L373.6 387.1 L378.8 385.7 L384.3 384.7 L395 383.9 L403.8 384.3 L413.1 385.7 L423.3 388.2 L434 391.7 L453.5 399.7 L496.6 419.9 L517.5 429 L540.2 437.6 L563 444.8 L587.1 450.8 L613.1 455.6 L640.9 459.3 L672 461.9 L672 466 Z" class="u8rd-fl"/>
+  <path d="M92 466 L93.4 465.6 L94.8 464.6 L100.8 458.3 L103.6 455.9 L106.4 454.5 L109.2 454 L112 454.4 L114.7 455.5 L125.9 462.7 L130.5 465 L133.3 465.7 L136.1 466 L138.4 465.8 L141.2 465.2 L145.4 463.3 L150 460.1 L167.2 444.8 L174.1 439.6 L177.8 437.5 L181.6 436 L185.3 435 L189 434.7 L192.7 435 L196.4 435.8 L200.1 437.1 L204.3 439.1 L211.7 443.6 L231.2 457.2 L237.2 460.7 L242.8 463.2 L248.8 465.1 L254.4 465.9 L260 465.8 L266 464.7 L271.6 462.8 L277.1 460.1 L283.2 456.4 L289.2 451.9 L300.3 442.4 L323.1 420.7 L332.8 411.8 L343 403.5 L352.3 397.1 L363 391.2 L368.1 389 L373.6 387.1 L378.8 385.7 L384.3 384.7 L395 383.9 L403.8 384.3 L413.1 385.7 L423.3 388.2 L434 391.7 L453.5 399.7 L496.6 419.9 L517.5 429 L540.2 437.6 L563 444.8 L587.1 450.8 L613.1 455.6 L640.9 459.3 L672 461.9" class="u8rd-c"/>
+  <path d="M92 374 L92 466 L672 466" class="u8rd-ax"/>
+  <line x1="92" y1="466" x2="92" y2="470" class="u8rd-tk"/>
+  <text x="92" y="485" text-anchor="middle" class="u8rd-s">0</text>
+  <line x1="208" y1="466" x2="208" y2="470" class="u8rd-tk"/>
+  <text x="208" y="485" text-anchor="middle" class="u8rd-s">5</text>
+  <line x1="324" y1="466" x2="324" y2="470" class="u8rd-tk"/>
+  <text x="324" y="485" text-anchor="middle" class="u8rd-s">10</text>
+  <line x1="440" y1="466" x2="440" y2="470" class="u8rd-tk"/>
+  <text x="440" y="485" text-anchor="middle" class="u8rd-s">15</text>
+  <line x1="556" y1="466" x2="556" y2="470" class="u8rd-tk"/>
+  <text x="556" y="485" text-anchor="middle" class="u8rd-s">20</text>
+  <line x1="672" y1="466" x2="672" y2="470" class="u8rd-tk"/>
+  <text x="672" y="485" text-anchor="middle" class="u8rd-s">25</text>
+  <text x="80" y="425" text-anchor="end" class="u8rd-b">3s</text>
+  <text x="672" y="390" text-anchor="end" class="u8rd-t">지름 마디 n − l − 1 = 2</text>
+  <line x1="136.1" y1="378" x2="136.1" y2="466" class="u8rd-nd"/>
+  <text x="141.1" y="390" text-anchor="start" class="u8rd-r">1.90a₀</text>
+  <line x1="256.7" y1="378" x2="256.7" y2="466" class="u8rd-nd"/>
+  <text x="251.7" y="390" text-anchor="end" class="u8rd-r">7.10a₀</text>
+  <text x="382" y="512" text-anchor="middle" class="u8rd-t">r / a₀</text>
+  <line x1="200" y1="533" x2="220" y2="533" class="u8rd-nd"/><text x="225" y="538" class="u8rd-r">지름 마디</text>
+  <line x1="100" y1="533" x2="120" y2="533" class="u8rd-mx"/><text x="125" y="538" class="u8rd-g">최댓값</text>
+  <text x="22" y="250" text-anchor="middle" transform="rotate(-90 22 250)" class="u8rd-t">P(r) = r²R²  (칸마다 배율 다름)</text>
+</svg>

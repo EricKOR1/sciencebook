@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t-micro-5-adsorption-kinetics d-micro-5-adsorption-kinetics">
+  <title id="t-micro-5-adsorption-kinetics">그림 미생물학 5-5 흡착 — 수용체의 특이성과 확산이 정하는 속도</title>
+  <desc id="d-micro-5-adsorption-kinetics">왼쪽은 파지 꼬리 섬유가 세균 표면의 서로 다른 수용체에 맞물리는 모식도, 오른쪽은 자유 파지의 남은 비율을 시간에 대해 반로그로 그린 그래프다. 두 직선은 숙주 농도가 100 배 다를 때의 계산값이다.</desc>
+  <style>.micro-5-adsorption-kinetics-t{font-size:15px;fill:var(--fig-ink)} .micro-5-adsorption-kinetics-s{font-size:14px;fill:var(--fig-muted)} .micro-5-adsorption-kinetics-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .micro-5-adsorption-kinetics-h{font-size:16px;fill:var(--fig-ink);font-weight:700} .micro-5-adsorption-kinetics-m{font-size:14px;fill:var(--fig-ink)}</style>
+  <text x="14" y="26" text-anchor="start" class="micro-5-adsorption-kinetics-h">① 수용체와 숙주 범위</text>
+  <polygon points="196,60 213,70 213,90 196,100 179,90 179,70" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.8"/>
+  <rect x="192" y="100" width="8" height="40" rx="0" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.6"/>
+  <polyline points="192,140 168,158 154,184" style="fill:none;stroke:var(--fig-blue);stroke-width:2.2"/>
+  <polyline points="200,140 224,158 238,184" style="fill:none;stroke:var(--fig-blue);stroke-width:2.2"/>
+  <polyline points="192,140 194,166 196,192" style="fill:none;stroke:var(--fig-blue);stroke-width:2.2"/>
+  <text x="226" y="66" text-anchor="start" class="micro-5-adsorption-kinetics-b">파지</text>
+  <text x="250" y="180" text-anchor="start" class="micro-5-adsorption-kinetics-s">꼬리 섬유</text>
+  <rect x="20" y="250" width="310" height="68" rx="0" style="fill:var(--fig-paper);stroke:none;stroke-width:0"/>
+  <line x1="20" y1="252" x2="330" y2="252" style="fill:none;stroke:var(--fig-green);stroke-width:2.4"/>
+  <line x1="20" y1="268" x2="330" y2="268" style="fill:none;stroke:var(--fig-green);stroke-width:2.4"/>
+  <line x1="32" y1="252" x2="32" y2="268" style="fill:none;stroke:var(--fig-green);stroke-width:1.8"/>
+  <line x1="54" y1="252" x2="54" y2="268" style="fill:none;stroke:var(--fig-green);stroke-width:1.8"/>
+  <line x1="76" y1="252" x2="76" y2="268" style="fill:none;stroke:var(--fig-green);stroke-width:1.8"/>
+  <line x1="98" y1="252" x2="98" y2="268" style="fill:none;stroke:var(--fig-green);stroke-width:1.8"/>
+  <line x1="120" y1="252" x2="120" y2="268" style="fill:none;stroke:var(--fig-green);stroke-width:1.8"/>
+  <line x1="142" y1="252" x2="142" y2="268" style="fill:none;stroke:var(--fig-green);stroke-width:1.8"/>
+  <line x1="164" y1="252" x2="164" y2="268" style="fill:none;stroke:var(--fig-green);stroke-width:1.8"/>
+  <line x1="186" y1="252" x2="186" y2="268" style="fill:none;stroke:var(--fig-green);stroke-width:1.8"/>
+  <line x1="208" y1="252" x2="208" y2="268" style="fill:none;stroke:var(--fig-green);stroke-width:1.8"/>
+  <line x1="230" y1="252" x2="230" y2="268" style="fill:none;stroke:var(--fig-green);stroke-width:1.8"/>
+  <line x1="252" y1="252" x2="252" y2="268" style="fill:none;stroke:var(--fig-green);stroke-width:1.8"/>
+  <line x1="274" y1="252" x2="274" y2="268" style="fill:none;stroke:var(--fig-green);stroke-width:1.8"/>
+  <line x1="296" y1="252" x2="296" y2="268" style="fill:none;stroke:var(--fig-green);stroke-width:1.8"/>
+  <line x1="318" y1="252" x2="318" y2="268" style="fill:none;stroke:var(--fig-green);stroke-width:1.8"/>
+  <rect x="20" y="285" width="310" height="10" rx="0" style="fill:var(--fig-soft-amber);stroke:none;stroke-width:0"/>
+  <line x1="20" y1="285" x2="330" y2="285" style="fill:none;stroke:var(--fig-amber);stroke-width:1.6"/>
+  <line x1="20" y1="295" x2="330" y2="295" style="fill:none;stroke:var(--fig-amber);stroke-width:1.6"/>
+  <text x="336" y="238" text-anchor="start" class="micro-5-adsorption-kinetics-s" style="fill:var(--fig-amber);font-size:11px">바깥막</text>
+  <text x="336" y="264" text-anchor="start" class="micro-5-adsorption-kinetics-s" style="fill:var(--fig-green);font-size:11px">펩티도글리칸</text>
+  <text x="336" y="296" text-anchor="start" class="micro-5-adsorption-kinetics-s" style="fill:var(--fig-amber);font-size:11px">세포막</text>
+  <rect x="20" y="227" width="310" height="10" rx="0" style="fill:var(--fig-soft-amber);stroke:none;stroke-width:0"/>
+  <line x1="20" y1="227" x2="330" y2="227" style="fill:none;stroke:var(--fig-amber);stroke-width:1.6"/>
+  <line x1="20" y1="237" x2="330" y2="237" style="fill:none;stroke:var(--fig-amber);stroke-width:1.6"/>
+  <rect x="57" y="218" width="18" height="26" rx="4" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.6"/>
+  <line x1="66" y1="294" x2="66" y2="312" style="fill:none;stroke:var(--fig-line);stroke-width:0.8;stroke-dasharray:3 3"/>
+  <text x="66" y="328" text-anchor="middle" class="micro-5-adsorption-kinetics-s" style="font-size:12px">바깥막 단백질</text>
+  <circle cx="170" cy="224" r="5.5" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <circle cx="170" cy="212" r="5.5" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <circle cx="170" cy="200" r="5.5" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.4"/>
+  <line x1="170" y1="294" x2="170" y2="312" style="fill:none;stroke:var(--fig-line);stroke-width:0.8;stroke-dasharray:3 3"/>
+  <text x="170" y="328" text-anchor="middle" class="micro-5-adsorption-kinetics-s" style="font-size:12px">지질 다당류 당 사슬</text>
+  <line x1="280" y1="228" x2="280" y2="188" style="fill:none;stroke:var(--fig-teal);stroke-width:3"/>
+  <circle cx="280" cy="188" r="5.5" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:1.6"/>
+  <line x1="280" y1="294" x2="280" y2="312" style="fill:none;stroke:var(--fig-line);stroke-width:0.8;stroke-dasharray:3 3"/>
+  <text x="280" y="328" text-anchor="middle" class="micro-5-adsorption-kinetics-s" style="font-size:12px">선모</text>
+  <circle cx="170" cy="206" r="13" style="fill:none;stroke:var(--fig-green);stroke-width:2;stroke-dasharray:4 3"/>
+  <text x="14" y="372" text-anchor="start" class="micro-5-adsorption-kinetics-s">수용체를 잃은 돌연변이 → 그 파지에 저항성,</text>
+  <text x="14" y="392" text-anchor="start" class="micro-5-adsorption-kinetics-s">그러나 그 분자가 하던 일도 함께 잃는다</text>
+  <text x="400" y="26" text-anchor="start" class="micro-5-adsorption-kinetics-h">② 자유 파지가 줄어드는 속도</text>
+  <line x1="452" y1="56" x2="452" y2="300" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="498.4" y1="56" x2="498.4" y2="300" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="544.8" y1="56" x2="544.8" y2="300" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="591.2" y1="56" x2="591.2" y2="300" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="637.6" y1="56" x2="637.6" y2="300" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="684" y1="56" x2="684" y2="300" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="452" y1="300" x2="684" y2="300" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="452" y1="178" x2="684" y2="178" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <line x1="452" y1="56" x2="684" y2="56" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
+  <rect x="452" y="56" width="232" height="244" rx="0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <line x1="452" y1="300" x2="452" y2="305" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="452" y="320" text-anchor="middle" class="micro-5-adsorption-kinetics-s">0</text>
+  <line x1="498.4" y1="300" x2="498.4" y2="305" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="498.4" y="320" text-anchor="middle" class="micro-5-adsorption-kinetics-s">3</text>
+  <line x1="544.8" y1="300" x2="544.8" y2="305" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="544.8" y="320" text-anchor="middle" class="micro-5-adsorption-kinetics-s">6</text>
+  <line x1="591.2" y1="300" x2="591.2" y2="305" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="591.2" y="320" text-anchor="middle" class="micro-5-adsorption-kinetics-s">9</text>
+  <line x1="637.6" y1="300" x2="637.6" y2="305" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="637.6" y="320" text-anchor="middle" class="micro-5-adsorption-kinetics-s">12</text>
+  <line x1="684" y1="300" x2="684" y2="305" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="684" y="320" text-anchor="middle" class="micro-5-adsorption-kinetics-s">15</text>
+  <line x1="447" y1="300" x2="452" y2="300" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="444" y="305" text-anchor="end" class="micro-5-adsorption-kinetics-s">0.01</text>
+  <line x1="447" y1="178" x2="452" y2="178" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="444" y="183" text-anchor="end" class="micro-5-adsorption-kinetics-s">0.1</text>
+  <line x1="447" y1="56" x2="452" y2="56" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
+  <text x="444" y="61" text-anchor="end" class="micro-5-adsorption-kinetics-s">1</text>
+  <text x="568" y="340" text-anchor="middle" class="micro-5-adsorption-kinetics-t">흡착 시간 (분)</text>
+  <text x="414" y="180" text-anchor="middle" class="micro-5-adsorption-kinetics-t" transform="rotate(-90 414 180)">P / P₀ (로그)</text>
+  <polyline points="452,56 452.8,57.1 453.5,58.1 454.3,59.2 455.1,60.2 455.9,61.3 456.6,62.4 457.4,63.4 458.2,64.5 459,65.5 459.7,66.6 460.5,67.7 461.3,68.7 462.1,69.8 462.8,70.8 463.6,71.9 464.4,73 465.1,74 465.9,75.1 466.7,76.1 467.5,77.2 468.2,78.3 469,79.3 469.8,80.4 470.6,81.4 471.3,82.5 472.1,83.6 472.9,84.6 473.7,85.7 474.4,86.7 475.2,87.8 476,88.9 476.7,89.9 477.5,91 478.3,92 479.1,93.1 479.8,94.1 480.6,95.2 481.4,96.3 482.2,97.3 482.9,98.4 483.7,99.4 484.5,100.5 485.3,101.6 486,102.6 486.8,103.7 487.6,104.7 488.3,105.8 489.1,106.9 489.9,107.9 490.7,109 491.4,110 492.2,111.1 493,112.2 493.8,113.2 494.5,114.3 495.3,115.3 496.1,116.4 496.9,117.5 497.6,118.5 498.4,119.6 499.2,120.6 499.9,121.7 500.7,122.8 501.5,123.8 502.3,124.9 503,125.9 503.8,127 504.6,128.1 505.4,129.1 506.1,130.2 506.9,131.2 507.7,132.3 508.5,133.4 509.2,134.4 510,135.5 510.8,136.5 511.5,137.6 512.3,138.7 513.1,139.7 513.9,140.8 514.6,141.8 515.4,142.9 516.2,144 517,145 517.7,146.1 518.5,147.1 519.3,148.2 520.1,149.3 520.8,150.3 521.6,151.4 522.4,152.4 523.1,153.5 523.9,154.6 524.7,155.6 525.5,156.7 526.2,157.7 527,158.8 527.8,159.8 528.6,160.9 529.3,162 530.1,163 530.9,164.1 531.7,165.1 532.4,166.2 533.2,167.3 534,168.3 534.7,169.4 535.5,170.4 536.3,171.5 537.1,172.6 537.8,173.6 538.6,174.7 539.4,175.7 540.2,176.8 540.9,177.9 541.7,178.9 542.5,180 543.3,181 544,182.1 544.8,183.2 545.6,184.2 546.3,185.3 547.1,186.3 547.9,187.4 548.7,188.5 549.4,189.5 550.2,190.6 551,191.6 551.8,192.7 552.5,193.8 553.3,194.8 554.1,195.9 554.9,196.9 555.6,198 556.4,199.1 557.2,200.1 557.9,201.2 558.7,202.2 559.5,203.3 560.3,204.4 561,205.4 561.8,206.5 562.6,207.5 563.4,208.6 564.1,209.7 564.9,210.7 565.7,211.8 566.5,212.8 567.2,213.9 568,215 568.8,216 569.5,217.1 570.3,218.1 571.1,219.2 571.9,220.3 572.6,221.3 573.4,222.4 574.2,223.4 575,224.5 575.7,225.5 576.5,226.6 577.3,227.7 578.1,228.7 578.8,229.8 579.6,230.8 580.4,231.9 581.1,233 581.9,234 582.7,235.1 583.5,236.1 584.2,237.2 585,238.3 585.8,239.3 586.6,240.4 587.3,241.4 588.1,242.5 588.9,243.6 589.7,244.6 590.4,245.7 591.2,246.7 592,247.8 592.7,248.9 593.5,249.9 594.3,251 595.1,252 595.8,253.1 596.6,254.2 597.4,255.2 598.2,256.3 598.9,257.3 599.7,258.4 600.5,259.5 601.3,260.5 602,261.6 602.8,262.6 603.6,263.7 604.3,264.8 605.1,265.8 605.9,266.9 606.7,267.9 607.4,269 608.2,270.1 609,271.1 609.8,272.2 610.5,273.2 611.3,274.3 612.1,275.4 612.9,276.4 613.6,277.5 614.4,278.5 615.2,279.6 615.9,280.7 616.7,281.7 617.5,282.8 618.3,283.8 619,284.9 619.8,286 620.6,287 621.4,288.1 622.1,289.1 622.9,290.2 623.7,291.2 624.5,292.3 625.2,293.4 626,294.4 626.8,295.5 627.5,296.5 628.3,297.6 629.1,298.7 629.9,299.7 630.1,300" style="fill:none;stroke:var(--fig-red);stroke-width:2.4"/>
+  <polyline points="452,56 452.8,56 453.5,56 454.3,56 455.1,56 455.9,56.1 456.6,56.1 457.4,56.1 458.2,56.1 459,56.1 459.7,56.1 460.5,56.1 461.3,56.1 462.1,56.1 462.8,56.1 463.6,56.2 464.4,56.2 465.1,56.2 465.9,56.2 466.7,56.2 467.5,56.2 468.2,56.2 469,56.2 469.8,56.2 470.6,56.3 471.3,56.3 472.1,56.3 472.9,56.3 473.7,56.3 474.4,56.3 475.2,56.3 476,56.3 476.7,56.3 477.5,56.3 478.3,56.4 479.1,56.4 479.8,56.4 480.6,56.4 481.4,56.4 482.2,56.4 482.9,56.4 483.7,56.4 484.5,56.4 485.3,56.5 486,56.5 486.8,56.5 487.6,56.5 488.3,56.5 489.1,56.5 489.9,56.5 490.7,56.5 491.4,56.5 492.2,56.6 493,56.6 493.8,56.6 494.5,56.6 495.3,56.6 496.1,56.6 496.9,56.6 497.6,56.6 498.4,56.6 499.2,56.6 499.9,56.7 500.7,56.7 501.5,56.7 502.3,56.7 503,56.7 503.8,56.7 504.6,56.7 505.4,56.7 506.1,56.7 506.9,56.8 507.7,56.8 508.5,56.8 509.2,56.8 510,56.8 510.8,56.8 511.5,56.8 512.3,56.8 513.1,56.8 513.9,56.8 514.6,56.9 515.4,56.9 516.2,56.9 517,56.9 517.7,56.9 518.5,56.9 519.3,56.9 520.1,56.9 520.8,56.9 521.6,57 522.4,57 523.1,57 523.9,57 524.7,57 525.5,57 526.2,57 527,57 527.8,57 528.6,57 529.3,57.1 530.1,57.1 530.9,57.1 531.7,57.1 532.4,57.1 533.2,57.1 534,57.1 534.7,57.1 535.5,57.1 536.3,57.2 537.1,57.2 537.8,57.2 538.6,57.2 539.4,57.2 540.2,57.2 540.9,57.2 541.7,57.2 542.5,57.2 543.3,57.3 544,57.3 544.8,57.3 545.6,57.3 546.3,57.3 547.1,57.3 547.9,57.3 548.7,57.3 549.4,57.3 550.2,57.3 551,57.4 551.8,57.4 552.5,57.4 553.3,57.4 554.1,57.4 554.9,57.4 555.6,57.4 556.4,57.4 557.2,57.4 557.9,57.5 558.7,57.5 559.5,57.5 560.3,57.5 561,57.5 561.8,57.5 562.6,57.5 563.4,57.5 564.1,57.5 564.9,57.5 565.7,57.6 566.5,57.6 567.2,57.6 568,57.6 568.8,57.6 569.5,57.6 570.3,57.6 571.1,57.6 571.9,57.6 572.6,57.7 573.4,57.7 574.2,57.7 575,57.7 575.7,57.7 576.5,57.7 577.3,57.7 578.1,57.7 578.8,57.7 579.6,57.7 580.4,57.8 581.1,57.8 581.9,57.8 582.7,57.8 583.5,57.8 584.2,57.8 585,57.8 585.8,57.8 586.6,57.8 587.3,57.9 588.1,57.9 588.9,57.9 589.7,57.9 590.4,57.9 591.2,57.9 592,57.9 592.7,57.9 593.5,57.9 594.3,57.9 595.1,58 595.8,58 596.6,58 597.4,58 598.2,58 598.9,58 599.7,58 600.5,58 601.3,58 602,58.1 602.8,58.1 603.6,58.1 604.3,58.1 605.1,58.1 605.9,58.1 606.7,58.1 607.4,58.1 608.2,58.1 609,58.2 609.8,58.2 610.5,58.2 611.3,58.2 612.1,58.2 612.9,58.2 613.6,58.2 614.4,58.2 615.2,58.2 615.9,58.2 616.7,58.3 617.5,58.3 618.3,58.3 619,58.3 619.8,58.3 620.6,58.3 621.4,58.3 622.1,58.3 622.9,58.3 623.7,58.4 624.5,58.4 625.2,58.4 626,58.4 626.8,58.4 627.5,58.4 628.3,58.4 629.1,58.4 629.9,58.4 630.6,58.4 631.4,58.5 632.2,58.5 633,58.5 633.7,58.5 634.5,58.5 635.3,58.5 636.1,58.5 636.8,58.5 637.6,58.5 638.4,58.6 639.1,58.6 639.9,58.6 640.7,58.6 641.5,58.6 642.2,58.6 643,58.6 643.8,58.6 644.6,58.6 645.3,58.6 646.1,58.7 646.9,58.7 647.7,58.7 648.4,58.7 649.2,58.7 650,58.7 650.7,58.7 651.5,58.7 652.3,58.7 653.1,58.8 653.8,58.8 654.6,58.8 655.4,58.8 656.2,58.8 656.9,58.8 657.7,58.8 658.5,58.8 659.3,58.8 660,58.9 660.8,58.9 661.6,58.9 662.3,58.9 663.1,58.9 663.9,58.9 664.7,58.9 665.4,58.9 666.2,58.9 667,58.9 667.8,59 668.5,59 669.3,59 670.1,59 670.9,59 671.6,59 672.4,59 673.2,59 673.9,59 674.7,59.1 675.5,59.1 676.3,59.1 677,59.1 677.8,59.1 678.6,59.1 679.4,59.1 680.1,59.1 680.9,59.1 681.7,59.1 682.5,59.2 683.2,59.2 684,59.2" style="fill:none;stroke:var(--fig-blue);stroke-width:2.4"/>
+  <line x1="478.8" y1="92.7" x2="478.8" y2="300" style="fill:none;stroke:var(--fig-red);stroke-width:0.9;stroke-dasharray:4 3"/>
+  <line x1="452" y1="92.7" x2="471.8" y2="92.7" style="fill:none;stroke:var(--fig-red);stroke-width:1.4"/>
+  <polygon points="478.8,92.7 471.8,89.2 471.8,96.2" style="fill:var(--fig-red);stroke:var(--fig-red);stroke-width:1"/>
+  <text x="482.9" y="87.7" text-anchor="start" class="micro-5-adsorption-kinetics-s" style="fill:var(--fig-red)">반감기 1.7분</text>
+  <text x="535.5" y="245.4" text-anchor="start" class="micro-5-adsorption-kinetics-m" style="fill:var(--fig-red)">kB = 0.40 /분</text>
+  <text x="535.5" y="268.9" text-anchor="start" class="micro-5-adsorption-kinetics-s" style="fill:var(--fig-red)">숙주 2×10⁸ /mL</text>
+  <text x="544.8" y="119.8" text-anchor="start" class="micro-5-adsorption-kinetics-m" style="fill:var(--fig-blue)">kB = 0.004 /분</text>
+  <text x="544.8" y="138.7" text-anchor="start" class="micro-5-adsorption-kinetics-s" style="fill:var(--fig-blue)">숙주 2×10⁶ /mL</text>
+  <text x="544.8" y="158.3" text-anchor="start" class="micro-5-adsorption-kinetics-s" style="fill:var(--fig-blue)">반감기 170분 — 눈금 밖</text>
+  <text x="400" y="366" text-anchor="start" class="micro-5-adsorption-kinetics-s">숙주를 100 배 묽히면 새 흡착이</text>
+  <text x="400" y="388" text-anchor="start" class="micro-5-adsorption-kinetics-s">사실상 멈춘다 — 희석이 곧 감염 차단</text>
+</svg>

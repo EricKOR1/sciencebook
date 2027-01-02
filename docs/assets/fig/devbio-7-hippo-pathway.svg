@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 524" role="img" aria-labelledby="t-devbio-7-hippo-pathway d-devbio-7-hippo-pathway">
+  <title id="t-devbio-7-hippo-pathway">그림 발생생물학 7-11 히포 경로의 회로도와 두 상태</title>
+  <desc id="d-devbio-7-hippo-pathway">위는 기계적·기하적 입력에서 YAP/TAZ 까지의 회로도로, 뾰족 화살표는 활성, 막대 끝은 억제다. 아래 왼쪽은 세포가 성기게 퍼져 경로가 꺼지고 YAP 이 핵에 들어가 증식하는 상태, 오른쪽은 세포가 빽빽해 경로가 켜지고 YAP 이 세포질에 붙잡혀 증식이 멈춘 상태다. 맨 아래는 YAP 을 계속 켠 간과 신호를 되돌린 간의 모식도다.</desc>
+  <defs><marker id="devbio-7-hippo-pathway-m1" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0.5 1.2L9 5L0.5 8.8z" style="fill:var(--fig-ink);stroke:none"/></marker><marker id="devbio-7-hippo-pathway-m2" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M7.5 0.6V9.4" style="fill:none;stroke:var(--fig-red);stroke-width:2.6"/></marker></defs>
+  <rect x="16.0" y="28.0" width="188.0" height="68.0" rx="7" style="fill:color-mix(in srgb, var(--fig-amber) 22%, var(--fig-panel));stroke:var(--fig-amber);stroke-width:1.5"/>
+  <text x="110.0" y="49.7" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);font-weight:650">입력(기계적·기하적)</text>
+  <text x="110.0" y="66.7" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">세포 밀도 · 부착 연접</text>
+  <text x="110.0" y="83.7" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink)">세포 골격 장력 · 기질 단단함</text>
+  <path d="M204.0 62.0L250.0 62.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2.2" marker-end="url(#devbio-7-hippo-pathway-m1)"/>
+  <rect x="254.0" y="43.0" width="92.0" height="38.0" rx="7" style="fill:color-mix(in srgb, var(--fig-blue) 24%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.5"/>
+  <text x="300.0" y="67.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:650">MST1/2</text>
+  <path d="M346.0 62.0L386.0 62.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2.2" marker-end="url(#devbio-7-hippo-pathway-m1)"/>
+  <rect x="390.0" y="43.0" width="92.0" height="38.0" rx="7" style="fill:color-mix(in srgb, var(--fig-blue) 24%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.5"/>
+  <text x="436.0" y="67.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:650">LATS1/2</text>
+  <path d="M482.0 62.0L524.0 62.0" style="fill:none;stroke:var(--fig-red);stroke-width:2.2" marker-end="url(#devbio-7-hippo-pathway-m2)"/>
+  <rect x="530.0" y="43.0" width="100.0" height="38.0" rx="7" style="fill:color-mix(in srgb, var(--fig-green) 26%, var(--fig-panel));stroke:var(--fig-green);stroke-width:1.5"/>
+  <text x="580.0" y="67.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:650">YAP/TAZ</text>
+  <path d="M580.0 84.0L580.0 118.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2.2" marker-end="url(#devbio-7-hippo-pathway-m1)"/>
+  <rect x="488.0" y="126.0" width="184.0" height="40.0" rx="7" style="fill:color-mix(in srgb, var(--fig-green) 18%, var(--fig-panel));stroke:var(--fig-green);stroke-width:1.5"/>
+  <text x="580.0" y="150.7" text-anchor="middle" style="font-size:13px;fill:var(--fig-ink);font-weight:650">핵의 TEAD → 증식 유전자</text>
+  <text x="528.0" y="40.0" text-anchor="start" style="font-size:12px;fill:var(--fig-red)">인산화해 세포질에 가둔다</text>
+  <text x="14.0" y="122.0" text-anchor="start" style="font-size:13px;fill:var(--fig-muted)">뾰족 화살표 = 활성, 막대 끝 = 억제</text>
+  <rect x="14.0" y="182.0" width="338.0" height="172.0" rx="10" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1.2"/>
+  <text x="183.0" y="202.0" text-anchor="middle" style="font-size:15px;fill:var(--fig-ink);font-weight:650">성기게 퍼진 세포 — 경로 꺼짐</text>
+  <rect x="79.0" y="276.0" width="49.0" height="24.0" rx="3" style="fill:color-mix(in srgb, var(--fig-blue) 16%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.2"/>
+  <circle cx="103.5" cy="288.0" r="8.0" style="fill:color-mix(in srgb, var(--fig-green) 55%, var(--fig-panel));stroke:var(--fig-violet);stroke-width:1.1"/>
+  <rect x="131.0" y="276.0" width="49.0" height="24.0" rx="3" style="fill:color-mix(in srgb, var(--fig-blue) 16%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.2"/>
+  <circle cx="155.5" cy="288.0" r="8.0" style="fill:color-mix(in srgb, var(--fig-green) 55%, var(--fig-panel));stroke:var(--fig-violet);stroke-width:1.1"/>
+  <rect x="183.0" y="276.0" width="49.0" height="24.0" rx="3" style="fill:color-mix(in srgb, var(--fig-blue) 16%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.2"/>
+  <circle cx="207.5" cy="288.0" r="8.0" style="fill:color-mix(in srgb, var(--fig-green) 55%, var(--fig-panel));stroke:var(--fig-violet);stroke-width:1.1"/>
+  <rect x="235.0" y="276.0" width="49.0" height="24.0" rx="3" style="fill:color-mix(in srgb, var(--fig-blue) 16%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.2"/>
+  <circle cx="259.5" cy="288.0" r="8.0" style="fill:color-mix(in srgb, var(--fig-green) 55%, var(--fig-panel));stroke:var(--fig-violet);stroke-width:1.1"/>
+  <path d="M73.0 300.0L289.0 300.0" style="fill:none;stroke:var(--fig-muted);stroke-width:1.6"/>
+  <text x="183.0" y="320.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-green);font-weight:650">YAP 이 핵 안에 — 증식 유전자 켜짐</text>
+  <text x="183.0" y="340.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">세포가 넓고 납작하다</text>
+  <circle cx="38.0" cy="232.0" r="7.0" style="fill:color-mix(in srgb, var(--fig-green) 55%, var(--fig-panel));stroke:var(--fig-violet);stroke-width:1.1"/>
+  <text x="50.0" y="237.0" text-anchor="start" style="font-size:12px;fill:var(--fig-muted)">핵 안의 YAP</text>
+  <rect x="368.0" y="182.0" width="338.0" height="172.0" rx="10" style="fill:var(--fig-paper);stroke:var(--fig-line);stroke-width:1.2"/>
+  <text x="537.0" y="202.0" text-anchor="middle" style="font-size:15px;fill:var(--fig-ink);font-weight:650">빽빽한 세포 — 경로 켜짐</text>
+  <rect x="437.0" y="244.0" width="17.0" height="56.0" rx="3" style="fill:color-mix(in srgb, var(--fig-blue) 16%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.2"/>
+  <circle cx="445.5" cy="272.0" r="7.0" style="fill:color-mix(in srgb, var(--fig-violet) 25%, var(--fig-panel));stroke:var(--fig-violet);stroke-width:1.1"/>
+  <circle cx="445.5" cy="254.0" r="3.4" style="fill:color-mix(in srgb, var(--fig-green) 60%, var(--fig-panel));stroke:none;stroke-width:0"/>
+  <rect x="457.0" y="244.0" width="17.0" height="56.0" rx="3" style="fill:color-mix(in srgb, var(--fig-blue) 16%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.2"/>
+  <circle cx="465.5" cy="272.0" r="7.0" style="fill:color-mix(in srgb, var(--fig-violet) 25%, var(--fig-panel));stroke:var(--fig-violet);stroke-width:1.1"/>
+  <circle cx="465.5" cy="254.0" r="3.4" style="fill:color-mix(in srgb, var(--fig-green) 60%, var(--fig-panel));stroke:none;stroke-width:0"/>
+  <rect x="477.0" y="244.0" width="17.0" height="56.0" rx="3" style="fill:color-mix(in srgb, var(--fig-blue) 16%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.2"/>
+  <circle cx="485.5" cy="272.0" r="7.0" style="fill:color-mix(in srgb, var(--fig-violet) 25%, var(--fig-panel));stroke:var(--fig-violet);stroke-width:1.1"/>
+  <circle cx="485.5" cy="254.0" r="3.4" style="fill:color-mix(in srgb, var(--fig-green) 60%, var(--fig-panel));stroke:none;stroke-width:0"/>
+  <rect x="497.0" y="244.0" width="17.0" height="56.0" rx="3" style="fill:color-mix(in srgb, var(--fig-blue) 16%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.2"/>
+  <circle cx="505.5" cy="272.0" r="7.0" style="fill:color-mix(in srgb, var(--fig-violet) 25%, var(--fig-panel));stroke:var(--fig-violet);stroke-width:1.1"/>
+  <circle cx="505.5" cy="254.0" r="3.4" style="fill:color-mix(in srgb, var(--fig-green) 60%, var(--fig-panel));stroke:none;stroke-width:0"/>
+  <rect x="517.0" y="244.0" width="17.0" height="56.0" rx="3" style="fill:color-mix(in srgb, var(--fig-blue) 16%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.2"/>
+  <circle cx="525.5" cy="272.0" r="7.0" style="fill:color-mix(in srgb, var(--fig-violet) 25%, var(--fig-panel));stroke:var(--fig-violet);stroke-width:1.1"/>
+  <circle cx="525.5" cy="254.0" r="3.4" style="fill:color-mix(in srgb, var(--fig-green) 60%, var(--fig-panel));stroke:none;stroke-width:0"/>
+  <rect x="537.0" y="244.0" width="17.0" height="56.0" rx="3" style="fill:color-mix(in srgb, var(--fig-blue) 16%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.2"/>
+  <circle cx="545.5" cy="272.0" r="7.0" style="fill:color-mix(in srgb, var(--fig-violet) 25%, var(--fig-panel));stroke:var(--fig-violet);stroke-width:1.1"/>
+  <circle cx="545.5" cy="254.0" r="3.4" style="fill:color-mix(in srgb, var(--fig-green) 60%, var(--fig-panel));stroke:none;stroke-width:0"/>
+  <rect x="557.0" y="244.0" width="17.0" height="56.0" rx="3" style="fill:color-mix(in srgb, var(--fig-blue) 16%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.2"/>
+  <circle cx="565.5" cy="272.0" r="7.0" style="fill:color-mix(in srgb, var(--fig-violet) 25%, var(--fig-panel));stroke:var(--fig-violet);stroke-width:1.1"/>
+  <circle cx="565.5" cy="254.0" r="3.4" style="fill:color-mix(in srgb, var(--fig-green) 60%, var(--fig-panel));stroke:none;stroke-width:0"/>
+  <rect x="577.0" y="244.0" width="17.0" height="56.0" rx="3" style="fill:color-mix(in srgb, var(--fig-blue) 16%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.2"/>
+  <circle cx="585.5" cy="272.0" r="7.0" style="fill:color-mix(in srgb, var(--fig-violet) 25%, var(--fig-panel));stroke:var(--fig-violet);stroke-width:1.1"/>
+  <circle cx="585.5" cy="254.0" r="3.4" style="fill:color-mix(in srgb, var(--fig-green) 60%, var(--fig-panel));stroke:none;stroke-width:0"/>
+  <rect x="597.0" y="244.0" width="17.0" height="56.0" rx="3" style="fill:color-mix(in srgb, var(--fig-blue) 16%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.2"/>
+  <circle cx="605.5" cy="272.0" r="7.0" style="fill:color-mix(in srgb, var(--fig-violet) 25%, var(--fig-panel));stroke:var(--fig-violet);stroke-width:1.1"/>
+  <circle cx="605.5" cy="254.0" r="3.4" style="fill:color-mix(in srgb, var(--fig-green) 60%, var(--fig-panel));stroke:none;stroke-width:0"/>
+  <rect x="617.0" y="244.0" width="17.0" height="56.0" rx="3" style="fill:color-mix(in srgb, var(--fig-blue) 16%, var(--fig-panel));stroke:var(--fig-blue);stroke-width:1.2"/>
+  <circle cx="625.5" cy="272.0" r="7.0" style="fill:color-mix(in srgb, var(--fig-violet) 25%, var(--fig-panel));stroke:var(--fig-violet);stroke-width:1.1"/>
+  <circle cx="625.5" cy="254.0" r="3.4" style="fill:color-mix(in srgb, var(--fig-green) 60%, var(--fig-panel));stroke:none;stroke-width:0"/>
+  <path d="M431.0 300.0L639.0 300.0" style="fill:none;stroke:var(--fig-muted);stroke-width:1.6"/>
+  <text x="537.0" y="320.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-red);font-weight:650">YAP 이 세포질에 붙잡힘 — 증식 멈춤</text>
+  <text x="537.0" y="340.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">세포가 좁고 키가 크다</text>
+  <circle cx="392.0" cy="232.0" r="3.4" style="fill:color-mix(in srgb, var(--fig-green) 60%, var(--fig-panel));stroke:none;stroke-width:0"/>
+  <text x="404.0" y="237.0" text-anchor="start" style="font-size:12px;fill:var(--fig-muted)">세포질의 YAP</text>
+  <ellipse cx="190.0" cy="418.0" rx="76.0" ry="35.0" style="fill:color-mix(in srgb, var(--fig-red) 28%, var(--fig-panel));stroke:var(--fig-red);stroke-width:1.6"/>
+  <text x="190.0" y="468.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:650">YAP 을 계속 켠 간</text>
+  <text x="190.0" y="488.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">몇 배로 커진다</text>
+  <ellipse cx="530.0" cy="418.0" rx="48.0" ry="22.1" style="fill:color-mix(in srgb, var(--fig-red) 28%, var(--fig-panel));stroke:var(--fig-red);stroke-width:1.6"/>
+  <text x="530.0" y="468.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:650">신호를 되돌린 간</text>
+  <text x="530.0" y="488.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">크기가 되돌아온다</text>
+  <path d="M300.0 418.0L452.0 418.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2.2" marker-end="url(#devbio-7-hippo-pathway-m1)"/>
+  <text x="376.0" y="408.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted)">신호를 끄면</text>
+  <text x="14.0" y="512.0" text-anchor="start" style="font-size:13px;fill:var(--fig-muted)">크기 변화가 되돌아온다 — 돌이킬 수 없는 변화가 아니라 설정값의 이동이다. 모식도.</text>
+</svg>

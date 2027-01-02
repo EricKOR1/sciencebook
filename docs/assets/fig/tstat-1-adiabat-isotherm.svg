@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 380" class="fig-small" role="img" aria-labelledby="t-tstat-1-adiabat-isotherm d-tstat-1-adiabat-isotherm">
+  <title id="t-tstat-1-adiabat-isotherm">그림 열·통계물리학 1-5 등온 압축과 단열 압축</title>
+  <desc id="d-tstat-1-adiabat-isotherm">이상 기체의 p–V 도표. 같은 상태 (V₀, p₀) 를 지나는 등온선과 단열선 가운데 단열선이 더 가파르다. 압력을 똑같이 Δp 만큼 올릴 때 줄어드는 부피가 단열에서 더 작다. 곡선은 단원자 이상 기체의 등온식 pV = 일정과 단열식 pV^γ = 일정으로 계산했다.</desc>
+  <style>
+    .t1ai-sink{fill:none;stroke:var(--fig-ink)}
+    .t1ai-fink{fill:var(--fig-ink);stroke:none}
+    .t1ai-smuted{fill:none;stroke:var(--fig-muted)}
+    .t1ai-fmuted{fill:var(--fig-muted);stroke:none}
+    .t1ai-sline{fill:none;stroke:var(--fig-line)}
+    .t1ai-fline{fill:var(--fig-line);stroke:none}
+    .t1ai-sblue{fill:none;stroke:var(--fig-blue)}
+    .t1ai-fblue{fill:var(--fig-blue);stroke:none}
+    .t1ai-sred{fill:none;stroke:var(--fig-red)}
+    .t1ai-fred{fill:var(--fig-red);stroke:none}
+    .t1ai-sgreen{fill:none;stroke:var(--fig-green)}
+    .t1ai-fgreen{fill:var(--fig-green);stroke:none}
+    .t1ai-samber{fill:none;stroke:var(--fig-amber)}
+    .t1ai-famber{fill:var(--fig-amber);stroke:none}
+    .t1ai-sviolet{fill:none;stroke:var(--fig-violet)}
+    .t1ai-fviolet{fill:var(--fig-violet);stroke:none}
+    .t1ai-fsblue{fill:var(--fig-soft-blue)}
+    .t1ai-fsred{fill:var(--fig-soft-red)}
+    .t1ai-fsgreen{fill:var(--fig-soft-green)}
+    .t1ai-fsamber{fill:var(--fig-soft-amber)}
+    .t1ai-fsviolet{fill:var(--fig-soft-violet)}
+    .t1ai-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .t1ai-it{font-style:italic}
+    .t1ai-b{font-weight:600}
+  </style>
+  <line x1="66.0" y1="318.0" x2="66.0" y2="323.0" class="t1ai-sink" style="stroke-width:1"/>
+  <text x="66.0" y="338.0" class="t1ai-fink t1ai-halo" style="font-size:13px" text-anchor="middle">0.5</text>
+  <line x1="142.0" y1="318.0" x2="142.0" y2="323.0" class="t1ai-sink" style="stroke-width:1"/>
+  <text x="142.0" y="338.0" class="t1ai-fink t1ai-halo" style="font-size:13px" text-anchor="middle">0.7</text>
+  <line x1="218.0" y1="318.0" x2="218.0" y2="323.0" class="t1ai-sink" style="stroke-width:1"/>
+  <text x="218.0" y="338.0" class="t1ai-fink t1ai-halo" style="font-size:13px" text-anchor="middle">0.9</text>
+  <line x1="294.0" y1="318.0" x2="294.0" y2="323.0" class="t1ai-sink" style="stroke-width:1"/>
+  <text x="294.0" y="338.0" class="t1ai-fink t1ai-halo" style="font-size:13px" text-anchor="middle">1.1</text>
+  <line x1="370.0" y1="318.0" x2="370.0" y2="323.0" class="t1ai-sink" style="stroke-width:1"/>
+  <text x="370.0" y="338.0" class="t1ai-fink t1ai-halo" style="font-size:13px" text-anchor="middle">1.3</text>
+  <line x1="446.0" y1="318.0" x2="446.0" y2="323.0" class="t1ai-sink" style="stroke-width:1"/>
+  <text x="446.0" y="338.0" class="t1ai-fink t1ai-halo" style="font-size:13px" text-anchor="middle">1.5</text>
+  <line x1="61.0" y1="318.0" x2="66.0" y2="318.0" class="t1ai-sink" style="stroke-width:1"/>
+  <text x="57.0" y="323.0" class="t1ai-fink t1ai-halo" style="font-size:13px" text-anchor="end">0.0</text>
+  <line x1="61.0" y1="248.0" x2="66.0" y2="248.0" class="t1ai-sink" style="stroke-width:1"/>
+  <text x="57.0" y="253.0" class="t1ai-fink t1ai-halo" style="font-size:13px" text-anchor="end">0.5</text>
+  <line x1="61.0" y1="178.0" x2="66.0" y2="178.0" class="t1ai-sink" style="stroke-width:1"/>
+  <text x="57.0" y="183.0" class="t1ai-fink t1ai-halo" style="font-size:13px" text-anchor="end">1.0</text>
+  <line x1="61.0" y1="108.0" x2="66.0" y2="108.0" class="t1ai-sink" style="stroke-width:1"/>
+  <text x="57.0" y="113.0" class="t1ai-fink t1ai-halo" style="font-size:13px" text-anchor="end">1.5</text>
+  <line x1="61.0" y1="38.0" x2="66.0" y2="38.0" class="t1ai-sink" style="stroke-width:1"/>
+  <text x="57.0" y="43.0" class="t1ai-fink t1ai-halo" style="font-size:13px" text-anchor="end">2.0</text>
+  <line x1="66.0" y1="318.0" x2="446.0" y2="318.0" class="t1ai-sink" style="stroke-width:1.3"/>
+  <line x1="66.0" y1="318.0" x2="66.0" y2="38.0" class="t1ai-sink" style="stroke-width:1.3"/>
+  <line x1="66.0" y1="108.0" x2="173.9" y2="108.0" class="t1ai-smuted" style="stroke-width:1;stroke-dasharray:4 4"/>
+  <line x1="66.0" y1="178.0" x2="256.0" y2="178.0" class="t1ai-smuted" style="stroke-width:1;stroke-dasharray:4 4"/>
+  <line x1="256.0" y1="178.0" x2="256.0" y2="303.0" class="t1ai-smuted" style="stroke-width:1;stroke-dasharray:4 4"/>
+  <line x1="173.9" y1="108.0" x2="173.9" y2="276.4" class="t1ai-smuted" style="stroke-width:1;stroke-dasharray:4 4"/>
+  <line x1="129.3" y1="108.0" x2="129.3" y2="303.0" class="t1ai-smuted" style="stroke-width:1;stroke-dasharray:4 4"/>
+  <polyline points="66.0,38.0 67.9,40.8 69.8,43.5 71.7,46.2 73.6,48.8 75.5,51.3 77.4,53.8 79.3,56.3 81.2,58.7 83.1,61.1 85.0,63.5 86.9,65.7 88.8,68.0 90.7,70.2 92.6,72.4 94.5,74.5 96.4,76.6 98.3,78.7 100.2,80.7 102.1,82.7 104.0,84.7 105.9,86.6 107.8,88.5 109.7,90.4 111.6,92.2 113.5,94.0 115.4,95.8 117.3,97.5 119.2,99.2 121.1,100.9 123.0,102.6 124.9,104.3 126.8,105.9 128.7,107.5 130.6,109.0 132.5,110.6 134.4,112.1 136.3,113.6 138.2,115.1 140.1,116.6 142.0,118.0 143.9,119.4 145.8,120.8 147.7,122.2 149.6,123.6 151.5,124.9 153.4,126.2 155.3,127.5 157.2,128.8 159.1,130.1 161.0,131.3 162.9,132.6 164.8,133.8 166.7,135.0 168.6,136.2 170.5,137.4 172.4,138.5 174.3,139.7 176.2,140.8 178.1,141.9 180.0,143.0 181.9,144.1 183.8,145.2 185.7,146.2 187.6,147.3 189.5,148.3 191.4,149.3 193.3,150.3 195.2,151.3 197.1,152.3 199.0,153.3 200.9,154.3 202.8,155.2 204.7,156.2 206.6,157.1 208.5,158.0 210.4,158.9 212.3,159.8 214.2,160.7 216.1,161.6 218.0,162.4 219.9,163.3 221.8,164.2 223.7,165.0 225.6,165.8 227.5,166.6 229.4,167.5 231.3,168.3 233.2,169.1 235.1,169.9 237.0,170.6 238.9,171.4 240.8,172.2 242.7,172.9 244.6,173.7 246.5,174.4 248.4,175.1 250.3,175.9 252.2,176.6 254.1,177.3 256.0,178.0 257.9,178.7 259.8,179.4 261.7,180.1 263.6,180.7 265.5,181.4 267.4,182.1 269.3,182.7 271.2,183.4 273.1,184.0 275.0,184.7 276.9,185.3 278.8,185.9 280.7,186.5 282.6,187.2 284.5,187.8 286.4,188.4 288.3,189.0 290.2,189.6 292.1,190.1 294.0,190.7 295.9,191.3 297.8,191.9 299.7,192.4 301.6,193.0 303.5,193.6 305.4,194.1 307.3,194.7 309.2,195.2 311.1,195.7 313.0,196.3 314.9,196.8 316.8,197.3 318.7,197.8 320.6,198.3 322.5,198.9 324.4,199.4 326.3,199.9 328.2,200.4 330.1,200.8 332.0,201.3 333.9,201.8 335.8,202.3 337.7,202.8 339.6,203.2 341.5,203.7 343.4,204.2 345.3,204.6 347.2,205.1 349.1,205.6 351.0,206.0 352.9,206.4 354.8,206.9 356.7,207.3 358.6,207.8 360.5,208.2 362.4,208.6 364.3,209.1 366.2,209.5 368.1,209.9 370.0,210.3 371.9,210.7 373.8,211.1 375.7,211.5 377.6,211.9 379.5,212.3 381.4,212.7 383.3,213.1 385.2,213.5 387.1,213.9 389.0,214.3 390.9,214.7 392.8,215.1 394.7,215.4 396.6,215.8 398.5,216.2 400.4,216.6 402.3,216.9 404.2,217.3 406.1,217.6 408.0,218.0 409.9,218.4 411.8,218.7 413.7,219.1 415.6,219.4 417.5,219.8 419.4,220.1 421.3,220.4 423.2,220.8 425.1,221.1 427.0,221.4 428.9,221.8 430.8,222.1 432.7,222.4 434.6,222.8 436.5,223.1 438.4,223.4 440.3,223.7 442.2,224.0 444.1,224.4 446.0,224.7" class="t1ai-sblue" style="stroke-width:2.4"/>
+  <polyline points="126.8,38.2 128.7,41.7 130.6,45.1 132.5,48.5 134.4,51.8 136.3,55.0 138.2,58.2 140.1,61.3 142.0,64.3 143.9,67.3 145.8,70.2 147.7,73.1 149.6,75.9 151.5,78.7 153.4,81.4 155.3,84.1 157.2,86.8 159.1,89.3 161.0,91.9 162.9,94.4 164.8,96.8 166.7,99.2 168.6,101.6 170.5,103.9 172.4,106.2 174.3,108.4 176.2,110.6 178.1,112.8 180.0,114.9 181.9,117.0 183.8,119.1 185.7,121.1 187.6,123.1 189.5,125.1 191.4,127.0 193.3,128.9 195.2,130.8 197.1,132.6 199.0,134.4 200.9,136.2 202.8,138.0 204.7,139.7 206.6,141.4 208.5,143.1 210.4,144.8 212.3,146.4 214.2,148.0 216.1,149.6 218.0,151.1 219.9,152.7 221.8,154.2 223.7,155.7 225.6,157.1 227.5,158.6 229.4,160.0 231.3,161.4 233.2,162.8 235.1,164.2 237.0,165.5 238.9,166.8 240.8,168.1 242.7,169.4 244.6,170.7 246.5,172.0 248.4,173.2 250.3,174.4 252.2,175.6 254.1,176.8 256.0,178.0 257.9,179.2 259.8,180.3 261.7,181.4 263.6,182.5 265.5,183.6 267.4,184.7 269.3,185.8 271.2,186.9 273.1,187.9 275.0,188.9 276.9,190.0 278.8,191.0 280.7,191.9 282.6,192.9 284.5,193.9 286.4,194.9 288.3,195.8 290.2,196.7 292.1,197.7 294.0,198.6 295.9,199.5 297.8,200.4 299.7,201.2 301.6,202.1 303.5,203.0 305.4,203.8 307.3,204.6 309.2,205.5 311.1,206.3 313.0,207.1 314.9,207.9 316.8,208.7 318.7,209.5 320.6,210.2 322.5,211.0 324.4,211.8 326.3,212.5 328.2,213.2 330.1,214.0 332.0,214.7 333.9,215.4 335.8,216.1 337.7,216.8 339.6,217.5 341.5,218.2 343.4,218.9 345.3,219.5 347.2,220.2 349.1,220.8 351.0,221.5 352.9,222.1 354.8,222.8 356.7,223.4 358.6,224.0 360.5,224.6 362.4,225.2 364.3,225.8 366.2,226.4 368.1,227.0 370.0,227.6 371.9,228.2 373.8,228.7 375.7,229.3 377.6,229.9 379.5,230.4 381.4,231.0 383.3,231.5 385.2,232.0 387.1,232.6 389.0,233.1 390.9,233.6 392.8,234.1 394.7,234.6 396.6,235.2 398.5,235.7 400.4,236.2 402.3,236.6 404.2,237.1 406.1,237.6 408.0,238.1 409.9,238.6 411.8,239.0 413.7,239.5 415.6,240.0 417.5,240.4 419.4,240.9 421.3,241.3 423.2,241.8 425.1,242.2 427.0,242.6 428.9,243.1 430.8,243.5 432.7,243.9 434.6,244.3 436.5,244.7 438.4,245.2 440.3,245.6 442.2,246.0 444.1,246.4 446.0,246.8" class="t1ai-sred" style="stroke-width:2.4"/>
+  <line x1="88.0" y1="178.0" x2="88.0" y2="117.0" class="t1ai-sink" style="stroke-width:1.8"/>
+  <polygon points="88.0,108.0 92.0,117.0 84.0,117.0" class="t1ai-fink"/>
+  <text x="96.0" y="148.0" class="t1ai-fink t1ai-halo" style="font-size:15px" text-anchor="start">Δ<tspan class="t1ai-it">p</tspan></text>
+  <line x1="256.0" y1="270.4" x2="182.9" y2="270.4" class="t1ai-sred" style="stroke-width:2"/>
+  <polygon points="173.9,270.4 182.9,266.3 182.9,274.4" class="t1ai-fred"/>
+  <line x1="256.0" y1="297.0" x2="138.3" y2="297.0" class="t1ai-sblue" style="stroke-width:2"/>
+  <polygon points="129.3,297.0 138.3,292.9 138.3,301.1" class="t1ai-fblue"/>
+  <text x="266.0" y="275.4" class="t1ai-fred t1ai-halo" style="font-size:14px" text-anchor="start">단열에서 줄어든 부피</text>
+  <text x="266.0" y="302.0" class="t1ai-fblue t1ai-halo" style="font-size:14px" text-anchor="start">등온에서 줄어든 부피</text>
+  <circle cx="256.0" cy="178.0" r="4.5" class="t1ai-fink"/>
+  <circle cx="173.9" cy="108.0" r="4.5" class="t1ai-fink"/>
+  <circle cx="129.3" cy="108.0" r="4.5" class="t1ai-fink"/>
+  <text x="266.0" y="166.0" class="t1ai-fink t1ai-halo" style="font-size:15px" text-anchor="start">처음 상태</text>
+  <text x="152.2" y="65.4" class="t1ai-fred t1ai-halo" style="font-size:15px" text-anchor="start">단열선 (<tspan class="t1ai-it">S</tspan> 일정)</text>
+  <text x="446.0" y="192.0" class="t1ai-fblue t1ai-halo" style="font-size:15px" text-anchor="end">등온선 (<tspan class="t1ai-it">T</tspan> 일정)</text>
+  <text x="256.0" y="364.0" class="t1ai-fink t1ai-halo" style="font-size:15px" text-anchor="middle"><tspan class="t1ai-it">V</tspan> / <tspan class="t1ai-it">V</tspan><tspan dy="4" style="font-size:12px">0</tspan><tspan dy="-4">​</tspan></text>
+  <text x="60.0" y="24.0" class="t1ai-fink t1ai-halo" style="font-size:15px" text-anchor="middle"><tspan class="t1ai-it">p</tspan> / <tspan class="t1ai-it">p</tspan><tspan dy="4" style="font-size:12px">0</tspan><tspan dy="-4">​</tspan></text>
+  <text x="446.0" y="48.0" class="t1ai-fmuted t1ai-halo" style="font-size:14px" text-anchor="end">단원자 이상 기체</text>
+</svg>

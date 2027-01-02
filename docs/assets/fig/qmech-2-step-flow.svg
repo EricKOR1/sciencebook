@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 262" class="fig-small" role="img" aria-labelledby="t-qmech-2-step-flow d-qmech-2-step-flow">
+<title id="t-qmech-2-step-flow">그림 양자역학 2-8 계단에서 나뉘는 확률 흐름</title>
+<desc id="d-qmech-2-step-flow">에너지가 계단보다 조금 높은 입자의 흐름. 화살표의 굵기는 흐름의 크기에 비례한다. 들어온 흐름이 계단에서 반사 흐름과 투과 흐름으로 나뉘고 둘의 합은 들어온 흐름과 같다. 투과 흐름의 비 T 는 진폭 제곱에 속력의 비 q/k 를 곱한 값이다. 파수의 비 q/k = 0.3 은 보기로 고른 값이다.</desc>
+<style>
+.q2sf-sink{fill:none;stroke:var(--fig-ink)}.q2sf-fink{fill:var(--fig-ink);stroke:none}
+.q2sf-smuted{fill:none;stroke:var(--fig-muted)}.q2sf-fmuted{fill:var(--fig-muted);stroke:none}
+.q2sf-sline{fill:none;stroke:var(--fig-line)}.q2sf-fline{fill:var(--fig-line);stroke:none}
+.q2sf-sblue{fill:none;stroke:var(--fig-blue)}.q2sf-fblue{fill:var(--fig-blue);stroke:none}
+.q2sf-sred{fill:none;stroke:var(--fig-red)}.q2sf-fred{fill:var(--fig-red);stroke:none}
+.q2sf-sgreen{fill:none;stroke:var(--fig-green)}.q2sf-fgreen{fill:var(--fig-green);stroke:none}
+.q2sf-samber{fill:none;stroke:var(--fig-amber)}.q2sf-famber{fill:var(--fig-amber);stroke:none}
+.q2sf-sviolet{fill:none;stroke:var(--fig-violet)}.q2sf-fviolet{fill:var(--fig-violet);stroke:none}
+.q2sf-steal{fill:none;stroke:var(--fig-teal)}.q2sf-fteal{fill:var(--fig-teal);stroke:none}
+.q2sf-fsblue{fill:var(--fig-soft-blue);stroke:none}
+.q2sf-fsamber{fill:var(--fig-soft-amber);stroke:none}
+.q2sf-fsred{fill:var(--fig-soft-red);stroke:none}
+.q2sf-fsgreen{fill:var(--fig-soft-green);stroke:none}
+.q2sf-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+</style>
+<polyline points="30.0,74.0 230.0,74.0 230.0,22.0 440.0,22.0" class="q2sf-sink" style="stroke-width:2.4;stroke-linejoin:round"/>
+<line x1="30.0" y1="16.9" x2="440.0" y2="16.9" class="q2sf-sred" style="stroke-width:1.6;stroke-dasharray:6 4"/>
+<text x="452.0" y="21.9" class="q2sf-fred" style="font-size:14px" text-anchor="middle"><tspan style="font-style:italic">E</tspan></text>
+<text x="335.0" y="41.0" class="q2sf-fink" style="font-size:13px" text-anchor="middle"><tspan style="font-style:italic">V</tspan><tspan dy="4" style="font-size:9px">0</tspan><tspan dy="-4">&#8203;</tspan></text>
+<text x="90.0" y="66.0" class="q2sf-fink" style="font-size:13px" text-anchor="middle"><tspan style="font-style:italic">V</tspan> = 0</text>
+<line x1="230.0" y1="86.0" x2="230.0" y2="208.0" class="q2sf-smuted" style="stroke-width:1;stroke-dasharray:3 4"/>
+<polygon points="50.0,100.0 206.0,100.0 206.0,94.0 222.0,120.0 206.0,146.0 206.0,140.0 50.0,140.0" class="q2sf-fblue"/>
+<polygon points="222.0,174.2 66.0,174.2 66.0,168.2 50.0,180.0 66.0,191.8 66.0,185.8 222.0,185.8" class="q2sf-fred"/>
+<polygon points="238.0,105.8 394.0,105.8 394.0,99.8 410.0,120.0 394.0,140.2 394.0,134.2 238.0,134.2" class="q2sf-fgreen"/>
+<text x="40.0" y="93.0" class="q2sf-fblue" style="font-size:13px" text-anchor="start">들어온 흐름 <tspan style="font-style:italic">j</tspan><tspan dy="4" style="font-size:9px">in</tspan><tspan dy="-4">&#8203;</tspan></text>
+<text x="40.0" y="211.0" class="q2sf-fred" style="font-size:13px" text-anchor="start">반사 |<tspan style="font-style:italic">j</tspan><tspan dy="4" style="font-size:9px">ref</tspan><tspan dy="-4">&#8203;</tspan>| = <tspan style="font-style:italic">R</tspan> <tspan style="font-style:italic">j</tspan><tspan dy="4" style="font-size:9px">in</tspan><tspan dy="-4">&#8203;</tspan>, <tspan style="font-style:italic">R</tspan> = 0.29</text>
+<text x="250.0" y="93.0" class="q2sf-fgreen" style="font-size:13px" text-anchor="start">투과 <tspan style="font-style:italic">j</tspan><tspan dy="4" style="font-size:9px">tr</tspan><tspan dy="-4">&#8203;</tspan> = <tspan style="font-style:italic">T</tspan> <tspan style="font-style:italic">j</tspan><tspan dy="4" style="font-size:9px">in</tspan><tspan dy="-4">&#8203;</tspan>, <tspan style="font-style:italic">T</tspan> = 0.71</text>
+<text x="250.0" y="160.0" class="q2sf-fink" style="font-size:13px" text-anchor="start">진폭 제곱 |<tspan style="font-style:italic">t</tspan>|<tspan dy="-5" style="font-size:9px">2</tspan><tspan dy="5">&#8203;</tspan> = 2.37</text>
+<text x="250.0" y="181.0" class="q2sf-fink" style="font-size:13px" text-anchor="start">속력의 비 <tspan style="font-style:italic">q</tspan>/<tspan style="font-style:italic">k</tspan> = 0.30</text>
+<text x="250.0" y="202.0" class="q2sf-fink" style="font-size:13px" text-anchor="start">두 값의 곱이 <tspan style="font-style:italic">T</tspan> 이다</text>
+<text x="240.0" y="232.0" class="q2sf-fmuted" style="font-size:13px" text-anchor="middle">화살표의 굵기는 흐름의 크기에 비례한다.</text>
+<text x="240.0" y="251.0" class="q2sf-fmuted" style="font-size:13px" text-anchor="middle"><tspan style="font-style:italic">q</tspan>/<tspan style="font-style:italic">k</tspan> = 0.3 은 보기로 고른 값이다.</text>
+</svg>
