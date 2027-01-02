@@ -528,7 +528,7 @@ $$
 | $S_2$ | $+45^\circ$ 쪽 치우침 | $2\langle\mathrm{Re}(E_x^*E_y)\rangle$ | $2E_{0x}E_{0y}\cos\delta$ |
 | $S_3$ | 오른쪽 원편광 쪽 치우침 | $-2\langle\mathrm{Im}(E_x^*E_y)\rangle$ | $-2E_{0x}E_{0y}\sin\delta$ |
 
-예를 들어 $I_R = \lvert\mathbf{J}_R^\dagger\mathbf{J}\rvert^2 = \lvert E_x + iE_y\rvert^2/2$ 이고 $I_R - I_L = -2\,\mathrm{Im}(E_x^*E_y)$ 이다. $S_3$ 앞의 음의 부호는 이 과목의 원편광 약속(오른쪽 = $(1, -i)$) 때문이다. 완전 편광이면 표의 마지막 열에서 ③ 의 식이 $\tan 2\psi = S_2/S_1$, $\sin 2\chi = S_3/S_0$ 로 깔끔해진다.
+예를 들어 $I_R = \lvert\mathbf{J}_R^\dagger\mathbf{J}\rvert^2 = \lvert E_x + iE_y\rvert^2/2$ 이고 $I_R - I_L = -2\,\mathrm{Im}(E_x^*E_y)$ 이다. $S_3$ 앞의 음의 부호는 이 과목의 원편광 약속(오른쪽 = $(1, -i)$) 때문이다. 완전 편광이면 표의 마지막 열을 써서 ③ 의 식이 $\tan 2\psi = S_2/S_1$, $\sin 2\chi = S_3/S_0$ 로 깔끔해진다.
 
 #### 편광도와 분해
 
@@ -798,7 +798,7 @@ $$
 -\mathbf{T}_{\pi/2}(45^\circ)^2 = \begin{pmatrix}0 & -1\\ -1 & 0\end{pmatrix}
 $$
 
-이고, 이것은 축이 $45^\circ$ 인 반파장판이다. 수평 편광은 수직 편광으로 돌아와 편광기에 막힌다. 원편광의 이름까지 따라가면 이렇다(상수배는 뺐다).
+이고, 이것은 축이 $45^\circ$ 인 반파장판이다. 수평 편광은 수직 편광으로 돌아와 편광기에 막힌다. 원편광의 이름까지 따라가면 이렇다(공통 위상은 뺐다).
 
 | 자리 | 존스 벡터(실험실 좌표) | 그 빛을 마주 보는 관측자에게 |
 |---|---|---|

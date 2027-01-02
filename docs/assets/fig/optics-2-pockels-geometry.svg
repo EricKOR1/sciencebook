@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" role="img" aria-labelledby="t-optics-2-pockels-geometry d-optics-2-pockels-geometry">
   <title id="t-optics-2-pockels-geometry">그림 광학 2-17 포켈스 효과의 두 배치 — 세로형과 가로형</title>
-  <desc id="d-optics-2-pockels-geometry">모식도(비율은 실제와 다름). 왼쪽 세로형: 결정 양 끝의 고리 전극이 빛의 진행 방향과 나란한 전기장을 만들고 E = V/L 이다. 오른쪽 가로형: 결정 위아래의 전극이 빛에 수직인 전기장을 만들고 E = V/d 이다. d 는 전극 간격, L 은 결정 길이이다.</desc>
+  <desc id="d-optics-2-pockels-geometry">모식도(비율은 실제와 다름). 왼쪽 세로형: 결정 양 끝의 전극 고리가 빛의 진행 방향과 나란한 전기장을 만들고 E = V/L 이다. 오른쪽 가로형: 결정 위아래의 전극이 빛에 수직인 전기장을 만들고 E = V/d 이다. d 는 전극 간격, L 은 결정 길이이다.</desc>
   <style>
     .o2pg-sink{fill:none;stroke:var(--fig-ink)}
     .o2pg-fink{fill:var(--fig-ink);stroke:none}
@@ -46,7 +46,7 @@
   <line x1="86.0" y1="66.0" x2="160.0" y2="66.0" class="o2pg-sink" style="stroke-width:1.3"/>
   <line x1="200.0" y1="66.0" x2="274.0" y2="66.0" class="o2pg-sink" style="stroke-width:1.3"/>
   <text x="180.0" y="71.0" class="o2pg-tink" style="font-size:16px" text-anchor="middle"><tspan class="o2pg-it">V</tspan></text>
-  <text x="86.0" y="208.0" class="o2pg-tamber" style="font-size:14px" text-anchor="middle">고리 전극</text>
+  <text x="86.0" y="208.0" class="o2pg-tamber" style="font-size:14px" text-anchor="middle">전극 고리</text>
   <line x1="98.0" y1="228.0" x2="262.0" y2="228.0" class="o2pg-smuted" style="stroke-width:1.2"/>
   <polygon points="270.0,228.0 260.0,232.5 260.0,223.5" class="o2pg-fmuted"/>
   <polygon points="90.0,228.0 100.0,223.5 100.0,232.5" class="o2pg-fmuted"/>
@@ -69,7 +69,6 @@
   <line x1="682.0" y1="102.0" x2="682.0" y2="205.0" class="o2pg-sink" style="stroke-width:1.3"/>
   <line x1="682.0" y1="205.0" x2="620.0" y2="205.0" class="o2pg-sink" style="stroke-width:1.3"/>
   <line x1="620.0" y1="205.0" x2="620.0" y2="184.0" class="o2pg-sink" style="stroke-width:1.3"/>
-  <text x="682.0" y="172.0" class="o2pg-tink" style="font-size:15px" text-anchor="start"></text>
   <text x="520.0" y="88.0" class="o2pg-tamber" style="font-size:14px" text-anchor="middle">전극</text>
   <line x1="425.0" y1="113.0" x2="425.0" y2="167.0" class="o2pg-smuted" style="stroke-width:1.2"/>
   <polygon points="425.0,175.0 420.5,165.0 429.5,165.0" class="o2pg-fmuted"/>
