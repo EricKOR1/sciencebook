@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 398" role="img" aria-labelledby="t-qmech-7-two-spin-ladder d-qmech-7-two-spin-ladder">
+  <title id="t-qmech-7-two-spin-ladder">그림 양자역학 7-8 두 스핀 1/2 의 곱 상태 넷과 결합 상태 넷</title>
+  <desc id="d-qmech-7-two-spin-ladder">세로 자리는 전체 스핀의 z 성분 m = 1, 0, −1 이다(에너지가 아니다). 왼쪽의 곱 상태는 m = 1 에 하나, m = 0 에 둘, m = −1 에 하나 있다. 오른쪽의 결합 상태는 m = 1, 0, −1 의 사다리를 이루는 삼중항 s = 1 과 m = 0 하나뿐인 단일항 s = 0 이다. m = 0 의 두 곱 상태를 더하면 삼중항, 빼면 단일항의 상태가 된다.</desc>
+  <text x="190.0" y="36.0" style="font-size:15px;fill:var(--fig-ink);font-weight:600" text-anchor="middle">곱 상태</text>
+  <text x="428.0" y="36.0" style="font-size:15px;fill:var(--fig-blue);font-weight:600" text-anchor="middle">삼중항 (<tspan style="font-style:italic">s</tspan> = 1)</text>
+  <text x="622.0" y="36.0" style="font-size:15px;fill:var(--fig-red);font-weight:600" text-anchor="middle">단일항 (<tspan style="font-style:italic">s</tspan> = 0)</text>
+  <line x1="84.0" y1="96.0" x2="700.0" y2="96.0" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4"/>
+  <text x="20.0" y="101.0" style="font-size:15px;fill:var(--fig-muted)" text-anchor="start"><tspan style="font-style:italic">m</tspan> = 1</text>
+  <line x1="84.0" y1="196.0" x2="700.0" y2="196.0" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4"/>
+  <text x="20.0" y="201.0" style="font-size:15px;fill:var(--fig-muted)" text-anchor="start"><tspan style="font-style:italic">m</tspan> = 0</text>
+  <line x1="84.0" y1="296.0" x2="700.0" y2="296.0" style="fill:none;stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4"/>
+  <text x="20.0" y="301.0" style="font-size:15px;fill:var(--fig-muted)" text-anchor="start"><tspan style="font-style:italic">m</tspan> = −1</text>
+  <rect x="152.0" y="76" width="76" height="40" rx="8" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
+  <text x="190.0" y="101.0" style="font-size:15px;fill:var(--fig-ink)" text-anchor="middle">|↑↑⟩</text>
+  <rect x="106.0" y="176" width="76" height="40" rx="8" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
+  <text x="144.0" y="201.0" style="font-size:15px;fill:var(--fig-ink)" text-anchor="middle">|↑↓⟩</text>
+  <rect x="198.0" y="176" width="76" height="40" rx="8" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
+  <text x="236.0" y="201.0" style="font-size:15px;fill:var(--fig-ink)" text-anchor="middle">|↓↑⟩</text>
+  <rect x="152.0" y="276" width="76" height="40" rx="8" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.2"/>
+  <text x="190.0" y="301.0" style="font-size:15px;fill:var(--fig-ink)" text-anchor="middle">|↓↓⟩</text>
+  <rect x="340.0" y="76" width="176" height="40" rx="8" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.2"/>
+  <text x="428.0" y="101.0" style="font-size:15px;fill:var(--fig-ink)" text-anchor="middle">|1,1⟩ = |↑↑⟩</text>
+  <rect x="340.0" y="176" width="176" height="40" rx="8" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.2"/>
+  <text x="428.0" y="201.0" style="font-size:15px;fill:var(--fig-ink)" text-anchor="middle">(|↑↓⟩ + |↓↑⟩)/√2</text>
+  <rect x="340.0" y="276" width="176" height="40" rx="8" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.2"/>
+  <text x="428.0" y="301.0" style="font-size:15px;fill:var(--fig-ink)" text-anchor="middle">|1,−1⟩ = |↓↓⟩</text>
+  <rect x="544.0" y="176" width="156" height="40" rx="8" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.2"/>
+  <text x="622.0" y="201.0" style="font-size:15px;fill:var(--fig-ink)" text-anchor="middle">(|↑↓⟩ − |↓↑⟩)/√2</text>
+  <line x1="428.0" y1="118.0" x2="428.0" y2="165.0" style="fill:none;stroke:var(--fig-blue);stroke-width:2.2"/>
+  <polygon points="428.0,174.0 423.4,164.0 432.6,164.0" style="fill:var(--fig-blue);stroke:none"/>
+  <text x="438.0" y="151.0" style="font-size:15px;fill:var(--fig-blue)" text-anchor="start"><tspan style="font-style:italic">Ŝ</tspan><tspan dy="4" style="font-size:11px">−</tspan><tspan dy="-4">​</tspan> : √2 <tspan style="font-style:italic">ħ</tspan></text>
+  <line x1="428.0" y1="218.0" x2="428.0" y2="265.0" style="fill:none;stroke:var(--fig-blue);stroke-width:2.2"/>
+  <polygon points="428.0,274.0 423.4,264.0 432.6,264.0" style="fill:var(--fig-blue);stroke:none"/>
+  <text x="438.0" y="251.0" style="font-size:15px;fill:var(--fig-blue)" text-anchor="start"><tspan style="font-style:italic">Ŝ</tspan><tspan dy="4" style="font-size:11px">−</tspan><tspan dy="-4">​</tspan> : √2 <tspan style="font-style:italic">ħ</tspan></text>
+  <text x="622.0" y="240.0" style="font-size:14px;fill:var(--fig-red)" text-anchor="middle"><tspan style="font-style:italic">Ŝ</tspan><tspan dy="4" style="font-size:11px">+</tspan><tspan dy="-4">​</tspan>, <tspan style="font-style:italic">Ŝ</tspan><tspan dy="4" style="font-size:11px">−</tspan><tspan dy="-4">​</tspan> 를 걸면 0</text>
+  <line x1="234.0" y1="96.0" x2="328.0" y2="96.0" style="fill:none;stroke:var(--fig-muted);stroke-width:1.6"/>
+  <polygon points="336.0,96.0 327.0,100.1 327.0,91.9" style="fill:var(--fig-muted);stroke:none"/>
+  <line x1="278.0" y1="196.0" x2="328.0" y2="196.0" style="fill:none;stroke:var(--fig-muted);stroke-width:1.6"/>
+  <polygon points="336.0,196.0 327.0,200.1 327.0,191.9" style="fill:var(--fig-muted);stroke:none"/>
+  <line x1="234.0" y1="296.0" x2="328.0" y2="296.0" style="fill:none;stroke:var(--fig-muted);stroke-width:1.6"/>
+  <polygon points="336.0,296.0 327.0,300.1 327.0,291.9" style="fill:var(--fig-muted);stroke:none"/>
+  <text x="190.0" y="350.0" style="font-size:15px;fill:var(--fig-muted)" text-anchor="middle">4개</text>
+  <text x="428.0" y="350.0" style="font-size:15px;fill:var(--fig-muted)" text-anchor="middle">3개</text>
+  <text x="622.0" y="350.0" style="font-size:15px;fill:var(--fig-muted)" text-anchor="middle">1개</text>
+  <text x="309.0" y="350.0" style="font-size:15px;fill:var(--fig-muted)" text-anchor="middle">=</text>
+  <text x="530.0" y="350.0" style="font-size:15px;fill:var(--fig-muted)" text-anchor="middle">+</text>
+  <text x="360.0" y="384.0" style="font-size:14px;fill:var(--fig-muted)" text-anchor="middle"><tspan style="font-style:italic">m</tspan> = 0 의 두 곱 상태를 더하면 삼중항, 빼면 단일항이 된다. 세로 자리는 <tspan style="font-style:italic">m</tspan> 이고 에너지가 아니다.</text>
+</svg>

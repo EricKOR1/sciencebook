@@ -154,15 +154,16 @@ $$
 -\frac{df}{dx} = \frac{e^x}{(e^x + 1)^2} = f(1 - f) = \frac{1}{4\cosh^2(x/2)}
 $$
 
-로, $x = 0$에서 높이 $\tfrac14$인 **짝함수 봉우리**이다. 세 가지 성질이 조머펠트 전개의 전부이다.
+로, $x = 0$에서 높이 $\tfrac14$인 **짝함수 봉우리**이다. 이 봉우리의 모멘트 $\int_{-\infty}^{\infty}x^j(-df/dx)\,dx$가 조머펠트 전개의 전부이다.
 
-$$
-\int_{-\infty}^{\infty}\left(-\frac{df}{dx}\right)dx = 1,\qquad
-\int_{-\infty}^{\infty}x\left(-\frac{df}{dx}\right)dx = 0,\qquad
-\int_{-\infty}^{\infty}x^2\left(-\frac{df}{dx}\right)dx = \frac{\pi^2}{3}
-$$
+| 모멘트 | 값 | 까닭 |
+|---|---|---|
+| $j = 0$ (넓이) | $1$ | $f(-\infty) - f(\infty) = 1$ |
+| $j = 1$ | $0$ | 봉우리가 짝함수이다 |
+| $j = 2$ | $\dfrac{\pi^2}{3}$ | 부분 적분으로 디딤돌 예제 2 (1)의 적분이 된다(아래) |
+| $j = 4$ | $\dfrac{7\pi^4}{15}$ | $j = 2$와 마찬가지로 계산한다 |
 
-첫째는 $f(-\infty) - f(\infty) = 1$, 둘째는 짝함수이기 때문이다. 셋째는 부분 적분으로 $2\int_{-\infty}^\infty x\,[f(x) - \theta(-x)]\,dx$로 바꾸면 $4\int_0^\infty x/(e^x + 1)\,dx = 4\cdot\pi^2/12$이 되어 디딤돌 예제 2 (1)로 돌아간다. 마찬가지로 넷째 모멘트는 $7\pi^4/15$이다.
+둘째 모멘트는 부분 적분으로 $2\int_{-\infty}^\infty x\,[f(x) - \theta(-x)]\,dx$로 바꾸면 $4\int_0^\infty x/(e^x + 1)\,dx = 4\cdot\pi^2/12$이 되어 디딤돌 예제 2 (1)로 돌아간다.
 
 #### 디딤돌 예제 3 — 봉우리는 얼마나 좁은가
 
@@ -287,9 +288,16 @@ $$
 
 #### 두 분포의 성질
 
-- **페르미–디랙**: $\varepsilon = \mu$에서 정확히 $\tfrac12$이고, $\mu$를 중심으로 $\bar n(\mu + \delta) = 1 - \bar n(\mu - \delta)$의 대칭이 있다. $\mu$보다 $\delta$ 위의 준위가 차 있을 확률은 $\delta$ 아래의 준위가 **비어 있을** 확률과 같다(반도체의 전자와 양공이 같은 꼴로 다뤄지는 까닭). $T \to 0$이면 $\varepsilon < \mu$에서 1, $\varepsilon > \mu$에서 0인 계단이 된다. $\mu$는 어떤 값이든 될 수 있다.
-- **보스–아인슈타인**: 모든 준위에서 $\bar n \ge 0$이려면 $\varepsilon_k - \mu > 0$, 곧 **$\mu$는 가장 낮은 준위 $\varepsilon_0$보다 낮아야 한다**. $\mu$가 $\varepsilon_0$에 다가가면 바닥 준위의 채움수가 끝없이 커진다. 이것이 열·통계물리학 6의 보스–아인슈타인 응축이다.
-- **볼츠만 극한**: $\beta(\varepsilon - \mu) \gg 1$이면 두 분포 모두 $e^{-\beta(\varepsilon - \mu)}$가 된다(③).
+두 분포가 어디서 갈라지고 어디서 만나는지 나란히 놓으면 이렇다.
+
+| | 페르미–디랙 | 보스–아인슈타인 |
+|---|---|---|
+| $\mu$의 범위 | 어떤 값이든 될 수 있다 | 모든 준위에서 $\bar n \ge 0$이려면 $\varepsilon_k - \mu > 0$, 곧 **가장 낮은 준위 $\varepsilon_0$보다 낮아야 한다** |
+| 눈여겨볼 곳 | $\varepsilon = \mu$에서 정확히 $\tfrac12$, $\mu$를 중심으로 $\bar n(\mu + \delta) = 1 - \bar n(\mu - \delta)$의 대칭 | $\mu$가 $\varepsilon_0$에 다가가면 바닥 준위의 채움수가 끝없이 커진다 |
+| 극한의 모습 | $T \to 0$이면 $\varepsilon < \mu$에서 1, $\varepsilon > \mu$에서 0인 계단 | $\mu \to \varepsilon_0$에서 바닥 준위가 끝없이 차는 것이 열·통계물리학 6의 보스–아인슈타인 응축이다 |
+| $\beta(\varepsilon - \mu) \gg 1$ (볼츠만 극한, ③) | $e^{-\beta(\varepsilon - \mu)}$ | $e^{-\beta(\varepsilon - \mu)}$ |
+
+페르미–디랙 분포의 대칭은 $\mu$보다 $\delta$ 위의 준위가 차 있을 확률이 $\delta$ 아래의 준위가 **비어 있을** 확률과 같다는 뜻이다. 반도체의 전자와 양공이 같은 꼴로 다뤄지는 까닭이 이것이다.
 
 #### 채움수의 요동
 
@@ -427,17 +435,15 @@ c_1 = 2,\ \ c_2 &= \pi,\ \ c_3 = \tfrac43\pi
 \end{aligned}
 $$
 
-$c_d$는 단위 공의 부피(1차원은 길이 2인 선분)이다. 비상대론적 입자 $\varepsilon = \hbar^2k^2/2m$이면 $k \propto \varepsilon^{1/2}$이므로 $\mathcal{N} \propto \varepsilon^{d/2}$, 미분하면 $g(\varepsilon) = d\mathcal{N}/d\varepsilon \propto \varepsilon^{d/2 - 1}$이다. 계산하면
+$c_d$는 단위 공의 부피(1차원은 길이 2인 선분)이다. 비상대론적 입자 $\varepsilon = \hbar^2k^2/2m$이면 $k \propto \varepsilon^{1/2}$이므로 $\mathcal{N} \propto \varepsilon^{d/2}$, 미분하면 $g(\varepsilon) = d\mathcal{N}/d\varepsilon \propto \varepsilon^{d/2 - 1}$이다. 계산하면 다음과 같다($A = L^2$, $V = L^3$).
 
-$$
-\begin{aligned}
-g_{1\mathrm{D}}(\varepsilon) &= \frac{g_sL}{2\pi\hbar}\sqrt{\frac{2m}{\varepsilon}},\\
-g_{2\mathrm{D}}(\varepsilon) &= \frac{g_sAm}{2\pi\hbar^2},\\
-g_{3\mathrm{D}}(\varepsilon) &= \frac{g_sV}{4\pi^2}\left(\frac{2m}{\hbar^2}\right)^{3/2}\sqrt\varepsilon
-\end{aligned}
-$$
+| 차원 | 상태 밀도 | 에너지에 따른 모양 |
+|---|---|---|
+| 1차원 | $g_{1\mathrm{D}}(\varepsilon) = \dfrac{g_sL}{2\pi\hbar}\sqrt{\dfrac{2m}{\varepsilon}}$ | 바닥에서 $\varepsilon^{-1/2}$로 뾰족하다(반 호브 특이점) |
+| 2차원 | $g_{2\mathrm{D}}(\varepsilon) = \dfrac{g_sAm}{2\pi\hbar^2}$ | **에너지와 무관한 상수**이다 |
+| 3차원 | $g_{3\mathrm{D}}(\varepsilon) = \dfrac{g_sV}{4\pi^2}\left(\dfrac{2m}{\hbar^2}\right)^{3/2}\sqrt\varepsilon$ | $\sqrt\varepsilon$로 늘어난다 |
 
-이다($A = L^2$, $V = L^3$). 1차원은 바닥에서 $\varepsilon^{-1/2}$로 뾰족하고(반 호브 특이점), 2차원은 **에너지와 무관한 상수**, 3차원은 $\sqrt\varepsilon$로 늘어난다. 이 차이가 ⑦에서 화학 퍼텐셜의 온도 의존을 차원마다 다르게 만든다.
+이 모양의 차이가 ⑦에서 화학 퍼텐셜의 온도 의존을 차원마다 다르게 만든다.
 
 <!-- fig:tstat-5-dos-dimensions -->
 
@@ -451,6 +457,8 @@ $$
 
 이다. 일반적인 $\varepsilon = \sqrt{(pc)^2 + (mc^2)^2} - mc^2$에서는 두 극한 사이를 잇는다. 상태 수는 운동량 공간의 부피로 정해지고, 에너지와 운동량의 관계만 달라진다는 점을 기억하자. ⑨에서 이것이 찬드라세카르 한계를 만든다.
 
+<!-- fig:tstat-5-energy-momentum -->
+
 #### 상태 밀도의 꼴이 정하는 압력과 에너지의 관계
 
 $g(\varepsilon) = C\varepsilon^{a}$이고 $C \propto V$이면, 큰 퍼텐셜을 부분 적분하여 압력을 에너지로 쓸 수 있다. FD(위 부호)와 BE(아래 부호)를 함께 쓰면
@@ -463,17 +471,14 @@ $$
 \end{aligned}
 $$
 
-이다(경계 항은 0이고, $\ln$의 미분에서 $\bar n$이 나온다). $\Phi_G = -pV$이므로
+이다(경계 항은 0이고, $\ln$의 미분에서 $\bar n$이 나온다). $\Phi_G = -pV$이므로 $pV = U/(a+1)$이다. 두 경우에 넣으면 이렇다.
 
-$$
-\begin{aligned}
-pV &= \frac{U}{a+1},\\
-\text{비상대론 3차원 }(a = \tfrac12):&\ \ pV = \tfrac23U,\\
-\text{극상대론 }(a = 2):&\ \ pV = \tfrac13U
-\end{aligned}
-$$
+| 3차원 입자 | $a$ | 압력과 에너지 | 아는 결과와 맞대기 |
+|---|---|---|---|
+| 비상대론 | $\tfrac12$ | $pV = \tfrac23U$ | 고전 기체에서는 $U = \tfrac32Nk_\mathrm{B}T$이므로 $pV = Nk_\mathrm{B}T$ |
+| 극상대론 | $2$ | $pV = \tfrac13U$ | 광자 기체에서는 열·통계물리학 1의 복사압 $p = u/3$ |
 
-이다. 이 관계는 온도, 통계(FD·BE·볼츠만)와 무관하고 오직 에너지–운동량 관계와 차원에서 나온다. 고전 기체에서는 $U = \tfrac32Nk_\mathrm{B}T$이므로 $pV = Nk_\mathrm{B}T$가 되고, 광자 기체에서는 열·통계물리학 1의 복사압 $p = u/3$이 된다.
+이 관계는 온도, 통계(FD·BE·볼츠만)와 무관하고 오직 에너지–운동량 관계와 차원에서 나온다.
 
 #### 예제 4 — 반도체 이종 접합의 2차원 전자 기체
 
@@ -576,6 +581,12 @@ $$
 
 $\bar n_\mathrm{FD}$가 계단이면 $I = \int_0^\mu\phi\,d\varepsilon$로 끝난다. $T \ll T_\mathrm{F}$이면 계단이 $\mu$ 근처 폭 몇 $k_\mathrm{B}T$에서만 무뎌져 있으므로, 그 무뎌진 몫을 $k_\mathrm{B}T/\mu$의 거듭제곱으로 계산하면 된다. 조머펠트(Sommerfeld)가 금속 전자에 쓴 방법이다. 뼈대는 세 단계이다.
 
+| 단계 | 하는 일 | 얻는 것 |
+|---|---|---|
+| 1 | $\phi$의 적분 $\Phi$를 잡아 부분 적분한다 | $\Phi$와 좁은 봉우리 $-\partial\bar n/\partial\varepsilon$의 곱의 적분 |
+| 2 | 봉우리가 있는 $\mu$ 근처에서 $\Phi$를 테일러 전개하고 하한을 $-\infty$로 늘린다 | $(\varepsilon - \mu)$의 거듭제곱마다 봉우리의 모멘트 |
+| 3 | 디딤돌 3의 모멘트를 넣는다 | $k_\mathrm{B}T$의 짝수 거듭제곱 급수 |
+
 **1단계 — 부분 적분으로 봉우리를 꺼낸다.** $\Phi(\varepsilon) = \int_0^\varepsilon\phi(\varepsilon')\,d\varepsilon'$로 두면
 
 $$
@@ -659,7 +670,16 @@ $$
 
 #### 에너지와 열용량
 
-$\phi = \varepsilon g$로 전개하고 $\mu$의 이동을 넣는다.
+앞에서 구한 $\mu(T)$까지 넣으면 열용량에 이르는 길은 네 걸음이다.
+
+| 걸음 | 하는 일 | 얻는 것 |
+|---|---|---|
+| 1 | $\phi = g$로 전개하고 $N$을 고정한다(앞 소절) | $\mu$의 이동 $\mu - \varepsilon_\mathrm{F}$ |
+| 2 | $\phi = \varepsilon g$로 전개한다 | $\mu$가 든 $U$의 식 |
+| 3 | 2에 1의 이동을 넣는다 | $g'$이 든 항이 지워진 $U(T)$ |
+| 4 | $T$로 미분한다 | $T$에 비례하는 $C_V$ |
+
+2와 3을 식으로 쓰면 이렇다.
 
 $$
 \begin{aligned}
@@ -748,6 +768,8 @@ $$
 
 열·통계물리학 3 '상자성'에서 서로 독립된 자기 모멘트 $\mu_\mathrm{B}$ $n$개(단위 부피당)의 약한 장 감수율은 퀴리 법칙 $\chi = n\mu_0\mu_\mathrm{B}^2/k_\mathrm{B}T$였다. 금속의 전도 전자도 스핀 자기 모멘트 $\mu_\mathrm{B}$를 갖지만, 측정한 스핀 감수율은 이보다 100배쯤 작고 온도에 거의 무관하다. 파울리(Pauli)가 그 까닭을 배타 원리로 설명했다. 스핀을 뒤집으려면 반대 스핀의 빈 준위로 옮겨 가야 하는데, 깊은 곳의 전자는 그 자리가 이미 차 있다.
 
+<!-- fig:tstat-5-spin-flip-blocking -->
+
 #### 유도
 
 자기장 $B$ 속에서 자기 모멘트가 장과 나란한 전자(+)는 에너지가 $-\mu_\mathrm{B}B$, 반대인 전자(−)는 $+\mu_\mathrm{B}B$만큼 옮겨 간다. 궤도 운동의 효과는 무시한다. 스핀 방향마다 상태 밀도는 $g/2$이고, 두 무리는 같은 화학 퍼텐셜 $\mu$를 공유한다(스핀을 뒤집어 입자를 주고받으므로). 그러면
@@ -770,7 +792,16 @@ $$
 \end{aligned}
 $$
 
-이다. 퀴리 법칙의 $k_\mathrm{B}T$ 자리에 $\tfrac23\varepsilon_\mathrm{F}$가 들어선 꼴이다. 전자 열용량과 같은 이야기이다. 모든 전자가 아니라 페르미 면 근처 $g(\varepsilon_\mathrm{F})\times(\text{에너지 눈금})$개만 반응하므로, 열용량과 파울리 감수율은 **같은 $g(\varepsilon_\mathrm{F})$** 에 비례한다. 둘을 함께 재면 상호작용의 효과를 가려낼 수 있다(STEP 5).
+이다. 퀴리 법칙의 $k_\mathrm{B}T$ 자리에 $\tfrac23\varepsilon_\mathrm{F}$가 들어선 꼴이다. 전자 열용량과 같은 이야기로, 모든 전자가 아니라 페르미 면 근처 $g(\varepsilon_\mathrm{F})\times(\text{에너지 눈금})$개만 반응한다.
+
+| | 전자 열용량(⑦) | 파울리 감수율 |
+|---|---|---|
+| 고전 이론의 값 | $\tfrac32Nk_\mathrm{B}$ | $n\mu_0\mu_\mathrm{B}^2/k_\mathrm{B}T$ (퀴리) |
+| 에너지 눈금 | $k_\mathrm{B}T$ | $\mu_\mathrm{B}B$ |
+| 반응하는 전자 | $g(\varepsilon_\mathrm{F})k_\mathrm{B}T$개 정도 | $\tfrac12g(\varepsilon_\mathrm{F})\mu_\mathrm{B}B$개 |
+| $T \ll T_\mathrm{F}$의 결과 | $\dfrac{\pi^2}{3}k_\mathrm{B}^2\,g(\varepsilon_\mathrm{F})\,T$ | $\mu_0\mu_\mathrm{B}^2\,g(\varepsilon_\mathrm{F})/V$ |
+
+그래서 열용량과 파울리 감수율은 **같은 $g(\varepsilon_\mathrm{F})$** 에 비례한다. 둘을 함께 재면 상호작용의 효과를 가려낼 수 있다(STEP 5).
 
 <!-- fig:tstat-5-pauli-bands -->
 
@@ -827,7 +858,17 @@ p_0 &= \frac{U_0}{3V} = \frac{\hbar c}{4}(3\pi^2)^{1/3}\,n^{4/3}
 \end{aligned}
 $$
 
-이다. 압력이 비상대론의 $n^{5/3}$보다 **느리게** $n^{4/3}$으로 커진다. 입자의 속력이 $c$에서 더 커지지 못하니, 눌러서 운동량을 키워도 압력이 예전만큼 빨리 늘지 않는 것이다.
+이다. ⑤의 비상대론 결과와 나란히 놓으면 이렇다.
+
+| $T = 0$, 3차원 | 비상대론(⑤) | 극상대론 |
+|---|---|---|
+| 에너지 $\varepsilon$ | $p^2/2m_e$ | $pc$ |
+| 상태 밀도 | $g \propto \varepsilon^{1/2}$ | $g \propto \varepsilon^2$ |
+| 페르미 에너지 | $\varepsilon_\mathrm{F} \propto n^{2/3}$ | $\varepsilon_\mathrm{F} \propto n^{1/3}$ |
+| 입자당 평균 에너지 $U_0/N$ | $\tfrac35\varepsilon_\mathrm{F}$ | $\tfrac34\varepsilon_\mathrm{F}$ |
+| 축퇴 압력 | $p_0 = \dfrac{2U_0}{3V} \propto n^{5/3}$ | $p_0 = \dfrac{U_0}{3V} \propto n^{4/3}$ |
+
+압력이 비상대론의 $n^{5/3}$보다 **느리게** $n^{4/3}$으로 커진다. 입자의 속력이 $c$에서 더 커지지 못하니, 눌러서 운동량을 키워도 압력이 예전만큼 빨리 늘지 않는 것이다.
 
 #### 크기 맞추기 — 왜 질량에 상한이 생기는가
 
@@ -835,6 +876,8 @@ $$
 
 - 비상대론: $p \propto n^{5/3} \propto M^{5/3}/R^5$을 $GM^2/R^4$과 같게 두면 $R \propto M^{-1/3}$. 무거울수록 작아지지만 언제나 해가 있다.
 - 극상대론: $p \propto n^{4/3} \propto M^{4/3}/R^4$. 양변이 **똑같이 $R^{-4}$** 이라 $R$이 지워지고, 균형은 특정한 질량 하나에서만 가능하다.
+
+<!-- fig:tstat-5-pressure-vs-weight -->
 
 에너지로 보아도 같다. 극상대론 전자의 에너지와 중력 에너지가 둘 다 $1/R$에 비례하므로(고른 밀도의 공으로 어림)
 
@@ -918,7 +961,16 @@ $$
 \mathrm{e}^- + \mathrm{p} \;\to\; \mathrm{n} + \nu_e
 $$
 
-이 에너지적으로 가능해진다. 자유 양성자라면 전자의 전체 에너지(정지 에너지 포함)가 $(m_n - m_p)c^2 = 1.293\ \mathrm{MeV}$를 넘을 때이다. 중성자가 다시 베타 붕괴하려 해도 그 전자가 들어갈 빈 준위가 페르미 바다 아래에는 없다. 파울리 원리가 붕괴를 막는 것이다. 이렇게 물질이 대부분 중성자로 바뀌고, 이번에는 **중성자의 축퇴 압력**이 중력을 버틴다. 중성자 하나가 질량과 압력을 함께 맡으므로 ⑨의 식에서 $m_e \to m_n$, $\mu_em_\mathrm{u} \to m_n$으로 바꾸면 된다. 같은 질량이면 반지름은 대략 $(m_e/m_n)\times2^{5/3} \approx 1/600$배로 줄어(양자역학 8 문제 18)(압력을 맡는 입자가 1840배 무겁고, 전자당 질량 $2m_\mathrm{u}$가 중성자당 $m_n$으로 바뀐다), 수천 km가 십여 km가 된다.
+이 에너지적으로 가능해진다. 자유 양성자라면 전자의 전체 에너지(정지 에너지 포함)가 $(m_n - m_p)c^2 = 1.293\ \mathrm{MeV}$를 넘을 때이다. 중성자가 다시 베타 붕괴하려 해도 그 전자가 들어갈 빈 준위가 페르미 바다 아래에는 없다. 파울리 원리가 붕괴를 막는 것이다. 이렇게 물질이 대부분 중성자로 바뀌고, 이번에는 **중성자의 축퇴 압력**이 중력을 버틴다. 중성자 하나가 질량과 압력을 함께 맡으므로 ⑨의 식에서 두 질량만 바꾸면 된다.
+
+| | 백색 왜성 | 중성자별 |
+|---|---|---|
+| 압력을 맡는 입자와 그 질량 | 전자, $m_e$ | 중성자, $m_n$ |
+| 별의 질량을 맡는 입자 | 핵자(양성자·중성자) | 중성자 |
+| 압력을 맡는 입자 하나당 별의 질량 | $\mu_em_\mathrm{u}$ | $m_n$ |
+| 반지름의 크기 | 수천 km | 십여 km |
+
+같은 질량이면 반지름은 대략 $(m_e/m_n)\times2^{5/3} \approx 1/600$배로 줄어 수천 km가 십여 km가 된다(양자역학 8 문제 18). 압력을 맡는 입자가 1840배 무겁고, 전자당 질량 $2m_\mathrm{u}$가 중성자당 $m_n$으로 바뀌기 때문이다.
 
 #### 예제 12 — 1.4 태양 질량 중성자별: 비상대론 어림은 어디까지 믿을 만한가
 

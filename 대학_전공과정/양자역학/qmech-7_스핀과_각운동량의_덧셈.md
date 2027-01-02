@@ -122,7 +122,13 @@ $$
 A\otimes B=\begin{pmatrix}a_{11}B&a_{12}B\\a_{21}B&a_{22}B\end{pmatrix}
 $$
 
-곱 상태의 성분도 같은 규칙이다: $(u_1,u_2)\otimes(v_1,v_2)=(u_1v_1,\ u_1v_2,\ u_2v_1,\ u_2v_2)$. 성질 $(A\otimes B)(C\otimes D)=AC\otimes BD$ 덕분에 서로 다른 계에 작용하는 연산자는 언제나 교환한다.
+이 규칙을 쓰는 세 자리는 다음과 같다.
+
+| 쓰는 자리 | 식 | 뜻 |
+|---|---|---|
+| 곱 상태의 성분 | $(u_1,u_2)\otimes(v_1,v_2)=(u_1v_1,\ u_1v_2,\ u_2v_1,\ u_2v_2)$ | 행렬과 같은 규칙이다 |
+| 연산자끼리의 곱 | $(A\otimes B)(C\otimes D)=AC\otimes BD$ | 같은 계의 것끼리 곱한다 |
+| 서로 다른 계의 연산자 | $(\hat A\otimes\hat 1)(\hat 1\otimes\hat B)=\hat A\otimes\hat B=(\hat 1\otimes\hat B)(\hat A\otimes\hat 1)$ | 바로 위 성질 덕분에 언제나 교환한다 |
 
 #### 디딤 예제 2 — 4×4 행렬 만들기
 
@@ -321,6 +327,14 @@ $$
 
 로 쓰이고, 고유값은 $a_0\pm\lvert\mathbf a\rvert$ 이다. 이것은 강력한 결론이다. **어떤 2준위계의 해밀토니안도 '가상의 자기장 속 스핀'과 같다.** 양자역학 3의 암모니아 분자도, 이 단원의 자기 공명도, 「시간 의존 섭동 이론과 빛–물질 상호작용」의 2준위 원자도 모두 $\hat H=a_0+\mathbf a\cdot\boldsymbol\sigma$ 이고, 벡터 $\mathbf a$ 가 가상의 장 역할을 한다.
 
+파울리 대수에서 얻은 세 식은 쓰는 때가 서로 다르다.
+
+| 식 | 언제 쓰는가 | 얻는 것 |
+|---|---|---|
+| $(\mathbf a\cdot\boldsymbol\sigma)(\mathbf b\cdot\boldsymbol\sigma)=(\mathbf a\cdot\mathbf b)\hat 1+i(\mathbf a\times\mathbf b)\cdot\boldsymbol\sigma$ | 파울리 행렬의 1차식 둘을 곱할 때 | 곱이 다시 $\hat 1$ 과 파울리 행렬의 1차식이 된다 |
+| $(\mathbf a\cdot\boldsymbol\sigma)^2=\lvert\mathbf a\rvert^2\hat 1$ | $\mathbf a\cdot\boldsymbol\sigma$ 의 고유값이나 지수 함수(디딤돌 1)를 구할 때 | 고유값 $\pm\lvert\mathbf a\rvert$. ③의 회전 연산자와 ⑥의 시간 전개 |
+| $M=a_0\hat 1+\mathbf a\cdot\boldsymbol\sigma$ | 주어진 것이 2×2 에르미트 행렬 $M$ 일 때 | 대각합으로 뽑은 $a_0$, $\mathbf a$ 와 고유값 $a_0\pm\lvert\mathbf a\rvert$ |
+
 #### 예제 2 — 파울리 분해로 고유값과 고유 방향 구하기
 
 $M=\begin{pmatrix}1&1-i\\1+i&-1\end{pmatrix}$ 를 $a_0+\mathbf a\cdot\boldsymbol\sigma$ 로 분해해 고유값을 구하고, $M$ 과 $\sigma_z$ 의 교환자를 파울리 대수로 계산하시오.
@@ -363,7 +377,15 @@ $$
 \end{aligned}
 $$
 
-$\theta=\pi/2$, $\phi=0$ 이면 $\hat S_x$ 의 고유 상태 $\chi_\pm^{(x)}=(1,\pm1)/\sqrt2$, $\phi=\pi/2$ 이면 $\hat S_y$ 의 고유 상태 $\chi_\pm^{(y)}=(1,\pm i)/\sqrt2$ 이다. 각도가 모두 **반각** $\theta/2$ 로 들어간다는 점을 기억하자. 위($\theta=0$)와 아래($\theta=\pi$)는 공간에서 $180°$ 떨어져 있지만 상태 공간에서는 직교, 곧 $90°$ 떨어져 있다.
+세 좌표축의 방향을 넣으면 다음과 같다.
+
+| 재는 성분 | $\hat{\mathbf n}$ 의 각 | $+\hbar/2$ 의 고유 상태 | $-\hbar/2$ 의 고유 상태 |
+|---|---|---|---|
+| $\hat S_z$ | $\theta=0$ | $\chi_+=(1,0)$ | $\chi_-=(0,1)$ (식이 주는 $-e^{i\phi}$ 는 전체 위상이라 떼었다) |
+| $\hat S_x$ | $\theta=\pi/2$, $\phi=0$ | $\chi_+^{(x)}=(1,1)/\sqrt2$ | $\chi_-^{(x)}=(1,-1)/\sqrt2$ |
+| $\hat S_y$ | $\theta=\pi/2$, $\phi=\pi/2$ | $\chi_+^{(y)}=(1,i)/\sqrt2$ | $\chi_-^{(y)}=(1,-i)/\sqrt2$ |
+
+각도가 모두 **반각** $\theta/2$ 로 들어간다는 점을 기억하자. 위($\theta=0$)와 아래($\theta=\pi$)는 공간에서 $180°$ 떨어져 있지만 상태 공간에서는 직교, 곧 $90°$ 떨어져 있다.
 
 #### 블로흐 구 — 모든 스피너는 어떤 방향을 가리킨다
 
@@ -403,6 +425,8 @@ $$
 $$
 
 예를 들어 $y$ 축 둘레로 $\theta$ 만큼 돌리면 $\hat U_y(\theta)\chi_+=(\cos\tfrac\theta2,\ \sin\tfrac\theta2)$ 로, 북극의 스피너가 $xz$ 평면에서 $\theta$ 만큼 기운 방향의 고유 스피너가 된다. 그리고 $\alpha=2\pi$ 에서 $\hat U=-\hat 1$, $\alpha=4\pi$ 에서야 $\hat U=+\hat 1$ 이다. 전체 위상 $-1$ 은 혼자서는 관측되지 않지만, 돌린 빔과 돌리지 않은 빔을 **간섭**시키면 드러난다. ⑤의 라모어 세차가 바로 이 회전을 실제로 일으키는 방법이다.
+
+<!-- fig:qmech-7-spinor-rotation -->
 
 #### 예제 3 — 스피너가 가리키는 방향과 측정 확률
 
@@ -450,7 +474,7 @@ $\chi=\dfrac{1}{\sqrt5}\begin{pmatrix}2\\ i\end{pmatrix}$ 이다. (1) 블로흐 
 | ㄹ | $x$ 분석기(두 통로를 막지 않고 다시 합침) → $z$ 분석기 | 위 1, 아래 0 | 아무것도 기록하지 않으면 측정이 아니다 |
 | ㅁ | 실험 ㄹ에서 한 통로에 원자가 지났는지 기록하는 장치를 둠 | 위 $\tfrac12$, 아래 $\tfrac12$ | 경로 정보가 남으면 간섭이 사라진다 |
 
-실험 ㄷ이 핵심이다. $+x$ 통로를 지난 원자의 상태는 측정 가설에 따라 $\chi_+^{(x)}$ 로 **투영**된다. 이 상태는 $z$ 로 반반이므로, 처음에 확실히 '위'였던 원자의 절반이 아래로 나온다. $x$ 를 재는 순간 $z$ 값이 지워진 것이다. $[\hat S_x,\hat S_z]\neq0$ 이라 두 값이 동시에 정해진 상태가 없기 때문이다.
+실험 ㄷ이 핵심이다. $+x$ 통로를 지난 원자의 상태는 측정 가설에 따라 $\chi_+^{(x)}$ 로 **투영**된다. 이 상태는 $z$ 로 반반이므로, 처음에 모두 확실히 '위'였는데도 $+x$ 통로를 지난 원자의 절반(처음 원자 수의 $\tfrac14$)이 아래로 나온다. $x$ 를 재는 순간 $z$ 값이 지워진 것이다. $[\hat S_x,\hat S_z]\neq0$ 이라 두 값이 동시에 정해진 상태가 없기 때문이다.
 
 실험 ㄹ은 더 미묘하다. ①에서 보았듯 분석기 자체는 스핀과 위치를 짝짓는 유니터리 변화일 뿐이다. 두 통로를 거꾸로 된 자석으로 정확히 다시 합치면 짝짓기가 풀려 처음 상태 $\lvert\uparrow\rangle=(\chi_+^{(x)}+\chi_-^{(x)})/\sqrt2$ 가 그대로 돌아오고, $z$ 분석기에서는 모두 위로 나온다. 두 통로의 진폭이 결맞게 더해진 것이다(양자역학 1의 이중 슬릿과 같은 구조). 실험 ㅁ처럼 어느 통로를 지났는지 기록이 남으면, 원자의 상태는 기록 장치의 상태와 짝지어져 두 진폭이 더 이상 간섭하지 않는다. 그러면 결과는 실험 ㄷ의 두 경우(막는 통로를 바꾼 것)를 확률로 더한 것과 같다. 이 원리가 뒤의 결어긋남과 측정 문제로 이어진다(「산란 이론과 양자역학의 기초 문제」).
 
@@ -563,7 +587,15 @@ $\chi(0)=\chi_+^{(x)}$ 인 전자가 $B_0=0.20\ \mathrm{T}$ ($+z$ 방향) 속에
 
 ### ⑥ 자기 공명과 라비 진동
 
-⑤의 세차는 장과의 각 $\theta$ 를 바꾸지 못한다. 위 스핀을 아래로 뒤집으려면, 곧 두 준위 사이의 전이를 일으키려면 무엇이 필요한가? 물리화학 10은 "라모어 진동수의 라디오파를 쪼이면 공명 흡수가 일어난다"고 했다. 여기서는 그 과정을 슈뢰딩거 방정식으로 **정확히** 푼다. 이것이 양자역학에서 시간에 따라 변하는 해밀토니안을 엄밀히 푸는 첫 예이다.
+⑤의 세차는 장과의 각 $\theta$ 를 바꾸지 못한다. 위 스핀을 아래로 뒤집으려면, 곧 두 준위 사이의 전이를 일으키려면 무엇이 필요한가? 물리화학 10은 "라모어 진동수의 라디오파를 쪼이면 공명 흡수가 일어난다"고 했다. 여기서는 그 과정을 슈뢰딩거 방정식으로 **정확히** 푼다. 이것이 양자역학에서 시간에 따라 변하는 해밀토니안을 엄밀히 푸는 첫 예이다. 풀이는 다섯 걸음으로 나아간다.
+
+| 단계 | 하는 일 | 쓰는 식 | 얻는 것 |
+|---|---|---|---|
+| 1 | 세차와 같은 방향으로 도는 작은 장 $B_1$ 을 더한다 | $\hat H=-\gamma\mathbf B(t)\cdot\hat{\mathbf S}$ | 시간에 따라 변하는 $\hat H(t)$ |
+| 2 | 장과 함께 도는 틀로 옮긴다 | $\chi=\hat U\tilde\chi$, $\hat U=e^{i\omega t\sigma_z/2}$ | 가로 장이 $x$ 축에 멈춘다 |
+| 3 | 슈뢰딩거 방정식에 넣는다 | $\tilde H=\hat U^\dagger\hat H\hat U-i\hbar\hat U^\dagger\dot{\hat U}$ | 시간에 무관한 $\tilde H$ |
+| 4 | 시간 전개를 닫힌 꼴로 쓴다 | 디딤돌 1의 지름길 | 회전 틀에서 본 아래 성분 $\tilde b(t)$ |
+| 5 | 아래 성분의 크기를 제곱한다($\hat U$ 는 확률을 바꾸지 않는다) | $P=\lvert\tilde b\rvert^2$ | 라비 공식 |
 
 #### 회전하는 장
 
@@ -722,6 +754,8 @@ $$
 
 상태 수가 $3+1=4=2\times2$ 로 맞는다. 이것을 $\tfrac12\otimes\tfrac12=1\oplus0$ 으로 쓴다. 물리화학 9 '파울리 원리'에서 결과로 받아들인 네 스핀 함수가 이렇게 **유도**된다. 두 입자의 이름표 1↔2 를 맞바꾸면 삼중항은 그대로(대칭), 단일항은 부호가 바뀐다(반대칭). 이 대칭성이 공간 파동 함수의 대칭성과 짝지어져 동일 입자의 성질을 정하는 이야기는 「동일 입자」에서 한다.
 
+<!-- fig:qmech-7-two-spin-ladder -->
+
 > [!IMPORTANT]
 > **$\lvert1,0\rangle$ 과 $\lvert0,0\rangle$ 의 차이는 부호 하나뿐이다.** 두 상태 모두 "하나는 위, 하나는 아래"이고 $\hat S_z$ 의 값도 같다(0). 다른 것은 두 성분 사이의 **상대 위상**이며, 그것이 전체 스핀의 크기($\sqrt2\hbar$ 대 0)를 가른다. 곱 상태 $\lvert\uparrow\downarrow\rangle$ 은 $\hat S^2$ 의 고유 상태가 아니다. $\lvert\uparrow\downarrow\rangle=(\lvert1,0\rangle+\lvert0,0\rangle)/\sqrt2$ 로, 전체 스핀을 재면 $s=1$ 과 $s=0$ 이 반반 나온다.
 
@@ -742,7 +776,14 @@ $$
 \end{aligned}
 $$
 
-이다. 두 스핀 사이의 상호작용이 $\hat{\mathbf S}_1\cdot\hat{\mathbf S}_2$ 에 비례하면(전자 스핀 사이의 교환 상호작용, 전자와 핵 스핀의 초미세 상호작용) 에너지 고유 상태는 곱 상태가 아니라 삼중항과 단일항이다. 수소 원자의 초미세 갈라짐과 21 cm 선이 이 구조이며, 그 크기는 「시간 무관 섭동 이론」에서 계산한다.
+이다. 두 스핀 사이의 상호작용이 $\hat{\mathbf S}_1\cdot\hat{\mathbf S}_2$ 에 비례하면(전자 스핀 사이의 교환 상호작용, 전자와 핵 스핀의 초미세 상호작용) 에너지 고유 상태는 곱 상태가 아니라 삼중항과 단일항이다. 수소 원자의 초미세 갈라짐과 21 cm 선이 이 구조이며, 그 크기는 「시간 무관 섭동 이론」에서 계산한다. 지금까지 확인한 네 상태의 성질을 모으면 이렇다.
+
+| 결합 상태 | 곱 기저로 쓴 꼴 | 이름표 1↔2 맞바꿈 | $\hat{\mathbf S}_1\cdot\hat{\mathbf S}_2$ 의 값 |
+|---|---|---|---|
+| $\lvert1,1\rangle$ | $\lvert\uparrow\uparrow\rangle$ | 그대로 | $+\tfrac14\hbar^2$ |
+| $\lvert1,0\rangle$ | $(\lvert\uparrow\downarrow\rangle+\lvert\downarrow\uparrow\rangle)/\sqrt2$ | 그대로 | $+\tfrac14\hbar^2$ |
+| $\lvert1,-1\rangle$ | $\lvert\downarrow\downarrow\rangle$ | 그대로 | $+\tfrac14\hbar^2$ |
+| $\lvert0,0\rangle$ | $(\lvert\uparrow\downarrow\rangle-\lvert\downarrow\uparrow\rangle)/\sqrt2$ | 부호가 바뀐다 | $-\tfrac34\hbar^2$ |
 
 > [!NOTE]
 > **단일항은 방향이 없다.** $\lvert0,0\rangle$ 은 $s=0$ 이므로 회전해도 변하지 않는다. 그래서 $z$ 대신 어떤 축 $\hat{\mathbf n}$ 의 위·아래로 써도 전체 위상을 빼면 똑같이 $(\lvert{+n},{-n}\rangle-\lvert{-n},{+n}\rangle)/\sqrt2$ 이다(문제 7. ③의 $\chi_\pm^{(n)}$ 로 쓰면 앞에 상수 $-e^{-i\phi}$ 가 붙는데, 전체 위상이라 물리적으로 같은 상태이다). 두 입자를 멀리 떼어 놓고 **같은 방향**으로 스핀을 재면, 어느 방향을 고르든 결과는 언제나 반대이다. 그러면서도 한 입자만 보면 어느 방향으로든 위·아래가 반반이다. 단일항은 두 입자 각각의 상태로 나누어 쓸 수 없는 **얽힌 상태**(entangled state)이며, 이것이 벨 부등식으로 이어지는 이야기는 「산란 이론과 양자역학의 기초 문제」에서 다룬다.
@@ -802,7 +843,15 @@ $$
 
 #### 상태를 만드는 방법과 클렙슈–고르단 계수
 
-⑦과 같은 순서로 만든다. ① 꼭대기 $\lvert j_1+j_2,\,j_1+j_2\rangle=\lvert j_1j_1\rangle\lvert j_2j_2\rangle$ 에서 출발해 $\hat J_-=\hat J_{1-}+\hat J_{2-}$ 로 사다리를 끝까지 내려간다. ② $m=j_1+j_2-1$ 공간(2차원)에서 ①의 상태에 직교하는 것이 $j=j_1+j_2-1$ 의 꼭대기이다. 다시 사다리를 내려간다. ③ 같은 일을 $j=\lvert j_1-j_2\rvert$ 까지 되풀이한다. 그 결과를
+⑦과 같은 순서로 만든다.
+
+| 단계 | 하는 일 | 얻는 것 |
+|---|---|---|
+| ① | 꼭대기 $\lvert j_1+j_2,\,j_1+j_2\rangle=\lvert j_1j_1\rangle\lvert j_2j_2\rangle$ 에서 출발해 $\hat J_-=\hat J_{1-}+\hat J_{2-}$ 로 사다리를 끝까지 내려간다 | $j=j_1+j_2$ 의 상태 모두 |
+| ② | $m=j_1+j_2-1$ 공간(2차원)에서 ①의 상태에 직교하는 것을 찾고, 거기서 다시 사다리를 내려간다 | 직교하는 것이 $j=j_1+j_2-1$ 의 꼭대기이고, 이어서 그 아래 상태들 |
+| ③ | 같은 일을 $j=\lvert j_1-j_2\rvert$ 까지 되풀이한다 | 나머지 $j$ 의 상태 모두 |
+
+이렇게 얻은 결합 상태를
 
 $$
 \begin{aligned}
@@ -894,7 +943,16 @@ $$
 \end{aligned}
 $$
 
-같은 계산으로 $[\hat{\mathbf L}\cdot\hat{\mathbf S},\hat S_z]=-i\hbar(\hat L_x\hat S_y-\hat L_y\hat S_x)$ 이므로, 둘을 더한 $\hat J_z$ 는 교환한다. 회전 대칭인 양 $\hat{\mathbf L}\cdot\hat{\mathbf S}=\tfrac12(\hat J^2-\hat L^2-\hat S^2)$ 은 $\hat J^2$, $\hat J_z$, $\hat L^2$, $\hat S^2$ 와 모두 교환한다. 따라서 이때 에너지 고유 상태를 이름 짓는 데 쓸 수 있는 양자수, 곧 **좋은 양자수**(good quantum number)는 $n$, $l$, $j$, $m_j$ 이고 $m_l$, $m_s$ 는 더 이상 좋은 양자수가 아니다. 결합 기저에서 $\hat{\mathbf L}\cdot\hat{\mathbf S}$ 는 대각이다.
+$\hat S_z$ 와의 교환자도 같은 계산으로 얻는데 부호만 반대여서, 둘을 더한 $\hat J_z$ 는 교환한다. 또 회전 대칭인 양 $\hat{\mathbf L}\cdot\hat{\mathbf S}=\tfrac12(\hat J^2-\hat L^2-\hat S^2)$ 은 $\hat J^2$, $\hat L^2$, $\hat S^2$ 와도 교환한다.
+
+| 관측량 | $\hat{\mathbf L}\cdot\hat{\mathbf S}$ 와의 교환자 | 상태의 이름으로 |
+|---|---|---|
+| $\hat L^2$, $\hat S^2$ | 0 | $l$, $s$ 를 쓸 수 있다 |
+| $\hat J^2$, $\hat J_z$ | 0 | $j$, $m_j$ 를 쓸 수 있다 |
+| $\hat L_z$ | $i\hbar(\hat L_x\hat S_y-\hat L_y\hat S_x)\neq0$ | $m_l$ 은 쓸 수 없다 |
+| $\hat S_z$ | $-i\hbar(\hat L_x\hat S_y-\hat L_y\hat S_x)\neq0$ | $m_s$ 는 쓸 수 없다 |
+
+따라서 이때 에너지 고유 상태를 이름 짓는 데 쓸 수 있는 양자수, 곧 **좋은 양자수**(good quantum number)는 $n$, $l$, $j$, $m_j$ 이고 $m_l$, $m_s$ 는 더 이상 좋은 양자수가 아니다. 결합 기저에서 $\hat{\mathbf L}\cdot\hat{\mathbf S}$ 는 대각이다.
 
 $$
 \begin{aligned}
@@ -967,6 +1025,8 @@ $$
 ### 맛보기 ① 블로흐 방정식과 스핀 메아리
 
 많은 스핀의 평균 자기화 $\mathbf M$ 은 ⑤의 식 $d\mathbf M/dt=\gamma\mathbf M\times\mathbf B$ 에 이완 항을 붙인 **블로흐 방정식** $\dot M_z=\gamma(\mathbf M\times\mathbf B)_z-(M_z-M_0)/T_1$, $\dot M_{x,y}=\gamma(\mathbf M\times\mathbf B)_{x,y}-M_{x,y}/T_2$ 를 따른다. 장이 자리마다 조금씩 달라 스핀들이 서로 다른 속도로 세차하면, $\pi/2$ 펄스로 눕힌 자기화는 부채처럼 퍼져 신호가 사라진다. 시간 $\tau$ 뒤에 $\pi$ 펄스로 모든 스핀을 가로 평면에서 뒤집으면 빠른 스핀이 뒤에, 느린 스핀이 앞에 놓여 시간 $2\tau$ 에 다시 모인다. 이 **스핀 메아리**(spin echo)는 장의 불균일이 만든 퍼짐은 되돌리지만 진짜 이완($T_2$)은 되돌리지 못하므로, 둘을 가려 재는 도구가 된다. MRI의 영상 대비 대부분이 이 원리로 만들어진다.
+
+<!-- fig:qmech-7-spin-echo -->
 
 ### 맛보기 ② 뮤온 $g-2$ 와 위그너–에카르트 정리
 

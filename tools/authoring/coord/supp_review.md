@@ -3,7 +3,7 @@
 교재 「한 권으로 잇는 과학」(저장소 `/home/user/sciencebook`)의 한 단원에 다른 담당이 **표와 그림을 보탰다**. 너는 그 보탠 것만 독립적으로 검수하고, 틀린 것은 직접 고친다. 맡은 단원과 작업 폴더는 지시의 첫 줄에 있다.
 
 ## 볼 것
-- 바뀐 곳: `git diff c15c3d17 -- <원고>` 와 `git status --short docs/assets/fig | grep <단원 id>`, `git diff c15c3d17 --stat -- docs/assets/fig` (새 그림·번호가 바뀐 그림). 원고 전체를 다시 읽을 필요는 없다. **바뀐 곳마다 그 앞뒤 본문(그 소절 전체)** 을 읽어 견준다.
+- 바뀐 곳: `git diff 88a881e9 -- <원고>` 와 `git status --short docs/assets/fig | grep <단원 id>`, `git diff 88a881e9 --stat -- docs/assets/fig` (새 그림·번호가 바뀐 그림). 원고 전체를 다시 읽을 필요는 없다. **바뀐 곳마다 그 앞뒤 본문(그 소절 전체)** 을 읽어 견준다.
 - 지침: `tools/authoring/coord/supp_common.md` 의 「반드시 지킬 것」이 기준이다.
 
 ## 하나하나 확인할 것

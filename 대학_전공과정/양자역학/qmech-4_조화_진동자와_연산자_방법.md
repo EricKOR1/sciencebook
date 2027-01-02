@@ -165,6 +165,8 @@ $$
 
 $x_0$ 는 바닥 상태 파동 함수의 폭(정확히는 $\sigma_x=x_0/\sqrt2$), $p_0$ 는 운동량 퍼짐의 눈금이며 $p_0^2/m=m\omega^2x_0^2=\hbar\omega$ 이다. 무차원 변수 $\xi=x/x_0$ 로 쓰면 진동자의 모든 식에서 $m$, $\omega$, $\hbar$ 가 사라진다. 결과의 차원을 점검할 때 "길이는 $x_0$ 의 몇 배, 에너지는 $\hbar\omega$ 의 몇 배"로 쓰면 틀릴 일이 거의 없다.
 
+<!-- fig:qmech-4-length-scale -->
+
 #### 디딤 예제 3 — 원자 크기의 전자 진동자
 
 전자가 $\hbar\omega=1.00\ \mathrm{eV}$ 인 진동자 퍼텐셜에 묶여 있다. $x_0$ 를 nm 로 구하시오. ($\hbar c=197.3\ \mathrm{eV\cdot nm}$, $m_ec^2=511.0\ \mathrm{keV}$)
@@ -197,6 +199,15 @@ $\lambda=0.50$ 일 때 $P(0)$, $P(1)$, $P(n\ge2)$ 를 구하시오.
 ## STEP 3. 📘 핵심 개념
 
 ### ① 해밀토니안의 인수분해 — 사다리 연산자 만들기
+
+인수분해는 다음 네 단계로 나아간다.
+
+| 단계 | 하는 일 | 얻는 것 |
+|---|---|---|
+| 1. 무차원화 | $\hat x$ 는 $x_0$ 로, $\hat p$ 는 $\hbar/x_0$ 로 나눈다 | $\hat H=\tfrac12\hbar\omega(\hat\xi^2+\hat\pi^2)$, $[\hat\xi,\hat\pi]=i$ |
+| 2. 곱으로 묶기 | $(\hat\xi-i\hat\pi)(\hat\xi+i\hat\pi)$ 를 펼친다 | $\hat\xi^2+\hat\pi^2$ 에 교환자 한 항 $-1$ 이 붙는다 |
+| 3. 정의 | 두 인수를 각각 $\sqrt2$ 로 나눈다 | $\hat{a}$, $\hat{a}^\dagger$ 와 $[\hat{a},\hat{a}^\dagger]=1$ |
+| 4. 되돌리기 | 제곱의 합을 $\hat{a}^\dagger\hat{a}$ 로 바꾼다 | $\hat H=\hbar\omega(\hat{a}^\dagger\hat{a}+\tfrac12)$ |
 
 #### 무차원으로 쓴 해밀토니안
 
@@ -331,7 +342,14 @@ $$
 \end{aligned}
 $$
 
-($\hat{a}\hat{a}^\dagger=\hat N+1$). 따라서 모든 고유값은 $\nu\ge0$ 이다. 그런데 $\hat{a}$ 를 거듭 작용하면 고유값이 $\nu-1,\nu-2,\dots$ 로 끝없이 내려가 언젠가 음수가 된다. 이 모순을 피하는 길은 하나뿐이다. 어느 단계에서 $\hat{a}\lvert\nu_\text{min}\rangle=0$ 이 되어 사다리가 끊겨야 한다. 그러면 $\nu_\text{min}=\lVert\hat{a}\lvert\nu_\text{min}\rangle\rVert^2=0$ 이다. 바닥이 0이고 계단이 1이므로 $\nu$ 는 $0,1,2,\dots$ 의 정수이다. 위쪽은 $\lVert\hat{a}^\dagger\lvert n\rangle\rVert^2=n+1>0$ 이어서 끝없이 이어진다.
+($\hat{a}\hat{a}^\dagger=\hat N+1$). 따라서 모든 고유값은 $\nu\ge0$ 이다. 그런데 $\hat{a}$ 를 거듭 작용하면 고유값이 $\nu-1,\nu-2,\dots$ 로 끝없이 내려가 언젠가 음수가 된다. 이 모순을 피하는 길은 하나뿐이다. 어느 단계에서 $\hat{a}\lvert\nu_\text{min}\rangle=0$ 이 되어 사다리가 끊겨야 한다. 그러면 $\nu_\text{min}=\lVert\hat{a}\lvert\nu_\text{min}\rangle\rVert^2=0$ 이다. 바닥이 0이고 계단이 1이므로 $\nu$ 는 $0,1,2,\dots$ 의 정수이다. 위쪽은 $\lVert\hat{a}^\dagger\lvert n\rangle\rVert^2=n+1>0$ 이어서 끝없이 이어진다. 두 연산자가 하는 일을 나란히 놓으면 이렇다.
+
+| 견줄 것 | 내림 $\hat{a}\lvert\nu\rangle$ | 올림 $\hat{a}^\dagger\lvert\nu\rangle$ |
+|---|---|---|
+| 고유값(벡터가 0이 아닐 때) | $\nu-1$ | $\nu+1$ |
+| 에너지의 변화 | $-\hbar\omega$ | $+\hbar\omega$ |
+| 노름 제곱(정규화된 $\lvert\nu\rangle$ 에서) | $\nu$ | $\nu+1$ |
+| 거듭 작용하면 | $\hat{a}\lvert0\rangle=0$ 에서 끊긴다 | 끝없이 이어진다 |
 
 > [!IMPORTANT]
 > **조화 진동자의 준위**
@@ -508,6 +526,15 @@ $$
 2. **비리얼 관계**: $\langle T\rangle=\langle p^2\rangle/2m=\tfrac12\hbar\omega(n+\tfrac12)$ ($\hbar^2/mx_0^2=\hbar\omega$), $\langle V\rangle=\tfrac12m\omega^2\langle x^2\rangle=\tfrac12\hbar\omega(n+\tfrac12)$. 운동 에너지와 퍼텐셜 에너지가 정확히 반씩이다. 일반 증명은 정상 상태에서 $d\langle\hat x\hat p\rangle/dt=\langle[\hat x\hat p,\hat H]\rangle/i\hbar=2\langle T\rangle-\langle xV'\rangle=0$ 이고, $xV'=2V$ 이므로 $\langle T\rangle=\langle V\rangle$.
 3. **크기**: 들뜬 상태일수록 위치와 운동량의 퍼짐이 $\sqrt{n+\frac12}$ 로 함께 커진다.
 
+지금까지 나온 네 연산자를 '사다리를 몇 칸 옮기는가'로 견주면 이렇다.
+
+| 연산자 | 들어 있는 항 | 이어 주는 상태 | 대각 원소 |
+|---|---|---|---|
+| $\hat x$ | $\hat{a}$, $\hat{a}^\dagger$ | $\Delta n=\pm1$ | 0 |
+| $\hat p$ | $\hat{a}$, $\hat{a}^\dagger$ | $\Delta n=\pm1$ | 0 |
+| $\hat x^2$ | $\hat{a}^2$, $\hat{a}^{\dagger2}$, $2\hat N+1$ | $\Delta n=0,\pm2$ | $(n+\tfrac12)x_0^2$ |
+| $\hat p^2$ | $\hat{a}^2$, $\hat{a}^{\dagger2}$, $2\hat N+1$ | $\Delta n=0,\pm2$ | $(n+\tfrac12)\hbar^2/x_0^2$ |
+
 #### 경로 세기 — 높은 거듭제곱
 
 $\langle n\vert\hat x^k\vert n\rangle$ 은 $(\hat{a}+\hat{a}^\dagger)^k$ 를 펼친 $2^k$ 항 가운데, 사다리를 $k$ 걸음 오르내려 $n$ 으로 돌아오는 경로만 남긴 합이다. 올라가는 걸음 $m\to m+1$ 은 $\sqrt{m+1}$, 내려가는 걸음 $m\to m-1$ 은 $\sqrt m$ 을 곱한다. 예를 들어 바닥 상태의 $\langle x^4\rangle$ 에서 0으로 돌아오는 4걸음 경로는 '위위아래아래'($1\cdot\sqrt2\cdot\sqrt2\cdot1=2$)와 '위아래위아래'($1$) 두 가지뿐이어서
@@ -575,7 +602,15 @@ $$
 \langle x\rangle(t)=\langle x\rangle_0\cos\omega t+\frac{\langle p\rangle_0}{m\omega}\sin\omega t
 $$
 
-이므로 **조화 진동자에서는 어떤 파동 묶음이든 중심이 정확히 고전 궤도를 따른다.** 「파동 함수와 슈뢰딩거 방정식」의 에렌페스트 정리에서 힘이 $x$ 의 1차 함수일 때만 그렇다고 했던 바로 그 경우이다. 분산도 $\sigma_x^2(t)=\langle\hat x(t)^2\rangle-\langle x\rangle^2$ 에 위 식을 넣으면 $\cos^2$, $\sin^2$, $\sin2\omega t$ 의 조합으로 주기 $\pi/\omega$ 마다 되돌아온다. 자유 입자처럼 끝없이 퍼지는 일은 없다. 모든 $E_n$ 이 $\tfrac12\hbar\omega$ 에 $\hbar\omega$ 의 정수배를 더한 값이어서, 주기 $2\pi/\omega$ 가 지나면 어떤 상태든 전체 위상 $e^{-i\pi}$ 만 빼고 처음으로 돌아온다.
+이므로 **조화 진동자에서는 어떤 파동 묶음이든 중심이 정확히 고전 궤도를 따른다.** 「파동 함수와 슈뢰딩거 방정식」의 에렌페스트 정리에서 힘이 $x$ 의 1차 함수일 때만 그렇다고 했던 바로 그 경우이다. 분산은 $\sigma_x^2(t)=\langle\hat x(t)^2\rangle-\langle x\rangle^2$ 에 위 식을 넣어 얻고, 상태 전체는 모든 $E_n$ 이 $\tfrac12\hbar\omega$ 에 $\hbar\omega$ 의 정수배를 더한 값이라는 데서 따라온다. 어떤 상태에서 출발하든 셋 다 되돌아온다.
+
+| 무엇 | 시간에 따른 변화 | 이 시간마다 되돌아온다 |
+|---|---|---|
+| 중심 $\langle x\rangle(t)$ | $\cos\omega t$, $\sin\omega t$ 의 조합(고전 궤도) | $2\pi/\omega$ |
+| 분산 $\sigma_x^2(t)$ | $\cos^2\omega t$, $\sin^2\omega t$, $\sin2\omega t$ 의 조합 | $\pi/\omega$ |
+| 상태 $\lvert\Psi(t)\rangle$ | 한 주기 뒤 전체 위상 $e^{-i\pi}$ 만 빼고 처음과 같다 | $2\pi/\omega$ |
+
+그래서 자유 입자처럼 끝없이 퍼지는 일은 없다.
 
 #### 예제 5 — 두 수 상태의 중첩
 
@@ -649,7 +684,14 @@ $$
 \end{aligned}
 $$
 
-따라서 $\sigma_x=x_0/\sqrt2$, 같은 계산으로 $\sigma_p=\hbar/(\sqrt2x_0)$, 곧 $\sigma_x\sigma_p=\hbar/2$ 이다. 결맞는 상태는 **바닥 상태와 똑같은 폭을 가진 채 중심만 $(\langle x\rangle,\langle p\rangle)$ 로 옮겨 놓은 최소 불확정성 상태**이다.
+따라서 $\sigma_x=x_0/\sqrt2$, 같은 계산으로 $\sigma_p=\hbar/(\sqrt2x_0)$, 곧 $\sigma_x\sigma_p=\hbar/2$ 이다. 결맞는 상태는 **바닥 상태와 똑같은 폭을 가진 채 중심만 $(\langle x\rangle,\langle p\rangle)$ 로 옮겨 놓은 최소 불확정성 상태**이다. 수 상태와 나란히 놓으면 차이가 드러난다.
+
+| 견줄 것 | 수 상태 $\lvert n\rangle$ | 결맞는 상태 $\lvert\alpha\rangle$ |
+|---|---|---|
+| 무엇의 고유 상태인가 | $\hat N$ (고유값 $0,1,2,\dots$) | $\hat{a}$ (고유값은 어떤 복소수든) |
+| 에너지 | $(n+\tfrac12)\hbar\omega$ 하나로 정해진다 | 평균 $(\lvert\alpha\rvert^2+\tfrac12)\hbar\omega$, 퍼짐 $\hbar\omega\lvert\alpha\rvert$ |
+| 중심 $\langle x\rangle$ | 0 | $\sqrt2\,x_0\,\mathrm{Re}\,\alpha$ |
+| $\sigma_x\sigma_p$ | $(n+\tfrac12)\hbar$ | $\hbar/2$ |
 
 > [!TIP]
 > 💡 **요령** — 결맞는 상태끼리는 직교하지 않는다. 위의 전개로 계산하면 $\lvert\langle\beta\vert\alpha\rangle\rvert^2=e^{-\lvert\alpha-\beta\rvert^2}$ 이다. 위상 공간에서 두 원판이 겹치는 정도라고 읽으면 된다. 중심이 $\lvert\alpha-\beta\rvert\gg1$ 만큼 떨어지면 사실상 직교한다.
@@ -792,6 +834,8 @@ $$
 
 (2차원은 칸막이 하나). 3차원에서 $N=0,1,2,3,4$ 에 대해 $1,3,6,10,15$ 이다.
 
+<!-- fig:qmech-4-balls-bars -->
+
 이 축퇴는 구대칭만으로 설명되는 것보다 크다. 같은 $N$ 의 상태를 각운동량으로 다시 분류하면 $l=N,N-2,\dots$ (1 또는 0까지)가 함께 들어 있다. 예컨대 $N=2$ 의 6개는 $l=2$ (5개)와 $l=0$ (1개)이다. 이 분류는 「각운동량」과 「3차원 문제와 수소 원자」에서 다시 만난다.
 
 **비등방 진동자** $\omega_x\ne\omega_y$ 이면 $E=(n_x+\tfrac12)\hbar\omega_x+(n_y+\tfrac12)\hbar\omega_y$ 로 축퇴가 대개 풀린다. 진동수 비가 유리수일 때만 서로 다른 $(n_x,n_y)$ 가 우연히 같은 에너지를 가진다. 고전역학 「진동」에서 진동수 비가 유리수일 때만 리사주 도형이 닫혔던 것과 짝을 이루는 사실이다.
@@ -924,7 +968,12 @@ $$
 \sum_{n=0}^{\infty}(n+1)(p_n-p_{n+1})=\sum_{n=0}^{\infty}p_n=1
 $$
 
-로 **온도와 무관하다**. 들뜬 분자가 늘어 기본음이 약해지는 만큼, $\sqrt{n+1}$ 덕분에 강한 뜨거운 띠가 정확히 메운다. 이 결론은 행렬 원소가 정확히 $\propto n+1$ 이고(조화 퍼텐셜, 쌍극자의 1차 항만) 모든 전이가 한 진동수에 모이는 조화 근사에서만 정확하다. 실제 분자에서는 비조화성 때문에 뜨거운 띠가 기본음보다 조금 낮은 파수로 갈라져 나오고, 행렬 원소도 $n+1$ 에서 조금 벗어난다.
+로 **온도와 무관하다**. 들뜬 분자가 늘어 기본음이 약해지는 만큼, $\sqrt{n+1}$ 덕분에 강한 뜨거운 띠가 정확히 메운다. 이 결론은 조화 근사에서만 정확하다. 비조화성이 있는 실제 분자와 견주면 이렇다.
+
+| 견줄 것 | 조화 근사(조화 퍼텐셜, 쌍극자의 1차 항만) | 실제 분자(비조화성) |
+|---|---|---|
+| 전이 쌍극자 제곱 | 정확히 $n+1$ 에 비례한다 | $n+1$ 에서 조금 벗어난다 |
+| 뜨거운 띠의 자리 | 모든 전이가 한 진동수에 모인다 | 기본음보다 조금 낮은 파수로 갈라져 나온다 |
 
 #### 배음과 비조화 항 — 예고
 
@@ -979,7 +1028,16 @@ $$
 \hat H=\sum_k\hbar\omega_k\left(\hat{a}_k^\dagger\hat{a}_k+\tfrac12\right),\qquad \lvert n_1,n_2,\dots\rangle
 $$
 
-이다. 상태는 '각 방식이 몇 번째 계단에 있는가'로 정해진다. 이제 말을 바꾸어, 방식 $k$ 가 $n_k$ 번째 계단에 있는 것을 **에너지 $\hbar\omega_k$ 인 알갱이가 $n_k$ 개 있다**고 읽는다. 이 알갱이가 **포논**(phonon)이다. $\hat{a}_k^\dagger$ 는 포논 하나를 만들고 $\hat{a}_k$ 는 하나를 없앤다. 그래서 생성·소멸 연산자라 부른다. 같은 방식에 포논이 몇 개든 들어갈 수 있으므로 포논은 보손이다(「동일 입자」). 결정 속 열은 포논의 기체이고, 낮은 온도에서 고체의 열용량이 줄어드는 것은 $\hbar\omega_k\gg k_\mathrm{B}T$ 인 방식에 포논이 생기지 못하기 때문이다(열·통계물리학, 고체물리학에서 본격적으로 다룬다).
+이다. 상태는 '각 방식이 몇 번째 계단에 있는가'로 정해진다. 이제 말을 바꾸어, 방식 $k$ 가 $n_k$ 번째 계단에 있는 것을 **에너지 $\hbar\omega_k$ 인 알갱이가 $n_k$ 개 있다**고 읽는다. 이 알갱이가 **포논**(phonon)이다. 같은 기호를 두 가지 말로 읽으면 이렇다.
+
+| 기호 | 진동자의 말 | 포논의 말 |
+|---|---|---|
+| $n_k$ | 방식 $k$ 가 있는 계단의 번호 | 방식 $k$ 에 든 포논의 수 |
+| $\hbar\omega_k$ | 계단 한 칸의 높이 | 포논 하나의 에너지 |
+| $\hat{a}_k^\dagger$ | 한 칸 올린다 | 포논 하나를 만든다(생성 연산자) |
+| $\hat{a}_k$ | 한 칸 내린다 | 포논 하나를 없앤다(소멸 연산자) |
+
+같은 방식에 포논이 몇 개든 들어갈 수 있으므로 포논은 보손이다(「동일 입자」). 결정 속 열은 포논의 기체이고, 낮은 온도에서 고체의 열용량이 줄어드는 것은 $\hbar\omega_k\gg k_\mathrm{B}T$ 인 방식에 포논이 생기지 못하기 때문이다(열·통계물리학, 고체물리학에서 본격적으로 다룬다).
 
 #### 전자기장도 진동자이다
 

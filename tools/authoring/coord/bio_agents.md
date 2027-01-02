@@ -1314,3 +1314,5 @@ evol-2 집필자가 "`MAJOR_GUIDE` 는 '적응도'인데 genet-7(22회)·ubio-8(
 - 남은 단원 238개. 고른 기준은 3차와 같음(글자 수 ÷ (표+그림+흐름도)가 큰 순, 이미 한 48개 빼고, 1570줄 이하). 순위 `scratchpad/ux/density3.json`. 이번 24개는 모두 물리 전공.
 - 9차: emag-6, tstat-5, qmech-7, qmech-2, qmech-8, qmech-4 · 10차: tstat-8, emag-8, qmech-1, solid-8, optics-6, cmech-3 · 11차: cmech-4, emag-1, qmech-6, optics-5, tstat-6, solid-1 · 12차: cmech-2, nucl-4, tstat-7, optics-4, optics-3, solid-4
 - supp_common.md 에 지적 ⑬~⑯ 과 인라인 수식 빈칸 규칙을 보탬.
+- 4차 작업의 보충 전 기준 커밋: 88a881e9 (지침 두 파일의 기준을 c15c3d17 에서 바꿈).
+- 9차 묶음: 여섯 단원 보충 끝(qmech-4 표 7·그림 2, tstat-5 표 9·그림 3, qmech-8 표 7·그림 3, qmech-7 표 7·그림 3, qmech-2 표 6·그림 4, emag-6 표 7·그림 4) → 검수. qmech-4 검수 끝(중대 0; ⑩ 「행렬 원소가 ∝ n+1」은 원래 글이 부정확했고 표의 「전이 쌍극자 제곱」이 옳음). 10차 묶음 시작: tstat-8.

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 284" class="fig-small" role="img" aria-labelledby="t-qmech-4-balls-bars d-qmech-4-balls-bars">
+  <title id="t-qmech-4-balls-bars">그림 양자역학 4-9 축퇴도를 세는 공과 칸막이</title>
+  <desc id="d-qmech-4-balls-bars">N = 2 일 때 공 2개와 칸막이 2개를 네 자리에 늘어놓는 방법은 6가지이고, 칸마다 든 공의 수가 (nₓ, n_y, n_z) 이다.</desc>
+  <style>
+    .q4bb-sink{fill:none;stroke:var(--fig-ink)}
+    .q4bb-fink{fill:var(--fig-ink);stroke:none}
+    .q4bb-tink{fill:var(--fig-ink)}
+    .q4bb-smuted{fill:none;stroke:var(--fig-muted)}
+    .q4bb-fmuted{fill:var(--fig-muted);stroke:none}
+    .q4bb-tmuted{fill:var(--fig-muted)}
+    .q4bb-sline{fill:none;stroke:var(--fig-line)}
+    .q4bb-fline{fill:var(--fig-line);stroke:none}
+    .q4bb-tline{fill:var(--fig-line)}
+    .q4bb-sblue{fill:none;stroke:var(--fig-blue)}
+    .q4bb-fblue{fill:var(--fig-blue);stroke:none}
+    .q4bb-tblue{fill:var(--fig-blue)}
+    .q4bb-sred{fill:none;stroke:var(--fig-red)}
+    .q4bb-fred{fill:var(--fig-red);stroke:none}
+    .q4bb-tred{fill:var(--fig-red)}
+    .q4bb-sgreen{fill:none;stroke:var(--fig-green)}
+    .q4bb-fgreen{fill:var(--fig-green);stroke:none}
+    .q4bb-tgreen{fill:var(--fig-green)}
+    .q4bb-samber{fill:none;stroke:var(--fig-amber)}
+    .q4bb-famber{fill:var(--fig-amber);stroke:none}
+    .q4bb-tamber{fill:var(--fig-amber)}
+    .q4bb-sviolet{fill:none;stroke:var(--fig-violet)}
+    .q4bb-fviolet{fill:var(--fig-violet);stroke:none}
+    .q4bb-tviolet{fill:var(--fig-violet)}
+    .q4bb-steal{fill:none;stroke:var(--fig-teal)}
+    .q4bb-fteal{fill:var(--fig-teal);stroke:none}
+    .q4bb-tteal{fill:var(--fig-teal)}
+    .q4bb-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .q4bb-panel{fill:var(--fig-panel);stroke:var(--fig-line)}
+    .q4bb-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .q4bb-b{font-weight:600}
+  </style>
+  <text x="240.0" y="28.0" class="q4bb-tink q4bb-b" style="font-size:15px" text-anchor="middle"><tspan style="font-style:italic">N</tspan> = 2: 공 2개를 칸막이 2개로 나누기</text>
+  <circle cx="110" cy="51" r="7" class="q4bb-fblue"/>
+  <text x="123.0" y="56.0" class="q4bb-tblue" style="font-size:14px" text-anchor="start">첫째 칸 <tspan style="font-style:italic">n</tspan><tspan dy="4" style="font-size:11px">x</tspan><tspan dy="-4">​</tspan></text>
+  <circle cx="240" cy="51" r="7" class="q4bb-fgreen"/>
+  <text x="253.0" y="56.0" class="q4bb-tgreen" style="font-size:14px" text-anchor="start">둘째 칸 <tspan style="font-style:italic">n</tspan><tspan dy="4" style="font-size:11px">y</tspan><tspan dy="-4">​</tspan></text>
+  <circle cx="370" cy="51" r="7" class="q4bb-famber"/>
+  <text x="383.0" y="56.0" class="q4bb-tamber" style="font-size:14px" text-anchor="start">셋째 칸 <tspan style="font-style:italic">n</tspan><tspan dy="4" style="font-size:11px">z</tspan><tspan dy="-4">​</tspan></text>
+  <rect x="24" y="78" width="128" height="40" rx="6" class="q4bb-panel" style="stroke-width:1.2"/>
+  <circle cx="43" cy="98" r="9" class="q4bb-fblue"/>
+  <circle cx="73" cy="98" r="9" class="q4bb-fblue"/>
+  <line x1="103" y1="84" x2="103" y2="112" class="q4bb-sink" style="stroke-width:3.2"/>
+  <line x1="133" y1="84" x2="133" y2="112" class="q4bb-sink" style="stroke-width:3.2"/>
+  <text x="162.0" y="103.0" class="q4bb-tink" style="font-size:15px" text-anchor="start">|2, 0, 0⟩</text>
+  <rect x="24" y="134" width="128" height="40" rx="6" class="q4bb-panel" style="stroke-width:1.2"/>
+  <circle cx="43" cy="154" r="9" class="q4bb-fblue"/>
+  <line x1="73" y1="140" x2="73" y2="168" class="q4bb-sink" style="stroke-width:3.2"/>
+  <circle cx="103" cy="154" r="9" class="q4bb-fgreen"/>
+  <line x1="133" y1="140" x2="133" y2="168" class="q4bb-sink" style="stroke-width:3.2"/>
+  <text x="162.0" y="159.0" class="q4bb-tink" style="font-size:15px" text-anchor="start">|1, 1, 0⟩</text>
+  <rect x="24" y="190" width="128" height="40" rx="6" class="q4bb-panel" style="stroke-width:1.2"/>
+  <circle cx="43" cy="210" r="9" class="q4bb-fblue"/>
+  <line x1="73" y1="196" x2="73" y2="224" class="q4bb-sink" style="stroke-width:3.2"/>
+  <line x1="103" y1="196" x2="103" y2="224" class="q4bb-sink" style="stroke-width:3.2"/>
+  <circle cx="133" cy="210" r="9" class="q4bb-famber"/>
+  <text x="162.0" y="215.0" class="q4bb-tink" style="font-size:15px" text-anchor="start">|1, 0, 1⟩</text>
+  <rect x="250" y="78" width="128" height="40" rx="6" class="q4bb-panel" style="stroke-width:1.2"/>
+  <line x1="269" y1="84" x2="269" y2="112" class="q4bb-sink" style="stroke-width:3.2"/>
+  <circle cx="299" cy="98" r="9" class="q4bb-fgreen"/>
+  <circle cx="329" cy="98" r="9" class="q4bb-fgreen"/>
+  <line x1="359" y1="84" x2="359" y2="112" class="q4bb-sink" style="stroke-width:3.2"/>
+  <text x="388.0" y="103.0" class="q4bb-tink" style="font-size:15px" text-anchor="start">|0, 2, 0⟩</text>
+  <rect x="250" y="134" width="128" height="40" rx="6" class="q4bb-panel" style="stroke-width:1.2"/>
+  <line x1="269" y1="140" x2="269" y2="168" class="q4bb-sink" style="stroke-width:3.2"/>
+  <circle cx="299" cy="154" r="9" class="q4bb-fgreen"/>
+  <line x1="329" y1="140" x2="329" y2="168" class="q4bb-sink" style="stroke-width:3.2"/>
+  <circle cx="359" cy="154" r="9" class="q4bb-famber"/>
+  <text x="388.0" y="159.0" class="q4bb-tink" style="font-size:15px" text-anchor="start">|0, 1, 1⟩</text>
+  <rect x="250" y="190" width="128" height="40" rx="6" class="q4bb-panel" style="stroke-width:1.2"/>
+  <line x1="269" y1="196" x2="269" y2="224" class="q4bb-sink" style="stroke-width:3.2"/>
+  <line x1="299" y1="196" x2="299" y2="224" class="q4bb-sink" style="stroke-width:3.2"/>
+  <circle cx="329" cy="210" r="9" class="q4bb-famber"/>
+  <circle cx="359" cy="210" r="9" class="q4bb-famber"/>
+  <text x="388.0" y="215.0" class="q4bb-tink" style="font-size:15px" text-anchor="start">|0, 0, 2⟩</text>
+  <text x="240.0" y="268.0" class="q4bb-tink" style="font-size:14px" text-anchor="middle">네 자리 가운데 칸막이 자리 2개를 고르는 방법: 6가지</text>
+</svg>
