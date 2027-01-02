@@ -1293,3 +1293,4 @@ evol-2 집필자가 "`MAJOR_GUIDE` 는 '적응도'인데 genet-7(22회)·ubio-8(
 - 고른 기준: 글자 수 ÷ (표+그림+흐름도)가 큰 순, 물리 전공 7과목과 이미 한 24개 단원 빼고, 1570줄 이하. 중·고등 과정은 이미 촘촘해(1000~1300자당 1개) 뺌.
 - 5차: pchem-6, micro-7, pchem-3, umath-1, umath-6, pchem-1 · 6차: umath-9, aphys-5, atmos-5, mbio-4, umath-10, genet-6 · 7차: pchem-8, aphys-6, pphys-2, umath-3, pphys-1, ichem-8 · 8차: geophys-7, aphys-9, ichem-6, umath-4, aphys-8, geophys-4
 - supp_common.md 에 화학·생물·지구과학 안전 줄, 과목별 그림 지침 안내, 검수 지적 ⑧~⑫ 를 보탬.
+- 5차 묶음 보충 끝 → 검수 중: pchem-6(표 6+열 1·그림 3), micro-7(표 8·그림 3), pchem-3(표 8·그림 3), umath-1(표 6·그림 4), umath-6(표 7·그림 4), pchem-1(표 6·그림 4). 검수 뒤 볼 본문 의심: umath-1 「열팽창 10배·압축률 1만 배」·문제 18 (다) 함수가 앞 정답에 나옴, pchem-3 예제 2 의 −72.4/−72.5·학습 사다리 STEP 6 「인조 다이아몬드」·들어가기 어순, 기존 그림 이름표 겹침(micro-7-aggregate-oxygen, umath-1-q-gibbs-mixing, umath-6-transform-pairs·diffraction-ft).
