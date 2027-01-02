@@ -1420,3 +1420,4 @@ evol-2 집필자가 "`MAJOR_GUIDE` 는 '적응도'인데 genet-7(22회)·ubio-8(
 ### 28차 묶음 끝 · 4차 작업 다섯째 24개 끝 (2027-01-02)
 - 끝 점검: 전체 빌드 「단원 426개, 시뮬레이션 740개, 용어 5486개」 수식 오류 0; `$` 훑기 고칠 곳 0 홀수 0 기타 11(알려진 예외); 대학 전 단원 그림 5594 어긋남 0; 깨진 SVG 0; 휴대폰 390 폭 24단원 모두 가로 넘침 없음. done.json 168개.
 - 다음(여섯째 24개): 29차 ocean-3 ochem-9 ecol-4 ochem-7 aphys-10 astrop-1 / 30차 pphys-8 atmos-9 astrop-3 geochem-6 bchem-8 ocean-9 / 31차 devbio-4 ochem-8 achem-3 sgeo-4 geophys-2 ochem-4 / 32차 mbio-5 achem-8 genet-3 strat-7 micro-5 astrop-9.
+- 29차 묶음 보충 시작: ocean-3 ochem-9 ecol-4 ochem-7 aphys-10 astrop-1
