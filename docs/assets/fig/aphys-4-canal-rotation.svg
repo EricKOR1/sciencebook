@@ -1,20 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 420" class="fig-small" role="img" aria-labelledby="t-aphys-4-canal-rotation d-aphys-4-canal-rotation">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 444" class="fig-small" role="img" aria-labelledby="t-aphys-4-canal-rotation d-aphys-4-canal-rotation">
   <title id="t-aphys-4-canal-rotation">그림 동물생리학 4-11 일정한 속도로 도는 동안과 멈춘 뒤의 팽대정 신호</title>
   <desc id="d-aphys-4-canal-rotation">예제 11 (1) 의 조건에서 계산한 곡선. 위: 머리의 각속도는 도는 20 s 동안 일정하고 그 뒤 0 이다. 아래: 팽대정의 휨은 돌기 시작할 때 가장 컸다가 시간 상수 6 s 로 줄어 0 에 가까워지고, 멈추는 순간 반대쪽으로 크게 휘었다가 다시 제자리로 돌아온다. 각속도는 순간적으로 바뀐다고 놓았다.</desc>
   <style>.aphys-4-canal-rotation-t{font-size:15px;fill:var(--fig-ink)} .aphys-4-canal-rotation-s{font-size:14px;fill:var(--fig-muted)} .aphys-4-canal-rotation-b{font-size:15px;fill:var(--fig-ink);font-weight:600} .aphys-4-canal-rotation-h{font-size:16px;fill:var(--fig-ink);font-weight:700}</style>
   <line x1="114.4" y1="50.0" x2="114.4" y2="362.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
   <line x1="114.4" y1="362.0" x2="114.4" y2="367.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
   <text x="114.4" y="383.0" text-anchor="middle" class="aphys-4-canal-rotation-s">0</text>
-  <line x1="200.4" y1="50.0" x2="200.4" y2="362.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
   <line x1="200.4" y1="362.0" x2="200.4" y2="367.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
   <text x="200.4" y="383.0" text-anchor="middle" class="aphys-4-canal-rotation-s">10</text>
   <line x1="286.4" y1="50.0" x2="286.4" y2="362.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
   <line x1="286.4" y1="362.0" x2="286.4" y2="367.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
   <text x="286.4" y="383.0" text-anchor="middle" class="aphys-4-canal-rotation-s">20</text>
-  <line x1="372.4" y1="50.0" x2="372.4" y2="362.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
   <line x1="372.4" y1="362.0" x2="372.4" y2="367.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
   <text x="372.4" y="383.0" text-anchor="middle" class="aphys-4-canal-rotation-s">30</text>
-  <line x1="458.4" y1="50.0" x2="458.4" y2="362.0" style="fill:none;stroke:var(--fig-line);stroke-width:0.7"/>
   <line x1="458.4" y1="362.0" x2="458.4" y2="367.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1.2"/>
   <text x="458.4" y="383.0" text-anchor="middle" class="aphys-4-canal-rotation-s">40</text>
   <rect x="114.4" y="50.0" width="172.0" height="96.0" style="fill:var(--fig-soft-amber);stroke:none;stroke-width:1.2"/>
@@ -30,7 +27,8 @@
   <text x="66.0" y="272.0" text-anchor="end" class="aphys-4-canal-rotation-t">팽대정의</text>
   <text x="66.0" y="291.0" text-anchor="end" class="aphys-4-canal-rotation-t">휨</text>
   <text x="66.0" y="135.0" text-anchor="end" class="aphys-4-canal-rotation-s">0</text>
-  <text x="161.7" y="228.9" text-anchor="start" class="aphys-4-canal-rotation-s">시간 상수 6 s 로 줄어듦</text>
+  <text x="143.6" y="225.8" text-anchor="start" class="aphys-4-canal-rotation-s">시간 상수 6 s 로 줄어듦</text>
   <text x="333.7" y="330.7" text-anchor="start" class="aphys-4-canal-rotation-s" style="fill:var(--fig-red)">반대쪽으로 휨</text>
   <text x="269.2" y="408.0" text-anchor="middle" class="aphys-4-canal-rotation-t">돌기 시작한 뒤의 시간(s)</text>
+  <text x="240.0" y="434.0" text-anchor="middle" class="aphys-4-canal-rotation-s">각속도는 순간적으로 바뀐다고 놓고 계산한 모식 곡선</text>
 </svg>
