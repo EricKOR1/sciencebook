@@ -213,7 +213,7 @@ $$
 
 #### 짧은 적용 — 해밀턴 원리와 뉴턴 방정식
 
-위 식의 각 자리에 역학의 양을 다음과 같이 넣는다.
+오일러–라그랑주 방정식의 각 자리에 역학의 양을 다음과 같이 넣는다.
 
 | 자리 | 변분법 | 역학 |
 |---|---|---|
@@ -223,7 +223,7 @@ $$
 | 함수로 편미분 | $\partial F/\partial y$ | $\partial\mathcal{L}/\partial x = -U'(x)$ |
 | 도함수로 편미분 | $\partial F/\partial y'$ | $\partial\mathcal{L}/\partial\dot{x} = m\dot{x}$ |
 
-그러면 오일러–라그랑주 방정식은
+그러면 방정식은
 
 $$
 -U'(x) - \frac{d}{dt}(m\dot{x}) = 0 \quad\Longleftrightarrow\quad m\ddot{x} = -\frac{dU}{dx}
@@ -795,7 +795,7 @@ $$
 \text{또는}\quad I_{ij} &= \int\rho\,(r^2\delta_{ij} - x_ix_j)\,dV\end{aligned}}
 $$
 
-이다. 이것이 **관성 텐서(inertia tensor)** 이다. 대각 성분 $I_{11} = \sum m(y^2 + z^2)$은 익숙한 '$x$축에 대한 관성 모멘트'이고, 비대각 성분은 $I_{12} = -\sum mxy$이고, 부호를 뗀 $\sum mxy$를 **관성곱(product of inertia)** 이라 한다(비대각 성분은 관성곱의 음수). 회전 운동 에너지도 같은 항등식으로
+이다. 이것이 **관성 텐서(inertia tensor)** 이다. 대각 성분 $I_{11} = \sum m(y^2 + z^2)$은 익숙한 '$x$축에 대한 관성 모멘트'이다. 비대각 성분은 $I_{12} = -\sum mxy$처럼 **관성곱(product of inertia)** $\sum mxy$에 음의 부호를 붙인 것이다. 회전 운동 에너지도 같은 항등식으로
 
 $$
 \begin{aligned}K &= \tfrac12\sum_\alpha m_\alpha\lvert\boldsymbol{\omega}\times\mathbf{r}_\alpha\rvert^2 \\
@@ -937,14 +937,14 @@ $$
 
 **의미** 전류는 잘 흐르는 방향(층 방향) 쪽으로 끌려간다. 등방 물질의 '전류는 전기장 방향'이라는 직관은 전도도 텐서가 $\delta_{ij}$에 비례할 때만 맞다. 반도체 소자를 만들 때 웨이퍼의 결정 방위를 정해 자르는 까닭 가운데 하나가 이런 방향 의존성이다.
 
-⑦과 ⑧에서 만난 대칭 텐서를 모으면 이렇다.
+⑦과 ⑧에서 만난 대칭 텐서를 모으면 이렇다. $\sigma_{ij}$는 변형력과 전도도에, $\varepsilon_{ij}$는 변형과 유전율에 함께 쓰는 기호이므로 어느 텐서의 줄인지 보고 읽는다.
 
-| 텐서 | 식 | 나타내는 것 | 대칭인 까닭 |
+| 텐서 | 식 | 나타내는 것 | 대칭인 까닭(조건) |
 |---|---|---|---|
 | 관성 텐서 | $L_i = I_{ij}\omega_j$ | 각속도 → 각운동량 | 정의식이 $i$, $j$에 대칭 |
 | 변형력 텐서 | $t_i = \sigma_{ij}n_j$ | 면의 방향 → 견인력 | 작은 조각의 알짜 토크가 0 |
 | 변형 텐서 | $\varepsilon_{ij} = \tfrac12(\partial_ju_i + \partial_iu_j)$ | 늘어남과 찌그러짐 | 변위 기울기의 대칭 부분만 취함 |
-| 전도도·유전율 텐서 | $J_i = \sigma_{ij}E_j$, $D_i = \varepsilon_{ij}E_j$ | 전기장 → 전류 밀도, $\mathbf{D}$ | 자기장이 없을 때 대칭 |
+| 전도도·유전율 텐서 | $J_i = \sigma_{ij}E_j$, $D_i = \varepsilon_{ij}E_j$ | 전기장 → 전류 밀도, $\mathbf{D}$ | (조건) 자기장이 없을 때 대칭 |
 
 #### ✔ 바로 확인
 

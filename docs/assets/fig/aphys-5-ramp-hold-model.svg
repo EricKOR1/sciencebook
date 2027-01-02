@@ -9,7 +9,7 @@
   <text x="168" y="30" class="aphys-5-ramp-hold-model-t" text-anchor="middle">쉼</text>
   <text x="296" y="30" class="aphys-5-ramp-hold-model-t" text-anchor="middle">늘임</text>
   <text x="456" y="30" class="aphys-5-ramp-hold-model-t" text-anchor="middle">유지</text>
-  <text x="576" y="30" class="aphys-5-ramp-hold-model-t" text-anchor="middle">단축</text>
+  <text x="576" y="30" class="aphys-5-ramp-hold-model-t" text-anchor="middle">빠른 단축</text>
   <text x="656" y="30" class="aphys-5-ramp-hold-model-t" text-anchor="middle">쉼</text>
   <polyline points="120.0,116.0 216.0,116.0 376.0,56.0 536.0,56.0 616.0,116.0 696.0,116.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2.5;stroke-linejoin:round"/>
   <text x="20" y="82" class="aphys-5-ramp-hold-model-t" text-anchor="start">길이 변화</text>
@@ -32,4 +32,5 @@
   <text x="414" y="199.4" class="aphys-5-ramp-hold-model-t" text-anchor="start">k<tspan dy="4" style="font-size:12px">d</tspan><tspan dy="-4">·dL/dt</tspan></text>
   <text x="576" y="320" class="aphys-5-ramp-hold-model-s" text-anchor="middle" style="fill:var(--fig-red)">무부하 휴지</text>
   <text x="408" y="458" class="aphys-5-ramp-hold-model-s" text-anchor="middle">시간</text>
+  <text x="696" y="458" class="aphys-5-ramp-hold-model-s" text-anchor="end">감도와 속도는 보기로 고른 값</text>
 </svg>
