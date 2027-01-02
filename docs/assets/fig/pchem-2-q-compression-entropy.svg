@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" aria-labelledby="t-pchem-2-q-compression-entropy d-pchem-2-q-compression-entropy">
+  <title id="t-pchem-2-q-compression-entropy">그림 물리화학 2-14 단번에 누른 압축과 가역 압축의 엔트로피 장부(예제 11)</title>
+  <desc id="d-pchem-2-q-compression-entropy">이상 기체 1.00 mol을 298.15 K에서 1.00 bar에서 5.00 bar로 등온 압축할 때의 엔트로피 변화를 막대로 견준다. 계의 변화는 두 경우 모두 −13.38 J/K로 같다. 주위는 단번에 누르면 +33.26, 가역이면 +13.38 J/K이고, 우주의 변화는 각각 +19.88 J/K와 0이다.</desc>
+  <style>
+    .pc2q-compression-entropy-t{font-size:14px;fill:var(--fig-ink)}
+    .pc2q-compression-entropy-s{font-size:13px;fill:var(--fig-muted)}
+    .pc2q-compression-entropy-b{font-size:14px;fill:var(--fig-ink);font-weight:600}
+  </style>
+  <defs><marker id="pc2q-compression-entropy-ar-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 z" style="fill:var(--fig-red)"/></marker><marker id="pc2q-compression-entropy-ar-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 z" style="fill:var(--fig-blue)"/></marker><marker id="pc2q-compression-entropy-ar-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 z" style="fill:var(--fig-amber)"/></marker></defs>
+  <line x1="70" y1="350" x2="700" y2="350" style="stroke:var(--fig-line);stroke-width:1"/>
+  <text x="60" y="355" text-anchor="end" class="pc2q-compression-entropy-s">−20</text>
+  <line x1="70" y1="300" x2="700" y2="300" style="stroke:var(--fig-line);stroke-width:1"/>
+  <text x="60" y="305" text-anchor="end" class="pc2q-compression-entropy-s">−10</text>
+  <line x1="70" y1="250" x2="700" y2="250" style="stroke:var(--fig-line);stroke-width:1"/>
+  <text x="60" y="255" text-anchor="end" class="pc2q-compression-entropy-s">0</text>
+  <line x1="70" y1="200" x2="700" y2="200" style="stroke:var(--fig-line);stroke-width:1"/>
+  <text x="60" y="205" text-anchor="end" class="pc2q-compression-entropy-s">10</text>
+  <line x1="70" y1="150" x2="700" y2="150" style="stroke:var(--fig-line);stroke-width:1"/>
+  <text x="60" y="155" text-anchor="end" class="pc2q-compression-entropy-s">20</text>
+  <line x1="70" y1="100" x2="700" y2="100" style="stroke:var(--fig-line);stroke-width:1"/>
+  <text x="60" y="105" text-anchor="end" class="pc2q-compression-entropy-s">30</text>
+  <line x1="70" y1="50" x2="700" y2="50" style="stroke:var(--fig-line);stroke-width:1"/>
+  <text x="60" y="55" text-anchor="end" class="pc2q-compression-entropy-s">40</text>
+  <text x="70" y="30" text-anchor="start" class="pc2q-compression-entropy-s">Δ<tspan style="font-style:italic">S</tspan> (J/K)</text>
+  <text x="230" y="30" text-anchor="middle" class="pc2q-compression-entropy-b">(가) 외부 압력 5.00 bar로 단번에</text>
+  <rect x="105" y="250" width="60" height="66.9" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.5"/>
+  <text x="135" y="335.9" text-anchor="middle" class="pc2q-compression-entropy-b">−13.38</text>
+  <text x="135" y="242" text-anchor="middle" class="pc2q-compression-entropy-t">계</text>
+  <rect x="195" y="83.7" width="60" height="166.3" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.5"/>
+  <text x="225" y="75.7" text-anchor="middle" class="pc2q-compression-entropy-b">+33.26</text>
+  <text x="225" y="269" text-anchor="middle" class="pc2q-compression-entropy-t">주위</text>
+  <rect x="285" y="150.6" width="60" height="99.4" style="fill:var(--fig-soft-violet);stroke:var(--fig-violet);stroke-width:1.5"/>
+  <text x="315" y="142.6" text-anchor="middle" class="pc2q-compression-entropy-b">+19.88</text>
+  <text x="315" y="269" text-anchor="middle" class="pc2q-compression-entropy-t">우주</text>
+  <text x="550" y="30" text-anchor="middle" class="pc2q-compression-entropy-b">(나) 가역 압축</text>
+  <rect x="425" y="250" width="60" height="66.9" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.5"/>
+  <text x="455" y="335.9" text-anchor="middle" class="pc2q-compression-entropy-b">−13.38</text>
+  <text x="455" y="242" text-anchor="middle" class="pc2q-compression-entropy-t">계</text>
+  <rect x="515" y="183.1" width="60" height="66.9" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.5"/>
+  <text x="545" y="175.1" text-anchor="middle" class="pc2q-compression-entropy-b">+13.38</text>
+  <text x="545" y="269" text-anchor="middle" class="pc2q-compression-entropy-t">주위</text>
+  <text x="635" y="242" text-anchor="middle" class="pc2q-compression-entropy-b">0</text>
+  <text x="635" y="269" text-anchor="middle" class="pc2q-compression-entropy-t">우주</text>
+  <line x1="70" y1="250" x2="700" y2="250" style="stroke:var(--fig-ink);stroke-width:1.5"/>
+  <line x1="390" y1="44" x2="390" y2="350" style="stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:4 4"/>
+  <text x="390" y="372" text-anchor="middle" class="pc2q-compression-entropy-s">처음·나중 상태가 같아 계의 변화는 같고, 주위의 변화가 다르다</text>
+</svg>

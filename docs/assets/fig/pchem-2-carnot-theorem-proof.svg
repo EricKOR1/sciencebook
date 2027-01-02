@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 412" class="fig-small" role="img" aria-labelledby="t-pchem-2-carnot-theorem-proof d-pchem-2-carnot-theorem-proof">
+  <title id="t-pchem-2-carnot-theorem-proof">그림 물리화학 2-4 카르노 정리의 증명 — 기관 E와 거꾸로 돌린 가역 기관 R</title>
+  <desc id="d-pchem-2-carnot-theorem-proof">고온 열원과 저온 열원 사이에 기관 E와 거꾸로 돌린 가역 기관 R이 나란히 있다. E는 고온에서 qh를 받아 일 wE를 하고, 그 가운데 wR로 R을 거꾸로 돌린다. R은 고온 열원에 qh를 되돌려 준다. E가 더 효율이 크다고 가정하면 저온 열원에서 받은 알짜 열 wE − wR가 모두 바깥의 일이 되어 켈빈–플랑크 표현에 어긋난다.</desc>
+  <style>
+    .pc2carnot-theorem-proof-t{font-size:14px;fill:var(--fig-ink)}
+    .pc2carnot-theorem-proof-s{font-size:13px;fill:var(--fig-muted)}
+    .pc2carnot-theorem-proof-b{font-size:14px;fill:var(--fig-ink);font-weight:600}
+  </style>
+  <defs><marker id="pc2carnot-theorem-proof-ar-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 z" style="fill:var(--fig-red)"/></marker><marker id="pc2carnot-theorem-proof-ar-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 z" style="fill:var(--fig-blue)"/></marker><marker id="pc2carnot-theorem-proof-ar-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 z" style="fill:var(--fig-amber)"/></marker></defs>
+  <text x="240" y="22" text-anchor="middle" class="pc2carnot-theorem-proof-s">가정: E의 효율이 더 크다(<tspan style="font-style:italic">w</tspan><tspan baseline-shift="sub" style="font-size:10px">E</tspan><tspan dx="1.5">&#8203;</tspan> > <tspan style="font-style:italic">w</tspan><tspan baseline-shift="sub" style="font-size:10px">R</tspan><tspan dx="1.5">&#8203;</tspan>)</text>
+  <rect x="40" y="36" width="420" height="38" rx="6" style="fill:var(--fig-soft-red);stroke:var(--fig-red);stroke-width:1.5"/>
+  <text x="250" y="60" text-anchor="middle" class="pc2carnot-theorem-proof-b">고온 열원 <tspan style="font-style:italic">T</tspan><tspan baseline-shift="sub" style="font-size:10px">h</tspan><tspan dx="1.5">&#8203;</tspan></text>
+  <rect x="40" y="296" width="420" height="38" rx="6" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:1.5"/>
+  <text x="250" y="320" text-anchor="middle" class="pc2carnot-theorem-proof-b">저온 열원 <tspan style="font-style:italic">T</tspan><tspan baseline-shift="sub" style="font-size:10px">c</tspan><tspan dx="1.5">&#8203;</tspan></text>
+  <rect x="92" y="90" width="356" height="190" rx="10" style="fill:none;stroke:var(--fig-muted);stroke-width:1.4;stroke-dasharray:6 5"/>
+  <circle cx="175" cy="185" r="34" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:2"/>
+  <text x="175" y="183" text-anchor="middle" class="pc2carnot-theorem-proof-b">E</text>
+  <text x="175" y="200" text-anchor="middle" class="pc2carnot-theorem-proof-s">기관</text>
+  <circle cx="345" cy="185" r="34" style="fill:var(--fig-soft-teal);stroke:var(--fig-teal);stroke-width:2"/>
+  <text x="345" y="183" text-anchor="middle" class="pc2carnot-theorem-proof-b">R</text>
+  <text x="345" y="200" text-anchor="middle" class="pc2carnot-theorem-proof-s">거꾸로</text>
+  <line x1="175" y1="74" x2="175" y2="150" style="stroke:var(--fig-red);stroke-width:3" marker-end="url(#pc2carnot-theorem-proof-ar-red)"/>
+  <text x="185" y="116" text-anchor="start" class="pc2carnot-theorem-proof-t"><tspan style="font-style:italic">q</tspan><tspan baseline-shift="sub" style="font-size:10px">h</tspan><tspan dx="1.5">&#8203;</tspan></text>
+  <line x1="175" y1="220" x2="175" y2="294" style="stroke:var(--fig-blue);stroke-width:3" marker-end="url(#pc2carnot-theorem-proof-ar-blue)"/>
+  <text x="185" y="262" text-anchor="start" class="pc2carnot-theorem-proof-t"><tspan style="font-style:italic">q</tspan><tspan baseline-shift="sub" style="font-size:10px">h</tspan><tspan dx="1.5">&#8203;</tspan> − <tspan style="font-style:italic">w</tspan><tspan baseline-shift="sub" style="font-size:10px">E</tspan><tspan dx="1.5">&#8203;</tspan></text>
+  <line x1="345" y1="296" x2="345" y2="222" style="stroke:var(--fig-blue);stroke-width:3" marker-end="url(#pc2carnot-theorem-proof-ar-blue)"/>
+  <text x="355" y="262" text-anchor="start" class="pc2carnot-theorem-proof-t"><tspan style="font-style:italic">q</tspan><tspan baseline-shift="sub" style="font-size:10px">h</tspan><tspan dx="1.5">&#8203;</tspan> − <tspan style="font-style:italic">w</tspan><tspan baseline-shift="sub" style="font-size:10px">R</tspan><tspan dx="1.5">&#8203;</tspan></text>
+  <line x1="345" y1="151" x2="345" y2="76" style="stroke:var(--fig-red);stroke-width:3" marker-end="url(#pc2carnot-theorem-proof-ar-red)"/>
+  <text x="355" y="116" text-anchor="start" class="pc2carnot-theorem-proof-t"><tspan style="font-style:italic">q</tspan><tspan baseline-shift="sub" style="font-size:10px">h</tspan><tspan dx="1.5">&#8203;</tspan></text>
+  <line x1="210" y1="185" x2="309" y2="185" style="stroke:var(--fig-amber);stroke-width:3" marker-end="url(#pc2carnot-theorem-proof-ar-amber)"/>
+  <text x="258" y="168" text-anchor="middle" class="pc2carnot-theorem-proof-t">일 <tspan style="font-style:italic">w</tspan><tspan baseline-shift="sub" style="font-size:10px">R</tspan><tspan dx="1.5">&#8203;</tspan></text>
+  <line x1="140" y1="185" x2="20" y2="185" style="stroke:var(--fig-amber);stroke-width:3" marker-end="url(#pc2carnot-theorem-proof-ar-amber)"/>
+  <text x="50" y="168" text-anchor="middle" class="pc2carnot-theorem-proof-t">일</text>
+  <text x="50" y="210" text-anchor="middle" class="pc2carnot-theorem-proof-t"><tspan style="font-style:italic">w</tspan><tspan baseline-shift="sub" style="font-size:10px">E</tspan><tspan dx="1.5">&#8203;</tspan> − <tspan style="font-style:italic">w</tspan><tspan baseline-shift="sub" style="font-size:10px">R</tspan><tspan dx="1.5">&#8203;</tspan></text>
+  <text x="240" y="362" text-anchor="middle" class="pc2carnot-theorem-proof-b">합치면: 고온 열원은 그대로, 저온에서 받은 <tspan style="font-style:italic">w</tspan><tspan baseline-shift="sub" style="font-size:10px">E</tspan><tspan dx="1.5">&#8203;</tspan> − <tspan style="font-style:italic">w</tspan><tspan baseline-shift="sub" style="font-size:10px">R</tspan><tspan dx="1.5">&#8203;</tspan>가 모두 일로</text>
+  <text x="240" y="386" text-anchor="middle" class="pc2carnot-theorem-proof-s">(켈빈–플랑크 표현 위반 → 가정이 틀렸다)</text>
+</svg>

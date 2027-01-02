@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t-cmech-1-lennard-jones-levels d-cmech-1-lennard-jones-levels">
-  <title id="t-cmech-1-lennard-jones-levels">그림 고전역학 1-0 레너드–존스 퍼텐셜과 포물선 근사</title>
+  <title id="t-cmech-1-lennard-jones-levels">그림 고전역학 1-11 레너드–존스 퍼텐셜과 포물선 근사</title>
   <desc id="d-cmech-1-lennard-jones-levels">가로축은 r/σ, 세로축은 에너지를 ε으로 나눈 값이다. 퍼텐셜은 r₀ = 1.122σ에서 깊이 1의 극소를 가지며 왼쪽은 가파른 벽, 오른쪽은 0으로 완만하게 다가간다. 초록 점선은 극소 둘레의 포물선 근사이다. 보기로 고른 에너지 −0.5ε에서는 전환점 1.027σ와 1.377σ 사이에 갇혀 오가고, 보기로 고른 에너지 0.3ε에서는 왼쪽 전환점만 있어 오른쪽으로 달아난다.</desc>
   <style>
     .cmech-1-lj-t{font-size:15px;fill:var(--fig-ink)}
@@ -54,9 +54,10 @@
   <circle cx="100.3" cy="121.8" r="4.5" style="fill:var(--fig-red);stroke:none"/>
   <line x1="146.0" y1="310.9" x2="146.0" y2="340.0" style="fill:none;stroke:var(--fig-muted);stroke-width:1;stroke-dasharray:3 3"/>
   <circle cx="146.0" cy="310.9" r="4.5" style="fill:var(--fig-ink);stroke:none"/>
+  <rect x="152.0" y="315.9" width="82" height="19" style="fill:var(--fig-paper);stroke:none"/>
   <text x="154.0" y="328.9" text-anchor="start" class="cmech-1-lj-t"><tspan style="font-style:italic">r</tspan><tspan dy="4" style="font-size:11px">0</tspan><tspan dy="-4"> = 1.122</tspan><tspan style="font-style:italic">σ</tspan></text>
-  <text x="104.3" y="243.2" text-anchor="end" class="cmech-1-lj-t" style="fill:var(--fig-blue)"><tspan style="font-style:italic">r</tspan><tspan dy="4" style="font-size:11px">1</tspan></text>
-  <text x="239.1" y="258.2" text-anchor="start" class="cmech-1-lj-t" style="fill:var(--fig-blue)"><tspan style="font-style:italic">r</tspan><tspan dy="4" style="font-size:11px">2</tspan></text>
+  <text x="123.3" y="227.2" text-anchor="start" class="cmech-1-lj-t" style="fill:var(--fig-blue)"><tspan style="font-style:italic">r</tspan><tspan dy="4" style="font-size:11px">1</tspan></text>
+  <text x="223.1" y="227.2" text-anchor="end" class="cmech-1-lj-t" style="fill:var(--fig-blue)"><tspan style="font-style:italic">r</tspan><tspan dy="4" style="font-size:11px">2</tspan></text>
   <line x1="500.0" y1="45.0" x2="528.0" y2="45.0" style="fill:none;stroke:var(--fig-ink);stroke-width:2.6"/>
   <text x="536.0" y="50.0" text-anchor="start" class="cmech-1-lj-t">퍼텐셜 <tspan style="font-style:italic">U</tspan>(<tspan style="font-style:italic">r</tspan>)</text>
   <line x1="500.0" y1="79.0" x2="528.0" y2="79.0" style="fill:none;stroke:var(--fig-green);stroke-width:2.6;stroke-dasharray:6 4"/>
