@@ -748,7 +748,7 @@ $$
 p_j \equiv \frac{\partial \mathcal{L}}{\partial\dot{q}_j}
 $$
 
-그러면 라그랑주 방정식은 $\dot{p}_j = \partial \mathcal{L}/\partial q_j$ 로, "일반화 운동량의 변화율 = 일반화 힘"이 된다. 만약 $\mathcal{L}$ 에 어떤 좌표 $q_k$ 가 **드러나게 들어 있지 않으면**(그 속도 $\dot{q}_k$ 는 들어 있어도 된다) 그 좌표를 **순환 좌표(cyclic coordinate)** 또는 무시할 수 있는 좌표라 하고
+그러면 라그랑주 방정식은 $\dot{p}_j = \partial \mathcal{L}/\partial q_j$ 로, "일반화 운동량의 변화율 = 넓은 뜻의 일반화 힘"이 된다(③의 $Q_j = -\partial U/\partial q_j$ 에 원심 항 같은 운동 에너지의 몫 $\partial T/\partial q_j$ 가 더해진 것이다). 만약 $\mathcal{L}$ 에 어떤 좌표 $q_k$ 가 **드러나게 들어 있지 않으면**(그 속도 $\dot{q}_k$ 는 들어 있어도 된다) 그 좌표를 **순환 좌표(cyclic coordinate)** 또는 무시할 수 있는 좌표라 하고
 
 $$
 \frac{\partial \mathcal{L}}{\partial q_k} = 0 \;\Longrightarrow\; p_k = \text{일정}
