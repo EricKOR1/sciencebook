@@ -38,8 +38,8 @@
   <text x="70.0" y="102.0" class="achem-5-standard-addition-plot-tk" text-anchor="end">240</text>
   <line x1="73.0" y1="30.0" x2="78.0" y2="30.0" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
   <text x="70.0" y="34.5" class="achem-5-standard-addition-plot-tk" text-anchor="end">320</text>
-  <text x="269.0" y="338.0" class="achem-5-standard-addition-plot-ax" text-anchor="middle">첨가한 표준 용액 Vs (mL)</text>
-  <text x="26.0" y="165.0" class="achem-5-standard-addition-plot-ax" text-anchor="middle" transform="rotate(-90 26.0 165.0)">(Vx + Vs)·10<tspan dy="-5" style="font-size:10.5px">ΔE/S</tspan><tspan dy="5"> (mL)</tspan></text>
+  <text x="269.0" y="338.0" class="achem-5-standard-addition-plot-ax" text-anchor="middle">첨가한 표준 용액 V<tspan dy="3" style="font-size:0.78em">s</tspan><tspan dy="-3">​</tspan> (mL)</text>
+  <text x="26.0" y="165.0" class="achem-5-standard-addition-plot-ax" text-anchor="middle" transform="rotate(-90 26.0 165.0)">(V<tspan dy="3" style="font-size:0.78em">x</tspan><tspan dy="-3">​</tspan> + V<tspan dy="3" style="font-size:0.78em">s</tspan><tspan dy="-3">​</tspan>)·10<tspan dy="-5" style="font-size:10.5px">ΔE/S</tspan><tspan dy="5"> (mL)</tspan></text>
   <line x1="187.1" y1="300.0" x2="187.1" y2="30.0" style="fill:none;stroke:var(--fig-ink);stroke-width:1"/>
   <path d="M132.6 300.0 L460.0 46.9" style="fill:none;stroke:var(--fig-blue);stroke-width:2.2;stroke-linejoin:round"/>
   <line x1="132.6" y1="300.0" x2="187.1" y2="257.8" style="fill:none;stroke:var(--fig-blue);stroke-width:2.2;stroke-dasharray:6 4"/>
@@ -51,7 +51,7 @@
   <circle cx="460.0" cy="46.9" r="5.0" style="fill:var(--fig-blue);stroke:var(--fig-panel);stroke-width:1.4"/>
   <circle cx="132.6" cy="300.0" r="5.5" style="fill:var(--fig-red);stroke:var(--fig-panel);stroke-width:1.4"/>
   <text x="83.5" y="238.0" class="achem-5-standard-addition-plot-red">가로축 절편</text>
-  <text x="83.5" y="256.0" class="achem-5-standard-addition-plot-red">Vs = −cxVx/cs</text>
-  <text x="193.0" y="274.7" class="achem-5-standard-addition-plot-s">시료 cx = 4.00×10⁻⁵ M (모의 자료)</text>
+  <text x="83.5" y="256.0" class="achem-5-standard-addition-plot-red">V<tspan dy="3" style="font-size:0.78em">s</tspan><tspan dy="-3">​</tspan> = −c<tspan dy="3" style="font-size:0.78em">x</tspan><tspan dy="-3">​</tspan>V<tspan dy="3" style="font-size:0.78em">x</tspan><tspan dy="-3">​</tspan> / c<tspan dy="3" style="font-size:0.78em">s</tspan><tspan dy="-3">​</tspan></text>
+  <text x="193.0" y="274.7" class="achem-5-standard-addition-plot-s">시료 c<tspan dy="3" style="font-size:0.78em">x</tspan><tspan dy="-3">​</tspan> = 4.00×10⁻⁵ M (모의 자료)</text>
   <text x="193.0" y="291.6" class="achem-5-standard-addition-plot-s">ΔE: 0, −17.5, −27.8, −35.0, −40.6, −45.1 mV</text>
 </svg>
