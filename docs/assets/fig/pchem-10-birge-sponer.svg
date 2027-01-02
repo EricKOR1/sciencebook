@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 372" class="fig-small" role="img" aria-labelledby="t-pchem-10-birge-sponer d-pchem-10-birge-sponer">
   <title id="t-pchem-10-birge-sponer">그림 물리화학 10-8 버지–스포너 외삽</title>
-  <desc id="d-pchem-10-birge-sponer">모스 퍼텐셜의 준위 간격 ΔG = ν̃_e − 2x_e·ν̃_e·(v + 1)을 v + 1에 대해 그렸다. 비조화 상수 x_e = 0.03은 보기로 고른 값이다. 폭이 1인 막대 하나의 넓이가 준위 간격 하나이고, 막대를 모두 더한 넓이가 D_0이다. 간격을 잇는 직선은 해리 한계에서 0이 된다. 실제 분자의 간격은 높은 v에서 직선보다 아래로 휘어(모식 곡선) 더 일찍 0이 되므로, 낮은 v의 점으로 그은 직선은 넓이를 크게 어림한다.</desc>
+  <desc id="d-pchem-10-birge-sponer">모스 퍼텐셜의 준위 간격 ΔG = ν̃_e − 2x_e·ν̃_e·(v + 1)을 ν̃_e로 나누어 v + 1에 대해 그렸다. 비조화 상수 x_e = 0.03은 보기로 고른 값이다. 폭이 1인 막대 하나의 넓이가 준위 간격 하나(÷ ν̃_e)이고, v + 1 = ½에서 시작하는 막대를 모두 더한 넓이가 D_0 ÷ ν̃_e이다. 간격을 잇는 직선은 해리 한계에서 0이 된다. 실제 분자의 간격은 높은 v에서 직선보다 아래로 휘어(모식 곡선) 더 일찍 0이 되므로, 낮은 v의 점으로 그은 직선은 넓이를 크게 어림한다.</desc>
   <style>.pchem-10-birge-sponer-lbl{font-size:14px;fill:var(--fig-ink)} .pchem-10-birge-sponer-mut{font-size:14px;fill:var(--fig-muted)} .pchem-10-birge-sponer-blue{font-size:14px;fill:var(--fig-blue)} .pchem-10-birge-sponer-red{font-size:14px;fill:var(--fig-red)} .pchem-10-birge-sponer-green{font-size:14px;fill:var(--fig-green)} .pchem-10-birge-sponer-violet{font-size:14px;fill:var(--fig-violet)} .pchem-10-birge-sponer-amber{font-size:14px;fill:var(--fig-amber)} .pchem-10-birge-sponer-tk{font-size:13px;fill:var(--fig-muted)} .pchem-10-birge-sponer-b{font-size:15px;font-weight:600;fill:var(--fig-ink)}</style>
   <rect x="72.5" y="62.4" width="21.0" height="225.6" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:0.8"/>
   <rect x="93.5" y="76.8" width="21.0" height="211.2" style="fill:var(--fig-soft-blue);stroke:var(--fig-blue);stroke-width:0.8"/>
@@ -44,8 +44,8 @@
   <line x1="190.1" y1="100.8" x2="152.3" y2="106.8" style="stroke:var(--fig-muted);stroke-width:1"/>
   <text x="280.4" y="153.6" text-anchor="start" class="pchem-10-birge-sponer-red">실제 분자(모식)</text>
   <line x1="290.9" y1="158.4" x2="269.9" y2="201.5" style="stroke:var(--fig-red);stroke-width:1"/>
-  <rect x="80.9" y="211.2" width="150.0" height="28.0" style="fill:var(--fig-paper);stroke:none;stroke-width:1"/>
-  <text x="155.9" y="228.2" text-anchor="middle" class="pchem-10-birge-sponer-blue">막대 넓이의 합 = <tspan style="font-style:italic">D</tspan><tspan baseline-shift="sub" style="font-size:10px">0</tspan></text>
+  <rect x="78.0" y="211.2" width="184.0" height="28.0" style="fill:var(--fig-paper);stroke:none;stroke-width:1"/>
+  <text x="170.0" y="228.2" text-anchor="middle" class="pchem-10-birge-sponer-blue">막대 넓이의 합 = <tspan style="font-style:italic">D</tspan><tspan baseline-shift="sub" style="font-size:10px">0</tspan> ÷ ν̃<tspan baseline-shift="sub" style="font-size:10px">e</tspan></text>
   <text x="251.0" y="330.0" text-anchor="middle" class="pchem-10-birge-sponer-lbl"><tspan style="font-style:italic">v</tspan> + 1</text>
   <text x="8.0" y="26.0" text-anchor="start" class="pchem-10-birge-sponer-lbl">준위 간격 Δ<tspan style="font-style:italic">G</tspan> ÷ ν̃<tspan baseline-shift="sub" style="font-size:10px">e</tspan></text>
   <text x="251.0" y="356.0" text-anchor="middle" class="pchem-10-birge-sponer-tk"><tspan style="font-style:italic">x</tspan><tspan baseline-shift="sub" style="font-size:10px">e</tspan> = 0.03은 보기로 고른 값이다.</text>
