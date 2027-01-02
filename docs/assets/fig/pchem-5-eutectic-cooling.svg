@@ -22,7 +22,7 @@
   <line x1="70.0" y1="234.8" x2="400.0" y2="234.8" style="stroke:var(--fig-ink);stroke-width:2;stroke-linecap:round"/>
   <circle cx="273.1" cy="234.8" r="5.5" style="fill:var(--fig-violet);stroke:none"/>
   <text x="285.1" y="254.8" text-anchor="start" class="pchem-5-eutectic-cooling-b" style="fill:var(--fig-violet)">E</text>
-  <text x="76.0" y="75.2" text-anchor="start" class="pchem-5-eutectic-cooling-t">T<tspan baseline-shift="sub" font-size="10">f,A</tspan></text>
+  <text x="64.0" y="85.2" text-anchor="end" class="pchem-5-eutectic-cooling-t">T<tspan baseline-shift="sub" font-size="10">f,A</tspan></text>
   <text x="394.0" y="162.8" text-anchor="end" class="pchem-5-eutectic-cooling-t">T<tspan baseline-shift="sub" font-size="10">f,B</tspan></text>
   <circle cx="70.0" cy="81.2" r="4.0" style="fill:var(--fig-blue);stroke:none"/>
   <circle cx="400.0" cy="170.8" r="4.0" style="fill:var(--fig-red);stroke:none"/>
@@ -31,7 +31,7 @@
   <text x="192.1" y="215.0" text-anchor="middle" class="pchem-5-eutectic-cooling-s" style="fill:var(--fig-blue)">+ 액체</text>
   <text x="353.8" y="211.8" text-anchor="middle" class="pchem-5-eutectic-cooling-s" style="fill:var(--fig-red)">고체 B</text>
   <text x="353.8" y="227.8" text-anchor="middle" class="pchem-5-eutectic-cooling-s" style="fill:var(--fig-red)">+ 액체</text>
-  <text x="235.0" y="296.3" text-anchor="middle" class="pchem-5-eutectic-cooling-b">고체 A + 고체 B</text>
+  <text x="204.5" y="296.3" text-anchor="middle" class="pchem-5-eutectic-cooling-b">고체 A + 고체 B</text>
   <text x="64.0" y="238.8" text-anchor="end" class="pchem-5-eutectic-cooling-t">T<tspan baseline-shift="sub" font-size="10">E</tspan></text>
   <line x1="78.0" y1="44.0" x2="78.0" y2="334.6" style="stroke:var(--fig-ink);stroke-width:1.6;stroke-linecap:round;stroke-dasharray:5 4"/>
   <polygon points="78.0,334.6 74.9,327.3 81.1,327.3" style="fill:var(--fig-ink);stroke:none"/>
@@ -55,11 +55,11 @@
   <line x1="400.0" y1="121.7" x2="694.0" y2="121.7" style="stroke:var(--fig-muted);stroke-width:0.9;stroke-linecap:round;stroke-dasharray:3 4"/>
   <line x1="400.0" y1="234.8" x2="694.0" y2="234.8" style="stroke:var(--fig-muted);stroke-width:0.9;stroke-linecap:round;stroke-dasharray:3 4"/>
   <text x="562.0" y="388.0" text-anchor="middle" class="pchem-5-eutectic-cooling-t">시간 →  (냉각 곡선)</text>
-  <rect x="521.0" y="103.7" width="29.9" height="18.0" rx="2" style="fill:var(--fig-panel);stroke:none"/>
-  <text x="524.0" y="115.7" text-anchor="start" class="pchem-5-eutectic-cooling-s" style="fill:var(--fig-teal)">꺾임</text>
-  <rect x="611.0" y="214.8" width="46.0" height="18.0" rx="2" style="fill:var(--fig-panel);stroke:none"/>
-  <text x="614.0" y="226.8" text-anchor="start" class="pchem-5-eutectic-cooling-s" style="fill:var(--fig-violet)">긴 정지</text>
-  <rect x="431.0" y="61.2" width="29.9" height="18.0" rx="2" style="fill:var(--fig-panel);stroke:none"/>
-  <text x="434.0" y="73.2" text-anchor="start" class="pchem-5-eutectic-cooling-s">정지</text>
+  <rect x="534.0" y="103.7" width="29.9" height="18.0" rx="2" style="fill:var(--fig-panel);stroke:none"/>
+  <text x="537.0" y="115.7" text-anchor="start" class="pchem-5-eutectic-cooling-s" style="fill:var(--fig-teal)">꺾임</text>
+  <rect x="640.0" y="214.8" width="46.0" height="18.0" rx="2" style="fill:var(--fig-panel);stroke:none"/>
+  <text x="643.0" y="226.8" text-anchor="start" class="pchem-5-eutectic-cooling-s" style="fill:var(--fig-violet)">긴 정지</text>
+  <rect x="438.0" y="61.2" width="29.9" height="18.0" rx="2" style="fill:var(--fig-panel);stroke:none"/>
+  <text x="441.0" y="73.2" text-anchor="start" class="pchem-5-eutectic-cooling-s">정지</text>
   <text x="360.0" y="410.0" text-anchor="middle" class="pchem-5-eutectic-cooling-s">모식도: 액상선은 이상 용해도 식으로 계산, 정지 시간은 공융으로 굳는 액체의 양(지렛대 규칙)에 비례하게 그렸다</text>
 </svg>
