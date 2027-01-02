@@ -867,16 +867,7 @@ AM 라디오의 동조 회로가 $L = 240\ \mu\mathrm{H}$ 인 코일과 가변 �
 
 #### 큰 진폭의 진자 — 정확한 주기
 
-진자의 운동 방정식 $\ddot{\theta} = -(g/L)\sin\theta$ 는 비선형이지만, 에너지 보존으로 주기를 정확히 구할 수 있다. 길은 네 걸음이다.
-
-| 걸음 | 하는 일 | 얻는 것 |
-|---|---|---|
-| 1 | 에너지 보존 식을 $\dot{\theta}$ 에 대해 푼다 | 각 $\theta$ 를 지날 때의 각속도 |
-| 2 | $dt = d\theta/\dot{\theta}$ 를 $0$ 에서 $\theta_0$ 까지 적분해 4배 한다 | 주기 $T$ 의 적분 꼴 |
-| 3 | $\sin(\theta/2) = k\sin\varphi$ 로 치환한다 | 완전 타원 적분 $K(k)$ |
-| 4 | $k^2$ 으로, 다시 $\theta_0$ 로 전개한다 | $T/T_0$ 의 급수 |
-
-$\theta_0$ 에서 놓았다면 $\frac12mL^2\dot{\theta}^2 = mgL(\cos\theta - \cos\theta_0)$ 이므로
+진자의 운동 방정식 $\ddot{\theta} = -(g/L)\sin\theta$ 는 비선형이지만, 에너지 보존으로 주기를 정확히 구할 수 있다. $\theta_0$ 에서 놓았다면 $\frac12mL^2\dot{\theta}^2 = mgL(\cos\theta - \cos\theta_0)$ 이므로
 
 $$
 \begin{aligned}
