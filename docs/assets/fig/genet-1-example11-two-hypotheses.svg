@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 414" role="img" aria-labelledby="t-genet-1-example11-two-hypotheses d-genet-1-example11-two-hypotheses">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 422" role="img" aria-labelledby="t-genet-1-example11-two-hypotheses d-genet-1-example11-two-hypotheses">
   <title id="t-genet-1-example11-two-hypotheses">그림 유전학 1-13 예제 11의 가계도에 두 가설의 유전자형을 적은 것</title>
   <desc id="d-genet-1-example11-two-hypotheses">예제 11의 가계도를 두 번 그려 가설마다 유전자형을 적었다. 우성이라면 형질을 나타내는 사람은 A/a, 나타내지 않는 사람은 모두 a/a 이다. 열성이라면 형질을 나타내는 사람은 a/a 이고, 나머지는 모두 A/a 이다. 이때 혼인으로 들어온 두 사람이 모두 보인자여야 하므로 1/50 이 두 번 곱해진다. 자녀 7명에서 나오는 1/2 들은 두 가설에서 같다.</desc>
   <text x="190.0" y="28.0" text-anchor="middle" style="font-size:15px;fill:var(--fig-blue);font-weight:700">우성이라면</text>
@@ -75,8 +75,16 @@
   <text x="528.0" y="160.0" text-anchor="start" style="font-size:14px;fill:var(--fig-amber);font-weight:700">1/50</text>
   <line x1="360.0" y1="20.0" x2="360.0" y2="372.0" style="fill:none;stroke:var(--fig-line);stroke-width:1"/>
   <text x="190.0" y="352.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:400">자녀 7명: 한 명마다 1/2</text>
-  <text x="190.0" y="374.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted);font-weight:400">들어온 사람은 형질이 없는 그대로</text>
+  <text x="190.0" y="374.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted);font-weight:400">들어온 사람은 모두 <tspan style="font-style:italic">a/a</tspan></text>
   <text x="550.0" y="352.0" text-anchor="middle" style="font-size:14px;fill:var(--fig-ink);font-weight:400">자녀 7명: 한 명마다 1/2</text>
   <text x="550.0" y="374.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-amber);font-weight:700">들어온 두 사람이 모두 보인자여야 함: 1/50 이 두 번</text>
-  <text x="360.0" y="400.0" text-anchor="middle" style="font-size:13px;fill:var(--fig-muted);font-weight:400">검은 도형: 형질을 나타내는 사람 · 흰 도형: 형질이 없는 사람 · 노란 고리: 혼인으로 들어온 보인자</text>
+  <rect x="92.0" y="394.0" width="16.0" height="16.0" rx="0" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1.8"/>
+  <circle cx="122.0" cy="402.0" r="8" style="fill:var(--fig-ink);stroke:var(--fig-ink);stroke-width:1.8"/>
+  <text x="138.0" y="407.0" text-anchor="start" style="font-size:13px;fill:var(--fig-ink);font-weight:400">형질을 나타내는 사람</text>
+  <rect x="286.0" y="394.0" width="16.0" height="16.0" rx="0" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.8"/>
+  <circle cx="316.0" cy="402.0" r="8" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.8"/>
+  <text x="332.0" y="407.0" text-anchor="start" style="font-size:13px;fill:var(--fig-ink);font-weight:400">형질이 없는 사람</text>
+  <circle cx="462.0" cy="402.0" r="12" style="fill:var(--fig-soft-amber);stroke:var(--fig-amber);stroke-width:1.6"/>
+  <circle cx="462.0" cy="402.0" r="8" style="fill:var(--fig-panel);stroke:var(--fig-ink);stroke-width:1.8"/>
+  <text x="482.0" y="407.0" text-anchor="start" style="font-size:13px;fill:var(--fig-ink);font-weight:400">혼인으로 들어온 보인자</text>
 </svg>
