@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 350" class="fig-small" role="img" aria-labelledby="t-emag-8-normal-incidence d-emag-8-normal-incidence">
+  <title id="t-emag-8-normal-incidence">그림 전자기학 8-5 수직 입사한 세 파동의 장 방향</title>
+  <desc id="d-emag-8-normal-incidence">경계 z = 0 에 수직으로 닿는 입사파, 반사파, 투과파의 E, H, k 방향. E 는 모두 +x 방향을 양으로 잡았다. 입사파와 투과파의 H 는 +y(종이에서 나옴), 반대로 나아가는 반사파의 H 는 −y(종이로 들어감) 방향이다.</desc>
+  <style>
+    .e8ni-t{font-size:15px;fill:var(--fig-ink)}
+    .e8ni-s{font-size:15px;fill:var(--fig-muted)}
+    .e8ni-b{font-size:15px;fill:var(--fig-ink);font-weight:700}
+    .e8ni-paper{fill:var(--fig-paper);stroke:none}
+    .e8ni-softblue{fill:var(--fig-soft-blue);stroke:none}
+    .e8ni-ink{stroke:var(--fig-ink);stroke-width:2.2;fill:none}
+    .e8ni-inkth{stroke:var(--fig-ink);stroke-width:1.2;fill:none}
+    .e8ni-fink{fill:var(--fig-ink);stroke:none}
+    .e8ni-blue{stroke:var(--fig-blue);stroke-width:2.2;fill:none}
+    .e8ni-blueth{stroke:var(--fig-blue);stroke-width:1.2;fill:none}
+    .e8ni-fblue{fill:var(--fig-blue);stroke:none}
+    .e8ni-tblue{font-size:15px;fill:var(--fig-blue)}
+    .e8ni-red{stroke:var(--fig-red);stroke-width:2.2;fill:none}
+    .e8ni-fred{fill:var(--fig-red);stroke:none}
+    .e8ni-tred{font-size:15px;fill:var(--fig-red)}
+  </style>
+  <rect x="10" y="34" width="230" height="262" class="e8ni-paper"/>
+  <rect x="240" y="34" width="230" height="262" class="e8ni-softblue"/>
+  <line x1="240.0" y1="34.0" x2="240.0" y2="296.0" class="e8ni-ink"/>
+  <text x="20.0" y="54.0" text-anchor="start" class="e8ni-t">매질 1 (<tspan font-style="italic">Z</tspan><tspan font-size="12" dy="4">1</tspan><tspan dy="-4">&#8203;</tspan>)</text>
+  <text x="460.0" y="54.0" text-anchor="end" class="e8ni-t">매질 2 (<tspan font-style="italic">Z</tspan><tspan font-size="12" dy="4">2</tspan><tspan dy="-4">&#8203;</tspan>)</text>
+  <text x="240.0" y="24.0" text-anchor="middle" class="e8ni-s"><tspan font-style="italic">z</tspan> = 0</text>
+  <line x1="45.0" y1="138.0" x2="158.0" y2="138.0" class="e8ni-ink"/>
+  <path d="M165.0 138.0 L156.0 142.2 L156.0 133.8 Z" class="e8ni-fink"/>
+  <text x="172.0" y="143.0" text-anchor="start" class="e8ni-t"><tspan font-weight="700">k</tspan><tspan font-size="12" dy="4">I</tspan><tspan dy="-4">&#8203;</tspan></text>
+  <line x1="90.0" y1="138.0" x2="90.0" y2="89.0" class="e8ni-red"/>
+  <path d="M90.0 82.0 L94.2 91.0 L85.8 91.0 Z" class="e8ni-fred"/>
+  <text x="99.0" y="92.0" text-anchor="start" class="e8ni-tred"><tspan font-weight="700">E</tspan><tspan font-size="12" dy="4">I</tspan><tspan dy="-4">&#8203;</tspan></text>
+  <circle cx="68.0" cy="158.0" r="8" class="e8ni-blueth"/>
+  <circle cx="68.0" cy="158.0" r="2.2" class="e8ni-fblue"/>
+  <text x="82.0" y="165.0" text-anchor="start" class="e8ni-tblue"><tspan font-weight="700">H</tspan><tspan font-size="12" dy="4">I</tspan><tspan dy="-4">&#8203;</tspan></text>
+  <text x="45.0" y="186.0" text-anchor="start" class="e8ni-s">입사파</text>
+  <line x1="175.0" y1="242.0" x2="62.0" y2="242.0" class="e8ni-ink"/>
+  <path d="M55.0 242.0 L64.0 237.8 L64.0 246.2 Z" class="e8ni-fink"/>
+  <text x="48.0" y="247.0" text-anchor="end" class="e8ni-t"><tspan font-weight="700">k</tspan><tspan font-size="12" dy="4">R</tspan><tspan dy="-4">&#8203;</tspan></text>
+  <line x1="130.0" y1="242.0" x2="130.0" y2="193.0" class="e8ni-red"/>
+  <path d="M130.0 186.0 L134.2 195.0 L125.8 195.0 Z" class="e8ni-fred"/>
+  <text x="139.0" y="196.0" text-anchor="start" class="e8ni-tred"><tspan font-weight="700">E</tspan><tspan font-size="12" dy="4">R</tspan><tspan dy="-4">&#8203;</tspan></text>
+  <circle cx="152.0" cy="262.0" r="8" class="e8ni-blueth"/>
+  <line x1="146.4" y1="256.4" x2="157.6" y2="267.6" class="e8ni-blueth"/>
+  <line x1="146.4" y1="267.6" x2="157.6" y2="256.4" class="e8ni-blueth"/>
+  <text x="166.0" y="269.0" text-anchor="start" class="e8ni-tblue"><tspan font-weight="700">H</tspan><tspan font-size="12" dy="4">R</tspan><tspan dy="-4">&#8203;</tspan></text>
+  <text x="125.0" y="290.0" text-anchor="middle" class="e8ni-s">반사파</text>
+  <line x1="275.0" y1="138.0" x2="388.0" y2="138.0" class="e8ni-ink"/>
+  <path d="M395.0 138.0 L386.0 142.2 L386.0 133.8 Z" class="e8ni-fink"/>
+  <text x="402.0" y="143.0" text-anchor="start" class="e8ni-t"><tspan font-weight="700">k</tspan><tspan font-size="12" dy="4">T</tspan><tspan dy="-4">&#8203;</tspan></text>
+  <line x1="320.0" y1="138.0" x2="320.0" y2="89.0" class="e8ni-red"/>
+  <path d="M320.0 82.0 L324.2 91.0 L315.8 91.0 Z" class="e8ni-fred"/>
+  <text x="329.0" y="92.0" text-anchor="start" class="e8ni-tred"><tspan font-weight="700">E</tspan><tspan font-size="12" dy="4">T</tspan><tspan dy="-4">&#8203;</tspan></text>
+  <circle cx="298.0" cy="158.0" r="8" class="e8ni-blueth"/>
+  <circle cx="298.0" cy="158.0" r="2.2" class="e8ni-fblue"/>
+  <text x="312.0" y="165.0" text-anchor="start" class="e8ni-tblue"><tspan font-weight="700">H</tspan><tspan font-size="12" dy="4">T</tspan><tspan dy="-4">&#8203;</tspan></text>
+  <text x="275.0" y="186.0" text-anchor="start" class="e8ni-s">투과파</text>
+  <line x1="330.0" y1="272.0" x2="371.0" y2="272.0" class="e8ni-inkth"/>
+  <path d="M378.0 272.0 L369.0 276.2 L369.0 267.8 Z" class="e8ni-fink"/>
+  <line x1="330.0" y1="272.0" x2="330.0" y2="231.0" class="e8ni-inkth"/>
+  <path d="M330.0 224.0 L334.2 233.0 L325.8 233.0 Z" class="e8ni-fink"/>
+  <circle cx="330.0" cy="272.0" r="6" class="e8ni-inkth"/>
+  <circle cx="330.0" cy="272.0" r="1.8" class="e8ni-fink"/>
+  <text x="384.0" y="277.0" text-anchor="start" class="e8ni-t"><tspan font-style="italic">z</tspan></text>
+  <text x="338.0" y="230.0" text-anchor="start" class="e8ni-t"><tspan font-style="italic">x</tspan></text>
+  <text x="318.0" y="278.0" text-anchor="end" class="e8ni-t"><tspan font-style="italic">y</tspan></text>
+  <text x="240.0" y="318.0" text-anchor="middle" class="e8ni-s">⊙ 종이에서 나옴(+<tspan font-style="italic">y</tspan>), ⊗ 종이로 들어감(−<tspan font-style="italic">y</tspan>)</text>
+  <text x="240.0" y="340.0" text-anchor="middle" class="e8ni-s">진폭을 양으로 잡은 방향이다. 길이는 크기와 무관하다.</text>
+</svg>
