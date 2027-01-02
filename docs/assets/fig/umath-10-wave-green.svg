@@ -65,13 +65,17 @@
   <line x1="670" y1="480" x2="570" y2="385" style="stroke:var(--fig-muted);stroke-width:1.6"/>
   <line x1="570" y1="385" x2="670" y2="290" style="stroke:var(--fig-blue);stroke-width:4"/>
   <line x1="570" y1="385" x2="470" y2="290" style="stroke:var(--fig-blue);stroke-width:4"/>
-  <text x="668" y="284" class="u10wg-s" text-anchor="end">x = ct</text>
-  <text x="472" y="284" class="u10wg-s">x = −ct</text>
-  <text x="570" y="309" class="u10wg-t u10wg-h" text-anchor="middle">1차원:</text>
-  <text x="570" y="327" class="u10wg-t u10wg-h" text-anchor="middle">원뿔 안 전체</text>
+  <text x="676" y="300" class="u10wg-s">x = ct</text>
+  <text x="464" y="300" class="u10wg-s" text-anchor="end">x = −ct</text>
+  <line x1="510" y1="341" x2="548" y2="328" style="stroke:var(--fig-ink);stroke-width:1.1"/>
+  <circle cx="548" cy="328" r="2.4" style="fill:var(--fig-ink);stroke:none"/>
+  <text x="505" y="337.8" class="u10wg-s u10wg-h" text-anchor="end" style="fill:var(--fig-ink)">1차원:</text>
+  <text x="505" y="353.8" class="u10wg-s u10wg-h" text-anchor="end" style="fill:var(--fig-ink)">원뿔 안 전체</text>
   <text x="634" y="337.8" class="u10wg-s u10wg-h" style="fill:var(--fig-blue)">3차원:</text>
   <text x="634" y="353.8" class="u10wg-s u10wg-h" style="fill:var(--fig-blue)">면 위에만</text>
-  <text x="570" y="442" class="u10wg-t u10wg-h" text-anchor="middle" style="fill:var(--fig-muted)">앞선 해(버림)</text>
+  <line x1="510" y1="433" x2="548" y2="446" style="stroke:var(--fig-muted);stroke-width:1.1"/>
+  <circle cx="548" cy="446" r="2.4" style="fill:var(--fig-muted);stroke:none"/>
+  <text x="505" y="437" class="u10wg-s u10wg-h" text-anchor="end" style="fill:var(--fig-muted)">앞선 해(버림)</text>
   <text x="570" y="508" class="u10wg-s" text-anchor="middle">위쪽 원뿔: 지연 해가 값을 갖는 곳</text>
   <line x1="380" y1="260" x2="380" y2="515" style="stroke:var(--fig-line);stroke-width:1;stroke-dasharray:3 4"/>
 </svg>
