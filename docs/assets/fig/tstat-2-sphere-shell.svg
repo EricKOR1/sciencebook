@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t-tstat-2-sphere-shell d-tstat-2-sphere-shell">
+  <title id="t-tstat-2-sphere-shell">그림 열·통계물리학 2-2 차원이 높을수록 부피는 표면 가까이에 몰린다</title>
+  <desc id="d-tstat-2-sphere-shell">가로축은 반지름의 비 r′/r(0.9부터 1까지), 세로축은 반지름 r′ 안쪽에 든 부피의 비율 (r′/r)^d이다. r′/r = 0.99에서 이 비율은 d = 3이면 0.970, d = 30이면 0.740, d = 300이면 0.049이다. d = 300에서는 바깥쪽 1 % 껍질에 부피의 약 95 %가 들어 있다. d = 30은 중간 모습을 보이려고 고른 보기이다.</desc>
+  <style>
+    .tstat-2-sphere-shell-sink{fill:none;stroke:var(--fig-ink)}
+    .tstat-2-sphere-shell-fink{fill:var(--fig-ink);stroke:none}
+    .tstat-2-sphere-shell-tink{fill:var(--fig-ink)}
+    .tstat-2-sphere-shell-smuted{fill:none;stroke:var(--fig-muted)}
+    .tstat-2-sphere-shell-fmuted{fill:var(--fig-muted);stroke:none}
+    .tstat-2-sphere-shell-tmuted{fill:var(--fig-muted)}
+    .tstat-2-sphere-shell-sline{fill:none;stroke:var(--fig-line)}
+    .tstat-2-sphere-shell-fline{fill:var(--fig-line);stroke:none}
+    .tstat-2-sphere-shell-tline{fill:var(--fig-line)}
+    .tstat-2-sphere-shell-sblue{fill:none;stroke:var(--fig-blue)}
+    .tstat-2-sphere-shell-fblue{fill:var(--fig-blue);stroke:none}
+    .tstat-2-sphere-shell-tblue{fill:var(--fig-blue)}
+    .tstat-2-sphere-shell-sred{fill:none;stroke:var(--fig-red)}
+    .tstat-2-sphere-shell-fred{fill:var(--fig-red);stroke:none}
+    .tstat-2-sphere-shell-tred{fill:var(--fig-red)}
+    .tstat-2-sphere-shell-sgreen{fill:none;stroke:var(--fig-green)}
+    .tstat-2-sphere-shell-fgreen{fill:var(--fig-green);stroke:none}
+    .tstat-2-sphere-shell-tgreen{fill:var(--fig-green)}
+    .tstat-2-sphere-shell-samber{fill:none;stroke:var(--fig-amber)}
+    .tstat-2-sphere-shell-famber{fill:var(--fig-amber);stroke:none}
+    .tstat-2-sphere-shell-tamber{fill:var(--fig-amber)}
+    .tstat-2-sphere-shell-sviolet{fill:none;stroke:var(--fig-violet)}
+    .tstat-2-sphere-shell-fviolet{fill:var(--fig-violet);stroke:none}
+    .tstat-2-sphere-shell-tviolet{fill:var(--fig-violet)}
+    .tstat-2-sphere-shell-steal{fill:none;stroke:var(--fig-teal)}
+    .tstat-2-sphere-shell-fteal{fill:var(--fig-teal);stroke:none}
+    .tstat-2-sphere-shell-tteal{fill:var(--fig-teal)}
+    .tstat-2-sphere-shell-saccent{fill:none;stroke:var(--fig-accent)}
+    .tstat-2-sphere-shell-faccent{fill:var(--fig-accent);stroke:none}
+    .tstat-2-sphere-shell-taccent{fill:var(--fig-accent)}
+    .tstat-2-sphere-shell-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .tstat-2-sphere-shell-fsred{fill:var(--fig-soft-red);stroke:none}
+    .tstat-2-sphere-shell-fsgreen{fill:var(--fig-soft-green);stroke:none}
+    .tstat-2-sphere-shell-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .tstat-2-sphere-shell-fsviolet{fill:var(--fig-soft-violet);stroke:none}
+    .tstat-2-sphere-shell-fsteal{fill:var(--fig-soft-teal);stroke:none}
+    .tstat-2-sphere-shell-fpaper{fill:var(--fig-paper)}
+    .tstat-2-sphere-shell-fpanel{fill:var(--fig-panel)}
+    .tstat-2-sphere-shell-halo{paint-order:stroke;stroke:var(--fig-paper);stroke-width:4px;stroke-linejoin:round}
+    .tstat-2-sphere-shell-it{font-style:italic}
+    .tstat-2-sphere-shell-b{font-weight:600}
+  </style>
+  <rect x="548.0" y="60.0" width="52.0" height="270.0" class="tstat-2-sphere-shell-fsamber"/>
+  <line x1="80.0" y1="330.0" x2="600.0" y2="330.0" class="tstat-2-sphere-shell-sink" style="stroke-width:1.3"/>
+  <line x1="80.0" y1="60.0" x2="80.0" y2="330.0" class="tstat-2-sphere-shell-sink" style="stroke-width:1.3"/>
+  <line x1="80.0" y1="330.0" x2="80.0" y2="335.0" class="tstat-2-sphere-shell-sink" style="stroke-width:1"/>
+  <text x="80.0" y="350.0" class="tstat-2-sphere-shell-tink" style="font-size:14px" text-anchor="middle"><tspan style="font-style:normal">0.9</tspan></text>
+  <line x1="184.0" y1="330.0" x2="184.0" y2="335.0" class="tstat-2-sphere-shell-sink" style="stroke-width:1"/>
+  <text x="184.0" y="350.0" class="tstat-2-sphere-shell-tink" style="font-size:14px" text-anchor="middle"><tspan style="font-style:normal">0.92</tspan></text>
+  <line x1="288.0" y1="330.0" x2="288.0" y2="335.0" class="tstat-2-sphere-shell-sink" style="stroke-width:1"/>
+  <text x="288.0" y="350.0" class="tstat-2-sphere-shell-tink" style="font-size:14px" text-anchor="middle"><tspan style="font-style:normal">0.94</tspan></text>
+  <line x1="392.0" y1="330.0" x2="392.0" y2="335.0" class="tstat-2-sphere-shell-sink" style="stroke-width:1"/>
+  <text x="392.0" y="350.0" class="tstat-2-sphere-shell-tink" style="font-size:14px" text-anchor="middle"><tspan style="font-style:normal">0.96</tspan></text>
+  <line x1="496.0" y1="330.0" x2="496.0" y2="335.0" class="tstat-2-sphere-shell-sink" style="stroke-width:1"/>
+  <text x="496.0" y="350.0" class="tstat-2-sphere-shell-tink" style="font-size:14px" text-anchor="middle"><tspan style="font-style:normal">0.98</tspan></text>
+  <line x1="600.0" y1="330.0" x2="600.0" y2="335.0" class="tstat-2-sphere-shell-sink" style="stroke-width:1"/>
+  <text x="600.0" y="350.0" class="tstat-2-sphere-shell-tink" style="font-size:14px" text-anchor="middle"><tspan style="font-style:normal">1</tspan></text>
+  <line x1="75.0" y1="330.0" x2="80.0" y2="330.0" class="tstat-2-sphere-shell-sink" style="stroke-width:1"/>
+  <text x="71.0" y="335.0" class="tstat-2-sphere-shell-tink" style="font-size:14px" text-anchor="end"><tspan style="font-style:normal">0</tspan></text>
+  <line x1="75.0" y1="195.0" x2="80.0" y2="195.0" class="tstat-2-sphere-shell-sink" style="stroke-width:1"/>
+  <text x="71.0" y="200.0" class="tstat-2-sphere-shell-tink" style="font-size:14px" text-anchor="end"><tspan style="font-style:normal">0.5</tspan></text>
+  <line x1="75.0" y1="60.0" x2="80.0" y2="60.0" class="tstat-2-sphere-shell-sink" style="stroke-width:1"/>
+  <text x="71.0" y="65.0" class="tstat-2-sphere-shell-tink" style="font-size:14px" text-anchor="end"><tspan style="font-style:normal">1</tspan></text>
+  <line x1="548.0" y1="60.0" x2="548.0" y2="330.0" class="tstat-2-sphere-shell-samber" style="stroke-width:1.2;stroke-dasharray:5 4"/>
+  <polyline points="80.0,133.2 85.2,132.5 90.4,131.9 95.6,131.2 100.8,130.5 106.0,129.9 111.2,129.2 116.4,128.5 121.6,127.9 126.8,127.2 132.0,126.5 137.2,125.9 142.4,125.2 147.6,124.5 152.8,123.8 158.0,123.2 163.2,122.5 168.4,121.8 173.6,121.1 178.8,120.4 184.0,119.8 189.2,119.1 194.4,118.4 199.6,117.7 204.8,117.0 210.0,116.3 215.2,115.6 220.4,114.9 225.6,114.2 230.8,113.5 236.0,112.8 241.2,112.1 246.4,111.4 251.6,110.7 256.8,110.0 262.0,109.3 267.2,108.6 272.4,107.9 277.6,107.2 282.8,106.5 288.0,105.7 293.2,105.0 298.4,104.3 303.6,103.6 308.8,102.9 314.0,102.1 319.2,101.4 324.4,100.7 329.6,100.0 334.8,99.2 340.0,98.5 345.2,97.8 350.4,97.0 355.6,96.3 360.8,95.6 366.0,94.8 371.2,94.1 376.4,93.4 381.6,92.6 386.8,91.9 392.0,91.1 397.2,90.4 402.4,89.6 407.6,88.9 412.8,88.1 418.0,87.4 423.2,86.6 428.4,85.9 433.6,85.1 438.8,84.3 444.0,83.6 449.2,82.8 454.4,82.1 459.6,81.3 464.8,80.5 470.0,79.7 475.2,79.0 480.4,78.2 485.6,77.4 490.8,76.7 496.0,75.9 501.2,75.1 506.4,74.3 511.6,73.5 516.8,72.8 522.0,72.0 527.2,71.2 532.4,70.4 537.6,69.6 542.8,68.8 548.0,68.0 553.2,67.2 558.4,66.4 563.6,65.6 568.8,64.8 574.0,64.0 579.2,63.2 584.4,62.4 589.6,61.6 594.8,60.8 600.0,60.0" class="tstat-2-sphere-shell-sblue" style="stroke-width:2.4"/>
+  <circle cx="548.0" cy="68.0" r="4.5" class="tstat-2-sphere-shell-fblue"/>
+  <text x="540.0" y="90.0" class="tstat-2-sphere-shell-tblue" style="font-size:14px" text-anchor="end"><tspan style="font-style:normal">0.970</tspan></text>
+  <polyline points="80.0,318.6 85.2,318.2 90.4,317.8 95.6,317.4 100.8,316.9 106.0,316.5 111.2,316.0 116.4,315.6 121.6,315.1 126.8,314.6 132.0,314.1 137.2,313.5 142.4,313.0 147.6,312.4 152.8,311.8 158.0,311.2 163.2,310.6 168.4,309.9 173.6,309.3 178.8,308.6 184.0,307.9 189.2,307.1 194.4,306.4 199.6,305.6 204.8,304.8 210.0,304.0 215.2,303.1 220.4,302.2 225.6,301.3 230.8,300.4 236.0,299.4 241.2,298.4 246.4,297.4 251.6,296.3 256.8,295.2 262.0,294.0 267.2,292.9 272.4,291.7 277.6,290.4 282.8,289.1 288.0,287.8 293.2,286.4 298.4,285.0 303.6,283.6 308.8,282.1 314.0,280.5 319.2,278.9 324.4,277.3 329.6,275.6 334.8,273.8 340.0,272.0 345.2,270.2 350.4,268.3 355.6,266.3 360.8,264.3 366.0,262.2 371.2,260.0 376.4,257.8 381.6,255.5 386.8,253.1 392.0,250.7 397.2,248.1 402.4,245.5 407.6,242.9 412.8,240.1 418.0,237.3 423.2,234.4 428.4,231.3 433.6,228.2 438.8,225.0 444.0,221.7 449.2,218.3 454.4,214.8 459.6,211.2 464.8,207.5 470.0,203.7 475.2,199.7 480.4,195.7 485.6,191.5 490.8,187.2 496.0,182.7 501.2,178.1 506.4,173.4 511.6,168.6 516.8,163.6 522.0,158.4 527.2,153.1 532.4,147.7 537.6,142.0 542.8,136.2 548.0,130.3 553.2,124.1 558.4,117.8 563.6,111.3 568.8,104.6 574.0,97.7 579.2,90.6 584.4,83.3 589.6,75.7 594.8,68.0 600.0,60.0" class="tstat-2-sphere-shell-sgreen" style="stroke-width:2.4"/>
+  <circle cx="548.0" cy="130.3" r="4.5" class="tstat-2-sphere-shell-fgreen"/>
+  <text x="538.0" y="128.3" class="tstat-2-sphere-shell-tgreen" style="font-size:14px" text-anchor="end"><tspan style="font-style:normal">0.740</tspan></text>
+  <polyline points="80.0,330.0 85.2,330.0 90.4,330.0 95.6,330.0 100.8,330.0 106.0,330.0 111.2,330.0 116.4,330.0 121.6,330.0 126.8,330.0 132.0,330.0 137.2,330.0 142.4,330.0 147.6,330.0 152.8,330.0 158.0,330.0 163.2,330.0 168.4,330.0 173.6,330.0 178.8,330.0 184.0,330.0 189.2,330.0 194.4,330.0 199.6,330.0 204.8,330.0 210.0,330.0 215.2,330.0 220.4,330.0 225.6,330.0 230.8,330.0 236.0,330.0 241.2,330.0 246.4,330.0 251.6,330.0 256.8,330.0 262.0,330.0 267.2,330.0 272.4,330.0 277.6,330.0 282.8,330.0 288.0,330.0 293.2,330.0 298.4,330.0 303.6,330.0 308.8,330.0 314.0,330.0 319.2,330.0 324.4,330.0 329.6,330.0 334.8,330.0 340.0,330.0 345.2,330.0 350.4,330.0 355.6,330.0 360.8,330.0 366.0,330.0 371.2,330.0 376.4,330.0 381.6,330.0 386.8,330.0 392.0,330.0 397.2,330.0 402.4,330.0 407.6,330.0 412.8,330.0 418.0,330.0 423.2,330.0 428.4,330.0 433.6,330.0 438.8,330.0 444.0,330.0 449.2,330.0 454.4,329.9 459.6,329.9 464.8,329.9 470.0,329.9 475.2,329.8 480.4,329.7 485.6,329.7 490.8,329.5 496.0,329.4 501.2,329.1 506.4,328.8 511.6,328.4 516.8,327.9 522.0,327.1 527.2,326.1 532.4,324.7 537.6,322.8 542.8,320.2 548.0,316.8 553.2,312.1 558.4,305.7 563.6,297.2 568.8,285.6 574.0,270.0 579.2,248.9 584.4,220.4 589.6,181.9 594.8,130.0 600.0,60.0" class="tstat-2-sphere-shell-sred" style="stroke-width:2.4"/>
+  <circle cx="548.0" cy="316.8" r="4.5" class="tstat-2-sphere-shell-fred"/>
+  <text x="538.0" y="310.8" class="tstat-2-sphere-shell-tred" style="font-size:14px" text-anchor="end"><tspan style="font-style:normal">0.049</tspan></text>
+  <text x="236.0" y="136.8" class="tstat-2-sphere-shell-tblue" style="font-size:15px" text-anchor="middle"><tspan style="font-style:italic">d</tspan><tspan style="font-style:normal"> = 3</tspan></text>
+  <text x="371.2" y="232.8" class="tstat-2-sphere-shell-tgreen" style="font-size:15px" text-anchor="end"><tspan style="font-style:italic">d</tspan><tspan style="font-style:normal"> = 30 (보기로 고른 차원)</tspan></text>
+  <text x="470.0" y="312.5" class="tstat-2-sphere-shell-tred" style="font-size:15px" text-anchor="end"><tspan style="font-style:italic">d</tspan><tspan style="font-style:normal"> = 300</tspan></text>
+  <text x="574.0" y="48.0" class="tstat-2-sphere-shell-tamber" style="font-size:14px" text-anchor="middle"><tspan style="font-style:normal">바깥쪽 1 % 껍질</tspan></text>
+  <text x="16.0" y="28.0" class="tstat-2-sphere-shell-tink" style="font-size:15px" text-anchor="start"><tspan style="font-style:normal">반지름 </tspan><tspan style="font-style:italic">r</tspan><tspan style="font-style:normal"> ′ 안쪽의 부피 비율 (</tspan><tspan style="font-style:italic">r</tspan><tspan style="font-style:normal"> ′ / </tspan><tspan style="font-style:italic">r</tspan><tspan style="font-style:normal">)</tspan><tspan dy="-6" style="font-size:11px;font-style:italic">d</tspan></text>
+  <text x="340.0" y="376.0" class="tstat-2-sphere-shell-tink" style="font-size:15px" text-anchor="middle"><tspan style="font-style:normal">반지름의 비 </tspan><tspan style="font-style:italic">r</tspan><tspan style="font-style:normal"> ′ / </tspan><tspan style="font-style:italic">r</tspan><tspan style="font-style:normal"> (0.9부터 그렸다)</tspan></text>
+</svg>

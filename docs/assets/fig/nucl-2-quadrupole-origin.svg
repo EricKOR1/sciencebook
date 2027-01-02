@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="t-nucl-2-quadrupole-origin d-nucl-2-quadrupole-origin">
+  <title id="t-nucl-2-quadrupole-origin">그림 핵·입자물리학 2-10 사중극 모멘트를 만드는 세 가지 — 핵자 하나, 구멍 하나, 핵 전체</title>
+  <desc id="d-nucl-2-quadrupole-origin">세 그림 모두 z 축이 위쪽이다. 왼쪽은 닫힌 껍질 바깥의 양성자 하나가 적도면을 돌아 적도 쪽에 전하가 더해진 경우로 Q 가 음이다. 가운데는 구멍 하나 때문에 적도 쪽 전하가 모자란 경우로 부호가 반대이다. 오른쪽은 핵 전체가 변형된 경우로 크기가 한 핵자 값의 10~30 배이다. 모식도이며 오른쪽 모양은 보기로 고른 β = 0.3 으로 계산했다.</desc>
+  <style>
+    .nucl-2-quadrupole-origin-sink{fill:none;stroke:var(--fig-ink)}
+    .nucl-2-quadrupole-origin-fink{fill:var(--fig-ink);stroke:none}
+    .nucl-2-quadrupole-origin-tink{fill:var(--fig-ink)}
+    .nucl-2-quadrupole-origin-smuted{fill:none;stroke:var(--fig-muted)}
+    .nucl-2-quadrupole-origin-fmuted{fill:var(--fig-muted);stroke:none}
+    .nucl-2-quadrupole-origin-tmuted{fill:var(--fig-muted)}
+    .nucl-2-quadrupole-origin-sblue{fill:none;stroke:var(--fig-blue)}
+    .nucl-2-quadrupole-origin-fblue{fill:var(--fig-blue);stroke:none}
+    .nucl-2-quadrupole-origin-tblue{fill:var(--fig-blue)}
+    .nucl-2-quadrupole-origin-sred{fill:none;stroke:var(--fig-red)}
+    .nucl-2-quadrupole-origin-fred{fill:var(--fig-red);stroke:none}
+    .nucl-2-quadrupole-origin-tred{fill:var(--fig-red)}
+    .nucl-2-quadrupole-origin-sgreen{fill:none;stroke:var(--fig-green)}
+    .nucl-2-quadrupole-origin-fgreen{fill:var(--fig-green);stroke:none}
+    .nucl-2-quadrupole-origin-tgreen{fill:var(--fig-green)}
+    .nucl-2-quadrupole-origin-samber{fill:none;stroke:var(--fig-amber)}
+    .nucl-2-quadrupole-origin-famber{fill:var(--fig-amber);stroke:none}
+    .nucl-2-quadrupole-origin-tamber{fill:var(--fig-amber)}
+    .nucl-2-quadrupole-origin-steal{fill:none;stroke:var(--fig-teal)}
+    .nucl-2-quadrupole-origin-fteal{fill:var(--fig-teal);stroke:none}
+    .nucl-2-quadrupole-origin-tteal{fill:var(--fig-teal)}
+    .nucl-2-quadrupole-origin-fsblue{fill:var(--fig-soft-blue);stroke:none}
+    .nucl-2-quadrupole-origin-fsred{fill:var(--fig-soft-red);stroke:none}
+    .nucl-2-quadrupole-origin-fsamber{fill:var(--fig-soft-amber);stroke:none}
+    .nucl-2-quadrupole-origin-fpaper{fill:var(--fig-paper)}
+    .nucl-2-quadrupole-origin-b{font-weight:bold}
+  </style>
+  <line x1="125.0" y1="262.0" x2="125.0" y2="60.0" class="nucl-2-quadrupole-origin-smuted" style="stroke-width:1.2;stroke-dasharray:4 3"/>
+  <line x1="125.0" y1="64.0" x2="125.0" y2="60.0" class="nucl-2-quadrupole-origin-smuted" style="stroke-width:1.2"/>
+  <polygon points="125.0,52.0 128.4,60.0 121.6,60.0" class="nucl-2-quadrupole-origin-fmuted"/>
+  <text x="137.0" y="60.0" class="nucl-2-quadrupole-origin-tmuted" style="font-size:15px" text-anchor="start"><tspan style="font-style:italic">z</tspan></text>
+  <path d="M37,160 A88,24 0 0 1 213,160" class="nucl-2-quadrupole-origin-sred" style="stroke-width:2;stroke-dasharray:5 4"/>
+  <circle cx="125.0" cy="160.0" r="62" class="nucl-2-quadrupole-origin-fsblue nucl-2-quadrupole-origin-sblue2" style="stroke:var(--fig-blue);stroke-width:2"/>
+  <path d="M37,160 A88,24 0 0 0 213,160" class="nucl-2-quadrupole-origin-sred" style="stroke-width:2.2"/>
+  <circle cx="181.6" cy="178.4" r="7.5" class="nucl-2-quadrupole-origin-fred" style=""/>
+  <text x="125.0" y="138.0" class="nucl-2-quadrupole-origin-tblue" style="font-size:14px" text-anchor="middle">닫힌 중심</text>
+  <line x1="360.0" y1="262.0" x2="360.0" y2="60.0" class="nucl-2-quadrupole-origin-smuted" style="stroke-width:1.2;stroke-dasharray:4 3"/>
+  <line x1="360.0" y1="64.0" x2="360.0" y2="60.0" class="nucl-2-quadrupole-origin-smuted" style="stroke-width:1.2"/>
+  <polygon points="360.0,52.0 363.4,60.0 356.6,60.0" class="nucl-2-quadrupole-origin-fmuted"/>
+  <text x="372.0" y="60.0" class="nucl-2-quadrupole-origin-tmuted" style="font-size:15px" text-anchor="start"><tspan style="font-style:italic">z</tspan></text>
+  <circle cx="360.0" cy="160.0" r="70" class="nucl-2-quadrupole-origin-fsblue" style="stroke:var(--fig-blue);stroke-width:2"/>
+  <ellipse cx="360.0" cy="160.0" rx="70.0" ry="19.0" transform="rotate(0 360.0 160.0)" class="nucl-2-quadrupole-origin-samber" style="stroke-width:2;stroke-dasharray:5 4"/>
+  <circle cx="405.0" cy="174.6" r="7.5" class="nucl-2-quadrupole-origin-fpaper" style="stroke:var(--fig-amber);stroke-width:2;stroke-dasharray:3 2"/>
+  <text x="360.0" y="126.0" class="nucl-2-quadrupole-origin-tamber" style="font-size:13px" text-anchor="middle">전하가 모자란</text>
+  <text x="360.0" y="204.0" class="nucl-2-quadrupole-origin-tamber" style="font-size:13px" text-anchor="middle">적도 쪽</text>
+  <line x1="595.0" y1="262.0" x2="595.0" y2="60.0" class="nucl-2-quadrupole-origin-smuted" style="stroke-width:1.2;stroke-dasharray:4 3"/>
+  <line x1="595.0" y1="64.0" x2="595.0" y2="60.0" class="nucl-2-quadrupole-origin-smuted" style="stroke-width:1.2"/>
+  <polygon points="595.0,52.0 598.4,60.0 591.6,60.0" class="nucl-2-quadrupole-origin-fmuted"/>
+  <text x="607.0" y="60.0" class="nucl-2-quadrupole-origin-tmuted" style="font-size:15px" text-anchor="start"><tspan style="font-style:italic">z</tspan></text>
+  <path d="M595.0,76.8 L597.9,76.8 L600.8,77.1 L603.7,77.4 L606.5,77.9 L609.4,78.6 L612.1,79.4 L614.9,80.4 L617.5,81.4 L620.1,82.6 L622.7,84.0 L625.1,85.4 L627.5,87.0 L629.8,88.6 L632.0,90.4 L634.1,92.2 L636.2,94.1 L638.1,96.1 L639.9,98.2 L641.6,100.3 L643.2,102.5 L644.7,104.7 L646.2,107.0 L647.5,109.3 L648.7,111.6 L649.8,114.0 L650.9,116.3 L651.8,118.7 L652.7,121.1 L653.5,123.5 L654.2,125.8 L654.8,128.2 L655.4,130.5 L655.9,132.9 L656.3,135.2 L656.7,137.5 L657.1,139.8 L657.4,142.1 L657.6,144.4 L657.8,146.6 L658.0,148.9 L658.1,151.1 L658.2,153.4 L658.3,155.6 L658.4,157.8 L658.4,160.0 L658.4,162.2 L658.3,164.4 L658.2,166.6 L658.1,168.9 L658.0,171.1 L657.8,173.4 L657.6,175.6 L657.4,177.9 L657.1,180.2 L656.7,182.5 L656.3,184.8 L655.9,187.1 L655.4,189.5 L654.8,191.8 L654.2,194.2 L653.5,196.5 L652.7,198.9 L651.8,201.3 L650.9,203.7 L649.8,206.0 L648.7,208.4 L647.5,210.7 L646.2,213.0 L644.7,215.3 L643.2,217.5 L641.6,219.7 L639.9,221.8 L638.1,223.9 L636.2,225.9 L634.1,227.8 L632.0,229.6 L629.8,231.4 L627.5,233.0 L625.1,234.6 L622.7,236.0 L620.1,237.4 L617.5,238.6 L614.9,239.6 L612.1,240.6 L609.4,241.4 L606.5,242.1 L603.7,242.6 L600.8,242.9 L597.9,243.2 L595.0,243.2 L592.1,243.2 L589.2,242.9 L586.3,242.6 L583.5,242.1 L580.6,241.4 L577.9,240.6 L575.1,239.6 L572.5,238.6 L569.9,237.4 L567.3,236.0 L564.9,234.6 L562.5,233.0 L560.2,231.4 L558.0,229.6 L555.9,227.8 L553.8,225.9 L551.9,223.9 L550.1,221.8 L548.4,219.7 L546.8,217.5 L545.3,215.3 L543.8,213.0 L542.5,210.7 L541.3,208.4 L540.2,206.0 L539.1,203.7 L538.2,201.3 L537.3,198.9 L536.5,196.5 L535.8,194.2 L535.2,191.8 L534.6,189.5 L534.1,187.1 L533.7,184.8 L533.3,182.5 L532.9,180.2 L532.6,177.9 L532.4,175.6 L532.2,173.4 L532.0,171.1 L531.9,168.9 L531.8,166.6 L531.7,164.4 L531.6,162.2 L531.6,160.0 L531.6,157.8 L531.7,155.6 L531.8,153.4 L531.9,151.1 L532.0,148.9 L532.2,146.6 L532.4,144.4 L532.6,142.1 L532.9,139.8 L533.3,137.5 L533.7,135.2 L534.1,132.9 L534.6,130.5 L535.2,128.2 L535.8,125.8 L536.5,123.5 L537.3,121.1 L538.2,118.7 L539.1,116.3 L540.2,114.0 L541.3,111.6 L542.5,109.3 L543.8,107.0 L545.3,104.7 L546.8,102.5 L548.4,100.3 L550.1,98.2 L551.9,96.1 L553.8,94.1 L555.9,92.2 L558.0,90.4 L560.2,88.6 L562.5,87.0 L564.9,85.4 L567.3,84.0 L569.9,82.6 L572.5,81.4 L575.1,80.4 L577.9,79.4 L580.6,78.6 L583.5,77.9 L586.3,77.4 L589.2,77.1 L592.1,76.8 L595.0,76.8 Z" class="nucl-2-quadrupole-origin-fsblue" style="stroke:var(--fig-blue);stroke-width:2"/>
+  <text x="595.0" y="166.0" class="nucl-2-quadrupole-origin-tblue" style="font-size:14px" text-anchor="middle">모든 핵자가 함께</text>
+  <text x="125.0" y="30.0" class="nucl-2-quadrupole-origin-tink nucl-2-quadrupole-origin-b" style="font-size:16px" text-anchor="middle">양성자 하나</text>
+  <text x="125.0" y="290.0" class="nucl-2-quadrupole-origin-tink" style="font-size:14px" text-anchor="middle">전하가 적도면에 더해진다</text>
+  <text x="125.0" y="313.0" class="nucl-2-quadrupole-origin-tred nucl-2-quadrupole-origin-b" style="font-size:15px" text-anchor="middle"><tspan style="font-style:italic">Q</tspan> ≈ −⟨<tspan style="font-style:italic">r</tspan>²⟩ &lt; 0</text>
+  <text x="360.0" y="30.0" class="nucl-2-quadrupole-origin-tink nucl-2-quadrupole-origin-b" style="font-size:16px" text-anchor="middle">구멍 하나</text>
+  <text x="360.0" y="290.0" class="nucl-2-quadrupole-origin-tink" style="font-size:14px" text-anchor="middle">적도면의 전하가 빠진다</text>
+  <text x="360.0" y="313.0" class="nucl-2-quadrupole-origin-tamber nucl-2-quadrupole-origin-b" style="font-size:15px" text-anchor="middle"><tspan style="font-style:italic">Q</tspan> &gt; 0</text>
+  <text x="595.0" y="30.0" class="nucl-2-quadrupole-origin-tink nucl-2-quadrupole-origin-b" style="font-size:16px" text-anchor="middle">핵 전체의 변형</text>
+  <text x="595.0" y="290.0" class="nucl-2-quadrupole-origin-tink" style="font-size:14px" text-anchor="middle">전하 분포 전체가 늘어난다</text>
+  <text x="595.0" y="313.0" class="nucl-2-quadrupole-origin-tblue nucl-2-quadrupole-origin-b" style="font-size:15px" text-anchor="middle">크기가 한 핵자 값의 10~30 배</text>
+  <text x="360.0" y="345.0" class="nucl-2-quadrupole-origin-tmuted" style="font-size:13px" text-anchor="middle">모식도. 오른쪽 모양은 보기로 고른 β = 0.3 (변형 매개변수, 바로 다음에 정의)으로 계산했다</text>
+</svg>

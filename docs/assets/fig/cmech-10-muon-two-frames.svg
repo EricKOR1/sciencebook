@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="t-cmech-10-muon-two-frames d-cmech-10-muon-two-frames">
+  <title id="t-cmech-10-muon-two-frames">그림 고전역학 10-4 예제 3의 뮤온을 두 기준틀에서 보기</title>
+  <desc id="d-cmech-10-muon-two-frames">왼쪽 지상 기준틀에서는 뮤온이 높이 2000 m를 내려오는 데 6.70 μs가 걸리지만 뮤온의 시계는 0.670 μs만 간다. 오른쪽 뮤온 기준틀에서는 높이가 200 m로 수축한 산과 땅이 0.995c로 다가와 0.670 μs 만에 땅이 닿는다. 두 높이는 같은 축척으로 그렸다.</desc>
+  <style>
+    .cm10mf-ax{stroke:var(--fig-ink);stroke-width:1.4;fill:none}
+    .cm10mf-grid{stroke:var(--fig-line);stroke-width:0.6;stroke-dasharray:3 4;fill:none}
+    .cm10mf-t{font-size:14px;fill:var(--fig-ink)}
+    .cm10mf-s{font-size:13px;fill:var(--fig-muted)}
+    .cm10mf-b{font-size:14px;fill:var(--fig-ink);font-weight:600}
+    .cm10mf-tb{font-size:14px;fill:var(--fig-blue);font-weight:600}
+    .cm10mf-tr{font-size:14px;fill:var(--fig-red);font-weight:600}
+    .cm10mf-ta{font-size:14px;fill:var(--fig-amber);font-weight:600}
+    .cm10mf-box{fill:var(--fig-panel);stroke:var(--fig-line);stroke-width:1}
+    .cm10mf-dot{stroke:var(--fig-ink);stroke-width:1.2;stroke-dasharray:2 4;fill:none}
+  </style>
+  <rect x="12" y="12" width="342" height="330" rx="6" class="cm10mf-box"/>
+  <rect x="366" y="12" width="342" height="330" rx="6" class="cm10mf-box"/>
+  <text x="26.0" y="36.0" text-anchor="start" class="cm10mf-b">지상 기준틀</text>
+  <text x="380.0" y="36.0" text-anchor="start" class="cm10mf-b">뮤온 기준틀</text>
+  <path d="M44 312 L92 62 L128 62 L176 312 Z" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.6"/>
+  <line x1="26.0" y1="312.0" x2="342.0" y2="312.0" style="stroke:var(--fig-ink);stroke-width:2.4;fill:none"/>
+  <line x1="128.0" y1="62.0" x2="204.0" y2="62.0" class="cm10mf-dot"/>
+  <circle cx="212" cy="62" r="6" style="fill:var(--fig-red);stroke:none"/>
+  <text x="226.0" y="67.0" text-anchor="start" class="cm10mf-tr">뮤온</text>
+  <line x1="212.0" y1="74.0" x2="212.0" y2="137.0" style="stroke:var(--fig-red);stroke-width:2.4;fill:none"/>
+  <path d="M212.0 146.0 L207.8 136.0 L216.2 136.0 Z" style="fill:var(--fig-red)"/>
+  <text x="224.0" y="122.0" text-anchor="start" class="cm10mf-tr">0.995c</text>
+  <line x1="190.0" y1="187.0" x2="190.0" y2="73.0" style="stroke:var(--fig-ink);stroke-width:1.3;fill:none"/>
+  <path d="M190.0 64.0 L194.2 74.0 L185.8 74.0 Z" style="fill:var(--fig-ink)"/>
+  <line x1="190.0" y1="187.0" x2="190.0" y2="301.0" style="stroke:var(--fig-ink);stroke-width:1.3;fill:none"/>
+  <path d="M190.0 310.0 L185.8 300.0 L194.2 300.0 Z" style="fill:var(--fig-ink)"/>
+  <text x="200.0" y="209.0" text-anchor="start" class="cm10mf-b">2000 m</text>
+  <text x="200.0" y="239.0" text-anchor="start" class="cm10mf-t">지상 시계 6.70 μs</text>
+  <text x="200.0" y="261.0" text-anchor="start" class="cm10mf-t">뮤온의 시계 0.670 μs</text>
+  <text x="26.0" y="332.0" text-anchor="start" class="cm10mf-s">땅(해수면)</text>
+  <path d="M398 87.0 L446 62 L482 62 L530 87.0 Z" style="fill:var(--fig-soft-green);stroke:var(--fig-green);stroke-width:1.6"/>
+  <line x1="380.0" y1="87.0" x2="696.0" y2="87.0" style="stroke:var(--fig-ink);stroke-width:2.4;fill:none"/>
+  <line x1="482.0" y1="62.0" x2="558.0" y2="62.0" class="cm10mf-dot"/>
+  <circle cx="566" cy="62" r="6" style="fill:var(--fig-red);stroke:none"/>
+  <text x="580.0" y="67.0" text-anchor="start" class="cm10mf-tr">뮤온(정지)</text>
+  <line x1="464.0" y1="165.0" x2="464.0" y2="104.0" style="stroke:var(--fig-blue);stroke-width:2.4;fill:none"/>
+  <path d="M464.0 95.0 L468.2 105.0 L459.8 105.0 Z" style="fill:var(--fig-blue)"/>
+  <text x="476.0" y="137.0" text-anchor="start" class="cm10mf-tb">산과 땅이 0.995c로 다가옴</text>
+  <text x="398.0" y="199.0" text-anchor="start" class="cm10mf-b">산의 높이 200 m (2000 m의 1/γ, γ = 10.0)</text>
+  <text x="398.0" y="229.0" text-anchor="start" class="cm10mf-t">땅이 뮤온에 닿기까지</text>
+  <text x="398.0" y="251.0" text-anchor="start" class="cm10mf-t">뮤온의 시계 0.670 μs</text>
+  <text x="380.0" y="332.0" text-anchor="start" class="cm10mf-s">세로 길이는 두 그림이 같은 축척</text>
+  <text x="360.0" y="372.0" text-anchor="middle" class="cm10mf-b">두 기준틀 모두 해수면에 남는 비율은 e<tspan dy="-5" font-size="11">−0.670/2.197</tspan><tspan dy="5"> = 0.737</tspan></text>
+</svg>
