@@ -1412,3 +1412,5 @@ evol-2 집필자가 "`MAJOR_GUIDE` 는 '적응도'인데 genet-7(22회)·ubio-8(
 ### 27차 묶음 끝 (2027-01-02) — 여섯 단원 모두 build 수식 오류 0, qa 문제 없음, check_lesson OK, figorder 어긋남 0, 어두운 화면 확인.
 - 28차 묶음: cbio-9 검수 중, devbio-1 검수 중, atmos-2·cbio-5·aphys-3·ecol-5 보충 중.
 - cbio-9: 표 7·그림 4(donnan-pressure, rgd-competition, bond-lifetime, limiting-dilution). 검수: ⑩ 「디딤돌 3의 표처럼」 말 맞춤, ⑨ 「펴진–닫힌 꼴」 한 구절 보탬(소제목 「세 가지 모양」과 맞춤), ⑬ 「문제 17에서 다룬다」, 기존 그림 여덟 이름표. 1554줄(+57). 남김: q-crypt-rings 고리의 세포 수(10)와 문제 14 의 N = 8 (모식도). 새 표 안전 확인.
+- devbio-1: 표 5·그림 4(semilog-ratio, lambda-loglog, inhibition-timecourse, scaling-boundary). 검수: 디딤돌 3 끝 「자체 검산」→「독립된 검산이 아니다(⑤ 예제 4)」, ⑫ n = 4 값 0.981 → 0.980, ⑫ 「띄엄띄엄 흩어진 무늬」 한 구절(바로 확인 2 의 답이 본문에도 있게), scaling-boundary 를 풀이 밖으로, three-tests 잘린 테두리와 specification-modes 꼬인 윤곽선, 이름표 여덟. 1470줄(+38). 남김: fate-map 이름표 없는 화살표.
+- atmos-2: 표 6·그림 4(daily-insolation, gray-fluxes, stratosphere-emissivity, cloud-albedo). 검수: ⑦ 층 수 표가 답을 보여 예제 8 (1) 을 n = 5(399 K — 조정자 다시 셈), 바로 확인 2 를 n = 6(6 : 1)으로; cloud-albedo 파선에 「m = 1」; 에어로졸 표에서 바로 확인 4 의 답 구절 뺌, 「큰 화산의 성층권 황산염」; 이름표 둘. 1536줄(+59). 해를 직접 보지 않는다는 문구 그대로.
