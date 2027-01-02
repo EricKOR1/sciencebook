@@ -52,17 +52,18 @@
   <line x1="81.0" y1="40.0" x2="86.0" y2="40.0" style="stroke:var(--fig-muted);stroke-width:1"/>
   <text x="77.0" y="44.5" class="bchem-1-dg-mass-action-s" text-anchor="end">+20</text>
   <rect x="86" y="40" width="614" height="296" style="fill:none;stroke:var(--fig-muted);stroke-width:1"/>
-  <text x="393.0" y="380.0" class="bchem-1-dg-mass-action-t" text-anchor="middle"><tspan font-style="italic">Q</tspan>′/<tspan font-style="italic">K</tspan>′<tspan dy="4" font-size="11">eq</tspan><tspan dy="-4"> (로그 눈금)</tspan></text>
-  <text x="24.0" y="188.0" class="bchem-1-dg-mass-action-t" text-anchor="middle" transform="rotate(-90 24 188.0)">실제 ΔG (kJ/mol)</text>
+  <text x="393.0" y="380.0" class="bchem-1-dg-mass-action-t" text-anchor="middle" style="paint-order:stroke;stroke:var(--fig-paper);stroke-width:5px;stroke-linejoin:round"><tspan font-style="italic">Q</tspan><tspan dx="3">′</tspan> / <tspan font-style="italic">K</tspan><tspan dx="3">′</tspan><tspan dy="4" font-size="11">eq</tspan><tspan dy="-4"> (로그 눈금)</tspan></text>
+  <text x="24.0" y="188.0" class="bchem-1-dg-mass-action-t" text-anchor="middle" transform="rotate(-90 24 188.0)" style="paint-order:stroke;stroke:var(--fig-paper);stroke-width:5px;stroke-linejoin:round">실제 ΔG (kJ/mol)</text>
   <line x1="86.0" y1="138.7" x2="700.0" y2="138.7" style="stroke:var(--fig-ink);stroke-width:1.2"/>
   <line x1="546.5" y1="40.0" x2="546.5" y2="336.0" style="stroke:var(--fig-ink);stroke-width:1.2;stroke-dasharray:5 4"/>
   <path d="M 86.0 314.5 L 700.0 80.1" style="fill:none;stroke:var(--fig-blue);stroke-width:3;stroke-linejoin:round"/>
   <circle cx="546.5" cy="138.7" r="5" style="fill:var(--fig-green);stroke:var(--fig-paper);stroke-width:1.5"/>
-  <text x="536.5" y="62.0" class="bchem-1-dg-mass-action-b" text-anchor="end">ΔG &lt; 0: 정방향</text>
-  <text x="556.5" y="62.0" class="bchem-1-dg-mass-action-b" text-anchor="start">ΔG &gt; 0: 역방향</text>
-  <text x="98.0" y="131.7" class="bchem-1-dg-mass-action-g" text-anchor="start">평형에 가까운 반응 (−5 ~ +5 kJ/mol)</text>
-  <text x="330.2" y="247.2" class="bchem-1-dg-mass-action-r" text-anchor="start">평형에서 먼 반응: ΔG 가 크게 음수</text>
-  <text x="558.5" y="208.0" class="bchem-1-dg-mass-action-t" text-anchor="start">평형: ΔG = 0</text>
+  <text x="536.5" y="62.0" class="bchem-1-dg-mass-action-b" text-anchor="end" style="paint-order:stroke;stroke:var(--fig-paper);stroke-width:5px;stroke-linejoin:round">ΔG &lt; 0: 정방향</text>
+  <text x="556.5" y="62.0" class="bchem-1-dg-mass-action-b" text-anchor="start" style="paint-order:stroke;stroke:var(--fig-paper);stroke-width:5px;stroke-linejoin:round">ΔG &gt; 0: 역방향</text>
+  <text x="98.0" y="131.7" class="bchem-1-dg-mass-action-g" text-anchor="start" style="paint-order:stroke;stroke:var(--fig-paper);stroke-width:5px;stroke-linejoin:round">평형에 가까운 반응 (−5 ~ +5 kJ/mol)</text>
+  <text x="98.0" y="155.7" class="bchem-1-dg-mass-action-g" text-anchor="start" style="paint-order:stroke;stroke:var(--fig-paper);stroke-width:5px;stroke-linejoin:round">(<tspan font-style="italic">Q</tspan><tspan dx="3">′</tspan> / <tspan font-style="italic">K</tspan><tspan dx="3">′</tspan><tspan dy="4" font-size="11">eq</tspan><tspan dy="-4"> 로 약 0.14 ~ 6.9)</tspan></text>
+  <text x="330.2" y="257.1" class="bchem-1-dg-mass-action-r" text-anchor="start" style="paint-order:stroke;stroke:var(--fig-paper);stroke-width:5px;stroke-linejoin:round">평형에서 먼 반응: ΔG 가 크게 음수</text>
+  <text x="558.5" y="208.0" class="bchem-1-dg-mass-action-t" text-anchor="start" style="paint-order:stroke;stroke:var(--fig-paper);stroke-width:5px;stroke-linejoin:round">평형: ΔG = 0</text>
   <line x1="586.5" y1="194.0" x2="557.5" y2="152.4" style="stroke:var(--fig-muted);stroke-width:1.3"/>
   <path d="M 553.5 146.7 L 555.4 156.5 L 562.1 151.8 Z" style="fill:var(--fig-muted)"/>
 </svg>
